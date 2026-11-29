@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Earnings Yield
@@ -39,6 +39,9 @@ aktualisiert: 2026-11-05
 - Earnings Yield, Dividendenrendite, einbehaltene Gewinnrendite und geliefertes reales Dividendenwachstum in Prozent: 1950–1960 gleich 13,8, 6,8, 7,0 und 2,6; 1960–1970 gleich 5,8, 3,2, 2,6 und 2,8; 1970–1980 gleich 6,3, 3,5, 2,8 und −1,3; 1980–1990 gleich 13,5, 5,1, 8,4 und 1,8; 1990–2000 gleich 6,6, 1,5, 5,1 und 1,3.
 - Philips (1999) zeigt mathematisch, warum Bewertungskennzahlen die Renditen beeinflussen, darstellbar über das Residual-Income-Modell oder die Earnings Yield; die Darstellungen sind isomorph.
 - Die Dividendenrendite ist nichts anderes als das Bewertungsmaß D/P.
+- Unternehmen und Anleger setzen die Rendite eines Rückkaufs oft fälschlich mit buchhalterischen Maßen gleich, etwa dem Kehrwert des Kurs-Gewinn-Verhältnisses, also einer einfachen Earnings Yield.
+- Im Beispiel erwartet der Konsens 1 Dollar Gewinn je Aktie bei einem Kurs von 25 Dollar und einem Kurs-Gewinn-Verhältnis von 25. Je 25 Dollar Rückkauf scheint das Unternehmen 1 Dollar Gewinn zu erhalten, eine Rendite von 4 Prozent.
+- Der Fehler ist, dass sich diese Earnings Yield nicht verlässlich mit den Eigenkapitalkosten verknüpfen lässt. Das Multiple bündelt neben dem Diskontsatz Umsatzwachstum, operative Margen, Investitionsbedarf und die Nachhaltigkeit des Wettbewerbsvorteils.
 
 ## Funktionsweise
 
@@ -55,6 +58,10 @@ aktualisiert: 2026-11-05
 
 ## Regeln und Kriterien
 
+- Ein Rückkauf erhöht den Gewinn je Aktie, wenn der Kehrwert des Kurs-Gewinn-Verhältnisses, die Earnings Yield E/P, über dem Nachsteuerzinssatz liegt, und er senkt ihn, wenn E/P darunter liegt; der relevante Zins ist der entgangene Nachsteuerzinsertrag oder die Nachsteuerkosten neuer Schulden.
+- Ob der Gewinn je Aktie zu- oder abnimmt, ist völlig unabhängig davon, ob der Kurs über oder unter dem erwarteten Wert liegt: der Rückkauf einer überbewerteten Aktie kann den Gewinn je Aktie erhöhen und den Wert der Verbleibenden senken, der Rückkauf einer unterbewerteten Aktie kann den Gewinn je Aktie senken und ihren Wert erhöhen.
+- Zuschreibung oder Verwässerung des Gewinns je Aktie hat nichts damit zu tun, ob ein Rückkauf ökonomisch sinnvoll ist, denn über Ersteres entscheiden Kurs-Gewinn-Verhältnis und Zins, über Letzteres Kurs und erwarteter Wert.
+- Es widerspricht der ökonomischen Logik, Rückkäufe von Aktien mit hohem Kurs-Gewinn-Verhältnis pauschal als schlecht und solche mit niedrigem pauschal als gut zu bezeichnen.
 
 ## Risiken und Grenzen
 
@@ -64,6 +71,9 @@ aktualisiert: 2026-11-05
 - Tabelle 43.3, Gewinnrendite, Dividendenrendite, einbehaltene Rendite und geliefertes reales Dividendenwachstum: 1950–60: 13,8 %, 6,8 %, 7,0 %, 2,6 %; 1960–70: 5,8 %, 3,2 %, 2,6 %, 2,8 %; 1970–80: 6,3 %, 3,5 %, 2,8 %, minus 1,3 %; 1980–90: 13,5 %, 5,1 %, 8,4 %, 1,8 %; 1990–2000: 6,6 %, 4,2 % bereinigt um Nettorückkäufe, 2,4 %, 1,3 %.
 - Nur die 1960er wirken effizient; sonst blieb das reale Dividendenwachstum klar unter der einbehaltenen Rendite, die Anleger wären besser gefahren, wenn das Geld ausgeschüttet worden wäre.
 - 30 % der Firmen im S&P 500 haben eine Gewinnrendite unter der Rendite zehnjähriger Anleihen und könnten den Gewinn je Aktie stärker steigern, indem sie Anleihen kaufen, statt Aktien zurückzukaufen.
+- Drei Firmen haben je 95 Dollar operativen Gewinn, 5 Dollar Zinsertrag auf 100 Dollar Cash zu 5 Prozent, 100 Dollar Vorsteuergewinn, 20 Dollar Steuer bei 20 Prozent, 80 Dollar Nettogewinn, 80 Aktien und 1,00 Dollar Gewinn je Aktie; der Nachsteuerzins ist 4,0 Prozent.
+- Firma A notiert bei 10 Dollar, Kurs-Gewinn-Verhältnis 10 und Earnings Yield 10 Prozent, Firma B bei 25 Dollar, Verhältnis 25 und Yield 4 Prozent, Firma C bei 50 Dollar, Verhältnis 50 und Yield 2 Prozent; mit den 100 Dollar Cash kaufen sie 10, 4 beziehungsweise 2 Aktien zurück.
+- Nach dem Rückkauf fällt der Zinsertrag auf null, der Nettogewinn auf 76 Dollar, die Aktienzahl auf 70, 76 und 78, und der Gewinn je Aktie wird 1,09 Dollar bei A, bleibt 1,00 Dollar bei B und sinkt auf 0,97 Dollar bei C.
 
 ## Unterschiedliche Quellenpositionen
 

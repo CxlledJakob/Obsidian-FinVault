@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/25 - Unternehmenskennzahlen/25 - Unternehmenskennzahlen|25 - Unternehmenskennzahlen]]"
 weitere_hauptthemen: []
 unterthema: "Wachstum und Qualität"
@@ -10,19 +10,22 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Organisches Wachstum
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Die Zahl der US-Franchise-Filialen von Domino’s wuchs 4,3 Prozent pro Jahr, der durchschnittliche Same-Store-Umsatz stieg 8,0 Prozent. International wuchs die Filialzahl jährlich um 10,7 Prozent bei einem Same-Store-Umsatzwachstum von 4,6 Prozent.
+- Der internationale Umsatz stieg in einer Rate, die zum Gesamtunternehmen passt; darin steckt der negative Wechselkurseffekt auf das Umsatzwachstum.
+- Vom zweistelligen Umsatzanstieg der letzten fünf Jahre stammten etwa 2,5 Prozentpunkte aus einer Bilanzierungsänderung. Den größten Beitrag zum Anstieg des Dollarumsatzes leistete das Supply-Chain-Geschäft, das das Wachstum der Zahl eigener und Franchise-Filialen in Nordamerika spiegelt.
+- Im niedrigen Szenario liegen Filialwachstum und Same-Store-Umsatz in den USA und international deutlich unter den historischen Standards und der Unternehmensguidance; eigene Filialen legen weniger zu als in der Vergangenheit, und die Supply Chain wächst im Gleichschritt mit dem Inlandsumsatz.
+- Das hohe Szenario nimmt niedrig zweistelliges Umsatzwachstum in den USA und international an, passend zu schneller Filialeröffnung und Same-Store-Zuwächsen; die Supply Chain entwickelt sich ähnlich wie das US-Geschäft, eigene Filialen wachsen hoch einstellig.
 
 ## Funktionsweise
 

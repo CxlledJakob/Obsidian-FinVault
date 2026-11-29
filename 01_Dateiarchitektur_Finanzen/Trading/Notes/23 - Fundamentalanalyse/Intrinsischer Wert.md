@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Intrinsischer Wert
@@ -78,6 +78,35 @@ aktualisiert: 2026-11-05
 - Es war die Rechenschaft gegenüber der parteiischen Person mit klaren Präferenzen, die das Werturteil verzerrte. Als treue Agenten von Käufer und Verkäufer waren die Prüfer im Auftrag eines anderen eher zu Handlungen bereit, die sie sonst ethisch problematisch fänden.
 - Im letzten Experiment erhielten alle Prüfer feste 9 Dollar. Anonym, ohne direkten Kontakt, unterschieden sich die privaten Wertschätzungen relativ wenig. Schon minimale Interaktion erhöhte die Verzerrung: unpersönlich nur Papiertausch nebeneinander, persönlich ein paar Minuten gegenseitiges Kennenlernen vor der Arbeit. In der persönlichen Bedingung zeigten die Prüfer, die sich für am wenigsten verzerrt hielten, die höchste Verzerrung.
 - Fühlten sich die Teilnehmer einem parteiischen Publikum verantwortlich, kamen sie zu Wertschlüssen, die den Interessen dieses Publikums entsprachen.
+- Der Value-Manager wettet, dass der Markt den inneren Wert des Unternehmens unterschätzt und dass die aktuellen Erwartungen nach oben revidiert werden.
+- Damodaran: Die Wertfrage wird umgestellt, vom Schätzen des Werts aus den Fundamentaldaten auf das Herauslesen der Fundamentaldaten, die im Marktpreis stecken. Mathematisch ist der Unterschied gering, der gezahlte Preis wird aber an den operativen Erfolg gebunden, der ihn rechtfertigt.
+- Sparsame Modelle zeigen, dass nur wenige Hebel den Wert treiben.
+- Realoptionen ergänzen den inneren Wert, wenn die Cashflows der bestehenden Geschäfte den Kurs nicht tragen, etwa bei Start-ups, bei Firmen im dramatischen Wandel und bei Plattformen mit Optionalität.
+- Die klassische Discounted-Cashflow-Analyse prognostiziert Cashflows, um den Wert einer Aktie zu schätzen. Expectations Investing startet beim Kurs und bestimmt die Cashflow-Erwartungen, die diesen Preis rechtfertigen, als Maßstab für Kauf, Verkauf oder Halten.
+- Der Barwert ist der Höchstpreis, den ein Anleger für ein Asset zahlen sollte.
+- Unter- oder Überbewertung lässt sich nicht überzeugend feststellen, ohne die künftigen Cashflows der Firma zu beurteilen.
+- Nimmt der Kurs die Leistung voll vorweg, ist nur die vom Markt geforderte Rendite zu erwarten. Überrenditen entstehen durch Verschiebungen der Wettbewerbsposition und der Cashflows, die der Kurs nicht abbildet.
+- Expectations Investing sucht im Zieluniversum unterbewertete Aktien zum Kauf oder Halten und überbewertete zum Meiden oder Verkaufen.
+- Der Markt nimmt eine langfristige Sicht ein. Um die Kurse zu rechtfertigen, müssen die erwarteten Cashflows über viele Jahre reichen, bei den meisten Firmen über zehn Jahre wertschaffender Cashflows.
+- Kaufkandidaten brauchen einen klaren Abschlag auf den erwarteten Wert. Verkaufskandidaten müssen mit einem ausreichenden Aufschlag auf den erwarteten Wert notieren.
+- Aus Sorge um kurzfristige relative Renditen, oft den Quartalsvergleich mit einem Benchmark wie dem S&P 500, verschieben Manager das Ziel vom Finden fehlbewerteter Aktien zum Minimieren der Abweichung vom Benchmark. Der Active Share ist in den letzten Jahrzehnten stetig gesunken und schwächt die Chance, den Index zu schlagen.
+- Auch ohne Übernahmeprämie bilden die Kurse von Käufer und Verkäufer oft schon Leistungsverbesserungen ab: das aktuelle operative Niveau ohne Fortschritt erklärt nur etwa 60 Prozent des Kurses nichtfinanzieller S&P-500-Firmen, bei schnell wachsenden Technologiefirmen deutlich weniger, der Rest sind erwartete Verbesserungen und wertschaffende Investitionen, und 30 bis 40 Prozent Prämie erhöhen diese Latte noch.
+- Im Beispiel, Firma 100.000 Dollar, 1.000 Aktien, fairer Wert 100 Dollar, Ausschüttung 20.000 Dollar, ist die Firma danach 80.000 Dollar wert; bei Rückkauf zu 200 Dollar fällt der Wert der Verbleibenden auf 88,89 Dollar je Aktie, bei Rückkauf zu 50 Dollar steigt er auf 133,33 Dollar, eine Dividende von 20 Dollar behandelt alle gleich außer bei der Steuer.
+- Wer Aktien einer rückkaufenden Firma einfach hält, erhöht seinen prozentualen Anteil; eine synthetische Dividende entsteht, wenn man im Verhältnis zum Rückkaufprogramm Aktien verkauft und so Cash plus einen konstanten Anteil behält.
+- Expectations-Mismatches, die Differenz zwischen Kurs und erwartetem Wert, sind die Grundlage der Entscheidung, eine Aktie zu kaufen oder zu verkaufen; ein Mismatch heißt, dass die eigene Analyse etwas über die Aussichten sagt, das im Kurs nicht enthalten ist.
+- Die goldene Regel lautet, Aktien nur zurückzukaufen, wenn der Kurs unter dem erwarteten Wert liegt und keine bessere Investition verfügbar ist; der Rückkauf unterbewerteter Aktien schafft Wert für die verbleibenden Aktionäre.
+- Dividenden und Rückkäufe sind unter strengen Annahmen über Steuern, Timing, Wiederanlage und Aktienkurs identisch; nicht identisch ist die Haltung der Manager, die die Dividende für so wichtig halten wie Investitionsausgaben und Rückkäufe oft als Restcash behandeln, nachdem alle angemessenen Investitionen finanziert sind, sichtbar an glatten Dividendensummen und ungleichmäßigen Rückkäufen.
+- Rückkäufe sind für steuerpflichtige Anleger effizienter als Dividenden, weil die Steuer aufgeschoben werden kann, solange man nicht tendered, und nur auf den Veräußerungsgewinn anfällt; liegt der Kurs trotzdem über dem erwarteten Wert, übertragen Rückkäufe Wert von den verbleibenden auf die verkaufenden Aktionäre.
+- Die Ausgabe von Aktien geht tendenziell mit schwachen späteren Gesamtrenditen einher, der Rückkauf mit überdurchschnittlichen Renditen; der Befund gilt nicht für jede einzelne Firma in jedem einzelnen Fall.
+- Hohe Wachstumsraten der Aktiva sagen künftig niedrige anormale Renditen voraus und niedrige Wachstumsraten das Umgekehrte, weil es schwer ist, große Summen zu investieren und dabei eine Rendite deutlich über den Kapitalkosten zu verdienen.
+- Warren Buffett im Berkshire-Brief 1984: Finden Unternehmen mit hervorragendem Geschäft und komfortabler Finanzlage ihre Aktien am Markt weit unter dem inneren Wert, kann keine andere Maßnahme den Aktionären so sicher nützen wie Rückkäufe.
+- Bei einem börsennotierten Verkäufer ist der Marktwert die beste Basis für den Stand-alone-Wert.
+- Der Marktwert ist kein besonders guter Näherungswert für den Stand-alone-Wert, wenn die Aktie bereits in Erwartung einer Übernahme nach oben getrieben wurde. Man schätzt den Stand-alone-Wert, indem man die im aktuellen Marktpreis enthaltene Übernahmeprämie von diesem Preis abzieht.
+- Anleger wollen die Rendite auf den aktuellen Marktwert, nicht auf den Buchwert. Aus 50 Millionen Dollar Einsatz wurden in fünf Jahren 70 Millionen Buchwert und 100 Millionen Marktwert. Bei 9 Prozent angemessener Rendite erwarten sie 9 Prozent auf die 100 Millionen.
+- Für schrumpfende Unternehmen, die als Fortführungsbetrieb kaum bestehen bleiben, ist der Liquidationswert die beste Schätzung des Restwerts.
+- Reicht die erwartete Wertschaffung der etablierten Geschäfte nicht, um den Aktienkurs zu tragen, verlängert das Modell die Dauer der Wertschaffung künstlich.
+- Anleihen und Vorzugsaktien sind mit dem Marktwert zu bewerten, nicht mit dem Buchwert. Steigen die Zinsen nach der Emission, fällt der Marktwert unter den Buchwert. Wer dann den Buchwert nimmt, überzeichnet den Barwert und unterzeichnet den Shareholder Value. Sinken die Zinsen, gilt das Umgekehrte.
+- In der verwendeten Faktorzerlegung ist die Bewertung die Lücke zwischen Preis und Wert in einem Cashflow-Modell.
 
 ## Funktionsweise
 
@@ -92,9 +121,18 @@ aktualisiert: 2026-11-05
 
 ## Regeln und Kriterien
 
+- Eine Firma soll eigene Aktien nur zurückkaufen, wenn der Kurs unter dem erwarteten Wert liegt und keine bessere Investition verfügbar ist; kauft das Management unter diesem Wert und liegt die Einschätzung richtig, wandert Vermögen von den aussteigenden zu den verbleibenden Aktionären, und der erwartete Wert je Aktie der Verbleibenden steigt.
+- Die erwartete Rendite der verbleibenden Aktionäre ist die Eigenkapitalkosten geteilt durch Kurs zu erwartetem Wert; 8 Prozent geteilt durch 80 Prozent ergeben 10 Prozent, über dem erwarteten Wert liegt die Rendite unter den Eigenkapitalkosten.
+- Management soll keine neuen Aktien ausgeben, wenn es sie für unterbewertet hält, weil das die heutigen Aktionäre bestraft; eine Barofferte löst das Bewertungsproblem für Käufer, die ihre Aktien unter dem erwarteten Wert sehen, und für Verkäufer, die den wahren Wert des Käufers nicht kennen.
+- Verkaufende Aktionäre dürfen bei einem Aktientausch nie annehmen, der angekündigte Wert sei der Wert, den sie vor oder nach dem Closing erhalten; Zielaktien notieren vor dem Closing in der Regel unter dem Angebotspreis, weil der Abschluss unsicher ist.
 
 ## Risiken und Grenzen
 
+- Manager glauben fast immer, die eigene Aktie sei unterbewertet, und verstehen die im Kurs steckenden Erwartungen selten vollständig; die Geschichte ist voll von Firmen, die vermeintlich günstige Aktien zurückkauften und danach schwächere Geschäfte und unterdurchschnittliche Kurse sahen.
+- Forschung zeigt eine negative Kursreaktion von Firmen, die verklagt werden; der Wertverlust kann aus Geldstrafen kommen, BP zahlte am Ende etwa 20 Milliarden Dollar zur Beilegung, zusätzlich zu Bußen und Reinigung, Beklagte zahlen aber selten die geforderte Schlagzeilensumme, und Versicherungen können einen Teil der Kosten decken.
+- Strafen erhöhen die Verbindlichkeiten, die vom Unternehmenswert abzuziehen sind, um den Shareholder Value zu erhalten, und können eine Firma in die Insolvenz drücken, wie Purdue Pharma nach einem Vergleich in Milliardenhöhe im Opioidstreit.
+- Kursrückstand kann auch aus niedrigeren künftigen Cashflows kommen, besonders wenn die auslösende Handlung den Ruf beschädigt; Volkswagen durfte Dieselautos in den USA eine Zeit lang nicht verkaufen, nachdem zu niedrige Emissionen falsch angegeben worden waren.
+- Der Anteil der börsennotierten US-Firmen, die eine Dividende zahlen, fiel von über 70 Prozent in den späten 1970ern auf etwa 23 Prozent im Jahr 2000 und erholte sich bis 2018 auf 36 Prozent; vor 2000 kamen viele junge, unprofitable Firmen an die Börse, seither sind es weniger und im Schnitt ältere Firmen, die Rückkäufe teilweise an die Stelle von Dividenden gesetzt haben.
 
 ## Beispiele
 
@@ -104,6 +142,11 @@ aktualisiert: 2026-11-05
 - Undergraduates starteten bei nur 10 Prozent des Fundamentalwerts. Auf dem Hoch der Blase lag die Lücke zwischen Preis und Wert bei 270 Prozent.
 - Geschäftsführer starteten bei 20 Prozent des Fundamentalwerts. Im Hoch entsprach der Preis 570 Prozent des Werts, und das im einfachsten und saubersten möglichen Markt.
 - Im Burst sollten die Bewertungen auf wirklich billige Niveaus fallen, so wie sie in der Blase über jedes vernünftige Maß gedehnt wurden. Das Graham-Dodd-KGV auf dem Zehnjahresdurchschnitt der ausgewiesenen Gewinne steht noch bei 25, gegen Bärenmarkttiefs um 10. Die Märkte waren nicht billig, sie sollten billig sein und nicht nur fair.
+- Als David Cote im Februar 2002 Honeywell übernahm, stand die Aktie bei 35 Dollar, nachdem ein Verkauf an General Electric zu 55 Dollar, vereinbart Ende 2000, im Juli 2001 aus regulatorischen Gründen geplatzt war und eine Rezession hinzukam; seine Initiativen hoben die operative Gewinnmarge um 700 Basispunkte, und die Aktie schlug den S&P 500 über seine fünfzehnjährige Amtszeit deutlich, von sehr niedrigen Erwartungen aus.
+- Als Jack Welch 1981 Chef von General Electric wurde, war die Aktie über das vorangegangene Jahrzehnt um ein Viertel gefallen; über seine Amtszeit war die Aktienrendite fast das Vierfache des S&P 500, und die Erwartungen waren hoch, als Jeff Immelt im September 2001 übernahm.
+- Die Kombination aus hohen im Kurs steckenden Erwartungen und schlechter Kapitalallokation brachte der GE-Aktie über Immelts Amtszeit eine Gesamtrendite von 8 Prozent, der S&P 500 kam im selben Zeitraum auf 214 Prozent.
+- In The Outsiders beschreibt Will Thorndike acht Chefs mit hervorragender Gesamtrendite, bei denen die Erwartungen beim Amtsantritt sehr niedrig waren; gemeinsam waren Betonung der Kapitalallokation, unabhängiges Denken, langfristiger Wert, eine analytische Art und ein niedriges Profil in den Medien.
+- Ein Aktiensplit teilt den Shareholder Value nur auf mehr Aktien: Apple kündigte im Sommer 2020 einen Split von vier zu eins an, Tesla einen von fünf zu eins, und beide Aktien stiegen sofort scharf, was wenig Sinn ergibt, wenn der Markt rechnen kann; Studien finden danach Überschussrenditen, der Effekt ist aber meist kurzlebig, und die Autoren raten nicht, Splits als Quelle bedeutsamer Erwartungslücken zu nehmen.
 
 ## Unterschiedliche Quellenpositionen
 

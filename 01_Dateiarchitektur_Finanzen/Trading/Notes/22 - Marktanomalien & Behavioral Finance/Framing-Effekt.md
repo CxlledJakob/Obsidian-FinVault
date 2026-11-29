@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Framing-Effekt
@@ -48,6 +48,7 @@ aktualisiert: 2026-11-05
 - Spracheuphemismen ermöglichen diese Selbsttäuschung: Wir benennen ethisch Heikles um, bis es uns nicht mehr belastet, weil Sprache die Gedanken rahmt und formt. Dazu gehören „friendly fire“ für Beschuss durch die eigene Seite und „pro forma“-Ergebnisse für die erfundenen Zahlen, die Firmen als erreicht dargestellt wissen wollen.
 - Sunstein (2004), gestützt auf Stasson et al. (1988) und Sniezek und Henry (1989): Gruppen zeigen noch größere Framing-Effekte als Einzelpersonen, statt Framing abzuschwächen.
 - Dieselbe Befundlage: Gruppen verstärken die Abhängigkeit von der Repräsentativitätsheuristik und verlassen sich im Wesentlichen gleich stark auf die Verfügbarkeitsheuristik wie Einzelpersonen.
+- Wie ein Problem dargestellt wird, kann die Entscheidung verändern; selbst dasselbe Problem, in verschiedenen und objektiv gleichwertigen Rahmen präsentiert, führt zu unterschiedlichen Wahlentscheidungen. Als Beispiel nennt das Kapitel Thalers Mental Accounting.
 
 ## Funktionsweise
 

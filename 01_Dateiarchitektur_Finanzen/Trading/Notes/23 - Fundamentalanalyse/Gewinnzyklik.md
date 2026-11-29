@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Gewinnzyklik
@@ -45,6 +45,13 @@ aktualisiert: 2026-11-05
 - Von Tief zu Tief sind die US-Gewinne nie um mehr als 6 Prozent pro Jahr gewachsen, und der Stand liegt oben im Kanal, im Gebiet der Spitzengewinne.
 - CEO-Vertrauen über 55, um zwei Jahre verzögert, geht mit 12 Prozent Gewinnwachstum über zwei Jahre einher, Vertrauen unter 45 mit 1 Prozent.
 - Die Gewinnmargen, um fünf Jahre verzögert, werden dem Gewinnwachstum über fünf Jahre gegenübergestellt.
+- Spieltheorie ist für die Rivalität in der Branche nützlich und besonders auf Preisbildung und Kapazitätserweiterungen in einem zyklischen Geschäft anwendbar.
+- Erweitert eine Firma auf dem zyklischen Hoch die Kapazität und die Wettbewerber nicht, erzielt sie erhebliche zusätzliche Gewinne. Verzichtet sie und die anderen erweitern, verdienen die Wettbewerber diese Gewinne. Erweitern alle, profitiert niemand, und der nächste zyklische Abschwung ist für alle schmerzhafter.
+- Die Reaktionen der Wettbewerber auf die eigenen Maßnahmen können Erwartungsrevisionen materiell beeinflussen. Wer eine neue Anlage plant, unterstellt Annahmen zum Wirtschaftswachstum und lässt die gleichzeitigen Erweiterungen der Wettbewerber leicht aus.
+- Variable Nachfrage ist besonders in Branchen mit hohen Fixkosten relevant, weil selbst auf dem Nachfragehoch zu viel investiert werden kann. Diese Überkapazität kann am Tief des Zyklus intensiven Wettbewerb auslösen.
+- Branchen mit hohen Vorproduktionskosten zeigen meist starke Rivalität, weil ein starker Anreiz besteht, genug Volumen zu erzeugen, um die Kosten zu decken.
+- In einer schnell wachsenden Branche können Firmen Shareholder Value schaffen, ohne Wettbewerber zu schädigen. Stagnierende Branchen ähneln Nullsummenspielen, in denen Wert nur auf Kosten anderer steigt. Nachlassendes Branchenwachstum geht oft mit mehr Rivalität einher.
+- Firmen in zyklischen Branchen mit langsamem Wachstum neigen dazu, an zyklischen Hochs zu viel und in zyklischen Tiefs zu wenig zu investieren; Anleger müssen die Investitionsausgaben in diesen Geschäften sorgfältig verfolgen.
 
 ## Funktionsweise
 
@@ -63,6 +70,7 @@ aktualisiert: 2026-11-05
 
 ## Beispiele
 
+- Paccar, ein großer Hersteller mittlerer und schwerer Lastwagen, hat im zyklischen Lastwagenmarkt über die Zyklen diszipliniert investiert und ist seit mehr als achtzig Jahren profitabel, einschließlich der Großen Rezession 2007 bis 2009.
 
 ## Unterschiedliche Quellenpositionen
 

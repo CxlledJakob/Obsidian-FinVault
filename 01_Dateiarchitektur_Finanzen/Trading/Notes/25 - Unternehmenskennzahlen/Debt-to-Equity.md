@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Debt-to-Equity
@@ -31,6 +31,10 @@ aktualisiert: 2026-11-05
 
 ## Funktionsweise
 
+- Aktienrückkäufe sind für unterleveragte Firmen ein wirksamer Weg, das Verhältnis von Schulden zu Eigenkapital zu erhöhen; eine deutliche Änderung der Kapitalstruktur kann den Shareholder Value beeinflussen.
+- Ein angemessenes finanzielles Leverage wägt den Vorteil des Steuerschilds der Zinsen gegen das Risiko finanzieller Notlage ab.
+- Bei profitablen Firmen sind Zinsen steuerlich abzugsfähig und erzeugen einen wertvollen Steuerschild; ist eine dauerhafte Änderung der Kapitalstruktur plausibel, ist der Wert des Steuerschilds die Steuerersparnis, Zinsaufwand mal Grenzsteuersatz, geteilt durch die Vorsteuer-Fremdkapitalkosten.
+- Rückkäufe, die den Leverage erhöhen, können den Shareholder Value legitim, aber in der Regel nur einmalig, steigern; notiert die Aktie über dem erwarteten Wert, findet die Firma zur Erhöhung des Leverage wahrscheinlich billigere Wege als einen Rückkauf.
 
 ## Voraussetzungen
 
@@ -43,6 +47,7 @@ aktualisiert: 2026-11-05
 
 ## Risiken und Grenzen
 
+- Ab einem Punkt überwiegt das Risiko finanzieller Notlage den Vorteil der Schulden: die Firma kann ihren vertraglichen Verpflichtungen nicht mehr nachkommen, mit direkten Kosten wie rechtlichen und administrativen Insolvenzkosten und indirekten Kosten wie dem Verlust von Kunden und Lieferanten.
 
 ## Beispiele
 

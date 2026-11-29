@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Enterprise Value
@@ -24,6 +24,14 @@ aktualisiert: 2026-11-05
 - Im Wertmaß EBIT/EV steht der Enterprise Value im Nenner, und das Maß bezieht die Schuldenmenge ein, die zur Erzeugung des operativen Leverage eingesetzt wird.
 - EBIT/EV schlägt in allen untersuchten Regionen außer Japan die einfache Earnings Yield; in Japan liegen beide praktisch gleichauf.
 - In Großbritannien übertrifft EBIT/EV den gleichgewichteten Markt um knapp 13 % p.a. über die Stichprobe.
+- Im Enterprise-Discounted-Cashflow ist der Unternehmenswert der Barwert der Free Cashflows im Prognosezeitraum plus der Fortführungswert. Dieser Ansatz passt für Nichtfinanzfirmen.
+- Der Shareholder Value ist der Unternehmenswert plus nichtoperative Aktiva minus Schulden.
+- Nichtoperative Aktiva, überschüssige Zahlungsmittel, marktgängige Wertpapiere und andere nicht für den täglichen Betrieb nötige Anlagen, werden addiert, weil sie Wert haben und der Cashflow daraus nicht im Free Cashflow steht.
+- Überschüssige Kasse ist der Bestand über dem Bedarf des laufenden Betriebs. Firmen horten Kasse und Wertpapiere mitunter, um einen Brancheneinbruch zu überstehen oder eine große Akquisition vorzubereiten.
+- Microsoft, Berkshire Hathaway, Alphabet und Apple hielten zum Jahresende 2020 jeweils mehr als 100 Milliarden Dollar in Zahlungsmitteln und marktgängigen Wertpapieren. Solche Bestände können einen bedeutenden Teil des Aktienkurses ausmachen.
+- Manche nichtoperativen Aktiva enthalten steuerpflichtige Gewinne, die bei der Bewertung zu berücksichtigen sind. Forschung zeigt, dass Kassenbestände auf die Steuerpolitik reagieren.
+- Der Kassenbedarf des täglichen Betriebs liegt bei stabilen reifen Geschäften bei etwa 1 Prozent des Umsatzes und bei weniger stabilen und jungen Geschäften näher bei 5 bis 10 Prozent des Umsatzes.
+- Für Finanzdienstleister ist der Equity-Discounted-Cashflow passender als der Enterprise-Ansatz, weil sie mit der Passivseite Wert schaffen. Ende 2020 machten Banken, Versicherer und Broker etwa 13 Prozent der Aktien im S&P 500 aus. Der Equity-Ansatz ist dem Enterprise-Ansatz mathematisch äquivalent und direkter.
 
 ## Funktionsweise
 

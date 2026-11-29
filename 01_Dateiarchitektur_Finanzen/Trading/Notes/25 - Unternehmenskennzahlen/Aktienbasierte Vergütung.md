@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Aktienbasierte Vergütung
@@ -57,6 +57,16 @@ aktualisiert: 2026-11-05
 - Anreize scheitern nicht immer. Sie brauchen zwei Schritte, erst mehr Motivation und dann eine Leistung, die daraus folgt. Psychologen belegen Scheitern an beiden Stellen: manchmal reichen sie nicht, die Motivation zu heben, manchmal sind sie so groß, dass man auf die Situation und ihre Folgen fixiert ist statt auf die Aufgabe.
 - Aufgaben, die logische kognitive Reflexion verlangen, leiden besonders, wenn Anreize geboten werden. Die Evidenz spricht dafür, dass die scheinbar am besten auf solche Probleme Vorbereiteten das Ersticken unter Druck am härtesten trifft.
 - Sieht man einen CEO, bei dem 60 Prozent seiner Bezahlung an die Wertentwicklung seines Aktienkurses gebunden sind, oder wird einem selbst ein Leistungsanreiz angeboten, soll man innehalten und an diese Befunde denken.
+- In den 1990er Jahren bestand die aktienbasierte Vergütung vor allem aus Mitarbeiteraktienoptionen, die in der Gewinn- und Verlustrechnung nicht als Aufwand erfasst wurden.
+- Heute besteht die aktienbasierte Vergütung vor allem aus Restricted Stock Units, die als Aufwand erfasst werden. Form der Vergütung und Art der Bilanzierung haben sich beide geändert.
+- Aktienbasierte Vergütung kann zeitliche Unterschiede zwischen der gezahlten Steuer und der ausgewiesenen Steuer erzeugen.
+- Start-ups konkurrieren oft in außergewöhnlich engen Arbeitsmärkten und sind verwundbar, wenn sie aktuellen und künftigen Mitarbeitern keine aktienbasierte Vergütung mit glaubwürdiger Aussicht auf angemessene Renditen bieten können. Ein gedrückter Aktienkurs lässt den Wert dieser Vergütung schnell schrumpfen und bedroht aktuelle Leistung und Aussichten; die Abwärtsspirale setzt sich fort, sobald Investoren die Lage erkennen.
+- Aktienbasierte Vergütung ist zwei Transaktionen in einem: das Unternehmen verkauft Aktien, das ist Finanzierung, und nutzt den Erlös, um Mitarbeiter für ihre Leistung zu bezahlen. Der Aktienkurs wirkt deshalb sowohl auf die finanzielle Lage als auch auf die Fähigkeit, Talente zu gewinnen und zu halten.
+- Rückkäufe am offenen Markt senden das schwächste Signal der Überzeugung des Managements, besonders wenn sie nur die Verwässerung aus aktienbasierter Vergütung ausgleichen sollen.
+- Gut ein Drittel der Rückkäufe der letzten Jahre hat mögliche Verwässerung aus aktienbasierter Vergütung ausgeglichen; die Firmen kaufen so viele Aktien, dass die Zahl ausstehender Aktien konstant bleibt.
+- Diese Begründung hat keine solide finanzielle Grundlage und verletzt die goldene Regel, wenn der Kurs über dem erwarteten Wert liegt oder bessere Investitionen ins Geschäft existieren; solche Rückkäufe können den Wert der verbleibenden Aktionäre ungewollt senken.
+- Rückkäufe am offenen Markt sind bei Weitem am häufigsten, unterliegen rechtlichen Schranken wie einem Limit des Tagesvolumens und sind am flexibelsten, senden aber das schwächste Überzeugungssignal, besonders wenn sie nur die Verwässerung aus aktienbasierter Vergütung ausgleichen.
+- Aktienbasierte Vergütung dominiert die Anreize, viele Vergütungssysteme hängen aber weiter teilweise an Gewinnzielen, und Manager verzichten manchmal auf langfristige Wertschaffung, um das kurzfristige Gewinnspiel zu gewinnen.
 
 ## Funktionsweise
 

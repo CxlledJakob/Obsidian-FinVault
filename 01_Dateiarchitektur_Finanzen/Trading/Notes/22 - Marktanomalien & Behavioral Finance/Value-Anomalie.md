@@ -166,6 +166,11 @@ aktualisiert: 2026-11-29
 - Value und Momentum weisen eine ausgeprägte negative Korrelation auf. Asness, Frazzini, Israel und Moskowitz (2014) argumentieren, Momentum auf Einzelaktien lohne sich selbst bei einer Rendite von null, sofern es mit Value-Aktien kombiniert wird.
 - Die 50/50-Kombination aus AQR Momentum Index und Russell 1000 Value hat von 1980 bis 2013 eine etwas höhere Sharpe Ratio als Value oder Momentum allein, aber kaum oder keinen Vorteil beim Maximum Drawdown.
 - Diese Kombination bleibt hinter absolutem Momentum auf dem Russell 1000 zurück, das höhere Rendite, niedrigere Streuung, kleineren Maximum Drawdown und höhere Sharpe Ratio liefert.
+- Kritiker führen Belege an, dass neben Beta auch Markt-zu-Buchwert, Unternehmensgröße, Profitabilität, Vermögenswachstum und Momentum die erwarteten langfristigen Aktienrenditen mit erklären. Eine Theorie für diese Ergebnisse fehlt nach den Autoren.
+- Berk und van Binsbergen finden 2017, dass Investoren den Diskontsatz dennoch mit dem CAPM berechnen. Die Autoren nutzen das CAPM für die Eigenkapitalkosten, sehen es aber nicht als Kern des Expectations Investing.
+- Nach eintägigen relativen Kursbewegungen von mindestens 10 Prozentpunkten gegenüber dem S&P 500 waren Kaufsignale häufiger bei attraktiver Bewertung und schwachem Momentum.
+- Verkaufssignale waren häufiger, wenn das Momentum positiv war und die Bewertung hohe Erwartungen abbildete.
+- Die Untersuchung umfasst 5.400 Tagesverluste und 6.800 Tagesgewinne dieser Größenordnung über etwa 25 Jahre. Bewertung wurde neben Momentum und Qualität vor der Bewegung gemessen. Die durchschnittlichen Überschussrenditen beziehen sich auf die folgenden 30, 60 und 90 Handelstage.
 
 ## Funktionsweise
 

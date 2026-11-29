@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Holding Period
@@ -104,6 +104,12 @@ aktualisiert: 2026-11-05
 - Die sentimentabhängigen Überschussrenditen gegenüber Cash sind auf die nächsten zwölf Monate gerechnet: rund 13 Prozent bei sehr niedrigem Sentiment und 1,7 Prozent bei sehr hohem.
 - Baker und Wurgler (2006) sortieren die Renditen der nächsten zwölf Monate nach Sentiment und nach Merkmalen wie Größe, Alter, Renditevarianz, Profitabilität und Dividende.
 - Die Information Ratio übersetzt Strategie-Risiko in eine Haltedauer: US-Aktien gegenüber Cash brauchen 14 Jahre für 90 Prozent Sicherheit, billige Länder sechs Jahre und das taktische Modell sieben Jahre, jeweils auf Ex-ante-Basis für die beiden letzten.
+- Die Haltedauer der Anleger ist vom Anlagehorizont des Marktes verschieden. Den Horizont liest man an den Aktienkursen, nicht an den Haltedauern.
+- Anleger machen kurzfristige Wetten auf langfristige Ergebnisse. Auch wer eine Aktie nur Monate oder Tage hält, kann damit auf die langfristigen Aussichten der Firma setzen.
+- Kommentatoren führen relativ kurze Haltedauern als Beleg an, der Markt sei kurzfristig orientiert.
+- Die meisten Firmen brauchen über zehn Jahre wertschaffender Cashflows, um ihren Aktienkurs zu rechtfertigen.
+- Nur etwa 10 bis 15 Prozent des Preises der Aktien im Dow Jones Industrial Average stammen aus den Dividenden der nächsten fünf Jahre.
+- Hochfrequenzhandel und quantitative Fonds sind heute prominenter als in früheren Generationen. Der vermögensgewichtete Umschlag von Publikumsfonds ist seit dem Dotcom-Hoch im Jahr 2000 gesunken.
 
 ## Funktionsweise
 

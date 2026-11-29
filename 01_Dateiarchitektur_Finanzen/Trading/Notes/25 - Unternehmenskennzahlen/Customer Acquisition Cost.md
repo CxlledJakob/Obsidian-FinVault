@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/25 - Unternehmenskennzahlen/25 - Unternehmenskennzahlen|25 - Unternehmenskennzahlen]]"
 weitere_hauptthemen: []
 unterthema: "Wachstum und Qualität"
@@ -10,19 +10,23 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Customer Acquisition Cost
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Der Wert eines Kunden ist die Differenz zwischen dem Barwert der Cashflows, die er während seiner Zugehörigkeit erzeugt, und den Kosten, ihn zu gewinnen. Die Cashflows sind die Umsätze minus alle zugehörigen Kosten.
+- Kundenakquisitionskosten erscheinen häufig als Aufwand in der Gewinn- und Verlustrechnung. Beispiele sind Marketing und kostenlose Testangebote.
+- Für eine ordnungsgemäße kundenbasierte Bewertung braucht es ein Akquisitionsmodell, das zeigt, wie schnell neue Kunden hinzukommen, neben Modellen für Bindung, Kaufhäufigkeit und Kaufbetrag.
+- Erfolgreiche Aggregatoren besitzen die Beziehung zum Nutzer, haben keine oder sehr niedrige Grenzkosten für zusätzliche Nutzer, und die Kosten der Nutzergewinnung sinken durch positives Feedback.
+- Die meisten Unternehmen legen diese Kundendaten nicht in dieser Tiefe offen. Begründete Schätzungen sind oft dennoch möglich.
+- Der Aktienkurs zeigt, welche Kundenkennzahlen man glauben muss, um den geltenden Preis zu rechtfertigen. Die Ökonomie des Kundengeschäfts hängt wesentlich von Branche und strategischer Position ab.
 
 ## Funktionsweise
 

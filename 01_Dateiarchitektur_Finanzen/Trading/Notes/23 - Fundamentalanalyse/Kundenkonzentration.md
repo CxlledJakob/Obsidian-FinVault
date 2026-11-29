@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/23 - Fundamentalanalyse/23 - Fundamentalanalyse|23 - Fundamentalanalyse]]"
 weitere_hauptthemen: []
 unterthema: "Unternehmensrisiken"
@@ -10,19 +10,21 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Kundenkonzentration
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Die Käufermacht ist die Verhandlungsstärke der Abnehmer eines Produkts oder einer Dienstleistung. Sie hängt ab von der Käuferkonzentration, den Wechselkosten, dem Informationsstand, den Ersatzprodukten und der Bedeutung des Angebots für den Käufer.
+- Informierte, große Käufer haben deutlich mehr Hebel gegenüber ihren Lieferanten als uninformierte, zersplitterte Käufer.
+- Verkäufer von Commodity-Gütern an eine konzentrierte Käuferschaft stehen wesentlich schlechter da als Verkäufer differenzierter Produkte an eine diverse Käuferschaft.
+- Lieferanten sind auch dann gut positioniert, wenn die belieferte Branche nur einen relativ kleinen Teil ihres Umsatzes ausmacht oder das Produkt für den Käufer kritisch ist.
 
 ## Funktionsweise
 
@@ -38,6 +40,7 @@ aktualisiert: 2026-10-26
 
 ## Risiken und Grenzen
 
+- Eine Branche, die Preiserhöhungen mächtiger Lieferanten nicht an ihre Kunden weitergeben kann, ist unattraktiv. Ersatzprodukte begrenzen zusätzlich die Preise, die Firmen verlangen können.
 
 ## Beispiele
 

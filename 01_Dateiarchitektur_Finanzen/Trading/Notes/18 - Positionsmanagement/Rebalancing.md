@@ -51,6 +51,10 @@ aktualisiert: 2026-11-29
 - West und Larson (2014) schreiben, Smart Beta verdiene rund 2 Prozent mehr als kapitalisierungsgewichtete Indizes, und das Rebalancing, nicht die Gewichtungsmethode, erzeuge den größten Teil dieser Mehrrendite.
 - Booth und Fama (1992) zeigen allgemein, dass Rebalancing-Gewinne aus Mean Reversion zu jährlichen Gewinnen von 2 Prozent über Benchmark-Portfolios führen.
 - Smart-Beta-Anleger können dieselbe Zusatzrendite daher möglicherweise schon mit einem rebalancierten Aktien-Anleihe- oder Sektorportfolio erzielen.
+- Zinsänderungen beeinflussen Aktienkurse, weil sie die Diskontsätze ändern, und erklären Kursbewegungen oft eher als Revisionen der Leistungserwartungen. Sie treffen alle Aktien, wenn auch in unterschiedlichem Maß.
+- Wer eine starke Meinung zur Richtung der Zinsen hat, soll den Mix aus Aktien, Anleihen und Kasse neu gewichten, statt Zinsprognosen für die Auswahl einzelner Aktien zu nutzen.
+- Sich bei der Einzelaktienauswahl auf Zinsprognosen zu stützen ist ein Verlustspiel, weil Zinsverschiebungen alle Aktien treffen, wenn auch in unterschiedlichem Maß.
+- Oft erklären Änderungen der Zinsen und nicht Revisionen der Leistungserwartungen die Aktienkursbewegungen.
 
 ## Funktionsweise
 
@@ -79,6 +83,7 @@ aktualisiert: 2026-11-29
 - Die Kurs-Gewinn-Dezile des MSCI-World-Tests von 1980 bis 2005 werden jährlich zu Jahresbeginn neu gebildet und ein Jahr gehalten. Die Kosten dieser Rechnung werden ignoriert und wegen des jährlichen Rebalancings als niedrig eingeschätzt.
 - Regelbasiertes Momentum kauft die stärksten 10 bis 30 Prozent über 6 bis 12 Monate, hält 1 bis 3 Monate und bewertet das Portfolio dann neu und rebalanciert es.
 - DWA bewertet und rebalanciert seine Momentum-Portfolios vierteljährlich, AQR gewöhnlich vierteljährlich, der iShares-ETF auf den MSCI USA Momentum Index halbjährlich bei Gewichtung nach Volatilität.
+- Wer eine klare Meinung zur Richtung der Zinsen hat, soll die Mischung aus Aktien, Anleihen und Cash neu gewichten. Zinsprognosen für die Auswahl einzelner Aktien sind ein Verlustspiel.
 
 ## Risiken und Grenzen
 

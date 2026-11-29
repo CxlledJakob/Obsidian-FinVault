@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/23 - Fundamentalanalyse/23 - Fundamentalanalyse|23 - Fundamentalanalyse]]"
 weitere_hauptthemen: []
 unterthema: "Geschäftsqualität"
@@ -10,19 +10,52 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Preissetzungsmacht
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Wettbewerbsvorteile umfassen die Fähigkeit, ein Gut oder eine Dienstleistung billiger herzustellen als die Konkurrenz, und die Fähigkeit, es mit einem Aufschlag auf den Marktdurchschnitt zu bepreisen.
 
 ## Kernaussagen
 
+- Die ewige Rente mit teilweiser Inflation unterstellt, dass die Firma einen Teil ihrer Preissetzungsmacht behält und den Fortführungswert mit einer Rate über null und unter der vollen Inflation wachsen lässt.
+- Ob die Kaufkraft erhalten bleibt, hängt davon ab, ob die Firma Güter oder Leistungen im Gleichschritt mit der Inflation bepreisen kann.
+- Firmen in stabilen Branchen mit niedriger Preiselastizität der Nachfrage können mit der Inflation am ehesten Schritt halten. Die Preiselastizität misst, wie stark die Nachfrage auf Preisänderungen reagiert. Bei niedriger Elastizität bleibt die Nachfrage stabil, auch wenn die Preise steigen.
+- Die Variable p ist der Anteil der Inflation, den die Firma auf Dauer weitergeben kann. Bei halber Weitergabe, 8 Prozent Kapitalkosten, 2 Prozent Inflation und 1,00 Dollar NOPAT beträgt der Fortführungswert 14,43 Dollar, gegen 17,00 Dollar bei voller Inflation und 12,50 Dollar ohne Inflationsausgleich.
+- Ob historische Sachinvestitionsquoten die Erwartungen beurteilen helfen, hängt auch davon ab, ob die Firma höhere Sachanlagekosten durch höhere Verkaufspreise oder durch effizientere Nutzung der Anlagen ausgleichen kann.
+- Der seltene Fall, Preise nicht nur mit der Inflation, sondern darüber hinaus zu steigern und damit zusätzlich zu wachsen, erzeugt einen höheren Fortführungswert und soll sehr sparsam genutzt werden.
+- Änderungen der Verkaufspreise und des Absatzmix wirken zugleich auf die Umsatzwachstumsrate und die operative Gewinnmarge.
+- Eine Preisänderung heißt, dass dieselbe Einheit zu einem anderen Preis verkauft wird. Die Kosten müssen zusammen mit der Preisänderung betrachtet werden, sonst ist die Wirkung auf die operative Gewinnmarge nicht zu beurteilen.
+- Ob die operative Gewinnmarge bei einem Mixwechsel steigt oder fällt, hängt davon ab, wie sich die Verteilung von hoch- und niedermargigen Produkten ändert.
+- Die Fähigkeit, Preise auf Dauer mit einem Teil der Inflation anzuheben, geht als Variable p in die Fortführung mit teilweiser Inflation ein. Kann die Firma nur die halbe Inflationsrate durchsetzen, ist p gleich 0,5.
+- Ein Unternehmen kann Kosteneinsparungen über niedrigere Preise an die Kunden weitergeben, um das Stückwachstum zu beschleunigen. Der Preisnachlass kann den Margenvorteil der Ersparnis aufheben und zählt trotzdem wegen seiner Wirkung auf das Umsatzwachstum.
+- Preis- und Mixänderungen sind Schlüsselfragen sowohl für die Umsatzwachstumsrate als auch für die operative Gewinnmarge.
+- Ersatzprodukte begrenzen die Preise, die Firmen verlangen können, und setzen damit eine Obergrenze für die möglichen Renditen. Eine Substitutionsdrohung besteht, wenn die eigenen Preise nicht wettbewerbsfähig sind und vergleichbare Produkte verfügbar sind.
+- Die Käufermacht hängt von Käuferkonzentration, Wechselkosten, Informationsstand, Ersatzprodukten und der Bedeutung des Angebots für den Käufer ab. Informierte, große Käufer haben deutlich mehr Hebel als uninformierte, zersplitterte Käufer.
+- Lieferantenmacht ist der Hebel bei Preis, Qualität und Service. Eine Branche, die Preiserhöhungen mächtiger Lieferanten nicht weitergeben kann, ist unattraktiv.
+- Wo wenig Produktdifferenzierung besteht, entsteht häufig intensive Rivalität über Preis und Service. Rivalität läuft auch über Service, Garantien, Neueinführungen und Werbung. Intensive Rivalität kann eine Branche für alle Teilnehmer unattraktiv machen.
+- Branchen, die ihre Produkte kooperativ bepreisen, erzielen höhere Branchengewinne als Branchen, die über den Preis konkurrieren. Kooperation, die im Geschäft nicht explizit sein darf, koordiniert Preis und Kapazität grob. Schummeln heißt, den Preis zu senken oder Kapazität zu erweitern, während andere es nicht tun, um den eigenen Anteil am Branchengewinn zu erhöhen. Viel Kooperation bedeutet geringe Rivalität und attraktive Renditen.
+- Differenzierung heißt die Fähigkeit, einen höheren relativen Preis zu verlangen und bei den Kosten wettbewerbsfähig zu bleiben. Kostenführerschaft heißt, zu niedrigeren relativen Kosten zu produzieren und trotzdem einen ausreichenden Preis zu erzielen.
+- Hat eine Branche Überkapazität, vergrößert ein Einsteiger diese Kapazität und führt damit zu niedrigeren Preisen.
+- Glaubhafte Zusagen, die niedrigsten Preise der Branche zu halten, gehören neben einzigartigem Rohstoffzugang und langfristigen Kundenverträgen zu den Vorabbindungsverträgen, mit denen Etablierte den Eintritt erschweren.
+- Domino’s steht im Wertsegment. Die effiziente Supply Chain hält Preise und Kosten niedrig, sodass diese Kraft das Unternehmen nicht herausgefordert hat; das stützen zusätzlich gesunde Franchise-Gewinne.
+- Preiswettbewerb ist ein klassisches Signal der Rivalität. Wettbewerber können die Preise von Domino’s kaum unterbieten, weil das Unternehmen bereits im Wertsegment positioniert ist und niedrige Kosten hat.
+- Domino’s hat Umsatzsteigerungen vor allem über eine höhere Bestellzahl getrieben, einen Proxy für die Menge, und nur begrenztes Bonwachstum gesehen, das Preis und Mix abbildet. Der Rest der Quick-Serve-Pizza-Branche ist in den jüngeren Jahren allein über das Bonwachstum gewachsen.
+- Domino’s gibt Einsparungen lieber weiter, als auf Konzernebene mehr zu verdienen. Skaleneffekte in der Supply Chain halten die Kosten der Franchisenehmer niedrig, die sie an die Verbraucher weitergeben können.
+- Lieferaggregatoren wie DoorDash und Uber Eats waren in den frühen Jahren mit erheblichem Kapital unterlegt und haben aggressiv geworben und rabattiert.
+- Firmen, die den Kunden einen höher wahrgenommenen Wert bieten als die Konkurrenz, etwa Apple oder Gucci, können Premiumpreise verlangen und den Umsatz schneller steigern als die Kosten und so die operative Gewinnmarge heben.
+- Manche physischen und Dienstleistungsfirmen treiben Umsatzwachstum und operative Marge, indem sie die Verkaufspreise erhöhen, den Produktmix verbessern oder beides tun.
+- Nur wenige Firmen haben langfristig Shareholder Value allein durch höhere Preise oder einen besseren Mix geschaffen; als kurzfristige Quelle von Erwartungsrevisionen können diese Faktoren trotzdem zählen.
+- Manche Marktführer geben Skalenvorteile über niedrigere Preise an die Kunden weiter, um Umsatz und Marktanteil zu steigern.
+- Wettbewerb reduziert die Vorteile von Kostenersparnissen, einschließlich Skaleneffekten, durch niedrigere Verkaufspreise und andere Vorteile für die Kunden.
+- Im Retail Banking schlagen die gesunkenen Transaktionskosten schnell auf die Preise durch, weil Geldautomaten und Mobile Banking den meisten großen Instituten offenstehen.
+- Diese Vorteile können sich durch staatliche Eingriffe verschieben, in Form von Subventionen, Zöllen, Quoten und Regulierung; ein Zoll ist eine Steuer auf eine bestimmte Einfuhr.
+- Anfang Dezember 2019 kündigten die USA höhere Zölle auf Stahl- und Aluminiumimporte aus Brasilien und Argentinien an; das überraschte den Markt und führte zu scharfen Kursgewinnen der US-Stahlproduzenten.
+- Die Niederlage von Proposition 22 in Kalifornien im November 2020 hätte Rideshare- und Lieferfirmen gezwungen, Fahrer als Arbeitnehmer anzustellen, was deutlich teurer ist als der Status als unabhängige Auftragnehmer; mit der Annahme der Vorlage stiegen die Aktien großer Anbieter, darunter Uber und Lyft, scharf.
 
 ## Funktionsweise
 
@@ -41,6 +74,8 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Goodyear steigerte den operativen Gewinn von 2011 bis 2015 um fast 50 Prozent und die operative Gewinnmarge um 6 Prozentpunkte, obwohl der Umsatz 28 Prozent und das Stückvolumen 8 Prozent niedriger lag. Der Mix verschob sich von margenschwachen Standardreifen zu margenstarken Premiumreifen.
+- Anfang 2014 senkte Didi Dache, kontrolliert von Alibaba, die Tarife und führte Subventionen ein. Kuadi Dache, an dem Tencent beteiligt war, zog sofort nach. Die Branchengewinne brachen ein. In weniger als sechs Monaten gaben die Firmen 325 Millionen Dollar aus. Im Juni 2014 ließen sie nach, bei ähnlichen Marktanteilen wie zuvor, und fusionierten 2015.
 
 ## Unterschiedliche Quellenpositionen
 

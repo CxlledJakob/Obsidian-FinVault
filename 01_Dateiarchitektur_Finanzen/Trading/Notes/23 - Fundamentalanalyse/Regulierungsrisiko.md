@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-11-29
 ---
 
 # Regulierungsrisiko
@@ -23,6 +23,34 @@ aktualisiert: 2026-11-01
 
 - Ein Regimewechsel der Marktstruktur durch staatliche Regulierung oder makroökonomische Änderungen kann dazu führen, dass der Live-Handel vom Backtest abweicht, ohne dass beim Backtest ein Fallstrick begangen wurde.
 - Deshalb bleibt auch bei einer algorithmischen Strategie zu beurteilen, ob die Modelle unter der neuen Regulierung noch gültig sind.
+- Externe Kräfte, darunter Zölle, Subventionen und Regulierung, können die Branchenrentabilität beeinflussen. Regulatorische Verschiebungen gehören zu den Marktmerkmalen einer Branchenanalyse.
+- Staatliche Regulierung gehört zu den Eintrittsbarrieren, neben Kapitalbedarf, Marken und Kundentreue, Vertriebszugang, Skaleneffekten und Wechselkosten.
+- Lizenzen sind teuer und halten deshalb vom Eintritt ab. Patente schrecken vom Eintritt ab, indem sie das Geschäft des Etablierten für eine bestimmte Frist schützen.
+- Geopolitische Risiken und Arbeitsbeziehungen gehören zu den weiteren Faktoren, die die Rentabilität beeinflussen können.
+- Subventionen, Zölle, Quoten und Regulierung sind in die Unternehmenslandschaft eingebaut; das Code of Federal Regulations der USA hat mehr als 180.000 Seiten, und Änderungen solcher Eingriffe können Erwartungen neu formen.
+- Staatliche Eingriffe sind ähnlich wie makroökonomische Schocks schwer vorherzusagen, Anleger können sie aber in die Erwartungsanalyse einbeziehen.
+- Regulierung einer Branche kann den größeren Incumbents nützen, weil die Kosten der Einhaltung eine Eintrittsbarriere sind.
+- Änderungen staatlicher Eingriffe können Erwartungen neu formen. Die Regulierung in den USA umfasst mehr als 180.000 Seiten.
+- Man muss auf makroökonomische Schocks und andere externe Änderungen vorbereitet sein, darunter Subventionen, Zölle, Quoten und Regulierung. Die Expectations-Infrastruktur kann diese Analyse leiten.
+- Zölle sind eine Steuer auf eine bestimmte Einfuhr.
+- Von 2017 bis 2020 drohten die USA mit Zöllen oder verhängten sie auf Waren aus China, Kanada, Mexiko, Brasilien und Frankreich. In vielen Fällen antwortete das Zielland mit eigenen Zöllen und dämpfte den Handel.
+- Anfang Dezember 2019 kündigten die USA höhere Zölle auf Stahl- und Aluminiumimporte aus Brasilien und Argentinien an. Das überraschte den Markt und führte zu scharfen Kursgewinnen der US-Stahlproduzenten.
+- Im November 2020 stimmte Kalifornien über Proposition 22 ab. Eine Annahme erlaubte Fahrdienst- und Lieferunternehmen, ihre Fahrer weiter als unabhängige Auftragnehmer zu führen. Eine Ablehnung hätte bedeutet, die Fahrer als Arbeitnehmer anzustellen, was deutlich teurer ist.
+- Auftragnehmer haben deutlich mehr Flexibilität als Arbeitnehmer, auch bei der Wahl des Unternehmens und der Arbeitsstunden.
+- Die Aktien großer Fahrdienst- und Lieferunternehmen, darunter Uber und Lyft, stiegen scharf, als Proposition 22 angenommen wurde.
+- Regulierung einer Branche kann den größeren Etablierten nützen, weil die Kosten der Befolgung eine Eintrittsbarriere sind.
+- Die Datenschutz-Grundverordnung der EU war ab Mai 2018 durchsetzbar. Die Befolgungskosten für EU- und US-Unternehmen werden auf über 280 Milliarden Dollar geschätzt.
+- Die Verordnung sollte die Macht von Technologiekonzernen wie Alphabet, der Mutter von Google, begrenzen. Vielen kleineren Unternehmen fehlten die Ressourcen, und Google gewann Marktanteil auf Kosten der Wettbewerber.
+- Staatliche Eingriffe sind ähnlich wie makroökonomische Schocks schwer vorherzusagen. Anleger können sie in der Szenarioanalyse prüfen und die mögliche Wirkung auf den Shareholder Value mit der Expectations-Infrastruktur beziffern.
+- Nach dem Tax Cuts and Jobs Act von 2017 ist der Zinsabzug für Unternehmen mit mindestens 25 Millionen Dollar Umsatz bis 2021 auf 30 Prozent des EBITDA begrenzt. Nach den Zahlen von 2017 trifft das etwa 15 Prozent des Russell 3000, ohne Finanzdienstleister und Immobilien.
+- Ab 2022 ist der Zinsabzug auf 30 Prozent des EBIT gedeckelt. Nach den Zahlen von 2017 trifft das etwa 20 Prozent des Russell 3000, wiederum ohne Finanzdienstleister und Immobilien.
+- Manche Investitionen mit niedriger Rendite, etwa Umweltauflagen, sind reguliert und deshalb unvermeidbar.
+- 1982 erließ die Securities and Exchange Commission Rule 10b-18, einen Safe Harbor für Aktienrückkäufe am offenen Markt, sofern die Unternehmen die vorgegebenen Regeln einhielten.
+- Vor 1982 liefen Unternehmen, die eigene Aktien zurückkauften, Gefahr, wegen Kursmanipulation belangt zu werden.
+- Die Safe-Harbor-Regeln wurden im Lauf der Zeit angepasst, um Veränderungen des Marktes zu berücksichtigen.
+- Die steuerlichen Aussagen beziehen sich auf die USA. Andere Länder haben andere Steuersätze und andere steuerliche Regeln.
+- Der Tax Cuts and Jobs Act von 2017 deckelt bei Unternehmen mit mindestens 25 Millionen Dollar Umsatz den steuerlichen Zinsabzug bis 2021 auf 30 Prozent des EBITDA und ab 2022 auf 30 Prozent des EBIT.
+- Nach den Zahlen für 2017 betrifft die Grenze bis 2021 etwa 15 Prozent und die Grenze ab 2022 etwa 20 Prozent des Russell 3000, jeweils ohne Finanzdienstleister und ohne Immobilien.
 
 ## Funktionsweise
 
@@ -41,6 +69,12 @@ aktualisiert: 2026-11-01
 
 ## Beispiele
 
+- Die Aktien US-amerikanischer Stahlproduzenten stiegen im Dezember 2019, als die USA die Zölle auf Stahl- und Aluminiumimporte aus Brasilien und Argentinien wieder einführten und damit das Angebot verknappten.
+- Auf der Branchenkarte der US-Fluggesellschaften steht der Staat mit Regulierung und vorgeschriebenen Diensten, etwa Sicherheit und Flugsicherung.
+- Von 2017 bis 2020 drohten die USA mit Zöllen oder verhängten sie auf Waren aus China, Kanada, Mexiko, Brasilien und Frankreich, und das betroffene Land antwortete oft mit eigenen Zöllen, was den Handel bremste; Anfang Dezember 2019 überraschten höhere US-Zölle auf Stahl und Aluminium aus Brasilien und Argentinien den Markt und ließen die Kurse der US-Stahlproduzenten scharf steigen.
+- Proposition 22 in Kalifornien, November 2020, erlaubte bei Annahme, dass Rideshare- und Lieferfirmen ihre Fahrer weiter als unabhängige Auftragnehmer führen; eine Niederlage hätte die Anstellung als Arbeitnehmer bedeutet, was deutlich teurer ist, und die Aktien von Uber und Lyft stiegen scharf, als die Vorlage durchkam.
+- Die Datenschutzverordnung der Europäischen Union, GDPR, war ab Mai 2018 durchsetzbar; die Compliance-Kosten für Firmen in der EU und den USA werden auf über 280 Milliarden Dollar geschätzt, die Regel sollte die Macht von Technologiekonzernen wie Alphabet, der Mutter von Google, begrenzen, viele kleinere Firmen konnten die Anforderungen aber nicht erfüllen, und Google gewann Marktanteil auf Kosten der Wettbewerber.
+- Honeywell hatte Ende 2000 einen Verkauf an General Electric zu 55 Dollar je Aktie vereinbart; der Deal platzte im Juli 2001 aus regulatorischen Gründen, und zusammen mit der Rezession stand die Aktie bei 35 Dollar, als David Cote im Februar 2002 übernahm.
 
 ## Unterschiedliche Quellenpositionen
 

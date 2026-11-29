@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/23 - Fundamentalanalyse/23 - Fundamentalanalyse|23 - Fundamentalanalyse]]"
 weitere_hauptthemen: []
 unterthema: "Unternehmensrisiken"
@@ -10,19 +10,28 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Lieferantenkonzentration
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Die Lieferantenmacht ist der Hebel eines Lieferanten gegenüber seinen Kunden bei Preis, Qualität und Service.
+- Lieferanten sind gut positioniert, wenn sie konzentrierter sind als die Branche, an die sie verkaufen, wenn sie nicht durch Ersatzprodukte bedrängt werden oder wenn ihre Produkte erhebliche Wechselkosten haben.
+- Sie sind auch gut positioniert, wenn die belieferte Branche nur einen relativ kleinen Anteil ihres Umsatzes ausmacht oder das Produkt für den Käufer kritisch ist.
+- Eine Branche, die Preiserhöhungen mächtiger Lieferanten nicht an ihre eigenen Kunden weitergeben kann, ist unattraktiv.
+- Verkäufer von Commodity-Gütern an eine konzentrierte Zahl von Käufern stehen wesentlich schlechter da als Verkäufer differenzierter Produkte an eine diverse Käuferschaft.
+- Lieferantenmacht ist für Domino’s keine wesentliche Sorge. Die größten Rohstoffkosten sind Käse, Fleisch, Kartons, Weizen, Gemüse und Soße.
+- Domino’s hat langfristige Verträge über diese Inputs und glaubt, ohne wesentliche nachteilige Wirkung auf das Geschäft auf Drittlieferanten ausweichen zu können.
+- Größe und Dichte erlauben wettbewerbsfähige Bezahlung von Zubereitern und Fahrern. Arbeits- und Lebensmittelkosten machen 50 bis 60 Prozent des Umsatzes der von Domino’s selbst betriebenen Filialen aus.
+- Kleinere Betreiber stützen sich in der Regel auf Lebensmitteldistributeure, die weniger auf die Restaurants ausgerichtet und weniger auf die Speisekarte der einzelnen Filiale zugeschnitten sind.
+- Das Supply-Chain-Geschäft versorgt die meisten nordamerikanischen Filialen mit Inputs gleichbleibender Qualität zu wettbewerbsfähigen Preisen infolge der Größe und ist nicht als Profitcenter gedacht, sondern soll attraktive Franchise-Ökonomie ermöglichen.
+- Mit Franchisenehmern, die den Supply-Chain-Dienst ausschließlich nutzen, bestehen Gewinnbeteiligungen; das verschafft ihnen eine wichtige Gewinnquelle und richtet ihre Interessen an denen der Mutter aus.
 
 ## Funktionsweise
 

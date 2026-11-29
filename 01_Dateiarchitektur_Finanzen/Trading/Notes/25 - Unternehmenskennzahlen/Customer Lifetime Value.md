@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/25 - Unternehmenskennzahlen/25 - Unternehmenskennzahlen|25 - Unternehmenskennzahlen]]"
 weitere_hauptthemen: []
 unterthema: "Wachstum und Qualität"
@@ -10,19 +10,25 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Customer Lifetime Value
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Der Wert eines Kunden ist der Barwert der Cashflows während seiner Zugehörigkeit abzüglich der Kosten, ihn zu gewinnen. Die Cashflows sind die Umsätze minus alle zugehörigen Kosten.
 
 ## Kernaussagen
 
+- Das Konzept des Customer Lifetime Value gibt es seit Jahrzehnten. Der Hauptbeitrag der kundenbasierten Unternehmensbewertung von McCarthy und Fader ist eine treffende Prognose des Umsatzwachstums. Das Umsatzwachstum ist häufig der wichtigste Werttreiber.
+- Die Kundenbindung wird üblicherweise als Churn ausgedrückt, der Prozentsatz der Kunden, die ein Produkt oder eine Dienstleistung in einem bestimmten Zeitraum nicht mehr nutzen.
+- Eine ordnungsgemäße Analyse braucht vier Modelle: ein Akquisitionsmodell für das Tempo neuer Kunden, ein Bindungsmodell dafür, wie lange sie aktive Käufer bleiben, ein Kaufmodell für die Häufigkeit und ein Modell dafür, wie viel sie je Transaktion kaufen.
+- Aus diesen Modellen entstehen Umsatzprognosen. Nach Abzug der relevanten Kosten ist der Free Cashflow definiert. Das Bewertungsmodell ist ein traditionelles Discounted Cashflow.
+- Für Expectations Investing ist der Ansatz noch wirksamer als eine reine Unternehmensbewertung. Der Aktienkurs zeigt, welche Kundenkennzahlen den geltenden Preis rechtfertigen.
+- Die Ökonomie von Kundengeschäften hängt wesentlich von der Branche ab, in der die Firma konkurriert, und von ihrer strategischen Position.
+- Die meisten Firmen weisen diese Tiefe nicht aus. Begründete Schätzungen sind oft dennoch möglich.
 
 ## Funktionsweise
 

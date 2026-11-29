@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Verschuldungsgrad
@@ -37,11 +37,18 @@ aktualisiert: 2026-11-05
 - Optionsvergütete Manager können die Volatilität des Eigenkapitals erhöhen, indem sie riskantere Projekte übernehmen oder den Verschuldungsgrad der Firma steigern.
 - Höherer Leverage ist die Risikosteigerung auf der Passivseite; Abbildung 43.7 zeigt für den S&P 500 über die Optionsvergütung der 1990er einen Trend zu höherem Leverage, gemessen als Schulden zum Gesamtkapital und als Debt-to-Equity.
 - Abbildung 43.8 zeigt das Verhältnis der nichtfinanziellen Schulden zu den Gewinnen der Gesamtwirtschaft.
+- Firmen nutzen Aktienrückkäufe manchmal, um den finanziellen Leverage zu erhöhen, was Anleger oft günstig lesen, weil es Zuversicht in künftige Cashflows nahelegt.
+- Höhere vertraglich geschuldete Zinszahlungen begrenzen die Möglichkeit, überschüssiges Cash unter den Kapitalkosten zu reinvestieren, und können so Agency-Kosten senken, also die Fehlausrichtung von Management und Aktionären.
+- Einer Firma kann Cash oder Schuldenkapazität für eine Barofferte fehlen; dann kann das Management trotzdem glauben, die Übernahme schaffe Wert, trotz der zusätzlichen Kosten, unterbewertete Aktien auszugeben.
 
 ## Funktionsweise
 
 - EBIT wird verwendet, um Firmen mit unterschiedlicher Verschuldung und unterschiedlichen Steuersätzen vergleichbar zu machen.
 - EBIT/EV berücksichtigt die Schulden, mit denen die Firma ihre Gewinne erzeugt, und ersetzt damit das einfache umgedrehte Kurs-Gewinn-Verhältnis.
+- Im Barangebot tragen die Käuferaktionäre Synergierisiko und Mehrertrag allein, im Aktientausch werden beide geteilt; der SVAR des Beispiels fällt dadurch von 24 Prozent bei Barzahlung auf 13,3 Prozent bei Aktien.
+- Aktienrückkäufe sind für unterleveragte Firmen ein wirksamer Weg, das Verhältnis von Schulden zu Eigenkapital zu erhöhen, und eine deutliche Änderung der Kapitalstruktur kann den Shareholder Value beeinflussen.
+- Angemessenes Leverage balanciert den Steuerschild der Zinsen mit dem Risiko finanzieller Notlage; bei profitablen Firmen sind Zinsen abzugsfähig, und bei einer als dauerhaft plausiblen Strukturänderung ist der Wert des Steuerschilds der Zinsaufwand mal Grenzsteuersatz, geteilt durch die Vorsteuerkosten des Fremdkapitals.
+- Rückkäufe, die den Leverage erhöhen, können den Shareholder Value legitim und in der Regel einmalig steigern; notiert die Firma über dem erwarteten Wert, gibt es zur Erhöhung des Leverage wahrscheinlich billigere Wege als den Rückkauf.
 
 ## Voraussetzungen
 
@@ -54,6 +61,8 @@ aktualisiert: 2026-11-05
 
 ## Risiken und Grenzen
 
+- Zu viel Leverage kann dazu führen, dass die Firma ihren vertraglichen Verpflichtungen nicht nachkommt; finanzielle Notlage umfasst direkte Kosten wie rechtliche und administrative Insolvenzkosten und indirekte Kosten wie den Verlust von Kunden und Lieferanten.
+- In der Fieberphase der Pandemie, 24. Februar bis 20. März 2020, hatten Aktien hoch verschuldeter Firmen schlechtere Renditen als die niedrig verschuldeter; Hotels und Fluggesellschaften mit hohen Fixkosten haben tendenziell auch überdurchschnittlichen finanziellen Leverage und standen vor existenziellen Drohungen, Firmen mit hohen Cashbeständen schnitten gut ab.
 
 ## Beispiele
 

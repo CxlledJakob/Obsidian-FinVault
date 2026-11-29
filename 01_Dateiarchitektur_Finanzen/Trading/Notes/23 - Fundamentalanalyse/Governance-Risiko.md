@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Governance-Risiko
@@ -76,6 +76,13 @@ aktualisiert: 2026-11-05
 - Die schiefe Ebene der Bilanzierung: Legt man einem Prüfer plötzlich ernsthaft fragwürdige Änderungen vor, lehnt er eher ab. Hat er einmal ein Element gedehnt, weil die Beziehung lang ist und er der Firma vertraut, fällt im nächsten Quartal das Nein zur nächsten Ausweitung schwerer. Einmal auf dieser Ebene, kommt man schwer herunter.
 - Unterlassungen werden leichter gerechtfertigt als vorsätzliche Lügen. Wer einen Wagen mit defektem Anlasser verkauft und schweigt, schiebt die Last mit caveat emptor auf den Käufer, und die moralische Verantwortung des Verkäufers verblasst.
 - Formale Ethikschulung dürfte unethische Verzerrung kaum hochwirksam senken, wenn sie weitgehend von unbewussten Prozessen getrieben wird.
+- Agency-Kosten sind die Fehlausrichtung der Interessen von Management und Aktionären; vertraglich geschuldete Zinsen aus höherem Leverage begrenzen die Fähigkeit, überschüssiges Cash unter den Kapitalkosten zu reinvestieren, und können diese Agency-Kosten senken.
+- Im Barangebot tragen die Käuferaktionäre das gesamte Synergierisiko und den gesamten Mehrertrag, im Aktientausch teilen Käufer und Verkäufer beides; ein zuversichtlicher Käufer, der die eigenen Aktien für unterbewertet hält, sollte bar zahlen, damit die eigenen Aktionäre keine Fusionsgewinne abgeben und nicht durch die Ausgabe unterbewerteter Aktien bestraft werden.
+- Aktien als Zahlungsmittel sind zu erwarten, wenn das Management zweifelt, ob die nötigen Synergien erreicht werden, denn der Aktientausch mindert die Verluste der Käuferaktionäre durch Verwässerung ihres Anteils.
+- Forschung findet durchgängig, dass der Markt die Ausgabe von Aktien als Zeichen liest, das Management halte die Aktie für überbewertet; ironischerweise geben dieselben Chefs, die den Kurs öffentlich als zu niedrig bezeichnen, große Mengen Aktien zu diesem Kurs aus, um Übernahmen zu bezahlen, und der Markt reagiert auf Bardeals günstiger als auf Aktiendeals.
+- Bar oder Aktie ist kein klares Signal der Aussichten: der Firma kann Cash oder Schuldenkapazität fehlen, der Verkäufer kann Aktien aus Steuergründen vorziehen, oder das Management kann den Deal trotz der Kosten unterbewerteter Aktien für wertschaffend halten.
+- Ein Rückkaufsignal ist negativ, wenn das Management keine wertschaffenden Projekte mehr hat oder Aktien zurückkauft, um Gewinn-je-Aktie- oder Eigenkapitalrenditeziele zu treffen, die unzuverlässig mit Wert verbunden sind und oft operative Schwächen durch Financial Engineering überdecken.
+- Fertigstellungsquoten angekündigter Rückkäufe liegen in den USA typischerweise über 75 Prozent und außerhalb der USA deutlich darunter; ein Programm nicht auszuführen ist sinnvoll, wenn sich danach attraktive interne Investitionen zeigen, Firmen können mit einer Ankündigung aber auch ein billiges Signal suchen, ohne voll durchzuziehen, und Ankündigung ist nicht Vollzug.
 
 ## Funktionsweise
 
@@ -91,6 +98,8 @@ aktualisiert: 2026-11-05
 
 ## Risiken und Grenzen
 
+- Wer Aktien einer mit Aktien bezahlten Zielgesellschaft hält, wird Partner des fusionierten Unternehmens und trägt die Synergien mit; bleiben sie aus oder enttäuscht die Entwicklung nach dem Closing, kann ein erheblicher Teil der angebotenen Prämie verloren gehen, und der angekündigte Tauschwert ist nicht der Wert, der vor oder nach dem Closing realisiert wird.
+- Früher Verkauf begrenzt das Engagement, die Aktien der Zielgesellschaft notieren vor dem Closing aber in der Regel unter dem Angebotspreis, weil der Deal scheitern kann; wer bis nach dem Closing wartet, weiß heute nicht, was die Aktien später wert sind.
 
 ## Beispiele
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Gewinn je Aktie
@@ -72,6 +72,40 @@ aktualisiert: 2026-11-05
 - Die zwei häufigsten Gründe, die Erwartungen zu treffen, waren, Glaubwürdigkeit am Kapitalmarkt aufzubauen und den Aktienkurs zu halten oder zu steigern.
 - Glatte Gewinnpfade werden bevorzugt, weil Anleger sie als weniger riskant wahrnehmen und weil Analysten und Anleger die künftigen Gewinne dann leichter prognostizieren können.
 - Unternehmensleiter sind auf kurzfristige Gewinnmeldungen fixiert, motiviert durch ihre Überladung mit Aktienoptionen, und opfern dafür langfristigen Wert.
+- Der Anstieg immaterieller Investitionen hat den Gewinn je Aktie zu einem noch weniger nützlichen Maß der Unternehmensleistung gemacht, als er es früher war.
+- Die traditionelle Analyse mit ihrem Fokus auf kurzfristige Gewinne und Kurs-Gewinn-Verhältnisse jagt den falschen Erwartungen hinterher.
+- Kurzfristige Gewinne sind ein schlechter Stellvertreter dafür, wie der Markt Aktien bewertet, und deshalb wenig hilfreich, um Markterwartungen zu messen.
+- Growth-Manager suchen gut geführte Firmen mit schnellem Gewinnwachstum zu vertretbaren Kurs-Gewinn-Verhältnissen.
+- Die These, der Gewinn je Aktie bestimme den Wert, trägt nicht. Gewinne sagen wenig über den Wert.
+- Aufwärtsrevisionen der Gewinne heben den Aktienkurs nicht notwendig, weil Gewinn und langfristiger Cashflow sich tief unterscheiden und der Gewinn ein schlechter Stellvertreter der Erwartungen ist.
+- Der Gewinn enthält keine Kapitalkosten und ignoriert Opportunitätskosten und den Zeitwert des Geldes.
+- Der Gewinn lässt die zusätzlichen Investitionen in Working Capital und Anlagekapital aus, die das Wachstum tragen.
+- Firmen können den Gewinn mit alternativen, gleichermaßen zulässigen Methoden berechnen. Die Standards lassen Spielraum bei Umsatzrealisation, Abschreibung und Vorratsbewertung.
+- Gewinne können steigen, ohne dass zum oder über dem Kapitalkostensatz investiert wird. Höhere Gewinne sind dann kein höherer Wert.
+- Eine Befragung von Finanzvorständen zur Berichterstattung wird mit dem Satz zusammengefasst, Earnings seien König.
+- Shake Shack wies 2019 einen Nettogewinn von 24,1 Millionen Dollar aus und einen Cashflow von minus 16,7 Millionen Dollar.
+- Wer das Spiel der kurzfristigen Gewinnerwartungen spielt, verliert wahrscheinlich, weil kurzfristige Gewinne nicht abbilden, wie der Markt Aktien bepreist.
+- Breite Berichterstattung und häufige Kursreaktionen auf Gewinnmeldungen können den Eindruck erwecken, ausgewiesene Gewinne bestimmten die Kurse stark oder ganz.
+- Quartalsgewinne und die Guidance dienen als Signal, die langfristigen Cashflow-Erwartungen zu revidieren, wenn das angebracht ist. Enttäuschende Gewinne oder Guidance senken den Kurs, wenn der Markt sie als langfristigen Abschwung liest.
+- Umsatzrealisation und das Matching der Aufwendungen zum Umsatz bestimmen den Gewinn. Das Matching ist im Konzept klar und in der Umsetzung willkürlich.
+- Wie ein Geschäftsvorfall verbucht wird, ändert weder den Vorfall noch seine Wirkung auf den Shareholder Value.
+- Geldmanager, die veraltete Werkzeuge nutzen, riskieren schwache Ergebnisse und den Verlust von Mandaten. Der Gewinn je Aktie ist noch weniger relevant, seit die immateriellen Investitionen die materiellen übersteigen.
+- Traditionelle Maßstäbe wie Gewinn je Aktie und Kurs-Gewinn-Multiples erklären Marktwerte weniger gut als früher. Ein großer Grund ist, dass die Unternehmensausgaben für immaterielle Investitionen, die in den 1970er-Jahren grob halb so hoch waren wie die für materielle Investitionen, heute mehr als doppelt so hoch sind wie die materiellen.
+- Immaterielle Investitionen werden in der Gewinn- und Verlustrechnung als Aufwand erfasst, materielle Investitionen in der Bilanz aktiviert. Gewinn und Buchwert von Unternehmen, die vor allem in immaterielle Assets investieren, können deshalb niedriger erscheinen als bei Unternehmen, die vor allem in materielle Assets investieren.
+- Die buchhalterische Erfassung ändert den Unternehmenswert nicht. Der freie Cashflow ist derselbe, ob eine Million Dollar in als Aufwand erfasstes Wissen oder in abschreibbare Sachanlagen fließt.
+- Änderungen der Geschäftsmerkmale ändern das grundlegende Bewertungsmodell des Marktes nicht. Fundamentale ökonomische Prinzipien bleiben ausreichend, um Wertschaffung über Unternehmenstypen und Geschäftsmodelle hinweg zu erfassen.
+- Die verbreitetste Art, eine Fusion zu beurteilen, bei Investoren, Investmentbanken, Firmen und der Finanzpresse, ist die sofortige Wirkung auf den Gewinn je Aktie; Zuschreibung gilt als gut und Verwässerung als schlecht, die Fakten stützen diese Fiktion nicht.
+- Ein Zusammenschluss kann den Gewinn je Aktie steigern, ohne dass sich der Betrieb verbessert, und die Arithmetik kann den Gewinn je Aktie des Käufers sogar erhöhen, wenn die addierten Gesamtgewinne der beiden Firmen sinken.
+- Das geschieht, wenn der Käufer mit Aktien zahlt und sein Kurs-Gewinn-Verhältnis über dem des Verkäufers liegt; der Gewinn je Aktie steigt dann und sagt über Wertschaffung nichts aus.
+- Käufer schaffen Wert nur, wenn die Rendite der Investition über den Kapitalkosten liegt, nicht durch einen höheren Gewinn je Aktie.
+- Änderungen des Gewinns je Aktie sind ein schlechter Stellvertreter für den Erfolg einer Übernahme.
+- Ein Rückkauf ist ein negatives Signal, wenn das Management ihn nutzt, um angekündigte Finanzziele wie Gewinn je Aktie oder Eigenkapitalrendite zu treffen, die unzuverlässig mit Wert verknüpft sind; oft ist das Financial Engineering, weil die operative Leistung hinterherhinkt.
+- Der Gewinn je Aktie erklärt Wert oft nicht, weil er die Kapitalkosten ignoriert und mit verschiedenen Rechnungslegungsmethoden berechnet werden kann; Forschung zeigt, dass ein durch Rückkauf erhöhter Gewinn je Aktie für sich genommen keinen Wert für die Aktionäre schafft.
+- Managementteams maximieren weiter den kurzfristigen Gewinn je Aktie, manchmal auf Kosten des Shareholder Value, weil sie glauben, die Anlegergemeinde lege mechanisch ein Multiple auf den laufenden Gewinn, und weil Vergütung teilweise an Gewinnziele gebunden bleibt; die These vom mechanischen Multiple ist zweifelhaft, weil der Markt Erwartungen langfristiger Cashflows einpreist.
+- Ob ein Rückkauf den Gewinn je Aktie erhöht oder senkt, hängt vom Kurs-Gewinn-Verhältnis und vom Nachsteuerzins ab: er steigt, wenn die Earnings Yield E/P über dem Nachsteuerzins liegt, und fällt, wenn sie darunter liegt.
+- Die Änderung des Gewinns je Aktie ist unabhängig vom Verhältnis von Kurs und erwartetem Wert; Zuschreibung oder Verwässerung sagt nichts darüber, ob der Rückkauf ökonomisch sinnvoll ist.
+- Überbewertete Aktien zurückzukaufen oder unterbewertete wegen einer ungünstigen Wirkung auf den Gewinn je Aktie nicht zu kaufen ist aktionärsfeindliche Finanzierung; hohe Kurs-Gewinn-Verhältnisse machen Rückkäufe nicht pauschal schlecht und niedrige nicht pauschal gut.
+- Die verbreitete Behauptung, Rückkäufe verteilten den Gewinn auf weniger Aktien und der prozentuale Anstieg des Gewinns je Aktie könne deshalb größer ausfallen als der Gewinnanstieg selbst, ist mathematisch nicht einmal korrekt.
 
 ## Funktionsweise
 
@@ -90,6 +124,14 @@ aktualisiert: 2026-11-05
 
 ## Beispiele
 
+- Abbildung 10.1 zu knapp 100 Übernahmen 2015 und 2016, Quelle Mauboussin, Callahan und Majd, Credit Suisse, 27. Februar 2017: die neun Zellen, Käuferreaktion negativ, neutral, positiv mal erwartete EPS-Wirkung verwässernd, neutral, verbessernd, lauten 4, 2, 45 beziehungsweise 3, 0, 15 beziehungsweise 3, 1, 22; 82 von 95 Deals, 86 Prozent, sollten den Gewinn je Aktie erhöhen.
+- Eine neutrale Reaktion ist ein Gewinn oder Verlust von weniger als 100 Basispunkten; etwa drei Viertel der Deals wirkten neutral oder negativ auf den Shareholder Value, knapp über ein Viertel positiv, und 45 Deals sollten den Gewinn je Aktie steigern und hatten dennoch negative abnormale Renditen.
+- Seller Inc. hat 40 Millionen Aktien zu 70 Dollar, Marktwert 2,8 Milliarden Dollar, und 10,00 Dollar Gewinn je Aktie bei einem Kurs-Gewinn-Verhältnis von 10; Buyer Inc. hat 50 Millionen Aktien zu 100 Dollar, 4,00 Dollar Gewinn je Aktie und ein Kurs-Gewinn-Verhältnis von 25 und bietet eine eigene neue Aktie je Verkäuferaktie, eine Prämie von 30 Dollar.
+- Ohne Synergien bleiben die Gesamtgewinne 600 Millionen Dollar, 200 plus 400, auf 90 Millionen Aktien, und der Gewinn je Aktie des Käufers steigt von 4,00 auf 6,67 Dollar allein wegen des höheren Kurs-Gewinn-Verhältnisses; kauft umgekehrt der Verkäufer mit dem niedrigeren Verhältnis, verwässert sein Gewinn je Aktie, und in keinem der beiden Fälle zeigt die Änderung, ob der Zusammenschluss Wert schafft.
+- Firmen A, B und C starten mit identischem operativem Gewinn von 95 Dollar, 5 Dollar Zins auf 100 Dollar Cash, 80 Dollar Nettogewinn nach 20 Prozent Steuer, 80 Aktien und 1,00 Dollar Gewinn je Aktie; nur die Kurse unterscheiden sich, 10, 25 und 50 Dollar, die Earnings Yields sind 10, 4 und 2 Prozent, der Nachsteuerzins 4 Prozent.
+- Nach dem Einsatz der 100 Dollar Cash werden 10, 4 und 2 Aktien zurückgekauft, der Nettogewinn fällt auf 76 Dollar, und der Gewinn je Aktie wird 1,09, 1,00 und 0,97 Dollar.
+- Gut ein Drittel der Rückkäufe der letzten Jahre gleicht nur die mögliche Verwässerung aus aktienbasierter Vergütung aus und hält die Aktienzahl konstant; das hat keine solide finanzielle Basis.
+- General Electric wurde unter Jack Welch dafür bekannt, die Quartalsschätzungen der Wall Street zu treffen oder zu schlagen, oft mit Buchhaltungstricks.
 
 ## Unterschiedliche Quellenpositionen
 

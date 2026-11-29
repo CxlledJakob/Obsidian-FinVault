@@ -88,6 +88,9 @@ aktualisiert: 2026-11-29
 - Mit Dual Momentum lässt sich stärker in Aktien bleiben, besonders in US-Aktien, und diese Prämie erfassen. Festverzinsliche werden vor allem dann genutzt, wenn Aktien schwach sind und Anleihen am meisten Sinn ergeben.
 - Die Prospect Theory erklärt Abweichungen von rationalen Entscheidungen über die Wahrnehmung erwarteter Ergebnisse: Gewinne werden anders bewertet als Verluste, und Entscheidungen stützen sich lieber auf wahrgenommene Gewinne als auf wahrgenommene Verluste.
 - Risikoaversion ist die Abneigung, eine unsichere Auszahlung einer sichereren mit niedrigerer Auszahlung vorzuziehen, und misst die zusätzliche Belohnung, die ein Anleger für mehr Risiko verlangt.
+- Kahneman fand zusammen mit Amos Tversky, dass ein Verlust für die meisten Menschen etwa das Zweieinhalbfache der Wirkung eines gleich großen Gewinns hat: Verluste einer gegebenen Größe fühlen sich deutlich schlechter an, als sich Gewinne ähnlicher Größe gut anfühlen.
+- Menschen haben unterschiedliche natürliche Niveaus der Verlustaversion, und das prägt das Portfolio. Weniger verlustaverse Investoren tendieren zu riskanteren Portfolios als hoch verlustaverse.
+- Der eigene Verlustaversionskoeffizient kann sich mit der jüngeren Erfahrung ändern. Experimente zeigen, dass Menschen Angebote mit positivem Erwartungswert bereitwillig ablehnen, wenn sie kürzlich Verluste erlitten haben; das spricht für einen erhöhten Koeffizienten.
 
 ## Funktionsweise
 

@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/25 - Unternehmenskennzahlen/25 - Unternehmenskennzahlen|25 - Unternehmenskennzahlen]]"
 weitere_hauptthemen: []
 unterthema: "Wachstum und Qualität"
@@ -10,19 +10,26 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Wiederkehrende Umsätze
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- In der digitalen Welt decken Kunden Bedürfnisse zunehmend über Abonnements. Fotos liegen nicht mehr im Schuhkarton, sondern in einem Abonnement von iCloud Photos. Kinobesuche werden teilweise durch ein Netflix-Abonnement ersetzt. Vorgefertigte Software weicht Software as a Service.
+- Die Kundenbindung wird als Churn gemessen, der Anteil der Kunden, die das Angebot in einem Zeitraum nicht mehr nutzen. Das Bindungsmodell schätzt, wie lange Kunden aktive Käufer bleiben.
+- Der Kundenwert ist der Barwert der Cashflows über die Zugehörigkeit abzüglich der Akquisitionskosten. Neben der Bindung braucht die Prognose Modelle für Akquisition, Kaufhäufigkeit und den Betrag je Kauf. Das Umsatzwachstum ist dabei häufig der wichtigste Werttreiber.
+- Lock-in macht Kunden offener für hochprofitable Produkt-Upgrades als für Produkte anderer Quellen. Shapiro und Varian nennen als Formen unter anderem markenspezifisches Training und Loyalitätsprogramme.
+- Haben Kunden Nutzungskompetenz aufgebaut oder Unternehmensstandards gesetzt, zögern sie zu einem konkurrierenden Angebot zu wechseln, selbst wenn es besser ist oder weniger kostet.
+- Domino’s verdient vor allem, indem es den Franchisenehmern Lizenzgebühren und Entgelte auf deren Umsätze berechnet. Die wertschaffenden Umsätze stammen überwiegend aus diesen Royalties und Fees.
+- Nahezu alle Filialen gehören unabhängigen Franchisenehmern. Die wenigen hundert eigenen Filialen dienen dem Test neuer Technologie, der Wirksamkeit von Aktionen und operativer Verbesserungen.
+- Mehr als die Hälfte des globalen Einzelhandelsumsatzes kam aus digitalen Kanälen wie Computern, Mobiltelefonen und Smartwatches. Das Loyalitätsprogramm hat mehr als 25 Millionen aktive Nutzer, die Kundendatenbank 85 Millionen Kunden.
+- Über diese Bestellungen lernt das Unternehmen die Endnutzer kennen und kann Nachfrage antizipieren, den Ertrag neuer Produkte und Aktionen bewerten und Arbeits- sowie Bestandskosten steuern.
 
 ## Funktionsweise
 

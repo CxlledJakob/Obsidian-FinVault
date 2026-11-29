@@ -173,6 +173,12 @@ aktualisiert: 2026-11-29
 - Absolute Momentum kann den Bedarf an aggressiver Diversifikation mit marginalen Assets geringerer erwarteter Rendite senken.
 - Auf ein reines Aktienportfolio angewendet kann Absolute Momentum den Bedarf an Festzins als Diversifikator verringern oder beseitigen.
 - Der Risk-Parity-Ansatz im Anhang kommt mit einer dauerhaften Festzinsquote von 40 Prozent aus, ermöglicht durch Absolute Momentum.
+- Solange das angestrebte Diversifikationsniveau gehalten wird, soll eine Aktie im Portfolio mit geringerem Aufwärtspotenzial zum Erwartungswert verkauft und der Erlös in eine Aktie mit höherem Aufwärtspotenzial zum Erwartungswert gelegt werden. Unter sonst gleichen Bedingungen steigt damit die erwartete Rendite des Portfolios.
+- Dafür muss nicht angenommen werden, die verkaufte Aktie habe ihren Erwartungswert bereits erreicht.
+- Ein Portfolio, das den Aktienmarkt breit abbildet, kann im Wesentlichen das gesamte unsystematische, also unternehmensspezifische Risiko wegdiversifizieren.
+- Der Markt bepreist Wertpapiere so, dass Anleger nur für das nicht diversifizierbare Marktrisiko entschädigt werden, das systematische Risiko der Bewegungen des Gesamtmarkts. Beta misst dieses systematische Risiko.
+- Die Darstellung setzt voraus, dass Anleger bereits eine Anlagepolitik gewählt haben, die ihre Risikotoleranz abbildet und damit die Aktienquote und den Grad der Diversifikation im Aktienteil bestimmt.
+- Von den Erwartungswerten einer Reihe von Anlagen zu einem Portfolio zu kommen ist komplexer, als nur die Titel mit den höchsten Erwartungswerten zu wählen. Die Inputs der Erwartungswertrechnung sind aber für die Portfoliokonstruktion nützlich.
 
 ## Funktionsweise
 

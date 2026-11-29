@@ -126,12 +126,40 @@ aktualisiert: 2026-11-29
 - Market Timing anhand der Bewertung kann das letzte Drittel eines Bullenmarktes verpassen, das nach Paul Tudor Jones oft das dramatischste ist, mit wilder Manie und parabolischen Preisen.
 - Das normale Niveau der Unternehmensgewinne kann sich über die Zeit geändert haben, und Studien vergangener CAPE-Niveaus können die Daten überangepasst haben.
 - Bewertungskennzahlen können nur eine grobe Annäherung daran geben, wie künftige Renditen aussehen könnten.
+- Die traditionelle Analyse mit ihrem Fokus auf kurzfristige Gewinne und Kurs-Gewinn-Verhältnisse jagt den falschen Erwartungen hinterher.
+- Growth-Manager suchen schnelles Gewinnwachstum zu vertretbaren Kurs-Gewinn-Verhältnissen, Value-Manager Qualität zu niedrigen Kurs-Gewinn-Verhältnissen.
+- Das Kurs-Gewinn-Verhältnis bestimmt den Wert nicht, sondern leitet sich aus dem Wert ab.
+- Die Formel Shareholder Value je Aktie gleich Gewinn je Aktie mal Kurs-Gewinn-Verhältnis ist eine nutzlose Tautologie. Bekannt sind der letztjährige Gewinn je Aktie oder die Konsensschätzung für das nächste Jahr, also der Nenner, und die einzige Unbekannte ist der passende Kurs.
+- Um den Wert zu schätzen, braucht diese Formel bereits eine Schätzung des Werts. Die Rechnung ist einfach, die Ergebnisse enttäuschen. Die Kurs-Gewinn-Analyse ist eine ökonomische Sackgasse und keine analytische Abkürzung.
+- Das Kurs-Gewinn-Verhältnis, Kurs geteilt durch Gewinn je Aktie, ist die beliebteste Bewertungskennzahl der Anlagewelt.
+- Die meisten Anleger nutzen bilanzbasierte Werkzeuge wie kurzfristige Gewinne und Kurs-Gewinn-Verhältnisse. Diese Maße sind von Grund auf fehlerhaft und werden noch weniger nützlich, je mehr Firmen Wert mit immateriellen statt materiellen Vermögenswerten schaffen.
+- Statische Nahfristmaße wie das Kurs-Gewinn-Verhältnis helfen, unterbewertete Aktien zu finden, nur wenn sie die langfristigen Cashflow-Aussichten verlässlich vertreten. Sonst lassen sie Anleger im Stich, besonders bei scharfem globalem Wettbewerb und disruptiven Technologien.
+- Drei verbreitete Irrtümer lassen Anleger den falschen Erwartungen nachjagen: Der Markt sei kurzfristig, der Gewinn je Aktie bestimme den Wert, und Kurs-Gewinn-Verhältnisse bestimmten den Wert.
+- Growth-Manager suchen Firmen, die in der Regel zu hohen Kurs-Gewinn-Verhältnissen notieren. Value-Manager suchen oft Titel mit niedrigen Kurs-Gewinn-Verhältnissen und einem deutlichen Abschlag auf den erwarteten Wert.
+- Expectations Investing trennt Growth und Value nicht. Portfoliomanager suchen innerhalb der Anlagerichtlinie die maximale langfristige Rendite.
+- Warren Buffett: Kommentatoren und Manager, die Growth und Value als gegensätzliche Anlagestile behandeln, zeigen Unwissen statt Differenziertheit. Wachstum ist nur eine Komponente der Wertgleichung, gewöhnlich ein Plus, manchmal ein Minus.
+- Branchenberater halten Manager davon ab, vom erklärten Stil abzuweichen, und begrenzen so das Universum zulässiger Aktien.
+- Ein Anleger kann nicht überzeugend schließen, eine Aktie sei unter- oder überbewertet, ohne die künftigen Cashflows zu beurteilen.
+- Wer die im Kurs steckenden Erwartungen im Sinn des Marktes lesen will, nutzt das langfristige Discounted-Cashflow-Modell. Es bildet den Preismechanismus des Aktienmarkts am besten ab.
+- Ein Wall-Street-Kursziel für Domino’s von etwa 420 Dollar beruht auf dem rund 30-Fachen der neuen Kalender-2022-Gewinnschätzung von 13,75 Dollar je Aktie plus Kasse (John Ivankoe, Rahul Krotthapalli und Patrice Chen, J.P. Morgan North America Equity Research, 16. Juli 2020).
+- Die meisten Analysten bilden Kursziele, indem sie angenommene Multiples auf Schätzungen buchhalterischer Gewinne legen, und liefern damit wenig Substanz zum Verständnis der Erwartungen.
+- Analysten wären überrascht, was ihre Kursziele über die künftige finanzielle Leistung der beobachteten Unternehmen implizieren; solange sie nicht von der Buchhaltung zu den preisimpliziten Erwartungen wechseln, wissen sie nicht, was in einem Kursziel steckt.
+- Ein Kursziel wird entschlüsselt, indem man zuerst die preisimpliziten Erwartungen zum aktuellen Kurs versteht, den Turbo-Trigger bestimmt und aus dem Zielkurs ableitet, wie gut dieser Trigger abschneiden muss; dieses Ergebnis wird mit der strategischen und finanziellen Analyse verglichen, um die Wahrscheinlichkeit zu beurteilen.
+- Kurs-Gewinn-Multiples und der Gewinn je Aktie erklären Marktwerte weniger gut als früher. Ein großer Grund ist, dass immaterielle Investitionen heute mehr als doppelt so hoch sind wie materielle, während sie in den 1970er-Jahren grob halb so hoch waren wie die materiellen.
+- Weil immaterielle Investitionen als Aufwand erfasst und materielle aktiviert werden, können Gewinn und Buchwert von Unternehmen mit vorwiegend immateriellen Investitionen niedriger erscheinen als bei Unternehmen mit vorwiegend materiellen Investitionen.
+- Die Art der buchhalterischen Erfassung ändert den Unternehmenswert nicht. Neue Regeln zur Bewertung sind nicht nötig; die ökonomischen Prinzipien der Wertschaffung gelten über die Geschäftsmodelle hinweg.
+- Unternehmen und Anleger verknüpfen die Rendite eines Rückkaufs oft falsch mit dem Kehrwert des Kurs-Gewinn-Verhältnisses.
+- Beispiel der fehlerhaften Rechnung: Der Konsens erwartet 1 Dollar Gewinn je Aktie, der Kurs ist 25 Dollar, das Kurs-Gewinn-Verhältnis ist 25. Je zurückgekaufter Aktie scheint 1 Dollar Gewinn auf 25 Dollar zu entfallen, eine Rendite von 4 Prozent.
+- Ein Kurs-Gewinn-Verhältnis lässt sich nicht verlässlich auf die Eigenkapitalkosten abbilden. Das Multiple ist eine Kurzform und enthält neben dem Diskontsatz Umsatzwachstum, operative Margen, Investitionsbedarf und die Nachhaltigkeit des Wettbewerbsvorteils.
 
 ## Funktionsweise
 
 - Das Graham-und-Dodd-Kurs-Gewinn-Verhältnis ist der aktuelle Kurs geteilt durch den zehnjährigen Durchschnitt der ausgewiesenen Gewinne. Graham und Dodd verlangten 1934 einen Schnitt von nicht weniger als fünf, vorzugsweise sieben oder zehn Jahren.
 - Negative Verhältnisse und Graham-und-Dodd-Verhältnisse unter 1 werden ausgeschlossen, unvollständige Gewinnhistorien auf dem längsten verfügbaren Zeitraum gerechnet. Die Dezile des MSCI World entstehen zu Jahresbeginn und werden zwölf Monate gehalten, jährlich neu gewichtet, von 1980 bis 2005; Kosten bleiben unberücksichtigt.
 - Die einfache Trailing-Earnings-Yield wird im Text als PE geführt und gegen EBIT/EV sowie gegen die Kombination aus dieser Yield und der Rendite auf die Aktiva getestet.
+- Zahlt der Käufer mit Aktien und liegt sein Kurs-Gewinn-Verhältnis über dem des Verkäufers, steigt der Gewinn je Aktie, ohne dass die Änderung irgendetwas über Wertschaffung sagt.
+- Im Beispiel hat Buyer Inc. ein Kurs-Gewinn-Verhältnis von 25 bei 4,00 Dollar Gewinn je Aktie und Seller Inc. eines von 10 bei 10,00 Dollar; nach dem Tausch von einer neuen Käuferaktie je Verkäuferaktie, ohne Synergien, steigt der Gewinn je Aktie des Käufers von 4,00 auf 6,67 Dollar allein wegen des höheren Verhältnisses.
+- Kauft umgekehrt die Firma mit dem niedrigeren Kurs-Gewinn-Verhältnis die teurer bewertete, verwässert ihr Gewinn je Aktie, und auch das zeigt nicht, ob der Zusammenschluss Wert schafft.
 
 ## Voraussetzungen
 
@@ -143,6 +171,10 @@ aktualisiert: 2026-11-29
 
 - Graham: Eine konservative Bewertung einer Aktienemission muss in vernünftiger Beziehung zu den Durchschnittsgewinnen stehen, und dieser Durchschnitt soll einen Zeitraum von nicht weniger als fünf Jahren umfassen, vorzugsweise sieben bis zehn Jahre.
 - Graham schlägt vor, dass etwa das 16-Fache der Durchschnittsgewinne der höchste Preis ist, der bei einem Anlagekauf einer Stammaktie gezahlt werden kann.
+- Ob ein Rückkauf den Gewinn je Aktie erhöht oder senkt, ist eine Funktion des Kurs-Gewinn-Verhältnisses und des Nachsteuerzinssatzes: er erhöht ihn, wenn der Kehrwert 1 geteilt durch (P/E), also E/P, über dem Nachsteuerzins liegt, und senkt ihn, wenn E/P darunter liegt.
+- Die Änderung des Gewinns je Aktie hängt nicht davon ab, ob der Kurs über oder unter dem erwarteten Wert liegt; ein Rückkauf einer überbewerteten Aktie kann den Gewinn je Aktie erhöhen und den Wert der Verbleibenden senken.
+- Es ist ökonomisch unbegründet, Rückkäufe von Aktien mit hohem Kurs-Gewinn-Verhältnis pauschal als schlecht und Rückkäufe von Aktien mit niedrigem Kurs-Gewinn-Verhältnis pauschal als gut zu bezeichnen.
+- Der Glaube des Managements, die Anlegergemeinde setze mechanisch ein Multiple auf den laufenden Gewinn, ist zweifelhaft angesichts der Evidenz, dass der Markt Erwartungen langfristiger Cashflows einpreist.
 
 ## Risiken und Grenzen
 
@@ -152,6 +184,7 @@ aktualisiert: 2026-11-29
 - Graham sieht die Gefahr eines Wachstumsprogramms darin, dass der Markt für bevorzugte Titel Preise setzt, die eine konservative Projektion der künftigen Gewinne nicht ausreichend deckt. Eine Sicherheitsmarge entsteht dort nur, wenn die Zukunft konservativ gerechnet wird und gegenüber dem gezahlten Preis eine ausreichende Marge bleibt.
 - Solche extremen KGVs wären nur gerechtfertigt, wenn die Wachstumsraten so hoch wären, dass etwa der Wert der Avon-Aktie das BIP mancher Länder überstiege.
 - Kenneth Boulding sagte, wer glaube, stetiges Wachstum könne unbegrenzt weitergehen, sei entweder ein Wahnsinniger oder ein Ökonom.
+- Kurzfristige Gewinne und Kurs-Gewinn-Verhältnisse sind allgegenwärtige statistische Kurzmaße, zeichnen aber kein ökonomisch stimmiges Bild der heutigen Markterwartungen, weil sie nicht verlässlich mit dem Shareholder Value verknüpft sind.
 
 ## Beispiele
 
@@ -170,6 +203,8 @@ aktualisiert: 2026-11-29
 - Das japanische Verhältnis von Anleiherendite und Gewinnrendite der Aktien bricht zusammen, sobald die Deflation kommt und die scheinbare Korrelation sichtbar wird.
 - In den 1970er Jahren lagen die KGVs der Nifty-Fifty-Glamour-Aktien extrem hoch: McDonald’s bei 68, Johnson & Johnson bei 62 und Coca-Cola bei 48.
 - Zu den sehr beliebten Large-Cap-Glamour-Aktien der Nifty Fifty gehörten Avon, Coke, Disney, IBM, Kodak, McDonald’s, Merck, Polaroid und Xerox.
+- Firma A hat ein Kurs-Gewinn-Verhältnis von 10 bei 10 Dollar Kurs, Firma B von 25 bei 25 Dollar und Firma C von 50 bei 50 Dollar, bei identischem Gewinn je Aktie von 1,00 Dollar und einem Nachsteuerzins von 4 Prozent; die Earnings Yields sind 10, 4 und 2 Prozent.
+- Nach dem Rückkauf mit 100 Dollar Cash steigt der Gewinn je Aktie bei A von 1,00 auf 1,09 Dollar, bleibt bei B bei 1,00 Dollar und fällt bei C auf 0,97 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

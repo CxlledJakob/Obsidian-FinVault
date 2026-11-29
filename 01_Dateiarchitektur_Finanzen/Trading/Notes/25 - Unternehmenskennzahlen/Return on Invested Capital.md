@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/25 - Unternehmenskennzahlen/25 - Unternehmenskennzahlen|25 - Unternehmenskennzahlen]]"
 weitere_hauptthemen: []
 unterthema: "Gewinn und Rentabilität"
@@ -10,19 +10,36 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Return on Invested Capital
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Der Wert steigt nur, wenn die Firma auf neue Investitionen eine Rendite erzielt, die die Kapitalkosten übersteigt.
+- Eine Firma kann die Gewinne steigern, ohne zum oder über dem Kapitalkostensatz zu investieren. Höhere Gewinne bedeuten dann keinen höheren Wert.
+- Der Shareholder Value bleibt unverändert, wenn der Barwert der zusätzlichen Mittelzuflüsse dem Barwert der Investition entspricht.
+- Liegt die Rendite neuer Investitionen unter den Kapitalkosten, sinkt der Shareholder Value, obwohl die Gewinne steigen.
+- EGI, ohne Schulden und im Ausgangsfall ohne zusätzlichen Investitionsbedarf: Umsatz 100 Millionen Dollar, operativer Gewinn 15, Steuern 20 Prozent, Gewinn 12. Bei 8 Prozent Eigenkapitalkosten und auf absehbare Zeit konstanten Umsätzen und Margen beträgt der Shareholder Value 150 Millionen Dollar.
+- Eine Investition von 15 Millionen Dollar heute, 10 Prozent mehr Umsatz und unveränderte Vorsteuermarge von 15 Prozent heben den Gewinn auf 13,2 Millionen Dollar. Der Wert von 165 Millionen minus 15 Millionen Investition bleibt 150 Millionen, weil 1,2 Millionen zusätzlicher jährlicher Nachsteuer-Cashflow bei 8 Prozent genau 15 Millionen wert sind.
+- Bei 20 Prozent Umsatzwachstum, 30 Millionen Dollar Investition und 10 Prozent Vorsteuermarge nur auf den Zusatzumsatz steigt der Gewinn um 13,3 Prozent auf 13,6 Millionen Dollar, und der Shareholder Value fällt auf 140 Millionen Dollar, also 170 Millionen minus 30 Millionen.
+- Der Prognosezeitraum ist die Zeit, in der der Markt Renditen auf zusätzliche Investitionen über den Kapitalkosten erwartet.
+- Firmen, die Überrenditen erwirtschaften, ziehen Wettbewerb an, der die Renditen schließlich auf die Kapitalkosten zudrückt. Das zeigen ökonomische Theorie und empirische Ergebnisse.
+- Perpetuity, Perpetuity mit Inflation und Perpetuity mit teilweiser Inflation unterstellen, dass die Rendite neuer Investitionen bis zum Ende des Prognosezeitraums nur noch den Kapitalkosten entspricht und weiteres Wachstum keinen Shareholder Value schafft.
+- Investitionen nach dem Prognosezeitraum verändern den Wert in dieser Logik nicht. Der Fortführungswert berücksichtigt nur die Investition, die die bestehende Kapazität erhält, und die Abschreibung nähert diese Erhaltungsausgabe an.
+- NOPAT ist der Zähler der ewigen Rente, weil der Barwert der inkrementellen Investitionsausgaben genau durch den erwarteten Barwert der inkrementellen Mittelzuflüsse ausgeglichen wird.
+- Der Kapitalkostensatz im Fortführungswert soll zur erwarteten Wettbewerbsposition nach dem expliziten Prognosezeitraum passen. Bei jungen Firmen sinken Unternehmensrisiko und Kapitalkosten oft mit der Reife.
+- Umsatzwachstum schafft Wert, wenn die Rendite auf die Wachstumsinvestitionen die Kapitalkosten übersteigt. Liegt die Rendite darunter, vernichtet Wachstum Wert. Entspricht sie genau den Kapitalkosten, fügt Wachstum keinen Wert hinzu.
+- Nachhaltige Wertschaffung durch Investitionen mit einer Rendite über den Kapitalkosten ist das Kennzeichen von Wettbewerbsvorteil.
+- Wert entsteht, wenn der Barwert des zusätzlichen NOPAT die zusätzliche Investition übersteigt. Der NOPAT hängt vom erwarteten Umsatzwachstum, der operativen Gewinnmarge und der Cash-Steuerquote ab.
+- Die operative Gewinnmarge bestimmt bei einer gegebenen Änderung der Umsatzerwartungen den zusätzlichen Shareholder Value. Je höher die Marge, desto besser. Unter der Schwellenmarge erhält das Unternehmen seinen Wert nur gerade so.
+- Eine höhere erwartete inkrementelle Investitionsquote hebt die Schwellenmarge und senkt den Wertbeitrag des Wachstums. Eine niedrigere Quote senkt die Schwellenmarge.
+- Anleger verdienen an den Aktien der besten wertschaffenden Firmen keine hohe Rendite, wenn der Kurs die künftige Leistung schon voll enthält. Gute Unternehmen sind nicht zwingend gute Aktien.
 
 ## Funktionsweise
 

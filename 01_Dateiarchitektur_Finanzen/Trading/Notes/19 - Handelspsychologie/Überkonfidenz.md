@@ -239,6 +239,22 @@ aktualisiert: 2026-11-29
 - Warren Buffett meint, die Anstrengungen kluger Hedgefonds-Manager neutralisierten sich weitgehend selbst, und ihr IQ überwinde die Kosten nicht, die sie den Anlegern aufbürden.
 - Weber et al. (2014) finden, dass 5.000 europäische Privatanleger von 1999 bis 2011 leicht negative risikobereinigte Renditen erzielten und wie ihre US-Pendants nur wenige, oft hoch korrelierte Aktien hielten.
 - Michael Steinhardt antwortete auf die Frage, was der durchschnittliche Anleger von ihm lernen könne: Ich bin ihr Wettbewerber.
+- Überkonfidenz hat mehrere Formen. Überschätzung heißt, sich in einer Sache für besser zu halten, als man ist. Overplacement heißt, sich bei bestimmten Aufgaben für besser als andere zu halten. Überpräzision, die hier wichtige Form, heißt, sich seiner Kenntnis sicherer zu sein, als man sein sollte. Menschen überschätzen Fähigkeiten, Wissen und Können durchgängig, besonders außerhalb ihrer Expertise.
+- Als Wertpapieranalysten Spannen zu Fragen angaben, die sie kaum wissen konnten, etwa die gesamte Landfläche Afrikas in Quadratmeilen oder Kilometern, lag die richtige Antwort nur in 64 Prozent der Fälle innerhalb der Spanne. Bei Fondsmanagern lag diese Quote bei 50 Prozent.
+- Beim Schätzen der hohen und niedrigen Szenarien für das Umsatzwachstum ist ein häufiger Fehler eine zu enge Ergebnisspanne. Ist die Spanne zu eng, kann der Turbo-Trigger fälschlich als Kosten oder Investitionen identifiziert werden, obwohl der Umsatz zu wählen wäre; unpassende Spannen erzeugen irreführende Signale.
+- Überpräzision lässt sich mindern, indem die Spanne mit früheren Ergebnissen des Unternehmens, der Peers und einer breiteren Firmenpopulation verglichen wird, Rückmeldung anderer eingeholt wird und frühere Analysen festgehalten werden, um aus Fehlern zu lernen.
+- Die Innensicht scheitert oft an einer zu engen Ergebnisspanne und enthält eine ungesunde Dosis Optimismus; das ist ein häufiger Fehler in der Investmentbranche. Die Außensicht wird zu wenig genutzt, weil auch Analysten die eigene Information ungerechtfertigt hoch schätzen und viele keinen Zugang zu Baserates haben.
+- Die Außensicht wird zu wenig genutzt, weil die meisten Menschen, einschließlich Investmentanalysten, die eigene Information und den eigenen Input ungerechtfertigt hoch schätzen; das ist das bereits eingeführte Problem der Überkonfidenz. Der zweite Grund ist fehlender Zugang zu Baserates, sodass Auszahlungen und Wahrscheinlichkeiten unbekannt bleiben.
+- Die Innensicht enthält oft eine ungesunde Dosis Optimismus und betrachtet eine zu enge Spanne von Ergebnissen. Das ist ein häufiger Fehler in der Investmentbranche.
+- Vor Überkonfidenz des Managements ist zu warnen: Manager glauben fast immer, die eigene Aktie sei unterbewertet, und verstehen die im Kurs eingebetteten Erwartungen selten vollständig.
+- Die Geschichte ist voll von Firmen, die Aktien zurückkauften, die sie für unterbewertet hielten, und danach sehen mussten, wie sich die Geschäftsaussichten verschlechterten und die Aktien underperformten.
+- Dieselben Chefs, die den eigenen Kurs öffentlich als zu niedrig bezeichnen und deshalb bar zahlen müssten, geben große Mengen Aktien zu diesem Kurs aus, um Übernahmen zu bezahlen.
+- Viele Übernahmen scheitern, weil die Konditionen die Erwartungslatte zu hoch legen, noch bevor die Prämie dazukommt.
+- Overprecision, übertriebenes Vertrauen, genau zu wissen, wie die Zukunft abläuft, ist ein häufiger Fehler, wenn Szenarien und ihre Wahrscheinlichkeiten gesetzt werden.
+- Philip Tetlock fand in Expert Political Judgment, dass das Vertrauen der Experten ihre Fähigkeit überstieg: ihre Prognosen politischer, sozialer und ökonomischer Ausgänge waren kaum besser als der Zufall und nur geringfügig besser als die beiläufig informierter Laien.
+- Ein Premortem nach Gary Klein wirkt der Overprecision entgegen, indem jede Person unabhängig Gründe aufschreibt, warum eine bereits als vollzogen angenommene Entscheidung, etwa eine Übernahme, ein Jahr später gescheitert ist.
+- Vage Wahrscheinlichkeitsworte liefern psychologische Deckung: Tausende Menschen legten reale Möglichkeit irgendwohin zwischen 25 und 85 Prozent, und egal ob das Umsatzwachstum 10 Prozent überschreitet oder nicht, lässt sich die Formulierung im Nachhinein als bestätigt darstellen.
+- Das Ziel ist Kalibrierung: wer sagt, etwas geschehe in 70 Prozent der Fälle, und dann nachhält, sollte in etwa 7 von 10 Fällen richtig liegen; das Nachhalten von Wahrscheinlichkeiten und Ausgängen verbessert die Kalibrierung mit der Zeit.
 
 ## Funktionsweise
 

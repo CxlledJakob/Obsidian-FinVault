@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Return on Equity
@@ -39,6 +39,7 @@ aktualisiert: 2026-11-05
 
 ## Risiken und Grenzen
 
+- Kauft das Management Aktien zurück, um angekündigte Ziele bei Gewinn je Aktie oder Eigenkapitalrendite zu treffen, sind diese Ziele unzuverlässig mit Wert verknüpft; oft greift die Firma zum Financial Engineering, weil die operative Leistung hinter den Zielen zurückbleibt.
 
 ## Beispiele
 

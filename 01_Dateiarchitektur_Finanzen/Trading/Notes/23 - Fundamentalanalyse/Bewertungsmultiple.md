@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Bewertungsmultiple
@@ -28,6 +28,9 @@ aktualisiert: 2026-11-05
 - Die Prozente summieren nicht auf 100, weil Mehrfachnennungen erlaubt waren.
 - DDM- und Total-Return-Bewertungen nutzen eher Horizonte von fünf Jahren und mehr. Das KGV auf künftigen Gewinnen stützt sich auf ein bis zwei Jahre.
 - Total Return meint hier, dass geschätzte Dividendenrendite und geschätztes Wachstum mit der Durchschnittsaktie verglichen werden.
+- Unternehmen und Anleger setzen die Rendite eines Aktienrückkaufs oft fälschlich mit buchhalterischen Maßen gleich, etwa dem Kehrwert des Kurs-Gewinn-Verhältnisses.
+- Im Beispiel erwartet der Konsens 1 Dollar Gewinn je Aktie, die Aktie notiert bei 25 Dollar, das Kurs-Gewinn-Verhältnis ist 25, und die scheinbare Rückkaufrendite beträgt 4 Prozent, also 1 geteilt durch 25.
+- Ein Bewertungsmultiple lässt sich nicht verlässlich mit den Eigenkapitalkosten verknüpfen, weil es neben dem Diskontsatz weitere Größen bündelt: Umsatzwachstum, operative Margen, Investitionsbedarf und die Nachhaltigkeit des Wettbewerbsvorteils.
 
 ## Funktionsweise
 

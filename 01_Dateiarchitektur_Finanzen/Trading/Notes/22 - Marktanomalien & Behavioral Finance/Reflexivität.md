@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/22 - Marktanomalien & Behavioral Finance/22 - Marktanomalien & Behavioral Finance|22 - Marktanomalien & Behavioral Finance]]"
 weitere_hauptthemen: []
 unterthema: "Verhaltensphänomene"
@@ -10,19 +10,27 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Reflexivität
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Reflexivität bezeichnet, dass Aktienkurse die Geschäftsgrundlagen beeinflussen können und nicht nur die Erwartungen an diese Grundlagen abbilden.
+- George Soros nennt die dynamische Rückkopplung Reflexivität: Aktienkurse sind nicht bloß passive Spiegel, sondern aktive Zutaten in einem Prozess, in dem sowohl die Kurse als auch die Geschicke der Unternehmen bestimmt werden.
+- Weithin akzeptiert ist, dass der Kurs die Erwartungen an die künftige finanzielle Leistung spiegelt. Zu wenig beachtet wird, dass der Kurs selbst diese Leistung beeinflussen kann. Die Rückkopplung ist besonders relevant für junge Unternehmen, die stark von einem gesunden Aktienkurs abhängen.
+- Junge Unternehmen hängen typischerweise an der Eigenkapitalfinanzierung. Ergebnisse unter den Erwartungen wecken Zweifel am Geschäftsmodell; der folgende Kurseinbruch macht die Ausgabe neuer Aktien unangemessen teuer oder unmöglich und behindert oder beseitigt damit die Wachstumsstrategie. Der Kurs setzt die Abwärtsspirale oft fort, sobald Investoren das Problem erkennen.
+- Eine solche Spirale kann Wachstum nicht nur beschränken, sondern in Insolvenz oder einer Übernahme zu stark herabgesetztem Preis enden. In der Finanzkrise 2008 machten die Kursrückgänge von Bear Stearns und Lehman Brothers die nötige Eigenkapitalaufnahme praktisch unmöglich; Bear Stearns wurde zu einem tief gedrückten Preis an JP Morgan verkauft, Lehman Brothers meldete Insolvenz an.
+- Viele Start-ups finanzieren Zukäufe mit Aktien. Schlechte Kursentwicklung macht diese Übernahmen unerschwinglich oder unmöglich. Selbst bei robustem Kurs ist die Aktienausgabe nicht risikolos: sinkt der Kurs nach einer Übernahme, wird der Markt bei künftigen Übernahmen fast sicher zurückhaltender.
+- Ein gedrückter Kurs schrumpft die aktienbasierte Vergütung und bedroht in engen Arbeitsmärkten Leistung und Aussichten. Er kann außerdem das Vertrauen von Kunden, Lieferanten und möglichen strategischen Partnern untergraben.
+- Nach dem Dotcom-Boom 2000 machte der gedrückte Kurs von Amazon.com im dreijährigen Bärenmarkt die Finanzierung der Investitionen praktisch unmöglich, die den Realoptionswert trugen; der niedrigere Kurs entzog die zur Ausübung nötige Finanzierung. Amazon.com hat dennoch erhebliche Realoptionen entwickelt und ausgeübt, darunter neue Geschäftsfelder wie Amazon Web Services.
+- Eine Wachstumsstrategie ungeprüft zu akzeptieren, ohne das Finanzierungsrisiko aus schwacher Kursentwicklung einzurechnen, kann zu enttäuschenden Anlageergebnissen beitragen. Dieser Ausgang soll als Worst Case in den Erwartungswert eingehen. Seine Wahrscheinlichkeit hängt stark von Vision und Umsetzung des Managements ab und davon, ob es dem Markt ein tragfähiges Modell vermitteln kann, also einen hohen Kurs auch bei anhaltenden operativen Verlusten.
+- Schnell wachsende Start-ups mit Kapitalbeschränkung tragen neben den normalen operativen Risiken das Risiko, dass ein Kursrückgang die Ausführung der Wachstumsstrategie verhindert.
 
 ## Funktionsweise
 

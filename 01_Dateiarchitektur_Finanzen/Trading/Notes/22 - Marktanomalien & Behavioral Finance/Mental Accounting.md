@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Mental Accounting
@@ -26,6 +26,8 @@ aktualisiert: 2026-10-30
 - Rational sollte das gesamte Geld eines Anlegers gleich behandelt werden, unabhängig davon, wie es verdient wurde oder in welchem Asset es angelegt ist. Ein Dollar ist ein Dollar.
 - Spekulative Gewinne aus einem jüngeren Marktanstieg werden oft irrational für weitere Spekulation vorgemerkt und geben einem steigenden Markt damit zusätzliche Nahrung.
 - Dieser Urteilsfehler trägt manchmal zum positiven Feedback bei.
+- Kauft ein Investor eine Aktie zu 50 Dollar und steigt sie auf 100 Dollar, teilen viele den Wert in die Anfangsinvestition und den Gewinn, das Hausgeld. Die ursprüngliche Investition behandeln sie vorsichtig, das Hausgeld mit deutlich weniger Disziplin. Richard Thaler nennt das den House-Money-Effekt.
+- Der House-Money-Effekt ist nicht auf Privatpersonen beschränkt. Hersh Shefrin dokumentiert ihn beim Stiftungsfonds der Santa Clara University: wegen starker Marktperformance kreuzte die Stiftung ein vorher festgelegtes absolutes Niveau vor dem Zeitplan des Universitätspräsidenten, und die Universität nahm einen Teil des Hausgeldes und fügte risikoreichere Anlageklassen hinzu, darunter Venture Capital, Hedgefonds und Private Placements.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Sicherheitsmarge
@@ -49,6 +49,11 @@ aktualisiert: 2026-11-05
 - Ein beibehaltener Value-Bias ist besser geeignet, eine vernünftige Sicherheitsmarge zu liefern. Stilrotation ist ohne perfekte Voraussicht, die allen Anlegern fehlt, nicht oft profitabel.
 - Keynes: Ist sich jeder über den Vorzug einer Anlage einig, ist sie unvermeidlich zu teuer und damit unattraktiv. Der Konsens im Preis lässt dann keine Sicherheitsmarge.
 - Hohe Qualität ist relativ zur eigenen historischen Spanne billig, niedrige Qualität teuer. Der konträre Kauf hoher Qualität und großer Titel nutzt diese Spanne, während Small Caps beim Graham-Dodd-KGV mit 29 gegen 25 bei Large Caps teurer sind.
+- Im dritten Schritt brauchen Kaufkandidaten einen klaren Abschlag auf den erwarteten Wert und Verkaufskandidaten einen ausreichenden Aufschlag auf den erwarteten Wert.
+- Anspruchsvolle Kauf- und Verkaufshürden senken den Umschlag des Aktienportfolios, die Transaktionskosten und die Einkommensteuer.
+- Die Sicherheitsmarge ist hier der prozentuale Abschlag des Aktienkurses gegenüber dem Erwartungswert. Je größer dieser Abschlag, desto höher die prospektive Überrendite; je höher der Aufschlag des Kurses über dem Erwartungswert, desto zwingender der Verkauf.
+- Im Beispiel niedriger Variabilität liegt der Erwartungswert bei 45,50 Dollar und der Kurs bei 42 Dollar. Die Differenz von etwa 8 Prozent ist nicht schlüssig, weil die Sicherheitsmarge zu klein ist.
+- Wer nur kauft, wenn eine Aktie mit ausreichendem Abschlag zu ihrem Erwartungswert notiert, vermeidet die irrationale Eskalationsfalle, nach einem Rückgang nur deshalb nachzukaufen, weil früher schon gekauft wurde.
 
 ## Funktionsweise
 

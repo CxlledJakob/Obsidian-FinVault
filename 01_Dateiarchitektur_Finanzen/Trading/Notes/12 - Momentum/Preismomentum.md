@@ -222,6 +222,16 @@ aktualisiert: 2026-11-29
 - Eine Strategie, die vergangene Rendite, Gewinnmomentum und Umsatzmomentum kombiniert, schlägt Strategien auf nur einem oder zwei dieser Faktoren. Weil Gewinne und Umsätze eingehen, gilt das nur für Aktien und nicht für andere Assetklassen.
 - George und Hwang (2004), US-Aktien 1963 bis 2001: Die Nähe zum 52-Wochen-Hoch, das Verhältnis des aktuellen Kurses zum Hoch, dominierte die Prognosekraft der vergangenen Renditen. Nähe plus höchste Sechsmonatsrenditen schlugen die Sechsmonatsrenditen allein.
 - Absolutes Momentum reduziert Rauschen, indem es fragt, ob der heutige Preis höher oder niedriger ist als vor zwölf Monaten. Gleitende Durchschnitte reduzieren Rauschen, indem sie es durch Mittelung glätten.
+- In 5.400 Fällen über 25 Jahre, in denen eine Aktie an einem Tag um 10 Prozentpunkte gegenüber dem S&P 500 fiel, wurden vor dem Rückgang drei Faktoren gemessen: Momentum, Bewertung und Qualität.
+- Die Rückgänge wurden in Gewinnereignisse und Ereignisse ohne Gewinnmeldung sortiert.
+- Zusätzliche Faktoren verkleinern die Stichproben der Referenzklassen, erhöhen aber die Ähnlichkeit der Beobachtungen.
+- Berechnet wurden die durchschnittlichen Überschussrenditen der folgenden 30, 60 und 90 Handelstage.
+- Dieselbe Untersuchung umfasst 6.800 eintägige relative Kursgewinne von 10 Prozentpunkten oder mehr über ein Vierteljahrhundert. Gewinne sind heikler als Verluste, weil Anstiege infolge von Übernahmen entfernt werden müssen.
+- Bei Kursrückgängen und bei Kursanstiegen waren Kaufsignale häufiger für Aktien mit schwachem Momentum und attraktiver Bewertung.
+- Verkaufssignale waren häufiger für Aktien mit positivem Momentum und einer Bewertung, die hohe Erwartungen abbildet.
+- Der Durchschnitt ist nur eine naive Vorgabe der Kategorie, weil jede Kategorie eine Renditeverteilung hat und der Einzelfall vom Mittel abweichen kann.
+- Momentum verbindet in dieser Faktorzerlegung die vorangegangenen Aktienkursbewegungen und die Gewinnrevisionen.
+- Neben dem Momentum misst die Bewertung die Lücke zwischen Preis und Wert in einem Cashflow-Modell, und die Qualität prüft, ob die Investitionen eine Rendite über den Kapitalkosten erzielt haben.
 
 ## Funktionsweise
 

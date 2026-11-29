@@ -47,6 +47,27 @@ aktualisiert: 2026-11-29
 - Von 1900 bis 2012 betrug die Wahrscheinlichkeit, dass das 60/40 eine negative reale Rendite hatte, 35 Prozent in irgendeinem einzelnen Jahr, 20 Prozent über irgendwelche fünf Jahre und 10 Prozent über irgendwelche zehn Jahre. Der reale Maximum Drawdown lag bei 66 Prozent.
 - In einem Umfeld mit niedrigem Wachstum und niedriger Inflation können Anleihen outperformen und das ausbalancierte Portfolio tragen. In einem Umfeld mit hoher Inflation und hohem Wachstum können Aktien und REITs besser abschneiden und das Portfolio tragen.
 - Das Parity-Portfolio ist deshalb bewusst auf Festzins, Aktien und reale Assets verteilt, damit diese Regime sich gegenseitig stützen können. Absolutes Momentum kommt zusätzlich auf dieses Portfolio.
+- Die ewige Rente mit Inflation lässt den Free Cashflow nach dem Prognosezeitraum mit der Inflationsrate wachsen. Das NOPAT bleibt dann real konstant.
+- Die einfache ewige Rente hält das NOPAT nominal konstant. Das Cashflow-Wachstum hält mit der Inflation nicht Schritt, und der Wert der Cashflows sinkt nach Inflationsanpassung von Jahr zu Jahr.
+- In beiden Methoden enthalten die Kapitalkosten die erwartete Inflation. Wird Inflation erwartet, liefert die ewige Rente mit Inflation höhere Werte als die einfache ewige Rente.
+- Formel der ewigen Rente mit Inflation, Wert am Ende des Prognosezeitraums: NOPAT mal (1 plus Inflationsrate), geteilt durch (Kapitalkosten minus Inflationsrate).
+- Beispiel: Kapitalkosten 8 Prozent, NOPAT im letzten Prognosejahr 1,00 Dollar. Die einfache ewige Rente ergibt 1,00 geteilt durch 8 Prozent, also 12,50 Dollar. Bei 2 Prozent Inflation steigt das NOPAT auf 1,02 Dollar, geteilt durch 6 Prozent ergibt 17,00 Dollar.
+- Die ewige Rente mit teilweiser Inflation wächst nach dem Prognosezeitraum mit einer Rate über null und unter der vollen Inflation. Die Variable p ist der Anteil der Inflation, den die Firma weitergeben kann.
+- Formel der teilweisen Inflation: NOPAT mal (1 plus p mal Inflationsrate), geteilt durch (Kapitalkosten minus p mal Inflationsrate). Bei p gleich 0,5, 8 Prozent Kapitalkosten, 2 Prozent Inflation und 1,00 Dollar NOPAT betragen Zähler 1,01 Dollar, Nenner 7 Prozent und der Wert 14,43 Dollar.
+- Der seltene Fall, dass eine Firma die Inflation ausgleicht und darüber hinaus wächst, ersetzt die Inflation durch einen Wachstumsbegriff und erzeugt einen höheren Fortführungswert. Die Autoren empfehlen, das sehr sparsam zu nutzen.
+- Ob eine Firma die Kaufkraft erhält, hängt davon ab, ob sie Güter oder Leistungen im Gleichschritt mit der Inflation bepreisen kann. Firmen in stabilen Branchen mit niedriger Preiselastizität der Nachfrage sind dafür am besten aufgestellt.
+- Preiselastizität misst, wie stark die Nachfrage auf Preisänderungen reagiert. Bei niedriger Elastizität bleibt die Nachfrage stabil, auch wenn die Preise steigen.
+- In der Beispielrechnung mit ewiger Rente und 2 Prozent Inflation beträgt der Barwert des Fortführungswerts 209,63 Millionen Dollar von 257,07 Millionen Dollar Shareholder Value.
+- Die meisten Firmen liegen zwischen Wachstum über der Inflation und negativem Wachstum. Negatives Wachstum kommt bei schrumpfenden Branchen ins Spiel.
+- Die Perpetuity-with-partial-inflation-Methode lässt die Rente nach der Prognoseperiode jährlich mit einer Rate wachsen, die größer als null und kleiner als die volle Inflationsrate ist. Die Variable p ist der Prozentsatz der Inflation, den das Unternehmen weitergeben kann.
+- Kann das Unternehmen seine Güter oder Dienstleistungen auf Dauer nur zur halben Inflationsrate bepreisen, ist p gleich 0,5.
+- Welche Fortführung passt, hängt von Inflation und Wachstum im Branchenkontext ab, einschließlich Eintrittsbarrieren und dem Risiko disruptiver Innovation. In der Praxis halten die Autoren die Methode mit teilweiser Inflation für die meisten Unternehmen für die passendste.
+- Erwartet man am Ende der Prognoseperiode einen Niedergang, wird dieselbe Formel wie bei der Inflationsrente verwendet und der Inflationsterm durch die Schrumpfungsrate ersetzt.
+- Der Fortführungswert im Beispiel wird mit der ewigen Rente mit Inflation bei 2 Prozent erwarteter Inflation gerechnet: NOPAT mal (1 plus Inflationsrate), geteilt durch (Kapitalkosten minus Inflationsrate), also 18,12 mal 1,02 geteilt durch (0,08 minus 0,02), gleich 308,04 Millionen Dollar.
+- Dieser Fortführungswert, fünf Jahre mit 8 Prozent Kapitalkosten abgezinst, ergibt 209,63 Millionen Dollar.
+- Wird der Diskontsatz der ewigen Rente von nominal auf real umgestellt, entspricht die Bewertung der ewigen Rente mit Inflation.
+- Beispiel der Umrechnung: reale Kapitalkosten 5,88 Prozent, erwartete Inflation 2 Prozent. Die nominalen Kapitalkosten sind (1 plus reale Kapitalkosten) mal (1 plus erwartete Inflation) minus 1, hier 8 Prozent.
+- Bei 1,00 Dollar Free Cashflow vor Neuinvestition im letzten Prognosejahr ist die nominale ewige Rente 1,00 geteilt durch 0,08, also 12,50 Dollar. In realen Größen ist 1,00 geteilt durch 5,88 Prozent gleich 17,00 Dollar, derselbe Wert wie bei der ewigen Rente mit Inflation.
 
 ## Funktionsweise
 
@@ -78,6 +99,8 @@ aktualisiert: 2026-11-29
 - Japan brauchte fast ein Jahrzehnt, um Produktion stillzulegen und Kapazität zu vernichten. Die Abbildung zeigt Kapazitätsniveau und Abschreibungen im Vorjahresvergleich.
 - Die USA bauen den Kapitalstock zumindest im nichtfinanziellen Sektor schon ab, nach Grice am 1. November 2002. Der Abbau der frühen 1990er war viel größer als der bisher gesehene. Die Abbildung nennt 6 Prozent Rückgang des Unternehmenskapitalstocks über sechs Quartale und 2 Prozent über drei Quartale. Angesichts des Überinvestitionsbooms wäre ein sehr großer Schnitt angemessen.
 - Die Korrelation japanischer Anleihe- und Aktienrenditen fällt negativ, als die Deflation dauerhaft einsetzt.
+- Bei 8 Prozent Kapitalkosten, 2 Prozent erwarteter Inflation, 1,00 Dollar NOPAT und p gleich 0,5 wird der Zähler 1,01 Dollar und der Nenner 7 Prozent, nämlich 8 Prozent minus die Hälfte von 2 Prozent. Der Wert ist 14,43 Dollar.
+- Im Schwellenmargen-Beispiel betragen die Kapitalkosten 8 Prozent und die erwartete Inflation 2 Prozent. Der Fortführungswert wird mit der Perpetuity-with-inflation-Methode gerechnet.
 
 ## Unterschiedliche Quellenpositionen
 

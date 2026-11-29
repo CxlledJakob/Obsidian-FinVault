@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Emotionskontrolle
@@ -70,6 +70,14 @@ aktualisiert: 2026-11-05
 - Smith unterscheidet in The Theory of Moral Sentiments von 1759 ein System der Leidenschaften, das Montier System X nennt, von einem unparteiischen Zuschauer, System C.
 - Eisenberger und Lieberman (2004) zeigen, dass sozialer Ausschluss den anterioren cingulären Cortex und die Insula aktiviert, dieselben Regionen wie echter körperlicher Schmerz.
 - Eine Contrarian-Strategie, also zu kaufen, was alle verkaufen, und zu verkaufen, was alle kaufen, ist nach diesen Befunden sozialer Schmerz und für Montier wie ein regelmäßig gebrochener Arm.
+- Ein scharfer Verlust oder Gewinn der gehaltenen Aktie kann eine starke emotionale Reaktion auslösen. Auslöser sind oft eine Gewinnmeldung, bei der die eigentliche Nachricht in der Prognose steckt, oder eine überraschende Meldung wie der Rücktritt einer Schlüsselperson.
+- Bricht der Kurs ein, kann sich der Halter aufgebracht, frustriert oder sogar getäuscht fühlen.
+- Die Entscheidungsforschung zeigt, dass gute Entscheidungen bei emotionaler Erregung schwer sind. Unter diesen Bedingungen ist es schwierig, bei der Disziplin des Expectations Investing zu bleiben.
+- Checklisten helfen, gute Entscheidungen zu treffen. Es gibt zwei Arten.
+- Die erste Checkliste arbeitet die Aufgaben ab und hält dann inne, um zu prüfen, ob sie gründlich erledigt sind, so wie Piloten vor dem Start. Sie hilft im normalen Expectations-Investing-Prozess.
+- Die zweite Checkliste gilt in Notfällen oder unter Stress. Man liest sie und tut, was sie sagt, so wie ein Pilot bei Triebwerksausfall im Flug. Diese Form soll die Entscheidung nach einer großen Kursbewegung leiten.
+- Für Kursrückgänge und Kursanstiege waren Kaufsignale häufiger bei Aktien mit schwachem Momentum, aber attraktiver Bewertung, und Verkaufssignale häufiger bei positivem Momentum und einer Bewertung, die hohe Erwartungen abbildet.
+- Der Durchschnitt der passenden Kategorie ist nur eine naive Vorgabe. Jede Kategorie hat eine Renditeverteilung, sodass die Überschussrendite im Einzelfall vom Mittel abweichen kann. Basisraten beziffern die Wahrscheinlichkeit der Ausgänge und leiten Kauf, Verkauf oder Halten.
 
 ## Funktionsweise
 

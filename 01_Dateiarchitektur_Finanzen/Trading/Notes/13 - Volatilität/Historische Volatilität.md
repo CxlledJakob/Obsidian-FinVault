@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Historische Volatilität
@@ -41,6 +41,17 @@ aktualisiert: 2026-11-05
 - Über den gemeinsamen Zeitraum 1991–2005 betragen Rendite und Standardabweichung: DJ-AIG 4,1 und 4,4 Prozent, GSCI 5,7 und 6,3, CRB 3,1 und 2,9.
 - Der GSCI ist deutlich volatiler als die beiden anderen Indizes. Risikoadjustiert ist der CRB in dieser Stichprobe der beste Index, allerdings allein als Funktion des Zeitraums.
 - Der GSCI ist zu 76 Prozent Energie, der DJ-AIG zu 33 Prozent und der CRB zu 18 Prozent; die höhere Volatilität des GSCI gehört zu dieser Energiekonzentration.
+- Für Aktienoptionen ist der passende Input die Volatilität der künftigen Aktienrenditen; sie lässt sich aus historischen Aktienrenditen schätzen oder aus gehandelten Aktienoptionen ableiten.
+- Die Aktienkursvolatilität ist eine vernünftige Schätzung der Wertspanne großer Projekte, die das aktuelle Geschäftsmodell nur ausweiten oder verlängern. Bei Projekten mit deutlich anderem Modell muss die Volatilitätsschätzung zur Wertspanne des neuen Geschäfts passen.
+- Volatilität ist die Variabilität des künftigen Werts von S. Sie ist oft schwer präzise zu messen, aber ein inneres Merkmal des künftigen Projektwerts.
+- Im Vertriebsbeispiel wird eine jährliche Volatilität von 50 Prozent angesetzt, bei zwei Jahren Restlaufzeit und einem risikolosen Zins von 0,15 Prozent.
+- Als grobe Kalibrierung hat die durchschnittliche Large-Cap-Gesellschaft eine jährliche Aktienkursvolatilität von 35 bis 45 Prozent. Basiskonsumgüter liegen eher niedrig bei 30 bis 35 Prozent pro Jahr, Informationstechnologie oft bei 40 bis 50 Prozent pro Jahr, Biotechnologie und junge Technologieunternehmen bei 50 bis 100 Prozent pro Jahr.
+- Für Shopify wurde die historische Aktienvolatilität von etwa 50 Prozent verwendet, weil die Realoptionen das aktuelle Geschäft ausweiten sollten. In der Sensitivität von S/X wird diese Volatilität nicht verändert, weil sie ein inneres Merkmal des Unternehmens ist.
+- Die Aktienkursvolatilität kann die Wertspanne großer Projekte schätzen, die das aktuelle Geschäftsmodell nur ausweiten oder verlängern. Bei einem deutlich anderen Modell muss die Schätzung zur Wertspanne des neuen Geschäfts passen.
+- Volatilität ist die Variabilität des künftigen Werts von S, oft schwer präzise zu messen und doch ein inneres Merkmal des künftigen Projektwerts. Für Aktienoptionen lässt sie sich aus historischen Aktienrenditen schätzen oder aus gehandelten Optionen ableiten.
+- Höhere Volatilität erhöht den Optionswert, weil die Call-Option Abwärtsschutz hat: der Wert steigt mit dem möglichen S und fällt nicht entsprechend, wenn S zu niedrig für eine Ausübung ist.
+- Branchen mit niedriger Volatilität haben wenig Realoptionswert. Beratungen tun sich schwer, große positive Überraschungen zu erzeugen, weil sie ihre Leistung im Wesentlichen stundenweise verkaufen.
+- Die Nachschlagetabelle deckt nur Optionen mit zwei und drei Jahren ab, weil der Aufschub in kompetitiven Produktmärkten kurz ist.
 
 ## Funktionsweise
 

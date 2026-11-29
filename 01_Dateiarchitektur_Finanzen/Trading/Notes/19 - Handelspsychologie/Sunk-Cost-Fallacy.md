@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/19 - Handelspsychologie/19 - Handelspsychologie|19 - Handelspsychologie]]"
 weitere_hauptthemen: []
 unterthema: "Mentale Fehler"
@@ -10,19 +10,23 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Sunk-Cost-Fallacy
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Die Eskalationsfalle besteht darin, Wahlentscheidungen zu treffen, die vergangene Entscheidungen rechtfertigen. Vergangene Ausgaben von Geld oder Zeit, die nicht wieder hereingeholt werden können, nennen Ökonomen Sunk Costs.
+- Investoren wissen, dass Sunk Costs für die aktuelle Entscheidung irrelevant sind, und tun sich dennoch schwer, beides zu trennen.
+- Die Falle zeigt sich, wenn nach einem Kursrückgang noch mehr von derselben Aktie gekauft wird. Verluste werden langsam realisiert, und oft wird nur deshalb nachgekauft, weil früher schon gekauft wurde. Frühere Entscheidungen sind Geschichte; die aktuelle Entscheidung muss auf den heutigen Erwartungen beruhen, damit vergangene Fehler nicht aufgestockt werden.
+- Wer nur kauft, wenn Aktien mit ausreichendem Abschlag zu ihrem Erwartungswert notieren, vermeidet diese irrationale Eskalation.
+- Einen schiefgegangenen Zusammenschluss rückgängig zu machen ist schwierig und extrem teuer; Manager, deren Glaubwürdigkeit auf dem Spiel steht, verschärfen das Problem oft, indem sie gutes Geld schlechtem hinterherwerfen, in der flüchtigen Hoffnung, mehr Zeit und mehr Geld würden ihnen recht geben.
+- Übernahmen verlangen die volle Zahlung im Voraus für einen Nutzen, der erst später kommt, während Investitionen in Forschung, Kapazität oder Marketingkampagnen oft in Stufen erfolgen können; die finanzielle Uhr läuft bei einer Übernahme vom ersten Tag an auf die gesamte Investition.
 
 ## Funktionsweise
 

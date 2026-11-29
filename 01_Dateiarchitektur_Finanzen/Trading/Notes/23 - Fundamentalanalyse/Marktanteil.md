@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/23 - Fundamentalanalyse/23 - Fundamentalanalyse|23 - Fundamentalanalyse]]"
 weitere_hauptthemen: []
 unterthema: "Geschäftsqualität"
@@ -10,19 +10,51 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Marktanteil
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Das bloße Streben nach Marktanteil und Größe ist kein Allheilmittel. Southwest Airlines und der Stahlproduzent Nucor wurden mit überlegenen Geschäftsmodellen profitabler als ihre viel größeren Wettbewerber.
+- Mehr als drei Viertel der US-Branchen sind heute konzentrierter als Ende der 1990er Jahre, Folge erheblicher Fusionen. Die am stärksten konzentrierten Branchen haben höhere operative Gewinnmargen.
+- Ausreichend große Skaleneffekte geben größeren Firmen einen Kostenvorteil gegenüber kleineren Wettbewerbern und können neue Wettbewerber vom Eintritt abhalten.
+- Firmen, die auf Volumenwachstum fixiert sind, tun sich in Branchen mit schnellem technologischem Wandel und wechselnder Kundennachfrage schwer, den Kurs zu ändern. Marktführer verfallen oft teurer Bürokratie und Hybris.
+- Zur Branchenstruktur gehören Marktanteil, Ein- und Austrittsbarrieren, das Potenzial vertikaler Integration, die Drohung durch Ersatzprodukte, die Wettbewerbsformen und die Branchenrentabilität.
+- Beim Umsatzwachstum über das Volumen sind Branchenwachstum, Marktanteil und Kundenbindung, gemessen als Churn, die Schlüsselfragen.
+- Der Marktanteilstest prüft die Stabilität einer Branche. Er vergleicht Marktanteile über zwei Zeitpunkte, typischerweise drei oder fünf Jahre auseinander, und berechnet die durchschnittliche absolute Änderung. Je höher der Durchschnitt, desto mehr wandert der Anteil und desto unwahrscheinlicher hat eine einzelne Firma einen nachhaltigen Wettbewerbsvorteil.
+- Die mindesteffiziente Größe ist die kleinste Produktionsmenge, bei der die Stückkosten minimal sind. Sie sagt einem Herausforderer, wie groß die Vorabinvestition ist und welchen Marktanteil er braucht, um wettbewerbsfähig zu sein und Wert zu schaffen.
+- Junge Branchen haben in der Regel mehr Ein- und Austritt als ältere. Ein- und Austritt sind in allen Branchen aktiver, als Führungskräfte und Anleger gewöhnlich wahrnehmen.
+- In stabilen Branchen ändert sich die Wertschaffung von Jahr zu Jahr nur mäßig. Starke Verschiebungen sprechen für begrenzte Wettbewerbsvorteile. Vor allem große Firmen, die erheblichen Wert schaffen, sind logische Angriffsziele.
+- Eine wachsende Branche dämpft die Rivalität, weil Wettbewerber eher mit der Branche wachsen als ein Nullsummenspiel zu gewinnen. In stagnierenden Branchen steigt der eigene Wert nur, indem man ihn anderen wegnimmt. Nachlassendes Wachstum geht oft mit mehr Rivalität einher.
+- Wird ein Netzwerk dominant, wird es für einen Herausforderer schwer, Kunden abzuwerben. In Winner-take-all-Märkten wandern die Branchengewinne zum dominanten Spieler.
+- Domino’s ist gemessen am Einzelhandelsumsatz das größte Pizzunternehmen der Welt. Ende 2019 hatte es mehr als 17.000 Standorte in über 90 Märkten und mehr als 14 Milliarden Dollar Einzelhandelsumsatz; etwa 35 Prozent der Filialen liegen in den USA, der Rest international.
+- Der US-Pizzaumsatz lag 2019 bei grob 38 Milliarden Dollar, davon die Hälfte Abholung, 30 Prozent Lieferung und 20 Prozent Verzehr vor Ort. Domino’s hat 16 Prozent Anteil am Abholsegment und 35 Prozent am Liefersegment und konkurriert nicht im Verzehr-vor-Ort-Segment.
+- US-Marktanteile der Pizzarestaurants nach Umsatz, 2014 und 2019, absolute Fünfjahresänderung: Domino’s 9,9 auf 14,2 Prozent, Änderung 4,4; Pizza Hut 14,8 auf 11,9, Änderung 2,9; Little Caesars 7,9 und 7,9, Änderung 0,1; Papa John’s 6,4 auf 5,9, Änderung 0,5; andere Ketten 20,1 und 20,1, Änderung 0,1; Unabhängige 40,9 auf 40,0, Änderung 0,9. Die durchschnittliche absolute Änderung beträgt 1,5 Prozentpunkte (Tabelle 6.1, Technomic und CHD Expert).
+- Domino’s hat in den jüngeren Jahren stark Anteil gewonnen, während andere große Ketten Boden verloren. Die Kategorie ist über die letzten fünf Jahre um knapp unter 2 Prozent gewachsen. Auch die Unabhängigen verloren Anteil, passend zu einem säkularen Trend. Die gesamte Anteilsverschiebung ist im Vergleich zu anderen Branchen relativ gering und spricht für relative Stabilität.
+- Inhabergeführte Läden machen etwa 40 Prozent des Marktes aus. Neben den großen Pizzaketten konkurriert Domino’s mit Quick-Serve-Restaurants wie McDonald’s, Chick-fil-A und Yum! Brands, dem Eigentümer von Pizza Hut, KFC und Taco Bell.
+- Angebotsseitige Skaleneffekte stoßen wegen organisatorischer und bürokratischer Ineffizienz in der Regel an Grenzen, lange bevor ein Unternehmen seinen Markt dominieren kann. Unternehmen in physischen oder Dienstleistungskategorien erreichen deshalb selten dominante Marktanteile.
+- Nachfragegetriebene Skaleneffekte, bei denen der Wert mit der Zahl der Nutzer steigt, können zu Winner-take-most-Ergebnissen führen. Beispiele sind der Fahrdienst von Uber, das Nachrichtensystem von WhatsApp und die Restaurantbewertungen von Yelp. Das positive Feedback verstärkt sich oft, weil die Kosten einer zusätzlichen Einheit bei einem Wissensgeschäft sehr niedrig sind.
+- Shopify müsste erhebliche Marktdurchdringung erreichen, um für die bestehenden Geschäfte etwa 38 Prozent jährliches Umsatzwachstum in den ersten fünf Jahren und 35 Prozent in den zweiten fünf Jahren zu schaffen.
+- Marktführende Geschäfte bekommen den besten Blick auf Chancen, das Geschäft auszuweiten oder zu verlängern, und können mehr vom Wert behalten, weil sie den proprietären Charakter ihrer Realoptionen verstärken. Facebook und Amazon.com haben dadurch Wachstumsoptionen, die ihren Wettbewerbern fehlen.
+- Realoptionswert ist potenziell bedeutsam, wenn das Geschäft Marktführer ist, die Unsicherheit der Ergebnisse hoch ist und das Management Chancen schaffen, erkennen, bewerten und wendig ausnutzen kann. Die bloße Existenz der Optionen garantiert nicht, dass der Wert eingefangen wird.
+- Wird ein Produkt zum De-facto-Standard, wie Microsoft Windows für Desktop- und Laptop-Rechner, sichert ein Standard die Kompatibilität und zieht ergänzende Software an; nach dem Kampf um den Standard führt positives Feedback zur Marktdominanz, sobald eine Firma vorn liegt.
+- Die Gewinner eines Winner-take-most-Markts holen sich den Löwenanteil, und die potenziellen Kunden der Verlierer wandern zum Rivalen; auf jeden Gewinner kommen viele Verlierer, die ähnliche Investitionskosten tragen, aber zu wenig Umsatz erzeugen, um sie zu decken.
+- Bei Wissensgeschäften in Winner-take-most-Märkten zählt die Größe, und der Vorsprung des Ersten, der Skala erreicht, kann erheblich sein und die Erwartungen deutlich revidieren.
+- Manche führenden Firmen geben Skalenvorteile über niedrigere Preise an die Kunden weiter, um Umsatz und Marktanteil zu treiben.
+- Regulierung einer Branche kann den größeren etablierten Anbietern nützen, weil die Kosten der Befolgung als Eintrittsbarriere wirken.
+- Die Datenschutz-Grundverordnung der Europäischen Union, durchsetzbar ab Mai 2018, sollte die Macht von Technologiekonzernen wie Alphabet, der Mutter von Google, begrenzen.
+- Die Kosten der Befolgung für Unternehmen in der EU und in den USA werden auf über 280 Milliarden Dollar geschätzt.
+- Vielen kleineren Unternehmen fehlten die Mittel, die Anforderungen der Datenschutz-Grundverordnung zu erfüllen. Google gewann dadurch Marktanteil auf Kosten der Wettbewerber.
+- Der Tipping Point ist der Marktanteil, ab dem weitere Marktanteilsgewinne billiger zu erwerben sind, sodass ein einzelnes Unternehmen oder eine einzelne Technologie die übrigen verdrängt.
+- Für ein gegebenes Produkt entspricht der Tipping Point der kritischen Masse, einem Marktanteil, der den Erfolg sichert.
+- Ein Markt kippt wahrscheinlich, wenn die Nachfrage nach Vielfalt gering und die Skaleneffekte hoch sind. Geringe Nachfrage nach Vielfalt heißt, dass der Markt einen formellen oder einen faktischen Standard akzeptiert.
+- In anderen Wissensbranchen, etwa bei Medikamenten, ergibt Standardisierung wenig Sinn, weil die Nachfrager vielfältige Lösungen für ihre Bedürfnisse brauchen.
 
 ## Funktionsweise
 
@@ -38,9 +70,13 @@ aktualisiert: 2026-10-26
 
 ## Risiken und Grenzen
 
+- Die Aufgabe ist, Gewinner von Verlierern zu trennen: die Verlierer tragen ähnliche Investitionskosten wie die Gewinner und erwirtschaften nicht genug Umsatz, um diese Kosten auszugleichen.
 
 ## Beispiele
 
+- Große Händler wie Walmart, Costco und Amazon nutzen ihre Größe, um bei den Swipe Fees der Banken niedrigere Sätze auszuhandeln als kleinere Händler.
+- Bei globalen Smartphones nach Stückzahlen änderten sich die Anteile von 2014 auf 2019 so: Samsung von 24 auf 20 Prozent, Apple von 15 auf 13, Lenovo von 7 auf 3, Huawei von 6 auf 16, Xiaomi von 5 auf 8, LG von 5 auf 2, die übrigen von 38 auf 38. Die absoluten Änderungen betragen 4, 2, 4, 10, 3, 3 und 0 Prozentpunkte. Die durchschnittliche absolute Änderung ist 4. Quelle ist Counterpoint Research.
+- Anfang 2014 senkte Didi Dache die Tarife und führte Subventionen ein, um Marktanteil zu gewinnen. Kuadi Dache zog sofort nach. In weniger als sechs Monaten gaben die Firmen 325 Millionen Dollar aus. Im Juni 2014 ließen sie nach, die relativen Marktanteile lagen ähnlich wie zuvor. 2015 fusionierten sie.
 
 ## Unterschiedliche Quellenpositionen
 

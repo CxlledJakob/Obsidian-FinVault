@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/25 - Unternehmenskennzahlen/25 - Unternehmenskennzahlen|25 - Unternehmenskennzahlen]]"
 weitere_hauptthemen: []
 unterthema: "Cashflow und Effizienz"
@@ -10,19 +10,20 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Cash Conversion Cycle
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Der Cash Conversion Cycle misst, wie viele Tage ein Unternehmen braucht, um Investitionen in Vorräte und andere Ressourcen in Cashflows aus Umsätzen umzuwandeln.
+- Der Cash Conversion Cycle misst, wie viele Tage ein Unternehmen braucht, um seine Investitionen in Vorräte in Cashflows zu verwandeln.
 
 ## Kernaussagen
 
+- Ein besserer Cash Conversion Cycle ist eine Form der Investitionseffizienz, also der Fähigkeit, für ein gegebenes Niveau von Umsatz und operativem Gewinn weniger Kapital zu binden.
 
 ## Funktionsweise
 
@@ -41,6 +42,10 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Mondelez verbesserte den Zyklus von 2013 bis 2020 von 39 Tagen auf minus 35 Tage und kassiert damit Cash, bevor es seine Lieferanten bezahlt.
+- Die Working-Capital-Effizienz von Mondelez setzte mehr als 3,6 Milliarden Dollar Kapital frei.
+- Walgreens Boots Alliance verbesserte den Cash Conversion Cycle durch ein Programm zur Erneuerung von Logistik und Nachschub von 34 Tagen im Geschäftsjahr 2011 auf 3 Tage im Geschäftsjahr 2019.
+- Bei Walgreens sanken die Vorratstage von 53 auf 32, und der geringere Working-Capital-Bedarf beeinträchtigte den Ausblick für Umsatz und operativen Gewinn nicht.
 
 ## Unterschiedliche Quellenpositionen
 

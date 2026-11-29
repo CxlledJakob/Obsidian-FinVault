@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Quality-Effekt
@@ -49,6 +49,8 @@ aktualisiert: 2026-11-05
 - Bei hohem Sentiment betragen die Renditen der nächsten zwölf Monate, Dezil 10 gegen Dezil 1: Größe 11,8 gegen 8,8 Prozent, Differenz 3,0; Alter 13,3 gegen 3,0, Differenz 10,3; Varianz der Renditen 3,6 gegen 17,3, Differenz −13,7; Profitabilität 11,2 gegen 4,2, Differenz 7,0; Dividendenzahler 13,8 gegen 5,3, Differenz 8,5.
 - Bei niedrigem Sentiment lauten dieselben Renditen: Größe 11,0 gegen 28,4, Differenz −17,4; Alter 14,9 gegen 21,2, Differenz −6,4; Varianz 28,9 gegen 12,1, Differenz 16,8; Profitabilität 18,8 gegen 31,1, Differenz −12,2; Dividende 14,2 gegen 27,8, Differenz −13,7.
 - Dezil 10 ist groß, alt, riskant, hochprofitabel und dividendenzahlend. Dezil 1 ist klein, jung, risikoarm, unprofitabel und ohne Dividende.
+- Qualität beurteilt, ob ein Unternehmen Investitionen getätigt hat, die eine Rendite über den Kapitalkosten erwirtschaften.
+- In derselben Zerlegung verbindet Momentum frühere Kursbewegungen mit Gewinnrevisionen, und die Bewertung ist die Lücke zwischen Preis und Wert in einem Cashflow-Modell.
 
 ## Funktionsweise
 

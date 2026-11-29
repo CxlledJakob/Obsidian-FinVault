@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/23 - Fundamentalanalyse/23 - Fundamentalanalyse|23 - Fundamentalanalyse]]"
 weitere_hauptthemen: []
 unterthema: "Geschäftsqualität"
@@ -10,19 +10,28 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Wechselkosten
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Wechselkosten gehören zu den Bestimmungsgrößen der Käufermacht, neben Käuferkonzentration, Informationsstand, Ersatzprodukten und der Bedeutung des Angebots für den Käufer.
+- Lieferanten sind gut positioniert, wenn ihre Produkte erhebliche Wechselkosten haben, wenn sie konzentrierter sind als die Abnehmerbranche oder wenn sie nicht durch Ersatzprodukte bedrängt werden.
+- Die Kosten des Wechsels vom Produkt eines Lieferanten zum Produkt eines anderen gehören zu den Eintrittsbarrieren, neben Kapitalbedarf, Marken und Kundentreue, Vertriebszugang, Skaleneffekten und staatlicher Regulierung.
+- Lock-in entsteht, wenn Kunden Nutzungskompetenz für ein Produkt aufgebaut oder Unternehmensstandards gesetzt haben. Sie zögern dann zu wechseln, selbst wenn ein Konkurrenzprodukt besser ist oder weniger kostet. Die Firma hat die Kunden gebunden, und sie sind offener für hochprofitable Upgrades als für Produkte anderer Anbieter.
+- Shapiro und Varian nennen mehrere Formen von Lock-in, darunter markenspezifisches Training und Loyalitätsprogramme.
+- Plattformen werden so Bestandteil von Ökosystemen, dass sie für die Nutzer erhebliche Wechselkosten erzeugen.
+- Lock-in macht Kunden offener für hochprofitable Produkt-Upgrades als für Produkte anderer Anbieter. Shapiro und Varian nennen als Formen unter anderem markenspezifisches Training und Loyalitätsprogramme.
+- Haben Kunden Nutzungskompetenz für ein Produkt aufgebaut oder Unternehmensstandards gesetzt, zögern sie zu wechseln, selbst wenn ein Konkurrenzprodukt besser ist oder einen niedrigeren Preis hat.
+- Die Substitutionsdrohung ist erheblich. Pizza konkurriert mit vielen anderen Angeboten, und Kunden können eine Wahl leicht durch eine andere ersetzen; das stetige Wachstum der Kategorie spricht dafür, dass Verbraucher weiter Wert und Genuss darin finden.
+- Die zweite Substitutionsdrohung ist die Art der Lieferung. Aggregatoren wie DoorDash und Uber Eats werden der Gastronomie-Wertschöpfungskette Gelegenheit geben, sich auf sie auszurichten, und den Verbrauchern reichlich Möglichkeit, zu niedrigen Kosten zwischen Essensangeboten zu wechseln.
+- Marken der großen Etablierten senken die Suchkosten der Kunden und gehören zu den Vorteilen gegenüber Neueinsteigern.
 
 ## Funktionsweise
 
@@ -41,6 +50,7 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Plattformbeispiele sind Shopify, Stripe, das Windows-Ökosystem von Microsoft und Amazon Web Services. Shopify gibt Händlern Werkzeuge und handelt nicht direkt mit deren Kunden.
 
 ## Unterschiedliche Quellenpositionen
 

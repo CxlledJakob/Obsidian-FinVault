@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Gewinnwachstum
@@ -98,6 +98,22 @@ aktualisiert: 2026-11-05
 - Die Geschichte, das Internet werde die Art des Geschäftslebens ändern, ist wahrscheinlich wahr und übersetzt sich trotzdem nicht notwendig in Gewinne für die Anleger.
 - Anleger, die von China und seinem Wachstumspotenzial eingenommen sind, täten gut daran, die Geschichte zu studieren. Die Abhängigkeit von Geschichten ist ein Grund, warum sie Jahr für Jahr in die Wachstumsfalle laufen.
 - Montier bezweifelt nicht, dass einzelne Growth-Anleger sehr erfolgreich sind. Die Empirie zeigt trotzdem, dass die Auswahl von Wachstumssiegern außergewöhnlich schwer ist. Billige Aktien bieten dagegen eine Sicherheitsmarge gegen Enttäuschung, ausgeführt in Global Equity Strategy vom 16. März 2005, Bargain Hunter.
+- Gewinnwachstum und Wachstum des Shareholder Value sind nicht dasselbe.
+- Aktienkurse hängen nur lose am Gewinnwachstum. Änderungen der Erwartungen über künftige Cashflows treiben Shareholder Value und Aktienkurs.
+- Ausgewiesenes Gewinnwachstum kann die Erwartungen der Anleger senken und den Kurs fallen lassen, auch wenn es mit einem Anstieg des Shareholder Value einhergeht.
+- Der Shareholder Value bleibt unverändert, wenn der Barwert der zusätzlichen Mittelzuflüsse dem Barwert der Investition entspricht.
+- Liegt die Rendite neuer Investitionen unter den Kapitalkosten, sinkt der Shareholder Value, während die Gewinne steigen.
+- EGI hat im vereinfachten Beispiel keine Schulden und keinen zusätzlichen Investitionsbedarf, sodass Gewinn und Cashflow identisch sind. Diese Vereinfachung ändert die Schlüsse nicht.
+- Die letzte Gewinnrechnung von EGI, in Millionen Dollar: Umsatz 100, operative Kosten 85, operativer Gewinn 15 bei 15 Prozent Marge, Steuern 3 bei 20 Prozent, Gewinn 12.
+- Hält EGI Umsatz und Margen auf absehbare Zeit, beträgt der Shareholder Value bei 8 Prozent Eigenkapitalkosten 12 Millionen geteilt durch 8 Prozent, also 150 Millionen Dollar.
+- Investiert EGI heute 15 Millionen Dollar eigenen Cash und steigert den Umsatz um 10 Prozent bei bleibender Vorsteuermarge von 15 Prozent, lautet das Folgejahr: Umsatz 110,0, operative Kosten 93,5, operativer Gewinn 16,5, Steuern 3,3, Gewinn 13,2 Millionen Dollar.
+- Der Shareholder Value ist dann 165 Millionen Dollar, also 13,2 Millionen geteilt durch 8 Prozent, minus der Investition von 15 Millionen, und bleibt 150 Millionen. Trotz 10 Prozent Gewinnwachstum ändert sich der Wert nicht.
+- Die Investition von 15 Millionen Dollar erhöht den jährlichen Nachsteuer-Cashflow um 1,2 Millionen Dollar, und dieser Strom ist bei 8 Prozent genau 15 Millionen Dollar wert.
+- Im zweiten Fall wächst der Umsatz um 20 Prozent bei 30 Millionen Dollar Investition, die Vorsteuermarge auf den Zusatzumsatz beträgt 10 statt 15 Prozent. Das Folgejahr: Umsatz 120,0, operative Kosten 103,0, operativer Gewinn 17,0, Steuern 3,4, Gewinn 13,6 Millionen Dollar.
+- Der Gewinn steigt dabei von 12 auf 13,6 Millionen Dollar, also um 13,3 Prozent. Der Shareholder Value beträgt 170 Millionen, 13,6 Millionen geteilt durch 8 Prozent, minus 30 Millionen Investition, also 140 Millionen Dollar, 10 Millionen weniger.
+- Warren Buffett: Wachstum ist nur eine Komponente der Wertgleichung, gewöhnlich ein Plus und manchmal ein Minus.
+- Aktien von Firmen mit ausgezeichneten langfristigen Aussichten liefern nicht immer überlegene Aktionärsrenditen. Ist die Leistung im Kurs voll vorweggenommen, ist die vom Markt geforderte Rendite zu erwarten.
+- Growth-Manager konzentrieren sich auf Firmen, die Umsatz und Gewinn schnell steigern und in der Regel zu hohen Kurs-Gewinn-Verhältnissen notieren.
 
 ## Funktionsweise
 

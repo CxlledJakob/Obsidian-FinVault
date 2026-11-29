@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/23 - Fundamentalanalyse/23 - Fundamentalanalyse|23 - Fundamentalanalyse]]"
 weitere_hauptthemen: []
 unterthema: "Geschäftsqualität"
@@ -10,40 +10,129 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Wettbewerbsvorteil
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Firmen verfolgen Strategien, um einen Wettbewerbsvorteil zu erreichen: ein Gut oder eine Dienstleistung billiger herzustellen als die Konkurrenz oder es mit einem Aufschlag auf den Marktdurchschnitt zu bepreisen.
 
 ## Kernaussagen
 
+- Marktpreise bilden Cashflows weit in die Zukunft ab. Für Firmen mit starken Wettbewerbsvorteilen kann der Zeitraum wertschaffender Cashflows, der den Kurs rechtfertigt, bis zu zwanzig Jahre betragen. Oft reichen schon etwa zehn Jahre.
+- Firmen, die Renditen über den Kapitalkosten erzielen, ziehen Wettbewerb an, der diese Renditen bis zum Ende des Prognosezeitraums auf die Kapitalkosten drückt.
+- Die ersten drei Fortführungsmethoden unterstellen, dass weitere Investitionen danach keinen Wert schaffen und zusätzliches Wachstum den Shareholder Value nicht erhöht.
+- Die Fortführungswertmethode muss zu den Annahmen über die Wettbewerbsposition am Ende des expliziten Prognosezeitraums passen.
+- Der Kapitalkostensatz im Fortführungswert soll zur erwarteten Wettbewerbsposition nach dem Prognosezeitraum passen. Bei jungen Firmen sinken Risiko und Kapitalkosten oft mit der Reife.
+- Marktimplizite Prognosezeiträume von Firmen derselben Branche clustern und können sich über die Zeit ändern. Historische Kurse legen insgesamt etwa fünf bis fünfzehn Jahre nahe.
+- Preissetzungsmacht nach dem Prognosezeitraum, etwa die Fähigkeit, Preise mit der Inflation anzuheben, gehört zur Wettbewerbsposition. Stabile Branchen mit niedriger Preiselastizität sind dafür am besten aufgestellt.
+- Ob eine Firma höhere Sachanlagekosten durch höhere Verkaufspreise oder durch effizientere Anlagennutzung ausgleichen kann, bestimmt mit, wie brauchbar die historische Investitionsquote für die Beurteilung der Erwartungen ist.
+- Nachhaltige Wertschaffung ist das Kennzeichen von Wettbewerbsvorteil. Das Management schafft Wert durch Investitionen, deren Rendite die Kapitalkosten übersteigt, und der Vorteil hängt an der Qualität und der Umsetzung der Strategie.
+- Der sicherste Weg, von Erwartungsrevisionen zu profitieren, ist, Verschiebungen der Wettbewerbsdynamik vorwegzunehmen. Diese Verschiebungen ändern den Ausblick für Umsatz, Kosten oder Investitionen, die Wertauslöser des Prozesses.
+- Anleger spielen ein anderes Spiel als das Management. Sie erzielen überlegene Renditen, wenn sie Revisionen der Markterwartungen richtig vorwegnehmen. Sie verdienen keine hohen Renditen mit den besten wertschaffenden Firmen, wenn der Kurs diese Leistung schon voll abbildet. Gute Unternehmen sind nicht zwingend gute Aktien.
+- Wettbewerbsvorteil wird auf drei Ebenen beurteilt: zuerst die groben Eigenschaften der Branche, dann die Branchenanalyse, in der Attraktivität aus Marktmerkmalen und Branchenstruktur besteht, und zuletzt die firmenspezifischen Vorteilsquellen.
+- Marktmerkmale sind Marktwachstum, Angebot und Nachfrage auf Kunden- und Lieferantenseite, die Innovationsrate und regulatorische Verschiebungen. Zur Branchenstruktur gehören Marktanteil, Ein- und Austrittsbarrieren, vertikale Integration, Ersatzprodukte, Wettbewerbsformen und Branchenrentabilität.
+- Eine einzelne Firma hat in der Regel wenig Einfluss auf die Branchenattraktivität. Leistung und Wettbewerbsposition hängen an den gewählten Strategien, etwa Produktqualität, Technologie, vertikale Integration, Kostenposition, Service, Preis, Markenidentität und Vertriebskanal, zusammen mit der Umsetzungsfähigkeit.
+- Die gemeinsame Stärke der fünf Kräfte bestimmt das Wertschöpfungspotenzial einer Branche. Dieses Potenzial unterscheidet sich von Branche zu Branche, aber die Strategien der einzelnen Firma bestimmen am Ende ihren nachhaltigen Wettbewerbsvorteil.
+- Die fünf Kräfte sind die Substitutionsdrohung, die Käufermacht, die Lieferantenmacht, die Eintrittsbarrieren und die Rivalität unter den bestehenden Firmen. Das Rahmenwerk gilt für die meisten Branchen und besonders dort, wo Käufer, Lieferanten und Wettbewerber klar abgrenzbar sind, die Muster reif und relativ vorhersehbar sind und physisches Kapital im Zentrum der Wertschaffung steht.
+- Der geschaffene Wert ist die Zahlungsbereitschaft minus den Opportunitätskosten, einschließlich der Opportunitätskosten des Kapitals. Differenzierung erhöht die Zahlungsbereitschaft bei wettbewerbsfähigen Kosten und heißt höherer relativer Preis. Kostenführerschaft heißt niedrigere relative Kosten bei ausreichendem Preis, aus niedrigeren operativen Kosten oder effizienterem Kapitaleinsatz. Der doppelte Vorteil ist selten. Viele Disruptionen gelingen über niedrigere Kosten und weniger Kapitalbedarf.
+- Ersatzprodukte begrenzen die durchsetzbaren Preise und damit die Renditen. Eine Branche, die Preiserhöhungen mächtiger Lieferanten nicht weitergeben kann, ist unattraktiv. Verkäufer von Commodities an wenige Käufer stehen schlechter da als Verkäufer differenzierter Produkte an eine diverse Käuferschaft.
+- Eintrittsbarrieren umfassen Kapitalbedarf, Marken und Kundentreue, Vertriebszugang, Skaleneffekte, Wechselkosten und staatliche Regulierung. Austrittsbarrieren hängen von der Höhe der Investition und der Spezifität der erworbenen Assets ab. Geringer Investitionsbedarf und unspezifische Assets bedeuten niedrige Ein- und Austrittsbarrieren.
+- Wie heftig Etablierte auf einen Einsteiger reagieren, hängt von der Spezifität der Assets ab, nicht allein von der investierten Summe, außerdem von der mindesteffizienten Größe, von Überkapazität und von der Reputation als Kämpfer oder als entgegenkommend. Assets, die nur in einem bestimmten Markt wertvoll sind, werden hart verteidigt. Formen der Spezifität sind Standort, physische Anpassung an ein Geschäft, zweckgebundene Assets für einen bestimmten Käufer und spezifisches Wissen der Mitarbeiter.
+- Die mindesteffiziente Größe ist die kleinste Produktion mit minimalen Stückkosten. Davor sinken die Stückkosten in den meisten Branchen mit der Menge, danach liegen konstante Skalenerträge vor. Überkapazität führt dazu, dass ein Einsteiger die Preise drückt.
+- Viel Kooperation bei Preis und Kapazität, nicht als explizite Absprache, bedeutet geringe Rivalität und attraktive Renditen. Intensives Unterbieten oder alleiniges Erweitern der Kapazität erschwert hohe Renditen. Die Rivalität ist geringer, wenn Ziele, Zeithorizonte, Anreize, Eigentümerstrukturen und Unternehmensphilosophien ähnlich sind. Börsennotierte, private und von Private Equity gehaltene Firmen haben oft disparate Ziele.
+- Eine wachsende Branche dämpft die Rivalität. Stagnierende Branchen ähneln Nullsummenspielen. Nachlassendes Wachstum geht oft mit mehr Rivalität einher. Hohe Vorproduktionskosten erzeugen starken Anreiz, Volumen zur Kostendeckung zu treiben. Hohe Nachfrageschwankung plus hohe Fixkosten birgt das Risiko, selbst auf dem Hoch zu viel zu investieren, mit intensivem Wettbewerb am Zyklustief.
+- Der Marktanteilstest misst die durchschnittliche absolute Änderung der Anteile über typischerweise drei oder fünf Jahre. Je höher sie ist, desto unwahrscheinlicher ist ein nachhaltiger Vorteil einer einzelnen Firma. Bei globalen Smartphones lag sie von 2014 bis 2019 bei 4 Prozentpunkten.
+- Die Value-Pool-Analyse trägt eine Größe, etwa Umsatz oder Vermögen, gegen die Spanne aus operativer Gewinnmarge und Schwellenmarge ab. Die Schwellenmarge ist die Marge, bei der genau die Kapitalkosten verdient werden. In stabilen Branchen ändert sich die Wertschaffung von Jahr zu Jahr wenig. Starke Verschiebungen sprechen für begrenzte Vorteile. Große, stark wertschaffende Firmen sind logische Angriffsziele.
+- Wettbewerbsvorteil erkennt man nicht an Funktionen oder am Unternehmen insgesamt, sondern an den diskreten Aktivitäten, mit denen die Firma das Angebot entwirft, herstellt, vermarktet, liefert und unterstützt. Jede Aktivität trägt zum Vorteil bei oder zehrt an ihm. Der Vergleich der Wertketten in der Branche zeigt die Unterschiede.
+- Überlegener Wert verlangt, Aktivitäten anders auszuführen oder andere Aktivitäten auszuführen, und das erzwingt Trade-offs. Eine Wertkette, die den Wettbewerbern stark gleicht, ist Porters Wettbewerb darum, der Beste zu sein, und ein Weg zu schwacher Leistung. Technologie lässt Wertketten zerfallen. Spezialisten bedrohen vertikal integrierte Firmen, die von wenigen Aktivitäten leben.
+- Wissensgüter haben hohe Anfangskosten und niedrige Grenzkosten und können eine Zeit lang steigende statt sinkende Erträge haben. Netzwerkeffekte und Lock-in verschieben Gewinne und Erwartungen zum dominanten Spieler. Grundprinzipien der Ökonomie bleiben laut Shapiro und Varian gültig, die Bewertung muss physische und Wissensgeschäfte aber unterscheiden.
+- Diese Lagebeurteilung ist die Grundlage dafür, ob eine Firma die im Aktienkurs enthaltenen Erwartungen an die finanzielle Leistung erfüllt, verfehlt oder übertrifft.
+- Der marktimplizite Prognosehorizont heißt auch Competitive Advantage Period. Er misst, wie lange der Markt Renditen auf zusätzliche Investitionen über den Kapitalkosten erwartet, und liegt bei US-Aktien meist zwischen fünf und fünfzehn Jahren, von null bis dreißig Jahre bei starker Position.
+- Liegt der Horizont deutlich über oder unter dem der Branchenpeers, sind die kursimpliziten Werttreiber zu prüfen. Ist das Wettbewerbsprofil nahe am Branchenschnitt, kann ein kurzer Horizont eine Kaufgelegenheit und ein langer eine Verkaufsgelegenheit anzeigen.
+- Der sicherste Weg, Erwartungsrevisionen vorwegzunehmen, ist, Verschiebungen der Wettbewerbsdynamik zu erkennen. Historie und Branchenlandschaft zeigen, welche operativen Werttreiber am stärksten geschwankt haben und wie stabil die Branche wirkt, und prüfen so die Spannen der Erwartungen.
+- Management will Renditen über den Kapitalkosten. Anleger wollen Änderungen der Markterwartungen richtig vorwegnehmen. Das sind verschiedene Hürden.
+- Eine Firma schafft Wert, wenn die Zahlungsbereitschaft der Kunden die Opportunitätskosten übersteigt. Vorteil entsteht durch überdurchschnittliche Zahlungsbereitschaft, unterdurchschnittliche Kosten oder beides. Die Wertkette lokalisiert die Quellen des Vorteils.
+- Die fünf Kräfte beleuchten die Treiber der Branchenrentabilität. Das Modell der disruptiven Innovation zeigt Verwundbarkeit und Chance.
+- Die Gesetze der Ökonomie haben sich nicht geändert, aber physische Geschäfte und Wissensgeschäfte haben unterschiedliche Eigenschaften. Dass viele dieser Firmen vor allem in immaterielle Assets investieren, hebt Branchentreiber und konkrete Vorteilsquellen nicht auf.
+- Expectations Investing verbindet die Erwartungsinfrastruktur mit der Wettbewerbsanalyse. Es geht nicht nur um künftige Änderungen der operativen Werttreiber, sondern darum, wo möglicherweise lohnende Gelegenheiten liegen.
+- Aggregatoren genießen Skaleneffekte, die eine gewaltige Eintrittsbarriere bilden. Plattformen werden so Teil von Ökosystemen, dass für die Nutzer erhebliche Wechselkosten entstehen.
+- Domino’s konkurriert in einer relativ stabilen Branche, die in der Summe bescheidenen Wert schafft, und hat durch strategische Entscheidungen erheblichen Wert hinzugefügt: Fokus auf Lieferung und Abholung statt Verzehr vor Ort, attraktive Franchise-Ökonomie über Technologie und Fortressing sowie Skaleneffekte bei Beschaffung, Technologie und Werbung.
+- Der Verzicht auf nennenswerten Verzehr vor Ort erlaubt kleinere und günstigere Filialen, operative Einfachheit bei der Zubereitung und effizienteren Arbeitseinsatz. Lieferung und Abholung sind auf hohe Effizienz ausgelegt, verstärkt durch lokale Skaleneffekte hoher Filialdichte; die Bestellungen je Markt und Stunde liegen deutlich über dem Branchenschnitt.
+- Gegenüber Pizza Hut und Papa John’s hat Domino’s mit die niedrigsten Bau- und Eröffnungskosten und mit die höchsten Gewinne je Filiale. Die Cash-on-Cash-Rendite liegt über 40 Prozent, der Schnitt der Quick-Serve-Branche bei 15 bis 20 Prozent. Die durchschnittlichen EBITDA-Filialgewinne der US-Franchisenehmer haben sich von 2011 bis 2019 verdoppelt.
+- Technologie unterscheidet Domino’s. Es ist lange führend bei digitalen Systemen, einschließlich des PULSE-Systems am Point of Sale, das Franchisenehmern Effizienz gibt und dem Management Information liefert. Mehr als die Hälfte des globalen Einzelhandelsumsatzes kam aus digitalen Kanälen; das Loyalitätsprogramm hat mehr als 25 Millionen aktive Nutzer, die Datenbank 85 Millionen Kunden.
+- Die finanzielle Gesundheit der Franchisenehmer ist kritisch, weil die Umsätze von Domino’s eine direkte Funktion der Franchise-Umsätze sind. In den USA handelt das Unternehmen direkt mit den Franchisenehmern, international über Master-Franchisenehmer mit geografischen Markenrechten.
+- In acht der zehn größten Märkte, gemessen an der Filialzahl, liegen die Master-Franchises bei börsennotierten Unternehmen, darunter Jubilant FoodWorks in Indien, Domino’s Pizza Group im Vereinigten Königreich und Domino’s Pizza Enterprises in Australien. Profitable Franchisenehmer und gute Beziehungen zu ihnen sind entscheidend für ein gesundes Ökosystem.
+- Das Supply-Chain-Geschäft ist das größte Segment, soll aber kein Profitcenter sein, sondern attraktive Franchise-Ökonomie ermöglichen. Andere Ketten haben ebenfalls eigene Liefergesellschaften; kleinere Betreiber nutzen Distributeure, die weniger auf das einzelne Restaurant ausgerichtet sind.
+- Strategie sind Abwägungen. Die wichtigste Entscheidung ist, keinen nennenswerten Verzehr vor Ort anzubieten. Preise zu unterbieten ist für Rivalen sehr schwer, weil Domino’s im Wertsegment steht und niedrige Kosten hat; Fortressing erschwert lokale Konkurrenz zusätzlich.
+- Die fünf Kräfte: Substitution über andere Essenswahl und über Lieferaggregatoren ist erheblich; Käufermacht fordert das Wertsegment nicht heraus; Lieferantenmacht ist wegen langfristiger Verträge und Ausweichmöglichkeit keine wesentliche Sorge; Eintrittsbarrieren wirken oberflächlich niedrig, Etablierten helfen aber Skalen, Marken und Daten; Rivalität ist hoch, Preisunterbietung aber schwer.
+- Die wenigen hundert eigenen Filialen dienen dazu, neue Technologie, die Wirksamkeit von Aktionen und operative Verbesserungen zu testen. Nahezu alle übrigen Filialen gehören unabhängigen Franchisenehmern.
+- Das Verhältnis S/X hängt von der Investitionsrendite ab, die Wettbewerbsposition und Branchenrenditen wahrscheinlich machen. Je höher diese Rendite, desto höher S/X. Die Ausübungsstrategien der Wettbewerber sind einzubeziehen.
+- Wettbewerb drückt die Renditen in vielen Branchen auf die Kapitalkosten, ein S/X von 1,0.
+- Normales Wachstum gehört in den Discounted Cashflow; mit Realoptionen wird nur der Wert innovativer Projekte bewertet, die von der üblichen Geschäftslinie abweichen.
+- Amazon.com begann als Online-Buchhandlung und baute über Kundenbasis, Markenname und Infrastruktur ein Portfolio von Realoptionen auf, das es in den folgenden Jahrzehnten ausübte.
+- Für die Wertschaffung über die Wirtschaftslandschaft braucht es keine neuen Regeln, die Grundlagen des Expectations Investing tragen alle Firmen; die Ökonomie der Wertschaffung ändert sich nicht, wohl aber die Merkmale physischer, Dienstleistungs- und Wissensgeschäfte.
+- Strategische Wahl bei Produktqualität, Technologie, Kostenposition, Service, Preis, Marke, Partnerschaften und Vertriebskanälen sowie die Merkmale der Kategorie formen Umsatz, Kosten und Investitionen.
+- Manche Händler sind besser als andere wegen überlegener Geschäftsmodelle oder Ausführung, aber das Umsatzwachstum eines physischen Geschäfts beruht letztlich auf dem Wachstum der Anlagen.
+- Wer eine kostensenkende Technik zuerst einführt, kann der Technologiekurve voraus bleiben, dauerhaft niedrigere Kosten als die Konkurrenz halten und höher profitabel sein als die Vergleichsgruppe.
+- Skalenvorteile werden oft für alle außer den führenden physischen und Dienstleistungsfirmen wegkonkurriert; bei Wissensgeschäften in Winner-take-most-Märkten kann der Vorteil, als Erster Skala zu erreichen, erheblich sein.
+- De-facto-Standards und Netzwerkeffekte können zu Marktdominanz führen, und höher wahrgenommener Wert, wie bei Apple oder Gucci, trägt Premiumpreise.
+- Vorteile verschieben sich auch durch staatliche Eingriffe in Form von Subventionen, Zöllen, Quoten und Regulierung.
+- Regulierung kann größeren Incumbents nützen, weil die Kosten der Einhaltung eine Eintrittsbarriere sind: die GDPR, durchsetzbar ab Mai 2018, sollte die Macht von Konzernen wie Alphabet begrenzen, die Compliance-Kosten für EU- und US-Firmen werden auf über 280 Milliarden Dollar geschätzt, kleinere Firmen konnten die Anforderungen oft nicht erfüllen, und Google gewann Marktanteil.
+- Einen Manager aus seiner Vergangenheit auf eine neue Rolle fortzuschreiben ist schwierig: von zwanzig Führungskräften, die andere Firmen in den zwölf Jahren bis 2001 von General Electric als Chef oder Vorsitzenden holten, ging die Hälfte in ähnliche Geschäfte, die Fähigkeiten übertrugen sich und die Firmen liefen gut, die anderen zehn gingen in andersartige Firmen, und diese kamen ins Straucheln, trotz des Ausbildungszentrums in Crotonville.
+- Mauboussin und Paul Johnson nennen die Prognoseperiode die Competitive Advantage Period. Der marktimplizite Prognosezeitraum wurde als Value Growth Duration eingeführt, in Alfred Rappaport, Creating Shareholder Value, 1986.
+- Ein Kurs-Gewinn-Verhältnis bündelt neben dem Diskontsatz die Nachhaltigkeit des Wettbewerbsvorteils, zusammen mit Umsatzwachstum, operativen Margen und Investitionsbedarf.
+- Reicht die Wertschaffung der etablierten Geschäfte nicht aus, den Aktienkurs zu erklären, verlängert das Bewertungsmodell die Dauer der Wertschaffung künstlich.
+- Regulierung kann den größeren Etablierten einen Vorteil verschaffen, weil die Befolgungskosten eine Eintrittsbarriere sind.
+- Die Datenschutz-Grundverordnung, durchsetzbar ab Mai 2018, sollte Konzerne wie Alphabet begrenzen. Die Befolgungskosten werden auf über 280 Milliarden Dollar geschätzt, kleineren Unternehmen fehlten die Ressourcen, und Google gewann Marktanteil.
+- Skaleneffekte bei den Investitionen sind nach den Autoren selten bedeutsam und gehen nicht in die Expectations-Infrastruktur ein.
+- Übernahmen kleiner Unternehmen durch große wirken oft nicht wertschaffend, können aber erheblichen Realoptionswert in Form von Verbundeffekten haben.
+- Ein Markt mit starken Netzwerkeffekten kippt wahrscheinlich bei geringer Nachfrage nach Vielfalt und hohen Skaleneffekten. Ab der kritischen Masse werden weitere Marktanteilsgewinne billiger, und ein Unternehmen oder eine Technologie kann die übrigen verdrängen.
 
 ## Funktionsweise
 
+- Die historische Entwicklung zeigt, welche operativen Werttreiber am stärksten geschwankt haben. Erwartet der Markt, dass ein Treiber sich wie in der Vergangenheit verhält, braucht es einen guten Grund für eine wahrscheinliche Revision.
+- Die historische Relevanz hängt vor allem von der verfügbaren Historie und der Branchenstabilität ab. Mehr Historie ist besser, weil sie frühere Branchenzyklen, Wettbewerbskonflikte und die Wirkung von Strategien zeigt. In stabilen Branchen ähnelt die Zukunft vermutlich der Vergangenheit. In schnell wechselnden Sektoren oder ganz neuen Branchen hat die Vergangenheit begrenzten praktischen Wert.
+- Eine Branchenkarte setzt die untersuchte Firma in die Mitte, Lieferanten üblicherweise links und Kunden rechts, möglichst alle Firmen, die die Rentabilität beeinflussen, geordnet nach Größe. Die Grenzen einer Branche sind nicht immer klar. Die Karte zeigt auch logische künftige Einsteiger, die Art der wirtschaftlichen Beziehung, etwa Vertrag, Best Efforts oder Zahlung je Nutzung, sowie Faktoren wie Arbeitsbeziehungen oder geopolitische Risiken.
+- Erwartungsinfrastruktur und Wettbewerbsanalyse zusammen legen die ökonomischen und strategischen Faktoren hinter den operativen Werttreibern offen. Eine Firma kann Kosteneinsparungen über niedrigere Preise weitergeben, um die Stückmenge zu steigern. Der Preisnachlass kann den Margenvorteil aufheben und bleibt wegen des Umsatzwachstums wichtig.
+- Die Branchenkarte setzt die Firma in die Mitte, Lieferanten links und Kunden rechts, geordnet nach Größe, und prüft künftige Einsteiger, die Art der Beziehung, etwa Vertrag, Best Efforts oder Zahlung je Nutzung, sowie Arbeitsbeziehungen und geopolitische Risiken. Die Grenzen einer Branche sind nicht immer klar.
+- Ein Einsteiger prüft zuerst die erwartete Reaktion der Etablierten und danach, ob Vorabbindungsverträge, Lizenzen, Patente, Lernkurve, Netzwerkeffekte oder Austrittskosten eine attraktive Rendite verhindern. Junge Branchen haben mehr Ein- und Austritt als ältere, und Ein- und Austritt sind überall aktiver, als üblicherweise wahrgenommen wird.
+- Die Wertkette ist besonders relevant für vertikal integrierte Aktivitäten, weil sie zeigt, welche Schritte relativ effizient sind und was sich verbessern oder auslagern lässt, und für Aktivitäten, die technologischem Wandel ausgesetzt sind. Aktivitäten sind nicht nur Kosten, sondern Schritte, die dem Endprodukt Wert hinzufügen. Der Blick geht über die Firma hinaus auf ein größeres Wertsystem, etwa die Abhängigkeit von Amazon von pünktlichen Zustellern.
+- Christensens Modell zeigt, wie Marktführer trotz vernünftiger Entscheidungen scheitern, weil sie heutige Kunden und Gewinne priorisieren und disruptive Angebote mit anfangs schwächerer Leistung, niedrigen Margen und kleinen Märkten übergehen.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Chancen liegen bei Firmen, deren Kostenstruktur aus der Reihe der Branche fällt, was eine Wertkettenanalyse zeigen kann, oder die Kosten besonders gut senken, ohne wertschaffende Geschäfte zu beschädigen; Kostenersparnisse können die Erwartungen in allen drei Kategorien revidieren, Wettbewerb gibt die Vorteile aber über niedrigere Preise weiter.
 
 ## Regeln und Kriterien
 
+- Eine Übernahme sollte keine Prämie rechtfertigen, wenn sie keinen dauerhaften Wettbewerbsvorteil verschafft; Wettbewerber können die Vorteile eines Deals häufig nachbauen und stehen nicht still, während der Käufer Synergien auf ihre Kosten erzeugen will.
 
 ## Risiken und Grenzen
 
+- Übernahmen erhöhen manchmal die Verwundbarkeit, weil die Integration die Aufmerksamkeit des Managements abzieht und Wettbewerber in der organisatorischen Unsicherheit Personal abwerben können.
+- Werden in der Integration wichtige Ressourcen aus bestehenden Geschäften abgezogen, können Rückgänge in diesen Geschäften die Leistungsgewinne der gekauften Geschäfte leicht aufheben.
+- Viele Übernahmen scheitern, weil die Konditionen die Erwartungslatte zu hoch legen: auch ohne Prämie stecken in den Kursen oft schon Verbesserungen, das aktuelle Niveau ohne Fortschritt trägt nur etwa 60 Prozent des Kurses nichtfinanzieller S&P-500-Firmen, und 30 bis 40 Prozent Prämie verlangen noch einmal eine deutliche Verbesserung.
 
 ## Beispiele
 
+- Im Preiskampf der chinesischen Taxi-Apps gaben Didi Dache und Kuadi Dache in weniger als sechs Monaten 325 Millionen Dollar aus. Die Marktanteile lagen danach ähnlich, 2015 fusionierten die Firmen.
+- Erfolgreiche Aggregatoren wie Google, Netflix, Airbnb und Amazon besitzen die Nutzerbeziehung, haben keine oder sehr niedrige Grenzkosten für zusätzliche Nutzer, und ihre Kosten der Nutzergewinnung sinken durch positives Feedback.
+- Plattformen wie Shopify, Stripe, das Windows-Ökosystem und Amazon Web Services schaffen ein Ökosystem und behalten einen kleinen Teil des geschaffenen Werts. Shopify handelt nicht direkt mit den Kunden der Händler.
+- Anfang Dezember 2019 führten überraschend höhere US-Zölle auf Stahl und Aluminium aus Brasilien und Argentinien zu scharfen Kursgewinnen der US-Stahlproduzenten.
+- Mit Proposition 22 im November 2020 behielten Rideshare- und Lieferfirmen die günstigere Einordnung der Fahrer als unabhängige Auftragnehmer; eine Pflicht zur Anstellung als Arbeitnehmer wäre deutlich teurer gewesen, und die Aktien von Uber und Lyft stiegen scharf.
+- Die acht Chefs in Thorndikes The Outsiders erzielten hervorragende Gesamtrenditen von sehr niedrigen Erwartungen aus, mit Schwerpunkt auf Kapitalallokation, unabhängigem Denken und langfristigem Wert.
+- David Cote verbesserte die operative Gewinnmarge von Honeywell ab Februar 2002 um 700 Basispunkte und schlug den S&P 500 über fünfzehn Jahre deutlich.
 
 ## Unterschiedliche Quellenpositionen
 
+- Peter Clark und Roger Mills finden je nach Dealart unterschiedliche Erfolgschancen: opportunistische Deals, in denen ein schwacher Wettbewerber an einen stärkeren verkauft, gelingen in etwa 90 Prozent der Fälle, operative Deals mit ähnlichen Betrieben haben eine überdurchschnittliche Erfolgswahrscheinlichkeit, transitional Deals mit dem Ziel Marktanteil haben eine sehr weite Spanne, weil oft hohe Prämien gezahlt werden, und transformative Deals, die den Käufer in eine andere Branche katapultieren, gelingen selten.
 
 ## Eigene Erkenntnisse
 

@@ -149,6 +149,13 @@ aktualisiert: 2026-11-29
 - George Orwell sagte, Menschen sähen die Zukunft nur voraus, wenn sie mit den eigenen Wünschen zusammenfalle, und die offensichtlichsten Tatsachen würden ignoriert, wenn sie unerwünscht seien.
 - Wason 1960 und Tversky und Kahneman 1974 zeigten, dass Menschen Information suchen, die den schon geglaubten Stand bestätigt, und Information vernachlässigen, die ihm widerspricht.
 - Confirmation Bias lässt Anleger jüngere Preisbewegungen als repräsentativ für die Zukunft ansehen. Sie schichten daraufhin Geld in Anlagen um, die kürzlich gestiegen sind, und die Trends laufen weiter, nach Tversky und Kahneman (1974).
+- Im Expectations-Investing kann der Bestätigungsfehler an zwei Stellen Fehler erzeugen: beim Lesen der preisimpliziten Erwartungen und beim Aktualisieren der eigenen Sicht, wenn neue Information eintrifft.
+- Beim Lesen der preisimpliziten Erwartungen soll die eigene Sicht zurückgestellt und die Analyse möglichst unparteiisch bleiben; die eigene Analyse wird erst eingeführt, nachdem die Sicht des Marktes verstanden ist.
+- Beim Aktualisieren nach neuer Information zögert man, Hinweise anzuerkennen, die zeigen, dass die Entscheidung falsch war, weil man recht behalten will.
+- Experimente zeigen, dass Investoren eher Artikel lesen, die ihre Sicht stützen, als Artikel, die ihr widersprechen.
+- Kluge Menschen sind für den Bestätigungsfehler besonders anfällig, weil sie außergewöhnlich gut darin sind, ihre Überzeugungen zu rechtfertigen.
+- Vorkehrungen sind, die eigenen Überzeugungen bei der PIE-Analyse beiseitezulegen, die Entscheidung aus verschiedenen Blickwinkeln zu betrachten und die eigene Sicht zu dokumentieren und diszipliniert zu aktualisieren, wenn neue Information das rechtfertigt.
+- Eine nützliche Technik gegen die Bestätigungsfalle ist, Fragen zu stellen, die die am stärksten gehegten Überzeugungen über ein Unternehmen und seine Branche herausfordern. Widerlegende Fragen öffnen den Blick für Alternativen, die nicht voll bedacht wurden, und verbessern Entscheidung und Anlageergebnis.
 
 ## Funktionsweise
 

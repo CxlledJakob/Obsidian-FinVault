@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Marktkapitalisierung
@@ -42,6 +42,10 @@ aktualisiert: 2026-11-05
 - Seit 1975 wuchs die Marktkapitalisierung mit 13 Prozent CAGR und der Preisindex mit 10 Prozent CAGR.
 - Das Datastream-Gesamtuniversum der USA ist breit genug, um die Verwässerung der letzten 30 Jahre zu zeigen; beim S&P 500 sank das Verhältnis von Marktkapitalisierung zu Preis 1988–1991.
 - Das Wachstum dieses Verhältnisses 1970–2002 beträgt im Vereinigten Königreich 4,7 Prozent, in Deutschland 4,5, in Frankreich 8,7 und in Japan 3,2 Prozent.
+- Kritiker führen Belege an, dass neben Beta auch die Unternehmensgröße, das Markt-zu-Buchwert-Verhältnis, die Profitabilität, das Vermögenswachstum und das Momentum zum Verständnis der erwarteten langfristigen Aktienrenditen beitragen.
+- Eine Theorie, die diese Faktorresultate erklärt, gibt es nach den Autoren nicht.
+- Trotz der Zweifel am CAPM bleibt es das am weitesten verbreitete Modell für Risiko und Rendite. Berk und van Binsbergen, Financial Analysts Journal 2017, finden, dass Investoren den Diskontsatz mit dem CAPM berechnen.
+- Die Autoren rechnen die Eigenkapitalkosten mit dem CAPM, halten seine Verwendung aber nicht für entscheidend für den Erfolg des Expectations Investing.
 
 ## Funktionsweise
 
@@ -60,6 +64,8 @@ aktualisiert: 2026-11-05
 
 ## Beispiele
 
+- Domino's hatte im August 2020 39,3 Millionen ausstehende Aktien und notierte bei etwa 418 Dollar, entsprechend einer Marktkapitalisierung von etwa 16 Milliarden Dollar.
+- Im Bewertungsmodell erreicht der Shareholder Value von Domino's Ende 2027 16.437,0 Millionen Dollar oder 417,71 Dollar je Aktie und trifft damit den damaligen Kurs von etwa 418 Dollar. Ende 2020 liegt er bei 11.222,0 Millionen oder 285,18 Dollar je Aktie.
 
 ## Unterschiedliche Quellenpositionen
 

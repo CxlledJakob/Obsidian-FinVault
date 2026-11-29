@@ -85,6 +85,7 @@ aktualisiert: 2026-11-29
 - Beim Anchoring sind Anleger langsam gegenüber neuer Information, und diese Verzerrungen sitzen tief genug, dass Momentum-Gewinne überdauert haben und weiter überdauern können.
 - Anchoring und Konservatismus gegenüber Neuem gehören zu den Gründen, warum Anleger langsam lernen, das Vertraute vorziehen und Dual Momentum oft als Nische statt als Kernstrategie ansehen.
 - Die Langsamkeit, das volle Gewicht der Information anzunehmen, bremst den Preisanpassungsmechanismus und führt zur Preisfortsetzung.
+- Allzu oft treibt der Preis vergleichbarer Übernahmen den Kaufpreis, statt einer strengen Prüfung, wo, wann und wie das Management reale Leistungsgewinne erreichen kann; der gezahlte Preis kann deshalb wenig mit dem erreichbaren Wert zu tun haben.
 
 ## Funktionsweise
 

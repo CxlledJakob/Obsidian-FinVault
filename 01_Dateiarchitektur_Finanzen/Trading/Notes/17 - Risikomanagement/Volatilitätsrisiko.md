@@ -95,6 +95,9 @@ aktualisiert: 2026-11-29
 - Gold hat im Parity-Portfolio die höchste Volatilität und wird deshalb nur mit 20 Prozent gewichtet, während Anleihen 40 Prozent erhalten.
 - Die Differenz der Monatsrenditen des Parity-Portfolios mit und ohne absolutes Momentum zeigte 2008 bis 2009 etwas erhöhte Volatilität. Die durchschnittlichen Renditedifferenzen blieben über die Zeit konstant.
 - Das einfache 60/40 senkt die Volatilität gegenüber einem reinen Aktieninvestment nur teilweise, weil die Aktienvariation den größten Teil der Portfoliovariation erklärt.
+- Dividenden können ein Signal für die künftige Volatilität der Cashflows sein: Aufnahmen oder Erhöhungen gehen tendenziell einem Rückgang der Cashflow-Volatilität voraus, Kürzungen kündigen häufig höhere Volatilität an.
+- Änderungen der Volatilität können die Kapitalkosten und damit den Aktienkurs beeinflussen; die akademisch dokumentierten Dividendensignale sind aber selten stark genug, um eine Erwartungsrevision auszulösen, die groß genug zum Handeln ist.
+- Änderungen der Dividende hängen positiv mit der künftigen Profitabilität zusammen, was sinnvoll ist, wenn der Vorstand die Dividende als Quasi-Vertrag behandelt und sie nur bei Zuversicht in die künftigen Cashflows zusagt; die Evidenz für dieses Signal ist gemischt.
 
 ## Funktionsweise
 

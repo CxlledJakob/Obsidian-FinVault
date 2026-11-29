@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Liquidität
@@ -84,6 +84,7 @@ aktualisiert: 2026-11-05
 ## Funktionsweise
 
 - Der Local steht zwischen externen Kauf- und Verkaufsorders und erhält für die Vermittlung eine kleine Spanne.
+- Eine Erklärung für Überschussrenditen nach Aktiensplits ist zusätzliche Liquidität: illiquide Aktien verlangen eine höhere erwartete Rendite als Entschädigung der Halter, mehr Liquidität senkt diese Prämie und erhöht den Wert.
 
 ## Voraussetzungen
 
@@ -107,10 +108,12 @@ aktualisiert: 2026-11-05
 - Liquidity Squeezers handeln in dieselbe Richtung wie ein notleidender Großanleger, der eine Position abwickeln muss, und entziehen dabei möglichst viel Liquidität.
 - Dadurch überschießen die Preise, und die predatären Algorithmen erzielen einen Gewinn.
 - Beim Flash Crash vom 6. Mai 2010 stellten Market Maker Verkäufern weiter Liquidität zu übermäßig großzügigen Kursen, bis sie zum Stop-out gezwungen wurden und eine Liquiditätskrise auslösten.
+- Jüngere Studien zeigen, dass Aktiensplits zu Überschussrenditen führen, der Effekt aber meist kurzlebig ist; die Autoren empfehlen nicht, Splits als Quelle bedeutsamer Erwartungslücken zu verfolgen, die andere Theorie neben der Liquidität ist ein Zuversichtssignal des Boards.
 
 ## Beispiele
 
 - Eine SEC-Konzeptveröffentlichung von Ende 2012 ordnet Market Making als eine von vier Gruppen von Hochfrequenzstrategien ein, neben Arbitrage, strukturellen und direktionalen Strategien.
+- Apple kündigte im Sommer 2020 einen Split von vier für eine Aktie an, Tesla einen von fünf für eine, und beide Kurse stiegen sofort scharf; ein Split teilt denselben Shareholder Value nur auf mehr Aktien, wie eine Pizza, die in acht statt vier Stücke geschnitten wird.
 
 ## Unterschiedliche Quellenpositionen
 

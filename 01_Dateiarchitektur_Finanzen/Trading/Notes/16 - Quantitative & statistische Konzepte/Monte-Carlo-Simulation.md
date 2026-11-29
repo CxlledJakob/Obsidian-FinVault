@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Monte-Carlo-Simulation
@@ -216,6 +216,8 @@ aktualisiert: 2026-11-05
 ## Anwendung im Trading
 
 - Ist die bedingte Verteilung der Innovation nicht gaußsch, zum Beispiel eine Student-t oder eine generalized error distribution, kann der Mehrperioden-VaR durch Simulation bestimmt werden.
+- Monte-Carlo-Methoden, die viele mögliche Ausgänge simulieren, sind ein nützlicher Weg, die Wirkung ökonomischer Schocks im Expectations Investing zu betrachten, etwa scharfe Änderungen von Rohstoffpreisen wie Öl, Naturkatastrophen, Inflation, geopolitische Unruhe und Änderungen der Notenbankpolitik.
+- Die Schocks lassen sich über die Branchenkarte auf Wirtschaft, Branche und Firma und dann über die Expectations Infrastructure auf die Wertauslöser Umsatz, operative Kosten und Investitionen sowie auf die Wertfaktoren Menge, Preis und Mix, operativer Hebel, Skaleneffekte, Kosteneffizienz und Investitionseffizienz bis zu den Werttreibern Umsatzwachstum, operative Gewinnmarge und inkrementelle Investitionsquote durchrechnen.
 
 ## Regeln und Kriterien
 

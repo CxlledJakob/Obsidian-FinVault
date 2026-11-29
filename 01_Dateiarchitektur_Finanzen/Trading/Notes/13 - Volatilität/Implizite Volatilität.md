@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Implizite Volatilität
@@ -42,6 +42,15 @@ aktualisiert: 2026-11-05
 - Jump-Diffusion- und stochastische Volatilitätsmodelle wurden vorgeschlagen, um diese Unzulänglichkeit zu beheben (Merton 1976, Duffie 1995).
 - Das Sprungdiffusionsmodell von Kou (2002) kann das Smile der impliziten Volatilitäten nachbilden.
 - GARCH-Modelle neigen dazu, die Volatilität im Vergleich zur impliziten Volatilität aus der Derivatebewertung zu unterschätzen; ein Grund ist, dass sie die Parameter als fest gegeben behandeln, während die MCMC-Prognose eines stochastischen Volatilitätsmodells die Parameterunsicherheit einbezieht.
+- Alle Optionsbewertungen nutzen fünf Variablen: Projektwert S, Ausübungskosten X, Volatilität Sigma, Optionsfrist T und risikolosen Zins r. Die Black-Scholes-Gleichung ist das bekannteste Werkzeug für Finanzoptionen. Sigma misst die mögliche Variabilität des künftigen Projektwerts.
+- Eine Call-Option hat eingebauten Abwärtsschutz. Ihr Wert steigt, wenn der mögliche Wert von S steigt, fällt aber nicht für niedrigere mögliche Werte von S, weil nicht ausgeübt wird, sobald S niedrig genug ist. Höhere Volatilität führt deshalb zu höherem Optionswert.
+- Im Vertriebsbeispiel sind S 30 Millionen Dollar, X 40 Millionen Dollar, Sigma 50 Prozent pro Jahr, T zwei Jahre und r 0,15 Prozent pro Jahr. S/X beträgt 0,75; Panel A der Tabelle 8.2 gibt einen Optionswert von 18,2 Prozent von S, also 5,4 Millionen Dollar.
+- Tabelle 8.2, Optionswerte in Prozent von S, r gleich 0,15 Prozent, europäische Option. Panel A, zwei Jahre, Spalten S/X 0,50, 0,75, 1,00, 1,25 und 1,50: bei jährlicher Volatilität 0,25 die Werte 0,5, 4,8, 14,2, 25,2 und 35,3 Prozent; bei 0,50 die Werte 8,4, 18,2, 27,7, 36,2 und 43,3; bei 0,75 die Werte 21,5, 32,1, 40,5, 47,2 und 52,6; bei 1,00 die Werte 35,5, 45,2, 52,1, 57,4 und 61,6; bei 1,25 die Werte 48,7, 56,8, 62,4, 66,5 und 69,7.
+- Panel B, drei Jahre, dieselben S/X-Spalten: bei Volatilität 0,25 die Werte 1,4, 7,6, 17,3, 27,6 und 36,8 Prozent; bei 0,50 die Werte 14,0, 24,5, 33,6, 41,2 und 47,5; bei 0,75 die Werte 31,0, 41,1, 48,5, 54,2 und 58,8; bei 1,00 die Werte 47,5, 55,8, 61,4, 65,6 und 68,9; bei 1,25 die Werte 61,7, 68,0, 72,2, 75,2 und 77,5.
+- Der Optionswert steigt mit S relativ zu X, mit der Volatilität und mit der Optionsfrist. Kein Tabellenwert übersteigt den Wert des Basiswerts S. Auch bei S weit unter X, also S/X von 0,50 oder 0,75, bleibt die Option wertvoll.
+- Die Volatilität künftiger Aktienrenditen lässt sich aus gehandelten Aktienoptionen ableiten. Für Projekte, die vom aktuellen Modell deutlich abweichen, muss die verwendete Volatilität zur Wertspanne des neuen Geschäfts passen.
+- Die zum Handelspreis passende Volatilität erhält man, indem man den Optionspreis und die übrigen vier Eingaben in die Bewertungsformel einsetzt und nach der Volatilität auflöst.
+- Dividendenzahlungen beeinflussen ebenfalls den Optionswert. Im vereinfachten Beispiel werden Dividenden beiseitegelassen.
 
 ## Funktionsweise
 
