@@ -18,6 +18,7 @@ aktualisiert: 2026-11-29
 
 ## Kurzdefinition
 
+- Überreaktion liegt vor, wenn die durchschnittliche Rendite nach einer Serie guter Nachrichten niedriger ist als nach einer Serie schlechter Nachrichten: E(r_{t+1} | Z_t = G, …, Z_{t−j} = G) < E(r_{t+1} | Z_t = B, …, Z_{t−j} = B), wobei j mindestens eins und wahrscheinlich größer ist.
 
 ## Kernaussagen
 
@@ -45,9 +46,41 @@ aktualisiert: 2026-11-29
 - De Bondt und Thaler identifizierten 1985 einen langfristigen Umkehreffekt bei Aktien, bei dem Anleger übermäßige Überbewertung oder Unterbewertung korrigieren.
 - Jegadeesh und Titman argumentierten 2001, Umkehrungen in der Halteperiode nach dem Momentum seien nicht damit vereinbar, Momentum-Gewinne aus Unterschieden der erwarteten Renditen zu erklären.
 - Zusammen mit überhöhter Volatilität und positiver serieller Korrelation warf der langfristige Umkehreffekt Zweifel an vollkommener Markteffizienz auf.
+- Die Effizienzmarkthypothese verlangt, dass die Preisanpassung auf Nachrichten im Durchschnitt richtig ist, also weder Unter- noch Überreaktion zeigt und nach dem ersten Impuls weder einen Preistrend noch eine Preisumkehr erzeugt.
+- Anleger können kurze Historien schnellen Gewinnwachstums zu weit in die Zukunft fortschreiben und glamouröse Unternehmen überbewerten, weil sie nicht erkennen, dass Bäume statistisch nicht in den Himmel wachsen; diese Überreaktion senkt die künftigen Renditen, wenn das Wachstum ausbleibt und die Preise sich an plausiblere Bewertungen anpassen.
+- De Bondt und Thaler (1985) bilden für jedes Jahr seit 1933 Portfolios der besten und der schlechtesten Aktien über die vorangegangenen drei Jahre und berechnen die Renditen über die fünf folgenden Jahre.
+- Die extremen Verlierer erzielen nach der Bildung extrem hohe Renditen, die extremen Gewinner relativ schwache; der Unterschied wird jedenfalls mit üblichen Adjustierungen wie dem Capital Asset Pricing Model nicht durch größere Riskanz der Verlierer erklärt.
+- Ihre Erklärung ist Überreaktion: die extremen Verlierer sind zu billig geworden und erholen sich im Schnitt, die extremen Gewinner sind zu teuer geworden und erzielen danach niedrigere Renditen.
+- Das passt zur Psychologie, weil extreme Verlierer typischerweise mehrere Jahre schlechter Nachrichten haben, die Anleger fortschreiben und die Firma damit unterbewerten, und extreme Gewinner mehrere Jahre guter Nachrichten, was zur Überbewertung einlädt.
+- Die überlegenen Durchschnittsrenditen von Aktien mit schlechter vergangener Performance werden durch Arbitrage nicht beseitigt: wer sie kauft und mit einem beliebigen anderen Portfolio hedgt, trägt das Risiko, dass die Fehlbewertung sich vertieft, und das Risiko, dass die Underperformance wegen schlechter fundamentaler Nachrichten anhält.
+- Über längere Horizonte von vielleicht drei bis fünf Jahren überreagieren die Kurse auf gleichgerichtete Nachrichtenmuster: Papiere mit langer Folge guter Nachrichten werden überteuert und haben danach niedrige Durchschnittsrenditen; extrem hohe Bewertungen kehren im Mittel zum Mittelwert zurück.
+- Handel auf veraltete Information, hier eine Serie guter oder schlechter Nachrichten, kann überlegene Renditen erzielen.
+- De Bondt und Thaler (1985) finden in US-Daten zurück bis 1933, dass Portfolios mit extrem schlechten Renditen über die vorangegangenen drei Jahre Portfolios mit extrem hohen Renditen deutlich schlagen, auch nach den üblichen Risikoanpassungen; Chopra, Lakonishok und Ritter (1992) bestätigen den Befund.
+- Über drei bis fünf Jahre ist die Autokorrelation der Aktienrenditen in vielen Märkten relativ schwach negativ.
+- Bei Chan et al. (1996) beträgt die Rendite im zweiten Jahr nach der Bildung im Sechsmonats-Verliererdezil 0,205 und im Gewinnerdezil 0,199, im dritten Jahr 0,194 und 0,206, nachdem das Gewinnerdezil im ersten Jahr mit 0,297 gegen 0,143 noch vorn lag.
+- Zarowin (1989) findet, dass Firmen mit einer Folge schlechter Gewinne danach Firmen mit einer Folge guter Gewinne übertreffen: eine durchgehende gute Nachrichtenlage geht mit Überbewertung einher, eine durchgehende schlechte mit Unterbewertung und später höheren Renditen.
+- In der Gewinnsortierung der Simulation wird die Renditedifferenz nach gleichgerichteten Schocks mit der Länge negativ: 0,0391, 0,0131, −0,0072 und −0,0309 für ein bis vier Jahre.
+- In der Renditesortierung fällt die Differenz bestes minus schlechtestes Dezil mit dem Horizont: 0,0280, 0,0102, −0,0094 und −0,0181. Das negative Ende entspricht De Bondt und Thaler.
+- La Porta et al. (1997) finden, dass Glamour-Aktien an späteren Gewinnmeldungstagen negative und Value-Aktien positive Renditen erzielen, und die Differenz Value minus Glamour bleibt bis in die Quartale 17 bis 20 mit 0,02008 und t = 4,49 signifikant; Stichprobe der Portfoliobildung 1971 bis 1992.
+- Regime 1 passt zu dem Befund, dass die Kurse nach einem Ereignis sechs Monate bis fünf Jahre in Richtung der Ankündigungsrendite weiterlaufen, wobei die Dauer vom Ereignistyp abhängt. Ob das volle Modell mit beiden Regimes alle Eventstudien trifft, ist offen.
+- Ikenberry, Rankine und Stice (1996): auf die positive Reaktion bei einem Aktiensplit folgt über die nächsten Jahre ein erheblicher Drift in dieselbe Richtung, obwohl dem Split oft ein anhaltender Kursanstieg vorausgeht, der eher eine später umzukehrende Überreaktion nahelegt.
+- Das Sentiment-Modell sagt Überreaktion voraus, wenn die neue Information Teil einer langen Serie ähnlicher Zahlen wie Gewinne oder Umsätze ist; die Anleger extrapolieren diese Reihen zu weit in die Zukunft.
+- Ein isoliertes Ereignis, Dividendensenkung, Insiderverkauf oder Erstemission, muss nicht Glied dieser Serie sein, auch wenn es sich oberflächlich wie die vorangegangenen Gewinnzahlen als gute oder schlechte Nachricht einsortieren ließe.
+- Ein Modell mit verschiedenen Nachrichtentypen kann damit vereinbar sein, dass eine lange Serie schlechter Gewinne überreagiert wird und eine kurz danach eintreffende informative schlechte Nachricht anderen Typs untergewichtet wird.
+- Preisblasen mit positiver Rendite-Autokorrelation bis zum Crash werden durch Unterreaktion auf Fundamentalnachrichten schlecht beschrieben; rationale Blasenmodelle von Blanchard und Watson (1982) und Tirole (1982) betrachten ausschließlich Anstieg und Crash und erfassen nach dem Text nicht alle Abläufe während solcher Blasen.
+- In Soros' Darstellung der Konglomerate endeten die Kurssteigerungen, die Firmen erfüllten die Erwartungen der uninformierten Anleger nicht, und die Kurse brachen zusammen; Verkäufe und möglicherweise Leerverkäufe der Arbitrageure brachten sie am Ende auf die Fundamentaldaten oder sogar darunter, der Zusammenbruch kam aber erst 1970.
+- Das Modell erzeugt über längere Horizonte negativ korrelierte Renditen, weil die Preise in Periode 3 zu den Fundamentalwerten zurückkehren, und es passt damit zur Mean Reversion über mehrere Jahre aus Kapitel 5.
+- Diese negative Korrelation über längere Horizonte entsteht nur daraus, dass die Zeit endet und die Preise zu den Fundamentalwerten zurückmüssen, und nicht aus einem grundlegenderen Modell davon, wie die Realität sich durchsetzt.
+- Die Verbindung aus positiver Renditekorrelation auf kurzen Horizonten und der späteren Rückkehr zum Mittel entspricht der üblichen Vorstellung einer Preisblase.
+- Campbell und Shiller (1998) berichten, dass die aus extremen Marktbewertungen abgeleiteten Gewinnwachstumsraten in der US-Geschichte nie eingetreten sind und dass sich die Aktienkurse nach unten anpassen, nicht die Gewinne nach oben.
 
 ## Funktionsweise
 
+- Überreaktion im Modell: nach einer Serie positiver Gewinnschocks legt der Anleger hohe Wahrscheinlichkeit auf Modell 2 und erwartet, weil Regimewechsel selten sind, auch den nächsten Schock positiv. Unter dem Random Walk ist der nächste Schock gleich wahrscheinlich positiv oder negativ.
+- Steigen die Gewinne, ist die Rendite nicht groß, weil der Anstieg erwartet war; fallen sie, ist die Rendite stark negativ. Die durchschnittliche realisierte Rendite nach einer Serie positiver Schocks ist deshalb negativ, nach einer Serie negativer Schocks positiv.
+- Formal existiert ein J mindestens 1, sodass für alle j mindestens J die erwartete Preisänderung nach j positiven Schocks niedriger ist als nach j negativen Schocks.
+- Damit der Preis nach einer Serie gleichgerichteter Schocks, wenn q typischerweise niedrig ist, über dem Fundamentalwert liegt, muss P1 > P2 q_niedrig gelten; zusammen mit der Bedingung für Unterreaktion ergibt sich P2 q_niedrig < P1 < P2 q_durchschnitt.
+- Proposition 2 gibt hinreichende Bedingungen an π_L, π_H, λ1 und λ2. Barberis, Shleifer und Vishny (1998) finden, dass für die meisten vernünftigen Parameterwerte beide Bedingungen erfüllt sind und das Modell Unter- und Überreaktion zugleich erzeugen kann.
 
 ## Voraussetzungen
 
@@ -63,9 +96,11 @@ aktualisiert: 2026-11-29
 
 ## Beispiele
 
+- Abbildung 1.2 zeigt die kumulierten durchschnittlichen Residuen von Gewinner- und Verliererportfolios aus je 35 Aktien über die Monate 1 bis 36 der Testperiode.
 
 ## Unterschiedliche Quellenpositionen
 
+- Anders als diese langfristigen Trends, die sich umkehren, setzen sich Bewegungen über sechs bis zwölf Monate in derselben Richtung fort (Jegadeesh und Titman 1993). Selbst Fama (1991) räumt ein, dass Aktienrenditen aus vergangenen Renditen vorhersagbar sind und das von den Schlüssen der früheren Studien abweicht.
 
 ## Eigene Erkenntnisse
 

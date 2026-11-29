@@ -81,6 +81,8 @@ aktualisiert: 2026-11-29
 - Die im Marktpreis implizite erwartete Rendite einer Anleihe ist die Rendite bis zur Fälligkeit, der interne Zinsfuß, der die Cashflows auf den Marktpreis diskontiert. Der Fundamentalist fragt, ob diese Rendite das von ihm gesehene Kreditrisiko entschädigt.
 - Debt Arbitrage sucht Überrenditen durch Long- und Short-Engagements in Schuldtiteln. Die technische Variante nutzt Preisformeln und ist wegen kurzlebiger Differenzen das Feld von Daytradern.
 - Die fundamentale Variante fragt, ob die Rendite bis zur Fälligkeit das in der Kreditanalyse gesehene Ausfallrisiko entschädigt. Diese Rendite ist der interne Zinsfuß, der die Anleihe-Cashflows auf den Marktpreis diskontiert.
+- Der gleichzeitige Kauf eines unterbewerteten Closed-End-Fonds und der Leerverkauf seines Portfolios ist kein risikoloses Paar, sobald in endlicher Zeit liquidiert werden muss: weitet sich der Abschlag seit Aufbau der Position, entsteht ein Verlust.
+- Erhielten die Arbitrageure den vollen Leerverkaufserlös, wäre die Anfangsinvestition negativ und eine Liquidation unnötig. Zusätzlich begrenzen die schwierige exakte Replikation des Portfolios und die Zinsen auf geliehene Wertpapiere das Paar; Pontiff (1996) findet höhere solche Kosten bei stärker fehlbewerteten Fonds.
 
 ## Funktionsweise
 
@@ -192,6 +194,7 @@ aktualisiert: 2026-11-29
 - Bei AAPL ist eine NBBO-Größe von nur 100 Aktien nicht ungewöhnlich. Ein Backtest auf Trades oder Quotes ist dann unrealistisch, außer bei nur 100 Stück oder mit erheblichen Transaktionskosten.
 - Market Orders auf beiden Seiten nach einem NBBO-Signal können erheblichen Slippage erleiden. Nötig sind Limit Orders auf einer oder beiden Seiten, vorübergehend kleine ungedeckte Positionen und die aktive Verwaltung von Stornos und Neueinstellungen.
 - Eine realistischere Demonstration würde den Handel außerhalb der Stichprobe umsetzen. Das Beispiel zeigt nur, dass Pairs Trading durchführbar ist.
+- Der Verkauf einer in den S&P 500 aufgenommenen Aktie gegen ein Ersatzportfolio ist kein risikoloser Paar-Trade, weil weitere Indexkäufe die Aktie relativ heben können und das Ersatzportfolio fundamental unvollkommen sein kann; historisch teilen Substitute schwer mehr als 25 Prozent der Varianz.
 
 ## Beispiele
 
@@ -230,6 +233,13 @@ aktualisiert: 2026-11-29
 - Die Maximum-Likelihood-Fehlerkorrektur liefert γ̂ = 0,718, Spreadmittel 1,81 und Ladungen −0,067 sowie 0,026. α1 ist negativ, α2 positiv. Die Innovationsstandardfehler sind 0,0193 und 0,0224. Das Ergebnis liegt nahe an den Kleinste-Quadrate-Werten 1,823 und 0,717.
 - Als Zielabweichung wird 0,045 gewählt, knapp über einem Standardfehler von 0,044. Unter Normalität ist die Wahrscheinlichkeit einer solchen Abweichung etwa 30 Prozent. Der Spread kreuzt die Grenzen Mittel plus und minus 0,045 mehrfach, sodass viele Gelegenheiten entstehen. Der Logreturn je Geschäft ist 0,09.
 - In einer Umfrage von 1985 reihten Analysten das Risiko von 25 Aktien auf einer Skala von 1 bis 9, unter der Annahme, die Aktie werde einem gut diversifizierten Portfolio beigefügt, also als systematisches Risiko. Die Korrelationen des wahrgenommenen Risikos mit der Asset-Größe, dem finanziellen Leverage und der Gewinnvariabilität betrugen minus 0,46, 0,52 und 0,48. Quelle: Farrelly, Ferris und Reichenstein, Accounting Review, April 1985.
+- Royal Dutch und Shell sind seit 1907 im Verhältnis 60:40 verbunden und bleiben getrennte Gesellschaften; die Cashflows werden, bereinigt um Steuer und Kontrollrechte, so geteilt. Royal Dutch müsste das 1,5-Fache von Shell wert sein, die Marktkapitalisierung wich von September 1980 bis September 1995 aber um minus 35 bis plus 10 Prozent von dieser Parität ab (Froot und Dabora 1998, Rosenthal und Young 1990).
+- Wer Ford gegenüber General Motors und Chrysler für teuer hält, shortet Ford und kauft die beiden anderen, gibt das Branchenrisiko ab und behält das idiosynkratische Restrisiko; bei unvollkommenen Substituten heißt das Risk Arbitrage, weil nur die statistische Wahrscheinlichkeit der relativen Konvergenz gehandelt wird.
+- Royal Dutch müsste das 1,5-Fache von Shell wert sein; von September 1980 bis September 1995 lag die Abweichung zwischen 35 Prozent Unterbewertung und 10 Prozent Überbewertung, und mal notierte das eine, mal das andere mit Abschlag, ohne strukturelle Erklärung (Froot und Dabora 1998).
+- Ein Kauf der billigen und ein Leerverkauf derselben Zahl der teuren Aktien würde die Lücke bei unendlichem Horizont und ohne Kosten schließen; die optimale Stückzahl ist nicht offensichtlich gleich, Rashes (1998b) leitet sie her und wendet sie auf Royal Dutch gegen Shell an.
+- Mitte 1983 weitete sich ein Trade bei 10 Prozent Abschlag in sechs Monaten auf fast 25 Prozent aus. Die 30-Prozent-Lücke vom September 1980 brauchte etwa vier Jahre und warf ex post etwa 7 Prozent pro Jahr ab.
+- Royal Dutch läuft mit dem niederländischen Markt, Shell mit dem britischen, sodass der Paararbitrageur beiden Märkten ausgesetzt ist.
+- American Depositary Receipts notieren in den USA zu anderen Preisen als die identischen Aktien am Heimatmarkt, und ähnliche Fehlbewertungen sind am Anleihemarkt häufig.
 
 ## Unterschiedliche Quellenpositionen
 

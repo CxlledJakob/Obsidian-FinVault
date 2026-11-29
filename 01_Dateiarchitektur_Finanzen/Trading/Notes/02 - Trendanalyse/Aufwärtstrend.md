@@ -110,6 +110,18 @@ aktualisiert: 2026-11-29
 - Trendfolge hinkt der Marktaktion typischerweise hinterher, auch wenn der langfristige Nettoeffekt für GEM sehr positiv ist.
 - GEM war schwächer als der ACWI Anfang 1975, Ende 2002 und Anfang 2009, als der ACWI nach großen Bärenverlusten scharf zurücksprang.
 - Anfang der 1980er Jahre war GEM relativ zum ACWI schwach, weil die Kurzfristzinsen auf 20 Prozent stiegen und Treasury Bills vorübergehend attraktiver waren als Aktien.
+- Typischerweise wird ein Aufwärtstrend als Bewegung mit höheren Hochs und tieferen Tiefs definiert.
+- Neben dem Aufwärtstrend gibt es Abwärtstrends und seitwärts oder horizontale Trends.
+- Beim Lesen des Trends hilft der Zeithorizont, ob stündlich, täglich, wöchentlich oder monatlich.
+- Unterstützung und Widerstand spielen in Trends eine Schlüsselrolle.
+- Abbildung 5.14 kennzeichnet am Nikkei von Anfang 1980 bis Anfang 1997 Abschnitte als Uptrend.
+- In einem Aufwärtstrend verbindet die Trendlinie die Tiefs und kann eine Umkehr signalisieren.
+- Kreuzt in einem Aufwärtstrend der kürzere gleitende Durchschnitt über den längeren, gilt der Markt typischerweise als bullisch.
+- Sind kurzer und langer Durchschnitt beide positiv, ist der Trendtrader long.
+- Für ein Umkehrmuster muss ein ursprünglicher Trend vorliegen; je länger Trend und Bewegung, desto größer kann das Muster werden.
+- Viele Techniker nutzen Volumen und Open Interest, um Umkehrmuster zu bestimmen.
+- Fortsetzungsmuster markieren eine Seitwärtspause, deren Ausbruch mit dem ursprünglichen Trend zusammenfällt, und brauchen gewöhnlich viel weniger Zeit als Umkehrmuster.
+- Trotz gebrochener Trendlinie kann der Preis zum Trend zurückkehren; vordefinierte Regeln und passende Positionsgrößen begrenzen Verluste und das Rauschen vor der Umkehr.
 
 ## Funktionsweise
 

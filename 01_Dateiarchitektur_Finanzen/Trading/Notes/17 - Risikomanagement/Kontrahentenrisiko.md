@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/17 - Risikomanagement/17 - Risikomanagement|17 - Risikomanagement]]"
 weitere_hauptthemen: []
 unterthema: "Risikomessung"
@@ -10,19 +10,37 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Kontrahentenrisiko
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Kreditrisiko, auch Gegenparteirisiko genannt, ist das Risiko, dass die andere Seite des Geschäfts ihre Verpflichtungen nicht erfüllt.
+- Das Gegenparteirisiko wurde beim Zusammenbruch von LTCM erstmals deutlich und in der Lehman-Insolvenz 2008 erneut bestätigt.
+- Fällt beim CDS der Protection Seller aus, trägt der Käufer den vollen Verlust des Referenzwerts. AIG ist das Beispiel; am Ende sprang die US-Regierung ein.
+- Mehrere Parteien können denselben Referenzwert per CDS versichern, ohne ihn zu besitzen. Übersteigt das CDS-Nominal das Nominal der Referenzverbindlichkeit, ist das zu Recht in die Kritik geraten.
+- Bei Banker's Acceptances stützen sich die Anleger stärker auf das Kreditrisiko der garantierenden Bank als auf das des emittierenden Unternehmens.
+- Am 21. März 2012 lag der Fünfjahres-CDS von JP Morgan bei 90 Basispunkten, unter Citigroup mit 181, Bank of America mit 196 und Goldman Sachs mit 218. Bei sonst gleichem Preis würde man mit JP Morgan handeln, weil der Markt sie als weniger riskant einstuft.
+- In der Krise 2008 vertrauten sich die Institute nicht mehr. Länger laufende unbesicherte Ausleihungen sind das größere Kreditrisiko; die LIBOR-OIS-Spreads schossen deshalb hoch.
+- Zwei Schuldtitel desselben Staates in verschiedenen Währungen können nach Absicherung des Wechselkursrisikos identische Cashflows haben und dennoch zu unterschiedlichen Preisen handeln. Die Arbitrage ist dann nahezu vollkommen, bleibt aber riskant.
+- Offen ist, ob ein selektiver Ausfall nur eines der beiden Titel möglich ist, ohne Ausfall des anderen; dann sind die Titel keine perfekten Substitute. Offen ist außerdem, wie gut die Währungshedges sind und ob deren Gegenparteien ausfallen.
+- Obwohl viele Rechtsregeln Anleger vor selektiven Ausfällen schützen, hat der russische Inlandsschuldenausfall vom August 1998 gezeigt, dass solche Ausfälle möglich sind und dass Währungshedges selbst dem Ausfall der Gegenpartei unterliegen.
+- Die Instabilität performanceabhängiger Arbitrage zeigt sich in der Krise in großen Verlusten der Arbitrageure, ihrer Gegenparteien und anderer Marktteilnehmer, auch wenn die Positionen eine positive risikoadjustierte erwartete Rendite haben.
+- Das russische Moratorium von 1998 fror die Konten westlicher Anleger ein und setzte russische Banken außerstande, private Schulden an westliche Gläubiger zu zahlen; die per Termin an diese Banken verkauften Rubel sicherten die Fonds deshalb nicht ab.
+- Gehebelte Fonds hatten nicht-russische Papiere als Sicherheit hinterlegt und mussten nach dem Ausfall Barmittel für Schulden und Nachschuss aufbringen, sonst drohten Beschlagnahme und Liquidation der Sicherheiten.
+- Long Term Capital Management verlor im August 1998 fast die Hälfte seines Eigenkapitals von 3 bis 4 Milliarden Dollar, hatte praktisch kein Bargeld mehr und stand enormen Forderungen der Gläubiger nach Bargeld oder zusätzlicher Sicherheit gegenüber; die Gläubiger begannen, das Portfolio zu beschlagnahmen und zu liquidieren.
+- Am 23. September 1998 schossen die Gläubiger unter Beteiligung der Federal Reserve Bank 3,6 Milliarden Dollar in das Portfolio ein, übernahmen 90 Prozent des Eigenkapitals und die Kontrolle und löschten die Altgesellschafter außer den Partnern des Fonds aus.
+- Eine unkoordinierte Liquidation zu Notverkaufspreisen senkt den Wert der Sicherheiten und schadet allen Gläubigern; viele der größten Geschäfts- und Investmentbanken wiesen für das dritte Quartal 1998 schwache Gewinne aus Verlusten auf Krediten an Hedgefonds aus.
+- Ob die Aufsicht der Federal Reserve für dieses koordinierte Ergebnis nötig war, lässt der Text offen.
+- Greenspan sagte vor dem US-Repräsentantenhaus, Cross-Default-Klauseln hätten bei einem Ausfall von LTCM einen Notverkauf auslösen können, der die Marktliquidität stark austrocknet; achtzehn Monate zuvor hätte die Lage kaum Wellen geschlagen, die Schwelle zum Eingreifen war gesenkt, weil die Märkte fragil, die Kreditspreads erhöht und die Preise riskanter Assets unter Abwärtsdruck waren.
+- Ein Notverkauf, der nur Vermögen zwischen erfahrenen Marktteilnehmern verschiebt und das Finanzsystem insgesamt nicht trifft, sei für die Notenbank kein Anlass; Gläubiger müssten große Marktbewegungen in der Risikobeurteilung gewichten, und bei Bankenprüfungen werde erwartet, dass ihre Systeme außergewöhnlich große Bewegungen berücksichtigen.
+- Ein hinreichend heftiger und breiter Notverkauf könne die Märkte aber so verzerren und die Unsicherheit so erhöhen, dass die Funktionsfähigkeit der Wirtschaft leidet.
 
 ## Funktionsweise
 

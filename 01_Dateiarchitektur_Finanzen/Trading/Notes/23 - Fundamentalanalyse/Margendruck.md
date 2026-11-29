@@ -27,6 +27,9 @@ aktualisiert: 2026-11-29
 - Dells Kursrückgang nach 2000 setzte sich fort, als die Umsatzwachstumsraten sanken und die Gewinnmargen bei Consumer-Computern unter Druck gerieten.
 - Der Markt für weiße Ware war stark umkämpft; Maytag blieb mit der Fertigung in Nordamerika und einer hohen Kostenbasis, während Whirlpool und General Electric die Produktion in den 1990er Jahren in kostengünstige Gebiete Asiens verlagerten.
 - Maytag behielt die Fertigung in den USA mit hohen Arbeitskosten, während Wettbewerber in Niedrigkostenländer gingen. Profitabilität und Kreditqualität verschlechterten sich 2004 und 2005.
+- Verengt sich der Crack Spread oder wird er negativ, werden die Raffineriemargen stark gedrückt, und Raffinerien wie Valero, Tesoro und Sunoco drosseln die Produktion. Ist der Crack hoch, laufen dieselben Raffinerien gut. Der Crack ist die Marge zwischen Rohöl und den Fertigprodukten Benzin und Heizöl.
+- Die Marge der Raffinerien drücken Angebotsstaus in Cushing und andere Faktoren, die WTI verbilligen, sowie schwache Fahrnachfrage nach Benzin. Weiten können sie Raffineriestillstände und Hurrikane, die Raffinerien und Angebot stilllegen.
+- Am 1. Juni 2012 lag der theoretische 3:2:1-Crack bei 27,95 Dollar je Barrel, gerechnet aus WTI 83,23 Dollar, Benzin 265,68 Cent und Heizöl 262,79 Cent, nach Umrechnung von Cent je Gallone in Dollar je Barrel bei 42 Gallonen.
 
 ## Funktionsweise
 

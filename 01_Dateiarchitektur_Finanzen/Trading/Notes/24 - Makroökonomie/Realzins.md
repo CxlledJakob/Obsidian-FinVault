@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Realzins
@@ -30,6 +30,18 @@ aktualisiert: 2026-11-05
 - Bei angenommener Inflation von 2 Prozent sind 50 Basispunkte 10 Prozent der Gesamtrendite, die Anleger bei 3 Prozent real voraussichtlich erhalten.
 - Im varianzminimalen Portfolio gegenüber realen Anleihen sinkt das Aktiengewicht bei Bewertung im obersten Quartil auf 30 Prozent und steigt im untersten Quartil auf 55 Prozent.
 - Ein genannter Fonds braucht 6 Prozent real. Die Anpassung solcher Erwartungen durch die Sponsoren ist sehr langsam.
+- TIPS erlauben eine Sicht auf den Realzins oder auf die Inflation. Der Nominalzins der US-Treasuries ist gleich Realzins plus implizite Inflation.
+- Die vereinfachte Fisher-Gleichung setzt Nominalzins minus Inflation gleich Realzins, also die Treasury-Rendite minus den Breakeven.
+- Am 2. April 2012 waren die aus Treasury-Rendite minus Breakeven gerechneten Realzinsen negativ, und der Markt hatte das für die nächsten zehn Jahre eingepreist. Zwei Jahre: minus 1,7569, aus Nominal 0,3229 minus Inflation 2,0798. Fünf Jahre: minus 1,0715, aus 1,008 minus 2,0795. Zehn Jahre: minus 0,1875, aus 2,182 minus 2,3695.
+- Am Laufzeitende zahlt die TIPS den größeren Wert aus pari, 100 Dollar, und dem inflationsangepassten Kapital. Dieser Floor gilt nicht für die Kupons. Bei einem CPI von minus 2 Prozent bleibt der Rückzahlungsfloor bei 100, die Zinsrechnung verwendet aber 98.
+- Nach Summers bevorzugen die Leute bei negativen Realzinsen Gold gegenüber Fiatgeld, um die Kaufkraft zu erhalten. Bei positiven Realzinsen bevorzugen sie Fiatgeld, weil es die Kaufkraft erhöhen soll.
+- Die negative Realzinsphase in den USA ist einer der großen Treiber des Goldanstiegs. Als die Realzinsen positiver wurden, fielen die Goldpreise, so Barsky und Summers 1988.
+- Die Realzinsen sind historisch niedrig und waren in vielen Ländern negativ. Das hat Edelmetallen deutliche Aufmerksamkeit verschafft.
+- Die Taylor-Regel bestimmt den realen Kurzfristzins, also den um Inflation bereinigten Zins, nach der Inflationslücke, dem Abstand zur Vollbeschäftigung und dem Kurzfristzins, der mit Vollbeschäftigung vereinbar wäre.
+- Die Formel setzt den Nominalzins gleich Inflation plus Realzins plus ein Halb mal der Inflationslücke plus ein Halb mal der Produktionslücke.
+- Liegen die Renditen von US-Treasuries unter der erwarteten Inflation, ist die Realrendite negativ. Das hängt vom betrachteten Kurvenabschnitt ab. Halter von US-Schulden verlieren dann Kaufkraft.
+- Der Text verbindet negative kurzfristige Realrenditen damit, dass die Fed verhindert, dass die USA wie Japan in Jahre der Deflation fallen.
+- In einem deflationären Umfeld steigt die Kaufkraft selbst dann, wenn man bei 0 Prozent Zinsen nichts verdient.
 
 ## Funktionsweise
 

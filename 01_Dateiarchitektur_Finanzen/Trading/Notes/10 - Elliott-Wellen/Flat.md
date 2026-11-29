@@ -49,6 +49,12 @@ aktualisiert: 2026-11-29
 - Doppeltops entstehen im Allgemeinen durch Flats.
 - Bei der Alternation wechselt jede zweite Welle mit jeder vierten, die eine als Zigzag und die andere als Flat.
 - Ein Schulter-Kopf-Schulter-Muster, das nicht aufgeht, kann ein Expanded Flat sein.
+- Flats unterscheiden sich von Zigzags, weil sie im Muster 3-3-5 laufen.
+- Im Zigzag ist Welle A eine Fünf-Wellen-Struktur, im Flat eine Drei-Wellen-Struktur.
+- Weil Welle A im Flat dreiwellig ist, läuft sie nicht so tief wie ein Zigzag und ähnelt typischerweise eher einer Konsolidierung als einem Korrekturmuster.
+- Das hängt weitgehend davon ab, wie groß Welle B ist, ob sie Welle A übersteigt, und wie groß die Fünf-Wellen-Struktur von C ist.
+- Die vierte Elliott-Welle ist im Allgemeinen die komplexeste und enthält Zigzags, Flats und Dreiecke.
+- Abbildung 5.25 zeigt Flats im Bullen- und im Bärenmarkt nach Frost und Prechter, Elliott Wave Principle, Seiten 45 bis 46.
 
 ## Funktionsweise
 

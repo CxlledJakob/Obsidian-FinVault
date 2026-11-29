@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Sortino Ratio
@@ -19,6 +19,9 @@ aktualisiert: 2026-11-05
 ## Kurzdefinition
 
 - Die Sortino Ratio setzt die Überschussrendite ins Verhältnis zum Abwärtsrisiko und bestraft Aufwärtsvolatilität nicht. Sie ist der Sharpe Ratio ähnlich, nutzt aber die Downside-Semivarianz statt der gewöhnlichen Standardabweichung.
+- Bloomberg definiert die Sortino Ratio als Rendite-Risiko-Maß, das gute und schlechte Volatilität in der Sharpe Ratio unterscheidet.
+- Sie misst, wie effizient ein Fonds auf risikobereinigter Basis ist, statt nur auf absoluter Performance. Je höher die Ratio, desto größer die Rendite je Einheit Abwärtsvolatilität.
+- Die Ratio ist der annualisierte Durchschnitt der Monatsrenditen des Vorjahres minus die Rendite einer risikofreien Anlage, geteilt durch die Downside-Abweichung desselben Zeitraums.
 
 ## Kernaussagen
 
@@ -34,12 +37,15 @@ aktualisiert: 2026-11-05
 
 ## Anwendung im Trading
 
+- Weil Kapitalerhalt zentral ist, ist das Messen des Downsides eines Portfolios so wichtig wie das Kennen des Renditeprofils. Der Vorteil der Sortino Ratio ist, dass die Volatilität der Aufwärtstage entfällt.
 
 ## Regeln und Kriterien
 
 
 ## Risiken und Grenzen
 
+- Wie die Sharpe Ratio unterstellt die Sortino Ratio eine Normalverteilung, obwohl nicht alle Renditen normalverteilt sind.
+- Die Sortino Ratio ist über längere Renditezeiträume wirksamer.
 
 ## Beispiele
 

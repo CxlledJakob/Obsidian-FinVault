@@ -125,6 +125,13 @@ aktualisiert: 2026-11-29
 - Folgebewegungen klären frühere Wellen fast immer, indem sie deren Lage im Muster des nächsthöheren Grades zeigen.
 - Auf dem Stundenchart warnt die fünfte der fünften der fünften Welle eines Primärtrends innerhalb von Stunden vor einem großen Richtungswechsel.
 - Welle V vom Tief 1974 hatte zum Stand des Textes ihren vollen Verlauf noch nicht abgeschlossen, lief aber bisher parallel zum Stundenchart.
+- Ein nützlicher Ansatz im Relative-Value-Trendmodell nutzt kurzfristige und längerfristige Trendindikatoren gemeinsam.
+- Ideal ist, long im kurzfristigen Trendindikator und short im längerfristigen zu sein, also die Umkehr des Trends zu timen.
+- Laufen kurzfristiger und längerfristiger Trend in dieselbe Richtung, ist es sinnvoll, long in diesem Trend zu sein.
+- Der Idealfall ist der Gegensatz: der kurze Trend läuft gegen den langen, Value und Trend werden zugleich attraktiv, weil der kurzfristige Trend günstig gewichtet wird, und die Positionsgröße soll steigen.
+- Der Grund ist, dass bei anhaltendem Momentum die Value-Komponente nicht attraktiv ist und Trend wie Carry negativ korreliert tendieren.
+- Zeigen beide Horizonte und Value dieselbe Seite, wird die Größe erhöht; liegt man falsch, steht der kurze Trend wieder im Vorzeichen des langen, und das Modell senkt die Größe.
+- Mit der Zeit wettet man nicht auf ein einzelnes Asset, sondern auf die Differenz eines Assets zu seinen Peers.
 
 ## Funktionsweise
 
@@ -145,6 +152,9 @@ aktualisiert: 2026-11-29
 - Das S&P-Beispiel nutzt Wochen- und Tagesdaten für das Setup und 60-Minuten-Daten für Ausführung und Management. Der Einstieg beider Units ist der 60-Minuten-Trailing-One-Bar-High. Der Stop der kurzfristigen Unit folgt dem 60-Minuten-Ein-Bar-Tief, der langfristigen später dem täglichen Ein-Bar-Tief, sobald das Wochenmomentum überkauft ist.
 - Solange Momentum der höheren Zeitebene und fünf Abschnitte den Abschluss nicht anzeigen, gilt der Trend der größeren Zeitebene als fortgesetzt, auch wenn die kleinere Zeitebene schon umkehrt.
 - Der Index beschreibt eine Multiple Time Frame Momentum Strategy auf den Seiten 9–47, darunter die grundlegende Dual Time Frame Momentum Strategy auf den Seiten 12–14, die Handelsrichtung auf Seite 13, die Ausführung auf Seite 14, die Strategieregeln auf den Seiten 43–46 und einen Trade-Filter auf den Seiten 46–47.
+- Der kurzfristige und der langfristige gleitende Durchschnitt werden zusammen gelesen. Beide positiv heißt mit dem Trend, beide negativ heißt Countertrend.
+- Widersprechen sie sich, ist es entweder eine Trendwende, der kurze Durchschnitt dreht negativ bei noch positivem langem, oder ein neuer Trend, der kurze wird positiv bei noch negativem langem.
+- Gezählt wird von der Position des Traders aus. Long bei zwei negativen Durchschnitten ist counter-trend. Short bei zwei positiven Durchschnitten ist ebenfalls counter-trend. Short im Countertrend zählt als long den Trend.
 
 ## Voraussetzungen
 
@@ -270,6 +280,7 @@ aktualisiert: 2026-11-29
 - Große Verluste entstehen oft, wenn die Zeitebenen ineinander verschwimmen und das große Bild verloren geht.
 - Eine perfekte Übergangsregel lässt sich nicht festlegen. Der Übergang vom Bracket zum Trend ist ein Produkt des eigenen Timeframes.
 - Ein sehr langes Timeframe kann einen jahrelangen Trend als Teil eines größeren Brackets lesen.
+- Der neue Trend, kurzer Durchschnitt positiv und langer noch negativ, kann der Start eines neuen Trends oder ein False Breakout sein. Long in Richtung des kürzeren Durchschnitts nur mit Vorsicht.
 
 ## Beispiele
 
@@ -301,6 +312,8 @@ aktualisiert: 2026-11-29
 - Bei Carolyn ist der 15-Minuten-Chart die hohe Zeitebene und der 3-Minuten-Chart die untere; sie handelt sehr kurze Index-Tagestrades.
 - Jaime schaut für Forex selten unter 60 Minuten; die hohe Zeitebene ist der Tageschart mit dem 13er-DTosc, die untere der 60-Minuten-Chart mit dem 34er-DTosc.
 - Der Index nennt Weekly-Daily-Setups für einen Positionstrade auf den Seiten 169–178 sowie Weekly-Daily-60-Minuten-Setups für einen Long-Trade auf den Seiten 178–185 und für einen kurzfristigen Positionstrade auf den Seiten 187–197.
+- Im Jahresbeispiel entstand der Gewinn vor allem, wenn beide Durchschnitte gemeinsam den Trend zeigten: 162 von 252 Tagen, 64 Prozent, plus 9,8 Prozent.
+- Die Phase, in der der kurze gegen den noch positiven langen Durchschnitt drehte, die Trendwende, brachte in der Tabelle minus 2,2 Prozent an 39 Tagen, 15 Prozent der Tage. Der Fließtext nennt minus 2,4 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

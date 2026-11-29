@@ -87,6 +87,9 @@ aktualisiert: 2026-11-29
 - Die Formation folgt von Anfang bis Ende allen Regeln und Leitlinien.
 - Dieser Punkt gilt als historischer Top-Tick der US-Aktien in der weltweiten Great Asset Mania des späten zwanzigsten Jahrhunderts, auch wenn der Markt die Linie kurzfristig noch einmal berührt.
 - Das erste Stück des Wegs, der Anstieg, erfüllte die nüchternen Erwartungen der Autoren und lag zugleich über den kühnsten Reichtumsvorstellungen der meisten Beobachter.
+- Baker und Wurgler (2000) zeigen, dass der Anteil der Aktienemissionen an allen Aktien- und Anleiheemissionen in Bullenmärkten besonders hoch ist.
+- Ein hoher Anteil sagt niedrige künftige aggregierte Aktienrenditen vorher und im obersten Quartil seiner Verteilung sogar negative; Abbildung 2.2 zeigt die mittleren jährlichen realen Renditen der CRSP-Indizes, wertgewichtet und gleichgewichtet, nach dem Quartil des Vorjahresanteils, 1928 bis 1997, deflationiert mit dem Verbraucherpreisindex von Ibbotson.
+- Das legt nahe, dass Unternehmen Aktien emittieren, wenn Aktien insgesamt überbewertet sind; Arbitrageure gründen in heißen Branchen Firmen und bringen sie an die Börse, und historisch war die Ausweitung des Angebots in Preisblasen wichtig (Kindleberger 1978).
 
 ## Funktionsweise
 

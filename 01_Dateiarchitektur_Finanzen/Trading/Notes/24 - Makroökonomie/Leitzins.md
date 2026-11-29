@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Leitzins
@@ -21,6 +21,47 @@ aktualisiert: 2026-11-05
 
 ## Kernaussagen
 
+- Ein Weg, wirksamen Carry vorherzusagen, sind die Leitzinsen zweier Länder. Wäre der Wechselkurs sechs Monate fest und ein US-Dollar gleich einem australischen Dollar, hielte man australische Dollar, weil deren Rendite höher ist.
+- Abbildung 7.15 zeigt AUD/USD gegen den Spread aus RBA-Cash-Rate und effektivem Fed-Funds-Satz, Bloomberg.
+- Carry ist die Zinsdifferenz zwischen zwei Währungen oder einem Währungskorb. Die Zinsdifferenz treibt die Nachfrage nach einer Währung.
+- Viele Carry-Strategien finanzieren sich in US-Dollar und Yen und kaufen höher verzinste Währungen wie Neuseeland-Dollar und australischen Dollar.
+- LIBOR ist der unbesicherte Satz, zu dem Banken einander Geld leihen, und gilt als einer der wichtigsten Sätze weltweit. Für die USA ist LIBOR gleich Fed Funds plus (LIBOR minus Fed Funds). Fed Funds ist die risikofreie Komponente, die Differenz die Kreditkomponente.
+- Fed Funds sind unbesicherte Kredite von Reserveguthaben, die Einlageninstitute einander geben. Die häufigste Laufzeit ist über Nacht, längere Geschäfte sind möglich. Die Sätze heißen Fed-Funds-Sätze.
+- Das FOMC setzt ein Ziel für den Fed-Funds-Satz und nutzt es als Hauptinstrument der Geldpolitik. Am Ende des Tages ist der Satz aber ein Marktsatz, den die Banken bestimmen.
+- Die Fed schreibt vor, dass Banken 10 Prozent ihrer Sichteinlagen als Reserve halten. Guthaben bei der Fed über dieser Pflicht sind Überschussreserven.
+- Das Fixing des Fed Funds Effective setzt die Fed, üblicherweise gegen 8 Uhr EST. Auf Bloomberg steht es unter FEDL01. Der Effective ist Referenzsatz für andere Front-End-Produkte wie den OIS, und die Valuta ist T+2.
+- Nach der Finanzkrise und den Anleihekäufen des Quantitative Easing hat die Fed die Banken mit zusätzlichen Reserven geflutet. Dadurch handelt der Fed Effective unter dem Fed-Funds-Ziel.
+- Die Fed zahlt Zinsen auf Überschussreserven, IOER. Weil das Reservangebot so hoch ist, liegen Fed Effective und IOER unter dem Fed-Funds-Satz. Banken zahlen auf ihre Reserveguthaben bei der Fed FDIC-Versicherungsprämien, was den verdienten Netto-IOER schmälert.
+- Seit Dezember 2008 liegt das Fed-Funds-Ziel bei 0,00 bis 0,25 Prozent und damit an der Nullgrenze; das FOMC kann die Sätze nicht weiter senken. Verschlechtert sich die Wirtschaft, kann es die Geldpolitik über den IOER steuern und diesen, wenn auch unwahrscheinlich, sogar negativ setzen.
+- Fed-Funds-Futures an der CME fixen gegen den Fed Effective. Notiert der Kontrakt FFH4 bei 99,79, preist der Markt einen Fed Effective von 0,21, weil der Preis 100 minus den Satz ist.
+- Der 30-Tage-Fed-Funds-Future bezieht sich auf die Zinsen auf Fed Funds im Nominal von 5.000.000 Dollar für einen Monat auf 30-Tage-Basis zum durchschnittlichen Overnight-Satz des Kontraktmonats. Die Notiz ist 100 minus diesen Durchschnitt, zum Beispiel 7,5 Prozent gleich 92,75. Beim nächstfälligen Monat ist der Tick ein Viertel Basispunkt, 0,0025, oder 10,4175 Dollar; bei den übrigen Monaten ein halber Basispunkt, 0,005, oder 20,835 Dollar. Gehandelt werden die ersten 36 Kalendermonate. Letzter Handelstag ist der letzte Geschäftstag des Liefermonats, Schluss 16:00 Uhr. Die Abrechnung ist bar gegen den auf ein Zehntel Basispunkt gerundeten Monatsdurchschnitt, am ersten Geschäftstag nach dem letzten Handelstag. Den Tagessatz berechnet die Federal Reserve Bank of New York.
+- Im März 2012 lag der Bank Rate der Bank of England bei 0,50 Prozent. Der OIS auf das MPC-Treffen im Dezember 2012 stand bei 0,48/0,52, die Mitte bei 0,50, der Markt preiste also bis Dezember 2012 keine Änderung ein. Stünde derselbe OIS bei 0,625, wäre eine Anhebung zu 50 Prozent eingepreist: ein Schritt ist 0,25, 0,625 minus 0,50 gleich 0,125, und 0,125 geteilt durch 0,25 gleich 50 Prozent.
+- EONIA ist der effektive Overnight-Satz des Euro. Die EZB berechnet ihn als gewichteten Durchschnitt aller unbesicherten Overnight-Ausleihungen im Interbankenmarkt, die die beitragenden Banken im Euroraum anstoßen. Die Valuta ist T+2.
+- SONIA misst die Kosten von Overnight-Pfund und liefert die Methode für das Fixing von Overnight Index Swaps. Die Wholesale Markets Brokers' Association führte ihn im März 1997 ein. Er ist der auf vier Dezimalstellen gewichtete Durchschnitt aller unbesicherten Sterling-Overnight-Kassegeschäfte, die in London vermittelt werden.
+- TOIS, Tomorrow/Next OIS, ist der Interbanken-Overnight-Satz des Schweizer Franken. Die Valuta ist T+2.
+- Die 2s10s sind auch ein Indikator für die Fed. Im Straffungszyklus 2004 verflachte der Spread. In der Lockerung der Tech-Blase 2000 und in der Krise 2008 mit Bear Stearns und Lehman versteilerte er.
+- Geldpolitik wird gesetzt, indem der Übernachtzins geändert wird, zu dem Banken Reserven leihen und verleihen, um die Mindestreserve zu erfüllen. Jedes Land hat eigene Sätze, die die Zentralbank ändern kann.
+- Zentralbanken heben den Zielzins an, um eine überhitzende Wirtschaft und inflationäre Regime zu bekämpfen, und senken ihn, um wachstums- und inflationsfreundlicher zu werden. Die Änderung des Zielzinses ist meist die stärkste einzelne Maßnahme.
+- Die Taylor-Regel von John Taylor, 1992, soll Zentralbanken helfen, den Kurzfristzins bei wechselnder Konjunktur so zu setzen, dass Wirtschaft und Inflation stabilisiert werden.
+- Die Formel lautet: Nominalzins gleich Inflation plus Realzins plus ein Halb mal (tatsächliche Inflation minus Inflationsziel) plus ein Halb mal (Logarithmus des Outputs minus potenzieller Output).
+- Die Regel empfiehlt einen relativ hohen Zins bei Inflation über dem Ziel oder Wirtschaft über der Vollbeschäftigung und einen relativ niedrigen Zins im umgekehrten Fall. Die Ziele können kollidieren, etwa bei Inflation über dem Ziel und Wirtschaft unter der Vollbeschäftigung.
+- Die Prognose der Regel ist schwierig. Die Inflation wird mit der Marktprognose des Einjahres-CPI geschätzt, der Output über die heutige Industrieproduktion und das Wachstum der letzten fünf Jahre, ein Jahr voraus gegen die Erwartungen. In den USA lassen sich die Nominalzinsen mit Fed-Funds-Futures vergleichen.
+- Die Nullzinsgrenze ist der Leitzins bei oder nahe null. Der Text nennt Fed, EZB, Bank of England, Bank of Japan und SNB als in oder nahe diesem Bereich. Das impliziert typischerweise niedriges Wachstum und die Gefahr einer Liquiditätsfalle.
+- An der Nullzinsgrenze steuern Zentralbanken den Preis der Liquidität in einem liquiditätsbeschränkten Umfeld nicht mehr. Überschussliquidität wird zum Einlagesatz der jeweiligen Zentralbank vergütet und setzt einen Zinsboden.
+- Liegen die Leitzinsen nahe der Nullgrenze, nutzen Zentralbanken Quantitative Easing als Konjunkturstimulus.
+- Der Diskontsatz ist der Satz, zu dem Banken direkt bei der Zentralbank leihen, wenn der unbesicherte Geldmarkt nicht zugänglich ist. Das hat meist ein negatives Stigma. 2008 nutzten viele Banken das Diskontfenster gemeinsam, um das Stigma zu mildern.
+- Eine unsterilisierte Ausweitung der Geldbasis senkt die kurzfristigen Inlandszinsen.
+- Die Bank of England hielt im Mai, Juni und Juli 2012 den offiziellen Bank Rate auf den Reserven der Geschäftsbanken einstimmig bei 0,5 Prozent. Aus den Maiprotokollen folgt, dass er wegen des seit längerer Zeit einstimmigen 9-zu-0-Votums noch geraume Zeit bei 0,50 Prozent bleibt.
+- Das FOMC hat sieben Gouverneure und den Präsidenten der New Yorker Fed, dazu rotierend vier der übrigen elf Distriktpräsidenten. Die Gouverneure ernennt der Präsident, der Senat bestätigt sie für vierzehn Jahre. Das Gremium tagt achtmal im Jahr zu Offenmarktgeschäften, Diskontsatz und Mindestreserven.
+- Das Hauptrefinanzierungsgeschäft ist ein wöchentliches Offenmarktgeschäft des Eurosystems und effektiv das Äquivalent zum Fed-Funds-Satz, den die EZB ansteuert. Die Fed führt Overnight-Geschäfte aus. Hauptrefinanzierungssatz und Einlagensatz bilden einen Korridor. Vor der Krise war der Hauptrefinanzierungssatz der Leitsatz, nach der Krise der Einlagensatz.
+- Sämtliche Offenmarktoperationen in Renten und Devisen laufen über die New Yorker Fed. Sie veröffentlicht ihre Operationen, oft im Voraus, ist das einzige Reserve-Bank mit ständigem FOMC-Sitz und stellt den Vizevorsitz. Ihr Präsident William Dudley ist automatisch Mitglied der BIZ und trifft sich dort regelmäßig mit Ben Bernanke.
+- Charles Evans spricht sich dafür aus, den Leitzins für eine lange Zeit sehr niedrig zu halten. Die Mitteilung vom 13. September 2012 sagt, eine hoch akkommodierende Politik bleibe beträchtliche Zeit angemessen, nachdem die Erholung erstarkt.
+- Die Schweizerische Nationalbank setzt das Zielband für den Dreimonats-Franken-LIBOR und tagt viermal im Jahr, typischerweise im März, Juni, September und Dezember. Sie senkte den Dreimonats-LIBOR auf ein Band von 0,00 bis 0,25 Prozent, um Aufwertung und Deflation zu bekämpfen. Ihr Inflationsziel liegt unter 2,0 Prozent.
+- Ende der 1970er machte die Schweizerische Nationalbank die Zinsen negativ und führte Kapitalverkehrskontrollen ein. Der Franken schwächte sich dadurch nicht ab.
+- Vor 1997 setzte der Schatzkanzler die Zinspolitik, seither ist die Bank of England unabhängig. Neun Mitglieder stimmen mit Mehrheit, die Sitzung ist typischerweise am ersten Donnerstag des Monats. Mervyn King ist Gouverneur seit Juni 2003. Das Inflationsziel liegt bei 2 Prozent.
+- Am 8. Oktober 1990, dem Tag des EWS-Beitritts zum Kurs von 1 Pfund je 2,95 D-Mark, begann die Bank of England, die Sätze von einem Hoch von 14,875 Prozent zu senken. Die letzte Senkung vor dem Black Wednesday war am 5. Mai 1992, 50 Basispunkte auf 9,875 Prozent.
+- Am 16. Juli 1992 hob die Bundesbank den Diskontsatz um 75 Basispunkte von 8,00 auf 8,75 Prozent an. Die Währung mit dem höheren Zins tendiert zur Aufwertung gegenüber der Währung mit dem niedrigeren Zins. Weil das Vereinigte Königreich kaum BIP-Wachstum hatte, konnte es die Sätze nicht anheben und musste intervenieren, um das untere Band von 2,778 D-Mark je Pfund zu halten.
+- Am 16. September 1992 hob die Bank of England den Leitzins auf 15 Prozent an und beschloss noch am selben Tag, das Europäische Währungssystem zu verlassen. Am Abend wurde die Anhebung auf 15 Prozent zurückgenommen.
 
 ## Funktionsweise
 

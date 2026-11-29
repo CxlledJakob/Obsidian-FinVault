@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/24 - Makroökonomie/24 - Makroökonomie|24 - Makroökonomie]]"
 weitere_hauptthemen: []
 unterthema: "Wachstum und Inflation"
@@ -10,19 +10,19 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Kerninflation
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Die Fed steuert den Kernindex der persönlichen Konsumausgaben. Er schließt Nahrung und Energie aus und erfasst städtische Verbraucher.
 
 ## Kernaussagen
 
+- Nahrung und Energie sind kurzfristig volatiler als der Rest des Korbs. Die Fed will mittelfristige Entscheidungen nicht auf Preisänderungen beim Öl stützen und steuert deshalb den Kern-PCE.
 
 ## Funktionsweise
 

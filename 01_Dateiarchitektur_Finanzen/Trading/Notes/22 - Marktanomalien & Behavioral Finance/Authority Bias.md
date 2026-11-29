@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Authority Bias
@@ -62,6 +62,7 @@ aktualisiert: 2026-11-05
 - Malmendier und Tate (2004) zeigen, dass preisgekrönte Superstar-CEOs nach der Auszeichnung mehr Vergütung herausholen, mehr Zeit mit Büchern, Vorträgen und Aufsichtsratsmandaten verbringen und dass die Aktien ihrer Firmen über ein, drei und fünf Jahre den Markt unterperformen.
 - Bei 425 Volt empfängt die Versuchsperson nur noch ein grimmes, totenstilles Schweigen. Über 62 Prozent gehen trotzdem bis 450 Volt, trotz der Schreie und trotz der Beschriftung der Maschine mit schwerer Gefahr und XXX.
 - Ethikkommissionen der Universitäten haben Versuche im Stil Milgrams Ende der 1980er verboten, deshalb fehlen moderne Wiederholungen. Montier sieht wenig Grund anzunehmen, dass sie anders ausfielen als die Mehrheit der vorliegenden Befunde.
+- Am äußersten Gipfel braucht es in vielen Fällen einen autoritativen Segen, um die Blase zu halten.
 
 ## Funktionsweise
 
@@ -81,6 +82,15 @@ aktualisiert: 2026-11-05
 
 ## Beispiele
 
+- Die Mississippi-Blase erhielt offizielle Unterstützung der Regierung, und der Herzog von Orléans ließ Kritiker von Law einsperren, darunter den Präsidenten des Parlement de Paris.
+- Die South Sea Bubble trug die Billigung der Regierung und eine königliche Beteiligung.
+- Den US-Eisenbahnboom von 1873 billigte und rechtfertigte Henry Varnum Poor, der spätere Namensgeber von Standard and Poor's.
+- Beim ersten britischen Eisenbahnboom wurde für jede Bahn ein Parlamentsgesetz verabschiedet, was eine staatliche Billigung nahelegte, und George Hudson stand in engen Beziehungen zur Londoner Gesellschaft.
+- Irving Fisher erklärte im Sommer 1929, die Aktienkurse hätten ein neues und höheres Plateau erreicht.
+- Der Segen für den US-Aktienboom der 1920er kam von Coolidge, Hoover, Mellon und Irving Fisher.
+- William Jennings Bryan trieb das Land in Florida in den 1920ern hoch, und es bestanden enge Verbindungen zwischen Bürgermeistern und Erschließern.
+- Bei den argentinischen Anleihen wurden ausländische Investoren vom argentinischen Präsidenten grob in die Irre geführt, und Barings äußerte die Zuversicht, die Lage könne sich noch bessern.
+- In den 1960ern drängte McGeorge Bundy institutionelle US-Anleger, aggressiv in Wachstumsaktien zu investieren, und die Stiftung von Harvard nahm eine große Position in National Student Marketing.
 
 ## Unterschiedliche Quellenpositionen
 

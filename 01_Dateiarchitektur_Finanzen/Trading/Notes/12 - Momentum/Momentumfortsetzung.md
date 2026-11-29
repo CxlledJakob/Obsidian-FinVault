@@ -56,6 +56,8 @@ aktualisiert: 2026-11-29
 - Absolute Momentum ist die Tendenz eines Assets, in seiner Performance auf Basis der eigenen Preishistorie zu verharren.
 - Absolute Momentum, gemessen an der eigenen Vergangenheit, ist eine direktere Art, Markttrends zu nutzen, um Preisfortsetzung zu bestimmen.
 - Trendbestimmung durch Absolute Momentum kann die Persistenz von Regimes ausnutzen.
+- Jegadeesh und Titman (1993) zeigen, dass Bewegungen einzelner Aktienkurse über sechs bis zwölf Monate künftige Bewegungen in derselben Richtung vorhersagen; anders als die langfristigen Trends von De Bondt und Thaler, die sich umkehren, setzen diese kürzeren Trends sich fort.
+- Fama (1991) räumt ein, dass Aktienrenditen aus vergangenen Renditen vorhersagbar sind und das von den Schlüssen der früheren Studien abweicht, sodass auch die schwache Effizienzmarkthypothese empirisch angefochten ist.
 
 ## Funktionsweise
 

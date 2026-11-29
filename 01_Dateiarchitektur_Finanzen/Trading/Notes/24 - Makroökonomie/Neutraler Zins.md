@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Neutraler Zins
@@ -24,6 +24,9 @@ aktualisiert: 2026-11-05
 - Die Auseinandersetzung um den neutralen Zins wird in der Rohstoffrechnung nicht geführt. Eine der meistgehörten Schätzungen ist 4,5 Prozent, und diese Größe wird illustrativ als Collateral-Return angesetzt.
 - Zusammen mit 3,5 Prozent Spotwachstum im Takt des realen Trend-BIP und einer Rollrendite von null ergibt das als günstigen Fall eine erwartete Rendite von 8 Prozent pro Jahr.
 - Mit vorsichtigeren Annahmen fällt dieselbe Summe leicht auf 6 Prozent pro Jahr.
+- Nach der Federal Reserve Bank of Kansas City hängt der reale Kurzfristzins, der um Inflation bereinigte Zins, von drei Faktoren ab: der Lage der Inflation zum Ziel, dem Abstand der Wirtschaftsaktivität zur Vollbeschäftigung und dem Kurzfristzins, der mit Vollbeschäftigung vereinbar wäre.
+- Die Formel lautet: Nominalzins gleich Inflation plus Realzins plus ein Halb mal (tatsächliche Inflation minus Inflationsziel) plus ein Halb mal (Logarithmus des Outputs minus potenzieller Output).
+- Liegt die Inflation über dem Ziel oder die Wirtschaft über der Vollbeschäftigung, empfiehlt die Regel einen relativ hohen Zins. Im umgekehrten Fall empfiehlt sie einen relativ niedrigen. Bei Konflikt gibt sie vor, wie die Erwägungen zu gewichten sind.
 
 ## Funktionsweise
 

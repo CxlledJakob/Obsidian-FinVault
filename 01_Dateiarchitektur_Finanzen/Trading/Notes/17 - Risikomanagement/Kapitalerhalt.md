@@ -64,6 +64,11 @@ aktualisiert: 2026-11-29
 - Bärenmarktverluste nicht wieder aufholen zu müssen trug stark zu den außergewöhnlichen Renditen von GEM bei.
 - Vor dem Ausstieg aus den Aktien wurde relativ wenig der aufgelaufenen Gewinne zurückgegeben.
 - Das niedrige Risikoprofil macht Ausstiege aus Angst weniger wahrscheinlich, wenn andere Anleger an die Seitenlinie gehen.
+- Global Macro zielt darauf, Kapital zu erhalten, indem stringentes Risikomanagement die Drawdowns begrenzt.
+- Die erste Regel jeder Anlage ist zu verstehen, wie viel man verlieren kann, und nicht, wie viel man gewinnen kann.
+- Die erste Regel des Investierens ist Kapitalerhalt, also Verluste zu begrenzen. Verlierer zu schneiden und Gewinner laufen zu lassen ist das Fundament dieser Regel.
+- Dieselbe Regel nennt der Text auch die zweite und die dritte Regel des Tradings: Kapital erhalten und Verlust vermeiden.
+- Die größten Trader nutzten verschiedene Strategien, gemeinsam hatten sie einen strengen Prozess und die Fähigkeit, Verluste zu nehmen und sich zu erholen.
 
 ## Funktionsweise
 
@@ -88,6 +93,11 @@ aktualisiert: 2026-11-29
 - Ein Prüfstein lautet: Würde ich das mit eigenem Geld tun? Wenn nein, dann nicht mit dem Geld des Kunden. Den Tracking Error des eigenen Portfolios, so Montier, würde man nicht interessieren.
 - Keynes warnt: Wer kurzfristige Marktschwankungen ignorieren will, braucht größere Reserven zur Sicherheit und darf, wenn überhaupt, nicht in so großem Maßstab mit geliehenem Geld arbeiten.
 - Bob Kirby (1976) hält es für einen Schaden der Leistungsmessung, eine Vermögensverwaltung über zwei oder drei Jahre beurteilen zu wollen. Die Beurteilung brauche mindestens fünf, wahrscheinlich zehn Jahre oder mehr, und die Funktion sei nur teilweise quantitativ fassbar.
+- Jesse Livermore sagt in Reminiscences of a Stock Operator, ein realisierter Verlust störe ihn nicht und er vergesse ihn über Nacht. Falsch zu liegen und den Verlust nicht zu nehmen schade dem Geldbeutel und der Seele.
+- Paul Tudor Jones sagt in Market Wizards, er denke immer ans Geldverlieren statt ans Geldverdienen und prüfe als Erstes, was schiefgehen kann.
+- Peter Lynch sagt, wer die Hälfte der Zeit richtig liegt, habe eine hervorragende Quote. Einen Verlierer schnell zu schneiden ist wertvoller und realistischer, als nur Gewinner zu machen.
+- Inkrementelles Risiko frisst Gewinne und nicht das Ausgangskapital und hält damit die Regel des Kapitalerhalts. Man spielt mit dem Geld des Hauses.
+- Zu jedem neuen Jahr startet das Portfolio wieder bei 0 Prozent Rendite, auch nach einem sehr starken Vorjahr, damit die Renditen stetig bleiben, das Kapital erhalten wird, die Positionen kleiner bleiben und Blow-up-Risiko vermieden wird.
 
 ## Risiken und Grenzen
 
@@ -99,6 +109,10 @@ aktualisiert: 2026-11-29
 - Wer im Google-Beispiel 73 statt höchstens 72 Aktien kauft, bricht eine unantastbare Regel des Kapitalerhalts. Selbst ein glücklicher Google-Trade endet dann nach dem Text schließlich mit dem Verlust des größten Teils oder des ganzen Kontos, weil die Disziplin für logische Handelsentscheidungen fehlt.
 - Graham war beunruhigt, dass institutionelle Vermögensverwaltung zum Rennen um die höchste Rendite in kürzester Zeit verkommen sei. Die Beteiligten versprächen Auf- und Abwärtsergebnisse, die praktisch nicht erreichbar seien.
 - Im Bärenmarkt der frühen 2000er kam man der Orientierung an absoluter Nettorendite näher. Drei Jahre zyklischer Bullenmarkt führten wieder zur Fixierung auf die relative Performance gegen einen Marktindex.
+- Sobald ein Global-Macro-Trader einen Trade aufmacht, kann etwas schiefgehen. Manche Risiken lassen sich stresstesten, andere sind unvorhersehbar.
+- Der Trader soll die möglichen Ausgänge eines Trades so gut wie möglich kennen. Kein Prozess ist vollkommen.
+- Bescheiden zu bleiben und die menschliche Neigung zum Irrtum zu kennen kann viel Geld sparen.
+- Der alte Satz über Piloten lautet, es gebe alte und kühne Kampfpiloten, aber selten beides.
 
 ## Beispiele
 

@@ -81,6 +81,8 @@ aktualisiert: 2026-11-29
 - Die folgende Abwärtsbewegung ist finanziell vielleicht weniger lohnend als der Anstieg und voraussichtlich weit wichtiger vorauszusehen.
 - Vorbereitet zu sein bedeutet in dieser Phase finanzielles Überleben und, wegen der Verknüpfung sozialer und kultureller Trends mit den Finanztrends, für viele Menschen am Ende auch physisches Überleben.
 - In den sechzig Jahren seit der ersten Prognose von R. N. Elliott auf Basis des Wellenprinzips hat dieses noch nicht versagt, die Grundlage für eine treffende langfristige Perspektive zu liefern.
+- Das reichliche Erdgas in den USA und sein Abfackeln sind einer der größten Treiber des anhaltenden Bärenmarkts der Erdgaspreise der letzten Jahre.
+- Die US-Regulierung zwingt Produzenten zeitweise, nach Erdgas zu suchen, auch wenn keine Nachfrage besteht, und erhöht so das Abfackeln. Wer die Konzession gewinnt, darf oft nicht auf den Reserven sitzen und muss mit dem Bohren beginnen, ob es einen Abnehmer gibt oder nicht.
 
 ## Funktionsweise
 

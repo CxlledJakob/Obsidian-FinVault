@@ -61,6 +61,12 @@ aktualisiert: 2026-11-29
 - Preissenkungen, Beispiele Walmart, Home Depot und andere Discounter, sind ein Mittel, mit dem Firmen andere angreifen.
 - Bei Fluggesellschaften treiben bei gegebenen angebotenen Sitzmeilen der Ladefaktor und der Yield je verkauftem Sitzmeilen den Umsatz.
 - Bei Hotels führt der Umsatz je verfügbarem Zimmer, das Produkt aus Auslastung und durchschnittlichem Tagespreis. Der Aktienkurs von Starwood läuft mit dieser Größe.
+- Die OPEC spricht die Fördermengen der Mitglieder ab und steuert so den Weltpreis und das Angebot von Öl. Weil die Länder den Löwenanteil des globalen Öls kontrollieren, liegen die Preise höher, als sie ohne diese Absprache lägen.
+- Das Ziel der OPEC ist, die Erdölpolitik der Mitglieder zu koordinieren und zu vereinheitlichen, um faire und stabile Preise für die Produzenten, eine effiziente, wirtschaftliche und regelmäßige Versorgung der Verbraucher und eine faire Kapitalrendite für die Investoren der Branche zu sichern. Die Öl- und Energieminister treffen sich mindestens zweimal im Jahr und setzen die Förderquoten.
+- Die OPEC ist der marginale Anbieter von Rohöl, weil sie die meisten Reserven hält. Der Call on OPEC heißt, dass bei einer globalen Knappheit oder einem Angebotsschock vor allem Saudi-Arabien die Förderung erhöht, weil es die größte freie Kapazität hat: im September 2013 2,50 Millionen Barrel täglich, 45 Prozent der freien OPEC-Kapazität, bei 12,50 Millionen Kapazität und 10,00 Millionen Förderung.
+- Die größten Ölfirmen der Welt sind mehrheitlich staatliche National Oil Companies und Mitglieder der OPEC, was die Preisabsprache stützt. Genannt werden Saudi Aramco, die National Iranian Oil Company, die Iraq National Oil Company, die Kuwait Oil Company und PDVSA. Eine International Oil Company ist dagegen typischerweise eine börsennotierte westliche integrierte Gesellschaft wie ExxonMobil, BP oder Royal Dutch Shell.
+- Russland nutzt die Druschba-Pipeline strategisch. Sie ist über 2.300 Meilen lang, transportiert bis zu 1,4 Millionen Barrel täglich von Ostrussland nach Deutschland, Polen, Ungarn und Kroatien, und Russland hat Bündnisse mit Nachbarländern wie der Ukraine geschlossen, um Nachlässe auf Gas zu erhalten.
+- Im September 2013 lag die Quote der OPEC-12 bei 30 Millionen Barrel täglich. Die Summe der Länderquoten vom Dezember 2011 war 24,85 Millionen, die tatsächliche Förderung im September 2013 31,08 Millionen gegen eine Kapazität von 36,63 Millionen.
 
 ## Funktionsweise
 

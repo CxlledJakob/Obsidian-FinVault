@@ -88,6 +88,12 @@ aktualisiert: 2026-11-29
 - Absolutes Zeitreihenmomentum erkennt den Regimewechsel und senkt damit das Abwärtsrisiko von Long-only, was relatives Momentum nicht in derselben Weise leistet, nach Antonacci (2012).
 - Moskowitz et al. (2012) fanden eine Look-back-Periode von 12 Monaten als beste, wenn Absolute Momentum auf 58 liquide Futuresmärkte von 1969 bis 2009 angewendet wird.
 - Es gibt eine signifikante positive Autokovarianz zwischen der künftigen Überschussrendite eines Wertpapiers und seiner vergangenen Überschussrendite.
+- Cutler, Poterba und Summers (1991) finden 1960 bis 1988 in den Überschussrenditen von Aktien-, Anleihe- und Devisenindizes über Horizonte von einem Monat bis einem Jahr überwiegend positive Autokorrelationen.
+- Die durchschnittliche Einmonats-Autokorrelation beträgt bei Aktien-Überschussrenditen weltweit und in den USA etwa 0,1, bei Anleihen weltweit etwa 0,2 und in den USA etwa null.
+- Über drei bis fünf Jahre ist die Autokorrelation der Aktienrenditen in vielen Märkten relativ schwach negativ, nach Fama und French (1988), Poterba und Summers (1988) und Cutler et al. (1991).
+- Positive Autokorrelationen über relativ kurze Horizonte können aus der langsamen Aufnahme von Nachrichten in die Kurse entstehen.
+- Die aggregierte Zeitreihe von Aktien- und Anleiherenditen liefert oft nicht genug Information, um effiziente Märkte zu verwerfen; die meisten Anomalien, die das Modell erklären soll, liegen im Querschnitt der Aktienrenditen.
+- Lehmann (1990) findet Autokorrelationen auf Tageshorizont; sie lassen sich über Geld-Brief-Schwankungen der notierten Preise erklären und gelten nicht als nötig für das Verhaltensmodell.
 
 ## Funktionsweise
 

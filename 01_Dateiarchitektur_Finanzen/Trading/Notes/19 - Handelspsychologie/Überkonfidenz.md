@@ -255,6 +255,10 @@ aktualisiert: 2026-11-29
 - Ein Premortem nach Gary Klein wirkt der Overprecision entgegen, indem jede Person unabhängig Gründe aufschreibt, warum eine bereits als vollzogen angenommene Entscheidung, etwa eine Übernahme, ein Jahr später gescheitert ist.
 - Vage Wahrscheinlichkeitsworte liefern psychologische Deckung: Tausende Menschen legten reale Möglichkeit irgendwohin zwischen 25 und 85 Prozent, und egal ob das Umsatzwachstum 10 Prozent überschreitet oder nicht, lässt sich die Formulierung im Nachhinein als bestätigt darstellen.
 - Das Ziel ist Kalibrierung: wer sagt, etwas geschehe in 70 Prozent der Fälle, und dann nachhält, sollte in etwa 7 von 10 Fällen richtig liegen; das Nachhalten von Wahrscheinlichkeiten und Ausgängen verbessert die Kalibrierung mit der Zeit.
+- Noise Trader können die Riskanz der Renditen falsch wahrnehmen, vielleicht weil sie überkonfident sind, und wählen ihre Portfolios auf Basis dieser falschen Überzeugungen.
+- Sind sie überkonfident, ein verbreiteter Bias, investieren sie zu viel in das unsichere Asset.
+- Ein positives mittleres Missverständnis entspricht übertriebenem Optimismus, den Kahneman und Riepe (1998) als verbreitete Urteilsverzerrung beschreiben; nur dann kann der Hold-more-Effekt den Noise Tradern eine höhere erwartete Rendite verschaffen.
+- Sind beide Seiten risikoaverser als bei logarithmischer Präferenz und sind die Noise Trader überkonfident, können ihre Portfolios näher an denen rationaler Investoren mit logarithmischer Präferenz liegen und ihre langfristige Überlebenschance besser sein (De Long et al. 1991, im Anschluss an Merton und Samuelson 1974).
 
 ## Funktionsweise
 

@@ -167,6 +167,10 @@ aktualisiert: 2026-11-29
 - Drei Warnungen: nicht für Gewinnwachstum aus Investitionen zahlen, nicht für Wachstum aus Bilanzierungsmethoden, nicht für Wachstum aus finanziellem Leverage.
 - Steigen Verschuldung und günstiges Leverage in jeder Periode, wachsen prognostizierter Gewinn und Gewinn je Aktie weiter. Auch dieses fortgesetzte Wachstum ist keines, für das gezahlt wird.
 - Hängen Boni am Gewinn je Aktie, entsteht ein Anreiz zum Rückkauf. Ist der Kurs vom Gewinn je Aktie getrieben, kann der Rückkauf überteuerter Aktien das Wachstum je Aktie fortsetzen und eine Preisblase nähren.
+- Das Kurs-Gewinn-Verhältnis teilt den Kurs des Index oder der Aktie durch den Gewinn je Aktie. Es ist der Preis, den Anleger für einen Dollar Gewinn zahlen.
+- Auf Einzeltitelebene berücksichtigt das KGV den Leverage nicht. In einem Boom hat eine stärker verschuldete Firma wahrscheinlich einen höheren Gewinn je Aktie, im Abschwung aber ein höheres Insolvenzrisiko.
+- Seit dem Abschwung 2008 kaufen viele Manager Aktien zurück. Das erhöht den Gewinn je Aktie, auch wenn der Rückkauf suboptimal ist, etwa bei zu hohem Kurs-Buchwert. Das macht das KGV künstlich niedrig und substanzarm. Ob das zutrifft, zeigt erst die Zeit.
+- Forward-Schätzungen des Gewinns je Aktie für Aktienindizes liegen meist über dem laufenden Gewinn, weil Firmen wachsen sollen. Genutzt wird der Durchschnitt der Analysten. Wichtig sind die Änderung dieser Erwartungen und das Gewinnwachstum von Jahr zu Jahr.
 
 ## Funktionsweise
 

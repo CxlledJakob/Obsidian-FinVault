@@ -21,6 +21,12 @@ aktualisiert: 2026-11-29
 
 ## Kernaussagen
 
+- Das traditionelle 60-Prozent-S&P-500- und 40-Prozent-Barclays-Aggregate-Portfolio ist statisch und hat kein Volatilitäts-Rebalancing.
+- Eine Methode, die erwartete Rendite von Risk Parity zu maximieren, balanciert die Positionsgrößen auf eine feste Risikoallokation.
+- Wird eine feste Volatilität gezielt, bleibt das Portfolio systematisch und wird dynamischer, die Renditen werden optimiert, und Drawdowns in turbulenten Zeiten können sinken.
+- Backtests zeigen, dass dynamische Positionsverschiebung bei Beibehaltung einer festen Volatilität, zusammen mit der Ausweitung über Aktien und Festzins hinaus, Sharpe Ratios maximieren und Drawdowns minimieren kann.
+- Im klassischen Risk Parity entfallen etwa 60 Prozent Gewicht auf Aktien und damit grob 90 Prozent des Risikos, sodass das Volatilitätsziel die Aktienlast ausgleichen soll.
+- Der Benchmark ohne dieses Targeting ist 60 Prozent S&P 500 und 40 Prozent Barclays U.S. Aggregate Bond Index.
 
 ## Funktionsweise
 

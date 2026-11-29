@@ -105,6 +105,17 @@ aktualisiert: 2026-11-29
 - Ein Aktienrückkauf erhöht immer das Leverage, finanziert durch Kredit oder durch Auflösung von Finanzanlagen.
 - Leverage in der Geldanlage ist gefährlich. Die meisten fundamentalen Anleger meiden hohes Leverage. Nur bei großer Sicherheit über eine Unterbewertung kommt zusätzliches Leverage infrage. Bei dem geringsten Verdacht einer Überbewertung ist ein gehebeltes Papier erst recht zu meiden.
 - Zuerst ist der Wert ohne Leverage zu verstehen, dann die Wirkung des zusätzlichen Leverage.
+- Festzins-Futures erlauben Hebel, weil nur die Initial Margin und danach die Variation- oder Maintenance-Margin auf die tägliche Änderung des Futures-Preises zu hinterlegen ist.
+- Beim Eurodollar-Future auf 1.000.000 Dollar Nominal ändert ein Basispunkt den Zinsertrag um 25 Dollar. Der Preis ist 100 minus der Dreimonats-LIBOR.
+- Schlechte Performance zehrt bei Arbitrageuren, die Fremdkapital brauchen, zugleich die Eigenkapitalbasis und die Verschuldungskapazität auf, weil Kreditgeber kündigen, wenn der Wert der als Sicherheit dienenden Titel fällt, unabhängig davon, wie attraktiv die offenen Arbitragegelegenheiten sind.
+- Gläubiger lösen Liquidationen weit eher aus als Eigenkapitalgeber. Sie verlangen sofortige Rückzahlung oder verwerten die Sicherheit, sobald deren Wert sich der Schuld nähert, und haben den Anreiz, ihr Geld vor den Eigenkapitalgebern zurückzuholen, gerade wenn die Arbitrageure voll investiert sind und keine freie Kasse haben.
+- Beispiel: Ein Hedgefonds leiht 80 Dollar bei einer Bank, besichert durch Wertpapiere im Wert von 100 Dollar, und stellt 20 Prozent, also 20 Dollar, eigenes Kapital. Fällt der Marktwert auf 90 Dollar und ist die Bank nur noch bereit, 80 Prozent, also 72 Dollar, zu leihen, verlangt sie sofort 8 Dollar zurück.
+- Hat der Fonds diese Barmittel nicht, darf die Bank die Papiere verkaufen, um sich zu befriedigen. Sie hat keinen Anreiz, zu einem Preis über 80 Dollar zu verkaufen, weil die Differenz dem Fonds gehört, und sie kann Gebote von anderen Kunden einholen, an die sie eher günstiger als teurer verkaufen möchte. Die Verwertung kann den Transaktionswert bis auf 80 Dollar drücken, und der Fonds verliert sein gesamtes Eigenkapital in diesen Titeln.
+- Im voll investierten Gleichgewicht ist a mal F1 kleiner als P1 die Stabilitätsbedingung: die Arbitrageure verlieren nicht so viel, dass sie vollständig aussteigen. Ist a mal F1 größer als P1, ist der einzige Gleichgewichtspreis P2 gleich V minus S, und sie verlassen den Markt ganz. Im stabilen Fall liquidieren sie einen Teil der Bestände, bleiben aber im Markt.
+- Bei a gleich 1 können die Arbitrageure verlorene Mittel nicht auffüllen, erleiden aber keine Abzüge über den Verlust hinaus. Bei a größer als 1 werden nach schlechter Performance zusätzlich Mittel abgezogen. Im Vergleichsfall ohne performanceabhängige Bindung können sie ihr Kapital immer bis F1 auffüllen, und die Preise fallen eins zu eins mit den Noise-Trader-Schocks: P1 gleich V minus S1 plus F1 und P2 gleich V minus S plus F1.
+- Viel professionelle Arbitrage, etwa von Hedgefonds, konzentriert sich auf Anleihen und Devisen, also Märkte, in denen extremer Hebel, Leerverkäufe und performanceabhängige Gebühren üblich sind. Im Aktienmarkt, in den USA wie im Ausland, ist das weniger ausgeprägt.
+- Im Extrem fallen bei hohem Hebel alle Titel gemeinsam, und Diversifikation verhindert die Liquidation nicht. Arbitrageure haben oft erhebliche Schulden aufgenommen, um gegen die Fehlbewertung zu wetten.
+- Risikoaverse Arbitrageure können freiwillig liquidieren, auch wenn sie nicht müssen, aus Furcht, eine weitere adverse Preisbewegung löse später einen dramatischen Mittelabfluss oder eine Zwangsliquidation durch Gläubiger aus. Diese Furcht wirkt ähnlich wie die Abzüge selbst, auch wenn sie in der jeweiligen Strategie nicht voll investiert sind.
 
 ## Funktionsweise
 
@@ -167,6 +178,15 @@ aktualisiert: 2026-11-29
 - Risiko gehebelter Portfolios umfasst Kurtosis, Illiquidität, Gegenpartei- und Ansteckungsrisiko; negative Schiefe ist mit Hebel besonders schädlich.
 - Risk Parity tauscht Aktienrisiko womöglich nur gegen andere, ebenso problematische Risiken.
 - Der Verzicht auf Treasury-Bill-Bestände zugunsten von Kreditaufnahme würde die Finanzierungskosten senken; diese Ersparnis ist in der Rechnung nicht berücksichtigt.
+- Wer Mitte 1983 Royal Dutch bei 10 Prozent Abschlag gegen Shell hielt und gehebelt war oder die Verluste Investoren erklären musste, hat die Ausweitung auf nahezu 25 Prozent innerhalb von sechs Monaten vielleicht nicht überlebt und wurde zur Liquidation gezwungen.
+- Hebel auf die etwa 7 Prozent pro Jahr aus der 30-prozentigen Fehlbewertung hätte die Durchschnittsrendite heben können, verlangte aber, die Kosten des Hebels und das Risiko einer ungünstigen Liquidation bei weiterer Ausweitung einzurechnen; ex ante war der Trade im September 1980 vielleicht nicht besonders attraktiv.
+- Im Modell dürfen Noise Trader und Arbitrageure unbegrenzt leerverkaufen. Selbst bei nur positiven Beständen erlaubt die unbeschränkte Rendite negatives Endvermögen; die Standardannahme wird um den Preis verwendet, dass der Konsum mit positiver Wahrscheinlichkeit negativ wird. Ein Anhang von De Long et al. (1987) gibt ein Beispiel, in dem Preise und Konsum immer positiv sind.
+- Nach einem großen Noise-Trader-Schock sind die meisten Arbitrageure eines Marktes voll investiert und haben oft erhebliche Schulden aufgenommen, um gegen die Fehlbewertung zu wetten; tiefere Fehlbewertung, Abzüge und befürchtete weitere Abzüge zwingen sie zur Liquidation.
+- Im Extrem bewegen sich alle Papiere gemeinsam nach unten, und Diversifikation hilft dann nicht, besonders wenn die Arbitrageure hoch gehebelt sind.
+- Einige Hedgefonds hoben ihre Russland-Positionen und hinterlegten nicht-russische Papiere als Sicherheit; nach dem Ausfall mussten sie Barmittel für Schulden und Sicherheitenanforderungen aufbringen oder die Beschlagnahme der Sicherheiten hinnehmen und begannen deshalb, andere Positionen zu liquidieren.
+- LTCM war für extreme Hebelung bekannt und verlor im August 1998 fast die Hälfte seines Eigenkapitals von 3 bis 4 Milliarden Dollar; übrig blieben praktisch kein Bargeld, große Portfolioverluste und massive Nachschussforderungen.
+- Kleinere Fonds, die überlebten, waren stärker diversifiziert, weniger gehebelt und gegenüber den Gläubigern besser aufgestellt.
+- Im Herbst 1998 erwirtschaftete der gerettete LTCM-Fonds deutlich positive Renditen, im Einklang mit der Modellvorhersage, dass in der Krise Positionen liquidiert werden, obwohl ihre erwartete Rendite positiv ist.
 
 ## Beispiele
 

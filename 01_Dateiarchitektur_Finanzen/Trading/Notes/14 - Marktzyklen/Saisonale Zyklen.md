@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Saisonale Zyklen
@@ -57,6 +57,34 @@ aktualisiert: 2026-11-05
 - Jacobsen und Visaltanachoti (2006) finden mit US-Daten von 1927 bis 2005 in 12 von 17 Sektoren einen statistisch signifikanten Renditeunterschied zwischen Sommer und Winter.
 - Konsum- und Lebensmittelsektoren schlagen den Markt in den Sommermonaten. Gebrauchsgüter, Chemie, Bau und Maschinen schlagen ihn in den Wintermonaten. Die Kurzfassung nennt zusätzlich Basiskonsumgüter neben Lebensmitteln als Sommergewinner.
 - Eine Rotationsstrategie, die diesen Sommer-Winter-Unterschied ausnutzt, würde den Markt deutlich schlagen. Die meisten Anleger stellen solche saisonalen Befunde auf eine Stufe mit dem Lesen von Hühnerinnereien.
+- Viele Märkte haben saisonale Effekte; ein einfaches Bild sind Einzelhändler, die im Dezember wegen der Weihnachtsverkäufe höhere Umsätze haben als im Januar.
+- Saisonale Variablen treffen jede Assetklasse und jedes Produkt anders.
+- Im Handel meint Saisonalität eine allgemeine Bewegung eines Assets über eine gegebene Zeit, gewöhnlich die Performance eines Monats.
+- Die saisonale Historie zu kennen ist kritisch, weil sie die Chance hebt oder senkt, mit einem Trade richtig zu liegen.
+- Pflanzsaisons, industrielle Nachfrage, Feiertage, Wahljahre und viele weitere Faktoren können Saisonalität bestimmen.
+- Während eines US-Präsidentschaftsrennens laufen Aktien typischerweise gut, das Jahr davor ebenfalls stark, das erste und zweite Jahr nach einer Wahl tendenziell schwächer.
+- Für Mais von 1970 bis 2010 zählt ein positiver Monat als up und ein negativer als down, zusätzlich wird die durchschnittliche Monatsrendite gezeigt.
+- März und Dezember sind in dieser Reihe die besten Monate, long Mais zu sein; Juni und Juli sind die schlechtesten, weil Mais in 59 Prozent der Fälle tiefer handelt.
+- Selbst bei bullischer Sicht auf Mais soll man im Juni zweimal überlegen, long zu gehen, außer eine Dürre steht an wie im Sommer 2012.
+- In der Landwirtschaft hat jede Kultur eine eigene saisonale Preisaktion.
+- Viele Agrargüter haben nur ein oder zwei Anbauzyklen im Jahr, die Nachfrage läuft an 365 Tagen. Mais wird in den USA im Spätherbst und frühen Winter geerntet und das ganze Jahr über nachgefragt.
+- Kurz vor der Ernte ist der Endbestand aufgezehrt und das kurze Angebot eng, der Frontkontrakt handelt dann voraussichtlich mit Prämie. Direkt nach der Ernte, wenn das Angebot am höchsten ist, ist der Future dieses Monats relativ zum späteren Erntejahr niedrig zu erwarten; im Jahresverlauf, wenn der Bestand schwindet, kehrt sich das um.
+- Die Landwirtschaft ist für saisonales und unerwartetes Wetter empfindlich, und kaum eine Frucht ist immun. Die Zeitachsen dieses Wetters zu verstehen, soweit sie vorhersagbar sind, ist entscheidend. In Brasilien haben 1997 schwere Dürren und Frost die Kaffee-Ernte drastisch getroffen und den Kaffeepreis mehr als verdoppelt.
+- Die Profitabilität schiebt die Anbaufläche zur gerade ertragreichsten Frucht, das Angebot der weniger profitablen sinkt. Das kann den Preis in die entgegengesetzte Richtung drehen, wenn dadurch eine Angebotsknappheit entsteht. Staatliche Programme, etwa Ethanol-Subventionen für Mais, ändern mit, was auf den Flächen steht.
+- Im Agrarhandel haben die Kulturen Kalender, die die empfindlichsten Zeiten des Jahres zeigen. Produzenten und Wetterfaktoren sind entscheidend. Das Wetter lässt sich nicht genau vorhersagen.
+- In den USA werden die meisten Kulturen in den Frühlingsmonaten gepflanzt. Im Sommer haben viele Kulturen, darunter Mais, ihre empfindlichste Phase, in der Regen und Temperatur am wichtigsten sind.
+- Im Sommer 2012, von Juni bis August, lagen die Temperaturen in vielen Anbaustaaten auf Rekordhöhe bei wenig Regen. Für die Farmer ist das der schlimmste Fall: die Erträge fallen, die Angebotsprognosen sinken, die Preise steigen dramatisch.
+- Weil die USA der größte Maisproduzent und -exporteur sind, ist das Wetter in der Silking-Phase, die im Juni beginnt, die kritischste Periode. In der Dürre Sommer 2012 waren die Erträge niedrig und die Maispreise stiegen deutlich.
+- Weizen hat zwei Saisons, Winter und Frühjahr. Im Frühjahr gesäter Weizen ist tendenziell hart mit hohem Protein- und Glutengehalt, im Winter gesäter Weizen weich mit niedrigem Protein und hohem Stärkegehalt.
+- Die empfindlichste Zeit im Weizenzyklus ist die Heading-Phase. Die USA bauen eine Frühjahrs- und eine Winterernte an, jede mit eigenem Kalender von der Aussaat bis zur Ernte.
+- Sojabohnen brauchen vier bis sechs Monate bis zur Reife. In den USA ist die Aussaat im Mai oder Juni und die Ernte im Oktober oder November. In Brasilien ist die Aussaat im Oktober, November oder Dezember und die Ernte im März, April oder Mai. Am verwundbarsten sind sie in der Blüte.
+- Baumwolle wird in den USA typischerweise von März bis Mai gepflanzt und von September bis Dezember geerntet. In China ist die Aussaat im April und Mai und die Ernte im September und Oktober. Am verwundbarsten ist sie in der Blüte, auch Blooming genannt, aber dürresistenter als andere Kulturen.
+- Der saisonale Dürreausblick bildet großräumige Trends aus subjektiven Wahrscheinlichkeiten ab, gestützt auf kurz- und langfristige statistische und dynamische Prognosen. Einzelstürme lassen sich nicht genauer als wenige Tage im Voraus prognostizieren. Bei Kulturen, die davon betroffen sein können, ist Vorsicht geboten.
+- Laufende Dürregebiete werden aus dem Drought Monitor der Intensität D1 bis D4 angenähert. Grüne Verbesserungsflächen bedeuten mindestens eine Kategorie Verbesserung und nicht schon das Ende der Dürre.
+- Viele Kaffeebäume haben einen Zweijahreszyklus: ein Jahr einen starken Ertrag, das zweite Jahr eine leichtere Ernte. Das schwankt das Angebot. Die Schwankung ist prognostizierbar, und die Anbauer versuchen, die Ernten zu glätten.
+- Der Lebenszyklus eines Kaffeebaums liegt bei etwa 20 Jahren, sodass unklar ist, wie lange der Baum trägt. Die gleichmäßigere Verteilung hoher und niedriger Ernten braucht mehrere Jahre.
+- In der Blüte ist Wasser für Kaffee kritisch und bestimmt oft die Produktionsprognosen. In der Ernteperiode wird der Kaffee verfügbar.
+- Abbildung 10.39 stellt ertragsstarke und ertragsschwächere Kaffeejahre von 2008–2009 bis zur Prognose 2013–2014 gegenüber. Quelle ist USDA Coffee World Markets and Trade 2013.
 
 ## Funktionsweise
 
@@ -80,6 +108,9 @@ aktualisiert: 2026-11-05
 - Saisonale Zeitreihenmodelle sind für die Bewertung wetterabhängiger Derivate und von Energiefutures nützlich, weil die meisten umweltbezogenen Reihen stark saisonal sind.
 - Wo Saisonalität zweitrangig ist, wird sie entfernt, und die saisonbereinigte Reihe dient der Inferenz; die meisten von der US-Regierung veröffentlichten Wirtschaftsdaten, etwa BIP-Wachstum und Arbeitslosenquote, sind saisonbereinigt.
 - Für Prognosen ist die Saisonalität so wichtig wie die übrigen Merkmale und bleibt im Modell.
+- Mais-Futures am CBOT laufen auf die Liefermonate März (H), Mai (K), Juli (N), September (U) und Dezember (Z).
+- Soja-Futures am CBOT laufen auf Januar (F), März (H), Mai (K), Juli (N), August (Q), September (U) und November (X).
+- Baumwoll-Futures an der ICE laufen auf März (H), Mai (K), Juli (N), Oktober (V) und Dezember (Z).
 
 ## Regeln und Kriterien
 

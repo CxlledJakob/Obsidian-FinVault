@@ -411,6 +411,10 @@ aktualisiert: 2026-11-29
 - Es gibt keine verlässliche Technik, diese Prämie zu messen. CAPM ist aus den früher genannten Gründen ungenügend, und die Fundamentalanalyse übersetzt das Value-at-Risk-Profil nicht in eine Zahl für die geforderte Rendite.
 - Eine durch Rückwärtsrechnen identifizierte hohe erwartete Rendite ist konservativ zu beurteilen. Sie kann auf höheres Wachstumsrisiko statt auf Fehlbewertung zurückgehen.
 - In unsicheren Zeiten und bei erwarteter Rezession verlangt der Anleger eine höhere Rendite und misst die rückgerechneten erwarteten Renditen an einer höheren Benchmark.
+- Alle Agenten verdienen auf dem sicheren Asset die sichere Nettorendite r; bei gleichem Anfangsvermögen ist der Renditeunterschied von Noise Tradern und Arbitrageuren der Unterschied ihrer Bestände des riskanten Assets mal der Überschussrendite einer Einheit dieses Assets.
+- Damit Noise Trader höhere erwartete Renditen erzielen als Arbitrageure, muss ihr mittleres Missverständnis p* positiv sein. Der Hold-more-Effekt hebt ihre Relative-Rendite, wenn sie im Schnitt mehr vom riskanten Asset halten und einen größeren Anteil der Risikoprämie verdienen; ist p* negativ, fällt die trotzdem erhöhte Risikoprämie überproportional den Arbitrageuren zu.
+- Der Price-Pressure-Effekt senkt die Relative-Rendite: je bullischer die Noise Trader im Schnitt, desto höher treiben sie den Preis und desto niedriger wird die Rendite der Risikoübernahme. Der Friedman-Effekt senkt sie ebenfalls, weil stochastische Missverständnisse das schlechteste Timing erzeugen: sie kaufen am meisten, wenn andere Noise Trader kaufen und ein Kapitalverlust am wahrscheinlichsten ist.
+- Der Create-space-Effekt wirkt dagegen: je variabler die Überzeugungen, desto größer das Preisrisiko und desto weniger wetten risikoaverse Arbitrageure dagegen, sodass Price Pressure und Friedman den Noise Tradern weniger schaden. Hold more und Create space heben die relative erwartete Rendite, Friedman und Price Pressure senken sie, und keines der Paare dominiert klar.
 
 ## Funktionsweise
 
@@ -467,6 +471,8 @@ aktualisiert: 2026-11-29
 - Die Rendite, die verbleibende Aktionäre aus einem Rückkauf erwarten können, ist die Eigenkapitalkosten geteilt durch das Verhältnis von Aktienkurs zu erwartetem Wert; bei 8 Prozent Eigenkapitalkosten und einem Kurs von 80 Prozent des erwarteten Werts sind das 10 Prozent, und Rückkäufe über dem erwarteten Wert bringen weniger als die Eigenkapitalkosten.
 - Je stärker die Unterbewertung und je eher aussteigende Aktionäre zu diesem Preis verkaufen, desto höher die Rendite der verbleibenden Aktionäre, und sie liegt dann über den Eigenkapitalkosten; diese Rendite lässt sich mit alternativen Investitionen vergleichen.
 - Ein Rückkauf kann attraktiver sein als eine Investition ins Geschäft, darf aber nur erwogen werden, wenn seine erwartete Rendite höher ist als die erwartete Rendite der Investition ins Geschäft; fehlen überschüssiges Cash oder Schuldenkapazität, verdrängt der Rückkauf sonst wertschaffende Investitionen.
+- Sind die Noise Trader im Schnitt bärisch, gibt es keinen Hold-more-Effekt und sie verdienen keine höhere Durchschnittsrendite. Sind sie zu bullisch, dominiert der mit dem Quadrat von p* steigende Price-Pressure-Effekt ebenfalls gegen sie. Bei mittlerer Bullishness verdienen sie mehr, und je größer die absolute Risikoaversion, desto größer ist dieser Bereich von p*.
+- Ein positives p* entspricht übertriebenem Optimismus, den Kahneman und Riepe (1998) als verbreitete Urteilsverzerrung beschreiben.
 
 ## Risiken und Grenzen
 
@@ -476,6 +482,8 @@ aktualisiert: 2026-11-29
 - Overprecision, übertriebenes Vertrauen, den künftigen Verlauf zu kennen, ist ein häufiger Fehler beim Setzen von Szenarien und ihren Wahrscheinlichkeiten; auch der Markt bildet die richtige Wahrscheinlichkeit einzelner Ergebnisse von Zeit zu Zeit nicht ab.
 - Philip Tetlock verfolgte in Expert Political Judgment Tausende Expertenprognosen politischer, sozialer und ökonomischer Ausgänge und fand, dass sie kaum besser waren als der Zufall und nur geringfügig besser als die Prognosen beiläufig informierter Laien, während das Vertrauen der Experten ihre Fähigkeit überstieg.
 - Aktienkurse sind notorisch verrauscht; den Anlagefall in Wahrscheinlichkeiten und Ergebnisse zu zerlegen erlaubt, die eigenen Einschätzungen zu zählen, auch wenn der Erfolg aktiver Anleger am Ende von Überschussrenditen abhängt.
+- Noise Trader können eine höhere Durchschnittsrendite und trotzdem stets einen niedrigeren Durchschnittsnutzen haben; für den finanziellen Einfluss zählt das Vermögen, nicht der Nutzen.
+- Erwartete Rendite ist nicht langfristiges Überleben. Die höhere Varianz kann eine hohe Wahrscheinlichkeit niedrigen und eine niedrige Wahrscheinlichkeit sehr hohen Vermögens erzeugen, sodass die Selektion gegen sie arbeitet, auch wenn der Erwartungswert des Vermögens hoch ist. Unter rationalen Investoren haben logarithmische Präferenzen die höchste Wahrscheinlichkeit, das Vermögen langfristig über einer Schwelle zu halten (Merton und Samuelson 1974).
 
 ## Beispiele
 
@@ -539,6 +547,10 @@ aktualisiert: 2026-11-29
 - Bei beiden Beispielfirmen sind die erwarteten Umsätze 100 Millionen Dollar, zugleich der Median in Szenario 4. Daraus folgen 4 Millionen Dollar Residual Operating Income und, als ewige Rente zu 6 Prozent, ein Wert von 133 Millionen Dollar. Die Verteilung um diesen Erwartungswert unterscheidet sich, die Firmen sind keine gleichwertigen Anlagen.
 - Das Growth-Return-Profil von Nike bei 74 Dollar je Aktie im Juli 2010 ordnet Wachstumsraten von minus 3 bis plus 7 Prozent erwartete Renditen von 2,80, 3,63, 4,45, 5,28, 6,10, 6,93, 7,75, 8,58, 9,40, 10,23 und 11,05 Prozent zu. Der Achsenabschnitt ist die erwartete Rendite ohne Wachstum.
 - Im Herbst 2008 fiel der S&P 500 unter 700. Der Einbruch wurde teilweise einer starken Revision der Risikoprämie zugeschrieben. Ein stark gehebelter Anleger mit fallendem Hauspreis und gefährdetem Arbeitsplatz hebt seine Prämie, ein unverschuldeter Anleger mit viel Cash und sicherem Einkommen hat eine relativ niedrige Prämie und sieht Schnäppchen.
+- In der Query zu den QE-Ankündigungen der Bank of England beträgt die durchschnittliche Rendite des FTSE 100 am Tag der Ankündigung 30 Basispunkte und vier Tage danach 170 Basispunkte. Das ist die aus der Historie erwartete Rendite.
+- Bei 220 Basispunkten Standardabweichung liegt die erwartete Ein-Standardabweichungs-Spanne dieser FTSE-Tagesrendite bei minus 190 bis plus 250 Basispunkten.
+- Gold in Pfund hat am Tag im Schnitt 80 Basispunkte bei 140 Basispunkten Standardabweichung. Die genannte Ein-Standardabweichungs-Spanne ist minus 60 bis plus 220 Basispunkte, und der Text nennt dieses Profil attraktiver.
+- Die Stichprobe hat sechs Beobachtungen. Eine kleine Stichprobe kostet Genauigkeit der Erwartung und bleibt brauchbar. Mit größeren Stichproben lassen sich daraus Sharpe Ratios je Trade rechnen.
 
 ## Unterschiedliche Quellenpositionen
 

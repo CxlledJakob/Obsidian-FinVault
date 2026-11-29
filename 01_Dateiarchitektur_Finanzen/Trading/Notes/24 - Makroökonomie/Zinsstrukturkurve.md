@@ -63,6 +63,33 @@ aktualisiert: 2026-11-29
 - Die Rendite bis zur Fälligkeit diskontiert die erwarteten Kupon- und Tilgungszahlungen auf den Marktpreis. Bei effizienten Preisen gleicht sie der geforderten Rendite.
 - Im Formelanhang ist der Wert einer Anleihe der Barwert der erwarteten Cashflows, diskontiert mit eins plus der geforderten Rendite der Anleihe.
 - Die Ausfallprämie ist der Aufschlag auf den risikofreien Satz, der das Ausfallrisiko entschädigt. Der risikofreie Satz hängt von der Laufzeit ab.
+- Am kurzen Ende der US-Festzinskurve, etwa null bis zwei Jahre, werden Zentralbanken, Geldpolitik und Inflationserwartungen bepreist. Der Bauch, etwa zwei bis sieben bzw. zehn Jahre, preist die Risikoprämie, das lange Ende ab etwa zehn Jahren die Wachstumserwartungen.
+- Flattener und Steepener handeln Abschnitte der Kurve DV01-neutral auf eine Sicht zum Spread. Das Beispiel sind die US-Zehnjährigen gegen die US-Zweijährigen, die 2s10s. Wer den Spread unter 185 Basispunkten erwartet, setzt einen Flattener auf, wer ihn über 185 Basispunkten erwartet, einen Steepener. Die 2s10s sind zugleich ein Indikator für die Fed.
+- Ein Bear Flattener rechnet damit, dass die Sätze am kurzen Ende stärker steigen als am langen Ende. Ein Bull Flattener rechnet damit, dass die langen Sätze stärker fallen als die kurzen.
+- Im Straffungszyklus 2004 verflachte die US-2s10s. In der Lockerung der Tech-Blase 2000 und in der Krise 2008 mit Bear Stearns und Lehman versteilerte sie.
+- Carry ist die Zinsdifferenz der Beine, die der Anleger bei DV01-neutraler Position ausgleichen muss, weil jedes Bein einen anderen Satz hat. Rolldown heißt, den Kontrakt oder das Festzinspapier am Monats- oder Quartalsende so zu rollen, dass die Laufzeit wieder dem Profil des ursprünglichen Trades entspricht.
+- Eine Inversion weiter außen auf der Kurve preist typischerweise Ausfallrisiko ein. Näher am kurzen Ende und weniger steil bedeutet sie eher bevorstehende Senkungen und dient als Rezessionsmaß. In Portugal lag die Fünfjahresrendite um mehrere Prozentpunkte höher. Weitere Inversionen zeigten Griechenland, Spanien, Italien und Belgien.
+- Wegen Term Premium und positiver Steigung liegen Treasury-Futures gewöhnlich in Backwardation, der Frontkontrakt teurer als die ferneren. Das ist ungewöhnlich, weil die meisten Futures wegen Trag- und Lagerkosten über dem Underlying handeln.
+- Treasury-Bond- und Note-Futures werden physisch beliefert, anders als der bar abgerechnete S&P-500-Future. Daraus folgt Cheapest-to-Deliver: je nachdem, was der Future-Preis tut, sind bei Fälligkeit bestimmte physische Treasuries vorteilhafter zu liefern. Die meisten Händler rollen, um die physische Lieferung zu vermeiden.
+- Der Dirty Price enthält die aufgelaufenen Zinsen, der Clean Price, also der quotierte Preis, enthält sie nicht.
+- US-Festzins-Futures haben 200.000 Dollar Nominal im Zweijährigen und 100.000 Dollar im Fünfjährigen, Zehnjährigen, im 15+ und im 25+. Tick und Tickwert: TU1 ein Viertel und 15,625 Dollar, FV1 ein Viertel und 7,8125 Dollar, TY1 ein Halb und 15,625 Dollar, US1 und WN1 jeweils 31,25 Dollar. Die Monate sind März, Juni, September und Dezember.
+- Ein Forward Rate Agreement tauscht einen vorgegebenen Referenzsatz, in den USA LIBOR, gegen einen festen variablen Satz. Es ist stärker maßgeschneidert als der Eurodollar-Future, der an die vierteljährlichen IMM-Termine gebunden ist und keine Konvexität hat. Fixing ist der Handelstag, Settlement der Beginn, Maturity das Ende. Das Beispiel 3*6 über den 15., gestellt im März 2013, startet am 15. Juni 2013 und endet am 15. September 2013, ein Dreimonatssatz in drei Monaten.
+- Deutsche Kontrakte im Text: der Schatz deckt etwa zwei Jahre ab (DU1), der Bobl 4,5 bis 5,5 Jahre (OE1), der Bund 8,5 bis 10,5 Jahre (RX1). Gilts und JGBs sind große Märkte, werden hier aber nicht behandelt. Jeder dieser Märkte hat eigene Kontraktgrößen.
+- In den USA treiben die erwarteten künftigen LIBOR-Sätze die Swap-Kurve.
+- Mit Quantitative Easing und einer Abflachung der Zinskurve zielt die Fed indirekt darauf, eine Liquiditätsfalle zu vermeiden.
+- Je nach betrachtetem Kurvenabschnitt liegen die Renditen von US-Treasuries unter der erwarteten Inflation. Die Realrendite ist dann negativ, und Halter von US-Schulden verlieren Kaufkraft.
+- Die Tabelle nennt Operation Twist 1 ab 21. September 2011 über 400 Milliarden Dollar, Ende 30. Juni 2012, und Operation Twist 2 ab 20. Juni 2012 über 267 Milliarden Dollar, Ende 31. Dezember 2012. Die ausgewiesene QE-Gesamtsumme bleibt bei 1,85 Billionen.
+- Operation Twist begann 1961, als die Fed kürzerfristige Schuld verkaufte und längerfristige kaufte, um die Renditekurve zu glätten. Diese Politik weitet das Basisgeld nicht notwendig aus.
+- Seither kündigte die Fed zweimal an, Laufzeiten von drei Jahren oder weniger zu verkaufen und Laufzeiten von 6 bis 30 Jahren zu kaufen. Die erste Ankündigung war am 21. September 2011, im Schnitt 45 Mrd. $ Wertpapiere pro Monat. Das verlängert die Duration des Rentenportfolios der Fed und glättet die Kurve.
+- Der Text argumentiert, eine geglättete Kurve erschwere den Banken den Gewinn und schaffe den Bedarf nach einem größeren Credit Spread auf längerfristige Kredite.
+- Die Wirkung auf die zehnjährige Treasury-Rendite ließ nach. Kumuliert an den Ankündigungstagen: QE1 −1,00, QE2 −0,14 und das Maturity Extension Program −0,08 Prozentpunkte. Die zehnjährige Rendite lag schon deutlich niedriger als 2008, und der Markt preiste weitere Programme ein.
+- Die dreißigjährige MBS-Rendite änderte sich kumuliert um −0,93 Prozentpunkte bei QE1, −0,14 bei QE2 und −0,25 beim Maturity Extension Program. Quelle Michael Bauer, San Francisco Fed, 21. Mai 2012.
+- Vor der LTRO-Ankündigung und nach LTRO I und II senkte die EZB die Renditen in Italien und Spanien deutlich und stellte die Kurve steiler. Abbildung 11.6 zeigt die italienische Staatskurve von 2 bis 10 Jahren Ende November 2011 gegen Anfang März 2012.
+- Die Outright Monetary Transactions zielen auf Laufzeiten von einem bis drei Jahren. Die deutsche Zweijährige notierte zeitweise mit negativer Rendite.
+- Maastricht misst die Dauerhaftigkeit der Konvergenz am langfristigen Zins. Er darf nicht mehr als 2 Prozentpunkte über dem Satz der drei bei der Preisstabilität besten Mitgliedstaaten liegen.
+- Trotz des Hilfspakets blieb die griechische Renditekurve invers, und die Renditen stiegen weiter. Eine inverse Kurve zeigt typischerweise eine hohe Ausfallwahrscheinlichkeit an.
+- Die spanische zehnjährige Rendite stieg auf 7 Prozent und ist auf diesem Niveau nicht tragbar.
+- Die Outright Monetary Transactions zielen auf Laufzeiten von einem bis drei Jahren und haben keine Größengrenze.
 
 ## Funktionsweise
 

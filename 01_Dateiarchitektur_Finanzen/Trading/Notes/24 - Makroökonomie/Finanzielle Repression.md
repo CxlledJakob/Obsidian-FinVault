@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/24 - Makroökonomie/24 - Makroökonomie|24 - Makroökonomie]]"
 weitere_hauptthemen: []
 unterthema: "Außenwirtschaft"
@@ -10,19 +10,20 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Finanzielle Repression
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Finanzielle Repression bezeichnet hier, dass die Fed Leute, die an der Nullzinsgrenze Bargeld halten, zum Investieren drängt, indem sie ihr Geld faktisch weginflationiert.
 
 ## Kernaussagen
 
+- Die Fed hat eingeräumt, an der Nullzinsgrenze zu sein. Mit Quantitative Easing und einer Abflachung der Zinskurve will sie indirekt eine Liquiditätsfalle vermeiden.
+- Sind die kurzfristigen Realrenditen negativ, wird die Fed alles tun, um das in den USA zu vermeiden, und sie lässt nicht zu, dass die USA wie Japan in Jahre der Deflation fallen.
 
 ## Funktionsweise
 

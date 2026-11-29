@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Exponential Moving Average
@@ -29,6 +29,9 @@ aktualisiert: 2026-11-05
 - Andere Bezeichnungen für rekursive Filter sind Exponential-Moving-Average-Filter, Infinite-Impulse-Response-Filter (IIR), Ladder-Filter und autoregressive Filter.
 - Rekursive Filter sind in manchen für das Trading genutzten Programmiersprachen schwer umzusetzen.
 - In der Tabelle der Filterkoeffizienten nach Ehlers hat der EMA b0 = α, b1 = 0, b2 = 0, a0 = 1, a1 = −(1 − α) und a2 = 0.
+- Viele Techniker nutzen exponentiell gewichtete Moving Averages, weil sie aktuelle Tage stärker gewichten als vergangene und den Trend so schneller erfassen.
+- Trendtrader wollen definitionsgemäß long sein, wenn kurzer und langer Durchschnitt positiv sind, und setzen dafür häufig diese Gewichtung ein.
+- Der MACD von Gerald Appel vergleicht exponentiell gewichtete Durchschnitte: die schnellere Linie ist die Differenz aus 12- und 26-Tage-EWMA, die langsamere ist die 9-Tage-EWMA, manchmal Signallinie genannt.
 
 ## Funktionsweise
 

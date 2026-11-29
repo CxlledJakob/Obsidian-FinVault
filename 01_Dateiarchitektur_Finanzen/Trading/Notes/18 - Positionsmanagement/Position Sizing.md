@@ -63,6 +63,18 @@ aktualisiert: 2026-11-29
 - Die Kelly-Allokation nach dem Eigenkapital des Gesamtportfolios lässt gute Strategien schlechte kurzfristig subventionieren; Kelly auf jede Strategie einzeln senkt den Hebel der zuletzt schlechten schnell.
 - Mathematisch ist die erste Lösung optimal, sofern erwartete Renditen und Volatilitäten unverändert bleiben.
 - Die Erfahrung des Autors bevorzugt die zweite Lösung, damit eine underperformende Strategie schnell eingeht, besonders nach einem schweren Drawdown.
+- Die Positionsgröße wird von vielen Marktteilnehmern übersehen und ist wohl wichtiger als die Frage, was gekauft oder verkauft wird.
+- Position Sizing passt jede Position an die Volatilität an, damit Verluste vorhersagbarer werden und bei gleicher Volatilitätsgewichtung statistisch dieselbe Eintrittswahrscheinlichkeit haben.
+- Das erlaubt Positionen in einer breiten Spanne von Märkten und ein Maß, an dem das Risiko überwacht wird.
+- Das Konzept stammt von den Turtle Traders und hat viele Manager und CTAs beeinflusst. Die Positionsgrößenmethode der meisten CTAs kommt von dort und wird in diesem Buch genutzt.
+- Relative Value braucht größeren Hebel und größere Positionsgrößen als direkte Directional-Trades, ist aber über die Zeit wünschenswerter, um Faktoren einzufangen.
+- Wenn der kurzfristige Trend gegen den langfristigen läuft und Value wie Trend attraktiv sind, soll die Positionsgröße steigen.
+- Zeigen Trend und Value beide long oder beide short, ist das ein sehr attraktiver Punkt, die Positionsgröße zu erhöhen, um die Bewegung zu fangen.
+- Liegt man falsch, steht der kurzfristige Trend wieder im selben Vorzeichen wie der langfristige, das Modell justiert sich und senkt die Positionsgröße.
+- Der Erfolg hängt davon ab, die Bewegung genau bei ihrem Beginn zu erwischen.
+- Selbst wenn das Modell einen bestimmten Betrag handelt, wird die Größe über Risikofaktoren optimiert, etwa wenn eine Schwellenländerwährung sehr weit handelt.
+- Risk Parity rebalanciert die Portfoliogrößen anhand einer festen Risikoallokation, statt die Gewichte statisch zu lassen.
+- Wegen des Risikos, dass sich der Abschlag eines Closed-End-Fonds nach Aufbau der Arbitrage weitet, nehmen Arbitrageure nur begrenzte Positionen gegen die Noise Trader ein, und die Fehlbewertung kann fortbestehen.
 
 ## Funktionsweise
 
@@ -139,6 +151,11 @@ aktualisiert: 2026-11-29
 - Ein Backtest ist unter anderem eine Plausibilitätsprüfung der Einsatzgröße.
 - Die Berechnung der maximalen Positionsgröße steht in Kapitel 6; der Index verweist die Berechnung auf Seite 160 und ein Beispiel der Long-Position in Google auf die Seiten 161–162.
 - Ein Plan mit mehreren Einheiten soll den Nettogewinn über die Zeit erhöhen.
+- Ein Position-Sizing-Sheet listet die gehandelten Produkte, die Basispunkte im Risiko und die Zahl der Futures-Kontrakte je Risikobetrag.
+- Wer am ES1, dem S&P E-Mini, zwei Units Risiko long gehen will, kauft die auf dem Sheet genannte Zahl E-Mini-Kontrakte. In schnellen Märkten vermeidet das Fehler, auch wenn ein Risikomanagementsystem dieselben Daten liefert.
+- Thematische Trades sollen gegenüber kürzerfristigen Trades kleiner dimensioniert werden, weil sie oft große Bewegungen einpreisen.
+- Auch bei einem thematischen Trade braucht es eine Vorstellung vom Downside und vom maximalen Schmerz, bevor die Position geschnitten wird. Solche Trades geraten leicht in Bias-Fallen.
+- Je mehr vordefinierte Regeln die Positionsgröße auf Portfolioebene anpassen, desto erfolgreicher der Trade. Bei umgekehrt korrelierten Ausgleichspositionen können die Größen größer sein, und die gemeinsame N soll zusätzlich laufen.
 
 ## Regeln und Kriterien
 
@@ -161,6 +178,20 @@ aktualisiert: 2026-11-29
 - Die Tagesrendite teilt den Gewinn durch den gesamten Bruttomarktwert am Ende des Vortags.
 - Beim Kalenderspread werden die Marktwerte beider Beine gleich gehalten, wenn der Spread die Differenz der Log-Preise ist. Die Tagesrendite ist der Tagesgewinn geteilt durch 2, weil zwei Kontrakte gehalten werden.
 - Ein positiver Z-Score der Rollrendite dreht die anfängliche Stückzahl, long der ferne und short der nahe Kontrakt, im Vorzeichen um.
+- Auf einem Portfolio von 100 Millionen Dollar sind 100 Basispunkte 1 Million Dollar und eine Unit 25 Basispunkte, also 250.000 Dollar Verlust, bevor der Stop greift.
+- Bei stärkerer Überzeugung können 75 Basispunkte riskiert werden, eine Unit Size von 3.
+- Die Turtles berechnen die Volatilität N als den 20-Tage-exponentiellen gleitenden Durchschnitt der True Range. Das Buch weicht bei der Unit Size der Einfachheit halber leicht von ihrer Methode ab.
+- Ist N und die Unit Size berechnet, ist die Art der Volatilitätsanpassung Geschmackssache. Aus dem 2N-Abstand wird der Dollarverlust zurückgerechnet, und daraus folgen Kontrakte oder Nominal.
+- Viele erfolgreiche diskretionäre Macro-Trader nutzen Stop-Orders, weil anders als in einem systematischen Fonds Menschen die Disziplin brauchen, Verluste zu nehmen.
+- Die Furcht, eine Arbitrageposition vor der Preiserholung mit Verlust schließen zu müssen, soll den ursprünglichen Einsatz begrenzen.
+- Ein Leerverkauf gegen bullische Noise Trader ist so zu bemessen, dass ein weiterer Kursanstieg bis zum Rückkauf verkraftet wird.
+- Weil Arbitrageure in kurzen Abständen nach Performance bezahlt werden und bei fallenden Sicherheiten liquidiert werden können, ist ihre Toleranz gegenüber Noise-Trader-Risiko und damit ihre Positionsgröße geringer, als ein langer eigener Horizont erlauben würde.
+- Die Arbitrageure als Gruppe haben eine endliche Risikotragfähigkeit; ihre aggregierte Fähigkeit, die Preise breiter Wertpapiergruppen auf Fundamentalwerte zu bringen, ist deshalb begrenzt.
+- Wäre der Preis der nächsten Periode sicher, würden Noise Trader und Arbitrageure unendliche Wetten gegeneinander eingehen und ein Gleichgewicht existierte nicht; das Noise-Trader-Risiko begrenzt alle Positionen und hindert die Arbitrageure, die Preise ganz zum Fundamentalwert zu treiben.
+- Die Nachfrage nach dem riskanten Asset ist proportional zur wahrgenommenen Überschussrendite und umgekehrt proportional zur wahrgenommenen Varianz, und diese Varianz stammt allein aus dem unsicheren Verkaufspreis an die nächste Generation.
+- Am Rand wird der Ertrag aus einer größeren Position in einem Asset, das alle für fehlbewertet halten, durch das zusätzliche Preisrisiko aufgewogen.
+- Je länger der Horizont, desto größer die Anfangsposition, weil Dividenden einen Teil des Wiederverkaufsrisikos versichern und mehrere Liquidationszeitpunkte das Risiko senken.
+- Hebel auf den Royal-Dutch-Trade gegen Shell hätte die etwa 7 Prozent pro Jahr heben können, musste aber die Kosten des Hebels und eine mögliche Zwangsliquidation einpreisen; die Ausweitung eines Abschlags von 10 auf fast 25 Prozent in sechs Monaten hat gehebelte Positionen vielleicht geschlossen.
 
 ## Risiken und Grenzen
 
@@ -195,6 +226,9 @@ aktualisiert: 2026-11-29
 - Auf dem ungehebelten SPY lag das anfängliche Kapitalrisiko unter 1,8 Prozent. Die erste Unit brachte ungefähr 2 Prozent in zwei Tagen, die zweite ungefähr 5,3 Prozent in weniger als zwei Wochen.
 - Der 15-Minuten-Tr-1BH bei 1422,50 mit Stop 1411,25 hat 11,25 Punkte Risiko je Kontrakt, gegen 24,25 Punkte auf 60 Minuten.
 - Beim EUR/USD wird in Pips gerechnet, weil ein Pip je nach gewählter Losgröße verschieden viel wert ist. Der zweite Einstieg hat 18 Pips Kapitalrisiko, der erste Versuch endete mit 21 Pips Verlust. Der wichtige Punkt ist, dass das anfängliche Kapitalrisiko sehr klein ist.
+- Ein thematischer Trade ist der Short in zehnjährigen japanischen Staatsanleihen. Die Schuldenquote Japans ist nicht nachhaltig, und die Demografie arbeitet dagegen. Die Trader bekamen zuletzt recht, verloren aber jahrelang, weil die Anleihen stiegen und die Shorts zusätzlich Short Carry waren.
+- Selbst nachdem Shinzō Abe gewählt wurde und ein höheres Inflationsziel ankündigte, stiegen die zehnjährigen JGBs zunächst noch.
+- Wer in den zehn Jahren davor Gold long war, hat deutlich besser abgeschnitten als der Markt.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Rollenwechsel
@@ -30,6 +30,9 @@ aktualisiert: 2026-10-30
 - Was Widerstand war, wird zur Unterstützung, sobald ein klarer Schluss über der Stauzone steht.
 - Deshalb sind Stauzonen für den Händler wichtig: sie erzeugen den Bruch und liefern danach die Barriere, die der Markt selbst gebaut hat.
 - Ein gebrochener Dreifachtop wird zu einem extrem starken Unterstützungsfundament. Ein durchgehaltener Bruch unter einem Dreifachboden wird zu starkem Widerstand darüber.
+- Werden Unterstützung oder Widerstand gebrochen, kehren sie die Rollen um; eine gebrochene Unterstützungslinie kann das neue Widerstandsniveau werden.
+- Im klassischen Schulter-Kopf-Schulter bricht der Preis die Nackenlinie nach Edwards und Magee um etwa 3 Prozent, rallyt zur Nackenlinie zurück und fällt dann um den Abstand zwischen Kopf und Nackenlinie.
+- Dieselbe Quelle erwartet nach dem Nackenlinienbruch eines bärischen Musters einen Abverkauf von etwa 3 Prozent und danach eine Rally von etwa 3 Prozent, bevor es tiefer bricht.
 
 ## Funktionsweise
 

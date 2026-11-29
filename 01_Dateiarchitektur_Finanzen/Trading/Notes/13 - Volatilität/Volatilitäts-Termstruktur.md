@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/13 - Volatilität/13 - Volatilität|13 - Volatilität]]"
 weitere_hauptthemen: []
 unterthema: "Optionsvolatilität"
@@ -10,19 +10,21 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Volatilitäts-Termstruktur
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- VIX-Futures handeln typischerweise in Contango. Man kann sie outright handeln oder Basisgeschäfte machen, einen Future kaufen und einen anderen Monat verkaufen, sodass die Basis enger oder weiter wird und zusätzlich Carry anfällt.
+- Bei scharfem Ausverkauf und Spike des VIX-Spot wechseln die VIX-Futures typischerweise in Backwardation, in Erwartung, dass der Spot schließlich zurückkommt.
+- VIX-Optionen sind die implizite Volatilität des jeweiligen Abschnitts der VIX-Kurve und damit eine Sicht auf die Form dieser Kurve, einschließlich Kurtosis und Skew.
+- Variance Swaps werden nach Strike, der Referenz der realisierten Volatilität, Vega-Nominal, Variance Units und Fälligkeit quotiert. VIX-Optionen sind die implizite Volatilität des jeweiligen Abschnitts der VIX-Kurve.
 
 ## Funktionsweise
 

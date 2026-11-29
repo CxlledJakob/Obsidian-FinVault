@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Market Impact
@@ -50,6 +50,23 @@ aktualisiert: 2026-11-05
 - Das CAPM setzt keine Transaktionskosten voraus, also weder Kommission noch Geld-Brief-Spanne, und dass jede Long- oder Short-Position in jeder Größe den Marktpreis nicht beeinflusst.
 - In beliebiger Größe zu handeln, ohne einen Fußabdruck im Markt zu hinterlassen, ist für ein großes Institut nur ein Wunsch und eine der zwei Schlüsselannahmen, an denen das CAPM scheitert.
 - Diese Preisannahme gehört zu den Annahmen, die der Realität offenkundig widersprechen.
+- Am 19. Oktober 1987 fiel der Dow Jones Industrial Average um 22,6 Prozent, der größte prozentuale Tagesverlust der Geschichte, ohne erkennbare Nachrichten; eine intensive Suche fand keinen überzeugenden Auslöser.
+- Cutler et al. (1991) untersuchen die 50 größten eintägigen Aktienkursbewegungen in den USA nach dem Zweiten Weltkrieg und finden, dass viele auf Tage ohne wesentliche Ankündigungen fielen.
+- Roll (1984) argumentiert, Wetternachrichten müssten wegen der extremen geografischen Konzentration der US-Orangensaftproduktion und des sehr stabilen Geschmacks den größten Teil der Future-Bewegung erklären, findet aber nur einen relativ kleinen Anteil.
+- Roll (1988) erklärt die Renditevariation großer Aktien durch aggregierte ökonomische Einflüsse, gleichzeitige Branchenrenditen und öffentliche firmenspezifische Nachrichten und findet ein durchschnittliches adjustiertes Bestimmtheitsmaß von nur 0,35 bei Monatsdaten und 0,2 bei Tagesdaten.
+- Die Ankündigungstagesrenditen von Aufnahmen in den S&P 500 sind mit dem Wachstum der Indexfonds scharf gestiegen, bis auf durchschnittlich nahezu 5 Prozent (Wurgler und Zhuravskaya 1999).
+- Ein größerer Nachfrageschock, gemessen am Indexgewicht und am voraussichtlich von Indexfonds gekauften Anteil, geht mit einer größeren Ankündigungsrendite einher, im Widerspruch zu perfekter Arbitrage.
+- Der Preiseinfluss bleibt, weil Ersatzportfolios selbst historisch schwer mehr als 25 Prozent der Varianz der aufgenommenen Aktie teilen.
+- In weniger als vollkommen liquiden Märkten kann der Preiseinfluss von Trades sehr groß werden.
+- Aktienpreise reagieren auf uninformierte Verschiebungen der Nachfrage, und stärker, wenn die Substitute weniger vollkommen sind. Aktien, deren Renditen schwerer zu replizieren sind, haben am Ankündigungstag der Indexaufnahme größere Renditen (Abbildung 2.4, Wurgler und Zhuravskaya 1999).
+- Abbildung 2.3 trennt, nach Ausschluss der extremen zwei Risikquartile, 96 Indexaufnahmen am Median der Dollargröße des Nachfrageschocks der Indexfonds in eine Gruppe mit großem und eine mit kleinem Schock und zeigt die mittleren kumulierten abnormalen Renditen gegenüber dem wertgewichteten CRSP-Markt.
+- Die Block-Discount-Hypothese beruht darauf, dass Nachfragekurven von Aktien deutlich fallen können, sodass der Erlös aus der Liquidation eines großen Blocks unter dem Preis der marginalen Aktie liegt, mit dem der Nettoinventarwert gerechnet wird.
+- Im voll investierten Gleichgewicht fällt der Preis mehr als eins zu eins mit dem Noise-Trader-Schock: die Ableitung des Preises der zweiten Periode nach dem Schock ist kleiner als minus 1, und die zweite Ableitung ist negativ. Je höher die Bindung der Mittel an die Performance, desto größer ist der Preisrückgang je Einheit des Schocks.
+- Diese Ableitung misst die Resilienz des Marktes, null bei Effizienz und minus 1, wenn es keine performanceabhängige Arbitrage gibt und die Preise eins zu eins mit dem Schock fallen. Unter performanceabhängiger Arbitrage verlieren die Märkte in extremen Lagen die Resilienz, und die Arbitrageure halten die kleinsten Positionen, wenn die Preise am weitesten von den Fundamentalwerten entfernt sind.
+- Fire Sales drücken den Preis bei konstant gehaltenem Noise-Trader-Schock noch weiter unter den Fundamentalwert, weil die besten Käufer kapitalknapp sind und externes Kapital nicht leicht kommt (Shleifer und Vishny 1992, Stein 1996, Pulvino 1998).
+- Im Beispiel mit Sicherheiten, die von 100 auf 90 Dollar fallen, hat die Bank keinen Anreiz, über 80 Dollar zu verkaufen, weil nur die Schuld von 80 Dollar ihr zusteht. Die Verwertung kann den Transaktionswert bis auf 80 Dollar drücken.
+- Kennt die Bank Bestände und eine bevorstehende unfreiwillige Liquidation, hat sie einen Anreiz, diese Titel leerzuverkaufen und bei der Liquidation billiger zurückzukaufen, möglicherweise vom Fonds selbst. Das drückt die Preise und beschleunigt die Liquidation.
+- Warther (1995) zeigt, dass Zu- und Abflüsse von Publikumsfonds die gleichzeitigen Renditen der Titel beeinflussen, die diese Fonds halten.
 
 ## Funktionsweise
 
@@ -73,11 +90,14 @@ aktualisiert: 2026-11-05
 - Wird die große Buy-Limit-Order beim Flipping gefüllt, kann der anschließende Verkauf mit Verlust erfolgen.
 - Eine aktuellere Impact-Analyse zum Rebalancing gehebelter ETFs stammt von Rodier, Haryanto, Shum und Hejazi (2012).
 - Die Regulation NMS im Juli 2007 trug zum drastischen Rückgang der durchschnittlichen Trade-Größen und zum Verschwinden des NYSE-Blocktrades bei.
+- Hätten die Aktien perfekte Substitute, voraussichtlich andere Titel derselben Branche, müssten diese Bestimmtheitsmaße nach Kontrolle der firmenspezifischen Nachrichten nahe bei eins liegen; sie liegen weit darunter. Die verfügbaren Substitute sind weit von perfekt entfernt, und andere Schocks als Nachrichten bewegen die Kurse.
+- Die Aufnahme in den S&P 500, die voraussichtlich keine Information über die Firma vermittelt, ging 1976 bis 1996 mit einem durchschnittlichen Kursanstieg von 3,5 Prozent einher; Nachfrageverschiebungen bewegen die Kurse, und Arbitrage beseitigt diesen Einfluss nicht.
 
 ## Beispiele
 
 - Nick Leeson konnte die Positionen, die Barings zu Fall brachten, nicht auflösen, ohne den Markt gegen den eigenen Kauf und Verkauf zu bewegen.
 - Die Histogramme von Kyles, Amihuds und Hasbroucks Lambdas sind auf E-mini-S&P-500-Futures geschätzt.
+- Die mittleren abnormalen Ankündigungsrenditen, Überschuss über die wertgewichtete CRSP-Marktrendite, steigen von 2,32 Prozent 1976 bis 1980 über 2,70 Prozent 1981 bis 1985 und 4,25 Prozent 1986 bis 1990 auf 4,87 Prozent 1991 bis 1996; der Anteil positiver Werte steigt von 85 auf 100 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

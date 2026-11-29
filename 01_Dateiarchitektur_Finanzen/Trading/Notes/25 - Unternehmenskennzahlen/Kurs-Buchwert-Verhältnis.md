@@ -20,6 +20,7 @@ aktualisiert: 2026-11-29
 
 - Ein Kurs-Buchwert-Verhältnis von 1,0 ist das normale Verhältnis: die Anlage verdient auf den Buchwert genau die geforderte Rendite für ihr Risiko, die auch normale Rendite heißt.
 - Das unlevered Kurs-Buchwert-Verhältnis ist der Wert der Net operating assets geteilt durch die Net operating assets.
+- Das Markt-zu-Buchwert-Verhältnis setzt den Marktwert des Eigenkapitals ins Verhältnis zum buchhalterischen Buchwert der Assets und gilt locker als Maß der Billigkeit; die höchsten Verhältnisse sind die teuersten Growth-Firmen, die niedrigsten die billigsten Value-Firmen, und die Anlage in niedrige Verhältnisse heißt manchmal Value Investing.
 
 ## Kernaussagen
 
@@ -212,12 +213,39 @@ aktualisiert: 2026-11-29
 - Stock-Screener würden ein niedriges Kurs-Buchwert-Verhältnis zusammen mit niedrigem Kurs-Gewinn-Verhältnis und niedrigem Kurs-Umsatz-Verhältnis als Kaufmerkmal lesen. Bei Fruit of the Loom stellt der Text die Frage, wie sicher eine Kaufempfehlung bei 3 Dollar je Aktie ist.
 - Der Index führt das Market-to-book ratio und das intrinsic price-to-book ratio auf Seite 44, das Enterprise P/B auf den Seiten 79, 463 und 486 und das levered P/B auf Seite 464.
 - P/B und Wachstum stehen auf Seite 416, die Beziehung von P/B und P/E auf den Seiten 411–416, der Enterprise-P/B-Multiplikator auf den Seiten 486 und 493.
+- Der Kurs-Buchwert gehört zu den Value-Metriken eines Aktienindex, neben dem Kurs-Gewinn-Verhältnis und der Price/Free-Cashflow-Yield; einzeln berechnet und kombiniert ergeben sie ein relatives Value-Maß.
+- In der Value-Komponente ist der Kurs-Buchwert ein Basisfaktor mit eigenem Gewicht.
+- Tabelle 6.1 führt bei Aktien unter Value Book/Price auf.
+- Buffett’s Alpha testet den Kauf hoher Buch-zu-Markt-Aktien gegen den Short niedriger Buch-zu-Markt-Aktien; die t-Statistiken dieses Faktors lieferten kein substanzielles Alpha.
+- Dieselbe Untersuchung findet die Erklärung in Low-Beta- und Qualitätsaktien, nicht in der Buch-zu-Markt-Sortierung.
+- Diese Faktoren lassen sich nicht alle leicht von Einzelaktien auf Aktienindizes übertragen.
+- Buffett schreibt im Berkshire-Hathaway-Bericht 1989, es sei weit besser, ein wunderbares Unternehmen zu einem fairen Preis zu kaufen als ein faires Unternehmen zu einem wunderbaren Preis.
+- Firmen wie Dimensional Fund Advisors, mit über 200 Milliarden Dollar Vermögen, nutzen die Fama-French-Prinzipien der 1990er Jahre.
+- Das Kurs-Buchwert-Verhältnis misst den Wert am Aktienmarkt. Je höher der Kurs relativ zum Buchwert steigt, desto weniger Wert steckt im Markt. Viele nutzen es, um überkauft und überverkauft einzuschätzen.
+- Ein Verhältnis über 2,5 gilt allgemein als überkauft, eines unter 1,5 als überverkauft, Abbildung 8.7, historisches Kurs-Buchwert des S&P 500, Bloomberg.
+- Im Technologieboom 1999 bis 2000 lag der Kurs exorbitant hoch zum Buchwert. Das waren Phasen, in denen der Markt überkauft sein und eine Korrektur anstehen konnte.
+- In der Finanzkrise 2008 handelte das Verhältnis am S&P 500 um 1,5 und zeigte, dass der S&P überverkauft und ein Value-Kauf war.
+- Graham und Dodd führen das Kurs-Buchwert-Verhältnis als Wertmaß. James Tobin entwickelte die Q-Ratio, die den Marktwert eines Aktienmarkts mit den Wiederbeschaffungskosten oder dem Assetwert vergleicht und einen Wert zwischen 0 und 1 gibt. Nahe 0 ist überverkauft, bei 1 überkauft.
+- In Inflationszeiten bildet der Buchwert die Wiederbeschaffungskosten schlechter ab als die Q-Ratio.
+- Aktienrückkäufe bei zu hohem Kurs-Buchwert sind ein Beispiel für einen suboptimalen, aber gewinnerhöhenden Rückkauf, der das KGV künstlich niedrig macht.
+- Aktien mit niedrigem Verhältnis von Marktwert zu Buchwert haben überlegene Durchschnittsrenditen, und Arbitrage beseitigt diese mögliche Fehlbewertung nicht: wer Value-Aktien kauft und sie mit einem Indexfonds oder mit Growth-Aktien hedgt, trägt das Risiko, dass die Fehlbewertung sich vertieft, und das Risiko, dass Value wegen schlechter fundamentaler Nachrichten weiter underperformt.
+- Über Horizonte von etwa drei bis fünf Jahren haben aggregierte Bewertungsmasse Vorhersagekraft in derselben Richtung wie die schwache negative Autokorrelation: eine niedrige aggregierte Dividendenrendite oder ein niedriges aggregiertes Buch-zu-Markt-Verhältnis sagt tendenziell eine niedrige spätere Rendite voraus, nach Campbell und Shiller (1988), Pontiff und Schall (1998) sowie Kothari und Shanken (1997).
+- Lakonishok, Shleifer und Vishny messen das Buch-zu-Markt-Verhältnis als Buchwert des Eigenkapitals geteilt durch den Marktwert des Eigenkapitals, also als Kehrwert des Kurs-Buchwert-Verhältnisses, und den Cashflow je Marktwert des Eigenkapitals.
+- Sie bilden Ende April 1968 bis 1989 aus NYSE- und AMEX-Aktien zehn Dezile und finden zwischen den extremen Value- und Glamour-Dezilen, gemessen am Buch-zu-Markt-Verhältnis oder am Cashflow-Preis-Verhältnis, Spreads von 8 bis 10 Prozent pro Jahr, bei Kontrolle der Größe.
+- Nach Buch-zu-Markt beträgt die durchschnittliche Jahresrendite über fünf Jahre nach der Bildung im niedrigsten Dezil, Growth, 0,093 und im höchsten, Value, 0,198; die größenadjustierte durchschnittliche Jahresrendite beträgt −0,043 gegen 0,035, die fünfjährige aufgezinste Rendite bei jährlichem Rebalancing 0,560 gegen 1,462.
+- Nach Cashflow zu Preis betragen dieselben Größen 0,091 gegen 0,201, −0,049 gegen 0,039 und 0,543 gegen 1,494.
+- Die einzelnen Jahresrenditen nach der Bildung, über alle Bildungszeitpunkte gemittelt, steigen im Buch-zu-Markt-Schnitt vom Growth- zum Value-Dezil in jedem der fünf Folgejahre; im fünften Jahr liegen sie bei 0,088 und 0,215.
+- La Porta et al. (1997) bilden Ende Juni 1971 bis 1992 zehn Dezile nach dem Verhältnis von Buchwert zu Marktwert des Eigenkapitals; Glamour ist das niedrigste, Value das höchste Dezil, also das niedrigste Kurs-Buchwert-Verhältnis im Value-Dezil.
+- Die gleichgewichteten Gewinnmeldungsrenditen werden quartalsweise im Fenster von einem Tag vor bis einen Tag nach dem Erscheinungsdatum im Wall Street Journal gemessen und über die vier Quartale jedes der ersten fünf Jahre nach der Bildung summiert.
+- Value minus Glamour beträgt 0,04004, 0,03440, 0,02824, 0,01840 und 0,02008 in den fünf Jahresblöcken, mit t-Statistiken 5,65, 7,14, 5,12, 3,67 und 4,49.
+- Glamour-Aktien verdienen an den späteren Meldungstagen negative, Value-Aktien positive Renditen; der Markt korrigiert zu extreme Bewertungen erst bei der Gewinnmeldung.
 
 ## Funktionsweise
 
 - Bali, Demirtas und Hovakimian teilen das Universum in Quintile nach dem Kurs-Buchwert-Verhältnis und sortieren innerhalb jedes Quintils binär in Nettoemittenten und Nettorückkäufer. Der Proxy ist die Netto-Aktienemission des letzten Jahres geteilt durch die Bilanzsumme und vermeidet damit die Verwechslung von Netto- und Bruttorückkäufen, wenn Optionsemissionen ignoriert werden.
 - Dieselben Ergebnisse für das Kurs-Gewinn-Verhältnis und für das Kurs-Cashflow-Verhältnis weichen nicht materiell von den dargestellten Kurs-Buchwert-Ergebnissen ab.
 - Das levered Kurs-Buchwert-Verhältnis ist das unlevered Verhältnis plus Financial Leverage mal (unlevered Verhältnis minus 1), mit Verweis auf Seite 464.
+- Hohe Markt-zu-Buchwert-Verhältnisse können, in der Logik von De Bondt und Thaler, übertriebenen Optimismus über die künftige Profitabilität aus einer Überreaktion auf vergangene gute Nachrichten spiegeln.
 
 ## Voraussetzungen
 
@@ -274,6 +302,8 @@ aktualisiert: 2026-11-29
 ## Unterschiedliche Quellenpositionen
 
 - Die Behavioral Finance schlägt prüfbare Hypothesen vor, die die Profitabilität von Strategien auf öffentlichen Fundamentaldaten aus kognitiven Verzerrungen und Illusionen der Anleger erklären.
+- Hohe Markt-zu-Buchwert-Portfolios scheinen ein höheres Marktrisiko zu haben als niedrige und schneiden in extremen Abwärtsmärkten und in Rezessionen besonders schlecht ab (Lakonishok et al. 1994).
+- Fama und French vermuten, niedrige Größe und niedriges Markt-zu-Buchwert-Verhältnis stünden stellvertretend für Distress-Risiko; wie diese Größen wichtiger als das Marktrisiko selbst geworden sein sollen, ist nicht ersichtlich, und direkte Evidenz für die Distress-Deutung fehlt.
 
 ## Eigene Erkenntnisse
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Stop-Distance-Sizing
@@ -29,6 +29,9 @@ aktualisiert: 2026-10-30
 - Formel: verfügbares Kapital mal 3 Prozent, geteilt durch das Kapitalrisiko je Einheit.
 - Wer diese Rechnung nicht versteht, soll sofort aufhören zu handeln, weil schon diese einfache Mathematik zum erfolgreichen Trading gehört.
 - Ein Spreadsheet nimmt Einstieg, Stop, Tickwert und Kontosaldo und liegt als MS Excel unter www.highprobabilitytradingstrategies.com. Meist braucht man weder Spreadsheet noch Rechner.
+- Der Stop-Abstand wird über N gelegt. N ist der 20-Tage-Durchschnitt der True Range und die Volatilität einer Standardabweichung.
+- Der empfohlene Abstand ist 2N, also zwei Standardabweichungen, nicht 1N.
+- Bei 1N wird man etwa einmal alle 6,25 Tage ausgestoppt, bei etwa 16 Prozent Wahrscheinlichkeit an einem Tag, nur die linke Seite gezählt. Bei 2N sind es 2,3 von 100 Tagen oder einmal alle 43,5 Tage, rund 2 Prozent.
 
 ## Voraussetzungen
 
@@ -38,6 +41,9 @@ aktualisiert: 2026-10-30
 
 ## Regeln und Kriterien
 
+- Ist das 2N eines Trades berechnet, wird der Dollarverlust zurückgerechnet, den man zu verlieren bereit ist. Daraus folgen Kontraktzahl oder Nominal.
+- Eine Unit von 25 Basispunkten, im Beispiel 250.000 Dollar auf 100 Millionen Dollar, ist das Kapital im Risiko.
+- Positionsgröße und historische Volatilität quantifizieren den Stop und mildern den Ankereffekt, der in einem Stop selbst liegt.
 
 ## Risiken und Grenzen
 

@@ -52,6 +52,16 @@ aktualisiert: 2026-11-29
 - Höhere Volatilität erhöht den Optionswert, weil die Call-Option Abwärtsschutz hat: der Wert steigt mit dem möglichen S und fällt nicht entsprechend, wenn S zu niedrig für eine Ausübung ist.
 - Branchen mit niedriger Volatilität haben wenig Realoptionswert. Beratungen tun sich schwer, große positive Überraschungen zu erzeugen, weil sie ihre Leistung im Wesentlichen stundenweise verkaufen.
 - Die Nachschlagetabelle deckt nur Optionen mit zwei und drei Jahren ab, weil der Aufschub in kompetitiven Produktmärkten kurz ist.
+- Risikobereinigter Carry berücksichtigt neben Carry und LIBOR-Differenz die Volatilität. Er schlägt einfache Carry-Trades tendenziell und ist in der Cross-Currency-Analyse nützlich. In jeder Gruppe will man das höchste Verhältnis von Carry zu Risiko.
+- Tabelle 7.6, Bloomberg, Stand September 2013, Dreimonats-Carry aus LIBOR, 30-Tage-Volatilität und Carry-to-Risk. Zinsen und historische Volatilität ändern sich. Volatilität und Carry sind ständig in Bewegung, das Trading ist anzupassen.
+- Unter den Neuseeland-Kreuzen hat NZD/EUR mit 0,26 das höchste Carry-to-Risk und ist im Korb der attraktivere Carry-Trade. Den Standardfehler der Stichprobe zu messen und die attraktivsten Paare im Ganzen zu finden, hilft in mean-reverting Carry-Strategien. Eine Regression kann die Renditen zusätzlich optimieren.
+- AUD/USD: Carry 2,7 Prozent, 30-Tage-Volatilität 8,8 Prozent, Verhältnis 0,31. AUD/EUR: 2,8 Prozent, 9,2 Prozent, 0,31. AUD/JPY: 2,8 Prozent, 14,3 Prozent, 0,20. AUD/GBP: 2,4 Prozent, 8,7 Prozent, 0,28.
+- NZD/USD: 2,6 Prozent, 11,8 Prozent, 0,22. NZD/EUR: 2,7 Prozent, 10,4 Prozent, 0,26. NZD/JPY: 2,7 Prozent, 15,6 Prozent, 0,17. NZD/GBP: 2,3 Prozent, 10,7 Prozent, 0,22.
+- USD/BRL: 8,5 Prozent, 16,5 Prozent, 0,51. EUR/BRL: 8,6 Prozent, 20,3 Prozent, 0,42. JPY/BRL: 8,6 Prozent, 22,2 Prozent, 0,38. GBP/BRL: 8,2 Prozent, 20,3 Prozent, 0,40.
+- USD/ZAR: 4,9 Prozent, 14,5 Prozent, 0,34. EUR/ZAR: 5,0 Prozent, 13,8 Prozent, 0,36. JPY/ZAR: 5,0 Prozent, 18,0 Prozent, 0,28. GBP/ZAR: 4,6 Prozent, 15,6 Prozent, 0,30.
+- USD/RUB: 6,1 Prozent, 8,6 Prozent, 0,71. EUR/RUB: 6,2 Prozent, 6,2 Prozent, 1,00. JPY/RUB: 6,2 Prozent, 13,2 Prozent, 0,47. GBP/RUB: 5,8 Prozent, 7,0 Prozent, 0,83.
+- Commodities haben eine höhere Volatilität als Devisen, Aktien und Festzins, und ihre Renditen waren höher. Die hohe Volatilität schreckt manche ab, relativ gesehen ist die Sharpe Ratio aber attraktiv.
+- Von 1970 bis 2006, annualisierte monatliche stetige Renditen, betrugen Durchschnittsrendite und Volatilität bei Aktien 10,39 und 15,20, bei Anleihen 8,42 und 10,34, bei Cash 5,82 und 0,82 und beim S&P GSCI 10,89 und 18,50. Quelle: Goldman Sachs, Commodities as an Asset Class, 28. Juli 2007.
 
 ## Funktionsweise
 

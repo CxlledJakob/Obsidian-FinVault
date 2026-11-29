@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Geldmengenwachstum
@@ -18,9 +18,34 @@ aktualisiert: 2026-11-05
 
 ## Kurzdefinition
 
+- Eine Zentralbank ist nach der Federal Reserve Bank of Cleveland die Instanz für die Politik, die Geld- und Kreditangebot eines Landes beeinflusst. Ihre Werkzeuge sind Zinsänderungen, Offenmarktgeschäfte, Diskontkredit und Änderungen der Mindestreserve. Damit steuert sie die Kurzfristzinsen und die Geldbasis, also Bargeld im Publikum plus Bankreserven.
+- Die Geldbasis ist die Summe der monetären Verbindlichkeiten, Bargeldumlauf plus Reserven, MB gleich C plus R. Sie heißt auch High-Powered Money und kann von den Zentralbanken nur über Offenmarktgeschäfte gesteuert werden.
+- Die Geldmenge ist das in einem Land zu einem Zeitpunkt verfügbare Geld.
+- M1 umfasst Bargeld und Reiseschecks, Sichteinlagen sowie NOW- und ähnliche verzinste Girokonten.
+- M2 ist M1 plus Spareinlagen und Geldmarkt-Einlagenkonten, kleine Termineinlagen unter 100.000 Dollar ohne IRA- und Keogh-Guthaben und private Geldmarkt-Fondsguthaben ohne IRA und Keogh.
+- M3 ist M2 plus große Termineinlagen, institutionelle Geldmarkt-Fondsguthaben, Pensionsgeschäfte und Eurodollars.
 
 ## Kernaussagen
 
+- Die Erhöhung der Mindestreserve zwingt Banken, mehr Geld zu halten statt es zu verleihen, und senkt so die Geldmenge. In den USA liegt die Quote bei 10 Prozent. China ändert sie häufig, um Geldmenge und damit Inflation zu steuern.
+- Der Geldmultiplikator wird oft als 1 geteilt durch die Reservequote definiert. Jeder verliehene Dollar wird woanders ausgegeben und erneut ausgegeben. Basisgeld ermöglicht das Verleihen. Bei 10 Prozent Reserve ist der Multiplikator je Dollar gleich 10.
+- Der Kauf inländischer Anleihen in Offenmarktgeschäften erhöht die Bankreserven und das Reservekonto bei der Fed, die Bank kann die Überschussreserven verleihen. Der Verkauf senkt die Geldmenge, weil er Überschussreserven verringert.
+- Ein Repo fügt dem Bankensystem vorübergehend Reserveguthaben zu, ein Reverse Repo entzieht sie. Die typische Laufzeit ist über Nacht, möglich sind bis zu 65 Geschäftstage. Repos sind die häufigste Form der vorübergehenden Offenmarktoperation.
+- Änderungen der Geldmenge gehören zu den besten Prädiktoren für Änderungen von BIP, Wachstum und Inflation. Die Quantitätstheorie lautet M mal V gleich P mal Q. Steigt M mal V, steigt P mal Q proportional.
+- Höhere Geldmenge geht mit höherem Wachstum und höherer Inflation einher, niedrigere Geldmenge mit niedrigerem Wachstum und niedrigerer Inflation. Historisch ist M2 ein verlässlicher Prädiktor des nominalen BIP-Wachstums, mit variablen Lags.
+- Quantitative Easing kauft Finanzaktiva wie heimische Staatsschulden und schafft elektronische Reserven, um die Geldmenge zu erhöhen. Es wirkt wie ein Offenmarktgeschäft, weil die Zentralbank die Papiere kauft und hält.
+- In einer Liquiditätsfalle schleust die Zentralbank große Überschussreserven ins Bankensystem, und die Institute sparen trotzdem, statt zu verleihen oder in Wertpapiere zu investieren. Das impliziert typischerweise ein deflationäres Umfeld.
+- An der Nullzinsgrenze steuern die Zentralbanken den Preis der Liquidität in einem liquiditätsbeschränkten Umfeld nicht mehr. Überschussliquidität wird zum Einlagesatz der jeweiligen Zentralbank vergütet und setzt einen Zinsboden.
+- QE gilt technisch nicht als Gelddrucken an der Presse, hebt die Geldmenge aber auf neue Niveaus, die physisch durch nichts gedeckt sind.
+- Bernanke erhöht nach dem Text das Angebot um jeden Preis, um Inflation statt Deflation zu sichern. Sein Aufsatz Deflation: Making Sure It Does Not Happen Here analysiert, wie frühere Fehler Japan und andere Länder in eine deflationäre Spirale brachten, und dient als Roadmap der Krisenpolitik.
+- Operation Twist, begonnen 1961 mit dem Verkauf kurzer und dem Kauf langer Schuld, weitet das Basisgeld nicht notwendig aus.
+- Im wöchentlichen H.4.1 lagen die gesamten reservezuführenden Faktoren am 1. November 2007 bei 921.341 Mio. $ und am 26. September 2013 bei über 3.700.000 Mio. $. Das ist eine Vervierfachung und ein Proxy für die Fed-Bilanz. Über 95 Prozent der Änderung stammen aus Käufen von US-Treasuries und MBS. Agency-Papiere und MBS standen vor der Krise bei null.
+- LTRO 1 ergab 529,5 Mrd. € und LTRO 2 am 29. Februar 2012 489,2 Mrd. €, zusammen über 1 Billion € im Bankensystem. Viele sehen darin das europäische QE. Die EZB weist das zurück, weil die Banken den dreijährigen LTRO nach einem Jahr verlassen können. Intern heißen die Geschäfte VL-LTRO.
+- Das Blue Book des FOMC enthält Projektionen der Geldmenge.
+- Die Schweizerische Nationalbank schuf Franken elektronisch, verkaufte sie am offenen Markt und kaufte Euro sowie andere Währungen, um den Mindestkurs von 1,20 Franken je Euro vom 6. September 2011 zu halten.
+- Das Schaffen von Franken zur Verteidigung der Grenze von 1,20 wird inflationär wirken. Weil der Verbraucherpreisindex negativ bleibt, konzentrieren sich die Verantwortlichen vorerst darauf, überhaupt etwas Inflation zu erzeugen, und wollen Kapitalzuflüsse in den sicheren Hafen abschrecken.
+- Ende der 1970er senkte die Schweizerische Nationalbank die Zinsen ins Negative und führte Kapitalverkehrskontrollen ein. Der Franken schwächte sich dadurch nicht ab. Im Oktober 1978 lag die Inflation bei 0,40 Prozent, und sie setzte eine Obergrenze von 0,80 Franken je D-Mark.
+- Nach dieser Politik stieg die Schweizer Inflation in wenig mehr als einem Jahr von unter 1,0 Prozent auf 5,0 Prozent. Die Nationalbank hob die Obergrenze auf, und die Schweiz fiel 1982 in die Rezession.
 
 ## Funktionsweise
 
@@ -54,6 +79,7 @@ aktualisiert: 2026-11-05
 - Die offizielle Geldschöpfung trieb massive private Kreditschöpfung. Abbildung 39.4 zeigt die US-Margin-Käufe in Prozent des verfügbaren Einkommens.
 - Die Investitionsquote Japans stieg von 26 Prozent des BIP in der Mitte der 1980er auf knapp unter 32 Prozent im Hoch der Blase. In den USA stieg sie von normal etwa 13 bis 14 Prozent auf fast 19 Prozent im Zenit.
 - Eine unkonventionelle Antwort am Ende kann nach Albert Edwards ein Wechsel zur Geldmengensteuerung sein, Basis oder breit, oder Käufe von T-Bonds. Sie muss anders und glaubwürdig sein. Zuvor wird es viel schlimmer.
+- Kann eine Bank sich am Geldmarkt nicht unbesichert finanzieren, leiht sie über das Diskontfenster direkt bei der Zentralbank zum Diskontsatz. Das hat meist ein negatives Stigma. 2008 nutzten viele Banken das Fenster gemeinsam, um das Stigma zu mildern.
 
 ## Unterschiedliche Quellenpositionen
 

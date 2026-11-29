@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Risiko pro Trade
@@ -63,6 +63,11 @@ aktualisiert: 2026-10-30
 - Ein Beispielverhältnis von 3:1 meint 3 Dollar möglichen Gewinn je 1 Dollar Kapitalbindung.
 - Es gibt keinen Grund für große Risiken, bevor der Handel erfolgreich gelernt ist, und nicht mit zu großem Risiko für die Kontogröße zu überhandeln.
 - Das Lernen mit Hebel kann teuer werden; mit kleinem Konto ohne Hebel bleibt der Verlust beim Erfahrungssammeln klein.
+- Eine Unit riskiert 25 Basispunkte des Portfolios. Auf 100 Millionen Dollar sind das 250.000 Dollar, die vor dem Stop verloren werden dürfen.
+- Stärkere Überzeugung kann drei Units bedeuten, also 75 Basispunkte.
+- Ist jede Position volatilitätsangepasst, ist das Risiko je Unit genau bekannt. Der empfohlene Abstand dafür ist 2N.
+- Zu 25 Basispunkten Risiko gehören vor dem Trade mindestens 75 Basispunkte erwarteter Ertrag.
+- Der Stop setzt vor dem Trade eine festgelegte Verlustgrenze für den einzelnen Trade, damit kein Bias hineinkommt.
 
 ## Risiken und Grenzen
 

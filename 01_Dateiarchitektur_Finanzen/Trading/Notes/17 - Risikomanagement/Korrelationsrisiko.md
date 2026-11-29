@@ -48,6 +48,13 @@ aktualisiert: 2026-11-29
 - Als die Asset-Korrelationen niedriger und die Welt weniger vernetzt war, senkte Diversifikation allein das Abwärtsrisiko besser. Heute kann das Market Timing des absoluten Momentums wertvoller sein.
 - Absolutes Momentum hebt die durchschnittliche Korrelation von acht Assets nicht an, von 0,22 auf 0,21, und fügt in dieser Stichprobe damit kein zusätzliches Korrelationsniveau hinzu.
 - Das Parity-Portfolio mit zwölfmonatigem absolutem Momentum korreliert maßvoll und nahezu gleich stark mit Aktien und mit Anleihen, statt einseitig am Aktienmarkt zu hängen.
+- Long S&P 500 und long Kupfer zugleich kann bei hoher Korrelation fast das doppelte Risk-on sein, das man zu haben glaubt, weil Kupfer typischerweise mit dem Index steigt und fällt.
+- Man muss beim Portfolio genau wissen, welches Risiko man trägt.
+- Die Korrelation steigender Märkte ist tendenziell schwächer als die fallender.
+- Unter Stress, gezeigt an S&P 500, AUDUSD, Kupfer und der US-Fünfjahresrendite rund um die Lehman-Pleite im September 2008, laufen die Korrelationen typischerweise sehr hoch; in den Rallyjahren danach waren die Assets weniger korreliert.
+- In Stresszeiten liegt die Korrelation verschiedener Assets höher als in ruhigen Phasen oder bei steigenden Aktienkursen.
+- Die gemeinsame Bewegung ist nicht fest: ein S&P-500-Tag von plus 2 Prozent bei einer unerwarteten Zinssenkung der RBA um 25 Basispunkte kann den australischen Dollar trotzdem fallen lassen.
+- Beim Drei-Monats-Risk-Reversal korrelieren manche Währungen in ruhigen Phasen schlecht mit dem Indikator und in Stressphasen stärker. Ein Overlay der gesamten Aktienmarktperformance kann die Wirksamkeit des Faktors verbessern.
 
 ## Funktionsweise
 

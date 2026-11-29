@@ -51,6 +51,19 @@ aktualisiert: 2026-11-29
 - Die Volatilität künftiger Aktienrenditen lässt sich aus gehandelten Aktienoptionen ableiten. Für Projekte, die vom aktuellen Modell deutlich abweichen, muss die verwendete Volatilität zur Wertspanne des neuen Geschäfts passen.
 - Die zum Handelspreis passende Volatilität erhält man, indem man den Optionspreis und die übrigen vier Eingaben in die Bewertungsformel einsetzt und nach der Volatilität auflöst.
 - Dividendenzahlungen beeinflussen ebenfalls den Optionswert. Im vereinfachten Beispiel werden Dividenden beiseitegelassen.
+- Kaufen Anleger häufig aus dem Geld liegende Puts und finanzieren sie durch den Verkauf aus dem Geld liegender Calls, steigt die implizite Volatilität der Puts relativ zu der der Calls, und die Beziehung wird zunehmend negativ.
+- Für das britische Pfund ist diese Beziehung negativ und läuft hoch korreliert zur Währung, Abbildung 7.11, GBP/USD gegen das Drei-Monats-Risk-Reversal, Bloomberg.
+- Das Drei-Monats-Risk-Reversal ist währungsweise zu backtesten. Manche Währungen korrelieren in ruhigen Phasen schlecht mit dem Indikator und in Stressphasen stärker. Ein Overlay der gesamten Aktienmarktperformance kann die Wirksamkeit des Faktors verbessern.
+- Der VIX nutzt den S&P 500 als Referenz und wird aus verschiedenen Strikes der impliziten Volatilität mit einem Monat Laufzeit hochgerechnet. Er beobachtet die Änderung der impliziten Volatilität des S&P 500. Der Spot läuft unter VIX Index und wird täglich relativ zur Aktienperformance verglichen.
+- Bei großen Verkäufen kann der VIX in wenigen Tagen von den mittleren Zehnern auf 30 steigen.
+- VIX-Futures handeln typischerweise in Contango. Man kann sie outright handeln oder Basisgeschäfte machen, einen Future kaufen und einen anderen Monat verkaufen, sodass die Basis enger oder weiter wird und zusätzlich Carry anfällt.
+- Bei scharfem Ausverkauf und Spike des VIX-Spot handeln die VIX-Futures typischerweise in Backwardation, in Erwartung, dass der Spot schließlich zurückkommt.
+- VIX-Optionen sind die implizite Volatilität des gehandelten Abschnitts der VIX-Kurve, also die Volatilität der Volatilität und das Derivat eines Derivats. Sie sind eine stärkere Sicht auf Kurtosis und Skew und können in beide Richtungen sehr aggressiv laufen, Abbildung 8.5.
+- Abbildung 8.4, CBOE und Bloomberg, Korrelation der Tagesrenditen von VIX und S&P 500 sowie durchschnittlicher täglicher VIX-Schluss, in der gedruckten Reihenfolge zu den Jahren 2004 bis 2011: −0,76 und 15,5, −0,83 und 12,8, −0,82 und 12,8, −0,85 und 17,5, −0,84 und 32,7, −0,75 und 31,5, −0,84 und 22,5, −0,86 und 24,2.
+- In relativen Termen ist die Wurzel aus 252 gleich 15,87. Grob 16 Volatilitätspunkte entsprechen einer täglichen Bewegung von 1 Prozent. Bei einem Niveau von 24 ist die erwartete tägliche Bewegung 1,5 Prozent, weil 24 geteilt durch 16 gleich 1,5 ist.
+- Wer eine Option kauft, zahlt implizit die implizite Volatilität, die meist über der realisierten Volatilität liegt.
+- Die implizite Drei-Monats-Volatilität von AUD/USD, at the money, ist hoch mit dem VIX korreliert und invers zur Performance des S&P 500, Abbildung 8.18, Bloomberg. Die Änderungsrate ist am nützlichsten, weil sie in Stress plötzlich und aggressiv springt.
+- Der VIX ist der wirksamere Faktor. Beide zusammen auf absoluter Basis glätten Fehler und ergeben ein nützlicheres Maß. Der australische Dollar dient dabei als Barometer, weil er sich oft im Gleichlauf mit den Aktienkursen bewegt.
 
 ## Funktionsweise
 

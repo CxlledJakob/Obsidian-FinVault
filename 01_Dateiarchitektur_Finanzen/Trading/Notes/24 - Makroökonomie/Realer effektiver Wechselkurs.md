@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/24 - Makroökonomie/24 - Makroökonomie|24 - Makroökonomie]]"
 weitere_hauptthemen: []
 unterthema: "Außenwirtschaft"
@@ -10,19 +10,20 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Realer effektiver Wechselkurs
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Ein handelsgewichteter Index gewichtet eine Währung nach dem Handel des Basislands mit seinen Partnern und dient der Beobachtung dieses Korbs. Die Basis steht auf 100, und der Index gilt weithin als Maß für den realen effektiven Wechselkurs.
+- Der kanadische handelsgewichtete Index hängt zu über 80 Prozent vom US-Dollar ab, weil der größte Teil der kanadischen Exporte in die USA geht.
+- Die Deutsche Bank stellt solche Indizes auf Bloomberg bereit: TWI USSP für die USA, TWI EUSP für Europa, TWI BPSP für Großbritannien, TWI JPSP für Japan und TWI ADSP für Australien.
 
 ## Funktionsweise
 

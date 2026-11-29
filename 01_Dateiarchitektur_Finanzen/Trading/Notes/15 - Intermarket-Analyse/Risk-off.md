@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/15 - Intermarket-Analyse/15 - Intermarket-Analyse|15 - Intermarket-Analyse]]"
 weitere_hauptthemen: []
 unterthema: "Relative Märkte"
@@ -10,19 +10,31 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Risk-off
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Risk-off ist typischerweise die Wahrnehmung von weniger Wachstum, als die Märkte eingepreist haben.
 
 ## Kernaussagen
 
+- Risk-on und Risk-off sind wie ein Ein- und Ausschalter zu denken.
+- Verkaufen sich Risikoassets wie Aktienindizes, Öl, Kupfer und Rohstoffwährungen in derselben Periode, heißt das Risk-off.
+- Handelt der S&P 500 tiefer, erwartet man, dass Öl, der australische Dollar und Kupfer ebenfalls tiefer handeln.
+- Die Formel hält tendenziell, ist von Tag zu Tag aber nicht zu 100 Prozent genau.
+- Risk-on/Risk-off ist ein allgemeines Verhältnis, das typischerweise gilt und nicht festgeschrieben ist: ein S&P-500-Plus von 2 Prozent an einem Tag kann mit einem schwächeren australischen Dollar zusammenfallen, wenn die RBA unerwartet um 25 Basispunkte senkt.
+- Auf Tagesbasis ist das Verhältnis das Stimmungsbarometer des Tages und der Intraday-Bewegung.
+- Stehen Aktien am frühen Morgen 1 Prozent höher und schließen 1 Prozent tiefer, hat sich die Stimmung im Tagesverlauf gedreht; das sieht man typischerweise durch alle Risikoassets.
+- Aktienindizes insgesamt sind der Standard der Risikomärkte und der Kern von Risk-on/Risk-off.
+- Die Stärke, mit der diese Assets sich gemeinsam bewegen, ist die Korrelation.
+- Viele Schwellenländer wie Brasilien und Russland sind exportgetrieben. Verkaufen sich Risikoanlagen und fallen die Rohstoffpreise, verlieren die Landeswährungen Real und Rubel an Wert.
+- Im Mai 2012 verkauften sich Aktienmärkte und Risikoanlagen. Zusammen mit der Devisenintervention der brasilianischen Zentralbank wertete der Real von 1,70 Ende Februar auf 2,10 Ende Mai ab, mehr als 20 Prozent.
+- Das Misstrauen gegen die Kreditwürdigkeit vieler europäischer Staaten führte zu Kapitalabflüssen aus Europa und einem schwächeren Euro. Peripherie-Schuld wurde verkauft, Anleihen und deutsche Schuld wurden gekauft.
+- Die deutsche Zweijährige notierte zeitweise mit negativer Rendite. Der Text liest das so, dass die Leute ihren Banken nicht mehr vertrauten, aber damit rechneten, Deutschland werde das Geld im Fall eines Euro-Zusammenbruchs decken und notfalls D-Mark ausgeben.
 
 ## Funktionsweise
 

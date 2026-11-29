@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Fixed Fractional
@@ -40,6 +40,10 @@ aktualisiert: 2026-10-30
 
 ## Regeln und Kriterien
 
+- Eine Unit wird auf 25 Basispunkte des Portfolios gesetzt. Auf 100 Millionen Dollar sind 100 Basispunkte 1 Million Dollar und 25 Basispunkte 250.000 Dollar.
+- Eine Unit heißt, dass der Trade 25 Basispunkte verlieren darf, bevor er ausgestoppt wird. Das begrenzt das Downside.
+- Bei stärkerer Überzeugung können 75 Basispunkte riskiert werden, eine Unit Size von 3.
+- Die Turtles haben eine eigene Methode der Unit Size. Das Buch wählt der Einfachheit halber einen leicht anderen Weg.
 
 ## Risiken und Grenzen
 

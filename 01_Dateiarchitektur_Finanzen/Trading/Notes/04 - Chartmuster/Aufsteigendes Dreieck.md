@@ -28,6 +28,12 @@ aktualisiert: 2026-11-29
 - Das aufsteigende Dreieck ist eine der 13 Variationen einfacher Muster, neben Contracting Triangle, Descending Triangle und Expanding Triangle.
 - In einem aufsteigenden Dreieck sind typischerweise mindestens zwei der alternierenden Wellen durch 0,618 verbunden: Welle e = 0,618 c, Welle c = 0,618 a oder Welle d = 0,618 b.
 - In seltenen Fällen sind benachbarte Wellen durch diese Verhältnisse verbunden.
+- Im aufsteigenden Dreieck steigt die untere Linie, die obere ist horizontal.
+- Dreiecke sind wahrscheinlich die leichtesten Fortsetzungsmuster; die Seitwärtspause soll in einen Ausbruch in Richtung des ursprünglichen Trends münden.
+- Fortsetzungsmuster brauchen gewöhnlich viel weniger Zeit als Umkehrmuster.
+- Elliott unterscheidet vier Typen: aufsteigend, absteigend, symmetrisch und expandierend.
+- Dreiecke stehen fast immer in der vierten Position vor der fünften Welle, konsolidieren seitwärts mit geringerer Volatilität und bilden als einfache Dreiecke A-B-C-D-E mit 3-3-3-3-3.
+- Abbildung 5.18 stellt aufsteigendes, symmetrisches und absteigendes Dreieck gegenüber, Abbildung 5.26 die Elliott-Varianten nach Frost und Prechter.
 
 ## Funktionsweise
 

@@ -105,6 +105,14 @@ aktualisiert: 2026-11-29
 - Multifaktormodelle fügen weitere Prämien und Betas hinzu und verstärken das Schätzproblem.
 - Ein Beta aus Marktpreisen verwechselt Fehlbewertung mit Risiko, wenn der Kursrückgang stärker als der Markt aus einer Fehlbewertung stammt und nicht aus höherem Geschäftsrisiko.
 - Ein präziser Kapitalkostensatz lässt sich nicht liefern. Risiko lässt sich nicht verlässlich auf eine Zahl wie ein Beta reduzieren.
+- Die meisten Tests der Markteffizienz hängen von einem Modell des Zusammenhangs von Risiko und erwarteter Rendite ab; Shleifer nennt das Famas (1970) tiefste Einsicht.
+- Ein positiver Cashflow aus einer Strategie auf veralteter Information ist für sich genommen kein Beleg für Ineffizienz, weil der Anleger Risiko tragen kann und der Gewinn nur die faire Kompensation dafür sein kann.
+- Das Risiko einer Strategie zu messen ist schwierig und umstritten und verlangt ein Modell der fairen Beziehung von Risiko und Rendite; ein weithin akzeptiertes Modell ist das Capital Asset Pricing Model von Sharpe (1964), aber nicht das einzige.
+- Wann immer Forscher eine Gewinnchance aus dem Handel mit veralteter Information fanden, schlugen Kritiker ein Risikomodell vor, überzeugend oder nicht, das diese Gewinne auf eine faire Risikokompensation reduziert.
+- Shiller (1981) zeigte, dass Aktienkurse weit volatiler sind, als ein einfaches Modell rechtfertigt, in dem die Preise der erwartete Nettobarwert künftiger Dividenden sind; er rechnete mit konstantem Diskontsatz und bestimmten Annahmen über den Dividendenprozess und wurde mit dem Einwand angegriffen, er habe den Fundamentalwert fehlspezifiziert (Merton 1987b).
+- Summers (1986): viele Effizienztests haben geringe Trennschärfe gegen plausible Ineffizienz und können einen Random Walk oft nicht von einem mean-reverting Prozess aus einer anhaltenden Mode unterscheiden.
+- Die neueren Befunde wurden mit Data-Snooping, Handelskosten, Stichprobenverzerrung und vor allem unzureichender Risikoadjustierung angegriffen.
+- Fama und French (1993, 1996) deuten Größe und Markt-zu-Buchwert als fundamentale Riskanz in einem Drei-Faktoren-Modell, eine radikale Fassung der Kritik, die Überschussrenditen zur Risikokompensation macht; wie diese Größen wichtiger als das Marktrisiko selbst sein sollen, ist nicht ersichtlich, und für die Vermutung eines Distress-Risikos fehlt direkte Evidenz.
 
 ## Funktionsweise
 

@@ -242,6 +242,37 @@ aktualisiert: 2026-11-29
 - Fortführungswerte werden häufig erst angesetzt, wenn die Rendite wieder den Kapitalkosten entspricht, mit der Begründung, Wettbewerb treibe Übergewinne auf null.
 - Ökonomische Übergewinne können durch Wettbewerb verschwinden; die bilanzielle RNOA bleibt bei konservativer Rechnungslegung dauerhaft über der geforderten Rendite, auch wenn real kein Wert entsteht.
 - Eine Bewertung, die den Residualgewinn auf null zurückführt, passt deshalb typischerweise nicht auf eine Firma mit großem Forschungsprogramm.
+- In einem Relative-Value-Modell tendieren Währungen, Aktien, Festzins und Rohstoffe im Vergleich zueinander über die Zeit zur Rückkehr zum Mittel.
+- Gegeneinander gemessen können sich Assets nur so weit ausdehnen, bevor sie zu ihrer Vergleichsgruppe zurückkehren.
+- Kurzfristig hat Momentum, besonders bei Rohstoffen, ein stark positives Renditeprofil; mit der Zeit läuft es aus, und ideal ist, den kurzfristigen Momentum-Move zu fangen und danach Mean Reversion zu handeln.
+- Ein nützlicher Ansatz ist long im kurzfristigen Trendindikator und short im längerfristigen, also das Timing der Umkehr, bei der die Rückkehr zur Vergleichsgruppe ansteht.
+- Während der Trend weiterläuft, zeigt Value keine Attraktivität; wird der kurze Trend gegen den langen gedreht, werden Value und Trend zugleich attraktiv.
+- Tabelle 6.1 führt bei Rohstoffen unter Value Mean Reversion auf und verweist auf Asness, Moskowitz und Pedersen, Journal of Finance 68, Nr. 3, 2013, Seiten 929 bis 985.
+- Die Konjunkturanalogie ist, in Erholung und Wachstum long im kurzfristigen positiven Trend zu sein und am Peak short, bevor die Rezession die Rückkehr erzwingt.
+- Die Kaufkraftparität besagt, dass sich Wechselkurse langfristig an die relative Kaufkraft von Gütern und Dienstleistungen anpassen. Sie folgt aus dem Gesetz des einheitlichen Preises, nach dem sich der Preis eines Guts über die Zeit weltweit angleicht, wie im Big-Mac-Index.
+- Kostet ein Computer in den USA 1.000 Dollar und derselbe in Kanada 2.000 Dollar, kaufen Kanadier ihn in den USA, bis die Preise konvergieren und der Anreiz entfällt.
+- Meese und Rogoff zeigten 1983, dass die Kaufkraftparität kurzfristig kein genaues Prognosewerkzeug ist. Selbst Ökonomen räumen ein, dass sie als langfristiger Prädiktor besser ist, weil Konsumentenpreise erst nach bis zu mehreren Jahren konvergieren.
+- Den Standardfehler der Stichprobe zu messen und die attraktivsten Paare im Ganzen zu finden, hilft in mean-reverting Carry-Strategien. Eine Regression kann die Renditen zusätzlich optimieren.
+- Handelsgewichtete Körbe gehören zu den weiteren Prädiktoren der Kaufkraftparität und eignen sich zur Prognose.
+- Summers (1986) zeigt, dass viele Effizienztests geringe Trennschärfe haben und es oft schwer ist, empirisch zu unterscheiden, ob ein Aktienindex einem Random Walk folgt oder einem mean-reverting Prozess aus einer anhaltenden Mode; es braucht viele Daten und eine bessere Vorstellung, wonach zu suchen ist.
+- De Bondt und Thaler erklären die hohen späteren Renditen extremer Verlierer damit, dass die Preise überreagiert haben: die zu billigen Verlierer bilden sich im Schnitt zurück, die zu teuren Gewinner erzielen danach schwächere Renditen.
+- Das hier betrachtete Arbitragerisiko ist, dass die Überzeugungen der Noise Trader noch extremer werden, bevor sie zum Mittel zurückkehren.
+- Sind die Horizonte der Arbitrageure lang relativ zur Dauer von Optimismus oder Pessimismus der Noise Trader, können sie tief kaufen und damit rechnen, hoch zu verkaufen, wenn die Preise zum Mittel zurückkehren.
+- Noise-Trader-Risiko hindert stark nur, wenn die Missverständnisse so lange anhalten wie der Horizont oder länger.
+- Ein langlebiger Arbitrageur verdient, wenn der Preis irgendwann vor seinem Tod zum Mittel zurückkehrt; mehrere Liquidationsgelegenheiten senken das Risiko und bringen den Preis näher an den Fundamentalwert.
+- Die etwa 30-prozentige Abweichung von Royal Dutch gegen Shell im September 1980 brauchte rund vier Jahre, um zu verschwinden.
+- Die Schwankungen der Abschläge von Closed-End-Fonds scheinen mean-reverting zu sein (Sharpe und Sosin 1975).
+- Der Abschlag ist keine konstante Quote des Nettoinventarwerts. Bei TRICON lagen die Jahresendwerte 1960 bis 1986 zwischen einem Abschlag von 25 Prozent und einem Aufschlag von 2,5 Prozent, im Mittel bei 14,43 und im Median bei 15,0, bei einer Standardabweichung von 8,56.
+- Thompson (1978), Richards et al. (1980), Herzfeld (1980), Anderson (1986) und Brauer (1988) dokumentieren signifikante positive abnormale Renditen aus Long-Positionen in Fonds mit großen Abschlägen.
+- Die Stimmungstheorie verlangt, dass die Abschläge stochastisch schwanken, weil nur diese Schwankung das Halten des Fonds riskant macht. Bei konstantem Abschlag wäre die Arbitrage selbst für einen Anleger mit kurzem Horizont risikolos, und die Abschläge verschwänden.
+- Extrem hohe Bewertungen nach einer langen Folge guter Nachrichten kehren im Durchschnitt zum Mittelwert zurück.
+- Über Horizonte von drei bis fünf Jahren zeigen Aktienrenditen in vielen Märkten eine relativ schwache negative Autokorrelation.
+- Das Sentiment-Modell lässt die Gewinne einem Random Walk folgen, die Anleger aber typischerweise Mean Reversion unterstellen; sie halten die Gewinne für stationärer, als sie sind, und diese Fehleinschätzung erzeugt die Unterreaktion.
+- Die aus den Bewertungsmultiplikatoren abgelesenen Wachstumserwartungen kleben am vergangenen Wachstum, obwohl die künftigen Wachstumsraten stationärer sind und stark aufeinander zulaufen.
+- Im Modell kehren die Preise in Periode 3 zu den Fundamentalwerten zurück, und die Renditen über zwei Perioden sind negativ korreliert.
+- Die Rückkehr zum Mittel über mehrere Jahre entsteht hier nur, weil die Zeit endet und die Preise zu den Fundamentalwerten zurückmüssen.
+- Campbell und Shiller (1998) finden, dass bei extremen Bewertungen die implizierten Gewinnwachstumsraten in der US-Geschichte nie eingetreten sind und dass sich die Aktienkurse nach unten anpassen, nicht die Gewinne nach oben.
+- Positive Korrelation der Renditen auf kurzen Horizonten zusammen mit der späteren Rückkehr zum Mittel entspricht der herkömmlichen Sicht einer Preisblase, wie Abbildung 6.2 sie zeigt.
 
 ## Funktionsweise
 
@@ -278,6 +309,12 @@ aktualisiert: 2026-11-29
 - Mitchell, Pedersen und Pulvino führen einen Fall und den anschließenden Rebound auf Marktfriktionen und langsam bewegliches Arbitragekapital zurück.
 - Hong und Stein: auf die kurzfristige Unterreaktion der News Watcher folgt später eine Umkehr, und Momentum-Trader erzeugen danach eine verzögerte Überreaktion.
 - Barberis, Shleifer und Vishny: Anleger unterreagieren zuerst aus Konservatismus und überreagieren über längere Perioden aus Repräsentativität.
+- Unter Modell 1 sind Gewinnschocks mean-reverting: ein positiver Schock wird in der nächsten Periode eher von einem negativen als von einem weiteren positiven Schock gefolgt. Die Übergangswahrscheinlichkeit gleichen Vorzeichens π_L liegt zwischen 0 und 0,5.
+- Unterreaktion entsteht, solange der Anleger im Mittel mehr Gewicht auf Modell 1 als auf Modell 2 legt. Er erwartet dann, dass ein positiver Schock teilweise umgekehrt wird; tatsächlich folgt gleich wahrscheinlich ein positiver oder ein negativer Schock.
+- Folgt ein negativer Schock, ist die realisierte Rendite nicht groß, weil sie erwartet war; folgt ein positiver, ist sie groß und positiv, weil sie unerwartet ist. Die durchschnittliche Rendite nach einem positiven Schock ist deshalb höher als nach einem negativen.
+- Ist λ1 kleiner als λ2, hält der Anleger das mean-reverting Regime für häufiger: die unbedingte Wahrscheinlichkeit von Zustand 1 ist λ2/(λ1+λ2). Die Ergebnisse hängen aber nicht davon ab, dass λ1 kleiner als λ2 ist.
+- q_t, die Wahrscheinlichkeit für Modell 1, steigt, wenn der Schock das Vorzeichen wechselt, und fällt, wenn er dasselbe Vorzeichen behält.
+- Im Zahlenbeispiel mit π_L = 1/3, π_H = 3/4, λ1 = 0,1 und λ2 = 0,3 und Start q_0 = 0,5 steigt q bei abwechselnden Schocks bis Periode 4 auf 0,94 und fällt bei fünf aufeinanderfolgenden positiven Schocks bis Periode 14 auf 0,36. Die Gewinne werden mit dem wahren Random Walk erzeugt. Quelle der Tabelle: Barberis et al. (1998).
 
 ## Voraussetzungen
 

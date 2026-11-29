@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/24 - Makroökonomie/24 - Makroökonomie|24 - Makroökonomie]]"
 weitere_hauptthemen: []
 unterthema: "Geldpolitik"
@@ -10,19 +10,20 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Term Premium
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Treasuries haben eine Term Premium. Sie impliziert eine positiv geneigte Zinskurve und damit eine Futures-Kurve, die gewöhnlich in Backwardation liegt: die Frontkontrakte handeln zu einem höheren Preis als die ferneren Kontrakte.
+- Diese Backwardation ist eine Besonderheit der Treasury-Futures. Die meisten anderen Futures handeln über dem Underlying, weil Trag- und Lagerkosten anfallen. Die Underlyings haben in der Regel einen höheren Zins als die kurzfristigen Finanzierungskosten.
+- Am Bauch der US-Festzinskurve, etwa zwei bis sieben bzw. zehn Jahre, wird die Risikoprämie bepreist. Das kurze Ende, etwa null bis zwei Jahre, preisen Zentralbanken, Geldpolitik und Inflationserwartungen, das lange Ende ab etwa zehn Jahren die Wachstumserwartungen.
 
 ## Funktionsweise
 

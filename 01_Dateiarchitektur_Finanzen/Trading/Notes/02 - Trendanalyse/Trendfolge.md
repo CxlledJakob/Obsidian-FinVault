@@ -20,6 +20,8 @@ aktualisiert: 2026-11-29
 
 - Trends sind große, lang anhaltende Änderungen des Niveaus einer Reihe; sie machen feste Schwellenregeln unpraktisch und kommen häufig bei Assetpreisen wie dem S&P 500 und bei Renditen wie der AAA-Anleiherendite vor.
 - Trendfolge ist eine Strategie aus Berechnungen oder Techniken, die vergangene Preise nutzen, um die allgemeine Richtung eines Marktes zu bestimmen.
+- Nach der National Futures Association ist ein CTA eine Person oder Organisation, die andere zum Wert oder zur Ratsamkeit von Käufen und Verkäufen von Futures, Optionen auf Futures oder außerbörslichen Retail-Devisen berät.
+- Weil Futures auf den meisten Global-Macro-Märkten gehandelt werden, gilt der CTA als Global-Macro-Strategie.
 
 ## Kernaussagen
 
@@ -172,6 +174,27 @@ aktualisiert: 2026-11-29
 - Absolute Momentum ist der trendfolgende Bestandteil von Dual Momentum und wird mit relativem Stärke-Preismomentum kombiniert.
 - Trendfolge wird mit gleitenden Durchschnitten verbunden.
 - Trendfolge wird mit Momentum verbunden.
+- Die meisten CTAs nutzen eine hoch automatisierte Trendfolge, die der systematischen Macro-Strategie in mancher Hinsicht ähnelt.
+- Viele größere CTAs fahren modellgetrieben und können technisch oder fundamental arbeiten.
+- Wie andere Trendfolgestrategien laufen CTAs über Zeiträume von mehreren Jahren sehr gut und sind dabei großen Drawdowns von Hoch zu Tief ausgesetzt.
+- Die Positionsgrößenmethode der meisten CTAs stammt von den Turtle Traders und wird in diesem Buch ebenfalls genutzt.
+- Momentum und Trendfolge können auf lange Sicht profitabel sein, besonders bei Rohstoffen.
+- Momentum gilt als eigene Bewertungskategorie, ist aber letztlich ein technischer Indikator.
+- Unter Technikern gilt, der Trend sei der Freund; ein Trend ist die Richtung, in die sich ein Asset bewegt.
+- Menschen und Marktteilnehmer sind irrational; technische Analyse soll Marktextreme und Verzerrungen identifizieren und aus historischen Preisbewegungen künftiges Verhalten sowie das Chance-Risiko jedes Trades ableiten.
+- Ein Argument gegen die technische Analyse lautet, sie gelte nur, weil so viele sie glauben, und sei damit eine sich selbst erfüllende Prophezeiung; Techniker sehen genau diese Verbreitung als weiteren Grund, sie zu nutzen, Gegner bestreiten, dass eine solche Prophezeiung eine Grundlage für Anlageentscheidungen ist.
+- Es gibt keinen richtigen oder falschen Weg, solange der Händler mit seinem System Geld verdient.
+- Der Satz, der Trend sei der Freund, ist der Kern vieler Strategien, wie sie CTAs umsetzen; in einem Relative-Value-Modell müssen die Beschränkungen dieses Trends bestimmt werden.
+- Erb und Harvey, Dezember 1982 bis Mai 2004: Long der vier besten und Short der vier schlechtesten Rohstoffe des letzten Jahres ergab eine Sharpe Ratio von 0,55, und Diversifikation der Trendfolge erhöhte sie.
+- Asness, Moskowitz und Pedersen zeigen 2009, dass einfache Trendfolge über verschiedene Assetklassen profitabel ist, bei Festzins am schlechtesten abschneidet und im Devisenmarkt seit den 1990er Jahren an Wirksamkeit verliert.
+- Kurzfristig hat Momentum, besonders bei Rohstoffen, ein stark positives Profil; ideal ist, diesen Move zu fangen und danach Mean Reversion zu handeln, weil Momentum mit der Zeit ausläuft.
+- Mit der Zeit nimmt man eine negative Wette gegen einen positiven Trend, nicht auf ein einzelnes Asset, sondern auf die Differenz eines Assets zu seinen Peers.
+- Die Konjunkturanalogie ist, in Erholung und Wachstum long im kurzfristigen positiven Trend zu sein und am Peak short, bevor die Rezession kommt.
+- Nützlich sind ein kurzfristiger und ein längerfristiger Trendindikator; ideal ist long der kurze und short der lange, um die Umkehr zu timen.
+- Laufen beide in dieselbe Richtung, ist long in diesem Trend sinnvoll; der Idealfall ist der Gegensatz, weil dann Value und Trend zugleich attraktiv sind und die Positionsgröße steigen soll.
+- Trend und Value sind negativ korreliert; zeigen beide dieselbe Richtung, wird die Größe erhöht, und das Modell senkt sie, sobald der kurze Trend wieder mit dem langen gleichläuft.
+- Der Erfolg hängt davon ab, die Bewegung bei ihrem Beginn zu erwischen.
+- Trend ist einer von vier Stilen neben Value, Carry und Fundamentals, und die vier summieren sich zu 100 Prozent.
 
 ## Funktionsweise
 
@@ -181,6 +204,10 @@ aktualisiert: 2026-11-29
 - Donchian hielt Preisbewegungen in Aktien und Rohstoffen oft für zu optimistisch oder pessimistisch, weil sie Emotionen spiegeln, und glaubte, Trendfolger könnten von dieser Überdehnung profitieren.
 - Ein gleitender Durchschnitt bildet fortlaufend Mittelwerte aus verschobenen Datenteilmengen, glättet kurzfristige Schwankungen und zeigt längerfristige Trends.
 - Technische Analyse prognostiziert die Marktbewegung, indem sie die Marktdaten selbst analysiert.
+- Sind der kurzfristige und der langfristige gleitende Durchschnitt beide positiv, ist der Trader long den Trend. Ist er short, während beide positiv sind, ist er counter-trend.
+- Ist er long, während beide Durchschnitte negativ sind, ist er ebenfalls counter-trend, weil von der eigenen Position aus gezählt wird.
+- Wer den Countertrend short ist, zählt als long den Trend. Die Vorzeichen der Zuordnung werden dafür umgedreht.
+- Eine Trendwende liegt vor, wenn der kurze Durchschnitt negativ zu drehen beginnt und der lange noch positiv ist. Wer dann den Trend long ist, verliert wahrscheinlich.
 
 ## Voraussetzungen
 
@@ -215,6 +242,9 @@ aktualisiert: 2026-11-29
 - Gartley führte 1935 in Profits in the Stock Market trendfolgende gleitende Durchschnitte ein.
 - Donchian legte 1949 den ersten Managed-Futures-Fonds auf und startete 1960 einen wöchentlichen Newsletter mit einem Trendfolgesystem aus 5- und 20-Tage-Durchschnitten; seine 4-Wochen-Kanalausbruchsmethode inspirierte Ed Seykota und Richard Dennis.
 - Dennis lehrte den Turtle Traders eine Version des Donchian-Kanalausbruchs, mehrere wurden sehr erfolgreiche CTAs; Seykota entwickelte das erste großmaßstäbliche kommerzielle computergestützte Handelssystem und später Ed’s Six Step Program für andere Trendtrader.
+- Ein Trendtrader soll so viele Tage wie möglich long im Trend sein. Es gibt keinen Grund, warum das nicht 75 bis 80 Prozent der Zeit sein kann.
+- Je früher die Trendwende erkannt wird, desto früher der Ausstieg. Wird der kürzere Durchschnitt negativ, kann die Position geschlossen oder verkleinert werden.
+- Wer die Position schneidet, bevor die Trendwende beginnt, schützt mehr Gewinne. Der Text sagt, der Trend sei der Freund.
 
 ## Risiken und Grenzen
 
@@ -233,6 +263,8 @@ aktualisiert: 2026-11-29
 - Nennt man einen Trendindikator und ein Beispiel, zeigt er zwei schnelle Fehlschläge; auf jedes nachträgliche Beispiel mindestens zwei, in denen die Umkehr nicht rechtzeitig kam, und Preisumkehren fallen immer wieder nicht mit den Indikatorumkehren zusammen.
 - Divergiert das größere Momentum bärisch bei noch bullischem Preis, bleibt man aus Trades draußen, während der Trend sich verlangsamt.
 - Keine einzelne Technik taugt für sich, die künftige Trendrichtung zu erkennen; zusammen mit dem Plan können Trendlinie, Volatilitätskanal, Kreuzung gleitender Durchschnitte oder Momentum-Indikator nützlich sein.
+- Manche Trader sind starke Momentum-Trader und verlieren Geld, wenn der Markt hakelig ist und mean-revertet.
+- Wer dieses Regime bei sich erkennt, holt Rat bei einem Trader, der dort verdient hat, wo man selbst verloren hat.
 
 ## Beispiele
 
@@ -240,6 +272,11 @@ aktualisiert: 2026-11-29
 - Nach dem russischen Ausfall im August 1998 fiel der Dollar bis Anfang Oktober noch relativ geordnet um weniger als 10 Prozent gegen Yen und D-Mark. In der Woche ab dem 5. Oktober schloss er 15 Prozent schwächer gegen den Yen.
 - Portfolio Insurance, dynamisches Hedging und informelle Stop-Losses spielten im Crash 1987 eine große Rolle und werden als positives Feedback gedeutet, nach Shiller 1987 und 1989.
 - Berkshire Hathaway verlor seit 1998 bei zwei Gelegenheiten fast 50 Prozent seines Marktwerts.
+- Man AHL und Winton Capital Management, beide in London, gelten als die führenden CTAs und verwalten jeweils rund 20 Milliarden Dollar.
+- Diskretionäre Macro-Manager können gegen den Trend den Aktienmarkt shorten, während andere Hedgefonds-Strategien und Publikumsfonds long bleiben, und in einem Ausverkauf stark verdienen, während Aktienmanager viel Kapital verlieren.
+- Paul Tudor Jones erwartete den Black Monday am 19. Oktober 1987, ging short und erzielte an diesem Tag eine enorme Rendite.
+- Im Jahresbeispiel war der Trader an 162 von 252 Tagen im Trend, 64 Prozent, und machte dort 9,8 Prozent. Das Jahr insgesamt brachte 8,9 Prozent.
+- Die Trendwende umfasste 39 Tage, 15 Prozent, und kostete in der Tabelle 2,2 Prozent. Der Fließtext nennt minus 2,4 Prozent. Neuer Trend: 29 Tage, 12 Prozent, plus 2,4 Prozent. Countertrend: 22 Tage, 9 Prozent, minus 1,1 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

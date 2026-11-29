@@ -18,6 +18,8 @@ aktualisiert: 2026-11-29
 
 ## Kurzdefinition
 
+- Inflation ist die allgemeine Änderung des Preisniveaus. Die meisten Volkswirtschaften haben Inflation und nicht Deflation. Inflation und Wachstum sind die zwei wichtigsten Faktoren einer Wirtschaft.
+- Die meisten Zentralbanken haben ein explizites Inflationsziel und nennen stabile Preise als primäres Ziel. Sie messen Inflation typischerweise am Verbraucherpreisindex, den Preisen eines repräsentativen Waren- und Dienstleistungskorbs nach dem Bureau of Labor Statistics.
 
 ## Kernaussagen
 
@@ -71,6 +73,76 @@ aktualisiert: 2026-11-29
 - LIFO ist konservativ, wenn Vorratsmengen und Einstandspreise steigen: Der Bestand steht zu alten niedrigen Preisen, die Umsatzkosten zu jüngeren höheren Preisen.
 - LIFO-Reserven steigen, wenn die Vorratseinstandspreise steigen, und die Veränderung des Verbraucherpreisindex zeigt die Inflationsjahre, in denen das geschieht.
 - Fallen die Einstandspreise, sinkt die LIFO-Reserve, weil die LIFO-Umsatzkosten auf den neueren niedrigeren Preisen liegen und die FIFO-Umsatzkosten auf den älteren höheren.
+- Ilmanen hebt das Inflationsrisiko als Risikofaktor außerhalb der Strategiestile hervor.
+- Ein systematisches Festzinsportfolio wird netto long oder short nach Land und als Gesamtportfolio; steigende Inflation schadet Festzins, fallende Inflation ist bullischer für Festzins.
+- Neben Festzins treffen Inflationsänderungen Aktien, energienahe Rohstoffe und Devisen.
+- Bevor die vier Stile Value, Trend, Carry und Fundamentals summiert werden, gehen Illiquidität, Tail Risks, Wachstum und Inflation ein.
+- Inflation gehört zu den Fundamentalindikatoren, zusammen mit BIP-Wachstum, Industrieproduktion und Arbeitslosigkeit.
+- Inflation kann Renditen auf lange Sicht aufzehren; ein ausbalanciertes Inflationsschutzportfolio hat in Risk Parity Wirksamkeit gezeigt.
+- Inflationsschutz kann die Form von Rohstoffen, Mortgage-backed Securities oder REITs annehmen, konkret auch TIPS und energiebezogene Rohstoffe.
+- Bridgewater und AQR haben Risk-Parity-Strategien über Aktien und Festzins hinaus in Inflation und Risikoprämien gestreut.
+- Die brasilianische Zentralbank hat explizit ein Inflationsband von 2,5 bis 6,5 Prozent und greift am Devisenmarkt ein, wenn sie es für nötig hält. Sie muss zu viel Inflation vermeiden, ohne das Wachstum abzuwürgen.
+- Inflation ist eine negative Externalität einer Abwertung des Real. USD/BRL stand Ende Februar 2012 bei 1,70 und Ende Mai 2012 bei 2,10, mehr als 20 Prozent Abwertung, eine Größenordnung mit inflatorischen Folgen.
+- Auslöser dieses Doppelschlags im Mai 2012 waren die Devisenintervention der BCB und der Ausverkauf von Aktien und Risikoanlagen, der den Dollar gegen den Real steigen ließ.
+- Wegen attraktivem Carry und starker Rohstoffpreise hat der Real in den zehn Jahren vor dem Text sehr stark gegen den Dollar aufgewertet. Einzelhandel und Mittelschicht blühten, Export und verarbeitendes Gewerbe können leiden. Die BCB hat den Real dafür aggressiv am FX-Swap-Markt verkauft.
+- Der feste Kurs des Hongkong-Dollars liefert eine stabile Währung, einen geldpolitischen Anker und Glaubwürdigkeit in der Krise, etwa in der Asienkrise. Der Preis sind ein künstlich schwacher Hongkong-Dollar, fehlende geldpolitische Kontrolle und höhere Inflation.
+- Im Mai 2005 weitete Hongkong das Band des Pegs von HK$7,75 auf HK$7,85 aus. Der Peg vom 17. Oktober 1983 lag bei HK$7,80 = 1 US-Dollar, im September 1998 bei HK$7,75.
+- Nach dem Free-Float ab November 1974 waren Inflation und BIP-Wachstum sehr volatil: in manchen Jahren beide 10 Prozent oder mehr, in anderen unter 1 Prozent.
+- Der Zusammenbruch der Währung der Weimarer Republik 1919 bis 1933 führte zu Hyperinflation und letztlich zum Aufstieg Hitlers und zum Zweiten Weltkrieg. Bretton Woods sollte einen weiteren Einbruch wie die Große Depression vermeiden.
+- In den 1970er Jahren trieben die Kosten des Vietnamkriegs die US-Inflation nach oben.
+- Währungen sind das primäre Tauschmittel und wirken auf Handel, Investitionen und Inflation. Inflation gehört neben BIP-Wachstum, Arbeitslosenquote und Konsum zu den Treibern, mit denen man die Wirtschaftsaktivität beurteilt.
+- Die absolute Kaufkraftparität berücksichtigt die Inflation nicht. Ein Big Mac ist in Norwegen teurer als in Brasilien, Brasilien hat aber die höhere Inflationsrate.
+- Die relative Kaufkraftparität passt an, indem sie die Inflationsraten zweier Länder vergleicht und die Differenz berücksichtigt. Der Preisanstieg des Big Mac kann von der Inflation stammen und nicht von anderen Faktoren, Abbildung 7.14, Economist, 12. Januar 2012.
+- Das BIP je Kopf ist genauer, wenn es kaufkraftbereinigt wird, weil das Inflation und Lebenshaltungskosten anpasst.
+- TIPS wurden 1997 eingeführt, um an die Inflation zu koppeln und die negativen Folgen der Inflation zu vermeiden. Sie sind eine Form von US-Staatsanleihen und werden typischerweise vierteljährlich mit Laufzeiten von 5, 10 und 30 Jahren begeben.
+- Auktionen der 5-jährigen TIPS: April, August und Dezember. Der 10-jährigen: Januar, März, Mai, Juli, September und November. Der 30-jährigen: Februar, Juni und Oktober. August, Dezember, März, Mai, September, November, Juni und Oktober sind Wiedereröffnungen.
+- Bei einer Wiedereröffnung wird ein zusätzlicher Betrag eines schon begebenen Papiers verkauft. Fälligkeit und Zinssatz bleiben gleich. Ausgabetag und meist der Kaufpreis unterscheiden sich vom ursprünglichen Papier.
+- Steigende Rohstoffpreise werden für eine Wirtschaft schließlich inflatorisch und werden typischerweise mit einer Straffung der Zentralbank beantwortet, einer Zinserhöhung oder Verkäufen in Offenmarktgeschäften, mit bärischen Folgen.
+- Die Jahresveränderung der Rohstoffpreise hilft, überkaufte und überverkaufte Lagen zu bepreisen. 1987 und 2007 lag sie über dem mittleren Bereich, also bärische inflatorische Drücke, und die Märkte verkauften sich in beiden Fällen deutlich, Abbildung 8.12, historische Jahresveränderung des CRB-Index, Bloomberg. Niedrige Inflation ist dort bullisch, Inflation bärisch.
+- Rohstoffpreise messen zugleich die Breite eines Aktien-Bullenmarkts, das BIP-Wachstum und die Inflationserwartungen.
+- In Inflationszeiten bildet der Buchwert die Wiederbeschaffungskosten schlechter ab als Tobins Q-Ratio.
+- TIPS wurden 1997 eingeführt, sind US-Staatsschuld und indexieren an die Inflation, damit der Anleger ihre negativen Folgen nicht trägt. Sie werden typischerweise vierteljährlich begeben, mit Laufzeiten von 5, 10 und 30 Jahren.
+- Der Auktionskalender ist: 5-jährige TIPS im April, *August und *Dezember; 10-jährige im Januar, *März, *Mai, Juli, *September und *November; 30-jährige im Februar, *Juni und *Oktober. Ein Stern ist eine Reopening, also zusätzliches Volumen einer schon begebenen Anleihe mit gleichem Fälligkeitstag und gleichem Kupon, aber anderem Emissionsdatum und meist anderem Kaufpreis.
+- TIPS zahlen alle sechs Monate Zinsen. Der Satz wird in der Auktion festgesetzt, die Zahlung schwankt, weil er auf das inflationsangepasste Kapital angewendet wird. Die Zahlung ist das angepasste Kapital mal der halbe Kuponsatz.
+- TIPS sind an den CPI-U NSA indexiert, den Verbraucherpreisindex für städtische Haushalte einschließlich Nahrung und Energie, den volatilsten CPI-Komponenten. Deshalb handeln kurze TIPS wie Nahrung und Energie (CPURNSA). Inflation oder Deflation wird täglich abgegrenzt. Mit TIPS nimmt man eine Sicht auf den Realzins oder auf die Inflation.
+- Der Nominalzins der US-Treasuries ist gleich Realzins plus implizite Inflation. Die vereinfachte Fisher-Gleichung lautet Nominalzins minus Inflation gleich Realzins, also Treasury-Rendite minus Breakeven gleich Realzins.
+- Am Laufzeitende gilt ein Floor: gezahlt wird der größere Wert aus pari, 100 Dollar, und dem inflationsangepassten Kapital. Der Floor gilt nicht für die Kupons. Steigt der CPI ein Jahr um 5 Prozent, handelt die TIPS bei 105. Fällt er um 2 Prozent, bleibt der Floor bei 100, zur Zinsrechnung wird aber 98 verwendet.
+- Zwischen dem CPI-U NSA und der Indexreferenz liegen drei Monate, und weil der Index monatlich ist, wird täglich interpoliert. Die Referenz für den 1. März 2012 ist der CPI-U NSA vom Dezember 2011, 225,672; die für den 1. April 2012 ist der Januar 2012, 226,665. Am Settlement 16. März 2012 ergibt die Interpolation 226,169.
+- Bei TIIJan14 ist der Base Index 184,774, das Indexverhältnis 226,169 geteilt durch 184,774 gleich 1,224. Das inflationsangepasste Kapital ist 100 mal 1,224 gleich 122,4. Die Halbjahreszinszahlung ist dieses Kapital mal der halbe angegebene Kupon; das Beispiel nennt 2 Prozent.
+- Die Breakeven-Inflation isoliert die Inflationsrate, indem die implizite Inflation aus den TIPS herausgerechnet wird, und erschließt so die Marktsicht der Realzinsen. Die Bloomberg-Indizes sind USGGBE02 für zwei Jahre, USGGBE05 für fünf, USGGBE10 für zehn und USGGBE30 für dreißig Jahre.
+- Am 2. April 2012 hatte der Markt für die nächsten zehn Jahre negative Realzinsen eingepreist. Zwei Jahre: Nominal 0,3229, Inflation 2,0798, Real minus 1,7569. Fünf Jahre: 1,008, 2,0795, minus 1,0715. Zehn Jahre: 2,182, 2,3695, minus 0,1875. Nominal ist die Rendite der US-Festzinspapiere, Inflation der Breakeven des genannten Datums.
+- Preisstabilität, auch Inflation genannt, ist das erste und wichtigste Ziel moderner Geldpolitik. Die meisten Zentralbanken veröffentlichen ein Inflationsziel und versuchen, nah an Ziel oder Zielband zu bleiben.
+- Das vorrangige Ziel der EZB ist Preisstabilität. Sie zielt auf Inflationsraten von unter, aber nahe 2 Prozent auf mittlere Sicht.
+- Die Bank of England sichert monetäre Stabilität, also stabile Preise und Vertrauen in die Währung, und trägt zur Finanzstabilität bei. Stabile Preise sind über das Inflationsziel der Regierung definiert. Finanzstabilität heißt, Gefahren für das Finanzsystem als Ganzes zu erkennen und zu verringern.
+- Die SNB muss nach Artikel 5 Absatz 1 des Nationalbankgesetzes Preisstabilität sichern und dabei der Wirtschaftsentwicklung Rechnung tragen. Bei Konflikten zwischen Preisstabilität und Konjunktur hat Preisstabilität Vorrang. Die Politik gilt der gesamten Schweizer Wirtschaft, nicht einzelnen Regionen oder Branchen.
+- Das Fed-Mandat nennt maximale Beschäftigung, stabile Preise und moderate langfristige Zinsen.
+- Die Taylor-Regel setzt den Nominalzins gleich Inflation plus Realzins plus ein Halb mal der Differenz aus tatsächlicher Inflation und Inflationsziel plus ein Halb mal der Differenz aus dem Logarithmus des Outputs und dem potenziellen Output.
+- Die Regel empfiehlt einen relativ hohen Zins, wenn die Inflation über dem Ziel liegt oder die Wirtschaft über der Vollbeschäftigung ist, und einen relativ niedrigen Zins im umgekehrten Fall.
+- Zur Prognose der Taylor-Regel wird die Inflation mit der Marktprognose des Einjahres-CPI geschätzt.
+- Bei unsterilisierter Intervention steigt mit der Geldbasis die Geldmenge, die kurzfristigen Inlandszinsen sinken und es entsteht mehr Inflation. Zusammen mit den niedrigeren Zinsen wertet die Währung schließlich ab.
+- Höhere Geldmenge geht mit höherem Wachstum und höherer Inflation einher, niedrigere Geldmenge mit niedrigerem Wachstum und niedrigerer Inflation.
+- Eine Liquiditätsfalle impliziert typischerweise Deflation. Ist Deflation wahrscheinlich, steigt die Kaufkraft selbst dann, wenn man bei 0 Prozent Zinsen nichts verdient und nicht investiert.
+- Die Fed fürchtet die Liquiditätsfalle. Mit Quantitative Easing und einer flacheren Zinskurve will sie vermeiden, dass die USA wie Japan Jahre der Deflation erleben.
+- Der größte Nachteil großer Fremdwährungsreserven ist, dass Inflation die Kaufkraft aufzehrt. Liegen die Treasury-Renditen unter der erwarteten Inflation, ist die Realrendite negativ.
+- China ändert die Mindestreserve häufig, um die Geldmenge und damit die Inflation zu steuern.
+- Währungsintervention dient auch der Steuerung von Inflation, von Import- und Exportnachfrage und der Wechselkursstabilität.
+- Der Humphrey-Hawkins Act sollte nach hoher Inflation und Arbeitslosigkeit der 1970er die Inflation minimieren und Vollbeschäftigung anstreben.
+- Bernankes Aufsatz Deflation: Making Sure It Does Not Happen Here beschreibt, wie frühere Fehler Japan und andere Länder in eine deflationäre Spirale führten. Danach erhöht er das Angebot um jeden Preis, damit Inflation statt Deflation entsteht.
+- Die EZB definiert Preisstabilität als einen Anstieg des harmonisierten Verbraucherpreisindex für den Euroraum von Jahr zu Jahr, der über die mittlere Frist bei oder unter 2 Prozent liegt.
+- Das Maastricht-Kriterium der Preisstabilität verlangt eine harmonisierte Verbraucherpreisinflation von nicht mehr als 1,5 Prozentpunkten über der Rate der drei besten Mitgliedstaaten.
+- Falken sind typischerweise sehr wachsam gegenüber Inflation und besorgt um den Währungswert. Tauben sorgen sich weniger um Inflation und bevorzugen höheres Wachstum mit lockerer Politik.
+- Ändert eine Notenbank die Sprache zu ihrer Inflationserwartung oder zum möglichen Zinspfad, kann das die lokale Währung, Festverzinsliche und Aktien deutlich bewegen.
+- Inflation entsteht durch Angebotsschock oder Nachfragesog. Beim Angebotsschock steigen Inputkosten wie Rohstoffe oder Löhne und damit die Güterpreise. Beim Nachfragesog wird mehr ausgegeben, als vorhanden ist, ausgelöst durch Steuersenkungen, eine überhitzte Wirtschaft oder eine größere Geldmenge. Viele Schwellenländer erleben Nachfragesog, weil Wachstum und Wohlstand so schnell steigen.
+- Die Fed steuert den Kernindex der persönlichen Konsumausgaben ohne Nahrung und Energie für städtische Verbraucher, weil Nahrung und Energie kurzfristig volatiler sind und mittelfristige Entscheidungen nicht an Ölpreisänderungen hängen sollen.
+- Die EZB steuert den harmonisierten Verbraucherpreisindex, der laut Text ländliche Verbraucher erfasst. Der Erzeugerpreisindex misst die durchschnittliche Änderung der Verkaufspreise inländischer Produzenten, einschließlich der ersten kommerziellen Transaktion vieler Produkte und mancher Dienste. Er ist von der Angebotsseite nützlich. Der Verbraucherpreisindex ist eher eine Echtzeitgröße, der Erzeugerpreisindex kann länger brauchen, bis er die Inflation beeinflusst.
+- Die Schweizerische Nationalbank hat ein Inflationsziel von unter 2,0 Prozent. Mit der Frankenaufwertung seit 2008 kam Deflation, und sie fürchtete Folgen für die Exporte. Der Verbraucherpreisindex bleibt negativ, deshalb steht das Erzeugen von etwas Inflation vor den späteren inflationären Folgen der Franken-Schaffung.
+- Im Oktober 1978 lag die Schweizer Inflation bei 0,40 Prozent, als die Nationalbank eine Obergrenze von 0,80 Franken je D-Mark setzte. In wenig mehr als einem Jahr stieg die Inflation von unter 1,0 Prozent auf 5,0 Prozent. Nach dem Ende der Obergrenze fiel die Schweiz 1982 in die Rezession.
+- Die Bank of England zielt auf 2 Prozent Inflation und lag zuletzt deutlich darüber. Sie führt das auf hohe Energiepreise und Mehrwertsteuererhöhungen zurück. Die Inflation hat sich abgeschwächt.
+- Die Nachwirkung der Ölkrise 1973 ließ das Vereinigte Königreich noch Jahre danach Phasen zweistelliger Inflation durchlaufen.
+- Westdeutschland hatte lange niedrige Inflation, zurückgeführt auf die starke und stabile Währung. Nach der Vereinigung lag die Inflation Anfang 1992 über 6 Prozent. Am 16. Juli 1992 hob die Bundesbank den Diskontsatz um 75 Basispunkte von 8,00 auf 8,75 Prozent an.
+- Im Juni 1991 lag die deutsche Inflation bei 3,7 Prozent und die britische mit 8,4 Prozent mehr als doppelt so hoch. Erst im April 1992 hatte Deutschland die höhere Inflationsrate.
+- Das Grundproblem des Europäischen Währungssystems ist, dass stabile Inflation das Hauptziel ist, die Länder aber nicht immer im selben Regime sind. Manche brauchen bei hoher Inflation eine Straffung, andere niedrigere Zinsen zur Belebung. Der Black Wednesday zeigt dieses Problem.
+- Italien hatte die höhere Inflation. Bis 1987 war die Kaufkraft der Lira gegenüber der D-Mark auf handelsgewichteter Basis schätzungsweise um 50 Prozent gefallen.
 
 ## Funktionsweise
 

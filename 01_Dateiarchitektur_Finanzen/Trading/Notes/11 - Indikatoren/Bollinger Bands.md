@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-11-29
 ---
 
 # Bollinger Bands
@@ -39,6 +39,12 @@ aktualisiert: 2026-11-01
 - Auf dem Testset vom 29. Juli 2010 bis zum 8. Mai 2012 beträgt die annualisierte Rendite 12,3 Prozent bei einer Sharpe Ratio von 1,4.
 - Besonders profitabel war die Strategie um die Herabstufung der US-Bonität durch Standard & Poor's.
 - Die kumulierten Renditen zeigt Abbildung 5.12.
+- John Bollinger entwickelte die Bollinger Bands in den 1980er Jahren: ein Band über und ein Band unter dem tatsächlichen Preis des Assets.
+- Die zwei Bänder oder Envelopes werden mit zwei Standardabweichungen des gleitenden Durchschnitts der letzten 20 Tage berechnet.
+- Zwei Standardabweichungen zielen auf ein 95-Prozent-Konfidenzintervall, dass die Daten in diese Spanne fallen.
+- Trifft der Preis das obere Band, gilt das als überkauft; trifft er das untere Band, gilt das als überverkauft.
+- Auf Bloomberg erzeugt man die Bänder mit BOLL <GO>.
+- Abbildung 5.15 zeigt ein Bollinger-Band-Chart des S&P 500.
 
 ## Funktionsweise
 

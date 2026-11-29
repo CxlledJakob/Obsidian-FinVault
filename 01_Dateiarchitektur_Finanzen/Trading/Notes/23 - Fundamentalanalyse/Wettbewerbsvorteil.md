@@ -150,6 +150,12 @@ aktualisiert: 2026-11-29
 - Wettbewerb zehrt ökonomische Überrenditen auf; eine bilanzielle Überrendite kann bei konservativer Rechnungslegung trotzdem bestehen bleiben.
 - Whirlpool könnte aus der Kombination mit Maytag zusätzliche Kostenvorteile ziehen, indem Werke, Einkauf und Vertrieb zusammengelegt werden, und die eigene Forschung gegen neue asiatische Anbieter wie LG Electronics einsetzen.
 - Der Abstand zwischen Ripplewoods 14 Dollar je Aktie und Whirlpools 21 Dollar lässt sich als Mehrwert der Kombination gegenüber einem eigenständigen Weiterführen lesen.
+- US-amerikanische und kanadische Dünger- und Agrarunternehmen haben einen Wettbewerbsvorteil im Agrargeschäft, weil Erdgas der Einsatzstoff für Ammoniak ist und in Nordamerika am günstigsten ist. Ihre Inputkosten liegen unter denen globaler Wettbewerber, und der Vorteil wird in der Lieferkette weitergegeben.
+- Horizontales Bohren setzt an der vertikalen Bohrung untertage einen zweiten Strang an, der um 90 Grad abgewinkelt werden kann, und fördert die ganze Fläche zeit- und kosteneffizienter als das ältere vertikale Bohren, das selbst auf kurze Distanz neue Bohrungen brauchte.
+- Flüssigerdgas bei minus 260 Grad Fahrenheit braucht 600-mal weniger Raum als Erdgas im gasförmigen Zustand und macht den Ein- und Ausfuhrhandel deshalb attraktiv.
+- Erdgas gilt als der sauberste und sicherste fossile Brennstoff und erzeugt 30 bis 50 Prozent weniger Kohlendioxid als Benzin oder Kohle. Das macht es für Stromerzeugung und Verkehr attraktiver; Brennstoffzellen sollen kostengünstiger werden, damit Gas breiter eingesetzt werden kann.
+- Saudi Aramco hat eine Kapazität von 12,5 Millionen Barrel täglich, Reserven von 266 Milliarden Barrel, rund ein Sechstel der Weltreserven, und die größte freie Kapazität aller Länder. Wer diese freie Kapazität hält, erhöht bei einer globalen Knappheit die Förderung.
+- Die größten Ölfirmen sind staatliche Gesellschaften und OPEC-Mitglieder und können die Ölpreise über abgesprochene Fördermengen höher halten, als sie ohne Absprache lägen. Internationale Ölgesellschaften wie ExxonMobil, BP und Royal Dutch Shell sind dagegen typischerweise börsennotierte westliche integrierte Firmen.
 
 ## Funktionsweise
 

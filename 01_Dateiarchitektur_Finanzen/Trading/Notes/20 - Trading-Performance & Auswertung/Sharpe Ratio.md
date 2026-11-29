@@ -129,6 +129,23 @@ aktualisiert: 2026-11-29
 - Quadratischer Nutzen impliziert unrealistisch steigende absolute Risikoaversion, also mehr Risikoaversion bei steigendem Vermögen.
 - Nimmt man den MSCI World ex-U.S. statt des ACWI ex-U.S., beträgt die Sharpe Ratio 0,84, bei einer durchschnittlichen Jahresrendite von 17,0, einer Standardabweichung von 12,54 und einem maximalen Drawdown von −22,72.
 - DeMiguel, Garlappi und Uppal (2009) finden bei 14 Out-of-Sample-Allokationsmodellen auf sieben Datensätzen keines mit höherer Sharpe Ratio oder höherem Certainty Equivalent als die Gleichgewichtung.
+- Der Barclays Global Macro Index erreichte von 2002 bis 2012 annualisiert 10 Prozent, der S&P 500 im selben Zeitraum 2 Prozent.
+- Der Barclays Global Macro Index hatte über 2002 bis 2012 eine niedrigere annualisierte Volatilität als der S&P 500.
+- Global Macro hat dadurch eine höhere Sharpe Ratio als andere Hedgefonds-Strategien, mit höheren Renditen und niedrigerer Volatilität.
+- Abbildung 1.1 zeigt die Outperformance des Dow Jones Credit Suisse Global Macro Hedge Fund Index gegenüber dem S&P 500.
+- Neben der absoluten Rendite ist die Sharpe Ratio das meistgenutzte Renditemaß.
+- Sie passt alle Renditen um die Volatilität von Auf- und von Abwärtstagen an. Bei gleichen Renditen ist niedrigere Volatilität und damit eine höhere Sharpe Ratio vorzuziehen.
+- Das größte Problem der Sharpe Ratio ist, dass sie eine Normalverteilung annimmt.
+- Die Backtests systematischer Modelle zielen darauf, die Sharpe Ratio zu maximieren und die Drawdowns zu minimieren.
+- Die Gewichte von Value, Trend, Carry und Fundamentals werden so gesucht, dass die maximalen Drawdowns sinken und die Sharpe Ratios steigen.
+- Die Faktoren sollen ex ante die höchste mögliche Sharpe und den niedrigsten Drawdown liefern.
+- Ein neuer Faktor, dessen Sharpe unter der des aktuellen Modells liegt, ist schwer hinzuzufügen.
+- Erb und Harvey messen von Dezember 1982 bis Mai 2004 eine Sharpe Ratio von 0,55 für Long der vier besten und Short der vier schlechtesten Rohstoffe des Vorjahres; Diversifikation der Trendfolge erhöhte die Sharpe.
+- Risikoprämien liefern zusätzliche Überschussrendite mit positiver erwarteter Sharpe, neben liquiden und skalierbaren Strategien und leicht identifizierbaren Risiken.
+- Die Diversifikation der Efficient Frontier kann das Risiko senken und die Sharpe Ratio erhöhen.
+- Risk Parity hat über die Zeit bessere Renditen gegenüber einer Assetklasse gezeigt als Standardallokationen.
+- Backtests einer Ausweitung über Aktien und Festzins hinaus, mit dynamischer Positionsverschiebung und fester Volatilität, können die Sharpe Ratios maximieren.
+- Das Ziel beim Aufbau der systematischen Strategie ist die höchste Sharpe Ratio bei kontrolliertem Drawdown.
 
 ## Funktionsweise
 
@@ -171,6 +188,12 @@ aktualisiert: 2026-11-29
 - Sharpe Ratio und Maximum Drawdown des AQR Momentum Index und des Russell 1000 sind von 1980 bis 2013 vergleichbar. Die zusätzlichen 0,7 Prozent Transaktionskosten pro Jahr stellen den AQR-Index risikobereinigt schlechter als den Russell 1000.
 - Die Sharpe Ratio des Russell 1000 mit absolutem Momentum ist deutlich höher als die des AQR Momentum Index und die des Russell 1000.
 - Value kombiniert mit Momentum ergibt eine etwas höhere Sharpe Ratio als Value oder Momentum allein.
+- Beim Bewerten von Backtests ist es meist wirksamer, die Sharpe Ratios der Strategien zu testen als die Renditen selbst.
+- Das gilt besonders im systematischen Macro, wenn zusätzliche Faktoren in ein Modell kommen. Dort werden alle Renditen risikobereinigt, weil sie durch Backtests vorhersagbarer sind als im diskretionären Macro.
+- Die Sharpe Ratios nach Strategie zeigen, wohin mehr Risiko gehört. Im Beispiel sind die Rohstoff-Sharpes die attraktivsten, obwohl die Devisenrendite hoch war.
+- Dann wird mehr Risiko in Rohstoffe gelegt und anderswo gesenkt. Halten Performance und Sharpe, ist das die bessere Strategie. Leiden sie, wird in Produkte und Haltedauern gewechselt, in denen es besser läuft.
+- Trader mit Festzins-Hintergrund meiden Festzins nicht. Sie verkleinern die Position stark, bis sie kaum noch auf den Gewinn und Verlust wirkt, und warten, bis Performance und Sharpe sich bessern.
+- Bei größeren Query-Stichproben lassen sich aus den historischen Event-Renditen Sharpe Ratios je Trade rechnen. Sechs Beobachtungen, wie bei der BoE-QE-Query, sind dafür klein.
 
 ## Regeln und Kriterien
 
@@ -277,6 +300,8 @@ aktualisiert: 2026-11-29
 - Momentum-Länder, Rendite je Risiko: hohes Tritile 0,34, mittleres 0,27, niedriges 0,08, Markt 0,23.
 - Kurs-Gewinn-Länder, Rendite je Risiko: teures Tritile 0,19, mittleres 0,24, billiges 0,33, Markt 0,24.
 - Die Fundamentalindizes haben eine höhere Rendite je Risiko als die kapitalisierungsgewichteten MSCI-Indizes, gezeigt für Welt, Australien, Frankreich, Deutschland, Hongkong, Italien, Japan, UK und USA, 1984 bis 2004.
+- Abbildung 1.1 vergleicht den Dow Jones Credit Suisse Global Macro Hedge Fund Index mit dem S&P 500 von Januar 1995 bis September 2013. Quelle sind Dow Jones, Credit Suisse und Bloomberg.
+- Tabelle 2.2 nennt für 2013 bei Rohstoffen eine Sharpe Ratio von 1,78 kurzfristig, 2,29 mittelfristig und 1,83 langfristig, bei Devisen 1,62, 1,80 und 1,00.
 
 ## Unterschiedliche Quellenpositionen
 

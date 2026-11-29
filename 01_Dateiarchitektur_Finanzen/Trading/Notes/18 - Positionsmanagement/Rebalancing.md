@@ -55,6 +55,12 @@ aktualisiert: 2026-11-29
 - Wer eine starke Meinung zur Richtung der Zinsen hat, soll den Mix aus Aktien, Anleihen und Kasse neu gewichten, statt Zinsprognosen für die Auswahl einzelner Aktien zu nutzen.
 - Sich bei der Einzelaktienauswahl auf Zinsprognosen zu stützen ist ein Verlustspiel, weil Zinsverschiebungen alle Aktien treffen, wenn auch in unterschiedlichem Maß.
 - Oft erklären Änderungen der Zinsen und nicht Revisionen der Leistungserwartungen die Aktienkursbewegungen.
+- Das traditionelle Portfolio aus 60 Prozent S&P 500 und 40 Prozent Barclays U.S. Aggregate ist statisch alloziert und hat kein Volatilitäts-Rebalancing, was weniger optimal sein kann.
+- Eine Methode, die erwartete Rendite eines Risk-Parity-Portfolios zu heben, ist das Balancieren nach Risiko: die Größen werden auf eine feste Risikoallokation rebalanciert.
+- Mit einem festen Volatilitätsziel bleibt das Portfolio systematisch und wird dynamischer, optimiert die Renditen und kann Drawdowns in turbulenten Zeiten senken.
+- Backtests zeigen, dass eine Ausweitung über Aktien und Festzins hinaus zusammen mit dynamischer Positionsverschiebung und dem Halten einer festen Volatilität Sharpe Ratios maximieren und Drawdowns minimieren kann.
+- Der Benchmark dieses Risk Parity ist 60 Prozent S&P 500 und 40 Prozent Barclays U.S. Aggregate Bond Index; Abbildung 6.3 zeigt die historische indexierte Gesamtrendite unter der Annahme von Compounding.
+- Im klassischen Gewicht von etwa 60 Prozent Aktien stecken grob 90 Prozent des Risikos, deshalb reicht die statische Gewichtsaufteilung als Risikoausgleich nicht.
 
 ## Funktionsweise
 

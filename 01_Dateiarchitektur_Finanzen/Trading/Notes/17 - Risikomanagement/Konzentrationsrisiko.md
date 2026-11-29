@@ -60,6 +60,19 @@ aktualisiert: 2026-11-29
 - Risk Parity will das Risiko über Assetklassen angleichen, indem mehr Kapital in relativ wenig volatile Assets wie Festverzinsliche geht. Ein Aktien-Anleihe-Portfolio bräuchte mindestens 70 Prozent in Anleihen, damit Anleihen und Aktien dieselbe Risikoexposition haben.
 - Im einfacheren Parity-Portfolio hat Gold die höchste Volatilität und stellt nur 20 Prozent. Anleihen erhalten mit 40 Prozent die größte Allokation, weil sie zweimal vertreten sind. Die Aktienexposition liegt zwischen Gold und Anleihen.
 - Absolutes Momentum senkt und egalisiert in diesem Portfolio die Risikoexposition über alle Assetklassen und erreicht Risk Parity, ohne Festverzinsliche über 40 Prozent hinaus zu konzentrieren.
+- Im klassischen Risk Parity liegen etwa 60 Prozent des Gewichts in Aktien, das sind grob 90 Prozent des Risikos; fast 90 Prozent des Risikos stecken in Aktien, obwohl etwa 40 Prozent Festzins sind.
+- Das Portfolio aus 60 Prozent S&P 500 und 40 Prozent Barclays U.S. Aggregate ist damit im Risiko stark auf Aktien konzentriert und außerdem statisch alloziert.
+- Ein Modell kann eine große Position in einer Schwellenländerwährung vorschlagen, die bei geringer Liquidität sehr weit handelt; der Output wird dann über den Risikofaktor gekürzt.
+- Zeigen Trend und Value beide long oder beide short, wird die Positionsgröße erhöht, um die Bewegung zu fangen; stellt sich der kurzfristige Trend wieder gleich zum langfristigen, senkt das Modell die Größe selbst.
+- Das ideale Risk-Parity-Portfolio besteht aus unkorrelierten Assets mit niedrigem Aktienrisiko, gerade damit das Risiko nicht in einer Richtung konzentriert bleibt.
+- Preisgewichtete Indizes ignorieren die Marktkapitalisierung der enthaltenen Firmen und können von der Bewegung eines einzigen Unternehmens stark betroffen sein.
+- Der S&P 500 ist nach Marktkapitalisierung gewichtet. Apples starke Bewegung Anfang 2012 machte mehr als 10 Prozent der Gesamtperformance des S&P 500 aus.
+- Der Brasilien-ETF EWZ hatte bis zu 15 Prozent Petrobras, der Bovespa weniger. Liegt das Energiegewicht des Landesindex unter dem des ETF, trägt der ETF mehr Risiko, auch wenn beide hoch korreliert sind.
+- Weil ein Index über viele Branchen diversifiziert ist, begrenzt ein Top-down-Anleger das Exposure oft auf wenige Einzeltitel, die seine Sicht am besten abbilden. Ein einzelner Titel setzt einen Makrohändler dagegen einem erheblichen Risiko aus.
+- Beim Rohstofffonds DBC sind mehr als 50 Prozent des Index energielastig.
+- Die OPEC stellt über 35 Prozent der Weltölförderung. Von den zehn größten Produzenten sind fünf OPEC-Mitglieder.
+- Die Elfenbeinküste exportiert rund 30 Prozent des Weltkakaos. Saudi-Arabien hat die größten Ölreserven, den venezolanischen Orinoco-Gürtel ausgenommen, und Ghawar ist das größte Ölfeld.
+- Die USA sind der größte Ölimporteur und stehen für 19 Prozent der Ölimporte.
 
 ## Funktionsweise
 

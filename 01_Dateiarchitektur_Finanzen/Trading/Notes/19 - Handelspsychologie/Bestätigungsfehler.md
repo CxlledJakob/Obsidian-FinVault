@@ -156,6 +156,9 @@ aktualisiert: 2026-11-29
 - Kluge Menschen sind für den Bestätigungsfehler besonders anfällig, weil sie außergewöhnlich gut darin sind, ihre Überzeugungen zu rechtfertigen.
 - Vorkehrungen sind, die eigenen Überzeugungen bei der PIE-Analyse beiseitezulegen, die Entscheidung aus verschiedenen Blickwinkeln zu betrachten und die eigene Sicht zu dokumentieren und diszipliniert zu aktualisieren, wenn neue Information das rechtfertigt.
 - Eine nützliche Technik gegen die Bestätigungsfalle ist, Fragen zu stellen, die die am stärksten gehegten Überzeugungen über ein Unternehmen und seine Branche herausfordern. Widerlegende Fragen öffnen den Blick für Alternativen, die nicht voll bedacht wurden, und verbessern Entscheidung und Anlageergebnis.
+- Confirmation Bias ist die häufigste der genannten Verzerrungen und liegt nah am menschlichen Instinkt. Er bevorzugt auch Information, die bereits populäre Unterstützung hat.
+- Hedgefonds-Trader suchen oft Bestätigung bei Kollegen, die dieselben Positionen halten, um den eigenen Instinkt zu bekräftigen.
+- Niemand ist gegen diese Biases immun.
 
 ## Funktionsweise
 
@@ -183,6 +186,10 @@ aktualisiert: 2026-11-29
 - Bestätigungsfehler, Biased Assimilation und Predecisional Distortion sind die dritte der fünf psychologischen Hürden, bevor Gespräche mit Unternehmen den Anlageprozess tragen können.
 - Wer schon eine Sicht auf die Firma hat, oft deckungsgleich damit, ob die Aktie gehalten wird, deutet das Gespräch im Licht dieser Sicht und sucht nicht die widerlegenden Belege. Dient das Treffen nur der Wiederbestätigung, hat es wenig Sinn.
 - Die Assimilation wird dadurch schärfer, dass Leitungen sagen, was man hören will. Sie gestehen nicht, ein schlechtes Unternehmen mit aussichtslosem Management zu sein. Sie sagen, die schwierige Phase, etwa unerwarteter Lageraufbau oder Margendruck, sei gelöst und es gehe voran.
+- Die Überzeugung wird auf einer Skala von 0 bis 10 geführt, 0 ist keine Überzeugung und 10 die höchste.
+- Verdient man auf den meisten Trades mit Überzeugung 5 bis 6 und verliert auf den Trades mit 8 bis 10, kann das ein Bestätigungsfehler sein.
+- Verliert man dagegen stetig auf Trades mit niedriger Überzeugung, soll man sich strikt an Ideen mit hoher Überzeugung halten.
+- Das Feld Überzeugung im Blotter dient dazu, die Performance zu überwachen und einen solchen Bias zu erkennen.
 
 ## Regeln und Kriterien
 
@@ -195,6 +202,11 @@ aktualisiert: 2026-11-29
 - Eine starke bärische Voreingenommenheit kann den Abwärtslauf nach einer Eröffnung deutlich über der Vortagesrange für Verkäuferkontrolle halten. Bleibt die Value höher etabliert, kann längerfristig der Käufer führen.
 - Die Erwartung, Märkte seien geordnet und leicht verständlich, ist der falsche Start.
 - Eine der 15 Regeln gegen die häufigsten mentalen Fallstricke lautet, nach Information zu suchen, die der eigenen Ansicht widerspricht.
+- Eine Karte der eigenen Handelsregime hilft. Manche verdienen in Bärenmärkten und verlieren in Bullenmärkten, andere sind starke Momentum-Trader und verlieren, wenn der Markt hakelig ist und mean-revertet.
+- Rat soll von einem Trader kommen, der dort erfolgreich war, wo man selbst Geld verloren hat.
+- Die Gründe des Trades werden ins Journal geschrieben und die einzelnen Punkte mit Plus und Minus markiert, um zu sehen, ob die Fakten zur bestehenden Überzeugung verbogen werden.
+- Eine Checkliste von Fragen, die oft wieder aufgerufen wird, mildert Bias in der Entscheidung.
+- Weitere Gegenmittel sind das Journal mit Begründung und Ergebnis, Devil’s Advocate, gründliche Recherche der Gegensicht und ausgewogene Fragen.
 
 ## Risiken und Grenzen
 
@@ -212,6 +224,7 @@ aktualisiert: 2026-11-29
 - Fehlen dem Wesen vier Beine, ist die Behauptung, es sei ein Hund, widerlegt. Wenn es ein Hund ist, hat es vier Beine; es hat keine vier Beine; also ist es kein Hund.
 - Populäre Texte zur technischen Analyse argumentieren oft, ein Muster habe Vorhersagekraft, indem sie Fälle erfolgreicher Prognosen zeigen. Wenn das Muster Vorhersagekraft hat, muss es solche historischen Erfolge geben. Diese bestätigende Evidenz ist nötig, aber nicht hinreichend, die Vorhersagekraft logisch zu erweisen.
 - Das zugehörige ungültige Schema lautet: Wenn das Muster Vorhersagekraft hat, sollte es vergangene Erfolge geben. Vergangene Erfolge gibt es, hier sind sie. Also hat das Muster Vorhersagekraft.
+- Wer Fisch bestellen will und dann Steak nimmt, weil alle anderen Steak bestellen, folgt dem Bestätigungsfehler.
 
 ## Unterschiedliche Quellenpositionen
 

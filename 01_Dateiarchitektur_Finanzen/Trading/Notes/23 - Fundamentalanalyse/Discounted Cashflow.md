@@ -257,6 +257,9 @@ aktualisiert: 2026-11-29
 - Wird der Wert als diskontierte Free Cashflows gerechnet, gelten dieselben Risikotreiber, weil der Free Cashflow langfristig nur eine bilanzielle Umformung der Residualgewinne ist.
 - Die kurzfristige Schwankung des Free Cashflow ist kein Risikomaß. Ein negativer Free Cashflow kann aus großen, risikoarmen Investitionen stammen und nicht aus einem schlechten Ergebnis.
 - Für jedes Szenario des Value-at-Risk-Profils wird der Residual Operating Income mit dem risikofreien Satz berechnet und diskontiert. In der vereinfachten Perpetuität ist der Wert der Operationen die NOA plus prognostizierter ReOI geteilt durch 0,06, bei einem risikofreien Satz von 6 Prozent.
+- Wäre der Preis jedes der beiden Modellassets gleich dem Nettobarwert seiner künftigen Dividenden, wären das unsichere Asset u und das sichere Asset s perfekte Substitute und würden immer zum Preis eins notieren; in Gegenwart von Noise Tradern wird der Preis von u nicht so bestimmt.
+- Wären die Marktwerte gleich den Nettobarwerten der künftigen Cashflows, müsste das Eigenkapital von Royal Dutch das 1,5-Fache von Shell wert sein; das ist weit von der Wirklichkeit entfernt.
+- Kollabiert die Verteilung der Missverständnisse auf null, konvergiert der Gleichgewichtspreis von u gegen den Fundamentalwert eins; solange künftiges Sentiment unsicher ist, verlangen Arbitrageure einen Abschlag dafür, dass Noise Trader bärisch werden können, drücken so den Preis des sonst risikolosen Assets und heben seine Rendite, obwohl fundamental kein Risiko zu tragen ist.
 
 ## Funktionsweise
 
@@ -272,6 +275,7 @@ aktualisiert: 2026-11-29
 - Im Fixed-Share-Tausch sinkt der SVAR nach dem Rückgang auf 90 Dollar auf 8,6 Prozent, 15,6 Prozent mal 55,5 Prozent Käuferanteil; von der Prämie bleiben 0,7 von 1,2 Milliarden, 58,3 Prozent, im Risiko, mal 44,5 Prozent Verkäuferanteil ergibt 26 Prozent Premium at Risk.
 - Im Fixed-Value-Angebot muss der Käufer bei 90 Dollar Schlusskurs 44,4 statt 40 Millionen Aktien ausgeben, um 4,0 Milliarden Dollar zu liefern, und hält dann nur 53 Prozent; der SVAR sinkt auf 8,2 Prozent, 15,6 mal 53 Prozent, die Verkäufer tragen vor dem Closing kein Kursrisiko, und 58,3 Prozent mal ihrem Anteil von 47 Prozent ergeben 27,4 Prozent Premium at Risk.
 - Je tiefer der Käuferkurs vor dem Closing eines Fixed-Value-Angebots fällt, desto weniger Synergierisiko tragen die Verkäufer nach dem Closing; fällt er um die gesamte Prämie, erhalten sie zusätzliche und weniger riskante Aktien, und ihr Preis bei Closing enthält keine Synergieerwartung, während sie im Fixed-Share-Tausch ihren Anteil an jedem Kursrückgang ab dem Ankündigungstag tragen.
+- Sobald rationale Investoren etwas über die Fundamentalwerte erfahren, bieten sie die Kurse bei guten Nachrichten hoch und bei schlechten herunter, sodass die Preise die Information fast sofort aufnehmen und sich auf Niveaus einstellen, die den neuen Nettobarwerten der Cashflows entsprechen.
 
 ## Voraussetzungen
 

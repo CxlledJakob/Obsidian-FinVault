@@ -30,6 +30,15 @@ aktualisiert: 2026-11-29
 - Das absteigende Dreieck ist eine der 13 Variationen einfacher Muster, neben Contracting Triangle, Ascending Triangle und Expanding Triangle.
 - In einem absteigenden Dreieck sind typischerweise mindestens zwei der alternierenden Wellen durch 0,618 verbunden: Welle e = 0,618 c, Welle c = 0,618 a oder Welle d = 0,618 b.
 - In seltenen Fällen sind benachbarte Wellen durch diese Verhältnisse verbunden.
+- Im absteigenden Dreieck fällt die obere Linie, die untere ist horizontal.
+- Dreiecke sind wahrscheinlich die am leichtesten zu beobachtenden Fortsetzungsmuster.
+- Fortsetzungsmuster sollen eine Seitwärtspause erkennen, deren nächster Ausbruch mit dem ursprünglichen Trend zusammenfällt, und sie brauchen gewöhnlich viel weniger Zeit als Umkehrmuster.
+- In der Elliott-Wellen-Theorie gibt es vier Dreiecke: aufsteigend, absteigend, symmetrisch und expandierend.
+- Mehr als jedes andere Korrekturmuster treten Dreiecke fast immer in der vierten Position auf, vor der fünften Welle.
+- Sie gelten als Konsolidierung, laufen seitwärts und mit geringerer Volatilität.
+- Einfache Dreiecke bilden A-B-C-D-E in der Struktur 3-3-3-3-3.
+- Abbildung 5.26 zeigt die Varianten nach Frost und Prechter, Elliott Wave Principle, Seite 50.
+- Dreiecke sind auch für die Elliott-Wellen-Theorie wichtig, die später in dem Kapitel behandelt wird.
 
 ## Funktionsweise
 

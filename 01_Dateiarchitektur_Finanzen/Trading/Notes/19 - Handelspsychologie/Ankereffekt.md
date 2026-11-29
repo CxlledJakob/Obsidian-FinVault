@@ -86,6 +86,10 @@ aktualisiert: 2026-11-29
 - Anchoring und Konservatismus gegenüber Neuem gehören zu den Gründen, warum Anleger langsam lernen, das Vertraute vorziehen und Dual Momentum oft als Nische statt als Kernstrategie ansehen.
 - Die Langsamkeit, das volle Gewicht der Information anzunehmen, bremst den Preisanpassungsmechanismus und führt zur Preisfortsetzung.
 - Allzu oft treibt der Preis vergleichbarer Übernahmen den Kaufpreis, statt einer strengen Prüfung, wo, wann und wie das Management reale Leistungsgewinne erreichen kann; der gezahlte Preis kann deshalb wenig mit dem erreichbaren Wert zu tun haben.
+- Anchoring Bias heißt, zu früh einen Schätzwert für den endgültigen Wert festzulegen und diesen Schätzwert danach nicht mehr anpassen zu können.
+- Der Ankereffekt trifft alle Trader, ist aber wahrscheinlich am häufigsten bei Einzelaktien-Investoren, die aus der Fundamentalanalyse einen Fair Value ableiten und an der These hängen bleiben.
+- Ein solcher Fair Value kann zum Beispiel Buchwert und Free-Cashflow-Rendite sein. Wer zu stark daran gebunden ist, beurteilt den Trade schwer objektiv.
+- Niemand ist immun. Wer einen Preis im Kopf hat, zu dem das Asset handeln sollte, muss ihn hinterfragen, sonst handelt er mit falscher Sicherheit.
 
 ## Funktionsweise
 
@@ -102,6 +106,10 @@ aktualisiert: 2026-11-29
 ## Regeln und Kriterien
 
 - Lässt sich der Ankereffekt nicht entzerren, soll umverankert werden: Menschen verankern an Irrelevantem, deshalb wird Unwichtiges durch Relevantes ersetzt und ein sinnvoller Bewertungsrahmen aufgesetzt.
+- Das beste Gegenmittel ist, die Gegenseite zu suchen und Devil’s Advocate zu spielen. Wer den Euro bei Parität sieht, soll Analysten verstehen, die den Euro für unterbewertet halten.
+- Selbst wenn die eigene Position danach bestehen bleibt, wird das Argument dadurch stärker.
+- Ein Stop-Loss ist auf seine Weise selbst ein Anker. Passende Positionsgröße und historische Volatilität mildern diesen Bias und machen den Stop quantifizierbar.
+- Der Stop soll vor dem Trade feststehen, um Bias zu vermeiden.
 
 ## Risiken und Grenzen
 
@@ -110,6 +118,8 @@ aktualisiert: 2026-11-29
 
 - Im Mississippi-Experiment beträgt die tatsächliche Länge 2348 Meilen; die Schätzungen lagen im Schnitt höher, wenn die Vergleichszahl 5000 Meilen war, als wenn sie 800 Meilen war.
 - Beim Glücksrad zur Frage, welcher Anteil afrikanischer Staaten den Vereinten Nationen angehört, lag der Median bei 25 Prozent, wenn das Rad auf 10 stehen blieb, und bei 45 Prozent, wenn es auf 65 stehen blieb.
+- Tversky und Kahneman 1974 ließen zwei Gruppen den Anteil afrikanischer Länder in den Vereinten Nationen schätzen. Gruppe eins sollte sagen, ob er über oder unter 10 Prozent liegt, Gruppe zwei über oder unter 65 Prozent. Die erste antwortete 25 Prozent, die zweite 45 Prozent.
+- Jesse Livermore wird mit dem Satz zitiert, Verlierer mittelten Verlierer nach, „losers average losers“.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -242,6 +242,12 @@ aktualisiert: 2026-11-29
 - Tracking Error und die Varianz der Renditen sind verschiedene Größen: Tracking Error misst die Schwankung der Differenz zwischen Fonds- und Indexrendite.
 - Clarke et al. (2006): ein Minimum-Varianz-Portfolio erzeugte höhere Renditen bei niedrigerem Risiko als der Marktindex, entgegen der CAPM-Vorhersage, der kapitalisierungsgewichtete Index sei effizient.
 - Im CAPM steht die Varianz der Marktrendite im Nenner des Betas. Das Beta ist die Kovarianz der Anlagenrendite mit der Marktrendite geteilt durch diese Varianz, sodass der Markt ein Beta von 1,0 hat. Ein Beta über 1 heißt, der Preis bewegt sich erwartet stärker als der Markt, nach oben wie nach unten.
+- Die Noise Trader verschätzen den erwarteten Preis um eine unabhängig und identisch normalverteilte Größe; ihr Mittel ist die durchschnittliche Bullishness, ihre Varianz die Streuung der Missverständnisse der erwarteten Rendite je Einheit des riskanten Assets.
+- Die Preisvarianz in der Nachfrage stammt allein aus dem Noise-Trader-Risiko und nicht aus fundamentaler Unsicherheit, weil der Verkaufspreis von den Überzeugungen der nächsten Generation abhängt.
+- Je zahlreicher die Noise Trader relativ zu den Arbitrageuren sind, desto volatiler ist der Preis, obwohl das Asset keinem fundamentalen Risiko unterliegt.
+- Im Steady State ist die Varianz des Preises eine Periode voraus eine unveränderliche Funktion der konstanten Varianz der Missverständnisse einer Generation.
+- Je größer die Varianz der Überzeugungen, desto stärker schadet den Noise Tradern ihr schlechtes Timing und desto stärker steigt zugleich das Preisrisiko, sodass die Arbitrageure ihre Gegenwetten zurücknehmen.
+- Die größere Varianz der Noise-Trader-Renditen kann ihnen langfristig eine hohe Wahrscheinlichkeit niedrigen Vermögens geben, auch wenn die erwartete Rendite höher ist.
 
 ## Funktionsweise
 
@@ -340,6 +346,7 @@ aktualisiert: 2026-11-29
 - Im bivariaten SV-Modell sind die Posteriormittel σ²1v = 0,07, σ²2v = 0,07 und σ²u = 0,07, jeweils mit Standardfehler 0,01.
 - Das bivariate GARCH schätzt α10 = 3,98, α20 = 10,67, α12 = 0,12 und α22 = 0,12 als Koeffizienten der bedingten Varianzgleichungen.
 - Für IBM liegen die bedingten Varianzen von GARCH, BEKK und SV ähnlich, GARCH aber mit höheren Spitzen und einem zusätzlichen Gipfel 1993; für den S&P 500 fehlt dieser Gipfel um 1993 in BEKK, SV und der univariaten Analyse.
+- Ersatzportfolios teilen selbst historisch schwer mehr als 25 Prozent der Varianz einer in den S&P 500 aufgenommenen Aktie (Wurgler und Zhuravskaya 1999).
 
 ## Unterschiedliche Quellenpositionen
 

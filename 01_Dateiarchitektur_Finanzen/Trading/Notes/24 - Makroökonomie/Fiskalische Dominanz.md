@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/24 - Makroökonomie/24 - Makroökonomie|24 - Makroökonomie]]"
 weitere_hauptthemen: []
 unterthema: "Außenwirtschaft"
@@ -10,19 +10,21 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Fiskalische Dominanz
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Jürgen Stark, Mitglied des EZB-Rats und Chefvolkswirt, trat im Zusammenhang mit dem Securities Market Programme zurück. Offiziell nannte er persönliche Gründe; bekannt war, dass er die Monetarisierung von Staatsschuld durch die EZB nicht mittragen wollte.
+- Das Securities Market Programme begann am 10. Mai 2010, summierte sich auf 208,8 Mrd. € und ist nach dem Text das Programm, das QE am nächsten kommt, allerdings deutlich kleiner. Am 6. September 2012 wurde es mit der Ankündigung der Outright Monetary Transactions beendet.
+- Die Outright Monetary Transactions kaufen Staatsanleihen von Ländern, die im EFSF oder ESM sind, solange die Konditionalität voll eingehalten wird. Es gibt keine Größengrenze, die Ziel-Laufzeiten sind ein bis drei Jahre, und die Käufe werden vollständig sterilisiert.
+- Bernankes Aufsatz Deflation: Making Sure It Does Not Happen Here dient dem Text als Roadmap der Krisenpolitik. Danach erhöht er das Angebot um jeden Preis, damit Inflation statt Deflation entsteht.
 
 ## Funktionsweise
 

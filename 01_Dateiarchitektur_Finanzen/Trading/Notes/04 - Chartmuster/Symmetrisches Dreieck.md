@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/04 - Chartmuster/04 - Chartmuster|04 - Chartmuster]]"
 weitere_hauptthemen: []
 unterthema: "Dreiecke und Keile"
@@ -10,19 +10,27 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Symmetrisches Dreieck
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Ein symmetrisches Dreieck entsteht, wenn beide Linien im gleichen oder nahezu gleichen Winkel liegen; die Preisaktion darin wird oft Coil genannt.
 
 ## Kernaussagen
 
+- Dreiecke sind wahrscheinlich die am leichtesten zu beobachtenden Fortsetzungsmuster und sollen den Ausbruch in Richtung des ursprünglichen Trends anzeigen.
+- Fortsetzungsmuster brauchen gewöhnlich viel weniger Zeit als Umkehrmuster.
+- In der Elliott-Darstellung ist das kontrahierende oder symmetrische Dreieck oben fallend und unten steigend.
+- Die vier Elliott-Typen sind aufsteigend, absteigend, symmetrisch und expandierend.
+- Einfache Dreiecke bilden A-B-C-D-E mit 3-3-3-3-3, stehen fast immer in der vierten Welle vor der fünften, konsolidieren seitwärts und mit geringerer Volatilität.
+- Vor Broadening Formations soll man sich hüten: das sind umgekehrte Dreiecke, das Gegenteil des symmetrischen Dreiecks, expandierend statt schließend.
+- Broadening Tops sind Umkehrmuster und werden oft von heftigen Bewegungen in die Gegenrichtung gefolgt.
+- Im August 2011 zeigte der Nasdaq ein Broadening Top und signalisierte einen großen Rückgang bei Aktien und Risikoassets.
+- Das expandierende oder umgekehrt symmetrische Dreieck hat eine steigende obere und eine fallende untere Linie.
 
 ## Funktionsweise
 

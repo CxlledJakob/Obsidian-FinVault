@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-11-29
 ---
 
 # Gap Risk
@@ -18,6 +18,7 @@ aktualisiert: 2026-11-01
 
 ## Kurzdefinition
 
+- Gap Risk ist eine der größten Gefahren beim Bemessen von Positionen. Der Preis eines Assets ändert sich, ohne dass dazwischen gehandelt wird.
 
 ## Kernaussagen
 
@@ -51,9 +52,13 @@ aktualisiert: 2026-11-01
 - In extremen Umständen ist ein Stop-Loss auch bei geöffnetem Markt nutzlos, wenn alle Liquiditätsanbieter ihre Liquidität gleichzeitig zurückziehen.
 - Beim Flash Crash am 6. Mai 2010 mussten Market Maker in Zeiten von Marktstress nur ein Gebot von 0,01 US-Dollar halten, die sogenannte Stub Quote (Arnuk und Saluzzi, 2012).
 - Eine Verkaufs-Stop-Order auf Accenture, ein Unternehmen mit einem Umsatz von mehreren Milliarden US-Dollar, wurde an diesem Tag zu 0,01 US-Dollar je Aktie ausgeführt.
+- Stops sind dem Gap Risk ausgesetzt und können das Abwärtsrisiko trotzdem begrenzen.
 
 ## Beispiele
 
+- Wer Positionen über das Wochenende hält und den Euro Stoxx 50 short ist, kann einen Short nicht decken, wenn die EZB am Wochenende zusagt, die Schulden Italiens und Spaniens zu monetarisieren. Der Index würde am Montag stark eröffnen, möglicherweise außerhalb des Stops.
+- Am Samstag, dem 16. März 2013, vereinbarten Eurogruppe, EZB und IWF Hilfe für Zypern zur Rekapitalisierung der Banken. Zypern stimmte einer einmaligen Abgabe von 10 Prozent auf Einlagen zu. Die Vereinbarung wurde später geändert.
+- Wer über dieses Wochenende den Euro Stoxx long war, sah am Montag eine sofortige Eröffnungslücke von 2,3 Prozent nach unten. Abbildung 2.2 zeigt den 15. bis 18. März 2013.
 
 ## Unterschiedliche Quellenpositionen
 

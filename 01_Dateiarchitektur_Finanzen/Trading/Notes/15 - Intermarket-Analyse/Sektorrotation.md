@@ -56,6 +56,12 @@ aktualisiert: 2026-11-29
 - Absolutes Momentum liefert in dieser Rotation höhere Rendite und wesentlich niedrigeren Drawdown als relatives Momentum allein. Dual Momentum verbindet beides.
 - Moskowitz und Grinblatt (1999) erzielten mit einer branchenbasierten Momentum-Strategie dieselben durchschnittlichen Monatsrenditen wie mit Einzelaktienmomentum. Sektoren eng verwandter Branchen sind leichter umzusetzen und haben erheblich niedrigere Transaktionskosten.
 - Sie postulierten, die Branchenkomponenten seien die primäre Quelle der Aktienmomentum-Gewinne und die Strategie entschädige für Branchenrisiko.
+- Sektorrotation bezeichnet zyklische Muster im Aktienmarkt in verschiedenen Wirtschaftsregimen. Ein Sektor ist eine Gruppe von Unternehmen im ähnlichen Geschäft, etwa ExxonMobil, Chevron und ConocoPhillips in Energie.
+- Händler müssen die Sektoren regelmäßig darauf prüfen, welche in einem bestimmten Zyklus eher outperformen. Entscheidend ist, ob die Wirtschaft in Kontraktion, Erholung, Expansion oder nachlassendem Wachstum steht.
+- In einer Rezession fährt man Industrie zurück und geht long Basiskonsum, etwa Procter & Gamble und Coca-Cola. In einer Wachstumsphase geht man long Industrie.
+- Abbildung 8.3 ordnet der Kontraktion Gesundheit, Telekommunikation, Basiskonsum und Versorger zu und der Erholung Finanzwerte, Grundstoffe, zyklischen Konsum und Technologie.
+- Der Expansion ordnet sie Industrie, Energie, Grundstoffe und Technologie zu, dem nachlassenden Wachstum Finanzwerte, Telekommunikation, Basiskonsum und Versorger.
+- Im Top-down-Ansatz geht die Sicht vom Globalen zu den Ländern, die outperformen, und dann zu den besten Firmen in Land und Sektor. Die größte Belohnung liegt typischerweise in diesen Einzeltiteln, weil der Index über viele Branchen diversifiziert ist.
 
 ## Funktionsweise
 

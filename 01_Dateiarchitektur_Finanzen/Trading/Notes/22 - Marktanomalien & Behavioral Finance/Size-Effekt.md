@@ -65,6 +65,22 @@ aktualisiert: 2026-11-29
 - Small Caps können ein Large-Cap-Portfolio etwas diversifizieren, fügen aber erhebliche Volatilität und keine abnormalen Renditen hinzu.
 - Die durchschnittliche Marktkapitalisierung des S&P 500 Equal Weight liegt bei rund 16 Milliarden Dollar gegen etwa 58 Milliarden beim S&P 500, und sein Chance-Risiko-Profil 1990 bis 2012 liegt zwischen Mid Cap und Small Cap, mit einer zum Risiko passenden Rendite.
 - Penman ordnet den Kauf niedriger Marktkapitalisierung den technischen Screens zu. Die Begründung des Screens: Die Historie habe gezeigt, dass kleine Aktien, gemessen als Kurs je Aktie mal ausstehende Aktien, typischerweise höhere Renditen erzielen.
+- Zwischen 1926 und 1996 betrug die annualisierte Gesamtrendite des größten Dezils der NYSE-Aktien 9,84 Prozent und die des kleinsten Dezils 13,83 Prozent (Siegel 1998, S. 93).
+- Die Mehrrendite konzentrierte sich auf den Januar, in dem das kleinste Dezil das größte im Schnitt um 4,8 Prozent schlug; nach üblichen Risikomaßen gibt es keinen Beleg, dass kleine Aktien im Januar entsprechend viel riskanter sind.
+- Größe und das Bevorstehen des Januars sind dem Markt bekannt, die Überschussrenditen beruhen also auf veralteter Information und widersprechen der halbstrengen Effizienz.
+- Kleinere US-Aktien werden überwiegend von individuellen Anlegern gehalten und gehandelt und sollten derselben Stimmung unterliegen wie Closed-End-Fonds, sodass die Schwankungen der Fondsabschläge mit den Renditen kleinerer Aktien korrelieren.
+- Wenn genug kleinere Aktien neben den Fonds derselben Stimmung unterliegen, lässt sich das Stimmungsrisiko nicht diversifizieren und wird bepreist.
+- Anfang 1988 beträgt der institutionelle Anteil in einer Zufallsstichprobe der kleinsten 10 Prozent der NYSE-Aktien im Mittel 26,5 Prozent und im Median 23,9 Prozent, bei den größten 10 Prozent im Mittel 52,1 Prozent und im Median 54,0 Prozent. 1987 lagen 79 Prozent der Geschäfte in den kleinsten 10 Prozent unter 10.000 Dollar, bei den größten 10 Prozent nur 28 Prozent.
+- Die Dezile richten sich nach der Marktkapitalisierung zu Jahresbeginn. Die Firmen werden nach CUSIP sortiert, jede dritte wird gezogen, und je Dezil bleiben 44 bis 48 Firmen. Der institutionelle Anteil stammt aus der ersten Ausgabe des Standard and Poor's Stock Report jedes Jahres, nach Bereinigung um bekannte Festbesitz- und Blockanteile.
+- Ist das Verschwinden dauerhaft, verlangt das höhere Risiko kleiner Firmen weiterhin die höhere Durchschnittsrendite, die dann nicht mehr verfügbar ist, und das untergräbt die Sicht, Größe sei ein Risikofaktor.
+- Effizienzmarkttheoretiker begrüßen das Verschwinden des Small-Firm-Effekts und ähnlicher Effekte oft als Beweis, dass die Märkte letztlich effizient sind.
+- Das Verschwinden des Small-Firm-Effekts in den letzten 15 Jahren passt dazu, dass institutionelle Investoren überwiegend die größeren Aktien halten und die Nachfrageverschiebung bei diesen Aktien deshalb größer war (Gompers und Metrick 1999).
+- Der Anteil der US-Aktien bei institutionellen Investoren stieg von 26 Prozent 1980 auf 53 Prozent 1996, bei den größten Aktien noch stärker (Gompers und Metrick 1999).
+- Die Buy-and-Hold-Rendite eines durchschnittlichen Börsengangs der Jahre 1975 bis 1992, gerechnet vom Emissionstag über fünf Jahre, bleibt weit hinter dem S&P 500 zurück (Brav und Gompers 1997).
+- Gegenüber nach Größe und Markt-zu-Buchwert gematchten kleinen Wachstumsfirmen sind diese Börsengänge keine schlechte Anlage.
+- Für sekundäre Aktienemissionen ergibt sich ein ähnliches Bild (Brav et al. 1999).
+- Da in diesem Zeitraum sowohl die Aktienemissionen als auch die kleinen Wachstumsfirmen relativ zum S&P 500 schlechte Anlagen waren, können die Renditen angemessen sein, sobald das fundamentale Risiko richtig gemessen wird.
+- Näher liegt, dass kleine Wachstumsfirmen und Neuemissionen im Durchschnitt überteuert sind.
 
 ## Funktionsweise
 
@@ -87,6 +103,7 @@ aktualisiert: 2026-11-29
 
 ## Unterschiedliche Quellenpositionen
 
+- Es ist nicht ersichtlich, wie die Größe zu einem Indikator fundamentalen Risikos wurde, der wichtiger sein soll als das Marktrisiko selbst; Fama und French vermuten, niedrige Größe stehe stellvertretend für Distress-Risiko, und direkte Evidenz dafür fehlt.
 
 ## Eigene Erkenntnisse
 

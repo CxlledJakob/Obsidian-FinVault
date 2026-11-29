@@ -48,6 +48,10 @@ aktualisiert: 2026-11-29
 - Die Orthogonalisierung der Impulsantwort hängt von der Komponentenreihenfolge ab, weil der erste Schock nicht transformiert wird. Die Deutung der Impulsantwort ist deshalb an die Innovationsreihe bt gebunden.
 - Die USA führen die Weltaktienmärkte, nach Rapach, Strauss und Zhou (2013).
 - Deshalb wird der S&P 500 benutzt, um den Trend aller Aktienindizes zu bestimmen, auch wenn absolutes Momentum auf den ACWI angewendet wird.
+- Industriemetalle sind generell ein guter Frühindikator für Wirtschaftswachstum, weil sie in vielen industriellen Anwendungen eingesetzt werden.
+- Kupfer gilt oft als Frühindikator und wird Dr. Copper genannt, so als habe es einen Doktortitel in Ökonomie. Es ist eines der besten Werkzeuge im Global-Macro-Handel.
+- Kupferpreise laufen im Gleichlauf mit den Wachstumserwartungen Chinas. Kupfer gilt als einer der ersten Inputs einer Wirtschaft, die urbanisiert und gesellschaftliche Entwicklung durchläuft.
+- Gold und Silber reagieren stärker auf Konjunktur und Zentralbankpolitik, Platin auf andere Treiber wie Autokatalysatoren. Das Verständnis jedes Edelmetalls hilft Händlern an den Devisenmärkten.
 
 ## Funktionsweise
 

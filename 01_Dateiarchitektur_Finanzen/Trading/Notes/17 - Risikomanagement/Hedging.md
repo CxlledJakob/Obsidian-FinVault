@@ -92,6 +92,44 @@ aktualisiert: 2026-11-29
 - Aktionärsindifferenz: Aktionäre können sich an den Finanzmärkten selbst gegen die Folgen des Ausfalls hedgen und sind dann indifferent dagegen, dass die Firma es für sie tut.
 - Jede Strategie, auch das Hedging, erzeugt eine andere Menge von Ausfallszenarien, ein anderes Value-at-Risk-Profil, eine andere Ausfallwahrscheinlichkeit und damit andere Fremdkapitalkosten.
 - Manche Strategien sind in manchen Szenarien nicht machbar, genannt werden neue Schuld, neues Eigenkapital und das Verlängern einer Kreditlinie.
+- Devisentermingeschäfte sind OTC-Kontrakte zum Kauf oder Verkauf einer bestimmten Währung zu einem künftigen Datum. Sie werden eher von echten Hedgern genutzt als von Spekulanten, die ihr Währungsrisiko absichern müssen.
+- Ein Beispiel ist ein multinationales Unternehmen mit lokalen Währungsverpflichtungen in einer Periode, das das Wechselkursrisiko nicht tragen will. Ist das Projekt bei T0 noch nicht abgeschlossen, sichert ein Devisentermin die künftige Verpflichtung oder Investitionsausgabe ab.
+- Die Projektkosten werden im Budget festgelegt. Unternehmen unterstellen den heutigen Kurs und betreiben kein Devisengeschäft.
+- Wer long britisches Pfund bleiben muss und bärisch wird, kann aus dem Geld liegende Puts kaufen und den Hedge finanzieren, indem er aus dem Geld liegende Calls verkauft.
+- Bei großen Marktverkäufen kann der VIX in wenigen Tagen von den mittleren Zehnern auf 30 steigen. VIX-Optionen sind deshalb starke Hedges, und viele Händler nutzen den VIX als asymmetrischen Hedge, besonders in Optionen.
+- VIX-Futures und VIX-Optionen sind mit äußerster Vorsicht zu nutzen, weil große Verluste drohen, wenn man das Produkt nicht kennt. Wer Optionen und besonders VIX-Optionen nutzt, sollte einen Optionshintergrund haben.
+- VIX-Optionen sind sehr liquide geworden und dienen als Sicht oder als Hedge. Sie sind effektiv die implizite Volatilität des gehandelten Abschnitts der VIX-Kurve.
+- Variance Swaps sind OTC-Produkte für reines Varianz-Exposure. Wie eine Long-Position in Volatilität oder im VIX sichern sie Long-Aktienportfolios ab.
+- Bei Optionen ist die Volatilität nicht die einzige Variable. Der Anleger trägt Zinsrisiko, Dividendenrisiko und weitere Risiken. Wer mit Optionen Volatilitätsschutz will, muss delta-hedgen, was umständlich und teuer sein kann.
+- Variance Swaps berücksichtigen die realisierte Volatilität. Beim Optionskauf zahlt man implizit die implizite Volatilität, die meist über der realisierten liegt. Variance Swaps werden mit der realisierten Volatilität bepreist und geben dem Käufer unter den meisten Marktbedingungen etwas mehr Edge.
+- Die größten Nachteile sind, dass Variance Swaps OTC sind, Margin verlangen und Händler beim Auflösen eines Gewinns einen sehr großzügigen Spread nehmen, besonders wenn der Trade zugunsten des Anlegers läuft.
+- Die Auszahlung ist konvex und nichtlinear. Wer long Varianz ist, profitiert von Gewinnen und Verlusten relativ zur realisierten Volatilität, Abbildung 8.6.
+- Abbildung 9.1 ordnet FRAs, Futures, Swaps und CDS der Hedging-Spalte des Festzinsuniversums zu. Die gestrichelte Hervorhebung markiert das Universum des Makrohandels.
+- Marktteilnehmer nutzen Eurodollar-Futures, um ihr LIBOR-Exposure und die kurzen Sätze abzusichern.
+- Die häufigsten Zinsswaps tauschen fest gegen variabel. Ein Receiver glaubt, dass der variable Teil fällt; ein Payer glaubt, dass der Satz dieser Laufzeit steigt. Die Masse der Nutzer sichert das Zinsrisiko ab und will einen bestimmten Spread festschreiben.
+- Ein Overnight Index Swap ist ein Fixed-for-Floating-Swap gegen einen Overnight-Satz, in den USA den Fed Effective. Er sichert Zentralbankhandlungen ab oder spekuliert darauf, typischerweise mit Laufzeit unter zwei Jahren. Nominal und Fälligkeit sind frei wählbar. Der OIS ist die geometrisch gemittelte Differenz aus dem aufgelaufenen Zins des variablen und des festen Beins.
+- Vorteile des OIS sind frei wählbare Termine unter zwei Jahren, eine Sicht auf die Zentralbank und eine geringere Volatilität als LIBOR, besonders in unsicheren Phasen. Nachteile sind geringe Liquidität in den vorangegangenen zwei Jahren, schwer zu überwachende mehrere Fixings und eine weite Geld-Brief-Spanne je nach gehandeltem OIS.
+- Ein CDS sichert wie eine Versicherung ab, ohne dass man den Referenzwert besitzen muss, und mehrere Parteien können denselben Ausfall versichern. Übersteigt das CDS-Nominal das Nominal der Referenzverbindlichkeit, steht das zu Recht unter Prüfung.
+- Die meisten Händler rollen Treasury-Futures, schließen den Frontkontrakt und eröffnen dieselbe Position im nächsten Kontrakt, um die physische Lieferung zu vermeiden.
+- Die meisten Zinsswaps werden noch außerbörslich gehandelt, zunehmend aber an der Börse.
+- CDS wird häufiger gekauft, um eine lange Festzinsposition abzusichern, einen Index, Staats- oder Unternehmensanleihen, und um das Risiko und den Spread zwischen dem Underlying und dem CDS zu verringern. Dieser Spread heißt Basis.
+- Im Erdgas wollen Produzenten wie Chesapeake kein Preisrisiko tragen und sichern deshalb einen großen Teil ihres Exposures am langen Ende der Futures-Kurve ab.
+- Nach Sharpe und Alexander (1990) ist Arbitrage der gleichzeitige Kauf und Verkauf desselben oder im Wesentlichen ähnlichen Wertpapiers auf zwei Märkten zu vorteilhaft verschiedenen Preisen; der Arbitrageur verkauft oder leerverkauft das teure Papier und kauft zugleich nicht überteuerte Ersatzpapiere, um das Risiko abzusichern.
+- Bei einem unterbewerteten Papier kauft er das billige und leerverkauft im Wesentlichen ähnliche Papiere, um das Risiko abzusichern, und verhindert so, dass die Unterbewertung groß oder lange anhaltend wird.
+- Diese Absicherung setzt voraus, dass enge Substitute verfügbar sind und gehandelt werden können; ist die Arbitrage schnell genug und konkurrieren die Arbitrageure, entfernt sich der Preis nie weit vom Fundamentalwert, und die Arbitrageure selbst verdienen kaum eine anormale Rendite.
+- Mit unendlichem Horizont und ohne Transaktionskosten einschließlich Leerverkaufskosten könnte ein Arbitrageur die billigen Royal-Dutch-Aktien kaufen, dieselbe Zahl teurer Shell-Aktien verkaufen, den Nettoerlös einstecken und die abgesicherte Position ewig halten; die beobachteten Abweichungen könnten dann nicht bestehen.
+- Die optimale Stückzahl ist nicht offensichtlich gleich groß auf beiden Seiten; Rashes (1998b) leitet die optimale Arbitragestrategie her und wendet sie unter anderem auf Royal Dutch gegen Shell an.
+- Ein längerer Horizont macht die Absicherung aggressiver. Ein Arbitrageur mit mehr als zwei Perioden trägt dasselbe Wiederverkaufsrisiko wie ein Zwei-Perioden-Agent, erhält aber Dividendenversicherung und mehrere Zeitpunkte, an denen er liquidieren kann, falls der Preis irgendwann vor seinem Tod zum Mittel zurückkehrt.
+- Nach der Indexaufnahme schwächt sich der Zusammenhang zwischen der Aktie und dem Ersatzportfolio, und der Hedge wird offensichtlich schlechter.
+- Aktien, deren Renditen schwerer zu replizieren sind, haben größere Ankündigungsrenditen; kontrolliert wird dabei die Größe des Nachfrageschocks der Indexfonds, und der Marktindex ist das einzige Hedge-Asset (Abbildung 2.4, Wurgler und Zhuravskaya 1999).
+- Der Kauf eines unterbewerteten Closed-End-Fonds bei gleichzeitigem Leerverkauf des zugrunde liegenden Portfolios ist selbst bei Machbarkeit und Kostenlosigkeit keine reine Arbitrage, außer die Arbitrageure haben einen unendlichen Zeithorizont und müssen nie liquidieren.
+- Weitet sich der Abschlag seit Aufbau dieses Hedges, entsteht ein Verlust. Arbitrageure müssten nie liquidieren, wenn sie den vollen Erlös der anfänglichen Leerverkäufe erhielten, denn die Anfangsinvestition wäre negativ und alle künftigen Cashflows null; weil sie den vollen Erlös nicht erhalten, brauchen sie unter Umständen liquide Mittel.
+- Weitere Kosten dieses Hedges sind die schwierige exakte Replikation des Fondsportfolios und die Zinsen auf geliehene Wertpapiere. Pontiff (1996) zeigt im Querschnitt von Closed-End-Fonds, dass höhere Kosten dieser Art mit größerer Fehlbewertung gegenüber dem Portfolio einhergehen.
+- Bei zwei Schuldtiteln desselben Staates, deren Cashflows nach Währungshedge identisch sind, bleibt die Frage, wie gut diese Hedges sind und ob die Gegenpartei ausfällt; der russische Inlandsschuldenausfall vom August 1998 hat den Ausfall solcher Hedge-Gegenparteien gezeigt.
+- Wie aggressiv Arbitrageure einer Fehlbewertung entgegentreten, hängt davon ab, wie gut sie ihre Risiken absichern können.
+- Fortlaufender Handel, billiger Handel und Derivate wie Futures und Optionen erleichtern dieses Absichern und machen die Arbitrageure deshalb aggressiver in der Wette gegen die Noise Trader.
+- Märkte zu öffnen macht Arbitrage billiger und wirksamer, sie zu schließen hält Arbitrageure draußen oder vertreibt sie in andere Märkte und senkt die Markteffizienz.
+- Die rasche Entwicklung der Finanzmärkte weltweit, einschließlich neuer Derivate- und anderer Märkte, ging mit erheblichen Kapitalströmen in ärmere Länder einher, zum Teil weil Investoren ihre Risiken besser absichern konnten.
 
 ## Funktionsweise
 
@@ -126,9 +164,14 @@ aktualisiert: 2026-11-29
 - Bei zufälligen Sprüngen ist der Markt unvollständig, und ein vollkommener Hedge von Optionen existiert nicht.
 - Im Fama-French-Ansatz wird für ein gegebenes Fundamental, zum Beispiel das Verhältnis von Buchwert zu Marktwert, ein Hedgeportfolio gebildet: long im obersten Quintil der sortierten Assets, im Text mit der Klammer 1/3, und short im untersten Quintil. Die Rendite dieses Portfolios zur Zeit t ist die beobachtete Faktorrealisation. Das Verfahren wird für jedes Fundamental wiederholt.
 - Im Einfaktor-BARRA-Modell ist die geschätzte Faktorrealisation die Rendite des Portfolios, das ein Halb ω′ D ω unter ω′β = 1 minimiert. Summieren sich die Gewichte zu eins, heißt es Factor-Mimicking-Portfolio. Bei mehreren Faktoren wird dasselbe je Faktor angewendet.
+- Scholes nennt die Substitutionshypothese: Haben Aktien nahe Substitute, sind Anleger indifferent, welche Aktie mit gegebenen Risikomerkmalen sie halten, und der Verkauf großer Blöcke, besonders durch uninformierte Verkäufer, sollte den Kurs kaum bewegen, weil der Preis relativ zu den Substituten und nicht durch das Angebot bestimmt wird.
+- Bei einem Blockverkauf erhöhen andere Investoren ihre Bestände gegen ein allenfalls triviales Preiszugeständnis und reduzieren vielleicht die Substitute, um das Portfoliorisiko konstant zu halten; der Wettbewerb der potenziellen Käufer hält das Zugeständnis klein.
+- Scholes (1972) findet relativ kleine Kursreaktionen auf Blockverkäufe und schreibt sie der möglichen, aber kleinen nachteiligen Nachricht zu, die der Verkaufsentschluss großer Blockhalter offenbart; das ist mit der Substitutionshypothese vereinbar.
 
 ## Voraussetzungen
 
+- Ein exaktes Substitut hat in allen Zuständen der Welt identische Cashflows, ein nahes Substitut sehr ähnliche Cashflows und damit ähnliche Risikomerkmale.
+- Die Verfügbarkeit naher Substitute, eng verbunden mit der Annahme vollständiger Märkte, ist für die Arbitrage wesentlich, weil sie mehr als einen Weg zu einem gegebenen Cashflow-Muster in verschiedenen Zuständen eröffnet.
 
 ## Anwendung im Trading
 
@@ -176,6 +219,8 @@ aktualisiert: 2026-11-29
 
 - Log-Preis-Spreads verlangen ständiges Rebalancing, um die Kapitalgewichte konstant zu halten; Preis-Spreads sind einfacher, beide sind aber theoretisch gerechtfertigt, wenn Preise und Logpreise kointegrieren.
 - Eigenvektoren mit zugleich langen und kurzen Aktien verhindern ein nur longes Aktienportfolio, das mit kurzem SPY gehedgt ist: kurze Aktien und kurzes SPY wären bei einzelnen Titeln doppelt short und erhöhen das spezifische Risiko.
+- Wer eine in den Index aufgenommene Aktie leerverkauft und ein Ersatzportfolio kauft, ist nicht risikolos abgesichert: Indexer können die Aktie weiter relativ kaufen, und das Ersatzportfolio kann sich aus fundamentalen Gründen verschlechtern.
+- Die Furcht vor Short Squeezes hindert in vielen Emerging Markets die Arbitrage und kann indirekt auch den Kauf unterbewerteter Papiere begrenzen, soweit der Arbitrageur fundamentales Risiko über einen Leerverkauf abgeben will.
 
 ## Beispiele
 
@@ -186,6 +231,9 @@ aktualisiert: 2026-11-29
 - Ein Forward auf eine dividendenlose Aktie, Gt = Pt − K exp[−r(T − t)], erfüllt die Black-Scholes-Differenzialgleichung, weil die Ableitungen ∂Gt/∂t = −r K exp[−r(T − t)], ∂Gt/∂Pt = 1 und ∂²Gt/∂Pt² = 0 die Gleichung identisch machen.
 - Bei Pt = 30 Dollar, K = 28 Dollar, r = 6 Prozent und Restlaufzeit 0,5 liegt die Untergrenze des Calls bei etwa 2,83 Dollar; ein Call zu 2,50 Dollar wird gekauft und die Aktie geshortet, der Zufluss 27,50 Dollar wächst in sechs Monaten auf 28,34 Dollar, und der Mindestgewinn bei Ausübung ist 0,34 Dollar.
 - Nike, Geschäftsjahr bis 31. Mai 2010, nach Steuern: Nettogewinn aus Cashflow-Hedges 87,1 Millionen Dollar bei einem Steueraufwand von 27,8 Millionen; Nettogewinn aus Net-Investment-Hedges 44,8 Millionen bei einem Steueraufwand von 21,2 Millionen; Umgliederung zuvor abgegrenzter Nettogewinne ins Nettoergebnis minus 121,6 Millionen bei einem Steueraufwand von 41,7 Millionen; Umgliederung ineffektiver Hedge-Gewinne minus 3,8 Millionen bei einem Steueraufwand von 1,4 Millionen. In der umgeformten Rechnung bleibt ein Netto-Sicherungsgewinn von 6,5 Millionen Dollar.
+- Am 16. August 1998 stellte Russland die meisten rubeldenominierten Schulden ein und wertete den Rubel scharf ab, setzte aber die Fremdwährungsschulden nicht aus.
+- Viele Hedgefonds hatten den Ausfall der Inlandsschuld erwartet und sich abgesichert, indem sie Russlands Fremdwährungsschuld leerverkauften, in der Annahme, ein Inlandsmoratorium ohne Ausfall der Auslandsschuld sei unwahrscheinlich, und indem sie Rubel per Termin an russische Banken verkauften, um von einer Abwertung zu profitieren.
+- Zusätzlich verhängte Russland ein Moratorium, das die Konten westlicher Anleger mit diesen rubeldenominierten Anleihen einfror und russische Banken daran hinderte, ihre privaten Schulden an westliche Gläubiger zu bedienen; deshalb funktionierte keiner der beiden Hedges, und die meisten in Russland investierten Hedgefonds erlitten schwere Verluste.
 
 ## Unterschiedliche Quellenpositionen
 

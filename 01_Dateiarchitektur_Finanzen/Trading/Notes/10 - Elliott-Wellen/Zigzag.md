@@ -62,6 +62,13 @@ aktualisiert: 2026-11-29
 - Bei der Alternation ist eine der Wellen 2 und 4 ein Zigzag und die andere ein Flat.
 - Das Zigzag der Welle II alterniert mit dem Dreieck der Welle IV.
 - Jede Primary-Welle [2] in den Subwellen I, III und V ist ein Zigzag.
+- Zigzags sind ein dreiwelliges Korrekturmuster, gewöhnlich 5-3-5, bei dem Welle B kürzer ist als Welle A.
+- In den komplexesten Mustern kommen Doppel- und Dreifach-Zigzags vor, alle bleiben ein A-B-C.
+- Im Bullenmarkt ist die Gesamtrichtung des Zigzags tiefer, im Bärenmarkt höher.
+- Welle A im Zigzag ist eine Fünf-Wellen-Struktur, anders als die dreiwellige Welle A eines Flats.
+- Korrekturwellen stehen in Position 2 und 4, sind nie eine Fünf von 1 bis 5 und liegen vor der Fortsetzung der Motivwelle in Position 3 oder 5.
+- Die vierte Welle ist im Allgemeinen die komplexeste und enthält Zigzags, Flats und Dreiecke.
+- Abbildung 5.24 zeigt die Varianten nach Frost und Prechter, Elliott Wave Principle, Seiten 43 bis 47.
 
 ## Funktionsweise
 

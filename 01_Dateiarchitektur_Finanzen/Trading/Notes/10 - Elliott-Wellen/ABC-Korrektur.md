@@ -139,6 +139,13 @@ aktualisiert: 2026-11-29
 - Das Tief eines Expanded Flat wird geschätzt, indem die Länge von Welle A mit 1,618 multipliziert und vom orthodoxen Hoch abgezogen wird.
 - Beim Gold ergab die Länge der Welle [A] von 51 $ mal 1,618 den Betrag 82 $, und vom orthodoxen Hoch bei 180 $ das Ziel 98 $; das Tief lag bei 103,50 $.
 - Dieses Korrekturtief lag in der Zone der vorangehenden vierten Welle geringeren Grades.
+- Nach einem Fünf-Wellen-Muster nimmt die Elliott-Wellen-Theorie ein korrektives A-B-C-Muster an.
+- Korrekturwellen stehen in der zweiten und vierten Position und sind nie fünf Wellen von 1 bis 5.
+- Sie treten vor der Fortsetzung der Motivwelle in Position 3 oder 5 auf.
+- Die vierte Welle ist im Allgemeinen die komplexeste und enthält Zigzags, Flats und Dreiecke.
+- Die Motiv- oder Impulswelle besteht aus den Wellen 1, 3 und 5, die Korrekturwellen aus 2 und 4.
+- Zigzags sind ein dreiwelliges Korrekturmuster, gewöhnlich 5-3-5, bei dem Welle B kürzer ist als Welle A; Doppel- und Dreifach-Zigzags bleiben ein A-B-C.
+- Im Bullenmarkt läuft der Zigzag insgesamt tiefer, im Bärenmarkt höher.
 
 ## Funktionsweise
 

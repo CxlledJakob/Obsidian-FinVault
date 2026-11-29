@@ -187,9 +187,47 @@ aktualisiert: 2026-11-29
 - Penman zählt Value-Screening, Contrarian-Screening und Glamour-Screening neben Momentum-Screening zu den Screening-Verfahren und verweist auf die Fallstricke von Screens, die mit wenig Information auskommen.
 - In Blasenphasen waren Aktien mit hohem Kurs-Gewinn-Verhältnis, sogenannte Wachstumsaktien, lohnende Anlagen, weil die Begeisterung für Wachstum und der danach einsetzende Momentum-Handel die Kurse und die Verhältnisse weiter nach oben trieben.
 - Über alle Phasen wurden diese Wachstumserwartungen nicht eingelöst: Aktien mit hohem Kurs-Gewinn-Verhältnis haben niedrigere Renditen geliefert als Aktien mit niedrigem Verhältnis und niedrigere Renditen als breite Indizes.
+- Arbitrage beseitigt die überlegenen Durchschnittsrenditen von Aktien mit niedrigem Verhältnis von Marktwert zu Buchwert nicht. Wer Value-Aktien kauft und sie mit einem beliebigen anderen Portfolio hedgt, etwa einem Indexfonds oder Growth-Aktien, trägt das Risiko einer sich vertiefenden Fehlbewertung und das Risiko, dass Value wegen schlechter fundamentaler Nachrichten weiter underperformt.
+- Value-Aktien haben Growth-Aktien im Durchschnitt deutlich geschlagen, historisch aber nur in etwa zwei Dritteln der Zeit überlegene Renditen gezeigt, und ein risikoloses Arbitrageportfolio lässt sich daraus nicht bauen.
+- Solche riskante Arbitrage ist für spezialisierte Arbitrageure unattraktiv. Leichter zu erntende Gelegenheiten finden sie in Anleihe- und Devisenmärkten, wo Werte leichter zu bestimmen und schneller zu realisieren sind.
+- De Bondt und Thaler (1985) finden in US-Daten zurück bis 1933, dass Portfolios mit extrem schlechten Renditen über die vorigen drei Jahre Portfolios mit extrem hohen Renditen auch nach den üblichen Risikoanpassungen deutlich schlagen; Chopra, Lakonishok und Ritter (1992) bestätigen das.
+- Zarowin (1989) findet, dass Firmen mit einer Folge schlechter Gewinnrealisationen danach Firmen mit einer Folge guter Realisationen übertreffen.
+- Spätere Arbeiten stellen von vergangenen Renditen auf Bewertungen um: Marktwert zu Buchwert der Aktiva, De Bondt und Thaler (1987) sowie Fama und French (1992), Marktwert zu Cashflow, Lakonishok, Shleifer und Vishny (1994), und weitere Bilanzmaße.
+- Aktien mit sehr hoher Bewertung relativ zu Vermögen oder Gewinn, Growth- oder Glamour-Aktien, haben oft extrem hohes Gewinnwachstum über die vorigen Jahre und erzielen danach relativ niedrige risikoadjustierte Renditen; niedrig bewertete Value-Aktien erzielen relativ hohe.
+- Lakonishok et al. finden für US-Aktien 1968 bis 1990, bei mehreren Risikoanpassungen und Kontrolle der Größe, Spreads von 8 bis 10 Prozent pro Jahr zwischen den extremen Value- und Glamour-Dezilen, gemessen am Buch-zu-Markt-Verhältnis oder am Cashflow-Preis-Verhältnis.
+- Nach Buchwert zu Marktwert des Eigenkapitals beträgt die durchschnittliche Jahresrendite über fünf Jahre nach der Bildung 0,093 im Growth-Dezil und 0,198 im Value-Dezil; größenadjustiert −0,043 gegen 0,035. Nach Cashflow zu Preis 0,091 gegen 0,201 und größenadjustiert −0,049 gegen 0,039. Portfolios Ende April 1968 bis 1989, NYSE und AMEX.
+- Glamour-Portfolios haben lange Vorgeschichten hohen Gewinnwachstums, Value-Portfolios durchgehend schwaches Gewinnwachstum; die Preise extremer Vergangenheitsleistung sind zu extrem relativ zum späteren Ertrag.
+- Die Evidenz zu Value-Aktien wird auf Europa, Japan und Schwellenländer ausgedehnt, Fama und French (1998) sowie Haugen und Baker (1996).
+- Eine niedrige aggregierte Dividendenrendite oder ein niedriges aggregiertes Buch-zu-Markt-Verhältnis sagt über ähnliche Horizonte eine niedrige spätere Rendite voraus.
+- La Porta (1996) sortiert US-Aktien nach den langfristigen Gewinnwachstumsprognosen der Analysten: die höchsten Prognosen erzielen viel niedrigere künftige Renditen als die niedrigsten, und hohe Prognosen verdienen bei der späteren Gewinnmeldung im Mittel negative, niedrige Prognosen hohe Renditen. In einem effizienten Markt dürften optimistische Wachstumsprognosen nicht mit niedrigen Renditen einhergehen. Stichprobe der Abbildung 1982 bis 1991.
+- La Porta et al. (1997) finden direkte Überreaktion bei Glamour- und Value-Aktien, die mit Bilanzgrößen definiert sind: Glamour verdient an späteren Gewinnmeldungstagen negative Renditen, Value positive.
+- Über 1971 bis 1992, Dezile nach Buch- zu Marktwert, beträgt die Differenz der summierten Dreitages-Ankündigungsrenditen Value minus Glamour in den fünf Jahren nach der Bildung 0,04004, 0,03440, 0,02824, 0,01840 und 0,02008, mit t-Werten 5,65, 7,14, 5,12, 3,67 und 4,49.
+- Der Markt lernt bei der Meldung, dass die Bewertungen zu extrem waren. Eine Risikogeschichte mit rationalen Erwartungen würde im Mittel unüberraschende Gewinnmeldungen verlangen.
+- Fama (1998, S. 283): weil Tagesrenditen nahe null sind, hat das Modell der erwarteten Rendite wenig Einfluss auf die Schlüsse über anormale Renditen; die Eventstudien-Kritik hat deshalb wenig Biss.
+- Für die Überreaktion spricht erhebliche Evidenz gegen die fundamentale Risikodeutung, und direkte Evidenz für sie fehlt. Für die Unterreaktion ist keine Effizienzmarkterklärung vorgeschlagen worden.
+- In der Simulation beträgt die mittlere Renditedifferenz des höchsten gegen das niedrigste Gewinn-Preis-Dezil 0,0435; eine Risikoprämie scheidet aus, weil der repräsentative Anleger risikoneutral ist.
+- Dreman und Berry (1995): Glamour-Aktien haben bei guten Überraschungen kleine positive und bei schlechten große negative Event-Renditen, Value-Aktien das Umgekehrte.
+- Die Unterbewertung von Value-Aktien kann daher kommen, dass Anleger die einzelne Value-Aktie, deren bisherige Entwicklung schlecht war, als konkursnah, beängstigend und deshalb riskant ansehen, obwohl ein Portfolio aus Value-Aktien eine höhere Durchschnittsrendite erzielt.
+- Wachstumsaktien wie Microsoft und Coca-Cola können als großartig, prosperierend und sicher wahrgenommen werden, obwohl ein Portfolio solcher Aktien schlecht abschneidet.
+- Wahrgenommenes Risiko entsteht nicht aus schlechter Portfolio-Performance in schlechten Zeiten und sollte deshalb nicht mit überlegenen Renditen belohnt werden.
+- Beeinflusst diese Risikowahrnehmung die Nachfrage nach den Papieren, erzeugt sie genau die in den Daten beobachteten Renditen, auch wenn sie nichts mit dem fundamentalen Risiko des Portfolios zu tun hat.
+- Es gibt viele einzelne Jahre und sogar längere Zeiträume, in denen Growth-Aktien Value-Aktien geschlagen haben, obwohl Value im Durchschnitt mit deutlichem Abstand vorn liegt.
+- Verhaltenstheorien, nach denen hoch bewertete Firmen ineffizient überbewertet sind, sagten vorher, dass ihre späteren Gewinnmeldungen die Anleger im Durchschnitt enttäuschen, und mehrere Studien in Kapitel 5 haben diese Vorhersage bestätigt.
+- Das Kurs-Gewinn-Verhältnis des S&P 500 lag zum Jahresende 1998 bei etwa 32, gegenüber einem Nachkriegsdurchschnitt von etwa 15, sodass große US-Aktien damals ungefähr doppelt so teuer waren wie historisch (Siegel 1998).
+- Campbell und Shiller (1998) berichten, dass die von extremen Marktbewertungen implizierten Gewinnwachstumsraten in der US-Geschichte nie eingetreten sind und dass sich die Kurse nach unten anpassen, nicht die Gewinne nach oben.
+- Die professionelle Geldverwaltung segmentiert sich auf speziellere Benchmarks wie Value- oder Wachstumsaktien, um Können innerhalb eines Stils besser zu messen und um den S&P 500 nicht nachbilden zu müssen.
+- Rücken institutionelle Investoren mit dieser Segmentierung vom Index ab, bremst das seine relative Überbewertung.
+- Merken die Anleger, dass die Gewinne fallen oder nicht mehr so schnell steigen wie in fast zwei Jahrzehnten, können sie es sich anders überlegen, Aktien mit dem 30- oder 40-Fachen der Gewinne zu bewerten, doch das kann sehr lange dauern.
+- Börsengänge von 1975 bis 1992 bleiben über fünf Jahre hinter dem S&P 500 zurück, nicht aber hinter Benchmarks gleicher Größe und gleichen Markt-zu-Buchwerts, und kleine Wachstumsfirmen sind in diesem Zeitraum relativ zum S&P 500 ebenfalls schlechte Anlagen (Brav und Gompers 1997).
+- Die Erklärung, Anleger erwarteten von kleinen Wachstumsfirmen und Neuemissionen niedrige Renditen, weil diese Papiere besonders gute Absicherungen gegen Risiko seien, überfordert die Glaubwürdigkeit.
+- Diese Erklärung läuft in die vielen Probleme, Größe und das Markt-zu-Buchwert-Verhältnis als Stellvertreter für fundamentales Risiko zu behandeln.
+- Wahrscheinlicher sind kleine Wachstumsfirmen und Neuemissionen im Durchschnitt überteuert.
 
 ## Funktionsweise
 
+- Anleger können kurze Historien schnellen Gewinnwachstums zu weit fortschreiben und glamouröse Unternehmen überbewerten, ohne zu erkennen, dass Bäume statistisch nicht in den Himmel wachsen; die Überreaktion senkt die künftigen Renditen, sobald das Wachstum ausbleibt und die Preise sich an plausiblere Bewertungen anpassen.
+- Hohe Markt-zu-Buchwert-Verhältnisse können übertriebenen Optimismus über die künftige Profitabilität aus einer Überreaktion auf vergangene gute Nachrichten spiegeln.
+- Anleger können kurze Historien schnellen Gewinnwachstums zu weit fortschreiben und glamouröse Firmen überbewerten; die Überreaktion senkt die künftigen Renditen, wenn das Wachstum ausbleibt und die Preise sich an plausiblere Bewertungen anpassen.
 
 ## Voraussetzungen
 
@@ -209,12 +247,20 @@ aktualisiert: 2026-11-29
 
 - PRF, der PowerShares FTSE RAFI US 1000 auf die 1.000 größten fundamental gereihten Firmen, und IWS, der iShares Russell Mid-Cap Value, liefen seit Ende 2005 sehr ähnlich, wobei IWS leicht vorn lag.
 - Die jährliche Kostenquote beträgt 0,25 Prozent bei IWS und 0,39 Prozent bei PRF.
+- Ende 1998 lag das Verhältnis des Marktwerts des S&P 500 zu den aggregierten Unternehmensgewinnen bei etwa 32, gegenüber einem Nachkriegsdurchschnitt von 15.
 
 ## Unterschiedliche Quellenpositionen
 
 - Die Behavioral Finance erklärt die Profitabilität von Strategien auf öffentlichen Fundamental- und Technikdaten aus kognitiven Verzerrungen und Illusionen der Anleger und stellt dafür prüfbare Hypothesen auf.
 - Als ironisch wird festgehalten, dass sowohl der irrige Glaube an die Gültigkeit subjektiver Technischer Analyse als auch die tatsächliche Profitabilität mancher Formen objektiver Technischer Analyse aus kognitiven Schwächen entstehen können.
 - Research Affiliates führt einen großen Teil der eigenen Indexperformance auf die Value-Prämie zurück, während Israel und Moskowitz sie bei den großen, institutionell handelbaren Aktien in den meisten Teilzeiträumen nicht finden.
+- Hohe Markt-zu-Buchwert-Portfolios scheinen ein höheres Marktrisiko zu haben als niedrige und schneiden in extremen Abwärtsmärkten und in Rezessionen besonders schlecht ab (Lakonishok et al. 1994).
+- Fama und French vermuten, niedrige Größe und niedriges Markt-zu-Buchwert-Verhältnis seien Stellvertreter für Distress-Risiko; direkte Evidenz fehlt, und es ist nicht ersichtlich, warum diese Größen wichtiger sein sollen als das Marktrisiko selbst.
+- Fama und French (1993, 1996) erklären den Befund als höheres Risiko hoher Buch-zu-Markt- und kleiner Aktien, definieren Glamour als weniger und Value als mehr riskant und bestreiten damit eine risikoadjustiert überlegene Rendite; das sei die Kritik von Fama (1970) an Effizienztests, weil Value-Gewinne nur deshalb nicht überlegen seien, weil Value definitionsgemäß riskanter ist.
+- Das von einem hohen Buch-zu-Markt-Verhältnis vertretene Risiko nennen sie Distress-Risiko; direkte Evidenz für diese Vermutung lag noch nicht vor.
+- Die gemeinsame Bewegung ähnlicher Größe oder ähnlichen Buch-zu-Markt-Verhältnisses werten sie als systematisches fundamentales Risiko; weil Noise-Trader-Risiko ebenfalls systematisch ist, unterscheidet diese gemeinsame Bewegung die Deutungen nicht.
+- Die rationale Deutung verlangt, dass Anleger in Glamour-Aktien die niedrigen Durchschnittsrenditen erwarten, weil das Risikoprofil attraktiv ist. Die Evidenz spricht dagegen: die Anleger sind, wenn überhaupt, zu optimistisch über Glamour-Aktien.
+- Lakonishok et al. (1994) zeigen ein systematisches Muster von Erwartungsfehlern: die in den Multiplikatoren enthaltenen Wachstumserwartungen hängen übermäßig am vergangenen Wachstum, obwohl künftige Wachstumsraten stationärer sind und viel näher beieinander liegen, als die Anleger für Glamour- und Value-Firmen erwarten.
 
 ## Eigene Erkenntnisse
 

@@ -57,6 +57,15 @@ aktualisiert: 2026-11-29
 - In anderen Wissensbranchen, etwa bei Medikamenten, ergibt Standardisierung wenig Sinn, weil die Nachfrager vielfältige Lösungen für ihre Bedürfnisse brauchen.
 - In der Online-Brokerage heißt der Marktanteil Share of Voice; Kunden bleiben in der Regel bei ihrem Broker, sodass die Gewinnung und der Markenaufbau als Treiber des späteren Erfolgs gelten.
 - Anfang 2000 gab es etwa 140 Online-Broker, der Wettbewerb war scharf, und die Branche brauchte nach dieser Einschätzung Konsolidierung, um die Kapazitätsfülle abzubauen.
+- Die OPEC stellt mehr als 35 Prozent der Weltölförderung und mehr als 70 Prozent der Weltölreserven. In der Tabelle vom Dezember 2012 sind es 1.211,9 von 1.668,9 Milliarden Barrel, also 73 Prozent.
+- Saudi-Arabien hat 34 Prozent der OPEC-Produktionskapazität und 45 Prozent der freien OPEC-Kapazität. Die Reserven in der Tabelle sind 265,9 Milliarden Barrel, 16 Prozent der OPEC-Reserven; Saudi Aramco hält rund ein Sechstel der Weltreserven.
+- Venezuela hält in der OPEC-Tabelle mit 297,6 Milliarden Barrel den höchsten Reservewert, 18 Prozent der OPEC-Reserven. Mit eingeschlossenem Orinoco-Gürtel hat PDVSA die größten Reserven der Welt, 298 Milliarden Barrel.
+- Bei den Exporten 2012 stellte der Nahe Osten 35,6 Prozent und die ehemalige Sowjetunion 15,5 Prozent. Bei den Importen stellte Europa 22,6 Prozent, die USA 19,1 Prozent und Japan 8,6 Prozent. Die USA verbrauchen fast 19 Millionen Barrel am Tag und sind der größte Verbraucher, China der zweite.
+- Die USA und Russland stellen zusammen 38 Prozent der Welterdgasförderung. 2012 waren es in den USA 681 Milliarden Kubikmeter oder 20,3 Prozent und in Russland 592 oder 17,6 Prozent. Gazprom kontrolliert den Großteil der russischen Förderung.
+- Russland, Iran, Turkmenistan und Katar haben mehr als die Hälfte der nachgewiesenen Welterdgasreserven. In den USA kommen Louisiana, New Mexico, Oklahoma, Texas, Wyoming und der Golf von Mexiko auf mehr als 70 Prozent der Förderung.
+- Viele Schätzungen sehen Schiefergas bis 2020 bei 50 Prozent des US-Erdgasangebots.
+- Die Straße von Hormuz hatte 2011 einen Durchfluss von 17 Millionen Barrel täglich, etwa 20 Prozent des weltweit gehandelten Öls und 35 Prozent des seewärtigen Öls. Mehr als 85 Prozent dieses Öls gehen nach Asien. Die Straße von Malakka liefert 14 Millionen Barrel täglich.
+- Von den zehn größten Ölproduzenten sind fünf OPEC-Mitglieder. Die USA sind der größte Importeur mit 19 Prozent der Importe, Saudi-Arabien der größte Produzent und zweitgrößte Exporteur, Russland der zweitgrößte Produzent und größte Exporteur.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Stress Test
@@ -23,6 +23,10 @@ aktualisiert: 2026-11-05
 
 - Hat das Modell im Backtest frühere Stressphasen überstanden, gibt es nach der Erfahrung des Autors keinen Grund, den Hebel vor einer kommenden Krise zu senken.
 - Besser ist ein von Anfang an konservativerer Hebel in guten Zeiten als eine Senkung in schlechten, weil die unbekannten Unbekannten schaden und das Modell vor ihnen nicht abgeschaltet werden kann.
+- Ein Stresstest soll über das VaR hinausgehen und die möglichen Worst-Case-Szenarien finden. Der Text nennt zwei brauchbare Wege.
+- Der erste Weg backtestet den eigenen Gewinn und Verlust über die letzten 500 Handelstage. Bei etwa 252 Handelstagen im Jahr sind das rund zwei Jahre.
+- Die Tage werden vom besten zum schlechtesten sortiert. Angesehen werden der Durchschnitt der fünf schlechtesten Tage, also das schlechteste eine Prozent aller Tage, und der schlechteste Tag. Diese Zahl liegt über dem VaR.
+- So wird sichtbar, was in Bewegungen von drei Standardabweichungen oder in Tail-Ereignissen verloren werden kann.
 
 ## Funktionsweise
 
@@ -39,9 +43,14 @@ aktualisiert: 2026-11-05
 
 ## Risiken und Grenzen
 
+- In langen Phasen niedriger Volatilität ist noch mehr Vorsicht nötig. Waren die letzten 500 Handelstage vergleichsweise zahm, zeigen selbst die fünf schlechtesten Tage und der schlechteste Tag nicht, wie viel verloren werden kann.
+- Dann wird der Gewinn und Verlust des Portfolios an extremen Tagen angesehen, etwa am Crash im Oktober 1987, am Japan-Erdbeben 2011 und an der Herabstufung der USA. So werden Minen sichtbar, die im VaR oder im Stresstest einer ruhigen Phase fehlen.
 
 ## Beispiele
 
+- Tabelle 2.1 nennt als Stresstage den 6. Oktober 1973, Beginn des Jom-Kippur-Kriegs und der Ölkrise 1973, den 19. Oktober 1987, Black Monday, den 2. August 1990, Beginn des Golfkriegs, den 22. Dezember 1994, Peso-Krise und Aufgabe des Zielbandes, den 2. Juli 1997, Asienkrise und Abwertung des thailändischen Baht, und den 17. August 1998, russischer Default und Abwertung des Rubel.
+- Weitere Tage derselben Tabelle sind der 23. September 1998, LTCM, der 23. Dezember 2001, Argentinien fällt auf 132 Milliarden Dollar aus, der 19. März 2003, Einmarsch in den Irak, der 29. September 2006, Kollaps von Amaranth, und der 17. März 2008, JPMorgan Chase bietet 2 Dollar für Bear Stearns.
+- Die Tabelle nennt außerdem den 15. September 2008, Lehman-Pleite, den 6. Mai 2010, Flash Crash, den 11. März 2011, Japan-Erdbeben, den 18. März 2011, koordinierter G7-Verkauf des Yen, und den 5. August 2011, S&P stuft die Bonität der USA herab.
 
 ## Unterschiedliche Quellenpositionen
 

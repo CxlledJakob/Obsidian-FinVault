@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Trade Journal
@@ -40,12 +40,20 @@ aktualisiert: 2026-10-30
 - Ein sehr kurzfristiger Day- oder Swingtrader braucht oft nur einen Chart mit Notizen, gedruckt beim abgeschlossenen Trade; die Software soll Notizen auf dem Chart oder eine Notizfunktion haben.
 - Es gibt Programme nur für die Trade-Aufzeichnung; ein Chartausdruck mit Notizen kann genügen, ein detaillierteres Programm ist zulässig.
 - Ein kurzfristiger Trader prüft mindestens einmal pro Woche, ein Swing- oder Positionstrader gegebenenfalls nur einmal im Monat umfassend.
+- Statt Stärken und Schwächen zu raten, führt man einen detaillierten Blotter aller Trades oder Relative-Value-Trades. Er macht die Performance im Nachhinein auf mehreren Wegen auswertbar.
+- Wichtige Felder sind Strategie, Produktgruppe, Dauer und Überzeugung.
+- Die vier Produktgruppen sind Devisen, Festzins, Aktien und Rohstoffe. Strategien können Relative Value, direktional oder taktisch sein oder ein Thema tragen wie Hedge oder Tail Trade.
+- Die Dauer ist die beabsichtigte Haltedauer: 0 bis 2 Monate, 2 bis 6 Monate oder 6 Monate und mehr, kurz, mittel und lang.
+- Die Überzeugung läuft von 0, keine, bis 10, die höchste.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Das Journal wird zur Referenz für künftige Trades und schult Objektivität, weil Muster über profitable und verlierende Trades sichtbar werden.
+- Gegen den Availability Bias wird das Journal mit der ursprünglichen These konsultiert, der Ausgang früherer Trades verfolgt und gefragt, ob die These noch trägt oder wesentliche Information übersehen wird.
+- Journal, Devil’s Advocate, Recherche der Gegenseite und ausgewogene Fragen sind die genannten Mittel gegen Confirmation Bias, Availability Bias und Anchoring Bias.
 
 ## Regeln und Kriterien
 
@@ -55,12 +63,21 @@ aktualisiert: 2026-10-30
 - Vor jedem Trade wurde die Begründung aus der technischen Analyse notiert.
 - Jeder Trade beruhte auf einer objektiv falsifizierbaren Prognose, einem vorher festgelegten Punkt der Gegenentwicklung, an dem der Trade als falsch gilt; die Manager verlangten das.
 - Das Journal wurde täglich über die mehr als fünf Handelsjahre geführt, und nach jedem abgeschlossenen Trade folgte eine Nachbetrachtung.
+- Alle Trades werden in einem Journal oder Spreadsheet festgehalten, zusammen mit These, Überzeugungsgrad und Ergebnis. Das ist eine der besten Arten, den Prozess konsistent zu halten.
+- Gegen den Bestätigungsfehler werden die Gründe notiert und die einzelnen Punkte mit Plus und Minus markiert, um zu sehen, ob die Fakten zur bestehenden Meinung verbogen werden.
+- Auch das Chance-Risiko-Vorgehen verlangt, die Einstiegsgründe zu loggen. Fällt die ursprüngliche These, darf der Trade geschlossen werden, aber das Log ist keine Ausrede für einen frühen Ausstieg.
+- An jedem Handelstag wird jeder Trade so objektiv wie möglich bewertet.
+- Wer viel Volumen handelt, nimmt mehr Felder auf. Man will wissen, woher der Ertrag kommt, wo Geld verloren wird und wie man besser wird.
+- Verdient man auf Überzeugung 5 bis 6 und verliert auf 8 bis 10, kann das ein Bestätigungsfehler sein. Verliert man stetig auf niedriger Überzeugung, bleibt man bei Ideen mit hoher Überzeugung.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Tabelle 2.2 ist ein Muster, den Gewinn und Verlust nach Assetklasse, Haltedauer und Sharpe Ratio zu zerlegen.
+- Der Text vergleicht das mit dem 3-mal-3-Feld eines Schlagmanns in den Baseball-Playoffs: Die schwachen und starken Zonen werden studiert, nicht geraten.
+- Sun Tzu wird zitiert, jede Schlacht werde gewonnen, bevor sie geschlagen wird. Die eigenen Stärken und Schwächen zu kennen ist der Unterschied zwischen Geld verdienen und Geld verlieren.
 
 ## Unterschiedliche Quellenpositionen
 

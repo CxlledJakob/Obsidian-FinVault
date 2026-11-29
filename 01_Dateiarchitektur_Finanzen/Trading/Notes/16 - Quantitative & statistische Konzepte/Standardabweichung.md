@@ -180,6 +180,7 @@ aktualisiert: 2026-11-29
 - Die Normalverteilung ist eine Menge von Ausgängen, die allein durch Mittelwert und Standardabweichung gekennzeichnet ist. Betriebliche Renditeverteilungen müssen diese Form nicht haben.
 - Operating Leverage und Asset-Turnover-Risiko können die Chance großer und sehr schlechter Renditen zugleich erzeugen. Die Standardabweichung der Rendite erfasst dann nicht alle Aspekte des Risikos.
 - In der Analystenumfrage von 1985 ist die Gewinnvariabilität die vergangene Standardabweichung des Kurs-Gewinn-Verhältnisses. Ihre Korrelation mit dem wahrgenommenen Risiko beträgt 0,48.
+- Die Recovery Rates ausgefallener Staatsanleihen im Moody's-Datensatz 1983 bis 2006 haben ein Mittel von 55 Prozent und eine Standardabweichung von 24 Prozent. Das widerlegt die übliche Annahme einer Recovery von 40 Prozent nicht.
 
 ## Funktionsweise
 
@@ -229,6 +230,11 @@ aktualisiert: 2026-11-29
 - Ein Fisher-transformierter Indikator wird in Standardabweichungen geplottet: −1 entspricht minus einer Standardabweichung mit 32 Prozent Chance auf tiefere Preise, −2 nur 8 Prozent, −3 nur 2 Prozent.
 - Ein auf 0,999 begrenzter Fisher-Input entspricht einem Output in der Größenordnung von drei Standardabweichungen.
 - Beim fisherisierten adaptiven RSI werden die Niveaus plus und minus zwei Standardabweichungen im Display gezeigt; der Verstärkungsfaktor wurde so gewählt, dass der Indikator die Zwei-Sigma-Punkte selten überschreitet.
+- Im Turtle-Rahmen ist N die Volatilität einer Bewegung von einer Standardabweichung.
+- Nur die Verlustseite gezählt, liegt die Wahrscheinlichkeit, an einem Tag bei 1N ausgestoppt zu werden, bei etwa 16 Prozent, einmal alle 6,25 Tage.
+- Bei zwei Standardabweichungen, 2N, sind es rund 2 Prozent, 2,3 von 100 Tagen oder einmal alle 43,5 Tage.
+- Abbildung 2.1 zeigt eine Normalverteilung von minus 3 Sigma bis plus 3 Sigma und die Wahrscheinlichkeit von 2N.
+- Der Verlust jenseits des VaR soll zeigen, was in Bewegungen von drei Standardabweichungen verloren werden kann. Dafür werden im 500-Tage-Backtest der Durchschnitt der fünf schlechtesten Tage und der schlechteste Tag angesehen.
 
 ## Regeln und Kriterien
 
@@ -244,6 +250,7 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- Die Sharpe Ratio teilt durch die Standardabweichung des Portfolios und unterstellt eine Normalverteilung. Das nennt der Text ihr größtes Problem.
 
 ## Beispiele
 
@@ -322,6 +329,10 @@ aktualisiert: 2026-11-29
 - Die Abbildungen zeigen die Standardabweichung der Long-Short-Renditen und die Standardabweichung der Long-only-Überschussrenditen der Länderstrategien.
 - Monatliches Risiko der PE-Länderkörbe: teuer 4,4, mittel 4,4, billig 4,6, Markt 4,0.
 - Monatliches Risiko der Momentum-Länderkörbe: hoch 4,9, mittel 4,0, niedrig 4,6, Markt 4,2.
+- In der Query zu den QE-Ankündigungen der Bank of England hat der FTSE 100 am Tag eine Standardabweichung von 220 Basispunkten um eine mittlere Rendite von 30 Basispunkten. Innerhalb einer Standardabweichung werden minus 190 bis plus 250 Basispunkte erwartet.
+- Gold in Pfund hat am selben Tag 80 Basispunkte im Mittel und 140 Basispunkte Standardabweichung. Die genannte Ein-Standardabweichungs-Spanne ist minus 60 bis plus 220 Basispunkte.
+- Die Stichprobe umfasst sechs Beobachtungen. Die kleine Stichprobe kostet Genauigkeit und kann trotzdem nützlich sein.
+- Gilts in dieser Query sind in Basispunkten der Änderung notiert, nicht in Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

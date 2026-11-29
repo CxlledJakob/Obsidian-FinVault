@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Preisfindung
@@ -48,6 +48,14 @@ aktualisiert: 2026-10-30
 - Der fairste Preis der Session ist der am längsten akzeptierte Preis. Wenig Einfluss längerer Timeframes hält ihn nahe der Mitte, aggressivere andere Timeframes schieben ihn nach oben oder unten.
 - Ein Ausbruch in den letzten Perioden wird erst am nächsten Tag auf Folge und Überzeugung geprüft.
 - Wo der Markt relativ zu einem Spike des Vortags eröffnet und wo er danach Value aufbaut, zeigt die zugrunde liegende Richtungsüberzeugung.
+- Benchmark-Rohöle sind die liquidesten und börsengehandelten Sorten. Ein Macro-Trader kann nicht jede der vielen Sorten einzeln handeln. Die Benchmarks sind West Texas Intermediate und Brent.
+- WTI ist die Benchmark für US-Rohöl, light und sweet und eine höhere Sorte als Brent. Weil die Qualität hoch ist, wird es am häufigsten zu Benzin verarbeitet. Die Lieferung geht nach Cushing in Oklahoma, dem US-Hub. Weil die USA so viel Öl nachfragen, deckt WTI vor allem die Inlandsnachfrage und wird nicht vor allem exportiert. Der Frontkontrakt ist CL1, ein Kontrakt sind 1.000 Barrel, bei 100 Dollar je Barrel also 100.000 Dollar Nominal. Die Optionen sind sehr liquide.
+- Der ETF USO folgt dem Preis des WTI-Kontrakts. Er unterliegt Contango und den Futures-Rolls, deshalb entspricht die Rendite je nach Haltedauer und Gebühren nicht der des Futures.
+- Brent stammt ursprünglich aus mehreren Feldern der Nordsee und bepreist mehr als die Hälfte des international gehandelten Rohöls. Es ist light und sweet, aber nicht ganz so hochwertig wie WTI, und lässt sich zu Heizöl und Benzin verarbeiten. Die Erschöpfung wird kaum gelöst, weil wenig neue Reserven gefunden wurden. Der Frontkontrakt ist CO1 an der ICE, 1.000 Barrel, lieferbar nach Sullom Voe. Brent reagiert am stärksten auf seewärtige Angebotsschocks wie Piraterie oder Spannungen im Nahen Osten.
+- Obwohl Brent eine etwas geringere Sorte ist als WTI, hat es in den letzten Jahren mit Aufschlag gehandelt. Die Nordsee ist erschöpft, Brent ist das marginale Fass auf dem Weg aus dem Nahen Osten nach China und Indien, die Cushing-Pipelines stauen Angebot und drücken WTI, und Brent reagiert am kurzen Ende stärker auf Spannungen etwa im Iran oder in Libyen.
+- Erdgas notiert in US-Dollar je Million British thermal units. Ein Btu ist die Wärmemenge, die nötig ist, um ein Pfund Wasser um ein Grad Fahrenheit zu erwärmen. Das physische Volumen wird in Mcf gemessen, tausend Kubikfuß, grob gleich einem MMBtu.
+- Benzin und Heizöl notieren in Cent je Gallone, Rohöl in Dollar je Barrel. Ein Barrel sind 42 Gallonen, deshalb wird der Crack Spread von Cent und Gallonen auf Dollar und Barrel umgerechnet. Am 1. Juni 2012 ergab das beim 3:2:1 einen theoretischen Crack von 27,95 Dollar je Barrel.
+- Die USA sind in fünf Petroleum Administration for Defense Districts geteilt. Für den Rohölpreis und den Crack zählen PADD II und PADD III, weil dort die meisten US-Raffinerien sitzen. Die Heizölnachfrage kommt vor allem aus PADD I und ist für den Heizölpreis entscheidend.
 
 ## Funktionsweise
 

@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/25 - Unternehmenskennzahlen/25 - Unternehmenskennzahlen|25 - Unternehmenskennzahlen]]"
 weitere_hauptthemen: []
 unterthema: "Bewertung"
@@ -10,19 +10,25 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Free-Cashflow-Rendite
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Zu den Value-Metriken eines Aktienindex gehören Kurs-Buchwert, Kurs-Gewinn-Verhältnis und die Price/Free-Cashflow-Yield; getrennt berechnet und dann kombiniert ergeben sie ein relatives Value-Maß.
+- In der Value-Komponente ist der Kurs zum Free Cashflow ein Basisfaktor mit eigenem Gewicht, neben KGV und Kurs-Buchwert; die gewichtete Summe der Faktoren ist die Value-Strategie.
+- Tabelle 6.1 führt bei Aktien unter Value FCF/Price auf, neben Book/Price und Sales/Price.
+- Zeigt die Value-Strategie allein ein sehr attraktives Ergebnis, geht das Modell auf dieser Strategie long.
+- Die Free-Cashflow-Rendite ist der Kehrwert des Kurs-Free-Cashflow-Verhältnisses und ist umso attraktiver, je höher sie liegt.
+- Das Kurs-Free-Cashflow-Verhältnis misst die Rendite, die Anleger auf die gehaltenen Anteile erhalten. Je niedriger es ist, desto billiger gelten Aktie oder Index. Viele Value-Anleger nach Graham und Dodd nutzen es als einen der obersten Screens.
+- Der Free Cashflow ist in der einfachsten Rechnung der Cashflow aus dem Betrieb minus die Investitionsausgaben, also das, was nach dem Erhalt oder Ausbau der Anlagen übrig bleibt.
+- Die historische Bloomberg-Rechnung unterschätzt die Investitionsausgaben, sodass die Free-Cashflow-Rendite wahrscheinlich überzeichnet ist. Der Free Cashflow je Aktie beruht auf den letzten zwölf Monaten, Abbildung 8.10, historische Free-Cashflow-Rendite des S&P 500, Bloomberg.
 
 ## Funktionsweise
 

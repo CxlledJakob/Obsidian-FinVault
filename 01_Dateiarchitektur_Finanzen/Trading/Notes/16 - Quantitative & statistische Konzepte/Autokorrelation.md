@@ -203,6 +203,13 @@ aktualisiert: 2026-11-29
 - Es gibt eine signifikante positive Autokovarianz zwischen der künftigen Überschussrendite eines Wertpapiers und seiner vergangenen Überschussrendite.
 - Zur Korrektur von Autokorrelation und Heteroskedastizität gibt es robuste Verfahren nach Newey und West (1987).
 - Finanzmärkte können autokorrelierte, voneinander abhängige Renditeverteilungen haben.
+- Cutler, Poterba und Summers (1991) untersuchen Autokorrelationen der Überschussrenditen von Aktien-, Anleihe- und Devisenindizes 1960 bis 1988 und finden über Horizonte von einem Monat bis einem Jahr überwiegend positive, oft statistisch signifikante Autokorrelationen.
+- Die durchschnittliche Einmonats-Autokorrelation der Aktien-Überschussrenditen liegt weltweit bei etwa 0,1 und in den USA ebenfalls bei etwa 0,1; bei Anleihe-Überschussrenditen liegt sie weltweit bei etwa 0,2 und in den USA bei etwa null.
+- Über Horizonte von drei bis fünf Jahren ist die Autokorrelation der Aktienrenditen in vielen Märkten relativ schwach negativ; frühe Belege geben Fama und French (1988), Poterba und Summers (1988) sowie Cutler et al. (1991).
+- Jegadeesh und Titman (1993) finden im Querschnitt US-amerikanischer Aktien zuverlässig positive Autokorrelation der Renditen über einen Sechsmonatshorizont und deuten das Momentum als Unterreaktion und langsame Einpreisung von Information.
+- Positive Autokorrelationen der Renditen über relativ kurze Horizonte können die langsame Aufnahme von Nachrichten in die Aktienkurse abbilden.
+- Bernard und Thomas (1990) messen 1974 bis 1986 an 2.626 Firmen die Autokorrelation der Gewinnänderung gegenüber demselben Quartal des Vorjahres: etwa 0,34 bei einem Quartal Lag, 0,19 bei zwei, 0,06 bei drei und −0,24 bei vier Quartalen.
+- Lehmann (1990) belegt Autokorrelationen der Renditen auf sehr kurzen Horizonten wie einem Tag; Shleifer hält sie für ein Verhaltensmodell nicht für wesentlich, weil sie sich über die Mikrostruktur, insbesondere das Pendeln der notierten Kurse zwischen Geld und Brief, erklären lassen.
 
 ## Funktionsweise
 

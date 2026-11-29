@@ -101,9 +101,20 @@ aktualisiert: 2026-11-29
 - Bei dauerhaft negativer operativer Rendite und beschränkter Haftung ist der Verlust auf 100 Prozent der Investition begrenzt. Der negative Wert entspricht dem eingesetzten Nettobetriebsvermögen.
 - Die Webseite des Kapitels vertieft extreme Renditen, Tail Risk und die Frage, wie Downside-Risiko mit Upside-Potenzial belohnt wird.
 - Eine Anpassungsoption ist die Fähigkeit, das Geschäft nach einem schlechten Ausgang zu ändern, etwa durch Liquidation oder Wechsel in andere Produkte. Eine Wachstumsoption ist die Fähigkeit, Vermögen und Gewinne auszuweiten, wenn eine Chance entsteht.
+- Tail Risks gehören zu den unterliegenden Risikofaktoren, zusammen mit Handelskosten, und werden vor dem Summieren von Value, Trend, Carry und Fundamentals berücksichtigt, neben Illiquidität, Wachstum und Inflation.
+- Risikoprämien-Strategien sind großen Drawdowns ausgesetzt.
+- Seit diese Strategien beliebter und voller geworden sind, ist wahrscheinlich größeres Tail Risk vorhanden, das Backtests nicht erfassen.
+- Komponenten systematisierter Modelle haben Risikoprämien eingebettet.
+- Währungs-Carry ähnelt short Volatilität und long Risikoassets und läuft in Abverkäufen schlecht: minus 11 Prozent im Oktober 1987, minus 12 Prozent im Oktober 1998 nach Russland-Default und LTCM, minus 11 Prozent im Oktober 2008.
+- Crashes lassen sich nicht vorhersagen, und in der Krise schadet Illiquidität zusätzlich, weil Bid-Offers sich weiten und das Volumen fällt.
+- Der Kollaps von LTCM zeigt die Grenzen quantitativen Investierens.
+- Der Verkauf von Aktienvolatilität auf lange Sicht ist ein bekanntes Beispiel einer Risikoprämie und trägt dieses Tail Risk.
+- Der Kauf von CDS-Schutz auf 10.000.000 Dollar Nominal kostet bei einem Spread von 100 Basispunkten 100.000 Dollar im Jahr und hat ein fast unbegrenztes Aufwärtspotenzial bis zu 10.000.000 Dollar. Dieser asymmetrische Payoff ist der Kern von Nassim Talebs Black-Swan-Strategie.
 
 ## Funktionsweise
 
+- Der Verlust jenseits des VaR, gelesen am Durchschnitt der fünf schlechtesten Tage und am schlechtesten Tag eines Backtests über 500 Handelstage, soll zeigen, was in Bewegungen von drei Standardabweichungen oder in Tail-Ereignissen verloren werden kann. Diese Zahl liegt über dem VaR.
+- Fünfhundert Handelstage sind bei etwa 252 Handelstagen im Jahr rund zwei Jahre. Die fünf schlechtesten Tage sind das schlechteste eine Prozent aller Tage.
 
 ## Voraussetzungen
 
@@ -118,6 +129,8 @@ aktualisiert: 2026-11-29
 ## Risiken und Grenzen
 
 - Ohne Berücksichtigung des Extremalindex, also der Clusterbildung extremer Renditen, wird der VaR tendenziell unterschätzt.
+- In langen Phasen niedriger Volatilität können die letzten 500 Tage zu zahm sein. Dann zeigen selbst der schlechteste Tag und der Durchschnitt der fünf schlechtesten nicht, wie groß der Tail-Verlust werden kann.
+- Dafür wird der Gewinn und Verlust an extremen historischen Tagen angesehen, etwa am Crash im Oktober 1987, am Japan-Erdbeben 2011 und an der Herabstufung der USA.
 
 ## Beispiele
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-11-29
 ---
 
 # Widerstand
@@ -79,6 +79,15 @@ aktualisiert: 2026-11-01
 - Intraday-Breakout-Einstiege können an verschiedenen Widerstandsniveaus erfolgen.
 - Diese Niveaus können täglich von Banken oder Brokern gemeldet sein oder runde Zahlen nahe dem aktuellen Preis.
 - Viele Stop-Orders liegen auf oder nahe dem Widerstand, und ihr Auslösen treibt den Preis weiter in Bruchrichtung.
+- Auf ein Widerstandsniveau folgt typischerweise Verkaufsdruck.
+- Unterstützung und Widerstand spielen in Trends eine Schlüsselrolle.
+- Werden Unterstützung oder Widerstand gebrochen, kehren sie die Rollen um; eine gebrochene Unterstützungslinie kann das neue Widerstandsniveau werden.
+- Ein Widerstandsniveau wird typischerweise von Verkaufsdruck gefolgt.
+- Triple Tops haben eine Widerstandslinie, sind selten und entsprechen dem Three-Mountain-Top im Kerzenchart.
+- In einem Abwärtstrend bilden aufeinanderfolgend tiefere Hochs eine Trendlinie, die eine Umkehr signalisieren kann.
+- Werden Unterstützung oder Widerstand gebrochen, kehren sie die Rollen um.
+- Im aufsteigenden Dreieck ist die obere Linie horizontal, im absteigenden Dreieck fällt sie.
+- Beim klassischen Schulter-Kopf-Schulter ist die Nackenlinie zunächst Unterstützung und wird nach dem Bruch von etwa 3 Prozent und der Rückrally zur Verkaufszone, bevor der Kurs um den Abstand von Kopf zu Nackenlinie fällt.
 
 ## Funktionsweise
 

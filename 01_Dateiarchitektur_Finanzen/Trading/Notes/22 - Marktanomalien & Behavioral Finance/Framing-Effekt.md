@@ -67,6 +67,7 @@ aktualisiert: 2026-11-29
 
 ## Beispiele
 
+- Bei der Wahl zwischen Aktien und Anleihen legen Anleger mehr Vermögen in Aktien, wenn sie eine eindrucksvolle Historie langfristiger Aktienrenditen gegenüber Anleihen sehen, als wenn sie nur die volatilen kurzfristigen Aktienrenditen sehen (Benartzi und Thaler 1995).
 
 ## Unterschiedliche Quellenpositionen
 

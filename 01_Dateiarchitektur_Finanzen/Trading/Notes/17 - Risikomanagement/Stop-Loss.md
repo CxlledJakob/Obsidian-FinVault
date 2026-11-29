@@ -22,6 +22,8 @@ aktualisiert: 2026-11-29
 - Der Stop-Loss ist die negative Schwelle, bei deren Erreichen die offene Gelegenheit mit Verlust geschlossen wird.
 - Der Stop-Loss ist die Bedingung, eine Position mit Verlust zu schließen.
 - Der Stop-Loss dieses Kapitels ist der erste schützende Stop. Er steht immer genau an dem Preis, der das Setup ungültig macht.
+- Ein Stop-Loss ist ein vorab festgelegter Preis, zu dem ein Long verkauft oder ein Short mit Verlust zurückgekauft wird.
+- Sein Zweck ist eine festgelegte Verlustgrenze für den einzelnen Trade.
 
 ## Kernaussagen
 
@@ -100,6 +102,7 @@ aktualisiert: 2026-11-29
 - Anders als ein tatsächlicher Stop-Loss hat absolutes Momentum einen eingebauten Wiedereinstieg, sobald der Trend wieder positiv wird.
 - Absolutes Momentum reagiert nicht auf kurze Korrekturen wie die vom Oktober 1987, die oft überverkaufte Lagen und schnelle Erholungen erzeugen.
 - An den Gipfeln 1981, 1989, 2000 und 2007 stieg es nicht exakt aus, begrenzte aber den Rückschlag der aufgelaufenen Gewinne und verließ den Markt früh im jeweiligen Bärenmarkt.
+- Technische Analyse im Prozess hilft, Verzerrungen zu vermeiden und objektive Gewinnmitnahme-Niveaus und Stop-Losses zu setzen, die die eigenen Chance-Risiko-Ziele treffen.
 
 ## Funktionsweise
 
@@ -131,6 +134,7 @@ aktualisiert: 2026-11-29
 - Weil Devisen von Sonntag 17:00 Uhr ET bis Freitag 17:00 Uhr ET nahezu durchgehend gehandelt werden, lassen sich Stop-Losses dort sinnvoll einsetzen.
 - Stop-Losses mildern zusammen mit der Erfahrung aus schwarzen Schwänen und mit Constant Proportion Portfolio Insurance die Anwendung der Kelly-Formel im Risikomanagement.
 - Ehlers entwickelt die Strategie ohne Stop-Loss, untersucht danach die Maximum Adverse Excursions und fügt eine Stop-Regel ein, die nur die maximalen Verluste begrenzt, ohne die Gewinntrades stark zu stören.
+- Techniker schätzen Stops, weil sie signalisieren, wann ein- und wann ausgestiegen wird.
 
 ## Regeln und Kriterien
 
@@ -197,6 +201,10 @@ aktualisiert: 2026-11-29
 - Stop-Loss-Techniken sollten nur dazu dienen, große Verluste zu begrenzen.
 - Ehlers' Regel setzt den Stop als Prozentsatz des Einstiegspreises: Long wird am nächsten Open verkauft, wenn Close < (1 − PctLoss/100) · EntryPrice; Short wird am nächsten Open eingedeckt, wenn Close > (1 + PctLoss/100) · EntryPrice.
 - PctLoss kann je Symbol unterschiedlich gesetzt werden; für die meisten Aktien funktionieren 2 bis 5 Prozent, bei Futures sollte der Wert wegen des Hebels etwas kleiner sein.
+- Der Stop soll vor dem Trade feststehen, damit kein Bias hineinkommt.
+- Einen Stop zu setzen ist selbst eine Form von Anchoring Bias. Passende Positionsgröße und historische Volatilität mildern das und machen den Stop quantifizierbar.
+- Als Abstand empfiehlt der Text 2N statt 1N, damit man etwa einmal alle 43,5 Tage statt einmal alle 6,25 Tage ausgestoppt wird.
+- Viele erfolgreiche diskretionäre Macro-Trader nutzen Stop-Orders, weil Menschen, anders als ein systematischer Fonds, die Disziplin brauchen, Verluste zu nehmen.
 
 ## Risiken und Grenzen
 
@@ -217,6 +225,8 @@ aktualisiert: 2026-11-29
 - Der seltene Verlust fällt oft beim maximalen Hebel nach einer ungebrochenen Erfolgsserie und ist dann sehr schmerzhaft oder katastrophal, weil die hohe Stetigkeit zuvor zu Überkonfidenz geführt hat (Dever, 2011).
 - Ist der Stop-Loss fest eingebaut und integraler Teil der Strategie, zerstört er nach Ehlers' Erfahrung ihre Robustheit.
 - Für den Ausstieg aus Verlusttrades bei antizipierten Swing-Trades hält Ehlers einen Stop-Loss nicht für wirksam, weil er so eng gesetzt werden müsste, dass man aus Trades herausgeworfen wird, die am Ende profitabel geworden wären.
+- Stops sind dem Gap Risk ausgesetzt und können das Abwärtsrisiko trotzdem begrenzen.
+- Für größere Geldmanager und Hedgefonds können mentale Stops passender sein, damit Banken oder Händler nicht auf den Orders sitzen und in einer Weise handeln, die einem schadet.
 
 ## Beispiele
 

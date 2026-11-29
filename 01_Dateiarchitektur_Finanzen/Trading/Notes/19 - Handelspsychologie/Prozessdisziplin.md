@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Prozessdisziplin
@@ -92,9 +92,17 @@ aktualisiert: 2026-11-05
 - Ein Anlageprozess, der sagt, welche Aktien long zu gehen sind, sagt vermutlich auch, welche short zu gehen sind. Die Long-only-Beschränkung ist zu brechen, wenn die Short-Kosten unter dem zusätzlichen Prozent aus dem Short der sechs ertragsschwächsten Länder liegen.
 - Die Zukunft des Fondsmanagements ist teils rückwärtsgewandt, mit der Rückkehr zu Balanced Funds und weiten Mandaten, und teils umwälzend, mit dem Ende des passiven Investierens und der Benchmark. Das Ziel werden absolute Renditen sein.
 - Ein Value-Bias liefert eher eine vernünftige Sicherheitsmarge als der Versuch, den Stil zu rotieren. Stilrotation ist ohne perfekte Voraussicht, die allen Anlegern fehlt, nicht oft profitabel.
+- Ein strenger Handelsprozess, der das Risiko vollständig erfasst, ist entscheidend für den langfristigen Erfolg, ob diskretionär, systematisch oder hochfrequent.
+- Die größten Trader nutzten verschiedene Strategien. Gemeinsam war ein strenger Prozess und die Fähigkeit, Verluste zu nehmen und sich zu erholen.
+- Kein Prozess ist vollkommen. Jeder Trader sucht den Prozess, der ihm am besten liegt, und der Prozess soll sich weiterentwickeln, so wie Menschen sich ändern.
+- Es gibt keine richtige oder falsche Strategie. Man wählt die passende und hält den Prozess konsistent.
 
 ## Funktionsweise
 
+- Der größte Vorteil systematischer und hochfrequenter Strategien ist, dass Emotion und Psychologie wegfallen, sobald Systeme und Algorithmen stehen.
+- Diskretionäres Macro braucht einen strengen Prozess, damit menschliche Impulse so weit wie möglich vermieden werden.
+- Bauchgefühl im diskretionären Handel ist eine Gabe. Objektive Verfahrensindikatoren stützen sich aber weit stärker auf den Prozess als auf den Instinkt.
+- Ein System wichtiger Indikatoren kann die Disziplin geben, beim Prozess zu bleiben. Hundert Trader würden auf die Frage, wie sie Indikatoren bauen, vielleicht hundert Antworten geben. Das Bauen ist kein wissenschaftlicher Prozess.
 
 ## Voraussetzungen
 
@@ -164,12 +172,23 @@ aktualisiert: 2026-11-05
 - Eine Kombination beider Strategien ist wahrscheinlich optimal. Wer die Geltung eines Arguments wirklich prüfen will, meidet Ablenkung: Bildschirme aus, Telefon weitergeleitet, Lärmquellen abgeschnitten, auch Kollegen ignorieren. Droht Ablenkung, wartet man, bis Zeit und Aufwand da sind, oder man folgt der Ausschlussstrategie.
 - Beim Prüfen der Gültigkeit eines Arguments ist Ablenkung abzuschneiden: Bildschirme aus, Telefon umleiten, Lärmquellen weg. Ist Ablenkung wahrscheinlich, wird gewartet, bis Zeit und Aufwand da sind, oder es wird einer Ausschlussstrategie gefolgt.
 - Eine Kombination der Strategien ist voraussichtlich optimal. Die Strategie des Nicht-Glaubens leidet unter Überlastung, Druck und Zeitdruck.
+- Der Prozess soll sich immer weiter verbessern, weil die Handelswelt sich ständig ändert und kein System und keine Person vollkommen ist.
+- Die eigene Performance unvoreingenommen und numerisch auszuwerten treibt die Verbesserung. Verdienen manche Strategien und andere nicht, ist statistisch wahrscheinlich, dass der Prozess besser werden kann.
+- Eine der besten Arten, den Prozess konsistent zu halten, ist alle Trades mit These, Überzeugungsgrad und Ergebnis in einem Journal oder Spreadsheet zu loggen.
+- Ziele werden vor dem Trade gesetzt, damit irrationale Entscheidungen den Prozess nicht verschieben. Nach dem Einstieg bleibt man bei der Hypothese.
+- Fällt die ursprüngliche These, kann der Trade geschlossen werden. Das darf keine Ausrede sein, einen Trade früh vom Tisch zu nehmen.
+- Vorgegebene Regeln auf der Gewinn- und auf der Verlustseite sollen intelligentes Risiko anreizen. Viele Trader empfinden sie als gestutzte Flügel.
+- Wer auf das Jahr im Minus das Risiko kürzt, nimmt die Moral Hazard weg, willkürlich zu zocken. Der Text nennt das Punting.
+- Jedes neue Jahr startet bei 0 Prozent Rendite, auch nach einem starken Vorjahr.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Techniker können ohne Charttechnik nicht leben, weil sie ihnen die Disziplin gibt, wann ein- und ausgestiegen wird. Viele andere sind gegenüber der technischen Analyse skeptisch.
+- Wer die 2s/10s-Zinskurve systematisch handelt, muss Flattener und Steepener anpassen, wenn in vielen Ländern eine Zero Lower Bound gilt und die Zweijährige nicht mehr so reagiert wie früher. Weiter außen auf der Kurve ist dann voraussichtlich wirksamer.
+- Louis Bacon, Stanley Druckenmiller, Bruce Kovner, Colm O’Shea und Julian Robertson wurden als diskretionäre Macro-Trader bekannt, die in Bullen- und in Bärenmärkten mit diszipliniertem Vorgehen, strengem Prozess und analytischer Einsicht verdienten.
 
 ## Unterschiedliche Quellenpositionen
 

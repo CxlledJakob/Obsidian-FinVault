@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Volatilitätsregime
@@ -67,12 +67,15 @@ aktualisiert: 2026-11-05
 
 ## Risiken und Grenzen
 
+- In langen Phasen niedriger Volatilität soll der Trader noch vorsichtiger sein. Wirken die letzten 500 Handelstage zahm, rund zwei Jahre bei etwa 252 Handelstagen im Jahr, unterschätzt der Blick auf die schlechtesten Tage den möglichen Verlust.
+- Dann werden extreme historische Tage herangezogen, etwa der Oktober 1987, das Japan-Erdbeben 2011 und die Herabstufung der USA, weil diese Verluste im gewöhnlichen VaR und im Stresstest der ruhigen Phase fehlen können.
 
 ## Beispiele
 
 - Die Posterior-Mittel lauten in Zustand 1 α10 = 2,070, α11 = 0,844 und α12 = 0,033, in Zustand 2 α20 = 2,740, α21 = 0,869 und α22 = 0,068.
 - Die Differenzen der Posterior-Mittel sind α20 − α10 = 0,670 bei Standardfehler 1,608, α21 − α11 = 0,026 bei 0,050 und α22 − α12 = −0,064 bei 0,043.
 - Für die monatlichen S&P-500-Logrenditen von 1962 bis 2004 liegen die geschätzten Volatilitätsreihen des stochastischen Volatilitätsmodells mit und ohne Leverage-Effekt sehr nah beieinander.
+- Im August 2011 fiel der Aktienmarkt stark, Risk-on-Assets liefen schlecht und der Dollar begann zu steigen. Die Volatilität war sehr hakelig und schwer zu lesen, am Aktienmarkt, im Devisenmarkt und am Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

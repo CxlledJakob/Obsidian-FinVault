@@ -95,6 +95,18 @@ aktualisiert: 2026-11-29
 - Absolute Momentum kann den erwarteten Drawdown von Kernportfolios senken.
 - 12-Monats-Absolute-Momentum kann den Einsatz riskanterer Assets oder von Hebel tragfähiger machen, indem es den erwarteten Drawdown kappt.
 - Nimmt man den MSCI World ex-U.S. statt des ACWI ex-U.S. und lässt damit Schwellenländer weg, beträgt der maximale Drawdown −22,72, bei einer durchschnittlichen Jahresrendite von 17,0, einer Standardabweichung von 12,54 und einer Sharpe Ratio von 0,84.
+- CTAs und andere Trendfolgestrategien laufen über Zeiträume von mehreren Jahren sehr gut und sind deshalb großen Drawdowns von Hoch zu Tief ausgesetzt.
+- Pensionsfonds, Staatsfonds und Stiftungen schätzen am systematischen Macro einen computergesteuerten Prozess mit vorhersagbaren Drawdowns.
+- Ein Drawdown wird hier gemessen vom Peak der Rendite, oder von der High-Water-Mark, bis zum nächsten Tief.
+- Systematische Strategien werden streng gebacktestet, um die Performance zu optimieren, die Sharpe Ratio zu maximieren und die Drawdowns zu minimieren.
+- Beim Gewichten von Value, Trend, Carry und Fundamentals sind die maximalen Drawdowns zu beobachten.
+- Die Faktoren sollen ex ante die höchste Sharpe und den niedrigsten Drawdown liefern.
+- Währungs-Carry läuft in Marktverkäufen schlecht und unterliegt großen Drawdowns.
+- Große FX-Carry-Drawdowns sind Oktober 1987 mit minus 11 Prozent beim Aktiencrash, Oktober 1998 mit minus 12 Prozent nach Russland-Default und LTCM, und Oktober 2008 mit minus 11 Prozent, als praktisch alle Märkte crashten.
+- Die Quellen dieser Carry-Drawdowns sind der UBS FX Carry Index, der Deutsche Bank FX Carry Basket, der JP Morgan Global FX Carry Index und Bloomberg.
+- Der Nachteil von Risikoprämien-Strategien sind große Drawdowns, und seit sie voller geworden sind, wahrscheinlich größeres Tail Risk, das Backtests verpassen.
+- Ein Risk-Parity-Portfolio auf eine feste Volatilität zu zielen kann Drawdowns in turbulenten Zeiten potenziell senken.
+- Backtests zeigen, dass Ausweitung über Aktien und Festzins, dynamische Positionsverschiebung und feste Volatilität Drawdowns minimieren können.
 
 ## Funktionsweise
 
@@ -113,6 +125,9 @@ aktualisiert: 2026-11-29
 
 ## Anwendung im Trading
 
+- Im Backtest einer erfolgreichen Strategie soll der maximale Drawdown bekannt sein, um den maximal möglichen Verlust zu bestimmen.
+- CTAs mit Trendfolge verdienen über die Zeit und sind großen Drawdowns ausgesetzt. Mögliche Drawdowns aus Vergangenheitsdaten zu projizieren ist sehr nützlich.
+- Für diskretionäre Trader kann ein festes Drawdown-Limit sinnvoll sein. Bei 5 Prozent schließen sie alle Positionen und nehmen als Teil des Prozesses eine Auszeit.
 
 ## Regeln und Kriterien
 

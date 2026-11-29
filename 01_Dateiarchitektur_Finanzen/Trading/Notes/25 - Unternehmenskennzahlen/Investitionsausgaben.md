@@ -191,6 +191,8 @@ aktualisiert: 2026-11-29
 - Mitunter werden prognostizierte Ausgaben in den Nennern dieser Kennzahlen verwendet.
 - Die erste Liquiditätsflusskennzahl, die Cashflow-Ratio, setzt den operativen Cashflow ins Verhältnis zu den kurzfristigen Verbindlichkeiten und betrifft nicht die Investitionsausgaben.
 - Der Index führt Capital expenditures auf Seite 115, Maintenance capital expenditure auf Seite 128 und Cash flow to capital expenditures auf Seite 685.
+- Investitionsausgaben sind die Auszahlungen, um die Anlagenbasis zu erhalten oder zu vergrößern. In der einfachsten Rechnung ist der Free Cashflow der Cashflow aus dem Betrieb minus diese Investitionsausgaben.
+- Die historische Bloomberg-Rechnung unterschätzt die Investitionsausgaben. Dadurch ist die Free-Cashflow-Rendite wahrscheinlich überzeichnet. Der Free Cashflow je Aktie wird auf den letzten zwölf Monaten gerechnet, Abbildung 8.10.
 
 ## Funktionsweise
 

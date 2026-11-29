@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/15 - Intermarket-Analyse/15 - Intermarket-Analyse|15 - Intermarket-Analyse]]"
 weitere_hauptthemen: []
 unterthema: "Risikoindikatoren"
@@ -10,19 +10,22 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Dollarindex
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Der US-Dollar-Index ist der relative Wert eines Korbs ausländischer Währungen gegen den Dollar und misst die Stärke des US-Dollars an einem Tag oder über eine Periode.
+- Der Euro macht mehr als die Hälfte des Index aus. Die Gewichte laut Bloomberg: Euro 57,6 Prozent, Yen 13,6 Prozent, britisches Pfund 11,9 Prozent, kanadischer Dollar 9,1 Prozent, schwedische Krone 4,2 Prozent, Schweizer Franken 3,6 Prozent.
+- Der Korb wurde nur einmal geändert, 1999 bei der Einführung des Euro.
+- Der Index wird als Future DX und als ETF UUP gehandelt. DX gehört zu den Währungsfutures an der CME, neben EC (Euro), BP (Pfund), JY (Yen), SF (Schweizer Franken) und PE (mexikanischer Peso).
+- Die liquidesten und meistgehandelten Währungsfutures laufen vierteljährlich aus, im März (H), Juni (M), September (U) und Dezember (Z).
 
 ## Funktionsweise
 

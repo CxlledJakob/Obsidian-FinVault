@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/15 - Intermarket-Analyse/15 - Intermarket-Analyse|15 - Intermarket-Analyse]]"
 weitere_hauptthemen: []
 unterthema: "Cross-Asset-Beziehungen"
@@ -10,19 +10,21 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Öl-Inflations-Beziehung
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Die Nachwirkung der Ölkrise von 1973 ließ das Vereinigte Königreich noch Jahre nach der Krise Phasen zweistelliger Inflation durchlaufen.
+- Die Bank of England führt ihre zuletzt deutlich über dem Ziel von 2 Prozent liegende Inflation auf hohe Energiepreise und Mehrwertsteuererhöhungen zurück. Die Inflation hat sich abgeschwächt.
+- Die Fed steuert den Kern-PCE ohne Nahrung und Energie, weil diese Komponenten kurzfristig volatiler sind, und will mittelfristige Entscheidungen nicht an Änderungen des Ölpreises binden.
+- Ein Angebotsschock hebt die Güterpreise, wenn die Inputkosten steigen, darunter Rohstoffe oder Löhne.
 
 ## Funktionsweise
 

@@ -98,6 +98,12 @@ aktualisiert: 2026-11-29
 - Dividenden können ein Signal für die künftige Volatilität der Cashflows sein: Aufnahmen oder Erhöhungen gehen tendenziell einem Rückgang der Cashflow-Volatilität voraus, Kürzungen kündigen häufig höhere Volatilität an.
 - Änderungen der Volatilität können die Kapitalkosten und damit den Aktienkurs beeinflussen; die akademisch dokumentierten Dividendensignale sind aber selten stark genug, um eine Erwartungsrevision auszulösen, die groß genug zum Handeln ist.
 - Änderungen der Dividende hängen positiv mit der künftigen Profitabilität zusammen, was sinnvoll ist, wenn der Vorstand die Dividende als Quasi-Vertrag behandelt und sie nur bei Zuversicht in die künftigen Cashflows zusagt; die Evidenz für dieses Signal ist gemischt.
+- Commodities sind die volatilste der vier Produktgruppen. Ohne die grundlegenden Treiber zu verstehen, kann man kurzfristig Geld verdienen; über die lange Frist ist das schädlich.
+- Commodities haben eine höhere Volatilität als Devisen, Aktien und Festzins, und ihre Renditen waren höher. Relativ gesehen ist die Sharpe Ratio attraktiv, und vor der Finanzkrise 2008 bestand eine negative Korrelation.
+- Von 1970 bis 2006 betrugen die annualisierten monatlichen stetigen Renditen und ihre Volatilität beim S&P GSCI 10,89 und 18,50, bei Aktien 10,39 und 15,20, bei Anleihen 8,42 und 10,34 und bei Cash 5,82 und 0,82.
+- Spezialisierte Arbitrageure meiden unter Umständen extrem volatile Märkte. Diese bieten manchmal bessere Arbitragegelegenheiten, aber auch eine höhere Chance extremer adverser Ereignisse, deren Kosten für die Arbitrageure enorm sein können.
+- Volatilität schreckt Arbitrage deshalb ab, selbst wenn sie mit erheblichen Gelegenheiten einhergeht. Arbitrageure wählen eher relativ ruhige Märkte.
+- Diversifikation mildert dieses Problem nur begrenzt, wenn das Wissen spezialisiert ist. Zudem können die Korrelationen zwischen den Assetklassen, die Arbitrageure interessieren, in Krisen scharf steigen und den Schutz weiter schwächen.
 
 ## Funktionsweise
 

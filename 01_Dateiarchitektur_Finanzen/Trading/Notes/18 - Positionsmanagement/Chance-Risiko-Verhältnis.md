@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Chance-Risiko-Verhältnis
@@ -76,6 +76,14 @@ aktualisiert: 2026-11-05
 - Im Münzwurfspiel von Bechara et al. (2005) steht einem möglichen Verlust von 1 Dollar ein möglicher Gewinn von 2,50 Dollar gegenüber; der erwartete Auszahlungsbetrag der Wette ist 1,25 Dollar gegen 1 Dollar bei Verzicht, und wer in allen 20 Runden investiert, hat nur 13 Prozent Chance, unter den gehaltenen 20 Dollar zu landen.
 - Jeder Wurf ist unabhängig, der vorherige Ausgang dürfte die nächste Entscheidung also nicht ändern. Nach einem Verlust investieren normale Spieler trotzdem nur in 46,9 Prozent der Folgerunden; in der gemeinsamen Darstellung mit Shiv et al. sind es 41 Prozent bei den Normalen und 37 Prozent bei den Patientenkontrollen.
 - Ist Risiko belohnt, führen geringere myopische Verlustaversion und geringere Risikoaversion zu höheren Erträgen. Wird das Spiel so geändert, dass Risikonehmen ein schlechtes Ergebnis ist, schneiden Furchtläsionspatienten und Süchtige schlechter ab als Normale.
+- Nach menschlichem Fehler und Transaktionskosten kann man nur hoffen, bei etwa der Hälfte der Trades richtig zu liegen. Bei manchen der besten Trader sind es eher 40 Prozent.
+- Chance-Risiko setzt die Basispunkte im Risiko ins Verhältnis zur geschätzten Belohnung. Als Basis gilt mindestens 1:3, Risiko zu Ertrag, und wenn möglich mehr.
+- Das Risiko wird mit der auf 2N volatilitätsangepassten Position gerechnet.
+- Wer 25 Basispunkte riskiert, soll vor dem Trade mindestens 75 Basispunkte Ertrag erwarten.
+- Technische Analyse gibt vielen Händlern die Disziplin, wann sie in einen Trade einsteigen und wie sie ein passendes Chance-Risiko-Verhältnis suchen.
+- Weil ein Großteil der technischen Analyse Charts nutzt, um mögliche Preisbewegungen zu messen, zwingt sie Makro-Trader, nur Trades mit dem passenden Chance-Risiko-Gleichgewicht aufzusetzen.
+- Technische Analyse im Prozess hilft, Verzerrungen zu vermeiden und objektive Gewinnmitnahmen und Stop-Losses zu setzen, die die eigenen Chance-Risiko-Ziele treffen.
+- Der Kauf von CDS-Schutz hat ein attraktives Chance-Risiko-Profil. Auf 10.000.000 Dollar Nominal bei 100 Basispunkten Spread zahlt der Anleger 100.000 Dollar im Jahr und hat ein fast unbegrenztes Aufwärtspotenzial bis zum Nominal von 10.000.000 Dollar. Das ist ein asymmetrischer Payoff und der Kern von Nassim Talebs Black-Swan-Strategie.
 
 ## Funktionsweise
 
@@ -163,6 +171,11 @@ aktualisiert: 2026-11-05
 - Das Risiko je Einheit ist der Abstand zwischen Einstiegspreis und erstem Schutzstop, auch Kapitalbindung genannt.
 - Die Belohnung ist immer nur eine beste Schätzung der wahrscheinlichen Mindestbewegung, die der Markt machen dürfte.
 - Risiko im engeren Sinn ist die Wahrscheinlichkeit, dass ein Ereignis eintritt; im Handelsgebrauch ist meist der Geldbetrag gemeint, der gegen die Anfangsposition verloren werden kann.
+- Das Verhältnis wird geprüft, bevor der Trade liegt und Emotionen stören. Die Ziele werden vor der Ausführung gesetzt.
+- Nach dem Einstieg bleibt der Trader bei der Hypothese und muss den Zwischenweg aushalten, im Text „suffer the pain of the gain“.
+- Ohne Beachtung des Chance-Risiko-Verhältnisses werden über die Zeit Verlustwetten gemacht, weil nach Kosten, menschlichem Fehler und anderen Risiken die Trefferchance unter 50 Prozent liegt.
+- Mit mindestens 1:3 lassen sich Verlierer früh schneiden und Gewinner laufen. Fehlt die Disziplin, verkaufen die meisten Gewinner zu früh und reiten Verlierer zu lange.
+- Die Einstiegsgründe gehören ins Journal. Fällt die ursprüngliche These, kann der Trade vom Tisch, aber das ist keine Ausrede für einen frühen Ausstieg.
 
 ## Risiken und Grenzen
 
@@ -206,6 +219,11 @@ aktualisiert: 2026-11-05
 - Beim EUR/USD wäre das Chance-Risiko-Verhältnis eines Tages-Tr-1BH mit dem sehr weiten Stop des weiten Range-Tags vom 17. August zumindest für die kurzfristige Unit nicht gut, weil eine bloße Korrektur nur etwa 1,3657 erreichen sollte. Die Ausführung geht deshalb auf 60 Minuten.
 - OIH: Einstieg 136,93, Stop 132,00, anfängliches Kapitalrisiko 4,93, und genau dieser Betrag wurde als Verlust beider Units realisiert, weil der Schutzstop nicht angepasst wurde.
 - EUR/USD: erster Versuch 21 Pips Verlust, zweiter Versuch 18 Pips Risiko, kurzfristige Unit 156 Pips, langfristige Unit 561 Pips. Einen kleinen Gewinn zu früh zu sichern, wenn ein großer Gewinn wahrscheinlich ist, widerspricht dem Ziel.
+- Steht der Trade erst 50 Basispunkte im Plus und läuft dann auf 25 Basispunkte Gewinn zurück, muss dieser Rücklauf ausgehalten werden.
+- Bei 40 Prozent richtigen Trades mit plus 75 Basispunkten und 60 Prozent falschen mit minus 25 Basispunkten ist der Erwartungswert plus 15 Basispunkte, gerechnet als 40 Prozent mal 75 plus 60 Prozent mal minus 25.
+- Die Fehlbewertung von Royal Dutch gegen Shell von etwa 30 Prozent im September 1980 brauchte rund vier Jahre, um zu verschwinden, und warf für das Tragen des Noise-Trader-Risikos etwa 7 Prozent pro Jahr ab; diese 7 Prozent sind ex post aus einer Periode, in der die Lücke sich schloss, sie hätte sich ausweiten und einen Verlust bringen können.
+- Hebel hätte die Durchschnittsrendite heben können, dann mussten aber die Kosten des Hebels und das Risiko einer ungünstigen Liquidation bei weiterer Ausweitung eingerechnet werden; ex ante war der Trade bei 30 Prozent Fehlbewertung und fundamental identischen Papieren vielleicht nicht besonders attraktiv.
+- Wer Mitte 1983 die relativ billige Royal Dutch bei 10 Prozent Abschlag kaufte und die entsprechende Zahl Shell leerverkaufte, sah den Abschlag sechs Monate später auf nahezu 25 Prozent steigen.
 
 ## Unterschiedliche Quellenpositionen
 

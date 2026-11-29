@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-11-29
 ---
 
 # Post-Earnings-Announcement Drift
@@ -19,6 +19,7 @@ aktualisiert: 2026-11-01
 ## Kurzdefinition
 
 - Post-Earnings-Announcement Drift ist das Anhalten der Kursbewegung nach einer Gewinnmeldung in derselben Richtung.
+- Unterreaktion auf eine Nachricht Z_t, gut oder schlecht, bedeutet E(r_{t+1} | Z_t = G) > E(r_{t+1} | Z_t = B): nach der ersten Kursreaktion ist die durchschnittliche Folgerendite nach guten Nachrichten höher als nach schlechten, der Effekt verteilt sich über die Zeit.
 
 ## Kernaussagen
 
@@ -39,9 +40,30 @@ aktualisiert: 2026-11-01
 - Ein rein technisches Modell derselben Art zieht aus Fusionen und Übernahmen eine APR von etwa 3 Prozent.
 - Hafez fand entgegen der üblichen Annahme, dass der Kurs des Übernahmeziels nach der ersten Ankündigung stärker fällt als der des Käufers.
 - Die Meldungszeiten für etwa ein Jahr lassen sich für ein durch allsyms gegebenes Universum von earnings.com holen; prevDate und todayDate stehen im Format yyyymmdd, und nur Meldungen nach dem vorigen Schluss und vor der heutigen Eröffnung werden als Auslöser gesetzt.
+- Ist die Nachricht gut, läuft der Kurs nach der ersten positiven Reaktion weiter nach oben; ist sie schlecht, weiter nach unten. Die aktuelle Nachricht sagt auch spätere Renditen voraus, wenn sie schon veraltet ist.
+- Handel nach der Bekanntgabe kann Gewinne erzielen und verletzt die halbstrenge Markteffizienz. In diesem Kapitel sind die Nachrichten Gewinnmeldungen; Unterreaktion auf andere Nachrichten wird zusätzlich besprochen.
+- Ein naives Maß der Gewinnüberraschung ist das standardisierte unerwartete Ergebnis: Quartalsgewinn minus dem Gewinn desselben Quartals ein Jahr zuvor, skaliert mit der Standardabweichung der Unternehmensgewinne.
+- Bernard (1992) wertet 84.792 Gewinnmeldungen US-Firmen von 1974 bis 1986 aus. Aktien mit positiver Überraschung haben schon vor der Meldung relativ hohe Renditen, und sie verdienen am Meldungstag positive Renditen, wenn ein Teil der Nachricht in den Kurs geht.
+- Zusätzlich verdienen Aktien mit höherer Gewinnüberraschung auch nach der Meldung und nach der tatsächlichen Portfoliobildung höhere Renditen: über die 60 Handelstage nach der Bildung liegt das Dezil mit dem höchsten standardisierten unerwarteten Ergebnis kumuliert und risikoadjustiert 4,2 Prozent über dem Dezil mit dem niedrigsten.
+- Veraltete Information, das standardisierte unerwartete Ergebnis oder die vergangene Ankündigungsrendite, hat Vorhersagekraft für künftige risikoadjustierte Renditen; Information über Gewinne geht nur langsam in die Kurse ein.
+- Bernard und Thomas (1990) finden 1974 bis 1986 bei 2.626 Firmen Autokorrelationen der Quartalsgewinnänderung gegenüber dem Vorjahresquartal von etwa 0,34, 0,19, 0,06 und −0,24 bei einem bis vier Quartalen Lag.
+- Bernard vermutet, die Teilnehmer erkennten die positiven Autokorrelationen der Gewinnänderungen nicht und glaubten, die Gewinne folgten einem Random Walk; dieser Glaube verursache die Unterreaktion.
+- Das Modell erzeugt Unterreaktion verwandt, aber anders: die Gewinne folgen einem Random Walk, die Anleger nehmen typischerweise an, sie seien mean-reverting. Gemeinsam ist, dass die Anleger die Gewinne gewöhnlich für stationärer halten, als sie sind.
+- Bei Chan et al. (1996) hat das Verliererdezil der Sechsmonatsrendite im Mittel negative Gewinnüberraschungen vor und nach der Portfoliobildung; Momentum und der Drift nach Gewinnmeldungen werden als dieselbe Unterreaktion gelesen.
+- Die Simulation setzt eine Periode ungefähr einem Jahr gleich und erhält für einen einzelnen Gewinnschock eine Renditedifferenz von 0,0391 zugunsten des positiven Schocks, in der Konstruktion analog zu Bernard und Thomas (1989); nach zwei gleichgerichteten Schocks beträgt sie noch 0,0131.
+- Die Sortierung nach der Überraschung relativ zur Anlegerprognose statt nach der rohen Gewinnänderung ergibt sehr ähnliche Differenzen.
+- Dreman und Berry (1995): Glamour-Aktien erzielen bei positiven Gewinnüberraschungen kleine positive und bei negativen große negative Event-Renditen; bei Value-Aktien ist es umgekehrt. Das entspricht der Modellmechanik nach einer Serie gleichgerichteter Schocks.
+- La Porta et al. (1997) finden über 1971 bis 1992, dass Glamour-Aktien an späteren Gewinnmeldungstagen negative und Value-Aktien positive Renditen verdienen; die Differenz bleibt über fünf Jahre nach der Bildung signifikant. Der Markt lernt bei der Meldung, dass die Bewertung zu extrem war.
+- Michaely, Thaler und Womack (1995): nach einer Dividendensenkung fallen die Kurse weiter. Das passt zur Unterreaktion, widerspricht aber möglicherweise dem vollen Modell, weil Senkungen meist auf eine Serie schlechter Gewinne folgen und dann eher Überreaktion erzeugen würden.
+- Ikenberry, Rankine und Stice (1996): nach der positiven Reaktion auf einen Aktiensplit folgt über mehrere Jahre ein erheblicher Drift in dieselbe Richtung, obwohl dem Split oft ein langer Kursanstieg vorausging.
+- Das Modell sagt Überreaktion voraus, wenn die neue Zahl Teil einer langen Serie ähnlicher Gewinn- oder Umsatzzahlen ist, und kann ein isoliertes Ereignis anderen Typs, das kurz danach kommt, untergewichten.
 
 ## Funktionsweise
 
+- Konservatismus nach Edwards: Personen ändern die Meinung in die richtige Richtung, aber zu wenig; zwei bis fünf Beobachtungen leisten ungefähr so viel wie eine Beobachtung beim rationalen Bayesianer, und die Unteranpassung ist stärker, wenn die neue Evidenz objektiv nützlicher ist.
+- Auf eine Gewinnmeldung übertragen verwerfen die Anleger den vollen Informationsgehalt, vielleicht weil sie einen großen vorübergehenden Anteil vermuten, bleiben teilweise bei der alten Gewinnschätzung und passen die Bewertung nur teilweise an.
+- Unterreaktion tritt im Modell auf, solange im Mittel mehr Gewicht auf dem mean-reverting Modell 1 liegt: die durchschnittliche realisierte Rendite nach einem positiven Gewinnschock ist dann größer als nach einem negativen.
+- Dieselbe konservative Anpassung kann die Information einer Dividendenkürzung oder eines Aktienrückkaufs untergewichten.
 
 ## Voraussetzungen
 
@@ -59,6 +81,11 @@ aktualisiert: 2026-11-01
 
 - Die Division durch 30 enthält einen gewissen Look-ahead-Bias, den der Text für nicht schwerwiegend hält, weil die Höchstzahl der Meldungen pro Tag recht vorhersehbar ist.
 - Weitere Ereignisse mit möglichem Drift sind Earnings Guidance, Analystenratings und Empfehlungsänderungen, Same-Store-Sales sowie Airline Load Factors; Hafez (2011) untersucht sie umfassend.
+- Michaely, Thaler und Womack (1995) finden, dass die Kurse nach der Ankündigung einer Dividendensenkung weiter fallen. Das passt zur Unterreaktion auf die neue Information, aber Dividendensenkungen folgen meist einer Serie schlechter Gewinnnachrichten; hat diese Serie die Anleger schon in das trendende Regime versetzt, würde eine weitere schlechte Nachricht im Modell eher eine Überreaktion erzeugen.
+- Ikenberry, Rankine und Stice (1996): die positive Kursreaktion auf einen Aktiensplit wird von einem erheblichen Drift in dieselbe Richtung über die nächsten Jahre gefolgt, obwohl dem Split oft ein anhaltender Kursanstieg vorausging, der eine später umzukehrende Überreaktion nahelegt.
+- Das Modell sagt Überreaktion voraus, wenn die neue Information Teil einer langen Serie ähnlicher Zahlen wie Gewinne oder Umsätze ist. Eine isolierte Nachricht anderen Typs, Dividendensenkung, Insiderverkauf oder Erstemission, muss der Anleger nicht als Fortsetzung dieser Serie behandeln.
+- Ein Modell mit verschiedenen Nachrichtentypen kann eine Überreaktion auf eine lange Serie schlechter Gewinne mit der Untergewichtung einer kurz danach eintreffenden informativen schlechten Nachricht anderen Typs vereinbaren.
+- Preisblasen mit positiver Autokorrelation bis zum Crash, in denen Noise Trader auf vergangene Preise statt auf Nachrichten reagieren, werden durch Unterreaktion auf Fundamentalnachrichten schlecht beschrieben.
 
 ## Beispiele
 
@@ -87,3 +114,6 @@ aktualisiert: 2026-11-01
 - INVESTMENT VALUATION TOOLS AND TECHNIQUES FOR DETERMINING -- Aswath Damodaran -- Wiley finance series, 3rd ed_, Hoboken, N_J, New Jersey, -- John -- isbn13 9781118011522 -- f84d1622bdc2de526da0dda803c52830 -- Anna’s.pdf, S. 134–153 → [[Trading/Pilot/blocks/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed/investment-valuation-tools-and-techniques-for-determining-aswath-damodaran-wiley-finance-series-3rd-ed-block-008-p134-p153|S. 134–153]]
 
 ## Verwandte Themen
+
+- Dieselbe Drift nach anderen Ereignissen: die Kurse steigen bei der Ankündigung von Aktienrückkäufen und laufen danach über die nächsten Jahre weiter, Ikenberry, Lakonishok und Vermaelen (1995); ähnlicher Drift nach Aufnahme und Aussetzung von Dividenden, Michaely, Thaler und Womack (1995), und nach Aktiensplits, Ikenberry, Rankine und Stice (1996).
+- Loughran und Ritter (1995) sowie Spiess und Affleck-Graves (1995) finden einen Drift nach Kapitalerhöhungen aus bestehendem Eigenkapital. Eine Theorie der Anlegerstimmung soll diese breite Unterreaktion erfassen.

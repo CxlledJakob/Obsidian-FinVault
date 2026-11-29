@@ -239,6 +239,8 @@ aktualisiert: 2026-11-29
 - Ein Verfahren der False Discovery Rate dient dazu, den Data-Snooping-Bias zu korrigieren.
 - Ein Vorteil der False Discovery Rate ist ihre Robustheit gegenüber querschnittlichen Abhängigkeiten.
 - Die False Discovery Rate ist ein statistisches Verfahren im Hypothesentest, das Mehrfachvergleiche berücksichtigt, indem es den erwarteten Prozentsatz falscher Vorhersagen angibt.
+- Sobald Vorhersagbarkeit belegt ist, folgt unvermeidlich die Data-Snooping-Frage, ob sie ein reales ökonomisches Phänomen oder einen Zufall abbildet (Merton 1987b, Black 1993, Fama 1998).
+- Viele der in Kapitel 5 besprochenen Befunde wurden außerhalb der Stichprobe repliziert, mit historischen und mit internationalen Daten, doch solche Replikation beseitigt die Sorge vor Data Snooping nie vollständig.
 
 ## Funktionsweise
 

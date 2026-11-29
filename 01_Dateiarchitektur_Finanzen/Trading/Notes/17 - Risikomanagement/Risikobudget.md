@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Risikobudget
@@ -31,15 +31,28 @@ aktualisiert: 2026-11-05
 - Fallen die Risikomaße, also nachlaufende Volatilität und nachlaufende Korrelationen, bleibt den Anlegern freies Risikobudget. Der Druck geht dann dahin, die Positionen zu vergrößern, bis das Budget aufgebraucht ist.
 - Bei gefallener Volatilität des S&P 500 auf allen gezeigten Maßen und damit niedrigen VaR-Werten befinden sich viele Anleger voraussichtlich in genau dieser Lage.
 - Steigen Volatilität und Korrelation und stoßen Fonds an ihre Risikolimits, sind sie gezwungen, Assets zu verkaufen, um das Risiko zu senken. Das treibt Volatilität und Korrelationen weiter und zwingt andere Fonds ebenfalls zum Verkauf.
+- Die Risikauslastung in Prozent ist das Portfolio-VaR geteilt durch das VaR-Limit.
+- Risikonehmen ist nichtlinear. 50 Prozent Überzeugung bedeuten nicht 50 Prozent Risikauslastung, Abbildung 2.4.
 
 ## Voraussetzungen
 
+- Die Anhebung des Risikos bei guter Performance stammt aus Edward Thorps Beat the Dealer von 1962 und aus William Poundstones Fortune’s Formula.
+- Das zusätzliche Risiko frisst Gewinne und nicht das Ausgangskapital.
+- Wer im Minus das Risiko kürzt, wird nicht nur bestraft, sondern verliert den Anreiz, wie ein Spieler willkürlich zu zocken. Der Text nennt das Punting.
 
 ## Anwendung im Trading
 
 
 ## Regeln und Kriterien
 
+- Im Beispiel liegt das maximale VaR-Limit bei 5 Prozent auf einem Konfidenzintervall von 95 Prozent. Läuft das Portfolio mit 2,5 Prozent VaR, sind 50 Prozent des Limits genutzt. Bei 5,0 Prozent VaR sind es 100 Prozent.
+- Am schlechtesten von 20 Tagen kann der Trader dann theoretisch bis zu 5 Prozent verlieren. Es ist nicht sinnvoll, immer am vollen 5-Prozent-VaR zu laufen.
+- Pocket Aces, die beste Starthand im Texas No-Limit, rechtfertigen 100 Prozent Auslastung, also 5 Prozent VaR. Jack-Queen unsuited nicht. Weniger Sicherheit heißt weniger Risiko.
+- Inkrementelles VaR hebt das Limit, wenn das Jahr gut läuft. Auf 100 Millionen Dollar steigt das Limit bei plus 5 Prozent auf 6 Prozent und bei plus 10 Prozent auf 7 Prozent, jeweils bei 95 Prozent Konfidenz.
+- Fällt die starke Phase und das Portfolio liegt auf das Jahr unter plus 5 Prozent, gilt wieder das vorgegebene Limit von 5 Prozent.
+- Auf der Verlustseite sinkt das Limit im Beispiel von 5 Prozent auf 4 Prozent, wenn das Portfolio 2,5 Prozent im Minus ist, und auf 3,0 Prozent, wenn es auf das Jahr 5 Prozent im Minus ist.
+- Keine dieser Zahlen ist eine feste Regel, sondern ein Vorschlag. Wichtiger als das inkrementelle VaR nach oben sind die vorgegebenen Limits nach unten.
+- Jedes neue Jahr startet bei 0 Prozent Rendite, auch wenn das Vorjahr sehr stark war, damit die Positionen kleiner bleiben und Blow-up-Risiko vermieden wird.
 
 ## Risiken und Grenzen
 

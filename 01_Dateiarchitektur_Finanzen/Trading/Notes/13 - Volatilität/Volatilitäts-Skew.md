@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/13 - Volatilität/13 - Volatilität|13 - Volatilität]]"
 weitere_hauptthemen: []
 unterthema: "Optionsvolatilität"
@@ -10,19 +10,22 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Volatilitäts-Skew
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Einer der nützlichsten Sentiment-Indikatoren ist der Call-Put-Skew der Drei-Monats-Risk-Reversals.
+- Wer long britisches Pfund bleiben muss und bärisch wird, kann aus dem Geld liegende Puts kaufen und den Hedge durch den Verkauf aus dem Geld liegender Calls finanzieren.
+- Geschieht das häufig, steigt die implizite Volatilität der Puts relativ zu den Calls, und die Beziehung wird zunehmend negativ. Für das Pfund ist diese Beziehung negativ und hoch mit der Währung korreliert, Abbildung 7.11, Bloomberg.
+- Das Drei-Monats-Risk-Reversal ist währungsweise zu backtesten. Manche Währungen korrelieren in ruhigen Phasen schlecht und in Stressphasen stärker.
+- Ein Overlay der gesamten Aktienmarktperformance kann die Wirksamkeit des Faktors verbessern.
 
 ## Funktionsweise
 

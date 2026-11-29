@@ -80,6 +80,38 @@ aktualisiert: 2026-11-29
 - In einem auftragsgetriebenen Markt, etwa der Taiwan Stock Exchange, können Hochfrequenzdaten die Orderdynamik und die Frage untersuchen, wer die Marktliquidität bereitstellt.
 - Cho, Russell, Tiao und Tsay (2003) verwenden 5-Minuten-Renditen von mehr als 340 an der Taiwan Stock Exchange gehandelten Aktien und finden signifikante Evidenz für Magneteffekte in Richtung der oberen Preisgrenze.
 - Im Minutendaten-Schwellenmodell für den S&P 500 im Mai 1993 sind vergangene Logrenditen des Indexfutures informativer als vergangene Logrenditen der Kasse, gemessen an der größeren Zahl signifikanter t-Verhältnisse, und der Text führt das darauf zurück, dass Futures im Allgemeinen liquider sind.
+- Von den vier Produktgruppen des Buches sind Devisen die liquideste und am stärksten gehandelte. Der durchschnittliche Tagesumsatz beträgt 4 Billionen Dollar. Devisen gelten oft als der effizienteste Markt der Welt.
+- Devisenmärkte sind 24 Stunden geöffnet, von Sonntag 20:15 Uhr GMT bis Freitag 22:00 Uhr GMT.
+- Der US-Dollar steht für 85 Prozent aller Devisentransaktionen, Abbildung 7.1. Die Summe der Währungsanteile ergibt 200 Prozent, weil Währungen paarweise gehandelt werden. Quelle: Triennial Central Bank Survey 2013 der BIZ, Stand April 2013.
+- Die BIZ teilt die Währungen in vier liquide Märkte, und jeder bewegt sich im Gleichlauf mit den anderen. Der größte Teil des Devisenhandels läuft heute über den Derivatemarkt.
+- Abbildung 7.3, dieselbe BIZ-Umfrage, nennt die Anteile 38 Prozent, 13 Prozent, 43 Prozent und 6 Prozent bei der Legende Spot, Forwards, FX-Swaps und Optionen.
+- Devisenoptionen machen den kleinsten Teil der Transaktionen aus. Sie geben das Recht, nicht die Pflicht, eine Währung zu einem bestimmten Preis über eine bestimmte Zeit zu kaufen, Call, oder zu verkaufen, Put.
+- Spotmärkte im Devisenhandel sind typischerweise klein. Beispiele sind der Währungstausch, die Umrechnung von Exporterlösen und große Transaktionen zwischen Banken.
+- Non-Deliverable Forwards sind in Schwellenländern Südamerikas und Asiens am häufigsten, wo die Regierung den Devisenhandel verbietet oder stark beschränkt. Schätzungsweise 60 bis 80 Prozent des Volumens sind spekulativ, Lipscomb 2005.
+- Das Nominal eines NDF wird bei Geschäftsabschluss festgelegt. Der Kontrakt wird typischerweise bar abgerechnet, Gewinn oder Verlust in bar. Ein Beispiel ist der Zwölfmonats-NDF auf den Renminbi, Bloomberg CCN+12M, gegen den CNY-Spot, Abbildung 7.4.
+- Die liquidesten Währungsfutures an der CME, darunter DX, EC, BP, JY, SF und PE, laufen vierteljährlich im März, Juni, September und Dezember aus.
+- Eine Wertpapierleihe zum Leerverkauf gilt nur, solange der Broker die Long-Position im eigenen oder im Kundenkonto behält; verkauft der Kunde oder zieht er das Papier ab, wird die Leihe gekündigt und der Leerverkäufer muss sofort am Markt zurückkaufen.
+- Ist der Markt nicht vollkommen liquide oder versuchen große Halter die Leerverkäufer zu squeezen, kann die Prämie für den Rückkauf sehr groß sein.
+- Die reinen Handelskosten sind in liquiden Märkten wahrscheinlich nicht sehr groß, der Preiseinfluss der Trades kann in weniger liquiden Märkten aber sehr groß werden.
+- Das Decken einer Short-Position in einem illiquiden Markt kann erheblich sein und die Arbitrage deutlich begrenzen.
+- Letter Stock oder Restricted Stock sind Wertpapiere einer Gesellschaft, die ohne Registrierung nach dem Securities Act von 1933 nicht öffentlich gehandelt werden dürfen, weil sie nicht zuvor registriert wurden. Der Fonds erwirbt sie über eine Privatplatzierung und akzeptiert einen Letter-Vertrag, der den Weiterverkauf an das Publikum für eine bestimmte Frist beschränkt; privat können sie mit dem Letter weiterverkauft werden.
+- Viele der größten Fonds, die mit Abschlag handeln, halten nur liquide öffentlich gehandelte Titel, sodass Restricted Stock keine allgemeine Erklärung der Abschläge ist. TRICON hat keine bedeutenden Restricted Holdings; Assets, die eine Bewertung durch den Board verlangten oder als nicht identifizierte Stammaktien markiert waren, liegen in den untersuchten Jahren stets unter 0,5 Prozent des gesamten Nettoinventarwerts.
+- Die Regulierung verlangt, Restricted Securities im Nettoinventarwert auf einen fairen Marktwert abzuzinsen, den der Board bestimmt und öffentlich bestätigt. Dennoch besteht im Querschnitt ein kleiner, aber signifikanter Zusammenhang zwischen dem Umfang der Restricted Holdings und der Höhe der Abschläge (Malkiel 1977); offenbar glaubt der Markt nicht, dass die Fonds diese Titel ausreichend abgezinst haben.
+- Restricted Holdings erklären damit einen Teil des Abschlags bestimmter Spezialfonds, aber nicht die erheblichen Abschläge großer diversifizierter Fonds.
+- Die Block-Discount-Hypothese setzt den ausgewiesenen Nettoinventarwert mit dem Börsenpreis einer marginalen Aktie an. Halten Fonds große Blöcke, kann der Erlös einer Liquidation darunter liegen, besonders wenn die Nachfragekurven der Aktien deutlich fallen.
+- Ein Fire Sale ist die unfreiwillige Liquidation zu einem Zeitpunkt, zu dem die besten potenziellen Käufer, andere Arbitrageure desselben Assets, wenig Mittel haben und externes Kapital nicht leicht zu bekommen ist. Der Preis fällt dadurch noch weiter unter den Fundamentalwert, bei konstantem Noise-Trader-Schock.
+- Können die Arbitrageure das von den Gläubigern verlangte Bargeld nicht aufbringen, werden die Titel oft in Fire Sales zu extrem niedrigen Preisen verkauft. Die Fonds liquidieren Positionen in anderen Märkten, um die illiquidesten Titel nicht verkaufen zu müssen.
+- Ist die Panik auf einen kleinen Teil des Gesamtvermögens beschränkt, verkaufen diversifizierte Arbitrageure zuerst die liquidesten Titel, um die Gläubiger zu bedienen. Das drückt die Preise aller so verkauften Titel.
+- Bei weniger als vollkommen liquiden Titeln besteht theoretisch das Potenzial erheblicher Preiseinbrüche, wenn Gläubiger die Sicherheiten selbst verwerten oder die Bestände per Front-Running leerverkaufen. Wie wichtig das Front-Running empirisch ist, ist nicht bekannt.
+- Offenlegung durch Arbitrageure mit knapper Kasse und knapper Verschuldungskapazität kann Front-Running und vorzeitige Liquidation auslösen. Transparenz kann die Märkte dadurch weniger stabil machen, besonders nahe einer Panik.
+- Greenspan hielt einen durch Cross-Default-Klauseln ausgelösten Notverkauf des LTCM-Portfolios für geeignet, die Marktliquidität stark auszutrocknen.
+- Ein kompliziertes Portfolio mit vielerlei Risiken unter solchen Marktbedingungen schnell abzuwickeln ist ein Notverkauf; die in der Stressphase erzielten Preise bilden das längerfristige Potenzial nicht ab und vergrößern die Verluste.
+- Die schlechten Nachrichten aus Russland und Zweifel an der Fähigkeit des IWF, Emerging-Markets-Krisen zu bewältigen, senkten die Bewertung dieser Papiere zusätzlich zu den Notverkäufen.
+- Die Panik ließ offenbar erst im November nach, als bessere Fundamentalnachrichten, darunter die IWF-Rettung Brasiliens, und deutliche Zinssenkungen der Federal Reserve den Märkten neue Liquidität brachten.
+- Ein breiter, heftiger Notverkauf kann die Märkte so verzerren und die Unsicherheit so erhöhen, dass die Funktionsfähigkeit der Wirtschaft beeinträchtigt wird.
+- Keynes (1936) erkannte früh, dass Politik, die den Handel verteuert, die Liquidität des Marktes senkt.
+- Teurerer Handel schreckt deshalb voraussichtlich alle Investoren von der Teilnahme ab, hebt die Kapitalkosten und entmutigt die reale Investition.
+- Die Kapitalmärkte der USA und Großbritanniens sind außerordentlich breit und liquide und ziehen zig Millionen Anleger an.
 
 ## Funktionsweise
 

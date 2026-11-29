@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/15 - Intermarket-Analyse/15 - Intermarket-Analyse|15 - Intermarket-Analyse]]"
 weitere_hauptthemen: []
 unterthema: "Risikoindikatoren"
@@ -10,19 +10,20 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # High-Yield-Spreads
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Der CDX High Yield Five-Year Index ist der CDS-Spread in Basispunkten auf hochverzinsliche Titel. Der Index heißt CDX.NA.HY, Abbildung 8.13, Quellen Bloomberg, JP Morgan und Markit.
+- Er ist hoch mit dem VIX korreliert. Bei niedrigem VIX haben Anleger mehr Risikoappetit und sehen das Ausfallrisiko niedriger. Steigt der VIX, fällt der S&P 500 tendenziell, was aus Marktängsten folgen kann.
+- Fällt der Aktienmarkt, werden höher verzinsliche Unternehmensanleihen verkauft, der Preis fällt und die Rendite steigt. Parallel steigt der CDX High Yield Index. Er ist ein gutes inverses Korrelat der Aktienkurse.
 
 ## Funktionsweise
 

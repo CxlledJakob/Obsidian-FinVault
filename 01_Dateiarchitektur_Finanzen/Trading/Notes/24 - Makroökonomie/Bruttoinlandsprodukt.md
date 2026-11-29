@@ -18,6 +18,10 @@ aktualisiert: 2026-11-29
 
 ## Kurzdefinition
 
+- Das BIP-Wachstum ist vermutlich die wichtigste einzelne Wirtschaftsstatistik. Die meisten anderen wichtigen Reihen sind entweder Teil des BIP oder sagen etwas über die Wahrscheinlichkeit von BIP-Wachstum.
+- Nominales BIP misst die gesamte Wirtschaftsaktivität zu laufenden Preisen und enthält die Inflation. Die meisten Zentralbanken zielen auf diese Größe, wenn sie Wachstum messen. Die Daten erscheinen je nach Land vierteljährlich und jährlich.
+- Reales BIP misst die gesamte Wirtschaftsaktivität zu konstanten Preisen und wird um die Inflation bereinigt. Über lange Zeiträume ist das reale Wachstum nützlicher als das nominale. Auch diese Reihe erscheint vierteljährlich und jährlich, mit länderspezifischer Frequenz.
+- BIP ist gleich Konsum plus Investition plus Staatsausgaben plus Nettoexporte, also Exporte minus Importe.
 
 ## Kernaussagen
 
@@ -99,6 +103,52 @@ aktualisiert: 2026-11-29
 - Bei 2 Prozent BIP-Wachstum haben beide 8 Prozent Marge, einen Asset Turnover von 1,50, eine Rendite auf die Net Operating Assets von 12 Prozent und 4 Millionen Dollar Residual Operating Income über dem risikofreien Satz von 6 Prozent.
 - Die Firma mit höherem Operating Leverage fällt bei BIP-Wachstum unter 2 Prozent stärker in Rendite und Residualgewinn und steigt darüber stärker. Die flexiblere Firma ist gedämpfter.
 - Allgemeine Wirtschaftslage trifft den Asset Turnover von Fluggesellschaften, weil sie in Rezessionen weniger Tickets zu niedrigeren Preisen auf fixer Kapazität verkaufen als im Boom.
+- S&P 500, Nasdaq, Euro Stoxx 50 und Nikkei sind die besten Barometer für Aktienkurse der entwickelten Welt und, mit Ausnahme Chinas, die größten nach dem BIP der Länder oder Regionen, die sie abbilden: USA, Europa und Japan.
+- Japans Schuldenquote liegt über 200 Prozent des BIP, und eine alternde Bevölkerung wird ihre Bestände irgendwann verkaufen müssen.
+- Trotz dieser Schuldenquote kann sich Japan rund 1 Prozent für zehn Jahre leihen; die bessere Frage zum Leerverkauf zehnjähriger JGBs ist nicht ob, sondern wann.
+- Seit 2006 ist Japans Schuldenquote zum BIP gestiegen, während die Renditen zehnjähriger JGBs gefallen sind, also das Gegenteil der üblichen Vorhersage.
+- Ist das BIP-Wachstum in einem Land wie den USA stärker als erwartet, sollten die Unternehmensgewinne gut laufen und der S&P 500 steigen; Firmen müssen dann möglicherweise expandieren, was Neubauten und Nachfrage nach Kupfer und Eisenerz nach sich ziehen kann.
+- Die künftige Wirtschaftsleistung eines Landes ist eines der stärksten Werkzeuge zur Prognose von Assetpreisen, weil sie das Fundament für Wachstum und Inflation legt. Zu den Treibern gehören BIP-Wachstum, Inflation, Arbeitslosenquote und Konsum.
+- Für die USA wird das BIP-Wachstum 2013 mit 2,9 Prozent prognostiziert, dem Mittelpunkt der FOMC-Projektionsunterlagen vom April 2012. Liegen alle Investmentbanken auf dieser Prognose und verschieben sie zwei Monate später auf 3,2 Prozent, passen sich die Märkte im Zeitverlauf an.
+- Die Projektion von 2,9 Prozent war bereits eingepreist. Diese Revisionsänderungen früh zu erkennen, kann signifikantes Alpha erzeugen. Das Vorgehen gilt für eine breite Spanne von Indikatoren und soll in einem Prognosemodell passende Gewichte bekommen.
+- Nach dem Free-Float des Hongkong-Dollars ab November 1974 waren Inflation und BIP-Wachstum sehr volatil und uneinheitlich: in manchen Jahren beide 10 Prozent oder mehr, in anderen Jahren unter 1 Prozent.
+- Relatives BIP-Wachstum und Änderungen der BIP-Prognosen zusammen zeigen, ob die Prognosen enttäuschen. Werden die BIP-Prognosen Chinas nach oben revidiert, profitiert Australien sehr wahrscheinlich, und der australische Dollar wertet auf.
+- Die fünf größten Abnehmerländer machten 2010 bis 2011 65 Prozent der australischen Gesamtexporte aus. China ist das führende Exportland und erhält das größte Gewicht. Innerhalb dieser Gruppe, Australian Bureau of Statistics, Millionen Australische Dollar: China 64.856 und 40,7 Prozent, Japan 46.967 und 29,5 Prozent, Korea 22.556 und 14,2 Prozent, Indien 15.761 und 9,9 Prozent, Taiwan 9.109 und 5,7 Prozent, Summe 159.249.
+- Energie macht rund 60 Prozent der kanadischen Gesamtexporte aus. Die Änderung des Ölpreises wirkt deshalb auf die kanadische Wirtschaft und den kanadischen Dollar, Abbildung 7.12, WTI gegen CAD/USD, Bank of Canada und Bloomberg.
+- Das BIP je Kopf ist das Bruttoinlandsprodukt geteilt durch die durchschnittliche Bevölkerung. Kaufkraftbereinigt ist es genauer, weil Inflation und Lebenshaltungskosten angepasst werden. Es zeigt, wie wohlhabend ein Land relativ zu einem anderen ist.
+- Die jährliche Veränderungsrate des BIP je Kopf zeigt, ob die Bürger reicher und produktiver werden, und eignet sich für längerfristige Währungsstrategien.
+- Nach dem Balassa-Samuelson-Effekt fließt ausländisches Investment zu, wenn ein Land reicher wird und die Produktivität steigt, und stärkt die Landeswährung im Zeitverlauf.
+- Tabelle 7.5, Bloomberg und Weltbank, kaufkraftbereinigtes BIP je Kopf und Jahreswachstum 2012: USA 49.965 und 1,5 Prozent, Kanada 42.533 und 0,6 Prozent, Mexiko 16.731 und 2,7 Prozent, Brasilien 11.909 und 0,0 Prozent, Argentinien 17.554 und 7,9 Prozent, Daten für Argentinien von 2011.
+- Europa: Großbritannien 36.901 und −0,5 Prozent, Deutschland 40.901 und 0,6 Prozent, Frankreich 36.104 und −0,5 Prozent, Italien 33.111 und −2,7 Prozent, Spanien 32.682 und −1,5 Prozent, Türkei 18.348 und 0,9 Prozent.
+- Asien und Pazifik: Japan 35.178 und 2,2 Prozent, China 9.233 und 7,3 Prozent, Südkorea 30.801 und 1,6 Prozent, Singapur 61.803 und −1,1 Prozent, Australien 44.598 und 1,8 Prozent, Hongkong 51.946 und 0,3 Prozent.
+- Allein nach diesem Maß nennt der Text den Singapur-Dollar als attraktivsten Kandidaten, weil Singapur das höchste BIP je Kopf und die höchste jährliche Wachstumsrate habe. In Tabelle 7.5 ist 61.803 der höchste Wert je Kopf, das Jahreswachstum Singapurs liegt bei −1,1 Prozent, das höchste Wachstum der Tabelle hat Argentinien mit 7,9 Prozent.
+- Änderungen der Geldmenge gehören zu den besten Prädiktoren für Änderungen von BIP, Wachstum und Inflation.
+- Die Quantitätstheorie lautet M mal V gleich P mal Q. M ist das umlaufende Geld, V die Umlaufgeschwindigkeit, P der Durchschnittspreis und Q die Menge der verkauften Güter und Dienstleistungen. Steigt M mal V, steigt P mal Q proportional.
+- Historisch ist M2 ein verlässlicher Prädiktor des nominalen BIP-Wachstums, mit variablen Lags.
+- Über die Änderung der Umlaufgeschwindigkeit von M1, M2 und M3 lässt sich die Geldmenge einschätzen und das Wachstum besser prognostizieren.
+- Höhere Geldmenge geht mit höherem Wachstum und höherer Inflation einher, niedrigere Geldmenge mit niedrigerem Wachstum und niedrigerer Inflation.
+- Die Taylor-Regel enthält die Produktionslücke als ein Halb mal den Logarithmus des Outputs abzüglich des potenziellen Outputs. Den Output schätzt man über die heutige Industrieproduktion und das Wachstum der letzten fünf Jahre und prognostiziert ein Jahr voraus gegen die Erwartungen.
+- Mehrere europäische Länder hatten eine Schuldenquote über 100 Prozent, ein Haushaltsdefizit und eine negative Leistungsbilanz und verstießen damit gegen den Maastricht-Vertrag, selbst Deutschland. Viele stecken noch in der Rezession und können die Schuld nicht herauswachsen.
+- Wachsen Schuld und Zinsaufwand schneller als die Wirtschaft, wird das über die Zeit zu einem großen Problem.
+- Die Maastricht-Referenzwerte lauten: das öffentliche Defizit nicht über 3 Prozent des BIP und die öffentliche Schuld nicht über 60 Prozent des BIP.
+- Tabelle 11.7, BIP in Mrd. $ für 2010, 2011 und die Schätzung 2012: Euroraum 12.073, 13.090 und 12.200; Deutschland 3.284, 3.601 und 3.400; Frankreich 2.548, 2.780 und 2.613; Italien 2.042, 2.192 und 2.013; Spanien 1.380, 1.477 und 1.349; Griechenland 292, 290 und 249.
+- Der Kapitalschlüssel der EZB gewichtet den Anteil eines Landes an der EU-Bevölkerung und am EU-BIP gleich. Die EZB passt die Anteile alle fünf Jahre an und zusätzlich, wenn ein Land der EU beitritt, auf Basis der Daten der Europäischen Kommission.
+- Griechenland hat negatives BIP-Wachstum. Selbst bei konstanter Schuld steigen dadurch die Schuldenquote und die Staatsdefizite, die Schuld wird nicht tragfähig.
+- Spanien hat eine staatliche Schuldenquote von grob 60 Prozent, deutlich unter den meisten Euroraum-Ländern. Staat, Unternehmen und Haushalte zusammen kamen 2010 auf 355 Prozent des nominalen BIP.
+- Ist die US-Arbeitslosigkeit hoch, kann der Konsum, der den Großteil der Wirtschaft ausmacht, mit der Zeit fallen und das BIP belasten.
+- Demografie ist einer der besten langfristigen Prädiktoren für den Erfolg eines Landes und eines der am wenigsten untersuchten Felder im Global Macro.
+- Steigt das reale BIP nicht so schnell wie die Bevölkerung, fallen die Lebensstandards. Neben der Bevölkerungsgröße entscheidet die Altersstruktur über Erfolg oder Niedergang eines Landes.
+- In den USA machte der Konsum 2011 mehr als 70 Prozent des BIP aus. Die USA stellten rund 20 Prozent des Welt-BIP, der US-Konsument damit etwas mehr als 15 Prozent des globalen BIP allein.
+- Der Konsum hilft, den BIP-Pfad und das BIP der Import- und Handelspartner einzuschätzen. Mit höheren Löhnen und mehr Ersparnis geben die Haushalte tendenziell mehr aus. Das Konsumklima ist ein führender Indikator für Konsum und BIP-Wachstum.
+- Steigende Exporte sprechen für ein wachsendes BIP, das die Importe mitzieht. Niederlande und Belgien hängen zu 70 bis 90 Prozent des BIP an den Exporten. Ihre größten Partner liegen in der Europäischen Union.
+- Die Industrieproduktion reagiert empfindlicher auf den Konjunkturzyklus als die Dienstleistungen und gilt breit als führender Indikator für BIP-Prognosen, obwohl die Dienstleistungsseite in vielen Volkswirtschaften größer ist. Liegen die Analystenprognosen der Industrieproduktion höher, fällt das BIP-Wachstum wahrscheinlich höher aus als erwartet.
+- Die Kapazitätsauslastung misst den Abstand zur maximalen Produktion eines Zeitpunkts. Unter 100 Prozent wächst die Wirtschaft unter dem Trend, über 100 Prozent kann sie überhitzen. Die Reihe erscheint in vielen Ländern monatlich.
+- Einkaufsmanagerindizes über 50 zeigen typischerweise expandierende Produktion, Werte unter 50 schrumpfende. Sie gelten als führender Wachstumsindikator. Der ISM-PMI des Verarbeitenden Gewerbes lag im September 2013 bei 56,2 nach 55,7 im August. Die Gesamtwirtschaft wuchs seit 52 Monaten schneller, das Verarbeitende Gewerbe seit 4 Monaten.
+- Reinhart und Rogoff argumentieren 2010, Wachstum werde schwerer, sobald die Schuldenquote 90 Prozent übersteigt.
+- Mehr Erwerbstätige und eine niedrigere Abhängigkeitsquote gehen mit höherer Ersparnis und einer steigenden Leistungsbilanz einher. Viele entwickelte Länder sind über das Alter der Sparspitze hinaus und sehen in den nächsten ein bis zwei Jahrzehnten einen fortgesetzten Rückgang der Leistungsbilanz, Schwellenländer einen fortgesetzten Anstieg. Japan hat derzeit einen Überschuss. Die meisten Analystenprognosen sehen 2025 Defizite.
+- In der Europäischen Union steigen mit der Alterung die Ausgaben, während die Einnahmen wahrscheinlich fallen, sofern die Arbeitsproduktivität nicht um denselben Betrag steigt. Das ist höchst unwahrscheinlich, wenn nicht unmöglich.
+- Die Sozialleistungen der EU-27 in Prozent des BIP steigen in der Projektion von 2010 auf 2035 bei den Renten von 10,2 auf 11,8, bei der Gesundheit von 6,8 auf 7,7 und bei der Langzeitpflege von 1,3 auf 1,8. Die Summe steigt von 18,3 auf 21,3 Prozent.
+- Seit 1970 wuchs die Weltbevölkerung um 90 Prozent, von 3.696 auf 7.022 Millionen. Die ab 65-Jährigen nahmen um 180 Prozent zu, die 0- bis 14-Jährigen um 33 Prozent, die 15- bis 64-Jährigen laut Abbildung um 119 Prozent. Das Medianalter vieler europäischer Länder liegt in den 40ern, das der Schwellenländer in den 20ern und 30ern.
 
 ## Funktionsweise
 

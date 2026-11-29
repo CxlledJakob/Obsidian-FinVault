@@ -19,6 +19,7 @@ aktualisiert: 2026-11-29
 ## Kurzdefinition
 
 - Ein Trend endet auf eine von zwei Arten oder durch eine Kombination aus beiden.
+- Eine Trendwende ist hier der Zustand, in dem der kurzfristige gleitende Durchschnitt negativ wird und der langfristige noch positiv ist.
 
 ## Kernaussagen
 
@@ -256,6 +257,8 @@ aktualisiert: 2026-11-29
 - Eine höhere Zeitebene im Oversold bereitet den Long vor. Die bullische Umkehr der kleineren Zeitebene soll bald von der höheren nachvollzogen werden.
 - Wird das Setup durch eine Momentumumkehr der kleineren Zeitebene gegen die Richtung der höheren Zeitebene aufgehoben, ist der Trade gestrichen, bis das nächste Setup entsteht.
 - Wird das Swing-Extrem, das die Umkehr begründet hat, danach genommen, ist die Umkehr ungültig und die Position wird verlassen.
+- Wer den Trend long ist und die Trendwende einsetzt, verliert wahrscheinlich. Für einen Trendtrader ist das Erkennen dieses Wechsels absolut wichtig.
+- Je früher der Wechsel erkannt wird, desto früher kann ausgestiegen werden. Wird der kürzere Durchschnitt negativ, ist ein Ausstieg oder eine kleinere Positionsgröße das genannte Mittel.
 
 ## Risiken und Grenzen
 
@@ -311,9 +314,12 @@ aktualisiert: 2026-11-29
 - Nimmt IBM ein Swing-Tief, stehen die Chancen, dass das Wave-5-Hoch fertig ist und der Bärentrend Wochen oder Monate weiterläuft. Mindestens wird ein korrektiver Rückgang erwartet, der in Zeit und Preis größer ist als jeder seit dem Tief im Oktober 2006.
 - Zwei frühere bärische Umkehren auf 15 Minuten, eine knapp über Oversold und eine in Oversold, waren nicht die Stelle für den Daytrade. Erst Overbought plus bärische 5-Minuten-Umkehr setzte den Short.
 - Bei Dollar General (DG) treffen im Rest des Jahres 2011 die fünf roten und sechs grünen Plumes die großen Marktumkehrungen genau (Abbildung 13.4).
+- Im Jahresbeispiel entfielen 39 Tage, 15 Prozent der 252 Handelstage, auf die Trendwende. Tabelle 2.4 zeigt dafür minus 2,2 Prozent, der Fließtext nennt minus 2,4 Prozent.
+- Das Gesamtjahr in dem Beispiel brachte 8,9 Prozent. Der Trend selbst, beide Durchschnitte positiv, trug plus 9,8 Prozent an 64 Prozent der Tage.
 
 ## Unterschiedliche Quellenpositionen
 
+- Davon verschieden ist der neue Trend. Der kurze Durchschnitt dreht positiv, während der lange noch negativ ist. Das kann ein neuer Trend oder ein False Breakout sein, und Long in Richtung des kurzen Durchschnitts verlangt Vorsicht.
 
 ## Eigene Erkenntnisse
 

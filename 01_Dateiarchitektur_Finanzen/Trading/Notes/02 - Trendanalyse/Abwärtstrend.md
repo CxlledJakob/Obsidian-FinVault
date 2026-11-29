@@ -84,6 +84,19 @@ aktualisiert: 2026-11-29
 - Scharfe Korrekturen wie im Oktober 1987 beantwortet es nicht, weil solche Korrekturen oft überverkaufte Bedingungen und schnelle Rücksprünge erzeugen.
 - Liegen die Aktienrenditen eine Standardabweichung unter dem Schnitt, typisch für Bärenmärkte, steigt die monatliche Korrelation zwischen US- und Nicht-US-Aktien auf 0,76.
 - GEM war 1974, 2001 und 2008 deutlich stärker als der ACWI, als der ACWI drei schwere Bärenmärkte durchlief.
+- Trends sind die Richtung, in die sich ein Asset bewegt, und gehören zu den wichtigsten Werkzeugen der technischen Analyse; es gibt Aufwärtstrends, Abwärtstrends und seitwärts oder horizontale Trends.
+- Unter Technikern gilt der Satz, der Trend sei der Freund.
+- Beim Lesen eines Trends hilft der eigene Zeithorizont, ob stündlich, täglich, wöchentlich oder monatlich.
+- Abbildung 5.14 kennzeichnet am historischen Nikkei von Anfang 1980 bis Anfang 1997 einzelne Abschnitte als Downtrend.
+- In einem Abwärtstrend bilden aufeinanderfolgend tiefere Hochs eine Trendlinie.
+- Trendlinien können eine Umkehr signalisieren.
+- Für den Handel eines Trendlinienbruchs braucht es vordefinierte Regeln, weil der Preis trotz Bruch zum Trend zurückkehren kann.
+- Nach Edwards und Magee folgt auf den Bruch der Nackenlinie eines bärischen Schulter-Kopf-Schulter ein Abverkauf von etwa 3 Prozent, dann eine Rally von etwa 3 Prozent, bevor es tiefer bricht.
+- Angemessene Positionsgrößen helfen, das anfängliche Rauschen um den Trendlinienbruch vor der Umkehrbewegung auszuhalten.
+- Kreuzt der kürzere gleitende Durchschnitt unter den längeren, gilt das Gegenteil des bullischen Kreuzes.
+- Ein Failed Fifth ist ein Umkehrmuster; in einem Abwärtstrend wird er bullisch, und die Bewegung in die andere Richtung ist im Allgemeinen sehr aggressiv.
+- Für ein Umkehrmuster muss ein ursprünglicher Trend vorliegen; je länger Trend und Bewegung, desto größer kann das Umkehrmuster werden.
+- Viele Techniker stützen sich stark auf Volumen und Open Interest, um Umkehrmuster zu bestimmen.
 
 ## Funktionsweise
 

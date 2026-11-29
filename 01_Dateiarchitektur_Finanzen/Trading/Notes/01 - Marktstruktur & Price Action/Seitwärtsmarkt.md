@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Seitwärtsmarkt
@@ -64,6 +64,10 @@ aktualisiert: 2026-11-05
 - Die dismal years der USA sind ein Seitwärtsmarkt über 17 Jahre, im Text 1964–1982 und in der Tabelle 1964–1981, und zugleich der Testfall für Niedriginflation.
 - Dort erklärt die Steigung der Zinskurve etwa 15 Prozent der Einjahres-Aktienrendite, t = −3,01; der ISM erklärt sie nicht nutzbar, t = −0,79 und adjustiertes R² 0,08.
 - Die These lautet, der Zyklus zähle in Trading-Range- und Niedriginflationsmärkten deutlich mehr; die dismal years bestätigen das für die Zinskurve.
+- Neben Aufwärts- und Abwärtstrend gibt es den seitwärts oder horizontalen Trend.
+- Ein Seitwärtsmarkt ist gewöhnlich range-bound.
+- Abbildung 5.14 kennzeichnet am Nikkei von Anfang 1980 bis Anfang 1997 solche Abschnitte als No Trend.
+- Beim Einordnen hilft der Zeithorizont, ob stündlich, täglich, wöchentlich oder monatlich.
 
 ## Funktionsweise
 

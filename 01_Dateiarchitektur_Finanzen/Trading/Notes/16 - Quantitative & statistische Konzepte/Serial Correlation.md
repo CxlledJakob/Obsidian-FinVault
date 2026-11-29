@@ -180,6 +180,9 @@ aktualisiert: 2026-11-29
 - Diese Abhängigkeit der Volatilität widerlegt die Unabhängigkeitsannahme moderner Finanzmodelle.
 - Absolutes Momentum ist eine Wette auf die fortgesetzte serielle Korrelation der Renditen.
 - Rangfolgen nach Sharpe Ratios können in die Irre führen, wenn sie nicht um den Einfluss der seriellen Korrelation bereinigt werden.
+- Bei verrauschtem Signal der Periode 1 sind die Renditen auf kurzen Horizonten positiv korreliert und über zwei Perioden negativ korreliert.
+- Die kurze Fortsetzung entsteht, weil Bewegungen von Periode 0 zu Periode 1 sich im Mittel bis Periode 2 fortsetzen, während die Preise in Periode 3 zu den Fundamentalwerten zurückkehren.
+- Das Vorzeichenmuster stimmt mit der positiven seriellen Korrelation der Renditen über mehrere Monate und mit der Mean Reversion über mehrere Jahre aus Kapitel 5 überein.
 
 ## Funktionsweise
 

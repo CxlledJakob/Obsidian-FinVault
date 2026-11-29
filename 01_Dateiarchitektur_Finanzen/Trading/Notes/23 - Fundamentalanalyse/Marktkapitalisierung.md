@@ -65,6 +65,12 @@ aktualisiert: 2026-11-29
 - Eine Emission unter dem Marktpreis senkt den Kurs. Dieselben 10 Millionen Aktien zu 32 statt 42 Dollar erhöhen den Marktwert nur um 320 Millionen auf 5.360 Millionen, der Kurs fällt auf 41,23 Dollar.
 - Die Ankündigung einer Emission, im Voraus, kann den Marktpreis ändern, weil sie Information über den Firmenwert und die Investitionsaussichten trägt. Dieser Signaleffekt entsteht durch die neue Information, nicht durch die Emission selbst.
 - Firmengröße gehört zu den Merkmalen, die als Anzeichen für das Exposure gegenüber Risikofaktoren genannt werden, neben dem Buch-zu-Markt-Verhältnis. Penman nennt das eine Vermutung und verweist auf Fama und French, The Cross-Section of Expected Stock Returns, Journal of Finance, Juni 1992.
+- Preisgewichtete Indizes berücksichtigen nur den Kurs jeder Aktie, ignorieren die Marktkapitalisierung der Unternehmen im Index und können von der Bewegung einer Firma stark betroffen sein.
+- Der S&P 500 ist nach der Marktkapitalisierung der einzelnen Komponenten gewichtet. Apples starke Bewegung Anfang 2012 machte mehr als 10 Prozent der Gesamtperformance des S&P 500 aus.
+- Der Dow Jones Industrial Average umfasst 30 Blue Chips, der S&P 500 einen Korb aus 500 Aktien. Die Gewichtung jedes Index muss bekannt sein, um seine Bewegung richtig zu deuten.
+- Die Aktienmarktkapitalisierung in Prozent des BIP hilft, mögliche Blasen zu finden. Je höher die Abweichung über 100 Prozent, desto besorgniserregender. Ein sehr schneller Anstieg kann ein blasenartiger Aktienmarkt sein und ist mit Vorsicht zu beobachten.
+- Japans Aktienmarktkapitalisierung in Prozent des BIP erreichte 1989 im Hoch über 150 Prozent, fiel 1990 unter 100 Prozent und lag danach mehr als ein Jahrzehnt nicht wieder über 100 Prozent.
+- Abbildung 8.11, Bloomberg, zeigt die historische US-Aktienmarktkapitalisierung in Prozent des BIP.
 
 ## Funktionsweise
 

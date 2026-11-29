@@ -70,6 +70,9 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Für diskretionäre Trader kann ein festes Drawdown-Limit zum Prozess gehören. Im Beispiel schließen sie bei 5 Prozent Drawdown alle Positionen und nehmen eine Auszeit.
+- Im Backtest einer erfolgreichen Strategie soll der maximale Drawdown bekannt sein, damit der maximal mögliche Verlust feststeht.
+- Bei CTAs, die mit Trendfolge über die Zeit verdienen, aber großen Drawdowns ausgesetzt sind, ist es nützlich, mögliche Drawdowns aus Vergangenheitsdaten zu projizieren.
 
 ## Risiken und Grenzen
 

@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/02 - Trendanalyse/02 - Trendanalyse|02 - Trendanalyse]]"
 weitere_hauptthemen: []
 unterthema: "Trendbestimmung"
@@ -10,19 +10,23 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Seitwärtstrend
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Ein Seitwärtstrend, auch horizontaler Trend, ist neben Aufwärts- und Abwärtstrend eine der drei Richtungen, in die sich ein Asset bewegt.
 
 ## Kernaussagen
 
+- Ein Seitwärtsmarkt ist gewöhnlich range-bound.
+- Trends sind einfach die Richtung eines Assets und eines der wichtigsten Werkzeuge der technischen Analyse.
+- Beim Lesen hilft der eigene Zeithorizont, ob stündlich, täglich, wöchentlich oder monatlich.
+- Abbildung 5.14 des Nikkei von Anfang 1980 bis Anfang 1997 kennzeichnet trendfreie Abschnitte als No Trend.
+- Unterstützung und Widerstand spielen auch in diesen Trends eine Schlüsselrolle.
 
 ## Funktionsweise
 

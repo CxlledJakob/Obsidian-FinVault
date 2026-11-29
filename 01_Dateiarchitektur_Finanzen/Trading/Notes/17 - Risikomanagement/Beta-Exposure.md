@@ -137,6 +137,15 @@ aktualisiert: 2026-11-29
 - Buffett nennt das CAPM verführerisch präzise. Multifaktormodelle vermehren die zu schätzenden Prämien und Betas. Niemand kennt die Marktprämie.
 - Fällt der Kurs stärker als der Markt, weist das CAPM ein hohes Beta aus. Stammt der Rückgang aus einer Fehlbewertung gegenüber anderen Aktien, ist die Chance auf eine Überrendite gestiegen. Je weiter die Aktie von den Fundamentaldaten abweicht, desto wahrscheinlicher die Rückkehr und desto geringer das Risiko der Anlage.
 - Die Quelle der Buffett-Kommentare ist L. A. Cunningham, Herausgeber, The Essays of Warren Buffett: Lessons for Corporate America, Cardozo Law Review, 1997.
+- Quants haben nach Cliff Asness große Vorteile gegenüber diskretionären Ansätzen bei Produktdesign und Risikokontrolle, darunter Marktneutralität und die Trennung von Alpha und Beta.
+- Risikoprämien sind die Vergütung für Risiken jenseits des Markt-Beta-Risikos.
+- Im Papier Buffett’s Alpha von Frazzini, Kabiller und Pedersen 2012 ist der Beta-Faktor Betting against Beta: niedrig riskante Assets kaufen und riskantere Assets mit höherem Beta shorten.
+- Die t-Statistiken der übrigen getesteten Faktoren lieferten kein substanzielles Alpha; Low-Beta-Aktien und Qualitätsaktien waren die zwei Einzelfaktoren hinter Buffetts Erfolg.
+- Getestet und ohne substanzielles Alpha blieben unter anderem Small minus Big, Long hohe Buch-zu-Markt-Werte gegen Short niedrige Buch-zu-Markt-Werte und Long gestiegene gegen Short relativ gefallene Aktien.
+- Im klassischen Risk Parity bekommen Aktien etwa 60 Prozent Gewicht, das entspricht grob 90 Prozent des Portfoliorisikos.
+- Obwohl der Rest etwa 40 Prozent Festzins ist, stecken fast 90 Prozent des Risikos eines solchen Portfolios in Aktien.
+- Das traditionelle Portfolio aus 60 Prozent S&P 500 und 40 Prozent Barclays U.S. Aggregate hat deshalb eine Überallokation des Risikos in Aktien und ist zudem statisch.
+- Nach Partridge und Croce, 1958 bis 2011, korrelieren Aktienrenditen mit Rohstoffrenditen zu 0,13 und mit Treasury-Renditen zu 0,16, Rohstoff- mit Treasury-Renditen zu minus 0,11.
 
 ## Funktionsweise
 

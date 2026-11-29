@@ -196,6 +196,43 @@ aktualisiert: 2026-11-29
 - Lässt sich diversifizieren, ohne hohe Transaktionskosten zu verursachen, entlohnt der Markt das diversifizierbare Risiko nicht. Entlohnt wird nur das Risiko, das in einem gut diversifizierten Portfolio zu tragen bleibt.
 - Diversifikation beseitigt die Chance großer positiver und negativer Renditen nicht, und diese Chance ist größer, als die Normalverteilung vorhersagt.
 - Der S&P 500 fiel 1930 um 25 Prozent, 1931 um 43 Prozent, 1937 um 35 Prozent und 1974 um 26 Prozent. Am Black Monday im Oktober 1987 fiel er an einem Tag um 29 Prozent. 2008 verlor er auf das Jahr 37,0 Prozent. Gegenseite: 1933 plus 54 Prozent, 1935 plus 48, 1954 plus 53, 1958 plus 43, 1995 plus 38 und 1997 plus 34 Prozent.
+- Risk Parity geht auf die 1950er Jahre und Harry Markowitz’ Efficient Frontier zurück: Portfoliodiversifikation kann das Risiko senken und die Sharpe Ratio erhöhen.
+- Eine Risk-Parity-Strategie hat über die Zeit bessere Renditen gegenüber einer Assetklasse gezeigt als Standardallokationen.
+- Im klassischen Ansatz liegen etwa 60 Prozent in Aktien und damit grob 90 Prozent des Risikos; die Gewichtsstreuung eines 60/40 ist damit keine Risikostreuung, weil fast das ganze Risiko in Aktien steckt.
+- Der Benchmark ist 60 Prozent S&P 500 und 40 Prozent Barclays U.S. Aggregate Bond Index.
+- Das optimale Risk-Parity-Portfolio besteht aus unkorrelierten Assets mit niedrigem Aktienrisiko und einer Streuung, die in den meisten Umfeldern funktioniert.
+- Von 1958 bis 2011 korrelieren Aktien mit Rohstoffen zu 0,13, Aktien mit Treasuries zu 0,16 und Rohstoffe mit Treasuries zu minus 0,11, nach Partridge und Croce.
+- Erb und Harvey zeigen von Dezember 1982 bis Mai 2004 eine Sharpe Ratio von 0,55 für Long der vier besten und Short der vier schlechtesten Rohstoffe des letzten Jahres; Diversifikation der Trendfolge erhöhte die Sharpe.
+- Bridgewater und AQR waren Pioniere moderner Risk-Parity-Strategien und haben über Aktien und Festzins hinaus in Inflation und Risikoprämien gestreut.
+- Inflationsschutz kann Rohstoffe, Mortgage-backed Securities oder REITs sein, konkret auch TIPS und energiebezogene Rohstoffe.
+- Weitere Beimischungen sind Risikoprämien wie Foreign-Exchange-Carry und der Verkauf der Volatilitätsprämie.
+- Backtests zeigen, dass die Ausweitung über Aktien und Festzins hinaus, mit dynamischer Positionsverschiebung und fester Volatilität, Sharpe Ratios maximieren und Drawdowns minimieren kann.
+- Aktienkörbe kaufen eine Gruppe von Titeln und sichern das Risiko eines Einzeltitels ab, indem sie diversifizieren und das idiosynkratische Risiko mildern.
+- Für einen Makrohändler ist ein einzelner Titel gefährlich, weil seine Expertise nicht in Einzeltiteln liegt. Ein Korb im Sektor begrenzt dieses Risiko.
+- Weil die Kurse der Titel verschieden sind, gewichtet man nach Nominalbetrag und rechnet daraus die nötige Stückzahl zurück.
+- Ende Juni und Anfang Juli 2012 bewegte sich Mais wegen Dürreängsten während der Befruchtung um mehr als 20 Prozent. Düngeraktien korrelieren stark, aber nicht exakt, mit dem Maispreis. Wer den Anstieg verpasst hatte und den US-Agrarsektor bullisch sah, konnte über einen Korb von Düngerfirmen diversifizieren und das zweite Bein mitnehmen.
+- Ein Index ist über viele Titel und Branchen diversifiziert. Wer die nächste starke Bewegung sucht, holt die größte Belohnung typischerweise aus den Einzeltiteln des Landes und Sektors und begrenzt das Exposure auf wenige Titel, die die Sicht am besten abbilden.
+- ETFs geben Exposure, ohne den Korb einzeln zu kaufen, was die Transaktionskosten erhöhen kann. Sie sind börsennotiert, handeln wie Aktien und bilden unter anderem Aktien, Indizes, Rohstoffe, Devisen, Festverzinsliche, gehebelte Fonds und Volatilität ab. Sie verlangen Gebühren, der Prospekt nennt sie.
+- Entstehung und Rücknahme am Beispiel GLD: Kauft ein Anleger eine Million Anteile zu 150 Dollar und kostet eine Unze Gold 1.500 Dollar, kauft State Street 100.000 Unzen, weil 150 Millionen Dollar Nominal geteilt durch 1.500 gleich 100.000. Das ist die Entstehung. Verkauft derselbe Anleger alle Anteile, verkauft State Street die 100.000 Unzen zurück, die Rücknahme.
+- Der Anleger hält den ETF und hat einen Anspruch auf die entsprechende Goldmenge. Ist er groß genug, erlauben manche ETFs die Herausgabe des physischen Assets. Jeder ETF ist anders, maßgeblich ist der Prospekt.
+- Bovespa und der Brasilien-ETF EWZ sind klar sehr hoch korreliert. Der Bovespa enthält weniger Petrobras, EWZ hatte bis zu 15 Prozent Petrobras. Liegt das Energiegewicht des Landesindex unter dem des ETF, trägt der ETF mehr Risiko.
+- Festzins-ETFs sind ein schneller Weg in diversifizierte Festzinsportfolios. Sie bilden einen Anleiheindex oder eine Kategorie nach, die gewöhnlich aus großen, diversifizierten und liquiden Anleihen besteht. Das Ziel ist, den ETF liquider, aktiver und transparenter zu machen und professionellen wie privaten Anlegern Märkte zu öffnen, zu denen sie sonst keinen Zugang hätten.
+- Genannte Festzins-ETFs sind SHY für Treasuries von 1 bis 3 Jahren, IEF für 7 bis 10 Jahre, TLT für 20 Jahre und länger, TBT als UltraShort auf Treasuries von 20 Jahren und länger, AGG für das gesamte US-Aggregat, LQD für Investment-Grade-Unternehmensanleihen in Dollar, TIP für TIPS, MBB für MBS, MUB für steuerfreie nationale Kommunalanleihen, PCY für Schwellenländer-Staatsschuld, HYG und JNK für High Yield und BKLN für Senior Loans.
+- Der CRB-Index soll einen breiten Rohstoffkorb abbilden. Er umfasst 22 Commodities und reicht bis in die 1950er Jahre zurück.
+- Der Agrar-ETF DBA enthält unter anderem Mais, Sojabohnen, Zucker, Rinder, Kaffee und Kakao. Der Rohstofffonds DBC umfasst Energie, Edelmetalle, Landwirtschaft und Industriemetalle; mehr als 50 Prozent des Index sind energielastig.
+- Vor der Finanzkrise 2008 hatten Commodities eine negative Korrelation und relativ gesehen eine attraktive Sharpe Ratio. Im Vergleich 1970 bis 2006 lag die Korrelation des S&P GSCI zu Aktien bei minus 0,04, zu Anleihen bei minus 0,04 und zu Cash bei minus 0,02.
+- Ohne die Annahme, dass Noise-Trader-Risiko marktweite ist oder das Arbitragekapital knapp, können Arbitrageure zu stark diversifizieren und handeln aggressiver.
+- Sind die Missverständnisse über einzelne Assets unkorreliert und ist jedes Asset klein relativ zum Markt, beseitigt eine große Zahl kleiner Arbitrageure die Fehlbewertung aus demselben Grund, aus dem idiosynkratisches Risiko im Capital Asset Pricing Model nicht bepreist wird; diese Ross-Arbitrage (Ross 1976) funktioniert nicht, wenn das Sentiment korreliert ist oder die Märkte segmentiert sind.
+- Ist das Noise-Trader-Risiko je Asset rein idiosynkratisch, wird es im Gleichgewicht nicht bepreist; damit es bepreist wird, muss es systematisch sein, und die betroffenen Papiere haben dann korrelierte Renditen, selbst wenn sie fundamental unkorreliert sind und nur die Noise-Trader-Nachfrage gemeinsam wirkt.
+- Beeinflusst das Risiko aus der Unvorhersagbarkeit künftiger Anlegerstimmung viele Titel zugleich, wird es wie das Noise-Trader-Risiko im Gleichgewicht bepreist und lässt sich nicht wegdiversifizieren.
+- Unterliegen neben Closed-End-Fonds genug weitere Aktien derselben Stimmung individueller Anleger, ist dieses Stimmungsrisiko nicht diversifizierbar und wird bepreist; in den USA sind kleinere Aktien der genannte Fall.
+- Ist eine Panik auf einen Markt beschränkt, der nur einen kleinen Teil des Gesamtvermögens ausmacht, schützt Diversifikation vor Liquidationen: die Arbitrageure verkaufen ihre liquidesten Titel, um die Barforderungen der Gläubiger zu erfüllen, und das Gleichgewicht kann sich wiederherstellen.
+- Dieser Verkauf drückt die Preise aller Titel, die zur Beschaffung der Mittel liquidiert werden. Liquidationen in einem Markt können so zu Liquidationen in anderen Märkten werden, besonders wenn die Schocks groß genug sind, erhebliche freiwillige und unfreiwillige Verkäufe auszulösen.
+- Im Extrem fallen alle Titel gemeinsam, und Diversifikation löst das Problem nicht, vor allem wenn die Arbitrageure hoch gehebelt sind. Das Modell lässt finanzielle Ansteckung zu, ohne dass ein fundamentaler Grund die Märkte verbinden müsste.
+- Spezialisiertes Wissen begrenzt, wie weit Arbitrageure diversifizieren können. Die Korrelationen zwischen den Assetklassen, die sie interessieren, können in Krisen scharf steigen und die Diversifikation als Schutz gegen erzwungene Liquidation unzureichend machen.
+- Liquidationen in einem Markt können in Liquidationen in anderen Märkten übergehen, besonders wenn die Schocks groß genug sind, um neben unfreiwilligen auch erhebliche freiwillige Liquidationen auszulösen.
+- Im Extrem fallen alle Papiere gemeinsam, und Diversifikation löst das Problem nicht, vor allem wenn die Arbitrageure hoch gehebelt sind.
+- Das Modell lässt finanzielle Ansteckung zu, ohne dass ein fundamentaler Grund besteht, warum verschiedene Märkte sich gemeinsam bewegen müssten.
 
 ## Funktionsweise
 
@@ -234,6 +271,7 @@ aktualisiert: 2026-11-29
 - Durch Hinzufügen von Symbolen erreicht man schnell abnehmende Grenzerträge.
 - Eine große Menge von Symbolen mit statistisch unabhängigen Trades zu finden, ist unwahrscheinlich.
 - Anleger halten typischerweise Anleihen zur Diversifikation von Aktien und zur Senkung der Volatilität; Aktien und Anleihen waren seit 1973 aber fast 70 Prozent der Zeit positiv korreliert.
+- Verzögerte Liquidationen, Diversifikation und Arbitrageure, deren Mittel nicht auf vergangene Performance reagieren, mildern die Instabilität performanceabhängiger Arbitrage, beseitigen sie aber voraussichtlich nicht vollständig, besonders nicht in einer Krise.
 
 ## Beispiele
 
@@ -251,6 +289,7 @@ aktualisiert: 2026-11-29
 - Der babylonische Talmud sagte vor 1.500 Jahren, ein Mann solle sein Geld zu einem Drittel in Land, einem Drittel in Ware und einem Drittel griffbereit halten; Prediger 11,2 rät, den Anteil auf sieben oder sogar acht zu teilen.
 - Laut Investment Company Institute gab es 1965 nur 170 Fonds mit 35 Milliarden Dollar Vermögen und 2012 bereits 7.596 Fonds mit über 13 Billionen Dollar.
 - Internationale Fonds gibt es für US-Anleger seit den 1960ern; institutionelle internationale Diversifikation setzte in den 1970ern ein.
+- Royal Dutch läuft mit dem niederländischen Markt mit und Shell mit dem britischen, sodass sich das Paarrisiko nicht als rein firmenspezifisch wegdiversifizieren lässt (Froot und Dabora 1998).
 
 ## Unterschiedliche Quellenpositionen
 

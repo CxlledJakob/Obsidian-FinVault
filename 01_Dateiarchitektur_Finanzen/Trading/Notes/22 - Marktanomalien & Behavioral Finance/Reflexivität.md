@@ -41,6 +41,31 @@ aktualisiert: 2026-11-29
 - Wer den Wert rechnet, um den Preis herauszufordern, soll den Preis nicht in die Rechnung setzen. Die Praxis erzeugt Zirkularität, der Anker driftet.
 - Der zugehörige Grundsatz lautet: der Preis ist, was man zahlt, der Wert ist, was man bekommt.
 - Fair Value ist als Exit Value definiert, der Verkaufserlös eines Aktivums oder der Betrag, den ein Dritter für die Übernahme einer Schuld zahlt. Für den fundamentalen Anleger zählt der Wert im Einsatz im Geschäft, nicht der Liquidationswert, außer bei Finanzaktiva und bei Werten aus der Exposition zu Marktpreisen.
+- Soros (1987, 1998) beschreibt den Handel als Wette auf das künftige Verhalten der Menge und nicht auf die Fundamentaldaten; Beispiele sind der Konglomerate-Boom der 1960er und der REIT-Boom der 1970er.
+- Der erste Kursanstieg der Konglomerate, mitverursacht durch Käufe von Spekulanten, erlaubte es den Firmen, über Zukäufe höhere Gewinne auszuweisen, und dieser ausgewiesene Gewinnanstieg zog weitere uninformierte Käufer an, sodass die Preise weiter stiegen.
+- Die informierte Strategie war nach Soros nicht der Leerverkauf im Vorgriff auf den Zusammenbruch, der erst 1970 kam, sondern der Kauf im Vorgriff auf weitere Käufe der schlecht Informierten.
+- Als die Kurssteigerungen aufhörten und die Konglomerate die Erwartungen nicht erfüllten, brachen die Kurse zusammen. Verkäufe und möglicherweise Leerverkäufe brachten sie am Ende auf die Fundamentaldaten oder darunter; die frühen Käufe des smarten Geldes können die Abweichung verstärkt haben, weil sie die Renditeerwartungen der Noise Trader hoben.
+- Dieselbe Rückkopplung von Kurs, ausgewiesenem Gewinn und weiterer Nachfrage erzählt Soros für die REITs.
+- Als Antwort auf die ersten Preissteigerungen erhöht Smart Money das Angebot der begehrten realen Assets und der Ansprüche darauf, indem Tulpen vermehrt, Eisenbahnen gebaut, Land erschlossen und Holdinggesellschaften und Konglomerate organisiert werden.
+- Auf den Crash einer Blase folgen oft eine schwere Finanzkrise und eine Depression, eher entlang der Diskussion in Kapitel 4, und das Modell bildet diese Folgen nicht ab.
+- Der Crash des US-Eisenbahnbooms von 1873 und der große Crash von 1929 wurden beide von schweren Depressionen gefolgt, die durch die schwere Störung des Finanzsystems verursacht worden sein können.
+- Marktineffizienz zählt wahrscheinlich für die reale Investition, besonders in extremen Lagen, und nicht nur für eine Umverteilung von Noise Tradern zu Arbitrageuren und Firmen.
+- Das Timing von Emissionen allein heißt nicht, dass die Investition sich danach richtet: Firmen können überteuerte Papiere ausgeben und den Erlös in Kasse oder fair bewertete Papiere legen und so Altaktionäre und Manager begünstigen, ohne mehr reale Investition zu binden.
+- Umgekehrt können Firmen unterbewertete Aktien zurückkaufen und die Dividende senken und so ihre Aktionäre begünstigen, ohne die Investition zu kürzen.
+- Morck, Shleifer und Vishny (1990) und Stein (1996) legen nahe, dass Firmen solche Finanzarbitrage betreiben und die reale Investition ohne Rücksicht auf die Marktbewertung festlegen.
+- De Long et al. (1989) zeigen ein Modell, in dem Firmen ihre Investitionspläne im Voraus binden müssen und es rational ist, Ineffizienzen des Aktienmarkts die Investition beeinflussen zu lassen; welche der beiden Möglichkeiten die Wirklichkeit besser beschreibt, ist kaum verstanden.
+- Wer weiter überteuerte Papiere ausgeben will, muss einen Teil des Erlöses investieren, um spätere Käufer von guten Gelegenheiten zu überzeugen, und investiert dabei möglicherweise in schlechte Projekte.
+- Die Florida-Landblase war keine rein finanzielle Transaktion: Unternehmer steckten erhebliche Mittel in die Erschließung und den Verkauf von Land in Florida, um fremdes Kapital anzuziehen.
+- Eisenbahnbauer mussten tatsächlich Bahnen bauen, oft zu viele, um Außenfinanzierung zu bekommen, sodass das Hochpumpen eine Verzerrung der realen Investition verlangt und nicht nur Finanzarbitrage der Firmen.
+- Überbewertung kann Firmen profitable Projekte finanzieren lassen, die sie wegen unvollkommener Kapitalmärkte sonst nicht finanzieren könnten.
+- Sind die Kapitalmärkte nicht entwickelt genug, um alle privat profitablen Projekte zu finanzieren, spielen Blasen eine äußerst positive gesellschaftliche Rolle, und der Nutzen ist noch größer, wenn die gesellschaftliche Rendite der Investition die private übersteigt.
+- Keynes (1931) schrieb zur Verteidigung des Booms der 1920er, ein Teil der Investition sei zweifellos schlecht beurteilt und unfruchtbar gewesen, der Reichtum der Welt sei in den fünf Jahren 1925 bis 1929 aber so stark gewachsen wie in irgendwelchen anderen zehn oder zwanzig Jahren ihrer Geschichte.
+- Selbst wer die Bewertung der Internetaktien der letzten Jahre für eine Blase hält, erkennt an, dass deshalb viele kreative Unternehmer in dieses Feld gegangen sind, was angesichts möglicherweise erheblicher externer Nutzen der Innovation effizient sein kann.
+- Vergleichbare Argumente lassen sich vielleicht für die Volkswirtschaften Lateinamerikas und Asiens in den 1980ern und 1990ern vorbringen.
+- Die Kehrseite der Börsenbooms sind Paniken, und historisch folgten auf viele davon lange Depressionen und scharfe Kürzungen der realen Investition; Kindleberger (1978) bringt viele Beispiele, und das verstörendste aus den USA ist die Große Depression nach dem Crash von 1929.
+- Der Aktiencrash von 1929 hat nicht auf das überreagiert, was kommen sollte, und die Kurse fielen noch mehrere Jahre, doch er kann den Zusammenbruch von Investition und realer Aktivität verschärft und die Depression verschlimmert haben.
+- Allgemeiner führen Zusammenbrüche der Kurse zu Zusammenbrüchen der Beleihungswerte und zu möglicherweise höchst ineffizienten Liquidationen und Investitionseinbrüchen, wie die asiatische Krise deutlich zeigt.
+- Die Evidenz weist auf potenziell hohe Kosten der Marktineffizienz, und wie stark sie die reale Investition trifft, ist weitgehend unerforscht.
 
 ## Funktionsweise
 
@@ -60,6 +85,10 @@ aktualisiert: 2026-11-29
 ## Beispiele
 
 - GE 2001: erwartete Erträge auf das Planvermögen von 4.327 Millionen Dollar, 22,0 Prozent des Gewinns vor Steuern. IBM: 53,1 Prozent des operativen Vorsteuergewinns 1998 und 45,9, 51,5 sowie 57,2 Prozent in den drei Folgejahren. Die erwarteten Renditen lagen um 2000 bei 9,5 bis 10 Prozent, während langfristige Staatsanleihen nur noch 5,5 Prozent rentierten, nach 8 Prozent früher.
+- Nach der South Sea Bubble galt in England über ein Jahrhundert lang ein Verbot, Aktiengesellschaften ohne ausdrückliche Erlaubnis des Parlaments zu gründen.
+- Der Zusammenbruch der Blase argentinischer Anleihen brachte einen Staatsstreich und schwere Beschränkungen ausländischer Anlage.
+- Der Crash von 1929 führte zum Glass-Steagall Act, zum Public Utility Holding Company Act, zur Gründung der SEC und zu vielen weiteren Regeln der Finanzmärkte.
+- Die wirtschaftlichen Folgen dieser politischen Reaktionen reichen erheblich weiter, als das Modell zulässt.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Akkumulation
@@ -44,6 +44,8 @@ aktualisiert: 2026-10-30
 - Nach Chaiken beherrscht bullische Akkumulation den Tag, wenn der Markt über der Mitte seiner Tagesspanne schließt, und dieser Tag soll höhere Preise vorhersagen.
 - Nur ein Schluss am Hoch des Tages weist das gesamte Tagesvolumen als positiven Akkumulationswert zu; liegt der Schluss in der Spanne, wird nur ein Bruchteil des Volumens der Akkumulation zugeordnet.
 - Die Vermutung zum negativen Volumen lautet, die Marktrichtung an Tagen mit fallendem Volumen spiegele die Akkumulation, also den Kauf, oder die Distribution der Informierten.
+- Goodman (1968) formuliert ein informelles Theorem des Chartismus, das die Phasen einer Preisbewegung in Akkumulation, Distribution und Liquidation einteilt, und diese drei Kategorien entsprechen eins zu eins den Perioden des Modells.
+- Akkumulation umfasst Käufe informierter Investoren in Erwartung eines künftigen Preisanstiegs und zeigt sich durch höheres Volumen und durch Aufwärtsdruck auf den Preis.
 
 ## Funktionsweise
 

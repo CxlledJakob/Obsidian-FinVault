@@ -190,6 +190,42 @@ aktualisiert: 2026-11-29
 - Ein Screen vernachlässigter Aktien kauft Titel, denen wenige Analysten folgen. Die Begründung: Die Herde, die Moden folgt, hat sie für uninteressant gehalten, und sie sind unterbewertet.
 - In heißen IPO-Märkten begründen Investmentbanken den Ausgabepreis mit den Multiples früherer Angebote und setzen die Multiples höher, um das Mandat zu gewinnen. So entsteht ein Schneeballsystem ohne Bezug zum Fundamentalwert. Die Kurse der Vergleichsfirmen perpetuieren die Blase.
 - Bei Teleservicing-Firmen 1995 und 1996 wurden hohe IPO-Preise mit dem erwarteten Outsourcing begründet, und die Multiples schaukelten sich hoch. Jeffrey Kessler von Lehman Brothers sagte am 15. September 1998 im Wall Street Journal, der jeweils erfolgreiche Bieter habe die eigene als vernünftig angesehene Bewertung teils um über fünf Multiple-Punkte überboten. Die Kurse dieser Firmen fielen nach dem Boom stark.
+- Parabolische Bewegungen haben eine herden- oder blasenartige Mentalität; den Gipfel zu treffen ist nahezu unmöglich und verliert typischerweise Geld.
+- Nach Keynes können Märkte länger irrational bleiben, als man zahlungsfähig bleiben kann.
+- Paraboliken steigen euphorisch und wirken endlos, kollabieren aber fast alle so schnell, wie sie gestiegen sind; genannt werden der Nikkei 1989, der Nasdaq 2000 und Silber 1980.
+- Selbst wer nur die vergangene Preisentwicklung kennt, sieht, dass Preise früherer Paraboliken zum Mittel zurückkehren; die offene Frage ist nicht ob, sondern wann.
+- Bei Gold stützen negative Realzinsen und die Ausweitung von Fiatgeld höhere Preise; sehen Elliotticianer eine vierte Welle, bleibt weiteres Aufwärtspotenzial, steigen die Realrenditen und verlassen die Märkte die Krise, ist ein weiterer Abverkauf wahrscheinlich.
+- Zu verstehen, wann die Massenpsychologie ihren Höhepunkt erreicht, kann einem Makro-Trader große Gewinne bringen, ist aber eines der am schwersten vorherzusagenden und zu quantifizierenden Dinge, weil es an menschlicher Psychologie hängt.
+- Das für historische Beispiele genannte Buch ist Extraordinary Popular Delusions and the Madness of Crowds von Charles Mackay.
+- IPOs sind gute Stimmungsindikatoren für Marktgipfel, weil der Experte des Feldes am ehesten spürt, wann ein Markt am oder nahe dem Hoch ist.
+- Die Euphorie über Quantitative Easing, Bevölkerungswachstum, China und Schwellenländerwachstum trieb Rohstoffe auf neue Höchststände; der Börsengang von Glencore im Mai 2011 lag nahe den Allzeithochs des CRB Index.
+- Dasselbe Muster wird für den Goldman-Sachs-Börsengang 1999 vor dem Platzen der Tech-Blase und für den Blackstone-Börsengang im Juni 2007 genannt, kurz bevor die Renditen von US-Investment-Grade-Unternehmensanleihen gegenüber zehnjährigen Treasuries ausbrachen.
+- Der Glencore-Börsengang am 19. Mai 2011 lag nahe den Allzeithochs des CRB Index, nach einer Rohstoffhausse, die von der Euphorie über Quantitative Easing, Bevölkerungswachstum, China und Schwellenländer getragen war.
+- Der Goldman-Sachs-Börsengang am 3. Mai 1999 lag vor dem Kollaps der Tech-Blase.
+- Der Blackstone-Börsengang am 21. Juni 2007 lag kurz bevor der Spread aus der Rendite von US-Investment-Grade-Unternehmensanleihen und der zehnjährigen US-Treasury ausbrach.
+- Magazincover, etwa von Time, timen Gipfel und Tiefs auffällig, sind aber keine genaue Methode, das Platzen einer Blase zu treffen; nützlich sind sie als Stimmungsindikator.
+- Das Timing des Platzens einer Blase ist unmöglich.
+- Das Time-Cover vom 14. September 1987 war bullisch zum Aktienmarkt; am 19. Oktober 1987, Black Monday, fiel der S&P 500 an dem Tag um 20 Prozent.
+- Das Time-Cover vom 2. November 1987 trug den Titel The Crash: After a Wild Week on Wall Street, the world is different; anschließend erreichte der S&P 500 seine Tiefs und rallyte deutlich.
+- Das Time-Cover vom September 1999 mit GetRich.com lag sechs Monate vor den Nasdaq-Hochs im März 2000, als das Kurs-Gewinn-Verhältnis zeitweise über 200 stieg.
+- In den späten 1990ern sahen S&P 500, Nasdaq und der Technologiesektor einen Boom mit zuvor nicht gesehenen KGVs, und viele Firmen wurden ohne Gewinne beispiellos bewertet.
+- Die Evidenz von Kahneman und Tversky beseitigt die Verteidigung, irrationale Orders höben sich auf: Menschen weichen nicht zufällig, sondern überwiegend gleichgerichtet von der Rationalität ab, sodass Käufe und Verkäufe hoch korreliert sind und viele zugleich dieselben Papiere kaufen oder verkaufen wollen.
+- Folgen Noise Trader den Fehlern der anderen, indem sie Gerüchten zuhören oder Nachbarn nachahmen, wird das Problem schärfer (Shiller 1984); das Investor Sentiment sind die gemeinsamen Urteilsfehler einer erheblichen Zahl von Anlegern und nicht unkorrelierte Zufallsfehler.
+- Professionelle Manager können herden und die Aktien wählen, die andere Manager wählen, um nicht zurückzufallen und schlecht dazustehen (Scharfstein und Stein 1990).
+- Soros beschreibt seinen Erfolg damit, nicht auf Fundamentaldaten zu setzen, sondern auf das künftige Verhalten der Menge.
+- Im Konglomerate-Boom der 1960er wurden schlecht informierte Anleger von den steigenden ausgewiesenen Jahresgewinnen angezogen; der erste Preisanstieg, mitverursacht von Spekulanten, steigerte ihren Appetit, weil er einen Trend erzeugte, und weitere Käufe trieben die Preise höher, bis der Markt 1970 zusammenbrach.
+- Bagehot (1872): Besitzer von Ersparnissen drängen in alles, was vordergründig etwas verspricht, und wenn sich diese Anlagen mit hohem Gewinn verkaufen lassen, drängen sie immer stärker hinein. Zuerst lockt der hohe Zins, dann wird der Gewinn aus dem Verkauf des Kapitalstocks zur Hauptsache; die Manie dauert, solange solche Verkäufe möglich sind.
+- Kindleberger (1978): Insider destabilisieren, indem sie den Preis hinauftreiben und an der Spitze an Außenstehende verkaufen, die oben kaufen und unten verkaufen. Professionelle Insider übertreiben Aufschwünge und Abstürze anfangs; die Amateure draußen sind Opfer einer Euphorie, die sie spät ansteckt.
+- Investment-Pools, früher im Jahrhundert verbreitet, waren ausdrücklich darauf angelegt, Positive-Feedback-Trader anzustacheln.
+- Case und Shiller (1988): Hauskäufer in Städten mit rasch gestiegenen Preisen erwarten eine viel stärkere künftige Steigerung als Käufer in Städten mit stagnierenden oder gefallenen Preisen.
+- Der Anteil der US-Aktien in der Hand institutioneller Investoren stieg von 26 Prozent im Jahr 1980 auf 53 Prozent im Jahr 1996, bei den größten Aktien noch stärker (Gompers und Metrick 1999).
+- Viele dieser Institutionen sind selbst Indexfonds auf den S&P 500, und viele Pensions- und Publikumsfonds werden an der Performance relativ zum S&P gemessen und halten deshalb S&P-Aktien, um den Tracking Error zu begrenzen.
+- Viele institutionelle Investoren kümmert die absolute Bewertung der gehaltenen Aktien nicht, weil sie nicht nach der absoluten Performance bezahlt werden, sondern nach der Performance relativ zu dem Index, den sie nahezu halten.
+- Die kluge Strategie kann weit davon entfernt sein, gegen den Index zu wetten, und stattdessen darin bestehen, im Index zu bleiben oder bewusst in den Index zu wechseln: wenn du sie nicht schlagen kannst, schließ dich ihnen an.
+- Manche Pensionspläne, enttäuscht von der schlechten relativen Performance ihrer Manager, könnten selbst auf passives Investieren im S&P 500 umsteigen.
+- Dieses Mitlaufen der Arbitrageure erzeugt destabilisierende statt stabilisierende Spekulation.
+- Bilden verschiedene Investoren verschiedene Modelle der Zukunft und handeln sie miteinander, ist das Handelsvolumen erheblich, besonders wenn die Modelle verschiedene Nachfragen erzeugen.
+- Führen die Modelle zu ähnlichen Prognosen, versuchen die Investoren dieselben Papiere zur selben Zeit zu kaufen und treiben die Preise ohne jede fundamentale Nachricht nach oben.
 
 ## Funktionsweise
 
@@ -203,6 +239,10 @@ aktualisiert: 2026-11-29
 - Es ist urtümlich, analog zum Tier, das bei der Menge bleibt, um das Angriffsrisiko zu senken, und tief in Hirnchemie und DNA verankert.
 - Kandasamy und Koautoren 2014: steigende Volatilität erhöht Cortisol anhaltend und macht risikoaverser; das kann erklären, warum viele Privatanleger in Herden an oder nahe Markttiefs verkaufen.
 - Längerfristig führt ein Aufholprozess über Herdenverhalten und den Bandwagon-Effekt zur Überreaktion und ergänzt Anchoring, Bestätigung und den Dispositionseffekt.
+- Manager von Pensions- und Publikumsfonds unterliegen denselben Verzerrungen wie private Anleger und zusätzlich den Verzerrungen der Delegation fremden Geldes (Lakonishok et al. 1992).
+- Sie können Portfolios wählen, die übermäßig nahe an der Benchmark liegen, etwa am S&P 500, um das Risiko zu mindern, diese Benchmark zu untertreffen.
+- Sie können zuletzt gut gelaufene Aktien künstlich ins Portfolio nehmen und zuletzt schlecht gelaufene verkaufen, damit die Berichte zum Jahresende gut aussehen; für Pensionsfondsmanager gibt es Evidenz für solches Window-Dressing (Lakonishok et al. 1991).
+- Im Einklang mit diesen kostspieligen Verzerrungen unterperformen Pensions- und Publikumsfondsmanager im Durchschnitt passive Strategien (Ippolito 1989, Lakonishok et al. 1992) und können in manchen Lagen selbst die maßgeblichen Noise Trader sein.
 
 ## Voraussetzungen
 

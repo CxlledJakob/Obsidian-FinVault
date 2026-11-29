@@ -26,6 +26,13 @@ aktualisiert: 2026-11-29
 - Marktpreise fallen in Erwartung von Rezessionen, sodass die durch Rückwärtsrechnen gewonnenen erwarteten Renditen steigen können. Der konservative Anleger bewertet sie gegen eine höhere Benchmark der geforderten Rendite.
 - Weil die angemessene geforderte Rendite unbestimmt bleibt, ist die Übung vage. Konservativ zu denken ist dennoch gute Praxis.
 - Bei erheblicher Unsicherheit der Wirtschaft insgesamt verlangt der Anleger eine höhere Rendite, weil Risiko eine höhere Rendite erfordert.
+- Fällt der ISM, der US-Name des Einkaufsmanagerindex, unter 50, tritt die USA typischerweise in eine Rezession ein. In Abbildung 8.14 markieren schattierte Regionen Rezessionen.
+- Scharfe Steigungsänderungen des PMI und Abweichungen vom Mittelpunkt 50 geben starke Signale und führen oft Aktienrallyes und -verkäufe. Die Skala liegt in den meisten Ländern bei 0 bis 100.
+- In den USA macht der Konsum mehr als 70 Prozent des BIP aus. Der Consumer Confidence Index des Conference Board misst den Optimismus der Verbraucher über die Wirtschaft. Höherer Optimismus macht Ausgaben wahrscheinlicher, geringere Sicherheit das Gegenteil, Abbildung 8.17.
+- Die Umfrage fragt geplante Käufe von Häusern, Autos und großen Haushaltsgeräten sowie Reiseabsichten. Der Optimismus übersetzt sich wahrscheinlich in Konsum, schließlich in das BIP und damit in die Aktienperformance.
+- 1987 und 2007 lag die Jahresveränderung der Rohstoffpreise über dem mittleren Bereich. Darauf folgten inflatorische Drücke und in beiden Fällen deutliche Marktverkäufe, Abbildung 8.12.
+- Eine Inversion weiter außen auf der Zinskurve bedeutet typischerweise, dass der Markt Ausfallrisiko einpreist. Liegt sie näher am kurzen Ende und ist sie weniger steil, sind eher Zinssenkungen wahrscheinlich. Diese Lage ist ein übliches Maß, um Rezessionen vorherzusagen.
+- An der portugiesischen Kurve lag die Fünfjahresrendite um mehrere Prozentpunkte höher, die Kurve war also invertiert. Weitere europäische Inversionen derselben Zeit zeigten Griechenland (PXGR), Spanien (PXSP), Italien (PXIT) und Belgien (PXBE).
 
 ## Funktionsweise
 

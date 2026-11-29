@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/24 - Makroökonomie/24 - Makroökonomie|24 - Makroökonomie]]"
 weitere_hauptthemen: []
 unterthema: "Wachstum und Inflation"
@@ -10,19 +10,20 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Lohnwachstum
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Der durchschnittliche Stundenverdienst in der Veröffentlichung der Nonfarm Payrolls zeigt, ob die Arbeiter über die Zeit je Stunde mehr oder weniger Geld verdienen.
+- Mit höheren Löhnen und höherer Ersparnis geben die Konsumenten tendenziell mehr aus. Die Sparquote über die Zeit gibt deshalb einen Hinweis auf künftige Ausgaben.
+- Die Sparquote ist das verfügbare Einkommen minus den Konsum. Haushalte können zusätzlich leihen.
 
 ## Funktionsweise
 

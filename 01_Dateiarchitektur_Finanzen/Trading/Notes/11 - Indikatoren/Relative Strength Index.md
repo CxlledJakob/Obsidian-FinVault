@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Relative Strength Index
@@ -34,6 +34,15 @@ aktualisiert: 2026-11-05
 - Die übliche Interpretation von Indikatoren wie RSI oder Stochastic enthält die Frequenzverzerrungen der Spectral Dilation in ihrer Ausgabe.
 - Das Einfügen des Roofing Filters verändert Nutzung und Interpretation von Standardindikatoren dramatisch und macht sie im Grunde zu neuen Indikatoren.
 - In Abbildung 7.5 verwendet Ehlers für den Standard-RSI einen SuperSmoother als Glättung.
+- Der RSI ist ein Oszillator von J. Welles Wilder aus New Concepts in Technical Trading Systems und misst Stärke oder Schwäche der Schlusskurse.
+- Für Tagescharts wird 14 Tage genutzt, für Wochencharts 14 Wochen; je kürzer die Periode, desto empfindlicher wird der RSI.
+- Der RSI läuft von 0 bis 100; über 70 gilt er als überkauft, unter 30 als überverkauft.
+- Die angegebenen Formeln sind RSI gleich 100 minus 100 geteilt durch 1 plus RS, und RS gleich dem Durchschnitt der Aufwärts-Schlusskurse über x Tage geteilt durch den Durchschnitt der Abwärts-Schlusskurse über x Tage.
+- Auf Bloomberg erzeugt man den RSI mit RSI <GO>.
+- Oszillatoren sind am nützlichsten in nicht trendenden, range-gebundenen Märkten, in denen viele Trendfolge-Strategien nicht funktionieren, und am wertvollsten an den Extremen überkauft und überverkauft.
+- Sie können helfen, das Ende eines Trends zu timen, sind für sich aber nicht so kraftvoll wie Preischart oder Trendanalyse und müssen mit anderen Indikatoren kombiniert werden.
+- Oszillatoren werden unten im Preischart gezeichnet; der Mittelpunkt heißt Nulllinie, auch wenn die Skala von 0 bis 100 läuft und 50 die Nulllinie ist.
+- Kreuzen Oszillatoren nach diesem Text den Mittelpunkt von oben, erzeugen sie ein Kaufsignal; kreuzen sie von unterhalb der Mittellinie, erzeugen sie ein Verkaufssignal.
 
 ## Funktionsweise
 

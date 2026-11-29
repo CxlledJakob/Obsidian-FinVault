@@ -20,6 +20,7 @@ aktualisiert: 2026-11-29
 
 - Asymmetrische Verlustaversion heißt, große Risiken einzugehen, um einen Verlust zu vermeiden, und zugleich risikoavers zu sein, wenn Gewinne möglich sind; das Glossar verweist dazu auf den Dispositionseffekt.
 - Verlustaversion ist die Neigung, Verluste lieber zu vermeiden, als Gewinne zu erzielen; das Glossar verweist dazu auf Risikoaversion.
+- In der Prospect Theory von Kahneman und Tversky (1979) beurteilen Menschen riskante Wetten nach Gewinnen und Verlusten gegenüber einem Referenzpunkt, der von Situation zu Situation wechseln kann, und nicht nach dem Niveau des Endvermögens; die Verlustfunktion ist steiler als die Gewinnfunktion.
 
 ## Kernaussagen
 
@@ -91,6 +92,14 @@ aktualisiert: 2026-11-29
 - Kahneman fand zusammen mit Amos Tversky, dass ein Verlust für die meisten Menschen etwa das Zweieinhalbfache der Wirkung eines gleich großen Gewinns hat: Verluste einer gegebenen Größe fühlen sich deutlich schlechter an, als sich Gewinne ähnlicher Größe gut anfühlen.
 - Menschen haben unterschiedliche natürliche Niveaus der Verlustaversion, und das prägt das Portfolio. Weniger verlustaverse Investoren tendieren zu riskanteren Portfolios als hoch verlustaverse.
 - Der eigene Verlustaversionskoeffizient kann sich mit der jüngeren Erfahrung ändern. Experimente zeigen, dass Menschen Angebote mit positivem Erwartungswert bereitwillig ablehnen, wenn sie kürzlich Verluste erlitten haben; das spricht für einen erhöhten Koeffizienten.
+- Barberis, Huang und Santos (1999) verbinden die Prospect Theory von Kahneman und Tversky (1979) mit dem Befund, dass die Bereitschaft der Investoren zu zocken mit ihren Börsengewinnen steigt (Thaler und Johnson 1990).
+- Viele US-Investoren sitzen auf erheblichen Buchgewinnen, und weil sie so weit über ihrem Einstand liegen, ist ihre Bereitschaft, Risiko zu tragen, extrem hoch, sodass sie die Aktienkurse weiter nach oben treiben.
+- Im Durchschnitt sind die Investoren verlustavers und meiden deshalb Aktien, auch wenn sie das Aktienmarktrisiko in sehr guten Zeiten tolerieren können (siehe auch Benartzi und Thaler 1995).
+- Die Theorie kann das Equity-Premium-Puzzle erklären, den historischen Unterschied von 7 Prozent im Jahr zwischen den Renditen von Aktien und Anleihen in den USA und in anderen Märkten (Mehra und Prescott 1985).
+- Dieselbe Theorie hat Mühe zu erklären, dass Investoren in Boomzeiten tatsächlich hohe Aktienrenditen erwarten.
+- Campbell und Cochrane (1999) erklären die hohen Bewertungen damit, dass Investoren nach sehr guten Zeiten wie den 1980ern und 1990ern außerordentlich risikotolerant sind und eine relativ niedrige erwartete Aktienrendite akzeptieren; abgeleitet wird das aus Schwankungen des Grenznutzens des Konsums.
+- Eine weitere Erklärung niedriger verlangter Renditen lautet, dass die Investoren die Welt als weniger riskant wahrnehmen und deshalb eine niedrigere Rendite auf ihre Aktien verlangen.
+- Diese zweite Erklärung zielt auf die möglicherweise falsche Einschätzung, wie riskant das Halten von Aktien ist, während die Prospect Theory die Toleranz gegenüber einem gegebenen Risikoniveau betrifft.
 
 ## Funktionsweise
 
@@ -100,6 +109,7 @@ aktualisiert: 2026-11-29
 
 ## Anwendung im Trading
 
+- Mit dieser Präferenz wird die allgemeine Abneigung verbunden, Aktien zu halten, bekannt als Equity-Premium-Puzzle (Mehra und Prescott 1985, Benartzi und Thaler 1995).
 
 ## Regeln und Kriterien
 

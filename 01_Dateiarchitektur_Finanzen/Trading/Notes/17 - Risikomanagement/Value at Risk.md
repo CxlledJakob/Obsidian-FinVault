@@ -82,6 +82,9 @@ aktualisiert: 2026-11-29
 - Diese Profile werden in der Finanzstrategieanalyse und in der Default-Planung verwendet.
 - Der Nutzen einer durch das Profil ausgewiesenen niedrigeren Ausfallwahrscheinlichkeit wird gegen die Kosten der Strategie abgewogen, etwa Gebühren für Kreditlinien und die Kosten des Hedgings.
 - Die Webseite des Kapitels enthält eine Übersicht der Value-at-Risk-Maße. Die VaR-Analyse für Schuld steht im Werkzeugkasten.
+- Value at Risk ist das am weitesten verbreitete Risikomaß.
+- Am gebräuchlichsten sind ein tägliches VaR mit 99 Prozent und eines mit 95 Prozent Konfidenz. VaR kann auch über längere Zeiträume gemessen werden.
+- Ein tägliches VaR von 99 Prozent ist sehr konservativ, eines von 95 Prozent ist aggressiver.
 
 ## Funktionsweise
 
@@ -105,6 +108,8 @@ aktualisiert: 2026-11-29
 - Der VaR-Teufelskreis: Volatilität und Korrelation steigen, Fonds stoßen an Limits und verkaufen, dadurch steigen Volatilität und Korrelationen weiter, weitere Fonds müssen verkaufen.
 - Für ein großes diversifiziertes Portfolio ist das Risiko proportional zur Wurzel der Korrelation. Mit mittlerer Aufwärts-Halbekorrelation 0,21 und Abwärtskorrelation 0,38 (1970 bis 2004) ist der VaR mit 1,35 zu multiplizieren und unterschätzt das wahre Risiko um 35 Prozent. Ab 1995, Mittel 0,30 gegen 0,44, sind es 21 Prozent, wenn der VaR auf Aufwärtskorrelationen beruht.
 - Ändern sich die Volatilitäten zugleich, was äußerst wahrscheinlich ist, ist diese Korrektur nur der Anfang. Die Volatilitäten könnten sich gegenüber den aktuellen Niveaus leicht verdreifachen. Die Unterschätzung des im Aktienmarkt eingegangenen Risikos ist potenziell massiv.
+- Das Portfolio wird gebacktestet und die Tage vom schlechtesten zum besten sortiert. Daraus wird eine Normalverteilung der Renditen gebildet.
+- Hat ein Portfolio bei 95 Prozent ein Ein-Tages-VaR von 3 Prozent, wird erwartet, dass es an 1 von 20 Tagen 3 Prozent oder mehr verliert.
 
 ## Voraussetzungen
 
@@ -116,6 +121,7 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Neben dem Konfidenzintervall gibt der Trader sich ein Limit vor, zum Beispiel maximal 5 Prozent Verlust bei einem täglichen VaR von 95 Prozent.
 
 ## Risiken und Grenzen
 

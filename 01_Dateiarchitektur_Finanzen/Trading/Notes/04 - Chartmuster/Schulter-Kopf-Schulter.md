@@ -54,6 +54,16 @@ aktualisiert: 2026-11-29
 - Das abnehmende Volumen, das eine Schulter-Kopf-Schulter-Formation gewöhnlich begleitet, ist mit dem Wellenprinzip vereinbar.
 - Im normalen Elliott-Top hat Welle 3 das schwerste Volumen, Welle 5 etwas leichteres, und Welle b bei Intermediate-Grad oder darunter gewöhnlich noch leichteres.
 - In der Entsprechung als Expanded Flat hat die Impulswelle das höchste Volumen, Welle b gewöhnlich etwas weniger und Welle vier von c das geringste.
+- Kopf-Schulter sind wahrscheinlich die bekanntesten und wichtigsten Umkehrmuster; es gibt ein Top und einen Boden, der Unterschied ist die Richtung des ursprünglichen Trends und der anschließenden Umkehr.
+- Für ein Umkehrmuster muss ein ursprünglicher Trend vorliegen; je länger Trend und Bewegung, desto größer kann das Umkehrmuster werden.
+- Ein Top hat vier Teile: die Nackenlinie wirkt als Unterstützung, der Kurs zeichnet zuerst eine linke Schulter, steigt dann zum Kopf und fällt zur rechten Schulter.
+- Der Schlüssel ist das Volumen: das Hoch der linken Schulter hat das höchste Volumen, der Kopf macht ein neues Hoch auf weniger Volumen, und die rechte Schulter hat typischerweise noch weniger Volumen als der Kopf.
+- Nach der rechten Schulter soll der Preis zur Nackenlinie fallen.
+- Im klassischen Muster bricht der Preis die Nackenlinie nach Edwards und Magee um etwa 3 Prozent, rallyt zur Nackenlinie zurück und fällt dann um den Abstand zwischen Kopf und Nackenlinie.
+- Nach Technical Analysis of Stock Trends von Edwards und Magee soll ein ordnungsgemäßes Kopf-Schulter etwa 18 Monate brauchen; viele Techniker handeln aber auch Stunden- und Tagesmuster.
+- Der Vorteil ist ein sehr günstiges Chance-Risiko, weil die Bewegung groß ist; selbst wenn das Muster nicht immer hält, ist das Verhältnis zugunsten des Händlers verzerrt.
+- Viele Techniker stützen sich bei Umkehrmustern stark auf Volumen und Open Interest.
+- Dieselbe Quelle erwartet nach dem Bruch der Nackenlinie eines bärischen Musters einen Abverkauf von etwa 3 Prozent, dann eine Rally von etwa 3 Prozent, bevor es tiefer bricht.
 
 ## Funktionsweise
 

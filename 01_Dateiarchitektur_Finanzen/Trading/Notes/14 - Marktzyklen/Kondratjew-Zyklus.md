@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/14 - Marktzyklen/14 - Marktzyklen|14 - Marktzyklen]]"
 weitere_hauptthemen: []
 unterthema: "Zeitzyklen"
@@ -10,19 +10,24 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Kondratjew-Zyklus
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Der russische Ökonom Nikolai Kondratjew identifizierte in den 1920er Jahren langfristige Wirtschaftszyklen von grob 50 Jahren.
 
 ## Kernaussagen
 
+- Alle Wirtschaftszyklen durchlaufen danach Expansion, Verlangsamung und Rezession, getrieben von starkem Wachstumsinvestment, das in Kreditbooms und schließlich Kreditbusts mündet.
+- Ein Beispiel ist die Welle der Industriellen Revolution der 1780er Jahre, die um den Krieg von 1812 gipfelte und dann in einen starken Wirtschaftsrückgang und eine Depression führte.
+- In den späten 1890er Jahren boomte die US-Wirtschaft, mit Ausnahme der Panik von 1909, profitierte vom Ersten Weltkrieg und den Roaring Twenties und lief in die Große Depression.
+- Die Welle ist schwer präzise zu messen, hält aber fest, dass Booms und Busts eine wiederkehrende Kraft über lange Zeiträume sind.
+- Zyklen sind periodische Preisänderungen in gemeinsamen, wiederholten Mustern; ihr Zweck ist, Regimewechsel zu projizieren, weil die Wirtschaft im Kapitalismus nie geradlinig steigt, sondern Expansionen und Rezessionen durchläuft.
+- Die wichtigsten Merkmale beim Beobachten von Zyklen sind Phase, Amplitude und Periode: die Phase ist der Stand im laufenden Zyklus, die Amplitude die Höhe von Hoch zu Tief, die Periode der Abstand zwischen den Tiefs.
 
 ## Funktionsweise
 

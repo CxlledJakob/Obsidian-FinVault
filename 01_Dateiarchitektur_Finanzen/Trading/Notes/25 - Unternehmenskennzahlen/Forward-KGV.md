@@ -99,6 +99,10 @@ aktualisiert: 2026-11-29
 - Der Index führt Forward P/E auf den Seiten 79 und 467, Leading P/E auf Seite 79, Levered forward P/E auf Seite 466 und das Forward enterprise P/E auf Seite 486.
 - Der Formelanhang setzt ein unlevered Forward P/E als eigene Größe an.
 - Forward earnings stehen im Index auf Seite 181, die Forward-earnings-Bewertung auf Seite 412.
+- Das Forward-KGV ist mindestens so wichtig wie das laufende KGV, wenn nicht wichtiger.
+- Es ist der aktuelle Kurs geteilt durch den erwarteten Gewinn je Aktie des nächsten Jahres und nutzt den Durchschnitt der Analysten, die den Gewinn einer Aktie oder eines Index prognostiziert haben.
+- Weil Firmen im Zeitverlauf wachsen sollen, liegen die Forward-Gewinnschätzungen für Aktienindizes die meiste Zeit über dem laufenden Gewinn je Aktie.
+- Beim Forward-KGV zählen die Änderung der Analystenerwartungen für den Gewinn je Aktie und das Gewinnwachstum von Jahr zu Jahr.
 
 ## Funktionsweise
 

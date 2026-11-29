@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Bayesianische Inferenz
@@ -74,6 +74,21 @@ aktualisiert: 2026-11-05
 - Ward Edwards (1968) vergleicht menschliches Verhalten mit dem Satz von Bayes, der formal optimalen Regel, wie Meinungen anhand neuer Information zu revidieren sind.
 - Die Meinungsänderung ist sehr geordnet und gewöhnlich proportional zu den aus dem Satz von Bayes berechneten Zahlen, aber im Ausmaß unzureichend.
 - Eine brauchbare erste Näherung an die Daten: Es braucht irgendwo zwischen zwei und fünf Beobachtungen, um die Wirkung einer einzigen Beobachtung auf die Meinungsänderung zu leisten.
+- Die Anleger in Arbitragefonds sind Bayesianer. Sie haben Prior-Überzeugungen über die erwartete Rendite jedes Arbitrageurs und bilden die Posterior-Überzeugung über seine künftigen Renditen allein aus diesem Prior und den beobachteten Arbitragerenditen.
+- Sie erschließen das strukturelle Preismodell nicht aus vergangenen Renditen, weil es hinreichend nichtstationär und hochdimensional ist. Sie kennen die Strategie nicht, die Arbitrageure halten ihr Wissen geheim, und selbst bei mehr Information wäre schwer zu prüfen, ob das Gehörte stimmt; deshalb nutzen sie einfache Aktualisierungsregeln auf Basis der vergangenen Performance.
+- Wie stark die verwalteten Mittel auf vergangene Performance reagieren, ist die Lösung eines Signal-Extraction-Problems mit drei Ursachen schlechter Performance: ein Zufallsfehler, eine Vertiefung der Noise-Trader-Stimmung, also Pech, oder geringere Fähigkeit.
+- Hohe Streuung der Fähigkeit im Querschnitt erhöht die Reaktion der angelegten Mittel auf vergangene Performance. Hohe Varianz der Noise-Trader-Stimmung im Verhältnis zur Streuung der unbeobachteten Fähigkeit senkt diese Reaktion.
+- Ist die Fähigkeit bekannt oder variiert sie nicht zwischen den Arbitrageuren, lässt sich schlechte Performance nur einer Vertiefung des Noise-Trader-Schocks oder einem reinen Störterm zuschreiben, und die geschätzte künftige Rendite des Arbitrageurs steigt. Geld gerade dann abzuziehen, wenn die erwartete Rendite am höchsten ist, ist die rationale gemeinsame Inferenz von unbeobachteter Fähigkeit und künftigen Gelegenheiten aus vergangenen Renditen.
+- Edwards (1968) beschreibt Konservatismus: Personen ändern ihre Überzeugungen angesichts neuer Evidenz in die richtige Richtung, aber dem Betrag nach zu wenig gegenüber einem rationalen Bayesianer, und das umso stärker, je objektiv nützlicher die neue Evidenz ist.
+- Die Meinungsänderung ist nach Edwards gewöhnlich proportional zu den aus dem Bayes-Theorem berechneten Größen, aber im Ausmaß unzureichend; als erste Näherung brauchen zwei bis fünf Beobachtungen so viel wie eine Beobachtung, um die Meinung zu verschieben (Edwards 1968, S. 359).
+- Auf Gewinnmeldungen angewendet heißt das: die Anleger aggregieren die neue Gewinnzahl nicht richtig mit ihrer Vorinformation zur Posterior-Schätzung und untergewichten nützliche statistische Evidenz gegenüber der weniger nützlichen Evidenz, aus der die Vorüberzeugung entstand.
+- Sie halten die Gewinnzahl womöglich für stark vorübergehend und bleiben teilweise bei der alten Gewinnschätzung, sodass der Kurs nur teilweise reagiert.
+- Im Münzbeispiel ist die Münze unfair und zeigt in Wahrheit in 70 Prozent der Fälle Kopf. Der Beobachter weiß das nicht und startet mit gleicher Wahrscheinlichkeit für eine 70-Prozent-Kopf- und eine 70-Prozent-Zahl-Münze.
+- Nach n mal Kopf hintereinander hebt der rationale Bayesianer die Wahrscheinlichkeit der Kopf-Münze entlang der Bayes-Regel; eine Versuchsperson unterreagiert zuerst und springt nach einigen Köpfen zu dem Schluss, die Münze sei noch sicherer eine 70-Prozent-Kopf-Münze, als sie es ist, weil die Serie repräsentativ wirkt.
+- Im Sentiment-Modell aktualisiert der Anleger die Wahrscheinlichkeit q_t, dass Modell 1 den aktuellen Gewinnschock erzeugt, bayesianisch, obwohl sein Gewinnmodell falsch ist: q_t = Pr(S_t = 1 | Y_t, Y_{t−1}, q_{t−1}).
+- Zwei aufeinanderfolgende Schocks desselben Vorzeichens senken q, das Gewicht von Modell 2 steigt; ein Schock mit entgegengesetztem Vorzeichen erhöht q, das Gewicht des mean-reverting Modells 1 steigt.
+- Anders als in einem üblichen Lernmodell wechselt er nie das Prognosemodell. Selbst nach einer sehr langen Gewinnreihe geht er nicht zu einem Random Walk über; er lernt nur, welches der beiden Regime gerade erzeugt.
+- Mathematisch würde er den wahren Random Walk irgendwann lernen, wenn dieser im Träger seiner Vorverteilung läge; psychologisch lernen Menschen langsam und lösen Konservatismus und Repräsentativität schwer ab.
 
 ## Funktionsweise
 

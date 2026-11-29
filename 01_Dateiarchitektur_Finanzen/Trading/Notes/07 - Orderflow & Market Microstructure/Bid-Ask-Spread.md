@@ -77,6 +77,12 @@ aktualisiert: 2026-11-29
 - Die Kostenschwelle η des Pairs-Handels hängt voraussichtlich von Transaktionsgebühren und den Bid-Ask-Spreads der beiden Aktien ab.
 - Vor dem elektronischen Marktplatz musste man für Kauf oder Verkauf von OTC-Papieren verschiedene Brokerhäuser anrufen und die Bid/Offer-Spreads vergleichen, die jeder ihrer Market Maker stellte.
 - Die Bid/Offer-Spreads von OTC-Papieren waren manchmal so groß, dass ein kleines Fahrzeug hindurchgepasst hätte, und machten einen erstklassigen OTC-Market-Maker zum Profitcenter.
+- Unabhängig davon, was das Modell als Position vorschlägt, soll der Bid-Offer-Spread modelliert werden.
+- Bei liquideren Assets ist das ein kleineres Risiko; in manchen Schwellenländern kann der Bid-Offer die Renditen auffressen, besonders bei High-Frequency-Strategien.
+- Beim Modellieren des Downside wird das Illiquiditätsrisiko komplexer: fallen die Märkte scharf wie in der Finanzkrise, weiten sich die Bid-Offers und das Volumen fällt.
+- Dieses zusätzliche Risiko fängt ein Backtest womöglich nicht.
+- Die Bank of England und Citigroup veröffentlichen nützliche Liquiditätsindizes.
+- Crashes lassen sich nicht vorhersagen, und in Krisen schadet die Illiquidität stärker.
 
 ## Funktionsweise
 

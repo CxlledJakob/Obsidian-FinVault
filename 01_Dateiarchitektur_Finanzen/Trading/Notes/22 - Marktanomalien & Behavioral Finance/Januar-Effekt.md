@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Januar-Effekt
@@ -30,6 +30,17 @@ aktualisiert: 2026-11-05
 - Die Januar-Dummy besteht aus 39 Wiederholungen einer Eins gefolgt von elf Nullen.
 - Nach der Dummy verschwinden in der Stichproben-Autokorrelation der Residuen die seriellen Korrelationen auf den Lags 12, 24 und 36 weitgehend, das saisonale Muster von Decile 1 ist damit entfernt.
 - Die Decile-Reihen nach Marktkapitalisierung von NYSE, AMEX und NASDAQ in Übung 2.4 laufen von Januar 1970 bis Dezember 2008 und stammen von CRSP.
+- Von 1926 bis 1996 betrug die annualisierte Gesamtrendite des größten NYSE-Dezils 9,84 Prozent und die des kleinsten Dezils 13,83 Prozent (Siegel 1998, S. 93); die Mehrrendite der kleinen Aktien konzentrierte sich auf den Januar, in dem das kleinste Dezil das größte im Schnitt um 4,8 Prozent schlug.
+- Es gibt keinen Beleg, dass kleine Aktien im Januar nach üblichen Risikomaßen entsprechend viel riskanter wären.
+- Unternehmensgröße und das Bevorstehen des Januars sind dem Markt bekannt, die Überschussrenditen beruhen also auf veralteter Information und widersprechen der halbstrengen Effizienz.
+- Sowohl der Small-Firm-Effekt als auch der Januar-Effekt scheinen in den letzten 15 Jahren vor dem Buch verschwunden zu sein, und die frühere Januar-Konzentration ist ein Problem für eine reine Risikodeutung.
+- Brauer und Chang (1990) finden einen Januar-Effekt in den Preisen von Closed-End-Fonds, obwohl die Preise der Fondsportfolios keinen Januar-Effekt zeigen. In den Daten dieses Kapitels ist die mittlere Änderung des wertgewichteten Abschlags im Januar signifikant negativ, die Abschläge schrumpfen also im Januar.
+- Ritter (1988) erklärt 40 Prozent der Variation des Turn-of-the-Year-Effekts von Jahr zu Jahr mit den Käufen und Verkäufen individueller Anleger. Das passt dazu, dass die Fondskurse von diesem Handel und nicht nur von den Fundamentaldaten geprägt sind.
+- Dieselbe Regression der Dezilrenditen auf Markt und Abschlagsänderung ohne die Januar- und Dezemberbeobachtungen lässt die Koeffizienten der Abschlagsänderung für alle zehn Dezile auf dem 1-Prozent-Niveau signifikant, und die Monotonie in der Größe bleibt erhalten. Der Zusammenhang von Tabelle 3.3 ist damit nicht auf den Jahreswechsel beschränkt.
+- Brauer und Chang (1990) finden zudem keinen Januar-Effekt in den Portfoliobeständen der Closed-End-Fonds. Das spricht gegen die Erklärung, die Fonds hielten kleine, dünn gehandelte Aktien, deren veraltete Preise den Nettoinventarwert verzerren.
+- Die überlegenen Januarrenditen kleiner Firmen hatten in den Vereinigten Staaten sieben Jahrzehnte angehalten und sind in den letzten 15 Jahren verschwunden.
+- Ein Portfolio kleiner Firmen, das in jedem Januar zusätzlich 5 Prozent verdient, ist das Beispiel einer völlig offensichtlichen Regularität, die sieben Jahrzehnte bestehen kann.
+- Wenn letztlich effizient heißen soll, dass eine solche Januar-Prämie sieben Jahrzehnte überlebt, dann könnten die Märkte letztlich effizient sein; letztlich effizient heißt damit aber nicht effizient.
 
 ## Funktionsweise
 

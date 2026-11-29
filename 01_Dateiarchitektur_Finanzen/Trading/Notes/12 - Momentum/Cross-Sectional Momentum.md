@@ -96,6 +96,20 @@ aktualisiert: 2026-11-29
 - George und Hwang (2004) zeigen an US-Aktien von 1963 bis 2001, dass das Verhältnis des aktuellen Kurses zum 52-Wochen-Hoch einen großen Teil der Momentum-Gewinne erklärt. Die Nähe zum Hoch plus die höchsten Renditen der letzten sechs Monate schlug die höchsten Sechsmonatsrenditen allein, und die Nähe dominierte die Prognosekraft der vergangenen Renditen.
 - Absolute Momentum fängt etwas signifikantes querschnittliches Momentum-Beta ein.
 - Relatives-Stärke-Momentum, also die Performance gegenüber Vergleichswerten, hat bei Forschern und Anlegern die meiste Aufmerksamkeit auf sich gezogen und ist dennoch eine nachgeordnete Sicht auf die Preisstärke.
+- Der größte Teil der Anomalien, die das Sentiment-Modell erklären soll, stammt aus dem Querschnitt der Aktienrenditen, vor allem aus den USA; neuere Arbeiten finden ähnliche Muster in anderen Ländern.
+- Chan, Jegadeesh und Lakonishok (1996) bilden monatlich von Januar 1977 bis Januar 1993 zehn gleichgewichtete Portfolios nach der Sechsmonatsrendite, mit Bruchpunkten nur aus NYSE-Titeln, und nehmen alle inländischen NYSE-, AMEX- und Nasdaq-Hauptlinien mit CRSP- und COMPUSTAT-Deckung auf.
+- In dieser Stichprobe liegt das Verliererdezil der vorangegangenen sechs Monate in den sechs Monaten nach der Bildung im Durchschnitt fast neun Prozent unter dem Gewinnerdezil.
+- Die durchschnittliche Rendite der sechs Monate nach der Bildung beträgt im niedrigsten Dezil 0,061 und im höchsten 0,149; im ersten Jahr danach 0,143 gegen 0,297, im zweiten Jahr 0,205 gegen 0,199 und im dritten Jahr 0,194 gegen 0,206.
+- Die vergangene Sechsmonatsrendite der Dezile reicht von −0,308 im niedrigsten bis 0,696 im höchsten.
+- Das Verliererportfolio hatte vor der Bildung im Mittel negative Gewinnüberraschungen und hat sie auch danach; Momentum und der Drift nach Gewinnmeldungen werden deshalb beide als Unterreaktion der Kurse auf neue Information gelesen.
+- Das standardisierte unerwartete Quartalsergebnis ist hier die Änderung des Quartalsgewinns je Aktie gegenüber dem Wert vor vier Quartalen, geteilt durch die Standardabweichung der unerwarteten Gewinne der letzten acht Quartale; im jüngsten Quartal liegt es bei −0,879 im Verliererdezil und bei 0,824 im Gewinnerdezil, im nächsten Quartal bei −1,052 und 0,919.
+- Die anormale Rendite um die Gewinnmeldung, gegen den gleichgewichteten Markt und von zwei Tagen vor bis einen Tag nach dem Ankündigungsbeginn, beträgt bei der jüngsten Meldung −0,027 im Verliererdezil und 0,035 im Gewinnerdezil und bei der ersten Meldung nach der Portfoliobildung −0,011 und 0,015.
+- Rouwenhorst (1997) dokumentiert Momentum auch auf internationalen Aktienmärkten.
+- Die Simulation von Barberis, Shleifer und Vishny (1998) bildet für jedes n von eins bis vier aus 2.000 Firmen Dezile nach der kumulierten Rendite über n Jahre und misst die Differenz der Renditen des besten und des schlechtesten Dezils im Folgejahr; das Zeitreihenmittel dieser Differenz fällt mit n.
+- Die vier Mittel für n = 1 bis 4 betragen 0,0280, 0,0102, −0,0094 und −0,0181: kurz positiv wie bei Jegadeesh und Titman, lang negativ wie bei De Bondt und Thaler.
+- Dieselbe Simulation sortiert jedes Jahr die 2.000 Aktien nach dem Gewinn-Preis-Verhältnis; die mittlere Renditedifferenz des höchsten gegen das niedrigste Dezil im Folgejahr beträgt 0,0435.
+- Diese Differenz kann im Modell keine Risikoprämie sein, weil der repräsentative Anleger risikoneutral ist.
+- Die Querschnittsregularitäten von Unter- und Überreaktion zusammengenommen sind mit der Effizienzmarkthypothese schwer zu vereinbaren; für die Unterreaktion ist eine Effizienzmarkterklärung nicht einmal vorgeschlagen worden.
 
 ## Funktionsweise
 

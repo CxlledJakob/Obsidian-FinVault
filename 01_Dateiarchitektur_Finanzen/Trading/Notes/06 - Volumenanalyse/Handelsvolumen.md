@@ -130,6 +130,16 @@ aktualisiert: 2026-11-29
 - B-Wellen vom Intermediate-Grad und darunter zeigen gewöhnlich abnehmendes Volumen. B-Wellen vom Primary-Grad und darüber können schwereres Volumen zeigen als der vorangehende Bullenmarkt.
 - D-Wellen in allen Triangles außer Expanding Triangles gehen oft mit erhöhtem Volumen einher.
 - Gute Breite ist im Allgemeinen eine Eigenschaft von Impulswellen, nicht von Korrekturen.
+- Nach der Preisänderung sind Volumen und Open Interest die nächstwichtigsten Größen; Volumen gilt für alle Märkte, Open Interest nur für den Futures-Markt.
+- Volumen ist die gesamte gehandelte Menge eines Assets, und seine Größe gibt Aufschluss über Preisbewegungen und mögliche Stimmung; auf den Charts steht es unter dem Preis.
+- Open Interest ist die Zahl der aktuell offenen Long- oder Short-Positionen in einem Futures-Kontrakt.
+- Ein Futures-Kontrakt braucht einen Käufer und einen Verkäufer, um einen Kontrakt zu erzeugen; bei der Berechnung des Open Interest werden Käufer und Verkäufer nicht doppelt gezählt.
+- Änderungen des Open Interest können die Stärke einer Bewegung in einem Asset bestätigen.
+- Der Bericht stammt von der CFTC und ist auch auf Bloomberg; die Commitments of Traders liefern nach Bloomberg Daten der CFTC sowie von UK ICE und NYSE LIFFE.
+- Der CFTC-Bericht schlüsselt das Open Interest jedes Dienstags für Märkte auf, in denen 20 oder mehr Händler Positionen auf oder über den von der CFTC festgelegten Meldegrenzen halten.
+- Historische Positionierung zeigt, ob Spekulanten zu long oder zu short sind; man kann erkennen, ob Futures vor allem gekauft oder verkauft werden, und die Gründe dahinter zuordnen, etwa Wetter, das eine Ernte schädigt.
+- Commitment of Traders erlaubt zusätzliche Analysen wie Spread-Daten, Regression und Saisonalität.
+- Beim Goldpreisrückgang 2013 fiel die Netto-Long-Positionierung nichtkommerzieller und nichtmeldepflichtiger Spekulanten drastisch auf Zehnjahrestiefs der Long-Positionen.
 
 ## Funktionsweise
 

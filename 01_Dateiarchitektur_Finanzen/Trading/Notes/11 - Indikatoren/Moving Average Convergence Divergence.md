@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Moving Average Convergence Divergence
@@ -25,6 +25,12 @@ aktualisiert: 2026-10-30
 - Viele Trader stützen Momentumentscheidungen auf den MACD, und viele Systeme und Strategien sind um MACD-Signale und MACD-Muster gebaut.
 - Stochastic und MACD liefern ungefähr dieselbe Momentuminformation, weil beide Preisindikatoren ungefähr dasselbe darstellen, eine Änderung der Rate-of-Change des Preistrends.
 - Der Autor bevorzugt einen Indikator mit Overbought- und Oversold-Zonen, etwa den DTosc aus Stochastic und RSI oder einen Stochastic, doch der MACD oder ein anderer vertrauter Indikator kann ebenso nützlich sein.
+- Der MACD, Moving-Average-Convergence-Divergence-Oszillator, wurde von Gerald Appel in den 1970er Jahren entwickelt.
+- Er beobachtet zwei exponentiell gewichtete gleitende Durchschnitte und vergleicht die Linien.
+- Die schnellere Linie ist die Differenz der exponentiell gewichteten Durchschnitte von 12 und 26 Tagen, genannt 12/26; die langsamere Linie ist der 9-Tage-Durchschnitt und wird manchmal Signallinie genannt.
+- Kreuzt die schnelle Linie 12/26 über die langsame Linie 9, ist das ein bullisches Signal; kreuzt sie darunter, ist es bärisch.
+- Auf Bloomberg erzeugt man den MACD mit MACD <GO>.
+- Oszillatoren sind für sich nicht so kraftvoll wie ein Preischart oder die Trendanalyse und müssen mit anderen Indikatoren kombiniert werden.
 
 ## Funktionsweise
 

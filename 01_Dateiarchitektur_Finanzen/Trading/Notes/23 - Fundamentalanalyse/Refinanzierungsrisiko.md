@@ -33,6 +33,12 @@ aktualisiert: 2026-11-29
 - Die Finanzplanung stellt sicher, dass Fremd- und Eigenfinanzierung die operative Strategie tragen. Geplant wird das wahrscheinlichste Szenario und kontingent die Abweichungen.
 - Ein Cash-Überschuss im optimistischen Szenario kann in Aktienrückkauf oder Anleihekauf gehen. Ein Cash-Mangel im pessimistischen Szenario braucht eine andere Antwort.
 - Im PPE-Szenario 2 besteht die eingebettete Default-Strategie darin, die Dividende zu streichen, um mehr Cash für den Schuldendienst zu erzeugen.
+- Trotz des Hilfspakets stiegen die griechischen Renditen weiter und die Kurve blieb invers, was typischerweise eine hohe Ausfallwahrscheinlichkeit anzeigt. Zusätzliche Schuld wurde zu nicht tragbaren Sätzen aufgenommen, und der Markt zweifelte, ob fällige Rückzahlungen geleistet werden können.
+- Das zweite Hilfspaket vom 21. Juli 2011 umfasste 109 Mrd. € unter Beteiligung des IWF und sollte Anleihen der EFSF mit 15 bis 30 Jahren Laufzeit nutzen. Der IWF schlug einen Haircut des privaten Sektors vor. Am 21. Februar 2012 erhöhten EZB, EU über die EFSF und IWF den Betrag auf 130 Mrd. €, verbunden mit einem Haircut des privaten Sektors von 53,5 Prozent.
+- Die Hilfspakete für Griechenland waren eine kurzfristige Lösung. In der damaligen Lage konnte Griechenland seine gesamte Schuld nicht zahlen.
+- Die meisten spanischen Banken hatten Abschreibungen nicht ausreichend vorgenommen, waren stark unterkapitalisiert und auf die nötigen Abschreibungen nicht vorbereitet. Bankia, eines der größten Institute, erhielt im Mai 2012 19 Mrd. €. Am 25. Juni 2012 wurde ein Kredit von 100 Mrd. € an die spanischen Banken beschlossen, mit einer durchschnittlichen Laufzeit von 12,5 Jahren.
+- Commercial Paper finanziert die kurzfristigen Verpflichtungen der Unternehmen, unbesichert und mit Laufzeiten von 1 bis 365 Tagen, auf einem Markt von über 1 Billion $. Nach der Lehman-Pleite funktionierte dieser sonst liquide Markt nicht, mit der Sorge, das globale Finanzsystem könne zusammenbrechen.
+- Der Gang zum Diskontfenster trug ein Stigma. Die Term Auction Facility sollte Banken deshalb unbesicherte Mittel für 28 Tage geben, später für 84 Tage, damit die Refinanzierung nicht am Fenster hängen blieb.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Recency Bias
@@ -65,6 +65,13 @@ aktualisiert: 2026-11-05
 - Das geometrische Mittel des GSCI seit 1970 beträgt 11,8 Prozent pro Jahr. Der großzügige Ausblick liegt bei 8 Prozent, ein vorsichtiger bei 6 Prozent, und die Zusammenfassung stellt den historischen 12 Prozent künftige 6 Prozent gegenüber.
 - Die Rollrendite war in den beiden jüngsten untersuchten Zeiträumen negativ, während sie im langen Bild nicht diese Rolle spielte; die Fortschreibung der jüngeren Zusammensetzung verfehlt den Ausblick.
 - Treuhänder, Berater und interne Manager wollen Fondsmanager so häufig wie möglich bewerten. Gemessen wird auf immer kürzeren Horizonten, und gehandelt werden soll ebenfalls öfter.
+- Wenn die Gewinne schnell wachsen, schreiben Investoren die vergangenen Wachstumsraten der Gewinne in die langfristige Zukunft fort (Barsky und De Long 1993 und Kapitel 5).
+- Die Gewinne der US-Unternehmen sind in den letzten 15 Jahren viel schneller gewachsen als der langfristige Trend, sodass ein solcher Glaubenswechsel vieler Investoren plausibel ist.
+- Eine dauerhaft viel höhere Wachstumsrate ist unwahrscheinlich rational, weil Gewinne gewöhnlich nicht dauerhaft viel schneller wachsen (Campbell und Shiller 1998), sie deckt sich aber mit Anlegerumfragen (Durell 1999, Case und Shiller 1988).
+- In guten Zeiten, wenn die Aktienkurse hoch sind, erwarten die Investoren hohe Aktienrenditen und nicht niedrige Renditen (Durell 1999).
+- Die Kurse sind hoch, weil die Investoren erwarten, dass sie noch weiter steigen, und nicht, weil sie auf fallende Kurse vorbereitet wären.
+- In heißen Wohnungsmärkten erwarten die Investoren weiteres schnelles Steigen und nicht niedrige Renditen (Case und Shiller 1988).
+- Das falsche Sicherheitsgefühl gegenüber dem Aktienmarkt 1998 kann aus dem Glück der Investoren mit Aktien in den zwei Jahrzehnten davor stammen oder aus einer Theorie, der globale Kapitalismus sei für Unternehmen sicher.
 
 ## Funktionsweise
 

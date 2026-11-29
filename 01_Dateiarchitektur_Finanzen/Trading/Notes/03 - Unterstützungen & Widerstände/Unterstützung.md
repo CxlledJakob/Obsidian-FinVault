@@ -18,6 +18,7 @@ aktualisiert: 2026-11-29
 
 ## Kurzdefinition
 
+- Ein Unterstützungsniveau ist eine Linie, die Tiefs verbindet und das Preisniveau tendenziell stützt.
 
 ## Kernaussagen
 
@@ -85,6 +86,17 @@ aktualisiert: 2026-11-29
 - Ist die erste Welle erweitert, liegt die typische Grenze der Korrektur nach der fünften am Tief der zweiten Welle kleineren Grades. Im März 1978 endete der DJIA genau auf dem Tief der zweiten Welle vom März 1975.
 - A-Wellen sind am Tief von Welle zwei der vorangehenden Fünfte-Wellen-Extension mit bemerkenswerter Genauigkeit umgekehrt.
 - Zigzags können bis in das Gebiet der zweiten Welle kleineren Grades schneiden, fast nur wenn sie selbst zweite Wellen sind. Flats und Triangles nach Extensionen verfehlen das Gebiet der vierten Welle gelegentlich knapp.
+- Wegen Behavioral Finance fällt der Preis gewöhnlich nicht unter diese Linie.
+- Je länger die Unterstützungslinie besteht, desto größer ist die Bedeutung ihres Bruchs, und der Assetpreis fällt dann typischerweise.
+- Wird die Unterstützungslinie gebrochen, kann sie zum neuen Widerstandsniveau werden.
+- Unterstützung und Widerstand spielen in Trends eine Schlüsselrolle.
+- Ein Unterstützungsniveau ist eine Linie durch Tiefs, die den Preis tendenziell stützt; wegen Behavioral Finance fällt der Kurs gewöhnlich nicht darunter.
+- Je länger die Linie besteht, desto bedeutender ist der Bruch, und der Assetpreis fällt dann typischerweise.
+- In einem Aufwärtstrend verbindet die Trendlinie die Tiefs.
+- Beim Schulter-Kopf-Schulter-Top wirkt die Nackenlinie als Unterstützung.
+- Triple Bottoms haben eine Unterstützungslinie, sind selten und entsprechen dem Three-River-Bottom im Kerzenchart.
+- Die Distanz der Ausbruchsbewegung ist gewöhnlich gleich dem Abstand zwischen dieser Unterstützungslinie und dem Hoch der Spanne.
+- Wird die Unterstützung gebrochen, kann sie das neue Widerstandsniveau werden.
 
 ## Funktionsweise
 

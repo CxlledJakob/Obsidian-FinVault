@@ -20,6 +20,7 @@ aktualisiert: 2026-11-29
 
 - Jede Wette hat eine Haltedauer vom Zeitpunkt ihrer Entstehung bis zu dem Zeitpunkt t1, an dem die erste Barriere berührt wird.
 - Die durchschnittliche Haltedauer ist die mittlere Zahl der Tage, über die eine Wette gehalten wird.
+- Die Dauer eines Trades ist die beabsichtigte Haltedauer. Kurzfristig sind 0 bis 2 Monate, mittelfristig 2 bis 6 Monate und langfristig 6 Monate oder mehr.
 
 ## Kernaussagen
 
@@ -139,6 +140,7 @@ aktualisiert: 2026-11-29
 - 10 Tage vor Verfall des aktuellen Near-Kontrakts wird auf das nächste Kontraktpaar gerollt, und die Verfälle von Near und Far liegen 1 Jahr auseinander.
 - Bei reinen Intraday-Positionen sind die Finanzierungskosten null.
 - Die Strategie niedriger gegen hoher Trailing-Kurs-Gewinn-Verhältnisse am MSCI World von 1980 bis 2005 wird mit einjähriger Haltedauer und jährlichem Rebalancing gemessen: die Dezile entstehen zu Jahresbeginn, die Performance über die folgenden zwölf Monate.
+- An jedem Handelstag wird jeder Trade so objektiv wie möglich einer Haltedauer zugeordnet, zusammen mit Strategie, Produktgruppe und Überzeugung.
 
 ## Risiken und Grenzen
 
@@ -157,6 +159,10 @@ aktualisiert: 2026-11-29
 - Das PRESSURE-Portfolio wird vierteljährlich angepasst, weil Holdings-Daten in der Regel nur vierteljährlich vorliegen.
 - Das lineare Mean-Reversion-Modell für S&P-500-Aktien hält weniger als einen Tag, die gegenläufige querschnittliche Momentum-Strategie 25 Tage.
 - Die übrigen Umschlagraten in Tabelle 23.2 sind Clipper 13 Prozent, FPA Capital 26 Prozent, First Eagle Global 12 Prozent, Oak Value 29 Prozent, Oakmark Select 16 Prozent, Longleaf Partners 17 Prozent, Legg Mason Value 13 Prozent und Tweedy Browne American Value 9 Prozent.
+- In der Beispielaufstellung 2013, Tabelle 2.2, liegt die Summe der kurzfristigen Renditen bei 3,4 Prozent, der mittelfristigen bei 5,8 Prozent und der langfristigen bei minus 0,3 Prozent.
+- Dieselbe Tabelle zeigt als Jahressumme Devisen 3,3 Prozent, Rohstoffe 5,1 Prozent, Festzins minus 0,6 Prozent, Aktien minus 0,1 Prozent und Cross-Sectional 1,2 Prozent.
+- Der Großteil dieser Beispielrenditen kommt aus Devisen und Rohstoffen und aus den kurzen und mittleren Fristen.
+- Die Einzelwerte lauten, kurz, mittel und lang: Devisen 2,1, 0,9 und 0,3 Prozent, Festzins 0,5, minus 0,5 und minus 0,6 Prozent, Rohstoffe 0,8, 3,2 und 1,1 Prozent, Aktien minus 0,3, 1,2 und minus 1,0 Prozent, Cross-Sectional 0,3, 1,0 und minus 0,1 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

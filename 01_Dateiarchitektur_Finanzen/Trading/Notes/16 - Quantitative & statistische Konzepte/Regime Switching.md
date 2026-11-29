@@ -109,6 +109,28 @@ aktualisiert: 2026-11-29
 - Der Schwellenwert 0,04753 ist das 70. Perzentil und wird unter den Perzentilen 60, 65, …, 95 gewählt, weil er die Log-Likelihood maximiert; die Schwellenvariable ist xi−1.
 - Die gemeinsame Durationgleichung lautet ψi = 0,0013 + 0,1539 xi−1 + 0,8131 ψi−1, Standardfehler 0,0003, 0,0164 und 0,0215; ϵi folgt W(2,2756) bei xi−1 ≤ 0,04753 und W(2,7119) sonst, Standardfehler 0,0394 und 0,0717.
 - Bei derselben Schwelle 0,04753 betragen die Log-Likelihood-Werte für d = 2 und d = 3 6,069×10³ und 6,070×10³ und liegen unter dem Wert bei d = 1.
+- Der Anleger glaubt, die Welt wechsle zwischen zwei Regimes. In Regime 1 bestimmt Modell 1 die Gewinne und ist mean-reverting; in Regime 2 bestimmt Modell 2 die Gewinne und sie trenden. Keines der beiden Modelle ist ein Random Walk.
+- Beide sind Markov-Prozesse: die Gewinnänderung in t hängt nur von der Änderung in t−1 ab. Der Unterschied liegt in den Übergangswahrscheinlichkeiten.
+- π_L, die Wahrscheinlichkeit eines Folgeschocks mit gleichem Vorzeichen unter Modell 1, liegt zwischen 0 und 0,5; π_H unter Modell 2 liegt zwischen 0,5 und 1. Ein positiver Schock wird unter Modell 1 eher umgekehrt, unter Modell 2 eher fortgesetzt.
+- Auch der Regimewechsel ist Markov und in der Vorstellung des Anlegers fest: kleine λ1 und λ2, mit λ1 + λ2 < 1, sodass Wechsel selten sind. Der Anleger ist sicher, π_L, π_H und den Wechselprozess zu kennen.
+- Die unbedingte Wahrscheinlichkeit von Zustand 1 ist λ2/(λ1+λ2). Ist λ1 kleiner als λ2, hält er Modell 1 im Mittel für wahrscheinlicher. Die dokumentierten Effekte können auch bei λ1 > λ2 auftreten.
+- Er ändert die Regime und die Übergangswahrscheinlichkeiten nie, auch nach langer Datenreihe nicht. Er schließt nur, welches Regime gerade erzeugt: q_t ist die Wahrscheinlichkeit, dass der Schock in t aus Modell 1 kommt.
+- Zwei gleichgerichtete Schocks senken q, ein Vorzeichenwechsel erhöht q. Im Beispiel π_L = 1/3, π_H = 3/4, λ1 = 0,1, λ2 = 0,3, q_0 = 0,5 steigt q bis Periode 4 auf 0,94 und fällt nach fünf positiven Schocks in Periode 14 auf 0,36.
+- Proposition 1: glaubt der Anleger an dieses Regimewechsel-Modell, ist P_t = N_t/δ + Y_t (P1 − P2 q_t), mit Konstanten P1 und P2, die von π_L, π_H, λ1 und λ2 abhängen. Numerisch sind beide über den meisten interessierenden Bereich positiv; ein allgemeiner Beweis ist schwierig.
+- Unterreaktion im Mittel verlangt, dass P1 nicht zu groß gegen P2 ist: P1 < P2 q_durchschnitt, damit ein positiver Schock den Preis im Mittel unter dem Fundamentalwert lässt. Überreaktion auf Serien verlangt P1 > P2 q_niedrig. Zusammen: P2 q_niedrig < P1 < P2 q_durchschnitt.
+- Proposition 2 gibt hinreichende Bedingungen an die vier Parameter, damit die Preisänderung beide Ungleichungen erfüllt; die Formulierung nutzt die absolute Preisänderung statt der Rendite und eine positive Gewinnänderung statt einer besseren als erwarteten Meldung. Weil die erwartete Änderung immer zwischen −y und +y liegt, ist eine positive Änderung tatsächlich eine positive Überraschung.
+- Für die Simulation gelten λ1 = 0,1, λ2 = 0,3, π_L = 1/3 und π_H = 3/4; sie erfüllen Proposition 2. Barberis et al. (1998) finden die Bedingungen für die meisten vernünftigen Parameter erfüllt.
+- Der Preis ist der Barwert der künftigen Gewinne in der Erwartung des uninformierten Anlegers. Weil E_t(N_{t+j}) = N_t plus die Summe der erwarteten künftigen Schocks ist, hängt alles an E_t(Y_{t+j}).
+- Der Zustandsvektor enthält vier Wahrscheinlichkeiten: Regime 1 oder 2, jeweils kombiniert mit einem Folgeschock gleichen oder entgegengesetzten Vorzeichens. Er wird mit der transponierten Übergangsmatrix Q fortgeschrieben, und Q hängt von λ1, λ2, π_L und π_H ab.
+- Die Wahrscheinlichkeit, nach einem Schock vom Vorzeichen Y_t im anderen Regime einen gleichgerichteten Schock zu sehen, enthält zum Beispiel den Faktor λ1 π_H für den Wechsel von Regime 1 nach Regime 2.
+- Unter π_L < π_H und λ1 + λ2 < 1 sind die Funktionen der Glaubensänderung über [0, 1] so beschaffen, dass q nach gleichgerichteten Schocks fällt und nach entgegengesetzten steigt, solange q in einem Intervall zwischen einer unteren Grenze q und einer oberen Grenze liegt, mit 0 < untere Grenze < obere Grenze < 1.
+- Liegt q_t einmal in diesem Intervall, bleibt es für alle späteren Zeitpunkte darin. Eine sehr lange Serie gleichgerichteter Schocks lässt q gegen die untere Grenze laufen, eine lange Folge abwechselnder Vorzeichen gegen die obere.
+- Mit Wahrscheinlichkeit eins landet q irgendwann in dem Intervall, auch wenn die Vorüberzeugung außerhalb liegt, und verlässt es danach nicht mehr.
+- Für die im Anhang der Tabelle 5.2 zugeordneten Parameter betragen die untere Grenze 0,28 und die obere 0,95.
+- Die Differenz f(q) der erwarteten Preisänderung nach einem positiven und nach einem negativen Schock, bedingt auf q_t = q, ist f(q) = 2Y(P2 q − P1) + Y P2 (Δ(q) + ψ(q)), wobei Δ die Zunahme von q bei Vorzeichenwechsel und ψ die Abnahme bei gleichem Vorzeichen misst.
+- Eine hinreichende Bedingung für Überreaktion ist f an der unteren Grenze < 0, umgeschrieben P1 > P2 (untere Grenze + Δ(untere Grenze)/2). Für eine hinreichend lange Serie nähert sich die bedingte erwartete Preisänderung derjenigen bei q gleich der unteren Grenze.
+- Eine hinreichende Bedingung für Unterreaktion ist P1 < P2 k, wobei k eine obere Schranke des um die Glaubensänderungen korrigierten unbedingten Mittelwerts von q ist. Das setzt P2 ≥ 0 voraus. Für die zulässigen Parameterbereiche ist P2 praktisch immer positiv; einen Beweis geben die Autoren nicht.
+- Beide Änderungsfunktionen sind konkav, ihre Summe ebenfalls, und die Erwartung von q wird über Geraden begrenzt, die parallel zur Sekante durch die Intervallenden liegen; die Steigung dieser Sekante ist kleiner als 1.
 
 ## Voraussetzungen
 
@@ -129,6 +151,8 @@ aktualisiert: 2026-11-29
 - Ein Stop-Loss ist nach einem solchen Wechsel wirksam gegen katastrophale Verluste und gibt Zeit, die Strategie vor einem Verlust von 100 Prozent abzuschalten.
 - Er verbessert die Performance, wenn die Preise nach dem Wechsel trendfolgen, und senkt sie, solange Mean Reversion bestehen bleibt.
 - Ein Backtest auf Daten vor einem solchen Wechsel kann wertlos sein, und ein Backtest auf jüngeren Daten ist nicht aussagekräftiger, sobald ein künftiger Wechsel eintritt.
+- Regime 1 allein passt zum Drift in Richtung der Ankündigungsrendite über sechs Monate bis fünf Jahre. Eine Dividendensenkung nach einer langen Serie schlechter Gewinne kann den Anleger aber schon in Regime 2 versetzt haben, sodass das volle Modell eine Überreaktion statt der beobachteten weiteren Unterreaktion erwarten ließe.
+- Ein isoliertes Ereignis anderen Typs, Dividendensenkung, Insiderverkauf oder Erstemission, muss der Anleger nicht einfach als weiteres Glied der Gewinnserie lesen.
 
 ## Beispiele
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Mean Reversion der Volatilität
@@ -52,6 +52,9 @@ aktualisiert: 2026-11-05
 - Die Volatilitätsprognosen eines GARCH(1,1) für die monatlichen S&P-500-Logrenditen steigen mit dem Horizont allmählich zur unbedingten Varianz 3,349/(1 − 0,086 − 0,735) = 18,78.
 - Beim GE-GARCH sind die charakteristischen Wurzeln (1 − 0,945B) und (1 − 0,820B) reell und vom Betrag kleiner als 1, deshalb ist die unbedingte Varianz der Rendite endlich.
 - Im Markov-Switching-GARCH-M für GE erreicht der Persistenzparameter αi1 + αi2 in Zustand 1 häufig die Grenze 1,0, in Zustand 2 nicht; im Gibbs-Lauf wird αi1 + αi2 < 1 erzwungen.
+- Bei scharfem Ausverkauf und Spike des VIX-Spot handeln die VIX-Futures typischerweise in Backwardation, in Erwartung, dass der VIX-Spot schließlich zurückkommt.
+- Sonst handeln VIX-Futures typischerweise in Contango. Basisgeschäfte kaufen einen Monat und verkaufen einen anderen, sodass die Basis enger oder weiter wird, und vereinnahmen zusätzlich Carry.
+- Abbildung 8.4, CBOE und Bloomberg, zeigt die durchschnittlichen täglichen VIX-Schlüsse der Jahre 2004 bis 2011 in der gedruckten Reihenfolge bei 15,5, 12,8, 12,8, 17,5, 32,7, 31,5, 22,5 und 24,2. Abbildung 8.5 zeigt den historischen VIX-Spot von 1990 bis 2013.
 
 ## Funktionsweise
 

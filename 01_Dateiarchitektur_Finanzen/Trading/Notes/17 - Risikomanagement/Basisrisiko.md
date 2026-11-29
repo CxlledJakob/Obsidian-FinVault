@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-11-29
 ---
 
 # Basisrisiko
@@ -35,6 +35,32 @@ aktualisiert: 2026-11-01
 - Die 3:2:1-Hedge-Ratios des Crack Spreads folgen daraus, dass drei Barrel CL ungefähr zwei Barrel RB und ein Barrel Heizöl ergeben; das gilt nicht für alle Raffinerien.
 - CL und BZ im Verhältnis 1:1 sind trotz verwandter Rohöle weit von stationär entfernt, weil BZ CL anhaltend geschlagen hat.
 - Als wahrscheinliche Ursachen dieser Divergenz nennt der Text die steigende US-Ölproduktion, den Pipeline-Engpass in Cushing, Oklahoma, und das Embargo gegen iranisches Öl 2012, das Europa und damit BZ stärker traf als die USA.
+- Contango, also nähere Futures billiger als fernere, entsteht durch Lager- und Transportkosten. Wer Gold im Tresor hält, verliert die Opportunitätskosten des Kapitals und zahlt Lagerkosten; beides wird an den Futures-Preis weitergegeben.
+- Backwardation, also nähere Futures mit Aufschlag gegenüber ferneren, kann bei Angebotsknappheit entstehen. Als die Elfenbeinküste, der größte Kakaoexporteur, die Ausfuhr stoppte, war das nahe Angebot extrem knapp, und wer sofort Kakao wollte, zahlte eine hohe Prämie. Nach der Wiederaufnahme der Exporte wäre der Preis deutlich niedriger zu erwarten.
+- Kurz vor der Ernte ist der agrarische Endbestand aufgezehrt und das kurze Angebot eng. Der Frontkontrakt handelt dann voraussichtlich mit Prämie gegenüber der neuen Ernte: sofort verfügbarer Mais kostet mehr als Mais aus der kommenden Ernte.
+- Dieselbe Commodity-Kurve kann Contango und Backwardation zugleich zeigen. Direkt nach der Maisernte, wenn das Angebot am höchsten ist, ist der Future dieses Monats relativ zum späteren Verlauf des Erntejahres niedrig zu erwarten; Trag- und Lagerkosten erzeugen dann Contango. Im Jahresverlauf, wenn der Bestand schwindet, handeln die näheren Kontrakte vor der nächsten Ernte mit Prämie. Der Mais-Futures-Strip vom 30. September 2013 zeigt dieses Muster von Dezember 2013 bis Dezember 2016.
+- Der ETF USO bildet den WTI-Kontrakt ab, unterliegt aber Contango und den Futures-Rolls. Je nach Haltedauer und gezahlten Gebühren entspricht seine Rendite nicht der des Futures-Markts.
+- Brent ist eine etwas geringere Sorte als WTI und hat in den letzten Jahren dennoch mit Aufschlag zu WTI gehandelt. Die Nordsee ist erschöpft, Brent ist das marginale Fass, das aus dem Nahen Osten nach China und Indien verschifft wird, und die Nachfrage nach Brent ist deshalb aggressiver. Die Pipelines in Cushing sind weniger effizient und stauen Angebot, was WTI drückt. Dazu reagiert Brent am kurzen Ende stärker auf Angebotsschocks im Nahen Osten, etwa Iran oder Libyen.
+- Der Crack Spread ist die Raffineriemarge zwischen dem Rohstoff Rohöl und dem verkaufbaren Fertigprodukt, etwa Benzin und Heizöl. Ist er hoch, laufen Raffinerien wie Valero, Tesoro und Sunoco gut. Verengt er sich oder wird er negativ, werden die Margen stark gedrückt, und die Raffinerien drosseln die Produktion.
+- Weil die Benzinproduktion fast doppelt so hoch ist wie die von Heizöl, ist der 3:2:1-Crack der gebräuchlichste: drei Rohöl-Futures gegen zwei Benzin-Futures, RBOB, und einen Heizöl-Future. Weitere übliche Verhältnisse sind 2:1:1 und 5:3:2. CRKS ist der Bloomberg-Schirm der wichtigsten Crack Spreads. Häufig beobachtet wird der Spread aus WTI Cushing gegen RBOB und Heizöl im Hafen von New York.
+- Den Crack Spread bewegen Angebotsstaus in Cushing und andere Faktoren des WTI-Preises, die Fahrnachfrage nach Benzin, Stillstände von Raffinerien und Hurrikane, die Raffinerien und Angebot lahmlegen.
+- Die Heizöl-Futures stellen ab dem Liefermonat Mai 2013 auf eine neue Sorten- und Qualitätsspezifikation um, die Fungible Grade 61 der Colonial Pipeline für schwefelarmes Diesel, ein saubereres Heizöl.
+- Benzin und Heizöl notieren in Cent je Gallone, Rohöl in Dollar je Barrel, und ein Barrel sind 42 Gallonen. Beispiel des 3:2:1 am 1. Juni 2012: WTI 83,23 Dollar, Benzin 265,68 Cent, Heizöl 262,79 Cent. 265,68 mal 2 mal 0,42 plus 262,79 mal 1 mal 0,42 gleich 333,54 Dollar. 83,23 mal 3 gleich 249,69 Dollar. Die Differenz von 83,85 Dollar gilt für drei Barrel, je Barrel sind das 27,95 Dollar theoretischer Crack.
+- Die aktuelle Kapazität von Keystone liegt bei rund 400.000 Barrel täglich. Keystone XL würde 600.000 Barrel täglich hinzufügen, zusammen 1 Million, und den WTI-Brent-Spread voraussichtlich zusammendrücken. Der Angebotsstau in Cushing ist ein Hauptgrund, warum WTI trotz etwas höherer Qualität mit Abschlag zu Brent handelt.
+- WTI, CL1 an der CME über die NYMEX, umfasst 1.000 Barrel; bei 100 Dollar je Barrel ist der Nominalwert 100.000 Dollar, Lieferung nach Cushing. Brent, CO1 an der ICE, umfasst ebenfalls 1.000 Barrel und ist nach Sullom Voe lieferbar, einer Insel nördlich von Schottland. Brent bepreist mehr als die Hälfte des international gehandelten Rohöls und reagiert am stärksten auf seewärtige Angebotsschocks. Die Optionen auf beiden Märkten sind sehr liquide.
+- Für Rohölpreise und den Crack Spread ist das Angebot in PADD II und PADD III am wichtigsten, weil dort die meisten US-Raffinerien sitzen. Die Heizölnachfrage kommt überwiegend aus PADD I, deshalb ist die Nachfrage dieser Region für den Heizölpreis entscheidend.
+- Selbst wenn einzelne Aktien bessere Substitute haben als der Markt insgesamt, bleibt Fundamentalrisiko ein Hindernis, weil die Substitute nicht perfekt sind und eine Wette auf relative Preise das idiosynkratische Risiko trägt, dass die Nachrichten der Short-Seite überraschend gut oder die der Long-Seite überraschend schlecht ausfallen.
+- Wer Ford gegenüber General Motors und Chrysler für teuer hält, kann Ford leerverkaufen und eine Kombination aus General Motors und Chrysler kaufen und so das allgemeine Risiko der Autoindustrie abgeben, bleibt aber dem Risiko ausgesetzt, dass Ford überraschend gut und General Motors oder Chrysler überraschend schlecht abschneiden.
+- Bei unvollkommenen Substituten wird die Arbitrage riskant; solcher Handel heißt gewöhnlich Risk Arbitrage, weil er die statistische Wahrscheinlichkeit und nicht die Sicherheit der Konvergenz der relativen Preise nutzt.
+- Selbst Papiere mit identischen Dividenden in allen Zuständen sind für einen Arbitrageur, der das eine nicht in das andere umwandeln kann, keine perfekten Substitute, weil sich die relative Fehlbewertung ausweiten kann und er dann vielleicht liquidieren muss.
+- Bei nur nahen statt perfekten Substituten wird die Arbitrage noch riskanter, weil die relativen Preise auch aus fundamentalen Gründen und nicht nur wegen des Sentiments auseinanderlaufen können.
+- Froot und Dabora (1998) dokumentieren, dass Royal Dutch mit dem niederländischen Markt und Shell mit dem britischen Markt mitläuft, sodass der Arbitrageur Preisbewegungen beider Märkte ausgesetzt ist.
+- Nach der Aufnahme einer Aktie in den Index lässt der Zusammenhang zwischen der Aktie und dem Ersatzportfolio nach, und der Hedge wird schlechter.
+- Aktien, deren Renditen schwerer nachzubilden sind, erzielen am Ankündigungstag größere Renditen; in der Untersuchung ist der Marktindex das einzige Hedge-Asset, und die Preise reagieren stärker, wenn die Substitute weniger vollkommen sind (Wurgler und Zhuravskaya 1999, Abbildung 2.4).
+- Zwei Schuldtitel desselben Staates in verschiedenen Währungen können nach Absicherung des Wechselkursrisikos identische Cashflows haben und dennoch zu unterschiedlichen Preisen handeln, weil ein selektiver Ausfall nur eines Titels sie zu unvollkommenen Substituten macht.
+- Der russische Inlandsschuldenausfall vom August 1998 hat gezeigt, dass solche selektiven Ausfälle möglich sind und dass die Währungshedges selbst dem Ausfall der Gegenpartei unterliegen.
+- Der Hedge aus Kauf eines unterbewerteten Closed-End-Fonds und Leerverkauf seines Portfolios verliert, wenn sich der Abstand von Fondspreis und Nettoinventarwert nach Aufbau der Position weitet, auch wenn der Hedge machbar und kostenlos ist und der Horizont nur endlich ist.
+- Zur Unvollkommenheit dieses Hedges gehören die schwierige exakte Nachbildung des Fondsportfolios und die Zinsen auf geliehene Wertpapiere; Pontiff (1996) findet im Querschnitt, dass höhere derartige Kosten mit größerer Fehlbewertung des Fonds gegenüber seinem Portfolio einhergehen.
 
 ## Funktionsweise
 
@@ -50,9 +76,12 @@ aktualisiert: 2026-11-01
 
 ## Risiken und Grenzen
 
+- Für Aktien oder Anleihen als Ganzes gibt es kein Ersatzportfolio und deshalb keine risikolose Absicherung, wenn die ganze Klasse fehlbewertet ist (Figlewski 1979, Campbell und Kyle 1993).
 
 ## Beispiele
 
+- Wer eine in den S&P 500 aufgenommene Aktie verkauft und ein Ersatzportfolio kauft, hat keinen risikolosen Trade: Indexer können die Aktie weiter relativ nach oben kaufen, und das Ersatzportfolio kann sich aus fundamentalen Gründen relativ verschlechtern.
+- Wurgler und Zhuravskaya (1999) messen die Substitute im Geist von Roll (1988) danach, wie viel der vergangenen Rendite sich nachbilden lässt, und finden, dass sich selbst historisch schwer Portfolios bauen lassen, die mehr als 25 Prozent der Varianz mit der aufgenommenen Aktie teilen.
 
 ## Unterschiedliche Quellenpositionen
 

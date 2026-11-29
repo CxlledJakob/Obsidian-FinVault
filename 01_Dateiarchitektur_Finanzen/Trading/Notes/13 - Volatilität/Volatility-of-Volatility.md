@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Volatility-of-Volatility
@@ -28,6 +28,10 @@ aktualisiert: 2026-11-05
 - Die Varianz σ²u der Innovation von q21,t hat das Posteriormittel 0,07 bei Standardfehler 0,01, bei der Prior (5 × 0,2)/σ²u ∼ χ²5.
 - In der Leverage-Parametrisierung ist σ²η die Varianz von ηt, und ω = σ²η(1 − ρ²) ist die Varianz der von εt unabhängigen Komponente η*t.
 - Die bedingte Posterior von σ²v ist bei der Prior (mλ)/σ²v ∼ χ²m eine invertierte Chi-Quadrat-Verteilung mit m + n − 1 Freiheitsgraden.
+- VIX-Optionen sind die implizite Volatilität des gehandelten Abschnitts der VIX-Kurve. Sie lassen sich als Volatilität der Volatilität verstehen, als Derivat eines Derivats.
+- Genauer sind sie eine stärkere Sicht auf Kurtosis und Skew und können in beide Richtungen sehr aggressiv laufen, Abbildung 8.5.
+- Sie sind sehr liquide geworden und dienen als Sicht oder als Hedge. Wer sie nutzt, braucht einen Optionshintergrund, weil ohne Produktkenntnis große Verluste drohen.
+- Die Änderungsrate der impliziten Drei-Monats-Volatilität von AUD/USD springt in Stress plötzlich und aggressiv und ist hoch mit dem VIX korreliert, Abbildung 8.18.
 
 ## Funktionsweise
 

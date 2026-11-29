@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Stochastic Oscillator
@@ -26,6 +26,16 @@ aktualisiert: 2026-11-05
 ## Kernaussagen
 
 - Ehlers behandelt Interpretation und Nutzung des Stochastic mit vorgeschaltetem Roofing Filter nicht und überlässt es dem Leser zu untersuchen, wie Standardindikatoren durch den vorgeschalteten Roofing Filter verbessert werden können.
+- Stochastic-Oszillatoren wurden von George Lane entwickelt und sind am nützlichsten in Seitwärtsmärkten, in Trendmärkten nicht hilfreich.
+- Die Idee ist, dass Schlusskurse bei steigenden Preisen tendenziell an die obere Grenze einer Preisspanne rücken und bei fallenden Preisen das Umgekehrte gilt.
+- Es entstehen zwei Linien, %K und %D.
+- %K setzt den aktuellen Schlusskurs ins Verhältnis zur Spanne aus höchstem Hoch und tiefstem Tief der letzten 14 Perioden und liefert 0 bis 100 Prozent.
+- Diese Annahme ist in Trendmärkten gefährlich und genau der Grund, Stochastics vor allem in nicht trendenden Märkten zu nutzen.
+- Ein Wert über 70 Prozent zeigt überkauft an, unter 30 Prozent überverkauft.
+- %D ist ein Drei-Perioden-Durchschnitt von %K; %K ist die schnelle Linie, %D die langsame.
+- Die meisten Techniker nutzen die %D-Linie für Handelssignale.
+- Auf Bloomberg öffnet man die Charts mit TAS <GO> und setzt die Box %K/%D.
+- Oszillatoren sind am wertvollsten an Extremen, für sich aber schwächer als Preischart oder Trendanalyse und mit anderen Indikatoren zu kombinieren.
 
 ## Funktionsweise
 

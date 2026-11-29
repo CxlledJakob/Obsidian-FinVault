@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Breakdown
@@ -21,6 +21,9 @@ aktualisiert: 2026-10-30
 
 ## Kernaussagen
 
+- Je länger eine Unterstützungslinie besteht, desto größer ist die Bedeutung, wenn sie gebrochen wird; das führt typischerweise dazu, dass der Assetpreis fällt.
+- Wird eine Unterstützungslinie gebrochen, kann sie zum neuen Widerstandsniveau werden.
+- Werden Unterstützung oder Widerstand gebrochen, kehren sie die Rollen um.
 
 ## Funktionsweise
 

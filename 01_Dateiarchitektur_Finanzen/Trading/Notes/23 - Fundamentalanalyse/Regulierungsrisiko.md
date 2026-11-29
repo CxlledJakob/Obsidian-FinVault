@@ -54,6 +54,12 @@ aktualisiert: 2026-11-29
 - Maytags Vorstand fürchtete, Whirlpools Übernahmegebot scheitere an den Kartellbehörden, weil der Wettbewerb im Markt für Haushaltsgeräte abnehmen könnte.
 - Whirlpools Angebot war teilweise in Aktien und nicht vollständig in bar.
 - Zu den Geschäftskenntnissen der Fundamentalanalyse gehören die regulatorischen Beschränkungen, neben Produkten, Wissensbasis, Wettbewerb und Management.
+- Die US-Regulierung zwingt Produzenten zeitweise, nach Erdgas zu suchen, auch wenn keine Nachfrage besteht, und erhöht so das Abfackeln. Wer die Konzession gewinnt, darf oft nicht auf den Reserven sitzen und muss bohren, ob es einen Abnehmer gibt oder nicht.
+- Ob Schiefergas sicher ist oder der Umwelt schadet, ist umstritten, und die EPA nimmt die Frage sehr ernst. Viele Schätzungen sehen Schiefergas bis 2020 bei 50 Prozent des US-Angebots.
+- Keystone XL, zusätzliche Leitungen aus Kanada und von Cushing nach Texas und Louisiana, ist ein sehr umstrittenes Projekt. Es soll den übermäßigen Angebotsstau beenden und den seewärtigen Handel mit WTI erleichtern.
+- Iran hat gedroht, die Straße von Hormuz zu sperren, falls Israel oder ein anderes Land es angreift, vor dem Hintergrund der Frage, ob Uran für Waffen angereichert wird. Hormuz ist der größte Engpass, 2011 mit 17 Millionen Barrel täglich, etwa 20 Prozent des weltweit gehandelten Öls und 35 Prozent des seewärtigen Öls.
+- Die National Iranian Oil Company trägt unter dem bestehenden Regime politisches Risiko für die Förderung. Bei der Iraq National Oil Company ist nach dem Krieg 2003 weiter unklar, welche internationalen Gesellschaften die Förderung dominieren und wie stabil die Politik bleibt.
+- PDVSA entstand 1975 durch Verstaatlichung per Gesetz. Die Kuwait Oil Company wurde 1975 zu 100 Prozent vom Staat übernommen. Die NIOC ging aus der Verstaatlichung der Anglo-Iranian hervor, kam nach dem Putsch 1953 wieder unter internationale Gesellschaften und 1979 zurück an den Staat.
 
 ## Funktionsweise
 

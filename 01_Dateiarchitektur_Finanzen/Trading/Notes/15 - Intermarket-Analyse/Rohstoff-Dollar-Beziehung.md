@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Rohstoff-Dollar-Beziehung
@@ -22,6 +22,17 @@ aktualisiert: 2026-10-30
 ## Kernaussagen
 
 - Rohöl wird von den eigenen Fundamentaldaten, vom Dollar und von der Konjunktur beeinflusst.
+- Große globale Währungen betrachtet man am besten gegen den US-Dollar; EUR/USD, GBP/USD, USD/JPY und die Dollarstärke allein sind der Ausgangspunkt, weil sie nach Volumen am meisten gehandelt werden.
+- Rohstoffwährungen sind unter anderem AUD/USD, NZD/USD, USD/CAD, USD/BRL, USD/ZAR, USD/RUB und USD/CLP; die Länder mischen Schwellen- und entwickelte Märkte, alle sind Rohstoffexporteure.
+- Fallen die Rohstoffpreise breit, schwächen sich die meisten dieser Paare gegenüber dem US-Dollar erwartungsgemäß ab.
+- Kanada ist der größte Rohöllieferant der USA, das ist ein großer Teil der Exporte, und seit 1996 liegt die Korrelation des kanadischen Dollars zum WTI bei fast 80 Prozent.
+- Chile ist der größte Kupferexporteur der Welt; Handelsbilanz und Kapitalflüsse hängen stark am Kupferpreis, und Kupfer und der chilenische Peso korrelieren fast zu 90 Prozent.
+- Der Peso wird typischerweise als USD/CLP quotiert; um die Beziehung zu Kupfer zu zeigen, wird der Kehrwert CLP/USD verwendet.
+- Der australische Dollar läuft mit den Risikoassets, weil Australien viele Rohstoffe in Länder wie China exportiert.
+- Gold ist in gewisser Weise der Trade gegen Fiatwährungen und verhält sich wie eine Währung; der mehrere Jahrzehnte lange Bullenmarkt belegt den Vertrauensverlust in Fiatgeld, und real negative Renditen der jüngeren Jahre waren ein großer Faktor.
+- Rohöl ist der Maßstab der Energiemärkte und gibt ein Bild von globalem Wachstum und globaler politischer Stabilität.
+- Kupfer ist das wichtigste Industriemetall, das man beobachten sollte, und eines der stärksten Risk-on-Assets.
+- Mais ist das Agrarprodukt mit der tiefsten Liquidität, ergänzt und ersetzt Weizen, Sojabohnen und sogar Benzin, weil in den USA rund 30 Prozent der Maisnachfrage auf Ethanol entfallen.
 
 ## Funktionsweise
 

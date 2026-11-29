@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Marktbreite
@@ -23,6 +23,11 @@ aktualisiert: 2026-10-30
 
 ## Kernaussagen
 
+- Der Trading Index, meist TRIN oder ARMS Index, ist ein technischer Sentimentindikator dafür, ob der Markt überkauft oder überverkauft ist.
+- Er setzt im Zähler die Zahl der steigenden Titel ins Verhältnis zu den fallenden und im Nenner das Volumen der steigenden zum Volumen der fallenden.
+- Ein Stand über 1 gilt als bärisch, ein Stand unter 1 als bullischer. Ein gleitender Durchschnitt glättet die Volatilität. Der Zweck ist, zu messen, wie weit ein Extrem reicht, und das Timing zu unterstützen.
+- Abbildung 8.16, Bloomberg, zeigt den ARMS mit Glättung über 100 Tage, um die Volatilität zu entfernen, mit den Marken überverkauft und überkauft.
+- Rohstoffpreise sind ein Maß für die Breite eines Aktien-Bullenmarkts sowie für BIP-Wachstum und Inflationserwartungen.
 
 ## Funktionsweise
 

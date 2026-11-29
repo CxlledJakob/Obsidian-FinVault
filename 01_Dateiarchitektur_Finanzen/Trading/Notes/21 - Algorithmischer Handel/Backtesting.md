@@ -407,6 +407,22 @@ aktualisiert: 2026-11-29
 - Worst-Case-Szenarien hängen in besonderem Maße davon ab, wie viele Vergangenheitsdaten verfügbar sind. Viel Datenmaterial zeigt, ob Ergebnisse über eine breite Spanne von Marktbedingungen stabil sind oder nur von wenigen kurzen Outperformance-Phasen abhängen.
 - Nach Kenntnis des Autors gibt es kein anderes Backtesting an Finanzmärkten, das auf so vielen Daten beruht wie absolutes Momentum bis 1903 und relatives Momentum bis 1801.
 - Die Daten werden problematisch zweimal benutzt, einmal zum Optimieren einer Strategie und ihrer Parameter und danach noch einmal, um zu beurteilen, wie gut sie künftige Renditen vorhersagt. Komplexe oder stark optimierte Modelle sind zu bestrafen, und die Leistung ist auf frischen, nicht zur Entwicklung genutzten Daten zu bewerten.
+- Eine Query beobachtet ein bestimmtes Ereignis und misst, wie einzelne Assets bei früheren Vorfällen desselben Ereignisses gelaufen sind. Query ist dafür der meistgenutzte Begriff.
+- Vergangene Performance ist nie ein Prädiktor künftiger Performance. Die Kenntnis früherer Wirkungen gibt aber ein besseres Bild als ihr Fehlen.
+- Einfache Backtests und Queries zeigen einem Global-Macro-Trader Risiken, denen Trades ausgesetzt sein können, und helfen, kurz- bis mittelfristige Ideen zu finden.
+- False Positives kommen in allen Backtests und Handelssignalen vor, sonst wären Queries und Analoge narrensicher. Sie treten oft auf.
+- Systematisches Trading nutzt typischerweise computergestützte Modelle, deren Strategien streng gebacktestet werden, um die Performance zu optimieren, die Sharpe Ratios zu maximieren und die Drawdowns zu minimieren.
+- Die vier Stile Value, Trend, Carry und Fundamentals summieren sich auf einem Asset zu 100 Prozent; gleiche Gewichte von je 25 Prozent kann ein Backtest als nicht optimal ausweisen.
+- Beim Festlegen der Gewichte sind die maximalen Drawdowns zu beobachten, damit Drawdowns sinken und Sharpe Ratios steigen.
+- Jeder neue Faktor wird einzeln gebacktestet; ist das Renditeprofil attraktiv, wird er zusammen mit den schon im Modell liegenden Faktoren gebacktestet, um die Gewichte für die erwartete Rendite des Modells zu finden.
+- Liefert ein für nützlich gehaltener Faktor eine niedrigere Sharpe als das aktuelle Modell, ist er schwer zu rechtfertigen.
+- Die Grundkonstruktion wählt die Faktoren von Value, Trend, Carry und Fundamentals so, dass sie ex ante die höchste Sharpe und den niedrigsten Drawdown geben.
+- Händler sollen ihre eigenen Fundamentalstrategien backtesten; die Faktorenliste ist endlos.
+- Ein Backtest fängt womöglich nicht, dass bei scharfen Rückgängen die Bid-Offer-Spannen weiter werden und das Volumen fällt.
+- Seit Risikoprämien-Strategien beliebter und voller geworden sind, ist wahrscheinlich größeres Tail Risk vorhanden, das Backtests nicht erfassen.
+- Backtests haben gezeigt, dass eine Ausweitung über Aktien und Festzins hinaus, zusammen mit dynamischer Positionsverschiebung und fester Volatilität, Sharpe Ratios maximieren und Drawdowns minimieren kann.
+- Die Data-Mining-Kritik an Quants lautet, sie führen mit dem Rückspiegel.
+- Vor dem Summieren der vier Stile werden Illiquidität, Tail Risks, Wachstum und Inflation berücksichtigt.
 
 ## Funktionsweise
 
@@ -444,6 +460,10 @@ aktualisiert: 2026-11-29
 - Bewertungsdaten sind as reported von MSCI; gemessen wird die durchschnittliche ungewichtete Monatsperformance, monatlich rebalanciert, über die letzten 30 Jahre.
 - GICS existierte über einen großen Teil des Backtestzeitraums nicht; die heutigen Sektoren ähneln den früheren Beschreibungen, und die Ergebnisse ähneln Forschung mit einem ganz anderen Klassifikationssystem.
 - Interessante annualisierte Renditen sind die mit einer t-Statistik von mindestens 2,0; je Periode wird unter dieser Schwelle die bessere Rendite je Faktor und Region hervorgehoben.
+- Welches Ereignis abgefragt wird, heißt das Problem zu erkennen, und das ist die halbe Arbeit. Ist das Ereignis bestimmt, ist der Output vergleichsweise einfach.
+- Zentralbanktermine sind ein guter Start. Erwartet der Markt bei einem EZB-Satz von 0,75 Prozent keine Änderung, werden die Sitzungen gebacktestet, an denen die EZB den Satz ebenfalls nicht änderte.
+- Historische Korrelationen und Analoge helfen daneben, längere Trendbewegungen und den künftigen Pfad eines Assets einzuschätzen. Wie Queries sind sie keine absolute Prognose.
+- Märkte und menschliches Verhalten wiederholen sich in dem Sinn, dass die Kenntnis früherer Wirtschaftsverläufe gebildetere Aussagen über die Zukunft erlaubt und enorme Verluste vermeiden helfen kann, wie Trader sie früher erlitten haben.
 
 ## Voraussetzungen
 
@@ -545,6 +565,10 @@ aktualisiert: 2026-11-29
 - Die meiste Hochfrequenz-Latenz entsteht durch Marktdaten und Orderbestätigung: 1 bis 10 Millisekunden verlangen Kolokation und einen direkten Feed statt des konsolidierten SIAC-CTS, Interactive Brokers liefert nur alle 250 Millisekunden einen Schnappschuss, und manche Retail-Broker bestätigen Ausführungen erst nach bis zu sechs Sekunden.
 - Die meisten Plattformen führen im Bereich von 1 bis 10 Millisekunden aus, backtesten Hochfrequenzdaten aber schlecht: Monate von Tick-Daten, oft Level 2 und auf vielen Symbolen, überfordern den Speicher, und die meisten Spezialplattformen können Bid, Ask, Last und Größen samt Level 2 nicht prüfen, sodass ein eigenes Programm nötig ist.
 - Ein Kriterium für eine Smart-Beta-Beimischung ist, ob der Ansatz rigoroses Backtesting besteht und Robustheit zeigt, indem er über mehrere Märkte oder verschiedene Zeiträume konsistent ist.
+- Wird ein False Positive erkannt, besonders bei einem kurzfristigen Query-Trade zu einer Zentralbank oder einem Datenrelease, wird der Verlust so schnell wie möglich geschnitten, auch wenn eine Erholung möglich bleibt.
+- Man benennt, wo man falsch lag, schließt den Trade und geht weiter. Dass der Trade kurzfristig ist, soll den Trader ehrlich halten und Bias vermeiden.
+- Queries sind sehr nützlich, um das Gesamtrisiko eines Portfolios bei Ereignissen mit großer Volatilität einzuschätzen. Sie versprechen kein profitables Ergebnis.
+- Mit größeren Stichproben lassen sich aus den Query-Renditen Sharpe Ratios je Trade rechnen. Eine kleine Stichprobe kostet Prognosegenauigkeit und kann trotzdem nützlich sein.
 
 ## Risiken und Grenzen
 
@@ -727,6 +751,14 @@ aktualisiert: 2026-11-29
 - Über einen 30-Jahres-Zeitraum und in den zehn Jahren vor Beginn der Blase hat ein sektorrelativer Ansatz einen marktweiten Ansatz im Allgemeinen übertroffen.
 - Dickson, Padmawar und Hammer (2012) von Vanguard berichten, dass der durchschnittliche neue Indexfonds den breiten US-Aktienmarkt in den fünf Jahren vor dem Start um 10,3 Prozent jährlich schlug und in den fünf Jahren danach um 1,0 Prozent zurückblieb.
 - Die Autoren schließen, dass die gebacktestete Performance im Schnitt über das Live-Datum des Index hinaus nicht bestehen bleibt, möglicherweise weil Benchmarks für neue Produkte oft wegen ihrer attraktiven Vergangenheit gewählt werden.
+- Am 5. Juli 2012 um 7 Uhr beschloss die Bank of England zusätzliche 50 Milliarden Pfund Quantitative Easing. Das war bärisch für das Pfund. Die Minuten vom Juni 2012 hatten mit 5 zu 4 gegen weiteres QE gestimmt, die Wirtschaft verschlechterte sich, und Großbritannien war schon in der Rezession, sodass das Publikum mehr QE erwartete. Man hätte das Pfund direkt vor der Sitzung shorten können.
+- Tabelle 3.1, Bank of England, Beträge und Summen in Pfund: 5. März 2009 plus 75 Milliarden auf 75, 7. Mai 2009 plus 50 auf 125, 6. August 2009 plus 50 auf 175, 5. November 2009 plus 25 auf 200, 6. Oktober 2011 plus 75 auf 275, 9. Februar 2012 plus 50 auf 325.
+- Über diese Beobachtungen stieg der FTSE 100 am Tag einer BoE-QE-Ankündigung im Schnitt 30 Basispunkte und nach vier Tagen 170 Basispunkte. Am Tag war er in fünf von sechs Fällen oben, 83 Prozent, nach vier Tagen in sechs von sechs, 100 Prozent.
+- Die Standardabweichung des FTSE am Tag betrug 220 Basispunkte. Innerhalb einer Standardabweichung werden minus 190 bis plus 250 Basispunkte erwartet, 30 plus oder minus 220.
+- Gold in Pfund, XAUGBP, hatte am Tag im Schnitt 80 Basispunkte bei 140 Basispunkten Standardabweichung, eine Spanne von minus 60 bis plus 220 Basispunkten. Der Text nennt dieses Profil attraktiver.
+- Wer am 5. Juli 2012 XAUGBP oder den FTSE 100 nach dieser Query gehandelt hätte, hätte Geld verloren. Das Pfund fiel, wie die Query erwarten ließ, Abbildung 3.1. Wer statt des Pfund-Shorts den FTSE long war, verlor ebenfalls, Abbildung 3.2.
+- Die Query betrachtet unter anderem den FTSE 100, den US-Dollar-Index, das Pfund, Gold in Pfund und in Dollar, WTI Crude, den FTSE-Bankensektor und zweijährige, fünfjährige und zehnjährige Gilts. Gilts sind in Basispunkten der Änderung notiert, nicht in Prozent.
+- Ein Beispiel für die Frage an die Historie: Morgen tagt das FOMC, der Markt erwartet eine Anhebung um 25 Basispunkte. Was geschieht mit dem Portfolio und mit den Assetpreisen über die nächste Woche, den nächsten Monat oder das nächste Quartal, lässt sich nicht sicher sagen.
 
 ## Unterschiedliche Quellenpositionen
 

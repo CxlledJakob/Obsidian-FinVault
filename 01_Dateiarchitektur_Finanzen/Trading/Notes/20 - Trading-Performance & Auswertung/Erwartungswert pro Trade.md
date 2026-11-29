@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Erwartungswert pro Trade
@@ -35,6 +35,8 @@ aktualisiert: 2026-10-30
 ## Voraussetzungen
 
 - Die Herleitung setzt unabhängig und identisch verteilte Wetten voraus.
+- Nach Transaktionskosten, menschlichem Fehler und weiteren Risiken liegt die Trefferchance ohne Chance-Risiko-Disziplin unter 50 Prozent, und die Wetten verlieren über die Zeit.
+- Peter Lynch sagt, wer die Hälfte der Zeit richtig liegt, habe eine hervorragende Quote. Bei manchen der besten Trader sind es eher 40 Prozent.
 
 ## Anwendung im Trading
 
@@ -48,6 +50,8 @@ aktualisiert: 2026-10-30
 
 ## Beispiele
 
+- Liegt man in 40 Prozent der Trades richtig und gewinnt 75 Basispunkte und liegt in 60 Prozent falsch und verliert 25 Basispunkte, ist der Erwartungswert plus 15 Basispunkte.
+- Die Rechnung im Text lautet 40 Prozent mal 75 Basispunkte plus 60 Prozent mal minus 25 Basispunkte gleich 15 Basispunkte.
 
 ## Unterschiedliche Quellenpositionen
 

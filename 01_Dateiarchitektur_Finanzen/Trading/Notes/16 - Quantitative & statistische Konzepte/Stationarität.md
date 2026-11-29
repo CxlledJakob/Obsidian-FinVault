@@ -246,6 +246,10 @@ aktualisiert: 2026-11-29
 - Volatilität und Korrelation sind von Natur aus instabil und nichtstationär. Wer Portfoliogewichte darauf stützt, führt zusätzliches Schätzrisiko und mögliche Instabilität des Portfolios ein.
 - Finanzmärkte können eine nichtstationäre Varianz haben, neben autokorrelierten und voneinander abhängigen Renditeverteilungen.
 - Data-Snooping-basierte Portfoliokonstrukte beruhen auf nichtstationären und schätzfehleranfälligen Korrelationen und Kovarianzen.
+- Die Idee, die Unterreaktion erzeugt und die Bernard und das Modell teilen, ist, dass Anleger die Gewinne typischerweise, aber nicht immer, für stationärer halten, als sie wirklich sind.
+- Im Modell ist der wahre Prozess ein Random Walk, also nicht mean-reverting; der Anleger hält zeitweise das stationärere Modell 1 für richtig, in dem Schocks eher umgekehrt werden.
+- Der Random Walk ist nur eine konkrete Fassung: die Gewinnwachstumsraten sind auf ein bis drei Quartale tatsächlich leicht positiv autokorreliert. Nötig ist allein die relative Fehleinschätzung der Stationarität.
+- Künftige Wachstumsraten sind stationärer, als es die aus den Bewertungsmultiplikatoren abgelesenen Erwartungen unterstellen; diese Erwartungen bleiben zu eng an das vergangene Wachstum gebunden.
 
 ## Funktionsweise
 

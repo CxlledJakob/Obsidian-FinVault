@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Statistical Arbitrage
@@ -18,6 +18,7 @@ aktualisiert: 2026-11-05
 
 ## Kurzdefinition
 
+- Handel auf relative Preisbewegungen unvollkommener Substitute heißt gewöhnlich Risk Arbitrage, weil er die statistische Wahrscheinlichkeit und nicht die Sicherheit der Konvergenz der relativen Preise nutzt.
 
 ## Kernaussagen
 
@@ -43,6 +44,10 @@ aktualisiert: 2026-11-05
 - Die Hedge Ratio stammt aus der Preisregression von Gleichung 5.11, nicht aus der Renditeregression des Originalpapiers; Settlement ist der Tag nach dem Verfall der Kontrakte.
 - Vom 29. Juli 2010 bis zum 7. Mai 2012, außerhalb der Bestimmung der Hedge Ratio, beträgt die annualisierte Rendite 6,9 Prozent bei einer Sharpe Ratio von 1.
 - Ein dritter Weg kauft Futures in Backwardation und shortet zugleich Futures in Contango, damit sich die Spot-Renditen aufheben und die günstigen Rollrenditen bleiben.
+- Selbst bei fundamental identischen Papieren ist die Wette gegen die relative Fehlbewertung riskant, weil die Lücke sich ausweiten kann und ein risikoaverser Arbitrageur dann vielleicht liquidieren muss.
+- Die optimale Stückzahl bei Royal Dutch gegen Shell ist nicht offensichtlich eins zu eins; Rashes (1998b) berechnet die optimale Arbitragestrategie.
+- Die etwa 7 Prozent pro Jahr für das Tragen einer rund 30-prozentigen Abweichung über etwa vier Jahre sind eine ex-post-Rechnung; die Lücke hätte sich ausweiten können, und ex ante war der Trade im September 1980 vielleicht nicht besonders attraktiv.
+- Ross-Arbitrage (Ross 1976) vieler kleiner diversifizierter Arbitrageure beseitigt idiosynkratische Fehlbewertungen und funktioniert nicht, wenn das Sentiment korreliert ist oder die Märkte segmentiert sind.
 
 ## Funktionsweise
 
@@ -111,6 +116,8 @@ aktualisiert: 2026-11-05
 - Im Beispiel steigt ein wahrer Spread von 5 Dollar durch einen um 1 Dollar falschen Ask auf 6 Dollar, also um 20 Prozent, und kann eine fehlerhafte Order zum Kauf von X und Verkauf von Y auslösen.
 - Die Backtests lassen Transaktionskosten weg, weil sie von Ausführung und Universum abhängen, und sie nutzen Aktien mit Survivorship Bias sowie konsolidierte statt primärer Eröffnungen und Schlüsse, sodass MOO- und MOC-Fills schlechter ausfallen als berichtet.
 - Eine realistischere Demonstration der statistischen Arbitrage würde den Handel außerhalb der Schätzstichprobe ausführen. Das Beispiel zeigt innerhalb der Stichprobe die Durchführbarkeit und empfiehlt, kointegrierte Paare über ähnliche Risikofaktoren und Finanzierungstheorie auszuwählen.
+- Summers (1986): eine anhaltende Mode kann einen mean-reverting Prozess erzeugen, der empirisch schwer von einem Random Walk zu unterscheiden ist, weil viele Effizienztests dagegen geringe Trennschärfe haben.
+- Bei nur nahen Substituten kommt zum Sentimentrisiko fundamentales Divergenzrisiko hinzu, etwa wenn eine in den S&P 500 aufgenommene Aktie gegen ein Ersatzportfolio gehandelt wird, das historisch schwer mehr als 25 Prozent der Varianz teilt.
 
 ## Beispiele
 

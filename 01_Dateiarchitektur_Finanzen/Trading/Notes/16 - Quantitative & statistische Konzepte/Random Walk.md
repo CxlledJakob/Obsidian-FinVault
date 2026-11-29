@@ -213,6 +213,24 @@ aktualisiert: 2026-11-29
 - Marktwerte folgen einem Random Walk. Änderungen des Marktwerts prognostizieren künftige Änderungen deshalb nicht.
 - Unrealisierte Gewinne und Verluste aus der Marktbewertung von Beteiligungen unter 20 Prozent sind transitorisch zu behandeln. Der Marktwert der Bestände zeigt ihren Wert, die Änderung des Marktwerts nicht.
 - Unrealisierte Ergebnisse aus der Fair-Value-Option sind ebenfalls transitorisch, außer sie saldieren eine Komponente des Core-Ergebnisses. Währungs- und Derivateergebnisse einer Industriefirma haben den Erwartungswert null, auch wenn sie jedes Jahr auftreten.
+- Die Random-Walk-Theorie ist eine Erweiterung der Effizienzmarkthypothese und behauptet, dass Assetpreise sich zufällig bewegen, unabhängig vom inneren Wert.
+- Das stärkste Argument gegen die technische Analyse ist die Effizienzmarkthypothese, wonach vergangene Preise die Zukunft nicht vorhersagen können.
+- Eugene Fama von der University of Chicago fand signifikante Evidenz, dass die Effizienzmarkthypothese gültig ist.
+- Samuelson (1965) und Mandelbrot (1966) bewiesen frühe Theoreme, dass in Wettbewerbsmärkten mit rationalen risikoneutralen Investoren die Renditen unvorhersagbar sind und Werte sowie Preise Random Walks folgen.
+- In komplizierteren Modellen mit risikoaversen Investoren, im Zeitverlauf wechselndem Risiko und wechselnder Risikotoleranz wird nicht mehr vorhergesagt, dass die Kurse Random Walks folgen; die Rationalität impliziert weiter nur, dass überlegene risikoadjustierte Renditen unmöglich sind.
+- Unter Risikoneutralität reduziert sich die schwache Effizienzmarkthypothese auf die Random-Walk-Hypothese, also darauf, dass Aktienrenditen anhand vergangener Renditen völlig unvorhersagbar sind (Fama 1965).
+- Bernard vermutet anhand der Gewinnreihen 1974 bis 1986, die Marktteilnehmer glaubten, Gewinne folgten einem Random Walk, und unterreagierten auf Gewinnmeldungen, weil sie die positiven Autokorrelationen der Gewinnänderungen nicht erkennen.
+- Die gemessenen Autokorrelationen der Quartalsgewinnänderung gegenüber dem Vorjahresquartal betragen bei 2.626 Firmen etwa 0,34, 0,19, 0,06 und −0,24 bei Lags von einem bis vier Quartalen, also kein reiner Random Walk.
+- Das Sentiment-Modell unterstellt dagegen, dass die Gewinne tatsächlich einem Random Walk folgen, die Anleger aber typischerweise Mean Reversion annehmen und die Gewinne für stationärer halten, als sie sind.
+- Autokorrelationen der Renditen auf Tageshorizont, Lehmann (1990), hält Shleifer für ein Verhaltensmodell nicht für wesentlich, weil sie sich durch das Pendeln der notierten Preise zwischen Geld- und Briefkurs erklären lassen.
+- Die Gewinne folgen einem Random Walk N_t = N_{t−1} + Y_t. Das ist nicht ganz genau, weil die Gewinnwachstumsraten auf ein bis drei Quartale leicht positiv autokorreliert sind; die Annahme dient der Konkretheit.
+- Entscheidend für die Unterreaktion ist, dass die Anleger die Gewinne zeitweise für stationärer halten, als sie wirklich sind.
+- Bei Risikoneutralität und konstantem Diskontsatz sind die Renditen unprognostizierbar, wenn der Anleger den wahren Prozess kennt, Samuelson (1965). Prognostizierbarkeit entsteht nur, weil er das falsche Modell benutzt.
+- Kennt er den Random Walk, ist der bedingte Erwartungswert von N_{t+j} gleich N_t und der Preis gleich N_t/δ. Im Modell weicht der Preis davon ab, weil er eine Mischung aus Modell 1 und Modell 2 benutzt, die beide keine Random Walks sind.
+- Proposition 1: P_t = N_t/δ + Y_t (P1 − P2 q_t). Der erste Term ist der Preis bei korrektem Random Walk, der zweite die Abweichung; P1 und P2 hängen von π_L, π_H, λ1 und λ2 ab.
+- Nach einer Serie positiver Schocks erwartet der Anleger einen weiteren positiven Schock; unter dem Random Walk geht der nächste Gewinn gleich wahrscheinlich hinauf oder hinunter.
+- Der Anleger nimmt den Random Walk nie in sein Modell auf und lernt ihn deshalb auch nach einer sehr langen Reihe nicht. Läge er im Träger der Vorverteilung, würde er ihn mathematisch irgendwann lernen.
+- Die Simulation erzeugt mit dem wahren Random Walk 2.000 unabhängige Gewinnfolgen von je sechs Realisationen, eine Periode ungefähr ein Jahr. Die Schockvolatilität ist konstant und nicht proportional zum Gewinnniveau, deshalb können Gewinne und Preise negativ werden; der Betrag von Y wird klein gegen den Startgewinn N_1 gewählt, die Stichprobe bleibt bei sechs Jahren, und es zählt das Vorzeichen mehr als der Betrag.
 
 ## Funktionsweise
 
@@ -279,6 +297,9 @@ aktualisiert: 2026-11-29
 - 1987 fiel der Aktienmarkt an einem Tag um über 20 Prozent und wich damit ernsthaft von fairen Werten ab.
 - Andrew Lo fand vorhersagbare Muster in Aktienkursen; ein MIT-Kollege antwortete, die Daten müssten falsch sein.
 - Prämien auf geschlossene Fonds und staatlich besicherte Hypothekenpapiere werden nicht wegarbitrage, und allgegenwärtige Blasen bedeuten langanhaltende Abweichungen der Preise von inneren Werten.
+- Fama (1965) findet, dass Aktienkurse näherungsweise Random Walks folgen, und keine systematische Profitabilität technischer Strategien wie Kauf nach gerade gestiegenen oder Verkauf nach gerade gefallenen Kursen.
+- An einem gegebenen Tag steigt der Kurs nach einem Anstieg des Vortags ebenso wahrscheinlich wie nach einem Rückgang des Vortags.
+- Frühe Tests komplizierterer Handelsregeln scheiterten ebenfalls daran, im Durchschnitt Gewinne zu erzielen, indem sie Renditen aus vergangenen Renditen vorhersagten.
 
 ## Unterschiedliche Quellenpositionen
 

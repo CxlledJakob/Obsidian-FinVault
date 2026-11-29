@@ -29,6 +29,13 @@ aktualisiert: 2026-11-29
 - Fünfte-Wellen-Extensionen, abgeschnittene Fünfte und Ending Diagonal Triangles bedeuten dasselbe: eine dramatische Umkehr steht bevor. An manchen Wendepunkten treten zwei dieser Erscheinungen auf verschiedenen Graden zusammen und verstärken die nächste Gegenbewegung.
 - Wo das Musterende vom Preisextrem abweicht, ist das Ende von Welle 5 das orthodoxe Hoch, auch wenn Welle 3 einen höheren Preis gemacht hat. Im Abwärtsfall ist das Ende von Welle 5 das orthodoxe Tief.
 - Länge und Dauer werden von solchen orthodoxen Endpunkten aus gemessen und projiziert.
+- Truncation ist in der Elliott-Wellen-Theorie der Ausdruck für eine gescheiterte fünfte Welle, die nicht über die dritte hinausgeht.
+- Prechter nennt dasselbe Failed Fifth.
+- Eine abgeschnittene fünfte Welle ist ein Umkehrmuster, und die Bewegung in die andere Richtung ist im Allgemeinen sehr aggressiv.
+- In einer bullischen Elliott-Welle wird der Failed Fifth bärisch, in einem Abwärtstrend bullisch.
+- Prechters erstes Beispiel ist 1962 während der Kubakrise: in einer bärischen Bewegung verfehlte der Markt ein neues Tief der fünften Welle, und der Markt rallyte.
+- Das zweite Beispiel ist Ende 1976: im Bullenmarkt machte die fünfte Welle keine Hochs über der dritten, und später folgte ein Abverkauf.
+- Abbildung 5.27 zeigt eine Bull-Market-Truncation nach Frost und Prechter, Elliott Wave Principle, Seite 35.
 
 ## Funktionsweise
 

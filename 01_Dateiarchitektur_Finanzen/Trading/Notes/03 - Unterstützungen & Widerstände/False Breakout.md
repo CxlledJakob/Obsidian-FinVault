@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # False Breakout
@@ -47,6 +47,8 @@ aktualisiert: 2026-10-30
 - Kreuzungen gleitender Durchschnitte sind berüchtigt für falsche Trendumkehrsignale.
 - Die meisten Methoden, einen Preistrend zu erkennen, sind für praktische Handelsstrategien zum Scheitern verurteilt, mit ebenso vielen falschen Umkehrsignalen wie bestätigten.
 - Preisumkehren fallen immer wieder nicht mit den Umkehren des Trendindikators zusammen.
+- Ein New Trend, bei dem der kurzfristige gleitende Durchschnitt im Countertrend positiv dreht, kann der Beginn eines neuen Trends oder ein False Breakout sein.
+- Wer in dieselbe Richtung long geht wie der kürzere Durchschnitt, soll vorsichtig vorgehen.
 
 ## Funktionsweise
 

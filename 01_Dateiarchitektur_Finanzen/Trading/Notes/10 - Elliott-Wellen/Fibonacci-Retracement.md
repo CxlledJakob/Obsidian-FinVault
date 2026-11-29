@@ -76,6 +76,15 @@ aktualisiert: 2026-11-29
 - Welle [4] korrigiert nahe an das Hoch der vorangehenden vierten Welle um einen Grad kleiner und hält deutlich über dem Hoch von Welle [1]. Welle IV endet im Bereich von Welle [4] und hält deutlich über dem Hoch von Welle I.
 - Der A-B-C-Rückgang steht am 17. April 1978 im Zeitverhältnis 0,618: 1931 Marktstunden gegenüber 3124 Marktstunden im Anstieg der Wellen (1), (2) und (3). Das fiel nicht auf das Tief, sondern auf den Tag, an dem der psychologische Druck des Bären wich.
 - Welle B einer A-B-C-Korrektur kann knapp unter dem 0,618-Fachen der Länge von Welle A bleiben.
+- Die Elliott-Wellen-Theorie führte Fibonacci-Verhältnisse in die technische Analyse ein, um die Größe der nächsten Welle zu prognostizieren.
+- Weil manche Impulswellen sich stärker ausdehnen als andere, messen die Verhältnisse diese Größe; in einer Elliott-Welle sind die Retracements oft in auffälliger Zahl sichtbar.
+- Die Standardfolge ist 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233 und so weiter, jeweils die Summe der zwei vorangehenden Zahlen, und sie kann unendlich weitergehen.
+- Die am häufigsten beobachteten Verhältnisse sind 0 Prozent, 23,6 Prozent, 38,2 Prozent, 61,8 Prozent, 76,4 Prozent und 100 Prozent.
+- Eine Berechnung ist (Wurzel 5 minus 1) geteilt durch 2 gleich 0,6180.
+- 1 geteilt durch 0,618 ergibt 1,618, die einzige positive Dezimalzahl, die bei Division in 1 sich selbst plus 1 ergibt.
+- Korrekturbewegungen legen tendenziell 61,8 Prozent, 38,2 Prozent oder 23,6 Prozent der vorangehenden Bewegung zurück.
+- In Fortsetzungsmustern werden die Ziele allgemein auf 61,8 Prozent, 138,2 Prozent und 161,8 Prozent der vorangehenden Impulsbewegung gelegt.
+- Abbildung 5.28 zeigt den S&P 500, der 61,8 Prozent abverkauft, bevor er wieder steigt.
 
 ## Funktionsweise
 

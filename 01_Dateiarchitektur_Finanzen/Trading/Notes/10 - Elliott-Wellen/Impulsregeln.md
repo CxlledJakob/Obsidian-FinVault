@@ -89,6 +89,14 @@ aktualisiert: 2026-11-29
 - Ein Fünfer-Count scheitert, wenn die angebliche dritte Subwelle zu kurz ist und die vierte die erste überlappt. Genau das schließt einen Fünfer für den Rückgang von Januar 1973 bis Dezember 1974 aus.
 - Zwischen zwei nicht-extended Wellen hängen die Längen oft über das Fibonacci-Verhältnis in Prozent zusammen. Bei [1] und [5] sind es 129 Prozent und 80 Prozent, mit 80 = 129 × 0,618.
 - Welle [3] ist die längste Primary-Welle und eine Extension. Welle (III) ist extended und enthält charakteristischerweise ein Expanding Triangle in der vierten Cycle-Welle.
+- In der Elliott-Wellen-Theorie dürfen mehrere Regeln nicht gebrochen werden.
+- Welle 3 kann nie die kürzeste unter den Wellen 1, 3 und 5 sein.
+- Welle 2 kann nie unter Welle 1 gehen.
+- Welle 4 kann nie unter Welle 1 gehen.
+- Welle 3 muss über Welle 1 hinausgehen.
+- Welle 5 muss über Welle 3 hinausgehen, außer bei einem Failed Fifth.
+- Ein Failed Fifth, nach Prechter Truncation, liegt vor, wenn die fünfte Welle die dritte nicht überschreitet.
+- Failed Fifths sind Umkehrmuster: in einer bullischen Elliott-Welle werden sie bärisch, in einem Abwärtstrend bullisch.
 
 ## Risiken und Grenzen
 

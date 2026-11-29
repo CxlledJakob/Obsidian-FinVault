@@ -64,6 +64,18 @@ aktualisiert: 2026-11-29
 - Am S&P 500 von 1974 bis 2013, außerhalb der Aktien in US-Aggregate-Bonds, waren Zehnmonatsdurchschnitt, Zwölfmonatsdurchschnitt und zwölfmonatiges absolutes Momentum in den Ergebnissen sehr ähnlich.
 - Der Zehnmonatsdurchschnitt war 74 Prozent der Zeit in Aktien und hatte 49 Trades, also 1,2 pro Jahr. Absolutes Momentum war 70 Prozent der Zeit in Aktien, mit 31 Trades oder 0,83 pro Jahr, und hatte niedrigere Transaktionskosten. Tabelle 9.1 enthält diese Kosten nicht.
 - Gleitende Durchschnitte und absolutes Momentum versuchen beide, Trends durch Rauschreduktion zu erkennen. Durchschnitte glätten das Rauschen durch Mittelung, absolutes Momentum vergleicht zwei Zeitpunkte im Abstand von zwölf Monaten.
+- Ein Moving Average ist ein Durchschnitt vergangener Handelstage.
+- Ein 50-Tage-Simple-Moving-Average ist das arithmetische Mittel der vergangenen 50 Tage.
+- Gleitende Durchschnitte geben ein quantitativeres Bild des Trends und zeigen Einstiege an.
+- Ein Moving Average ist ein Durchschnitt vergangener Handelstage; ein 50-Tage-Simple-Moving-Average ist das arithmetische Mittel der vergangenen 50 Tage.
+- Gleitende Durchschnitte geben ein quantitativeres Bild des Trends und zeigen Ein- und Ausstiegspunkte; für einen Trendtrader sind sie ein wesentlicher Strategieteil.
+- Sie werden typischerweise in mindestens zwei Zeiträumen genutzt, einem kürzeren und einem längeren; die meisten verwenden zwei oder drei gleichzeitig.
+- Der kürzere Durchschnitt ändert sich schneller, weil er weniger Datenpunkte hat, sodass eine Trendänderung früher sichtbar wird.
+- Der längere Durchschnitt zeigt den allgemeinen Trend statt der kürzeren Änderungen.
+- Eine der häufigsten Kombinationen ist der 50- und der 200-Tage-Durchschnitt.
+- Kreuzt in einem Aufwärtstrend der kürzere Durchschnitt über den längeren, gilt der Markt typischerweise als bullisch; kreuzt der kürzere unter den längeren, gilt das Umgekehrte.
+- Eine weitere Methode liest die Richtung beider Durchschnitte: sind beide positiv, ist man long im Trend.
+- Viele Techniker nutzen exponentiell gewichtete Durchschnitte, die aktuelle Tage stärker gewichten, um den Trend schneller zu erfassen.
 
 ## Funktionsweise
 

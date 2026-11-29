@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Volatilitätsindex
@@ -60,6 +60,15 @@ aktualisiert: 2026-11-05
 - Der Volatilitätsindex eines Marktes ist selbst zu einem Finanzinstrument geworden.
 - Der von der Chicago Board Options Exchange erstellte VIX wird seit dem 26. März 2004 als Future gehandelt.
 - Der VIX der CBOE ist eine implizite Volatilität.
+- Der VIX nutzt den S&P 500 als Referenz und wird aus verschiedenen Strikes der impliziten Volatilität mit einem Monat Laufzeit hochgerechnet. Er beobachtet die Änderung der impliziten Volatilität des S&P 500. Der Spot, Ticker VIX Index, wird täglich als relativer Vergleich zur Aktienperformance beobachtet.
+- Bei großen Verkäufen kann der VIX in wenigen Tagen von den mittleren Zehnern auf 30 steigen. VIX-Optionen sind dann starke Hedges, und viele Händler nutzen den VIX als asymmetrischen Hedge, besonders in Optionen.
+- VIX-Futures und VIX-Optionen bergen große Verluste, wenn man das Produkt nicht kennt, und sind mit äußerster Vorsicht zu nutzen. Ein Optionshintergrund ist besonders bei VIX-Optionen nötig.
+- VIX-Futures handeln typischerweise in Contango. Basisgeschäfte kaufen einen Future und verkaufen einen anderen Monat, mit der Idee, dass die Basis enger oder weiter wird, und vereinnahmen zusätzlich Carry.
+- Bei scharfem Ausverkauf und Spike des VIX-Spot handeln die Futures typischerweise in Backwardation, in Erwartung, dass der Spot schließlich zurückkommt.
+- VIX-Optionen sind sehr liquide. Sie sind die implizite Volatilität des gehandelten Kurvenabschnitts, also die Volatilität der Volatilität, und eine stärkere Sicht auf Kurtosis und Skew, die in beide Richtungen sehr aggressiv laufen kann, Abbildung 8.5.
+- Weitere Indizes: V2X für den Euro Stoxx, im Fragment als Euro Stoxx 500 Volatility Index bezeichnet, VXN für den Nasdaq, VXD für den DJIA, RVX für den Russell 2000, GVZ für Gold und OVX für Rohöl.
+- Abbildung 8.4, CBOE und Bloomberg, zeigt Korrelation der Tagesrenditen von VIX und S&P 500 sowie den durchschnittlichen täglichen VIX-Schluss für 2004 bis 2011. In der gedruckten Reihenfolge sind die Korrelationen −0,76, −0,83, −0,82, −0,85, −0,84, −0,75, −0,84 und −0,86, die Schlüsse 15,5, 12,8, 12,8, 17,5, 32,7, 31,5, 22,5 und 24,2.
+- Die implizite Drei-Monats-Volatilität von AUD/USD gibt fast dieselbe Anzeige wie der VIX, ist hoch mit ihm korreliert und invers zum S&P 500, Abbildung 8.18. Der VIX ist der wirksamere Faktor, beide zusammen auf absoluter Basis glätten Fehler.
 
 ## Funktionsweise
 

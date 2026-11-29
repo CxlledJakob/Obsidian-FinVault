@@ -26,6 +26,7 @@ aktualisiert: 2026-11-29
 - Der innere Wert ist, was eine Anlage auf Basis der prognostizierten Auszahlungen wert ist. Die Auszahlungen werden mit Information prognostiziert, deshalb heißt der innere Wert auch der durch die Information gerechtfertigte Wert.
 - Der innere Wert des Stammkapitals ist der aktuelle Buchwert plus der Barwert der prognostizierten Residualgewinne, diskontiert mit 1 plus den Eigenkapitalkosten.
 - Der Wert des Eigenkapitals ist der kapitalisierte Forward-Gewinn plus der Extra-Wert für anormales Cum-Dividend-Gewinnwachstum nach dem Forward-Jahr.
+- Bei rationalen Investoren ist der Fundamentalwert der Nettobarwert der künftigen Cashflows, diskontiert mit ihren Risikomerkmalen.
 
 ## Kernaussagen
 
@@ -343,6 +344,18 @@ aktualisiert: 2026-11-29
 - Preisrisiko hat mit den Fundamentaldaten nichts zu tun und hat zwei Formen: Marktineffizienzrisiko und Liquiditätsrisiko. Marktineffizienzrisiko ist das Risiko, dass sich Preise auf eine durch Fundamentaldaten nicht gerechtfertigte Weise ändern.
 - Fundamentales Risiko entsteht aus der Unsicherheit der Ergebnisse betrieblicher Investitionen. Der Manager von Projekten in der Firma trägt dieses Risiko, nicht das Preisrisiko. Hurdle Rates aus historischen CAPM-Betas können Preisrisiko statt fundamentales Risiko widerspiegeln.
 - Mitte der 1990er hielten viele Fundamentalinvestoren Aktien für überbewertet und stiegen aus, worauf die Überbewertung aus ihrer Sicht bis Ende der 1990er zunahm. Wer damals leerverkaufte, erlitt erhebliche Verluste.
+- Der Preis soll dem Wert entsprechen und sich ohne Nachrichten über den Wert nicht bewegen, also nicht auf Nachfrage- oder Angebotsänderungen reagieren, die nicht von Nachrichten über den Fundamentalwert begleitet sind.
+- Die Anpassung auf Nachrichten soll im Durchschnitt richtig sein: weder Unter- noch Überreaktion, und nach dem ersten Impuls weder Preistrend noch Umkehr.
+- Ein überbewertetes Papier ist ein schlechter Kauf, weil sein Preis den richtig risikoadjustierten Nettobarwert seiner Cashflows oder Dividenden übersteigt.
+- Dass zwei fundamental identische Papiere zu verschiedenen Preisen notieren, widerspricht der Behauptung, der Preis sei gleich dem Wert; die Cashflows unterliegen keinem unterschiedlichen fundamentalen Risiko, und die Fama-Kritik ist hier irrelevant.
+- Im Modell zahlen beide Assets dieselbe feste reale Dividende r. Das sichere Asset ist vollkommen elastisch angeboten, sein Preis ist immer eins, und r ist der risikolose Satz. Das unsichere Asset ist auf eine Einheit fixiert. Ohne Noise Trader wären beide perfekte Substitute und würden immer zu eins notieren.
+- Obwohl das unsichere Asset keinem fundamentalen Risiko unterliegt und eine große Investorengruppe das weiß, schwankt sein Preis mit den Meinungen der Noise Trader. Bullischere Generationen treiben ihn hoch, bärischere drücken ihn, und je zahlreicher die Noise Trader relativ zu den Arbitrageuren sind, desto volatiler ist er.
+- Sind die Noise Trader im Schnitt bullisch, liegt der Preis über dem sonst geltenden Niveau, weil sie einen überdurchschnittlichen Anteil des Preisrisikos tragen, die Arbitrageure einen kleineren Anteil, eine niedrigere erwartete Überschussrendite verlangen und einen höheren Preis zahlen.
+- Der Kern des Modells ist der Abschlag dafür, dass die nächste Generation bärisch werden kann. Beide Gruppen halten das Asset für fehlbewertet, wetten aber nicht stark, weil der künftige Preis unsicher ist. Noise Trader schaffen sich so ihren eigenen Raum: sie machen das sonst risikolose Asset riskant, drücken den Preis und heben die Rendite, obwohl jedes Portfolio fundamentales Risiko null hat und die Ökonomie insgesamt kein Risiko trägt.
+- Noise Trading kann Marktpreise und Fundamentalwerte weit auseinanderlaufen lassen, selbst ohne fundamentales Risiko, solange Arbitrageure kurze Horizonte haben und die Liquidation einer fehlbewerteten Position fürchten müssen.
+- Bei einem Closed-End-Fonds ist der Fundamentalwert als Portfolio beobachtbar. Optimismus der Anleger führt zu Aufschlägen oder kleineren Abschlägen gegenüber dem Nettoinventarwert, Pessimismus zu weiteren Abschlägen.
+- Die durchschnittliche Unterbewertung entsteht allein, weil das Halten der Fondsanteile riskanter ist als das Halten des Portfolios, nicht weil Noise Trader im Mittel pessimistisch sind. Die geforderte Rendite der Fondsanteile liegt deshalb im Mittel höher, und der Fonds notiert im Mittel mit Abschlag zum Nettoinventarwert; das folgt aus Gleichung (2.9) und dem Create-Space-Effekt.
+- Bei Open-Ending steigen die Fondskurse zum Nettoinventarwert, statt dass der Nettoinventarwert auf die Kurse fällt, wie es wäre, wenn der ausgewiesene Nettoinventarwert den wahren Wert überzeichnete.
 
 ## Funktionsweise
 
@@ -352,6 +365,7 @@ aktualisiert: 2026-11-29
 - Wert aus Aktienausgaben über dem fairen Wert oder aus Rückkäufen unter dem fairen Wert erscheint nicht im Gewinn, im residualen Gewinn und nicht im Discounted Cashflow. Werden keine Ausgaben oder Rückkäufe erwartet oder nur zum fairen Wert gegen Kasse, besteht dieses Problem nicht.
 - Die Wirkung einer Fusion auf den Aktionärswert wird je Aktie gerechnet. Der Wert des zusammengeschlossenen Unternehmens am Schlusstag wird durch die Gesamtzahl der Aktien geteilt, auf den Bewertungszeitpunkt abgezinst und um den Barwert der Dividenden bis dahin ergänzt.
 - Erwartete Werte sind Durchschnitte über mögliche Ausgänge. Die Proforma des Erwartungswerts ist ein Szenario; weitere Proformas bilden die übrigen Ausgänge ab. Das zeigt Aufwärts- und Abwärtspotenzial und das fundamentale Risiko, beseitigt die Unsicherheit aber nicht.
+- Nach Scholes wird der Kurs durch den Wert der Aktie relativ zu ihren nahen Substituten bestimmt und nicht durch das Angebot.
 
 ## Voraussetzungen
 
@@ -428,9 +442,17 @@ aktualisiert: 2026-11-29
 - Die risikoadjustierten Renditen nach einem Börsengang sind im Durchschnitt negativ; bei 1.682 Emissionen 1980 bis 1990 fiel die Nettomarge von 4,6 Prozent im Emissionsjahr auf 2,8, 2,1, 1,6, 1,3, 1,3 und 1,8 Prozent in den sechs Folgejahren.
 - Der Umfang der unterstellten Ergebnissteuerung sagt die Renditen nach dem Börsengang voraus; ein Analyst, der die Qualität diagnostiziert hätte, hätte Überrenditen erzielen können.
 - Im Lehrfall will der Finanzvorstand zeigen, dass die Wahl zwischen drei und fünf Jahren Nutzungsdauer den inneren Wert zum Börsengang nicht verändert, bei einer geforderten Rendite von 10 Prozent; die Gründer beharren darauf, der Markt werde bei höherem ausgewiesenem Ergebnis einen höheren Wert ansetzen.
+- Keown und Pinkerton (1981): die Aktien von Übernahmezielen steigen schon vor der Ankündigung, springen am Tag der öffentlichen Ankündigung um die gebotene Prämie und zeigen danach weder einen fortgesetzten Trend noch eine Umkehr.
+- Neben Royal Dutch gegen Shell gibt es weitere Gesellschaften mit ähnlichen Differenzen, American Depositary Receipts, die in den USA anders notieren als die identischen Aktien am Heimatmarkt, häufige Fehlbewertungen am Anleihemarkt und Closed-End-Fonds, deren Marktpreis vom Marktwert der gehaltenen Portfolios abweicht.
+- Die etwa 30-prozentige Fehlbewertung von Royal Dutch und Shell im September 1980 brauchte rund vier Jahre, um zu verschwinden. Selbst bei perfekten Substituten können große Abweichungen vom Fundamentalwert bestehen bleiben, wenn die Arbitrage etwas riskant ist und Zeit braucht.
 
 ## Unterschiedliche Quellenpositionen
 
+- Agency-Kosten, nicht erfasste Kapitalertragsteuer auf unrealisierte Gewinne und Illiquidität der Assets werden als Gründe genannt, der ausgewiesene Nettoinventarwert überzeichne den wahren Wert. Selbst gemeinsam erklären sie die Evidenz nicht, insbesondere nicht, warum Fonds zeitweise mit Aufschlag notieren.
+- Agency-Kosten, zu hohe Gebühren oder erwartete schwache Verwaltung, erklären die starken Schwankungen der Abschläge nicht: die Gebühren sind typischerweise ein fester Prozentsatz des Nettoinventarwerts. Der Barwert künftiger Gebühren kann mit den Zinsen schwanken, die Abschlagsänderungen sind aber nicht signifikant mit Zinsänderungen korreliert (Boudreaux 1973). Sie erklären auch nicht den anfänglichen Kauf zum Aufschlag und nach Malkiel (1977) wenig von der Querschnittsvariation.
+- Malkiel (1977) kommt unter großzügigen Annahmen auf höchstens 6 Prozent Abschlag aus der Steuerlatenz. Bei 25 Prozent unrealisierter Wertsteigerung, sofortigem Verkauf durch den Fonds und sofortigem Verkauf der Anteile durch den Anleger, dem Fall mit maximaler Steuerlast, sind es 6 Prozent; eine wahrscheinlichere Schätzung bei derselben unrealisierten Wertsteigerung liegt bei etwa 2 Prozent.
+- Die Steuerthese sagt voraus, dass die Abschläge bei steigendem Markt weiter werden, weil die unrealisierte Wertsteigerung im Bullenmarkt zunimmt; der Text bezeichnet das als im Widerspruch zur anschließend vorgelegten Evidenz.
+- Schüttet der Fonds realisierte Kursgewinne aus, versteuern die Anteilseigner sie nach ihrem persönlichen Satz. Behält er sie ein, zahlt er Steuern zum höchsten Grenzsteuersatz natürlicher Personen und stellt eine Bescheinigung aus, die von der persönlichen Einkommensteuer abziehbar ist. Der ausgewiesene Nettoinventarwert enthält diese Latenz nicht.
 
 ## Eigene Erkenntnisse
 

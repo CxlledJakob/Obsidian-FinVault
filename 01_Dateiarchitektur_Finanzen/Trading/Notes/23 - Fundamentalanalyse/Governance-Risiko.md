@@ -121,6 +121,26 @@ aktualisiert: 2026-11-29
 - Er muss Besicherung, Rang, Fälligkeiten, Kreditlinien, Vertragsbeschränkungen, die Qualität der Rechnungslegung und Einschränkungen des Bestätigungsvermerks verstehen.
 - In der Verbriefungskette vor der globalen Finanzkrise wurde das zugrunde liegende Risiko nicht immer verfolgt.
 - Special-Purpose-Entities können Restrisiko behalten, auch wenn die Firma sie nicht kontrolliert. Enron und die SIVs von 2008 zeigten die Gefahr. Lehman wurde vorgeworfen, Schulden über Repos aus der Bilanz zu nehmen.
+- Werden Insider nicht durch Gesetz oder Regulierung daran gehindert, die Firma und damit die außenstehenden Anleger zu bestehlen, tun sie das oft, über überhöhte Vergütung, Verrechnungspreise, Verschiebung von Vermögen an verbundene Insiderfirmen und einfachen Diebstahl.
+- Diese Probleme sind in Großbritannien und den USA relativ mild, in Kontinentaleuropa ausgeprägter und in manchen asiatischen Ländern sowie in Russland die zentrale Realität der Finanzmärkte.
+- Ohne Anlegerschutz zerfallen die Finanzmärkte.
+- Schutz verlangt Offenlegungspflichten, Rechtsmittel gegen Missbrauch und Enteignung durch Direktoren, gläubigerfreundliche Insolvenzverfahren und deren Durchsetzung durch funktionierende, vergleichsweise unbestechliche Gerichte und Aufsichtsbehörden.
+- Länder mit starkem rechtlichem Schutz von Minderheitsaktionären und Gläubigern haben größere und breitere Kapitalmärkte, größere Firmen, mehr Börsengänge und, selbst bei Kontrolle der Firmengröße, stärker gestreutes Eigentum (ECGN 1997, La Porta et al. 1997, 1998, La Porta et al. 1999).
+- Dieselben Länder haben effizientere Märkte, in denen die Preise die Fundamentaldaten der einzelnen Firmen genauer abbilden (Morck et al. 2000).
+- Bei schlechtem Anlegerschutz werden Investitionsmittel nicht effizient über die Aktivitäten verteilt, weil nicht die Unternehmer mit profitablen Projekten den Zugang zu Mitteln haben und Anleger ihnen die Mittel nicht anvertrauen (Wurgler 2000).
+- Schlechter Anlegerschutz bremst über seine schädliche Wirkung auf die Entwicklung der Kapitalmärkte das Wirtschaftswachstum (Levine und Zervos 2000, Rajan und Zingales 1998).
+- In der Finanzkrise 1997 bis 1998 erlebten Länder mit schlechtem Anlegerschutz stärkere Einbrüche ihrer Finanzmärkte, und die Länder mit der besten Corporate Governance die mildesten Krisen (Johnson et al. 1999).
+- Bei Long Term Capital Management übernahmen die Gläubiger eine äußerst komplexe Firma mit nur geringem Eingriff der Federal Reserve und ohne öffentliches Geld.
+- Wo die Corporate Governance nicht funktioniert, wie 1998 in Asien, kann das Finanzsystem die Schocks nicht selbst auffangen und ist viel anfälliger für einen Zusammenbruch.
+- In ineffizienten Märkten ist die Finanzstruktur der Firma nicht mehr irrelevant, weil verschiedene Zerlegungen der Cashflows verschiedene Anlegerklientelen anziehen, die für die gewünschten Muster hohe Preise zahlen.
+- Die Arbitrage, die bei Modigliani und Miller die Kapitalstruktur irrelevant macht, ist riskant, selbst wenn perfekte Substitute verfügbar sind, und Substitute für Papiere einzelner Firmen sind typischerweise weit von perfekt entfernt (Roll 1988, Wurgler und Zhuravskaya 1999).
+- In ineffizienten Märkten können Firmen die Dividendenpolitik nutzen, um die Nachfrage nach ihren Papieren zu erhöhen, anders als bei Miller und Modigliani (1961), wo es gleichgültig ist, wann und wie Gewinne ausgeschüttet werden.
+- Lintner (1956) beschreibt bei reifen Firmen sehr bewusste Dividendenregeln, darunter eine langsame Anpassung der Dividende an die Gewinne und eine Abneigung gegen schnelle Änderungen, besonders gegen Kürzungen.
+- Börsengänge, sekundäre Aktienangebote, Fusionen besonders gegen Aktien und die Gründung von Closed-End-Fonds ballen sich in heißen Märkten, die im Begriff sind zu fallen (Baker und Wurgler 2000).
+- Diese Papiere selbst, ob neuer Firmen, etablierter Firmen oder neuer Closed-End-Fonds, erzielen nach der Emission niedrige Renditen (Stigler 1964, Ritter 1991, Loughran und Ritter 1995, Brav und Gompers 1997, Brav et al. 1999).
+- Firmen manipulieren vor dem Aktienverkauf die Rechnungslegung und erzeugen Trends wachsender Gewinne, um die Bewertung zu heben (Teoh et al. 1998a, 1998b).
+- Der schlechten Kursentwicklung nach Erst- und Zweitemissionen gehen Meldungen enttäuschender Gewinne voraus (Loughran und Ritter 1997).
+- Ikenberry et al. (1995) finden, dass Firmen eigene Aktien zurückkaufen, wenn die Bewertung niedrig ist, dass sie bei der Ankündigung und während des tatsächlichen Rückkaufs überlegene Renditen erzielen und dass niedrig bewertete Firmen dabei höhere Renditen verdienen als hoch bewertete.
 
 ## Funktionsweise
 

@@ -19,6 +19,7 @@ aktualisiert: 2026-11-29
 ## Kurzdefinition
 
 - Eine Anomalie weicht von der Norm ab, etwa eine Anlagestrategie, die die aus ihren systematischen Risiken erwartete Performance übertrifft, oder eine Performance, die der Idee effizienter Märkte widerspricht.
+- Unterreaktion heißt, dass die durchschnittliche Aktienrendite in der Periode nach einer guten Nachricht höher ist als nach einer schlechten: E(r_{t+1} | Z_t = G) > E(r_{t+1} | Z_t = B). Der Fehler wird in der Folgeperiode wenigstens teilweise korrigiert, die Kurswirkung verteilt sich über die Zeit.
 
 ## Kernaussagen
 
@@ -140,10 +141,44 @@ aktualisiert: 2026-11-29
 - Vier öffentlich angebotene momentum-basierte Produkte nutzen 12-Monats-Momentum; Indexanbieter sind AQR Capital Management, QuantShares, BlackRock und SummerHaven Index Management.
 - Penman führt den Momentum-Screen unter den technischen Screens: Aktien kaufen, deren Kurse gestiegen sind, weil der Anstieg Momentum habe und anhalte.
 - Der Preis-Screen daneben kauft Aktien, deren Kurse relativ zum Markt stark gefallen sind, sogenannte Verlierer, und verkauft Aktien, deren Kurse stark gestiegen sind, sogenannte Gewinner. Die Begründung: Große Kursbewegungen können Abweichungen von den Fundamentaldaten sein, die sich umkehren.
+- Asness, Moskowitz und Pedersen zeigen 2009 in Value and Momentum Everywhere, dass einfache Trendfolge-Strategien über verschiedene Assetklassen profitabel sind.
+- Trend schnitt in dieser Arbeit bei Festzins am schlechtesten ab und verliert im Devisenmarkt seit den 1990er Jahren an Wirksamkeit.
+- Erb und Harvey, Dezember 1982 bis Mai 2004: Long der vier besten Rohstoffe des letzten Jahres und Short der vier schlechtesten ergab eine Sharpe Ratio von 0,55; Diversifikation der Trendfolge erhöhte die Sharpe.
+- Kurzfristig hat Momentum, besonders bei Rohstoffen, ein stark positives Renditeprofil; über die Zeit läuft es aus.
+- Der ideale Ablauf ist, den kurzfristigen Momentum-Move zu fangen und danach auf Mean Reversion zur Vergleichsgruppe zu gehen.
+- Trend und Value sind negativ korreliert.
+- Buffett’s Alpha testet auch den Kauf gestiegener Aktien gegen den Short relativ gefallener Aktien; die t-Statistiken dieses Momentum-Faktors lieferten kein substanzielles Alpha.
+- Die zwei Einzelfaktoren mit Erklärung in dieser Untersuchung waren Low Beta und Qualität.
+- Aktuelle Nachrichten sagen nicht nur die Rendite bei ihrer Bekanntgabe voraus, sondern auch spätere Renditen, wenn die Nachricht bereits veraltet ist; Handel nach der Bekanntgabe verletzt die halbstrenge Informationseffizienz.
+- Die Momentum-Evidenz ist eng mit der Unterreaktion verbunden, weil positive Autokorrelationen über relativ kurze Horizonte die langsame Einpreisung von Nachrichten abbilden können.
+- Cutler et al. (1991) finden 1960 bis 1988 über einmonatige bis einjährige Horizonte überwiegend positive Autokorrelationen der Index-Überschussrenditen, im Einklang mit der Unterreaktionshypothese; die Einmonats-Autokorrelation liegt bei Aktien weltweit und in den USA bei etwa 0,1, bei Anleihen weltweit bei etwa 0,2 und in den USA bei etwa null.
+- Bei Chan et al. (1996), monatliche Bildung Januar 1977 bis Januar 1993, gleichgewichtet, NYSE-Bruchpunkte, liegt das Verliererdezil der vorigen sechs Monate in den folgenden sechs Monaten fast neun Prozent unter dem Gewinnerdezil; die Renditen betragen 0,061 gegen 0,149, im ersten Jahr 0,143 gegen 0,297.
+- Im zweiten Jahr nach der Bildung liegen Verlierer und Gewinner bei 0,205 und 0,199, im dritten bei 0,194 und 0,206.
+- Die Verlierer hatten vor der Bildung negative standardisierte Gewinnüberraschungen und im Mittel auch danach; das Momentum-Ergebnis und der Drift nach Gewinnmeldungen gelten deshalb als dieselbe Unterreaktion auf neue Information.
+- Rouwenhorst (1997) findet Momentum auf internationalen Aktienmärkten.
+- Aggregierte Zeitreihen von Aktien- und Anleiherenditen reichen oft nicht aus, um die Effizienzhypothese zu verwerfen; die tragende Evidenz ist der Querschnitt.
+- Die Simulation mit λ1 = 0,1, λ2 = 0,3, π_L = 1/3 und π_H = 3/4, 2.000 Firmen und sechs Jahresgewinnen, repliziert für n = 1 die Art der Untersuchung von Bernard und Thomas (1989): die Renditedifferenz nach einem positiven gegenüber einem negativen Gewinnschock beträgt 0,0391, nach zwei gleichgerichteten Schocks noch 0,0131.
+- Die Differenz der Folgejahresrendite von bestem und schlechtestem Renditedezil beträgt bei einem Jahr Sortierung 0,0280 und bei zwei Jahren 0,0102, im Vorzeichen wie bei Jegadeesh und Titman, und wird bei drei und vier Jahren mit −0,0094 und −0,0181 negativ.
+- Eine Sortierung nach der Größe der Überraschung relativ zur Prognose des Anlegers statt nach der rohen Gewinnänderung liefert sehr ähnliche Ergebnisse.
+- Die Beträge liegen unter der empirischen Literatur, weil die Volatilität der Gewinnschocks klein gegenüber dem Startgewinn gehalten wird, damit Gewinne und Preise nicht negativ werden; berichtet werden nur Punktschätzer, keine Signifikanz.
+- Regime 1 passt dazu, dass die Kurse nach einem Informationsereignis sechs Monate bis fünf Jahre in Richtung der Ankündigungsrendite driften; die Dauer hängt vom Ereignistyp ab.
+- Michaely, Thaler und Womack (1995): die Kurse von Firmen, die die Dividende senken, fallen bei der Ankündigung und laufen danach noch eine Zeit weiter. Das passt zu Regime 1. Dividendensenkungen folgen aber meist einer Serie schlechter Gewinne; liegt der Anleger dann schon in Regime 2, würde das Modell eher eine Überreaktion vorhersagen.
+- Für die Unterreaktion ist eine Erklärung aus effizienten Märkten nicht vorgeschlagen worden.
+- Andere Modelle erzeugen ebenfalls Unter- und Überreaktion: Daniel, Hirshleifer und Subrahmanyam mit übermäßigen Selbstvertrauen und verzerrter Selbstzuschreibung; Hong und Stein mit Anlegern, die nur Fundamentalnachrichten oder nur vergangene Preistrends beachten; frühere Modelle von Frankel und Froot (1988), Cutler, Poterba und Summers (1991) sowie De Long et al. (1990a) über trendfolgende Noise Trader und Arbitrageure.
+- Das vorige Kapitel führt Momentum auf Unterreaktion auf Nachrichten zurück. Diese Beschreibung trifft wichtige Fälle von Momentum nicht: Preisblasen, in denen die Kurse ohne viel Nachrichten steigen, weil Noise Trader dem Trend nachjagen.
+- Solche Blasen zeigen positive Rendite-Autokorrelation bis zum Crash und werden durch Unterreaktion auf Nachrichten über die Fundamentaldaten schlecht beschrieben; die Noise Trader reagieren auf vergangene Preisänderungen.
+- Internet-Aktien 1998, darunter Yahoo, Ebay und Amazon.com, hatten oft wenige Aktiva, wenig Marktmacht und negative Gewinne und stiegen trotzdem; Anfang 1999 erreichte die Marktkapitalisierung von Amazon.com 30 Milliarden Dollar, das Zwanzigfache seit Anfang 1998, das Siebenfache der zusammengefassten Marktwerte von Barnes and Noble und Borders und das Zweihundertfache von deren zusammengefassten Gewinnen.
+- Amazon verkaufte etwa 250 Millionen Dollar Bücher je Quartal über das Internet und verlor 1998 etwa 90 Millionen Dollar; Ebays Marktkapitalisierung erreichte 12 Milliarden Dollar, ohne dass die Firma schon Geld verdient hatte. Selbst wenn der Internet-Handel das Branchenniveau rechtfertigen könnte, ist es kaum vorstellbar, dass die damals gehandelten Firmen und nicht neue Anbieter den größten Teil dieses Werts stellen.
+- Andere Modelle erzeugen ebenfalls Unter- und Überreaktion: Daniel et al. mit Overconfidence und verzerrter Selbstzuschreibung, Hong und Stein mit getrennten Anlegerklassen für Fundamentalnachrichten und Preistrends, sowie Frankel und Froot (1988), Cutler, Poterba und Summers (1991) und De Long et al. (1990a) mit trendfolgenden Noise Tradern und Arbitrageuren.
+- Kurze Preisbewegungen von Periode 0 zu Periode 1 setzen sich im Durchschnitt von Periode 1 zu Periode 2 fort, sodass die Renditen auf kurzen Horizonten positiv korreliert sind.
+- Das Muster passt zur positiven seriellen Korrelation der Renditen über mehrere Monate aus Kapitel 5, doch in diesem Modell unterreagieren die Preise nicht auf Nachrichten.
 
 ## Funktionsweise
 
 - Steigende Preise ziehen Käufer an, fallende Preise ziehen Verkäufer an; das ist der Momentum-Effekt, den Händler intuitiv verstehen und nutzen.
+- Unterreaktion im Modell heißt, dass die durchschnittliche realisierte Rendite nach einem positiven Gewinnschock größer ist als nach einem negativen, sofern der Anleger im Mittel mehr Gewicht auf das mean-reverting Modell 1 legt.
+- Nach einem positiven Schock erwartet er im Mittel eine teilweise Umkehr. Setzt sich der Schock fort, ist die Rendite groß und positiv, weil sie unerwartet ist; wird er umgekehrt, ist die Rendite nicht groß. Die Differenz der durchschnittlichen Renditen ist positiv und entspricht dem Drift nach Gewinnmeldungen und dem kurzfristigen Momentum.
+- Dieselbe Untergewichtung kann eine Dividendenkürzung oder einen Aktienrückkauf treffen: der Anleger reagiert auf die neue Information so konservativ wie auf eine Gewinnmeldung.
 
 ## Voraussetzungen
 
@@ -161,6 +196,7 @@ aktualisiert: 2026-11-29
 ## Risiken und Grenzen
 
 - Unterstützung für die Skepsis, dass die Mehrheit der Menge zuvorkommen kann, liefert der Befund, dass Denken in drei Schritten, nötig für den Ausstieg vor den anderen, in der Stichprobe sehr wenige Spieler betrifft.
+- Frankel und Froot finden trendfolgende Erwartungen nur für den nächsten Monat, bei gleichzeitiger Erwartung einer Abwertung des Dollars innerhalb eines Jahres zurück zu den Fundamentaldaten; die Prognosedienste empfahlen den Kauf und hielten den Dollar zugleich für fundamental überbewertet.
 
 ## Beispiele
 
@@ -180,6 +216,7 @@ aktualisiert: 2026-11-29
 - Fama vermutete 1998, Verhaltensverzerrungen könnten model dredging sein und es würden immer mehr Verhaltensmodelle für Momentum entstehen; das geschah nicht, das halbe Dutzend damaliger Erklärungen ist bis heute dasselbe, während Anhänger effizienter Märkte weiter nach Risikofaktoren suchten.
 - Richard Thaler: die Wahl zwischen effizienten Märkten und Behavioral Finance ist die Wahl, präzise falsch oder vage richtig zu liegen.
 - Barberis, Shleifer und Vishny sowie Daniel, Hirshleifer und Subrahmanyam führen die Gewinne auf Verhaltensineffizienzen zurück, Hong und Stein auf Marktunvollkommenheiten aus langsamer Nachrichtendiffusion und nachziehenden Momentum-Tradern.
+- Selbst Fama und French bieten keine Risikodeutung der Momentum-Evidenz, obwohl sie Größe und Markt-zu-Buchwert als Risikofaktoren deuten.
 
 ## Eigene Erkenntnisse
 

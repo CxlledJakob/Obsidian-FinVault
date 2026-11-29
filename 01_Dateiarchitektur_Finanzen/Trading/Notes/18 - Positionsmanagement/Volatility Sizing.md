@@ -34,6 +34,10 @@ aktualisiert: 2026-11-29
 - Wegen dieser Abschwächung des Abwärtsrisikos wird Risk Parity erreicht, obwohl Festverzinsliche auf höchstens 40 Prozent begrenzt bleiben.
 - Das Parity-Portfolio mit absolutem Momentum hält 1974 bis 2012 insgesamt und je Dekade die höchste Sharpe Ratio und den niedrigsten Drawdown und korreliert maßvoll sowie nahezu gleich mit Aktien und mit Anleihen.
 - Risk Parity passt die Allokationen auf dieselbe Volatilität an und setzt oft Hebel ein, um niedrigere erwartete Renditen aus großen Festzinsquoten auszugleichen.
+- Die Positionsgröße wird an die Volatilität angepasst, damit Verluste vorhersagbarer werden und bei gleicher Volatilitätsgewichtung statistisch dieselbe Wahrscheinlichkeit haben.
+- N ist diese Volatilität, der 20-Tage-exponentielle gleitende Durchschnitt der True Range, und misst die durchschnittliche Preisbewegung über 20 Tage.
+- N ist eine Bewegung von einer Standardabweichung. Der empfohlene Stop für die Größenrechnung ist 2N, zwei Standardabweichungen.
+- Für diskretionäre Trader ist die genaue Art der Anpassung, nachdem N und die Unit Size feststehen, eine persönliche Präferenz. Läuft die Position dagegen, wird am festgelegten Punkt der Verlust genommen.
 
 ## Voraussetzungen
 
@@ -44,6 +48,10 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Bei 1N liegt die Chance, an einem Tag ausgestoppt zu werden, bei etwa 16 Prozent, nur die linke Seite gezählt, einmal alle 6,25 Tage. Die Prognose kann richtig sein und der Stop greift trotzdem fast an jedem sechsten Tag.
+- Bei 2N sind es rund 2 Prozent, 2,3 von 100 Tagen oder einmal alle 43,5 Tage. So ist das Risiko je Unit bekannt, ohne so eng zu stoppen, dass richtige Trades zu oft ausgestoppt werden.
+- Aus dem 2N-Abstand und dem Dollarverlust je Unit wird die Kontraktzahl oder das Nominal zurückgerechnet. Eine Unit sind 25 Basispunkte, im Beispiel 250.000 Dollar auf 100 Millionen Dollar.
+- Bei Ausgleichspositionen mit umgekehrter Korrelation wird zusätzlich die gemeinsame N der kombinierten Positionen gerechnet.
 
 ## Risiken und Grenzen
 

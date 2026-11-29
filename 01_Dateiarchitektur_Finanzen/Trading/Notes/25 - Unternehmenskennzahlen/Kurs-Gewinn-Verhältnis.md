@@ -283,6 +283,17 @@ aktualisiert: 2026-11-29
 - Der Index trennt Intrinsic P/E und Market P/E auf Seite 50, Forward P/E auf den Seiten 79 und 467, Leading P/E auf Seite 79, Levered P/E auf Seite 465, Levered forward P/E auf Seite 466 sowie Enterprise P/E auf den Seiten 465 und 466.
 - Das dividend-adjusted P/E steht auf den Seiten 79 und 184.
 - P/E und nachhaltige Gewinne stehen auf Seite 416, der Enterprise-P/E-Multiplikator auf den Seiten 486 und 493.
+- Das Kurs-Gewinn-Verhältnis gehört zu den Value-Metriken eines Aktienindex, neben Kurs-Buchwert und Price/Free-Cashflow-Yield, und ist ein gewichteter Basisfaktor der Value-Strategie.
+- Getrennt berechnet und dann kombiniert geben diese Metriken ein relatives Value-Maß.
+- In den späten 1990ern stiegen die Kurs-Gewinn-Verhältnisse von S&P 500, Nasdaq und Technologiesektor auf zuvor nicht gesehene Höhen, und viele Firmen wurden ohne Gewinne beispiellos bewertet.
+- Das Kurs-Gewinn-Verhältnis des Nasdaq lag zeitweise über 200; die Hochs kamen im März 2000, sechs Monate nach dem Time-Cover GetRich.com im September 1999.
+- Das Timing des Platzens dieser Blase war unmöglich; Magazincover sind dafür keine genaue Methode, aber ein Stimmungsindikator.
+- Das KGV ist der Preis, den Anleger für einen Dollar Gewinn zahlen, und wahrscheinlich das meistbeobachtete Aktienverhältnis. Es teilt den Kurs des Index oder der Aktie durch den Gewinn je Aktie. Der Kehrwert ist die Gewinnrendite. In Abbildung 8.9, Bloomberg, ist der Gewinn der letzten zwölf Monate.
+- Es gehört zu den besten Verfahren der Vergleichsanalyse. Man kann die KGVs von Schwellen- und entwickelten Märkten vergleichen und einen Sektor bis auf die Einzeltitel gegen ihre Peers herunterbrechen, um teurer und billiger zu unterscheiden.
+- Auf Einzeltitelebene berücksichtigt es den Leverage nicht. In einem Boom hat mehr Schulden wahrscheinlich einen höheren Gewinn je Aktie, im Abschwung ein höheres Insolvenzrisiko. Enterprise Value zu EBITDA berücksichtigt die Nettoschulden für einen Vergleich auf gleicher Basis.
+- Seit dem Abschwung 2008 kaufen viele Manager Aktien zurück, auch wenn es suboptimal ist, etwa bei zu hohem Kurs-Buchwert, um den Gewinn je Aktie zu heben. Das macht das KGV künstlich niedrig und substanzarm. Ob das zutrifft, zeigt erst die Zeit.
+- Es bleibt eines der ältesten und grundlegendsten Wertmaße und ein wertvolles Werkzeug. Bewertungsverfahren auf Index- und Einzeltitelebene überlappen sich und geben oft dieselben Signale.
+- Das Forward-KGV ist mindestens so wichtig wie das laufende. Es ist der aktuelle Kurs geteilt durch den erwarteten Gewinn je Aktie des nächsten Jahres, als Durchschnitt der Analysten. Für Indizes liegen die Forward-Schätzungen meist höher, weil Wachstum erwartet wird. Wichtig sind die Änderung der Analystenerwartungen und das Gewinnwachstum von Jahr zu Jahr.
 
 ## Funktionsweise
 

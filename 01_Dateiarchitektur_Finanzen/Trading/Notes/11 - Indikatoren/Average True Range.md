@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Average True Range
@@ -18,6 +18,7 @@ aktualisiert: 2026-10-30
 
 ## Kurzdefinition
 
+- Bei den Turtle Tradern ist N der 20-Tage-exponentielle gleitende Durchschnitt der True Range und steht für die durchschnittliche Preisbewegung des Assets über 20 Tage, also seine Volatilität.
 
 ## Kernaussagen
 
@@ -31,12 +32,17 @@ aktualisiert: 2026-10-30
 - Die Dynamic-Trader-Software hat einen Auto-Swing-Modus, der Hochs und Tiefs entweder nach prozentualer Preisänderung oder nach Faktoren der Average True Range auswählt.
 - Der Modus spart beim ersten Durchlauf Zeit. Fast immer muss die Swing-Datei danach bearbeitet werden, weil nicht alle relevanten Pivots erfasst wurden.
 - Er spart beim ersten Durchlauf Zeit. Fast in jedem Fall muss die Swing-Datei danach bearbeitet werden, weil nicht alle relevanten Pivots gewählt wurden.
+- Die True Range ist das Maximum aus Tageshoch minus Tagestief, Tageshoch minus Schluss des Vortags und Schluss des Vortags minus Tagestief.
+- N wird fortgeschrieben als 19 mal N des Vortags plus die heutige True Range, das Ganze geteilt durch 20.
+- N gilt als die Volatilität einer Bewegung von einer Standardabweichung.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Ein Stop bei 1N hat an einem Tag etwa 16 Prozent Wahrscheinlichkeit auszulösen, nur die linke Seite der Verteilung als Verluste gezählt, ungefähr einmal alle 6,25 Tage.
+- Ein Stop bei 2N, zwei Standardabweichungen, hat nur rund 2 Prozent Chance, 2,3 von 100 Tagen oder einmal alle 43,5 Tage.
 
 ## Regeln und Kriterien
 

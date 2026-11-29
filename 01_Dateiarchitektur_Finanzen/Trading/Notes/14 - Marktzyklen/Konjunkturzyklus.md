@@ -68,6 +68,12 @@ aktualisiert: 2026-11-29
 - Der Index von Brown und Hopkins, von Warsh erweitert, beruht auf einem Warenkorb menschlicher Bedürfnisse von 950 bis 1954. An Industrieaktien ab 1789 gespleißt, zeigt er ein Fünf-Wellen-Muster.
 - Hat die etwa 200-jährige Grand-Supercycle-Welle ihren Lauf fast vollendet, können drei Supercycle-Wellen, zwei abwärts und eine aufwärts, über ein oder zwei Jahrhunderte eine Phase geringen Wachstums bilden. Das Wellenprinzip legt die Wahrscheinlichkeit und den relativen Grad nahe, nicht exakte Bedingungen.
 - Der menschliche Fortschritt bewegt sich in Stößen, nicht im glatten Uhrwerk Newtons, und diese Stöße treten auf allen Graden auf. Sie sind selbst Teil des Uhrwerks, gebunden an wiederholte Form und nicht an eine zeitliche Periodizität.
+- Sektorrotation bezeichnet zyklische Muster im Aktienmarkt in verschiedenen Wirtschaftsregimen. Für die Aktienpositionierung ist entscheidend, ob die Wirtschaft in Kontraktion, Erholung, Expansion oder nachlassendem Wachstum steht.
+- In einer Rezession fährt man den Industriesektor zurück und geht long Basiskonsum, etwa Procter & Gamble und Coca-Cola. In einer Wachstumsphase geht man long Industrie, weil das Land wahrscheinlich Ressourcen zum Aufbau nutzt.
+- Abbildung 8.3 ordnet der Kontraktion Gesundheit, Telekommunikation, Basiskonsum und Versorger zu.
+- Der Erholung ordnet sie Finanzwerte, Grundstoffe, zyklischen Konsum und Technologie zu.
+- Der Expansion ordnet sie Industrie, Energie, Grundstoffe und Technologie zu.
+- Dem nachlassenden Wachstum ordnet sie Finanzwerte, Telekommunikation, Basiskonsum und Versorger zu.
 
 ## Funktionsweise
 

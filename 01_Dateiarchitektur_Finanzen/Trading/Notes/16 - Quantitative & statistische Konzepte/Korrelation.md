@@ -244,6 +244,72 @@ aktualisiert: 2026-11-29
 - Sind die Renditen der Anlagen im Portfolio nicht vollkommen korreliert, liegt die Standardabweichung der Portfoliorendite unter dem Durchschnitt der Standardabweichungen der einzelnen Titel.
 - Im CAPM ist das Beta über die erwartete Korrelation der Anlagerendite mit der Marktrendite definiert.
 - Das systematische Risiko ist die gemeinsame Variation, die alle Anlagen trifft und die sich nicht wegdiversifizieren lässt. Nur dieses gemeinsame Risiko wird entlohnt, wenn Diversifikation ohne hohe Transaktionskosten möglich ist.
+- Global Macro zeigte eine niedrige Korrelation zu den Renditen des S&P 500, besonders in Phasen von Marktstress.
+- Weil viele Macro-Trader in Bärenmärkten shorten, können Global-Macro-Fonds Geld verdienen, wenn der Markt stark fällt.
+- Niedrige Korrelation zum S&P 500 und negative Korrelation in Markteinbrüchen ist ein Grund, warum Geldmanager Global Macro schätzen.
+- Sind die Assets eines Portfolios untereinander hoch korreliert, kann ein Gegenmarkt alle Positionen leichter gleichzeitig ausstoppen.
+- Eine perfekte Korrelation ist 100 Prozent: bewegt sich Asset A um 1,5 Prozent, bewegt sich Asset B über die Zeitreihe ebenfalls genau 1,5 Prozent in dieselbe Richtung; in der realen Welt kommt das nicht vor.
+- Alles über 75 Prozent gilt hier als starke Korrelation, niedrigere Werte können aber immer noch starke Beziehungen zeigen.
+- Seit 1996 liegt die Korrelation des kanadischen Dollars zum WTI-Rohöl bei fast 80 Prozent; Kanada ist der größte Rohöllieferant der USA, und das macht einen großen Teil der kanadischen Exporte aus.
+- Kupfer und der chilenische Peso korrelieren fast zu 90 Prozent, weil Chile der größte Kupferexporteur der Welt ist und Handelsbilanz wie Kapitalflüsse stark vom Kupferpreis abhängen; der Peso wird typisch als USD/CLP quotiert, die Darstellung gegen Kupfer nutzt den Kehrwert.
+- Im Grunde kann man den Kupferpreis oder den chilenischen Peso ansehen, um zu erkennen, was das andere tut.
+- Ist man long S&P 500 und long Kupfer, ist man bei hoher Korrelation effektiv fast doppelt so long im Risk-on, wie man glaubt, weil Kupfer typischerweise mit dem S&P 500 steigt und fällt.
+- Die Korrelation steigender Märkte ist tendenziell schwächer als die fallender Märkte.
+- Unter Stress laufen Korrelationen typischerweise sehr hoch, wie Abbildung 4.5 für S&P 500, AUDUSD, Kupfer und die US-Fünfjahresrendite während der Lehman-Pleite im September 2008 zeigt; in Rallyphasen sind Assets weniger korreliert.
+- In Stresszeiten ist die Korrelation verschiedener Assets höher als in ruhigen Phasen oder bei steigenden Aktienkursen.
+- Die Beziehung gilt von Tag zu Tag nicht zu 100 Prozent: handelt der S&P 500 an einem Tag 2 Prozent höher, senkt die Reserve Bank of Australia aber unerwartet die Zinsen um 25 Basispunkte, kann der australische Dollar fallen.
+- Bovespa, KOSPI, Hang Seng China Enterprise Index und Shanghai Composite haben ein großes Beta zum S&P 500 und reagieren typischerweise in einer Größenordnung des S&P 500; Bovespa und Shanghai Composite bestehen weitgehend aus Rohstoff- und Bankwerten und sind dadurch volatiler.
+- Festzins ist in vieler Hinsicht die wichtigste der vier Produktgruppen, weil er bei Aktien, Festzins und Geldmarkt als Diskontsatz wirkt, langfristig den Wert fast jedes Assets beeinflusst und bei Währungen Größen wie den Carry trifft.
+- Währungen sind mit den anderen Produktgruppen enger verflochten, als viele Händler annehmen.
+- Ist das US-Wachstum stark, gibt der US-Konsument mehr aus, China profitiert, chinesische Aktien laufen besser, es wird mehr gebaut, die Kupfernachfrage steigt, und der australische Dollar zieht mit, weil Australien viele Rohstoffe nach China exportiert.
+- Trend und Value sind negativ korreliert, und beide sind für systematisches Trading wertvoll.
+- Läuft das Momentum eines Trends weiter, zeigt die Value-Komponente keine Attraktivität; Trend und Carry tendieren deshalb dazu, negativ korreliert zu sein.
+- Währungs-Carry ist in vieler Hinsicht wie short Volatilität und long Risikoassets, weil die Korrelation zu Risikoassets hoch ist; in Abverkäufen läuft dieser Carry schlecht.
+- Am Bovespa und am brasilianischen Real ist die Korrelation von Aktienindex und Währung klar und läuft über Kapitalzuflüsse; das ist in Schwellenländern besonders deutlich.
+- Ilmanen: die um Nettorückkäufe adjustierte Dividendenrendite hat die höchste Korrelation mit den Aktienmarktrenditen des nächsten Quartals.
+- Von 1958 bis 2011 beträgt die Korrelation der Aktienrenditen mit Rohstoffrenditen 0,13, mit Treasury-Renditen 0,16, und die der Rohstoff- mit den Treasury-Renditen minus 0,11.
+- Das optimale Risk-Parity-Portfolio besteht aus unkorrelierten Assets mit niedrigem Aktienrisiko.
+- Asness, Moskowitz und Pedersen zeigen 2009, dass einfache Trendfolge über Assetklassen profitabel ist, bei Festzins am schlechtesten abschneidet und im Devisenmarkt seit den 1990er Jahren an Wirksamkeit verliert.
+- In Brasilien sind Bovespa und Real zu über 80 Prozent korreliert, Abbildung 7.8, Bloomberg. Steigende Aktienperformance zieht ausländisches Geld an und stärkt die Währung, besonders in Schwellenländern, gemessen an der relativen Zwölfmonatsperformance.
+- Der Fünfjahres-CDS Mexikos und der mexikanische Peso sind zu etwa 75 Prozent korreliert, Abbildung 7.9.
+- Das Drei-Monats-Risk-Reversal des Pfunds läuft hoch korreliert zur Währung, Abbildung 7.11. Der Indikator ist währungsweise zu backtesten: manche Währungen korrelieren in ruhigen Phasen schlecht und in Stressphasen stärker.
+- Die BIZ teilt den Devisenmarkt in vier liquide Märkte, Spot, Forwards, FX-Swaps und Optionen, und jeder bewegt sich im Gleichlauf mit den anderen.
+- Düngeraktien haben eine starke, aber nicht exakte Korrelation zu den Maispreisen. Ende Juni und Anfang Juli 2012 stieg Mais wegen Dürreängsten während der Befruchtung um mehr als 20 Prozent, die Düngeraktien bewegten sich weniger.
+- Bovespa und der Brasilien-ETF EWZ haben eine sehr hohe Korrelation. Der Bovespa enthält weniger Petrobras, EWZ hatte bis zu 15 Prozent Petrobras.
+- Energie macht rund 60 Prozent der kanadischen Exporte aus. Die Änderung des Ölpreises wirkt auf die kanadische Wirtschaft und den kanadischen Dollar, Abbildung 7.12, WTI gegen CAD/USD.
+- Für Aktienindizes sind Beta, Korrelationskoeffizient, Volatilität und Rendite zu kennen, weil die Indizes verschiedene Exposures haben. Der Bovespa reagiert eher auf Rohstoffe als der NIFTY, der S&P 500 hat mehr Finanzexposure als der technologielastigere Nasdaq.
+- Um Aktien zu handeln, braucht man Hintergrundwissen über das Land, die Sektoren der Indizes und das Korrelationsrisiko.
+- Abbildung 8.4, CBOE und Bloomberg, nennt die Korrelation der Tagesrenditen von VIX und S&P 500 für 2004 bis 2011 in der gedruckten Reihenfolge mit −0,76, −0,83, −0,82, −0,85, −0,84, −0,75, −0,84 und −0,86. Die durchschnittlichen täglichen VIX-Schlüsse derselben Reihe sind 15,5, 12,8, 12,8, 17,5, 32,7, 31,5, 22,5 und 24,2.
+- Der VIX ist negativ mit Aktienrenditen korreliert, weil die Volatilität meist steigt, wenn Aktien fallen.
+- Der CDX High Yield Five-Year ist hoch mit dem VIX korreliert. Bei niedrigem VIX ist der Risikoappetit höher und das wahrgenommene Ausfallrisiko niedriger. Der Index ist ein inverses Korrelat der Aktienkurse: fällt der Markt, steigen Rendite und CDX.
+- Die implizite Drei-Monats-Volatilität von AUD/USD ist hoch mit dem VIX korreliert und invers zur Performance des S&P 500, Abbildung 8.18. Der australische Dollar bewegt sich oft im Gleichlauf mit den Aktienkursen.
+- Um Aktien zu handeln, braucht man Wissen über das gehandelte Land, die Sektoren der Indizes und das Korrelationsrisiko.
+- Vor der Finanzkrise 2008 hatten Commodities eine negative Korrelation.
+- Im Vergleich 1970 bis 2006, annualisierte monatliche stetige Renditen, lag die Korrelation des S&P GSCI zu Aktien bei minus 0,04, zu Anleihen bei minus 0,04 und zu Cash bei minus 0,02. Aktien zu Anleihen lag bei 0,24, Aktien zu Cash bei minus 0,03 und Anleihen zu Cash bei 0,06. Quelle: Goldman Sachs, Commodities as an Asset Class, 28. Juli 2007.
+- Ist die Zahl irrationaler Investoren groß und sind ihre Handelsstrategien unkorreliert, heben sich ihre Geschäfte wahrscheinlich auf; das Volumen kann hoch sein, die Preise bleiben aber nahe an den Fundamentalwerten.
+- Dieses Argument steht und fällt mit der fehlenden Korrelation der Strategien und ist deshalb eng begrenzt.
+- Nach Friedman (1953) und Fama (1965) lässt sich die Effizienzmarkthypothese auch bei korrelierten Strategien aufrechterhalten, weil rationale Arbitrageure die Gegenseite nehmen und den Preiseinfluss beseitigen.
+- Abweichungen von der Rationalität sind gleichgerichtet und nicht zufällig, sodass die Nachfrage uninformierter Anleger nach denselben Wertpapieren zur selben Zeit hoch korreliert ist.
+- Investor Sentiment bezeichnet diese gemeinsamen Urteilsfehler einer erheblichen Zahl von Anlegern; folgen Noise Trader einander über Gerüchte oder Nachahmung, wird die Korrelation noch stärker (Shiller 1984).
+- Royal Dutch läuft mit dem niederländischen Markt mit und Shell mit dem britischen (Froot und Dabora 1998).
+- Unkorrelierte Missverständnisse über kleine Assets werden durch Ross-Arbitrage (Ross 1976) beseitigt, weil idiosynkratisches Risiko im Capital Asset Pricing Model nicht bepreist wird; das scheitert, wenn das Sentiment korreliert ist oder die Märkte segmentiert sind.
+- Systematisches Noise-Trader-Risiko erzwingt korrelierte Renditen der betroffenen Papiere, selbst wenn sie fundamental unkorreliert sind und nur die Nachfrage der Noise Trader gemeinsam wirkt; fundamental unverbundene Papiere mit demselben Sentiment müssen sichtbar miteinander laufen.
+- Die Mitbewegung, die Fama und French (1993) als fundamentales Risiko lesen, kann gemeinsames Noise-Trader-Risiko sein; Mitbewegung fundamental unverbundener Papiere ist ein starker Beleg für Sentiment.
+- Das Stimmungsmodell sagt voraus, dass sowohl die Niveaus als auch die Änderungen der Abschläge von Closed-End-Fonds über die Fonds hinweg korreliert sind, weil dieselbe Stimmung sie treibt.
+- Die durchschnittliche paarweise Korrelation der Jahresendabschläge inländischer Fonds beträgt 0,497 und für diversifizierte inländische Fonds 0,607.
+- Die einzelnen Paarkorrelationen reichen von insignifikant bei Spezialfonds bis über 0,8 bei manchen diversifizierten inländischen Fonds.
+- Die durchschnittliche paarweise Korrelation der jährlichen Änderungen der Abschläge inländischer Aktienfonds beträgt 0,389.
+- Abbildung 3.2 zeigt die Abschläge aller 46 Aktienfonds der Wiesenberger-Erhebung zu jedem Jahresende 1960 bis 1986. Der Abschlag ist 100 mal (Nettoinventarwert minus Kurs) geteilt durch den Nettoinventarwert; die durchgezogene Linie ist der wertgewichtete Abschlag dieser Fonds.
+- Die durchschnittliche paarweise Korrelation der Monatsendabschläge inländischer Fonds beträgt 0,530 und für diversifizierte inländische Fonds 0,643. Die durchschnittliche paarweise Korrelation der monatlichen Abschlagsänderungen inländischer Aktienfonds beträgt 0,248 und für diversifizierte inländische Fonds 0,267.
+- Ausnahmen bei den Abschlagsniveaus sind der ASA Fund und der Japan Fund, zwei Auslandsfonds, und möglicherweise Petroleum Resources, ein auf Öl- und Gasaktien spezialisierter Fonds. Die zehn Fonds der Tabellen 3.1 und 3.2 haben die meisten Beobachtungen im Untersuchungszeitraum.
+- Der wertgewichtete Abschlag ist mit dem Abschlag jedes einzelnen Fonds stark korreliert, auch bei den beiden Auslandsfonds. Diese hohen Korrelationen rechtfertigen die Konstruktion des wertgewichteten Abschlags und passen dazu, dass dieselbe Anlegerstimmung die Abschläge treibt.
+- Weder die Niveaus noch die Änderungen der Abschläge hängen stark mit dem Niveau der Aktienkurse oder mit den Aktienrenditen zusammen. Die Korrelation zwischen der Rendite des wertgewichteten NYSE-Index und der Änderung des wertgewichteten Abschlags ist nicht signifikant von null verschieden; ein ähnliches Ergebnis berichten Sharpe und Sosin (1975).
+- Ausgewiesen werden Pearson-Produkt-Moment-Korrelationen und der p-Wert eines zweiseitigen Tests der Nullhypothese einer Korrelation von null, für Monatsenden von Juli 1965 bis Dezember 1985, für neun Einzelfonds, den wertgewichteten Abschlag und den Markt.
+- Bei Kontrolle der Marktrendite sind die Dezilrenditen mit den Änderungen des wertgewichteten Abschlags korreliert. Ein Rückgang dieses Index um 1 Prozent geht bei Dezil 1 mit einer Extrarendite von 0,67 Prozent im Monat einher. Der mediane absolute Betrag der monatlichen Indexänderung ist 1,40, daraus folgt in einem typischen Monat eine Schwankung der Dezil-1-Rendite von 0,94 Prozent; die mediane absolute Monatsrendite von Dezil 1 ist 3,91 Prozent, sodass etwa 24 Prozent dieser Rendite nach Abzug der allgemeinen Marktbewegung den Abschlagsänderungen zuzurechnen sind.
+- In den Dezilen 2 bis 9 hat der Zusammenhang dasselbe Vorzeichen und ist schwächer, und die Koeffizienten sind monoton in der Größe. Bei Dezil 10 ist das Vorzeichen umgekehrt und der Effekt viel kleiner: in einem typischen Monat sind etwa 5 Prozent der Gesamrendite den Abschlagsänderungen zuzurechnen, gerechnet als (1,40 mal 0,10) geteilt durch 2,534, wobei 2,534 die mediane absolute Rendite des Dezils 10 ist.
+- Die Dezilzugehörigkeit steht zu Jahresbeginn fest, die Renditen sind mit der Marktkapitalisierung zu Monatsbeginn gewichtet, und fehlende Renditen schließen die Firma im laufenden und folgenden Monat aus. Die Renditen sind auf die Freitage der Abschläge datiert; mit vollen Monatsrenditen wird der Zusammenhang etwas schwächer, der Koeffizient bleibt aber in allen Dezilen auf dem 1-Prozent-Niveau signifikant, außer in Dezil 9 auf dem 2-Prozent-Niveau. Der Stichprobenzeitraum ist Juli 1965 bis Dezember 1985 mit 245 Beobachtungen.
+- Die Korrelationen der Renditen zwischen den Assetklassen, an denen Arbitrageure interessiert sind, können in Krisen scharf steigen und die Diversifikation als Schutz gegen Liquidation unzureichend machen.
+- Im Extrem bewegen sich alle Titel gemeinsam nach unten, auch ohne fundamentalen Grund, warum verschiedene Märkte sich gemeinsam bewegen sollten. Das Modell zeigt damit eine Ansteckung über Märkte hinweg, besonders bei hohem Hebel der Arbitrageure.
 
 ## Funktionsweise
 
@@ -285,6 +351,9 @@ aktualisiert: 2026-11-29
 - Im Konvolutionsindikator wird eine Lehrbuch-Pearson-Korrelation für jede Rückschauperiode von 1 bis 48 berechnet; X ist der Basisdatenstrom, Y der zurückgefaltete Datenstrom, und X, Y, X·X, X·Y und Y·Y werden über die Rückschaulänge summiert.
 - Die Korrelationswerte von −1 bis +1 werden auf eine inverse Fisher-Transformation angewandt, um die Darstellung zu schärfen, und für die Darstellung auf 0 bis 1 umskaliert.
 - Ist die Preissteigung über die Rückschau positiv, ist der Farbton der Heatmap rot, ist sie negativ, grün; die Sättigung bestimmt jeweils der Korrelationswert.
+- Ein Analog oder eine historische Korrelation friert die bisherige Preisentwicklung ein und vergleicht sie mit früheren Phasen hoher Korrelation.
+- Ideal ist eine hohe Korrelation bei ähnlichem wirtschaftlichem Umfeld und möglichst wenigen Variablen. Rund 80 Prozent Korrelation, wenn beide Phasen Erholungen waren, ist aussagekräftiger als ein Vergleich bei unterschiedlicher Preisbewegung und unterschiedlichem Klima.
+- Die Länge der Vergleichsphase heißt Analog-Periode.
 
 ## Voraussetzungen
 
@@ -292,6 +361,9 @@ aktualisiert: 2026-11-29
 
 ## Anwendung im Trading
 
+- Bei Positionen mit umgekehrter Korrelation, die sich ausgleichen, können die Größen größer sein.
+- Zusätzlich soll die Volatilität N der kombinierten Positionen gerechnet werden, damit das Portfolio passend dimensioniert ist.
+- Je mehr vordefinierte Regeln die Positionsgröße auf Portfolioebene anpassen, desto erfolgreicher wird der Trade.
 
 ## Regeln und Kriterien
 
@@ -367,9 +439,19 @@ aktualisiert: 2026-11-29
 - 1970 bis 2004 betragen die Korrelationen USA/Deutschland gesamt 0,45, Abwärts 0,55, Aufwärts 0,18 und gemischt minus 0,62.
 - 1995 bis 2004 liegen die Aufwärts- und Abwärtskorrelationen bei USA/Deutschland 0,44 und 0,67, bei USA/Japan 0,31 und 0,24, bei USA/Großbritannien 0,36 und 0,58, bei Deutschland/Großbritannien 0,54 und 0,71, bei Deutschland/Japan 0,05 und 0,06 und bei Großbritannien/Japan 0,07 und 0,35.
 - Der Text schließt, Abwärtskorrelationen lägen stets über Aufwärtskorrelationen. In der Tabelle 1995 bis 2004 ist USA/Japan die Ausnahme: Aufwärts 0,31 gegen Abwärts 0,24.
+- Abbildung 1.2 zeigt Global Macro gegen den S&P 500 in den fünf schlechtesten Quartalen seit Januar 1995, nämlich Q4 2008, Q3 2002, Q3 2001, Q3 2011 und Q2 2002. Die abgebildeten S&P-Werte sind minus 22,6, minus 17,6, minus 15,0, minus 14,3 und minus 13,7 Prozent, die Global-Macro-Werte minus 2,6, plus 4,2, plus 2,9, plus 4,4 und plus 4,0 Prozent.
+- Dieselbe Abbildung zeigt die fünf besten S&P-Quartale seit Januar 1995, nämlich Q2 2003, Q3 2009, Q2 2009, Q2 1997 und Q4 1998. Die abgebildeten S&P-Werte sind 14,9, 15,0, 15,2, 16,9 und 20,9 Prozent, die Global-Macro-Werte 6,9, 5,5, 0,8, 6,0 und minus 10,5 Prozent.
+- Am US-Dollar-Index wird eine Analog-Periode von 180 Tagen vom 16. März 2011 bis 21. November 2011 verwendet, der Einfachheit halber mit Daten ab 2005.
+- Die höchste Korrelation zu dieser Periode hatte laut Abbildung 3.5 die Phase mit Ende 20. Oktober 2008, und zwar 79 Prozent. Ihr Anfang im Fließtext ist der 12. Februar 2008, kurz vor dem Kollaps von Bear Stearns, und sie enthält die Lehman-Pleite im September 2008.
+- Die Phase 2011 hat nicht denselben Stress, aber es gab Verwirrung und Gerede über eine Double-Dip-Rezession. Im August 2011 fiel der Aktienmarkt stark, Risk-on-Assets liefen schlecht, der Dollar stieg, und die Volatilität war hakelig, auch im Devisenmarkt.
+- Nach der Vergleichsphase 2008 stieg der Dollar weiter. Auch 2011 stieg er im Anschluss. Werden die zusätzlichen Tage einbezogen, läuft die Korrelation über 85 Prozent.
+- Wer diese Korrelationen geprüft hatte, konnte in der unsicheren Phase davon profitieren, den US-Dollar-Index long zu halten. Vergangene Performance ist trotzdem kein unfehlbarer Prognosefaktor.
+- Der Dow Jones Industrial Average war vom 22. Juli 2011 bis 12. Dezember 2011, eine Phase von 100 Tagen, hakelig, mit heftigen Bewegungen nach oben und nach unten.
+- Selbst historisch lassen sich Ersatzportfolios schwer konstruieren, die mehr als 25 Prozent der Varianz einer in den S&P 500 aufgenommenen Aktie teilen (Wurgler und Zhuravskaya 1999).
 
 ## Unterschiedliche Quellenpositionen
 
+- Die Bildunterschrift zu Abbildung 3.6 datiert den Vergleichszeitraum auf den 12. Februar 2007 bis 20. Oktober 2008. Der Fließtext nennt als Beginn den 12. Februar 2008.
 
 ## Eigene Erkenntnisse
 

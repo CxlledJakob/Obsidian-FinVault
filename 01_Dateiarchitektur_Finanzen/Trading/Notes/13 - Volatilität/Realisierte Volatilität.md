@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Realisierte Volatilität
@@ -51,6 +51,12 @@ aktualisiert: 2026-11-05
 - Die Maximum-Likelihood-Schätzungen sind ση gleich 0,07350827 und σe gleich 0,48026284, die Varianzen 0,0054035 und 0,2306524. In S-Plus steht für die diffuse Initialisierung P1 gleich minus 1 und a1 gleich 0.
 - Die standardisierten Prognosefehler haben Q(25) gleich 23,37 bei einem p-Wert von 0,56 und eine ARCH-LM-Statistik von 18,48 bei einem p-Wert von 0,82 über 25 Lags. Das lokale Trendmodell der realisierten Volatilität ist danach angemessen.
 - Die gezeichneten 95-Prozent-Bänder sind die Zustandsschätzung plus und minus 2 mal der Wurzel der Zustandsvarianz, über die 340 Tage der Alcoa-Reihe.
+- Variance Swaps berücksichtigen die realisierte Volatilität. Beim Kauf einer Option zahlt man die implizite Volatilität, die meist höher ist als die realisierte. Variance Swaps werden mit der realisierten Volatilität bepreist und geben dem Käufer unter den meisten Bedingungen etwas mehr Edge.
+- In relativen Termen ist die Wurzel aus 252 gleich 15,87. Grob 16 Volatilitätspunkte entsprechen einer Bewegung von 1 Prozent am Tag. Bei 24 ist die erwartete tägliche Bewegung 1,5 Prozent, weil 24 geteilt durch 16 gleich 1,5 ist.
+- Ein Variance Swap, der bei 24 quotiert wird, impliziert eine realisierte Tagesvolatilität von etwa 1,5 Prozent. Quotiert wird nach Strike, der Referenz der realisierten Volatilität, Vega-Nominal, Variance Units und Fälligkeit.
+- Variance Units gleich Vega-Nominal geteilt durch (2 mal Strike). Im Beispiel Strike 24, Vega-Nominal 1.000.000 und realisierte Volatilität 29 hat der Kontrakt 20.833 Variance Units, weil 1.000.000 geteilt durch (2 mal 24), und der Payoff ist 5.520.833 Dollar, weil (29 im Quadrat minus 24 im Quadrat) mal 20.833.
+- Der Payoff ist (realisierte Volatilität im Quadrat minus Strike im Quadrat) mal Variance Units. Er ist konvex und nichtlinear. Wer long Varianz ist, profitiert von Gewinnen und Verlusten relativ zur realisierten Volatilität, Abbildung 8.6.
+- Variance Swaps sind OTC, geben reines Varianz-Exposure und sichern Long-Aktienportfolios ab. Sie verlangen Margin, und beim Auflösen eines Gewinns nehmen Händler einen sehr großzügigen Spread, besonders wenn der Trade gewinnt.
 
 ## Funktionsweise
 

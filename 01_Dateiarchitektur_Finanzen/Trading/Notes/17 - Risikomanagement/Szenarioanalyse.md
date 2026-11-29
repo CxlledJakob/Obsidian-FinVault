@@ -70,6 +70,9 @@ aktualisiert: 2026-11-29
 - Ein Default-Szenario ist eine Prognose, unter der die Firma ausfällt. Die Default-Strategie ist der Plan zum Umgang mit dem Ausfall.
 - Das Value-at-Risk-Profil der Schuld zeigt den für den Schuldendienst verfügbaren Cash unter alternativen Szenarien und identifiziert die Ausfallszenarien.
 - Im PPE-Beispiel streicht Szenario 2 die Dividende, um mehr Cash für den Schuldendienst zu erzeugen. Weitere Strategien ändern die Operationen, die Finanzierung, den Vermögensverkauf oder das Hedging.
+- Analoge sind keine absolute Prognose. Sie sind eine Straßenkarte zu wahrscheinlicheren Ausgängen in verschiedenen Szenarien. Genutzt wird, was man weiß, statt zu raten, was man nicht weiß.
+- Ein brauchbares Szenario verbindet hohe historische Korrelation mit einem ähnlichen wirtschaftlichen Umfeld. Rund 80 Prozent Korrelation in zwei Erholungsphasen ist aussagekräftiger als ein Vergleich über verschiedene Klimata.
+- Queries fragen, wie Assets bei früheren Vorfällen desselben Ereignisses gelaufen sind. Auch sie sagen den nächsten Ausgang nicht sicher voraus.
 
 ## Funktionsweise
 
@@ -96,6 +99,7 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Bei einem kurzfristigen Event-Trade nach einer Query wird der Verlust geschnitten, sobald ein False Positive erkennbar ist und die Position dagegen läuft.
 
 ## Risiken und Grenzen
 
@@ -120,6 +124,9 @@ aktualisiert: 2026-11-29
 - In der abgebildeten Verteilung liegt die Summe der Wahrscheinlichkeiten links vom Default Point bei etwa 3,5 Prozent.
 - In der Pro-forma-Übung zahlt die Firma keine Dividende. Szenario a: Umsatzwachstum 4 Prozent je Jahr, die aktuelle operative Marge bleibt, der Asset Turnover ist 1,14. Szenario b: der Umsatz sinkt jährlich um 4 Prozent, die operative Marge fällt auf 2 Prozent, der Asset Turnover auf 0,98, weil manche Vermögenswerte unflexibel sind.
 - Die langfristige Schuld ist ein 8-Prozent-Kupon über 695 Millionen Dollar mit Fälligkeit in fünf Jahren. Der gesetzliche Steuersatz ist 38 Prozent. Zu prognostizieren sind der verfügbare Cash und die Schuldendienst-Anforderung unter beiden Szenarien.
+- Am Dollar-Index war die Phase vom 16. März bis 21. November 2011, 180 Tage, am stärksten mit der Phase bis zum 20. Oktober 2008 korreliert, 79 Prozent. Diese Phase beginnt im Text am 12. Februar 2008 und enthält Bear Stearns und die Lehman-Pleite.
+- Danach stieg der Dollar sowohl 2008 als auch 2011. Mit den zusätzlichen Tagen lag die Korrelation über 85 Prozent. Die Phase 2011 hatte nicht denselben Stress, aber es wurde über eine Double-Dip-Rezession gesprochen.
+- Ist die jüngere Historie zu ruhig, werden Extremszenarien wie der Oktober 1987, das Japan-Erdbeben 2011 und die Herabstufung der USA auf den heutigen Gewinn und Verlust gelegt, weil sie im VaR und in einem Stresstest der letzten 500 Tage fehlen können.
 
 ## Unterschiedliche Quellenpositionen
 

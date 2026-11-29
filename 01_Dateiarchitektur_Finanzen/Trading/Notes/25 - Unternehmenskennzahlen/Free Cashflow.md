@@ -178,6 +178,11 @@ aktualisiert: 2026-11-29
 - Negativer Free Cashflow ist auf den Seiten 118, 238 und 239 verzeichnet, positiver auf den Seiten 238 und 239.
 - Quellen und Verwendung stehen in der Free-cash-flow-sources-Gleichung und der Free-cash-flow-disposition-Gleichung, jeweils auf den Seiten 244 und 251; die Free-cash-flow-Hypothese steht auf Seite 526.
 - Die Prognose des Free Cashflow ist auf den Seiten 123–124 geführt, der Zusammenhang mit dem DCF-Modell und mit Value Added auf den Seiten 117–119.
+- Der Free Cashflow ist das Geld, das einer Firma oder einem Index aus dem Betrieb bleibt, nachdem die Ausgaben zum Erhalt oder Ausbau der Anlagen, die Investitionsausgaben, gezahlt sind.
+- Es gibt mehrere Herleitungen. Die einfachste ist Free Cashflow gleich Cashflow aus dem Betrieb minus Investitionsausgaben. Der operative Cashflow abzüglich der Investitionen zeigt, wie das operative Geschäft Zahlungsmittel erzeugt.
+- Das Kurs-Free-Cashflow-Verhältnis misst die Rendite auf die gehaltenen Anteile. Viele Value-Anleger nach Graham und Dodd nutzen es als einen der obersten Screens für billig und teuer. Je niedriger das Verhältnis, desto billiger gelten Aktie oder Index, Abbildung 8.10.
+- Der Kehrwert ist die Free-Cashflow-Rendite, die umso attraktiver ist, je höher sie liegt.
+- Die historische Bloomberg-Rechnung unterschätzt die Investitionsausgaben, sodass die Free-Cashflow-Rendite wahrscheinlich überzeichnet ist. Der Free Cashflow je Aktie wird auf den letzten zwölf Monaten gerechnet. Abbildung 8.10 zeigt die historische Free-Cashflow-Rendite des S&P 500.
 
 ## Funktionsweise
 

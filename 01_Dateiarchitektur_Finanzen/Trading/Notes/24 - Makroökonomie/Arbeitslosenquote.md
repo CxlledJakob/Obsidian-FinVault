@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Arbeitslosenquote
@@ -19,6 +19,7 @@ aktualisiert: 2026-11-05
 ## Kurzdefinition
 
 - Die saisonbereinigte vierteljährliche zivile US-Arbeitslosenquote von 1948 bis 1993 bewegt sich gegenzyklisch zum US-Konjunkturzyklus, steigt schnell und fällt langsam; Letzteres spricht für eine nichtlineare Dynamik.
+- Die Arbeitslosenquote ist die Zahl der Arbeitslosen geteilt durch die Erwerbsbevölkerung. In den USA berechnet sie das Bureau of Labor Statistics. International wird die Erwerbsbevölkerung verschieden abgegrenzt. Manche Länder zählen die Gesamtbevölkerung statt nur der Personen im erwerbsfähigen Alter.
 
 ## Kernaussagen
 
@@ -54,6 +55,28 @@ aktualisiert: 2026-11-05
 - Der Beitrag der nichtlinearen Modelle gegenüber dem linearen liegt damit vor allem in den Kontraktionsphasen.
 - In Kontraktionen sind staatliche Eingriffe und industrielle Umstrukturierung am wahrscheinlichsten; diese äußeren Ereignisse können Nichtlinearität in die US-Arbeitslosenquote bringen.
 - Gerade diese Verbesserung wiegt schwer, weil Prognosen in Kontraktionen mehr Aufmerksamkeit bekommen.
+- Ein Ziel einer Zentralbank wie der US-Fed ist, die Arbeitslosigkeit niedrig zu halten. Die Zyklen sollen möglichst glatt laufen, damit wirtschaftliche Stabilität und die Inflationsziele zusammen bestehen.
+- Board of Governors und FOMC sollen das langfristige Wachstum der Geld- und Kreditaggregate im Einklang mit dem langfristigen Produktionspotenzial halten, um maximale Beschäftigung, stabile Preise und moderate langfristige Zinsen zu fördern.
+- Der Humphrey-Hawkins Act, das Full Employment and Balanced Growth Act, von Jimmy Carter nach hoher Arbeitslosigkeit und Inflation der 1970er unterzeichnet, verfolgt maximale Beschäftigung, Produktion und Kaufkraft und soll Inflation minimieren sowie Vollbeschäftigung erreichen.
+- Die Taylor-Regel von 1992 setzt den realen Kurzfristzins unter anderem danach, wie weit die Wirtschaftsaktivität über oder unter der Vollbeschäftigung liegt. Über der Vollbeschäftigung empfiehlt sie einen relativ hohen Zins, darunter einen relativ niedrigen.
+- Die Ziele können kollidieren, wenn die Inflation über dem Ziel liegt und die Wirtschaft zugleich unter der Vollbeschäftigung ist. Die Regel gibt dann vor, wie diese Erwägungen beim Zins zu gewichten sind.
+- Die Fed hat ein duales Mandat: Vollbeschäftigung und stabile Preise.
+- Die FOMC-Projektionen zeigen, was die Fed für BIP-Wachstum, Inflation gemessen am Kern-PCE und die Arbeitslosigkeit erwartet, samt Bändern und einer Karte der von den Mitgliedern erwarteten Zinsschritte.
+- In der Mitteilung vom 13. September 2012 sagte die Fed, sie werde zusätzliche Wertpapierkäufe auflegen, wenn sich der Arbeitsmarkt nicht substanziell verbessert.
+- Die US-Arbeitslosenquote gehört zu den wichtigsten Datenpunkten überhaupt. Die Nonfarm Payrolls erscheinen am ersten Freitag des Monats und zeigen saisonbereinigt, wie viele Stellen geschaffen oder verloren wurden.
+- Der Konsum stellt den Großteil der US-Wirtschaft. Ist die Arbeitslosigkeit hoch, kann der Konsum mit der Zeit fallen und das BIP belasten. Ob Unternehmen einstellen, zeigt zugleich, wohin die Wirtschaft läuft.
+- Beim Payroll-Bericht ist die Erwerbsbevölkerung der Nenner der Quote und ein Proxy dafür, wie die Arbeiter die Wirtschaft einschätzen. Wer die Suche aufgibt, zählt nicht zur Erwerbsbevölkerung. Verlassen Menschen in einer schlechten Lage den Arbeitsmarkt, schrumpft der Nenner und die Quote fällt.
+- Die Partizipationsrate sucht ein relatives Maß, indem sie die Erwerbsbevölkerung als Prozentsatz der zivilen Bevölkerung ansetzt.
+- In Irland schoss die Arbeitslosigkeit nach dem Platzen der Immobilienpreise bis 2010 in die Höhe. Das Haushaltsdefizit lag über 20 Prozent.
+- Die US-Arbeitslosenquote gehört zu den wichtigsten Datenpunkten. Die Nonfarm Payrolls erscheinen am ersten Freitag des Monats und zeigen saisonbereinigt geschaffene oder verlorene Stellen.
+- Neben der Quote zählt die Erwerbsbevölkerung, der Nenner. Wer die Suche aufgibt, ist nicht darin enthalten. Schrumpft die Erwerbsbevölkerung in einer schlechten Lage, fällt die Arbeitslosenquote.
+- Die Partizipationsrate ist die Erwerbsbevölkerung in Prozent der zivilen nicht-institutionellen Bevölkerung und zeigt, ob Menschen in den Arbeitsmarkt eintreten oder ihn verlassen. Läuft die Wirtschaft gut, kehren viele entmutigte Arbeiter vermutlich zurück, deshalb sind neben der Quote weitere Faktoren zu prüfen.
+- Die U6 ist nach dem Bureau of Labor Statistics die Zahl aller Arbeitslosen plus aller aus wirtschaftlichen Gründen in Teilzeit Arbeitenden, in Prozent der Erwerbsbevölkerung. Sie zählt im Payroll-Bericht, weil viele ohne Vollzeitstelle Teilzeit annehmen, und bildet Arbeitslose plus jene ab, die mehr Arbeit wollen und sie nicht bekommen.
+- Der durchschnittliche Stundenverdienst im Payroll-Bericht zeigt, ob die Arbeiter über die Zeit je Stunde mehr oder weniger verdienen.
+- Strukturelle Arbeitslosigkeit entsteht, wenn Fähigkeiten veraltet oder nicht mehr gefragt sind. Im Automobilsektor übernehmen Maschinen Arbeit, die früher Menschen verlangte. Die Verdrängten passen oft nicht zu dem, was andere Branchen brauchen. Nach der letzten Rezession war das in den USA ein großes Problem.
+- Friktionelle Arbeitslosigkeit entsteht beim Wechsel innerhalb von Branchen. Wer eine Stelle verlässt und eine neue antritt, bleibt in der Arbeitslosenquote enthalten.
+- Saisonale Arbeitslosigkeit folgt der Jahreszeit. Der Handel stellt zu Weihnachten befristet ein und beendet das im Januar oder Februar. Tourismus, Bau und Landwirtschaft sind ebenfalls betroffen.
+- Weil der Konsum den Großteil der US-Wirtschaft ausmacht, kann hohe Arbeitslosigkeit den Konsum mit der Zeit senken und das BIP belasten. Ob Unternehmen einstellen, zeigt, wohin die Wirtschaft läuft.
 
 ## Funktionsweise
 

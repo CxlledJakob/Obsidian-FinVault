@@ -64,6 +64,19 @@ aktualisiert: 2026-11-29
 - Dieselben Autoren schließen, das Interesse an Managed Futures bleibe stark, weil die schlechte Erfahrung der Anleger nicht allgemein bekannt sei.
 - Yiqun Mou (2011) schätzt die Front-Running-Kosten des vorhersehbaren Rollens passiver Rohstoff-Futures auf 3,6 Prozent jährlich von Januar 2000 bis März 2010.
 - J.P. Morgan Commodities Research berichtete 2009, dass Rollrenditen die Rohstoffindexrenditen seit 1991 um 3 bis 4 Prozent pro Jahr belastet haben.
+- Der Carry-Trade ist ein sehr überfüllter Trade. In großen Risk-off-Märkten wie 2008 erleidet die Strategie hohe Verluste.
+- Carry-Strategien leihen typischerweise in niedrig verzinsten Währungen wie Yen, US-Dollar und britischem Pfund und kaufen höher verzinste wie australischen Dollar, Neuseeland-Dollar, brasilianischen Real, türkische Lira und andere Schwellenländerwährungen.
+- Viele Carry-Strategien finanzieren sich in US-Dollar und Yen, um Neuseeland-Dollar und australischen Dollar zu kaufen.
+- Alle Arbitrageure eines Segments nehmen dieselben Positionen ein und ziehen deshalb gleichzeitig Anleger an oder verlieren sie, je nach der Performance der gemeinsamen Strategie.
+- Nach einem großen Noise-Trader-Schock sind die meisten Arbitrageure eines Marktes voraussichtlich voll investiert, selbst wenn einige anfangs Kasse gehalten haben, und haben oft erhebliche Schulden aufgenommen, um gegen die Fehlbewertung zu wetten. Vertieft sich die Fehlbewertung, lösen Abzüge und die Furcht vor weiteren Abzügen Liquidationen aus.
+- Ein erheblicher Bestand an Arbitrageuren, deren Mittel nicht von der vergangenen Performance abhängen, könnte die performanceabhängigen Liquidationen aufheben: kehren sie den Preisrückgang um, verdienen die schon investierten Arbitrageure und müssen nicht mehr liquidieren. In der Praxis sind Arbitragemärkte spezialisiert, und die wenigen Spezialisten mit solcher Unabhängigkeit stabilisieren den Markt in extremen Lagen voraussichtlich nicht.
+- Bei den Fire Sales wird das Asset unfreiwillig verkauft, während die besten potenziellen Käufer, die anderen Arbitrageure desselben Assets, selbst wenig Mittel haben und externes Kapital nicht leicht kommt. Das gemeinsame, gleichgerichtete Engagement macht das Risiko endogen.
+- Das gesamte für Arbitrage verfügbare Kapital ist groß, und Außenseiter könnten theoretisch einsteigen, wenn die Insider liquidieren. Arbitrageure haben aber typischerweise nicht die Erfahrung und den Ruf, mit fremdem Geld über viele Märkte zu arbitragieren.
+- Fischer Black (1986) definierte einen Markt scherzhaft als effizient, wenn der Preis innerhalb eines Faktors zwei des Fundamentalwerts liegt.
+- Stehen hinreichend breite Gruppen von Wertpapieren in der Nachfrage, kann der Preis noch weiter als dieser Faktor zwei vom Fundamentalwert abweichen, ohne dass korrigierende Kräfte wirken.
+- Wer in den letzten Jahren den S&P verkauft oder leerverkauft hätte, abgesichert oder nicht, wäre inzwischen mit Sicherheit aus dem Geschäft.
+- Das Wachstum des institutionellen Investierens im Index hat Anlagen in Aktien außerhalb des Index, gemessen an der relativen Performance, zunehmend teuer gemacht.
+- Historische Bewertungen geben wenig Führung für das, was kommen wird, und selbst die negativen Gewinnüberraschungen von 1998 schienen den Markt nicht zu erschüttern.
 
 ## Funktionsweise
 

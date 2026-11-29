@@ -232,6 +232,10 @@ aktualisiert: 2026-11-29
 - Der Durchschnitt ist nur eine naive Vorgabe der Kategorie, weil jede Kategorie eine Renditeverteilung hat und der Einzelfall vom Mittel abweichen kann.
 - Momentum verbindet in dieser Faktorzerlegung die vorangegangenen Aktienkursbewegungen und die Gewinnrevisionen.
 - Neben dem Momentum misst die Bewertung die Lücke zwischen Preis und Wert in einem Cashflow-Modell, und die Qualität prüft, ob die Investitionen eine Rendite über den Kapitalkosten erzielt haben.
+- Momentum und Trendfolge können auf lange Sicht eine profitable Handelsstrategie sein, besonders bei Rohstoffen.
+- Momentum wird als eigene Kategorie der Assetbewertung angesehen, ist aber letztlich ein technischer Indikator.
+- Bewegungen einzelner Aktienkurse über sechs bis zwölf Monate sagen künftige Bewegungen in derselben Richtung vorher (Jegadeesh und Titman 1993); diese kürzeren Trends setzen sich fort, während die langfristigen Trends von De Bondt und Thaler sich umkehren.
+- Fama (1991) räumt ein, dass Aktienrenditen aus vergangenen Renditen vorhersagbar sind und das von den Schlüssen der früheren Studien abweicht.
 
 ## Funktionsweise
 

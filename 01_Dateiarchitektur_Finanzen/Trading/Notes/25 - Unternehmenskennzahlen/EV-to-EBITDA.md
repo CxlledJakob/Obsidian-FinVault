@@ -31,6 +31,8 @@ aktualisiert: 2026-11-29
 - Ein Gebotspreis als Vielfaches des EBITDA erlaubt, eine normalisierte Abschreibung einzusetzen, die technischen Wandel und die Ausgaben zum Erhalt des Geschäfts abbildet.
 - EBITDA ist ein geringwertiges Maß der Wertschöpfung, weil die Abschreibung reale Wertverluste aus Verschleiß und Veraltung erfasst. Wer nur die Abschreibung zum operativen Gewinn addiert, macht schlechte Analyse.
 - Bei Zweifeln an der Abschreibungsqualität ist Adjusted EBITDA zu verwenden: Vorsteuergewinn plus Abschreibung und Amortisation minus eine normale Kapitalbelastung.
+- Auf Einzeltitelebene berücksichtigt das Kurs-Gewinn-Verhältnis den Leverage nicht. In einem Boom hat eine stärker verschuldete Firma wahrscheinlich einen höheren Gewinn je Aktie, im Abschwung aber ein höheres Insolvenzrisiko.
+- Enterprise Value zu EBITDA, Gewinn vor Zinsen, Steuern und Abschreibungen, berücksichtigt die Nettoschulden und dient dem Vergleich auf gleicher Basis.
 
 ## Funktionsweise
 

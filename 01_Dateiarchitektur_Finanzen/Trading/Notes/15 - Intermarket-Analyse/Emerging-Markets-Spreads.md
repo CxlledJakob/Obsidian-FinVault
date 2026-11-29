@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/15 - Intermarket-Analyse/15 - Intermarket-Analyse|15 - Intermarket-Analyse]]"
 weitere_hauptthemen: []
 unterthema: "Risikoindikatoren"
@@ -10,19 +10,21 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Emerging-Markets-Spreads
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Für Schwellenländer ist es nützlich, den Fünfjahres-CDS relativ zur Währung zu beobachten. Der Fünfjahres-CDS Mexikos und der mexikanische Peso sind zu etwa 75 Prozent korreliert, Abbildung 7.9, Bloomberg.
+- Verschlechtert sich die Kreditqualität einer Schwellenökonomie, wird ihre Währung in der Regel weniger begehrt.
+- Ein Korb aus Schwellenländerwährungen gegen einen Korb aus Fünfjahres-CDS der Schwellenländer eignet sich, wenn man Währungskörbe handeln will.
+- Fünfjahres-CDS wirken in Carry- oder Korbstrategien, in denen Währungen relativ verglichen werden. Abbildung 7.10 zeigt das einfache Paar australischer Dollar gegen mexikanischen Peso und den Fünfjahres-CDS-Spread Australien gegen Mexiko, Bloomberg.
 
 ## Funktionsweise
 

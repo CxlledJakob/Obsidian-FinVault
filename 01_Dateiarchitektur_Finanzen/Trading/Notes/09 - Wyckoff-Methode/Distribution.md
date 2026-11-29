@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Distribution
@@ -42,6 +42,8 @@ aktualisiert: 2026-10-30
 - Schließt der Markt unter der Mitte seiner Tagesspanne, gilt der Tag nach Chaiken als von bärischer Distribution beherrscht und soll tiefere Preise vorhersagen.
 - Nur ein Schluss am Tagestief weist das gesamte Tagesvolumen als negativen Distributionswert zu; sonst wird der Distribution nur ein Bruchteil des Volumens zugeordnet.
 - Nach der Vermutung zum negativen Volumen spiegelt die Marktrichtung an ruhigeren Tagen mit fallendem Volumen die Distribution, also den Verkauf der Informierten, oder deren Akkumulation.
+- Distribution ist nach Goodman (1968) der Verkauf der Klugen, die früh gekauft haben, an die Dummen, die spät gekauft haben.
+- Im informellen Theorem des Chartismus von Goodman (1968) ist die Distribution eine eigene Phase neben Akkumulation und Liquidation, und die drei Phasen entsprechen eins zu eins den Perioden des Modells.
 
 ## Funktionsweise
 

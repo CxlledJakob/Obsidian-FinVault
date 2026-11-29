@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Industrieproduktion
@@ -18,6 +18,7 @@ aktualisiert: 2026-11-05
 
 ## Kurzdefinition
 
+- Die Industrieproduktion misst das Wachstum im Verarbeitenden Gewerbe, bei Versorgern und im Bergbau. Manche Länder schließen das Baugewerbe ein, andere nicht.
 
 ## Kernaussagen
 
@@ -25,6 +26,8 @@ aktualisiert: 2026-11-05
 - In dieser vollen Stichprobe, t-Statistik und adjustiertes R²: Aktien 1 Monat 0,28 und 0,00, 3 Monate 0,44 und 0,00, 12 Monate −0,33 und 0,00; Überrendite 0,03 und 0,00, 0,18 und 0,00, −0,59 und 0,00.
 - Nach der Blase, 1991–2003, liegt die Aktienrendite über 12 Monate bei t = 1,7 und adjustiertem R² 0,08, die Überrendite über 12 Monate bei t = −2,0 und 0,10; die kürzeren Horizonte bleiben bei R² 0,00.
 - Der negative Zusammenhang bei der Überrendite spricht dafür, Aktien gegenüber Anleihen zu kaufen, wenn die Produktion einbricht.
+- In vielen Volkswirtschaften ist die Dienstleistungsseite größer als die industrielle. Die Industrieproduktion reagiert empfindlicher auf den Konjunkturzyklus als die Dienstleistungen und gilt breit als führender Indikator für BIP-Prognosen.
+- Liegen die Prognosen der Analysten für die Industrieproduktion höher, fällt das BIP-Wachstum wahrscheinlich höher aus als erwartet.
 
 ## Funktionsweise
 

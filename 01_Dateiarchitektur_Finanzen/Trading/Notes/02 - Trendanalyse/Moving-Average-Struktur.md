@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Moving-Average-Struktur
@@ -30,6 +30,10 @@ aktualisiert: 2026-10-30
 
 ## Funktionsweise
 
+- Ein kurzer und ein langer gleitender Durchschnitt ergeben vier Zustände, Tabelle 2.3. Trend: beide positiv. Trendwende: kurz negativ, lang positiv. Neuer Trend: kurz positiv, lang negativ. Countertrend: beide negativ.
+- Ausgangspunkt ist die Position des Traders. Ist er long, während beide Durchschnitte negativ sind, ist er counter-trend. Ist er short, während beide positiv sind, ist er ebenfalls counter-trend.
+- Wer im Countertrend short ist, zählt als long den Trend. Dafür werden die Vorzeichen von Tabelle 2.3 umgedreht.
+- Eine Trendwende liegt vor, wenn der kurze Durchschnitt negativ zu drehen beginnt. Ein neuer Trend liegt vor, wenn der kurze Durchschnitt im Countertrend positiv dreht, und das kann auch ein False Breakout sein.
 
 ## Voraussetzungen
 
@@ -39,6 +43,8 @@ aktualisiert: 2026-10-30
 
 ## Regeln und Kriterien
 
+- Dreht der kurze Durchschnitt negativ, kann ein Ausstieg oder eine kleinere Positionsgröße die Performance verbessern.
+- Wer sich als Trendtrader sieht, soll so viele Tage wie möglich long im Trend sein und kann 75 bis 80 Prozent der Zeit dort liegen. Der Text sagt, der Trend sei der Freund.
 
 ## Risiken und Grenzen
 
@@ -46,6 +52,8 @@ aktualisiert: 2026-10-30
 ## Beispiele
 
 - Ein Beispiel hält den S&P 500 long, wenn das Verhältnis aus Schlusskurs des Dow-Jones-Transportation-Average und Schlusskurs des S&P 500 über seinem 50-Tage-Durchschnitt liegt, und sonst short.
+- Tabelle 2.4, ein Jahresbeispiel mit 252 Tagen und 8,9 Prozent Rendite: Trend 162 Tage, 64 Prozent der Tage, plus 9,8 Prozent. Trendwende 39 Tage, 15 Prozent, minus 2,2 Prozent. Neuer Trend 29 Tage, 12 Prozent, plus 2,4 Prozent. Countertrend 22 Tage, 9 Prozent, minus 1,1 Prozent.
+- Der Fließtext nennt für dieselbe Trendwende minus 2,4 Prozent bei 15 Prozent der Handelstage.
 
 ## Unterschiedliche Quellenpositionen
 

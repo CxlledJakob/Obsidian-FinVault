@@ -207,6 +207,13 @@ aktualisiert: 2026-11-29
 - Welle [5] hat das ursprüngliche Ziel von 3664 bis 3885 um über 3000 Punkte überschritten und die langfristigen Trendlinien im Throw-over übertroffen.
 - Im März 1997 ist die Evidenz zwingend, dass der Dow und die breiten Indizes das Ende ihres Anstiegs registrieren.
 - Sind große Muster vollendet, wie im Dezember 1974 und im August 1982, steigt die Überzeugung auf über 90 Prozent.
+- Die Elliott-Wellen-Theorie wurde in den 1930er Jahren von Ralph Elliott entwickelt, ist stark verhaltensbasiert und hat ein striktes Muster 1-2-3-4-5.
+- Die Motiv- oder Impulswelle besteht aus den Wellen 1, 3 und 5, die Korrekturwellen sind 2 und 4.
+- Nach dem Fünf-Wellen-Muster folgt ein korrektives A-B-C.
+- Als anerkannte Autorität gilt Elliott Wave Principle von A. J. Frost und Robert Prechter.
+- Mehrere Regeln dürfen nicht gebrochen werden: Welle 3 ist nie die kürzeste unter 1, 3 und 5, Welle 2 geht nie unter Welle 1, Welle 4 geht nie unter Welle 1, Welle 3 muss über Welle 1 hinaus, und Welle 5 muss über Welle 3 hinaus, außer bei einem Failed Fifth.
+- Ein Failed Fifth, nach Prechter eine Truncation, liegt vor, wenn die fünfte Welle nicht über die dritte hinausgeht, und ist ein Umkehrmuster.
+- In einer bullischen Zählung wird der Failed Fifth bärisch, in einem Abwärtstrend bullisch.
 
 ## Funktionsweise
 

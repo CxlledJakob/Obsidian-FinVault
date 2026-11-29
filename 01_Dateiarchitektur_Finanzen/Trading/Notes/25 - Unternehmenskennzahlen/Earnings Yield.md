@@ -70,6 +70,10 @@ aktualisiert: 2026-11-29
 - Im stationären Zustand ohne Wachstum der Forschungsausgaben sehen die E/P-Verhältnisse normal aus, unabhängig davon, ob Forschung sofort Aufwand ist, voll aktiviert oder nach Successful Efforts bilanziert wird, weil Residualgewinne dann konstant sind.
 - Der Index führt die Forward Earnings Yield auf Seite 467.
 - Der Formelanhang setzt das Forward levered E/P ratio mit Verweis auf Seite 466 an.
+- In der Simulation mit 2.000 Aktien, deren Gewinne einem Random Walk folgen und deren Preise der fehlinformierte Anleger setzt, werden die Titel jedes Jahr nach dem Gewinn-Preis-Verhältnis in Dezile sortiert.
+- Das Zeitreihenmittel der Renditedifferenz zwischen dem Dezil mit dem höchsten und dem mit dem niedrigsten E/P im Jahr nach der Bildung beträgt 0,0435 und ist groß und positiv, im Einklang mit dem empirischen Querschnittsbefund.
+- Diese Differenz ist keine Risikoprämie: der repräsentative Anleger des Modells ist risikoneutral.
+- Eine nach der Größe der Überraschung relativ zur Prognose des Anlegers sortierte Rechnung liefert sehr ähnliche Ergebnisse wie die Sortierung nach der rohen Gewinnänderung.
 
 ## Funktionsweise
 

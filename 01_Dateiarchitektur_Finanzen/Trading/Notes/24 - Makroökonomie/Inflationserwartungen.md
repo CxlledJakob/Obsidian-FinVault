@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/24 - Makroökonomie/24 - Makroökonomie|24 - Makroökonomie]]"
 weitere_hauptthemen: []
 unterthema: "Geldpolitik"
@@ -10,19 +10,23 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Inflationserwartungen
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Die Breakeven-Inflation ist die aus den TIPS herausgerechnete implizite Inflationsrate und damit die im Markt eingepreiste Inflationserwartung. Nominalzins minus Breakeven ergibt den Realzins, eine vereinfachte Fisher-Gleichung.
+- Am kurzen Ende der US-Zinskurve, etwa null bis zwei Jahre, werden Zentralbanken, Geldpolitik und Inflationserwartungen bepreist.
+- Am 2. April 2012 lagen die Breakevens bei 2,0798 Prozent auf zwei Jahren, 2,0795 Prozent auf fünf Jahren und 2,3695 Prozent auf zehn Jahren. Die zugehörigen Bloomberg-Serien sind USGGBE02, USGGBE05, USGGBE10 und USGGBE30.
+- Je nach Kurvenabschnitt liegen die Renditen von US-Treasuries unter der erwarteten Inflation. Die Realrendite ist dann negativ, und Halter von US-Schulden verlieren Kaufkraft.
+- Zur Prognose der Taylor-Regel wird die Inflation mit der Marktprognose des Einjahres-CPI geschätzt.
+- In der beschriebenen Liquiditätsfalle ist der Ausblick für das Wachstum negativ, und weil Deflation wahrscheinlich ist, wollen die Leute nicht investieren. Selbst 0 Prozent Zinsen erhöhen in der Deflation die Kaufkraft.
 
 ## Funktionsweise
 

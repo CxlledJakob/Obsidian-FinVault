@@ -25,6 +25,7 @@ aktualisiert: 2026-11-29
 - Eine künstliche Handelsregel ist ein computersimuliertes Handelssignal, dessen Genauigkeit, der Anteil richtiger Signale, experimentell gesetzt werden kann, sodass die erwartete Rendite bekannt ist.
 - Eine Regel ist ein Eingabe-Ausgabe-Prozess. Sie verwandelt eine oder mehrere Zeitreihen in eine neue Zeitreihe aus +1 und −1, die Long- und Short-Positionen im gehandelten Markt, dem S&P 500, anzeigen.
 - Ein Handelssystem ist ein Satz vollständig objektiver Regeln, die die genauen Einstiegs-, Stop-Loss- und Ausstiegspreise bestimmen.
+- Systematisches Trading nutzt vordefinierte Regeln und Modelle, um ein gewünschtes Portfolio zu erzeugen, und findet Handelsgelegenheiten mit regelbasierten Modellen.
 
 ## Kernaussagen
 
@@ -210,6 +211,18 @@ aktualisiert: 2026-11-29
 - Smart Beta ist ein Sammelbegriff für regelbasierte Strategien, die nicht die üblichen Kapitalisierungsgewichte verwenden.
 - Marshall, Cahan und Cahan (2008) fanden über 7.000 quantitative Timing-Regeln auf 15 Rohstoffmärkten von 1984 bis 2005 nach Bootstrap und Data-Snooping-Bereinigung für sich genommen nicht profitabel.
 - Managed Futures nutzen typischerweise Trendfolgemethoden und sind auf der Long- und der Short-Seite der Rohstoff-Futures aktiv.
+- Vordefinierte Faktoren führen zum Kauf oder Verkauf eines bestimmten Assets.
+- Diskretionärer Makro lässt Raum für menschliche Emotion und kann deshalb oft weniger Risikokontrolle haben; das Vordefinieren von Regeln, Maß und Risiko nimmt die Emotion aus der Gleichung.
+- Die Modelle sind typischerweise computergestützt, und die Strategien werden streng gebacktestet, um Performance zu optimieren, Sharpe Ratios zu maximieren und Drawdowns zu minimieren.
+- Systematisches Trading hat weniger Variablen und bietet mehr Risikokontrolle als diskretionäres Trading.
+- Nach Cliff Asness in How I Became a Quant sind Quants Data Miner und haben große Vorteile bei Produktdesign und Risikokontrolle, etwa Marktneutralität und die Trennung von Alpha und Beta; die Nachteile sind die Grenzen, die der LTCM-Kollaps zeigt, und das Fahren mit dem Rückspiegel.
+- Systematische Makrostrategien sind das am schnellsten wachsende Teilsegment im Makro.
+- Expected Returns von Antti Ilmanen ist die genannte Quelle für den Hintergrund systematischen Makros.
+- Zuerst werden die Assetgruppen bestimmt, dann die Stile Value, Carry, Trend und Fundamentals, dann Risikofaktoren wie Handelskosten und Tail Risks; man beginnt beim ersten Asset, legt die Strategien darüber und dann die Risikofaktoren.
+- Die vier Assets in diesem Buch sind Währungen, Aktien, Festzins und Rohstoffe, und einsetzbar sind directional und relative value.
+- Die Summe der vier Stile auf einem Asset ist 100 Prozent.
+- Relative Value ist über die Zeit wünschenswerter, braucht aber größeren Hebel und größere Positionsgrößen als Directional-Trades.
+- Systematisches Trading kann relative und direktionale Trades zugleich enthalten.
 
 ## Funktionsweise
 
