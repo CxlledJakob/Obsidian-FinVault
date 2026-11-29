@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Überkonfidenz
@@ -226,9 +226,24 @@ aktualisiert: 2026-11-05
 - Grove et al.: Nur acht von über 130 Arbeiten sprachen für den Menschen, und nur dort, wo er Information hatte, die dem Modell fehlte. Bei gleicher Information lagen die Modelle vorn, im Schnitt 73,2 gegen 66,5 Prozent.
 - Goldbergs Regel war außer Stichprobe rund 70 Prozent genau und schlug die besten Psychologen auch dann, wenn diese die Regelvorhersage nutzen durften.
 - Hinzu kommt ein selbstwertdienlicher Bias: Was wäre die Branche, wenn 18 von 20 durch Computer ersetzt würden. Zusammen mit Trägheit und der schweren Verkäuflichkeit hält das Quant am Rand, wie erfolgreich es auch aussieht.
+- Überkonfidenz gehört zu den robustesten empirischen Befunden der experimentellen Psychologie; Kahneman schrieb 2011, wir überschätzten, wie viel wir von der Welt verstehen, und unterschätzten die Rolle des Zufalls.
+- Überkonfidenz kann zu suboptimalen Ergebnissen führen; die stärksten Schwimmer ertrinken oft.
+- Wir übergewichten eigene Fähigkeiten und eigenes Wissen, leiden unter einer Kontrollillusion und unterschätzen die Wahrscheinlichkeit schlechter Ereignisse und ungünstiger Ausgänge.
+- Überkonfidenz löst Hindsight Bias aus, die Vergangenheit gelte als vorhersehbarer, als sie war, sowie Self-Attribution, Erfolg den eigenen Fähigkeiten und Misserfolg äußeren Faktoren oder Pech zuzuschreiben.
+- Anleger handeln zu viel aus Überkonfidenz und aus dem Dispositionseffekt, der sie zur falschen Zeit gierig und ängstlich macht.
+- Barber und Odean (2000) stellen fest, dass die Nettorenditen durchschnittlicher Haushalte vernünftige Benchmarks um ökonomisch und statistisch signifikante Beträge verfehlten.
+- Privatanleger schlagen 80 Prozent ihrer Portfolios jährlich um.
+- Privatanleger sind tendenziell überkonfident und überhandeln ihre Aktienbestände.
+- Für jeden Käufer gibt es einen ebenso gut informierten Verkäufer, und beide glauben, die richtige Entscheidung zu treffen.
+- Benjamin Graham beschrieb den Markt als eine große Wäscherei, in der Institutionen gegenseitig große Blöcke ihrer Wäsche annehmen.
+- Warren Buffett meint, die Anstrengungen kluger Hedgefonds-Manager neutralisierten sich weitgehend selbst, und ihr IQ überwinde die Kosten nicht, die sie den Anlegern aufbürden.
+- Weber et al. (2014) finden, dass 5.000 europäische Privatanleger von 1999 bis 2011 leicht negative risikobereinigte Renditen erzielten und wie ihre US-Pendants nur wenige, oft hoch korrelierte Aktien hielten.
+- Michael Steinhardt antwortete auf die Frage, was der durchschnittliche Anleger von ihm lernen könne: Ich bin ihr Wettbewerber.
 
 ## Funktionsweise
 
+- Daniel, Hirshleifer und Subrahmanyam 1998: überkonfidentes Kaufen treibt Preise hoch, die Überreaktion auf bestätigende Nachrichten verstärkt die Trends und erhält positives Momentum.
+- Dieselbe Überschätzung gab Nutzern von Optionspreismodellen ein falsches Sicherheitsgefühl; Merrill Lynch warnte, mathematische Risikomodelle könnten mehr Sicherheit vortäuschen, als gerechtfertigt ist.
 
 ## Voraussetzungen
 

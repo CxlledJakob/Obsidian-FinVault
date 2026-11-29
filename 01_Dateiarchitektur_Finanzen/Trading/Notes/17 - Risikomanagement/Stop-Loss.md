@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Stop-Loss
@@ -96,6 +96,10 @@ aktualisiert: 2026-11-05
 - Wegen Survivorship Bias senkt ein Stop die ausgewiesene Performance erfolgreich gebacktesteter Mean-Reversion-Strategien, verbessert sie aber, wenn die Preise zu trenden beginnen.
 - Der Stop wird größer gewählt als der maximale Intraday-Drawdown des Backtests, damit er dort nie auslöst, ein künftiges Black-Swan-Ereignis aber am Ruin hindert.
 - Bei Momentum ist ein Verlust das Signal, dass das Momentum gedreht hat; Ausstieg und vielleicht Umkehr sind logisch, und ein fortlaufend aktualisiertes Signal ist ein faktischer Stop-Loss.
+- In Bullenmärkten bleibt absolutes Momentum gewöhnlich ruhend und wirkt wie eine Form von Stop-Loss.
+- Anders als ein tatsächlicher Stop-Loss hat absolutes Momentum einen eingebauten Wiedereinstieg, sobald der Trend wieder positiv wird.
+- Absolutes Momentum reagiert nicht auf kurze Korrekturen wie die vom Oktober 1987, die oft überverkaufte Lagen und schnelle Erholungen erzeugen.
+- An den Gipfeln 1981, 1989, 2000 und 2007 stieg es nicht exakt aus, begrenzte aber den Rückschlag der aufgelaufenen Gewinne und verließ den Markt früh im jeweiligen Bärenmarkt.
 
 ## Funktionsweise
 

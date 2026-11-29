@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Sharpe Ratio
@@ -22,6 +22,7 @@ aktualisiert: 2026-11-05
 - Sind die Überschussrenditen über den risikofreien Satz unabhängig, identisch verteilt und gaußsch, ist die Sharpe Ratio ihr Mittelwert geteilt durch ihre Standardabweichung.
 - Die Sharpe Ratio einer Handelstrajektorie ist die über die Horizonte summierte erwartete Überschussrendite nach Transaktionskosten, geteilt durch die Wurzel der summierten quadratischen Formen ω′h Vh ωh.
 - Die Sharpe Ratio ist die annualisierte durchschnittliche Rendite über dem risikofreien Satz, zum Beispiel 90-Tage-Schatzwechseln, geteilt durch die Standardabweichung der Renditen auf annualisierter Basis.
+- Die Sharpe Ratio ist die Überschussrendite geteilt durch die Standardabweichung dieser Rendite, also die Belohnung je Risikoeinheit: (Rendite minus risikofreie Rendite) geteilt durch die Standardabweichung der Rendite.
 
 ## Kernaussagen
 
@@ -102,6 +103,32 @@ aktualisiert: 2026-11-05
 - Die DRN-Strategie hat vom 12. Oktober 2011 bis 25. Oktober 2012 eine Sharpe Ratio von 1,8 bei 15 Prozent APR.
 - In den dismal years betrug die Sharpe Ratio 0,20 für Value und Momentum, 0,14 für nur Value, 0,69 für nur Momentum und −0,01 für Buy-and-hold.
 - Die zugehörigen Standardabweichungen lagen bei 12,6, 12,8, 5,5 und 14,7. Reines Momentum verband die höchste Sharpe Ratio mit der niedrigsten Streuung.
+- Eine höhere Sharpe Ratio zeigt eine bessere risikobereinigte Rendite, und ein Wert von 1,0 oder mehr ist sehr gut.
+- Ilmanen (2011) nennt eine typische Sharpe Ratio von 0 bis 0,5 für ein einzelnes Asset mit einer Trendfolgestrategie und von 0,5 bis 1,0 für ein Portfolio von Assets.
+- Die Sharpe Ratio ist eng mit der t-Statistik verwandt, mit der die statistische Signifikanz von Renditedifferenzen gemessen wird.
+- Rangfolgen nach Sharpe Ratios können irreführen, wenn sie nicht um serielle Korrelation bereinigt sind.
+- Unterschiede von Sharpe Ratios zu vergleichen ist wegen der additiven Natur des Varianzfehlers weniger genau, als die Sharpe Ratios von Differenzen zu vergleichen.
+- Die Sharpe Ratio bestraft Abwärtsrisiko und Aufwärtspotenzial gleich.
+- Die Sortino Ratio, die nur die Volatilität unter dem Mittel nutzt, verwirft die Information des rechten Tails.
+- Intern wird eine schiefeadjustierte Sharpe Ratio bevorzugt; im Buch wird die Standard-Sharpe-Ratio verwendet, weil sie vertrauter ist.
+- Über alle Märkte lag die annualisierte Sharpe Ratio des absoluten Momentums nach Moskowitz et al. über 1, rund das 2,5-Fache der Sharpe Ratio derselben Märkte ohne Momentum.
+- Nach Kosten und einer Gebühr von 2 und 20 erreichte absolutes Momentum bei Hurst, Ooi und Pedersen eine Sharpe Ratio von 1.
+- Über 86 Jahre lag die Sharpe Ratio der Long-only-Momentum-Überschussrendite bei 0,62, die von Value bei 0,47 und die von Small Size bei 0,44.
+- GEM hat über 1974 bis 2013 eine Sharpe Ratio von 0,87.
+- Gegenüber dem ACWI vervierfacht sich die Sharpe Ratio.
+- In jeder der vier Dekaden lag die Sharpe Ratio von GEM über der des ACWI.
+- Absolutes Momentum ist gegenüber relativem Momentum auf risikobereinigter Basis überlegen, unter anderem wegen der höheren Sharpe Ratio.
+- Alle GEM-Lookbacks von 3 bis 12 Monaten sind dem ACWI bei der Sharpe Ratio überlegen.
+- Im Rendite-Volatilitäts-Bild hat GEM das beste Chance-Risiko-Profil von GEM, absolutem Momentum, relativem Momentum und dem ACWI.
+- Global Balanced Momentum hat gegenüber dem traditionellen 60/40-Aktien-Anleihe-Portfolio die doppelte Sharpe Ratio, bei nur halb so großem Maximum Drawdown, Vergleich 1974 bis 2013.
+- Tabelle B.1 zeigt Sharpe Ratios für Formationsperioden von 2 bis 18 Monaten. Die besten Ergebnisse clustern bei 12 Monaten. Die Reihe läuft von Juli 1974 bis Dezember 2012, High Yield erst ab Juli 1983.
+- Zur Kontrolle werden die Daten in Teilproben zerlegt und je Asset und Jahrzehnt von 1974 bis 2012 die Formationsperiode mit der höchsten Sharpe Ratio gesucht, einschließlich der Längen, die bis auf zwei Prozentpunkte heranreichen.
+- Jedes geprüfte Asset hat von 1974 bis 2012 mit zwölfmonatigem absolutem Momentum eine höhere Sharpe Ratio als ohne dieses Overlay, zugleich einen niedrigeren Maximum Drawdown und einen höheren Anteil profitabler Monate.
+- Abbildung B.2 stellt die Sharpe Ratios und den Anteil profitabler Monate dieser Assets mit und ohne zwölfmonatiges absolutes Momentum gegenüber.
+- Die Sharpe Ratio beruht auf denselben Annahmen wie die übliche Portfoliotheorie: normalverteilte Portfoliorenditen oder eine quadratische Nutzenfunktion.
+- Quadratischer Nutzen impliziert unrealistisch steigende absolute Risikoaversion, also mehr Risikoaversion bei steigendem Vermögen.
+- Nimmt man den MSCI World ex-U.S. statt des ACWI ex-U.S., beträgt die Sharpe Ratio 0,84, bei einer durchschnittlichen Jahresrendite von 17,0, einer Standardabweichung von 12,54 und einem maximalen Drawdown von −22,72.
+- DeMiguel, Garlappi und Uppal (2009) finden bei 14 Out-of-Sample-Allokationsmodellen auf sieben Datensätzen keines mit höherer Sharpe Ratio oder höherem Certainty Equivalent als die Gleichgewichtung.
 
 ## Funktionsweise
 
@@ -138,6 +165,12 @@ aktualisiert: 2026-11-05
 
 ## Anwendung im Trading
 
+- Nach dem Markowitz-Tobin-Separationstheorem sollen Anleger das eine Portfolio der Assets mit der höchsten Sharpe Ratio halten. Wer weniger Risiko will, kombiniert es mit einem risikofreien oder risikoarmen Asset. Aggressive Anleger leihen sich Geld und hebeln es.
+- Risikoaverse Anleger haben auf der Kapitalmarktlinie, der Tangente vom risikofreien Satz an die Effizienzgrenze, ein besseres Rendite-Risiko-Verhältnis als auf der Effizienzgrenze selbst.
+- Bei Baltas und Kosowski (2012) waren die Sharpe Ratios der Zwölfmonats-Richtung und der Trendlinien-t-Statistik vor Transaktionskosten praktisch gleich. Nach Kosten lagen Rohstoff- und Festzinskontrakte bei der alternativen Methode vorn.
+- Sharpe Ratio und Maximum Drawdown des AQR Momentum Index und des Russell 1000 sind von 1980 bis 2013 vergleichbar. Die zusätzlichen 0,7 Prozent Transaktionskosten pro Jahr stellen den AQR-Index risikobereinigt schlechter als den Russell 1000.
+- Die Sharpe Ratio des Russell 1000 mit absolutem Momentum ist deutlich höher als die des AQR Momentum Index und die des Russell 1000.
+- Value kombiniert mit Momentum ergibt eine etwas höhere Sharpe Ratio als Value oder Momentum allein.
 
 ## Regeln und Kriterien
 
@@ -155,6 +188,8 @@ aktualisiert: 2026-11-05
 - Der Vergleichsmaßstab einer Long-only-Strategie ist die Information Ratio, nicht die Sharpe Ratio.
 - Hohe Sharpe Ratios mindern Data-Snooping-Bias, sind aber weniger endgültig als ein Walk-Forward-Test.
 - Strategien mit hoher Rendite und niedriger Sharpe Ratio, im Beispiel 30 Prozent bei 0,3, lohnen den Backtest nicht; die hohe Durchschnittsrendite kann ein Zufall sein und wiederholt sich live wahrscheinlich nicht.
+- Sharpe Ratios sollte man mit durchschnittlichen Monatsrenditen und monatlichen Standardabweichungen berechnen, nicht mit annualisierten Größen.
+- Wer bei der Sharpe Ratio die zusammengesetzte Jahreswachstumsrate statt der Durchschnittsrendite verwendet, zählt den Effekt der Volatilität doppelt.
 
 ## Risiken und Grenzen
 
@@ -296,3 +331,8 @@ aktualisiert: 2026-11-05
 - Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 191–210 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-011-p191-p210|S. 191–210]]
 
 ## Verwandte Themen
+
+- Weitere Rendite-Risiko-Maße sind unter anderem die Omega Ratio, die Kappa-3-Ratio und die Rachev Ratio.
+- Die Reward-to-Variability Ratio verweist im Glossar auf die Sharpe Ratio.
+- Risikobereinigte Rendite ist die um das eingegangene Risiko bereinigte Profitabilität; Beispiele sind die Sharpe Ratio, die Information Ratio und Alpha.
+- Die Information Ratio ist die Differenz zwischen der Rendite eines Assets oder Portfolios und einer gewählten Benchmark, geteilt durch den Tracking Error.

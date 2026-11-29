@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Szenarioanalyse
@@ -29,6 +29,11 @@ aktualisiert: 2026-10-30
 - Das Ziel der Backtest-Cross-Validation ist nicht historisch genaue Performance, sondern künftige Leistung aus einer Reihe von Out-of-Sample-Szenarien.
 - Die Cross-Validation prüft k alternative Szenarien, von denen nur eines der historischen Folge entspricht.
 - Das CV-Ergebnis zeigt nicht, wie die Strategie in der Vergangenheit gelaufen wäre, sondern wie sie künftig unter verschiedenen Stressszenarien abschneiden kann.
+- Tabelle B.6 vergleicht 60/40- und Parity-Portfolios mit und ohne zwölfmonatiges absolutes Momentum insgesamt und nach Dekaden, 1974 bis 2012. Das Parity-Portfolio mit absolutem Momentum hält durchgehend die höchste Sharpe Ratio und den niedrigsten Drawdown.
+- Bei niedrigem Wachstum und niedriger Inflation können Anleihen das Portfolio tragen. Bei hoher Inflation und hohem Wachstum können Aktien und REITs es tragen.
+- Die Differenz der Monatsrenditen des Parity-Portfolios mit und ohne zwölfmonatiges absolutes Momentum zeigt 2008 bis 2009 etwas höhere Volatilität. Die Trendlinie der durchschnittlichen Renditedifferenz blieb über die Zeit konstant.
+- Von 1900 bis 2012 lag die Wahrscheinlichkeit einer negativen Realrendite des 60/40 bei 35 Prozent für ein Jahr, 20 Prozent für fünf Jahre und 10 Prozent für zehn Jahre, bei einem realen Maximum Drawdown von 66 Prozent.
+- Abbildung B.13 zerlegt den Maximum Drawdown in Fenster von 1, 3, 6 und 12 Monaten. Abbildung B.14 zeigt ihn im rollierenden Fünfjahresfenster von 1979 bis 2012. Abbildung B.18 zeigt die Quartilsspannen der rollierenden Zwölfmonatsrenditen, 1975 bis 2012.
 
 ## Funktionsweise
 

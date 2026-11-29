@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Inflation
@@ -35,6 +35,18 @@ aktualisiert: 2026-11-05
 - Bleibt die Inflation unter Kontrolle, liegen die Zinsen wahrscheinlich niedriger als historisch, und die Collateral-Rendite von Rohstoff-Futures fällt geringer aus. Die Gesamtrendite kann leicht nur die Hälfte ihres historischen Niveaus erreichen.
 - Die Zinsen sind seit 1980 im Trend gefallen, weil die Inflation gefallen ist. Bleibt die Inflation unter Kontrolle, können die Zinsen niedriger gedeckelt sein als historisch.
 - Die Collateral-Rendite des GSCI ist die Rendite der dreimonatigen US-Treasury-Bill, und seit 1970 hat dieser Baustein 55 Prozent der Gesamtrendite gestellt.
+- Siegel schrieb 2014, über lange Zeiträume hätten Aktienrenditen nicht nur alle anderen Finanzanlagen übertroffen, sondern seien bei Berücksichtigung der Inflation deutlich sicherer und vorhersehbarer gewesen als Anleiherenditen.
+- Die durchschnittliche annualisierte Realrendite nach Inflation langfristiger US-Staatsanleihen betrug 1900 bis 2013 nur 1,9 Prozent, gegenüber 6,5 Prozent Realrendite der US-Aktien.
+- Anleihen hatten von 1940 bis 1981 negative Realrenditen; Käufer langfristiger Staatsanleihen von 1941 mussten bis 1991 warten, bis sie die Gewinnschwelle erreichten.
+- Über mehr als 200 Jahre betrug die reale Anleiherendite im Schnitt 3,6 Prozent jährlich, die reale Aktienrendite 6,6 Prozent.
+- Der maximale Drawdown langfristiger US-Staatsanleihen in realer Rechnung seit 1900 betrug 68 Prozent, der von US-Aktien 73 Prozent.
+- Für jede Fünfjahresperiode seit 1807 war die schlechteste Aktienperformance, minus 11 Prozent pro Jahr, nur wenig schlechter als die schlechteste Fünfjahresperformance von Bills und Anleihen; über Zehnjahresperioden war die schlechteste Aktienperformance besser als die schlechteste Anleiheperformance.
+- Reale Treasury-Renditen waren über die folgenden 45 Jahre negativ, nachdem die Bewertung ähnlich extrem war wie zum Zeitpunkt des Buches.
+- Ein verbreiteter Grund für Rohstoff-Futures ist der Glaube, sie sicherten gegen Inflation.
+- Auch Aktien auf lange Sicht, Treasury Inflation-Protected Securities und selbst Treasury Bills können gegen Inflation sichern.
+- Von 1900 bis 2012 betrug die Wahrscheinlichkeit, dass das 60/40 eine negative reale Rendite hatte, 35 Prozent in irgendeinem einzelnen Jahr, 20 Prozent über irgendwelche fünf Jahre und 10 Prozent über irgendwelche zehn Jahre. Der reale Maximum Drawdown lag bei 66 Prozent.
+- In einem Umfeld mit niedrigem Wachstum und niedriger Inflation können Anleihen outperformen und das ausbalancierte Portfolio tragen. In einem Umfeld mit hoher Inflation und hohem Wachstum können Aktien und REITs besser abschneiden und das Portfolio tragen.
+- Das Parity-Portfolio ist deshalb bewusst auf Festzins, Aktien und reale Assets verteilt, damit diese Regime sich gegenseitig stützen können. Absolutes Momentum kommt zusätzlich auf dieses Portfolio.
 
 ## Funktionsweise
 
@@ -53,6 +65,9 @@ aktualisiert: 2026-11-05
 
 ## Risiken und Grenzen
 
+- Steigt die Jahresrendite mittelfristiger Anleihen auf den langfristigen Durchschnitt von 6,75 Prozent, könnten sie die Hälfte ihres Werts verlieren, weil Anleihepreise sich gegenläufig zu Zinsänderungen bewegen.
+- Buffett schrieb 2012, Festzinspapiere gehörten zu den gefährlichsten Assets, hätten über das letzte Jahrhundert in vielen Ländern die Kaufkraft zerstört, obwohl Zinsen und Tilgung pünktlich gezahlt wurden, und sollten ein Warnschild tragen.
+- Der letzte Anleihe-Bärenmarkt dauerte von 1946 bis 1981 und gipfelte in Renditen mittelfristiger Treasuries von über 15 Prozent.
 
 ## Beispiele
 

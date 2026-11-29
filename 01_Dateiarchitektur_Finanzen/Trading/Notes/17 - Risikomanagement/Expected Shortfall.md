@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Expected Shortfall
@@ -33,6 +33,9 @@ aktualisiert: 2026-11-05
 - Für eine Logrendite mit bedingter Verteilung N(0, σ zum Quadrat von t) ist der Expected Shortfall ESq = [f(VaRq) / p] mal σt.
 - Bei p = 0,05 ist VaR0,95 ungefähr 1,645 und f(VaRq) / p = 2,0627, also beträgt ES0,95 = 2,0627 σt.
 - Bei p = 0,01 beträgt ES0,99 = 2,6652 σt.
+- Conditional Value at Risk, auch Expected Shortfall, nutzt die tatsächliche Renditeverteilung, um den erwarteten Verlust eines Portfolios für den Fall zu bestimmen, dass ein Verlust eintritt.
+- Expected Shortfall ist schwer zu berechnen, und die Ergebnisse sind nicht intuitiv eingängig.
+- Der Autor kann mit den CVaR-Werten wenig anfangen und bevorzugt ein Boxplot, das auf einem Vergleichschart Medianrenditen, Interquartilsabstände und erwartete Extremwerte zeigt.
 
 ## Funktionsweise
 

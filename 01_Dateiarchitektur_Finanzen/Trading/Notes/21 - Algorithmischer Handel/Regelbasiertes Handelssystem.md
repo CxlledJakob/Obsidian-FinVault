@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Regelbasiertes Handelssystem
@@ -200,6 +200,16 @@ aktualisiert: 2026-11-05
 - Leli und Filskov (1981) erkannten mit einer einfachen Regel auf Standardtests 83 Prozent neuer Fälle. Unerfahrene lagen bei 63 Prozent, erfahrene bei 58 Prozent, mit Modellausgabe bei 68 und 75 Prozent. Die Verbesserung hing davon ab, wie stark das Modell genutzt wurde.
 - Das Modell ist eine Decke der Leistung und kein Boden, auf den geschickte Nutzer qualitativ aufsetzen. Montier fragt, ob Fondsmanager aus der Liste eines Quant-Modells, etwa zur Little-Book-Strategie, nur die Titel herauspicken, die sie mögen, so wie die Psychologen die Goldberg-Regel nur selektiv als Eingabe nutzten.
 - Über die Hälfte der US-Bundesstaaten nutzt ein quantitatives Modell bei Bewährungsentscheidungen für Verurteilte.
+- Quantitative Forschung wandelte Momentum von einem diskretionären in einen regelbasierten Ansatz und mindert damit Verhaltensverzerrung und emotionale Fehlentscheidungen.
+- Levy prägte relative strength für den systematischen quantitativen Stil; die Verwechslung mit diskretionärem Momentum besteht bis heute, und Levys Begriff beschreibt das regelbasierte Vorgehen genauer.
+- Cowles und Jones lieferten 1937 die erste wirklich wissenschaftliche veröffentlichte Momentum-Studie, per Hand für 1920 bis 1935; Levy lieferte 1967 die erste computerbasierte Studie, zunächst über fünf Jahre und 625 NYSE-Aktien.
+- Bernhardt und Gartley waren frühe Pioniere quantitativer, regelbasierter Momentum-Strategien; Gartley führte 1935 trendfolgende gleitende Durchschnitte ein.
+- DWA führte 2007 das erste öffentlich verfügbare systematische Momentum-Programm ein.
+- Für die meisten Anleger ist ein disziplinierter, regelbasierter Ansatz vorzuziehen, wie ihn dieses Buch vorstellt.
+- Privatanleger reagieren überemotional auf Marktvolatilität, halten hochvolatile Lotterieaktien und unterdiversifizierte Portfolios, sind überkonfident, handeln zu viel und sind informational im Nachteil.
+- Smart Beta ist ein Sammelbegriff für regelbasierte Strategien, die nicht die üblichen Kapitalisierungsgewichte verwenden.
+- Marshall, Cahan und Cahan (2008) fanden über 7.000 quantitative Timing-Regeln auf 15 Rohstoffmärkten von 1984 bis 2005 nach Bootstrap und Data-Snooping-Bereinigung für sich genommen nicht profitabel.
+- Managed Futures nutzen typischerweise Trendfolgemethoden und sind auf der Long- und der Short-Seite der Rohstoff-Futures aktiv.
 
 ## Funktionsweise
 
@@ -241,6 +251,8 @@ aktualisiert: 2026-11-05
 - Die Little-Book-Strategie ist ein quantitatives Screening: zwei Ränge, Kapitalrendite und Earnings Yield, werden addiert, und es werden die 30 bestgereihten Titel gekauft, bei nur jährlichem Rebalancing.
 - Einem quantitativen Modell oder einem Satz Regeln zu folgen nimmt der Aktienanlage viel Aufregung, weil weder Firmen noch die Sell-Side getroffen werden müssen.
 - Keynes wird zitiert: das professionelle Anlagespiel sei unerträglich langweilig und übergenau für jeden, dem der Spieltrieb fehle; wer ihn habe, zahle den entsprechenden Zoll.
+- Absolute Momentum ist hier ein einfacher regelbasierter Ansatz und leicht umzusetzen.
+- Die Regel verlangt nur zu prüfen, ob die Renditen gegenüber Treasury Bills im vorangegangenen Jahr gestiegen oder gefallen sind.
 
 ## Voraussetzungen
 
@@ -281,6 +293,8 @@ aktualisiert: 2026-11-05
 - Dieselbe Kontraktregel ist nicht auf VX übertragbar über die Gleichung für gehandelte Basiswerte, weil VIX nicht gehandelt wird und die vorgeschlagenen Alternativformeln die Mean Reversion der VX-Spreads nicht erklären.
 - Die dargestellte Pairs-Regel kauft eine Aktie 1 und shortet γ Aktien 2, wenn der Spread wt gleich μw minus einer Zielabweichung ist, und löst auf, wenn der Spread μw plus dieser Zielabweichung erreicht, vorausgesetzt das Doppelte der Zielabweichung übersteigt die Kosten η.
 - Eine zweite Regel löst bereits bei wt = μw auf, wenn die Zielabweichung größer als η ist. Bei negativer Zielabweichung werden die Seiten getauscht: eine Aktie 1 short und γ Aktien 2 long. η hängt von Gebühren und Bid-Ask-Spreads ab.
+- Die Regel lautet, die stärksten 10 bis 30 Prozent der Aktien der letzten 6 bis 12 Monate zu kaufen, sie 1 bis 3 Monate zu halten und dann neu zu bewerten und zu rebalancieren.
+- Donchian veröffentlichte ab 1960 ein Trendfolgesystem aus 5- und 20-Tage-Durchschnitten und eine 4-Wochen-Kanalausbruchsmethode; Dennis lehrte den Turtles eine Version davon, Seykota entwickelte das erste großmaßstäbliche kommerzielle computergestützte Handelssystem.
 
 ## Risiken und Grenzen
 
@@ -304,6 +318,7 @@ aktualisiert: 2026-11-05
 - Eine nichtlineare Kombination einfacher Regeln kann informativer sein als die summierte Information ihrer einzelnen Bestandteile.
 - Evidence-based Technical Analysis hat als wichtigste Grenze, dass kontrollierte Experimente nicht möglich sind. Technische Analyse ist zwangsläufig eine Beobachtungswissenschaft, die neues Wissen in der Historie suchen muss.
 - Quant bleibt Randaktivität, weil Anwender glauben, dem Modell etwas hinzufügen zu können, weil das Modell eine bekannte Fehlerrate hat und die eigene unbekannt bleibt, weil 18 von 20 um ihren Platz fürchten, weil ein zwanzigjähriger Prozess kaum verschrottet wird und weil Black-Box-Vorwürfe den Verkauf erschweren.
+- Für das monatliche Rebalancing der Momentum-Portfolios und der Benchmark-Portfolios sind keine Transaktionskosten abgezogen.
 
 ## Beispiele
 
@@ -335,6 +350,11 @@ aktualisiert: 2026-11-05
 - Diese Systeme synthetisieren per induktiver Verallgemeinerung eine komplexe nichtlineare Regel, indem sie aus einer großen Menge historischer Beispiele lernen; jedes Beispiel ist ein Fall mit Indikatorwerten zu einem Datum und dem Wert der vorherzusagenden Ergebnisvariable.
 - Komplexe nichtlineare Regeln ließen sich auf zwei Wegen ableiten: die Regeln in binärer Form als Kandidateneingaben vorlegen oder die von den Regeln verwendeten Indikatoren vorlegen.
 - Für BHP gegen VALE wird die Pairs-Regel mit γ̂ = 0,718, Spreadmittel 1,81 und Zielabweichung 0,045 kalibriert. Die Grenzen sind 1,81 plus und minus 0,045, der Logreturn je abgeschlossenes Geschäft ist 0,09, und die Wahl von 0,045 liegt knapp über dem Standardfehler 0,044 des Spreads.
+- Anfang der 1980er verteilte der Autor über Commodity Pools mit einem eigenen bayesianischen Portfoliooptimierungsmodell Kapital auf Trader wie Paul Tudor Jones, Louis Bacon, Richard Dennis, John W. Henry, Al Weiss, Tom Baldwin und Jim Simons, deren Ergebnisse wegen verschiedener Ansätze und Portfolios weitgehend unkorreliert waren.
+- Nach Dalbar 2014 erzielte der durchschnittliche US-Aktienanleger über 20 Jahre annualisiert 5,02 Prozent, 4,2 Prozentpunkte weniger als die 9,22 Prozent des S&P 500.
+- Im Bullenmarkt der letzten drei Jahre gewann dieser Anleger jährlich 10,87 Prozent und lag damit 5,31 Prozentpunkte hinter den 16,18 Prozent des S&P 500.
+- Der durchschnittliche Rentenanleger erzielte annualisiert nur 0,71 Prozent, 5,03 Prozentpunkte weniger als die 5,74 Prozent des Barclays US Aggregate Bond Index über 20 Jahre.
+- Aktien- und Rentenanleger lagen über 1, 3, 5, 10 und 20 Jahre hinter ihren Märkten, zu einem großen Teil wegen schlechten Timings aus emotionalen Reaktionen: sie verkaufen nach anhaltenden Verlusten und sind draußen, wenn der Markt steigt.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Backtesting
@@ -396,6 +396,17 @@ aktualisiert: 2026-11-05
 - Wenn eine Strategie den Backtest underperformt, soll nach einem fundamentalen Grund gesucht und dieser quantitativ geprüft werden, statt blind weitere Regeln und Indikatoren hinzuzufügen.
 - Der Backtest kommt zu dem Schluss, dass die meisten Bewertungskriterien von der Anpassung an die Sektorpeers profitieren, Preismomentum aber nicht.
 - Über die letzten zehn Jahre arbeitete der nicht adjustierte Ansatz im Allgemeinen besser, über 30 Jahre und in den zehn Jahren vor der Blase der sektorrelative; absolute und risikobereinigte Renditen waren für die meisten Bewertungskennzahlen und in den meisten Regionen höher, mit der Ausnahme Japan, und die Signifikanz verbesserte sich meist.
+- Manche Smart-Beta-Strategien haben nur rund 15 Jahre Backtest-Historie und sind noch unbelegt.
+- Ergebnisse aus nur 15 Jahren Daten fortzuschreiben kann sehr gefährlich sein.
+- Neue Smart-Beta-Indizes allein aus Vergangenheitsdaten zu bauen kann ein vergebliches Unterfangen sein.
+- Bailey et al. (2014) stellen fest, dass hohe Performance nach dem Backtest einer relativ kleinen Zahl alternativer Strategiekonfigurationen leicht erreichbar ist und Anleger leicht dazu gebracht werden, Kapital Strategien zuzuweisen, die mathematisch solide erscheinen.
+- Manche Praktiker nutzen nur rund 15 Jahre Daten, weil dann eine Reihe von ETFs zu handeln begann. Diese Ergebnisse sind verdächtig, weil Finanzdaten viel Rauschen enthalten und die Parameter der Renditeverteilung zeitvariabel und regimeabhängig sind.
+- Relativ kurze Stichproben sind meist nicht repräsentativ für das Ganze und liefern oft keine wiederholbaren Backtest-Ergebnisse. Finanzmärkte sind nicht-ergodisch: Nicht jede Stichprobe ist gleichermaßen repräsentativ.
+- Die auseinanderlaufenden Varianzverhältnis-Muster der 15-Jahres-Intervalle des S&P 500 von 1954 bis 2013 zeigen, dass Backtests auf nur 15 Jahren Daten kaum verlässliche vorausschauende Prognosen geben.
+- Kenneth French sagte laut Fama und French (2007), 78 Jahre Daten in der CRSP-Datenbank reichten womöglich nicht, um Rauschen von den Ergebnissen zu trennen.
+- Worst-Case-Szenarien hängen in besonderem Maße davon ab, wie viele Vergangenheitsdaten verfügbar sind. Viel Datenmaterial zeigt, ob Ergebnisse über eine breite Spanne von Marktbedingungen stabil sind oder nur von wenigen kurzen Outperformance-Phasen abhängen.
+- Nach Kenntnis des Autors gibt es kein anderes Backtesting an Finanzmärkten, das auf so vielen Daten beruht wie absolutes Momentum bis 1903 und relatives Momentum bis 1801.
+- Die Daten werden problematisch zweimal benutzt, einmal zum Optimieren einer Strategie und ihrer Parameter und danach noch einmal, um zu beurteilen, wie gut sie künftige Renditen vorhersagt. Komplexe oder stark optimierte Modelle sind zu bestrafen, und die Leistung ist auf frischen, nicht zur Entwicklung genutzten Daten zu bewerten.
 
 ## Funktionsweise
 
@@ -533,6 +544,7 @@ aktualisiert: 2026-11-05
 - Dieselbe Programmquelle für Backtest und Live speist Historie Tick für Tick oder Bar für Bar ein, beseitigt damit Look-ahead Bias und Übertragungsfehler und ermöglicht theoretisch ein tickbasiertes Hochfrequenz-Backtesting, sofern die Hardware stark genug ist.
 - Die meiste Hochfrequenz-Latenz entsteht durch Marktdaten und Orderbestätigung: 1 bis 10 Millisekunden verlangen Kolokation und einen direkten Feed statt des konsolidierten SIAC-CTS, Interactive Brokers liefert nur alle 250 Millisekunden einen Schnappschuss, und manche Retail-Broker bestätigen Ausführungen erst nach bis zu sechs Sekunden.
 - Die meisten Plattformen führen im Bereich von 1 bis 10 Millisekunden aus, backtesten Hochfrequenzdaten aber schlecht: Monate von Tick-Daten, oft Level 2 und auf vielen Symbolen, überfordern den Speicher, und die meisten Spezialplattformen können Bid, Ask, Last und Größen samt Level 2 nicht prüfen, sodass ein eigenes Programm nötig ist.
+- Ein Kriterium für eine Smart-Beta-Beimischung ist, ob der Ansatz rigoroses Backtesting besteht und Robustheit zeigt, indem er über mehrere Märkte oder verschiedene Zeiträume konsistent ist.
 
 ## Risiken und Grenzen
 
@@ -667,6 +679,7 @@ aktualisiert: 2026-11-05
 - Trotz angenommener konstanter Rollrendite hängt die Regression vom gewählten Tag und vom verfügbaren Kontraktsatz ab, das geschätzte Gamma variiert also langsam.
 - Die Log-Preise von CL gegen die Restlaufzeit liegen für die fünf nächsten Kontrakte nahezu auf einer Geraden. Weiter entfernte Kontrakte tun das oft nicht, dort bricht die Gleichung F(t, T) = S(t) mal exp(γ(t − T)).
 - Die US-Dezile der Little-Book-Strategie steigen nicht so gleichmäßig monoton wie bei Greenblatt. Dessen Bild entsteht am Russell 3000; hier umfasst das Universum nur rund 750 Titel, sodass jeder Titel im gleich gewichteten Portfolio mehr wiegt. Die sehr starke Performance der Dezile 2 und 3 geht auf nur ein paar Titel in einem einzigen Jahr zurück.
+- López de Prado zeigt, dass die übliche Trennung in ein Development-Set und ein Holdout-Set zur Kreuzvalidierung beim Backtesting ungenau bleiben kann. Die Holdout-Methode berücksichtigt die Zahl der Versuche nicht, und Forscher kennen oft schon, was in der zweiten Hälfte der Daten geschieht.
 
 ## Beispiele
 
@@ -712,6 +725,8 @@ aktualisiert: 2026-11-05
 - Dieser Backtest legt nahe, dass Value und Size auf sektoradjustierter Basis am besten funktionieren, Preismomentum dagegen nicht.
 - Über die letzten etwa zehn Jahre arbeitete ein nicht adjustierter Ansatz im Allgemeinen besser, wenn auch nicht immer; die Phase großer Sektorrotationsschwünge durch die TMT-Blase gilt als nicht repräsentativ.
 - Über einen 30-Jahres-Zeitraum und in den zehn Jahren vor Beginn der Blase hat ein sektorrelativer Ansatz einen marktweiten Ansatz im Allgemeinen übertroffen.
+- Dickson, Padmawar und Hammer (2012) von Vanguard berichten, dass der durchschnittliche neue Indexfonds den breiten US-Aktienmarkt in den fünf Jahren vor dem Start um 10,3 Prozent jährlich schlug und in den fünf Jahren danach um 1,0 Prozent zurückblieb.
+- Die Autoren schließen, dass die gebacktestete Performance im Schnitt über das Live-Datum des Index hinaus nicht bestehen bleibt, möglicherweise weil Benchmarks für neue Produkte oft wegen ihrer attraktiven Vergangenheit gewählt werden.
 
 ## Unterschiedliche Quellenpositionen
 

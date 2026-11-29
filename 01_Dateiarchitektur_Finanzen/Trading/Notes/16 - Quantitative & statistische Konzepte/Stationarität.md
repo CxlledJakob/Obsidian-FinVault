@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Stationarität
@@ -238,6 +238,14 @@ aktualisiert: 2026-11-05
 - Beim GE-GARCH faktorisiert das AR-Polynom (1 − 1,765B + 0,775B²) als (1 − 0,945B)(1 − 0,820B); beide charakteristischen Wurzeln sind reell und vom Betrag kleiner als 1, deshalb ist die unbedingte Varianz von rt endlich.
 - Die Parameter αij erfüllen Regularitätsbedingungen, sodass die unbedingte Varianz von at existiert; im Gibbs-Lauf für das Markov-Switching-GARCH-M wird zusätzlich αi1 + αi2 < 1 erzwungen.
 - Der Persistenzparameter αi1 + αi2 von Zustand 1 erreicht bei den GE-Monatsrenditen häufig die Grenze 1,0, der von Zustand 2 nicht.
+- Genaue Zeitreihen-Bootstraps und Simulationsergebnisse hängen von Ergodizität und Stationarität der Daten ab.
+- Finanzmärkte sind nichtstationär und nicht-ergodisch, mit möglichen Preissprüngen und nicht-endlichen Varianzen. Bootstrap-Simulationen können deshalb eigene Probleme haben.
+- Ergodizität ist die Eigenschaft, dass jede Folge oder jede Stichprobe der Daten gleichermaßen repräsentativ für das Ganze ist. Finanzmärkte sind eindeutig nicht-ergodisch.
+- Manche Aktienmarktregime wiederholen sich nie, andere wiederholen sich mit deutlich anderen Eigenschaften. Die Parameter der Renditeverteilung sind zeitvariabel und regimeabhängig.
+- Relativ kurze Datenstichproben, etwa 15 Jahre, sind meist nicht repräsentativ für das Ganze und geben oft keine wiederholbaren Backtests.
+- Volatilität und Korrelation sind von Natur aus instabil und nichtstationär. Wer Portfoliogewichte darauf stützt, führt zusätzliches Schätzrisiko und mögliche Instabilität des Portfolios ein.
+- Finanzmärkte können eine nichtstationäre Varianz haben, neben autokorrelierten und voneinander abhängigen Renditeverteilungen.
+- Data-Snooping-basierte Portfoliokonstrukte beruhen auf nichtstationären und schätzfehleranfälligen Korrelationen und Kovarianzen.
 
 ## Funktionsweise
 

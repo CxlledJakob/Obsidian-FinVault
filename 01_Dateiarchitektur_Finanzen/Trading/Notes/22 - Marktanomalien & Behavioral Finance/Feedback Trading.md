@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Feedback Trading
@@ -42,6 +42,11 @@ aktualisiert: 2026-11-05
 - Aus Sicht der technischen Analyse sind durch positives Feedback entstandene Trends eine Kaskade immer unempfindlicherer Trendfolge-Signale: Eine Anfangsbewegung löst das empfindlichste Signal aus, etwa ein sehr kurzfristiges Crossover gleitender Durchschnitte, das die Preise weit genug schiebt, um ein weniger empfindliches, etwa mittelfristiges, auszulösen, und so weiter.
 - Eine starke Implikation positiver Rückkopplung ist, dass eine moderate Bewegung außergewöhnlich unwahrscheinlich ist. Preise bewegen sich entweder kaum oder sehr scharf. Positives Feedback-Trading hat Kursrückgänge durch die Geschichte verschärft.
 - Dynamisches Hedging und VaR tragen exotische Namen, verstärken aber in dieser Darstellung schlicht die Markttrends. In einem schon fragilen, von Überkonfidenz, Kurzsichtigkeit und Momentum zusammengehaltenen Markt ist eine weitere Quelle positiven Feedbacks besonders gefährlich.
+- George Soros nutzte eine Variante von Momentum, die er positives Feedback Reflexivity nannte, und häufte in den 1960ern und 1970ern mit Konglomeraten und REITs große Gewinne an.
+- Nach Soros erzeugt Kaufen weiteres Kaufen in einem sich selbst verstärkenden Prozess.
+- Positives Feedback-Trading aus Verhaltensfaktoren ist eine der zentralen Eigenschaften von Momentum.
+- Kandasamy und Koautoren zeigten 2014, dass Anleger bei steigender Marktvolatilität einen anhaltenden Anstieg des Stresshormons Cortisol erleben und risikoaverser werden; solche Verschiebungen können feedback-bezogenes Verhalten und Verkäufe in Herden nahe Markttiefs mit erklären.
+- Mehrere Theorien erklären, warum Anleger Positive-Feedback-Strategien folgen, die in Herdenverhalten münden.
 
 ## Funktionsweise
 
@@ -59,6 +64,11 @@ aktualisiert: 2026-11-05
 - Beim Informationserwerb besteht eine positive Rückkopplung: Je mehr Aufmerksamkeit eine Variable erhält, desto wertvoller wird neue Information über sie, und die Fokussierung verstärkt sich weiter.
 - Fallen die Preise, können Anleger das als Verkauf der anderen und als Angriff auf die Blase lesen und sich anschließen, sodass ein sich selbst erfüllender Abschwung entsteht.
 - Scheitert ein solcher Angriff, wird die Blase nach Abreu und Brunnermeier vorübergehend gestärkt.
+- DeLong und Koautoren entwickelten 1990 das erste formale Verhaltensmodell für Momentum-Gewinne: Trader mit Positive-Feedback-Strategien kaufen, wenn Preise steigen, und verkaufen, wenn sie fallen, und erzeugen damit Preisüberreaktion und anschließende Momentum-Gewinne.
+- Gârleanu und Pedersen identifizierten 2007 Risikosteuerung anhand vergangener Preise, etwa Stop-Loss-Orders, die in Abwärtstrends verkaufen und in Aufwärtstrends kaufen und die Trends damit bestätigen und verstärken.
+- Barberis, Shleifer und Vishny schlugen 1998 vor, Anleger unterreagierten zuerst aus Konservatismus und überreagierten längerfristig aus Repräsentativität: jüngste Kursstärke wird als Vorbote günstiger Wirtschaftsbedingungen gelesen.
+- Daniel, Hirshleifer und Subrahmanyam schlugen 1998 ein Feedback-Modell aus Überkonfidenz und verzerrter Self-Attribution vor: überkonfidentes Kaufen treibt Preise, Überreaktion auf bestätigende Nachrichten verstärkt die Trends und hält positives Momentum.
+- Hong und Stein unterschieden 1999 News Watcher, deren graduelle Nachrichtendiffusion kurzfristig unterreagiert und später umgekehrt wird, und Momentum-Trader, die aufspringen, um von der weiteren Diffusion zu profitieren; auf Unterreaktion folgt verzögerte Überreaktion.
 
 ## Voraussetzungen
 
@@ -80,6 +90,7 @@ aktualisiert: 2026-11-05
 - LTCM nutzte VaR als Risikokontrolle, und die Bond-Arbitrage-Desks der Banken mit denselben Trades ebenfalls. Als die Modelle Gefahr signalisierten, lief die beschriebene Rückkopplung und endete in einem Notverkauf epischen Ausmaßes.
 - Die Abwicklung des Dollar-Yen-Carry in der Woche ab dem 5. Oktober 1998, in der der Dollar 15 Prozent gegen den Yen verlor, wird als positives Feedback eines überfüllten Trades gedeutet, nicht als allgemeine Dollar-Schwäche: Dollar/D-Mark fiel dieselbe Woche um weniger als 2 Prozent.
 - Portfolio Insurance, dynamisches Hedging und informelle Stop-Losses spielten 1987 eine große Rolle im Crash, nach Shiller 1987 und 1989.
+- Richard Donchian hielt Preisbewegungen in Aktien und Rohstoffen oft für zu optimistisch oder zu pessimistisch, weil sie die Emotionen der Händler spiegeln, und glaubte, Trendfolger könnten von dieser Überdehnung der Preise profitieren.
 
 ## Unterschiedliche Quellenpositionen
 

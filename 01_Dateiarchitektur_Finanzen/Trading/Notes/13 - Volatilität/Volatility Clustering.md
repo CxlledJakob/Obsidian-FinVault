@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Volatility Clustering
@@ -64,6 +64,9 @@ aktualisiert: 2026-11-05
 - Die Posterior-Mittel von ht des univariaten SV-Modells und die angepassten GARCH(1,1)-Volatilitäten des S&P 500 zeigen ein ähnliches Muster.
 - Der Koeffizient α1 mit Posteriormittel 0,837 und der GARCH-Koeffizient 0,837 von ht−1 quantifizieren diese Persistenz der Monatsvolatilität.
 - Der zusätzliche Gipfel des bivariaten GARCH um 1993 beim S&P 500 erscheint im SV-Modell nicht.
+- Mandelbrot argumentierte, dass selbst ohne Autokorrelation der Preise ihre Volatilität über die Zeit korreliert: große Kursausschläge clustern, und eine überdurchschnittliche Bewegung wird wahrscheinlich, auch wenn die Richtung unbekannt bleibt.
+- Weil diese Annahme und die Normalverteilung falsch sind, unterschätzen Modelle wie das CAPM das Marktrisiko und das Kapital, das Finanzinstitute halten sollten.
+- Shiller zeigte 1981, dass Aktien historisch volatiler waren, als spätere Dividendenänderungen bei strikt rationalen Investoren rechtfertigen.
 
 ## Funktionsweise
 

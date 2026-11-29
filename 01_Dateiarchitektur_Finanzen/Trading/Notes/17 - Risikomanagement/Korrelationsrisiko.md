@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Korrelationsrisiko
@@ -32,6 +32,22 @@ aktualisiert: 2026-11-05
 - Das erschwert den Ausstieg aus den Positionen. Fonds von Hedgefonds scheitern am Diversifikationsnutzen und sind zugleich eine Kostenfalle.
 - Dedicated Shorts sollten negativ zu Long-Beta korrelieren; ihre Einbeziehung senkt die mediane Korrelation von 0,65 auf 0,56.
 - Mitte der 1990er Jahre lag die mediane Korrelation noch bei etwa 10 Prozent. Der Anstieg auf 65 Prozent ist der Höchststand der Reihe.
+- Korrelationen steigen gerade im Marktstress scharf, wenn der Diversifikationsnutzen am meisten gebraucht wird.
+- Der Anstieg der 12-Monats-Korrelation zwischen S&P 500 und MSCI EAFE von 0,42 im Zeitraum 1971 bis 1999 auf seither 0,83 hat den Diversifikationswert von US- und Auslandsaktien vermindert.
+- Die Korrelation zwischen Schwellen- und entwickelten Märkten liegt seit drei Jahren stetig über 0,90, nachdem sie in den 1990er Jahren unter 0,30 lag.
+- Aggregation von Schwellenländern verstärkt neben dem Ansteckungsrisiko auch das Liquiditätsrisiko.
+- In der russischen Schuldenkrise erlitten Schwellenmärkte bis Singapur große Kapitalabflüsse und extreme Preisvolatilität.
+- Der Rückgang der Rollrendite und der Anstieg der Renditekorrelation machen den Mean-Variance-Diversifikationsnutzen einer passiven Rohstoff-Futures-Allokation unbedeutend.
+- Im Crash 1929 und 2008 lag die Korrelation von Aktien und Rohstoffen über 80 Prozent.
+- Vierzehn von 18 Hedgefonds-Strategien hatten 2008 gleichzeitig ihren schlimmsten Drawdown, und die Korrelation der Hedgefonds zum S&P 500 ist auf über 0,80 gestiegen.
+- Unter Marktstress laufen die Asset-Korrelationen zusammen, sodass dauerhafte Diversifikation nicht die gewünschte Risikosenkung liefern muss.
+- Die monatliche Korrelation von US- und Nicht-US-Aktien steigt von minus 0,17 bei überdurchschnittlichen Renditen auf 0,76 bei unterdurchschnittlichen Renditen, jeweils eine Standardabweichung vom Schnitt.
+- Dual Momentum soll das Exposure gegenüber diesen zusammenlaufenden Marktkorrelationen verringern, indem die Allokation sich dem Regime anpasst.
+- Volatilität und Korrelation sind von Natur aus instabil und nichtstationär. Ihre Verwendung in der invers-volatilen Risk-Parity-Gewichtung erzeugt zusätzliches Schätzrisiko und mögliche Instabilität des Portfolios.
+- Das einfache 60/40 behält mit einer Korrelation von 0,92 zum S&P 500 den größten Teil des Aktienmarktrisikos, obwohl 40 Prozent in Anleihen liegen.
+- Als die Asset-Korrelationen niedriger und die Welt weniger vernetzt war, senkte Diversifikation allein das Abwärtsrisiko besser. Heute kann das Market Timing des absoluten Momentums wertvoller sein.
+- Absolutes Momentum hebt die durchschnittliche Korrelation von acht Assets nicht an, von 0,22 auf 0,21, und fügt in dieser Stichprobe damit kein zusätzliches Korrelationsniveau hinzu.
+- Das Parity-Portfolio mit zwölfmonatigem absolutem Momentum korreliert maßvoll und nahezu gleich stark mit Aktien und mit Anleihen, statt einseitig am Aktienmarkt zu hängen.
 
 ## Funktionsweise
 
@@ -51,6 +67,7 @@ aktualisiert: 2026-11-05
 - Werden Volatilität und Korrelationen gemessen, während der gemeinsame Trade aufgebaut wird, sind sie fast sicher zu niedrig. Die Gleichförmigkeit erhöht damit nicht nur die Ansteckung, sondern drückt auch die Risikomaße.
 - Die gemischten Halbekorrelationen 1970 bis 2004 sind deutlich negativ, etwa minus 0,62 für USA/Deutschland, minus 0,59 für USA/Japan, minus 0,38 für USA/Großbritannien, minus 0,61 für Deutschland/Großbritannien, minus 0,48 für Deutschland/Japan und minus 0,49 für Großbritannien/Japan.
 - Die Aufwärts-Halbekorrelation ist eine Näherung für das Klima gemeinsam steigender Märkte. Für die Abwicklung des Reflation-Trades ist die Abwärtsumgebung der passendere Maßstab, und dort sind die Korrelationen höher.
+- Der Diversifikationswert von Hedgefonds hat abgenommen.
 
 ## Beispiele
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Lead-Lag-Beziehung
@@ -46,6 +46,8 @@ aktualisiert: 2026-11-05
 - Im VARMA messen die Elemente (i, j) von Φv und Θv für v größer als 0 die lineare Abhängigkeit von rit von rj,t minus v und von aj,t minus v. Sind alle diese Elemente null, hängt rit nicht von gelagten rjt ab. Die Umkehrung gilt nicht: Nichtnull-Koeffizienten können stehen, obwohl rit von keinem gelagten rjt abhängt.
 - Notwendig und hinreichend für eine unidirektionale dynamische Beziehung von r1t nach r2t ist, dass φ22(B) θ12(B) minus φ12(B) θ22(B) gleich 0 ist, aber φ11(B) θ21(B) minus φ21(B) θ11(B) ungleich 0. Die Bedingung θ12(B) gleich φ12(B) gleich 0 ist dafür hinreichend, aber nicht notwendig.
 - Die Orthogonalisierung der Impulsantwort hängt von der Komponentenreihenfolge ab, weil der erste Schock nicht transformiert wird. Die Deutung der Impulsantwort ist deshalb an die Innovationsreihe bt gebunden.
+- Die USA führen die Weltaktienmärkte, nach Rapach, Strauss und Zhou (2013).
+- Deshalb wird der S&P 500 benutzt, um den Trend aller Aktienindizes zu bestimmen, auch wenn absolutes Momentum auf den ACWI angewendet wird.
 
 ## Funktionsweise
 

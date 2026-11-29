@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Low-Volatility-Anomalie
@@ -31,6 +31,14 @@ aktualisiert: 2026-11-05
 - In Europa hat niedriges Beta von 1986 bis 2006 im Schnitt hohes Beta geschlagen.
 - Clarke et al. (2006): ein Minimum-Varianz-Portfolio erzeugte höhere Renditen bei niedrigerem Risiko als der Marktindex.
 - Fundamentalindizes lieferten 1984 bis 2004 im Schnitt 278 Basispunkte p.a. mehr Rendite als kapitalisierungsgewichtete MSCI-Indizes und hatten im Schnitt 53 Basispunkte weniger Volatilität.
+- Low-Volatility- und Minimum-Variance-Portfolios leiden unter sehr hohen Umschlagskosten.
+- Hsu, Kaleshik und Li (2012) finden mit Daten von 1967 bis 2000 einen jährlichen Umschlag von 49,2 Prozent für Minimum Variance, gegen 6,7 Prozent beim S&P-500-Indexing, 14 Prozent bei Fundamentalindexierung und 22,9 Prozent bei Equal Weight.
+- Low Volatility und Minimum Variance können hohen Tracking Error haben, also eine große Abweichung der Strategierendite von der Benchmarkrendite.
+- Low-Volatility- und Low-Beta-Strategien zeigen in akademischen Tests Potenzial, doch Umschlag und Tracking Error können einen großen Teil des Vorteils beseitigen.
+- Der S&P 500 Low Volatility Index hält die 100 niedrigstvolatilen S&P-500-Aktien der vorangegangenen 12 Monate und kann dadurch enorme Sektorkonzentrationen und große Tracking Errors erzeugen.
+- Derzeit liegen 62 Prozent in drei Sektoren und 76 Prozent in vier, und zeitweise lagen über zwei Drittel in nur zwei Sektoren.
+- Low-Volatility-Portfolios wurden beliebt, weil ihre vergangene Performance gegenüber den breiten Indizes einigermaßen günstig war, vor allem wegen niedrigerer Volatilität in Abwärtsmärkten.
+- Absolutes Momentum kann mehr Abwärtsschutz bieten als Low-Volatility-Portfolios und mehr Aufwärtspotenzial bewahren, ohne deren Tracking Error, Sektorkonzentration und hohen Umschlag.
 
 ## Funktionsweise
 

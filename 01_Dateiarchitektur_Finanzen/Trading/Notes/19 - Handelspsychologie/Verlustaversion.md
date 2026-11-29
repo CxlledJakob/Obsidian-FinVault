@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Verlustaversion
@@ -18,6 +18,8 @@ aktualisiert: 2026-11-05
 
 ## Kurzdefinition
 
+- Asymmetrische Verlustaversion heißt, große Risiken einzugehen, um einen Verlust zu vermeiden, und zugleich risikoavers zu sein, wenn Gewinne möglich sind; das Glossar verweist dazu auf den Dispositionseffekt.
+- Verlustaversion ist die Neigung, Verluste lieber zu vermeiden, als Gewinne zu erzielen; das Glossar verweist dazu auf Risikoaversion.
 
 ## Kernaussagen
 
@@ -76,6 +78,16 @@ aktualisiert: 2026-11-05
 - Die kritische Gewinnschwelle dieses Dollar-Cost-Averaging für den S&P 500 liegt bei 1008.
 - Myopische Anleger prüfen ihre Performance häufig. Je häufiger sie prüfen, desto wahrscheinlicher treffen sie auf einen Verlust, und dieses Verhalten wird beinahe selbsterfüllend.
 - Ehrlichkeit gegenüber den Endanlegern heißt, das Risiko eines Verlusts auf kurze Sicht als sehr hoch zu benennen.
+- Die Prospect Theory von Kahneman und Tversky 1979, das meistzitierte Papier der Econometrica, zeigte, dass Menschen Gewinne anders bewerten als Verluste, und stellte nutzenmaximierendes Verhalten infrage; Kahneman erhielt 2002 den Nobelpreis und 2013 die Presidential Medal of Freedom.
+- Dass Anleger auf Verluste empfindlicher reagieren als auf Gewinne, wurde als Loss Aversion bekannt und erklärt, warum Entscheidungen von rationalen abweichen.
+- Bernartzi und Thaler argumentierten 1995 in Myopic Loss Aversion and the Equity Premium Puzzle, Anleger hielten nicht mehr Aktien relativ zu Anleihen, weil sie zu stark auf kurzfristige Performance und Volatilität statt auf langfristige Ziele schauten; diese Verlustaversion senkt Aktienbestände und Aktienkurse und erhöht die Aktienrisikoprämie.
+- Nur etwa die Hälfte der US-Haushalte hält Aktien, einschließlich der Altersvorsorge.
+- Shefrin und Statman führten den Dispositionseffekt auch auf Regret Aversion zurück, die Sorge, das Falsche zu tun.
+- Wegen myopischer Verlustaversion und zu starkem Fokus auf die kurzfristige Schwankung der Rendite halten Anleger mehr Anleihen, als sie sollten, wenn das Ziel die Maximierung des langfristigen Vermögens ist.
+- Diese Abneigung gegen Aktien hat zu einer höheren Aktienrisikoprämie geführt.
+- Mit Dual Momentum lässt sich stärker in Aktien bleiben, besonders in US-Aktien, und diese Prämie erfassen. Festverzinsliche werden vor allem dann genutzt, wenn Aktien schwach sind und Anleihen am meisten Sinn ergeben.
+- Die Prospect Theory erklärt Abweichungen von rationalen Entscheidungen über die Wahrnehmung erwarteter Ergebnisse: Gewinne werden anders bewertet als Verluste, und Entscheidungen stützen sich lieber auf wahrgenommene Gewinne als auf wahrgenommene Verluste.
+- Risikoaversion ist die Abneigung, eine unsichere Auszahlung einer sichereren mit niedrigerer Auszahlung vorzuziehen, und misst die zusätzliche Belohnung, die ein Anleger für mehr Risiko verlangt.
 
 ## Funktionsweise
 
@@ -99,6 +111,8 @@ aktualisiert: 2026-11-05
 - Die furchtgeschädigten Spieler investierten in 83,7 Prozent der Runden, die Normalen in 62,7 Prozent und die Patientenkontrollen in 60,7 Prozent.
 - Nach einem Verlust investierten die Furchtgeschädigten in 85,2 Prozent der Folgerunden, die Normalen nur in 46,9 Prozent. Der Schmerz, selbst 1 Dollar zu verlieren, ließ sie nach einem Verlust in mehr als der Hälfte der Fälle nicht wieder investieren.
 - Normale und Patientenkontrollen wichen nach einem Verlust und auch nach einem Gewinn eher vom Risiko zurück. Die Reaktion hängt mit dem X-System zusammen, dem schnellen und groben Entscheidungswerkzeug des Gehirns. Verlustaversion scheint damit fest verdrahtet.
+- Von 1900 bis 2013 betrug die Risikoprämie von US-Aktien über den risikofreien Satz im Schnitt 6,5 Prozent annualisiert, von Nicht-US-Aktien 4,5 Prozent.
+- Wer stärker auf das große Bild und weniger auf kurzfristige Volatilität schaut, kann länger im Markt bleiben und diese hohe Aktienrisikoprämie erfassen; absolutes und Dual Momentum können das unterstützen.
 
 ## Unterschiedliche Quellenpositionen
 

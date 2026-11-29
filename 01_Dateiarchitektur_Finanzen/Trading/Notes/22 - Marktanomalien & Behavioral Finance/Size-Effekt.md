@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Size-Effekt
@@ -49,6 +49,21 @@ aktualisiert: 2026-11-05
 - Baker und Wurgler (2006), Rendite der nächsten zwölf Monate: Bei hohem Sentiment bringen große Aktien, Dezil 10, 11,8 Prozent und kleine, Dezil 1, 8,8 Prozent, Differenz 3,0. Bei niedrigem Sentiment bringen große 11,0 Prozent und kleine 28,4 Prozent, Differenz −17,4.
 - Dasgupta et al. (2006): Die konträre Strategie, die am stärksten institutionell verkauften Aktien zu halten und die am stärksten gekauften zu meiden, funktioniert bei Large Caps und bei Small Caps.
 - 2006 brachte Long Large Cap und Short Small Cap 2 Prozent. Small Cap gehört neben niedriger Qualität zu den größten Konsenswetten.
+- Künftige Renditen von Small-Cap-Aktien erschienen höher, als ihre Betas im Ein-Faktor-CAPM vorhersagten, neben niedrigem KGV und niedrigem Book-to-Market; das führte 1992 dazu, dass Fama und French Size und Value als Faktoren ergänzten.
+- Schwert fand 1993, dass die Size-Anomalie nach ihrer Entdeckung verschwand, sich umkehrte oder abschwächte, während Momentum anhielt.
+- Chow et al. (2011) führen die scheinbare Outperformance alternativer Beta-Strategien gegenüber kapitalisierungsgewichteten Indizes auf das Exposure zu Value- und Small-Cap-Faktoren zurück.
+- Shumway und Warther (1997) schließen, die Small-Cap-Anomalie sei wahrscheinlich durch einen Fehler entstanden, wie fehlende Daten delisteter Aktien behandelt wurden, und das waren überwiegend Small Caps.
+- Was vom Größeneffekt noch bestehen mag, wird von hoch illiquiden, schwer handelbaren Microcaps getragen, was darauf deutet, dass die Small-Size-Prämie tatsächlich eine Entschädigung für Liquiditätsrisiko ist.
+- Small-Size-Aktien sind liquider als früher, weil viele Fonds auf den Small-Cap-Zug aufgesprungen sind.
+- Dimensional Fund Advisors widmete 1981 seinen ersten Aktienfonds den Small Caps, kurz nachdem Rolf Banz in seiner Dissertation an der Universität Chicago eine Small-Cap-Prämie von 1936 bis 1975 identifiziert hatte.
+- Die stärkere Beteiligung kann erklären, warum die Small-Size-Prämie seit den frühen 1980er Jahren statistisch insignifikant geworden ist.
+- Von Dezember 1978 bis 2013 erzielte der Russell 2000 annualisiert 12,1 Prozent, fast identisch mit den 12,0 Prozent des Russell 1000 und des S&P 500.
+- Small Caps lagen von Juli 1990 bis 2013 in Europa und Asien hinter ihren Large-Cap-Pendants zurück.
+- Small Caps sind oft unstete Performer und lagen über Jahrzehnte hinter Large Caps zurück, so in den 1950er und den 1980er Jahren.
+- Israel und Moskowitz (2013) finden mit 86 Jahren US-Aktiendaten von Juli 1926 bis Dezember 2011 keine Evidenz für eine signifikante Small-Size-Prämie, weder über die ganze Stichprobe noch über einen der vier 20-Jahres-Teilzeiträume.
+- Kleine Größe bietet außer in illiquiden Microcaps keine abnormalen risikobereinigten Gewinne mehr, und die meisten Anleger, besonders Institutionelle, meiden Microcaps, weil sie teurer und schwerer zu handeln sind.
+- Small Caps können ein Large-Cap-Portfolio etwas diversifizieren, fügen aber erhebliche Volatilität und keine abnormalen Renditen hinzu.
+- Die durchschnittliche Marktkapitalisierung des S&P 500 Equal Weight liegt bei rund 16 Milliarden Dollar gegen etwa 58 Milliarden beim S&P 500, und sein Chance-Risiko-Profil 1990 bis 2012 liegt zwischen Mid Cap und Small Cap, mit einer zum Risiko passenden Rendite.
 
 ## Funktionsweise
 
@@ -58,6 +73,7 @@ aktualisiert: 2026-11-05
 
 ## Anwendung im Trading
 
+- AQR und DWA bieten getrennte Momentum-Fonds für US-Small-Caps; DWA wählt dort 200 statt 100 Aktien nach Relative Strength.
 
 ## Regeln und Kriterien
 

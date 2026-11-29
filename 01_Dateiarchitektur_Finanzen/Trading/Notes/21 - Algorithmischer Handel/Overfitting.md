@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Overfitting
@@ -27,6 +27,8 @@ aktualisiert: 2026-11-05
 - Eine Handelsregel ist überangepasst, wenn die erwartete Out-of-Sample-Sharpe-Ratio der in-sample besten Regel unter dem Median der alternativen Regeln liegt.
 - Überanpassung bezeichnet hier eine Regel, die nicht nur die gültigen Muster der Stichprobendaten ausdrückt, sondern auch deren zufällige Effekte oder das Rauschen.
 - Überangepasste Regeln generalisieren schlecht: ihre Leistung außerhalb der Stichprobe ist typischerweise schwach im Vergleich zu ihrer Leistung in der Stichprobe, und das ist ein Beispiel für Data-Mining-Bias.
+- Overfitting-Bias liegt vor, wenn ein statistisches Modell übermäßig komplex ist und Zufallsfehler oder Rauschen stärker beschreibt als den zugrunde liegenden Zusammenhang; kennzeichnend ist eine schwache Prognoseleistung.
+- Curve Fitting ist zufällige Musterbildung in historischen Daten, die künftig unwahrscheinlich wiederkehrt, und verweist auf den Overfitting-Bias.
 
 ## Kernaussagen
 
@@ -136,6 +138,12 @@ aktualisiert: 2026-11-05
 - Geht die Bandbreite h des Nadaraya-Watson-Schätzers mit Epanechnikov-Kern gegen null, reproduziert der Glätter die beobachteten Punkte. Geht h gegen unendlich, entsteht die überglättete Kurve des Stichprobenmittels.
 - Ist h sehr klein, konzentrieren sich die Gewichte auf wenige Nachbarn jedes x_t. Ist h sehr groß, verteilen sie sich über eine weite Nachbarschaft. Die Wahl von h ist damit das zentrale Bandbreitenproblem der Kernregression.
 - Handelssysteme sollten einfach sein, um Curve Fitting an den Entwicklungsdatensatz zu vermeiden. Mit wenigen Parametern ist die Strategie weniger auf den Datensatz zugeschnitten und eher über mehrere Symbole und Zeitebenen robust.
+- Stark optimierte Methoden sind oft komplex, fragil und fehleranfällig. Zusätzliche Komplexität kann ein Modell zu starr machen, weil es perfekt auf die Vorhersage der Vergangenheit geformt wird und dann die Zukunft schlecht prognostiziert.
+- López de Prado (2013): Weil Finanzdaten Gedächtnis verschiedener Art aufweisen, führt Overfitting nicht nur zu Rauschen, sondern oft zu systematischen Out-of-Sample-Verlusten durch Mean Reversion. Je besser die Backtest-Ergebnisse, desto schlechter die folgenden Echtzeit-Ergebnisse.
+- Werden die Daten zweimal benutzt, einmal zum Optimieren der Strategie und ihrer Parameter und dann noch einmal zum Beurteilen der Prognose, sind komplexe oder stark optimierte Modelle zu bestrafen und auf frischen, nicht zur Entwicklung genutzten Daten zu bewerten.
+- Standardverfahren gegen Overfitting, etwa Development-Set und Holdout-Set, können beim Backtesting ungenau bleiben, weil die Holdout-Methode die Zahl der Versuche nicht berücksichtigt und Forscher die zweite Datenhälfte oft schon kennen.
+- Die In- und Out-of-Sample-Ergebnisse und die Einfachheit von GEM minimieren Data-Mining- und Overfitting-Bias. Beim Momentum gibt es nur einen Parameter. Die meisten Modelle tragen das Risiko von Overfitting und Überspezifikation.
+- Studien vergangener CAPE-Niveaus können die Daten überangepasst haben. Das normale Gewinnniveau kann sich über die Zeit geändert haben.
 
 ## Funktionsweise
 
@@ -273,3 +281,6 @@ aktualisiert: 2026-11-05
 - Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 191–210 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-011-p191-p210|S. 191–210]]
 
 ## Verwandte Themen
+
+- Overspecification verweist im Glossar auf den Overfitting-Bias.
+- Rauschen sind unvorhersagbare und nicht wiederholbare Muster aus Willkür und Unsicherheit, im Gegensatz zu Information, und wird oft mit Information verwechselt.

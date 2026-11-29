@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Faktor-Exposure
@@ -78,6 +78,29 @@ aktualisiert: 2026-11-05
 - Die Fondsgruppen werden auf Markt, SMB (small minus big), HML (hohes Buch-zu-Preis-Verhältnis minus niedriges) und UMD (up minus down) regressiert.
 - Diversifizierte Stockpicker laden mit SMB −0,18, HML 1,33 und UMD 0,05, also auf Large-Cap-Value. Konzentrierte Stockpicker laden mit SMB 1,67, HML −0,23 und UMD 0,15, also auf Small Caps mit leichtem, statistisch nicht bedeutsamem Growth-Bias.
 - Sektorwetten laden mit SMB 0,92, HML 0,14 und UMD 0,12. Closet Indexer laden mit SMB 0,17, HML 0,02 und UMD 0,07 und sind damit im Wesentlichen Momentum, im Einklang mit kapitalisierungsgewichteten Indizes.
+- Chow et al. (2011) führen jede scheinbare Outperformance alternativer Beta-Strategien gegenüber kapitalisierungsbasierten Indizes auf das Exposure zu Value- und Small-Cap-Faktoren zurück.
+- Fundamentalindexierung ist nach Amenc, Goltz und Le Sourd (2009) sowie Perold (2007) eine aktive Strategie mit Value-Neigung und der Kapitalisierungsgewichtung nicht zwingend überlegen.
+- Research Affiliates räumt ein, dass die Value-Prämie einen großen Teil der Performance seiner Indizes erklärt.
+- Blitz und de Groot (2004) finden für Rohstoffe wenig oder keine Rolle in einem Aktien-Anleihe-Portfolio, lassen aber einen Fall für die Risikofaktoren Momentum, Carry und Low Volatility der Rohstoffmärkte zu.
+- Sauter sagt, Smart Beta füge kein Alpha hinzu, sondern liefere Faktor-Exposures auf teurere Art.
+- Equal Weight verschiebt Dollar in kleinere Titel: die durchschnittliche Marktkapitalisierung fällt von etwa 58 Milliarden Dollar im S&P 500 auf rund 16 Milliarden Dollar im Equal-Weight-Index.
+- Fama und French (2014) legen in A Five-Factor Asset Pricing Model dar, dass die Kombination aus Profitabilität, Gewinn geteilt durch Buchwert, und Investmentintensität, jährliches Wachstum der gesamten Aktiva, Value als Risikofaktor ersetzen kann.
+- Manche Strategien, etwa Dividend Appreciation, Insider Sentiment, Spin-offs, Rückkäufe und High Quality, können mehr bieten als nur Faktorneigungen und Sektorkonzentration.
+- Smart Beta ist teurer als passive Strategien und billiger als aktive, weil weniger tägliche Entscheidungen anfallen.
+- Die GEM-Renditen werden mit den in Kapitel 3 beschriebenen multiplen Regressions-Faktormodellen gegen die Fama-French-Carhart-Faktoren Markt, Size, Value und Momentum aus der Datenbibliothek von Kenneth French regressiert, 1974 bis 2013.
+- Weil GEM rund 30 Prozent der Zeit in Anleihen liegt, ergänzt ein Fünf-Faktoren-Modell die Überschussrendite des Barclays Aggregate Bond Index als weiteren Faktor.
+- Zusätzlich wird ein einfaches Drei-Faktoren-Modell nur mit Aktienmarkt, Anleihemarkt und Momentum gezeigt.
+- Unter allen drei Faktormodellen liefert GEM ökonomisch und statistisch signifikante risikobereinigte Überschussrenditen, also Alpha.
+- Weil GEM long only ist, sind die Koeffizienten auf die Aktien- und die Anleihemarktfaktoren naturgemäß hoch signifikant.
+- GEM hat außerdem eine hoch signifikante Ladung auf Aktienmomentum. Relative-Strength-Momentum spielt damit eine wesentliche Rolle für die starke Performance von GEM.
+- Tabelle B.9 regressiert das 12-Monats-Absolute-Momentum-Parity-Portfolio 1974–2012 mit dem Einfaktor-CAPM, dem Drei-Faktor-Fama/French aus Markt, Size und Value nach der Kenneth-French-Website, einem Vier-Faktor-Modell mit zusätzlichem relativem Momentum und einem Sechs-Faktor-Modell, das zusätzlich die Überschussrendite des Barclays Capital U.S. Aggregate Bond und des S&P GSCI enthält.
+- Das long-only Parity-Portfolio mit 12-Monats-Absolute-Momentum liefert in allen vier Modellen substanzielle und signifikante Alphas.
+- Weil das Parity-Portfolio long only ist, sind die Ladungen auf die Aktien-, Anleihe- und GSCI-Marktfaktoren hochsignifikant.
+- Absolute Momentum fängt etwas signifikantes querschnittliches Momentum-Beta ein.
+- Die Betas betragen 1,08 für Momentum, 1,27 für Value und 1,26 für Size.
+- Die Residualvolatilitäten betragen 7,60 für Momentum, 11,05 für Value und 11,30 für Size.
+- Die jährlichen Information Ratios betragen 0,73 für Momentum, 0,26 für Value und 0,19 für Size.
+- Morningstar fand das Alpha von PRF negativ, sobald ein Multifaktormodell mit Size, Value, Momentum und Quality verwendet wird.
 
 ## Funktionsweise
 
@@ -91,6 +114,9 @@ aktualisiert: 2026-11-05
 - Beim BARRA-Ansatz von Bar Rosenberg sind die beobachteten Fundamentals die zeitkonstanten Betas, und die Faktorrealisationen ft werden zu jedem Zeitpunkt per Regression geschätzt und verändern sich über die Zeit. Bei Fama und French (1992) ist die Faktorrealisation die Rendite eines Hedgeportfolios auf dem beobachteten Fundamental, und die Betas werden danach per Zeitreihenregression geschätzt.
 - Im BARRA-Modell der mittelwertbereinigten Überschussrenditen ist ft bei gegebenem β mit gewichteten kleinsten Quadraten schätzbar, Gewichte sind die Standardfehler der spezifischen Faktoren, und m muss kleiner als k sein. Praktisch wird zweistufig geschätzt: erst gewöhnliche kleinste Quadrate, dann verallgemeinerte kleinste Quadrate mit der aus den gepoolten Residuen geschätzten Diagonalmatrix. Die Kovarianz der Überschussrenditen ist β Σ̂f β′ + D̂g.
 - Im Einfaktor-BARRA-Fall ist die geschätzte Faktorrealisation die Rendite des Portfolios ω, das ein Halb ω′ D ω minimiert unter der Nebenbedingung ω′β = 1. Die Lösung ist ω′ = (β′ D hoch −1 β) hoch −1 β′ D hoch −1. Summieren sich die Gewichte zu eins, heißt ω Factor-Mimicking-Portfolio. Bei mehreren Faktoren wird die Idee je Faktor angewendet.
+- Harry Markowitz definierte 1952 effiziente Portfolios als jene mit der höchsten erwarteten Rendite bei gegebenem Risiko, der Volatilität, oder dem niedrigsten Risiko bei gegebener erwarteter Rendite, und nannte die Methode Mean-Variance-Optimization.
+- Vor MVO gab es keinen quantitativen Weg, erwartete Rendite, Volatilität und Korrelation gleichzeitig für optimale Portfoliokombinationen zu nutzen.
+- Ein Portfolio aus 1.000 Assets würde 550.000 Kovarianzen verlangen; Anfang bis Mitte der 1960er entstand deshalb das CAPM als vereinfachte Alternative, eine lineare Regression der Überschussrendite auf die Markt-Überschussrendite.
 
 ## Voraussetzungen
 
@@ -103,6 +129,12 @@ aktualisiert: 2026-11-05
 
 ## Risiken und Grenzen
 
+- MVO-Ergebnisse sind instabil, wenn die Kovarianzmatrix schlecht konditioniert ist, was sehr ähnliche Assets verursachen, und hochsensitiv gegenüber den Inputs, weil MVO deren Schätzfehler maximiert; kleine Inputunterschiede erzeugen große Outputunterschiede und Error-Maximizing-Portfolios.
+- Nutzer passen Inputs an, schränken sie ein oder schrumpfen sie mit Vorinformation; Renditeinputs sind besonders unzuverlässig, manche ignorieren sie und nehmen ein Minimum-Varianz-Portfolio.
+- DeMiguel, Garlappi und Uppal zeigten 2009, dass Gewinne aus optimaler Diversifikation durch Schätzfehler mehr als aufgezehrt wurden; MVO erzeugt extreme, über die Zeit stark schwankende Gewichte und performt out of sample schlecht, Gleichgewichtung ist praktisch meist überlegen.
+- Harvey, Liu und Zhu schlossen 2014 nach einer Signifikanzdeflation für Data-Mining, viele entdeckte Faktoren seien wahrscheinlich falsche Entdeckungen und die meisten behaupteten Befunde der Finanzökonomik wahrscheinlich falsch.
+- Mindestens 82 Faktoren wurden in führenden Journals veröffentlicht; Data-Snooping entsteht, wenn man sich auf anomale Daten konzentriert.
+- Fama und French nannten CAPM 2004 empirically vacuous; das Scheitern in empirischen Tests macht die meisten Anwendungen ungültig.
 
 ## Beispiele
 
@@ -112,9 +144,19 @@ aktualisiert: 2026-11-05
 - Chen, Roll und Ross (1986) verwenden unerwartete Änderungen makroökonomischer Variablen, also Residuen nach Entfernen der dynamischen Abhängigkeit, einfach über ein VAR. Im Beispiel sind die Faktoren die Residuen eines per BIC gewählten VAR(3) auf dem CPI-Wachstum und dem Wachstum der Zivilbeschäftigung ab 16 Jahren, eingesetzt von 1990 bis 2003. Alle 13 Überschussrenditen hängen negativ an der CPI-Überraschung, die R² sind niedrig, und die Modellkorrelationsmatrix liegt nahe an der Einheitsmatrix.
 - Fama und French nennen drei Fundamentals, die hohe Anteile der Variabilität der Überschussrenditen erklären: die Marktüberschussrendite, SMB als kleine minus große Aktien bei Sortierung nach Marktkapital, und HML als Value minus Growth, wobei Value ein hohes Verhältnis von Buchkapital zu Marktkapital hat.
 - Der Faktorbegriff unterscheidet sich zwischen den Modellen. Weil das Modell linear ist, lassen sich Fundamentals zu einem neuen Merkmal zusammenziehen und das Ergebnis als Einfaktormodell bezeichnen; die Faktorzahl ist dann mit Vorsicht zu lesen. In statistischen Faktormodellen ist die Faktorzahl klarer bestimmt.
+- Der PowerShares FTSE RAFI US 1000 (PRF) auf die 1.000 größten fundamental gereihten Firmen und der iShares Russell Mid-Cap Value (IWS) liefen seit dem PRF-Start Ende 2005 sehr ähnlich, IWS leicht vorn.
+- IWS hat eine jährliche Kostenquote von 0,25 Prozent, PRF von 0,39 Prozent.
+- Andere passiv verwaltete ETFs mit Faktorneigung kosten nur 0,07 bis 0,12 Prozent im Jahr.
+- Anleger in PRF zahlen eine zusätzliche Gebühr für einen Index, der einem traditionellen Mid-Cap-Value-Index sehr ähnlich ist.
+- PDP, das PowerShares DWA Momentum Portfolio, nutzt relative Stärke auf Einzelaktien, und Morningstar nennt als Benchmark den Russell Midcap Growth Index.
+- IWP, der iShares Russell Mid-Cap Growth, kostet 0,25 Prozent im Jahr bei 25 Prozent Umschlag, PDP kostet 0,67 Prozent bei 66 Prozent Umschlag.
 
 ## Unterschiedliche Quellenpositionen
 
+- Mandelbrot bestritt die zwei Hauptannahmen, Preise folgten einer Normal- oder Lognormalverteilung und seien voneinander unabhängig: die Verteilung habe instabile Varianz und dickere Ränder, von ihm Cauchy genannt, auch stable Paretian, Pareto-Levy oder Levy-Mandelbrot, sodass katastrophale Einbrüche häufiger sind als unter der Normalverteilung.
+- Selbst ohne Autokorrelation der Preise ist ihre Volatilität über die Zeit korreliert, große Ausschläge clustern; CAPM und verwandte Modelle unterschätzen deshalb Marktrisiko und das Kapital, das Institute halten sollten.
+- Trotz der Probleme nutzen Forscher weiter lineare Drei- und Vier-Faktor-Modelle als groben Leitfaden für Stärke und Signifikanz; sie sollen in Kapitel 8 die Momentum-Ergebnisse mitbestätigen.
+- Fama und French ergänzten 1992 Value und Size, Carhart 1997 querschnittliches Momentum als vierten Faktor.
 
 ## Eigene Erkenntnisse
 

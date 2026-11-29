@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Aktien-Anleihen-Korrelation
@@ -40,6 +40,10 @@ aktualisiert: 2026-11-05
 - Reale Anleihen schlugen reale Aktien auf Sicht von zehn Jahren in rund 18 Prozent der Fälle.
 - Hunt und Hoisington (2003): Die beste 20-Jahres-Periode von Anleihen gegenüber Aktien war 1874 bis 1894 mit knapp 1 Prozent pro Jahr Outperformance. Die beste 10-Jahres-Periode war 1928 bis 1938 mit 5,5 Prozent pro Jahr. In beiden Fällen lag die Anleiherendite am Start unter der aktuellen Zehnjahresrendite.
 - Liegt der Markt im obersten Quartil des einfachen Trailing-KGV, beträgt das varianzminimale Aktiengewicht nur 30 Prozent. Im untersten Bewertungsquartil steigt es auf 55 Prozent.
+- Aktien und Anleihen waren seit 1973 fast 70 Prozent der Zeit positiv korreliert, teilen einige gemeinsame Risikofaktoren und laufen nur unter bestimmten Bedingungen entgegengesetzt.
+- Die Fünfjahres-Rollkorrelation zwischen dem Ibbotson Long-Term U.S. Government Bond Index und dem S&P 500 ist seit 1931 mehr als die Hälfte der Zeit größer als null.
+- In der Finanzkrise 2007 bis 2008 hielten sich Anleihen relativ zu Aktien vergleichsweise gut; das war nicht immer so.
+- Anleger nutzen Anleihen typischerweise, um Aktienportfolios zu diversifizieren und die Portfoliovolatilität zu senken, und halten genug niedrigvolatile Assets, um periodische Aktieneinbrüche zu überstehen.
 
 ## Funktionsweise
 
@@ -55,6 +59,8 @@ aktualisiert: 2026-11-05
 
 ## Risiken und Grenzen
 
+- Korrelationen steigen in Phasen von Marktstress scharf, gerade wenn Diversifikation am meisten gebraucht wird.
+- Seit 1900 betrug der maximale reale Drawdown langfristiger US-Staatsanleihen 68 Prozent, der von US-Aktien 73 Prozent; Anleihen können weniger stabil sein als Aktien und ebenso verwundbar für extreme Verluste.
 
 ## Beispiele
 

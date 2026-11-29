@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Bärenmarkt
@@ -56,6 +56,17 @@ aktualisiert: 2026-11-05
 - In den dismal years 1964 bis 1982, so Albert Edwards, brachte Buy-and-hold kaum 1 Prozent pro Jahr reale Gesamtrendite. Das taktische Allokationsmodell lieferte 4,5 Prozent real pro Jahr bei deutlich geringerer Volatilität als der Aktienmarkt.
 - Eine strategische, bewertungsabhängige Allokation soll die schlimmsten Exzesse der Blasenjahre vermeiden, hebt aber die kurzen Schwünge innerhalb des säkularen Bärenmarkts nicht auf.
 - Bei einem Trailing-KGV von 30 bleibt der US-Markt im obersten Quartil. Selbst eine Ankündigungsrallye aus einer unkonventionellen Fed-Politik, Plan B, wäre vom aktuellen Niveau voraussichtlich eine letzte Verkaufsgelegenheit für noch stark übergewichtete Aktien.
+- Wenn Aktienrenditen eine Standardabweichung unter dem Schnitt liegen, typisch für Bärenmärkte, steigt die monatliche Korrelation zwischen US- und Nicht-US-Aktien auf 0,76.
+- Zusammenlaufende Korrelationen unter Stress bedeuten, dass eine dauerhafte Diversifikation nicht die Risikosenkung liefern muss, die Anleger wollen.
+- Anleger halten typischerweise dauerhaft Anleihen, weil sie Aktien zu Beginn von Bärenmärkten nicht verlassen können.
+- Absolutes Momentum umgeht schwere Drawdowns der Bärenmärkte, so 2000 und 2008, und ist besonders hilfreich in 2000 bis 2002 und 2007 bis 2008.
+- Der Barclays US Aggregate Bond Index hat sich seit 1976 in jedem Aktienbärenmarkt gut gehalten.
+- Anleihen sollen nur dann voll zum Portfoliogewinn beitragen, wenn Aktienbärenmärkte laufen, und in Aufwärtsmärkten die langfristige Rendite möglichst wenig bremsen.
+- GEM war 1974, 2001 und 2008 viel stärker als der ACWI, als dieser drei schwere Bärenmärkte erlitt, und kann Aktienanlegern, die GEM nicht als Kern halten, als stabilisierendes und diversifizierendes Asset dienen.
+- Verluste aus Bärenmärkten nicht aufholen zu müssen, trug stark zu den außergewöhnlichen Renditen von GEM bei.
+- GEM war schwächer als der ACWI, wenn der Markt aus tief überverkauften Bärenlagen scharf zurücksprang, so Anfang 1975, Ende 2002 und Anfang 2009.
+- Das niedrige Risikoprofil von GEM macht emotional begründete Ausstiege weniger wahrscheinlich, gerade wenn andere Aktienanleger an die Seitenlinie drängen.
+- Ein großer Teil der Outperformance von GEM liegt in Bärenmarkt-Umfeldern.
 
 ## Funktionsweise
 

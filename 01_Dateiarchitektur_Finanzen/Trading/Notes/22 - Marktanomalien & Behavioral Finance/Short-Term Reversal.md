@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-11-29
 ---
 
 # Short-Term Reversal
@@ -33,6 +33,10 @@ aktualisiert: 2026-11-01
 - Gegentrend-Strategien, die Aktien kaufen, welche über die jüngere Vergangenheit sehr schwach waren, identifizieren Papiere mit einer systematischen Neigung, über die nahe Frist zu steigen. In einem effizienten Markt ist das die Bezahlung für das Stellen von Liquidität und kein kostenloses Muster.
 - Jacobs und Levy isolierten mit multipler Regression den reinen Return-Reversal-Effekt und fanden ihn als einen der stärksten und beständigsten Prädiktoren der relativen Aktienperformance.
 - Aktien, die über den vergangenen Monat schwach waren, neigen über den folgenden Monat zu positiver relativer Performance.
+- Bei Einzelaktien lässt man oft die jüngste Woche oder den jüngsten Monat aus, um den Zwischenmomentum-Effekt vom kurzfristigen Reversal oder Contrarian-Effekt auf der Einwochen- oder Einmonatsfrist zu trennen.
+- Der kurzfristige Reversal- oder Contrarian-Effekt auf der Wochen- oder Monatsfrist wird mit Liquiditäts- oder Mikrostrukturfragen in Verbindung gebracht.
+- Breite Aktienindizes sind diesen Liquiditäts- und Mikrostrukturfragen weniger ausgesetzt, deshalb wird bei ihnen kein Monat ausgelassen.
+- Indizes sind außerdem weniger verrauscht als Einzelaktien, und ihre Transaktionskosten sind viel niedriger.
 
 ## Funktionsweise
 

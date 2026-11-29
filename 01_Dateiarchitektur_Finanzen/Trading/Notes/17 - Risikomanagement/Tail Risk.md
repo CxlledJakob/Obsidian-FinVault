@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Tail Risk
@@ -19,6 +19,8 @@ aktualisiert: 2026-11-05
 ## Kurzdefinition
 
 - Mit Extremen einer Renditereihe sind die großen positiven oder großen negativen Renditen gemeint.
+- Tail Risk ist das Risiko, sich um mehr als drei Standardabweichungen vom aktuellen Preis zu entfernen.
+- Fat-tailed heißt, dass die Wahrscheinlichkeit einer extremen Bewegung größer ist als unter einer Normalverteilung, und verweist auf Leptokurtosis.
 
 ## Kernaussagen
 
@@ -62,6 +64,25 @@ aktualisiert: 2026-11-05
 - Bei kleiner Schwanzwahrscheinlichkeit zeigt sich der schwere Schwanz: Student-t und Extremwertverteilung liefern dann einen höheren VaR als die Normalannahme.
 - Der Effekt extremer Werte, also schwerer Ränder, auf den VaR ist stärker, wenn die verwendete Tail-Wahrscheinlichkeit klein ist.
 - Im inhomogenen Poisson-Modell der IBM-Logrenditen hat der Formparameter einen negativen Jahrestrend; die Logrenditen entfernen sich damit im Zeitverlauf von der Normalität. Lage- und Skalenparameter der Intensität steigen über die Zeit.
+- Finanzmarktrenditen sind gewöhnlich nicht normalverteilt, während Aufwärts- und Abwärtsvolatilität nur bei Normalverteilungen ungefähr gleich sind.
+- Aktienrenditen sind oft negativ schief, mit einem asymmetrischen linken Tail zu negativeren Werten, und dieses Tail-Risiko kann größere Verluste als erwartet erzeugen.
+- Positive Schiefe ist vorzuziehen, weil Überraschungen dann zugunsten des Anlegers wirken sollten.
+- Die akademische Forschung ignoriert Tail-Risiko oft.
+- Linkes Tail-Risiko, also negative Schiefe, ist für Praktiker unerwünscht, weil es große Kapitalabschmelzungen, emotionalen Stress und unzeitige Abzüge verursachen kann.
+- Conditional Value at Risk, der Expected Shortfall, bestimmt aus der tatsächlichen Verteilung den erwarteten Verlust, gegeben dass ein Verlust eintritt, ist aber schwer zu rechnen und wenig intuitiv.
+- Der Autor bevorzugt Boxplots mit Median, Interquartilsabstand und erwarteten Extremwerten.
+- Ein einfacher Tail-Risiko-Indikator ist der maximale Drawdown, hier der maximale kumulative Peak-to-Valley-Rücksetzer auf Monatsendbasis.
+- Der maximale Drawdown steigt mit der Länge der Historie und erfasst nur ein einzelnes Ereignis.
+- Fat-Tail-Risiko gehört zu den Risikoarten eines gehebelten Portfolios, neben Illiquidität, Gegenpartei, Basis und konvergierender Korrelation.
+- Negative Schiefe ist ein Indikator für linkes Tail Risk.
+- Die Schiefe über die gesamte Datenperiode beträgt −1,05 für den ACWI, −0,93 für Absolute Momentum, −0,54 für relatives Momentum und −0,61 für GEM.
+- Eine Lognormalverteilung hat dickere Ränder als eine Normalverteilung und bildet den dicken linken Rand der Aktienkurse besser ab.
+- Trendfolgemethoden können negative Schiefe und das zugehörige linke Tail Risk verringern (Rulle 2004).
+- Absolute Momentum kann negative Schiefe verringern oder beseitigen.
+- Absolute Momentum kann eine attraktive Alternative zu teurem Tail-Risk-Hedging sein.
+- Ein Anstieg der Nominalzinsen auf historisch normale 6 Prozent könnte lange Anleihen um 50 Prozent im Kurs fallen lassen und gilt als großes künftiges Risiko von Risk-Parity-Programmen mit deutlich über 50 Prozent Festzins.
+- Leptokurtosis bedeutet ein spitzes Mittel mit dicken Rändern und eine hohe Wahrscheinlichkeit extremer Ereignisse.
+- Kurtosis beschreibt die Flachheit einer Verteilung und die Dicke der Ränder; höhere Kurtosis bedeutet eine größere Wahrscheinlichkeit extremer Renditen.
 
 ## Funktionsweise
 

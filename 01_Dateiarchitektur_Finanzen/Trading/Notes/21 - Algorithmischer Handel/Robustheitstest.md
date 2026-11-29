@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Robustheitstest
@@ -37,6 +37,9 @@ aktualisiert: 2026-11-05
 - Ähnliche Renditen in Europa seit 1995, Value-Rückkäufe mit 5 % p.a. Überschuss und Growth-Emittenten mit 5 % p.a. Underperformance, stützen den US-Befund von Bali, Demirtas und Hovakimian und sprechen gegen einen reinen statistischen Zufall der europäischen Horizontverlängerung.
 - Eine einfache Strategie mit wenigen Parametern ist eher über mehrere Symbole und mehrere Zeitebenen robust.
 - Ein fest eingebauter Stop-Loss zerstört nach Ehlers' Erfahrung die Robustheit einer Strategie; nur als Schutz vor extrem großen Verlusten eingesetzt, bleibt die Robustheit der Kernstrategie erhalten.
+- Als Robustheitshinweis war GEM über die Daten konsistent und hatte in jeder der vier Dekaden deutlich höhere Sharpe Ratios und niedrigere maximale Drawdowns als der ACWI.
+- Als Robustheitsprüfung zeigt Tabelle 8.5 GEM mit Lookbacks von 3 bis 12 Monaten, und alle Varianten sind dem ACWI bei Sharpe Ratio und maximalem Drawdown überlegen.
+- Die Ergebnisse bleiben nahezu identisch, wenn statt des S&P 500 ein breiterer US-Index wie der Russell 3000 oder der MSCI US Broad Market Index verwendet wird.
 
 ## Funktionsweise
 

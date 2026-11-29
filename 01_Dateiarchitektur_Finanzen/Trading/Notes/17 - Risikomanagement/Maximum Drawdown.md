@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Maximum Drawdown
@@ -19,6 +19,10 @@ aktualisiert: 2026-11-05
 ## Kurzdefinition
 
 - Ein Drawdown ist der maximale Verlust zwischen zwei aufeinanderfolgenden Höchstständen.
+- Weil Monatsrenditen verwendet werden, ist der maximale Drawdown hier der maximale kumulative Peak-to-Valley-Rücksetzer auf Monatsendbasis.
+- Der Maximum Drawdown ist hier die größte Erosion des Kapitals von einem Hoch zu einem folgenden Tief, gerechnet auf Monatsendbasis.
+- Ein Drawdown ist die Differenz zwischen der höchsten Bewertung eines Portfolios und seiner niedrigsten nachfolgenden Bewertung, also der prozentuale Kursrückgang nach einem neuen Hoch.
+- Der Maximum Drawdown ist der größte einzelne Rückgang vom Hoch zum Tief im Wert eines Assets oder Portfolios über seine gesamte Historie.
 
 ## Kernaussagen
 
@@ -54,6 +58,43 @@ aktualisiert: 2026-11-05
 - Die historischen Strategierenditen erfassen diese Korrelationen und eine realistische Lebensdauer statt einer Million Jahre, enthalten aber zu wenig Daten für den Worst Case; ein Kompromisshebel liegt dazwischen.
 - Bei CPPI ist der Drawdown des Gesamtkontos konstruktionsbedingt auf minus D begrenzt. In einer Simulation mit D gleich 0,5 bleibt er unter 0,5, während der Hebel f mal D ohne Stop-Loss einen Drawdown von 0,9 erreicht.
 - Der aus der Simulation gesetzte Höchsthebel verhindert nur, dass der simulierte Drawdown das erlaubte Maximum überschreitet, nicht der künftige.
+- Gesucht ist die Anlage mit der höchsten Risikoprämie bei minimalem Tail Risk oder Drawdown.
+- Portfolio Insurance verstärkte am 19. Oktober 1987 den Verkaufsdruck, verwandelte die Korrektur in Panik und erlitt im anschließenden Rebound große Whipsaw-Verluste.
+- Der größte Nachteil von Alphas aus Faktorpreismodellen ist, dass sie das Abwärtsrisiko, also den Drawdown, ignorieren.
+- Der maximale Drawdown hängt von der Länge der Performance-Historie ab und steigt unter sonst gleichen Bedingungen mit der Länge der Historie.
+- Er ist am nützlichsten, wenn Strategien mit gleich langer Historie und mit reichlich historischen Daten verglichen werden.
+- Der maximale Drawdown ist nur ein einzelnes Ereignis; Zahl und Ausmaß der übrigen Drawdowns können ebenfalls wichtig sein.
+- Der Autor betrachtet Drawdowns auf verschiedene Arten, zu verschiedenen Zeiten und unter verschiedenen Bedingungen, um Tiefe, Zahl und Dauer besser zu erfassen.
+- Der maximale Drawdown ist ein einfacher, intuitiver Indikator des Tail-Risikos, mit dem sich Strategien mit zu viel linkem Tail-Risiko meiden lassen.
+- Zwölfmonatiges absolutes Momentum senkt den maximalen Drawdown des S&P 500 von über 50 Prozent auf unter 30 Prozent.
+- Auf den ACWI senkt absolutes Momentum den maximalen Drawdown um mehr als 60 Prozent.
+- Relatives Momentum auf den ACWI senkt den maximalen Drawdown nur mäßig, bei leichter Zunahme der Volatilität und 556 Basispunkten höherer Jahresrendite.
+- GEM hat 1974 bis 2013 einen maximalen Drawdown von 22,7 Prozent, fast zwei Drittel weniger als der ACWI.
+- In jeder der vier Dekaden lag der maximale Drawdown von GEM unter dem des ACWI.
+- Alle Lookback-Varianten von GEM von 3 bis 12 Monaten sind dem ACWI beim maximalen Drawdown überlegen.
+- Absolutes Momentum umgeht die schweren Drawdowns von 2000 und 2008.
+- Absolutes Momentum in GEM schneidet in den Quartalsrenditen 1974 bis 2013 einen großen Teil des Drawdowns ab, der im ACWI erscheint, während die meisten positiven ACWI-Renditen durchgereicht werden.
+- Zwölfmonatiges absolutes Momentum auf dem Russell 1000 senkt von 1980 bis 2013 den Maximum Drawdown gegenüber dem AQR Momentum Index und dem Russell 1000 stark.
+- Sharpe Ratio und Maximum Drawdown des AQR Momentum Index und des Russell 1000 sind über diese 33 Jahre vergleichbar. Nach 0,7 Prozent zusätzlichen Transaktionskosten pro Jahr wäre der AQR-Index risikobereinigt im Nachteil.
+- Die 50/50-Kombination aus Momentum und Value hat gegenüber den Einzelfaktoren kaum oder keinen Vorteil beim Maximum Drawdown und bleibt hinter absolutem Momentum plus Russell 1000 zurück.
+- Worst-Case-Szenarien hängen in besonderem Maße davon ab, wie viele Vergangenheitsdaten verfügbar sind.
+- Global Balanced Momentum hat gegenüber dem traditionellen 60/40 aus S&P 500 und US-Aggregate-Bonds, 1974 bis 2013, nur den halben Maximum Drawdown und erreicht das ohne mehr als 30 Prozent dauerhafte Anleihequote.
+- Ein typisches 60/40 hatte schwere und lange Drawdowns, darunter minus 66 Prozent und minus 55 Prozent.
+- In der Sektorrotation 1993 bis 2013 bietet absolutes Momentum einen wesentlich niedrigeren Drawdown als relatives Momentum, bei zugleich höherer Rendite.
+- Jedes geprüfte Asset hat von 1974 bis 2012 mit zwölfmonatigem absolutem Momentum einen niedrigeren Maximum Drawdown als ohne dieses Overlay, über 38 Jahre.
+- Absolutes Momentum senkt das Abwärtsrisiko des Long-only-Investierens, indem es den Regimewechsel erkennt. Relatives Momentum steigert die Rendite, leistet diese Drawdown-Senkung aber nicht in derselben Weise.
+- Jedes geprüfte Asset hat von 1974 bis 2012 mit zwölfmonatigem absolutem Momentum einen niedrigeren maximalen Monats-Drawdown. Abbildung B.4 zeigt diese Drawdowns.
+- Beim 60/40 mit zwölfmonatigem absolutem Momentum sinkt der Maximum Drawdown um mehr als 70 Prozent. Die Rendite bleibt die des normalen MSCI-US-Index, die Volatilität ist nur halb so hoch.
+- MSCI US mit absolutem Momentum senkt den Drawdown stärker als das einfache 60/40 und hat zugleich höhere Renditen.
+- Der reale Maximum Drawdown des traditionellen 60/40 von 1900 bis 2012 betrug 66 Prozent.
+- Das Parity-Portfolio mit absolutem Momentum hat über den gesamten Zeitraum und in jeder Dekade den niedrigsten Drawdown unter den verglichenen 60/40- und Parity-Varianten.
+- Abbildung B.13 zeigt die maximalen Drawdowns über 1, 3, 6 und 12 Monate, Abbildung B.14 den rollierenden Maximum Drawdown im Fünfjahresfenster von 1979 bis 2012, jeweils für MSCI US und die 60/40-Portfolios mit und ohne absolutes Momentum.
+- 12-Monats-Absolute-Momentum senkt den Drawdown des Parity-Portfolios stark, ebenso wie bei Einzelassets und beim 60/40-Portfolio.
+- Das Parity-Portfolio mit Absolute Momentum umging durch Anpassung an den Regimewechsel die großen Aktienmarkteinbrüche seit Datenbeginn 1974.
+- Das Parity-Portfolio mit Absolute Momentum hat die Aktienmarktverluste gegenüber dem S&P 500 gekappt, gezeigt an den Quartalsrenditen 1974–2012.
+- Absolute Momentum kann den erwarteten Drawdown von Kernportfolios senken.
+- 12-Monats-Absolute-Momentum kann den Einsatz riskanterer Assets oder von Hebel tragfähiger machen, indem es den erwarteten Drawdown kappt.
+- Nimmt man den MSCI World ex-U.S. statt des ACWI ex-U.S. und lässt damit Schwellenländer weg, beträgt der maximale Drawdown −22,72, bei einer durchschnittlichen Jahresrendite von 17,0, einer Standardabweichung von 12,54 und einer Sharpe Ratio von 0,84.
 
 ## Funktionsweise
 
@@ -88,6 +129,8 @@ aktualisiert: 2026-11-05
 - CPPI und Stop-Loss verhindern einen Drawdown über das Overnight-Gap oder bei ausgesetztem Handel nicht.
 - Für Mean Reversion soll der Stop-Loss größer sein als der maximale Intraday-Drawdown des Backtests.
 - Bei endlicher Stichprobe unterliegen der maximale Drawdown und die Durchschnittsrendite dem Zufall; die Strategie kann in einer kleinen Stichprobe nur Glück gehabt haben.
+- Relative Strength Momentum kann die Rendite steigern, senkt Volatilität und Maximum Drawdown aber kaum; diese Risiken können gegenüber vergleichbaren Buy-and-Hold-Portfolios sogar steigen.
+- Absolutes Momentum kann im Gegensatz dazu das extreme Abwärtsrisiko des Long-only-Investierens senken.
 
 ## Beispiele
 
@@ -104,6 +147,13 @@ aktualisiert: 2026-11-05
 - Bei CPPI mit erlaubtem Drawdown minus 0,5 bleibt der Betrag unter 0,5; die Alternative ohne Stop-Loss erreicht 0,9 selbst mit halbem Optimalhebel.
 - Die Peak-to-Trough-Darstellung des S&P 500 wird als Beleg für die Schwere dieses Bärenmarkts angeführt.
 - Bevor von Bewertungsstütze die Rede sein kann, sind mindestens 30 Prozent weitere Kursrückgänge wahrscheinlich nötig.
+- 1987 wich der Aktienmarkt an einem einzigen Tag um über 20 Prozent nach unten von fairen Werten ab und strapazierte damit die Grenzen der Rationalität.
+- Seit 1900 betrug der maximale Drawdown langfristiger US-Staatsanleihen in realer Rechnung 68 Prozent, der von US-Aktien 73 Prozent.
+- Für jede Fünfjahresperiode seit 1807 war die schlechteste Aktienperformance minus 11 Prozent pro Jahr, nur wenig schlechter als die schlechteste Fünfjahresperformance von Bills und Anleihen; über Zehnjahresperioden war die schlechteste Aktienperformance besser als die schlechteste Anleiheperformance.
+- Am 19. Oktober 1987 fiel der S&P 500 um 22 Prozent an einem Tag und um über ein Drittel in anderthalb Tagen.
+- Käufer langfristiger Staatsanleihen von 1941 warteten bis 1991 auf die Gewinnschwelle; die realen Anleiherenditen waren von 1940 bis 1981 negativ, und der Bärenmarkt von 1946 bis 1981 gipfelte in mittelfristigen Treasury-Renditen von über 15 Prozent.
+- Steigt die Jahresrendite mittelfristiger Anleihen auf den langfristigen Schnitt von 6,75 Prozent, könnten sie die Hälfte ihres Werts verlieren.
+- Die Krise 2007 bis 2008 brachte einen schweren Drawdown über viele Anlageklassen.
 
 ## Unterschiedliche Quellenpositionen
 

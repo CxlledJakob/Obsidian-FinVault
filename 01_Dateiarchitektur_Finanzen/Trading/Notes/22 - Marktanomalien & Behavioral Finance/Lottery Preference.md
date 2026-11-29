@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Lottery Preference
@@ -22,6 +22,11 @@ aktualisiert: 2026-10-30
 ## Kernaussagen
 
 - Die Prospect Theory von Kahneman und Tversky aus dem Jahr 1979 erklärt, warum Anleger Spekulationen mit geringer Wahrscheinlichkeit und hohem Gewinn, also Longshots, überbewerten.
+- Kumar (2009) findet bei 60.000 Privatanlegern eines US-Discountbrokers von 1991 bis 1996 eine Präferenz für unterdurchschnittliche Lotterieaktien, die niedrig bepreist sind und hohe Volatilität oder hohe Schiefe haben.
+- Der typische Anleger hätte seine Performance um 2,8 Prozent jährlich verbessern können, wenn er die Lotteriekomponente des Portfolios einfach durch die Nicht-Lotteriekomponente ersetzt hätte.
+- Weber et al. (2014) finden bei 5.000 europäischen Privatanlegern eines Online-Discountbrokers von 1999 bis 2011 dieselbe Lotterie-Mentalität: niedrig bepreiste Aktien mit hoher idiosynkratischer Volatilität oder hoher idiosynkratischer Schiefe.
+- Nach Weber et al. (2014) hätte das Beseitigen der Präferenz für Lotterieaktien die Jahresrendite des durchschnittlichen Anlegers um 3 Prozent verbessern können.
+- Privatanleger halten tendenziell hochvolatile Aktien im Lotteriestil und unterdiversifizierte Portfolios.
 
 ## Funktionsweise
 

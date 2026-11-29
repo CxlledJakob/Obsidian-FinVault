@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Leverage
@@ -20,6 +20,7 @@ aktualisiert: 2026-11-05
 
 - Leverage misst die Verschuldung, die nötig ist, um die berichtete Performance zu erreichen.
 - Finanzrisiko ist nach Frank Martin die oft katastrophale Abwärtsseite des übermäßigen Einsatzes von geliehenem Geld, um den Kauf von Assets zu finanzieren.
+- Leverage steigert die potenzielle Rendite und die Volatilität einer Anlage und wird oft durch Kreditaufnahme umgesetzt.
 
 ## Kernaussagen
 
@@ -85,6 +86,17 @@ aktualisiert: 2026-11-05
 - Ein großer Teil der Hedgefonds ist nach Montier kaum mehr als gehebelte Long-Fonds, betrieben von früheren Tradern, die den Markt wetten, und nicht ein sorgfältig gebautes ausgeglichenes Long-Short-Portfolio.
 - Asness et al. (2001) finden für 1994 bis 2000 bei den meisten Stilgruppen negatives Alpha bei positivem Summen-Beta. Viele dieser Fonds dürften den Anlegern um die Ohren fliegen.
 - Das Netto-Margin-Debt hat das Niveau von 2000 erreicht. Insider verkauften zugleich im weitesten Abstand seit 1987, mit einem Verhältnis von Verkäufen zu Käufen von fast 11 zu 1 über das bisherige Jahr und 35 zu 1 im November.
+- Risk-Parity-Programme halten oft so viel Festzins, dass die Manager die Portfolios hebeln, um eine akzeptable erwartete Rendite anzustreben.
+- Weil Absolute Momentum die Volatilität des Parity-Portfolios senkt und Renditen auf Aktienniveau erhält, besteht nicht derselbe Hebelbedarf.
+- Wegen des niedrigen erwarteten Drawdowns kann man ein Absolute-Momentum-Parity-Portfolio dennoch hebeln, um die erwartete Rendite zu steigern.
+- Pro forma wurde das 12-Monats-Absolute-Momentum-Parity-Portfolio auf eine Jahresvolatilität knapp unter der langfristigen Volatilität eines normalen 60/40-Portfolios gehebelt, bei Finanzierungskosten von Fed Funds plus 25 Basispunkte und einem Hebel von 1,85 zu 1.
+- Risiko in einem gehebelten Portfolio hat viele Facetten, darunter Fat Tail, Illiquidität, Gegenpartei, Basis und konvergierende Korrelation.
+- Da die meisten Risk-Parity-Programme deutlich über 50 Prozent ihrer Assets in Festzins halten, können steigende Zinsen ihr größtes künftiges Risiko sein.
+- Ein Anstieg der Nominalzinsen auf ein historisch normales Niveau von 6 Prozent könnte den Kurs langer Anleihen um 50 Prozent fallen lassen.
+- Absolute Momentum ist im Allgemeinen eine wertvolle Ergänzung zum Einsatz von Hebel.
+- Negative Schiefe kann bei Hebel besonders problematisch sein.
+- Anleger mit Absolute Momentum können den Hebel verringern oder beseitigen.
+- Wer ein Portfolio hebelt, um höhere Renditen zu erzielen, kann 12-Monats-Absolute-Momentum das tragfähiger machen, weil es den erwarteten Drawdown kappt.
 
 ## Funktionsweise
 
@@ -110,6 +122,10 @@ aktualisiert: 2026-11-05
 - Bei einem großen bevorstehenden Ereignis ist zu entscheiden, ob dem Modell wie im Backtest getraut, der Hebel gesenkt oder das Modell vorübergehend abgeschaltet wird.
 - Hat das Modell frühere Stressperioden im Backtest überstanden, senkt der Autor den Hebel vor einer kommenden Krise nicht.
 - Besser ist, in guten Zeiten mit einem konservativeren Hebel zu starten, als ihn in schlechten senken zu müssen.
+- Nach dem Markowitz-Tobin-Separationstheorem können aggressive Anleger, die höhere Renditen wollen, sich Geld leihen und das Portfolio mit der höchsten Sharpe Ratio hebeln.
+- GEM wird für aggressive Anleger um 30 Prozent gehebelt. Die Aufnahme erfolgt zum Federal-Funds-Satz plus 25 Basispunkte, gezeigt für 1974 bis 2013.
+- Für risikoscheuere Anleger wird GEM mit einer dauerhaften Gewichtung von 30 Prozent in Aggregate Bonds kombiniert, ebenfalls 1974 bis 2013.
+- Risk Parity passt die Allokationen auf dieselbe Volatilität an und wird oft mit Hebel eingesetzt, um niedrigere erwartete Renditen aus großen Festzinsquoten auszugleichen.
 
 ## Regeln und Kriterien
 
@@ -138,6 +154,11 @@ aktualisiert: 2026-11-05
 - Das Risiko des Fremdkapitals gilt als unter Profis weithin verstanden. Dass auch die Besten es gelegentlich vergessen, zeigt LTCM.
 - Experimentell wird eine Blase wahrscheinlicher, wenn Kauf auf Margin möglich ist.
 - In der Deflation stehen Firmen nach Keynes lang in realen Assets und kurz in nominalen Verbindlichkeiten. Die Position schließt sich nur durch Stilllegung der Produktion. Reichen die Cashflows nicht für die Zinsen, bleiben Preissenkung, Notverkauf oder Konkurs, und alle drei sind deflationär.
+- Risk-Parity-Programme halten mehr als 75 Prozent in Anleihen, um Aktien- und Anleihevolatilität anzugleichen, und nutzen oft Hebel, weil Anleihen weniger rendieren als Aktien, um die erwartete Rendite auf ein akzeptables Niveau zu heben.
+- Das ist bedenklich, weil die Zinsen nahe historischen Tiefs liegen.
+- Risiko gehebelter Portfolios umfasst Kurtosis, Illiquidität, Gegenpartei- und Ansteckungsrisiko; negative Schiefe ist mit Hebel besonders schädlich.
+- Risk Parity tauscht Aktienrisiko womöglich nur gegen andere, ebenso problematische Risiken.
+- Der Verzicht auf Treasury-Bill-Bestände zugunsten von Kreditaufnahme würde die Finanzierungskosten senken; diese Ersparnis ist in der Rechnung nicht berücksichtigt.
 
 ## Beispiele
 
@@ -151,6 +172,9 @@ aktualisiert: 2026-11-05
 - Abbildung 38.2 zeigt den Umfang der Margin-Käufe als Prozentsatz des verfügbaren Haushaltseinkommens von 1980 bis 2002.
 - Die US-Blase der 1920er wurde unter anderem durch das Wachstum der Margin-Konten und der Broker-Loans getragen.
 - Abbildung 39.7 zeigt die Debt/Equity-Ratio der japanischen Unternehmen, Abbildung 39.8 die US-Unternehmensschulden im Verhältnis zum BIP, beide im Kontext der Schuldaufnahme unter dem Glauben an schnelleres Wachstum.
+- Invescos Balanced-Risk Allocation, 23,5 Milliarden Dollar, fiel im zweiten Quartal 2013 um 5,5 Prozent; Bridgewaters All Weather Fund, 79 Milliarden, verlor 8,4 Prozent auf 56 Milliarden inflationsgebundener Schulden und musste die starke Festzinsabhängigkeit überprüfen.
+- 1970 gab es fast keinen Handel in Finanzderivaten, 2004 betrugen ausstehende Kontrakte 273 Billionen Dollar; Derivate trugen zu LTCM 1998, zur Insolvenz von Orange County, zum Zusammenbruch der Barings Bank und zur Krise 2007 bis 2008 bei, Buffett nannte sie finanzielle Massenvernichtungswaffen.
+- Das Black-Scholes-Modell kann die Wahrscheinlichkeit riskanter Ereignisse um den Faktor 10 unterschätzen.
 
 ## Unterschiedliche Quellenpositionen
 

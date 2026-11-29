@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Erwartungswert
@@ -25,6 +25,7 @@ aktualisiert: 2026-11-05
 - Das ℓ-te Moment einer stetigen Zufallsvariablen ist m′ℓ = E(Xℓ) = Integral von −∞ bis ∞ von xℓ f(x) dx; E bezeichnet den Erwartungswert und f die Dichte.
 - Das erste Moment heißt Mittelwert oder Erwartungswert, wird mit µx bezeichnet und misst die mittlere Lage der Verteilung.
 - Das ℓ-te zentrale Moment ist mℓ = E[(X − µx)ℓ] = Integral (x − µx)ℓ f(x) dx, sofern das Integral existiert.
+- Eine Assetklasse ist hier ein Portfolio homogener Assets, das langfristig eine positive Überschussrendite über den risikofreien Satz liefert, entsprechend einer Risikoprämie für das Halten des Assets.
 
 ## Kernaussagen
 
@@ -339,6 +340,30 @@ aktualisiert: 2026-11-05
 - Mit vorsichtigeren Annahmen fällt die erwartete Rendite leicht auf 6 Prozent pro Jahr, gegen ein geometrisches Mittel des GSCI seit 1970 von 11,8 Prozent und deutlich unter die letzten fünf Jahre.
 - Die Kapitelzusammenfassung setzt für die Zukunft eher 6 Prozent pro Jahr an statt der historisch erzielten 12 Prozent.
 - Prognosen fallen leichter, wenn die Aufgabe in Teile zerlegt wird; deshalb werden die drei Bestandteile getrennt angesetzt statt die Future-Rendite in einem Schritt.
+- Die Risikoprämie ist die Belohnung für die Risiken einer Buy-and-Hold-Strategie; gesucht ist die höchste mögliche Risikoprämie bei minimalem Tail Risk oder Drawdown.
+- Von 1900 bis 2013 betrug die durchschnittliche annualisierte Risikoprämie von US-Aktien über den risikofreien Satz 6,5 Prozent, von Nicht-US-Aktien 4,5 Prozent.
+- Die durchschnittliche annualisierte Realrendite langfristiger US-Staatsanleihen betrug 1900 bis 2013 nur 1,9 Prozent, die der US-Aktien 6,5 Prozent; über mehr als 200 Jahre lagen reale Anleihen bei 3,6 Prozent und reale Aktien bei 6,6 Prozent jährlich.
+- Die laufende Anleiherendite ist ein guter Indikator der künftig erwarteten Rendite: John Bogle wies darauf hin, dass die Rendite zehnjähriger US-Treasuries seit 1926 92 Prozent der annualisierten Rendite erklärt, wenn man die Notes bis zur Fälligkeit hält und die Zinsen zu geltenden Sätzen reinvestiert; die damalige Rendite von 2,7 Prozent ist die beste Schätzung für mittelfristige Treasuries.
+- Die rationale Erklärung von Momentum lautet, wer mehr Risiko übernimmt, solle mehr Gewinn als Kompensation erhalten.
+- Eine Long-only-Position in Rohstoff-Futures hat allgemein keine erwartete Überschussrendite, wie sie bei Aktien und Anleihen besteht.
+- Rohstoff-Futures sind abseits der Transaktionskosten ein Nullsummenspiel ohne Erwartung aggregiert positiver Renditen, weil Gewinne und Verluste von Käufer und Verkäufer symmetrisch sind.
+- Nach Erb und Harvey (2006) waren die durchschnittlichen Überschussrenditen einzelner Rohstoff-Futures-Kontrakte von null nicht zu unterscheiden.
+- Weil Gewinn und Verlust symmetrisch sind, ist der Käufer durch das Übernehmen von Volatilität nicht zu einer positiven Rendite berechtigt, denn derselbe Anspruch stünde dann auch dem Verkäufer zu.
+- Bei Aktien gibt es eine Aufwärtsdrift und eine belegte Risikoprämie, bei Rohstoffen nicht.
+- US-Aktien lieferten über die vergangenen 200 Jahre 6,7 Prozent reale Rendite, Anleihen 3,8 Prozent, und die Risikoprämie von Nicht-US-Aktien liegt dazwischen.
+- Die Risikoprämie kann als Rückenwind die Momentum-Rendite verstärken und die Chancen anhaltenden Erfolgs auf der eigenen Seite halten.
+- In der Summe gibt es wenig oder keine Belohnung dafür, die zusätzlichen Kosten aktiver Verwaltung zu tragen, weil alle aktiven Manager dieselbe Information haben.
+- Busse, Goyal und Wahal (2010) finden bei 4.617 inländischen Aktienprodukten von 1.448 Gesellschaften von 1991 bis 2008 risikobereinigte Renditen, die statistisch von null nicht unterscheidbar sind.
+- Bei Busse, Goyal und Wahal (2010) entsprachen die Gebühren der aktiven Verwaltung 100 Prozent der Mehrerträge gegenüber breit verfügbaren passiven Alternativen.
+- Griffin und Xu (2009) finden bei 306 Long-only-Hedgefonds von 1986 bis 2000 keine besondere Fähigkeit, positive risikobereinigte Überschussrenditen zu erzeugen.
+- Nach dem Untersuchungszeitraum 1986 bis 2000 blieb das Hedgefonds-Alpha negativ.
+- Dichev und Yu (2009) finden für dollargewichtete Hedgefonds-Renditen von 1980 bis 2008 ein reales Alpha nahe null und dollargewichtete Renditen, die 3 bis 7 Prozent unter den Buy-and-hold-Renditen lagen.
+- Nach Lack nahmen Hedgefonds seit 1998 84 Prozent der Anlegergewinne, Funds of Funds 14 Prozent, und nur 2 Prozent blieben bei den Anlegern.
+- Fama und French (2009) finden mit Fondsdaten von 1984 bis 2006, dass wenige aktiv verwaltete Fonds benchmarkbereinigte Renditen erzielten, die ihre Kosten deckten, und dass sich Können und Glück kaum trennen lassen.
+- Das einzig Vorhersagbare bei Fama und French (2009) war, dass aktiv verwaltete Fonds mit hohen Gebühren jene mit niedrigen Gebühren untertrafen und beide die Indexfonds mit den niedrigsten Gebühren untertrafen.
+- Nach Morningstar beträgt die durchschnittliche jährliche Kostenquote 1,41 Prozent bei einem aktiv verwalteten Fonds und 0,20 Prozent bei einem passiven Fonds.
+- Nach Credit Suisse lag die jährliche Gesamtrendite des S&P 500 in den 20 Jahren bis 2013 bei 9,3 Prozent, und der durchschnittliche aktiv verwaltete Fonds verdiente wegen Kosten und Transaktionen 1,0 bis 1,5 Prozent weniger.
+- Die von den Anlegern tatsächlich erzielte Rendite lag wegen schlechten Timings noch einmal 1 bis 2 Prozent darunter, sodass sie über diese 20 Jahre 60 bis 80 Prozent unter der Marktrendite blieb.
 
 ## Funktionsweise
 
@@ -385,6 +410,8 @@ aktualisiert: 2026-11-05
 ## Risiken und Grenzen
 
 - Die Rangfolge der erwarteten Gewinne gilt nur, wenn p über die Zeit konstant ist; ist die Volatilität nicht konstant, ist auch p nicht konstant, und Scaling-in kann außer Stichprobe besser abschneiden.
+- Jeremy Siegel schrieb 2014, über lange Zeiträume hätten Aktien nicht nur alle anderen Finanzanlagen übertroffen, sondern seien bei Berücksichtigung der Inflation deutlich sicherer und vorhersehbarer gewesen als Anleiherenditen.
+- Risk-Parity-Programme nutzen oft Hebel, um die erwartete Rendite anzuheben, weil Anleihen weniger rendieren als Aktien.
 
 ## Beispiele
 
@@ -531,3 +558,7 @@ aktualisiert: 2026-11-05
 - Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 58–77 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-004-p058-p077|S. 58–77]]
 
 ## Verwandte Themen
+
+- Bachelier argumentierte, eine Option als faires Spiel müsse einen fairen Wert haben; die Berechnung gelang ihm nicht ganz, lag aber nicht weit daneben.
+- Thorp und Kassouf kamen 1967, angeregt von Bacheliers Random Walk, zu einem gleichgewichtsbasierten Optionsmodell, diskontierten den erwarteten Wert der Option am Verfall aber nicht zurück.
+- Die Prospect Theory zeigte, dass Menschen Gewinne anders bewerten als Verluste, und stellte das konventionelle nutzenmaximierende Verhalten infrage.

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Data Snooping
@@ -27,6 +27,8 @@ aktualisiert: 2026-11-05
 - Der Data-Mining-Bias ist die erwartete Differenz zwischen der beobachteten Leistung der Regel, die den Vergleich gewinnt, und ihrer wahren erwarteten Leistung.
 - Data Snooping meint hier, die Ergebnisse früherer Regelstudien anderer Forscher zu verwenden. Diese Studien legen typischerweise nicht offen, wie viel Data Mining zu der Entdeckung geführt hat, deshalb lassen sich die Effekte nicht berücksichtigen und die statistische Signifikanz nicht richtig beurteilen.
 - Data-Snooping-Bias, treffender als Prior-Research-Snooping-Bias bezeichnet, entsteht, wenn Data Miner die Ergebnisse früherer Forschung benutzen, um auszuwählen, welche Regeln sie testen, also Regeln, die zuvor erfolgreich waren.
+- Data Snooping, auch Data Dredging oder Data Torturing, ist der unangemessene Gebrauch von Data Mining, um irreführende Zusammenhänge aufzudecken, und verweist auf den Overfitting-Bias.
+- Data Mining ist eine Technik, Prognosemodelle zu bauen, indem Muster in vergangenen Daten erkannt werden.
 
 ## Kernaussagen
 
@@ -219,6 +221,24 @@ aktualisiert: 2026-11-05
 - Kein Finanzindikator sagt natürliche und andere nichtfinanzielle Katastrophen voraus.
 - Von 36 Regressionen zyklischer Frühindikatoren auf US-Aktienrenditen und Überrenditen 1984–2003 war nur eine statistisch signifikant: der OECD-Frühindikator erklärte 2 Prozent der Dreimonatsvariation der Überrendite von Aktien gegenüber Anleihen, t = 1,7.
 - Bei einem Data-Mining dieses Umfangs gilt dieses eine Ergebnis als zufällig verdächtig.
+- Dickson, Padmawar und Hammer (2012) schließen, dass Benchmarks für neue Indexprodukte oft wegen ihrer attraktiven vergangenen Historie gewählt werden.
+- Der durchschnittliche neue Indexfonds schlug den breiten US-Aktienmarkt vor dem Start um 10,3 Prozent jährlich und blieb danach um 1,0 Prozent zurück, sodass die gebacktestete Performance im Schnitt nicht über das Live-Datum hinaus besteht.
+- Kothari, Shanken und Sloan (1995) zeigen, dass die Befunde von Fama und French einem möglichen Sample-Selection-Bias unterliegen.
+- Mit einer anderen Datenquelle finden Kothari, Shanken und Sloan keine Evidenz für einen signifikanten positiven Zusammenhang zwischen dem Buch-zu-Markt-Verhältnis und den Durchschnittsrenditen.
+- Wer genug verschiedene Strategien ansieht, findet fast sicher einige, die attraktiv aussehen, allein durch Zufall. Beim Signifikanzniveau von 5 Prozent und 20 oder mehr getesteten Strategien erscheint wahrscheinlich eine signifikant, die es nicht ist, weil sie einmal in 20 Fällen durch Zufall auftritt.
+- Bailey et al. (2014) stellen fest, dass hohe Performance nach dem Backtest einer relativ kleinen Zahl alternativer Strategiekonfigurationen leicht erreichbar ist.
+- Dasselbe Data-Snooping-Problem besteht, nachdem ein Modell gewählt ist und seine Parameter bestimmt werden müssen. Beim Momentum gibt es nur einen Parameter, die Lookback-Periode, und sie ist vielfach validiert. Die meisten Modelle sind nicht so einfach.
+- Wegen der vielen Jahre Out-of-Sample-Validierung, absolutes Momentum zurück bis 1903 und relatives bis 1801, soll man sich beim Zwölfmonats-Lookback keine Sorgen über Data-Snooping-Bias machen.
+- Die In- und Out-of-Sample-Ergebnisse sowie Einfachheit und Robustheit von GEM minimieren Data-Mining- und Overfitting-Bias.
+- Brock et al. (1992) verringerten den Data-Snooping-Bias, indem sie alle möglichen Ergebnisse von 26 Regeln berichteten, einen sehr langen Datensatz von 1897 bis 1986 nutzten und Robustheit über Teilperioden prüften.
+- Park und Irwin (2007) fanden unter 95 modernen Studien zu technischen Handelsstrategien von 1988 bis 2004 56 positive, 29 negative und 19 gemischte Ergebnisse. Die meisten empirischen Studien litten unter Data Snooping, nachträglicher Regelauswahl und unzureichender Berücksichtigung von Risiken und Transaktionskosten.
+- Bajgrowicz und Scaillet (2012) wandten 7.846 Handelsregeln auf den täglichen Dow Jones von 1897 bis 2011 an. Nach Korrektur des Data-Snooping-Bias mit der False Discovery Rate hätten Anleger die besten Regeln nie im Voraus auswählen können, und Transaktionskosten hätten verbliebene Gewinne beseitigt.
+- Data Mining nach neuen Handelsregeln ist ein gefährliches Unterfangen.
+- Die Länge von 10 Monaten beziehungsweise 200 Tagen wirft Data-Mining-Bedenken auf. Brock et al. (1992), Siegel (2014) und Faber (2007) räumen ein, dass diese Länge historisch die populärste unter Praktikern war, und vor den Studien wurden vermutlich viele Längen getestet.
+- Mit Absolute Momentum lassen sich Data-Snooping-basierte Portfoliokonstrukte verringern oder beseitigen, die auf nichtstationären und schätzfehleranfälligen Korrelationen und Kovarianzen beruhen.
+- Ein Verfahren der False Discovery Rate dient dazu, den Data-Snooping-Bias zu korrigieren.
+- Ein Vorteil der False Discovery Rate ist ihre Robustheit gegenüber querschnittlichen Abhängigkeiten.
+- Die False Discovery Rate ist ein statistisches Verfahren im Hypothesentest, das Mehrfachvergleiche berücksichtigt, indem es den erwarteten Prozentsatz falscher Vorhersagen angibt.
 
 ## Funktionsweise
 
@@ -277,6 +297,7 @@ aktualisiert: 2026-11-05
 - Ohne diesen Schutz bleibt als Schutz nur eine anspruchsvolle Form des Out-of-Sample-Tests mit drei Datensätzen, Training, Test und Evaluation.
 - Darf die Suche die Komplexität einer Regel optimieren, steigt die Zahl der betrachteten Regeln stark, und damit die Chance, dass die beste Regel überangepasst ist; das ist ein Beispiel für Data-Mining-Bias.
 - Die Beispiel-Backtests optimieren Parameter und messen die Leistung oft auf denselben In-Sample-Daten und blähen die Ergebnisse damit auf.
+- Wer jede Position mit dem Kehrwert der Volatilität gewichtet, muss das beste Lookback-Intervall und die Frequenz der Volatilitätsmessung festlegen. Das führt Data-Snooping-Bias ein.
 
 ## Beispiele
 
@@ -290,6 +311,11 @@ aktualisiert: 2026-11-05
 - Greenblatts Magic Formula rankt Aktien nach Kapitalrendite und Earnings Yield, kauft die 30 bestplatzierten und hält sie ein Jahr; die APR betrug 30,8 Prozent von 1988 bis 2004 gegen 12,4 Prozent des S&P 500.
 - Ein neuronales Netz mit etwa 100 Knoten kann jede Zeitreihe mit einer fantastischen Sharpe Ratio anpassen, weil die Zahl der In-Sample-Parameter proportional zur Knotenzahl ist, und hat wegen Data-Snooping-Bias wenig oder keine Prognosekraft.
 - Eine annualisierte Backtest-Rendite von 30 Prozent bei einer Sharpe Ratio von 0,3 und zwei Jahren maximaler Drawdown-Dauer ist wahrscheinlich Data-Snooping, und die lange Dauer macht das Bestehen einer Cross-Validation unwahrscheinlich.
+- Marshall, Cahan und Cahan (2008) wandten über 7.000 Handelsregeln aus fünf Familien, Filterregeln, gleitende Durchschnitte, Unterstützung und Widerstand, Channel-Breakouts und On-Balance-Volume, auf 15 große Rohstoffmärkte von 1984 bis 2005 an.
+- Mit zwei Bootstrap-Verfahren und nach Berücksichtigung des Data-Snooping-Bias waren diese Regeln für sich genommen nicht profitabel, trotz ihrer weiten Verbreitung.
+- Barras, Scaillet und Wermers (2010) untersuchten 2.076 US-Publikumsfonds von 1989 bis 2006 und fanden nach Bereinigung um den Data-Snooping-Bias, dass die Zahl der Fonds mit fähigen Managern, deren aktive Rendite die Kosten überstieg, statistisch von null nicht unterscheidbar war.
+- Der Anteil fähiger Manager fiel in dieser Studie von 14,40 Prozent im Jahr 1989 auf 0,60 Prozent im Jahr 2006.
+- Die Autoren führen die Verschiebung auf einen Zuwachs unfähiger Manager zurück, die dennoch hohe Gebühren in Fonds mit hohen Kostenquoten verlangten.
 
 ## Unterschiedliche Quellenpositionen
 

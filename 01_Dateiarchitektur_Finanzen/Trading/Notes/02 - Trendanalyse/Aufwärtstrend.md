@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Aufwärtstrend
@@ -103,6 +103,13 @@ aktualisiert: 2026-11-05
 - Die Analyse sah die Schlussphase des Gold-Aufwärtstrends und eine Gewinnmitnahme um das Niveau von 1000 Dollar.
 - Trägt man den Logpreis eines Random Walk mit Drift gegen die Zeit ab, entsteht ein Zeittrend mit Steigung µ; ein positives µ lässt den Logpreis gegen unendlich laufen, ein negatives µ gegen minus unendlich.
 - Die bedingte Standardabweichung Wurzel aus t mal σa wächst langsamer als der bedingte Erwartungswert, sodass sich die Steigung µ im Zeitplot durchsetzt.
+- Ist der Markt im vergangenen Jahr gestiegen, bleibt die absolute-Momentum-Regel in Aktien.
+- In Bullenmärkten bleibt absolutes Momentum gewöhnlich ruhend und steigt erst wieder ein, wenn der Trend positiv wird.
+- Liegen die Renditen von US- und Nicht-US-Aktien eine Standardabweichung über dem Schnitt, typisch für Bullenmärkte, beträgt ihre monatliche Korrelation minus 0,17.
+- Relatives Momentum stiftet Wert in Zeiten, in denen die Aktien stark sind und absolutes Momentum keinen Vorteil gegenüber dem Markt bietet, so 1986 bis 1998 und 2004 bis 2007.
+- Trendfolge hinkt der Marktaktion typischerweise hinterher, auch wenn der langfristige Nettoeffekt für GEM sehr positiv ist.
+- GEM war schwächer als der ACWI Anfang 1975, Ende 2002 und Anfang 2009, als der ACWI nach großen Bärenverlusten scharf zurücksprang.
+- Anfang der 1980er Jahre war GEM relativ zum ACWI schwach, weil die Kurzfristzinsen auf 20 Prozent stiegen und Treasury Bills vorübergehend attraktiver waren als Aktien.
 
 ## Funktionsweise
 

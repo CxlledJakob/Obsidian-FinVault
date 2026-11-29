@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Ankereffekt
@@ -19,6 +19,8 @@ aktualisiert: 2026-11-05
 ## Kurzdefinition
 
 - Der Ankereffekt ist eine Heuristik zur Mengenschätzung: Aus vorläufiger Information wird eine erste Schätzung, der Anker, gebildet, danach wird sie anhand weiterer Information nach oben oder unten angepasst.
+- Anchoring ist die Tendenz, die zuerst gelernte Information überzugewichten.
+- Der Ankereffekt, im Glossar auch Adjustment Effect, bedeutet, sich zu stark auf ein Informationsstück zu stützen und die eigene Sicht bei neuer Information nur teilweise zu aktualisieren.
 
 ## Kernaussagen
 
@@ -76,9 +78,19 @@ aktualisiert: 2026-11-05
 - Anleihemanager laufen Gefahr, sich an den aktuellen niedrigen Renditen zu verankern und zu schließen, die Renditen könnten nicht weiter fallen. Der historische Befund zeigt nicht, dass die aktuelle Rendite so niedrig ist, wie sie nur sein kann.
 - In Japan Mitte der 1990er fielen die JGB-Renditen massiv von bereits niedrigen Niveaus, obwohl eine Short-Position naheliegend schien.
 - Die besten historischen Phasen der Anleihe-Outperformance gegenüber Aktien begannen bei Renditen unter der aktuellen Zehnjahresrendite. Das spricht gegen den Anker, das heutige Niveau sei eine Untergrenze.
+- Anchoring, unzureichende Anpassung und Unterreaktion stehen auf der Liste der systematischen Verhaltensverzerrungen, die Momentum erklären.
+- Anchoring und Bestätigungsfehler können Preise davon abhalten, ihre wahren Werte abzubilden, und ergänzen mit Herdenverhalten und dem Dispositionseffekt ein einheitliches verhaltensbasiertes Bild momentum-erzeugenden Verhaltens.
+- Wegen kognitiver Dissonanz und Anchoring-Bias kann es den nächsten schweren Bärenmarkt bei Anleihen brauchen, bis Anleger die Vorstellung aufgeben, eine große dauerhafte Anleihequote sei das Vorsichtige.
+- Anchoring, Herdenverhalten und der Dispositionseffekt sind die häufigsten Erklärungen für Gewinne aus Momentum und aus Trendfolge, mit den Belegen bei Tversky und Kahneman (1974), Barberis, Shleifer und Vishny (1998), Daniel, Hirshleifer und Subrahmanyam (1998), Hong und Stein (1999) und Frazzini (2006).
+- Beim Anchoring sind Anleger langsam gegenüber neuer Information, und diese Verzerrungen sitzen tief genug, dass Momentum-Gewinne überdauert haben und weiter überdauern können.
+- Anchoring und Konservatismus gegenüber Neuem gehören zu den Gründen, warum Anleger langsam lernen, das Vertraute vorziehen und Dual Momentum oft als Nische statt als Kernstrategie ansehen.
+- Die Langsamkeit, das volle Gewicht der Information anzunehmen, bremst den Preisanpassungsmechanismus und führt zur Preisfortsetzung.
 
 ## Funktionsweise
 
+- Tversky und Kahneman zeigten 1974, dass Menschen ihre Sicht an vergangenen Daten verankern und neue Information nur widerwillig einarbeiten.
+- Anchoring erzeugt Trägheit: Anleger unterreagieren auf Nachrichten, Preise bleiben unter dem fairen Wert, und haben sich Trends erst gebildet, bleiben sie eine Zeit stark, während die Preise zum fairen Wert aufholen.
+- Nach Meub und Proeger 2014 gibt es Anchoring auch sozial; soziales Anchoring erhöht den Druck zu Konformität und zur Hinnahme des Status quo.
 
 ## Voraussetzungen
 

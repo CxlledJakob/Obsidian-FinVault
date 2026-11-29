@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Beschleunigung
@@ -26,6 +26,16 @@ aktualisiert: 2026-10-30
 - Alle preisbasierten Indikatoren stellen ungefähr dasselbe dar: die Änderungsrate, also wie schnell der Preistrend sich bewegt.
 - Jeder Indikator hat andere Bedingungen für eine Momentum-Umkehr, aber alle stehen dafür, dass der Preistrend umkehrt, sich verlangsamt oder beschleunigt.
 - Beim MACD ändert sich die Momentum-Geschwindigkeit, wenn die Balken höher oder kürzer werden oder die Signallinie kreuzen.
+- Chen und Yu (2013) untersuchen visuelle Muster vergangener Aktienkurse, die eine Beschleunigung des Momentums anzeigen, die Aufmerksamkeit der Anleger auf sich ziehen, Überreaktion auslösen und den Momentum-Effekt verstärken.
+- Für US-Aktien von 1962 bis 2011 regressieren sie die Tagesrenditen linear auf das Quadrat der Zeit, um die Krümmung der Preistrajektorie zu bestimmen. Ein positiver Koeffizient bedeutet konvexe, ein negativer konkave Krümmung.
+- Nach dieser Krümmung sortiert, lagen Bruttowenditen und Drei-Faktoren-Alphas konvexer, nach oben beschleunigender positiver Momentum-Aktien signifikant über den Bruttowenditen und Alphas von Aktien mit konkavem positivem Momentum.
+- Positive Momentum-Aktien mit konkaver Preistrajektorie zu ignorieren ist nach Chen und Yu der Schlüssel zu höheren Momentum-Renditen.
+- Docherty und Hurst (2014) messen am australischen Aktienmarkt, Daten 1992 bis 2011, die Steigung der jüngeren Performance relativ zur geometrischen Zwölfmonats-Durchschnittsrendite und nennen diese kürzere relative Performance Trend Salience.
+- Eine Doppelsortierung nach Trend Salience und traditionellem Momentum schlug traditionelles Momentum signifikant.
+- Beschleunigendes Momentum, entweder als Krümmung oder als Trend Salience, könnte neben Einzelaktien auch bei Aktienindizes und anderen Assets wirken.
+- Für US-Aktien von 1962 bis 2011 wird die Krümmung der Preistrajektorie durch eine lineare Regression der Tagesrenditen auf das Quadrat der Zeit bestimmt. Ein positiver Koeffizient ist konvex, ein negativer konkav.
+- Bruttowenditen und Drei-Faktoren-Alphas konvexer, nach oben beschleunigender positiver Momentum-Aktien lagen signifikant über denen von Aktien mit konkavem positivem Momentum. Positive Momentum-Aktien mit konkaver Trajektorie zu ignorieren ist der Schlüssel zu höheren Momentum-Renditen.
+- Docherty und Hurst (2014), australische Aktien 1992 bis 2011, nennen die Steigung der jüngeren Performance relativ zur geometrischen Zwölfmonats-Durchschnittsrendite Trend Salience. Die Doppelsortierung mit traditionellem Momentum schlug traditionelles Momentum signifikant.
 
 ## Funktionsweise
 

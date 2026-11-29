@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Random Walk
@@ -198,6 +198,15 @@ aktualisiert: 2026-11-05
 - Das Random-Walk-Modell verlangt zusätzlich, dass die Wahrscheinlichkeitsdichte für alle Zeiten gleich ist; Ehlers hält das Modell für klar fehlerhaft.
 - Random-Walk-Rauschen (Brownsche Bewegung) hat keine Korrelation zwischen den Inkrementen, und Brownsche Pfade lassen sich aus einer Funktion mit spektraler Dichte proportional zu 1/F^α erzeugen.
 - Ein Hurst-Koeffizient von 0,5 zeigt einen echten Random Walk (Brownsche Zeitreihe) an.
+- Louis Bachelier verglich 1900 in seiner Dissertation Käufer und Verkäufer am Aktienmarkt mit der Zufallsbewegung von Teilchen in einer Flüssigkeit und schloss, Kursbewegungen seien zufällig und Vorhersagen unmöglich.
+- Jules Regnault sagte 1863 mit einem Zufallsmodell, die Abweichung der Aktienkurse sei direkt proportional zur Quadratwurzel der Zeit.
+- Bachelier modellierte als Erster stochastische Prozesse genau; sie heißen Brownsche Bewegung nach Robert Brown, der 1826 die Zufallsbewegung von Pollenkörnern in Wasser bemerkte.
+- Einstein erklärte die Brownsche Bewegung 1905 mathematisch; Bachelier hatte das fünf Jahre früher in der Dissertation getan und war mit seiner Wahrscheinlichkeitstheorie seiner Zeit voraus.
+- Bacheliers Dissertation erschien 1900 als The Theory of Speculation, blieb lange unbeachtet und wurde Mitte der 1950er von Leonard Savage wiederentdeckt, der Postkarten an etwa ein Dutzend Ökonomen schickte.
+- Viele Akademiker hielten Aktienrenditen für einen Random-Walk-Prozess ähnlich der Brownschen Bewegung, bei dem der Wettbewerb um vorhersagbare Muster Preisänderungen zufällig und unvorhersagbar macht.
+- Akademiker begannen, Persistenz der Aktienkurse durch positive serielle Korrelation zu dokumentieren, was der Random-Walk-Theorie der Kursbewegung widerspricht.
+- Die Joint Hypothesis besagt, Effizienz lasse sich nur relativ zu einem Modell der Gleichgewichtsrenditen beurteilen: kann das Modell den Markt vorhersagen, ist entweder das Modell falsch oder der Markt nicht effizient.
+- Mandelbrot: selbst wenn Preise nicht autokorreliert sind, ist ihre Volatilität über die Zeit korreliert, große Ausschläge clustern, und die Unabhängigkeitsannahme ist damit falsch.
 
 ## Funktionsweise
 
@@ -261,6 +270,9 @@ aktualisiert: 2026-11-05
 - Die kleinen, aber statistisch signifikanten positiven Mittel der Logrenditen des wert- und des gleichgewichteten CRSP-Index passen zu einem Random Walk mit positivem Drift für den Logpreis.
 - Die monatlichen Logrenditen von 3M von Februar 1946 bis Dezember 2008 folgen rt gleich 0,0103 plus at mit Residualstandardabweichung 0,0637, weil keine signifikante serielle Korrelation vorliegt; 0,0103 ist der Stichprobenmittelwert mit Standardfehler 0,0023.
 - Setzt man den Logpreis vom Januar 1946 auf null, ist der kumulierte Logpreis die Summe der Logrenditen und der mittelwertbereinigte kumulierte Logpreis die Summe der um 0,0103 bereinigten Schocks; die Gerade 0,0103 mal t plus 1946 ist die Steigung dieses Drift.
+- 1987 fiel der Aktienmarkt an einem Tag um über 20 Prozent und wich damit ernsthaft von fairen Werten ab.
+- Andrew Lo fand vorhersagbare Muster in Aktienkursen; ein MIT-Kollege antwortete, die Daten müssten falsch sein.
+- Prämien auf geschlossene Fonds und staatlich besicherte Hypothekenpapiere werden nicht wegarbitrage, und allgegenwärtige Blasen bedeuten langanhaltende Abweichungen der Preise von inneren Werten.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -269,6 +281,9 @@ aktualisiert: 2026-11-05
 - Manche Ökonomen halten systematische Preisbewegungen auch dann für möglich, wenn die Märkte vollständig effizient sind. Nichtzufälliges Preisverhalten und die Möglichkeit der Preisvorhersage bedeuten nicht notwendig, dass die Finanzmärkte ineffizient sind.
 - Andere Ökonomen sagen es schärfer: Ein gewisses Maß an Vorhersagbarkeit sei nicht nur möglich, sondern nötig, damit Märkte richtig funktionieren. Lo und MacKinlay schreiben in A Non-Random Walk Down Wall Street, Vorhersagbarkeit sei das Öl, das die Zahnräder des Kapitalismus schmiert.
 - Grossman und Stiglitz argumentieren, effiziente Märkte müssten Gewinngelegenheiten bieten, um Anleger zu den kostspieligen Tätigkeiten der Informationsverarbeitung und des Handelns zu motivieren, denn genau diese Tätigkeiten treiben die Preise zu rationalen Bewertungen.
+- Warren Buffett schrieb 1988, wer richtig beobachtet, dass der Markt häufig effizient ist, und schließt, er sei immer effizient, verwechsle zwei Sätze, die so verschieden sind wie Tag und Nacht.
+- George Soros, mit 39,6 Milliarden Dollar Nettogewinnen, nannte die Effizienzmarkthypothese market fundamentalism.
+- Robert Shiller nannte 1992 das Argument für die Effizienzmarkthypothese einen der bemerkenswertesten Irrtümer in der Geschichte des ökonomischen Denkens.
 
 ## Eigene Erkenntnisse
 
@@ -320,3 +335,6 @@ aktualisiert: 2026-11-05
 - Alexander untersucht in zwei Arbeiten von 1961 und 1964, ob Preisbewegungen in spekulativen Märkten Trends oder Random Walks sind.
 - Lo und MacKinlay stellen die Gegenthese in A Non-Random Walk Down Wall Street (1999) dar.
 - Malkiel wird mit A Random Walk Down Wall Street angeführt.
+- Paul Samuelson fügte 1965 Bacheliers Ideen über effiziente Märkte und seinen eigenen Beweis zu einem einheitlichen Gleichgewichtsrahmen zusammen und unterstützte die Effizienzmarkthypothese in seinem Lehrbuch; 1970 erhielt er als erster Amerikaner den Nobelpreis für Wirtschaftswissenschaften.
+- Charles Dow sagte, der Markt verdichte alles in- und ausländische Finanzwissen zu einem blutleeren Urteil; die Kursbewegungen stellten alles dar, was jeder wisse, hoffe, glaube und erwarte.
+- George Gibson schrieb 1889 in The Stock Markets of London, Paris, and New York, der Wert, den Aktien am offenen Markt annehmen, gelte als Urteil der besten Intelligenz über sie; Anhänger der Effizienzmarkthypothese beanspruchten später die Idee, Preise spiegelten alle öffentliche Information.

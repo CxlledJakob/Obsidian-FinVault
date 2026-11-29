@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Lineare Regression
@@ -221,6 +221,10 @@ aktualisiert: 2026-11-05
 - Die zwei Nachbargleichungen des fehlenden ln ht bilden eine einfache lineare Regression mit zwei Beobachtungen; der Kleinste-Quadrate-Schätzer ist normal mit Mittel ln ht und Varianz σ²v / (1 + α1²).
 - Im bivariaten Modell ist a2t = q21,t a1t + b2t eine lineare Regression, deren Koeffizient und Residuum q21,t und b2t sind.
 - β0 und β1 werden zeilenweise mit dem Ergebnis (12.22) gezogen.
+- Das frühe CAPM war eine lineare Regression der Überschussrendite eines Assets oder Portfolios auf die Überschussrendite des Marktindex und liefert Maße für die Genauigkeit dieser Beziehung.
+- Der Beta-Koeffizient misst die Sensitivität der Asset-Überschussrendite gegenüber der Markt-Überschussrendite; der Achsenabschnitt Alpha ist der abnormale Gewinn nach Abzug von Beta.
+- Statistische Signifikanz von Alpha und Beta wird über t-Statistiken und Wahrscheinlichkeitswerte ausgedrückt.
+- Chen und Yu (2013) bestimmen die Krümmung der Preistrajektorie durch eine lineare Regression der Tagesrenditen auf das Quadrat der Zeit. Ein positiver Koeffizient bedeutet konvexe, ein negativer konkave Krümmung.
 
 ## Voraussetzungen
 
@@ -253,6 +257,7 @@ aktualisiert: 2026-11-05
 ## Risiken und Grenzen
 
 - Ohne geeignete Restriktionen ist die Likelihood eines VARMA(1,1) nicht eindeutig bestimmt. Das entspricht der exakten Multikollinearität in einer Regression: im Beispiel heben sich die freien Parameter ω und η zwischen AR- und MA-Teil auf, sobald r2t gleich a2t gilt.
+- Finanzmarktrenditen verletzen im Allgemeinen die Annahme der linearen Regression, die Ziehungen stammten aus unabhängigen und identisch verteilten Verteilungen.
 
 ## Beispiele
 

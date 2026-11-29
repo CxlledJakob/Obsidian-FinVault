@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-11-29
 ---
 
 # Signaldefinition
@@ -26,6 +26,7 @@ aktualisiert: 2026-11-01
 - Eine Regel verwandelt Eingaben aus einer oder mehreren Zeitreihen in eine Ausgabe aus +1 und −1, die Long und Short im S&P 500 anzeigen. Definiert wird diese Verwandlung durch mathematische, logische oder Zeitreihen-Operatoren.
 - Die in der Fallstudie geprüften Regeln fallen in drei Themen der technischen Analyse: Trends, Extremwerte und Übergänge sowie Divergenz.
 - Die allgemeinste Form eines Indikatorausdrucks in der Scripting-Sprache ist Indicator gleich Operator(Argument1, Argument2, bis Argumenti), wobei i die Zahl der vom Operator verlangten Argumente ist.
+- Der Lookback oder die Formationsperiode ist die Historie, mit der Momentum gemessen und das Momentum-Portfolio ausgewählt wird.
 
 ## Kernaussagen
 
@@ -102,6 +103,18 @@ aktualisiert: 2026-11-01
 - Das Handelssignal eines Kalenderspreads hängt im Modell nicht vom Spot ab, nur von der Rollrendite. Der Z-Score wird auf diese Rollrendite gebildet, mit einem Lookback gleich ihrer Halbwertszeit von etwa 36 Tagen.
 - Ist dieser Z-Score positiv, wird die Ausgangsposition long fern und short nah umgekehrt. Ist er nicht endlich, ist die Position null.
 - Im ungleichen Währungspaar bleibt das Signal der negative Z-Score des Portfoliomarktwerts über 20 Tage, während die Hedge Ratio selbst aus 250 Tagen kommt.
+- Positives absolutes Momentum liegt vor, wenn die Überschussrendite, Rendite minus Treasury-Bill-Satz, über die letzten 12 Monate über null liegt, und negatives, wenn sie darunter liegt.
+- Für den S&P 500 heißt ein positives Signal, investiert bleiben, und ein negatives Signal, in den Barclays US Aggregate Bond Index zu wechseln.
+- Das relative Signal wählt den besseren von S&P 500 und ACWI ex-US nach der Performance des letzten Jahres.
+- Das GEM-Signal investiert in den so gewählten Index, wenn er die US-Treasury-Bills geschlagen hat, und sonst in US-Aggregate-Anleihen.
+- Das Vorzeichen der 12-Monats-Überschussrendite des S&P 500 bestimmt den Trend aller verwendeten Aktienindizes.
+- Beide Signale werden jeden Monat neu berechnet, ohne den letzten Monat auszulassen.
+- Absolutes Momentum ist positiv, wenn die Überschussrendite, Assetrendite minus Rendite der Treasury Bills, über die Formationsperiode positiv ist. In diesen Zeiten wird eine Long-Position in den gewählten Assets gehalten.
+- Wird die Überschussrendite negativ, wird das Asset verlassen und in 90-Tage-US-Treasury-Bills gewechselt, bis das absolute Momentum wieder positiv ist.
+- Die Positionen werden monatlich neu bewertet und angepasst.
+- Dual Momentum Sector Rotation ist vollständig in Aktiensektoren, solange absolutes Momentum keinen Abwärtstrend des US-Aktienmarktes anzeigt, und wechselt dann das gesamte Vermögen in den Barclays Capital U.S. Aggregate Bond Index. Die Sektoren selbst werden nach relativer Stärke gleichgewichtet ausgewählt.
+- Global Balanced Momentum wählt auf der Festzinsseite das über die Lookback-Periode stärkste Instrument aus Long Treasuries, globalen Staatsanleihen, US-High-Yield und 90-Tage-Treasury-Bills. Dieselbe Regel kann bei schwachen Aktien auch den Aktienanteil dorthin legen.
+- Das Absolute-Momentum-Signal verlangt nur zu prüfen, ob die Renditen gegenüber Treasury Bills im vorangegangenen Jahr gestiegen oder gefallen sind.
 
 ## Risiken und Grenzen
 

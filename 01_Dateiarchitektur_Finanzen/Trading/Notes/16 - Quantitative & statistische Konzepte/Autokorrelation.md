@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Autokorrelation
@@ -24,6 +24,7 @@ aktualisiert: 2026-11-05
 - Die Lag-l-Autokorrelation ρl einer schwach stationären Renditereihe rt ist die Korrelation zwischen rt und rt minus l und hängt nur von l ab: ρl gleich Cov(rt, rt−l) geteilt durch Var(rt), also γl durch γ0.
 - Aus der Definition folgen ρ0 gleich 1, ρl gleich ρ minus l und minus 1 kleiner oder gleich ρl kleiner oder gleich 1.
 - Bei der Autokorrelation wird der jüngste Datenstrom eines Tickers mit demselben Datenstrom korreliert, der um einen Parameter namens Lag verzögert ist.
+- Autokorrelation ist im Glossar die Kreuzkorrelation der Renditen mit sich selbst, auch Autokovarianz genannt, also die Korrelation zwischen Werten eines Prozesses zu verschiedenen Zeiten.
 
 ## Kernaussagen
 
@@ -195,6 +196,13 @@ aktualisiert: 2026-11-05
 - Bei einer Sinuswelle mit 20 Bars Periode ist die über eine Periode gemittelte Autokorrelation bei Lag 0 gleich 1, sinkt mit zunehmendem Lag bis zur perfekten Antikorrelation bei Lag 10 und ist bei Lag 20 wieder perfekt; die Korrelationswerte verlaufen als Funktion des Lags exakt sinusförmig.
 - Marktdaten sind deutlich unordentlicher als reine Zufallszahlen oder perfekte Sinuswellen, enthalten aber Merkmale von beiden.
 - Bei zyklischen Preisumkehren wechselt die Autokorrelation bei allen Lag-Werten von Grün zu Rot oder von Rot zu Grün; dieser dramatische Wechsel kann als zuverlässiger Umkehrindikator genutzt werden.
+- Antonacci definiert das Varianzverhältnis als das Verhältnis der k-Perioden-Rendite zu k mal der Varianz der Einperiodenrendite. Bei über die Zeit unkorrelierten Renditen sind Zähler und Nenner gleich, und das Verhältnis ist 1.
+- In einem Mean-Reversion-Markt sind die Renditen negativ korreliert, und das Varianzverhältnis ist kleiner als 1. In einem Trendmarkt sind die Renditen positiv korreliert, und das Varianzverhältnis ist größer als 1.
+- Für das Intervall 1999 bis 2013, die unterste Linie im Varianzverhältnis-Chart, war der S&P 500 über alle k-Perioden mean-reverting. In den anderen 15-Jahres-Intervallen von 1954 bis 2013 liegen die Werte überwiegend über 1 und zeigen Trendmärkte.
+- Bei absolutem Momentum besteht eine signifikante positive Autokovarianz zwischen der Rendite eines Assets im folgenden Monat und seiner Überschussrendite über das vergangene Jahr, nach Moskowitz, Ooi und Pedersen (2012).
+- Es gibt eine signifikante positive Autokovarianz zwischen der künftigen Überschussrendite eines Wertpapiers und seiner vergangenen Überschussrendite.
+- Zur Korrektur von Autokorrelation und Heteroskedastizität gibt es robuste Verfahren nach Newey und West (1987).
+- Finanzmärkte können autokorrelierte, voneinander abhängige Renditeverteilungen haben.
 
 ## Funktionsweise
 
@@ -348,3 +356,5 @@ aktualisiert: 2026-11-05
 - Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 191–210 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-011-p191-p210|S. 191–210]]
 
 ## Verwandte Themen
+
+- Serielle Korrelation verweist im Glossar auf Autokorrelation.

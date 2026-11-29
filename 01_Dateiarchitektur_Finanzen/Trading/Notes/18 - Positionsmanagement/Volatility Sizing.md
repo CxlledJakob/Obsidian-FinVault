@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/18 - Positionsmanagement/18 - Positionsmanagement|18 - Positionsmanagement]]"
 weitere_hauptthemen: []
 unterthema: "Positionsgröße"
@@ -10,28 +10,37 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Volatility Sizing
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Volatility Sizing in der üblichen Risk-Parity-Konstruktion setzt die Positionsgröße eines Assets mit dem Kehrwert seiner Volatilität an und gleicht so die Risikoexposition über die Assetklassen an.
 
 ## Kernaussagen
 
 
 ## Funktionsweise
 
+- Weil mehr Kapital in die weniger volatilen Assets fließt, bräuchte ein Aktien-Anleihe-Portfolio mindestens 70 Prozent in Anleihen, damit Anleihen und Aktien dieselbe Risikoexposition haben.
+- Lookback-Intervall und Frequenz der Volatilitätsmessung müssen gewählt werden. Diese Wahl führt Data-Snooping-Bias ein.
+- Volatilität und Korrelation sind instabil und nichtstationär. Ihre Verwendung erzeugt Schätzrisiko und mögliche Instabilität des Portfolios.
+- Die einfachere, nichtparametrische Variante gewichtet die Assetklassen gleich: MSCI US, lange Treasuries, REITs, Credit Bonds und Gold. Gold hat die höchste Volatilität und stellt nur 20 Prozent. Anleihen sind zweimal vertreten und stellen 40 Prozent. Die Aktienexposure liegt dazwischen.
+- Credit Bonds liefern eine Kreditrisikoprämie bei weniger Durationsrisiko als lange Treasuries. REITs verbinden reale Assets mit Aktienrisiko. Gold ist eine reale Exposure, verschieden von Immobilien.
+- So wird das Risiko zwischen Festzins, Aktien und realen Assets ohne zusätzliche Volatilitätsschätzung ausbalanciert. Zwölfmonatiges absolutes Momentum senkt und egalisiert die Exposition danach über alle Klassen.
+- Wegen dieser Abschwächung des Abwärtsrisikos wird Risk Parity erreicht, obwohl Festverzinsliche auf höchstens 40 Prozent begrenzt bleiben.
+- Das Parity-Portfolio mit absolutem Momentum hält 1974 bis 2012 insgesamt und je Dekade die höchste Sharpe Ratio und den niedrigsten Drawdown und korreliert maßvoll sowie nahezu gleich mit Aktien und mit Anleihen.
+- Risk Parity passt die Allokationen auf dieselbe Volatilität an und setzt oft Hebel ein, um niedrigere erwartete Renditen aus großen Festzinsquoten auszugleichen.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Bei niedrigem Wachstum und niedriger Inflation können die größer dimensionierten Anleihepositionen das Portfolio tragen. Bei hoher Inflation und hohem Wachstum können Aktien und REITs es tragen.
 
 ## Regeln und Kriterien
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-11-29
 ---
 
 # Position Sizing
@@ -125,6 +125,11 @@ aktualisiert: 2026-11-01
 - Die Formel lautet: verfügbares Kapital mal 3 Prozent, geteilt durch das Kapitalrisiko je Einheit, gleich maximale Positionsgröße.
 - Wer diese Rechnung nicht versteht, soll sofort aufhören zu handeln. Erfolgreiches Trading verlangt, einfache Begriffe und Mathematik zu verstehen.
 - Der Autor benutzt seit Jahren ein einfaches Spreadsheet mit Einstiegspreis, Stoppreis, Wert je Tick und Kontosaldo. Eine MS-Excel-Fassung liegt unter www.highprobabilitytradingstrategies.com. In den meisten Fällen braucht man weder Spreadsheet noch Rechner.
+- Eine verbreitete Risk-Parity-Konstruktion setzt die Positionsgröße jedes Assets mit dem Kehrwert seiner Volatilität an und normalisiert so die Risikoexposition über die Assetklassen.
+- Ein Aktien-Anleihe-Portfolio bräuchte mindestens 70 Prozent des Kapitals in Anleihen, damit Anleihen und Aktien dieselbe Risikoexposition beitragen, weil mehr Kapital in die weniger volatilen Assets geht.
+- Die einfachere Variante gibt jeder Assetklasse dasselbe Gewicht: MSCI US, lange Treasuries, REITs, Credit Bonds und Gold. Gold stellt wegen der höchsten Volatilität nur 20 Prozent des Portfolios, Anleihen 40 Prozent, weil sie zweimal enthalten sind.
+- Credit Bonds erhöhen die Festzinsquote und liefern eine Kreditrisikoprämie bei geringerem Durationsrisiko als lange Treasuries. REITs verbinden reale Assets mit etwas Aktienrisiko. Gold ist ein reales Asset, verschieden von Immobilien.
+- Absolutes Momentum wird auf dieses Portfolio gelegt und senkt sowie egalisiert die Risikoexposition, sodass Risk Parity bei höchstens 40 Prozent Festzins erreicht wird, ohne die Positionsgrößen aus einer Volatilitätsschätzung abzuleiten.
 
 ## Voraussetzungen
 
@@ -170,6 +175,7 @@ aktualisiert: 2026-11-01
 - Ein Backtest auf Trade- oder Quote-Preisen ist nur realistisch, wenn nur 100 Stück gehandelt werden oder erhebliche Transaktionskosten angesetzt sind; die NBBO-Größe von AAPL ist oft nur 100 Stück, die von EWC an einem typischen Tag etwa 5.000.
 - Werden nach dem Signal nicht beide Seiten als Market Order geschickt, bleiben bei Teilausführung kleiner Orderbruchteile zeitweise kleine ungehedgte Positionen.
 - Wer glaubt, den Markt zu kennen, die Risikosregeln bricht, das Konto mit weitem Stop bindet und gegen den Lauf nachkauft, verliert groß oder wird vom Broker aus der Margin genommen.
+- Für die Kehrwert-der-Volatilität-Gewichtung müssen Lookback-Intervall und Messfrequenz festgelegt werden. Das führt Data-Snooping-Bias ein. Weil Volatilität und Korrelation instabil und nichtstationär sind, kommt Schätzrisiko und mögliche Portfolioinstabilität hinzu.
 
 ## Beispiele
 

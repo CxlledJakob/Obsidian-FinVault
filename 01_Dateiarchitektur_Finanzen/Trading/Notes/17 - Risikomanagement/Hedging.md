@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Hedging
@@ -59,6 +59,21 @@ aktualisiert: 2026-11-05
 - Ein ADF-Test vom 20. Mai 2002 bis zum 4. Mai 2012 zeigt, dass dieser Crack Spread nicht mean-reverting ist.
 - Damit die Hedge Ratio das Verhältnis der Kontraktzahlen trifft, werden die VX-Preise mit 1.000 und die ES-Preise mit 50 multipliziert, weil ein Punkt VX 1.000 Dollar und ein Punkt ES 50 Dollar entspricht.
 - Aus der Regression folgt ein Portfolio, das long 0,3906 Kontrakte VX und long einen Kontrakt ES stationär sein soll.
+- Rohstoffe werden oft als Inflationshedge gehalten, doch auch Aktien auf lange Sicht, Treasury Inflation-Protected Securities und selbst Treasury Bills können gegen Inflation sichern.
+- Rohstoff-Futures sind ein versicherungsartiger Markt, in dem Hedger und Spekulanten Risiken tauschen.
+- Kommerzielle Hedger sind in der Regel Short-Verkäufer, die unbekannte Risiken ihres kapitalintensiven Geschäfts abgeben.
+- In den 1980er Jahren erhielten Käufer von Rohstoff-Futures eine systematische positive Rendite, Roll Yield oder Roll Premium genannt, die von den Hedgern zu den Spekulanten floss.
+- Hedger zahlten den Spekulanten damit eine Versicherungsprämie, um Risiken abzugeben, die sie nicht tragen wollten oder konnten.
+- Die Rollprämie ist verschwunden und negativ, seit die Spekulanten gegenüber den Hedgern sehr zahlreich wurden und tendenziell unabhängig vom Preis long gehen.
+- Die Rollrendite lag von 1969 bis 1992 im Schnitt bei 11 Prozent pro Jahr und seit 2001 im Schnitt bei minus 6,6 Prozent.
+- Lombardi und Ravazzolo (2013) halten die verbreitete Ansicht, Rohstoffe gehörten als Hedging-Instrument ins Portfolio, nicht mehr für gültig.
+- Rohstoffe können Angebotsschocks wie das Ölembargo 1973 bis 1974 absichern, gewöhnlich aber nicht gesamtwirtschaftliche Schocks wie die Rezessionen 1981 und 2001.
+- Im Crash 1929 und in der Krise 2008 stieg die Korrelation von Aktien und Rohstoffen auf über 80 Prozent, der Hedge fehlte also, als er am nötigsten war.
+- Alfred Winslow Jones startete 1949 den ersten Hedged Fund, indem er das Risiko langer Aktienpositionen durch Leerverkäufe anderer Aktien steuerte und die Portfoliorendite mit Hebel steigerte.
+- Viele spätere Hedgefonds gaben die Long-Short-Absicherung von Jones auf und behielten nur den Hebel.
+- Das Wegfallen der Hedge-Eigenschaft führte in jedem Bärenmarkt zu sehr großen Verlusten und vielen Schließungen.
+- Der Crash 1973 bis 1974 löschte die meisten Hedgefonds aus.
+- Nach Tremont Partners gab es 1984 nur noch 84 Hedgefonds.
 
 ## Funktionsweise
 

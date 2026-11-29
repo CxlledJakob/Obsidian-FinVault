@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Serial Correlation
@@ -175,6 +175,11 @@ aktualisiert: 2026-11-05
 - Im Markov-Switching-GARCH-M (12.55) folgt aus der Abhängigkeit der Rendite von der Volatilität, dass die Rendite seriell korreliert ist und das Modell eine gewisse Vorhersagbarkeit besitzt.
 - Weil die künftigen Zustände unbekannt sind, ist jede Prognose eine Mischung über Zustandskonfigurationen, und die Punktprognose künftiger Renditen hat oft hohe Unsicherheit.
 - Die Ljung-Box-Statistiken der standardisierten Residuen und ihrer Quadrate des GE-GARCH-M von 1926 bis 1999 zeigen keine Modellunzulänglichkeit an.
+- Akademiker dokumentierten Persistenz der Aktienkurse durch positive serielle Korrelation, was der Random-Walk-Theorie widerspricht.
+- Mandelbrot argumentierte, dass selbst ohne Autokorrelation der Preise ihre Volatilität über die Zeit korreliert: große Ausschläge clustern, und eine überdurchschnittliche Bewegung wird wahrscheinlich, ohne dass die Richtung bekannt ist.
+- Diese Abhängigkeit der Volatilität widerlegt die Unabhängigkeitsannahme moderner Finanzmodelle.
+- Absolutes Momentum ist eine Wette auf die fortgesetzte serielle Korrelation der Renditen.
+- Rangfolgen nach Sharpe Ratios können in die Irre führen, wenn sie nicht um den Einfluss der seriellen Korrelation bereinigt werden.
 
 ## Funktionsweise
 

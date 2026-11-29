@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Volatilitätsrisiko
@@ -70,6 +70,31 @@ aktualisiert: 2026-11-05
 - Hohe Gebühren sind für Pensionsfonds schwer zu rechtfertigen, wenn der Verkauf von Volatilität der eigentliche Performancetreiber ist.
 - Der Ausstieg aus diesen gleichgerichteten Positionen verheißt nichts Gutes, und Fonds von Hedgefonds liefern bei medianen Korrelationen von 0,65 keinen Diversifikationsnutzen.
 - Unter den Rohstoffindizes 1991–2005 hat der GSCI mit 6,3 Prozent eine höhere Volatilität als der DJ-AIG mit 4,4 und der CRB mit 2,9 Prozent.
+- Andrew Lo schrieb 2012, Buy and Hold funktioniere nicht mehr, die Volatilität sei zu bedeutend, und fast jedes Asset könne plötzlich viel riskanter werden.
+- Berkshire Hathaway verlor seit 1998 zweimal fast 50 Prozent seines Marktwerts.
+- Schwere Marktverluste können Anleger zur Überreaktion bringen und vorübergehende Rückschläge dauerhaft machen, wenn sie Positionen vorzeitig schließen.
+- Wegen zunehmender Integration und Korrelation schützt eine Diversifikation über mehrere Anlageklassen nicht mehr vor schweren Verlusten; El-Erian sagte, Diversifikation allein reiche nicht mehr, um Risiko zu dämpfen.
+- Mandelbrot: auch ohne Autokorrelation der Preise ist die Volatilität über die Zeit korreliert, große Ausschläge clustern, überdurchschnittliche Bewegungen werden wahrscheinlich, die Richtung bleibt unbekannt; CAPM und verwandte Modelle unterschätzen das Marktrisiko und das Kapital, das Institute halten sollten.
+- Das größte Problem des Black-Scholes-Modells ist die Ungenauigkeit bei extremen Kursbewegungen: die zugrunde liegende Lognormalverteilung kann die Wahrscheinlichkeit riskanter Ereignisse um den Faktor 10 unterschätzen.
+- Kandasamy und Koautoren zeigten 2014, dass steigende Marktvolatilität das Cortisol der Anleger anhaltend erhöht und sie risikoaverser macht; physiologische Verschiebungen der Risikopräferenz können Marktinstabilität mitverursachen.
+- Preismodelle gaben manchen Nutzern ein falsches Sicherheitsgefühl; Merrill Lynch warnte nach LTCM 1998, mathematische Risikomodelle könnten mehr Sicherheit vortäuschen, als gerechtfertigt ist, und die Abhängigkeit solle begrenzt werden, damals hörte niemand darauf.
+- Schwellenländer fügen vor allem zusätzliche Volatilität und Unsicherheit hinzu, was im Allgemeinen unerwünscht ist.
+- Von Januar 1975 bis Dezember 2011 hatte der GSCI 6,1 Prozent Jahresrendite bei 19,3 Prozent Standardabweichung, fünfjährige Treasury Bonds 7,7 Prozent bei 4,3 Prozent.
+- CTA-Anleger erzielten nach Gebühren wenig mehr als Treasury Bills und trugen dabei eine Volatilität wie bei Aktien.
+- Buyout-Fonds waren deutlich riskanter als der S&P 500 und hatten historisch signifikant höhere Überschussrenditen.
+- Nach Higson und Stucke (2012) gibt es über die 28 Jahre bis 2008 einen Abwärtstrend der absoluten Buyout-Renditen.
+- Die Überschussrenditen der Buyout-Fonds wurden großteils von den besten 10 Prozent der Fonds getragen, die sich im Voraus schwer erkennen ließen.
+- Venture-Capital-Fonds hatten über 40 Jahre 13,4 Prozent Jahresgewinn gegen 12,4 Prozent beim S&P 500 und 14,4 Prozent beim S&P SmallCap Growth, bei höherer Volatilität.
+- Goetzmann und Kumar (2008) finden bei 60.000 US-Privatanlegern von 1991 bis 1996 unterdiversifizierte Portfolios, die hochvolatil sind.
+- Die höhere Volatilität unterdiversifizierter Portfolios kann nach Goetzmann und Kumar (2008) die schlechten Timing-Entscheidungen der Anleger verschärfen.
+- Kumar (2009) beschreibt Lotterieaktien als niedrig bepreist und mit hoher Volatilität oder hoher Schiefe.
+- Privatanleger neigen dazu, überemotional auf Marktvolatilität zu reagieren.
+- Aktien sind viel volatiler als Anleihen. Deshalb dominiert die Aktienbewegung das Risiko im 60/40, das mit einer Korrelation von 0,92 zum S&P 500 den größten Teil des Aktienmarktrisikos behält und aus Risikosicht überwiegend ein Aktienportfolio ist.
+- Das 60/40 mit zwölfmonatigem absolutem Momentum behält dieselbe Rendite wie der normale MSCI-US-Index bei nur halber Volatilität.
+- Volatilität und Korrelation sind von Natur aus instabil und nichtstationär. Eine Gewichtung mit dem Kehrwert der Volatilität übernimmt dieses Schätzrisiko.
+- Gold hat im Parity-Portfolio die höchste Volatilität und wird deshalb nur mit 20 Prozent gewichtet, während Anleihen 40 Prozent erhalten.
+- Die Differenz der Monatsrenditen des Parity-Portfolios mit und ohne absolutes Momentum zeigte 2008 bis 2009 etwas erhöhte Volatilität. Die durchschnittlichen Renditedifferenzen blieben über die Zeit konstant.
+- Das einfache 60/40 senkt die Volatilität gegenüber einem reinen Aktieninvestment nur teilweise, weil die Aktienvariation den größten Teil der Portfoliovariation erklärt.
 
 ## Funktionsweise
 
@@ -91,6 +116,9 @@ aktualisiert: 2026-11-05
 
 ## Beispiele
 
+- Am 19. Oktober 1987 fiel der S&P 500 um 22 Prozent an dem Tag und um über ein Drittel in anderthalb Tagen; der Brady Report schrieb ein Drittel der Verkäufe der Portfolio Insurance zu, die den Verkaufsdruck verstärkte.
+- 1970 gab es fast keinen Handel in Finanzderivaten, 2004 betrugen ausstehende Kontrakte 273 Billionen Dollar; Derivate trugen zu LTCM, Orange County, Barings und der Krise 2007 bis 2008 bei.
+- Praktiker ersetzten Black-Scholes längst durch ein realistischeres Binomialmodell; Akademiker zählen es weiter zu den großen Entdeckungen der modernen Finanztheorie.
 
 ## Unterschiedliche Quellenpositionen
 

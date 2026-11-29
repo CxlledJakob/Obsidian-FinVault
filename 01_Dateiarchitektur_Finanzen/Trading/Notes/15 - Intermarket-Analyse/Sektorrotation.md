@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Sektorrotation
@@ -51,9 +51,17 @@ aktualisiert: 2026-11-05
 - Weitere Zwölfmonatswerte: Earnings Momentum t = −2,4 und adjustiertes R² 0,10, OECD-Frühindikator t = −2,22 und 0,06, prognostiziertes BIP t = −1,97 und 0,05.
 - Auf 1 und 3 Monaten bleibt die Erklärungskraft klein: ISM beide Horizonte R² 0,00, MCI über 1 Monat t = 2,5 und R² 0,02, über 3 Monate R² 0,00.
 - Die Zahl signifikanter Beziehungen übersteigt die auf Assetklassenebene deutlich. ISM und MCI stechen beim Timing des zyklisch-defensiven Wechsels hervor.
+- Die Daten beginnen im Januar 1992. Die Strategie verbrachte 77 Prozent der Zeit in Aktien und 23 Prozent in US-Aggregate-Bonds. Verglichen wird 1993 bis 2013 mit dem S&P 500, mit monatlich rebalancierten gleichgewichteten Sektoren und mit 77 Prozent gleichgewichteten Sektoren plus 23 Prozent Aggregate Bonds.
+- Monatliches Sektor-Rebalancing erfasst etwas Mean-Reversion-Gewinn für alle diese Portfolios außer dem S&P 500.
+- Absolutes Momentum liefert in dieser Rotation höhere Rendite und wesentlich niedrigeren Drawdown als relatives Momentum allein. Dual Momentum verbindet beides.
+- Moskowitz und Grinblatt (1999) erzielten mit einer branchenbasierten Momentum-Strategie dieselben durchschnittlichen Monatsrenditen wie mit Einzelaktienmomentum. Sektoren eng verwandter Branchen sind leichter umzusetzen und haben erheblich niedrigere Transaktionskosten.
+- Sie postulierten, die Branchenkomponenten seien die primäre Quelle der Aktienmomentum-Gewinne und die Strategie entschädige für Branchenrisiko.
 
 ## Funktionsweise
 
+- Dual Momentum Sector Rotation rotiert in einen gleichgewichteten Korb der stärksten US-Aktiensektoren nach Relative-Strength-Momentum und verlässt alle Aktien, wenn absolutes Momentum einen Abwärtstrend des US-Marktes anzeigt. Der sichere Hafen ist der Barclays Capital U.S. Aggregate Bond Index.
+- Die elf nicht überlappenden Morningstar-Sektoren sind Technologie, Industrie, Energie, Kommunikationsdienste, Immobilien, Finanzdienstleistungen, zyklischer Konsum, Grundstoffe, Versorger, defensiver Konsum und Gesundheit.
+- Vor Markthochs kann die Rotation in defensive Sektoren wie defensiven Konsum und Versorger gehen. Diese halten nach den Hochs oft, noch bevor das absolute Momentum sämtliche Aktienpositionen verlässt.
 
 ## Voraussetzungen
 

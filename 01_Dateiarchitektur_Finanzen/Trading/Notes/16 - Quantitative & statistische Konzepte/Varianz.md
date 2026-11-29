@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Varianz
@@ -271,6 +271,10 @@ aktualisiert: 2026-11-05
 - Daraus folgt σ11,t gleich g11,t und σ22,t gleich g22,t plus q21,t zum Quadrat mal g11,t. Allgemein ist die bedingte Varianz der i-ten Komponente die Summe der Produkte aus quadriertem Regressionskoeffizienten qiv,t und Varianz gvv,t für v von 1 bis i.
 - Die Varianzprognosen des Constant-Correlation-GARCH betreffen die marginalen bedingten Varianzen der einzelnen Schocks. Die Ein-Schritt-Prognose ist alpha0 plus alpha1 mal den aktuellen quadrierten Schocks plus beta1 mal dem aktuellen Varianzvektor.
 - Im stationären Fall sind die unbedingten Varianzen (I minus alpha1 minus beta1) hoch minus 1 mal phi0, vorausgesetzt alle Eigenwerte von alpha1 plus beta1 sind positiv und kleiner als 1.
+- Markowitz definierte effiziente Portfolios als jene mit der höchsten erwarteten Rendite bei gegebener Volatilität oder der niedrigsten Volatilität bei gegebener erwarteter Rendite und nannte das Mean-Variance-Optimization.
+- Die Kovarianz ist die Kombination aus Korrelation und Volatilität; MVO wird instabil, wenn diese Matrix schlecht konditioniert ist.
+- Manche MVO-Nutzer ignorieren unzuverlässige Renditeinputs und nehmen ein Minimum-Varianz-Portfolio.
+- Bei Streuung über Branchen lässt sich im CAPM die gewünschte erwartete Rendite und Volatilität über das durchschnittliche Beta ansteuern.
 
 ## Voraussetzungen
 
@@ -283,6 +287,7 @@ aktualisiert: 2026-11-05
 - Bei Finanzbeobachtungen, die nicht unabhängig sind, nennt der Text den sequenziellen Bootstrap als Mittel, die Korrelation und damit die Varianz der gebaggten Prognose zu senken.
 - Werden Labels aus der Rendite über 100 Bars gebildet, soll je Schätzer nur 1 Prozent der Beobachtungen gezogen werden, damit die Ziehungen nicht redundant werden und die Varianz nicht stehen bleibt.
 - Die Varianzreduktion außer Stichprobe ist für Risk-Parity-Investoren wegen ihres hohen Hebels entscheidend.
+- Der iShares-Momentum-ETF gewichtet seine Positionen nach Volatilität.
 
 ## Regeln und Kriterien
 
@@ -295,6 +300,9 @@ aktualisiert: 2026-11-05
 - Schätzfehler der Varianz sind unvermeidlich, und die künftige Varianz muss nicht der historischen entsprechen.
 - Kelly über mehrere Strategien ist nur optimal, wenn auch die Volatilitäten unverändert bleiben.
 - Die Parameter einer Normalmischung, etwa der Bernoulli-Anteil α, sind schwer zu schätzen. Die statistische Modellierung mit nichtnormalen stabilen Verteilungen ist schwierig.
+- Mandelbrot zeigte, dass Marktpreise keiner Normalverteilung folgen, sondern einer mit instabiler Varianz und dickeren Rändern, von ihm als Cauchy-Verteilung identifiziert, auch stable Paretian, Pareto-Levy oder Levy-Mandelbrot genannt; die unbeschränkte, nicht endliche Varianz war schwer zu rechnen.
+- High-Volatility-Aktien lieferten empirisch nicht den Renditevorteil, den das Drei- oder Vier-Faktor-CAPM vorsah.
+- Relatives Momentum senkt die Volatilität kaum und kann sie gegenüber Buy-and-Hold sogar erhöhen.
 
 ## Beispiele
 

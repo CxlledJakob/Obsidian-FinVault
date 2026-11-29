@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Liquiditätsrisiko
@@ -33,6 +33,14 @@ aktualisiert: 2026-11-05
 - Akers und Staub (2003): Die Gesamtrendite einer Timber-Anlage kann bei rund 8 Prozent liegen und enthält offensichtlich eine Illiquiditätsprämie. Kein Pensionsfonds wird voraussichtlich einen hoch bedeutenden Anteil in ein hoch illiquides Asset legen. Bei 8 Prozent kann es trotzdem attraktiv sein.
 - Viele Hedgefonds halten schwer zu bewertende OTC-Titel oder illiquide Assets. Asness et al. (2001) bilden das Beta deshalb als Summe der Ladungen auf die laufende und die verzögerten Monatsmarktrenditen.
 - Institutionen kaufen mit hoher Persistenz liquide Growth-Aktien. Das Verkaufsportfolio besteht allgemein aus weniger liquiden Value-Aktien mit schwachen vergangenen Renditen, und gerade diese verkauften Titel performen danach besser.
+- Schwellenländer sind teilweise dünn und illiquide und teurer zu handeln und zu verwalten.
+- Aggregation und Ansteckung können das Liquiditätsrisiko von Schwellenmärkten verstärken.
+- In der russischen Schuldenkrise erlitten Schwellenmärkte bis nach Singapur große Kapitalabflüsse und extreme Preisvolatilität.
+- Hedgefonds-Risiken sind hoch wegen hohem Hebel, fehlender Transparenz und begrenzter Liquidität.
+- Private Equity umfasst mehrere langfristig illiquide Strategien, darunter Leveraged Buyouts, Venture Capital, privates Wachstumskapital und Distressed Capital.
+- Private-Equity-Fonds verlangen gewöhnlich eine Sperrfrist des eingesetzten Kapitals von fünf bis sieben Jahren.
+- Venture-Capital-Fonds tragen höhere Volatilität, Illiquidität und Survivorship-Risiko.
+- Nur 60 bis 75 Prozent der Venture-Capital-Fonds haben mehr als zehn Jahre überlebt.
 
 ## Funktionsweise
 

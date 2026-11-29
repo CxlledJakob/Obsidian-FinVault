@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Regime Switching
@@ -95,6 +95,8 @@ aktualisiert: 2026-11-05
 - In Zustand i gilt rt = βi√ht + √ht εt und ht = αi0 + αi1 ht−1 + αi2 a²t−1; die Übergänge sind P(st = 2 | st−1 = 1) = e1 und P(st = 1 | st−1 = 2) = e2 mit 0 < ei < 1, und ein kleines ei bedeutet Verharren im Zustand i mit erwarteter Dauer 1/ei.
 - Zur Identifizierbarkeit gilt β2 > β1, sodass Zustand 2 die höhere Risikoprämie trägt; die Beschränkung dient nur der eindeutigen Beschriftung der Zustände.
 - Weil die Rendite von der Volatilität abhängt, ist sie seriell korreliert; künftige Zustände sind unbekannt, die Prognose ist eine Mischung über Zustandskonfigurationen, und die Punktprognose hat oft hohe Unsicherheit.
+- Das Parity-Portfolio mit Absolute Momentum umging durch Anpassung an den Regimewechsel die großen Aktienmarkteinbrüche seit Datenbeginn 1974.
+- Trendbestimmung durch Absolute Momentum kann die Persistenz von Regimes nutzen.
 
 ## Funktionsweise
 

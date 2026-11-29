@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Trendfolge
@@ -19,6 +19,7 @@ aktualisiert: 2026-11-05
 ## Kurzdefinition
 
 - Trends sind große, lang anhaltende Änderungen des Niveaus einer Reihe; sie machen feste Schwellenregeln unpraktisch und kommen häufig bei Assetpreisen wie dem S&P 500 und bei Renditen wie der AAA-Anleiherendite vor.
+- Trendfolge ist eine Strategie aus Berechnungen oder Techniken, die vergangene Preise nutzen, um die allgemeine Richtung eines Marktes zu bestimmen.
 
 ## Kernaussagen
 
@@ -94,12 +95,92 @@ aktualisiert: 2026-11-05
 - Trendfolge bedeutet meist, eine Einstiegsgelegenheit zu identifizieren und schnell auszusteigen, wenn sich der Trend nicht entwickelt. Man kann mit wenigen Trades viel Geld verdienen, hat aber unterwegs viele Verlusttrades.
 - Alternativ kann ein Trendtrader eine Position durch Widrigkeiten halten, um langfristig zu profitieren; das bedeutet meist, große Drawdowns zu akzeptieren.
 - Ehlers meint, Trendhandel funktioniere, weil der Gesamtmarkt unbegrenzt ist und durch Wirtschaftswachstum und Inflation einen Aufwärtsdrall hat.
+- Dual Momentum ist die Kombination aus Relative Strength und Trendfolge, eingeführt in zwei preisgekrönten Papers von Antonacci.
+- Antonacci’s Paper heißt Absolute Momentum: A Simple Rule-Based Strategy and Universal Trend-Following Overlay.
+- Andrew Lo schrieb 2012, Buy and Hold funktioniere nicht mehr, weil die Volatilität zu bedeutend sei und fast jedes Asset plötzlich viel riskanter werden könne.
+- Nötig sei ein Paradigma, das sich dynamisch an das Marktrisiko anpasst und langfristig Überrenditen bei begrenztem Abwärtsrisiko ermöglicht.
+- Trendfolge ist eine Form des Momentum-Investierens; Livermore sagte, großes Geld liege nicht in Einzelschwankungen, sondern darin, den Gesamtmarkt und seinen Trend zu erfassen.
+- Ricardo sagte 1838, Verluste abzuschneiden und Gewinne laufen zu lassen.
+- Momentum war stets der Motor des spekulativen Rohstoffhandels.
+- Die großzügige Rohstoff-Risikoprämie der Spekulanten von den 1970ern bis in die 1990er war in den 2000ern weitgehend verschwunden, weil die Zahl der Spekulanten stark gestiegen war und sich die begrenzte, von Hedgern gestellte Prämie auf mehr Teilnehmer verteilte.
+- Rohstoffhandel hat Kapazitätsgrenzen; einige der besten Trader geben Anlegergelder zurück und handeln vor allem eigene Konten.
+- Der Autor nutzte nach fast 20 Jahren wieder systematisches Preismomentum, um Markttrends auszunutzen, im Kern dasselbe Prinzip.
+- Managed Futures nutzen typischerweise Trendfolgemethoden und handeln die Long- und die Short-Seite der Rohstoff-Futures.
+- Jede Überschussrendite aus aktiv verwalteten Futures hängt weiter davon ab, die Risikoprämie der kommerziellen Hedger einzufangen, oder sie stammt aus der schwierigen Aufgabe, andere Spekulanten zu überlisten.
+- In den 1980er Jahren erlaubte eine reichliche Rollprämie vielen CTAs zu prosperieren.
+- In den letzten Jahren konkurrieren viel mehr Spekulanten um dieselben Trendfolgegewinne, sodass attraktive risikobereinigte Renditen deutlich schwerer zu erzielen sind.
+- Die Konkurrenz der Spekulanten untereinander ähnelt der aktiven Aktienverwaltung, in der alle dieselben Informationen haben.
+- Bei Aktien gibt es eine Aufwärtsdrift und eine belegte Risikoprämie, bei Rohstoffen nicht.
+- Forschung zum tatsächlichen Futures-Handel seit Mitte der 1980er bestätigt fehlende Profitabilität quantitativer Timing-Strategien.
+- Marshall, Cahan und Cahan (2008) fanden über 7.000 Regeln aus fünf Familien auf 15 großen Rohstoffmärkten von 1984 bis 2005 nach zwei Bootstrap-Verfahren und Data-Snooping-Bereinigung nicht profitabel.
+- Das verwaltete Futures-Vermögen stieg von 50,9 Milliarden Dollar 2007 auf 325 Milliarden Dollar 2014.
+- Die durchschnittliche Rendite von Managed Futures ist seit 2007 negativ, und die rollierende Jahresrendite ist seit 21 Monaten negativ.
+- Nach Survivorship- und Backfill-Bereinigung lag die CTA-Überschussrendite über Treasury Bills 1994 bis 2012 bei 1,8 Prozent pro Jahr, die Gebühren bei 4,3 Prozent.
+- 2008 stieg der Credit Suisse Managed Futures Index um 17,6 Prozent, das letzte Jahr mit einem Gewinn für Managed Futures, während der S&P 500 um 38,4 Prozent fiel.
+- Hurst, Ooi und Pedersen (2014) erreichten auf 58 liquiden Futuresmärkten von Juni 1985 bis Juni 2012 mit einer einfachen trendfolgenden Absolute-Momentum-Strategie vor Kosten vergleichbare CTA-Ergebnisse und umgingen damit die hohen Gebühren.
+- Absolutes Momentum ist die eigentliche Trendfolge, mit dem Ziel, Buffetts erster Regel zu folgen und kein Geld zu verlieren.
+- Trendfolgemethoden haben langsam akademische Anerkennung gefunden und gelten für viele nicht mehr als Voodoo Finance.
+- Eine Reihe von Forschern findet Profitabilität und bescheidene Vorhersagekraft von Trendfolgemethoden und Signalen der technischen Analyse.
+- Lemperiere et al. (2014), Two Centuries of Trend Following, finden hoch signifikante anomale Überschussrenditen einer exponentiell gewichteten Glättung auf Aktienindizes, Rohstoffe, Währungen und Anleihen in sieben Ländern, stabil über Zeit und Assetklasse und für Aktienindizes und Rohstoffe zurück bis 1800.
+- In einem Sinn ist jedes Momentum Trendfolge: relative Stärke betrachtet den Trend eines Assets gegen ein anderes, absolutes Momentum den Trend gegen die eigene Vergangenheit.
+- Beide Formen identifizieren Preisstärke, die wahrscheinlich anhält.
+- Die Forschung hat relatives Momentum 20 Jahre lang gründlich geprüft und trendfolgendes absolutes Momentum bis vor kurzem weitgehend ignoriert.
+- Gerald Tsai, ein bekannter diskretionärer Momentum-Anleger, verlor seinen Vorsprung rasch, als er eine Änderung der Marktrichtung nicht erkennen konnte.
+- In der heutigen hohen Investmentvolatilität sollten aktiv Investierende irgendeine Form von Schutz nutzen.
+- Absolutes Momentum senkt das Abwärtsrisiko stark, indem es in Bärenmärkten früh aussteigt, im Sinn der Regel von Paul Tudor Jones, starke Verteidigung sei wichtiger als starker Angriff.
+- 2010 begann der Autor, absolutes Momentum zu untersuchen, indem er risikoreiche Assetrenditen mit den Renditen kurz- und mittelfristiger Anleihen verglich, die gewöhnlich stärker sind als Aktien, wenn Aktien abwärts trendeln.
+- Ein Papier von 2013, Absolute Momentum: A Universal Trend-Following Overlay, zeigt den Nutzen als Trendfolge-Overlay und als eigenständige Strategie und bestätigt den 12-Monats-Lookback.
+- Dasselbe Papier zeigt, dass absolutes Momentum Risk-Parity-Portfolios verbessern kann, indem es ihr Anleihe-Exposure und ihren Hebelbedarf senkt.
+- Absolutes Momentum ist langfristige Trendfolge und reagiert nicht auf kurze Marktkorrekturen wie die vom Oktober 1987.
+- Scharfe Korrekturen erzeugen oft überverkaufte Bedingungen und schnelle Markterholungen, deshalb kann das Ausbleiben einer Reaktion vorteilhaft sein.
+- Langfristige Gipfel brauchen gewöhnlich Zeit, weil die Märkte von Akkumulation in Distribution übergehen, und Techniker suchen dabei nach Doppeltops oder Kopf-Schulter-Formationen.
+- Die Regel konnte die exakten Gipfel 1981, 1989, 2000 und 2007 nicht treffen, gab vor dem Ausstieg aber relativ wenig Gewinn zurück und brachte das Kapital früh in jedem Bärenmarkt aus der Gefahrenzone.
+- In Bullenmärkten bleibt sie gewöhnlich ruhend und steigt wieder ein, wenn der Trend positiv wird.
+- Trendfolge hinkt der Marktaktion typischerweise hinterher.
+- Der langfristige Nettoeffekt dieser Verzögerung ist für GEM trotzdem sehr positiv.
+- GEM lag hinter dem ACWI zurück, wenn der Markt aus tief überverkauften Bärenlagen scharf erholte, so Anfang 1975, Ende 2002 und Anfang 2009.
+- Vor den 2000er Jahren bestand unter den meisten Akademikern Einigkeit, dass Market Timing nicht funktioniert. Malkiel (1995) nannte technische Analyse der akademischen Welt ein Gräuel.
+- Nach Brock et al. (1992), Simple Technical Trading Rules and the Stochastic Properties of Stock Returns, änderte sich die akademische Haltung zu technischer Analyse und Trendfolge langsam. 26 Regeln auf dem DJIA von 1897 bis 1986 stützten technische Handelsstrategien.
+- Brock et al. verringerten den Data-Snooping-Bias durch das Berichten aller möglichen Ergebnisse, einen sehr langen Datensatz und Robustheitsprüfungen über Teilperioden und gehörten zu den Ersten, die Standardtests mit dem Bootstrap erweiterten.
+- Fang, Jacobsen und Qin (2013) fanden schwache Out-of-Sample-Performance, als sie dieselben 26 Regeln auf 25 Jahre neuer Daten erneut testeten.
+- Park und Irwin (2007): Unter 95 modernen Studien von 1988 bis 2004 waren 56 positiv, 29 negativ und 19 gemischt. Die meisten litten unter Data Snooping, nachträglicher Regelauswahl und unzureichender Berücksichtigung von Risiken und Transaktionskosten.
+- Bajgrowicz und Scaillet (2012) wandten 7.846 Handelsregeln auf den täglichen DJIA von 1897 bis 2011 an. Mit der False-Discovery-Rate-Korrektur hätten Anleger die besten Regeln nie im Voraus wählen können, und Transaktionskosten hätten vorhandene Gewinne beseitigt.
+- Fang, Qin und Jacobson (2014): 93 Marktindikatoren, 50 zum Sentiment und 43 zur Marktstärke, auf S&P-500-Daten von im Schnitt 54 Jahren. Nach Kosten schlug keiner Kaufen und Halten auf risikobereinigter Basis, und keine Prognosekraft für künftige Aktienrenditen war erkennbar.
+- Data Mining nach neuen Handelsregeln ist gefährlich. Bootstrapping kann Konfidenzniveaus stützen, genaue Zeitreihen-Simulationen setzen aber Ergodizität und Stationarität voraus, die Finanzmärkte nicht erfüllen.
+- Die Einfachheit und Robustheit des absoluten Momentums gibt ihm einen Vorsprung gegenüber unbewiesenen alternativen Trendfolgemethoden.
+- Gleitende Durchschnitte gehören zu den populärsten und ältesten praktischen Methoden, Preistrends zu bestimmen. Gordon zeigte 1968 auf Daten von 1897 bis 1967 die siebenfache Rendite, wenn der DJIA über seinem 200-Tage-Durchschnitt lag, gegenüber Zeiten darunter.
+- Absolutes Momentum ist von Natur aus Trendfolge, weil die eigene vergangene Überschussrendite die künftige Performance vorhersagt.
+- Trendfolgemethoden haben in der akademischen Diskussion langsam Anerkennung gefunden, genannt werden Brock, Lakonishok und LeBaron (1992), Lo, Mamaysky und Wang (2000), Zhu und Zhou (2009) sowie Han, Yang und Zhou (2011).
+- Absolutes Momentum funktioniert in extremen Marktumgebungen, über Rohstoffe, Aktienindizes, Anleihemärkte und Währungspaare und zurück bis zur Jahrhundertwende, nach Hurst, Ooi und Pedersen (2012).
+- Zhou und Zhu (2014) identifizieren Gleichgewichtsrenditen aus der Risikoteilung, die trendfolgende Regeln wie absolutes Momentum bereitstellen. Brown und Jennings (1989) bauten ein rationales Gleichgewichtsmodell auf historischen Preisen und technischer Analyse.
+- Trotz der Forschung ist niemand sicher, warum es funktioniert. Die häufigsten Erklärungen sind behavioral: Anchoring, Herding und der Dispositionseffekt.
+- Risikomanagement, das in schwachen Märkten verkauft und in starken kauft, kann Trends verlängern, nach Gârleanu und Pedersen (2007). Confirmation Bias behandelt jüngere Kursbewegungen als repräsentativ für die Zukunft und schichtet Kapital in kürzlich gestiegene Anlagen.
+- Als regelbasierter Ansatz kann absolutes Momentum den Regimewechsel erkennen und sowohl allein als auch als Trendfolge-Overlay erheblichen Wert hinzufügen, geprüft an Aktien, Anleihen, realen Assets, einem 60/40-Portfolio und einem einfachen Risk-Parity-Portfolio.
+- In der Sektorrotation nimmt trendfolgendes absolutes Momentum alle Aktienpositionen heraus, nachdem defensive Sektoren wie Versorger und defensiver Konsum einen Markthoch oft schon eine Weile getragen haben.
+- Das trendfolgende Market Timing des zwölfmonatigen absoluten Momentums kann heute wertvoller sein als in der Vergangenheit, weil die Welt stärker vernetzt ist, die Asset-Korrelationen höher liegen und Diversifikation allein das Abwärtsrisiko schlechter senkt.
+- Auf das 60/40 gelegt, erreicht dieses Overlay Marktrenditen bei einem vernünftigeren Abwärtsrisiko: dieselbe Rendite wie der normale MSCI-US-Index, halbe Volatilität und ein um mehr als 70 Prozent niedrigerer Maximum Drawdown.
+- Auf dem nichtparametrischen Parity-Portfolio hält die Trendfolge-Überlagerung über alle Dekaden die höchste Sharpe Ratio und den niedrigsten Drawdown und gleicht die Korrelation zu Aktien und Anleihen an.
+- Jedes einzelne Asset, von MSCI US und MSCI EAFE über Treasuries, Credit, High Yield, REITs und den GSCI bis zu Londoner Gold, zeigt mit der zwölfmonatigen Trendfolge-Überlagerung höhere Sharpe Ratio, niedrigeren Maximum Drawdown und mehr profitable Monate, 1974 bis 2012.
+- Absolute Momentum ist trendfolgend und kann Festzinsanlagen in Phasen steigender Zinsen verlassen.
+- Trendbestimmung durch Absolute Momentum hilft, Abwärtsrisiko zu steuern, Regimepersistenz zu nutzen und höhere risikobereinigte Renditen zu erzielen.
+- Der Anhang behandelt Absolute Momentum als einfache regelbasierte Strategie und als universelles Trendfolge-Overlay.
+- Dieser Risk-Parity-Ansatz kommt mit einer dauerhaften Festzinsquote von 40 Prozent aus, ermöglicht durch Absolute Momentum.
+- Einfaches Absolute Momentum kann eine kostengünstigere Alternative zu Managed Futures sein (Hurst, Ooi und Pedersen 2014).
+- Trendfolgemethoden neigen oft zu positiver Schiefe.
+- Trendfolgemethoden können negative Schiefe und das zugehörige linke Tail Risk verringern (Rulle 2004).
+- Cowles und Jones (1937) belegten die 12-Monats-Look-back-Periode mit US-Aktien von 1920 bis 1935, und Moskowitz et al. (2012) fanden 12 Monate als beste Periode für Absolute Momentum auf 58 liquiden Futuresmärkten von 1969 bis 2009.
+- Absolute Momentum ist der trendfolgende Bestandteil von Dual Momentum und wird mit relativem Stärke-Preismomentum kombiniert.
+- Trendfolge wird mit gleitenden Durchschnitten verbunden.
+- Trendfolge wird mit Momentum verbunden.
 
 ## Funktionsweise
 
 - Der gleitende Durchschnitt und der Alexander-Reversal-Filter, auch Zickzack-Filter genannt, definieren variable Schwellen für trendbehaftete Reihen.
 - Die Moving-Average-Cross-Regel setzt die Ausgabe auf +1, wenn die Zeitreihe über ihrem gleitenden Durchschnitt liegt, und auf −1, wenn sie darunter liegt.
 - Trendbehaftete Reihen lassen sich durch Differenzen oder Verhältnisse in eine stationäre Reihe überführen, damit anschließend feste Schwellen möglich sind.
+- Donchian hielt Preisbewegungen in Aktien und Rohstoffen oft für zu optimistisch oder pessimistisch, weil sie Emotionen spiegeln, und glaubte, Trendfolger könnten von dieser Überdehnung profitieren.
+- Ein gleitender Durchschnitt bildet fortlaufend Mittelwerte aus verschobenen Datenteilmengen, glättet kurzfristige Schwankungen und zeigt längerfristige Trends.
+- Technische Analyse prognostiziert die Marktbewegung, indem sie die Marktdaten selbst analysiert.
 
 ## Voraussetzungen
 
@@ -131,6 +212,9 @@ aktualisiert: 2026-11-05
 - Die Fractional Position innerhalb eines Themas setzt die Positionsgröße proportional zum Nettoanteil der einfachen Regeln, die long oder short signalisieren.
 - DTF-Regel 2 erlaubt die Ausführung nach der Umkehr des kleineren Zeitrahmens in Richtung des größeren; mindestens zwei Momentum-Zeitrahmen sollen dieselbe Richtung haben, sonst ist der Trader stark im Nachteil.
 - DTF-Regel 1 lautet, nur in Richtung des Momentumtrends des größeren Zeitrahmens zu handeln, außer die Momentum-Position ist overbought oder oversold.
+- Gartley führte 1935 in Profits in the Stock Market trendfolgende gleitende Durchschnitte ein.
+- Donchian legte 1949 den ersten Managed-Futures-Fonds auf und startete 1960 einen wöchentlichen Newsletter mit einem Trendfolgesystem aus 5- und 20-Tage-Durchschnitten; seine 4-Wochen-Kanalausbruchsmethode inspirierte Ed Seykota und Richard Dennis.
+- Dennis lehrte den Turtle Traders eine Version des Donchian-Kanalausbruchs, mehrere wurden sehr erfolgreiche CTAs; Seykota entwickelte das erste großmaßstäbliche kommerzielle computergestützte Handelssystem und später Ed’s Six Step Program für andere Trendtrader.
 
 ## Risiken und Grenzen
 
@@ -155,6 +239,7 @@ aktualisiert: 2026-11-05
 - Seit 1995 wertete der Dollar gegen den Yen auf, mit kurzer Pause 1997, bei positivem Zinsdifferential. Der Carry, Leihe in Yen und Kauf von Dollar-Assets, galt als hoch profitabel und wurde von fast allen massiv genutzt.
 - Nach dem russischen Ausfall im August 1998 fiel der Dollar bis Anfang Oktober noch relativ geordnet um weniger als 10 Prozent gegen Yen und D-Mark. In der Woche ab dem 5. Oktober schloss er 15 Prozent schwächer gegen den Yen.
 - Portfolio Insurance, dynamisches Hedging und informelle Stop-Losses spielten im Crash 1987 eine große Rolle und werden als positives Feedback gedeutet, nach Shiller 1987 und 1989.
+- Berkshire Hathaway verlor seit 1998 bei zwei Gelegenheiten fast 50 Prozent seines Marktwerts.
 
 ## Unterschiedliche Quellenpositionen
 

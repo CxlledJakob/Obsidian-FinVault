@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Momentumfortsetzung
@@ -18,6 +18,8 @@ aktualisiert: 2026-11-05
 
 ## Kurzdefinition
 
+- Momentum ist die Tendenz von Anlagen, in ihrer Performance zu verharren: was gut gelaufen ist, läuft weiter gut, was schlecht gelaufen ist, weiter schlecht.
+- Momentum ist Persistenz der Performance: Assets, die in der jüngeren Vergangenheit höher oder tiefer tendiert haben, tendieren dazu, in naher Zukunft in derselben Richtung weiterzutrendieren.
 
 ## Kernaussagen
 
@@ -46,6 +48,14 @@ aktualisiert: 2026-11-05
 - Analysten bevorzugen Aktien, die in den letzten zwölf Monaten und über die vergangenen drei Jahre gut gelaufen sind, also die Fortsetzung beider Horizonte.
 - Die profitablere Kombination ist nach Chan und Kot (2002) die Umkehr des langen Horizonts: kurzfristige Gewinner, die langfristig Verlierer waren. Datenbasis ist der US-Markt von 1965 bis 2002.
 - Es gibt eine lange Forschung dazu, dass Momentum-Investing funktioniert. Ein reiner Screen dieser Fortsetzung ließe sich von einem Computer in einem Bruchteil der Zeit und der Kosten eines Analystenberichts erstellen.
+- Cowles und Jones fanden für 1920 bis 1935 mit einem Jahr als Einheit, dass Aktien über dem Median ausgeprägt dazu tendieren, auch im Folgejahr über dem Median zu liegen; dieselbe Basis trägt den heutigen Relative-Strength-Ansatz, und die Schlüsse gelten wie 1937.
+- Jegadeesh und Titman: die über 3 bis 12 Monate stärksten Aktien bleiben über vergleichbare künftige Perioden die stärksten, besonders bei 6 bis 12 Monaten Lookback, mit etwa 1 Prozent Monatsvorsprung, auch 1990 bis 1998 out of sample.
+- Fama und French 2008: niedrige Renditen des vergangenen Jahres tendieren zu niedrigen Renditen der nächsten Monate, hohe vergangene Renditen zu hohen künftigen.
+- Schwert 1993: Momentum war die einzige der geprüften Anomalien, die nach der Entdeckung anhielt.
+- Geczy und Samonov maßen 0,4 Prozent Fortsetzung pro Monat des oberen gegen das untere Drittel über 212 Jahre ab 1801, t-Statistik 5,7.
+- Absolute Momentum ist die Tendenz eines Assets, in seiner Performance auf Basis der eigenen Preishistorie zu verharren.
+- Absolute Momentum, gemessen an der eigenen Vergangenheit, ist eine direktere Art, Markttrends zu nutzen, um Preisfortsetzung zu bestimmen.
+- Trendbestimmung durch Absolute Momentum kann die Persistenz von Regimes ausnutzen.
 
 ## Funktionsweise
 
@@ -72,6 +82,9 @@ aktualisiert: 2026-11-05
 - In der bullischen Anleihe-Wochenperiode von Mai bis August folgte auf beide täglichen bullischen Umkehren unter der Overbought-Zone ein starker Anstieg.
 - In der bullischen Wochenperiode von der Woche endend 23. Dezember bis 18. Februar folgte auf jede der zwei täglichen bullischen Umkehren ein starker Anstieg.
 - Die täglichen bärischen Umkehren 2, 3, 4 und 5 der bärischen Wochenperiode lagen innerhalb von ein oder zwei Balken eines Swing-Hochs und wurden von handelbaren mehrtägigen Rückgängen gefolgt.
+- Levy: die stärksten 10 Prozent stiegen über 26 Wochen im Schnitt um 9,6 Prozent, die schwächsten 10 Prozent um 2,9 Prozent.
+- Livermore: großes Geld liegt nicht in den einzelnen Schwankungen, sondern darin, den Gesamtmarkt und seinen Trend zu erfassen; Preise sind nie zu hoch zum Kaufen und nie zu niedrig zum Verkaufen.
+- Ricardo sagte 1838: Verluste begrenzen, Gewinne laufen lassen.
 
 ## Unterschiedliche Quellenpositionen
 

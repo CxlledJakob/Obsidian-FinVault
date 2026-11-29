@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Rebalancing
@@ -46,6 +46,11 @@ aktualisiert: 2026-11-05
 - Unter einer Bruttohebel-Grenze, die weit unter der Summe der Kelly-Hebel liegt, ist das proportionale Herunterskalieren aller Strategien oft nicht wachstumsmaximal; dann geht die Kaufkraft in die Strategie mit der höchsten Wachstumsrate.
 - CPPI setzt das Handels-Unterkonto nur bei einem neuen High Water Mark wieder auf den Anteil D auf und überträgt bei Verlusten kein Cash; die Ordergröße fällt dadurch schneller als bei einem festen Hebel f mal D auf dem Gesamtkonto.
 - CPPI auf einem Mehrstrategien-Konto kann dazu führen, dass profitable Strategien unprofitable subventionieren und der Drawdown das ganze Bündel nie abschaltet.
+- Die Gewichte gleichgewichteter Portfolios laufen fortlaufend von ihren Zielwerten weg und erzwingen häufiges Rebalancing mit deutlich höheren Transaktionskosten.
+- Häufiges Rebalancing verkauft jüngste Gewinner und kauft jüngste Verlierer und läuft damit dem Momentum-Effekt entgegen.
+- West und Larson (2014) schreiben, Smart Beta verdiene rund 2 Prozent mehr als kapitalisierungsgewichtete Indizes, und das Rebalancing, nicht die Gewichtungsmethode, erzeuge den größten Teil dieser Mehrrendite.
+- Booth und Fama (1992) zeigen allgemein, dass Rebalancing-Gewinne aus Mean Reversion zu jährlichen Gewinnen von 2 Prozent über Benchmark-Portfolios führen.
+- Smart-Beta-Anleger können dieselbe Zusatzrendite daher möglicherweise schon mit einem rebalancierten Aktien-Anleihe- oder Sektorportfolio erzielen.
 
 ## Funktionsweise
 
@@ -72,6 +77,8 @@ aktualisiert: 2026-11-05
 - Ein RMZ-Portfolio mit konstantem Hebel 3 muss nach einem starken Fall Aktien verkaufen und nach einem Anstieg kaufen, besonders zum Marktschluss.
 - Die Teststrategie kauft DRN bei mehr als 2 Prozent Rendite vom Vortagesschluss bis 15 Minuten vor Schluss und verkauft bei weniger als minus 2 Prozent; der Exit liegt am Schluss.
 - Die Kurs-Gewinn-Dezile des MSCI-World-Tests von 1980 bis 2005 werden jährlich zu Jahresbeginn neu gebildet und ein Jahr gehalten. Die Kosten dieser Rechnung werden ignoriert und wegen des jährlichen Rebalancings als niedrig eingeschätzt.
+- Regelbasiertes Momentum kauft die stärksten 10 bis 30 Prozent über 6 bis 12 Monate, hält 1 bis 3 Monate und bewertet das Portfolio dann neu und rebalanciert es.
+- DWA bewertet und rebalanciert seine Momentum-Portfolios vierteljährlich, AQR gewöhnlich vierteljährlich, der iShares-ETF auf den MSCI USA Momentum Index halbjährlich bei Gewichtung nach Volatilität.
 
 ## Risiken und Grenzen
 
@@ -87,6 +94,7 @@ aktualisiert: 2026-11-05
 
 - Ende Januar 2009 lag das Vermögen gehebelter ETFs bei 19 Milliarden Dollar; 1 Prozent Bewegung im SPX erzwingt Käufe oder Verkäufe von etwa 17 Prozent des Market-on-Close-Volumens.
 - DRN selbst lieferte vom 12. Oktober 2011 bis 25. Oktober 2012 eine APR von 15 Prozent und eine Sharpe Ratio von 1,8.
+- Hsu, Kaleshik und Li (2012) nennen jährliche Umschlagraten von 6,7 Prozent für S&P-500-Indexing, 14 Prozent für Fundamentalindexierung, 22,9 Prozent für Equal Weight und 49,2 Prozent für Minimum Variance, Daten 1967 bis 2000.
 
 ## Unterschiedliche Quellenpositionen
 

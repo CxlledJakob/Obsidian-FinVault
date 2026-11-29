@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Self-Attribution Bias
@@ -65,9 +65,13 @@ aktualisiert: 2026-11-05
 - Auspacken mildert das Überbeanspruchen von Verdienst und hat einen Preis: Es senkt Zufriedenheit und Interesse an künftiger Zusammenarbeit bei denen, die mehr beigetragen haben oder glauben, mehr beigetragen zu haben. Wir sind am glücklichsten, wenn wir uns täuschen.
 - Menschen glauben, andere handelten nach ihrer Disposition, und gleichzeitig, sie selbst handelten nach ihren Umständen. Schlechtes Verhalten wenigen schlechten Äpfeln zuzuschreiben liegt nahe; die Masse der Evidenz spricht für die situationale Sicht, dass gute Leute in der falschen Situation schlecht werden.
 - Den Erfolg von CEOs lesen wir als Folge ihrer Disposition, der fundamentale Attributionsfehler, und stehen solchen Personen in Ehrfurcht gegenüber.
+- Kahneman schrieb 2011, wir überschätzten, wie viel wir von der Welt verstehen, und unterschätzten die Rolle des Zufalls; Überkonfidenz gehört zu den robustesten Befunden der experimentellen Psychologie und kann zu suboptimalen Ergebnissen führen.
 
 ## Funktionsweise
 
+- Daniel, Hirshleifer und Subrahmanyam schlugen 1998 ein Feedback-Modell vor, das Überkonfidenz und verzerrte Self-Attribution verbindet: Anleger kaufen überkonfident und treiben Preise hoch, anschließend überreagieren sie auf bestätigende Nachrichten, was Preistrends verstärkt und positives Momentum erhält.
+- Überkonfidenz löst auch den Hindsight Bias aus, vergangene Ereignisse für vorhersehbarer zu halten, als sie waren.
+- Die Erklärungen von Barberis und Koautoren 1998 und von Daniel und Koautoren 1998 führen Momentum-Gewinne auf Marktineffizienzen aus Anlegerverhalten zurück, im Unterschied zu Hong und Stein, die Marktunvollkommenheiten betonen.
 
 ## Voraussetzungen
 

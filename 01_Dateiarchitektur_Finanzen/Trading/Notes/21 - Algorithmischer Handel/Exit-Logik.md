@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Exit-Logik
@@ -128,6 +128,11 @@ aktualisiert: 2026-11-05
 - Swing-Trades brauchen ein Sicherheitsventil für den Ausstieg, weil sie in Erwartung eines Wendepunkts eingegangen werden. Es kann auf der Haltedauer oder auf einem Preisausbruch beruhen.
 - Bei Futures mit Long und Short kann der Ausstieg aus einer Long-Position zum Einstieg in die nächste Short-Position werden. Bei Long-only kann das Short-Einstiegssignal als Ausstieg der Long-Position dienen.
 - Bei Aktien auf der Long-Seite gelingt der Ausstieg am besten, wenn ein SuperSmoother auf den Schlusskursen unter sich selbst, um einige Bars verzögert, kreuzt; das minimiert Whipsaws und unnötig frühe Ausstiege.
+- Der Ausstieg aus dem S&P 500 erfolgt, wenn die Überschussrendite der letzten 12 Monate negativ wird, und das Kapital geht in den Barclays US Aggregate Bond Index.
+- Im Index bleibt man, bis die Überschussrendite des S&P 500 wieder positiv ist.
+- Absolutes Momentum steigt nicht an den exakten Gipfeln 1981, 1989, 2000 und 2007 aus, gibt vor dem Ausstieg aber relativ wenig Gewinn zurück und verlässt den Markt früh in jedem Bärenmarkt.
+- Kurze Korrekturen wie im Oktober 1987 lösen keinen Ausstieg aus.
+- In Bullenmärkten bleibt die Position ruhend wie bei einem Stop, und anders als bei einem Stop gibt es einen Wiedereinstieg, sobald der Trend wieder positiv ist.
 
 ## Risiken und Grenzen
 

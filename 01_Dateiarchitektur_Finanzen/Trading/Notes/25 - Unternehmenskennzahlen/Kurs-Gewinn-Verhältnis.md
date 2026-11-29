@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Kurs-Gewinn-Verhältnis
@@ -18,6 +18,7 @@ aktualisiert: 2026-11-05
 
 ## Kurzdefinition
 
+- Das Shiller-CAPE über zehn Jahre ist der S&P 500 geteilt durch den Durchschnitt von zehn Jahren Unternehmensgewinnen. Der aktuelle Wert wird mit dem langfristigen Durchschnitt von etwa 17 verglichen.
 
 ## Kernaussagen
 
@@ -118,6 +119,13 @@ aktualisiert: 2026-11-05
 - Das Graham-Dodd-KGV, der fünfjährige gleitende Durchschnitt der Gewinne, steht bei US-Small-Caps bei 29 und bei US-Large-Caps bei 25.
 - Andy Lapthorne zerlegt den Markt in Dezile mit je gleich viel Marktkapital. Das oberste Dezil enthält rund sechs Aktien, das unterste rund 295. Die größten Aktien haben die niedrigsten Forward-KGVs, die kleinsten sind erheblich teurer, der eigentliche Value liegt in den Mega-Caps.
 - Im globalen Markt zeigt das Zwölfmonats-Forward-KGV nach Größendezil dasselbe Muster: Die größten Titel sind am niedrigsten bewertet.
+- Anleger suchen beim CAPE die Mean Reversion zurück zu diesem langfristigen Durchschnitt von etwa 17.
+- Historisch führten CAPE-Verhältnisse unter 10 zu künftigen jährlichen Aktienmarktrenditen von über 20 Prozent, Verhältnisse über 20 nur zu 5 Prozent.
+- Ein aktuelles CAPE von etwa 26 zeigt einen gegenüber historischen Normen teuren US-Aktienmarkt, bedeutet aber nicht notwendig, dass die Aktien nahe einem Hoch des Bullenmarktes stehen.
+- Wer 1996 ausstieg, als das CAPE ungefähr auf dem späteren Niveau lag, verpasste mehr als eine Verdopplung des US-Marktes, während das CAPE 1999 bis 2000 auf über 40 stieg.
+- Market Timing anhand der Bewertung kann das letzte Drittel eines Bullenmarktes verpassen, das nach Paul Tudor Jones oft das dramatischste ist, mit wilder Manie und parabolischen Preisen.
+- Das normale Niveau der Unternehmensgewinne kann sich über die Zeit geändert haben, und Studien vergangener CAPE-Niveaus können die Daten überangepasst haben.
+- Bewertungskennzahlen können nur eine grobe Annäherung daran geben, wie künftige Renditen aussehen könnten.
 
 ## Funktionsweise
 
@@ -142,6 +150,8 @@ aktualisiert: 2026-11-05
 - Im weiten ökonomischen Sinn müssen das Gesetz der abnehmenden Erträge und der zunehmenden Konkurrenz jede scharf aufwärts gerichtete Wachstumskurve schließlich abflachen.
 - Aus Ebbe und Flut des Konjunkturzyklus entsteht die besondere Gefahr, dass die Gewinnkurve gerade am Vorabend eines ernsthaften Rückschlags am eindrucksvollsten aussieht.
 - Graham sieht die Gefahr eines Wachstumsprogramms darin, dass der Markt für bevorzugte Titel Preise setzt, die eine konservative Projektion der künftigen Gewinne nicht ausreichend deckt. Eine Sicherheitsmarge entsteht dort nur, wenn die Zukunft konservativ gerechnet wird und gegenüber dem gezahlten Preis eine ausreichende Marge bleibt.
+- Solche extremen KGVs wären nur gerechtfertigt, wenn die Wachstumsraten so hoch wären, dass etwa der Wert der Avon-Aktie das BIP mancher Länder überstiege.
+- Kenneth Boulding sagte, wer glaube, stetiges Wachstum könne unbegrenzt weitergehen, sei entweder ein Wahnsinniger oder ein Ökonom.
 
 ## Beispiele
 
@@ -158,6 +168,8 @@ aktualisiert: 2026-11-05
 - Das Graham-Dodd-KGV der USA, der gleitende Zehnjahresdurchschnitt der ausgewiesenen Gewinne, steht noch bei hohen 25, gegen Tiefs von Bärenmärkten um 10. Top-down und bottom-up waren die Märkte nicht billig.
 - Bullische Strategen nutzen Bond-Equity-Earnings-Yield-Charts, um Aktien als billig zu zeigen, obwohl die Korrelation von Anleihe- und Aktienrenditen in den USA und in Deutschland negativ ist. Die alten Bewertungsbänder gelten nicht.
 - Das japanische Verhältnis von Anleiherendite und Gewinnrendite der Aktien bricht zusammen, sobald die Deflation kommt und die scheinbare Korrelation sichtbar wird.
+- In den 1970er Jahren lagen die KGVs der Nifty-Fifty-Glamour-Aktien extrem hoch: McDonald’s bei 68, Johnson & Johnson bei 62 und Coca-Cola bei 48.
+- Zu den sehr beliebten Large-Cap-Glamour-Aktien der Nifty Fifty gehörten Avon, Coke, Disney, IBM, Kodak, McDonald’s, Merck, Polaroid und Xerox.
 
 ## Unterschiedliche Quellenpositionen
 

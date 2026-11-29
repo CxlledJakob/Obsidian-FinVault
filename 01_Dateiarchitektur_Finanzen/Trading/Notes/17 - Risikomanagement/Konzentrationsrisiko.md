@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Konzentrationsrisiko
@@ -50,6 +50,16 @@ aktualisiert: 2026-11-05
 - Die Indexwahl ist eine strategische Entscheidung, weil die Rendite eng am Benchmark hängt. Der GSCI besteht zu 76 Prozent aus Energie, der DJ-AIG zu 33 Prozent, der CRB zu 18 Prozent.
 - Der GSCI ist damit weitgehend eine Wette auf Energie und hat 1991–2005 mit 6,3 Prozent eine höhere Volatilität als DJ-AIG mit 4,4 und CRB mit 2,9 Prozent.
 - Weitere Gewichte GSCI, DJ-AIG und CRB in Prozent: Industriemetalle 7, 18 und 12; Edelmetalle 2, 8 und 16; Landwirtschaft 10, 18 und 18; Vieh 5, 11 und 12; Softs 0, 12 und 24.
+- Sektorkonzentration ist ein weiteres Problem von Low-Volatility-Strategien.
+- Der S&P 500 Low Volatility Index investiert in die 100 Aktien des S&P 500 mit der niedrigsten Volatilität der vorangegangenen 12 Monate und beschränkt die Sektorgewichte nicht.
+- Derzeit liegen 62 Prozent des S&P Low Volatility Index in drei Sektoren und 76 Prozent in vier Sektoren.
+- Es gab Zeiten, in denen über zwei Drittel des Index in nur zwei Sektoren lagen.
+- Der PowerShares S&P 500 Low Volatility (SPLV) läuft dem defensiven, wenig volatilen SPDR Consumer Staples (XLP) sehr ähnlich.
+- Equal Weight legt wegen der gleichen Dollar-Gewichte einen viel größeren Teil des Geldes in die zahlreicheren kleineren Titel als der kapitalisierungsgewichtete S&P 500.
+- Weil Aktien viel volatiler sind als Anleihen, dominiert die Aktienmarktbewegung das Risiko eines 60/40-Portfolios. Aus Risikosicht ist es überwiegend ein Aktienportfolio, trotz der Aufteilung nach Dollar. Die monatliche Korrelation zum S&P 500 beträgt 0,92.
+- Risk Parity will das Risiko über Assetklassen angleichen, indem mehr Kapital in relativ wenig volatile Assets wie Festverzinsliche geht. Ein Aktien-Anleihe-Portfolio bräuchte mindestens 70 Prozent in Anleihen, damit Anleihen und Aktien dieselbe Risikoexposition haben.
+- Im einfacheren Parity-Portfolio hat Gold die höchste Volatilität und stellt nur 20 Prozent. Anleihen erhalten mit 40 Prozent die größte Allokation, weil sie zweimal vertreten sind. Die Aktienexposition liegt zwischen Gold und Anleihen.
+- Absolutes Momentum senkt und egalisiert in diesem Portfolio die Risikoexposition über alle Assetklassen und erreicht Risk Parity, ohne Festverzinsliche über 40 Prozent hinaus zu konzentrieren.
 
 ## Funktionsweise
 

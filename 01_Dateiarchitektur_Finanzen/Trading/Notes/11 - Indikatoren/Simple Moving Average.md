@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Simple Moving Average
@@ -55,6 +55,15 @@ aktualisiert: 2026-11-05
 - Der fünfelementige modifizierte SMA behält die Nullstelle bei der Vier-Bar-Periode und erhöht die minimale Dämpfung zwischen den beiden Nullstellen auf −20 dB, also 10 Prozent der Input-Amplitude.
 - Diese bessere Filterung kostet nur einen halben Bar zusätzliche Verzögerung, weil der Filter von vier auf fünf Elemente wächst.
 - Ein fünf-Bar-SMA hat eine Cutoff-Periode von etwa 10 Bars und zwei Bars Lag; ein SuperSmoother mit 10 Bars Cutoff hat höchstens etwa 1,5 Bars Lag, und der Unterschied wächst bei längeren Cutoff-Perioden.
+- Gartley schrieb 1935 über gleitende Durchschnitte. William Gordon (1968) half, den 200-Tage-Durchschnitt zu popularisieren.
+- Auf Daten von 1897 bis 1967 erzeugte nach Gordon der Kauf von Aktien, wenn der DJIA über seinem 200-Tage-Durchschnitt lag, die siebenfache Rendite der Zeiten, in denen der DJIA darunter lag.
+- Seit 2002 stellt Jeremy Siegel den 200-Tage-Durchschnitt in Stocks for the Long Run als Filter zur Senkung der Volatilität vor.
+- Faber (2007) setzt den 200-Tage-Durchschnitt in einen äquivalenten Zehnmonatsdurchschnitt um: Long, solange der Preis darüber liegt, Ausstieg, wenn er darunter fällt. Das verringert die Zahl der Trades und die Whipsaw-Verluste eines täglichen Durchschnitts.
+- Brock et al. (1992), Siegel (2014) und Faber (2007) räumen ein, dass 10 Monate beziehungsweise 200 Tage historisch die populärste Länge unter Praktikern war. Vor den Studien wurden vermutlich viele Längen getestet, was Data-Mining-Bedenken weckt.
+- Fabers Aufsatz A Quantitative Approach to Tactical Asset Allocation hat in seiner Kategorie auf SSRN die meisten Downloads, regte weitere Arbeiten und das Buch von Faber und Richardson (2009) an, und eine Reihe von Praktikern übernahm den Zehnmonatsdurchschnitt.
+- Am S&P 500 von 1974 bis 2013, außerhalb der Aktien in US-Aggregate-Bonds, waren Zehnmonatsdurchschnitt, Zwölfmonatsdurchschnitt und zwölfmonatiges absolutes Momentum in den Ergebnissen sehr ähnlich.
+- Der Zehnmonatsdurchschnitt war 74 Prozent der Zeit in Aktien und hatte 49 Trades, also 1,2 pro Jahr. Absolutes Momentum war 70 Prozent der Zeit in Aktien, mit 31 Trades oder 0,83 pro Jahr, und hatte niedrigere Transaktionskosten. Tabelle 9.1 enthält diese Kosten nicht.
+- Gleitende Durchschnitte und absolutes Momentum versuchen beide, Trends durch Rauschreduktion zu erkennen. Durchschnitte glätten das Rauschen durch Mittelung, absolutes Momentum vergleicht zwei Zeitpunkte im Abstand von zwölf Monaten.
 
 ## Funktionsweise
 

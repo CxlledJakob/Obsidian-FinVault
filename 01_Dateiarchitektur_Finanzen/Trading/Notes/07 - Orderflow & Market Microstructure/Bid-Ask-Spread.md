@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Bid-Ask-Spread
@@ -75,6 +75,8 @@ aktualisiert: 2026-11-05
 - Die negative Abhängigkeit der Future-Logrendite vom eigenen Lag 1 in allen drei Regimen des Schwellenmodells stimmt mit dem Bid-Ask-Bounce aus Kapitel 5 überein.
 - Wie groß die Spreadabweichung für ein profitables Pairs-Geschäft sein muss, hängt von Handelskosten, Grenzzinssätzen und den Bid-Ask-Spreads der beiden Aktien ab.
 - Die Kostenschwelle η des Pairs-Handels hängt voraussichtlich von Transaktionsgebühren und den Bid-Ask-Spreads der beiden Aktien ab.
+- Vor dem elektronischen Marktplatz musste man für Kauf oder Verkauf von OTC-Papieren verschiedene Brokerhäuser anrufen und die Bid/Offer-Spreads vergleichen, die jeder ihrer Market Maker stellte.
+- Die Bid/Offer-Spreads von OTC-Papieren waren manchmal so groß, dass ein kleines Fahrzeug hindurchgepasst hätte, und machten einen erstklassigen OTC-Market-Maker zum Profitcenter.
 
 ## Funktionsweise
 

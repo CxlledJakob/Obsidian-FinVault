@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Bootstrap-Verfahren
@@ -74,6 +74,10 @@ aktualisiert: 2026-11-05
 - B, als boot bezeichnet, ist eine verbesserte Fassung von White’s Reality Check und übernimmt die Erweiterung von Wolf und Romano, die die Power des Tests erhöhen und die Chance eines Fehlers zweiter Art senken soll.
 - RC ist die bei Quantmetrics verfügbare Fassung des Reality Check ohne die Erweiterung von Wolf und Romano.
 - Die Grenzen der 80-Prozent-Konfidenzintervalle wurden mit einem Algorithmus berechnet, den Wolf und Romano beschreiben; den Computercode implementierte Tim Masters.
+- Brock et al. (1992) gehörten zu den Ersten, die statistische Standardtests mit Bootstrap-Verfahren erweiterten, als sie 26 technische Handelsregeln auf den Dow Jones von 1897 bis 1986 anwandten.
+- Bootstrapping kann Konfidenzniveaus stützen, besonders bei bescheidenen Datenmengen, hängt aber von Annahmen darüber ab, wie die Märkte funktionieren, und diese Annahmen können unrealistisch sein.
+- Genaue Zeitreihen-Bootstraps und Simulationen setzen Ergodizität und Stationarität der Daten voraus.
+- Weil Finanzmärkte nichtstationär und nicht-ergodisch sind und Preissprünge sowie nicht-endliche Varianzen möglich sind, können Bootstrap-Simulationen eigene Probleme haben.
 
 ## Funktionsweise
 

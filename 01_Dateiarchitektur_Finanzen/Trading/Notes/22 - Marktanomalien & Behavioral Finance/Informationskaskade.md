@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Informationskaskade
@@ -49,9 +49,15 @@ aktualisiert: 2026-11-05
 - Kaskaden sind idiosynkratisch und stark pfadabhängig: Das Verhalten aus den Signalen nur der ersten wenigen Personen prägt die zahlreichen Folgenden drastisch.
 - Ist eine Meinung einmal geäußert, wird es zunehmend unwahrscheinlich, dass andere widersprechen, aus sozialem Druck und weil sie annehmen, der Sprecher habe mehr Information.
 - Kaskaden lassen sich im Labor leicht erzeugen (Anderson und Holt, 2004).
+- Bikhchandani, Hirshleifer und Welch beschrieben 1992 Informationskaskaden, die Trader auf den Bandwagon springen lassen, wobei sich der Herdeneffekt selbst speist.
+- Langsame Diffusion von Information steht auf der Liste der systematischen Verhaltensverzerrungen, die Momentum erklären.
 
 ## Funktionsweise
 
+- Hong und Stein führten 1999 Momentum auf Marktunvollkommenheiten zurück: News Watcher sehen die graduelle Nachrichtendiffusion und erzeugen zunächst kurzfristige Unterreaktion, die später umgekehrt wird; Momentum-Trader springen auf, sobald es läuft, und aus der anfänglichen Unterreaktion wird verzögerte Überreaktion.
+- Duffie schrieb 2010 langsame Preisbewegung der Unaufmerksamkeit der Anleger zu, nicht der langsamen Nachrichtendiffusion.
+- Chan, Jegadeesh und Lokonishok sagten 2012, Relative Strength funktioniere über 6 bis 12 Monate am besten, weil Analysten so lange brauchen, um sich an neue Information anzupassen.
+- Mitchell, Pedersen und Pulvino sagten 2007, Marktfriktionen und langsam bewegliches Arbitragekapital behinderten die Preisfindung und führten zu einem Fall und dann einem Rebound der Preise.
 
 ## Voraussetzungen
 

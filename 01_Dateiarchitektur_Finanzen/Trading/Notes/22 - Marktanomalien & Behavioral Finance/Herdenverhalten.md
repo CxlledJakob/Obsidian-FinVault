@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Herdenverhalten
@@ -19,6 +19,7 @@ aktualisiert: 2026-11-05
 ## Kurzdefinition
 
 - Herdenverhalten ist nicht schon Ähnlichkeit des Handelns, denn gleiche Handlungen können auch aus unabhängigen Entscheidungen entstehen. Herdenverhalten meint Ähnlichkeit, die aus Nachahmung entsteht, und die Entscheidung zur Nachahmung kann vollständig rational sein.
+- Herdenverhalten ist irrationales Gruppenverhalten, etwas zu tun oder zu glauben, vor allem weil andere dasselbe tun oder glauben, und es führt zu Überreaktion.
 
 ## Kernaussagen
 
@@ -170,6 +171,12 @@ aktualisiert: 2026-11-05
 - Mit hoher Persistenz gekauft werden liquide Growth-Aktien mit niedrigem Buch-zu-Markt-Verhältnis und hohem Momentum. Im Verkaufsportfolio liegen weniger liquide Value-Aktien mit schwachen vergangenen Renditen.
 - Der Sheep Index misst, wie wahrscheinlich ein Manager sich der Herde anschließt. Etwa drei Viertel der Institutionen zeigen konformistische Muster bei Aktien mit hoher Persistenz, und die Mehrheit der Manager hat einen positiven Sheep-Wert. Konformismus ist durchgängig.
 - Keynes: Es ist für den Ruf besser, konventionell zu scheitern, als unkonventionell zu gewinnen. Der heutige Anleger versucht verzweifelt, jedes Quartal nicht zurückzufallen, und fürchtet, gegen die Menge zu gehen.
+- Bikhchandani, Hirshleifer und Welch beschrieben 1992 Informationskaskaden, die Trader auf den fahrenden Zug springen lassen, wobei der Herdeneffekt sich selbst nährt.
+- Herdenverhalten findet sich in Empfehlungen und Prognosen von Aktienanalysten, Welch 2000, in Investment-Newslettern, Graham 1999, und bei institutionellen Anlegern, Grinblatt, Titman und Wermers 1995.
+- Keynes sagte, die oberste Direktive von Investmentmanagern sei, ihren Job zu behalten, und dazu solle man nie allein falschliegen; das erzeugt Herdenverhalten unter professionellen Managern.
+- Charles MacKay schrieb 1841, Menschen dächten in Herden, würden in Herden verrückt und kämen nur langsam und einzeln wieder zur Besinnung.
+- Beim Herding erzeugt Kauf weiteren Kauf. Nach der anfänglichen Unterreaktion überreagieren die Preise und laufen über den Fundamentalwert hinaus.
+- Herding gehört mit Anchoring und dem Dispositionseffekt zu den häufigsten Erklärungen für Gewinne aus Momentum und aus Trendfolge.
 
 ## Funktionsweise
 
@@ -179,6 +186,10 @@ aktualisiert: 2026-11-05
 - Wenn eine große Gruppe in einer einfachen Tatsachenfrage einstimmig urteilt, gelten ihre Mitglieder als fast sicher im Recht. Widerspricht ein Experte dem gesunden Menschenverstand, wird eher dem Experten gefolgt.
 - Unter Unsicherheit ist es deshalb rational, auf den Rat von Experten oder die Handlungen der Mehrheit zu schauen.
 - Das Gleichgewicht 0 gilt nur, wenn jeder rational ist und weiß, dass die anderen rational sind. Sobald ein Teil des Marktes nicht voll rational ist, wird die Aufgabe zunehmend komplex.
+- Herdenverhalten hat eine physiologische Basis: Oxytocin und Gefühle von Vertrauen und Sicherheit; Isolation stimuliert Amygdala-Neuronen, kann Kampf oder Flucht auslösen und das analytische Gehirn überwältigen.
+- Es ist urtümlich, analog zum Tier, das bei der Menge bleibt, um das Angriffsrisiko zu senken, und tief in Hirnchemie und DNA verankert.
+- Kandasamy und Koautoren 2014: steigende Volatilität erhöht Cortisol anhaltend und macht risikoaverser; das kann erklären, warum viele Privatanleger in Herden an oder nahe Markttiefs verkaufen.
+- Längerfristig führt ein Aufholprozess über Herdenverhalten und den Bandwagon-Effekt zur Überreaktion und ergänzt Anchoring, Bestätigung und den Dispositionseffekt.
 
 ## Voraussetzungen
 
@@ -203,6 +214,15 @@ aktualisiert: 2026-11-05
 - Im Bohnen-Experiment schätzten 56 Studenten ein Glas mit 850 Bohnen im Schnitt auf 871, besser als alle bis auf einen (Surowiecki, 2004). Beim Ordnen von zehn kaum verschiedenen Buckshot-Haufen lag die Gruppe zu 94,5 Prozent richtig (Bruce, 1935).
 - Haben die Mitglieder keine Ahnung, versagt die statistische Gruppe. Das Gewicht der Brennstoffzelle des Space Shuttle beträgt 4 Millionen Pfund; der Median der Fakultät lag bei 200.000 Pfund, der Mittelwert bei 55.790.555 Pfund, getrieben von einem Ausreißer (Sunstein, 2004).
 - Die konträren Positionen des Vorjahres, Global Equity Strategy vom 12. Januar 2006, brachten 2006: Long Value Short Growth 9 Prozent, Long Large Cap Short Small Cap 2 Prozent, Long Europa Short USA 19 Prozent, Long Welt Short Japan 9 Prozent, Long billige entwickelte Märkte Short teure entwickelte Märkte 7 Prozent, Long billige Emerging Markets Short teure Emerging Markets 38 Prozent.
+- Stiftungen, Pensionsfonds, Hedgefonds, Risk-Parity-Programme und das Publikum stiegen gemeinsam auf long-only Rohstoffindex-Futures auf, um ihre Portfolios zu diversifizieren.
+- Viele Pensionsprogramme glauben, 5 bis 10 Prozent des Portfolios in Rohstoffen halten zu sollen.
+- Der durchschnittliche US-College-Stiftungsfonds hält 54 Prozent in alternativen Anlagen und nur 15 Prozent in US-Aktien, was der Autor den Everything-but-the-kitchen-sink-Ansatz nennt.
+- Zwei Jahre nach dem Fortune-Artikel von 1966, der die starken Ergebnisse von Jones zeigte, gab es fast 200 Hedgefonds.
+- Nach einem Artikel im Institutional Investor 1986 über die zweistelligen Renditen von Julian Robertsons Tiger Fund strömten die Anleger wieder in Hedgefonds.
+- Anfang der 1990er Jahre verließen hochkarätige Manager scharenweise die Publikumsfonds, angelockt von 2 Prozent des Vermögens und 20 Prozent der Gewinne.
+- Ende 2011 kamen 61 Prozent der weltweiten Hedgefonds-Anlagen aus institutionellen Quellen.
+- Das Hedgefonds-Vermögen wuchs von 60 Milliarden Dollar 1990 auf 200 Milliarden Dollar 1999 und auf mehr als 2,7 Billionen Dollar im ersten Quartal 2014.
+- Bhardwaj, Gorton und Rouwenhorst (2013) führen das anhaltende Interesse an Managed Futures darauf zurück, dass die schlechte Performance der Anleger nicht allgemein bekannt ist.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -244,3 +264,6 @@ aktualisiert: 2026-11-05
 - Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 191–210 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-011-p191-p210|S. 191–210]]
 
 ## Verwandte Themen
+
+- DeLong und Koautoren: Positive-Feedback-Trader kaufen bei steigenden und verkaufen bei fallenden Preisen und erzeugen Überreaktion.
+- Der Bandwagon-Effekt verweist im Glossar auf Herdenverhalten.

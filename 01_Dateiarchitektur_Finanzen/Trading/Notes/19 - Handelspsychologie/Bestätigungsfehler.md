@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Bestätigungsfehler
@@ -145,6 +145,10 @@ aktualisiert: 2026-11-05
 - In der Personalstudie von Hightower und Sayeed (1995) teilten die Mitglieder positive Information über den eindeutig besten Kandidaten und negative über die Verlierer und unterdrückten negative Information über den Gewinner sowie positive über die Verlierer. Fast keine deliberierende Dreiergruppe, ob von Angesicht zu Angesicht oder online, traf die richtige Wahl.
 - Groupthink ist unter anderem durch hohe Selektivität bei der Informationsbeschaffung, fehlende kritische Prüfung der Ideen der anderen und das Rationalisieren schlechter Entscheidungen gekennzeichnet.
 - Mitglieder mit relativ niedrigem Status halten einzigartige, nicht konforme Information besonders oft zurück, weil das Reputationsrisiko zu hoch ist (Wittenbaum und Park, 2001; Stasser und Titus, 2003).
+- Bestätigungsfehler ist eng mit Anchoring verwandt und vielleicht die älteste bekannte Verhaltensheuristik; Francis Bacon beschrieb ihn 1620: hat der Verstand eine Meinung angenommen, zieht er alles heran, das sie stützt, und vernachlässigt oder weist die gewichtigeren Gegeninstanzen zurück.
+- George Orwell sagte, Menschen sähen die Zukunft nur voraus, wenn sie mit den eigenen Wünschen zusammenfalle, und die offensichtlichsten Tatsachen würden ignoriert, wenn sie unerwünscht seien.
+- Wason 1960 und Tversky und Kahneman 1974 zeigten, dass Menschen Information suchen, die den schon geglaubten Stand bestätigt, und Information vernachlässigen, die ihm widerspricht.
+- Confirmation Bias lässt Anleger jüngere Preisbewegungen als repräsentativ für die Zukunft ansehen. Sie schichten daraufhin Geld in Anlagen um, die kürzlich gestiegen sind, und die Trends laufen weiter, nach Tversky und Kahneman (1974).
 
 ## Funktionsweise
 
@@ -156,6 +160,9 @@ aktualisiert: 2026-11-05
 - Schwache Belege reichen nicht, den Glauben an die Methode zu erzwingen, lassen sich aber als mit ihm vereinbar deuten; ihr Kennzeichen ist, dass sie zu mehreren Sichtweisen passen, etwa zu einem fünfwelligen Elliott-Impuls, zu einem anderen subjektiven Muster oder zu rein zufälliger Preisbewegung.
 - Für stützende Belege genügt ein Anschein von Plausibilität, für widersprechende wird verlangt, dass sie über jeden möglichen Zweifel hinaus überzeugen.
 - Psychologische Studien zeigen, dass Menschen bei bedingten Aussagen zu zwei Fehlschlüssen neigen: den Nachsatz zu bejahen und den Vordersatz zu verneinen.
+- Anleger mit Bestätigungsfehler, die jüngere Kursbewegungen als repräsentativ für die Zukunft nehmen, investieren mehr in zuletzt starke und weniger in schwache Papiere; das verstärkt Preistrends und führt zu ihrer Fortsetzung.
+- Friesen, Weller und Dunham entwickelten 2009 ein Bestätigungsfehler-Modell, das den Erfolg technischer Handelsregeln auf vergangenen Kursmustern erklärt.
+- Zusammen mit Anchoring hält der Bestätigungsfehler Preise davon ab, wahre Werte zu spiegeln, und ergänzt Herding und den Dispositionseffekt.
 
 ## Voraussetzungen
 

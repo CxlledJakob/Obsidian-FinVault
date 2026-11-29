@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Value-Anomalie
@@ -141,6 +141,31 @@ aktualisiert: 2026-11-05
 - 2006 brachte Long Value Short Growth 9 Prozent, Long billige entwickelte Märkte Short teure 7 Prozent und Long billige Emerging Markets Short teure 38 Prozent. Long Europa Short USA brachte 19 Prozent, Long Welt Short Japan 9 Prozent.
 - Die sechs dividendenstärksten Länder schlugen den MSCI World um 6 Prozent pro Jahr und das untere Tritil um 7 Prozent pro Jahr, 1975 bis 2003. Der Short lohnt, wenn seine Kosten unter diesem einen Prozent liegen.
 - Ein Value-Bias bleibt gegenüber einer Rotation nach Growth vorzuziehen, weil Stilrotation ohne perfekte Voraussicht nicht oft profitabel ist und der Value-Bias die Sicherheitsmarge liefert.
+- Schwert fand 1993, dass die Value-Anomalie nach ihrer Entdeckung verschwand, sich umkehrte oder abschwächte, während Momentum als einzige der geprüften Anomalien anhielt.
+- Künftige Renditen von Aktien mit niedrigem KGV, niedrigem Book-to-Market und kleiner Kapitalisierung erschienen höher, als ihre Betas vorhersagten; daraus entstand 1992 die Fama-French-Studie, die Value- und Size-Faktoren zum Marktfaktor ergänzte.
+- Fundamentalindexierung ist nach Amenc, Goltz und Le Sourd (2009) sowie Perold (2007) eine aktive Strategie mit Value-Neigung und nicht zwingend besser als eine Kapitalisierungsgewichtung.
+- Chow et al. (2011) führen die scheinbare Outperformance alternativer Beta-Strategien auf das Exposure zu Value- und Small-Cap-Faktoren zurück.
+- Research Affiliates räumt ein, dass die Value-Prämie einen großen Teil der Performance seiner Indizes erklärt.
+- Seit dem Aufsatz The Cross-Section of Expected Stock Returns von Fama und French 1992 glauben Anleger, es gebe eine signifikante Value-Prämie, und Hunderte, wenn nicht Tausende Programme neigen sich zu Value-Aktien.
+- Israel und Moskowitz (2013) arbeiten mit dem Buch-zu-Markt-Verhältnis und ähnlichen einfachen Value-Indikatoren; ausgefeiltere Ansätze wie der von Gray und Carlisle (2013) können andere Ergebnisse liefern.
+- Die Value-Prämie ist in den beiden größten Quintilen insignifikant, und diese Quintile sind die größten 40 Prozent der NYSE-Aktien, groß genug für institutionelle Portfolios.
+- Nur die kleinsten Aktien zeigen eine signifikante Value-Prämie, und die beiden kleinsten Quintile enthalten Aktien, die viel kleiner sind als der Small-Cap-Index Russell 2000.
+- Unter Large Caps gibt es in drei von vier Teilzeiträumen von 1927 bis 2011 keine verlässliche Value-Prämie.
+- Die beiden größten Quintile zeigen eine signifikante Value-Prämie nur von 1970 bis 1989.
+- Die Fama-French-Studien von 1992 und 1993, die den Value-Boom auslösten, decken einen ähnlichen Zeitraum 1963 bis 1991 ab und könnten eine einmalige 28-jährige Phase besonders hoher Value-Renditen gewesen sein.
+- Kothari, Shanken und Sloan (1995) zeigen einen möglichen Sample-Selection-Bias der Fama-French-Befunde und finden mit einer anderen Datenquelle keinen signifikanten positiven Zusammenhang zwischen Buch zu Markt und Durchschnittsrendite.
+- Die Studie von Kothari, Shanken und Sloan (1995) fand damals und heute wenig Beachtung, weil sie sich gegen Fama und French stellte.
+- Fama und French (2014) zeigen in einem Fünf-Faktoren-Modell, dass Profitabilität, Gewinn geteilt durch Buchwert, zusammen mit der Investmentintensität, dem jährlichen Wachstum der Aktiva, Value als Risikofaktor ersetzen kann.
+- Ob Value ein robuster Treiber abnormaler Renditen ist, bleibt offen, während wenig Zweifel besteht, dass Momentum die wichtigste Markt-Anomalie ist.
+- Über 86 Jahre lag die Long-only-Value-Überschussrendite im Schnitt bei 12,4 Prozent, die Standardabweichung bei 26,5 Prozent und die Sharpe Ratio bei 0,47, gegen 13,6 Prozent, 21,8 Prozent und 0,62 bei Momentum.
+- Bestätigungs-, Konservatismus- und Anker-Verzerrungen können dazu führen, dass Wissenschaft und Praxis die Value-Prämie noch viele Jahre nicht vollständig neu bewerten, ähnlich wie beim Fall der Effizienzmarkthypothese.
+- Angesehene Forscher stellten auf Basis von 28 Jahren Daten eine signifikante Value-Prämie fest. Mit inzwischen wesentlich mehr Daten könnte die Value-Prämie, wie zuvor die Size-Prämie, zweifelhaft sein.
+- Kenneth French sagte, 78 Jahre CRSP-Daten reichten womöglich nicht, um Rauschen von den Ergebnissen zu trennen.
+- Israel und Moskowitz zeigten 2013, dass Value in der üblichen Verwendung nur dann eine historische Prämie bietet, wenn es auf sehr kleine Aktien angewandt wird, die für institutionelle Anleger im Allgemeinen unbrauchbar sind.
+- Zwei der vier Autoren von Asness et al. (2014) sind dieselben Israel und Moskowitz.
+- Value und Momentum weisen eine ausgeprägte negative Korrelation auf. Asness, Frazzini, Israel und Moskowitz (2014) argumentieren, Momentum auf Einzelaktien lohne sich selbst bei einer Rendite von null, sofern es mit Value-Aktien kombiniert wird.
+- Die 50/50-Kombination aus AQR Momentum Index und Russell 1000 Value hat von 1980 bis 2013 eine etwas höhere Sharpe Ratio als Value oder Momentum allein, aber kaum oder keinen Vorteil beim Maximum Drawdown.
+- Diese Kombination bleibt hinter absolutem Momentum auf dem Russell 1000 zurück, das höhere Rendite, niedrigere Streuung, kleineren Maximum Drawdown und höhere Sharpe Ratio liefert.
 
 ## Funktionsweise
 
@@ -161,11 +186,14 @@ aktualisiert: 2026-11-05
 
 ## Beispiele
 
+- PRF, der PowerShares FTSE RAFI US 1000 auf die 1.000 größten fundamental gereihten Firmen, und IWS, der iShares Russell Mid-Cap Value, liefen seit Ende 2005 sehr ähnlich, wobei IWS leicht vorn lag.
+- Die jährliche Kostenquote beträgt 0,25 Prozent bei IWS und 0,39 Prozent bei PRF.
 
 ## Unterschiedliche Quellenpositionen
 
 - Die Behavioral Finance erklärt die Profitabilität von Strategien auf öffentlichen Fundamental- und Technikdaten aus kognitiven Verzerrungen und Illusionen der Anleger und stellt dafür prüfbare Hypothesen auf.
 - Als ironisch wird festgehalten, dass sowohl der irrige Glaube an die Gültigkeit subjektiver Technischer Analyse als auch die tatsächliche Profitabilität mancher Formen objektiver Technischer Analyse aus kognitiven Schwächen entstehen können.
+- Research Affiliates führt einen großen Teil der eigenen Indexperformance auf die Value-Prämie zurück, während Israel und Moskowitz sie bei den großen, institutionell handelbaren Aktien in den meisten Teilzeiträumen nicht finden.
 
 ## Eigene Erkenntnisse
 
@@ -195,3 +223,6 @@ aktualisiert: 2026-11-05
 - Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 115–134 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-007-p115-p134|S. 115–134]]
 
 ## Verwandte Themen
+
+- Sagi und Seasholes schrieben 2007 Momentum-Gewinne firmenspezifischen Merkmalen zu, darunter einem hohen Market-to-Book-Verhältnis, hoher Umsatzvolatilität und niedrigen Herstellungskosten.
+- Arnold Bernhard nutzte bei Value Line Relative-Strength-Preismomentum zusammen mit Gewinnwachstums-Momentum.

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Korrelation
@@ -215,6 +215,32 @@ aktualisiert: 2026-11-05
 - Wird mitten in einem laufenden Trend gefaltet, sind die beiden Preissegmente danach nicht korreliert; wird genau am Hoch gefaltet, sind sie exakt korreliert. Liegt das Hoch nicht am Faltpunkt, sinkt die Korrelation.
 - Orthogonalität bedeutet allgemein, dass das Produkt der beiden Vektoren unkorreliert ist; so ist die Summe von sin(x) mal cos(x) über einen vollen Zyklus null.
 - Der Convolution-Indikator findet Preisumkehrpunkte, indem er die höchste Korrelation der Daten beim Falten in der Zeitdimension um die Lookback-Periode bestimmt.
+- Weil die Finanzmärkte zunehmend integriert und korreliert geworden sind, kann eine Diversifikation über mehrere Anlageklassen Anleger nicht mehr vor schweren Marktverlusten schützen.
+- Aktien und Anleihen waren seit 1973 fast 70 Prozent der Zeit positiv korreliert, teilen gemeinsame Risikofaktoren und laufen nur unter bestimmten Bedingungen entgegengesetzt.
+- Die Fünfjahres-Rollkorrelation des Ibbotson Long-Term U.S. Government Bond Index mit dem S&P 500 ist seit 1931 mehr als die Hälfte der Zeit größer als null.
+- Korrelationen steigen in Marktstress scharf an, gerade wenn Diversifikation am meisten gebraucht wird.
+- Die durchschnittliche 12-Monats-Korrelation von S&P 500 und MSCI EAFE betrug 1971 bis 1999 0,42 und seither im Schnitt 0,83.
+- Mandelbrot: selbst ohne Autokorrelation der Preise ist ihre Volatilität über die Zeit korreliert, große Ausschläge clustern.
+- Beim Median der 50 größten US-Unternehmen entfallen 57 Prozent des Geschäfts auf das Ausland; der Diversifikationswert von In- und Auslandsaktien hat abgenommen.
+- Korrelationen steigen in Phasen von Marktstress scharf an.
+- Die Fünfjahres-rollierende Monatskorrelation zwischen EAFE und den Schwellenmärkten lag in den 1990er Jahren unter 0,30 und in den letzten drei Jahren stetig über 0,90.
+- Durch die Globalisierung sind die Korrelationen sowohl unter den Schwellenmärkten als auch zwischen Schwellen- und entwickelten Märkten höher als früher.
+- Körbe aus Schwellenländeraktien erzeugen Ansteckungsrisiko und lassen sie als Ganzes gemeinsam handeln.
+- Nach Tang und Xiong (2012) lag die durchschnittliche Einjahres-Rollkorrelation indexierter Rohstoffe in den 1990ern und 2000ern stabil unter 0,10 und stieg bis 2009 auf 0,50.
+- Vor 2008 lag die Korrelation zwischen GSCI und S&P 500 meist zwischen minus 0,20 und 0,10, seither über 0,50, und sie ist dort im Allgemeinen geblieben.
+- Im Börsenkrach 1929 und in der Finanzkrise 2008 sprang die Korrelation von Aktien und Rohstoffen auf über 80 Prozent.
+- Die durchschnittliche Korrelation von Hedgefonds zum S&P 500, gerechnet aus Monatsrenditen über ein rollierendes Vierjahresfenster, stieg von unter 0,50 Mitte der 1990er auf über 0,80.
+- Bei den 50 größten US-Firmen macht das mediane Unternehmen 57 Prozent seines Geschäfts außerhalb der USA.
+- Bei Renditen eine Standardabweichung über dem Schnitt, typisch für Bullenmärkte, beträgt die monatliche Korrelation von US- und Nicht-US-Aktien minus 0,17.
+- Bei Renditen eine Standardabweichung unter dem Schnitt, typisch für Bärenmärkte, steigt diese monatliche Korrelation auf 0,76.
+- Die Korrelation der Monatsrenditen von relativem und absolutem Momentum beträgt 0,69.
+- Die heute stärkere Integration der Weltmärkte geht mit höheren Korrelationen zwischen den Märkten einher.
+- Die durchschnittliche monatliche Korrelation von acht Assets beträgt ohne absolutes Momentum 0,22 und mit absolutem Momentum 0,21, 1974 bis 2012. Es gibt keinen Hinweis, dass absolutes Momentum die Korrelation im Allgemeinen erhöht.
+- Die monatliche Korrelation des einfachen 60/40 aus MSCI US und US-Treasuries zum S&P 500 beträgt 0,92. MSCI US mit absolutem Momentum korreliert mit 0,74 zum S&P 500.
+- Mit zwölfmonatigem absolutem Momentum fällt die Korrelation des 60/40 zum S&P 500 von 0,92 auf 0,67.
+- Tabelle B.5 zeigt die monatlichen Korrelationen von S&P 500, US-Zehnjahres-Treasury und GSCI zum 60/40 und zum Parity-Portfolio, jeweils mit und ohne zwölfmonatiges absolutes Momentum.
+- Das Parity-Portfolio mit zwölfmonatigem absolutem Momentum hat eine maßvolle und nahezu gleiche Korrelation sowohl zu Aktien als auch zu Anleihen.
+- Volatilität und Korrelation sind von Natur aus instabil und nichtstationär.
 
 ## Funktionsweise
 

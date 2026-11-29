@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Bullenmarkt
@@ -56,6 +56,12 @@ aktualisiert: 2026-11-05
 - Aus dem US-Bullenmarkt der späten 1990er stammen zwei Mythen: höhere Aktienrückkäufe hätten die sinkenden Dividenden ausgeglichen, und Aktienoptionen glichen die Interessen des Managements mit denen der Aktionäre ab; Montier weist beides zurück.
 - In der Hochphase dieses Bullenmarkts wurde die Dividende zum Schimpfwort, weil bei scheinbar unbesiegbarem Gewinnwachstum nur den Langweiler die kleine Dividendenrendite kümmerte; als die Gewinne enttäuschten, kehrte die Aufmerksamkeit zurück, sichtbar an der Wiederbelebung des Value-Stils.
 - Im Bullenmarkt wurde verbreitet, Rückkäufe seien ein wesentlicher Teil der Anlegerrendite; die angekündigten Rückkäufe waren bedeutend, die tatsächlichen Nettorückkäufe dagegen verschwindend gering.
+- Wenn US- und Nicht-US-Aktien Renditen erzielen, die eine Standardabweichung über dem Schnitt liegen, typisch für Bullenmärkte, beträgt ihre monatliche Korrelation minus 0,17.
+- In Bullenmärkten bleibt absolutes Momentum gewöhnlich ruhend und wirkt wie eine Verlustbegrenzung mit späterem Wiedereinstieg.
+- GEM-Anleger brauchen in Bullenmärkten Geduld, weil GEM dort ebenso oft hinter dem Markt zurückbleiben wie ihn übertreffen kann.
+- Ein großer Teil der Outperformance von GEM entsteht in Bärenmärkten, nicht in Bullenmärkten.
+- Relatives Momentum fügt Wert hinzu, wenn absolutes Momentum ruht, so von 1986 bis 2000, von 2003 bis 2007 und von 2011 bis 2013.
+- Anfang der 1980er Jahre war GEM schwächer als der ACWI, weil Kurzfristzinsen von 20 Prozent Treasury Bills vorübergehend attraktiver machten als Aktien.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Out-of-Sample-Test
@@ -23,6 +23,8 @@ aktualisiert: 2026-11-05
 - Der Out-of-Sample-Test prüft, ob das Portfolio mit minimaler Varianz in der Stichprobe auch außer Stichprobe die geringste Varianz hat.
 - Out-of-Sample-Daten sind Daten, die nicht für das Backtesten der Regel verwendet wurden.
 - Out-of-Sample-Testen heißt, die Strategie auf dasselbe Symbol über einen anderen Zeitraum oder auf mehrere andere Symbole anzuwenden, ohne die Parameter zu ändern.
+- Out-of-Sample ist ein vollständig neuer Datensatz, der sich von dem unterscheidet, auf dem eine Strategie optimiert oder ein Modell gebaut wird.
+- In-Sample sind die Daten, die benutzt wurden, um ein Modell oder eine Strategie zu bauen.
 
 ## Kernaussagen
 
@@ -158,6 +160,20 @@ aktualisiert: 2026-11-05
 - Grove et al. fanden in über 130 Arbeiten nur acht Studien, in denen menschliches Urteil die quantitativen Modelle schlug. In allen acht hatten die Menschen Information, die den Modellen fehlte. Bei demselben Informationsstand waren die Modelle deutlich besser.
 - Über das ganze Spektrum der Arbeiten lag die mittlere Treffergenauigkeit der Menschen bei 66,5 Prozent und die mittlere Hit Ratio der quantitativen Modelle bei 73,2 Prozent.
 - Selbst wenn die Menschen die Modellergebnisse als frei nutzbare Eingabe bekamen, unterperformten sie die Modelle. Das Modell ist eine Decke, von der die eigene Bearbeitung Leistung abzieht, und kein Boden, auf dem man aufbaut.
+- Dickson, Padmawar und Hammer (2012) finden, dass der durchschnittliche neue Indexfonds den breiten US-Aktienmarkt in den fünf Jahren vor dem Launch um 10,3 Prozent jährlich übertraf und in den fünf Jahren nach dem Launch um 1,0 Prozent untertraf.
+- Die gebacktestete Performance besteht im Schnitt nicht über das Live-Datum des Index hinaus.
+- Ein möglicher Grund ist, dass Benchmarks neuer Produkte oft wegen ihrer attraktiven Vergangenheit ausgewählt werden.
+- Nur rund 15 Jahre Backtest-Historie lassen eine Strategie unbelegt, und das Fortschreiben solcher Ergebnisse ist sehr gefährlich.
+- Robustheit heißt hier, dass ein Ansatz über mehrere Märkte oder verschiedene Zeiträume konsistent ist.
+- Der Zwölfmonats-Lookback ist in Hunderten von In- und Out-of-Sample-Momentum-Studien über viele Märkte und über zwei Jahrhunderte Marktdaten validiert.
+- Fang, Jacobsen und Qin (2013) fanden schwache Out-of-Sample-Performance, als sie genau dieselben 26 Handelsregeln von Brock et al. auf 25 Jahre neuer Daten erneut testeten.
+- López de Prado (2013): Overfitting führt wegen des Gedächtnisses der Finanzdaten oft zu systematischen Out-of-Sample-Verlusten durch Mean Reversion. Je besser der Backtest, desto schlechter das anschließende Echtzeit-Ergebnis.
+- Die Leistung ist auf frischen Daten zu bewerten, die nicht für die Modellentwicklung verwendet wurden. Werden die Daten zuerst zum Optimieren und danach noch einmal zum Beurteilen benutzt, sind komplexe Modelle zu bestrafen.
+- Die Holdout-Methode berücksichtigt die Zahl der unternommenen Versuche nicht, und Forscher kennen oft schon die zweite Hälfte der Daten.
+- Backtests auf nur 15 Jahren Daten geben nach den auseinanderlaufenden Varianzverhältnissen der 15-Jahres-Intervalle des S&P 500 von 1954 bis 2013 kaum verlässliche vorausschauende Prognosen.
+- Seit der Veröffentlichung hat sich relatives Strength-Momentum out of sample nach vorn in der Zeit gehalten, nach Grundy und Martin (2001) und Asness et al. (2013), und zurück bis zum Jahr 1801, nach Geczy und Samonov (2012).
+- Ein Zwölfmonats-Formationszeitraum mit einem Monat Haltedauer ist in vielen Forschungsarbeiten die Benchmark-Strategie und soll neben den Transaktionskosten auch das Risiko von Data Snooping begrenzen.
+- Die besten Formationsperioden des absoluten Momentums wurden zusätzlich in Teilproben je Jahrzehnt von 1974 bis 2012 geprüft. Gezählt wird, wie oft eine Lookback-Länge je Asset die höchste Sharpe Ratio hat oder bis auf zwei Prozentpunkte heranreicht.
 
 ## Funktionsweise
 

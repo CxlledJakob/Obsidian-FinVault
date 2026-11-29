@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Sensitivitätsanalyse
@@ -33,6 +33,12 @@ aktualisiert: 2026-11-05
 - Die Differenz zwischen niedrigem und hohem Kurs-Gewinn-Dezil am MSCI World 1980 bis 2005 steigt monoton mit dem Mittelungsfenster der Gewinne: 11, 15, 18, 22 und 25 Prozentpunkte p.a. bei einem, drei, fünf, sieben und zehn Jahren.
 - Die relative Outperformance der billigen Seite steigt von 5,5 % beim einjährigen Trailing auf 10 % bei drei Jahren und 13 % bei zehn Jahren, während die teure Seite von −5,5 % auf −12 % fällt.
 - Die Rendite der teuren Seite fällt über diese Fenster von 9 % auf −4 % p.a., die der billigen Seite liegt bei 20, 23, 23, 22 und 21 % p.a. Der Zusatz kommt also von beiden Seiten der Sortierung.
+- Der beste Lookback über die meisten Märkte liegt allgemein bei 6 bis 12 Monaten.
+- Der größte Teil der akademischen Literatur zu relativem und absolutem Momentum stimmt überein, dass ein Lookback von 12 Monaten die beste Performance liefert.
+- Auch andere Lookbacks im wirksamen Bereich von 6 bis 12 Monaten liefern brauchbare Ergebnisse.
+- Ein Lookback am langen Ende dieses Bereichs minimiert Portfolioumschlag und Transaktionskosten.
+- Tabelle 8.5 variiert den GEM-Lookback von 3 bis 12 Monaten, und jede Variante ist dem ACWI bei Sharpe Ratio und maximalem Drawdown überlegen.
+- Auch kommerzielle Momentum-Anwendungen nutzen häufig einen Lookback von 12 Monaten.
 
 ## Funktionsweise
 

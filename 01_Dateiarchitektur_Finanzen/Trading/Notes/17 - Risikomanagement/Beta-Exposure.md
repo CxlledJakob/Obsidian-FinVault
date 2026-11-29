@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Beta-Exposure
@@ -21,6 +21,11 @@ aktualisiert: 2026-11-05
 - Alpha ist im Capital-Asset-Pricing-Modell der Achsenabschnitt, den man erhält, wenn die Renditen einer Anlagestrategie auf die Renditen eines Marktindex regressiert werden.
 - Alpha ist der Teil der Rendite, der nicht der Volatilität der Strategie, also ihrem Beta, zuzurechnen ist.
 - Im allgemeinen Faktormodell ist βij die Faktorladung des Assets i auf den Faktor j, und αi ist der Achsenabschnitt. Im Marktmodell von Sharpe (1970) ist rit = αi + βi rmt + εit die Überschussrendite des Assets auf die Überschussrendite des Marktes, und βi ist das Beta der Aktienrendite.
+- Beta ist die Sensitivität eines Portfolios gegenüber Bewegungen des Gesamtmarkts und kann deshalb weder smart noch dumm sein.
+- Morningstar hat Smart Beta in Strategic Beta umbenannt.
+- Beta misst das Risiko aus dem Exposure gegenüber allgemeinen Marktbewegungen, also das Risiko, das sich nicht wegdiversifizieren lässt.
+- Alpha ist das risikobereinigte Performancemaß: die Überschussrendite relativ zur Überschussrendite einer Benchmark.
+- Im CAPM ist die Rendite jedes Wertpapiers proportional zu seinem Risiko, gemessen am Markt-Beta; das Modell beschreibt den Zusammenhang von Risiko und erwarteter Rendite für die Preisbildung von Wertpapieren.
 
 ## Kernaussagen
 
@@ -82,9 +87,35 @@ aktualisiert: 2026-11-05
 - Positives Alpha haben in dieser Tabelle nur Equity Market Neutral, Managed Futures und Dedicated Short Bias. Emerging Markets verbinden das schlechteste Alpha mit einem Beta über eins.
 - Viele Fonds halten schwer zu bewertende OTC-Titel oder illiquide Assets. Asness et al. summieren deshalb das Beta über die laufende und die verzögerten Monatsmarktrenditen, statt nur die gleichzeitige Marktrendite zu nutzen.
 - Sauber gebaute Hedgefonds sollten das Alpha erzeugen können, nach dem die Kundenfrage sucht. Vor den bestehenden Fonds ist zu warnen, weil zu viele gehebelte Long-Fonds sind.
+- Smart Beta ist ein Sammelbegriff für regelbasierte Strategien, die nicht die üblichen Kapitalisierungsgewichte eines Aktienindex verwenden.
+- Nach Russell Investments umfasst Smart Beta transparente, regelbasierte Strategien, die Exposure zu Marktsegmenten, Faktoren oder Konzepten liefern sollen.
+- Smart Beta sucht ein besseres Verhältnis von Rendite und Risiko über alternative Gewichtungen, etwa nach Volatilität, Dividenden und Marktrisikofaktoren.
+- Zu den bekanntesten Alternativen gehören die 2005 von Research Affiliates entwickelten Fundamentalindizes, die Aktien nach Umsatz, Gewinn, Buchwert und Cashflow reihen.
+- Dimensional Fund Advisors brachte gleichzeitig ähnliche Core-Equity-Strategien auf Basis fundamentaler Gewichtungsfaktoren heraus.
+- Smart Beta umfasst auch gleichgewichtete Fonds anstelle kapitalisierungsgewichteter Fonds.
+- Chow et al. (2011) zeigen, dass jede scheinbare Outperformance alternativer Beta-Strategien gegenüber kapitalisierungsbasierten Indizes auf das Exposure zu Value- und Small-Cap-Faktoren zurückgeht.
+- Amenc, Goltz und Le Sourd (2009) sowie Perold (2007) zeigen, dass Fundamentalindexierung eine aktive Strategie mit Value-Neigung ist und der Kapitalisierungsgewichtung nicht zwingend überlegen.
+- William Sharpe und Eugene Fama haben Smart Beta beziehungsweise Fundamentalindexierung ein Marketingmittel genannt.
+- George Sauter, früherer Chief Investment Officer der Vanguard Group, sagt, sogenannte Smart Betas fügten definitionsgemäß kein Alpha hinzu, sondern lieferten Faktor-Exposures nur auf teurere Weise.
+- Low-Volatility- und Low-Beta-Strategien zeigen in akademischen Tests einiges an Potenzial, doch Umschlag und Tracking Error können einen großen Teil des Vorteils aufzehren.
+- Kapitalisierungsgewichtete Indizes sind nicht vollständig effizient und nicht optimal, weil Preise noisy sind und nicht alle verfügbare Information voll widerspiegeln.
+- West und Larson (2014) von Research Affiliates schreiben, Smart Beta verdiene rund 2 Prozent mehr als kapitalisierungsgewichtete Indizes, und nicht die Gewichtungsmethode, sondern das Rebalancing erzeuge den größten Teil dieser Mehrrendite.
+- Im CAPM ist die Rendite eines Wertpapiers proportional zu seinem Risiko, gemessen am Markt-Beta.
+- Die Betas betragen 1,08 für Momentum, 1,27 für Value und 1,26 für Size.
+- Die Residualvolatilitäten betragen 7,60 für Momentum, 11,05 für Value und 11,30 für Size.
+- Die jährlichen Information Ratios betragen 0,73 für Momentum, 0,26 für Value und 0,19 für Size.
+- Das long-only Parity-Portfolio zeigt hochsignifikante Ladungen auf die Aktien-, Anleihe- und GSCI-Marktfaktoren.
+- Absolute Momentum fängt etwas signifikantes querschnittliches Momentum-Beta ein.
+- Systematisches Risiko ist das dem Gesamtmarkt innewohnende Risiko und heißt auch nicht diversifizierbares Risiko.
+- Idiosynkratische Volatilität ist diversifizierbares Risiko aus den besonderen Merkmalen eines einzelnen Wertpapiers und hat wenig oder keine Korrelation mit dem Marktrisiko.
 
 ## Funktionsweise
 
+- Das frühe CAPM regressierte die Überschussrendite eines Assets oder Portfolios linear auf die Überschussrendite des Marktindex; Beta misst die Sensitivität dieser Überschussrendite gegenüber Schwankungen der Markt-Überschussrendite.
+- CAPM sagt, die erwartete Rendite eines Wertpapiers sei proportional zu seinem über Beta gemessenen Risiko.
+- Alpha ist der Achsenabschnitt nach Entfernen von Beta und steht für abnormale Gewinne über die Belohnung für Marktrisiko; ein jährliches Alpha von 1 Prozent heißt 1 Prozent risikoadjustierte Überschussrendite im Jahr.
+- Zwei Wege zu positiver erwarteter Rendite sind, bekannte Risikofaktoren zu übernehmen, Beta, oder alle anderen zu überlisten, Alpha.
+- Bei Streuung über Aktien verschiedener Branchen lässt sich die gewünschte erwartete Rendite und Volatilität über das durchschnittliche Beta ansteuern; CAPM diente auch der Kapitalkostenbestimmung und der risikoadjustierten Performancemessung über t-Statistiken.
 
 ## Voraussetzungen
 
@@ -103,6 +134,10 @@ aktualisiert: 2026-11-05
 - Auch ein japanisches Aktien-Alpha auf einem S&P-500-Beta scheitert, wenn das Gesamtportfolio bereits japanische Aktien und damit japanisches Beta enthält: wieder long und short dasselbe.
 - Hedgefonds gelten oft als Alpha-Maschinen. Der sogenannte Angriff der Klone deutet darauf, dass sie großteils besseres Beta sind. Lässt sich die Performance wie von den Klon-Anbietern behauptet mit einem Sechs-Faktoren-Modell nachbilden, bleibt wenig Alpha.
 - In einer Welt ohne CAPM gibt es keine beta-adjustierte Rendite. Als übliches Maß der Risikoadjustierung misst sie nichts und kann das Bild der Performance erheblich verzerren.
+- Empirisch waren die Renditen von High-Beta-Portfolios zu niedrig und die von Low-Beta-Portfolios zu hoch; ein Großteil der Variation der erwarteten Rendite hing nicht am Beta des Portfolios.
+- Finanzmarktrenditen verletzen die Standardannahme der linearen Regression, aus unabhängigen und identisch verteilten Verteilungen zu ziehen; CAPM ignorierte zu viele Risiken.
+- High-Beta- und High-Volatility-Aktien lieferten nicht den Renditevorteil, den das Drei- oder Vier-Faktor-CAPM vorsah.
+- Fama und French nannten CAPM 2004 empirically vacuous: ob die Probleme in der Theorie oder in der empirischen Umsetzung liegen, das Scheitern in Tests macht die meisten Anwendungen ungültig.
 
 ## Beispiele
 
@@ -131,6 +166,18 @@ aktualisiert: 2026-11-05
 - Im Länderkorb des Kurs-Buchwerts beträgt das Long-only-Alpha 1,35 bei t 5,5 und das Beta 0,10 bei t 1,7; das Long-Short-Alpha beträgt 0,64 bei t 3,4 und das Beta minus 0,1 bei t minus 1,9.
 - Die Long-Short-Betas dieser Value-Länderstrategien liegen bei minus 0,1.
 - Innerhalb von Sektoren gebaute Faktorportfolios erzeugten weniger attraktives Alpha als die marktweite Umsetzung, weil aus Liquiditätsgründen Tritiles statt Dezile oder Quintile nötig waren und der Faktorabstand schrumpfte.
+- Nach State Street zogen Smart-Beta-ETFs 2013 46 Milliarden Dollar an und in den drei Jahren davor über 80 Milliarden Dollar.
+- Bloomberg meldete per Februar 2014 156 Milliarden Dollar in Smart-Beta-Produkten.
+- Smart Beta war 2013 das am schnellsten wachsende ETF-Segment und wuchs um 43 Prozent, gemessen am gemeinsamen Vermögen der sechs größten Anbieter.
+- Vier von zehn US-Aktien-ETFs, ohne aktiv verwaltete, gehebelte und inverse Fonds, sind Smart-Beta-Fonds.
+- Institutionelle Anleger legten 2013 dreimal so viel Vermögen in Smart-Beta-Strategien an wie im Jahr davor.
+- Eine Cogent-Studie vom Januar 2014 findet, dass ein Viertel der institutionellen Anleger Smart-Beta-ETFs nutzt und fast die Hälfte der übrigen voraussichtlich innerhalb von drei Jahren einsteigen will.
+- Die durchschnittliche Marktkapitalisierung des S&P 500 liegt bei etwa 58 Milliarden Dollar, die des S&P 500 Equal Weight nur bei rund 16 Milliarden Dollar.
+- Wegen der gleichen Dollar-Gewichtung steckt ein viel größerer Teil des Equal-Weight-Portfolios in den zahlreicheren kleineren Titeln.
+- Der Guggenheim S&P 500 Equal Weight (RSP) bleibt seit 1999 hinter dem iShares Russell 2000 (IWM) zurück, möglicherweise wegen 0,40 Prozent Kosten und 37 Prozent Umschlag gegen 0,20 Prozent und 19 Prozent bei IWM.
+- Im Rendite-Risiko-Bild 1990 bis 2012 liegt der S&P 500 Equal Weight zwischen Mid Cap und Small Cap und bietet eine Belohnung, die zu seinem Risiko passt.
+- Hsu, Kaleshik und Li (2012) replizieren mit Daten von 1967 bis 2000 jährliche Umschlagraten von 6,7 Prozent für den S&P 500, 14 Prozent für Fundamentalindexierung, 22,9 Prozent für Equal Weight und 49,2 Prozent für Minimum Variance.
+- Der S&P 500 Low Volatility Index hält die 100 Aktien des S&P 500 mit der niedrigsten Volatilität der vorangegangenen 12 Monate und beschränkt die Sektorgesichte nicht.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -171,3 +218,6 @@ aktualisiert: 2026-11-05
 - Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 191–210 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-011-p191-p210|S. 191–210]]
 
 ## Verwandte Themen
+
+- Fama und French erweiterten 1992 das CAPM vom einen Marktfaktor um Value- und Size-Faktoren, weil künftige Renditen von Aktien mit niedrigem KGV, niedrigem Book-to-Market und kleiner Kapitalisierung höher erschienen, als ihre Betas vorhersagten.
+- Carhart fügte 1997 einen vierten Faktor für querschnittliches Momentum hinzu.

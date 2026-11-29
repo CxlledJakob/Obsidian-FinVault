@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Abwärtstrend
@@ -77,6 +77,13 @@ aktualisiert: 2026-10-30
 - Ein Rückgang bis zu einem kleineren Retracement kann nur eine kleine Korrektur sein und nicht der Beginn eines Abwärtstrends.
 - Eine bestätigte dreiteilige Abwärtsbewegung ist eine Korrektur und spricht für die Fortsetzung des Anstiegs, nicht für einen neuen Abwärtstrend.
 - Ein erwarteter Rückgang zu einem neuen Tief kann ausbleiben; der Markt kann stattdessen scharf zu einem neuen Hoch laufen.
+- Ist die Überschussrendite des S&P 500 über die letzten zwölf Monate negativ, der Aktienmarkt also ein Jahr lang gefallen, wird in den Barclays US Aggregate Bond Index gewechselt.
+- Langfristige Marktgipfel bilden sich gewöhnlich über einige Zeit, wenn der Markt von einem Zustand der Akkumulation in einen Zustand der Distribution übergeht.
+- Techniker suchen nach Doppeltops oder Kopf-Schulter-Formationen, um solche Übergangszustände zu erkennen.
+- Absolutes Momentum verließ die Aktien nicht an den exakten Gipfeln 1981, 1989, 2000 und 2007, aber früh in jedem folgenden Bärenmarkt.
+- Scharfe Korrekturen wie im Oktober 1987 beantwortet es nicht, weil solche Korrekturen oft überverkaufte Bedingungen und schnelle Rücksprünge erzeugen.
+- Liegen die Aktienrenditen eine Standardabweichung unter dem Schnitt, typisch für Bärenmärkte, steigt die monatliche Korrelation zwischen US- und Nicht-US-Aktien auf 0,76.
+- GEM war 1974, 2001 und 2008 deutlich stärker als der ACWI, als der ACWI drei schwere Bärenmärkte durchlief.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-11-29
 ---
 
 # Market Making
@@ -69,6 +69,8 @@ aktualisiert: 2026-11-01
 - Bei AAPL sind die NBBO-Größen oft nur wenige hundert Aktien, bei SPY an ARCA oft weniger als 10.000 Stück.
 - Erst nach Füllung dieser kleinen Orders wird zu denselben Preisen neu quotiert, um nicht von High-Frequency-Händlern ausgenutzt zu werden.
 - Große Quotes werden auch vermieden, weil ihre Füllung große Inventare erzeugt.
+- Ein erstklassiger OTC-Market-Maker konnte ein Profitcenter sein, unter anderem weil die Bid/Offer-Spreads von OTC-Papieren manchmal sehr groß waren.
+- Harris Upham hatte eine der besten OTC-Abteilungen; Smith Barney behielt sie nach der Übernahme, weil OTC-Market-Making ohne elektronischen Marktplatz ein eigenes Geschäft war.
 
 ## Funktionsweise
 
@@ -96,6 +98,9 @@ aktualisiert: 2026-11-01
 - Ist die Handelsgröße gleich der Benchmark, ist der Kalman-Gain 1 und der neue Mittelwert gleich dem beobachteten Preis.
 - Die Benchmark kann ein an Trainingsdaten optimierter Bruchteil des Handelsvolumens vom Vortag sein.
 - Neben der Größe werden jüngere Preise stärker gewichtet, analog zu einem volumen- und zeitgewichteten Durchschnitt.
+- Vor dem elektronischen Marktplatz erforderte der Handel in OTC-Papieren Anrufe bei verschiedenen Brokern, um die Bid/Offer-Spreads ihrer Market Maker zu prüfen.
+- Die besten OTC-Market-Maker verdienten an großen Lagerbeständen und konnten Bids und Offers so neigen, dass sie in bevorzugten Aktien größere Positionen und in ungeliebten Aktien kleinere oder Short-Positionen aufbauten.
+- Führende institutionelle Anleger handelten mit einem Spitzen-OTC-Market-Maker, um seine Einschätzung zu erfahren und in seinen großen, liquiden Beständen auszuführen.
 
 ## Voraussetzungen
 

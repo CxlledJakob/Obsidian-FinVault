@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Momentum-Anomalie
@@ -18,6 +18,7 @@ aktualisiert: 2026-11-05
 
 ## Kurzdefinition
 
+- Eine Anomalie weicht von der Norm ab, etwa eine Anlagestrategie, die die aus ihren systematischen Risiken erwartete Performance übertrifft, oder eine Performance, die der Idee effizienter Märkte widerspricht.
 
 ## Kernaussagen
 
@@ -74,9 +75,73 @@ aktualisiert: 2026-11-05
 - Sieht man eine ausgeprägte Neigung, auf Nachrichten überzureagieren, kann man entweder mit dem Strom gehen, Momentum, oder auf die Rückkehr zur Normalität wetten, konträre Strategien.
 - Die Aktien, die Fondsmanager mit hoher Persistenz kaufen, sind liquide Growth-Titel mit hohem Momentum. Die verkauften sind weniger liquide Value-Titel mit schwachen vergangenen Renditen. Über zwei Jahre unterperformen die gekauften die verkauften um 17 Prozent, über ein Jahr um rund 9 Prozent (Dasgupta et al., 2006).
 - Viele Hedgefonds mit negativem Alpha haben nach Asness et al. (2001) nur Beta geladen und sind effektiv Momentum-Spieler.
+- Eugene Fama, 2014 Mit-Nobelpreisträger und Vater der Effizienzmarkthypothese, beschreibt Momentum in drei Worten: momentum is pervasive.
+- Trotz dieser Verbreitung bleibt Momentum bei den meisten Anlegern weitgehend missverstanden und von Mainstream-Investoren unentdeckt.
+- Die akademische Forschung zeigt Momentum als gültige Strategie vom frühen 19. Jahrhundert bis heute und über nahezu alle Anlageklassen.
+- Nach jahrelanger Prüfung akzeptiert die akademische Gemeinschaft Momentum als die premier anomaly für dauerhaft hohe risikoadjustierte Renditen.
+- Momentum, verstanden als Persistenz der Performance, gehörte in den vergangenen 20 Jahren zu den am stärksten erforschten Finanzthemen.
+- Alfred Cowles III und Herbert E. Jones berechneten 1937 von Hand die erste quantitative Momentum-Studie; Praktiker bauen Momentum noch weitgehend so ein, wie Cowles und Jones es darstellten.
+- Wesley Gray hält Momentum-Investing für eine Spitzenanomalie, der Value-Anomalie ähnlich oder überlegen; viele Versuche, Momentum einzufangen, sind zweitklassig oder ganz wirkungslos.
+- Fama und French, zwei Begründer der Effizienzmarkthypothese, nannten Momentum die premier anomaly: mächtig, persistent und durch keinen der bekannten Risikofaktoren erklärbar.
+- Fama und French schrieben 2008, Momentum sei the center stage anomaly of recent years: Aktien mit niedrigen Renditen des vergangenen Jahres tendieren zu niedrigen Renditen der nächsten Monate, Aktien mit hohen vergangenen Renditen zu hohen künftigen Renditen.
+- Jegadeesh und Titman maßen 1965 bis 1989 an NYSE und AMEX etwa 1 Prozent Monatsvorsprung der Gewinner der letzten 6 bis 12 Monate über die nächsten 6 bis 12 Monate nach Adjustierung anderer Risikofaktoren, im Kern dasselbe wie Cowles und Jones, und 1990 bis 1998 out of sample erneut etwa 1 Prozent pro Monat.
+- Schwert fand 1993, dass von Value, Size, Kalendereffekten und Momentum alle Anomalien außer Momentum nach der Entdeckung verschwanden, sich umkehrten oder abschwächten.
+- Momentum performte in den zwei Jahrzehnten nach Jegadeesh und Titman weiter gut out of sample; seitdem gibt es mehr als 300 akademische Papiere, davon über 150 in den letzten fünf Jahren, zu Effekt über Assets, statistischen Eigenschaften, Erklärungen und Verbesserungen.
+- Geczy und Samonov: ab 1801 schlug das obere Drittel das untere über 212 Jahre um 0,4 Prozent pro Monat, t-Statistik 5,7; Chabot, Ghysels und Jagannathan fanden Momentum bei britischen Aktien bis ins viktorianische Zeitalter.
+- Momentum wirkt über mehr als ein Dutzend Anlageklassen und mehr als 40 Länder, einschließlich Aktien, Indizes, Branchen, Staats- und Unternehmensanleihen, Rohstoffen, Währungen und Wohnimmobilien.
+- Momentum ist die einzige Anomalie, die seit der breiten Veröffentlichung Anfang der 1990er fortbesteht, und hat als einfache premier market anomaly die Zeit überdauert, während Hunderte Studien seit Cowles und Jones 1937 den Nutzen bestätigt haben.
+- Die meisten Akademiker sagen, Momentum funktioniere sehr gut, können aber oft nicht sagen, warum; die ehrliche Antwort ist, dass wir es nicht genau wissen.
+- Zwei Schulen: hohe Gewinne als Kompensation für mehr Risiko, im Einklang mit rationalen effizienten Märkten, oder abnormale Gewinne, weil Anleger systematisch und vorhersagbar irrational handeln; eine Mischung ist möglich, und Size und Value erklären die Gewinne nicht.
+- Die Verhaltensseite erzeugt erst Unterreaktion, dann verzögerte Überreaktion; Anchoring, Bestätigung, Herding und der Dispositionseffekt ergänzen sich zu einem einheitlichen Bild.
+- Verhaltensverzerrungen sitzen fest in Psyche und Physiologie und werden sich kaum ändern; Momentum erlaubt, von ihnen zu profitieren, statt ihnen ausgeliefert zu sein.
+- Momentum ist kein Strohfeuer von 212 Jahren; es gibt zahlreiche logische Gründe, warum es funktioniert.
+- Studien zeigen, dass Momentum bei fast jeder Assetklasse gut funktioniert.
+- Die Momentum-Rendite lässt sich durch eine intelligente Wahl der Assets maximieren.
+- Die Risikoprämie kann als Rückenwind die Momentum-Rendite verstärken und die Chancen anhaltenden Erfolgs auf der Seite des Anlegers halten.
+- US-Aktien lieferten über die vergangenen 200 Jahre 6,7 Prozent reale Rendite, Anleihen 3,8 Prozent, und die Risikoprämie von Nicht-US-Aktien liegt zwischen diesen beiden.
+- Rohstoffe, Hedgefonds, Private Equity und aktive Verwaltung sind Quer- und Gegenwinde, die den Fortschritt eher behindern als stützen.
+- Hurst, Ooi und Pedersen (2014) erreichten auf 58 liquiden Futuresmärkten von Juni 1985 bis Juni 2012 mit einer einfachen trendfolgenden Absolute-Momentum-Strategie vor Kosten vergleichbare CTA-Ergebnisse.
+- Blitz und de Groot (2004) lassen einen Fall für Momentum-, Carry- und Low-Volatility-Faktoren der Rohstoffmärkte zu, auch wenn Rohstoffe selbst wenig Rolle in einem Aktien-Anleihe-Portfolio verdienen.
+- Israel und Moskowitz (2013) finden die Momentum-Prämie bei einem 12-Monats-Lookback ohne den letzten Monat in allen Größengruppen stabil und in jedem 20-Jahres-Teilzeitraum positiv und signifikant, ohne Abschwächung im jüngsten Teilzeitraum.
+- Die verlässlichen Alphas lagen vor Kosten über die vier Teilzeiträume zwischen 8,9 und 10,3 Prozent pro Jahr.
+- Über 86 Jahre lag die Long-only-Momentum-Überschussrendite im Schnitt bei 13,6 Prozent jährlich, die Standardabweichung bei 21,8 Prozent und die Sharpe Ratio bei 0,62.
+- Value kam auf 12,4 Prozent, 26,5 Prozent und 0,47, Small Size auf 11,5 Prozent, 26,3 Prozent und 0,44.
+- Momentum kann nach Fama und French (2008) die wichtigste Anomalie sein und nach Israel und Moskowitz die einzige echte und dauerhafte.
+- Momentum hat über fast alle Aktienarten und zurück bis 1801 funktioniert.
+- Lemperiere et al. (2014) finden hoch signifikante anomale Überschussrenditen einer exponentiell gewichteten Glättung auf Aktienindizes, Rohstoffe, Währungen und Anleihen in sieben Ländern, stabil über die Zeit und die Assetklasse und für Aktienindizes und Rohstoffe zurück bis 1800.
+- Relatives Momentum gibt einen disziplinierten Rahmen, senkt das Abwärtsrisiko aber kaum und kann die Abwärtsvolatilität sogar erhöhen.
+- Cowles und Jones entdeckten abnormale Gewinne aus Relative-Strength-Momentum mit Zwölfmonats-Lookback am US-Aktienmarkt, Daten 1920 bis 1935. Bestätigungen reichen bis zur Gegenwart, absolutes Momentum bis 1903 und relatives Momentum bis 1801.
+- George und Hwang (2004), US-Aktien 1963 bis 2001, berechnen das Verhältnis des aktuellen Kurses zum 52-Wochen-Hoch. Gewinne aus der Nähe zu diesem Hoch plus den höchsten Renditen der letzten sechs Monate waren den Gewinnen nur aus den höchsten Sechsmonatsrenditen überlegen.
+- Die Nähe zum 52-Wochen-Hoch dominierte die Prognosekraft der vergangenen Renditen. Die Autoren vermuten, dass Aktien nahe dem Hoch solche sind, bei denen kürzlich gute Nachrichten ankamen.
+- Trifft diese Nachrichtenvermutung zu, ist die Nähe zum 52-Wochen-Hoch bei Einzelaktien wahrscheinlich wirksamer als bei Aktienindizes oder Assetklassen, die weniger nachrichtensensitiv sind.
+- Chen et al., US-Aktien 1974 bis 2007, Long-Short-Portfolios: Preismomentum lieferte den größten Durchschnittsgewinn, dann Gewinnmomentum, dann Umsatzmomentum. Keine der drei Strategien dominierte, jede trug exklusive Information.
+- Hedged Portfolios aus Doppelsortierungen der oberen Quintile von zwei der drei Faktoren schlugen im Schnitt die Einfachsortierung, und die eine Dreifachsortierung schlug alle Doppelsortierungen.
+- Umsatz- und Gewinnmomentum zusammen erklärten nur 19 Prozent der Preismomentum-Effekte, sodass Preismomentum der wichtigste Faktor war. Die Kombination aus vergangener Rendite, Gewinnen und Umsatz schlägt Strategien auf nur einem oder zwei Faktoren und gilt nur für Aktien.
+- Chen und Yu (2013), US-Aktien 1962 bis 2011: Bruttowenditen und Drei-Faktoren-Alphas konvexer, nach oben beschleunigender positiver Momentum-Aktien lagen signifikant über denen von Aktien mit konkavem positivem Momentum. Konkave positive Momentum-Aktien zu ignorieren ist der Schlüssel zu höheren Momentum-Renditen.
+- Docherty und Hurst (2014), australische Aktien 1992 bis 2011: Eine Doppelsortierung nach Trend Salience, der Steigung der jüngeren Performance relativ zur geometrischen Zwölfmonatsrendite, und traditionellem Momentum schlug traditionelles Momentum signifikant.
+- Fang, Qin und Jacobson (2014) prüften 93 Marktindikatoren, 50 Stimmungs- und 43 Stärkeindikatoren, auf S&P-500-Daten von im Schnitt 54 Jahren. Nach Transaktionskosten schlug keiner Kaufen und Halten auf risikobereinigter Basis, und es gab keine Evidenz für Prognosekraft künftiger Aktienrenditen.
+- Der Momentum-Effekt ist eines der stärksten und durchgängigsten Finanzphänomene, nach Jegadeesh und Titman (1993, 2001), bestätigt über viele Assetklassen und Assetgruppen, nach Blitz und Van Vliet (2008) sowie Asness, Moskowitz und Pedersen (2013).
+- Relatives Strength-Momentum hat sich out of sample nach vorn gehalten, nach Grundy und Martin (2001) und Asness et al. (2013), und zurück bis 1801, nach Geczy und Samonov (2012).
+- Trotz reichlich Forschung über 20 Jahre ist niemand sicher, warum Momentum funktioniert. Brown und Jennings (1989) entwickelten ein rationales Gleichgewichtsmodell mit historischen Preisen und technischer Analyse. Zhou und Zhu (2014) leiten Gleichgewichtsrenditen aus der Risikoteilung trendfolgender Regeln wie absolutem Momentum ab.
+- Die häufigsten Erklärungen für Momentum- und Trendfolge-Gewinne sind behavioral: Anchoring erzeugt zunächst Unterreaktion, Herding danach Überreaktion über den Fundamentalwert hinaus, und der Dispositionseffekt lässt Trends durch den Verkauf von Gewinnern und das Halten von Verlierern länger laufen.
+- Risikomanagement, das in Abwärtsmärkten verkauft und in Aufwärtsmärkten kauft, kann Trends ebenfalls verlängern, nach Gârleanu und Pedersen (2007). Confirmation Bias lässt jüngere Kursbewegungen als repräsentativ gelten und schichtet Geld in kürzlich gestiegene Anlagen.
+- Weil diese Verzerrungen tief sitzen, können Momentum-Gewinne angehalten haben und weiter anhalten. Die Outperformance über mehr als 200 Jahre und Dutzende Märkte spricht gegen eine nur kurzlebige Anomalie.
+- Chen, Kadan und Kose (2009) definieren Fresh Winners als die stärksten Aktien der vorigen zwölf Monate, die in den zwölf Monaten davor relativ schwach waren, und Stale Winners als Aktien, die in beiden Zeiträumen am stärksten waren.
+- In der Quintil-Doppelsortierung der relativen Preisstärke, Monate 1 bis 12 ohne den jüngsten Monat gegen Monate 13 bis 24, US-Aktien 1926 bis 2006, schlugen Fresh Winners die Stale Winners um 0,43 Prozent pro Monat. Der Ansatz lässt sich auch auf Indizes und andere Assets anwenden.
+- Moskowitz und Grinblatt (1999) postulierten, Branchenkomponenten seien die primäre Quelle der Aktienmomentum-Gewinne und Momentum-Strategien entschädigten für Branchenrisiko. Ihre Branchenstrategie erzeugte dieselben durchschnittlichen Monatsrenditen wie Einzelaktienmomentum.
+- Chen et al.: In Long-Short-Portfolios lieferte Preismomentum den größten Durchschnittsgewinn, dann Gewinne, dann Umsatz. Keine Strategie dominierte. Die Dreifachsortierung schlug die Doppelsortierungen, und Umsatz plus Gewinne erklärten nur 19 Prozent der Preismomentum-Effekte. Die Kombination gilt nur für Aktien.
+- Jede Anomalie kann Profitabilität verlieren, wenn sie breit befolgt wird. Wegen Trägheit und Unkenntnis ist es unwahrscheinlich, dass die Mehrheit plötzlich Momentum-Anleger wird. Über 70 Prozent der Fonds sind weiter aktiv verwaltet, obwohl aktiv aggregiert schlechter ist als passiv, und in ETFs stecken 1,62 Billionen Dollar gegenüber 14,8 Billionen in Publikumsfonds.
+- Es gibt eine signifikante positive Autokovarianz zwischen der künftigen Überschussrendite eines Wertpapiers und seiner vergangenen Überschussrendite.
+- Cowles und Jones stellten 12-Monats-Momentum 1937 erstmals der Öffentlichkeit vor; es hat sich seither bemerkenswert gehalten.
+- Cowles und Jones (1937) wiesen die profitable Look-back-Periode von 12 Monaten anhand von US-Aktienmarktdaten von 1920 bis 1935 nach.
+- Moskowitz et al. (2012) fanden 12 Monate als beste Look-back-Periode für Absolute Momentum auf 58 liquiden Futuresmärkten von 1969 bis 2009.
+- Als Quellen für Aktienmärkte werden genannt: US-Aktien bei Fama und French (2008), entwickelte Märkte bei Rouwenhorst (1998), Chan, Hameed und Tong (2000) sowie Griffen, Ji und Martin (2005), Schwellenländer bei Rouwenhorst (1999), Branchen bei Moskowitz und Grinblatt (1999) sowie Asness, Porter und Stevens (2000), Aktienindizes bei Asness, Liew und Stevens (1997).
+- Als weitere Quellen werden genannt: globale Staatsanleihen bei Asness, Moskowitz und Pedersen (2013), Unternehmensanleihen bei Jostova et al. (2013), Rohstoffe bei Pirrong (2005) und Miffre und Rallis (2007), Währungen bei Menkoff et al. (2011) und Okunev und White (2000), Immobilien bei Beracha und Skiba (2011).
+- Vier öffentlich angebotene momentum-basierte Produkte nutzen 12-Monats-Momentum; Indexanbieter sind AQR Capital Management, QuantShares, BlackRock und SummerHaven Index Management.
 
 ## Funktionsweise
 
+- Steigende Preise ziehen Käufer an, fallende Preise ziehen Verkäufer an; das ist der Momentum-Effekt, den Händler intuitiv verstehen und nutzen.
 
 ## Voraussetzungen
 
@@ -104,6 +169,15 @@ aktualisiert: 2026-11-05
 
 ## Unterschiedliche Quellenpositionen
 
+- Conrad und Kaul führten Momentum 1998 auf querschnittliche Unterschiede erwarteter Renditen zurück; Jegadeesh und Titman fanden 2001 Schätzfehler und hielten Halteperioden-Umkehrungen für unvereinbar damit, Grundy und Martin zeigten 2001, dass zeitvariable Risikofaktoren die Profitabilität nicht erklären.
+- Weitere Risikoerklärer waren verzögerte Makrovariablen des Konjunkturzyklus bei Chordia und Shivakumar 2002, Wachstumsschocks bei Johnson 2002, Branchenrisiken bei Ahn, Conrad und Dittmar 2003, aggregierte Liquidität bei Pastor und Stambaugh 2003, Konsumrisiko in Cashflows bei Bansal, Dittmar und Lundblad 2005, firmenspezifische Merkmale bei Sagi und Seasholes 2007 und das Wachstum der Industrieproduktion bei Liu und Zhang 2008.
+- Griffin, Ji und Martin zeigten 2003, dass makroökonomische Risikovariablen Momentum-Gewinne nicht erklären; Avramov und Chordia stellten 2006 zeitvariable Makrovariablen und Liquidität als Erklärer infrage.
+- Verhaltensfinanz erklärt die Anomalie damit, dass emotionale und irrationale Anleger Preise systematisch und vorhersagbar von Fundamentalwerten abweichen lassen, sodass sich der Markt doch schlagen lässt.
+- Conrad und Kaul 1998 erklärten die Gewinne aus querschnittlichen Unterschieden erwarteter Renditen; Jegadeesh und Titman fanden Schätzfehler, und Halteperioden-Umkehrungen passen nicht dazu, Grundy und Martin zeigten, dass zeitvariable Risikofaktoren die Profitabilität nicht erklären.
+- Griffin, Ji und Martin zeigten, dass makroökonomische Risikovariablen die Gewinne nicht erklären; Avramov und Chordia stellten zeitvariable Makrovariablen und Liquidität infrage; Data Mining und Overfitting sprechen gegen die Suche nach weiteren rationalen Faktoren.
+- Fama vermutete 1998, Verhaltensverzerrungen könnten model dredging sein und es würden immer mehr Verhaltensmodelle für Momentum entstehen; das geschah nicht, das halbe Dutzend damaliger Erklärungen ist bis heute dasselbe, während Anhänger effizienter Märkte weiter nach Risikofaktoren suchten.
+- Richard Thaler: die Wahl zwischen effizienten Märkten und Behavioral Finance ist die Wahl, präzise falsch oder vage richtig zu liegen.
+- Barberis, Shleifer und Vishny sowie Daniel, Hirshleifer und Subrahmanyam führen die Gewinne auf Verhaltensineffizienzen zurück, Hong und Stein auf Marktunvollkommenheiten aus langsamer Nachrichtendiffusion und nachziehenden Momentum-Tradern.
 
 ## Eigene Erkenntnisse
 
@@ -133,3 +207,5 @@ aktualisiert: 2026-11-05
 - Dual momentum investing _ an innovative strategy for higher -- Gary Antonacci -- 1st, FR, 2014 -- Mc Graw Hill Education -- isbn13 9780071849449 -- 07bd1b85af6f099eed2d06d3ca3689b2 -- Anna’s Arch.pdf, S. 172–191 → [[Trading/Pilot/blocks/dual-momentum-investing/dual-momentum-investing-block-010-p172-p191|S. 172–191]]
 
 ## Verwandte Themen
+
+- Shiller zeigte 1981, dass Aktien historisch volatiler waren, als spätere Dividendenänderungen bei strikt rationalen Investoren rechtfertigen; Keim und Stambaugh zeigten 1986 vorhersagbare Komponenten in Aktienrenditen.

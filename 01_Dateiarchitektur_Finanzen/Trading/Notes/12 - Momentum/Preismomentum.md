@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Preismomentum
@@ -31,6 +31,9 @@ aktualisiert: 2026-11-05
 - Bärisches Momentum heißt, der Indikator ist negativ; bei zwei Linien liegt die schnelle unter der langsamen.
 - Bullisch überkauft heißt, der Indikator ist bullisch und beide Linien haben die überkaufte Zone erreicht; bärisch überverkauft heißt, er ist bärisch und beide Linien haben die überverkaufte Zone erreicht.
 - Euphorie ist der Zustand, in dem zur Investition für Produktion und Absatz die Spekulation auf steigende Preise tritt. Das ist Momentum-Handel oder die Greater-Fool-Theorie. Adam Smith sprach von Overtrading.
+- Momentum ist Persistenz der Performance.
+- Momentum ist die Tendenz von Anlagen, in ihrer Performance zu verharren: Gutes bleibt gut, Schlechtes bleibt schlecht.
+- Momentum ist Persistenz der Performance: Assets, die in der jüngeren Vergangenheit höher oder tiefer tendiert haben, tendieren dazu, in naher Zukunft in derselben Richtung weiterzutrendieren.
 
 ## Kernaussagen
 
@@ -203,6 +206,22 @@ aktualisiert: 2026-11-05
 - Jedes Versagen des Preismomentums kann nach Abreu und Brunnermeier einen sich selbst erfüllenden Abschwung an den Aktienmärkten auslösen.
 - Das einfache Preismomentum des S&P 500 über 3, 6 und 12 Monate war zuletzt stark (Abbildung 40.8).
 - Berkelaar und Kouwenberg (2000): Verlustaverse Anleger sind in guten Weltzuständen Momentum-Händler.
+- Steigende Preise ziehen Käufer an und fallende Preise Verkäufer; Händler verstehen und nutzen diesen Effekt intuitiv.
+- Gebraucht wird ein Paradigma, das sich dynamisch an das Marktrisiko anpasst und langfristig über dem Markt liegende Renditen bei begrenztem Abwärtsrisiko ermöglicht; Momentum-Investing soll dieses Ergebnis herstellen.
+- Andrew Lo schrieb 2012, Buy and Hold funktioniere nicht mehr, die Volatilität sei zu bedeutend, und fast jedes Asset könne plötzlich viel riskanter werden.
+- Die Verwechslung von systematischem, regelbasiertem Momentum und diskretionärem Bauchgefühl-Momentum besteht bis heute; diskretionäre Dotcom-Trader der 1990er, die meinten, ein Pferd reite sich am leichtesten in der Richtung, in die es schon läuft, hießen oft Momentum Player.
+- Quantitative Forschung wandelte Momentum vom diskretionären zum regelbasierten Ansatz.
+- O’Neil: was der Mehrheit zu teuer und riskant scheint, steigt schließlich weiter, und was niedrig und billig scheint, fällt meist weiter.
+- Driehaus: mehr Geld lässt sich verdienen, indem man hoch kauft und noch höher verkauft, bei Aktien mit bereits guter Bewegung, neuen Hochs und positiver Relative Strength.
+- Der Autor fand nach fast 20 Jahren wieder eine Gelegenheit, Markttrends mit demselben Prinzip auszunutzen, systematischem Preismomentum.
+- Chen et al. messen Preismomentum an den vergangenen Aktienrenditen, Gewinn- und Umsatzmomentum an historischen Gewinnen und Umsätzen, US-Aktien 1974 bis 2007.
+- In Long-Short-Hedgeportfolios lieferte Preismomentum den größten Durchschnittsgewinn, gefolgt von Gewinnmomentum und dann Umsatzmomentum.
+- Keine der drei Strategien dominierte. Jede trug einen exklusiven Informationsgehalt.
+- Umsatz- und Gewinnmomentum zusammen erklärten nur 19 Prozent der Preismomentum-Effekte, sodass Preismomentum der wichtigste Faktor war.
+- Die Faktoren werden in Quintile sortiert und die oberen Quintile zu einer Doppelsortierung verbunden. Hedged Portfolios aus zwei der drei Faktoren schlugen im Schnitt die Einfachsortierung, und die Dreifachsortierung schlug alle Doppelsortierungen.
+- Eine Strategie, die vergangene Rendite, Gewinnmomentum und Umsatzmomentum kombiniert, schlägt Strategien auf nur einem oder zwei dieser Faktoren. Weil Gewinne und Umsätze eingehen, gilt das nur für Aktien und nicht für andere Assetklassen.
+- George und Hwang (2004), US-Aktien 1963 bis 2001: Die Nähe zum 52-Wochen-Hoch, das Verhältnis des aktuellen Kurses zum Hoch, dominierte die Prognosekraft der vergangenen Renditen. Nähe plus höchste Sechsmonatsrenditen schlugen die Sechsmonatsrenditen allein.
+- Absolutes Momentum reduziert Rauschen, indem es fragt, ob der heutige Preis höher oder niedriger ist als vor zwölf Monaten. Gleitende Durchschnitte reduzieren Rauschen, indem sie es durch Mittelung glätten.
 
 ## Funktionsweise
 
@@ -237,6 +256,13 @@ aktualisiert: 2026-11-05
 - Momentumtrends wechseln von niedriger Volatilität mit relativ seltenen Umkehren zu hoher Volatilität mit relativ häufigen Umkehren, und kein System warnt vor der Art der künftigen Zyklen.
 - Der Momentum-Filter im Growth- und Value-Test nutzt das Preismomentum der vergangenen sechs Monate, um einen Monat verzögert, und teilt das PE-Quintil in drei Gruppen.
 - Auf Sektorebene wird Momentum als 12-Monats-Gesamtrendite gemessen und das Universum in Tritiles sortiert.
+- Die Idee schließt an Newtons erstes Bewegungsgesetz an, dass ein Körper in gleichförmiger Bewegung in diesem Zustand bleibt; Newton verlor in der Südsee-Blase 1718 bis 1721 ein Vermögen, weil er zu spät kaufte und zu lange hielt.
+- Livermore führte ein, Aktien zu kaufen, wenn sie neue Hochs machen: Preise sind nie zu hoch, um zu kaufen, und nie zu niedrig, um zu verkaufen.
+- Value Line misst den Preis-Momentum-Faktor als letzte 10-Wochen-Durchschnitts-Relative-Performance geteilt durch die 52-Wochen-Durchschnitts-Relative-Performance und verbindet ihn mit beschleunigendem Gewinnwachstum.
+- Gartleys Velocity-Statistik misst den prozentualen Anstieg und Fall einer Aktie gegen einen Durchschnitt und ist ein technischer Faktor der Preisvolatilität, den Analysten neben den üblichen Bewertungsmethoden prüfen sollen.
+- Levy prägte relative strength für den systematischen quantitativen Stil; Akademiker benannten ihn später momentum, ein allgemeinerer Begriff, den Praktiker auch für den Kauf starker Aktien nutzen.
+- Die Look-back-Periode ist die Zahl der vorangegangenen Monate zur Bewertung der vergleichenden vergangenen Performance und zur Bestimmung der Momentum-Signale; Formation Period verweist darauf.
+- Relative Stärke misst, wie stark die Performance eines Assets im Verhältnis zu etwas anderem war.
 
 ## Voraussetzungen
 
@@ -332,6 +358,9 @@ aktualisiert: 2026-11-05
 - Die erste Abbildung je Strategie setzt 1975 100 Einheiten in das obere und das untere Tritile und verfolgt sie bei monatlichem Rebalancing.
 - Die lange Aufwertung des Dollar gegen den Yen seit 1995 zog sämtliche trendfolgenden Momentum-Spieler in den Yen-Carry. Die Umkehr explodierte in der Woche ab dem 5. Oktober 1998 mit einem Wochenverlust des Dollar von 15 Prozent gegen den Yen.
 - Portfolio Insurance, dynamisches Hedging und informelle Stop-Losses verstärkten den Crash von 1987, nach Shiller 1987 und 1989.
+- Value Line Group 1: von 1965 bis 2012 im Schnitt 12,9 Prozent p.a. vor Dividenden gegen 6,1 Prozent beim S&P 500, Group 5 minus 9,8 Prozent jährlich.
+- Levy, zunächst fünf Jahre und 625 NYSE-Aktien: stärkste 10 Prozent plus 9,6 Prozent über 26 Wochen, schwächste 10 Prozent plus 2,9 Prozent.
+- Ricardo sagte 1838, Verluste abzuschneiden und Gewinne laufen zu lassen, und zog sich mit 42 zurück, mit einem Vermögen von 65 Millionen Dollar in heutiger Kaufkraft.
 
 ## Unterschiedliche Quellenpositionen
 

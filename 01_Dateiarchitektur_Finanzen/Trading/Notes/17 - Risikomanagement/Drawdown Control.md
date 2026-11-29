@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-11-29
 ---
 
 # Drawdown Control
@@ -35,6 +35,21 @@ aktualisiert: 2026-11-01
 - CPPI gilt nur für ein Konto mit einer Strategie. Bei mehreren Strategien können profitable die unprofitablen subventionieren, sodass der Drawdown nie groß genug wird, um das ganze Bündel abzuschalten, außer die verlierende Strategie gesundet wieder.
 - Es gibt zwei Stop-Loss-Gebräuche zur Drawdown-Begrenzung: der übliche verlässt nur die Position, wenn der unrealisierte Gewinn und Verlust unter eine Schwelle fällt, und erlaubt später einen neuen Einstieg; der seltenere verlässt die ganze Strategie einmalig, wenn der Drawdown unter eine Schwelle fällt, und CPPI ist für diesen Schutz vorzuziehen.
 - Am Flash Crash des 6. Mai 2010 zogen die Liquiditätsanbieter zugleich die Liquidität ab; moderne Market Maker mussten nur ein Bid von 0,01 Dollar halten, und eine Sell-Stop-Order auf Accenture wurde zu 0,01 Dollar je Aktie ausgeführt.
+- Beim S&P 500 fällt der maximale Drawdown durch zwölfmonatiges absolutes Momentum von über 50 Prozent auf unter 30 Prozent, bei mehr als 200 Basispunkten höherer Jahresrendite und mehr als 3 Prozent niedrigerer Standardabweichung.
+- Auf den ACWI senkt absolutes Momentum den maximalen Drawdown um mehr als 60 Prozent und die Standardabweichung um 3,6 Prozent, bei 381 Basispunkten höherer Rendite.
+- GEM hat über den 40-Jahres-Zeitraum 1974 bis 2013 einen maximalen Drawdown von 22,7 Prozent, fast zwei Drittel weniger als der ACWI.
+- In jeder der vier Dekaden hatte GEM höhere Sharpe Ratios und niedrigere maximale Drawdowns als der ACWI.
+- Bärenmarktverluste nicht aufholen zu müssen trug stark zu den außergewöhnlichen Renditen bei.
+- Alle GEM-Lookbacks von 3 bis 12 Monaten sind dem ACWI bei Sharpe Ratio und maximalem Drawdown überlegen.
+- Die rollierenden 12-Monats-Renditen zeigen, dass GEM konsistenter positive Renditen erzielt und weniger extreme Abwärtsausschläge hat als der ACWI.
+- Das niedrige Risikoprofil macht emotional begründete Ausstiege zu ungünstigen Zeitpunkten weniger wahrscheinlich.
+- Zwölfmonatiges absolutes Momentum auf dem 60/40 senkt den Maximum Drawdown um mehr als 70 Prozent und behält dieselbe Rendite wie der normale MSCI-US-Index bei nur halber Volatilität, 1974 bis 2012.
+- MSCI US mit absolutem Momentum senkt den Drawdown besser als das einfache 60/40 und liefert zugleich höhere Renditen. Seine Korrelation zum S&P 500 beträgt 0,74 gegenüber 0,92 für das 60/40.
+- Von 1900 bis 2012 lag der reale Maximum Drawdown des traditionellen 60/40 bei 66 Prozent. Die Wahrscheinlichkeit einer negativen Realrendite betrug 35 Prozent in einem Jahr, 20 Prozent über fünf Jahre und 10 Prozent über zehn Jahre.
+- Das Overlay aus zwölfmonatigem absolutem Momentum bringt das 60/40 auf Marktrenditen bei einem vernünftigeren Abwärtsrisiko.
+- Das Parity-Portfolio mit absolutem Momentum hat über die gesamten Daten und je Dekade den niedrigsten Drawdown. Die Abschwächung des Abwärtsrisikos erlaubt Risk Parity, obwohl Festverzinsliche auf höchstens 40 Prozent begrenzt bleiben.
+- Abbildung B.13 zeigt den maximalen Drawdown über 1, 3, 6 und 12 Monate für MSCI US und die 60/40-Portfolios, mit und ohne zwölfmonatiges absolutes Momentum. Abbildung B.14 zeigt den rollierenden Fünfjahres-Maximum-Drawdown, 1979 bis 2012.
+- Jedes einzelne Asset hat über 1974 bis 2012 mit zwölfmonatigem absolutem Momentum einen niedrigeren maximalen Monats-Drawdown.
 
 ## Funktionsweise
 
@@ -43,6 +58,9 @@ aktualisiert: 2026-11-01
 - Erreicht das Gesamtkonto ein neues High Water Mark, wird das Subkonto wieder auf den Anteil D aufgefüllt; bei Verlusten fließt kein Cash zwischen Cash- und Handelskonto.
 - Das ist ein geordneter Weg, eine verlierende Strategie herunterzufahren, statt über den emotionalen Zusammenbruch des Managers.
 - Solange ein Drawdown besteht, senkt CPPI die Ordergröße viel schneller als der gesenkte Hebel auf dem Gesamtkonto.
+- Absolutes Momentum verlässt Aktien früh im Bärenmarkt und parkt das Kapital im Barclays US Aggregate Bond Index, der sich seit 1976 in jedem Aktienbärenmarkt gehalten hat.
+- In Bullenmärkten bleibt die Regel ruhend wie ein Stop und steigt wieder ein, sobald der Trend positiv wird, statt auf kurze Korrekturen wie im Oktober 1987 zu reagieren.
+- Vor den Ausstiegen 1981, 1989, 2000 und 2007 wurde relativ wenig der aufgelaufenen Gewinne zurückgegeben.
 
 ## Voraussetzungen
 

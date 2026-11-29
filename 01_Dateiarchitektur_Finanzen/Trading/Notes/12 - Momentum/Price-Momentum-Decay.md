@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/12 - Momentum/12 - Momentum|12 - Momentum]]"
 weitere_hauptthemen: []
 unterthema: "Relative Stärke"
@@ -10,19 +10,21 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Price-Momentum-Decay
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Fresh Momentum nach Chen, Kadan und Kose (2009) trennt frische von abgestandenen Gewinnern: Fresh Winners waren über die vorigen zwölf Monate am stärksten und in den zwölf Monaten davor relativ schwach. Stale Winners waren in beiden Zeiträumen am stärksten.
 
 ## Kernaussagen
 
+- Die Doppelsortierung erfolgt nach Quintilen der relativen Preisstärke in den Monaten 1 bis 12, ohne den jüngsten Monat, und in den Monaten 13 bis 24, an US-Aktien von 1926 bis 2006.
+- Fresh Winners schlugen Stale Winners um 0,43 Prozent pro Monat.
+- Dieser Fresh-Momentum-Ansatz lässt sich leicht auf Aktienindizes und andere Assets anwenden, nicht nur auf Einzelaktien.
 
 ## Funktionsweise
 

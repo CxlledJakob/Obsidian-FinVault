@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Kapitalerhalt
@@ -58,6 +58,12 @@ aktualisiert: 2026-11-05
 - Keynes beschreibt die ideale Politik so, dass die Mittel einen ansehnlichen Zins erbringen und zugleich das Risiko einer wirklich schweren Entwertung des Kapitalwerts minimal ist.
 - Sir John Templetons erster Grundsatz lautet: Für alle langfristigen Anleger gibt es nur ein Ziel, die maximale reale Gesamtrendite nach Steuern.
 - Wirkliche Anleger sorgen sich um Verlust, um das, was Ben Graham einen dauerhaften Kapitalverlust nennt.
+- Der Barclays US Aggregate Bond Index, zu 78 Prozent AAA und mit durchschnittlicher Laufzeit unter fünf Jahren, hat sich seit 1976 in jedem Aktienbärenmarkt gehalten und ist der Parkplatz, wenn der Aktienmarkt schwach ist.
+- Zwölfmonatiges absolutes Momentum senkt den maximalen Drawdown des S&P 500 von über 50 Prozent auf unter 30 Prozent.
+- GEM hält den maximalen Drawdown über 1974 bis 2013 bei 22,7 Prozent, fast zwei Drittel unter dem des ACWI.
+- Bärenmarktverluste nicht wieder aufholen zu müssen trug stark zu den außergewöhnlichen Renditen von GEM bei.
+- Vor dem Ausstieg aus den Aktien wurde relativ wenig der aufgelaufenen Gewinne zurückgegeben.
+- Das niedrige Risikoprofil macht Ausstiege aus Angst weniger wahrscheinlich, wenn andere Anleger an die Seitenlinie gehen.
 
 ## Funktionsweise
 

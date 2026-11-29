@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Modellrisiko
@@ -65,6 +65,13 @@ aktualisiert: 2026-11-05
 - Der zentrale Fehler der meisten Risikomodelle ist die Annahme, Risiko sei exogen wie beim Roulette. In überfüllten Trades ist Risiko endogen wie beim Poker, die Handlungen der anderen sind entscheidend.
 - Strategisches Denken, also zu antizipieren, was die anderen tun, ist außergewöhnlich schwierig. Das zeigt Keynes' Schönheitswettbewerb, Global Equity Strategy vom 17. Februar 2004.
 - Einfache Rechnungen legen eine Unterschätzung des wahren Risikos durch VaR um 20 bis 30 Prozent allein wegen unpassender Korrelationen nahe. Mit der asymmetrischen Korrelation 1970 bis 2004 wird daraus ein Faktor 1,35 oder 35 Prozent, ab 1995 etwa 21 Prozent, bevor eine Verdopplung oder Verdreifachung der Volatilität hinzukommt.
+- Weil Finanzmärkte nichtstationäre Varianz und autokorrelierte, voneinander abhängige Renditeverteilungen haben können, vergleicht man sie besser mit robusten oder nichtparametrischen Methoden.
+- Stochastische Dominanz zweiter Ordnung liegt vor, wenn eine Ergebnismenge vorhersehbarer und damit weniger riskant ist und mindestens eine ebenso hohe mittlere Rendite hat (Hader und Russell 1969).
+- Die Sharpe Ratio beruht auf der Annahme normalverteilter Portfoliorenditen oder einer quadratischen Nutzenfunktion.
+- Quadratischer Nutzen impliziert unrealistisch steigende absolute Risikoaversion: Man wird risikoaverser, wenn das Vermögen steigt.
+- Eine Lognormalverteilung hat dickere Ränder als eine Normalverteilung und passt besser zu Aktienkursen, die einen dicken linken Rand und negative Schiefe haben.
+- DeMiguel, Garlappi und Uppal (2009) finden bei 14 Out-of-Sample-Allokationsmodellen auf sieben Datensätzen keines mit höherer Sharpe Ratio oder höherem Certainty Equivalent als die Gleichgewichtung.
+- Data-Snooping-basierte Portfoliokonstrukte beruhen auf nichtstationären und schätzfehleranfälligen Korrelationen und Kovarianzen.
 
 ## Funktionsweise
 
@@ -109,14 +116,29 @@ aktualisiert: 2026-11-05
 - Beta als Maß relativer Preisvolatilität ist empirisch zweifelhaft und funktioniert nach Montier nicht. Sorgen Anleger sich um negative Renditen, ist auch die Standardabweichung als Risikomaß falsch; zu verwenden ist Abwärtsrisiko.
 - Die Lehren wirksamen Risikomanagements scheinen nicht gelernt. Dynamisches Hedging und VaR verstärken Markttrends, statt sie zu bremsen.
 - Ohne CAPM misst die beta-adjustierte Rendite nichts und kann das Performancebild erheblich verzerren.
+- Die Annahmen der Mean-Variance-Optimization passen schlecht zur Wirklichkeit: die Ergebnisse sind instabil bei schlecht konditionierter Kovarianzmatrix aus sehr ähnlichen Assets und maximieren die Schätzfehler der Inputs, sodass kleine Inputunterschiede große Outputunterschiede und Error-Maximizing-Portfolios erzeugen.
+- DeMiguel, Garlappi und Uppal zeigten 2009, dass Gewinne optimaler Diversifikation durch Schätzfehler mehr als aufgezehrt werden; MVO erzeugt extreme, stark schwankende Gewichte und performt out of sample schlecht.
+- Harvey, Liu und Zhu schlossen 2014 nach Signifikanzdeflation für Data-Mining-Bias, viele Faktoren seien wahrscheinlich falsche Entdeckungen und die meisten behaupteten Forschungsbefunde der Finanzökonomik wahrscheinlich falsch.
+- Data-Snooping-Verzerrungen entstehen, wenn man sich auf anomale Daten konzentriert.
+- Mandelbrot zeigte, dass Preise keiner Normalverteilung folgen, sondern einer mit instabiler Varianz und dickeren Rändern, Cauchy beziehungsweise stable Paretian, Pareto-Levy oder Levy-Mandelbrot, sodass katastrophale Einbrüche häufiger sind; die unbeschränkte, nicht endliche Varianz war schwer handhabbar.
+- Die zweite Hauptannahme, Preise seien unabhängig, scheitert, weil die Volatilität auch ohne Autokorrelation der Preise über die Zeit korreliert und große Ausschläge clustern; CAPM unterschätzt deshalb Marktrisiko und nötiges Kapital.
+- Fama und French nannten CAPM 2004 empirically vacuous und hielten die meisten Anwendungen wegen des empirischen Scheiterns für ungültig.
+- Fischer Black sagte, eine Theorie werde akzeptiert, nicht weil konventionelle Tests sie bestätigen, sondern weil Forscher einander überzeugen, sie sei richtig und relevant.
+- Die übliche Risk-Parity-Konstruktion gewichtet jede Position mit dem Kehrwert ihrer Volatilität. Dafür müssen Lookback und Frequenz der Volatilitätsmessung gewählt werden, und diese Wahl führt Data-Snooping-Bias ein.
+- Volatilität und Korrelation sind instabil und nichtstationär. Ihre Verwendung erzeugt zusätzliches Schätzrisiko und mögliche Instabilität des Portfolios.
+- Die einfachere Konstruktion verzichtet auf diese Schätzung: MSCI US, lange Treasuries, REITs, Credit Bonds und Gold werden je Assetklasse gleich gewichtet. Anleihen sind zweimal vertreten und stellen 40 Prozent, Gold wegen der höchsten Volatilität 20 Prozent, die Aktienexposure liegt dazwischen.
+- Dieser Aufbau balanciert Festzins, Aktien und reale Assets nichtparametrisch und ohne das zusätzliche Schätzrisiko. Absolutes Momentum senkt und egalisiert die Risikoexposition danach über alle Klassen.
 
 ## Beispiele
 
 - In Beispiel 6.8 steigt der europäische Call bei hinzugefügten Sprüngen und sonst festen Parametern von 3,49 auf 3,92 Dollar, und der zugehörige Put liegt bei 3,31 Dollar, ebenfalls höher als ohne Sprünge; in der Anwendung führt der Sprungprozess oft zu einer anderen Schätzung der Volatilität σ.
 - Für die negativen täglichen IBM-Logrenditen steigt das 1-Prozent-VaR bei n gleich 63 und θ-Dach gleich 0,823 auf 3,2714, gegenüber 3,0497 in Beispiel 7.6 ohne Extremalindex.
+- Ein früher derivativer Hedgefonds des Autors scheiterte aus denselben Gründen wie später LTCM, Überhebelung gekoppelt mit höchst ungewöhnlichen Ereignissen, ohne die Limits of Arbitrage zu erreichen oder einen Eingriff der Federal Reserve zu brauchen.
+- Ein Portfolio aus 1.000 Assets würde unter MVO 550.000 Kovarianzen verlangen.
 
 ## Unterschiedliche Quellenpositionen
 
+- Robert Haugen schrieb 2010, man könne mit radikal neuen Theorien vorankommen für das, was die Daten zeigen, oder die Daten so lange biegen, bis sie den Vorurteilen entsprechen.
 
 ## Eigene Erkenntnisse
 

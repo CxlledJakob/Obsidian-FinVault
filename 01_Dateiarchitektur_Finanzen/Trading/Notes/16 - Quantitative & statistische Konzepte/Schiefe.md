@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Schiefe
@@ -20,6 +20,8 @@ aktualisiert: 2026-11-05
 
 - Die Schiefe der Renditen ist ein Eingang der Probabilistic Sharpe Ratio.
 - Die Schiefe ist das normierte dritte zentrale Moment S(x) = E[(X − µx) hoch 3 geteilt durch σx hoch 3]; das dritte zentrale Moment misst die Symmetrie von X bezüglich seines Mittelwerts.
+- Schiefe betrifft die Symmetrie der Renditeverteilung: Positive Schiefe bedeutet eine größere Varianz der positiven Renditen, negative Schiefe eine größere Varianz der negativen Renditen.
+- Schiefe misst die Symmetrie einer Verteilung: Ist der linke Schwanz ausgeprägter, liegt negative Schiefe vor, ist der rechte ausgeprägter, positive Schiefe.
 
 ## Kernaussagen
 
@@ -53,6 +55,22 @@ aktualisiert: 2026-11-05
 - X − κ ist mit Wahrscheinlichkeit 0,5 gleich ξ und mit Wahrscheinlichkeit 0,5 gleich −ξ, wobei ξ exponentialverteilt ist mit Mittel η und Varianz η².
 - Im numerischen Beispiel ist κ = −0,02, also eine mittlere Sprunggröße von −2 Prozent; die Dichtevergleiche zeigen den linken und den rechten Rand getrennt.
 - Der Text schließt aus den Hill-Plots der IBM-Tageslogrenditen, dass der Formparameter für die negativen Extreme größer wirkt und der linke Schwanz schwerer sein kann als der rechte.
+- Aktienmarktrenditen sind oft negativ schief, mit einem asymmetrischen linken Tail, der weiter in Richtung negativer Werte reicht.
+- Die negative Schiefe von Aktienrenditen erzeugt Tail-Risiko, das zu größeren Verlusten als erwartet führen und die Animal Spirits verschärfen kann.
+- Positive Schiefe ist deutlich vorzuziehen, weil Überraschungen dann zugunsten des Anlegers wirken sollten.
+- Der Unterschied zwischen Aufwärts- und Abwärtsvolatilität ist besonders problematisch, wenn die Renditen stark schief, also unsymmetrisch, sind.
+- Bei Normalverteilungen sind Aufwärts- und Abwärtsvolatilität ungefähr gleich, Finanzmarktrenditen sind aber gewöhnlich nicht normalverteilt.
+- Die Sharpe Ratio unterscheidet nicht zwischen Aufwärts- und Abwärtsvolatilität und bestraft beide gleich.
+- Die Sortino Ratio nutzt nur die Volatilität unter dem Mittel und verwirft damit die gesamte Information zur Aufwärtsvolatilität und zum rechten Tail, die Gewinnchancen anzeigen kann.
+- Für die interne Arbeit bevorzugt der Autor eine schiefeadjustierte Sharpe Ratio, die leicht zu rechnen ist und zusätzliche nützliche Information liefert.
+- Linkes Tail-Risiko, also negative Schiefe, ist aus Praktiker-Sicht unerwünscht, weil es große Kapitalverluste, emotionalen Stress und unzeitige Mittelabzüge erzeugen kann.
+- Die Schiefe über die gesamte Datenperiode beträgt −1,05 für den ACWI, −0,93 für Absolute Momentum, −0,54 für relatives Momentum und −0,61 für GEM.
+- Negative Schiefe ist ein Indikator für linkes Tail Risk.
+- Trendfolgemethoden neigen oft zu positiver Schiefe.
+- Trendfolgemethoden können negative Schiefe und das zugehörige linke Tail Risk verringern (Rulle 2004).
+- Negative Schiefe kann bei Hebel besonders problematisch sein.
+- Absolute Momentum kann negative Schiefe verringern oder beseitigen.
+- Eine Lognormalverteilung hat dickere Ränder als eine Normalverteilung und passt besser zur Verteilung der Aktienkurse, die einen dicken linken Rand und negative Schiefe haben.
 
 ## Funktionsweise
 
@@ -70,6 +88,9 @@ aktualisiert: 2026-11-05
 
 ## Risiken und Grenzen
 
+- Negative Schiefe heißt, negative Renditen sind vom Betrag größer als positive, und kann zusammen mit Hebel besonders schädlich sein.
+- Risk-Parity-Anleger, die hebeln, um die niedrigere Anleiherendite auszugleichen, tauschen Aktienrisiko möglicherweise gegen Kurtosis, Illiquidität, Gegenpartei- und Ansteckungsrisiko sowie negative Schiefe.
+- Die Lognormalverteilung im Black-Scholes-Modell kann die Wahrscheinlichkeit riskanter Ereignisse um den Faktor 10 unterschätzen.
 
 ## Beispiele
 

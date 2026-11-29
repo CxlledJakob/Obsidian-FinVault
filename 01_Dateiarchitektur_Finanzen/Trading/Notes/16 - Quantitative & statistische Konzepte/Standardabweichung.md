@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Standardabweichung
@@ -26,6 +26,7 @@ aktualisiert: 2026-11-05
 - Die positive Quadratwurzel σx der Varianz ist die Standardabweichung von X.
 - Die ersten zwei Momente einer Zufallsvariablen legen eine Normalverteilung eindeutig fest.
 - Die Matrix D ist die k-mal-k-Diagonalmatrix der Standardabweichungen der Komponenten rit, also diag aus den Wurzeln der Diagonalelemente von Γ0. Die Kreuzkorrelation entsteht, indem die Kreuzkovarianz von links und rechts mit D hoch minus 1 multipliziert wird.
+- Die Standardabweichung misst die Streuung um einen Durchschnitt und zeigt, wie stark Renditen über die Zeit schwanken; ist sie hoch, ist die prognostizierte Leistungsspanne weit und die Volatilität größer.
 
 ## Kernaussagen
 
@@ -400,3 +401,4 @@ aktualisiert: 2026-11-05
 - Value Area Low
 - Bollinger Bands
 - Standardabweichungsbänder
+- Volatilität ist das Maß der Bewegung einer Datenreihe und verweist im Glossar auch auf die Standardabweichung.

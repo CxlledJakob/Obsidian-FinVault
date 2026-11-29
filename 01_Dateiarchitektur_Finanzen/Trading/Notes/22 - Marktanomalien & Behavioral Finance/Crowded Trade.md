@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Crowded Trade
@@ -48,6 +48,22 @@ aktualisiert: 2026-11-05
 - Das Sheep-Index-Maß von Dasgupta et al. (2006) findet, dass etwa drei Viertel der Institutionen bei Aktien mit hoher Persistenz konformistisch handeln und die Mehrheit der Manager einen positiven Sheep-Wert hat.
 - Die Liquiditätsprämie ist negativ: Small Caps notieren mit einem deutlichen Aufschlag gegenüber Large Caps, Anleger zahlen also für das Vergnügen der Illiquidität. Nach Graham-Dodd-KGV stehen Small Caps bei 29 und Large Caps bei 25.
 - Umfragen bevorzugen Japan und Europa am stärksten und Emerging Markets sowie Großbritannien am wenigsten. Die Bewertungslücke der Emerging Markets hat sich schnell verengt. Aus konträrer Sicht gibt es kaum noch ein klares Länder-Agreement, deshalb entscheidet der Value-Screen.
+- Angestoßen von einem Anstieg eines Rohstoffkorbs um fast 150 Prozent von 2002 bis 2007 flossen von 2004 bis 2008 über 100 Milliarden Dollar in den Rohstoff-Futures-Markt und bewirkten die Financialization der Rohstoffe.
+- Die Rohstoffanlagen mehr als verdoppelten sich von rund 170 Milliarden Dollar im Juli 2007 auf 410 Milliarden Dollar im Februar 2013.
+- Der Anteil des Open Interest in Rohstoff-Futures, der von nichtkommerziellen Interessen gehalten wird, stieg von 1990 bis 2012 von 15 Prozent auf 42 Prozent.
+- Die neuen Spekulanten gehen tendenziell long, unabhängig vom Preis.
+- Als die Spekulanten gegenüber den Hedgern sehr zahlreich wurden, verschwand die Rollrendite und ist seither negativ.
+- Die Rollrendite lag von 1969 bis 1992 im Schnitt bei 11 Prozent pro Jahr und seit 2001 im Schnitt bei minus 6,6 Prozent.
+- Der bis 1970 aufgelaufene kumulative Rollgewinn war bis Ende 2009 vollständig verloren.
+- Passive Rohstoffindizes liegen noch unter ihren Höchstständen von 2008.
+- Das Vermögen in Managed Futures wuchs nach Barclays Hedge von 50,9 Milliarden Dollar 2007 auf 325 Milliarden Dollar 2014 und macht 15 Prozent der gesamten Hedgefondsbranche aus.
+- Die durchschnittliche Rendite von Managed Futures ist seit 2007 negativ, und die rollierende Jahresrendite ist seit 21 Monaten negativ.
+- Bhardwaj, Gorton und Rouwenhorst (2013) finden nach Bereinigung um Survivorship- und Backfill-Bias bei 930 gleichgewichteten CTAs der Lipper-TASS-Datenbank von 1994 bis 2012 nur 1,8 Prozent jährliche Überschussrendite über US-Treasury-Bills, nicht signifikant von null verschieden.
+- Die aggregierten CTA-Gebühren betrugen in diesem Zeitraum im Schnitt 4,3 Prozent pro Jahr, mehr als doppelt so viel, wie die Anleger erhielten.
+- Die CTA-Anleger verdienten von 1994 bis 2012 wenig mehr als Treasury Bills und trugen eine Volatilität wie bei Aktien.
+- Dieselben Autoren schließen, das Interesse an Managed Futures bleibe stark, weil die schlechte Erfahrung der Anleger nicht allgemein bekannt sei.
+- Yiqun Mou (2011) schätzt die Front-Running-Kosten des vorhersehbaren Rollens passiver Rohstoff-Futures auf 3,6 Prozent jährlich von Januar 2000 bis März 2010.
+- J.P. Morgan Commodities Research berichtete 2009, dass Rollrenditen die Rohstoffindexrenditen seit 1991 um 3 bis 4 Prozent pro Jahr belastet haben.
 
 ## Funktionsweise
 

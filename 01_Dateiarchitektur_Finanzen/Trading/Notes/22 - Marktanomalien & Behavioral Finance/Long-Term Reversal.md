@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Long-Term Reversal
@@ -42,6 +42,9 @@ aktualisiert: 2026-11-05
 - Die Analysten bevorzugen langfristige Gewinner gegenüber langfristigen Verlierern und damit das Gegenteil der Kombination, die Chan und Kot (2002) am US-Markt 1965 bis 2002 als die beste ausweisen: kurzfristiger Gewinner und langfristiger Verlierer.
 - Sie verlieben sich in die Performer der letzten Jahre und ignorieren beim Erstellen der Empfehlungen die Evidenz zur langfristigen Umkehr.
 - Thaler und DeBondt (1985) ist der Beleg, dass frühere Gewinner künftige Verlierer werden und umgekehrt.
+- De Bondt und Thaler identifizierten 1985 einen langfristigen Umkehreffekt bei Aktien, bei dem Anleger übermäßige Überbewertung oder Unterbewertung korrigieren.
+- Jegadeesh und Titman argumentierten 2001, Umkehrungen in der Halteperiode nach dem Momentum seien nicht damit vereinbar, Momentum-Gewinne aus Unterschieden der erwarteten Renditen zu erklären.
+- Zusammen mit überhöhter Volatilität und positiver serieller Korrelation warf der langfristige Umkehreffekt Zweifel an vollkommener Markteffizienz auf.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-11-29
 ---
 
 # Survivorship Bias
@@ -28,6 +28,17 @@ aktualisiert: 2026-11-01
 - Genauer gilt: ein Stop-Loss senkt die Performance von Mean-Reversion-Strategien, solange die Preise mean-reverting bleiben, und verbessert sie, wenn die Preise das Regime wechseln und zu trenden beginnen.
 - Die Behauptung, ein Stop-Loss senke immer die Performance, entstand, weil der Katalog nur Strategien enthält, die im Backtest mean-reverting geblieben sind; Wendereihen zum Momentum fehlen, da gescheiterte Backtests nicht aufgenommen wurden.
 - Ein Stop über dem maximalen Intraday-Drawdown des Backtests hätte im Testzeitraum nie ausgelöst, die durch den Bias geprägte Backtest-Performance also nicht verändert, und kann ein späteres Black-Swan-Ereignis trotzdem am Ruin hindern.
+- Survivorship Bias war in den frühen Studien zur Publikumsfonds-Performance ein erhebliches Problem.
+- Bis 2012 hatten nur 51 Prozent der aktiv verwalteten Fonds die vorangegangenen zehn Jahre überlebt.
+- Malkiel (1995) gehörte zu den ersten umfassenden Studien, die Survivorship Bias berücksichtigten, und fand, dass Aktienfonds von 1971 bis 1991 ihre Benchmarks in der Summe sowohl nach als auch vor Verwaltungskosten untertrafen.
+- Morningstar berichtete Ende 2012 nach Bereinigung um Survivorship Bias, dass über 80 Prozent der Large-Blend-Fonds ihre Benchmarks über 3, 5, 10 und 15 Jahre untertrafen.
+- Bhardwaj, Gorton und Rouwenhorst (2013) finden nach Bereinigung um Survivorship- und Backfill-Bias bei 930 CTAs von 1994 bis 2012 nur 1,8 Prozent jährliche Überschussrendite über Treasury Bills, nicht signifikant von null verschieden.
+- Lack schätzt nach Abzug der Funds-of-Funds-Gebühren und nach Survivorship- und Backfill-Bias, dass Anleger von 1998 bis 2010 zusammen 308 Milliarden Dollar verloren, während die Branche 324 Milliarden Dollar Gebühren verdiente.
+- Die durchschnittliche Lebensdauer eines Hedgefonds lag bei etwa fünf Jahren.
+- Von schätzungsweise 7.200 Hedgefonds im Jahr 2010 schlossen 775 im Jahr 2011, 873 im Jahr 2012 und 914 im Jahr 2013, sodass innerhalb dieser drei Jahre rund ein Drittel verschwand.
+- Nur 60 bis 75 Prozent der Venture-Capital-Fonds haben mehr als zehn Jahre überlebt.
+- Shumway und Warther (1997) führen die Small-Cap-Anomalie wahrscheinlich auf einen Fehler bei der Behandlung fehlender Daten delisteter Aktien zurück, die überwiegend Small Caps waren.
+- Kothari, Shanken und Sloan (1995) halten die Fama-French-Befunde für anfällig gegenüber einem möglichen Sample-Selection-Bias und finden mit einer anderen Datenquelle keinen signifikanten positiven Zusammenhang zwischen Buch zu Markt und Durchschnittsrendite.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Diversifikation
@@ -111,6 +111,68 @@ aktualisiert: 2026-11-05
 - Statt endlos vieler Spezialisten mit je einer Gebühr wäre ein Manager mit einer Gebühr und der Freiheit vorzuziehen, überall dort anzulegen, wo die Gelegenheit liegt.
 - Die Streuung der Equity-Kurven selbst bei relativ hohem Profit Factor und hoher Trefferquote zeigt, wie sinnvoll Diversifikation im Portfolio ist.
 - Sind alle Symbole statistisch unabhängig, sinkt die Abweichung der Equity-Kurve theoretisch um die Wurzel aus zwei bei jeder Verdopplung der Elementzahl: Vier Symbole halbieren die Abweichung, acht halbieren sie erneut, für die nächste Halbierung braucht es 16 gleichzeitig gehandelte Symbole.
+- Mohamed El-Erian, früherer Chef von PIMCO, sagte, Diversifikation allein reiche nicht mehr, um Risiko zu dämpfen; es brauche etwas Zusätzliches, um Risiko gut zu steuern.
+- Diversifikation galt lange als das einzige Free Lunch im Investieren.
+- Weil die Finanzmärkte zunehmend integriert und korreliert sind, schützt eine Diversifikation über mehrere Anlageklassen Anleger nicht mehr vor schweren Marktverlusten.
+- Schwere Verluste können Anleger zur Überreaktion bringen und vorübergehende Rückschläge dauerhaft machen, wenn sie Anlagen vorzeitig schließen.
+- Breit diversifizieren heißt nicht, Aktien mit verschiedenen Namen und ähnlichen Eigenschaften zu wählen, sondern nach Unternehmensgröße, Investmentstil, Branchenkonzentration und anderen Verzerrungen zu streuen.
+- Nach der Krise 2007 bis 2008 mit schwerem Drawdown über viele Anlageklassen nahm der Drang zur Diversifikation zu; ein Sprichwort sagt, Diversifikation funktioniere gut, bis sie es nicht tut, weil Korrelationen im Stress scharf steigen, gerade wenn sie am nötigsten ist.
+- Von 1900 bis 2012 betrug die jährliche Risikoprämie von US-Aktien über Treasury Bills im Schnitt 6,5 Prozent, für 18 Nicht-US-Märkte 4,5 Prozent; die langfristigen US-Renditen waren deutlich besser.
+- Die durchschnittliche 12-Monats-Korrelation zwischen S&P 500 und MSCI EAFE betrug 1971 bis 1999 0,42 und seither 0,83; beim Median der 50 größten US-Firmen entfallen 57 Prozent des Geschäfts auf das Ausland, der Diversifikationswert von US- und Auslandsaktien hat abgenommen.
+- Wegen wechselnder Gunst können Nicht-US-Aktien einem Portfolio auf Basis von Relative Strength trotzdem Wert hinzufügen; deshalb sind sie im Dual-Momentum-Portfolio enthalten.
+- Schwellenländer haben weniger als 30 Jahre Kurshistorie, sind teils dünn und illiquide, teurer zu handeln und zu verwalten, und ihre Rechnungslegung entspricht nicht immer den Standards entwickelter Länder.
+- Korrelationen steigen in Phasen von Marktstress scharf an, also gerade dann, wenn Diversifikation am meisten gebraucht wird.
+- Die durchschnittliche 12-Monats-Korrelation zwischen S&P 500 und MSCI EAFE betrug von 1971 bis 1999 0,42 und seither 0,83, sodass der Diversifikationswert von US- und Auslandsaktien abgenommen hat.
+- Von 1900 bis 2012 lag die jährliche Risikoprämie von US-Aktien über Treasury Bills im Schnitt bei 6,5 Prozent und bei 18 Nicht-US-Märkten bei 4,5 Prozent.
+- Die Fünfjahres-rollierende Monatskorrelation zwischen Schwellen- und entwickelten Märkten lag in den 1990er Jahren unter 0,30 und in den letzten drei Jahren stetig über 0,90.
+- Aus Diversifikationssicht haben Schwellenländer damit viel von ihrer Anziehung verloren und fügen vor allem zusätzliche Volatilität und Unsicherheit hinzu.
+- Körbe aus Schwellenländeraktien erzeugen Ansteckungsrisiko und lassen die Märkte als Ganzes handeln.
+- Eine Long-only-Position in Rohstoff-Futures hat allgemein keine erwartete Überschussrendite über den risikofreien Satz, anders als Aktien und Anleihen, die Kapital aufnehmen und Zahlungsströme liefern.
+- Nach Erb und Harvey (2006) waren die durchschnittlichen Überschussrenditen einzelner Rohstoff-Futures von null nicht zu unterscheiden, weil der Markt abseits der Transaktionskosten ein Nullsummenspiel ist.
+- Die Rollrendite lag von 1969 bis 1992 im Schnitt bei 11 Prozent pro Jahr und seit 2001 im Schnitt bei minus 6,6 Prozent.
+- Nach Tang und Xiong (2012) lag die durchschnittliche Einjahres-Rollkorrelation indexierter Rohstoffe in den 1990ern und 2000ern stabil unter 0,10 und stieg bis 2009 auf 0,50.
+- Vor 2008 lag die Korrelation zwischen GSCI und S&P 500 meist in einem Band von minus 0,20 bis 0,10 und liegt seither über 0,50.
+- Im Börsenkrach 1929 und in der Finanzkrise 2008 sprang die Korrelation von Aktien und Rohstoffen auf über 80 Prozent, die Rohstoffdiversifikation fehlte also, als sie am nötigsten war.
+- Lombardi und Ravazzolo (2013) von der Bank für Internationalen Zahlungsausgleich halten die verbreitete Ansicht, Rohstoffe gehörten als Hedge ins Portfolio, nicht mehr für gültig.
+- Daskalaki und Skiadopoulos (2011) finden, dass Rohstoffinstrumente in einem traditionellen Aktien-Anleihe-Portfolio für einen nutzenmaximierenden Anleger nicht mehr vorteilhaft sind.
+- Von Januar 1975 bis Dezember 2011 rentierte der GSCI mit durchschnittlich 6,1 Prozent bei 19,3 Prozent Standardabweichung, fünfjährige Treasury Bonds mit 7,7 Prozent bei 4,3 Prozent.
+- Die Korrelation von Hedgefonds zum S&P 500, Monatsrenditen über ein rollierendes Vierjahresfenster, stieg nach der Deutschen Bank von unter 0,50 Mitte der 1990er auf über 0,80.
+- Vierzehn der 18 Hedgefonds-Strategien erlitten 2008 gleichzeitig ihren bisher schlimmsten Drawdown, obwohl sie scheinbar verschiedene Strategien in verschiedenen Märkten verfolgten.
+- Alternative Anlagen machen 10 Prozent der Pensionsfondsvermögen aus und erhalten 40 Prozent der insgesamt gezahlten Gebühren, sodass Diversifikation ohne Auswahl zur Deworsification wird.
+- Goetzmann und Kumar (2008) finden bei 60.000 US-Privatanlegern von 1991 bis 1996 unterdiversifizierte, hochvolatile Portfolios aus hoch korrelierten Aktien.
+- Im kapitalisierungsgewichteten Nicht-US-Aktienindex machen Schwellenländer nur 14 Prozent aus und ließen sich aus dem Dual-Momentum-Portfolio streichen, ohne die Ergebnisse wesentlich zu verdünnen.
+- Absolutes Momentum kann alle Assets behalten, solange ihre Trends positiv sind, und diversifiziert damit stärker als relatives Momentum, das Assets ausscheidet.
+- Die größere Diversifikation des absoluten Momentums kann die kurzfristige Volatilität eines Portfolios senken.
+- Frühe Nutzer passiver Anlagen wählten Anfang der 1970er Jahre gleichgewichtete Portfolios und gaben das wieder auf, wegen höherem Umschlag, höherer Volatilität und großer Beträge in illiquiden Aktien.
+- Häufiges Rebalancing gleichgewichteter Portfolios verkauft jüngste Gewinner und kauft jüngste Verlierer und läuft damit dem Momentum-Effekt entgegen.
+- Der S&P 500 Low Volatility Index kann extrem sektorkonzentriert sein: derzeit liegen 62 Prozent in drei Sektoren und 76 Prozent in vier, und zeitweise lagen über zwei Drittel in nur zwei Sektoren.
+- Anleger halten typischerweise eine dauerhafte Allokation in diversifizierende Assets wie Anleihen, weil sie Aktien zu Beginn von Bärenmärkten nicht verlassen können.
+- Die stärkere Integration der Weltmärkte und höhere Intermarket-Korrelationen sind Gründe, warum dauerhafte Asset-Allokationen weniger Sinn ergeben können als früher.
+- Liegen die Renditen eine Standardabweichung über dem Schnitt, typisch für Bullenmärkte, ist die monatliche Korrelation von US- und Nicht-US-Aktien minus 0,17; eine Standardabweichung darunter, typisch für Bärenmärkte, steigt sie auf 0,76.
+- Zusammenlaufende Korrelationen unter Stress können die Risikosenkung dauerhafter Diversifikation ausbleiben lassen.
+- Dual Momentum führt von naiver Diversifikation zu einer dynamisch angepassten Allokation, die sich wechselnden Regimes besser anpasst und weniger den zusammenlaufenden Korrelationen ausgesetzt ist.
+- Die Korrelation der Monatsrenditen von relativem und absolutem Momentum beträgt 0,69 und stützt ihren gemeinsamen Diversifikationsnutzen.
+- GEM kann wegen der gegenläufigen Performance in den Bärenmärkten 1974, 2001 und 2008 ein stabilisierendes und diversifizierendes Asset für Aktienanleger sein, die es nicht als Kernposition nutzen.
+- Breite Aktienindizes sind weniger verrauscht als Einzelaktien, und ihre Transaktionskosten sind viel niedriger.
+- Von 1974 bis Oktober 2013 gab es im Schnitt nur 1,35 Wechsel pro Jahr zwischen S&P 500, ACWI ex-US und Aggregate Bonds, sodass die Transaktionskosten des Indexwechsels vernachlässigbar gewesen wären.
+- Die Risikosenkung durch absolutes Momentum befreit dazu, Märkte mit der höchsten Risikoprämie wie US-Aktien zu verfolgen, statt auf Diversifikation zu setzen, die Volatilität und Drawdown womöglich nicht wie versprochen senkt.
+- Zu viel Diversifikation, alles einschließlich der Küchenspüle, kann zu mittelmäßigen Renditen führen, weil eine anständige Risikoprämie fehlt. Buffett: Diversifikation mag Vermögen bewahren, Konzentration baut Vermögen.
+- Relatives Strength-Momentum schließt Assets aus oder verringert ihren Einfluss. Das kann den Nutzen der Multi-Asset-Diversifikation mindern und Opportunitätsverluste erzeugen, wenn zurückgebliebene Assets plötzlich outperformen.
+- Das alte Paradigma verlässt sich auf Festverzinsliche, um Volatilität und Drawdown zu senken. Das half im Anleihe-Bullenmarkt der letzten 30 Jahre, muss jetzt aber nicht mehr klug sein.
+- Risk Parity ersetzt die gesenkte Aktienvolatilität durch andere Risiken, treibt diesen Ansatz ins Extrem und kann im heutigen Niedrigzinsumfeld schlecht getimt sein.
+- Ein typisches 60/40-Aktien-Anleihe-Portfolio hat über 7 der 11 Jahrzehnte seit 1900 mit der Inflation kaum Schritt gehalten und über rollierende Zehnjahresperioden der letzten 114 Jahre fast ein Viertel der Zeit negative Realrenditen gehabt, mit Drawdowns von minus 66 und minus 55 Prozent.
+- Das traditionelle 60/40 bietet wenig risikosenkende Diversifikation, auch wenn es nach investierten Dollar ausgeglichen aussieht. Die Variation des Aktienmarktes erklärt den größten Teil der Variation seiner Performance, bei einer monatlichen Korrelation von 0,92 zum S&P 500.
+- Absolutes Momentum erhöht die durchschnittliche Korrelation von acht Assets nicht: 0,22 ohne und 0,21 mit Overlay. Das spricht für die Anwendung auf Multi-Asset-Portfolios.
+- Der übliche Umgang mit der Aktienlastigkeit des 60/40 ist breitere Diversifikation oder eine größere Festzinsquote. Stiftungsfonds gehen oft in Private Equity, Hedgefonds und andere riskantere Alternativen. Manche Risk-Parity-Programme diversifizieren ebenfalls breit.
+- Als die Welt weniger vernetzt und die Korrelationen niedriger waren, konnte Diversifikation allein das Abwärtsrisiko besser senken. Das Market Timing des absoluten Momentums kann deshalb heute wertvoller sein.
+- Das einfachere Parity-Portfolio nimmt MSCI US, lange Treasuries, REITs, Credit Bonds und Gold, mit gleichem Gewicht je Assetklasse. Credit Bonds erhöhen die Festzinsquote und liefern eine Kreditrisikoprämie bei weniger Durationsrisiko als lange Treasuries.
+- REITs geben reale Assets plus etwas Aktienrisiko. Gold gibt eine reale Exposure, die sich von Immobilien unterscheidet. Gold hat die höchste Volatilität und stellt nur 20 Prozent. Anleihen stellen 40 Prozent, weil sie zweimal vertreten sind. Die Aktienexposure liegt dazwischen.
+- Durch diesen Aufbau wird das Risiko zwischen Festzins, Aktien und realen Assets nichtparametrisch ausbalanciert, ohne zusätzliches Schätzrisiko. Absolutes Momentum senkt und egalisiert die Risikoexposition über alle Klassen zusätzlich.
+- In einem so ausbalancierten Portfolio können Anleihen bei niedrigem Wachstum und niedriger Inflation tragen, Aktien und REITs bei hoher Inflation und hohem Wachstum.
+- DeMiguel, Garlappi und Uppal (2009) testen 14 Out-of-Sample-Allokationsmodelle auf sieben Datensätzen; keines hat eine höhere Sharpe Ratio oder ein höheres Certainty Equivalent als die Gleichgewichtung.
+- Absolute Momentum kann den Bedarf an aggressiver Diversifikation mit marginalen Assets geringerer erwarteter Rendite senken.
+- Auf ein reines Aktienportfolio angewendet kann Absolute Momentum den Bedarf an Festzins als Diversifikator verringern oder beseitigen.
+- Der Risk-Parity-Ansatz im Anhang kommt mit einer dauerhaften Festzinsquote von 40 Prozent aus, ermöglicht durch Absolute Momentum.
 
 ## Funktionsweise
 
@@ -128,10 +190,13 @@ aktualisiert: 2026-11-05
 - Eine praktische Anwendung ist die Allokation über mehrere Machine-Learning-Strategien.
 - Seit Bridgewater in den 1990er-Jahren Risk Parity einführte, folgen große Asset Manager dem Ansatz mit zusammen über 500 Milliarden Dollar.
 - Wegen ihres hohen Hebels sollten diese Fonds von einer stabileren Risk-Parity-Allokation profitieren, mit besserer risikoadjustierter Rendite und geringeren Rebalancing-Kosten.
+- Niedrige Kosten sind der leichteste Weg zu risikoadjustierter Überschussrendite, Alpha; ein einmaliger Kauf mit dauerhaftem Halten sparte hohe damalige Kommissionen, emotionale Käufe und Verkäufe und mindestens 1 Prozent Managementgebühr pro Jahr gegenüber Fonds oder verwalteten Programmen.
 
 ## Regeln und Kriterien
 
 - Die Gruppengrenzen von Cremers und Petajisto: konzentrierte Stockpicker Active Share über 80 Prozent und Tracking Error über 8 Prozent; diversifizierte Stockpicker Active Share über 80 Prozent und Tracking Error unter 8 Prozent; Sektorwetten Active Share unter 80 Prozent und Tracking Error über 6 Prozent; Closet Indexer Active Share unter 60 Prozent und Tracking Error unter 6 Prozent. Indexfonds haben effektiv Active Share null und sehr niedrigen Tracking Error.
+- Um unternehmensspezifische Aktienrisiken wesentlich zu senken, soll man Portfolios aus mindestens 25 bis 30 verschiedenen Aktien bauen; diversifizierbares Risiko so zu beseitigen ist so nah an einem Free Lunch, wie Investieren kommt.
+- Warren Buffett: Diversifikation ist Schutz gegen Unwissen; breite Diversifikation braucht man nur, wenn Anleger nicht verstehen, was sie tun.
 
 ## Risiken und Grenzen
 
@@ -145,6 +210,7 @@ aktualisiert: 2026-11-05
 - Bei einem großen diversifizierten Portfolio ist das Risiko proportional zur Wurzel der Korrelation. Steigt die maßgebliche Korrelation von der mittleren Aufwärts-Halbekorrelation 0,21 auf die Abwärtskorrelation 0,38, ist der VaR mit dem Faktor 1,35 zu multiplizieren; der Diversifikationsnutzen schrumpft im Abschwung.
 - Durch Hinzufügen von Symbolen erreicht man schnell abnehmende Grenzerträge.
 - Eine große Menge von Symbolen mit statistisch unabhängigen Trades zu finden, ist unwahrscheinlich.
+- Anleger halten typischerweise Anleihen zur Diversifikation von Aktien und zur Senkung der Volatilität; Aktien und Anleihen waren seit 1973 aber fast 70 Prozent der Zeit positiv korreliert.
 
 ## Beispiele
 
@@ -157,6 +223,11 @@ aktualisiert: 2026-11-05
 - Startet der Manager mit 100 Millionen Dollar im S&P 500, verkauft die Hälfte und legt die 50 Millionen Dollar in die Aktien, die er mag, entsteht eine Active Share von 50 Prozent. Hält er nur 50 von 500 Aktien, liegt die Active Share bei 90 Prozent, also 10 Prozent Überlappung mit dem Index.
 - Der Fidelity Magellan wanderte von hoher Active Share zu einem Closet-Index-Fonds. Die Managerfolge Lynch, Smith, Vinik und Stansky zeigt, dass der Manager die Active Share trägt.
 - Benchmark ist der Index mit der niedrigsten Active Share, also der höchsten Überlappung, unter S&P 500, Barra-Value- und Growth-Indizes, Russell 2000 und Wiltshire 5000. Die Datenbasis sind inländische reine US-Aktienfonds seit 1980.
+- Die meisten Anlegerportfolios der damaligen Zeit hatten einen Bias zu einem Stil wie defensiv, Growth oder Large Cap; die beliebten Nifty-Fifty-Glamour-Aktien waren Avon, Coke, Disney, IBM, Kodak, McDonald’s, Merck, Polaroid und Xerox.
+- Ein zufällig konstruiertes Portfolio ohne Stil-Bias war wie der Markt selbst über Small Cap, Large Cap, Value, Growth und nahezu jeden anderen Faktor verteilt und ausgewogener als der S&P 500 mit seinem Large-Cap- und Growth-Tilt.
+- Der babylonische Talmud sagte vor 1.500 Jahren, ein Mann solle sein Geld zu einem Drittel in Land, einem Drittel in Ware und einem Drittel griffbereit halten; Prediger 11,2 rät, den Anteil auf sieben oder sogar acht zu teilen.
+- Laut Investment Company Institute gab es 1965 nur 170 Fonds mit 35 Milliarden Dollar Vermögen und 2012 bereits 7.596 Fonds mit über 13 Billionen Dollar.
+- Internationale Fonds gibt es für US-Anleger seit den 1960ern; institutionelle internationale Diversifikation setzte in den 1970ern ein.
 
 ## Unterschiedliche Quellenpositionen
 

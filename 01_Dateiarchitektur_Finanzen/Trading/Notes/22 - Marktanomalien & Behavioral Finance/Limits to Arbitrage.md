@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Limits to Arbitrage
@@ -75,6 +75,9 @@ aktualisiert: 2026-11-05
 - Das Standardmodell der Spieltheorie sagt das Nash-Gleichgewicht 0 voraus. Camerers Cognitive Hierarchy mit durchschnittlich zwei Denkstufen sagte vor dem Ergebnis einen Mittelwert von 29,8 und zwei Drittel von 20 voraus, nah an den tatsächlichen 26 und 17,4.
 - Ein Mandant gewichtete 25 Prozent Naive bei 33, 50 Prozent Anspruchsvollere bei 20 und 25 Prozent am logischen Extrem bei 0 und kam auf einen gewichteten Durchschnitt von 19,4, ohne das Cognitive-Hierarchy-Modell zu kennen.
 - Grosskopf und Nagel schließen, dass sehr wenige Spieler unabhängig rational sind. Informationsrückmeldung kann die Leistung verbessern, aber die Spieler tasten sich durch Nachahmung und Anpassung zum Gleichgewicht, statt es aus eigener Kraft zu setzen.
+- Mitchell, Pedersen und Pulvino sagten 2007, Marktfriktionen und langsam bewegliches Arbitragekapital behinderten die Preisfindung und führten zu einem Kursrückgang und anschließendem Rebound.
+- Hong und Stein schrieben Momentum 1999 Marktunvollkommenheiten zu, nicht nur Verhaltensineffizienzen: News Watcher und nachziehende Momentum-Trader.
+- Börsenspezialisten und Floor Trader, als sie die Hauptquelle kurzfristiger Liquidität und Preisstabilisierung waren, verdienten damit, das Gegenteil der Portfolio-Versicherer und gegen das Publikum zu handeln.
 
 ## Funktionsweise
 
@@ -98,12 +101,16 @@ aktualisiert: 2026-11-05
 - Selbst die langfristig besten Fonds haben tiefe Zwischenverluste. Das oberste Dezil liegt im schlechtesten Jahr im Schnitt 19,9 % hinter dem S&P 500, in einer Spanne von 6,5 % bis 37,6 %, und in den schlechtesten drei Jahren im Schnitt knapp 10 %, in einer Spanne von 1,2 % bis 20,4 %. Auf Jahressicht lagen 73 % einmal im untersten Dezil.
 - Hedgefonds verkürzen die Horizonte am Rand und können Long-only-Manager in denselben Kurzfristwettbewerb ziehen. Die Haltedauern sanken allerdings schon, bevor Hedgefonds groß wurden.
 - Ohne Skalierung an der normalen Varianz misst eine Performance innerhalb des Tages nur Rauschen, und schon wenige Tage Underperformance können interne Manager zu Fall bringen.
+- Portfolio Insurance sollte das Long-Exposure bei schnellen Anstiegen erhöhen und bei schnellen Rückgängen senken, ähnlich einem Derivate-Hedge; weil Märkte kurzfristig zum Mittel zurückkehren und oft überreagieren, verkauft sie in die Schwäche und kauft in die Stärke.
+- Am 19. Oktober 1987 fiel der S&P 500 um 22 Prozent an dem Tag und um über ein Drittel in anderthalb Tagen; der Brady Report schrieb ein Drittel der Verkäufe an dem Tag der Portfolio Insurance zu, die eine Korrektur in Panik verwandelte.
+- Nach dem Einbruch und dem Rebound mit großen Whipsaw-Verlusten zogen sich die Portfolio-Versicherer zurück; dass Preise an einem Tag 20 Prozent niedriger sein konnten, widersprach der Vorstellung effizienter Märkte.
 
 ## Beispiele
 
 
 ## Unterschiedliche Quellenpositionen
 
+- Paul Volcker sagte, unter den Ursachen der jüngeren Finanzkrisen sei ein ungerechtfertigter Glaube an rationale Erklärungen und Markteffizienz gewesen, und die einzige lohnende Finanzinnovation der letzten 20 Jahre sei der Geldautomat gewesen.
 
 ## Eigene Erkenntnisse
 

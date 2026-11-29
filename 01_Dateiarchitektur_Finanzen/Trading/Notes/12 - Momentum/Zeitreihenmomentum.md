@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-11-29
 ---
 
 # Zeitreihenmomentum
@@ -20,6 +20,10 @@ aktualisiert: 2026-11-01
 
 - Zeitreihenmomentum bedeutet, dass vergangene Renditen einer Preisreihe positiv mit ihren künftigen Renditen korreliert sind, nach Moskowitz, Yao und Pedersen 2010.
 - Zeitreihenmomentum bezeichnet die positive Korrelation der vergangenen und der künftigen Renditen einer Preisreihe.
+- Moskowitz, Ooi und Pedersen (2012) nennen das absolute oder longitudinale Momentum Time-Series-Momentum.
+- Longitudinal wäre der passendere Name, weil Preiszeitreihen die Grundlage jedes Momentums sind und nicht nur dieser einen Form.
+- Absolutes Momentum ist der vom Autor bevorzugte Name, analog zu absoluten Renditen, die nur das Asset selbst betreffen.
+- Absolutes Momentum wird auch Zeitreihenmomentum genannt. Betrachtet wird nur die eigene Überschussrendite eines Assets über die Lookback-Periode, nicht die Performance gegenüber anderen Assets.
 
 ## Kernaussagen
 
@@ -69,6 +73,21 @@ aktualisiert: 2026-11-01
 - Von den vier Hauptursachen wirkt intraday alle außer der Persistenz der Rollrendite, weil deren Betrag und Volatilität intraday zu klein sind.
 - Auf der kürzesten Skala erzeugen Bid-Ask-Ungleichgewicht, Änderungen im Orderflow und ungleich verteilte Stop-Orders Zeitreihenmomentum.
 - Dass Ereignisse Zeitreihenmomentum erzeugen, ist lange bekannt; der Text stellt Forschung zu den einzelnen Ereigniskategorien vor, und die Dauer wird kürzer, je bekannter der Effekt ist.
+- Ein 12-Monats-Lookback hatte bei einmonatiger Haltedauer die höchste statistische Signifikanz unter den Lookbacks von 1 bis 48 Monaten.
+- Die Gewinne waren für jedes der 58 untersuchten Assets positiv.
+- Die annualisierte Sharpe Ratio lag über alle Märkte über 1, rund das 2,5-Fache der Sharpe Ratio ohne Momentum, bei geringer Korrelation zu passiven Benchmarks und zu den Standard-Pricing-Faktoren.
+- Die Renditen waren am größten, wenn die Aktienmarktrenditen am extremsten waren.
+- Hurst, Ooi und Pedersen (2012) finden diese Form zurück bis 1903 profitabel, über 59 Märkte und vier Assetklassen, und nach Kosten sowie 2 und 20 Gebühren bei einer Sharpe Ratio von 1.
+- Die monatlichen Korrelationen zum S&P 500 und zu zehnjährigen US-Treasuries betrugen über 1903 bis 2011 jeweils nur minus 0,05.
+- Es besteht eine signifikante positive Autokovarianz zwischen der Rendite im folgenden Monat und der Überschussrendite des vergangenen Jahres, nach Moskowitz, Ooi und Pedersen (2012).
+- Zu relativem Strength-Momentum ist viel mehr geforscht worden als zu absolutem oder Zeitreihenmomentum.
+- Zeitreihenmomentum in dieser Form ist Trendfolge. Es funktioniert in extremen Umgebungen, über Rohstoffe, Aktienindizes, Anleihemärkte und Währungspaare und zurück bis zur Jahrhundertwende, nach Hurst, Ooi und Pedersen (2012).
+- Es lässt sich auf jedes Asset oder Portfolio anwenden, ohne andere Assets aus dem Beitrag zu drängen. Die Baseline ist long bei positiver Überschussrendite über die Formationsperiode und wechselt bei negativer Überschussrendite in 90-Tage-Treasury-Bills.
+- Von 1974 bis 2012 hat jedes geprüfte Asset mit zwölfmonatigem absolutem Momentum höhere Sharpe Ratio, niedrigeren Maximum Drawdown und mehr profitable Monate.
+- Die besten Formationsperioden clustern bei zwölf Monaten, im Einklang mit relativem Momentum, dessen beste Längen von 3 bis 12 Monaten reichen und ebenfalls bei 12 Monaten clustern. Zwölf Monate Formation und ein Monat Haltung sind die übliche Forschungs-Benchmark.
+- Absolutes Zeitreihenmomentum erkennt den Regimewechsel und senkt damit das Abwärtsrisiko von Long-only, was relatives Momentum nicht in derselben Weise leistet, nach Antonacci (2012).
+- Moskowitz et al. (2012) fanden eine Look-back-Periode von 12 Monaten als beste, wenn Absolute Momentum auf 58 liquide Futuresmärkte von 1969 bis 2009 angewendet wird.
+- Es gibt eine signifikante positive Autokovarianz zwischen der künftigen Überschussrendite eines Wertpapiers und seiner vergangenen Überschussrendite.
 
 ## Funktionsweise
 
@@ -83,6 +102,9 @@ aktualisiert: 2026-11-01
 - Das sauberere Signal ist deshalb die verzögerte Rollrendite statt der verzögerten Gesamtrendite, long über einer Schwelle, short unter der negativen Schwelle, sonst flach.
 - Das Rebalancing gehebelter ETFs erzeugt kurzfristiges Momentum in Richtung der Marktrendite seit dem vorigen Schluss.
 - Die TU-Momentum-Strategie kauft den TU-Future bei positiver und verkauft ihn bei negativer 12-Monats-Rendite und hält die Position einen Monat.
+- Betrachtet wird die Überschussrendite über Treasury Bills in einem Lookback: über null ist das Zeitreihenmomentum positiv, unter null negativ.
+- Zeitreihenmomentum entspricht ungefähr relativem Momentum eines Assets, das mit Treasury Bills gepaart ist.
+- Zeitreihenmomentum ist eine Wette darauf, dass die serielle Korrelation der Renditen anhält.
 
 ## Voraussetzungen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Sektorrelative Stärke
@@ -22,6 +22,12 @@ aktualisiert: 2026-10-30
 ## Kernaussagen
 
 - Trends in Branchengruppen und Sektoren halten nach der Entdeckung durch einfache Momentum-Indikatoren lange genug an, um Überschussrenditen zu erzielen.
+- Moskowitz und Grinblatt (1999) postulierten, Branchenkomponenten seien die primäre Quelle der Gewinne aus Aktienmomentum und Momentum-Strategien entschädigten für Branchenrisiko.
+- Ihre branchenbasierte Momentum-Strategie erzeugte dieselben durchschnittlichen Monatsrenditen wie eine Einzelaktien-Momentum-Strategie. Momentum auf Branchen oder auf Sektoren eng verwandter Branchen ist viel leichter umzusetzen, und die Transaktionskosten sind erheblich niedriger.
+- Dual Momentum Sector Rotation wählt die stärksten der elf nicht überlappenden Morningstar-US-Sektoren nach relativer Stärke, gleichgewichtet. Bei Abwärtstrend nach absolutem Momentum geht das gesamte Vermögen in den Barclays Capital U.S. Aggregate Bond Index.
+- Abbildung 9.4, 1993 bis 2013, trennt die Beiträge von relativem und absolutem Momentum. Absolutes Momentum hat höhere Rendite und wesentlich niedrigeren Drawdown. Die relative Stärke liefert zeitweise zusätzlich höhere Renditen.
+- Die Rotation kann vor Markthochs in defensive Sektoren wie defensiven Konsum und Versorger wechseln, die nach den Hochs oft halten, bevor absolutes Momentum alle Aktienpositionen verlässt.
+- Die Morningstar-Sektoren beginnen im Januar 1992. Die Strategie war 77 Prozent der Zeit in Aktien und 23 Prozent in US-Aggregate-Bonds. Der Vergleich läuft 1993 bis 2013.
 
 ## Funktionsweise
 

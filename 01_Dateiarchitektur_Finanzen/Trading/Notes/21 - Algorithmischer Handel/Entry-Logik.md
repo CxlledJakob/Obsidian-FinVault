@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Entry-Logik
@@ -172,6 +172,13 @@ aktualisiert: 2026-11-05
 - Ein führendes Long-Signal entsteht, wenn eine Kosinuswelle über sich selbst, um ein oder zwei Bars verzögert, kreuzt; ein führendes Short-Signal, wenn sie darunter kreuzt.
 - Weniger konservativ ist ein Long-Signal, wenn die Sinuswelle unter null kreuzt, und ein Short-Signal, wenn sie über null kreuzt.
 - Swing-Einstiegssignale zeigen bei Always-in-the-Market-Strategien Positionsumkehrungen an.
+- Man bleibt im S&P 500, wenn seine Überschussrendite über Treasury Bills in den letzten 12 Monaten positiv ist.
+- Ist diese Überschussrendite negativ, wird der S&P 500 verlassen und der Barclays US Aggregate Bond Index gehalten, bis sie wieder positiv ist.
+- Relatives Momentum wählt monatlich die stärkere der beiden ACWI-Komponenten nach der relativen Performance der vorangegangenen 12 Monate.
+- GEM wählt zuerst den besseren von S&P 500 und ACWI ex-US über das letzte Jahr und investiert nur, wenn dieser Index die Treasury Bills geschlagen hat, sonst in Aggregate Bonds.
+- Die Entscheidung wird jeden Monat wiederholt.
+- Bei breiten Marktindizes wird der jüngste Monat nicht ausgelassen.
+- Der Large-Cap-S&P 500 wird verwendet, damit die US-Seite zur Art der Aktien im Nicht-US-Teil des ACWI passt; mit Russell 3000 oder MSCI US Broad Market Index sind die Ergebnisse nahezu identisch.
 
 ## Risiken und Grenzen
 

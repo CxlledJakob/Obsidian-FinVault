@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Kurtosis
@@ -104,6 +104,10 @@ aktualisiert: 2026-11-05
 
 - Die Parameter der Mischung, etwa α im endlichen Fall, sind schwer zu schätzen.
 - Nichtnormale stabile Verteilungen haben keine endliche Varianz, im Konflikt mit den meisten Finanztheorien, und ihre statistische Modellierung ist schwierig.
+- Risiko in gehebelten Portfolios hat viele Facetten, darunter Kurtosis als fette Ränder, Illiquidität, Gegenpartei- und Ansteckungsrisiko.
+- Negative Schiefe, also negative Renditen von größerem Betrag als positive, kann in Verbindung mit Hebel besonders schädlich sein.
+- Die Lognormalverteilung der Preise im Black-Scholes-Modell kann die Wahrscheinlichkeit riskanter Ereignisse um den Faktor 10 unterschätzen.
+- Mandelbrot zeigte eine Verteilung mit instabiler Varianz und dickeren Rändern, in der katastrophale Einbrüche häufiger sind als unter der Normalverteilung; Risk-Parity-Anleger tauschen aktienbasiertes Risiko womöglich nur gegen solche anderen Risiken.
 
 ## Beispiele
 

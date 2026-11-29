@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Dispositionseffekt
@@ -19,6 +19,7 @@ aktualisiert: 2026-11-05
 ## Kurzdefinition
 
 - Der Dispositionseffekt soll erklären, warum Anleger Gewinner schnell verkaufen, um einen Gewinn sicher zu stellen, auch wenn er klein ist, und Verlierer halten, selbst wenn der Verlust viel größer werden kann.
+- Der Dispositionseffekt ist die Neigung, Gewinner vorzeitig zu verkaufen, um Gewinne festzuschreiben, und Verlierer zu lange zu halten in der Hoffnung, wieder die Gewinnschwelle zu erreichen; das Glossar verweist auf asymmetrische Verlustaversion.
 
 ## Kernaussagen
 
@@ -40,9 +41,17 @@ aktualisiert: 2026-11-05
 - Nach der Leistung der letzten zwölf Monate haben die besten Fonds den höchsten Anteil realisierter Verluste, also die geringste Verlustaversion, und sind weniger als 1,2-mal so geneigt, eine Gewinnposition statt einer Verlustposition zu verkaufen.
 - Die schlechtesten Fonds zeigen etwa dieselbe Verlustaversion wie Privatanleger und verkaufen eine Gewinnposition 1,7-mal so wahrscheinlich wie eine Verlustposition.
 - Die fünfzehnte der 15 Regeln gegen die häufigsten mentalen Fallstricke lautet, Verlierer zu verkaufen und Gewinner laufen zu lassen.
+- Der Dispositionseffekt ergänzt Herding, Anchoring und den Bestätigungsfehler zu einem einheitlichen verhaltensbasierten Konzept von Momentum.
+- Privatanleger handeln nach Kapitel 4 zu viel, weil Überkonfidenz und der Dispositionseffekt sie zur falschen Zeit gierig und ängstlich machen.
+- Der Dispositionseffekt erzeugt Gegenwind, weil Gewinner zu früh verkauft und Verlierer zu lange gehalten werden, sodass Trends länger andauern, bevor sie den wahren Wert erreichen.
+- Er gehört mit Anchoring und Herdenverhalten zu den häufigsten Erklärungen für Gewinne aus Momentum und aus Trendfolge. Frazzini (2006) wird dafür angeführt.
 
 ## Funktionsweise
 
+- Shefrin und Statman prägten 1985 den Dispositionseffekt, Grinblatt und Han bestätigten ihn 2005: Gewinner zu früh verkaufen, um Gewinne festzuschreiben, Verlierer zu lange halten in der Hoffnung, das Verlorene zurückzuholen.
+- Shefrin und Statman führten den Effekt auf mentales Accounting zurück, ein Papierverlust schmerzt weniger als ein realisierter Verlust, auf Regret Aversion, auf mangelnde Selbstkontrolle und auf Steuerüberlegungen.
+- Der Dispositionseffekt bremst den Anstieg eines Assets zum wahren Wert durch vorzeitiges Verkaufen und durch Kaufträgheit.
+- Frazzini zeigte 2006, dass der Effekt bei Fondsmanagern zur Unterreaktion auf Nachrichten führt: bei guten Nachrichten steigen Preise wegen vorzeitiger Verkäufe nicht sofort auf den fairen Wert, bei schlechten fallen sie weniger, weil Institutionen ungern verkaufen; beides verzögert die Preisfindung und trägt zum Momentum bei.
 
 ## Voraussetzungen
 
@@ -58,6 +67,7 @@ aktualisiert: 2026-11-05
 
 ## Beispiele
 
+- Odean fand 1998 in den Handelsaufzeichnungen von 10.000 Privatanlegern der 1980er, dass Anleger Aktien mit Gewinn 50 Prozent häufiger verkaufen als Aktien mit Verlust, und dass der Dispositionseffekt im Schnitt 4,4 Prozent Jahresrendite kostet.
 
 ## Unterschiedliche Quellenpositionen
 

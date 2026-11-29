@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Mean Reversion
@@ -209,6 +209,15 @@ aktualisiert: 2026-11-05
 - In Japan nach der Blase überwiegen negative Koeffizienten der zyklischen Indikatoren, angezeigt durch negative t-Statistiken. Sie dienen als Proxy für Mean Reversion: Aktien gegenüber Anleihen kaufen, wenn das Wachstum einbricht.
 - Das passt zur Sicht, dass in Japan erst eine Krise die Politikreaktion auslöst und man in der dunkelsten Stunde kauft.
 - Die stärkste Ausprägung ist das Prognose-BIP für die Einjahres-Überrendite, t = −2,7 und adjustiertes R² 0,21, Stichprobe 1991–2003.
+- Märkte sind kurzfristig mean-reverting: häufiger als nicht überreagieren sie auf Information und drehen dann.
+- Portfolio Insurance erhöht das Long-Exposure bei schnellen Anstiegen und senkt es bei schnellen Rückgängen; das ist eine schlechte Idee, weil Märkte kurzfristig zum Mittel zurückkehren, und sie verkauft in die Schwäche und kauft in die Stärke, wie das Publikum oft falsch reagiert.
+- Nach dem Kollaps von 1987 und dem anschließenden Rebound erlitten Portfolio-Versicherer große Whipsaw-Verluste, mean reversion happens, und zogen sich zurück.
+- Im Varianzverhältnis von Antonacci sind die Renditen in einem Mean-Reversion-Markt negativ korreliert, und das Verhältnis ist kleiner als 1. In einem Trendmarkt sind sie positiv korreliert, und das Verhältnis ist größer als 1. Bei unkorrelierten Renditen ist es 1.
+- Im 15-Jahres-Intervall 1999 bis 2013 war der S&P 500 über alle betrachteten k-Perioden mean-reverting. In den anderen 15-Jahres-Intervallen von 1954 bis 2013 liegen die Varianzverhältnisse überwiegend über 1.
+- López de Prado (2013): Weil Finanzdaten Gedächtnis verschiedener Art aufweisen, führt Overfitting nicht nur zu Rauschen, sondern oft zu systematischen Out-of-Sample-Verlusten durch Mean Reversion. Je besser die Backtest-Ergebnisse, desto schlechter die anschließenden Echtzeit-Ergebnisse.
+- Beim Shiller-CAPE vergleichen Anleger den aktuellen Wert mit dem langfristigen Durchschnitt von etwa 17 und suchen die Rückkehr zu diesem Mittel.
+- Monatliches Rebalancing der Aktiensektoren erfasst etwas Mean-Reversion-Gewinn für alle verglichenen Portfolios außer dem S&P 500, im Vergleich der Sektorrotation 1993 bis 2013.
+- Grove et al. (2000) zählen zu den Urteilsfehlern von Menschen, die Regression zum Mittel nicht zu berücksichtigen, neben dem Ignorieren von Basisraten, nicht optimalen Gewichten und einer falschen Beurteilung der Kovariation.
 
 ## Funktionsweise
 
@@ -242,6 +251,9 @@ aktualisiert: 2026-11-05
 - Bei einem MA(1) dauert die Rückkehr zum Mittel nur eine Periode: ab dem zweiten Schritt liegen die Prognosen auf dem unbedingten Mittel, für jeden Prognoseursprung.
 - Bei einem MA(2) erreichen die Mehrschrittprognosen den Mittelwert nach zwei Schritten, bei einem MA(q) nach den ersten q Schritten.
 - Mit dem Horizont nähert sich zugleich die Varianz des Prognosefehlers der unbedingten Varianz von rt.
+- Mitchell, Pedersen und Pulvino führen einen Fall und den anschließenden Rebound auf Marktfriktionen und langsam bewegliches Arbitragekapital zurück.
+- Hong und Stein: auf die kurzfristige Unterreaktion der News Watcher folgt später eine Umkehr, und Momentum-Trader erzeugen danach eine verzögerte Überreaktion.
+- Barberis, Shleifer und Vishny: Anleger unterreagieren zuerst aus Konservatismus und überreagieren über längere Perioden aus Repräsentativität.
 
 ## Voraussetzungen
 

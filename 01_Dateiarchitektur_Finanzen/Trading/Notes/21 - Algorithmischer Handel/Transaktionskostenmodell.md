@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-11-29
 ---
 
 # Transaktionskostenmodell
@@ -71,6 +71,10 @@ aktualisiert: 2026-11-01
 
 ## Regeln und Kriterien
 
+- Für jeden Wechsel in 90-Tage-Treasury-Bills oder aus ihnen heraus werden 20 Basispunkte Transaktionskosten abgezogen.
+- Die Zahl dieser Transaktionen pro Jahr reicht von 0,33 bei REITs bis 1,08 bei High-Yield-Anleihen.
+- Ein Formationszeitraum von zwölf Monaten soll die Transaktionskosten und zugleich das Risiko von Data Snooping begrenzen.
+- Momentum auf Branchen oder Sektoren eng verwandter Branchen hat erheblich niedrigere Transaktionskosten als Einzelaktienmomentum und ist viel leichter umzusetzen, nach Moskowitz und Grinblatt (1999).
 
 ## Risiken und Grenzen
 
