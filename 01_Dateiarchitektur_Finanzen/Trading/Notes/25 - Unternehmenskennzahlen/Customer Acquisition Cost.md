@@ -51,5 +51,6 @@ aktualisiert: 2026-10-26
 ## Quellen und Fundstellen
 
 - Expectations Investing_ Reading Stock Prices for Better -- Michael J_ Mauboussin; Alfred Rappaport -- Heilbrunn Center for Graham & Dodd Investing -- isbn13 9780231554848 -- f484613c09ae9440733e6de2b85f04a2 -- Anna’.pdf, S. 96–115 → [[Trading/Pilot/blocks/expectations-investing/expectations-investing-block-006-p096-p115|S. 96–115]]
+- Financial Statement Analysis and Security Valuation 5e -- Stephen H_ Penman, Professor -- 5_ ed, New York, NY, 2012 -- McGraw-Hill School Education -- isbn13 9780071326407 -- 1bc02ca6faf08795dfa9eb150972f92a -- Anna.pdf, S. 609–628 → [[Trading/Pilot/blocks/financial-statement-analysis-and-security-valuation-5e-stephen-h/financial-statement-analysis-and-security-valuation-5e-stephen-h-block-033-p609-p628|S. 609–628]]
 
 ## Verwandte Themen
