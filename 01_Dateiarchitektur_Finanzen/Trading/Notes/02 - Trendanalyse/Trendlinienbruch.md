@@ -55,5 +55,7 @@ aktualisiert: 2026-10-30
 ## Quellen und Fundstellen
 
 - High Probability Trading Strategies_ Entry to Exit Tactics for the Forex, Futures, and Stock Markets.pdf, S. 23–42 → [[Trading/Pilot/blocks/high-probability-trading-strategies/high-probability-trading-strategies-block-003-p023-p042|S. 23–42]]
+- Elliott Wave Principle_ Key to Market Behavior.pdf, S. 115–134 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-007-p115-p134|S. 115–134]]
+- Elliott Wave Principle_ Key to Market Behavior.pdf, S. 134–138 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-008-p134-p138|S. 134–138]]
 
 ## Verwandte Themen

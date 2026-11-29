@@ -54,5 +54,6 @@ aktualisiert: 2026-10-30
 ## Quellen und Fundstellen
 
 - A Complete Guide to Volume Price Analysis.pdf, S. 58–77 → [[Trading/Pilot/blocks/a-complete-guide-to-volume-price-analysis-pdf/a-complete-guide-to-volume-price-analysis-pdf-block-004-p058-p077|S. 58–77]]
+- Elliott Wave Principle_ Key to Market Behavior.pdf, S. 39–58 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-003-p039-p058|S. 39–58]]
 
 ## Verwandte Themen

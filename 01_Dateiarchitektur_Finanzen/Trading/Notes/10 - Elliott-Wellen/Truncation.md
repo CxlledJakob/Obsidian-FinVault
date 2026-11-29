@@ -50,5 +50,7 @@ aktualisiert: 2026-10-26
 
 ## Quellen und Fundstellen
 
+- Elliott Wave Principle_ Key to Market Behavior.pdf, S. 1–20 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-001-p001-p020|S. 1–20]]
+- Elliott Wave Principle_ Key to Market Behavior.pdf, S. 20–39 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-002-p020-p039|S. 20–39]]
 
 ## Verwandte Themen
