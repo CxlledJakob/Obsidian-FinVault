@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Welle 5
@@ -54,6 +54,69 @@ aktualisiert: 2026-10-30
 - Zeit- und Preisziele für das Hoch von Welle 5 werden projiziert, sobald der Trade in Welle 3 bestätigt ist.
 - Da viele Trends mit fünf Wellen abgeschlossen sind, soll der Trader immer auf das Ende des Trends achten, wenn der Markt eine fünfte Welle ausbildet.
 - Ein Impulstrend ist der Elliott-Wellen-Begriff für einen Trend aus fünf Abschnitten.
+- Fünfte Wellen entfalten sich gelegentlich zwischen zusammenlaufenden Linien in einem Diagonal Triangle. Die meisten anderen Impulswellen laufen zwischen Parallelen.
+- Ist Welle 3 die längste, tendieren Welle 5 und Welle 1 zu gleicher Preislänge.
+- Sind Welle 1 und Welle 3 etwa gleich lang, wird Welle 5 wahrscheinlich ein langgezogener Schub. Unterhalb des Primary-Grades bestätigt neues Hochvolumen eine entstehende Fünfte-Wellen-Extension.
+- Erstreckt sich Welle 3, soll Welle 5 einfach gebaut sein und Welle 1 ähneln.
+- Erweiterte fünfte Wellen sind ziemlich ungewöhnlich, außer in Haussemärkten bei Rohstoffen. Dargestellt ist auch eine fünfte Extension innerhalb einer fünften Extension.
+- Eine Truncation liegt vor, wenn die fünfte Welle nicht über das Ende der dritten hinausgeht. Sie lässt sich gewöhnlich an den nötigen fünf Unterwellen prüfen und folgt oft auf eine ausgedehnt starke dritte Welle.
+- Elliott nannte diesen Fall Failure. Die Autoren nennen ihn Truncation oder Truncated Fifth.
+- Seit 1932 gibt es am US-Aktienmarkt zwei Truncations großen Grades: im Oktober 1962 nach dem Crash der Welle 3 und zum Jahresende 1976 nach der Welle (3) von Oktober 1975 bis März 1976.
+- Welle 5 ist eine der drei Aktionswellen. Als Unterwelle eines Impulses ist sie selbst motiv.
+- Ein Ending Diagonal steht vor allem in der fünften Welle, wenn die vorangehende Bewegung zu weit und zu schnell gelaufen ist. Es zeigt die Erschöpfung des größeren Musters. Jede Unterwelle, auch Welle 5, unterteilt sich in eine Drei.
+- Die fünfte Welle eines Diagonal endet oft in einem Throw-over, einem kurzen Bruch der Linie durch die Enden der Wellen eins und drei. Bei einem Throw-over endet das Muster immer mit einer Spitze relativ hohen Volumens. Selten bleibt die fünfte Unterwelle hinter der Widerstandslinie zurück.
+- Ein steigendes Diagonal ist bärisch und wird gewöhnlich scharf mindestens bis zu seinem Start zurückgenommen. Ein fallendes Diagonal ist bullisch und löst gewöhnlich einen Aufwärts-Thrust aus.
+- Fünfte-Wellen-Extensionen, Truncations und Ending Diagonals kündigen dieselbe dramatische Umkehr an. Zwei davon auf verschiedenen Graden verstärken die Gegenbewegung.
+- Nach einem Triangle in Welle vier legt Welle fünf am Aktienmarkt manchmal schnell ungefähr die breiteste Stelle des Triangle zurück. Das ist der Thrust, gewöhnlich ein Impuls, möglicherweise ein Ending Diagonal.
+- In kraftvollen Märkten gibt es keinen Thrust, sondern eine verlängerte fünfte Welle. Ein Stoß über das normale Thrust-Maß zeigt eine wahrscheinlich ausgedehnte Welle an.
+- Bei Rohstoffen oberhalb des Intermediate-Grades ist der vorstoßende Impuls nach einem Triangle gewöhnlich die längste Welle der Folge.
+- Extensionen erscheinen manchmal in Welle 5. Typisch, wenn Welle 3 erweitert ist, bleibt Welle 5 wieder kurz.
+- Ein Diagonal kann in seltenen Fällen mit einer knappsten Truncation enden.
+- Zwischen Unterwelle 2 und 4 eines Diagonal gibt es keine Alternation; beide sind typischerweise Zigzags. Welle 5 eines Ending Diagonal läuft im Korrekturmodus.
+- Fünfte Wellen in Aktien sind in der Breite immer weniger dynamisch als dritte. Die höchste Geschwindigkeit der Preisänderung ist gewöhnlich geringer. Ist die fünfte eine Extension, kann die Geschwindigkeit in der dritten der fünften die der dritten Welle übertreffen.
+- Selbst wenn eine fünfte Welle sich erweitert, fehlt der fünften der fünften die Dynamik des Vorangehenden. Der Aktienmarkt hat keine Geschichte maximaler Beschleunigung an einem Gipfel.
+- Unterhalb des Primary-Grades ist das Volumen einer fünften Welle als Regel geringer als das der dritten, außer die fünfte erweitert sich. Ist es gleich oder größer, ist die Extension in Kraft. Ab Cycle-Grad oder größer nimmt das Volumen durch die Impulswellen gewöhnlich zu, unter Primary gewöhnlich nur bei Extension der fünften.
+- In fünften Anstiegswellen ist der Optimismus extrem hoch, trotz engerer Breite. Die Aktion verbessert sich trotzdem gegenüber den vorangehenden korrektiven Rallyes.
+- Zwei Wochen nach dem Ende der Jahresschluss-Rally 1976 meldeten die befragten Prognosedienste mit 4,5 Prozent Bären den niedrigsten Anteil in der Geschichte der Reihe, obwohl diese fünfte Welle kein neues Hoch gemacht hatte.
+- Ist die fünfte eines Anstiegs eine Extension, wird die folgende Korrektur scharf und findet Unterstützung am Tief von Welle zwei der Extension. Manchmal endet sie dort. Das gilt nicht gesondert für die fünfte einer fünften Extension. Der Rücklauf ist typischerweise schnell.
+- Welle fünf und die andere nicht erweiterte Welle tendieren zu Gleichheit, besonders wenn Welle drei die Extension ist. Danach kommt 0,618. 1976 liefen Welle 1 und Welle 5 je 47 Marktstunden, 35,24 gegen 34,40 Punkte. Von 1942 bis 1966 gewann Welle [5] 80 Prozent, das 0,618-Fache der 129 Prozent von Welle [1], in 40 gegen 49 Monate.
+- Nähert sich Welle fünf der oberen Trendlinie bei fallendem Volumen, endet sie an der Linie oder davor. Bei hohem Volumen ist ein Throw-over möglich, oft mit einem kurzen Volumensprung. Oberhalb Primary läuft das Volumen am Ende eines Bullenmarktes tendenziell auf einem Allzeithoch.
+- Die fünfte der fünften der fünften auf einem Stundenchart warnt innerhalb von Stunden vor einer großen Richtungsänderung im primären Trend.
+- Innerhalb dritter Wellen tendieren erste und fünfte Unterwelle zu Gleichheit. Im Beispiel sollte die fünfte etwa 100 Punkte, 1020 bis 1030, laufen und im Januar 1977 gipfeln, kürzer als das Trendlinienziel.
+- E-Wellen werden von einer Psychologie begleitet, die so emotional ist wie die fünfter Wellen.
+- In Welle I von 1932 bis 1937 legt die extended Fifth Wave das 1,618-Fache der Distanz der ersten bis dritten Wellen zurück.
+- Die nicht-extended Wellen [1] und [5] hängen mit 129 Prozent und 80 Prozent zusammen, wobei 80 = 129 × 0,618.
+- Welle (V) des Grand Supercycle läuft 1978 noch. Cycle-Welle V ab 1974 entfaltet sich; zwei Primary-Wellen sind wahrscheinlich abgeschlossen, und die dritte Primary sollte den Ausbruch zu neuen Allzeithochs begleiten.
+- Der laufende Bullenmarkt ist die fünfte Welle ab 1932 der fünften Welle ab 1789 in einer extended dritten Welle seit dem dunklen Zeitalter.
+- Bei der Dreieckslesart von Welle IV würde Welle V ungefähr so lang steigen wie der breiteste Teil des Dreiecks. Kein anderes Elliott-Indiz spricht für eine so schwache Welle.
+- In Rohstoffen entstehen Extensionen am häufigsten in fünften Wellen innerhalb von Primary- oder Cycle-Bullenmärkten, getrieben von Furcht vor Inflation, Dürre oder Krieg. Fünfte Wellen im Aktienmarkt werden von Hoffnung getrieben, und Rohstoffhochs sehen oft aus wie Aktientiefs.
+- Ein kompletter Fünf-Wellen-Bullenmarkt in Rohstoffen schafft manchmal kein neues Allzeithoch, wie bei den Sojabohnen.
+- Nach dem Hoch der fünften Welle im Kaffee schlug ein verheerender Bärenmarkt scheinbar aus heiterem Himmel zu. Die Längen bis zum Hoch von Welle (3) und von Welle 3 teilen diesen Bullenmarkt im Goldenen Schnitt.
+- Dieselbe Benner-Zykluskonfiguration wie zur Zeit des Textes fiel zuletzt mit einer fünften Elliott-Welle vom Cycle-Grad in den 1920ern zusammen.
+- Bei Rohstoffen entstehen Extensionen am häufigsten in fünften Wellen von Bullenmärkten des Primary- oder Cycle-Grades.
+- Fünfte Wellen am Aktienmarkt werden von Hoffnung getrieben.
+- Fünfte Wellen bei Rohstoffen werden von Furcht vor Inflation, Dürre oder Krieg getrieben.
+- Rohstofftops sehen oft wie Aktienböden aus.
+- Solche Extensionen folgen oft auf ein Dreieck in der vierten Welle.
+- Der Thrust nach einem Dreieck ist an Aktien oft schnell und kurz.
+- Dreiecke in großen Rohstoff-Bullenmärkten gehen oft ausgedehnten Blowoffs voraus.
+- Die fünfte Welle eines nahezu perfekten Anstiegs endet gut an der oberen Grenze des Trendkanals.
+- Die rohstofftypische Projektion addiert den Anstieg bis zum Hoch der Welle 3, mal 0,618, zu diesem Hoch und zielt damit auf das orthodoxe Top.
+- Dieselbe Länge mal 1,618 ist die Distanz vom Ende der Welle 3 zum Hoch der Welle 5.
+- Diese Länge ist das 0,618-Fache der Welle 5, gemessen vom Hoch der Welle 3, vom Tief der Welle 4 oder von einem Punkt dazwischen.
+- Welle 5 kann das erwartete Mindestziel knapp verfehlen und hat dann ein unternormales Ausmaß.
+- Momentum-Indikatoren zeigen in der fünften Welle nachlassende Kraft und erzeugen Momentum-Divergenzen.
+- Indikatoren der Anlegerpsychologie erreichen am Ende fünfter Wellen extreme Stände.
+- Die Fundamentaldaten der Welle 5 sind weniger eindrucksvoll als die der Welle 3 und kehren erst auf dem Weg durch Welle 5 teilweise zurück.
+- Am Markthoch können die Fundamentaldaten rosig bleiben oder sich verbessern, während der Markt dennoch dreht.
+- Doppelböden entstehen im Allgemeinen durch abgeschnittene fünfte Wellen.
+- Nach der Gleichheitsleitlinie gleicht Welle V der kurzen, einfachen Welle I von 1932 bis 1937 und nicht der komplexen extendierten Welle III von 1942 bis 1966.
+- Ein Ziel aus dem Dreiecks-Thrust ist nur ein erster Halt.
+- Das Ausmaß der fünften Welle bestimmt das gesamte vorangehende Muster der Welle IV.
+- Welle [5] hat das ursprüngliche Ziel von 3664 bis 3885 um über 3000 Punkte überschritten und dabei ihre langfristigen Trendlinien in einem Throw-over getroffen und übertroffen.
+- Welle V hat die obere Linie des parallelen Trendkanals erreicht, der achtzehn Jahre zuvor gezeichnet wurde, und gilt als kulminierend.
+- Ob der Markt kurzfristig noch einmal die Linie berührt, bleibt dieser Punkt der erwartete historische Top-Tick.
+- Auch in Welle V ist die Primary-Welle [2] ein Zigzag und die Primary-Welle [4] ein Expanded Flat.
 
 ## Funktionsweise
 
@@ -83,6 +146,13 @@ aktualisiert: 2026-10-30
 - Ein Tief in der Position einer Welle 5 von 5 bei bärisch überverkauftem höherem Momentum ist eine Stelle, an der ein Fünf-Wellen-Trend fertig werden kann.
 - Dort wird der Stop näher an den Markt gezogen als während der mittleren Wellen.
 - Ein größeres Retracement und ein kleines Welle-5-von-5-Preisziel können diese Stelle gemeinsam markieren.
+- Ist Welle 3 extended, tendieren Welle 1 und Welle 5 zu Gleichheit oder einem Verhältnis von 0,618.
+- Die Länge von Welle 5 ist manchmal über das Fibonacci-Verhältnis mit der Länge von Welle 1 bis Welle 3 verbunden. Die Darstellung zeigt das an einer extended Fifth Wave; 0,382 und 0,618 treten auf, wenn Welle 5 nicht extended ist.
+- Die Teilung durch Welle 4 macht den späteren Teil zu 0,382 der Gesamtdistanz, wenn Welle 5 nicht extended ist, und zu 0,618, wenn sie extended ist, und liefert zwei oder drei eng liegende Ziele für das Ende von Welle 5.
+- Das Retracement nach der fünften Welle ist oft doppelt angezeigt, durch das Ende der vierten Welle und durch den 0,382-Punkt.
+- Im idealisierten Beispiel gilt [5] = 1,618 × [1] und [5] = 0,618 × die Strecke von [0] bis [3].
+- Die DJIA-Punkte der Wellen 1 bis 3 von 1921 bis 1926 waren 61,8 Prozent der Punkte der fünften Welle von 1926 bis 1928. Dieselbe Beziehung galt im Fünf-Wellen-Anstieg 1932 bis 1937.
+- Bolton rechnete das Ziel von Primary V aus 161,8 Prozent der 361 Punkte von 1949 bis 1956, also 583 Punkte, addiert zum Tief 1957 bei 416, zusammen 999 DJIA. Am 9. Februar 1966 stand das Stundenhoch um 15 Uhr bei 995,82 und das Intraday-Hoch bei 1001,11, 3,18 Punkte neben 999.
 
 ## Risiken und Grenzen
 

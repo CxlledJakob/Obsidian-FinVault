@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Volumenspitze
@@ -24,6 +24,12 @@ aktualisiert: 2026-10-30
 - Im Selling Climax fluten Käufer mit hohem oder ultra-hohem Volumen herein, während die Insider in diese Nachfrage verkaufen.
 - Im Buying Climax ist das Volumen hoch, weil die Insider in großem Umfang kaufen und den Preis damit gegen sich anheben.
 - Ultra-hohe Volumen zeigen deutlicher als alles andere, dass der Markt eine Trendumkehr vorbereitet.
+- Das Volumen springt am Gipfel fünfter Wellen oft kurz an Throw-over-Punkten an, sei es an der Trendkanallinie oder am Ende eines Diagonal Triangle.
+- Beides kann gleichzeitig auftreten, wenn eine diagonale fünfte Welle genau an der oberen Parallele des Kanals endet, der die Preisaktion des nächstgrößeren Grades enthält.
+- Nahe dem Throw-over bricht die fünfte die Linie in einem letzten Volumenschub. Hohes Volumen beim Annähern an die obere Linie zeigt den möglichen Durchstoß an. Nachlassendes Volumen zeigt, dass das Ende die Linie trifft oder davor bleibt.
+- Am Endpunkt eines Bullenmarktes oberhalb des Primary-Grades läuft das Volumen tendenziell auf einem Allzeithoch.
+- Ist in einer steigenden fünften Welle unter Primary das Volumen gleich dem der dritten oder größer, ist eine Extension der fünften in Kraft.
+- Dritte Wellen erzeugen gewöhnlich die größte Volumenbewegung. Die dritte Welle einer dritten ist der Punkt der Volumenausweitung.
 
 ## Funktionsweise
 

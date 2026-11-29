@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-11-29
 ---
 
 # Unterstützung
@@ -78,6 +78,13 @@ aktualisiert: 2026-11-01
 - Forschung an Devisenmärkten zeigt, dass Preise nach einem Bruch der Unterstützung noch eine Weile weiter fallen (Osler, 2000, 2001).
 - Das kurzfristige Momentum entsteht, weil viele Stop-Orders auf oder nahe der Unterstützung liegen; ihr Auslösen treibt den Preis weiter nach unten.
 - High-Frequency-Händler können nahe der Unterstützung große Verkaufsorders legen, um den nächsten Tick nach unten zu treiben und diese Stops auszulösen.
+- Ist die fünfte Welle eines Anstiegs eine Extension, wird die folgende Korrektur scharf und findet Unterstützung auf dem Tief von Welle zwei dieser Extension. Manchmal endet die Korrektur dort.
+- Diese Leitlinie gilt nicht gesondert für Fünfte-Wellen-Extensionen innerhalb von Fünfte-Wellen-Extensionen. Der Rücklauf ist typischerweise schnell, und das Ziel ist im Voraus bekannt.
+- Das Tief der zweiten Welle einer Extension liegt gewöhnlich im oder nahe dem Preisgebiet der unmittelbar vorangehenden vierten Welle eines größeren Grades.
+- Korrekturen, besonders vierte Wellen, begrenzen ihren maximalen Rücklauf tendenziell auf die Spanne der vorherigen vierten Welle eines kleineren Grades, am häufigsten nahe deren Ende.
+- Ist die erste Welle erweitert, liegt die typische Grenze der Korrektur nach der fünften am Tief der zweiten Welle kleineren Grades. Im März 1978 endete der DJIA genau auf dem Tief der zweiten Welle vom März 1975.
+- A-Wellen sind am Tief von Welle zwei der vorangehenden Fünfte-Wellen-Extension mit bemerkenswerter Genauigkeit umgekehrt.
+- Zigzags können bis in das Gebiet der zweiten Welle kleineren Grades schneiden, fast nur wenn sie selbst zweite Wellen sind. Flats und Triangles nach Extensionen verfehlen das Gebiet der vierten Welle gelegentlich knapp.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Korrekturbewegung
@@ -140,6 +140,43 @@ aktualisiert: 2026-10-30
 - Zeit- und Kursziele einer komplexen Korrektur lassen sich im Voraus nicht so leicht bestimmen wie bei einer einfachen ABC-Korrektur.
 - Die meisten Korrekturen enden an oder sehr nahe bei einem der vier zentralen internen Retracements von 38,2 Prozent, 50 Prozent, 61,8 Prozent und 78,6 Prozent.
 - Einfache ABC-Korrekturen sind gewöhnlich im Zeit-Retracement von 38,2 bis 61,8 Prozent abgeschlossen, komplexe Korrekturen gewöhnlich bis zum Zeit-Retracement von 100 Prozent des vorherigen Trendabschnitts.
+- Gegen den Trend des nächstgrößeren Grades bewegen sich Märkte nur unter einem scheinbaren Kampf. Der größere Trend verhindert eine volle Motivstruktur. Korrekturwellen sind dadurch weniger klar, vielfältiger, und ihr Ende ist weniger vorhersagbar. In einer mäandernden Korrektur ist mehr Vorsicht nötig als in einem anhaltenden Motivtrend.
+- Die wichtigste Regel aus den Korrekturmustern: Korrekturen sind nie Fünfen. Nur Motivwellen sind Fünfen. Eine erste Fünf-Wellen-Bewegung gegen den größeren Trend ist nie das Ende einer Korrektur, nur ein Teil davon.
+- Zwei Stile: scharfe Korrekturen laufen steil gegen den größeren Trend. Seitwärtskorrekturen erzeugen immer einen Netto-Rücklauf und enthalten typischerweise eine Bewegung zurück auf oder über den Start.
+- Vier Kategorien: Zigzags 5-3-5 in drei Typen, Flats 3-3-5 in drei Typen, Triangles 3-3-3-3-3 in vier Typen, sowie Double Threes und Triple Threes.
+- Technisch gleichgradige Unterwellen können durch Komplexität oder Zeitlänge wie von anderem Grad wirken, weil Korrekturen sich im Verlauf verkomplizieren oder vereinfachen können.
+- Scharfe Korrekturen enthalten nie ein neues Preisextrem jenseits des orthodoxen Endes der vorangehenden Impulswelle und sind fast immer Zigzags. Seitwärtskorrekturen umfassen Flats, Triangles und doppelte sowie dreifache Korrekturen und enthalten gewöhnlich ein solches neues Extrem.
+- Das Musterende kann vom Preisextrem abweichen und heißt dann orthodoxes Hoch oder Tief. Projektionen von Länge und Dauer gehen von diesen orthodoxen Punkten aus.
+- Eine Zählung von 7, 11 oder 15 mit zahlreichen Überlappungen ist wahrscheinlich korrektiv. Kombinationen führen von der Dreierzählung zu 7 oder 11 Wellen.
+- Unter dem Wellenprinzip kommen in den breiten Indizes keine weiteren Formationen vor. Bei festgesetzten Preisen, etwa Gold und Silber über die Hälfte des zwanzigsten Jahrhunderts, registrieren die eingeschränkten Wellen nicht.
+- Von den zwei Korrekturprozessen innerhalb eines Impulses führt einer zum oder über das Ende des vorangehenden Impulses zurück, der andere nicht.
+- Kein anderer Ansatz beantwortet so befriedigend, wie weit ein Bärenmarkt gehen kann. Die primäre Leitlinie: Korrekturen, besonders wenn sie selbst vierte Wellen sind, registrieren den maximalen Rücklauf innerhalb der Spanne der vorherigen vierten Welle eines kleineren Grades, am häufigsten nahe deren Ende.
+- Ist die erste Welle erweitert, hat die Korrektur nach der fünften als typische Grenze das Tief der zweiten Welle kleineren Grades. Der Rückgang bis März 1978 endete genau am Tief der zweiten Welle vom März 1975 nach erweiterter erster Welle ab Dezember 1974.
+- Flats oder Triangles, besonders nach Extensionen, verfehlen gelegentlich knapp das Gebiet der vierten Welle. Zigzags schneiden gelegentlich tief in das Gebiet der zweiten Welle kleineren Grades, fast nur wenn sie selbst zweite Wellen sind. So entstehen manchmal Doppeltiefs.
+- Ist die fünfte eines Anstiegs eine Extension, wird die folgende Korrektur scharf und findet Unterstützung am Tief von Welle zwei der Extension. Manchmal endet sie dort. Das gilt nicht für eine fünfte Extension innerhalb einer fünften Extension. Der Rücklauf ist typischerweise schnell.
+- Das Tief jener zweiten Welle liegt gewöhnlich im oder nahe dem Preisgebiet der vorangehenden vierten Welle eines größeren Grades. Dass A-Wellen genau dort umgekehrt sind, ist bei wenigen Beispielen dennoch bemerkenswert genau.
+- Eine klare Drei-Wellen-Rally statt einer Fünf ist das Zeichen einer Aufwärtskorrektur und widerlegt, dass ein kleines Tief schon das große war.
+- 1962 blieb der Rückgang knapp über dem Hoch von 1956, statt die vierte Welle innerhalb von Welle [3] zu erreichen, nach starker Extension der dritten, flacher A und starker B. Die Leitlinie ist deshalb keine Regel.
+- 1929 bis 1932 endete im Gebiet der vorherigen vierten Welle vom Cycle-Grad. Der Zigzag 1937 bis 1942 endete im Gebiet der Primary-Welle [4] von 1932 bis 1937. Das Tief 1974 lag im Gebiet der Primary-Welle [4]. Zwanzig Jahre kleiner Grade stützen dieselbe Grenze.
+- In A-Wellen hält man den Rückgang allgemein nur für einen Rücksetzer. B-Wellen sind praktisch immer zur vollständigen Rücknahme durch C verurteilt, selten technisch stark, oft unbestätigt und oft auf eine enge Liste beschränkt.
+- Fallende C-Wellen haben die meisten Eigenschaften dritter Wellen, sind breit und ausdauernd, und außer Cash gibt es kaum ein Versteck. Steigende C-Wellen in größeren Bärenmärkten sind ebenso dynamisch, laufen in fünf Wellen und können für einen neuen Aufschwung gehalten werden.
+- D-Wellen sind als Anstiege innerhalb von Korrekturen ebenso scheinbar wie B-Wellen. E-Wellen wirken auf die meisten Beobachter wie der dramatische Start eines neuen Abwärtstrends, begleitet von stark stützenden Nachrichten und oft einem falschen Bruch der Triangle-Grenze. Ihre Psychologie ist so emotional wie die fünfter Wellen.
+- In trägen Korrekturen sind Komplexität und Lustlosigkeit für den Analysten besonders frustrierend, gehören aber zur Marktwirklichkeit. Längerfristige Charts verdichten die Struktur oft. Ist Welle zwei ein Zigzag, lässt sich die seitliche vierte Welle vorhersehen.
+- Auf jedem Grad unterteilt sich ein Bärenmarkt in drei Wellen. Mit der fünfteiligen Unterteilung des Bullenmarkts ergibt das die 5-3-Beziehung als mathematische Grundlage des Elliott-Wellen-Prinzips.
+- Die einfachste Form eines Bear Swing ist ein gerader Rückgang. Im nächsten Komplexitätsgrad ist die entsprechende Zahl 3, neben 5 für den Bull Swing und 8 für den kompletten Zyklus.
+- Korrektive Wellen sind der zweite Modus und unterteilen sich in die konsonante Klasse mit Buchstaben. Der korrektive Modus hat zwei Gruppen, einfach und kombiniert.
+- Es gibt zwei Ordnungen korrektiver Kombinationen, Double und Triple Correction, mit nur einem Dreieck und nur einem Zigzag pro Kombination. Die acht Familien sind zig/flat, zig/tri., flat/flat, flat/tri., zig/flat/flat, zig/flat/tri., flat/flat/flat und flat/flat/tri.
+- Scharfe Korrekturen retracen häufiger 61,8 Prozent oder 50 Prozent, besonders als Welle 2, als Welle B eines größeren Zigzags oder als Welle X. Seitwärtskorrekturen retracen häufiger 38,2 Prozent, besonders als Welle 4.
+- Im Zigzag ist C gewöhnlich gleich A, nicht selten das 1,618- oder 0,618-Fache; dasselbe gilt vom zweiten Zigzag zum ersten. In der regulären Flat sind A, B und C ungefähr gleich.
+- In der Expanded Flat ist C oft das 1,618-Fache von A, manchmal um das 0,618-Fache von A jenseits von A, selten das 2,618-Fache; B ist manchmal das 1,236- oder 1,382-Fache von A.
+- In Double- und Triple-Korrekturen steht der Netto-Weg eines einfachen Musters manchmal in Gleichheit oder, besonders wenn ein Three ein Dreieck ist, in 0,618.
+- Welle 4 überspannt häufig eine Brutto- oder Nettopreisspanne in Gleichheit oder einer Fibonacci-Beziehung zur entsprechenden Welle 2, gewöhnlich in Prozent.
+- Der Fortschritt hat die von der Natur bevorzugte Form drei Schritte vor und zwei zurück, nicht eine Gerade, keinen Zufall und keinen Zyklus.
+- Nach Rhea liefen Bärenmärkte 61,1 Prozent der Zeit der Bullenperioden, und die sekundären Reaktionen retraceten 62,1 Prozent des Nettoanstiegs.
+- Eine Korrektur von glatt drei Fünfteln des vorigen Anstiegs in Zeit und Amplitude ist selten. Die Tendenz zum Goldenen Schnitt bleibt trotzdem vorhanden.
+- Das Dreieck der Welle IV alterniert mit dem Zigzag der Welle II.
+- In den Subwellen I, III und V ist jede Primary-Welle [2] ein Zigzag und jede Primary-Welle [4] ein Expanded Flat.
+- Welle IV bleibt über dem Preisgebiet der Welle I.
 
 ## Funktionsweise
 

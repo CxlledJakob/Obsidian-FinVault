@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Welle 4
@@ -26,6 +26,51 @@ aktualisiert: 2026-10-30
 - Das wahrscheinliche Retracement einer Welle 4 liegt bei 38,2 bis 50 Prozent der vorangehenden Welle 3.
 - Das Hoch nach dem Welle-3-Tief kann als Welle 4 gelten, und der Schutzstop des verbliebenen Shorts liegt wenige Pips darüber, sobald das Welle-3-Tief gebrochen ist.
 - Vom wahrscheinlichen Welle-4-Hoch aus kann der Stop im weiteren Fall häufiger jeweils knapp über das nächste kleinere Swing-Hoch gesetzt werden.
+- Welle 4 einer Motivwelle läuft nie mehr als 100 Prozent von Welle 3 zurück.
+- In einem Impuls betritt Welle 4 nicht das Preisgebiet von Welle 1. Das gilt für alle ungehebelten Kassamärkte. An Terminmärkten bleibt eine Überlappung gewöhnlich auf Tages- und Intraday-Schwankungen beschränkt und ist selbst dann extrem selten.
+- Überlappung ist der Eintritt von Welle vier in das Preisgebiet von Welle eins und ist in Impulswellen nicht erlaubt.
+- Welle 2 und Welle 4 wechseln typischerweise die Form. Ist Welle 2 scharf, wird Welle 4 gewöhnlich eine Seitwärtskorrektur, und umgekehrt.
+- Jede Unterwelle 4 ist eine Korrekturwelle und unterteilt sich in a, b, c.
+- Die vorherige vierte Welle ist die vierte Welle innerhalb der vorangehenden Impulswelle desselben Grades. Korrekturmuster enden typischerweise in diesem Gebiet.
+- Überlappt die scheinbare Welle 4 das Hoch von Welle 1, ist diese Beschriftung als Impuls unzulässig und fast immer als erweiterte Welle (3) neu zu zählen.
+- Welle 4 ist eine reaktive Unterbrechung und verwendet den Korrekturmodus. Sie kann nur einen teilweisen Rücklauf leisten.
+- Innerhalb von Impulsen tragen vierte Wellen selten Zigzags, zweite häufig. Vierte Wellen tragen häufig Flats, zweite seltener.
+- Triangles stehen fast immer als Welle vier vor der letzten Aktionswelle. Als zweite Welle nur extrem selten.
+- Folgt am Aktienmarkt auf ein Triangle in der vierten Position eine fünfte Welle, ist sie manchmal ein Thrust über ungefähr die breiteste Stelle. Der Thrust ist gewöhnlich ein Impuls, kann ein Ending Diagonal sein. In kraftvollen Märkten wird die fünfte statt dessen verlängert.
+- In einem Diagonal Triangle überlappt Welle vier fast immer das Preisgebiet von Welle eins. Das ist die einzige Fünf-Wellen-Struktur in Trendrichtung mit dieser fast regelmäßigen Überlappung.
+- Von den zwei Korrekturen eines Impulses enthält eine eine Bewegung zurück zum oder über das Ende des vorangehenden Impulses, die andere nicht.
+- Seitwärtskorrekturen, die vierte Wellen oft ausmachen, umfassen Flats, Triangles und doppelte sowie dreifache Korrekturen und enthalten gewöhnlich ein neues Preisextrem jenseits des orthodoxen Endes.
+- In seltenen Fällen ersetzt ein reguläres Triangle ohne neues Preisextrem in der vierten Welle eine scharfe Korrektur und wechselt mit einem anderen Seitwärtsmuster in der zweiten.
+- Keine reaktive Unterwelle eines Diagonal, also auch dessen Welle 4, läuft die vorangehende Aktionsunterwelle vollständig zurück, und die dritte Unterwelle ist nie die kürzeste.
+- Vierte Wellen sind in Tiefe und Form vorhersagbar. Nach der Alternation sollen sie sich von der vorangehenden zweiten Welle desselben Grades unterscheiden. Öfter als nicht laufen sie seitwärts und bauen die Basis für die fünfte Welle.
+- Nachzügler bilden in dieser Welle ihre Hochs und beginnen zu fallen, weil nur die dritte Welle sie überhaupt bewegt hat. Diese erste Verschlechterung bereitet Nichtbestätigungen und leise Schwächezeichen in der fünften Welle vor.
+- Korrekturen, besonders wenn sie selbst vierte Wellen sind, begrenzen den maximalen Rücklauf tendenziell auf die vorherige vierte Welle eines kleineren Grades, am häufigsten nahe deren Ende.
+- 1962 verfehlte der Rückgang das Gebiet der vierten Welle knapp. Die Leitlinie ist deshalb keine Regel. Die starke Extension der dritten Welle und die flache, von einer starken B getragene A erklärten die mäßige Tiefe.
+- Elliott meint, Rückgänge der vierten Welle blieben gewöhnlich über der vorherigen vierten kleineren Grades. Im Beispiel war 950,57 vom 17. Februar gebrochen. Prechter fand die Regel nicht unumstößlich.
+- Ist Welle zwei ein Zigzag, lässt sich die seitliche vierte Welle vorhersehen. Komplexität und Lustlosigkeit solcher Phasen gehören zur Wirklichkeit des Marktes.
+- Die Kanalgrenze für Welle vier wird geschätzt, indem nach der Linie durch 1 und 3 eine Parallele durch Punkt 2 gelegt wird. Berührt Welle vier sie nicht, wird der Kanal über die Enden von Welle zwei und vier neu gebaut.
+- Nahe einem Throw-over kann eine vierte Welle kleinen Grades unmittelbar unter der Parallele seitwärts laufen. Ein Throw-under durch Welle 4 kann den Throw-over ankündigen.
+- Flats und Triangles, besonders nach Extensionen, erreichen das Gebiet der vierten Welle gelegentlich knapp nicht.
+- Der Stundenchart der ersten vier Minor-Wellen der DJIA-Rally ab dem Tief vom 1. März 1978 ist von Anfang bis Ende ein Lehrbuchfall, einschließlich des erwarteten Tiefs der vierten Welle.
+- Welle 4 endet im Bereich der vierten Welle geringeren Grades. Welle (IV) von 1929 bis 1932 terminiert dort.
+- Welle [4] korrigiert nahe an das Hoch der vorangehenden vierten Welle um einen Grad kleiner und hält deutlich über dem Hoch von Welle [1].
+- Welle [4] ist eine Flat und wechselt sich mit dem Zigzag Welle [2] ab.
+- Welle IV von 1965(6) bis 1974 endet im Bereich von Welle [4] und hält deutlich über dem Hoch von Welle I. Zulässig sind ein Expanding Triangle ab Februar 1965 und ein Double Three ab Januar 1966.
+- Überlappt die vierte Welle die erste, ist eine Grundregel verletzt. Zusammen mit einer zu kurzen dritten Subwelle scheidet deshalb ein Fünfer für Januar 1973 bis Dezember 1974 aus.
+- Ein Expanding Triangle sitzt charakteristischerweise in der Position der vierten Cycle-Welle innerhalb der extended Welle (III).
+- In Rohstoff-Bullenmärkten erscheinen Extensionen oft nach einem Dreieck in der vierten Welle und münden oft in extended Blowoffs. Thrusts nach Dreiecken im Aktienmarkt sind oft schnell und kurz.
+- Ein Punkt innerhalb der Welle 4 kann den gesamten Anstieg im Goldenen Schnitt teilen.
+- Extensionen in Rohstoff-Bullenmärkten folgen oft auf ein Dreieck in der Position der vierten Welle.
+- Die Stauzone der Welle 4 ist Unterstützung für einen nachfolgenden Rückgang.
+- Das Tief einer Korrektur kann in der Zone der vorangehenden vierten Welle geringeren Grades liegen.
+- Günstige Fundamentaldaten gipfeln vorübergehend im frühen Teil der Welle 4.
+- Jede vierte Welle alterniert mit jeder zweiten: die eine ist ein Zigzag, die andere ein Flat.
+- Ein kurzer Bruch der langfristigen Trendlinie ist ein gelegentliches Merkmal vierter Wellen.
+- Das Ausmaß der folgenden fünften Welle wird vom gesamten Muster der Welle IV bestimmt, nicht allein von einem Dreieck darin.
+- In der Abbildung des Expanded Flat hat Welle vier von c das geringste Volumen.
+- Das Dreieck der Welle IV alterniert mit dem Zigzag der Welle II.
+- Jede Primary-Welle [4] in den Subwellen I, III und V ist ein Expanded Flat.
+- Welle IV bleibt über dem Preisgebiet der Welle I.
 
 ## Funktionsweise
 
@@ -61,6 +106,13 @@ aktualisiert: 2026-10-30
 - In der Wichtigkeit folgen das 127%- oder 162%-Ex-Ret der Welle 4 auf die genannten APPs.
 - Das 262%-Ex-Ret der Welle 4 wird selten erreicht, außer bei Fifth-Wave-Extensions an Rohstoffmärkten.
 - Vier abgeschlossene Abschnitte sind die Voraussetzung, diese Ziele für eine mögliche Welle 5 zu machen.
+- Seitwärtskorrekturen retracen häufiger 38,2 Prozent der vorigen Impulswelle, besonders wenn sie als Welle 4 auftreten.
+- Solange Welle 1 nicht extended ist, teilt Welle 4 die Preisspanne des Impulses oft im Goldenen Schnitt. Der spätere Teil ist 0,382 der Gesamtdistanz, wenn Welle 5 nicht extended ist, und 0,618, wenn sie extended ist.
+- Der genaue Teilungspunkt in Welle 4 kann ihr Anfang, ihr Ende oder der extreme Gegentrendpunkt sein und liefert zwei oder drei eng beieinanderliegende Ziele für das Ende von Welle 5.
+- Deshalb ist das Retracement-Ziel nach einer fünften Welle oft doppelt angezeigt, durch das Ende der vierten Welle und durch den 0,382-Retracement-Punkt.
+- Welle 4 überspannt häufig eine Brutto- und/oder Nettopreisspanne in Gleichheit oder einer Fibonacci-Beziehung zur entsprechenden Welle 2, gewöhnlich in Prozent.
+- Im idealisierten Beispiel gilt [4] = 0,382 × [3]; innerhalb von [4] ist (a) = (c) und (b) = 0,236 × (a).
+- Prechter identifizierte die vierte Welle 1976 als seltenes Expanding Triangle und zielte mit 1,618 auf ein maximales Tief von 922 im Dow. Das Tief kam fünf Wochen später bei 920,63.
 
 ## Risiken und Grenzen
 

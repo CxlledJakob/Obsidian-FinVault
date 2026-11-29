@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Fibonacci-Retracement
@@ -45,6 +45,37 @@ aktualisiert: 2026-11-05
 - Die am häufigsten verwendeten prozentualen internen Retracements sind 38,2 Prozent, 50 Prozent, 61,8 Prozent und 78,6 Prozent.
 - Interne Retracements helfen, das Kursziel einer Korrektur zu bestimmen.
 - Die meisten Korrekturen enden an oder sehr nahe bei einem der vier zentralen internen Retracements.
+- Korrekturen, besonders wenn sie selbst vierte Wellen sind, registrieren ihren maximalen Rücklauf tendenziell in der Spanne der vorherigen vierten Welle eines kleineren Grades, am häufigsten nahe deren Ende.
+- Ist die erste Welle einer Folge erweitert, ist die typische Grenze der Korrektur nach der fünften Welle das Tief der zweiten Welle kleineren Grades. Der DJIA-Rückgang bis März 1978 endete genau am Tief der zweiten Welle vom März 1975 nach einer erweiterten ersten Welle ab Dezember 1974.
+- Flats oder Triangles, besonders nach Extensionen, verfehlen gelegentlich knapp das Gebiet der vierten Welle. Zigzags schneiden gelegentlich tief bis in das Gebiet der zweiten Welle kleineren Grades, fast ausschließlich wenn sie selbst zweite Wellen sind. So entstehen manchmal Doppeltiefs.
+- Ist die fünfte Welle eines Anstiegs eine Extension, findet die folgende Korrektur Unterstützung am Tief von Welle zwei der Extension und ist scharf. Manchmal endet sie dort. Das gilt nicht gesondert für Extensionen einer fünften innerhalb einer fünften Extension.
+- Das Tief der zweiten Welle einer Extension liegt gewöhnlich im oder nahe dem Preisgebiet der unmittelbar vorangehenden vierten Welle eines größeren Grades. Fünfte-Wellen-Extensionen werden typischerweise schnell zurückgelaufen. A-Wellen sind an diesem Tief mit bemerkenswerter Genauigkeit umgekehrt.
+- 1962 fiel Welle [4] nur knapp über das Hoch von 1956 der fünfwelligen Primary-Folge von 1949 bis 1959, statt in die Zone der Welle (4) innerhalb von Welle [3]. Die starke Dritte-Wellen-Extension, die flache A-Welle und die starke B-Welle trugen die mäßige Netto-Tiefe. Deshalb ist die Leitlinie keine Regel.
+- Der Bärenmarkt 1929 bis 1932, ein Contracting Triangle als Welle (IV), fand seine Tiefs im Gebiet der vorherigen vierten Cycle-Welle, eines Expanding Triangle. Der Zigzag der Cycle-Welle II von 1937 bis 1942 endete im Gebiet der Primary-Welle [4] von 1932 bis 1937. Das Tief 1974, Ende der Cycle-Welle IV, lag im Gebiet der Primary-Welle [4].
+- Wellenfolgen kleinen Grades über zwanzig Jahre stützen, dass die übliche Grenze eines Bärenmarktes das Reisegebiet der vorangehenden vierten Welle eines kleineren Grades ist, besonders wenn der Bärenmarkt selbst eine vierte Welle ist.
+- Zweite Wellen laufen oft so viel von Welle eins zurück, dass der bis dahin erreichte Fortschritt weitgehend aufgezehrt ist. Besonders Call-Prämien fallen in der Angst der zweiten Wellen stark.
+- Elliott legt nahe, dass vierte Wellen gewöhnlich über der vorherigen vierten Welle kleineren Grades bleiben. Im Beispiel von 1976 war 950,57 vom 17. Februar dennoch gebrochen. Prechter fand die Regel nicht unumstößlich.
+- 914 markiert ein 0,618-Retracement des Rückgangs 1976 bis 1978 und wäre damit ein vernünftiges Ziel.
+- Jede Strecke lässt sich so teilen, dass das Verhältnis des kleineren Teils zum größeren dem Verhältnis des größeren Teils zum Ganzen entspricht. Dieses Verhältnis ist immer 0,618 und heißt Goldener Schnitt.
+- Aus 1 − 0,618 = 0,382 und aus 0,618 × 0,618 = 0,382 folgt das Verhältnis 0,382.
+- Der statistische Durchschnitt der Teilung des menschlichen Körpers am Nabel liegt bei ungefähr 0,618, getrennt für Männer und getrennt für Frauen.
+- Die Seiten eines Goldenen Rechtecks stehen im Verhältnis 1,618 zu 1.
+- Gelegentlich retracet eine Korrektur einen Fibonacci-Prozentsatz der vorangehenden Welle.
+- Scharfe Korrekturen retracen häufiger 61,8 Prozent oder 50 Prozent der vorigen Welle, besonders als Welle 2 eines Impulses, als Welle B eines größeren Zigzags oder als Welle X in einem mehrfachen Zigzag.
+- Seitwärtskorrekturen retracen häufiger 38,2 Prozent der vorigen Impulswelle, besonders als Welle 4.
+- Die gezeigten Retracement-Verhältnisse sind nur Tendenzen. Analysten gewichten sie oft zu stark, weil sie leicht zu messen sind; präziser und verlässlicher sind Beziehungen zwischen alternierenden Wellen oder Längen in derselben Richtung.
+- Nach einer Bullenphase wäre die einfache Erwartung eine Korrektur von drei Fünfteln des vorigen Anstiegs in Zeit und Amplitude. Solche Einfachheit ist selten; die Tendenz zu Beziehungen des Goldenen Schnitts bleibt vorhanden und gibt jeder Welle den richtigen Look.
+- Das Ziel eines Retracements nach einer fünften Welle ist oft doppelt angezeigt, durch das Ende der vorangehenden vierten Welle und durch den 0,382-Retracement-Punkt.
+- Rhea fand 1936 an neun Bullen- und neun Bärenmärkten von 1896 bis 1932, dass von 13.115 Kalendertagen 8.143 auf Bullenmärkte und 4.972 auf Bärenmärkte entfielen. Bärenmärkte liefen damit 61,1 Prozent der für Bullenperioden nötigen Zeit.
+- In Rheas Beispiel lief ein Bullenmarkt von 29,64 auf 76,04, Netto 46,40 Punkte, in vier primären Swings von 14,44, 17,33, 18,97 und 24,48 Punkten, Summe 75,22. 75,22 geteilt durch 46,40 ergibt 1,621, und die sekundären Reaktionen retraceten 62,1 Prozent des Nettoanstiegs.
+- Der Anstieg von Dezember 1974 bis Juli 1975 lief knapp über 61,8 Prozent des Bärenrutsches 1973–74. Der Rückgang 1976–78 lief exakt 61,8 Prozent des Anstiegs von Dezember 1974 bis September 1976.
+- Frost setzte das Bärentief der laufenden Cycle-Korrektur bei dem Niveau an, das um das 0,618-Fache der Strecke des Rückgangs 1966–67 unter dem Tief von 1967 liegt, also 572. Das Stundentief im Dezember 1974 lag bei 572,20.
+- Die Korrektur 1977–78 ist in Dow-Punkten exakt das 0,618-Fache des gesamten Bullenanstiegs 1974–1976, wenn 1022 − (1022−572) × 0,618 = 744 gerechnet wird, oder mit dem orthodoxen Hoch 1005 − (1005−572) × 0,618 = 737. Das Tief am 1. März 1978 um 11:00 Uhr lag bei 740,30.
+- Welle I von 1932 bis 1937 retracet 0,618 des Marktrückgangs von den Hochs 1928 und 1930.
+- Welle B retracete Welle A des Rückgangs 1929–1932 ungefähr zu 50 Prozent.
+- Welle [4] korrigiert nahe an das Hoch der vorangehenden vierten Welle um einen Grad kleiner und hält deutlich über dem Hoch von Welle [1]. Welle IV endet im Bereich von Welle [4] und hält deutlich über dem Hoch von Welle I.
+- Der A-B-C-Rückgang steht am 17. April 1978 im Zeitverhältnis 0,618: 1931 Marktstunden gegenüber 3124 Marktstunden im Anstieg der Wellen (1), (2) und (3). Das fiel nicht auf das Tief, sondern auf den Tag, an dem der psychologische Druck des Bären wich.
+- Welle B einer A-B-C-Korrektur kann knapp unter dem 0,618-Fachen der Länge von Welle A bleiben.
 
 ## Funktionsweise
 

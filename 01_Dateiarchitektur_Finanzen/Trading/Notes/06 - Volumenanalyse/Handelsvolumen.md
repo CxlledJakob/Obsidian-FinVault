@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Handelsvolumen
@@ -117,6 +117,19 @@ aktualisiert: 2026-11-05
 - Die tägliche Zahl der Transaktionen und der zeitliche Abstand zwischen den Trades stehen bei IBM im Dezember 1999 in einem inversen Verhältnis.
 - Ein Kennzeichen des Blasenendes ist der Zusammenbruch der Umsätze, das Zeichen verlorenen Glaubens an die Aktienkultur. Die laufenden Umsätze bleiben auf massiven, rekordhohen Niveaus.
 - Der verwendete Umsatz ist das gemeldete Volumen relativ zur durchschnittlichen Zahl gelisteter Aktien, danach trendbereinigt, um die zunehmende Gewohnheit herauszunehmen, dass Händler miteinander handeln. Selbst nach dieser Bereinigung bleiben die Umsätze auf Rekord.
+- Elliott benutzte das Volumen, um Wellenzählungen zu prüfen und Extensionen zu projizieren. In einem Bullenmarkt neigt es dazu, sich mit der Geschwindigkeit der Kursänderung auszudehnen und zusammenzuziehen.
+- Spät in einer Korrekturphase zeigt fallendes Volumen oft nachlassenden Verkaufsdruck. Ein Volumentief fällt oft mit einem Wendepunkt zusammen.
+- In normalen fünften Wellen unterhalb des Primary-Grades ist das Volumen tendenziell geringer als in den dritten Wellen.
+- Ist das Volumen einer steigenden fünften Welle unter Primary gleich dem der dritten oder größer, ist eine Extension der fünften in Kraft. Das warnt vor den seltenen Fällen, in denen dritte und fünfte Welle beide erweitert sind, und ist oft schon zu erwarten, wenn die erste und die dritte etwa gleich lang sind.
+- Ab Primary-Grad und darüber ist das Volumen in einer steigenden fünften Welle tendenziell höher, nur wegen des langfristigen Wachstums der Teilnehmerzahl. Am Endpunkt eines Bullenmarktes oberhalb Primary läuft es tendenziell auf einem Allzeithoch.
+- An Throw-over-Punkten im Gipfel fünfter Wellen springt das Volumen oft kurz an, an einer Kanallinie oder am Ende eines Diagonal Triangle. Beides kann zugleich eintreten, wenn eine diagonale fünfte genau an der oberen Parallele des größeren Kanals endet.
+- Nähert sich die fünfte ihrer oberen Trendlinie bei nachlassendem Volumen, trifft sie die Linie oder bleibt davor. Hohes Volumen zeigt einen möglichen Throw-over. Der Bruch kann in einem letzten Volumenschub erfolgen.
+- Unterhalb des Primary-Grades nimmt das Volumen durch aufeinanderfolgende Impulswellen gewöhnlich nur zu, wenn die fünfte Welle sich erweitert. Ab Cycle-Grad oder größer ist die Zunahme durch die Impulswellen hindurch gewöhnlich.
+- Etwa die Hälfte der ersten Wellen zeigt oft eine leichte Zunahme von Volumen und Breite. Zweite Wellen erzeugen bei niedrigem Volumen und niedriger Volatilität häufig Dow-Theory-Kaufstellen, weil der Verkaufsdruck austrocknet.
+- Dritte Wellen erzeugen gewöhnlich das größte Volumen und die größte Preisbewegung. Die dritte einer dritten ist der Punkt der Volumenausweitung und der davonlaufenden Bewegung.
+- B-Wellen vom Intermediate-Grad und darunter zeigen gewöhnlich abnehmendes Volumen. B-Wellen vom Primary-Grad und darüber können schwereres Volumen zeigen als der vorangehende Bullenmarkt.
+- D-Wellen in allen Triangles außer Expanding Triangles gehen oft mit erhöhtem Volumen einher.
+- Gute Breite ist im Allgemeinen eine Eigenschaft von Impulswellen, nicht von Korrekturen.
 
 ## Funktionsweise
 

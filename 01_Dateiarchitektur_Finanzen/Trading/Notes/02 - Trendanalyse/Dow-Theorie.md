@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Dow-Theorie
@@ -52,6 +52,25 @@ aktualisiert: 2026-11-05
 - Hamilton hielt sekundäre Reaktionen gewöhnlich für ein Retracement von 40 bis 60 % der vorangegangenen Primärbewegung.
 - Rheas Prüfung: Sekundärbewegungen in Bärenmärkten holten im Schnitt 55,8 % des vorangegangenen Primärrückgangs zurück; 72,5 % lagen zwischen einem Drittel und zwei Dritteln; alle Rallys holten im Schnitt 49,5 % der letzten Primärbewegung zurück.
 - Hamilton: Sekundäre Rallys im Bärenmarkt sind plötzlich und schnell. Rhea: Bullenmärkte beginnen nicht mit gewaltsamen Rallys.
+- Nach Charles H. Dow ist der Primärtrend die breite, alles umfassende Flut, unterbrochen von Wellen, also sekundären Reaktionen und Rallys.
+- Bewegungen kleinerer Größe sind die Kräuselungen auf den Wellen.
+- Die Kräuselungen sind im Allgemeinen unwichtig, außer es bildet sich eine Line: eine seitliche Struktur von mindestens drei Wochen innerhalb einer Preisspanne von fünf Prozent.
+- Die Hauptwerkzeuge sind der Transportation Average, früher der Rail Average, und der Industrial Average.
+- William Peter Hamilton, Robert Rhea, Richard Russell und E. George Schaefer rundeten die Theorie ab und änderten ihre Grundzüge nie.
+- Weil beide Durchschnitte Teil desselben Marktes sind, muss die Gezeitenbewegung des einen mit dem anderen im Gleichklang laufen, damit sie authentisch ist.
+- Ein neues Extrem im etablierten Trend, das nur ein Durchschnitt macht, ist ein Hoch oder Tief ohne Bestätigung durch den anderen.
+- In vorstoßenden Impulswellen soll der Markt gesund sein, mit Breite und den anderen Durchschnitten als Bestätigung.
+- Laufen korrektive und abschließende Wellen, sind Divergenzen oder fehlende Bestätigungen wahrscheinlich.
+- Die drei psychologischen Phasen eines Marktanstiegs, die Dows Anhänger beschreiben, ähneln den Persönlichkeiten der Elliott-Wellen 1, 3 und 5.
+- Das Wellenprinzip bestätigt vieles von der Dow-Theorie.
+- Die Dow-Theorie bestätigt das Wellenprinzip nicht.
+- Elliotts Wellenkonzept hat eine mathematische Basis.
+- Zur Deutung braucht das Wellenprinzip nur einen Marktdurchschnitt.
+- Das Wellenprinzip entfaltet sich nach einer festen Struktur.
+- Beide Ansätze beruhen auf empirischer Beobachtung und ergänzen sich in Theorie und Praxis.
+- Hat der Industrial Average vier Wellen eines primären Schwungs und einen Teil einer fünften abgeschlossen, während der Transportation Average in Welle B einer Zigzag-Korrektur rallyt, ist eine fehlende Bestätigung unvermeidlich.
+- Eine fehlende Bestätigung nach der Dow-Theorie gibt Anlass, den Elliott-Count darauf zu prüfen, ob eine Umkehr das erwartete Ereignis ist.
+- Die Dow-Theorie ist der Vorläufer des Wellenprinzips und hat neben ihrer historischen Bedeutung eine über die Jahre beständige Leistungsbilanz.
 
 ## Funktionsweise
 
@@ -77,6 +96,7 @@ aktualisiert: 2026-11-05
 
 - Aus dieser Arbeit entstanden S&P 500, Dow Jones, Nasdaq 100 und weitere Indizes, dazu der VIX, Sektorindizes, der Dollar Index und der CRB. In manchen Märkten sind Indizes heute attraktiver zu handeln als die zugrunde liegenden Werte.
 - Zu Dows Zeit dauerte ein kleiner Trend 2 bis 3 Tage, ein sekundärer 2 bis 3 Wochen und ein primärer 2 bis 3 Monate. Für Intraday-Charts sind 2 bis 3 Stunden, 2 bis 3 Tage und 2 bis 3 Wochen die näheren Größen.
+- Im Mai 1977 stieg der Transportation Average auf neue Hochs, und der vorangehende Fünf-Wellen-Rückgang der Industrials im Januar und Februar zeigte, dass jede Rally dieses Index eine fehlende Bestätigung erzeugen würde.
 
 ## Unterschiedliche Quellenpositionen
 

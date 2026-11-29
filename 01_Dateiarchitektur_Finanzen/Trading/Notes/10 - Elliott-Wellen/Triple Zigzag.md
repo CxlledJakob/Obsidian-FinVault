@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/10 - Elliott-Wellen/10 - Elliott-Wellen|10 - Elliott-Wellen]]"
 weitere_hauptthemen: []
 unterthema: "Korrekturstruktur"
@@ -10,19 +10,25 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Triple Zigzag
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Ein Triple Zigzag ist die Kombination dreier Zigzags, beschriftet W, Y und Z, jeweils getrennt durch eine Korrekturwelle X.
 
 ## Kernaussagen
 
+- Zigzags treten gelegentlich zweimal und höchstens dreimal nacheinander auf, besonders wenn das erste ein normales Ziel verfehlt. Jedes ist durch ein Three getrennt.
+- Die Bildung entspricht der Extension einer Impulswelle, ist aber seltener.
+- Die drei Zigzags heißen W, Y und Z, jedes getrennt durch eine Korrekturwelle X. Das Muster ist W-X-Y-X-Z. Z ist die dritte Komponente einer dreifachen Korrektur.
+- Jede X ist reaktiv und immer korrektiv, typischerweise selbst ein Zigzag. Die Unterwellen A, B und C sind zwei Grade kleiner als die ganze Korrektur.
+- Triple Zigzags sind nicht horizontal. Das erste Zigzag reicht selten als Preiskorrektur; die Verdreifachung ist typischerweise nötig, um einen ausreichenden Preisrücklauf zu schaffen.
+- Scharfe Korrekturen sind fast immer Zigzags und schließen die dreifache Form ein.
+- Welle Z in Triple Zigzags läuft als Aktionswelle im Korrekturmodus.
 
 ## Funktionsweise
 

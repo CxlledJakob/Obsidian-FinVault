@@ -62,6 +62,31 @@ aktualisiert: 2026-11-29
 - Ein großer Teil der Outperformance von GEM entsteht in Bärenmärkten, nicht in Bullenmärkten.
 - Relatives Momentum fügt Wert hinzu, wenn absolutes Momentum ruht, so von 1986 bis 2000, von 2003 bis 2007 und von 2011 bis 2013.
 - Anfang der 1980er Jahre war GEM schwächer als der ACWI, weil Kurzfristzinsen von 20 Prozent Treasury Bills vorübergehend attraktiver machten als Aktien.
+- Auf jedem Grad der Aktienmarktaktivität unterteilt sich ein Bullenmarkt in fünf Wellen und ein Bärenmarkt in drei Wellen; diese 5-3-Beziehung ist die mathematische Grundlage des Elliott-Wellen-Prinzips.
+- Ein Bull Swing ist in der einfachsten Form ein gerader Anstieg. Ein Bear Swing ist eine gerade Linie abwärts, ein kompletter Zyklus besteht aus zwei Linien, und im nächsten Komplexitätsgrad lauten die Zahlen 3, 5 und 8; die Folge lässt sich bis unendlich fortsetzen.
+- Das idealisierte Elliott-Konzept des Marktfortschritts ist eine Basis, um die Goldene Spirale zu konstruieren. Die Spitze jeder folgenden Welle höheren Grades ist der Berührungspunkt der logarithmischen Expansion.
+- Der zum Text laufende Bullenmarkt ist die fünfte Welle ab 1932 der fünften Welle ab 1789 innerhalb einer extended dritten Welle seit dem dunklen Zeitalter.
+- Supercycle-Welle (V) läuft seit 1932. Welle I von 1932 bis 1937 ist eine klare Fünf, retracet 0,618 des Rückgangs von den Hochs 1928 und 1930, und ihre extended Fifth Wave legt das 1,618-Fache der Distanz der ersten bis dritten Wellen zurück.
+- Welle III von 1942 bis 1965(6) ist eine Extension, in der der Dow in 24 Jahren nahezu 1000 Prozent stieg. Welle [3] ist die längste Primary-Welle und selbst eine Extension. Die nicht-extended Subwellen [1] und [5] hängen in Prozent über das Fibonacci-Verhältnis zusammen: 129 Prozent und 80 Prozent, wobei 80 = 129 × 0,618.
+- Welle V ab 1974 entfaltet sich noch. Wahrscheinlich sind zwei Primary-Wellen abgeschlossen, und der Markt zeichnet die dritte Primary, die einen Ausbruch zu neuen Allzeithochs begleiten sollte.
+- Der Grand Supercycle ab 1789 hat den Look von drei Wellen in Trendrichtung und zwei dagegen, mit extended dritter Welle in der dynamischsten Periode der US-Geschichte.
+- Um zu gewinnen, muss man die Richtung des Primärtrends kennen und mit ihm investieren, nicht gegen ihn, in Aktien, die historisch mit dem Gesamtmarkt gelaufen sind. Der Markt ist gewöhnlich ein Bulle oder ein Bär, selten eine Kuh.
+- Im Durchschnitt bewegen sich 75 Prozent aller Aktien mit dem Markt nach oben und 90 Prozent mit dem Markt nach unten. Einzelbewegungen sind gewöhnlich erratischer als die der Durchschnitte.
+- Emerging-Growth-Aktien bilden die klarsten individuellen Elliott-Muster, weil starke Investorenemotion ihren Verlauf begleitet. Geschlossene Fonds und Aktien großer zyklischer Konzerne folgen den Durchschnitten enger als die meisten anderen Aktien.
+- U.S. Steel, Dow Chemical und Medusa zeigen Fünf-Wellen-Anstiege von ihren großen Bärenmarkttiefs.
+- In Rohstoffen überlappen primäre Bullen- und Bärenmärkte sich zeitweise. Ein vollständiger Fünf-Wellen-Bullenmarkt schafft manchmal kein neues Allzeithoch, wie der Sojabohnen-Chart zeigt.
+- Rohstoff-Bullenmärkte entwickeln Extensionen am häufigsten in fünften Wellen innerhalb von Primary- oder Cycle-Grad, angetrieben von Furcht vor Inflation, Dürre oder Krieg, während fünfte Wellen im Aktienmarkt von Hoffnung getrieben werden. Rohstoffhochs sehen oft aus wie Aktientiefs.
+- Diese Rohstoff-Extensionen erscheinen oft nach einem Dreieck in der vierten Welle. Post-Triangle-Thrusts im Aktienmarkt sind oft schnell und kurz; Dreiecke in Rohstoff-Bullenmärkten großen Grades gehen oft extended Blowoffs voraus.
+- Hat der etwa 200-jährige Grand Supercycle seinen Lauf fast vollendet, korrigieren ihn drei Supercycle-Wellen, zwei abwärts und eine aufwärts, über das nächste eine oder zwei Jahrhunderte. Das Ende von Supercycle (V) sollte eine Ära wirtschaftlicher und sozialer Stagnation oder eines Rückschlags in bedeutenden Teilen der Welt einleiten.
+- Das Wellenprinzip ist ein Gesetz der Wahrscheinlichkeit und des relativen Grades, kein Vorhersager exakter Bedingungen. Technik kann die Schwere dessen mildern, was sich sozial entwickeln könnte.
+- Im März 1997 sprechen die Belege dafür, dass der Dow Jones Industrial Average und die breiten Marktindizes das Ende ihres Anstiegs registrieren.
+- Wegen des großen Grades dieses Anstiegs endet mit ihm ein soziologisches Zeitalter.
+- Welle [5] hat das ursprüngliche Ziel von 3664 bis 3885 um über 3000 Punkte überschritten.
+- Dabei hat sie ihre langfristigen Trendlinien in einem Throw-over getroffen und übertroffen.
+- Welle V hat die obere Linie des parallelen Trendkanals erreicht, der achtzehn Jahre zuvor gezeichnet wurde.
+- Die Formation folgt von Anfang bis Ende allen Regeln und Leitlinien.
+- Dieser Punkt gilt als historischer Top-Tick der US-Aktien in der weltweiten Great Asset Mania des späten zwanzigsten Jahrhunderts, auch wenn der Markt die Linie kurzfristig noch einmal berührt.
+- Das erste Stück des Wegs, der Anstieg, erfüllte die nüchternen Erwartungen der Autoren und lag zugleich über den kühnsten Reichtumsvorstellungen der meisten Beobachter.
 
 ## Funktionsweise
 

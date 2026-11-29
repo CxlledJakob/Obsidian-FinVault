@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Sekundärtrend
@@ -29,6 +29,9 @@ aktualisiert: 2026-11-05
 - Jede der drei Bärenphasen scheint von einer sekundären Reaktion geteilt, die oft fälschlich für den Beginn eines Bullenmarkts gehalten wird.
 - Hamilton: Sekundäre Rallys im Bärenmarkt sind plötzlich und schnell, und sekundäre Reaktionen holen gewöhnlich 40 bis 60 % der vorangegangenen Primärbewegung zurück.
 - Rhea maß für alle Sekundärbewegungen in Bärenmärkten ein mittleres Retracement von 55,8 % des vorangegangenen Primärrückgangs; 72,5 % rallyten zwischen einem Drittel und zwei Dritteln.
+- Sekundäre Reaktionen und Rallys sind die Wellen, die den Primärtrend unterbrechen.
+- Bewegungen kleinerer Größe sind die Kräuselungen auf diesen Wellen.
+- Die Kräuselungen sind im Allgemeinen unwichtig, außer es bildet sich eine Line: seitlich, mindestens drei Wochen lang, innerhalb einer Preisspanne von fünf Prozent.
 
 ## Funktionsweise
 

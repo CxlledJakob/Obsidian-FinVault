@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Konjunkturzyklus
@@ -56,6 +56,18 @@ aktualisiert: 2026-11-05
 - Aus dem Zyklus allein folgt kein automatisches Übergewichten von Aktien gegenüber Anleihen. Innerhalb des Aktienmarkts erklären ISM und MCI je über 20 Prozent der relativen Einjahresrendite von US-Grundstoff gegen US-Versorger.
 - Für Japan nach der Blase wird beschrieben, dass der Markt aufhört, anleihengetrieben zu sein, und gewingetrieben wird; viele Rallys fielen mit Aufschwüngen zusammen. Gleichlaufende Indikatoren taugen wenig, weil die Regressionen die Renditen verzögern.
 - Wer US-Aktien wegen eines zyklischen Aufschwungs kauft, hat in der untersuchten Stichprobe keine Grundlage.
+- Benner beobachtete, dass Geschäftshochs einem wiederholten Muster von 8, 9 und 10 Jahren folgen.
+- Für die Tiefs unterscheiden sich zwei Folgen, und Rezessionen und Depressionen wechseln sich ab. Die Panikjahre 1819, 1837, 1857 und 1873 folgen 16-18-20. Benner legte auf die weniger schweren schlechten Zeiten 20-18-16; weniger schwere Aktienmarkttiefs scheinen aber dasselbe 16-18-20 zu folgen wie die großen Paniktiefs.
+- Die Serie 8-9-10 erzeugt Fibonacci-Zahlen bis 377, mit höchstens einem Punkt Differenz: 8 gegen 8, 35 gegen 34, 54 gegen 55, 89 gegen 89, 143 gegen 144, 233 gegen 233 und 378 gegen 377.
+- Benners Prognosen in Business Prophecies of the Future Ups and Downs in Prices von 1875 stützen sich vor allem auf Zyklen der Roheisenpreise und die Wiederkehr finanzieller Paniken.
+- Auf Dow-Hochs ab 1902 im Rückblick, nicht als frühere Benner-Prognose, fallen 24. April 1902, 2. Januar 1910, 3. November 1919, 3. September 1929, 10. März 1937, 29. Mai 1946, 6. April 1956, 4. Februar 1965 und 11. Januar 1973, mit den Intervallen 8, 9, 10, 8, 9, 10, 8 und 9. Die Jahresspalte zum Hoch am 4. Februar 1965 ist mit 1964 bezeichnet.
+- Dieselbe Zykluskonfiguration wie zur Zeit des Textes gab es zuletzt in den 1920ern, parallel zum letzten Auftreten einer fünften Elliott-Welle vom Cycle-Grad. Es sind feste Zyklen, nicht Elliott, und ob sie künftige Hochs immer treffen, bleibt offen.
+- Brown und Hopkins: über ein Jahrhundert oder länger gehorchen die Preise einem allmächtigen Gesetz, dann gilt ein neues. Ein Krieg, der den Trend in einer Ordnung auf neue Höhen geworfen hätte, lenkt ihn in einer anderen nicht ab. Dieses Gesetz ist für die Autoren die Beziehung des Goldenen Schnitts.
+- Die Commercial Revolution 950–1350 ist die erste neue Sub-Millennium-Welle nach dem Millennium-Bärenmarkt. 1350–1520 ist Welle zwei. Die erste Grand-Supercycle-Welle fällt mit der Capitalist Revolution 1520–1640 zusammen, der Hochpunkt der Preise um 1650 ist Grand-Supercycle-Welle zwei. Die dritte beginnt bei Rohstoffen um 1760 und fällt mit der Industrial Revolution 1750–1850 zusammen.
+- Rohstoffpreistrends gehen ähnlichen Aktienpreistrends nach Gertrude Shirk im Allgemeinen um etwa ein Jahrzehnt voraus. Deshalb passen der Rohstoffbeginn um 1760 und der Aktienmarktbeginn um 1789 zusammen.
+- Der Index von Brown und Hopkins, von Warsh erweitert, beruht auf einem Warenkorb menschlicher Bedürfnisse von 950 bis 1954. An Industrieaktien ab 1789 gespleißt, zeigt er ein Fünf-Wellen-Muster.
+- Hat die etwa 200-jährige Grand-Supercycle-Welle ihren Lauf fast vollendet, können drei Supercycle-Wellen, zwei abwärts und eine aufwärts, über ein oder zwei Jahrhunderte eine Phase geringen Wachstums bilden. Das Wellenprinzip legt die Wahrscheinlichkeit und den relativen Grad nahe, nicht exakte Bedingungen.
+- Der menschliche Fortschritt bewegt sich in Stößen, nicht im glatten Uhrwerk Newtons, und diese Stöße treten auf allen Graden auf. Sie sind selbst Teil des Uhrwerks, gebunden an wiederholte Form und nicht an eine zeitliche Periodizität.
 
 ## Funktionsweise
 

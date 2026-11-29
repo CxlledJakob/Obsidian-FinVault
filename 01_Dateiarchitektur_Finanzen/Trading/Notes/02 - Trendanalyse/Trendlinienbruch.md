@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Trendlinienbruch
@@ -25,6 +25,12 @@ aktualisiert: 2026-10-30
 - Trendlinien können den Trend auf historischen Daten zeigen, alarmieren aber nicht zuverlässig auf die Anfangsstadien eines neuen Trends oder darauf, ob ein Trend in der Endphase ist.
 - Eine Trendlinie kann ein nützlicher Teil eines umfassenden Tradingplans sein, taugt aber allein nicht, die wahrscheinliche Trendrichtung einer künftigen Periode zu erkennen.
 - Trendlinie, Kanallinien, gleitender Durchschnitt oder anderer Indikator beruhen auf historischen Preisdaten, stellen nur Geschehenes oder die Lage zur Rückschau dar, haben für sich wenig Vorhersagewert und sind nachlaufend, nie führend.
+- Ein kurzer Bruch der langfristigen Trendlinie ist ein gelegentliches Merkmal vierter Wellen.
+- Ein Bruch der Dreiecksgrenzen in Welle E ist ein normales Vorkommen.
+- In einem Diagonal Triangle endet Welle (5) unter der unteren Begrenzungslinie.
+- Nahe dem Ende eines Contracting Triangle ist ein Fehlausbruch typisch; im Weizenchart führt ihn Welle 2 von C aus, Welle e dagegen nicht.
+- Ein Throw-over liegt vor, wenn Welle [5] ihre langfristigen Trendlinien trifft und darüber hinausgeht.
+- Das Erreichen der oberen Linie des parallelen Trendkanals markiert die Kulmination der Welle V, und ein nochmaliges Berühren der Linie ändert diese Lesart nicht.
 
 ## Funktionsweise
 
@@ -45,6 +51,7 @@ aktualisiert: 2026-10-30
 
 ## Beispiele
 
+- Am Ende des Double Three brach der Kurs die untere Grenze des Trendkanals ab 1942 kurz, ähnlich 1949, bevor ein langer Bullenmarkt startete.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Fibonacci-Projektion
@@ -46,6 +46,69 @@ aktualisiert: 2026-10-30
 - In diesem Buch werden die End-of-Wave-Ziele für eine einfache ABC und einen Fünf-Wellen-Trend gelehrt.
 - Die Dynamic Ratios der Dynamic Time and Price Strategies umfassen .382, .50, .618, .786, 1.00, 1.272, 1.618 und 2.618.
 - Für die Zeitanalyse und für die Kursanalyse werden unterschiedliche Ratios verwendet, und die Ratios werden je nach Trend oder Korrektur auf eigene Weise angewendet.
+- Zwei der Motivwellen einer Fünf-Wellen-Folge tendieren zu Gleichheit in Zeit und Ausmaß. Das gilt im Allgemeinen für die beiden nicht erweiterten Wellen, wenn eine Welle eine Extension ist, und besonders, wenn die dritte die Extension ist.
+- Fehlt die vollkommene Gleichheit, ist ein Vielfaches von 0,618 die nächstwahrscheinliche Beziehung.
+- Bei Wellen größer als Intermediate müssen die Preisbeziehungen gewöhnlich in Prozent stehen. Beim Intermediate-Grad oder darunter lässt sich die Gleichheit gewöhnlich in Punkten ausdrücken, weil die prozentualen Längen dann nahezu gleich sind.
+- Im erweiterten Cycle-Anstieg von 1942 bis 1966 legte Primary-Welle [1] 120 Punkte, ein Gewinn von 129 Prozent, in 49 Monaten zurück, Primary-Welle [5] 438 Punkte, ein Gewinn von 80 Prozent, in 40 Monaten. 80 Prozent ist das 0,618-Fache des Gewinns von 129 Prozent. Die dritte Primary-Welle gewann 324 Prozent in 126 Monaten.
+- In der Jahresschluss-Rally 1976 legte Welle 1 35,24 Punkte in 47 Marktstunden zurück und Welle 5 34,40 Punkte in 47 Marktstunden. Die Gleichheitsleitlinie ist oft extrem genau.
+- Ist die fünfte Welle eines Anstiegs eine Extension, findet die folgende scharfe Korrektur Unterstützung am Tief von Welle zwei dieser Extension. Das Ziel ist im Voraus bekannt. Die Leitlinie gilt nicht gesondert für eine fünfte Extension innerhalb einer fünften Extension.
+- Innerhalb dritter Wellen tendieren die erste und die fünfte Unterwelle zu Gleichheit in Zeit und Ausmaß. Die erste Welle von Oktober bis Dezember 1975 war eine Bewegung von 10 Prozent in zwei Monaten; die fünfte sollte danach etwa 100 Punkte, Ziel 1020 bis 1030, zurücklegen und im Januar 1977 gipfeln.
+- Die Abwärtsprojektion eines Expanding Triangle multiplizierte die erste wichtige Strecke von 55,51 Punkten mit 1,618 zu 89,82 Punkten und zog sie vom orthodoxen Hoch 1011,96 ab. Das Ziel 922 lag neben dem stündlichen Tief 920,62.
+- Nach einem reverse symmetrical Triangle nähert sich die folgende Rally nur der Breite des breitesten Teils. Im Beispiel waren das 1020 bis 1030 gegen ein Trendlinienziel von 1090 bis 1100.
+- Ein Ziel im Voraus gibt einen Hintergrund, an dem der wirkliche Pfad überwacht wird. Weicht der Markt davon ab, wird die Deutung gewechselt.
+- Nach den ersten Zahlen der Fibonacci-Folge ist das Verhältnis einer Zahl zur nächsthöheren ungefähr 0,618 zu 1 und zur nächstniedrigeren ungefähr 1,618 zu 1. Je weiter die Folge läuft, desto näher kommt das Verhältnis an Phi, die irrationale Zahl 0,618034….
+- Zwischen jeder zweiten Zahl der Folge liegt das Verhältnis bei ungefähr 0,382; der Kehrwert ist 2,618.
+- Phi ist die einzige Zahl, die um 1 erhöht ihren Kehrwert ergibt: 0,618 + 1 = 1 ÷ 0,618.
+- 1,618 oder 0,618 heißt Goldener Schnitt oder Golden Mean.
+- Die verknüpften Eigenschaften der vier Hauptverhältnisse sind: 1,618 − 0,618 = 1; 1,618 × 0,618 = 1; 1 − 0,618 = 0,382; 0,618 × 0,618 = 0,382; 2,618 − 1,618 = 1; 2,618 × 0,382 = 1; 2,618 × 0,618 = 1,618; 1,618 × 1,618 = 2,618.
+- Die Summe zweier benachbarter Glieder bildet die nächste Zahl, also 1+1=2, 1+2=3, 2+3=5, 3+5=8 und so fort. Die Folge lautet 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144 und so weiter bis unendlich.
+- Elliott verwies in Nature's Law ausdrücklich auf die Fibonacci-Folge als mathematische Grundlage des Wellenprinzips. Der Aktienmarkt neigt zu einer Form, die sich mit der Form dieser Folge decken lässt.
+- Jede Welle verhält sich zur vorherigen Welle mit 0,618. In der Sequenz 1930–1942 decken die Swings ungefähr 260, 160, 100, 60 und 38 Dow-Punkte ab und ähneln den Verhältnissen 2,618, 1,618, 1,00, 0,618 und 0,382.
+- An jedem Punkt der Goldenen Spirale ist das Verhältnis der Bogenlänge zum Durchmesser 1,618. Durchmesser und Radius stehen zudem im Verhältnis 1,618 zu Durchmesser und Radius im Abstand von 90 Grad.
+- Im idealisierten Elliott-Konzept ist die Spitze jeder folgenden Welle höheren Grades der Berührungspunkt der logarithmischen Expansion, aus der sich die Goldene Spirale konstruieren lässt.
+- Neben 1 und 2 ergibt jede Fibonacci-Zahl mal vier, zu einer gewählten Fibonacci-Zahl addiert, wieder eine Fibonacci-Zahl, etwa 3×4+1=13, 5×4+1=21, 8×4+2=34, 13×4+3=55 und 21×4+5=89. Möglich ist das, weil das Verhältnis jeder zweiten Fibonacci-Zahl 4,236 ist und 0,236 zugleich der Kehrwert und der Abstand zu 4 ist.
+- Haben die Muster eine erkennbare Geometrie, kehren bestimmte Preis- und Zeitbeziehungen wahrscheinlich wieder. Die Erfahrung zeigt, dass sie es tun.
+- Die Ratio-Analyse beurteilt das proportionale Verhältnis einer Welle zur anderen in Zeit und Amplitude. Es gibt zwei Kategorien: Retracements und Multiples.
+- Die Amplitude praktisch jeder Welle, arithmetisch oder in Prozent gemessen, hängt mit der Amplitude einer benachbarten, alternierenden und/oder Komponentenwelle über eines der Verhältnisse zwischen Fibonacci-Zahlen zusammen. Fibonacci-Zeitverhältnisse sind weit seltener.
+- Ist Welle 3 extended, tendieren Welle 1 und Welle 5 zu Gleichheit oder einem Verhältnis von 0,618.
+- Alle drei Motive-Wellen tendieren zu Gleichheit, 1,618 oder 2,618; die Kehrwerte sind 0,618 und 0,382. Diese Impulsbeziehungen gelten gewöhnlich in Prozent und brauchen die Semilog-Skala; auf kleinen Graden liefern arithmetische und prozentuale Skala im Wesentlichen dasselbe.
+- Die Länge von Welle 5 ist manchmal über das Fibonacci-Verhältnis mit der Länge von Welle 1 bis Welle 3 verbunden. Beziehungen von 0,382 und 0,618 treten auf, wenn Welle 5 nicht extended ist.
+- Solange Welle 1 nicht extended ist, teilt Welle 4 die Preisspanne eines Impulses oft im Goldenen Schnitt: der spätere Teil ist 0,382 der Gesamtdistanz, wenn Welle 5 nicht extended ist, und 0,618, wenn sie extended ist.
+- Der Teilungspunkt in Welle 4 kann ihr Anfang, ihr Ende oder der extreme Gegentrendpunkt sein und liefert so zwei oder drei eng beieinanderliegende Ziele für das Ende von Welle 5.
+- Das Ziel eines Retracements nach einer fünften Welle ist oft doppelt angezeigt, durch das Ende der vorangehenden vierten Welle und durch den 0,382-Retracement-Punkt.
+- In den seltenen Fällen, in denen Welle 1 extended ist, unterteilt häufig Welle 2 den gesamten Impuls im Goldenen Schnitt.
+- In einem Zigzag ist Welle C gewöhnlich gleich lang wie Welle A, nicht selten das 1,618-Fache oder das 0,618-Fache; dieselbe Beziehung gilt für das zweite Zigzag gegenüber dem ersten im Double Zigzag.
+- In einer Expanded Flat ist Welle C oft das 1,618-Fache von Welle A, manchmal endet sie um das 0,618-Fache von A jenseits von A, und selten ist sie das 2,618-Fache; Welle B ist manchmal das 1,236- oder das 1,382-Fache von A.
+- Welle 4 überspannt häufig eine Brutto- oder Nettopreisspanne in Gleichheit oder einer Fibonacci-Beziehung zur entsprechenden Welle 2, gewöhnlich in Prozent.
+- Ein Niveau, das mehrere Fibonacci-Beziehungen zugleich erzeugt, hat eine größere Wende-Wahrscheinlichkeit, weil alle Trendgrade gleichzeitig wirken. Beispiel: das 0,618-Retracement von Primary [1] durch [2], darin das 1,618-Fache von Intermediate (a) für (c), darin das 1,00-Fache von Minor 1 für Minor 5.
+- Verhältnisse an orthodoxen Musterenden sind verlässlich; Verhältnisse an nicht-orthodoxen Preisextremen sind es im Allgemeinen nicht. Die Formanalyse hat Vorrang vor den Proportionsbeziehungen.
+- Trifft eine Umkehr auf einem vorausberechneten Niveau bei akzeptabler Zählung ein, ist der Punkt doppelt bedeutsam. Ignoriert der Markt das Niveau oder läuft mit einer Gap hindurch, ist das nächste berechnete Niveau zu erwarten. Werden Ziele verfehlt oder deutlich überschritten, ist die bevorzugte Zählung neu zu prüfen.
+- Das Verhältnis 1,618 zu 1 ist die einzige Preisbeziehung, bei der sich die kürzere Welle zur längeren verhält wie die längere zur gesamten von beiden Wellen zurückgelegten Distanz.
+- Das Fibonacci-Verhältnis entsteht in jeder additiven Folge, unabhängig von den zwei Startzahlen, etwa 17 und 352, und ist bis zum achten Glied offensichtlich nahe an Phi. Die konkreten Fibonacci-Zahlen spiegeln den idealen Wellenfortschritt; das Verhältnis ist das Grundgesetz.
+- Welle I von 1932 bis 1937 gewann 371,6 Prozent, Welle III von 1942 bis 1966 gewann 971,7 Prozent, das 2,618-Fache; sichtbar wird das auf der Semilog-Skala.
+- In einem Contracting, Ascending oder Descending Triangle sind mindestens zwei alternierende Wellen typischerweise durch 0,618 verbunden, also e = 0,618 c, c = 0,618 a oder d = 0,618 b; im Expanding Triangle ist das Vielfache 1,618, und in seltenen Fällen gilt das auch für benachbarte Wellen.
+- Die Ratio-Analyse bleibt Wahrscheinlichkeit, nicht Gewissheit. Die Form ist die Grundlage, die Ratio der Backup; Boltons Rat lautete: Keep it simple.
+- Es gibt keine sichere Methode, den Zeitfaktor allein zur Prognose zu nutzen. Fibonacci-Zeitspannen passen aber oft genau zu Wellenspannen und zeigen mögliche Wendezeiten an, besonders wenn sie mit Kurszielen und Wellenzählungen zusammenfallen. Elliott sagte, der Zeitfaktor passe sich oft dem Muster an.
+- Welle I von 1932 bis 1937 retracet 0,618 des Rückgangs von den Hochs 1928 und 1930. Darin legt die extended Fifth Wave das 1,618-Fache der Distanz der ersten bis dritten Wellen zurück.
+- Die Subwellen [1] und [5] der Extensionswelle III hängen in Prozent über das Fibonacci-Verhältnis zusammen: 129 Prozent und 80 Prozent, wobei 80 = 129 × 0,618, wie oft zwischen zwei nicht-extended Wellen.
+- Welle C des Rückgangs 1929–1932 endete bei 41,22, ein Fall von 253 Punkten oder etwa dem 1,382-Fachen der Länge von Welle A, bei einem Kursrückgang von 89 Prozent in drei Jahren.
+- Beim Kaffee von Mitte 1975 bis Mitte 1977 teilen die Länge des Anstiegs bis zum Hoch von Welle (3) und die Länge bis zum Hoch von Welle 3 den Bullenmarkt jeweils im Goldenen Schnitt, in gleichen Abständen. Beide Hochs lassen sich als Top von Welle [3] beschriften.
+- Die Dreieckslesart von Welle IV legt für Welle V einen Anstieg nahe, der ungefähr so lang ist wie der breiteste Teil des Dreiecks.
+- Elliott nannte unter anderem diese Zeitspannen: 1921–1929 acht Jahre, Juli 1921 bis November 1928 89 Monate, September 1929 bis Juli 1932 34 Monate, Juli 1932 bis Juli 1933 13 Monate, Juli 1933 bis Juli 1934 13 Monate, Juli 1934 bis März 1937 34 Monate, Juli 1932 bis März 1937 fünf Jahre oder 55 Monate, März 1937 bis März 1938 13 Monate, 1929–1942 13 Jahre.
+- Ab 1929 beziehungsweise 1928 ergibt 1929+3 das Bärentief 1932, +5 den Korrekturboden 1934, +8 das Bullenhoch 1937, +13 den Bärenboden 1942, 1928+21 den Bärenboden 1949, +34 den Crash-Boden 1962 und +55 das große Tief 1982, um ein Jahr daneben.
+- Ab 1965 beziehungsweise 1966 ergibt 1965+1 das nominale Hoch 1966, +2 das Reaktionstief 1967, +3 den Blowoff der Nebenwerte 1968, +5 das Crash-Tief 1970, 1966+8 den Bärenboden 1974, +13 das Tief der Zyklen von 9,2 und 4,5 Jahren 1979 und +21 Hoch, Tief und Crash 1987.
+- Am 17. April 1978 hätte der A-B-C-Rückgang 1931 Marktstunden verbraucht, das 0,618-Fache der 3124 Marktstunden der Wellen (1), (2) und (3). Das markierte nicht das Tief, sondern den Tag, an dem der psychologische Druck wich.
+- Die bei Rohstoffen übliche Fibonacci-Zielmethode misst das orthodoxe Top, indem der Anstieg bis zum Hoch der Welle 3 mit 0,618 multipliziert und zu diesem Hoch addiert wird.
+- Die Länge des Anstiegs bis zum Hoch der Welle 3, multipliziert mit 1,618, ergibt die Distanz vom Ende der Welle 3 bis zum Hoch der Welle 5.
+- Dieselbe Länge ist das 0,618-Fache der Welle 5, gemessen vom Hoch der Welle 3, vom Tief der Welle 4 oder von einem Punkt dazwischen.
+- Ein Punkt innerhalb der Welle 4 teilt den gesamten Anstieg im Goldenen Schnitt.
+- Die Länge bis zum Hoch der Welle (3) und die Länge bis zum Hoch der Welle 3 können den Bullenmarkt jeweils im Goldenen Schnitt teilen, in gleichwertigen Abständen.
+- Beide diese Hochs lassen sich als Top der Welle [3] beschriften und erfüllen damit die üblichen Leitlinien der Ratio-Analyse.
+- Das Tief einer Expanded-Flat-Korrektur wird geschätzt, indem die Länge der Welle A mit 1,618 multipliziert und vom orthodoxen Hoch abgezogen wird.
+- Welle B einer Zigzag-Korrektur kann knapp unter dem 0,618-Fachen der Länge von Welle A enden.
+- Die Beine eines Contracting Triangle können im Verhältnis der Goldenen Spirale stehen: c gleich 0,618 mal b, d gleich 0,618 mal a, e gleich 0,618 mal d.
+- Der Rückgang der Welle A kann ungefähr das 1,618-Fache der Länge von Welle a von B und der Länge von Welle C sein.
+- Ein Bullenmarkt ab August 1982 sollte das Fünffache seines Startpunkts erreichen, prozentual entsprechend 1932 bis 1937, mit Ziel 3873 bis 3885.
 
 ## Funktionsweise
 
@@ -134,6 +197,11 @@ aktualisiert: 2026-10-30
 - Bei den Sojabohnen lagen 61,8- und 78,6-Prozent-Innenretracements, 127- und 162-Prozent-Außenretracements und die 100-Prozent-APP von Welle A zwischen 7,60 und 7,30 Dollar; das wahrscheinlichste Ziel um 7,60 enthielt das 61,8-Prozent-Retracement und die 100-Prozent-APP.
 - Die ES-Widerstandszone enthielt drei kleinere 100-Prozent-APPs und das 127-Prozent-Ext-Ret von Welle B; der Kurs erreichte die 100-Prozent-APP etwa eine Stunde nach dem Einstieg.
 - Im USD/CAD lag die 100-Prozent-APP bei 1,0145; das kurzfristige Tief entstand erst an der 162-Prozent-APP.
+- Beim Gold ergibt der Anstieg von 90 $ bis zum Hoch der Welle [3] mal 0,618 den Betrag 55,62 $, addiert zum Hoch der Welle III bei 125 $ das Ziel 180,62 $; das Hoch der Welle V lag bei 179,50 $.
+- Bei 179,50 $ hatte sich der Goldpreis gegenüber 35 $ etwas mehr als verfünffacht, und fünf ist eine Fibonacci-Zahl.
+- Bei den Sojabohnen ergibt der Gewinn bis zum Hoch der Welle 3 von 3,20 $ mal 1,618 den Betrag 5,20 $, addiert zum Tief innerhalb der Welle 4 bei 5,70 $ das Mindestziel 10,90 $; das Hoch der Welle 5 blieb knapp darunter.
+- Beim Gold ergibt die Welle [A] von 51 $ mal 1,618 den Betrag 82 $, abgezogen vom orthodoxen Hoch 180 $ das Ziel 98 $; das Tief lag bei 103,50 $.
+- Die Länge bis zum Hoch der Welle 3, mal 1,618, trifft bei den Sojabohnen nahezu genau die Distanz vom Ende der Welle 3 bis zum Hoch der Welle 5.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Structural Fractal
@@ -31,6 +31,14 @@ aktualisiert: 2026-10-30
 - Dadurch können mehrere Schulter-Kopf-Schulter-Muster unterschiedlicher Skala gleichzeitig bestehen.
 - Chang und Osler unterwerfen jedes Instrument zehn Zigzag-Filtern mit einem Bereich von Schwellen, um Muster auf verschiedenen Skalen zu erkennen.
 - Abschlussregel und ähnliche Kriterien sind über die inneren Proportionen des Musters definiert, nicht über eine feste Zahl von Zeiteinheiten, und gelten damit unabhängig von Zeitrahmen oder Skala.
+- Die Muster des Aktienmarkts sind repetitiv und, in heutiger Terminologie, fraktal: dasselbe Grundmuster der Nebenwellen auf Stundenplots erscheint in Supercycles und Grand Supercycles auf Jahresplots, bei einem Zeitunterschied von über 1500 zu 1.
+- Elliotts Theorie postuliert, dass der Grundentwurf konstant bleibt, gleich wie klein oder wie groß die Form ist.
+- Das Wellenprinzip umfasst Mikro- und Makroskalen, alle auf einem Prinzip von Dynamik und Variation innerhalb einer unveränderten Form.
+- Die logarithmische Spirale hat keine Grenze und eine konstante Form. Von jedem Punkt geht es unendlich nach außen oder innen, das Zentrum wird nie erreicht, und der Kern unter dem Mikroskop sieht aus wie die weiteste Ansicht aus Lichtjahren Entfernung.
+- Im Aktienmarkt ist die Form kein Sklave des Zeitelements. Kurze und lange Plots bleiben unter Elliotts Regeln in der 5-3-Beziehung.
+- Musterbildung ist eine grundlegende Eigenschaft komplexer Systeme, und Finanzmärkte gehören dazu.
+- Manche dieser Systeme durchlaufen punctuated growth: Wachstumsphasen wechseln mit Phasen ohne Wachstum oder mit Rückgang und bauen sich fraktal zu ähnlichen Mustern zunehmender Größe auf.
+- Genau diese Art von Muster hat R. N. Elliott vor etwa sechzig Jahren in den Marktbewegungen erkannt.
 
 ## Funktionsweise
 

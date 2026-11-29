@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Impulsbewegung
@@ -43,6 +43,20 @@ aktualisiert: 2026-10-30
 - Das 100%-APP der Wellen 1 bis 3 und das 262%-Ex-Ret der Welle 4 werden selten erreicht, außer bei Fifth-Wave-Extensions an Rohstoffmärkten.
 - Die Zeitspanne eines Korrekturabschnitts überschreitet gewöhnlich nicht die Zeitspanne des vorangegangenen Trendabschnitts.
 - Ob eine Bewegung ein neuer Trend oder eine Korrektur ist, steht im Voraus nicht fest. Spricht die größere Zeitebene für eine Korrektur, wird zuerst mit mindestens drei Abschnitten gerechnet.
+- Auf jedem Grad unterteilt sich ein Bullenmarkt in fünf Wellen. Zusammen mit der dreiteiligen Unterteilung des Bärenmarkts ist das die mathematische Grundlage des Elliott-Wellen-Prinzips.
+- Ein Bull Swing ist in der einfachsten Form ein gerader Anstieg. Im nächsten Komplexitätsgrad entsprechen dem Anstieg fünf Wellen, und die aus dem Konzept erzeugte Zahlenfolge läuft über 3, 5 und 8 bis unendlich.
+- Die fünfte der fünften der fünften Welle eines Primärtrends warnt auf dem Stundenchart innerhalb von Stunden vor einem großen Richtungswechsel.
+- Motive-Wellen sind einer von zwei Modi. Sie unterteilen sich in die kardinale Klasse nummerierter Wellen; korrektive Wellen unterteilen sich in die konsonante Klasse mit Buchstaben.
+- Die eine Grundform ist die Fünf-Wellen-Folge. Impulse, Ending Diagonal und Leading Diagonal gehören zu den 13 Variationen; die fünf Familien sind Impulse, Diagonal Triangle, Zigzag, Flat und Triangle.
+- Ist Welle 3 extended, tendieren Welle 1 und Welle 5 zu Gleichheit oder 0,618. Alle drei Motive-Wellen sind durch Gleichheit, 1,618 oder 2,618 verbunden, gewöhnlich in Prozent; auf kleinen Graden zeigen die Punktzahlen dieselben Vielfachen.
+- Die Länge von Welle 5 ist manchmal per Fibonacci-Verhältnis an die Länge von Welle 1 bis Welle 3 gebunden. 0,382 und 0,618 gelten, wenn Welle 5 nicht extended ist.
+- Ist Welle 1 extended, unterteilt oft Welle 2 den gesamten Impuls im Goldenen Schnitt. Sonst teilt oft Welle 4 die Spanne im Goldenen Schnitt, mit 0,382 oder 0,618 je nachdem, ob Welle 5 extended ist.
+- Welle I von 1932 bis 1937 gewann 371,6 Prozent und Welle III von 1942 bis 1966 971,7 Prozent, das 2,618-Fache, ablesbar auf der Semilog-Skala.
+- Welle III ist am häufigsten die extendierte Welle.
+- Welle V kann die obere Linie eines viele Jahre zuvor gezeichneten parallelen Trendkanals erreichen.
+- Das Ende des Anstiegs kann die langfristigen Trendlinien in einem Throw-over übertreffen.
+- Eine vollendete Formation folgt von Anfang bis Ende allen Regeln und Leitlinien.
+- Das Dreieck der Welle IV alterniert mit dem Zigzag der Welle II.
 
 ## Funktionsweise
 

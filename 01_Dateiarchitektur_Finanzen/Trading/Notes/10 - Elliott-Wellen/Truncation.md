@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/10 - Elliott-Wellen/10 - Elliott-Wellen|10 - Elliott-Wellen]]"
 weitere_hauptthemen: []
 unterthema: "Fortgeschrittene Konzepte"
@@ -10,19 +10,25 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Truncation
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Eine Truncation, auch Truncated Fifth, ist die fünfte Welle eines impulsiven Musters, die das Preisextrem der dritten Welle nicht überschreitet.
 
 ## Kernaussagen
 
+- Elliott benutzte dafür das Wort Failure. Die Autoren ziehen den weniger wertenden Ausdruck Truncation oder Truncated Fifth vor.
+- Eine Truncation lässt sich gewöhnlich daran prüfen, dass die vermutete fünfte Welle die nötigen fünf Unterwellen enthält.
+- Eine Truncation folgt oft auf eine ausgedehnt starke dritte Welle.
+- Ein Diagonal Triangle endet in seltenen Fällen in einer Truncation, nach Erfahrung der Autoren nur mit dem knappsten Abstand.
+- Fünfte-Wellen-Extensionen, abgeschnittene Fünfte und Ending Diagonal Triangles bedeuten dasselbe: eine dramatische Umkehr steht bevor. An manchen Wendepunkten treten zwei dieser Erscheinungen auf verschiedenen Graden zusammen und verstärken die nächste Gegenbewegung.
+- Wo das Musterende vom Preisextrem abweicht, ist das Ende von Welle 5 das orthodoxe Hoch, auch wenn Welle 3 einen höheren Preis gemacht hat. Im Abwärtsfall ist das Ende von Welle 5 das orthodoxe Tief.
+- Länge und Dauer werden von solchen orthodoxen Endpunkten aus gemessen und projiziert.
 
 ## Funktionsweise
 
@@ -41,6 +47,7 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Der US-Aktienmarkt liefert seit 1932 zwei Truncations großen Grades. Die erste lag im Oktober 1962 und folgte dem Crash, der Welle 3 war. Die zweite lag zum Jahresende 1976 und folgte der breiten, steilen Welle (3) von Oktober 1975 bis März 1976.
 
 ## Unterschiedliche Quellenpositionen
 

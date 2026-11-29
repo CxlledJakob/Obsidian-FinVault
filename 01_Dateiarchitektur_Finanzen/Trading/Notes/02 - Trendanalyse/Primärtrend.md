@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Primärtrend
@@ -29,6 +29,24 @@ aktualisiert: 2026-11-05
 - Eine Reaktion, die 25 % oder sogar 100 % des verlorenen Bodens zurückholt, ist in der frühen Phase einer primären Bärenbewegung nicht ohne Vorbild.
 - Alle Rallys holten im Schnitt 49,5 % der letzten vorangegangenen Primärbewegung zurück.
 - Hamilton erwartete, dass sekundäre Reaktionen gewöhnlich 40 bis 60 % der Preisänderung der vorangegangenen Primärbewegung zurückholen.
+- Um im Aktienmarkt zu gewinnen, muss man die Richtung des Primärtrends kennen und mit ihm investieren, nicht gegen ihn, in Aktien, die historisch mit dem Gesamtmarkt gelaufen sind.
+- Der Zeitpunkt eines Zuges ist wichtiger als die Wahl des Titels. Fundamentale Daten allein sind selten eine rechte Begründung, in Aktien zu investieren.
+- Die Marktdurchschnitte entwickeln Trends in Elliott-Wellen unabhängig von den Kursbewegungen einzelner Aktien.
+- Welle [3] innerhalb der Extensionswelle III ist die längste Primary-Welle und eine Extension.
+- Zum Stand von 1978 sind wahrscheinlich zwei Primary-Wellen abgeschlossen, und der Markt zeichnet die dritte Primary, die einen Ausbruch zu neuen Allzeithochs begleiten sollte.
+- 1962 brachte einen heftigen Bärenmarkt und das Tief der Primary-Welle [4], danach einen fast ununterbrochenen Anstieg von nahezu vier Jahren.
+- Die dritte Welle des langen Anstiegs ab 1942, von Juni 1949 bis Januar 1960, ist nach Frost eine Extension von Primärzyklen. Danach können der orthodoxe Höhepunkt des Zyklus ab 1942 und eine lange Flat erreicht sein.
+- In Rohstoffen ist der höchste sauber beobachtbare Grad manchmal der Primary- oder der Cycle-Grad; darüber wird das Prinzip verbogen. Primäre Bullen- und Bärenmärkte überlappen sich dort zeitweise, und Extensionen in fünften Wellen sind innerhalb dieser Grade am häufigsten.
+- Im Durchschnitt laufen 75 Prozent der Aktien im Aufwärtstrend und 90 Prozent im Abwärtstrend mit dem Gesamtmarkt.
+- Nach Charles H. Dow ist der Primärtrend die breite, alles umfassende Flut.
+- Sekundäre Reaktionen und Rallys sind die Wellen, die diese Flut unterbrechen.
+- Noch kleinere Bewegungen sind die Kräuselungen auf den Wellen und im Allgemeinen unwichtig, außer es bildet sich eine Line von mindestens drei Wochen innerhalb einer Preisspanne von fünf Prozent.
+- Bei Rohstoffen überlappen sich primäre Bullen- und Bärenmärkte zeitweise.
+- Ein vollständiger Fünf-Wellen-Bullenmarkt kann einen Rohstoff verfehlen, ein neues Allzeithoch zu erreichen.
+- Bei manchen Rohstoffen ist der höchste beobachtbare Wellengrad der Primary- oder der Cycle-Grad.
+- Extensionen in fünften Wellen entstehen bei Rohstoffen am häufigsten in Bullenmärkten des Primary- oder Cycle-Grades.
+- Cycle- und Supercycle-Wellen bewegen sich in breiten Preisbändern und sind die wichtigsten Strukturen.
+- Schwünge von etwa 100 Punkten tragen, solange der Cycle-Trend neutral ist, und bleiben zurück, sobald ein wirklich anhaltender Trend einsetzt.
 
 ## Funktionsweise
 

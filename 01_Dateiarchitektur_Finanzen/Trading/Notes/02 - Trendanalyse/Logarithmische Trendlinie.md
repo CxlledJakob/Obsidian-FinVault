@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/02 - Trendanalyse/02 - Trendanalyse|02 - Trendanalyse]]"
 weitere_hauptthemen: []
 unterthema: "Trendlinien"
@@ -10,19 +10,27 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Logarithmische Trendlinie
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Die richtige Methode, den Aktienmarkt zu verfolgen, ist semilogarithmisches Papier, weil seine Geschichte sinnvoll nur auf Prozentbasis zusammenhängt. Den Investor interessiert der prozentuale Gewinn oder Verlust, nicht die Zahl der Punkte.
 
 ## Kernaussagen
 
+- Zehn Punkte im DJIA bedeuteten 1980 ein Prozent und damit nichts. In den frühen 1920ern bedeuteten zehn Punkte zehn Prozent.
+- Semilog wird für langfristige Darstellungen empfohlen, wo der Unterschied besonders auffällt. Für Stundenwellen ist die arithmetische Skala akzeptabel, weil 300 Punkte bei einem Stand von 5000 prozentual nicht stark von 300 Punkten bei 6000 abweichen. Die Kanaltechnik arbeitet bei kürzeren Bewegungen auf arithmetischer Skala annehmbar.
+- Je größer der Grad, desto nötiger wird die Semilog-Skala gewöhnlich.
+- Wellen desselben Grades bilden den richtigen Elliott-Trendkanal nur auf der passenden Skala. 1921 bis 1929 war auf Semilog nahezu perfekt, 1932 bis 1937 auf arithmetischer Skala.
+- Auf arithmetischer Skala beschleunigt der Bullenmarkt der 1920er über die obere Grenze. Auf Semilog bleibt der Bullenmarkt der 1930er weit unter der oberen Grenze.
+- Abgesehen von diesem Kanalunterschied sind die beiden Cycle-Wellen überraschend ähnlich: nahezu dieselben Kursvielfache, sechsmal und fünfmal, beide mit erweiterten fünften Wellen, und der Gipfel der dritten Welle ist jeweils derselbe prozentuale Gewinn über dem Tief. Der wesentliche Unterschied ist Form und Zeitlänge jeder Unterwelle.
+- Die Notwendigkeit der Semilog-Skala zeigt eine Welle, die sich aus massenpsychologischen Gründen beschleunigt.
+- Bei einem Kursziel und einer gegebenen Zeit lässt sich vom selben Ursprung auf beiden Skalen ein brauchbarer hypothetischer Elliott-Kanal zeichnen, indem die Neigung der Wellen angepasst wird. Ob der parallele Kanal arithmetisch oder semilogarithmisch zu erwarten ist, bleibt als feste Lehre ungelöst.
+- Liegt die Entwicklung nicht sauber zwischen zwei Parallelen auf der benutzten Skala, wird auf die andere gewechselt. Um alle Entwicklungen zu sehen, soll der Analyst immer beide Skalen benutzen.
 
 ## Funktionsweise
 

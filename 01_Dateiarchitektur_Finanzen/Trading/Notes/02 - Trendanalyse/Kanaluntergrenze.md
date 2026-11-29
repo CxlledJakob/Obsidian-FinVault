@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Kanaluntergrenze
@@ -26,6 +26,13 @@ aktualisiert: 2026-10-30
 - Jeder Rücksetzer zur Untergrenze soll im intakten Anstieg klein bleiben und auf niedrigem Volumen kommen.
 - Liegt das neue Pivot-Tief höher als das vorherige, bleibt die Untergrenze steigend und die Position bestehen.
 - Ein Pivot-Tief auf ähnlicher Höhe wie das vorherige, nach einem nicht mehr höheren Pivot-Hoch, bedeutet eine zweite Stauzone.
+- Nach dem Verbinden der Punkte 1 und 3 schätzt die Parallele durch Punkt 2 die untere Grenze für Welle vier.
+- In den meisten Fällen läuft die dritte Welle so weit, dass der Start nicht mehr zu den Berührungspunkten des endgültigen Kanals gehört.
+- Endet Welle vier nicht auf dieser Parallele, wird der Kanal neu gebaut, indem zuerst die Enden von Welle zwei und vier verbunden werden. Diese Basislinie trägt die Parallele, die Welle fünf begrenzt.
+- Ein Throw-over wird gelegentlich durch ein Throw-under angekündigt, entweder von Welle 4 oder von Welle zwei der 5.
+- Beim fast senkrechten Anstieg wird die nützliche Parallele an die Basislinie gelegt und berührt das Top von Welle eins, gezeigt am Gold von August 1976 bis März 1977.
+- Dieselben Kanal- und Throw-over-Eigenschaften gelten in fallenden Märkten.
+- Der Markt 1932 bis 1937 bildete auf arithmetischer Skala einen nahezu perfekten Kanal.
 
 ## Funktionsweise
 

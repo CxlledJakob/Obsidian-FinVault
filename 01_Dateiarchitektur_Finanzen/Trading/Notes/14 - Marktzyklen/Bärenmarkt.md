@@ -67,6 +67,20 @@ aktualisiert: 2026-11-29
 - GEM war schwächer als der ACWI, wenn der Markt aus tief überverkauften Bärenlagen scharf zurücksprang, so Anfang 1975, Ende 2002 und Anfang 2009.
 - Das niedrige Risikoprofil von GEM macht emotional begründete Ausstiege weniger wahrscheinlich, gerade wenn andere Aktienanleger an die Seitenlinie drängen.
 - Ein großer Teil der Outperformance von GEM liegt in Bärenmarkt-Umfeldern.
+- Auf jedem Grad der Aktienmarktaktivität unterteilt sich ein Bärenmarkt in drei Wellen und ein Bullenmarkt in fünf Wellen; das ergibt die 5-3-Beziehung als mathematische Grundlage des Elliott-Wellen-Prinzips.
+- Die einfachste Form eines Bear Swing ist ein gerader Rückgang. Zusammen mit einem geraden Bull Swing besteht ein kompletter Zyklus aus zwei Linien; im nächsten Grad sind die Zahlen 3, 5 und 8.
+- Welle (IV) von 1929 bis 1932 ist der Zigzag des verheerendsten Marktzusammenbruchs der US-Geschichte. Die dritte Subwelle von Welle A enthielt den Crash vom 29. Oktober 1929. Welle B retracete Welle A ungefähr zu 50 Prozent. Welle C endete bei 41,22, ein Fall von 253 Punkten oder etwa dem 1,382-Fachen von Welle A, und vollendete einen Rückgang von 89 Prozent in drei Jahren.
+- Welle II von 1937 bis 1942 ist ein Zigzag aus zwei Fünfern, [A] und [C]. Der größte Preisschaden liegt in [A]; [C] läuft nur knapp in neues Tief. Der Schaden von [C] war vor allem zeitlich oder erosiv, weil anhaltende Deflation die Kurs-Gewinn-Verhältnisse unter die von 1932 drückte. Eine so gebaute Welle kann die Kraft einer Flat haben.
+- Welle IV von 1965(6) bis 1974 endet im Bereich von Welle [4] und hält deutlich über dem Hoch von Welle I. Zulässig sind ein Expanding Triangle ab Februar 1965 und ein Double Three ab Januar 1966. Der Rückgang Januar 1973 bis Dezember 1974 ist ein A-B-C, kein Fünfer, weil die dritte Subwelle zu kurz ist und die vierte die erste überlappt.
+- Nach dem Fall Roms 476 n. Chr. folgte ein Bärenmarkt vom Millennium-Grad von etwa fünfhundert Jahren, in dem die Suche nach Wissen fast erlosch.
+- In Rohstoffen überlappen primäre Bullen- und Bärenmärkte sich zeitweise. Nach dem Hoch der fünften Welle im Kaffee von Mitte 1975 bis Mitte 1977 schlug ein verheerender Bärenmarkt scheinbar aus heiterem Himmel zu.
+- Im Durchschnitt fallen 90 Prozent aller Aktien mit dem Markt und steigen 75 Prozent mit ihm. Der Markt ist gewöhnlich ein Bulle oder ein Bär, selten eine Kuh.
+- Eastman Kodak und Tandy zeigen A-B-C-Bärenmärkte bis 1978.
+- Ist der etwa 200-jährige Grand Supercycle fast vollendet, stehen drei Supercycle-Wellen als Korrektur an, zwei abwärts und eine aufwärts, über ein oder zwei Jahrhunderte. Das Ende von Supercycle (V) sollte Stagnation oder Rückschlag in bedeutenden Teilen der Welt einleiten, ohne exakte Bedingungen festzulegen.
+- Die zweite Hälfte der Prognose ist ein rekordsetzender Bärenmarkt, der jetzt fällig ist.
+- Die folgende Abwärtsbewegung ist finanziell vielleicht weniger lohnend als der Anstieg und voraussichtlich weit wichtiger vorauszusehen.
+- Vorbereitet zu sein bedeutet in dieser Phase finanzielles Überleben und, wegen der Verknüpfung sozialer und kultureller Trends mit den Finanztrends, für viele Menschen am Ende auch physisches Überleben.
+- In den sechzig Jahren seit der ersten Prognose von R. N. Elliott auf Basis des Wellenprinzips hat dieses noch nicht versagt, die Grundlage für eine treffende langfristige Perspektive zu liefern.
 
 ## Funktionsweise
 

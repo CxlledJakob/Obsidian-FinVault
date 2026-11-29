@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # ABC-Korrektur
@@ -28,6 +28,8 @@ aktualisiert: 2026-11-05
 - Eine einfache ABC-Korrektur ist ein häufiges Korrekturmuster aus drei Swings, bei dem der dritte Swing, Welle C, das Extrem des ersten Swings, Welle A, überschreitet.
 - Eine einfache ABC-Korrektur heißt auch Zigzag.
 - Eine Korrektur aus drei Swings kann auch ein irreguläres ABC sein, bei dem Welle C das Extrem von Welle A nicht überschreitet.
+- Eine Korrekturwelle ist ein Dreiwellenmuster oder eine Kombination von Dreiwellenmustern und läuft gegen den Trend des nächstgrößeren Grades.
+- Korrekturen sind nie Fünfen. Nur Motivwellen sind Fünfen. Eine erste Fünf-Wellen-Bewegung gegen den größeren Trend ist nie das Ende einer Korrektur, sondern nur ein Teil davon.
 
 ## Kernaussagen
 
@@ -90,6 +92,53 @@ aktualisiert: 2026-11-05
 - Eine Gegenbewegung ist eine Korrektur gegen den Haupttrend; ihr mögliches Ende zu erkennen dient dem Trade in Trendrichtung.
 - Die Zeit- und Kursziele zum Abschluss einer dreiteiligen ABC-Korrektur sind sehr vorhersagestark.
 - Einfache ABC-Korrekturen sind gewöhnlich im Zeit-Retracement von 38,2 bis 61,8 Prozent des vorherigen Trendabschnitts abgeschlossen.
+- Innerhalb einer Korrekturwelle können die Wellen A und C Impulswellen kleineren Grades aus fünf Unterwellen sein, weil sie in dieselbe Richtung laufen wie der nächstgrößere Trend, in der Abbildung die Wellen (2) und (4).
+- Welle B ist immer eine Korrekturwelle aus drei Unterwellen, weil sie gegen den größeren Abwärtstrend läuft.
+- Die Folge a, b, c korrigiert die Folge 1, 2, 3, 4, 5.
+- Der Modus einer Welle richtet sich nicht nach ihrer absoluten, sondern vor allem nach ihrer relativen Richtung. Motivwellen zeigen nicht immer nach oben, Korrekturwellen nicht immer nach unten.
+- Abgesehen von vier später behandelten Ausnahmen unterteilt sich eine Welle in fünf, wenn sie mit der Welle des nächstgrößeren Grades läuft, und in drei oder eine Variation davon, wenn sie dagegen läuft.
+- Die zugrundeliegende Tendenz ist, dass Aktion in Richtung des nächstgrößeren Trends sich auf jedem Grad in fünf Wellen entwickelt und die Reaktion dagegen in drei.
+- Korrektive Strukturen können nur einen teilweisen Rücklauf, eine Korrektur, des Fortschritts der vorangehenden Motivwelle leisten.
+- Variationen der Korrekturmuster wiederholen das Dreiwellenthema und bilden komplexere Strukturen mit den Namen Zigzag, Flat, Triangle und Double Three.
+- Die Korrekturphase eines Acht-Wellen-Zyklus heißt auch three, und ihre Unterwellen werden mit Buchstaben bezeichnet.
+- Märkte laufen gegen den Trend des nächstgrößeren Grades nur mit einem scheinbaren Kampf. Dieser Widerstand hindert eine Korrektur daran, eine volle Motivstruktur zu bilden. Deshalb sind Korrekturwellen weniger klar erkennbar, vielfältiger, und ihr Ende ist weniger vorhersagbar als das von Motivwellen.
+- Korrekturen kommen in zwei Stilen. Scharfe Korrekturen laufen steil gegen den größeren Trend. Seitwärtskorrekturen erzeugen immer einen Netto-Rücklauf und enthalten typischerweise eine Bewegung zurück auf oder über ihr Startniveau, sodass das Bild insgesamt seitlich wirkt.
+- Die konkreten Muster fallen in vier Hauptkategorien: Zigzags mit 5-3-5, einfach, doppelt und dreifach; Flats mit 3-3-5, regulär, expanded und running; Triangles mit 3-3-3-3-3, drei contracting Arten und eine expanding Art; dazu Double Threes und Triple Threes.
+- Das Ende eines Musters kann vom zugehörigen Preisextrem abweichen. Dieses Musterende heißt orthodoxes Hoch oder Tief. Länge und Dauer werden gewöhnlich von orthodoxen Endpunkten aus gemessen und projiziert.
+- Aktionswellen, die im Korrekturmodus laufen, heißen actionary corrective. Das sind die Wellen 1, 3 und 5 in einem Ending Diagonal, Welle A in einem Flat, die Wellen A, C und E in einem Triangle, W und Y in Double Zigzags und Double Corrections sowie Z in Triple Zigzags und Triple Corrections.
+- Die Beschriftungen der Aktionswellen sind 1, 3, 5, A, C, E, W, Y und Z. Die der reaktiven Wellen sind 2, 4, B, D und X. Alle reaktiven Wellen laufen im Korrekturmodus, die meisten Aktionswellen im Motivmodus.
+- Impulswellen zählen 5, mit Extensionen 9, 13 oder 17. Korrekturwellen zählen 3, mit Kombinationen 7 oder 11. Eine Zählung von 9, 13 oder 17 mit wenigen Überlappungen ist wahrscheinlich motiv, eine von 7, 11 oder 15 mit vielen Überlappungen wahrscheinlich korrektiv. Die Hauptausnahmen sind beide Arten von Diagonal Triangles.
+- In den breiten Aktienindizes treten keine anderen Formationen auf als die hier aufgezählten. Oberhalb des Subminuette-Grades fanden die Autoren kein Beispiel, das sich nicht befriedigend nach Elliott zählen ließ.
+- Regeln und Leitlinien gelten für die tatsächliche Marktstimmung und setzen freie Preisbildung voraus. Bei staatlich festgesetzten Preisen, etwa für Gold und Silber während der Hälfte des zwanzigsten Jahrhunderts, dürfen die eingeschränkten Wellen nicht als registriert gelten. Der Kurs setzt eine genaue Preisserie voraus.
+- Elliotts Beschriftung doppelter Korrekturen als A-B-C-X-A-B-C zeigte den Grad falsch an. Die Aktionsunterwellen sind zwei Grade kleiner als die ganze Korrektur, nicht einen. Gezählt wird W-X-Y (-X-Z).
+- Eine Fünf-Wellen-A zeigt für Welle B ein Zigzag an, eine Drei-Wellen-A ein Flat oder ein Triangle. Welle A gibt den Ton für die folgende B-Welle an.
+- In A-Wellen von Bärenmärkten hält die Anlagewelt die Reaktion allgemein nur für einen Rücksetzer vor dem nächsten Aufwärtsabschnitt. Das Publikum kauft, obwohl in einzelnen Aktien die ersten technisch wirklich schädlichen Brüche erscheinen.
+- B-Wellen sind Scheinbewegungen, Bullenfallen und selten technisch stark. Sie betreffen oft eine enge Aktienliste, bleiben oft von anderen Indizes unbestätigt und sind praktisch immer zur vollständigen Rücknahme durch Welle C verurteilt.
+- X-Wellen und D-Wellen in Expanding Triangles haben dieselben Eigenschaften wie B-Wellen.
+- B-Wellen vom Intermediate-Grad und darunter zeigen gewöhnlich abnehmendes Volumen. B-Wellen vom Primary-Grad und darüber können höheres Volumen zeigen als der vorangehende Bullenmarkt, gewöhnlich ein Zeichen breiter Publikumsbeteiligung.
+- Fallende C-Wellen sind gewöhnlich zerstörerisch. Sie sind dritte Wellen und haben die meisten Eigenschaften dritter Wellen. Es gibt praktisch kein Versteck außer Cash. Sie sind ausdauernd und breit.
+- Steigende C-Wellen innerhalb von Aufwärtskorrekturen in größeren Bärenmärkten sind ebenso dynamisch und können für den Start eines neuen Anstiegs gehalten werden, besonders weil sie sich in fünf Wellen entfalten.
+- 1930 bis 1932, 1962, 1969 bis 1970 und 1973 bis 1974 lassen sich als C-Wellen einordnen. Die Rally vom Oktober 1973 war eine C-Welle in einer invertierten Expanded-Flat-Korrektur.
+- Beginnt eine große Korrektur mit einem flachen a-b-c für Welle A, ist für B ein Zigzag zu erwarten, und umgekehrt. Beginnt sie mit einem einfachen Zigzag für A, wird B oft ein feiner unterteiltes Zigzag, und C manchmal noch komplexer. Die umgekehrte Komplexitätsfolge ist etwas seltener.
+- Eine klare Rally aus drei Wellen statt der nötigen fünf ist das Zeichen einer Aufwärtskorrektur.
+- Korrekturen, besonders wenn sie selbst vierte Wellen sind, registrieren ihren maximalen Rücklauf tendenziell innerhalb der Spanne der vorherigen vierten Welle eines kleineren Grades, am häufigsten nahe deren Ende.
+- Ist die fünfte Welle eines Anstiegs eine Extension, wird die folgende Korrektur scharf und findet Unterstützung am Tief von Welle zwei dieser Extension. Manchmal endet sie dort. Die Leitlinie gilt nicht gesondert für Fünfte-Wellen-Extensionen von Fünfte-Wellen-Extensionen.
+- Welle (IV) von 1929 bis 1932 ist ein Zigzag von Supercycle-Dimension. Welle B retracete Welle A ungefähr zu 50 Prozent. Welle C endete bei 41,22, ein Fall von 253 Punkten oder etwa dem 1,382-Fachen der Länge von Welle A, und vollendete einen Kursrückgang von 89 Prozent in drei Jahren.
+- In Welle A dieses Rückgangs enthielt die dritte Subwelle den Wall-Street-Crash vom 29. Oktober 1929.
+- Welle II von 1937 bis 1942 ist ein Zigzag, weil die Subwelle [A] eine Fünf und Welle [C] eine Fünf ist. Der größte Preisschaden liegt in [A]; [C] läuft nur knapp in neues Tief, und der Schaden von [C] war vor allem zeitlich oder erosiv. Eine so gebaute Welle kann die Kraft einer Flat haben.
+- Eine Flat als Welle (II) sagt nach der Alternationsregel ein Zigzag oder ein Dreieck für Welle (IV) voraus.
+- Der Rückgang von Januar 1973 bis Dezember 1974 ist ein A-B-C und kein Fünfer: die angebliche dritte Subwelle ist zu kurz, und die erste Welle wird von der vierten überlappt. Das verletzt zwei Grundregeln Elliotts.
+- Am 17. April 1978 hätte der A-B-C-Rückgang 1931 Marktstunden verbraucht, das 0,618-Fache der 3124 Marktstunden im Anstieg der Wellen (1), (2) und (3). Das traf nicht das Tief, aber den Tag, an dem der psychologische Druck des vorangehenden Bären wich, bei einem Umsatz von 63,5 Millionen Aktien.
+- Eastman Kodak und Tandy zeigen A-B-C-Bärenmärkte bis 1978.
+- Welle B eines A-B-C-Bärenmarkts kann ein Contracting Triangle sein.
+- Im Weizenchart nach dem Hoch bei 6,45 $ liegen die fünf Berührungspunkte dieses Dreiecks genau auf den Trendlinien.
+- Welle B eines Zigzags kann knapp unter dem 0,618-Fachen der Länge von Welle A enden.
+- Der Rückgang der Welle A kann ungefähr das 1,618-Fache der Länge von Welle a von B und zugleich das 1,618-Fache der Länge von Welle C sein.
+- Ein Expanded Flat aus [A], [B] und [C] impliziert starken Thrust der nächsten Welle in neues Hochgebiet.
+- Korrektive Anstiege kriechen oft an der unteren Kanallinie entlang nach oben.
+- Das Tief eines Expanded Flat wird geschätzt, indem die Länge von Welle A mit 1,618 multipliziert und vom orthodoxen Hoch abgezogen wird.
+- Beim Gold ergab die Länge der Welle [A] von 51 $ mal 1,618 den Betrag 82 $, und vom orthodoxen Hoch bei 180 $ das Ziel 98 $; das Tief lag bei 103,50 $.
+- Dieses Korrekturtief lag in der Zone der vorangehenden vierten Welle geringeren Grades.
 
 ## Funktionsweise
 
@@ -142,11 +191,20 @@ aktualisiert: 2026-11-05
 - Für ein mögliches ABC-Hoch können Wochenmomentum, das bärisch gedreht hat, überkauftes Tagesmomentum und ein Stich über das 78,6-Prozent-Retracement zusammenkommen.
 - Um ein solches Hoch können ein 78,6-Prozent-Retracement, die 100-Prozent-APP von Welle A und ein 162-Prozent-Ext-Ret von Welle C clustern.
 - Ein Hoch in der Zone aus 78,6-Prozent-Retracement und 100-Prozent-APP, mit bärischer Umkehr des 60-Minuten-DTosc, gilt als ideales Short-Setup.
+- In einem Zigzag ist Welle C gewöhnlich gleich lang wie Welle A, nicht selten das 1,618-Fache oder das 0,618-Fache der Länge von Welle A.
+- Dieselbe Längenbeziehung gilt für das zweite Zigzag gegenüber dem ersten in einem Double-Zigzag-Muster.
+- In einer regulären Flat sind die Wellen A, B und C ungefähr gleich lang.
+- In einer Expanded Flat ist Welle C oft das 1,618-Fache von Welle A. Manchmal endet Welle C jenseits von Welle A um das 0,618-Fache der Länge von Welle A, in seltenen Fällen ist sie das 2,618-Fache. Welle B ist manchmal das 1,236- oder das 1,382-Fache von Welle A.
+- Scharfe Korrekturen retracen häufiger 61,8 Prozent oder 50 Prozent der vorigen Welle, besonders als Welle 2 eines Impulses, als Welle B eines größeren Zigzags oder als Welle X in einem mehrfachen Zigzag.
+- Seitwärtskorrekturen retracen häufiger 38,2 Prozent der vorigen Impulswelle, besonders als Welle 4.
+- In Double- und Triple-Korrekturen steht der Netto-Weg eines einfachen Musters manchmal zum anderen in Gleichheit oder, besonders wenn eines der Threes ein Dreieck ist, im Verhältnis 0,618.
+- Die genannten Retracement-Verhältnisse sind nur Tendenzen. Präziser und verlässlicher sind Beziehungen zwischen alternierenden Wellen oder zwischen Längen in derselben Richtung.
 
 ## Risiken und Grenzen
 
 - Nicht jedes einfache korrektive Tief entsteht an einem der drei Alternate-Time-Projections, aber die meisten tun es.
 - Nicht jedes Hoch und Tief trifft das projizierte Zeitziel. Im IBM-Beispiel lag das endgültige korrektive Hoch am 26. Dezember bei keinem der Zeitfaktoren, nachdem der Kurs über das 100-Prozent-Zeitretracement hinaus ein neues Hoch gemacht hatte.
+- Korrekturwellen sind notorisch schwer zu deuten.
 
 ## Beispiele
 

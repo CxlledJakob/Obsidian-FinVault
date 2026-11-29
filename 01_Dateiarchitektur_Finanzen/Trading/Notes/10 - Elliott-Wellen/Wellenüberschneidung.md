@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Wellenüberschneidung
@@ -22,6 +22,7 @@ aktualisiert: 2026-10-30
 - Überlappt ein Markt einen Abschnitt, macht er eher wahrscheinlich eine Korrektur und keinen neuen Trend zu einem neuen Extrem.
 - Diese einfache Musterleitlinie ist eine sehr zuverlässige Warnung, dass wahrscheinlich eine Korrektur vorliegt.
 - Eine Überlappung liegt vor, wenn der Markt zurück in die Spanne des letzten Abschnitts handelt.
+- Überlappung ist der Eintritt von Welle vier in das Preisgebiet von Welle eins. In Impulswellen ist sie nicht erlaubt.
 
 ## Kernaussagen
 
@@ -31,6 +32,22 @@ aktualisiert: 2026-10-30
 - Ein neues Hoch und die anschließende scharfe Umkehr, die das davor liegende Swing-Tief nimmt, geben dem Muster eindeutig die überlappenden Eigenschaften einer Korrektur.
 - Ein solches überlappendes Muster kann nicht als bullisch gelten.
 - Die Overlap-Leitlinie warnt, dass der Markt dann eine Korrektur und keinen neuen Trend bilden sollte.
+- In einem Impuls betritt Welle 4 nicht das Gebiet von Welle 1. Das gilt für alle ungehebelten Kassamärkte.
+- An Terminmärkten kann extreme Hebelwirkung kurzfristige Extreme erzeugen, die an Kassamärkten nicht vorkämen. Eine Überlappung bleibt gewöhnlich auf Tages- und Intraday-Schwankungen beschränkt und ist selbst dann extrem selten.
+- Überlappt die scheinbare Welle 4 das Hoch von Welle 1, ist die Beschriftung unzulässig und fast immer als entstehende erweiterte Welle (3) neu zu zählen.
+- Ein Ending Diagonal ist ein Keil mit Überlappung und tritt nur in fünften oder C-Wellen auf, mit der Unterteilung 3-3-3-3-3.
+- Ein Leading Diagonal ist ein Keil mit Überlappung und tritt nur in ersten oder A-Wellen auf, mit der Unterteilung 5-3-5-3-5.
+- Die meisten Impulswellen laufen zwischen Parallelen. Nur fünfte Wellen entfalten sich gelegentlich zwischen zusammenlaufenden Linien als Diagonal Triangle.
+- Diagonal Triangles sind die einzigen Fünf-Wellen-Strukturen in Richtung des Haupttrends, in denen Welle vier fast immer das Preisgebiet von Welle eins überlappt.
+- Triangles enthalten fünf überlappende Wellen.
+- Eine Zählung von 9, 13 oder 17 mit wenigen Überlappungen ist wahrscheinlich motiv. Eine Zählung von 7, 11 oder 15 mit zahlreichen Überlappungen ist wahrscheinlich korrektiv.
+- Beim Leading Diagonal bleibt die Überlappung der Wellen 1 und 4 erhalten, bei anderer Unterteilung 5-3-5-3-5.
+- Beim Ending Diagonal überlappen die Wellen innerhalb des Keils, und jede Unterwelle einschließlich 1, 3 und 5 ist eine Drei.
+- Die Hauptausnahmen der Zählregel sind Diagonal Triangles beider Arten, Mischformen aus motivischen und korrektiven Kräften.
+- Der Rückgang von Januar 1973 bis Dezember 1974 ist kein Fünfer, weil die erste Welle von der vierten überlappt wird und die angebliche dritte Subwelle zu kurz ist. Das verletzt zwei Grundregeln Elliotts; die Bewegung ist ein A-B-C.
+- Welle [4] hält deutlich über dem Hoch von Welle [1], und Welle IV hält deutlich über dem Hoch von Welle I. Damit bleibt die Impulsbedingung an diesen Stellen erfüllt.
+- In Rohstoffen überlappen primäre Bullen- und Bärenmärkte einander zeitweise. Ein vollständiger Fünf-Wellen-Bullenmarkt schafft dort manchmal kein neues Allzeithoch.
+- In der vollendeten Formation bleibt Welle IV über dem Preisgebiet der Welle I; das wurde schon 1978 als erfüllte Regel festgehalten.
 
 ## Funktionsweise
 

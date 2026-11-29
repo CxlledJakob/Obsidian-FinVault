@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Multi-Timeframe-Trend
@@ -120,6 +120,11 @@ aktualisiert: 2026-10-30
 - Die meisten legendären Trader des vergangenen Jahrhunderts waren Positionstrader.
 - Der Einstieg folgt einer Momentum-Umkehr auf der kleineren Zeitebene in Richtung des Momentums der größeren Zeitebene.
 - Das Nachziehen des Einstiegs einen Tick über oder unter dem Hoch oder Tief des vorherigen Balkens wird auf allen Zeitebenen der Daten verwendet.
+- Dasselbe Grundmuster erscheint in Nebenwellen auf Stundenplots und in Supercycles und Grand Supercycles auf Jahresplots. Der Dow auf Stundenbasis vom 25. Juni bis 10. Juli 1962 und der S&P 500 jährlich von 1932 bis 1978 zeigen ähnliche Muster bei einem Zeitunterschied von über 1500 zu 1.
+- Im Aktienmarkt ist die Form kein Sklave des Zeitelements. Unter Elliotts Regeln spiegeln kurze und lange Plots dieselbe 5-3-Beziehung.
+- Folgebewegungen klären frühere Wellen fast immer, indem sie deren Lage im Muster des nächsthöheren Grades zeigen.
+- Auf dem Stundenchart warnt die fünfte der fünften der fünften Welle eines Primärtrends innerhalb von Stunden vor einem großen Richtungswechsel.
+- Welle V vom Tief 1974 hatte zum Stand des Textes ihren vollen Verlauf noch nicht abgeschlossen, lief aber bisher parallel zum Stundenchart.
 
 ## Funktionsweise
 

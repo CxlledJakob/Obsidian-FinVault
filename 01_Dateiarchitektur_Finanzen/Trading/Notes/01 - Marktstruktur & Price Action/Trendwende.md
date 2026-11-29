@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Trendwende
@@ -142,6 +142,18 @@ aktualisiert: 2026-11-05
 - Thaler und DeBondt (1985): Frühere Gewinneraktien werden künftige Verlierer, und frühere Verlierer werden künftige Gewinner.
 - Analysten kaufen eher Aktien, die über die vergangenen drei Jahre und in den letzten zwölf Monaten gut gelaufen sind, und lassen diese Trendumkehr aus.
 - Hohe Korrelation der gefalteten Preissegmente besteht nur an großen Marktwendepunkten; deshalb eignet sich die Konvolution, um eine große Umkehr eindeutig zu erkennen.
+- Das Wellenprinzip ist nach Ansicht der Autoren das beste Werkzeug, um Marktwenden zu erkennen, während sie sich nähern, und gelegentlich die einzige Methode, eine Wende punktgenau zu bestimmen.
+- Ein als abgeschlossen erkanntes Muster ist entweder vorbei oder nicht. Dreht der Markt, ist die Wende erfasst; läuft er über das hinaus, was das Muster erlaubt, ist der Schluss falsch, und gefährdetes Kapital lässt sich sofort zurückholen.
+- Wer ein Stundenchart führt, wird durch die fünfte der fünften der fünften Welle eines Primärtrends innerhalb von Stunden vor einem großen Richtungswechsel gewarnt.
+- Klären die Folgewellen das Bild, kann die Wahrscheinlichkeit, dass ein Wendepunkt bevorsteht, plötzlich auf nahezu 100 Prozent steigen.
+- Verletzt der Markt das erwartete Szenario, wird der gepflegte Alternate Count sofort die neue bevorzugte Zählung.
+- Ein vorausgesetztes Ziel macht schnell sichtbar, wenn der Pfad vom Erwarteten abweicht und die Deutung zu wechseln ist.
+- Letztlich ist der Markt die Botschaft: eine Verhaltensänderung kann eine Änderung des Ausblicks erzwingen. Nötig ist zu wissen, ob man bullish, bearish oder neutral sein soll.
+- Entscheidungen mitten in einem Muster sind besonders schwierig; sind große Muster vollendet, steht ein Lehrbuchbild vor Augen.
+- In solchen Lagen, wie im Dezember 1974 und im August 1982, steigt die Überzeugung auf über 90 Prozent.
+- Im März 1997 ist die Evidenz zwingend, dass der Anstieg von Dow und breiten Indizes endet und mit ihm wegen des großen Grades ein soziologisches Zeitalter.
+- Welle V kulminiert, nachdem sie die obere Linie des parallelen Trendkanals erreicht und die langfristigen Trendlinien im Throw-over übertroffen hat.
+- Die anschließende Prognose ist ein rekordsetzender Bärenmarkt; die Abwärtsbewegung ist voraussichtlich wichtiger vorauszusehen als der vorangegangene Anstieg.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Aufsteigendes Dreieck
@@ -25,6 +25,9 @@ aktualisiert: 2026-10-30
 - Wäre der Markt bärisch, würden die Tiefs fallen. Steigende Tiefs zeigen positive Stimmung.
 - Nähert sich der Kurs der Decke, wird der folgende Ausbruch vorbereitet und mit Volumen bestätigt.
 - Ist der Widerstand klar überwunden, wird die alte Decke zur Unterstützung und damit zur natürlichen Barriere für Stops.
+- Das aufsteigende Dreieck ist eine der 13 Variationen einfacher Muster, neben Contracting Triangle, Descending Triangle und Expanding Triangle.
+- In einem aufsteigenden Dreieck sind typischerweise mindestens zwei der alternierenden Wellen durch 0,618 verbunden: Welle e = 0,618 c, Welle c = 0,618 a oder Welle d = 0,618 b.
+- In seltenen Fällen sind benachbarte Wellen durch diese Verhältnisse verbunden.
 
 ## Funktionsweise
 

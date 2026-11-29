@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Zykluslänge
@@ -55,6 +55,20 @@ aktualisiert: 2026-11-05
 - Marktzyklen sind flüchtig: Sie kommen und gehen und ändern ihre Periodizität.
 - Trader können mit einer Zyklusperiode von 20 Balken etwas anfangen, die gleichwertige Frequenz von 0,05 Zyklen pro Balken hat dagegen keine besondere Bedeutung; deshalb rechnet Ehlers die DFT in Perioden statt in Frequenzen.
 - Die kürzeste messbare Zyklusperiode ist zwei Balken, weil das Nyquist-Kriterium mindestens zwei Abtastwerte pro Zyklus verlangt.
+- Es gibt keine sichere Methode, den Zeitfaktor allein für Prognosen zu nutzen. Fibonacci-Zeitbeziehungen passen oft bemerkenswert genau zu Wellenspannen und zeigen mögliche Wendezeiten, besonders zusammen mit Kurszielen und Zählungen. Elliott sagte, der Zeitfaktor passe sich oft dem Muster an.
+- Elliott nannte diese Spannen: 1921–1929 acht Jahre; Juli 1921 bis November 1928 89 Monate; September 1929 bis Juli 1932 34 Monate; Juli 1932 bis Juli 1933 13 Monate; Juli 1933 bis Juli 1934 13 Monate; Juli 1934 bis März 1937 34 Monate; Juli 1932 bis März 1937 fünf Jahre oder 55 Monate; März 1937 bis März 1938 13 Monate; 1929–1942 13 Jahre.
+- Richard Russell nannte am 21. November 1973 zusätzlich: Paniktief 1907 bis Paniktief 1962 55 Jahre; großes Tief 1949 bis Paniktief 1962 13 Jahre; Rezessionstief 1921 bis Rezessionstief 1942 21 Jahre; Hoch Januar 1960 bis Tief Oktober 1962 34 Monate.
+- Walter E. White schloss 1968 auf ein wichtiges Tief 1970, weil 1949+21, 1957+13, 1962+8 und 1965+5 allesamt 1970 ergeben. Mai 1970 war das Tief des heftigsten Rutsches in dreißig Jahren.
+- Ab dem Hoch 1928, möglicherweise orthodox, und 1929, nominal: 1929+3 = Bärenboden 1932, +5 = Korrekturboden 1934, +8 = Bullenhoch 1937, +13 = Bärenboden 1942, 1928+21 = Bärenboden 1949, +34 = Crash-Boden 1962, +55 = großes Tief 1982, um ein Jahr daneben.
+- Ab den Hochs 1965, möglicherweise orthodox, und 1966, nominal, der dritten Cycle-Welle: 1965+1 = nominales Hoch 1966, +2 = Reaktionstief 1967, +3 = Blowoff der Nebenwerte 1968, +5 = Crash-Tief 1970, 1966+8 = Bärenboden 1974, +13 = Tief der Zyklen von 9,2 und 4,5 Jahren 1979, +21 = Hoch, Tief und Crash 1987.
+- Bolton bemerkte, dass Zeitpermutationen tendenziell unendlich werden und dass die Spannen Hoch zu Tief, Hoch zu Hoch, Tief zu Tief oder Tief zu Hoch erzeugen. Trotzdem zeigte er 1960 an, dass 1962 oder 1963 einen wichtigen Wendepunkt bringen könne. 1962 brachte das Tief der Primary-Welle [4].
+- Am 17. April 1978 hätte der A-B-C-Rückgang 1931 Marktstunden verbraucht, das 0,618-Fache der 3124 Marktstunden im Anstieg der Wellen (1), (2) und (3). Das traf nicht das Tief, sondern den Tag, an dem der Druck wich, bei 63,5 Millionen Aktien Umsatz. Der Ausbruch lag am 14. April.
+- Benner: Geschäftshochs folgen 8-9-10 Jahren. Paniken folgen 16-18-20, gezeigt an 1819, 1837, 1857 und 1873. Weniger schwere Tiefs scheinen demselben 16-18-20 zu folgen. Die Serie 8-9-10 erzeugt Fibonacci-Zahlen bis 377 mit höchstens einem Punkt Abweichung: 8, 35 gegen 34, 54 gegen 55, 89, 143 gegen 144, 233, 378 gegen 377.
+- Das 8-9-10-Muster auf Dow-Hochs ab 1902 im Rückblick trifft 24. April 1902, 2. Januar 1910, 3. November 1919, 3. September 1929, 10. März 1937, 29. Mai 1946, 6. April 1956, 4. Februar 1965 und 11. Januar 1973.
+- Benners Muster sind feste Zyklen, nicht Elliott. Ob sie künftige Hochs immer abbilden, lässt der Text offen. Dieselbe Konfiguration wie damals gab es zuletzt in den 1920ern, parallel zur letzten fünften Elliott-Welle vom Cycle-Grad.
+- Die Stöße des Fortschritts sind nicht an eine zeitliche Periodizität gebunden, sondern an wiederholte Form.
+- Rohstoffpreistrends gehen ähnliche Aktienpreistrends im Allgemeinen um etwa ein Jahrzehnt voraus.
+- Ein Grand Supercycle von etwa 200 Jahren, nahezu vollendet, würde von drei Supercycle-Wellen über ein oder zwei Jahrhunderte korrigiert.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-11-29
 ---
 
 # Breakout
@@ -76,6 +76,10 @@ aktualisiert: 2026-11-01
 - Long, wenn das Open über dem Vortageshoch mal (1 plus 0,1 mal der um einen Tag verschobenen 90-Tage-Standardabweichung der Close-to-Close-Renditen) liegt; Short spiegelbildlich unter dem Vortagestief. Die Position ist plus 1 oder minus 1, die Rendite ist Position mal (Open minus Close) geteilt durch Open.
 - Dieselbe Strategie auf GBPUSD, mit Close um 17:00 Uhr ET und Open um 5:00 Uhr ET zur Londoner Eröffnung, ergibt vom 23. Juli 2007 bis 20. Februar 2012 eine APR von 7,2 Prozent und eine Sharpe Ratio von 1,3.
 - Die meisten Devisenmärkte sind von Freitag 17:00 Uhr bis Sonntag 17:00 Uhr geschlossen; dieses Wochenend-Gap ist ein natürliches Gap für die Strategie.
+- Die besten Elliott-Muster entstehen aus wichtigen langfristigen Ausbrüchen aus ausgedehnten seitwärtigen Basismustern, wie bei Kaffee, Sojabohnen, Zucker, Gold und Silber zu verschiedenen Zeiten in den 1970ern.
+- Zum Stand von 1978 sind wahrscheinlich zwei Primary-Wellen abgeschlossen, und die dritte Primary des Cycle ab 1974 sollte einen Ausbruch zu neuen Allzeithochs begleiten.
+- Der Ausbruch nach oben aus dem trägen inversen Schulter-Kopf-Schulter-Muster im Dow fiel auf Freitag, den 14. April 1978. Montag, der 17. April, war der explosive Tag mit einem Rekordumsatz von 63,5 Millionen Aktien.
+- Die Charts von Kmart und Houston Oil and Minerals brechen ihre langfristigen Unterstützungskanallinien erst, nachdem zufriedenstellende Wellenzählungen abgeschlossen sind.
 
 ## Funktionsweise
 

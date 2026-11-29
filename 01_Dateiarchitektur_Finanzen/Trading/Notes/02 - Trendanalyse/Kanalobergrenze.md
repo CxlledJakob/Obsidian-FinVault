@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Kanalobergrenze
@@ -26,6 +26,17 @@ aktualisiert: 2026-10-30
 - Solange jedes neue Pivot-Hoch über dem vorherigen liegt, bleibt die obere Begrenzung intakt und die Position wird gehalten.
 - Ein Pivot-Hoch auf gleicher Höhe oder darunter ist das Zeichen, dass die Obergrenze nicht mehr trägt und eine zweite Stauzone beginnen kann.
 - Die klassischen Kanalinien aus drei fertigen Stufen zeichnen dieselbe Obergrenze erst, wenn der Trend schon weit gelaufen ist.
+- Sind Welle eins und drei normal, prognostiziert die obere Parallele das Ende von Welle fünf am genauesten, wenn sie den Gipfel von Welle drei berührt. Vorher schätzt die Parallele zur Linie durch 1 und 3, gelegt durch Punkt 2, die Grenze der vierten Welle.
+- Ist Welle drei fast senkrecht, kann die Parallele von ihrem Top zu hoch liegen. Nützlicher ist dann die Parallele zur Basislinie, die das Top von Welle eins berührt.
+- Beide möglichen oberen Linien können gezeichnet werden, damit Zählung und Volumen dort besonders geprüft werden.
+- Nähert sich die fünfte Welle der oberen Trendlinie bei nachlassendem Volumen, trifft sie die Linie oder bleibt davor. Hohes Volumen zeigt einen möglichen Throw-over, den Durchstoß der oberen Linie.
+- Ein Throw-over wird durch die sofortige Umkehr zurück unter die Linie bestätigt. Vorher kann eine kleine vierte Welle unmittelbar unter der Parallele seitwärts laufen.
+- Throw-overs großen Grades durchstoßen manchmal die Kanäle kleineren Grades nach oben, sodass die kleineren Wellen während des Throw-overs schwer zu erkennen sind.
+- Auf arithmetischer Skala beschleunigt der Bullenmarkt der 1920er über die Obergrenze hinaus. Sein richtiger Kanal, 1921 bis 1929, liegt auf Semilog. Auf Semilog bleibt der Bullenmarkt der 1930er weit unter der Obergrenze; 1932 bis 1937 wird arithmetisch gezeichnet.
+- In fallenden Märkten gelten dieselben Throw-over-Eigenschaften an der entsprechenden Grenze.
+- Welle V hat die obere Linie des parallelen Trendkanals erreicht, der achtzehn Jahre zuvor gezeichnet wurde.
+- Im Throw-over geht Welle [5] über die langfristigen Trendlinien hinaus.
+- Der Markt kann die obere Linie kurzfristig erneut berühren; die Einordnung als Gipfel der Welle V bleibt bestehen.
 
 ## Funktionsweise
 

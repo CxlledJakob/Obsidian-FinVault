@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Schulter-Kopf-Schulter
@@ -49,6 +49,11 @@ aktualisiert: 2026-10-30
 - Bulkowski fand das Muster profitabel, aber ohne objektive Definition und ohne backtestbare Ein- und Ausstiegsregeln, also als subjektive Technische Analyse, und ohne Anpassung an den Trend des Gesamtmarkts.
 - Eine in Kapitel 3 zitierte Studie hat das Schulter-Kopf-Schulter-Muster zumindest in einer Form testbar gemacht.
 - Die Evidenz dieser Studie widerspricht der Wirksamkeit des Schulter-Kopf-Schulter-Musters.
+- Das Schulter-Kopf-Schulter-Muster ist in einem normalen Elliott-Top erkennbar.
+- Ein Schulter-Kopf-Schulter-Muster, das nicht aufgeht, kann unter Elliott ein Expanded Flat sein.
+- Das abnehmende Volumen, das eine Schulter-Kopf-Schulter-Formation gewöhnlich begleitet, ist mit dem Wellenprinzip vereinbar.
+- Im normalen Elliott-Top hat Welle 3 das schwerste Volumen, Welle 5 etwas leichteres, und Welle b bei Intermediate-Grad oder darunter gewöhnlich noch leichteres.
+- In der Entsprechung als Expanded Flat hat die Impulswelle das höchste Volumen, Welle b gewöhnlich etwas weniger und Welle vier von c das geringste.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Welle 3
@@ -31,6 +31,47 @@ aktualisiert: 2026-10-30
 - Die 162-Prozent-APP ist ein typisches Ziel von Welle 3.
 - Solange das Welle-3-Tief nicht genommen ist, bleibt der Stop der Restposition relativ weit vom Markt.
 - Erst nachdem dieses Tief genommen ist, wird der Stop über das folgende Welle-4-Hoch gesetzt.
+- Von den ungeraden Wellen ist gewöhnlich Welle 3 länger als die beiden anderen.
+- Welle 3 handelt immer über das Ende von Welle 1 hinaus.
+- Welle 3 ist im Preis oft die längste und nie die kürzeste der Aktionswellen 1, 3 und 5. Erfüllt ist das, sobald sie prozentual weiter läuft als Welle 1 oder Welle 5; fast immer gilt es auch arithmetisch.
+- In einem Impuls ist Unterwelle 3 eigens ein Impuls. Die Aktionsunterwellen sind selbst motiv.
+- Am Aktienmarkt ist Welle 3 die am häufigsten erweiterte Welle.
+- Die dritte Welle einer erweiterten dritten Welle ist typischerweise selbst eine Extension. Third of a Third ist der kraftvolle Mittelabschnitt innerhalb einer Impulswelle.
+- Ist die scheinbare Welle 3 kürzer als Welle 1 und kürzer als Welle 5, ist die Beschriftung unzulässig und fast immer als entstehende erweiterte Welle (3) neu zu zählen. Die frühen Stadien einer solchen Extension so zu bezeichnen, ist der nützlichste Echtzeit-Leitfaden der Impulszählung in diesem Kurs.
+- Erstreckt sich Welle 3, soll Welle 5 einfach gebaut sein und Welle 1 ähneln.
+- Welle 4 läuft nie mehr als 100 Prozent von Welle 3 zurück.
+- Eine Truncation folgt oft auf eine ausgedehnt starke dritte Welle.
+- Zusammen mit den Regeln, dass Welle 3 nie die kürzeste Aktionswelle ist und Welle 4 Welle 1 nicht überlappen darf, ist die Häufigkeit der Welle-3-Extension für die Deutung in Echtzeit besonders wichtig.
+- Dritte Wellen sind stark und breit, und der Trend ist unverkennbar. Zunehmend günstige Fundamentaldaten kommen hinzu, wenn das Vertrauen zurückkehrt.
+- Sie erzeugen gewöhnlich das größte Volumen und die größte Preisbewegung und sind am häufigsten die erweiterte Welle einer Serie.
+- Die dritte Welle einer dritten Welle ist der beweglichste Kraftpunkt jeder Wellenfolge. Solche Punkte erzeugen ausnahmslos Ausbrüche, Continuation-Gaps, Volumenausweitungen, außergewöhnliche Breite, große Dow-Theory-Bestätigungen und davonlaufende Kurse, mit großen Gewinnen der jeweiligen Zeiteinheit des Grades.
+- Praktisch alle Aktien nehmen an dritten Wellen teil. Neben der Persönlichkeit der B-Wellen liefert die der dritten Wellen die wertvollsten Hinweise auf die Zählung, während sie läuft.
+- Eine lange Welle drei, deren Welle vier deutlich über dem Top von Welle eins endet, muss als Fünf gezählt werden.
+- Die Gleichheit der beiden nicht erweiterten Wellen gilt besonders, wenn die dritte die Extension ist. Von 1942 bis 1966 gewann die dritte Primary-Welle 324 Prozent in 126 Monaten, weit entfernt von Welle [1] mit 129 Prozent in 49 Monaten und Welle [5] mit 80 Prozent in 40 Monaten.
+- Ist Welle drei fast senkrecht, kann eine Kanalparallele von ihrem Top zu hoch liegen. Dann ist die Parallele durch das Top von Welle eins nützlicher.
+- In normalen fünften Wellen unter Primary ist das Volumen geringer als in der dritten. Ist es gleich oder größer, ist die fünfte erweitert. Dass dritte und fünfte beide erweitert sind, ist selten.
+- Fünfte Wellen sind in der Breite immer weniger dynamisch als dritte. Fallende C-Wellen sind dritte Wellen und haben die meisten ihrer Eigenschaften.
+- Innerhalb dritter Wellen tendieren erste und fünfte Unterwelle zu Gleichheit in Zeit und Ausmaß.
+- Prechters Zählung vom November 1976 hielt die im Oktober 1975 begonnene dritte Primary-Welle für nicht abgeschlossen und den Abschnitt Oktober 1975 bis März 1976 für drei Wellen, nicht für fünf.
+- Welle (III) ist extended, entspricht der dynamischsten Periode der US-Geschichte und lässt sich in fünf Subwellen teilen, einschließlich eines Expanding Triangle in der vierten Cycle-Position.
+- Welle III von 1942 bis 1965(6) ist eine Extension: der Dow stieg in 24 Jahren nahezu 1000 Prozent. Ihre Welle [3] ist die längste Primary-Welle und selbst eine Extension.
+- Die dritte Primary des Cycle ab 1974 sollte einen Ausbruch zu neuen Allzeithochs begleiten. Zwei Primary-Wellen sind abgeschlossen, der Markt zeichnet die dritte.
+- Die dritte Subwelle von Welle A im Rückgang 1929 enthielt in charakteristischer Weise den Crash vom 29. Oktober 1929.
+- Ein Fünfer scheitert, wenn die angebliche dritte Subwelle zu kurz ist. Das ist neben der Überlappung der Grund, den Rückgang von Januar 1973 bis Dezember 1974 nicht als Fünfer zu zählen.
+- Beim Kaffee teilen die Anstiege bis zum Hoch von Welle (3) und von Welle 3 den Bullenmarkt im Goldenen Schnitt in gleichen Abständen. Beide Hochs können als Top von Welle [3] gelten.
+- Die dritte Welle des Anstiegs ab 1942, von Juni 1949 bis Januar 1960, ist nach Frost eine Extension der Primärzyklen.
+- Die dritte Grand-Supercycle-Welle beginnt bei den Rohstoffpreisen um 1760, etwa ein Jahrzehnt vor dem Aktienmarktfenster 1770–1790, das mit 1789 bezeichnet ist, und fällt mit der Industrial Revolution 1750–1850 zusammen.
+- Bei den beschriebenen Rohstoff-Bullenmärkten ist die Messeinheit die Länge des Anstiegs vom Beginn bis zum Hoch der Welle 3.
+- Diese Länge, multipliziert mit 1,618, ergibt die Distanz vom Ende der Welle 3 bis zum Hoch der Welle 5.
+- Dieselbe Länge ist das 0,618-Fache der Welle 5, gemessen vom Hoch der Welle 3, vom Tief der Welle 4 oder von einem Punkt dazwischen.
+- Ein Punkt innerhalb der Welle 4 teilt darüber den gesamten Anstieg im Goldenen Schnitt.
+- Im normalen Elliott-Top hat Welle 3 das schwerste Volumen.
+- Hohes Volumen und Gaps begleiten im Allgemeinen die Ausbrüche dritter Wellen.
+- Günstige Fundamentaldaten kehren in Welle 3 zurück und sind eindrucksvoller als die der Welle 5.
+- Die erste Welle einer kraftvollen dritten Welle vom Intermediate-Grad soll keine unterdurchschnittliche Breite haben.
+- Welle V kann eine klar definierte Extension innerhalb von Welle [3] enthalten, unterteilt in (1), (2), (3), (4) und (5).
+- Welle III ist die extendierte Welle, wie es am häufigsten der Fall ist.
+- Innerhalb der Subwelle III ist die Primary-Welle [2] ein Zigzag und die Primary-Welle [4] ein Expanded Flat.
 
 ## Funktionsweise
 
@@ -58,6 +99,11 @@ aktualisiert: 2026-10-30
 - Am wichtigsten davon sind das 38,2%- oder das 61,8%-APP.
 - Das 100%-APP der Wellen 1 bis 3 wird selten erreicht, außer bei Fifth-Wave-Extensions an Rohstoffmärkten.
 - Im Beispiel wurde die Spanne der Wellen 1 bis 3 von Punkt 0 bis 3 gemessen und vom Extrem der Welle 4 mit 38,2 % und 61,8 % projiziert.
+- Ist Welle 3 extended, tendieren Welle 1 und Welle 5 zu Gleichheit oder einem Verhältnis von 0,618.
+- Alle drei Motive-Wellen sind durch Gleichheit, 1,618 oder 2,618 verbunden, gewöhnlich in Prozent und auf der Semilog-Skala.
+- Welle III von 1942 bis 1966 gewann 971,7 Prozent, das 2,618-Fache des Gewinns von Welle I 1932–1937 mit 371,6 Prozent.
+- Die Länge von Welle 5 kann sich per Fibonacci-Verhältnis auf die Länge von Welle 1 bis Welle 3 beziehen. Ohne Extension von Welle 5 sind es 0,382 und 0,618.
+- Im idealisierten Beispiel gilt [4] = 0,382 × [3] und [5] = 0,618 × die Strecke von [0] bis [3].
 
 ## Risiken und Grenzen
 
@@ -74,6 +120,8 @@ aktualisiert: 2026-10-30
 - Ein ES-Teilausstieg lag nahe dem 38,2-Prozent-Retracement der Welle 3, der zweite nahe 50 Prozent.
 - USD/CAD machte ein kurzfristiges Tief erst an der 162-Prozent-APP, dem typischen Welle-3-Ziel.
 - Der Stop der verbliebenen Short-Einheit wurde erst nach dem Bruch des Welle-3-Tiefs vom 24. Januar auf ein paar Pips über das Hoch vom 28. Januar gesetzt.
+- Beim Gold ist der Anstieg von 90 $ bis zum Hoch der Welle [3] die Basis: mal 0,618 gleich 55,62 $, addiert zum Hoch der Welle III bei 125 $ gleich 180,62 $, bei einem Hoch der Welle V von 179,50 $.
+- Bei den Sojabohnen ergibt der Gewinn bis zum Hoch der Welle 3 von 3,20 $ mal 1,618 den Betrag 5,20 $, addiert zum Tief in der Welle 4 bei 5,70 $ das Ziel 10,90 $.
 
 ## Unterschiedliche Quellenpositionen
 

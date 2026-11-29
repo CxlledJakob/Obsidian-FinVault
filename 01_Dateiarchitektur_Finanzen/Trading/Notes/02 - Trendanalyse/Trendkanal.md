@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Trendkanal
@@ -28,6 +28,16 @@ aktualisiert: 2026-10-30
 - Derselbe Kanal wird hier aufgebaut, während die Position schon läuft. Das Endergebnis sieht gleich aus, der Weg ist ein anderer.
 - Ein Pivot-Hoch auf oder unter dem vorherigen, mit einem folgenden ähnlichen Pivot-Tief, hebt den Kanal in eine zweite Stauzone auf, bis der nächste Bruch die Richtung klärt.
 - Roberts’ Random-Walk-Charts zeigten Trendkanäle, obwohl ein Random Walk definitionsgemäß keine echten Trends enthält.
+- Parallele Trendkanäle markieren typischerweise die obere und untere Grenze von Impulswellen, oft mit dramatischer Genauigkeit, und werden im Voraus gezeichnet, um Ziele zu bestimmen.
+- Der erste Kanal braucht mindestens drei Punkte. Nach dem Ende von Welle drei werden 1 und 3 verbunden und eine Parallele durch 2 gezogen. Das schätzt Welle vier. Für Welle fünf werden, wenn nötig, die Enden von Welle zwei und vier verbunden; bei normalen Wellen eins und drei berührt die obere Parallele den Gipfel von Welle drei.
+- Ist Welle drei fast senkrecht, kann die Parallele von ihrem Top zu hoch sein. Dann ist die Parallele zur Basis durch das Top von Welle eins nützlicher. Beide oberen Linien können zugleich gezeichnet werden.
+- Bei fallendem Volumen in die obere Linie endet Welle fünf an der Linie oder davor. Bei hohem Volumen ist ein Throw-over möglich, gelegentlich durch ein Throw-under von Welle 4 oder von Welle zwei der 5 angekündigt und durch die sofortige Rückkehr unter die Linie bestätigt.
+- Wellen desselben Grades bilden den richtigen Kanal nur auf der passenden Skala. 1921 bis 1929 ist auf Semilog, 1932 bis 1937 auf arithmetischer Skala nahezu perfekt. Beide Märkte vervielfachen den Kurs ähnlich, sechsmal und fünfmal, beide haben erweiterte fünfte Wellen, und der dritte Gipfel liegt jeweils um denselben Prozentsatz über dem Tief.
+- Liegt der Kurs nicht in zwei Parallelen der benutzten Skala, wird gewechselt. Die Frage, welche Skala den parallelen Kanal tragen soll, ist als feste Lehre offen. Immer beide benutzen.
+- Die Notwendigkeit der Semilog-Skala zeigt eine beschleunigende Welle. Je größer der Grad, desto nötiger ist Semilog gewöhnlich. Für Stundenwellen bleibt die arithmetische Skala akzeptabel.
+- Throw-overs großen Grades durchstoßen manchmal die Kanäle der kleineren Grade nach oben.
+- Der parallele Trendkanal, achtzehn Jahre vor März 1997 in Elliott Wave Principle gezeichnet, wird von Welle V an seiner oberen Linie erreicht.
+- Welle [5] trifft ihre langfristigen Trendlinien und geht in einem Throw-over darüber hinaus.
 
 ## Funktionsweise
 
