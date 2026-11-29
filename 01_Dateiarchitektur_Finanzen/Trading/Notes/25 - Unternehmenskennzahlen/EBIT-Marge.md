@@ -50,5 +50,11 @@ aktualisiert: 2026-10-26
 
 ## Quellen und Fundstellen
 
+- Expectations Investing_ Reading Stock Prices for Better -- Michael J_ Mauboussin; Alfred Rappaport -- Heilbrunn Center for Graham & Dodd Investing -- isbn13 9780231554848 -- f484613c09ae9440733e6de2b85f04a2 -- Anna’.pdf, S. 39–58 → [[Trading/Pilot/blocks/expectations-investing/expectations-investing-block-003-p039-p058|S. 39–58]]
+- Expectations Investing_ Reading Stock Prices for Better -- Michael J_ Mauboussin; Alfred Rappaport -- Heilbrunn Center for Graham & Dodd Investing -- isbn13 9780231554848 -- f484613c09ae9440733e6de2b85f04a2 -- Anna’.pdf, S. 58–77 → [[Trading/Pilot/blocks/expectations-investing/expectations-investing-block-004-p058-p077|S. 58–77]]
+- Expectations Investing_ Reading Stock Prices for Better -- Michael J_ Mauboussin; Alfred Rappaport -- Heilbrunn Center for Graham & Dodd Investing -- isbn13 9780231554848 -- f484613c09ae9440733e6de2b85f04a2 -- Anna’.pdf, S. 96–115 → [[Trading/Pilot/blocks/expectations-investing/expectations-investing-block-006-p096-p115|S. 96–115]]
+- Expectations Investing_ Reading Stock Prices for Better -- Michael J_ Mauboussin; Alfred Rappaport -- Heilbrunn Center for Graham & Dodd Investing -- isbn13 9780231554848 -- f484613c09ae9440733e6de2b85f04a2 -- Anna’.pdf, S. 115–134 → [[Trading/Pilot/blocks/expectations-investing/expectations-investing-block-007-p115-p134|S. 115–134]]
+- Expectations Investing_ Reading Stock Prices for Better -- Michael J_ Mauboussin; Alfred Rappaport -- Heilbrunn Center for Graham & Dodd Investing -- isbn13 9780231554848 -- f484613c09ae9440733e6de2b85f04a2 -- Anna’.pdf, S. 153–172 → [[Trading/Pilot/blocks/expectations-investing/expectations-investing-block-009-p153-p172|S. 153–172]]
+- Expectations Investing_ Reading Stock Prices for Better -- Michael J_ Mauboussin; Alfred Rappaport -- Heilbrunn Center for Graham & Dodd Investing -- isbn13 9780231554848 -- f484613c09ae9440733e6de2b85f04a2 -- Anna’.pdf, S. 172–191 → [[Trading/Pilot/blocks/expectations-investing/expectations-investing-block-010-p172-p191|S. 172–191]]
 
 ## Verwandte Themen
