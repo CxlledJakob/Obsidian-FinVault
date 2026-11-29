@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/25 - Unternehmenskennzahlen/25 - Unternehmenskennzahlen|25 - Unternehmenskennzahlen]]"
 weitere_hauptthemen: []
 unterthema: "Bewertung"
@@ -10,19 +10,21 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # EV-to-EBIT
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- EV/EBIT ist der Marktwert des Eigenkapitals plus die Nettoschulden, geteilt durch EBIT. Das ist das unleverage Kurs-EBIT-Verhältnis, ein Enterprise-Multiple. Der Zähler ist der Marktwert der Firma.
+- EBIT ist der Gewinn vor Zinsen und Steuern, gerechnet als Gewinn plus Nettozins- und Steueraufwand. Leverage erzeugt diesen Gewinn nicht, deshalb steht der Unternehmenswert und nicht nur der Eigenkapitalwert im Zähler.
+- Nettoschulden sind die gesamten Schuldverpflichtungen abzüglich verzinslicher Wertpapiere im Vermögen. Ihr Buchwert nähert typischerweise den Marktwert an.
+- Perzentile des Kurs-EBIT-Verhältnisses US-gelisteter Firmen 1963 bis 2003: das 75. bei 15,3, der Median bei 9,9, das 25. bei 6,6, das 5. bei 3,3. Das 95. ist negativ, weil Firmen mit negativem EBIT als hohes Multiple gelten. Quelle Compustat.
 
 ## Funktionsweise
 

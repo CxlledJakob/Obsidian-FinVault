@@ -19,6 +19,10 @@ aktualisiert: 2026-11-29
 ## Kurzdefinition
 
 - Das Shiller-CAPE über zehn Jahre ist der S&P 500 geteilt durch den Durchschnitt von zehn Jahren Unternehmensgewinnen. Der aktuelle Wert wird mit dem langfristigen Durchschnitt von etwa 17 verglichen.
+- Das Kurs-Gewinn-Verhältnis setzt den Wert der erwarteten künftigen Gewinne ins Verhältnis zum laufenden Gewinn und bepreist damit das Gewinnwachstum.
+- Das Trailing-Kurs-Gewinn-Verhältnis ist der Cum-Dividend-Kurs geteilt durch den laufenden Gewinn, also (Kurs plus Dividende) geteilt durch den Gewinn. Das Forward-Verhältnis ist der Kurs geteilt durch den Gewinn ein Jahr voraus.
+- Das Trailing-Kurs-Gewinn-Verhältnis ist der Kurs je Aktie geteilt durch den jüngsten Jahresgewinn je Aktie. Das rollierende Verhältnis teilt durch die Summe der Gewinne je Aktie der jüngsten vier Quartale.
+- Das Forward enterprise Kurs-Gewinn-Verhältnis ist der Wert der Operationen geteilt durch den Forward operating income.
 
 ## Kernaussagen
 
@@ -151,6 +155,134 @@ aktualisiert: 2026-11-29
 - Unternehmen und Anleger verknüpfen die Rendite eines Rückkaufs oft falsch mit dem Kehrwert des Kurs-Gewinn-Verhältnisses.
 - Beispiel der fehlerhaften Rechnung: Der Konsens erwartet 1 Dollar Gewinn je Aktie, der Kurs ist 25 Dollar, das Kurs-Gewinn-Verhältnis ist 25. Je zurückgekaufter Aktie scheint 1 Dollar Gewinn auf 25 Dollar zu entfallen, eine Rendite von 4 Prozent.
 - Ein Kurs-Gewinn-Verhältnis lässt sich nicht verlässlich auf die Eigenkapitalkosten abbilden. Das Multiple ist eine Kurzform und enthält neben dem Diskontsatz Umsatzwachstum, operative Margen, Investitionsbedarf und die Nachhaltigkeit des Wettbewerbsvorteils.
+- Es besteht die Gefahr, zu viel für Gewinne zu zahlen. Die Bewertung über Gewinne verlangt deshalb Vorsicht.
+- Die Leitfragen sind, was das Kurs-Gewinn-Verhältnis einer Firma sagt, was es bestimmt und wie man berechnet, welches Kurs-Gewinn-Verhältnis es sein sollte.
+- Die erste Auflage von 1999 stellte die damals hohen Kurs-Gewinn-Verhältnisse der Blase mit Fundamentalanalyse infrage. Die Episode gilt als historische Lektion in Überbewertung.
+- Der Aktienmarkt fokussiert auf Gewinne. Die Gewinnprognosen von Analysten und Management treiben die Kurse, und weicht der gemeldete Gewinn von den Schätzungen ab, reagiert der Kurs entsprechend. Buy earnings ist das Mantra des Investierens.
+- Kapitel 6 behandelt das Konzept hinter dem Kurs-Gewinn-Verhältnis und warnt davor, zu viel für Gewinnwachstum zu zahlen. Die Bewertung wird dort von der Kurs-Buchwert-Bewertung zur Kurs-Gewinn-Bewertung geführt.
+- Nach Kreditkrise und Kurseinbruch liegen die Preismultiplikatoren unter den historischen Benchmarks. Die Analyse gilt dem Infrage stellen von Unterbewertung ebenso wie von Überbewertung, und gedrückte Preise können wie Blasen eine Zeit lang andauern.
+- Der historische Durchschnitt des Kurs-Gewinn-Verhältnisses des S&P 500 ist 16. Verhältnisse über 30 legen nahe, dass Aktien zu teuer sind. Der Fundamentalanleger prüft anschließend, ob höhere Verhältnisse inzwischen gerechtfertigt sind.
+- Ein niedriges Kurs-Gewinn-Verhältnis ist keine Unterbewertung für sich. General Motors notierte 2000 bei 8,5 und Ford bei 5,0. General Motors fiel von 80 Dollar je Aktie im Jahr 2000 auf 4 Dollar 2008 und ging in die Insolvenz, Ford von 29 auf 3 Dollar. Wer nur den Gewinn heranzieht, riskiert, zu viel zu zahlen.
+- Dell notierte für das Geschäftsjahr 2000 bei einem Kurs-Gewinn-Verhältnis von 87,9, bei 1,7 Milliarden Dollar Gewinn und 25,3 Milliarden Umsatz und einem Marktwert von 146,4 Milliarden Dollar. Das Verhältnis des S&P 500 lag bei 33, gegen einen historischen Durchschnitt von 16, und das der Mikrocomputer-Aktien insgesamt bei 40. Der Kurs fiel von 58 Dollar im Jahr 2000 auf 29 Dollar 2003, ein Verlust von 50 Prozent, und stand 2011 bei 14 Dollar.
+- Gute Firmen können schlechte Käufe sein. Der intuitive Anleger erkennt Dell als gutes Unternehmen und kauft zuversichtlich. Beim 88-Fachen des Gewinns ist das teuer. Der passive Anleger ignoriert die Verhältnisse und hält beide Seiten für angemessen bepreist. Bei einem derart außergewöhnlichen Verhältnis riskiert sie, zu viel zu zahlen.
+- Cisco Systems hatte 1999 einen Marktwert von einer halben Billion Dollar und ein Kurs-Gewinn-Verhältnis von 135. Es hat nie eine Firma mit großem Marktwert gegeben, die mit einem Verhältnis über 100 gehandelt wurde.
+- Das durchschnittliche Kurs-Gewinn-Verhältnis der Nifty Fifty lag 1972 bei 37, weit unter den über 300 der NASDAQ-100-Aktien im Jahr 2000, aber erheblich über dem damaligen historischen Durchschnitt von 13. Das Verhältnis des S&P 500 fiel von 18,3 im Jahr 1972 auf 7,7 im Jahr 1974. Der FT-30 in London fiel von 543 im Mai 1972 auf 146 im Januar 1975.
+- Die Finanzkrise senkte den Marktwert der Aktien 2008 um 37 Prozent. Der S&P 500 fiel von 1500 Mitte 2007 auf unter 700 im März 2009, und die Kurs-Gewinn-Verhältnisse fielen unter 10. 2011 standen sie bei 12, und Dell, Microsoft, Cisco sowie andere im Jahr 2000 teuer bewertete Firmen notierten bei 10 und weniger.
+- Mitte der 1970er fiel das Kurs-Gewinn-Verhältnis des S&P 500 unter 7. Das war der Zeitpunkt zu fragen, ob Aktien billig sind. Penman behandelt ein normales Forward- und ein normales Trailing-Verhältnis, ein schlechtes Kurs-Gewinn-Modell, die Verankerung des Werts an den Gewinnen, das Fed-Modell und PEG-Verhältnisse.
+- Ist der Gewinn der Anker, lautet die Bewertung Wert gleich Gewinn plus zusätzlicher Wert. Der zusätzliche Wert ergibt das innere Kurs-Gewinn-Verhältnis, das Vielfache des Gewinns, das das Eigenkapital wert ist. Der Fundamentalist bestimmt dieses innere Verhältnis ohne Bezug auf Marktpreise.
+- Ein Kurs-Gewinn-Verhältnis zeigt die Markterwartung des künftigen Gewinnwachstums. Spekulation über Wachstum ist einer der Hauptgründe der Überbewertung. Die Bewertung muss davor schützen, zu viel für Wachstum zu zahlen.
+- Das Kurs-Gewinn-Verhältnis ist der Kehrwert der Earnings Yield. Penman vergleicht diese Rendite mit einer normalen Aktienrendite von etwa 10 Prozent. Das Verhältnis des S&P 500 lag Ende der 1990er bei bis zu 33 im Jahr 1999 und in den 1970ern bei 8.
+- Wer eine Gewinnprognose mit einem vom Markt beobachteten Kurs-Gewinn-Verhältnis multipliziert, nutzt den Preis, um den Preis infrage zu stellen. Nach dem iPad-Start, Apple bei 380 Dollar, führte eine Schätzung von 28,82 Dollar Gewinn je Aktie für 2011, über dem Schnitt der anderen Analysten, mal dem durchschnittlichen Verhältnis der letzten drei Jahre von 19 auf ein Kursziel von 548 Dollar und eine Kaufempfehlung. Ist 19 eine Fehlbewertung, wird sie fortgeschrieben.
+- Multiple-Screening kauft niedrige und verkauft hohe Kurs-Gewinn-Verhältnisse, nutzt aber nur ein oder zwei Informationsstücke. Die niedrigen Verhältnisse von General Motors und Ford zeigen, wie das in Schwierigkeiten bringt.
+- In der Gewinnwachstumsanalyse ist der Wert gleich den kapitalisierten Gewinnen plus dem Barwert des erwarteten abnormalen Gewinnwachstums. Das ist die prognosebasierte Bestimmung des Vielfachen.
+- Das Kurs-Gewinn-Verhältnis setzt den aktuellen Kurs ins Verhältnis zum Gewinn. Der Zähler ist die Markterwartung des Wertzuwachses aus künftigen Umsätzen, also der künftigen Gewinne. Der Nenner ist der Wertzuwachs aus den laufenden Umsätzen.
+- Das Verhältnis vergleicht damit erwartete künftige Gewinne mit den laufenden Gewinnen und bildet das erwartete Gewinnwachstum ab. Deutlich mehr künftige als laufende Gewinne sprechen für ein hohes Verhältnis, weniger künftige Gewinne für ein niedriges.
+- Die Fundamentalanalyse beurteilt das erwartete Gewinnwachstum, schätzt das innere Verhältnis und stellt es dem Verhältnis des Marktes gegenüber, um dessen Erwartungen zu prüfen.
+- Für an US-Börsen gehandelte Firmen mit Marktkapitalisierung über 200 Millionen Dollar und positivem Gewinn, 1963 bis 2010, waren die Verhältnisse in den 1970er Jahren niedrig, Mediane unter 10, und in den 1990er Jahren deutlich höher, Mediane bis 20. Der Median liegt typischerweise über 10. In den 1960er Jahren waren sie ebenfalls hoch. Quelle ist Compustat.
+- Die Verhältnisse von S&P 500 und Dow lagen Mitte der 1970er Jahre in der Größenordnung von 7 bis 10 und in den 1990er Jahren deutlich über 20. Das Verhältnis des S&P 500 erreichte im Jahr 2000 den Wert 33, stand 2010 bei 16,3 und betrug im Durchschnitt der letzten 50 Jahre 16,2.
+- Nike notierte 2010 bei 74 Dollar je Aktie. Auf den Gewinn je Aktie von 3,93 Dollar ergab das ein Verhältnis von 18,8. Die Aufgabe ist zu prüfen, ob die Prognosen der künftigen Gewinne dieses Multiple rechtfertigen, mit der Historie als Vergleichsmaß.
+- Der Median des Trailing-KGV US-gelisteter Firmen 1963 bis 2003 lag bei 15,2, der des Forward-KGV bei 13,1. Die Perzentile 5, 25 und 75 des Trailing-KGV lagen bei 5,9, 10,3 und 23,5. Das 95. Perzentil ist negativ, weil Verlustfirmen als hohes Multiple gelten. Quelle Compustat, Forward-Werte aus I/B/E/S.
+- Screening auf das Trailing-KGV, 1963 bis 2006: das niedrigste Fünftel, Verhältnis im Schnitt 7,1, rendierte 23,2 Prozent im Jahr, dann 10,8 und 18,1 Prozent, 14,7 und 14,9 Prozent, 31,3 und 12,1 Prozent. Das höchste Fünftel, Verluste mit einer Earnings Yield von minus 18,4 Prozent, rendierte 13,5 Prozent. Gewinne vor außerordentlichen und Sonderposten.
+- Zusammen mit dem Kurs-Buchwert-Verhältnis wird die Spanne größer. Im Fünftel mit niedrigem KGV reicht die Jahresrendite von 19,7 Prozent bei hohem Kurs-Buchwert bis 30,0 Prozent bei niedrigem. Im Fünftel mit hohem KGV reicht sie von 4,3 Prozent bei hohem Kurs-Buchwert bis 26,4 Prozent bei niedrigem. Penman und Reggiani, 2013.
+- Das Verhältnis ist der Kehrwert der Earnings Yield. Verschuldung erhöht diese Yield und senkt das Verhältnis, sodass ein niedriges Verhältnis Verschuldungsrisiko sein kann. Wie bei Anleihen kann eine höhere Yield höheres Risiko entlohnen.
+- Die Strategie war im Durchschnitt der Jahre erfolgreich, hat sich aber zeitweise umgekehrt, sodass das hohe Verhältnis mehr abwarf als das niedrige. Eine Leerverkaufsposition in hohen Verhältnissen wäre dann unbequem gewesen. Ob Anleger die Renditen im Voraus erwartet hätten oder die Strategie Glück hatte, ist offen.
+- Ein niedriges Verhältnis kann aus gutem Grund niedrig und die Aktie trotzdem teuer sein, ein hohes kann zu billig sein. General Motors hatte im Jahr 2000 ein Verhältnis von 8,5 und Ford von 5,0. Bis 2008 fiel General Motors von 80 auf 4 Dollar und ging in Konkurs, Ford von 29 auf 4,50 Dollar. Dell mit 87,9 im Jahr 2000 zu verkaufen, wäre richtig gewesen.
+- Trailing ist Kurs durch den jüngsten Jahresgewinn je Aktie. Rollierend ist der Kurs durch die Summe der letzten vier Quartale. Forward ist der Kurs durch die Prognose des nächsten Jahres. Hat die Vergleichsfirma einen Verlust, hat das Verhältnis wenig Bedeutung.
+- Das dividendenbereinigte Verhältnis setzt Kurs plus Jahresdividende je Aktie ins Verhältnis zum Gewinn je Aktie. Dividenden senken den Kurs, nicht den Nenner. Beim Forward-Verhältnis unterbleibt das, weil Dividenden spätere Gewinne senken.
+- Im Multiple-Screening ist eine Growth-Aktie eine Aktie mit hohem Multiple, eine Value-Aktie eine mit niedrigem Multiple. Eine Glamour-Aktie ist modisch und handelt zu hohen Multiples, eine Contrarian-Aktie ist aus der Mode und handelt zu niedrigen Multiples. Contrarian-Investoren sehen das hohe Multiple als Überbewertung und das niedrige als Unterbewertung.
+- Die Nifty Fifty der frühen 1970er, darunter Avon Products, Polaroid, Coca-Cola, McDonald’s, Walt Disney, American Express und Xerox, handelten mit Kurs-Gewinn-Verhältnissen von 70 bis 90, im Schnitt 42, während der S&P 500 beim 19-Fachen stand. Burton Crane schrieb, das Multiple von Xerox diskontiere nicht nur die Zukunft, sondern auch das Jenseits.
+- Viele dieser Nifty Fifty verloren im Bärenmarkt der 1970er erheblich an Wert. Avon fiel um 80 Prozent, ebenso Polaroid. Coca-Cola, IBM und Xerox fielen dramatisch.
+- Morgan Stanley veröffentlichte 1995 ein neues Nifty-Fifty-Set, das Coca-Cola, General Electric, Pfizer, Merck und Walt Disney enthielt, sämtlich schon in der Liste von 1972. Penman stellt die Multiples von 1972 neben die hohen Multiples der Technologieaktien Ende der 1990er und neben reife Qualitätstitel derselben Zeit.
+- Im September 1999 lagen hohe Kurs-Gewinn-Verhältnisse unter anderem bei Microsoft 64 und 90 Dollar, Dell 70 und 44 Dollar, Lucent 75 und 64 Dollar, America Online 168 und 104 Dollar, Cisco 110 und 68 Dollar, Motorola 95 und 87 Dollar, Time Warner 185 und 61 Dollar, Home Depot 51 und 69 Dollar, Mattel 72 und 21 Dollar.
+- Zur selben Zeit lagen niedrige Kurs-Gewinn-Verhältnisse im S&P 500 unter anderem bei Centex 7 und 28 Dollar, ITT Industries 2 und 32 Dollar, Seagate 7 und 30 Dollar, U.S. Airways 3 und 26 Dollar, Conseco 6 und 20 Dollar und Hilton 8 und 10 Dollar. Der Fall wurde im Oktober 1999 geschrieben, ohne den Ausgang zu kennen.
+- Im September 1999 handelten Microsoft, Dell, Yahoo! und AOL über dem 50-Fachen des Gewinns, während Luftfahrtfirmen beim 11-Fachen standen. Cordant notierte bei 32 Dollar auf einen rollierenden Zwölfmonatsgewinn von 4,11 Dollar je Aktie, Howmet bei 14 Dollar auf 1,21 Dollar. Manche Analysten nannten beide vernachlässigte Industrieaktien.
+- Das Verhältnis ist hoch, wenn deutlich höhere künftige Gewinne als die laufenden prognostiziert werden, und niedrig, wenn die künftigen Gewinne niedriger prognostiziert werden.
+- Während das Kurs-Buchwert-Verhältnis fragt, wie viel je Dollar Buchwert zu zahlen ist, fragt das Kurs-Gewinn-Verhältnis, wie viel je Dollar Gewinn zu zahlen ist.
+- Hohe Verhältnisse, sogenannte Wachstumsaktien, waren in Blasenphasen lohnend, weil Begeisterung und Momentum Kurse und Verhältnisse weiter trieben. Über alle Phasen wurden die Wachstumserwartungen nicht eingelöst, und hohe Verhältnisse lieferten niedrigere Renditen als niedrige und als breite Indizes.
+- Eine belastbare Bewertung bepreist Wachstum, das Wert schafft, und nicht Wachstum ohne Wertzuwachs, und sie legt weniger Gewicht auf den spekulativen langfristigen Fortführungswert.
+- Das normale Forward-Verhältnis ist 1 geteilt durch die geforderte Rendite: 20 bei 5 Prozent. Es gilt, wenn kein anormales Gewinnwachstum erwartet wird.
+- Wachsen die Cum-Dividend-Gewinne schneller als die geforderte Rendite, liegt das Forward-Verhältnis über dem normalen, langsamer darunter.
+- Das historische durchschnittliche Forward-Verhältnis des S&P 500 liegt bei etwa 15, das Trailing-Verhältnis bei etwa 16, die Gewinnwachstumsrate bei etwa 8,5 Prozent. Bei 10 Prozent geforderter Rendite wäre das normale Forward-Verhältnis 10.
+- Die historische Ausschüttungsquote von etwa 45 Prozent löst das Rätsel: 8,5 Prozent ist die Ex-Dividend-Rate, die Cum-Dividend-Rate liegt bei etwa 13 Prozent und damit über 10 Prozent, deshalb das Forward-Verhältnis über 10.
+- Das innere Forward-Verhältnis ist der berechnete Wert geteilt durch den Forward-Gewinn. Für Nike Ende 2006 beträgt es 53,18 geteilt durch 2,96, also 17,97.
+- Der Anker ist der kapitalisierte Gewinn, Gewinn geteilt durch die geforderte Rendite. Darüber kommt nur der Extra-Wert für Cum-Dividend-Wachstum über der geforderten Rendite.
+- Das normale Trailing-Verhältnis ist (1 plus geforderte Rendite) geteilt durch die geforderte Rendite. Beim Sparkonto ist es 1,05 geteilt durch 0,05, also 21, bei 10 Prozent 11, bei 12 Prozent 9,33.
+- Normales Forward-Verhältnis und normales Trailing-Verhältnis unterscheiden sich immer um 1,0. Die Differenz ist ein heutiger Dollar, der ein weiteres Jahr die geforderte Rendite verdient.
+- Die Dividendenanpassung ist nötig, weil die Dividende den Kurs im Zähler senkt und den Gewinn im Nenner nicht. Für das Forward-Verhältnis ist sie unnötig, weil die laufende Dividende Kurs und Forward-Gewinn beide senkt.
+- Veröffentlichte Trailing-Verhältnisse machen diese Anpassung nicht. Bei kleiner Dividende fällt das kaum ins Gewicht, bei hoher Ausschüttung hängen sie von der Dividende ab und nicht nur vom Gewinnwachstum.
+- Beim Sparkonto scheint das Trailing-Verhältnis nach Ausschüttung der 5 Dollar 100 geteilt durch 5 gleich 20 zu sein. Richtig ist 21: die 5 Dollar Gewinn erzeugen 105 Dollar Wert, ob sie im Konto bleiben oder entnommen werden.
+- Im Beispiel mit 10 Prozent ist das Trailing-Verhältnis 142,80 geteilt durch 12,00, also 11,90, über dem normalen von 11. Kapitalisiert wird mit 1,10 geteilt durch 0,10, nicht mit 1 geteilt durch 0,10. Ohne anormales Wachstum nach dem laufenden Jahr wäre es normal.
+- Das innere Forward-Verhältnis desselben Beispiels ist 133,71 geteilt durch 12,36, also 10,82, über dem normalen von 10, weil die Cum-Dividend-Gewinne mit 10,57 Prozent wachsen.
+- Ist das erwartete anormale Gewinnwachstum null, ist das Verhältnis normal. Für General Electric ab 2005 ein anormales Wachstum von null zu prognostizieren heißt, ein normales Verhältnis zu prognostizieren. Um 2008 war das Verhältnis von General Electric ungefähr normal.
+- Kurs-Gewinn-Verhältnisse sollen bei hohen Zinsen niedriger und bei niedrigen Zinsen höher sein, weil die geforderte Rendite mit den Zinsen schwankt. Bei hohen Zinsen Ende der 1970er und Anfang der 1980er waren die Verhältnisse niedrig, bei niedrigen Zinsen in den 1990ern relativ hoch.
+- Der Zusammenhang mit den Zinsen ist nicht stark, weil die Erwartungen des künftigen Gewinnwachstums für das Verhältnis wichtiger sind als Zinsänderungen. Die Abbildung zeigt Median-Verhältnisse und die Sätze einjähriger Treasury Bills.
+- Verschiebt die Bilanzierung Gewinn in die Zukunft, steigt das Trailing-Verhältnis und fällt das Forward-Verhältnis, der Wert bleibt gleich. Im Abschreibungsbeispiel fällt das Forward-Verhältnis von 10,82 auf 6,57 und das dividendenbereinigte Trailing-Verhältnis steigt von 11,90 auf 35,70.
+- Das Trailing-Verhältnis zeigt die erwarteten Gewinne aus künftigen Umsätzen relativ zu den Gewinnen, die aus den laufenden Umsätzen bereits erfasst sind.
+- Das Fed-Modell setzt im März 1998 eine Gewinnrendite von 4,75 Prozent, also ein Forward-Verhältnis von etwa 21, gegen 5,60 Prozent Treasury-Rendite, also ein Verhältnis von 17,86, und ignoriert dabei Risikounterschied und Wachstum nach dem Forward-Jahr.
+- Bei Kimberly-Clark lag das Trailing-Verhältnis im April 2008 bei 15 und galt historisch als niedrig, bei einem Kurs von 63,20 Dollar nach einem 52-Wochen-Hoch von 72,79 Dollar.
+- Das normale Forward-KGV und das normale Trailing-KGV unterscheiden sich immer um 1,0.
+- Die Formel, der Eigenkapitalwert geteilt durch den Forward-Gewinn sei 1 geteilt durch die Differenz aus Kapitalkostensatz und Wachstumsrate, kann zu Fehlern führen.
+- Das Gewinn-Kurs-Verhältnis des S&P 500 fiel von den späten 1970er- bis zu den späten 1990er-Jahren deutlich. Die Behauptung, daran zeige sich eine gesunkene geforderte Aktienrendite und der Kursanstieg gehe auf diesen Rückgang zurück, ist verdächtig.
+- Die Median-KGVs von 1963 bis 2010 waren in den 1970er-Jahren niedrig und in den 1960er- sowie den 1990er-Jahren hoch.
+- In den Jahren 2008 bis 2012 lagen die KGVs im Schnitt bei etwa 11 bis 12, obwohl die Renditen zehnjähriger Treasuries unter 3,5 Prozent lagen.
+- Eine Forward-Gewinnrendite von 12 Prozent gegen 7 Prozent auf eine zehnjährige Treasury ist nicht schon ein Kaufsignal. Die Empfehlung kann ein Fehler sein.
+- Anfang 2006 betrug das Forward-KGV des S&P 500 auf den Konsensgewinn 2006 genau 15,0, bei einem Indexstand von 1271. Das PEG auf Basis der Prognosen für 2007 betrug 1,47, die Ausschüttungsquote 27 Prozent.
+- Für General Electric Anfang 2008 deutet das geschätzte abnormale Gewinnwachstum 2009 darauf, dass die Aktie etwa zum normalen KGV notieren sollte. Kurs 26,75 Dollar, Gewinnprognosen 2,21 und 2,30 Dollar, Dividende 1,24 Dollar, geforderte Rendite 9 Prozent.
+- Um den kapitalisierten Gewinnen Wert hinzuzufügen und das Kurs-Gewinn-Verhältnis zu bestimmen, ist abnormales Gewinnwachstum zu prognostizieren.
+- Eine Aktie mit hohem KGV ist typischerweise eine mit hohen Erwartungen an das Gewinnwachstum. Ob sie deshalb höheres Risiko trägt und ob die CAPM-Betas dann höher sind, lässt das Kapitel offen.
+- Netflix notierte 2011 bei einem Forward-KGV von 42, der Kurs lag bei 157 Dollar.
+- Google notierte Mitte 2008 bei einem Forward-KGV von 26,5 und einem Kurs von 520 Dollar, bei einer fünfjährigen Konsens-Wachstumsrate des Gewinns je Aktie von 28 Prozent.
+- Cisco notierte Anfang 2010 bei einem Forward-KGV von 16,9. Anfang 2000 lag das KGV über 130, bei einer Marktkapitalisierung von über einer halben Billion Dollar, höher als die von Microsoft.
+- Kimberly-Clark notierte im März 2005 bei 64,81 Dollar. Gehandeltes Trailing- und Forward-KGV werden mit den normalen Verhältnissen bei 8,9 Prozent Eigenkapitalkosten verglichen. Die Analysten prognostizierten 8,0 Prozent Wachstum des Gewinns je Aktie pro Jahr. Ihre durchschnittliche Empfehlung lag bei 2,6 auf einer Skala von 1 bis 5, wobei 5 ein starker Kauf ist.
+- Das Kurs-Gewinn-Bewertungsmodell verlangt die Prognose des abnormalen Gewinnwachstums. Dieses Wachstum ist dasselbe wie das Wachstum der Residualgewinne. Residualgewinne hängen vom ROCE und vom Wachstum der Investition ab.
+- Die Wachstumsprognose ist ein kritischer Teil der Kurs-Gewinn-Bewertung und vermutlich der unsicherste Teil der Bewertung. Zuerst ist das im Kurs steckende Wachstum zu verstehen, dann mit der eigenen Prognose zu konfrontieren.
+- Bei der Beurteilung des Kurs-Gewinn-Verhältnisses ist das Übergewinnwachstum maßgeblich, nicht das Wachstum der ausgewiesenen Gewinne. Beide Wachstumsmessungen, Residualgewinn und Übergewinn, erkennen, ob Gewinnwachstum Wert hinzufügt.
+- Mehr als ein normales Kurs-Gewinn-Verhältnis zahlt man für Übergewinnwachstum. Das Übergewinnwachstum ist der Gewinn des Jahres plus die geforderte Rendite auf die Nettodividende des Vorjahres, minus die geforderte Aufzinsung des Vorjahresgewinns.
+- Wachsen die Gewinne nur mit der geforderten Rate, steigt das Kurs-Gewinn-Verhältnis nicht. Übergewinnwachstum ist gleich der Änderung der Residualgewinne und ist das relevante Wachstum für das Kurs-Gewinn-Verhältnis.
+- Gewinnwachstum aus Investition oder Bilanzierung, das keinen Wert schafft, ist durch die Belastung mit dem geforderten Gewinn aus dem zu bewertenden Teil herauszurechnen.
+- Ein normales Forward-KGV und ein normales Trailing-KGV lassen sich herleiten, indem man entweder Übergewinnwachstum von null oder kein Wachstum der Residualgewinne prognostiziert. Die Analyse des bisherigen Wachstums ist die Vorstufe dieser Beurteilung.
+- Ein normales Trailing-Kurs-Gewinn-Verhältnis ist die geforderte Aufzinsung geteilt durch die geforderte Rendite. Bei 10 Prozent ist das Cum-Dividend-Trailing-KGV 11 und das Forward-KGV 10.
+- Das Trailing-KGV zeigt die Differenz zwischen heutiger und künftiger Rentabilität und wird vom laufenden Gewinn beeinflusst. Ein außergewöhnlich gutes Jahr bei ansonsten starker Renditeprognose ergibt ein niedriges KGV. Vorübergehend gedrückte Gewinne bei schwachen, aber sich bessernden Aussichten ergeben ein hohes KGV.
+- Der Molodovsky-Effekt, nach Nicholas Molodovsky in den 1950er Jahren, ist die Wirkung transitorischer Gewinne auf das Kurs-Gewinn-Verhältnis. Das KGV hängt positiv mit dem künftigen Gewinnwachstum und negativ mit dem laufenden zusammen.
+- Sind die Gewinne vorübergehend hoch und nicht haltbar, ist je Gewinndollar weniger zu zahlen, das KGV ist niedrig. Sind sie vorübergehend gedrückt und können sich halten oder wachsen, ist ein höheres Multiple gerechtfertigt. Nach dem Auslaufen des transitorischen Effekts kann das KGV hoch sein, ohne dass viel Wachstum übrig bleibt.
+- Weil künftige Gewinne gekauft werden, ist das Forward-KGV der richtigere Ansatz. Forward-Gewinne sind von transitorischen Posten deutlich weniger betroffen. Die Analyse nachhaltiger Gewinne isoliert das Core-Ergebnis, das sich im Folgejahr halten lässt.
+- Ein hohes KBV ist nicht schon Wachstum. Für die Wachstumsbeurteilung ist das Kurs-Gewinn-Verhältnis maßgeblich, und um den transitorischen Effekt zu meiden, speziell das Forward-KGV. Ein Drittel der Firmen 1963 bis 2001 liegt nicht auf der Diagonalen von hohem KBV mit hohem KGV.
+- Das Enterprise- oder ungehebelte Kurs-Gewinn-Verhältnis bepreist den operativen Gewinn und zeigt, ob Gewinnwachstum aus dem Geschäft Wert schafft.
+- Es wird mit dem Modell des abnormalen Wachstums des operativen Gewinns berechnet.
+- Ist abnormales Gewinnwachstum null, ist das Eigenkapital der kapitalisierte Forward-Gewinn. Das ist ein normales Kurs-Gewinn-Verhältnis zur geforderten Rendite.
+- Leverage verändert das gehebelte Kurs-Gewinn-Verhältnis, weil Leverage die Eigenkapitalkosten und das ausgewiesene Gewinnwachstum verändert.
+- Wertschaffendes Wachstum kommt aus dem operativen Geschäft. Das Kurs-Gewinn-Verhältnis auf den operativen Gewinn ist deshalb aussagekräftiger als das auf den Gewinn nach Zinsen.
+- Das übliche Kurs-Gewinn-Verhältnis ist ein Vielfaches des Gewinns nach Nettozinsaufwand, also gehebelt. Es antizipiert auch Wachstum aus Leverage, das kein abnormales Wachstum ist und nicht bewertet wird.
+- Das Enterprise-Verhältnis bepreist den operativen Gewinn auf Basis des erwarteten Wachstums des operativen Gewinns.
+- Das Forward-Enterprise-Verhältnis ist der Wert des Geschäfts geteilt durch den operativen Gewinn des nächsten Jahres. Das Trailing-Enterprise-Verhältnis ist (Wert des Geschäfts plus Free Cashflow) geteilt durch den laufenden operativen Gewinn.
+- Das gehebelte Forward-Verhältnis ist das ungehebelte plus Earnings-Leverage mal (ungehebeltes Verhältnis minus Kehrwert der Nettokreditkosten).
+- Liegt die operative Gewinnrendite über den Kreditkosten, ist das gehebelte Verhältnis niedriger als das ungehebelte. Bei sehr hohem ungehebeltem Verhältnis ist das gehebelte höher.
+- Gehebelte Verhältnisse ändern sich mit dem Leverage, auch wenn der Eigenkapitalwert sich nicht ändert. Das Enterprise-Verhältnis schützt davor, für Wachstum aus Leverage zu viel zu zahlen.
+- Das Kurs-Gewinn-Verhältnis hängt nicht nur am Wachstum, sondern auch an den Kapitalkosten. Steigende Eigenkapitalkosten durch Leverage senken das gehebelte Forward-Verhältnis.
+- Das normale Forward-Enterprise-Kurs-Gewinn-Verhältnis bei Nullwachstum und 10 Prozent geforderter Rendite ist 10.
+- Konstantes Residualeinkommen bedeutet kein abnormales Gewinnwachstum und damit dieses normale Verhältnis.
+- Die Wachstumsbewertung verwendet einen Forward-Enterprise-Multiplikator auf den prognostizierten Betriebsgewinn. Er hängt am kumulativen operativen Wachstum im zweiten Jahr und am Wachstum der Netto-Betriebsvermögen.
+- Das Trailing-Kurs-Gewinn-Verhältnis des Eigenkapitals braucht die Dividende im Zähler.
+- Neben dem Enterprise-Kurs-Buchwert liefert die einfache Bewertung ein Enterprise-Kurs-Gewinn-Verhältnis, Gleichung 15.3, auf dem prognostizierten operativen Gewinn.
+- Im zweistufigen Modell ist der Wert der Operationen der operative Gewinn des nächsten Jahres mal einem Multiplikator aus kurzfristiger und langfristiger Wachstumsrate.
+- Für eine Kurs-Gewinn-Bewertung ist der Fokus das abnormale Wachstum des operativen Gewinns. Es ist nichts anderes als die Veränderung des residualen operativen Ergebnisses, sodass keine separate Prognose des Cum-Dividend-Gewinns und des dafür nötigen Free Cashflow gebraucht wird.
+- Bei 10 Prozent Kapitalkosten und einer Firma ohne Wertzuwachs sind das normale trailing KGV 11,0 und das normale Forward-KGV 10,0.
+- Das KGV eines Jahres wird als Wert plus Free Cashflow, geteilt durch das operative Ergebnis, gerechnet.
+- Bei konstanter Investition hebt konservative Bilanzierung das KGV nur im Aufbau; danach sind Ergebnis und Wert von der Methode unberührt, und das KGV ist wieder normal.
+- Bei wachsender Investition bleiben trailing und Forward-KGV unter konservativer Bilanzierung über den normalen Werten, weil die Gewinne niedriger sind und der Wert gleich bleibt.
+- Ein hohes Kurs-Buchwert-Verhältnis aus Forschung oder Marken bedeutet nicht schon ein hohes KGV.
+- Unter neutraler Bilanzierung sind trailing und Forward-KGV normal, bei konstanter, wachsender und rückläufiger Investition.
+- Ein übernormales KGV ist angebracht, wenn positives abnormales operatives Ergebniswachstum erwartet wird, und konservative Bilanzierung bei wachsender Investition erzeugt genau dieses Wachstum.
+- Bei rückläufiger Investition liegt das KGV unter konservativer Bilanzierung unter dem normalen Wert und unter liberaler Bilanzierung darüber.
+- Die Bilanzierung ändert Ergebnis und KGV nur bei sich ändernder Investition; bei konstanter Investition bleiben beide unberührt, während Rentabilität, Residualgewinn und Kurs-Buchwert-Verhältnis sich ändern.
+- Bei Wachstum der Vorräte und der Einstandspreise hebt LIFO das KGV zusammen mit dem Kurs-Buchwert-Verhältnis, weil die Umsatzkosten höher und die Gewinne niedriger sind.
+- Das Forward- oder Leading-Verhältnis ist der Kurs je Aktie geteilt durch die Prognose des Gewinns je Aktie des nächsten Jahres.
+- Das dividendenadjustierte Verhältnis ist Kurs je Aktie plus jährliche Dividende je Aktie, geteilt durch den Gewinn je Aktie.
+- Das ungehebelte Kurs-EBIT-Verhältnis ist Marktwert des Eigenkapitals plus Nettoschuld, geteilt durch EBIT. Das ungehebelte Kurs-EBITDA-Verhältnis setzt EBITDA in den Nenner.
+- Stock-Screener lesen ein niedriges Kurs-Gewinn-Verhältnis als Kaufmerkmal. Bei Fruit of the Loom bleibt die Frage, welche weitere Information eine Kaufempfehlung bei 3 Dollar absichern würde.
+- Der Index trennt Intrinsic P/E und Market P/E auf Seite 50, Forward P/E auf den Seiten 79 und 467, Leading P/E auf Seite 79, Levered P/E auf Seite 465, Levered forward P/E auf Seite 466 sowie Enterprise P/E auf den Seiten 465 und 466.
+- Das dividend-adjusted P/E steht auf den Seiten 79 und 184.
+- P/E und nachhaltige Gewinne stehen auf Seite 416, der Enterprise-P/E-Multiplikator auf den Seiten 486 und 493.
 
 ## Funktionsweise
 
@@ -160,6 +292,7 @@ aktualisiert: 2026-11-29
 - Zahlt der Käufer mit Aktien und liegt sein Kurs-Gewinn-Verhältnis über dem des Verkäufers, steigt der Gewinn je Aktie, ohne dass die Änderung irgendetwas über Wertschaffung sagt.
 - Im Beispiel hat Buyer Inc. ein Kurs-Gewinn-Verhältnis von 25 bei 4,00 Dollar Gewinn je Aktie und Seller Inc. eines von 10 bei 10,00 Dollar; nach dem Tausch von einer neuen Käuferaktie je Verkäuferaktie, ohne Synergien, steigt der Gewinn je Aktie des Käufers von 4,00 auf 6,67 Dollar allein wegen des höheren Verhältnisses.
 - Kauft umgekehrt die Firma mit dem niedrigeren Kurs-Gewinn-Verhältnis die teurer bewertete, verwässert ihr Gewinn je Aktie, und auch das zeigt nicht, ob der Zusammenschluss Wert schafft.
+- Das Trailing enterprise Kurs-Gewinn-Verhältnis ist (Wert der Operationen + Free Cashflow) / aktueller operativer Gewinn.
 
 ## Voraussetzungen
 
@@ -185,6 +318,7 @@ aktualisiert: 2026-11-29
 - Solche extremen KGVs wären nur gerechtfertigt, wenn die Wachstumsraten so hoch wären, dass etwa der Wert der Avon-Aktie das BIP mancher Länder überstiege.
 - Kenneth Boulding sagte, wer glaube, stetiges Wachstum könne unbegrenzt weitergehen, sei entweder ein Wahnsinniger oder ein Ökonom.
 - Kurzfristige Gewinne und Kurs-Gewinn-Verhältnisse sind allgegenwärtige statistische Kurzmaße, zeichnen aber kein ökonomisch stimmiges Bild der heutigen Markterwartungen, weil sie nicht verlässlich mit dem Shareholder Value verknüpft sind.
+- Internetfirmen der späten 1990er Jahre baten Anleger, die Verlustzeile zu ignorieren und auf die Fähigkeit zur Umsatzerzeugung zu sehen; Hit Rates und Page Views traten an die Stelle einer substanziellen Finanzanalyse.
 
 ## Beispiele
 
@@ -205,6 +339,35 @@ aktualisiert: 2026-11-29
 - Zu den sehr beliebten Large-Cap-Glamour-Aktien der Nifty Fifty gehörten Avon, Coke, Disney, IBM, Kodak, McDonald’s, Merck, Polaroid und Xerox.
 - Firma A hat ein Kurs-Gewinn-Verhältnis von 10 bei 10 Dollar Kurs, Firma B von 25 bei 25 Dollar und Firma C von 50 bei 50 Dollar, bei identischem Gewinn je Aktie von 1,00 Dollar und einem Nachsteuerzins von 4 Prozent; die Earnings Yields sind 10, 4 und 2 Prozent.
 - Nach dem Rückkauf mit 100 Dollar Cash steigt der Gewinn je Aktie bei A von 1,00 auf 1,09 Dollar, bleibt bei B bei 1,00 Dollar und fällt bei C auf 0,97 Dollar.
+- Yahoo stieg von 25 Dollar im Juni 1998 auf 225 Dollar im Januar 1999 und kam auf ein Kurs-Gewinn-Verhältnis von 1.406. America Online stieg von 20 Dollar im Juni 1998 auf 150 Dollar im April 1999, vor der Übernahme von Time Warner, und kam auf ein Verhältnis von 649.
+- Die Gesamtrendite des S&P 500 und das Kurs-Gewinn-Verhältnis am Jahresende betrugen 2000 minus 9,1 Prozent bei 26,4, 2001 minus 11,9 Prozent bei 46,5, 2002 minus 22,1 Prozent bei 31,9, 2003 28,7 Prozent bei 22,8, 2004 10,9 Prozent bei 20,7, 2005 4,9 Prozent bei 17,9, 2006 15,8 Prozent bei 17,4, 2007 5,5 Prozent bei 22,2, 2008 minus 37,0 Prozent bei 25,4, 2009 26,5 Prozent bei 21,9 und 2010 15,1 Prozent bei 16,3. Über 1997 bis 1999 rentierte der Index 33,0, 28,6 und 21,0 Prozent.
+- Kimberly-Clark schloss am 31. März 2011 bei 65,24 Dollar, mit einem Kurs-Gewinn-Verhältnis der letzten zwölf Monate von 14,67 bei 4,45 Dollar Gewinn je Aktie. Das zum Vergleich angegebene durchschnittliche Verhältnis lag bei 13,13 für die Aktie, 14,18 für die Branche, 16,56 für den Sektor und 13,37 für den S&P 500. Das PEG-Verhältnis lag bei 1,44 gegen 1,31, 1,33 und 1,20.
+- America Online notierte auf den Bericht zum 30. Juni 1999 bei 105 Dollar. Bei 1,10 Milliarden Aktien war die Marktkapitalisierung 115,50 Milliarden Dollar. Der Umsatz betrug 4,78 Milliarden Dollar, der Gewinn 762 Millionen oder 0,73 Dollar je Aktie, das Kurs-Gewinn-Verhältnis 144. Das Umsatzmultiple von 24,2 entsprach dem Gewinnmultiple etablierter Firmen von 24 und war damit relativ sehr hoch.
+- Alger argumentierte, America Online könne 2004 ein hohes Kurs-Gewinn-Verhältnis von etwa 50 halten, bei 16 Milliarden Dollar Umsatz und 26 Prozent Nachsteuer-Marge. Die Gegenrechnung ohne Dividende setzt den heutigen Preis als Barwert des künftigen Preises an und fragt, welches Verhältnis 2004 einen Kurs von 105 Dollar im Jahr 1999 rechtfertigt und ob ein Verhältnis von 50 ein guter Kauf wäre. Penman fragt, was in dieser Rechnung fehlt.
+- 1968 bis 2004, Median des Cum-Dividend-Gewinnwachstums. Hohes KGV, Schnitt 49,8: Jahr 0 −35,8 Prozent, dann 54,1, 16,6, 19,1 und 17,2 Prozent. Mittleres KGV 13,1: Jahr 0 18,4 Prozent, dann 14,8, 13,1, 14,8 und 15,6 Prozent. Niedriges KGV 6,5: Jahr 0 23,9 Prozent, dann 2,2, 7,1, 11,5 und 14,4 Prozent. Dividenden sind zu 10 Prozent wiederangelegt, das Wachstum nutzt den Betrag der Vorjahres-EPS.
+- US Airways 1998: KGV nur 4 bei KBV 12,6, Eigenkapitalrendite 81 Prozent, Prognose 29 und 33 Prozent. Rocky Shoes: KGV 33 bei KBV 0,6, Eigenkapitalrendite 1,8 Prozent und steigender Prognose unter den Kapitalkosten. Whirlpool 1994: normales Trailing-KGV 11 und normales Forward-KGV 10 bei KBV 1,8.
+- Westcorp: KGV 24 bei KBV 1,10, Rendite von 5,4 auf prognostizierte 13,6 und 14,1 Prozent. America West: KGV 7 bei KBV 1,0, Rendite von 15,0 auf 11,7 Prozent. UAL: KGV 6 bei KBV 0,7, Rendite von 29,2 auf 10,6 und 9,1 Prozent. Rainforest Cafe: KGV 11 bei KBV 0,6 und nahezu unveränderter Rendite um 6,5 bis 7,2 Prozent.
+- Im Beispiel ist das Forward-Enterprise-Verhältnis 11,11 und bei mehr Leverage unverändert. Das gehebelte Forward-Verhältnis fällt von 10 auf 8.
+- Im reinen Wachstumsvergleich sinkt das Forward-Verhältnis durch Leverage von 10,0 auf 6,67, obwohl abnormales Wachstum null bleibt.
+- Reebok: Das Forward-Verhältnis fällt von 18,8 auf 16,9, während der Gewinn je Aktie von 2,30 auf 2,56 Dollar steigt, ohne Wirkung auf den Wert je Aktie.
+- Bei den Median-Trailing-Verhältnissen US-Firmen 1963 bis 2003 liegen die gehebelten typischerweise unter den ungehebelten, außer bei sehr hohen ungehebelten Verhältnissen Ende der 1990er.
+- Bei PPE ist das Forward-Enterprise-Verhältnis im Nullwachstum 102,5 geteilt durch 10,25, also 10.
+- IBM: Forward-Gewinnprognose der Analysten 13,22 Dollar je Aktie bei einem Kurs von 165 Dollar und Nettokreditkosten nach Steuern von 3,1 Prozent.
+- Expedia kündigte im Juni 2007 einen Rückkauf von bis zu 42 Prozent der Aktien an, finanziert mit neuen Krediten. Die Aktie handelte zum 26-Fachen der Forward-Gewinnschätzungen der Analysten. Die Vorstandsvergütung ist unter anderem an den Gewinn je Aktie gebunden.
+- Kimberly-Clark zahlte 2010 eine Dividende von 2,64 Dollar je Aktie. Der Kurs Anfang 2011 lag bei 65,24 Dollar.
+- Anfang 2006 betrug das Forward-KGV von Coca-Cola 19,3 auf der Konsens-EPS-Prognose für 2007.
+- Starbucks hatte im Januar 2008 ein Forward-KGV von 19,4 auf einer Konsensschätzung von 1,03 Dollar je Aktie.
+- Cisco hatte im Jahr 2000 ein Kurs-Gewinn-Verhältnis über 130. Der Kurs war von 10 Dollar 1995 auf 77 Dollar 2000 gestiegen, bei einem Umsatzanstieg von 2,0 auf 18,9 Milliarden Dollar.
+- Bei PPE wächst das abnormale operative Gewinnwachstum mit 5 Prozent je Jahr. Die Folge ist 0,142, 0,149, 0,157 und 0,165 Millionen Dollar. Die Bewertung daraus ergibt denselben Eigenkapitalwert von 123,78 Millionen Dollar wie das residuale operative Ergebnis.
+- Im konservativen Aufbau ohne späteres Investitionswachstum betragen trailing KGV 22,0 und Forward-KGV 20, danach 11,0 und 10,0.
+- Bei 5 Prozent Investitionswachstum und konservativer Bilanzierung betragen das trailing KGV danach 11,6 und das Forward-KGV 10,5, im Ausgangsjahr 24,4 und 22,2.
+- Dells Kurs von 58 Dollar entsprach einem KGV von 88 und wird als Blasenpreis bezeichnet.
+- Nike hat wegen der niedrigeren Net Operating Assets unter LIFO ein etwas höheres inneres Kurs-Buchwert-Verhältnis als Reebok und wegen des vorratsbedingten Ergebnisdrucks ein etwas höheres inneres KGV.
+- Im stationären Zustand ohne Wachstum der Forschungsausgaben ändern sich die E/P-Verhältnisse von Jahr 26 auf Jahr 32 kaum, unter sofortiger Aufwandserfassung von 0,098 auf 0,096, und die KGVs sind normal.
+- Auf rollierende zwölf Monate bis zum 30. Juni 1999 betrug das KGV bei TD Waterhouse 47, bei National Discount Brokers 20, bei Ameritrade 119 und bei Charles Schwab 56; E*Trade wies einen Verlust von 0,23 Dollar je Aktie aus und damit kein KGV.
+- Ameritrade kam bei 274 Millionen Dollar Umsatz und 0,15 Dollar Gewinn je Aktie auf 3,28 Milliarden Dollar Marktwert, National Discount Brokers bei 250 Millionen Dollar Umsatz und 1,28 Dollar Gewinn je Aktie auf 458,6 Millionen Dollar.
+- Die hohen Multiples der späten 1990er Jahre trafen auf Gewinne, die zum Teil aus dem Rückfluss überhöhter Restrukturierungsrückstellungen der frühen 1990er Jahre stammten.
+- Bei Fruit of the Loom betrug das Kurs-Gewinn-Verhältnis 19,1 im Jahr 1996, 73 im Jahr 1998 und 7,7 im Jahr 1999. In den Verlustjahren 1995 und 1997 ist keins ausgewiesen. Der Gewinn je Aktie der Jahre 1996, 1998 und 1999 war 1,98, 1,88 und 0,39 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

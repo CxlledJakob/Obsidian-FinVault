@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/23 - Fundamentalanalyse/23 - Fundamentalanalyse|23 - Fundamentalanalyse]]"
 weitere_hauptthemen: []
 unterthema: "Unternehmensrisiken"
@@ -10,19 +10,29 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Refinanzierungsrisiko
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Ausfall lässt sich vermeiden, wenn neues Fremdkapital aufgenommen wird, was eine Umschuldung effektiv tut. Die Schuldendienst-Anforderung gilt für Nettotilgungen, also Tilgung minus neu begebene Schuld.
+- Ebenso lässt sich Ausfall vermeiden, wenn Cash aus Eigenemissionen kommt. Der verfügbare Cash ist nach Nettodividenden gerechnet, also nach Dividenden abzüglich neuer Eigenfinanzierung.
+- Der Analyst muss offene Kreditlinien, ihr mögliches Auslaufen, die Fälligkeitstermine und die Möglichkeit kennen, Schuld neu aufzunehmen.
+- Im PPE-Szenario 2 wird die Schuld in Jahr 4 fällig. Es stehen 1,42 Millionen Dollar bereit gegen 4,25 Millionen Anforderung, und ohne neue Finanzierung wird der Ausfall erwartet.
+- Die Schuldendienst-Anforderung im Beispiel ist ein Zero-Coupon ohne Zinszahlungen bis zur Fälligkeit in Jahr 4.
+- Strategien gegen den Ausfall sind, die Operationen zu ändern, Eigenkapital zu begeben, Schuld zu begeben oder zu verlängern und Konditionen neu zu verhandeln, eine offene Kreditlinie einzurichten, Vermögenswerte zu verkaufen, die ganze Firma zu verkaufen oder Risiken zu hedgen.
+- Neue Schuld, neues Eigenkapital oder das Verlängern einer Kreditlinie sind in manchen Szenarien nicht machbar.
+- Jede Strategie erzeugt andere Ausfallszenarien, ein anderes Value-at-Risk-Profil, eine andere Ausfallwahrscheinlichkeit und damit andere Fremdkapitalkosten.
+- Offene Kreditlinien verlangen Gebühren. Ob der Nutzen der geringeren Ausfallwahrscheinlichkeit die Kosten überwiegt, wird gegen zwei Indifferenzprinzipien geprüft: funktionierende Märkte können die Vermeidung so bepreisen, dass die Treasurerin indifferent ist, und Aktionäre können sich selbst hedgen.
+- Die Finanzplanung stellt sicher, dass Fremd- und Eigenfinanzierung die operative Strategie tragen. Geplant wird das wahrscheinlichste Szenario und kontingent die Abweichungen.
+- Ein Cash-Überschuss im optimistischen Szenario kann in Aktienrückkauf oder Anleihekauf gehen. Ein Cash-Mangel im pessimistischen Szenario braucht eine andere Antwort.
+- Im PPE-Szenario 2 besteht die eingebettete Default-Strategie darin, die Dividende zu streichen, um mehr Cash für den Schuldendienst zu erzeugen.
 
 ## Funktionsweise
 
@@ -41,6 +51,8 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Bei Fruit of the Loom sprangen die kurzfristigen Fälligkeiten der langfristigen Schuld von 270,5 Millionen Dollar am 2. Januar 1999 auf 650,2 Millionen am 2. Oktober 1999. Im Dezember 1999 folgte Chapter 11.
+- In der Pro-forma-Übung ist die langfristige Schuld von 695 Millionen Dollar ein 8-Prozent-Kupon mit Fälligkeit in fünf Jahren.
 
 ## Unterschiedliche Quellenpositionen
 

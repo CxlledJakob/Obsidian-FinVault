@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Zinsstrukturkurve
@@ -54,6 +54,15 @@ aktualisiert: 2026-11-05
 - Aktien: 1 Monat t = −0,64 und R² 0,00, 3 Monate −0,85 und 0,01, 12 Monate 0,55 und 0,00. Überrendite: −1,03 und 0,00, −0,83 und 0,01, −0,79 und 0,01.
 - In den dismal years 1964–1981 erklärt dieselbe Steigung, als Proxy für die Markterwartungen von Wachstum und Inflation, etwa 15 Prozent der Einjahres-Aktienrendite, t = −3,01.
 - Eine Verlängerung einzelner Variablen bis 1960 ändert den Befund fehlender Vorhersagekraft im Hauptzeitraum 1984–2003 nicht.
+- Ein Anleihe-Arbitrageur kann feststellen, dass der Preis einer 30-jährigen Staatsanleihe nach einem Modell der Zinsstrukturkurve nicht zum Preis der 10-jährigen passt.
+- Solche Differenzen sind gewöhnlich kurzlebig und das Feld von Daytradern.
+- Die Rendite bis zur Fälligkeit ist der Satz, der die erwarteten Kupon- und Tilgungszahlungen auf den Marktpreis diskontiert. Bei effizienten Anleihepreisen gleicht sie der geforderten Rendite für das übernommene Risiko.
+- Die geforderte Rendite der Schuld ist der risikofreie Satz für die Laufzeit plus eine Ausfallprämie, die mit dem Ausfallrisiko variiert.
+- Technische Anleihe-Arbitrage prüft, ob der Preis einer 30-jährigen Staatsanleihe nach einem Modell der Zinsstrukturkurve zum Preis der 10-jährigen passt.
+- Weicht das Verhältnis ab, ist die Differenz gewöhnlich kurzlebig und das Feld von Daytradern.
+- Die Rendite bis zur Fälligkeit diskontiert die erwarteten Kupon- und Tilgungszahlungen auf den Marktpreis. Bei effizienten Preisen gleicht sie der geforderten Rendite.
+- Im Formelanhang ist der Wert einer Anleihe der Barwert der erwarteten Cashflows, diskontiert mit eins plus der geforderten Rendite der Anleihe.
+- Die Ausfallprämie ist der Aufschlag auf den risikofreien Satz, der das Ausfallrisiko entschädigt. Der risikofreie Satz hängt von der Laufzeit ab.
 
 ## Funktionsweise
 

@@ -58,6 +58,8 @@ aktualisiert: 2026-11-29
 - Ein Markt kippt wahrscheinlich, wenn die Nachfrage nach Vielfalt gering und die Skaleneffekte hoch sind.
 - Der Tipping Point ist der Marktanteil, ab dem weitere Anteilsgewinne billiger werden und ein Unternehmen oder eine Technologie die übrigen verdrängt. Er entspricht der kritischen Masse.
 - Geringe Nachfrage nach Vielfalt heißt, dass der Markt einen formellen oder faktischen Standard akzeptiert. In Wissensbranchen wie Medikamenten ergibt eine solche Standardisierung wenig Sinn.
+- Einer von drei Wegen, auf denen ein Käufer in einer Übernahme Wert schafft, ist das Erkennen von Zielen, deren Betrieb zusammen mit dem eigenen Wert hinzufügt. Penman nennt das Synergien. Kostenersparnisse aus Skaleneffekten galten als Motiv vieler Bankfusionen der 1990er Jahre.
+- Ökonomien daraus, eine breite Palette von Finanzdienstleistungen unter einem Dach zu vertreiben, galten als eines der Motive für den Zusammenschluss von Banken, Brokern und Versicherern, so die Fusion von Travelers Life, Salomon Smith Barney und Citibank zu Citigroup 1999.
 
 ## Funktionsweise
 

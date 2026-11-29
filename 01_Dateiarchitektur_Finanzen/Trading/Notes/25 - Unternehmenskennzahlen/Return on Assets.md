@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Return on Assets
@@ -19,6 +19,7 @@ aktualisiert: 2026-11-05
 ## Kurzdefinition
 
 - Die Rendite auf die Aktiva wird als geläufigere Alternative zur Kapitalrendite zusammen mit der einfachen Earnings Yield getestet, weil Greenblatt erwartet, dass diese Kombination seine eigene Methode relativ eng nachbildet.
+- Die Rendite auf die gesamten Aktiva ist ROA = (Jahresüberschuss + Zinsaufwand nach Steuern) / Gesamtaktiva.
 
 ## Kernaussagen
 
@@ -27,6 +28,22 @@ aktualisiert: 2026-11-05
 - Das US-Top-Dezil der Rendite auf die Aktiva allein rentiert 19,7 % bei einem Risiko von 27,3 %, einer Rendite zu Risiko von 0,7 und einem Beta von 1,2. Der Long/Short-CAGR-Spread beträgt 8,5 Prozentpunkte, 16,7 % gegen 8,2 %. Zusammen mit der Earnings Yield rentiert das Top-Dezil 18,8 % bei Risiko 14,0 %, Rendite zu Risiko 1,3, Beta 0,7 und einem Spread von 8,1 Punkten.
 - In Europa ohne Großbritannien rentiert das Top-Dezil der Rendite auf die Aktiva 21,8 % bei Risiko 25,8 % und Beta 1,1; der Spread beträgt 11,1 Prozentpunkte, 19,0 % gegen 7,9 %. Die Kombination mit der Earnings Yield hat einen Spread von 16,2 Punkten.
 - In Großbritannien rentiert das Top-Dezil 16,4 % bei Risiko 30,9 % und Beta 1,2; der Spread beträgt 15,3 Prozentpunkte, 12,7 % gegen −2,6 %. Die Kombination hat einen Spread von 16,0 Punkten. In Japan rentiert das Top-Dezil 14,2 % bei Risiko 22,6 % und Beta 0,7, der Spread beträgt 8,3 Punkte; die Kombination hat im Top-Dezil eine Rendite zu Risiko von 1,3 bei einem Risiko von 13,3 % und einem Beta von 0,4 und einen Spread von 16,1 Punkten.
+- Die Rendite auf die Aktiva ist Nettogewinn plus Zinsaufwand nach Steuern, geteilt durch die durchschnittlichen Gesamtaktiva. Ein Minderheitenanteil am Ergebnis wird gegebenenfalls zum Zähler addiert. Im Zähler steht meist der ausgewiesene Nettogewinn und nicht das Comprehensive Income.
+- Die Kennzahl vermischt Betrieb und Finanzierung. Zinsertrag steht im Zähler, Finanzaktiva in der Basis, operative Verbindlichkeiten fehlen in der Basis, während ihre Kosten über höhere Einkaufspreise im Zähler stecken. Die Rendite auf die Net Operating Assets trennt operative und finanzielle Posten.
+- Die Rendite auf die Aktiva misst typischerweise eine niedrigere Rendite als die Rendite auf die Net Operating Assets. Der Median aller US-amerikanischen Nichtfinanzfirmen von 1963 bis 2010 betrug 7,1 Prozent und liegt näher an einem Anleihesatz als an einer Rendite für riskante Geschäftsinvestitionen. Der Median der Rendite auf die Net Operating Assets betrug 10,5 Prozent. Die Rendite auf die Aktiva ist ein schlechtes Maß der operativen Rentabilität.
+- Den Abstand erklären die Operating-Liability-Leverage und der Anteil der Finanzaktiva an den Gesamtaktiva. Firmen mit den größten Abständen haben hohe Werte bei diesen Verhältnissen.
+- Im Geschäftsjahr 2007, Rendite auf die Net Operating Assets gegen Rendite auf die Aktiva, Operating-Liability-Leverage und Finanzaktiva in Prozent der Aktiva: Genentech 40,4 gegen 20,9 Prozent, 0,44 und 30,2 Prozent; Amgen 15,3 gegen 9,9, 0,25 und 19,6; Microsoft 134,3 gegen 21,2, 2,86 und 43,4; Oracle 27,8 gegen 14,1, 0,59 und 23,0; Cisco 49,1 gegen 14,8, 1,02 und 41,4; Walmart 14,4 gegen 8,9, 0,50 und 4,2; Gap 25,5 gegen 11,1, 1,12 und 27,9; ExxonMobil 41,4 gegen 17,7, 0,95 und 14,6; Chevron 26,0 gegen 13,4, 0,82 und 6,9; Nike 35,0 gegen 16,5, 0,65 und 23,6; General Mills 15,1 gegen 8,5, 0,44 und 2,5.
+- Bei Microsoft senken die Finanzaktiva von 43,4 Prozent der Aktiva und das Weglassen der Operating-Liability-Leverage von 2,86 die ausgewiesene Rentabilität von 134,3 Prozent Rendite auf die Net Operating Assets auf 21,2 Prozent Rendite auf die Aktiva.
+- Die ROA vermischt Finanzaktiva in die operativen Aktiva und lässt den operativen Verbindlichkeitshebel weg. Bei einer Firma mit RNOA von 134,3 Prozent im Jahr 2007 senken Finanzaktiva von 43,4 Prozent der Gesamtaktiva und das Weglassen eines operativen Verbindlichkeitshebels von 2,86 die Kennzahl auf 21,2 Prozent.
+- Für eine saubere Rentabilitätsanalyse muss der Gewinn auf Comprehensive-Income-Basis gerechnet werden, und operative und finanzielle Posten in Gewinnrechnung und Bilanz müssen sauber getrennt sein.
+- Der historische Durchschnitt der ROA liegt bei etwa 7,0 Prozent, die historische Rendite von Unternehmensanleihen bei etwa 6,6 Prozent. Der Abstand beträgt nur 0,4 Prozentpunkte, obwohl das operative Geschäft riskanter ist als die Anleihe.
+- Die Rendite auf die Betriebsaktiva ROOA ist (operativer Gewinn + implizite Zinsen auf operative Verbindlichkeiten) / Betriebsaktiva. Günstiger operativer Verbindlichkeitshebel hebt die Rendite auf die Nettobetriebsaktiva über diese ROOA.
+- Im Altman-Z-Score hat das Ergebnis vor Zinsen und Steuern geteilt durch das Gesamtvermögen den Koeffizienten 3,3. Der Umsatz geteilt durch das Gesamtvermögen hat den Koeffizienten 1,0.
+- Beaver zeigt den Nettogewinn im Verhältnis zum Gesamtvermögen über fünf Jahre vor der Insolvenz. Die Kennzahl später gescheiterter Firmen liegt unter der nicht gescheiterter und wird mit Annäherung der Insolvenz schwächer.
+- Im Ohlson-Logit hat der Nettogewinn zum Gesamtvermögen den Koeffizienten 2,37.
+- Die Zinsdeckung ist eine Umformulierung von finanziellem Leverage mal operativem Spread und wird getrieben vom Leverage und von der Rendite auf das Nettobetriebsvermögen relativ zu den Nettokreditkosten.
+- Liquidität und Solvenz werden großteils vom Ausgang der Geschäftstätigkeit getrieben. Schwache operative Profitabilität löst Solvenzprobleme weit häufiger aus als der Fall, dass eine operativ profitable Firma nur kurzfristig illiquide ist.
+- Um die Kennzahlenanalyse zu vervollständigen, werden Profitabilität und ihre Veränderung entlang der früheren Teile des Buches geprüft.
 
 ## Funktionsweise
 

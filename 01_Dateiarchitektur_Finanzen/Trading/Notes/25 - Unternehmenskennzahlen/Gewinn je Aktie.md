@@ -106,6 +106,67 @@ aktualisiert: 2026-11-29
 - Die Änderung des Gewinns je Aktie ist unabhängig vom Verhältnis von Kurs und erwartetem Wert; Zuschreibung oder Verwässerung sagt nichts darüber, ob der Rückkauf ökonomisch sinnvoll ist.
 - Überbewertete Aktien zurückzukaufen oder unterbewertete wegen einer ungünstigen Wirkung auf den Gewinn je Aktie nicht zu kaufen ist aktionärsfeindliche Finanzierung; hohe Kurs-Gewinn-Verhältnisse machen Rückkäufe nicht pauschal schlecht und niedrige nicht pauschal gut.
 - Die verbreitete Behauptung, Rückkäufe verteilten den Gewinn auf weniger Aktien und der prozentuale Anstieg des Gewinns je Aktie könne deshalb größer ausfallen als der Gewinnanstieg selbst, ist mathematisch nicht einmal korrekt.
+- Der Gewinn je Aktie ist immer der Gewinn nach Vorzugsdividenden für die Stammaktionäre. Der Zähler ist der den Stammaktionären zustehende Jahresüberschuss.
+- Das unverwässerte Ergebnis je Aktie teilt diesen Gewinn durch den gewichteten Durchschnitt der im Jahr ausstehenden Stammaktien. Der gewichtete Durchschnitt fängt Ausgaben und Rückkäufe im Jahresverlauf auf.
+- Das verwässerte Ergebnis je Aktie rechnet mit den Stammaktien, die ausstünden, wenn Inhaber bedingter Ansprüche wie Wandelanleihen und Aktienoptionen ausübten und die Aktien hielten.
+- Vorzugsdividenden stehen in der Eigenkapitalveränderungsrechnung, nicht in der Gewinn- und Verlustrechnung, sind aber nötig, um den Stammaktionären zustehenden Gewinn zu berechnen.
+- Anteile nicht beherrschender Gesellschafter am Konzerngewinn werden abgezogen, um den Gewinn der Stammaktionäre zu erhalten.
+- Nike 2010: unverwässert 3,93 Dollar je Aktie, verwässert 3,86 Dollar. 2009: 3,07 und 3,03. 2008: 3,80 und 3,74.
+- Am Ende des Geschäftsjahres 2010 standen bei Nike 484,0 Millionen Stammaktien aus, zwei Klassen mit gleichem Gewinnanteil: 90,0 Millionen Klasse A und 394,0 Millionen Klasse B.
+- Die Residualgewinnbewertung auf Aktienbasis braucht den Gewinn je Aktie auf Basis des Gesamtergebnisses; sonst geht Wert in der Rechnung verloren.
+- Die Eigenkapitalrendite je Aktie ist dieser Gewinn je Aktie geteilt durch den Buchwert je Aktie zu Periodenbeginn. Der Buchwert je Aktie ist der Buchwert des Stammkapitals geteilt durch die ausstehenden Aktien, ausgegebene minus eigene Aktien.
+- Ausgaben und Rückkäufe während des Jahres gewichten den Gewinn je Aktie über den gewichteten Durchschnitt nach unten, sodass Zähler und Nenner auf derselben Aktienbasis stehen.
+- Die drei ROCE-Rechnungen, auf Gesamtsummen, auf dem Durchschnittsbuchwert und je Aktie, liegen meist nahe beieinander. Den ROCE über die Zeit auf Aktienbasis zu vergleichen ist gefährlich, weil Ausgaben und Rückkäufe Gewinn je Aktie und Buchwert je Aktie unterschiedlich treffen.
+- Analysten prognostizieren typischerweise den Gewinn ein oder zwei Jahre voraus und danach mittelfristige Wachstumsraten für gewöhnlich drei bis fünf Jahre. Die Prognosen stehen bei Yahoo und Google Finance.
+- Die Prognosen für ein und zwei Jahre sind einigermaßen verlässlich, die Wachstumsraten der Analysten oft kaum mehr als eine Schätzung.
+- Analysten prognostizieren in der Regel keine Dividenden. Man unterstellt, dass die aktuelle Ausschüttungsquote, Dividende je Aktie geteilt durch Gewinn je Aktie, fortbesteht.
+- Nike zahlte 2010 eine Dividende von 1,06 Dollar auf einen Gewinn je Aktie von 3,93 Dollar, die Ausschüttungsquote betrug 27 Prozent.
+- Der Konsens für Nike nach dem Geschäftsjahr 2010 nennt 4,29 Dollar Gewinn je Aktie für 2011 und 4,78 Dollar für 2012 sowie 11 Prozent Wachstum über fünf Jahre, daraus 5,31, 5,89 und 6,54 Dollar für 2013 bis 2015.
+- Daraus folgen bei 9 Prozent Belastung Residualgewinne von 2,477, 2,685, 2,901, 3,132 und 3,395 Dollar. Mit 4 Prozent Wachstum danach ist der implizite Wert 77,24 Dollar je Aktie gegen einen Kurs von 74 Dollar; die Tabellennotiz nennt eine geforderte Rendite von 10 Prozent, Diskont und Belastung verwenden 1,09 und 9 Prozent.
+- Bei Flanigan's sinkt die Eigenkapitalrendite von 20,4 Prozent im Jahr 2000 auf 9,0 Prozent im Jahr 2003, gleich den Kapitalkosten von 9 Prozent, der Residualgewinn 2003 ist null. Der Wert Ende 1999 ist 4,53 Dollar je Aktie auf einem Buchwert von 3,58 Dollar.
+- Der Wert, verankert auf dem Gewinn, ist der kapitalisierte Gewinn plus ein Extra-Wert für das prognostizierte Gewinnwachstum. Kapitalisierter Gewinn ist der Gewinn geteilt durch die geforderte Rendite.
+- Für das Sparkonto sind 5 Dollar Forward-Gewinn geteilt durch 0,05 gleich 100 Dollar, und für Wachstum kommt nichts hinzu.
+- Cum-Dividend-Gewinn eines Jahres ist der Gewinn dieses Jahres plus die geforderte Rendite mal der Dividende des Vorjahres: Gewinn t plus (ρ minus 1) mal Dividende t minus 1.
+- Normaler Gewinn eines Jahres ist der Vorjahresgewinn wachsend mit der geforderten Rendite, also ρ mal Gewinn des Vorjahres.
+- Anormales Gewinnwachstum ist der Cum-Dividend-Gewinn minus diesem normalen Gewinn.
+- Beim Sparkonto mit voller Ausschüttung beträgt der Cum-Dividend-Gewinn 2014 5 plus 0,05 mal 5, also 5,25 Dollar, der normale Gewinn ebenfalls 1,05 mal 5 gleich 5,25 Dollar, das anormale Wachstum ist null.
+- Der Gewinn ist eine Stromgröße. Der Bestand an Wert, den er impliziert, entsteht durch Kapitalisieren des Stroms.
+- Die Ausschüttung ist für die Bewertung irrelevant, weil das Cum-Dividend-Gewinnwachstum unabhängig von der Dividende dasselbe ist.
+- Ex-Dividend-Wachstum ignoriert den Wert, der aus der Wiederanlage der Dividenden stammt. Prognosen des Gewinnwachstums je Aktie unterschätzen deshalb typischerweise das Wachstum, das ein Anleger bewertet, wenn die Firma Dividenden zahlt.
+- Ein Vermögenswert ist nur dann mehr wert als seine kapitalisierten Gewinne, wenn die Cum-Dividend-Gewinne schneller wachsen als die geforderte Rendite.
+- Die Gewinne in der Bewertung müssen das Gesamtergebnis sein, sonst geht Wert in der Rechnung verloren.
+- Anormales Gewinnwachstum ist der Cum-Dividend-Gewinn minus dem normalen Gewinn: Gewinn der Periode plus (ρE minus 1) mal Dividende der Vorperiode, minus ρE mal Gewinn der Vorperiode.
+- Auf Aktienbasis gehen Dividenden je Aktie ein. Auf Gesamtsummen sind es Nettodividenden: Dividenden plus Rückkäufe minus Aktienausgaben.
+- Als Wachstumsrate geschrieben ist das anormale Gewinnwachstum (Gt minus ρE) mal dem Vorjahresgewinn, wobei Gt eins plus die Cum-Dividend-Wachstumsrate ist. Ist Gt gleich der geforderten Rendite, ist das anormale Wachstum null.
+- Dell 2010, geforderte Rendite 9 Prozent: Gewinn je Aktie 0,73 Dollar, Dividende 2009 gleich null, Cum-Dividend-Gewinn 0,73. Der normale Gewinn ist 1,25 mal 1,09 gleich 1,363, das anormale Wachstum minus 0,633, weil die Gewinne langsamer als 9 Prozent wuchsen.
+- Nike 2010: Gewinn je Aktie 3,93 Dollar, Dividende 2009 gleich 0,98 Dollar, Gewinn auf der wiederangelegten Dividende 0,088, Cum-Dividend-Gewinn 4,018. Der normale Gewinn ist 3,07 mal 1,09 gleich 3,346, das anormale Wachstum 0,672. Die Cum-Dividend-Rate ist 4,018 geteilt durch 3,07, also 30,88 Prozent.
+- Google zahlt keine Dividende, der Cum-Dividend-Gewinn ist der Gewinn je Aktie. Konsens Anfang 2011: 33,83 und 39,47 Dollar, danach mit 17,4 Prozent 46,34, 54,40 und 63,87. Die anormalen Zuwächse sind 1,92, 2,53, 2,96 und 3,49. Bei 11 Prozent ist der Wert 693,09 Dollar je Aktie.
+- Laufende Gewinne enthalten oft nicht nachhaltige Teile, ungewöhnliche Ereignisse und einmalige Belastungen. Der Fokus auf den Forward-Gewinn, mit dem laufenden Gewinn als Basis, zielt auf den nachhaltigen Teil, der wachsen kann.
+- Für den Cum-Dividend-Gewinn eines späteren Jahres genügt der Zins auf die Dividende des Vorjahres. Weiter zurückliegende wiederangelegte Dividenden verdienen die geforderte Rendite und fallen in der Differenz zum normalen Gewinn heraus.
+- Prognosen des Wachstums des Gewinns je Aktie unterschätzen typischerweise das Wachstum, das ein Anleger bewertet, wenn die Firma Dividenden zahlt.
+- Für die Eigenkapitalbewertung muss die Gewinnwachstumsprognose das Wachstum inklusive Dividende betreffen. Weder diese Cum-Dividend-Wachstumsrate noch die Bewertung werden von der erwarteten Dividende beeinflusst.
+- Das historische Gewinnwachstum der Firmen im S&P 500 lag bei etwa 8,5 Prozent. Die von Eigenkapitalanlegern geforderte Wachstumsrate wird mit etwa 10 Prozent angesetzt.
+- Der Gewinn einer Periode lässt sich aus dem Residualgewinn zurückrechnen: Gewinnprognose gleich Buchwert der Vorperiode mal geforderte Rendite plus Residualgewinn der Periode.
+- Eine Abschreibung des Vorrats um 114 Millionen Dollar zum Jahresende 2012 auf Ware, die 2013 verkauft werden sollte, ändert die Gewinnprognose 2013, nicht aber die Bewertung des Eigenkapitals, solange Steuern außer Acht bleiben. Im anschließenden Schritt beträgt der Ertragsteuersatz 35 Prozent.
+- Die IBM-Prognose vom Anfang 2011 lautet 13,22 Dollar Gewinn je Aktie für 2011 und 14,61 Dollar für 2012, danach 11 Prozent Wachstum, Dividende 3,00 Dollar und 3,30 Dollar, danach ebenfalls 11 Prozent. Der Buchwert Ende 2010 betrug 23,0 Milliarden Dollar oder 18,77 Dollar je Aktie. Die geforderte Rendite beträgt 10 Prozent.
+- Google zahlte keine Dividende. Der Konsens im Mai 2011 lautete 33,94 Dollar für 2011 und 39,55 Dollar für 2012. Bei 4,7 Prozent Wachstum des Residualgewinns nach 2012 beträgt der Residualgewinn 2013 22,787 Dollar auf einen Buchwert von 217,41 Dollar Ende 2012, der Gewinn je Aktie 2013 damit 44,53 Dollar und das Wachstum gegenüber 2012 12,6 Prozent.
+- Für Nike wurden im frühen Geschäftsjahr 2009 3,90 Dollar Gewinn je Aktie für das Jahr bis Mai 2009 und 4,45 Dollar für 2010 prognostiziert, bei einer Dividende von 0,92 Dollar für 2009. Cum-Dividend- und Ex-Dividend-Wachstum 2010 werden bei 10 Prozent geforderter Rendite verglichen.
+- Toro notierte im Oktober 2002 bei 55 Dollar, nach 20 Prozent jährlichem Wachstum des Gewinns je Aktie über fünf Jahre. Prognostiziert waren 5,30 Dollar für das Jahr bis Oktober 2003 und 12 Prozent Wachstum in den fünf Jahren danach, bei 10 Prozent Ausschüttung und 10 Prozent geforderter Rendite.
+- Die Fünfjahres-Wachstumsraten der Analysten für den Gewinn je Aktie sind notorisch ungenau und taugen nicht als Anker. Bei Kimberly-Clark werden sie verworfen. Geankert wird an 4,98 Dollar für 2011 und 5,35 Dollar für 2012, bei einem Kurs von 65,24 Dollar und einer Hürde von 8 Prozent.
+- Prognosen für die mittlere Frist, bis zu fünf Jahren, sind notorisch optimistisch, besonders bei einer heißen Aktie. Bei Google Mitte 2008 wird nur an 19,61 Dollar für 2008 und 24,01 Dollar für 2009 geankert, nicht an der fünfjährigen Konsensrate von 28 Prozent.
+- Google steigerte den Gewinn je Aktie von 2,07 Dollar im Jahr 2004 auf 13,53 Dollar im Jahr 2007 und den Umsatz von 3,2 Milliarden auf 16,6 Milliarden Dollar. Der Börsengang im August 2004 lag knapp unter 100 Dollar, Ende 2007 stand die Aktie über 700 Dollar, Mitte 2008 bei 520 Dollar.
+- Die Umrechnung einer Wachstumsrate des abnormalen Gewinnwachstums in eine Gewinnprognose lautet: Gewinnprognose gleich normale Gewinnprognose plus abnormales Gewinnwachstum minus dem Gewinn aus der Wiederanlage der Dividende des Vorjahres.
+- Bei Cisco fiel der Gewinn je Aktie von 1,35 Dollar 2008 auf 1,05 Dollar 2009. Der Konsens für die Geschäftsjahre 2010 und 2011 lautete 1,42 Dollar und 1,61 Dollar. Anfang 2010 stand der Kurs bei 24 Dollar, im August 2011 bei 15 Dollar.
+- Residualgewinn und abnormales Gewinnwachstum laufen auf dasselbe hinaus. Die Abschlussanalyse, die ihre Prognose stützt, ist deshalb dieselbe.
+- Basic EPS ist der den Stammaktionären nach Vorzugsdividenden verfügbare Gewinn, geteilt durch die ausstehenden Aktien. Diluted EPS ist eine Als-ob-Größe: statt der ausstehenden Aktien steht im Nenner die Summe aus ausstehenden Aktien und den Aktien, die bei Ausübung oder Wandlung von Optionen, Warrants, Wandelanleihen und Wandelvorzügen hinzukämen.
+- Diluted EPS zeigt die wahrscheinliche Verwässerung an, ist aber nicht die Größe, mit der das Eigenkapital der Stammaktionäre bewertet wird. Es vermengt den Gewinnanspruch der heutigen Aktionäre mit dem möglicher künftiger Aktionäre.
+- Beide Gruppen teilen künftige Gewinne, falls die Ansprüche ausgeübt werden, aber nur die heutigen Aktionäre teilen den laufenden Gewinn. Bei der Wandlung fällt der Verlust auf die heutigen Aktionäre, die neuen gewinnen, weil ihnen die Firma effektiv unter Marktpreis überlassen wird. Diluted EPS trennt diese Ansprüche nicht.
+- Für die Bewertung der aktuell ausstehenden Aktien ist Basic EPS maßgeblich, bereinigt um die nicht gebuchten Verluste der heutigen Aktionäre, wenn Ansprüche in Stammaktien umgewandelt werden.
+- Leverage erhöht den Gewinn je Aktie, wenn der Spread positiv ist. Ein höherer Verschuldungsgrad zusammen mit einem Aktienrückkauf erhöht ihn noch stärker.
+- Leverage erzeugt Wachstum des Gewinns je Aktie, aber kein abnormales Gewinnwachstum. Dieses Wachstum ist nicht zu bewerten, weil die Eigenkapitalkosten im gleichen Zug steigen.
+- Drei Warnungen: nicht für Gewinnwachstum aus Investitionen zahlen, nicht für Wachstum aus Bilanzierungsmethoden, nicht für Wachstum aus finanziellem Leverage.
+- Steigen Verschuldung und günstiges Leverage in jeder Periode, wachsen prognostizierter Gewinn und Gewinn je Aktie weiter. Auch dieses fortgesetzte Wachstum ist keines, für das gezahlt wird.
+- Hängen Boni am Gewinn je Aktie, entsteht ein Anreiz zum Rückkauf. Ist der Kurs vom Gewinn je Aktie getrieben, kann der Rückkauf überteuerter Aktien das Wachstum je Aktie fortsetzen und eine Preisblase nähren.
 
 ## Funktionsweise
 
@@ -132,6 +193,14 @@ aktualisiert: 2026-11-29
 - Nach dem Einsatz der 100 Dollar Cash werden 10, 4 und 2 Aktien zurückgekauft, der Nettogewinn fällt auf 76 Dollar, und der Gewinn je Aktie wird 1,09, 1,00 und 0,97 Dollar.
 - Gut ein Drittel der Rückkäufe der letzten Jahre gleicht nur die mögliche Verwässerung aus aktienbasierter Vergütung aus und hält die Aktienzahl konstant; das hat keine solide finanzielle Basis.
 - General Electric wurde unter Jack Welch dafür bekannt, die Quartalsschätzungen der Wall Street zu treffen oder zu schlagen, oft mit Buchhaltungstricks.
+- Bei Dell betrug 2002 der nicht erfasste Verlust aus ausgeübten Puts 0,51 Dollar je Aktie gegenüber einem ausgewiesenen Gewinn je Aktie von 0,48 Dollar. Analysten prognostizierten für das Geschäftsjahr 2003 ein GAAP-Ergebnis von 0,80 Dollar je Aktie. Der weitere Put-Overhang von 0,39 Dollar je Aktie senkt das erwartete Comprehensive Earnings auf 0,41 Dollar je Aktie.
+- Aktiensplits und Stockdividenden ändern die Stückzahl, nicht den Anspruch des einzelnen Aktionärs, und gehen nicht in die Ausschüttungsquoten ein. Eine Umbuchung aus den Gewinnrücklagen in das zusätzlich eingezahlte Kapital ändert den Wert der Ansprüche nicht.
+- Bei Reebok stieg der für 1997 prognostizierte Gewinn je Aktie durch den fremdfinanzierten Rückkauf von 2,30 auf 2,56 Dollar, bei unverändertem operativem Gewinn von 187 Millionen. Aktien 55,840 Millionen mit Rückkauf, 72,540 Millionen ohne.
+- Im Tauschbeispiel steigt der Gewinn je Aktie von 0,20 auf 0,25 Dollar, der Wert je Aktie bleibt 2,00 Dollar, weil die Eigenkapitalkosten von 10 auf 12,5 Prozent steigen.
+- IBM, Nettorückkäufe in Milliarden Dollar von 1995 bis 2000: 4,7, 5,0, 6,3, 6,3, 6,6 und 6,1. Anstieg der Nettoschulden: 2,3, 0,8, 4,6, 4,4, 1,2 und 2,4. Buch-Leverage: 0,62, 0,68, 0,98, 1,22, 1,10 und 1,21. Gewinn je Aktie: 1,81, 2,56, 3,09, 3,38, 4,25 und 4,58 Dollar.
+- Ein erheblicher Teil des Gewinnwachstums je Aktie von IBM in den 1990ern kam aus Pensionserträgen, Anlagenverkäufen und dem Zurückfließen von Restrukturierungsrückstellungen. Rückkäufe und steigendes Leverage stellen die Qualität dieses Wachstums zusätzlich infrage.
+- Ohne Leverage wächst der Gewinn je Aktie im Vergleichsfall mit 10 Prozent, mit Leverage mit 11,67, dann 11,57 und 11,48 Prozent. Beide Firmen sind 10 Dollar je Aktie wert.
+- 76 Prozent der Manager in der Umfrage von Brav, Graham, Harvey und Michaely, Journal of Financial Economics 2005, nannten die Steigerung des Gewinns je Aktie als wichtigen Grund für Rückkäufe.
 
 ## Unterschiedliche Quellenpositionen
 

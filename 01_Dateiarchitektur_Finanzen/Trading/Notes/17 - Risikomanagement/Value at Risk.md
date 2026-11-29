@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Value at Risk
@@ -58,6 +58,30 @@ aktualisiert: 2026-11-05
 - VaR-Modelle sind als Maß des eingegangenen Risikos allgegenwärtig, von Handelstischen der Investmentbanken über Hedgefonds bis zu Fondsgesellschaften. Ihre weite Nutzung droht positives Feedback-Trading auszulösen.
 - Zu viele VaR-Modelle unterstellen, die jüngere Geschichte setze sich fort. Einfache Rechnungen legen nahe, dass sie das wahre Risiko allein wegen unpassender Korrelationen um 20 bis 30 Prozent unterschätzen. Eine Verdopplung oder Verdreifachung der Volatilität darüber hinaus lässt ein Desaster erwarten.
 - Nach dem Basle-Abkommen gelten für interne VaR-Modelle ein Horizont von 10 Handelstagen oder zwei Kalenderwochen, 99 Prozent Konfidenz und ein Beobachtungsfenster von mindestens einem Jahr, aktualisiert mindestens einmal je Quartal. Das Fenster ist die Quelle der positiven Rückkopplung.
+- Ein Value-at-Risk-Profil entsteht, indem den Werten der Ausgänge ihre Wahrscheinlichkeiten zugeordnet werden.
+- Jeder Ausgang wird als ewige Rente bewertet: Wert gleich eingesetztes Nettobetriebsvermögen plus prognostiziertes Residual Operating Income geteilt durch 0,06. Bei dauerhaft negativer operativer Rendite und beschränkter Haftung ist der Verlust auf 100 Prozent der Investition begrenzt.
+- Der Vergleich der Profile zeigt den Tradeoff zwischen Upside-Potenzial und Downside-Risiko. Das Profil von Firma A ähnelt der fettsschwänzigen, rechtsschiefen Verteilung der Aktienrenditen.
+- Renditeverteilungen und die zugehörigen Value-at-Risk-Profile müssen nicht normalverteilt sein. Ihre Form wird durch die Fundamentalanalyse bestimmt, nicht durch die Annahme einer Normalverteilung.
+- Wachstums- und Anpassungsoptionen gehen ein, indem Szenarien für Umsatz, Marge und Asset Turnover angelegt und mit Wahrscheinlichkeiten versehen werden.
+- Value-at-Risk-Profile sind ein Werkzeug der Strategiebewertung. Für jede vorgeschlagene Strategie wird ein Profil erstellt, das Upside und Downside sichtbar macht.
+- Die Bewertung von 133 Millionen Dollar auf Basis der erwarteten Umsätze benutzt den risikofreien Satz. Angesichts der Streuung zahlt der risikoaverse Anleger weniger. Die Differenz ist der Diskont für Risiko.
+- Die Analyse beschreibt, wie Fundamentaldaten das Risiko bestimmen, übersetzt das Profil aber nicht in eine Risikoprämie oder eine Zahl für die geforderte Rendite.
+- Ist die rückgerechnete erwartete Rendite niedrig und zeigt das Profil erhebliches Downside ohne kompensierendes Upside, bestätigt das das Risiko, zu viel zu zahlen. Ist die implizite Rendite hoch und das Profil risikoarm, spricht das dagegen.
+- Verlangt das Growth-Return-Profil für etwa 8 Prozent Rendite 6 Prozent Wachstum, das Value-at-Risk-Profil dieses Wachstum aber als unwahrscheinlich ausweist, meidet der Anleger die Aktie.
+- Firmen mit ähnlichen Profilen bilden eine Risikoklasse. Innerhalb der Klasse werden die günstigsten Growth-Return-Profile gesucht.
+- Die hier definierte Ausfallwahrscheinlichkeit ähnelt dem Value at Risk, mit dem üblicherweise das Marktpreisrisiko eines Portfolios finanzieller Vermögenswerte bewertet wird.
+- Die formale Definition lautet: eine vorgegebene Wahrscheinlichkeit ist gleich der Wahrscheinlichkeit, dass die Marktpreisänderung über die Periode kleiner oder gleich dem VaR ist. VaR ist ein Betrag, sodass Verluste dieser Größe oder größer mit der vorgegebenen Wahrscheinlichkeit eintreten.
+- VaR-Maße wurden 1994 von J.P. Morgan entwickelt und populär gemacht, mit Vorläufern. Siehe J. P. Morgan/Reuters, Risk Metrics, Technical Document, 4. Auflage, 1996.
+- Für Schuld profileiert die Analyse die mögliche Variation des für den Schuldendienst verfügbaren Cash, für Eigenkapital die Variation des Residualertrags.
+- Links vom Default Point, wo der verfügbare Cash unter der Anforderung liegt, verlieren die Gläubiger Wert. Rechts bleibt der Schuldwert erhalten.
+- Kredit-Scores, Pro-forma-Ausfallprognose und Value-at-Risk-Profile dienen dazu, Ausfallwahrscheinlichkeiten und damit die geforderte Rendite einer Schuldanlage zu bestimmen.
+- Eine Bank kann für eine genannte Wahrscheinlichkeit schätzen, wie viel ihres Kreditportfolios sie über ein Jahr verliert, aus der historischen Krediterfahrung oder aus Profilen des aktuellen Portfolios, die Fundamentalanalyse nutzen.
+- Ein Bankenkonsortium, das Kredite an einen Pensionsfonds verkaufen will, kann die Profile zur Bepreisung des Verkaufs nutzen.
+- Jede Finanzierungsstrategie hat ein anderes Value-at-Risk-Profil und damit eine andere Ausfallwahrscheinlichkeit und andere Fremdkapitalkosten.
+- Die Pro-forma-Analyse erzeugt ein Value-at-Risk-Profil der Schuld, das den für den Schuldendienst verfügbaren Cash unter alternativen Szenarien zeigt und die Ausfallszenarien identifiziert.
+- Diese Profile werden in der Finanzstrategieanalyse und in der Default-Planung verwendet.
+- Der Nutzen einer durch das Profil ausgewiesenen niedrigeren Ausfallwahrscheinlichkeit wird gegen die Kosten der Strategie abgewogen, etwa Gebühren für Kreditlinien und die Kosten des Hedgings.
+- Die Webseite des Kapitels enthält eine Übersicht der Value-at-Risk-Maße. Die VaR-Analyse für Schuld steht im Werkzeugkasten.
 
 ## Funktionsweise
 
@@ -127,6 +151,10 @@ aktualisiert: 2026-11-05
 - Das 5-Prozent-VaR des inhomogenen Modells liegt leicht über dem gaußschen AR(2)–GARCH(1,1) aus Beispiel 7.3, das 1-Prozent-VaR über Fall 1 von Beispiel 7.3. Der Einfluss schwerer Ränder ist bei der kleineren Tail-Wahrscheinlichkeit größer.
 - Mit Blockschätzer θ gleich 0,823 und n gleich 63 Tagen beträgt das 1-Prozent-VaR der Long-Position für den nächsten Handelstag 3,2714, höher als 3,0497 in Beispiel 7.6 ohne Extremalindex. Die Rechnung 2,583 minus (0,945/0,335) mal {1 minus [minus 63 mal 0,823 mal ln(0,99)] hoch minus 0,335} ergibt 3,271388.
 - Bei Schwelle 2,5 Prozent gibt es 334 Überschreitungen, bei Schwelle 3,0 Prozent 184. Der Stichprobenmittelwert der Logrenditen wird vor der Schätzung entfernt; die Summe läuft über 9190 Tage.
+- Die Standardabweichung der Werte ist 198,8 Millionen Dollar bei Firma A und 103,3 Millionen bei Firma B. Die Profile beruhen auf sieben BIP-Szenarien.
+- Für Nike 2004 soll aus sieben Szenarien von Umsatzwachstum, Marge und Asset Turnover ein Profil erzeugt werden. Der risikofreie Satz ist 4,5 Prozent, die geforderte operative Rendite 8,6 Prozent.
+- Ein Hedgefonds kann schätzen, dass er in einem Monat mit einer Wahrscheinlichkeit von 0,02 Prozent 50 Prozent des Fondswerts verliert, ermittelt aus historischer Simulation der Preisänderungen seines Portfolios.
+- In der abgebildeten Schuldverteilung beträgt die Summe der Wahrscheinlichkeiten der ausfallenden Szenarien etwa 3,5 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

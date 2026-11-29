@@ -26,6 +26,7 @@ aktualisiert: 2026-11-29
 - Beta misst das Risiko aus dem Exposure gegenüber allgemeinen Marktbewegungen, also das Risiko, das sich nicht wegdiversifizieren lässt.
 - Alpha ist das risikobereinigte Performancemaß: die Überschussrendite relativ zur Überschussrendite einer Benchmark.
 - Im CAPM ist die Rendite jedes Wertpapiers proportional zu seinem Risiko, gemessen am Markt-Beta; das Modell beschreibt den Zusammenhang von Risiko und erwarteter Rendite für die Preisbildung von Wertpapieren.
+- Beta-Risiko ist das Risikomaß, das passive Anleger vom Analysten verlangen. Quantitative Analysten liefern es mit dem Capital Asset Pricing Model und seinen Varianten. Diese Verfahren heißen Beta-Technologien.
 
 ## Kernaussagen
 
@@ -108,6 +109,34 @@ aktualisiert: 2026-11-29
 - Absolute Momentum fängt etwas signifikantes querschnittliches Momentum-Beta ein.
 - Systematisches Risiko ist das dem Gesamtmarkt innewohnende Risiko und heißt auch nicht diversifizierbares Risiko.
 - Idiosynkratische Volatilität ist diversifizierbares Risiko aus den besonderen Merkmalen eines einzelnen Wertpapiers und hat wenig oder keine Korrelation mit dem Marktrisiko.
+- Passive Anleger sehen das Risiko darin, dass das Geschäft weniger Wert liefert als erwartet, und vertrauen darauf, dass dieses fundamentale Risiko im Markt effizient bepreist ist. Risiko, das sich durch Diversifikation beseitigen lässt, wird vom Markt nicht entlohnt. Einmal diversifiziert, glauben sie, preisgeschützt zu sein, weil höheres Risiko so bepreist ist, dass es höhere erwartete Renditen bringt.
+- Passive Anleger kaufen Betas. Fundamentalanleger sehen zusätzlich das Preisrisiko, zu viel zu zahlen oder zu billig zu verkaufen, also dass Titel nicht effizient bepreist sind. Ihre Verfahren heißen Alpha-Technologien, zur Abgrenzung von den Beta-Technologien.
+- Abnormale Renditen, höhere erwartete Renditen, als das Beta-Risiko impliziert, heißen Alphas. Alpha-Technologien sollen diese Alphas vorhersagen.
+- Indexanlage ist die extreme Form passiven Investierens. Man kauft das Marktportfolio oder ein Portfolio wie den S&P 500, das dem Markt nahekommt. Das ist die ultimative Diversifikation, sodass der Anleger das Beta nicht kennen muss. Die Transaktionskosten sind niedrig. Die Gefahr bleibt, zu viel zu zahlen.
+- Im CAPM ist die geforderte Rendite einer Anlage der risikofreie Satz plus das Produkt aus ihrem Beta und der Marktrisikoprämie. Die Marktrisikoprämie ist die erwartete Rendite des Marktportfolios aller riskanten Assets über dem risikofreien Satz.
+- Das Beta ist die Kovarianz der Anlagenrendite mit der Marktrendite, geteilt durch die Varianz der Marktrendite. Die Normierung setzt das Beta des Marktes auf 1,0. Ein Beta über 1 heißt, der Preis steigt bei steigendem Markt stärker und fällt bei fallendem Markt stärker.
+- Das Marktportfolio umfasst Aktien, Anleihen, Immobilien, Humankapital und vieles Weitere. Belohnt wird nur das Risiko, das sich durch Halten dieses Portfolios nicht wegdiversifizieren lässt, also das Risiko des Marktes als Ganzes.
+- Anfang 2011 lag der risikofreie Satz zehnjähriger US-Treasuries bei 3,5 Prozent, und kommerzielle Dienste gaben Nike ein Beta von etwa 0,9. Bei 5 Prozent Marktrisikoprämie ist die geforderte Rendite 8,0 Prozent: 3,5 Prozent plus 0,9 mal 5,0 Prozent. Die Risikoprämie von 4,5 Prozent ist die Marktrisikoprämie von 5,0 Prozent abzüglich 0,5 Prozent, weil das Beta unter 1 liegt.
+- Der risikofreie Satz ist die Rendite einer US-Staatsanleihe, deren Laufzeit die Dauer der Anlage deckt. Im Kapitel ist der übliche Maßstab die Rendite der zehnjährigen US-Treasury.
+- Asset-Pricing-Modelle liefern die geforderte Rendite, also die Kapitalkosten, und nicht den Wert der Anlage. Penman nennt sie Beta-Technologie. Den Wert liefert das Bewertungsmodell, eine Alpha-Technologie, das die geforderte Rendite in der Diskontierung einsetzt.
+- Multifaktormodelle setzen die geforderte Rendite als risikofreien Satz plus die Summe aus Faktorsensitivität mal Faktor-Risikoprämie über k Faktoren an. Der Markt ist gewöhnlich Faktor 1.
+- Hinter den Multifaktormodellen steht die Arbitrage-Pricing-Theorie. Sie lässt die Renditen von mehreren gesamtwirtschaftlichen Einflüssen abhängen, die sich nicht wegdiversifizieren lassen, und schweigt dazu, welche das sind und wie viele.
+- Die geforderte Rendite im CAPM beruht auf zwei Erwartungen, der Sensitivität zum Markt und der Marktrisikoprämie. Beide sind schwer zu schätzen. Das ist die Herausforderung der Beta-Technologie.
+- Geforderte Rendite gleich risikofreier Satz plus Risikoprämie. Im Text: 4,5 Prozent Rendite der zehnjährigen US-Note plus 5 Prozent verlangter Zuschlag ergeben 9,5 Prozent, als Ausgleich für den Zeitwert des Geldes und für das Risiko.
+- Ein Risikofaktor wirkt auf die Renditen aller Anlagen gemeinsam und erzeugt dadurch Risiko, das sich nicht wegdiversifizieren lässt. Im CAPM ist der Markt der einzige solche Faktor, weil Risiko aus anderen Faktoren dort als wegdiversifizierbar gilt.
+- Penman bleibt gegenüber den Zahlen aus Asset-Pricing-Modellen vorsichtig, weil sie zweifelhafte Schätzungen verlangen, und sucht Wege, das Problem zu umgehen, ohne den Risikoabschlag als Bestandteil der Bewertung aufzugeben.
+- Schätzungen der Marktrisikoprämie reichen in Lehrtexten und Forschungsarbeiten von 3 bis 9,2 Prozent. Für Nike, Beta etwa 0,9 und risikofreier Satz 3,5 Prozent auf zehnjährige Treasuries, liegt die geforderte Rendite bei 6,2 Prozent, wenn die Prämie 3 Prozent beträgt, bei 8,0 Prozent bei 5 Prozent und bei 10,7 Prozent bei 8 Prozent.
+- Anfang 2011, zum Zeitpunkt der Niederschrift, lag der Durchschnitt der Marktrisikoprämie, den Akademiker und Praktiker in Umfragen angaben, bei 5,5 Prozent.
+- Als weitere Faktoren neben dem Markt werden Schocks aus Änderungen der Industrieaktivität, die Inflationsrate, der Spread zwischen kurzen und langen Zinsen und der Spread zwischen Unternehmensanleihen niedrigen und hohen Risikos genannt. Firmengröße und das Buch-zu-Markt-Verhältnis gelten als Merkmale des Faktor-Exposure. Penman nennt das Vermutungen und verweist auf Chen, Roll und Ross, Journal of Business, Juli 1986, sowie Fama und French, Journal of Finance, Juni 1992.
+- Penman hält die Messung von Betas und Risikoprämien für so unsicher, dass die Beta-Technologie einem Spiel mit Spiegeln gleiche, und will die Fundamentalanalyse auf die Schätzung der Kapitalkosten anwenden. Den Ansatz dazu legt er in die Kapitel 7 und 19, als Alternative zur Standard-Beta-Technologie.
+- Standard-Beta-Modelle wie das CAPM versuchen, das Risiko zu messen, die erwartete Aktienrendite nicht zu erhalten. Das Risiko der Rendite wird vom Risiko des zugrunde liegenden Geschäfts bestimmt.
+- Im CAPM ist die Risikoprämie einer Anlage die Prämie für das systematische Risiko des Marktportfolios mal dem Beta der Anlage. Betas sind über erwartete Korrelationen von Anlagerendite und Marktrendite definiert und werden typisch aus vergangenen Aktienrenditen gemessen.
+- Ein auf 1,3 geschätztes Beta kann mit erheblicher Wahrscheinlichkeit zwischen 1,0 und 1,6 liegen. Bei 5,0 Prozent Marktprämie erzeugt ein Beta-Fehler von 0,1 einen Fehler von 0,5 Prozent in der geforderten Rendite.
+- Schätzungen der Marktprämie liegen zwischen 3,0 und 9,2 Prozent. Bei einem Beta von 1,3 beträgt der Unterschied in der geforderten Rendite 8,06 Prozent. Kommentatoren setzten die Prämie am Ende der 1990er auf 2 Prozent, um den hohen Markt zu rationalisieren.
+- Das CAPM unterstellt eine Normalverteilung der Renditen, ersatzweise quadratischen Nutzen. Die Standardabweichung untergewichtet die Wahrscheinlichkeit extremer Renditen, und gerade die extremen Verluste schaden.
+- Buffett nennt das CAPM verführerisch präzise. Multifaktormodelle vermehren die zu schätzenden Prämien und Betas. Niemand kennt die Marktprämie.
+- Fällt der Kurs stärker als der Markt, weist das CAPM ein hohes Beta aus. Stammt der Rückgang aus einer Fehlbewertung gegenüber anderen Aktien, ist die Chance auf eine Überrendite gestiegen. Je weiter die Aktie von den Fundamentaldaten abweicht, desto wahrscheinlicher die Rückkehr und desto geringer das Risiko der Anlage.
+- Die Quelle der Buffett-Kommentare ist L. A. Cunningham, Herausgeber, The Essays of Warren Buffett: Lessons for Corporate America, Cardozo Law Review, 1997.
 
 ## Funktionsweise
 

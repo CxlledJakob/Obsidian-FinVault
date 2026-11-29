@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Pairs Trading
@@ -69,6 +69,18 @@ aktualisiert: 2026-11-05
 - Bei zwei Währungs-Cross-Rates hängen die Renditeformeln davon ab, ob die Kurse dieselbe Notierungswährung, dieselbe Basiswährung oder keine von beiden haben.
 - Das ETF-Paar GLD gegen GDX hörte 2008 auf zu kointegrieren.
 - Die Hypothese dazu war der hohe Rohölpreis; nachdem der Ölpreis als Eingabevariable ergänzt wurde, funktionierte das Kointegrationsmodell wieder.
+- Ist das gemeinsame Merkmal das durch ein Value-at-Risk-Profil bestimmte Risiko, hebt der Händler seine Exposition im Wesentlichen auf. Trifft das Risiko die Long-Position, schützt eine kompensierende Rendite der Short-Position.
+- Firmen derselben Risikoklasse: long jene mit hoher impliziter erwarteter Rendite oder überlegenem Growth-Return-Profil, short jene mit niedriger erwarteter Rendite oder unterlegenem Profil.
+- Sind die Risiken tatsächlich gleich, haben Long und Short dieselbe geforderte Rendite. Investiert wird auf Basis der relativ beurteilten Fehlbewertung, und das gemeinsame Risiko wird gehedgt.
+- Der Anleger muss die geforderte Rendite nicht messen. Das Messproblem wird umgangen.
+- Firmen werden anhand ähnlicher Value-at-Risk-Profile Risikoklassen zugeordnet. Innerhalb der Klasse werden Growth-Return-Profile verglichen, darunter die Rendite ohne Wachstum und die Renditen auf der Ober- und Unterseite.
+- Wie bei Aktien kann der Anleihefundamentalist relativ investieren oder Pairs Trading betreiben, indem er die relativen Anleihepreise von Firmen mit demselben eingeschätzten Ausfallrisiko vergleicht und fragt, ob sie aus dem Lot sind.
+- Debt Arbitrage sucht Überrenditen durch Long- und Short-Engagements in Schuldtiteln.
+- Technische Arbitrage erkennt relative Fehlbewertung zwischen Instrumenten, die nach einer Preisformel effizient zueinander stehen sollten. Die Differenzen sind gewöhnlich kurzlebig und das Feld von Daytradern.
+- Fundamentale Arbitrage prüft, ob der Anleihepreis durch die Fundamentaldaten gerechtfertigt ist.
+- Die im Marktpreis implizite erwartete Rendite einer Anleihe ist die Rendite bis zur Fälligkeit, der interne Zinsfuß, der die Cashflows auf den Marktpreis diskontiert. Der Fundamentalist fragt, ob diese Rendite das von ihm gesehene Kreditrisiko entschädigt.
+- Debt Arbitrage sucht Überrenditen durch Long- und Short-Engagements in Schuldtiteln. Die technische Variante nutzt Preisformeln und ist wegen kurzlebiger Differenzen das Feld von Daytradern.
+- Die fundamentale Variante fragt, ob die Rendite bis zur Fälligkeit das in der Kreditanalyse gesehene Ausfallrisiko entschädigt. Diese Rendite ist der interne Zinsfuß, der die Anleihe-Cashflows auf den Marktpreis diskontiert.
 
 ## Funktionsweise
 
@@ -217,9 +229,11 @@ aktualisiert: 2026-11-05
 - Der Johansen-Test mit restricted constant bestätigt einen Kointegrationsvektor: Trace 47,7400 und Maximum-Eigenvalue 39,965 für Rang 0, beide über den 1-Prozent-Werten 24,600 und 20,200; für Rang 1 liegt die Trace-Statistik 7,7748 unter 9,240.
 - Die Maximum-Likelihood-Fehlerkorrektur liefert γ̂ = 0,718, Spreadmittel 1,81 und Ladungen −0,067 sowie 0,026. α1 ist negativ, α2 positiv. Die Innovationsstandardfehler sind 0,0193 und 0,0224. Das Ergebnis liegt nahe an den Kleinste-Quadrate-Werten 1,823 und 0,717.
 - Als Zielabweichung wird 0,045 gewählt, knapp über einem Standardfehler von 0,044. Unter Normalität ist die Wahrscheinlichkeit einer solchen Abweichung etwa 30 Prozent. Der Spread kreuzt die Grenzen Mittel plus und minus 0,045 mehrfach, sodass viele Gelegenheiten entstehen. Der Logreturn je Geschäft ist 0,09.
+- In einer Umfrage von 1985 reihten Analysten das Risiko von 25 Aktien auf einer Skala von 1 bis 9, unter der Annahme, die Aktie werde einem gut diversifizierten Portfolio beigefügt, also als systematisches Risiko. Die Korrelationen des wahrgenommenen Risikos mit der Asset-Größe, dem finanziellen Leverage und der Gewinnvariabilität betrugen minus 0,46, 0,52 und 0,48. Quelle: Farrelly, Ferris und Reichenstein, Accounting Review, April 1985.
 
 ## Unterschiedliche Quellenpositionen
 
+- Penman definiert Pairs Trading, auch Relative-Value-Investing genannt, als das Aufheben von Long- und Short-Positionen in Aktien mit ähnlichen Eigenschaften, zum Beispiel demselben Risiko.
 
 ## Eigene Erkenntnisse
 

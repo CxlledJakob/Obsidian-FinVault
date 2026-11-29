@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/24 - Makroökonomie/24 - Makroökonomie|24 - Makroökonomie]]"
 weitere_hauptthemen: []
 unterthema: "Wachstum und Inflation"
@@ -10,19 +10,22 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Rezessionsrisiko
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Wird eine Rezession erwartet, geht der Anleger konservativ vor und denkt in einer höheren geforderten Rendite, für den Markt insgesamt und stärker für Firmen, deren Value-at-Risk-Profil Anfälligkeit für konjunkturelle Abschwünge anzeigt.
+- Die höhere geforderte Rendite baut eine Sicherheitsmarge gegen schlechte Zeiten ein.
+- Marktpreise fallen in Erwartung von Rezessionen, sodass die durch Rückwärtsrechnen gewonnenen erwarteten Renditen steigen können. Der konservative Anleger bewertet sie gegen eine höhere Benchmark der geforderten Rendite.
+- Weil die angemessene geforderte Rendite unbestimmt bleibt, ist die Übung vage. Konservativ zu denken ist dennoch gute Praxis.
+- Bei erheblicher Unsicherheit der Wirtschaft insgesamt verlangt der Anleger eine höhere Rendite, weil Risiko eine höhere Rendite erfordert.
 
 ## Funktionsweise
 

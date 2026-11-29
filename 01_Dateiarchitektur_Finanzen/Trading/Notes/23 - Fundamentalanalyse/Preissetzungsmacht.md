@@ -56,6 +56,11 @@ aktualisiert: 2026-11-29
 - Diese Vorteile können sich durch staatliche Eingriffe verschieben, in Form von Subventionen, Zöllen, Quoten und Regulierung; ein Zoll ist eine Steuer auf eine bestimmte Einfuhr.
 - Anfang Dezember 2019 kündigten die USA höhere Zölle auf Stahl- und Aluminiumimporte aus Brasilien und Argentinien an; das überraschte den Markt und führte zu scharfen Kursgewinnen der US-Stahlproduzenten.
 - Die Niederlage von Proposition 22 in Kalifornien im November 2020 hätte Rideshare- und Lieferfirmen gezwungen, Fahrer als Arbeitnehmer anzustellen, was deutlich teurer ist als der Status als unabhängige Auftragnehmer; mit der Annahme der Vorlage stiegen die Aktien großer Anbieter, darunter Uber und Lyft, scharf.
+- Der Umsatz in Dollar ist Preis mal Menge. Beide hängen an Geschmack, Preiselastizität der Nachfrage, Substituten, Technikpfad, Wettbewerbsintensität und Regulierung.
+- Marktmacht übersetzt sich in Umsatz und höhere Margen, Wettbewerb senkt sie. Der Produktpreis wird oft vom Markt gesetzt und ist dann eine Geschäftsbedingung, keine freie Managementwahl.
+- Preissenkungen, Beispiele Walmart, Home Depot und andere Discounter, sind ein Mittel, mit dem Firmen andere angreifen.
+- Bei Fluggesellschaften treiben bei gegebenen angebotenen Sitzmeilen der Ladefaktor und der Yield je verkauftem Sitzmeilen den Umsatz.
+- Bei Hotels führt der Umsatz je verfügbarem Zimmer, das Produkt aus Auslastung und durchschnittlichem Tagespreis. Der Aktienkurs von Starwood läuft mit dieser Größe.
 
 ## Funktionsweise
 
@@ -76,6 +81,9 @@ aktualisiert: 2026-11-29
 
 - Goodyear steigerte den operativen Gewinn von 2011 bis 2015 um fast 50 Prozent und die operative Gewinnmarge um 6 Prozentpunkte, obwohl der Umsatz 28 Prozent und das Stückvolumen 8 Prozent niedriger lag. Der Mix verschob sich von margenschwachen Standardreifen zu margenstarken Premiumreifen.
 - Anfang 2014 senkte Didi Dache, kontrolliert von Alibaba, die Tarife und führte Subventionen ein. Kuadi Dache, an dem Tencent beteiligt war, zog sofort nach. Die Branchengewinne brachen ein. In weniger als sechs Monaten gaben die Firmen 325 Millionen Dollar aus. Im Juni 2014 ließen sie nach, bei ähnlichen Marktanteilen wie zuvor, und fusionierten 2015.
+- Bei den zehn größten US-Carriern stieg der Yield von 12,47 Cent 1994 über 12,84 Cent 1995 auf 13,08 Cent 1996. Der Ladefaktor stieg von 66,38 auf 69,71 Prozent.
+- Starwood, weltweit rund 49.000 Zimmer: Umsatz je verfügbarem Zimmer 101,44 Dollar 2001, 95,46 Dollar 2002, 98,03 Dollar 2003 und 110,81 Dollar 2004. Der Kurs am Jahresende lief von 30,59 über 26,01 und 37,60 auf 59,50 Dollar.
+- Die Auslastung in Nordamerika fiel nach dem 11. September 2001, die internationale nach dem SARS-Ausbruch 2003. International lag die Auslastung 2003 bei 59,0 Prozent und der Umsatz je Zimmer bei 97,52 Dollar, nach 104,55 Dollar 2001.
 
 ## Unterschiedliche Quellenpositionen
 

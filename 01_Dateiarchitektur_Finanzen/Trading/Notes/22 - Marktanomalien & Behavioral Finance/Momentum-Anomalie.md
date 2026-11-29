@@ -138,6 +138,8 @@ aktualisiert: 2026-11-29
 - Als Quellen für Aktienmärkte werden genannt: US-Aktien bei Fama und French (2008), entwickelte Märkte bei Rouwenhorst (1998), Chan, Hameed und Tong (2000) sowie Griffen, Ji und Martin (2005), Schwellenländer bei Rouwenhorst (1999), Branchen bei Moskowitz und Grinblatt (1999) sowie Asness, Porter und Stevens (2000), Aktienindizes bei Asness, Liew und Stevens (1997).
 - Als weitere Quellen werden genannt: globale Staatsanleihen bei Asness, Moskowitz und Pedersen (2013), Unternehmensanleihen bei Jostova et al. (2013), Rohstoffe bei Pirrong (2005) und Miffre und Rallis (2007), Währungen bei Menkoff et al. (2011) und Okunev und White (2000), Immobilien bei Beracha und Skiba (2011).
 - Vier öffentlich angebotene momentum-basierte Produkte nutzen 12-Monats-Momentum; Indexanbieter sind AQR Capital Management, QuantShares, BlackRock und SummerHaven Index Management.
+- Penman führt den Momentum-Screen unter den technischen Screens: Aktien kaufen, deren Kurse gestiegen sind, weil der Anstieg Momentum habe und anhalte.
+- Der Preis-Screen daneben kauft Aktien, deren Kurse relativ zum Markt stark gefallen sind, sogenannte Verlierer, und verkauft Aktien, deren Kurse stark gestiegen sind, sogenannte Gewinner. Die Begründung: Große Kursbewegungen können Abweichungen von den Fundamentaldaten sein, die sich umkehren.
 
 ## Funktionsweise
 

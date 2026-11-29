@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Wahrscheinlichkeitsverteilung
@@ -43,6 +43,8 @@ aktualisiert: 2026-11-05
 - Ein Wiener-Prozess erfüllt Δwt = ϵ √Δt mit standardnormalem ϵ, und der Zuwachs über nicht überlappende Intervalle ist unabhängig; wt − w0 ist N(0, t).
 - Die bedingte Verteilung des Überschusses über die Schwelle η ist eine verallgemeinerte Pareto-Verteilung mit Form ξt und Skala ψt gleich αt plus ξt mal (η minus βt).
 - Ein k-dimensionaler Vektor x folgt Nk(μ, Σ) mit positiv definiter Kovarianzmatrix Σ, wenn seine Dichte (2π) hoch −k/2 mal |Σ| hoch −1/2 mal der Exponentialfunktion von minus ein Halb mal (x − μ)′ Σ hoch −1 (x − μ) ist.
+- Die Verteilung der Renditen ist die Menge der möglichen Ergebnisse und ihrer Wahrscheinlichkeiten. Eine Wahrscheinlichkeitsverteilung ordnet jedem Ergebnis eine Wahrscheinlichkeit zu. Der Mittelwert ist der mit den Wahrscheinlichkeiten gewichtete Durchschnitt.
+- Die Renditeverteilung ist die Menge möglicher Ausgänge, denen Wahrscheinlichkeiten zugeordnet sind.
 
 ## Kernaussagen
 
@@ -372,6 +374,21 @@ aktualisiert: 2026-11-05
 - Die Fisher-Transformation formt einen Indikator mit nominalem Nullmittelwert zwischen −1 und +1 so um, dass er annähernd normalverteilt ist. Ihre nichtlineare Vergrößerung nahe dem Betrag 1 erzeugt die langen Enden der Ausgangsverteilung.
 - Einen auf die Normalverteilung skalierten Indikator zu plotten, hat einen großen Vorteil für die Interpretation, weil die Werte direkt Standardabweichungen und Wahrscheinlichkeiten entsprechen.
 - Indikatoren sind nach Ehlers im Grunde Darstellungen eines statistischen Prozesses.
+- Die Risikoprämie hängt davon ab, wie der Anleger die Form der Verteilung um den Mittelwert sieht.
+- Risikomodelle fassen die Renditeverteilung gewöhnlich mit vertrauten Verteilungen der Statistik. Die Normalverteilung ist die Glockenkurve. Die empirische Verteilung der Aktienrenditen ist dagegen rechtsschief und hat dickere Ränder.
+- Unter der Normalverteilung liegen etwa 68,26 Prozent der Ergebnisse innerhalb einer Standardabweichung und 95,44 Prozent innerhalb von zwei Standardabweichungen.
+- Für die sieben BIP-Szenarien von minus 1 bis plus 5 Prozent Wachstum betragen die Wahrscheinlichkeiten 0,1, 0,1, 0,2, 0,2, 0,2, 0,1 und 0,1.
+- Der erwartete Wert einer Ergebnismenge ist die Summe aus jedem Ergebnis mal seiner Wahrscheinlichkeit. Für beide Firmen des Beispiels beträgt der erwartete Umsatz 100 Millionen Dollar.
+- 2007 rentierte der S&P 500 mit 5,5 Prozent. Der historische Durchschnitt der US-Aktien liegt bei etwa 12,5 Prozent im Jahr. Die Streuung um diesen Durchschnitt ist das Anlagerisiko. Ist keine Streuung erwartet, gilt die Anlage als risikofrei.
+- Die geforderte Rendite einer riskanten Anlage ist die risikofreie Rendite plus eine Prämie für das Risiko. Staatspapiere der Vereinigten Staaten gelten als risikofrei, ihre Renditen sind verfügbar. Der schwierige Teil ist die Risikoprämie.
+- Statt eine Verteilung wie die Normalverteilung anzunehmen, wird ihre Form durch die Fundamentalanalyse bestimmt.
+- Renditeverteilungen und die zugehörigen Value-at-Risk-Profile müssen nicht normalverteilt sein.
+- Die Normalverteilung ist allein durch Mittelwert und Standardabweichung gekennzeichnet.
+- Eine fettsschwänzige Verteilung hat eine höhere Wahrscheinlichkeit extremer hoher und niedriger Ausgänge als die Normalverteilung. Eine schiefe Verteilung hat in einem Extrem eine höhere Wahrscheinlichkeit als im anderen.
+- Die möglichen Werte spiegeln Umsatzrisiko, Margenrisiko und Asset-Turnover-Risiko sowie den Schutz durch beschränkte Haftung.
+- Das Profil von Firma A ähnelt der beobachteten fettsschwänzigen, rechtsschiefen Verteilung der Aktienrenditen.
+- Downside-Risiko ist die Wahrscheinlichkeit extrem niedriger Renditen, Upside-Potenzial die Wahrscheinlichkeit extrem hoher Renditen.
+- Bei gleichem Erwartungswert können sich die Verteilungen um diesen Wert unterscheiden, sodass die Anlagen nicht gleichwertig sind.
 
 ## Funktionsweise
 
@@ -482,6 +499,7 @@ aktualisiert: 2026-11-05
 - Die in den Beispielen angepassten EWMA-, DVEC-, BEKK- und Constant-Correlation-Modelle verwenden als bedingte Verteilung die Normalverteilung.
 - Im GE-Beispiel sind die Priors β1 ~ N(0,3, 0,09), β2 ~ N(1,3, 0,09) und ei ~ Beta(5, 95).
 - Im Experiment von Caginalp et al. (2000) ist die Verteilung der unsicheren Dividenden bekannt. Vier Ausgänge haben je die Wahrscheinlichkeit 0,25, mit Auszahlungen von 0, 8, 28 und 60.
+- Beide Beispielfirmen haben einen Erwartungswert der Umsätze von 100 Millionen Dollar und einen Unternehmenswert von 133 Millionen Dollar. Die Standardabweichung der Werte ist 198,8 Millionen bei A und 103,3 Millionen bei B.
 
 ## Unterschiedliche Quellenpositionen
 

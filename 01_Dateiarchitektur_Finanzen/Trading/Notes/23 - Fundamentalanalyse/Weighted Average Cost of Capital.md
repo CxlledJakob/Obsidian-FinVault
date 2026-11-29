@@ -18,6 +18,7 @@ aktualisiert: 2026-11-29
 
 ## Kurzdefinition
 
+- Die Kapitalkosten der Operationen sind der gewichtete Durchschnitt aus den Eigenkapitalkosten und den Kosten der Nettoverschuldung, mit Verweis auf Seite 447.
 
 ## Kernaussagen
 
@@ -73,10 +74,40 @@ aktualisiert: 2026-11-29
 - Die nominalen Kapitalkosten sind (1 plus reale Kapitalkosten) mal (1 plus erwartete Inflation) minus 1. Im Beispiel werden aus 5,88 Prozent real und 2 Prozent Inflation genau 8 Prozent nominal.
 - Im Fortführungswertbeispiel betragen die Kapitalkosten 8 Prozent und die erwartete Inflation 2 Prozent. Der Fortführungswert ist NOPAT mal (1 plus Inflation), geteilt durch (Kapitalkosten minus Inflation).
 - Überschussrendite einer einzelnen Aktie ist die Rendite über den Kapitalkosten. Geschäfte, die die Kapitalkosten nicht verdienen, können für einen anderen Käufer mehr wert sein.
+- Die Kapitalkosten des operativen Geschäfts, auch Kapitalkosten der Firma, sind der gewichtete Durchschnitt aus Eigenkapitalkosten und Nachsteuerkosten der Nettoschulden. Die Gewichte sind die Wertanteile von Eigenkapital und Schulden am Wert der Firma.
+- Die Gewichte sollen prinzipiell die inneren Werte von Geschäft und Netto-Finanzverbindlichkeiten sein. Weil der innere Eigenkapitalwert unbekannt ist, wird üblicherweise der Marktwert des Eigenkapitals verwendet. Der Buchwert der Netto-Finanzverbindlichkeiten nähert ihren Wert an.
+- Zwei Schritte: erst die Eigenkapitalkosten mit einem Preismodell wie dem CAPM aus risikolosem Zins, Beta und Marktrisikoprämie, dann die Umrechnung in die operativen Kapitalkosten.
+- Die Umstellung liefert die Eigenkapitalkosten aus den operativen Kapitalkosten: operative Rendite plus Marktleverage mal die Spanne zur Fremdkapitalrendite.
+- Bei Netto-Finanzverbindlichkeiten liegt der gewichtete Satz unter den Eigenkapitalkosten, bei Netto-Finanzvermögen darüber.
+- Nach Modigliani und Miller bleibt der Satz der Firma von der Finanzierungsstruktur unberührt. Nicht die Mischung bestimmt das operative Risiko, sondern das operative Risiko bestimmt die von Eigen- und Fremdkapital geforderten Renditen.
+- Die Nachsteuerkosten der Nettoschulden sind die nominalen Kosten mal (1 minus Grenzsteuersatz) und umfassen alle Bestandteile der Netto-Finanzverbindlichkeiten, auch Vorzugsaktien und Finanzvermögen.
+- Die geforderte Eigenkapitalrendite ist die geforderte operative Rendite plus Marktleverage mal die Spanne zwischen operativer Rendite und Fremdkapitalrendite. Das ist die umgestellte Formel der gewichteten Kapitalkosten.
+- Finanzierungsrisiko ist das Risiko der Aktionäre, in der Kreditaufnahme und Kreditvergabe Wert zu verlieren. Operatives Risiko ist das Risiko von Aktionären und Gläubigern, in der Operation Wert zu verlieren.
+- In der Standardlehre heben sich die beiden Leverage-Effekte auf das Residualeinkommen und auf den Diskontsatz genau auf. Der gewichtete Satz der Operation bleibt von der Finanzierungsstruktur unberührt.
+- Der praktische Umgang mit unsicheren Kapitalkosten ist der Blick auf die erwartete Rendite eines Kaufs zum aktuellen Marktpreis statt auf einen spekulativen Kapitalkostensatz.
+- Für das residuale operative Ergebnis wird der operative Kapitalkostensatz angesetzt, nicht der Eigenkapitalkostensatz. Er kann je Periode anders sein, wenn eine Änderung prognostiziert wird.
+- Der Finanzaufwand wird mit dem Fremdkapitalkostensatz auf die Nettofinanzverbindlichkeiten am Periodenanfang gerechnet und ist nach Steuern, ebenso wie die Fremdkapitalkosten.
+- Steigen die Zinsen, kann die geforderte operative Rendite zunehmen und der Wert sinken. Das ist bei Nike der Grund für eine schwache Verkaufsempfehlung trotz eines nur knapp über dem Markt liegenden Werts.
+- Bei der Diskontierung des residualen operativen Ergebnisses zählt nur ein Satz, der Kapitalkostensatz der Operationen.
+- Der Eigenkapitalkostensatz schwankt mit dem Finanzierungsrisiko und müsste neu gerechnet werden, wenn sich die finanzielle Hebelung von Periode zu Periode ändert. Der operative Satz kann sich ebenfalls ändern, wenn sich das Geschäft ändert, aber die Prognoseaufgabe ist kleiner.
+- Weil Diskontsätze schwer zu schätzen sind, sind Änderungen des operativen Satzes wahrscheinlich nicht nur klein, sondern auch ungenau. Mit konstanten Sätzen wird gearbeitet, solange sich die Art des Geschäfts nicht wesentlich ändert.
+- Ein geglaubter Steuervorteil der Unternehmensverschuldung oder ein Steuernachteil der Dividende wird als eigener Barwert zugeschlagen und nicht in den operativen Kapitalkostensatz eingerechnet.
+- Der Kapitalkostensatz der Operationen ist das gewichtete Mittel aus Eigenkapitalkostensatz und Nachsteuer-Fremdkapitalkostensatz. Die Gewichte sind der Wert des Eigenkapitals und der Wert der Schulden, jeweils geteilt durch den Wert der Operationen.
+- Üblich werden diese Kostensätze mit den Marktpreisen von Eigen- und Fremdkapital gewichtet statt mit den inneren Werten. Das ist zirkulär: der Kostensatz soll den Firmenwert liefern, um den Marktpreis zu prüfen, und der Marktpreis wird zugleich als richtig vorausgesetzt.
+- Die Zirkularität wird gebrochen, indem das Risiko an den Fundamentaldaten gemessen wird und nicht an Marktpreisen. Der fundamentale Wert ist unabhängig vom Preis zu schätzen.
+- Der Eigenkapitalkostensatz im gewichteten Satz wird oft mit dem CAPM aus Marktpreisen geschätzt, ohne Bezug auf die Fundamentaldaten. Buffett wendet ein, ein aus einem fehlbewerteten Kursrückgang gewonnenes hohes Beta sei kein höheres Risiko.
+- Die geforderte Rendite ist die risikofreie Rendite plus eine Risikoprämie. Staatspapiere gelten als risikofrei, ihre Renditen sind verfügbar. Der schwierige Teil ist die Risikoprämie.
+- Selbst wenn das CAPM wahr wäre, ist es in der Anwendung ungenau. Beta-Fehler und die Spanne der Marktprämie von 3,0 bis 9,2 Prozent ergeben bei einem Beta von 1,3 einen Unterschied von 8,06 Prozent in der geforderten Rendite.
+- Der Index führt die Kapitalkosten der Operationen auf den Seiten 116, 446–447 und 448, die Kapitalkosten der Firma auf den Seiten 116, 447 und 448 und die Kapitalkosten der Schulden auf den Seiten 90 und 447–448.
+- Effective cost of debt steht auf Seite 447, Enterprise risk und Firm risk jeweils auf Seite 447, der Hurdle rate auf den Seiten 90, 106 und 664.
+- Bei General Mills ist der WACC im Index auf Seite 448 geführt.
 
 ## Funktionsweise
 
 - Die gewichteten durchschnittlichen Kapitalkosten werden mit dem Ansatz aus dem Kapitel zur Marktbewertung geschätzt. Schätzungen des Kapitalkostensatzes liefern unter anderem Bloomberg und FactSet. Betas kommen von Bloomberg, Value Line, S&P Capital IQ und Yahoo Finance. Zukunftsgerichtete Marktrisikoprämien liefern Aswath Damodaran sowie Häuser wie Duff and Phelps.
+- Der Satz der Operationen gewichtet den Eigenkapitalkostensatz mit dem Anteil des Eigenkapitalwerts am Wert der Operationen und den Fremdkapitalkostensatz mit dem Anteil des Schuldenwerts am Wert der Operationen.
+- Die Nachsteuerkosten der Nettoverschuldung ρ_D sind der nominale Kostensatz der Nettoverschuldung mal (1 − Steuersatz), mit Verweis auf Seite 447.
+- Die geforderte Eigenkapitalrendite ist die geforderte Rendite der Operationen plus Marktleverage mal dem Spread der geforderten Rendite, mit Verweis auf Seite 449.
 
 ## Voraussetzungen
 
@@ -89,6 +120,10 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- Die Rechnung ist zirkulär, wenn Marktpreise die Gewichte liefern und die Bewertung dieselben Preise prüfen soll. Spekulative Preise in den Gewichten nehmen die Fähigkeit, diese Preise herauszufordern.
+- Schätzungen der Marktrisikoprämie reichen von 3,0 bis 9,2 Prozent. Bei Dells Beta von 1,4 liegen die Eigenkapitalkosten dann zwischen 7,8 und 16,5 Prozent, noch ohne die Unsicherheit über das Beta. Der so aufgebaute Wert ist spekulativ.
+- Wer vom Steuervorteil der Schulden überzeugt ist, kann den Barwert der Steuervorteile mit persönlichen und unternehmensteuerlichen Sätzen einbauen. Der Vorteil der Schulden darf nicht ohne die Steuern auf Ausschüttungen an Aktionäre und Gläubiger gerechnet werden.
+- Kapitalkostenschätzungen aus dem CAPM verdienen begrenztes Vertrauen, weil Marktrisikoprämie und Beta spekulativ sind.
 
 ## Beispiele
 
@@ -99,6 +134,15 @@ aktualisiert: 2026-11-29
 - Das Beta beginnt beim unverschuldeten Branchen-Beta und wird auf die Kapitalstruktur von Domino's gehebelt. Das aus dem Aktienkurs gerechnete Beta lag unter 1,0. Die Branchenzahl bildete das Risiko nach dem Urteil der Autoren besser ab.
 - Die Fremdkapitalkosten vor Steuern betrugen 4,55 Prozent, nach Steuern 3,80 Prozent, nämlich 4,55 Prozent mal (1 minus 16,5 Prozent Cash-Steuersatz).
 - Die Fremdkapitalquote am Gesamtkapital lag bei etwa 20 Prozent. Der gewichtete Kapitalkostensatz beträgt 5,35 Prozent, nämlich 0,80 mal 5,75 Prozent plus 0,20 mal 3,80 Prozent.
+- 2010 betrug die Rendite zehnjähriger US-Staatsanleihen 3,6 Prozent, die angesetzte Marktrisikoprämie 5 Prozent.
+- Nike: Beta 0,9, Eigenkapitalkosten 8,1 Prozent, Nachsteuerkosten der Finanzanlagen 1,2 Prozent, Marktwert Eigenkapital 35.816 Millionen, Netto-Finanzvermögen 4.371 Millionen, Marktwert des Geschäfts 31.445 Millionen, gewichteter Satz 9,1 Prozent.
+- General Mills: Beta 0,4, Eigenkapitalkosten 5,6 Prozent, Nachsteuer-Fremdkapitalkosten 3,3 Prozent, Eigenkapital 23.634 Millionen, Netto-Finanzverbindlichkeiten 5.813 Millionen, Geschäft 29.447 Millionen, gewichteter Satz 5,1 Prozent.
+- Dell: Beta 1,4, Eigenkapitalkosten 10,6 Prozent, Rendite der Netto-Finanzanlagen 1,0 Prozent, Eigenkapital 30.688 Millionen, Netto-Finanzvermögen 9.032 Millionen, Geschäft 21.656 Millionen, gewichteter Satz 14,6 Prozent.
+- IBM: Beta 0,7, Eigenkapitalkosten 7,1 Prozent, Nachsteuer-Fremdkapitalkosten 3,1 Prozent, Eigenkapital 193.600 Millionen, Netto-Finanzverbindlichkeiten 17.973 Millionen, Geschäft 211.573 Millionen, gewichteter Satz 6,8 Prozent. Der durchschnittliche Nominalzins lag bei etwa 4,8 Prozent, der Steuersatz bei 36 Prozent.
+- Im Beispiel sind die operativen Kapitalkosten 9 Prozent und die Nachsteuer-Fremdkapitalkosten 5 Prozent. Bei Netto-Finanzverbindlichkeiten von 300 und einem Eigenkapitalwert von 1.200 sind die Eigenkapitalkosten 10 Prozent. Nach dem Tausch, 700 zu 800, sind es 12,5 Prozent.
+- PPE rechnet die Operationen mit 10 Prozent und die Schulden mit 4 Prozent nach Steuern.
+- Die Nike-Bewertung benutzt 8,6 Prozent operative Kapitalkosten. Der Analyst hält einen Anstieg für möglich, weil die Zinsen steigen.
+- Im Übernahmefall wird für die Operationen der zusammengeschlossenen PPE eine geforderte Rendite von 11 Prozent angesetzt, gegen 10 Prozent für PPE allein.
 
 ## Unterschiedliche Quellenpositionen
 

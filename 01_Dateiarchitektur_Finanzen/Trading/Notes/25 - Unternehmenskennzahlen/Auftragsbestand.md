@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/25 - Unternehmenskennzahlen/25 - Unternehmenskennzahlen|25 - Unternehmenskennzahlen]]"
 weitere_hauptthemen: []
 unterthema: "Wachstum und Qualität"
@@ -10,16 +10,15 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Auftragsbestand
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Ein aufgelaufener Auftragsbestand zeigt ausstehende Nachfrage nach dem Produkt. Computer- und Technologiefirmen benutzen das Book-to-Bill-Verhältnis, das Verhältnis offener Verkaufsaufträge zu erfüllten Aufträgen.
 
 ## Kernaussagen
 
@@ -35,6 +34,7 @@ aktualisiert: 2026-10-26
 
 ## Regeln und Kriterien
 
+- Ein Rückgang des Auftragsbestands ist ein Warnzeichen für eine Verschlechterung und dafür, dass der aktuelle operative Gewinn die Zukunft nicht anzeigt.
 
 ## Risiken und Grenzen
 

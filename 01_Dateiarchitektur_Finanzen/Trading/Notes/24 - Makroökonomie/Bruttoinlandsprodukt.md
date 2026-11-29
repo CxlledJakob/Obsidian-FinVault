@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Bruttoinlandsprodukt
@@ -57,6 +57,48 @@ aktualisiert: 2026-11-05
 - In die am schnellsten wachsenden Schwellenaktiemärkte zu investieren war in der Vergangenheit eine sehr schlechte Strategie.
 - Zwischen den BIP-Wachstumsraten von 1990 bis 1995 und den KGVs Ende 1995 besteht kein sehr starker, aber ein vorhandener Zusammenhang. Er legt nahe, dass Anleger für Wachstum zu viel zahlen.
 - Auf lange Sicht sind Gewinne und Dividenden deutlich langsamer gewachsen als das nominale BIP. Im Schnitt wuchsen die Gewinne 1 bis 2 Prozentpunkte unter der nominalen BIP-Rate. Von Jahr zu Jahr besteht kein enger Zusammenhang. Montier verweist auf Global Equity Strategy vom 16. August 2002.
+- Als langfristige Wachstumsrate der Residualgewinne nach dem Prognosehorizont verwendet Penman die historische durchschnittliche Wachstumsrate des Bruttoinlandsprodukts von 4 Prozent.
+- Langfristig wird erwartet, dass die Residualgewinne aller Firmen mit der Wachstumsrate des Bruttoinlandsprodukts wachsen.
+- Die Rate von 4 Prozent passt im Durchschnitt, aber nicht für jede Firma: manche, darunter Nike, können über längere Zeit schneller wachsen, andere erreichen die Rate des Bruttoinlandsprodukts nie.
+- Für Nike ergibt die Umrechnung der Konsensprognosen mit 4 Prozent Wachstum der Residualgewinne nach 2015 einen Fortführungswert von 70,62 Dollar und einen Wert von 77,24 Dollar je Aktie, bei einem Kurs von 74 Dollar.
+- Die Nähe von 77,24 zu 74 Dollar bedeutet: sind die Analystenprognosen tragfähig, bepreist der Markt Nike langfristig mit der Wachstumsrate des Bruttoinlandsprodukts von 4 Prozent.
+- Der Median der Value-to-Price-Verhältnisse aller US-notierten Firmen von 1975 bis 2001, gerechnet aus Zweijahres-Konsensprognosen und danach 4 Prozent Wachstum der Residualgewinne, schwankt um 1,0.
+- Liegt das Value-to-Price-Verhältnis über 1,0, kehrt es tendenziell zu 1,0 zurück, weil die Kurse zu den Fundamentaldaten aufholen; liegt es darunter, ebenfalls.
+- Die geforderte Rendite in dieser Rechnung ist für jedes Jahr der risikofreie Satz zehnjähriger US-Staatsanleihen plus einer Risikoprämie von 5 Prozent, für alle Firmen gleich; Fortführungswert und geforderte Rendite müssten sich von Firma zu Firma unterscheiden.
+- Das Muster kann auch von wechselnden Diskontsätzen stammen: in schlechten Zeiten wie den 1970ern können Anleger eine höhere Risikoprämie verlangen und die Kurse drücken, in guten Zeiten wie den 1990ern sinkt die Prämie und die Kurse steigen.
+- Die Wachstumsrate des Bruttoinlandsprodukts ist damit eine brauchbare erste Schätzung für die durchschnittliche Firma und kein Ersatz für die Prüfung, welche Firma über- oder unterdurchschnittlich wächst.
+- Die langfristige Wachstumsrate der Residualgewinne nach dem fünfjährigen Prognosefenster wird mit 4 Prozent angesetzt, ungefähr der durchschnittlichen Wachstumsrate des Bruttoinlandsprodukts.
+- Für Kimberly-Clark im März 2011, Kurs 65,24 Dollar je Aktie und angezeigte Dividende 2,80 Dollar, verwendet die Übungsbewertung diese 4 Prozent nach den Analystenprognosen, bei 8 Prozent geforderter Eigenkapitalrendite.
+- Für PepsiCo und Coca-Cola im April 2011, beide bei 67 Dollar je Aktie, steht dieselbe 4-Prozent-Rate nach 2012 als Alternative dazu, die Wachstumsrate des Residualgewinns von 2012 in die lange Frist fortzuschreiben.
+- Die geforderte Rendite für beide Aktien setzt die Straße mit 9 Prozent an. PepsiCo: Buchwert Ende 2010 von 21.273 Millionen Dollar auf 1.581 Millionen Aktien, Gewinnprognosen 4,48 und 4,87 Dollar, Dividende 1,92 Dollar. Coca-Cola: Buchwert 31.003 Millionen auf 2.292 Millionen Aktien, Gewinnprognosen 3,87 und 4,20 Dollar, Dividende 1,88 Dollar.
+- Der Fortführungswert nach den Analystenprognosen wird mit 4 Prozent langfristigem Wachstum angesetzt, der typischen Wachstumsrate des Bruttoinlandsprodukts, statt über diesen historischen Durchschnitt hinaus zu spekulieren.
+- Für Google Anfang 2011 lauten der Konsens 33,83 Dollar Gewinn je Aktie für 2011 und 39,47 Dollar für 2012, die fünfjährige Wachstumsrate 17,4 Prozent, keine Dividende, die geforderte Rendite 11 Prozent. Mit 4 Prozent danach ergibt sich ein Wert von 693,09 Dollar je Aktie gegen einen Kurs von 624 Dollar.
+- Der Fortführungswert Ende 2015 ist 3,49 mal 1,04 geteilt durch (1,11 minus 1,04), also 51,85 Dollar, sein Barwert 34,16 Dollar.
+- Die Fünfjahresraten der Analysten sind typischerweise optimistisch, bei einer solchen heißen Aktie vermutlich noch stärker. Alternativ ist der Marktpreis günstig.
+- Ob 4 Prozent für Google zu hoch sind oder die Firma dauerhaft über dem Wachstum der Wirtschaft liegen kann und die Aktie dann günstig wäre, lässt sich aus der Durchschnittsrate nicht entscheiden.
+- Für Kimberly-Clark wird nach dem Fünfjahresfenster der Analysten dieselbe Rate von 4 Prozent verwendet, bei 8 Prozent geforderter Rendite und einem Kurs von 65,24 Dollar im März 2011.
+- Als langfristige Wachstumsrate nach dem expliziten Prognosefenster setzt das Kapitel etwa 4 Prozent an, ungefähr die durchschnittliche Wachstumsrate des BIP.
+- Die durch Rückrechnen ermittelten Wachstumsraten der Residualgewinne des S&P 500 lagen von 1982 bis 2008 im Schnitt bei 4,2 Prozent, nahe am typischen BIP-Wachstum, in einer Spanne von −11,2 Prozent im Jahr 1982 bis 8,0 Prozent im Jahr 2001.
+- Diese impliziten Raten wichen besonders in der Blase der 1990er-Jahre vom Mittel 4,2 Prozent ab und kehrten danach zum Mittel zurück. Die 4 Prozent gelten als Maß der zentralen Tendenz.
+- Im sehr langen Lauf gleichen die Firmen der durchschnittlichen Firma, mit Wachstum in Höhe des BIP-Wachstums. Außergewöhnliches Wachstum wird schließlich aufgezehrt.
+- Erwartet man langfristiges Residualgewinnwachstum in Höhe des historischen BIP-Wachstums von 4 Prozent, war der S&P 500 im Mai 2011 unterbewertet: Bei Index 1357, Buchwert 588, Forward-Gewinn 98,76 und 9 Prozent geforderter Rendite steckten nur 3 Prozent Wachstum im Kurs.
+- Die geforderte Rendite von 9 Prozent im Mai 2011 setzt sich aus 3,3 Prozent Rendite der zehnjährigen Treasury und 5,7 Prozent Konsens der Marktrisikoprämie zusammen. Die Forward-Eigenkapitalrendite war 98,76 geteilt durch 588, also 16,8 Prozent, das Kurs-Buchwert-Verhältnis 2,3.
+- Mit 4 Prozent BIP-Wachstum als Wachstumsrate beträgt die erwartete Rendite des Index im Mai 2011 bei einem Buch-Kurs-Verhältnis von 0,435 genau 0,435 mal 16,8 Prozent plus 0,565 mal 4 Prozent, also 9,57 Prozent. Bei einer Hürde von 9 Prozent erschiene der Kauf vertretbar.
+- Dieselben mit 4 Prozent BIP-Wachstum rückgerechneten erwarteten Renditen sagen die Indexrendite des Folgejahres voraus. Die Korrelation beträgt 0,29. Der Durchschnitt 1982 bis 2008 liegt bei 8,8 Prozent, nahe an 9 Prozent. In der Blase war die erwartete Rendite niedrig, 6,8 Prozent 1998 und 6,6 Prozent 1999, und warnte vor den schlechten Renditen danach.
+- Überdurchschnittlich hohes Wachstum läuft langfristig auf das durchschnittliche Wachstum der Wirtschaft aus. Bei derzeit 16 Prozent Residualgewinnwachstum und einer sehr langfristigen Rate gleich dem BIP-Wachstum von 4 Prozent ist die Geschwindigkeit dieses Auslaufens die offene Größe.
+- Am 1. Januar 2008 stand der S&P 500 bei 1468, das Kurs-Buchwert-Verhältnis bei 2,6, der erwartete Gewinn bei 72,56 in denselben Einheiten wie der Index. Das Residualgewinnwachstum wird dort gleich dem BIP-Wachstum von 4 Prozent gesetzt. Der risikofreie Satz betrug 4 Prozent, eine verlangte Risikoprämie 5 Prozent.
+- 1999 lag das Kurs-Buchwert-Verhältnis des S&P 500 bei 5,4 und die nachlaufende Eigenkapitalrendite bei 23 Prozent. Dieselbe BIP-Rate von 4 Prozent dient als Wachstum der Residualgewinne.
+- Ende 2008, nach einer Jahresrendite des S&P 500 von −37,0 Prozent, stand der Index bei 903. Der Forward-Gewinn betrug 73,0 auf einen Buchwert von 451. Bei 9 Prozent geforderter Rendite wird die implizite Wachstumsprognose mit dem Durchschnitt der impliziten Raten verglichen, der nahe am BIP-Wachstum liegt.
+- Ende 1999 stand der S&P 500 bei 1.469, der Buchwert bei 294 und der Forward-Gewinn bei 50,1.
+- Novartis notierte im Mai 2011 mit einem Kurs-Buchwert-Verhältnis von 2,1 und einer für 2011 prognostizierten Eigenkapitalrendite von 19 Prozent. Die erwartete Rendite wird mit 4 Prozent künftigem Residualgewinnwachstum gerechnet.
+- Für General Electric Anfang 2005 wird der Wert je Aktie mit einem Residualgewinnwachstum nach 2006 von 4 Prozent gerechnet, der langfristigen BIP-Rate. Der Buchwert zum 31. Dezember 2004 betrug 10,47 Dollar je Aktie, der Konsensgewinn 1,71 Dollar für 2005 und 1,96 Dollar für 2006, der Kurs 36 Dollar.
+- Bei Kimberly-Clark werden die Fünfjahres-Wachstumsraten der Analysten verworfen. Das Rückrechnen lässt die Rate auf sehr lange Sicht gegen 4 Prozent auslaufen, die BIP-Rate. Der Kurs betrug 65,24 Dollar, die Gewinnschätzungen 4,98 Dollar für 2011 und 5,35 Dollar für 2012, die Hürde 8 Prozent.
+- Das Value-at-Risk-Beispiel variiert nur das Wachstum des Bruttoinlandsprodukts, analog zum Marktfaktor im CAPM. Im Beispiel wirkt dieser Faktor nur auf Umsatz, Gewinnmarge und Asset Turnover.
+- Sieben Szenarien setzen das BIP-Wachstum auf minus 1, 0, 1, 2, 3, 4 und 5 Prozent, mit Wahrscheinlichkeiten 0,1, 0,1, 0,2, 0,2, 0,2, 0,1 und 0,1.
+- Beide Firmen haben bei gegebenem BIP-Wachstum denselben Umsatz, 25, 50, 75, 100, 125, 150 und 175 Millionen Dollar, und damit dasselbe Umsatzrisiko aus dem BIP. Der erwartete Umsatz ist 100 Millionen Dollar.
+- Bei 2 Prozent BIP-Wachstum haben beide 8 Prozent Marge, einen Asset Turnover von 1,50, eine Rendite auf die Net Operating Assets von 12 Prozent und 4 Millionen Dollar Residual Operating Income über dem risikofreien Satz von 6 Prozent.
+- Die Firma mit höherem Operating Leverage fällt bei BIP-Wachstum unter 2 Prozent stärker in Rendite und Residualgewinn und steigt darüber stärker. Die flexiblere Firma ist gedämpfter.
+- Allgemeine Wirtschaftslage trifft den Asset Turnover von Fluggesellschaften, weil sie in Rezessionen weniger Tickets zu niedrigeren Preisen auf fixer Kapazität verkaufen als im Boom.
 
 ## Funktionsweise
 

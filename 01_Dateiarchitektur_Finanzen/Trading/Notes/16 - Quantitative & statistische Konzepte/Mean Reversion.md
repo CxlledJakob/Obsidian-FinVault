@@ -33,6 +33,7 @@ aktualisiert: 2026-11-29
 - Echte Mean Reversion bedeutet, dass Strähnen kürzer dauern als in Random Walks, also dass positive und negative Ergebnisse häufiger wechseln, als es bei Random Walks der Fall ist.
 - Mean-Reversion-Regeln beruhen darauf, dass eine Datenreihe zu ihrem Mittelwert zurückkehren soll, wenn sie gegenüber den jüngeren Werten extrem hoch oder extrem tief liegt.
 - Dass die Mehrschritt-Punktprognose eines stationären AR(p) mit wachsendem Horizont gegen den unbedingten Erwartungswert der Reihe konvergiert, heißt in der Finanzliteratur Mean Reversion.
+- Mean Reversion ist hier die Tendenz einer Größe, sich über die Zeit auf ihr durchschnittliches oder typisches Niveau zu bewegen. Die Fade-Rate, auch Persistence-Rate, ist die Geschwindigkeit, mit der ein Treiber auf das typische Niveau zurückkehrt.
 
 ## Kernaussagen
 
@@ -218,6 +219,29 @@ aktualisiert: 2026-11-29
 - Beim Shiller-CAPE vergleichen Anleger den aktuellen Wert mit dem langfristigen Durchschnitt von etwa 17 und suchen die Rückkehr zu diesem Mittel.
 - Monatliches Rebalancing der Aktiensektoren erfasst etwas Mean-Reversion-Gewinn für alle verglichenen Portfolios außer dem S&P 500, im Vergleich der Sektorrotation 1993 bis 2013.
 - Grove et al. (2000) zählen zu den Urteilsfehlern von Menschen, die Regression zum Mittel nicht zu berücksichtigen, neben dem Ignorieren von Basisraten, nicht optimalen Gewichten und einer falschen Beurteilung der Kovariation.
+- Hohe Wachstumsraten fallen laut Penman gewöhnlich recht schnell auf durchschnittliche Raten zurück. Die langfristigen Wachstumsraten der Analysten für drei bis fünf Jahre sind in Boomzeiten typischerweise zu optimistisch.
+- Fundamentalanleger sehen, dass die Preise über die Zeit zu den Fundamentaldaten konvergieren. Der an den Fundamentaldaten verankerte Anleger hat deshalb die besten langfristigen Aussichten.
+- Das Wachstumskapitel warnt vor Wachstum und schneidet auf nachhaltige Gewinne zu. Nachhaltige Gewinne und das Kern-Betriebsergebnis sind der Maßstab, gegen den Wachstum beurteilt wird.
+- Die impliziten Residualgewinn-Wachstumsraten des S&P 500 von 1982 bis 2008 weichen vom Mittel von 4,2 Prozent ab, besonders in der Blase der 1990er-Jahre, und kehren danach zum Mittel zurück.
+- Außergewöhnliches Wachstum wird im sehr langen Lauf aufgezehrt. Die Firmen gleichen dann der durchschnittlichen Firma, deren Wachstum dem BIP-Wachstum entspricht.
+- Ein Auslaufpfad mischt die hohe kurze Wachstumsrate mit der langfristigen Rate. Im Google-Beispiel von Mai 2011 sind das 11,3 Prozent Residualgewinnwachstum 2012 und 4 Prozent auf lange Sicht. Gewichte, die sich zu eins addieren, werden rekursiv fortgesetzt. Die im Kurs von 535 Dollar steckenden Gewichte 0,684 und 0,316 lassen die Rate schneller auslaufen als 0,8 und 0,2 oder 0,9 und 0,1.
+- Ein Fade-Muster ist das Muster, das eine Größe annimmt, während sie von der Gegenwart oder der nahen Zukunft in die sehr lange Frist übergeht.
+- Überdurchschnittlich hohes Wachstum der Residualgewinne läuft langfristig auf das durchschnittliche Wachstum der Wirtschaft aus.
+- Liegt das Residualgewinnwachstum heute bei 16 Prozent und die sehr langfristige Rate beim BIP-Wachstum von 4 Prozent, bestimmt die Geschwindigkeit, mit der die 16 Prozent auf 4 Prozent zurücklaufen.
+- Beim Molodovsky-Effekt kehrt das Gewinnwachstum nach einem extremen Jahr zurück. Das Kurs-Gewinn-Verhältnis hängt negativ mit dem laufenden Wachstum und positiv mit dem folgenden zusammen. Hohe laufende Zuwächse bei niedrigem KGV halten nicht, stark negative laufende Zuwächse bei hohem KGV werden von einem Rebound gefolgt.
+- Ohne haltbaren Wettbewerbsvorteil höhlen Marktkräfte das Wachstum aus. Die hohen Residualgewinne und Eigenkapitalrenditen einer Wachstumsphase kehren nicht von selbst zurück, wie General Electric nach 2000 zeigt.
+- Die mittlere KGV-Gruppe wächst nach dem Einteilungsjahr stabil weiter. Die extremen Gruppen springen im ersten Folgejahr und liegen danach näher an dieser mittleren Bandbreite, ohne sie im vierten Jahr schon deckungsgleich erreicht zu haben.
+- Alle Treiber des residualen operativen Ergebnisses zeigen Mean Reversion: Core-RNOA, kernsonstiges Ergebnis, ungewöhnliche Posten, Umsatzwachstum, Änderungen der Kernumsatzmarge und Änderungen des Asset Turnover.
+- Zwei Merkmale bestimmen das Muster: das aktuelle Niveau des Treibers relativ zum Median einer Vergleichsgruppe und die Geschwindigkeit der Rückkehr auf das langfristige Niveau.
+- Der Zeitraum, in dem ein Treiber auf das branchenübliche Niveau verblasst, heißt Competitive-Advantage-Periode. Manche Analysten verkaufen ihre Aktienresearch als Analyse von Fade-Raten.
+- Im obersten Zehntel der Core-RNOA fällt der Median von 29 Prozent auf 18 Prozent in fünf Jahren. Ungewöhnliche Posten verschwinden sehr schnell. Umsatzwachstum kehrt stark zurück. Änderungen von Marge und Asset Turnover laufen auf etwa null zu.
+- Die Muster stammen von Nissim und Penman, Review of Accounting Studies, März 2001, für NYSE- und AMEX-Firmen 1964 bis 1999, als Durchschnitt der Gruppen aus 1964, 1969, 1974, 1979, 1984, 1989 und 1994. Sie gelten nur für Firmen, die das jeweilige Zukunftsjahr erreichen.
+- Innerhalb einer Branche werden sich die Firmen ähnlicher oder scheiden aus. Sind die Wettbewerbskräfte gedämpft, bleiben die Treiber länger vom Üblichen entfernt.
+- Mean Reversion läuft in beide Richtungen. Niedrige Profitabilität steigt bei Einsteigern, neuen Produkten und vorübergehend gedrückten Firmen. Die Diagramme zeigen die Überlebenden, nicht die Verdrängten.
+- Die contrarian Strategie verkauft hohes Umsatz- und Gewinnwachstum und kauft niedriges, weil sie annimmt, der Markt erwarte Fortsetzung statt Verblassen und verkenne, dass Einbrüche oft vorübergehend sind.
+- Fortführungswerte werden häufig erst angesetzt, wenn die Rendite wieder den Kapitalkosten entspricht, mit der Begründung, Wettbewerb treibe Übergewinne auf null.
+- Ökonomische Übergewinne können durch Wettbewerb verschwinden; die bilanzielle RNOA bleibt bei konservativer Rechnungslegung dauerhaft über der geforderten Rendite, auch wenn real kein Wert entsteht.
+- Eine Bewertung, die den Residualgewinn auf null zurückführt, passt deshalb typischerweise nicht auf eine Firma mit großem Forschungsprogramm.
 
 ## Funktionsweise
 
@@ -327,6 +351,10 @@ aktualisiert: 2026-11-29
 - Der Stop-Loss soll größer sein als der maximale Intraday-Drawdown des Backtests, damit er im Backtest nie auslöst, die gemessene Performance nicht verändert und ein künftiges Black-Swan-Ereignis nicht in den Ruin führt.
 - Momentum-Strategien profitieren logisch vom Stop-Loss: Verluste bedeuten gedrehtes Momentum, also Ausstieg und vielleicht Umkehr der Position.
 - Ein fortlaufend aktualisiertes Momentum-Signal ist ein De-facto-Stop-Loss; deshalb haben Momentum-Modelle nicht dasselbe Tail-Risiko wie Mean-Reversion-Modelle.
+- Ungewöhnlich hohes Umsatzwachstum hält typischerweise nicht an, wie die Fade-Diagramme zeigen, und ist deshalb ein Warnzeichen.
+- Ungewöhnlich große Änderungen der Core-RNOA halten oft nicht an.
+- Liegt die operative Profitabilität vom Branchendurchschnitt entfernt, kehrt sie typischerweise zum Branchenmittel zurück. Dasselbe gilt für die Komponenten der RNOA und für deren Veränderungen.
+- Niedrige effektive Steuersätze auf den operativen Gewinn kehren gewöhnlich auf ein gemeinsames Niveau nahe dem gesetzlichen Satz zurück, weil die zugrunde liegenden Steuervergünstigungen befristet sind.
 
 ## Risiken und Grenzen
 
@@ -410,6 +438,8 @@ aktualisiert: 2026-11-29
 - Beispiel 4.2 zeigt eine lineare mean-revertierende Strategie zwischen einem ETF und seinen Bestandteilaktien.
 - Der angepasste BHP-VALE-Spread wechselt im Fenster vom 1. Juli 2002 bis zum 31. März 2006 mehrfach zwischen der unteren Grenze Mittel minus 0,045 und der oberen Grenze Mittel plus 0,045. Der Mittelwert beträgt 1,81.
 - Die Ladung der BHP-Logrendite auf die Abweichung vom Spreadmittel ist negativ, die Ladung der VALE-Logrendite positiv: −0,067 und 0,026. Das entspricht der erwarteten Rückkehr zum Gleichgewicht.
+- 1968 bis 2004, Median des Cum-Dividend-Gewinnwachstums je Aktie. Hohes KGV, Schnitt 49,8: Jahr 0 −35,8 Prozent, dann 54,1, 16,6, 19,1 und 17,2 Prozent. Mittleres KGV 13,1: Jahr 0 18,4 Prozent, danach 14,8, 13,1, 14,8 und 15,6 Prozent, also 13 bis 16 Prozent. Niedriges KGV 6,5: Jahr 0 23,9 Prozent, dann 2,2, 7,1, 11,5 und 14,4 Prozent.
+- General Electric: Eigenkapitalrendite von 29,9 Prozent im Jahr 2000 und Residualgewinne von 7.628 Millionen Dollar auf 9,9 Prozent Rendite und −2.463 Millionen Residualgewinn im Jahr 2010. Der Kurs fiel von 52 auf 14 Dollar. Der Umsatz wuchs nach 2000 weiter, das Residualgewinnwachstum nicht.
 
 ## Unterschiedliche Quellenpositionen
 

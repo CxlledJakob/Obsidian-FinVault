@@ -19,6 +19,7 @@ aktualisiert: 2026-11-29
 ## Kurzdefinition
 
 - Illiquidität ist in diesem Text ein Risiko, zu dem eine Prämie gehört.
+- Liquiditätsrisiko ist das Risiko, zu einem vom inneren Wert abweichenden Preis handeln zu müssen, weil es an Handelspartnern mangelt. Es ist neben dem Marktineffizienzrisiko eine der zwei Formen des Preisrisikos.
 
 ## Kernaussagen
 
@@ -41,6 +42,39 @@ aktualisiert: 2026-11-29
 - Private-Equity-Fonds verlangen gewöhnlich eine Sperrfrist des eingesetzten Kapitals von fünf bis sieben Jahren.
 - Venture-Capital-Fonds tragen höhere Volatilität, Illiquidität und Survivorship-Risiko.
 - Nur 60 bis 75 Prozent der Venture-Capital-Fonds haben mehr als zehn Jahre überlebt.
+- Der Liquiditätsabschlag ist die Minderung des Werts einer Anlage, weil sich der in ihr steckende Wert schwer in Cash wandeln lässt, gemessen an einer gleichwertigen liquiden Anlage.
+- Ist der Markt für die Aktien illiquide, etwa bei einer nicht gehandelten Firma, und sind selbst gemachte Dividenden schwer herzustellen, kann das Fehlen von Dividenden den Wert für einen Aktionär senken, der Dividenden wünscht. Denselben Abschlag verlangt er nicht, wenn er gegen die Sicherheit seiner Aktien Kredit aufnehmen und sich so Cash verschaffen kann.
+- Selbst gemachte Dividenden und die Kreditaufnahme dafür verursachen Transaktionskosten. Penman hält sie gewöhnlich für klein genug, um sie angesichts der Ungenauigkeit der Wertermittlung zu ignorieren.
+- Wie die Firma gegen das Vermögen in den Investitionen leihen und damit Dividenden zahlen kann, ohne den Wert der Investitionen zu ändern, kann der Aktionär gegen seine Aktien leihen und sich Dividenden verschaffen, ohne den Wert der Aktien zu ändern.
+- Die Liquiditätsanalyse beurteilt das Risiko von Schulden, weil zu ihrer Begleichung Cash nötig ist. Sie ist vor allem das Werkzeug des Kreditanalysten.
+- Finanzplanung ist das Werkzeug des Treasurers. Er muss Finanzierung bereithalten, um Investitionen zu tätigen, Dividenden zu zahlen und Schulden zu bedienen, und muss dafür die Fähigkeit der Firma prüfen, Cash zu erzeugen.
+- Liquiditätsanalyse und Finanzplanung sind vorausschauend. Kreditanalyst und Treasurer nutzen die heutigen Abschlüsse, um künftige Kapitalflussrechnungen zu prognostizieren.
+- Die GAAP-Zuordnung von Käufen und Verkäufen von Finanzaktiva kann die Liquidität falsch darstellen. Der Verkauf von Papieren, in denen überschüssige Kasse liegt, deckt eine Free-Cashflow-Lücke und erzeugt sie nicht. Unter GAAP sieht es so aus, als steige der Free Cashflow durch den Verkauf.
+- Der Free Cashflow nach der Cash-Investition bestimmt die Fähigkeit, Schulden zu tilgen und Cash an die Aktionäre auszukehren.
+- Liquiditätsanalyse ist die Analyse des gegenwärtigen und künftigen Cash im Verhältnis zu den Ansprüchen auf dieses Cash.
+- Finanzplanung ordnet die Finanzierung so, dass der künftige Cashflow-Bedarf des Geschäfts gedeckt wird.
+- Der Free Cashflow ist ein besonderer Fokus der Liquiditätsanalyse, weil er nötig ist, um künftige Liquiditäts- und Finanzierungsbedarfe vorwegzunehmen.
+- Verkäufer tragen Liquiditätsrisiko, aber auch Käufer, die ihre Fundamentalanalyse gemacht haben und keine Verkäufer finden. Leerverkäufer tragen erhebliches Risiko, wenn sie zum Eindecken keine Käufer finden.
+- Je stärker die Handelsposition gehebelt ist, desto schlimmer wirkt das Liquiditätsrisiko.
+- Liquiditätsrisiko kann dauerhaft sein. Anteile privat gehaltener, selten gehandelter Firmen haben erhebliches Liquiditätsrisiko, Anteile großer börsennotierter Firmen geringes.
+- Liquiditätsrisiko kann sich unvorhersehbar ändern. Verlieren Anleger das Interesse oder läuft die Firma schlecht, wird der Verkauf schwer.
+- Ganze Märkte tragen Liquiditätsrisiko, wenn Anleger in einem Crash fliehen. Regulierer und Notenbanken sorgen sich um dieses systematische Liquiditätsrisiko.
+- Der Abschlag, den ein Verkäufer für Illiquidität hinnimmt, ist der Liquiditätsabschlag.
+- Der Broker sucht die Gegenseite gegen Gebühr, der Market Maker gleicht Orders aus, und Händler zahlen eine implizite Gebühr in der Geld-Brief-Spanne. Investmentbanken platzieren große Emissionen, spezialisierte Broker verkaufen Privatfirmen.
+- Transaktionskosten sind die Kosten der Minimierung des Liquiditätsrisikos. Erwartete Renditen werden durch das Liquiditätsrisiko gemindert und auch durch die Transaktionskosten, die dieses Risiko senken.
+- Liquiditätstheorien erklären Kursabweichungen vom inneren Wert durch Angebot und Nachfrage, etwa die These, Babyboomer hätten in den 1990ern Kurse unterschiedslos nach oben getrieben.
+- Kurzfristige Gläubiger achten darauf, ob in naher Zukunft genug Cash zur Rückzahlung da ist. Auch der langfristige Gläubiger interessiert sich dafür, denn ohne Überleben der kurzen Frist gibt es keine lange.
+- Working Capital, Umlaufvermögen minus kurzfristige Verbindlichkeiten, steht im Mittelpunkt der Liquiditätsanalyse. Umlaufvermögen soll innerhalb eines Jahres Cash erzeugen, kurzfristige Verbindlichkeiten werden innerhalb eines Jahres fällig.
+- Liquiditätskennzahlen verbinden Bestände der Bilanz mit Flüssen der Kapitalflussrechnung.
+- Eine Firma kann operativ recht profitabel sein und dennoch kurzfristige Liquiditätsschwierigkeiten haben. Kurz- und langfristige Probleme werden aber weit häufiger durch schwache operative Profitabilität ausgelöst.
+- Steigen Forderungs- oder Vorratsumschlag, können nach den Warnsignalen des Kapitels 16 Liquiditätsprobleme folgen.
+- Kennzahlen zeigen den gegenwärtigen Zustand. Manche sind Symptome finanzieller Not statt Prädiktoren. Ist die Liquidität schon verfallen, kann es zu spät sein.
+- Die Benchmark ist der Vergleich mit ähnlichen Firmen und der Trend. Gesucht werden Verschlechterungen über die Zeit und relativ zu den Vergleichsfirmen.
+- Drei Bestandsmaße mit unterschiedlicher Cash-Fälligkeit im Zähler sind Current Ratio, Quick Ratio und Cash Ratio. Drei Flussmaße sind die Cashflow-Ratio, das defensive Intervall und der Cashflow zu den Investitionsausgaben.
+- Beaver zeigt, dass die Liquiditätskennzahlen später gescheiterter Firmen schon fünf Jahre vor dem Scheitern unter denen nicht gescheiterter liegen und sich verschlechtern.
+- Die Kreditanalyse identifiziert Liquiditäts- und Solvenzkennzahlen und verbindet sie zu Kreditrating und Ausfallwahrscheinlichkeit.
+- Im Werkzeugkasten stehen als Liquiditätskennzahlen Current Ratio, Quick Ratio, Cash Ratio, Cashflow-Ratio, defensives Intervall und Cashflow zu Investitionsausgaben.
+- Vermögenswerte zu verkaufen oder die ganze Firma in einer Übernahme zu verkaufen gehört zu den Strategien, mit denen eine Liquiditätsklemme vor dem Ausfall abgewendet werden soll. Diese Wege sind nicht in jedem Szenario offen.
 
 ## Funktionsweise
 
@@ -61,6 +95,9 @@ aktualisiert: 2026-11-29
 
 ## Beispiele
 
+- Bei Fruit of the Loom betrug der operative Cashflow in den neun Monaten bis zum 2. Oktober 1999 minus 304,7 Millionen Dollar, gegen plus 24,2 Millionen in der Vergleichsperiode. Der Anstieg des Working Capital band 117,0 Millionen.
+- Die Kasse am Periodenende betrug 37,0 Millionen Dollar einschließlich restricted cash. Die kurzfristigen Fälligkeiten langfristiger Schuld lagen bei 650,2 Millionen gegen 270,5 Millionen am 2. Januar 1999. Die kurzfristigen Verbindlichkeiten betrugen 1.036,7 Millionen gegen 616,9 Millionen, das Umlaufvermögen 1.022,9 gegen 894,2 Millionen.
+- Die Vorräte lagen bei 833,5 Millionen Dollar, davon Fertigerzeugnisse 645,2 Millionen, gegen 742,0 und 500,7 Millionen am Januarstichtag. Im Dezember 1999 folgte Chapter 11.
 
 ## Unterschiedliche Quellenpositionen
 

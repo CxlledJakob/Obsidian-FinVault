@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/25 - Unternehmenskennzahlen/25 - Unternehmenskennzahlen|25 - Unternehmenskennzahlen]]"
 weitere_hauptthemen: []
 unterthema: "Bilanz"
@@ -10,19 +10,23 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Quick Ratio
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Die Quick Ratio, auch Acid Test, ist Kasse plus kurzfristige Anlagen plus Forderungen, geteilt durch die kurzfristigen Verbindlichkeiten.
+- Die Quick Ratio, im Anhang auch Acid Test genannt, ist (Cash + kurzfristige Anlagen + Forderungen) / kurzfristige Verbindlichkeiten, auf Seite 685.
 
 ## Kernaussagen
 
+- Sie nimmt nur schnelle Vermögenswerte in den Zähler und lässt Vorräte aus, die Zeit brauchen, bis sie zu Cash werden, und deren Buchwert gewöhnlich nicht ihr Cash-Wert ist.
+- Die Cash Ratio ist enger und enthält nur Kasse und kurzfristige Anlagen. Die Current Ratio nimmt das gesamte Umlaufvermögen, einschließlich Vorräten und Rechnungsabgrenzung.
+- Die unterschiedlichen Zähler zeigen unterschiedliche Cash-Fälligkeiten.
+- Der Index führt die Acid test ratio auf Seite 685.
 
 ## Funktionsweise
 

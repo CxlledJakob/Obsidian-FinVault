@@ -54,6 +54,14 @@ aktualisiert: 2026-11-29
 - Die Sicherheitsmarge ist hier der prozentuale Abschlag des Aktienkurses gegenüber dem Erwartungswert. Je größer dieser Abschlag, desto höher die prospektive Überrendite; je höher der Aufschlag des Kurses über dem Erwartungswert, desto zwingender der Verkauf.
 - Im Beispiel niedriger Variabilität liegt der Erwartungswert bei 45,50 Dollar und der Kurs bei 42 Dollar. Die Differenz von etwa 8 Prozent ist nicht schlüssig, weil die Sicherheitsmarge zu klein ist.
 - Wer nur kauft, wenn eine Aktie mit ausreichendem Abschlag zu ihrem Erwartungswert notiert, vermeidet die irrationale Eskalationsfalle, nach einem Rückgang nur deshalb nachzukaufen, weil früher schon gekauft wurde.
+- Benjamin Graham riet in der Depression der 1930er Jahre, Firmen zu kaufen, deren Marktpreis unter ihrem Cash-Wert lag.
+- Der Wert des Stammkapitals ist der Wert der Net Operating Assets plus der Wert der Nettofinanzaktiva. Liegt der Kurs unter den Nettofinanzaktiva, bewertet der Markt das operative Geschäft negativ.
+- In der Regel ist das Eigenkapital mindestens die Nettofinanzaktiva wert. Die Kasse setzt damit die Untergrenze der Bewertung, bevor der Wert des Geschäfts hinzukommt.
+- Fundamentalanleger fürchten, zu viel zu zahlen, und investieren nur, wenn die Differenz zwischen Preis und Wert groß genug ist. Den wahren Wert zu bestimmen ist schwierig.
+- Hilfreich ist die Frage, ob die Aktie eine erwartete Rendite mit Sicherheitsmarge liefert. Growth-Return-Profile fragen, ob eine konservative Wachstumsschätzung eine ausreichend hohe erwartete Rendite mit Sicherheitsmarge ergibt und welches Upside bleibt, wenn die Schätzung zu konservativ war.
+- Die Regel, je Prozentpunkt Wachstum einen Prozentpunkt zur geforderten Rendite zu addieren, lässt den berechneten Wert unverändert, zahlt nichts für Wachstum und baut wahrscheinlich zu viel Sicherheitsmarge gegen zu teuer bezahltes Wachstum ein. Sie ist ein Startpunkt.
+- Bei erwarteter Rezession denkt der Anleger in einer höheren geforderten Rendite und baut damit eine Sicherheitsmarge gegen schlechte Zeiten ein.
+- Der aktive Anleger sorgt sich nicht um eine präzise Kapitalkostengröße, sondern um das Risiko, zu viel für eine Firma zu zahlen. Der Fokus liegt auf der erwarteten Rendite aus dem Kauf zum Marktpreis.
 
 ## Funktionsweise
 
@@ -73,6 +81,8 @@ aktualisiert: 2026-11-29
 ## Beispiele
 
 - Dreman und Lufkin (2000) verfolgen bei etwa 1500 US-Firmen von 1973 bis 1996 die Jahre vor und nach der Portfoliobildung. Bei Value-Aktien fällt das Umsatzwachstum von 10,4 Prozent p. a. in den fünf Jahren davor auf 6,8 Prozent danach, die Gewinnmarge von 7,4 Prozent auf 5,3 Prozent. Gewinnwachstum steigt dagegen von 6,4 Prozent auf 11,6 Prozent und Cashflow-Wachstum von 9,9 Prozent auf 12,2 Prozent. Diese operative Verschlechterung auf mehreren Maßen macht das Bewertungsrisiko zum entscheidenden dritten Element.
+- Dell notierte im Februar 2011 bei 14,25 Dollar. Bei 9,032 Milliarden Dollar Nettofinanzaktiva und 1,918 Milliarden ausstehenden Aktien lag die Untergrenze bei 4,71 Dollar je Aktie. Der Markt bewertete die Operationen mit 9,54 Dollar.
+- Wer bei Nike als Sicherheitsmarge nie mehr als 2 Prozent Wachstum bezahlt, sieht zum Kurs von 74 Dollar im Juli 2010 eine erwartete Rendite von 6,93 Prozent. Wer nie mehr als das BIP-Wachstum von 4 Prozent bezahlt, erwartet 8,58 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

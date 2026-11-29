@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/25 - Unternehmenskennzahlen/25 - Unternehmenskennzahlen|25 - Unternehmenskennzahlen]]"
 weitere_hauptthemen: []
 unterthema: "Bilanz"
@@ -10,19 +10,24 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Fälligkeitsprofil
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Rückzahlungsfähigkeit bedeutet, zum Fälligkeitszeitpunkt Cash zu haben. Üblich ist die Trennung in kurzfristig, meist innerhalb eines Jahres fällig, und langfristig, Fälligkeit über ein Jahr.
+- Einzelheiten zu Schuldenklassen und ihren unterschiedlichen Fälligkeiten stehen in den Schuldenfußnoten und können in die umgeformten Abschlüsse eingesetzt werden.
+- Der Analyst muss Fälligkeitstermine, Besicherung, Rang, Bankbeziehungen, offene Kreditlinien und deren mögliches Auslaufen sowie die Vertragsbeschränkungen kennen.
+- Kurzfristige Liquiditätskennzahlen und langfristige Solvenzkennzahlen zeigen die Rückzahlungsfähigkeit zu unterschiedlichen Fälligkeiten.
+- Die Zähler der Liquiditätsbestandsmaße zeigen unterschiedliche Cash-Fälligkeiten. Die Quick Ratio lässt Vorräte weg, die Zeit bis zum Cash brauchen. Die Cash Ratio enthält nur nahezu sofort liquide Mittel.
+- Weil die Schuld jedes Jahr zu bedienen ist, wird für jedes künftige Jahr ein Profil des verfügbaren Cash erzeugt, mit besonderer Aufmerksamkeit für Jahre großer Fälligkeiten.
+- Kurzfristige Anlagen können je nach eigener Fälligkeit näher an Cash liegen als Forderungen oder Rechnungsabgrenzungsposten. Langfristige marktgängige Papiere werden für die kurzfristige Liquidität umgegliedert, wenn sie kurzfristig veräußerbar sind.
 
 ## Funktionsweise
 
@@ -41,6 +46,7 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Im PPE-Beispiel wird die Schuld am Ende von Jahr 4 fällig und ist ein Zero-Coupon, es gibt also keine Zinszahlungen. In Szenario 1 ist sie bis dahin getilgt. In Szenario 2 stehen 1,42 Millionen Dollar bereit gegen eine Anforderung von 4,25 Millionen.
 
 ## Unterschiedliche Quellenpositionen
 

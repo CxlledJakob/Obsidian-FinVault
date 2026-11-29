@@ -97,6 +97,14 @@ aktualisiert: 2026-11-29
 - Negative Schiefe kann bei Hebel besonders problematisch sein.
 - Anleger mit Absolute Momentum können den Hebel verringern oder beseitigen.
 - Wer ein Portfolio hebelt, um höhere Renditen zu erzielen, kann 12-Monats-Absolute-Momentum das tragfähiger machen, weil es den erwarteten Drawdown kappt.
+- Finanzierungsrisiko entsteht durch Leverage und die Möglichkeit, dass dieses Leverage ungünstig wird. Ungünstig ist es, wenn die operative Rendite unter den Fremdkapitalkosten liegt.
+- Das Eigenkapital ist umso riskanter, je höher die Schulden sind und je riskanter das Geschäft relativ zu den Fremdkapitalkosten ist.
+- Marktleverage ist das Verhältnis des Werts der Netto-Finanzverbindlichkeiten zum Wert des Eigenkapitals. Buch-Leverage ist das Verhältnis der Buchwerte.
+- Die gute Nachricht des Leverage, höhere Eigenkapitalrendite und höheres Residualeinkommen bei positivem Spread, und die schlechte Nachricht, eine höhere geforderte Rendite, heben sich in der Standardlehre genau auf. Leverage ändert den Eigenkapitalwert dann nicht.
+- Prognostiziertes Leverage ändert sich in jeder Periode mit Gewinn, Dividende, Emission und Tilgung. Der Diskontsatz müsste jedes Mal angepasst werden. Auf den berechneten Wert hat das keinen Einfluss.
+- Ein Aktienrückkauf erhöht immer das Leverage, finanziert durch Kredit oder durch Auflösung von Finanzanlagen.
+- Leverage in der Geldanlage ist gefährlich. Die meisten fundamentalen Anleger meiden hohes Leverage. Nur bei großer Sicherheit über eine Unterbewertung kommt zusätzliches Leverage infrage. Bei dem geringsten Verdacht einer Überbewertung ist ein gehebeltes Papier erst recht zu meiden.
+- Zuerst ist der Wert ohne Leverage zu verstehen, dann die Wirkung des zusätzlichen Leverage.
 
 ## Funktionsweise
 
@@ -175,6 +183,8 @@ aktualisiert: 2026-11-29
 - Invescos Balanced-Risk Allocation, 23,5 Milliarden Dollar, fiel im zweiten Quartal 2013 um 5,5 Prozent; Bridgewaters All Weather Fund, 79 Milliarden, verlor 8,4 Prozent auf 56 Milliarden inflationsgebundener Schulden und musste die starke Festzinsabhängigkeit überprüfen.
 - 1970 gab es fast keinen Handel in Finanzderivaten, 2004 betrugen ausstehende Kontrakte 273 Billionen Dollar; Derivate trugen zu LTCM 1998, zur Insolvenz von Orange County, zum Zusammenbruch der Barings Bank und zur Krise 2007 bis 2008 bei, Buffett nannte sie finanzielle Massenvernichtungswaffen.
 - Das Black-Scholes-Modell kann die Wahrscheinlichkeit riskanter Ereignisse um den Faktor 10 unterschätzen.
+- Der Median des Buch-Leverage, Netto-Finanzverbindlichkeiten zu Eigenkapital, börsennotierter US-Firmen über 200 Millionen Dollar Marktkapitalisierung zeigt von 1963 bis 2010 nach 2000 einen Schuldenabbau und 2008 erneut Druck, vor allem bei hoch gehebelten Finanzfirmen.
+- Im Zahlenbeispiel steigen die Eigenkapitalkosten durch zusätzliches Leverage von 10 auf 12,5 Prozent, die Eigenkapitalrendite von 12 auf 16,7 Prozent. Der Wert je Aktie bleibt 2,00 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

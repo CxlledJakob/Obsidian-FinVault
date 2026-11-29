@@ -31,6 +31,16 @@ aktualisiert: 2026-11-29
 - Nach dem Dotcom-Boom 2000 machte der gedrückte Kurs von Amazon.com im dreijährigen Bärenmarkt die Finanzierung der Investitionen praktisch unmöglich, die den Realoptionswert trugen; der niedrigere Kurs entzog die zur Ausübung nötige Finanzierung. Amazon.com hat dennoch erhebliche Realoptionen entwickelt und ausgeübt, darunter neue Geschäftsfelder wie Amazon Web Services.
 - Eine Wachstumsstrategie ungeprüft zu akzeptieren, ohne das Finanzierungsrisiko aus schwacher Kursentwicklung einzurechnen, kann zu enttäuschenden Anlageergebnissen beitragen. Dieser Ausgang soll als Worst Case in den Erwartungswert eingehen. Seine Wahrscheinlichkeit hängt stark von Vision und Umsetzung des Managements ab und davon, ob es dem Markt ein tragfähiges Modell vermitteln kann, also einen hohen Kurs auch bei anhaltenden operativen Verlusten.
 - Schnell wachsende Start-ups mit Kapitalbeschränkung tragen neben den normalen operativen Risiken das Risiko, dass ein Kursrückgang die Ausführung der Wachstumsstrategie verhindert.
+- In einem überhitzten Aktienmarkt sind die Aktiva der Pensionsfonds über ihren inneren Wert aufgebläht. Die Gewinne der sponsenden Firmen werden über die Kürzung des Pensionsaufwands aufgebläht. Analysten rechtfertigen damit höhere Kurse, und die aufgeblähten Kurse nähren sich selbst. Es entsteht ein Schneeball.
+- Hält der Pensionsfonds nur Aktien der eigenen Firma, wird der Gewinn durch den Kursanstieg der eigenen Aktie übertrieben. Bewerten Analysten die Aktie anhand dieses Gewinns, ist die Analyse zirkulär, weil der Gewinn den Marktpreis spiegelt. Kurse beruhen auf der Fähigkeit, Gewinn aus dem Kerngeschäft zu erzeugen, nicht auf der Aktienkurssteigerung.
+- US-Pensionsfonds dürfen nur 10 Prozent ihrer Aktiva in Aktien der sponsenden Firma halten. Sie können aber Aktien halten, deren Renditen hoch mit der eigenen Aktie korrelieren, mit ähnlicher Rückwirkung.
+- Firmen verkaufen Beteiligungen, wenn sie sie für überbewertet halten. Schreibt der Analyst die realisierten Gewinne dauerhaften operativen Gewinnen zu, überbewertet er die Firma, und noch stärker, wenn die Gewinne selbst aus Fehlbewertung stammen. Die Fehlbewertung nährt sich selbst und kann eine Blase erzeugen.
+- Mark-to-Market kann Blasen verstärken: Anleger schließen aus einem höheren Buchwert auf höhere Preise, der höhere Buchwert stammt aber aus den höheren Preisen. Die Preise nähren sich selbst, die Bilanzierung ist das Instrument.
+- In der Immobilienblase der mittleren 2000er brachten Banken spekulative Marktwerte von Hypotheken und verbrieften Papieren in die Bilanz. Die höheren Kapitalquoten ermutigten zu weiterer zweifelhafter Kreditvergabe und weiteren Fair-Value-Gewinnen.
+- Eine solche Blase muss platzen, danach kaskadieren die Preise nach unten. Fair-Value-Bilanzierung wird dann zum Instrument von Blasen und dem zugehörigen Momentum, statt Preise zu durchkreuzen.
+- Wer den Wert rechnet, um den Preis herauszufordern, soll den Preis nicht in die Rechnung setzen. Die Praxis erzeugt Zirkularität, der Anker driftet.
+- Der zugehörige Grundsatz lautet: der Preis ist, was man zahlt, der Wert ist, was man bekommt.
+- Fair Value ist als Exit Value definiert, der Verkaufserlös eines Aktivums oder der Betrag, den ein Dritter für die Übernahme einer Schuld zahlt. Für den fundamentalen Anleger zählt der Wert im Einsatz im Geschäft, nicht der Liquidationswert, außer bei Finanzaktiva und bei Werten aus der Exposition zu Marktpreisen.
 
 ## Funktionsweise
 
@@ -49,6 +59,7 @@ aktualisiert: 2026-11-29
 
 ## Beispiele
 
+- GE 2001: erwartete Erträge auf das Planvermögen von 4.327 Millionen Dollar, 22,0 Prozent des Gewinns vor Steuern. IBM: 53,1 Prozent des operativen Vorsteuergewinns 1998 und 45,9, 51,5 sowie 57,2 Prozent in den drei Folgejahren. Die erwarteten Renditen lagen um 2000 bei 9,5 bis 10 Prozent, während langfristige Staatsanleihen nur noch 5,5 Prozent rentierten, nach 8 Prozent früher.
 
 ## Unterschiedliche Quellenpositionen
 

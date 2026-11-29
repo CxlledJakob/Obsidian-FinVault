@@ -241,6 +241,9 @@ aktualisiert: 2026-11-29
 - Tabelle B.5 zeigt die monatlichen Korrelationen von S&P 500, US-Zehnjahres-Treasury und GSCI zum 60/40 und zum Parity-Portfolio, jeweils mit und ohne zwölfmonatiges absolutes Momentum.
 - Das Parity-Portfolio mit zwölfmonatigem absolutem Momentum hat eine maßvolle und nahezu gleiche Korrelation sowohl zu Aktien als auch zu Anleihen.
 - Volatilität und Korrelation sind von Natur aus instabil und nichtstationär.
+- Sind die Renditen der Anlagen im Portfolio nicht vollkommen korreliert, liegt die Standardabweichung der Portfoliorendite unter dem Durchschnitt der Standardabweichungen der einzelnen Titel.
+- Im CAPM ist das Beta über die erwartete Korrelation der Anlagerendite mit der Marktrendite definiert.
+- Das systematische Risiko ist die gemeinsame Variation, die alle Anlagen trifft und die sich nicht wegdiversifizieren lässt. Nur dieses gemeinsame Risiko wird entlohnt, wenn Diversifikation ohne hohe Transaktionskosten möglich ist.
 
 ## Funktionsweise
 

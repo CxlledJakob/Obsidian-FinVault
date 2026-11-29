@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/25 - Unternehmenskennzahlen/25 - Unternehmenskennzahlen|25 - Unternehmenskennzahlen]]"
 weitere_hauptthemen: []
 unterthema: "Bewertung"
@@ -10,19 +10,27 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # EV-to-EBITDA
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- EV/EBITDA ist der Marktwert des Eigenkapitals plus die Nettoschulden, geteilt durch EBITDA. EBITDA ist EBIT plus Abschreibung und Amortisation.
+- Das Verhältnis soll zugleich die Verschuldung und Unterschiede in der Bilanzierung von Abschreibung und Amortisation bereinigen. Manche Analysten halten Abschreibung und Amortisation in der Gewinn- und Verlustrechnung für schlecht gemessen.
+- EBITDA wird manchmal als Cashflow aus dem Betrieb bezeichnet. Es ist nur eine Näherung dieses Cashflows.
+- Perzentile US-gelisteter Firmen 1963 bis 2003: das 95. bei 30,1, das 75. bei 10,6, der Median bei 7,0, das 25. bei 4,8, das 5. bei 2,5. Quelle Compustat.
+- Kurs zu EBITDA ist ein gängiges Multiple für Vergleiche und für Screens. Abschreibung und Amortisation werden gestrichen, weil sie keine Cash-Kosten seien. Abschreibung ist trotzdem ein echter Kostenfaktor: Anlagen nutzen sich ab, veralten und müssen am Ende bar ersetzt werden.
+- Eine Bewertung ohne Anlagen-, Urheberrechts- und Patentaufwand tut so, als ließe sich das Geschäft ohne diese Kosten führen. Wie das Kurs-Umsatz-Verhältnis lässt das Verhältnis Aufwendungen weg. Der Fall WorldCom zeigt, wie es in die Irre führt.
+- AT&T bot im Juni 1998 45,5 Milliarden Dollar für Telecommunications Inc., das 14-Fache des EBITDA 1997. Die Presse nannte das etwas teuer, die AT&T-Aktie fiel in den zwei Wochen nach dem Gebot um 15 Prozent.
+- Ein Gebotspreis als Vielfaches des EBITDA erlaubt, eine normalisierte Abschreibung einzusetzen, die technischen Wandel und die Ausgaben zum Erhalt des Geschäfts abbildet.
+- EBITDA ist ein geringwertiges Maß der Wertschöpfung, weil die Abschreibung reale Wertverluste aus Verschleiß und Veraltung erfasst. Wer nur die Abschreibung zum operativen Gewinn addiert, macht schlechte Analyse.
+- Bei Zweifeln an der Abschreibungsqualität ist Adjusted EBITDA zu verwenden: Vorsteuergewinn plus Abschreibung und Amortisation minus eine normale Kapitalbelastung.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Earnings Momentum
@@ -26,6 +26,9 @@ aktualisiert: 2026-11-05
 - Japan 1984–2003: Aktien über 12 Monate t = −1,30 und R² 0,03, Überrendite über 12 Monate t = −0,77 und 0,01; die kürzeren Horizonte liegen bei R² 0,00. In der vollen Stichprobe gibt es keinen Beleg für einen zyklischen Einfluss.
 - Japan nach der Blase 1991–2003: Aktien über 12 Monate t = −1,85 und R² 0,06, Überrendite über 12 Monate t = −1,80 und 0,05; 1- und 3-Monats-Werte bleiben bei R² 0,00.
 - Bei der relativen Rendite von US-Grundstoff gegen US-Versorger erklärt Earnings Momentum über 12 Monate 10 Prozent, t = −2,4; über 1 Monat t = −1,6 und R² 0,01, über 3 Monate t = 1,7 und R² 0,01.
+- Schlechte Bilanzierung erzeugt falsches Gewinnmomentum, das Preismomentum nährt. Gute Bilanzierung stellt Preisblasen infrage, schlechte verlängert sie.
+- Bei den Firmen, die die Technologieblase 1997 bis 2000 überlebten, waren die während der Blase ausgewiesenen Gewinne ein deutlich besserer Vorhersagewert der späteren Gewinne als die spekulativen Prognosen der Analysten, die die Aktien pushten.
+- Die in der Blase ausgewiesenen Verluste der New-Economy-Firmen sagten voraus, dass die meisten dieser Firmen scheiterten.
 
 ## Funktionsweise
 

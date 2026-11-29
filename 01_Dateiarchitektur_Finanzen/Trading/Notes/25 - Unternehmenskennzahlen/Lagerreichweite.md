@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/25 - Unternehmenskennzahlen/25 - Unternehmenskennzahlen|25 - Unternehmenskennzahlen]]"
 weitere_hauptthemen: []
 unterthema: "Cashflow und Effizienz"
@@ -10,22 +10,30 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Lagerreichweite
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Die Lagerreichweite, Days in Inventory, ist 365 geteilt durch den Lagerumschlag. Sie ist die durchschnittliche Haltedauer des Lagers, seine Shelf Life.
+- Die Lagerreichweite, days in inventory, ist 365 geteilt durch die Inventory Turnover.
 
 ## Kernaussagen
 
+- Baut sich das Lager bei schwachem Absatz auf, gilt die längere Reichweite oft als Warnsignal für einen Nachfragerückgang. Die Reichweite steigt aber auch, wenn Firmen das Lager in Erwartung höherer Umsätze aufbauen.
+- Die Kennzahl eignet sich am besten, wo es nur Fertigwaren gibt, im Groß- und Einzelhandel. In der Fertigung mischen sich Material und unfertige Erzeugnisse mit unterschiedlicher Durchlaufzeit. Anhänge, die Fertigwaren abspalten, erlauben eine Reichweite nur für Fertigwaren.
+- Werbung und Verkaufsförderung verlängern die Lagerbindung und senken zugleich die Gewinnmarge. Entscheidend ist der Nettoeffekt auf die RNOA.
+- Manche Einzelhandelsanalysten nutzen den Inventory Yield, Bruttogewinn im Verhältnis zum Lagerbestand.
+- Der Index führt Days in inventory auf Seite 377.
 
 ## Funktionsweise
 
+- Der Lagerumschlag in dieser Definition ist Herstellungskosten geteilt durch den Lagerbestand. Er wird von Änderungen der Gewinnmarge nicht beeinflusst, anders als Umsatz geteilt durch den Lagerbestand.
+- Die dabei verwendete Inventory Turnover ist Umsatzkosten / Vorräte.
+- Vorräte / Umsatz gehen in den Kehrwert des Asset Turnover ein.
 
 ## Voraussetzungen
 

@@ -68,6 +68,9 @@ aktualisiert: 2026-11-29
 - Wird der Diskontsatz der ewigen Rente von nominal auf real umgestellt, entspricht die Bewertung der ewigen Rente mit Inflation.
 - Beispiel der Umrechnung: reale Kapitalkosten 5,88 Prozent, erwartete Inflation 2 Prozent. Die nominalen Kapitalkosten sind (1 plus reale Kapitalkosten) mal (1 plus erwartete Inflation) minus 1, hier 8 Prozent.
 - Bei 1,00 Dollar Free Cashflow vor Neuinvestition im letzten Prognosejahr ist die nominale ewige Rente 1,00 geteilt durch 0,08, also 12,50 Dollar. In realen Größen ist 1,00 geteilt durch 5,88 Prozent gleich 17,00 Dollar, derselbe Wert wie bei der ewigen Rente mit Inflation.
+- LIFO ist konservativ, wenn Vorratsmengen und Einstandspreise steigen: Der Bestand steht zu alten niedrigen Preisen, die Umsatzkosten zu jüngeren höheren Preisen.
+- LIFO-Reserven steigen, wenn die Vorratseinstandspreise steigen, und die Veränderung des Verbraucherpreisindex zeigt die Inflationsjahre, in denen das geschieht.
+- Fallen die Einstandspreise, sinkt die LIFO-Reserve, weil die LIFO-Umsatzkosten auf den neueren niedrigeren Preisen liegen und die FIFO-Umsatzkosten auf den älteren höheren.
 
 ## Funktionsweise
 
@@ -101,6 +104,9 @@ aktualisiert: 2026-11-29
 - Die Korrelation japanischer Anleihe- und Aktienrenditen fällt negativ, als die Deflation dauerhaft einsetzt.
 - Bei 8 Prozent Kapitalkosten, 2 Prozent erwarteter Inflation, 1,00 Dollar NOPAT und p gleich 0,5 wird der Zähler 1,01 Dollar und der Nenner 7 Prozent, nämlich 8 Prozent minus die Hälfte von 2 Prozent. Der Wert ist 14,43 Dollar.
 - Im Schwellenmargen-Beispiel betragen die Kapitalkosten 8 Prozent und die erwartete Inflation 2 Prozent. Der Fortführungswert wird mit der Perpetuity-with-inflation-Methode gerechnet.
+- 1980 war ein Jahr hoher Inflation mit 12,52 Prozent Veränderung des CPI, und die mediane LIFO-Reserve erreichte 13,49 Prozent des Eigenkapitals; bis 2004 sanken Inflation und LIFO-Reserven, der Median lag 2004 bei 3,00 Prozent.
+- 1979 betrug die CPI-Veränderung 13,29 Prozent, und die mediane Veränderung der LIFO-Reserve erreichte 1,06 Prozent des Umsatzes, das Hoch der Reihe 1976 bis 2004.
+- Am 75. Perzentil lag die LIFO-Reserve 1980 bei 22,63 Prozent des Eigenkapitals und am 25. Perzentil bei 6,65 Prozent; über alle Jahre 1976 bis 2004 beträgt der Median 6,50 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

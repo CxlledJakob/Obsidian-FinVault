@@ -398,6 +398,19 @@ aktualisiert: 2026-11-29
 - Die Analyse großer Kursbewegungen liefert nur eine naive Standardannahme für die durchschnittliche Rendite der passenden Kategorie. Jede Kategorie hat eine Verteilung, der Einzelfall kann vom Mittel abweichen.
 - Basisraten helfen, die Wahrscheinlichkeit der Ausgänge zu beziffern, und geben eine Orientierung, ob die Aktie zu kaufen, zu verkaufen oder zu halten ist.
 - Kaufsignale waren häufiger bei schwachem Momentum und attraktiver Bewertung. Verkaufssignale waren häufiger bei positivem Momentum und einer Bewertung, die hohe Erwartungen spiegelt.
+- Die geforderte Rendite, auch Kapitalkostensatz, ist die Rendite, die der Anleger als Ausgleich für das übernommene Risiko verlangt. Die erwartete Rendite ist die Rendite aus dem Kauf zum aktuellen Marktpreis. Sie gleicht der geforderten Rendite nur bei effizientem Marktpreis.
+- Liegt der Preis unter dem fundamental angezeigten Wert, liegt die erwartete Rendite über der geforderten. Liegt er darüber, liegt sie darunter. Der Vergleich ergibt Kauf, Verkauf oder Halten.
+- Der Mittelwert der Renditeverteilung ist der mit den Wahrscheinlichkeiten gewichtete Durchschnitt der Ergebnisse, also das erwartete Ergebnis. Der historische Durchschnitt der US-Aktienrendite liegt bei etwa 12,5 Prozent im Jahr.
+- Im BIP-Beispiel ist der erwartete Umsatz beider Firmen 100 Millionen Dollar, die Summe der Umsätze gewichtet mit den Szenariowahrscheinlichkeiten 0,1, 0,1, 0,2, 0,2, 0,2, 0,1 und 0,1.
+- Bei 2 Prozent BIP-Wachstum liefern beide Firmen 4 Millionen Dollar Residual Operating Income über dem, was die Net Operating Assets zum risikofreien Satz von 6 Prozent verdienen müssten. Der erwartete Wert des Profils ist die wahrscheinlichkeitsgewichtete Summe aller Szenariowerte, nicht dieses Zentralzenario.
+- Ein präziser Prozentsatz für die geforderte Rendite wird nicht geliefert. Risiko lässt sich nicht verlässlich auf eine Zahl wie ein Beta reduzieren. Der aktive Anleger stellt die erwartete Rendite in den Mittelpunkt und umgeht die Schätzprobleme der geforderten Rendite.
+- Der Erwartungswert einer Menge von Ausgängen ist die Summe jedes Ausgangs multipliziert mit seiner Wahrscheinlichkeit.
+- Die erwartete Rendite ist die Rendite, die ein Anleger aus dem Kauf zum aktuellen Marktpreis erwartet. Die geforderte Rendite ist die Rendite, die er als Ausgleich für Risiko verlangt.
+- Der aktive Anleger konzentriert sich auf die erwartete Rendite aus dem Kauf zum Marktpreis, nicht auf die geforderte Rendite. Ein Teil des Anlagerisikos ist das Risiko, zu viel zu zahlen.
+- Der Diskont für Risiko ist die Differenz zwischen der risikofreien Bewertung und der risikoadjustierten Bewertung. Der Kauf zum niedrigeren Preis erzeugt eine erwartete Rendite über dem risikofreien Satz und lässt sich als Risikoprämie in der geforderten Rendite lesen.
+- Es gibt keine verlässliche Technik, diese Prämie zu messen. CAPM ist aus den früher genannten Gründen ungenügend, und die Fundamentalanalyse übersetzt das Value-at-Risk-Profil nicht in eine Zahl für die geforderte Rendite.
+- Eine durch Rückwärtsrechnen identifizierte hohe erwartete Rendite ist konservativ zu beurteilen. Sie kann auf höheres Wachstumsrisiko statt auf Fehlbewertung zurückgehen.
+- In unsicheren Zeiten und bei erwarteter Rezession verlangt der Anleger eine höhere Rendite und misst die rückgerechneten erwarteten Renditen an einer höheren Benchmark.
 
 ## Funktionsweise
 
@@ -523,6 +536,9 @@ aktualisiert: 2026-11-29
 - Im Beispiel ist die Firma 100.000 Dollar wert, hat 1.000 Aktien und einen fairen Wert von 100 Dollar je Aktie und schüttet 20.000 Dollar aus; danach ist sie 80.000 Dollar wert, gleich ob sie über oder unter dem fairen Wert zurückkauft oder eine Dividende zahlt.
 - Szenario A, Rückkauf bei 200 Dollar, dem Doppelten des fairen Werts: es werden 100 Aktien eingesammelt, 900 bleiben, der Wert je Aktie für die Verbleibenden fällt von 100 auf 88,89 Dollar, die Verkäufer erhalten 100 Dollar je Aktie über dem fairen Wert, Vermögen wandert von den Verbleibenden zu den Verkäufern.
 - Szenario C, Dividende von 20 Dollar je Aktie auf 20.000 Dollar: der Wert je Aktie fällt auf 80 Dollar, jeder erhält 20 Dollar Dividende, und alle Aktionäre werden gleich behandelt, abgesehen von möglichen Steuerunterschieden.
+- Bei beiden Beispielfirmen sind die erwarteten Umsätze 100 Millionen Dollar, zugleich der Median in Szenario 4. Daraus folgen 4 Millionen Dollar Residual Operating Income und, als ewige Rente zu 6 Prozent, ein Wert von 133 Millionen Dollar. Die Verteilung um diesen Erwartungswert unterscheidet sich, die Firmen sind keine gleichwertigen Anlagen.
+- Das Growth-Return-Profil von Nike bei 74 Dollar je Aktie im Juli 2010 ordnet Wachstumsraten von minus 3 bis plus 7 Prozent erwartete Renditen von 2,80, 3,63, 4,45, 5,28, 6,10, 6,93, 7,75, 8,58, 9,40, 10,23 und 11,05 Prozent zu. Der Achsenabschnitt ist die erwartete Rendite ohne Wachstum.
+- Im Herbst 2008 fiel der S&P 500 unter 700. Der Einbruch wurde teilweise einer starken Revision der Risikoprämie zugeschrieben. Ein stark gehebelter Anleger mit fallendem Hauspreis und gefährdetem Arbeitsplatz hebt seine Prämie, ein unverschuldeter Anleger mit viel Cash und sicherem Einkommen hat eine relativ niedrige Prämie und sieht Schnäppchen.
 
 ## Unterschiedliche Quellenpositionen
 

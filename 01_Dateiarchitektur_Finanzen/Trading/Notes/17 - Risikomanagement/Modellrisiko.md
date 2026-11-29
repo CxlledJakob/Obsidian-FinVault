@@ -72,6 +72,39 @@ aktualisiert: 2026-11-29
 - Eine Lognormalverteilung hat dickere Ränder als eine Normalverteilung und passt besser zu Aktienkursen, die einen dicken linken Rand und negative Schiefe haben.
 - DeMiguel, Garlappi und Uppal (2009) finden bei 14 Out-of-Sample-Allokationsmodellen auf sieben Datensätzen keines mit höherer Sharpe Ratio oder höherem Certainty Equivalent als die Gleichgewichtung.
 - Data-Snooping-basierte Portfoliokonstrukte beruhen auf nichtstationären und schätzfehleranfälligen Korrelationen und Kovarianzen.
+- Asset-Pricing-Modelle verlangen zweifelhafte Schätzungen. Die Marktrisikoprämie im CAPM ist besonders schwer zu berechnen. Eine geforderte Rendite in ein Bewertungsmodell einzusetzen heißt, der Bewertung Spekulation hinzuzufügen. Penman sucht Wege, das Problem zu umgehen, und hält den Risikoabschlag trotzdem für einen wichtigen Teil der Bewertung.
+- Die geforderte Rendite des CAPM beruht auf zwei Erwartungen, der erwarteten Sensitivität zum Markt und der erwarteten Marktrisikoprämie. Erwartungen sind schwer zu schätzen. Das ist die Herausforderung der Beta-Technologie.
+- Multifaktormodelle erweitern die Aufgabe um die Identifikation der relevanten Risikofaktoren, ihrer erwarteten Prämien und der Faktor-Betas. Penman nennt das, soweit es überhaupt möglich ist, hochgradig spekulativ und bleibt gegenüber der Standard-Beta-Technologie skeptisch.
+- Die Arbitrage-Pricing-Theorie lässt die Renditen von mehreren gesamtwirtschaftlichen Einflüssen abhängen, die sich nicht wegdiversifizieren lassen, und schweigt dazu, welche das sind und wie viele Faktoren es gibt.
+- Die Bewertung einer Going-Concern-Firma ist von Natur aus schwieriger als die einer endlichen Anlage wie einer Anleihe oder eines einzelnen Projekts. Payoffs sind über einen sehr langen Horizont zu prognostizieren, und das Merkmal, das die Wertschöpfung erfasst, ist weniger offensichtlich.
+- Ein praktisches Modell scheitert, wenn es eine Prognose bis unendlich verlangt, wenn das Prognostizierte sich nachträglich nicht in Abschlüssen prüfen lässt, oder wenn es viele Informationen braucht. Je ferner die Prognose, desto unsicherer wird sie. Vage Ziele wie ökonomischer Gewinn oder Wettbewerbsvorteil genügen dem Prüfkriterium nicht.
+- Für Oracle gibt ein Risikoanalyst ein CAPM-Eigenkapital-Beta von 1,20 bei 4,0 Prozent risikofreiem Satz an, und die im Text durchgespielten Marktrisikoprämien sind 4,5, 6,0, 7,5 und 9,0 Prozent. Andere Analysten schätzen dasselbe Beta zwischen 0,90 und 1,40.
+- Der Anhang des Kapitels gibt einen kurzen Überblick über Asset-Pricing-Modelle und Vorbehalte dagegen, die geforderte Rendite mit diesen Modellen zu messen. Die Techniken heißen Beta-Technologien. Kapitel 19 kommt darauf zurück, wie die Fundamentalanalyse bei der Einschätzung der geforderten Rendite hilft.
+- Schätzungen der Marktrisikoprämie reichen von 3 bis 9,2 Prozent. Für Nike, Beta etwa 0,9 und risikofreier Satz 3,5 Prozent, liegt die geforderte Rendite bei 6,2 Prozent bei 3 Prozent Prämie, bei 8,0 Prozent bei 5 Prozent und bei 10,7 Prozent bei 8 Prozent. Penman: bei einer Spanne der Kapitalkosten von 6,2 bis 10,7 Prozent je nach gewählter Zahl kann man der Schätzung nicht trauen.
+- Anfang 2011 lag der Umfragedurchschnitt der von Akademikern und Praktikern verwendeten Marktrisikoprämie bei 5,5 Prozent.
+- Niemand kennt das wahre Beta. Betas werden mit Fehler gemessen. Kommerzielle Dienste verkaufen Betas und behaupten jeweils bessere als die Konkurrenz. Selbst ein gutes Beta lässt die schwerere Frage der Marktrisikoprämie offen. Penman nennt die Beta-Technologie ein Spiel mit Spiegeln.
+- Trotz großen Aufwands, ein empirisch gültiges Asset-Pricing-Modell zu bauen, hat die Finanzforschung keine verlässliche Technologie geliefert. Die Kapitalkosten der meisten Firmen sind unbekannt.
+- Zusatzfaktoren, Schocks der Industrieaktivität, Inflation, Zinsstruktur-Spread und Kredit-Spread, sowie Firmengröße und Buch-zu-Markt als Exposure-Merkmale, sind Vermutungen. Chen, Roll und Ross 1986 und Fama und French 1992 werden als Belege genannt, nicht als gesicherte Faktorliste.
+- Die Prognose der Payoffs hat Vorrang vor der Messung der Kapitalkosten, weil sie die Unsicherheit über den Wert zuerst senkt. Penman will die Fundamentalanalyse auf die Schätzung der Kapitalkosten anwenden und das Messproblem umgehen. Die Kapitel 7 und 19 skizzieren den Ansatz und sein Verhältnis zur Beta-Technologie.
+- Die Discounted-Cashflow-Bewertung lädt zur Spekulation ein. Wer General Electric 1999 oder Starbucks mit negativen Free Cashflows bis zum Horizont bewertet, muss über Cashflows vieler Jahre später spekulieren. Der Continuing Value kann mehr als 100 Prozent der Bewertung tragen. Das Verfahren verträgt beliebige eingesetzte Zahlen.
+- Die Annahme einer ewig konstanten Dividende oder eines ewig konstanten Wachstums ist eine kühne Schätzung. Sie trägt nicht bei langer Nullausschüttung, bei nicht haltbar hoher Ausschüttung und bei Ausschüttung über Rückkäufe.
+- Cashflows sind objektiv, Accruals hängen an Bilanzregeln, und diese Regeln können schlecht sein. Ob die Abschreibung den aufgegebenen Wert dem gewonnenen Wert gegenüberstellt, hängt von ihrer Messung ab. Firmen können zwischen Abschreibungsmethoden wählen. Dasselbe Messproblem gilt für alle Accruals. Es gibt keine Garantie, dass US-GAAP oder IFRS das Ideal treffen.
+- Eine Bewertung, die auf Spekulation über die lange Frist reitet, über die man wenig weiß, ist eine spekulative, unsichere Bewertung. Penman zieht Verfahren vor, die auf das Beobachtbare der Gegenwart und auf die nahe Prognose gewichten. Analyse heißt, Unsicherheit zu verringern.
+- Bewertungen sind unsicher, und die Unsicherheit steigt, je weiter der nötige Prognosehorizont reicht; bei sonst gleichen Bedingungen ist der kürzere Horizont vorzuziehen.
+- Die Bewertung ist gegen die Bilanzierungsmethode nur unempfindlich, wenn der stationäre Zustand prognostiziert wird; davor liefern die Methoden verschiedene Werte.
+- Verschiedene Methoden münden in verschiedene stationäre Fälle, Fall 1, 2 oder 3, und ergeben denselben Wert erst, wenn dieser dauerhafte Unterschied der Rentabilität anerkannt ist.
+- Baut die Rechnungslegung Spekulation in die kurzfristigen Maße ein, geht der Anker verloren, weil Bekanntes mit Unbekanntem vermischt wird.
+- Die Aktivierung spekulativer Forschung macht den Buchwert spekulativ; unsichere Abschreibungssätze machen zusätzlich das Ergebnis spekulativ.
+- Konservative Aufwandserfassung der Forschung schließt diese Spekulation aus und zwingt den Analysten, über einen längeren Horizont selbst zu spekulieren.
+- Wahres ökonomisches Ergebnis ist nicht beobachtbar; Maße, die sich Economic Profit oder Economic Value Added nennen, bleiben unvollkommene Rechnungen.
+- Fair-Value-Bilanzierung erfasst den Wert künftiger Verkäufe sofort und legt erhebliches Risiko in die Bilanz, wie die Halter von Mortgage-backed Securities zu angeblichen Fair Values in der Finanzkrise erfahren haben.
+- Asset-Pricing-Modelle aus Betas und Risikoprämien scheinen nicht auf Fundamentaldaten zu verweisen. Betas und Prämien werden typisch aus vergangenen Aktienrenditen gemessen. Die Modelle bleiben spekulativ.
+- Das CAPM unterstellt, dass die Renditen normalverteilt sind, ersatzweise dass die Anleger quadratischen Nutzen haben. Die Standardabweichung untergewichtet dann die Wahrscheinlichkeit extremer Renditen.
+- Selbst wenn das CAPM wahr wäre, ist es in der Anwendung ungenau. Ein Beta von 1,3 kann zwischen 1,0 und 1,6 liegen, und ein Fehler von 0,1 erzeugt bei 5 Prozent Marktprämie einen Fehler von 0,5 Prozent in der geforderten Rendite.
+- Die Marktprämie ist eine große Schätzung, in Forschung und Lehrbüchern zwischen 3,0 und 9,2 Prozent. Bei einem Beta von 1,3 macht das 8,06 Prozent Unterschied in der geforderten Rendite. Niemand kennt die Marktprämie.
+- Multifaktormodelle fügen weitere Prämien und Betas hinzu und verstärken das Schätzproblem.
+- Ein Beta aus Marktpreisen verwechselt Fehlbewertung mit Risiko, wenn der Kursrückgang stärker als der Markt aus einer Fehlbewertung stammt und nicht aus höherem Geschäftsrisiko.
+- Ein präziser Kapitalkostensatz lässt sich nicht liefern. Risiko lässt sich nicht verlässlich auf eine Zahl wie ein Beta reduzieren.
 
 ## Funktionsweise
 
@@ -128,6 +161,8 @@ aktualisiert: 2026-11-29
 - Volatilität und Korrelation sind instabil und nichtstationär. Ihre Verwendung erzeugt zusätzliches Schätzrisiko und mögliche Instabilität des Portfolios.
 - Die einfachere Konstruktion verzichtet auf diese Schätzung: MSCI US, lange Treasuries, REITs, Credit Bonds und Gold werden je Assetklasse gleich gewichtet. Anleihen sind zweimal vertreten und stellen 40 Prozent, Gold wegen der höchsten Volatilität 20 Prozent, die Aktienexposure liegt dazwischen.
 - Dieser Aufbau balanciert Festzins, Aktien und reale Assets nichtparametrisch und ohne das zusätzliche Schätzrisiko. Absolutes Momentum senkt und egalisiert die Risikoexposition danach über alle Klassen.
+- Enthält die Bewertung viel Wachstum, ist eine höhere geforderte Rendite zu verlangen, weil Wachstum riskant ist; das schützt davor, für Wachstum zu viel zu zahlen.
+- Bei neutraler Bilanzierung der wertneutralen Wachstumsfirma ist der stationäre Zustand ein Jahr voraus, bei konservativer Bilanzierung zwei Jahre; bei der Pharmaforschung liegt er erst um Jahr 26, und GAAP-Aufwandserfassung deckt die Rentabilität am langsamsten auf.
 
 ## Beispiele
 

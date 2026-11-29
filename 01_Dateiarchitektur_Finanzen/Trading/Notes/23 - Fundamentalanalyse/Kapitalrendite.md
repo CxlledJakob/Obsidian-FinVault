@@ -18,6 +18,8 @@ aktualisiert: 2026-11-29
 
 ## Kurzdefinition
 
+- Die Rendite auf das Stammkapital, ROCE, ist das Gesamtergebnis für die Stammaktionäre, nach Vorzugsdividenden, geteilt durch den Buchwert des Nettovermögens zu Periodenbeginn.
+- Die Rendite auf die Nettobetriebsaktiva ist RNOA gleich operativer Gewinn geteilt durch die Nettobetriebsaktiva. Sie ist im ersten Schritt der zentrale operative Treiber der Eigenkapitalrendite.
 
 ## Kernaussagen
 
@@ -78,6 +80,113 @@ aktualisiert: 2026-11-29
 - Andere Investitionen scheinen nur eine niedrige Rendite zu bringen, bis man die Folgen berücksichtigt, die entstünden, wenn man nicht investiert.
 - Wieder andere Investitionen rechnen den Nutzen für weitere Produkte oder Dienstleistungen nicht vollständig in die Rendite ein.
 - Qualität beurteilt in dieser Zerlegung, ob ein Unternehmen Investitionen getätigt hat, die eine Rendite über den Kapitalkosten erwirtschaften.
+- Investitionen schaffen nur Wert, wenn sie über der geforderten Rendite verdienen. Mehr Gewinn durch starke Investition schafft nur dann Wert, wenn er über der geforderten Rendite auf die Investition liegt. Das Kurs-Buchwert-Verhältnis soll nur steigen, wenn die Rendite auf den Buchwert über der geforderten Rendite liegt.
+- Residualgewinn ist der Gewinn über dem geforderten Dollarbetrag: Gewinn minus geforderte Rendite mal Buchwert der Investition zu Periodenbeginn. Er heißt auch Residualeinkommen, abnormal earnings oder Überschussgewinn. Bei einer Rendite gleich den Kapitalkosten ist er null, und der Wert bleibt der Buchwert.
+- Ein Projekt mit 400 Dollar Einsatz und 10 Prozent Kapitalkosten muss 40 Dollar verdienen. Bei 440 Dollar Umsatz und 40 Dollar Gewinn ist der Residualgewinn null. Bei 448 Dollar Umsatz und 48 Dollar Gewinn, also 12 Prozent Rendite, ist der Residualgewinn 8 Dollar, und der Wert ist 400 plus 8 durch 1,10 gleich 407,27 Dollar.
+- Für das Eigenkapital ist der Residualgewinn der Periode das Gesamtergebnis minus (ρE minus 1) mal den Buchwert zu Beginn. ρE minus 1 ist die geforderte Eigenkapitalrendite. Nike 2010: Gesamtergebnis 1.754 Millionen auf Buchwert 8.693 Millionen, bei 9 Prozent geforderter Rendite Residualgewinn 971,6 Millionen.
+- Die Rendite auf den Buchwert, auch Profitabilität genannt, bestimmt die Kurs-Buchwert-Verhältnisse stark. Das innere Verhältnis hängt von der erwarteten Rendite auf den Buchwert ab. Je höher die erwarteten Gewinne relativ zum Buchwert, desto höher das Verhältnis.
+- Im Sparkonto zu 5 Prozent, der geforderten Rendite, bleibt der Residualgewinn bei Thesaurierung null, obwohl Gewinn und Buchwert wachsen. Für 2014: 5,25 minus 0,05 mal 105 gleich null. Für 2015 rechnet Penman 5,5125 minus 0,05 mal 110,25 gleich null. Die Rendite auf den Buchwert gleicht jedes Jahr der geforderten Rendite.
+- Ein Kurs-Buchwert-Verhältnis von 1,0 liegt vor, wenn die prognostizierte Rendite auf den Buchwert der geforderten, auch normalen, Rendite für das Risiko gleicht und der Residualgewinn null ist. Die Bilanz liefert dann die volle Bewertung.
+- Residualgewinne werden nach der Checkliste des Kapitels von der Eigenkapitalrendite ROCE und vom Wachstum des Buchwerts getrieben.
+- Das Residualgewinnmodell schützt davor, für Gewinne zu zahlen, die nur deshalb steigen, weil investiert wurde und die neue Anlage lediglich die geforderte Rendite verdient. Nach Belastung des Gewinns mit der geforderten Rendite auf die Investition bleibt kein zusätzlicher Residualgewinn.
+- Der Wert eines endlichen Projekts aus Residualgewinnen stimmt mit dem Discounted Cashflow überein. Die Prämie hängt am Überschuss über die Kapitalkosten.
+- Penman verwendet ROCE statt ROE, um die Rendite der Stammaktionäre zu bezeichnen, deren Aktien bewertet werden. Die Kennzahl heißt auch Buchrendite oder bilanzielle Rendite, im Unterschied zur Marktrendite aus dem Halten der Aktien.
+- Der Residualgewinn setzt die Differenz aus ROCE und geforderter Eigenkapitalrendite in Dollar um: (ROCE minus geforderte Rendite) mal Buchwert zu Periodenbeginn.
+- Ist der ROCE gleich der geforderten Rendite, ist der Residualgewinn null. Wird das auf Dauer erwartet, ist der innere Preis gleich dem Buchwert; liegt der ROCE darüber, soll die Aktie mit Aufschlag notieren, darunter mit Abschlag.
+- Die zwei Treiber sind der ROCE und der Buchwert der Investition, der in jeder Periode eingesetzt wird. Bei gegebenem ROCE über den Kapitalkosten schafft mehr Investition zu diesem ROCE mehr Wert.
+- Nike 2010: Gesamtergebnis 1.754 Millionen Dollar auf 8.693 Millionen Buchwert, ROCE 20,18 Prozent. Bei 9 Prozent Kapitalkosten ist der Residualgewinn (0,2018 minus 0,09) mal 8.693, also 971,6 Millionen Dollar. Das hohe ROCE erklärt das Kurs-Buchwert-Verhältnis von 3,67, weil Kundenbeziehungen, Marke und Lieferkette nicht in der Bilanz stehen, ihre Gewinne aber im Gesamtergebnis ankommen.
+- Für ein ganzes Geschäftsjahr wird der Nenner oft als Durchschnitt aus Anfangs- und Endbuchwert angesetzt. Strenger wäre ein gewichteter Durchschnitt der Buchwerte im Jahr. Große Fehler entstehen nur bei großen Aktienausgaben oder Rückkäufen nahe am Jahresanfang oder Jahresende.
+- Der Median-ROCE aller US-Firmen mit Marktkapitalisierung über 200 Millionen Dollar lag 1963 bis 2010 bei 13,7 Prozent, mit erheblicher Streuung.
+- Der marktwertgewichtete durchschnittliche ROCE des S&P 500 über die 30 Jahre bis 2010 betrug 18 Prozent, das durchschnittliche Kurs-Buchwert-Verhältnis 2,5.
+- Für die S&P-500-Firmen 2010 steigt der ROCE im Querschnitt im Mittel mit dem Kurs-Buchwert-Verhältnis. Die Regressionsgerade ist für die meisten Jahre typisch. Viele Firmen liegen nicht auf der Geraden; zu klären ist, ob Buchwertwachstum oder ein künftig anderer ROCE der Grund ist.
+- In Tabelle 5.1, NYSE- und AMEX-Firmen 1965 bis 1995 in 20 Gruppen nach dem Kurs-Buchwert-Verhältnis, geht ein hohes Verhältnis mit hohem nachfolgendem Residualgewinn einher und eines nahe 1,0 mit Residualgewinn nahe null. Dieselbe geforderte Rendite von 10 Prozent für alle Firmen; mit CAPM-Kapitalkosten bleibt das Muster ähnlich.
+- Banco Santander hatte 2010 ein Kurs-Buchwert-Verhältnis von 1,0 bei 11,8 Prozent ROCE, J. P. Morgan Chase 1,1 bei 10,2 Prozent, ungefähr die übliche geforderte Eigenkapitalrendite, der Residualgewinn damit nahe null.
+- H. J. Heinz hatte ein Verhältnis von 6,1 bei 42,3 Prozent ROCE und 55 Prozent Buchwertwachstum. Sony 0,9 bei 3,6 Prozent ROCE, Panasonic 0,8 bei minus 0,9 Prozent, Bank of America 0,6 bei minus 1,0 Prozent ROCE und minus 1 Prozent Buchwertwachstum.
+- Die zwei primären Treiber des Residualgewinns sind die Rendite auf das Stammkapital, ROCE, und das Wachstum des Buchwerts.
+- Ein Geschäft wird bewertet, indem die Profitabilität der Investition und das Wachstum der Investition prognostiziert werden, denn diese beiden Faktoren treiben den Residualgewinn.
+- Das Management steigert den Wert, indem es den Residualgewinn erhöht, und das verlangt einen höheren ROCE und wachsende Investition.
+- Eine Investition, die genau mit der geforderten Rendite verdienen soll, erzeugt null Residualgewinn und lässt den berechneten Wert unverändert.
+- Residualgewinne, Dividenden und Aktienausgaben oder Rückkäufe zum fairen Wert lassen den Residualgewinn unberührt, sodass die Bewertung auf diese Transaktionen mit den Aktionären nicht reagiert.
+- Für PepsiCo im April 2011 prognostizieren Analysten 4,48 Dollar Gewinn je Aktie für 2011 und 4,87 Dollar für 2012, bei 9 Prozent geforderter Rendite, einer Dividende von 1,92 Dollar und einem Buchwert Ende 2010 von 21.273 Millionen Dollar auf 1.581 Millionen Aktien.
+- Für Coca-Cola zum selben Zeitpunkt, ebenfalls 9 Prozent geforderte Rendite und ein Kurs von 67 Dollar, lauten die Prognosen 3,87 und 4,20 Dollar Gewinn je Aktie, die Dividende 1,88 Dollar, der Buchwert 31.003 Millionen Dollar auf 2.292 Millionen Aktien.
+- Wert entsteht nur, wenn so investiert wird, dass die Rendite die geforderte Rendite übersteigt. Dieses Mehr erscheint als Wachstum des Residualgewinns, das das Kurs-Buchwert-Verhältnis hebt, und als Cum-Dividend-Gewinnwachstum über der normalen Rate, das das Kurs-Gewinn-Verhältnis hebt.
+- Das Residualgewinnmodell erkennt die Investition in Vermögenswerte an und zählt Wert nur, wenn die Rendite darauf die geforderte Rendite übersteigt. Das Modell des anormalen Gewinnwachstums zeigt diese Treiber nicht und eignet sich nicht zur Strategiebewertung.
+- Eine Firma schafft Wert, indem sie Investitionen findet, die anormales Gewinnwachstum erzeugen, und nicht, indem sie Kasse im Unternehmen behält oder ausschüttet.
+- Die Bewertung über anormales Gewinnwachstum reagiert empfindlich auf die geforderte Rendite, weil der ganze Wert aus kapitalisierten Prognosen stammt. Der Buchwert in der Residualgewinnbewertung hängt nicht an dieser Rendite.
+- Kimberly-Clark hat ein Aktienbeta von 0,6. Bei einer Marktrisikoprämie von 5 Prozent und einem risikofreien Satz von 5 Prozent liegt die CAPM-Rendite bei 8 Prozent; 9 Prozent können damit etwas hoch liegen.
+- Die Treiber des ROCE sind die Rendite auf die Net Operating Assets für den Betrieb und die Nettofremdkapitalkosten oder die Rendite auf die Nettofinanzaktiva für die Finanzierung. Diese Treiber heißen auch Werttreiber. Die Analyse zeigt, was den heutigen ROCE treibt. Die Prognose fragt, wie der künftige ROCE davon abweicht.
+- Die Rendite auf die Net Operating Assets ist operativer Gewinn geteilt durch Net Operating Assets. Sie zerfällt in operative Gewinnmarge mal Asset Turnover. Der ROCE ist diese Rendite plus Financial Leverage mal dem Spread zur Nettofremdkapitalkosten, beziehungsweise bei Nettofinanzaktiva diese Rendite minus dem Anteil der Nettofinanzaktiva am Eigenkapital mal dem Spread zu deren Rendite.
+- General Mills 2010: Rendite auf die Net Operating Assets 10,1 Prozent, Nettofremdkapitalkosten 4,1 Prozent, Financial Leverage 1,102, ROCE 16,7 Prozent. Die Leverage überzeichnet die operative Rentabilität. Bei einer operativen Rendite von 2 Prozent wäre der ROCE −0,3 Prozent.
+- Nike 2008: Rendite auf die Net Operating Assets 35,0 Prozent, Rendite auf die Nettofinanzaktiva 2,3 Prozent, Financial Leverage −0,280, ROCE 25,9 Prozent. Der ROCE maskiert die operative Rentabilität, weil ein Teil des Eigenkapitals schwächer verzinst in Finanzaktiva liegt.
+- Die Operating-Liability-Leverage ist operative Verbindlichkeiten geteilt durch Net Operating Assets, typisch etwa 0,4. Die Rendite auf die Net Operating Assets ist die Rendite auf die operativen Aktiva plus Operating-Liability-Leverage mal dem Spread dieser Rendite über den kurzfristigen Sollzins nach Steuern. Die Rendite auf die operativen Aktiva setzt im Zähler den operativen Gewinn plus die impliziten Zinsen nach Steuern an. Implizite Zinsen sind kurzfristiger Sollzins nach Steuern mal operative Verbindlichkeiten.
+- General Mills: durchschnittliche Net Operating Assets 11,632 Mrd. Dollar, davon operative Verbindlichkeiten 5,494 Mrd., Operating-Liability-Leverage 0,472. Kurzfristiger Sollzins 1,1 Prozent, nach Steuern 0,7 Prozent. Im operativen Gewinn von 1,177 Mrd. stecken 38 Mio. implizite Zinsen nach Steuern. Auf durchschnittlichen operativen Aktiva von 17,126 Mrd. beträgt die Rendite auf die operativen Aktiva (1.177 + 38) / 17.126 = 7,09 Prozent. Die RNOA von 10,1 Prozent entspricht 7,09 Prozent + [0,472 × (7,09 Prozent − 0,7 Prozent)].
+- Lieferantenkredit ohne ausgewiesene Zinsen hat einen Preis, weil Lieferanten höhere Preise verlangen, als wenn bar gezahlt würde. Die Operating-Liability-Leverage kann deshalb ungünstig sein. Verlangen Lieferanten den kurzfristigen Sollzins ausdrücklich und senken die Warenpreise entsprechend, ändert sich der Wert vermutlich nicht. Arbeiten die Märkte nicht so, können Firmen mit Macht über ihre Lieferanten darüber Wert schaffen.
+- Eine Firma mit 400 Mio. Dollar Vorräten und 400 Mio. Lieferverbindlichkeiten hat effektiv keine Nettoinvestition in die Vorräte. Die Lieferanten tragen sie. Dell hat so viele operative Verbindlichkeiten, dass die Net Operating Assets negativ sind. Die Operating-Liability-Leverage erzeugt dort einen residualen operativen Gewinn, der größer ist als der operative Gewinn.
+- Ohne finanzielle und ohne operative Leverage wäre der ROCE gleich der Rendite auf die operativen Aktiva. Bei General Mills setzt sich der ROCE von 16,7 Prozent aus 7,1 Prozent Rendite auf die operativen Aktiva, 3,0 Prozentpunkten Operating-Liability-Leverage und 6,6 Prozentpunkten Financial Leverage zusammen.
+- Die geläufige Rendite auf die Aktiva, Nettogewinn plus Zinsaufwand nach Steuern geteilt durch die durchschnittlichen Gesamtaktiva, vermischt Betrieb und Finanzierung und liegt typischerweise unter der Rendite auf die Net Operating Assets. Der Median der Rendite auf die Aktiva US-amerikanischer Nichtfinanzfirmen von 1963 bis 2010 betrug 7,1 Prozent, der Median der Rendite auf die Net Operating Assets 10,5 Prozent.
+- Im Geschäftsjahr 2007 betrug die Rendite auf die Net Operating Assets gegen die Rendite auf die Aktiva bei Microsoft 134,3 gegen 21,2 Prozent, bei Genentech 40,4 gegen 20,9, bei Cisco 49,1 gegen 14,8, bei Nike 35,0 gegen 16,5, bei ExxonMobil 41,4 gegen 17,7 und bei General Mills 15,1 gegen 8,5. Die großen Abstände gehen mit hoher Operating-Liability-Leverage oder einem hohen Anteil der Finanzaktiva einher. Bei Microsoft lagen die Finanzaktiva bei 43,4 Prozent der Aktiva und die Operating-Liability-Leverage bei 2,86.
+- Der Median der RNOA über alle Branchen 1963 bis 1996 beträgt 10,3 Prozent, der Median der ROCE 12,2 Prozent. Die Differenz kommt aus finanziellem Hebel und einem positiven Spread. Der Median des FLEV beträgt 0,403.
+- Niedrige Gewinnmargen bedeuten nicht immer eine niedrige RNOA. Eine Branche mit 2 Prozent Marge und ATO 7,0 hat dieselbe RNOA von 14 Prozent wie eine mit 30 Prozent Marge und ATO 0,47.
+- Business Services nutzten eher operativen Verbindlichkeitshebel, OLLEV 0,488 bei FLEV 0,056, als finanziellen Hebel. Trucking, FLEV 0,641 und OLLEV 0,419, und Airlines, FLEV 0,841 und OLLEV 0,516, nutzten beide Formen.
+- Jede Änderung im verschachtelten Kennzahlensystem lässt sich bis zur ROCE zurückverfolgen. Eine Änderung der Gewinnmarge oder des Asset Turnovers verändert die Residualgewinne und damit den Wert.
+- Soweit Unusual Items die RNOA treiben, ist sie von niedriger Qualität und nicht nachhaltig. Die Frage, ob die Core-Rentabilität steigen kann oder wegkonkurriert wird und wie sich Core-Margen und Asset Turnovers ändern, prüft den dauerhaften Wettbewerbsvorteil.
+- Die Eigenkapitalrendite ist RNOA plus finanzieller Hebel mal dem Spread der RNOA über den Nettofremdkapitalkosten. In diese Zerlegung gehen die nachhaltigen Treiber und die Einmalposten getrennt ein.
+- Wächst der Umsatz bei hoher Core-Marge und hohem Asset Turnover, entstehen höhere Residualgewinne, weil weniger Investition in Nettobetriebsaktiva nötig ist.
+- Die Änderung der Eigenkapitalrendite wird in die Änderung der operativen Rendite auf die Nettobetriebsaktiva und in die Finanzierung zerlegt. In beiden werden nachhaltige Komponenten, die die künftige Rentabilität tragen, von transitorischen getrennt.
+- Die Bewertung gilt den künftig erwarteten Residualgewinnen. Die Treiberanalyse ist das Werkzeug, um zu prognostizieren, wie die operative Rendite vom heutigen Stand abweicht.
+- Die zwei Treiber des Residual Operating Income sind die Rendite auf die Netto-Betriebsvermögen und der Bestand dieser Netto-Betriebsvermögen.
+- Residual Operating Income ist (Rendite auf die Netto-Betriebsvermögen minus geforderte operative Rendite) mal Netto-Betriebsvermögen der Vorperiode.
+- Wert über dem Buchwert entsteht, wenn diese Rendite die operativen Kapitalkosten übersteigt und Netto-Betriebsvermögen zu dieser Rendite eingesetzt werden. Die Kombination erzeugt Wachstum des Residual Operating Income.
+- Residualeinkommen des Eigenkapitals ist (Eigenkapitalrendite minus geforderte Eigenkapitalrendite) mal Buchwert des Eigenkapitals der Vorperiode.
+- Die Kernrendite auf die Netto-Betriebsvermögen, ohne einmalige Posten, treibt das nachhaltige Residual Operating Income.
+- Finanzieller Leverage verändert die Eigenkapitalrendite, nicht die operative Rendite auf die Netto-Betriebsvermögen.
+- Die Eigenkapitalrendite ist die Rendite auf die Netto-Betriebsvermögen plus Buch-Leverage mal (diese Rendite minus die Nettokreditkosten).
+- Eine höhere Eigenkapitalrendite nur aus Leverage, bei positivem Spread, hat mit der operativen Rentabilität nichts zu tun. Die Finanzierung fügt keinen Wert hinzu.
+- Ein fremdfinanzierter Rückkauf lässt die Rendite auf die Netto-Betriebsvermögen unverändert, weil keine operativen Vermögenswerte verändert werden.
+- Liegt die operative Rendite auf den Kapitalkosten, ist das Residual Operating Income null. Zusätzliches Wachstum der Netto-Betriebsvermögen fügt dann keinen Wert hinzu, mit und ohne Leverage.
+- Das Residual Operating Income des nächsten Jahres ist der Forward-Betriebsgewinn minus die geforderte operative Rendite mal die aktuellen Netto-Betriebsvermögen.
+- Bei prognostizierter Rendite gleich der aktuellen Kernrendite kommt das Wachstum des Residualeinkommens allein aus dem Wachstum der Netto-Betriebsvermögen.
+- Die alternative einfache Prognose setzt die Kernrendite auf den gesamten Endbestand der Netto-Betriebsvermögen an, einschließlich der Zugänge.
+- Ist die operative Rendite gleich der geforderten, ist das Enterprise-Kurs-Buchwert-Verhältnis normal und Wachstum fügt keinen Wert zum Buchwert hinzu. Liegt sie darüber, steigt der Wertaufschlag mit der Rendite relativ zur Wachstumsrate und, bei gegebener Rendite, mit dem Wachstum.
+- Die Änderung des Residual Operating Income ist in die Rendite, in das Wachstum der Netto-Betriebsvermögen und in das Umsatzwachstum zu zerlegen.
+- Die Kernrendite auf das Nettobetriebsvermögen, Core-RNOA, ist die nachhaltige operative Rendite, aus der die einfachen Prognosen gebaut werden.
+- Das residuale operative Ergebnis ist die Differenz aus Core-RNOA und geforderter Rendite, multipliziert mit dem Nettobetriebsvermögen.
+- Die Rendite auf das Nettobetriebsvermögen ist Gewinnmarge mal Asset Turnover.
+- Hohe Profitabilität wird vom Wettbewerb abgetragen, sodass die RNOA über die Zeit verblasst. Ob eine Firma wie Nike eine Core-RNOA von 30,1 Prozent halten kann, ist die Frage des dauerhaften Wettbewerbsvorteils; Nike hat gezeigt, dass seine Profitabilität dauerhaft ist.
+- Im obersten Zehntel fällt der Median der Core-RNOA nach Nissim und Penman von 29 Prozent auf 18 Prozent in fünf Jahren. Höhere Ausgangswerte bleiben höher, die Abstände schrumpfen. Die Diagramme gelten für Überlebende.
+- Die Forderung, die Rendite müsse langfristig der geforderten Rendite gleichen, ist für die bilanzielle RNOA falsch. Fehlende Aktiva in der Bilanz, Forschung bei Pharma, Marke bei Coca-Cola, halten die RNOA über der geforderten Rendite, auch wenn die ökonomische Rendite nur wettbewerblich ist.
+- Die RNOA darf nicht auf eine ökonomische Rendite umgerechnet und nicht langfristig auf die geforderte Rendite gesetzt werden, wenn die Bilanz Aktiva auslässt. Niedriger Buchwert wird durch höhere RNOA und höheres residuales operatives Ergebnis ausgeglichen; wer die RNOA kürzt, bewertet falsch.
+- Die Rendite auf die Net Operating Assets kann durch die Bilanzierung entstehen und zeigt dann keinen ökonomischen Wertzuwachs an.
+- Konservative Bilanzierung erzeugt eine dauerhaft über den Kapitalkosten liegende RNOA, auch wenn die Investitionen keinen Wert hinzufügen.
+- Wettbewerb kann ökonomische Übergewinne aufzehren; die bilanzielle RNOA fällt deshalb nicht auf die Kapitalkosten, solange die Bilanzierung konservativ bleibt.
+- Eine Fortführung, die den Residualgewinn auf null setzt, passt deshalb in der Regel nicht auf eine forschungsintensive Firma.
+- Kennzahlen, die als Economic Value Added verkauft werden, bleiben Bilanzmaße; die Form der Rechnungslegung ist mitzulesen, bevor sie als ökonomischer Wertzuwachs gelten.
+- Eine normale RNOA ist eine RNOA gleich der geforderten Rendite auf das operative Geschäft.
+- Bei wachsender Investition liegt die RNOA unter konservativer Bilanzierung über der geforderten Rendite, aber niedriger als bei konstanter Investition, weil das Ergebnis im Zähler mitbelastet ist und der Effekt auf den Nenner nur teilweise durchschlägt.
+- Eine RNOA über den Kapitalkosten, die die Bilanzierung erzeugt hat, rechtfertigt nicht den Schluss, mehr Investition schaffe Wert.
+- Konservative Methoden senken die Gewinne bei wachsender Investition und erzeugen immer höhere Renditen; das höhere Rentabilitätsbild ist keine konservative Sicht auf die Firma.
+- Residualer operativer Gewinn und abnormales Ergebniswachstum entstehen immer gemeinsam aus realen Faktoren und aus der Bilanzierung.
+- Eine aufgeblähte Basis der Net Operating Assets im Jahr 0 senkt die RNOA des Folgejahres, weil diese RNOA das Ergebnis des Folgejahres durch eben diese Basis teilt.
+- Eine dauerhaft überhöhte Wertberichtigung hebt die RNOA dauerhaft; eine nur vorübergehende Änderung der Schätzung erzeugt eine RNOA, die die künftige Rentabilität schlecht anzeigt.
+- Wachstum mildert die Umkehr der RNOA nach einer Ergebnisverschiebung, beseitigt sie aber nicht.
+- Die permanente Bilanzierungspolitik legt das Niveau der heutigen und der künftigen RNOA fest und stört die Bewertung nicht; Abweichungen von dieser Politik können Manipulation sein.
+- Fairfield und Yohn, 1978 bis 1996: in allen zehn Gruppen nach der Core-Rendite auf die Net Operating Assets ist die Veränderung dieser Rendite im Folgejahr niedriger, wenn die laufende Veränderung des Asset Turnovers im unteren Drittel liegt. Der Abstand ist bei hoher laufender Rendite größer.
+- Bei 57,4 Prozent Core-Rendite beträgt die Folgeveränderung minus 6,72 Prozentpunkte bei hohem Delta des Asset Turnovers und minus 12,57 bei niedrigem Delta. Bei 3,9 Prozent beträgt sie plus 1,49 gegen plus 0,59 Prozentpunkte.
+- Der S-Score prognostiziert, ob die laufende Rendite auf die Net Operating Assets hält, steigt oder fällt. Der Wert 0,5 bedeutet Fortbestand, darüber einen Anstieg, darunter einen Rückgang.
+- Oberes gegen unteres S-Score-Drittel, gleiche Rendite im Basisjahr: ein Jahr später 12,8 gegen 8,8 Prozent, US-gelistete Firmen mit Daten, 1979 bis 2002.
+- Ein Long-Short auf das oberste gegen das unterste Dezil der S-Scores, 1979 bis 2002, größenbereinigt und ohne Nettoeinsatz, war in allen Jahren außer vieren positiv und in vielen Jahren bei 10 Prozent oder mehr.
+- Eine hoch manipulierte Rendite auf die Net Operating Assets ist nur zu akzeptieren, wenn die Firma die reale Profitabilität hat, sie zu halten.
+- Zu hohe Buchwerte müssen abgeschrieben werden und senken die künftige Rendite auf die Net Operating Assets.
+- Das operative Risiko ist die mögliche Schwankung der Rendite auf die Net Operating Assets. Diese Rendite schwankt mit der Gewinnmarge, dem Asset Turnover und dem Hebel der operativen Verbindlichkeiten.
+- Die Eigenkapitalrendite ist die Rendite auf die Net Operating Assets plus Finanzhebel mal die Spanne dieser Rendite über den Nettofremdkapitalkosten. Die geforderte Eigenkapitalrendite setzt sich analog aus der geforderten Rendite der Operationen und dem Markthebel mal der Spanne zusammen.
+- Bei 2 Prozent BIP-Wachstum erreichen beide Beispielfirmen 12 Prozent Rendite auf die Net Operating Assets. Bei minus 1 Prozent fällt Firma A auf minus 32,7 Prozent und Firma B auf minus 3,3 Prozent. Bei 5 Prozent steigt A auf 30,9 Prozent und B auf 16,6 Prozent.
+- Solange die operative Spanne positiv ist, ist positiver Finanzhebel günstig. Dreht die Spanne ins Negative, wird der Hebel ungünstig und drückt die Eigenkapitalrendite unter die operative Rendite.
+- Der Wert ist gefährdet, weil die erwarteten Residualgewinne gefährdet sind. Die Firma verdient möglicherweise nicht den Gewinn relativ zum Buchwert, der erwartet wird, und Verluste können Buchwerte aufzehren.
+- Die Szenariobewertung setzt jeden Ausgang als ewige Rente an: Wert des Nettobetriebsvermögens gleich eingesetztes Nettobetriebsvermögen plus prognostiziertes Residual Operating Income geteilt durch 0,06.
+- Eine dauerhaft negative Rendite auf das Nettobetriebsvermögen bedeutet, dass aller Wert verloren ist. Bei beschränkter Haftung ist der Verlust auf 100 Prozent der Investition begrenzt.
+- Die erwartete operative Rendite ist der mit dem Enterprise-Book-to-Price gewichtete Durchschnitt aus vorwärtsgerichteter Rendite auf das Nettobetriebsvermögen und Wachstumsrate.
+- Die Formel gilt nur, wenn die vorwärtsgerichtete operative Rendite größer ist als die Wachstumsrate.
+- Die gehebelte Entsprechung gewichtet die vorwärtsgerichtete Eigenkapitalrendite und die Wachstumsrate mit dem Verhältnis von Buchwert zu Kurs.
 
 ## Funktionsweise
 
@@ -85,6 +194,14 @@ aktualisiert: 2026-11-29
 - Nettoumlaufvermögen wird verwendet, weil Forderungen und Vorräte finanziert werden müssen, Verbindlichkeiten aber nicht. Dazu kommen die Anlagegüter, die das Geschäft braucht. Zusammen schätzen beide, wie viel Kapital die Firma einsetzt, um ihr Geschäft zu erzeugen.
 - Rang 1 ist die höchste Kapitalrendite. Der kombinierte Score ist die Summe dieses Rangs und des Earnings-Yield-Rangs.
 - Investitionseffizienz bedeutet, denselben operativen Gewinn nach Steuern mit kleinerem Kapitaleinsatz zu erwirtschaften; bei McDonald's fielen die Entwicklungskosten je US-Restaurant von 1,556 Millionen Dollar 1990 auf 1,095 Millionen Dollar 1994, ohne dass erwartete Umsätze und operative Margen sanken.
+- ROCE = RNOA + [FLEV × (RNOA − NBC)] und im zweiten Schritt ROCE = (PM × ATO) + [FLEV × (RNOA − NBC)]. Die RNOA steigt, je mehr von jedem Umsatzdollar im operativen Gewinn bleibt und je mehr Umsatz die Nettobetriebsaktiva erzeugen.
+- Günstiger operativer Verbindlichkeitshebel ist ein Anstieg der RNOA über die Rendite auf die Betriebsaktiva, hervorgerufen durch operative Verbindlichkeiten. OLLEV ist operative Verbindlichkeiten geteilt durch Nettobetriebsaktiva. Der OLSPREAD ist die Differenz zwischen der Rendite auf die Betriebsaktiva und dem impliziten Kurzfristzinssatz der operativen Verbindlichkeiten. RNOA = ROOA + (OLLEV × OLSPREAD).
+- Die Rendite auf die Betriebsaktiva ist ROOA = (operativer Gewinn + implizite Zinsen auf operative Verbindlichkeiten) / Betriebsaktiva.
+- Saubere Rentabilitätsmaße verlangen zweierlei: Der Gewinn ist auf Comprehensive-Income-Basis, Clean Surplus, zu rechnen, und operative und finanzielle Posten in Gewinnrechnung und Bilanz sind sauber zu trennen.
+- Die Rendite auf die Nettobetriebsaktiva ist Core-RNOA plus Unusual Items im Verhältnis zu den Nettobetriebsaktiva. Die Core-RNOA aus Umsatz ist Core-Gewinn aus Umsatz geteilt durch die Nettobetriebsaktiva, dazu kommt sonstiger Core-Gewinn auf die Nettobetriebsaktiva.
+- Die Änderung der Core-Umsatzmarge wird beim Asset Turnover des Vorjahres gemessen, die Änderung des Turnovers bei der aktuellen Core-Marge. Hinzu kommen die Änderung des sonstigen Core-Ergebnisses und die Änderung der Unusual Items, jeweils auf die Nettobetriebsaktiva.
+- Die RNOA hat vier Treiber: Kernumsatzmarge, Asset Turnover, kernsonstiges operatives Ergebnis und ungewöhnliche Posten. Zusammen mit dem Wachstum des Nettobetriebsvermögens ergeben sie fünf Treiber des residualen operativen Ergebnisses.
+- Das residuale operative Ergebnis ist Umsatz mal (Kernumsatzmarge minus geforderte operative Rendite geteilt durch den Asset Turnover) plus kernsonstiges operatives Ergebnis plus ungewöhnliche Posten. Ungewöhnliche Posten werden für die Zukunft gewöhnlich mit null erwartet.
 
 ## Voraussetzungen
 
@@ -109,6 +226,47 @@ aktualisiert: 2026-11-29
 
 - Beim Kauf von Rohm and Haas durch Dow Chemical im Juli 2008 lag der aus den Firmenzahlen kapitalisierte Synergiewert unter der 74-Prozent-Prämie, und die Aktie fiel sofort um 4 Prozent.
 - Bei General Electric führten hohe eingepreiste Erwartungen und schlechte Kapitalallokation über Immelts Amtszeit zu 8 Prozent Gesamtrendite gegen 214 Prozent beim S&P 500.
+- Nike 2010: RNOA 30,6 Prozent aus 9,54 Prozent Marge und ATO 3,21, bei 1.814 Millionen operativem Gewinn und 5.930 Millionen durchschnittlichen Nettobetriebsaktiva. 2009: RNOA 28,4 Prozent. General Mills 2010: RNOA 10,1 Prozent aus 7,95 Prozent Marge und ATO 1,27. 2009: 4,1 Prozent.
+- Nike, RNOA 2000 bis 2008 in Prozent: 13,3; 12,9; 14,4; 9,6; 23,3; 29,4; 29,5; 33,5; 35,0, danach 30,6 Prozent im Jahr 2010. Der Anstieg der Eigenkapitalrendite in diesen Jahren kommt aus diesem operativen Anstieg, nicht aus dem finanziellen Hebel.
+- Eine Firma mit RNOA von 134,3 Prozent im Jahr 2007 fällt auf 21,2 Prozent, sobald Finanzaktiva von 43,4 Prozent der Gesamtaktiva in das Maß eingehen und der operative Verbindlichkeitshebel von 2,86 weggelassen wird.
+- General Mills 2010: ausgewiesene RNOA 10,1 Prozent auf durchschnittlich 11.632 Millionen Dollar Nettobetriebsaktiva. Darin 12,3 Prozent Core-Rendite aus Umsatz, 3,2 Prozent aus sonstigem Core-Ergebnis und −5,4 Prozent aus Einmalposten. Die Core-RNOA betrug 15,5 Prozent und lag über der ausgewiesenen Rendite. Core-Umsatzmarge 9,7 Prozent mal ATO 1,27 erklärt die 12,3 Prozent.
+- Nike: Die RNOA stieg um 2,2 Punkte von 28,4 auf 30,6 Prozent, davon 1,6 aus der Core-Rentabilität, 1,1 aus der Marge und 0,5 aus dem Turnover, und 0,6 aus Unusual Items. General Mills: Anstieg um 6,0 Punkte von 4,1 auf 10,1 Prozent, davon 2,73 aus dem Core-Umsatz, 0,33 aus sonstigem Core-Ergebnis und 2,9 aus Einmalposten.
+- Nike 2010: operativer Gewinn nach Steuern 1.814 Millionen Dollar, Netto-Betriebsvermögen zu Jahresbeginn 6.346 Millionen, geforderte Rendite 9,1 Prozent. Residual Operating Income gleich 1.814 minus 0,091 mal 6.346, also 1.236,5 Millionen Dollar.
+- Im Nike-Beispiel fällt die prognostizierte Rendite auf die Netto-Betriebsvermögen von 35,4 Prozent auf 32,5, dann 32,1 und 31,5 Prozent bis 2014.
+- Reebok 1997: prognostizierte Rendite auf die Netto-Betriebsvermögen 16,5 Prozent und Spread 12,5 Prozent mit und ohne Rückkauf. Die Eigenkapitalrendite steigt von 17,0 auf 37,5 Prozent. Der operative Gewinn bleibt 187 Millionen Dollar.
+- Das Buch-Leverage auf Durchschnittsbasis, nicht zum Jahresende, beträgt bei Reebok 1,73 mit Rückkauf und 0,12 ohne. Die Änderung von Residualeinkommen und Eigenkapitalrendite 1996 war weitgehend von dieser Leverage-Änderung getrieben.
+- Im Tauschbeispiel steigt die Eigenkapitalrendite von 12 auf 16,7 Prozent, der Wert je Aktie bleibt 2,00 Dollar.
+- Ohne Leverage sind operative Rendite und Eigenkapitalrendite im Wachstumstableau beide 10 Prozent. Mit Leverage bleibt die operative Rendite 10 Prozent, die Eigenkapitalrendite liegt bei 15,0, dann 14,6, 14,2 und 13,9 Prozent. Der Wert je Aktie bleibt 10 Dollar.
+- PPE: Kernrendite 9,8 geteilt durch den Anfangsbestand 69,9 gleich 14,02 Prozent, über den geforderten 10 Prozent. Aktuelles Kern-Residual-Operating-Income 2,81. Auf den Endbestand gerechnet ist der Forward-Betriebsgewinn 74,4 mal 14,02 Prozent, also 10,43.
+- Nike 2010: Kernrendite 30,1 Prozent. Forward-Residual-Operating-Income (0,301 minus 0,091) mal 5.514 Millionen gleich 1.158 Millionen Dollar.
+- Dell, Geschäftsjahr 2008: operativer Gewinn nach Steuern 2.618 Millionen Dollar, operative Aktiva zu Jahresbeginn 13.230 Millionen, operative Verbindlichkeiten 20.439 Millionen. Die Verbindlichkeiten übersteigen die Aktiva. Die Übung rechnet mit 12 Prozent Kapitalkosten des Geschäfts.
+- Nike 2010: Core-RNOA 30,1 Prozent, operative Kapitalkosten 9,1 Prozent, Nettobetriebsvermögen 5.514 Millionen Dollar. Das residuale operative Ergebnis 2011 ist (0,301 minus 0,091) mal 5.514, also 1.158 Millionen Dollar.
+- Coca-Cola, Core-RNOA 2002 bis 2007: 29,8, 28,1, 29,6, 29,1, 26,9 und 26,9 Prozent, bei Kernmargen von 22,1 bis 20,7 Prozent. Die Bewertung 2007 benutzt 26,9 Prozent und eine geforderte Rendite von 9 Prozent.
+- IBM 2004: Core-RNOA 18,8 Prozent, Umsatzwachstum 8,8 Prozent, Nettobetriebsvermögen 42.104 Millionen Dollar, geforderte operative Rendite 12,3 Prozent. Die Aktie notierte bei 95 Dollar.
+- Nike, Core-RNOA 2003 bis 2008: 17,3, 21,7, 27,4, 28,3, 29,4 und 33,4 Prozent. Das residuale operative Ergebnis stieg von 0,38 auf 1,37 Milliarden Dollar.
+- Coca-Cola, Core-RNOA 2002 bis 2007: 29,8, 28,1, 29,6, 29,1, 26,9 und 26,9 Prozent, bei residualem operativem Ergebnis zwischen 3,0 und 4,1 Milliarden Dollar.
+- Die Nike-Prognose der RNOA auf das Anfangsvermögen lautet 25,82, 26,34, 21,58 und danach 19,00 Prozent, bei 8,6 Prozent geforderter Rendite.
+- PPE verdient 14,02 Prozent und danach konstant 13,83 Prozent auf das Nettobetriebsvermögen, bei 10 Prozent geforderter Rendite. Das residuale operative Ergebnis wächst mit 5 Prozent, derselben Rate wie der Umsatz.
+- Im Projekt ohne Wertzuwachs liegt die RNOA bei neutraler Bilanzierung bei 10 Prozent und der residuale operative Gewinn bei null; nach einer Abschreibung auf 360 Dollar Buchwert betragen die RNOA 16,7 Prozent und 22,2 Prozent und der residuale operative Gewinn 24 und 22 Dollar.
+- Bei dauerhaft konstanter Investition ohne Wertzuwachs liegt die RNOA unter konservativer Bilanzierung bei 11,1 Prozent statt bei 10 Prozent.
+- Pharmakonzerne mit großen Forschungsprogrammen berichten oft eine RNOA über 30 Prozent, weil die späteren Erträge auf niedrige Buchwerte treffen.
+- Coca-Cola trägt Markenwerte nicht in der Bilanz und weist eine RNOA in der Größenordnung von 28 Prozent aus.
+- Bei 5 Prozent Wachstum und 10 Prozent Sofortaufwand liegt die RNOA nach dem Aufbau bei 10,6 Prozent gegen 10 Prozent bei neutraler Bilanzierung und gegen 11,1 Prozent im konservativen Fall ohne Wachstum.
+- Nach dem Einfrieren der Investition steigt die RNOA von 10,6 Prozent über 10,9 Prozent auf 11,1 Prozent, denselben Satz wie bei von Anfang an konstanter Investition.
+- Nike 1997: RNOA 25,7 Prozent gegen Reebok 16,0 Prozent, 1996 waren es 22,6 gegen 14,1 Prozent; die FIFO-umgerechnete RNOA von Nike 1997 beträgt 25,6 Prozent.
+- Glaxo Wellcome wies operative Renditen von 50,6, 54,2, 51,5, 55,5, 75,5 und 96,4 Prozent in den Jahren 1991 bis 1996 aus; bei Aktivierung der Forschung und Abschreibung mit 25 Prozent vom Restbuchwert sinken sie auf 39,8, 41,2, 39,4, 39,4, 50,5 und 55,0 Prozent.
+- In der Pharmakosimulation, unverschuldet, sodass ROCE gleich RNOA ist, erreicht die sofortige Aufwandserfassung im stationären Jahr 26 eine ROCE von 54,8 Prozent, Successful Efforts 39,6 Prozent und die Vollkostenmethode 27,8 Prozent; im Jahr 14, dem ersten Umsatzjahr, lauten die Sätze minus 92,3, minus 15,2 und minus 3,4 Prozent.
+- Ohne Wachstum hebt eine Verschiebung von 10 die RNOA von 12 Prozent auf 22 Prozent und lässt sie im Folgejahr auf 1,82 Prozent fallen, bei einem operativen Ergebnis von 2 auf Net Operating Assets von 110.
+- Bei 5 Prozent Wachstum steigt die RNOA durch dieselbe Verschiebung auf 21,52 Prozent und fällt im Folgejahr auf 2,69 Prozent, bei einem operativen Ergebnis von 3,23.
+- Coca-Colas Rendite auf das Gesamtkapital, der RNOA vergleichbar, stieg von 29,4 Prozent 1992 über 31,2, 32,7, 34,9 und 36,7 auf 39,4 Prozent 1997 und fiel auf 30,2 Prozent 1998 und 18,2 Prozent 1999.
+- Der Economic Profit von Coca-Cola stieg von 1.300 Millionen Dollar 1992 auf 3.325 Millionen 1997 und fiel auf 2.480 Millionen 1998 und 1.128 Millionen 1999, bei einem Gesamtkapital von zuletzt 15.740 Millionen Dollar.
+- Gateway erzielte 2000 einen operativen Nachsteuergewinn von 231 Millionen Dollar auf Net Operating Assets von 681 Millionen zu Beginn des Jahres, nach 403 Millionen Gewinn 1999. 2001 folgte ein operativer Verlust von 983 Millionen nach einer Abschreibung von 876 Millionen Net Operating Assets.
+- Im Übungsfall weist die Firma 2.234 Millionen Dollar operativen Nachsteuergewinn aus, das sind 9 Prozent auf die Net Operating Assets zu Periodenbeginn, unter einem angekündigten Ziel von 12 Prozent. Ein accrual-basiertes Heben des Gewinns auf das Ziel erhöht zugleich die Net Operating Assets.
+- Bei erwarteten Umsätzen von 100 Millionen Dollar erzeugen beide Beispielfirmen 4 Millionen Dollar Residual Operating Income. Zum risikofreien Satz von 6 Prozent ist der Wert 66,7 plus 4,0 geteilt durch 0,06, also 133 Millionen Dollar.
+- Bei Nike ist die vorwärtsgerichtete operative Rendite 30,1 Prozent und das Enterprise-Book-to-Price 0,175. Mit 4,6 Prozent Wachstum folgt eine erwartete Rendite von 9,1 Prozent.
+- Nike 2004: Nettobetriebsvermögen 4.551 Millionen Dollar, Stamm-Eigenkapital 4.840 Millionen Dollar, risikofreier Satz 4,5 Prozent, geforderte Rendite der Operationen 8,6 Prozent, Nachsteuer-Kernmarge 7,84 Prozent, Asset Turnover 2,759.
+- Cisco, November 2009: prognostizierte Rendite auf das Nettobetriebsvermögen 57,1 Prozent bei 13,9 Milliarden Dollar Nettobetriebsvermögen.
+- In der Übungsaufgabe haben beide Firmen 1.000 Millionen Dollar Nettobetriebsvermögen im selben Geschäft. Firma A hat 25 Millionen, Firma B 600 Millionen Nettofinanzverbindlichkeiten, beide einen gesetzlichen Steuersatz von 36 Prozent. Bei gleichem Umsatz von 2.140 Millionen beträgt der Gewinn nach Steuern 164 gegen 134 Millionen Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

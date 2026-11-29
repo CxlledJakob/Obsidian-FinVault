@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Kovarianz
@@ -140,6 +140,7 @@ aktualisiert: 2026-11-05
 - Die Inverse ist (1/ω) S plus die Matrix, die nur an der (1,1)-Stelle Eins ist; R = Summe btb′t ist die 2×2-Kreuzproduktmatrix der Innovationen.
 - Die bedingte Posterior von q21,t ist normal; ihre Präzision ist a1t² / g22,t + (1 + γ1²) / σ²u, und der Mittelwert mischt µt mit a2t/a1t.
 - Der erste Faktor dieser Posterior ist normal mit Mittel a2t/a1t und Varianz g22,t / a1t², der zweite normal mit Mittel µt und Varianz σ² = σ²u / (1 + γ1²).
+- Im CAPM ist das Beta einer Anlage die Kovarianz ihrer Rendite mit der Marktrendite, geteilt durch die Varianz der Marktrendite. Die Kovarianz misst die Sensitivität, die Division durch die Marktvarianz normiert sie so, dass der Markt als Ganzes ein Beta von 1,0 hat.
 
 ## Funktionsweise
 

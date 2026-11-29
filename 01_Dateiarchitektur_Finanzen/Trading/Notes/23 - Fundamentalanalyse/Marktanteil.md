@@ -55,6 +55,8 @@ aktualisiert: 2026-11-29
 - Für ein gegebenes Produkt entspricht der Tipping Point der kritischen Masse, einem Marktanteil, der den Erfolg sichert.
 - Ein Markt kippt wahrscheinlich, wenn die Nachfrage nach Vielfalt gering und die Skaleneffekte hoch sind. Geringe Nachfrage nach Vielfalt heißt, dass der Markt einen formellen oder einen faktischen Standard akzeptiert.
 - In anderen Wissensbranchen, etwa bei Medikamenten, ergibt Standardisierung wenig Sinn, weil die Nachfrager vielfältige Lösungen für ihre Bedürfnisse brauchen.
+- In der Online-Brokerage heißt der Marktanteil Share of Voice; Kunden bleiben in der Regel bei ihrem Broker, sodass die Gewinnung und der Markenaufbau als Treiber des späteren Erfolgs gelten.
+- Anfang 2000 gab es etwa 140 Online-Broker, der Wettbewerb war scharf, und die Branche brauchte nach dieser Einschätzung Konsolidierung, um die Kapazitätsfülle abzubauen.
 
 ## Funktionsweise
 
@@ -77,6 +79,15 @@ aktualisiert: 2026-11-29
 - Große Händler wie Walmart, Costco und Amazon nutzen ihre Größe, um bei den Swipe Fees der Banken niedrigere Sätze auszuhandeln als kleinere Händler.
 - Bei globalen Smartphones nach Stückzahlen änderten sich die Anteile von 2014 auf 2019 so: Samsung von 24 auf 20 Prozent, Apple von 15 auf 13, Lenovo von 7 auf 3, Huawei von 6 auf 16, Xiaomi von 5 auf 8, LG von 5 auf 2, die übrigen von 38 auf 38. Die absoluten Änderungen betragen 4, 2, 4, 10, 3, 3 und 0 Prozentpunkte. Die durchschnittliche absolute Änderung ist 4. Quelle ist Counterpoint Research.
 - Anfang 2014 senkte Didi Dache die Tarife und führte Subventionen ein, um Marktanteil zu gewinnen. Kuadi Dache zog sofort nach. In weniger als sechs Monaten gaben die Firmen 325 Millionen Dollar aus. Im Juni 2014 ließen sie nach, die relativen Marktanteile lagen ähnlich wie zuvor. 2015 fusionierten sie.
+- Charles Schwab führte mit 25 Prozent Share of Voice im Internet; E*Trade steigerte den Anteil Anfang 1999 mit einer Kampagne in der Hauptsendezeit und im Super Bowl auf 14 Prozent.
+- Merrill Lynch trat Ende 1999 mit einer Gebühr von 29,95 Dollar je Trade ein, nachdem es das Online-Geschäft zunächst gemieden hatte; Morgan Stanley Dean Witter bot Online-Handel über Discover an.
+- E*Trade erhöhte die Zahl der Handelskonten im Geschäftsjahr 1999 um 1 Million auf 1,55 Millionen.
+- Die Börsenwerte der größeren Online-Firmen der Tabelle setzten jedes Kundenkonto mit etwa 3.000 Dollar an; die Frage des Falls ist, ob Zukäufe die Position gegen Charles Schwab festigen.
+- Toys “R” Us, mit fast 12 Milliarden Dollar Umsatz 1999 der weltgrößte Spielwarenhändler, verlor Marktanteil von 20,2 Prozent 1993 auf 16,8 Prozent 1999 und wurde besonders im E-Commerce herausgefordert. Der Kurs fiel von 36 Dollar 1998 auf 11 Dollar Anfang 2000.
+- Das Management hatte strategische Initiativen begonnen, um die frühere Führungsposition zurückzugewinnen.
+- Fruit of the Loom hatte 1999 einen geschätzten Anteil von 32 Prozent am US-Markt für Herren- und Jungenunterwäsche, an zweiter Stelle hinter Hanes von Sara Lee mit 37 Prozent.
+- Der Produktmarktanteil war leicht gesunken, lag aber noch bei 32 Prozent. Der Markt bewertete die Umsätze mit einem Kurs-Umsatz-Verhältnis von 0,11.
+- Viele Analysten hielten die Probleme für behebbar, weil die Infrastruktur des Kostensenkungsprogramms noch stand. Andere warnten vor der Insolvenz. Im Dezember 1999 folgte Chapter 11.
 
 ## Unterschiedliche Quellenpositionen
 

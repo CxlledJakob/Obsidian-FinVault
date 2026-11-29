@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Kurs-Buchwert-Verhältnis
@@ -18,6 +18,8 @@ aktualisiert: 2026-11-05
 
 ## Kurzdefinition
 
+- Ein Kurs-Buchwert-Verhältnis von 1,0 ist das normale Verhältnis: die Anlage verdient auf den Buchwert genau die geforderte Rendite für ihr Risiko, die auch normale Rendite heißt.
+- Das unlevered Kurs-Buchwert-Verhältnis ist der Wert der Net operating assets geteilt durch die Net operating assets.
 
 ## Kernaussagen
 
@@ -70,11 +72,152 @@ aktualisiert: 2026-11-05
 - Vuolteenaho (2006) zeigt Jensen-Alphas über Beta- und Buch-zu-Preis-Kategorien, 1927 bis 2004 in Prozent p.a.; die Beta-Arbitrage hält über die Buch-zu-Preis-Gruppen hinweg und ist damit kein bloßer Stellvertreter für Value.
 - Im Growth-Universum, niedriges Buch-zu-Preis, beträgt die durchschnittliche Differenz aus long niedrigem Beta und short hohem Beta 5 Prozent.
 - Im Value-Universum, hohes Buch-zu-Preis, erzeugt long niedriges Beta und short hohes Beta im Schnitt 8,3 Prozent p.a.
+- Die erste Auflage von 1999 stellte die damals hohen Kurs-Buchwert-Verhältnisse zusammen mit den hohen Kurs-Gewinn-Verhältnissen durch Fundamentalanalyse infrage. Die Episode bleibt eine historische Lektion in Überbewertung und wird ab Kapitel 1 weitergeführt.
+- In den 1990ern lagen die Kurse erheblich über dem Wert, den neben Gewinnen und Umsätzen auch die Buchwerte anzeigten, und brachen zusammen, als die Blase platzte.
+- Nach dem Platzen dieser Blase, der Kreditkrise und dem Kurseinbruch liegen die Preismultiplikatoren unter den historischen Benchmarks. Dieselbe Analyse dient dazu, Unterbewertung wie Überbewertung infrage zu stellen.
+- Die Leitfragen sind, was das Kurs-Buchwert-Verhältnis einer Firma sagt, was das Market-to-Book bestimmt und wie man berechnet, welches Kurs-Buchwert-Verhältnis es sein sollte.
+- Kapitel 5 behandelt das Konzept hinter dem Kurs-Buchwert-Verhältnis, das normale Kurs-Buchwert-Verhältnis und ein Modell, das den Wert am Buchwert verankert.
+- Mitte der 1970er, in allgemeinem Pessimismus und bei Ölpreisschocks, fiel das Kurs-Buchwert-Verhältnis des S&P 500 unter 1, das Kurs-Gewinn-Verhältnis unter 7. Das war der Zeitpunkt, zu fragen, ob Aktien billig sind. Wer damals kaufte, fuhr sehr gut.
+- Penman entwickelt das Konzept hinter dem Kurs-Buchwert-Verhältnis, ein normales Kurs-Buchwert-Verhältnis und ein Modell, das den Wert am Buchwert verankert. Der Buchwert erfasst den Wert, die Residualgewinne erfassen den zum Buchwert hinzugefügten Wert.
+- Wachstum, nachhaltige Gewinne und die Beurteilung von Kurs-Buchwert- und Kurs-Gewinn-Verhältnissen werden zusammengeführt. Dabei wird gezeigt, wie Kurs-Buchwert-Verhältnisse und Trailing-Kurs-Gewinn-Verhältnisse ineinandergreifen, und das Kurs-Buchwert-Verhältnis wird zum Wachstum in Beziehung gesetzt.
+- Enterprise-Kurs-Buchwert-Verhältnisse werden von den Kurs-Buchwert-Verhältnissen des Eigenkapitals getrennt behandelt. Bilanzierungsmethoden werden zu Kurs-Buchwert-Verhältnissen, Kurs-Gewinn-Verhältnissen und der Bewertung von Going Concerns in Beziehung gesetzt.
+- Nach der Finanzkrise waren die Kurse gedrückt. Der S&P 500 fiel von 1500 Mitte 2007 auf unter 700 im März 2009. Selektives Kaufen Anfang 2009 zahlte sich aus. Die Frage des Fundamentalanlegers lautete, ob die Aktien billig sind.
+- Ist der Buchwert der Anker, lautet die Bewertung Wert gleich Buchwert plus zusätzlicher Wert. Der Buchwert ist der Ausgangspunkt und ein unvollständiges Wertmaß. Der zusätzliche Wert ergibt das innere Kurs-Buchwert-Verhältnis, das Vielfache des Buchwerts, das das Eigenkapital wert ist. Die Bewertung läuft dann auf die Berechnung des Werts hinaus, der nicht im Buchwert steht.
+- Die Vergleichsmethode nutzt unter anderem das Verhältnis von Kurs zu Buchwert, das bei ähnlichen Firmen beobachtet wird. Das Multiple-Screening kann Käufe und Verkäufe nach dem Kurs-Buchwert-Verhältnis trennen, neben Kurs-Gewinn- und Kurs-Umsatz-Verhältnissen.
+- Multiple-Screening auf ein oder zwei Multiples ignoriert Information und kann in Schwierigkeiten bringen. Selten kommt der Analyst um eine Prognose herum, und die Prognose braucht mehr Information als ein einzelnes Multiple.
+- Eine Analystin setzt Wert gleich Buchwert plus zusätzlicher Wert. Der Buchwert des Eigenkapitals beträgt 850 Millionen Dollar bei 25 Millionen Aktien, die zu 45 Dollar notieren, und sie berechnet 675 Millionen Dollar zusätzlichen Wert. Kauf oder Verkauf folgt aus dem Vergleich dieses Werts mit dem Marktpreis.
+- Der Buchwert des Eigenkapitals ist die Bottom-Line-Zahl der Bilanz. Zusammen mit dem Gewinn, der Bottom Line der Gewinnrechnung, trägt er die beiden letzten Methoden, die den Wert an einer Abschlusszahl verankern und den zusätzlichen Wert getrennt berechnen.
+- Das Kurs-Buchwert-Verhältnis ist der Marktpreis geteilt durch den Buchwert, auch Markt-zu-Buchwert-Verhältnis genannt. Das innere Verhältnis ist der innere Wert geteilt durch den Buchwert. Anleger sprechen davon, eine Firma zum Soundsovielen des Buchwerts zu kaufen.
+- Für alle an US-Börsen gehandelten Firmen mit Marktkapitalisierung über 200 Millionen Dollar lag der Median des Kurs-Buchwert-Verhältnisses 1963 bis 2010 in den 1990er Jahren über 2,0, in den 1960er Jahren um 2,0 und in den 1970er Jahren ausnehmend niedrig, in manchen Jahren unter 1,0. Der Median liegt typischerweise über 1,0. Quelle ist Compustat.
+- Das Verhältnis des S&P 500 stieg von 1,8 im Jahr 1990 auf über 5,0 im Jahr 2000 und fiel bis 2010 auf 2,0. In den 1970er Jahren lag es unter 1,0. Der Durchschnitt über die 30 Jahre bis 2010 betrug 2,5. Der Median aller Firmen lag in den 1990ern deutlich unter dem der Dow-Jones- und der S&P-500-Aktien.
+- Die niedrigen Verhältnisse der 1970er Jahre gingen einem langen Bullenmarkt voraus. Ob die Schwankung aus Fehlbewertung oder aus der Art kommt, wie Buchwerte gerechnet werden, ist die Frage, die der Analyst mit dem inneren Verhältnis beantwortet.
+- Bei steigenden Vorratspreisen ist das Verhältnis von LIFO-Firmen sonst gleich höher als das von FIFO-Firmen, weil der Vorratsbuchwert unter LIFO niedriger ist. IFRS erlaubt LIFO nicht.
+- Zum Fair Value bewertete Posten tragen nicht zur Prämie bei. Fortgeführte historische Kosten und nicht bilanzierte Werte tun es. Eine Unterzeichnung von Eventualverbindlichkeiten senkt die Prämie. Verzerrt geschätzte Rückstellungen erhöhen sie.
+- Nike handelte in den 1990er Jahren bei einem Kurs-Gewinn-Verhältnis von 35 und einem Kurs-Buchwert-Verhältnis von 5,1. Zum Bericht 2010 lagen die Verhältnisse bei 18,8 und 3,67. Der Kurs fiel vom Hoch um 55 Prozent, als die Blase Anfang 2000 platzte, von 14,15 Dollar Anfang 2000 auf 74 Dollar zum Bericht 2010, verlor in der Finanzkrise 2008 36 Prozent und erholte sich schnell.
+- Im Geschäftsbericht 2010 betrug der Buchwert je Nike-Aktie 20,15 Dollar, 2009 17,90 Dollar und 2008 15,93 Dollar, bei 484 Millionen ausstehenden Aktien 2010.
+- Konservative Bilanzierung ist ein Grund, warum das Verhältnis typischerweise über 1 liegt. Unsichere Aktiva werden nicht angesetzt, abgeschrieben wird, aufgewertet wird nicht.
+- IFRS erlaubt in bestimmten Fällen eine Neubewertung von Aktiva. Nach US-GAAP werden Sachanlagen nie nach oben auf den Marktwert neu bewertet.
+- Wie die Kurs-Gewinn-Verhältnisse waren die Kurs-Buchwert-Verhältnisse in den 1970er Jahren niedrig und in den 1960er und 1990er Jahren hoch.
+- Ausstehende Aktien sind nicht die ausgegebenen Aktien. Kimberly-Clark hatte Ende 2010 478,6 Millionen ausgegebene Aktien und 71,7 Millionen eigene Aktien im Bestand. Der Kurs Ende März 2011, kurz nach dem Bericht, betrug 65,24 Dollar.
+- Der Median des Kurs-Buchwert-Verhältnisses US-gelisteter Firmen 1963 bis 2003 lag bei 1,7. Das 5. Perzentil lag bei 0,5, das 25. bei 1,0, das 75. bei 2,9 und das 95. bei 7,9. Quelle Compustat.
+- Der Median des Enterprise-Verhältnisses, Marktwert des Eigenkapitals plus Nettoschulden geteilt durch Buchwert des Eigenkapitals plus Nettoschulden, lag bei 1,5. Die Perzentile 5, 25, 75 und 95 lagen bei 0,6, 1,0, 2,7 und 12,7.
+- Screening nur auf das Verhältnis, 1963 bis 2006, fünf Portfolios: durchschnittliches Verhältnis 0,61 und 24,3 Prozent Jahresrendite, 1,08 und 18,4 Prozent, 1,47 und 15,4 Prozent, 2,17 und 12,6 Prozent, 4,55 und 9,3 Prozent. Penman und Reggiani, Review of Accounting Studies, 2013.
+- Bei gegebenem Kurs-Gewinn-Verhältnis bringt die zusätzliche Reihung nach dem Kurs-Buchwert weitere Rendite. Das Feld beider niedriger Multiples lag bei 30,0 Prozent im Jahr, das Feld beider hoher Multiples bei 4,3 Prozent. Die Gewinne sind vor außerordentlichen und Sonderposten, die Renditen stammen aus CRSP.
+- Ein Kauf nach dem Buchwert ist als Kauf der Nettoaktiva deutbar. Ein Kauf nach dem Umsatz braucht dagegen eine Vorstellung davon, welcher Gewinn aus dem Umsatz wird.
+- Die Anwendung des durchschnittlichen Vergleichsverhältnisses auf Dell im April 2011, 2,8 mal Buchwert 7.766 Millionen Dollar, ergab 21.745 Millionen oder 11,34 Dollar je Aktie, die niedrigste der drei Multiple-Bewertungen. Hewlett-Packard hatte 2,2, Lenovo 3,3. Dell notierte bei 14,62 Dollar.
+- Die nachträglich gemessenen Mehrrenditen niedriger Verhältnisse müssen sich nicht wiederholen und können Risiko entlohnen. Die Strategie hat sich zeitweise umgekehrt. In den 1970er Jahren lagen die Multiples niedriger, in den 1990er Jahren deutlich über den historischen Verhältnissen.
+- Firmen handeln typischerweise zu einem Preis, der vom Buchwert abweicht. Das Kapitel zeigt, wie die Prämie über dem Buchwert und damit das innere Kurs-Buchwert-Verhältnis zu schätzen sind. Der Analyst fragt, zu welcher Prämie über dem Buchwert eine Aktie stehen sollte.
+- Der Buchwert ist mehr oder weniger wert, je nachdem, welche künftigen Gewinne das Nettovermögen voraussichtlich erzeugt. Das innere Kurs-Buchwert-Verhältnis wird von der erwarteten Rendite auf den Buchwert bestimmt. Der Preis im Zähler beruht auf den erwarteten künftigen Gewinnen. Je höher diese Gewinne relativ zum Buchwert, desto höher das Verhältnis.
+- Man kann für Gewinne zu viel zahlen. Das Verhältnis bepreist die erwartete Rendite auf den Buchwert und nicht eine Rendite, die nur die geforderte Rendite einspielt. Es soll nur steigen, wenn die Gewinne aus der Investition eine Rendite über der geforderten Rendite auf den Buchwert bringen. Mit dem Modell lässt sich prüfen, ob der Markt für Gewinne zu viel oder zu wenig zahlt.
+- Ein Verhältnis von 1,0 ist der Referenzfall, in dem die Bilanz die volle Bewertung liefert, die prognostizierte Rendite auf den Buchwert der geforderten Rendite gleicht und der Residualgewinn null ist. Die geforderte Rendite heißt auch normale Rendite für das Risiko, das Verhältnis von 1,0 auch normales Kurs-Buchwert-Verhältnis.
+- Das innere Verhältnis ist der innere Wert des Stammkapitals geteilt durch den aktuellen Buchwert. Die innere Prämie, Wert minus Buchwert, ist der Barwert der prognostizierten Residualgewinne. Positiver Residualgewinn heißt Prämie über dem Buchwert.
+- Der Residualgewinn ist das Gesamtergebnis minus die geforderte Eigenkapitalrendite mal den Buchwert zu Beginn. Nur der Überschuss über diese Rendite hebt das innere Verhältnis über 1. Gewinnwachstum aus Wiederanlage zur geforderten Rendite lässt das Verhältnis bei 1, wie beide Szenarien des Sparkontos zeigen.
+- Verankerungsprinzip: Wird eine Rendite auf den Buchwert gleich der geforderten Rendite prognostiziert, ist der Vermögenswert seinen Buchwert wert und das Verhältnis 1. Wird eine höhere Rendite prognostiziert, ist er mehr wert als der Buchwert.
+- Nike 2010 hatte bei 9 Prozent geforderter Rendite einen Residualgewinn von 971,6 Millionen Dollar auf 8.693 Millionen Buchwert und 1.754 Millionen Gesamtergebnis. Dieser Überschuss ist der Stoff der Prämie über dem Buchwert.
+- Anfang 2008 handelte Coca-Cola zu einem Kurs-Buchwert-Verhältnis von 6,6, bei 62 Dollar je Aktie, neben einem Kurs-Gewinn-Verhältnis von 23,9 und einem Kurs-Umsatz-Verhältnis von 5,0.
+- Das Kapitel nennt als Lernziel, wie der Residualgewinn die Prämie über dem Buchwert und das Kurs-Buchwert-Verhältnis liefert, wie Residualgewinne von der Eigenkapitalrendite und vom Wachstum des Buchwerts getrieben werden, und worin sich die Bewertungsfälle 1, 2 und 3 unterscheiden.
+- Die Formalität des Modells ist nötig, weil man bei der Beurteilung von Kurs-Buchwert-Verhältnissen für Gewinne zu viel zahlen kann. Das Modell schützt davor, für Gewinne zu zahlen, die Investition ohne Überschussrendite hinzufügt, und davor, für Gewinne zu zahlen, die die Bilanzmethode erzeugt.
+- Das innere Kurs-Buchwert-Verhältnis ist der innere Wert des Stammkapitals geteilt durch den Buchwert. Die Prämie darüber ist der Barwert der prognostizierten Residualgewinne.
+- Liegt der erwartete ROCE über den Kapitalkosten, soll die Aktie mit Aufschlag zum Buchwert notieren, liegt er darunter, mit Abschlag. Je höher der Gewinn relativ zum Buchwert, desto höher der Aufschlag.
+- Die Höhe von Aufschlag oder Abschlag hängt an zwei Treibern: wie weit der ROCE über den Kapitalkosten liegt und wie stark der Buchwert wächst, der zu diesem ROCE verdient.
+- Tabelle 5.1 gruppiert NYSE- und AMEX-Firmen 1965 bis 1995 in 20 Gruppen zu je 5 Prozent nach dem Kurs-Buchwert-Verhältnis. Der Median der obersten Gruppe ist 6,68, der der untersten 0,42. Hohe Verhältnisse im Jahr 0 gehen mit hohen Residualgewinnen in den folgenden fünf Jahren einher, niedrige mit niedrigen.
+- Die Stufen 14 und 15 haben im Jahr 0 Verhältnisse von 1,05 und 0,97, nahe einem Aufschlag von null, und Residualgewinne nahe null. Verhältnisse über 1,0 liefern positive Residualgewinne, solche darunter negative.
+- Die Residualgewinne der Tabelle sind am Buchwert des Jahres 0 standardisiert. Für alle Firmen wird dieselbe geforderte Rendite von 10 Prozent verwendet; eine CAPM-Anpassung nach Beta ergibt ein ähnliches Muster.
+- In der obersten Gruppe liegen die standardisierten Residualgewinne im Jahr 0 bei 0,181 und in den fünf Folgejahren bei 0,230, 0,223, 0,221, 0,226 und 0,236. In der untersten Gruppe beginnen sie bei minus 0,090 und bleiben negativ, im fünften Jahr minus 0,039.
+- Für die S&P-500-Firmen 2010 ist der ROCE im Mittel positiv mit dem Kurs-Buchwert-Verhältnis verbunden, typisch für die meisten Jahre. Viele Firmen liegen nicht auf der Regressionsgeraden.
+- Über die 30 Jahre bis 2010 betrug der durchschnittliche ROCE des S&P 500, marktwertgewichtet, 18 Prozent und das durchschnittliche Kurs-Buchwert-Verhältnis 2,5.
+- Im einfachen Modell mit 100 Millionen Dollar Buchwert, 10 Prozent Kapitalkosten und 3 Prozent Wachstum ist das innere Verhältnis 133,71 geteilt durch 100, also 1,34.
+- Fehlen Vermögenswerte in der Bilanz, ist ein höheres Verhältnis zu erwarten. Nike handelt bei 3,7, obwohl Marke und Forschung nicht aktiviert sind, weil dann höhere Residualgewinne erwartet werden.
+- Bei der Demutualisierung von John Hancock und MetLife erwarteten Analysten eine Bewertung zum Buchwert: die Firmen verdienten 9 bis 12 Prozent auf das Eigenkapital, und eine Besserung wurde nicht erwartet. Liegt die geforderte Rendite ebenfalls bei 9 bis 12 Prozent, ist der Residualgewinn null.
+- John Hancock ging am 27. Januar 2000 an die Börse, ROCE 12 Prozent, 331,7 Millionen Aktien, davon 229,7 Millionen an die Versicherungsnehmer. Der Kurs lag bei 17,25 Dollar, knapp über dem Buchwert von 15 Dollar.
+- Das Kurs-Buchwert-Verhältnis weicht von 1,0 ab, weil die Bilanz nicht den vollen Wert des Eigenkapitals misst. Der fehlende Wert wird in den künftigen Gewinnen der Vermögenswerte realisiert und lässt sich prognostizieren.
+- Das Verhältnis wird von den erwarteten Gewinnen bestimmt, die noch nicht im Buchwert stehen. Je höher diese künftigen Gewinne relativ zum Buchwert, desto höher das Verhältnis.
+- Das normale Kurs-Buchwert-Verhältnis gilt, wenn der Kurs gleich dem Buchwert ist, das Verhältnis also 1,0 beträgt.
+- Kurs-Buchwert-Verhältnis und Kurs-Gewinn-Verhältnis beruhen auf denselben Gewinnerwartungen. Bewertungen, die auf dem Gewinn verankern, müssen denselben Wert liefern wie Bewertungen, die auf dem Buchwert verankern.
+- Fehlen Vermögenswerte in der Bilanz, soll das Verhältnis höher sein. Nike handelt bei 3,7, obwohl Marke und andere immaterielle Werte nicht bilanziert sind, weil dann höhere Residualgewinne erwartet werden.
+- Der Horizontaufschlag ist die am Prognosehorizont erwartete Differenz zwischen Wert und Buchwert.
+- Das Kurs-Buchwert-Verhältnis steigt nur, wenn der Residualgewinn wächst. Das ist dasselbe wie Cum-Dividend-Gewinnwachstum über der geforderten Rendite, das das Kurs-Gewinn-Verhältnis hebt.
+- Anormales Gewinnwachstum ist immer die Veränderung des Residualgewinns. Kein anormales Gewinnwachstum zu erwarten heißt, einen konstanten Residualgewinn zu erwarten: in der Bilanz fehlt Wert, Wachstum schafft aber keinen zusätzlichen Wert.
+- Beide Bewertungen brauchen Prognosen von Gewinn und Dividende. Das Residualgewinnmodell rechnet daraus zusätzlich die Buchwerte und verankert auf dem Buchwert, das andere verankert auf dem kapitalisierten Gewinn und belastet den Cum-Dividend-Gewinn mit der geforderten Rendite auf den Vorjahresgewinn statt auf den Buchwert.
+- Das Residualgewinnmodell gibt den besseren Blick darauf, wie Investition und Rendite auf die Investition den Wert und damit das Kurs-Buchwert-Verhältnis treiben.
+- Die gewichtete erwartete Rendite ist ein mit dem Buch-Kurs-Verhältnis gewichteter Durchschnitt aus der vorwärtsgerichteten Eigenkapitalrendite und der Wachstumsrate der Residualgewinne. Das Buch-Kurs-Verhältnis ist der Kehrwert des Kurs-Buchwert-Verhältnisses.
+- Die Formel gilt nur, wenn die vorwärtsgerichtete Eigenkapitalrendite über der Wachstumsrate liegt, was typischerweise zutrifft.
+- Der Buchwert ist bekannt, er steht in der Bilanz. Mit einer nahen Gewinnprognose verankert er die Bewertung; offen bleibt die Wachstumsrate.
+- Statt nur nach dem Kurs-Buchwert-Verhältnis zu screenen, wird nach der impliziten Wachstumsrate oder der erwarteten Rendite gescreent.
+- Buchwert 100 Dollar, Forward-Gewinn 12,36 Dollar, Kapitalkosten 10 Prozent, Residualgewinn 2,36 Dollar, Wert bei 3 Prozent Wachstum 133,71 Dollar. Das Buch-Kurs-Verhältnis ist 100 geteilt durch 133,71, also 0,748. Dann ergeben 0,748 mal 12,36 Prozent plus 0,252 mal 3 Prozent eine erwartete Rendite von 10,0 Prozent.
+- Der S&P 500 stand im Mai 2011 bei 1357 auf einem Buchwert von 588, das Kurs-Buchwert-Verhältnis bei 2,3, der Forward-Gewinn bei 98,76, die Forward-Eigenkapitalrendite bei 16,8 Prozent. Die geforderte Rendite von 9 Prozent ist 3,3 Prozent Treasury plus 5,7 Prozent Marktrisikoprämie. Im Kurs stecken 3 Prozent Residualgewinnwachstum. Bei einem Buch-Kurs-Verhältnis von 0,435 und 4 Prozent Wachstum beträgt die erwartete Rendite 9,57 Prozent.
+- Abbildung 7.1 zeigt Kurs-Buchwert-Verhältnis und implizite Residualgewinn-Wachstumsrate des S&P 500 zu jedem Jahresende 1982 bis 2008, gerechnet mit 9 Prozent geforderter Rendite und dem Konsens der Forward-Gewinne. Die impliziten Raten laufen von −11,2 Prozent 1982 bis 8,0 Prozent 2001, im Schnitt 4,2 Prozent.
+- Die mit 4 Prozent Wachstum rückgerechneten erwarteten Renditen korrelieren mit der Indexrendite des Folgejahres mit 0,29. Im Schnitt 1982 bis 2008 betragen sie 8,8 Prozent. 1998 lagen sie bei 6,8 Prozent und 1999 bei 6,6 Prozent, wegen der hohen Preise.
+- Google notierte im Mai 2011 bei 535 Dollar, dem 3,7-Fachen des Buchwerts von 143,92 Dollar zum Ende des Geschäftsjahres 2010.
+- Bei einem Preis von 147,2 Dollar statt 133,71 Dollar, bei demselben Buchwert und derselben Einjahresprognose, beträgt die implizite Wachstumsrate der Residualgewinne 5 Prozent. Die erwartete Rendite bei 3 Prozent Wachstum fällt dann auf 9,36 Prozent.
+- Die Rückrechnung mit durchgängig 9 Prozent Vergleichsrendite lässt verändertes Risiko aus, etwa in Rezession oder Finanzkrise. Sie ist ein erster Schnitt mit begrenzter Information.
+- Um dem Buchwert Wert hinzuzufügen und das Kurs-Buchwert-Verhältnis zu bestimmen, sind künftige Residualgewinne zu prognostizieren.
+- Liegt das gehandelte Kurs-Buchwert-Verhältnis bei 0,8 und das der Bewertung ohne Wachstum bei 1,2, preist der Markt unter dem Wert, den Buchwert und nahe Gewinne ohne Wachstum tragen.
+- Anfang 2006 notierte der S&P 500 bei 1270 und dem 2,5-Fachen des Buchwerts. Auf den Gewinn 2005 betrug die gewichtete Eigenkapitalrendite 18 Prozent, die geforderte Eigenkapitalrendite im Beispiel 10 Prozent. Hält die Rendite von 18 Prozent, folgt daraus ein Wachstum der Nettoaktiva auf diesem Indexstand.
+- Am 1. Januar 2008 stand der S&P 500 bei 1468 mit einem Kurs-Buchwert-Verhältnis von 2,6 und einem erwarteten Gewinn von 72,56. 1999 lag das Verhältnis bei 5,4 und die nachlaufende Eigenkapitalrendite bei 23 Prozent.
+- Ende 2008 stand der S&P 500 bei 903, der Forward-Gewinn bei 73,0 und der Buchwert bei 451. Ende 1999 stand er bei 1.469, der Buchwert bei 294 und der Forward-Gewinn bei 50,1.
+- General Electric notierte Anfang 2005 bei 36 Dollar auf einen Buchwert von 10,47 Dollar je Aktie zum 31. Dezember 2004. Die Bausteine des Preises trennen Buchwert, Wert der kurzfristigen Gewinnerwartungen und Spekulation über langfristiges Wachstum. Der Konsens lautete 1,71 Dollar für 2005 und 1,96 Dollar für 2006.
+- Novartis notierte im Mai 2011 beim 2,1-Fachen des Buchwerts, mit einer prognostizierten Eigenkapitalrendite von 19 Prozent für 2011.
+- Eine Aktie zum 2,2-Fachen des Buchwerts, die im nächsten Jahr 15 Prozent auf den Buchwert verdienen soll, liefert die erwartete Rendite für Residualgewinnwachstum von 3 Prozent, 4 Prozent und 6 Prozent sowie für den Fall ohne Wachstum.
+- Cisco notierte Anfang 2010 beim 3,6-Fachen des Buchwerts von 6,68 Dollar. Netflix notierte 2011 bei 157 Dollar auf einen Buchwert von 5,50 Dollar je Aktie zum Ende 2010.
+- Im Oktober 2008 notierten 142.562 Tausend ausstehende Aktien von Realnetworks zu 3,96 Dollar. Die jüngste Quartalsbilanz wies 454 Mio. Dollar Nettofinanzaktiva und 876 Mio. Dollar Eigenkapital der Stammaktionäre aus. Daraus sind das Kurs-Buchwert-Verhältnis des Eigenkapitals, der Buchwert der Net Operating Assets und der Preis zu bestimmen, zu dem der Markt das operative Geschäft bewertet.
+- Das Kurs-Buchwert-Bewertungsmodell verlangt die Prognose künftiger Residualgewinne. Residualgewinne hängen von der Rentabilität der Investition der Aktionäre, dem ROCE, und vom Wachstum dieser Investition ab. Prognostiziert werden deshalb Rentabilität und Wachstum.
+- Die Wachstumsprognose ist ein kritischer Teil der Kurs-Buchwert-Bewertung und vermutlich der unsicherste Teil der Bewertung überhaupt. Zuerst ist die im Kurs steckende Wachstumsprognose zu verstehen, dann mit der eigenen zu konfrontieren.
+- Bei der Beurteilung des Kurs-Buchwert-Verhältnisses ist das Wachstum der Residualgewinne maßgeblich, nicht das Wachstum der ausgewiesenen Gewinne. Firmen können Gewinne steigern, ohne Wert zu schaffen.
+- Eine Prämie über den Buchwert zahlt man für die Fähigkeit, Residualgewinne zu verdienen. Der Residualgewinn eines Jahres ist der Gewinn minus die geforderte Rendite auf das Eigenkapital der Vorperiode. Das Eigenkapital misst die Investition der Aktionäre, die Nettoaktiva der Firma.
+- Residualgewinnwachstum ist das relevante Wachstum bei der Beurteilung des Kurs-Buchwert-Verhältnisses. Kein Wachstum der Residualgewinne heißt eine Firma ohne Wachstum, auch wenn Umsatz und Gewinn weiter steigen.
+- Übergewinnwachstum ist gleich der Änderung der Residualgewinne. Die beiden Maße betrachten denselben Wertzuwachs. Die Analyse des bisherigen Wachstums bereitet die Prognose vor, mit der Kurs-Buchwert- und Kurs-Gewinn-Verhältnis zu beurteilen sind.
+- Für die meisten Firmen schafft zusätzliche Verschuldung zum Fair Value keinen Wert, kann das Kurs-Buchwert-Verhältnis über eine höhere Eigenkapitalrendite aber irreführend stützen. Die Wertschöpfung liegt im Geschäft.
+- Ein normales Kurs-Buchwert-Verhältnis ist 1,0 und verlangt erwartete künftige Residualgewinne von null. Das Kurs-Buchwert-Verhältnis wird von den künftig erwarteten Residualgewinnen bestimmt, das Kurs-Gewinn-Verhältnis von der Differenz zwischen heutigem und künftigem Residualgewinn.
+- US-Firmen 1963 bis 2001, jeweils am Median von Trailing-KGV und KBV gesplittet: hohes KBV und hohes KGV 23.146 Fälle, 34,0 Prozent; niedrig und niedrig 23.147 Fälle, 34,1 Prozent; hohes KBV und niedriges KGV 10.849 Fälle, 16,0 Prozent; niedriges KBV und hohes KGV 10.848 Fälle, 16,0 Prozent. Zwei Drittel liegen auf der Diagonalen.
+- Ein hohes KBV als Wachstum und ein niedriges als Value zu etikettieren trifft nicht notwendig zu. Ein hohes KBV kann mit fallenden Residualgewinnen einhergehen, ein niedriges mit wachsenden. Forschungsintensive Firmen können ein hohes KBV haben, weil Forschungsaktiva nicht bilanziert sind, und zugleich negatives Residualgewinnwachstum.
+- Beide Verhältnisse normal: aktueller und künftiger Residualgewinn null, Eigenkapitalrendite gleich den Kapitalkosten. Hohes KBV und normales KGV: aktueller und künftiger Residualgewinn gleich und positiv. Niedriges KBV und normales KGV: beide gleich und negativ. Normales KBV und hohes KGV: künftiger Residualgewinn null, aktueller negativ. Normales KBV und niedriges KGV: künftiger null, aktueller positiv.
+- Hohes KBV und hohes KGV: künftiger Residualgewinn positiv und höher als der aktuelle. Hohes KBV und niedriges KGV: künftiger Residualgewinn positiv, der aktuelle aber noch höher. Niedriges KBV und hohes KGV: künftiger Residualgewinn negativ, der aktuelle noch niedriger. Niedriges KBV und niedriges KGV: künftiger Residualgewinn negativ, der aktuelle aber höher als das langfristige Niveau.
+- Die eigene Zelle aus der Residualgewinnprognose ist mit der Zelle des Marktes zu vergleichen. Hohe aktuelle Eigenkapitalrendite und verlässliche Prognosen positiven künftigen Residualgewinns lassen ein KBV über 1 erwarten. Liegt der aktuelle Residualgewinn besonders hoch und soll sinken, ist ein unterdurchschnittliches KGV zu erwarten. Gibt der Markt trotzdem beide Verhältnisse hoch, kann Fehlbewertung vorliegen, sofern er nicht über den Prognosehorizont hinaus sieht.
+- Ende der 1990er legte der Markt viele Firmen in die Zelle hohes KBV und hohes KGV. Wer die Gewinne für außergewöhnlich hoch und nicht haltbar hielt, sah die Zelle hohes KBV und niedriges KGV. Die spätere Entwicklung gab dieser Sicht bei vielen Firmen recht.
+- Das Enterprise- oder ungehebelte Kurs-Buchwert-Verhältnis setzt den Wert der Netto-Betriebsvermögen zu ihrem Buchwert ins Verhältnis.
+- Finanzaktiva und -verbindlichkeiten zum Marktwert tragen nicht zur Prämie über dem Buchwert bei. Die Prämie kommt von den Netto-Betriebsvermögen, die nicht zum Marktwert stehen.
+- Das übliche Kurs-Buchwert-Verhältnis des Eigenkapitals ist das gehebelte Verhältnis und reagiert auf den Verschuldungsgrad, auch wenn Preis und Buchwert der Finanzposten übereinstimmen.
+- Unterschiede in den Kurs-Buchwert-Verhältnissen von Firmen können aus der Finanzierung stammen, obwohl die Finanzposten keine Bewertungsprämie haben.
+- Das ungehebelte Verhältnis wird mit dem Residual-Operating-Income-Modell berechnet. Gehebeltes und ungehebeltes Verhältnis lassen sich über den Verschuldungsgrad ineinander überführen.
+- Finanzieller Leverage verändert das Kurs-Buchwert-Verhältnis zusammen mit der Eigenkapitalrendite, dem Gewinnwachstum, den Eigenkapitalkosten und dem Kurs-Gewinn-Verhältnis.
+- Das Enterprise-Kurs-Buchwert-Verhältnis ist der Wert der Netto-Betriebsvermögen geteilt durch ihren Buchwert. Für ein gehandeltes Verhältnis werden die Netto-Finanzverbindlichkeiten zum Marktwert des Eigenkapitals addiert.
+- Das gehebelte Verhältnis ist das Enterprise-Verhältnis plus finanzielles Buch-Leverage mal (Enterprise-Verhältnis minus 1).
+- Ist das ungehebelte Verhältnis 1,0, ist das gehebelte bei jedem Leverage ebenfalls 1,0. Der Abstand wächst mit dem Leverage und mit dem Abstand des ungehebelten Verhältnisses von 1.
+- Das übliche Kurs-Buchwert-Verhältnis ist das gehebelte. Im Fokus stehen soll das Enterprise-Verhältnis, weil es die erwartete operative Rentabilität bepreist und nicht eine leveragebedingte Verschiebung.
+- Eine Änderung des gehebelten Verhältnisses durch einen fremdfinanzierten Rückkauf muss keine Änderung der erwarteten operativen Rentabilität und keine Änderung des Werts je Aktie sein.
+- Der Multiplikator der einfachen Wachstumsbewertung ist das Enterprise-Kurs-Buchwert-Verhältnis. Er vergleicht die operative Rendite abzüglich der Wachstumsrate mit der geforderten Rendite abzüglich der Wachstumsrate. In der Formel ist g gleich 1 plus Wachstumsrate.
+- Ist die operative Rendite gleich der geforderten Rendite, ist das Enterprise-Verhältnis normal, also 1. Die Formel gilt nur bei einer Rendite über der Wachstumsrate.
+- Die Verankerung einer gehebelten Bewertung ist der Buchwert des Eigenkapitals, die einer ungehebelten der Buchwert der Netto-Betriebsvermögen.
+- Je höher die operative Rendite relativ zur Wachstumsrate, desto mehr Wert kommt zum Buchwert hinzu, sofern die Rendite über den Kapitalkosten liegt. Bei gegebener Rendite über den Kapitalkosten fügt höheres Wachstum mehr hinzu.
+- Die einfachen Bewertungsmodelle liefern ein Enterprise-Kurs-Buchwert-Verhältnis, Gleichung 15.2b, getrennt vom gehebelten Kurs-Buchwert-Verhältnis des Eigenkapitals.
+- Das Forward-Enterprise-Kurs-Buchwert-Verhältnis setzt den Wert der Operationen ins Verhältnis zum Nettobetriebsvermögen.
+- Die Bewertung über das residuale operative Ergebnis ist die Kurs-Buchwert-Bewertung. Abnormales Wachstum des operativen Gewinns ist nur die Veränderung dieses Residuums und trägt die Kurs-Gewinn-Bewertung.
+- Neutrale Bilanzierung einer Firma ohne Wertzuwachs liefert ein inneres Kurs-Buchwert-Verhältnis von 1,0 und eine Prämie von null.
+- Konservative Bilanzierung senkt den Buchwert dauerhaft und erzeugt eine dauerhafte Prämie über dem Buchwert, auch wenn kein ökonomischer Wert entsteht.
+- Forschungs- und markenbildende Firmen haben wegen hoher RNOA und hoher Residualgewinne typischerweise hohe Kurs-Buchwert-Verhältnisse; daraus folgt kein hohes KGV.
+- Die hier berechneten Kurs-Buchwert-Verhältnisse sind unverschuldet, oder verschuldet, wenn kein Nettoschuldenstand vorliegt; die Prämie über dem Buchwert hängt nicht von der Finanzierung ab.
+- Ein normales Kurs-Buchwert-Verhältnis ist 1,0, und unter neutraler Bilanzierung bleibt es normal, ob die Investition konstant, wachsend oder rückläufig ist.
+- Konservative Bilanzierung mit Investitionswachstum erzeugt ein übernormales Kurs-Buchwert-Verhältnis, aber keines, das höher wäre als im Fall ohne Wachstum, weil Zähler und Nenner prozentual gleich zunehmen; die Prämie in Geldeinheiten steigt dennoch über die Zeit.
+- Liberale Bilanzierung erzeugt ein unternormales Kurs-Buchwert-Verhältnis.
+- Kurs-Buchwert- und Kurs-Gewinn-Verhältnisse liegen in der Praxis tendenziell über normal, weil konservative Bilanzierung verbreitet ist und die Firmen ihre Vermögenswerte ausgeweitet haben.
+- Eine hohe erwartete Eigenkapitalrendite bedeutet eine höhere Prämie über dem Buchwert und nicht schon einen höheren Wert, weil die ROCE aus der Bilanzierung und aus dem finanziellen Hebel entstehen kann.
+- Niedrige LIFO-Buchwerte heben das Kurs-Buchwert-Verhältnis; für den Vergleich zweier Firmen kann die LIFO-Reserve die Kennzahlen auf eine gemeinsame Basis stellen, für die Bewertung ist die Umrechnung unnötig.
+- Die Aufgabe zur Abschreibungspolitik hält fest, dass die Wahl der Nutzungsdauer den inneren Wert zum Börsengang nicht verändert, auch wenn die Gründer ein höheres ausgewiesenes Ergebnis mit einem höheren Marktwert gleichsetzen.
+- Das Enterprise-Book-to-Price ist das Nettobetriebsvermögen geteilt durch den Enterprise-Preis und liefert die Gewichte der erwarteten operativen Rendite.
+- Die erwartete operative Rendite ist Book-to-Price mal vorwärtsgerichtete operative Rendite plus (1 minus Book-to-Price) mal Wachstumsrate.
+- Die gehebelte Formel verwendet analog den Buchwert des Eigenkapitals geteilt durch den Aktienkurs als Gewicht der vorwärtsgerichteten Eigenkapitalrendite.
+- Das Enterprise-Kurs-Buchwert-Verhältnis ist der Marktwert des Eigenkapitals plus die Nettoschuld, geteilt durch den Buchwert des Eigenkapitals plus die Nettoschuld.
+- Der innere Aufschlag ist der innere Wert des Eigenkapitals minus dem Buchwert. Der Marktaufschlag ist der Marktpreis des Eigenkapitals minus dem Buchwert.
+- Stock-Screener würden ein niedriges Kurs-Buchwert-Verhältnis zusammen mit niedrigem Kurs-Gewinn-Verhältnis und niedrigem Kurs-Umsatz-Verhältnis als Kaufmerkmal lesen. Bei Fruit of the Loom stellt der Text die Frage, wie sicher eine Kaufempfehlung bei 3 Dollar je Aktie ist.
+- Der Index führt das Market-to-book ratio und das intrinsic price-to-book ratio auf Seite 44, das Enterprise P/B auf den Seiten 79, 463 und 486 und das levered P/B auf Seite 464.
+- P/B und Wachstum stehen auf Seite 416, die Beziehung von P/B und P/E auf den Seiten 411–416, der Enterprise-P/B-Multiplikator auf den Seiten 486 und 493.
 
 ## Funktionsweise
 
 - Bali, Demirtas und Hovakimian teilen das Universum in Quintile nach dem Kurs-Buchwert-Verhältnis und sortieren innerhalb jedes Quintils binär in Nettoemittenten und Nettorückkäufer. Der Proxy ist die Netto-Aktienemission des letzten Jahres geteilt durch die Bilanzsumme und vermeidet damit die Verwechslung von Netto- und Bruttorückkäufen, wenn Optionsemissionen ignoriert werden.
 - Dieselben Ergebnisse für das Kurs-Gewinn-Verhältnis und für das Kurs-Cashflow-Verhältnis weichen nicht materiell von den dargestellten Kurs-Buchwert-Ergebnissen ab.
+- Das levered Kurs-Buchwert-Verhältnis ist das unlevered Verhältnis plus Financial Leverage mal (unlevered Verhältnis minus 1), mit Verweis auf Seite 464.
 
 ## Voraussetzungen
 
@@ -93,6 +236,40 @@ aktualisiert: 2026-11-05
 - Eine Hedge-Strategie, die Value-Rückkäufe kauft und Growth-Emittenten leerverkauft, verbessert Long-Value-Short-Growth deutlich: das einfache Portfolio verdient im Schnitt 4 % im ersten Jahr und 28 % im vierten, das Portfolio aus Value-Rückkäufen minus Growth-Emittenten 10 % im ersten und 47 % im vierten Jahr.
 - Die Risikoerklärung trägt nach Bali und Co. nicht. Beta hat das falsche Vorzeichen: Value-Rückkäufe haben das niedrigste Beta und die höchste Rendite, Growth-Emittenten das höchste Beta und die niedrigste Rendite.
 - Geduld erscheint für den Value-Investor als Tugend und für den Growth-Investor als Nachteil; die Überschussrenditen der beiden extremen Kurs-Buchwert-Portfolios zeigen dieses Muster.
+- General Electric war bis 2000 eine Wachstumsfirma mit steigenden Residualgewinnen, auf Basis von 12 Prozent von 1.358 Millionen Dollar 1993 auf 7.628 Millionen im Jahr 2000. Danach wurden die Residualgewinne negativ, −2.463 Millionen im Jahr 2010, und der Kurs fiel von 52 Dollar im Jahr 2000 auf 14 Dollar im Jahr 2010.
+- Nike 2005, Zelle hohes KBV und hohes KGV: KBV 4,1, KGV 21, aktueller Residualgewinn 642 Millionen Dollar, Prognose höherer Residualgewinne und positiven Übergewinnwachstums.
+- Whirlpool 1994, hohes KBV und normales KGV: KBV 1,8, Cum-Dividend-KGV 11, positiver und konstanter Residualgewinn von etwa 2,15 Dollar je Aktie. Kurs nahe 47,25 Dollar bei einem Residualgewinnwert von 47,53 Dollar.
+- US Airways 1998, hohes KBV und niedriges KGV: Eigenkapitalrendite 81 Prozent, Prognose 29 und 33 Prozent für 1999 und 2000, KBV 12,6, KGV 4.
+- Westcorp 1998, normales KBV und hohes KGV: Gewinn 0,65 Dollar, Eigenkapitalrendite 5,4 Prozent, Prognose 1,72 und 2,00 Dollar, Rendite 13,6 und 14,1 Prozent, KBV 1,10, KGV 24.
+- Horizon Financial, Geschäftsjahr 1999: Eigenkapitalrendite 10,3 Prozent, Prognose 10,6 Prozent. Bei 10 Prozent Kapitalkosten normales KBV und normales KGV. Der Kurs lag beim Elffachen des Gewinns und beim 1,0-Fachen des Buchwerts.
+- America West 1998: Eigenkapitalrendite 15,0 Prozent, Prognose bis 2000 auf 11,7 Prozent. KBV 1,0, passend zu einer künftigen Rendite auf Höhe der Kapitalkosten, KGV 7, passend zum erwarteten Rückgang.
+- Rocky Shoes 1998, niedriges KBV und hohes KGV: Eigenkapitalrendite 1,8 Prozent, Gewinn 0,21 Dollar, Prognose 6,2 und 7,8 Prozent auf 0,72 und 0,95 Dollar, KBV 0,6, KGV 33.
+- Rainforest Cafe 1999, niedriges KBV und normales KGV: Eigenkapitalrendite 1998 6,5 Prozent, Prognose 6,8 und 7,2 Prozent, KBV 0,6, KGV 11.
+- UAL Mitte 1999, beides niedrig: KBV 0,7, KGV 6, Eigenkapitalrendite 1998 29,2 Prozent, erwartet 10,6 Prozent 1999 vor einem Sondergewinn und 9,1 Prozent 2000.
+- Im Tauschbeispiel steigt das gehebelte Verhältnis von 1,2 auf 1,33, der Wert je Aktie bleibt 2,00 Dollar.
+- Reebok: gehebeltes Verhältnis vor dem Rückkauf 3,3, danach 6,3, Enterprise-Verhältnis unverändert 3,0, Kurs etwa 36 Dollar.
+- Median der US-Firmen über 200 Millionen Dollar Marktkapitalisierung, 1963 bis 2010: Mitte der 1970er lagen gehebeltes und ungehebeltes Verhältnis um 1,0. Darüber lag das gehebelte über dem ungehebelten, umso deutlicher, je höher das ungehebelte war.
+- PPE im Wachstumsszenario: Enterprise-Kurs-Buchwert-Verhältnis 2,13, Enterprise Value 158,41. Im Nullwachstum ungehebeltes Verhältnis 1,38 und gehebeltes 1,42, bei einem Eigenkapitalwert von 94,8 auf einen Buchwert von 66,7.
+- Nike im Wachstumsszenario: Forward-Enterprise-Kurs-Buchwert-Verhältnis 5,67 bei 30,1 Prozent Kernrendite, 4,6 Prozent Vermögenswachstum und 9,1 Prozent Kapitalkosten.
+- IBM: Kurs 165 Dollar, 1.228 Millionen Aktien, Eigenkapital 23.046 Millionen, Netto-Finanzverbindlichkeiten 17.973 Millionen. Der Unterschied von gehebeltem und Enterprise-Verhältnis kommt aus dem Leverage.
+- Kimberly-Clark Anfang 2011: Kurs 65,24 Dollar, Dividende 2010 von 2,64 Dollar je Aktie. Gehebeltes und Enterprise-Kurs-Buchwert-Verhältnis sind daraus mit den Standardformeln abzugleichen.
+- Für Nike beträgt das Forward-Enterprise-Kurs-Buchwert-Verhältnis der einfachen Bewertung 5,67, bei einem Kurs von 74 Dollar.
+- Anfang 2006 betrug das Kurs-Buchwert-Verhältnis von Coca-Cola 6,3, bei einem Kurs von 48,91 Dollar.
+- Für PPE beträgt das interne gehebelte Kurs-Buchwert-Verhältnis 1,86 und das ungehebelte Verhältnis auf die Operationen 1,77, bei einem Wert von 1,24 Dollar je Aktie.
+- Werden 10 Prozent der Investition sofort Aufwand, liegt das innere Kurs-Buchwert-Verhältnis dauerhaft bei 1,11, bei einer Prämie von 60 Dollar im Fall ohne Investitionswachstum und bei einer mit 5 Prozent wachsenden Prämie ab 62 Dollar im Wachstumsfall.
+- Das innere Kurs-Buchwert-Verhältnis ist so zu rechnen, dass es die Bilanzierungsmethode der Firma abbildet.
+- Im konservativen Wachstumsfall bleibt das Kurs-Buchwert-Verhältnis bei 1,11, während die Prämie von 62,0 auf 65,1, 68,4 und 71,8 Dollar steigt.
+- In der Pharmakosimulation liegt das Kurs-Buchwert-Verhältnis bei sofortiger Aufwandserfassung im Jahr 14 bei 17,9, im Jahr 20 bei 11,4 und im stationären Zustand bei 7,3 bis 7,4; bei Vollkostenaktivierung liegt es bei 2,7, 2,9, 2,7 und 2,6, bei Successful Efforts bei 4,5, 5,2, 4,5 und 4,5.
+- Forte wies 1991 bis 1995 Kurs-Buchwert-Verhältnisse von 0,58, 0,61, 0,58, 1,03 und 0,94 aus, bei Neubewertungsrücklagen von 69,8 bis 73,9 Prozent des Eigenkapitals; Hilton lag bei 2,01, 2,06, 2,75, 2,90 und 2,37.
+- Ein Kurs-Buchwert-Verhältnis von Forte unter 1,0 prognostiziert negative künftige Residualgewinne, Hiltons Verhältnis über 1 positive Residualgewinne.
+- General Motors handelte Ende der 1980er unter dem Buchwert, das unverschuldete KBV lag 1988 bis 1991 bei 0,7 bis 0,8, und notierte nach den Abschreibungen der frühen 1990er mit 1,2 im Jahr 1992 und 1,5 im Jahr 1993 über dem Buchwert.
+- Im September 1999, auf rollierende zwölf Monate bis zum 30. Juni, betrug das Kurs-Buchwert-Verhältnis bei E*Trade 5,5, bei TD Waterhouse 2,6, bei National Discount Brokers 2,6, bei Ameritrade 9,2 und bei Charles Schwab 14,4.
+- E*Trade hatte bei 5,75 Milliarden Dollar Marktwert einen Verlust je Aktie von 0,23 Dollar auf 464 Millionen Dollar Umsatz; Schwab kam bei 27,6 Milliarden Dollar Marktwert auf ein KGV von 56 und 4,11 Dollar Gewinn je Aktie.
+- Ford notierte Ende 1999 bei 53 Dollar, bei 1,21 Milliarden ausstehenden Aktien, einem Eigenkapital von 27,537 Milliarden Dollar und einer LIFO-Reserve von 1,1 Milliarden Dollar, nach 1,2 Milliarden Dollar Ende 1998.
+- Bei Nike ist das Enterprise-Book-to-Price 5.514 geteilt durch 31.446, also 0,175. Mit 30,1 Prozent vorwärtsgerichteter operativer Rendite und 4,6 Prozent Wachstum folgt 9,1 Prozent erwartete Rendite.
+- Google notierte im Mai 2011 beim 3,7-Fachen des Buchwerts von 143,92 Dollar je Aktie, Kurs 535 Dollar.
+- Bei Fruit of the Loom betrug das Kurs-Buchwert-Verhältnis 2,11, 2,70, 4,41, 1,86 und 0,44 von 1995 bis 1999. Der Buchwert je Aktie war 11,78, 13,90, 5,87, 7,61 und 6,82 Dollar.
+- Der Kurs fiel von 38 Dollar im April 1997 auf 3 Dollar im Oktober 1999, ein Verlust von 92 Prozent des Marktwerts. Im Dezember 1999 folgte Chapter 11.
 
 ## Unterschiedliche Quellenpositionen
 

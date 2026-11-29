@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/25 - Unternehmenskennzahlen/25 - Unternehmenskennzahlen|25 - Unternehmenskennzahlen]]"
 weitere_hauptthemen: []
 unterthema: "Bilanz"
@@ -10,19 +10,23 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Cash Ratio
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Die Cash Ratio ist Zahlungsmittel plus kurzfristige Anlagen, geteilt durch die kurzfristigen Verbindlichkeiten.
+- Die Cash Ratio ist (Cash + kurzfristige Anlagen) / kurzfristige Verbindlichkeiten, im Formelanhang zu Kapitel 19 auf Seite 685.
 
 ## Kernaussagen
 
+- Sie enthält nur Vermögenswerte mit nahezu sofortiger Liquidität. Die Zähler der Liquiditätsbestandsmaße zeigen unterschiedliche Cash-Fälligkeiten.
+- Die Quick Ratio ist weiter und nimmt Forderungen hinzu. Die Current Ratio nimmt das gesamte Umlaufvermögen.
+- Kurzfristige Liquiditätskennzahlen interessieren Lieferanten, Halter kurzfristiger Papiere und langfristige Gläubiger, deren Schuld bald fällig wird. Übersteht die Firma die kurze Frist nicht, gibt es keine lange Frist.
+- Der Index führt die Cash Ratio auf Seite 685.
 
 ## Funktionsweise
 

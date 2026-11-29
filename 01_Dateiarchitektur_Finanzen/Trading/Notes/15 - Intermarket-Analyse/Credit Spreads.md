@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Credit Spreads
@@ -34,6 +34,22 @@ aktualisiert: 2026-11-05
 - Der TED Spread bleibt ein brauchbarer führender Risikoindikator trotz der Manipulation der LIBOR-Sätze durch Banken, die sie niedriger erscheinen ließen, nach Snider und Youle 2010; entscheidend ist der relative Wert über die Zeit, nicht der absolute.
 - Hochzinsanleihen, vertreten etwa durch den ETF HYG, haben zu verschiedenen Zeiten als Risikoindikator gedient und müssen darauf geprüft werden, ob sie führend sind.
 - Das Portfolio aus Value-Rückkäufen minus Growth-Emittenten ist bei hohem und bei niedrigem Default Premium positiv und ebenso bei einem Chicago National Activity Index unter null und über null. Value-Rückkäufe schlagen Growth-Emittenten also unabhängig von diesen wirtschaftlichen Zuständen.
+- Die geforderte Rendite der Schuld ist der risikofreie Satz für die Laufzeit plus eine Ausfallprämie, die mit dem Ausfallrisiko variiert. Ausfallrisiko ist das Risiko, Zins und Tilgung nicht fristgerecht wie im Vertrag zu erhalten.
+- Diese geforderte Rendite ist zugleich der Preis des Kredits und die Fremdkapitalkosten der Firma.
+- Technische Anleihe-Arbitrage sucht relative Fehlbewertung zwischen Papieren, die nach einer Preisformel effizient zueinander stehen sollten. Ein Beispiel ist ein Spread zwischen einer BBB-Unternehmensanleihe und einer A-Anleihe, der vom Üblichen abweicht.
+- Solche Preisdifferenzen sind gewöhnlich kurzlebig und das Feld von Daytradern. Weitere Vergleiche sind eine 30-jährige gegen eine 10-jährige Staatsanleihe nach einem Modell der Zinsstruktur und ein Credit Default Swap gegen die zugrunde liegende Schuld.
+- Standard & Poor’s stuft von AAA bis D, mit AA, A, BBB, BB, B, CCC, CC und C dazwischen. Unter BB gilt die Rückzahlungsfähigkeit als erheblich unsicher. Moody’s stuft Aaa, Aa und A als High Grade, dann Baa, Ba, B, Caa, Ca, C und D.
+- Die Ratings korrelieren stark mit den Anleiherenditen und dienen als Indikator der geforderten Rendite.
+- Öffentliche Schulden werden zu verbrieften oder besicherten Paketen gebündelt, deren Preis das zugrunde liegende Kreditrisiko abbildet. Credit Default Swaps, die den Gläubiger gegen Ausfall versichern, werden nach dem wahrgenommenen Kreditrisiko bepreist.
+- Der explizite Preis ist nur eine Dimension. Stärkere Covenants senken die Rendite, Sicherheiten senken den Preis der Finanzierungsgesellschaft, Garantien senken den Banksatz. Solche Beschränkungen erhöhen die impliziten Kapitalkosten.
+- Banken verlangen einen Satz über einem Basissatz, dem Prime Rate für die sichersten Kunden. Lieferanten verlangen höhere Warenpreise, wenn das Ausfallrisiko hoch ist. Ist das Risiko inakzeptabel, wird der Kredit verweigert.
+- Öffentlich gehandelte Schuld ist oft unbesichert. Covenants untersagen Handlungen, die das Ausfallrisiko erhöhen. Ein Verstoß ist technisch ein Ausfall.
+- Sind die Anleihepreise effizient, gleicht die Rendite bis zur Fälligkeit der geforderten Rendite. Der aktive Analyst stellt diese implizite Rendite der Rendite gegenüber, die er für das von ihm gesehene Kreditrisiko fordert.
+- Technische Anleihe-Arbitrage erkennt, wenn der Spread zwischen einer BBB-Unternehmensanleihe und einer A-Anleihe vom Üblichen abweicht, oder wenn ein Credit Default Swap zu weit vom Preis der zugrunde liegenden Schuld entfernt ist.
+- Diese Preisdifferenzen sind gewöhnlich kurzlebig und das Feld von Daytradern.
+- Die Ausfallprämie ist der Preis der Schuld über dem risikofreien Satz, als Ausgleich für das Ausfallrisiko.
+- Die Rendite bis zur Fälligkeit ist der Satz, der die erwarteten Kupon- und Tilgungszahlungen auf den Marktpreis diskontiert. Weicht sie von der für das Risiko geforderten Rendite ab, gilt die Anleihe als fehlbewertet.
+- Anleihe-Arbitrage ist aktives Investieren, das fehlbewertete Anleihen zu finden sucht. Debt Arbitrage sucht Überrenditen durch Long- und Short-Positionen in Schuldtiteln.
 
 ## Funktionsweise
 

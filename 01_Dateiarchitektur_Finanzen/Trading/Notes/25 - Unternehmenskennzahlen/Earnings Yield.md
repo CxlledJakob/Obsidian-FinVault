@@ -20,6 +20,8 @@ aktualisiert: 2026-11-29
 
 - Greenblatt reiht das Universum nach der Earnings Yield und nach der Kapitalrendite und kauft die 30 Titel mit dem besten kombinierten Score.
 - Die Earnings Yield des Marktes zerfällt in die Dividendenrendite und die einbehaltene Gewinnrendite.
+- Das Kurs-Gewinn-Verhältnis ist der Kehrwert des E/P-Verhältnisses, das auch Earnings Yield heißt.
+- Die erwartete Gewinnrendite, Forward-Gewinn geteilt durch den Kurs, ist der Kehrwert des Forward-Kurs-Gewinn-Verhältnisses.
 
 ## Kernaussagen
 
@@ -42,6 +44,32 @@ aktualisiert: 2026-11-29
 - Unternehmen und Anleger setzen die Rendite eines Rückkaufs oft fälschlich mit buchhalterischen Maßen gleich, etwa dem Kehrwert des Kurs-Gewinn-Verhältnisses, also einer einfachen Earnings Yield.
 - Im Beispiel erwartet der Konsens 1 Dollar Gewinn je Aktie bei einem Kurs von 25 Dollar und einem Kurs-Gewinn-Verhältnis von 25. Je 25 Dollar Rückkauf scheint das Unternehmen 1 Dollar Gewinn zu erhalten, eine Rendite von 4 Prozent.
 - Der Fehler ist, dass sich diese Earnings Yield nicht verlässlich mit den Eigenkapitalkosten verknüpfen lässt. Das Multiple bündelt neben dem Diskontsatz Umsatzwachstum, operative Margen, Investitionsbedarf und die Nachhaltigkeit des Wettbewerbsvorteils.
+- Penman setzt die Earnings Yield zu einer normalen Aktienrendite von etwa 10 Prozent ins Verhältnis, um ein normales Kurs-Gewinn-Verhältnis von einem hohen oder niedrigen zu unterscheiden.
+- Das Kurs-Gewinn-Verhältnis des S&P 500 lag Ende der 1990er bei bis zu 33 im Jahr 1999 und in den 1970ern bei 8. Verhältnisse über dem Normalen gelten als hoch, Verhältnisse darunter als niedrig.
+- Die Earnings Yield ist das Verhältnis E/P, der Kehrwert des Kurs-Gewinn-Verhältnisses.
+- Wie Anleihen mit höherem Risiko höhere Renditen haben, kann eine höhere Earnings Yield bei Aktien eine Risikoprämie sein.
+- Verschuldung durch Kreditaufnahme erhöht die Earnings Yield und senkt das Kurs-Gewinn-Verhältnis. Wer ein niedriges Kurs-Gewinn-Verhältnis kauft, kann deshalb Verschuldungsrisiko eingehen.
+- Im Fünftel mit dem höchsten Trailing-KGV, dem Verlustportfolio des Screens 1963 bis 2006, lag die durchschnittliche Earnings Yield bei minus 18,4 Prozent. Die Gewinne sind vor außerordentlichen und Sonderposten.
+- Das Fünftel mit dem niedrigsten Trailing-KGV, im Schnitt 7,1, erzielte 1963 bis 2006 im Jahresmittel 23,2 Prozent. Das Fünftel mit dem höchsten Verhältnis erzielte 13,5 Prozent. Dazwischen lagen 18,1, 14,9 und 12,1 Prozent bei durchschnittlichen Verhältnissen von 10,8, 14,7 und 31,3.
+- Das Fed-Modell, auch Greenspan-Modell, vergleicht diese erwartete Gewinnrendite mit der Rendite zehnjähriger Treasuries, um zu beurteilen, ob Aktien zu teuer sind.
+- Nach Barron's vom 16. März 1998 lag die Rendite der zehnjährigen Treasury bei 5,60 Prozent und die Gewinnrendite des S&P 500 bei einem Forward-Verhältnis von 21 bei 4,75 Prozent.
+- Eine Gewinnrendite von 4,75 Prozent entspricht einem Forward-Verhältnis von 21,05, eine Treasury-Rendite von 5,60 Prozent einem Verhältnis von 17,86.
+- Das Modell hält Aktien für zu teuer, wenn das Forward-Verhältnis der Aktien über das der Treasury Notes steigt. Es fragte, warum jemand Aktien mit 4,75 Prozent Gewinnrendite kaufen sollte, wenn eine Anleihe 5,60 Prozent bringt.
+- Im März 1998, Dow über 8600, zeigte das Modell 18 Prozent Überbewertung und einen fairen S&P bei etwa 900 gegen damals 1070. Im Sommer davor hatte es etwa 20 Prozent zu hohe Kurse angezeigt; bis Oktober 1998 fielen die Aktien um bis zu 15 Prozent vom Sommerhoch.
+- Das Modell ist schlecht kalibriert, weil Aktien und Anleihen verschiedenes Risiko und damit verschiedene geforderte Renditen haben. Bei 10 Prozent geforderter Aktienrendite ist das normale Verhältnis 10, deutlich unter dem einer risikolosen Anleihe mit 5,60 Prozent.
+- Es baut Wachstum nach dem Forward-Jahr nicht ein. Eine Anleihe hat kein anormales Gewinnwachstum, Aktien mit einem normalen Verhältnis von 10 können ein Verhältnis von 21 wert sein, wenn danach anormales Wachstum erwartet wird.
+- Die zwei Fehler wirken entgegengesetzt: Aktien sollten wegen des höheren Risikos ein niedrigeres Verhältnis haben und wegen des Wachstums ein höheres. Verlangt das Modell eine Gewinnrendite mindestens wie die der Treasuries, unterstellt es, Wachstum könne nie dafür entschädigen, Aktien wie risikolose Papiere zu behandeln.
+- Mehr Wachstum kann mehr Risiko bedeuten. Das Wachstum im Fortführungswert ist der unsicherste Teil einer Bewertung, und mehr Wachstum ist zumindest im Durchschnitt nur mit mehr Risiko zu haben.
+- Gewinnrenditen sollen bei hohen Zinsen höher und bei niedrigen Zinsen niedriger sein, im Gleichschritt mit dem Kurs-Gewinn-Verhältnis, das sich umgekehrt zu den Zinsen bewegt.
+- Im Beispiel ohne abnormales Gewinnwachstum ist das Forward-Kurs-Gewinn-Verhältnis 10 und die Forward-Gewinnrendite 10 Prozent, gleich den Eigenkapitalkosten. Nach der Erhöhung des Leverage fällt das Verhältnis auf 8, die Gewinnrendite steigt, der Wert je Aktie bleibt 2,00 Dollar.
+- Im Vergleich einer ungehebelten und einer gehebelten Firma mit derselben Operation und null abnormalem Wachstum ist das Forward-Kurs-Gewinn-Verhältnis 10,0 beziehungsweise 6,67. Die höhere gehebelte Gewinnrendite kommt von den mit dem Leverage steigenden Eigenkapitalkosten, nicht von mehr Wert.
+- Die gehebelte Forward-Gewinnrendite und die ungehebelte operative Gewinnrendite hängen über das Earnings-Leverage und die Nettokreditkosten zusammen. Der Marktpreis kann an die Stelle des Wertes gesetzt werden.
+- Die operative Gewinnrendite ist der operative Gewinn des nächsten Jahres geteilt durch den Wert des Geschäfts. Liegt sie über den Nettokreditkosten, liegt das gehebelte Kurs-Gewinn-Verhältnis unter dem ungehebelten und die gehebelte Gewinnrendite entsprechend höher.
+- Ein normales Forward-KGV ist der Kehrwert der geforderten Rendite, sodass die normale Forward-Earnings-Yield gleich der geforderten Rendite ist.
+- Ein normales trailing KGV ist (1 plus geforderte Rendite) geteilt durch die geforderte Rendite.
+- Im stationären Zustand ohne Wachstum der Forschungsausgaben sehen die E/P-Verhältnisse normal aus, unabhängig davon, ob Forschung sofort Aufwand ist, voll aktiviert oder nach Successful Efforts bilanziert wird, weil Residualgewinne dann konstant sind.
+- Der Index führt die Forward Earnings Yield auf Seite 467.
+- Der Formelanhang setzt das Forward levered E/P ratio mit Verweis auf Seite 466 an.
 
 ## Funktionsweise
 
@@ -74,6 +102,9 @@ aktualisiert: 2026-11-29
 - Drei Firmen haben je 95 Dollar operativen Gewinn, 5 Dollar Zinsertrag auf 100 Dollar Cash zu 5 Prozent, 100 Dollar Vorsteuergewinn, 20 Dollar Steuer bei 20 Prozent, 80 Dollar Nettogewinn, 80 Aktien und 1,00 Dollar Gewinn je Aktie; der Nachsteuerzins ist 4,0 Prozent.
 - Firma A notiert bei 10 Dollar, Kurs-Gewinn-Verhältnis 10 und Earnings Yield 10 Prozent, Firma B bei 25 Dollar, Verhältnis 25 und Yield 4 Prozent, Firma C bei 50 Dollar, Verhältnis 50 und Yield 2 Prozent; mit den 100 Dollar Cash kaufen sie 10, 4 beziehungsweise 2 Aktien zurück.
 - Nach dem Rückkauf fällt der Zinsertrag auf null, der Nettogewinn auf 76 Dollar, die Aktienzahl auf 70, 76 und 78, und der Gewinn je Aktie wird 1,09 Dollar bei A, bleibt 1,00 Dollar bei B und sinkt auf 0,97 Dollar bei C.
+- In der Pharmakosimulation beträgt das E/P bei sofortiger Aufwandserfassung der Forschung im Jahr 14 minus 0,043, im Jahr 20 0,016, im Jahr 26 0,098 und im Jahr 32 0,096.
+- Bei Vollkostenaktivierung lauten die E/P-Verhältnisse minus 0,012, 0,029, 0,101 und 0,097; bei Successful Efforts minus 0,035, 0,018, 0,098 und 0,096.
+- Die Preise in diesen E/P- und Kurs-Buchwert-Verhältnissen sind innere Werte aus der Prognose der Cashflows der Simulation.
 
 ## Unterschiedliche Quellenpositionen
 

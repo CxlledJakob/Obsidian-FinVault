@@ -64,6 +64,7 @@ aktualisiert: 2026-11-29
 - Kleine Größe bietet außer in illiquiden Microcaps keine abnormalen risikobereinigten Gewinne mehr, und die meisten Anleger, besonders Institutionelle, meiden Microcaps, weil sie teurer und schwerer zu handeln sind.
 - Small Caps können ein Large-Cap-Portfolio etwas diversifizieren, fügen aber erhebliche Volatilität und keine abnormalen Renditen hinzu.
 - Die durchschnittliche Marktkapitalisierung des S&P 500 Equal Weight liegt bei rund 16 Milliarden Dollar gegen etwa 58 Milliarden beim S&P 500, und sein Chance-Risiko-Profil 1990 bis 2012 liegt zwischen Mid Cap und Small Cap, mit einer zum Risiko passenden Rendite.
+- Penman ordnet den Kauf niedriger Marktkapitalisierung den technischen Screens zu. Die Begründung des Screens: Die Historie habe gezeigt, dass kleine Aktien, gemessen als Kurs je Aktie mal ausstehende Aktien, typischerweise höhere Renditen erzielen.
 
 ## Funktionsweise
 

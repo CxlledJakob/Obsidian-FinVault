@@ -18,6 +18,8 @@ aktualisiert: 2026-11-29
 
 ## Kurzdefinition
 
+- Ein Szenario ist die Proforma unter einer bestimmten Bedingung. Die Szenarioanalyse wiederholt die Proforma unter alternativen Zukünften.
+- Ein Value-at-Risk-Profil ist die Verteilung der Werte über die möglichen Ergebnisse, also wie der Wert vom erwarteten Wert abweichen kann. Es ist nicht das VaR eines Handelportfolios.
 
 ## Kernaussagen
 
@@ -42,6 +44,32 @@ aktualisiert: 2026-11-29
 - Parallel dazu 6.800 eintägige relative Kursgewinne von mindestens 10 Prozentpunkten über ein Vierteljahrhundert. Anstiege infolge von Übernahmen wurden entfernt, weil Gewinne sonst schwerer zu deuten sind als Verluste.
 - Kaufsignale waren häufiger bei schwachem Momentum und attraktiver Bewertung, Verkaufssignale häufiger bei positivem Momentum und einer Bewertung mit hohen Erwartungen.
 - Der Kategoriedurchschnitt ist nur eine naive Vorgabe. Jede Kategorie hat eine Renditeverteilung, und die Überschussrendite im Einzelfall kann vom Mittel abweichen.
+- Die für die Bewertung zentrale Proforma prognostiziert die erwarteten Ausgänge. Erwartungswerte sind Durchschnitte über die gesamte Spanne möglicher Ausgänge, und die Proforma kann alle diese Ausgänge abbilden.
+- Die Szenarioanalyse ist das Gegenstück des Bewertungsrasters der einfachen Prognose auf der Stufe der vollen Prognose.
+- Sie zeigt das Aufwärts- und Abwärtspotenzial und bewertet das fundamentale Risiko. Sie bildet Unsicherheit ab, beseitigt sie aber nicht. Aktienanlage bleibt riskant.
+- Beispielfragen sind ein Umsatzwachstum von 4 statt 5 Prozent und ein Rückgang der prognostizierten Gewinnmarge auf 6 Prozent.
+- Mit Verständnis des Risikos steuert der Manager das Risiko durch Szenarioplanung. Er legt die möglichen Szenarien an und plant, wie das Geschäft in jedem Szenario zu führen ist, einschließlich Anpassung bei pessimistischen Ausgängen und Umgang mit Wachstum.
+- Diese kontingente Planung erzeugt detailliertere Szenarien. Die Value-at-Risk-Analyse hilft, Pläne zu formulieren und auf das Risiko zu prüfen, das sie enthalten.
+- Politisches Risiko durch Regierungs- oder Regulierungswechsel kann dazu führen, Umsatzausgänge für Kombinationen aus BIP und politischem Ausgang zu spezifizieren.
+- Die Analyse lässt sich auf längere Horizonte ausdehnen: wo die Firma in drei oder fünf Jahren unter verschiedenen Szenarien steht. Extreme Tail-Ereignisse werden selten beobachtet, ihr Effekt lässt sich aber modellieren.
+- Beispielfragen: Was müsste geschehen, damit der Aktienkurs um 20 Prozent fällt, wie wahrscheinlich das ist und wo die kritischen Risiken liegen.
+- Der Wert einer Anpassungsoption wird erfasst, indem mehr Umsatzausgänge und kompliziertere Asset-Turnover-Treiber spezifiziert und Wahrscheinlichkeiten zugewiesen werden. Auch der Liquidationswert kann einbezogen werden.
+- Wachstumsoptionen werden erfasst, indem Umsatz-, Margen- und Asset-Turnover-Szenarien bei Ausübung angelegt und mit Wahrscheinlichkeiten versehen werden.
+- Das Growth-Return-Profil zeigt, wie sich die erwartete Rendite aus dem Kauf zum Marktpreis mit der Wachstumserwartung ändert. Der Achsenabschnitt ist die erwartete Rendite ohne Wachstum.
+- Die stilisierten Beispiele ignorieren Kostenrisiko, das Risiko aus Operating-Liability-Leverage und andere Faktoren neben dem BIP-Wachstum. Sie beruhen auf einer Umsatzverteilung für nur eine Periode.
+- Firmen mit ähnlichen Value-at-Risk-Profilen werden einer Risikoklasse zugeordnet. Innerhalb der Klasse werden die Growth-Return-Profile verglichen.
+- Die Pro-forma-Analyse prognostiziert künftige Liquiditäts-, Solvenz- und operative Kennzahlen, die zum Ausfall führen, und explizit die Fähigkeit, Cash für den Schuldendienst zu erzeugen. Sie nutzt die volle Information, nicht nur die aktuellen Kennzahlen.
+- Ausfall tritt ein, wenn der für den Schuldendienst verfügbare Cash kleiner ist als die Anforderung. Verfügbarer Cash ist Free Cashflow minus Nettodividenden. Die Anforderung umfasst Zins, Vorzugsdividende, Nettotilgung und Leasing.
+- Ein einzelnes Ausfallszenario genügt nicht. Andere operative und Finanzierungsannahmen sind möglich, darunter andere Dividenden und neue Schuldaufnahme.
+- Die Schritte sind: Profile des verfügbaren Cash für alle Szenarien, die Schuldendienst-Anforderung festlegen, den Default Point identifizieren und die Wahrscheinlichkeit der Ausfallszenarien beurteilen.
+- Weil jährlich bedient werden muss, wird ein Profil je künftigem Jahr erzeugt, besonders in Jahren großer Fälligkeiten.
+- Die Ausfallwahrscheinlichkeit ist die Summe der Wahrscheinlichkeiten der ausfallenden Szenarien. Formal ist sie die Wahrscheinlichkeit, dass der verfügbare Cash kleiner ist als die Anforderung. Dieses Maß ist die Distanz zum Ausfall und die Basis für den Kreditpreis.
+- Die Default-Planung ist Teil der Szenarioplanung. Eine im Beispiel eingebettete Strategie ist, die Dividende zu streichen, um mehr Cash für den Schuldendienst zu erzeugen.
+- Die Default-Planung ist Teil der Szenarioplanung. Jede Finanzierungsstrategie erzeugt eine andere Menge von Ausfallszenarien und ein anderes Value-at-Risk-Profil.
+- Die Treasurerin plant das wahrscheinlichste Szenario und kontingent die Abweichungen, einschließlich der Verwendung eines Cash-Überschusses und der Deckung eines Cash-Mangels.
+- Ein Default-Szenario ist eine Prognose, unter der die Firma ausfällt. Die Default-Strategie ist der Plan zum Umgang mit dem Ausfall.
+- Das Value-at-Risk-Profil der Schuld zeigt den für den Schuldendienst verfügbaren Cash unter alternativen Szenarien und identifiziert die Ausfallszenarien.
+- Im PPE-Beispiel streicht Szenario 2 die Dividende, um mehr Cash für den Schuldendienst zu erzeugen. Weitere Strategien ändern die Operationen, die Finanzierung, den Vermögensverkauf oder das Hedging.
 
 ## Funktionsweise
 
@@ -51,12 +79,20 @@ aktualisiert: 2026-11-29
 - Makroschocks, scharfe Änderungen von Rohstoffpreisen wie Öl, Naturkatastrophen wie Hurrikans und Erdbeben, Inflation, geopolitische Unruhe und Notenbankpolitik, lassen sich über die Branchenkarte auf Wirtschaft, Branche und Firma und dann auf Umsatz, operative Kosten und Investitionen sowie auf die sechs Wertfaktoren bis zu Umsatzwachstum, operativer Marge und inkrementeller Investitionsquote durchrechnen.
 - Zahlenmäßige Wahrscheinlichkeiten sind Wörtern vorzuziehen: dem Ausdruck reale Möglichkeit ordneten Tausende Menschen Werte zwischen 25 und 85 Prozent zu, etwa statt einer vagen Formulierung eine Wahrscheinlichkeit von 70 Prozent, dass das Umsatzwachstum im nächsten Jahr 10 Prozent übersteigt.
 - Wegweiser prüfen die These unterwegs: die genannte Wachstumsrate sollte mit der genannten Häufigkeit eintreten, abweichende Ergebnisse sind der Anlass, die These zu revidieren, und ein Grund zum Ausstieg ist, dass die Analyse danebenliegt.
+- Das Profil entsteht, indem für jedes mögliche Ergebnis ein Pro-forma-Abschluss gerechnet und daraus ein Wert abgeleitet wird.
+- Fünf Schritte: ökonomische Faktoren identifizieren, die auf die Risikotreiber wirken; Schutzmechanismen in der Firma erkennen; die Wirkung auf die fundamentalen Risikotreiber festlegen; Pro-forma-Abschlüsse für alternative Szenarien rechnen; für jedes Szenario den Residual Operating Income und den Wert mit dem risikofreien Satz berechnen.
+- Wer die Operationen bewertet, braucht nur die operativen Treiber. Wer auf dem vollen Residualgewinn bewertet, braucht operative und Finanzierungstreiber.
+- Die Bewertung im Beispiel behandelt jedes Ergebnis als ewige Rente: Wert der Operationen gleich Net Operating Assets plus prognostizierter Residual Operating Income geteilt durch 0,06.
+- Der erwartete Wert einer Ergebnismenge ist die Summe aus jedem Ergebnis mal seiner Wahrscheinlichkeit.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Im Kimberly-Clark-Fall werden verschiedene Zukunftsszenarien durchgespielt, und es wird beobachtet, wie sich Profitabilität, Wachstum, Cashflows und der Wert je Aktie ändern. Ein neues Szenario verlangt nur geänderte Eingaben im Tabellenblatt.
+- Die Profile einzelner Firmen gehen in das Risikoprofil eines Portfolios ein. Portfolios lassen sich so bauen, dass sie einer Risikoart ausgesetzt sind und andere durch Diversifikation klein halten.
+- Der Anleger meidet Firmen mit bestimmten Risikomerkmalen und schließt einzelne Expositionen mit Finanz- und Rohstoffhedges, etwa das Zinsrisiko einer hoch gehebelten Ölfirma bei gewünschtem Ölpreisrisiko.
 
 ## Regeln und Kriterien
 
@@ -74,6 +110,16 @@ aktualisiert: 2026-11-29
 - Die Forscher teilten die frühe Marktreaktion auf die Coronavirus-Pandemie 2020 in drei Phasen: Inkubation vom Jahresbeginn bis 17. Januar, Ausbruch vom 20. Januar bis 21. Februar und Fieber vom 24. Februar bis 20. März, endend am Jahrestief der Aktienmärkte; alle Renditen sind risikobereinigt.
 - Nahrung und Lebensmitteleinzelhandel hatten in Inkubation und Ausbruch schwache Renditen und outperformten im Fieber scharf, als der Markt das Ausmaß der Krise nachzog; Hotels, Restaurants und Freizeit lagen anfangs relativ neutral und fielen dann steil.
 - Aktien von Firmen mit hoher Verschuldung hatten im Fieber schlechtere Renditen als die mit niedriger Verschuldung; Geschäfte mit hohen Fixkosten wie Hotels und Fluggesellschaften haben tendenziell auch überdurchschnittlichen finanziellen Leverage und standen vor existenziellen Drohungen, Firmen mit hohen Cashbeständen schnitten gut ab, weil sie den Sturm überstehen konnten.
+- Sieben BIP-Szenarien von minus 1 bis plus 5 Prozent Wachstum, Wahrscheinlichkeiten 0,1, 0,1, 0,2, 0,2, 0,2, 0,1 und 0,1. Beide Firmen haben denselben Umsatzpfad von 25 bis 175 Millionen Dollar.
+- Firma A hat höhere Fixkosten und weniger anpassbare Net Operating Assets. Ihre Werte über die Szenarien laufen von minus 40 bis 484 Millionen Dollar, die von Firma B von minus 31 bis 283 Millionen. A hat eine höhere Wahrscheinlichkeit niedriger und eine höhere Wahrscheinlichkeit hoher Werte.
+- Operating Leverage und die Flexibilität des Asset Turnovers bestimmen das Abwärtsrisiko und vergelten es mit Aufwärtspotenzial.
+- Die Profile von Firma A und Firma B beruhen auf sieben Szenarien für das BIP-Wachstum. Die erwarteten Umsätze beider Firmen sind 100 Millionen Dollar, zugleich der Median in Szenario 4.
+- Das Growth-Return-Profil von Nike bei 74 Dollar im Juli 2010 reicht von 2,80 Prozent erwarteter Rendite bei minus 3 Prozent Wachstum bis 11,05 Prozent bei plus 7 Prozent Wachstum. Ohne Wachstum sind es 5,28 Prozent.
+- PPE-Szenario 1: Umsatzwachstum 5 Prozent, Marge 7,85 Prozent, Asset Turnover 1,762, Ausschüttung 40 Prozent. Die Schuld wird bis Jahr 4 getilgt, danach hält die Firma Nettofinanzvermögen. Die Verschuldungskapazität nimmt zu. Kein Ausfall.
+- PPE-Szenario 2: Der Umsatz sinkt jährlich um 5 Prozent, die Marge ist 1 Prozent. Das Nettobetriebsvermögen sinkt mit dem Umsatz, aber nicht vollkommen flexibel, der Asset Turnover fällt. Die Dividende entfällt ab Jahr 1. In Jahr 4 stehen 1,42 Millionen gegen 4,25 Millionen Schuldendienst. Ausfall.
+- In der abgebildeten Verteilung liegt die Summe der Wahrscheinlichkeiten links vom Default Point bei etwa 3,5 Prozent.
+- In der Pro-forma-Übung zahlt die Firma keine Dividende. Szenario a: Umsatzwachstum 4 Prozent je Jahr, die aktuelle operative Marge bleibt, der Asset Turnover ist 1,14. Szenario b: der Umsatz sinkt jährlich um 4 Prozent, die operative Marge fällt auf 2 Prozent, der Asset Turnover auf 0,98, weil manche Vermögenswerte unflexibel sind.
+- Die langfristige Schuld ist ein 8-Prozent-Kupon über 695 Millionen Dollar mit Fälligkeit in fünf Jahren. Der gesetzliche Steuersatz ist 38 Prozent. Zu prognostizieren sind der verfügbare Cash und die Schuldendienst-Anforderung unter beiden Szenarien.
 
 ## Unterschiedliche Quellenpositionen
 

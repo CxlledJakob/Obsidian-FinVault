@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/25 - Unternehmenskennzahlen/25 - Unternehmenskennzahlen|25 - Unternehmenskennzahlen]]"
 weitere_hauptthemen: []
 unterthema: "Cashflow und Effizienz"
@@ -10,22 +10,41 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Inventory Turnover
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Der Inventory Turnover wird teils als Umsatz je Lagerbestand und teils als Herstellungskosten geteilt durch den Lagerbestand gemessen. Die zweite Fassung wird von Änderungen der Gewinnmarge nicht beeinflusst.
+- Der Lagerumschlag gehört zu den einzelnen Asset Turnovers. Ein Rückgang, also ein Aufbau der Vorräte relativ zum Umsatz, ist ein Warnsignal.
+- Die Inventory Turnover wird im Anhang manchmal als Umsatzkosten / Vorräte gemessen.
 
 ## Kernaussagen
 
+- Im Kehrwert des Asset Turnovers erscheint das Lager als Lagerbestand je Umsatzdollar und summiert sich mit den anderen Beständen zum Gesamtkehrwert. Konventionell wird der einzelne Umschlag als Umsatz je Dollar Investition ausgedrückt.
+- Die Kennzahl eignet sich am besten im Groß- und Einzelhandel mit nur einer Lagerart, den Fertigwaren. In der Fertigung umfasst das Lager Material und unfertige Erzeugnisse, die unterschiedlich lange bis zur Fertigware brauchen. Anhänge schlüsseln das Lager manchmal auf, dann lassen sich Quoten nur für Fertigwaren rechnen.
+- Werbung und Verkaufsförderung senken den Lagerumschlag und zugleich, wegen der zusätzlichen Aufwendungen, die Gewinnmarge. Entscheidend ist der Nettoeffekt auf die RNOA.
+- Baut sich der Bestand bei schwachem Absatz auf, gilt das oft als Warnsignal für einen Nachfragerückgang. Dieselbe Bewegung entsteht aber auch, wenn Firmen den Bestand in Erwartung höherer Umsätze aufbauen.
+- LIFO bei steigenden Vorratsmengen und Einstandspreisen senkt den Bilanzansatz der Vorräte und hebt dadurch den Inventory Turnover.
+- Ein LIFO-Anwender hat deshalb tendenziell einen höheren und nicht einen niedrigeren Inventory Turnover als ein FIFO-Anwender.
+- Ein hoher Inventory Turnover kann aus dem niedrigen LIFO-Bestand stammen und ist dann kein reiner Ausweis operativer Effizienz.
+- Cisco: Vorräte zum Umsatz in den vier Quartalen des Geschäftsjahrs 2000 bei 16,9, 16,0, 17,8 und 21,3 Prozent, im zweiten Quartal 2001 bei 37,5 Prozent. Im dritten Quartal 2001 Abschreibung von über 2,2 Milliarden Dollar. Der Aufbau betraf Vorräte, deren Verkaufspreise mit dem Platzen der Internetblase gefallen waren.
+- Sunbeam 1997: Umsatz plus 18,7 Prozent, Vorräte plus 57,9 Prozent, von 16,5 auf 21,9 Prozent des Umsatzes. Die SEC erzwang eine Richtigstellung, die Firma ging in die Insolvenz.
+- Eine LIFO-Reduktion der Bestände realisiert Liquidationsgewinne, weil stille Reserven aufgelöst werden. Von 1982 bis 2003 steigerten über 25 Prozent der LIFO-Firmen an NYSE und AMEX den Gewinn durch LIFO-Liquidationen.
+- Die Vorratsfußnote muss die LIFO-Reserve nennen, und die SEC verlangt den Ausweis der Wirkung des LIFO-Dippings auf den Gewinn.
+- LIFO-Dipping kann den Gewinn nur vorübergehend heben oder der Vorbote eines dauerhaften Nachfragerückgangs sein. Ein Rückgang der LIFO-Reserve kann auch aus fallenden Preisen statt aus einem Bestandsabbau kommen und ist dann eher dauerhaft.
+- FIFO ist weniger manipulationsoffen. Bei steigenden Bestandskosten gelten FIFO-Herstellungskosten als geringe Qualität, weil sie nicht die aktuellen Wiederbeschaffungskosten zeigen. Bei schnellem Umschlag ist das weniger gravierend.
+- General Motors 2003: Herstellungskosten durch LIFO-Liquidation um 200 Millionen Dollar niedriger, Vorsteuergewinn aus fortgeführten Aktivitäten 3,6 Milliarden Dollar. Ohne diesen Effekt dürften die künftigen Herstellungskosten steigen, besonders wenn die Bestände zu höheren Preisen ersetzt werden müssen.
+- Der Index führt Inventory turnover auf Seite 377.
 
 ## Funktionsweise
 
+- Der Vorratsumschlag ist ein Bestandteil des Asset Turnover. Die Prognose setzt den Vorratsbestand, der für den Umsatz nötig ist, als eigene Bilanzzeile und verlangt Kenntnis der Fertigungstechnik.
+- Days in inventory = 365 / Inventory turnover.
+- Vorräte / Umsatz sind ein Summand im Kehrwert des Asset Turnover.
 
 ## Voraussetzungen
 
@@ -35,12 +54,22 @@ aktualisiert: 2026-10-26
 
 ## Regeln und Kriterien
 
+- Ein steigendes Verhältnis der Vorräte zum Umsatz ist ein Warnzeichen. Es kann einen Aufbau wegen Schwierigkeiten beim Verkauf anzeigen, aber auch einen Produktionsaufbau in Erwartung höheren künftigen Umsatzes.
+- Das Verhältnis der Vorräte zum Umsatz gehört zu den Umschlagbestandteilen, deren ungewöhnliche Veränderung darauf hinweist, dass die aktuelle operative Profitabilität nicht fortbesteht.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Nike, Lagerbestand je Umsatzdollar: 0,116 im Jahr 2010 und 0,125 im Jahr 2009. General Mills: 0,090 und 0,093.
+- Für Nike wird der Buchwert der Vorräte mit 12,38 Cent je Umsatzdollar angesetzt, einem Vorratsumschlag von 8,08.
+- Dell schreibt, der flexible Bau auf Bestellung habe historisch erlaubt, die Vorräte schnell umzuschlagen, die Bestände zu senken und die neueste Technik rasch zu den Kunden zu bringen. Mit der Entwicklung der Branche nutzt Dell stärker Auftragsfertiger, ausgelagerte Fertigung und neue Vertriebswege, um die Produktzyklen zu verkürzen.
+- Nike bilanzierte die US-Vorräte nach LIFO, Reebok nach FIFO; Nikes Inventory Turnover betrug 8,1 im Jahr 1997 und 8,3 im Jahr 1996, Reeboks 6,6 und 5,8.
+- Nikes Vorräte wuchsen 1997 um 43,8 Prozent auf 1.338,640 Millionen Dollar und 1996 um 47,8 Prozent; Reeboks Vorräte wuchsen 1997 um 3,5 Prozent auf 563,735 Millionen Dollar und sanken 1996 um 14,2 Prozent.
+- Gateway: die Vorräte stiegen von 191,870 auf 315,069 Tausend Dollar, die Fertigwaren von 8.849 auf 62.984 Tausend, während der Umsatz nur von 8.965 auf 9.601 Millionen Dollar wuchs.
+- Regina: die Vorräte stiegen von 11.109 Tausend Dollar 1984 auf 39.135 Tausend 1988, der Umsatz von 67.654 Tausend 1985 auf 181.123 Tausend 1988. Die Firma scheiterte später.
+- Xerox: Vorräte 2.792, 3.269 und 2.961 Millionen Dollar in 1997, 1998 und 1999. In der Kapitalflussrechnung sanken sie 1999 um 68 Millionen, nachdem sie 1998 um 558 und 1997 um 170 Millionen gestiegen waren. Die Restrukturierung 1998 enthielt 113 Millionen Vorratsbelastungen.
 
 ## Unterschiedliche Quellenpositionen
 

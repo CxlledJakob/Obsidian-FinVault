@@ -74,6 +74,24 @@ aktualisiert: 2026-11-29
 - Das Wegfallen der Hedge-Eigenschaft führte in jedem Bärenmarkt zu sehr großen Verlusten und vielen Schließungen.
 - Der Crash 1973 bis 1974 löschte die meisten Hedgefonds aus.
 - Nach Tremont Partners gab es 1984 nur noch 84 Hedgefonds.
+- FASB Statement No. 133 verlangt, die meisten Derivate zum Fair Value in der Bilanz anzusetzen, als Aktivum oder als Verbindlichkeit.
+- Ein Fair-Value-Hedge sichert einen bestehenden Vermögenswert, eine bestehende Schuld oder eine feste Verpflichtung der Firma. Der Erfolg aus der Marktbewertung des Instruments geht ins Nettoergebnis und wird unter bestimmten Bedingungen dort mit dem Erfolg des gesicherten Postens verrechnet.
+- Ein Cashflow-Hedge sichert den Zahlungsstrom eines erwarteten künftigen Geschäfts. Der Erfolg wird in der Eigenkapitalrechnung erfasst und bei Ablauf des Hedges ins Nettoergebnis umgegliedert, wenn das gesicherte Geschäft den Gewinn berührt.
+- Sicherungsgewinne und -verluste werden in späteren Gewinnrechnungen mit den realisierten Erfolgen der gesicherten Posten verrechnet. Sie sind eher latente Erträge oder latente Abgrenzungen und stellen Einkommen dar, das bei Beendigung des Hedges voraussichtlich umgekehrt wird. Sie bleiben in der Eigenkapitalrechnung, damit die ausgewiesene Zahl für das Comprehensive Income erhalten bleibt.
+- Umrechnungsgewinne und -verluste entstehen, wenn Vermögenswerte und Schulden in fremder Währung bei geändertem Kurs in US-Dollar konsolidiert werden. Sie sind von Erfolgen aus Fremdwährungstransaktionen zu trennen. Die meisten Transaktionserfolge stehen im Nettoergebnis, die Umrechnungserfolge im Other Comprehensive Income.
+- Eine Fluggesellschaft kann Ölpreise hedgen, um den Aufwandsschock zu dämpfen, und Währungsrisiko hedgen. Die Gesellschaftsform begrenzt die Haftung.
+- Hedgt eine Goldfirma die Reserven gegen den Goldpreis, kauft der Anleger ein Fördergeschäft mit Kostenrisiko statt ein Förder- und Handelsgeschäft mit Kosten- und Preisrisiko. Hedgt ein nachgelagerter Ölkonzern den Ölpreis, ähnelt die Firma eher einem Vermarktungsunternehmen als einem Ölunternehmen.
+- Eine Firma, die Währungsrisiko hedgt, hat entschieden, dass sie nicht im Devisenhandel ist. Hedgt eine Firma alle Risiken, ähnelt die Anlage eher dem risikofreien Aktivum als einer Aktie.
+- Firmen mit variablem Zins haben höheres Risiko der Fremdkapitalkosten als Firmen mit Festzins. Zinshedges senken dieses Risiko.
+- Der Anleger kann Finanz- und Rohstoffhedges nutzen, um einzelne Expositionen zu schließen, etwa das Zinsrisiko einer hoch gehebelten Ölfirma, während er das Ölpreisrisiko behält.
+- Manche argumentieren, Manager müssten Aktionäre nicht vor Risiko schützen, weil diese sich am Markt selbst schützen und diversifizieren können. Soweit Firmen Risiko steuern, muss der Anleger die Mechanismen kennen und seine eigene Strategie damit mischen.
+- Schlechte Offenlegung der Risikoexposition erzeugt Offenlegungsrisiko. Zu lesen sind die Angaben zu Derivaten und Finanzinstrumenten und die Diskussion im Lagebericht.
+- Risiken zu hedgen ist eine der Strategien, mit denen die Firma Ausfallszenarien verändern kann.
+- Hedging ist kostspielig, und offene Kreditlinien verlangen Gebühren. Der Nutzen niedrigerer Fremdkapitalkosten durch eine geringere Ausfallwahrscheinlichkeit wird gegen diese Kosten abgewogen.
+- Strategieindifferenz: In gut funktionierenden Kapitalmärkten können die Arrangements zur Ausfallvermeidung so bepreist sein, dass sie den Nutzen gleichen. Hedgt die Treasurerin das Ausfallrisiko mit einem Finanzinstrument, spiegelt der Preis des Hedges die Ausfallwahrscheinlichkeit und die Fremdkapitalkosten der Firma.
+- Aktionärsindifferenz: Aktionäre können sich an den Finanzmärkten selbst gegen die Folgen des Ausfalls hedgen und sind dann indifferent dagegen, dass die Firma es für sie tut.
+- Jede Strategie, auch das Hedging, erzeugt eine andere Menge von Ausfallszenarien, ein anderes Value-at-Risk-Profil, eine andere Ausfallwahrscheinlichkeit und damit andere Fremdkapitalkosten.
+- Manche Strategien sind in manchen Szenarien nicht machbar, genannt werden neue Schuld, neues Eigenkapital und das Verlängern einer Kreditlinie.
 
 ## Funktionsweise
 
@@ -167,6 +185,7 @@ aktualisiert: 2026-11-29
 - EUR.GBP ist selbst ein Verhältnis, weil es EUR.USD geteilt durch GBP.USD entspricht.
 - Ein Forward auf eine dividendenlose Aktie, Gt = Pt − K exp[−r(T − t)], erfüllt die Black-Scholes-Differenzialgleichung, weil die Ableitungen ∂Gt/∂t = −r K exp[−r(T − t)], ∂Gt/∂Pt = 1 und ∂²Gt/∂Pt² = 0 die Gleichung identisch machen.
 - Bei Pt = 30 Dollar, K = 28 Dollar, r = 6 Prozent und Restlaufzeit 0,5 liegt die Untergrenze des Calls bei etwa 2,83 Dollar; ein Call zu 2,50 Dollar wird gekauft und die Aktie geshortet, der Zufluss 27,50 Dollar wächst in sechs Monaten auf 28,34 Dollar, und der Mindestgewinn bei Ausübung ist 0,34 Dollar.
+- Nike, Geschäftsjahr bis 31. Mai 2010, nach Steuern: Nettogewinn aus Cashflow-Hedges 87,1 Millionen Dollar bei einem Steueraufwand von 27,8 Millionen; Nettogewinn aus Net-Investment-Hedges 44,8 Millionen bei einem Steueraufwand von 21,2 Millionen; Umgliederung zuvor abgegrenzter Nettogewinne ins Nettoergebnis minus 121,6 Millionen bei einem Steueraufwand von 41,7 Millionen; Umgliederung ineffektiver Hedge-Gewinne minus 3,8 Millionen bei einem Steueraufwand von 1,4 Millionen. In der umgeformten Rechnung bleibt ein Netto-Sicherungsgewinn von 6,5 Millionen Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -51,6 +51,9 @@ aktualisiert: 2026-11-29
 - Die steuerlichen Aussagen beziehen sich auf die USA. Andere Länder haben andere Steuersätze und andere steuerliche Regeln.
 - Der Tax Cuts and Jobs Act von 2017 deckelt bei Unternehmen mit mindestens 25 Millionen Dollar Umsatz den steuerlichen Zinsabzug bis 2021 auf 30 Prozent des EBITDA und ab 2022 auf 30 Prozent des EBIT.
 - Nach den Zahlen für 2017 betrifft die Grenze bis 2021 etwa 15 Prozent und die Grenze ab 2022 etwa 20 Prozent des Russell 3000, jeweils ohne Finanzdienstleister und ohne Immobilien.
+- Maytags Vorstand fürchtete, Whirlpools Übernahmegebot scheitere an den Kartellbehörden, weil der Wettbewerb im Markt für Haushaltsgeräte abnehmen könnte.
+- Whirlpools Angebot war teilweise in Aktien und nicht vollständig in bar.
+- Zu den Geschäftskenntnissen der Fundamentalanalyse gehören die regulatorischen Beschränkungen, neben Produkten, Wissensbasis, Wettbewerb und Management.
 
 ## Funktionsweise
 
@@ -75,6 +78,7 @@ aktualisiert: 2026-11-29
 - Proposition 22 in Kalifornien, November 2020, erlaubte bei Annahme, dass Rideshare- und Lieferfirmen ihre Fahrer weiter als unabhängige Auftragnehmer führen; eine Niederlage hätte die Anstellung als Arbeitnehmer bedeutet, was deutlich teurer ist, und die Aktien von Uber und Lyft stiegen scharf, als die Vorlage durchkam.
 - Die Datenschutzverordnung der Europäischen Union, GDPR, war ab Mai 2018 durchsetzbar; die Compliance-Kosten für Firmen in der EU und den USA werden auf über 280 Milliarden Dollar geschätzt, die Regel sollte die Macht von Technologiekonzernen wie Alphabet, der Mutter von Google, begrenzen, viele kleinere Firmen konnten die Anforderungen aber nicht erfüllen, und Google gewann Marktanteil auf Kosten der Wettbewerber.
 - Honeywell hatte Ende 2000 einen Verkauf an General Electric zu 55 Dollar je Aktie vereinbart; der Deal platzte im Juli 2001 aus regulatorischen Gründen, und zusammen mit der Rezession stand die Aktie bei 35 Dollar, als David Cote im Februar 2002 übernahm.
+- Am 22. August 2005 nahm Maytags Vorstand das Whirlpool-Angebot an und zahlte Ripplewood 40 Millionen Dollar für die Auflösung der früheren Vereinbarung.
 
 ## Unterschiedliche Quellenpositionen
 

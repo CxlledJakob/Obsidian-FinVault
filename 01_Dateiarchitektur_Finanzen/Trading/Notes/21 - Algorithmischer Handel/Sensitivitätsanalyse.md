@@ -39,6 +39,15 @@ aktualisiert: 2026-11-29
 - Ein Lookback am langen Ende dieses Bereichs minimiert Portfolioumschlag und Transaktionskosten.
 - Tabelle 8.5 variiert den GEM-Lookback von 3 bis 12 Monaten, und jede Variante ist dem ACWI bei Sharpe Ratio und maximalem Drawdown überlegen.
 - Auch kommerzielle Momentum-Anwendungen nutzen häufig einen Lookback von 12 Monaten.
+- Die Kennzahlen sind das Werkzeug der Analyse. Der Analyst stellt Was-wäre-wenn-Fragen. Eine vollständige Sensitivität verfolgt die Wirkungen durch alle Bestimmungsgründe der RNOA, also Umsatz, Margen und Asset Turnovers.
+- Die Maße sind so verschachtelt, dass jede Änderung eines Margentreibers auf der untersten Ebene direkt bis zur Eigenkapitalrendite durchschlägt, wenn das Rechenschema der Abbildung folgt.
+- Die Sensitivität zeigt, wie RNOA und ROCE sich ändern, wenn einzelne Treiber sich ändern, und damit die Ergebnisse unter verschiedenen Szenarien. Die Risikoanalyse besteht darin, diese Ergebnisse zu verstehen. Dieselbe Übung simuliert das Management: wie sich die Firma anders führen ließe und was dann mit Rentabilität und Treibern geschähe.
+- Steht die Proforma in einem Tabellenblatt, ändert der Analyst die Treiber und sieht, wie sich der Wert verschiebt. Das ist sein Werkzeug der Sensitivitätsanalyse und zugleich ein Werkzeug der Risikoanalyse, ausgeführt in Kapitel 19.
+- Die Sensitivität beantwortet, wie eine andere Umsatzwachstumsrate, eine andere Marge oder ein anderer Asset Turnover die Proforma und den Wert ändern.
+- Die Szenarioanalyse ist das Gegenstück des Bewertungsrasters aus der einfachen Prognose, jetzt auf der vollen Proforma. Jede Proforma unter einer anderen Bedingung ist ein Szenario.
+- Gefragt wird zum Beispiel, wie Wert und Proforma aussehen, wenn das Umsatzwachstum 4 statt 5 Prozent beträgt oder die Gewinnmarge auf 6 Prozent fällt.
+- Im Tabellenblatt genügt das Ändern der Eingaben. Die Spanne der Ausgänge zeigt Aufwärts- und Abwärtspotenzial und ist ein Werkzeug für das fundamentale Risiko in Kapitel 19.
+- Die Sensitivitätsanalyse der einfachen Prognose gibt ein erstes Gefühl für den Preis. Die Proforma erweitert sie um Szenarien, die neben den Abschlusszahlen auch die übrigen Informationen aufnehmen.
 
 ## Funktionsweise
 
@@ -75,6 +84,10 @@ aktualisiert: 2026-11-29
 - Am selben 8-Tage-Chart sind drei Bereiche markiert, in denen der Indikator unruhig wurde und Momentumumkehrsignale gab, die innerhalb von ein oder zwei Bars wieder umgekehrt wurden.
 - Beim 13-Tage-Lookback erreichte der Indikator bei den meisten Momentumumkehren die Overbought- oder Oversold-Zone, die Umkehren lagen innerhalb weniger Bars zu den Preishochs und -tiefs, und zwischen den Zonen gab es keine falschen Momentumumkehren.
 - Von den drei Lookback-Perioden 8, 13 und 21 Tage war für diese Daten die mit 13 Tagen die beste.
+- Stiege Nikes Forderungsumschlag bei gleichem Umsatz von 6,85 auf das Niveau von General Mills von 15,15, sänken die durchschnittlichen Forderungen um 1.395 Millionen auf 1.255 Millionen Dollar, der Asset Turnover von 3,21 auf 4,19 und die RNOA von 29,6 auf 40,0 Prozent. Das gilt nur, wenn kürzere Zahlungsziele Umsatz und Margen nicht ändern.
+- Fällt Nikes Bruttomarge von 46,3 auf 44,9 Prozent, sinkt sie nach Steuern bei 36,3 Prozent Steuersatz um 0,89 Punkte. Die Nachsteuer-Gesamtmarge fällt von 9,54 auf 8,65 Prozent, die RNOA von 30,6 auf 27,8 Prozent.
+- Erhöht General Mills die Werbung um 200 Millionen auf 1.109 Millionen Dollar und gewinnt 1.200 Millionen Umsatz bei unveränderter Bruttomarge von 39,7 Prozent, entstehen 476 Millionen zusätzliche Bruttomarge. Abzüglich der zusätzlichen Werbung bleiben 276 Millionen Vorsteuergewinn und 173 Millionen nach Steuern. Die Marge steigt auf 8,4 Prozent. Wachsen Forderungen, Lager und sonstige Nettoaktiva proportional, bleibt der ATO bei 1,27 und die RNOA wird 10,7 Prozent. Wären die Zusatzumsätze margenärmer, fiele die RNOA geringer aus.
+- Der Nike-Analyst hält das Modell bereit, um Proforma und Wert zu ändern, wenn neue Information kommt. Nach dem höheren operativen Gewinn 2005 von 1.209 Millionen Dollar setzt er den Wert von 76,20 auf 82 Dollar. Zusätzlich prüft er, wie empfindlich der Wert auf andere Zukunftsszenarien reagiert, darunter steigende Zinsen, die die 8,6 Prozent Kapitalkosten heben.
 
 ## Unterschiedliche Quellenpositionen
 

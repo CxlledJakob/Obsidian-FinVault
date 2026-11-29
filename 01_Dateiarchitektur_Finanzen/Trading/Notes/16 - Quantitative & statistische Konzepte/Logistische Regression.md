@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Logistische Regression
@@ -22,6 +22,15 @@ aktualisiert: 2026-11-05
 
 ## Kernaussagen
 
+- Neben der multiplen Diskriminanzanalyse ist die Logit-Analyse ein übliches Verfahren, die Gewichte eines Kredit-Scores zu bestimmen.
+- Die Logit-Analyse beruht auf anderen statistischen Annahmen als die Diskriminanzanalyse und liefert einen Score zwischen null und eins, der die Ausfallwahrscheinlichkeit angibt.
+- Ohlson, Journal of Accounting Research, Frühjahr 1980, gibt ein frühes Logit-Modell der Insolvenz. Die Größe ist der natürliche Logarithmus des Gesamtvermögens geteilt durch den impliziten BSP-Preisdeflator mit Basis 100 im Jahr 1978.
+- Der Working-Capital-Flow ist der Cashflow aus der Geschäftstätigkeit plus Änderungen der übrigen Working-Capital-Posten.
+- Der Score y wird mit e ungefähr 2,718282 in eine Insolvenzwahrscheinlichkeit transformiert.
+- Die im Text abgedruckten Koeffizienten sind 1,32, 0,407 auf die Größe, 6,03 auf Gesamtverbindlichkeiten zu Gesamtvermögen, 1,43 auf Working Capital zu Gesamtvermögen, 0,0757 auf kurzfristige zu gesamten Umlaufgrößen, 2,37 auf den Nettogewinn zu Gesamtvermögen, 1,83 auf den Working-Capital-Flow zu den Gesamtverbindlichkeiten, 0,285 auf negativen Gewinn in den letzten zwei Jahren, 1,72 darauf, dass die Verbindlichkeiten das Vermögen übersteigen, und 0,521 auf die Gewinnänderung relativ zur Summe der Absolutbeträge des aktuellen und des vorigen Gewinns.
+- Ein Cutoff von 0,038 minimierte bei Ohlson die Gesamtzahl der Fehler vom Typ I und Typ II, unter der Annahme gleich teurer Fehler.
+- Die Schätzungen sind alt und neu zu schätzen. Nicht-Accounting-Information kann eingehen. Konditionale Modelle können sich zwischen Rezession und Boom unterscheiden.
+- Logit-Scores und Z-Scores ergänzen das Urteil des Analysten. Kombinierte Scores sind typischerweise ein Rang von eins bis sieben oder eins bis neun.
 
 ## Funktionsweise
 

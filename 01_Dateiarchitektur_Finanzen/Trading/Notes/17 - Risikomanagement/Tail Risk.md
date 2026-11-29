@@ -83,6 +83,24 @@ aktualisiert: 2026-11-29
 - Ein Anstieg der Nominalzinsen auf historisch normale 6 Prozent könnte lange Anleihen um 50 Prozent im Kurs fallen lassen und gilt als großes künftiges Risiko von Risk-Parity-Programmen mit deutlich über 50 Prozent Festzins.
 - Leptokurtosis bedeutet ein spitzes Mittel mit dicken Rändern und eine hohe Wahrscheinlichkeit extremer Ereignisse.
 - Kurtosis beschreibt die Flachheit einer Verteilung und die Dicke der Ränder; höhere Kurtosis bedeutet eine größere Wahrscheinlichkeit extremer Renditen.
+- Downside Risk ist die Chance sehr schlechter Renditen, grob mehr als zwei Standardabweichungen unter dem Mittel. Das Aufwärtspotenzial von Aktien liegt in der Größenordnung von 100 Prozent und mehr.
+- Die Wahrscheinlichkeit, in die Ränder zu fallen, ist bei Aktienrenditen höher als unter der Normalverteilung. Modelle, die auf der Normalverteilung aufsetzen, sind deshalb mit Vorsicht zu verwenden.
+- 1930 fiel der Markt um 25 Prozent, 1931 um 43 Prozent, 1937 um 35 Prozent und 1974 um 26 Prozent. Am Black Monday im Oktober 1987 fiel er an einem Tag um 29 Prozent. 2008 verlor der S&P 500 auf das Jahr 37,0 Prozent.
+- Auf der anderen Seite rentierte der Markt 1933 mit 54 Prozent, 1935 mit 48, 1954 mit 53, 1958 mit 43, 1995 mit 38 und 1997 mit 34 Prozent.
+- 2002 rentierten alle Titel im schlechtesten 2,5 Prozent der 1.000 größten US-Firmen schlechter als minus 69 Prozent, 2001 schlechter als minus 66 Prozent und 2000 schlechter als minus 74 Prozent.
+- Diversifikation beseitigt die Chance großer positiver und negativer Renditen nicht, und diese Chance ist größer, als die Normalverteilung vorhersagt.
+- Das Zusammenwirken von Umsatz-, Margen-, Umschlags- und Finanzierungsrisiko erhöht die Wahrscheinlichkeit extremer Renditen und kann erhebliche Notlage oder Scheitern erzeugen.
+- Die hier entwickelte Value-at-Risk-Analyse der fundamentalen Szenarien ist nicht das VaR eines Handelportfolios.
+- Extreme Tail-Ereignisse werden selten beobachtet. Ihr Effekt auf den Aktienkurs lässt sich mit Szenarien modellieren, auch über Horizonte von drei oder fünf Jahren.
+- Eine fettsschwänzige Verteilung hat eine höhere Wahrscheinlichkeit extremer hoher und niedriger Ausgänge als die Normalverteilung.
+- Downside-Risiko ist die Wahrscheinlichkeit, extrem niedrige Renditen zu erhalten. Upside-Potenzial ist die Wahrscheinlichkeit, extrem hohe Renditen zu erzielen.
+- Anpassungsoptionen begrenzen das Downside-Risiko. Wachstumsoptionen erzeugen Upside-Potenzial.
+- Das Value-at-Risk-Profil von Firma A ähnelt der fettsschwänzigen, rechtsschiefen Verteilung der Aktienrenditen. Fundamentalanalyse legt die Treiber offen, statt eine Normalverteilung anzunehmen.
+- Standardabweichung und Asset-Pricing-Modelle erfassen das Risiko extremer Renditen nicht, das die Fundamentalanalyse anzeigt und das in Aktienrenditen beobachtet wird.
+- Operating Leverage und die Flexibilität des Asset Turnover bestimmen das Downside-Risiko und belohnen es zugleich mit Upside-Potenzial.
+- Bei dauerhaft negativer operativer Rendite und beschränkter Haftung ist der Verlust auf 100 Prozent der Investition begrenzt. Der negative Wert entspricht dem eingesetzten Nettobetriebsvermögen.
+- Die Webseite des Kapitels vertieft extreme Renditen, Tail Risk und die Frage, wie Downside-Risiko mit Upside-Potenzial belohnt wird.
+- Eine Anpassungsoption ist die Fähigkeit, das Geschäft nach einem schlechten Ausgang zu ändern, etwa durch Liquidation oder Wechsel in andere Produkte. Eine Wachstumsoption ist die Fähigkeit, Vermögen und Gewinne auszuweiten, wenn eine Chance entsteht.
 
 ## Funktionsweise
 

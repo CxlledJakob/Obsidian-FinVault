@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/25 - Unternehmenskennzahlen/25 - Unternehmenskennzahlen|25 - Unternehmenskennzahlen]]"
 weitere_hauptthemen: []
 unterthema: "Bilanz"
@@ -10,19 +10,27 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Current Ratio
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Die Current Ratio ist das Umlaufvermögen geteilt durch die kurzfristigen Verbindlichkeiten.
+- Die Current Ratio ist Current assets / Current liabilities, im Formelanhang zu Kapitel 19 auf Seite 685.
 
 ## Kernaussagen
 
+- Eine Current Ratio unter 1,0 kann für eine Firma mit großen Vorräten und Forderungen unzureichend, für eine Firma ohne Vorräte und Forderungen aber ausreichend sein.
+- Eine niedrige Zinsdeckung bei hoher Current Ratio kann etwas anderes bedeuten als eine niedrige Zinsdeckung bei niedriger Current Ratio. Deshalb wird ein zusammengesetzter Kredit-Score gebraucht.
+- Beaver zeigt, dass die Current Ratio später gescheiterter Firmen schon Jahre vor dem Ausfall unter der nicht gescheiterter Firmen liegt und sich mit Annäherung der Insolvenz verschlechtert.
+- Die Current Ratio ist in veröffentlichten Kreditmodellen neben Vermögensgröße, Zinsdeckung und Gewinnvariabilität aufgetaucht.
+- Fünf typische Posten des Umlaufvermögens sind Kasse, kurzfristige Anlagen, Forderungen, aktive Rechnungsabgrenzung und Vorräte. Vorräte haben gewöhnlich die längste Frist bis zum Cash.
+- Drei typische kurzfristige Verbindlichkeiten sind Lieferantenverbindlichkeiten, kurzfristige Schuld und abgegrenzte Schulden. Alle drei liegen typischerweise nahe an ihrem Cash-Wert.
+- Der Index führt Current assets auf den Seiten 684–685, Current liabilities auf Seite 685 und die Current Ratio auf Seite 685.
+- Liquiditätskennzahlen stehen im Index auf den Seiten 684–686, Liquidity stock measures auf Seite 685.
 
 ## Funktionsweise
 

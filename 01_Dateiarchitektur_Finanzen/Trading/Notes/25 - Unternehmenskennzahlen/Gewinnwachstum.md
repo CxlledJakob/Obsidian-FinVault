@@ -18,6 +18,9 @@ aktualisiert: 2026-11-29
 
 ## Kurzdefinition
 
+- Anormales Gewinnwachstum ist Gewinnwachstum über das normale Wachstum hinaus, und normales Wachstum ist Wachstum mit einer Rate gleich der geforderten Rendite.
+- Eine Wachstumsfirma kann Residualgewinne steigern. Residualgewinn ist Gewinn minus der geforderten Rendite auf das Eigenkapital der Vorperiode. Übergewinnwachstum ist gleich der Änderung der Residualgewinne. Kein Residualgewinnwachstum bedeutet Übergewinnwachstum von null, also eine Firma ohne Wachstum.
+- Eine Wachstumsfirma kann ihre Residualgewinne steigern. Dazu gehören nachhaltig wachsender Umsatz, hohe oder steigende Core-Gewinnmargen und ein hoher oder sich verbessernder Asset Turnover. Wachstum aus finanziellem Hebel ist davon zu trennen.
 
 ## Kernaussagen
 
@@ -114,9 +117,160 @@ aktualisiert: 2026-11-29
 - Warren Buffett: Wachstum ist nur eine Komponente der Wertgleichung, gewöhnlich ein Plus und manchmal ein Minus.
 - Aktien von Firmen mit ausgezeichneten langfristigen Aussichten liefern nicht immer überlegene Aktionärsrenditen. Ist die Leistung im Kurs voll vorweggenommen, ist die vom Markt geforderte Rendite zu erwarten.
 - Growth-Manager konzentrieren sich auf Firmen, die Umsatz und Gewinn schnell steigern und in der Regel zu hohen Kurs-Gewinn-Verhältnissen notieren.
+- Die Wachstumsprognosen der Analysten waren gegen die Vergangenheit hoch. Sie hielten fest, Firmen könnten außergewöhnliches Umsatz- und Gewinnwachstum lange durchhalten. Die langfristigen Wachstumsraten für drei bis fünf Jahre sind in Boomzeiten typischerweise zu optimistisch. Die Historie sagt, dass hohe Wachstumsraten gewöhnlich recht schnell auf durchschnittliche Raten zurückfallen.
+- In der Blase wurden Gewinne für unwichtig erklärt. Die meisten Internetfirmen wiesen Verluste aus, und Analysten sagten, es komme auf das Geschäftsmodell an. Beides ist wichtig. Eine Firma muss Gewinne erwirtschaften, und selbst bei gegenwärtigen Verlusten braucht es vernünftige Szenarien, in denen Gewinne entstehen. Die in der Blase ausgewiesenen Verluste der Dotcom-Firmen waren ein guter Indikator des Ausgangs. Viele überlebten nicht.
+- Analysten wechselten vom Fokus auf Kurs-Gewinn-Verhältnis und Gewinnwachstum zum Kurs-Umsatz-Verhältnis und zum Umsatzwachstum. Umsatzwachstum ist wichtig, aber der Umsatz muss am Ende Gewinne erzeugen.
+- Penman warnt davor, zu viel für Wachstum und zu viel für Gewinnwachstum zu zahlen. Das Wachstumskapitel warnt vor Wachstum, trennt nachhaltige Gewinne und das Kern-Betriebsergebnis und führt Wachstum auf Profitabilität und operativen Leverage zurück. Ein späterer Abschnitt behandelt, dass Leverage Gewinnwachstum erzeugt.
+- Wissen muss Güter und Dienste erzeugen, diese müssen Umsatz erzeugen, und der Umsatz muss Gewinn erzeugen. Wissenswerte müssen bezahlt werden. Die Frage ist, ob nach der Bezahlung des Wissens noch gute Gewinne bleiben.
+- Ein Kurs-Gewinn-Verhältnis zeigt die Erwartung des Marktes für das künftige Gewinnwachstum. Spekulation über Wachstum ist einer der Hauptgründe für die Überbewertung von Aktien. Eine Bewertung braucht Schutz davor, zu viel für Wachstum zu zahlen, und muss die Wachstumsspekulation des Marktes infrage stellen.
+- In der Gewinnwachstumsanalyse ist der Wert gleich den kapitalisierten Gewinnen plus dem Barwert des erwarteten abnormalen Gewinnwachstums.
+- Gegenwärtige Umsätze werden anders gewichtet als Prognosen langfristiger Wachstumsraten. Prognosen für ein oder zwei Jahre werden anders behandelt als Prognosen für die ferne Zukunft. Eine Aktienbewertung, die vom langen Horizont abhängt, gilt als spekulativ.
+- Bei Kimberly-Clark lagen am 31. März 2011 die Konsens-Wachstumsraten des Gewinns bei 3,5 Prozent im laufenden Quartal, 2,5 Prozent im nächsten Quartal, 6,4 Prozent im laufenden Jahr und 7,4 Prozent im nächsten Jahr. Die vergangenen fünf Jahre brachten 4,53 Prozent pro Jahr, die nächsten fünf Jahre werden mit 9,10 Prozent pro Jahr angesetzt, gegen 13,07 Prozent in der Branche, 13,83 Prozent im Sektor und 10,18 Prozent im S&P 500.
+- Die durchschnittliche Gewinnschätzung für Kimberly-Clark lag für das Jahr bis Dezember 2011 bei 4,98 Dollar, Spanne 4,94 bis 5,04 bei 16 Analysten, nach 4,68 Dollar im Vorjahr, und für das Jahr bis Dezember 2012 bei 5,35 Dollar, Spanne 5,24 bis 5,41 bei 15 Analysten, nach 4,98 Dollar.
+- David D. Alger prognostizierte für America Online im Jahr 2004, fünf Jahre nach dem Bericht zum 30. Juni 1999, 16 Milliarden Dollar Umsatz und eine Nachsteuer-Gewinnmarge auf den Umsatz von 26 Prozent. Der Gewinn 1999 betrug 762 Millionen Dollar oder 0,73 Dollar je Aktie.
+- Das Kurs-Gewinn-Verhältnis bildet das erwartete Gewinnwachstum ab. Wer deutlich mehr künftige als laufende Gewinne erwartet, soll ein hohes Verhältnis ansetzen, wer niedrigere künftige Gewinne erwartet, ein niedriges.
+- Die Fundamentalanalyse beurteilt das erwartete Gewinnwachstum, um das innere Kurs-Gewinn-Verhältnis zu schätzen, und stellt es dem Verhältnis des Marktes gegenüber.
+- Die bilanzielle Erfassung hinkt dem inneren Wert hinterher. Umsätze und die daraus gematchten Gewinne werden erst gebucht, wenn ein Kunde gewonnen ist, während der Markt die erwarteten künftigen Gewinne schon einpreist.
+- Neue Produkte, Strategien, Investitionspläne und Führungswechsel gehen in den Marktpreis der erwarteten Gewinne ein, berühren den laufenden Gewinn aber nicht.
+- Gewinnwachstum schafft nicht schon Wert. Eine Firma kann die Gewinne steigern, indem sie mehr investiert; verdient diese Investition nicht über der geforderten Rendite, wachsen die Gewinne und nicht der Wert.
+- Der Markt belohnt Gewinnwachstum mit einem höheren Kurs, Analysten empfehlen Wachstumsfirmen, und Momentum-Anleger treiben die Kurse weiter. Wachstum gilt nur mit dem Vorbehalt, dass der Anleger nicht für Wachstum zahlt, das keinen Wert schafft.
+- Zahlt ein Käufer den fairen Wert für eine Übernahme, kann die Übernahme viel Gewinn hinzufügen und trotzdem keinen Wert schaffen, weil die Investition nur die geforderte Rendite verdient.
+- Zahlt der Käufer zu viel, kann er Wert zerstören und zugleich das Gewinnwachstum erhöhen.
+- Im Beispiel mit einer Kapitalerhöhung von 50 Millionen Dollar im Jahr 1, angelegt zu 10 Prozent bei 10 Prozent geforderter Rendite, steigen die Gewinne ab Jahr 2, die Residualgewinne und der Wert von 133,71 Millionen Dollar bleiben unverändert.
+- Die langfristige Wachstumsrate ist der unsicherste Teil der Bewertung. Wachstum bis zum Horizont einfach fortzuschreiben oder eine Rate anzunehmen ist unklug; zu prüfen ist die Information, die die Rate trägt.
+- Fundamentalanleger sehen Wachstum als riskant. Ohne Eintrittsbarrieren kann Wettbewerb es wegkonkurrieren. Das Risiko des Investierens ist, zu viel zu zahlen, und das läuft oft darauf hinaus, zu viel für Wachstum zu zahlen.
+- Der Markt überreizt Wachstumsaussichten, und die meisten Blasen bilden sich um übertriebene Wachstumserwartungen.
+- Die Wachstumsrate des Residualgewinns nach dem Horizont muss unter den Kapitalkosten liegen, sonst explodiert der Endwert. Dauerhaftes Wachstum des Residualgewinns über den Kapitalkosten ergäbe einen unendlichen Preis.
+- Man zahlt nur für Cum-Dividend-Gewinnwachstum, das über der geforderten Rendite liegt. Wachstum aus einer Investition, die nur die geforderte Rendite verdient, schafft keinen Wert.
+- Das Sparkonto wächst bei Thesaurierung mit 5 Prozent im Jahr und bei voller Ausschüttung ex-dividend mit null. Der Wert ist in beiden Fällen 100 Dollar, weil die wiederangelegten Gewinne nur die geforderten 5 Prozent verdienen.
+- Auf Cum-Dividend-Basis wachsen beide Fassungen mit 5 Prozent. Dieses Wachstum wird nicht bezahlt, weil es nicht über der geforderten Rendite liegt.
+- Normales Gewinnwachstum ist Wachstum mit einer Rate gleich der geforderten Rendite. Nur der Teil des Cum-Dividend-Gewinns darüber ist anormales Gewinnwachstum.
+- Beim Prognostizieren ist das Cum-Dividend-Wachstum zu verwenden. Ex-Dividend-Wachstum lässt den Wert aus der Wiederanlage der Dividenden aus.
+- Hohe Kurs-Gewinn-Verhältnisse, sogenannte Wachstumsaktien, waren in Blasenphasen lohnend, weil Begeisterung für Wachstum und danach Momentum die Kurse und die Verhältnisse weiter nach oben treiben.
+- Über alle Phasen werden die Wachstumserwartungen nicht eingelöst: Aktien mit hohem Kurs-Gewinn-Verhältnis haben niedrigere Renditen geliefert als solche mit niedrigem Verhältnis und niedrigere Renditen als breite Indizes.
+- Eine tragfähige Bewertung bepreist Gewinnwachstum, aber nicht Wachstum, das keinen Wert schafft, und legt typischerweise weniger Gewicht auf spekulative langfristige Fortführungswerte.
+- Die historische Gewinnwachstumsrate des S&P 500 von etwa 8,5 Prozent ist eine Ex-Dividend-Rate. Bei etwa 45 Prozent Ausschüttung beträgt das Cum-Dividend-Wachstum etwa 13 Prozent und liegt über einer geforderten Rendite von 10 Prozent.
+- Ein Vermögenswert ist nur dann mehr wert als seine kapitalisierten Gewinne, wenn die Cum-Dividend-Gewinne schneller wachsen als die geforderte Rendite. Nur dieses Wachstum schafft Wert.
+- Die Ausschüttung ist irrelevant, weil das Cum-Dividend-Wachstum unabhängig von der Dividende dasselbe ist. Ex-Dividend-Wachstum ignoriert den Wert aus der Wiederanlage.
+- Anormales Gewinnwachstum ist immer gleich der Veränderung des Residualgewinns. Kein anormales Wachstum zu prognostizieren ist dasselbe, wie einen konstanten Residualgewinn zu prognostizieren.
+- Cum-Dividend-Wachstum genau mit der geforderten Rendite ist normales Wachstum und lässt den Residualgewinn unverändert. Wachstum darüber ist Wachstum des Residualgewinns.
+- Eine Firma kann das Kurs-Gewinn-Verhältnis nur heben, wenn die Gewinne schneller wachsen als die geforderte Rendite. Das ist dasselbe wie: der Residualgewinn muss wachsen, damit das Kurs-Buchwert-Verhältnis steigt.
+- Analysten sprechen von Ex-Dividend-Wachstumsraten, nicht von Cum-Dividend-Raten. Prognosen des Wachstums je Aktie unterschätzen deshalb typischerweise das Wachstum, das ein Anleger bewertet, wenn Dividenden gezahlt werden.
+- Im Beispiel wächst der Ex-Dividend-Gewinn mit 3 Prozent, der Cum-Dividend-Gewinn mit 10,57 Prozent und das anormale Gewinnwachstum mit 3 Prozent, bei 10 Prozent geforderter Rendite und 76 Prozent Ausschüttung.
+- Ford 2002: zwei Jahre voraus wurden 0,65 Dollar Gewinn je Aktie prognostiziert, die Dividende betrug 40 Cent, bei 10 Prozent war die Cum-Dividend-Prognose 0,69 Dollar und die Wachstumsrate 60,5 Prozent. Diese Rate kam aus einem besonders schlechten Forward-Jahr und war nicht haltbar; über fünf Jahre prognostizierten die Analysten nur 5 Prozent im Durchschnitt.
+- Das Modell des anormalen Gewinnwachstums heißt auch Ohlson-Juettner-Modell, nach J. A. Ohlson und B. E. Juettner-Nauroth, Expected EPS and EPS Growth as Determinants of Value, Review of Accounting Studies, Juli bis September 2005, Seiten 349 bis 365.
+- Wachstumsraten in einer Bewertung sind spekulativ. Die langfristige Wachstumsrate ist nicht bekannt oder nur mit erheblicher Unsicherheit zu schätzen.
+- Die Spekulation sitzt im Wachstum und besonders im Fortführungswert, der die Wachstumsrate enthält. Eine spekulative Wachstumsrate einzusetzen und für Wachstum zu viel zu zahlen, ist leicht.
+- Graham, The Intelligent Investor, 4. Auflage 1973, Seiten 315 bis 316: Präzise Formeln mit höchst ungenauen Annahmen können praktisch jeden noch so hohen Wert rechtfertigen. Gemeint ist das fortgesetzte künftige Wachstum.
+- Sell-Side-Banker können fast jede Wachstumsrate und jede geforderte Rendite wählen, um die gewünschte Due-Diligence-Bewertung zu stützen. Buy-Side-Anleger setzen die langfristige Wachstumsrate nicht als Annahme.
+- Märkte sind in Boomzeiten zu begeistert von Wachstum und in schwachen Zeiten zu pessimistisch.
+- Höhere implizite Residualgewinn-Wachstumsraten des S&P 500 gingen mit niedrigeren Folgerenditen einher. Die Korrelation beträgt −0,25 für ein Jahr, −0,26 für zwei Jahre und −0,33 für drei Jahre. Gegen die Überschussrendite über die zehnjährige Staatsanleihe, die veränderte Zinsen berücksichtigt, beträgt sie für ein Jahr −0,14.
+- Die Bewertung ohne Wachstum setzt die Wachstumsrate auf 1,0. Die Residualgewinne nach zwei Jahren laufen ohne weiteres Wachstum weiter. Der darüber liegende Teil des Preises ist der Wert des spekulativen Wachstums.
+- Ein Auslaufen des Wachstums mischt die kurze Rate und die langfristige Rate mit Gewichten, die sich zu eins addieren, und setzt die Mischung rekursiv fort.
+- Im Beispiel mit Buchwert 100 Dollar und Residualgewinn 2,36 Dollar ergibt 3 Prozent Wachstum bei 10 Prozent Kapitalkosten einen Wert von 133,71 Dollar. Ein Preis von 147,2 Dollar enthält 5 Prozent langfristiges Residualgewinnwachstum.
+- Für den S&P 500 im Mai 2011 stecken bei Index 1357, Buchwert 588, Forward-Gewinn 98,76 und 9 Prozent geforderter Rendite 3 Prozent Residualgewinnwachstum im Kurs. Liegt die eigene Erwartung beim historischen BIP-Wachstum von 4 Prozent, ist der Index unterbewertet.
+- Google, Kurs 535 Dollar im Mai 2011: Die implizite Residualgewinn-Wachstumsrate nach 2012 beträgt 4,7 Prozent pro Jahr. Der zugehörige Pfad des Wachstums des Gewinns je Aktie trennt die Kaufzone oberhalb von der Verkaufszone unterhalb.
+- Google weist für 2012 ein Residualgewinnwachstum von 11,3 Prozent und ein Wachstum des Gewinns je Aktie von 16,5 Prozent aus. Gewichte 0,8 und 0,2 auf 11,3 Prozent und auf 4 Prozent liefern für 2013 eine Rate von 9,84 Prozent, für 2014 von 8,67 Prozent und einen Wert von 570,32 Dollar. Gewichte 0,9 und 0,1 liefern 657,84 Dollar. Die im Kurs von 535 Dollar steckenden Gewichte sind 0,684 und 0,316.
+- Ein Fade-Muster ist das Muster, das eine Größe auf dem Weg von der Gegenwart oder der nahen Zukunft in die sehr lange Frist annimmt.
+- Die implizite Gewinnwachstumsrate ist die im Marktpreis steckende Prognose des Gewinnwachstums. Die implizite Residualgewinn-Wachstumsrate ist die im Preis steckende Wachstumsrate der Residualgewinne.
+- Wachstum ist riskant.
+- Überdurchschnittlich hohes Wachstum läuft langfristig auf das durchschnittliche Wachstum der Wirtschaft aus. Wie schnell eine Rate von 16 Prozent auf ein BIP-Wachstum von 4 Prozent ausläuft, ist die offene Größe.
+- Modelle auf Residualgewinn und auf abnormalem Gewinnwachstum schützen davor, für Gewinnwachstum aus Investitionen ohne Wertbeitrag zu zahlen, und davor, für Wachstum zu zahlen, das nur die Bilanzierung erzeugt. Vor der eigenen leichtfertigen Spekulation schützen sie nicht.
+- Fünfjahresraten der Analysten sind notorisch ungenau und werden verworfen. Mittelfristprognosen bis fünf Jahre sind notorisch optimistisch, besonders bei heißen Aktien, und werden nicht als Anker benutzt.
+- Um dem Buchwert Wert hinzuzufügen, sind künftige Residualgewinne zu prognostizieren. Um den kapitalisierten Gewinnen Wert hinzuzufügen, ist abnormales Gewinnwachstum zu prognostizieren. Beides läuft auf dasselbe hinaus.
+- Netflix notierte 2011 bei 157 Dollar und einem Forward-KGV von 42, mit Prognosen von 3,71 Dollar und 4,84 Dollar Gewinn je Aktie auf einen Buchwert von 5,50 Dollar und ohne Dividende. Das im Preis steckende Wachstum gilt als Risiko, die geforderte Rendite wird mit 11 Prozent angesetzt.
+- Cisco wurde Anfang 2000 mit einem KGV über 130 und einer Marktkapitalisierung von über einer halben Billion Dollar gehandelt, höher als Microsoft. Nach der Blase verlangsamte sich das Wachstum. Der Umsatz erreichte 2008 39,5 Milliarden Dollar und lag 2009 bei 36,2 Milliarden. Der Gewinn je Aktie fiel von 1,35 auf 1,05 Dollar.
+- Bei Nike wuchs der operative Gewinn aus dem Umsatz nach Steuern über die fünf Jahre bis 2010 um 57,3 Prozent und das Comprehensive Income um 39 Prozent. Der Index 2010, Basis 100 im Jahr 2005, steht bei 157,3 beziehungsweise 139,0. Die Basisbeträge 2005 sind 1.215 Mio. Dollar operativer Gewinn aus dem Umsatz nach Steuern und 1.261 Mio. Dollar Comprehensive Income.
+- In der Trendanalyse der Gewinn- und Verlustrechnung sind Umsatz, operativer Gewinn aus dem Umsatz und Comprehensive Income von besonderem Interesse. Die Zeilenindizes zeigen, woher das Wachstum kommt, die Änderungen von Jahr zu Jahr, welche Perioden am meisten beigetragen haben.
+- Die Prognose des Wachstums ist ein kritischer und vermutlich der unsicherste Teil der Kurs-Buchwert- und der Kurs-Gewinn-Bewertung. Zuerst ist die im Marktpreis steckende Wachstumsprognose zu verstehen und dann mit der eigenen Prognose zu konfrontieren.
+- Analysten sprechen oft von der Fähigkeit einer Firma, die Gewinne zu steigern. Gewinnwachstum ist für die Bewertung kein gültiges Wachstumskonzept, weil Firmen Gewinne steigern können, ohne Wert zu schaffen.
+- Maßgeblich sind das Wachstum der Residualgewinne und das Wachstum der Übergewinne. Residualgewinnwachstum beurteilt das Kurs-Buchwert-Verhältnis, Übergewinnwachstum das Kurs-Gewinn-Verhältnis. Beide erkennen, ob aus dem Gewinnwachstum Wert hinzukommt.
+- Die Wachstumsanalyse ist die Analyse der Bestimmungsgründe des Wachstums der Residualgewinne. Ob eine Firma Residualgewinne halten und steigern kann, steht im Kern der Frage nach einem dauerhaften Wettbewerbsvorteil. Die Beurteilung nachhaltiger Gewinne ist deshalb zentral.
+- Null Übergewinnwachstum bedeutet kein Wachstum der Residualgewinne, positives Übergewinnwachstum positives Wachstum. Die normale Kurs-Gewinn-Bewertung lässt sich durch die Prognose von Übergewinnwachstum null oder durch die Prognose keines Residualgewinnwachstums herleiten.
+- Das Kurs-Gewinn-Verhältnis hängt positiv mit dem künftigen Gewinnwachstum und negativ mit dem laufenden Gewinnwachstum zusammen. Das ist der Molodovsky-Effekt, nach Nicholas Molodovsky in den 1950er Jahren. Firmen mit hohem KGV haben typischerweise jetzt fallende und später zurückkommende Gewinne. Firmen mit niedrigem KGV haben große laufende Zuwächse, die danach nicht anhalten.
+- Das Kurs-Buchwert-Verhältnis ist nicht der Fokus für Wachstum. Ein hohes KBV kann mit fallenden Residualgewinnen einhergehen, ein niedriges mit wachsenden. Eine Pharmafirma kann wegen nicht bilanzierter Forschungsaktiva ein hohes KBV und zugleich negatives Residualgewinnwachstum haben.
+- Das Wachstum der Eigenkapitalinvestition, das zusammen mit der Eigenkapitalrendite die Residualgewinne wachsen lässt, kommt primär aus dem Umsatzwachstum, daneben aus der Änderung der Nettobetriebsaktiva je Umsatz und aus der Finanzierung dieser Investition.
+- Wegen des transitorischen Effekts kann ein Kurs-Gewinn-Verhältnis hoch sein, ohne dass nach dem Auslaufen des Effekts viel Wachstum bleibt. Für die Prognose ist das Core-Ergebnis zu verwenden.
+- Gewinnwachstum an sich schafft keinen Wert, nur abnormales Wachstum über das vom Kapitalkostensatz geforderte Wachstum. Ist dieses abnormale Wachstum null, ist das Eigenkapital nur der kapitalisierte Forward-Gewinn wert.
+- Abnormales Gewinnwachstum kommt nicht aus der Finanzierung. Schulden verdienen erwartungsgemäß genau die geforderte Fremdkapitalrendite, das Residualeinkommen der Finanzierung ist null, und damit ist auch seine Änderung null.
+- Abnormales Gewinnwachstum ist immer gleich der Änderung des Residualeinkommens. Abnormales Wachstum des operativen Gewinns ist gleich der Änderung des Residual Operating Income.
+- Maßgeblich ist das Gewinnwachstum inklusive reinvestierter Ausschüttung, nicht das von Analysten üblicherweise prognostizierte Wachstum des Gewinns nach Dividende. Höhere Dividenden senken die ausgewiesene Wachstumsrate, können aber wiederangelegt werden.
+- Leverage erzeugt Gewinnwachstum, das in der Regel keinen Wert schafft und nicht bepreist werden darf.
+- In die Zukunft projiziert wird das nachhaltige Kern-Betriebsergebnis. Es schließt alle ungewöhnlichen, vorübergehenden Posten aus und ist nach Steuern. Die Kernrendite auf die Netto-Betriebsvermögen treibt das nachhaltige Residual Operating Income.
+- Die Prognosefrage lautet, wie sich die Treiber von Residualeinkommen und Gewinnwachstum künftig von ihrem heutigen Stand unterscheiden.
+- Die Wachstumsrate des Gewinns ist die Wachstumsrate des operativen Gewinns plus das Earnings-Leverage der Vorperiode mal (Wachstumsrate des operativen Gewinns minus Wachstumsrate des Nettofinanzaufwands). Earnings-Leverage ist der Nettofinanzaufwand geteilt durch den Gewinn.
+- Typischerweise wächst der operative Gewinn stärker als der Nettofinanzaufwand, deshalb ist die Wirkung des Leverage auf das Gewinnwachstum günstig.
+- Leverage erzeugt Gewinnwachstum, aber kein abnormales Gewinnwachstum. Wachstum aus Leverage wird nicht bewertet. Wachstum ist riskant.
+- Der Schuldenaufbau der 1990er trug zu starkem Gewinnwachstum bei, das der Markt mit hohen Gewinnmultiplen belohnte. Wird das Leverage ungünstig, können die Gewinne stark fallen, und die geforderte Rendite ist wegen dieser Kehrseite höher.
+- Wachstum aus Akquisitionen ist mit Vorsicht zu sehen, besonders wenn die Akquisition mit Schulden finanziert ist.
+- Ein Aktienrückkauf erhöht immer das Leverage, weil er durch Kredit oder durch Auflösung von Finanzanlagen finanziert werden muss.
+- Nicht für Gewinnwachstum aus Investitionen zahlen, nicht für Wachstum aus Bilanzierungsmethoden, nicht für Wachstum aus finanziellem Leverage.
+- Bei unveränderter operativer Rendite ist die Wachstumsrate des Residual Operating Income im nächsten Jahr gleich der aktuellen Wachstumsrate der Netto-Betriebsvermögen.
+- Wird diese Rendite auf unbestimmte Zeit gehalten und wachsen die Netto-Betriebsvermögen weiter mit der aktuellen Rate, wächst das Residual Operating Income dauerhaft mit derselben Rate.
+- Die Wachstumsrate des letzten Jahres kann untypisch sein, etwa nach einer Akquisition. Besser ist der Durchschnitt der letzten drei bis fünf Jahre, eine normalisierte Rate.
+- Wachstum trägt nur bei, wenn die operative Rendite über der geforderten Rendite liegt. Bei gegebener Rendite über den Kapitalkosten fügt höheres Wachstum mehr Wert hinzu. Liegt die Rendite auf der geforderten Rendite, ist Wachstum wertneutral.
+- Die Multiplikatorformel gilt nur, wenn die operative Rendite über der Wachstumsrate liegt.
+- Das Wachstum des Kern-Betriebsgewinns und das Wachstum des Gewinns je Aktie sind zu trennen, weil ein Rückkauf sie auseinanderlaufen lässt.
+- Die Nullwachstumsprognose des residualen operativen Ergebnisses unterstellt, dass Zugänge zum Nettobetriebsvermögen nur die geforderte Rendite verdienen. Liegt die aktuelle Kernrendite darüber, ist das eine konservative Prognose.
+- Die Wachstumsprognose kann optimistisch sein: Sie unterstellt, dass das Nettobetriebsvermögen dauerhaft die aktuelle Rendite verdient und dass aktuelle Rendite und Vermögenswachstum unbefristet anhalten.
+- Die Geschichte zeigt, dass hohe Profitabilität tendenziell sinkt, weil Wettbewerb sie abträgt, und dass hohes Vermögenswachstum nicht unbegrenzt durchzuhalten ist.
+- Die gewichtete Wachstumsrate des residualen operativen Ergebnisses ist 0,7 mal das aktuelle Wachstum plus 0,3 mal ein langfristiges BIP-Wachstum von 4 Prozent.
+- Das zweistufige Modell von Ohlson und Juettner-Nauroth, Review of Accounting Studies, Juli bis September 2005, Seiten 347 bis 364, multipliziert den operativen Gewinn des nächsten Jahres mit einem Faktor aus zwei Wachstumsraten und impliziert einen allmählichen geometrischen Verfall von der kurzfristigen zur langfristigen Rate.
+- G2 ist eins plus die für den Cum-Dividend-Betriebsgewinn zwei Jahre voraus prognostizierte Wachstumsrate. Die langfristige Rate wird gewöhnlich auf die BIP-Wachstumsrate gesetzt. Die kurzfristige Rate muss höher sein als die langfristige.
+- Alle Treiber des residualen operativen Ergebnisses zeigen Mean Reversion. Hohe Kernrenditen werden niedriger, niedrige werden höher. Die Geschwindigkeit heißt Fade-Rate oder Persistence-Rate.
+- Die Fade-Rate ist branchenspezifisch. Innerhalb einer Branche, üblicherweise über die vierstelligen SIC-Codes nach dem Produkt abgegrenzt, werden sich die Firmen ähnlicher oder scheiden aus.
+- Bei den NYSE- und AMEX-Firmen 1964 bis 1999, Nissim und Penman, Review of Accounting Studies, März 2001, Seiten 109 bis 154, hat das oberste Zehntel der Core-RNOA im Ausgangsjahr einen Median von 29 Prozent, der nach fünf Jahren auf 18 Prozent fällt. Wer heute höher liegt, liegt auch später höher, aber die Abstände schrumpfen.
+- Ungewöhnliche Posten, geteilt durch das Nettobetriebsvermögen, verschwinden sehr schnell. Kernsonstiges operatives Ergebnis verblasst ebenfalls zur Mitte.
+- Umsatzwachstum kehrt stark zum Mittel zurück. Änderungen der Kernumsatzmarge und des Asset Turnover sind vorübergehend; die durchschnittliche Änderung liegt nahe null, und alle Gruppen laufen darauf zu.
+- Die Diagramme mitteln Gruppen aus den Basisjahren 1964, 1969, 1974, 1979, 1984, 1989 und 1994 und verfolgen jeweils fünf Jahre. Sie enthalten nur Firmen, die bis zum jeweiligen Zukunftsjahr überlebt haben.
+- Die kontrarische Auswahl verkauft Aktien mit hohem Umsatz- und Gewinnwachstum und kauft solche mit niedrigem Wachstum. Sie unterstellt, dass der Markt das Weiterlaufen des Wachstums erwartet und Rückgänge nicht als oft vorübergehend erkennt.
+- Viele Bewertungstexte verlangen, die Rendite müsse langfristig auf die geforderte Rendite fallen. Als ökonomischer Satz ist das in einer wettbewerblichen Branche vertretbar. Als Prognose der bilanziellen RNOA ist es falsch, weil GAAP und IFRS Vermögenswerte aus der Bilanz lassen.
+- Eine Pharmafirma ohne aktiviertes Forschungsgut, Coca-Cola ohne Markenwert sowie Microsoft und Cisco behalten eine hohe RNOA, auch wenn die ökonomische Rendite nur wettbewerblich ist. Die langfristige RNOA auf die geforderte Rendite von zum Beispiel 10 Prozent zu setzen, bewertet solche Firmen falsch.
+- Niedrige Profitabilität steigt typischerweise: Einsteiger und neue Produkte, aber auch vorübergehend gedrückte Firmen in einem Produktwechsel, unter Wettbewerbsdruck oder im Streik. Wer kein residuales operatives Ergebnis halten kann, wird vom Wettbewerb verdrängt.
+- Konservative Bilanzierung bei wachsender Investition erzeugt Wachstum des operativen Ergebnisses, Wachstum des residualen operativen Gewinns und abnormales Ergebniswachstum, auch wenn jede Investition nur die Kapitalkosten verdient.
+- Bei neutraler Bilanzierung wächst das operative Ergebnis nach Wiederanlage des Free Cashflow genau mit den Kapitalkosten, und das abnormale Wachstum ist null.
+- Ist das Investitionsniveau dauerhaft konstant, erzeugt die konservative Methode kein weiteres Ergebniswachstum: Das operative Ergebnis erreicht denselben Stand wie bei neutraler Bilanzierung.
+- Durch die Bilanzierung erzeugtes Gewinnwachstum lässt den Unternehmenswert unverändert.
+- Drei Quellen können Gewinnwachstum erzeugen, ohne Wert zu schaffen: zusätzliche Investition, finanzieller Hebel und konservative Bilanzierung; die passende Bewertung zeigt, ob das Wachstum Wert hinzufügt.
+- Konservative Bilanzierung schiebt die Erfolgserfassung in die Zukunft und erzeugt dadurch Gewinnwachstum, wenn die Investition wächst.
+- Verlangsamt sich die Investition, löst konservative Bilanzierung stille Reserven auf und erzeugt noch höhere Ergebnisse, Margen, Residualgewinne und vorübergehend abnormales Ergebniswachstum.
+- Firmen können Gewinne erzeugen, indem sie die Investition reduzieren.
+- Ein höherer erwarteter Gewinnwachstumspfad macht eine Firma nicht schon mehr wert, weil das Wachstum aus der Methode oder aus dem Hebel stammen kann.
+- Steigende Residualgewinne zeigen nicht sicher immer mehr Wertzuwachs, weil konservative Bilanzierung ihr Wachstum erzeugen kann.
+- Der Druck, Ergebniswachstum zu liefern, führte Firmen zu Bilanzierungskunstgriffen; solche Methoden halten das Wachstum nur kurze Zeit, weil die Umkehr folgt.
+- Einkommen aus der Zukunft zu borgen, erhöht immer entweder die Umsätze oder senkt die Aufwendungen, mit der Umkehr in der Zukunft; Einkommen zu sparen läuft in die entgegengesetzte Richtung.
+- Ein Ergebnis, das schneller wächst als der Umsatz, ist ein Warnzeichen für Manipulation, ebenso ein sehr kleiner positiver Gewinn, der ohne Eingriff ein Verlust wäre, und eine Marge, die nur geringfügig oder gar nicht steigt.
+- Gewinne, die die Analystenerwartungen nur knapp treffen, sind eine Lage, in der Manipulation wahrscheinlicher ist.
+- Ein Big Bath schreibt unter neuer Führung viele Aufwendungen ab, schreibt das schwache Ergebnis der alten Führung zu und erzeugt künftiges Ergebnis, an dem die neue Führung gemessen wird.
+- Die Rechnungslegung ändert die Summe der Ergebnisse über die Jahre nicht, deshalb kehrt sich durch Verschiebung erzeugtes Wachstum um.
+- Gewinnqualität ist die Fähigkeit des laufenden Gewinns, künftige Gewinne zu prognostizieren. Gewinne sind von guter Qualität, wenn keine Umkehr prognostiziert wird. Heben Methoden und Schätzungen die Profitabilität nur vorübergehend, kehrt sich der Effekt um.
+- Die Umkehreigenschaft der Bilanzierung besagt, dass höherer laufender Gewinn niedrigeren künftigen Gewinn erzeugt und umgekehrt.
+- Wachstum ist riskant. Eine Aktie mit hohem erwartetem Wachstum verlangt eine höhere Rendite, weil erwartetes Wachstum mehr erwartete Gewinne bedeutet und man typischerweise nicht mehr Gewinn ohne mehr Risiko erhält.
+- Wachstum und geforderte Rendite sind keine unabhängigen Inputs der Bewertung. Bei hoch prognostiziertem Wachstum ist an eine höhere geforderte Rendite zu denken.
+- Im kurzen Enterprise-Modell senkt eine hohe Wachstumsrate bei gegebener geforderter Rendite den Nenner und hebt den Wert. Wachstum hinzuzufügen, ohne die geforderte Rendite zu erhöhen, wäre ein Fehler.
+- Steigen Wachstumsrate und geforderte Rendite um je einen Prozentpunkt, etwa von 4 auf 5 und von 9 auf 10 Prozent, bleiben Nenner und Wert unverändert. Für dieses Wachstum wird nichts gezahlt, es ist nur riskantes Wachstum.
+- Konservative Bewertung: Für jeden Prozentpunkt zusätzliche Wachstumsrate einen Prozentpunkt zur geforderten Rendite addieren. Der Wert bleibt gleich. Das zahlt nichts für Wachstum, baut wahrscheinlich zu viel Sicherheitsmarge ein und ist ein Startpunkt für die Frage, wie viel Wachstum wert ist.
+- Die im Preis implizite Wachstumsrate des Residual Operating Income lässt sich in eine Wachstumsrate des operativen Gewinns umrechnen.
+- Die No-Growth-Komponente der erwarteten Rendite ist die Rendite, wenn kein Wachstum prognostiziert wird und damit keine Spekulation über Wachstum eingeht.
+- Wer Wachstum kauft, setzt die eigene Hurdle Rate hoch.
+- Der Index definiert Wachstum auf den Seiten 393–394, nennt Warnungen auf den Seiten 394–395 und das Zu-viel-Bezahlen für Wachstum auf den Seiten 155–156.
+- Earnings growth created by leverage steht auf den Seiten 457–458, die implizite Gewinnwachstumsrate auf Seite 219 und das Umsatzwachstum auf Seite 489.
 
 ## Funktionsweise
 
+- Übergewinnwachstum ist der Gewinn des Jahres plus die geforderte Rendite auf die Nettodividende des Vorjahres, minus die geforderte Aufzinsung des Vorjahresgewinns. Firmen fügen nichts zum Kurs-Gewinn-Verhältnis hinzu, wenn sie nur mit der geforderten Rate wachsen.
+- Gewinnwachstum allein ist kein gutes Maß, weil Investition, die keinen Wert schafft, und Bilanzierungsmethoden, die keinen Wert schaffen, es erzeugen können. Die Belastung mit dem geforderten Gewinn trennt den zu bewertenden Teil vom Rest.
+- Residualgewinn ist (Eigenkapitalrendite minus Eigenkapitalkosten) mal das Eigenkapital der Vorperiode. Wachstum der Residualgewinne kommt aus steigender Eigenkapitalrendite und aus Wachstum des Eigenkapitals.
+- Die Änderung des Eigenkapitals ist die Änderung der Nettobetriebsaktiva minus die Änderung der Nettofinanzverbindlichkeiten. Der Bedarf folgt aus den Nettobetriebsaktiva, die den Umsatz tragen. Drei Komponenten: Umsatzwachstum, Änderung der Nettobetriebsaktiva je Umsatzdollar, Änderung der Nettoverschuldung. Umsatzwachstum ist der primäre Treiber und verlangt zusätzliche Nettobetriebsaktiva.
+- Nachhaltige Gewinne sind die Basis, auf der Wachstum möglich ist. Gewinne aus einem einmaligen Vertrag, ein durch Streik gedrückter Gewinn und Ergebnisse aus Anlagenverkäufen oder Restrukturierungen tragen nicht. Die Trennung von Core-Gewinn und transitorischen Posten ist der Start der Wachstumsanalyse.
+- Die Gewinnwachstumsrate ist g_Earn = g_OI + ELEV der Vorperiode mal (g_OI − g_NFE), mit Verweis auf Seite 458.
+- Die Earnings Leverage ist ELEV = Net financial expense / Earnings.
+- Die prozentuale Änderung des Core operating income ist OLEV mal die prozentuale Änderung des Core-Umsatzes, mit Verweis auf Seite 409.
+- OLEV ist Contribution margin / Operating income und zugleich Contribution-margin-Ratio / Profit margin.
+- Die Contribution-margin-Ratio ist 1 minus variable Kosten / Umsatz und zugleich Contribution margin / Umsatz.
+- Abnormal operating income growth ist der Cum-dividend-operative Gewinn minus der normale operative Gewinn: AOIG = [OI + (ρ_F − 1) × Free Cashflow der Vorperiode] − ρ_F × OI der Vorperiode = (G − ρ_F) × OI der Vorperiode.
+- Die No-growth-Prognose des operativen Gewinns ist OI_1 = OI_0 + (ρ_F − 1) × ΔNOA_0.
+- Die Wachstumsprognose des operativen Gewinns ist OI_1 = NOA_0 × Core RNOA_0.
 
 ## Voraussetzungen
 
@@ -129,12 +283,54 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- Wachstum ist schwer zu halten. General Electric steigerte die Residualgewinne bis 2000 fortlaufend und war eine der großen Wachstumsfirmen der zweiten Jahrhunderthälfte. Im folgenden Jahrzehnt brach das Bild. Ohne klaren, haltbaren Wettbewerbsvorteil höhlen Marktkräfte das Wachstum aus. Der Burggraben wird am Ende überbrückt, auch bei Technologie wie Microsoft oder Cisco in frühen Jahren, bei einer First-Mover-Position wie Google oder bei einer Marke wie Nike.
+- Wachstum ist riskant. Ein Kurs mit viel eingebautem Wachstum ist gefährlich, weil Wachstum wegkonkurriert wird und in schlechten Zeiten getroffen wird. Nikes Residualgewinne fielen in der Abschwächung 2008 bis 2010. Ein großer Teil des GE-Wachstums kam aus dem Finanzarm und brach in der Finanzkrise. Deshalb zuerst die Erwartungen des Marktes identifizieren und an einer Bewertung ohne Wachstum verankern.
+- Wachstum aus konservativer Bilanzierung ist der riskante, langfristige Teil der Bewertung; eine höhere Wachstumsrate verlangt eine höhere geforderte Rendite, damit für das Wachstum nicht zu viel gezahlt wird.
+- Historische Anschaffungskosten sind gegenüber der Fair-Value-Bilanzierung konservativ, weil Gewinne erst bei festem Kundenvertrag erfasst werden und dadurch als Wachstum in der Zukunft erscheinen; Fair Value erfasst den Wert künftiger Verkäufe sofort und legt das Risiko in die Bilanz.
 
 ## Beispiele
 
 - Getrieben vom Wunsch, die immer weiter steigenden EPS-Prognosen zu treffen oder zu schlagen, erhöhten die Firmen ihre Verschuldung dramatisch. Dahinter steht wesentlich die Dominanz von Optionszuteilungen als Vergütung.
 - Eine Goodwill-Abschreibung ist nichts anderes als das Eingeständnis, für Übernahmen zu viel gezahlt zu haben. Das Ausmaß der Abschreibungen spiegelt den Überoptimismus der Manager.
 - Die Konglomerate-Welle der 1960er trug sich durch Aktientäusche, die scheinbares Gewinnwachstum erzeugten. Die US-Blase der 1990er nutzte Pro-forma-Gewinne und neue Bewertungskennzahlen.
+- GE 1993 bis 2000, Residualgewinne in Millionen Dollar auf Basis von 12 Prozent geforderter Rendite: 1.358, 1.653, 3.273, 3.190, 4.994, 5.221, 6.065, 7.628. Die Eigenkapitalrendite stieg von 17,5 auf 29,9 Prozent, der Umsatz von 55.701 auf 129.853 Millionen, bei Wachstumsraten von 5,0 bis 16,5 Prozent. Das Übergewinnwachstum war überwiegend positiv.
+- GE 2001 bis 2010: Der Umsatz wuchs langsamer, 2009 um −17,2 Prozent und 2010 um 0,0 Prozent bei 150.211 Millionen. Die Eigenkapitalrendite fiel von 27,1 Prozent 2001 auf 9,9 Prozent 2009 und 2010. Die Residualgewinne betrugen 2009 −2.198 und 2010 −2.463 Millionen. Der Kurs fiel von 52 Dollar im Jahr 2000 auf 14 Dollar im Jahr 2010. Die Wachstumsfirma wurde eine Firma ohne Wachstum, die Wert verlor.
+- Nike 2001 bis 2010, Residualgewinne in Millionen Dollar: 241, 280, −31, 479, 850, 786, 951, 1.089, 756, 739. Außer der Rezession am Ende des Jahrzehnts wuchsen Umsatz und Investition bei hoher Eigenkapitalrendite, 25,6 Prozent 2008 und 18,9 Prozent 2010, und das Übergewinnwachstum war positiv. Der Umsatz 2010 betrug 19.014 Millionen, das Wachstum −0,8 Prozent.
+- Nike 2010: Das Eigenkapital stieg um 1.069,9 Millionen Dollar, von 8.814,5 auf 9.884,4 Millionen, vor allem aus mehr Nettofinanzaktiva. Die Nettobetriebsaktiva fielen um 832,3 Millionen bei einem Umsatzrückgang von 162,1 Millionen und einem Rückgang der Nettobetriebsaktiva je Umsatzdollar von 31,7 auf 31,2 Cent.
+- Cum-Dividend-Gewinnwachstum je Aktie, Median, 1968 bis 2004. Hohes KGV, Durchschnitt 49,8: Jahr 0 −35,8 Prozent, dann 54,1, 16,6, 19,1 und 17,2 Prozent. Mittleres KGV 13,1: Jahr 0 18,4 Prozent, dann 14,8, 13,1, 14,8 und 15,6 Prozent. Niedriges KGV 6,5: Jahr 0 23,9 Prozent, dann 2,2, 7,1, 11,5 und 14,4 Prozent. Das Wachstum ist die Änderung der EPS geteilt durch den Betrag der EPS des Vorjahres, Dividenden zu 10 Prozent wiederangelegt.
+- US Airways 1998: Eigenkapitalrendite 81 Prozent, Prognose 29 und 33 Prozent für 1999 und 2000, Kurs-Buchwert 12,6 und Kurs-Gewinn nur 4. Das laufende Jahr war besonders gut, die Residualgewinne sollen fallen.
+- Rocky Shoes 1998: Eigenkapitalrendite 1,8 Prozent, Gewinn je Aktie 0,21 Dollar, Prognose 6,2 und 7,8 Prozent Rendite auf Gewinn von 0,72 und 0,95 Dollar. Kurs-Buchwert 0,6, Kurs-Gewinn 33. Die Gewinne wachsen, bleiben in der Prognose aber unter den Kapitalkosten.
+- Whirlpool, Prognose Ende 1994: Residualgewinn je Aktie 2,15 Dollar 1994 und danach 2,17, 2,15 und 2,15 bei 10 Prozent Kapitalkosten. Kein Residualgewinnwachstum, normales Forward-KGV von 10 und normales Trailing-KGV von 11.
+- Nikes Kern-Betriebsergebnis 2010 betrug 1.910,7 Millionen Dollar. Das Kern-Residual-Operating-Income war 1.910,7 minus 0,091 mal 6.346, also 1.333,2 Millionen Dollar.
+- IBMs Verkauf des Global Network an AT&T 1999 brachte einen einmaligen Nachsteuergewinn von 2.495 Millionen Dollar oder 1,33 Dollar je verwässerter Aktie und ist kein nachhaltiges Gewinnwachstum.
+- Im Vergleichsfall hebt Leverage die Wachstumsrate des Gewinns je Aktie von 10 Prozent auf 11,67 Prozent im zweiten Jahr, danach 11,57 und 11,48 Prozent. Der Wert je Aktie bleibt 10 Dollar.
+- Für manche Firmen wurde die Schattenseite in den frühen 2000ern sichtbar. Vivendi, Quest und viele Telekomfirmen sowie United Airlines und viele Fluggesellschaften hatten Mühe, den Schuldendienst zu decken, mit großen Verlusten an Aktionärswert. Nach 2000 zeigt sich ein Schuldenabbau, die Episode wiederholte sich 2008 besonders bei hoch gehebelten Finanzfirmen.
+- Bei PPE wuchsen die Netto-Betriebsvermögen von 69,9 auf 74,4, Faktor 1,0644 oder 6,44 Prozent. Der Forward-Betriebsgewinn auf der Kernrendite ist 10,43, das Forward-Residual-Operating-Income 2,99 gegen 2,81, Wachstum ebenfalls 6,44 Prozent.
+- Nike: Der Fünfjahresdurchschnitt des Wachstums der Netto-Betriebsvermögen 2006 bis 2010 ist 4,6 Prozent bei einer Kernrendite von 30,1 Prozent. Der Wert von 73,59 Dollar liegt am Marktpreis von 74 Dollar. Ein höherer Preis verlangt mehr als 4,6 Prozent Wachstum, über eine höhere Kernrendite oder über mehr Netto-Betriebsvermögen zu dieser Rendite.
+- Der Nullwachstumswert von Nike beträgt 50,69 Dollar je Aktie bei einem Kurs von 74 Dollar. Der Marktpreis baut Wachstum über diese Untergrenze hinaus ein.
+- Kimberly-Clark kaufte 2010 12,954 Millionen Aktien für 809 Millionen Dollar zurück. Operative Rentabilität, Eigenkapitalrendite und Wachstum des Gewinns je Aktie sind darauf getrennt zu beurteilen.
+- Expedia kündigte im Juni 2007 an, bis zu 42 Prozent der Aktien zurückzukaufen, finanziert mit neuen Krediten. Die Aktie handelte beim 26-Fachen der Forward-Gewinnschätzungen. Die Vorstandsvergütung hängt unter anderem am Gewinn je Aktie.
+- Bei Nike ergibt die Gewichtung der Abschlusswachstumsrate von 4,6 Prozent mit 4 Prozent BIP-Wachstum 4,42 Prozent und eine Bewertung von 71,54 Dollar je Aktie. Die Anpassung ändert wenig, weil die Rate nahe am BIP liegt; bei außergewöhnlich hohem ReOI-Wachstum wiegt sie schwer.
+- Die Analystenprognosen für Nike übersetzen sich in operative Gewinne von 2.033 Millionen Dollar 2011 und 2.140 Millionen 2012. Der Cum-Dividend-Betriebsgewinn wächst um 13,2 Prozent. Mit langfristigem Wachstum von 4 Prozent liegt der Wert bei 92,30 Dollar gegen einen Marktpreis von 74 Dollar.
+- Entweder ist der Nike-Marktpreis zu niedrig, oder die Analystenprognosen sind zu optimistisch, oder die langfristige Wachstumsrate ist zu hoch. Die Analystenprognosen liegen deutlich über den Gewinnprognosen aus den Abschlüssen.
+- Nike hielt die Core-RNOA und steigerte das residuale operative Ergebnis von 0,38 Milliarden Dollar 2003 auf 1,37 Milliarden 2008, trotz Adidas, Reebok und Puma. Die Core-RNOA stieg von 17,3 auf 33,4 Prozent.
+- Coca-Cola steigerte das residuale operative Ergebnis bis 2000 fortlaufend und hielt es 2000 bis 2007 ohne großes Wachstum. 2007 lag es bei 4,1 Milliarden Dollar, nach 3,1 Milliarden 2002; der Umsatzsprung 2007 auf 19,8 Prozent enthält eine Akquisition.
+- Bei 5 Prozent Investitionswachstum, 10 Prozent Kapitalkosten und keinem Wertzuwachs wächst das Ergebnis inklusive Wiederanlage des Free Cashflow unter neutraler Bilanzierung mit 10 Prozent; unter konservativer Bilanzierung liegt die Rate nach einem Übergang von 127 Prozent bei 10,3 Prozent.
+- Das ausgewiesene Ergebnis ohne die Erträge aus der Wiederanlage des Free Cashflow wächst langsamer als diese Cum-Dividend-Rate; die Wiederanlage ist mit den Kapitalkosten von 10 Prozent gerechnet.
+- Der residuale operative Gewinn wächst in diesem konservativen Wachstumsfall mit 5 Prozent, von 3,10 auf 3,26 und 3,42 Dollar, und das abnormale operative Ergebniswachstum wächst ebenfalls mit 5 Prozent.
+- Bei Einfrieren der Investition auf dem Stand von 2014 steigt der residuale operative Gewinn von 3,42 auf 6,02 und dann auf konstant 7,29 Dollar, das Wachstum des Residualgewinns beträgt 76 Prozent und danach 21 Prozent und fällt dann auf null, und das abnormale operative Wachstum von 2,602 und 1,270 fällt auf null.
+- Das Wachstum des operativen Ergebnisses inklusive Wiederanlage steigt in diesem Übergang von 10,3 Prozent auf 14,0 Prozent und 11,8 Prozent und kehrt auf 10,0 Prozent zurück, die Kapitalkosten.
+- LIFO-Liquidationsgewinne entstehen, wenn sinkende Vorräte alte niedrige Einstandspreise in die Umsatzkosten bringen und das Ergebnis über dem FIFO-Ergebnis liegt.
+- Ein Teil der Gewinne der späten 1990er Jahre stammte aus dem Rückfluss überhöhter Restrukturierungsrückstellungen der frühen 1990er Jahre; der Markt honorierte diese Gewinne mit hohen Multiples.
+- Im Szenario ohne Wachstum fällt das operative Ergebnis nach einer Erhöhung um 10 im Jahr 0 von 22 auf 2 im Jahr 1; bei 5 Prozent Wachstum fällt es von 22,6 auf 3,23, das Wachstum mildert die Umkehr nur.
+- Eastman Kodak, Septemberquartal 1998: Gewinn plus 72 Prozent auf 398 Millionen Dollar bei einem Umsatzrückgang von 10 Prozent auf 3,4 Milliarden, Kurs minus 13 Prozent. Intel: Gewinn unverändert bei 1,6 Milliarden, Umsatz plus 9 Prozent auf 6,7 Milliarden, Kurs plus 8 Prozent.
+- IBM, erstes Quartal 2000: Gewinn plus 3 Prozent und über den Schätzungen, aber fallender Umsatz, der Kurs gab nach.
+- Gateway: operativer Nachsteuergewinn 403 Millionen Dollar 1999 und 231 Millionen 2000, dann 2001 ein operativer Verlust von 983 Millionen nach einer Restrukturierung von 876 Millionen.
+- Sunbeam: der ausgewiesene Gewinn 1997 von 109,415 Millionen Dollar wurde auf 38,301 Millionen richtiggestellt. Der Verlust 1996 wurde von 228,262 auf 208,481 Millionen korrigiert. Der ausgewiesene Turnaround hatte 1997 auf Kosten von 1996 aufgebläht.
+- Lucent: der Jahresüberschuss stieg von 449 über 1.035 auf 4.766 Millionen Dollar in 1997 bis 1999, während der operative Cashflow von 2.129 über 1.860 auf minus 276 Millionen fiel. Ein einmaliger Pensions-Umstellungseffekt hob 1999 den Gewinn um 1.308 Millionen nach Steuern.
+- Bei Nike ergibt das Rückwärtsrechnen bei einer geforderten Rendite von 9,1 Prozent eine Wachstumsrate des Residual Operating Income von 4,6 Prozent.
+- Ohne Wachstum erwartet der Käufer von Nike 5,28 Prozent je Jahr. Bei 4 Prozent BIP-Wachstum sind es 8,58 Prozent, bei 4,6 Prozent 9,1 Prozent, bei minus 3 Prozent nur 2,8 Prozent.
+- Google notierte im Mai 2011 bei 535 Dollar, dem 3,7-Fachen des Buchwerts von 143,92 Dollar. Der Konsens schätzte 33,94 Dollar Gewinn je Aktie für 2011. Das Forward-Kurs-Gewinn-Verhältnis von 15,8 impliziert eine Wachstumserwartung. Der S&P 500 stand bei 1.357 bei einem von Analysten prognostizierten Forward-Gewinn von 98,79.
 
 ## Unterschiedliche Quellenpositionen
 

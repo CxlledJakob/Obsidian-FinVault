@@ -83,6 +83,44 @@ aktualisiert: 2026-11-29
 - Bar oder Aktie ist kein klares Signal der Aussichten: der Firma kann Cash oder Schuldenkapazität fehlen, der Verkäufer kann Aktien aus Steuergründen vorziehen, oder das Management kann den Deal trotz der Kosten unterbewerteter Aktien für wertschaffend halten.
 - Ein Rückkaufsignal ist negativ, wenn das Management keine wertschaffenden Projekte mehr hat oder Aktien zurückkauft, um Gewinn-je-Aktie- oder Eigenkapitalrenditeziele zu treffen, die unzuverlässig mit Wert verbunden sind und oft operative Schwächen durch Financial Engineering überdecken.
 - Fertigstellungsquoten angekündigter Rückkäufe liegen in den USA typischerweise über 75 Prozent und außerhalb der USA deutlich darunter; ein Programm nicht auszuführen ist sinnvoll, wenn sich danach attraktive interne Investitionen zeigen, Firmen können mit einer Ankündigung aber auch ein billiges Signal suchen, ohne voll durchzuziehen, und Ankündigung ist nicht Vollzug.
+- Nach dem Platzen der Blase lag das Versagen der Berichterstattung vor allem bei Management, Direktoren und Prüfern, die die Bilanzgrundsätze nicht treu anwandten. Genannt werden Enron, Arthur Andersen, Xerox, Qwest und WorldCom. Das Problem waren nicht in erster Linie die Grundsätze selbst.
+- Enron feierte die Erlaubnis der SEC zur Fair-Value-Bilanzierung und baute ein Kartenhaus aus den Erwartungen des Managements. Diese Erwartungen erfüllten sich nicht, das Kartenhaus brach zusammen.
+- Der Finanzvorstand von WorldCom aktivierte Zugangsgebühren an lokale Netze, obwohl sie Kosten des laufenden Umsatzes sind, und überzeichnete den Gewinn 2001 bis 2002 um 3,8 Milliarden Dollar. Die Firma meldete danach Konkurs an, die Verantwortlichen kamen ins Gefängnis.
+- GAAP und IFRS wahren die Eigentumsrechte der Stammaktionäre nicht, obwohl die Berichte nominell für sie erstellt werden, die Direktoren einschließlich des Prüfungsausschusses eine Treuepflicht gegenüber den Aktionären haben und Management und Prüfer die Berichte in der Hauptversammlung formell vorlegen. Der Aktienanalyst muss die Rechnungslegung korrigieren.
+- Hält das Management den Aktienkurs für zu niedrig, kann es neues Geschäft mit Fremdkapital statt mit Aktien finanzieren. Übt es die eigenen Optionen bei hohem Kurs aus, trifft das die Aktionäre zusätzlich.
+- Auch wenn der Markt bezüglich öffentlicher Information effizient ist, kann das Management mit privater Information Aktien zu Preisen ausgeben oder zurückkaufen, die von den später öffentlichen Preisen abweichen. Solche Geschäfte erzeugen Wert für die Altaktionäre, die nicht selbst Partei sind. In den USA ist diese Praxis rechtlich beschränkt.
+- Der aktive Anleger setzt den Marktpreis gegen eine Schätzung des inneren Werts und ist bei Aktiengeschäften mit der Firma besonders vorsichtig, weil das Management den inneren Wert besser einschätzen kann.
+- Das Management kann überbewertete Aktien als günstige Währung für Übernahmen nutzen. Das kann ein Grund sein, überbewertete Aktien zu halten. Treiben Anleger die Kurse bereits überteuerter Aktien weiter, kann eine Preisblase entstehen. Der Fundamentalanleger stützt sich auf die Übernahmemöglichkeiten und die Übernahmestrategie der Firma.
+- Die verbreitete Begründung, Rückkäufe steuerten die Verwässerung aus Mitarbeiteroptionen, stellt den Wert je Aktie nicht wieder her, wenn zum Fair Value gekauft wird. Käufe über dem inneren Wert in der Blase der 1990er vernichteten zusätzlichen Wert, und eine Fremdfinanzierung dieser Rückkäufe hinterließ nach dem Platzen erhebliche Kreditprobleme.
+- Geschäfte mit Aktionären zum Marktpreis schaffen keinen Wert. Verluste aus einer Ausgabe unter Marktpreis fehlen in GAAP und IFRS, obwohl die Aktionäre sie tragen, so als hätten sie die Aktien selbst unter Wert abgegeben.
+- Die Free-Cashflow-Hypothese zum Managementverhalten sagt, dass Leitungen nach einem Aufbau von Free Cashflow und Finanzaktiva in wertvernichtende Projekte gehen.
+- Hält das Management die eigenen Aktien für unterbewertet, erhöht ein Rückkauf den Wert je Aktie. Ankündigungen gelten oft als Signal der Unterbewertung. Forschung legt nahe, dass der Markt langsam reagiert, sodass ein Kauf bei Ankündigung die spätere Überrendite mitnimmt.
+- Rückkäufe können nur effektive Dividenden sein oder die Verteilung nicht benötigter Kasse. In überhitzten Märkten zahlt die Firma leicht zu viel. Viele Rückkäufe im Bullenmarkt der späten 1990er führten nicht zu Kurssteigerungen; der innere Wert ist die Prüfung.
+- Ein Buyout ist ein Rückkauf in großem Maßstab, oft mit Schulden, dann ein Leveraged Buyout. Ist das Management am Eigenkapital beteiligt, ist es ein Management-Buyout. Wert je Aktie kann entstehen, wenn die beteiligten Manager stärker auf das operative Geschäft ausgerichtet sind, und wenn der Markt die Transaktion als Eingeständnis der Unterbewertung liest.
+- Buyouts waren nach dem Börsencrash 1987 verbreitet und wurden in den späten 1990ern für Old-Economy-Firmen vorgeschlagen, die mit niedrigen Multiplikatoren notierten, während Technologiewerte sehr hoch bewertet waren.
+- Bei Fusionen muss die Wirkung auf den Wert je Aktie gerechnet werden. Zahlt der Käufer zu viel, entweder weil die Zielaktien zu teuer sind oder die eigenen Aktien unterbewertet, geht Wert je Aktie verloren. Empirisch geht ein großer Teil des Fusionswerts an die Aktionäre der übernommenen Firma.
+- Manipulation wird wahrscheinlicher, wenn das interne Management den Board dominiert oder der Prüfungsausschuss schwach ist oder fehlt.
+- Wechsel des Managements und Wechsel des Prüfers sind Lagen erhöhter Manipulationsgefahr; neue Führung kann einen Big Bath legen und das schwache Ergebnis der Vorgängerführung zuschreiben.
+- An Ergebnis gebundene Vergütung, die Neubepreisung von Aktienoptionen und Insiderhandel, der klar in eine Richtung läuft, erhöhen die Gefahr.
+- Geschäfte mit nahestehenden Personen statt zu marktüblichen Bedingungen, Kapitalaufnahme, drohende Verletzung von Kreditklauseln und eine Firma, die als Übernahmeziel im Spiel ist, erhöhen sie ebenfalls.
+- Ein Prüfer mit Interessenkonflikt kann dem Management in einer Grauzone entgegenkommen.
+- Manager führen das Geschäft und können zugleich das Ergebnis führen, innerhalb der von den Prüfern gebilligten Methodenwahl.
+- Manipulation ist wahrscheinlicher bei schwacher Governance: das interne Management dominiert den Vorstand, der Prüfungsausschuss ist schwach oder fehlt.
+- Weitere Lagen mit erhöhtem Manipulationsrisiko: Boni an den Gewinn gekoppelt, Neu-Bepreisung von Aktienoptionen, Insiderhandel klar in eine Richtung, Wechsel von Management oder Prüfer, Geschäfte mit nahestehenden Personen, die Firma als Übernahmeziel, Gewinne treffen die Analystenerwartungen nur knapp.
+- Management glättet Gewinne, indem es in schlechten Jahren Einkommen aus der Zukunft borgt und in guten Jahren Einkommen für die Zukunft zurücklegt.
+- Glättung kann die Prognose verbessern, wenn auf ein schlechtes Jahr gute Jahre folgen, aus denen geborgt wird. Folgen schlechte Jahre auf schlechte Jahre, ist die Qualität des hochgerechneten laufenden Gewinns zweifelhaft.
+- Eine hoch manipulierte Rendite auf die Net Operating Assets ist nur zu akzeptieren, wenn die Firma die reale Profitabilität hat, diese Rendite künftig zu halten.
+- General Electric wird nachgesagt, Gewinne zu glätten, um regelmäßiges Wachstum zu zeigen. Das Unternehmen bestreitet das.
+- Geringe Offenlegungsqualität hebt die geforderte Rendite, weil Anleger für das zusätzliche Informationsrisiko entschädigt werden wollen.
+- Enrons Zusammenbruch zog den Wirtschaftsprüfer Arthur Andersen mit.
+- Das Moral-Hazard-Problem der Schuld: Das Management dient den Aktionären und sich selbst, nicht den Gläubigern, und kann Handlungen wählen, die Aktionäre auf Kosten der Gläubiger begünstigen.
+- Es kann leihen, um eine große Dividende an die Aktionäre zu zahlen.
+- Es kann sehr riskante Strategien mit hohem Upside verfolgen und mit Schuld den Upside hebeln. Bei Erfolg gewinnen die Aktionäre, die Gläubiger erhalten nur ihre feste Rendite. Bei Scheitern können beide alles verlieren.
+- Anleihegläubiger werden durch Covenants geschützt, die Handlungen untersagen, die das Ausfallrisiko erhöhen. Ein Verstoß ist technisch ein Ausfall.
+- Der Kreditanalyst muss die Finanzierungsstrategie verstehen: Ziel-Leverage, Zielausschüttung, Finanzierungsquellen, Absicherung des Zinsrisikos und bei grenzüberschreitender Schuld des Währungsrisikos.
+- Er muss Besicherung, Rang, Fälligkeiten, Kreditlinien, Vertragsbeschränkungen, die Qualität der Rechnungslegung und Einschränkungen des Bestätigungsvermerks verstehen.
+- In der Verbriefungskette vor der globalen Finanzkrise wurde das zugrunde liegende Risiko nicht immer verfolgt.
+- Special-Purpose-Entities können Restrisiko behalten, auch wenn die Firma sie nicht kontrolliert. Enron und die SIVs von 2008 zeigten die Gefahr. Lehman wurde vorgeworfen, Schulden über Repos aus der Bilanz zu nehmen.
 
 ## Funktionsweise
 
@@ -100,9 +138,11 @@ aktualisiert: 2026-11-29
 
 - Wer Aktien einer mit Aktien bezahlten Zielgesellschaft hält, wird Partner des fusionierten Unternehmens und trägt die Synergien mit; bleiben sie aus oder enttäuscht die Entwicklung nach dem Closing, kann ein erheblicher Teil der angebotenen Prämie verloren gehen, und der angekündigte Tauschwert ist nicht der Wert, der vor oder nach dem Closing realisiert wird.
 - Früher Verkauf begrenzt das Engagement, die Aktien der Zielgesellschaft notieren vor dem Closing aber in der Regel unter dem Angebotspreis, weil der Deal scheitern kann; wer bis nach dem Closing wartet, weiß heute nicht, was die Aktien später wert sind.
+- Die Prüfung der Regelanwendung liegt nahe am Geschäft und damit beim Abschlussprüfer und beim Prüfungsausschuss; SEC und PCAOB haben in den Vereinigten Staaten eine Durchsetzungsrolle, und der Analyst stützt sich in der Regel auf die Prüfung, muss aber mit Prüfungsversagen rechnen.
 
 ## Beispiele
 
+- Fluggesellschaften notierten mit Gewinnmultiplikatoren unter 10. Das Wall Street Journal vom 10. März 2000, Seite 1, zitiert den Chef von Continental Airlines: Wenn der Markt sage, mehr seien sie nicht wert, dann sollten sie die Gesellschaft einfach kaufen.
 
 ## Unterschiedliche Quellenpositionen
 

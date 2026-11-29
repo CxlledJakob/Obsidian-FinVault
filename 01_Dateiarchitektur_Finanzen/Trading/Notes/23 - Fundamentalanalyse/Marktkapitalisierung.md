@@ -46,6 +46,25 @@ aktualisiert: 2026-11-29
 - Eine Theorie, die diese Faktorresultate erklärt, gibt es nach den Autoren nicht.
 - Trotz der Zweifel am CAPM bleibt es das am weitesten verbreitete Modell für Risiko und Rendite. Berk und van Binsbergen, Financial Analysts Journal 2017, finden, dass Investoren den Diskontsatz mit dem CAPM berechnen.
 - Die Autoren rechnen die Eigenkapitalkosten mit dem CAPM, halten seine Verwendung aber nicht für entscheidend für den Erfolg des Expectations Investing.
+- Der Wert des Eigenkapitals ist der Wert der Auszahlungen, die eine Firma ihren Aktionären voraussichtlich liefert. Der Enterprise Value ist der Wert der Auszahlungen an alle Anspruchsberechtigten. Die Marktkapitalisierung des Eigenkapitals ist der gehandelte Anspruch der Eigentümer, nicht der Wert der Firma.
+- America Online notierte auf den Bericht zum 30. Juni 1999 bei 105 Dollar je Aktie. Bei 1,10 Milliarden ausstehenden Aktien betrug die Marktkapitalisierung des Eigenkapitals 115,50 Milliarden Dollar, bei 4,78 Milliarden Dollar Umsatz und 762 Millionen Dollar Gewinn, einem Umsatzmultiple von 24,2 und einem Kurs-Gewinn-Verhältnis von 144.
+- Kimberly-Clark schloss am 31. März 2011 bei 65,24 Dollar mit einer Marktkapitalisierung von 26,38 Milliarden Dollar.
+- Bei General Mills ist der Marktwert des Eigenkapitals der Kurs von 36,50 Dollar mal 644,8 Millionen Aktien, nicht der Buchwert des Eigenkapitals von 6.616,2 Millionen Dollar. Der Enterprise-Marktwert addiert dazu die zum Marktwert bilanzierten Schulden.
+- Hewlett-Packard hatte im Mai 2011 2.126 Millionen Aktien, die zu 41 Dollar notierten. Der Enterprise-Marktwert geht vom Marktwert dieser Aktien aus, nicht vom ausgewiesenen Eigenkapital von 41.795 Millionen Dollar.
+- Notieren die Aktien einer Firma am Markt zusammen bei 1,2 Milliarden Dollar, ist das der Marktwert des Eigenkapitals. Zusammen mit Schulden, die bei 600 Millionen Dollar notieren, ergibt sich der Marktwert der Firma.
+- In der Internetblase 1998 bis 2000 brachten Start-ups, manche mit wenig mehr als einer Idee, Börsengänge zu sehr hohen Preisen an den Markt. Etablierte Firmen wie Disney erwogen Ausgliederungen mit dot.com im Namen, nur um das höhere Multiple zu erhalten, das der Markt ähnlichen Firmen gab.
+- Zum Zeitpunkt des Geschäftsberichts 2010 betrug Nikes Marktkapitalisierung 35.816 Millionen Dollar, gerechnet als 74 Dollar je Aktie mal 484 Millionen ausstehende Aktien.
+- Ausstehende Aktien sind ausgegebene Aktien abzüglich eigener Aktien im Bestand. Nike hielt keine eigenen Aktien. Ende des Geschäftsjahres 2010 waren 90,0 Millionen Aktien der Klasse A und 394,0 Millionen der Klasse B ausstehend, zusammen 484,0 Millionen.
+- Die abgebildeten Perzentile der Kurs-Buchwert-Verhältnisse 1963 bis 2010 gelten für an US-Börsen gehandelte Firmen mit einer Marktkapitalisierung von mehr als 200 Millionen Dollar.
+- Die Perzentile der Kurs-Gewinn-Verhältnisse 1963 bis 2010 in der Abbildung gelten für an US-Börsen gehandelte Firmen mit einer Marktkapitalisierung über 200 Millionen Dollar.
+- Für die Marktkapitalisierung zählen die ausstehenden Aktien, nicht die ausgegebenen. Kimberly-Clark wies Ende 2010 478,6 Millionen ausgegebene Aktien aus und hielt 71,7 Millionen eigene Aktien. Der Kurs am 31. März 2011 betrug 65,24 Dollar.
+- Dell hatte am 5. April 2011 einen Marktwert von 28.041 Millionen Dollar, 14,62 Dollar je Aktie bei 1.918 Millionen Aktien.
+- Ein technischer Small-Stock-Screen kauft Aktien mit niedrigem Marktwert. Penman gibt als Begründung an, die Historie habe gezeigt, dass kleine Aktien typischerweise höhere Renditen erzielen. Den Marktwert rechnet er als Kurs je Aktie mal ausstehende Aktien.
+- Wertschöpfung ist eine Frage des Werts je Aktie, nicht des Gesamtwerts. Die gesamte Investition in der Firma kann steigen, ohne dass Wert hinzukommt. Manager sollen die Firma nicht vergrößern, wenn das den Wert je Aktie nicht erhöht. Den Aktionärswert soll man immer je Aktie betrachten.
+- Eine Emission zum Marktpreis lässt den Kurs je Aktie unverändert. 120 Millionen Aktien zu 42 Dollar sind 5.040 Millionen Dollar Marktwert. 10 Millionen neue Aktien zu 42 Dollar erhöhen ihn um 420 Millionen auf 5.460 Millionen. Bei dann 130 Millionen Aktien bleibt der Kurs 42 Dollar.
+- Eine Emission unter dem Marktpreis senkt den Kurs. Dieselben 10 Millionen Aktien zu 32 statt 42 Dollar erhöhen den Marktwert nur um 320 Millionen auf 5.360 Millionen, der Kurs fällt auf 41,23 Dollar.
+- Die Ankündigung einer Emission, im Voraus, kann den Marktpreis ändern, weil sie Information über den Firmenwert und die Investitionsaussichten trägt. Dieser Signaleffekt entsteht durch die neue Information, nicht durch die Emission selbst.
+- Firmengröße gehört zu den Merkmalen, die als Anzeichen für das Exposure gegenüber Risikofaktoren genannt werden, neben dem Buch-zu-Markt-Verhältnis. Penman nennt das eine Vermutung und verweist auf Fama und French, The Cross-Section of Expected Stock Returns, Journal of Finance, Juni 1992.
 
 ## Funktionsweise
 

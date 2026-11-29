@@ -174,6 +174,10 @@ aktualisiert: 2026-11-29
 - Seit der Veröffentlichung hat sich relatives Strength-Momentum out of sample nach vorn in der Zeit gehalten, nach Grundy und Martin (2001) und Asness et al. (2013), und zurück bis zum Jahr 1801, nach Geczy und Samonov (2012).
 - Ein Zwölfmonats-Formationszeitraum mit einem Monat Haltedauer ist in vielen Forschungsarbeiten die Benchmark-Strategie und soll neben den Transaktionskosten auch das Risiko von Data Snooping begrenzen.
 - Die besten Formationsperioden des absoluten Momentums wurden zusätzlich in Teilproben je Jahrzehnt von 1974 bis 2012 geprüft. Gezählt wird, wie oft eine Lookback-Länge je Asset die höchste Sharpe Ratio hat oder bis auf zwei Prozentpunkte heranreicht.
+- Der Cutoff, der die Summe der Ausfallprognosefehler vom Typ I und Typ II minimiert, wird aus historischen Daten ermittelt, vorzugsweise an Firmen, die nicht zur Schätzung des Kreditmodells verwendet wurden.
+- Diese historische Prüfung kann durch spätere Erfahrung aktualisiert werden.
+- Altmans ursprüngliche Analyse fand so einen Z-Score von 2,675 als Cutoff mit der geringsten Gesamtfehlerzahl. Bei Ohlsons Logit lag der entsprechende Cutoff bei einer Wahrscheinlichkeit von 0,038.
+- Dieses einfache Kriterium setzt voraus, dass Fehler vom Typ I und Typ II gleich teuer sind. Sind sie es nicht, werden die Fehler nach ihren Kosten gewichtet. Viele halten den Fehler vom Typ I für teurer.
 
 ## Funktionsweise
 

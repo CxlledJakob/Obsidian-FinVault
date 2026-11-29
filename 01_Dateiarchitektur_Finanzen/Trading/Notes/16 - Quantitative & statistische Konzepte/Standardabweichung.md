@@ -168,6 +168,18 @@ aktualisiert: 2026-11-29
 - In den dismal years lagen die Standardabweichungen bei 12,6 für Value und Momentum, 12,8 für nur Value, 5,5 für nur Momentum und 14,7 für Buy-and-hold. Das taktische Modell lief mit deutlich geringerer Volatilität als der Aktienmarkt.
 - Der Root Mean Square (RMS) der Preise um ihren gleitenden Durchschnitt ist gleichbedeutend mit der Standardabweichung.
 - Beim CCI setzt der Skalierungsfaktor 0,015 die Werte +100 und −100 als Näherungen für plus und minus eine Standardabweichung, falls die Daten gaußverteilt wären; diese Annahme ist nach Ehlers nicht gut.
+- Die typische Standardabweichung der Jahresrendite einzelner Aktien liegt bei etwa 30 Prozent, die historische Standardabweichung des S&P 500 bei etwa 20 Prozent um ein Mittel von 12,5 Prozent.
+- Unter einer Normalverteilung fallen etwa 68,26 Prozent der Ergebnisse innerhalb einer Standardabweichung und 95,44 Prozent innerhalb von zwei Standardabweichungen um den Mittelwert.
+- Mit 30 Prozent Standardabweichung und 12,5 Prozent Mittel lägen 95 Prozent der Einzelrenditen zwischen minus 47,5 und plus 72,5 Prozent, wenn sie normalverteilt wären. Mit 20 Prozent Standardabweichung läge das Band für den S&P 500 zwischen minus 27,5 und 52,5 Prozent.
+- Die Wahrscheinlichkeit, in das engere Band zu fallen, ist beim Portfolio höher als bei der einzelnen Aktie, weil die Portfoliostandardabweichung unter der durchschnittlichen Standardabweichung der Einzeltitel liegt, sofern die Renditen nicht vollkommen korreliert sind.
+- Die Standardabweichung der Portfoliorendite sinkt mit jedem zusätzlichen Titel, der zusätzliche Rückgang wird aber kleiner, je größer das Portfolio schon ist.
+- Die Standardabweichung erfasst Abwärtsrisiko und Aufwärtspotenzial nicht vollständig. Das CAPM unterstellt, dass mit ihr alle Aspekte des Risikos erfasst sind.
+- Die Standardabweichung der Unternehmenswerte beträgt 198,8 Millionen Dollar für Firma A und 103,3 Millionen Dollar für Firma B.
+- Eine Risikoprämie auf Basis dieser Standardabweichung bräuchte ein Modell, das die Prämie mit der Standardabweichung verknüpft. Asset-Pricing-Modelle tun das, liefern aber kein verlässliches Maß der Risikoprämie.
+- Standardabweichung und Asset-Pricing-Modelle erfassen nicht das Risiko extremer Renditen, das die Analyse des fundamentalen Risikos anzeigt und das in Aktienrenditen beobachtet wird.
+- Die Normalverteilung ist eine Menge von Ausgängen, die allein durch Mittelwert und Standardabweichung gekennzeichnet ist. Betriebliche Renditeverteilungen müssen diese Form nicht haben.
+- Operating Leverage und Asset-Turnover-Risiko können die Chance großer und sehr schlechter Renditen zugleich erzeugen. Die Standardabweichung der Rendite erfasst dann nicht alle Aspekte des Risikos.
+- In der Analystenumfrage von 1985 ist die Gewinnvariabilität die vergangene Standardabweichung des Kurs-Gewinn-Verhältnisses. Ihre Korrelation mit dem wahrgenommenen Risiko beträgt 0,48.
 
 ## Funktionsweise
 

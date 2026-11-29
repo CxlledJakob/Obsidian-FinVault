@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-11-29
 ---
 
 # Maximalverlust
@@ -22,6 +22,11 @@ aktualisiert: 2026-10-30
 
 ## Kernaussagen
 
+- Mit beschränkter Haftung kann die Aktienrendite nicht unter minus 100 Prozent fallen, weil der Verlust auf den Einsatz begrenzt ist und der Kurs nicht unter null sinkt.
+- Ohne beschränkte Haftung sind Renditen unter minus 100 Prozent möglich, weil Gläubiger auf Vermögen außerhalb des Geschäfts zugreifen können.
+- In den Value-at-Risk-Profilen ist bei dauerhaft negativer Rendite auf die Net Operating Assets der gesamte Wert verloren, der Verlust aber auf 100 Prozent der Investition begrenzt. Für die Firma mit hohem Operating Leverage wird der negative Wert in den beiden schwächsten BIP-Szenarien auf die eingesetzten Net Operating Assets begrenzt, für die flexiblere Firma im schwächsten Szenario.
+- Im Shareholder Scorecard 2007 der 1.000 größten US-Firmen war die schlechteste Rendite Countrywide Financial mit minus 78,4 Prozent, danach MBIA minus 74,1, Ambac minus 70,6 und Washington Mutual minus 68,2 Prozent.
+- 2008 verlor der S&P 500 auf das Jahr 37,0 Prozent. 1931 fiel der Markt um 43 Prozent, am Black Monday im Oktober 1987 an einem Tag um 29 Prozent.
 
 ## Funktionsweise
 

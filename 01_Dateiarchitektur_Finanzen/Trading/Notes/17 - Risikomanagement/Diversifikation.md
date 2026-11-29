@@ -179,6 +179,23 @@ aktualisiert: 2026-11-29
 - Der Markt bepreist Wertpapiere so, dass Anleger nur für das nicht diversifizierbare Marktrisiko entschädigt werden, das systematische Risiko der Bewegungen des Gesamtmarkts. Beta misst dieses systematische Risiko.
 - Die Darstellung setzt voraus, dass Anleger bereits eine Anlagepolitik gewählt haben, die ihre Risikotoleranz abbildet und damit die Aktienquote und den Grad der Diversifikation im Aktienteil bestimmt.
 - Von den Erwartungswerten einer Reihe von Anlagen zu einem Portfolio zu kommen ist komplexer, als nur die Titel mit den höchsten Erwartungswerten zu wählen. Die Inputs der Erwartungswertrechnung sind aber für die Portfoliokonstruktion nützlich.
+- Der passive Anleger senkt Risiko durch Diversifikation. Der Markt entlohnt Risiko nicht, das sich durch Diversifikation beseitigen lässt. Einmal diversifiziert, glaubt er, preisgeschützt zu sein, weil höheres Risiko effizient auf höhere erwartete Renditen bepreist sei.
+- Das Marktportfolio liefert die ultimative Diversifikation. Der Indexanleger, der das Marktportfolio oder ein dem Markt nahes Portfolio wie den S&P 500 kauft, muss nicht einmal das Beta kennen. Die Transaktionskosten sind niedrig. Die Gefahr bleibt, zu viel zu zahlen.
+- Kapitel 19 behandelt Diversifikation und Risiko im Rahmen der Aktienrisikoanalyse für aktives Investieren.
+- Der Markt bepreist eine Anlage nicht so, dass der Anleger für Risiko entschädigt wird, das sich in einem Portfolio wegdiversifizieren lässt. Diesen Gedanken teilen die Asset-Pricing-Modelle.
+- Im CAPM lässt sich ein beträchtlicher Teil des Risikos wegdiversifizieren, indem man das Marktportfolio aller Anlagegüter hält, darunter Aktien, Anleihen, Immobilien und Humankapital. Die normale Rendite hängt dann nur an der Marktrisikoprämie und an der Sensitivität der Anlage gegenüber dem Marktrisiko.
+- Im CAPM ist der Markt der einzige Risikofaktor, weil Risiko aus anderen Faktoren als wegdiversifizierbar gilt. Multifaktor-Analysten halten zusätzliche Risiken neben dem Marktrisiko für nicht aufhebbar.
+- Ein Risikofaktor wirkt auf die Renditen aller Anlagen gemeinsam. Genau dadurch entsteht Risiko, das sich nicht wegdiversifizieren lässt.
+- Die Arbitrage-Pricing-Theorie beschreibt die Renditen als sensitiv gegenüber mehreren gesamtwirtschaftlichen Einflüssen, die sich nicht wegdiversifizieren lassen, und lässt offen, welche das sind und wie viele es sind.
+- Chen, Roll und Ross (1986) nennen als gemeinsame, nicht wegdiversifizierbare Faktoren Schocks der Industrieaktivität, die Inflationsrate, den Spread zwischen kurzen und langen Zinsen und den Spread zwischen Unternehmensanleihen niedrigen und hohen Risikos. Fama und French (1992) nennen Firmengröße und das Buch-zu-Markt-Verhältnis als Merkmale des Faktor-Exposure. Penman wertet beides als Vermutung.
+- Ein Grundsatz der modernen Finanzierungstheorie: der Anleger senkt Risiko, indem er Titel in einem Portfolio mit anderen Titeln hält. Positive und negative Renditen gleichen sich aus.
+- Sind die Renditen nicht vollkommen korreliert, liegt die Standardabweichung der Portfoliorendite unter dem Durchschnitt der Standardabweichungen der einzelnen Titel.
+- Die Standardabweichung der Portfoliorendite sinkt, wenn weitere Titel hinzukommen. Der zusätzliche Rückgang wird kleiner, je größer das Portfolio schon ist. Irgendwann bringt ein weiterer Titel kaum noch etwas.
+- Wer alle verfügbaren Anlagen hält, hält das Marktportfolio. Die verbleibende Variation ist nicht diversifizierbares oder systematisches Risiko, das alle Anlagen gemeinsam trifft. Wegdiversifizierbares Risiko heißt unsystematisches Risiko.
+- Der S&P 500 gilt typischerweise als Näherung des Marktportfolios. Seine historische Standardabweichung liegt bei etwa 20 Prozent im Jahr um ein Mittel von 12,5 Prozent.
+- Lässt sich diversifizieren, ohne hohe Transaktionskosten zu verursachen, entlohnt der Markt das diversifizierbare Risiko nicht. Entlohnt wird nur das Risiko, das in einem gut diversifizierten Portfolio zu tragen bleibt.
+- Diversifikation beseitigt die Chance großer positiver und negativer Renditen nicht, und diese Chance ist größer, als die Normalverteilung vorhersagt.
+- Der S&P 500 fiel 1930 um 25 Prozent, 1931 um 43 Prozent, 1937 um 35 Prozent und 1974 um 26 Prozent. Am Black Monday im Oktober 1987 fiel er an einem Tag um 29 Prozent. 2008 verlor er auf das Jahr 37,0 Prozent. Gegenseite: 1933 plus 54 Prozent, 1935 plus 48, 1954 plus 53, 1958 plus 43, 1995 plus 38 und 1997 plus 34 Prozent.
 
 ## Funktionsweise
 

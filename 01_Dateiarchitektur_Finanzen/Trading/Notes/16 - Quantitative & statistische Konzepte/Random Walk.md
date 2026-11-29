@@ -207,6 +207,12 @@ aktualisiert: 2026-11-29
 - Akademiker begannen, Persistenz der Aktienkurse durch positive serielle Korrelation zu dokumentieren, was der Random-Walk-Theorie der Kursbewegung widerspricht.
 - Die Joint Hypothesis besagt, Effizienz lasse sich nur relativ zu einem Modell der Gleichgewichtsrenditen beurteilen: kann das Modell den Markt vorhersagen, ist entweder das Modell falsch oder der Markt nicht effizient.
 - Mandelbrot: selbst wenn Preise nicht autokorreliert sind, ist ihre Volatilität über die Zeit korreliert, große Ausschläge clustern, und die Unabhängigkeitsannahme ist damit falsch.
+- Manche Kommentatoren sagen, die Aktienkurse folgten einem Random Walk. Sie meinen damit, dass künftige Kursänderungen nicht prognostizierbar sind und deshalb niemand eine abnormale Rendite verdienen kann.
+- Penman gibt als Hinweis: Sind alle Anleger passiv und kaufen nur Indexfonds, fließt keine Information in die Preise ein.
+- Er fragt, ob die Kurse einem Random Walk folgten, wenn alle Anleger Fundamentalanleger wären, die gesamte verfügbare Information zur Preisbildung nutzten und sich über die Bedeutung dieser Information einig wären.
+- Marktwerte folgen einem Random Walk. Änderungen des Marktwerts prognostizieren künftige Änderungen deshalb nicht.
+- Unrealisierte Gewinne und Verluste aus der Marktbewertung von Beteiligungen unter 20 Prozent sind transitorisch zu behandeln. Der Marktwert der Bestände zeigt ihren Wert, die Änderung des Marktwerts nicht.
+- Unrealisierte Ergebnisse aus der Fair-Value-Option sind ebenfalls transitorisch, außer sie saldieren eine Komponente des Core-Ergebnisses. Währungs- und Derivateergebnisse einer Industriefirma haben den Erwartungswert null, auch wenn sie jedes Jahr auftreten.
 
 ## Funktionsweise
 

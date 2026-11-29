@@ -80,6 +80,12 @@ aktualisiert: 2026-11-29
 - Die endliche Stichprobenverteilung der Kreuzkorrelationen von Assetrenditen ist unter anderem wegen hoher Kurtosis kompliziert, neben der bedingten Heteroskedastizität.
 - Empirisch können die multivariaten gaußschen Innovationen der vorigen Volatilitätsmodelle die Kurtosis der Asset-Renditen verfehlen. Eine multivariate Student-t-Verteilung kann dann für die Volatilitätsmodellierung nützlich sein.
 - In der einfachen multivariaten Student-t mit v Freiheitsgraden, Mittel null und Einheitsmatrix ist die Varianz jeder Komponente v geteilt durch (v minus 2). Die standardisierte Version ist εt gleich der Wurzel aus (v minus 2) geteilt durch v, mal x.
+- Die empirische Verteilung der Jahresrenditen von Aktien ist gegenüber der Normalverteilung fat-tailed: die Wahrscheinlichkeit sehr hoher und sehr niedriger Renditen ist größer als unter der Glockenkurve.
+- Bei einem Mittel von 12,5 Prozent und einer typischen Standardabweichung der Jahresrendite von etwa 30 Prozent lägen unter einer Normalverteilung 95 Prozent der Renditen zwischen minus 47,5 und plus 72,5 Prozent. Die besten 2,5 Prozent der 1.000 größten US-Firmen 2007 lagen erheblich darüber, die meisten der schlechtesten 2,5 Prozent unter minus 47,5 Prozent.
+- 2002 rentierten alle Titel im schlechtesten 2,5 Prozent schlechter als minus 69 Prozent, 2001 schlechter als minus 66 Prozent, im Jahr des Platzens der Blase 2000 schlechter als minus 74 Prozent.
+- 1998, bei einer Durchschnittsrendite von 24,2 Prozent, rentierten die untersten 2,5 Prozent alle schlechter als minus 55 Prozent.
+- Auch das S&P-500-Portfolio 1926 bis 1998 zeigt häufigere extreme Renditen als die Normalverteilung mit Mittel 12,5 und Standardabweichung 20 Prozent.
+- Das CAPM, das auf der Normalverteilung aufsetzt, untergewichtet diese Extremwahrscheinlichkeit. Die Standardabweichung erfasst das Risiko damit nicht vollständig.
 
 ## Funktionsweise
 

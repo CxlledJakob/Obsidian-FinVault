@@ -52,6 +52,10 @@ aktualisiert: 2026-11-29
 - Branchen mit hohen Vorproduktionskosten zeigen meist starke Rivalität, weil ein starker Anreiz besteht, genug Volumen zu erzeugen, um die Kosten zu decken.
 - In einer schnell wachsenden Branche können Firmen Shareholder Value schaffen, ohne Wettbewerber zu schädigen. Stagnierende Branchen ähneln Nullsummenspielen, in denen Wert nur auf Kosten anderer steigt. Nachlassendes Branchenwachstum geht oft mit mehr Rivalität einher.
 - Firmen in zyklischen Branchen mit langsamem Wachstum neigen dazu, an zyklischen Hochs zu viel und in zyklischen Tiefs zu wenig zu investieren; Anleger müssen die Investitionsausgaben in diesen Geschäften sorgfältig verfolgen.
+- Das operative Ergebnis schwankt mit der Wirtschaftslage stärker, wenn die Fixkosten hoch sind. Im BIP-Beispiel läuft der operative Gewinn der Firma mit 20 Millionen Dollar Fixkosten von minus 13 bis 29 Millionen, der der Firma mit 4 Millionen Fixkosten von minus 1 bis 17 Millionen, bei demselben Umsatzpfad.
+- Ein Umsatzrückgang senkt die Marge stärker, wenn die Kosten fix sind. Dieselbe Umsatzbewegung erzeugt so unterschiedlich zyklische Gewinnverläufe.
+- Bei minus 1 Prozent BIP-Wachstum fällt die Rendite auf die Net Operating Assets der Firma mit hohem Operating Leverage auf minus 32,7 Prozent, die der flexibleren Firma auf minus 3,3 Prozent. Bei 5 Prozent steigt sie auf 30,9 gegen 16,6 Prozent.
+- Fluggesellschaften verkaufen in Rezessionen weniger Tickets zu niedrigeren Preisen auf fixer Kapazität als im Boom. Das trifft den Asset Turnover. Ölpreisschocks treffen den Aufwand, Regulierung das Wachstum, Preiskampf von Wettbewerbern und Neueinsteigern die operative Rendite und das Wachstum.
 
 ## Funktionsweise
 

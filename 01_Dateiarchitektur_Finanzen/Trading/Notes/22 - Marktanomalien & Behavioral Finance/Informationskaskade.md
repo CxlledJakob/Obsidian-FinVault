@@ -51,6 +51,9 @@ aktualisiert: 2026-11-29
 - Kaskaden lassen sich im Labor leicht erzeugen (Anderson und Holt, 2004).
 - Bikhchandani, Hirshleifer und Welch beschrieben 1992 Informationskaskaden, die Trader auf den Bandwagon springen lassen, wobei sich der Herdeneffekt selbst speist.
 - Langsame Diffusion von Information steht auf der Liste der systematischen Verhaltensverzerrungen, die Momentum erklären.
+- Blasen funktionieren wie ein Kettenbrief. Ein Schreiber weist mehrere Personen an, den Brief mit derselben Anweisung weiterzuschicken. Die Briefe vermehren sich, und das Schema bricht zuletzt zusammen. Geht es um Geld, heißt das Schema Ponzi- oder Pyramidenschema. Wenige, die früh in der Kette stehen, verdienen erheblich, die meisten Teilnehmer bleiben mit nichts zurück.
+- In einer Blase verhalten sich Anleger, als träten sie einem Kettenbrief bei. Sie übernehmen spekulative Überzeugungen und geben sie weiter, in jüngerer Zeit begünstigt durch Medien, Blogger, Analysten und schlechte Finanzberichterstattung. Jeder glaubt, von weiteren Beitritten zu profitieren, weil deren Käufe den Kurs nach oben treiben. Die Blase platzt, wenn die spekulativen Überzeugungen nicht eintreten.
+- Momentum-Investing hat Züge eines Kettenbriefs. Seine Vertreter raten, Aktien zu kaufen, die gestiegen sind, weil sie Schwung hätten, weiter zu steigen. Was steigt, müsse weiter steigen. Das geschieht, wenn die Spekulation sich selbst nährt, während der Kettenbrief weitergereicht wird.
 
 ## Funktionsweise
 

@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/25 - Unternehmenskennzahlen/25 - Unternehmenskennzahlen|25 - Unternehmenskennzahlen]]"
 weitere_hauptthemen: []
 unterthema: "Cashflow und Effizienz"
@@ -10,22 +10,23 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Verbindlichkeitenlaufzeit
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Die Verbindlichkeitenlaufzeit, Days in Accounts Payable, ist 365 mal Verbindlichkeiten aus Lieferungen und Leistungen geteilt durch den Einkauf.
 
 ## Kernaussagen
 
 
 ## Funktionsweise
 
+- Der Einkauf ist die Herstellungskosten plus die Veränderung des Lagerbestands.
+- Die Kennzahl misst, wie weit sich operativer Verbindlichkeitshebel ziehen lässt, indem der Lieferantenkredit gestreckt wird.
 
 ## Voraussetzungen
 
@@ -38,6 +39,7 @@ aktualisiert: 2026-10-26
 
 ## Risiken und Grenzen
 
+- Lieferantenkredit hat einen Preis. Der Lieferant kann die Preise anheben, um sich zu entschädigen. Der Manager muss prüfen, ob der operative Verbindlichkeitshebel günstig ist.
 
 ## Beispiele
 

@@ -241,6 +241,7 @@ aktualisiert: 2026-11-29
 - Institutionelle Long-only-Manager beschreiben Risiko nicht über die Varianz; die Streuung nach oben wird der Rendite zugeschlagen.
 - Tracking Error und die Varianz der Renditen sind verschiedene Größen: Tracking Error misst die Schwankung der Differenz zwischen Fonds- und Indexrendite.
 - Clarke et al. (2006): ein Minimum-Varianz-Portfolio erzeugte höhere Renditen bei niedrigerem Risiko als der Marktindex, entgegen der CAPM-Vorhersage, der kapitalisierungsgewichtete Index sei effizient.
+- Im CAPM steht die Varianz der Marktrendite im Nenner des Betas. Das Beta ist die Kovarianz der Anlagenrendite mit der Marktrendite geteilt durch diese Varianz, sodass der Markt ein Beta von 1,0 hat. Ein Beta über 1 heißt, der Preis bewegt sich erwartet stärker als der Markt, nach oben wie nach unten.
 
 ## Funktionsweise
 

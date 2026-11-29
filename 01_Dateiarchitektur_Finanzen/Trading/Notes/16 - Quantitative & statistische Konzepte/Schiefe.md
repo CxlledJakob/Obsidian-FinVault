@@ -22,6 +22,7 @@ aktualisiert: 2026-11-29
 - Die Schiefe ist das normierte dritte zentrale Moment S(x) = E[(X − µx) hoch 3 geteilt durch σx hoch 3]; das dritte zentrale Moment misst die Symmetrie von X bezüglich seines Mittelwerts.
 - Schiefe betrifft die Symmetrie der Renditeverteilung: Positive Schiefe bedeutet eine größere Varianz der positiven Renditen, negative Schiefe eine größere Varianz der negativen Renditen.
 - Schiefe misst die Symmetrie einer Verteilung: Ist der linke Schwanz ausgeprägter, liegt negative Schiefe vor, ist der rechte ausgeprägter, positive Schiefe.
+- Eine schiefe Verteilung von Ausgängen hat in einem Extrem eine höhere Wahrscheinlichkeit als im anderen.
 
 ## Kernaussagen
 
@@ -71,6 +72,16 @@ aktualisiert: 2026-11-29
 - Negative Schiefe kann bei Hebel besonders problematisch sein.
 - Absolute Momentum kann negative Schiefe verringern oder beseitigen.
 - Eine Lognormalverteilung hat dickere Ränder als eine Normalverteilung und passt besser zur Verteilung der Aktienkurse, die einen dicken linken Rand und negative Schiefe haben.
+- Aktienrenditen können wegen der beschränkten Haftung nicht unter minus 100 Prozent fallen, weil der Kurs nicht unter null sinkt, können aber deutlich über plus 100 Prozent steigen. Die Verteilung ist deshalb rechtsschief.
+- Ohne beschränkte Haftung können Renditen unter minus 100 Prozent fallen, weil Gläubiger auf Vermögen außerhalb des Geschäfts zugreifen können.
+- Mittelwert und Standardabweichung erfassen Schiefe und die dicken Ränder nicht vollständig. Für das Abwärtsrisiko kann eine höhere Prämie verlangt werden, für das Aufwärtspotenzial eine niedrigere.
+- Die geforderte Rendite einer Biotech-Neugründung mit erheblicher Chance, 100 Prozent zu verlieren, und erheblicher Chance, 200 Prozent zu gewinnen, kann sich von der einer reifen Konsumgüterfirma wie Procter & Gamble unterscheiden, die beide Extreme kaum hat.
+- First Solar rentierte 2007 mit 795,2 Prozent. Amazon rentierte 2007 mit 134,8 Prozent und 2000 mit minus 80,2 Prozent.
+- Operating Leverage und ein unflexibler Asset Turnover erzeugen zugleich mehr Abwärtsrisiko und mehr Aufwärtspotenzial. Im BIP-Beispiel hat die gehebelte Firma eine höhere Wahrscheinlichkeit niedriger und eine höhere Wahrscheinlichkeit hoher Werte.
+- Das Value-at-Risk-Profil von Firma A ähnelt der typischerweise beobachteten fettsschwänzigen, rechtsschiefen Verteilung der Aktienrenditen.
+- Fundamentalanalyse deckt die Treiber dieser Verteilungen auf, statt eine Normalverteilung anzunehmen. Renditeverteilungen und die zugehörigen Value-at-Risk-Profile müssen nicht normalverteilt sein.
+- Operating Leverage und Asset-Turnover-Risiko können zusammen die Chance großer Renditen und die Chance sehr schlechter Renditen erzeugen. Deshalb erfasst die Standardabweichung nicht alle Aspekte des Risikos.
+- Firma A hat durch höheres Margen- und Asset-Turnover-Risiko eine höhere Wahrscheinlichkeit niedriger und hoher Werte als Firma B. Der Vergleich zeigt den Tradeoff zwischen Upside und Downside.
 
 ## Funktionsweise
 
