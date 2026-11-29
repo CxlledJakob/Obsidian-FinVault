@@ -28,6 +28,9 @@ aktualisiert: 2026-11-29
 - Der negative Zusammenhang bei der Überrendite spricht dafür, Aktien gegenüber Anleihen zu kaufen, wenn die Produktion einbricht.
 - In vielen Volkswirtschaften ist die Dienstleistungsseite größer als die industrielle. Die Industrieproduktion reagiert empfindlicher auf den Konjunkturzyklus als die Dienstleistungen und gilt breit als führender Indikator für BIP-Prognosen.
 - Liegen die Prognosen der Analysten für die Industrieproduktion höher, fällt das BIP-Wachstum wahrscheinlich höher aus als erwartet.
+- Chen, Roll und Ross nennen 1986 fünf makroökonomische Größen, die hoch mit den Faktoren aus der Faktorenanalyse korrelieren: die Industrieproduktion, Änderungen der Ausfallprämie, Verschiebungen der Zinsstruktur, unerwartete Inflation und Änderungen des realen Zinssatzes.
+- Im Mehrfaktorenmodell ist das Beta gegenüber Änderungen der Industrieproduktion der Faktorbeta dieser Größe. Die zugehörige Prämie ist die erwartete Rendite eines Portfolios mit Beta eins auf die Industrieproduktion und Beta null auf alle anderen Faktoren, abzüglich des risikolosen Satzes.
+- Die ökonomischen Faktoren und ihre Prämien können sich ändern. Ölpreisänderungen waren in den 1970er Jahren ein bedeutender Faktor der erwarteten Renditen und in anderen Zeiten nicht. Ein falscher oder fehlender Faktor verschlechtert die Schätzung der erwarteten Rendite.
 
 ## Funktionsweise
 

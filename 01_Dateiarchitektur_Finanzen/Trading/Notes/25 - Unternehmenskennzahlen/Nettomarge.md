@@ -21,6 +21,7 @@ aktualisiert: 2026-11-29
 - Die Gewinnmarge ist der Gewinn im Verhältnis zum Umsatz. Manche Firmen arbeiten mit niedrigen Gewinnmargen, andere mit hohen.
 - Die operative Umsatzmarge nach Steuer ist das operative Ergebnis aus dem Umsatz nach Steuer, geteilt durch den Umsatz. In der Größendarstellung ist jede Aufwandszeile der Anteil eines Umsatzdollars, den der Aufwand verbraucht, und die Marge der Anteil, der als Gewinn bleibt.
 - Die Net (comprehensive) income profit margin ist Comprehensive income / Umsatz.
+- Die Nettogewinnmarge ist der Jahresüberschuss geteilt durch den Umsatz, im Kurs-Umsatz-Modell der Gewinn je Aktie geteilt durch den Umsatz je Aktie.
 
 ## Kernaussagen
 
@@ -58,6 +59,16 @@ aktualisiert: 2026-11-29
 - Manipulation ist wahrscheinlicher bei sehr niedrigen positiven Gewinnen, die ohne Eingriff ein Verlust wären, und bei kleinen oder ausbleibenden Margenanstiegen, die ohne Eingriff ein Rückgang wären.
 - Gewinne, die schneller wachsen als der Umsatz, und stagnierende oder fallende Umsätze gehören zu den Lagen, in denen Manipulation wahrscheinlicher ist.
 - Der Index führt die Net (comprehensive) income profit margin auf Seite 318, die Treiber der Profit Margin auf den Seiten 376 und 378 und die Core sales profit margin auf den Seiten 406, 511 und 523.
+- Das Kurs-Umsatz-Verhältnis steigt mit der Nettomarge. Sie ist seine Begleitvariable und die zentrale Bestimmungsgröße neben Ausschüttung, Wachstum und Risiko. Geschäfte mit hohen Margen können hohe Umsatzmultiples erwarten.
+- Ein Rückgang der Gewinnmarge senkt das Umsatzmultiple direkt und kann über niedrigeres Wachstum ein zweites Mal senken.
+- Das erwartete Wachstum der Eigenkapitalgewinne ist Thesaurierungsquote mal Nettomarge mal Umsatz geteilt durch den Buchwert des Eigenkapitals. Sinkt die Marge und steigt der Umsatz nicht im selben Verhältnis, fällt die erwartete Eigenkapitalrendite.
+- In der stabilen Phase kann die Nettomarge eine andere sein. Sie wirkt dann nur auf die Ausschüttung der stabilen Phase.
+- Die Verknüpfung von Kurs-Umsatz-Verhältnis und Gewinnmarge lässt sich nutzen, um die Wertwirkung einer Strategieänderung und den Wert eines Markennamens zu untersuchen.
+- Die Companion Variable des Kurs-Umsatz-Verhältnisses ist die Nettomarge. Sie ist die entscheidende Bestimmungsgröße der Eigenkapital-Umsatzmultiples.
+- Firmen mit niedriger Nettomarge und niedrigem Umsatzmultiple und Firmen mit hoher Marge und hohem Multiple sind der Normalfall. Aufmerksamkeit verdienen die Fehlpaarungen: hohe Umsatzrelation bei niedriger Marge und niedrige Umsatzrelation bei hoher Marge.
+- Aktuelle Nettomargen erklären die Kurse nicht, wenn sie mit den erwarteten künftigen Margen kaum korrelieren. Bei Internet-Händlern im Juli 2000 ist der Zusammenhang zwischen Kurs-Umsatz-Verhältnis und aktueller Nettomarge fast null und negativ, weil die meisten Firmen negativen Gewinn haben.
+- Die Analyse der Fundamentaldaten von Kurs-Umsatz- und Wert-Umsatz-Verhältnissen stellt die Gewinnmarge neben die übrigen Treiber. Vergleiche zwischen Firmen müssen Unterschiede der Gewinnmargen berücksichtigen.
+- Niedrige Margen bei hohen Umsatzmultiples sprechen für überbewertete Firmen, hohe Margen bei niedrigen Umsatzmultiples für unterbewertete. Die Querschnittsregression ist der Weg, der die übrigen Fundamentaldaten mit kontrolliert.
 
 ## Funktionsweise
 
@@ -89,6 +100,12 @@ aktualisiert: 2026-11-29
 - Der auf die Stammaktien entfallende Verlust betrug 52,314 Millionen Dollar oder 0,20 Dollar je Aktie, nach einem kleinen positiven Ergebnis von 3,302 Millionen Dollar im Vorjahr bei 350,654 Millionen Dollar Nettoumsatz.
 - Eastman Kodak, Septemberquartal 1998: Nettogewinn plus 72 Prozent auf 398 Millionen Dollar, Umsatz minus 10 Prozent auf 3,4 Milliarden, der Kurs fiel um 13 Prozent. Intel: Gewinn mit 1,6 Milliarden Dollar unverändert, Umsatz plus 9 Prozent auf 6,7 Milliarden, der Kurs stieg um 8 Prozent.
 - Xerox: Gewinn aus fortgeführten Aktivitäten 1.452, 585 und 1.424 Millionen Dollar bei Umsätzen von 18.144, 19.447 und 19.228 Millionen in 1997, 1998 und 1999. 1998 enthielt die Gewinnrechnung 1.531 Millionen Restrukturierung und Wertminderung sowie 113 Millionen Vorratsbelastungen.
+- Whole Foods 2010: Jahresüberschuss 246 Millionen Dollar auf 9.006 Millionen Umsatz, Nettomarge 2,73 Prozent, zehn Jahre gehalten, danach 2,50 Prozent. Zusammen mit dem Umsatz je Buchwert von 5,53 ergibt 2,73 Prozent mal 5,53 die Eigenkapitalrendite von 15,11 Prozent.
+- Im zweistufigen Beispiel mit 10 Prozent Nettomarge ist das innere Kurs-Umsatz-Verhältnis 2,35. Fällt die Marge auf 5 Prozent und bleibt der Umsatz je Buchwert bei 2,50, sinkt das Wachstum der ersten fünf Jahre auf 10 Prozent und das Verhältnis auf 0,77.
+- Die Hochmargenstrategie mit 10 Prozent Nettomarge und Umsatz/Buchwert 2,5 ergibt bei 10 Dollar Buchwert je Aktie einen Preis von 58,83 Dollar. Die Niedrigmargenstrategie mit 5 Prozent Marge und Umsatz/Buchwert 4,0 ergibt 39,86 Dollar.
+- Whole Foods: Nettomarge und Kurs-Umsatz-Verhältnis liegen im Januar 2007 bei 3,41 Prozent und 1,40, die zweithöchste Marge und das höchste Verhältnis im Sektor, regressionsgerecht 0,97. Im Januar 2009 bei 2,77 Prozent und 0,31 gegen prognostiziert 0,36. Im Januar 2010 bei 1,44 Prozent und 0,50 gegen 0,22. Im Mai 2011 bei 2,73 Prozent und 1,11 gegen 0,34.
+- In der US-Marktregression vom Mai 2011 hat die Nettomarge den Koeffizienten 14,44 und die t-Statistik 35,90, das höchste Gewicht der Gleichung. Whole Foods mit 2,73 Prozent Marge, 23,12 Prozent Ausschüttung, Beta 1,00 und 10 Prozent erwartetem Wachstum kommt auf ein Kurs-Umsatz-Verhältnis von 1,17.
+- Unter der Premiumpreisstrategie von Whole Foods ist die erwartete Eigenkapitalrendite 15,11 Prozent, unter der Niedrigpreisstrategie 15,90 Prozent, bei unverändertem Wachstum von 10 Prozent und einer Ausschüttung, die von 33,82 auf 37,10 Prozent steigt.
 
 ## Unterschiedliche Quellenpositionen
 

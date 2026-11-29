@@ -141,6 +141,12 @@ aktualisiert: 2026-11-29
 - Die bedingte Posterior von q21,t ist normal; ihre Präzision ist a1t² / g22,t + (1 + γ1²) / σ²u, und der Mittelwert mischt µt mit a2t/a1t.
 - Der erste Faktor dieser Posterior ist normal mit Mittel a2t/a1t und Varianz g22,t / a1t², der zweite normal mit Mittel µt und Varianz σ² = σ²u / (1 + γ1²).
 - Im CAPM ist das Beta einer Anlage die Kovarianz ihrer Rendite mit der Marktrendite, geteilt durch die Varianz der Marktrendite. Die Kovarianz misst die Sensitivität, die Division durch die Marktvarianz normiert sie so, dass der Markt als Ganzes ein Beta von 1,0 hat.
+- Die Portfoliovarianz hängt teils an den Varianzen der einzelnen Anlagen und teils daran, wie sie sich gemeinsam bewegen. Das Gemeinsame misst die Kovarianz oder der Korrelationskoeffizient. Der Kovarianzterm erklärt, warum und wie stark Diversifikation das Risiko senkt.
+- Im CAPM ist das Risiko, das eine einzelne Anlage hinzufügt, ihre Kovarianz mit dem Marktportfolio. In der Varianz nach der Aufnahme verschwindet der Term mit der eigenen Varianz, weil das Marktgewicht einer einzelnen Anlage klein ist. Übrig bleibt die Kovarianz als Maß des hinzugefügten Risikos.
+- Beta ist die Kovarianz der Anlage mit dem Marktportfolio geteilt durch die Varianz des Marktportfolios. Die Kovarianz des Marktes mit sich selbst ist seine Varianz, deshalb hat das Marktportfolio und die durchschnittliche Anlage Beta 1. Die risikolose Anlage hat Beta 0. Beta über 1 heißt riskanter als der Durchschnitt, Beta unter 1 sicherer.
+- Eine Kovarianz von 55 Prozent, im Beispiel Boeing mit dem Markt, sagt allein nicht, ob die Anlage riskanter oder sicherer ist als der Durchschnitt. Deshalb wird durch die Marktvarianz standardisiert.
+- Das Beta aus der Regression der Aktienrendite auf die Marktrendite ist die Steigung, und diese Steigung ist die Kovarianz der beiden Renditen geteilt durch die Varianz der Marktrendite.
+- Der Nontrading-Bias drückt die Kovarianz und damit das Beta: Renditen in Zeiten ohne Handel werden null gesetzt, obwohl der Markt sich bewegt hat, und die Korrelation der Aktienrendite mit dem Markt sinkt.
 
 ## Funktionsweise
 

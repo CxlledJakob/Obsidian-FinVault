@@ -66,6 +66,12 @@ aktualisiert: 2026-11-29
 - Viele Schätzungen sehen Schiefergas bis 2020 bei 50 Prozent des US-Erdgasangebots.
 - Die Straße von Hormuz hatte 2011 einen Durchfluss von 17 Millionen Barrel täglich, etwa 20 Prozent des weltweit gehandelten Öls und 35 Prozent des seewärtigen Öls. Mehr als 85 Prozent dieses Öls gehen nach Asien. Die Straße von Malakka liefert 14 Millionen Barrel täglich.
 - Von den zehn größten Ölproduzenten sind fünf OPEC-Mitglieder. Die USA sind der größte Importeur mit 19 Prozent der Importe, Saudi-Arabien der größte Produzent und zweitgrößte Exporteur, Russland der zweitgrößte Produzent und größte Exporteur.
+- Kleinere Firmen erzielen und halten Überrenditen eher als sonst ähnliche große Firmen, weil sie mehr Raum und einen größeren potenziellen Markt haben. Kleine Firmen in großen Märkten können über lange Zeit hoch wachsen, zumindest im Umsatz.
+- Für die Größe zählt nicht nur der heutige Marktanteil, sondern auch das Wachstum des Gesamtmarkts. Eine Firma kann einen großen Anteil an ihrem heutigen Markt haben und trotzdem wachsen, weil der ganze Markt schnell wächst.
+- Die Länge der Hochwachstumsphase ist keine Frage des Ob, sondern des Wann. Hohes Wachstum macht die Firma größer, und die Größe wird irgendwann zur Sperre für weiteres hohes Wachstum.
+- Preisänderungen werden zu oft statisch geprüft, als bliebe der Wettbewerb stehen. Jede Preisaktion erzeugt Reaktionen, und die Nettowirkung ist nicht vorhersehbar.
+- Senkt eine Firma die Preise, um Marktanteil und Umsatz zu gewinnen, und der Wettbewerb zieht nicht nach, kann das gelingen. Ziehen die Wettbewerber nach, bleiben niedrigere Margen bei unveränderter Turnover Ratio, und der Firmenwert sinkt. In wettbewerbsintensiven Branchen ist dieser zweite Fall zu unterstellen.
+- Der Zusammenhang zwischen höherem Marktanteil und Marktwert ist dünn und über Marge und Umsatzmultiple zu prüfen. Steigt die Marge, weil Skaleneffekte die Kosten senken oder Marktmacht Wettbewerber verdrängt, steigt der Wert. Kommt der Marktanteil mit niedrigeren Preisen und Margen, kann der Nettowert negativ sein.
 
 ## Funktionsweise
 
@@ -78,6 +84,9 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Die Dollarumsätze einer Umsatzprognose müssen zur Größe des Gesamtmarkts passen. Erreichten die Umsätze in zehn Jahren 90 oder 100 Prozent oder mehr eines wettbewerblichen Marktes, ist die Wachstumsrate neu zu prüfen.
+- Ein Weg rechnet vom reifen Marktanteil zurück. Ein Online-Spielwarenhändler mit 100 Millionen Dollar Umsatz, ein Spielwarenmarkt von 70 Milliarden, 3 Prozent Marktwachstum über zehn Jahre und 5 Prozent Marktanteil im Jahr 10 ergeben 70 Milliarden mal 1,03 hoch 10 mal 0,05 = 4,703 Milliarden Dollar Umsatz und eine jährliche Rate von (4.703 / 100) hoch 1/10 minus 1 = 46,98 Prozent.
+- Der andere Weg nimmt die nächsten drei bis fünf Jahre aus dem vergangenen Wachstum und setzt danach die Rate an, mit der Firmen ähnlicher Umsatzgröße heute wachsen. Aus 200 Prozent Wachstum von 33 auf 100 Millionen können 120, 100, 80 und 60 Prozent in den nächsten vier Jahren folgen, Umsatz 1,267 Milliarden nach vier Jahren; ab Jahr 5 dient dann die durchschnittliche Rate von Händlern mit 1 bis 1,5 Milliarden Umsatz.
 
 ## Risiken und Grenzen
 
@@ -97,6 +106,11 @@ aktualisiert: 2026-11-29
 - Fruit of the Loom hatte 1999 einen geschätzten Anteil von 32 Prozent am US-Markt für Herren- und Jungenunterwäsche, an zweiter Stelle hinter Hanes von Sara Lee mit 37 Prozent.
 - Der Produktmarktanteil war leicht gesunken, lag aber noch bei 32 Prozent. Der Markt bewertete die Umsätze mit einem Kurs-Umsatz-Verhältnis von 0,11.
 - Viele Analysten hielten die Probleme für behebbar, weil die Infrastruktur des Kostensenkungsprogramms noch stand. Andere warnten vor der Insolvenz. Im Dezember 1999 folgte Chapter 11.
+- Tesla Motors bleibt mit über 5 Milliarden Dollar Umsatz in zehn Jahren, gemessen an Ford, Volvo, Toyota und Fiat, eine sehr kleine Firma in einem großen Markt.
+- Yahoo hatte 2010 etwa 6 Milliarden Dollar Umsatz. Für LinkedIn werden in zehn Jahren nahe an 5,5 Milliarden Dollar unterstellt, bei einem Endjahresumsatz der Tabelle von 5.515.
+- Consolidated Edison hat ein Beinahe-Monopol bei Erzeugung und Verkauf von Strom im Umkreis von New York. Dafür sind Investition und Preispolitik beschränkt, eine Regulierungsbehörde setzt Preiserhöhungen an der Rendite der Investitionen an, und die Stromnachfrage ist stabil, weil die Bevölkerung nicht mehr wächst. Die Firma ist schon eine stabile Wachstumsfirma, mit wenig Potenzial für hohes Wachstum oder Überrenditen.
+- Procter & Gamble hat einen großen Marktanteil in einem reifen US-Markt. Die Marken sind im Ausland weniger bekannt und tragen dort weniger leicht einen Aufschlag. Der Text setzt deshalb nur fünf Jahre Wachstum über der stabilen Rate an, länger, wenn die Marken ins Ausland getragen werden.
+- Whole Foods prüft eine Preissenkung um 10 Prozent, um Marktanteil zurückzugewinnen. Die Nettomarge fällt von 2,73 auf 2,5 Prozent, der Umsatz gleicher Läden steigt um 15 Prozent, der Umsatz von 9.006 auf 10.356,90 Millionen Dollar. Das Kurs-Umsatz-Verhältnis steigt von 0,55 auf 0,56, der Eigenkapitalwert von 4.967,36 auf 5.812,63 Millionen Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

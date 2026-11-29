@@ -24,6 +24,8 @@ aktualisiert: 2026-11-29
 ## Kernaussagen
 
 - Ein besserer Cash Conversion Cycle ist eine Form der Investitionseffizienz, also der Fähigkeit, für ein gegebenes Niveau von Umsatz und operativem Gewinn weniger Kapital zu binden.
+- Die erforderliche Finanzierungsdauer ist die Summe aus ausstehenden Forderungstagen und Tagen der Lagerhaltung, vermindert um die ausstehenden Tage der Lieferantenverbindlichkeiten. Je länger diese Dauer, desto größer das kurzfristige Liquiditätsrisiko.
+- Die drei Umschläge verwenden Durchschnittsbestände: Umsatz zu durchschnittlichen Forderungen, Herstellungskosten zu durchschnittlichem Lager und Einkauf zu durchschnittlichen Verbindlichkeiten. Die Tage sind jeweils 365 geteilt durch den Umschlag.
 
 ## Funktionsweise
 

@@ -231,6 +231,10 @@ aktualisiert: 2026-11-29
 - Nach einer Serie positiver Schocks erwartet der Anleger einen weiteren positiven Schock; unter dem Random Walk geht der nächste Gewinn gleich wahrscheinlich hinauf oder hinunter.
 - Der Anleger nimmt den Random Walk nie in sein Modell auf und lernt ihn deshalb auch nach einer sehr langen Reihe nicht. Läge er im Träger der Vorverteilung, würde er ihn mathematisch irgendwann lernen.
 - Die Simulation erzeugt mit dem wahren Random Walk 2.000 unabhängige Gewinnfolgen von je sechs Realisationen, eine Periode ungefähr ein Jahr. Die Schockvolatilität ist konstant und nicht proportional zum Gewinnniveau, deshalb können Gewinne und Preise negativ werden; der Betrag von Y wird klein gegen den Startgewinn N_1 gewählt, die Stichprobe bleibt bei sechs Jahren, und es zählt das Vorzeichen mehr als der Betrag.
+- Die Random-Walk-Theorie der Preise besagt, dass Preisänderungen im Zeitablauf einem Random Walk folgen, und hat die ersten Tests der zeitlichen Preiseigenschaften angestoßen.
+- Eine serielle Korrelation von null weist die Idee zurück, aus vergangenen Preisänderungen auf künftige zu schließen, und ist mit unkorrelierten aufeinanderfolgenden Änderungen vereinbar.
+- Lange Ketten von Anstiegen und Rückgängen allein sind kein Beleg gegen den Zufall, weil solches Verhalten mit Preisänderungen im Random Walk vereinbar ist.
+- Erst die Wiederkehr solcher Ketten kann als Beleg gegen Zufälligkeit der Preise gelten.
 
 ## Funktionsweise
 
@@ -300,6 +304,9 @@ aktualisiert: 2026-11-29
 - Fama (1965) findet, dass Aktienkurse näherungsweise Random Walks folgen, und keine systematische Profitabilität technischer Strategien wie Kauf nach gerade gestiegenen oder Verkauf nach gerade gefallenen Kursen.
 - An einem gegebenen Tag steigt der Kurs nach einem Anstieg des Vortags ebenso wahrscheinlich wie nach einem Rückgang des Vortags.
 - Frühe Tests komplizierterer Handelsregeln scheiterten ebenfalls daran, im Durchschnitt Gewinne zu erzielen, indem sie Renditen aus vergangenen Renditen vorhersagten.
+- Niederhoffer und Osborne (1966) vergleichen bei den Dow-30-Aktien tatsächliche und unter Zufälligkeit erwartete Runs: täglich 735,1 gegen 759,8, über vier Tage 175,7 gegen 175,8, über neun Tage 74,6 gegen 75,3, über 16 Tage 41,6 gegen 41,7.
+- Weniger Runs als erwartet bedeuten positive Korrelation, mehr Runs negative; die Tageszahlen zeigen positive Korrelation, die längeren Intervalle keine Abweichung von der Normalität.
+- Fama (1965) findet bei großen US-Aktien kleine serielle Korrelationen, bei 8 von 30 Dow-Titeln negative Werte und meist Beträge unter 0,05; Alexander (1964) und Cootner (1962) kommen zum selben Bild.
 
 ## Unterschiedliche Quellenpositionen
 

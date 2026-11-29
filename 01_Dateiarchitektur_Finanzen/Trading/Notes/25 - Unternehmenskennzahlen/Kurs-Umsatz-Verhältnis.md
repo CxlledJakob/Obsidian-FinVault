@@ -19,6 +19,9 @@ aktualisiert: 2026-11-29
 ## Kurzdefinition
 
 - Das ungehebelte Kurs-Umsatz-Verhältnis ist der Marktwert des Eigenkapitals plus die Nettoschuld, geteilt durch den Umsatz.
+- Für Eigenkapitalanleger ist das Kurs-Umsatz-Verhältnis der Marktwert des Eigenkapitals geteilt durch den Umsatz. Für den Enterprise Value wird daraus das Value-Sales-Verhältnis, mit dem Enterprise Value im Zähler.
+- Ein Umsatzmultiple setzt den Wert des Eigenkapitals oder des Geschäfts ins Verhältnis zum erzeugten Umsatz. Bei sonst gleichen Bedingungen gelten Firmen mit niedrigem Umsatzmultiple als billig gegenüber Firmen mit hohem.
+- Das Kurs-Umsatz-Verhältnis ist der Marktwert des Eigenkapitals geteilt durch den Umsatz. Das Enterprise-Value-zu-Umsatz ist (Marktwert des Eigenkapitals plus Marktwert der Schulden minus Kasse) geteilt durch den Umsatz.
 
 ## Kernaussagen
 
@@ -40,22 +43,56 @@ aktualisiert: 2026-11-29
 - Das Kurs-Umsatz-Verhältnis wurde der übliche Multiplikator, weil die Firmen die Anleger baten, das Ergebnis zu ignorieren und auf den Umsatz zu sehen.
 - Hit Rates und Page Views wurden herangezogen, um das Kurs-Umsatz-Verhältnis zu beurteilen; der Text stellt ihnen eine substanzielle Finanzanalyse gegenüber und mahnt zur Skepsis gegenüber beiden Indikatoren.
 - Stock-Screener nennen ein niedriges Kurs-Umsatz-Verhältnis zusammen mit niedrigem Kurs-Gewinn- und Kurs-Buchwert-Verhältnis ein Kaufmerkmal. Der Fall Fruit of the Loom fragt, wie sicher das bei einem Kurs von 3 Dollar ist.
+- Umsatzmultiples bewerten Firmen über die durchschnittlichen Kurs-Umsatz-Verhältnisse von Firmen mit ähnlichen Merkmalen. Der Umsatz ist eine der Größen, mit denen vergleichbare Assets standardisiert werden.
+- Der Ansatz, der Multiples an die Fundamentaldaten knüpft und dem Discounted Cashflow gleichwertig ist, dient unter anderem dazu zu untersuchen, welche Wirkung eine Änderung der Gewinnmargen auf das Kurs-Umsatz-Verhältnis hat.
+- Der Umsatz ist weit weniger von Bilanzierungswahlen geprägt als Gewinn und Buchwert.
+- Das Verhältnis streut weit über Sektoren, vor allem als Funktion der Gewinnmargen in jedem Sektor.
+- Der Vorteil ist, dass sich Firmen in verschiedenen Märkten mit verschiedenen Rechnungslegungssystemen über Umsatzmultiples leichter vergleichen lassen als über Gewinn- oder Buchwertmultiples.
+- Es ist außerdem nützlich in Branchen junger Firmen, in denen die meisten oder alle Verlust machen.
+- Umsatzmultiples bleiben für angeschlagene und sehr junge Firmen verfügbar, der Umsatz ist schwerer zu manipulieren als Gewinn und Buchwert, und die Multiples sind weniger volatil. Das Kurs-Gewinn-Verhältnis einer zyklischen Firma schwankt viel stärker als ihr Kurs-Umsatz-Verhältnis.
+- Der größte Nachteil ist die Versuchung, Firmen mit hohem Umsatzwachstum und hohen Verlusten hoch zu bewerten. Wert entsteht erst aus Gewinn und Cashflow. Fehlende Kontrolle der Margen führt zu irreführenden Bewertungen.
+- Die Kasse wird abgezogen, weil ihr Ertrag nicht Teil des Umsatzes ist. Enterprise Value zu Umsatz ist robuster, weil es den Wert der operativen Aktiva durch deren Umsatz teilt. Das Kurs-Umsatz-Verhältnis fällt bei höherer Verschuldung und kann Vergleiche in einem unterschiedlich gehebelten Sektor verzerren.
+- Im stabilen Wachstum ist das Kurs-Umsatz-Verhältnis Nettomarge mal Ausschüttung mal (1 plus Wachstum) geteilt durch (Eigenkapitalkosten minus Wachstum). Es steigt mit Nettomarge, Ausschüttung und Wachstum und fällt mit dem Risiko. Im zweistufigen Modell gelten Nettomarge, Ausschüttung, Eigenkapitalkosten und Wachstum beider Phasen. Der Free Cashflow to Equity kann die Dividende ersetzen.
+- Das Enterprise-Value-zu-Umsatz im stabilen Wachstum ist die Nachsteuer-Operativmarge mal (1 minus Reinvestitionsquote) geteilt durch (Kapitalkosten minus Wachstum). Die zentrale Bestimmungsgröße ist die Gewinnmarge. Ein Margenrückgang senkt das Multiple direkt und kann über niedrigeres Wachstum ein zweites Mal senken.
+- Die Begleitvariable des Kurs-Umsatz-Verhältnisses ist die Nettomarge, die des Enterprise Value zu Umsatz die Nachsteuer-Operativmarge.
+- Im Januar 2011, 4.766 US-Firmen, sind die Verteilungen rechtsschief. Das Kurs-Umsatz-Verhältnis liegt in der Regel unter dem Enterprise-Value-zu-Umsatz. Die Mittelwerte liegen wegen Ausreißern jenseits von 100 weit über den Medianen. Die Umsatzerfassung ist über Märkte recht ähnlich, leidet aber an fragwürdigen Ratenverkäufen und konzerninternen Geschäften, insgesamt aber weniger als andere Multiples an Bilanzierungsunterschieden.
+- Die Companion Variable des Kurs-Umsatz-Verhältnisses ist die Nettomarge, die von Enterprise Value zu Umsatz die operative Marge nach Steuern.
+- Bestimmungsgrößen der Umsatzmultiples sind erwartete Margen, Risiko, Cashflow und Wachstum. Vergleiche zwischen Firmen müssen diese Unterschiede kontrollieren. Die Nettomarge trägt das Eigenkapitalmultiple, die operative Marge das Unternehmenswertmultiple.
+- Hohes Umsatzmultiple bei niedriger Marge ist ein Kandidat für Überbewertung, niedriges Multiple bei hoher Marge für Unterbewertung.
+- Umsatzmultiples auf künftige Umsätze eignen sich, wenn der heutige Umsatz klein ist und stark wachsen soll, und wenn Wachstum und Risikoprofil in einigen Jahren flacher und stabiler sind als heute.
+- Kurs-Umsatz- und Wert-Umsatz-Verhältnisse werden breit genutzt, um Technologiefirmen zu bewerten. Neben der Gewinnmarge bestimmen Ausschüttung, Eigenkapitalkosten und erwartetes Wachstum des Nettogewinns das Kurs-Umsatz-Verhältnis, Reinvestitionsquote, Kapitalkosten und Wachstum das Wert-Umsatz-Verhältnis.
+- Vergleiche von Umsatzmultiples müssen Margenunterschiede berücksichtigen. Niedrige Marge bei hohem Umsatzmultiple spricht für Überbewertung, hohe Marge bei niedrigem Multiple für Unterbewertung. Die Querschnittsregression kontrolliert die Fundamentaldaten über ein Geschäft, einen Sektor oder den Markt.
+- Branchenspezifische Multiples ersetzen Umsatzmultiples oft dann, wenn die Gewinne negativ sind und Buchwert oder Umsatz kaum vorhanden sind, wie bei Dotcom-Firmen der späten 1990er Jahre.
+- Bei börsennotierten Firmen wird der Marktpreis durch den Umsatz standardisiert, als Kurs zu Umsatz oder Enterprise Value zu Umsatz, neben Gewinnmultiples und Buchwertmultiples. Technisch ginge dieselbe Skalierung bei privaten Transaktionen.
+- Umsatzmultiples sind Gewinnmultiples vorzuziehen, weil Umsätze schwerer zu frisieren sind und der Ermessensspielraum kleiner ist. Unterschiedliche Rechnungslegung macht die Gewinnzeilen von Privatgeschäften ungleich.
+- Der Wert kann auch auf branchenspezifische Einheiten skaliert werden, etwa die Patientenzahl einer allgemeinmedizinischen Praxis oder die Kundenzahl eines Installationsbetriebs.
 
 ## Funktionsweise
 
+- Für eine Firma im stabilen Wachstum lässt sich das Kurs-Umsatz-Verhältnis als Funktion von Gewinnmarge, Ausschüttungsquote und erwartetem Wachstum aus dem Dividendenmodell herleiten.
+- Wie Gewinn- und Buchwertmultiples hängt es an Risiko, Wachstum und Cashflow-Potenzial. Höheres Wachstum, weniger Risiko und größeres Cashflow-Potenzial sprechen für ein höheres Multiple.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Bei hohem Wachstum und negativen Gewinnen sind das Kurs-Umsatz-Verhältnis und Value-to-Sales die üblichen Multiples. Sie unterstellen, dass die künftigen Margen positiv werden.
+- Im Handel wird das Kurs-Umsatz-Verhältnis genutzt, wenn die Verschuldung über die Firmen ähnlich ist. Weicht die Verschuldung ab, wird Value-to-Sales genutzt.
 
 ## Regeln und Kriterien
 
+- Wer das Kurs-Umsatz-Verhältnis einer Firma mit vorübergehend gedrückten Gewinnen mit dem Branchendurchschnitt vergleicht, unterstellt, dass ihre Margen eher früher als später auf den Branchendurchschnitt zulaufen.
+- Umsätze sind weniger anfällig für bilanzielle Manipulation als Gewinne. Deshalb ist es vorteilhaft, die durchschnittliche operative oder Nettomarge der Vorperioden auf den laufenden Umsatz anzuwenden, um den normalisierten Gewinn zu schätzen.
 
 ## Risiken und Grenzen
 
 - Anleger sollen dem Kurs-Umsatz-Verhältnis mit Vorsicht begegnen, weil die Verluste junger Firmen die Frage offenlassen, ob die späteren Gewinne die hohen Kurse tragen.
+- Multiples sind schwerer zu nutzen bei einzigartigen Firmen ohne offensichtliche Vergleichsobjekte, mit wenig oder keinem Umsatz und mit negativen Gewinnen.
+- Historische Margen ersetzen erwartete Margen nur, wenn beide hoch korreliert sind. Der einfache Vergleich unterstellt Linearität und lässt Risiko und andere Fundamentaldaten aus. Eine Firma mit hoher heutiger Marge und niedrigem Umsatzmultiple kann fair bewertet sein, wenn sie sehr riskant ist.
+- Bei Internet-Händlern im Juli 2000 gibt es fast keinen Zusammenhang zwischen Kurs-Umsatz-Verhältnis und aktueller Nettomarge, weil die meisten negativen Gewinn und negative Margen haben. Der Marktwert hängt an den erwarteten künftigen Gewinnen, und aktuelle und erwartete Margen korrelieren kaum.
+- Die Internet-Regressionen sind zu verrauscht, um den Prognosen viel Gewicht zu geben. Geringe Erklärungskraft der Fundamentaldaten und große Abstände der relativen Bewertung mahnen zur Vorsicht bei Multiples in Sektoren, deren Firmen sich von Periode zu Periode stark wandeln.
+- Das Kurs-Umsatz-Verhältnis lässt sich für Finanzdienstleister nicht schätzen und nicht verwenden, weil Umsatz oder Erlöse dort nicht wirklich messbar sind. Genutzt werden Kurs-Gewinn- und Kurs-Buchwert-Verhältnis.
 
 ## Beispiele
 
@@ -67,6 +104,20 @@ aktualisiert: 2026-11-29
 - E*Trade setzte im Geschäftsjahr 1999 657 Millionen Dollar Nettoumsatz um und wies einen operativen Verlust von 143,570 Millionen Dollar sowie einen Verlust von 52,092 Millionen Dollar aus.
 - Bei Fruit of the Loom betrug das Kurs-Umsatz-Verhältnis 0,77, 1,19, 0,86, 0,46 und 0,11 von 1995 bis 1999. Im Jahr 1999 bewertete der Markt die Umsätze mit dem Multiple 0,11.
 - Die Umsätze betrugen 2.403, 2.447, 2.140, 2.170 und 2.045 Millionen Dollar. Die Zahlen für 1999 beruhen auf zwölf Monaten bis zum 30. Juni 1999, bei 66,923 Millionen ausstehenden Aktien.
+- Januar 2011: Kurs-Umsatz-Verhältnis Durchschnitt 36,36, Median 1,30, 25. Perzentil 0,55, 75. Perzentil 3,10. Enterprise Value zu Umsatz Durchschnitt 34,45, Median 1,48, 25. Perzentil 0,32, 75. Perzentil 3,29.
+- Zweistufiges Beispiel mit 10 Prozent Nettomarge, fünf Jahren zu 20 Prozent Wachstum und 20 Prozent Ausschüttung, danach 8 Prozent Wachstum und 50 Prozent Ausschüttung, Eigenkapitalkosten 11,5 Prozent: inneres Kurs-Umsatz-Verhältnis 2,35. Bei 5 Prozent Marge fällt es auf 0,77.
+- Whole Foods 2010: Jahresüberschuss 246 Millionen Dollar auf 9.006 Millionen Umsatz, Nettomarge 2,73 Prozent. Zehn Jahre 10 Prozent Wachstum, Ausschüttung 33,82 Prozent, Eigenkapitalkosten 8,50 Prozent, danach 3 Prozent Wachstum, 2,5 Prozent Marge, 70 Prozent Ausschüttung, Eigenkapitalkosten 8,00 Prozent. Inneres Verhältnis 0,55 gegen ein gehandeltes von 1,11 im Mai 2011.
+- Coca-Cola: Nachsteuer-Operativmarge 14,43 Prozent, zehn Jahre 60 Prozent Reinvestition, Kapitalkosten 8,03 Prozent, Wachstum 9,60 Prozent, danach 12 Prozent Marge, 29,17 Prozent Reinvestition, 3,5 Prozent Wachstum, Kapitalkosten 7,74 Prozent. Inneres Enterprise-Value-zu-Umsatz 3,51, erwarteter Enterprise Value 123.197 Millionen Dollar, tatsächlicher 159.080 Millionen.
+- Bei US-Spezialhändlern im Juli 2000 lautet Wert zu Umsatz gleich 0,0563 plus 6,6287 mal operative Marge nach Steuern, R-Quadrat 39,9 Prozent, 162 Beobachtungen. Talbots mit 11,22 Prozent Marge hat ein prognostiziertes Verhältnis von 0,80 und ein tatsächliches von 1,27. Mit Risiko und Wachstum, R-Quadrat 50,09 Prozent und 124 Beobachtungen, bleibt die Prognose bei 0,88.
+- Die Internet-Regression des Kurs-Umsatz-Verhältnisses auf die Nettomarge lautet 44,4495 minus 0,7331 mal Nettomarge, R-Quadrat 0,22 Prozent, der Zusammenhang ist negativ. Die bessere Regression lautet 37,18 minus 4,34 mal Logarithmus des Umsatzes plus 0,75 mal Kasse zu EBITDA plus 8,37 mal Umsatzwachstum des letzten Jahres, 117 Beobachtungen, R-Quadrat 13,83 Prozent.
+- Die Cash-Burn-Ratio ist der Kassenbestand geteilt durch den Betrag des EBITDA, das meist negativ ist. Eine niedrige Ratio bedeutet höheres Risiko, das Geld auszugehen, und soll ein niedrigeres Umsatzmultiple rechtfertigen. Firmen mit wenig Umsatz sollen ein höheres Multiple haben als Firmen mit viel Umsatz: Amazon mit fast 2 Milliarden Dollar gegen iVillage mit weniger als 60 Millionen.
+- Für Amazon im Juli 2000 liefert die Regression bei Umsatz 1.920 Millionen Dollar, Kasse zu EBITDA 2,12 und Umsatzwachstum 1,481 ein Kurs-Umsatz-Verhältnis von 18,36. Das tatsächliche Verhältnis ist 6,69, sodass Amazon gegen andere Internetfirmen deutlich billig wirkt.
+- Whole Foods im Lebensmitteleinzelhandel: im Januar 2007 Nettomarge 3,41 Prozent und Kurs-Umsatz-Verhältnis 1,40, Regression minus 0,16 plus 33,26 mal Nettomarge, Prognose 0,97, R-Quadrat 0,5947. Im Januar 2009 Marge 2,77 Prozent und Verhältnis 0,31, Regression 0,07 plus 10,49 mal Marge, Prognose 0,36, R-Quadrat 0,801. Im Januar 2010 Marge 1,44 Prozent und Verhältnis 0,50, Regression 0,06 plus 11,43 mal Marge, Prognose 0,22. Im Mai 2011 Marge 2,73 Prozent und Verhältnis 1,11, Regression 0,304 plus 0,126 mal Marge, Prognose 0,34.
+- Die US-Marktregression vom Mai 2011 lautet Kurs zu Umsatz gleich minus 0,413 plus 7,27 mal erwartetes Gewinnwachstum je Aktie plus 0,16 mal Ausschüttung plus 0,42 mal Beta plus 14,44 mal Nettomarge, R-Quadrat 49 Prozent. Whole Foods mit 10 Prozent Wachstum, 23,12 Prozent Ausschüttung, Beta 1,00 und 2,73 Prozent Marge kommt auf 1,17 gegen tatsächlich 1,11.
+- Enterprise Value zu Umsatz im Mai 2011: 0,74 plus 10,19 mal erwartetes Umsatzwachstum minus 1,03 mal Marktschulden zu Kapital minus 2,25 mal Steuersatz plus 8,06 mal operative Vorsteuermarge, R-Quadrat 59 Prozent. Coca-Cola mit 9,60 Prozent Wachstum, 7,23 Prozent Schuldenquote, 40 Prozent Steuer und 24,06 Prozent Vorsteuermarge kommt auf 2,68 gegen tatsächlich 4,53.
+- Von 1987 bis 1991 lagen die R-Quadrate der Jahresregressionen des Kurs-Umsatz-Verhältnisses auf Ausschüttung, Beta, Gewinnwachstum der letzten fünf Jahre und Marge zwischen 0,4434 und 0,8885. Ausschüttung, Wachstum und Marge gingen positiv ein, Beta negativ.
+- Im Januar 2010 lautet Enterprise Value zu Umsatz in Europa 0,38 plus 3,20 mal erwartetes Wachstum plus 12,74 mal operative Marge minus 2,50 mal Steuersatz plus 0,13 mal Reinvestitionsquote, R-Quadrat 73,4 Prozent. In Japan 0,01 plus 6,72 mal operative Marge minus 1,99 mal Steuersatz plus 5,58 mal Schulden zu Kapital, R-Quadrat 26,4 Prozent. In den Schwellenländern 2,15 minus 3,50 mal Steuersatz plus 10,09 mal operative Marge minus 2,01 mal Schulden zu Kapital plus 0,16 mal Reinvestitionsquote, R-Quadrat 40,7 Prozent.
+- Im Mai 2011 beträgt Enterprise Value zu Umsatz bei Facebook 70,42, bei Twitter 4.615,38, bei Skype 9,88 und bei LinkedIn 41,15. Auf dieser Basis wirken alle vier hoffnungslos teuer, während Twitter je Mitglied und Skype je Nutzer vergleichsweise niedrig liegen.
 
 ## Unterschiedliche Quellenpositionen
 

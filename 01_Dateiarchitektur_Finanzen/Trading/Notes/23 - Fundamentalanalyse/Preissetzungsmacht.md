@@ -67,6 +67,30 @@ aktualisiert: 2026-11-29
 - Die größten Ölfirmen der Welt sind mehrheitlich staatliche National Oil Companies und Mitglieder der OPEC, was die Preisabsprache stützt. Genannt werden Saudi Aramco, die National Iranian Oil Company, die Iraq National Oil Company, die Kuwait Oil Company und PDVSA. Eine International Oil Company ist dagegen typischerweise eine börsennotierte westliche integrierte Gesellschaft wie ExxonMobil, BP oder Royal Dutch Shell.
 - Russland nutzt die Druschba-Pipeline strategisch. Sie ist über 2.300 Meilen lang, transportiert bis zu 1,4 Millionen Barrel täglich von Ostrussland nach Deutschland, Polen, Ungarn und Kroatien, und Russland hat Bündnisse mit Nachbarländern wie der Ukraine geschlossen, um Nachlässe auf Gas zu erhalten.
 - Im September 2013 lag die Quote der OPEC-12 bei 30 Millionen Barrel täglich. Die Summe der Länderquoten vom Dezember 2011 war 24,85 Millionen, die tatsächliche Förderung im September 2013 31,08 Millionen gegen eine Kapazität von 36,63 Millionen.
+- Jede Firma wählt vereinfacht zwischen einer Niedrigpreis-Hochvolumen-Strategie und einer Hochpreis-Niedrigvolumen-Strategie. Diese Wahl legt die Gewinnmarge und die Umschlagshäufigkeit fest, die Wachstum und Wert verbinden.
+- Alternative Preisstrategien lassen sich bewerten, indem für jede Strategie die Wirkung auf Marge und Umschlag durchgerechnet und die Firma unter jeder Strategie bewertet wird. Die Strategie mit dem höchsten Firmenwert ist in diesem Sinn die optimale.
+- Die Wirkung von Preisänderungen auf die Umschlagshäufigkeit hängt davon ab, wie elastisch die Nachfrage ist. Preiserhöhungen verändern die Umschlagshäufigkeit kaum, wenn die Nachfrage unelastisch ist.
+- Die Verknüpfung von Kurs-Umsatz-Verhältnis und Gewinnmarge lässt sich nutzen, um die Wertwirkung von Strategieänderungen und den Wert eines Markennamens zu untersuchen.
+- Jede Firma wählt zwischen Preisführer, hohem Preis und geringerem Volumen, und Volumenführer, niedrigem Preis und hohem Volumen. Diese Wahl setzt Marge und Turnover Ratio der Bewertung.
+- Bei unelastischer Nachfrage lässt eine Preiserhöhung die Turnover Ratio fast unverändert, und der Firmenwert ist in der Regel bei der Preisführerstrategie höher. Bei elastischer Nachfrage kann die Turnover Ratio überproportional fallen, und der Firmenwert steigt mit der Volumenführerstrategie.
+- Eine bekannte Marke erlaubt höhere Preise für dieselben Produkte. Je größer diese Preisprämie, desto größer der Markenwert. Die einfachste Markenrechnung ändert nur die operative Marge und lässt die übrigen Merkmale unverändert.
+- In wettbewerbsintensiven Branchen ist zu unterstellen, dass Preissenkungen nachgezogen werden. Dann bleiben niedrigere Margen bei gleicher Turnover Ratio, und der Firmenwert sinkt.
+- Eine Quelle operativer Synergie ist größere Preissetzungsmacht aus weniger Wettbewerb und höherem Marktanteil. Sie soll höhere Margen und höheren operativen Gewinn bringen.
+- Synergie erhöht das künftige Wachstum zum Beispiel über größere Marktmacht. Marktmacht und höheres Wachstumspotenzial sind der Kanal, über den höhere erwartete Wachstumsraten in die Bewertung eingehen.
+- Für funktionale Synergie soll die Zielfirma dort stark sein, wo der Käufer schwach ist, etwa starke Vermarktung trifft eine gute Produktlinie. Für höheres Wachstum hat die Zielfirma das Potenzial, neue Märkte zu öffnen oder bestehende auszuweiten, etwa ein etabliertes Vertriebsnetz und Markenbekanntheit in einem Schwellenland.
+- Markenwert einer Franchise ermöglicht höhere Preise und mehr Kunden als ein sonst vergleichbares Geschäft.
+- Ausschließlichkeit erlaubt, ein Produkt herzustellen, dessen Rechte beim Franchisegeber liegen, und die Gebühr über mehr Absatz oder einen höheren Preis hereinzuholen, etwa Disney-Lizenzen für Mickey-Mouse-Uhren oder Spielzeug.
+- Ein rechtliches Monopol gibt das ausschließliche Recht, eine Leistung zu erbringen, etwa Konzessionsstände in einem Baseballstadion ohne Wettbewerb im Stadion.
+- New York verkauft Taxilizenzen als Voraussetzung für gelbe Taxis und beschränkt Nicht-Lizenz-Anbieter, sodass ein Markt für die Lizenzen entsteht.
+- Die Taxi and Limousine Commission setzt die Tarife fest; die künftigen Umsätze hängen davon ab, wie großzügig sie Erhöhungen zulässt.
+- Baufirmen mit dem Ruf für Qualitätsbau können Aufpreise verlangen, und Dienstleister mit besserem Ruf höhere Gebühren.
+- Nach Ablauf eines Patents können Pharmafirmen weiter einen Premiumpreis verlangen und Überschussrenditen verdienen, vor allem wegen des aufgebauten Markenimages.
+- Der Deckungsbeitrag je Barrel ist der Preis minus die variablen Förderkosten. Im Ölbeispiel beträgt er 12 Dollar und wird in Barwertgrößen unverändert gelassen, obwohl der nominale Deckungsbeitrag über die Zeit wachsen kann. Ohne diese Annahme müsste der Barwert des über die Förderperiode geförderten Öls explizit geschätzt werden.
+- Die interne Analyse von Avonex stützt den Barwert der Cashflows auf den möglichen Markt und den Preis, den die Firma für das Medikament verlangen kann. Der Barwert vor Entwicklungskosten ist 3,422 Milliarden Dollar.
+- Höhere Preise verbessern die operative Marge und senken das Umsatzwachstum. Porter beschreibt zwei Wege. Der Volumenführer senkt die Preise und hofft, der Mehrumsatz gleiche die niedrigeren Margen aus. Dafür braucht die Firma einen Kostenvorteil, sonst können Preiskriege alle Firmen der Branche schlechter stellen. Der Preisführer erhöht die Preise und hofft, der Mengeneffekt sei kleiner als der Margengewinn.
+- Wie stark das Umsatzwachstum bei einer Preiserhöhung fällt, hängt davon ab, wie elastisch die Nachfrage ist und wie wettbewerbsintensiv der Produktmarkt ist. Der Nettoeffekt bestimmt den Wert.
+- Ein rechtliches Monopol oder eine ausschließliche Lizenz ist ein gemischter Segen. Die verleihende Stelle, oft der Staat, behält meist das Recht, Preise und Margen per Regulierung zu begrenzen. Firmen können an Wert gewinnen, wenn sie das Monopol aufgeben und dafür Preisfreiheit bekommen. In der Telekommunikation ist das großteils schon geschehen, in anderen regulierten Geschäften steht es bevor. Nach der Deregulierung gewinnen die Firmen, die Wettbewerbsvorteile behalten, auf Kosten der anderen.
+- Firmen mit Kostenvorteil können denselben Preis wie die Konkurrenz verlangen und eine deutlich höhere operative Marge haben, oder niedrigere Preise verlangen und ein deutlich höheres Capital Turnover haben.
 
 ## Funktionsweise
 
@@ -90,6 +114,10 @@ aktualisiert: 2026-11-29
 - Bei den zehn größten US-Carriern stieg der Yield von 12,47 Cent 1994 über 12,84 Cent 1995 auf 13,08 Cent 1996. Der Ladefaktor stieg von 66,38 auf 69,71 Prozent.
 - Starwood, weltweit rund 49.000 Zimmer: Umsatz je verfügbarem Zimmer 101,44 Dollar 2001, 95,46 Dollar 2002, 98,03 Dollar 2003 und 110,81 Dollar 2004. Der Kurs am Jahresende lief von 30,59 über 26,01 und 37,60 auf 59,50 Dollar.
 - Die Auslastung in Nordamerika fiel nach dem 11. September 2001, die internationale nach dem SARS-Ausbruch 2003. International lag die Auslastung 2003 bei 59,0 Prozent und der Umsatz je Zimmer bei 97,52 Dollar, nach 104,55 Dollar 2001.
+- Whole Foods wurde als Lebensmittelkette für gesundheitsbewusste Käufer gegründet, die für Biolebensmittel einen Aufpreis zahlen. Zwischen 2005 und 2010 wuchs die Kette stark und hatte im Mai 2011 mehr als 300 Läden. Die Nettomarge 2010 betrug 2,73 Prozent.
+- Die Hochpreisstrategie mit 10 Prozent Nettomarge und Umsatz/Buchwert 2,5 ist bei 11,5 Prozent Eigenkapitalkosten 58,83 Dollar je Aktie wert, die Niedrigpreisstrategie mit 5 Prozent Marge und Umsatz/Buchwert 4,0 nur 39,86 Dollar.
+- Whole Foods prüft aus Sorge um Umsatzverluste der Premiumpreise eine Senkung um 10 Prozent. Die Nettomarge fällt auf 2,5 Prozent, der Umsatz gleicher Läden steigt um 15 Prozent, der Eigenkapitalwert von 4.967,36 auf 5.812,63 Millionen Dollar.
+- Wirkt Coca-Colas Marke nur über die Preissetzung, fällt die operative Marge nach Steuern von 14,43 auf Cotts 3,29 Prozent. Der Unternehmenswert fällt von 123.199 auf 12.325 Millionen Dollar, der der Preissetzung zugerechnete Markenwert ist 110.874 Millionen Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

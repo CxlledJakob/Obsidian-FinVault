@@ -20,6 +20,7 @@ aktualisiert: 2026-11-29
 
 - Ein Szenario ist die Proforma unter einer bestimmten Bedingung. Die Szenarioanalyse wiederholt die Proforma unter alternativen Zukünften.
 - Ein Value-at-Risk-Profil ist die Verteilung der Werte über die möglichen Ergebnisse, also wie der Wert vom erwarteten Wert abweichen kann. Es ist nicht das VaR eines Handelportfolios.
+- In der Szenarioanalyse werden erwartete Cashflows und Assetwerte unter verschiedenen Szenarien geschätzt, um die Wirkung des Risikos auf den Wert zu sehen. Die engste Form betrachtet den besten Fall, den wahrscheinlichsten Fall und den schlechtesten Fall, danach wird die Analyse verallgemeinert.
 
 ## Kernaussagen
 
@@ -73,6 +74,18 @@ aktualisiert: 2026-11-29
 - Analoge sind keine absolute Prognose. Sie sind eine Straßenkarte zu wahrscheinlicheren Ausgängen in verschiedenen Szenarien. Genutzt wird, was man weiß, statt zu raten, was man nicht weiß.
 - Ein brauchbares Szenario verbindet hohe historische Korrelation mit einem ähnlichen wirtschaftlichen Umfeld. Rund 80 Prozent Korrelation in zwei Erholungsphasen ist aussagekräftiger als ein Vergleich über verschiedene Klimata.
 - Queries fragen, wie Assets bei früheren Vorfällen desselben Ereignisses gelaufen sind. Auch sie sagen den nächsten Ausgang nicht sicher voraus.
+- Discounted Cashflow und relative Bewertung fassen das Risiko in einer Zahl zusammen, ein höherer Diskontsatz, niedrigere Cashflows oder ein Abschlag auf den Wert, und verlangen oft unrealistische Annahmen über die Natur des Risikos. Die Szenarioanalyse gibt stattdessen den Wert unter einzelnen Ausgängen an.
+- Die einfachste Fassung schätzt den Wert im besten Fall, im wahrscheinlichsten Fall und im schlechtesten Fall. Danach wird die Analyse auf allgemeinere Szenarien erweitert.
+- Entscheidungsbäume sind der vollständigere Weg für sequenzielles Risiko. Monte-Carlo-Simulationen sind der vollständigste der drei Wege, das Risiko über das Spektrum zu beurteilen.
+- Die erwarteten Cashflows sind entweder der wahrscheinlichkeitsgewichtete Durchschnitt aller Szenarien oder die Cashflows des wahrscheinlichsten Szenarios. Der erste Weg ist präziser und wird selten genutzt, weil er weit mehr Information verlangt. In beiden Fällen weichen andere Szenarien nach oben oder unten von den Erwartungen ab.
+- Die Szenarioanalyse schätzt erwartete Cashflows und Assetwerte unter verschiedenen Szenarien, um die Wirkung des Risikos auf den Wert besser zu sehen, statt alle Ausgänge in einem einzelnen Erwartungswert zu bündeln.
+- Im engsten Best-und-schlechtester-Fall werden nur drei Szenarien betrachtet, der beste, der wahrscheinlichste und der schlechteste Fall, und alle anderen ignoriert. Auch mehrere Szenarien sind keine vollständige Erfassung aller möglichen Ausgänge.
+- Die Summe der Wahrscheinlichkeiten der betrachteten Szenarien kann unter eins liegen. Bei Entscheidungsbäumen und Simulationen muss sie eins ergeben. Deshalb lässt sich dort ein Erwartungswert über die Ausgänge berechnen, der mit der einzelnen risikoadjustierten Schätzung vergleichbar ist.
+- Die Szenarioanalyse ist immer nur eine Ergänzung der risikoadjustierten Bewertung, weil sie nicht das volle Spektrum der möglichen Ausgänge betrachtet.
+- Szenarioanalyse und Entscheidungsbäume werden um diskrete Ausgänge gebaut. Simulationen passen besser zu stetigem Risiko. Von den beiden diskreten Verfahren passt der Entscheidungsbaum besser zu sequenziellem Risiko, die Szenarioanalyse leichter zu Risiken, die gleichzeitig eintreten.
+- Korrelierte Risiken lassen sich in der Szenarioanalyse subjektiv bündeln. Das Hochzinsszenario enthält zugleich langsameres Wirtschaftswachstum, das Niedrigzinsszenario höheres. Im Entscheidungsbaum sind korrelierte Risiken schwer abzubilden. Simulationen können die Korrelationen ausdrücklich modellieren, wenn man sie schätzen und prognostizieren kann.
+- Bei neuem und unberechenbarem Risiko fallen Analysten auf die Szenarioanalyse zurück, trotz ihrer unsystematischen und subjektiven Behandlung des Risikos.
+- Werden die drei Verfahren als Ergänzung genutzt, bleiben die Cashflows erwartete und nicht risikoadjustierte Cashflows, und der Diskontsatz ist risikoadjustiert. Der risikofreie Satz kann erwartete Cashflows nicht abzinsen. Der risikoadjustierte Satz darf sich je nach Ausgang ändern.
 
 ## Funktionsweise
 
@@ -87,6 +100,14 @@ aktualisiert: 2026-11-29
 - Wer die Operationen bewertet, braucht nur die operativen Treiber. Wer auf dem vollen Residualgewinn bewertet, braucht operative und Finanzierungstreiber.
 - Die Bewertung im Beispiel behandelt jedes Ergebnis als ewige Rente: Wert der Operationen gleich Net Operating Assets plus prognostizierter Residual Operating Income geteilt durch 0,06.
 - Der erwartete Wert einer Ergebnismenge ist die Summe aus jedem Ergebnis mal seiner Wahrscheinlichkeit.
+- Eine Schätzmethode für die Varianz des Projektbarwerts weist Marktszenarien Wahrscheinlichkeiten zu, schätzt unter jedem Szenario Cashflows und einen Barwert und berechnet dann die Varianz über diese Barwerte.
+- Alternativ werden Verteilungen für die einzelnen Inputs geschätzt, etwa Marktgröße, Marktanteil und Gewinnmarge, und die Varianz der resultierenden Barwerte per Simulation ermittelt.
+- Der Simulationsweg passt am besten, wenn nur eine oder zwei Quellen die künftigen Cashflows wesentlich unsicher machen. Verteilungen für Marktgröße und Marktanteil stammen oft aus Markttests.
+- Der Best Case lässt sich auf zwei Arten bauen. Entweder wird jeder Input auf sein bestes oder schlechtestes Ergebnis gesetzt, oder es wird die zulässige Kombination der Inputs gewählt, die den höchsten Wert ergibt. Die erste Art kann unzulässig sein, weil hohes Umsatzwachstum niedrigere Preise und niedrigere Margen verlangen kann. Die zweite ist realistischer und aufwendiger.
+- Vier Bestandteile tragen die Analyse. Erstens die zwei oder drei entscheidendsten Faktoren, etwa die Konjunktur bei einem Autobauer mit einem neuen Werk, die Reaktion der Wettbewerber bei einem neuen Konsumprodukt oder das Verhalten der Aufsicht bei einem regulierten Unternehmen. Zweitens die Zahl der Szenarien je Faktor. Drittens die Cashflows des Assets unter jedem Szenario. Viertens die Wahrscheinlichkeiten.
+- Mehr Szenarien sind realistischer und schwerer zu unterscheiden. Cashflows unter fünf Szenarien zu schätzen ist leichter als unter fünfzehn. Die Zahl hängt davon ab, wie verschieden die Szenarien sind und wie gut sich die Cashflows darunter prognostizieren lassen.
+- Für makroökonomische Szenarien zu Wechselkursen, Zinsen und Wirtschaftswachstum kann man auf Prognosedienste zurückgreifen. Für Branche und Wettbewerber braucht man Kenntnis der Industrie. Die Wahrscheinlichkeiten summieren sich nur dann auf eins, wenn die Szenarien das volle Spektrum abdecken. Bei einer Teilmenge lässt sich kein Erwartungswert rechnen.
+- Das Ergebnis sind die Werte unter jedem Szenario und, wenn die Wahrscheinlichkeiten vorliegen, der Erwartungswert über die Szenarien. Sind die Szenarien unvollständig, gibt es keinen Erwartungswert.
 
 ## Voraussetzungen
 
@@ -96,15 +117,25 @@ aktualisiert: 2026-11-29
 - Im Kimberly-Clark-Fall werden verschiedene Zukunftsszenarien durchgespielt, und es wird beobachtet, wie sich Profitabilität, Wachstum, Cashflows und der Wert je Aktie ändern. Ein neues Szenario verlangt nur geänderte Eingaben im Tabellenblatt.
 - Die Profile einzelner Firmen gehen in das Risikoprofil eines Portfolios ein. Portfolios lassen sich so bauen, dass sie einer Risikoart ausgesetzt sind und andere durch Diversifikation klein halten.
 - Der Anleger meidet Firmen mit bestimmten Risikomerkmalen und schließt einzelne Expositionen mit Finanz- und Rohstoffhedges, etwa das Zinsrisiko einer hoch gehebelten Ölfirma bei gewünschtem Ölpreisrisiko.
+- Die Spanne zwischen bestem und schlechtestem Wert, skaliert mit der Größe, misst das Risiko. Riskantere Anlagen haben die größere Spanne. Anleger, die Ausstrahlung auf das Portfolio fürchten, lesen die Folgen am schlechtesten Fall ab.
+- Die wertvollste Information ist die Spanne der Werte über die Szenarien. Riskantere Assets schwanken darüber stärker, sicherere bleiben stabiler. Zusätzlich zeigt die Analyse, welche Inputs den Wert am stärksten bewegen. Liegt der Wert in manchen Szenarien deutlich niedriger, lässt sich nach Absicherungen dagegen suchen.
+- Schon das Durchdenken der Szenarien prüft, wie der Wettbewerb unter verschiedenen makroökonomischen Umfeldern reagiert und was das Abwärtsrisiko am Wert mindert und das Aufwärtspotenzial vergrößert.
 
 ## Regeln und Kriterien
 
 - Bei einem kurzfristigen Event-Trade nach einer Query wird der Verlust geschnitten, sobald ein False Positive erkennbar ist und die Position dagegen läuft.
+- Diskretes, korreliertes und gleichzeitiges Risiko wird der Szenarioanalyse zugeordnet. Diskretes, unabhängiges und sequenzielles Risiko dem Entscheidungsbaum. Stetiges Risiko den Simulationen.
+- In der extremen Form werden bester und schlechtester Fall dem Erwartungswert gegenübergestellt. In der allgemeineren Form wird der Wert unter einer kleinen Zahl wahrscheinlicher Szenarien geschätzt, von optimistisch bis pessimistisch.
+- Mit mehr Daten und Rechenleistung ist eine Kapitalbudgetierung mit 20 bis 30 Szenarien nicht ungewöhnlich.
 
 ## Risiken und Grenzen
 
 - Overprecision, das übertriebene Vertrauen, den künftigen Verlauf zu kennen, ist ein häufiger Fehler beim Festlegen von Szenarien und Wahrscheinlichkeiten; ein Premortem nach Gary Klein, etwa ein Zeitungsartikel ein Jahr nach einer Übernahme mit den Gründen des Scheiterns, öffnet das Feld der Ergebnisse.
 - Tetlock fand, dass Expertenprognosen politischer, sozialer und ökonomischer Ausgänge kaum besser waren als der Zufall und nur geringfügig besser als die von beiläufig informierten Laien, bei höherem Vertrauen als Können; Expectations-Investoren rechnen deshalb nicht damit, besser zu prognostizieren als die Experten, und halten eine Spanne makrogetriebener Ergebnisse offen.
+- Best-und-schlechtester-Fall ist meist wenig informativ. Dass ein Asset im besten Fall viel und im schlechtesten wenig wert ist, überrascht nicht. Eine Aktie zu 50 Dollar mit 80 Dollar im besten und 10 Dollar im schlechtesten Fall hat eine so weite Spanne, dass sich kaum beurteilen lässt, ob sie ein gutes Investment ist.
+- Die Szenarioanalyse passt zu diskreten Ausgängen. Bei stetigem Risiko oder sehr vielen möglichen Werten werden Szenarien schwer zu setzen.
+- Gefahr ist die Doppelzählung. Eine im Erwartungswert unterbewertete Anlage abzulehnen, weil sie in einem Szenario deutlich überbewertet wirkt, zählt Risiko doppelt, das schon im Erwartungswert steckt oder das diversifizierbar ist und in der Entscheidung keine Rolle spielen sollte.
+- Mit mehr Szenarien und größerer Unsicherheit wird die Szenarioanalyse komplizierter und potenziell nützlicher.
 
 ## Beispiele
 
@@ -127,9 +158,12 @@ aktualisiert: 2026-11-29
 - Am Dollar-Index war die Phase vom 16. März bis 21. November 2011, 180 Tage, am stärksten mit der Phase bis zum 20. Oktober 2008 korreliert, 79 Prozent. Diese Phase beginnt im Text am 12. Februar 2008 und enthält Bear Stearns und die Lehman-Pleite.
 - Danach stieg der Dollar sowohl 2008 als auch 2011. Mit den zusätzlichen Tagen lag die Korrelation über 85 Prozent. Die Phase 2011 hatte nicht denselben Stress, aber es wurde über eine Double-Dip-Rezession gesprochen.
 - Ist die jüngere Historie zu ruhig, werden Extremszenarien wie der Oktober 1987, das Japan-Erdbeben 2011 und die Herabstufung der USA auf den heutigen Gewinn und Verlust gelegt, weil sie im VaR und in einem Stresstest der letzten 500 Tage fehlen können.
+- Die Verstaatlichung einer venezolanischen Firma wird in zwei Szenarien gefasst: Going Concern, die Eigentümer behalten die Cashflows, und Verstaatlichung, der Erlös für die Eigentümer entspricht nicht dem fairen Wert. Der Erwartungswert ist der gewichtete Durchschnitt der beiden Werte.
+- Statt eines einzigen Mischwerts für Wells Fargo werden drei Szenarien mit 10, 60 und 30 Prozent Wahrscheinlichkeit gerechnet. Zum Kurs Anfang 2009 wirkt die Aktie unterbewertet, die Bewertung hängt aber an diesen Wahrscheinlichkeiten.
 
 ## Unterschiedliche Quellenpositionen
 
+- Strategen verstehen die Szenarioanalyse als qualitative Übung, deren Nutzen darin liegt, das Denken der Entscheider zu weiten. Es geht um plausible künftige Erzählungen und nicht um wahrscheinliche Ausgänge. Auch Szenarien mit sehr kleiner Wahrscheinlichkeit haben Nutzen, weil sie zu Bildern zwingen, die von der offiziellen Sicht abweichen.
 
 ## Eigene Erkenntnisse
 

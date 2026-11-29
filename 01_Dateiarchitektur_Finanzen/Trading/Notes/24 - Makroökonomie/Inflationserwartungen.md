@@ -27,6 +27,21 @@ aktualisiert: 2026-11-29
 - Je nach Kurvenabschnitt liegen die Renditen von US-Treasuries unter der erwarteten Inflation. Die Realrendite ist dann negativ, und Halter von US-Schulden verlieren Kaufkraft.
 - Zur Prognose der Taylor-Regel wird die Inflation mit der Marktprognose des Einjahres-CPI geschätzt.
 - In der beschriebenen Liquiditätsfalle ist der Ausblick für das Wachstum negativ, und weil Deflation wahrscheinlich ist, wollen die Leute nicht investieren. Selbst 0 Prozent Zinsen erhöhen in der Deflation die Kaufkraft.
+- Der risikofreie Satz in einer Währung ist die Summe aus erwarteter Inflation in dieser Währung und dem erwarteten Realsatz. Beide Komponenten lassen sich getrennt schätzen.
+- Die erwartete Inflation wird angesetzt, indem man von der aktuellen Inflationsrate ausgeht und sie in die Zukunft fortschreibt.
+- Unter Kaufkraftparität entsprechen Zinsunterschiede zwischen zwei Währungen den Unterschieden der erwarteten Inflation. Cashflows und Diskontsatz verschieben sich dann gemeinsam.
+- Weicht der Zinsunterschied von der Differenz der erwarteten Inflation ab, hängt der Unternehmenswert von der gewählten Währung ab. Höher fällt er in der Währung aus, deren Zinsen relativ zur Inflation niedrig sind.
+- Die Umrechnung eines reifen risikofreien Satzes in eine Schwellenwährung braucht Schätzungen der erwarteten Inflation in beiden Währungen. Im Beispiel stehen 11 Prozent erwartete Rupiah-Inflation gegen 2 Prozent in US-Dollar.
+- Lassen sich weder Lokalwährungsanleihen noch Forwards noch die erwartete lokale Inflation verwenden, soll die Bewertung in eine andere Währung wechseln. Die erwarteten künftigen Wechselkurse bleiben nötig, um lokale Cashflows umzurechnen.
+- Für die Umrechnung der Embraer-Eigenkapitalkosten von Dollar in nominale brasilianische Real werden 6 Prozent erwartete Inflation in Brasilien und 2 Prozent in den USA angesetzt.
+- Mit diesen Inflationserwartungen wird aus 8,31 Prozent Dollar-Kosten ein nominaler Real-Satz von 12,56 Prozent, gerechnet als (1,0831) mal (1,06/1,02) minus 1. Die Rechnung unterstellt, dass die Risikoprämie mit der Inflation mitwächst.
+- Wird stattdessen ein nominaler risikofreier Satz in Real von 8 Prozent verwendet und werden Beta, reife Prämie und Länderprämie unverändert addiert, ergeben sich 12,51 Prozent. Der Abstand zur inflationsskalierten Schätzung bleibt klein.
+- Die stabile Wachstumsrate einer nominalen Bewertung enthält eine erwartete Inflationskomponente. Eine reale Bewertung lässt diese Komponente weg und begrenzt die stabile Rate niedriger.
+- Der nominale risikolose Zins setzt sich aus dem realen risikolosen Zins und der erwarteten Inflationsrate zusammen. Langfristig nähert sich der nominale risikolose Zins dem nominalen Wachstum der Wirtschaft.
+- In einer Hochinflationswährung wird die erwartete Inflation auf das reale Wachstum aufgeschlagen, deshalb liegt die stabile Rate dort viel höher als in einer Niedriginflationswährung.
+- Der Realzins in diesen Beispielen ist der Nominalzins minus die erwartete Inflation. Im ersten Zeitpunkt lagen die erwartete Inflation bei 5 Prozent und der T-Bond-Satz bei 11 Prozent, im zweiten die Inflation bei 4 Prozent und der T-Bond-Satz bei 6 Prozent.
+- Das erwartete Kurs-Gewinn-Verhältnis steigt von 6,35 auf 10,65 vor allem, weil die Realzinsen fallen.
+- Das Nominalwachstum, das in das erwartete Kurs-Gewinn-Verhältnis eingeht, ist die reale Wachstumsrate plus die erwartete Inflation. In beiden Musterländern des Quervergleichs beträgt die erwartete Inflation 4 Prozent, das reale BSP-Wachstum 2 beziehungsweise 3 Prozent, das nominale Wachstum damit 6 beziehungsweise 7 Prozent.
 
 ## Funktionsweise
 
@@ -45,6 +60,7 @@ aktualisiert: 2026-11-29
 
 ## Beispiele
 
+- Für eine US-Firma im Jahr 2011 nennt der Text als Obergrenze der stabilen Rate 2,0 Prozent in nominalen US-Dollar und 1 Prozent in realer Rechnung.
 
 ## Unterschiedliche Quellenpositionen
 

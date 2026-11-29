@@ -28,9 +28,22 @@ aktualisiert: 2026-11-29
 - Die Zähler der Liquiditätsbestandsmaße zeigen unterschiedliche Cash-Fälligkeiten. Die Quick Ratio lässt Vorräte weg, die Zeit bis zum Cash brauchen. Die Cash Ratio enthält nur nahezu sofort liquide Mittel.
 - Weil die Schuld jedes Jahr zu bedienen ist, wird für jedes künftige Jahr ein Profil des verfügbaren Cash erzeugt, mit besonderer Aufmerksamkeit für Jahre großer Fälligkeiten.
 - Kurzfristige Anlagen können je nach eigener Fälligkeit näher an Cash liegen als Forderungen oder Rechnungsabgrenzungsposten. Langfristige marktgängige Papiere werden für die kurzfristige Liquidität umgegliedert, wenn sie kurzfristig veräußerbar sind.
+- Bei Eurotunnel sind die Duration der Schuld und die Varianz des Firmenwerts die zwei kritischsten Treiber des Eigenkapitalwerts, neben Kostensenkung und höheren operativen Margen. Jede Verlängerung der Duration hebt den Eigenkapitalwert, jede Verkürzung senkt ihn.
+- Als die französische Regierung die Banken drängte, die Auflagen zu lockern und Eurotunnel mehr Zeit zur Rückzahlung zu geben, gewannen die Eigenkapitalgeber, weil ihre Optionen länger liefen.
+- Vulture-Investoren, die Eigenkapital tief notleidender Firmen kaufen, sollen Firmen mit längerfristiger Schuld solchen mit kürzerer Schuld vorziehen. Mit der Optionsfrist steigt der Optionswert.
+- Die Finanzierung soll so gestaltet sein, dass die Cashflows der Schuld den Cashflows der Assets möglichst nahekommen. Passende Cashflows senken das Ausfallrisiko, erhöhen die Schuldenkapazität, senken die Kapitalkosten und erhöhen den Wert.
+- Ein Mismatch erzeugt höheres Ausfallrisiko, höhere Kapitalkosten und einen niedrigeren Firmenwert. Dazu gehören kurzfristige Schuld für langfristige Assets, Schuld in einer Währung für Assets mit Cashflows in einer anderen Währung und variabel verzinsliche Schuld für Assets, deren Cashflows von höherer Inflation beeinträchtigt werden.
+- Firmen können Derivate und Swaps nutzen, um diese Mismatches zu verringern, bestehende Schuld durch besser passende ersetzen oder Papiere einsetzen, deren Zahlungsprofil den Investitions-Cashflows folgt. Catastrophe Bonds von Versicherern und Commodity Bonds von Rohstofffirmen sind Beispiele.
+- In der Value-Enhancement-Chain gehört es zu den schnellen Maßnahmen mit hoher Kontrolle, Swaps und Derivate zu nutzen, damit die Schuld enger zu den Assets passt.
 
 ## Funktionsweise
 
+- Die meisten Firmen haben mehrere Schuldemissionen, großteils mit Kupons. Das Optionsmodell erlaubt nur eine Laufzeit. Die Emissionen und Kuponzahlungen müssen in eine äquivalente Nullkuponanleihe überführt werden.
+- Ein Weg schätzt die Duration jeder Emission und bildet einen mit dem Nennwert gewichteten Durchschnitt der Durationen. Diese durationsgewichtete Frist ist die Optionslaufzeit.
+- Eine Näherung nimmt die mit dem Nennwert gewichtete Fälligkeit der Schuld als Laufzeit der Nullkuponanleihe.
+- Die Option läuft ab, wenn die Schuld fällig wird. Im einfachen Modell ist die Schuld ein Nullkupon ohne Wandel- oder Put-Klauseln und kann jederzeit vor Fälligkeit zum Nennwert getilgt werden.
+- Bei Kuponzahlung oder mehreren Emissionen können die Eigenkapitalgeber an früheren Kuponterminen zur Liquidation gezwungen werden, wenn die Cashflows die Kuponpflicht nicht tragen.
+- Drei Fassungen des Nennwerts bei mehreren Emissionen. Erstens nur die Summe der Kapitalbeträge. Das unterzeichnet die wirklichen Zahlungen, weil Kupons und Zinsen fehlen. Zweitens erwartete Zins- und Kuponzahlungen zum Kapital addieren. Das ist am einfachsten und mischt Cashflows verschiedener Zeitpunkte. Drittens nur das Kapital als Nennwert und die jährlichen Zinsen als Prozent des Firmenwerts anstelle der Dividendenrendite.
 
 ## Voraussetzungen
 
@@ -47,6 +60,9 @@ aktualisiert: 2026-11-29
 ## Beispiele
 
 - Im PPE-Beispiel wird die Schuld am Ende von Jahr 4 fällig und ist ein Zero-Coupon, es gibt also keine Zinszahlungen. In Szenario 1 ist sie bis dahin getilgt. In Szenario 2 stehen 1,42 Millionen Dollar bereit gegen eine Anforderung von 4,25 Millionen.
+- Eurotunnel Ende 1997, Nennwert einschließlich aufgelaufener Kupons und Duration: kurzfristig 935 Millionen Pfund und 0,50 Jahre, zehnjährig 2.435 Millionen und 6,7 Jahre, zwanzigjährig 3.555 Millionen und 12,6 Jahre, länger 1.940 Millionen und 18,2 Jahre. Summe 8.865 Millionen Pfund, gewichtete Duration 10,93 Jahre. Diese 10,93 Jahre sind die Optionsfrist.
+- In der einfachen Illustration ist die Schuld ein zehnjähriger Nullkupon mit 80 Millionen Dollar Nennwert. Der passende Treasury-Satz zur Optionsfrist ist 10 Prozent.
+- Bei Home Depot ist die Obergrenze der überschüssigen Schuldenkapazität 15,45 Prozentpunkte, die Differenz aus 20 und 4,55 Prozent. Der begrenzende Call hat den Basispreis 21,27 Prozent. Der Effekt der Grenze auf den Flexibilitätswert ist vernachlässigbar.
 
 ## Unterschiedliche Quellenpositionen
 

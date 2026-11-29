@@ -83,6 +83,12 @@ aktualisiert: 2026-11-29
 - Dieses zusätzliche Risiko fängt ein Backtest womöglich nicht.
 - Die Bank of England und Citigroup veröffentlichen nützliche Liquiditätsindizes.
 - Crashes lassen sich nicht vorhersagen, und in Krisen schadet die Illiquidität stärker.
+- Auch ein börsennotierter Vermögenswert ist nicht vollständig liquide. Eine kleine außerbörsliche Firma ist viel weniger liquide als eine an der New York Stock Exchange notierte, und diese weniger als eine weit gehaltene Large-Cap-Firma.
+- Die Differenz zwischen Bid und Ask misst die Kosten sofortiger Liquidität. Wer kauft, es sich anders überlegt und sofort verkauft, zahlt den Spread.
+- Als Prozentsatz des Preises wird ein kleiner Spread groß. Bei einem Kurs von 2 Dollar und einem Spread von einem Viertel Dollar betragen die Kosten 12,5 Prozent. Bei teuren und sehr liquiden Aktien kann der Illiquiditätsabschlag unter 0,5 Prozent des Preises liegen, er ist aber nicht null.
+- Eigenkapital einer Privatfirma ist wie eine Aktie, die nie handelt. Auf diesem Kontinuum ist ein hoher Bid-Ask-Spread zu erwarten, und er misst im Wesentlichen den Illiquiditätsabschlag.
+- Geschätzt wird der Spread, indem der Bid-Ask-Spread börsennotierter Aktien auf Größen regressiert wird, die auch für ein Privatgeschäft messbar sind, etwa Umsatz und eine Dummy für Profitabilität. Das Handelsvolumen kann aufgenommen und für die Privatfirma auf null gesetzt werden.
+- Die größte Grenze der Restricted-Stock-Studien sind kleine Stichproben. Der Bid-Ask-Spread liefert eine viel größere Stichprobe von Illiquidität.
 
 ## Funktionsweise
 
@@ -93,6 +99,10 @@ aktualisiert: 2026-11-29
 - Der Corwin-Schultz-Spread ist St = 2(e^{αt} − 1) / (1 + e^{αt}).
 - Das Spread-Feature S lässt sich über ein rollierendes Fenster fortlaufend schätzen und mit einem Kalman-Filter glätten.
 - Market Maker setzen die Bid-Ask-Preise nach dem Orderflow, weil sie daraus fundamentale Information ziehen.
+- Werden Renditen aus Transaktionspreisen berechnet, verzerrt der Bid-Ask-Spread die serielle Korrelation, weil der Preis mit gleicher Chance am Bid oder am Ask schließt.
+- Der dadurch erzeugte Bounce von Bid zu Ask und wieder zum Bid führt zu negativen seriellen Korrelationen der Renditen.
+- Roll (1984) gibt ein einfaches Maß für diesen Zusammenhang von Bid-Ask-Spread und serieller Kovarianz der Renditen; die serielle Kovarianz ist die Kovarianz der Renditeänderungen aufeinanderfolgender Perioden.
+- Mit Daten von Ende 2000 für Nasdaq-Aktien lautet die Regression: Spread gleich 0,145 minus 0,0022 mal ln des Jahresumsatzes minus 0,015 mal der Dummy für positiven Gewinn minus 0,016 mal Kasse zu Firmenwert minus 0,11 mal monatliches Handelsvolumen in Dollar zu Firmenwert. Einsetzen der Werte der Privatfirma, mit Handelsvolumen null, schätzt ihren Spread.
 
 ## Voraussetzungen
 
@@ -118,11 +128,16 @@ aktualisiert: 2026-11-29
 - Die Random-Walk-Annahmen des Roll-Modells stehen gegen die empirischen Eigenschaften Drift, Heteroskedastie, serielle Abhängigkeit und nicht normale Renditen.
 - Mit einem geeigneten Sampling, wie in Kapitel 2, können diese Annahmen weniger unrealistisch sein.
 - Ein weiterer Spread hätte im Beispiel des Flash Crash den Orderflow-Imbalance beenden können, weil Verkäufer zu diesen Abschlägen nicht mehr verkauft hätten.
+- Bei Verliereraktien, die in einer früheren Periode sehr schlecht gelaufen sind, wird der Bid-Ask-Spread als beim Kauf gezahlte Transaktionskosten ein viel höherer Anteil des gezahlten Gesamtpreises.
+- Bei sehr kurzen Renditeintervallen kann diese Verzerrung dominieren und fälschlich den Eindruck erzeugen, aufeinanderfolgende Preisänderungen seien negativ korreliert.
+- Ein vollständiger Strategietest muss neben Ausführungsgebühren und Preiseinfluss auch die Bid-Ask-Spreads berücksichtigen, bevor er urteilt.
+- Welche Transaktionskosten der Test ansetzen soll, ist unklar, weil Anleger unterschiedliche Kosten haben; wer sie weglässt, überlässt dem Einzelnen die Entscheidung, ob die Überschussrenditen seine Kosten tragen.
 
 ## Beispiele
 
 - Bei IBM vom 1. November 1990 bis 31. Januar 1991, Tick-Größe 1/8 Dollar = 0,125 Dollar, liegen die Häufigkeiten der Intraday-Preisänderung bei 0,66, 1,33, 14,53, 67,06, 14,53, 1,27 und 0,63 Prozent für ≤ −3, −2, −1, 0, 1, 2 und ≥ 3 Ticks.
 - Rund zwei Drittel der Intraday-Transaktionen hatten keine Preisänderung, etwa 29 Prozent änderten sich um einen Tick, 2,6 Prozent um zwei Ticks und etwa 1,3 Prozent um drei oder mehr Ticks; positive und negative Änderungen sind näherungsweise symmetrisch.
+- Für Chez Pierre nennt der Text die Kasse mit 1 Prozent der Umsätze und setzt in der Rechnung 0,03 für Kasse zu Firmenwert ein, dazu Umsatz 1,2 Millionen, positiven Gewinn und Volumen null. Der Spread ist 0,145 minus 0,0022 mal ln(1,2) minus 0,015 minus 0,016 mal 0,03 gleich 0,1294, also 12,94 Prozent Illiquiditätsabschlag.
 
 ## Unterschiedliche Quellenpositionen
 

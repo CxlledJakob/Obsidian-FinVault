@@ -81,6 +81,34 @@ aktualisiert: 2026-11-29
 - Für sekundäre Aktienemissionen ergibt sich ein ähnliches Bild (Brav et al. 1999).
 - Da in diesem Zeitraum sowohl die Aktienemissionen als auch die kleinen Wachstumsfirmen relativ zum S&P 500 schlechte Anlagen waren, können die Renditen angemessen sein, sobald das fundamentale Risiko richtig gemessen wird.
 - Näher liegt, dass kleine Wachstumsfirmen und Neuemissionen im Durchschnitt überteuert sind.
+- Fama und French finden für US-Einzelaktien 1962 bis 1990, dass kleine Marktkapitalisierungen viel höhere Jahresrenditen verdienten als große und dass CAPM-Betas wenig von der Variation erklären. Sie deuten die Mehrrendite als Risiko und nicht als Ineffizienz.
+- Die erwartete Monatsrendite ist 1,77 Prozent minus 0,11 mal dem natürlichen Logarithmus der Marktkapitalisierung in Millionen plus 0,35 mal dem natürlichen Logarithmus von Buchwert zu Preis.
+- Viele Analysten addieren zur CAPM-Rendite eine Small-Cap-Prämie. Die Schwelle liegt gewöhnlich im untersten Dezil der börsennotierten Firmen und schwankt über die Zeit. Die Prämie ist die historische Mehrrendite kleiner Aktien gegenüber dem Markt.
+- Im erweiterten Modell steht ein Size-Beta mal die Small-Cap-Risikoprämie. Das Size-Beta entsteht durch Regression der Aktienrendite auf die Größenprämie, analog zum Marktbeta.
+- Die Standardfehler der Size-Betas können so groß sein, dass der praktische Gebrauch fast so viel Rauschen erzeugt, wie er an Präzision gewinnt. Der Zusammenhang kann außerdem aus dem untersuchten Zeitraum stammen und muss kein Risikoproxy sein.
+- Banz (1981) und Keim (1983) finden durchgängig, dass kleinere Firmen, gemessen am Marktwert des Eigenkapitals, höhere Renditen erzielen als größere Firmen gleichen Risikos, wobei Risiko als Marktbeta definiert ist.
+- Die Small-Firm-Prämie war über die Zeit unterschiedlich hoch, aber im Allgemeinen positiv: am höchsten in den 1970er und frühen 1980er Jahren, am niedrigsten in den 1990er Jahren, und sie kehrte in der ersten Hälfte des letzten Jahrzehnts zurück.
+- Rund die Hälfte der Small-Firm-Prämie wird in den ersten zwei Januarwochen verdient.
+- Fama und French (1992) finden für 1963 bis 1990, dass der Zusammenhang zwischen Buch-zu-Preis-Verhältnis und Durchschnittsrendite den Size-Effekt als Erklärungsfaktor noch übertrifft.
+- Die Transaktionskosten kleiner Aktien sind deutlich höher als die großer, und die Prämien werden vor diesen Kosten geschätzt.
+- Die Kostendifferenz erklärt die Höhe der Prämie über die Zeit voraussichtlich nicht und wird bei längeren Anlagehorizonten noch weniger entscheidend.
+- Das CAPM kann das falsche Risikomodell sein, und Betas unterschätzen das wahre Risiko kleiner Aktien; die Prämie misst dann das Versagen des Beta, Risiko zu erfassen.
+- Das Schätzrisiko der Betas ist bei kleinen Firmen viel größer als bei großen, und die Prämie kann eine Entschädigung für dieses zusätzliche Schätzrisiko sein.
+- Zusätzliches Risiko entsteht, weil über kleine Aktien weit weniger Information vorliegt.
+- Aktien, die von Analysten und institutionellen Anlegern vernachlässigt werden, erzielen eine Überschussrendite, die parallel zur Small-Firm-Prämie verläuft.
+- Arbel und Strebel (1983): im Querschnitt hängen die Renditen negativ mit der Zahl der Analysten und mit dem Institutsbesitz zusammen; vernachlässigte Aktien, denen wenige Analysten folgen und die Institute nicht breit halten, erzielen höhere Renditen als stark beachtete.
+- Small-Cap-Aktien haben höhere Renditen erzielt als Large-Cap-Aktien mit gleichem Beta. Ausmaß und Beharrlichkeit dieser Prämie lassen sich als Beleg lesen, dass das CAPM das Risiko kleiner Firmen unterschätzt und Eigenkapitalkosten nur aus dem CAPM-Beta für sie zu niedrig ausfallen.
+- Über die letzten Jahrzehnte haben Small Caps etwa 4 Prozent mehr verdient als Large Caps. Das kann als grobe Schätzung der Small-Firm-Prämie dienen.
+- Das Zahlenbeispiel nennt einen risikofreien Satz von 3,5 Prozent, ein Beta von 1,2, eine Marktrisikoprämie von 4 Prozent und eine Small-Cap-Prämie von 4 Prozent. Die ausgerechnete Zeile setzt 3,5 Prozent plus 1,2 mal 5 Prozent plus 4 Prozent und erhält 13,5 Prozent Eigenkapitalkosten.
+- Kleinere Firmen mit höherem Wachstum gelten als riskanter. Für das Beta, nicht für das Gesamtrisiko, ist ein Grund der operative Hebel: Gibt es Setup-Kosten der Infrastruktur oder Skaleneffekte, haben kleinere Firmen höhere Fixkosten als größere und deshalb höhere Betas. Eine kleinere Softwarefirma kann so ein höheres Beta haben als eine größere derselben Branche.
+- Bei Wachstumsfirmen beruht das höhere Beta darauf, dass neue Kunden das Produkt annehmen oder bestehende mehr kaufen müssen. Ob sie das tun, hängt davon ab, wie wohlhabend sie sich fühlen, und die Gewinne hängen stärker an der Konjunktur.
+- Small-Cap-Aktien verdienen höhere Renditen als Large-Cap-Aktien mit gleichem Beta. Ausmaß und Beharrlichkeit dieser Prämie gelten als Beleg, dass das Capital Asset Pricing Model das Risiko kleinerer Firmen unterschätzt und Eigenkapitalkosten nur aus einem CAPM-Beta für diese Firmen zu niedrig ausfallen.
+- Manche Analysten schlagen deshalb eine Prämie auf die geschätzten Eigenkapitalkosten kleiner Firmen. Small-Cap-Aktien haben über die letzten Jahrzehnte etwa 4 Prozent mehr verdient als Large-Cap-Aktien. Das gilt als vertretbare Schätzung der Small-Firm-Prämie.
+- Im Zahlenbeispiel für eine Small-Cap-Aktie mit Beta 1,2 betragen die Eigenkapitalkosten 3,5 Prozent plus 1,2 mal 5 Prozent plus 4 Prozent gleich 13,5 Prozent. Der Text nennt zuvor einen risikolosen Satz von 3,5 Prozent und eine Marktrisikoprämie von 4 Prozent.
+- Der Zuschlag öffnet die Tür zu einer Kette weiterer Anpassungen der Eigenkapitalkosten, etwa einer Prämie für niedriges Kurs-Gewinn-Verhältnis, niedriges Kurs-Buchwert-Verhältnis und hohe Dividendenrendite. Wer Bewertungsfehler des Marktes aufdecken will, darf nicht damit beginnen, dass der Markt in diesen Einschätzungen recht hat.
+- Besser werden die Gründe der Prämie benannt und das Risiko direkter gemessen. Stammt das höhere Risiko der Small Caps aus höherem operativem Hebel gegenüber größeren Wettbewerbern, werden die Betas um den operativen Hebel angepasst, wie einige Seiten zuvor bei Vans Shoes, und diese höheren Betas verwendet.
+- Die aus historischen Daten geschätzte Small-Cap-Prämie von 4 Prozent hat einen Standardfehler von etwa 2 Prozent. Die wahre Prämie kann 8 Prozent oder 0 Prozent betragen.
+- Ist die Firma heute klein und verdient eine Small-Cap-Prämie, macht ein hoch unterstelltes Wachstum sie schließlich zur Large-Cap-Firma. Die Small-Cap-Prämie sollte über die Zeit verblassen.
 
 ## Funktionsweise
 
@@ -97,9 +125,18 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- Eine pauschale Small-Cap-Prämie öffnet die Tür zu einer Reihe weiterer Aufschläge für die in Kapitel 6 genannten Ineffizienzen, etwa eine Niedrig-KGV-Prämie, eine Niedrig-Kurs-Buchwert-Prämie und eine Hochdividenden-Prämie. Wer mit der Bewertung Marktfehler aufdecken will, sollte nicht damit beginnen, dass der Markt in diesen Prämien recht hat.
+- Besser ist, die Ursache der Prämie zu benennen und das Risiko direkt zu messen. Kommt das höhere Risiko kleiner Firmen aus höherem operativem Hebel gegenüber größeren Wettbewerbern, wird das Beta um den operativen Hebel angepasst, wie bei Vans Shoes, und dieses höhere Beta verwendet.
+- Die aus historischen Daten geschätzte Small-Cap-Prämie von 4 Prozent hat einen Standardfehler von ungefähr 2 Prozent. Die wahre Prämie kann 8 Prozent oder 0 Prozent sein.
+- Selbst wenn die Firma heute klein ist und eine Prämie verdient: bei unterstelltem hohem Wachstum wird sie irgendwann zur Large Cap. Die Small-Cap-Prämie sollte deshalb über die Zeit verblassen.
 
 ## Beispiele
 
+- Abbildung 6.9 fasst die Jahresrenditen von Aktien in zehn Marktwertklassen zusammen; der Text nennt 1927 bis 2010, die Bildunterschrift 1927 bis 1983.
+- Dimson und Marsh (1986) finden für britische Aktien von 1955 bis 1984, dass die Jahresrenditen kleiner Aktien die großer um 6 Prozent jährlich übersteigen.
+- Chan, Hamao und Lakonishok (1991) berichten für japanische Aktien zwischen 1971 und 1988 eine Small-Firm-Prämie von etwa 5 Prozent.
+- Abbildung 6.10 vergleicht ein hypothetisches CRSP-Small-Stocks-Portfolio mit dem DFA Small Stock Fund, der passiv in kleine Aktien investiert, und zeigt die Schwierigkeit, die Studienprämie in Echtzeit nachzubilden.
+- Pradhuman (2000): Small-Cap-Aktien haben Large-Cap-Aktien in den vergangenen 50 Jahren in ungefähr einem von vier Jahren untertroffen.
 
 ## Unterschiedliche Quellenpositionen
 

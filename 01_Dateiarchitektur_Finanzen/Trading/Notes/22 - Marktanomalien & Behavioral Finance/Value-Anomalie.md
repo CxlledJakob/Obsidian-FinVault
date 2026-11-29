@@ -222,6 +222,32 @@ aktualisiert: 2026-11-29
 - Die Erklärung, Anleger erwarteten von kleinen Wachstumsfirmen und Neuemissionen niedrige Renditen, weil diese Papiere besonders gute Absicherungen gegen Risiko seien, überfordert die Glaubwürdigkeit.
 - Diese Erklärung läuft in die vielen Probleme, Größe und das Markt-zu-Buchwert-Verhältnis als Stellvertreter für fundamentales Risiko zu behandeln.
 - Wahrscheinlicher sind kleine Wachstumsfirmen und Neuemissionen im Durchschnitt überteuert.
+- Fama und French finden 1962 bis 1990, dass CAPM-Betas wenig der Renditevariation von Einzelaktien erklären, während niedrige Kurs-Buchwert-Verhältnisse und kleine Marktkapitalisierungen viel höhere Jahresrenditen brachten. Sie deuten die früheren Ineffizienzbefunde um: wer über lange Zeit mehr verdient, muss riskanter sein, und Preis zu Buch sowie Größe sind die besseren Risikoproxys.
+- Die erwartete Monatsrendite ist 1,77 Prozent minus 0,11 mal dem natürlichen Logarithmus der Marktkapitalisierung in Millionen plus 0,35 mal dem natürlichen Logarithmus von Buchwert zu Preis. Das positive Gewicht auf Buch zu Preis hebt die erwartete Rendite, wenn der Buchwert relativ zum Preis hoch ist.
+- Proxy-Modelle bauen niedrige Kurs-Gewinn-Verhältnisse, niedrige Buchvielfache und hohe Dividendenrenditen in die erwartete Rendite ein und lassen diese Titel damit fair bewertet erscheinen. Die Märkte gelten dann als immer effizient, weil jede Mehrrendite nur ein noch fehlender Risikoproxy ist.
+- Grahams Screens von 1949 enthalten die meisten dieser Proxys bereits. Ob sie Risiko oder Fehlbepreisung messen, trennt ein statistisches Proxy-Modell nicht. Zusätzlich können die Standardfehler der Book-to-Market-Betas so groß sein, dass sie fast so viel Rauschen erzeugen, wie sie Präzision bringen.
+- Basu (1977) und Basu (1983) bestätigen, dass niedrige Kurs-Gewinn-Verhältnisse mit Überschussrenditen einhergehen; Benjamin Graham nutzte sie in The Intelligent Investor von 1949 als Filter für unterbewertete Aktien.
+- Von 1952 bis 2010 liegt die durchschnittliche Jahresrendite der niedrigsten Kurs-Gewinn-Klasse bei 18,9 Prozent und die der höchsten bei 11,4 Prozent.
+- Die Mehrrendite niedriger Kurs-Gewinn-Verhältnisse lässt sich schlecht damit rechtfertigen, das CAPM unterschätze ihr Risiko: diese Aktien haben in der Regel niedriges Wachstum, große Kapitalisierung und stabile Geschäfte, was das Risiko eher senkt.
+- Die einzige mit einem effizienten Markt verträgliche Erklärung für die Kurs-Gewinn-Prämie ist die höhere Steuerlast aus den hohen Dividendenrenditen, weil Dividenden höher besteuert werden.
+- Auch beim Kurs-Buchwert-Verhältnis ist der Zusammenhang negativ: niedrige Verhältnisse erzielen höhere Renditen als hohe.
+- Rosenberg, Reid und Lanstein (1985) messen 1973 bis 1984 für hohe Buch-Preis-Verhältnisse eine Überschussrendite von 36 Basispunkten im Monat.
+- Fama und French (1992) finden 1963 bis 1990, dass der positive Zusammenhang von Buch-zu-Preis und Durchschnittsrendite den Size-Effekt übertrifft; in zwölf Portfolios verdient die niedrigste Buch-zu-Preis-Klasse 0,30 Prozent im Monat und die höchste 1,83 Prozent.
+- Fama und French merken an, ein niedriges Kurs-Buchwert-Verhältnis könne Risiko messen, weil Firmen mit einem Preis deutlich unter dem Buchwert eher in Schwierigkeiten geraten und ausscheiden; ob die Mehrrendite dieses Risiko trägt, muss der Anleger selbst beurteilen.
+- Chan, Hamao und Lakonishok (1991) finden eine starke Rolle des Buch-zu-Markt-Verhältnisses für den Querschnitt japanischer Durchschnittsrenditen.
+- Bernstein (1998): Value-Investing kann über lange Perioden Überschussrenditen bringen, doch Growth-Investing hat Value in den vorangegangenen drei Jahrzehnten über viele Fünfjahresperioden geschlagen.
+- Sorensen und Williamson bildeten im Dezember 1980 aus 150 Aktien des S&P 400 fünf Portfolios nach dem Abstand von Kurs und Dividendenmodellwert. Das unterbewertete Portfolio erzielte 1981 bis 1983 plus 16 Prozent Überschussrendite pro Jahr, das überbewertete minus 15 Prozent, gegen den S&P 500.
+- Langfristig übertreffen die vom Dividendenmodell unterbewerteten Aktien den Index risikoadjustiert, und die überbewerteten bleiben zurück.
+- Unklar ist, ob das Modell unterbewertete Aktien findet oder nur für das Muster steht, dass niedrige KGVs hohe KGVs und hohe Dividendenrenditen niedrige über längere Zeiträume schlagen.
+- Das Modell schlägt den Markt über Fünfjahresfenster, aber nicht in jedem Jahr. Bei Haugen unterlag das unterbewertete Quintil dem Markt in 6 der 13 Jahre von 1979 bis 1991 und dem überbewerteten Quintil in 4 der 13 Jahre.
+- Jacobs und Levy (1988b) messen nur 0,06 Prozent Zusatznutzen je Quartal für das Dividendenmodell, gegen 0,92 Prozent für ein niedriges KGV, im Zeitraum 1982 bis 1987.
+- Die Überschussrenditen sind vor Steuern. Hohe Dividendenrenditen der Modellportfolios können den Vorteil bei höherer Dividendenbesteuerung oder einer Timing-Steuerlast deutlich senken oder beseitigen.
+- Bei kürzerem Horizont kann das Modell die versprochene Überschussrendite verfehlen, weil die Leistung von Jahr zu Jahr schwankt.
+- Rosenberg, Reid und Lanstein (1985): Die durchschnittlichen Renditen US-Aktien hängen positiv am Verhältnis von Buchwert zu Marktwert. Von 1973 bis 1984 erzeugte die Strategie, Aktien mit hohem Buch-Kurs-Verhältnis zu wählen, eine Überschussrendite von 36 Basispunkten im Monat.
+- Fama und French (1992) zeigen für 1963 bis 1990, dass der positive Zusammenhang von Buch-Kurs-Verhältnis und Durchschnittsrendite univariaten und multivariaten Tests standhält und Renditen stärker erklärt als der Small-Firm-Effekt. Über zwölf Portfolios verdiente die Klasse mit dem höchsten Kurs-Buchwert-Verhältnis im Monat durchschnittlich 0,30 Prozent, die Klasse mit dem niedrigsten 1,83 Prozent.
+- Capaul, Rowley und Sharpe (1993) untersuchen 1981 bis 1992 weitere Märkte und finden Überschussrenditen von Aktien mit niedrigem Kurs-Buchwert-Verhältnis in jedem Markt. Annualisiert über den Marktindex: Frankreich 3,26 Prozent, Deutschland 1,39 Prozent, Schweiz 1,17 Prozent, Vereinigtes Königreich 1,09 Prozent, Japan 3,43 Prozent, USA 1,06 Prozent, Europa 1,30 Prozent, global 1,88 Prozent.
+- Die anhaltenden Mehrrenditen niedriger Kurs-Buchwert-Aktien sind entweder Ineffizienz oder ein Risiko-Proxy. Fama und French (1992) ziehen den zweiten Schluss. Einige dieser Firmen sind hoch gehebelt und bleiben möglicherweise nicht im Geschäft. Ein Portfolio niedriger Kurs-Buchwert-Aktien wirkt insgesamt aber nicht riskanter, weil Verschuldung und Gewinnschwankung denen hoher Verhältnisse ähnlich sind.
+- Graham listete einen Preis von weniger als zwei Dritteln des Buchwerts als Auswahlkriterium. Unterbewertet ist nach der Fundamentalherleitung nur die Kombination aus niedrigem Kurs-Buchwert-Verhältnis und hoher Eigenkapitalrendite.
 
 ## Funktionsweise
 
@@ -242,12 +268,23 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- Die Rangfolge passt zur Behauptung, niedrige Kurs-Gewinn-Verhältnisse brächten höhere Renditen, die statistische Signifikanz der Unterschiede bleibt aber zu prüfen.
+- Es wäre ein Fehler, das niedrige Kurs-Gewinn-Verhältnis als Ursache der Überschussrenditen zu nehmen; hohes Risiko kann sowohl das niedrige Verhältnis als auch die hohen Renditen hervorgebracht haben.
+- Diese Vorsicht spricht dagegen, eine Strategie des Kaufs niedriger Kurs-Gewinn-Aktien allein aus der Korrelation zu übernehmen.
 
 ## Beispiele
 
 - PRF, der PowerShares FTSE RAFI US 1000 auf die 1.000 größten fundamental gereihten Firmen, und IWS, der iShares Russell Mid-Cap Value, liefen seit Ende 2005 sehr ähnlich, wobei IWS leicht vorn lag.
 - Die jährliche Kostenquote beträgt 0,25 Prozent bei IWS und 0,39 Prozent bei PRF.
 - Ende 1998 lag das Verhältnis des Marktwerts des S&P 500 zu den aggregierten Unternehmensgewinnen bei etwa 32, gegenüber einem Nachkriegsdurchschnitt von 15.
+- Im NYSE-Test von Ende 1987 bis 1992 beträgt die durchschnittliche Überschussrendite der niedrigsten Kurs-Gewinn-Klasse 2,61 Prozent und die der höchsten minus 1,95 Prozent; die drei Klassen dazwischen liegen bei 1,56 Prozent, minus 0,59 Prozent und minus 1,15 Prozent.
+- Die Jahreswerte der niedrigsten Klasse sind 3,84 Prozent, minus 0,83 Prozent, 2,10 Prozent, 6,68 Prozent und 0,64 Prozent, die der höchsten minus 1,74 Prozent, minus 0,63 Prozent, minus 1,44 Prozent, minus 4,06 Prozent und minus 1,25 Prozent.
+- Firmen mit negativem Kurs-Gewinn-Verhältnis wurden aus dem Test gelassen, was die Ergebnisse verzerren kann.
+- Die jährliche Prämie der niedrigsten Kurs-Gewinn-Quintile gegenüber dem gleichgewichteten lokalen Index, 1. Januar 1989 bis 31. Dezember 1994, beträgt 3,03 Prozent in Australien, 6,40 Prozent in Frankreich, 1,06 Prozent in Deutschland, 6,60 Prozent in Hongkong, 14,16 Prozent in Italien, 7,30 Prozent in Japan, 9,02 Prozent in der Schweiz und 2,40 Prozent im Vereinigten Königreich.
+- Capaul, Rowley und Sharpe (1993) messen 1981 bis 1992 eine jährliche Mehrrendite niedriger Kurs-Buchwert-Aktien gegenüber dem Marktindex von 3,26 Prozent in Frankreich, 1,39 Prozent in Deutschland, 1,17 Prozent in der Schweiz, 1,09 Prozent im Vereinigten Königreich, 3,43 Prozent in Japan, 1,06 Prozent in den USA, 1,30 Prozent in Europa und 1,88 Prozent global.
+- Haugen, Quintile aus 250 Large Caps, kumulierte Rendite 1979 bis 1991: unterbewertet 1.253 Prozent, zweites Quintil 657 Prozent, drittes 772 Prozent, viertes 605 Prozent, überbewertet 434 Prozent, alle 250 Aktien 722 Prozent, S&P 500 654 Prozent. Die Betas waren ungefähr gleich.
+- Durchschnittliche Überschussrendite je Quartal 1982 bis 1987: Dividendenmodell 0,06 Prozent, niedriges KGV 0,92 Prozent, Buch zu Kurs 0,01 Prozent, Cashflow zu Kurs 0,18 Prozent, Umsatz zu Kurs 0,96 Prozent, Dividendenrendite minus 0,51 Prozent.
+- Sorensen und Williamson setzten für alle Aktien fünf Jahre Sonderwachstum mit der I/B/E/S-Konsensrate, danach 8 Prozent Wachstum und 45 Prozent Ausschüttung an. Der aktuelle Gewinn je Aktie war der Durchschnitt 1976 bis 1980.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -29,6 +29,8 @@ aktualisiert: 2026-11-29
 - Schlechte Bilanzierung erzeugt falsches Gewinnmomentum, das Preismomentum nährt. Gute Bilanzierung stellt Preisblasen infrage, schlechte verlängert sie.
 - Bei den Firmen, die die Technologieblase 1997 bis 2000 überlebten, waren die während der Blase ausgewiesenen Gewinne ein deutlich besserer Vorhersagewert der späteren Gewinne als die spekulativen Prognosen der Analysten, die die Aktien pushten.
 - Die in der Blase ausgewiesenen Verluste der New-Economy-Firmen sagten voraus, dass die meisten dieser Firmen scheiterten.
+- Als Proxy neben Größe und Kurs-Buchwert-Verhältnis gilt: Firmen, die in der Vergangenheit stärkeres Gewinnwachstum gemeldet haben als erwartet, verdienen höhere Renditen als der restliche Markt.
+- Wie die anderen Proxys kann der Zusammenhang aus dem untersuchten Zeitraum stammen und muss kein Risikoproxy sein. Proxy-Modelle sind statistische, keine ökonomischen Modelle.
 
 ## Funktionsweise
 

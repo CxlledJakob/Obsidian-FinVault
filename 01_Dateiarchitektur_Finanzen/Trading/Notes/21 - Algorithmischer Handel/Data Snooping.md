@@ -241,6 +241,12 @@ aktualisiert: 2026-11-29
 - Die False Discovery Rate ist ein statistisches Verfahren im Hypothesentest, das Mehrfachvergleiche berücksichtigt, indem es den erwarteten Prozentsatz falscher Vorhersagen angibt.
 - Sobald Vorhersagbarkeit belegt ist, folgt unvermeidlich die Data-Snooping-Frage, ob sie ein reales ökonomisches Phänomen oder einen Zufall abbildet (Merton 1987b, Black 1993, Fama 1998).
 - Viele der in Kapitel 5 besprochenen Befunde wurden außerhalb der Stichprobe repliziert, mit historischen und mit internationalen Daten, doch solche Replikation beseitigt die Sorge vor Data Snooping nie vollständig.
+- Proxy-Modelle der erwarteten Rendite sind statistische und keine ökonomischen Modelle. Je mehr Firmendaten zugänglich sind, desto mehr Variablen hängen mit Renditen zusammen. Viele davon sind keine Risikoproxys, und der Zusammenhang kann am betrachteten Zeitraum liegen. Es gibt keinen einfachen Weg, die relevanten Variablen von den belanglosen zu trennen.
+- Historische Prämien, etwa für Größe oder Buch zu Markt, tragen das Rauschen extrem volatiler Aktienrenditen und haben große Standardfehler. Die Standardfehler der Size- und Book-to-Market-Betas im Drei-Faktoren-Modell können so groß sein, dass der praktische Gebrauch fast so viel Rauschen erzeugt, wie er an Präzision gewinnt.
+- Die zirkuläre Logik dieser Modelle baut jede gefundene Mehrrendite als weiteren Risikoproxy in die erwartete Rendite ein. Märkte erscheinen dann immer effizient, weil jede Ineffizienz nur ein noch nicht eingebauter Proxy ist.
+- Ein komplexeres Modell soll das CAPM nur ersetzen, wenn es künftige Prognosen deutlich genauer macht und nicht nur vergangene Renditen besser erklärt.
+- Eine Kardinalsünde beim Testen ist, eine Anlagestrategie auf denselben Daten und demselben Zeitraum zu prüfen, aus dem sie gewonnen wurde.
+- Dabei wird ein Schema aus Hunderten durch Sichtung der Daten einer bestimmten Periode herausgefiltert und dann auf derselben Periode getestet, mit dem vorhersehbaren Ergebnis, dass es außerordentlich gut abschneidet und immense Renditen erzielt.
 
 ## Funktionsweise
 
@@ -279,6 +285,7 @@ aktualisiert: 2026-11-29
 - Die Prognose der absoluten Renditen kann ungenau sein, die der relativen Renditen zwischen Aktien ist oft gut genug: Long das obere Dezil und Short das untere Dezil liefert oft eine positive Durchschnittsrendite des Portfolios.
 - Out-of-Sample-Tests, Cross-Validation und hohe Sharpe Ratios mindern den Bias, nichts davon ist aber so endgültig wie ein Walk-Forward-Test; einfache Modelle sind ein einfaches Heilmittel.
 - CEP-Vertreter entgegnen, sie schürften keine beliebigen Regeln, sondern setzten um, was erfahrene Trader schon als profitabel kennen; der Autor ist davon nicht völlig überzeugt.
+- Ein Anlageschema soll immer auf einem anderen Zeitraum als dem seiner Herleitung getestet werden oder auf einem anderen Universum als dem, aus dem es abgeleitet wurde.
 
 ## Risiken und Grenzen
 

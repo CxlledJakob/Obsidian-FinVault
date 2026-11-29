@@ -39,9 +39,23 @@ aktualisiert: 2026-11-29
 - Die meisten spanischen Banken hatten Abschreibungen nicht ausreichend vorgenommen, waren stark unterkapitalisiert und auf die nötigen Abschreibungen nicht vorbereitet. Bankia, eines der größten Institute, erhielt im Mai 2012 19 Mrd. €. Am 25. Juni 2012 wurde ein Kredit von 100 Mrd. € an die spanischen Banken beschlossen, mit einer durchschnittlichen Laufzeit von 12,5 Jahren.
 - Commercial Paper finanziert die kurzfristigen Verpflichtungen der Unternehmen, unbesichert und mit Laufzeiten von 1 bis 365 Tagen, auf einem Markt von über 1 Billion $. Nach der Lehman-Pleite funktionierte dieser sonst liquide Markt nicht, mit der Sorge, das globale Finanzsystem könne zusammenbrechen.
 - Der Gang zum Diskontfenster trug ein Stigma. Die Term Auction Facility sollte Banken deshalb unbesicherte Mittel für 28 Tage geben, später für 84 Tage, damit die Refinanzierung nicht am Fenster hängen blieb.
+- Auf jeder Schuldenquote wird unterstellt, dass die gesamte bestehende Schuld zum neuen Zinssatz nach der Änderung der Kapitalstruktur refinanziert wird.
+- Zwei Gründe: bestehende Gläubiger können Schutzklauseln haben, die eine Neuverhandlung der Zinsen erzwingen. Und die Refinanzierung beseitigt den Vermögenstransfer zwischen Aktionären und Gläubigern.
+- Könnte die Firma alte Schuld zu den niedrigen Sätzen behalten und zugleich mehr und riskanter leihen, verlören die alten Gläubiger Wert. Wer die alten Sätze festschreibt und die optimale Quote neu rechnet, lässt diesen Vermögenstransfer zu: die Zinskosten sinken bei höherer Schuld, die Zinsdeckung und damit das Rating steigen zumindest kurzfristig, und die optimale Schuldenquote fällt höher aus.
+- Haben die alten Gläubiger keine Schutzklauseln, liegt es im Interesse der Aktionäre, bei steigender Schuldenquote nicht zu refinanzieren.
+- Firmen halten überschüssige Schuldenkapazität oder größere Kassen, als der laufende Bedarf verlangt, um unerwartete Investitionen oder Notfälle finanzieren zu können.
+- Der Preis dafür: große Kassen können unter der Marktrendite verdienen, und ungenutzte Schuldenkapazität bedeutet einen höheren Kapitalkostensatz und aufgegebenen Wert.
+- Vereinfachend wird die Fähigkeit, Mittel zu erzeugen, als sicher bekannt angenommen. Unsicher ist der künftige Reinvestitionsbedarf. Der Vorteil der überschüssigen Kapazität ist, Bedarf über den verfügbaren Mitteln mit der Schuldenkapazität zu decken. Der Ertrag kommt aus den Überschussrenditen dieser Projekte.
+- Kann oder will die Firma keine Außenfinanzierung nutzen, ist der ohne Flexibilität finanzierbare Bedarf Jahresüberschuss minus Dividende plus Abschreibungen, geteilt durch den Marktwert. Nutzt sie regelmäßig externes Kapital, steht die Netto-Außenfinanzierung zusätzlich im Zähler.
+- Die Optionsfrist einer Expansion kann durch Finanzierungszwänge gesetzt sein, weil Kredite fällig werden. Bei Ambev werden Finanzierung, strategische Ressourcenbindung und Personalentscheidungen als mögliche Treiber der willkürlich auf fünf Jahre gesetzten Frist genannt.
+- Die Laufzeit im Modell der finanziellen Flexibilität ist ein Jahr, damit ein jährlicher Wert entsteht. Die Varianz ist die historische Varianz des Reinvestitionsbedarfs in Prozent des Firmenwerts.
+- Ein Mismatch von kurzfristiger Schuld und langfristigen Assets, von Währung der Schuld und Währung der Asset-Cashflows oder von variabler Verzinsung und inflationsempfindlichen Asset-Cashflows erhöht das Ausfallrisiko, erhöht die Kapitalkosten und senkt den Firmenwert. Passende Cashflows senken das Ausfallrisiko und erhöhen die Tragfähigkeit von Schuld.
+- Der Firmenwert kann fallen, obwohl die Kapitalkosten mit mehr Schuld sinken, wenn das höhere Risiko die Operationen und die Cashflows beeinträchtigt. Neue Schuld, die den Ausfall wahrscheinlicher macht, ist dann keine reine Finanzierungswahl mehr.
 
 ## Funktionsweise
 
+- Der Zinssatz, der in die Zinsdeckung eingeht, und die Zinsdeckung, die den Zinssatz bestimmt, hängen kreisförmig zusammen. Die Rechnung startet mit dem Satz der vorherigen Stufe, prüft das daraus folgende Rating und wiederholt den Schritt, bis der verwendete Satz zum geschätzten Satz passt. Steigt der Zinsaufwand, kann das Rating noch einmal fallen, dann braucht es eine dritte Runde.
+- Bei J. Crew wird die Dollarschuld nicht auf einer konstanten Quote gehalten, sondern in gleichen jährlichen Beträgen von 1.850 Millionen Dollar auf 500 Millionen im Jahr 10 und danach getilgt. Zins und Steuerersparnis jedes Jahres werden mit dem Vorsteuer-Fremdkapitalkostensatz von 7 Prozent abgezinst.
 
 ## Voraussetzungen
 
@@ -59,6 +73,10 @@ aktualisiert: 2026-11-29
 
 - Bei Fruit of the Loom sprangen die kurzfristigen Fälligkeiten der langfristigen Schuld von 270,5 Millionen Dollar am 2. Januar 1999 auf 650,2 Millionen am 2. Oktober 1999. Im Dezember 1999 folgte Chapter 11.
 - In der Pro-forma-Übung ist die langfristige Schuld von 695 Millionen Dollar ein 8-Prozent-Kupon mit Fälligkeit in fünf Jahren.
+- Disney von 20 auf 30 Prozent Schuld: der erste Durchgang setzt den AAA-Satz von 4,75 Prozent auf 18.563 Millionen Dollar Schuld an, Zins 881 Millionen, Deckung 7,74, Rating fällt auf AA und der Satz auf 5,25 Prozent. Der zweite Durchgang rechnet 18.563 mal 0,0525 gleich 974 Millionen Zins, Deckung 7,01, Rating bleibt AA.
+- Home Depot nutzte fast keine externen Schulden und deckte die Lücke zwischen 7,71 Prozent Reinvestitionsbedarf und 5,82 Prozent internen Mitteln durch Aktien. Künftig wird keine Neuemission mehr angenommen. Die Verschuldungsquote ist 4,55 Prozent, die optimale 20 Prozent. Der Kapitalkostensatz ist 9,51 Prozent und bei der optimalen Quote 9,17 Prozent. Die Standardabweichung von ln des Reinvestitionsbedarfs ist 22,36 Prozent, die Varianz (0,2237) zum Quadrat gleich 0,05.
+- Bei SAP springt das Rating von A minus bei 30 Prozent Schuldenquote auf CCC bei 40 Prozent. Der Zinssatz auf die Schuld steigt von 4,41 auf 11,41 Prozent, der Nachsteuer-Fremdkapitalkostensatz von 2,80 auf 7,24 Prozent, die Kapitalkosten von 7,95 auf 9,47 Prozent. Ab 50 Prozent ist das Rating C und der Zinssatz 15,41 Prozent. Der angesetzte Steuersatz fällt, weil der Steuervorteil nicht voll nutzbar bleibt: 22,08 Prozent bei 50 Prozent Schulden, 18,40 bei 60, 15,77 bei 70, 13,80 bei 80 und 12,26 Prozent bei 90 Prozent Schulden.
+- Blockbuster: die Nachsteuer-Fremdkapitalkosten sind (4,10 Prozent plus 2 Prozent) mal (1 minus 0,35), also 3,97 Prozent, bei einer Schuldenquote von 51,4 Prozent und einem Verhältnis von Schuld zu Eigenkapital von 106 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

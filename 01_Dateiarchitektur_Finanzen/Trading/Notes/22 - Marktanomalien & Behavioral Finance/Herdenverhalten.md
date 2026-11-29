@@ -226,6 +226,8 @@ aktualisiert: 2026-11-29
 - Dieses Mitlaufen der Arbitrageure erzeugt destabilisierende statt stabilisierende Spekulation.
 - Bilden verschiedene Investoren verschiedene Modelle der Zukunft und handeln sie miteinander, ist das Handelsvolumen erheblich, besonders wenn die Modelle verschiedene Nachfragen erzeugen.
 - Führen die Modelle zu ähnlichen Prognosen, versuchen die Investoren dieselben Papiere zur selben Zeit zu kaufen und treiben die Preise ohne jede fundamentale Nachricht nach oben.
+- Der Informationsgewinn aus einer größeren Analystenzahl wird dadurch geschmälert, dass die meisten Analysten nicht unabhängig handeln. Die Revisionen der erwarteten Gewinne sind über die Analysten hoch korreliert.
+- Analysten machen erhebliche Fehler bei der Gewinnprognose auch deshalb, weil sie dieselben Datenquellen nutzen, die falsch oder irreführend sein können.
 
 ## Funktionsweise
 

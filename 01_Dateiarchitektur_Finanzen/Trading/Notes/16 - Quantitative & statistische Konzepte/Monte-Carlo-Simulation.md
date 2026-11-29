@@ -127,6 +127,13 @@ aktualisiert: 2026-11-29
 - Laut Ehlers ist die Monte-Carlo-Analyse der beste und verlässlichste Weg, die Performance einer Handelsstrategie zu beurteilen.
 - Die Monte-Carlo-Analyse ist nach Ehlers der beste und verlässlichste Weg, die Performance einer Handelsstrategie zu beurteilen, sofern man programmieren kann; die Rechnungen sind relativ einfach.
 - Zufall lässt sich nur in dem Sinn einführen, dass Gewinn oder Verlust je Trade über Trefferquote und Zufallszahl bestimmt und die Auszahlung zugewiesen wird; Gewinnen oder Verlieren an sich ist kein zufälliges Ereignis.
+- Alternativ zur Simulation lassen sich Marktszenarien Wahrscheinlichkeiten zuweisen, unter jedem Szenario Cashflows und ein Barwert schätzen und die Varianz über diese Barwerte berechnen.
+- Szenarioanalyse und Entscheidungsbäume erfassen diskretes Risiko. Simulationen untersuchen stetiges Risiko. Die meisten realen Risiken haben Hunderte möglicher Ausgänge, und die Simulation zeichnet ein vollständigeres Bild.
+- In der klassischen Form wird für jeden Bewertungsparameter eine Verteilung geschätzt, etwa für Wachstum, Marktanteil, operative Marge und Beta. Jeder Lauf zieht aus jeder Verteilung ein Ergebnis und erzeugt daraus eigene Cashflows und einen Wert. Viele Läufe ergeben eine Verteilung des Wertes.
+- Anders als bei Szenarien und Bäumen gibt es keine Obergrenze für die Zahl variierender Inputs. Verteilungen für jeden Input kosten Zeit und lohnen bei nur randständigen Inputs kaum. Man konzentriert sich auf wenige Größen mit deutlicher Wirkung auf den Wert.
+- Eine gut gemachte Simulation liefert mehr als einen Erwartungswert. Sie zwingt dazu, historische und Querschnittsdaten jedes Inputs zu prüfen, bevor Verteilung und Parameter gesetzt werden, und vermeidet die Nachlässigkeit bloßer Punktschätzungen. Viele Discounted-Cashflow-Bewertungen stützen das erwartete Wachstum auf Angaben von Managern oder Analysten, oft ohne sachliche Grundlage.
+- Die Simulation liefert eine Verteilung des Wertes statt einer Punktschätzung. Das macht sichtbar, dass Wertschätzungen riskanter Assets ungenau sind, und erklärt, warum verschiedene Analysten dasselbe Asset verschieden bewerten.
+- Zwei Ansprüche werden nicht erhoben. Simulationen liefern keine besseren Erwartungswerte als konventionelle risikoadjustierte Modelle, und der simulative Erwartungswert liegt nahe an dem Wert aus den Erwartungswerten der Inputs. Zweitens führen Erwartungswert und Verteilung nicht automatisch zu besseren Entscheidungen, weil Doppelzählung und die falsche Risikoart den Nutzen mehr als aufzehren können.
 
 ## Funktionsweise
 
@@ -209,6 +216,24 @@ aktualisiert: 2026-11-29
 - In A5 erzeugt =RAND() eine gleichverteilte Zufallszahl zwischen 0 und 1. B5 enthält =IF(A4<$B$1/100,$B$2,−1): Liegt die Zufallszahl innerhalb der Gewinnwahrscheinlichkeit, erhält der Trade den Profit Factor als Auszahlung, sonst −1.
 - Spalte C kumuliert die Trade-Gewinne, Spalte D zählt die Trades, Spalte E enthält =D5*(($B$2+1)*$B$1/100 −1) als kumulierten Durchschnittsgewinn; die Zeilen werden bis Zeile 504 kopiert, was 500 Trades ergibt.
 - Mit F9 wird neu berechnet und eine neue zufällige Equity-Kurve erzeugt; durch Ändern von B1 und B2 lässt sich der Einfluss der Grundparameter auf den Erfolg beurteilen.
+- Die Varianz des Projektbarwerts lässt sich schätzen, indem für die Inputs, etwa Marktgröße, Marktanteil und Gewinnmarge, Wahrscheinlichkeitsverteilungen angesetzt und per Simulation die Varianz der resultierenden Barwerte ermittelt wird.
+- Dieser Simulationsweg funktioniert am besten, wenn nur eine oder zwei Größen die künftigen Cashflows wesentlich unsicher machen.
+- Die Verteilungen für Inputs wie Marktgröße und Marktanteil lassen sich oft aus Markttests gewinnen.
+- Im ersten Schritt einer Monte-Carlo-Simulation für Realoptionen werden für jeden zentralen Cashflow-Input Wahrscheinlichkeitsverteilungen und ihre Parameter festgelegt, bei einer Normalverteilung Mittelwert und Standardabweichung.
+- In jedem Lauf wird aus jeder Verteilung ein Ergebnis gezogen und daraus der Barwert der Cashflows geschätzt.
+- Nach wiederholten Läufen liegt eine Verteilung der Barwerte vor. Ihr Mittelwert soll der erwartete Projektwert sein.
+- Die Standardabweichung dieser Verteilung der Barwerte dient als Varianzmaß, um Optionen auf das Projekt zu bewerten.
+- Verteilungen entstehen auf drei Wegen: aus historischen Daten, aus Querschnittsdaten ähnlicher Anlagen oder aus einer gewählten statistischen Verteilung samt Parametern.
+- Historische Daten dienen dort, wo eine lange und verlässliche Reihe vorliegt. Die jährlichen Änderungen der langfristigen US-Treasury-Bond-Sätze von 1928 bis 2010 bilden als Histogramm die Verteilung künftiger Änderungen. Das unterstellt, dass keine Strukturverschiebung die Historie unbrauchbar gemacht hat.
+- Querschnittsdaten ersetzen die Zeitreihe, wenn vergleichbare bestehende Anlagen vorliegen. Die Vorsteuer-Operativmargen der US-Softwarefirmen im Januar 2011 sind so eine Verteilung. Man nutzt sie direkt oder sucht eine nahe standardisierte Verteilung. Direkt genutzt, gilt dieselbe Margenverteilung für alle Softwarefirmen.
+- Ein Beispiel setzt operative Margen gleichverteilt zwischen 0 und 35 Prozent und Umsatzwachstum normalverteilt mit Erwartungswert 15 Prozent und Standardabweichung 10 Prozent. Viele Simulationspakete bieten ein breites Menü von Verteilungen. Die Wahl der Verteilung und ihrer Parameter bleibt schwierig.
+- Manche Inputs sind diskret, andere stetig, manche historisch belegt, andere über eine statistische Verteilung beschrieben.
+- Die nötige Zahl der Läufe steigt mit der Zahl der zufälligen Inputs, mit der Vielfalt der Verteilungstypen und mit der Spannweite der Ausgänge je Input. Der zusätzliche Beitrag jedes weiteren Laufs sinkt. Zu viele Läufe sind besser als zu wenige.
+- Zwei Hindernisse waren Information und Rechenaufwand. Eine erwartete Umsatzwachstumsrate von 8 Prozent für fünf Jahre ist leichter zu setzen als Typ und Parameter der Verteilung. Bis zum Personal Computer waren Simulationen für den typischen Analysten zu aufwendig. Beide Schranken haben nachgelassen.
+- Sinkt das operative Ergebnis, sinkt der Free Cashflow und der Wert. Zusätzlich wird die Kapitalrendite bei festem investiertem Kapital neu gerechnet. Sie fällt, und zur Haltung von 2 Prozent stabilem Wachstum muss mehr reinvestiert werden. Kapitalkosten und Wachstumsrate können mitvariieren, blieben im Exxon-Beispiel aber fest.
+- David Hertz schlug 1964 in der Harvard Business Review vor, für die Inputs Verteilungen statt einer einzelnen besten Schätzung zu nutzen, weil der Output informativer wird. In seinem Beispiel hatte die Anlage mit der höheren erwarteten Rendite auch die höhere Chance, Geld zu verlieren, und das galt als Zeichen ihres Risikos.
+- Nach gemischten Ergebnissen einer ersten Welle ist das Interesse an Simulationen als Werkzeug der Risikobeurteilung wieder gestiegen, besonders bei Derivaten.
+- Ein zweiter Gebrauch betrifft Schranken, deren Verletzung sehr hohe Kosten erzeugt und die Firma sogar untergehen lassen kann. Die Simulation prüft die Wahrscheinlichkeit der Verletzung bei den heutigen Merkmalen der Firma und die Folgen für den Wert.
 
 ## Voraussetzungen
 
@@ -218,11 +243,20 @@ aktualisiert: 2026-11-29
 - Ist die bedingte Verteilung der Innovation nicht gaußsch, zum Beispiel eine Student-t oder eine generalized error distribution, kann der Mehrperioden-VaR durch Simulation bestimmt werden.
 - Monte-Carlo-Methoden, die viele mögliche Ausgänge simulieren, sind ein nützlicher Weg, die Wirkung ökonomischer Schocks im Expectations Investing zu betrachten, etwa scharfe Änderungen von Rohstoffpreisen wie Öl, Naturkatastrophen, Inflation, geopolitische Unruhe und Änderungen der Notenbankpolitik.
 - Die Schocks lassen sich über die Branchenkarte auf Wirtschaft, Branche und Firma und dann über die Expectations Infrastructure auf die Wertauslöser Umsatz, operative Kosten und Investitionen sowie auf die Wertfaktoren Menge, Preis und Mix, operativer Hebel, Skaleneffekte, Kosteneffizienz und Investitionseffizienz bis zu den Werttreibern Umsatzwachstum, operative Gewinnmarge und inkrementelle Investitionsquote durchrechnen.
+- Crystal Ball und @Risk sind Excel-Zusätze, mit denen sich solche Simulationen rechnen lassen.
+- Weil Projekte nicht gehandelt werden, kommt die Varianz einer Expansionsoption entweder aus Simulationen oder aus der Varianz der Firmenwerte börsennotierter Firmen in dem Geschäft.
+- In der Tabelle der sonstigen Warteoptionen wird die Varianz des Barwerts aus der kommerziellen Nutzung eines Copyrights oder einer Lizenz aus einer Simulation gewonnen. Die Varianz unbebauten Lands ist die Varianz der Werte von Gewerbeimmobilien am Standort.
 
 ## Regeln und Kriterien
 
 - Eine erwartete APR von 10 Prozent, signifikant innerhalb von 1 Prozent, bedeutet, dass unter 10.000 simulierten Preisreihen derselben Länge und mit denselben ersten drei Momenten nur 100 eine APR von mindestens 10 Prozent haben.
 - Dieselbe Aussage bedeutet alternativ, dass nur eine von 100 Permutationen der Einstiegstage eine APR von mindestens 10 Prozent erreicht.
+- Szenarioanalyse, auch mit mehreren Szenarien, erfasst nicht alle möglichen Ausgänge. Die Summe der Wahrscheinlichkeiten kann unter eins liegen. Entscheidungsbäume und Simulationen sollen alle Ausgänge erfassen, die Wahrscheinlichkeiten summieren sich auf eins, und die Erwartungswerte sind mit der einzelnen risikoadjustierten Schätzung vergleichbar.
+- Diskretes, unabhängiges und sequenzielles Risiko wird mit einem Entscheidungsbaum bewertet. Diskretes, korreliertes und gleichzeitiges Risiko mit der Szenarioanalyse. Stetiges Risiko, gleich ob korreliert oder unabhängig und gleich ob sequenziell oder gleichzeitig, mit Simulationen.
+- Simulationen hängen daran, Verteilungen und Parameter schätzen zu können, und arbeiten am besten, wenn umfangreiche historische und Querschnittsdaten vorliegen. Entscheidungsbäume brauchen Wahrscheinlichkeiten an jedem Zufallsknoten und passen, wo Vergangenheit oder Populationsmerkmale diese Wahrscheinlichkeiten tragen. Bei neuem und unberechenbarem Risiko fallen Analysten auf die Szenarioanalyse zurück.
+- Als Ersatz der risikoadjustierten Bewertung werden die Cashflows mit dem risikofreien Satz abgezinst, und die Streuung der Werte ist das Risikomaß. Zwischen zwei Anlagen mit demselben so gewonnenen Erwartungswert wird die mit der geringeren Streuung der simulierten Werte gewählt. Das unterstellt, dass jedes in die Simulation eingebaute Risiko entscheidungsrelevant ist.
+- Mit mehr Daten und Rechenleistung sind probabilistische Ansätze häufiger geworden. Eine Kapitalbudgetierung mit 20 bis 30 Szenarien oder eine Monte-Carlo-Simulation an einer Aktienbewertung ist nicht ungewöhnlich.
+- Bei allen drei Wegen ist der Schlüssel, Risiko nicht doppelt zu zählen, also nicht gleichzeitig risikoadjustiert abzuzinsen und die Streuung des geschätzten Wertes als Risikomaß zu nehmen, und Entscheidungen nicht auf die falsche Art von Risiko zu stützen.
 
 ## Risiken und Grenzen
 
@@ -240,6 +274,13 @@ aktualisiert: 2026-11-29
 - Gibbs-Ausreißererkennung rechnet aufwendig, schätzt aber Parameter und Ausreißer gemeinsam; das traditionelle Verfahren trennt Schätzung und Erkennung, ist schneller und kann bei mehreren Ausreißern Scheintreffer liefern.
 - Ergebnis und Effizienz des Griddy Gibbs hängen von der gewählten Spanne für ht ab.
 - Hohes Alpha und eine hohe Information Ratio verhindern nicht, dass fast jeder dieser Manager irgendwann in den 50 Jahren von seinen Kunden gefeuert worden wäre.
+- Der schwierigste Schritt ist die Schätzung der Verteilungen und Parameter. Das ist leichter, wenn die Firma ähnliche Projekte kennt, etwa ein Händler ein neues Geschäft, als bei einem neuen Produkt oder einem neuen Markt.
+- Sind die eingehenden Verteilungen zufällig, ist das Ergebnis bedeutungslos, auch wenn es eindrucksvoll aussieht.
+- Gebraucht wird die Varianz des Werts über die Zeit, nicht die Varianz zu einem Zeitpunkt. Ein Markttest zeigt die heutige Schätzunsicherheit über das Marktpotenzial. Entscheidend ist, wie sich der Markt entwickelt. Er kann heute fast sicher bekannt sein und in einem oder drei Jahren unsicher.
+- Zu schätzen ist die Standardabweichung des Projektwerts, der Summe der Barwerte, nicht die Standardabweichung von Jahresgewinn oder Jahres-Cashflow.
+- Der simulative Cashflow ist ein erwarteter Cashflow und nicht risikoadjustiert. Abzuzinsen ist er mit einem risikoadjustierten Satz. Die Ausnahme tritt ein, wenn die Standardabweichung der simulierten Werte selbst das Risikomaß ist und die Entscheidung darauf gestützt wird. Dann zählt ein risikoadjustierter Diskontsatz das Risiko doppelt.
+- Die Varianz der simulierten Werte um den Erwartungswert erinnert sichtbar daran, dass der Wert in unsicherer Umgebung geschätzt wird. Zwischen zwei gleich unterbewerteten Aktien kann die mit der weniger volatilen Wertverteilung die bessere Anlage sein.
+- Auch zufällige Inputs erzeugen gut aussehenden Output. Reale Daten passen selten in statistische Verteilungen. Korrelationen müssen stabil und prognostizierbar bleiben, sonst werden sie schwer modellierbar. Verschiebungen der Marktstruktur ändern Form oder Parameter der Verteilung.
 
 ## Beispiele
 
@@ -282,6 +323,11 @@ aktualisiert: 2026-11-29
 - Startwerte von {g11,t, g22,t, q21,t} stammen aus dem BEKK(1,1); die Werte bei t = 1 werden als gegeben gesetzt, und BEKK wird in Matlab geschätzt.
 - Die Schätzung des stochastischen Volatilitätsmodells für die S&P-500-Monatsrenditen von Januar 1962 bis November 2004 verwendet Gibbs-Sampling mit Forward-Filtering-Backward-Sampling über 2000 plus 8000 Iterationen, die ersten 2000 als Burn-in.
 - Die Prognosen des stochastischen Volatilitätsmodells in Tabelle 12.6, Ursprung Dezember 1999, stammen aus einem Gibbs-Lauf mit 2000 plus 2000 Iterationen: die Renditeprognosen der Horizonte 1 bis 5 sind 0,53, 0,78, 0,92, 0,88 und 0,84, die Volatilitätsprognosen 19,31, 19,36, 19,35, 19,65 und 20,13.
+- In Illustration 28.1 liefert eine Simulation der Projekt-Cashflows eine Standardabweichung von 42 Prozent im Barwert der Cashflows bei einem Erwartungswert von 33,5 Millionen Dollar. Die eingesetzte Varianz ist 0,42 zum Quadrat, also 0,1764.
+- Für den Ölpreis von Exxon dienen dreißig Jahre inflationsbereinigter Preise. Die nächste statistische Verteilung ist die Lognormalverteilung, mit Parametern nahe an der Historie. Die Preise reichen von etwa 8 Dollar je Barrel bis über 120 Dollar. Als Mittel dient der damalige Preis von 45 Dollar. Eine Ölmeinung lässt sich durch einen höheren oder niedrigeren Mittelwert einsetzen.
+- Für Exxon wurden 10.000 Simulationen gerechnet, in denen der Ölpreis variiert und Firma und Wert je Aktie jeweils neu bewertet werden. Der durchschnittliche Wert je Aktie betrug 69,59 Dollar, das Minimum 2,25 Dollar und das Maximum 324,42 Dollar.
+- Die Wahrscheinlichkeit, dass der Wert je Aktie unter dem Kurs von 64,83 Dollar liegt, ist größer als 50 Prozent. Die Wahrscheinlichkeit, dass die Firma wirklich unterbewertet ist, liegt damit unter 50 Prozent. Diese Information geht in die Anlageentscheidung ein.
+- Neben dem Erwartungswert von 69,59 Dollar je Aktie wurden eine Standardabweichung dieses Wertes und eine Gliederung nach Perzentilen geschätzt.
 
 ## Unterschiedliche Quellenpositionen
 

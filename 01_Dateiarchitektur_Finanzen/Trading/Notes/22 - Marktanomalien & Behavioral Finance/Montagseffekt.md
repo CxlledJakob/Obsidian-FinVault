@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/22 - Marktanomalien & Behavioral Finance/22 - Marktanomalien & Behavioral Finance|22 - Marktanomalien & Behavioral Finance]]"
 weitere_hauptthemen: []
 unterthema: "Kalendereffekte"
@@ -10,19 +10,24 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Montagseffekt
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Der Montagseffekt bezeichnet die Renditeunterschiede zwischen Montagen und den anderen Tagen der Handelswoche.
 
 ## Kernaussagen
 
+- Die Renditen an Montagen sind deutlich negativ, die Renditen an jedem anderen Handelstag der Woche nicht.
+- Der Montagseffekt ist in Wahrheit ein Wochenendeffekt, weil der Großteil der negativen Rendite von Freitagsschluss bis Montagseröffnung anfällt.
+- Die Intraday-Renditen am Montag verursachen die negative Montagsrendite nicht.
+- Der Montagseffekt ist bei kleinen Aktien schlimmer als bei großen.
+- Er ist nach dreitägigen Wochenenden nicht schlimmer als nach zweitägigen.
+- Die negativen Montagsrenditen lassen sich nicht allein mit dem fehlenden Handel über das Wochenende erklären, denn Handelstage nach Feiertagen haben im Allgemeinen positive und nicht negative Renditen.
 
 ## Funktionsweise
 
@@ -41,9 +46,13 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Abbildung 6.16 zeigt die durchschnittlichen Tagesrenditen nach Wochentag von 1962 bis 1978, Quelle Gibbons und Hess (1981).
 
 ## Unterschiedliche Quellenpositionen
 
+- Manche führen den Effekt darauf zurück, dass schlechte Nachrichten nach Handelsschluss am Freitag und über das Wochenende bekannt werden; Abbildung 6.7 zeigt, dass nach Freitagsschluss mehr negative Gewinnberichte erscheinen.
+- Selbst wenn das verbreitet wäre, wäre das Renditemuster mit einem rationalen Markt unvereinbar, weil rationale Anleger die erwarteten schlechten Nachrichten schon vor dem Wochenende einpreisen und der Effekt verschwinden würde.
+- Ein starker Wochenendeffekt in Japan, das in einem Teil des Untersuchungszeitraums Samstagshandel zuließ, spricht für einen direkteren Grund negativer Montagsrenditen als schlechte Information über das Wochenende.
 
 ## Eigene Erkenntnisse
 

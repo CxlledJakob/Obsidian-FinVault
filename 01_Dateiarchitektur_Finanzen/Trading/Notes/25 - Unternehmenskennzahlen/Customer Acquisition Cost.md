@@ -29,6 +29,9 @@ aktualisiert: 2026-11-29
 - Der Aktienkurs zeigt, welche Kundenkennzahlen man glauben muss, um den geltenden Preis zu rechtfertigen. Die Ökonomie des Kundengeschäfts hängt wesentlich von Branche und strategischer Position ab.
 - Die Aktivierung von Kosten der Kundengewinnung erhöht das heutige Ergebnis und senkt die künftigen Ergebnisse über die spätere Abschreibung; dasselbe gilt für aktivierte Verkaufsförderungskosten.
 - Bei Abonnementdiensten ist die Qualität der aktivierten Werbekosten der empfindliche Punkt, zusammen mit der Qualität der passiven Erlöse aus vorausbezahlten Abonnements.
+- Bei manchen Technologiefirmen, darunter Online-Händler wie Amazon, ist der größte operative Aufwandsposten Vertrieb, Verwaltung und Gemeinkosten. Ein Teil kann Investitionsaufwand sein, wenn er Markenbekanntheit schafft und neue Kunden bringt. Aktiviert wird nur, wenn belastbar belegt ist, dass der Nutzen über mehrere Perioden reicht.
+- Damodaran aktiviert die Vertriebs- und Verwaltungskosten von Amazon nicht. Im Online-Handel sind Kunden schwer zu halten, der Wettbewerb kommt von anderen Online-Händlern und von traditionellen Händlern mit eigenem Online-Geschäft, und Kunden bleiben voraussichtlich nicht lange nur wegen der ersten Werbung oder Aktion.
+- Mit zunehmender Größe richten sich Amazons Vertriebs- und Verwaltungskosten zunehmend auf den Umsatz der laufenden Periode statt auf künftige Perioden.
 
 ## Funktionsweise
 
@@ -51,6 +54,7 @@ aktualisiert: 2026-11-29
 - E*Trade gab im Geschäftsjahr zum 30. September 1999 322 Millionen Dollar für Vertrieb und Marketing aus, erhöhte die Zahl der Handelskonten um 1 Million auf 1,55 Millionen und erzielte 657 Millionen Dollar Umsatz; nach dem ersten Quartal 2000 lief das Werbebudget auf 450 Millionen Dollar im Jahr.
 - Bis Ende 1999 hatten diese Firmen zusammen etwa 1,5 Milliarden Dollar Werbung über die folgenden 18 Monate gebunden, ungefähr so viel wie das Jahreswerbebudget von Coca-Cola.
 - Die Börsenwerte der größeren Online-Broker in der Tabelle bewerteten jedes Kundenkonto mit etwa 3.000 Dollar.
+- Jamie Kiggen, Aktienanalyst bei Donaldson, Lufkin & Jenrette, bewertete 1999 einen Amazon-Kunden mit 2.400 Dollar. Der Wert beruhte auf der Annahme, der Kunde kaufe weiter bei Amazon, und auf einer erwarteten Gewinnmarge aus diesen Umsätzen.
 
 ## Unterschiedliche Quellenpositionen
 

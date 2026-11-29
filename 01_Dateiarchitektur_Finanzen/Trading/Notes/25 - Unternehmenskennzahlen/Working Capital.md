@@ -19,6 +19,7 @@ aktualisiert: 2026-11-29
 ## Kurzdefinition
 
 - Der Cash Conversion Cycle misst, wie viele Tage die Firma braucht, um ihre Investitionen in Vorräte in Cashflows umzuwandeln.
+- Kassennahe Anlagen sind kurzfristige Staatspapiere oder Commercial Paper, die sich schnell und zu sehr niedrigen Kosten in Kasse verwandeln lassen.
 
 ## Kernaussagen
 
@@ -83,9 +84,53 @@ aktualisiert: 2026-11-29
 - Bei Ohlson hat Working Capital zum Gesamtvermögen den Koeffizienten 1,43. Der Working-Capital-Flow, operativer Cashflow plus Änderungen der übrigen Working-Capital-Posten, geteilt durch die Gesamtverbindlichkeiten hat den Koeffizienten 1,83.
 - Beaver zeigt Working Capital zum Gesamtvermögen als eine der Kennzahlen, die bei später gescheiterten Firmen schon fünf Jahre vor der Insolvenz schlechter sind und sich verschlechtern.
 - Unter historischen Anschaffungskosten liegt der Buchwert der Vorräte meist unter dem Cash-Wert. Die Niederstwertregel kann in der Notlage eine Marktbewertung geben.
+- Das Nettoumlaufvermögen ist das Umlaufvermögen minus die kurzfristigen Verbindlichkeiten. Eine sehr hohe Current Ratio bindet immer mehr Cash darin und kann heißen, dass die Firma das Lager nicht abbaut. Firmen haben ihre Current Ratios gesenkt, um das Nettoumlaufvermögen knapper zu halten.
+- Die erforderliche Finanzierungsdauer, Forderungstage plus Lagertage minus Tage der Lieferantenverbindlichkeiten, schätzt, wie viel Finanzierung das Working Capital braucht. Je länger sie ist, desto größer das kurzfristige Liquiditätsrisiko.
+- Der operative Cashflow zieht die Änderung des Working Capital ab: EBIT mal (1 minus Steuersatz) plus Abschreibungen minus diese Änderung. Das ist der Cashflow aus fortgeführten Geschäften vor Zinsen, nach Steuern und nach dem Working-Capital-Bedarf.
+- Für die Bewertung wird das Working Capital angepasst. Kasse und Anlagen in marktgängigen Wertpapieren werden aus dem Umlaufvermögen herausgerechnet, weil sie eine faire Rendite für risikolose Anlagen erzielen, anders als Vorräte, Forderungen und andere Umlaufwerte. Ausnahme ist Kasse für den täglichen Betrieb oder in einem schlecht entwickelten Bankensystem, und nur wenn es verschwendete Kasse ist, die keine faire Marktrendite erzielt. Dieser Betriebsbedarf ist mit dem Übergang von der Bargeldwirtschaft immer kleiner geworden.
+- Aus den kurzfristigen Verbindlichkeiten werden alle verzinslichen Schulden herausgerechnet, die kurzfristigen Schulden und der im laufenden Jahr fällige Teil der langfristigen Schulden. Diese Schulden gehen in die Kapitalkosten ein und dürfen nicht doppelt zählen.
+- Änderungen des nicht zahlungswirksamen Working Capital sind instabil, große Zunahmen folgen auf große Abnahmen. Damit die Prognose nicht an einem ungewöhnlichen Basisjahr hängt, wird die Änderung an die erwartete Änderung von Umsatz oder Herstellungskosten gekoppelt. Die Quote kommt aus der Historie der Firma oder aus dem Branchenschnitt.
+- Forderungen, Vorräte und Verbindlichkeiten werden getrennt geschätzt, wenn sie sich mit dem Umsatz sehr verschieden entwickeln. Der Preis ist eine größere Zahl von Eingaben. Je weiter die Prognose reicht, desto kleiner wird der Nutzen der Aufspaltung. Für die meisten Firmen ist eine zusammengesetzte Zahl leichter und oft genauer.
+- Eine negative Änderung des nicht zahlungswirksamen Working Capital setzt gebundene Kasse frei und erhöht den Cashflow. Bei aufgedunsenen Vorräten oder zu leichter Kreditvergabe kann das drei, vier oder fünf Jahre anhalten. Danach sind die Ineffizienzen erschöpft, und weitere Senkung schadet Umsatzwachstum und Gewinn. Bei positivem Working Capital sind Rückgänge deshalb nur kurze Zeit tragfähig. Ist das Working Capital effizient geführt, wird die jährliche Änderung als Prozentsatz der zusätzlichen Umsätze geschätzt.
+- Das nicht zahlungswirksame Working Capital in Prozent des Umsatzes streut stark zwischen Branchen und oft innerhalb einer Branche. Für US-Firmen im Januar 2011 zeigt das die Verteilung von Value Line.
+- Fünf Ansätze für die Änderung des zahlungsunwirksamen Working Capital liefern beim Gap bei 10 Prozent Wachstum von Umsatz und Gewinn über fünf Jahre stark verschiedene Beträge.
+- Der Branchendurchschnitt, bei den Specialty Retailern 7,54 Prozent des Umsatzes, passt am ehesten, wenn die Historie des Working Capital volatil und unvorhersehbar ist, und er ist der beste Weg für sehr kleine Firmen, die mit dem Wachstum Skaleneffekte sehen können. Diese Bedingungen gelten für den Gap nicht.
+- Sinkt das zahlungsunwirksame Working Capital, wird Geld frei und der Cashflow steigt. Aufgeblähte Vorräte oder zu leicht vergebener Kredit können so drei, vier oder fünf Jahre positive Cashflows liefern. Sind keine Ineffizienzen mehr übrig, können weitere Senkungen Umsatzwachstum und Gewinn schaden.
+- Bei positivem Working Capital sind Rückgänge nur kurze Zeit tragfähig. Wird das Working Capital effizient gesteuert, sollen die jährlichen Änderungen als Prozentsatz des Umsatzes geschätzt werden.
+- Negatives zahlungsunwirksames Working Capital entsteht, wenn die nicht fremdfinanzierten kurzfristigen Verbindlichkeiten die zahlungsunwirksamen kurzfristigen Aktiva übersteigen. Die Firma nutzt dann Lieferantenkredit als Kapital, besonders wenn diese Lücke mit der Firma wächst. Amazon ist das prominenteste Beispiel.
+- Lieferantenkredit ist in der Regel nicht kostenlos. Späteres Bezahlen kann Skonti und andere Preisnachlässe kosten; diese Kosten sind mit herkömmlicher Kreditaufnahme zu vergleichen.
+- Buchhalter und Ratingagenturen sehen negatives zahlungsunwirksames Working Capital als Ausfallrisiko. Fällt das Rating und steigen die Zinsen, verteuert sich auch das übrige Kapital.
+- Kurzfristig kann Lieferantenkredit weiter genutzt werden. Langfristig soll das zahlungsunwirksame Working Capital nicht immer negativer werden. Irgendwann ist die Änderung null anzusetzen, oder es entsteht Druck, das Working Capital zu erhöhen.
+- Der zweite Teil der Reinvestition sind Investitionen in das zahlungsunwirksame Working Capital, vor allem Vorräte und Forderungen. Zunahmen sind Mittelabflüsse, Abnahmen Mittelzuflüsse. Die Größe schwankt bei den meisten Firmen und ist für die Prognose zu glätten.
+- Zunahmen des Working Capital entziehen der Firma Cash, Abnahmen erhöhen den Cashflow für die Eigenkapitalgeber. Es zählen nur Änderungen des nicht zahlungswirksamen Working Capital.
+- Schnell wachsende Firmen in Branchen mit hohem Working-Capital-Bedarf, etwa der Handel, haben typischerweise große Zunahmen des Working Capital.
+- Die Eigenkapitalreinvestition enthält die Änderung des nicht zahlungswirksamen Working Capital. In der Kurzform wird sie mit (1 minus Schuldenquote) multipliziert.
+- Ein zu hohes Working Capital in Prozent des Umsatzes drückt den Wert im konstanten FCFE-Modell. Die Abhilfe ist eine Normalisierung mit historischen Durchschnitten. Eine negative Quote bläht den Wert auf und ist auf null zu setzen.
+- Die Änderung des nicht zahlungswirksamen Working Capital gehört zur Reinvestition und wird im Free Cashflow to Equity abgezogen. Im Free Cashflow to the Firm wird die Änderung des Working Capital ebenfalls abgezogen.
+- Sind die Änderungen des Working Capital über mehrere Jahre volatil, wird die Änderung normalisiert: nicht zahlungswirksames Working Capital in Prozent des Umsatzes mal die Umsatzänderung.
+- Keine Working-Capital-Änderung zusammen mit Investitionsausgaben gleich Abschreibung bedeutet null Reinvestition und ist mit ewigem Wachstum des operativen Gewinns nicht vereinbar.
+- Ein zu niedriger Wert im zwei- oder dreistufigen FCFE-Modell kommt oft daher, dass das Working Capital in Prozent des Umsatzes zu hoch ist, um haltbar zu sein. Die Abhilfe ist eine Quote näher am Branchendurchschnitt.
+- Kasse, die der Betrieb braucht und die keine faire Marktrendite verdient, gehört zu den Working-Capital-Anforderungen und ist keine zusätzliche Wertquelle.
+- Kasse und kassennahe Anlagen über diesem operativen Bedarf sind nichtoperative Assets und werden zum Wert der operativen Assets addiert.
+- Wie viel operative Kasse nötig ist, hängt von der Firma und von der Wirtschaft ab. Ein kleiner Händler in einem Schwellenland, in dem Barzahlung häufiger ist als Kartenzahlung, kann einen erheblichen operativen Kassenbestand brauchen. Ein Hersteller in einem entwickelten Markt braucht unter Umständen gar keine operative Kasse.
+- Verzinst sich die Kasse und entspricht der Zins einer fairen Rendite, zählt sie nicht zum Working Capital. Sie zählt zu den nichtoperativen Assets und bleibt von der Bewertung der operativen Assets getrennt. Bei Anlagen in Treasury Bills ist der risikofreie Satz diese faire Rendite.
+- Die Reinvestition umfasst Nettoinvestitionsausgaben und Working Capital. Beide sind bei Finanzfirmen schwer zu messen, und ohne sie lassen sich die Cashflows nicht schätzen.
+- Wird Working Capital als Umlaufvermögen minus kurzfristige Verbindlichkeiten gefasst, fällt ein großer Teil der Bankbilanz in eine der beiden Seiten. Änderungen dieser Größe können groß und volatil sein und keinen Bezug zur Reinvestition für künftiges Wachstum haben.
+- Der Free Cashflow to Equity zieht die Änderung des nicht liquiden Working Capital ab. Lässt sich diese Änderung nicht schätzen, lässt sich der Free Cashflow to Equity in dieser Definition nicht schätzen.
+- Das Noncash Working Capital ist die Differenz aus zahlungsmittelfreien Umlaufvermögen, in der Regel Vorräte und Forderungen, und dem nicht fremdfinanzierten Teil der kurzfristigen Verbindlichkeiten, in der Regel Verbindlichkeiten aus Lieferungen und Leistungen.
+- In dieses Working Capital gebundenes Geld ist festgelegt. Zunahmen sind Mittelabflüsse, Abnahmen Mittelzuflüsse. Bei Händlern und Dienstleistern kann das Noncash Working Capital die Cashflows stärker belasten als die klassischen Investitionsausgaben.
+- Das Noncash Working Capital in Prozent des Umsatzes zu senken, soll Cashflows und Wert heben. Das setzt voraus, dass keine negativen Folgen entstehen. Firmen halten Vorräte und gewähren Kredit, weil sie so mehr verkaufen. Gehen dadurch Umsätze verloren, kann der Nettoeffekt auf den Wert negativ sein.
+- Technik hilft, Vorräte sowie Käufe und Verhalten der Kunden zu verfolgen. Mit Value-Chain-Management hat Walmart Wege gefunden, die Working-Capital-Investitionen zu senken und die Cashflows zu steigern.
+- In der Value-Enhancement-Chain steht die Senkung des Net-Working-Capital-Bedarfs bei den Maßnahmen mit wahrscheinlichem Nutzen in naher oder mittlerer Frist: Vorräte und Forderungen senken oder Verbindlichkeiten aus Lieferungen und Leistungen erhöhen.
 
 ## Funktionsweise
 
+- Die Reinvestitionsquote enthält die Änderung des zahlungsunwirksamen Working Capital im Zähler, zusammen mit der Nettoinvestitionsausgabe.
+- Das wieder investierte Eigenkapital enthält die Änderung des Working Capital und zieht den Saldo der Nettoschulden ab.
+- Die Umsatz-Kapital-Relation deckt auch Working Capital: die Zusatzinvestition für das Umsatzwachstum kann interne Projekte, Übernahmen oder Working Capital sein.
+- Eine negative Reinvestitionsquote entsteht, wenn die Abschreibung die Investitionsausgaben übersteigt oder das Working Capital im Jahresverlauf stark sinkt. Oft ist das vorübergehend und wird durch einen Mehrjahres- oder Branchendurchschnitt ersetzt.
+- Ein alternativer Weg, die Cashflows junger Firmen zu schätzen, sind Branchenschnitte der Reinvestitionsquoten, aufgeteilt in Investitionen und Working-Capital-Bedarf.
+- Bei Tesla wird die künftige Reinvestition nicht in Investitionen, Forschung und Entwicklung, Akquisitionen und Working Capital zerlegt, weil zu wenig darüber bekannt ist, wie die Firma sich entwickelt. Das Umsatz-Kapital-Verhältnis bündelt den gesamten zusätzlichen Kapitaleinsatz je zusätzlichem Umsatzdollar.
 
 ## Voraussetzungen
 
@@ -95,9 +140,16 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Fünf Prognoseregeln. Die Vorjahresänderung mit der Wachstumsrate fortschreiben ist am wenigsten geeignet. Die Quote des letzten Jahres auf künftige Umsatzänderungen ist besser, schwankt aber selbst von Jahr zu Jahr. Die marginale Quote, Änderung des Working Capital geteilt durch Änderung des Umsatzes, passt, wenn das neue Wachstum andere Bereiche trifft als die Vergangenheit. Die historische Durchschnittsquote glättet und passt nicht bei einem Trend. Der Branchenschnitt passt bei volatiler eigener Historie und bei sehr kleinen Firmen, die mit dem Wachstum Skaleneffekte erwarten.
+- Firmen, die früher zu viel Working Capital aufgebaut haben, können Jahre davon zehren, wenig reinvestieren und höhere Cashflows zeigen. Die negative Quote wird genutzt, bis die Ressourcen effizient eingesetzt sind; danach richtet sich die Quote nach dem erwarteten Wachstum.
+- Liquidiert sich eine Firma über die Zeit, ersetzt sie Anlagen nicht und baut Working Capital ab. Die negative Quote bleibt, das erwartete Wachstum wird negativ und die Gewinne sinken.
+- Im FCFF wird die Änderung des Working Capital abgezogen. In der Reinvestition ist es die Änderung des non-cash Working Capital.
+- Im stabilen Wachstum soll die Änderung des Working Capital in der Regel nicht negativ sein. Ein Rückgang ist ein Zahlungsmittelzufluss und kurzfristig möglich, als ewige Annahme aber gefährlich.
+- Bis zum logischen Ende getrieben, drückt eine dauerhaft negative Änderung das Nettoumlaufvermögen auf eine sehr große, potenziell unendliche negative Zahl.
 
 ## Risiken und Grenzen
 
+- Bläht sich das Working Capital auf, während Umsatz und Gewinn steigen, kann das Firmen zeigen, die Umsatz erzeugen, indem sie den eigenen Kunden Kredit geben. Für sich allein ist das noch kein Grund, dem Gewinn zu misstrauen. Zusammen mit anderen Warnzeichen im Gewinnausweis verlangt es höhere Prüfung.
 
 ## Beispiele
 
@@ -112,6 +164,32 @@ aktualisiert: 2026-11-29
 - 2008 standen Lieferantenverbindlichkeiten von 11.492 Millionen Dollar, abgegrenzte Schulden von 4.323 Millionen und passive Serviceerlöse von 5.260 Millionen Forderungen aus Lieferungen von 5.961 Millionen, Finanzierungsforderungen von 2.139 Millionen und Vorräten von 1.180 Millionen gegenüber.
 - Das angesetzte betriebliche Working Cash beträgt in beiden Jahresvergleichen 40 Millionen Dollar.
 - 2011 waren die passiven Serviceerlöse auf 6.676 Millionen Dollar gestiegen, die Vorräte auf 1.301 Millionen, die Finanzierungsforderungen auf 4.442 Millionen, der Goodwill auf 4.365 Millionen, während die Sachanlagen auf 1.953 Millionen gesunken waren.
+- Marks and Spencer: Working Capital 1.221 Millionen im Jahr 1999 und 1.467 Millionen im Jahr 2000, nicht zahlungswirksames Working Capital 1.648 Millionen und 1.949 Millionen. Das nicht zahlungswirksame liegt in beiden Jahren höher und ist das bessere Maß der gebundenen Kasse. Im Jahr 2000: Kasse 301, Wertpapiere 386, Forderungen 2.186, Vorräte 475, sonstiges Umlaufvermögen 281, Umlaufvermögen gesamt 3.629, ohne Kasse und Papiere 2.942. Verbindlichkeiten aus Lieferungen 219, kurzfristige Schulden 1.169, sonstige kurzfristige Verbindlichkeiten 774, Summe 2.162, ohne verzinsliche Schulden 993.
+- Die Gap zum Januar 2001: Vorräte 1.904 Millionen Dollar, sonstige nicht zahlungswirksame Umlaufwerte 335 Millionen, Verbindlichkeiten aus Lieferungen 1.067 Millionen, sonstige unverzinsliche kurzfristige Verbindlichkeiten 702 Millionen, nicht zahlungswirksames Working Capital 1.904 plus 335 minus 1.067 minus 702 gleich 470 Millionen Dollar. Vorjahr 163 Millionen bei Umsatz 11.635 Millionen, aktuelles Jahr Umsatz 13.673 Millionen. Quoten 1,40 Prozent und 3,44 Prozent des Umsatzes, marginale Quote 307 geteilt durch 2.038 gleich 15,06 Prozent. Schnitt 1997 bis 2000: 4,5 Prozent. Spezialhändler: 7,54 Prozent.
+- Bei 10 Prozent Umsatzwachstum der Gap beträgt die Umsatzänderung im ersten Jahr 1.367,30 Millionen Dollar. Die geschätzte Zunahme des nicht zahlungswirksamen Working Capital beträgt 337,70 Millionen bei Fortschreibung der Vorjahresänderung, 47,00 Millionen bei 3,44 Prozent, 205,97 Millionen bei 15,06 Prozent, 61,53 Millionen bei 4,5 Prozent und 103,09 Millionen bei 7,54 Prozent.
+- Abbau von 10 Prozent auf 6 Prozent des Umsatzes über vier Jahre, danach 6 Prozent jeder zusätzlichen Umsätze. Ausgangsumsatz 1 Milliarde Dollar, Wachstum 10 Prozent jährlich über 15 Jahre. Nach dem Abbau der Ineffizienz ist die weitere Änderung an den Mehrumsatz gekoppelt.
+- Gap, Ausgangsumsatz 13.673, danach 15.040,30, 16.544,33, 18.198,76, 20.018,64 und 22.020,50. Die Umsatzänderungen sind 1.367,30, 1.504,03, 1.654,43, 1.819,88 und 2.001,86. Die laufende Quote 3,44 Prozent ergibt Working-Capital-Änderungen von 47, 51,70, 56,87, 62,56 und 68,81. Die Grenzquote 15,06 Prozent ergibt 205,97, 226,56, 249,22, 274,14 und 301,56. Der historische Durchschnitt 4,50 Prozent ergibt 61,53, 67,68, 74,45, 81,89 und 90,08. Der Branchendurchschnitt 7,54 Prozent ergibt 103,09, 113,40, 124,74, 137,22 und 150,94.
+- Ein weiterer Ansatz lässt die Dollaränderung mit 10 Prozent wachsen: 307, 337,70, 371,47, 408,62, 449,48 und 494,43.
+- Ausgangsumsatz 1 Milliarde Dollar, Wachstum 10 Prozent, Quote des zahlungsunwirksamen Working Capital über vier Jahre von 10 auf 6 Prozent, danach 6 Prozent des zusätzlichen Umsatzes. Umsätze 1.000, 1.100, 1.210, 1.331, 1.464,10 und 1.610,51 Millionen Dollar, Quoten 10, 9, 8, 7, 6 und 6 Prozent, Bestände 100, 99, 96,80, 93,17, 87,85 und 96,63 Millionen. Die Änderungen sind −1,00, −2,20, −3,63, −5,32 und +8,78 Millionen Dollar.
+- Sony 2010: die Änderung des Working Capital ist −15 Milliarden Yen, neben einer Nettoinvestition von −33 und einer Nettoschuldentilgung. Die Eigenkapital-Reinvestitionsquote wird −26,91 Prozent.
+- Tata Motors, Millionen Rupien: die Working-Capital-Änderungen 2005 bis 2009 sind 4.410, 23.191, 4.520, −37.137 und 957, im Aggregat −8.469.
+- Disney 2001 bis 2010: Die Änderung des nicht zahlungswirksamen Working Capital summiert sich auf 1.052 Millionen Dollar. Sie wechselt das Vorzeichen, darunter minus 136 Millionen 2006, minus 109 Millionen 2009 und plus 308 Millionen 2010.
+- Volkswagen 2010: Das nicht zahlungswirksame Working Capital stieg um 423 Millionen Euro und geht in die Reinvestitionsquote von 20,41 Prozent ein.
+- Das Zahlenbeispiel zum Endjahr unterstellt kein Working Capital und keine Schulden. Der Free Cashflow to Equity in Jahr 5 ist dann 6,22 plus 2,49 minus 4,98 Dollar, also 3,73 Dollar.
+- Nestlé: nicht zahlungswirksames Working Capital 5.818 Millionen Franken oder 149,74 Franken je Aktie, Änderung 368 Millionen Franken oder 9,47 Franken je Aktie. In der Prognose wächst das Working Capital mit 7,27 Prozent mit dem Gewinn.
+- Tsingtao: Das Working Capital fiel 2000 um 1,2 Millionen Yuan, die vier Jahre davor waren volatil. Die normalisierte Änderung ist (180 geteilt durch 2.253) mal (2.253 minus 1.598), also 52,3 Millionen Yuan. Die normalisierte Reinvestition ist 183,3 Millionen Yuan.
+- Coca-Cola 2010: Die Änderung des Working Capital von 335 Millionen Dollar geht in die Eigenkapital-Reinvestitionsquote ein.
+- Bei Nestlé ergibt keine Working-Capital-Änderung zusammen mit Investition gleich Abschreibung einen Endwert von 6.962,57 statt 5.105,88 Franken je Aktie und einen um etwa 22 Prozent höheren Aktienwert.
+- Telesp 2010: Anstieg des Working Capital 1.119 Millionen Real, der in den FCFF von 1.617 Millionen eingeht.
+- In der Reinvestitionsrechnung von Target 2010 steht eine Änderung des non-cash Working Capital von 332 Millionen Dollar neben Investitionen 2.129, Abschreibung 2.084 und der Änderung des Barwerts der Leasingverpflichtungen.
+- Bei Dana wächst die Änderung des Working Capital mit derselben Rate wie der operative Gewinn, 15 Prozent: von 16,00 Millionen Dollar im laufenden Stand über 18,33, 21,08, 24,24 und 27,87 auf 32,05 Millionen Dollar im fünften Jahr. Sie wird neben dem Netto-Investitionsaufwand vom EBIT nach Steuern abgezogen, um den Free Cashflow an die Firma zu erhalten.
+- Hyundai: Das nicht zahlungswirksame Working Capital beträgt aktuell 341 Milliarden Won und wächst mit dem operativen Ergebnis. Die Änderung des Working Capital in den Jahren 1 bis 6 beträgt 34,11, 37,52, 41,27, 45,40, 49,94 und 54,93 Milliarden Won und wird neben Investitionen und nach Addition der Abschreibung vom EBIT nach Steuern abgezogen.
+- Tesla 2010: Das nicht zahlungswirksame Working Capital stieg von 11,62 auf 22,94 Millionen Dollar. Die Reinvestition ist Investitionen minus Abschreibung plus diese Änderung, 105,41 minus 10,62 plus 11,32 gleich 106,11 Millionen Dollar.
+- Angelos Stores: Nachsteuer-Betriebsgewinn 10 Millionen auf 200 Millionen Umsatz, Noncash Working Capital 40 Millionen, also 20 Prozent des Umsatzes. Bei 3 Prozent Wachstum ist die erwartete Änderung (40 geteilt durch 200) mal (200 mal 0,03), also 1,2 Millionen. Ein erheblicher Teil der Reinvestition kommt aus diesen 20 Prozent.
+- Sinkt die Quote von 20 auf 10 Prozent, entsteht sofort ein positiver Cashflow von 20 Millionen, weil das Working Capital von 40 auf 20 Millionen fällt, und der laufende FCFF steigt von 7,04 auf 7,64 Millionen. Der Firmenwert steigt von 100,57 auf 129,14 Millionen, gerechnet als 7,64 geteilt durch (0,10 minus 0,03) plus die sofortigen 20 Millionen, unter der Annahme, Umsatz und Wachstum blieben unverändert.
+- Bei SAP ist die Änderung des Working Capital minus 19, also ein Abbau, neben Nettoinvestitionsausgaben von 831. Zusammen ergibt das die Reinvestition von 812 auf einem Nachsteuer-Betriebsgewinn von 1.414.
+- Bei Blockbuster ist die Änderung des Working Capital plus 4 neben Nettoinvestitionsausgaben von 39. Die Reinvestition ist 43.
+- Furniture Depot hat ein Noncash Working Capital von 1 Milliarde Dollar bei 5 Milliarden Umsatz, einen Nachsteuer-Betriebsgewinn von 250 Millionen, Nettoinvestitionsausgaben von 100 Millionen, ewiges Wachstum von 5 Prozent und Kapitalkosten von 9 Prozent. Die Aufgabe betrachtet eine Halbierung des Working-Capital-Bedarfs und daneben den Fall, dass das Gewinnwachstum dadurch auf 4,75 Prozent fällt.
 
 ## Unterschiedliche Quellenpositionen
 

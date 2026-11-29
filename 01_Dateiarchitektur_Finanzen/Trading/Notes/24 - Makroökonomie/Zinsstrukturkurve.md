@@ -90,6 +90,18 @@ aktualisiert: 2026-11-29
 - Trotz des Hilfspakets blieb die griechische Renditekurve invers, und die Renditen stiegen weiter. Eine inverse Kurve zeigt typischerweise eine hohe Ausfallwahrscheinlichkeit an.
 - Die spanische zehnjährige Rendite stieg auf 7 Prozent und ist auf diesem Niveau nicht tragbar.
 - Die Outright Monetary Transactions zielen auf Laufzeiten von einem bis drei Jahren und haben keine Größengrenze.
+- Ein Papier ist nur risikofrei, wenn es weder Ausfall- noch Wiederanlagerisiko hat. Für einen Fünfjahreshorizont ist der risikofreie Satz die erwartete Rendite einer ausfallfreien fünfjährigen Nullkuponanleihe des Staates. Ein sechsmonatiger Treasury Bill ist ausfallfrei, aber nicht risikofrei, weil der Satz in sechs Monaten unbekannt ist. Auch eine fünfjährige Kuponanleihe ist nicht risikofrei, weil die Kupons zu heute nicht bekannten Sätzen wieder angelegt werden.
+- Die puristische Sicht verlangt für jede Laufzeit einen eigenen risikofreien Satz und damit verschiedene erwartete Renditen. Der Barwerteffekt laufzeitspezifischer Sätze ist bei gutartigen Zinsstrukturen aber klein.
+- Gutartig heißt eine steigende Zinskurve, bei der die langfristigen Sätze höchstens 2 bis 3 Prozentpunkte über den kurzfristigen liegen. Bei sehr großen Abständen in die eine oder andere Richtung soll man bei den laufzeitspezifischen risikofreien Sätzen bleiben.
+- Als praktischer Kompromiss wird die Duration des ausfallfreien Papiers an die Duration der Cashflows angepasst. In der Investitionsrechnung liegen diese Durationen meist zwischen 3 und 10 Jahren. In der Bewertung, bei unterstellter unendlicher Lebensdauer der Firma, liegen sie oft deutlich über 10 Jahren und steigen mit dem erwarteten Wachstum.
+- In entwickelten Märkten, in denen der Staat wenigstens bei Schulden in eigener Währung als ausfallfrei gilt, ist der risikofreie Satz für lange Analysen der langfristige Staatsanleihesatz und für kurze Analysen der kurzfristige Staatssatz.
+- Die historische Risikoprämie muss dasselbe Staatspapier verwenden wie der risikofreie Satz. Für langfristige US-Analysen ist das die Überschussrendite der Aktien über Treasury Bonds, nicht über Treasury Bills.
+- Die US-Zinskurve war in den meisten der vergangenen sieben Jahrzehnte steigend. Die Aktienprämie fällt deshalb größer aus, wenn sie gegen kürzere Staatspapiere wie Treasury Bills gerechnet wird.
+- Neben dem Niveau der T-Bond-Sätze beeinflusst die Zinsstruktur das Kurs-Gewinn-Verhältnis. In der Regression der S&P-500-Gewinnrendite 1960 bis 2010 senkt jeder zusätzliche Prozentpunkt Abstand zwischen T-Bond- und T-Bill-Satz die Gewinnrendite um 0,3655 Prozentpunkte. Die Gleichung lautet EP gleich 0,0261 plus 0,6869 mal T-Bond-Satz minus 0,3655 mal (T-Bond-Satz minus T-Bill-Satz), R² 0,478, t-Wert des Spread-Koeffizienten 1,50.
+- Flachere oder negativ geneigte Zinskurven gehen mit niedrigeren Kurs-Gewinn-Verhältnissen einher, nach oben geneigte mit höheren. Das wirkt auf den ersten Blick überraschend. Die Steigung der Zinskurve war zumindest in den USA ein Frühindikator des Wirtschaftswachstums, eine stärker aufwärts geneigte Kurve ging mit höherem Wachstum.
+- Im Juli 2000 betrug die Korrelation der Länder-KGVs mit dem Abstand zwischen langem und kurzem Zins plus 0,70, die mit dem Zehnjahreszins minus 0,73. Die Querschnittsregression lautet PE gleich 42,62 minus 360,9 mal Zehnjahreszins plus 846,61 mal (Zehnjahreszins minus Zweijahreszins), R² 59 Prozent.
+- Die Abstände von Zehnjahres- minus Zweijahreszins im Juli 2000 betrugen unter anderem im Vereinigten Königreich minus 0,08 Prozent, in Deutschland plus 0,26 Prozent, in Frankreich plus 0,37 Prozent, in Japan plus 1,27 Prozent, in den USA minus 0,20 Prozent und in Australien minus 0,04 Prozent.
+- Anfang 2011 stand der T-Bill-Satz bei 0,13 Prozent und der T-Bond-Satz bei 3,29 Prozent. Damodaran setzt in die Prognose EP gleich 0,026 plus 0,6869 mal 0,0329 minus 0,3655 mal 0,0013 gleich 0,0481, das zugehörige KGV ist 20,77, gegen ein tatsächliches S&P-500-KGV von 15.
 
 ## Funktionsweise
 
@@ -98,6 +110,9 @@ aktualisiert: 2026-11-29
 - Tabelle 8.2 führt ihn als Duration Spread (10 Year minus 3 Month) mit dem Kürzel DURSPD und der Nummer 39.
 - Dieselbe Fallstudie verwandelte die Dreimonats-T-Bill-Rendite und die Zehnjahres-Treasury-Rendite über den Kehrwert in preisähnliche Reihen, neben den Renditen von Moodys AAA- und BAA-Anleihen.
 - Im Arbitrage-Pricing-Modell entsteht die lineare Beziehung zu diesen Faktoren, weil Arbitrageure nach risikolosen Gelegenheiten mit einem Investment von null suchen.
+- Fehlt eine gehandelte lange Lokalwährungskurve, liefern Forwards und Futures über die Zinsparität einen Satz. Bei einem Kassakurs von 38,10 Baht je Dollar, einem Zehnjahres-Forward von 61,36 und einem zehnjährigen US-Treasury-Satz von 5 Prozent ergibt sich ein zehnjähriger thailändischer risikofreier Satz von 10,12 Prozent. Formel: Forward gleich Kassa mal (1 plus thailändischer Zins) hoch t geteilt durch (1 plus US-Zins) hoch t.
+- Existiert nur ein Einjahres-Forward, wird der Einjahres-Lokalzins herausgerechnet, der Aufschlag über den einjährigen Treasury Bill auf die langfristige Treasury Bond gelegt. Mit Forward 39,95, einjährigem US-Satz 4 Prozent, thailändischem Einjahressatz 9,04 Prozent und Aufschlag 5,04 Prozent auf 5 Prozent zehnjährige US-Rendite folgen 10,04 Prozent auf zehn Jahre.
+- Die größte Grenze dieses Weges: Forwards über ein Jahr hinaus sind in vielen Schwellenmärkten schwer zu bekommen, gerade dort, wo man sie bräuchte.
 
 ## Voraussetzungen
 
@@ -110,6 +125,7 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- Auch Staaten sind nicht immer nominal risikofrei. Die Annahme scheitert, wenn eine Regierung Ansprüche früherer Regime nicht anerkennt oder in fremder Währung schuldet. In vielen Schwellenländern und einigen entwickelten Märkten trauen Anleger dem Staat einen Ausfall sogar bei lokalen Schulden zu, und manche Staaten leihen sich langfristig nicht in eigener Währung.
 
 ## Beispiele
 

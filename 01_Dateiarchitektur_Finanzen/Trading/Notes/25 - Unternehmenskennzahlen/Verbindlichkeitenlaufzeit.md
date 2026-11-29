@@ -22,6 +22,8 @@ aktualisiert: 2026-11-29
 
 ## Kernaussagen
 
+- Der Umschlag der Lieferantenverbindlichkeiten ist der Einkauf geteilt durch die durchschnittlichen Verbindlichkeiten. Die ausstehenden Tage sind 365 geteilt durch diesen Umschlag.
+- Diese Tage werden von der Summe aus Forderungs- und Lagertagen abgezogen. Sie verkürzen die erforderliche Finanzierungsdauer und damit das kurzfristige Liquiditätsrisiko.
 
 ## Funktionsweise
 

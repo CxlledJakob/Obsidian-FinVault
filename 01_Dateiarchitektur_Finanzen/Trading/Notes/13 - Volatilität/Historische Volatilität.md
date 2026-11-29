@@ -62,6 +62,17 @@ aktualisiert: 2026-11-29
 - USD/RUB: 6,1 Prozent, 8,6 Prozent, 0,71. EUR/RUB: 6,2 Prozent, 6,2 Prozent, 1,00. JPY/RUB: 6,2 Prozent, 13,2 Prozent, 0,47. GBP/RUB: 5,8 Prozent, 7,0 Prozent, 0,83.
 - Commodities haben eine höhere Volatilität als Devisen, Aktien und Festzins, und ihre Renditen waren höher. Die hohe Volatilität schreckt manche ab, relativ gesehen ist die Sharpe Ratio aber attraktiv.
 - Von 1970 bis 2006, annualisierte monatliche stetige Renditen, betrugen Durchschnittsrendite und Volatilität bei Aktien 10,39 und 15,20, bei Anleihen 8,42 und 10,34, bei Cash 5,82 und 0,82 und beim S&P GSCI 10,89 und 18,50. Quelle: Goldman Sachs, Commodities as an Asset Class, 28. Juli 2007.
+- Erwartete Renditen und Varianzen werden in der Praxis fast immer aus vergangenen Renditen geschätzt. Das unterstellt, dass vergangene Verteilungen künftige anzeigen. Haben sich die Eigenschaften der Anlage stark geändert, sind die historischen Schätzer keine guten Risikomaße.
+- Folgen die Preise einer Power-Law-Verteilung, ist die Standardabweichung kein gutes Risikomaß und keine gute Basis für Wahrscheinlichkeiten. Volatilität und davon abgeleitete Maße wie das Beta unterschätzen das Risiko großer Bewegungen.
+- Anlagen mit höherem Power-Law-Exponenten sind weniger riskant, weil Extremwerte seltener werden. Ein Exponent zwischen 0 und 2 erzeugt Extreme häufiger als eine Normalverteilung. Zwischen 1 und 2 entstehen stabile Pareto-Verteilungen mit unendlicher Varianz.
+- Bei einer Normalverteilung mit 15 Prozent Standardabweichung und 10 Prozent Durchschnittsrendite im Jahr wird eine Rendite über 40 Prozent nur einmal in 44 Jahren erwartet, über 55 Prozent einmal in 740 Jahren und über 85 Prozent einmal in 3,5 Millionen Jahren. Tatsächlich werden diese Schwellen viel häufiger überschritten.
+- Bei einem Power-Law-Exponenten von 2 liegt eine Rendite über 25 Prozent einmal in 6 Jahren, über 50 Prozent einmal in 24 Jahren und über 100 Prozent einmal in 96 Jahren. Verdoppelt sich die Renditeschwelle, vervierfacht sich der Abstand.
+- Fama schätzte 1965 den Exponenten für Aktien auf 1,7 bis 1,9. Spätere Studien finden höhere Exponenten an Aktien- und Devisenmärkten. Gabaix, Gopikrishnan, Plerou und Stanley untersuchen 2003 in Nature 500 Aktien von 1929 bis 1987 und kommen auf einen Exponenten der Aktienrenditen von etwa 3.
+- Die Varianz im Black-Scholes-Modell ist eine Jahresvarianz der Logarithmen der Assetpreise. Bei serieller Korrelation von null sind Varianzen linear in der Zeit: eine aus Monatspreisen geschätzte Varianz wird mit 12 annualisiert, eine aus Wochenpreisen mit 52.
+- Die jährliche Standardabweichung der US-Aktienkurse von 1926 bis 2010 beträgt 20 Prozent. Daraus folgen die Standardfehler der historischen Risikoprämie: 5 Jahre 20 geteilt durch Wurzel 5 gleich 8,94 Prozent, 10 Jahre 6,32 Prozent, 25 Jahre 4,00 Prozent, 50 Jahre 2,83 Prozent. Für vernünftige Standardfehler braucht es sehr lange Renditehistorien; bei 10 und 20 Jahren ist der Standardfehler fast so groß wie oder größer als die Prämie selbst.
+- Diese Standardfehler sind wahrscheinlich zu niedrig, weil sie unkorrelierte Jahresrenditen unterstellen. Empirisch sind Renditen über die Zeit korreliert, der Standardfehler also größer.
+- Tabelle 7.4, Dimson, Marsh und Staunton, Credit Suisse Global Investment Returns Sourcebook 2011, 1970 bis 2010, Aktien minus langfristige Staatsanleihen, geometrisches Mittel, arithmetisches Mittel, Standardfehler und Standardabweichung in Prozent: Australien 5,9, 7,8, 1,9, 19,8; Belgien 2,5, 4,9, 2,0, 21,4; Kanada 3,7, 5,3, 1,7, 18,2; Dänemark 2,0, 3,4, 1,6, 17,2; Finnland 5,6, 9,2, 2,9, 30,3; Frankreich 3,2, 5,6, 2,2, 22,9; Deutschland 5,4, 8,8, 2,7, 28,4; Irland 2,9, 4,9, 1,9, 19,8; Italien 3,7, 7,2, 2,8, 29,6; Japan 5,0, 9,1, 3,1, 32,8; Niederlande 3,5, 5,8, 2,1, 22,2; Neuseeland 3,8, 5,4, 1,7, 18,1; Norwegen 2,5, 5,5, 2,7, 28,0; Südafrika 5,5, 7,2, 1,9, 19,6; Spanien 2,3, 4,3, 2,0, 20,8; Schweden 3,8, 6,1, 2,1, 22,3; Schweiz 2,1, 3,6, 1,7, 17,6; Großbritannien 3,9, 5,2, 1,6, 17,0; USA 4,4, 6,4, 1,9, 20,5; Welt ohne USA 3,8, 5,0, 1,5, 15,5; Welt 3,8, 5,0, 1,5, 15,5.
+- Der Standardfehler jeder Schätzung in Tabelle 7.4 ist hoch, obwohl der Zeitraum sehr lang ist. In Schwellenländer-Aktienmärkten mit kurzer Historie und sehr großen jährlichen Standardabweichungen ist das Rauschen noch größer.
 
 ## Funktionsweise
 
@@ -70,6 +81,11 @@ aktualisiert: 2026-11-29
 - Mit Stichprobenmittel r̄ und Stichproben-Standardabweichung sr gilt σ̂ = sr/√Δ; der Standardfehler dieser Schätzung ist ungefähr σ̂/√(2n).
 - Der Drift wird geschätzt als µ̂ = r̄/Δ + σ̂²/2 = r̄/Δ + sr²/(2Δ); r̄ und sr sind konsistente Schätzer von Mittel und Standardabweichung der Rendite.
 - Ist rt seriell korreliert oder folgt der Preis nicht der geometrischen Brownschen Bewegung, sind andere Schätzverfahren für Drift und Volatilität nötig.
+- Die Varianz wird aus den Logarithmen der Assetpreise geschätzt und lässt sich annualisieren, weil Varianzen linear in der Zeit sind, wenn die serielle Korrelation null ist.
+- Werden Monatspreise verwendet, wird die Varianz mit 12 multipliziert; werden Wochenpreise verwendet, wird sie mit 52 multipliziert.
+- Die ins Black-Scholes-Modell eingegebene Varianz muss eine annualisierte Varianz sein.
+- Die relative Standardabweichung eines Landes ist seine Aktienstandardabweichung geteilt durch die der USA und skaliert die US-Prämie zur gesamten Länderaktienprämie. Indonesien 35 Prozent gegen USA 20 Prozent, bei 4,31 Prozent US-Prämie, ergibt 7,54 Prozent.
+- Für den gemischten Länderaufschlag wird die Aktienvolatilität an der Volatilität der Staatsanleihe gemessen. Brasilien: 17,65 Prozent Aktien gegen 7,32 Prozent dollardenominierte Anleihe.
 
 ## Voraussetzungen
 
@@ -90,6 +106,9 @@ aktualisiert: 2026-11-29
 - Die historische Volatilität des S&P 500 ist auf allen gezeigten Maßen gefallen, und das führt zu niedrigen VaR-Werten.
 - Die Volatilitäten könnten von den aktuellen Niveaus leicht auf das Dreifache steigen. Ändern sich die Volatilitäten zugleich mit den Korrelationen, was äußerst wahrscheinlich ist, ist die Unterschätzung des VaR aus den Korrelationen nur der Anfang.
 - Volatilität und Korrelationen, gemessen während ein gemeinsamer Trade aufgebaut wird, sind fast sicher zu niedrig.
+- Optionswerte aus der historischen Varianz können von den Marktpreisen abweichen; die Varianz ist der einzige Black-Scholes-Input, über den Anleger erheblich uneins sein können.
+- Sehr riskante, aber illiquide Schwellenmärkte können niedrige Standardabweichungen ausweisen; die darauf gestützte Prämie unterschätzt das Aktienrisiko. Zusätzlich verzerrt die Währung, solange die USA in Dollar und das andere Land in Landeswährung gemessen werden.
+- Jeremy Siegel, Stocks for the Very Long Run (McGraw-Hill, 2007), stellt fest, dass die Standardabweichungen der Aktienmärkte mit dem Zeithorizont tendenziell sinken.
 
 ## Beispiele
 
@@ -98,6 +117,11 @@ aktualisiert: 2026-11-29
 - Für Cisco Systems 2007 beträgt die aus den Tages-Logrenditen geschätzte Standardabweichung 27,5 Prozent pro Jahr, bei einer geschätzten erwarteten Logrendite von −0,94 Prozent pro Jahr.
 - Die Stichproben-Standardabweichung der stetig verzinsten Tagesrendite des Wechselkurses D-Mark/US-Dollar betrug im Juni 1997 etwa 0,53 Prozent und wird dort als Volatilität in die VaR-Rechnung eingesetzt.
 - Für die täglichen IBM-Logrenditen 1997 gibt Übung 6.3 eine durchschnittliche Rendite von 0,00131 und eine Stichproben-Standardabweichung von 0,02215 an, bei 252 Handelstagen.
+- Cisco Systems, 6. März 2001: die Standardabweichung aus den wöchentlichen Kursen des vorangegangenen Jahres beträgt 11,23 Prozent, die daraus angegebene annualisierte Standardabweichung 81 Prozent.
+- Mit dieser historischen Standardabweichung von 81 Prozent wird der Cisco-Call mit Strike 15 Dollar auf 1,87 Dollar geschätzt, während er am Markt bei 2 Dollar liegt.
+- AT&T, 6. März 2001: die annualisierte Standardabweichung der Log-Aktienkurse aus vergangenen Kursen wird auf 60 Prozent geschätzt.
+- Avatek, März 2001: die Standardabweichung der ln(Aktienkurse) beträgt 93 Prozent.
+- Im Aufgabenbeispiel Microsoft beträgt die Standardabweichung der ln(Aktienkurse) auf Basis historischer Daten 30 Prozent, bei Merck 20 Prozent, bei Go Video 60 Prozent und beim NYSE Composite Index 15 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

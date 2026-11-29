@@ -18,6 +18,7 @@ aktualisiert: 2026-11-29
 
 ## Kurzdefinition
 
+- Warrants sind von der Firma begebene Call-Optionen, entweder als Teil der Managementvergütung oder zur Eigenkapitalaufnahme.
 
 ## Kernaussagen
 
@@ -88,6 +89,37 @@ aktualisiert: 2026-11-29
 - Empirisch geht ein großer Teil des Fusionswerts an die Aktionäre der übernommenen Firma. Deren Kurse steigen oft deutlich, die Kurse der Käufer bleiben unverändert oder fallen.
 - Die Bewertung vermeidet eine Prognose, wo die Marktbewertung genügt, bei den Finanzierungstätigkeiten und bei der Wirkung ausstehender Aktienoptionen.
 - Rückkäufe in überhitzten Märkten können zu teuer sein. Viele Rückkäufe im Bullenmarkt der späten 1990er führten nicht zu Kurssteigerungen; der innere Wert ist die Prüfung.
+- Das Black-Scholes-Modell nimmt an, dass die Ausübung den Wert des Basiswerts nicht verändert; das kann für börsennotierte Aktienoptionen gelten, nicht aber für Warrants.
+- Die Ausübung von Warrants erhöht die Zahl der ausstehenden Aktien und bringt frisches Geld in die Firma; beides beeinflusst den Aktienkurs.
+- Der erwartete negative Verwässerungseffekt der Ausübung senkt den Wert von Warrants gegenüber sonst gleichen Calls.
+- Der verwässerungsbereinigte Kurs ist S angepasst = (S mal ns plus W mal nw) geteilt durch (ns plus nw), mit S als Aktienkurs, ns als Zahl der Aktien, W als Wert der Warrants und nw als Zahl der Warrants.
+- Der Zähler ist der Marktwert des Eigenkapitals einschließlich Aktien und Warrants; die höhere Aktienzahl senkt S und damit den Call-Wert.
+- Die Rechnung ist zirkulär, weil der Warrantwert für das bereinigte S nötig ist und das bereinigte S für den Warrantwert.
+- Andere Eigenkapitalansprüche wie Optionsscheine und Managementoptionen werden bewertet und dem Marktwert des Eigenkapitals hinzugerechnet, weil die Gewichte der Kapitalkosten auf den Marktwerten der Ansprüche stehen.
+- Eine Wandelanleihe ist eine gerade Anleihe plus eine Wandlungsoption. Sie wird in diese beiden Teile zerlegt. Der Anleiheteil wird wie die übrigen Schulden mit deren Fremdkapitalkosten angesetzt, die Wandlungsoption wie anderes Eigenkapital mit den Eigenkapitalkosten der Firma.
+- Im fundamentalen Wachstumsmodell aus Thesaurierungsquote und Eigenkapitalrendite darf die Firma kein Eigenkapital durch neue Aktien aufnehmen. Nur deshalb sind die Wachstumsrate des Nettogewinns und die des Gewinns je Aktie gleich.
+- Anders als Dividenden kann der Free Cashflow to Equity negativ sein, weil der Nettogewinn negativ ist oder der Reinvestitionsbedarf groß ist. Bei Hochwachstumsfirmen ist das häufig.
+- Ein negativer Free Cashflow to Equity bedeutet, dass der Eigenkapitalanteil der Reinvestition nicht aus dem laufenden Geschäft gedeckt ist. Nach den Nettoschulden muss die Firma in diesen Jahren neue Aktien ausgeben.
+- Diese erwartete Verwässerung senkt den Wert je Aktie heute. Die negativen Free Cashflows to Equity reduzieren den geschätzten Wert, ein zusätzlicher Abschlag für künftige Aktienausgaben ist nicht nötig.
+- Übersteigt die Dividende den Free Cashflow to Equity, muss die Firma neue Aktien oder neue Schulden ausgeben. Die Ausgabekosten, bei Aktien erheblich, senken den Wert.
+- Liegt der Dividendenwert über dem FCFE-Wert, weil die Dividende den Free Cashflow to Equity übersteigt, ist der FCFE-Wert vorzuziehen, weil diese Dividende nicht nachhaltig ist.
+- Bereits gewährte Optionen senken den Wert je Aktie, weil ein Teil des vorhandenen Eigenkapitals für die spätere Ausübung zurückgestellt werden muss. Erwartete künftige Zuteilungen senken den Anteil der erwarteten künftigen Cashflows, der den heutigen Aktionären zusteht.
+- Börsengehandelte Optionen auf die Aktie verwässern den Wert je Aktie nicht. Von der Firma selbst ausgegebene Optionen tun es, sobald eine Ausübung möglich ist.
+- Bei der Ausübung gibt die Firma entweder neue Aktien aus, die Stückzahl steigt und der Wert je Aktie der Altaktionäre sinkt, oder sie kauft mit operativen Cashflows Aktien zurück und bedient damit die Option, wodurch die künftigen Cashflows der heutigen Eigenkapitalgeber sinken.
+- Echte Verwässerung entsteht, weil die zusätzlichen Aktien nur an die Optionsinhaber und unter dem aktuellen Kurs ausgegeben werden. Eine Bezugsrechtsemission an alle Aktionäre zu einem niedrigeren Preis ist wertneutral.
+- Der voll verwässerte Ansatz, Eigenkapitalwert geteilt durch die Aktienzahl bei sofortiger Ausübung aller Optionen, ignoriert die Ausübungserlöse und die Zeitprämie und liefert einen zu niedrigen Wert je Aktie.
+- Der Treasury-Stock-Ansatz addiert die Ausübungserlöse, ignoriert aber die Zeitprämie und kann die Unverfallbarkeit nicht sinnvoll behandeln. Er unterschätzt den Optionswert und überschätzt den Wert je Aktie.
+- Im bevorzugten Ansatz wird der Optionswert mit einem Optionspreismodell geschätzt, vom Eigenkapitalwert abgezogen und der Rest durch die primäre Aktienzahl geteilt.
+- Erwartete künftige Zuteilungen erhöhen die Aktienzahl im Endjahr eines Discounted-Cashflow-Modells und senken den Anteil des Endwerts, der den heutigen Aktionären gehört.
+- Warrants und Wandlungsrechte in Wandelanleihen und Vorzugsaktien verwässern die Stammaktie ebenfalls. Ihr Marktwert kann angesetzt werden, weil sie gehandelt werden.
+- Vom Eigenkapitalwert auf den Wert je Aktie sind ausstehende Aktienoptionen zu berücksichtigen. Bei jungen Start-ups ist das besonders wichtig, weil die Optionen einen viel größeren Anteil am Eigenkapitalwert ausmachen können.
+- Erdiente und nicht erdiente Optionen werden mit einem Optionspreismodell bewertet und vom Eigenkapitalwert abgezogen. Geteilt wird durch die tatsächlich ausstehende Aktienanzahl.
+- Erwartete künftige Aktien, die eine Firma zur Deckung der Reinvestition ausgeben muss, kommen nicht zusätzlich in den Nenner. Der negative Barwert der frühen Cashflows ist bereits der Verwässerungsabschlag. Zusätzliche Aktien im Nenner wären Doppelzählung.
+- Das Steuerrecht verlangt, dass REITs 95 Prozent ihres steuerpflichtigen Einkommens an die Aktionäre ausschütten, was die Innenfinanzierung aus einbehaltenen Gewinnen begrenzt; REITs müssen deshalb regelmäßig an den Kapitalmarkt zurückkehren, was ihr Wachstumspotenzial begrenzt.
+- Ohne Außenfinanzierung bleibt das erwartete Wachstum des Gewinns je Anteil niedrig, auch bei guter Führung.
+- Mit Außenfinanzierung kann der Nettogewinn stark wachsen, die Zahl der Anteile muss aber proportional steigen, was die mögliche Kurssteigerung je Anteil begrenzt.
+- Bei Master Limited Partnerships werden die Partner besteuert, ob sie die Erträge ausgeschüttet erhalten oder die Gesellschaft sie einbehält, und die Evidenz zeigt hohe Ausschüttungsquoten.
+- Auch bei Master Limited Partnerships begrenzt Außenfinanzierung den Wertzuwachs je Anteil, weil die Zahl der Anteile proportional steigt.
 
 ## Funktionsweise
 
@@ -95,6 +127,8 @@ aktualisiert: 2026-11-29
 - Bei fester Aktienzahl ist das Premium at Risk der Verkäufer ihr Eigentumsanteil, 44,4 Prozent; ohne Synergien erhalten sie 86,67 Dollar je Aktie statt der angekündigten 100 Dollar.
 - Fällt der Käuferkurs in einem Fixed-Value-Angebot von 100 auf 90 Dollar, muss er 44,4 Millionen statt 40 Millionen Aktien ausgeben, um 4,0 Milliarden Dollar zu liefern, und sein Anteil sinkt auf 53 Prozent, der der Verkäufer steigt auf 47 Prozent.
 - Bietet die Firma Aktien an, obwohl das Management an den Synergien zweifelt, mindert die Verwässerung des Anteils die Verluste der Käuferaktionäre, wenn die Synergien ausbleiben.
+- Die Zirkularität wird gelöst, indem man mit einem angenommenen Warrantwert beginnt, etwa dem Ausübungswert oder dem Marktpreis, den Warrant neu schätzt und den Schätzwert wieder einsetzt, bis die Werte konvergieren.
+- Bei nicht gehandelten Managementoptionen ist dieser Iterationsprozess nötig, weil kein Marktpreis vorliegt.
 
 ## Voraussetzungen
 
@@ -124,6 +158,21 @@ aktualisiert: 2026-11-29
 - Nike Ende 2010: 36,0 Millionen Optionen, gewichteter Ausübungspreis 46,60 Dollar, Kurs 72,38 Dollar. Nachsteuer-Verbindlichkeit 952 Millionen Dollar. Der Wert je Aktie fällt von 75,71 auf 73,74 Dollar.
 - 68 Prozent der Manager nannten 2003 in der Umfrage von Brav, Graham, Harvey und Michaely die Umkehrung der optionsbedingten Verwässerung als wichtigen Grund für Rückkäufe. Der Text stellt fest, dass Rückkäufe diese Verwässerung nicht rückgängig machen.
 - PPE gibt zur Übernahme 50 Millionen Aktien an die Aktionäre der Zielgesellschaft aus, zusätzlich zu 100 Millionen eigenen. Bei 280 Millionen Dollar Wert am Ende des Jahres 1 sind das 1,87 Dollar je Aktie. Für die Altaktionäre steigt der heutige Wert von 1,24 auf 1,736 Dollar.
+- Avatek, März 2001: 19,637 Millionen Aktien zu 0,38 Dollar, 1,8 Millionen Optionen, vier Jahre Laufzeit, Strike 2,25 Dollar, keine Dividende, Standardabweichung der ln(Kurse) 93 Prozent, vierjährige Treasury-Rendite 4,9 Prozent, Optionen zu 0,12 Dollar.
+- Der bereinigte Kurs ist (0,38 mal 19,637 plus 0,12 mal 1,8) geteilt durch (19,637 plus 1,8) = 0,3544 Dollar.
+- Der Black-Scholes-Wert beträgt 0,12 Dollar, mit d1 = 0,0418, N(d1) = 0,5167, d2 = −1,8182 und N(d2) = 0,0345, und weil Wert und Preis gleich sind, ist keine weitere Iteration nötig.
+- Go Video, Mai 1994: Kurs 4 Dollar, 11 Millionen Aktien, 550.000 einjährige Warrants mit Strike 4,25 Dollar, Standardabweichung 60 Prozent, keine Dividende, risikoloser Satz 5 Prozent; die Verwässerung ist dabei gegen die Bewertung ohne Verwässerung zu stellen.
+- MGM Resorts begab 2010 Wandelanleihen mit einem Kupon von 4,25 Prozent. Die Firma schrieb Verluste, war von S&P mit CCC+ geratet und hätte für gerade Anleihen gleichzeitig 10 Prozent zahlen müssen. Ein Jahr später notierten die Anleihen bei 112 Prozent des Nennwerts. Der Nennwert der Emission betrug 1,15 Milliarden Dollar, der Marktwert 1.288 Millionen Dollar.
+- Die gerade Anleihe von MGM, Kupon 4,25 Prozent, fällig in vier Jahren, bewertet zum Zinssatz von 10 Prozent bei jährlichen Kupons, ist 818 Dollar je 1.000 Dollar Nennwert wert. Die Wandlungsoption ist 1.120 minus 818 gleich 302 Dollar. Auf die Gesamtemission entfallen 916 Millionen Dollar Schulden und 372 Millionen Dollar Eigenkapital.
+- Tsingtao hat eine Eigenkapital-Reinvestitionsquote von 149,97 Prozent des Nettogewinns. Die Free Cashflows to Equity der frühen Jahre sind negativ, ihr Barwert in der Hochwachstumsphase ist minus 186,65 Millionen Yuan, und dieser Abzug steckt im Eigenkapitalwert von 4.596 Millionen Yuan.
+- Bei Tsingtao finanziert eine Schuldenquote von 40,94 Prozent einen Teil der Reinvestition. Was danach als Free Cashflow to Equity negativ bleibt, erfordert neue Aktien.
+- Cisco, Mai 2011: Eigenkapitalwert 113.331 Millionen Dollar, 5.528 Millionen Stammaktien, 732 Millionen Optionen. Voll verwässert 113.331 geteilt durch 6.260 gleich 18,10 Dollar je Aktie.
+- Treasury Stock nur für die 208 Millionen Optionen im Geld, mittlere Ausübung 15,07 Dollar, Erlöse 3.135 Millionen Dollar: (113.331 plus 3.135) geteilt durch (5.528 plus 208) gleich 20,30 Dollar je Aktie.
+- Optionspreismodell: 2.165 Millionen Dollar Optionswert, Wert der Stammaktien 111.166 Millionen, geteilt durch 5.528 gleich 20,10 Dollar je Aktie, bei einem Marktpreis von 16,26 Dollar. Die Iteration mit dem geschätzten Wert je Aktie hob den Nachsteuer-Optionswert auf 2.637 Millionen Dollar und senkte den Wert je Aktie auf 20,00 Dollar.
+- Tesla: 95,63 Millionen Aktien ausstehend und 13,805 Millionen Optionen, durchschnittlicher Ausübungspreis 8,59 Dollar, Restlaufzeit 6,06 Jahre. Eigenkapitalwert vor Optionen 1.620 Millionen Dollar.
+- Voll verwässert: 1.620 geteilt durch 95,63 plus 13,805 gleich 14,80 Dollar je Aktie. Treasury-Stock: Ausübungserlöse werden addiert, (1.620 plus 13,805 mal 8,59) geteilt durch 95,63 plus 13,805 gleich 15,89 Dollar.
+- Optionsbewertung: Die Standardabweichung der Tesla-Aktie betrug 2010 71 Prozent. Im verwässerungsadjustierten Black-Scholes, zusammen mit dem Marktpreis von 29 Dollar, sind die Optionen 328 Millionen Dollar wert. (1.620 minus 328) geteilt durch 95,63 gleich 13,57 Dollar je Aktie. Der Text nennt im selben Absatz auch 15,35 Dollar und sieht den Kurs von 29 Dollar als deutliche Überbewertung.
+- Bei Tesla beträgt der Barwert der Free Cashflows der nächsten zehn Jahre minus 1.306 Millionen Dollar. Dieser Abschlag ist der Verwässerungsabschlag für das Kapital, das die Firma zur Deckung der Reinvestition noch aufnehmen muss.
 
 ## Unterschiedliche Quellenpositionen
 

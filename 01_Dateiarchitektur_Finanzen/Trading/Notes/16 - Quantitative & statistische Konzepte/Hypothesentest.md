@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Hypothesentest
@@ -322,6 +322,9 @@ aktualisiert: 2026-11-05
 - Die t-Statistiken der Prognoseregressionen werden, wo angebracht, mit der Newey-West-Korrektur für Heteroskedastie und Autokorrelation berechnet; fette Schrift markiert statistische Signifikanz.
 - Von 36 Regressionen zyklischer Indikatoren war nur eine signifikant, der OECD-Frühindikator mit 2 Prozent erklärter Dreimonats-Überrendite, und gerade dieses Ergebnis wird wegen des Umfangs der Suche als zufällig verdächtig eingestuft.
 - Karl Pearson verlangte 1910 die Statistik auf den Tisch, statt den Einwand gelten zu lassen, andere Daten könnten etwas anderes zeigen.
+- Ein Test der Markteffizienz ist immer ein gemeinsamer Test der Markteffizienz und des Modells der erwarteten Rendite.
+- Evidenz für Überschussrenditen kann bedeuten, dass die Märkte ineffizient sind, dass das Modell der erwarteten Rendite falsch ist, oder beides.
+- Sind die Schlüsse unempfindlich gegenüber verschiedenen Modellspezifikationen, werden die Ergebnisse eher von echten Ineffizienzen getrieben als nur von Fehlspezifikation.
 
 ## Funktionsweise
 
@@ -376,6 +379,13 @@ aktualisiert: 2026-11-05
 - Die Trace-Statistik von Johansen (1988) ist LRtr(m) = −(T − p) mal die Summe von ln(1 − λ̂i) für i = m+1 bis k und testet Rang m gegen einen höheren Rang. Ist der Rang wirklich m, sind die Eigenwerte λ̂i für i > m klein und die Statistik klein.
 - Die Maximum-Eigenvalue-Statistik LRmax(m) = −(T − p) ln(1 − λ̂m+1) testet in einem sequenziellen Verfahren Rang m gegen Rang m+1.
 - Die Eigenwerte stammen aus |λ S11 − S10 S00 hoch −1 S01| = 0 und sind absteigend geordnet; die zugehörigen Eigenvektoren sind so normiert, dass e′ S11 e die Einheitsmatrix ist. Die λ̂i sind die quadrierten kanonischen Korrelationen der um deterministischen Term und verzögerte Differenzen bereinigten Reihen.
+- Eine Event Study prüft Marktreaktion und Überschussrenditen um ein Informationsereignis, marktweit oder firmenspezifisch, und wird auf das Ankündigungsdatum zentriert, weil Märkte auf die Information über das Ereignis reagieren; das Ankündigungsdatum liegt oft Tage oder Wochen vor dem Ereignis.
+- Das Renditeintervall ist umso kürzer zu wählen, je genauer das Ereignisdatum bekannt ist und je schneller die Information in die Preise geht; ungenauere Daten verlangen ein längeres Fenster.
+- Mit dem CAPM ist die Überschussrendite der Periode t die Rendite des Tages t minus risikolosem Satz minus Beta mal Marktrendite des Tages t.
+- Die Überschussrenditen werden je Periode über alle Ereignisse gemittelt, ein Standardfehler wird berechnet, und die t-Statistik ist die durchschnittliche Überschussrendite geteilt durch den Standardfehler.
+- Ist die t-Statistik signifikant, beeinflusst das Ereignis die Renditen; das Vorzeichen der Überschussrendite zeigt, ob der Effekt positiv oder negativ ist.
+- Ein Portfolio-Test bildet am Periodenanfang Portfolios nach einem beobachtbaren Merkmal, schätzt Beta oder Betas, berechnet Überschussrenditen und ihren Standardfehler und vergleicht am Ende die Extremportfolios.
+- Ein parametrischer F-Test prüft die Gleichheit der Mittelwerte über die Gruppen, mit gleicher oder unterschiedlicher Varianz; ein nichtparametrischer Rangsummentest rangiert die Renditen der ganzen Stichprobe und summiert die Ränge je Gruppe.
 
 ## Voraussetzungen
 
@@ -462,6 +472,7 @@ aktualisiert: 2026-11-05
 - Jede der Länderstrategien besteht beide Tests.
 - Ein Betrag der t-Statistik über 1,6 genügt, um mit 95 Prozent sicher zu sein, dass sich die Mittel von hohem und niedrigem Portfolio unterscheiden und dass die Long-Short-Rendite nicht null ist.
 - Alle Länderstrategien bestehen beide Tests, und die Alphas zeigen in allen Fällen starke statistische Signifikanz; die t-Tests stehen in Klammern neben Alpha und Beta.
+- Die im Text genannten Signifikanzschwellen der t-Statistik sind einseitig 2,33 bei 1 Prozent und 1,66 bei 5 Prozent, zweiseitig 2,55 bei 1 Prozent und 1,96 bei 5 Prozent.
 
 ## Risiken und Grenzen
 
@@ -484,6 +495,9 @@ aktualisiert: 2026-11-05
 - Die Änderung von Romano und Wolf senkt die Wahrscheinlichkeit eines Fehlers zweiter Art und wurde in die Versionen der Fallstudie von Teil 2 übernommen.
 - Wären die Preisänderungen normalverteilt, wäre die Unsicherheit bei 10 Beobachtungen zehnmal so groß wie bei 1.000 Beobachtungen, und sie kann noch viel größer sein, wenn die Änderungen nicht normalverteilt sind.
 - Wegen der Unit Roots ist die asymptotische Verteilung von Trace- und Maximum-Eigenvalue-Statistik eine Funktion von Standard-Brownschen Bewegungen. Die kritischen Werte werden durch Simulation bestimmt.
+- Anekdotische Evidenz kann dieselbe Hypothese stützen oder verwerfen, weil jedes Schema bei verrauschten Kursen manchmal gelingt und manchmal scheitert.
+- Eine nicht zufällige kleine Stichprobe, insbesondere nur Aktien, die gut gelaufen sind, kann Ergebnisse erzeugen, die im größeren Universum nicht stimmen.
+- Ohne Kontrolle von Marktperformance und Risiko werden Hochrisikostategien in guten Märkten zu leicht angenommen und Niedrigrisikostrategien zu leicht verworfen.
 
 ## Beispiele
 
@@ -603,6 +617,10 @@ aktualisiert: 2026-11-05
 - Kurs-Buchwert der Länder: t-Test der Mitteldifferenz minus 1,59, t-Test des Long-Short-Portfolios minus 3,06.
 - Kurs-Gewinn der Länder 1975 bis 2003: t-Test der Mitteldifferenz minus 1,70, t-Test des Long-Short-Portfolios minus 3,31.
 - Momentum der Länder 1976 bis 2003: t-Test der Mitteldifferenz 3,53, t-Test des Long-Short-Portfolios 6,07.
+- Conrad (1989) prüft Ankündigungen, dass Optionen auf eine Aktie an der Chicago Board Options Exchange gelistet werden, mit einem Fenster von zehn Tagen davor bis zehn Tagen danach; das Beta stammt aus 100 Handelstagen vor und 100 nach dem Fenster, die Überschussrendite ist Rjt minus βj mal Rmt.
+- Am Ankündigungstag allein gibt es keinen Effekt, die durchschnittliche Überschussrendite ist 0,01 Prozent, kumuliert 0,46 Prozent, t = 1,27; über das ganze Fenster gibt es schwache positive Evidenz, am Tag plus 10 ist die kumulative Überschussrendite 1,80 Prozent bei t = 1,91, und die t-Statistiken sind auf dem 5-Prozent-Niveau knapp signifikant.
+- Die zwei Hypothesen dazu sind, dass Optionen Spekulanten anziehen und die Aktienvolatilität erhöhen, oder dass sie die Wahlmöglichkeiten und den Informationsfluss vergrößern und so Volatilität senken und Kurse heben.
+- Im KGV-Portfoliotest werden NYSE-Firmen Ende 1987 in fünf Klassen geteilt, die Renditen 1988 bis 1992 gleichgewichtet berechnet, die Betas aus Monatsrenditen 1983 bis 1987 gemittelt; ob die Unterschiede signifikant sind, sollen ein F-Test, ein Chi-Quadrat-Test oder ein t-Test zwischen niedrigster und höchster Klasse zeigen.
 
 ## Unterschiedliche Quellenpositionen
 

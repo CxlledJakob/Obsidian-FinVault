@@ -144,6 +144,7 @@ aktualisiert: 2026-11-29
 - Standardverfahren gegen Overfitting, etwa Development-Set und Holdout-Set, können beim Backtesting ungenau bleiben, weil die Holdout-Methode die Zahl der Versuche nicht berücksichtigt und Forscher die zweite Datenhälfte oft schon kennen.
 - Die In- und Out-of-Sample-Ergebnisse und die Einfachheit von GEM minimieren Data-Mining- und Overfitting-Bias. Beim Momentum gibt es nur einen Parameter. Die meisten Modelle tragen das Risiko von Overfitting und Überspezifikation.
 - Studien vergangener CAPE-Niveaus können die Daten überangepasst haben. Das normale Gewinnniveau kann sich über die Zeit geändert haben.
+- Wird ein Anlageschema aus Hunderten durch Sichtung der Daten einer Periode gewonnen und danach auf derselben Periode getestet, schneidet es vorhersehbar außerordentlich gut ab und erzielt immense Renditen.
 
 ## Funktionsweise
 
@@ -181,6 +182,7 @@ aktualisiert: 2026-11-29
 - Wenige Parameter bei vielen komplizierten Handelsregeln bleiben anfällig; nichtlineare Modelle sind anfälliger als lineare, weil sie komplizierter sind und gewöhnlich mehr freie Parameter haben.
 - Einfache Modelle sind ein einfaches Heilmittel gegen Data-Snooping-Bias.
 - Strategien mit hoher Rendite und niedriger Sharpe Ratio, im Beispiel 30 Prozent bei 0,3 und zwei Jahren maximaler Drawdown-Dauer, lohnen den Backtest nicht, weil die hohe Rendite wahrscheinlich Data-Snooping ist.
+- Ein Anlageschema soll auf einem anderen Zeitraum getestet werden als dem, aus dem es gewonnen wurde, oder auf einem anderen Universum als dem, aus dem es abgeleitet wurde.
 
 ## Risiken und Grenzen
 

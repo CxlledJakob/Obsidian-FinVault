@@ -112,11 +112,37 @@ aktualisiert: 2026-11-29
 - Keynes (1936) erkannte früh, dass Politik, die den Handel verteuert, die Liquidität des Marktes senkt.
 - Teurerer Handel schreckt deshalb voraussichtlich alle Investoren von der Teilnahme ab, hebt die Kapitalkosten und entmutigt die reale Investition.
 - Die Kapitalmärkte der USA und Großbritanniens sind außerordentlich breit und liquide und ziehen zig Millionen Anleger an.
+- Weniger liquide Aktien, mit niedrigerem Handelsvolumen und höheren Geld-Brief-Spannen, verdienen höhere Renditen als liquidere Aktien. Liquidität ist damit einer der Proxys, die nach Größe und Kurs-Buchwert-Verhältnis in die erwartete Rendite aufgenommen wurden.
+- In Rohstoffen, bei nicht börsennotierten Firmen und illiquiden Aktien sind vollständigere Modelle als das CAPM gerechtfertigt.
+- Das Argument, der preissetzende Anleger sei diversifiziert, trägt schlecht, wo Anlagen nicht leicht oder nur teuer handelbar sind. Immobilien werden in den meisten Ländern von undiversifizierten Anlegern gehalten, die den Großteil ihres Vermögens darin gebunden haben. Dort kann firmenspezifisches Risiko preisrelevant bleiben.
+- Die Wahrscheinlichkeit, Preisineffizienzen zu finden, sinkt, je leichter sich das Asset handeln lässt, und steigt, wo offene Märkte fehlen oder erhebliche Handelshemmnisse bestehen.
+- Aktienmärkte sind liquider zu handeln als Immobilienmärkte: sie sind offener, die Preiseinheiten sind kleiner und senken die Eintrittsbarriere, und ein IBM-Anteil gleicht dem anderen.
+- Analysten folgen eher liquiden Aktien.
+- Die Gegenwart von Analysten und von Kauf- oder Verkaufsempfehlungen kann das Handelsvolumen einer Aktie erhöhen.
+- Fehlt ein Markt für das Eigenkapital einer Privatfirma, ist die Liquidation einer Position deutlich schwieriger und teurer als bei einer börsennotierten Firma. Der Eigenkapitalwert kann um einen Illiquiditätsabschlag gemindert werden.
+- Der Abschlag variiert über Firmen und Käufer. Faustregeln sind deshalb unbrauchbar.
+- Vier Firmenfaktoren verschieben den Abschlag: die Liquidität der gehaltenen Aktiva, die finanzielle Gesundheit und die Cashflows, die Wahrscheinlichkeit eines späteren Börsengangs und die Größe.
+- Eine Privatfirma mit viel Kasse und marktgängigen Wertpapieren erhält einen kleineren Abschlag als eine mit Fabriken oder anderen Aktiva, für die es wenige Käufer gibt.
+- Eine finanziell gesunde Firma mit soliden Gewinnen und positiven Cashflows erhält einen kleineren Abschlag als eine mit negativem Gewinn und negativen Cashflows.
+- Je höher die Wahrscheinlichkeit eines späteren Börsengangs, desto niedriger der Abschlag. Der Eigentümer einer privaten E-Commerce-Firma hätte 1998 oder 1999 wegen der damaligen Leichtigkeit eines Börsengangs kaum einen Abschlag ansetzen müssen.
+- Als Prozentsatz des Firmenwerts wird der Abschlag mit der Größe kleiner. Für Firmen wie Cargill und Koch Industries, die Milliarden wert sind, ist er kleiner als für eine kleine Firma im Wert von 15 Millionen Dollar.
+- Langfristige Käufer mit tiefen Taschen und geringem Bedarf, die Position zu liquidieren, setzen deutlich niedrigere Abschläge an als kurzfristige Käufer mit geringerer Sicherheitsmarge.
+- Der Abschlag ist empirisch nicht direkt beobachtbar. Gemeldet wird der Preis privater Transaktionen, nicht der Wert. Der Illiquiditätsabschlag ist die Differenz zwischen Wert und Preis.
+- Unterschiede in der Liquidität und in den Anlegertypen werden als Grund genannt, die Risiko-Rendite-Modelle für Finanzaktiva nicht auf Immobilien anzuwenden.
+- Investitionen in Privatunternehmen sind viel schwerer zu liquidieren als Investitionen in börsennotierte Firmen und können einen erheblichen Wertabschlag erzeugen.
+- Bei Management-Buyouts kann dieser Abschlag kleiner ausfallen, weil viele mit der Absicht erfolgen, die Firma nach der Neuordnung wieder an die Börse zu bringen.
+- DeAngelo, DeAngelo und Rice (1984) berichten eine durchschnittliche abnormale Rendite von 30 Prozent für 81 Firmen ihrer Stichprobe, die privat wurden; die Finanzmärkte schreiben dem Gang in die Privatheit bei manchen Publikumsfirmen also Wert zu.
 
 ## Funktionsweise
 
 - Der Local steht zwischen externen Kauf- und Verkaufsorders und erhält für die Vermittlung eine kleine Spanne.
 - Eine Erklärung für Überschussrenditen nach Aktiensplits ist zusätzliche Liquidität: illiquide Aktien verlangen eine höhere erwartete Rendite als Entschädigung der Halter, mehr Liquidität senkt diese Prämie und erhöht den Wert.
+- Nicht alle Aktien eines Index sind liquide, und manche handeln in einer Periode gar nicht; wird in der Folgeperiode gehandelt, können die Preisanpassungen positive serielle Korrelation in täglichen oder stündlichen Indexrenditen erzeugen.
+- Steigt der Markt am ersten Tag stark und handeln drei Indexaktien an diesem Tag nicht, ziehen sie am zweiten Tag voraussichtlich nach und bilden so die positive serielle Korrelation.
+- Zwei Wege passen den Illiquiditätsabschlag an Firmenunterschiede an. Der erste verlängert die Restricted-Stock-Analyse um die Umsatzhöhe und darum, ob der Gewinn positiv ist. Der zweite überträgt empirische Bid-Ask-Spreads börsennotierter Firmen auf den Abschlag.
+- Der Benchmark ist ein Abschlag von 25 Prozent für eine profitable Firma mit 10 Millionen Dollar Umsatz. Eine Firma mit 20 Millionen Umsatz hat nach Silber einen um 1,19 Prozentpunkte niedrigeren Abschlag als eine mit 10 Millionen. Abbildung 24.1 staffelt profitable und unprofitable Firmen um diesen Benchmark.
+- Beim Verkauf an eine private Einheit wird der Wert um Illiquidität gekürzt. Beim Verkauf an eine börsennotierte Firma oder beim Börsengang entfällt der Illiquiditätsabschlag.
+- Öffentliche Multiples sind um Illiquidität zu kürzen, sonst ist der Wert für ein Privatgeschäft zu hoch. Es gelten dieselben Schätztechniken wie in der inneren Bewertung.
 
 ## Voraussetzungen
 
@@ -141,14 +167,25 @@ aktualisiert: 2026-11-29
 - Dadurch überschießen die Preise, und die predatären Algorithmen erzielen einen Gewinn.
 - Beim Flash Crash vom 6. Mai 2010 stellten Market Maker Verkäufern weiter Liquidität zu übermäßig großzügigen Kursen, bis sie zum Stop-out gezwungen wurden und eine Liquiditätskrise auslösten.
 - Jüngere Studien zeigen, dass Aktiensplits zu Überschussrenditen führen, der Effekt aber meist kurzlebig ist; die Autoren empfehlen nicht, Splits als Quelle bedeutsamer Erwartungslücken zu verfolgen, die andere Theorie neben der Liquidität ist ein Zuversichtssignal des Boards.
+- Bei Verliereraktien ist der Handel oft dünn, sodass schon kleine Trades den Preis verändern.
+- Preisabhängigkeit über sehr kurze Fristen, Minuten oder Stunden, ist eher der Marktstruktur zuzurechnen, also Liquidität und Bid-Ask-Spreads, als einer Ineffizienz.
+- Bei sehr kleinen Firmen kann der Preiseinfluss so groß sein, dass Überschussrenditen, die auf dem Papier erscheinen, in der Praxis nicht bestehen.
 
 ## Beispiele
 
 - Eine SEC-Konzeptveröffentlichung von Ende 2012 ordnet Market Making als eine von vier Gruppen von Hochfrequenzstrategien ein, neben Arbitrage, strukturellen und direktionalen Strategien.
 - Apple kündigte im Sommer 2020 einen Split von vier für eine Aktie an, Tesla einen von fünf für eine, und beide Kurse stiegen sofort scharf; ein Split teilt denselben Shareholder Value nur auf mehr Aktien, wie eine Pizza, die in acht statt vier Stücke geschnitten wird.
+- Für Chez Pierre, bewertet für eine Privattransaktion, liegt der Restricted-Stock-Abschlag bei 28,75 Prozent: Basis 25 Prozent plus 3,75 Prozentpunkte, der Differenz des Silber-Abschlags zwischen 10 Millionen Umsatz mit 48,94 Prozent und 1,2 Millionen Umsatz mit 52,69 Prozent.
+- Der Bid-Ask-Weg ergibt für Chez Pierre einen Illiquiditätsabschlag von 12,94 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 
+- Restricted Stock sind von einer börsennotierten Firma ausgegebene, bei der SEC nicht registrierte Titel. Sie werden privat platziert, dürfen ein Jahr nicht am offenen Markt weiterverkauft werden und danach nur in begrenzten Mengen. Der Ausgabepreis liegt deutlich unter dem Marktpreis, die Differenz gilt als Illiquiditätsabschlag.
+- Maher (1976) untersuchte Restricted-Stock-Käufe von vier Fonds 1969 bis 1973 und fand einen durchschnittlichen Abschlag von 35,43 Prozent gegenüber den frei handelbaren Aktien derselben Firmen.
+- Moroney (1973) berichtete einen mittleren Abschlag von 35 Prozent bei 146 Restricted-Stock-Emissionen von zehn Investmentgesellschaften, mit Daten von 1970.
+- Silber (1991) untersuchte Emissionen von 1984 bis 1989 und fand einen Medianabschlag von 33,75 Prozent.
+- Die Praxis setzt den Abschlag oft pauschal auf 20 bis 30 Prozent des geschätzten Werts, mit wenig oder keiner Variation zwischen Firmen. Konstante Abschläge über Privatfirmen hinweg sind nach dem Text falsch, die Unterschiede sind einzubeziehen.
+- Nach Silber ist der Abschlag kleiner bei höherem Umsatz, er sinkt mit einem kleineren platzierten Block, und er ist niedriger bei positivem Gewinn und bei einer Kundenbeziehung des Investors zur Firma. Das entspricht kleineren Abschlägen für große Firmen, gemessen am Umsatz, und für gesunde Firmen, gemessen am positiven Gewinn.
 
 ## Eigene Erkenntnisse
 

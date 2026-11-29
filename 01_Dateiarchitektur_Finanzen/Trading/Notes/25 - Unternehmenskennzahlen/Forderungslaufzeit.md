@@ -32,6 +32,8 @@ aktualisiert: 2026-11-29
 - Bei 1.682 Börsengängen 1980 bis 1990 lag die Wertberichtigung zu den Bruttoforderungen im IPO-Jahr bei 2,91 Prozent und in den sechs Folgejahren bei 3,32, 3,46, 3,62, 3,81, 3,77 und 3,85 Prozent.
 - Der Index führt Accounts receivable turnover, Days in accounts receivable und Days sales outstanding auf Seite 377.
 - Unter den Qualitätsdiagnostiken stehen Net sales / Net accounts receivable, Bad debt expense / Sales, Bad debt expense / Actual credit losses und Bad debt reserves / Accounts receivable brutto, mit Verweisen auf die Seiten 603 und 604.
+- Der Forderungsumschlag ist der Umsatz geteilt durch die durchschnittlichen Forderungen. Die ausstehenden Tage sind 365 geteilt durch diesen Umschlag und messen, wie schnell Forderungen zu Cash werden.
+- Die Forderungstage sind der erste Summand der erforderlichen Finanzierungsdauer. Je länger diese Dauer, desto größer das kurzfristige Liquiditätsrisiko.
 
 ## Funktionsweise
 

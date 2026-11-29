@@ -183,6 +183,14 @@ aktualisiert: 2026-11-29
 - Bei verrauschtem Signal der Periode 1 sind die Renditen auf kurzen Horizonten positiv korreliert und über zwei Perioden negativ korreliert.
 - Die kurze Fortsetzung entsteht, weil Bewegungen von Periode 0 zu Periode 1 sich im Mittel bis Periode 2 fortsetzen, während die Preise in Periode 3 zu den Fundamentalwerten zurückkehren.
 - Das Vorzeichenmuster stimmt mit der positiven seriellen Korrelation der Renditen über mehrere Monate und mit der Mean Reversion über mehrere Jahre aus Kapitel 5 überein.
+- Sind die Jahresrenditen über die Zeit unkorreliert und soll die Risikoprämie für das nächste Jahr geschätzt werden, ist das arithmetische Mittel der beste unverzerrte Schätzer. Empirisch sind Aktienrenditen negativ seriell korreliert, deshalb überschätzt das arithmetische Mittel die Prämie wahrscheinlich.
+- Fama und French (1988) belegen negative serielle Korrelation der Aktienrenditen umfangreich. Die Einjahreskorrelationen sind niedrig, die Fünfjahres-Serienkorrelationen in allen Größenklassen stark negativ. Gute Jahre folgen eher auf schlechte und umgekehrt.
+- Bewertungsmodelle sind einperiodig, werden aber für erwartete Renditen über lange Zeiträume wie fünf oder zehn Jahre genutzt. In diesem Rahmen spricht noch mehr für geometrische Durchschnittsprämien als für arithmetische.
+- Die ausgewiesenen Standardfehler historischer Prämien unterstellen unkorrelierte Jahresrenditen und sind deshalb wahrscheinlich zu niedrig. Korrelation der Renditen über die Zeit vergrößert diesen Standardfehler deutlich.
+- Little (1960) fand zwischen den Wachstumsraten aufeinanderfolgender Perioden häufig negative Korrelationen; die durchschnittliche Korrelation lag nahe null, bei 0,02.
+- Die serielle Korrelation des Gewinnwachstums ist bei aufeinanderfolgenden Einjahresperioden durchgängig höher als bei Dreijahres- und Fünfjahresperioden.
+- In vielen Immobilienrendite-Reihen, besonders in den auf Gutachtendaten beruhenden, besteht eine hohe positive serielle Korrelation, zurückgeführt auf die Glättung der Gutachten in diesen Reihen.
+- Gutachtenbasierte Reihen können die wahre Volatilität unterzeichnen; der NCREIF verwendet Gutachtenwerte, weil einzelne Gewerbeimmobilien und Farmland selten transaktiert werden, während Case und Shiller tatsächliche Transaktionspreise für Wohnimmobilien nutzen.
 
 ## Funktionsweise
 

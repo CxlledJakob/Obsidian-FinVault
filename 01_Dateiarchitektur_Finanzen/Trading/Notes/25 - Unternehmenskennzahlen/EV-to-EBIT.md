@@ -18,6 +18,7 @@ aktualisiert: 2026-11-29
 
 ## Kurzdefinition
 
+- Die Kapitalisierungsrate der Immobilienbewertung ist der Kehrwert des Value-to-EBIT-Multiples aus der Bewertung börsennotierter Firmen: Immobilienwert gleich operativer Gewinn nach Steuern geteilt durch die Kapitalisierungsrate.
 
 ## Kernaussagen
 
@@ -25,9 +26,16 @@ aktualisiert: 2026-11-29
 - EBIT ist der Gewinn vor Zinsen und Steuern, gerechnet als Gewinn plus Nettozins- und Steueraufwand. Leverage erzeugt diesen Gewinn nicht, deshalb steht der Unternehmenswert und nicht nur der Eigenkapitalwert im Zähler.
 - Nettoschulden sind die gesamten Schuldverpflichtungen abzüglich verzinslicher Wertpapiere im Vermögen. Ihr Buchwert nähert typischerweise den Marktwert an.
 - Perzentile des Kurs-EBIT-Verhältnisses US-gelisteter Firmen 1963 bis 2003: das 75. bei 15,3, der Median bei 9,9, das 25. bei 6,6, das 5. bei 3,3. Das 95. ist negativ, weil Firmen mit negativem EBIT als hohes Multiple gelten. Quelle Compustat.
+- Für eine Firma im stabilen Wachstum ist der Wert geteilt durch EBIT gleich (1 minus Steuersatz) mal (1 minus Reinvestitionsquote) geteilt durch (Kapitalkosten minus erwartetes Wachstum).
+- Der Wert geteilt durch das EBIT nach Steuern ist (1 minus Reinvestitionsquote) geteilt durch (Kapitalkosten minus erwartetes Wachstum).
+- Höhere Kapitalkosten und niedrigeres erwartetes Wachstum senken den Wert zu EBIT, den Wert zum EBIT nach Steuern und den Wert zum Free Cashflow an die Firma.
+- Eine höhere Reinvestitionsquote senkt den Wert zu EBIT und den Wert zum EBIT nach Steuern, lässt den Wert zum Free Cashflow an die Firma aber unverändert.
+- Von den drei Varianten Wert zu Free Cashflow an die Firma, Wert zu EBIT nach Steuern und Wert zu EBIT reagiert nur der Wert zu EBIT auf einen höheren Steuersatz, weil die beiden anderen Größen Gewinne nach Steuern betrachten.
 
 ## Funktionsweise
 
+- Entspricht der operative Gewinn vor Schuldendienst dem Free Cashflow an die Firma, weil die Erhaltungsinvestitionen den Abschreibungen gleichen, ist die Kapitalisierungsrate (r minus g) geteilt durch (1 plus g), wobei r der Diskontsatz und g das ewige Wachstum ist.
+- Wird die Kapitalisierungsrate auf den operativen Gewinn des nächsten Jahres statt auf den diesjährigen angewandt, entfällt der Nenner (1 plus g).
 
 ## Voraussetzungen
 
@@ -40,9 +48,11 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- Wert zu EBIT lässt sich auf Finanzdienstleister kaum übertragen. Weder der Unternehmenswert noch der operative Gewinn sind bei Banken oder Versicherern leicht zu schätzen. Verwendet werden Eigenkapitalmultiples.
 
 ## Beispiele
 
+- Bei 13 Prozent Diskontsatz und 3 Prozent Wachstum beträgt die Kapitalisierungsrate (0,13 minus 0,03) geteilt durch 1,03 gleich 9,70 Prozent, und auf den Gewinn des nächsten Jahres angewandt 10 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

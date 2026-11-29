@@ -48,6 +48,8 @@ aktualisiert: 2026-11-29
 
 ## Unterschiedliche Quellenpositionen
 
+- Die Quick Ratio, auch Acid Test, ist hier Kasse plus marktgängige Wertpapiere, geteilt durch die kurzfristigen Verbindlichkeiten. Forderungen und Vorräte bleiben draußen, weil sie sich nicht schnell in Cash wandeln lassen.
+- Der Ausschluss von Forderungen und Vorräten ist keine starre Regel. Lässt sich zeigen, dass einer der beiden Posten schnell zu Cash wird, darf er in die Quick Ratio eingehen.
 
 ## Eigene Erkenntnisse
 

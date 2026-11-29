@@ -118,6 +118,8 @@ aktualisiert: 2026-11-29
 
 - Die Rechnung gilt einer Long-Position von 10 Millionen Dollar in IBM. Eine Überschreitung bei Schwelle 2,5 Prozent liegt vor, wenn der Tageskurs um mehr als 2,5 Prozent fällt. Die Daten sind tägliche Logrenditen in Prozent vom 3. Juli 1962 bis 31. Dezember 1998.
 - Multivariate Volatilitäten lassen sich verwenden, um den Value at Risk einer Finanzposition aus mehreren Assets zu berechnen. Dieselbe bedingte Kovarianzmatrix ist auch für die Portfolioauswahl und die Asset-Allokation wichtig.
+- Value at Risk ist ein Risikomaß vieler Finanzdienstleister. Es steht für den Versuch, die Risiken der Anlagen zu verstehen und auf ein katastrophales Ergebnis vorbereitet zu sein, auch wenn dessen Wahrscheinlichkeit sehr klein ist.
+- Indem die Werte der Anlagen unter vielen Szenarien simuliert werden, lässt sich nicht nur prüfen, ob eine Bank unter die regulatorischen Kapitalquoten fällt, sondern auch, was das für den Wert bedeutet: vom Verlust des gesamten Eigenkapitalwerts im schlechtesten Fall bis zur Verwässerung durch neues Eigenkapital im günstigsten Fall.
 
 ## Regeln und Kriterien
 

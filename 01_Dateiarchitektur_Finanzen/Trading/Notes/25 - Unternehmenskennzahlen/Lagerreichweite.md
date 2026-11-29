@@ -28,6 +28,8 @@ aktualisiert: 2026-11-29
 - Werbung und Verkaufsförderung verlängern die Lagerbindung und senken zugleich die Gewinnmarge. Entscheidend ist der Nettoeffekt auf die RNOA.
 - Manche Einzelhandelsanalysten nutzen den Inventory Yield, Bruttogewinn im Verhältnis zum Lagerbestand.
 - Der Index führt Days in inventory auf Seite 377.
+- Die Tage der Lagerhaltung sind 365 geteilt durch den Lagerumschlag, und dieser Umschlag ist die Herstellungskosten geteilt durch den durchschnittlichen Lagerbestand. Sie messen, wie schnell das Lager in Umsatz übergeht.
+- Die Lagertage verlängern die erforderliche Finanzierungsdauer und erhöhen damit das kurzfristige Liquiditätsrisiko.
 
 ## Funktionsweise
 

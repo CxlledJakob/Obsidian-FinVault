@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/22 - Marktanomalien & Behavioral Finance/22 - Marktanomalien & Behavioral Finance|22 - Marktanomalien & Behavioral Finance]]"
 weitere_hauptthemen: []
 unterthema: "Verhaltensphänomene"
@@ -10,19 +10,22 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Home Bias
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Damodaran: Die Handelsschranken zwischen den Märkten sind gefallen, Anleger halten ihre Portfolios aber weiter mit Home Bias, und die Märkte bleiben teilweise segmentiert.
+- Für die Analyse des Länderrisikos zählt der marginale Investor, also der Anleger, der die Aktie am ehesten handelt. Halten viele Investoren nur heimische Aktien, während andere global streuen, und ist der marginale Investor nicht global aufgestellt, sinkt die Chance, Länderrisiko wegzudiversifizieren, erheblich.
+- Stulz (1999) unterscheidet segmentierte Märkte, in denen Anleger nicht außerhalb ihres Heimatmarktes investieren können oder wollen und die Risikoprämien je Markt verschieden sein können, von offenen Märkten, in denen sie über Märkte hinweg investieren können.
+- In einem segmentierten Markt ist der marginale Investor nur über Anlagen dieses Marktes diversifiziert. In einem offenen Markt hat er die Möglichkeit, über Märkte zu streuen, auch wenn er sie nicht nutzt.
+- Obwohl global diversifizierte Anleger eine wachsende Rolle in der Aktienbepreisung spielen, hat die gestiegene Korrelation einen Teil des Länderrisikos zu nicht diversifizierbarem Marktrisiko gemacht. Der Home Bias ist der Grund, die Märkte nicht als vollständig offen zu behandeln.
 
 ## Funktionsweise
 

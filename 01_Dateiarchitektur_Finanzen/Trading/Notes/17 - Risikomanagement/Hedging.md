@@ -130,6 +130,11 @@ aktualisiert: 2026-11-29
 - Fortlaufender Handel, billiger Handel und Derivate wie Futures und Optionen erleichtern dieses Absichern und machen die Arbitrageure deshalb aggressiver in der Wette gegen die Noise Trader.
 - Märkte zu öffnen macht Arbitrage billiger und wirksamer, sie zu schließen hält Arbitrageure draußen oder vertreibt sie in andere Märkte und senkt die Markteffizienz.
 - Die rasche Entwicklung der Finanzmärkte weltweit, einschließlich neuer Derivate- und anderer Märkte, ging mit erheblichen Kapitalströmen in ärmere Länder einher, zum Teil weil Investoren ihre Risiken besser absichern konnten.
+- Unerwartete Inflation wirkt historisch negativ auf Finanzaktiva und positiv auf Realaktiva; in der Untersuchung von Fama und Schwert war Wohnimmobilie die einzige verfolgte Anlageklasse mit positivem Effekt unerwarteter Inflation.
+- Als Gründe für Immobilien als Hedge gegen Inflation nennt Damodaran die günstigere steuerliche Behandlung der Abschreibung und die Möglichkeit, dass Anleger bei ausufernder Inflation das Vertrauen in Finanzaktiva verlieren und Realaktiva vorziehen.
+- Die auseinanderlaufende Inflationsreaktion von Immobilien und Finanzaktiva bedeutet, dass das Risiko von Immobilien in einem Portfolio mit Finanzaktiva anders ist als bei isolierter Betrachtung.
+- Firmen können Derivate und Swaps einsetzen, um Mismatches zwischen den Cashflows der Schuld und den Cashflows der Assets zu verringern, und dadurch den Firmenwert erhöhen. Alternativ ersetzen sie bestehende Schuld durch besser passende oder nutzen Papiere, die das Zahlungsprofil der Investitionen nachbilden.
+- Die Mismatches, die so verringert werden, sind kurzfristige Schuld für langfristige Assets, Schuld in einer Währung gegen Cashflows in einer anderen und variabel verzinsliche Schuld gegen Assets, deren Cashflows unter höherer Inflation leiden. Catastrophe Bonds von Versicherern und Commodity Bonds von Rohstofffirmen sind Beispiele für solche Papiere.
 
 ## Funktionsweise
 
@@ -187,6 +192,8 @@ aktualisiert: 2026-11-29
 - Long- und Short-Aktien im Korb verhindern einen sauberen Hedge aus Long-only-Aktien gegen Short-SPY oder umgekehrt. Short-Aktien zusammen mit Short-SPY sind bei einzelnen Titeln doppelt short und erhöhen das spezifische Risiko.
 - Als Ausweg werden die Hedge Ratios der vorausgewählten Aktien per genetischem Algorithmus oder Simulated Annealing so bestimmt, dass der durchschnittliche absolute Abstand der Aktienreihe zur SPY-Reihe minimal wird und alle Hedge Ratios positiv bleiben.
 - Das lineare Long-Short-Modell ist nahezu perfekt dollarneutral und setzt jeden Tag dasselbe Bruttokapital von 1 Dollar ein.
+- Liegt der Wert in manchen Szenarien deutlich niedriger als in anderen, können Anleger nach Absicherungen gegen genau diese Szenarien suchen.
+- Ein Entscheidungsbaum zeigt, welche Risiken sich zu sichern lohnen. Entfaltet sich der schlechteste Fall bei einem schwachen Dollar gegenüber dem Euro, werden die Kosten der Absicherung mit dem Cashflow-Verlust dieses Falls verglichen.
 
 ## Regeln und Kriterien
 
@@ -234,6 +241,7 @@ aktualisiert: 2026-11-29
 - Am 16. August 1998 stellte Russland die meisten rubeldenominierten Schulden ein und wertete den Rubel scharf ab, setzte aber die Fremdwährungsschulden nicht aus.
 - Viele Hedgefonds hatten den Ausfall der Inlandsschuld erwartet und sich abgesichert, indem sie Russlands Fremdwährungsschuld leerverkauften, in der Annahme, ein Inlandsmoratorium ohne Ausfall der Auslandsschuld sei unwahrscheinlich, und indem sie Rubel per Termin an russische Banken verkauften, um von einer Abwertung zu profitieren.
 - Zusätzlich verhängte Russland ein Moratorium, das die Konten westlicher Anleger mit diesen rubeldenominierten Anleihen einfror und russische Banken daran hinderte, ihre privaten Schulden an westliche Gläubiger zu bedienen; deshalb funktionierte keiner der beiden Hedges, und die meisten in Russland investierten Hedgefonds erlitten schwere Verluste.
+- Fama und Schwert berichten, dass ein Anstieg der Inflationsrate um 1 Prozent die Anleihekurse um 1,54 Prozent und die Aktienkurse um 4,23 Prozent fallen lässt.
 
 ## Unterschiedliche Quellenpositionen
 

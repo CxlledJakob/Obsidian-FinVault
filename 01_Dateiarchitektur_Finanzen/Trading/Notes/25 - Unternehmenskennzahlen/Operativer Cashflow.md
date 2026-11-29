@@ -105,12 +105,20 @@ aktualisiert: 2026-11-29
 - Der Index führt Cash flow from operations auf den Seiten 120–122, 238 und 353–355 und den levered cash flow from operations auf Seite 122.
 - Zur Qualität des Cashflow from operations nennt der Index vorgezogene Forderungseingänge, verzögerte Zahlungen, Aktivierungspolitik, zahlungsunwirksame Aufwendungen, zahlungsunwirksame Transaktionen, Werbeaufwand, Forschungs- und Entwicklungsaufwand, Structured Finance und Mismatching auf den Seiten 354–355.
 - Direkte und indirekte Kapitalflussrechnung stehen im Index jeweils auf Seite 347.
+- Von mehreren Definitionen gilt als die vernünftigste der Cashflow aus fortgeführten Geschäften vor Zinsen, nach Steuern und nach dem Working-Capital-Bedarf: EBIT mal (1 minus Steuersatz) plus Abschreibungen minus die Änderung des Working Capital.
+- Dieser Cashflow, geteilt durch die Investitionsausgaben, zeigt, wie weit die Ausgaben durch den operativen Cashflow gedeckt sind. Die Deckungskennzahlen auf Gewinnbasis lassen diese Ausgaben aus.
+- Das Ausfallrisiko hängt erstens an der Fähigkeit, operative Cashflows zu erzeugen, und zweitens an den finanziellen Verpflichtungen aus Zins und Tilgung. Hohe Cashflows relativ zu diesen Pflichten senken das Risiko. Firmen mit bedeutenden bestehenden Investitionen, die hohe Cashflows erzeugen, haben niedrigeres Ausfallrisiko als Firmen ohne solche Investitionen.
+- Auch die Volatilität zählt: stabilere operative Cashflows senken das Ausfallrisiko. Dividenden und neue Investitionsausgaben sind keine finanziellen Verpflichtungen in diesem Sinn, weil sie sich ohne rechtliche Folgen aufschieben lassen.
+- Standard & Poor’s definiert Funds from Operations zu Schuld als Jahresüberschuss plus Abschreibungen, geteilt durch die Schuld. In derselben Tabelle wird der freie operative Cashflow zu Schuld als Funds from Operations zu Schuld geführt und der diskontierte Cashflow zu Schuld als diskontierte Cashflows geteilt durch die Schuld.
 
 ## Funktionsweise
 
 - CFO to debt = unlevered Cashflow from operations / gesamte Schulden, mit Verweis auf Seite 686.
 - Die Zinsdeckung auf Cashbasis ist unlevered Cashflow from operations / Net cash interest.
 - Cash flow to capital expenditures = unlevered Cashflow from operations / Capital expenditures.
+- Der Gross Cash Flow des laufenden Jahres auf dem bestehenden Asset ist gewöhnlich der Nachsteuer-Betriebsgewinn plus die nicht zahlungswirksamen Belastungen, Abschreibung und Amortisation.
+- Der Nachsteuer-Betriebsgewinn der Free-Cashflow-Rechnung und der Nachsteuer-Betriebsgewinn der EVA-Rechnung müssen übereinstimmen. Anpassungen für Operating Leases und Forschungsausgaben gelten für beide.
+- In der stabilen CFROI-Formel steht (CFROI mal Bruttoinvestition minus Abschreibung und Amortisation) mal (1 minus Steuersatz) als operativer Nachsteuerterm vor den Nettoinvestitionen und der Änderung des Working Capital.
 
 ## Voraussetzungen
 
@@ -123,6 +131,8 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- Die Begründung, EBITDA sei der operative Cashflow der Firma, trägt nicht. Viele der Firmen, für die das EBITDA-Multiple genutzt wird, haben Investitionsausgaben, die den Cashflow abziehen.
+- Der Free Cashflow an die Firma ist der Gewinn vor Zinsen und nach Steuern minus (Investitionsausgaben minus Abschreibung und Amortisation plus Änderung des Working Capital). Er ist damit enger als ein EBITDA, das die Reinvestition nicht abzieht.
 
 ## Beispiele
 
@@ -135,6 +145,10 @@ aktualisiert: 2026-11-29
 - EDS: Jahresüberschuss 421, 1.143 und 1.363 Millionen Dollar in 1999 bis 2001, operativer Cashflow 1.936, 1.559 und 1.722 Millionen.
 - Cerner, sechs Monate bis Juni 2002: Gewinn 24.310 Tausend Dollar, operativer Cashflow 8.450 Tausend, nach einem Verlust von 62.655 Tausend und einem Cashflow von 33.385 Tausend im Vorjahr.
 - Xerox 1999: Gewinn aus fortgeführten Aktivitäten 1.424 Millionen Dollar, die Überleitung zum operativen Cashflow enthält einen Aufbau der Finanzierungsforderungen von 1.788 Millionen und Zuflüsse aus deren Verbriefung von 1.495 Millionen.
+- Boeing 1998 weist 2.161 Millionen Dollar operativen Cashflow aus, Home Depot 1.662 Millionen. Das Verhältnis zu den Investitionsausgaben ist 1,36 bei Boeing und 0,81 bei Home Depot.
+- Mediane produzierender Firmen 2007 bis 2009, Funds from Operations zu Schuld: AAA 155,50 Prozent, AA 79,20, A 54,50, BBB 35,50, BB 25,70, B 11,50, CCC 2,50.
+- Freier operativer Cashflow zu Schuld in denselben Klassen: 129,90, 40,60, 31,20, 16,10, 7,10, 2,20 und minus 3,60 Prozent. Diskontierter Cashflow zu Schuld: 84,40, 23,30, 19,90, 10,30, 5,50, 0,70 und minus 3,60 Prozent.
+- Im CFROI-Beispiel beträgt der Gross Cash Flow 390 Millionen Dollar auf eine Bruttoinvestition von 2.431 Millionen, bei einem Restwert von 607,8 Millionen und zehn Jahren Lebensdauer.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -27,6 +27,8 @@ aktualisiert: 2026-11-29
 - Weber et al. (2014) finden bei 5.000 europäischen Privatanlegern eines Online-Discountbrokers von 1999 bis 2011 dieselbe Lotterie-Mentalität: niedrig bepreiste Aktien mit hoher idiosynkratischer Volatilität oder hoher idiosynkratischer Schiefe.
 - Nach Weber et al. (2014) hätte das Beseitigen der Präferenz für Lotterieaktien die Jahresrendite des durchschnittlichen Anlegers um 3 Prozent verbessern können.
 - Privatanleger halten tendenziell hochvolatile Aktien im Lotteriestil und unterdiversifizierte Portfolios.
+- Studien zur Risikoaversion kommen zu zwei Schlüssen: Menschen gewichten den Schmerz eines Verlusts stärker als die Freude eines gleich großen Gewinns, und sie bewerten sehr große positive Auszahlungen, Longshots, weit höher, als es deren Wahrscheinlichkeit rechtfertigt.
+- Ein volleres Renditemaß soll deshalb nicht nur die Höhe der erwarteten Rendite enthalten, sondern auch die Wahrscheinlichkeit sehr großer positiver Renditen. Gemeint ist nur der nicht diversifizierbare Teil dieser Schiefe, die Co-Schiefe.
 
 ## Funktionsweise
 

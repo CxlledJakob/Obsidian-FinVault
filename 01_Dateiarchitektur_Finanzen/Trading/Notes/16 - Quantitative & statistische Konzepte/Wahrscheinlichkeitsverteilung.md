@@ -389,6 +389,18 @@ aktualisiert: 2026-11-29
 - Das Profil von Firma A ähnelt der beobachteten fettsschwänzigen, rechtsschiefen Verteilung der Aktienrenditen.
 - Downside-Risiko ist die Wahrscheinlichkeit extrem niedriger Renditen, Upside-Potenzial die Wahrscheinlichkeit extrem hoher Renditen.
 - Bei gleichem Erwartungswert können sich die Verteilungen um diesen Wert unterscheiden, sodass die Anlagen nicht gleichwertig sind.
+- Bei einer Normalverteilung der Renditen genügen erwartete Rendite und Varianz oder Standardabweichung. Die Verteilung ist symmetrisch, die Schiefe ist null, und die Kurtosis wird hier als null angesetzt.
+- Eine Power-Law-Verteilung verknüpft zwei Größen über eine Proportionalitätskonstante und einen Exponenten. Normale und lognormale Verteilungen passen zu milder, wohlverhaltener Zufälligkeit. Power Laws passen zu wilder Zufälligkeit, bei der eine einzelne Beobachtung die Grundgesamtheit überproportional beeinflusst.
+- Aktien- und Rohstoffpreise zeigen lange Phasen kleiner Bewegungen, unterbrochen von wilden Ausschlägen in beide Richtungen, und fallen damit unter die wilde Zufälligkeit. Verdoppelt sich der Wert, sinkt die Wahrscheinlichkeit seines Auftretens mit dem Quadrat des Exponenten.
+- Ein Exponent zwischen 0 und 2 erzeugt Extreme häufiger als eine Normalverteilung. Zwischen 1 und 2 heißen die Verteilungen stabil Pareto und haben unendliche Varianz. Fama schätzte 1965 den Aktienexponenten auf 1,7 bis 1,9. Gabaix, Gopikrishnan, Plerou und Stanley finden 2003 für 500 Aktien von 1929 bis 1987 einen Exponenten von etwa 3.
+- Aktienrenditen können nicht unter minus 100 Prozent fallen. Die Verteilung hat deshalb dicke Ränder und eine Neigung zu extremen positiven statt extremen negativen Werten, also höhere Kurtosis und positive Schiefe.
+- Press kombiniert 1967 eine stetige Preisverteilung mit einer Poisson-Verteilung für Sprünge in unregelmäßigen Abständen. Die Poisson-Parameter sind die erwartete Sprunggröße, deren Varianz und die Wahrscheinlichkeit eines Sprungs in der Periode. Jarrow und Rosenfeld bauen 1984 eine Sprungkomponente in ein CAPM ein.
+- Unter der Normalverteilung mit 15 Prozent Standardabweichung und 10 Prozent Mittel werden 40, 55 und 85 Prozent Rendite einmal in 44, 740 und 3,5 Millionen Jahren erwartet. Unter einem Power Law mit Exponent 2 werden 25, 50 und 100 Prozent einmal in 6, 24 und 96 Jahren überschritten.
+- In der fraktalen Beschreibung wiederholen sich Muster auf kürzeren Intervallen, obwohl der Kurs auf längeren Intervallen zufällig aussieht. Die fraktale Dimension steigt mit der Zackigkeit. Die Küste von Cornwall liegt bei 1,25, die glattere südafrikanische Küste bei 1,02. Volatilere Aktien liegen höher.
+- Black-Scholes unterstellt stetige und lognormal verteilte Preise. Wenn bei Realoptionen der Barwert der Cashflows dem Preis entspricht, sind Nichtnormalität und eine stetige Verteilung schwer haltbar. Das Binomialmodell lässt eine breitere Klasse von Preisprozessen zu.
+- Der multiplikative Binomialprozess hält die prozentuale Sprunggröße von Periode zu Periode konstant. Die Illustration nimmt symmetrische Wahrscheinlichkeiten an.
+- N(d2) misst im Produktbeispiel die Wahrscheinlichkeit, dass das Projekt vor Ablauf tragfähig wird. In Illustration 28.1 ist N(d2) gleich 0,0451, die Wahrscheinlichkeit ist niedrig. Beim Avonex-Patent ist N(d1) gleich 0,8720 und N(d2) gleich 0,2076.
+- Verteilungen für Marktgröße, Marktanteil und Marge können aus Markttests stammen und über Szenarien oder Simulationen eine Verteilung der Barwerte erzeugen.
 
 ## Funktionsweise
 
@@ -428,6 +440,14 @@ aktualisiert: 2026-11-29
 - Ist at gegeben die Vergangenheit multivariat normal mit Kovarianz Σt, dann ist der Cholesky-transformierte Vektor bt multivariat normal mit Mittelwert null und diagonaler Kovarianz Gt. Die Log-Dichte ist, bis auf eine Konstante, die Summe über i von minus ein halb mal [ln(gii,t) plus b hoch 2 von it geteilt durch gii,t].
 - Für bivariate normale Schocks hängt die bedingte Dichte von den beiden bedingten Varianzen und der einen Korrelation ab. Die quadratische Form darin ist a1 zum Quadrat durch σ11 plus a2 zum Quadrat durch σ22 minus 2 mal ρ21 mal a1 mal a2, geteilt durch die Wurzel aus dem Produkt der beiden Varianzen.
 - Ein Prognoseschritt zieht vn+1 aus N(0, σ²v,j) und εn+1 aus N(0,1).
+- Im ersten Simulationsschritt werden Wahrscheinlichkeitsverteilungen der zentralen Inputs festgelegt. Eine Normalverteilung wird über Mittelwert und Standardabweichung beschrieben.
+- Jeder Lauf zieht ein Ergebnis aus jeder Verteilung. Sind diese Verteilungen zufällig gewählt, ist das Ergebnis bedeutungslos.
+- Ein Markttest liefert eine Verteilung des heutigen Marktpotenzials. Die für die Option maßgebliche Verteilung ist die des Marktes in der Zukunft, nicht die Schätzunsicherheit von heute.
+- Nach vielen Läufen ist der Mittelwert der Verteilung der Barwerte der erwartete Projektwert, und die Standardabweichung dieser Verteilung der Varianzinput der Option.
+- Für die Simulation wird jedem unsicheren Bewertungsparameter eine Wahrscheinlichkeitsverteilung gegeben. Jeder Lauf zieht aus jeder Verteilung ein Ergebnis. Über viele Läufe entsteht eine Verteilung des Investmentwerts.
+- Verteilungen werden aus historischen Daten, aus Querschnittsdaten oder aus einer statistischen Verteilung mit geschätzten Parametern gewonnen. Manche Inputs bleiben diskret, andere stetig.
+- Die jährlichen Änderungen der langfristigen Treasury-Bond-Sätze von 1928 bis 2010 dienen als Histogramm für künftige Änderungen. Die Vorsteuer-Operativmargen der US-Softwarefirmen im Januar 2011 dienen als Querschnittsverteilung.
+- Der Ölpreis von Exxon wird aus dreißig Jahren inflationsbereinigter Preise als empirische Verteilung gewonnen. Die nächste statistische Form ist die Lognormalverteilung. Die Preise reichen von etwa 8 Dollar bis über 120 Dollar je Barrel, der Mittelwert wird auf die damaligen 45 Dollar gesetzt.
 
 ## Voraussetzungen
 
@@ -451,6 +471,7 @@ aktualisiert: 2026-11-29
 - Nichtnormale stabile Verteilungen sind unter Addition stabil und können Exzess-Kurtosis erfassen, haben aber keine endliche Varianz, im Konflikt mit den meisten Finanztheorien, und sind statistisch schwer zu modellieren.
 - Bei Hochfrequenzdaten wird die Stetigkeit zum Problem. An der NYSE änderten sich Aktienkurse vor Juli 1997 in Achteldollar und von Juli 1997 bis Januar 2001 in Sechzehnteldollar; ab dem 29. Januar 2001 handelten alle NYSE- und AMEX-Aktien in Dezimalen. Die Tick-Rendite einer dort gelisteten Aktie ist nicht stetig.
 - Mischungsparameter, etwa α bei der endlichen Normalmischung, sind schwer zu schätzen.
+- Umsatzwachstum kann nicht wirklich normalverteilt sein, Untergrenze minus 100 Prozent. Man nimmt eine Verteilung, die nahe genug liegt, dass die Fehler den Schluss nicht zerstören. Die Parameter bleiben zu schätzen, aus der Historie oder aus Unterschieden in der Vergleichsgruppe.
 
 ## Beispiele
 
@@ -500,6 +521,8 @@ aktualisiert: 2026-11-29
 - Im GE-Beispiel sind die Priors β1 ~ N(0,3, 0,09), β2 ~ N(1,3, 0,09) und ei ~ Beta(5, 95).
 - Im Experiment von Caginalp et al. (2000) ist die Verteilung der unsicheren Dividenden bekannt. Vier Ausgänge haben je die Wahrscheinlichkeit 0,25, mit Auszahlungen von 0, 8, 28 und 60.
 - Beide Beispielfirmen haben einen Erwartungswert der Umsätze von 100 Millionen Dollar und einen Unternehmenswert von 133 Millionen Dollar. Die Standardabweichung der Werte ist 198,8 Millionen bei A und 103,3 Millionen bei B.
+- Im Ölreserven-Call sind N(d1) gleich 0,8498 und N(d2) gleich 0,6030, bei d1 gleich 1,0359 und d2 gleich 0,2613.
+- Bei Gulf ist N(d1) gleich 0,9510 und N(d2) gleich 0,8542. Bei Secure Mail ist der Call S mal N(d1) minus K mal e hoch minus r t mal N(d2), mit N(d1) gleich 0,4932, N(d2) gleich 0,1282, d1 gleich 0,0171 und d2 gleich minus 1,1351.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -143,12 +143,63 @@ aktualisiert: 2026-11-29
 - Im Juni 1991 lag die deutsche Inflation bei 3,7 Prozent und die britische mit 8,4 Prozent mehr als doppelt so hoch. Erst im April 1992 hatte Deutschland die höhere Inflationsrate.
 - Das Grundproblem des Europäischen Währungssystems ist, dass stabile Inflation das Hauptziel ist, die Länder aber nicht immer im selben Regime sind. Manche brauchen bei hoher Inflation eine Straffung, andere niedrigere Zinsen zur Belebung. Der Black Wednesday zeigt dieses Problem.
 - Italien hatte die höhere Inflation. Bis 1987 war die Kaufkraft der Lira gegenüber der D-Mark auf handelsgewichteter Basis schätzungsweise um 50 Prozent gefallen.
+- In Inflationsphasen liefert FIFO unter den drei zulässigen Vorratsmethoden die niedrigsten Herstellungskosten und den höchsten Nettogewinn, und der Vorrat wird nahe den aktuellen Wiederbeschaffungskosten bewertet. LIFO liefert die höchsten Herstellungskosten und den niedrigsten Nettogewinn; der Vorrat beruht auf den Kosten früherer Einkäufe.
+- Firmen übernehmen LIFO in Phasen hoher Inflation wegen des Steuervorteils. Höhere Herstellungskosten auf Basis der gegen Ende der Periode gezahlten Preise senken den ausgewiesenen steuerpflichtigen Gewinn und den Nettogewinn und erhöhen die Cashflows.
+- Studien zufolge übernehmen größere Firmen LIFO eher, wenn die Preise für Rohstoffe und Arbeit steigen, das Vorratswachstum variabler ist und andere steuerliche Verlustvorträge fehlen.
+- Bei schnellem Vorratsumschlag ähnelt die Bewertung zum gewichteten Durchschnitt aller Einkäufe der Periode eher FIFO als LIFO.
+- Die LIFO-Reserve, die Fußnoten-Differenz der Vorratsbewertung zwischen FIFO und LIFO, erlaubt, Anfangs- und Endbestand, Herstellungskosten und Gewinn auf FIFO umzustellen, damit Firmen mit verschiedenen Methoden vergleichbar werden.
+- Unerwartete Inflation gehört bei Chen, Roll und Ross 1986 zu den makroökonomischen Größen, die mit den statistischen Faktoren der Faktorenanalyse korrelieren, neben Industrieproduktion, Ausfallprämie, Zinsstruktur und realem Zins.
+- Das Inflationsbeta misst die Empfindlichkeit der Anlage gegenüber Inflationsänderungen. Die Prämie ist die erwartete Rendite eines Portfolios mit Beta eins auf die Inflation und null auf die anderen Faktoren, abzüglich des risikolosen Satzes.
+- Im Arbitrage-Pricing-Modell zählen unerwartete Änderungen der Inflation, zusammen mit Bruttosozialprodukt und Zinsen, zum marktweiten Risiko, das viele oder alle Firmen trifft, nicht zum firmenspezifischen Rest.
+- Der risikofreie Satz muss zur Messung der Cashflows passen. Nominale Cashflows in US-Dollar gehören zum US-Treasury-Satz. Entscheidend ist die Währung der Cashflows, nicht der Sitz der Firma: Nestlé lässt sich in Franken mit schweizerischem langfristigem Staatssatz oder in Pfund mit britischem risikofreiem Satz bewerten.
+- Unter Kaufkraftparität bilden Zinsunterschiede Unterschiede der erwarteten Inflation ab. Cashflows und Diskontsatz werden beide von der erwarteten Inflation getroffen; ein niedriger Diskontsatz aus einem niedrigen risikofreien Satz wird genau durch niedrigeres nominales Wachstum ausgeglichen, der Wert bleibt gleich.
+- Bildet der Zinsunterschied die Inflationsdifferenz nicht ausreichend ab, unterscheiden sich die Werte je nach Währung. Firmen werden höher bewertet, wenn die verwendete Währung niedrige Zinsen relativ zur Inflation hat. Das Risiko ist, dass die Zinsen später steigen, um die Lücke zu schließen, und die Werte dann zusammenlaufen.
+- Bei hoher und instabiler Inflation wird oft real bewertet: reale Wachstumsraten, ohne das Wachstum aus Preissteigerungen, und dazu reale Diskontsätze. Dafür braucht es einen realen risikofreien Satz.
+- Staatswechsel und Staatsanleihen sind nominal ausfallfrei, real aber nicht, weil die erwartete Inflation schwanken kann. Den nominalen Zins um eine erwartete Inflationsrate zu kürzen, liefert bestenfalls eine Schätzung des realen risikofreien Satzes.
+- Inflationsindexierte Treasuries, TIPs, garantieren keine nominale, sondern eine reale Rendite. Ein Papier mit 3 Prozent realer Rendite bringt ungefähr 7 Prozent nominal bei 4 Prozent Inflation und nur 5 Prozent nominal bei 2 Prozent Inflation.
+- Reale Bewertungen sind in den USA selten verlangt, weil die erwartete Inflation historisch stabil und niedrig war. Gerade die Märkte, die reale Bewertungen am ehesten brauchen, haben oft keine inflationsindexierten ausfallfreien Papiere.
+- Dollar-Eigenkapitalkosten lassen sich mit dem Verhältnis der erwarteten Inflationsraten in einen nominalen Satz in Landeswährung umrechnen. Für Embraer, 8,31 Prozent in Dollar, 6 Prozent erwartete Inflation in Brasilien und 2 Prozent in den USA: (1,0831) mal (1,06/1,02) minus 1 gleich 12,56 Prozent in nominalen brasilianischen Real.
+- Diese Umrechnung unterstellt, dass die Risikoprämie mit der Inflation mitwächst. Die Alternative rechnet den nominalen Satz in Real von vorn, ausgehend von einem nominalen risikofreien Satz in Real von 8 Prozent zum Zeitpunkt der Analyse: 8 plus 0,88 mal 4,00 plus 0,27 mal 3,66 gleich 12,51 Prozent.
+- Die beiden nominalen Sätze, 12,56 Prozent über das Inflationsverhältnis und 12,51 Prozent ab dem lokalen Nominalsatz, liegen dicht beieinander. Ein realer risikofreier Satz in derselben Gleichung liefert dagegen reale Eigenkapitalkosten.
+- Die erwarteten Wachstumsraten aller Firmen hängen an Wirtschaftsdaten zu Bruttosozialprodukt, Zinsen und Inflation. Analysten schreiben die Prognosen fort, wenn neue Informationen zur Gesamtwirtschaft und zu Fiskal- und Geldpolitik kommen.
+- Wächst die Wirtschaft schneller als bisher prognostiziert, heben Analysten die erwarteten Wachstumsraten zyklischer Firmen an.
+- In einer nominalen Bewertung ist die stabile Wachstumsrate nominal und enthält eine erwartete Inflationskomponente. In einer realen Bewertung ist die stabile Rate niedriger begrenzt.
+- Der nominale risikolose Zins ist der reale risikolose Zins plus die erwartete Inflation. Langfristig läuft der reale risikolose Zins auf das reale Wirtschaftswachstum zu und der nominale risikolose Zins auf das nominale Wirtschaftswachstum.
+- Wird eine Hochinflationswährung für Cashflows und Diskontsätze verwendet, ist die stabile Wachstumsrate viel höher, weil die erwartete Inflation auf das Realwachstum aufgeschlagen wird. In einer Niedriginflationswährung ist die stabile Rate viel niedriger.
+- Wenn Inflation die Wiederbeschaffungskosten der Vermögenswerte hochdrückt oder Technologie sie senkt, kann Tobins Q ein aktuelleres Wertmaß der Aktiva sein als der bilanzielle Buchwert.
+- In inflationären Zeiten, wenn die Wiederbeschaffungskosten steigen, liegt Tobins Q in der Regel unter dem unbereinigten Kurs-Buchwert-Verhältnis, und der Abstand wird bei Firmen mit älteren Vermögenswerten größer.
+- Fallen die Wiederbeschaffungskosten durch technischen Wandel viel schneller als der Buchwert, liegt Tobins Q in der Regel über dem unbereinigten Kurs-Buchwert-Verhältnis.
+- Für eine reife Firma mit wenig Wachstum, etwa ein Stahlunternehmen, kann der Marktwert der Firma als Proxy für den Marktwert der vorhandenen Aktiva dienen und der Buchwert der Aktiva um die Inflation angepasst werden.
+- Ein Abschwung und ein Anstieg der Realzinsen treffen Real- und Finanzaktiva gemeinsam nachteilig; Inflation ist die makroökonomische Variable mit dramatisch unterschiedlichen Folgen für die beiden Anlageklassen.
+- Höher als erwartete Inflation hatte historisch negative Folgen für Finanzaktiva; Anleihen und Aktien wurden von unerwarteter Inflation beeinträchtigt, während unerwartete Inflation auf Realaktiva positiv wirkt.
+- Fama und Schwert berichten, dass ein Anstieg der Inflationsrate um 1 Prozent die Anleihekurse um 1,54 Prozent und die Aktienkurse um 4,23 Prozent fallen lässt.
+- Wohnimmobilien waren die einzige von Fama und Schwert verfolgte Anlageklasse mit positivem Effekt unerwarteter Inflation.
+- Ein ewiges Wachstum von 8 Prozent, wie es die Banker für Congoleum nach 1984 ansetzten, wäre 1979 angemessen gewesen, weil Inflation und Zinsen damals viel höher waren als in den 1990er Jahren.
+- Die Unterschiede zwischen Real- und Finanzvermögensrenditen werden größer, wenn sich die Inflationsraten ändern.
+- In einem stabilen Immobilienmarkt liegt das erwartete Wachstum der Cashflows nahe der erwarteten Inflationsrate; in engen Märkten mit niedriger Leerstandsquote kann das Mietwachstum die Inflation übertreffen, bis die Knappheit verschwindet, in Märkten mit hoher Leerstandsquote bleibt es darunter.
+- Eine Variante des Terminal Value schreibt den heutigen Immobilienwert mit der erwarteten Inflationsrate fort: 10 Millionen Dollar werden bei 3 Prozent Inflation in zehn Jahren zu 13,44 Millionen Dollar, 10 Millionen mal 1,03 hoch 10.
+- Die Immobilienrisikoprämie, Kapitalisierungsrate minus risikofreier Satz, lief Anfang der 1980er Jahre unabhängig von Aktien- und Anleiherisikoprämien, passend zu den niedrigen oder negativen Korrelationen.
+- Ab Mitte der 1990er Jahre und beschleunigt im folgenden Jahrzehnt konvergierte die Immobilienrisikoprämie in Höhe und Richtung mit Equity- und Bond-Risikoprämien.
+- Mietpreisbindung deckelt Mietsteigerungen, ohne das Abwärtsrisiko zu begrenzen, und senkt in der Regel die erwartete Wachstumsrate der Cashflows und den Wert.
+- Der Goldpreis hat sich umgekehrt zum Vertrauen in Zentralbanken und Regierungen bewegt und ist gestiegen, wenn ein Teil der Anleger dieses Vertrauen verlor, also eine Entwertung der Währung durch Inflation oder systematische Staatsversagen bis zum Ausfall fürchtete.
+- Als Anleger soll man nach diesem Text mehr Gold halten, wenn man erwartet, dass das Vertrauen in Zentralbanken und Regierungen schwindet, und weniger, wenn man erwartet, dass es zunimmt.
+- Für die Taxilizenz wird unterstellt, dass der erwartete operative Gewinn langfristig mit der erwarteten Inflation von 3 Prozent Schritt hält.
+- Die Bruttoinvestition für den CFROI entsteht, indem zum Buchwert die kumulierte Abschreibung und Inflationsanpassungen addiert werden. Der erwartete Restwert am Ende der Lebensdauer, in heutigen Dollar, ist gewöhnlich der nicht abschreibbare Teil der Anfangsinvestition, etwa Grund und Gebäude, auf heutige Dollar angepasst.
+- Der CFROI ist der interne Zinsfuß auf reale, nicht nominale Cashflows und wird mit den realen Kapitalkosten verglichen. Die interne-Zinsfuß-Analyse eines Projekts kann ganz nominal erfolgen und dann mit nominalen Kapitalkosten verglichen werden, oder ganz real und dann mit realen Kapitalkosten.
+- Der Fade des CFROI läuft auf die realen Kapitalkosten zu. Holt projiziert eine Firma mit 20 Prozent aktuellem CFROI und 8 Prozent realen Kapitalkosten mit über die Zeit sinkendem CFROI.
 
 ## Funktionsweise
 
 - Drei Wege des Schuldenabbaus sind extrem deflationär: Preise senken, um Marktanteil zu kaufen; Assets im Notverkauf abstoßen, wodurch die Preise fallen und billiger Output die Preisstruktur untergräbt; ausfallen und in Konkurs gehen, was weitere Notverkäufe auslöst.
 - Ein Fehlschluss der Zusammensetzung: Was mikroökonomisch stimmt, gilt makroökonomisch nicht. Jeder Analyst kann seinen Firmen 15 Prozent langfristiges Wachstum zutrauen, in der Summe ist das unmöglich. Für jede Firma kann die Cashflow-Politik rational sein und für die Wirtschaft trotzdem falsch.
 - Keynes: Deflation stellt Firmen lang in reale Assets und kurz in nominale Verbindlichkeiten, genau falsch herum. Die Position schließt sich nur, indem die Produktion stillgelegt wird.
+- Aufbau des risikofreien Satzes aus Fundamentaldaten: erwartete Inflation plus erwartete langfristige reale Wachstumsrate. 2011 ergaben 6 Prozent erwartete Inflation in Indien plus 1 Prozent Zins der inflationsindexierten US-Treasury einen risikofreien Satz von 7 Prozent in indischen Rupien.
+- Umrechnung über die Inflationsdifferenz: lokaler risikofreier Satz gleich (1 plus ausländischer risikofreier Satz) mal (1 plus erwartete lokale Inflation) geteilt durch (1 plus erwartete ausländische Inflation), minus 1. Beispiel: 4 Prozent in US-Dollar, 11 Prozent erwartete Inflation in indonesischen Rupiah gegen 2 Prozent in US-Dollar, 1,04 mal 1,11/1,02 minus 1 gleich 13,18 Prozent.
+- Die Dollar-Eigenkapitalkosten lassen sich mit dem Inflationsverhältnis in die Landeswährung skalieren. Petrobras: 1,1177 mal (1,06/1,02) minus 1 gleich 16,15 Prozent in brasilianischen Real bei 6 Prozent brasilianischer und 2 Prozent US-Inflation.
+- Unterschiedliche erwartete Inflation verschiebt Wechselkurs, Kapitalkosten und stabile Wachstumsrate. Gerdau wird in Dollar gerechnet, auch weil risikofreie Sätze und Risikoprämien in Real schwer zu schätzen sind.
+- Erwartete Inflation 2 Prozent in Dollar und 5 Prozent in Real lässt den Real abwerten. Vom Kurs 2,252 Real je Dollar im März 2009 lauten die erwarteten Kurse der fünf Folgejahre 2,32, 2,39, 2,46, 2,53 und 2,60.
+- Die Kapitalkosten in Real sind (1 plus Kapitalkosten in Dollar) mal (1,05 geteilt durch 1,02) minus 1. Aus 10,79 Prozent in Dollar werden 14,05 Prozent in Real.
+- Die stabile Wachstumsrate in Real ist (1 plus stabile Wachstumsrate in Dollar) mal (1,05 geteilt durch 1,02) minus 1. Aus 3 Prozent in Dollar werden 6,03 Prozent in Real. Die stabilen Kapitalkosten in Real betragen nach derselben Anpassung 11,89 Prozent.
 
 ## Voraussetzungen
 
@@ -158,12 +209,18 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Übersteigt die ewige Wachstumsrate einer Rohstofffirma die Inflation, unterstellt die Bewertung, dass die Firma in andere Geschäfte ausgreift, und das Beta ist gegen 1 anzuheben.
+- Im stabilen Wachstumsmodell darf die Wachstumsrate höchstens das Wirtschaftswachstum erreichen: das nominale, wenn die Kapitalkosten nominal sind, und das reale, wenn die Kapitalkosten real sind.
+- Eine aus Fundamentaldaten gerechnete Wachstumsrate kann für stabiles Wachstum in einer Währung mit niedriger erwarteter Inflation zu hoch sein. Bei Telesp wären 5,46 Prozent ein solcher Fall; der risikofreie Satz in Real lag im Mai 2011 bei 7 Prozent.
+- Keine Firma kann dauerhaft schneller wachsen als das langfristige nominale Wachstum der Wirtschaft.
+- Der risikofreie Satz ist ein brauchbarer Proxy für dieses langfristige nominale Wachstum, weil er aus zwei Teilen besteht: der erwarteten Inflation und der erwarteten Realrendite. Die Realrendite muss langfristig dem realen Wachstum entsprechen.
 
 ## Risiken und Grenzen
 
 - Steigt die Jahresrendite mittelfristiger Anleihen auf den langfristigen Durchschnitt von 6,75 Prozent, könnten sie die Hälfte ihres Werts verlieren, weil Anleihepreise sich gegenläufig zu Zinsänderungen bewegen.
 - Buffett schrieb 2012, Festzinspapiere gehörten zu den gefährlichsten Assets, hätten über das letzte Jahrhundert in vielen Ländern die Kaufkraft zerstört, obwohl Zinsen und Tilgung pünktlich gezahlt wurden, und sollten ein Warnschild tragen.
 - Der letzte Anleihe-Bärenmarkt dauerte von 1946 bis 1981 und gipfelte in Renditen mittelfristiger Treasuries von über 15 Prozent.
+- Dieser inflationsangepasste Buchwert bildet die Ertragskraft der Aktiva nicht ab.
 
 ## Beispiele
 
@@ -179,6 +236,12 @@ aktualisiert: 2026-11-29
 - 1980 war ein Jahr hoher Inflation mit 12,52 Prozent Veränderung des CPI, und die mediane LIFO-Reserve erreichte 13,49 Prozent des Eigenkapitals; bis 2004 sanken Inflation und LIFO-Reserven, der Median lag 2004 bei 3,00 Prozent.
 - 1979 betrug die CPI-Veränderung 13,29 Prozent, und die mediane Veränderung der LIFO-Reserve erreichte 1,06 Prozent des Umsatzes, das Hoch der Reihe 1976 bis 2004.
 - Am 75. Perzentil lag die LIFO-Reserve 1980 bei 22,63 Prozent des Eigenkapitals und am 25. Perzentil bei 6,65 Prozent; über alle Jahre 1976 bis 2004 beträgt der Median 6,50 Prozent.
+- Ein Liquidationswert auf dem Buchwert wird um die Inflation der Periode angepasst. Bei einem Buchwert von 2 Milliarden Dollar in zehn Jahren, einem Durchschnittsalter der Aktiva von fünf Jahren und 3 Prozent erwarteter Inflation ist der Liquidationswert 2 Milliarden mal 1,03 hoch 5, also 2,319 Milliarden Dollar.
+- Eine US-Firma 2011 kann in nominalen US-Dollar eine stabile Rate bis 2,0 Prozent tragen und in realer Rechnung nur 1 Prozent.
+- Die stabile Rate für Cemex, den mexikanischen Zementhersteller, ist viel höher, wenn die Bewertung in mexikanischen Peso statt in US-Dollar erfolgt.
+- Der in Real diskontierte Wert der operativen Assets von Gerdau, zum geltenden Kurs 2,252 Real je Dollar umgerechnet, beträgt 26.315 Millionen Dollar und liegt nahe an der direkten Dollar-Bewertung von 26.996 Millionen Dollar.
+- Im Zahlenbeispiel ist der konventionelle CFROI 11,71 Prozent bei realen Kapitalkosten von 8 Prozent. Die alternative Rechnung mit ökonomischer Abschreibung zum Satz von 8 Prozent ergibt 10,87 Prozent.
+- Healthy Foods in der Aufgabe: Buchwert der Assets 100 Millionen, fünf Jahre alt, über die Zeit 50 Millionen abgeschrieben, durchschnittliche Inflation 2 Prozent je Jahr. Nominale Kapitalkosten 10 Prozent, erwartete Inflation 2 Prozent. Der Vergleich der realen Rendite mit den realen Kapitalkosten entscheidet, ob die bestehenden Investitionen Wert schaffen.
 
 ## Unterschiedliche Quellenpositionen
 

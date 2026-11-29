@@ -46,6 +46,7 @@ aktualisiert: 2026-11-29
 - Der Dispositionseffekt erzeugt Gegenwind, weil Gewinner zu früh verkauft und Verlierer zu lange gehalten werden, sodass Trends länger andauern, bevor sie den wahren Wert erreichen.
 - Er gehört mit Anchoring und Herdenverhalten zu den häufigsten Erklärungen für Gewinne aus Momentum und aus Trendfolge. Frazzini (2006) wird dafür angeführt.
 - Gewinne früh mitzunehmen und Verlierer zu lange zu halten stammt aus der Prospect Theory und führt nach dem Text zu Verlusten, weil es das sprunghafte Verhalten der Marktprodukte nicht berücksichtigt.
+- Anleger geben Fehler ungern zu und verdoppeln deshalb in manchen Fällen ihre Einsätze, wenn die Aktien im Kurs fallen.
 
 ## Funktionsweise
 

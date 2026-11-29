@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Fraktale Dimension
@@ -26,6 +26,9 @@ aktualisiert: 2026-11-05
 - Der Hurst-Koeffizient hängt mit der fraktalen Dimension über H = 2 − D zusammen.
 - Ehlers hält die Schätzung des Hurst-Koeffizienten über die fraktale Dimension für die praktikabelste Methode bei kürzerfristigen Marktdaten.
 - Natürliche Fraktale wie eine Küstenlinie haben nicht die echte Regelmäßigkeit einer algorithmischen Struktur, sind aber statistisch selbstähnlich; deshalb muss man die gemessene fraktale Dimension über verschiedene Skalen mitteln.
+- Mandelbrot begründete in den 1970er Jahren die fraktale Geometrie. Ein Fraktal ist eine Form, die in kleineren Teilen dieselbe Form wiederholt. Eine Küste sieht aus der Ferne unregelmäßig aus und aus der Nähe ähnlich. Höhere fraktale Dimensionen bedeuten gezacktere Formen: die raue Küste von Cornwall hat 1,25, die glattere südafrikanische Küste 1,02.
+- Aktienkurse sehen über längere Intervalle zufällig aus und zeigen über kürzere Intervalle sich wiederholende Muster. Volatilere Aktien liegen bei der fraktalen Dimension höher, sie dient damit als Risikomaß.
+- Mit der fraktalen Geometrie lassen sich häufigere Kurssprünge als unter der Normalverteilung, lange Phasen gleichgerichteter Bewegung und die entstehenden Preisblasen erklären.
 
 ## Funktionsweise
 

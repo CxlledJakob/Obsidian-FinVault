@@ -67,6 +67,9 @@ aktualisiert: 2026-11-29
 - Im Beispiel mit Sicherheiten, die von 100 auf 90 Dollar fallen, hat die Bank keinen Anreiz, über 80 Dollar zu verkaufen, weil nur die Schuld von 80 Dollar ihr zusteht. Die Verwertung kann den Transaktionswert bis auf 80 Dollar drücken.
 - Kennt die Bank Bestände und eine bevorstehende unfreiwillige Liquidation, hat sie einen Anreiz, diese Titel leerzuverkaufen und bei der Liquidation billiger zurückzukaufen, möglicherweise vom Fonds selbst. Das drückt die Preise und beschleunigt die Liquidation.
 - Warther (1995) zeigt, dass Zu- und Abflüsse von Publikumsfonds die gleichzeitigen Renditen der Titel beeinflussen, die diese Fonds halten.
+- Bei dünn gehandelten Verliereraktien können schon kleine Trades den Preis verändern und einen höheren Kaufpreis oder einen niedrigeren Verkaufspreis erzeugen.
+- Mehrere Studien schließen, dass Blocktransaktionen die Preise beeinflussen.
+- Zum Preiseinfluss gehören neben Ausführungsgebühren und Bid-Ask-Spreads die Preisänderungen, die der eigene Handel auslöst; ein vollständiger Test berücksichtigt sie, bevor er über eine Strategie urteilt.
 
 ## Funktionsweise
 
@@ -92,6 +95,9 @@ aktualisiert: 2026-11-29
 - Die Regulation NMS im Juli 2007 trug zum drastischen Rückgang der durchschnittlichen Trade-Größen und zum Verschwinden des NYSE-Blocktrades bei.
 - Hätten die Aktien perfekte Substitute, voraussichtlich andere Titel derselben Branche, müssten diese Bestimmtheitsmaße nach Kontrolle der firmenspezifischen Nachrichten nahe bei eins liegen; sie liegen weit darunter. Die verfügbaren Substitute sind weit von perfekt entfernt, und andere Schocks als Nachrichten bewegen die Kurse.
 - Die Aufnahme in den S&P 500, die voraussichtlich keine Information über die Firma vermittelt, ging 1976 bis 1996 mit einem durchschnittlichen Kursanstieg von 3,5 Prozent einher; Nachfrageverschiebungen bewegen die Kurse, und Arbitrage beseitigt diesen Einfluss nicht.
+- Anleger nutzen die Preiswirkung von Blocktransaktionen nicht aus, weil sie dafür sehr oft handeln müssten und Transaktionskosten anfallen; ein Parkett-Specialist kann schnell, oft und zu keinen oder sehr niedrigen Kosten handeln.
+- Eine Strategie, die in sehr kleine Firmen investiert, kann auf dem Papier Überschussrenditen erzeugen, die in der Praxis nicht bestehen, weil der Preiseinfluss erheblich ist.
+- Bei dünnem Handel können schon kleine Orders den Kaufpreis heben oder den Verkaufspreis drücken.
 
 ## Beispiele
 

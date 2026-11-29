@@ -74,6 +74,12 @@ aktualisiert: 2026-11-29
 - Das Zeitreihenmittel der Renditedifferenz zwischen dem Dezil mit dem höchsten und dem mit dem niedrigsten E/P im Jahr nach der Bildung beträgt 0,0435 und ist groß und positiv, im Einklang mit dem empirischen Querschnittsbefund.
 - Diese Differenz ist keine Risikoprämie: der repräsentative Anleger des Modells ist risikoneutral.
 - Eine nach der Größe der Überraschung relativ zur Prognose des Anlegers sortierte Rechnung liefert sehr ähnliche Ergebnisse wie die Sortierung nach der rohen Gewinnänderung.
+- Bei negativem Gewinn je Aktie ist das Kurs-Gewinn-Verhältnis nicht sinnvoll und wird meist nicht berichtet, Verlustfirmen fallen aus dem Durchschnitt. Die Earnings Yield, der Kehrwert des Kurs-Gewinn-Verhältnisses, lässt sich für alle Firmen rechnen, auch für die mit Verlust, und ist damit ein Ausweg aus dieser Auswahlverzerrung.
+- Die Gewinnrenditen des S&P 500 und die Treasury-Bond-Sätze zum jeweiligen Jahresende 1960 bis 2010 hängen stark positiv zusammen. Die Korrelation beträgt 0,665.
+- Die Regression der Gewinnrendite auf den T-Bond-Satz und die Differenz aus T-Bond- und T-Bill-Satz, Daten 1960 bis 2010, lautet EP gleich 0,0261 plus 0,6869 mal T-Bond-Satz minus 0,3655 mal (T-Bond-Satz minus T-Bill-Satz), R² 0,478. Die t-Werte sind 3,28, 6,41 und 1,50.
+- Jeder zusätzliche Prozentpunkt im T-Bond-Satz erhöht die Gewinnrendite um 0,6869 Prozentpunkte. Jeder zusätzliche Prozentpunkt Abstand zwischen T-Bond- und T-Bill-Satz senkt die Gewinnrendite um 0,3655 Prozentpunkte.
+- Flachere oder negativ geneigte Zinskurven gehen mit niedrigeren Kurs-Gewinn-Verhältnissen einher, nach oben geneigte mit höheren. Die Steigung der Zinskurve war in den USA ein Frühindikator des Wirtschaftswachstums, stärkere Aufwärtsneigung mit höherem Wachstum.
+- Anfang 2011, T-Bill-Satz 0,13 Prozent und T-Bond-Satz 3,29 Prozent, setzt Damodaran EP gleich 0,026 plus 0,6869 mal 0,0329 minus 0,3655 mal 0,0013 gleich 0,0481 und das zugehörige Kurs-Gewinn-Verhältnis gleich 1 geteilt durch 0,0481 gleich 20,77. Der S&P 500 handelte Anfang 2011 zum 15-Fachen der Gewinne, nach dieser Rechnung war der Markt unterbewertet.
 
 ## Funktionsweise
 

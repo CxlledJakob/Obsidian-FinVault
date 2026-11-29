@@ -159,6 +159,19 @@ aktualisiert: 2026-11-29
 - Confirmation Bias ist die häufigste der genannten Verzerrungen und liegt nah am menschlichen Instinkt. Er bevorzugt auch Information, die bereits populäre Unterstützung hat.
 - Hedgefonds-Trader suchen oft Bestätigung bei Kollegen, die dieselben Positionen halten, um den eigenen Instinkt zu bekräftigen.
 - Niemand ist gegen diese Biases immun.
+- In vielen Bewertungen wird der Preis zuerst gesetzt und die Bewertung folgt danach.
+- In viel zu vielen Fällen geht die Entscheidung, ob eine Firma unter- oder überbewertet ist, der eigentlichen Bewertung voraus und führt zu stark verzerrten Analysen.
+- Am sichtbarsten ist das bei Übernahmen: Die Entscheidung, eine Firma zu kaufen, scheint oft der Bewertung vorauszugehen, und die Analyse stützt die Entscheidung fast ausnahmslos.
+- Wegen der Exposition gegenüber externer Information, Analysen und Meinungen beginnt man die meisten Bewertungen kaum ohne eine Vorverzerrung. Alle Verzerrung vorher zu beseitigen ist leichter gesagt als getan.
+- Zwei Wege, die Verzerrung zu mindern: vor Abschluss der Bewertung keine starke öffentliche Position zum Wert der Firma einnehmen, und vor der Bewertung den eigenen Einsatz darin minimieren, ob die Firma unter- oder überbewertet ist.
+- Aktienanalysten geben eher Kauf- als Verkaufsempfehlungen und finden Firmen damit eher unter- als überbewertet. In den meisten Jahren überwiegen Kaufempfehlungen die Verkaufsempfehlungen im Verhältnis 10 zu 1; in jüngeren Jahren wurde der Trend noch stärker.
+- Die Schieflage kommt teils vom erschwerten Zugang zu Information über Firmen mit Verkaufsempfehlung, teils vom Druck der Portfoliomanager, von denen manche große Positionen halten, und wurde durch den Druck verschärft, Investmentbanking-Geschäft zu liefern.
+- Eine Selbstbewertung der Zielfirma in einer Übernahme ist wahrscheinlich positiv verzerrt. Das macht die Bewertung nicht wertlos, sie ist aber mit Skepsis zu lesen.
+- Hat die bietende Firma aus strategischen Gründen bereits zur Übernahme entschieden, entsteht starker Druck auf den Analysten, einen Wert zu liefern, der die Übernahme stützt. Zielfirmen schätzen den Wert besonders bei feindlichen Übernahmen zu optimistisch, um zu zeigen, dass die gebotenen Preise zu niedrig sind.
+- In der späten Phase irrationaler Übertreibung der 1990er traten Sell-Side-Analysten aus der Analystenrolle und wurden zu Anfeuerern der New-Economy-Aktien. Dass ihre Banken die Börsengänge dieser Firmen anführten, setzte sie dem Vorwurf der Verzerrung aus.
+- Chinese Walls sollten Investmentbanker von Aktienanalysten trennen. Die technische Trennung half, die eigentliche Quelle der Verzerrung, die Vermischung von Bankgeschäft, Handel und Anlageberatung, blieb unberührt.
+- Staatliche Regulierung der Aktienresearch hält Damodaran für unklug, weil Regulierung schwerfällig ist und Nebenkosten schnell den Nutzen übersteigen. Wirksamer diskontieren Portfoliomanager und Investoren Research mit Verzerrungspotenzial oder ignorieren sie in krassen Fällen. Häuser, die nur Anlageberatung liefern, können den Bedarf an unverzerrten Bewertungen decken.
+- Bei zyklischen Firmen in der Tiefe einer Rezession vermischt sich die Cashflow-Schätzung mit der Prognose, wann die Wirtschaft dreht und wie stark der Aufschwung wird. Optimistischere Analysten kommen zu höheren Werten; diese ökonomischen Verzerrungen sind vor der Nutzung einzurechnen.
 
 ## Funktionsweise
 

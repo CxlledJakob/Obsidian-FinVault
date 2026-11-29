@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Mean-Reversion-System
@@ -54,6 +54,8 @@ aktualisiert: 2026-11-05
 - Das lineare Mean-Reversion-Modell auf S&P-500-Aktien in Kapitel 4 nutzt die kurzfristige querschnittliche Mean Reversion, hält weniger als einen Tag und hat eine Sharpe Ratio von 4,7.
 - Stop-Losses sind mit Mean-Reversion-Strategien nicht vereinbar, weil sie dem Einstiegssignal widersprechen.
 - Die Gewinnobergrenze ist der Mean, zu dem die Preise zurückkehren; der Verlust einer einzelnen Position ist nicht ebenso gedeckelt und kann einen enormen Drawdown erzeugen.
+- Über Jahre gemessene Renditen sind negativ korreliert, die Märkte kehren sich also über sehr lange Perioden um.
+- Verliererportfolios aus den 35 stärksten Jahresverlierern schlagen Gewinnerportfolios aus den 35 stärksten Jahresgewinnern in den 60 Monaten nach der Bildung, im Einklang mit Überreaktion und Korrektur; gebildet wurde jedes Jahr von 1933 bis 1978.
 
 ## Funktionsweise
 
@@ -97,6 +99,8 @@ aktualisiert: 2026-11-05
 - Auf dem Testset vom 29. Juli 2010 bis zum 8. Mai 2012 ergibt die ES-VX-Strategie eine annualisierte Rendite von 12,3 Prozent bei einer Sharpe Ratio von 1,4.
 - Auf dem Crack Spread zeigt die lineare Mean-Reversion-Strategie negative Renditen über den beschriebenen Anstieg vom 9. März 2007 bis zum 3. Juli 2008 und den scharfen Fall danach.
 - Ein Portfolio aus Mean-Reversion-Systemen erreicht zusammen mit Momentum-Strategien höhere Sharpe Ratios und kleinere Drawdowns als jedes der beiden Systeme allein.
+- Eine negative und statistisch signifikante serielle Korrelation legt eine Strategie nahe, nach Perioden mit negativen Renditen zu kaufen und nach Perioden mit positiven Renditen zu verkaufen.
+- Die Korrelation muss groß genug sein, damit die Gewinne die Transaktionskosten dieser Strategie decken.
 
 ## Regeln und Kriterien
 

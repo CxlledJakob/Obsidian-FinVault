@@ -259,6 +259,15 @@ aktualisiert: 2026-11-29
 - Sind sie überkonfident, ein verbreiteter Bias, investieren sie zu viel in das unsichere Asset.
 - Ein positives mittleres Missverständnis entspricht übertriebenem Optimismus, den Kahneman und Riepe (1998) als verbreitete Urteilsverzerrung beschreiben; nur dann kann der Hold-more-Effekt den Noise Tradern eine höhere erwartete Rendite verschaffen.
 - Sind beide Seiten risikoaverser als bei logarithmischer Präferenz und sind die Noise Trader überkonfident, können ihre Portfolios näher an denen rationaler Investoren mit logarithmischer Präferenz liegen und ihre langfristige Überlebenschance besser sein (De Long et al. 1991, im Anschluss an Merton und Samuelson 1974).
+- In den meisten Übernahmen entscheiden die Manager der Käuferfirma, nicht ihre Aktionäre, ob übernommen wird und wie viel gezahlt wird. Das Motiv kann dann das Eigeninteresse der Manager sein.
+- Roll (1986), The Hubris Hypothesis of Corporate Takeovers, hält fest, dass ein erheblicher Teil des Übernahmeprozesses und der gezahlten Preise durch Stolz und Ego des Managements erklärbar ist. Der Text sagt, dieses Ausmaß werde möglicherweise unterschätzt.
+- Die Verhaltensfinanzierung hat erhebliche Evidenz angesammelt, dass überkonfidente CEOs eher auf Übernahmen drängen und dabei den Nutzen oft überschätzen und die Kosten unterschätzen.
+- Empire Building: das Interesse mancher Topmanager liegt darin, die Firma zur größten und dominantesten der Branche oder des ganzen Marktes zu machen. Das, und nicht Diversifikation, kann die Übernahmestrategien von Gulf & Western und ITT in den 1960er und 1970er Jahren erklären. Beide hatten in der Zukaufsphase willensstarke CEOs, Charles Bludhorn und Harold Geneen.
+- Bei mehreren Bietern werden Übernahmen zu Proben des Durchsetzungsvermögens. Keine Seite will verlieren, auch wenn der Sieg die eigenen Aktionäre Milliarden kostet.
+- Fusionen können Managementverträge neu schreiben. Sind die privaten Gewinne der Manager groß, können sie die Kosten für die eigenen Aktionäre übersehen.
+- Ist das Motiv das Eigeninteresse der Manager, folgt die Wahl der Zielfirma den Interessen der Manager und nicht ökonomischen Gründen. Die Zielfirma hat dann die Merkmale, die Ego und Machtbedürfnis des CEO am besten bedienen.
+- Werte von Firmen mit willensstarken CEOs sind möglicherweise schon abdiskontiert, wenn die heutige Kapitalrendite und die Reinvestitionsquote die gescheiterten Übernahmen spiegeln und dieselbe Kapitalrendite fortgeschrieben wird. Fehlt dem neuen CEO dieser Drang, kann die künftige Kapitalrendite deutlich höher liegen, und der Wert steigt. Ein Wechsel an der Spitze ist ein Grund, die Bewertung neu aufzusetzen.
+- ITT wurde später selbst Ziel eines feindlichen Gebots von Hilton Hotels und trennte sich von dem, was es als Nicht-Kerngeschäfte bezeichnete, also von den in der Konglomeratsphase zugekauften Geschäften.
 
 ## Funktionsweise
 

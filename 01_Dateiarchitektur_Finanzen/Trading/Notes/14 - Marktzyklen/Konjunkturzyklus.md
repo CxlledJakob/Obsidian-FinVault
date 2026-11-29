@@ -74,6 +74,10 @@ aktualisiert: 2026-11-29
 - Der Erholung ordnet sie Finanzwerte, Grundstoffe, zyklischen Konsum und Technologie zu.
 - Der Expansion ordnet sie Industrie, Energie, Grundstoffe und Technologie zu.
 - Dem nachlassenden Wachstum ordnet sie Finanzwerte, Telekommunikation, Basiskonsum und Versorger zu.
+- Die Gewinne zyklischer Firmen schwanken mit der Wirtschaft: Sie steigen im Boom und sind in der Rezession gedrückt. Autofirmen berichten in schlechten Zeiten niedrige oder negative Gewinne.
+- Solange die Gewinne nicht negativ sind, kann man das kurzfristige Gewinnwachstum anheben, wenn Firma und Wirtschaft gedrückt sind und eine schnelle Erholung erwartet wird, und es senken, wenn ein Boom die Gewinne aufbläht und eine Abschwächung erwartet wird.
+- Die Genauigkeit des Werts hängt dann an der Treffsicherheit der Makroprognose. Das lässt sich kaum vermeiden, weil eine zyklische Firma ohne Annahmen über das künftige Wirtschaftswachstum schwer zu bewerten ist.
+- Das Gewinnwachstum in Wendepunktjahren lässt sich an der Erfahrung dieser Firma oder ähnlicher Firmen in früheren Rezessionen schätzen.
 
 ## Funktionsweise
 
@@ -92,6 +96,10 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- Künftige Rezessionen und Erholungen in die Cashflows einzubauen ist gefährlich: Der Fehler solcher Prognosen ist groß, Ökonomen sind sich selten einig, wann eine Erholung bevorsteht, und die meisten Rezessionszuordnungen erfolgen erst im Nachhinein.
+- Eine Bewertung auf konkreten Makroprognosen macht es schwer zu trennen, wie viel der Empfehlung aus einer Fehlbewertung der Firma und wie viel aus dem Optimismus oder Pessimismus des Analysten über die Gesamtwirtschaft stammt.
+- Der andere Weg führt die Ertragsschwankung über den Diskontsatz ein: Zyklische Firmen sind riskanter und erhalten höhere unlevered Betas oder höhere Fremdkapitalkosten.
+- Für die Normalisierung der Gewinne geht man weit genug zurück, um einen ganzen Konjunkturzyklus zu decken, etwa fünf bis zehn Jahre.
 
 ## Beispiele
 

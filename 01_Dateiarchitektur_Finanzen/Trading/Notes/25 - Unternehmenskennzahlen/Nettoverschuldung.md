@@ -138,6 +138,18 @@ aktualisiert: 2026-11-29
 - Bauen die Operationen anhaltend Finanzaktiva auf, ist zu fragen, ob ausgeschüttet wird. Der Aufbau ersetzt nach und nach die Nettofinanzverbindlichkeiten.
 - Der Index führt die Net borrowing cost auf den Seiten 319, 380 und 406 und die Core borrowing cost auf den Seiten 406–407.
 - Der Steuervorteil der Nettoverschuldung ist Nettozinsaufwand mal Steuersatz, der Nachsteuer-Nettozinsaufwand ist Nettozinsaufwand mal (1 − Steuersatz), und die Steuer auf den operativen Gewinn ist der ausgewiesene Steueraufwand plus Nettozinsaufwand mal Steuersatz, mit Verweis auf Seite 305.
+- Bruttoschulden sind alle ausstehenden Schulden einer Firma. Nettoschulden sind die Differenz aus Bruttoschulden und Kassenbestand. Eine Firma mit 1,25 Milliarden Dollar verzinslichen Schulden und 1 Milliarde Dollar Kasse hat 250 Millionen Dollar Nettoschulden.
+- Das Saldieren der Kasse gegen die Schulden ist in Lateinamerika und Europa üblich, und Schuldenquoten werden dort meist mit Nettoschulden geschätzt.
+- Sicherer ist die Bewertung auf Basis der ausstehenden Bruttoschulden, wobei der Kassenbestand dem Wert der operativen Aktiva hinzugefügt wird. Der Zins auf die gesamten Schulden behält dann den Steuervorteil, und es lässt sich prüfen, ob die Kasse effizient angelegt wird.
+- Bei Nettoschuldenquoten bleibt die Bewertung durchgängig konsistent: das Beta wird mit der Netto-Schulden-Eigenkapital-Relation geschätzt, das Gewicht der Schulden steht auf den Nettoschulden, die Kasse wird nach dem Diskontieren nicht hinzugerechnet, und die Nettoschulden werden abgezogen, um den Eigenkapitalwert zu erhalten.
+- Das Saldieren unterstellt, dass Kasse und Schulden ein ungefähr ähnliches Risiko haben. Das ist bei hoch gerateten Firmen tragbar und wird brüchig, wenn die Schulden riskanter werden. Die Schulden einer BB-gerateten Firma sind viel riskanter als ihre Kasse. Nettoschuldenquoten überzeichnen generell den Wert riskanterer Firmen und verzerren das Bild des Ausfallrisikos.
+- Bruttoschuld ist die gesamte ausstehende Schuld. Nettoschuld saldiert die Kasse dagegen. In den Bewertungen dieses Kapitels wird die Bruttoschuld verwendet.
+- Beim Hebeln des Beta und bei der Schuldenquote im Kapitalkostensatz tritt entweder die Bruttoschuld oder die Nettoschuld ins Verhältnis zum Marktwert. Bei Bruttoschuld wird die Kasse addiert und die Bruttoschuld abgezogen; bei Nettoschuld wird die Kasse nicht addiert und die Nettoschuld abgezogen.
+- Die beiden Wege liefern in der Regel nicht denselben Wert. Der Grund liegt meist im Fremdkapitalkostensatz der Netto-Rechnung.
+- Nettoschuld zerlegt die Firma in ein Kassageschäft, das zu 100 Prozent mit risikoloser Schuld finanziert ist, und ein operatives Geschäft, das teils mit riskanter Schuld finanziert ist. Die Fremdkapitalkosten des operativen Geschäfts liegen dann deutlich über den heutigen Fremdkapitalkosten der Firma, weil die heutigen Gläubiger die Kasse schon eingepreist haben.
+- Die Brutto-Schuldenquote kann nicht unter null liegen. Die Netto-Schuldenquote, Bruttoschuld minus Kasse, kann negativ sein.
+- Bei niedrigen oder negativen internen Cashflows und ohne Zugang zu den Kapitalmärkten nutzen Firmen ihre Schuldenkapazität nicht, die Bruttoquote geht gegen null, und sie horten Kasse. Das kann erklären, warum viele Firmen aus Schwellenmärkten und junge Technologiefirmen keine Schulden aufnehmen und große Kassen halten.
+- Im einfachen Optionsmodell gibt es nur zwei Anspruchsberechtigte, Schuld und Eigenkapital, und nur eine Emission, die zum Nennwert tilgbar ist. Weitere Anspruchsberechtigte wie Vorzugsaktien machen die Zerlegung schwerer, aber nicht unmöglich.
 
 ## Funktionsweise
 
@@ -164,6 +176,7 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Damodaran empfiehlt die Bruttoschuld. Erstens kann die Nettoschuld negativ werden, wenn die Kasse die Bruttoschuld übersteigt; dann wird die Nettoschuld auf null gesetzt und die überschüssige Kasse wie in der Brutto-Bewertung behandelt. Zweitens verlangt eine stabile Nettoschuldenquote in einer wachsenden Firma, dass die Kasse mit dem Firmenwert mitwächst.
 
 ## Risiken und Grenzen
 
@@ -207,6 +220,14 @@ aktualisiert: 2026-11-29
 - Cisco wies 2010 Nettofinanzaktiva von 25.577 Millionen Dollar aus, nach 24.706, 19.342 und 15.858 Millionen in den drei Jahren davor, und nahm 2010 etwa 5 Milliarden Dollar Schulden auf.
 - PPE verzinst mit 4 Prozent. Bei 40 Prozent Ausschüttung laufen die Nettofinanzverbindlichkeiten von 7,70 über 5,43 und 2,97 auf 0,33 Millionen Dollar und werden danach zu Nettofinanzaktiva von 2,51 und 5,56 Millionen. Bis zum Jahr 3 werden eigene Anleihen gekauft, danach fremde.
 - In der Nike-Bewertung stehen 289 Millionen Dollar Nettofinanzaktiva. Sie werden dem Enterprise Value von 20.211 Millionen Dollar hinzugezählt.
+- Embraer im März 2008: Marktwert der Bruttoschulden 2.915 Millionen brasilianische Real, Kasse 4.437 Millionen, Nettoschulden minus 1.422 Millionen. Die Netto-Schulden-Eigenkapital-Relation beträgt minus 1.422 zu 12.729, also minus 11,17 Prozent. Nettoschulden zu Kapital betragen minus 1.422 zu (12.729 minus 1.422), also minus 12,58 Prozent.
+- Das ungehebelte Beta von Embraer von 0,75 wird mit der negativen Netto-Relation gehebelt: 0,75 mal [1 plus (1 minus 0,34) mal minus 0,1117] gleich 0,695. Das gehebelte Beta liegt unter dem ungehebelten, weil die Kasse unter der Annahme, sie sei risikolos, in die Beta-Rechnung eingeht.
+- Die Eigenkapitalkosten von Embraer in US-Dollar mit dem Netto-Beta betragen 3,8 Prozent plus 0,695 mal 4 Prozent plus 0,27 mal 3,66 Prozent gleich 7,57 Prozent. Das Gewicht des Eigenkapitals liegt bei 112,57 Prozent, das Gewicht der Schulden bei minus 12,57 Prozent, weil die Nettoschulden negativ sind. Die Kapitalkosten betragen 7,91 Prozent, nahe an den 7,66 Prozent des Bruttoansatzes. Die Differenz entsteht, weil der Nettoansatz den Steuervorteil der Schulden gegen die Steuerkosten der Zinserträge auf die Kasse saldiert.
+- Bei Boeing erhöht der Barwert der Operating Leases die Schulden um 556 Millionen Dollar. Zusammen mit dem geschätzten Marktwert der Buchschulden von 7.291 Millionen Dollar beträgt der Marktwert der Schulden 7.847 Millionen Dollar.
+- Eine Firma ist 1 Milliarde Dollar wert, davon 200 Millionen Kasse und 800 Millionen operative Assets, mit 400 Millionen Schuld und 600 Millionen Eigenkapital. Die Fremdkapitalkosten von 7 Prozent, ein Spread von 2 Prozentpunkten über 5 Prozent risikofrei, gelten wegen der hohen Kasse. Auf die Nettoschuld von 200 Millionen denselben Satz von 7 Prozent anzuwenden überschätzt den Wert. Der passende Satz ist 9 Prozent: (0,07 mal 400 minus 0,05 mal 200) geteilt durch (400 minus 200).
+- Home Depot: aktuelle Quote 4,55 Prozent, optimale Quote 20 Prozent, überschüssige Kapazität 15,45 Prozentpunkte. Interne Mittel 5,82 Prozent des Firmenwerts, Reinvestitionsbedarf 7,71 Prozent. Fast keine externen Schulden, die Lücke wurde durch Aktien gedeckt. Künftig werden keine neuen Aktien angenommen.
+- Eurotunnel Ende 1997: Schuldenquote 95,35 Prozent, sie soll bis 2002 auf 70 Prozent fallen. Buchwert des Eigenkapitals Anfang 1998 minus 117 Millionen Pfund. Schuldverpflichtungen über 5.000 Millionen Pfund, mit erwarteten Zinsen und Kupons 8.865 Millionen. EBIT 1997 minus 3,45 Millionen, Jahresergebnis minus 611 Millionen, Umsatz 456 Millionen Pfund.
+- Bei 100 Millionen Dollar Firmenwert und 80 Millionen Nennwert ist der Marktwert der Schuld 24,06 Millionen. Bei 50 Millionen Firmenwert ist sie 19,56 Millionen wert. Nach dem riskanten Projekt ist sie 20,29 Millionen wert, bei 98 Millionen Firmenwert.
 
 ## Unterschiedliche Quellenpositionen
 

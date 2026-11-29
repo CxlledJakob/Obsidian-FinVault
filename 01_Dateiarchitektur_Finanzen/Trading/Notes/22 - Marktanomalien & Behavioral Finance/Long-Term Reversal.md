@@ -73,6 +73,11 @@ aktualisiert: 2026-11-29
 - Diese negative Korrelation über längere Horizonte entsteht nur daraus, dass die Zeit endet und die Preise zu den Fundamentalwerten zurückmüssen, und nicht aus einem grundlegenderen Modell davon, wie die Realität sich durchsetzt.
 - Die Verbindung aus positiver Renditekorrelation auf kurzen Horizonten und der späteren Rückkehr zum Mittel entspricht der üblichen Vorstellung einer Preisblase.
 - Campbell und Shiller (1998) berichten, dass die aus extremen Marktbewertungen abgeleiteten Gewinnwachstumsraten in der US-Geschichte nie eingetreten sind und dass sich die Aktienkurse nach unten anpassen, nicht die Gewinne nach oben.
+- Wird der lange Horizont in Jahren statt in Monaten gemessen, ist die Korrelation der Renditen deutlich negativ, die Märkte kehren sich also über sehr lange Perioden um.
+- Fama und French (1988) untersuchen Fünfjahresrenditen von 1941 bis 1985 und finden die serielle Korrelation bei Fünfjahresrenditen negativer als bei Einjahresrenditen und bei kleineren Aktien viel negativer als bei größeren.
+- DeBondt und Thaler bilden von 1933 bis 1978 jedes Jahr ein Gewinnerportfolio aus 35 Aktien mit dem stärksten Anstieg im Vorjahr und ein Verliererportfolio aus 35 Aktien mit dem stärksten Rückgang und prüfen die folgenden 60 Monate.
+- Die Verliererportfolios schlagen die Gewinnerportfolios in den 60 Monaten nach der Bildung klar; das passt zu Überreaktion und anschließender Korrektur auf langen Renditeintervallen.
+- Im Dezember gebildete Verliererportfolios erzielen deutlich höhere Renditen als im Juni gebildete.
 
 ## Funktionsweise
 
@@ -93,6 +98,14 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- Die verbreitete Ansicht, Verliereraktien, also Aktien, die in einer früheren Periode sehr schlecht gelaufen sind, sollten Überschussrenditen bringen, kann bei den Rohrenditen stimmen, die Transaktionskosten dieser Aktien sind aber voraussichtlich viel höher.
+- Verliereraktien sind tendenziell niedrigpreisig, was höhere Courtagen und Kosten erzeugt.
+- Der Bid-Ask-Spread wird bei ihnen ein viel höherer Anteil des beim Kauf gezahlten Gesamtpreises.
+- Der Handel ist oft dünn, und kleine Trades können den Preis verändern, sodass der Kaufpreis höher oder der Verkaufspreis niedriger ausfällt.
+- Viele Akademiker und Praktiker halten die Befunde für interessant, aber die möglichen Renditen der Verliererportfolios für überzeichnet.
+- Verliererportfolios enthalten eher niedrigpreisige Aktien unter 5 Dollar, die höhere Transaktionskosten verursachen und stärker schiefe Renditen bieten.
+- Die Überschussrenditen kommen von wenigen Aktien mit außerordentlichen Renditen und nicht von beständiger Leistung.
+- Eine Studie schreibt den Großteil der Überschussrenditen der Verliererportfolios den niedrigpreisigen Aktien zu und findet die Ergebnisse empfindlich dagegen, wann die Portfolios gebildet werden.
 
 ## Beispiele
 

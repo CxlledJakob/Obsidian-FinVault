@@ -19,6 +19,7 @@ aktualisiert: 2026-11-29
 ## Kurzdefinition
 
 - Ein Unterstützungsniveau ist eine Linie, die Tiefs verbindet und das Preisniveau tendenziell stützt.
+- Auf einem Chart ist die Unterstützungslinie gewöhnlich eine untere Grenze, unter die die Preise kaum gehen. Üblicherweise wird sie aus vergangenen Preisen geschätzt.
 
 ## Kernaussagen
 
@@ -109,6 +110,8 @@ aktualisiert: 2026-11-29
 - Die Unterstützung bleibt auf der Chart liegen, auch wenn der Preis weiterzieht, und wird bei späteren Besuchen wieder wirksam.
 - High-Frequency-Händler legen nahe genug an der Unterstützung große Sell Orders, um den nächsten Tick nach unten zu treiben und die Stops auszulösen.
 - Die Opening-Gap-Short-Bedingung nutzt das Vortagestief: Short, wenn das Open unter dem Tief mal (1 minus 0,1 mal der verschobenen 90-Tage-Standardabweichung) liegt.
+- Die Wertspanne aus einem Bewertungsmodell kann die Niveaus bestimmen: Der minimale Wert wird zur Unterstützungslinie und der maximale Wert zur Widerstandslinie.
+- Bewertung spielt im Charting kaum eine Rolle. Ein Weg, sie einzubauen, ist, Unterstützung und Widerstand auf den Preischarts aus der Bewertung zu bestimmen.
 
 ## Voraussetzungen
 
@@ -223,3 +226,4 @@ aktualisiert: 2026-11-29
 ## Verwandte Themen
 
 - Balance
+- Chartisten nehmen an, dass Preise in vorhersagbaren Mustern laufen, dass nicht genug marginale Investoren diese Muster beseitigen und dass der durchschnittliche Anleger eher von Emotion als von rationaler Analyse getrieben wird. Kurse, Volumen und Leerverkäufe zeigen die Anlegerpsychologie und künftige Kursbewegungen an.

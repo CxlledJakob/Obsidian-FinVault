@@ -39,6 +39,8 @@ aktualisiert: 2026-11-29
 - FIFO ist weniger manipulationsoffen. Bei steigenden Bestandskosten gelten FIFO-Herstellungskosten als geringe Qualität, weil sie nicht die aktuellen Wiederbeschaffungskosten zeigen. Bei schnellem Umschlag ist das weniger gravierend.
 - General Motors 2003: Herstellungskosten durch LIFO-Liquidation um 200 Millionen Dollar niedriger, Vorsteuergewinn aus fortgeführten Aktivitäten 3,6 Milliarden Dollar. Ohne diesen Effekt dürften die künftigen Herstellungskosten steigen, besonders wenn die Bestände zu höheren Preisen ersetzt werden müssen.
 - Der Index führt Inventory turnover auf Seite 377.
+- Der Lagerumschlag ist die Herstellungskosten geteilt durch den durchschnittlichen Lagerbestand und misst, wie schnell das Lager in Umsatz übergeht.
+- Die Tage der Lagerhaltung sind 365 geteilt durch diesen Umschlag und verlängern die erforderliche Finanzierungsdauer.
 
 ## Funktionsweise
 

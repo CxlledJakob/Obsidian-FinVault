@@ -57,6 +57,12 @@ aktualisiert: 2026-11-29
 - Michaely, Thaler und Womack (1995): nach einer Dividendensenkung fallen die Kurse weiter. Das passt zur Unterreaktion, widerspricht aber möglicherweise dem vollen Modell, weil Senkungen meist auf eine Serie schlechter Gewinne folgen und dann eher Überreaktion erzeugen würden.
 - Ikenberry, Rankine und Stice (1996): nach der positiven Reaktion auf einen Aktiensplit folgt über mehrere Jahre ein erheblicher Drift in dieselbe Richtung, obwohl dem Split oft ein langer Kursanstieg vorausging.
 - Das Modell sagt Überreaktion voraus, wenn die neue Zahl Teil einer langen Serie ähnlicher Gewinn- oder Umsatzzahlen ist, und kann ein isoliertes Ereignis anderen Typs, das kurz danach kommt, untergewichten.
+- Mit der Markteffizienz vereinbar ist eine sofortige und unverzerrte Reaktion auf neue Information; nur dieses von drei gezeichneten Mustern ist effizient.
+- In einem langsamen Lernmarkt folgt auf eine positive Meldung ein allmählicher Kursanstieg, sodass Anleger nach der Ankündigung Überschussrenditen erzielen können.
+- In einem effizienten Markt steigen die Kurse nach positiven Gewinnüberraschungen und fallen nach negativen, und die Reaktion auf eine überraschende Meldung ist sofort.
+- Die Größe der Reaktion hängt davon ab, wie weit der berichtete Gewinn die Erwartungen übertrifft oder verfehlt.
+- Frühere Studien nahmen den Gewinn desselben Quartals im Vorjahr als erwarteten Gewinn; neuere Studien nutzen Analystenschätzungen als Proxy und vergleichen sie mit dem tatsächlichen Gewinn.
+- Es gibt, wenn auch schwache, Evidenz für einen Preisdrift in den Tagen nach der Gewinnmeldung: eine positive Meldung löst am Meldungstag eine positive Reaktion aus, und in den Folgetagen bleiben leicht positive Überschussrenditen; bei negativen Meldungen gilt das Entsprechende.
 
 ## Funktionsweise
 
@@ -76,6 +82,9 @@ aktualisiert: 2026-11-29
 - Auslöser sind nur Meldungen nach 16:00 Uhr ET des vorigen Handelstags und vor 9:30 Uhr ET der Eröffnung.
 - Die Meldung gilt als überraschend genug, wenn die Rendite vom vorigen Schluss zum Open mindestens eine halbe 90-Tage-Standardabweichung dieser Rendite beträgt; Short bei höchstens minus einer halben.
 - Die Tagesrendite des Tests wird durch 30 geteilt, weil höchstens 30 Positionen an einem Tag vorkamen.
+- Das Management hat Ermessen über den Meldezeitpunkt; eine Studie von 1989 zeigt, dass Gewinn- und Dividendenberichte an Freitagen viel eher negative Information enthalten als Meldungen an anderen Wochentagen.
+- Chambers und Penman (1984): gegenüber dem erwarteten Termin verspätete Gewinnmeldungen enthalten viel eher schlechte Nachrichten als frühe oder pünktliche.
+- Meldungen, die mehr als sechs Tage zu spät sind, enthalten viel eher schlechte Nachrichten und lösen negative Marktreaktionen aus als pünktliche oder frühe Meldungen.
 
 ## Risiken und Grenzen
 
@@ -92,6 +101,9 @@ aktualisiert: 2026-11-29
 - Im S&P-500-Universum vom 3. Januar 2011 bis 24. April 2012 beträgt die APR 6,7 Prozent und die Sharpe Ratio 1,5.
 - Als Intraday-Strategie lässt sie sich mindestens vierfach hebeln und kommt dann auf eine annualisierte Durchschnittsrendite nahe 27 Prozent.
 - Ein analoges technisches Modell zieht bei Fusionen und Übernahmen noch etwa 3 Prozent APR.
+- Abbildung 6.6, aktualisierte Fassung von Rendleman, Jones und Latané (1982), zeigt für US-Firmen 1988 bis 2002 positive kumulative abnormale Renditen um positive Gewinnüberraschungen und negative um negative, geordnet von der negativsten Gruppe 1 bis zur positivsten Gruppe 10.
+- In den Tagen unmittelbar vor der Meldung läuft die Reaktion schon in Richtung der Meldung: die Kurse steigen am Tag vor positiven und fallen am Tag vor negativen Meldungen.
+- Das kann Insiderhandel, ein Informationsleck oder ein falsch bestimmtes Meldedatum sein; das Wall Street Journal liefert oft das Datum, die Nachricht kann aber schon am Vortag über den Ticker gehen.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -42,6 +42,9 @@ aktualisiert: 2026-11-29
 - Fruit of the Loom meldete im Dezember 1999 Chapter-11-Gläubigerschutz an. Warren Buffett kaufte die Firma anschließend aus der Insolvenz. Die Aufgabe verlangt einen Z-Score mit Annualisierung der Neunmonatskennzahlen und den Vergleich von Januar mit Oktober 1999.
 - Maytag wurde im April 2005 von allen drei großen Ratingagenturen auf Junk herabgestuft, nachdem Umsatz und Profitabilität 2000 bis 2004 nachgelassen hatten.
 - Toys “R” Us hatte 1999 fast 12 Milliarden Dollar Umsatz und verlor Marktanteil von 20,2 Prozent 1993 auf 16,8 Prozent 1999. Der Kurs fiel von 36 Dollar 1998 auf 11 Dollar Anfang 2000. Die Aufgabe verlangt, die Kreditwürdigkeit über Kennzahlen und Z-Scores zu verfolgen.
+- Der Altman-Z-Score dient als Stellvertreter des Ausfallrisikos und ist eine Funktion von fünf Finanzkennzahlen, die gewichtet einen Z-Score erzeugen.
+- Die Kennzahlen und ihre relativen Gewichte werden üblicherweise geschätzt, indem vergangene Ausfälle betrachtet werden.
+- Im zweiten Schritt wird die Höhe des Scores einer Anleiheratingklasse zugeordnet, analog zu den Tabellen, die Zinsdeckungsquoten auf Ratings und Spreads abbilden.
 
 ## Funktionsweise
 
@@ -59,6 +62,7 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- Z-Scores können bessere synthetische Ratings liefern als Ratings nur aus der Zinsdeckung, aber Ratingänderungen aus diesen Scores sind viel schwerer zu erklären. Das ist ein Grund, die fehlerhafte, aber einfachere Ableitung aus der Zinsdeckung vorzuziehen.
 
 ## Beispiele
 

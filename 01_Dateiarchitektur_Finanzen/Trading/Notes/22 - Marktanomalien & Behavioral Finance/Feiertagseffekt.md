@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/22 - Marktanomalien & Behavioral Finance/22 - Marktanomalien & Behavioral Finance|22 - Marktanomalien & Behavioral Finance]]"
 weitere_hauptthemen: []
 unterthema: "Kalendereffekte"
@@ -10,19 +10,19 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-11-29
 ---
 
 # Feiertagseffekt
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Die Renditen an Handelstagen nach Handelsfeiertagen sind im Allgemeinen positiv und nicht negativ.
+- Die negativen Montagsrenditen lassen sich deshalb nicht allein damit erklären, dass über das Wochenende nicht gehandelt wird.
 
 ## Funktionsweise
 
@@ -41,6 +41,7 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Abbildung 6.18 zeigt die durchschnittlichen Marktrenditen an den Handelstagen nach Neujahr, President's Day, Karfreitag, Memorial Day, dem 4. Juli, Labor Day, Thanksgiving und Weihnachten sowie den Durchschnitt aller dieser Tage und bestätigt das positive Muster.
 
 ## Unterschiedliche Quellenpositionen
 

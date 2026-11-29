@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # ARIMA
@@ -21,6 +21,8 @@ aktualisiert: 2026-11-05
 - Lässt man im AR-Polynom eines ARMA-Modells die charakteristische Wurzel 1 zu, entsteht das autoregressive integrierte Moving-Average-Modell; es ist unit-root-nichtstationär, weil das AR-Polynom eine Einheitswurzel hat.
 - McLeod und Li (1983) prüfen ein ARMA(p, q), indem sie die Ljung-Box-Statistik auf die Autokorrelationen der quadrierten Residuen anwenden.
 - Das lokale Trendmodell ohne Messfehler, σe gleich 0, ist ein ARIMA(0,1,0), weil dann yt gleich dem Random Walk μt ist. Mit Messfehler, σe größer 0, ist yt ein ARIMA(0,1,1).
+- Box und Jenkins (1976) analysieren und prognostizieren univariate Zeitreihen mit einem autoregressiven integrierten Moving-Average-Modell; ein Wert der Reihe ist eine Linearkombination vergangener Werte und vergangener Fehler, der Schocks.
+- ARIMA(p, d, q) bezeichnet den Grad p des autoregressiven Teils, den Grad d der Differenzenbildung und den Grad q des Moving-Average-Prozesses.
 
 ## Kernaussagen
 
@@ -95,6 +97,13 @@ aktualisiert: 2026-11-05
 
 ## Funktionsweise
 
+- Das Modell lautet wt = φ1 wt−1 + … + φp wt−p + θ0 − θ1 at−1 − … − θq at−q + εt; wt ist die Originalreihe oder ihre Differenz vom Grad d, die φ sind die autoregressiven Parameter, θ0 die Konstante, die θ die Moving-Average-Parameter und εt unabhängige Störungen.
+- ARIMA-Modelle passen, solange die Daten keinen Zeittrend und keine Abhängigkeit von äußeren Ereignissen oder Variablen zeigen.
+- Saisonalität wird als SARIMA(p, d, q) × (p, d, q)s=n geschrieben; s ist der saisonale Parameter der Länge n.
+- Die meisten Gewinn-Zeitreihenmodelle nutzen den vierteljährlichen Gewinn je Aktie. Bathke und Lorek (1984) nennen drei brauchbare Modelle, sämtlich saisonale ARIMA, weil der Quartalsgewinn je Aktie stark saisonal ist.
+- Foster (1977) setzt SARIMA(1, 0, 0) × (0, 1, 0)s=4 an: EPSt = φ1 EPSt−1 + EPSt−4 − φ1 EPSt−5 + θ0 + εt.
+- Griffin und Watts ergänzen einen Moving-Average-Parameter, SARIMA(0, 1, 1) × (0, 1, 1)s=4: EPSt = EPSt−1 + EPSt−4 − EPSt−5 − θ1 εt−1 − Θ εt−4 − Θ θ1 εt−5 + εt; θ1 ist der MA(1)-Parameter, Θ der saisonale MA-Parameter erster Ordnung, εt die Störung am Quartalsende.
+- Brown und Rozeff (1979) nutzen SARIMA(1, 0, 0) × (0, 1, 1)s=4: EPSt = φ1 EPSt−1 + EPSt−4 − φ1 EPSt−5 + θ0 − Θ εt−4.
 
 ## Voraussetzungen
 
@@ -105,6 +114,11 @@ aktualisiert: 2026-11-05
 
 ## Regeln und Kriterien
 
+- Zeitreihenmodelle sagen den Gewinn je Aktie des nächsten Quartals besser voraus als naive Modelle aus vergangenen Gewinnen; der Prognosefehler, tatsächlicher minus prognostizierter Gewinn je Aktie, ist im Schnitt kleiner. Der Vorsprung schwindet bei längeren Horizonten, was auf nicht stationäre Parameter deutet.
+- Kein einzelnes Modell minimiert den Prognosefehler für jede Firma. Der Gewinn daraus, je Firma das beste Modell statt eines gemeinsamen Modells zu nehmen, ist relativ klein.
+- Die Modelle brauchen viele Beobachtungen und werden deshalb auf Quartalsgewinne gebaut. Die meisten Firmen haben nur 10 bis 15 Jahre, also 40 bis 60 Quartale; Schätzfehler der Parameter und der Prognosen sind groß. Schätzen lässt sich ab etwa 30 Beobachtungen, der Fehler sinkt mit mehr Beobachtungen.
+- Der Vorsprung gegenüber naiven Schätzungen lässt nach, sobald der Horizont über wenige Quartale hinausgeht. Bewertungen brauchen Mehrjahresprognosen, deshalb bleibt der Nutzen begrenzt. Studien zufolge schlagen Analystenprognosen selbst die besten Zeitreihenmodelle.
+- Am besten arbeiten die Modelle bei langer Gewinnhistorie und Parametern, die sich nicht deutlich verschoben haben. In der Bewertung übersteigen die Kosten meist den Nutzen.
 
 ## Risiken und Grenzen
 

@@ -37,6 +37,9 @@ aktualisiert: 2026-11-29
 - Der kurzfristige Reversal- oder Contrarian-Effekt auf der Wochen- oder Monatsfrist wird mit Liquiditäts- oder Mikrostrukturfragen in Verbindung gebracht.
 - Breite Aktienindizes sind diesen Liquiditäts- und Mikrostrukturfragen weniger ausgesetzt, deshalb wird bei ihnen kein Monat ausgelassen.
 - Indizes sind außerdem weniger verrauscht als Einzelaktien, und ihre Transaktionskosten sind viel niedriger.
+- Eine negative und statistisch signifikante serielle Korrelation kann Preisumkehrungen belegen, weil auf negative Renditen eher positive folgen und umgekehrt.
+- Eine solche Korrelation würde eine Strategie nahelegen, nach negativen Renditeperioden zu kaufen und nach positiven zu verkaufen; sie muss groß genug sein, um die Transaktionskosten zu decken.
+- Reagiert der Kurs sofort auf eine Meldung und korrigiert sich in den folgenden Tagen, war die erste Bewegung eine Überreaktion; ein Leerverkauf nach der Meldung könnte aus der Korrektur Überschussrenditen ziehen.
 
 ## Funktionsweise
 
@@ -66,6 +69,10 @@ aktualisiert: 2026-11-29
 
 - Starke Rückgänge kehren seltener um als kleine, weil sie oft an negativen Nachrichten liegen; die Strategie kann deshalb in einem nachrichtenreichen Umfeld bestehen, in dem traditioneller mehrtägiger Aktienpaarhandel wahrscheinlich scheitert.
 - Die Autorenfassung ohne den Momentum-Filter litt ab 2009 unter nachlassenden Renditen, die long-only-Seite stellt Risikomanagement-Probleme, und die geringe Titelzahl je Tag begrenzt die Kapazität.
+- Der Bid-Ask-Bounce, von Bid zu Ask und wieder zum Bid, erzeugt negative serielle Korrelationen, wenn Renditen aus Transaktionspreisen berechnet werden, weil der Schluss mit gleicher Chance am Bid oder am Ask liegt.
+- Bei sehr kurzen Renditeintervallen kann diese Verzerrung dominieren und fälschlich nahelegen, aufeinanderfolgende Preisänderungen seien negativ korreliert.
+- Preisabhängigkeit über Minuten oder Stunden ist eher Liquidität und Bid-Ask-Spreads als eine Ineffizienz.
+- Bei Tagesrenditen der Dow-30-Aktien liegen die Runs unter der Zufallserwartung, 735,1 gegen 759,8, was positive und nicht negative Korrelation anzeigt.
 
 ## Beispiele
 

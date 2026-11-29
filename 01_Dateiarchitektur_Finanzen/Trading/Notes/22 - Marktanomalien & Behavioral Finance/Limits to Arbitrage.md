@@ -151,6 +151,32 @@ aktualisiert: 2026-11-29
 - Schrecken solche Beschränkungen vor allem Arbitrageure ab, können die Märkte volatiler werden und die mit Paniken verbundenen Ineffizienzen extremer.
 - Leihe und Leerverkauf von Wertpapieren scheinen stark unterentwickelt, und manche Papiere, die Arbitrageure brauchen, fehlen ganz.
 - Finanzmärkte sind ineffizient, so wie ein Ökonom es erwarten würde.
+- Wären die Märkte effizient, würden Anleger aufhören, nach Ineffizienzen zu suchen, und die Märkte würden wieder ineffizient; ein effizienter Markt ist ein selbstkorrigierender Mechanismus, in dem Ineffizienzen regelmäßig auftreten und fast sofort verschwinden.
+- Die Wahrscheinlichkeit, Ineffizienzen zu finden, sinkt, je leichter das Asset gehandelt werden kann; Handelshemmnisse lassen Fehlbewertungen lange bestehen.
+- Aktien lassen sich leichter handeln als Immobilien, weil die Märkte offener sind, die Preise in kleineren Einheiten notieren und ein Anteil dem anderen gleicht, während sich Immobilien unterscheiden; Fehlbewertungen sollten deshalb bei Immobilien wahrscheinlicher sein.
+- Die Wahrscheinlichkeit einer Ineffizienz steigt mit den Transaktions- und Informationskosten, sie auszunutzen.
+- Wie schnell eine Ineffizienz verschwindet, hängt davon ab, wie leicht andere das Schema nachbauen können, also von Zeit, Mitteln und nötiger Information; kaum ein Anleger kann eine Ineffizienz allein wegarbeiten, transparent kopierbare Schemata verschwinden eher schnell.
+- Effizienz bedeutet nicht, dass in einer Periode niemand den Markt schlägt: vor Transaktionskosten sollte etwa die Hälfte der Anleger ihn schlagen, und weil Renditen positiv schief sind und man an einer Aktie nicht mehr als 100 Prozent verlieren kann, sind es voraussichtlich weniger als die Hälfte.
+- Wegen der großen Zahl der Anleger schlägt eine beträchtliche Zahl den Markt über lange Zeit aus Glück; unvereinbar wäre, wenn ein unverhältnismäßig großer Teil davon dieselbe Strategie nutzte.
+- Die Ergebnisfolgen vieler Anleger, die in den 1950er Jahren von Benjamin Graham lernten, gelten als bleibendes Zeugnis gegen die Markteffizienz, weil keine Wahrscheinlichkeitsrechnung diese Beständigkeit und Überlegenheit erklärt.
+- Serielle Korrelation kann vorhanden sein, ohne dass die meisten Anleger Überschussrenditen erzielen, weil die nötigen Strategien Transaktionskosten erzeugen und die Korrelation groß genug sein muss, um diese Kosten zu decken.
+- Strategien mit häufigem kurzfristigem Handel können vor Kosten Überschussrenditen zeigen, die nach Kosten verschwinden.
+- Wie schnell ein Markt Ineffizienzen korrigiert, hängt zum Teil von der Leichtigkeit des Handels, den Transaktionskosten und der Wachsamkeit gewinnsuchender Anleger ab.
+- Es gibt erhebliche Unregelmäßigkeiten nach Größe, Kurs-Gewinn-Verhältnis, Kurs-Buchwert-Verhältnis sowie nach der Zeit, also Januar- und Wochenendeffekt; Fondsmanager, die sie ausnutzen könnten, tun sich trotzdem sehr schwer, die Märkte dauerhaft zu schlagen.
+- Das Fortbestehen der Unregelmäßigkeiten zusammen mit der Unfähigkeit der Manager ist teils ein Zeugnis der Lücke zwischen Papiertests und realer Verwaltung, teils ein Versagen der Modelle von Risiko und Rendite.
+- Die gutartigste Erklärung ist, dass die Ineffizienzen vor allem in hypothetischen Studien erscheinen und Transaktionskosten sowie Ausführungsprobleme die Überschussrenditen überwiegen, sobald man sie in Portfolios umsetzt.
+- Viele Studien blicken auf 20 bis 50 Jahre; über kürzere Fristen ist viel unsicherer, ob kleine Aktien große schlagen und ob der Kauf von Verlierern Überschussrenditen bringt, und es gibt keine Strategie, die über kurze Fristen eine sichere Wette ist.
+- Eine dritte Erklärung ist, dass Portfoliomanager keiner Strategie treu bleiben, sondern von einer zur anderen springen, wodurch die Kosten steigen und die Chance sinkt, langfristig Überschussrenditen zu erzielen.
+- Jensen (1968) findet, dass der durchschnittliche Fondsmanager den Markt zwischen 1955 und 1964 untertrifft.
+- In den für professionelle Manager günstigsten Studien erreichen sie nach Transaktionskosten ein Unentschieden gegen den Markt, in den ungünstigsten untertreffen sie ihn schon vor Kosten.
+- Von 1983 bis 1990 untertrifft jeder Anlagestil, Growth, Yield, Value und Other, den Marktindex, und spätere aktualisierte Studien kommen zu ähnlichen Befunden.
+- Aktives Handeln im Jahresverlauf senkt die Rendite um 0,5 bis 1,5 Prozentpunkte im Jahr, gemessen als Differenz zwischen der tatsächlichen Fondsrendite und einem am Periodenanfang eingefrorenen hypothetischen Portfolio.
+- Fama und French (2010) finden nach Kosten wenig Evidenz, dass Publikumsfonds den Markt schlagen; bei den Bruttorenditen gibt es Skill-Unterschiede, überlegene Manager erzeugen etwa 1,25 Prozent mehr als der Durchschnitt.
+- Ein Manager mit deutlich niedrigerem Steuersatz, geringerem Liquiditätsbedarf, niedrigeren Transaktionskosten oder längerem Horizont als andere kann diese Unterschiede nutzen und Anlagen günstig erwerben; viele verlieren den Vorsprung, wenn der Erfolg weiteres Geld anzieht.
+- Black-Scholes und das Binomialmodell ruhen auf Replikationsportfolios und Arbitrage. Aus dem Underlying und risikoloser Anlage oder Verschuldung soll ein Portfolio mit denselben Cashflows wie die Option entstehen.
+- Weil sich durch Kauf der Option und Verkauf des Replikationsportfolios eine risikolose Position bilden lässt, müssen beide denselben Preis haben. Andernfalls bleiben garantierte Gewinne. Deshalb ist der Zins im Optionsmodell der risikolose Satz.
+- Bei börsengehandelten Optionen auf gehandelte Assets ist Arbitrage zumindest für einige Anleger machbar. Bei Optionen auf nicht gehandelte Assets ist das Replikationsportfolio praktisch nicht handelbar, auf dem Papier aber konstruierbar.
+- Auch ohne Handel des Replikationsportfolios lässt sich die Realoption auf dem Papier bewerten. Die Schwierigkeit, Arbitragepositionen aufzubauen, kann dazu führen, dass Preise stark von diesem Wert abweichen.
 
 ## Funktionsweise
 
@@ -167,12 +193,16 @@ aktualisiert: 2026-11-29
 
 ## Voraussetzungen
 
+- Eine Ineffizienz verschwindet nur, wenn sie die Grundlage für ein Schema liefert, das den Markt schlägt und Überschussrenditen bringt, wenn die betreffenden Assets gehandelt werden und wenn die Transaktionskosten kleiner sind als die erwarteten Gewinne.
+- Es braucht gewinnmaximierende Anleger, die das Potenzial erkennen, das Schema nachbauen können und die Mittel haben, so lange zu handeln, bis die Ineffizienz verschwunden ist.
 
 ## Anwendung im Trading
 
+- In einem effizienten Markt wäre minimales Handeln, also ein Portfolio aufzubauen und nur zu handeln, wenn Barmittel gebraucht werden, häufigem Handel überlegen, und aktives Management würde keinen Mehrwert bringen.
 
 ## Regeln und Kriterien
 
+- Konservativer wegen erschwerter Arbitrage sind zwei Wege zulässig. Erstens den Barwert der Cashflows mit höherem Diskontsatz rechnen und so S senken: 20 statt 15 Prozent ergibt 29,1 statt 33,5 Millionen Dollar. Zweitens den Optionswert um einen Illiquiditätsabschlag kürzen, analog zur Bewertung privater Firmen, weil die Option nicht leicht handelbar ist.
 
 ## Risiken und Grenzen
 
@@ -203,6 +233,12 @@ aktualisiert: 2026-11-29
 - Das Modell liefert eine mögliche Begründung dafür, dass die Notenbank oder eine andere Institution als Lender of Last Resort in der Krise die Liquidationskette stoppt, nach Bagehot (1873) und Kindleberger (1978); ein solcher Eingriff würde die Effizienz der Finanzmärkte verbessern und könnte in einem allgemeineren Modell die Integrität des Finanzsystems und einen realwirtschaftlichen Einbruch verhindern.
 - Im Herbst 1998 war die Arbitrage in diesen besonderen Umständen mit hoher Sicherheit extrem begrenzt; die relative Ruhe der Emerging Markets Ende 1998 musste mögliche weiteren Abzüge der Anteilseigner aus Hedgefonds und weitere Schocks der Krise noch nicht überstanden haben.
 - Allein aus den Grenzen der Arbitrage folgen nach den vorigen Kapiteln keine starken Vorhersagen über Aktienrenditen, wohl aber über Preise wie die geschlossener Fonds; dafür braucht es ein Modell der Anlegerstimmung. Finanzmärkte sind im Allgemeinen nicht als effizient zu unterstellen.
+- Ein vollständiger Test berücksichtigt Ausführungsgebühren, Bid-Ask-Spreads und Preiseinfluss; welche Kosten gelten, ist unklar, weil Anleger unterschiedliche Transaktionskosten haben.
+- Manche Strategien sehen auf dem Papier gut aus, sind aber schwer ausführbar, weil Handelshemmnisse bestehen oder der Handel einen Preiseinfluss erzeugt.
+- Eine Strategie in sehr kleine Firmen kann auf dem Papier Überschussrenditen zeigen, die in der Praxis wegen des erheblichen Preiseinflusses nicht bestehen.
+- Die möglichen Renditen von Verliererportfolios werden möglicherweise überzeichnet, weil diese Portfolios eher Aktien unter 5 Dollar enthalten, die höhere Transaktionskosten und stark schiefe Renditen haben; die Überschussrenditen stammen von wenigen Aktien mit außerordentlichen Renditen statt von beständiger Leistung.
+- Es gibt wenig Evidenz für Beständigkeit der Managerleistung; das Hot-Hands-Muster, dass kürzlich erfolgreiche Manager den Markt in der nahen Zukunft eher schlagen, hat eine unklare Dauer bis zur Umkehr und kann durch Zufall und Selection Bias entstehen.
+- Den Markt zu schlagen ist möglich, aber mühsam; es gibt keine magischen Formeln, und die Manager, die ihn über die Zeit dauerhaft schlagen, sind wenige, haben eine durchdachte Anlagephilosophie, spielen ihre Stärken aus und bleiben diszipliniert.
 
 ## Beispiele
 
@@ -210,10 +246,28 @@ aktualisiert: 2026-11-29
 - Ende 1998 stand das Verhältnis des Marktwerts des S&P-500-Korbs zu den aggregierten Gewinnen bei etwa 32, gegenüber einem Nachkriegsdurchschnitt von 15.
 - Royal Dutch und Shell haben seit 1907 ihre Interessen im Verhältnis 60:40 zusammengelegt und sind getrennt geblieben; die Cashflows werden, bereinigt um Steuer und Kontrollrechte, in diesem Verhältnis geteilt. Wäre der Marktwert der Nettobarwert der Cashflows, müsste Royal Dutch das 1,5-Fache von Shell wert sein. Von September 1980 bis September 1995 reichte die Abweichung von 35 Prozent Unterbewertung von Royal Dutch bis 10 Prozent Überbewertung (Froot und Dabora 1998, Rosenthal und Young 1990). Royal Dutch handelt vor allem in den USA und den Niederlanden und liegt im S&P 500, Shell vor allem in Großbritannien im FTSE.
 - Bei einer S&P-500-Aufnahme gibt es zwei Risiken, fortgesetzte Indexkäufe und ein unvollkommenes Ersatzportfolio. Die Ankündigungsrenditen stiegen mit den Indexfonds auf nahezu 5 Prozent, ein größerer Nachfrageschock bringt eine größere Rendite, und Substitute teilen historisch schwer mehr als 25 Prozent der Varianz.
+- Verliereraktien können in den Rohrenditen Überschussrenditen zeigen, doch die Transaktionskosten sind voraussichtlich viel höher: sie sind oft niedrigpreisig und verursachen höhere Courtagen, der Bid-Ask-Spread wird ein viel größerer Preisanteil, und der dünne Handel lässt schon kleine Orders den Kaufpreis heben oder den Verkaufspreis drücken.
+- Studien finden, dass Blocktransaktionen die Preise beeinflussen, Anleger diese Ineffizienz aber wegen der nötigen Tradezahl und der Transaktionskosten nicht ausnutzen; ein Specialist am Parkett kann schnell, oft und zu keinen oder sehr niedrigen Kosten handeln.
+- Ist der Markt für Specialists effizient, sollte der Wert eines Börsensitzes den Barwert der möglichen Vorteile aus dieser Tätigkeit abbilden.
+- John Templeton begann lange vor anderen Portfoliomanagern in japanischen und anderen asiatischen Märkten zu investieren und konnte aus diesem Informationsvorsprung wenigstens einige Jahre Überschussrenditen auf seinen Portfolios erzielen.
+- Überschussrenditen im Monat nach einem Aktiensplit dürften nicht fortbestehen, weil Splits öffentlich angekündigt werden und jeder danach kaufen kann.
+- Indexarbitrage, Kauf oder Verkauf von Indexfutures gegen Leerverkauf oder Kauf der Indexaktien, braucht sofortige Index- und Kassapreise, Margin und Mittel für Futures und Leerverkäufe und die Fähigkeit, sehr große Positionen bis zur Auflösung zu halten; Fehlbewertungen von Indexfutures bleiben deshalb wenigstens für die Arbitrageure mit den niedrigsten Ausführungskosten und der schnellsten Ausführung bestehen.
+- Von den Filterregeln zwischen 0,5 und 20 Prozent schlägt nur die 0,5-Prozent-Regel Buy-and-hold, und nur vor Kosten: 11,5 Prozent gegen 10,4 Prozent, bei 12.514 Transaktionen und nach Kosten minus 103,6 Prozent, was das eingesetzte Kapital aufzehrt.
+- Die 1-Prozent-Regel liefert 5,5 Prozent gegen 10,3 Prozent Buy-and-hold, 8.660 Transaktionen und nach Kosten minus 74,9 Prozent; die 20-Prozent-Regel 4,3 Prozent gegen 9,8 Prozent, 110 Transaktionen und nach Kosten 3,0 Prozent.
+- Quellen der Filterregeltabelle sind Fama und Blume (1966) sowie Jensen und Bennington (1970).
+- Pradhuman (2000): Small-Cap-Aktien haben Large-Cap-Aktien in den vergangenen 50 Jahren in ungefähr einem von vier Jahren untertroffen.
+- Bernstein (1998): Value-Investing, der Kauf niedriger Kurs-Gewinn- und niedriger Kurs-Buchwert-Aktien, kann über lange Perioden Überschussrenditen bringen, doch Growth hat Value in den vorangegangenen drei Jahrzehnten über viele Fünfjahresperioden geschlagen.
+- Tabelle 6.4, Übergangswahrscheinlichkeiten der Managerquartile von 1983 bis 1990: wer in einem Jahr im ersten Quartil lag, lag im nächsten Jahr mit 26 Prozent wieder im ersten, mit 24 Prozent im zweiten, mit 23 Prozent im dritten und mit 27 Prozent im vierten.
+- Dieselbe Tabelle: Quartil 2 geht mit 20, 26, 29 und 25 Prozent in die Quartile 1 bis 4, Quartil 3 mit 22, 28, 26 und 24 Prozent, Quartil 4 mit 32, 22, 22 und 24 Prozent.
+- Die Transaktionskosten kleiner Aktien sind deutlich höher als die großer, und die Small-Firm-Prämie wird vor diesen Kosten geschätzt; die Kostendifferenz erklärt die Höhe der Prämie über die Zeit voraussichtlich nicht und wird bei längeren Horizonten noch weniger wichtig.
+- Abbildung 6.10 stellt die Renditen eines hypothetischen CRSP-Small-Stocks-Portfolios denen des DFA Small Stock Fund gegenüber, der passiv in kleine Aktien investiert, und illustriert, wie schwer die in Studien gemessene Prämie in Echtzeit nachzubilden ist.
+- In Illustration 28.1 müsste man 0,225 Einheiten des nicht gehandelten Projekts kaufen, das Optionsdelta, um den Call zu replizieren.
 
 ## Unterschiedliche Quellenpositionen
 
 - Paul Volcker sagte, unter den Ursachen der jüngeren Finanzkrisen sei ein ungerechtfertigter Glaube an rationale Erklärungen und Markteffizienz gewesen, und die einzige lohnende Finanzinnovation der letzten 20 Jahre sei der Geldautomat gewesen.
+- Manche halten Optionspreismodelle für Realoptionen für ungeeignet, weil Arbitrage unmöglich ist. Andere setzen einen Zins über dem risikolosen Satz an. Der Text hält beides für unangemessen.
+- Den risikolosen Satz anzuheben, um das höhere Risiko von Realoptionen abzubilden, macht Call-Optionen wertvoller, nicht weniger wert.
 
 ## Eigene Erkenntnisse
 

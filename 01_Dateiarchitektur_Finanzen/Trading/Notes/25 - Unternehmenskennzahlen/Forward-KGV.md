@@ -20,6 +20,7 @@ aktualisiert: 2026-11-29
 
 - Das Forward-Kurs-Gewinn-Verhältnis ist der Kurs im Verhältnis zum prognostizierten Gewinn des nächsten Jahres. Das normale Forward-Verhältnis ist 1 geteilt durch die geforderte Rendite.
 - Das Forward enterprise P/E ist der Wert der Operationen geteilt durch den Forward operating income.
+- Bei negativem Gewinn je Aktie lässt sich ein Kurs-Gewinn-Verhältnis bilden, indem der heutige Kurs durch den erwarteten Gewinn je Aktie eines späteren Jahres geteilt wird, etwa in fünf oder zehn Jahren.
 
 ## Kernaussagen
 
@@ -103,6 +104,14 @@ aktualisiert: 2026-11-29
 - Es ist der aktuelle Kurs geteilt durch den erwarteten Gewinn je Aktie des nächsten Jahres und nutzt den Durchschnitt der Analysten, die den Gewinn einer Aktie oder eines Index prognostiziert haben.
 - Weil Firmen im Zeitverlauf wachsen sollen, liegen die Forward-Gewinnschätzungen für Aktienindizes die meiste Zeit über dem laufenden Gewinn je Aktie.
 - Beim Forward-KGV zählen die Änderung der Analystenerwartungen für den Gewinn je Aktie und das Gewinnwachstum von Jahr zu Jahr.
+- Das Forward-KGV setzt den erwarteten Gewinn je Aktie des nächsten Geschäftsjahres in den Nenner. Daneben stehen das Current-KGV auf den Gewinn des letzten Geschäftsjahres und das Trailing-KGV auf die letzten vier Quartale. Manche Analysten ersetzen den aktuellen Kurs im Zähler durch den Durchschnittskurs der letzten sechs Monate oder des letzten Jahres.
+- Bei steigenden Gewinnen liegt das Forward-KGV durchweg unter dem Trailing-KGV und dieses unter dem Current-KGV.
+- Ein bullischer Analyst benutzt das Forward-KGV, um zu zeigen, dass die Aktie auf einem niedrigen Gewinnmultiple handelt, ein bärischer Analyst das Current-KGV, um zu zeigen, dass das Multiple zu hoch ist.
+- Wird das Kurs-Gewinn-Verhältnis auf den erwarteten Gewinn der nächsten Periode gestellt, vereinfacht sich das Forward-KGV einer stabilen Firma zur Ausschüttungsquote geteilt durch (Eigenkapitalkosten minus stabile Wachstumsrate).
+- Mit der Ausschüttungsquote gleich 1 minus Wachstumsrate geteilt durch die Eigenkapitalrendite wird das Forward-KGV zu (1 minus gn geteilt durch ROE) geteilt durch (Eigenkapitalkosten minus gn).
+- Bei US-Firmen im Januar 2011, wobei ein KGV über 200 auf 200 gesetzt wurde, lag das Forward-KGV im Durchschnitt bei 21,40, der Median bei 16,16, das 25. Perzentil bei 12,44, das 75. bei 22,13, das Minimum bei 1,82 und das Maximum bei 717. Gerechnet werden konnte es für 2.310 von 5.928 Firmen.
+- Das Current-KGV lag im Durchschnitt über dem Trailing-KGV und dieses über dem Forward-KGV, 49,82 gegen 38,19 gegen 21,40, und in den Medianen 19,50 gegen 17,79 gegen 16,16, weil die Forward-Gewinne höher erwartet werden als die nachlaufenden.
+- Bei wachstums- und risikostarken Firmen kann der Forward-Gewinn je Aktie deutlich über oder unter dem nachlaufenden liegen, der seinerseits deutlich vom aktuellen abweichen kann. Das KGV ändert sich dann stark mit der Gewinnvariante.
 
 ## Funktionsweise
 
@@ -115,9 +124,17 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Welches Kurs-Gewinn-Verhältnis ins PEG eingeht, richtet sich nach der Basis der erwarteten Wachstumsrate. Basiert das Wachstum auf dem Gewinn des letzten Jahres, wird das Current-KGV benutzt, basiert es auf den nachlaufenden Gewinnen, das Trailing-KGV. Das Forward-KGV darf in dieser Rechnung nie benutzt werden, weil das Wachstum sonst doppelt gezählt wird.
+- Beispiel: Kurs 30 Dollar, aktueller Gewinn je Aktie 1,50 Dollar, Verdopplung im nächsten Jahr auf 3,00 Dollar Forward-Gewinn, danach vier Jahre lang 5 Prozent Wachstum. Das erwartete Wachstum auf der Basis des aktuellen Gewinns ist [(1 plus Wachstum im Jahr 1) mal (1 plus Wachstum der Jahre 2 bis 5) hoch 4] hoch 1/5 minus 1, also [2,00 mal (1,05) hoch 4] hoch 1/5 minus 1 gleich 19,44 Prozent.
+- Das PEG auf dem Forward-KGV und diesem Fünfjahreswachstum ist (30 geteilt durch 3) geteilt durch 19,44 gleich 0,51 und lässt die Firma billig wirken. Das Wachstum des ersten Jahres ist aber zweimal gezählt: Die Forward-Gewinne sind hoch wegen der Verdopplung, deshalb ist das Forward-KGV niedrig, und die Wachstumsrate ist aus demselben Grund hoch.
+- Konsistent ist das PEG auf dem Current-KGV: (30 geteilt durch 1,50) geteilt durch 19,44 gleich 1,03. Alternativ das Forward-KGV mit dem Wachstum nur der Jahre 2 bis 5: (30 geteilt durch 3) geteilt durch 5 gleich 2,0. Dieser zweite Weg muss für alle Vergleichsfirmen einheitlich mit Forward-KGV und Wachstum der Jahre 2 bis 5 gerechnet werden.
+- Das so gerechnete Zukunfts-Kurs-Gewinn-Verhältnis darf nicht mit den heutigen Kurs-Gewinn-Verhältnissen anderer Firmen verglichen werden. Für jede Vergleichsfirma ist der prognostizierte Gewinn je Aktie desselben Zukunftsjahres zu verwenden.
+- Die Einordnung niedriger Zukunfts-Kurs-Gewinn-Verhältnisse als unterbewertet setzt voraus, dass alle Firmen der Stichprobe nach diesem Jahr dasselbe Risiko, dasselbe Wachstum und dieselbe Ausschüttung haben.
+- Eine Alternative schätzt einen Zielkurs in fünf Jahren, teilt ihn durch den Gewinn jenes Jahres und vergleicht dieses Kurs-Gewinn-Verhältnis mit dem heutigen Kurs-Gewinn-Verhältnis der Vergleichsfirmen.
 
 ## Risiken und Grenzen
 
+- Unterschiede zwischen der bewerteten Firma und den Vergleichsfirmen sind schwer zu kontrollieren, weil Firmen zu verschiedenen Zeitpunkten verglichen werden.
 
 ## Beispiele
 
@@ -139,6 +156,9 @@ aktualisiert: 2026-11-29
 - Friert die Investition danach ein, fällt das Forward-KGV von 10,5 über 10,2 auf 10,0 und das trailing KGV von 11,6 über 11,2 auf 11,0.
 - Im stationären Zustand einer reifen Forschungsfirma ohne Wachstum des Forschungsprogramms ändern sich die E/P-Verhältnisse von Jahr 26 auf Jahr 32 kaum, und die KGVs sind normal, weil Residualgewinne konstant sind.
 - Mit Wachstum des Forschungsprogramms wäre das stationäre KGV höher und die stationäre ROCE niedriger als im Fall konstanter Forschungsausgaben.
+- Eine Firma mit einem aktuellen Verlust von 2,00 Dollar je Aktie, für die in fünf Jahren 1,50 Dollar Gewinn je Aktie erwartet werden, erhält ein Kurs-Gewinn-Verhältnis aus dem heutigen Kurs geteilt durch diese 1,50 Dollar.
+- Amylin Pharmaceuticals notierte im Mai 2011 bei 13,28 Dollar. Der Verlust der letzten zwölf Monate war 1,05 Dollar je Aktie, für 2011 und 2012 wurden Verluste von etwa 90 Cent je Aktie prognostiziert, für 2016 ein Gewinn von 1,25 Dollar je Aktie. Das Zukunfts-Kurs-Gewinn-Verhältnis ist 13,28 geteilt durch 1,25, also 10,62.
+- Amgens damaliges Kurs-Gewinn-Verhältnis von 12,42 bezieht sich auf Gewinne von 2010 und ist mit Amylins 10,62 auf den Gewinn 2016 nicht vergleichbar. Amgens Kurs-Gewinn-Verhältnis auf den für 2016 prognostizierten Gewinn je Aktie beträgt 7,45.
 
 ## Unterschiedliche Quellenpositionen
 

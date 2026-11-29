@@ -18,6 +18,7 @@ aktualisiert: 2026-11-29
 
 ## Kurzdefinition
 
+- Die implizite Varianz einer Option ist diejenige Varianz, bei der der aus dem Modell geschätzte Wert gleich dem Marktpreis ist.
 
 ## Kernaussagen
 
@@ -64,6 +65,8 @@ aktualisiert: 2026-11-29
 - Wer eine Option kauft, zahlt implizit die implizite Volatilität, die meist über der realisierten Volatilität liegt.
 - Die implizite Drei-Monats-Volatilität von AUD/USD, at the money, ist hoch mit dem VIX korreliert und invers zur Performance des S&P 500, Abbildung 8.18, Bloomberg. Die Änderungsrate ist am nützlichsten, weil sie in Stress plötzlich und aggressiv springt.
 - Der VIX ist der wirksamere Faktor. Beide zusammen auf absoluter Basis glätten Fehler und ergeben ein nützlicheres Maß. Der australische Dollar dient dabei als Barometer, weil er sich oft im Gleichlauf mit den Aktienkursen bewegt.
+- Die Varianz ist der einzige Input des Black-Scholes-Modells, über den unter Anlegern erheblicher Dissens bestehen kann.
+- Wird die Varianz aus historischen Daten geschätzt, können die daraus errechneten Optionswerte von den Marktpreisen abweichen.
 
 ## Funktionsweise
 
@@ -83,6 +86,11 @@ aktualisiert: 2026-11-29
 ## Beispiele
 
 - Für die monatlichen S&P-500-Logrenditen mit Prognoseursprung Dezember 1999 liegen die GARCH(1,1)-Volatilitätsprognosen der Horizonte 1 bis 5 bei 17,98, 18,12, 18,24, 18,34 und 18,42, die des stochastischen Volatilitätsmodells höher bei 19,31, 19,36, 19,35, 19,65 und 20,13.
+- Der Cisco-Call vom 6. März 2001, Strike 15 Dollar, Laufzeit 103 Tage, Aktie 13,62 Dollar, risikoloser Satz 4,63 Prozent, wird bei 81 Prozent Standardabweichung auf 1,87 Dollar geschätzt und handelt bei 2 Dollar.
+- Bei einer Standardabweichung von 85,40 Prozent trifft der Modellwert den Marktpreis von 2 Dollar; das ist die implizite Standardabweichung oder implizite Volatilität.
+- Der zugehörige Cisco-Put wird über Put-Call-Parität auf 3,06 Dollar geschätzt und handelt bei 3,38 Dollar.
+- Der langfristige AT&T-Call, Strike 20 Dollar, 1,8333 Jahre, Dividendenrendite 2,51 Prozent, risikoloser Satz 4,85 Prozent, wird auf 6,63 Dollar geschätzt und handelt am 8. März 2001 bei 5,80 Dollar; der Put wird auf 5,35 Dollar geschätzt und handelt bei 3,80 Dollar.
+- Dass Call und Put von den Schätzungen abweichen, kann darauf hindeuten, dass die Volatilität der Aktie nicht korrekt geschätzt wurde.
 
 ## Unterschiedliche Quellenpositionen
 

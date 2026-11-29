@@ -310,6 +310,44 @@ aktualisiert: 2026-11-29
 - Die Dezilzugehörigkeit steht zu Jahresbeginn fest, die Renditen sind mit der Marktkapitalisierung zu Monatsbeginn gewichtet, und fehlende Renditen schließen die Firma im laufenden und folgenden Monat aus. Die Renditen sind auf die Freitage der Abschläge datiert; mit vollen Monatsrenditen wird der Zusammenhang etwas schwächer, der Koeffizient bleibt aber in allen Dezilen auf dem 1-Prozent-Niveau signifikant, außer in Dezil 9 auf dem 2-Prozent-Niveau. Der Stichprobenzeitraum ist Juli 1965 bis Dezember 1985 mit 245 Beobachtungen.
 - Die Korrelationen der Renditen zwischen den Assetklassen, an denen Arbitrageure interessiert sind, können in Krisen scharf steigen und die Diversifikation als Schutz gegen Liquidation unzureichend machen.
 - Im Extrem bewegen sich alle Titel gemeinsam nach unten, auch ohne fundamentalen Grund, warum verschiedene Märkte sich gemeinsam bewegen sollten. Das Modell zeigt damit eine Ansteckung über Märkte hinweg, besonders bei hohem Hebel der Arbitrageure.
+- Die Kovarianz zweier Anlagen ist der Korrelationskoeffizient mal dem Produkt der beiden Standardabweichungen.
+- Der Diversifikationsvorteil zweier Anlagen ist eine Funktion ihrer Korrelation. Je höher die Korrelation, desto kleiner der Vorteil, bei sonst gleichen Bedingungen. Der Vorteil besteht auch bei positiver Korrelation und entfällt nur, wenn die Korrelation genau eins ist.
+- Die erwartete Rendite eines Zwei-Anlagen-Portfolios ist der Gewichtungsanteil der ersten Anlage mal ihrer erwarteten Rendite plus der Restanteil mal der erwarteten Rendite der zweiten. Die Varianz ist die Summe der gewichteten quadrierten Einzelvarianzen plus das Zweifache des Produkts der Gewichte, der Korrelation und der beiden Standardabweichungen.
+- Ob Länderrisiko eine Prämie verlangt, ist eine empirische Frage der Korrelation. Nur bei niedriger Korrelation zwischen den Märkten ist das Länderrisiko in einem global diversifizierten Portfolio wegdiversifizierbar.
+- Studien der 1970er und 1980er Jahre fanden niedrige Korrelationen zwischen den Ländern und gaben damit einen Anstoß zur globalen Diversifikation.
+- Jüngere Studien zeigen eine gestiegene Korrelation, teils weil der Diversifikationsgedanke selbst verfing, teils weil die Volkswirtschaften enger verflochten sind. Schwierigkeiten in einem Markt, etwa Russland, können sich schnell auf einen Markt ohne offensichtliche Beziehung ausbreiten, etwa Brasilien.
+- Bei deutlich positiver Korrelation der Länderrenditen hat das Länderrisiko eine Marktrisikokomponente, ist nicht diversifizierbar und kann eine Prämie verlangen.
+- Es gibt erhebliche empirische Belege, dass Aktienrenditen auch über die Zeit korreliert sind. Standardfehler historischer Prämien, die Unkorreliertheit unterstellen, sind deshalb zu niedrig.
+- Little (1960) korrelierte Wachstumsraten aufeinanderfolgender Perioden unterschiedlicher Länge, fand häufig negative Korrelationen und eine durchschnittliche Korrelation nahe null, bei 0,02.
+- Die Korrelationen des Gewinnwachstums aufeinanderfolgender Perioden sind bei Einjahresraten höher als bei Dreijahres- und Fünfjahresraten und bei kleinen Firmen, nach Marktwert in Small, Mid und Large Cap geteilt, durchgängig niedriger als im übrigen Markt.
+- Über Fünfjahresfenster ist das Umsatzwachstum bei US-Firmen zeitlich durchgängig stärker korreliert als das Gewinnwachstum.
+- Die meisten Analysten handeln nicht unabhängig; die Revisionen der erwarteten Gewinne sind über die Analysten hoch korreliert.
+- Zwischen den Gewinnrenditen des S&P 500 und den T-Bond-Sätzen zum Jahresende, 1960 bis 2010, besteht eine Korrelation von 0,665.
+- Im Querschnitt entwickelter Märkte im Juli 2000 betrug die Korrelation der Kurs-Gewinn-Verhältnisse mit den zehnjährigen Zinsen minus 0,73 und die Korrelation mit dem Abstand zwischen langem und kurzem Zins plus 0,70.
+- Für alle US-Firmen hängen die Regressoren des Kurs-Gewinn-Verhältnisses so zusammen: KGV und Wachstum 0,268, KGV und Beta 0,102, KGV und Ausschüttungsquote minus 0,024, Wachstum und Beta 0,1401, Wachstum und Ausschüttungsquote minus 0,2411, Beta und Ausschüttungsquote minus 0,1741. Die drei letztgenannten Korrelationen sind auf dem 1-Prozent-Niveau signifikant.
+- Wachstumsstarke Firmen haben tendenziell hohes Risiko und niedrige Ausschüttungsquoten. Diese Multikollinearität macht die Regressionskoeffizienten unzuverlässig, erhöht den Standardfehler und kann falsche Vorzeichen, etwa ein positives Beta, und große Koeffizientenwechsel von Periode zu Periode erklären.
+- Das Marktbeta ist die Korrelation der Firma mit dem Markt mal der Standardabweichung des Eigenkapitalwerts der Firma, geteilt durch die Standardabweichung des Marktindex.
+- Das Total Beta ist das Marktbeta geteilt durch diese Korrelation und zugleich das Verhältnis der beiden Standardabweichungen. Es liegt über dem Marktbeta und steigt, wenn die Korrelation sinkt.
+- Ohne Marktpreise wird die Korrelation aus börsennotierten Firmen derselben Branche geschätzt und daraus das Total Beta der Privatfirma.
+- Je diversifizierter der Käufer, desto höher die angesetzte Korrelation mit dem Markt und desto kleiner die Total-Beta-Anpassung. Geht die Korrelation gegen 1, fällt das Total Beta auf das Marktbeta.
+- Das Beta für einen Venture-Capital- oder Private-Equity-Investor ist das Marktbeta geteilt durch die Korrelation seines Portfolios mit dem Markt. Die Korrelation der Privatfirma mit dem Markt wird durch die Korrelation des Investorportfolios ersetzt.
+- Bei Diversifikation als Motiv sollen die Zielgeschäfte mit dem Geschäft des Käufers nicht verwandt und unkorreliert sein.
+- Sind die Gewinne zweier Firmen nicht hoch korreliert, ist die Varianz der kombinierten Gewinne deutlich niedriger als die Varianz der einzeln geführten Firmen. Diese Senkung trifft den Wert nicht, weil es firmenspezifisches Risiko ist. Die Betas sind stets wertgewichtete Durchschnitte der Betas der beiden Firmen.
+- Sind die Cashflows von Käufer und Ziel nicht vollkommen korreliert, sind die Cashflows der Kombination weniger variabel. Das kann die Verschuldungskapazität erhöhen.
+- Stapleton (1985) zeigt mit Optionspreisen, dass der Effekt einer Fusion auf die Verschuldungskapazität immer positiv ist, auch wenn die Gewinne vollkommen korreliert sind. Der Vorteil steigt, wenn die Gewinne weniger korreliert sind und die Investoren risikoaverser werden.
+- Lewellen (1971) begründet den Vorteil mit geringerem Ausfallrisiko bei weniger variablen Cashflows der Kombination. Das erhöht den Wert der Schulden auf Kosten der Eigenkapitalgeber. Ob der Firmenwert steigt, bleibt offen.
+- Ibbotson und Brinson (1996) messen für 1947 bis 1982 die Korrelationen Home gegen den S&P mit minus 0,13, Case und Shiller gegen den S&P mit minus 0,20, Farmland gegen den S&P mit minus 0,10, Ibbotson und Siegal gegen den S&P mit 0,16 und den CREF-Index gegen den S&P mit 0,25.
+- Dieselbe Tabelle zeigt Home gegen Inflation 0,77, Case und Shiller gegen Inflation 0,56, Farmland gegen Inflation 0,49, Ibbotson und Siegal gegen Inflation 0,70, den S&P gegen Inflation minus 0,02 und Treasury Bonds gegen Inflation minus 0,17.
+- Drei der fünf Immobilienindizes sind negativ mit Aktien korreliert, die anderen beiden niedrig.
+- REIT-Renditen haben mehr mit dem Aktienmarkt gemeinsam als die Renditen der anderen Immobilienindizes.
+- Seit der stärkeren Verbriefung ist die Korrelation zwischen Immobilien und Finanzaktiva heute deutlich höher, und Immobilienrisikoprämien konvergieren seit Mitte der 1990er Jahre in Höhe und Richtung mit Aktien- und Anleiherisikoprämien.
+- Die niedrige Korrelation zwischen Kunst und Aktien kann Kunst einen Platz am Rand eines diversifizierten Portfolios geben, trotz historisch niedriger Eigenrenditen.
+- Nimmt man den Rohstoffpreis als einzige Varianzquelle, sind die Werte der einzelnen Reserven vollkommen korreliert. Dann lässt sich das Bündel unentwickelter Reserven als eine Option bewerten, mit begrenzten oder ohne Kosten gegenüber der Einzelbewertung.
+- Ein Purist hält dagegen, dass eine Option auf ein Portfolio von Assets weniger wert ist als ein Portfolio von Optionen, und genau ein Portfolio von Optionen besitzt die Rohstofffirma.
+- Die Varianz der Produkt- oder Projekt-Cashflows ist positiv mit dem Wert der Call-Option korreliert. Deshalb soll Forschung in volatilen Geschäften mehr Optionswert schaffen als Forschung in stabilen Geschäften.
+- Bei einer Konglomeratfusion sinkt die Varianz von Ergebnis und Cashflows der verbundenen Firma, wenn die Ertragsströme nicht vollkommen korreliert sind. Das verbundene Eigenkapital verliert an Wert, die Gläubiger gewinnen.
+- Die Varianz des Firmenwerts ist das Quadrat des Eigenkapitalgewichts mal der Aktienvarianz plus das Quadrat des Schuldgewichts mal der Anleihevarianz plus zweimal beide Gewichte mal die Korrelation von Aktie und Anleihe mal die beiden Standardabweichungen. Das ist die Varianz eines Portfolios aus zwei Assets.
+- Werden die Anleihen der Firma nicht gehandelt, dienen die Varianz ähnlich gerateter Anleihen und die Korrelation dieser Anleihen mit der Aktie der Firma als Schätzer.
 
 ## Funktionsweise
 
@@ -354,6 +392,7 @@ aktualisiert: 2026-11-29
 - Ein Analog oder eine historische Korrelation friert die bisherige Preisentwicklung ein und vergleicht sie mit früheren Phasen hoher Korrelation.
 - Ideal ist eine hohe Korrelation bei ähnlichem wirtschaftlichem Umfeld und möglichst wenigen Variablen. Rund 80 Prozent Korrelation, wenn beide Phasen Erholungen waren, ist aussagekräftiger als ein Vergleich bei unterschiedlicher Preisbewegung und unterschiedlichem Klima.
 - Die Länge der Vergleichsphase heißt Analog-Periode.
+- Die Varianz des kombinierten Firmenwerts nach einer Fusion ist w1 zum Quadrat mal σ1 zum Quadrat plus w2 zum Quadrat mal σ2 zum Quadrat plus 2 mal w1 mal w2 mal ρ12 mal σ1 mal σ2.
 
 ## Voraussetzungen
 
@@ -367,6 +406,10 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Vor dem Simulationslauf ist die Korrelation der Inputs zu prüfen. Zinsen und Inflation sind voraussichtlich positiv korreliert, hohe Inflation geht gewöhnlich mit hohen Zinsen einher.
+- Bei starker positiver oder negativer Korrelation gibt es zwei Wege. Entweder variiert man nur den Input mit der größeren Wirkung auf den Wert, oder man baut die Korrelation ausdrücklich in die Simulation ein. Das verlangt leistungsfähigere Software und mehr Schätzdetail.
+- Gleichzeitige Risiken lassen sich in einem Entscheidungsbaum nur abbilden, wenn sie voneinander unabhängig sind. Die Reihenfolge darf dann keine Rolle spielen. Darauf verweisen Sarin und Wakker (1994).
+- Beim fundamentalen Weg zum besten Multiple wird die Variable genommen, die am stärksten mit dem Firmenwert korreliert. Laufende Gewinne und Wert sind bei Konsumgüterfirmen viel stärker korreliert als bei jungen Technologiefirmen. Das Kurs-Gewinn-Verhältnis ist für die ersten sinnvoller als für die zweiten.
 
 ## Risiken und Grenzen
 
@@ -387,6 +430,12 @@ aktualisiert: 2026-11-29
 - Zufällige Verstärkung ist die Belohnung bei einer illusorischen Korrelation der technischen Analyse: Ab und zu folgt auf das Signal durch Zufall das erwartete Ergebnis, und behavioristische Befunde sagen eine extrem löschungsresistente Überzeugung voraus.
 - Aberglaube und zwanghaftes Spielen, zwei Gewohnheiten auf illusorischen Korrelationen, gelten als extrem schwer heilbar.
 - Korrelationen direkt zu modellieren macht die Likelihood ab drei Dimensionen kompliziert und erzwingt eine beschränkte Maximierung, damit die Kovarianz positiv definit bleibt.
+- Korrelation mit Verursachung zu verwechseln ist ein Fehler beim Testen: dass Aktien mit niedrigem Kurs-Gewinn-Verhältnis höhere Überschussrenditen haben als Aktien mit hohem, heißt nicht, dass das niedrige Verhältnis die Überschussrenditen verursacht.
+- Hohes Risiko kann der gemeinsame Ursachefaktor sein, der sowohl das niedrige Kurs-Gewinn-Verhältnis als auch die hohen Renditen hervorbringt.
+- Diese Einsicht mahnt zur Vorsicht, eine Strategie des Kaufs niedrig bewerteter Kurs-Gewinn-Aktien schon deshalb zu übernehmen.
+- Korrelationen zwischen den Inputs lassen sich in der Simulation nur nutzen, wenn sie stabil und prognostizierbar bleiben. Ändern sie sich über die Zeit, wird die Modellierung deutlich schwieriger.
+- Korrelierte Risiken, die gleichzeitig wirken, sind im Entscheidungsbaum schwer abzubilden. Die Szenarioanalyse bündelt sie subjektiv: das Hochzinsszenario enthält zugleich langsameres Wirtschaftswachstum, das Niedrigzinsszenario höheres Wachstum.
+- Die Aktie mit der höheren Varianz der simulierten Werte kann mit den übrigen Anlagen eines diversifizierten Portfolios unkorreliert sein und kaum marginales Risiko beitragen. Sie nur wegen dieser Varianz abzulehnen, führt den Portfoliomanager in die Irre.
 
 ## Beispiele
 
@@ -448,6 +497,15 @@ aktualisiert: 2026-11-29
 - Wer diese Korrelationen geprüft hatte, konnte in der unsicheren Phase davon profitieren, den US-Dollar-Index long zu halten. Vergangene Performance ist trotzdem kein unfehlbarer Prognosefaktor.
 - Der Dow Jones Industrial Average war vom 22. Juli 2011 bis 12. Dezember 2011, eine Phase von 100 Tagen, hakelig, mit heftigen Bewegungen nach oben und nach unten.
 - Selbst historisch lassen sich Ersatzportfolios schwer konstruieren, die mehr als 25 Prozent der Varianz einer in den S&P 500 aufgenommenen Aktie teilen (Wurgler und Zhuravskaya 1999).
+- Die durchschnittliche Korrelation börsennotierter Restaurants mit dem Markt beträgt 48,41 Prozent. Das totale ungehebelte Beta von Chez Pierre ist 1,21 geteilt durch 0,4841 gleich 2,50.
+- Bei einem Marktbeta von 1 und einer durchschnittlichen Marktkorrelation der Branche von 0,25 ist das wahrgenommene Beta des undiversifizierten Eigentümers 4. Bei einer Portfoliokorrelation des spezialisierten Venture-Capital-Gebers von 0,5 ist das Beta 2. Geht die Korrelation gegen 1, ist das Beta das Marktbeta.
+- Im Zahlenbeispiel bleibt die Korrelation in Jahr 1 und 2 bei 0,25, in Jahr 3 bis 5 bei 0,5 und springt mit dem Börsengang auf 1. Blackstone oder KKR können so breit streuen, dass ihre Portfoliokorrelation mit dem Markt gegen 1 geht.
+- Mei und Moses, Korrelationen 1961 bis 2010: Kunst mit dem S&P 500 minus 0,02, Kunst mit Treasury Bonds minus 0,13, S&P 500 mit Treasury Bonds 0,06.
+- Die Kapazität eines New Yorker Taxis, die erwarteten Umsätze zu erzielen, soll positiv mit der Gesundheit des Finanzdienstleistungssektors korrelieren, weil die Stadtökonomie zu einem großen Teil von diesem Sektor getrieben wird.
+- Eurotunnel: Korrelation zwischen Aktien- und Anleihepreisen 0,50. Die logarithmische Standardabweichung der Aktie ist 41 Prozent, die der Anleihe 17 Prozent. Das durchschnittliche Marktgewicht der Schuld über zwei Jahre ist 85 Prozent, das Eigenkapital damit 15 Prozent. Die Varianz des Firmenwerts ist (0,15) zum Quadrat mal (0,41) zum Quadrat plus (0,85) zum Quadrat mal (0,17) zum Quadrat plus 2 mal 0,15 mal 0,85 mal 0,5 mal 0,41 mal 0,17 gleich 0,0335.
+- Bei Lube & Auto und Gianni Cosmetics ist die Korrelation der Firmen-Cashflows 0,4. Die Gewichte sind 0,4 und 0,6, die Varianzen 0,16 und 0,25. Die kombinierte Varianz beträgt 0,154. Weil die Ertragsströme nicht vollkommen korreliert sind, fällt das kombinierte Eigenkapital von 210,42 auf 207,58 Millionen Dollar, und die Gläubiger gewinnen denselben Betrag.
+- In der McCaw-Aufgabe beträgt die Korrelation zwischen Aktien- und Anleihepreisen 0,5, die annualisierte Standardabweichung des Aktienkurses 35 Prozent und die der gehandelten Anleihen 15 Prozent, bei einer durchschnittlichen Schuldenquote von 60 Prozent über die letzten Jahre.
+- In der Aufgabe mit Lebensmittelverarbeitung und Autoreparatur beträgt die Korrelation zwischen den Geschäften 0,5. Die Standardabweichung des Firmenwerts liegt bei 25 Prozent in der Lebensmittelverarbeitung und bei 40 Prozent in der Autoreparatur.
 
 ## Unterschiedliche Quellenpositionen
 

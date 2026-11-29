@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-11-29
 ---
 
 # Trend-Following-System
@@ -75,6 +75,10 @@ aktualisiert: 2026-11-01
 - Weitere Einstiege sind ein neues N-Tage-Hoch, das Überschreiten des N-Tage-Durchschnitts oder des exponentiellen Durchschnitts, das Überschreiten des oberen Bollinger-Bandes und ein Übergewicht der Aufwärtstage in einem gleitenden Fenster.
 - Der Alexander-Filter kauft, wenn die Tagesrendite um mindestens x Prozent steigt, und verkauft und geht short, wenn der Preis von einem folgenden Hoch um mindestens x Prozent fällt.
 - Der S&P DTI ist long, wenn ein Future über seinem exponentiellen Durchschnitt liegt, und short, wenn er darunter liegt, mit monatlichem Rebalancing über 24 Futures.
+- Eine Filterregel kauft, wenn der Preis um X Prozent über ein früheres Tief steigt, und hält, bis er um X Prozent unter ein früheres Hoch fällt.
+- Sie setzt seriell korrelierte Preisänderungen und Preismomentum voraus: was stark gestiegen ist, steigt eher weiter, als dass es fällt.
+- Kleinere Schwellen erzeugen mehr Transaktionen je Periode und höhere Transaktionskosten.
+- Die Relative Stärke ist eine Variante: sie setzt jüngere Preise ins Verhältnis zum Durchschnitt über eine festgelegte Periode, etwa sechs Monate, oder zum Preis am Periodenanfang; hohe Werte gelten als gute Anlagen.
 
 ## Voraussetzungen
 
@@ -101,6 +105,9 @@ aktualisiert: 2026-11-01
 - Stop-Losses widersprechen Mean-Reversion-Einstiegen.
 - Eine einzelne Mean-Reversion-Position kann einen enormen Drawdown erzeugen, und aufeinanderfolgende Momentum-Verluste können trotzdem ruinös werden.
 - In Beispiel 1.1 erreicht eine Reihe mit der Kurtosis der TU-Futures, aber ohne serielle Autokorrelation, in 12 Prozent der Ziehungen dieselben Renditen wie die TU-Momentum-Strategie.
+- Nur die 0,5-Prozent-Regel schlägt Buy-and-hold, und nur vor Transaktionskosten; die 12.514 Trades zehren das eingesetzte Kapital auf.
+- Der Test ist alt, zeigt aber das Grundproblem häufiger kurzfristiger Systeme: Überschussrenditen vor Kosten können nach Kosten verschwinden.
+- Chartisten, die kurze Preisbewegungen verfolgen, gibt es viele, beständige Gewinner darunter wenige.
 
 ## Beispiele
 
@@ -113,6 +120,9 @@ aktualisiert: 2026-11-01
 - RYMFX und WDTI bilden den DTI ab.
 - Nach Kaufman zeigte eine Studie von Dunn & Hargitt 1970, dass ein Channel-Breakout über vier Wochen, Donchians Vier-Wochen-Regel, das beste von mehreren populären Systemen war, getestet auf 16 Jahren Daten von sieben Rohstoffmärkten.
 - Im Vergleich von Kaufman an Eurodollars für 1985 bis 1994 hatte Channel-Breakout die höchste risikobereinigte Performance gegenüber exponentieller Glättung, der Steigung der linearen Regression, Swing-Breakout und Point-and-Figure.
+- Tabelle 6.1, Fama und Blume (1966) sowie Jensen und Bennington (1970), nennt Strategie-Rendite, Buy-and-hold, Tradezahl und Rendite nach Kosten: 0,5 Prozent ergibt 11,5 gegen 10,4 Prozent, 12.514 Trades, nach Kosten minus 103,6 Prozent; 1 Prozent ergibt 5,5 gegen 10,3, 8.660, minus 74,9; 2 Prozent ergibt 0,2 gegen 10,3, 4.764, minus 45,2; 3 Prozent ergibt minus 1,7 gegen 10,1, 2.994, minus 30,5.
+- Weiter in derselben Tabelle: 4 Prozent ergibt 0,1 gegen 10,1 Prozent, 2.013 Trades, nach Kosten minus 19,5 Prozent; 5 Prozent ergibt minus 1,9 gegen 10,0, 1.484, minus 16,6; 6 Prozent ergibt 1,3 gegen 9,7, 1.071, minus 9,4; 7 Prozent ergibt 0,8 gegen 9,6, 828, minus 7,4; 8 Prozent ergibt 1,7 gegen 9,6, 653, minus 5,0; 9 Prozent ergibt 1,9 gegen 9,6, 539, minus 3,6; 10 Prozent ergibt 3,0 gegen 9,6, 435, minus 1,4.
+- Die längeren Filter derselben Tabelle: 12 Prozent ergibt 5,3 gegen 9,4 Prozent, 289 Trades, nach Kosten 2,3 Prozent; 14 Prozent ergibt 3,9 gegen 10,3, 224, 1,4; 16 Prozent ergibt 4,2 gegen 10,3, 172, 2,3; 18 Prozent ergibt 3,6 gegen 10,0, 139, 2,0; 20 Prozent ergibt 4,3 gegen 9,8, 110, 3,0.
 
 ## Unterschiedliche Quellenpositionen
 

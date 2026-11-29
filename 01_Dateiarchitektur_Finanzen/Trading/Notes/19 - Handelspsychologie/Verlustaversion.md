@@ -100,6 +100,8 @@ aktualisiert: 2026-11-29
 - Campbell und Cochrane (1999) erklären die hohen Bewertungen damit, dass Investoren nach sehr guten Zeiten wie den 1980ern und 1990ern außerordentlich risikotolerant sind und eine relativ niedrige erwartete Aktienrendite akzeptieren; abgeleitet wird das aus Schwankungen des Grenznutzens des Konsums.
 - Eine weitere Erklärung niedriger verlangter Renditen lautet, dass die Investoren die Welt als weniger riskant wahrnehmen und deshalb eine niedrigere Rendite auf ihre Aktien verlangen.
 - Diese zweite Erklärung zielt auf die möglicherweise falsche Einschätzung, wie riskant das Halten von Aktien ist, während die Prospect Theory die Toleranz gegenüber einem gegebenen Risikoniveau betrifft.
+- Studien zur Risikoaversion finden zwei Abweichungen: Menschen sind verlustscheu, sie gewichten den Schmerz eines Verlusts stärker als die Freude eines gleich großen Gewinns, und sie bewerten sehr große positive Auszahlungen weit höher, als es die Wahrscheinlichkeit rechtfertigt.
+- Das Mean-Variance-Rahmenwerk gewichtet Aufwärtsvolatilität und Abwärtsbewegungen gleich. Bei einer symmetrischen Verteilung ist dieser Unterschied belanglos, weil beide Seiten gleich sind. Bei asymmetrischen Verteilungen kann das Abwärtsrisiko vom Aufwärtsrisiko abweichen.
 
 ## Funktionsweise
 

@@ -31,6 +31,12 @@ aktualisiert: 2026-11-29
 - Drei typische kurzfristige Verbindlichkeiten sind Lieferantenverbindlichkeiten, kurzfristige Schuld und abgegrenzte Schulden. Alle drei liegen typischerweise nahe an ihrem Cash-Wert.
 - Der Index führt Current assets auf den Seiten 684–685, Current liabilities auf Seite 685 und die Current Ratio auf Seite 685.
 - Liquiditätskennzahlen stehen im Index auf den Seiten 684–686, Liquidity stock measures auf Seite 685.
+- Die Current Ratio setzt das Umlaufvermögen aus Kasse, Vorräten und Forderungen ins Verhältnis zu den kurzfristigen Verbindlichkeiten, den im nächsten Zeitraum fälligen Pflichten.
+- Eine Current Ratio unter 1 bedeutet, dass im nächsten Jahr mehr Verpflichtungen fällig werden, als Vermögen zu Cash werden kann, und gilt als Hinweis auf Liquiditätsrisiko.
+- Die herkömmliche Analyse verlangt eine Current Ratio von 2 oder mehr. Dem steht entgegen, dass eine höhere Ratio immer mehr Cash im Nettoumlaufvermögen bindet, definiert als Umlaufvermögen minus kurzfristige Verbindlichkeiten.
+- Eine sehr hohe Current Ratio kann eine ungesunde Firma anzeigen, die ihr Lager nicht abbaut. Firmen haben in den letzten Jahren ihre Current Ratios gesenkt und das Nettoumlaufvermögen besser gesteuert.
+- Die Kennzahl lässt sich um den Stichtag leicht so steuern, dass Sicherheit vorgetäuscht wird.
+- Steigen Umlaufvermögen und kurzfristige Verbindlichkeiten um denselben Betrag, fällt die Current Ratio, wenn sie vorher über 1 lag, und steigt, wenn sie vorher unter 1 lag.
 
 ## Funktionsweise
 

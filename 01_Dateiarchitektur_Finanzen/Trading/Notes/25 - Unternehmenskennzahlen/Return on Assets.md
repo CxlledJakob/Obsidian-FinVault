@@ -44,6 +44,13 @@ aktualisiert: 2026-11-29
 - Die Zinsdeckung ist eine Umformulierung von finanziellem Leverage mal operativem Spread und wird getrieben vom Leverage und von der Rendite auf das Nettobetriebsvermögen relativ zu den Nettokreditkosten.
 - Liquidität und Solvenz werden großteils vom Ausgang der Geschäftstätigkeit getrieben. Schwache operative Profitabilität löst Solvenzprobleme weit häufiger aus als der Fall, dass eine operativ profitable Firma nur kurzfristig illiquide ist.
 - Um die Kennzahlenanalyse zu vervollständigen, werden Profitabilität und ihre Veränderung entlang der früheren Teile des Buches geprüft.
+- Die Rendite auf die Aktiva ist EBIT mal (1 minus Steuersatz), geteilt durch die Gesamtaktiva. Gleichwertig ist der Jahresüberschuss plus der Zinsaufwand mal (1 minus Steuersatz), geteilt durch die Gesamtaktiva. Die Aktiva stehen zum Buchwert. Die Trennung der Finanzierung vom Betrieb soll die echte Rendite der Aktiva sauberer messen.
+- Die Division durch die Gesamtaktiva unterzeichnet die Profitabilität von Firmen mit beträchtlichem Umlaufvermögen.
+- Die Vorsteuer-ROA ist EBIT geteilt durch die Gesamtaktiva. Sie ist nützlich, wenn ein Käufer mit anderem Steuersatz die Firma oder eine Sparte prüft.
+- Die Eigenkapitalrendite teilt den Gewinn der Eigenkapitalgeber durch den Buchwert des Eigenkapitals. Sie wird mit den Eigenkapitalkosten verglichen und liefert das Wachstum der Eigenkapitalgewinne.
+- Kapitalrendite und Return on Invested Capital werden gleichgesetzt: operativer Gewinn geteilt durch den Buchwert des investierten Kapitals nach Abzug der Kasse. Diese Rendite wird mit den Kapitalkosten verglichen.
+- Die Rendite auf die Aktiva ist ein gemischtes Maß. Sie teilt den Jahresüberschuss oder den operativen Gewinn durch die gesamten Aktiva und ist damit weder mit den Eigenkapitalkosten noch mit den Kapitalkosten direkt vergleichbar. Sie soll in der Bewertung nicht verwendet werden.
+- Alle diese Renditen werden bevorzugt als Gewinn eines Jahres geteilt durch den Buchwert am Ende des Vorjahres gerechnet. Ein Durchschnitt über das Jahr muss durchgehend verwendet werden.
 
 ## Funktionsweise
 

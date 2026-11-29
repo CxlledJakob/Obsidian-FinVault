@@ -18,6 +18,7 @@ aktualisiert: 2026-11-29
 
 ## Kurzdefinition
 
+- Der Januar-Effekt, auch Jahresendeffekt, ist der Befund, dass die Renditen im Januar deutlich höher sind als in jedem anderen Monat.
 
 ## Kernaussagen
 
@@ -41,6 +42,12 @@ aktualisiert: 2026-11-29
 - Die überlegenen Januarrenditen kleiner Firmen hatten in den Vereinigten Staaten sieben Jahrzehnte angehalten und sind in den letzten 15 Jahren verschwunden.
 - Ein Portfolio kleiner Firmen, das in jedem Januar zusätzlich 5 Prozent verdient, ist das Beispiel einer völlig offensichtlichen Regularität, die sieben Jahrzehnte bestehen kann.
 - Wenn letztlich effizient heißen soll, dass eine solche Januar-Prämie sieben Jahrzehnte überlebt, dann könnten die Märkte letztlich effizient sein; letztlich effizient heißt damit aber nicht effizient.
+- Studien der USA und anderer großer Finanzmärkte, darunter Roll (1983) sowie Haugen und Lakonishok (1988), finden durchgängig starke Renditeunterschiede zwischen den Monaten.
+- Der Effekt lässt sich auf die ersten zwei Januarwochen zurückführen.
+- Er ist bei kleinen Firmen viel stärker ausgeprägt als bei großen, und rund die Hälfte der Small-Firm-Prämie wird in den ersten zwei Januarwochen verdient, Keim (1983) und Reinganum (1983).
+- Abbildung 6.15 zeigt einen starken Januar-Effekt in jedem untersuchten großen Finanzmarkt, Haugen und Lakonishok (1988) sowie Gultekin und Gultekin (1983).
+- Der Januar-Effekt ist im Durchschnitt in Jahren nach schlechten Börsenjahren nicht größer als in anderen Jahren.
+- Länder wie Australien haben ein anderes Steuerjahr und trotzdem einen Januar-Effekt.
 
 ## Funktionsweise
 
@@ -67,9 +74,16 @@ aktualisiert: 2026-11-29
 - In R sind die Schätzer 0,002864 und 0,125251 mit Standardfehlern 0,003333 und 0,011546; der t-Wert des Januarterms ist 10,848, der Residualstandardfehler 0,06904 bei 466 Freiheitsgraden, R² gleich 0,2016 und das adjustierte R² gleich 0,1999.
 - Nach dieser Dummy-Regression verschwinden die seriellen Korrelationen bei den Lags 12, 24 und 36 weitgehend.
 - Die R-Schätzung mit Mittelwert gibt ar1 gleich 0,1769, den saisonalen AR-Koeffizienten 0,9882, den saisonalen MA-Koeffizienten minus 0,9144 und den Intercept 0,0118, mit Standardfehlern 0,0456, 0,0093, 0,0335 und 0,0129; die Residualvarianz wird auf 0,004717 geschätzt.
+- Abbildung 6.12 zeigt die durchschnittlichen Renditen nach Monat für US-Aktien, der Text nennt 1926 bis 1983 und die Bildunterschrift 1927 bis 2010.
+- Abbildung 6.13 zeigt die Januarrenditen nach Größe und Risikoklasse für 1935 bis 1986, Quelle Ritter und Chopra (1989).
 
 ## Unterschiedliche Quellenpositionen
 
+- Reinganum erklärt den Effekt mit steuerlichen Verlustverkäufen zum Jahresende bei Aktien, die Geld verloren haben: die Kurse werden im Dezember unter den wahren Wert gedrückt und dieselben Aktien im Januar zurückgekauft.
+- Als Beleg gilt, dass der Effekt bei Aktien stärker ist, die im Vorjahr schlechter gelaufen sind.
+- Wash-Sale-Regeln verbieten, dieselbe Aktie innerhalb von 30 Tagen zu verkaufen und zurückzukaufen, deshalb wird substituiert: ein Anleger verkauft Aktie A und kauft später B, ein anderer umgekehrt.
+- Eine zweite Erklärung bindet den Effekt an institutionellen Handel: das Verhältnis von Käufen zu Verkäufen der Institutionen fällt in den Tagen vor dem Jahreswechsel deutlich unter den Durchschnitt und steigt in den Folgemonaten darüber.
+- Das Ausbleiben institutioneller Käufe drückt die Kurse vor dem Jahreswechsel und treibt sie danach; Abbildung 6.14 illustriert das.
 
 ## Eigene Erkenntnisse
 

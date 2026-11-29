@@ -25,6 +25,7 @@ aktualisiert: 2026-11-29
 - Aus der Definition folgen ρ0 gleich 1, ρl gleich ρ minus l und minus 1 kleiner oder gleich ρl kleiner oder gleich 1.
 - Bei der Autokorrelation wird der jüngste Datenstrom eines Tickers mit demselben Datenstrom korreliert, der um einen Parameter namens Lag verzögert ist.
 - Autokorrelation ist im Glossar die Kreuzkorrelation der Renditen mit sich selbst, auch Autokovarianz genannt, also die Korrelation zwischen Werten eines Prozesses zu verschiedenen Zeiten.
+- Die serielle Korrelation misst die Korrelation der Preisänderungen aufeinanderfolgender Perioden, ob stündlich, täglich oder wöchentlich, und damit, wie stark die Preisänderung einer Periode von der vorangegangenen abhängt.
 
 ## Kernaussagen
 
@@ -210,6 +211,18 @@ aktualisiert: 2026-11-29
 - Positive Autokorrelationen der Renditen über relativ kurze Horizonte können die langsame Aufnahme von Nachrichten in die Aktienkurse abbilden.
 - Bernard und Thomas (1990) messen 1974 bis 1986 an 2.626 Firmen die Autokorrelation der Gewinnänderung gegenüber demselben Quartal des Vorjahres: etwa 0,34 bei einem Quartal Lag, 0,19 bei zwei, 0,06 bei drei und −0,24 bei vier Quartalen.
 - Lehmann (1990) belegt Autokorrelationen der Renditen auf sehr kurzen Horizonten wie einem Tag; Shleifer hält sie für ein Verhaltensmodell nicht für wesentlich, weil sie sich über die Mikrostruktur, insbesondere das Pendeln der notierten Kurse zwischen Geld und Brief, erklären lassen.
+- Eine serielle Korrelation von null heißt, dass aufeinanderfolgende Preisänderungen unkorreliert sind, und weist die Hypothese zurück, Anleger könnten künftige Preisänderungen aus vergangenen lernen.
+- Eine positive und statistisch signifikante serielle Korrelation gilt als Beleg für Preismomentum: die Rendite einer Periode ist eher positiv, wenn die Vorperiode positiv war, und negativ, wenn sie negativ war.
+- Eine negative und statistisch signifikante serielle Korrelation kann Preisumkehrungen belegen: auf negative Renditen folgen eher positive und umgekehrt.
+- Positive serielle Korrelation wird durch Kauf nach positiven und Verkauf nach negativen Perioden genutzt, negative durch Kauf nach negativen und Verkauf nach positiven Perioden.
+- Weil diese Strategien Transaktionskosten erzeugen, müssen die Korrelationen groß genug sein, um die Kosten zu decken; serielle Korrelation kann bestehen, ohne dass die meisten Anleger Überschussrenditen erzielen.
+- Alexander (1964), Cootner (1962) und Fama (1965) finden bei großen US-Aktien kleine serielle Korrelationen; Fama sieht bei 8 der 30 Dow-Aktien negative Werte, die meisten Korrelationen liegen unter 0,05.
+- Jennergren und Korsvold (1974) berichten niedrige serielle Korrelationen für den schwedischen Aktienmarkt, Cootner (1961) ebenso für Rohstoffmärkte; selbst bei statistischer Signifikanz reicht die Korrelation voraussichtlich nicht für Überschussrenditen.
+- Über Wochen und Monate gibt es eine Tendenz zu positiver serieller Korrelation, über Jahre eine deutlich negative, die Märkte kehren sich also über lange Perioden um.
+- Fama und French (1988) finden für NYSE-Aktien 1941 bis 1985, dass die serielle Korrelation der Fünfjahresrenditen negativer ist als die der Einjahresrenditen und bei kleineren Aktien viel negativer als bei großen.
+- Die Standardfehler historischer Aktienrisikoprämien sind wahrscheinlich unterschätzt, weil sie unkorrelierte Jahresrenditen unterstellen. Es gibt erhebliche empirische Belege, dass Renditen über die Zeit korreliert sind; der Standardfehler wäre dann deutlich größer.
+- Fama und French (1988) finden niedrige Einjahreskorrelationen der Aktienrenditen, aber stark negative Fünfjahreskorrelationen in allen Größenklassen.
+- In vielen Immobilienrendite-Reihen, besonders in jenen auf Gutachtenbasis, besteht eine hohe positive serielle Korrelation, die Damodaran auf die Glättung der verwendeten Gutachten zurückführt.
 
 ## Funktionsweise
 
@@ -246,6 +259,10 @@ aktualisiert: 2026-11-29
 - Für jede Periode von 10 bis 48 werden die Korrelationen der Lags 3 bis 48 mit Kosinus und Sinus der Periode multipliziert und summiert; die Summe der Quadrate beider Teile ergibt SqSum.
 - Das Spektrum wird geglättet als R = 0,2 · SqSum² + 0,8 · vorheriger R-Wert und auf die abklingende Maximalleistung normiert (Abklingfaktor 0,991 im RSI- und CCI-Code, 0,995 im Stochastic- und Bandpass-Code).
 - Der daraus per Schwerpunkt bestimmte dominante Zyklus wird im Code auf 10 bis 48 Balken begrenzt.
+- Handeln nicht alle Indexaktien in einer Periode, kann der Nachholhandel in der nächsten Periode positive serielle Korrelation in täglichen oder stündlichen Renditen illiquider Indizes erzeugen.
+- Der Bid-Ask-Spread verzerrt in die andere Richtung: Transaktionspreise enden mit gleicher Chance am Bid oder am Ask, der Bounce von Bid zu Ask zu Bid erzeugt negative serielle Korrelationen.
+- Roll (1984) verknüpft den Bid-Ask-Spread mit der seriellen Kovarianz der Renditen, also der Kovarianz der Renditeänderungen aufeinanderfolgender Perioden.
+- Bei sehr kurzen Renditeintervallen kann diese Bid-Ask-Verzerrung dominieren und den irrigen Eindruck erzeugen, aufeinanderfolgende Preisänderungen seien negativ korreliert.
 
 ## Voraussetzungen
 
@@ -269,6 +286,10 @@ aktualisiert: 2026-11-29
 - Die angezeigten Umkehren reagieren sehr empfindlich auf die Glättung der Preisdaten; über die Eingabe LPLength lässt sich die Zahl der angezeigten Umkehren verringern oder erhöhen, eine höhere LPLength verringert sie.
 - Auch AvgLength beeinflusst die Zahl der angezeigten Umkehren; bei einer Erhöhung ist Vorsicht geboten, weil der Lag des Indikators direkt proportional zu AvgLength steigt; bei AvgLength 3 beträgt die typische Verzögerung etwa drei Bars.
 - HPLength ist für volle Flexibilität als Eingabe verfügbar, eine Änderung wirkt sich aber nur relativ gering auf die angezeigten Umkehren aus.
+- Ein Runs-Test zählt Folgen von Anstiegen oder Rückgängen; mehr Runs als unter Zufälligkeit erwartet belegen negative Korrelation, weniger Runs positive Korrelation.
+- Niederhoffer und Osborne (1966) zählen bei den Dow-30-Aktien tatsächlich gegen erwartet: täglich 735,1 gegen 759,8, über vier Tage 175,7 gegen 175,8, über neun Tage 74,6 gegen 75,3 und über 16 Tage 41,6 gegen 41,7.
+- Daraus folgt Evidenz für positive Korrelation bei Tagesrenditen und keine Evidenz für Abweichungen von der Normalität bei den längeren Renditeintervallen.
+- Lange Ketten positiver und negativer Änderungen allein widerlegen den Zufall nicht, weil sie mit einem Random Walk vereinbar sind; erst ihre Wiederkehr spricht gegen Zufälligkeit.
 
 ## Risiken und Grenzen
 

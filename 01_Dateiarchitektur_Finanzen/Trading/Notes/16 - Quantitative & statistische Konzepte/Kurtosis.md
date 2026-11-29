@@ -86,6 +86,11 @@ aktualisiert: 2026-11-29
 - 1998, bei einer Durchschnittsrendite von 24,2 Prozent, rentierten die untersten 2,5 Prozent alle schlechter als minus 55 Prozent.
 - Auch das S&P-500-Portfolio 1926 bis 1998 zeigt häufigere extreme Renditen als die Normalverteilung mit Mittel 12,5 und Standardabweichung 20 Prozent.
 - Das CAPM, das auf der Normalverteilung aufsetzt, untergewichtet diese Extremwahrscheinlichkeit. Die Standardabweichung erfasst das Risiko damit nicht vollständig.
+- Die Kurtosis misst die Form der Ränder der Renditeverteilung. Dickere Ränder bedeuten höhere Kurtosis und in der Anlage die Neigung des Preises, vom aktuellen Niveau nach oben oder unten zu springen.
+- Eine Normalverteilung hat in dieser Darstellung keine Schiefe und eine Kurtosis von null. Dann genügen erwartete Rendite und Varianz oder Standardabweichung.
+- Anleger bevorzugen Verteilungen mit geringerer Sprungwahrscheinlichkeit, also niedrigerer Kurtosis, und wägen höhere erwartete Rendite und positivere Schiefe gegen höhere Varianz und höhere Kurtosis ab.
+- Aktienrenditen haben dicke Ränder und neigen zu sehr großen positiven Werten, weil die Rendite nicht unter minus 100 Prozent fallen kann. Die Verteilung hat deshalb höhere Kurtosis und positive Schiefe.
+- Kritiker des Mean-Variance-Ansatzes wollen nicht die gesamte Kurtosis der Anlage, sondern nur den marktbezogenen, nicht diversifizierbaren Teil, die Co-Kurtosis.
 
 ## Funktionsweise
 

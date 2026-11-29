@@ -109,6 +109,25 @@ aktualisiert: 2026-11-29
 - GAAP erfasst den Aufwand aus der Aktienvergütung nicht umfassend; das ist ein Mangel der Regelqualität, und Bewertungen auf GAAP-Abschlüssen verfehlen den wertrelevanten Tatbestand.
 - Die Neubepreisung von Management-Aktienoptionen gehört zu den Lagen, in denen Bilanzmanipulation wahrscheinlicher wird.
 - An Ergebnis gebundene Boni machen die Verschiebung von Ergebnis wahrscheinlicher; Einkommen für die Zukunft zu sparen, passt dazu, wenn die Prämie an künftigen Ergebnissen hängt.
+- Nach den neuen Regeln werden Mitarbeiteroptionen bei der Zuteilung bewertet und als Aufwand erfasst, mit der Möglichkeit, den Aufwand über die Zeit zu verteilen. Nach den alten Regeln wurden die Zuteilungen nicht bei der Gewährung, sondern erst bei der Ausübung als Aufwand behandelt.
+- Mitarbeiteroptionen sind Teil der Vergütung und damit Betriebsaufwand. Deshalb ist die Aufwandserfassung bei der Zuteilung die sachgerechtere Lösung.
+- Viele Firmen legen in den Quartalsberichten keine Einzelheiten zu ausstehenden Optionen für Manager und Mitarbeiter offen, wohl aber im Jahresbericht. Für die Bewertung werden die ausstehenden Optionen des letzten Jahresberichts verwendet, oder es wird unterstellt, sie hätten sich wie andere Größen verändert, etwa verdoppelt, wenn sich der Umsatz verdoppelt hat.
+- Versuche des Financial Accounting Standards Board, die an Manager gewährten Optionen zum beizulegenden Zeitwert zu bewerten und gegen den Gewinn zu verrechnen, und Versuche, die Bilanzierung von Fusionen zu ändern, wurden von Technologiefirmen beharrlich bekämpft, auch wenn die Änderungen sinnvoll waren.
+- Manager werden eher entlassen, wenn die Gewinne gegenüber früheren Perioden deutlich fallen. Wo die Vergütung noch an Gewinnziele gekoppelt ist, führen erfüllte Ziele zu hohen Boni. Beides ist ein Anreiz, die Gewinne zu steuern.
+- Bereits gewährte Mitarbeiteroptionen und erwartete künftige Zuteilungen senken beide den Wert je Aktie: Die bestehenden Optionen binden einen Teil des vorhandenen Eigenkapitals für die spätere Ausübung, die erwarteten Zuteilungen verringern den Anteil der künftigen Cashflows, der den heutigen Aktionären zusteht.
+- An der Optionsbörse gelistete Optionen verändern den Wert je Aktie nicht. Optionen, die die Firma selbst ausgibt, tun es, weil sie ausgeübt werden können.
+- Bei der Ausübung hat die Firma zwei Wege, beide zu Lasten der Altaktionäre: neue Aktien ausgeben, wodurch die Stückzahl steigt und der Wert je Aktie sinkt, oder mit operativen Cashflows Aktien am Markt zurückkaufen und damit die Option bedienen, wodurch die künftigen Cashflows der heutigen Eigenkapitalgeber sinken.
+- Echte Verwässerung liegt vor, weil die zusätzlichen Aktien nur an die Optionsinhaber und unter dem aktuellen Kurs ausgegeben werden. Eine Bezugsrechtsemission, bei der jeder Aktionär weitere Aktien zu einem niedrigeren Preis kaufen darf, ist wertneutral: Der Kurs sinkt, aber jeder hält mehr Aktien.
+- Der voll verwässerte Ansatz teilt den Eigenkapitalwert durch die Aktienzahl, die ausstünde, wenn alle Optionen heute ausgeübt würden. Er liegt zu niedrig, weil er alle Optionen zählt und nicht nur die im Geld und unverfallbaren, die erwarteten Ausübungserlöse als Zufluss auslässt und die Zeitprämie der Optionen nicht einbaut.
+- Der Treasury-Stock-Ansatz addiert die erwarteten Ausübungserlöse, Ausübungspreis mal Optionszahl, zum Eigenkapitalwert und passt die Aktienzahl an. Er ignoriert die Zeitprämie und hat keinen wirksamen Umgang mit der Unverfallbarkeit, unterschätzt damit den Optionswert und überschätzt den Wert je Aktie.
+- Der empfohlene Weg bewertet die ausstehenden Optionen mit einem Optionspreismodell aus heutigem Wert je Aktie und Zeitprämie, zieht diesen Wert vom Eigenkapitalwert ab und teilt durch die primäre Aktienzahl: (Eigenkapitalwert minus Wert der ausstehenden Optionen) geteilt durch die primäre Zahl ausstehender Aktien.
+- Vier Messprobleme bleiben: nicht jede ausstehende Option ist unverfallbar, und ein Teil der noch nicht unverfallbaren verfällt vielleicht nie; der Aktienkurs ist zugleich Input und Output; bei der Ausübung entsteht ein Steuervorteil; bei nicht börsennotierten Firmen fehlen Kurs und Varianz.
+- Noch nicht unverfallbare Optionen sind weniger wert als unverfallbare. Die Wahrscheinlichkeit der Unverfallbarkeit hängt davon ab, wie tief die Option im Geld ist und wie viel Zeit bis zur Unverfallbarkeit bleibt. Carpenter (1998) erweiterte das Standardmodell um vorzeitige Ausübung und Verfall.
+- Die Zirkularität wird gebrochen, indem der Wert je Aktie zuerst mit dem Treasury-Stock-Ansatz geschätzt und dieser Kurs ins Optionspreismodell eingesetzt wird; der daraus folgende Optionswert ergibt einen neuen Wert je Aktie, und das wird wiederholt, bis die Werte zusammenlaufen.
+- Bei der Ausübung darf die Firma die Differenz zwischen Aktienkurs und Ausübungspreis als Personalaufwand steuerlich abziehen. Eine einfache Schätzung multipliziert die Differenz aus heutigem Kurs und Ausübungspreis mit dem Steuersatz, aber nur wenn die Option im Geld ist; die erwartete Kurssteigerung fehlt.
+- Alternativ ist der Nachsteuerwert der Optionen der Wert aus dem Optionspreismodell mal (1 minus Steuersatz). Das erfasst den Steuervorteil auch bei Optionen aus dem Geld.
+- Künftige Zuteilungen lassen sich als Prozentsatz von Umsatz oder operativem Gewinn ansetzen, aus der eigenen Historie und aus reiferen Firmen der Branche, ohne Zahl und Konditionen jeder künftigen Tranche zu schätzen. Mit wachsender Firmengröße sollte dieser Prozentsatz des Umsatzes sinken.
+- Seit 2007 verlangen die US- und die internationalen Rechnungslegungsstandards, Optionen bei der Zuteilung aufwandswirksam zu erfassen und nicht erst bei der Ausübung. Wer die aktuellen operativen Margen fortschreibt, unterstellt, dass die Firma Optionen im selben Verhältnis zum Umsatz weiter vergibt; wer auf die Branchenmarge zuläuft, unterstellt die Annäherung an den Branchendurchschnitt.
 
 ## Funktionsweise
 
@@ -122,12 +141,17 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Optionen sind vor der Unverfallbarkeit in der Regel nicht ausübbar; der Mitarbeiter muss die im Vertrag genannte Frist im Unternehmen bleiben. Im Zuteilungsjahr entstehen der Firma keine Steuerfolgen; bei der Ausübung darf sie die Differenz aus Aktienkurs und Ausübungspreis als Personalaufwand abziehen.
+- Warrants zur Kapitalaufnahme und Wandlungsrechte in Wandelanleihen und Vorzugsaktien verwässern die Stammaktie ebenfalls, der Eigenkapitalwert ist auch um ihren Wert zu kürzen. Sie sind meist leichter zu bewerten als Managementoptionen, weil sie gehandelt werden und ihre Marktwerte als Schätzwerte dienen können.
+- Vor dem Kurs-Buchwert-Verhältnis ist der geschätzte Marktwert der Managementoptionen und der Wandlungsoptionen in Anleihen und Vorzugsaktien zum Marktwert des Eigenkapitals zu addieren.
+- Bei einer kleinen Vergleichsgruppe und einem großen, zwischen den Firmen stark schwankenden Optionsanteil am Eigenkapitalwert soll diese Anpassung erfolgen. Bei großen Stichproben und unbedeutenden Optionen bleibt der übliche Marktwert des Eigenkapitals.
 
 ## Risiken und Grenzen
 
 - GAAP schreibt die abgegrenzte Vergütung aus der Optionszuteilung dem Eigenkapital gut, als steige das Eigenkapital, weil Mitarbeiter vergütet werden. Es handelt sich um eine Verbindlichkeit, bei Ausübung Wert abzugeben.
 - Werden zugeteilte Optionen nicht ausgeübt, überzeichnet GAAP den Lohnaufwand. Werden sie ausgeübt, unterzeichnet GAAP den Lohnaufwand typischerweise.
 - Ausstehende Pflichten, Aktien unter Marktpreis auszugeben, stehen nicht in der Bilanz. Dazu gehört der Option Overhang aus offenen Aktienoptionen.
+- Ohne diese Anpassung werden Firmen mit mehr ausstehenden Optionen beim Vergleich der Kurs-Buchwert-Verhältnisse leicht als unterbewertet eingeordnet, weil der Marktwert der gehandelten Stammaktien durch den Optionsüberhang niedriger ist.
 
 ## Beispiele
 
@@ -144,6 +168,10 @@ aktualisiert: 2026-11-29
 - In der Managementumfrage von Brav, Graham, Harvey und Michaely, Journal of Financial Economics 2005, sagten 68 Prozent, die Umkehrung der Verwässerung durch Mitarbeiteroptionen sei ein wichtiger Grund für Aktienrückkäufe. Rückkäufe machen diese Verwässerung nicht rückgängig.
 - In derselben Umfrage nannten 76 Prozent die Steigerung des Gewinns je Aktie als wichtigen Faktor der Rückkaufentscheidung. Wachstum des Gewinns je Aktie aus Rückkäufen schafft keinen Wert. Hängen Boni am Gewinn je Aktie, liegt der Anreiz zum Rückkauf nahe.
 - Im Fall der Abschreibungspolitik gewähren die Gründer dem neu eingestellten Finanzvorstand Aktienoptionen und verlangen Pro-forma-Rechnungen, die vor dem geplanten Börsengang Anfang 2014 profitabel aussehen; die Optionen werden erst 2018 unverfallbar, sodass der Anreiz auf die für 2018 erwarteten Gewinne zielt.
+- Der Discounted-Cashflow-Eigenkapitalwert von Cisco betrug 113.331 Millionen Dollar. Voll verwässert ergab das 113.331 geteilt durch (5.528 plus 732) gleich 18,10 Dollar je Aktie, eine sehr vorsichtige Schätzung, weil die Ausübungserlöse fehlen und viele Optionen aus dem Geld waren.
+- Im Treasury-Stock-Ansatz wurden nur die 208 Millionen Optionen im Geld angesetzt, mit einem mittleren Ausübungspreis von 15,07 Dollar und Erlösen von 3.135 Millionen Dollar: (113.331 plus 3.135) geteilt durch (5.528 plus 208) gleich 20,30 Dollar je Aktie. Auch aus dem Geld liegende Optionen in diesen Ansatz zu nehmen, würde den Wert je Aktie weiter nach oben schieben.
+- Mit Black-Scholes, verwässerungsbereinigt, Kurs 16,26 Dollar, mittlerem Ausübungspreis 21,39 Dollar, Laufzeit 3,94 Jahre, Standardabweichung 40 Prozent und Dividendenrendite 1,48 Prozent, ergaben sich 2,96 Dollar je Option und 2.165 Millionen Dollar für alle 732 Millionen Optionen. Der Wert je Stammaktie war dann (113.331 minus 2.165) geteilt durch 5.528 gleich 20,10 Dollar, über dem voll verwässerten und unter dem Treasury-Stock-Wert, und deutlich über dem Marktpreis von 16,26 Dollar.
+- Wird statt des Marktpreises der geschätzte Wert je Aktie iteriert, steigt der Nachsteuerwert der Cisco-Optionen auf 2.637 Millionen Dollar und der Wert je Aktie sinkt auf 20,00 Dollar. In der Cisco-Bewertung blieben die aktuellen Margen unverändert und damit die Optionszuteilungen auf ihrem damaligen Anteil am Umsatz.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -140,6 +140,8 @@ aktualisiert: 2026-11-29
 - Historische Positionierung zeigt, ob Spekulanten zu long oder zu short sind; man kann erkennen, ob Futures vor allem gekauft oder verkauft werden, und die Gründe dahinter zuordnen, etwa Wetter, das eine Ernte schädigt.
 - Commitment of Traders erlaubt zusätzliche Analysen wie Spread-Daten, Regression und Saisonalität.
 - Beim Goldpreisrückgang 2013 fiel die Netto-Long-Positionierung nichtkommerzieller und nichtmeldepflichtiger Spekulanten drastisch auf Zehnjahrestiefs der Long-Positionen.
+- In der Bid-Ask-Spread-Regression für Nasdaq-Aktien zum Ende 2000 ist das monatliche Handelsvolumen in Dollar, geteilt durch den Firmenwert, eine unabhängige Variable mit dem Koeffizienten minus 0,11. Für eine Privatfirma wird dieses Volumen auf null gesetzt.
+- Die Gleichung lautet Spread gleich 0,145 minus 0,0022 mal ln des Jahresumsatzes minus 0,015 mal der Dummy für positiven Gewinn minus 0,016 mal Kasse zu Firmenwert minus 0,11 mal monatliches Handelsvolumen zu Firmenwert.
 
 ## Funktionsweise
 
@@ -272,6 +274,7 @@ aktualisiert: 2026-11-29
 - Das Volumen relativ zur Marktkapitalisierung blieb auf erstaunlich hohem Niveau, vergleichbar den späten 1920ern.
 - Im Labormarkt handelten die Diplom-Ökonomen zum richtigen Preis, aber die Umsätze lagen viel höher, als die Theorie erwarten ließe.
 - Bei den Undergraduates und bei den Geschäftsführern entstanden Blasen in demselben einfachen Markt. Die Executives trieben den Preis im Hoch auf 570 Prozent des Fundamentalwerts, die Undergraduates auf eine Lücke von 270 Prozent.
+- Bei Chez Pierre ergibt Volumen null, zusammen mit Umsatz 1,2 Millionen, positivem Gewinn und der eingesetzten Kassenquote, einen Spread von 12,94 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

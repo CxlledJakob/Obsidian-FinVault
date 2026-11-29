@@ -127,6 +127,33 @@ aktualisiert: 2026-11-29
 - Firma A hat gegenüber Firma B eine eingebaute Wachstumsoption, weil das Fixkostenwerk genutzt werden kann, wenn der Umsatz über den erwarteten Betrag steigt.
 - Diese Optionen werden erfasst, indem Umsatz-, Margen- und Asset-Turnover-Szenarien bei Ausübung angelegt und mit Wahrscheinlichkeiten versehen werden.
 - Wer nie riskantes Wachstum über der BIP-Rate von 4 Prozent kauft, erwartet bei Nike zum Kurs von 74 Dollar 8,58 Prozent Rendite.
+- Trailing-12-Monats-Umsatz und -gewinn entstehen durch Aggregation der letzten vier Quartale und können stark vom letzten Jahresbericht abweichen. Nicht alle Posten des Jahresberichts werden in den Quartalsberichten aktualisiert. Fehlende Posten bleiben beim letzten Jahresbericht, was die Eingaben inkonsistent macht, oder werden zum Quartalsende geschätzt, was Schätzfehler erzeugt.
+- Bei jungen Firmen, die oft exponentiell wachsen, führen Zahlen aus dem letzten Geschäftsjahr zu irreführenden Wertschätzungen. Auch die Zahl der ausstehenden Aktien kann von Periode zu Periode stark wechseln. Aktuelle Zahlen liefern die realistischere Bewertung.
+- In manchen Finanzmärkten legen Firmen nur einmal im Jahr Zahlen vor. Für die Aktualisierung bleiben dann inoffizielle Quellen.
+- Übertrifft das Gewinnwachstum das Umsatzwachstum Jahr für Jahr deutlich, ist die Quelle der scheinbaren Effizienz zu prüfen.
+- Firmen haben Spielraum beim Zeitpunkt der Umsatzrealisierung. Sie können in den letzten Tagen eines schwachen Quartals an Händler liefern und den Umsatz buchen, oder zwei Firmen können Umsatz miteinander tauschen, um beide Ausweise zu heben.
+- Änderungen des nicht zahlungswirksamen Working Capital sind von Jahr zu Jahr instabil. Sie werden an die erwartete Änderung des Umsatzes oder der Herstellungskosten gekoppelt, nicht an die Änderung eines einzelnen Basisjahres.
+- Fünf Wege, die künftige Working-Capital-Investition an den Umsatz zu binden. Erstens die Vorjahresänderung mit der Gewinnwachstumsrate fortschreiben, am wenigsten geeignet, weil die Änderung volatil und vielleicht ein Ausreißer ist. Zweitens die Quote des letzten Jahres auf die künftige Umsatzänderung. Drittens die marginale Quote, Änderung des Working Capital geteilt durch Änderung des Umsatzes, passend wenn das Wachstum in anderen Bereichen liegt als die Vergangenheit. Viertens die historische Quote, die Jahressprünge glättet und bei einem Trend nicht passt. Fünftens der Branchenschnitt, wenn die eigene Historie volatil ist, und für sehr kleine Firmen mit Skaleneffekten.
+- Ob Forderungen, Vorräte und Verbindlichkeiten getrennt geschätzt werden, hängt davon ab, ob sie sich mit dem Umsatz sehr verschieden entwickeln. Je weiter die Prognose in die Zukunft reicht, desto kleiner wird der Nutzen der Aufspaltung. Für die meisten Firmen ist eine zusammengesetzte Quote leichter und oft genauer.
+- Umsatzwachstum ist hartnäckiger und besser prognostizierbar als Gewinnwachstum, weil Bilanzierungsentscheidungen den Umsatz viel weniger treffen als den Gewinn.
+- Über Fünfjahresfenster ist das Umsatzwachstum bei US-Firmen zeitlich durchgängig stärker korreliert als das Gewinnwachstum. Historisches Umsatzwachstum ist für die Prognose deutlich nützlicher.
+- Der Abstand von arithmetischem und geometrischem Wachstum ist bei Umsätzen kleiner als bei Gewinnen.
+- Der kritischste Bewertungseingang, besonders bei wachstumsstarken Firmen, ist die Wachstumsrate für künftige Umsätze und Gewinne.
+- Bei jungen und wachstumsstarken Firmen misst das Umsatzwachstum Tempo und Schwung besser als das Gewinnwachstum. Es schwankt weniger und wird von Bilanzierungsentscheidungen weniger verschoben. Historische Raten tragen nur das nahe Jahr oder die nächsten zwei Jahre.
+- Für Enterprise Value zu Umsatz wird das erwartete Umsatzwachstum verwendet und nicht das Wachstum des Gewinns je Aktie.
+- Bei Internetfirmen ist das Umsatzwachstum eine zentrale Wertgröße. Schneller wachsende Umsätze erreichen die Profitabilität früher, wenn alles andere gleich bleibt. Firmen mit sehr wenig Umsatz sollen ein höheres Umsatzmultiple haben als Firmen mit bereits hohem Umsatz.
+- Künftige Umsätze bilden das Potenzial besser ab als der heutige Umsatz, wenn die Firma heute wenig umsetzt und schnell wachsen soll.
+- Start-up: Umsätze fehlen oder sind niedrig, der operative Gewinn ist negativ, der Wert liegt ganz im künftigen Wachstum. Expansion: Die Umsätze steigen schnell, der Gewinn kann negativ bleiben, und die laufenden Margen darf man nicht fortschreiben. Hohes Wachstum: Die Umsätze wachsen schnell, die Gewinne hinken hinterher. Reifes Wachstum: Das Umsatzwachstum flacht ab, Gewinne und Cashflows steigen noch als Folge früherer Investitionen. Niedergang: Umsatz und Gewinn beginnen zu sinken.
+- Bei Infrastruktur, Patentfirmen und Start-ups sind frühe Verluste normal und werden nicht auf einen Normalgewinn gesetzt. Die Umsätze und Cashflows werden über den Lebenszyklus geschätzt.
+- Junge Firmen haben meist kleine Umsätze, von denen hohes künftiges Wachstum erwartet wird. Drei Quellen der Schätzung sind das eigene vergangene Umsatzwachstum, das Wachstum des bedienten Markts und die Eintrittsbarrieren samt Wettbewerbsvorteil der Firma.
+- Sehr hohe eigene Wachstumsraten werden mit der Größe schwerer zu halten. Eine Firma, die vor zwei Jahren 300 Prozent und zuletzt 200 Prozent gewachsen ist, wächst in diesem Jahr wahrscheinlich langsamer. In schnell wachsenden Märkten lassen sich hohe Raten leichter halten als in stabilen.
+- Ein haltbarer Vorteil, aus Patent, überlegenem Produkt, Marke oder dem Vorteil des ersten Anbieters, macht hohes Wachstum über längere Zeit wahrscheinlicher. Ohne ihn flacht es viel schneller ab.
+- Hohes Umsatzwachstum ohne den Übergang zu einer positiven operativen Marge vergrößert nur die Verluste.
+- Die Reinvestition wird an die Umsatzänderung gekoppelt: erwartete Reinvestition gleich erwartete Umsatzänderung geteilt durch das Umsatz-Kapital-Verhältnis.
+- Bei verlustbringenden jungen Firmen bestimmen Umsatzwachstum, Ziel-Operativmarge und Sales-to-Capital-Verhältnis die künftigen Cashflows. Höheres Umsatzwachstum und höhere Zielmargen heben den operativen Gewinn, ein höheres Sales-to-Capital-Verhältnis senkt den Reinvestitionsbedarf. Sonst gleich sind die künftigen Cashflows höher, wenn eine der drei Größen steigt.
+- Firmen müssen Umsatzwachstum und Margen gegeneinander tauschen. Preiserhöhungen verbessern die Marge und senken das Umsatzwachstum. Als Volumenführer braucht die Firma einen Kostenvorteil, damit Preiskriege nicht alle schlechter stellen. Als Preisführer hängt der Rückgang des Umsatzwachstums an der Preiselastizität und an der Wettbewerbsintensität des Marktes.
+- Jede Firma wird zur Stable-Growth-Firma mit einer Wachstumsrate gleich oder unter der ihrer Volkswirtschaft. Wachstum schafft nur bei Überrenditen Wert. Die Länge der Hochwachstumsperiode mit Überrenditen erhöht den Wert, sonst gleich.
+- Weniger Umsatzwachstum kann mehr Wert sein. 2011 lagen etwa 35 Prozent der globalen Firmen mit der zusammengesetzten Kapitalrendite unter den Kapitalkosten. Hört eine Firma mit 10 Millionen Dollar Nachsteuer-Betriebsgewinn, 10 Prozent Kapitalkosten und 50 Prozent Reinvestition zu 6 Prozent Rendite auf zu reinvestieren, steigt der Wert von 73,57 auf 100 Millionen Dollar, während die Wachstumsrate von 3 Prozent auf null fällt.
 
 ## Funktionsweise
 
@@ -137,6 +164,7 @@ aktualisiert: 2026-11-29
 - Wissensgeschäfte können außergewöhnlich und oft unerwartet wachsen, wenn ein Produkt zum De-facto-Standard wird oder ein Netz die kritische Masse erreicht; Annahme und Umsatz der Standardsetzer folgen einer S-Kurve, langsam, dann beschleunigt, dann abflachend.
 - Umsatzwachstum ist eine Funktion von Menge sowie von Preis und Mix; Preise oder Mix können Umsatz und operative Marge heben, aber nur wenige Firmen haben allein dadurch langfristig Wert geschaffen, kurzfristig können sie Erwartungen revidieren.
 - Die operativen Werttreiber der Expectations Infrastructure sind die Umsatzwachstumsrate, die operative Gewinnmarge und die inkrementelle Investitionsquote; davor liegen Menge, Preis und Mix, operativer Hebel, Skaleneffekte, Kosteneffizienz und Investitionseffizienz.
+- Man kann vom vorgestellten Umsatz eines erfolgreichen Ausgangs rückwärts auf die jährlichen Raten rechnen. Das frühe Wachstum knüpft an die jüngste Vergangenheit an, und die Rate sinkt, wenn die Umsätze größer werden. Die Bewertung reagiert stark auf Anfangs- und Endumsatz und schwächer auf die einzelnen jährlichen Raten.
 
 ## Voraussetzungen
 
@@ -156,10 +184,24 @@ aktualisiert: 2026-11-29
 - Ungewöhnlich hohe Umsatzwachstumsraten halten typischerweise nicht an. Sie sind ein Warnzeichen, dass der aktuelle operative Gewinn die Zukunft nicht anzeigt.
 - Langsameres Umsatzwachstum ist ein Warnzeichen der Verschlechterung, ebenso ein Rückgang des Auftragsbestands und steigende Verkaufsrückgaben.
 - Steigende Verkaufsrückgaben können wachsende Unzufriedenheit der Kunden mit dem Produkt anzeigen.
+- Bei Verlustfirmen ist der erste Schritt der Cashflow-Prognose der künftige Umsatz, meist über eine Wachstumsrate je Periode.
+- Die Umsatzrate sinkt, wenn der Umsatz größer wird. Eine Verzehnfachung ist bei 2 Millionen Dollar Umsatz möglich und bei 2 Milliarden unwahrscheinlich.
+- Zusammengesetzte Raten wirken niedrig und täuschen. 20 Prozent über zehn Jahre heben den Umsatz auf etwa das Sechsfache, 40 Prozent über zehn Jahre auf fast das Dreißigfache.
+- Die Dollarumsätze müssen zum Gesamtmarkt passen. Ein Anteil von 90 oder 100 Prozent oder mehr in einem wettbewerblichen Markt in zehn Jahren ist ein Grund, die Rate neu zu prüfen.
+- Umsatzwachstum und operative Marge müssen zusammenpassen. Aggressivere Preise können den Umsatz schneller wachsen lassen, dann aber bei niedrigeren Margen.
+- Zur Rate gehören subjektive Urteile über den Wettbewerb, die Fähigkeit der Firma, das Umsatzwachstum zu verkraften, und ihre Marketingfähigkeiten.
+- Die Zusatzinvestition ist das Umsatzwachstum in Dollar geteilt durch die Umsatz-Kapital-Relation. Diese Relation wird aus den eigenen Umsatzänderungen je Reinvestition und aus dem durchschnittlichen Verhältnis von Umsatz zu Buchkapital der Branche geschätzt.
+- Die Wahl des Wachstumsmusters hängt vom jüngeren Wachstum der Umsätze und der Gewinne ab.
+- Stabile Firmen weisen Umsätze und Gewinne aus, die höchstens mit der nominalen Wachstumsrate ihrer Wirtschaft wachsen. Diese Rate kann negativ sein. Moderate Firmen liegen als Faustregel innerhalb von 8 bis 10 Prozentpunkten dieser Rate. Wachstumsfirmen liegen deutlich darüber.
+- Junge Start-ups werden mit einer Kombination aus hohem Umsatzwachstum und sich verbessernden operativen Margen bewertet.
+- Die Wahl des Wachstumsmusters hängt von der Höhe des jüngeren Wachstums der Umsätze und der Gewinne ab. Firmen, deren Umsätze und Gewinne auf der stabilen Rate wachsen, werden gut mit konstantem Wachstum bewertet. Liegt das Wachstum moderat darüber, genügt das zweistufige Modell. Liegt es deutlich höher, kann der längere Übergang ein drei- oder n-stufiges Modell verlangen.
+- Junge Start-ups werden bewertet, indem hohes Umsatzwachstum mit sich verbessernden operativen Margen über die Zeit verbunden wird.
+- Bei hohem Wachstum und negativen Gewinnen unterstellen die üblichen Umsatzmultiples, Kurs-Umsatz-Verhältnis und Value-to-Sales, dass die künftigen Margen positiv werden.
 
 ## Risiken und Grenzen
 
 - Das Verhältnis von Forschung zu Umsatz über die nächsten Jahre ist im Pharmafall ein Indikator für die Qualität der prognostizierten Ergebnisse, weil die sofortige Aufwandserfassung die frühen Gewinne drückt, solange die Umsätze den Aufwand noch nicht tragen.
+- Umsatzwachstum und operative Marge lassen sich im Best Case nicht unabhängig auf das Maximum setzen. Hohes Umsatzwachstum kann niedrigere Preise und niedrigere Margen verlangen. Zu wählen ist die zulässige Kombination, die den höchsten Wert ergibt.
 
 ## Beispiele
 
@@ -222,6 +264,29 @@ aktualisiert: 2026-11-29
 - Bei Maytag lauteten die Umsätze in Tausend Dollar 3.891.500, 4.185.051, 4.666.031, 4.791.866 und 4.721.538 von 2000 bis 2004. Der stockende Umsatz wirkte negativ auf das Ergebnis.
 - Bei Fruit of the Loom fielen die Umsätze von 2.447 Millionen Dollar 1996 auf 2.045 Millionen 1999, nach 2.403 Millionen 1995.
 - Toys “R” Us hatte 1999 fast 12 Milliarden Dollar Umsatz, bei einem Marktanteil, der von 20,2 Prozent 1993 auf 16,8 Prozent 1999 gesunken war.
+- Apple im April 2011: letzter 10-K zum September 2010, zwei 10-Qs bis Dezember 2010 und März 2011. Trailing-12-Monats-Werte gleich Jahreswert September 2010 minus sechs Monate bis März 2010 plus sechs Monate bis März 2011. Umsatz 87.451 Millionen Dollar gegen 65.225 Millionen im 10-K, vom Text als 40 Prozent höher bezeichnet. Operativer Gewinn 19.868 gegen 18.385 Millionen, Forschungsaufwand 2.114 gegen 1.782 Millionen, Jahresüberschuss 18.752 gegen 14.013 Millionen Dollar.
+- MicroStrategy wies in den letzten beiden Quartalen 1999 Umsatzwachstum von 20 Prozent beziehungsweise 27 Prozent aus. Ein großer Teil stammte aus großen Abschlüssen wenige Tage nach Quartalsende, mit Zuordnung eines Teils des Umsatzes zum gerade beendeten Quartal.
+- Die Gap, Geschäftsjahr zum Januar 2001: Umsatz 1999 11.635 Millionen Dollar, 2000 13.673 Millionen, Änderung 2.038 Millionen. Nicht zahlungswirksames Working Capital 163 Millionen auf 470 Millionen, Änderung 307 Millionen. Quote des Bestands 1,40 Prozent und 3,44 Prozent des Umsatzes, marginale Quote 15,06 Prozent der Umsatzänderung. Schnitt 1997 bis 2000: 4,5 Prozent des Umsatzes. Branchenschnitt der Spezialhändler: 7,54 Prozent.
+- Bei 10 Prozent Umsatzwachstum der Gap, Umsatz von 13.673 Millionen Dollar auf 15.040,30 Millionen im ersten Jahr, Umsatzänderung 1.367,30 Millionen, liegen die geschätzten Zunahmen des nicht zahlungswirksamen Working Capital je nach Regel bei 337,70 Millionen, wenn die Vorjahresänderung von 307 Millionen mitwächst, bei 47,00 Millionen mit der Quote 3,44 Prozent, bei 205,97 Millionen mit der marginalen Quote 15,06 Prozent, bei 61,53 Millionen mit dem historischen Schnitt 4,5 Prozent und bei 103,09 Millionen mit dem Branchenschnitt 7,54 Prozent.
+- Ein stationärer Händler, der vor allem online wächst, kann einen ganz anderen marginalen Working-Capital-Bedarf haben als seine historische Gesamtquote. Dafür eignet sich die marginale Quote aus der jüngsten Umsatzänderung.
+- Motorola 1994 bis 1999: arithmetisches Umsatzwachstum 7,08 Prozent, geometrisches 6,82 Prozent, Standardabweichung der jährlichen Änderungen 8,61 Prozent.
+- Cisco: Umsatz 1989 bei 28 Dollar, 1999 über 12 Milliarden. Arithmetisches Umsatzwachstum 87,81 Prozent, geometrisches 83,78 Prozent. Von 2000 bis 2010 sank die jährliche Umsatzrate auf 7,78 Prozent. Die Raten flachten ab, als die Firma gegen Ende der 1990er größer wurde.
+- Beim Gap unterstellt die Tabelle 10 Prozent Umsatzwachstum über fünf Jahre: vom Ausgangsumsatz 13.673 auf 15.040,30, 16.544,33, 18.198,76, 20.018,64 und 22.020,50.
+- Tesla Motors, Ausgangsumsatz 117, Raten 150, 100, 80, 60, 40, 30, 20, 15, 10 und 5 Prozent, Umsätze 292, 584, 1.051, 1.681, 2.354, 3.060, 3.672, 4.222, 4.645 und 4.877, Endjahr 3,50 Prozent und 5.047. LinkedIn startet bei 243 mit 80, 70, 60, 50, 40, 32, 24, 16, 8 und 4 Prozent und erreicht 437, 744, 1.190, 1.785, 2.498, 3.298, 4.089, 4.744, 5.123 und 5.328, Endjahr 3,50 Prozent und 5.515. Die Anfangsraten folgen dem Wachstum des Vorjahres und sinken mit der Größe gegen das Wirtschaftswachstum nahe Jahr 10. Die Tabellenbeträge sind Millionen, denn der Text spricht bei Tesla von über 5 Milliarden und bei LinkedIn von etwa 5,5 Milliarden Dollar.
+- Online-Spielwaren: 100 Millionen Dollar Umsatz, Markt 70 Milliarden, Marktwachstum 3 Prozent, Zielanteil 5 Prozent in Jahr 10, Umsatz 4,703 Milliarden und jährliche Rate 46,98 Prozent.
+- Tesla, Umsatz-Kapital-Relation in der Bewertung 2,00: die Umsatzzuwächse der Jahre 1, 5 und 10 von 175, 672 und 232 Millionen verlangen Reinvestitionen von 88, 336 und 116 Millionen. LinkedIn mit Relation 2,20: Zuwächse 194, 714 und 205 verlangen 88, 324 und 93 Millionen.
+- Eine Preissenkung um 10 Prozent hebt bei Whole Foods den Umsatz gleicher Läden um 15 Prozent und den Umsatz von 9.006 auf 10.356,90 Millionen Dollar. Der Eigenkapitalwert steigt von 4.967,36 auf 5.812,63 Millionen Dollar, das Kurs-Umsatz-Verhältnis nur von 0,55 auf 0,56.
+- In der Internet-Regression vom Juli 2000 hat das Umsatzwachstum des letzten Jahres den Koeffizienten 8,37. Amazon mit einem Wachstum von 1,481 und 1.920 Millionen Dollar Umsatz erhält ein prognostiziertes Kurs-Umsatz-Verhältnis von 18,36.
+- Teslas heutiger Umsatz ist 117 Millionen Dollar, der erwartete Umsatz in zehn Jahren 4.877 Millionen Dollar. Darauf wird das Verhältnis Enterprise Value zu Umsatz reifer Autofirmen von 0,82 gelegt.
+- In der US-Marktregression vom Mai 2011 hat das erwartete Umsatzwachstum im Verhältnis Enterprise Value zu Umsatz den Koeffizienten 10,19 und die t-Statistik 10,07.
+- MGM: Umsatzrückgang von 7.962 Millionen Dollar 2007 auf 6.019 Millionen 2010. Danach 6 Prozent Wachstum 2011, 15 Prozent in den folgenden vier Jahren, dann abnehmende Raten bis 3 Prozent nach Jahr 10. Die Umsätze in der Tabelle lauten 6.380, 7.656, 8.805, 10.125, 11.644, 13.041, 14.345, 15.493, 16.423 und 17.080 Millionen Dollar, im Terminaljahr 17.592 Millionen.
+- CVRD im Privatisierungsjahr 1995: Umsatz 4.714 Millionen BR.
+- Bei MGM kommt der Großteil des frühen Umsatzwachstums aus besserer Auslastung vorhandener Aktiva, nicht aus hoher neuer Reinvestition.
+- Tesla: Umsatz 117 Millionen Dollar 2010 nach 15 Millionen 2008, 179 Prozent je Jahr. Gesetzte Raten: 150, 100, 80, 60, 40, 30, 20, 15, 10 und 5 Prozent, im elften Jahr 3,50 Prozent. Die Umsätze lauten 292, 584, 1.051, 1.681, 2.354, 3.060, 3.672, 4.222, 4.645, 4.877 und im elften Jahr 5.047 Millionen Dollar.
+- Selbst bei diesem Wachstum bleibt Tesla im elften Jahr mit etwa 5,05 Milliarden Dollar Umsatz ein kleiner Autobauer. Ford hatte 2010 einen Umsatz von 129 Milliarden Dollar, Volvo von 38 Milliarden.
+- Die zusammengesetzte durchschnittliche Wachstumsrate über zehn Jahre beträgt 45,24 Prozent. Der Wert je Aktie steigt mit dieser Rate. Um den Kurs von 29 Dollar zu rechtfertigen, braucht es bei sonst gleichen Annahmen 50 bis 55 Prozent.
+- Der Umsatzanstieg je Jahr geteilt durch das Umsatz-Kapital-Verhältnis von 2,00 ergibt die Reinvestition, im ersten Jahr 175 Millionen Dollar mehr Umsatz und 88 Millionen Dollar Reinvestition.
+- Ein Simulationsbeispiel setzt das Umsatzwachstum normalverteilt an, Erwartungswert 15 Prozent und Standardabweichung 10 Prozent. Wirklich normalverteilt kann es nicht sein, weil der niedrigste Wert minus 100 Prozent ist.
 
 ## Unterschiedliche Quellenpositionen
 

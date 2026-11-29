@@ -110,6 +110,13 @@ aktualisiert: 2026-11-29
 - Der Kollaps von LTCM zeigt die Grenzen quantitativen Investierens.
 - Der Verkauf von Aktienvolatilität auf lange Sicht ist ein bekanntes Beispiel einer Risikoprämie und trägt dieses Tail Risk.
 - Der Kauf von CDS-Schutz auf 10.000.000 Dollar Nominal kostet bei einem Spread von 100 Basispunkten 100.000 Dollar im Jahr und hat ein fast unbegrenztes Aufwärtspotenzial bis zu 10.000.000 Dollar. Dieser asymmetrische Payoff ist der Kern von Nassim Talebs Black-Swan-Strategie.
+- Dicke Ränder sprechen nach Mandelbrot für Power-Law-Verteilungen statt für die Normalverteilung. Ein Exponent zwischen 1 und 2 ergibt stabile Pareto-Verteilungen mit unendlicher Varianz. Fama schätzte 1965 den Aktienexponenten auf 1,7 bis 1,9. Volatilität und Beta unterschätzen das Risiko großer Bewegungen.
+- Bei 15 Prozent Standardabweichung und 10 Prozent Durchschnitt unterstellt die Normalverteilung, dass 40 Prozent Rendite nur einmal in 44 Jahren, 55 Prozent einmal in 740 Jahren und 85 Prozent einmal in 3,5 Millionen Jahren vorkommen. Ein Power Law mit Exponent 2 setzt Überschreitungen von 25, 50 und 100 Prozent auf einmal in 6, 24 und 96 Jahren.
+- Gabaix, Gopikrishnan, Plerou und Stanley finden 2003 für 500 Aktien von 1929 bis 1987 einen Exponenten von etwa 3, höher als Famas frühe Spanne.
+- Press modelliert 1967 Aktienkurse als stetige Preisverteilung plus Poisson-Verteilung, in der Preise in unregelmäßigen Abständen springen. Die Parameter sind die erwartete Sprunggröße, die Varianz dieser Größe und die Wahrscheinlichkeit eines Sprungs in der betrachteten Periode. Er schätzt sie für 10 Aktien. Beckers 1981 und Ball und Torous 1983 verfeinern die Schätzung.
+- Jarrow und Rosenfeld leiten 1984 ein CAPM mit Sprungkomponente ab. Sie erfasst die Wahrscheinlichkeit von Marktsprüngen und die Korrelation der einzelnen Anlage mit diesen Sprüngen.
+- Sprungmodelle haben in der Optionsbewertung etwas Fuß gefasst, an Aktienmärkten wenig, weil sich die Parameter kaum präzise schätzen lassen. Einigkeit besteht, dass Kurse springen. Wenig Einigkeit besteht darüber, wie oft, ob die Sprünge diversifizierbar sind und wie sie in Risikomaße eingehen.
+- Die Kurtosis der Renditen steht für die Sprungneigung. Ein volleres Risikomaß soll die großen Sprünge aufnehmen, aber nur den nicht diversifizierbaren Teil, die Co-Kurtosis.
 
 ## Funktionsweise
 

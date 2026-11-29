@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Konfidenzintervall
@@ -85,6 +85,9 @@ aktualisiert: 2026-11-05
 - Bei Torngren und Montgomery (2004) lagen professionelle Aktienwähler, die zu 100 Prozent sicher waren, in weniger als 15 Prozent der Fälle richtig.
 - Graham und Harvey werten die Duke-CFO-Umfrage aus. Die Manager nennen zu ihren Renditeprognosen 80-Prozent-Konfidenzintervalle. Nur in 30,5 Prozent der Fälle lag die tatsächliche Rendite innerhalb dieser Intervalle.
 - Bei Davis et al. (1994) steigerte redundante Information die selbst berichtete Konfidenz der Gewinnprognose signifikant über die Basis aus drei Quartalen EPS, Nettoumsatz und Kurs. Nicht-redundante Information steigerte die Konfidenz noch einmal deutlich über die redundante Information. In allen drei Bedingungen war die Überkonfidenz massiv.
+- Der Standardfehler der Betaschätzung übersetzt die Steigung der Regression in ein Konfidenzintervall für das wahre Beta.
+- Boeing, Regressionsbeta 0,56 und Standardfehler 0,23: eine Standardabweichung, 67 Prozent Konfidenz, von 0,33 bis 0,79; zwei Standardabweichungen, 95 Prozent, von 0,10 bis 1,02.
+- Solche Intervalle sind für die meisten US-Firmen nicht ungewöhnlich. Regressionsbetas sollen deshalb mit Vorsicht verwendet werden.
 
 ## Funktionsweise
 
@@ -113,6 +116,7 @@ aktualisiert: 2026-11-05
 ## Risiken und Grenzen
 
 - Die Monte-Carlo-Permutation kann im Vergleich zu White's Reality Check keine Konfidenzintervalle erzeugen, weil sie keine Hypothese über die mittlere Rendite der Regel testet; ihre Null lautet nur, dass die Ausgaben aller getesteten Regeln zufällig mit dem künftigen Marktverhalten korreliert sind.
+- Ein enges Intervall ist kein Beleg für ein brauchbares Beta, wenn der Index von der Aktie beherrscht wird. Nokia gegen den Helsinki-Index hat einen Standardfehler von nur 0,03, weil Nokia etwa 75 Prozent des Index stellte; das Beta ist eine Regression der Aktie auf sich selbst.
 
 ## Beispiele
 

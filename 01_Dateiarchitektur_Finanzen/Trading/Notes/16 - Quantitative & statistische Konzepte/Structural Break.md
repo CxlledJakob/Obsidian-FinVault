@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-11-29
 ---
 
 # Structural Break
@@ -57,6 +57,8 @@ aktualisiert: 2026-11-05
 - Das Dauer-Modell mit Intervention lautet ψi = α0 + γ I(t0)i + α1 xi−1 + β1 ψi−1; γ ist der Rückgang der erwarteten Duration durch die Dezimalisierung der Aktienkurse.
 - Die Schätzung γ̂ = 0,0011 bei Standardfehler 0,0003 ist auf dem 1-Prozent-Niveau signifikant und positiv, sodass die Dezimalisierung den erwarteten Wert der täglichen Range senkt.
 - Im Interventionsmodell folgen die Innovationen W(2,2835) unterhalb und W(2,7322) oberhalb der Schwelle 0,04753, mit Standardfehlern 0,0413 und 0,0780.
+- Selbst wenn die Daten zu einer statistischen Verteilung passen oder historische Verteilungen vorliegen, können Verschiebungen der Marktstruktur die Verteilung verschieben. In manchen Fällen ändert sich die Form, in anderen die Parameter.
+- Mittelwert und Varianz, die aus historischen Daten für einen normalverteilten Input geschätzt wurden, können in der nächsten Periode andere sein. Gebraucht würden vorausschauende Wahrscheinlichkeitsverteilungen, die sich selten bestimmen lassen.
 
 ## Funktionsweise
 
@@ -124,6 +126,8 @@ aktualisiert: 2026-11-05
 - In der einfachen Regression geht die Standardabweichung von Beta mit der Fensterlänge gegen 0, weil die Varianz von Beta die Restvarianz geteilt durch die Trendvarianz mal die Fensterlänge ist.
 - Deshalb kann eine schwache langfristige Blase eine kleinere Standardabweichung haben als eine starke kurzfristige Blase und die Methode zu langfristigen Blasen verzerren.
 - Dasselbe Grenzresultat gilt für die multivariate lineare Regression.
+- Wer die jährlichen Änderungen der langfristigen Treasury-Bond-Sätze von 1928 bis 2010 als Verteilung künftiger Änderungen nutzt, unterstellt, dass keine Strukturverschiebung die historischen Daten unbrauchbar gemacht hat.
+- Dieselbe Einschränkung gilt, wenn Parameter aus der Historie oder aus einer Vergleichsgruppe geschätzt werden. Eine Strukturverschiebung macht die Historie unzuverlässig, und die Vergleichsfirmen sind nicht immer wirklich vergleichbar.
 
 ## Beispiele
 

@@ -71,6 +71,20 @@ aktualisiert: 2026-11-29
 - Die Aktienmarktkapitalisierung in Prozent des BIP hilft, mögliche Blasen zu finden. Je höher die Abweichung über 100 Prozent, desto besorgniserregender. Ein sehr schneller Anstieg kann ein blasenartiger Aktienmarkt sein und ist mit Vorsicht zu beobachten.
 - Japans Aktienmarktkapitalisierung in Prozent des BIP erreichte 1989 im Hoch über 150 Prozent, fiel 1990 unter 100 Prozent und lag danach mehr als ein Jahrzehnt nicht wieder über 100 Prozent.
 - Abbildung 8.11, Bloomberg, zeigt die historische US-Aktienmarktkapitalisierung in Prozent des BIP.
+- Der Marktwert des Eigenkapitals ist leicht erhältlich und wird laufend an marktweite und firmenspezifische Änderungen angepasst. Seine Abweichung vom Buchwert ist viel größer als die entsprechende Abweichung bei der Schuld und dominiert die meisten marktwertbasierten Verschuldungsquoten.
+- Small-Cap-Aktien verdienen höhere Renditen als Large-Cap-Aktien mit gleichem Beta. Über die letzten Jahrzehnte haben Small-Cap-Aktien etwa 4 Prozent mehr verdient als Large-Cap-Aktien. Das gilt als vertretbare Schätzung der Small-Firm-Prämie auf die Eigenkapitalkosten.
+- Die historische Small-Cap-Prämie von 4 Prozent hat einen Standardfehler von etwa 2 Prozent. Die wahre Prämie kann 8 Prozent oder 0 Prozent betragen.
+- Selbst wenn eine Firma heute klein ist und eine Small-Cap-Prämie verdient, macht ein hoch unterstelltes Wachstum sie schließlich zur Large-Cap-Firma. Die Small-Cap-Prämie sollte deshalb über die Zeit verblassen.
+- Die Tabellen für synthetische Ratings trennen kleine Nichtfinanzfirmen mit einer Marktkapitalisierung unter 5 Milliarden Dollar von großen Firmen über 5 Milliarden Dollar. Für jedes gegebene Rating liegen die Zinsdeckungsquoten bei den großen Firmen niedriger. Die Tabellen wurden Anfang 2011 aktualisiert.
+- Im Zahlenbeispiel stehen ein risikoloser Satz von 3,5 Prozent, ein Beta von 1,2 und eine Small-Cap-Prämie von 4 Prozent. Die Rechnung lautet 3,5 Prozent plus 1,2 mal 5 Prozent plus 4 Prozent gleich 13,5 Prozent. Der umgebende Text nennt eine Marktrisikoprämie von 4 Prozent.
+- Je größer die Marktkapitalisierung einer Firma, desto wahrscheinlicher wird sie von Analysten verfolgt.
+- Die Korrelationen des Gewinnwachstums aufeinanderfolgender Ein-, Drei- und Fünfjahresperioden sind bei Firmen mit kleinerem Marktwert durchgängig niedriger als bei Mid-Cap- und Large-Cap-Firmen.
+- Die Gewichte im Kapitalkostensatz sind Marktwerte. Wer die gesamte Schuld und das gesamte Eigenkapital einer börsennotierten Firma kauft, zahlt den heutigen Marktwert und nicht den selbst geschätzten Wert; der Kapitalkostensatz bildet diesen Kaufpreis ab.
+- Der Kapitalkostensatz wird mit diesen Marktwerten geschätzt und danach zur Schätzung neuer Werte benutzt, die von den Ausgangswerten abweichen können. Wer das stört, setzt die geschätzten Werte wieder in die Gewichte ein und wiederholt die Rechnung, bis die Werte zusammenlaufen.
+- Je größer der Abstand zwischen Marktwert und geschätztem Wert, desto stärker verschiebt diese Iteration den schließlichen Wert.
+- Bei einem Closed-End-Fonds bleibt die Zahl der Anteile fest und der Anteilpreis ändert sich. Der Marktwert der Fondsanteile kann über oder unter dem Marktwert der Wertpapiere liegen, die der Fonds hält.
+- Sind Beteiligungen börsennotiert, kann der Marktwert der Beteiligung den selbst geschätzten Wert ersetzen. Das übernimmt Bewertungsfehler des Markts, ist aber zeitsparender, sobald die Beteiligungen zahlreich werden.
+- Der Schritt vom Eigenkapitalwert zum Wert je Aktie ist die Division durch die ausstehenden Aktien und wird durch Optionen von Management und Mitarbeitern verkompliziert.
 
 ## Funktionsweise
 
@@ -91,6 +105,20 @@ aktualisiert: 2026-11-29
 
 - Domino's hatte im August 2020 39,3 Millionen ausstehende Aktien und notierte bei etwa 418 Dollar, entsprechend einer Marktkapitalisierung von etwa 16 Milliarden Dollar.
 - Im Bewertungsmodell erreicht der Shareholder Value von Domino's Ende 2027 16.437,0 Millionen Dollar oder 417,71 Dollar je Aktie und trifft damit den damaligen Kurs von etwa 418 Dollar. Ende 2020 liegt er bei 11.222,0 Millionen oder 285,18 Dollar je Aktie.
+- Ende 1998 beträgt der Buchwert des Eigenkapitals bei Boeing 12.316 Millionen Dollar und der Marktwert 32.595 Millionen, bei Home Depot 8.740 Millionen gegen 85.668 Millionen.
+- In der Aufgabenstellung zu Coca-Cola für Dezember 1998 steht der Buchwert des Eigenkapitals bei 8.403 Millionen Dollar und der Marktwert bei 140 Milliarden Dollar.
+- Bei Boeing im Juni 2000 beträgt der Buchwert des Eigenkapitals 12.316 Millionen Dollar und der Marktwert des Eigenkapitals 55.197 Millionen Dollar.
+- Die Marktkapitalisierung von Telesp im Mai 2011 beträgt 21.982 Millionen Real, der geschätzte Eigenkapitalwert 21.939 Millionen. Die Iteration mit dem geschätzten Wert als Gewicht landet bei 21.946 Millionen Real.
+- Die Marktkapitalisierung von Target, die in der Schuldenquote steht, beträgt 34.346 Millionen Dollar.
+- Gerdau hat 1.681,12 Millionen ausstehende Aktien. Der geschätzte Wert von 22,79 Real je Aktie liegt deutlich über dem Kurs von 9,32 Real im März 2009.
+- Disney im Mai 2009: Aktienkurs 24,34 Dollar, 1.856,752 Millionen Aktien, Marktwert des Eigenkapitals 45.193 Millionen Dollar.
+- Der Marktwert der Firma, auf den die Zielschulden gerechnet werden, ist dieser Eigenkapitalwert plus Marktwert der Schuld 16.682 Millionen, also 61.875 Millionen Dollar. Bei 10 Prozent Schulden sind das 6.188 Millionen Dollar Schuld.
+- Die Lookup-Tabelle für Zinsdeckung und Rating gilt für Firmen mit großer Marktkapitalisierung, weil Disneys Marktkapitalisierung über 5 Milliarden Dollar liegt.
+- Der Wertzuwachs der Rekapitalisierung von 1.763 Millionen Dollar fällt vollständig den Aktionären zu. Auf die alten 1.856,732 Millionen Aktien sind das 0,95 Dollar je Aktie, der neue Kurs 25,29 Dollar.
+- Werden für die zusätzlichen 8.068 Millionen Dollar Schuld Aktien zum bestehenden Kurs von 24,34 Dollar zurückgekauft, bleiben 1.537,713 Millionen Aktien, und der Zuwachs je verbleibender Aktie ist 1,16 Dollar. Rückkauf über 25,29 Dollar begünstigt die Verkäufer auf Kosten der verbleibenden Aktionäre. Die Rechnung auf der alten Aktienzahl heißt die rationale Lösung, weil Verkäufer und Halter dann indifferent sind.
+- Hyundai Heavy, Mai 2008, börsennotierte Beteiligungen über die Marktkapitalisierung: Hyundai Merchant Marine 17,60 Prozent von 4.806 Milliarden Won gleich 845,86; Hyundai Motors 3,46 Prozent von 17.540 gleich 606,88; Hyundai Elevator 2,16 Prozent von 688 gleich 14,86; Hyundai Corp 0,36 Prozent von 602 gleich 2,17. Alles in Milliarden Won.
+- Tata Motors: die börsennotierten Beteiligungen Tata Steel mit 13.527 Millionen Rupien und Tata Chemicals mit 24,3 Millionen Rupien werden vom Text mit einem Marktwert von zusammen 13.596 Millionen angesetzt und ersetzen einen Buchwert von 2.701 Millionen. Weitere Kreuzbeteiligungen bleiben zum Buchwert von 137.875 Millionen, zusammen 151.471 Millionen Rupien.
+- Microsoft hatte in den 1990ern mehr als 40 Milliarden Dollar Kasse angesammelt und hielt im Jahr 2000 noch 23,798 Milliarden Dollar kassennahe Anlagen sowie 17,726 Milliarden Dollar riskantere Wertpapiere.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -273,6 +273,18 @@ aktualisiert: 2026-11-29
 - Die Rückkehr zum Mittel über mehrere Jahre entsteht hier nur, weil die Zeit endet und die Preise zu den Fundamentalwerten zurückmüssen.
 - Campbell und Shiller (1998) finden, dass bei extremen Bewertungen die implizierten Gewinnwachstumsraten in der US-Geschichte nie eingetreten sind und dass sich die Aktienkurse nach unten anpassen, nicht die Gewinne nach oben.
 - Positive Korrelation der Renditen auf kurzen Horizonten zusammen mit der späteren Rückkehr zum Mittel entspricht der herkömmlichen Sicht einer Preisblase, wie Abbildung 6.2 sie zeigt.
+- Empirische Studien deuten darauf hin, dass Aktienrenditen über die Zeit negativ korreliert sind. Gute Jahre folgen eher auf schlechte und umgekehrt.
+- Fama und French (1988) belegen die negative serielle Korrelation umfangreich: Die Einjahreskorrelationen sind niedrig, die Fünfjahreskorrelationen in allen Größenklassen stark negativ.
+- Wegen dieser negativen Korrelation überschätzt der arithmetische Durchschnitt der historischen Aktienrisikoprämie die Prämie wahrscheinlich. Sind die Jahresrenditen dagegen unkorreliert und gilt die Prämie nur für das nächste Jahr, ist das arithmetische Mittel der beste unverzerrte Schätzer.
+- Implizite Aktienrisikoprämien zeigen eine starke Tendenz zur Rückkehr zum Mittel. Die Prämie gipfelte 1978 bei 6,5 Prozent und lief in den 1980er Jahren zum Durchschnitt zurück. Die Prämie von 2 Prozent am Ende des Dotcom-Booms kehrte in der Marktkorrektur 2000 bis 2003 schnell zum Durchschnitt zurück.
+- Dieselbe starke Tendenz zur Mean Reversion gilt an den Finanzmärkten allgemein. Eine bessere Schätzung der impliziten Prämie kann entstehen, wenn nicht nur die aktuelle Prämie, sondern auch der historische Verlauf betrachtet wird.
+- Zwei konkrete Wege: den Durchschnitt der impliziten Prämie über längere Zeiträume von etwa 10 bis 15 Jahren nehmen, wobei weniger Jahre genügen als bei der historischen Prämie, weil die Standardfehler kleiner sind; oder die implizite Prämie auf makroökonomische Daten regressieren.
+- Wer glaubt, Risikoprämien kehrten zu historischen Normen zurück, nimmt die historische Prämie. Wer den Markt in der Summe für richtig hält, nimmt die aktuelle implizite Prämie. Der Mittelweg, Märkte über die Zeit für richtig zu halten, nimmt den Durchschnitt der impliziten Prämie; 1960 bis 2010 sind das 3,95 Prozent.
+- Der arithmetische historische Durchschnitt lag über fast die gesamten 50 Jahre bis 2010 über der impliziten Prämie, einzige Ausnahme 2009. Die geometrische historische Prämie wurde Mitte der 1970er und nach 2008 von der impliziten übertroffen.
+- Holt Associates sortierte die größten 1.000 Firmen nach dem CFROI von hoch nach niedrig und verfolgte sie über die Zeit. Die Renditen konvergieren zu einem Durchschnitt. Madden (1998) argumentiert, die Rückkehr der Kapitalrenditen zum Kapitalkostensatz sei weit verbreitet und zumindest teilweise vorhersagbar.
+- Der Fade Factor lässt den aktuellen CFROI über die Zeit zum realen Kapitalkostensatz zurückgehen. Eine Firma mit 20 Prozent CFROI und 8 Prozent realen Kapitalkosten wird mit niedrigerem CFROI projiziert. Der Fade kann im Endjahr abrupt einsetzen oder über eine Übergangsperiode laufen.
+- Der Firmenwert hängt davon ab, wie abrupt und wie schnell der CFROI auf den bestehenden Assets zum Kapitalkostensatz zurückgeht. Diesen Fade zu verlangsamen erhöht den Wert. Dieselbe Rückkehr wird in Discounted-Cashflow-Modellen benutzt, auch ohne den Namen Fade. Der Fehler dort ist, anzunehmen, die heutigen Renditen liefen ewig weiter.
+- Ist der CFROI neuer Investitionen gleich den Kapitalkosten, ist der Barwert der Überschuss-Cashflows aus diesen Investitionen null.
 
 ## Funktionsweise
 

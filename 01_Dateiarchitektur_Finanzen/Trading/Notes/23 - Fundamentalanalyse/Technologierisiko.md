@@ -39,6 +39,13 @@ aktualisiert: 2026-11-29
 - Der Grad der Ausschließbarkeit von Wissensassets wird durch Technologie und das Rechtssystem bestimmt, einschließlich Patenten und Urheberrechten. Paul Romer zeigte, dass Wissensassets teilweise ausschließbar sein können, sodass eine Firma von ihren Investitionen profitiert.
 - Bei rivalen Gütern verringert der Verbrauch durch eine Person die für andere verfügbare Menge, etwa bei Auto, Stift oder Hemd. Nicht-rivale Güter, das Produkt von Wissensunternehmen, können viele Menschen gleichzeitig nutzen; die Erstversion ist oft teuer, Vervielfältigung und Vertrieb relativ billig.
 - Tabelle 9.1 nennt als Investitionsauslöser der Wissensunternehmen die Produktveraltung, nicht den Kapazitätsbedarf, und das Schützen des Kapitals als schwer, im Unterschied zu physischen Geschäften, bei denen es leicht ist.
+- Ein Projekt oder eine Technologie, die heute die Hürde nicht schafft, kann später wertvoll werden, wenn der Barwert der Cashflows schwankt.
+- Die Warteoption ist am wertvollsten, wenn die Firma das ausschließliche Investitionsrecht hat, und sie verliert an Wert, wenn die Eintrittsbarrieren sinken.
+- Technologische Verschiebungen können Kostenstruktur und Profitabilität ändern. Zusammen mit einem unbekannten Markt sind sie eine Quelle der Varianz des Barwerts.
+- Die Option, in ein stabiles Geschäft zu investieren, ist weniger wert als eine Option in einem Umfeld, in dem Technik, Wettbewerb und Märkte sich schnell ändern.
+- Exklusive Rechte an einer heute nicht tragfähigen Technologie in einem riskanten Geschäft können sehr viel wert sein.
+- Was ein Projekt in der statischen Analyse unattraktiver macht, kann die Rechte wertvoller machen. Mehr Unsicherheit über Marktgröße und Überschussrenditen erhöht das Projektrisiko und kann den Optionswert trotzdem steigern.
+- Ein plötzlicher technologischer Wandel kann den Projektwert sprunghaft heben oder senken und bricht die Annahme eines stetigen Diffusionsprozesses mit konstanter Varianz.
 
 ## Funktionsweise
 
@@ -60,6 +67,8 @@ aktualisiert: 2026-11-29
 - Blockbuster war Ende der 1990er Jahre führend bei der Heimvideothek, betrieb Anfang der 2000er mehr als neuntausend Läden und hatte 5 Milliarden Dollar Marktkapitalisierung. Verspätungsgebühren brachten in einem Jahr berichtete 800 Millionen Dollar, mehr als 15 Prozent des Umsatzes. Netflix, 1997 gegründet, versandte DVDs ohne Verspätungsgebühren, startete 2007 das Streaming und produzierte später eigene Inhalte. 2020 hatte Netflix 200 Milliarden Dollar Marktkapitalisierung. Blockbuster beantragte 2010 Insolvenz.
 - Die Hersteller von Laptops wurden durch die Einführung des Smartphones gestört.
 - Viele Wissensprodukte sind beim ersten Erstellen sehr teuer und digital danach billig zu vervielfältigen. Microsoft gibt jährlich Milliarden für Forschung aus, die Vervielfältigung der Software ist äußerst billig, und nahezu jeder zusätzliche Umsatzdollar erhöht Gewinn und Cashflow. Wissensfirmen können eine Zeit lang steigende statt sinkende Erträge haben.
+- Hat eine Firma das Patent auf eine neue Festplatte und heute einen positiven Kapitalwert für ein Werk, kann sie trotzdem warten, wenn die Fertigungstechnik im Fluss ist, weil bessere Technik die erwarteten Cashflows und den Projektwert heben kann. Dem stehen die entgehenden Cashflows gegenüber.
+- Gillette könnte die Varianz eines neuen Klingenprojekts aus der Varianz ähnlicher früherer Projekte schätzen. Für ein Softwareprojekt kann die durchschnittliche Varianz der Firmenwerte in der Softwarebranche dienen.
 
 ## Unterschiedliche Quellenpositionen
 

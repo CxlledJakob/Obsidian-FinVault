@@ -19,6 +19,7 @@ aktualisiert: 2026-11-29
 ## Kurzdefinition
 
 - Survivorship Bias heißt, das heutige Anlageuniversum zu verwenden und damit zu ignorieren, dass Unternehmen auf dem Weg pleitegingen und Titel delisted wurden.
+- Survival Bias entsteht, wenn Forscher vom heutigen Universum börsennotierter Firmen ausgehen und die Strategien rückwärts testen und damit Firmen ausschließen, die in der Periode gescheitert sind.
 
 ## Kernaussagen
 
@@ -39,6 +40,11 @@ aktualisiert: 2026-11-29
 - Nur 60 bis 75 Prozent der Venture-Capital-Fonds haben mehr als zehn Jahre überlebt.
 - Shumway und Warther (1997) führen die Small-Cap-Anomalie wahrscheinlich auf einen Fehler bei der Behandlung fehlender Daten delisteter Aktien zurück, die überwiegend Small Caps waren.
 - Kothari, Shanken und Sloan (1995) halten die Fama-French-Befunde für anfällig gegenüber einem möglichen Sample-Selection-Bias und finden mit einer anderen Datenquelle keinen signifikanten positiven Zusammenhang zwischen Buch zu Markt und Durchschnittsrendite.
+- Der Ausschluss gescheiterter Firmen hat offenkundig negative Folgen für die gemessenen Renditen und kann die Rendite des Schemas überzeichnen.
+- Besonders anfällig sind Schemata, die Firmen mit hohem Pleiterisiko wählen.
+- Märkte mit langer Historie und ohne systematisch geänderte Risikoaversion, Damodaran nimmt den US-Markt als Beispiel, sind Survivor-Märkte. Hätte man 1928 in die zehn größten Aktienmärkte der Welt investiert, die USA darunter, hätten bis 2010 nur wenige andere Märkte eine so hohe Prämie erzielt wie der US-Markt.
+- Manche dieser Märkte, etwa Österreich, hätten über 1928 bis 2010 wenig oder sogar negative Renditen gebracht.
+- Der Survivor Bias lässt historische Prämien für Märkte wie die USA größer ausfallen als die erwarteten Prämien, selbst wenn Anleger rational sind und Risiko in die Preise einrechnen.
 
 ## Funktionsweise
 
@@ -75,6 +81,7 @@ aktualisiert: 2026-11-29
 - Bei mean-revertierenden Long-Short-Strategien wirken die Effekte entgegengesetzt, die Aufblähung der Long-Seite überwiegt aber meist die Drückung der Short-Seite, die Gefahr ist kleiner, aber nicht beseitigt.
 - Die Aktien-Backtests dieses Kapitels verwenden Daten mit Survivorship Bias, weil biasfreie Daten umständlicher und teurer zu beschaffen sind.
 - Ein Nachbau auf biasfreien Daten muss die wechselnde Zusammensetzung des Index abbilden, typisch des S&P 500, und braucht die historischen täglichen Indexzusammensetzungen.
+- Die historische Prämienmethode unterstellt zusätzlich, dass die Risikoprämien der Anleger sich über die Zeit nicht geändert haben und das durchschnittliche Risiko der Marktanlage stabil blieb. Diese Annahme hält Damodaran für schwer haltbar. Der Ausweg über einen kürzeren Zeitraum scheitert an den dann unannehmbar hohen Standardfehlern.
 
 ## Beispiele
 
@@ -85,6 +92,8 @@ aktualisiert: 2026-11-29
 - Enthält die Datenbank delistete Aktien, wählt die Strategie wahrscheinlich diese Titel, mit einem Verlust von fast 100 Prozent. Dieser Verlust wäre die realisierte Rendite gewesen, hätte man die Strategie 2001 gehandelt. Die 388 Prozent sind eine aufgeblähte Backtest-Rendite, die sich nie realisieren lässt.
 - Kauft ein Modell die Aktie mit dem größten Vortagesverlust und hält sie für immer, führt das live oft in den Bankrott und zu 100 Prozent Verlust; ohne delistete Titel kauft der Backtest nur spätere Überlebende und kann exzellent aussehen, obwohl das Überleben live nicht vorhersehbar war.
 - Eine Strategie, die zu Jahresbeginn die 10 billigsten Aktien kauft und ein Jahr hält, zeigt für 2001 einen Backtest von 388 Prozent; ohne delistete Titel sind das die glücklichen Überlebenden, mit ihnen entstünde fast 100 Prozent Verlust, und die 388 Prozent sind nie realisierbar.
+- Empfiehlt das Schema Aktien mit sehr negativen Gewinnen, weil sie am ehesten von einer Wende profitieren, gehen manche dieser Firmen pleite, und wer sie weglässt, überzeichnet die Rendite der Strategie.
+- Im Kurs-Gewinn-Portfoliotest 1988 bis 1992 wurde Aktien, die pleitegingen oder delisted wurden, eine Rendite von minus 100 Prozent zugewiesen.
 
 ## Unterschiedliche Quellenpositionen
 

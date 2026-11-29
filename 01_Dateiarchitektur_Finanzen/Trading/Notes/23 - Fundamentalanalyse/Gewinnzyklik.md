@@ -56,25 +56,62 @@ aktualisiert: 2026-11-29
 - Ein Umsatzrückgang senkt die Marge stärker, wenn die Kosten fix sind. Dieselbe Umsatzbewegung erzeugt so unterschiedlich zyklische Gewinnverläufe.
 - Bei minus 1 Prozent BIP-Wachstum fällt die Rendite auf die Net Operating Assets der Firma mit hohem Operating Leverage auf minus 32,7 Prozent, die der flexibleren Firma auf minus 3,3 Prozent. Bei 5 Prozent steigt sie auf 30,9 gegen 16,6 Prozent.
 - Fluggesellschaften verkaufen in Rezessionen weniger Tickets zu niedrigeren Preisen auf fixer Kapazität als im Boom. Das trifft den Asset Turnover. Ölpreisschocks treffen den Aufwand, Regulierung das Wachstum, Preiskampf von Wettbewerbern und Neueinsteigern die operative Rendite und das Wachstum.
+- Gewinne und Cashflows zyklischer Firmen folgen der Wirtschaft: Sie steigen im Boom und fallen in der Rezession.
+- Wird ein Discounted Cashflow genutzt, werden die erwarteten künftigen Cashflows gewöhnlich geglättet, sofern der Analyst nicht die mühsame Prognose von Zeitpunkt und Dauer der Rezessionen und Erholungen übernimmt.
+- In der Tiefe einer Rezession sehen viele zyklische Firmen wie Firmen in Not aus, mit negativen Gewinnen und Cashflows. Die Schätzung der künftigen Cashflows vermischt sich dann mit der Prognose, wann die Wirtschaft dreht und wie stark der Aufschwung wird. Optimistischere Analysten kommen zu höheren Werten; diese ökonomischen Verzerrungen sind vor der Nutzung einzurechnen.
+- Eine Abschwächung der Wirtschaft kann die Wachstumsraten über alle Firmen neu einschätzen lassen. Die Wirkung auf die Gewinne ist bei zyklischen Firmen wahrscheinlich am größten.
+- Schwächt sich die Wirtschaft ab, spüren alle Firmen den Effekt, zyklische Firmen wie Automobil, Stahl und Wohnungsbau aber stärker. Dieses Marktrisiko lässt sich durch mehr Diversifikation nicht beseitigen.
+- Stabilere Cashflows bedeuten niedrigeres Ausfallrisiko. Firmen in vorhersehbaren, stabilen Geschäften haben bei sonst gleichen Verhältnissen niedrigeres Ausfallrisiko als Firmen in zyklischen oder volatilen Geschäften.
+- Die meisten Ausfallmodelle messen die Deckung der Cashflows durch die Verpflichtungen und kontrollieren Brancheneffekte, um die Schwankung der Cashflows zu beurteilen.
+- Weil Betas das Risiko relativ zum Marktindex messen, haben Geschäfte, die stärker auf die Marktlage reagieren, höhere Betas. Zyklische Firmen sollen bei sonst gleichen Bedingungen höhere Betas haben als nichtzyklische.
+- Wohnungsbau und Autos, zwei sehr konjunktursensible Sektoren, sollen höhere Betas haben als Lebensmittelverarbeitung und Tabak, die relativ unempfindlich gegen den Zyklus sind.
+- Wie diskretionär der Kauf eines Produkts ist, trifft das Beta des Herstellers. Firmen, deren Kunden den Kauf aufschieben können, sollen höhere Betas haben als Firmen, deren Produkte als notwendig gelten. Procter & Gamble, Windeln und tägliche Haushaltswaren, soll ein niedrigeres Beta haben als Gucci, Luxusgüter.
+- Hoher operativer Hebel übersetzt Umsatzschwankungen in noch stärkere Schwankungen des Betriebsgewinns. Die Näherung ist die prozentuale Änderung des Betriebsgewinns geteilt durch die prozentuale Änderung des Umsatzes; bei hohem Hebel ändert sich der Betriebsgewinn überproportional zum Umsatz.
+- Bei einer Wachstumsfirma müssen neue Kunden das Produkt annehmen oder bestehende Kunden mehr kaufen, damit das Wachstum geliefert wird. Ob sie das tun, hängt stark davon ab, wie wohlhabend sie sich fühlen. Die Gewinne hängen damit stärker an der Konjunktur, und das Beta steigt.
+- Eine zyklische Firma mit jährlichen Schwankungen der Wachstumsrate, aber einer durchschnittlichen Rate nahe am stabilen Wachstum, etwa 2 Prozent, lässt sich mit dem Gordon-Growth-Modell bewerten, ohne den Wert wesentlich zu verfehlen.
+- Zwei Gründe tragen das: Dividenden werden selbst bei volatilen Gewinnen geglättet und reagieren weniger auf die jährlichen Schwankungen des Gewinnwachstums. Der mathematische Effekt auf den Barwert, jahresspezifische statt einer konstanten Wachstumsrate zu verwenden, ist klein.
+- Umsatzmultiples sind weniger volatil als Gewinnmultiples und werden von den Jahresschwankungen des Geschäfts weniger getroffen.
+- Das Kurs-Gewinn-Verhältnis einer zyklischen Firma ändert sich viel stärker als ihr Kurs-Umsatz-Verhältnis, weil die Gewinne auf wirtschaftliche Veränderungen viel empfindlicher reagieren als die Umsätze.
+- Die Gewinne zyklischer Firmen sind definitionsgemäß volatil und hängen vom Zustand der Wirtschaft ab: Im Boom steigen sie, in der Rezession sind sie gedrückt. Autofirmen berichten in schlechten Zeiten niedrige oder negative Gewinne.
+- Rohstoffpreise durchlaufen Zyklen hoher und danach niedriger Preise. Papier- und Zellstofffirmen haben entsprechend Phasen hoher Preise und Gewinne, gefolgt von niedrigen Preisen und Verlusten. Der laufende Gewinn als Basisjahr führt dann in die Irre.
+- Der gemeinsame Faden vorübergehender Ursachen, vom Firmenstreik über einen Rohstoffpreisschock bis zur Rezession, ist, dass die Gewinne sich eher früher als später erholen, sobald das Problem nachlässt.
+- Für reife zyklische Firmen ist die Normalisierung der einfachste Weg gegen volatile und im Basisjahr negative Gewinne. Der Dollar-Durchschnitt soll einen ganzen Konjunkturzyklus decken, etwa fünf bis zehn Jahre, und passt nur, wenn sich die Größe der Firma nicht geändert hat.
+- Manche Rohstofffirmen glätten die Gewinne mit Futures und Optionen, viele lassen die Preisänderungen in das Ergebnis durchschlagen, sodass die Gewinne mit den Rohstoffpreisen steigen und fallen.
+- Bei Diversifikation als Motiv soll eine zyklische Firma antizyklische oder wenigstens nichtzyklische Firmen kaufen, um den vollen Nutzen zu ziehen.
+- Die geringere Gewinnvarianz aus verschieden zyklischen, nicht hoch korrelierten Geschäften erhöht den Firmenwert nicht, solange die Kapitalstruktur unverändert bleibt, weil die Varianzsenkung firmenspezifisches Risiko ist.
+- Eine zyklische Firma weist im Abschwung gedrückte und im Boom hohe Gewinne aus. Keines von beiden trifft notwendig die wahre Ertragskraft.
+- Ist die Ursache vorübergehend, wird der laufende Gewinn durch einen normalisierten Wert ersetzt, geschätzt aus der Historie der Firma oder aus Branchenschnitten, und die Firma auf dieser Basis bewertet. Das ist der einfachste Weg.
+- Unterstellt wird, dass die Gewinne schnell auf ein normales Niveau zurückkehren und dass wenig verloren geht, wenn man diese Rückkehr sofort annimmt.
 
 ## Funktionsweise
 
+- Drei Wege für Rohstoff- und natürliche Ressourcenfirmen, einschließlich Holz und Landwirtschaft: die künftigen Preise und damit den Zyklus prognostizieren, wobei Terminmarktpreise als Prognose dienen können; einen über den Zyklus gemittelten Preis verwenden; oder die laufende Förderung zum heutigen Preis bewerten und den Wert der Option addieren, bei höheren Preisen mehr und bei niedrigeren weniger zu fördern.
+- Die Zyklen sind schwer vorherzusagen. Ein über längere Zeit vom Durchschnitt abweichender Preis wirft die Bewertung mit dem normalisierten Preis aus der Bahn.
+- Bei einem Ölpreisanstieg sinken die Gewinne aller Fluggesellschaften. Eine Unterbrechung einer gemeinsamen Rohstoffquelle oder ein Preissprung kann einer ganzen Branche negative Gewinne bringen.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- In der zyklischen Industrie sind das Kurs-Gewinn-Verhältnis und das relative Kurs-Gewinn-Verhältnis die meistgenutzten Multiples, oft auf Basis normalisierter Gewinne.
 
 ## Regeln und Kriterien
 
 
 ## Risiken und Grenzen
 
+- Dieselbe Leistung kann je nach Markt verschieden zyklisch sein. Telefondienst gilt in den meisten entwickelten Märkten als nicht diskretionär und in Schwellenmärkten als diskretionär. Ein Durchschnittsbeta aus Telekomfirmen entwickelter Märkte unterschätzt das wahre Beta einer Telekomfirma im Schwellenmarkt.
 
 ## Beispiele
 
 - Paccar, ein großer Hersteller mittlerer und schwerer Lastwagen, hat im zyklischen Lastwagenmarkt über die Zyklen diszipliniert investiert und ist seit mehr als achtzig Jahren profitabel, einschließlich der Großen Rezession 2007 bis 2009.
+- Total SA hat ein volatiles Ergebnis, das vor allem den Ölpreisen folgt, und scheint damit schlecht in das Bild einer stabilen Firma zu passen. Hinter der Rohstoffpreisvarianz ist es ein reifes Unternehmen, und die hohe Dividendenausschüttung bildet diese Stabilität ab.
+- Für Total SA werden Nettogewinn und Dividenden von 2007 bis 2010 gemittelt: durchschnittlicher Nettogewinn 10.697 Millionen Euro, durchschnittliche Dividenden 5.270 Millionen Euro, Ausschüttungsquote 49,28 Prozent. Darauf setzt die Bewertung ein stabiles Wachstum von 2 Prozent.
+- Aracruz, Papier und Zellstoff, 1991 bis 2000: Jahre mit niedrigem oder negativem Gewinn fallen mit Jahren fallender Papierpreise zusammen. Im Mai 2001, nach einem Jahr hoher Preise, wird der operative Gewinn von 666 auf 582 Millionen BR zurückgerechnet, indem der Umsatz mit dem Verhältnis des Durchschnittspreises 1991 bis 2000 zum Preis 2000, 102,58 zu 109,39, angepasst wird.
+- Exxon Mobil 1985 bis 2008: Der operative Gewinn steigt und fällt mit dem durchschnittlichen Ölpreis. 2008 lag der Durchschnittspreis bei 86,55 Dollar je Barrel und der operative Vorsteuergewinn über 60 Milliarden Dollar; im März 2009 war der Preis auf 45 Dollar gefallen.
+- Dana wurde von der globalen Rezession 2008 und 2009 hart getroffen, mit operativen Verlusten von 123 und 141 Millionen Dollar und 2010 nur 3,21 Prozent operativer Marge. Toyota schrieb im letzten Quartal 2008 einen Verlust, Vorbote viel niedrigerer Gewinne im Geschäftsjahr April 2008 bis März 2009.
+- Dalton Motors ist ein Hersteller von Autoteilen in einem zyklischen Geschäft und will Lube & Auto, ein nichtzyklisches und wachstumsstarkes Autoservicegeschäft, allein wegen der Diversifikation kaufen. Der kombinierte Wert gleicht der Summe der Einzelwerte.
 
 ## Unterschiedliche Quellenpositionen
 

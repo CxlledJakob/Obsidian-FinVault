@@ -138,6 +138,13 @@ aktualisiert: 2026-11-29
 - Die Zugehörigkeit zum Größendezil wird zu Jahresbeginn festgelegt und das Jahr über gehalten, die Renditen werden mit der Marktkapitalisierung zu Monatsbeginn gewichtet, und bei fehlender Rendite fällt die Firma im laufenden und im folgenden Monat aus dem Portfolio. Weil die Abschläge zum Freitagsschluss gelten, werden Markt- und Dezilrenditen auf genau diese Tage gerechnet. Mit vollen Monatsrenditen werden die Ergebnisse etwas schwächer, der Koeffizient der Abschlagsänderung bleibt aber in allen Dezilen zweiseitig auf dem 1-Prozent-Niveau signifikant, außer in Dezil 9 auf dem 2-Prozent-Niveau.
 - Die Koeffizienten der Abschlagsänderung sind monoton in der Portfoliogröße und wechseln bei den größten Firmen das Vorzeichen.
 - Dieselbe Regression mit der Abschlagsänderung von TRICON statt des wertgewichteten Index, Tabelle 3.5, Juli 1965 bis Dezember 1985, 241 Beobachtungen, bleibt im Vorzeichenmuster ähnlich, die Schätzungen liegen aber näher bei null. Dezil 1 hat den Koeffizienten −0,0026 (t-Wert −2,74) und das Marktbeta 1,263 (t-Wert 17,52), Dezil 10 den Koeffizienten +0,0005 (t-Wert 2,94) und das Beta 0,916 (t-Wert 69,80). Die Differenz Dezil 1 minus Dezil 10 hat den Koeffizienten −0,0031 (t-Wert −2,85) und das Marktbeta 0,347 (t-Wert 4,20).
+- Im Arbitrage-Pricing-Modell und im Multifaktormodell ist für jeden Faktor ein eigenes Beta der Anlage zu messen. Die drei Schätzwege, historische Marktpreise, Fundamentaldaten und Bilanzdaten, lassen sich auf diese Modelle übertragen, nicht nur auf das CAPM.
+- Im CAPM ist die erwartete Rendite der risikolose Satz plus das eine Beta mal die Risikoprämie. In den Mehrfaktormodellen tritt an die Stelle dieses einen Produkts die Summe der Faktorbeiträge.
+- Das R² einer Einfaktorregression gegen einen Marktindex schätzt nur den Anteil des Risikos, der auf diesen einen Marktfaktor entfällt. Der Rest gilt als firmenspezifisch.
+- Lambda misst die Exposure einer Firma gegenüber dem Länderrisiko getrennt vom Beta gegenüber dem übrigen Marktrisiko. Die erwartete Rendite ist der risikofreie Satz plus Beta mal die reife Aktienrisikoprämie plus Lambda mal die Länderprämie. Das ist ein Zweifaktormodell.
+- Im Arbitrage-Pricing- und im Multifaktormodell ist die erwartete Rendite der langfristige Staatsanleihesatz plus die Summe von Faktorbeta mal Faktorprämie. Das Faktorbeta kommt aus historischen Daten oder aus Fundamentaldaten, die Faktorprämie aus historischen Daten.
+- Dieselben drei Bestimmungsgrößen, Geschäftsart, operativer Hebel und finanzieller Hebel, lassen sich für die Faktorbetas dieser Modelle verwenden, nicht nur für das CAPM-Beta.
+- Die Länderexposur hängt an fast jedem Betriebsteil: Standort der Fabriken, Kunden, Währung der Verträge und das Management des Wechselkursrisikos. Vieles davon ist intern und von außen nicht sichtbar.
 
 ## Funktionsweise
 
@@ -154,6 +161,9 @@ aktualisiert: 2026-11-29
 - Harry Markowitz definierte 1952 effiziente Portfolios als jene mit der höchsten erwarteten Rendite bei gegebenem Risiko, der Volatilität, oder dem niedrigsten Risiko bei gegebener erwarteter Rendite, und nannte die Methode Mean-Variance-Optimization.
 - Vor MVO gab es keinen quantitativen Weg, erwartete Rendite, Volatilität und Korrelation gleichzeitig für optimale Portfoliokombinationen zu nutzen.
 - Ein Portfolio aus 1.000 Assets würde 550.000 Kovarianzen verlangen; Anfang bis Mitte der 1960er entstand deshalb das CAPM als vereinfachte Alternative, eine lineare Regression der Überschussrendite auf die Markt-Überschussrendite.
+- Der einfachste Lambda-Schätzer ist der Erlösanteil der Firma in einem Land geteilt durch den Erlösanteil der durchschnittlichen Firma dieses Landes. Embraer 2008 etwa 9 Prozent aus Brasilien, durchschnittliche brasilianische Firma 60 Prozent, Lambda 0,15. Weitere riskante Schwellenmärkte im restlichen Umsatz verlangen eigene Lambdas.
+- Der zweite Weg regressiert die Aktienrendite auf die Länderanleihe. Die Anleiherendite bildet die Änderung des Länderrisikos ab: die Kurse steigen, wenn das Länderrisiko sinkt, und fallen, wenn es steigt. Die Steigung misst, wie sensibel der Aktienkurs auf diese Wahrnehmung reagiert.
+- Embraer gegen die dollardenominierte brasilianische Staatsanleihe 2006 bis 2008: Steigung 0,27. Die Aktienrendite bewegte sich um 0,27 Prozent je 1 Prozent Änderung der Anleiherendite. Mit diesem Lambda, Beta 0,88, Treasury 3,8 Prozent, reifer Prämie 4 Prozent und Länderprämie 3,66 Prozent folgen Dollar-Eigenkapitalkosten von 8,31 Prozent.
 
 ## Voraussetzungen
 
@@ -163,6 +173,8 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Lambda lohnt sich in zwei Fällen. Erstens Schwellenländerfirmen mit überproportionalen Erlösen in entwickelten Märkten, etwa Tata Consulting Services und Embraer mit weniger als 10 Prozent Inlandserlös; ihre Lambdas gegen den Heimatmarkt sollen niedrig sein. Zweitens Firmen entwickelter Märkte mit großen Erlösen aus riskanten Schwellenmärkten, etwa Nestlé und Coca-Cola in Asien und Lateinamerika. Nicht Auslandserlös an sich ist das Problem, sondern Erlös aus Märkten mit erheblichem politischem und wirtschaftlichem Risiko.
+- Liegt die Erlösverteilung nahe an der der anderen Firmen im Markt, kann das Beta als Risikomaß genügen. Der Nutzen eines Lambda wird oft vom Schätzfehler überdeckt, weil Produktionsorte und Absicherung über Derivate oder klassische Versicherung meist fehlen oder unvollständig sind.
 
 ## Risiken und Grenzen
 

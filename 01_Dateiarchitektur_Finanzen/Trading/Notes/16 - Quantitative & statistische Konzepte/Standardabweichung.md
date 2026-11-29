@@ -181,6 +181,34 @@ aktualisiert: 2026-11-29
 - Operating Leverage und Asset-Turnover-Risiko können die Chance großer und sehr schlechter Renditen zugleich erzeugen. Die Standardabweichung der Rendite erfasst dann nicht alle Aspekte des Risikos.
 - In der Analystenumfrage von 1985 ist die Gewinnvariabilität die vergangene Standardabweichung des Kurs-Gewinn-Verhältnisses. Ihre Korrelation mit dem wahrgenommenen Risiko beträgt 0,48.
 - Die Recovery Rates ausgefallener Staatsanleihen im Moody's-Datensatz 1983 bis 2006 haben ein Mittel von 55 Prozent und eine Standardabweichung von 24 Prozent. Das widerlegt die übliche Annahme einer Recovery von 40 Prozent nicht.
+- Die Streuung der tatsächlichen Renditen um die erwartete Rendite wird durch die Varianz oder die Standardabweichung gemessen. Je größer die Abweichung, desto größer die Varianz.
+- Bei normalen Verteilungen steht die Standardabweichung für die Gefahr und die erwartete Rendite für die Chance. Bei gleicher Standardabweichung wählt ein rationaler Anleger die höhere erwartete Rendite.
+- Folgen die Preise einer Power-Law-Verteilung, hört die Standardabweichung auf, ein gutes Risikomaß und eine gute Basis für Wahrscheinlichkeiten zu sein. Volatilität und Beta unterschätzen dann das Risiko großer Bewegungen.
+- Eine Normalverteilung mit 15 Prozent Jahresstandardabweichung und 10 Prozent Durchschnitt erwartet eine Rendite über 40 Prozent nur einmal in 44 Jahren, über 55 Prozent einmal in 740 Jahren und über 85 Prozent einmal in 3,5 Millionen Jahren. Die Schwellen werden tatsächlich viel häufiger überschritten.
+- Die jährliche Standardabweichung der US-Aktienkurse von 1926 bis 2010 beträgt 20 Prozent. Der Standardfehler der historischen Risikoprämie ist diese Standardabweichung geteilt durch die Wurzel der Jahre: 5 Jahre 8,94 Prozent, 10 Jahre 6,32 Prozent, 25 Jahre 4,00 Prozent, 50 Jahre 2,83 Prozent.
+- Die Standardabweichungen der Tabelle 7.4, 1970 bis 2010, Aktien minus langfristige Staatsanleihen, reichen von 15,5 Prozent für die Welt und die Welt ohne USA bis 32,8 Prozent für Japan. Weitere Werte: Australien 19,8, Belgien 21,4, Kanada 18,2, Dänemark 17,2, Finnland 30,3, Frankreich 22,9, Deutschland 28,4, Irland 19,8, Italien 29,6, Niederlande 22,2, Neuseeland 18,1, Norwegen 28,0, Südafrika 19,6, Spanien 20,8, Schweden 22,3, Schweiz 17,6, Großbritannien 17,0, USA 20,5 Prozent.
+- Die relative Standardabweichung eines Landes ist seine Standardabweichung geteilt durch die US-Standardabweichung. Mal der US-Prämie ergibt sie die gesamte Aktienrisikoprämie des Landes.
+- Die Uneinigkeit der Analysten wird an der Standardabweichung der Wachstumsprognosen gemessen. Givoly und Lakonishok (1984) fanden die Streuung der Gewinne mit anderen Risikomaßen wie dem Beta korreliert und als guten Prädiktor erwarteter Renditen.
+- Für die Verteilung eines Multiples beginnt man mit Durchschnitt und Standardabweichung. Bei schiefen Multiples ist der Median repräsentativer, und Mittelwert wie Standardabweichung sind die Kennzahlen, die Ausreißer am stärksten beeinflussen.
+- Dienste deckeln Ausreißer, etwa indem jedes Kurs-Gewinn-Verhältnis über 500 auf 500 gesetzt wird. In der US-Verteilung vom Januar 2011 wurde ein KGV über 200 auf 200 gesetzt, gerade damit Ausreißer Mittelwert und Standardabweichung nicht dominieren.
+- In der Getränkeregression 2001 geht die Standardabweichung der Aktienkurse mit dem Koeffizienten minus 63,98 ein: Höhere Kursschwankung senkt das prognostizierte KGV. Die durchschnittliche Standardabweichung des Sektors betrug 33,30 Prozent, die Spanne reichte von 20,58 Prozent bei Coca-Cola Bottling bis 62,45 Prozent bei Hansen Natural.
+- Für Coca-Cola mit 35,51 Prozent Standardabweichung und 19 Prozent erwartetem Wachstum lautet das prognostizierte KGV 20,87 minus 63,98 mal 0,3551 plus 183,24 mal 0,19 gleich 32,97.
+- Die üblichen Verfahren für Beta und Standardabweichung brauchen Marktpreise des Eigenkapitals. Die fehlen bei Privatfirmen.
+- Die Standardabweichung des Eigenkapitalwerts der Privatfirma misst das Gesamtrisiko. Geteilt durch die Standardabweichung des Marktindex ist sie das Total Beta, eine relative Standardabweichung.
+- Das Marktbeta ist die Korrelation mal dieser Firmenstandardabweichung, geteilt durch die Marktstandardabweichung. Der Zähler ist der marktbezogene Teil der Streuung.
+- Bottom-up-Betas haben niedrige Standardfehler, weil über viele Firmen gemittelt wird.
+- Die Standardabweichung verbriefter Immobilien, der REITs, liegt deutlich über der Standardabweichung der anderen Immobilienreihen.
+- Gutachtenbasierte Rendite-Reihen können die wahre Volatilität des Marktes unterzeichnen.
+- Die Datendatei optvar.xls fasst Standardabweichungen des Firmenwerts und des Eigenkapitalwerts nach Branchengruppen in den USA zusammen.
+- Bei symmetrischen Wahrscheinlichkeiten hängen die Auf- und Abwärtsbewegungen eines multiplikativen Binomialprozesses von der annualisierten Varianz und von dt ab. dt ist 1 geteilt durch die Zahl der Perioden je Jahr, und die prozentuale Sprunggröße bleibt von Periode zu Periode gleich.
+- In der Monte-Carlo-Simulation werden bei einer Normalverteilung Mittelwert und Standardabweichung als Parameter vorgegeben. Als Optionsinput dient die Standardabweichung der Verteilung der Projektbarwerte über die Zeit, nicht die Standardabweichung von Jahresgewinn oder Jahres-Cashflow und nicht die Streuung des Marktpotenzials zu einem einzigen Zeitpunkt.
+- Die risikoneutrale Ausfallwahrscheinlichkeit und der Default Spread steigen sehr schnell, wenn die Standardabweichung des Firmenwerts zunimmt.
+- In der finanziellen Not werden Aktien- und Anleihepreise volatiler, und die firmeneigene Schätzung von Aktien- und Anleihevarianz kann in die Irre führen. Zuverlässiger ist oft die durchschnittliche Varianz der Firmenwerte anderer Firmen der Branche, etwa aller gehandelten Stahlfirmen für einen tief notleidenden Stahlwert.
+- Mit den Home-Depot-Inputs und 6 Prozent risikolosem Satz beträgt der Optionswert 0,02277. Die Standardabweichung von ln des Reinvestitionsbedarfs, die in diese Inputs eingeht, ist 22,36 Prozent.
+- Neben dem Erwartungswert von 69,59 Dollar je Aktie schätzt die Exxon-Simulation eine Standardabweichung dieses Wertes und eine Gliederung der Werte nach Perzentilen.
+- Die Standardabweichung der simulierten Werte als Risikomaß zu verwenden, während schon mit einem risikoadjustierten Satz abgezinst wurde, zählt das Risiko doppelt.
+- Im Beispiel haben zwei Assets denselben simulierten Erwartungswert von 100. Asset A ist mit 12 Prozent abgezinst und hat 15 Prozent Standardabweichung, Asset B ist mit 15 Prozent abgezinst und hat 21 Prozent Standardabweichung.
+- Zwischen zwei gleich unterbewerteten Aktien kann die Aktie mit der weniger volatilen Verteilung des Wertes als die bessere Anlage gelten.
 
 ## Funktionsweise
 
@@ -206,6 +234,8 @@ aktualisiert: 2026-11-29
 - Sind die Logrenditen iid normal mit Mittel µ und Varianz σ², ist die Varianz der einfachen Rendite exp(2µ + σ²) mal [exp(σ²) − 1]; die Standardabweichung ist die positive Quadratwurzel dieser Varianz.
 - Sind m1 und m2 Mittelwert und Varianz der einfachen Rendite, ist die Varianz der zugehörigen Logrendite ln[1 + m2/(1 + m1)²].
 - D-Dach, die Diagonalmatrix der Stichproben-Standardabweichungen der Komponenten, skaliert die geschätzte Kreuzkovarianz zur geschätzten Kreuzkorrelation.
+- Das Black-Scholes-Modell verlangt zeitlich konsistente Inputs; die eingegebene Standardabweichung der ln(Aktienkurse) muss annualisiert sein.
+- Ist die Varianz der ln(Aktienkurse) geschätzt, lassen sich die Auf- und Abwärtsfaktoren des Binomialbaums daraus bilden: u = Exp[(r − σ²/2)(T/m) + √(σ² T/m)] und d = Exp[(r − σ²/2)(T/m) − √(σ² T/m)], mit T als Optionslaufzeit und m als Zahl der Teilperioden.
 
 ## Voraussetzungen
 
@@ -235,6 +265,8 @@ aktualisiert: 2026-11-29
 - Bei zwei Standardabweichungen, 2N, sind es rund 2 Prozent, 2,3 von 100 Tagen oder einmal alle 43,5 Tage.
 - Abbildung 2.1 zeigt eine Normalverteilung von minus 3 Sigma bis plus 3 Sigma und die Wahrscheinlichkeit von 2N.
 - Der Verlust jenseits des VaR soll zeigen, was in Bewegungen von drei Standardabweichungen verloren werden kann. Dafür werden im 500-Tage-Backtest der Durchschnitt der fünf schlechtesten Tage und der schlechteste Tag angesehen.
+- Im Getränkesektor geht die annualisierte Standardabweichung der Aktienkurse über die vorangegangenen zwei Jahre als Risikomaß in die PEG-Regression ein: PEG gleich 3,61 minus 2,86 mal erwartetes Wachstum minus 3,38 mal Standardabweichung. Der Koeffizient der Standardabweichung ist negativ.
+- Hansen Natural hat eine Standardabweichung von 62,45 Prozent, fast das Doppelte des Sektors, und ein PEG von 0,57. Das höhere Risiko kann neben dem höheren Wachstum von 17 Prozent ein niedrigeres PEG erklären. Die Regression prognostiziert für diese Standardabweichung und dieses Wachstum ein PEG von 1,01.
 
 ## Regeln und Kriterien
 
@@ -251,6 +283,9 @@ aktualisiert: 2026-11-29
 ## Risiken und Grenzen
 
 - Die Sharpe Ratio teilt durch die Standardabweichung des Portfolios und unterstellt eine Normalverteilung. Das nennt der Text ihr größtes Problem.
+- Die Standardfehler sind wahrscheinlich unterschätzt, weil sie unkorrelierte Jahresrenditen unterstellen. Bei Korrelation über die Zeit wird der Standardfehler deutlich größer.
+- Illiquide Schwellenmärkte können trotz hohem Risiko niedrige Standardabweichungen haben; die Prämie wird dann unterschätzt. Außerdem ist die US-Größe eine Dollar-Standardabweichung und die indonesische eine Rupien-Standardabweichung, solange nicht beide in derselben Währung gemessen werden.
+- Siegel (Stocks for the Very Long Run, 2007) findet, dass die Standardabweichungen der Aktienmärkte mit dem Zeithorizont tendenziell sinken.
 
 ## Beispiele
 
@@ -333,6 +368,30 @@ aktualisiert: 2026-11-29
 - Gold in Pfund hat am selben Tag 80 Basispunkte im Mittel und 140 Basispunkte Standardabweichung. Die genannte Ein-Standardabweichungs-Spanne ist minus 60 bis plus 220 Basispunkte.
 - Die Stichprobe umfasst sechs Beobachtungen. Die kleine Stichprobe kostet Genauigkeit und kann trotzdem nützlich sein.
 - Gilts in dieser Query sind in Basispunkten der Änderung notiert, nicht in Prozent.
+- Cisco, Wochenkurse des Vorjahres: wöchentliche Standardabweichung 11,23 Prozent, angegebene annualisierte Standardabweichung 81 Prozent; bei 81 Prozent ist der Call 1,87 Dollar wert, die implizite Standardabweichung zum Marktpreis von 2 Dollar beträgt 85,40 Prozent.
+- Weitere angegebene annualisierte Standardabweichungen der ln(Aktienkurse): AT&T 60 Prozent, Avatek 93 Prozent, Microsoft auf historischen Daten 30 Prozent, Merck 20 Prozent, Go Video 60 Prozent, NYSE Composite 15 Prozent.
+- Ein Asset zu 30 Dollar mit annualisierter Standardabweichung 40 Prozent und risikolosem Satz 5 Prozent, Jahresschritte über vier Jahre, ergibt u = 1,4477 und d = 0,6505, einen Aufwärtspreis von 43,43 Dollar und einen Abwärtspreis von 19,52 Dollar.
+- US-Prämie 4,31 Prozent, US-Standardabweichung 20 Prozent, indonesische Aktien 35 Prozent: gesamte Prämie Indonesien 4,31 mal (35/20) gleich 7,54 Prozent, Länderprämie 3,23 Prozent.
+- Brasilien Januar 2011: annualisierte Standardabweichung des Aktienindex über die zwei vorangegangenen Jahre 17,65 Prozent, der dollardenominierten brasilianischen Staatsanleihe 7,32 Prozent. Länderprämie 2,00 Prozent mal (17,65/7,32) gleich 4,82 Prozent.
+- Motorola 1994 bis 1999, Standardabweichung der jährlichen prozentualen Änderungen: Umsatz 8,61 Prozent, EBITDA 41,56 Prozent, EBIT 141,78 Prozent, Nettogewinn 143,88 Prozent.
+- Der Abstand von arithmetischem und geometrischem Mittel ist bei EBIT und Nettogewinn viel größer als bei Umsatz und EBITDA, weil operatives Ergebnis und Nettogewinn mit Standardabweichungen über 140 Prozent am volatilsten sind.
+- Annualisierte Standardabweichungen der Aktienkurse über zwei Jahre im Getränkesektor, von niedrig nach hoch: Coca-Cola Bottling 20,58 Prozent, Molson 21,88 Prozent, Anheuser-Busch 22,92 Prozent, Corby 23,66 Prozent, Chalone 24,08 Prozent, Andres Wines 24,70 Prozent, Todhunter 25,74 Prozent, Brown-Forman 29,43 Prozent, Coors 29,52 Prozent, PepsiCo 31,35 Prozent, Coca-Cola 35,51 Prozent, Boston Beer 39,58 Prozent, Whitman 44,26 Prozent, Mondavi 45,84 Prozent, Coca-Cola Enterprises 51,34 Prozent, Hansen Natural 62,45 Prozent.
+- Der Standardfehler des Fundamental Betas von InfoSoft beträgt 0,21. Die Spanne bei 67 Prozent Wahrscheinlichkeit läuft von 1,09 bis 1,51. Das R-Quadrat der zugrunde liegenden Regression beträgt 9,3 Prozent, die Prognosen haben große Standardfehler.
+- Tabelle 26.1, arithmetisches Mittel, Standardabweichung und geometrisches Mittel: Aktien 1928 bis 2010 11,31 Prozent, 20,21 Prozent und 9,32 Prozent; zehnjährige Treasury Bonds 5,28 Prozent, 7,74 Prozent und 5,01 Prozent; Dreimonats-Treasury-Bills 3,70 Prozent, 3,04 Prozent und 3,66 Prozent; Baa-Unternehmensanleihen 6,15 Prozent, 9,66 Prozent und 5,85 Prozent.
+- Equity-REITs 1971 bis 2010: arithmetisches Mittel 11,87 Prozent, Standardabweichung 21,64 Prozent, geometrisches Mittel 9,51 Prozent; Mortgage-REITs 9,36 Prozent, 30,56 Prozent und 4,97 Prozent; alle REITs 13,75 Prozent, 18,94 Prozent und 12,01 Prozent.
+- Gewerbeimmobilien des NCREIF 1978 bis 2010 auf Gutachtenbasis: 9,22 Prozent, 8,21 Prozent und 8,90 Prozent; Wohnimmobilien von Case und Shiller 1987 bis 2010 auf Transaktionspreisen: 3,28 Prozent, 7,51 Prozent und 3,01 Prozent; Farmland des NCREIF 1978 bis 2010: 11,24 Prozent, 7,44 Prozent und 10,66 Prozent.
+- Mei und Moses, Mittel und Standardabweichung der Kunst- gegen die Aktienrenditen: 1875 bis 2010 Kunst 4,63 Prozent bei 44,30 Prozent Standardabweichung, Aktien 8,02 Prozent bei 17,79 Prozent; 1910 bis 2010 Kunst 5,67 Prozent bei 28,40 Prozent, Aktien 7,79 Prozent bei 19,09 Prozent; 1960 bis 2010 Kunst 9,49 Prozent bei 17,10 Prozent, Aktien 11,10 Prozent bei 17,06 Prozent.
+- In den vergangenen 50 Jahren ist die Volatilität der Kunstrenditen gesunken, was daran liegen kann, dass es mehr Transaktionen gab als in früheren Zeiträumen.
+- Die Simulation in Illustration 28.1 ergibt eine Standardabweichung von 42 Prozent im Barwert der Cashflows bei einem Erwartungswert von 33,5 Millionen Dollar. Die Varianz ist 0,1764.
+- Bei jährlichen Binomialschritten, 42 Prozent Standardabweichung, 5 Prozent risikolosem Satz und 20 Prozent Dividendenrendite sind die Faktoren u gleich 1,1994 und d gleich 0,5178. Der Aufwärtswert ist 33,5 mal 1,1994 gleich 40,179 Millionen Dollar, der Abwärtswert 33,5 mal 0,5178 gleich 17,345 Millionen. 17,345 Millionen, die um 19,94 Prozent wachsen, treffen denselben Knoten wie 40,179 Millionen nach einem Rückgang um 48,22 Prozent.
+- Für Ambev wird die durchschnittliche Standardabweichung der Firmenwerte kleiner börsennotierter US-Getränkefirmen, 35 Prozent, als Proxy für die Standardabweichung der Expansionsoption verwendet. Bei 5 Prozent risikolosem Satz folgen daraus u gleich 1,4032 und d gleich 0,6968.
+- Bei börsennotierten Datenbankfirmen beträgt die annualisierte Standardabweichung des Firmenwerts 50 Prozent. Dieser Wert ist der Volatilitätsinput für die Expansionsoption von Secure Mail.
+- Bei Home Depot beträgt die Standardabweichung von ln des Reinvestitionsbedarfs 22,36 Prozent. Die Varianz wird als (0,2237) zum Quadrat gleich 0,05 angesetzt.
+- Airbus schätzt die Varianz der Abbruchoption per Monte-Carlo-Simulation und erhält eine Standardabweichung des Projektwerts von 25 Prozent.
+- In der Basisillustration ist die Standardabweichung des Assetwerts 40 Prozent, die Varianz 0,16. Wird der Firmenwert festgehalten und die Standardabweichung erhöht, steigen der Eigenkapitalwert und der Zins auf die Schuld.
+- Das riskante Projekt hebt die Standardabweichung auf 50 Prozent und die Varianz auf 0,25. Das Eigenkapital steigt von 75,94 auf 77,71 Millionen Dollar, obwohl der Firmenwert um 2 Millionen fällt.
+- Eurotunnel: logarithmische Standardabweichung des Aktienpreises 41 Prozent, der Anleihe 17 Prozent. Daraus wird die Varianz des Firmenwerts 0,0335. Die Datendatei optvar.xls fasst Standardabweichungen von Eigenkapital und Firmenwert nach Branchen für US-Firmen zusammen.
+- Ein Simulationsbeispiel setzt das Umsatzwachstum normalverteilt an, mit einem Erwartungswert von 15 Prozent und einer Standardabweichung von 10 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

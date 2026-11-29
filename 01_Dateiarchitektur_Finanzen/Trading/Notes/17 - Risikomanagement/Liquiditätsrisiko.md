@@ -20,6 +20,7 @@ aktualisiert: 2026-11-29
 
 - Illiquidität ist in diesem Text ein Risiko, zu dem eine Prämie gehört.
 - Liquiditätsrisiko ist das Risiko, zu einem vom inneren Wert abweichenden Preis handeln zu müssen, weil es an Handelspartnern mangelt. Es ist neben dem Marktineffizienzrisiko eine der zwei Formen des Preisrisikos.
+- Der Float ist die Zahl der handelbaren Aktien. Er wird geschätzt, indem man von den ausstehenden Aktien die Bestände von Insidern und von Eigentümern mit 5 Prozent oder mehr sowie die Rule-144-Aktien abzieht. Rule 144 bezeichnet eingeschränkte Aktien, die nicht gehandelt werden dürfen.
 
 ## Kernaussagen
 
@@ -112,6 +113,33 @@ aktualisiert: 2026-11-29
 - Roll (1989) untersucht das Ausmaß des Aktiencrashs von 1987 in mehreren Ländern und findet keine Evidenz, dass Länder mit Regeln zur Begrenzung von Preisbewegungen kleinere Crashs erlebten.
 - Zusammenbrüche der Wertpapierpreise lassen die Beleihungswerte zusammenbrechen und können höchst ineffiziente Liquidationen nach sich ziehen.
 - Zu den Politiken, die Kurse stabilisieren oder festsetzen sollen, gehören feste Wechselkurse, staatliche Aktienkäufe wie durch das japanische Finanzministerium in den 1990ern und die Hong Kong Monetary Authority 1998, Handelsstopps und Circuit Breaker (Greenwald und Stein 1988) sowie Transaktionssteuern gegen übermäßige Volatilität, praktiziert in manchen europäischen Ländern und gefordert von Summers und Summers (1988).
+- Kurzfristiges Liquiditätsrisiko entsteht vor allem daraus, den laufenden Betrieb zu finanzieren. Zahlt die Firma ihre Lieferanten, bevor sie selbst bezahlt wird, fehlt Cash, und die Lücke wird meist mit kurzfristigem Kredit geschlossen.
+- Die zwei häufigsten Maße des kurzfristigen Liquiditätsrisikos sind die Current Ratio und die Quick Ratio.
+- Eine Current Ratio unter 1 zeigt mehr im nächsten Jahr fällige Pflichten als Vermögen, das zu Cash werden kann. Die herkömmliche Schwelle liegt bei 2 oder mehr. Eine sehr hohe Ratio kann bedeuten, dass die Firma das Lager nicht abbaut, und bindet Cash im Nettoumlaufvermögen.
+- Die Current Ratio lässt sich um den Berichtsstichtag so steuern, dass Sicherheit vorgetäuscht wird. Steigen Umlaufvermögen und kurzfristige Verbindlichkeiten um denselben Betrag, fällt die Ratio, wenn sie über 1 lag, und steigt, wenn sie unter 1 lag.
+- Je länger die erforderliche Finanzierungsdauer aus Forderungs- und Lagertagen abzüglich der Tage der Lieferantenverbindlichkeiten, desto größer das kurzfristige Liquiditätsrisiko.
+- Bilanzielle Risikomaße zielen auf das Ausfallrisiko fester Pflichten wie Zins und Tilgung, nicht auf die Varianz der Aktienrenditen um die erwartete Rendite. Eine unverschuldete Firma mit positiven Gewinnen und wenigen festen Pflichten gilt bilanziell als risikoarm, auch wenn ihre Gewinne unvorhersagbar sind.
+- Die Maße sind statisch: die Quoten beruhen fast immer auf einer einzigen Periode aus Gewinn- und Verlustrechnung und Bilanz.
+- Eventualverbindlichkeiten, die ein Risiko absichern, werden ignoriert, weil die Pflicht durch Vorteile an anderer Stelle ausgeglichen wird. Das setzt einen kompetent aufgesetzten Hedge voraus. Ein schlampiger Hedge kann Geld kosten. Verluste aus angeblich abgesicherten Derivaten haben das FASB dazu gebracht, die Offenlegung dieser Derivate zu verlangen.
+- Sehr riskante Schwellenmärkte können niedrige Standardabweichungen ihrer Aktienmärkte haben, weil die Märkte illiquide sind. Eine Länderprämie aus der relativen Standardabweichung unterschätzt das Aktienrisiko in diesen Märkten.
+- Unternehmensanleihen sind oft illiquide. Ihre Zinssätze müssen nicht den aktuellen Marktsätzen entsprechen. Für Default Spreads soll die Stichprobe deshalb die liquidesten Anleihen mit möglichst wenigen Sonderrechten treffen.
+- Der Zinsdurchschnitt einer Ratingklasse kann nach Handelsvolumen gewichtet werden. Liquidere Anleihen erhalten mehr Gewicht als weniger liquide.
+- Der Nontrading-Bias entsteht, weil Renditen in Zeiten ohne Handel null sind, auch wenn der Markt sich deutlich bewegt hat. Das senkt die Korrelation mit dem Markt und das Beta. Kleine Firmen handeln öfter nicht; ihre Betas aus Tagesrenditen sind nach unten verzerrt.
+- Wochen- oder Monatsrenditen mindern den Nontrading-Bias deutlich. Dimson (1979) sowie Scholes und Williams (1977) bieten statistische Korrekturen.
+- Wo die Liquidität begrenzt ist, wie bei vielen Aktien in Schwellenmärkten, sind Betas aus kurzen Renditeintervallen noch stärker verzerrt. Tages- oder sogar Wochenrenditen liefern dort keine guten Maße des wahren Marktrisikos.
+- Bei dünn gehandelten Aktien ist der Float klein relativ zu den ausstehenden Aktien. Wer schnell verkaufen will, bewegt den Preis, und der Preiseinfluss steigt mit der Größe des Pakets.
+- Anleger mit längerem Horizont und geringerem Bedarf, Bestände schnell in Kasse zu verwandeln, haben ein kleineres Illiquiditätsproblem als Anleger mit kurzem Horizont und hohem Kassebedarf.
+- Wer damit rechnen muss, dünn gehandelte Aktien schnell in Kasse verwandeln zu müssen, sollte vor großen Positionen deutlich größere Abschläge auf den Wert verlangen.
+- Traditionelle Risikomaße unterstellen, alle Vermögenswerte seien liquide oder Liquiditätsunterschiede spielten keine Rolle; Immobilien sind oft weniger liquide als Finanzaktiva, Transaktionen seltener, Transaktionskosten höher und Käufer und Verkäufer weniger zahlreich, und geringere Liquidität wird als höheres Risiko argumentiert.
+- Der Zusammenhang von Illiquidität und Risiko hängt vom Zeithorizont ab: ein langfristiger Halter kümmert sich weniger um Liquidität als jemand mit unsicherem Horizont oder kurzer Handelsabsicht.
+- Immobilien sind in Boomphasen mit steigenden Preisen viel liquider als in Rezessionen mit gedrückten Preisen.
+- Statt fehlende Liquidität als zusätzlichen Risikofaktor in den Diskontsatz einzubauen, lässt sich der illiquide Vermögenswert bewerten, als wäre er liquide, und danach ein Illiquiditätsabschlag ansetzen, der von Anleger und konjunktureller Lage zum Bewertungszeitpunkt abhängt.
+- Viele Märkte für Vermögenswerte ohne Cashflow sind weder liquide noch öffentlich; viele Transaktionen sind privat, und die gemeldeten Preise sind deshalb unzuverlässig.
+- Der Kunstmarkt ist wenig liquide und hat relativ wenige Transaktionen; der jüngste Verkauf eines Picasso kann drei Jahre zurückliegen, und seither kann sich auf dem Kunstmarkt viel geändert haben.
+- Bei Kunst und Sammlerstücken sind deutlich höhere Transaktionskosten zu erwarten als bei Finanzanlagen, besonders am oberen Ende des Marktes.
+- In den vergangenen 50 Jahren sind die Renditen von Kunst weniger volatil geworden, was daran liegen kann, dass es in diesem Zeitraum mehr Transaktionen gab als früher.
+- Weil eine Realoption nicht leicht handelbar ist, kann nach der Bewertung ein Illiquiditätsabschlag angesetzt werden, analog zu dem Abschlag bei der Bewertung privater Firmen.
+- Bei Optionen auf nicht gehandelte Assets lässt sich das Replikationsportfolio praktisch nicht handeln. Preise können deshalb stark vom auf dem Papier konstruierten Wert abweichen.
 
 ## Funktionsweise
 
@@ -129,12 +157,15 @@ aktualisiert: 2026-11-29
 
 - Das konkrete Krisensignal kann nach Kindleberger der Zusammenbruch einer Bank sein, eine zu straff gespannte Firma oder die Aufdeckung eines Schwindels.
 - Eine degenerierte Panik endet unter anderem, wenn ein Lender of Last Resort eingreift. Treten Käufer der letzten Instanz auf, sollte der Anleger an sie verkaufen.
+- Standardabweichungen aus Märkten mit sehr unterschiedlicher Marktstruktur und Liquidität lassen sich schlecht vergleichen. Die relative-Standardabweichungs-Methode scheitert dort, wo Illiquidität die gemessene Volatilität drückt.
 
 ## Beispiele
 
 - Bei Fruit of the Loom betrug der operative Cashflow in den neun Monaten bis zum 2. Oktober 1999 minus 304,7 Millionen Dollar, gegen plus 24,2 Millionen in der Vergleichsperiode. Der Anstieg des Working Capital band 117,0 Millionen.
 - Die Kasse am Periodenende betrug 37,0 Millionen Dollar einschließlich restricted cash. Die kurzfristigen Fälligkeiten langfristiger Schuld lagen bei 650,2 Millionen gegen 270,5 Millionen am 2. Januar 1999. Die kurzfristigen Verbindlichkeiten betrugen 1.036,7 Millionen gegen 616,9 Millionen, das Umlaufvermögen 1.022,9 gegen 894,2 Millionen.
 - Die Vorräte lagen bei 833,5 Millionen Dollar, davon Fertigerzeugnisse 645,2 Millionen, gegen 742,0 und 500,7 Millionen am Januarstichtag. Im Dezember 1999 folgte Chapter 11.
+- Eine junge Firma, die mit 19,05 Dollar je Aktie bewertet ist und bei 17 Dollar notiert, ist unterbewertet. Für einen kurzfristigen Investor kann der Abstand nicht reichen, um ein großes Paket zu nehmen. Ein langfristiger Investor kann denselben Preis als attraktiven Kauf sehen.
+- Junge Firmen können erhebliche Kassenbestände in kurzer Zeit verbrennen, weil der Betrieb Kasse verbraucht statt sie zu erzeugen. Der Kassenbestand des letzten Abschlusses kann, wenn er einige Monate alt ist, stark vom aktuellen Bestand abweichen.
 
 ## Unterschiedliche Quellenpositionen
 

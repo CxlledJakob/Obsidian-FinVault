@@ -171,9 +171,44 @@ aktualisiert: 2026-11-29
 - Auf Einzeltitelebene berücksichtigt das KGV den Leverage nicht. In einem Boom hat eine stärker verschuldete Firma wahrscheinlich einen höheren Gewinn je Aktie, im Abschwung aber ein höheres Insolvenzrisiko.
 - Seit dem Abschwung 2008 kaufen viele Manager Aktien zurück. Das erhöht den Gewinn je Aktie, auch wenn der Rückkauf suboptimal ist, etwa bei zu hohem Kurs-Buchwert. Das macht das KGV künstlich niedrig und substanzarm. Ob das zutrifft, zeigt erst die Zeit.
 - Forward-Schätzungen des Gewinns je Aktie für Aktienindizes liegen meist über dem laufenden Gewinn, weil Firmen wachsen sollen. Genutzt wird der Durchschnitt der Analysten. Wichtig sind die Änderung dieser Erwartungen und das Gewinnwachstum von Jahr zu Jahr.
+- Lässt man neues Eigenkapital als Finanzierungsquelle zu, kann der Nettogewinn stark wachsen, während der Gewinn je Aktie stagniert: die Firma finanziert neue Projekte mit neuen Aktien.
+- Ohne Ausgabe neuer Aktien bleiben die Wachstumsrate des Nettogewinns und die des Gewinns je Aktie gleich und sind die Thesaurierungsquote mal die Eigenkapitalrendite, bei unveränderter Eigenkapitalrendite.
+- Die Betonung der Analysten auf dem Wachstum je Aktie wird zum Problem, wenn das operative Ergebnis prognostiziert werden soll. Die Wachstumsrate des operativen Ergebnisses soll in der Regel unter der des Gewinns je Aktie liegen.
+- Im Steady State des Gordon-Modells können Analysten die erwartete Wachstumsrate der Gewinne anstelle der Dividenden einsetzen und erhalten dasselbe Ergebnis, weil Gewinn und Dividende langfristig gleich schnell wachsen müssen.
+- Die um Rückkäufe erweiterte Wachstumsrate des Gewinns je Aktie ist (1 minus erweiterte Ausschüttungsquote) mal Eigenkapitalrendite.
+- Rückkäufe senken den Buchwert des Eigenkapitals um den Marktwert der zurückgekauften Aktien und können die Eigenkapitalrendite und damit das daraus abgeleitete Wachstum des Gewinns je Aktie stark überzeichnen.
+- Der Gewinn je Aktie im Nenner eines Kurs-Gewinn-Verhältnisses kann vor oder nach außerordentlichen Posten gerechnet werden und eine vergangene oder eine künftige Periode abbilden.
+- Er kann auf der primären oder der voll verwässerten Aktienzahl beruhen.
+- Im Zähler verwenden manche Analysten nicht den aktuellen Kurs, sondern den Durchschnittskurs der letzten sechs Monate oder des letzten Jahres.
+- Das Kurs-Gewinn-Verhältnis ist der Marktpreis je Aktie geteilt durch den Gewinn je Aktie und damit konsistent definiert. Das größte Problem sind die Varianten des Gewinns je Aktie: aktuell, nachlaufend, forward, voll verwässert und primär.
+- Gerade bei wachstums- und risikostarken Firmen weicht das KGV stark davon ab, welcher Gewinn je Aktie benutzt wird. Der Gewinn je Aktie ist dort volatil, der Forward-Gewinn kann deutlich über oder unter dem nachlaufenden liegen, und der nachlaufende deutlich vom aktuellen abweichen.
+- Wachstumsfirmen haben relativ zur Aktienzahl weit mehr Mitarbeiteroptionen ausstehend, deshalb ist der Abstand zwischen verwässertem und primärem Gewinn je Aktie groß.
+- Einheitliche Gewinne je Aktie sind schwer sicherzustellen, weil Firmen durch Zukäufe wachsen und Zukäufe nicht gleich verbuchen. Alle Firmen müssen inzwischen die Purchase-Methode nutzen und den Goodwill als Asset ansetzen, aber der Ermessensspielraum reicht für einen materiellen Unterschied im ausgewiesenen Gewinn und damit im KGV.
+- Der verwässerte Gewinn je Aktie holt die von Managementoptionen gedeckten Aktien in das Multiple, behandelt aber tief im Geld liegende und nur knapp im Geld liegende Optionen als gleichwertig.
+- Firmen haben oft Ermessen, einen Posten als Aufwand oder als Aktivierung zu behandeln, zumindest in der Berichterstattung. Einen Investitionsaufwand sofort als Aufwand zu buchen verschiebt Gewinne zwischen Perioden und bestraft Firmen, die mehr reinvestieren.
+- Firmen, die für Bericht und Steuer verschiedene Regeln nutzen, weisen den Aktionären in der Regel höhere Gewinne aus als dem Fiskus und wirken im Kurs-Gewinn-Vergleich billiger als Firmen ohne diese Trennung.
+- Im Januar 2011 ließ sich von 5.928 US-Firmen ein Current-KGV für 3.316, ein Trailing-KGV für 3.374 und ein Forward-KGV für 2.310 Firmen rechnen. Für die Kennzahlen wurde ein KGV über 200 auf 200 gesetzt, damit Ausreißer Mittelwert und Standardabweichung nicht dominieren. Die ungedeckelten Maxima lagen bei 11.270, 6.680,7 und 717.
+- Die Abhängigkeit des Kurs-Gewinn-Verhältnisses vom laufenden Gewinn macht es anfällig für die Schwankungen des ausgewiesenen Gewinns von Jahr zu Jahr. Für Vergleiche ist ein normalisierter Gewinn oft sinnvoller.
+- Der häufigste Weg der Normalisierung ist ein einfacher Durchschnitt der Gewinne über die Zeit. Bei einer zyklischen Firma wird der Gewinn je Aktie über einen Zyklus gemittelt, und dabei ist die Inflation zu berücksichtigen. Wer für die bewertete Firma normalisiert, muss die Gewinne der Vergleichsfirmen konsistent ebenfalls normalisieren.
+- Im globalen Telekom-Vergleich vom September 2000 wurden Gewinne je Aktie nach US-GAAP verwendet, damit sie deutlich direkter vergleichbar sind als die von den Firmen in ihren Heimatmärkten berichteten Gewinne. Die Gewinne sind nachlaufend.
+- Im PEG muss die Wachstumsrate die des Gewinns je Aktie sein und nicht die des operativen Gewinns, weil das PEG ein Equity-Multiple ist. Eine Firma mit KGV 20 und 10 Prozent Wachstum hat ein PEG von 2.
+- Dieselbe Wachstumsschätzung ist für alle Firmen der Stichprobe zu nutzen. Fünfjahresraten für die einen und Einjahresraten für die anderen zu mischen, verletzt die Einheitlichkeit. Ein Weg ist dieselbe Quelle, etwa die Konsensschätzung der Analysten für das Gewinnwachstum je Aktie über die nächsten fünf Jahre, wie sie viele Datendienste für die meisten US-Firmen liefern. Alternativ schätzt man die erwarteten Wachstumsraten für jede Firma selbst.
+- Für Firmen mit negativem Gewinn je Aktie lässt sich kein übliches Kurs-Gewinn-Verhältnis rechnen. Ein Ausweg teilt den heutigen Kurs durch den erwarteten Gewinn je Aktie eines späteren Jahres.
+- Weil die Rechnungslegung Forschung und Entwicklung als Aufwand erfasst und nicht aktiviert, sind die Gewinne wachstumsstarker Firmen mit hohem Forschungsaufwand unterzeichnet und ihre Kurs-Gewinn-Verhältnisse überzeichnet.
+- Auch nur innerhalb der Technologiewerte haben schneller wachsende Firmen mit höherem Forschungsaufwand niedrigere Gewinne und höhere Kurs-Gewinn-Verhältnisse als stabilere Firmen des Sektors mit geringerem Forschungsaufwand.
+- Das Kurs-Gewinn-Verhältnis vor Forschung und Entwicklung ist der Marktwert des Eigenkapitals geteilt durch (Jahresüberschuss plus Forschungsaufwand). Diese Verhältnisse liegen deutlich unter den Verhältnissen mit der üblichen Gewinndefinition.
+- Forschung und Entwicklung zum Gewinn zu addieren, ist nur eine Teilkorrektur. Die volle Anpassung aktiviert den Forschungsaufwand und zieht seine Abschreibung ab: Marktwert des Eigenkapitals geteilt durch (Jahresüberschuss plus Forschungsaufwand minus Abschreibung der Forschung und Entwicklung).
+- Nach dieser Anpassung bleiben die Gewinne schwankungsanfällig und von Bilanzwahlrechten beeinflusst. Das erwartete Wachstum der Gewinne vor Forschung und Entwicklung ist selbst zu schätzen, weil Konsensschätzungen der Analysten für diese Größe fehlen.
+- Die akkrete Übernahmestrategie nennt eine Übernahme gut, wenn sie den Gewinn je Aktie des Käufers erhöht, und verwässernd, wenn sie ihn senkt; Damodaran hält die Strategie für sinnlos.
+- Kauft die Firma mit dem höheren Kurs-Gewinn-Verhältnis, Lube & Auto, die Firma Dalton, steigt der Gewinn je Aktie des Käufers, zugleich sinkt das Kurs-Gewinn-Verhältnis, und der Kurs kann je nach gezahltem Preis steigen oder fallen.
 
 ## Funktionsweise
 
+- Die lineare Regression EPSt = a + bt misst die Gewinnänderung je Periode in Dollar je Aktie. Sie taugt nicht zur Fortschreibung, weil sie die Aufzinsung nicht abbildet. Die loglineare Form ln(EPSt) = a + bt macht den Koeffizienten b zur prozentualen Änderung je Zeiteinheit.
+- Eine gewöhnliche Kleinste-Quadrate-Regression schätzt die Koeffizienten, indem sie die quadrierten Abstände der prognostizierten von den tatsächlichen Werten minimiert.
+- Die prozentuale Änderung ist (EPSt − EPSt−1) / EPSt−1. Ist der Gewinn je Aktie der Vorperiode negativ, ist die Zahl ohne Aussage; ist er in der Anfangsperiode negativ oder null, ist das geometrische Mittel ohne Aussage. Der Logarithmus existiert nur bei einem Gewinn je Aktie über null.
+- Bei negativen Gewinnen lässt sich eine lineare Regression von EPS auf die Zeit schätzen und die Wachstumsrate als Steigung geteilt durch den durchschnittlichen Gewinn je Aktie annähern, sofern dieser Durchschnitt positiv ist. Alternativ steht im Nenner das Maximum der beiden EPS oder der Absolutbetrag des vorigen EPS.
+- Ohne Ausgabe neuer Aktien sind die Wachstumsrate des Nettogewinns und die des Gewinns je Aktie gleich. Sie ist dann Thesaurierungsquote mal Eigenkapitalrendite, bei unveränderter Eigenkapitalrendite.
 
 ## Voraussetzungen
 
@@ -183,6 +218,9 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Bei negativen Gewinnen kann es angemessen sein, die historische Wachstumsrate als nicht aussagekräftig zu verwerfen und sie für die Prognose zu ignorieren.
+- Analysten prognostizieren in der Regel den Gewinn je Aktie. Das Wachstum des operativen Ergebnisses ist gewöhnlich niedriger als das des Gewinns je Aktie. Analystenraten sind deshalb anzupassen, wenn das operative Ergebnis oder der Umsatz prognostiziert wird.
+- Für das Eigenkapital insgesamt wird mit dem Nettogewinn begonnen, für eine Aktie mit dem Gewinn je Aktie.
 
 ## Risiken und Grenzen
 
@@ -205,6 +243,24 @@ aktualisiert: 2026-11-29
 - Ein erheblicher Teil des Gewinnwachstums je Aktie von IBM in den 1990ern kam aus Pensionserträgen, Anlagenverkäufen und dem Zurückfließen von Restrukturierungsrückstellungen. Rückkäufe und steigendes Leverage stellen die Qualität dieses Wachstums zusätzlich infrage.
 - Ohne Leverage wächst der Gewinn je Aktie im Vergleichsfall mit 10 Prozent, mit Leverage mit 11,67, dann 11,57 und 11,48 Prozent. Beide Firmen sind 10 Dollar je Aktie wert.
 - 76 Prozent der Manager in der Umfrage von Brav, Graham, Harvey und Michaely, Journal of Financial Economics 2005, nannten die Steigerung des Gewinns je Aktie als wichtigen Grund für Rückkäufe.
+- General Electric, 1991 bis 2000: das arithmetische Wachstum des Gewinns je Aktie ist 13,79 Prozent, das geometrische (1,27 / 0,42) hoch 1/9 minus 1 ist 13,08 Prozent. Die lineare Regression lautet EPS = 0,2033 + 0,0952 t, R² = 94,5 Prozent, t-Statistiken 4,03 und 11,07; 0,0952 Dollar je Jahr geteilt durch den durchschnittlichen Gewinn je Aktie 0,727 ergeben 13,10 Prozent. Loglinear: ln(EPS) = −1,1288 + 0,1335 t, R² = 95,8 Prozent, t-Statistiken 19,53 und 14,34, also 13,35 Prozent zusammengesetztes Wachstum. Die Verfahren liegen eng beieinander, weil das Wachstum wenig schwankt; bei volatilen Gewinnen werden die Abstände viel größer.
+- Tesla Motors wies ein operatives Ergebnis von −52 Millionen Dollar 2009 und −154 Millionen Dollar 2010 aus. Die Standardformel [−154 − (−52)] / −52 liefert 196,15 Prozent, obwohl sich das Ergebnis verschlechtert hat.
+- Aracruz, Gewinn je Aktie in brasilianischen Real: 1995 0,302, 1996 0,041, 1997 0,017, 1998 −0,067, 1999 0,065, 2000 0,437. Die Standardrate 1999 ist [0,065 − (−0,067)] / (−0,067) = −197 Prozent. Mit dem Absolutbetrag im Nenner werden es 192 Prozent, mit dem höheren der beiden EPS 203 Prozent. Für künftige Schätzungen sind diese Raten kaum brauchbar.
+- 2010, bei gehaltenen Quoten: Consolidated Edison Eigenkapitalrendite 9,79 Prozent und Thesaurierung 36,00 Prozent, erwartetes Wachstum des Gewinns je Aktie 3,52 Prozent. Procter & Gamble 20,09 Prozent und 50,26 Prozent, Wachstum 10,10 Prozent. Intel 32,00 Prozent und 70,00 Prozent, Wachstum 22,40 Prozent.
+- Steigt die Eigenkapitalrendite von Consolidated Edison im nächsten Jahr auf alten und neuen Anlagen auf 11 Prozent und bleibt die Thesaurierung bei 36 Prozent, ist das Wachstum je Aktie 0,11 mal 0,36 plus (0,11 − 0,0979) / 0,0979 = 16,32 Prozent. Danach fällt es auf 0,11 mal 0,36 = 3,96 Prozent.
+- Gilt die Verbesserung der Eigenkapitalrendite auf 11 Prozent nur für neue Investitionen, bleibt das Wachstum bei 3,96 Prozent und es entsteht kein Zusatzwachstum. Gilt sie nur für bestehende Anlagen, ist das Wachstum 0,0979 mal 0,36 plus (0,11 − 0,0979) / 0,0979 = 15,88 Prozent.
+- Consolidated Edison wies für 2010 einen Gewinn je Aktie von 3,47 Dollar und eine Dividende von 2,22 Dollar aus. Die Thesaurierungsquote ist 1 minus 2,22 geteilt durch 3,47, also 36 Prozent.
+- Procter & Gamble wies 2010 einen Gewinn von 12.736 Millionen Dollar aus und schüttete 49,74 Prozent aus. Der Gewinn je Aktie betrug 3,82 Dollar, die Dividende 1,92 Dollar.
+- Bei Procter & Gamble ist der Wert der Assets in Place der aktuelle Gewinn je Aktie von 3,82 Dollar geteilt durch die stabilen Eigenkapitalkosten von 8,5 Prozent, also 44,94 Dollar, wenn der gesamte Gewinn ausgeschüttet wird.
+- Coca-Cola wies 2010 einen Gewinn je Aktie von 3,56 Dollar und eine Dividende von 1,88 Dollar aus. Die bestehende Thesaurierung betrug 47,19 Prozent; für die nächsten fünf Jahre setzt die Bewertung 36,40 Prozent an.
+- Vodafone zahlte 2010 eine Dividende von 9,8 Pence auf einen Gewinn je Aktie von 16,1 Pence. Der Gewinn je Aktie war in den fünf Jahren davor um 6 Prozent gewachsen.
+- Bei Coca-Cola 2006 bis 2010 senkt die erweiterte Ausschüttungsquote von 63,60 Prozent bei 25 Prozent Eigenkapitalrendite das erwartete Gewinnwachstum auf 9,1 Prozent, gegenüber über 12,5 Prozent mit der gewöhnlichen Quote von 49,15 Prozent.
+- Im Mai 2011 notierten Dutzende Biotechnologiefirmen an US-Börsen mit Verlusten, entweder weil sie noch kein kommerzielles Produkt hatten oder weil der Forschungsaufwand die Gewinne überstieg.
+- Amylin notierte im Mai 2011 bei 13,28 Dollar, wies in den letzten zwölf Monaten einen Verlust von 1,05 Dollar je Aktie aus, und die Analysten erwarteten für 2011 und 2012 Verluste von etwa 90 Cent je Aktie sowie für 2016 einen Gewinn von 1,25 Dollar je Aktie.
+- Addiert man bei Amylin den Forschungsaufwand zum ausgewiesenen Verlust zurück, ergibt sich ein Gewinn je Aktie vor Forschung und Entwicklung von etwa 0,15 Dollar. Der Kurs geteilt durch diesen Gewinn ist 88,53. Dasselbe ist für alle Firmen des Sektors zu rechnen.
+- Der maximale Wert je Digital-Aktie ist (6.964 Millionen Dollar Firmenwert minus 1.006 Millionen Dollar Schulden) geteilt durch 146,789 Millionen Aktien, also 40,59 Dollar, ohne Kasse.
+- Der geschätzte Wert je Compaq-Aktie ist (38.546,91 Millionen Dollar Firmenwert minus 3,2 Milliarden Dollar Schulden) geteilt durch 1.305,76 Millionen Aktien, also 27,00 Dollar, ebenfalls ohne Kasse.
+- Compaq zahlte 30 Dollar bar und bot 0,945 Compaq-Aktien je Digital-Aktie; mit 27,07 Dollar je Compaq-Aktie sind das 55,58 Dollar je Digital-Aktie gegen einen geschätzten Wert von 40,59 Dollar, eine Überzahlung von 14,99 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

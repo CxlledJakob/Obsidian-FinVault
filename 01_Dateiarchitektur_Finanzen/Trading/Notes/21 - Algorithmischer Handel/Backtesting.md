@@ -423,6 +423,9 @@ aktualisiert: 2026-11-29
 - Backtests haben gezeigt, dass eine Ausweitung über Aktien und Festzins hinaus, zusammen mit dynamischer Positionsverschiebung und fester Volatilität, Sharpe Ratios maximieren und Drawdowns minimieren kann.
 - Die Data-Mining-Kritik an Quants lautet, sie führen mit dem Rückspiegel.
 - Vor dem Summieren der vier Stile werden Illiquidität, Tail Risks, Wachstum und Inflation berücksichtigt.
+- Jeder Test der Markteffizienz ist zugleich ein Test des Modells der erwarteten Rendite, sei es das CAPM, das Arbitrage-Pricing-Modell oder die Rendite ähnlicher Anlagen.
+- Überschussrenditen in einem solchen Test können Marktineffizienz, ein falsches Modell der erwarteten Rendite oder beides anzeigen.
+- Bleiben die Schlüsse bei verschiedenen Modellspezifikationen bestehen, ist es viel wahrscheinlicher, dass echte Ineffizienzen und nicht nur Fehlspezifikationen die Ergebnisse treiben.
 
 ## Funktionsweise
 
@@ -464,6 +467,11 @@ aktualisiert: 2026-11-29
 - Zentralbanktermine sind ein guter Start. Erwartet der Markt bei einem EZB-Satz von 0,75 Prozent keine Änderung, werden die Sitzungen gebacktestet, an denen die EZB den Satz ebenfalls nicht änderte.
 - Historische Korrelationen und Analoge helfen daneben, längere Trendbewegungen und den künftigen Pfad eines Assets einzuschätzen. Wie Queries sind sie keine absolute Prognose.
 - Märkte und menschliches Verhalten wiederholen sich in dem Sinn, dass die Kenntnis früherer Wirtschaftsverläufe gebildetere Aussagen über die Zukunft erlaubt und enorme Verluste vermeiden helfen kann, wie Trader sie früher erlitten haben.
+- Strategien auf Informationsereignissen wie Aktiensplits, Gewinnmeldungen oder Übernahmen werden mit einer Event Study um das Ereignis geprüft.
+- Strategien auf einem beobachtbaren Firmenmerkmal wie Kurs-Gewinn-Verhältnis, Kurs-Buchwert-Verhältnis oder Dividendenrendite werden mit Portfolios geprüft, die am Periodenanfang gebildet und über die Zeit verfolgt werden.
+- Damit nicht die Eigenheiten einer Periode das Bild färben, wird die Portfolioanalyse über mehrere Perioden wiederholt.
+- Die Klassen müssen genug Firmen enthalten, um ein Maß an Diversifikation zu liefern; die Portfoliorendite kann gleich- oder wertgewichtet sein.
+- Das Beta eines Portfolios wird als Durchschnitt der Einzelbetas oder durch Regression der Portfoliorenditen auf die Marktrenditen einer Vorperiode geschätzt; Marktkapitalisierung oder Kurs-Buchwert können zusätzlich in die erwartete Rendite eingehen.
 
 ## Voraussetzungen
 
@@ -569,6 +577,9 @@ aktualisiert: 2026-11-29
 - Man benennt, wo man falsch lag, schließt den Trade und geht weiter. Dass der Trade kurzfristig ist, soll den Trader ehrlich halten und Bias vermeiden.
 - Queries sind sehr nützlich, um das Gesamtrisiko eines Portfolios bei Ereignissen mit großer Volatilität einzuschätzen. Sie versprechen kein profitables Ergebnis.
 - Mit größeren Stichproben lassen sich aus den Query-Renditen Sharpe Ratios je Trade rechnen. Eine kleine Stichprobe kostet Prognosegenauigkeit und kann trotzdem nützlich sein.
+- Ein Anlageschema ist immer auf einem anderen Zeitraum als dem seiner Herleitung zu testen oder auf einem anderen Universum als dem, aus dem es abgeleitet wurde.
+- Ohne Kontrolle der Marktperformance wirkt eine Strategie erfolgreich, nur weil der Markt gut lief, oder erfolglos, nur weil er schlecht lief.
+- Ohne Risikokontrolle werden Strategien mit hohem Risiko zu leicht akzeptiert und solche mit niedrigem Risiko zu leicht verworfen, weil Erstere höhere und Letztere niedrigere Renditen als der Markt haben sollten, ohne dass das Überschussrenditen wären.
 
 ## Risiken und Grenzen
 
@@ -704,6 +715,11 @@ aktualisiert: 2026-11-29
 - Die Log-Preise von CL gegen die Restlaufzeit liegen für die fünf nächsten Kontrakte nahezu auf einer Geraden. Weiter entfernte Kontrakte tun das oft nicht, dort bricht die Gleichung F(t, T) = S(t) mal exp(γ(t − T)).
 - Die US-Dezile der Little-Book-Strategie steigen nicht so gleichmäßig monoton wie bei Greenblatt. Dessen Bild entsteht am Russell 3000; hier umfasst das Universum nur rund 750 Titel, sodass jeder Titel im gleich gewichteten Portfolio mehr wiegt. Die sehr starke Performance der Dezile 2 und 3 geht auf nur ein paar Titel in einem einzigen Jahr zurück.
 - López de Prado zeigt, dass die übliche Trennung in ein Development-Set und ein Holdout-Set zur Kreuzvalidierung beim Backtesting ungenau bleiben kann. Die Holdout-Methode berücksichtigt die Zahl der Versuche nicht, und Forscher kennen oft schon, was in der zweiten Hälfte der Daten geschieht.
+- Anekdoten können dieselbe Hypothese stützen oder verwerfen, weil Kurse verrauscht sind und jedes Schema manchmal gelingt und manchmal scheitert.
+- Eine verzerrte Stichprobe, etwa nur Aktien, die über den Zeitraum gut gelaufen sind, kann Ergebnisse liefern, die im größeren Universum nicht gelten.
+- Im KGV-Beispiel Ende 1987 bis 1992 wurden Firmen mit negativem Kurs-Gewinn-Verhältnis ignoriert, was die Ergebnisse verzerren kann, und pleitegegangene oder delistete Aktien erhielten eine Rendite von minus 100 Prozent.
+- Ein vollständiger Test berücksichtigt Transaktionskosten, also Ausführungsgebühren, Bid-Ask-Spreads und Preiseinfluss, bevor er über die Strategie urteilt; welche Kosten angesetzt werden, ist unklar, weil Anleger unterschiedliche Kosten haben.
+- Manche Strategien sehen auf dem Papier gut aus und scheitern an der Ausführung, weil Handelshemmnisse bestehen oder der Handel den Preis bewegt.
 
 ## Beispiele
 

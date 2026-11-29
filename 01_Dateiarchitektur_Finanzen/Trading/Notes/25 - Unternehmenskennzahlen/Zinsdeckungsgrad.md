@@ -20,6 +20,7 @@ aktualisiert: 2026-11-29
 
 - Die Zinsdeckung, Times Interest Earned, ist das operative Ergebnis geteilt durch den Nettozinsaufwand. Auf Cash-Basis ist sie der ungehebelte operative Cashflow geteilt durch den Netto-Cashzins.
 - Der Zinsdeckungsgrad times interest earned ist operativer Gewinn / Nettozinsaufwand, mit Verweis auf Seite 686.
+- Die Zinsdeckung ist der Gewinn vor Zinsen und Steuern geteilt durch den Zinsaufwand.
 
 ## Kernaussagen
 
@@ -33,11 +34,35 @@ aktualisiert: 2026-11-29
 - Die Zinsdeckung ist in veröffentlichten Ausfallmodellen neben Current Ratio, Vermögensgröße und Gewinnvariabilität erschienen.
 - Eine niedrige Zinsdeckung zusammen mit einer hohen Current Ratio kann etwas anderes bedeuten als beide niedrig.
 - Der Index führt Interest coverage auf Cashbasis und Interest coverage times interest earned auf Seite 686, dazu Fixed-charge coverage und Fixed-charge coverage auf Cashbasis, ebenfalls auf Seite 686.
+- Der Zinsdeckungsgrad ist EBIT geteilt durch den Zinsaufwand. Ein höherer Wert bedeutet eine sicherere Fähigkeit, die Zinsen aus dem Gewinn zu zahlen.
+- EBIT ist volatil und kann in einer Rezession stark fallen. Zwei Firmen mit demselben Zinsdeckungsgrad können deshalb sehr unterschiedlich riskant sein.
+- Wird der Nenner um andere feste Pflichten wie Leasingzahlungen erweitert, heißt die Kennzahl Fixed-Charge-Deckung und ist das EBIT vor diesen Fixkosten geteilt durch die Fixkosten.
+- Auf Cash-Basis steht das EBITDA im Zähler und die baren Fixkosten im Nenner.
+- Beide Deckungen lassen die Investitionsausgaben aus. Die sind sehr kurzfristig diskretionär, langfristig aber nötig, wenn das Wachstum gehalten werden soll. War der operative Gewinn des Jahres untypisch schwach, ist der durchschnittliche operative Gewinn über die Zeit die bessere Basis.
+- Standard & Poor’s verwendet als Zinsdeckung EBIT geteilt durch den Zinsaufwand und daneben EBITDA geteilt durch den Zinsaufwand. Die Deckung misst die Größe der Ergebnisse relativ zu den Zinsverpflichtungen und geht in Ausfallrisiko und Rating ein.
+- Neben der Höhe der Deckung zählt die Stabilität der Cashflows. Zyklische oder volatile Geschäfte haben bei sonst gleichen Verhältnissen höheres Ausfallrisiko als vorhersehbare Geschäfte. Die Modelle kontrollieren deshalb Brancheneffekte.
+- Fehlt ein Anleiherating, wird aus der Zinsdeckung ein synthetisches Rating und daraus der Ausfallspread abgeleitet, der zum risikolosen Satz addiert die Vorsteuer-Fremdkapitalkosten ergibt.
+- Die Tabellen wurden Anfang 2011 gebildet, indem alle gerateten Firmen unter beziehungsweise über 5 Milliarden Dollar Marktkapitalisierung mit ihren Zinsdeckungen aufgelistet und nach dem Anleiherating sortiert wurden. Die Spannen wurden bereinigt, um Ausreißer zu streichen und Überlappungen zu vermeiden. Quelle der Rohdaten: Capital IQ und BondsOnline.com.
+- Bei großen Firmen mit einer Marktkapitalisierung über 5 Milliarden Dollar liegt die Zinsdeckung für jedes gegebene Rating niedriger als bei kleinen Firmen unter 5 Milliarden Dollar.
 
 ## Funktionsweise
 
 - Der Zinsdeckungsgrad auf Cashbasis ist unlevered Cashflow from operations / Net cash interest, mit Verweis auf Seite 686.
 - Die Debt service requirement, die der Schuldendienst decken muss, ist die Summe aus fälligen Zinsen und Vorzugsdividenden, erforderlicher Netto-Tilgung und Leasingzahlungen.
+- Die Zinsdeckung, operatives Ergebnis geteilt durch Zinsaufwand, wird über eine Ratingtabelle in einen Default Spread übersetzt und damit in die Vorsteuerkosten der Schuld.
+- Das synthetische Rating wird an die Zinsdeckung gekoppelt. Drei Gründe für diese eine Kennzahl: gesucht ist eine Näherung, und auch die komplexeren Modelle nähern nur, also hat die Transparenz Vorrang; die Zinsdeckung korreliert nicht nur mit dem Rating, sondern auch mit anderen Kennzahlen wie der Schuldendeckung und den Funds-Flow-Ratios, sodass EBITDA zu Fixkosten wenig zusätzlich bringt; die Deckung fällt, wenn die Schuldenquote steigt, und genau das ist nötig, damit die Fremdkapitalkosten mit der Quote steigen.
+- Zinssatz und Zinsdeckung sind kreisförmig. Die Rechnung beginnt mit einem angenommenen Satz, rechnet Deckung und Rating und wiederholt den Schritt, bis der verwendete Satz zum Rating passt. Ein höherer Zins kann das Rating noch einmal senken, dann folgt eine dritte Runde.
+- Leasing als Schuld zu behandeln trifft operativen Gewinn und Zinsaufwand zugleich. Der unterstellte Zins auf die Leasingschuld wird beiden zugeschlagen. Bei Disney ist das 1.720 Millionen mal 6 Prozent Vorsteuerkosten, also 103 Millionen. Das ist eine Näherung; die volle Anpassung würde den gesamten Leasingaufwand addieren und die Abschreibung auf das geleaste Asset abziehen.
+- EBIT und EBITDA werden festgehalten, während die Schuldenquote sich ändert. Das gelingt, weil der Erlös der neuen Schuld in den Rückkauf von Aktien fließt und die operativen Assets unberührt bleiben.
+- Hat eine junge Firma Schulden und kein Rating, lässt sich ein synthetisches Rating aus dem Zinsdeckungsgrad schätzen. Negatives operatives Ergebnis ergibt einen negativen Zinsdeckungsgrad und damit ein Ausfallrating, und das Verfahren bricht ab.
+- Ein Ausweg ist, den erwarteten Zinsdeckungsgrad aus dem erwarteten operativen Gewinn künftiger Perioden zu schätzen, der in den Schritten zu Umsatzwachstum und Marge bereits vorliegt, und auf diesen erwarteten Zinsdeckungsgrad das synthetische Rating zu stützen.
+- Privatfirmen haben in der Regel kein Rating und keine ausstehenden Anleihen. Die Zinsdeckung wird in ein synthetisches Rating übersetzt, und der Default Spread dieses Ratings ergibt die Fremdkapitalkosten.
+- Weil Privatfirmen kleiner und riskanter sind als die meisten börsennotierten Firmen, gilt der Zusammenhang von Zinsdeckung und Rating für eine Teilmenge kleinerer börsennotierter Firmen.
+- Tabelle 24.1 ordnet die Zinsdeckung so zu: über 12,50 AAA, 9,50 bis 12,50 AA, 7,50 bis 9,50 A+, 6,00 bis 7,50 A, 4,50 bis 6,00 A−, 3,50 bis 4,50 BBB, 3,00 bis 3,50 BB, 2,50 bis 3,00 B+, 2,00 bis 2,50 B, 1,50 bis 2,00 B−, 1,25 bis 1,50 CCC, 0,80 bis 1,25 CC, 0,50 bis 0,80 C, unter 0,50 D.
+- Eine Zinsdeckung von 5,1 ergibt das synthetische Rating A−. Zahlen A−-Firmen typischerweise 1,25 Prozent über dem risikolosen Satz, wird dieser Spread auf den risikolosen Satz addiert.
+- Der Ansatz kann die Fremdkapitalkosten unterschätzen, wenn Banken Privatfirmen höhere Zinsen berechnen als sonst ähnlichen börsennotierten Firmen. Ein zusätzlicher Spread wird nur angesetzt, wenn die Firma in einer Privattransaktion verkauft wird, nicht beim Verkauf an eine börsennotierte Firma und nicht beim Börsengang.
+- Die Fähigkeit einer Immobilieninvestition, die Bankraten zu decken, ist das Gegenstück einer Zinsdeckung und dient dazu, ein synthetisches Rating und daraus einen Vorsteuer-Fremdkapitalkostensatz zu schätzen.
+- Bei einer Immobilie mit endlicher Lebensdauer, die keine erhebliche Reinvestition verlangen sollte, kann der Zähler dieser Deckung um die Abschreibung erweitert werden.
 
 ## Voraussetzungen
 
@@ -47,14 +72,34 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Kleine Nichtfinanzfirmen, Marktkapitalisierung unter 5 Milliarden Dollar: Zinsdeckung über 12,5 Rating AAA Spread 0,50 Prozent; 9,5 bis 12,5 AA 0,65 Prozent; 7,5 bis 9,5 A+ 0,85 Prozent; 6 bis 7,5 A 1,00 Prozent; 4,5 bis 6 A− 1,10 Prozent; 3,5 bis 4,5 BBB 1,60 Prozent; 3 bis 3,5 BB 3,35 Prozent; 2,5 bis 3 B+ 3,75 Prozent; 2 bis 2,5 B 5,00 Prozent; 1,5 bis 2 B− 5,25 Prozent; 1,25 bis 1,5 CCC 8,00 Prozent; 0,8 bis 1,25 CC 10,00 Prozent; 0,5 bis 0,8 C 12,00 Prozent; unter 0,5 D 15,00 Prozent.
+- Große Firmen, Marktkapitalisierung über 5 Milliarden Dollar: über 8,5 AAA 0,50 Prozent; 6,5 bis 8,5 AA 0,65 Prozent; 5,5 bis 6,5 A+ 0,85 Prozent; 4,25 bis 5,5 A 1,00 Prozent; 3 bis 4,25 A− 1,10 Prozent; 2,5 bis 3 BBB 1,60 Prozent; 2 bis 2,5 BB 3,35 Prozent; 1,75 bis 2 B+ 3,75 Prozent; 1,5 bis 1,75 B 5,00 Prozent; 1,25 bis 1,5 B− 5,25 Prozent; 0,8 bis 1,25 CCC 8,00 Prozent; 0,65 bis 0,8 CC 10,00 Prozent; 0,2 bis 0,65 C 12,00 Prozent; unter 0,2 D 14,00 Prozent.
+- Eine kleine ungeratete Firma mit einer Zinsdeckung von 6,15 erhält das synthetische Rating A, und 1,00 Prozentpunkt Spread wird zum risikolosen Satz addiert.
+- Bei wenig konventionellen Schulden und hohen Operating Leases lautet die angepasste Zinsdeckung (EBIT plus diesjähriger Leasingaufwand) geteilt durch (Zinsaufwand plus diesjähriger Leasingaufwand). Diese Quote wird mit denselben Tabellen in ein synthetisches Rating übersetzt.
+- In Schwellenländern sinkt die Zinsdeckung, wenn die Zinsen steigen, sodass die Deckungsquoten entwickelter Märkte schwerer zu erreichen sind. Abhilfe ist, die US-Tabellen anzupassen oder Zinsaufwand und Zinsdeckung in Dollar umzurechnen.
+- Für Firmen mit Marktkapitalisierung über 5 Milliarden Dollar, Stand Anfang 2009: Zinsdeckung über 8,5 Rating AAA und Spread 1,25 Prozent; 6,5 bis 8,5 AA und 1,75 Prozent; 5,5 bis 6,5 A+ und 2,25 Prozent; 4,25 bis 5,5 A und 2,50 Prozent; 3,0 bis 4,25 A− und 3,00 Prozent; 2,5 bis 3,0 BBB und 3,50 Prozent; 2,25 bis 2,5 BB+ und 4,25 Prozent; 2,0 bis 2,25 BB und 5,00 Prozent; 1,75 bis 2,0 B+ und 6,00 Prozent; 1,5 bis 1,75 B und 7,25 Prozent; 1,25 bis 1,5 B− und 8,50 Prozent; 0,8 bis 1,25 CCC und 10,00 Prozent; 0,65 bis 0,8 CC und 12,00 Prozent; 0,2 bis 0,65 C und 15,00 Prozent; unter 0,2 D und 20,00 Prozent.
+- Eine Deckung von 2,75 ergibt BBB und einen Default Spread von 3,50 Prozent über dem risikofreien Satz.
 
 ## Risiken und Grenzen
 
+- Ein synthetisches Rating nur aus der Zinsdeckung lässt Information aus den übrigen Kennzahlen der Ratingagenturen aus. Der Altman-Z-Score aus fünf gewichteten Kennzahlen kann bessere Ratings liefern, doch Änderungen aus solchen Scores sind schwerer zu erklären. Deshalb wird die einfachere Zinsdeckung vorgezogen.
 
 ## Beispiele
 
 - Im PPE-Szenario 1 lautet die Zinsdeckung von Jahr 0 bis Jahr 4: 14,0, 13,4, 19,0, 32,4 und 19,2. Die Fixed-Charge-Deckung der Jahre 1 bis 4 lautet 4,7, 4,9, 5,0 und 5,1.
 - Im Szenario 2 lautet die Zinsdeckung 14,0, 1,5, 1,6, 1,8 und 2,0. Die Fixed-Charge-Deckung liegt in den Jahren 1 bis 4 bei 1,7. Definiert ist die Zinsdeckung hier als operatives Ergebnis geteilt durch den Finanzaufwand. Die Schuld ist ein Zero-Coupon ohne Zinszahlungen.
+- Boeing 1998: EBIT 1.720 Millionen Dollar, Zinsaufwand 453 Millionen, Zinsdeckung 3,80. Operating Leases 215 Millionen, Fixed-Charge-Deckung 2,90. EBITDA 3.341 Millionen, bare Fixkosten 668 Millionen, Cash-Deckung 5,00. Home Depot: EBIT 2.661, Zins 37, Deckung 71,92, Leasing 290, Fixed-Charge-Deckung 9,02, EBITDA 3.034, bare Fixkosten 327, Cash-Deckung 9,28.
+- Auf der Gewinndeckung sieht Boeing 1998 riskanter aus als Home Depot, auf Cashflow-Basis deutlich besser. Der operative Gewinn von Boeing war 1998 gegenüber den Vorjahren gedrückt.
+- Mediane der EBIT-Zinsdeckung produzierender Firmen 2007 bis 2009: AAA 26,20, AA 16,40, A 11,20, BBB 5,80, BB 3,40, B 1,40, CCC 0,40.
+- Mediane von EBITDA zu Zinsaufwand in denselben Klassen: AAA 32,00, AA 19,50, A 13,50, BBB 7,80, BB 4,80, B 2,30, CCC 1,10.
+- Embraer 2007: operativer Gewinn 527 Millionen Dollar, Zinsaufwand 176 Millionen Dollar, Zinsdeckung 2,99, synthetisches Rating BBB. Der Ausfallspread für BBB-Anleihen betrug damals 1,50 Prozent.
+- Gerdau 2008: Zinsdeckung 8.005 geteilt durch 1.620, also 4,94. Zusammen mit der Tabelle aus Kapitel 8 ergibt das das Rating A− und einen Default Spread von 3 Prozent auf dem Stand März 2009. Zusätzlich kommt der Länder-Spread Brasiliens von 3 Prozent auf den risikofreien Satz von 3 Prozent, die Vorsteuerkosten der Schuld sind 9 Prozent.
+- Disney, trailing zwölf Monate, wegen der jüngeren Information statt des letzten Geschäftsjahres: EBIT nach Leasinganpassung 6.829 Millionen, Zinsaufwand nach Leasinganpassung 831 Millionen, Deckung 8,22, synthetisches Rating AA, zwei Stufen über dem tatsächlichen Rating A.
+- Auf den höheren Quoten, EBIT fest bei 6.829 Millionen: bei 10 Prozent Schuld Zins 294 Millionen und Deckung 23,24, AAA; bei 30 Prozent nach Iteration Zins 975 Millionen und Deckung 7,01, AA; bei 40 Prozent Zins 1.485 Millionen und Deckung 4,60, Rating A und Vorsteuersatz 6 Prozent; bei 60 Prozent Deckung 2,63, BBB; bei 70 Prozent Deckung 1,31, B− und Vorsteuersatz 12 Prozent; bei 90 Prozent Deckung 0,91, CCC.
+- Bei 90 Prozent Schuld übersteigt der Zins von 7.518 Millionen den EBIT von 6.829 Millionen. Der Steuervorteil wird auf den EBIT gedeckelt, der wirksame Steuersatz in der Nachsteuerrechnung fällt von 38 auf 34,52 Prozent.
+- Tesla berichtete operative Verluste, der Zinsdeckungsgrad war negativ, und es gab 2011 kein Rating von S&P oder Moody’s. Auch der durchschnittliche operative Gewinn der nächsten fünf Jahre bleibt negativ, weil so lange Verluste erwartet werden. Gewählt wird deshalb ein CCC-Rating, gestützt darauf, dass die Firma als Fortführung ihre Kasse bei Bedarf zur Bedienung der Schulden nutzen kann. Die Vorsteuer-Fremdkapitalkosten betragen 8 Prozent.
+- Chez Pierre hat 400.000 Dollar operativen Gewinn und 120.000 Dollar jährliche Leasingaufwendungen. Die Zinsdeckung ist 400.000 geteilt durch 120.000 gleich 3,33 und ergibt nach Tabelle 24.1 das synthetische Rating BB.
+- Der Text nennt für eine BB-Anleihe einen Default Spread von 4 Prozent und setzt im folgenden Satz den Vorsteuer-Fremdkapitalkostensatz mit 3,5 Prozent plus 5 Prozent gleich 7,5 Prozent an. Nach Steuer sind es 7,5 Prozent mal (1 minus 0,40) gleich 4,5 Prozent. Die anschließende Kapitalkostenrechnung verwendet 4,5 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

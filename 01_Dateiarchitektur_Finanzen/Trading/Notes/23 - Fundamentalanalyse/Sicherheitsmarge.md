@@ -22,6 +22,7 @@ aktualisiert: 2026-11-29
 - Bei unterbewerteten oder Schnäppchenpapieren ist die Sicherheitsmarge nach Graham definitionsgemäß die günstige Differenz zwischen dem Preis einerseits und dem angezeigten oder geschätzten Wert andererseits.
 - Bewertungsrisiko ist mit Grahams Sicherheitsmarge verbunden. Wer etwas sehr Billiges kauft, hat einen vernünftigen Schutz, falls etwas schiefgeht.
 - Graham: Bei unterbewerteten oder Schnäppchenpapieren ist die günstige Differenz zwischen Preis und angezeigtem oder geschätztem Wert die Sicherheitsmarge. Sie steht bereit, um Fehlrechnungen oder unterdurchschnittliches Glück aufzufangen.
+- Die Sicherheitsmarge ist ein bei Value-Investoren verbreitetes Maß zur Risikosteuerung. Ein konservativer Anleger kauft erst, wenn der Kurs mehr als X Prozent unter dem Wert liegt. X beträgt 10, 15 oder 20 Prozent. Die Sicherheitsmarge ist dieses X.
 
 ## Kernaussagen
 
@@ -62,6 +63,9 @@ aktualisiert: 2026-11-29
 - Die Regel, je Prozentpunkt Wachstum einen Prozentpunkt zur geforderten Rendite zu addieren, lässt den berechneten Wert unverändert, zahlt nichts für Wachstum und baut wahrscheinlich zu viel Sicherheitsmarge gegen zu teuer bezahltes Wachstum ein. Sie ist ein Startpunkt.
 - Bei erwarteter Rezession denkt der Anleger in einer höheren geforderten Rendite und baut damit eine Sicherheitsmarge gegen schlechte Zeiten ein.
 - Der aktive Anleger sorgt sich nicht um eine präzise Kapitalkostengröße, sondern um das Risiko, zu viel für eine Firma zu zahlen. Der Fokus liegt auf der erwarteten Rendite aus dem Kauf zum Marktpreis.
+- Die Sicherheitsmarge ist kein Ersatz für die herkömmlichen Risikomaße, weil der Wert der Aktie zuerst geschätzt werden muss, bevor sie greift. Sie ist ein Weg, Unsicherheit und Risikoaversion in die Entscheidung zu bringen. Die Marge steigt, wenn beides steigt.
+- In der Praxis wird die Sicherheitsmarge oft willkürlich gesetzt und schwankt stark zwischen Anlegern und zwischen Anlagen.
+- Eine gut gerechnete Simulation kann die Sicherheitsmarge setzen, weil sie den Schätzfehler des Wertes zeigt. Die Marge ist größer bei Firmen, über deren Zukunft man unsicherer ist, als bei Firmen, deren Inputs man zuverlässiger einschätzt.
 
 ## Funktionsweise
 
@@ -83,6 +87,7 @@ aktualisiert: 2026-11-29
 - Dreman und Lufkin (2000) verfolgen bei etwa 1500 US-Firmen von 1973 bis 1996 die Jahre vor und nach der Portfoliobildung. Bei Value-Aktien fällt das Umsatzwachstum von 10,4 Prozent p. a. in den fünf Jahren davor auf 6,8 Prozent danach, die Gewinnmarge von 7,4 Prozent auf 5,3 Prozent. Gewinnwachstum steigt dagegen von 6,4 Prozent auf 11,6 Prozent und Cashflow-Wachstum von 9,9 Prozent auf 12,2 Prozent. Diese operative Verschlechterung auf mehreren Maßen macht das Bewertungsrisiko zum entscheidenden dritten Element.
 - Dell notierte im Februar 2011 bei 14,25 Dollar. Bei 9,032 Milliarden Dollar Nettofinanzaktiva und 1,918 Milliarden ausstehenden Aktien lag die Untergrenze bei 4,71 Dollar je Aktie. Der Markt bewertete die Operationen mit 9,54 Dollar.
 - Wer bei Nike als Sicherheitsmarge nie mehr als 2 Prozent Wachstum bezahlt, sieht zum Kurs von 74 Dollar im Juli 2010 eine erwartete Rendite von 6,93 Prozent. Wer nie mehr als das BIP-Wachstum von 4 Prozent bezahlt, erwartet 8,58 Prozent.
+- Bei 20 Prozent Sicherheitsmarge und einem erwarteten Wert von 69,59 Dollar je Aktie für Exxon Mobil Anfang 2009 müsste die Aktie unter 45 Dollar notieren, um gekauft zu werden. Diese Schwelle liegt 20 Prozent oder 2.000 Ausgänge vom Erwartungswert von 69,59 Dollar entfernt. Eine höhere Marge setzt die Preisschwelle tiefer, eine niedrigere höher.
 
 ## Unterschiedliche Quellenpositionen
 

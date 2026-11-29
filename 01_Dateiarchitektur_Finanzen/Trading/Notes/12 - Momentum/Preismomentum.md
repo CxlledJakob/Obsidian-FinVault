@@ -236,6 +236,13 @@ aktualisiert: 2026-11-29
 - Momentum wird als eigene Kategorie der Assetbewertung angesehen, ist aber letztlich ein technischer Indikator.
 - Bewegungen einzelner Aktienkurse über sechs bis zwölf Monate sagen künftige Bewegungen in derselben Richtung vorher (Jegadeesh und Titman 1993); diese kürzeren Trends setzen sich fort, während die langfristigen Trends von De Bondt und Thaler sich umkehren.
 - Fama (1991) räumt ein, dass Aktienrenditen aus vergangenen Renditen vorhersagbar sind und das von den Schlüssen der früheren Studien abweicht.
+- Preismomentum setzt sich in künftige Perioden fort. Die erwartete Rendite ist höher für Aktien, die den Markt in der jüngeren Zeit geschlagen haben, und niedriger für Aktien, die zurückgeblieben sind.
+- Das ist einer der Proxys, die neben Gewinnmomentum und Liquidität nach dem Befund zu Größe und Kurs-Buchwert-Verhältnis in Modelle der erwarteten Rendite aufgenommen wurden. Der Zusammenhang kann am Zeitraum liegen und muss kein Risikoproxy sein.
+- Eine positive und statistisch signifikante serielle Korrelation aufeinanderfolgender Preisänderungen gilt als Beleg für Preismomentum.
+- Aktien, die in den letzten Wochen oder Monaten gestiegen sind, übertreffen den Markt in den nächsten Wochen oder Monaten tendenziell weiter, gefallene Aktien bleiben schwach.
+- Jegadeesh und Titman (1993, 2001) finden Preismomentum über bis zu acht Monate: Wer in den letzten sechs Monaten gestiegen ist, steigt tendenziell weiter, wer gefallen ist, fällt tendenziell weiter.
+- Der Effekt ist in Europa ebenso stark und in Emerging Markets schwächer; eine Erklärung ist, dass Fonds vergangene Gewinner kaufen und vergangene Verlierer verkaufen.
+- Über Minuten oder Stunden ist Preisabhängigkeit eher Liquidität und Bid-Ask-Spread als Ineffizienz, und nur wenige Chartisten dieser kurzen Bewegungen werden beständig erfolgreich.
 
 ## Funktionsweise
 
@@ -313,6 +320,9 @@ aktualisiert: 2026-11-29
 - Auf solchen Nachrichten lassen sich eigene Momentum-Strategien bauen. Das wird in Kapitel 7 behandelt.
 - Ein Kurs über einem langfristigen gleitenden Durchschnitt zieht Verkaufsdruck größerer Long-only-Fonds mit längerem Horizont an.
 - Ein Momentum-Filter auf Mean-Reversal-Strategien verbessert typischerweise ihre Stetigkeit.
+- Positive serielle Korrelation wird durch Kauf nach positiven Renditeperioden und Verkauf nach negativen genutzt, sofern die Korrelation die Transaktionskosten deckt.
+- Die Filterregel kauft bei einem Anstieg von X Prozent über ein früheres Tief und verkauft bei einem Rückgang von X Prozent unter ein früheres Hoch; sie setzt seriell korrelierte Preisänderungen und Preismomentum voraus.
+- Relative Stärke setzt den jüngeren Preis ins Verhältnis zum Durchschnitt über eine Periode, etwa sechs Monate, oder zum Preis am Periodenanfang; hohe Werte gelten als gute Anlagen.
 
 ## Regeln und Kriterien
 
@@ -341,6 +351,8 @@ aktualisiert: 2026-11-29
 - Datenfehler dieser Art drücken die Backtest-Performance von Momentum-Strategien: der Backtest kauft im Beispiel um 11:01 bei 110 Dollar und wird um 11:02 bei 100 Dollar womöglich mit Verlust ausgestoppt.
 - Im Live-Handel lösen fehlerhafte Ticks auch bei Momentum-Strategien falsche Orders aus und sind für die Ausführung ebenso verlustbringend.
 - Datenfehler können Mean-Reversion-Backtests aufblähen, Momentum-Backtests dagegen nicht.
+- Nur die Filterregel mit X gleich 0,5 Prozent schlägt Buy-and-hold, mit 11,5 gegen 10,4 Prozent, und nur vor Kosten; 12.514 Trades erzeugen nach Kosten minus 103,6 Prozent.
+- Kleinere Filter erzeugen mehr Transaktionen je Periode und höhere Kosten, und die Anpassung um diese Kosten kann die Überschussrendite aufzehren.
 
 ## Beispiele
 

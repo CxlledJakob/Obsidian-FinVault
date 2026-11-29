@@ -116,6 +116,10 @@ aktualisiert: 2026-11-29
 - Viel professionelle Arbitrage, etwa von Hedgefonds, konzentriert sich auf Anleihen und Devisen, also Märkte, in denen extremer Hebel, Leerverkäufe und performanceabhängige Gebühren üblich sind. Im Aktienmarkt, in den USA wie im Ausland, ist das weniger ausgeprägt.
 - Im Extrem fallen bei hohem Hebel alle Titel gemeinsam, und Diversifikation verhindert die Liquidation nicht. Arbitrageure haben oft erhebliche Schulden aufgenommen, um gegen die Fehlbewertung zu wetten.
 - Risikoaverse Arbitrageure können freiwillig liquidieren, auch wenn sie nicht müssen, aus Furcht, eine weitere adverse Preisbewegung löse später einen dramatischen Mittelabfluss oder eine Zwangsliquidation durch Gläubiger aus. Diese Furcht wirkt ähnlich wie die Abzüge selbst, auch wenn sie in der jeweiligen Strategie nicht voll investiert sind.
+- Ein höherer Verschuldungsgrad erhöht den Free Cashflow to Equity, weil ein größerer Teil der Reinvestition aus Kredit finanziert wird. Die freigesetzte Kasse kann als zusätzliche Dividende oder für Rückkäufe dienen.
+- Daraus folgt nicht, dass der Eigenkapitalwert mit der Hebelung steigt. Der Diskontsatz ist die Eigenkapitalkosten, und das Beta steigt mit der Hebelung.
+- Das gehebelte Beta ist das ungehebelte Beta mal [1 plus (1 minus Steuersatz) mal Schulden durch Eigenkapital]. Der höhere Cashflow und die höheren Eigenkapitalkosten wirken gegeneinander.
+- Stabile Wachstumsfirmen nutzen tendenziell mehr Schulden als Hochwachstumsfirmen. Beta und Schuldenquote sind im stabilen Wachstum anzupassen, Betas liegen näher an 1.
 
 ## Funktionsweise
 
@@ -153,6 +157,9 @@ aktualisiert: 2026-11-29
 - Bei mehreren Strategien und einem Fmax weit unter der Kelly-Summe ist oft die Konzentration auf die Strategie mit dem höchsten mittleren Excess Return besser als proportionales Skalieren.
 - Die Key Points nennen Half-Kelly für langfristiges Vermögenswachstum, Monte Carlo statt Kelly bei Fat Tails und CPPI, wenn ein Maximal-Drawdown eingehalten und die Wachstumsrate möglichst hoch sein soll.
 - Keynes warnt, ein Anleger, der kurzfristige Marktschwankungen ignorieren will, brauche größere Mittel zur Sicherheit und dürfe, wenn überhaupt, nicht in so großem Maßstab mit geliehenem Geld arbeiten.
+- Der Schuldenanteil an Nettoinvestitionen und Working-Capital-Änderungen muss in Buchwerten fest sein. In Marktwerten darf er schwanken.
+- Für die Prognose des künftigen Free Cashflow to Equity dient die Ziel- oder optimale Schuldenquote. Für vergangene Jahre kann der Durchschnitt über die Periode stehen.
+- Liegt die Dividende deutlich über dem Free Cashflow to Equity, finanziert die Firma die Lücke aus vorhandener Kasse oder durch Ausgabe neuer Aktien oder Anleihen.
 
 ## Risiken und Grenzen
 
@@ -205,6 +212,7 @@ aktualisiert: 2026-11-29
 - Das Black-Scholes-Modell kann die Wahrscheinlichkeit riskanter Ereignisse um den Faktor 10 unterschätzen.
 - Der Median des Buch-Leverage, Netto-Finanzverbindlichkeiten zu Eigenkapital, börsennotierter US-Firmen über 200 Millionen Dollar Marktkapitalisierung zeigt von 1963 bis 2010 nach 2000 einen Schuldenabbau und 2008 erneut Druck, vor allem bei hoch gehebelten Finanzfirmen.
 - Im Zahlenbeispiel steigen die Eigenkapitalkosten durch zusätzliches Leverage von 10 auf 12,5 Prozent, die Eigenkapitalrendite von 12 auf 16,7 Prozent. Der Wert je Aktie bleibt 2,00 Dollar.
+- Bei Disney 2001 bis 2010 beträgt die Nettoschuldenquote der Reinvestition 15,96 Prozent: aufgenommene minus getilgte Schulden 1.371 Millionen Dollar im Saldo, geteilt durch Nettoinvestition plus Working-Capital-Änderung.
 
 ## Unterschiedliche Quellenpositionen
 

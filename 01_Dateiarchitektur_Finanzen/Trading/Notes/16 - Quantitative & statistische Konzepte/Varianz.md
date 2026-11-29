@@ -25,6 +25,7 @@ aktualisiert: 2026-11-29
 - Die Varianz der Logpreisänderung über die Spanne τ ist das Mittel von |z(t+τ) minus z(t)| zum Quadrat, mit z gleich log(y).
 - Das zweite zentrale Moment, bezeichnet mit σ²x, misst die Streuung von X und heißt Varianz. Die positive Quadratwurzel der Varianz ist die Standardabweichung.
 - Die ersten zwei Momente einer Zufallsvariablen legen eine Normalverteilung eindeutig fest; für andere Verteilungen sind auch höhere Momente von Interesse.
+- Für jede Option gibt es eine Varianz, die implizite Varianz, bei der der geschätzte Modellwert gleich dem Marktpreis ist.
 
 ## Kernaussagen
 
@@ -248,6 +249,49 @@ aktualisiert: 2026-11-29
 - Im Steady State ist die Varianz des Preises eine Periode voraus eine unveränderliche Funktion der konstanten Varianz der Missverständnisse einer Generation.
 - Je größer die Varianz der Überzeugungen, desto stärker schadet den Noise Tradern ihr schlechtes Timing und desto stärker steigt zugleich das Preisrisiko, sodass die Arbitrageure ihre Gegenwetten zurücknehmen.
 - Die größere Varianz der Noise-Trader-Renditen kann ihnen langfristig eine hohe Wahrscheinlichkeit niedrigen Vermögens geben, auch wenn die erwartete Rendite höher ist.
+- Risiko wird statistisch als Varianz der tatsächlichen Renditen um die erwartete Rendite definiert. Je größer diese Varianz, desto riskanter gilt die Anlage. Gezählt werden Unter- und Überrenditen.
+- Die bilanzielle Risikomessung beachtet diese Aktienvorstellung, die Varianz der Renditen um die erwartete Rendite, kaum. Sie bleibt beim Ausfallrisiko fester Zahlungspflichten.
+- Risiko ist die Varianz der tatsächlichen Renditen um die erwartete Rendite. Bei einer Normalverteilung genügen erwartete Rendite und Varianz. Die Varianz steht dann für die Gefahr, die erwartete Rendite für die Chance.
+- Die Varianz eines Zwei-Anlagen-Portfolios ist die Summe der mit dem Quadrat der Gewichte malgenommenen Einzelvarianzen plus das Zweifache des Produkts der Gewichte und der Kovarianz. Die Kovarianz ist die Korrelation mal den beiden Standardabweichungen. Nur bei einer Korrelation von eins entfällt der Diversifikationsvorteil.
+- Wird eine einzelne Anlage dem Marktportfolio beigemischt, verschwindet der Term mit der eigenen Varianz, weil das Marktgewicht klein ist. Das hinzugefügte Risiko ist die Kovarianz mit dem Markt, nicht die eigene Varianz.
+- Bei einem Power-Law-Exponenten zwischen 1 und 2 haben die stabilen Pareto-Verteilungen unendliche Varianz. Die Standardabweichung ist dann kein gutes Risikomaß. Fama schätzte den Aktienexponenten 1965 auf 1,7 bis 1,9. Gabaix und andere finden 2003 einen Exponenten von etwa 3.
+- Das Mean-Variance-Rahmenwerk gewichtet Aufwärts- und Abwärtsbewegungen gleich. Das ist bei symmetrischen Verteilungen folgenlos und bei schiefen Verteilungen zu eng.
+- Historische Varianzen unterstellen, dass die vergangene Verteilung die künftige anzeigt. Das bricht, wenn sich die Eigenschaften der Anlage stark geändert haben.
+- Bei quadratischer Nutzenfunktion lässt sich der gesamte Nutzen in das erwartete Vermögen und die Standardabweichung dieses Vermögens pressen. Dann bleibt die Wahl auch außerhalb der Normalverteilung eine Wahl nach Erwartungswert und Varianz.
+- Aktienrisiko wird an der Varianz der tatsächlichen Renditen um die erwarteten Renditen gemessen. Größere Varianz heißt größeres Risiko. Bei versprochenen Cashflows ist das Maß stattdessen die Wahrscheinlichkeit, dass die Zahlungen ausbleiben.
+- Der Wert von Calls und von Puts steigt mit der Varianz des Basiswerts. Der Käufer kann nie mehr verlieren als den gezahlten Preis und kann an großen Bewegungen stark verdienen.
+- Die Ausnahme sind sehr tiefe In-the-Money-Calls. Sie ähneln dem Basiswert, und höhere Varianz kann den Wert des Basiswerts und damit den Call senken.
+- Im Black-Scholes-Call ist die eingehende Varianz die Varianz des Logarithmus des Basiswerts und muss eine Jahresvarianz sein. Bei serieller Korrelation von null wird eine Monatsvarianz mit 12 und eine Wochenvarianz mit 52 annualisiert.
+- Werden die Schritte eines Binomialbaums kürzer und die Preisänderungen bleiben groß, entsteht ein Sprungprozess. Werden die Änderungen mit den Schritten kleiner, wird der Prozess stetig und das Binomialmodell läuft auf Black-Scholes zu.
+- Die konkurrierenden Risiko-Rendite-Modelle definieren Risiko als Varianz der tatsächlichen Renditen um eine erwartete Rendite. Eine Anlage ist risikolos, wenn die tatsächliche Rendite immer gleich der erwarteten ist.
+- Die Varianz wird in eine firmenspezifische Komponente und eine Marktkomponente zerlegt. Vergütet wird nur die Marktkomponente, weil sie nicht diversifizierbar ist.
+- Zwei Bedingungen machen die tatsächliche Rendite gleich der erwarteten: kein Ausfallrisiko und kein Wiederanlagerisiko. Privat emittierte Papiere scheiden aus, weil auch die größten einen Rest Ausfallrisiko haben.
+- Das R² der Beta-Regression schätzt den Anteil der Varianz des Firmenrisikos, der auf das Marktrisiko entfällt. Der Rest, 1 minus R², ist firmenspezifische Varianz.
+- Bei Boeing, Monate 1996 bis 2000, stammen 9,43 Prozent der Varianz aus Marktquellen und 90,57 Prozent aus der Firma. Die firmenspezifische Varianz soll diversifizierbar sein und wird nicht mit einer höheren erwarteten Rendite vergütet.
+- Das Beta selbst ist die Kovarianz der Aktien- und der Marktrendite geteilt durch die Varianz der Marktrendite. Die Varianz des Marktes steht also im Nenner der Steigung.
+- Sind die Gewinne zweier Firmen nicht hoch korreliert, ist die Varianz der Gewinne der Kombination deutlich niedriger als die Varianz der einzeln geführten Firmen. Diese Senkung ist firmenspezifisches Risiko und ändert den Wert nicht, solange sie die Eigenkapitalkosten nicht trifft.
+- Geringere Variabilität der Cashflows kann die Verschuldungskapazität erhöhen. Dieser Vorteil ist gegen den sofortigen Vermögenstransfer an die vorhandenen Anleihegläubiger beider Firmen zu gewichten. Sie leihen nach der Übernahme an eine sicherere Firma, die Zinssätze stammen aber von den riskanteren Firmen vor der Fusion. Werden die Sätze nicht neu verhandelt, steigen die Anleihekurse auf Kosten der Aktionäre.
+- Lewellen (1971) analysiert den Vorteil als geringeres Ausfallrisiko. Das begründet einen höheren Wert der Schulden nach der Fusion zu Lasten der Eigenkapitalgeber. Ob der Firmenwert steigt, ist unklar.
+- Stapleton (1985) zeigt, dass der Effekt auf die Verschuldungskapazität immer positiv ist, auch bei vollkommen korrelierten Gewinnen, und dass der Vorteil steigt, wenn die Gewinne weniger korreliert sind und die Investoren risikoaverser sind.
+- Bleibt die Kapitalstruktur nach der Fusion unverändert und sind Eigen- und Fremdkapitalkosten gewichtete Durchschnitte, gleicht der Firmenwert trotz geringerer Gewinnvarianz der Summe der Einzelwerte.
+- Der Wert der Warteoption stammt weitgehend aus der Varianz der Cashflows. Höhere Varianz bedeutet einen höheren Wert der Option, das Projekt aufzuschieben.
+- Die Varianz des Barwerts lässt sich auf drei Wegen schätzen: aus der Varianz der Cashflows ähnlicher früherer Projekte, aus der Varianz der Barwerte über Szenarien oder Simulationen der Inputverteilungen, oder aus der durchschnittlichen Varianz der Firmenwerte in demselben Geschäft.
+- Die Annahme, die Varianz des Projektwerts bleibe über die Zeit unverändert, ist schwer zu rechtfertigen. Ein technologischer Sprung kann den Wert stark verändern.
+- Unsicherheit über die erwartete Optionsfrist kann die Varianz des Barwerts und darüber den erwarteten Wert der Rechte erhöhen.
+- Ist die Reservemenge sicher bekannt, hängt die Varianz des Underlyings ganz von der Preisvarianz der Ressource ab. Im Ölbeispiel ist das die Varianz von ln der Ölpreise, angesetzt mit 0,03.
+- Ist auch die Menge unsicher, gibt es zwei Varianzquellen. Sie lassen sich zur Varianz des Produkts aus Preis und Menge zusammenziehen, oder die Option wird als Rainbow-Option mit getrennten Varianzen bewertet. Getrennte Varianzen sind nötig, wenn die Quellen sich verschieden entwickeln, etwa eine steigende Preisvarianz und eine fallende Mengenvarianz.
+- Für das Aggregat der Reserven spricht viel dafür, nur den Rohstoffpreis als Varianzquelle zu nehmen, weil die Schätzung der gesamten Reserven genauer ist als die einzelner Reserven. Bei Gulf ist die Varianz der Ölpreise 0,03.
+- Ist der Rohstoffpreis die einzige Varianzquelle, sind die Reservewerte vollkommen korreliert, und die Bewertung als eine Option auf das Bündel ist gegenüber einem Portfolio von Optionen kaum teuer.
+- Die Varianz einer Expansion kommt aus Simulationen oder aus der Varianz börsennotierter Firmen desselben Geschäfts.
+- Die Varianz der Produkt-Cashflows ist positiv mit dem Call-Wert korreliert. Bei unterstellter gleicher Forschungsqualität erhält 3M für stabile Büroprodukte weniger Optionswert als Amgen in der Biotechnologie.
+- Die relevante Varianz ist die des Projektwerts über die Zeit, nicht die Streuung zu einem Zeitpunkt und nicht die Streuung des Jahresgewinns oder der Jahres-Cashflows.
+- Steigt die wahrgenommene Volatilität des Ölpreises, können Firmenwerte höher bleiben, auch wenn der Preis von 40 auf 25 Dollar je Barrel zurückfällt. Der Effekt und der Abstand zum Discounted Cashflow sind am größten bei hohem Anteil unentwickelter Reserven und hoher Preisvolatilität.
+- Bei konstantem Firmenwert steigt der Eigenkapitalwert, wenn die Standardabweichung und damit die Varianz steigt. Gleichzeitig steigt der Zins auf die Schuld.
+- Bei einer Konglomeratfusion sinkt die Varianz von Ergebnis und Cashflows, wenn die Ertragsströme nicht vollkommen korreliert sind. Das verbundene Eigenkapital verliert an Wert, die Gläubiger gewinnen.
+- Bei Eurotunnel sind die Duration der Schuld und die Varianz des Firmenwerts die zwei kritischsten Treiber des Eigenkapitalwerts. Alles, was die Volatilität des erwarteten Firmenwerts erhöht, erhöht den Optionswert.
+- Vulture Investing behandelt Risiko als Verbündeten. Eigenkapital tief notleidender Firmen in volatilen Sektoren ist mehr wert als Eigenkapital ebenso notleidender Firmen in stabilen Sektoren.
+- Weil Eigenkapital eine Call-Option auf den Firmenwert ist, steigt der Wert des Eigenkapitals, sonst gleich, wenn die Varianz des Firmenwerts steigt. Aktionäre können deshalb in riskante Projekte mit negativem Kapitalwert investieren, die sie besserstellen und Anleihen sowie die Firma schlechterstellen.
+- Bei Konglomeratsfusionen nicht vollkommen korrelierter Ertragsströme sinkt die Varianz der Gewinne und Cashflows. Der Wert des kombinierten Eigenkapitals fällt, die Gläubiger gewinnen.
 
 ## Funktionsweise
 
@@ -282,6 +326,12 @@ aktualisiert: 2026-11-29
 - Die Kovarianz ist die Kombination aus Korrelation und Volatilität; MVO wird instabil, wenn diese Matrix schlecht konditioniert ist.
 - Manche MVO-Nutzer ignorieren unzuverlässige Renditeinputs und nehmen ein Minimum-Varianz-Portfolio.
 - Bei Streuung über Branchen lässt sich im CAPM die gewünschte erwartete Rendite und Volatilität über das durchschnittliche Beta ansteuern.
+- Die aus ln(Assetpreisen) geschätzte Varianz ist linear in der Zeit, wenn die serielle Korrelation null ist, und wird bei Monatsdaten mit 12 und bei Wochendaten mit 52 zur Jahresvarianz.
+- Die in das Black-Scholes-Modell eingegebene Varianz muss eine annualisierte Varianz sein.
+- Für den Binomialbaum gilt u = Exp[(r − σ²/2)(T/m) + √(σ² T/m)] und d = Exp[(r − σ²/2)(T/m) − √(σ² T/m)], wobei σ² die Varianz der ln(Aktienkurse) ist, T die Optionslaufzeit und m die Zahl der Teilperioden.
+- Die Varianz des Firmenwerts ist das Quadrat des Marktwertgewichts des Eigenkapitals mal der Aktienvarianz plus das Quadrat des Schuldgewichts mal der Anleihevarianz plus zweimal beide Gewichte mal die Korrelation mal die beiden Standardabweichungen.
+- Werden die eigenen Anleihen nicht gehandelt, werden Varianz und Korrelation ähnlich gerateter Anleihen eingesetzt.
+- In der finanziellen Not kann die firmeneigene Schätzung irreführen, weil Aktien- und Anleihepreise volatiler werden. Eine oft zuverlässigere Alternative ist die durchschnittliche Varianz der Firmenwerte anderer Firmen der Branche.
 
 ## Voraussetzungen
 
@@ -347,6 +397,19 @@ aktualisiert: 2026-11-29
 - Das bivariate GARCH schätzt α10 = 3,98, α20 = 10,67, α12 = 0,12 und α22 = 0,12 als Koeffizienten der bedingten Varianzgleichungen.
 - Für IBM liegen die bedingten Varianzen von GARCH, BEKK und SV ähnlich, GARCH aber mit höheren Spitzen und einem zusätzlichen Gipfel 1993; für den S&P 500 fehlt dieser Gipfel um 1993 in BEKK, SV und der univariaten Analyse.
 - Ersatzportfolios teilen selbst historisch schwer mehr als 25 Prozent der Varianz einer in den S&P 500 aufgenommenen Aktie (Wurgler und Zhuravskaya 1999).
+- Beim kurzfristigen AT&T-Call wird die Varianz der ln(Aktienkurse) mit 0,36 angesetzt, bei einer annualisierten Standardabweichung von 60 Prozent.
+- Bei Avatek wird die Varianz des Aktienwerts als Quadrat der Standardabweichung von 93 Prozent angesetzt.
+- Im Beispiel der Pseudo-American-Bewertung beträgt die Varianz der ln(Aktienkurse) 0,05, der risikolose Satz 4 Prozent, die Restlaufzeit acht Monate.
+- Lube & Auto und Dalton Motors bleiben nach der Fusion bei 30 Prozent Schulden. Der Wert von 9.781,38 Millionen gleicht der Summe. Wird die Verschuldung wegen der geringeren Varianz auf 40 Prozent erhöht, das Beta auf 1,21 und die Fremdkapitalkosten unverändert gelassen, steigt der Wert auf 11.429,35 Millionen.
+- Illustration 28.1: Standardabweichung 42 Prozent, Varianz 0,1764, erwarteter Barwert 33,5 Millionen Dollar.
+- Avonex verwendet die durchschnittliche Varianz der Firmenwerte börsennotierter Biotechnologiefirmen von 0,224.
+- Im Binomialmodell mit symmetrischen Wahrscheinlichkeiten ist dt gleich 1 geteilt durch die Zahl der Perioden je Jahr. Mit der Varianz aus 42 Prozent Standardabweichung, 5 Prozent risikolosem Satz und 20 Prozent Dividendenrendite sind u gleich 1,1994 und d gleich 0,5178.
+- Home Depot: die Standardabweichung von ln des Reinvestitionsbedarfs ist 22,36 Prozent, die Varianz von ln der Nettoinvestitionen wird als (0,2237) zum Quadrat gleich 0,05 angesetzt.
+- Ambev verwendet 35 Prozent Standardabweichung der Firmenwerte kleiner Getränkefirmen, Secure Mail 50 Prozent bei börsennotierten Datenbankfirmen.
+- Eurotunnel: mit 15 Prozent Eigenkapitalgewicht, 85 Prozent Schuldgewicht, 41 und 17 Prozent logarithmischen Standardabweichungen und Korrelation 0,50 ist die Varianz des Firmenwerts 0,0335.
+- Das Projekt mit Kapitalwert minus 2 Millionen setzt die Varianz des Firmenwerts von 0,16 auf 0,25. Das Eigenkapital steigt von 75,94 auf 77,71 Millionen Dollar, die Schuld fällt von 24,06 auf 20,29 Millionen.
+- Ausgangslage: Vermögenswert 100 Millionen Dollar, Nennwert zehnjähriger Zero-Coupon-Schuld 80 Millionen, Standardabweichung 40 Prozent, Eigenkapital 75,94 Millionen, Schuld 24,06 Millionen. Ein Projekt mit Kapitalwert minus 2 Millionen hebt die Standardabweichung auf 50 Prozent, die Varianz auf 0,25. Inputs: Basiswert 98 Millionen, Ausübungspreis 80 Millionen, Laufzeit 10 Jahre, risikoloser Satz 10 Prozent. Black-Scholes: Eigenkapital 77,71 Millionen, Schuld 20,29 Millionen, Firma 98 Millionen.
+- Lube & Auto und Gianni Cosmetics, Korrelation der Cashflows 0,4, Gewichte 0,4 und 0,6, Standardabweichungen 40 und 50 Prozent: die kombinierte Varianz ist 0,154. Das kombinierte Eigenkapital fällt von 210,42 auf 207,58 Millionen Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

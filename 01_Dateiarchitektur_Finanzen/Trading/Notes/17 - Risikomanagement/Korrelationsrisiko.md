@@ -55,6 +55,9 @@ aktualisiert: 2026-11-29
 - In Stresszeiten liegt die Korrelation verschiedener Assets höher als in ruhigen Phasen oder bei steigenden Aktienkursen.
 - Die gemeinsame Bewegung ist nicht fest: ein S&P-500-Tag von plus 2 Prozent bei einer unerwarteten Zinssenkung der RBA um 25 Basispunkte kann den australischen Dollar trotzdem fallen lassen.
 - Beim Drei-Monats-Risk-Reversal korrelieren manche Währungen in ruhigen Phasen schlecht mit dem Indikator und in Stressphasen stärker. Ein Overlay der gesamten Aktienmarktperformance kann die Wirksamkeit des Faktors verbessern.
+- Der Diversifikationsrat, Immobilien ins Portfolio zu nehmen, stützte sich auf die niedrigen oder negativen Korrelationen von 1947 bis 1982; nach drei Jahrzehnten Verbriefung kann dieser Rat überholt sein, weil Immobilien sich wie andere Finanzaktiva verhalten.
+- Anfang der 1980er Jahre lief die Immobilienrisikoprämie unabhängig von Aktien- und Anleiheprämien; ab Mitte der 1990er Jahre und beschleunigt im letzten Jahrzehnt der Reihe bis 2010 konvergierte sie mit beiden.
+- Mit mehr Immobilienkapitalgesellschaften und REITs ist eine deutlich höhere Korrelation der Immobilienpreise über verschiedene Regionen zu erwarten.
 
 ## Funktionsweise
 

@@ -172,6 +172,12 @@ aktualisiert: 2026-11-29
 - Andere Modelle erzeugen ebenfalls Unter- und Überreaktion: Daniel et al. mit Overconfidence und verzerrter Selbstzuschreibung, Hong und Stein mit getrennten Anlegerklassen für Fundamentalnachrichten und Preistrends, sowie Frankel und Froot (1988), Cutler, Poterba und Summers (1991) und De Long et al. (1990a) mit trendfolgenden Noise Tradern und Arbitrageuren.
 - Kurze Preisbewegungen von Periode 0 zu Periode 1 setzen sich im Durchschnitt von Periode 1 zu Periode 2 fort, sodass die Renditen auf kurzen Horizonten positiv korreliert sind.
 - Das Muster passt zur positiven seriellen Korrelation der Renditen über mehrere Monate aus Kapitel 5, doch in diesem Modell unterreagieren die Preise nicht auf Nachrichten.
+- Wird der lange Horizont in Monaten statt in Jahren gefasst, zeigt sich positive serielle Korrelation oder Preismomentum.
+- Aktien, die in den letzten Wochen oder Monaten gestiegen sind, übertreffen den Markt in den nächsten Wochen oder Monaten tendenziell weiter, und Aktien, die gefallen sind, bleiben schwach.
+- Jegadeesh und Titman (1993, 2001) belegen Preismomentum über Zeiträume von bis zu acht Monaten: Aktien, die in den letzten sechs Monaten gestiegen sind, steigen tendenziell weiter, Aktien, die gefallen sind, fallen tendenziell weiter.
+- Der Momentum-Effekt ist an den europäischen Märkten ebenso stark und an den Emerging Markets schwächer.
+- Eine mögliche Ursache ist, dass Publikumsfonds eher vergangene Gewinner kaufen und vergangene Verlierer abstoßen und so Preiskontinuität erzeugen.
+- Über sehr kurze Fristen, Minuten oder Stunden, ist Preisabhängigkeit eher Marktstruktur als Ineffizienz, und Chartisten, die diese kurzen Bewegungen verfolgen, werden selten zu beständigen Gewinnern.
 
 ## Funktionsweise
 
@@ -189,6 +195,9 @@ aktualisiert: 2026-11-29
 - Der Kauf von Growth-Titeln mit hohem Momentum verbessert die Performance am Einjahreshorizont um 400 Basispunkte.
 - Der Kauf der billigsten Titel innerhalb des Growth-Universums verbessert die Einjahresperformance um 300 Basispunkte.
 - Momentum zusätzlich zu einer Value-Strategie bringt gedämpftere Vorteile. Value-Manager tun sich generell schwerer, das Value-Universum zu schlagen, als Growth-Manager das Growth-Universum.
+- Positive serielle Korrelation wird genutzt, indem nach Perioden mit positiven Renditen gekauft und nach Perioden mit negativen Renditen verkauft wird; die Korrelation muss die Transaktionskosten decken.
+- Eine Filterregel kauft, wenn der Kurs X Prozent über ein früheres Tief steigt, und hält, bis er X Prozent unter ein früheres Hoch fällt; kleinere Filter erzeugen mehr Transaktionen und höhere Kosten, die Regel setzt Preismomentum voraus.
+- Die Relative Stärke setzt jüngere Preise ins Verhältnis zum Durchschnittspreis einer festgelegten Periode, etwa sechs Monate, oder zum Preis am Periodenanfang; hoch bewertete Aktien gelten als gute Anlagen, ebenfalls unter der Annahme von Preismomentum.
 
 ## Regeln und Kriterien
 
@@ -197,6 +206,8 @@ aktualisiert: 2026-11-29
 
 - Unterstützung für die Skepsis, dass die Mehrheit der Menge zuvorkommen kann, liefert der Befund, dass Denken in drei Schritten, nötig für den Ausstieg vor den anderen, in der Stichprobe sehr wenige Spieler betrifft.
 - Frankel und Froot finden trendfolgende Erwartungen nur für den nächsten Monat, bei gleichzeitiger Erwartung einer Abwertung des Dollars innerhalb eines Jahres zurück zu den Fundamentaldaten; die Prognosedienste empfahlen den Kauf und hielten den Dollar zugleich für fundamental überbewertet.
+- Nur die 0,5-Prozent-Filterregel schlägt Buy-and-hold, und nur vor Kosten, mit 11,5 Prozent gegen 10,4 Prozent; 12.514 Transaktionen drehen das Ergebnis nach Kosten auf minus 103,6 Prozent.
+- Nach Kosten schlägt keine der Filterregeln von 0,5 bis 20 Prozent die Buy-and-hold-Rendite; bei 20 Prozent bleiben nach Kosten 3,0 Prozent bei 110 Transaktionen gegen 9,8 Prozent Buy-and-hold.
 
 ## Beispiele
 

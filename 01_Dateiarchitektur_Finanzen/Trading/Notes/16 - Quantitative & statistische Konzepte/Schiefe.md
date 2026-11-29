@@ -82,6 +82,17 @@ aktualisiert: 2026-11-29
 - Fundamentalanalyse deckt die Treiber dieser Verteilungen auf, statt eine Normalverteilung anzunehmen. Renditeverteilungen und die zugehörigen Value-at-Risk-Profile müssen nicht normalverteilt sein.
 - Operating Leverage und Asset-Turnover-Risiko können zusammen die Chance großer Renditen und die Chance sehr schlechter Renditen erzeugen. Deshalb erfasst die Standardabweichung nicht alle Aspekte des Risikos.
 - Firma A hat durch höheres Margen- und Asset-Turnover-Risiko eine höhere Wahrscheinlichkeit niedriger und hoher Werte als Firma B. Der Vergleich zeigt den Tradeoff zwischen Upside und Downside.
+- Die Schiefe misst die Neigung der Renditeverteilung zu positiven oder negativen Ausgängen. Die abgebildete Verteilung einer riskanten Aktie ist positiv schief, weil große positive Renditen wahrscheinlicher sind als große negative.
+- Normalverteilungen sind symmetrisch und haben keine Schiefe. Dann genügen erwartete Rendite und Varianz.
+- Anleger bevorzugen positiv schiefe Verteilungen gegenüber negativ schiefen und wägen diese Schiefe zusammen mit der erwarteten Rendite gegen Varianz und Kurtosis ab.
+- Aktienrenditen sind nicht symmetrisch. Sie haben dicke Ränder und eher extreme positive als extreme negative Werte, weil die Rendite nicht unter minus 100 Prozent liegen kann. Daraus folgt positive Schiefe.
+- Bei symmetrischen Verteilungen ist der Unterschied von Aufwärts- und Abwärtsrisiko belanglos, weil beide Seiten gleich sind. Das Mean-Variance-Rahmenwerk gewichtet beide gleich. Bei asymmetrischen Verteilungen können sie auseinanderfallen. Berücksichtigt werden soll nur die nicht diversifizierbare Co-Schiefe.
+- Verliererportfolios bieten eher stark schiefe Renditen: die Überschussrenditen stammen von wenigen Aktien mit außerordentlichen Renditen und nicht von beständiger Leistung.
+- Diese Portfolios enthalten eher niedrigpreisige Aktien, die für weniger als 5 Dollar gehandelt werden und zudem höhere Transaktionskosten verursachen.
+- Multiples wie das Kurs-Gewinn-Verhältnis können nicht kleiner als null sein und sind nach oben unbeschränkt. Ihre Verteilungen sind deshalb zu den positiven Werten schief, die Durchschnitte liegen über den Medianen, und der Median bildet die typische Firma besser ab. Beim Median liegt die Hälfte der Firmen der Gruppe darunter und die Hälfte darüber.
+- Im Januar 2011 lag bei US-Firmen der Durchschnitt des Current-KGV bei 49,82 gegen einen Median von 19,50, beim Trailing-KGV bei 38,19 gegen 17,79 und beim Forward-KGV bei 21,40 gegen 16,16. Die Asymmetrie ist in den Schiefewerten festgehalten. Für diese Kennzahlen wurde ein KGV über 200 auf 200 gesetzt.
+- Ausreißer mit einem KGV von 500, 2.000 oder 10.000 entstehen auch, wenn der Gewinn auf den Bruchteil eines Cent fällt, und ziehen den Durchschnitt von der Stichprobe weg. Perzentile sind nützlicher als Minimum und Maximum.
+- Die Verteilung der PEG-Verhältnisse im Januar 2011 ähnelt der Verteilung der Kurs-Gewinn-Verhältnisse. Der Durchschnitt liegt in beiden Gruppen weit über dem Median: am Gesamtmarkt 6,82 gegen 2,13 bei einer Standardabweichung von 73,21 und 1.914 Firmen, bei Technologiefirmen 4,68 gegen 2,06 bei einer Standardabweichung von 12,8 und 116 Firmen. Das PEG ist bei 10 gedeckelt. Quelle Value Line.
 
 ## Funktionsweise
 
@@ -113,6 +124,9 @@ aktualisiert: 2026-11-29
 - Die Maximum-Likelihood-Formparameter der Minima sind ab einer Blocklänge von 63 etwa 0,33; die der Maxima sind kleiner und weniger stabil, bleiben aber signifikant von null verschieden.
 - Die monatlichen prozentualen Logrenditen von Januar 1926 bis Dezember 2008 haben die Schiefe minus 0,068 für IBM und minus 0,521 für den S&P 500.
 - Die Schiefe der Tagesrenditen von Euro-Kurs, Yen-Kurs, IBM und Dell, Januar 1999 bis Dezember 2004, 1496 Beobachtungen, beträgt 0,0342, minus 0,1674, minus 0,0530 und minus 0,0383.
+- Die Verteilung der Enterprise-Value-zu-EBITDA-Multiples US-Firmen im Januar 2011 ist stark rechtsschief: Der Durchschnitt liegt bei 54,8, der Median näher bei 10. Positive Ausreißer schieben den Mittelwert über den Median. Dieselbe Schiefe zeigen die Verteilungen in Europa, in den Schwellenländern und in Japan.
+- Die Verteilung der Kurs-Buchwert-Verhältnisse US-Firmen im Januar 2011 ist ebenfalls stark rechtsschief. Der Durchschnitt liegt bei 4,59, der Median bei 1,79.
+- Dieselbe rechtsschiefe Form gilt für die Verteilung der Kurs-Gewinn-Verhältnisse, an der die EBITDA-Verteilung gemessen wird.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -18,6 +18,7 @@ aktualisiert: 2026-11-29
 
 ## Kurzdefinition
 
+- Auf einem Chart ist die Widerstandslinie die obere Grenze, über die die Preise kaum vorstoßen. Üblicherweise wird sie aus vergangenen Preisen geschätzt.
 
 ## Kernaussagen
 
@@ -99,6 +100,8 @@ aktualisiert: 2026-11-29
 - Ein erneutes Scheitern an einer alten Decke, besonders wenn der Markt dort früher schon scheiterte, spricht für einen extrem schwachen Markt.
 - Diese Zonen sind die Ziele, an denen der Markt kämpfen oder drehen kann, und sie bleiben als DNA auf der Chart liegen.
 - Gelingt der Bruch einer lange gehaltenen Decke, ist der überwundene Widerstand bedeutender, und danach liegt eine starke Plattform.
+- Die Wertspanne aus einem Bewertungsmodell kann die Niveaus bestimmen: Der maximale Wert wird zur Widerstandslinie und der minimale Wert zur Unterstützungslinie.
+- Bewertung spielt im Charting kaum eine Rolle. Ein Weg, sie zu nutzen, ist, Widerstand und Unterstützung daraus zu bestimmen.
 
 ## Voraussetzungen
 
@@ -215,3 +218,4 @@ aktualisiert: 2026-11-29
 ## Verwandte Themen
 
 - Balance
+- Chartisten sehen die Preise ebenso von der Anlegerpsychologie getrieben wie von finanziellen Variablen. Sie nehmen an, dass Preise in vorhersagbaren Mustern laufen und dass nicht genug marginale Investoren diese Muster beseitigen.

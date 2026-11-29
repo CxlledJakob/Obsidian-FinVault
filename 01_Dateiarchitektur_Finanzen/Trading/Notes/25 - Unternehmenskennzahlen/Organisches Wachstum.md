@@ -26,6 +26,9 @@ aktualisiert: 2026-11-29
 - Vom zweistelligen Umsatzanstieg der letzten fünf Jahre stammten etwa 2,5 Prozentpunkte aus einer Bilanzierungsänderung. Den größten Beitrag zum Anstieg des Dollarumsatzes leistete das Supply-Chain-Geschäft, das das Wachstum der Zahl eigener und Franchise-Filialen in Nordamerika spiegelt.
 - Im niedrigen Szenario liegen Filialwachstum und Same-Store-Umsatz in den USA und international deutlich unter den historischen Standards und der Unternehmensguidance; eigene Filialen legen weniger zu als in der Vergangenheit, und die Supply Chain wächst im Gleichschritt mit dem Inlandsumsatz.
 - Das hohe Szenario nimmt niedrig zweistelliges Umsatzwachstum in den USA und international an, passend zu schneller Filialeröffnung und Same-Store-Zuwächsen; die Supply Chain entwickelt sich ähnlich wie das US-Geschäft, eigene Filialen wachsen hoch einstellig.
+- Interne Investitionen stehen in der Kapitalflussrechnung als Investitionsausgaben. Externe Investitionen sind Übernahmen und werden buchhalterisch nicht als Investitionsausgaben klassifiziert. In der Bewertung gehören beide zur Reinvestition.
+- Wird historisches Wachstum aus Übernahmen fortgeschrieben und die Übernahme gleichzeitig aus den Investitionen weggelassen, wird die Firma überbewertet, weil der Nutzen gezählt und nicht bezahlt wird.
+- Der Wachstumsteil, der aus Übernahmen stammt, bleibt aus der Bewertung heraus, wenn unterstellt wird, Übernahmen zum fairen Preis änderten den Wert nicht, weil Zielaktionäre Synergie und Kontrollwert erhalten.
 
 ## Funktionsweise
 
@@ -44,6 +47,9 @@ aktualisiert: 2026-11-29
 
 ## Beispiele
 
+- Cisco wuchs in den 1990er Jahren bei Umsatz und Gewinn um 60 bis 70 Prozent jährlich, und der Marktwert stieg auf das Hundertfache. Ein großer Teil dieses Wachstums kam aus Übernahmen kleiner Technikfirmen, nicht allein aus internem Wachstum. Die Übernahmen des Jahres 1999 von zusammen 2.516 Millionen Dollar wurden als übliche Reinvestition behandelt und nicht als Ausreißer.
+- Ciscos Wachstum von 1990 bis 1999 kam vor allem aus dem Kauf kleiner Firmen mit vielversprechenden Technologien, die Cisco dann kommerziell entwickelte. 1999 waren es 15 Firmen, und diese Übernahmen machten fast 80 Prozent der Reinvestition aus.
+- Dieselbe historische Wachstumsrate über weitere fünf Jahre fortzuschreiben hieße, dass auch die Zahl der Übernahmen mitwächst und Cisco fünf Jahre später fast 80 Firmen übernehmen müsste.
 
 ## Unterschiedliche Quellenpositionen
 

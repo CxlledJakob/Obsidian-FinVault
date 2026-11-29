@@ -26,6 +26,7 @@ aktualisiert: 2026-11-29
 - Das Asset-Turnover-Risiko ist die Chance, dass der Umsatz zu den Net Operating Assets nicht das erwartete Niveau erreicht.
 - Asset-Turnover-Risiko ist ein Treiber des fundamentalen Risikos. Zusammen mit der Flexibilität des Operating Leverage bestimmt es das Downside-Risiko und belohnt dieses Risiko zugleich mit Upside-Potenzial.
 - Der Asset Turnover ist ATO = Umsatz / Net Operating Assets (Sales/NOA), im Formelanhang mit Verweis auf Seite 373.
+- Die Umsatzumschlagshäufigkeit des Eigenkapitals ist Umsatz geteilt durch den Buchwert des Eigenkapitals. Die Umsatzumschlagshäufigkeit des Kapitals ist Umsatz geteilt durch den Buchwert des Kapitals.
 
 ## Kernaussagen
 
@@ -91,6 +92,18 @@ aktualisiert: 2026-11-29
 - Wachstumsoptionen gehen in die Value-at-Risk-Analyse ein, indem Umsatz-, Margen- und Asset-Turnover-Szenarien für den Fall ihrer Ausübung angelegt und mit Wahrscheinlichkeiten versehen werden.
 - Der Index führt die Treiber des Asset Turnover auf den Seiten 376–378, die ATO-Prognose auf den Seiten 522–523 und das ATO-Risiko auf Seite 653.
 - Die Profitabilitätsanalyse verzeichnet den Tradeoff von Profit Margin und Asset Turnover auf den Seiten 374 und 375.
+- Das erwartete Wachstum der Eigenkapitalgewinne ist Thesaurierungsquote mal Nettomarge mal Umsatz geteilt durch den Buchwert des Eigenkapitals.
+- Das erwartete Wachstum des operativen Gewinns ist Reinvestitionsquote mal Nachsteuer-Operativmarge mal Umsatz geteilt durch den Buchwert des Kapitals.
+- Sinkt die Gewinnmarge und steigt der Umsatz nicht im selben Verhältnis, fallen die erwartete Eigenkapitalrendite und die erwartete Kapitalrendite.
+- Die Wahl zwischen Niedrigpreis mit hohem Volumen und Hochpreis mit niedrigerem Volumen legt fest, welche Gewinnmarge und welche Umschlagshäufigkeit in die Bewertung eingehen. Preiserhöhungen verändern die Umschlagshäufigkeit kaum, wenn die Nachfrage unelastisch ist.
+- Die Wahl zwischen Volumenführer, niedrigem Preis bei hohem Volumen, und Preisführer, hohem Preis bei geringerem Volumen, bestimmt die Gewinnmarge und die Turnover Ratio der Bewertung.
+- Wie eine Preisänderung die Turnover Ratio trifft, hängt von der Preiselastizität ab. Bei unelastischer Nachfrage bleibt die Turnover Ratio nahezu unverändert, und der Firmenwert ist in der Regel bei der Preisführerstrategie höher. Bei elastischer Nachfrage kann die Turnover Ratio überproportional fallen, und der Firmenwert steigt mit der Volumenführerstrategie.
+- Das erwartete Wachstum der ersten fünf Jahre ist Gewinnmarge mal Umsatz je Buchwert des Eigenkapitals mal Thesaurierungsquote. Im Beispiel ergeben 10 Prozent Marge, Umsatz/Buchwert 2,5 und 80 Prozent Thesaurierung 20 Prozent Wachstum; 5 Prozent Marge, Umsatz/Buchwert 4,0 und dieselbe Thesaurierung ergeben 16 Prozent.
+- Der Markenwert steckt bereits in höheren operativen Margen, höheren Turnover Ratios und dadurch höheren Kapitalrenditen. Ein zusätzlicher Markenaufschlag auf den Discounted-Cashflow-Wert zählt denselben Vorteil doppelt.
+- Bei jungen Firmen mit negativen Gewinnen hängen die künftigen Cashflows von drei Größen ab: dem erwarteten Umsatzwachstum, der Ziel-Operativmarge und dem Sales-to-Capital-Verhältnis. Die ersten beiden bestimmen den operativen Gewinn, das Sales-to-Capital-Verhältnis den Reinvestitionsbedarf.
+- Ein höheres Sales-to-Capital-Verhältnis senkt den Reinvestitionsbedarf und hebt den Cashflow. Zugleich steigt die künftige Kapitalrendite. Übersteigt sie die Kapitalkosten deutlich, treten neue Wettbewerber ein, und operative Margen sowie Umsatzwachstum werden schwerer haltbar.
+- Wertvollere Markennamen erlauben entweder höhere Preise als die Konkurrenz für dieselben Produkte, also höhere Margen, oder mehr Absatz zum gleichen Preis, also höhere Turnover Ratios. Solche Firmen haben gewöhnlich höhere Kapitalrenditen und einen höheren Wert als die Wettbewerber der Branche.
+- Ein Kostenvorteil wirkt auf zwei Wegen auf den Wert: gleicher Preis bei deutlich höherer operativer Marge, oder niedrigere Preise bei deutlich höherem Capital Turnover. Der Nettoeffekt höherer Margen oder höherer Umschlagshäufigkeit hebt die Kapitalrendite und darüber das erwartete Wachstum.
 
 ## Funktionsweise
 
@@ -151,6 +164,14 @@ aktualisiert: 2026-11-29
 - Regina, später gescheitert: Umsatz 67,654, 76,144, 128,234 und 181,123 Tausend Dollar von 1985 bis 1988, operativer Gewinn 4.456, 9.826, 14.878 und 21.904 Tausend. Forderungen netto von 8.551 Tausend 1984 auf 51.076 Tausend 1988, Vorräte von 11.109 auf 39.135 Tausend.
 - Nike wies im Geschäftsjahr 2004 eine Nachsteuer-Kerngewinnmarge von 7,84 Prozent bei einem Asset Turnover von 2,759 aus. Der Analyst prognostiziert, dass Marge und Turnover bei 5,1 Prozent Umsatzwachstum fortbestehen.
 - Die sieben Value-at-Risk-Szenarien für Nike variieren den Asset Turnover von 1,5 bei 1,0 Prozent Umsatzwachstum und 4,0 Prozent Marge bis 3,1 bei 6,5 Prozent Wachstum und 8,9 Prozent Marge. Szenario 5 hält Turnover 2,759, Marge 7,84 Prozent und Wachstum 5,1 Prozent.
+- Whole Foods: Umsatz 9.006 Millionen Dollar auf einen Buchwert des Eigenkapitals von 1.628 Millionen, Umschlag 5,53. Nettomarge 2,73 Prozent mal 5,53 ergibt die Eigenkapitalrendite von 15,11 Prozent. In der stabilen Phase wird der Umsatz je Buchwert des Eigenkapitals mit 4,00 angesetzt.
+- Coca-Cola: Umsatz 35.119 Millionen Dollar auf 31.679 Millionen investiertes Kapital, Umsatz je Kapital 1,11. Nachsteuer-Operativmarge 14,43 Prozent mal 1,11 ergibt die Kapitalrendite von 16 Prozent. In der stabilen Phase läuft das Umsatz-Kapital-Verhältnis auf 1 zu.
+- Fällt im Zahlenbeispiel die Gewinnmarge von 10 auf 5 Prozent und bleibt der Umsatz je Buchwert des Eigenkapitals bei 2,50, sinkt das Wachstum der ersten fünf Jahre von 20 auf 10 Prozent, gerechnet als 0,8 mal 0,05 mal 2,50. Das Kurs-Umsatz-Verhältnis fällt von 2,35 auf 0,77.
+- Bei 10 Dollar Buchwert je Aktie und 11,5 Prozent Eigenkapitalkosten liefert die Hochmargenstrategie mit Umsatz/Buchwert 2,5 einen Preis von 58,83 Dollar, gerechnet als 2,35 mal 2,5 mal 10. Die Niedrigmargenstrategie mit Umsatz/Buchwert 4,0 liefert 39,86 Dollar, gerechnet als 0,9966 mal 4 mal 10. Wertmaximierend ist die Hochmargenstrategie.
+- Whole Foods hält eine Nettomarge von 2,73 Prozent und einen Umsatz je Buchwert des Eigenkapitals von 5,53. Eine Preissenkung um 10 Prozent senkt die Marge auf 2,5 Prozent, hebt den Umsatz gleicher Läden um 15 Prozent und den Umsatz/Buchwert auf 6,36, also 5,53 mal 1,15. Das Kurs-Umsatz-Verhältnis steigt nur von 0,55 auf 0,56, der Eigenkapitalwert aber von 4.967,36 auf 5.812,63 Millionen Dollar.
+- Coca-Cola setzt 2010 je Dollar investierten Kapitals 1,11 Dollar Umsatz um, der Generikahersteller Cott 2,88. Generische Hochvolumenanbieter können mehr Umsatz je Kapitaldollar erzeugen.
+- Verliert Coca-Cola die Marke und übernimmt Cotts Marge und Cotts Umsatz-Kapital-Verhältnis, fällt die Kapitalrendite von 16,00 auf 9,49 Prozent, das Verhältnis Enterprise Value zu Umsatz von 3,51 auf 1,22 und der Unternehmenswert von 123.199 auf 42.968 Millionen Dollar.
+- Sunmask hat einen Nachsteuer-Betriebsgewinn von 300 Millionen Dollar auf 10 Milliarden Umsatz und ein Capital-Turnover-Verhältnis, Umsatz zum Buchwert des Kapitals, von 2,5. Die Firma reinvestiert 60 Prozent des Nachsteuer-Betriebsgewinns und ist voll eigenfinanziert bei 10 Prozent Kapitalkosten. Die betrachtete Änderung hebt die operative Marge von 3 auf 5 Prozent bei unverändertem Capital Turnover, senkt die Reinvestitionsquote auf 40 Prozent und die Kapitalkosten auf 9 Prozent am optimalen Verschuldungsgrad.
 
 ## Unterschiedliche Quellenpositionen
 

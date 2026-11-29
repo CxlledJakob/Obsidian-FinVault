@@ -42,6 +42,26 @@ aktualisiert: 2026-11-29
 - Liegen die Renditen von US-Treasuries unter der erwarteten Inflation, ist die Realrendite negativ. Das hängt vom betrachteten Kurvenabschnitt ab. Halter von US-Schulden verlieren dann Kaufkraft.
 - Der Text verbindet negative kurzfristige Realrenditen damit, dass die Fed verhindert, dass die USA wie Japan in Jahre der Deflation fallen.
 - In einem deflationären Umfeld steigt die Kaufkraft selbst dann, wenn man bei 0 Prozent Zinsen nichts verdient.
+- Für eine reale erwartete Rendite ist bei einem realen risikofreien Satz anzusetzen. Staatswechsel und Staatsanleihen sind nominal risikofrei, real aber nicht, weil die erwartete Inflation schwanken kann.
+- Den nominalen Zins um eine erwartete Inflationsrate zu kürzen, liefert bestenfalls eine Schätzung des realen risikofreien Satzes. Inflationsindexierte Treasuries füllen die Lücke: sie garantieren eine reale Rendite. Drei Prozent real ergeben ungefähr 7 Prozent nominal bei 4 Prozent Inflation und 5 Prozent nominal bei 2 Prozent Inflation.
+- Kann Kapital frei in die Volkswirtschaften mit den höchsten Realrenditen fließen, dürfen sich die realen risikofreien Sätze zwischen den Märkten nicht unterscheiden. Der aus der inflationsindexierten US-Treasury geschätzte reale Satz kann dann in jedem Markt verwendet werden.
+- Gibt es Reibungen und Schranken für Kapitalströme, soll die erwartete langfristige Realrendite einer Volkswirtschaft im Gleichgewicht gleich ihrer erwarteten langfristigen realen Wachstumsrate sein. Der reale risikofreie Satz eines reifen Landes wie Deutschland läge dann deutlich unter dem eines Landes mit höherem Wachstumspotenzial wie Ungarn.
+- 2011 wurde der Zins der inflationsindexierten US-Treasury von 1 Prozent als globaler Realsatz im Aufbau verwendet. Zusammen mit 6 Prozent erwarteter Inflation in Indien ergab das 7 Prozent risikofreien Satz in Rupien.
+- Der Aufbau schreibt den risikofreien Satz jeder Währung als erwartete Inflation plus erwarteten Realsatz. Für den Realsatz dient der Satz der inflationsindexierten US-Treasury, mit der Begründung, Realsätze sollten weltweit gleich sein.
+- Der Treasury-Bond-Satz ist die Summe aus erwarteter Inflation und erwartetem Realsatz. Wird das reale Wachstum dem Realsatz gleichgesetzt, soll die langfristig stabile Wachstumsrate dem Treasury-Bond-Satz entsprechen.
+- Im zweistufigen Modell für den S&P 500 zum 1. Januar 2011 wird das Wachstum nach fünf Jahren deshalb auf den Treasury-Satz von 3,29 Prozent gesetzt. Für den Bovespa am 30. September 2009 liegt das Wachstum nach fünf Jahren bei 3,45 Prozent, dem US-Treasury-Satz dieses Tages.
+- Ein realer risikofreier Satz in der Kostengleichung liefert reale Eigenkapitalkosten. Mit 1,5 Prozent, der Rendite einer inflationsindexierten TIPS-Anleihe, Beta 0,88, reifer Prämie 4 Prozent, Lambda 0,27 und Länderprämie 3,66 Prozent betragen die realen Eigenkapitalkosten von Embraer 1,5 plus 0,88 mal 4 plus 0,27 mal 3,66 gleich 6,01 Prozent.
+- Dieselbe Formel mit nominalen Sätzen liefert nominale Kosten. In Dollar mit Treasury 3,8 Prozent sind es 8,31 Prozent. In nominalen brasilianischen Real, ausgehend von 8 Prozent lokalem Nominalsatz, 12,51 Prozent.
+- Die Alternative skaliert die Dollar-Kosten mit der Inflationsdifferenz und unterstellt, dass die Risikoprämie mit der Inflation mitwächst. Aus 8,31 Prozent werden so 12,56 Prozent nominale Real-Kosten, nicht ein Realsatz.
+- Der nominale risikolose Zins ist der reale risikolose Zins plus die erwartete Inflationsrate.
+- Langfristig läuft der reale risikolose Zins auf die reale Wachstumsrate der Wirtschaft zu, und der nominale risikolose Zins nähert sich der nominalen Wachstumsrate der Wirtschaft.
+- Eine einfache Daumenregel begrenzt die stabile Wachstumsrate durch den risikolosen Zins der Bewertung: sie soll ihn in der Regel nicht übersteigen. Das hält die ewige Rate auch unter dem Diskontsatz.
+- Der risikofreie Satz besteht aus der erwarteten Inflation und der erwarteten Realrendite.
+- Die erwartete Realrendite im risikofreien Satz muss langfristig dem realen Wachstum entsprechen.
+- Weil der risikofreie Satz diese beiden Teile enthält, ist er ein brauchbarer Proxy für das langfristige nominale Wachstum der Wirtschaft, und keine Firma kann dauerhaft schneller wachsen als dieses Wachstum.
+- In den Zeitvergleichen ist der Realzins der Nominalzins minus die erwartete Inflation. Der Anstieg des erwarteten Kurs-Gewinn-Verhältnisses von 6,35 auf 10,65 kommt vor allem aus dem Fall dieses Realzinses: In Periode 1 stehen 11 Prozent Nominalzins und 5 Prozent erwartete Inflation, in Periode 2 stehen 6 Prozent und 4 Prozent.
+- Bei sonst gleichen Bedingungen sollten Länder mit höheren Realzinsen niedrigere Kurs-Gewinn-Verhältnisse haben als Länder mit niedrigeren Realzinsen.
+- Land 1 hat 10 Prozent T-Bond-Satz und 4 Prozent erwartete Inflation, Land 2 hat 5 Prozent T-Bond-Satz und ebenfalls 4 Prozent Inflation. Das erwartete KGV ist 6,625 gegen 15,29. Mitunterschieden haben sich die Marktprämie, 4 gegen 5,5 Prozent, und das reale BSP-Wachstum, 2 gegen 3 Prozent, bei gleicher Ausschüttung von 50 Prozent. Der Abstand lässt sich über die Fundamentaldaten rechtfertigen.
 
 ## Funktionsweise
 
@@ -60,6 +80,8 @@ aktualisiert: 2026-11-29
 
 ## Beispiele
 
+- Für eine US-Firma im Jahr 2011 kann die stabile Rate real nur 1 Prozent betragen, nominal in US-Dollar dagegen bis 2,0 Prozent.
+- Für Procter & Gamble setzt der Text die stabile Rate auf 3 Prozent, knapp unter dem nominalen Wachstum der Weltwirtschaft und unter dem damaligen risikolosen Zins von 3,5 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 
