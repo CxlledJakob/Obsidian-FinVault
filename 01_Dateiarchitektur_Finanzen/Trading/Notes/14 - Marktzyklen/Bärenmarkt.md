@@ -138,6 +138,7 @@ aktualisiert: 2026-11-29
 - Elliott Wave Principle_ Key to Market Behavior.pdf, S. 58–77 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-004-p058-p077|S. 58–77]]
 - Elliott Wave Principle_ Key to Market Behavior.pdf, S. 96–115 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-006-p096-p115|S. 96–115]]
 - Elliott Wave Principle_ Key to Market Behavior.pdf, S. 134–138 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-008-p134-p138|S. 134–138]]
+- Global Macro Trading (Profiting in a New World Economy) __ -- Gliner, Greg -- 10_1002_97, 2012 -- John Wiley & Sons, Incorporated -- isbn13 9781118362426 -- e98e86fb783772b0b45ea5b8043aaee9 -- Anna’s Archive.pdf, S. 210–229 → [[Trading/Pilot/blocks/global-macro-trading-profiting-in-a-new-world-economy/global-macro-trading-profiting-in-a-new-world-economy-block-012-p210-p229|S. 210–229]]
 
 ## Verwandte Themen
 
