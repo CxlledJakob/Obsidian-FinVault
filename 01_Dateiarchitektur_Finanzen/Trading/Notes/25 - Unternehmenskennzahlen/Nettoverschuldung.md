@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Nettoverschuldung
@@ -180,6 +180,8 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- In der Liquidation erhält das Eigenkapital nur den Rest, nachdem alle Verbindlichkeiten bedient sind.
+- Ein Börsenrückgang kann einen zuvor überdotierten Pensionsplan unterdotiert machen. Versteckte Assets können in einem breiten Wertrückgang zu versteckten Verbindlichkeiten werden.
 
 ## Beispiele
 
@@ -228,6 +230,11 @@ aktualisiert: 2026-11-29
 - Home Depot: aktuelle Quote 4,55 Prozent, optimale Quote 20 Prozent, überschüssige Kapazität 15,45 Prozentpunkte. Interne Mittel 5,82 Prozent des Firmenwerts, Reinvestitionsbedarf 7,71 Prozent. Fast keine externen Schulden, die Lücke wurde durch Aktien gedeckt. Künftig werden keine neuen Aktien angenommen.
 - Eurotunnel Ende 1997: Schuldenquote 95,35 Prozent, sie soll bis 2002 auf 70 Prozent fallen. Buchwert des Eigenkapitals Anfang 1998 minus 117 Millionen Pfund. Schuldverpflichtungen über 5.000 Millionen Pfund, mit erwarteten Zinsen und Kupons 8.865 Millionen. EBIT 1997 minus 3,45 Millionen, Jahresergebnis minus 611 Millionen, Umsatz 456 Millionen Pfund.
 - Bei 100 Millionen Dollar Firmenwert und 80 Millionen Nennwert ist der Marktwert der Schuld 24,06 Millionen. Bei 50 Millionen Firmenwert ist sie 19,56 Millionen wert. Nach dem riskanten Projekt ist sie 20,29 Millionen wert, bei 98 Millionen Firmenwert.
+- Einige Aktien notieren unter dem Netto-Cash je Aktie. Netto-Cash ist die Kasse abzüglich aller Schulden.
+- Erie Lackawanna war Ende 1987 mit fast 140 Dollar Cash je Aktie unterlegt, dazu ein erheblicher und gut unterlegter Steuererstattungsanspruch gegen den IRS. Die Aktie wurde bis hinunter zu 110 Dollar verkauft, ein Abschlag auf den Netto-Cash je Aktie schon ohne den Erstattungsanspruch.
+- Bis Mitte 1991 waren kumulierte Liquidationsausschüttungen von 179 Dollar je Aktie gezahlt worden. 115 Dollar wurden 1988 gezahlt und erstatteten einem Käufer von Ende 1987 seine gesamten Kosten. Die Aktie notierte danach noch bei ungefähr 8 Dollar.
+- Die Assets von Texaco schienen selbst im Worst Case alle Verbindlichkeiten mehr als vollständig zu decken, trotz eines Urteilsspruchs von 10 Milliarden Dollar zugunsten von Pennzoil und der Insolvenz 1987. Aktien und Anleihen stürzten unmittelbar nach der Chapter-11-Anmeldung trotzdem.
+- Die Public Service Company of New Hampshire zahlte auf die 18-prozentigen Zweithypotheken-Anleihen weiter die laufenden Zinsen, obwohl sie förmlich insolvent war, weil der Nennbetrag vielfach durch den Wert der versorgenden Assets gedeckt war.
 
 ## Unterschiedliche Quellenpositionen
 

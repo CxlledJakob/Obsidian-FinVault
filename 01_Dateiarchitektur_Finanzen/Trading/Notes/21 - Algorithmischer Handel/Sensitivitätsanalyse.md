@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Sensitivitätsanalyse
@@ -48,6 +48,11 @@ aktualisiert: 2026-11-29
 - Gefragt wird zum Beispiel, wie Wert und Proforma aussehen, wenn das Umsatzwachstum 4 statt 5 Prozent beträgt oder die Gewinnmarge auf 6 Prozent fällt.
 - Im Tabellenblatt genügt das Ändern der Eingaben. Die Spanne der Ausgänge zeigt Aufwärts- und Abwärtspotenzial und ist ein Werkzeug für das fundamentale Risiko in Kapitel 19.
 - Die Sensitivitätsanalyse der einfachen Prognose gibt ein erstes Gefühl für den Preis. Die Proforma erweitert sie um Szenarien, die neben den Abschlusszahlen auch die übrigen Informationen aufnehmen.
+- Nach konservativer Cashflow-Prognose und Wahl des Diskontsatzes ist eine Sensitivitätsanalyse nötig: die Wirkung verschiedener Cashflow-Prognosen und verschiedener Diskontsätze auf den Barwert.
+- Ändern schon bescheidene Annahmen den Nettobarwert erheblich, ist Vorsicht bei dieser Bewertungsmethode geboten.
+- Je nach Zeitpunkt und Größe der Cashflows können schon bescheidene Unterschiede im Diskontsatz den Barwert erheblich verändern.
+- Bei schnell wachsenden Unternehmen können schon kleine Unterschiede in der geschätzten jährlichen Wachstumsrate die Bewertung gewaltig treffen.
+- Private-Market-Käufer prüfen die Wirkung abweichender Annahmen auf die Bewertung, nachdem sie den Free Cashflow projiziert und diskontiert haben.
 
 ## Funktionsweise
 
@@ -88,6 +93,7 @@ aktualisiert: 2026-11-29
 - Fällt Nikes Bruttomarge von 46,3 auf 44,9 Prozent, sinkt sie nach Steuern bei 36,3 Prozent Steuersatz um 0,89 Punkte. Die Nachsteuer-Gesamtmarge fällt von 9,54 auf 8,65 Prozent, die RNOA von 30,6 auf 27,8 Prozent.
 - Erhöht General Mills die Werbung um 200 Millionen auf 1.109 Millionen Dollar und gewinnt 1.200 Millionen Umsatz bei unveränderter Bruttomarge von 39,7 Prozent, entstehen 476 Millionen zusätzliche Bruttomarge. Abzüglich der zusätzlichen Werbung bleiben 276 Millionen Vorsteuergewinn und 173 Millionen nach Steuern. Die Marge steigt auf 8,4 Prozent. Wachsen Forderungen, Lager und sonstige Nettoaktiva proportional, bleibt der ATO bei 1,27 und die RNOA wird 10,7 Prozent. Wären die Zusatzumsätze margenärmer, fiele die RNOA geringer aus.
 - Der Nike-Analyst hält das Modell bereit, um Proforma und Wert zu ändern, wenn neue Information kommt. Nach dem höheren operativen Gewinn 2005 von 1.209 Millionen Dollar setzt er den Wert von 76,20 auf 82 Dollar. Zusätzlich prüft er, wie empfindlich der Wert auf andere Zukunftsszenarien reagiert, darunter steigende Zinsen, die die 8,6 Prozent Kapitalkosten heben.
+- 1989 lag bei Bloomingdale’s, Sea World und Hilton Hotels die höchste Wall-Street-Schätzung bis beim Doppelten der niedrigsten.
 
 ## Unterschiedliche Quellenpositionen
 

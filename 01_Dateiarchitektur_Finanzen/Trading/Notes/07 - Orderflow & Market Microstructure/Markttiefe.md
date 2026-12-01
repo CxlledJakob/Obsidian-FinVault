@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/07 - Orderflow & Market Microstructure/07 - Orderflow & Market Microstructure|07 - Orderflow & Market Microstructure]]"
 weitere_hauptthemen: []
 unterthema: "Orderbuch"
@@ -10,19 +10,19 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-01
 ---
 
 # Markttiefe
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Bei vielen Wertpapieren ist die Tiefe des Marktes neben dem quotierten Preis ein wichtiger Gesichtspunkt der Verkaufsentscheidung.
+- Verkaufen lässt sich nicht, wenn kein williger Käufer da ist; die wahrscheinliche Anwesenheit eines Käufers muss deshalb in die Verkaufsentscheidung eingehen.
 
 ## Funktionsweise
 

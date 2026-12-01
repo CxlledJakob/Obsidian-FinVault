@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Ungeduld
@@ -60,6 +60,10 @@ aktualisiert: 2026-11-05
 - Kognitive Last, Druck und Zeitnot untergraben die Fähigkeit, falsche Überzeugungen zu verwerfen. Unbelieving scheitert gerade dann, wenn die Prüfung eilig geschehen soll.
 - Wer wahrscheinlich abgelenkt wird, wartet, bis die Prüfung die nötige Zeit und den nötigen Aufwand bekommen kann, oder folgt der Ausschlussstrategie und meidet die Quelle.
 - Die Fixierung der Analysten auf den nächsten Quartalsausweis und die der Unternehmensleiter auf kurzfristige Ergebnisse ist das Anlageäquivalent einer Aufmerksamkeitsstörung. Keynes war über die Besessenheit mit der kurzfristigen Performance entsetzt.
+- Nähe zum Markt kann zur Besessenheit von jedem Auf- und Abwärtstick führen und in kurzfristig orientierten Handel münden.
+- Offene Fonds haben in den letzten Jahren heißes Geld von Spekulanten angezogen, die schnelle Gewinne suchen, ohne das Risiko oder die Mühe direkten Aktienbesitzes.
+- Ein nebenberuflicher oder sporadischer Einsatz hat wenig Aussicht auf langfristigen Erfolg; nötig ist ein erheblicher fortlaufender Zeiteinsatz, auch ohne selbst professioneller Anleger zu sein.
+- Anlegen ist eine Vollzeitaufgabe, weil die verfügbare Information umfangreich und die Aufgabe komplex ist.
 
 ## Funktionsweise
 

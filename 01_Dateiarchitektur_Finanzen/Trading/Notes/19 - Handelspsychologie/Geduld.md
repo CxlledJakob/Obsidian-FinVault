@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Geduld
@@ -125,6 +125,34 @@ aktualisiert: 2026-11-05
 - Keynes: Zum Verhalten des konträren Anlegers gehört, in den Augen der durchschnittlichen Meinung exzentrisch, unkonventionell und unbesonnen zu wirken. Ist er erfolgreich, bestätigt das nur den allgemeinen Glauben an seine Unbesonnenheit. Scheitert er auf kurze Sicht, was sehr wahrscheinlich ist, erfährt er wenig Nachsicht.
 - Keynes: Weltliche Klugheit lehrt, dass es für den Ruf besser ist, konventionell zu scheitern, als unkonventionell zu gewinnen. Der heutige Markt ist davon geprägt, jedes Quartal nicht underperformen zu wollen und die Menge zu fürchten.
 - Selbst bei den stärkeren Strategien bleibt der Zeithorizont lang, und quartalsweise Leistungsmessung bleibt Unsinn.
+- Value Investing verlangt einen langfristigen Anlagehorizont. Wenige sind willens und fähig, genug Zeit und Mühe aufzuwenden, und nur ein Bruchteil hat die passende Geisteshaltung.
+- Die größte Herausforderung ist die Geduld und Disziplin, nur bei attraktiven Preisen zu kaufen und zu verkaufen, wenn sie es nicht mehr sind, und den kurzfristigen Performance-Rausch zu meiden, der die meisten Marktteilnehmer erfasst.
+- Anleger glauben, dass Wertpapierkurse auf lange Sicht dazu neigen, die fundamentalen Entwicklungen der zugrunde liegenden Geschäfte widerzuspiegeln.
+- Anleger haben eine vernünftige Chance auf langfristigen Anlageerfolg; Spekulanten verlieren im Zeitverlauf wahrscheinlich Geld.
+- Private wie institutionelle Anleger sind häufig unfähig, langfristige Entscheidungen auf Geschäftsgrundlagen zu stützen. Gründe sind unter anderem der Performancedruck der Institutionen, die Vergütungsstruktur der Wall Street und die hektische Atmosphäre der Finanzmärkte.
+- Buffett vergleicht den langfristig orientierten Value-Anleger mit einem Schlagmann in einem Spiel, in dem keine Balls und Strikes ausgerufen werden. Dutzende, sogar Hunderte von Würfen dürfen vorbeigehen, darunter viele, nach denen andere schlagen würden.
+- Value-Anleger haben unendliche Geduld und warten, bis ihnen ein Wurf zugespielt wird, mit dem sie umgehen können, also eine unterbewertete Gelegenheit. Sie lernen aus jedem Wurf, aus denen, nach denen sie schlagen, und aus denen, die sie passieren lassen. Sie lassen sich nicht davon beeinflussen, wie andere abschneiden.
+- Für einen Value-Anleger muss der Wurf nicht nur in der Strike Zone liegen, sondern in seinem Sweet Spot. Die Ergebnisse sind am besten, wenn er nicht gedrängt wird, verfrüht zu investieren. Es kann Zeiten geben, in denen er den Schläger nicht von der Schulter nimmt.
+- Das billigste Papier in einem überbewerteten Markt kann immer noch überbewertet sein. Man würde sich nicht mit sicheren 10 Prozent zufriedengeben, wenn ebenso sichere 15 Prozent sehr wahrscheinlich bald kommen.
+- Vor allem müssen Anleger immer vermeiden, nach schlechten Würfen zu schlagen. Manchmal kommen Dutzende guter Würfe hintereinander, etwa in panischen Märkten. Sind Gelegenheiten knapp, ist große Selbstdisziplin nötig.
+- Die Bottom-up-Strategie lässt sich als Kauf eines Schnäppchens und anschließendes Warten fassen. Geduld und Disziplin sind nötig, bis aus der Suche ein Schnäppchen auftaucht, unabhängig von der Marktrichtung und von der eigenen Sicht auf die Gesamtwirtschaft.
+- Absolut orientierte Anleger nehmen gewöhnlich eine längere Perspektive ein als relativ orientierte. Sie bevorzugen unbeliebte Bestände, die länger brauchen können, bis sie aufgehen, aber auch ein geringeres Verlustrisiko tragen.
+- Relativ orientierte Anleger sind in der Regel nicht willens oder nicht fähig, lange Phasen der Underperformance zu ertragen, und investieren deshalb in das, was gerade beliebt ist.
+- Value Investing ist einfach zu verstehen und schwer umzusetzen. Der schwierige Teil ist Disziplin, Geduld und Urteil: Disziplin, die vielen unattraktiven Würfe auszulassen, Geduld, auf den richtigen Wurf zu warten, und Urteil, zu wissen, wann man schlägt.
+- Anleger müssen nicht auf jeden Wurf schlagen, um über die Zeit gut abzuschneiden. Selektivität verbessert die Ergebnisse. Für jedes Geschäft, das sich nicht bewerten lässt, gibt es viele, die sich bewerten lassen.
+- Manche Anleger fahren willig ins Unbekannte und kaufen solche Geschäfte, ungeduldig mit der Disziplin, die Value Investing verlangt. Wer sich auf das beschränkt, was er versteht, hat einen erheblichen Vorteil.
+- Gute Anlageideen sind selten und wertvoll und müssen beharrlich aufgestöbert werden. Sie fliegen nicht über den Transom herein und entstehen nicht aus dem Nichts.
+- Kontrarier können nie sicher sein, ob oder wann sie recht bekommen. Weil sie gegen die Menge handeln, liegen sie anfangs fast immer falsch und erleiden eine Zeit lang voraussichtlich Buchverluste. Trends können lange über jede vom Wert gedeckte Grenze hinaus weiterlaufen.
+- Contrarians liegen anfangs fast immer falsch und erleiden eine Zeit lang Buchverluste, während Mitglieder der Herde eine Weile fast immer richtig liegen.
+- Contrarians können öfter und länger falschliegen als andere, weil Markttrends weit über die vom inneren Wert gerechtfertigten Grenzen hinaus weiterlaufen können.
+- Der Research-Prozess selbst erzeugt keine Gewinne; sie entstehen später, oft viel später, wenn die erkannte Unterbewertung erst in Portfolioentscheidungen übersetzt und dann vom Markt anerkannt wird.
+- Oft gibt es keine sofortige Kaufgelegenheit; die heutige Recherche ist Vorarbeit für die Gelegenheiten von morgen.
+- Die Anlage in finanziell angeschlagenen und insolventen Papieren verlangt Geduld, auf die richtige Lage und das richtige Papier zum richtigen Preis zu warten, und Disziplin, an den Kriterien des Value Investing festzuhalten.
+- Eine unterbewertete Aktie kann auf ewig billig bleiben, und eine attraktive Anleihe muss vielleicht bis zu einer fernen Fälligkeit gehalten werden; eine insolvente Firma reorganisiert sich aber typischerweise innerhalb von zwei oder drei Jahren nach dem Chapter-11-Antrag.
+- Die zweite Phase, die Verhandlung eines Reorganisationsplans, beginnt irgendwann zwischen wenigen Monaten und mehreren Jahren nach dem Antrag.
+- Die dritte Phase, zwischen der Finalisierung des Plans und dem Austritt, dauert gewöhnlich drei Monate bis ein Jahr, sofern der Plan nicht angefochten wird, von einer oder mehreren Gläubigerklassen abgelehnt wird oder an einer nicht erfüllten Schlüsselbedingung scheitert.
+- Die Rendite hängt stark vom Timing und damit von der Dauer des Verfahrens ab.
+- Portfoliomanagement geht endlos weiter, auch wenn einzelne Anlagen einen Anfang und ein Ende haben; es gibt keinen aufgestauten Vorrat kommender Renditen.
 
 ## Funktionsweise
 
@@ -172,14 +200,31 @@ aktualisiert: 2026-11-05
 - Je näher die Eröffnung an den Extremen des Vortags liegt, desto eher kann ein früher Einstieg nützen.
 - Solange die Richtung eines einzelnen Signals unklar ist, wird nicht aus Ungeduld in den Trade gesprungen.
 - Die Swing-Einstiegsstrategie ist die zweite von zwei Einstiegsstrategien für jeden Markt, jede Zeitebene und jede Bedingung. Sie kauft oder verkauft nie zu einem Zielpreis und verlangt, dass der Markt sich erst in die erwartete Trendrichtung bewegt, bevor ein Trade ausgeführt wird.
+- Absolute-Performance-Anleger sind nur dann voll investiert, wenn die verfügbaren Gelegenheiten zugleich zahlreich genug und zwingend attraktiv sind. Sonst bleiben sie lieber weniger als voll investiert.
+- Beim Investieren gibt es Zeiten, in denen das Beste ist, gar nichts zu tun.
+- Institutionelle Geldverwalter werden diese Alternative voraussichtlich nicht wählen, solange die meisten Wettbewerber nicht ebenso geneigt sind.
+- Value Investing verbindet die konservative Analyse des zugrunde liegenden Werts mit der nötigen Disziplin und Geduld, nur zu kaufen, wenn ein ausreichender Abschlag auf diesen Wert verfügbar ist.
+- Manchmal prüft ein Value-Anleger sehr viele mögliche Anlagen eingehend, ohne eine einzige zu finden, die attraktiv genug ist. Diese Beharrlichkeit ist nötig, weil Wert oft gut versteckt ist.
+- Die größte Herausforderung für Value-Anleger ist, die nötige Disziplin zu halten. Es kann ein sehr einsames Unterfangen sein. Über lange Überbewertung kann die Performance schlecht, sogar entsetzlich sein, verglichen mit anderen Anlegern oder dem Markt. Langfristig funktioniert der Ansatz so erfolgreich, dass wenige, wenn überhaupt welche, seiner Vertreter ihn je aufgeben.
+- Anleger, die Verlust vermeiden wollen, müssen bereit sein, wenn nötig auf kurzfristige Rendite zu verzichten, als Versicherungsprämie gegen unerwartete Widrigkeit.
+- Die meisten Institutionen fühlen sich gezwungen, jederzeit voll investiert zu sein. Sie handeln, als riefe ein Schiedsrichter Balls und Strikes aus, überwiegend Strikes, und zwänge sie, nach fast jedem Wurf zu schlagen und Selektivität gegen Häufigkeit aufzugeben.
 
 ## Risiken und Grenzen
 
 - Schlechte Trades kosten nicht nur Geld, sie versperren auch den Einstieg, wenn die Bedingungen endlich passen.
+- Pensions- und Stiftungsfonds, die langfristige Mittel für Ruhestand, Bildung und Stiftungszwecke sichern und mehren sollen, beschäftigen Manager, die langfristige Papiere hektisch auf sehr kurzfristiger Basis handeln, jeder bemüht, die anderen zu überbieten.
+- Anleger, besonders institutionelle, verfangen sich in einem kurzfristigen Relative-Performance-Rennen, in dem vorübergehende Kursschwankungen zum beherrschenden Fokus werden.
+- Nach Albert Wojnilower beträgt die durchschnittliche Haltedauer von US-Staatsanleihen mit Laufzeiten von zehn Jahren oder mehr nur zwanzig Tage.
+- Händler kaufen und verkaufen täglich dreißigjährige US-Treasuries im Wert von Milliarden Dollar. Selbst langfristige Anleger halten sie selten bis zur Fälligkeit. Professionelle Händler und sogenannte Anleger schätzen sie wegen der Liquidität und spekulieren damit auf kurzfristige Zinsbewegungen, ohne je daran zu denken, sie bis zur Fälligkeit zu halten.
+- Wer langfristige Papiere kauft, um sie schnell weiterzuverkaufen statt zu halten, ist ein Spekulant.
+- Kaufen und langfristig Halten, das die Papiere jahrelang in den sprichwörtlichen Tresor legt, mag früher Sinn gehabt haben, erscheint aber verfehlt, weil die Märkte fortlaufend Gelegenheiten erzeugen und wer den Kontakt zum Markt verliert, Kauf- und Verkaufsgelegenheiten verpasst.
 
 ## Beispiele
 
 - Im EUR/USD wurde gewartet, bis am 20. Dezember alle Faktoren für ein mögliches ABC-Korrekturtief beisammen waren, und erst danach der Plan ausgeführt.
+- Wenige Anleger hatten die Ausdauer, die Anteile des City Investing Liquidating Trust über eine voraussichtlich mehrjährige Liquidation zu halten.
+- Käufer der Trust-Anteile zum Startpreis von etwa 3 Dollar im September 1985 erhielten bis 1991 Ausschüttungen von zusammen etwa 9 Dollar je Anteil, also das Dreifache, einen Großteil davon in den frühen Jahren.
+- Die Participation Certificates der Missouri-Kansas-Texas Railroad von 1958 handelten jahrelang im illiquiden Pink-Sheet-Markt zu sehr niedrigen Preisen, teils aus Vernachlässigung; nach der Fusion in die Missouri Pacific 1985 zielte ein Übernahmeangebot auf ein Mehrfaches des zuvor in jenem Jahr geltenden Marktpreises.
 
 ## Unterschiedliche Quellenpositionen
 

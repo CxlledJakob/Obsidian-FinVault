@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Informationskaskade
@@ -61,6 +61,9 @@ aktualisiert: 2026-11-29
 - Duffie schrieb 2010 langsame Preisbewegung der Unaufmerksamkeit der Anleger zu, nicht der langsamen Nachrichtendiffusion.
 - Chan, Jegadeesh und Lokonishok sagten 2012, Relative Strength funktioniere über 6 bis 12 Monate am besten, weil Analysten so lange brauchen, um sich an neue Information anzupassen.
 - Mitchell, Pedersen und Pulvino sagten 2007, Marktfriktionen und langsam bewegliches Arbitragekapital behinderten die Preisfindung und führten zu einem Fall und dann einem Rebound der Preise.
+- Der scheinbare Wert von Sammlerstücken beruht auf zirkulärem Denken: Menschen kaufen, weil andere kürzlich gekauft haben. Das treibt die Preise, zieht Publizität an und erzeugt die Illusion attraktiver Renditen. Diese Logik kann jederzeit versagen.
+- Die allgemeine Tendenz ist, dass Kaufen weiteres Kaufen und Verkaufen weiteres Verkaufen auslöst.
+- Sieht man Mr. Market die Preise heben und kauft man seinem Beispiel, setzt man sein Urteil über das eigene, obwohl er nichts weiß und nur das gemeinsame Handeln vieler Käufer und Verkäufer ist.
 
 ## Voraussetzungen
 
@@ -82,6 +85,8 @@ aktualisiert: 2026-11-29
 - Ein anfängliches Zufallsereignis legt die Geschichte auf einen Pfad fest. Mit der Zeit steigt die Wahrscheinlichkeit, dass das eine Restaurant gedeiht, und die Wahrscheinlichkeit, dass das zweite scheitert.
 - Hätten viele Gäste unabhängig gewählt und beide Lokale probiert, hätten sie durch das Zusammenlegen ihrer Befunde das bessere Restaurant erkannt.
 - Bei Anderson und Holt enthält Topf A zwei rote und eine weiße Kugel, Topf B zwei weiße und eine rote. Gezogen wurde aus B. Spieler 1 und 2 hatten das private Signal a und wählten A; die Spieler 3 bis 6 hatten das Signal b und wählten trotzdem A, obwohl das private Signal in zwei von drei Fällen richtig gewesen wäre.
+- Der Spain Fund stand im Juni 1989 bei 92 Prozent des NAV. Drei Monate später lag er über 260 Prozent des NAV und bis Februar 1990 über dem Doppelten. Im Spätsommer 1990 war er wieder nahe dem NAV. Andere Länderfonds schwankten ähnlich. Nach dem Einmarsch in Kuwait warfen die Anleger die Fonds ab, die mit großen Aufschlägen gehandelt hatten, bis fast alle unter dem NAV lagen.
+- Eine Manie nährt sich, solange die Teilnehmer auf dem Papier verdienen. Sie erreicht einen Gipfel, wird erkannt, dreht und wird zur Verkaufspanik.
 
 ## Unterschiedliche Quellenpositionen
 

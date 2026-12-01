@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Liquiditätsrisiko
@@ -140,6 +140,31 @@ aktualisiert: 2026-11-29
 - In den vergangenen 50 Jahren sind die Renditen von Kunst weniger volatil geworden, was daran liegen kann, dass es in diesem Zeitraum mehr Transaktionen gab als früher.
 - Weil eine Realoption nicht leicht handelbar ist, kann nach der Bewertung ein Illiquiditätsabschlag angesetzt werden, analog zu dem Abschlag bei der Bewertung privater Firmen.
 - Bei Optionen auf nicht gehandelte Assets lässt sich das Replikationsportfolio praktisch nicht handeln. Preise können deshalb stark vom auf dem Papier konstruierten Wert abweichen.
+- Illiquide Anlagen sind einer von drei zusätzlichen Gründen, warum Verkaufen für Geldverwalter schwer ist: Die Auflösung institutioneller Größe hängt von mehr ab als vom Wunsch zu verkaufen. Die anderen beiden Gründe sind, dass der Erlös neu angelegt werden muss und die SEC bei Publikumsfonds den Portfolioumschlag ungern sieht.
+- Die Verbindung aus 50 Millionen Dollar je Titel und höchstens 5 Prozent der ausstehenden Aktien zwingt ein Portfolio von 1 Milliarde Dollar in Firmen mit mindestens 1 Milliarde Dollar Marktkapitalisierung. Anfang 1991 erfüllten das nur 559 Firmen. Die Portfoliogröße diktiert diese selbst auferlegte Schranke.
+- Fehlt für IOs oder POs ein liquider, geordneter Markt mit engen Spannen, endet die fortlaufende Information, oder werden die Papiere durch Zinsbewegungen volatiler als erwartet, sind die Halter in Schwierigkeiten. Mindestens ein Stück, vielleicht beide, können unter dem theoretischen inneren Wert handeln, weil niemand die Teile wieder zusammenfügen muss.
+- Die Käufer wetteten darauf, das neue Papier besser zu verstehen als andere und mindestens so gut wie die Wall Street, und darauf, dass ein dauerhaft liquider Markt entsteht.
+- Ist der Bestand illiquide oder nicht marktfähig, steigen die Opportunitätskosten weiter, weil die Illiquidität den Wechsel in bessere Schnäppchen ausschließt.
+- Wer eilig verkaufen muss, ist den Marktpreisen ausgeliefert. Wer verkaufen müssen könnte, sollte außer US-Treasury-Bills keine marktfähigen Papiere halten.
+- Ein Anleger, der einen Margin Call nicht erfüllen kann, muss zum herrschenden Marktpreis verkaufen und kann nicht auf den vollen Wert warten.
+- Eine geordnete Liquidation über die Zeit erlöst mit ziemlicher Sicherheit mehr als ein Fire Sale, doch die Zeit steht einem Unternehmen in Liquidation nicht immer zur Verfügung.
+- In finanzieller Not kann eine schnelle Liquidation den Nachlasswert maximieren. Vorräte sind dann je nach Art steil unter den Buchwert abzuwerten, Forderungen erheblich.
+- Wertpapiere werden in der Liquidationsrechnung zum Marktpreis abzüglich geschätzter Transaktionskosten des Verkaufs angesetzt.
+- Der realisierbare Wert von Vorräten, etwa Zehntausende programmierte Computerdisketten, Hunderttausende lilafarbene Turnschuhe oder Millionen Kaugummis, ist nicht leicht zu bestimmen und kann unter dem Buchwert liegen.
+- Finanzielle Not ist typischerweise ein Mangel an Cash gegenüber dem Betriebsbedarf und den planmäßigen Schuldendienstpflichten.
+- Geht einer Firma das Geld aus, lassen sich kurzfristige Verbindlichkeiten wie Commercial Paper oder Bankschuld bei Fälligkeit vielleicht nicht refinanzieren.
+- Lieferanten, die fürchten, nicht bezahlt zu werden, kürzen oder stoppen Lieferungen oder verlangen Nachnahme und verschärfen die Not; Kunden mit einer laufenden Geschäftsbeziehung können die Käufe einstellen, Mitarbeiter können zu sichereren oder weniger belastenden Stellen gehen.
+- Die Wirkung finanzieller Not auf die Ergebnisse ist von Firma zu Firma verschieden und verlangt erhebliche Vorsicht.
+- Kapitalintensive Geschäfte sind auf lange Sicht relativ immun gegen finanzielle Not, während Geschäfte, die vom öffentlichen Vertrauen abhängen, wie Finanzinstitute, oder vom Image, wie Einzelhändler, unumkehrbar beschädigt werden können.
+- Bei Schuldnern, deren Verbindlichkeiten ganz oder großteils auf einer Holding eine oder mehrere Ebenen über den eigentlichen Assets liegen, kann die operative Wirkung gering sein; Schuld auf Ebene der operativen Tochter kann größere Verwerfungen bringen.
+- Kurzfristiges Sparen durch Lagerabbau, Strecken der Lieferantenverbindlichkeiten oder Gehaltskürzungen kann durch eine kurze Krise helfen, langfristig aber die Beziehungen zu Kunden, Lieferanten und Mitarbeitern beschädigen und den Geschäftswert mindern.
+- Verlangen Anleger keinen Ausgleich für Illiquidität, bereuen sie es fast immer; die Opportunitätskosten sind hoch, und zehn oder zwanzig Jahre Illiquidität sind weit riskanter als ein oder zwei Monate.
+- In einem illiquiden Markt für angeschlagene oder insolvente Anleihen wird der Transaktionspreis nicht so sehr von den Fundamentaldaten bestimmt wie vom Handelsgeschick, quotierte Kurse können weit von handelbaren Niveaus abweichen, und unkundige Käufer können deutlich zu viel zahlen.
+- Wo die meisten Käufer hoch professionell sind, ist Vorsicht für den gewöhnlichen Anleger geboten.
+- In der Panik ist die im Aufschwung scheinbar tiefe Liquidität nur zolltief, und aus der Mode geratene Papiere handeln kaum noch.
+- Für die Gemeinschaft der Anleger gibt es keine Liquidität außer durch Übernahmen und Aktienrückkäufe; der Einzelne wird nur liquide, indem ein anderer kauft.
+- Mit dem Insolvenzantrag wird die Zahlung von Zins und Tilgung außer auf voll besicherte Schuld ausgesetzt, und Zahlungen an Lieferanten und sogar an Mitarbeiter werden einbehalten.
+- Das in der Insolvenz aufgebaute Cash steht bis zur Genehmigung und zum Vollzug eines Plans nicht zur Verteilung bereit.
 
 ## Funktionsweise
 
@@ -158,6 +183,15 @@ aktualisiert: 2026-11-29
 - Das konkrete Krisensignal kann nach Kindleberger der Zusammenbruch einer Bank sein, eine zu straff gespannte Firma oder die Aufdeckung eines Schwindels.
 - Eine degenerierte Panik endet unter anderem, wenn ein Lender of Last Resort eingreift. Treten Käufer der letzten Instanz auf, sollte der Anleger an sie verkaufen.
 - Standardabweichungen aus Märkten mit sehr unterschiedlicher Marktstruktur und Liquidität lassen sich schlecht vergleichen. Die relative-Standardabweichungs-Methode scheitert dort, wo Illiquidität die gemessene Volatilität drückt.
+- Die scheinbare Liquidität des Marktes neu emittierter Junk Bonds war in der Frühzeit nur so tief wie Milkens verschiedene Taschen. Fallen Angels sind typischerweise illiquide, und Käufer fürchten, praktisch eingeschlossen zu sein.
+- Bei einer Gap-Eröffnung, wenn viele Aktien mehrere Punkte über oder unter dem Vortagsschluss eröffnen, können Portfolio-Versicherer die Futures möglicherweise nicht formelgemäß verkaufen oder zurückkaufen.
+- Wegen begrenzter Liquidität springt eine neu in einen Index aufgenommene Aktie am Aufnahmetag oft deutlich. Blockbuster stieg an einem Tag um über 155 Millionen Dollar oder 9,1 Prozent Marktkapitalisierung.
+- Small-Cap-Indexierer kaufen bei Zuflüssen in steigende Kurse und verkaufen bei Rückgaben in fallende Kurse. Sie werden ihre Indizes dadurch fast sicher underperformen.
+- Der Computer von Renaissance war nicht darauf programmiert, gut zu handeln. Die Anweisung, den Durchschnittskaufpreis jeder Aktie unter dem Tagesschluss zu halten, ließ Broker spät am Tag in den Markt drängen und machte den Schlusskurs zum Tageshoch.
+- Als der Junk-Bond-Markt 1990 zusammenbrach, wurden Junk Bonds zum finanziellen Gegenstück von Kakerlaken-Motels. Anleger kamen hinein, aber nicht wieder heraus. Die Kurse stürzten.
+- Nach der Chapter-11-Anmeldung von Texaco 1987 waren viele Anleger plötzlich daran gehindert, Texaco-Papiere zu halten, wie bei jeder Insolvenz. Selbst die öffentliche Erklärung der Firma, die Anleihegläubiger würden das gesamte Kapital sowie Zinsen nach und vor dem Antrag erhalten, hob die Kurse nicht stark.
+- In gedrückten Finanzmärkten heißt es, manche Papiere seien so unbeliebt, dass man sie nicht verschenken kann.
+- Die 11,875-prozentigen Texaco-Schuldverschreibungen handelten nach dem Crash vom Oktober 1987 bei 90, obwohl die Assets selbst im Worst Case alle Verbindlichkeiten mehr als vollständig zu decken schienen.
 
 ## Beispiele
 
@@ -166,6 +200,10 @@ aktualisiert: 2026-11-29
 - Die Vorräte lagen bei 833,5 Millionen Dollar, davon Fertigerzeugnisse 645,2 Millionen, gegen 742,0 und 500,7 Millionen am Januarstichtag. Im Dezember 1999 folgte Chapter 11.
 - Eine junge Firma, die mit 19,05 Dollar je Aktie bewertet ist und bei 17 Dollar notiert, ist unterbewertet. Für einen kurzfristigen Investor kann der Abstand nicht reichen, um ein großes Paket zu nehmen. Ein langfristiger Investor kann denselben Preis als attraktiven Kauf sehen.
 - Junge Firmen können erhebliche Kassenbestände in kurzer Zeit verbrennen, weil der Betrieb Kasse verbraucht statt sie zu erzeugen. Der Kassenbestand des letzten Abschlusses kann, wenn er einige Monate alt ist, stark vom aktuellen Bestand abweichen.
+- Überverschuldete Holdings können Insolvenzschutz beantragen, während lebensfähige Töchter ungestört weiterarbeiten; Texaco ging in die Insolvenz, die meisten Töchter nicht.
+- Distressed und insolvente Papiere sind oft illiquide, und Anleger müssen Dutzende Situationen prüfen, um eine lohnende zu finden.
+- Ein nicht übertragbarer Kommanditanteil oder Aktien einer nicht öffentlichen Firma schließen den Anleger ein; er kann seine Meinung zu keinem Preis ändern. Eine liquide Aktie wie IBM lässt sich vor dem erwarteten Ereignis mit voraussichtlich geringen Folgen verkaufen.
+- Venture-Capital-Verluste sind oft vollständig, und die Illiquidität über die Laufzeit macht es schwer, selbst aus erfolgreichen Beteiligungen herauszukommen.
 
 ## Unterschiedliche Quellenpositionen
 

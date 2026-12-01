@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Feedback Trading
@@ -112,6 +112,15 @@ aktualisiert: 2026-11-29
 - Beim verrauschten Signal ist der Schock mit Wahrscheinlichkeit ein halb gleich φ und mit Wahrscheinlichkeit ein halb gleich null, und die Arbitrageure treiben den Preis der Periode 1 über seinen Fundamentalwert von φ/2, indem sie auf die künftige Positive-Feedback-Nachfrage wetten.
 - In Periode 2 bauen die Arbitrageure ab und verkaufen leer, während die Positive-Feedback-Nachfrage den Preis über dem Fundamentalwert hält.
 - Sind die Arbitrageure risikoavers, liegt der Preis der Periode 1 unter dem durchschnittlichen Preis der Periode 2, weil er die Unsicherheit über die Nachfrage der Periode 2 abbildet.
+- Ist ein Sektor in Mode, wird der Erfolg zur sich selbst erfüllenden Prophezeiung: Käufer treiben die Preise und rechtfertigen damit ihre Begeisterung. Fallen die Preise vom Gipfel, erfüllt sich auch die Abwärtsbewegung. Die Käufer werden zu Verkäufern und verschärfen das Überangebot, das den Gipfel jeder Mode markiert.
+- In praktisch allen Finanzinnovationen und Anlagemoden erzeugt die Wall Street zusätzliches Angebot, bis es die Nachfrage erreicht und dann übersteigt. Gewinnmotiv und Wettbewerb machen ein anderes Ergebnis unwahrscheinlich. Die Sättigung fällt mit dem Abkühlen der Begeisterung zusammen.
+- Relative-Performance-Manager versuchen zu erraten, was andere tun werden, und es zuerst zu tun. Die anderen raten zugleich. Die Aufgabe wird, zu erraten, was die anderen Rater raten.
+- Viele Broker, besonders Aktienbroker, nehmen an, die Kunden verließen sie nach ein paar Jahren, und maximieren deshalb kurzfristig Provisionen und Gebühren. Die angenommene Fluktuation wird damit zur sich selbst erfüllenden Prophezeiung. Verluste können einen Brokerwechsel auslösen, das rechtfertigt die Annahme nicht, Wechsel sei die Norm.
+- Portfolio Insurance kann einen Teufelskreis auslösen: Futures-Verkäufe drücken die Futures unter die Aktien, Arbitrageure verkaufen die Aktien, der weitere Kursdruck erzwingt weitere Futures-Verkäufe der Versicherer.
+- Genau das geschah am 19. Oktober 1987. Futures wurden bis zu 10 Prozent unter die Aktien gedrückt, Arbitrageure kauften Futures und verkauften Aktien, die Aktien fielen weiter, und die Versicherer verkauften noch mehr Futures.
+- Barron's beschreibt beim Indexieren eine sich selbst verstärkende Rückkopplung: Der Erfolg des Indexierens hebt die Performance des Index, und das fördert weiteres Indexieren.
+- Dreht der Markttrend, wirkt der Verkauf nachteilig auf die Performance der Indexierer und verschärft den Run auf die Ausgänge weiter.
+- Window Dressing verschärft Kursbewegungen in beide Richtungen, weil Manager die Gewinner des Quartals kaufen und deutliche Verlierer verkaufen.
 
 ## Voraussetzungen
 

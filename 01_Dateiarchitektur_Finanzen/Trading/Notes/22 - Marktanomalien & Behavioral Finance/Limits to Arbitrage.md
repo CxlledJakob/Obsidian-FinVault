@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Limits to Arbitrage
@@ -177,6 +177,26 @@ aktualisiert: 2026-11-29
 - Weil sich durch Kauf der Option und Verkauf des Replikationsportfolios eine risikolose Position bilden lässt, müssen beide denselben Preis haben. Andernfalls bleiben garantierte Gewinne. Deshalb ist der Zins im Optionsmodell der risikolose Satz.
 - Bei börsengehandelten Optionen auf gehandelte Assets ist Arbitrage zumindest für einige Anleger machbar. Bei Optionen auf nicht gehandelte Assets ist das Replikationsportfolio praktisch nicht handelbar, auf dem Papier aber konstruierbar.
 - Auch ohne Handel des Replikationsportfolios lässt sich die Realoption auf dem Papier bewerten. Die Schwierigkeit, Arbitragepositionen aufzubauen, kann dazu führen, dass Preise stark von diesem Wert abweichen.
+- Value Investing ist eine großmaßstäbliche Arbitrage zwischen Wertpapierkursen und dem inneren Unternehmenswert. Arbitrage nutzt Preisdifferenzen zwischen Märkten.
+- Anders als klassische Arbitrage ist Value Investing nicht risikofrei. Die Gewinne sind weder sofort noch sicher.
+- Handelt ein Closed-End-Fonds mit erheblichem Abschlag zum inneren Wert, kann eine Mehrheit der Anteilseigner die Öffnung erzwingen, sodass Anteile zum Nettoinventarwert zurückgegeben werden, oder die Liquidation. Öffnung oder Liquidation eines Closed-End-Fonds ist eines der reinsten Beispiele von Value-Arbitrage.
+- Der Arbitragegewinn aus der unterbewerteten Aktie eines laufenden Geschäfts ist schwerer zu realisieren. Die Schwierigkeit hängt unter anderem von der Größe der Lücke zwischen Preis und Wert, vom Grad der Verschanzung des Managements, von Identität und Beteiligung der Großaktionäre und von der Kreditverfügbarkeit für Unternehmensübernahmen ab.
+- Risk Arbitrage und komplexe Papiere sind eine zweite Klasse von Value-Anlagen mit bekannten Ausstiegspreisen und ungefähren Zeiträumen. Beides zusammen erlaubt, die erwartete Rendite schon beim Eingehen zu rechnen.
+- Fusionen, Tender Offers und andere Risk-Arbitrage-Transaktionen werden in der Tagespresse breit berichtet, im Wall Street Journal und im Wirtschaftsteil der New York Times sowie in Spezialbriefen. Komplexe Papiere entstehen oft als Nebenprodukt solcher Transaktionen.
+- Viele institutionelle Anleger werden zu großen Verkäufern von Papieren in Risk-Arbitrage-Geschäften, weil ihr Auftrag laufende Unternehmen sind und nicht die Spekulation auf Übernahmen. Der Verkaufsdruck drückt die Kurse und erhöht die den Arbitrageuren verfügbare Rendite.
+- Marktineffizienzen sind Bereiche, in denen Information nicht voll verbreitet ist oder Angebot und Nachfrage vorübergehend aus dem Gleichgewicht sind.
+- Die rechtliche Schranke, die manche Institution am Kauf niedrigpreisiger Spin-offs hindert, ist eine mögliche Erklärung der Unterbewertung. Sie gibt Trost, dass der Kurs nicht aus einem ungenannten fundamentalen Grund gedrückt ist.
+- Viele Institutionen kaufen oder halten keine niedrigpreisigen Papiere. Jede Firma kann den Kurs über Split oder Reverse Split beeinflussen. Schwer zu verstehen ist, warum eine Aktie zu 15 Dollar ein guter Kauf sein soll, zu 3 Dollar nach einem Split von fünf zu eins aber nicht, oder umgekehrt.
+- Nahezu niemand an der Wall Street verfolgt kleine, eng gehaltene und selten gehandelte Firmen. Es gibt höchstens eine Handvoll Market Maker. Je nach Aktionärszahl muss die Firma der SEC nicht einmal Quartals- oder Jahresberichte vorlegen. Obskurität und ein sehr dünner Markt können die Kurse drücken.
+- Der Internal Revenue Code macht es attraktiv, Kapitalverluste vor jedem Jahresende zu realisieren. Kalendergetriebener Verkauf, nicht die Fundamentaldaten, drückt Aktien, die im Jahr schon stark gefallen sind, oft noch weiter und schafft Gelegenheiten für Value-Investoren.
+- Gelegenheiten in der Risk Arbitrage bestehen teils, weil die Komplexität der nötigen Analyse die Zahl fähiger Teilnehmer begrenzt.
+- Risk-Arbitrage-Anlagen bieten Renditen, die im Allgemeinen nicht mit der Performance des Gesamtmarkts zusammenhängen, und sind mit den Zielen relativ-performance-orientierter Anleger unvereinbar; weil die große Mehrheit sie meidet, bleiben attraktive Renditen für die Handvoll wahrscheinlich, die durchhält.
+- Wird das Feld populär, verengen sich die Spreads, die Renditen sinken bei mehr Risiko, und die früheren Überschussrenditen verschwinden; 1990 folgten geplatzte Übernahmen, Verluste und Kapitalabzug.
+- Bei einem Tauschangebot kann die Mehrheit einer Anleiheklasse die Minderheit nicht zwingen, anders als Aktionäre bei einer Fusion, für die je nach Bundesstaat 50 oder 67 Prozent genügen und die Minderheit mitziehen muss.
+- Daraus entsteht ein Trittbrettfahrerproblem, weil der Wert des Ausscherens typischerweise größer ist als der Wert des Mitgehens; Tauschangebote verlangen deshalb oft eine sehr hohe Annahmequote.
+- Historisch waren Anleihegläubiger eine zersplitterte Gruppe, vom Schuldner nicht immer identifizierbar und schwer zu Verhandlungen zusammenzubringen.
+- Ein Prepackaged Bankruptcy überwindet das Trittbrettfahrerproblem: Stimmen die Gläubiger dem Plan vor dem Antrag zu, müssen Mehrheit der Anzahl und zwei Drittel des Dollarbetrags jeder Klasse zustimmen, und bis zu ein Drittel des Dollarbetrags einer Klasse kann gezwungen werden mitzugehen.
+- Ein Prepack wird vernünftigerweise in Monaten statt Jahren erwartet, nicht viel länger als ein Tauschangebot, und vermeidet die hohen Verwaltungskosten eines klassischen Chapter 11.
 
 ## Funktionsweise
 
@@ -203,6 +223,10 @@ aktualisiert: 2026-11-29
 ## Regeln und Kriterien
 
 - Konservativer wegen erschwerter Arbitrage sind zwei Wege zulässig. Erstens den Barwert der Cashflows mit höherem Diskontsatz rechnen und so S senken: 20 statt 15 Prozent ergibt 29,1 statt 33,5 Millionen Dollar. Zweitens den Optionswert um einen Illiquiditätsabschlag kürzen, analog zur Bewertung privater Firmen, weil die Option nicht leicht handelbar ist.
+- Viele Institute, darunter alle Publikumsfonds, dürfen Aktien oder Anleihen nicht leerverkaufen. Ein Leerverkauf ist der Verkauf geliehener Papiere, das Gegenteil des Long-Gehens.
+- Der Leerverkauf börsennotierter Aktien verlangt, die gewünschte Stückzahl physisch zu leihen und auf einem Uptick zu verkaufen, einer Aufwärtsbewegung gegenüber dem vorigen Handel. War die letzte Bewegung aufwärts, heißt der nächste Handel zum selben Preis Zero-plus Tick, und Leerverkäufe dürfen auch auf einem Zero-plus Tick stattfinden. Das kann die Ausführung stark begrenzen.
+- Nach dem Börsenkrach vom Oktober 1987 begrenzen Circuit Breaker Abwärtsbewegungen an einem Tag, darunter die Kursbewegung von Aktien und Index-Futures und den Program Trading. Die Wirkung reicht vom vorübergehenden Halt des Futures-Handels bis zur Marktschließung. Fällt der Dow Jones Industrial Average 250 Punkte unter den Schluss des Vortags, stoppt der Handel eine Stunde. Fallen die Aktien nach der Wiederaufnahme weitere 150 Punkte, folgt ein Halt von zwei Stunden. Für Aufwärtsbewegungen jeder Größe gibt es keine entsprechende Regel.
+- Program Trading ist eine Arbitrage, bei der die Aktien eines Index gekauft und die Futures auf diesen Index verkauft werden, oder umgekehrt, und so ein risikoloser Gewinn festgeschrieben wird.
 
 ## Risiken und Grenzen
 
@@ -239,6 +263,10 @@ aktualisiert: 2026-11-29
 - Die möglichen Renditen von Verliererportfolios werden möglicherweise überzeichnet, weil diese Portfolios eher Aktien unter 5 Dollar enthalten, die höhere Transaktionskosten und stark schiefe Renditen haben; die Überschussrenditen stammen von wenigen Aktien mit außerordentlichen Renditen statt von beständiger Leistung.
 - Es gibt wenig Evidenz für Beständigkeit der Managerleistung; das Hot-Hands-Muster, dass kürzlich erfolgreiche Manager den Markt in der nahen Zukunft eher schlagen, hat eine unklare Dauer bis zur Umkehr und kann durch Zufall und Selection Bias entstehen.
 - Den Markt zu schlagen ist möglich, aber mühsam; es gibt keine magischen Formeln, und die Manager, die ihn über die Zeit dauerhaft schlagen, sind wenige, haben eine durchdachte Anlagephilosophie, spielen ihre Stärken aus und bleiben diszipliniert.
+- Restriktive Leerverkaufsregeln und die kleine Zahl derer, die das unbegrenzte Abwärtsrisiko des Leerverkaufs tragen wollen und können, erhöhen die Wahrscheinlichkeit, dass Kurse überbewertet werden. Leerverkäufer, die eine Überbewertung sonst korrigieren könnten, sind wenige und deutlich beschränkt.
+- Eine Überbewertung zu korrigieren ist schwieriger, als eine Unterbewertung zu beheben. Bei einer zu billigen Aktie kann ein Value-Investor kaufen, bis er die Kontrolle oder die ganze Firma zum Schnäppchenpreis hat. Überbewertung ist nicht immer erkennbar und kann lange bestehen, weil Kurse die Wahrnehmung spiegeln. Regulierung kann sie andauern lassen, indem sie ihr Entstehen erleichtert und die Korrektur erschwert. Die ungleiche Circuit-Breaker-Regel kann Anleger ermutigen, überbewertete Papiere zu kaufen und zu halten.
+- Viele an der Wall Street halten Leerverkäufer für gefährliche Manipulatoren, die Kurse zum eigenen Gewinn drücken. Dieses Vorurteil passt zum Interesse, hohe Kurse zu erhalten.
+- Der einzige Vorteil geschlossener gegenüber offenen Fonds ist, dass sie ohne Rücksicht auf Rückgaben verwaltet werden können. Dieser geringe Vorteil wiegt die hohen Vorabprovisionen der Ersterwerber nicht auf. Offene No-Load-Fonds lassen sich immer zum Nettoinventarwert kaufen und verkaufen.
 
 ## Beispiele
 
@@ -262,6 +290,9 @@ aktualisiert: 2026-11-29
 - Die Transaktionskosten kleiner Aktien sind deutlich höher als die großer, und die Small-Firm-Prämie wird vor diesen Kosten geschätzt; die Kostendifferenz erklärt die Höhe der Prämie über die Zeit voraussichtlich nicht und wird bei längeren Horizonten noch weniger wichtig.
 - Abbildung 6.10 stellt die Renditen eines hypothetischen CRSP-Small-Stocks-Portfolios denen des DFA Small Stock Fund gegenüber, der passiv in kleine Aktien investiert, und illustriert, wie schwer die in Studien gemessene Prämie in Echtzeit nachzubilden ist.
 - In Illustration 28.1 müsste man 0,225 Einheiten des nicht gehandelten Projekts kaufen, das Optionsdelta, um den Call zu replizieren.
+- Kostet Gold 400 Dollar je Unze in den USA und 260 Pfund je Unze in Großbritannien und steht der Wechselkurs bei 1,50 Dollar je Pfund, tauscht der Arbitrageur 390 Dollar in Pfund, kauft eine Unze in Großbritannien und verkauft sie gleichzeitig in den USA. Der Gewinn beträgt 10 Dollar abzüglich Transaktionskosten.
+- Informationen über Spin-offs erreichen Computerdatenbanken typischerweise erst nach zwei oder drei Monaten; computerabhängige Anleger würden vom besten Schnäppchen in den ersten Handelstagen nichts wissen.
+- Wall-Street-Analysten verfolgen Spin-offs gewöhnlich nicht, viele sind Small Caps mit niedrigem Umsatz, der nicht genug Provisionen für eine Coverage erzeugt, und Analysten der Mutter folgen der Tochter nicht, wenn sie in einem anderen Geschäft ist.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Kreditzyklus
@@ -19,6 +19,7 @@ aktualisiert: 2026-11-05
 ## Kurzdefinition
 
 - Das Kindleberger/Minsky-Modell beschreibt fünf Blasenphasen: Displacement, Kreditschöpfung, Euphorie, kritische Phase beziehungsweise finanzielle Notlage und Revulsion.
+- Der Kreditzyklus ist das periodische Anziehen und Lockern der Kreditverfügbarkeit. Er ist ein Hauptfaktor der Volatilität von Unternehmenswerten, weil er Kosten und Konditionen beeinflusst, zu denen Geld geliehen werden kann.
 
 ## Kernaussagen
 
@@ -29,6 +30,14 @@ aktualisiert: 2026-11-05
 - Fisher lieferte 1929 vier Gründe, warum die Bewertungen gerechtfertigt seien: geänderte Erwartungen künftiger Gewinne, höhere einbehaltene Gewinne und damit schnelleres künftiges Wachstum, eine Änderung der Risikoprämien und längere Horizonte der Anleger. Dieselbe Liste kehrt in späteren Blasen wieder.
 - Der Schuldenüberhang ist die kritischste Gefahr. Trifft Deflation auf noch massive Schulden, entsteht ein Albtraum. Niedrige Inflation im Moment des Platzens kann die Wirtschaft allein dadurch in die Deflation zwingen.
 - Drei Wege, die Schulden abzubauen, sind sämtlich extrem deflationär: Marktanteil über niedrigere Preise kaufen, Assets im Notverkauf veräußern oder ausfallen und konkursgehen. Cashflows, die von den Zinsen übertroffen werden, erzwingen diese Extreme.
+- Die frühen Erfolge fielen mit dem Rebound der Wirtschaft aus der Rezession von 1982 und mit fallenden Zinsen vom Hoch der frühen 1980er zusammen. Das Wachstum hob die operativen Ergebnisse vieler Emittenten, und fallende Zinsen erlaubten einer Reihe von Emittenten, zu vorteilhaften Konditionen zu refinanzieren.
+- Selbst schlechte Deals wurden von einer wachsenden Wirtschaft und höheren Unternehmensbewertungen gerettet. Das festigte die Vorstellung einer niedrigen Ausfallquote.
+- Die meisten Käufer und Emittenten waren sich wahrscheinlich nicht bewusst, dass sie implizit sehr viel über die anhaltende Gesundheit der Wirtschaft und des Junk-Bond-Marktes annahmen. Sie unterstellten, der Cashflow werde immer wachsen und fällige Beträge ließen sich immer refinanzieren.
+- Materialisierte sich das Wachstum nicht oder war Kredit nicht verfügbar, folgten eine finanzielle Restrukturierung oder eine Insolvenzanmeldung.
+- High-Yield-Anleihen wurden nicht von vorsichtigen, sondern von optimistischen, kurzfristig orientierten und leichtgläubigen Anlegern gekauft. Es überrascht nicht, dass sie keinen Abschwung und keine Kreditkontraktion erwarteten. Hätten sie das getan, hätten sie keine Junk Bonds gekauft.
+- In der zweiten Hälfte der 1980er finanzierten Käufer Übernahmen mit Nonrecourse-Junk-Bonds und fast ohne eigenes Geld. Die extreme Schiefe von eigenem Risiko und eigener Belohnung sowie enorme Vorabgebühren motivierten sie, zu viel zu zahlen. Diese Käufer begannen in die Insolvenz zu laufen, weil die Preise überhöht waren.
+- Als Nonrecourse-Finanzierung 1989 und 1990 weniger frei verfügbar wurde, fielen die Bewertungsmultiples auf historische Normen oder darunter. Anleger, die aufgeblähte Übernahmepreise für verlässlichen Private-Market-Value gehalten hatten, erlitten erhebliche Verluste.
+- Zinsschwankungen zeigen eine gewisse Zyklizität. Hohe Zinsen führen zu Wirtschaftsänderungen, die niedrigere Zinsen vorbereiten, und umgekehrt. Den Zyklus vorherzusehen ist fast unmöglich, bevor er Tatsache ist.
 
 ## Funktionsweise
 
@@ -44,6 +53,7 @@ aktualisiert: 2026-11-05
 - Die kritische Phase ist der Ausstieg der Insider. Ein Proxy ist die Zahl der Börsengänge. Finanzielle Notlage ist der Realitätscheck der Überverschuldung. Betrug tritt in dieser Phase hervor und folgt Keynes' Gesetz: Die Nachfrage nach Wachstum erzeugt ihr Angebot, die Firmen stellen Wachstum her.
 - Ein Fehlschluss der Zusammensetzung macht die einzelwirtschaftlich rationale Cashflow-Politik gesamtwirtschaftlich unmöglich. Die unterstellten 15 Prozent langfristigen Wachstums können nicht für alle Firmen zugleich gelten.
 - Revulsion folgt gewöhnlich auf eine degenerierte Panik, die bisher ausblieb. Die Aktiengewichte bleiben außerordentlich hoch. Ein Lender of Last Resort müsste etwas anderes und Glaubwürdiges tun, etwa Geldmengensteuerung oder Käufe von T-Bonds, und zuvor wird es viel schlimmer.
+- Das wirkt auf die Multiples, die Käufer für Firmen zu zahlen bereit sind. Käufer zahlen bereitwillig höhere Multiples, wenn sie niedrig verzinsliche Nonrecourse-Finanzierung erhalten, als in einer ungehebelten Transaktion.
 
 ## Voraussetzungen
 
@@ -56,6 +66,10 @@ aktualisiert: 2026-11-05
 
 ## Risiken und Grenzen
 
+- Die Studien der Ratingagenturen zu den CBOs nutzten eine historische Ausfallanalyse und vernachlässigten eine längere Rezession oder eine Kreditklemme, die Refinanzierungen praktisch beseitigen könnte. Dann würden sehr viele Junk Bonds ausfallen, und selbst die Senior-Tranche könnte erhebliche Kapitalverluste erleiden.
+- Der durchgängige Optimismus der Anleger führte zu einer Lockerung der Anlagestandards.
+- Die Studien zum Investment-Grade-Rating der CBO-Senior-Tranche vernachlässigten eine längere Rezession oder eine Kreditklemme, die Refinanzierungen praktisch beseitigen könnte. Dann würden sehr viele Junk Bonds ausfallen, und selbst die Senior-Tranche könnte erhebliche Kapitalverluste erleiden.
+- Depressionen oder Finanzpaniken mag es nur ein- oder zweimal im Jahrhundert geben. Der umsichtige Anleger rechnet damit, dass solche Katastrophen vorkommen können.
 
 ## Beispiele
 
@@ -69,6 +83,8 @@ aktualisiert: 2026-11-05
 - Japans Geldbasis wuchs in der Mitte und am Ende der 1980er massiv über die McCallum-Regel hinaus. Die Investitionsquote stieg von 26 Prozent auf knapp unter 32 Prozent des BIP. In den USA stieg sie von etwa 13 bis 14 Prozent auf fast 19 Prozent, nach zwei Liquiditätsschüben der Fed, dem zu langen Niedrigzins nach dem S&L-Debakel und der Schwemme nach LTCM und Y2K.
 - Der Z-Score des S&P 500 ohne Finanzwerte zeigt 33 Prozent der Firmen unter dem kritischen Wert von 1,8. Rau et al. (2001) zählen Firmen, die dot.com an den Namen anfügen oder streichen, als Spur des Insiderverhaltens der US-Blase.
 - Japan brauchte fast ein Jahrzehnt, um Kapazität zu vernichten. Die USA bauen den nichtfinanziellen Kapitalstock bereits ab, und der Abbau der frühen 1990er war viel größer als der bisher gesehene. Die Abbildung weist einen Rückgang von 6 Prozent über sechs Quartale und einen von 2 Prozent über drei Quartale aus. Keynes: In der Deflation sind Firmen lang reale und kurz nominale Assets und müssen die Produktion stilllegen.
+- Fernsehsender, lange mit etwa dem Zehnfachen des Vorsteuer-Cashflows bewertet, kamen im Boom auf das Dreizehn- bis Fünfzehnfache.
+- Southland Corporation und Interco verfehlten 1990, nach Jahren hoher Verschuldung, eigene Prognosen um mehr als 50 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

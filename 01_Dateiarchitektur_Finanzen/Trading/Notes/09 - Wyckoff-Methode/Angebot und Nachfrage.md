@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Angebot und Nachfrage
@@ -142,6 +142,16 @@ aktualisiert: 2026-11-29
 - Der Lebenszyklus eines Kaffeebaums liegt bei etwa 20 Jahren, sodass unklar ist, wie lange der Baum trägt. Die gleichmäßigere Verteilung hoher und niedriger Ernten braucht mehrere Jahre.
 - Die Kaffeebilanz Angebot minus Nachfrage in Tausend Säcken zu 60 Kilogramm beträgt 2008–09 plus 11.620, 2009–10 minus 8.691, 2010–11 plus 6.864, 2011–12 plus 2.231 und für Juni 2012–13 plus 9.996. Das Angebot Juni 2012–13 liegt bei 150.711, die Nachfrage bei 140.715.
 - 2012–2013 exportierte Brasilien 27.465 Tausend Säcke Kaffee, 27,1 Prozent, Vietnam 23.200, 22,9 Prozent, und Kolumbien 7.700, 7,6 Prozent. Die EU-27 importierte 45.000, 46,0 Prozent, die USA 22.400, 22,9 Prozent, und Japan 7.000, 7,1 Prozent. Gesamtexport 101.436, Gesamtimport 97.930, Saldo 3.506.
+- Wertpapierkurse werden kurzfristig durch Angebot und Nachfrage bestimmt, und diese Kräfte müssen zu einem gegebenen Zeitpunkt nicht mit dem Wert korrelieren.
+- Viele Käufer und Verkäufer folgen anderen Motiven als dem inneren Wert und sind bereit, zu ganz anderen Preisen zu handeln, als ein Value-Investor es täte.
+- Gehört eine Aktie zu einem großen Marktindex, fragen Indexfonds sie nach, unabhängig davon, ob sie gegenüber dem inneren Wert überteuert ist.
+- Steigt eine Aktie zuletzt bei steigendem Volumen, können technische Analysten sie attraktiv finden; der innere Wert geht in ihre Rechnung definitionsgemäß nicht ein.
+- Ein Anleger, der einen Margin Call nicht erfüllen kann, kann nicht auf den vollen Wert warten und muss zum herrschenden Marktpreis verkaufen.
+- Der institutionelle Verkauf eines niedrigpreisigen Small-Cap-Spin-offs kann ein vorübergehendes Ungleichgewicht von Angebot und Nachfrage erzeugen und das Papier unterbewerten.
+- Bleibt eine erwartete Dividende aus, können Institute, die nur dividendenzahlende Aktien halten dürfen, die Anteile abstoßen.
+- Anleihefonds, die nur Investment-Grade-Schuld halten dürfen, stoßen eine Anleihe sofort ab, nachdem die Ratingagenturen sie unter BBB herabgestuft haben.
+- Jahresend-Steuerverkäufe und quartalsweises Window Dressing können Marktineffizienzen erzeugen, weil Wertüberlegungen anderen Faktoren untergeordnet werden.
+- Viele Kräfte, die die Kurse vom inneren Wert entfernen, sind vorübergehend.
 
 ## Funktionsweise
 

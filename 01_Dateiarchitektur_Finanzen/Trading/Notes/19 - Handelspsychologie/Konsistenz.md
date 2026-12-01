@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-01
 ---
 
 # Konsistenz
@@ -24,6 +24,11 @@ aktualisiert: 2026-10-30
 - Der Satz, erfolgreiches Trading bestehe aus vielen kleinen Verlusten und wenigen großen Gewinnern, trifft nicht zu. Die großen Gewinne können auf wenigen Trades liegen, das erste Ziel bleibt aber, den täglichen Aufwand zu decken.
 - Viele kleine Verluste erhöhen den Aufwand, statt ihn zu tragen.
 - Konsistenz erzeugt Objektivität und Cashflow und nimmt Spannung, sodass aus einem klaren Zustand vorausgedacht werden kann.
+- Ein Anleger tut wahrscheinlicher gut daran, stetig gute Renditen bei begrenztem Abwärtsrisiko zu erzielen, als volatile und manchmal spektakuläre Gewinne bei erheblichem Risiko für das Kapital.
+- 16 Prozent Jahresrendite über ein Jahrzehnt ergeben mehr Vermögen als 20 Prozent in neun Jahren und ein Verlust von 15 Prozent im zehnten Jahr. Das zweite Muster schlägt das erste trotzdem in neun von zehn Jahren.
+- Beharrlichkeit bei selbst relativ bescheidenen Renditen ist für das Aufzinsen des Nettovermögens von größter Bedeutung. Ein einzelner großer Verlust kann viele Jahre Erfolg auf einmal zerstören.
+- Alles, was ein Anleger tun kann, ist einem durchgehend disziplinierten und strengen Ansatz zu folgen. Über die Zeit kommen die Renditen. Renditen sind keine direkte Funktion von Arbeitsdauer oder Wunsch.
+- Langfristig funktioniert der Value-Ansatz so erfolgreich, dass wenige, wenn überhaupt welche, seiner Vertreter ihn je aufgeben, auch wenn die Performance über lange Überbewertung schlecht oder entsetzlich sein kann. Die größte Herausforderung ist, die nötige Disziplin zu halten.
 
 ## Funktionsweise
 

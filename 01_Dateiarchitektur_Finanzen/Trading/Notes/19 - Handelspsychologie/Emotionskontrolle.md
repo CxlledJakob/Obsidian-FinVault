@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Emotionskontrolle
@@ -78,11 +78,40 @@ aktualisiert: 2026-11-29
 - Die zweite Checkliste gilt in Notfällen oder unter Stress. Man liest sie und tut, was sie sagt, so wie ein Pilot bei Triebwerksausfall im Flug. Diese Form soll die Entscheidung nach einer großen Kursbewegung leiten.
 - Für Kursrückgänge und Kursanstiege waren Kaufsignale häufiger bei Aktien mit schwachem Momentum, aber attraktiver Bewertung, und Verkaufssignale häufiger bei positivem Momentum und einer Bewertung, die hohe Erwartungen abbildet.
 - Der Durchschnitt der passenden Kategorie ist nur eine naive Vorgabe. Jede Kategorie hat eine Renditeverteilung, sodass die Überschussrendite im Einzelfall vom Mittel abweichen kann. Basisraten beziffern die Wahrscheinlichkeit der Ausgänge und leiten Kauf, Verkauf oder Halten.
+- Bei allgemein steigenden Preisen führt Gier Anleger dazu, zu spekulieren, große riskante Wetten auf optimistische Prognosen einzugehen und auf die Rendite zu schauen, während das Risiko ignoriert wird.
+- Bei allgemein fallenden Preisen lässt die Angst vor Verlust Anleger allein auf weitere Kursrückgänge starren und die Anlagefundamente ausblenden.
+- Anleger sind manchmal ihre eigenen schlimmsten Feinde.
+- Die Verlockung des schnellen Geldes ist groß, und vielen Anlegern fällt es schwer, gegen die Menge zu handeln.
+- Der falsche Weg bietet den Trost des Konsenses und besteht darin, emotionalen Reaktionen aus Gier und Angst sowie einer kurzfristigen Orientierung aus dem Relative-Performance-Rennen nachzugeben.
+- Spekulation geht mit der Menge und nicht gegen sie. Im Konsens liegt Trost, und die Mehrheit gewinnt Zuversicht aus ihrer schieren Zahl.
+- Die aufregende Möglichkeit hoher kurzfristiger Renditen aus dem Handel von Aktien als Papierstücke macht Anleger blind für die Torheit dieses Spiels.
+- Die größte Herausforderung des Value Investing ist die Geduld und Disziplin, nur bei attraktiven Preisen zu kaufen und zu verkaufen, wenn die Preise nicht mehr attraktiv sind, und den kurzfristigen Performance-Rausch zu meiden.
+- Value Investing verlangt viel harte Arbeit, ungewöhnlich strenge Disziplin und einen langfristigen Anlagehorizont. Wenige sind willens und fähig, genug Zeit und Mühe aufzuwenden, und nur ein Bruchteil von ihnen hat die passende Geisteshaltung.
+- Vom Weg abzukommen ist leicht, diszipliniert zu bleiben verlangt eine dauernde Anstrengung. Zu meiden, wo andere falsch liegen, ist ein wichtiger Schritt zum Anlageerfolg und sichert ihn nahezu.
+- Anlageerfolg lässt sich nicht in einer mathematischen Gleichung oder einem Computerprogramm einfangen. Viele Anleger suchen unabhängig vom Marktumfeld eine Erfolgsformel.
+- Die Junk-Bond-Manie war keine einmalige Jahrtausendverrücktheit, sondern Teil des historischen Pendelns der Anlegerstimmung zwischen Gier und Angst.
+- Erfolgreiche Anleger sind tendenziell unemotional und lassen Gier und Angst der anderen für sich arbeiten. Mit Vertrauen in die eigene Analyse antworten sie auf Marktkräfte mit berechnetem Verstand und nicht mit blinder Emotion.
+- Erfolgreiche Anleger zeigen Vorsicht in schaumigen Märkten und standhafte Überzeugung in panischen. Die Art, den Markt und seine Kursschwankungen zu sehen, ist ein Schlüsselfaktor für Erfolg oder Misserfolg.
+- Erfolglose Anleger werden von Emotion beherrscht und antworten auf Kursschwankungen mit Gier und Angst statt kühl und rational.
+- Viele handeln im Alltag verantwortlich, geraten aber außer sich, sobald sie Geld anlegen. Monate oder Jahre harter Arbeit und disziplinierten Sparens können nötig sein, das Geld anzusammeln, aber nur wenige Minuten, es anzulegen. Dieselben Leute prüfen eine Stereoanlage oder Kamera in mehreren Zeitschriften und Läden und untersuchen die vom Freund empfohlene Aktie kaum oder gar nicht.
+- Emotion liegt bei den meisten Anlegern dicht unter der Oberfläche und wird besonders heftig, wenn die Kurse in die eine oder andere Richtung dramatisch laufen.
+- Emotionale Anleger und Spekulanten verlieren unweigerlich Geld. Wer die periodische Irrationalität von Mr. Market ausnutzt, hat eine gute Chance auf langfristigen Erfolg.
+- Mr. Market weiß nichts. Er ist das Produkt des gemeinsamen Handelns von Tausenden Käufern und Verkäufern, die selbst nicht immer von Anlagegrundlagen motiviert sind.
+- Anlegen ist ernstes Geschäft und nicht Unterhaltung. Wer an den Finanzmärkten teilnimmt, muss es als Anleger tun und den Unterschied zur Spekulation sicher verstehen.
+- Der einzelne entscheidende Faktor im Handel ist, die passende Reaktion auf Kursschwankungen zu entwickeln.
+- Anleger müssen der Angst widerstehen, der Neigung, bei fallenden Kursen in Panik zu geraten, und der Gier, der Neigung, bei steigenden Kursen übermäßig enthusiastisch zu werden.
+- Nähe zum Markt kann dazu führen, von jedem Auf- und Abwärtstick besessen zu werden und in kurzfristig orientierten Handel zu verfallen.
+- Es besteht die Neigung, sich von der jüngsten Marktbewegung mitreißen zu lassen und mit der Herde statt gegen sie zu gehen.
+- Wer solchen Impulsen nicht widerstehen kann, sollte nicht in engem Kontakt mit dem Markt bleiben und das anlegbare Vermögen einem Fachmann übergeben.
 
 ## Funktionsweise
 
 - Emotionale Intelligenz umfasst vier Fähigkeiten: Gefühle genau wahrnehmen, Gefühle zum Denken nutzen, Gefühle und ihre Bedeutung verstehen und Gefühle steuern. Bei Anhängern von John Kerry korrelierten die vor der Wahl 2004 vorhergesagten Gefühle für einen Sieg von George Bush mit den späteren tatsächlichen Gefühlen bei niedriger oder mittlerer emotionaler Intelligenz kaum, bei hoher emotionaler Intelligenz stark.
 - Van Boven und Kane (2005): Menschen erwarten, dass Gefühle über die Zeit schwanken, Entscheidungen aber konstant bleiben und die Person ausdrücken, nicht die Lage. Tatsächlich sind Entscheidungen instabil und verschieben sich mit viszeralen Einflüssen. Das stellt die ökonomische Theorie offenbarter Präferenzen vor ein Problem.
+- Steigende Kurse nach einem Kauf geben positive Verstärkung, fallende negative. Es ist leicht, daraus zu schließen, das Papier sei mehr wert als zuvor gedacht, es nicht zu verkaufen und sogar mehr zu kaufen.
+- Fällt der Kurs nach dem ersten Kauf, sorgen sich die meisten, Mr. Market wisse mehr als sie oder die ursprüngliche Einschätzung sei falsch. Es ist leicht, in Panik genau zur falschen Zeit zu verkaufen. War das Papier beim Kauf ein Schnäppchen, wäre der rationale Weg, mehr zu kaufen.
+- Gier zeigt sich als unangebrachter Optimismus oder als Selbstzufriedenheit angesichts schlechter Nachrichten und verschiebt den Fokus von langfristigen Zielen auf kurzfristige Spekulation.
+- Hohe Gier lässt New-Era-Denken aufkommen, das erklärt, warum dieses Mal anders sei. Konservative Annahmen werden revidiert, um immer höhere Preise zu rechtfertigen, und eine Manie kann entstehen. Kurzfristig ist Widerstand psychologisch und finanziell schwer, weil auf dem Papier viel verdient wird. Dann dreht die Manie in eine Verkaufspanik, Gier weicht der Angst, und die Verluste können enorm sein.
 
 ## Voraussetzungen
 

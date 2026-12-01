@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Working Capital
@@ -20,6 +20,9 @@ aktualisiert: 2026-11-29
 
 - Der Cash Conversion Cycle misst, wie viele Tage die Firma braucht, um ihre Investitionen in Vorräte in Cashflows umzuwandeln.
 - Kassennahe Anlagen sind kurzfristige Staatspapiere oder Commercial Paper, die sich schnell und zu sehr niedrigen Kosten in Kasse verwandeln lassen.
+- Net Working Capital ist Umlaufvermögen, also Kasse, marktfähige Wertpapiere, Forderungen und Vorräte, minus kurzfristige Verbindlichkeiten, also Verbindlichkeiten, Notes und Steuern, die innerhalb eines Jahres fällig sind.
+- Net-Net-Working-Capital ist Net Working Capital minus alle langfristigen Verbindlichkeiten.
+- Working Capital ist Umlaufvermögen minus kurzfristige Verbindlichkeiten.
 
 ## Kernaussagen
 
@@ -122,6 +125,9 @@ aktualisiert: 2026-11-29
 - Das Noncash Working Capital in Prozent des Umsatzes zu senken, soll Cashflows und Wert heben. Das setzt voraus, dass keine negativen Folgen entstehen. Firmen halten Vorräte und gewähren Kredit, weil sie so mehr verkaufen. Gehen dadurch Umsätze verloren, kann der Nettoeffekt auf den Wert negativ sein.
 - Technik hilft, Vorräte sowie Käufe und Verhalten der Kunden zu verfolgen. Mit Value-Chain-Management hat Walmart Wege gefunden, die Working-Capital-Investitionen zu senken und die Cashflows zu steigern.
 - In der Value-Enhancement-Chain steht die Senkung des Net-Working-Capital-Bedarfs bei den Maßnahmen mit wahrscheinlichem Nutzen in naher oder mittlerer Frist: Vorräte und Forderungen senken oder Verbindlichkeiten aus Lieferungen und Leistungen erhöhen.
+- Graham rechnete häufig das Net Working Capital je Aktie als groben Liquidationswert und gestand damit still ein, den Unternehmenswert oft nicht genauer bestimmen zu können.
+- Selbst bei geringem laufendem Geschäftswert schützt ein Kauf unter dem Net-Net-Working-Capital durch den ungefähren Liquidationswert des Umlaufvermögens allein, solange das Working Capital nicht überzeichnet ist und der Betrieb nicht schnell Kasse verbraucht. Die Firma könnte liquidieren, alle Verbindlichkeiten tilgen und mehr als den Marktpreis ausschütten.
+- Laufende Verluste können das Net-Net-Working-Capital schnell aufzehren. Vor dem Kauf ist der Zustand des laufenden Betriebs zu prüfen, ebenso außerbilanzielle und Eventualverbindlichkeiten wie unterfinanzierte Pensionspläne und Liquidationslasten aus Werkschließung und Umweltrecht.
 
 ## Funktionsweise
 
@@ -131,6 +137,12 @@ aktualisiert: 2026-11-29
 - Eine negative Reinvestitionsquote entsteht, wenn die Abschreibung die Investitionsausgaben übersteigt oder das Working Capital im Jahresverlauf stark sinkt. Oft ist das vorübergehend und wird durch einen Mehrjahres- oder Branchendurchschnitt ersetzt.
 - Ein alternativer Weg, die Cashflows junger Firmen zu schätzen, sind Branchenschnitte der Reinvestitionsquoten, aufgeteilt in Investitionen und Working-Capital-Bedarf.
 - Bei Tesla wird die künftige Reinvestition nicht in Investitionen, Forschung und Entwicklung, Akquisitionen und Working Capital zerlegt, weil zu wenig darüber bekannt ist, wie die Firma sich entwickelt. Das Umsatz-Kapital-Verhältnis bündelt den gesamten zusätzlichen Kapitaleinsatz je zusätzlichem Umsatzdollar.
+- In der geordneten Liquidation ist Kasse 100 Cent je Dollar wert, Wertpapiere gelten zum Markt abzüglich Verkaufskosten, Forderungen nahe dem Nennbetrag. Vorräte können unter dem Buchwert liegen, je nachdem, ob es Fertigerzeugnisse, unfertige Erzeugnisse oder Rohstoffe sind und ob technische oder modische Veraltung droht.
+- Im Fire Sale sind Vorräte steil unter den Buchwert und Forderungen erheblich abzuwerten. Ein Liquidationsverkauf erlöst bei Vorräten weniger als ein geordneter Verkauf an die Stammkunden. Supermarktvorräte schwanken wenig, ein Computerlager kann stark schwanken.
+- In der Insolvenz wird Debtor-in-Possession-Finanzierung verfügbar, sobald neue Kreditgeber ihrer vorrangigen Stellung sicher sind, und liefert Cash, um geleerte Lager wieder aufzufüllen.
+- Aufgefüllte Lager und größeres Vertrauen von Kunden und Lieferanten beleben das Geschäft.
+- Lieferanten nach dem Antrag haben einen vorrangigen Anspruch gegenüber ungesicherten Gläubigern von vor dem Antrag; die meisten nehmen die Lieferungen wieder auf.
+- Lagerabbau, das Strecken der Lieferantenverbindlichkeiten und Gehaltskürzungen können Cash durch eine kurze Krise bringen, langfristig aber die Beziehungen beschädigen und den Geschäftswert mindern.
 
 ## Voraussetzungen
 
@@ -190,6 +202,8 @@ aktualisiert: 2026-11-29
 - Bei SAP ist die Änderung des Working Capital minus 19, also ein Abbau, neben Nettoinvestitionsausgaben von 831. Zusammen ergibt das die Reinvestition von 812 auf einem Nachsteuer-Betriebsgewinn von 1.414.
 - Bei Blockbuster ist die Änderung des Working Capital plus 4 neben Nettoinvestitionsausgaben von 39. Die Reinvestition ist 43.
 - Furniture Depot hat ein Noncash Working Capital von 1 Milliarde Dollar bei 5 Milliarden Umsatz, einen Nachsteuer-Betriebsgewinn von 250 Millionen, Nettoinvestitionsausgaben von 100 Millionen, ewiges Wachstum von 5 Prozent und Kapitalkosten von 9 Prozent. Die Aufgabe betrachtet eine Halbierung des Working-Capital-Bedarfs und daneben den Fall, dass das Gewinnwachstum dadurch auf 4,75 Prozent fällt.
+- In gedrückten Finanzmärkten notieren manche Aktien unter dem Net Working Capital je Aktie, und einige notieren unter dem Netto-Cash je Aktie, definiert als Kasse abzüglich aller Schulden.
+- InterTAN hatte Ende 1986 ein Net-Net-Working-Capital nach allen Schulden von rund 11 Dollar je Aktie, bei etwa 15 Dollar Buchwert und einem Kurs von 11 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

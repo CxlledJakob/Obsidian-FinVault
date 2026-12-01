@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Gap Risk
@@ -53,6 +53,8 @@ aktualisiert: 2026-11-29
 - Beim Flash Crash am 6. Mai 2010 mussten Market Maker in Zeiten von Marktstress nur ein Gebot von 0,01 US-Dollar halten, die sogenannte Stub Quote (Arnuk und Saluzzi, 2012).
 - Eine Verkaufs-Stop-Order auf Accenture, ein Unternehmen mit einem Umsatz von mehreren Milliarden US-Dollar, wurde an diesem Tag zu 0,01 US-Dollar je Aktie ausgeführt.
 - Stops sind dem Gap Risk ausgesetzt und können das Abwärtsrisiko trotzdem begrenzen.
+- Der Markt steigt und fällt nicht immer geordnet. Es gibt Tage, an denen die Eröffnungskurse vieler Aktien mehrere Punkte über oder unter dem Vortagsschluss liegen.
+- Bei einer solchen Gap-Eröffnung können Portfolio-Versicherer die Futures möglicherweise nicht so verkaufen oder zurückkaufen, wie es die Formel vorschreibt.
 
 ## Beispiele
 

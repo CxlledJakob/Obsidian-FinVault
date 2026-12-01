@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Reflexivität
@@ -66,9 +66,28 @@ aktualisiert: 2026-11-29
 - Der Aktiencrash von 1929 hat nicht auf das überreagiert, was kommen sollte, und die Kurse fielen noch mehrere Jahre, doch er kann den Zusammenbruch von Investition und realer Aktivität verschärft und die Depression verschlimmert haben.
 - Allgemeiner führen Zusammenbrüche der Kurse zu Zusammenbrüchen der Beleihungswerte und zu möglicherweise höchst ineffizienten Liquidationen und Investitionseinbrüchen, wie die asiatische Krise deutlich zeigt.
 - Die Evidenz weist auf potenziell hohe Kosten der Marktineffizienz, und wie stark sie die reale Investition trifft, ist weitgehend unerforscht.
+- Nahe Kurse zählen für Anleger in einem angeschlagenen Unternehmen. Muss das Geschäft kurzfristig zusätzliches Kapital aufnehmen, um zu überleben, kann das Schicksal der Anleger zumindest teilweise vom herrschenden Marktpreis der Aktien und Anleihen abhängen. Klarman nennt diese Wirkung Reflexivität und verweist sie auf Kapitel 8.
+- Wertpapiere nach den Preisen von Übernahmen zu bewerten, die Wertpapiere als Währung nutzen, ist zirkulär, weil höhere Kurse zur sich selbst erfüllenden Prophezeiung werden.
+- Im Konglomerate-Boom der späten 1960er und frühen 1970er kauften Firmen mit außerordentlich hohen Aktienkursen andere Geschäfte mit diesem überbewerteten Eigenkapital. Die hohen Bewertungen hingen von flüchtigen Aktienkursen ab. Als die Konglomeratsaktien einbrachen, folgten die Übernahme-Multiples.
+- Anleger müssen Private-Market-Values ignorieren, die auf aufgeblähten Wertpapierkursen beruhen.
+- Soros schreibt in The Alchemy of Finance, 1987, S. 51, die Fundamentalanalyse suche zu klären, wie innere Werte sich in Aktienkursen spiegeln, während die Reflexivitätstheorie zeigt, wie Aktienkurse die inneren Werte beeinflussen können. Anleger dürfen diese Möglichkeit nicht aus den Augen verlieren.
+- Die meisten Geschäfte können ohne Blick auf ihre Kurse fortbestehen, solange das Kapital reicht. Wird zusätzliches Kapital gebraucht, entscheidet das Kursniveau über Gedeihen, bloßes Überleben oder Insolvenz.
+- Eine unterkapitalisierte Bank mit hohem Kurs kann Aktien ausgeben und ausreichend kapitalisiert werden. Der Markt sagt, es gebe kein Problem, also gibt es keins. Im niedrigen einstelligen Bereich wäre die Aufnahme zusätzlichen Eigenkapitals unmöglich, eine negative sich selbst erfüllende Prophezeiung: Die Wahrnehmung der Lebensfähigkeit beeinflusst den Ausgang.
+- Eine weitere Form liegt vor, wenn die Leitung die Kurse ihrer Papiere statt der Geschäftsgrundlagen als bestimmenden Bewertungsfaktor akzeptiert. Hält sie einen gedrückten Kurs für den zutreffenden Wert, kann sie in einer Zweitplatzierung oder Fusion so billig Aktien ausgeben, dass die bestehenden Anteile erheblich verwässert werden und der Markt recht behält.
+- Hängt ein Reorganisationsplan von Werten ab, die Gläubiger realisieren sollen, und sind die Märkte gedrückt, kann es unmöglich werden, vereinbarte Werte zu erzeugen, die von geschätzten Marktpreisen der neuen Schuld und des neuen Eigenkapitals abhängen. Im Kreis kann das die Kurse der insolventen Firma noch weiter drücken.
+- Reflexivität ist bei den meisten Papieren die meiste Zeit ein kleiner Faktor, gelegentlich aber wichtig. Sie ist ein Joker, bestimmt nicht durch die Geschäftsgrundlagen, sondern durch die Finanzmärkte selbst.
 
 ## Funktionsweise
 
+- Sich selbst erfüllende Prophezeiungen trugen zu den Junk-Bond-Erfolgen der frühen bis mittleren 1980er bei. Mehr verfügbare Nonrecourse-Junk-Schulden führten zu höheren gezahlten Multiples für Unternehmensvermögen, weil Käufer mit fremdem Geld eine verzerrte Risiko-Rendite-Sicht entwickelten und immer höhere Preise zahlten.
+- Die Unternehmensbewertungen stiegen zur selben Zeit, als die Wirtschaft aus der Rezession von 1982 reboundete und die Zinsen fielen. Selbst schlechte Deals wurden von höheren Bewertungen gerettet, was die Vorstellung einer niedrigen Ausfallquote festigte. Frühe Anleger schnitten gut ab, andere wurden mutiger, und die nächsten Deals liefen zu noch höheren Multiples.
+- EBITDA könnte als Bewertungsmaß benutzt worden sein, weil keine andere Methode die hohen Übernahmepreise hätte rechtfertigen können. Ohne diese Preise gäbe es die Gebühren nicht. Der Maßstab wurde dem gewünschten Ergebnis angepasst.
+- Die größten Thrift-Eigentümer von Junk Bonds wuchsen schnell über brokered deposits, Einlagen mit Hilfe der Wall Street, allein um die Erlöse in Junk Bonds und andere riskante Assets zu investieren. Diese Anlagen verursachten schwere Probleme bei Instituten, die sonst erheblich kleiner und weniger angeschlagen gewesen wären.
+- Der Modezyklus eines Anlagefelds ist teilweise eine sich selbst erfüllende Prophezeiung: Die Käufe bieten die Preise hoch, steigern die kurzfristigen Renditen und ziehen noch mehr Geld an; später drückt der erzwungene Verkauf die Preise und verschärft die schlechte Performance.
+- Finanzielle Not wirkt auf das Geschäft zurück: Lieferanten stoppen Lieferungen oder verlangen Nachnahme, Kunden kaufen nicht mehr, Mitarbeiter gehen, und das verschärft die Lage des Schuldners.
+- Geschäfte, die vom öffentlichen Vertrauen oder vom Image abhängen, können durch die Not unumkehrbar beschädigt werden; kapitalintensive Geschäfte sind auf lange Sicht relativ immun.
+- Kurzfristige Cash-Schonung durch Lagerabbau, gestreckte Lieferantenverbindlichkeiten oder Gehaltskürzungen kann Beziehungen beschädigen und den Geschäftswert mindern.
+- Bis zur Gewährung von Management-Optionen auf Basis der Anfangskurse hat ein Spin-off-Management einen Anreiz, den Kurs niedrig zu halten, und fürchtet zugleich eine feindliche Übernahme zu diesem gedrückten Preis; Shark-Repellent-Klauseln schützen es.
 
 ## Voraussetzungen
 
@@ -81,6 +100,8 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- Die Argumentation, 5 Milliarden Dollar nachrangiges Cram-down-Papier verbessere die Bonität der vorrangigen RJR-Schulden, tröstet sich mit den Handlungen anderer. Zusätzliche 4 Milliarden Dollar Buch-Eigenkapital hätten keine zusätzlichen materiellen Assets geschaffen.
+- Solange Junk Bonds nicht in großer Zahl ausfielen, gehörten die hohen ausgewiesenen Thrift-Renditen Eigentümern und Management. Die Einlagenversicherung bis 100.000 Dollar je Konto nahm dem Markt die Möglichkeit, dem Anlageverhalten der Thrifts Disziplin aufzuerlegen.
 
 ## Beispiele
 
@@ -89,6 +110,8 @@ aktualisiert: 2026-11-29
 - Der Zusammenbruch der Blase argentinischer Anleihen brachte einen Staatsstreich und schwere Beschränkungen ausländischer Anlage.
 - Der Crash von 1929 führte zum Glass-Steagall Act, zum Public Utility Holding Company Act, zur Gründung der SEC und zu vielen weiteren Regeln der Finanzmärkte.
 - Die wirtschaftlichen Folgen dieser politischen Reaktionen reichen erheblich weiter, als das Modell zulässt.
+- Citicorp notierte Anfang 1991 im Teenagerbereich und fand Käufer für neue Papiere. Ein Kurs im niedrigen einstelligen Bereich hätte die Eigenkapitalaufnahme unmöglich machen und das spätere Scheitern bringen können.
+- Marriott konnte Anfang 1991 refinanzieren, weil der Markt die Firma für kreditwürdig hielt. Mortgage and Realty Trust scheiterte 1990 an einem negativen Kreditvotum und verfehlte die Verpflichtungen.
 
 ## Unterschiedliche Quellenpositionen
 

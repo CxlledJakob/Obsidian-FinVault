@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Cashflow-Qualität
@@ -118,6 +118,16 @@ aktualisiert: 2026-11-29
 - Goodwill-Messung soll ein gutes Geschäft nicht in ein schlechtes verwandeln oder umgekehrt und den Wert des Ziels kaum beeinflussen, außer der Goodwill ist steuerlich abzugsfähig.
 - Bei REITs ist das meistgenutzte Multiple der Kurs zum Cashflow. Beschränkungen der Anlagepolitik und hohe Abschreibungen machen den Cashflow zum besseren Maß als den Eigenkapitalgewinn.
 - In der Infrastruktur schwankt der ausgewiesene Gewinn je nach Abschreibungsmethode. Frühe Verluste kommen hinzu. Deshalb wird dort Enterprise Value zu EBITDA genutzt und nicht der Gewinn.
+- Die große Mehrheit der Anleger setzte als Cashflow-Rechnung auf EBITDA, den Gewinn vor Zinsen, Steuern und Abschreibungen auf Sachanlagen und immaterielle Werte. Fast alle Analysen stark gehebelter Firmen stützten den Wert hauptsächlich, manchmal ausschließlich, auf EBITDA.
+- Auch nicht gehebelte Firmen wurden so analysiert, weil Ende der 1980er praktisch jede Firma als möglicher Übernahmekandidat galt. EBITDA war analytisch fehlerhaft und führte zur chronischen Überbewertung von Geschäften.
+- Vor der Junk-Bond-Ära maßen Anleger den Cashflow in zwei Bestandteilen: dem Nachsteuergewinn plus Abschreibungen minus Investitionsausgaben, also der Nettoinvestition oder Desinvestition in das Anlagevermögen.
+- EBIT ist nicht notwendig frei verfügbarer Cash. Verbraucht der Zinsaufwand das gesamte EBIT, sind keine Ertragsteuern zu zahlen. Ist der Zinsaufwand niedrig, verbrauchen Steuern einen spürbaren Teil des EBIT.
+- Auf dem Höhepunkt des Booms konnten Firmen so viel leihen, dass häufig das gesamte EBIT oder mehr als das gesamte EBIT für Zinsen gebraucht wurde. In einem weniger überschäumenden Kreditumfeld können Firmen nicht nach Belieben so hoch gehebelt werden. EBIT ist dann keine vernünftige Näherung des Cashflows.
+- Der Gewinn je Aktie versucht nicht, den erzeugten oder verbrauchten Cash zu messen. Ob man Gewinn oder Cashflow nutzt, die Zahlen sind ein Mittel zu verstehen, was in der Firma geschieht, und kein Selbstzweck.
+- Die Goodwill-Abschreibung drückt den ausgewiesenen Gewinn künstlich, weil sie zahlungsunwirksam ist. Eine Cashflow-Analyse erfasst die Ökonomie besser. Einmalige Gewinne heben die Ergebnisse auf nicht nachhaltige Niveaus und sollten ignoriert werden.
+- Cashflow wird durch Bilanzmarotten weniger verzerrt als der Gewinn, lässt sich aber ebenfalls manipulieren. Er kann vorübergehend durch geringere Investitionsausgaben steigen; das verschlechtert das Geschäft schließlich.
+- Bei Banken und Sparinstituten nähert der Gewinn den Cashflow und darf ersatzweise diskontiert werden. In den meisten Fällen ist der Cashflow der passende Bewertungsmaßstab.
+- Die hohe Dividende strauchelnder Firmen ist oft keine Rendite auf das eingesetzte Kapital, sondern eine Rückzahlung von Kapital, also die Liquidation des Geschäfts.
 
 ## Funktionsweise
 
@@ -127,6 +137,11 @@ aktualisiert: 2026-11-29
 - Ausbildungsaufwand ist schwerer zu aktivieren als Forschung, weil er über viele Posten der Gewinnrechnung verteilt und mit Gehältern und Sozialleistungen vermischt ist, und weil Mitarbeiter mobil sind, während Patente der Firma gehören.
 - Einbehaltene Gewinne sind bei einer kapitalregulierten Firma nur dann Reinvestition, wenn die größere Eigenkapitalbasis für Wachstum genutzt wird. Steigt die Eigenkapitalquote weit über die regulatorische Grenze, ähnelt das einbehaltene Kapital eher gehorteter Kasse.
 - Umstrukturierungskosten aus Übernahmen fallen in drei Gruppen: Barausgaben, die die erwarteten Cashflows der ersten Fusionsjahre senken und Synergiegewinne ausgleichen oder mindern können; nicht zahlungswirksame, steuerlich abzugsfähige Aufwendungen, die den Gewinn senken und den Cashflow durch geringere Steuern erhöhen können; nicht zahlungswirksame, nicht abzugsfähige Aufwendungen, die den Gewinn senken und den Cashflow nicht berühren.
+- Weil Zinsaufwand steuerlich abzugsfähig ist, steht zur Zinszahlung der Vorsteuergewinn und nicht der Nachsteuergewinn zur Verfügung. Geld, das sonst Steuern gezahlt hätte, geht an die Gläubiger. Eine stark gehebelte Firma hat dadurch mehr verfügbaren Cashflow als dasselbe Geschäft mit weniger Hebel.
+- Der wahre Cashflow aus dem laufenden Ertragsstrom ist der Nachsteuergewinn plus der Teil des EBIT, der zur Zinszahlung geht.
+- Abschreibungen tragen zum Cash bei, müssen aber schließlich die Investitionsausgaben finanzieren, die abgenutzte Anlagen ersetzen. Investitionsausgaben sind ein ebenso sicherer Cash-Verbrauch, wie Abschreibungen eine Quelle sind. Der zeitliche Ablauf kann abweichen.
+- Wer 100 Prozent der Abschreibungen zu EBIT addiert, um auf EBITDA zu kommen, macht das Maß noch bedeutungsloser. Diese Nutzer ignorierten die Investitionsausgaben oder nahmen an, die Firmen tätigten keine, als nutzten sich Anlagen nicht ab.
+- Viele Leveraged Takeovers der 1980er prognostizierten stetig steigende Cashflows zum Teil aus erwarteten scharfen Kürzungen der Investitionsausgaben. Werden ausreichende Investitionsausgaben nicht getätigt, ist ein stetig steigender Cashflow extrem unwahrscheinlich, und die Ergebnisse werden fast sicher sinken.
 
 ## Voraussetzungen
 
@@ -139,6 +154,12 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- Manche Analysten und Anleger meinten, man müsse die Investitionsausgaben nicht von EBITDA abziehen, weil sie sich vollständig extern finanzieren ließen, über Leasing, Equipment Trusts oder Nonrecourse-Schulden. 100 Prozent der EBITDA wären dann freier Vorsteuer-Cashflow für den Schuldendienst.
+- Diese Sicht ist fehlerhaft. Mietereinbauten und Teile einer Maschine sind für kaum eine Firma finanzierbar. Firmen in finanzieller Not haben zudem nur begrenzten Zugang zu externer Finanzierung. Eine übermäßig gehebelte Firma, die ihre Abschreibungen für den Schuldendienst verbraucht hat, kann abgenutzte Anlagen nicht ersetzen und wird schließlich in Konkurs oder Liquidation gezwungen.
+- EBITDA verdeckt das relative Gewicht der Cashflow-Bestandteile. Vorsteuergewinn und Abschreibung bilden den Vorsteuer-Cashflow. Der Gewinn ist die Rendite auf das investierte Kapital, die Abschreibung im Wesentlichen die Rückzahlung des investierten Kapitals.
+- Firma X und Firma Y haben identische EBITDA, sind aber nicht gleich wertvoll. X könnte ein Dienstleister ohne abschreibbare Assets sein und hat keine Investitionserfordernisse und über die Zeit erheblichen kumulierten Free Cashflow. Y könnte ein Hersteller in einer wettbewerbsintensiven Branche sein, muss die Abschreibung, wegen Inflation möglicherweise mehr, reinvestieren und hat über die Zeit keinen Free Cashflow.
+- Wer Y auf gehebelter Basis kauft, gerät in Schwierigkeiten. Soweit von den jährlichen 20 Millionen Dollar EBITDA Cash-Zinsen gezahlt werden, fehlt das Geld für Investitionsausgaben, wenn Anlagen ersetzt werden müssen. Y ginge schließlich bankrott. X könnte ein attraktiver Buyout-Kandidat sein.
+- Die Verschiebung des Anlegerblicks vom Nachsteuergewinn zu EBIT und dann zu EBITDA hat wichtige Unterschiede zwischen Geschäften verdeckt und vielen Anlegern Verluste gebracht.
 
 ## Beispiele
 
@@ -158,6 +179,11 @@ aktualisiert: 2026-11-29
 - Bei Amgen setzt der Text die angepassten Nettoinvestitionen mit 1.929 Millionen Dollar gegen 573 Millionen aus dem Abschluss an und sagt, der Anstieg entspreche genau der Änderung des Nachsteuergewinns. Die angepassten Investitionsausgaben betragen 4.696 Millionen Dollar, die angepasste Abschreibung 2.767 Millionen Dollar.
 - Tesla Motors 2010: Die Investitionen einschließlich kapitalisierter Forschung und Entwicklung betrugen 105,41 Millionen Dollar, die Abschreibung 10,62 Millionen. Das investierte Kapital enthält zusätzlich 167,04 Millionen Dollar kapitalisierte Forschung und Entwicklung.
 - Tesla hatte 141 Millionen Dollar aufgelaufene Net Operating Losses. Die erwarteten Verluste der ersten fünf Jahre erhöhen diesen Bestand und schirmen die ersten Gewinnjahre von der Steuer ab. Den vollen Grenzsteuersatz von 40 Prozent zahlt die Firma erst im zehnten Jahr. Im neunten Jahr beträgt der effektive Steuersatz auf das dann noch steuerpflichtige Einkommen 31,40 Prozent.
+- Bei Esco betrug die nicht abzugsfähige Goodwill-Abschreibung etwa 5 Millionen Dollar im Jahr und lieferte allein 45 Cent Free Cashflow je Aktie. Ab 1996 kamen weitere 45 Cent Nachsteuergewinn je Jahr hinzu, sobald die Garantiegebühr von 7,4 Millionen Dollar an Emerson endete.
+- Die Abschreibung hatte bei Esco in den letzten Jahren ungefähr den Investitionsausgaben entsprochen. Das auch künftig anzunehmen war eine konservative Annahme.
+- Wäre die aufgeblähte Working-Capital-zu-Umsatz-Quote von Esco auf das Niveau vergleichbarer Rüstungselektronikfirmen gefallen, wären rund 80 Millionen Dollar zusätzliches Cash frei geworden. Zur Konservativität projizierte Klarman aus dieser Quelle keinen Free Cashflow.
+- Bliebe Esco auf dem gedrückten Ergebnisniveau, betrüge der Cashflow fünf Jahre 45 Cent je Aktie und danach 90 Cent. Der Barwert lag bei 5,87 Dollar mit 12 Prozent und bei 4,70 Dollar mit 15 Prozent Diskont.
+- Bear Stearns schätzte für das Geschäftsjahr 1991 ein ausgeglichenes Ergebnis nach der neuen Belastung von 7,4 Millionen Dollar an Emerson. Die Belastung senkte den ausgewiesenen Gewinn, war aber kein echter Geschäftsaufwand.
 
 ## Unterschiedliche Quellenpositionen
 

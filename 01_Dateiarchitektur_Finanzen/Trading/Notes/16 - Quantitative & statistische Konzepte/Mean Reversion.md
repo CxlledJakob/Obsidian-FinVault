@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Mean Reversion
@@ -285,6 +285,10 @@ aktualisiert: 2026-11-29
 - Der Fade Factor lässt den aktuellen CFROI über die Zeit zum realen Kapitalkostensatz zurückgehen. Eine Firma mit 20 Prozent CFROI und 8 Prozent realen Kapitalkosten wird mit niedrigerem CFROI projiziert. Der Fade kann im Endjahr abrupt einsetzen oder über eine Übergangsperiode laufen.
 - Der Firmenwert hängt davon ab, wie abrupt und wie schnell der CFROI auf den bestehenden Assets zum Kapitalkostensatz zurückgeht. Diesen Fade zu verlangsamen erhöht den Wert. Dieselbe Rückkehr wird in Discounted-Cashflow-Modellen benutzt, auch ohne den Namen Fade. Der Fehler dort ist, anzunehmen, die heutigen Renditen liefen ewig weiter.
 - Ist der CFROI neuer Investitionen gleich den Kapitalkosten, ist der Barwert der Überschuss-Cashflows aus diesen Investitionen null.
+- Zinsschwankungen zeigen wie viele andere Finanzmarktphänomene eine Zyklizität: Hohe Zinsen führen zu Wirtschaftsänderungen, die niedrigere Zinsen vorbereiten, und umgekehrt. Das erlaubt trotzdem keine besonders genauen Prognosen, weil der Zyklus sich fast unmöglich absehen lässt, bevor er Tatsache ist.
+- Nachdem die Bewertungsmultiples in der zweiten Hälfte der 1980er über historische Normen gestiegen waren, fielen sie 1989 und 1990, als Nonrecourse-Finanzierung knapper wurde, auf historische Normen oder darunter zurück.
+- Liegt ein gutes Langfristergebnis vor und ein schwaches jüngstes, weil das Gebiet vorübergehend aus der Mode ist, können die Renditen mit der Zeit zu ihrem langfristigen Mittel zurückkehren.
+- Mehrere schlechte Jahre können von mehreren starken Jahren gefolgt werden.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Prozessdisziplin
@@ -96,6 +96,36 @@ aktualisiert: 2026-11-29
 - Die größten Trader nutzten verschiedene Strategien. Gemeinsam war ein strenger Prozess und die Fähigkeit, Verluste zu nehmen und sich zu erholen.
 - Kein Prozess ist vollkommen. Jeder Trader sucht den Prozess, der ihm am besten liegt, und der Prozess soll sich weiterentwickeln, so wie Menschen sich ändern.
 - Es gibt keine richtige oder falsche Strategie. Man wählt die passende und hält den Prozess konsistent.
+- Vom Weg abzukommen ist leicht, diszipliniert zu bleiben verlangt eine dauernde Anstrengung. Zu meiden, wo andere falsch liegen, sichert den Anlageerfolg nahezu.
+- Value Investing verlangt viel harte Arbeit, ungewöhnlich strenge Disziplin und einen langfristigen Anlagehorizont. Dieses Buch allein macht niemanden zum erfolgreichen Value-Investor. Wenige sind willens und fähig, genug Zeit und Mühe aufzuwenden, und nur ein Bruchteil hat die passende Geisteshaltung.
+- Es gibt keine narrensichere Formel. Das Buch ist ein Bauplan, der bei sorgfältiger Befolgung eine gute Möglichkeit von Anlageerfolg bei begrenztem Risiko bietet.
+- Manche Anleger merken sich ein paar Formeln oder Regeln und wirken oberflächlich kompetent, verstehen aber nicht, was sie tun. Über viele Finanzmarkt- und Konjunkturzyklen genügt es nicht, ein paar Regeln zu beachten, weil sich zu viel zu schnell ändert. Nötig ist, die Begründung der Regeln zu verstehen, damit klar wird, warum sie wirken, wenn sie wirken, und warum nicht, wenn nicht.
+- Anlageerfolg lässt sich nicht in einer mathematischen Gleichung oder einem Computerprogramm einfangen.
+- Die größte Herausforderung ist, nur bei attraktiven Preisen zu kaufen und zu verkaufen, wenn sie es nicht mehr sind, und den kurzfristigen Performance-Rausch zu meiden.
+- Buffett hat oft beobachtet, dass Value Investing kein Begriff ist, den man allmählich lernen und anwenden kann. Entweder wird er auf einmal aufgenommen und übernommen, oder er wird nie wirklich gelernt.
+- Sobald man eine Value-Strategie übernimmt, beginnt jedes andere Anlageverhalten wie Glücksspiel zu wirken.
+- Die Value-Disziplin wirkt einfach genug, ist für die meisten Anleger aber schwer zu begreifen oder einzuhalten.
+- Viele verbreitete Ansätze sind keine kohärenten Anlageprogramme, sondern ähneln Spekulation oder Glücksspiel und bieten eine beträchtliche Chance auf erheblichen wirtschaftlichen Verlust.
+- Value Investing ist einfach zu verstehen und schwer umzusetzen. Value-Investoren sind keine hochkomplexen Analytiker, die mit komplizierten Computermodellen Gelegenheiten suchen oder den inneren Wert schätzen. Der schwierige Teil ist Disziplin, Geduld und Urteil.
+- Beim Investieren ist es nie falsch, die Meinung zu ändern. Falsch ist nur, die Meinung zu ändern und nichts daraus zu machen.
+- Bottom-up-Anleger erkennen einfach und genau, wann der ursprüngliche Grund einer Anlage nicht mehr gilt: wenn der innere Wert sich ändert, wenn das Management sich als unfähig oder korrupt erweist oder wenn der Kurs den Unternehmenswert voller abbildet. Ein disziplinierter Anleger bewertet dann neu und verkauft gegebenenfalls.
+- Top-down-Anleger tun sich schwer zu erkennen, wann ihre Wette nicht mehr gilt. Wer auf fallende Zinsen setzt und die Zinsen steigen, hat keine klaren Gründe für die Umkehr; die Wette kann sich noch als richtig erweisen oder auch nicht. Urteile über den Wert lassen sich dagegen leicht erneut bestätigen.
+- Value Pretenders verletzen die konservativen Vorgaben des Value Investing durch aufgeblähte Unternehmensbewertungen, Überzahlung und das Fehlen einer Sicherheitsmarge.
+- Der erste und vielleicht wichtigste Schritt ist zu wissen, wo man sucht. Wer Tausende Abschlüsse, die Berichte Hunderter Analysten und die Kurse vieler Aktien und Anleihen durcharbeitet, verbringt nahezu die ganze Zeit mit fair bepreisten Papieren ohne besonderes Interesse.
+- Gute Ideen sind selten und müssen beharrlich aufgestöbert werden. Sie kommen nicht mühelos aus den Empfehlungen von Wall-Street-Analysten oder aus noch so klug programmierten Computern, auch wenn beides manchmal zeigt, wo die Jagd lohnt.
+- Gelegentlich sind attraktive Gelegenheiten so zahlreich, dass nur die verfügbaren Mittel begrenzen. Typischerweise ist ihre Zahl viel kleiner. Wer vorher weiß, wo die besten Gelegenheiten wahrscheinlich entstehen, erspart sich die oft fruchtlose Musterung der gewöhnlichen Mehrheit.
+- Value Investing umfasst drei Nischen: Papiere mit Abschlag zum Breakup- oder Liquidationswert, Rate-of-Return-Situationen und Asset-Conversion-Gelegenheiten.
+- Computer-Screening kann Aktien mit Abschlag zum Liquidationswert finden. Datenbanken können veraltet oder ungenau sein, deshalb ist der Output zu prüfen.
+- Die Recherche endet nicht mit dem scheinbaren Schnäppchen. Zu klären ist, warum es verfügbar wurde. Es ist auf Fehler zu prüfen und erneut zu prüfen: Eventualverbindlichkeiten, anhängige Prozesse oder ein überlegenes Produkt eines Wettbewerbers. Ist der Grund der Unterbewertung klar benannt, wird die Anlage besser, weil der Ausgang prognostizierbarer ist.
+- Anleger müssen nicht auf jeden Wurf schlagen. Selektivität verbessert die Ergebnisse. Wer sich auf das beschränkt, was er versteht, hat einen erheblichen Vorteil gegenüber allen anderen.
+- Manche Anleger wollen vollständiges Wissen über eine bevorstehende Anlage; zwei Mängel bleiben: ein Teil der Information ist immer unerreichbar, und selbst die Kenntnis aller Fakten würde nicht notwendig Gewinn bringen.
+- Fundamentalanalyse ist nützlich, folgt aber der 80/20-Regel: die ersten 80 Prozent der verfügbaren Information werden in den ersten 20 Prozent der aufgewendeten Zeit gesammelt, und der Wert vertiefter Analyse unterliegt abnehmenden Grenzerträgen.
+- Geschäftsinformation verdirbt schnell, weil sich Konjunktur, Branchen und Ergebnisse ändern; die Suche nach aktueller, erst recht vollständiger Information endet nie, und andere Marktteilnehmer sammeln zugleich und schmälern den Informationsvorsprung.
+- Die meisten Anleger streben vergeblich nach Gewissheit und Präzision und meiden Lagen, in denen Information schwer zu beschaffen ist; hohe Unsicherheit geht häufig mit niedrigen Preisen einher, und bis die Unsicherheit gelöst ist, sind die Preise voraussichtlich gestiegen.
+- Anleger profitieren häufig von Entscheidungen bei unvollständigem Wissen und werden für das Tragen der Unsicherheit gut entlohnt; die Zeit für das letzte offene Detail kann die Chance kosten, zu Preisen zu kaufen, die trotz unvollständiger Information eine Sicherheitsmarge bieten.
+- Research reduziert große Informationshaufen auf handhabbare und trennt Weizen von Spreu; es gibt viel Spreu und sehr wenig Weizen.
+- Der Research-Prozess erzeugt selbst keine Gewinne; sie entstehen später, und oft ist die heutige Recherche nur Vorarbeit, weil keine sofortige Kaufgelegenheit besteht.
+- Ein Anlageprogramm hält nicht lange durch, wenn nicht fortlaufend hochwertige Research geleistet wird.
 
 ## Funktionsweise
 
@@ -103,6 +133,8 @@ aktualisiert: 2026-11-29
 - Diskretionäres Macro braucht einen strengen Prozess, damit menschliche Impulse so weit wie möglich vermieden werden.
 - Bauchgefühl im diskretionären Handel ist eine Gabe. Objektive Verfahrensindikatoren stützen sich aber weit stärker auf den Prozess als auf den Instinkt.
 - Ein System wichtiger Indikatoren kann die Disziplin geben, beim Prozess zu bleiben. Hundert Trader würden auf die Frage, wie sie Indikatoren bauen, vielleicht hundert Antworten geben. Das Bauen ist kein wissenschaftlicher Prozess.
+- Notleidende und insolvente Papiere, Rekapitalisierungen und Umtauschangebote gehören zu den Asset Conversions, bei denen bestehende Bestände in ein oder mehrere neue Papiere getauscht werden. Information kommt aus der Finanzpresse, Spezialdiensten, Abschlüssen und bei Insolvenzen aus Gerichtsakten. Kurse oft nur vom Händler. SEC-Filings geben zu Rekapitalisierungen und Umtauschen umfangreiches Detail.
+- Unterbewertete Papiere außerhalb dieser Nischen findet man durch alte Arbeit. Die Listen der größten prozentualen Verlierer und der neuen Tiefs im Wall Street Journal bringen gelegentlich eine ungeliebte Idee. Die Streichung einer Dividende drückt die Aktie oft übermäßig. 10-K und 10-Q gibt es bei der SEC und oft bei der Firma.
 
 ## Voraussetzungen
 
@@ -180,15 +212,70 @@ aktualisiert: 2026-11-29
 - Vorgegebene Regeln auf der Gewinn- und auf der Verlustseite sollen intelligentes Risiko anreizen. Viele Trader empfinden sie als gestutzte Flügel.
 - Wer auf das Jahr im Minus das Risiko kürzt, nimmt die Moral Hazard weg, willkürlich zu zocken. Der Text nennt das Punting.
 - Jedes neue Jahr startet bei 0 Prozent Rendite, auch nach einem starken Vorjahr.
+- Anlegen ist ernstes Geschäft und nicht Unterhaltung. Wer teilnimmt, muss es als Anleger tun und Investment von Spekulation unterscheiden.
+- Erfolgreiche Anleger stützen sich auf die eigene Analyse und antworten mit berechnetem Verstand.
+- Den Markt zu ignorieren wäre ein Fehler, weil er Gelegenheiten schafft. Man muss selbst denken und sich von ihm nicht lenken lassen. Der Wert im Verhältnis zum Preis, nicht der Preis allein, bestimmt die Entscheidung.
+- Sieht man Mr. Market als Schöpfer von Gelegenheiten, wo der Preis vom inneren Wert abweicht, hat man den Ansatz eines Value-Investors. Sieht man ihn als Anlageführung, sollte besser jemand anderes das Geld verwalten.
+- Anleger müssen Kurs und Geschäftswert immer vergleichen, weil Kurse sich aus vielen Gründen ändern und nie klar ist, welche Erwartungen in einem Kurs stecken.
+- Absolute-Performance-Anleger kaufen nur, wenn Anlagen absolute Wertmaßstäbe erfüllen. Relative Attraktivität als einziger Maßstab verdeckt das Kriterium des Anlagewerts.
+- Es gibt Zeiten, in denen das Beste ist, gar nichts zu tun. Unterdurchschnittliche Anlagen nur zu kaufen, um voll investiert zu bleiben, bringt bestenfalls mittelmäßige Renditen.
+- Als Antwort auf den Prudent-Man-Standard und ähnliche Akzeptanzregeln haben viele Institutionen Portfoliogrenzen gesetzt: Cash-Obergrenzen, Ausschluss von Aktien unter fünf Dollar, von nicht börsennotierten Papieren, von Not und Insolvenz und von Aktien ohne Dividende.
+- Value Investing verbindet die konservative Analyse des zugrunde liegenden Werts mit der Disziplin und Geduld, nur bei ausreichendem Abschlag zu kaufen. Die größte Herausforderung ist, diese Disziplin zu halten.
+- Alles, was ein Anleger tun kann, ist einem durchgehend disziplinierten und strengen Ansatz zu folgen. Über die Zeit kommen die Renditen. Anleger sollten das Risiko anvisieren, nicht eine gewünschte Rendite.
+- Eine Anlage muss mit einem Abschlag auf den zugrunde liegenden Wert gekauft werden. Das macht sie zu einem guten absoluten Wert. Das allein genügt nicht. Zu wählen sind nur die besten absoluten Werte unter den gerade verfügbaren.
+- Anleger sollten aktuelle Bestände nie scheuen neu zu prüfen, wenn neue Gelegenheiten auftauchen, selbst wenn das Verluste realisiert. Keine Anlage ist heilig, wenn eine bessere kommt.
+- Es ist entscheidend zu wissen, warum man eine Anlage eingegangen ist, und zu verkaufen, wenn der Grund für den Besitz nicht mehr gilt. Zu suchen sind Anlagen mit Katalysatoren, die direkt bei der Realisierung des Werts helfen.
+- Vorzug gebührt Firmen mit gutem Management, das einen persönlichen finanziellen Anteil am Geschäft hat. Die Bestände sind zu diversifizieren, und zu hedgen ist, wenn das finanziell attraktiv ist.
+- Zu verkaufen ist, wenn der Marktpreis einer Anlage ihren zugrunde liegenden Wert abbildet, und nötigenfalls ist Cash zu halten, bis andere attraktive Anlagen verfügbar werden. Immer mit deutlichem Abschlag auf den Unternehmenswert kaufen und materielle Assets gegenüber immateriellen bevorzugen.
+- Value-Anleger investieren nicht in Geschäfte, die sie nicht ohne Weiteres verstehen oder die sie für übermäßig riskant halten. Deshalb halten wenige Technologieaktien. Ergebnisse sind am besten, wenn der Anleger nicht gedrängt wird, verfrüht zu investieren.
+- Vor allem ist immer zu vermeiden, nach schlechten Würfen zu schlagen. Sind Gelegenheiten knapp, muss die Integrität des Bewertungsprozesses gewahrt und der gezahlte Preis begrenzt werden.
+- Thrifts, die hohe Risiken eingehen, etwa in exotische Kreditfelder expandieren oder weit von zu Hause tätig werden, oder die in Junk Bonds oder komplexen Hypothekenpapieren spekulieren, zum Beispiel nur Zins oder nur Tilgung, sind als unanalysierbar zu meiden.
+- Begreift ein Anleger nicht schnell, was eine Firma tut, begreift es das Management wahrscheinlich auch nicht; dieser erste Test begrenzt die Auswahl auf risikoarme Thrifts.
+- Die mögliche Rendite riskanter Institute ist gewöhnlich nicht durch das Risiko und die Unsicherheit gerechtfertigt.
+- Alle Geschäfte sind konservativ zu bewerten, bei hoch gehebelten Finanzinstituten noch mehr, weil die Kapitalstruktur die operativen Risiken vergrößert.
+- Thrift-Conversions sind kein Selbstläufer; jede ist einzeln nach ihren Meriten zu prüfen und nicht als Exemplar einer oft attraktiven Nische. Risiken sind Asset-Qualität, Zinsvolatilität, das Ermessen des Managements und das unvorhersehbare Verhalten der Wettbewerber.
+- Bei finanziell angeschlagenen Papieren sind neben dem Vergleich von Preis und Wert die Wirkung der Not auf die Ergebnisse, das verfügbare Cash für den kommenden Schuldendienst und die wahrscheinlichen Restrukturierungswege zu prüfen, einschließlich der Klassen von Papieren und Ansprüchen und ihrer Eigentümer.
+- Bei insolventen Papieren braucht es ein gründliches Verständnis des Reorganisationsverfahrens im Allgemeinen und der konkreten Lage.
+- Vor dem Kapitaleinsatz ist jedes der drei Szenarien zu prüfen: Zins und Tilgung weiter zahlen, ein Tauschangebot machen, oder ausfallen und Insolvenz anmelden.
+- Anleger müssen Dutzende Situationen prüfen, um eine einzige lohnende Gelegenheit in distressed Papieren zu finden.
+- Value-Investoren halten Ausschau nach Katalysatoren.
+- Die Anlage in angeschlagenen und insolventen Papieren verlangt Geduld auf die richtige Lage und Disziplin, an den Value-Kriterien festzuhalten.
+- Der Prozess konzentriert sich auf die Bilanz: erst die Assets bewerten, sie in fortgeführtes Geschäft und verteilbare Assets teilen, Verzerrungen durch Chapter 11 und außerbilanzielle Posten berücksichtigen, dann die Passivseite in absteigender Seniorität prüfen.
+- Jede der in Kapitel 8 beschriebenen Bewertungsmethoden ist zu nutzen; das Geschäft des Schuldners ist oft ein bewegliches Ziel.
+- Obwohl kein Anleger den Preis ignorieren kann, müssen Anleger in distressed oder insolventen Papieren den Preis zum primären Fokus machen.
+- Als Regel ist die Stammaktie insolventer Gesellschaften zu praktisch jedem Preis zu meiden.
+- Risikoaverse Anleger halten allgemein lieber vorrangige Papiere; die mögliche Rendite ist häufig geringer als bei nachrangigen Ansprüchen, das Risiko aber auch viel niedriger.
+- Handel um seiner selbst willen ist bestenfalls eine Ablenkung und schlimmstenfalls eine teure Abschweifung von einem intelligenten und disziplinierten Anlageprogramm.
+- Ein Value-Investor kennt morgens seine Orders nicht; sie ergeben sich aus den geltenden Preisen und der fortlaufenden Bewertung der inneren Werte.
+- Nie eine Portfolioentscheidung allein auf den Rat eines Brokers stützen, alles bestätigen, was er sagt, und sich frei fühlen, nein zu sagen.
+- Der für die Aktie gezahlte Preis, nicht nur das Geschäftsergebnis, bestimmt die Rendite des Anlegers.
 
 ## Risiken und Grenzen
 
+- Keine Anlageformel hat sich als funktionierend erwiesen, weder technische Analyse vergangener Kurse noch Formeln aus KGV, Kurs-Buchwert, Wachstum, Dividendenrendite und Zinsniveau. Die Märkte sind dafür zu komplex, und eine funktionierende Formel würde ausgenutzt, bis der Wettbewerb die Überschussgewinne beseitigt. Die Zeit gehört in die Fundamentalanalyse konkreter Gelegenheiten.
+- Die Wall Street wird für das bezahlt, was sie tut, nicht dafür, wie wirksam sie es tut. Vorabgebühren und Provisionen entstehen vor dem Erfolg oder Misserfolg und erzeugen eine Neigung zu häufigen, nicht notwendig profitablen Transaktionen. Anleger brauchen vorsichtige Skepsis, denn was gut für die Wall Street ist, ist nicht notwendig gut für sie.
+- Die drei Haupttätigkeiten der Wall Street sind Handel, Investment Banking und Merchant Banking. Merchant Banking, das eigene Kapital als Prinzipal, wurde Ende der 1980er wichtig und kam 1990 und Anfang 1991 fast völlig zum Erliegen. Im Merchant Banking werden die Firmen zu direkten Wettbewerbern ihrer Emissions- und Brokerage-Kunden.
+- Starre Anlagekategorien vereinfachen die Entscheidung nur um den möglichen Preis niedrigerer Renditen.
+- Window Dressing ist unwirtschaftlich und für die Kunden intellektuell beleidigend. Manager verkaufen Positionen mit großen nicht realisierten Verlusten, damit die Kunden nicht Monat für Monat an große Fehler erinnert werden.
+- Eine Reihe professioneller Anleger hat die Fundamentalanalyse ganz aufgegeben. Statt die Probleme der professionellen Vermögensverwaltung zu überwinden, haben sie sie verschärft.
+- Enorme Summen gingen verloren, weil Anleger Papiere weiterhielten, nachdem der Grund des Haltens nicht mehr galt.
+- Information ist nicht immer leicht zu bekommen; manche Firmen behindern den Fluss, proprietäre Information bleibt vertraulich, und die Gleichbehandlung der Anleger begrenzt die Verbreitung, weil Information für wenige als Insiderinformation gelten kann.
+- Die Grenze zwischen öffentlich verfügbarer und Insiderinformation ist unscharf und nie klar definiert; gesetzestreue Anleger müssen sich zur Unwissenheit hin irren und mit weniger Information anlegen als weniger ethische.
+- Sind Anleger unsicher, ob sie die Grenze überschritten haben, sollen sie vor jedem Handel ihre Quellen und gegebenenfalls ihre Anwälte fragen.
+- Nicht alle komplexen Papiere und nicht alle Bezugsrechtsemissionen sind lohnend; viele sind voll bewertet oder überteuert, und die Hausaufgaben bleiben nötig.
+- In einem Markt, in dem die meisten Käufer hoch professionell sind, ist Vorsicht für den gewöhnlichen Anleger geboten; quotierte Preise können wenig mit den Handelsniveaus zu tun haben.
+- Auf lange Sicht ist Investieren allgemein ein Positivsummenspiel, von Tag zu Tag haben die meisten Transaktionen aber Nullsummenfolgen.
+- Portfoliomanagement geht endlos weiter; es gibt keinen Vorrat kommender Renditen. Heinz hat einen einigermaßen vorhersehbaren Absatz, Anleger in marktgängigen Papieren haben keine vorhersehbaren Jahresergebnisse, und attraktive Renditen der Firma müssen nicht mit den Renditen ihrer Aktionäre zusammenfallen.
+- Wer jedem Auf- und Abwärtstick verfällt, kurzfristig handelt oder mit der Herde geht, sollte den engen Kontakt zum Markt meiden.
 
 ## Beispiele
 
 - Techniker können ohne Charttechnik nicht leben, weil sie ihnen die Disziplin gibt, wann ein- und ausgestiegen wird. Viele andere sind gegenüber der technischen Analyse skeptisch.
 - Wer die 2s/10s-Zinskurve systematisch handelt, muss Flattener und Steepener anpassen, wenn in vielen Ländern eine Zero Lower Bound gilt und die Zweijährige nicht mehr so reagiert wie früher. Weiter außen auf der Kurve ist dann voraussichtlich wirksamer.
 - Louis Bacon, Stanley Druckenmiller, Bruce Kovner, Colm O’Shea und Julian Robertson wurden als diskretionäre Macro-Trader bekannt, die in Bullen- und in Bärenmärkten mit diszipliniertem Vorgehen, strengem Prozess und analytischer Einsicht verdienten.
+- Ein gewöhnliches Vier-Schlafzimmer-Kolonialhaus auf einem Viertel Morgen in den Vororten von Boston hätte 1990 mindestens 300.000 Dollar kosten sollen. Ein Angebot zu 150.000 Dollar wirft zuerst die Frage auf, was daran falsch ist.
+- David Dreman erzählt von einem Clorox-Analysten, der Bleichmittelanteile nach Marke in jeder Kleinstadt des Südwestens und die Produktion von Linie 2, Werk 3 aufsagen konnte, die massiven Probleme der Firma aber verpasste; die Aktie fiel von 53 auf 11.
+- Analysten stehen unter Druck, häufig statt klug zu empfehlen, und Branchenanalysten können ihre Aktien kaum gegen konkurrierende Anlagen bewerten: der Pharma-Analyst von Merrill Lynch kann alles über Merck und Pfizer wissen und praktisch nichts über General Motors, Treasury-Renditen und die erstrangigen Hypothekenanleihen von Jones & Laughlin Steel.
 
 ## Unterschiedliche Quellenpositionen
 

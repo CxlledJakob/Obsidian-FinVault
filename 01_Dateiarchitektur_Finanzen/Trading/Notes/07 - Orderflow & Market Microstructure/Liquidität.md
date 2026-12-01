@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Liquidität
@@ -19,6 +19,9 @@ aktualisiert: 2026-11-29
 ## Kurzdefinition
 
 - Liquidität meint hier den ständigen Zufluss und Abfluss von Mitteln, nicht nur die Möglichkeit, eine einzelne Order auszuführen.
+- Liquidität heißt, reichlich Kasse zur Hand zu haben.
+- Ein liquides Wertpapier wird häufig und innerhalb einer engen Spanne zwischen Bid und Asked gehandelt.
+- Ein illiquides Wertpapier wird selten gehandelt, gewöhnlich mit einer großen Spanne zwischen Bid und Asked.
 
 ## Kernaussagen
 
@@ -132,6 +135,35 @@ aktualisiert: 2026-11-29
 - Investitionen in Privatunternehmen sind viel schwerer zu liquidieren als Investitionen in börsennotierte Firmen und können einen erheblichen Wertabschlag erzeugen.
 - Bei Management-Buyouts kann dieser Abschlag kleiner ausfallen, weil viele mit der Absicht erfolgen, die Firma nach der Neuordnung wieder an die Börse zu bringen.
 - DeAngelo, DeAngelo und Rice (1984) berichten eine durchschnittliche abnormale Rendite von 30 Prozent für 81 Firmen ihrer Stichprobe, die privat wurden; die Finanzmärkte schreiben dem Gang in die Privatheit bei manchen Publikumsfirmen also Wert zu.
+- Geschlossene Fonds können ohne Rücksicht auf Liquiditätsbedarf verwaltet werden, weil sie keinen Anteilrückgaben unterliegen. Das ist ihr einziger Vorteil gegenüber offenen Fonds und wiegt die hohen Vorabprovisionen nicht auf. Offene Fonds sind immer zum NAV handelbar.
+- Viele Anlagen sind illiquide, und institutionelle Positionsgrößen lassen sich nicht allein deshalb auflösen, weil der Verwalter es will.
+- Große Verwalter begrenzen eine Anlage auf höchstens 5 Prozent der ausstehenden Aktien, um keine illiquide Position zu halten.
+- Die Käufer von IOs und POs, häufig Sparinstitute und Versicherer, hingen davon ab, dass für diese Papiere ein dauerhaft liquider Markt entsteht. Fraglich blieb, ob sie mit engen Geld-Brief-Spannen geordnet handeln und ob genaue, zeitnahe Information fortlaufend verfügbar bleibt. Die Teile wieder zu vereinen ist viel schwerer, als sie zu trennen.
+- Fallen-Angel-Anleihen sind typischerweise illiquide. Potenzielle Käufer schreckt die Furcht, in der Anlage praktisch eingeschlossen zu sein.
+- Eine Voraussetzung für einen Markt neu emittierter Junk Bonds war Milkens Liquiditätsversprechen: Er werde in allen seinen Deals einen Markt machen. In der Frühzeit wurde viel Papier unter Milken-Schülern hin und her gehandelt. Das ergab den Anschein von Liquidität, die tatsächlich nur so tief war wie Milkens verschiedene Taschen.
+- Indexierung unterstellt implizit, dass die Märkte liquide sind und dass das Handeln der Indexierer die Kurse der Papiere nicht beeinflusst. Selbst sehr große Kapitalisierungen haben zu einem gegebenen Zeitpunkt nur begrenzte Liquidität.
+- Weder der Aktien- noch der Anleihenmarkt ist unendlich tief. Große Summen lassen sich nicht augenblicklich von einem Bereich in den anderen schichten, ohne die Märkte zu bewegen und erhebliche Transaktionskosten zu verursachen.
+- Dass ein Asset-Allocation-Modell eine Portfolioentscheidung vorschreibt, heißt nicht, dass sich diese Entscheidung auch umsetzen lässt.
+- Nahezu niemand an der Wall Street verfolgt kleine, eng gehaltene und selten gehandelte Firmen, und es gibt höchstens eine Handvoll Market Maker. Obskurität und ein sehr dünner Markt können die Aktien auf gedrückte Niveaus bringen.
+- Je nach Zahl der Aktionäre muss eine solche Firma der SEC nicht einmal Quartals- oder Jahresberichte einreichen.
+- Kurse notleidender und insolventer Papiere sind oft nur bei Händlern zu haben, weil viele an keiner Börse notiert sind.
+- Institutionelle Anleger sind häufig unwillig, niedrigpreisige Papiere zu kaufen oder zu halten. Der Verkaufsdruck aus Risk-Arbitrage-Verkäufen der Institutionen drückt die Kurse.
+- Papiere einer reorganisierten Gesellschaft sind typischerweise liquider als die Insolvenzschuld, meiden Stigma und Unsicherheit der Insolvenz und handeln deshalb zu höheren Multiples.
+- In den größten freundlichen Übernahmen erschöpft die professionelle Risk-Arbitrage-Gemeinde ihre Kaufkraft relativ schnell und lässt anderen Anlegern eine ungewöhnlich attraktive Spanne.
+- Finanziell angeschlagene und insolvente Wertpapiere sind analytisch komplex und oft illiquide, und der Reorganisationsprozess ist langwierig und höchst unsicher.
+- Viele Spin-offs sind Small Caps mit niedrigen Handelsvolumina, die nicht genug Provisionen erzeugen, damit Analysten sie verfolgen.
+- Wellen institutionellen Verkaufs können bei einem frischen Spin-off ein vorübergehendes Angebots-Nachfrage-Ungleichgewicht erzeugen.
+- Liquidität kann illusorisch sein: Nach Louis Lowenstein gibt es am Aktienmarkt Liquidität für den Einzelnen, aber nicht für die Gemeinschaft, und die ausschüttbaren Gewinne einer Firma sind die einzige Belohnung der Gemeinschaft.
+- Jeder einzelne Anleger kann Liquidität erreichen, indem er an einen anderen verkauft; alle Anleger zusammen werden nur durch allgemein unvorhersehbare externe Ereignisse liquide, etwa Übernahmeangebote und Aktienrückkäufe der Firmen. Außer bei solchen Geschäften braucht es für jeden Verkäufer einen Käufer.
+- In Zeiten allgemeiner Marktstabilität kann die Liquidität eines Papiers oder einer Klasse hoch erscheinen; in Wahrheit hängt sie eng mit der Anlagemode zusammen.
+- In einer Panik kann die Liquidität, die im Aufschwung meilenweit schien, nur zolltief gewesen sein, und Papiere, die in Mode in hohem Volumen handelten, handeln kaum noch, wenn sie aus der Mode geraten.
+- Wer eine liquide Aktie wie IBM kauft, kann seine Meinung durch Verkauf jederzeit vor dem erwarteten Ereignis ändern, voraussichtlich mit geringen finanziellen Folgen; wer einen nicht übertragbaren Kommanditanteil oder Aktien einer nicht öffentlichen Firma kauft, kann seine Meinung zu keinem Preis ändern.
+- Verlangen Anleger keinen Ausgleich dafür, Illiquidität zu tragen, bereuen sie es fast immer.
+- Die meiste Zeit ist Liquidität für ein langfristiges Portfolio nicht entscheidend, unerwartete Bedürfnisse kommen aber vor; weil die Opportunitätskosten hoch sind, sollte kein Portfolio vollständig illiquide sein, und mehr Illiquidität ist angebracht, wenn der Markt gut dafür bezahlt.
+- Ein mildernder Faktor ist die Duration: Die nötige Entschädigung für den Verzicht auf Liquidität hängt davon ab, wie lange man illiquide ist. Zehn oder zwanzig Jahre sind weit riskanter als ein oder zwei Monate, und die kurze Duration selbst ist eine Quelle von Liquidität.
+- Anlegen ist ein endloser Prozess der Liquiditätssteuerung: Cash wird in weniger liquide Anlagen getauscht und bei Fruchtung der Anlagen wiederhergestellt.
+- Der Austritt aus Chapter 11 ist ein verflüssigendes Ereignis für die Anspruchsinhaber: Eigner kleiner, illiquider Handelsforderungen oder großer Beträge von Bankschuld erleben eine wesentliche Verbesserung der Liquidität ihrer Bestände.
+- Die größte Liquidität brächte eine reine Cash-Zuteilung, aber selbst neue Schuld- oder Eigenkapitaltitel bieten voraussichtlich mehr Liquidität als Ansprüche gegen einen insolventen Schuldner.
 
 ## Funktionsweise
 
@@ -143,6 +175,9 @@ aktualisiert: 2026-11-29
 - Der Benchmark ist ein Abschlag von 25 Prozent für eine profitable Firma mit 10 Millionen Dollar Umsatz. Eine Firma mit 20 Millionen Umsatz hat nach Silber einen um 1,19 Prozentpunkte niedrigeren Abschlag als eine mit 10 Millionen. Abbildung 24.1 staffelt profitable und unprofitable Firmen um diesen Benchmark.
 - Beim Verkauf an eine private Einheit wird der Wert um Illiquidität gekürzt. Beim Verkauf an eine börsennotierte Firma oder beim Börsengang entfällt der Illiquiditätsabschlag.
 - Öffentliche Multiples sind um Illiquidität zu kürzen, sonst ist der Wert für ein Privatgeschäft zu hoch. Es gelten dieselben Schätztechniken wie in der inneren Bewertung.
+- Sobald neue Kreditgeber ihrer vorrangigen Stellung sicher sind, wird Debtor-in-Possession-Finanzierung verfügbar und liefert Cash für Löhne, das Auffüllen geleerter Lager und Vertrauen bei Kunden und Lieferanten.
+- Lieferanten nach dem Insolvenzantrag haben einen vorrangigen Anspruch gegenüber ungesicherten Gläubigern von vor dem Antrag, und die meisten nehmen die Lieferungen wieder auf.
+- In der Insolvenz beginnt sich gewöhnlich Cash aufzubauen.
 
 ## Voraussetzungen
 
@@ -151,6 +186,10 @@ aktualisiert: 2026-11-29
 
 - Unter normalen Marktbedingungen erzeugen Market Maker informierte Prognosen mit niedrigem Cross-Entropy-Verlust, während sie Position Takern Liquidität bereitstellen.
 - Der Rückgang von Spreads und angezeigter Liquidität senkte die Profitabilität vieler Statistical-Arbitrage-Strategien und erhöhte die vieler Hochfrequenzstrategien.
+- Bei vielen Wertpapieren sind für die Verkaufsentscheidung die Markttiefe und der quotierte Preis wichtig.
+- Verkaufen lässt sich nicht ohne einen willigen Käufer; seine wahrscheinliche Anwesenheit muss deshalb ein Faktor der Verkaufsentscheidung sein.
+- Offene Fonds sind wegen des Rückgaberechts, das Liquidität und die Realisierung des aktuellen Nettoinventarwerts sichert, für Anleger in der Regel attraktiver als geschlossene Fonds.
+- Publikumsfonds bieten in der Theorie sofortige Liquidität, zusammen mit professionellem Management, niedrigen Transaktionskosten und angemessener Diversifikation.
 
 ## Regeln und Kriterien
 
@@ -170,6 +209,10 @@ aktualisiert: 2026-11-29
 - Bei Verliereraktien ist der Handel oft dünn, sodass schon kleine Trades den Preis verändern.
 - Preisabhängigkeit über sehr kurze Fristen, Minuten oder Stunden, ist eher der Marktstruktur zuzurechnen, also Liquidität und Bid-Ask-Spreads, als einer Ineffizienz.
 - Bei sehr kleinen Firmen kann der Preiseinfluss so groß sein, dass Überschussrenditen, die auf dem Papier erscheinen, in der Praxis nicht bestehen.
+- Venture-Capital-Anleger müssen außergewöhnlich gut entschädigt werden, um die hohe Verlustwahrscheinlichkeit, den großen auf dem Spiel stehenden Anteil, Verluste sind oft Totalausfälle, und die Illiquidität über die ganze Laufzeit auszugleichen; sie können ihre Meinung praktisch nicht ändern und selbst bei Erfolg schwer aussteigen.
+- Der Markt für angeschlagene und insolvente Papiere ist illiquid, Händler können unkundige Anleger ausnutzen, quotierte Preise können wenig mit den tatsächlichen Handelsniveaus zu tun haben, und ein uninformierter Käufer kann deutlich zu viel zahlen.
+- In einem illiquiden Markt bestimmt nicht so sehr die Fundamentalanalyse den Preis wie das Handelsgeschick der Teilnehmer; bei angeschlagenen und insolventen Anleihen kann ein kluger Händler manchmal wichtiger sein als ein kluger Analyst.
+- Der Markt für eine solche Anleihe kann aus nur wenigen Käufern und Verkäufern bestehen und manchmal nur aus den Market-Makern selbst.
 
 ## Beispiele
 
@@ -177,6 +220,14 @@ aktualisiert: 2026-11-29
 - Apple kündigte im Sommer 2020 einen Split von vier für eine Aktie an, Tesla einen von fünf für eine, und beide Kurse stiegen sofort scharf; ein Split teilt denselben Shareholder Value nur auf mehr Aktien, wie eine Pizza, die in acht statt vier Stücke geschnitten wird.
 - Für Chez Pierre, bewertet für eine Privattransaktion, liegt der Restricted-Stock-Abschlag bei 28,75 Prozent: Basis 25 Prozent plus 3,75 Prozentpunkte, der Differenz des Silber-Abschlags zwischen 10 Millionen Umsatz mit 48,94 Prozent und 1,2 Millionen Umsatz mit 52,69 Prozent.
 - Der Bid-Ask-Weg ergibt für Chez Pierre einen Illiquiditätsabschlag von 12,94 Prozent.
+- Um illiquide Positionen zu vermeiden, kann eine Obergrenze von höchstens 5 Prozent der ausstehenden Aktien einer Firma gelten.
+- Small-Cap-Aktien haben gewöhnlich nur begrenzte Liquidität. Schon geringe Käufe oder Verkäufe können den Marktpreis stark beeinflussen.
+- Indexierung bietet sehr niedrige Transaktionskosten, weil fast nicht gehandelt wird, und niedrige Verwaltungsgebühren, weil die Aufgabe praktisch kein Nachdenken und kein Handeln verlangt.
+- Esco handelte zuerst um 5 Dollar und fiel schnell auf 3 Dollar. Viele Emerson-Halter verkauften die kleinen Stücke, die zu Marktpreisen nur fünfzehn Cent je Emerson-Aktie wert waren. Anfang 1991 ließ dieser Spin-off-Verkaufsdruck nach, und Esco stieg auf über 8 Dollar.
+- Die Participation Certificates der Missouri-Kansas-Texas Railroad handelten jahrelang im illiquiden Pink-Sheet-Markt zu sehr niedrigen Preisen, teils weil Anleger sie vernachlässigten.
+- Nach dem Home-Insurance-Spin-off wurde der City Investing Liquidating Trust von der New York Stock Exchange genommen und handelte zunächst nur im Pink-Sheet-Markt ohne Tickersymbol; Kurse waren weder online noch in den meisten Zeitungen erhältlich, was weiteren Verkauf auslöste und potenzielle Käufer abschreckte.
+- Die Trust-Anteile wurden zugleich in hohem Volumen zu etwa 3 Dollar gehandelt, deutlich unter dem inneren Wert.
+- Jamaica Savings Bank hielt zwei Drittel der Assets in US-Treasuries, Papieren anderer Bundesstellen oder Zahlungsmitteläquivalenten und war liquide, gut kapitalisiert und ohne wesentliches Geschäftsrisiko.
 
 ## Unterschiedliche Quellenpositionen
 

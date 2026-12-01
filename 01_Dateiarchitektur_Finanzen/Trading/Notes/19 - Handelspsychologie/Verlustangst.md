@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Verlustangst
@@ -47,6 +47,16 @@ aktualisiert: 2026-11-05
 - Spieler mit Schädigung der Furchtschaltkreise investieren nach Verlusten in 85,2 Prozent der Runden und sind gegen die Wirkung des Geldverlusts weitgehend immun. Süchtige investieren nach einem Verlust in 82 Prozent der Runden.
 - Der Kauf von Assets, die gefallen sind, löst Furcht aus, weil alle anderen sie verkaufen. Genau diese Furcht muss überwunden werden, wenn man antizyklisch investieren will.
 - Wo sich Risiko auszahlt, nehmen Menschen ohne Furcht mehr davon und schneiden besser ab. Im Leben treffen dieselben Gruppen schlechte Entscheidungen, weil blindes Risiko dort kein guter Weg ist; die Furcht wird beim Verlassen des Büros wieder gebraucht.
+- Bei allgemein fallenden Preisen lässt die Angst vor Verlust Anleger allein auf die Möglichkeit weiterer Kursrückgänge starren und die Anlagefundamente ausblenden.
+- Die Junk-Bond-Manie gehört zum historischen Pendeln der Anlegerstimmung zwischen Gier und Angst.
+- Der falsche Weg umfasst emotionale Reaktionen, die von Gier und Angst diktiert werden, und eine kurzfristige Orientierung aus dem Relative-Performance-Rennen.
+- Erfolglose Anleger antworten auf Kursschwankungen mit Gier und Angst statt rational.
+- Fällt der Kurs nach dem Kauf, sorgen sich die meisten, Mr. Market wisse mehr oder die eigene Einschätzung sei falsch, und verkaufen leicht in Panik zur falschen Zeit.
+- Am Gipfel einer Manie weicht die Gier der Angst, und die Verluste können enorm sein.
+- Erfolgreiche Anleger lassen die Angst anderer für sich arbeiten und bleiben in panischen Märkten bei ihrer Überzeugung.
+- Angst ist die Neigung, bei fallenden Kursen in Panik zu geraten.
+- Anleger müssen lernen, dieser Angst zu widerstehen; das gehört zur passenden Reaktion auf Kursschwankungen, dem entscheidenden Faktor im Handel.
+- Wer der Angst nicht widerstehen kann, sollte nicht in engem Marktkontakt bleiben und das anlegbare Vermögen einem Fachmann übergeben.
 
 ## Funktionsweise
 

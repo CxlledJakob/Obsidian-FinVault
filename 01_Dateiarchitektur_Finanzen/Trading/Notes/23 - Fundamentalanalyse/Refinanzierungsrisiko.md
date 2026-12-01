@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Refinanzierungsrisiko
@@ -51,6 +51,26 @@ aktualisiert: 2026-11-29
 - Die Laufzeit im Modell der finanziellen Flexibilität ist ein Jahr, damit ein jährlicher Wert entsteht. Die Varianz ist die historische Varianz des Reinvestitionsbedarfs in Prozent des Firmenwerts.
 - Ein Mismatch von kurzfristiger Schuld und langfristigen Assets, von Währung der Schuld und Währung der Asset-Cashflows oder von variabler Verzinsung und inflationsempfindlichen Asset-Cashflows erhöht das Ausfallrisiko, erhöht die Kapitalkosten und senkt den Firmenwert. Passende Cashflows senken das Ausfallrisiko und erhöhen die Tragfähigkeit von Schuld.
 - Der Firmenwert kann fallen, obwohl die Kapitalkosten mit mehr Schuld sinken, wenn das höhere Risiko die Operationen und die Cashflows beeinträchtigt. Neue Schuld, die den Ausfall wahrscheinlicher macht, ist dann keine reine Finanzierungswahl mehr.
+- Viele Junk-Bond-Emittenten hatten eine hauchdünne oder nicht vorhandene Zinsdeckung und nicht genug Cashflow für die kommenden Tilgungen. Emittenten und Anleger nahmen an, der Cashflow werde immer wachsen und die Fälligkeiten ließen sich refinanzieren.
+- Materialisierte sich das Wachstum nicht oder war Kredit nicht verfügbar, folgten eine finanzielle Restrukturierung oder eine Insolvenzanmeldung.
+- Fallende Zinsen vom Hoch der frühen 1980er erlaubten einer Reihe von Emittenten, zu vorteilhaften Konditionen zu refinanzieren, und retteten zusammen mit dem Wachstum selbst schlechte Deals.
+- Die CBO-Studien vernachlässigten eine Kreditklemme, die Refinanzierungen praktisch beseitigen könnte. Dann würden sehr viele Junk Bonds ausfallen.
+- Zero-Coupon- und PIK-Schulden schreiben Zinsen fort, statt sie laufend in Cash zu zahlen. Wer vom ersten Tag an Cash-Zinsen zahlen müsste, müsste sein Gebot so staffeln, dass der erwartete Cash-Zufluss zeitlich zum Schuldendienst passt. Zeros und PIK durchtrennen dieses Band finanzieller Verantwortung.
+- Die meisten Geschäfte können auf unbestimmte Zeit ohne Sorge um ihre Wertpapierkurse bestehen, solange sie genug Kapital haben. Wird zusätzliches Kapital gebraucht, kann das Kursniveau den Unterschied zwischen Gedeihen, bloßem Überleben und Insolvenz ausmachen.
+- Eine unterkapitalisierte Bank mit hohem Aktienkurs kann weitere Aktien ausgeben und ausreichend kapitalisiert werden, eine sich selbst erfüllende Prophezeiung. Liegt der Kurs in den niedrigen einstelligen Dollar, kann sie kein zusätzliches Eigenkapital aufnehmen, was in ihrem späteren Scheitern enden kann.
+- Bei einem hoch gehebelten Unternehmen mit naher Schuldfälligkeit erfüllt sich die Markteinschätzung ebenfalls. Hält der Markt es für kreditwürdig, kann es refinanzieren. Lehnt der Markt die Kreditwürdigkeit ab, verfehlt es seine Verpflichtungen.
+- Der Erfolg eines Reorganisationsplans kann davon abhängen, dass Gläubiger bestimmte Werte realisieren. Sind die Märkte zur Reorganisation gedrückt, kann es schwer oder unmöglich sein, vereinbarte Werte zu erzeugen, wenn diese von den geschätzten Marktpreisen der Schuld- und Eigenkapitalpapiere der reorganisierten Firma abhängen.
+- Finanzielle Not ist typischerweise ein Cash-Mangel gegenüber Betriebsbedarf und planmäßigem Schuldendienst; kurzfristige Verbindlichkeiten wie Commercial Paper oder Bankschuld lassen sich bei Fälligkeit dann vielleicht nicht refinanzieren.
+- Ein Emittent in Not hat drei Hauptwege: Zins und Tilgung weiter zahlen, neue Papiere im Tausch gegen die ausstehenden anbieten, oder ausfallen und Insolvenz anmelden.
+- Überleben außerhalb der Insolvenz durch Kostensenkung, Asset-Verkäufe oder Zufuhr fremden Kapitals kann gelingen, je nach genauer Ursache; kurzfristige Mittel können aber den langfristigen Geschäftswert aufzehren.
+- Ein Tauschangebot ersetzt ausstehende Schuld und gegebenenfalls Vorzugsaktien durch neue, weniger drückende Papiere, um die Insolvenz abzuwenden, und kann als außergerichtlicher Reorganisationsplan dienen.
+- Manchmal wird nur ein Papier getauscht, etwa um eine bevorstehende Fälligkeit zu strecken; manchmal wird fast allen Schuldtiteln und Vorzugsaktien der Tausch angeboten.
+- Tauschangebote sind schwer abzuschließen, weil die Gläubiger typischerweise weniger als einen Dollar neuer Papiere je Dollar Anspruch akzeptieren sollen und, anders als Aktionäre, nicht gezwungen werden können.
+- Je nach Bundesstaat genügen 50 oder 67 Prozent der Aktionäre für eine Fusion, und die Minderheit muss mitgehen; die Mehrheit einer Anleiheklasse kann die Minderheit zu einem Tausch nicht zwingen.
+- Das erzeugt ein Trittbrettfahrerproblem, weil Ausscheren typischerweise mehr wert ist als Mitgehen; Tauschangebote verlangen oft eine sehr hohe Annahmequote.
+- Ein Prepackaged Bankruptcy lässt die Gläubiger dem Plan vor dem Antrag zustimmen, wird in Monaten statt Jahren erwartet und kann bis zu ein Drittel des Dollarbetrags einer Klasse zwingen, weil Mehrheit der Anzahl und zwei Drittel des Betrags genügen.
+- Chapter 11 ist typischerweise der letzte Ausweg, weil der Insolvenz noch erhebliches Stigma anhaftet.
+- Verlustbringende Thrifts konnten in der Regel kein neues Kapital aufnehmen.
 
 ## Funktionsweise
 
@@ -68,6 +88,9 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- Es gibt keinen Zinssatz, der die Anleihen eines schwer notleidenden Emittenten zum Nennwert handeln lässt. Je höher der zurückgesetzte Kupon, desto schlechter steht der Emittent, weil der höhere Schuldendienst die Not verschärft.
+- Die 16-prozentigen Western-Union-Anleihen wurden auf 19,25 Prozent zurückgesetzt, als die Firma schon mit einem Fuß im Grab stand. Die Kurse fielen aus den 80ern in die 40er und tiefer. Drexel konnte die Anleihen der Jim Walter Corporation 1989 nicht zurücksetzen, und die Firma musste Insolvenz anmelden.
+- Firmen in finanzieller Not haben nur begrenzten Zugang zu externer Finanzierung. Eine übermäßig gehebelte Firma, die die Abschreibungen für den Schuldendienst verbraucht hat, kann Anlagen nicht ersetzen.
 
 ## Beispiele
 
@@ -77,6 +100,13 @@ aktualisiert: 2026-11-29
 - Home Depot nutzte fast keine externen Schulden und deckte die Lücke zwischen 7,71 Prozent Reinvestitionsbedarf und 5,82 Prozent internen Mitteln durch Aktien. Künftig wird keine Neuemission mehr angenommen. Die Verschuldungsquote ist 4,55 Prozent, die optimale 20 Prozent. Der Kapitalkostensatz ist 9,51 Prozent und bei der optimalen Quote 9,17 Prozent. Die Standardabweichung von ln des Reinvestitionsbedarfs ist 22,36 Prozent, die Varianz (0,2237) zum Quadrat gleich 0,05.
 - Bei SAP springt das Rating von A minus bei 30 Prozent Schuldenquote auf CCC bei 40 Prozent. Der Zinssatz auf die Schuld steigt von 4,41 auf 11,41 Prozent, der Nachsteuer-Fremdkapitalkostensatz von 2,80 auf 7,24 Prozent, die Kapitalkosten von 7,95 auf 9,47 Prozent. Ab 50 Prozent ist das Rating C und der Zinssatz 15,41 Prozent. Der angesetzte Steuersatz fällt, weil der Steuervorteil nicht voll nutzbar bleibt: 22,08 Prozent bei 50 Prozent Schulden, 18,40 bei 60, 15,77 bei 70, 13,80 bei 80 und 12,26 Prozent bei 90 Prozent Schulden.
 - Blockbuster: die Nachsteuer-Fremdkapitalkosten sind (4,10 Prozent plus 2 Prozent) mal (1 minus 0,35), also 3,97 Prozent, bei einer Schuldenquote von 51,4 Prozent und einem Verhältnis von Schuld zu Eigenkapital von 106 Prozent.
+- Anfang 1991 notierte Citicorp im Teenagerbereich und fand Käufer für neu ausgegebene Papiere. Im niedrigen einstelligen Bereich hätte sie kein zusätzliches Eigenkapital aufnehmen können, mit der möglichen Folge späteren Scheiterns.
+- Marriott Corporation galt Anfang 1991 als kreditwürdig und konnte refinanzieren. Mortgage and Realty Trust erhielt 1990 ein negatives Votum und verfehlte seine Verpflichtungen.
+- Esco wurde mit konservativer Kapitalstruktur abgespalten: nur 45 Millionen Dollar Schuld gegen fast 500 Millionen Dollar Eigenkapital.
+- Company X muss die Schuld von 100 auf 75 Millionen Dollar senken und bietet Anleihen, die bei 50 Cent notieren, den Tausch in neue Anleihen gleicher Seniorität im Wert von 75; jeder Halter würde einzeln auf den vollen Anspruch verzichten, um Unsicherheit, Verzögerung und den Zeitwertverlust der Insolvenz zu meiden, fürchtet aber, 25 Prozent zu opfern, während andere auf den vollen Wert halten.
+- Tauschen nur manche und der Schuldner scheitert trotzdem, stehen die Tauschenden schlechter da, weil sie mit geringerem Nennbetrag einen kleineren Anspruch in der Insolvenz haben.
+- Das Tauschangebot gleicht dem Gefangenendilemma: Könnten die Anleihehalter kolludieren, würden sie gemeinsam zustimmen; isoliert hat jeder einen finanziellen Anreiz auszuscheren.
+- Viele Junk-Bond-Emittenten der 1980er gerieten fast nur durch die Last übermäßiger Schulden in finanzielle Not.
 
 ## Unterschiedliche Quellenpositionen
 

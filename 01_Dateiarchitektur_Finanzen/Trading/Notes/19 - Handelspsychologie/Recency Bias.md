@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Recency Bias
@@ -72,6 +72,25 @@ aktualisiert: 2026-11-29
 - Die Kurse sind hoch, weil die Investoren erwarten, dass sie noch weiter steigen, und nicht, weil sie auf fallende Kurse vorbereitet wären.
 - In heißen Wohnungsmärkten erwarten die Investoren weiteres schnelles Steigen und nicht niedrige Renditen (Case und Shiller 1988).
 - Das falsche Sicherheitsgefühl gegenüber dem Aktienmarkt 1998 kann aus dem Glück der Investoren mit Aktien in den zwei Jahrzehnten davor stammen oder aus einer Theorie, der globale Kapitalismus sei für Unternehmen sicher.
+- Die meisten Anlageformeln projizieren die jüngere Vergangenheit in die Zukunft.
+- Viele Anleger projizieren ihre jüngsten eigenen Erfahrungen in die Zukunft und zogen aus den 1980ern falsche Lehren: Der Börsenkrach von 1987 gilt manchen nur als Abweichung und zugleich als große Kaufgelegenheit. Die schnelle Erholung nach dem Börsenschock vom Oktober 1989 und dem Junk-Bond-Kollaps 1990 verstärkt diese kurzsichtige Lehre.
+- Viele werden, wie Pawlows Hund, den nächsten Ausverkauf unabhängig von seiner unmittelbaren Ursache als weitere Kaufgelegenheit ansehen.
+- Die Formel, Aktien mit niedrigem KGV zu kaufen, sieht nur in den Rückspiegel: Der niedrige Kurs hat einen scharfen Gewinnrückgang oft schon eingepreist.
+- Die Neigung, zu besitzen, was zuletzt gestiegen ist, lockt in Spekulationen. Der Appetit auf zweistellige Staatsanleiherenditen blieb, nachdem die Zinsen einstellig geworden waren.
+- Privatanleger in den 1980ern suchten die hohen Nominalrenditen zu bewahren, an die sie sich gerade gewöhnt hatten. Diese Yield Pigs waren anfällig für den Hype um Junk Bonds.
+- Die frühen Erfolge der frühen bis mittleren 1980er führten zu unrealistischen Erwartungen. Frühe Anleger schnitten gut ab und ermutigten andere. Die folgenden Deals liefen zu noch höheren Multiples.
+- Als die Renditen von US-Staatsanleihen zweistellig waren, konnten Versicherer attraktive GIC-Sätze bei wenig oder gar keinem Kreditrisiko bieten. Als die Zinsen fielen, boten sie weiter hohe GIC-Renditen, um einen Abfluss der Assets zu vermeiden, und mussten nach Rendite greifen.
+- Emittenten und Anleger nahmen an, der Cashflow werde immer wachsen und Fälligkeiten ließen sich immer refinanzieren, nachdem Wachstum und fallende Zinsen selbst schlechte Deals gerettet hatten.
+- Das Reset-Merkmal entstand in einer Zeit, in der fast jeder sehr viel Geld leihen konnte. Käufer behandelten es als Garantie, obwohl die bisherigen Reset-Versuche erbärmlich verlaufen waren.
+- Die Nähe zum Markt birgt die Tendenz, sich von der jüngsten Marktbewegung mitreißen zu lassen und mit der Herde statt gegen sie zu gehen.
+- Anleger können von jedem Auf- und Abwärtstick besessen werden und in kurzfristigen Handel verfallen.
+- Es besteht die Neigung, sich von der jüngsten Marktbewegung mitreißen zu lassen.
+- Viele Anleger wählen ihre Manager wie Pferde auf der Rennbahn: sie sehen, wer zuletzt gut abgeschnitten hat, und setzen auf ihn.
+- Auch der Manager mit der besten jüngsten Periode ist nicht schon deshalb zu engagieren; die Renditen sind im Kontext des Risikos zu prüfen.
+- Offene Publikumsfonds ziehen Mittel an und verlieren sie entsprechend den jüngsten Ergebnissen.
+- Verschiedene Anlageansätze kommen in Mode und wieder aus der Mode, zeitgleich mit den jüngsten Schwankungen der Ergebnisse ihrer Anwender.
+- Renditen einer kurzen Periode sind vom Glück beeinflusst; fast jeder kann über einen gegebenen Messzeitraum phänomenalen Erfolg erreichen.
+- Aus einem langen mittelmäßigen Rekord lässt sich immer irgendeine günstige Teilperiode herausziehen.
 
 ## Funktionsweise
 
@@ -102,6 +121,9 @@ aktualisiert: 2026-11-29
 ## Beispiele
 
 - Ein gerade geschehener und gut publik gemachter Flugzeugabsturz ist lebhaft und jüngst, und unmittelbar danach überschätzen viele die Wahrscheinlichkeit künftiger Abstürze und fürchten das Fliegen übermäßig.
+- Japanische Finanzinstitute waren an große und wachsende jährliche Mittelzuflüsse gewöhnt und so überzeugt, der Markt steige weiter, dass sie Puts zu sehr niedrigen Preisen verkauften und einen vorübergehenden Rückgang aus den erwarteten Zuflüssen bezahlen wollten; bis Mitte 1990 fiel der Markt um 40 Prozent.
+- Wird ein zuvor vernachlässigtes Feld populär, wie die Anlage in angeschlagenen Papieren Anfang 1991, besteht die Gefahr, die jüngste Beliebtheit in zu hohe Kaufpreise fortzuschreiben.
+- Michael Milken extrapolierte die Gelegenheit in angeschlagenen und insolventen Papieren auf neu emittierte Junk Bonds, die er selbst platzierte.
 
 ## Unterschiedliche Quellenpositionen
 

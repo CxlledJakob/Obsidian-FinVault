@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Verwässerungsrisiko
@@ -120,6 +120,17 @@ aktualisiert: 2026-11-29
 - Mit Außenfinanzierung kann der Nettogewinn stark wachsen, die Zahl der Anteile muss aber proportional steigen, was die mögliche Kurssteigerung je Anteil begrenzt.
 - Bei Master Limited Partnerships werden die Partner besteuert, ob sie die Erträge ausgeschüttet erhalten oder die Gesellschaft sie einbehält, und die Evidenz zeigt hohe Ausschüttungsquoten.
 - Auch bei Master Limited Partnerships begrenzt Außenfinanzierung den Wertzuwachs je Anteil, weil die Zahl der Anteile proportional steigt.
+- Glaubt die Leitung eines unterbewerteten Unternehmens, der gedrückte Kurs bilde den Wert zutreffend ab, kann sie in einer Zweitplatzierung oder Fusion so billig Aktien ausgeben, dass der Wert der bestehenden Anteile erheblich verwässert wird.
+- Eine unterkapitalisierte Bank mit hohem Kurs kann weitere Aktien ausgeben und dadurch ausreichend kapitalisiert werden. Liegt der Kurs im niedrigen einstelligen Bereich, ist diese Aufnahme unmöglich.
+- Emerson spaltete nicht Stammaktien ab, sondern Common Stock Trust Receipts, die treuhänderisch hinterlegt waren, damit Esco seine Pflicht erfüllen konnte, Emerson für bestimmte Kundenvertragsgarantien freizustellen.
+- Anders als bei einer typischen underwritten Emission, bei der neue Käufer den prozentualen Anteil der Altaktionäre verwässern, können Aktionäre bei einer Bezugsrechtsemission ihren proportionalen Anteil durch Zeichnung erhalten.
+- Wer zeichnet, behält denselben Prozentanteil, hat aber mehr Geld im Geschäft; wer die Rechte nicht ausübt, lässt oft Geld liegen.
+- Bezugsrechte können Altaktionäre effektiv zwingen, weiteres Geld einzuschießen, um eine erhebliche Verwässerung zu vermeiden.
+- Manche Bezugsrechtsemissionen erlauben die Überzeichnung über den eigenen Anteil hinaus für Anteile, die andere nicht kaufen.
+- Bei einer typischen Börseneinführung verwässert die Neuemission die Zeichner: 1 Million Altaktien zu 1 Dollar plus 1 Million neue Aktien zu 11 Dollar ergeben 12 Millionen Dollar Erlös, 2 Millionen Aktien und 6 Dollar Pro-forma-Buchwert; das Publikum verliert 5 Dollar je Aktie, 45 Prozent des Kaufpreises, die Insider gewinnen dieselben 5 Dollar.
+- Anders als bei vielen Börsengängen, bei denen Insider, die sehr billig gekauft haben, einen Teil ihrer Aktien mitverkaufen, kaufen Insider bei einer Thrift-Conversion praktisch immer neben dem Publikum und zum selben Preis.
+- Bei der Thrift-Conversion gibt es keine früheren Aktionäre; alle danach ausstehenden Aktien werden bei der Umwandlung ausgegeben und verkauft, und der Erlös wird dem vorhandenen Kapital zugeschlagen, das die neuen Aktionäre umsonst erhalten.
+- Ein Teil-Spin-off ist die Ausschüttung oder, nach der Definition mancher Analysten, der Börsengang von weniger als 100 Prozent der Tochter.
 
 ## Funktionsweise
 
@@ -173,6 +184,16 @@ aktualisiert: 2026-11-29
 - Voll verwässert: 1.620 geteilt durch 95,63 plus 13,805 gleich 14,80 Dollar je Aktie. Treasury-Stock: Ausübungserlöse werden addiert, (1.620 plus 13,805 mal 8,59) geteilt durch 95,63 plus 13,805 gleich 15,89 Dollar.
 - Optionsbewertung: Die Standardabweichung der Tesla-Aktie betrug 2010 71 Prozent. Im verwässerungsadjustierten Black-Scholes, zusammen mit dem Marktpreis von 29 Dollar, sind die Optionen 328 Millionen Dollar wert. (1.620 minus 328) geteilt durch 95,63 gleich 13,57 Dollar je Aktie. Der Text nennt im selben Absatz auch 15,35 Dollar und sieht den Kurs von 29 Dollar als deutliche Überbewertung.
 - Bei Tesla beträgt der Barwert der Free Cashflows der nächsten zehn Jahre minus 1.306 Millionen Dollar. Dieser Abschlag ist der Verwässerungsabschlag für das Kapital, das die Firma zur Deckung der Reinvestition noch aufnehmen muss.
+- Emerson-Aktionäre erhielten Esco im Verhältnis eins zu zwanzig: Tausend Emerson-Aktien brachten fünfzig Esco-Aktien. Esco handelte zuerst um 5 Dollar und fiel schnell auf 3 Dollar. Zu Marktpreisen war der Spin-off nur fünfzehn Cent je Emerson-Aktie wert, die selbst um 40 Dollar notierte. Viele Halter verkauften die kleinen Stücke schnell.
+- Citicorp fand Anfang 1991 im Teenagerbereich Käufer für neue Papiere. Ein Kurs im niedrigen einstelligen Bereich hätte die Aufnahme zusätzlichen Eigenkapitals unmöglich gemacht.
+- XYZ, ein geschlossener Fonds mit 1 Million Anteilen zum Nettoinventarwert von 25 Dollar, will 15 Millionen Dollar aufnehmen und gibt ein nicht übertragbares Recht, einen weiteren Anteil für 15 Dollar zu zeichnen; zeichnen alle, stehen 2 Millionen Anteile und 40 Millionen Dollar Vermögen, also 20 Dollar je Anteil.
+- Zeichnen bei XYZ die Halter von 50.000 Anteilen nicht und die von 950.000 schon, haben die 1.950.000 Anteile einen Nettoinventarwert von 20,13 Dollar; Zeichner haben durchschnittliche Kosten von 20 Dollar, Nichtzeichner von 25 Dollar und verlieren sofort fast 20 Prozent ihres inneren Werts.
+- Wer bei XYZ die 50.000 nicht verkauften Anteile zu 15 Dollar überzeichnete und sie zum Pro-forma-Nettoinventarwert von 20 Dollar verkaufte, konnte schnell 250.000 Dollar verdienen.
+- Der Rückkauf eigener Aktien zu 25 Dollar bei einem inneren Wert von 50 Dollar hebt voraussichtlich den inneren Wert der verbleibenden Aktien über 50 Dollar.
+- Bei Princeville handelten einzelne Bezugsrechte mangels öffentlich verfügbarer Information für nur 1/32 und 1/64 Dollar; Rechte, die bis auf 1,5 Cent fielen, stiegen wenige Wochen später auf fast 2 Dollar, und die Aktie notierte nach Abschluss der Emission schnell über 5 Dollar, bei einem willkürlichen Ausgabepreis von 3,25 Dollar.
+- Ein Thrift mit 10 Millionen Dollar Nettovermögen und 1 Million neuen Aktien zu 10 Dollar hat pro forma 20 Dollar Nettovermögen je Aktie.
+- Bei Jamaica Savings Bank hätte ein Rückkauf mit den 80 Millionen Dollar überschüssigem Kapital zu zwei Dritteln des Buchwerts ein Drittel der gerade ausgegebenen Aktien einziehen und den Buchwert je Aktie von 21,12 auf 25,00 Dollar heben können, ein Plus von 18 Prozent.
+- Bis die Aktienoptionen eines Spin-offs auf Basis der Anfangskurse gewährt sind, hat das Management einen Anreiz, den Kurs niedrig zu halten.
 
 ## Unterschiedliche Quellenpositionen
 

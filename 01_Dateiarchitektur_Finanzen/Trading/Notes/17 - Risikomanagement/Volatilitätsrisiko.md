@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Volatilitätsrisiko
@@ -104,6 +104,16 @@ aktualisiert: 2026-11-29
 - Spezialisierte Arbitrageure meiden unter Umständen extrem volatile Märkte. Diese bieten manchmal bessere Arbitragegelegenheiten, aber auch eine höhere Chance extremer adverser Ereignisse, deren Kosten für die Arbitrageure enorm sein können.
 - Volatilität schreckt Arbitrage deshalb ab, selbst wenn sie mit erheblichen Gelegenheiten einhergeht. Arbitrageure wählen eher relativ ruhige Märkte.
 - Diversifikation mildert dieses Problem nur begrenzt, wenn das Wissen spezialisiert ist. Zudem können die Korrelationen zwischen den Assetklassen, die Arbitrageure interessieren, in Krisen scharf steigen und den Schutz weiter schwächen.
+- POs bewegen sich bei Zinsänderungen in dieselbe Richtung wie herkömmliche Hypotheken, aber mit größerer Volatilität, und eignen sich zur Zinsspekulation. IOs schwanken bei derselben Zinsänderung entgegengesetzt.
+- Werden IOs oder POs durch Zinsschwankungen volatiler als erwartet, sind die Halter in Schwierigkeiten, weil sich die getrennten Stücke nicht zuverlässig wieder zur ursprünglichen Hypothek fügen lassen.
+- Nach dem Oktober 1987 stoppt ein Fall des Dow Jones Industrial Average um 250 Punkte unter den Vortagesschluss den Handel für eine Stunde. Weitere 150 Punkte nach der Wiederaufnahme lösen einen zusätzlichen Halt von zwei Stunden aus. Für Anstiege jeder Größe gibt es keine entsprechende Regel. Die Bremsen reichen vom Halt des Futures-Handels bis zur Marktschließung und beschränken auch den Program Trading.
+- Leerverkäufer tragen unbegrenztes Abwärtsrisiko. Nur wenige Anleger sind willens und fähig, es zu akzeptieren, und viele Institute, darunter alle Publikumsfonds, dürfen nicht leerverkaufen.
+- Das Arbeitsministerium entschied 1979, der Prudent-Man-Standard aus ERISA von 1974 gelte für das ganze Portfolio und nicht für jedes einzelne Papier. Damit wurden Strategien möglich, die das Risiko Anlage für Anlage ignorieren.
+- Risiko wird häufig fälschlich mit Volatilität gleichgesetzt. Betont wird dann das Risiko der Kursschwankungen, während das Risiko überteuerter, schlecht durchdachter oder schlecht geführter Anlagen außer Acht bleibt.
+- Vorübergehende Kursschwankungen ohne Bezug zum inneren Wert sind nicht in derselben Weise ein Risiko wie dauerhafte Wertbeeinträchtigungen, und auch dann nur für bestimmte Anleger in bestimmten Lagen.
+- Zufällige kurzfristige Marktvolatilität lässt sich nicht vermeiden. Anleger sollten mit Kursschwankungen rechnen und nicht in Papiere investieren, wenn sie etwas Volatilität nicht ertragen.
+- Kauft man soliden Wert mit Abschlag, spielen kurzfristige Kursschwankungen auf lange Sicht nicht viel, weil der Wert sich letztlich im Kurs spiegelt. Die langfristige Wirkung der Schwankungen liegt der kurzfristigen Marktfolge entgegen: Kurzfristige Kursrückgänge erhöhen die Renditen langfristiger Anleger.
+- Nahe Kursschwankungen zählen in drei Lagen: wer eilig verkaufen muss; Anleger in einem angeschlagenen Unternehmen, das kurzfristig Kapital aufnehmen muss; und die Opportunitätskosten, wenn man im Rückgang voll investiert ist und tiefer nicht nachkaufen kann.
 
 ## Funktionsweise
 
@@ -122,12 +132,20 @@ aktualisiert: 2026-11-29
 - Steigen Volatilität und Korrelation, stoßen Fonds an ihre Limits und müssen verkaufen. Der Verkauf treibt die Volatilität weiter, ein VaR-Teufelskreis.
 - Volatilität, die gemessen wird, während ein gemeinsamer Trade aufgebaut wird, ist fast sicher zu niedrig.
 - Ändert sich die Volatilität zugleich mit der Korrelation, was äußerst wahrscheinlich scheint, ist die aus den Korrelationen berechnete VaR-Unterschätzung nur der Anfang.
+- Ist die Marktvolatilität viel höher als erwartet, bricht die Theorie der Portfolio Insurance zusammen, weil sich Verluste von jeweils 3 Prozent wiederholen.
+- Vergangene Börsenschwankungen sind kein nützlicher Leitfaden für die künftige Performance. Ein Rückgang von 3 Prozent bedeutet nicht, dass ein weiterer Rückgang bevorsteht.
+- Der Markt bewegt sich nicht immer geordnet. Eröffnungskurse können mehrere Punkte über oder unter dem Vortagsschluss liegen, sodass sich die formula gesteuerten Futures-Geschäfte nicht ausführen lassen.
+- Der Indexierungsboom fiel in einen Bullenmarkt. Von 1980 bis 1990 stieg das indexierte Vermögen von 10 Milliarden auf etwa 170 Milliarden Dollar. Dreht der Trend, wird das bloße Nachbilden des Marktes nicht mehr attraktiv erscheinen.
 
 ## Beispiele
 
 - Am 19. Oktober 1987 fiel der S&P 500 um 22 Prozent an dem Tag und um über ein Drittel in anderthalb Tagen; der Brady Report schrieb ein Drittel der Verkäufe der Portfolio Insurance zu, die den Verkaufsdruck verstärkte.
 - 1970 gab es fast keinen Handel in Finanzderivaten, 2004 betrugen ausstehende Kontrakte 273 Billionen Dollar; Derivate trugen zu LTCM, Orange County, Barings und der Krise 2007 bis 2008 bei.
 - Praktiker ersetzten Black-Scholes längst durch ein realistischeres Binomialmodell; Akademiker zählen es weiter zu den großen Entdeckungen der modernen Finanztheorie.
+- Eine fünfjährige Anleihe mit 10 Prozent Kupon, halbjährlicher Zinszahlung und Kauf zu pari 100 Dollar bringt 10 Prozent im Jahr, wenn die Zinsen unverändert bleiben und die Kupons zu 10 Prozent angelegt werden.
+- Fallen die Zinsen sofort nach dem Kauf auf 5 Prozent, steigt diese Anleihe zunächst auf 121,88 Dollar, den Barwert der 10-Prozent-Kupons, diskontiert mit 5 Prozent über fünf Jahre. Der Verkauf brächte fast 22 Prozent Gewinn. Bis zur Fälligkeit gehalten liegt die annualisierte Rendite nur bei 9,10 Prozent, weil die Kupons zu 5 statt zu 10 Prozent wiederangelegt werden.
+- Steigen die Zinsen sofort auf 15 Prozent, fällt der Kurs von pari auf 82,84 Dollar, ein Verlust von 17 Prozent. Über fünf Jahre gehalten steigt die Gesamtrendite auf 10,99 Prozent, weil die Kupons zu 15 Prozent wiederangelegt werden.
+- In einem steigenden Markt fühlen sich viele wegen unrealisierter Kursgewinne reich. Langfristig sind sie voraussichtlich schlechter gestellt, als wenn die Kurse niedriger geblieben wären und die Renditen zusätzlicher Anlage höher.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Kapitalerhalt
@@ -69,6 +69,32 @@ aktualisiert: 2026-11-29
 - Die erste Regel des Investierens ist Kapitalerhalt, also Verluste zu begrenzen. Verlierer zu schneiden und Gewinner laufen zu lassen ist das Fundament dieser Regel.
 - Dieselbe Regel nennt der Text auch die zweite und die dritte Regel des Tradings: Kapital erhalten und Verlust vermeiden.
 - Die größten Trader nutzten verschiedene Strategien, gemeinsam hatten sie einen strengen Prozess und die Fähigkeit, Verluste zu nehmen und sich zu erholen.
+- Value-Investoren haben als vorrangiges Ziel den Erhalt ihres Kapitals.
+- Value-Investoren legen mit einer Sicherheitsmarge an, die sie in fallenden Märkten vor großen Verlusten schützt.
+- Value Investing hat eine lange Geschichte, ausgezeichnete Ergebnisse bei sehr begrenztem Abwärtsrisiko zu liefern.
+- Die günstigste Zeit, Value-Investor zu sein, ist ein fallender Markt. Dann zählt das Abwärtsrisiko, und wer nur darauf geachtet hat, was gut gehen könnte, trägt die Folgen übertriebenen Optimismus.
+- Klarman will einige Anleger dazu bringen, gefährliche Strategien zu meiden und solche zu übernehmen, die darauf angelegt sind, schwer verdientes Kapital zu bewahren und zu erhalten. Einen breiteren Einfluss auf das Anlegerverhalten würde er mit einer bescheidenen Schmälerung der eigenen Renditen bezahlen.
+- Das Buch ist ein Bauplan, der bei sorgfältiger Befolgung eine gute Möglichkeit von Anlageerfolg bei begrenztem Risiko bietet. Eine narrensichere Formel gibt es nicht.
+- Stehen schwer verdiente Ersparnisse und die künftige finanzielle Sicherheit auf dem Spiel, sind die Kosten, Investment und Spekulation nicht zu unterscheiden, unannehmbar hoch.
+- US-Staatsanleihen gelten hinsichtlich der Kreditqualität als risikofrei. Um laufende Cash-Renditen deutlich darüber zu erzielen, müssen Anleger entweder den Kapitalverlust riskieren oder seine sichere Aufzehrung hinnehmen.
+- Bei Ginnie Maes, Pools aus Hypotheken der Government National Mortgage Association, ist die wahre wirtschaftliche Rendite nur die erhaltenen Zinsen geteilt durch den ausstehenden Kapitalbetrag. Der Kapitalanteil der monatlichen Ausschüttung, vertragliche Zahlungen und freiwillige Tilgungen, ist Rückzahlung von Kapital und keine Rendite. Wer den gesamten Cashflow ausgibt, zehrt das Saatgut auf.
+- Options-Income-Fonds kaufen typischerweise US-Staatsanleihen und verkaufen Call-Optionen dagegen. Die Ausschüttung aus Zinsen und Optionsprämien wird als laufende Rendite angepriesen. Wird der Call ausgeübt, verzichtet der Schreiber auf die Wertsteigerung. Das Aufwärtspotenzial wird gekappt, das Abwärtsrisiko bleibt. Solange die Kurse auf und ab schwanken, entstehen im Zeitverlauf sicher Kapitalverluste ohne mögliche ausgleichende Kapitalgewinne. Diese Fonds zehren das Kapital auf und weisen die Erosion als Rendite aus.
+- Eine Call-Option ist das Recht, ein Papier zu einem festgelegten Preis während einer genannten Frist zu kaufen.
+- Renditejäger, die bei unannehmbar niedrigen Anleiherenditen in Aktien stürmen, kaufen zu den schlechtesten Zeiten. Anleiherenditen sind öffentliche Information und in den Aktienkursen enthalten. Bei niedrigen Anleiherenditen sind die Aktienkurse wahrscheinlich hoch. Es gibt kein kostenloses Mittagessen, und der Kauf liegt tendenziell an oder nahe einem Markthoch.
+- Es ist sehr schwer, sich von auch nur einem großen Verlust zu erholen. Er kann die Wirkungen vieler erfolgreicher Jahre auf einmal zerstören. 16 Prozent über ein Jahrzehnt schlagen 20 Prozent in neun Jahren und minus 15 Prozent im zehnten Jahr.
+- Den Verlust von 30 Prozent des Nettovermögens für einen gleich großen Gewinn zu riskieren würden nicht viele, weil der Verlust den Lebensstandard beeinträchtigen kann, ein vergleichbarer Gewinn ihn aber nicht im selben Maß hebt.
+- Verlustvermeidung zu wählen ist keine vollständige Anlagestrategie. Sie sagt nichts darüber, was zu kaufen und zu verkaufen ist und welche Risiken akzeptabel sind. Sie bedeutet nicht, alles oder die Hälfte in Schatzwechseln oder Gold zu halten.
+- Junk Bonds boten mehrere hundert Basispunkte jährlich über Staatsanleihen und das Risiko des möglichen Verlusts der gesamten Anlage. Zu vieles musste richtig laufen, die Fehlertoleranz war gering.
+- Beim Zusammenbruch 1990 wurden Junk Bonds zu Kakerlaken-Motels: hinein, aber nicht heraus. Die Kurse stürzten. Selbst wer selbst keine neu emittierten Junk Bonds gekauft hatte, entkam ihrem Einfluss auf andere Marktsegmente nur schwer.
+- Das vorrangige Ziel von Value-Investoren ist, kein Geld zu verlieren.
+- Drei Elemente machen die Verlustvermeidung erreichbar: die Bottom-up-Suche nach Schnäppchen mit niedrigem Risiko, einzeln und über Fundamentalanalyse; eine absolute Performance-Orientierung, während eine relative mit der Verlustvermeidung nicht vereinbar ist; und die sorgfältige Beachtung des Risikos, also der Wahrscheinlichkeit und des Ausmaßes des Verlusts aus dauerhaften Wertbeeinträchtigungen.
+- Solange der Zufluss von Portfolio-Cash mit akzeptablen Renditen vereinbar ist, lassen sich die Opportunitätskosten aus zwischenzeitlichen Kursrückgängen senken und zugleich die langfristigen Anlageziele erreichen.
+- Zwischenzeitliche Kursschwankungen sind nicht in derselben Weise ein Risiko wie dauerhafte Wertbeeinträchtigungen, und auch dann nur für bestimmte Anleger in bestimmten Lagen.
+- Wer eilig verkaufen muss, ist den Marktpreisen ausgeliefert. Erfolgreiche Anleger verkaufen, wenn sie wollen, und nicht, wenn sie müssen. Wer verkaufen müssen könnte, sollte außer US-Treasury-Bills keine marktfähigen Papiere halten.
+- Der Prudent-Man-Standard ist die Pflicht nach ERISA, die Anlagen auf solche zu beschränken, die eine vorsichtige, konservative Person tätigen würde.
+- Value Investing ist ein risikoaverser Anlageansatz, der Wertpapiere mit Abschlag vom zugrunde liegenden Wert kauft.
+- Risiko ist der Betrag und die Wahrscheinlichkeit eines möglichen Verlusts.
+- Treasury Bills sind unverzinsliche Verbindlichkeiten der US-Regierung, begeben mit Abschlag und mit Ursprungslaufzeiten von drei Monaten bis zu einem Jahr; der Zins ist die Differenz zwischen Kaufpreis und Nennwert.
 
 ## Funktionsweise
 
@@ -98,6 +124,17 @@ aktualisiert: 2026-11-29
 - Peter Lynch sagt, wer die Hälfte der Zeit richtig liegt, habe eine hervorragende Quote. Einen Verlierer schnell zu schneiden ist wertvoller und realistischer, als nur Gewinner zu machen.
 - Inkrementelles Risiko frisst Gewinne und nicht das Ausgangskapital und hält damit die Regel des Kapitalerhalts. Man spielt mit dem Geld des Hauses.
 - Zu jedem neuen Jahr startet das Portfolio wieder bei 0 Prozent Rendite, auch nach einem sehr starken Vorjahr, damit die Renditen stetig bleiben, das Kapital erhalten wird, die Positionen kleiner bleiben und Blow-up-Risiko vermieden wird.
+- Buffett: Die erste Regel des Investierens ist, kein Geld zu verlieren, die zweite, die erste nie zu vergessen. Klarman hält das Vermeiden von Verlusten für das primäre Ziel jedes Anlegers.
+- Das heißt nicht, niemals irgendein Verlustrisiko einzugehen. Kein Geld verlieren heißt, dass ein Portfolio über mehrere Jahre keinem spürbaren Verlust des Kapitals ausgesetzt sein soll.
+- Das Vermeiden von Verlusten ist der sicherste Weg zu einem profitablen Ergebnis und die wichtigste Voraussetzung für Anlageerfolg.
+- Statt eine gewünschte Rendite anzuvisieren, selbst eine durchaus vernünftige, sollten Anleger das Risiko anvisieren.
+- Anleger, die Verlust vermeiden wollen, müssen sich so aufstellen, dass sie unter beliebigen Umständen überleben und sogar gedeihen. Pech kann einen treffen, Fehler passieren. Sie müssen bereit sein, wenn nötig auf kurzfristige Rendite zu verzichten, als Versicherungsprämie gegen unerwartete Widrigkeit.
+- Weil jede Projektion fehleranfällig ist, stellen optimistische Prognosen den Anleger auf einen unsicheren Ast: Nahezu alles muss gut gehen, sonst können Verluste entstehen. Investiert wird nur nach konservativen Projektionen und nur mit erheblichem Abschlag zu den daraus abgeleiteten Bewertungen.
+- Wer unter dem Net-Net-Working-Capital kauft, ist durch den ungefähren Liquidationswert des Umlaufvermögens allein geschützt, solange das Working Capital nicht überzeichnet ist und der Betrieb nicht schnell Kasse verbraucht. Die Firma könnte die Assets liquidieren, alle Verbindlichkeiten tilgen und den Anlegern immer noch mehr als den Marktpreis auskehren.
+- Laufende Verluste können das Net-Net-Working-Capital schnell aufzehren. Vor dem Kauf ist deshalb stets der Zustand des laufenden Geschäfts zu prüfen.
+- Konservative Bewertungen können dazu führen, Anlagen auszulassen, die im Rückblick erfolgreich gewesen wären. Sie verhindern aber erhebliche Verluste, die aus weniger konservativen Unternehmensbewertungen folgen würden.
+- Ein Schnäppchen ist zu prüfen und erneut zu prüfen. Allein irrationaler oder gleichgültiger Verkauf kann es billig gemacht haben, es können aber auch Eventualverbindlichkeiten, anhängige Prozesse oder ein überlegenes Produkt eines Wettbewerbers dahinterstehen.
+- Wer sich auf das beschränkt, was er bewerten kann, und nicht auf jeden Wurf schlägt, verbessert seine Ergebnisse. Für jedes nicht bewertbare Geschäft gibt es viele bewertbare.
 
 ## Risiken und Grenzen
 
@@ -113,9 +150,22 @@ aktualisiert: 2026-11-29
 - Der Trader soll die möglichen Ausgänge eines Trades so gut wie möglich kennen. Kein Prozess ist vollkommen.
 - Bescheiden zu bleiben und die menschliche Neigung zum Irrtum zu kennen kann viel Geld sparen.
 - Der alte Satz über Piloten lautet, es gebe alte und kühne Kampfpiloten, aber selten beides.
+- Viele Ansätze bieten wenig oder keine echte Aussicht auf langfristigen Erfolg und eine beträchtliche Chance auf erheblichen wirtschaftlichen Verlust. Viele sind keine kohärenten Anlageprogramme, sondern ähneln Spekulation oder bloßem Glücksspiel.
+- Wer die Marktrichtung vorhersehen könnte, würde mit geliehenem Geld voll teilnehmen, wenn der Markt steigen soll, und vor dem Rückgang aussteigen. Wer weiß, dass er Kurse nicht genau vorhersagen kann, ist gut beraten, Value Investing als in allen Umfeldern sichere und erfolgreiche Strategie zu erwägen.
+- Entgegen den Versprechen der Underwriter waren Junk Bonds eine schlechte Anlage. Sie boten zu wenig Rendite für ihr erhebliches Risiko. Damit Zins und Tilgung vertraglich bedient werden konnten, musste vieles richtig laufen, und die Fehlertoleranz war gering.
+- Viele Käufer von Zero-Coupon- oder PIK-Junk-Bonds, die glaubten, eine attraktive Rendite bis zur Fälligkeit festzuschreiben, hatten gespielt und verloren. Die meisten dieser Papiere ähnelten eher Optionen auf eine künftige Verbesserung der Geschäftsergebnisse als festen, sicheren Ansprüchen gegen den aktuellen Wert der Firma.
+- Das Zins-Reset gibt den Anschein einer sinnvollen Zusicherung des Kapitalerhalts und ist praktisch wertlos. Es gibt keinen Zinssatz, der die Anleihen eines schwer notleidenden Emittenten zum Nennwert handeln lässt.
+- Eine Emission 16-prozentiger Anleihen der Western Union Corporation wurde auf einen Kupon von 19,25 Prozent zurückgesetzt, als Western Union schon mit einem Fuß im Grab stand. Die Kurse reagierten nicht und fielen schnell aus den 80ern in die 40er und dann noch tiefer.
+- Die Anleihen von Maxxam, Inc. waren ein Beinahe-Erfolg: auf Handel zum Nennwert zurückgesetzt, verkauften sie sich trotz damals starker Geschäftsergebnisse nicht über 95. Drexel konnte 1989 die Anleihen der Jim Walter Corporation nicht zurücksetzen, und die Firma musste Insolvenz anmelden.
 
 ## Beispiele
 
+- Selbst nach einer letzten Zufuhr von 1,5 Milliarden Dollar neuem Eigenkapital in RJR Nabisco handelten die Anleihen am Reset-Termin nicht über 93 Prozent des Nennwerts. Erst später, nach einem deutlicheren Schuldenabbau, erreichte der Marktpreis den Nennwert.
+- Die größten Thrift-Halter von Junk Bonds, Columbia Savings and Loan Association, CenTrust Savings and Loan Association, Imperial Savings and Loan Association, Lincoln Savings and Loan Association und Far West Financial Corporation, waren Ende 1990 entweder insolvent oder am Rand der Insolvenz.
+- Bis 1990 mussten mehrere führende Versicherer Abschreibungen von vielen Millionen Dollar auf ihre Junk-Bond-Anlagen vornehmen. First Executive Corporation und First Capital Holdings Corporation schwankten am Rand der Insolvenz. Im April 1991 übernahmen staatliche Aufseher die insolventen kalifornischen und New Yorker Versicherungstöchter von First Executive sowie die kalifornischen Geschäfte von First Capital.
+- Selbst die Senior-Tranche eines CBO könnte bei einer Rezession oder Kreditklemme erhebliche Kapitalverluste erleiden.
+- Wer 1990 in den Vororten von Boston ein gewöhnliches Kolonialhaus mit vier Schlafzimmern auf einem Viertel Morgen suchte, musste mit mindestens 300.000 Dollar rechnen. Ein Angebot zu 150.000 Dollar wirft zuerst die Frage auf, was daran falsch ist, und nicht den Ruf, welch großartiges Schnäppchen.
+- Die hohe Dividende strauchelnder Firmen, von Money-Center-Banken durch die meisten 1980er genutzt, ist oft eine Rückzahlung von Kapital. Die Leitung hält die Ausschüttung aus Angst vor weiterem Kursverfall und schwächt die Firma weiter.
 
 ## Unterschiedliche Quellenpositionen
 

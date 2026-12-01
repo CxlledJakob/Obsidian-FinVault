@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Zinsdeckungsgrad
@@ -21,6 +21,7 @@ aktualisiert: 2026-11-29
 - Die Zinsdeckung, Times Interest Earned, ist das operative Ergebnis geteilt durch den Nettozinsaufwand. Auf Cash-Basis ist sie der ungehebelte operative Cashflow geteilt durch den Netto-Cashzins.
 - Der Zinsdeckungsgrad times interest earned ist operativer Gewinn / Nettozinsaufwand, mit Verweis auf Seite 686.
 - Die Zinsdeckung ist der Gewinn vor Zinsen und Steuern geteilt durch den Zinsaufwand.
+- Die Zinsdeckung ist das Verhältnis des Vorsteuergewinns zum Zinsaufwand.
 
 ## Kernaussagen
 
@@ -63,6 +64,9 @@ aktualisiert: 2026-11-29
 - Der Ansatz kann die Fremdkapitalkosten unterschätzen, wenn Banken Privatfirmen höhere Zinsen berechnen als sonst ähnlichen börsennotierten Firmen. Ein zusätzlicher Spread wird nur angesetzt, wenn die Firma in einer Privattransaktion verkauft wird, nicht beim Verkauf an eine börsennotierte Firma und nicht beim Börsengang.
 - Die Fähigkeit einer Immobilieninvestition, die Bankraten zu decken, ist das Gegenstück einer Zinsdeckung und dient dazu, ein synthetisches Rating und daraus einen Vorsteuer-Fremdkapitalkostensatz zu schätzen.
 - Bei einer Immobilie mit endlicher Lebensdauer, die keine erhebliche Reinvestition verlangen sollte, kann der Zähler dieser Deckung um die Abschreibung erweitert werden.
+- Verbraucht der Zinsaufwand das gesamte EBIT, sind keine Ertragsteuern geschuldet. Ist der Zinsaufwand niedrig, verbrauchen Steuern einen spürbaren Teil des EBIT.
+- Auf dem Höhepunkt des Junk-Bond-Booms war häufig das gesamte EBIT oder mehr als das gesamte EBIT nötig, um Zinsen zu zahlen.
+- Je höher der Kupon bei einem Reset gesetzt wird, desto schlechter steht der Emittent, weil der höhere Schuldendienst die finanzielle Not verschärft. Western Union wurde von 16 Prozent auf 19,25 Prozent zurückgesetzt und die Kurse fielen trotzdem.
 
 ## Voraussetzungen
 
@@ -100,6 +104,8 @@ aktualisiert: 2026-11-29
 - Tesla berichtete operative Verluste, der Zinsdeckungsgrad war negativ, und es gab 2011 kein Rating von S&P oder Moody’s. Auch der durchschnittliche operative Gewinn der nächsten fünf Jahre bleibt negativ, weil so lange Verluste erwartet werden. Gewählt wird deshalb ein CCC-Rating, gestützt darauf, dass die Firma als Fortführung ihre Kasse bei Bedarf zur Bedienung der Schulden nutzen kann. Die Vorsteuer-Fremdkapitalkosten betragen 8 Prozent.
 - Chez Pierre hat 400.000 Dollar operativen Gewinn und 120.000 Dollar jährliche Leasingaufwendungen. Die Zinsdeckung ist 400.000 geteilt durch 120.000 gleich 3,33 und ergibt nach Tabelle 24.1 das synthetische Rating BB.
 - Der Text nennt für eine BB-Anleihe einen Default Spread von 4 Prozent und setzt im folgenden Satz den Vorsteuer-Fremdkapitalkostensatz mit 3,5 Prozent plus 5 Prozent gleich 7,5 Prozent an. Nach Steuer sind es 7,5 Prozent mal (1 minus 0,40) gleich 4,5 Prozent. Die anschließende Kapitalkostenrechnung verwendet 4,5 Prozent.
+- Viele Junk-Bond-Emittenten hatten eine hauchdünne oder nicht vorhandene Zinsdeckung und nicht genug Cashflow für die kommenden Tilgungen.
+- Nach der Studie von Barrie Wigmore sank die typische Zinsdeckung neu emittierter Junk Bonds von 1980 bis 1988 drastisch, bis sie unter 1,0 fiel. Der Vorsteuergewinn lag damit unter dem Zinsaufwand der durchschnittlichen neuen Junk-Emission.
 
 ## Unterschiedliche Quellenpositionen
 

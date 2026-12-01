@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Framing-Effekt
@@ -49,6 +49,10 @@ aktualisiert: 2026-11-29
 - Sunstein (2004), gestützt auf Stasson et al. (1988) und Sniezek und Henry (1989): Gruppen zeigen noch größere Framing-Effekte als Einzelpersonen, statt Framing abzuschwächen.
 - Dieselbe Befundlage: Gruppen verstärken die Abhängigkeit von der Repräsentativitätsheuristik und verlassen sich im Wesentlichen gleich stark auf die Verfügbarkeitsheuristik wie Einzelpersonen.
 - Wie ein Problem dargestellt wird, kann die Entscheidung verändern; selbst dasselbe Problem, in verschiedenen und objektiv gleichwertigen Rahmen präsentiert, führt zu unterschiedlichen Wahlentscheidungen. Als Beispiel nennt das Kapitel Thalers Mental Accounting.
+- Ein Interest-Rate-Reset ist das Versprechen des Emittenten, den Kupon zu einem festgelegten künftigen Termin so anzupassen, dass die Anleihe zu einem vorher bestimmten Preis handelt, gewöhnlich zum Nennwert. Als eine Art finanzieller Garantie getarnt, ist das Reset ein finanzielles Placebo: Es scheint Kapitalschutz zuzusichern und ist praktisch wertlos.
+- Junk-Zero-Coupon- und PIK-Papiere Anleihen zu nennen gab ihnen nicht die Risiko- und Renditemerkmale anderer Anleihen, machte sie aber leichter an Anleger verkäuflich.
+- Anleger in Anleihen genossen historisch eine Vermutung von Solvenz, Sicherheit und sogar Vorrang. Ein synthetischer Zero-Coupon auf US-Staatsanleihen kann darauf vertrauen, dass Ertrag und Kapital bei Fälligkeit gezahlt werden. Ein Junk-Zero ist ein Glücksspiel: Bis zur Fälligkeit fließt kein Cash, und dann zahlt er oder fällt aus.
+- Die meistzitierte Rendite der Anleihen und Vorzüge von RJR Nabisco war nicht die laufende Rendite oder die Rendite bis zur Fälligkeit, sondern die neu geprägte Yield to Reset. Erhebliche Summen wurden auf dieses unerprobte Konzept investiert, das nur funktionieren würde, wenn RJR finanziell gesund und der Junk-Bond-Markt nicht in Unordnung wäre.
 
 ## Funktionsweise
 
@@ -68,6 +72,12 @@ aktualisiert: 2026-11-29
 ## Beispiele
 
 - Bei der Wahl zwischen Aktien und Anleihen legen Anleger mehr Vermögen in Aktien, wenn sie eine eindrucksvolle Historie langfristiger Aktienrenditen gegenüber Anleihen sehen, als wenn sie nur die volatilen kurzfristigen Aktienrenditen sehen (Benartzi und Thaler 1995).
+- Die Predigt wechselte von der niedrigen historischen Ausfallquote zu einem neuen Thema: Junk Bonds als die ökonomische Rettung Amerikas. Langsames Wachstum, sinkende Produktivität und nachlassende internationale Wettbewerbsfähigkeit würden durch mehr Junk-Bond-Emissionen schnell gelöst.
+- Das Argument lautete, Junk Bonds könnten kleine, unbekannte Firmen finanzieren, die sonst kein Kapital anziehen könnten und die dann innovieren, wachsen, Jobs schaffen und investieren würden. Nur ein kleiner Teil aller Emittenten passte tatsächlich auf diese Beschreibung, und solche Firmen hätten offenkundig Mühe, große High-Yield-Schulden zu bedienen.
+- Gleichzeitig gewannen Junk Bonds Ansehen als Feind der großen, etablierten Kapitalgesellschaft. Große Firmen wurden als ineffizient, bürokratisch aufgebläht oder sogar korrupt dargestellt und als dringend auf neues Management angewiesen. Es wurde kaum geprüft, ob eine erdrückende Schuldenlast das richtige Mittel gegen dieses Leiden war.
+- Praktisch niemand bemerkte oder kümmerte sich darum, dass Junk Bonds ihre früher stark publizierte Rolle, kleine Firmen zu finanzieren, nicht mehr erfüllten. Es scheint unglaublich, dass die Darstellung als eine Art finanzielles Aspirin gegen alles, was einem fehlt, durchging.
+- Das Reset-Merkmal, von den Käufern als fast eiserne Garantie akzeptiert, erzeugte enorme Begeisterung für das Cram-down-Papier von RJR. Ein Teil der Nachfrage kam von Anlegern, die gewöhnlich keine Junk Bonds kauften, aber vom scheinbaren Versprechen eines zugesicherten Nennwerts angezogen wurden.
+- Neue Kniffe wie Non-Cash-Pay-Anleihen und Zins-Reset-Klauseln tarnen die Lockerung der Standards. Die Ersetzung der Cashflow-Analyse für andere Maßstäbe der Geschäftsleistung trug dazu bei. Der Vorgang war so subtil, dass viele Käufer ihn wahrscheinlich nicht einmal bemerkten.
 
 ## Unterschiedliche Quellenpositionen
 

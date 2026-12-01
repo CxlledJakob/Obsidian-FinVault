@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Modellrisiko
@@ -144,9 +144,25 @@ aktualisiert: 2026-11-29
 - Simulationen ergeben keine besseren Erwartungswerte als das konventionelle Modell, das jeden Input mit seinem Erwartungswert einsetzt. Der simulative Erwartungswert liegt nahe an diesem Wert.
 - Ein vollständigeres Bild der Unsicherheit führt nicht von selbst zu besseren Entscheidungen. Der Nutzen kann durch Missbrauch des Risikomaßes mehr als aufgezehrt werden. Häufig wird Risiko doppelt gezählt oder die falsche Art von Risiko verwendet.
 - Es gibt kein bestes Bewertungsmodell. Ein Asset in ein vorgegebenes Modell zu zwängen, verschwendet Zeit und Ressourcen.
+- Die Eleganz der Effizienzmarkttheorie steht im Widerspruch dazu, wie die Finanzmärkte tatsächlich arbeiten.
+- Buffetts Aufsatz The Superinvestors of Graham-and-Doddsville, Hermes, Herbst 1984, S. 4–15, zeigt neun Value-Schüler Benjamin Grahams, die mit unterschiedlichen und unabhängigen Portfolios über lange Zeiträume außergewöhnliche Erfolge erzielten.
+- Buffett prüft, ob diese Performance ein Zufall wie eine Folge richtig geratener Münzwürfe sein könnte oder eine verzerrte Stichprobe, die Graham nachahmt statt seinen Ansatz selbst anzuwenden. Seine Sicht: Das Gemeinsame dieser Anleger ist allein die Philosophie, Papiere mit Abschlag zum inneren Wert zu kaufen. So viele unabhängige Erfolge bei geringem Überlapp der Portfolios widersprechen der Effizienzmarkttheorie.
+- Die Effizienzmarkttheoretiker haben dieses Argument nach Klarman Wissen nie aufgegriffen und ziehen es vor, in der Theorie zu beweisen, was die Wirklichkeit widerlegt.
+- Die positive Korrelation von Risiko und Rendite, ein Grundsatz des Capital-Asset-Pricing-Modells, gälte durchgängig nur in einem effizienten Markt und trifft nicht immer zu.
+- Die scheinbare Präzision von NPV und IRR erzeugt ein falsches Gefühl von Sicherheit, denn beide sind nur so genau wie die Cashflow-Annahmen. Die Tabelle verstärkt die Illusion gründlicher Analyse, während der Output schwer und die Annahmen leicht gewichtet werden.
+- Für die Barwertanalyse muss die Zukunft prognostiziert werden, doch die Zukunft ist nicht zuverlässig prognostizierbar. Das ist ein unauflösbarer Widerspruch.
+- Es gibt keinen einzelnen richtigen Diskontsatz. Viele Anleger nutzen dennoch routinemäßig 10 Prozent, unabhängig von der Anlage.
+- Es gibt nach Klarman kein richtiges Zinsniveau. Er nimmt die aktuellen risikofreien Zinsen als gegeben und rechnet nicht mit einer Prognose ihrer Richtung.
+- Private-Market-Value kann lange von der Ökonomie der Unternehmen abweichen. In der zweiten Hälfte der 1980er waren die herangezogenen Werte die Preise junkbondfinanzierter Käufer, die wegen überhöhter Preise in die Insolvenz liefen.
+- Wertpapiere nach Übernahmepreisen zu bewerten, bei denen Wertpapiere die Währung sind, ist zirkulär. Ebenso zirkulär ist es, aus dem Börsenmultiple einer Branche, etwa dem Achtfachen des Vorsteuer-Cashflows bei Zeitungen, den Wert jedes Unternehmens dieser Branche abzuleiten.
 
 ## Funktionsweise
 
+- Es gab keine vernünftige Grundlage für Milkens Behauptung, die Ausfallquote der Ende der 1980er emittierten Junk Bonds werde der Ausfallquote einer kleinen Zahl von Fallen Angels gleichen, die mindestens ein Jahrzehnt früher begeben worden waren.
+- Die legitime Gelegenheit in einer Handvoll übersehener notleidender Papiere wurde zum Exzess, als Milken eine historische Beziehung auf eine völlig neue Art von Wertpapier übertrug.
+- Während der meisten 1980er Jahre hinkte der Zähler der Ausfallquote, das Volumen der Junk-Bond-Ausfälle eines Jahres, dem schnell wachsenden Nenner hinterher, der ausstehenden Summe. Erst als die Emission 1990 praktisch aufhörte, zeigte sich die verschlechterte Bonität in der Ausfallstatistik.
+- Die Ausfallquote, von Underwritern angeboten, von Akademikern gebilligt und von Anlegern akzeptiert, war ein Stellvertreter für Anlegerverluste und zugleich Science-Fiction. Sie ignorierte, dass Ausfälle und Verluste nicht dasselbe sind, und erfasste freiwillige Umtauschangebote und Restrukturierungen nicht, bei denen die Gläubiger eine Beeinträchtigung ihrer Ansprüche ohne förmlichen Ausfall hinnahmen.
+- Mitte der 1980er kamen akademische Studien zu dem Schluss, Junk Bonds seien attraktive Anlagen. Anfang 1990, während der Markt zusammenbrach, gab Ed Altman The High Yield Debt Market heraus, eine Anthologie von mehr als einem Dutzend überwiegend lobender Beiträge. Solche optimistischen Analysen, manchmal von den führenden High-Yield-Underwritern finanziert, berücksichtigten die schweren Fehler der Ausfallquotenrechnung nicht.
 
 ## Voraussetzungen
 
@@ -240,6 +256,16 @@ aktualisiert: 2026-11-29
 - Verteilungen sind nicht stationär. Verschiebungen der Marktstruktur ändern die Form oder die Parameter. Mittelwert und Varianz aus der Historie einer normalverteilten Größe müssen für die nächste Periode nicht gelten. Gebraucht würden vorausschauende Verteilungen, die sich selten bestimmen lassen.
 - Wer bei Firmen mit langfristigen operativen, strategischen oder finanziellen Problemen den laufenden Gewinn durch einen normalisierten Gewinn ersetzt, überbewertet sie.
 - Eine Anlage mit risikoadjustiertem Diskontsatz zu bewerten und sie danach abzulehnen, weil die Standardabweichung der simulierten Werte höher ist, bestraft das Risiko zweimal. Im Beispiel haben Asset A und Asset B denselben Erwartungswert von 100. A wird mit 12 Prozent abgezinst bei 15 Prozent Standardabweichung, B mit 15 Prozent bei 21 Prozent Standardabweichung.
+- Portfolio Insurance war eine simple Idee im Gewand mathematischer und computergestützter Sprache. Der offenkundige Fehler ist, dass vergangene Börsenschwankungen kein nützlicher Leitfaden für die künftige Performance sind.
+- Nur weil der Markt 3 Prozent fällt, steht nicht bevor, dass er weiter fällt. Ist die Volatilität viel höher als erwartet, bricht die Theorie zusammen. Bei Gap-Eröffnungen lässt sich die Formel möglicherweise gar nicht ausführen.
+- Die passende Beziehung zwischen Anleiherenditen und Aktienkursen lässt sich nicht in ein Computerprogramm fassen. Es gibt zu viele Variablen, als dass sich heute eine Beziehung bestimmen ließe, die in jedem künftigen Szenario gilt.
+- Es ist unwahrscheinlich, dass sich ein Computer jemals darauf programmieren lässt, eine Entscheidung zu treffen, die eindeutig ein Urteil ist. Taktische Asset Allocation wäre als Spinnerei gegolten, wäre sie von einem Privatanleger übernommen worden.
+- Akademische Vorstellungen wie die Effizienzmarkthypothese und das Capital Asset Pricing Model stützen Strategien, die die Fundamentaldaten wissentlich ignorieren. Drei ihrer lautstärksten Vertreter erhielten 1990 den Wirtschaftsnobelpreis. Indexierung, taktische Asset Allocation, Portfolio Insurance und Program Trading teilen diese Missachtung der Analyse Firma für Firma.
+- Die Ausfallquote war nicht nur in der Rechnung Science-Fiction. Sie ignorierte, dass Ausfälle und Anlegerverluste nicht dasselbe sind, und erfasste freiwillige Umtausche und Restrukturierungen nicht, bei denen die Gläubiger eine Beeinträchtigung ohne förmlichen Ausfall hinnahmen. Ein ausgefallener Fallen Angel hat weniger weit zu fallen als ein Junk Bond am Nennwert.
+- Optimistische Analysen, manchmal von den führenden High-Yield-Underwritern finanziert, berücksichtigten diese schweren Fehler nicht. Altman gab Anfang 1990, während der Markt zusammenbrach, eine überwiegend lobende Anthologie heraus.
+- EBITDA als Hauptdeterminante, manchmal als einzige Determinante, des Werts war analytisch fehlerhaft und führte zur chronischen Überbewertung. EBIT misst den Cashflow aus dem laufenden Ertragsstrom nicht genau, und das Addieren von 100 Prozent der Abschreibungen macht das Maß noch bedeutungsloser.
+- EBITDA könnte benutzt worden sein, weil keine andere Bewertungsmethode die hohen Übernahmepreise hätte rechtfertigen können. Das ist zirkuläres Denken.
+- Ein Zins-Reset funktioniert nur, wenn der Emittent kreditwürdig ist. Paradoxerweise ist das Reset dann unnötig, außer um beträchtliche Zinsbewegungen der Wirtschaft oder kleine Schwankungen der Bonität auszugleichen. Kein Zinssatz bringt die Anleihen eines schwer notleidenden Emittenten auf den Nennwert. Je höher der zurückgesetzte Kupon, desto schlechter steht der Emittent da.
 
 ## Beispiele
 
@@ -247,10 +273,16 @@ aktualisiert: 2026-11-29
 - Für die negativen täglichen IBM-Logrenditen steigt das 1-Prozent-VaR bei n gleich 63 und θ-Dach gleich 0,823 auf 3,2714, gegenüber 3,0497 in Beispiel 7.6 ohne Extremalindex.
 - Ein früher derivativer Hedgefonds des Autors scheiterte aus denselben Gründen wie später LTCM, Überhebelung gekoppelt mit höchst ungewöhnlichen Ereignissen, ohne die Limits of Arbitrage zu erreichen oder einen Eingriff der Federal Reserve zu brauchen.
 - Ein Portfolio aus 1.000 Assets würde unter MVO 550.000 Kovarianzen verlangen.
+- Ein Trick der Underwriter war, 25 bis 50 Prozent mehr Cash aufzunehmen, als die Emittenten sofort brauchten, um kommende Cashflow-Lücken zu finanzieren. Das stützte marginale Kredite und hielt die gemeldete Ausfallquote niedrig, so wie Banken es bei ihren LDC-Schuldnern getan hatten.
+- Non-Cash-Pay-Papiere, Zero-Coupon oder Pay-in-Kind, senkten die gemeldete Ausfallquote vorübergehend, weil sie vor Fälligkeit seltener ausfallen als Cash-Pay-Anleihen. Sie senken den Ausfall nicht dauerhaft und können letztlich eher ausfallen, weil eine wachsende Schuldenlast aufläuft, die aus den laufenden Cashflows nicht bedient wird und oft nicht bedienbar ist.
+- Das Ausbleiben eines Ausfalls in einer Zeit, in der er nur aufgeschoben wird, ist kaum ein Zeichen finanzieller Gesundheit. Ein Emittent von Non-Cash-Pay-Junk-Bonds kann lange vor dem eigentlichen Ausfall in Schwierigkeiten sein.
+- Der Computer von Renaissance hatte am 24. Oktober 1989 das Timing entschieden, war aber nicht darauf programmiert, gut zu handeln. Die fehlerhafte Orderausführung trieb die Kurse.
 
 ## Unterschiedliche Quellenpositionen
 
 - Robert Haugen schrieb 2010, man könne mit radikal neuen Theorien vorankommen für das, was die Daten zeigen, oder die Daten so lange biegen, bis sie den Vorurteilen entsprechen.
+- Die Studien der Ratingagenturen sollten zeigen, dass das Investment-Grade-Rating der CBO-Senior-Tranche gerechtfertigt war. Vorhersehbar nutzten sie eine historische Ausfallanalyse und vernachlässigten Rezession und Kreditklemme.
+- Die Vorstellung, nachrangige Schulden und nachrangiges Eigenkapital schützten die eigene Anlage, behandelt den Wert, als liege er auf der Passivseite. Beim RJR-Beispiel von 109 gegen 129 Dollar je Aktie entstünden keine zusätzlichen materiellen Assets, nur Goodwill per Buchung.
 
 ## Eigene Erkenntnisse
 

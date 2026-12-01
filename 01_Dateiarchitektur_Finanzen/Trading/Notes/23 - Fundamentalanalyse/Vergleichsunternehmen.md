@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Vergleichsunternehmen
@@ -20,6 +20,9 @@ aktualisiert: 2026-11-29
 
 - Die Methode der Vergleichsunternehmen bewertet Aktien anhand von Preismultiples, Kurs geteilt durch Gewinn, Buchwert, Umsatz oder andere Abschlusszahlen, die bei ähnlichen Firmen beobachtet werden.
 - Eine Vergleichsfirma hat Cashflows, Wachstumspotenzial und Risiko, die der zu bewertenden Firma ähnlich sind. Die Branche kommt in dieser Definition nicht vor. Eine Telekommunikationsfirma kann mit einer Softwarefirma verglichen werden, wenn beide in diesen drei Größen übereinstimmen.
+- Der Private-Market-Value ist der Preis, den ein sachkundiger Geschäftsmann für ein Geschäft wahrscheinlich zahlt, gestützt auf die Bewertungsmultiples vergleichbarer Transaktionen.
+- Das Takeover-Multiple ist das Vielfache von Gewinn, Cashflow oder Umsatz, das für den Erwerb einer Firma gezahlt wird.
+- Der Stock-Market-Proxy schätzt den Preis, zu dem eine Firma oder ihre getrennt betrachteten Tochtergesellschaften am Aktienmarkt notieren würden.
 
 ## Kernaussagen
 
@@ -148,6 +151,14 @@ aktualisiert: 2026-11-29
 - Für wirklich einzigartige Geschäfte liefert der Discounted Cashflow deutlich bessere Wertschätzungen.
 - Liquidationswert und Wiederbeschaffungskosten gelingen am leichtesten, wenn die Assets trennbar und marktfähig sind. Die Immobilien einer Immobiliengesellschaft lassen sich einzeln verkaufen, und jede lässt sich leicht bewerten. Dasselbe gilt für einen geschlossenen Fonds.
 - Bei einer Markenfirma wie Procter & Gamble sind die Assets immateriell und schwer zu trennen. Das Rasierergeschäft lässt sich nicht leicht vom Rasiercreme-Geschäft lösen, und der Markenwert steckt in beiden. Wachstumswerte lassen sich, anders als vorhandene Assets, nicht leicht identifizieren oder verkaufen. Liquidationswert oder Wiederbeschaffungskosten eines Wachstumsgeschäfts können dem wahren Wert kaum ähneln.
+- Private-Market-Value nutzt die Multiples, zu denen vergleichbare Geschäfte als Ganzes gekauft und verkauft wurden. Die Methode unterscheidet nicht zwischen den Firmen desselben Geschäfts, die Multiples ändern sich über die Zeit, und die Käufer zahlen nicht notwendig vernünftige Preise.
+- Der Börsenwert vergleichbarer Geschäfte liefert eine ungefähre nahe Taxierung, ist auf lange Sicht aber nicht notwendig zutreffend. Ihn auf jedes Unternehmen einer Branche anzuwenden ist zirkulär.
+- Dass Zeitungsunternehmen etwa mit dem Achtfachen des Vorsteuer-Cashflows handeln, begründet nicht ihren Wert. Die Einschätzung hilft, den nahen Kurs einer Zeitungstochter zu schätzen, die an die Aktionäre eines Medienkonzerns abgespalten wird.
+- Der Börsenwert ist ein Maßstab dafür, wo ein dem Markt neuer Spin-off vernünftigerweise handeln könnte. Er bestimmt nicht Über- oder Unterbewertung, sondern nur die relative Bewertung gegenüber anderen Firmen derselben Branche.
+- Die Private-Market-Methode war bei Esco nicht anwendbar, weil es wenige jüngere Transaktionen großer Rüstungsfirmen gab. Die anhängigen Vertragsstreitigkeiten hätten jeden Kauf von ganz Esco außer zu einem extremen Schnäppchenpreis gedämpft.
+- Für ein Konsumgütergeschäft mit stabilen Cashflows und für einen regulierten Versorger passt die NPV. Für ein unprofitables Geschäft deutlich unter Buchwert passt die Liquidation. Für einen Closed-End-Fonds passt nur der Börsenwert. Bei einem Konglomerat können verschiedene Teile verschiedene Methoden verlangen.
+- Aktien aus neuen Thrift-Conversions wurden häufig mit einem spürbaren Abschlag auf die Bewertungsmultiples anderer börsennotierter Thrifts ausgegeben, damit Anleger sie überhaupt bemerkten und kauften.
+- Die Sell-Side beschäftigte historisch wenige Thrift-Analysten, die Buy-Side noch weniger; die wenigen verfolgten typischerweise nur die zehn oder zwanzig größten öffentlichen Thrifts, vor allem in Kalifornien und New York, und kein großes Haus erfasste alle vielen Hundert umgewandelten Institute.
 
 ## Funktionsweise
 
@@ -225,6 +236,7 @@ aktualisiert: 2026-11-29
 - Die Rendite auf die gesamten Aktiva soll im Vergleich nicht verwendet werden, weil sie weder zu den Eigenkapitalkosten noch zu den Kapitalkosten passt.
 - In Übergangssektoren wie den Internet-Händlern im Juli 2000 erklären die Fundamentaldaten die Multiples kaum. Die Prognosen sind zu verrauscht, um sie stark zu gewichten.
 - Cott ist viel kleiner als Coca-Cola, mit schwächerer Marge, niedrigerer Kapitalrendite und höheren Kapitalkosten. Der Größenunterschied macht den direkten Vergleich schwierig, die Zahlen werden trotzdem für den Markenwert genutzt.
+- Ein Branchenanalyst ist schlecht aufgestellt, die von ihm verfolgten Aktien im Kontext konkurrierender Anlagen zu bewerten.
 
 ## Beispiele
 
@@ -284,6 +296,17 @@ aktualisiert: 2026-11-29
 - Acht Vergleichsverkäufe in Manhattan liefern die Regression des Quadratfußpreises auf die Auslastung, aus der 711 Third Avenue bei 95 Prozent Auslastung auf 179,46 Dollar je Quadratfuß und 94,820 Millionen Dollar kommt.
 - Amazon war im März 2000 gegenüber anderen Dotcom-Firmen unterbewertet, während ein Discounted Cashflow von 30 Dollar je Aktie gegen einen Kurs von 70 Dollar Überbewertung zeigte.
 - Im März 2001, nach einem Kurs von 15 Dollar und einem Rückgang der Internetaktien um fast 90 Prozent, war Amazon gegenüber der Branche überbewertet, im Discounted Cashflow aber unterbewertet.
+- 1989 reichte bei Bloomingdale’s, Sea World und Hilton die Spanne der Wall-Street-Schätzungen bis zum Doppelten vom höchsten zum niedrigsten Wert.
+- Fernsehsender, viele Jahre bei etwa dem Zehnfachen des Vorsteuer-Cashflows, kamen auf das Dreizehn- bis Fünfzehnfache, bevor die Multiples 1989 und 1990 auf historische Normen oder darunter zurückfielen.
+- Esco schien zu handeln, als läge das Geschäft auf einem anderen Planeten. Bei 3 Dollar waren es 12 Prozent des materiellen Buchwerts, während die meisten vergleichbaren Firmen bei 60 bis 100 Prozent des Buchwerts und beim Vier- bis Sechsfachen des Gewinns handelten. Alliant Techsystems handelte beim Zweifachen der geschätzten Gewinne.
+- Esco war weniger profitabel als die meisten anderen Rüstungsfirmen und notierte trotzdem nur beim Dreifachen des Gewinns, wenn Goodwill-Abschreibung und die Sonderbelastung von 7,4 Millionen Dollar ignoriert werden.
+- Emerson hatte Esco vor dem Spin-off zum Verkauf gestellt, und es fanden sich keine Käufer zu akzeptablen Preisen. Vier Jahre zuvor hatte Emerson für Hazeltine 190 Millionen Dollar gezahlt, über 15 Dollar je Esco-Aktie, und Hazeltine war nur ein Bruchteil von Esco. Ein Übernahme-Multiple in der Nähe dieser Transaktion hätte ganz Esco ein Vielfaches des Börsenkurses wert gemacht.
+- 1983 handelte Nabisco mit Abschlag zu anderen Lebensmittelkonzernen, weil Anleger die Aktie ignorierten oder verrissen.
+- Die fünfzehnjährigen Schuldverschreibungen in der Becor-Gegenleistung erschienen nach dem Marktpreis vergleichbarer Papiere bei mindestens 50 Prozent des Nennwerts und vielleicht deutlich höher.
+- 25 Prozent des Liquidationsvorzugs der Becor-Vorzugsaktie wirkten konservativ im Vergleich zu anderen Vorzugsaktien.
+- Die Contingent-Value Rights auf Marion waren wegen ihrer ungewöhnlichen Ausgestaltung gegenüber anderen öffentlich gehandelten Optionen zeitweise unterbewertet.
+- Das abgetrennte Bahngeschäft von Burlington Northern zu etwa 19 Dollar je Aktie, bei erwarteten 3,50 Dollar Gewinn und 1,20 Dollar Dividende, erschien attraktiv sowohl gegen absolute Wertmaßstäbe als auch gegen die Kurse vergleichbarer Gesellschaften.
+- Der Buchwert eines Thrifts liegt gewöhnlich unter dem Private-Market-Wert, und die meisten Übernahmen erfolgen mit einem Aufschlag auf den Buchwert.
 
 ## Unterschiedliche Quellenpositionen
 

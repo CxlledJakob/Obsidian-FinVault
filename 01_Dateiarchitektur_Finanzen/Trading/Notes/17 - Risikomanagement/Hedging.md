@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Hedging
@@ -18,6 +18,9 @@ aktualisiert: 2026-11-29
 
 ## Kurzdefinition
 
+- Arbitrage ist ein risikoloses Geschäft, das Gewinne aus vorübergehenden Preisunterschieden zwischen Märkten zieht; Risk Arbitrage investiert dagegen in keineswegs risikolose Übernahmetransaktionen.
+- Spin-offs, Liquidationen und Unternehmensrestrukturierungen, manchmal als langfristige Arbitrage bezeichnet, fallen ebenfalls unter Risk Arbitrage.
+- Ein Hedge ist eine Anlage, die sich gegenläufig zu einer anderen aufwertet oder abwertet und dadurch deren Kursänderungen abfedert.
 
 ## Kernaussagen
 
@@ -135,6 +138,22 @@ aktualisiert: 2026-11-29
 - Die auseinanderlaufende Inflationsreaktion von Immobilien und Finanzaktiva bedeutet, dass das Risiko von Immobilien in einem Portfolio mit Finanzaktiva anders ist als bei isolierter Betrachtung.
 - Firmen können Derivate und Swaps einsetzen, um Mismatches zwischen den Cashflows der Schuld und den Cashflows der Assets zu verringern, und dadurch den Firmenwert erhöhen. Alternativ ersetzen sie bestehende Schuld durch besser passende oder nutzen Papiere, die das Zahlungsprofil der Investitionen nachbilden.
 - Die Mismatches, die so verringert werden, sind kurzfristige Schuld für langfristige Assets, Schuld in einer Währung gegen Cashflows in einer anderen und variabel verzinsliche Schuld gegen Assets, deren Cashflows unter höherer Inflation leiden. Catastrophe Bonds von Versicherern und Commodity Bonds von Rohstofffirmen sind Beispiele für solche Papiere.
+- Ein Hedge ist eine Anlage, die sich voraussichtlich gegenläufig zu einem anderen Bestand bewegt, um einen Kursrückgang abzufedern.
+- Wird der Hedge wertvoll, kann er verkauft werden und Mittel liefern, um neu entstandene Gelegenheiten zu nutzen. So lassen sich Opportunitätskosten begrenzen.
+- Neben ausreichender Diversifikation und einer Sicherheitsmarge gehört Hedging, wo es angemessen ist, zu dem Wenigen, das Anleger gegen Risiko tun können.
+- Zum Portfoliomanagement gehören neben dem Handel die regelmäßige Prüfung der Bestände, eine angemessene Diversifikation, Hedging-Entscheidungen und die Steuerung von Portfolio-Cashflow und Liquidität.
+- Marktrisiko lässt sich nicht durch Diversifikation senken, aber durch Hedging begrenzen; die Wahl unter vielen Hedge-Strategien hängt von der Art der Bestände ab.
+- Ein diversifiziertes Portfolio großer Aktien lässt sich durch den Verkauf einer passenden Menge S&P-500-Index-Futures effektiv hedgen; Gewinne und Verluste aus breiten Marktschwankungen entfallen, und der Erfolg hängt danach von der Performance gegenüber dem Markt ab.
+- Ein Portfolio zinsempfindlicher Aktien lässt sich durch den Verkauf von Zins-Futures oder durch Kauf oder Verkauf passender Zinsoptionen hedgen, ein Goldminenportfolio durch den Verkauf von Gold-Futures, ein Portfolio import- oder exportempfindlicher Aktien teilweise über passende Devisengeschäfte.
+- Es ist nicht immer klug zu hedgen: Ist die verfügbare Rendite ausreichend, sollten Anleger das Risiko tragen und ungesichert bleiben.
+- Hedges können teuer im Kauf und zeitaufwendig in der Pflege sein, und für einen Hedge zu viel zu zahlen ist ebenso schlecht wie für eine Anlage zu viel zu zahlen.
+- Ist der Preis vernünftig, kann ein Hedge eine Gelegenheit nutzbar machen, die sonst übermäßig riskant wäre; im besten Fall ist eine Anlage mit wertvollen Hedge-Eigenschaften zugleich aus eigenen Meriten attraktiv.
+- Umsichtiges Hedging ist neben soliden Kauf- und Verkaufsstrategien und angemessener Diversifikation für alle Anleger wichtig.
+- Das Portfoliorisiko lässt sich durch Diversifikation, durch Hedging oder durch Anlage in vorrangige Wertpapiere senken.
+- Dynamic Hedging wirkt sehr ähnlich wie Portfolio Insurance und verlangt den Verkauf steigender Mengen an Futures-Kontrakten, wenn die Marktpreise fallen.
+- Die Wall Street trat zeitweise als Prinzipal beim Verkauf von Puts auf den japanischen Aktienmarkt auf, setzte für die geschriebenen Puts Optionspreismodelle an und schützte sich mit Dynamic-Hedging-Strategien vor Verlust.
+- Portfolio Insurance ist der periodische Verkauf von Aktienindex-Futures, angelegt, das Abwärtsrisiko eines Portfolios zu geringen Vorabkosten zu beseitigen.
+- Covered-Call-Writing ist der Kauf von Stammaktien und der Verkauf von Call-Optionen dagegen.
 
 ## Funktionsweise
 
@@ -172,6 +191,10 @@ aktualisiert: 2026-11-29
 - Scholes nennt die Substitutionshypothese: Haben Aktien nahe Substitute, sind Anleger indifferent, welche Aktie mit gegebenen Risikomerkmalen sie halten, und der Verkauf großer Blöcke, besonders durch uninformierte Verkäufer, sollte den Kurs kaum bewegen, weil der Preis relativ zu den Substituten und nicht durch das Angebot bestimmt wird.
 - Bei einem Blockverkauf erhöhen andere Investoren ihre Bestände gegen ein allenfalls triviales Preiszugeständnis und reduzieren vielleicht die Substitute, um das Portfoliorisiko konstant zu halten; der Wettbewerb der potenziellen Käufer hält das Zugeständnis klein.
 - Scholes (1972) findet relativ kleine Kursreaktionen auf Blockverkäufe und schreibt sie der möglichen, aber kleinen nachteiligen Nachricht zu, die der Verkaufsentschluss großer Blockhalter offenbart; das ist mit der Substitutionshypothese vereinbar.
+- Eine herkömmliche hypothekenbesicherte Anleihe schwankt aus zwei Gründen gegenläufig zu den Zinsen. Erstens ist sie bei höherem Zins weniger wert, weil die Cashflows mit dem neuen Satz abgezinst werden. Zweitens verlängert sich die erwartete Laufzeit, weil freiwillige Tilgungen nachlassen und die dann unattraktiven Zinszahlungen länger laufen.
+- IOs, die aus einem Hypothekenpool herausgelösten Zinszahlungen, schwanken bei einer Zinsänderung entgegengesetzt zu gewöhnlichen Hypotheken. Steigen die Zinsen, laufen die Zahlungen länger. Der Barwert der größeren Zahl von Zahlungen übersteigt nach der Erfahrung den Barwert der kleineren Zahl, selbst bei etwas höherem Diskontsatz. Sparinstitute und Versicherer ziehen IOs deshalb als möglichen Hedge gegen Zinsänderungen an.
+- POs, die herausgelösten Tilgungen, bewegen sich bei Zinsänderungen in dieselbe Richtung wie herkömmliche Hypotheken, aber mit größerer Volatilität, und eignen sich damit zur Zinsspekulation.
+- Die Wall Street verdiente an der Erzeugung dieser Hybridpapiere erhebliche Gebühren und Handelsgewinne. Ob Käufer nach Provisionen, Gebühren und Händleraufschlägen bessergestellt waren, bleibt die Frage. Sie wetteten darauf, ein neues Papier besser zu verstehen als andere Marktteilnehmer und mindestens so gut wie die Wall Street.
 
 ## Voraussetzungen
 
@@ -194,6 +217,11 @@ aktualisiert: 2026-11-29
 - Das lineare Long-Short-Modell ist nahezu perfekt dollarneutral und setzt jeden Tag dasselbe Bruttokapital von 1 Dollar ein.
 - Liegt der Wert in manchen Szenarien deutlich niedriger als in anderen, können Anleger nach Absicherungen gegen genau diese Szenarien suchen.
 - Ein Entscheidungsbaum zeigt, welche Risiken sich zu sichern lohnen. Entfaltet sich der schlechteste Fall bei einem schwachen Dollar gegenüber dem Euro, werden die Kosten der Absicherung mit dem Cashflow-Verlust dieses Falls verglichen.
+- Anleger im City Investing Liquidating Trust konnten das Risiko weiter senken, indem sie öffentlich gehandelte General-Development-Corporation-Aktien in derselben Stückzahl leerverkauften, die ihrem GDV-Anteil im Trust entsprach, und so den Wert der GDV-Bestände festschrieben.
+- Ende 1988 gliederte Burlington Northern die Beteiligung an Burlington Resources aus, die etwa zwei Drittel des Dollarwerts der kombinierten Gesellschaft ausmachte.
+- Viele Anleger hielten Burlington Northern vor allem wegen Burlington Resources, verkauften die Mutter vor Abschluss des Spin-offs und kauften die neue Gesellschaft, sodass die Mutter relativ zur Tochter im Kurs fiel.
+- Andere konnten die Mutter vor dem Spin-off kaufen und Burlington Resources leerverkaufen und so Kosten von etwa 19 Dollar je Aktie für das abgetrennte Bahngeschäft festschreiben.
+- Analysten erwarteten für die Bahn 3,50 Dollar Gewinn je Aktie und 1,20 Dollar Jahresdividende; ein Einstieg zu 19 Dollar erschien attraktiv gegen absolute Wertmaßstäbe und gegen die Kurse vergleichbarer Gesellschaften, und bis 1990 hatten sich die Aktien gegenüber 1988 etwa verdoppelt.
 
 ## Regeln und Kriterien
 
@@ -228,6 +256,7 @@ aktualisiert: 2026-11-29
 - Eigenvektoren mit zugleich langen und kurzen Aktien verhindern ein nur longes Aktienportfolio, das mit kurzem SPY gehedgt ist: kurze Aktien und kurzes SPY wären bei einzelnen Titeln doppelt short und erhöhen das spezifische Risiko.
 - Wer eine in den Index aufgenommene Aktie leerverkauft und ein Ersatzportfolio kauft, ist nicht risikolos abgesichert: Indexer können die Aktie weiter relativ kaufen, und das Ersatzportfolio kann sich aus fundamentalen Gründen verschlechtern.
 - Die Furcht vor Short Squeezes hindert in vielen Emerging Markets die Arbitrage und kann indirekt auch den Kauf unterbewerteter Papiere begrenzen, soweit der Arbitrageur fundamentales Risiko über einen Leerverkauf abgeben will.
+- Leerverkäufe sind kein wirksames Mittel, eine Überbewertung zu korrigieren. Viele Institute, darunter alle Publikumsfonds, dürfen nicht leerverkaufen. Börsennotierte Aktien müssen physisch geliehen und auf einem Uptick verkauft werden. Überbewertung ist schwerer zu beheben als Unterbewertung, bei der ein Value-Investor Anteile kaufen kann, bis er die Kontrolle oder die ganze Firma zu einem Schnäppchenpreis hat.
 
 ## Beispiele
 
@@ -242,6 +271,12 @@ aktualisiert: 2026-11-29
 - Viele Hedgefonds hatten den Ausfall der Inlandsschuld erwartet und sich abgesichert, indem sie Russlands Fremdwährungsschuld leerverkauften, in der Annahme, ein Inlandsmoratorium ohne Ausfall der Auslandsschuld sei unwahrscheinlich, und indem sie Rubel per Termin an russische Banken verkauften, um von einer Abwertung zu profitieren.
 - Zusätzlich verhängte Russland ein Moratorium, das die Konten westlicher Anleger mit diesen rubeldenominierten Anleihen einfror und russische Banken daran hinderte, ihre privaten Schulden an westliche Gläubiger zu bedienen; deshalb funktionierte keiner der beiden Hedges, und die meisten in Russland investierten Hedgefonds erlitten schwere Verluste.
 - Fama und Schwert berichten, dass ein Anstieg der Inflationsrate um 1 Prozent die Anleihekurse um 1,54 Prozent und die Aktienkurse um 4,23 Prozent fallen lässt.
+- Von Mitte 1988 bis Anfang 1990 stieg der japanische Aktienmarkt wiederholt auf Rekordhöhen; japanische Finanzinstitute, an große und wachsende jährliche Mittelzuflüsse gewöhnt, verkauften Puts auf den japanischen Markt zu sehr niedrigen Preisen, weil sie sofortigen Ertrag brachten und nach ihrer Sicht wertlos verfallen würden.
+- Wall-Street-Broker zeichneten diese Puts in Japan und verkauften sie in Privatgeschäften an US-Anleger; sie waren theoretisch ein attraktiver, ungenauer Hedge für jedes Aktienportfolio, viel billiger als Puts auf den US-Markt, mit deutlich mehr Potenzial, falls Japan auf historische Bewertungen fiel.
+- Bis Mitte 1990 fiel der japanische Markt um 40 Prozent, und die Halter verdienten je nach Kontrakt ein Vielfaches des Einsatzes; der Rückgang ging nicht mit einem wesentlichen Fall der US-Kurse einher, die Puts waren also kein nötiger Hedge, sondern eine gute Anlage, die unter anderen Umständen als Hedge hätte dienen können.
+- Bei der Bank of New England kauften Anleger Nachranganleihen zu 10 bis 13 und leerverkauften die Aktie zu etwa 3,50 Dollar in gleichem Dollarbetrag: 1 Million Dollar Nennwert zu 10 1/2 kostete 105.000 Dollar und entsprach dem Erlös aus 30.000 leerverkauften Aktien.
+- Wurde die Bank insolvent, wie Anfang 1991 geschehen, verloren die Anleihen im schlimmsten Fall den Einsatz und konnten etwas zurückerhalten, die Aktie wurde sicher wertlos, und der Leerverkauf glich den Verlust mindestens aus, dazu kamen Zinsen auf den Leerverkaufserlös und Kupons, tatsächlich zwei halbjährliche.
+- Überlebte die Bank und verdreifachte sich die Aktie auf 10,50 Dollar, schienen die Anleihen deutlich über das Break-even-Niveau von 30 bis 40 zu steigen; ein geprüfter, letztlich undurchführbarer Tausch in Aktien wäre für die Long-Anleihe und die Short-Aktie hoch günstig gewesen, weil die Anleihe eine Prämie brauchte und die Aktie unter Verwässerung und Verkaufsdruck gelitten hätte.
 
 ## Unterschiedliche Quellenpositionen
 

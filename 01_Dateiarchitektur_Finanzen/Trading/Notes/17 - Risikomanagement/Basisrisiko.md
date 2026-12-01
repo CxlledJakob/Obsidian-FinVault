@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Basisrisiko
@@ -61,6 +61,8 @@ aktualisiert: 2026-11-29
 - Der russische Inlandsschuldenausfall vom August 1998 hat gezeigt, dass solche selektiven Ausfälle möglich sind und dass die Währungshedges selbst dem Ausfall der Gegenpartei unterliegen.
 - Der Hedge aus Kauf eines unterbewerteten Closed-End-Fonds und Leerverkauf seines Portfolios verliert, wenn sich der Abstand von Fondspreis und Nettoinventarwert nach Aufbau der Position weitet, auch wenn der Hedge machbar und kostenlos ist und der Horizont nur endlich ist.
 - Zur Unvollkommenheit dieses Hedges gehören die schwierige exakte Nachbildung des Fondsportfolios und die Zinsen auf geliehene Wertpapiere; Pontiff (1996) findet im Querschnitt, dass höhere derartige Kosten mit größerer Fehlbewertung des Fonds gegenüber seinem Portfolio einhergehen.
+- Die in Japan gezeichneten und in Privatgeschäften an US-Anleger verkauften Puts auf den japanischen Aktienmarkt waren theoretisch ein attraktiver, aber ungenauer Hedge für jedes Aktienportfolio.
+- Ein Hedge eines diversifizierten Portfolios großer Aktien durch den Verkauf einer passenden Menge S&P-500-Index-Futures beseitigt Gewinne und Verluste aus breiten Marktbewegungen; der Anlageerfolg hängt danach davon ab, wie die eigenen Bestände gegenüber dem Markt abschneiden.
 
 ## Funktionsweise
 
@@ -82,6 +84,8 @@ aktualisiert: 2026-11-29
 
 - Wer eine in den S&P 500 aufgenommene Aktie verkauft und ein Ersatzportfolio kauft, hat keinen risikolosen Trade: Indexer können die Aktie weiter relativ nach oben kaufen, und das Ersatzportfolio kann sich aus fundamentalen Gründen relativ verschlechtern.
 - Wurgler und Zhuravskaya (1999) messen die Substitute im Geist von Roll (1988) danach, wie viel der vergangenen Rendite sich nachbilden lässt, und finden, dass sich selbst historisch schwer Portfolios bauen lassen, die mehr als 25 Prozent der Varianz mit der aufgenommenen Aktie teilen.
+- Die japanischen Puts waren viel billiger als Puts auf den US-Markt und boten deutlich mehr Potenzial, falls Japan auf historische Bewertungsniveaus fiel, weil der Markt nach US-Kriterien erheblich überbewertet war.
+- Bis Mitte 1990 war der japanische Aktienmarkt um 40 Prozent gegenüber den Niveaus weniger Monate zuvor gefallen, und die Put-Halter verdienten je nach Kontraktbedingungen ein Vielfaches des Einsatzes; der Rückgang ging nicht mit einem wesentlichen Fall der US-Kurse einher, sodass die Puts kein nötiger Hedge der US-Bestände waren, sondern eine gute Anlage, die unter anderen Umständen als Hedge hätte dienen können.
 
 ## Unterschiedliche Quellenpositionen
 

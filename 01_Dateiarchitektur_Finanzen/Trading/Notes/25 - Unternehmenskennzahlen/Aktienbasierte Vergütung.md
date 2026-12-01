@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Aktienbasierte Vergütung
@@ -132,6 +132,11 @@ aktualisiert: 2026-11-29
 ## Funktionsweise
 
 - Sachgerechte Erfassung: den Optionswert am Zuteilungstag als Eventualverbindlichkeit und als abgegrenzten Vergütungsanspruch ansetzen, saldierbar; den Anspruch über die Dienstzeit abschreiben; die Verbindlichkeit marktbewerten, sobald die Optionen ins Geld laufen, und einen unrealisierten Verlust erfassen; bei Ausübung die Verbindlichkeit gegen die Ausgabe zum Marktpreis ausbuchen; bei Nichtausübung die Verbindlichkeit ausbuchen und einen Gewinn aus dem Verfall erfassen.
+- Aktienoptionspläne und verwandte Instrumente geben dem Management den konkreten Anreiz, den Aktienkurs der Firma zu steigern.
+- Das Management kontrolliert den Aktienkurs nicht, kann aber die Lücke zwischen Kurs und zugrunde liegendem Wert stark beeinflussen und den Wert selbst über die Zeit erheblich prägen.
+- Wird das Management nach Umsatz, Gesamtvermögen oder sogar Jahresüberschuss vergütet, kann es den Aktienkurs ignorieren und sich auf diese Kennzahlen der Leistung konzentrieren.
+- Manche Spin-off-Firmen werben nicht für die Attraktivität der eigenen Aktie, weil das Management oft Aktienoptionen auf Basis der anfänglichen Handelskurse erhält; bis diese Optionen tatsächlich gewährt sind, besteht ein Anreiz, den Kurs niedrig zu halten.
+- Deshalb bemühen sich etliche Spin-off-Firmen kaum oder gar nicht darum, den Kurs an den inneren Wert heranzuführen.
 
 ## Voraussetzungen
 
@@ -145,6 +150,7 @@ aktualisiert: 2026-11-29
 - Warrants zur Kapitalaufnahme und Wandlungsrechte in Wandelanleihen und Vorzugsaktien verwässern die Stammaktie ebenfalls, der Eigenkapitalwert ist auch um ihren Wert zu kürzen. Sie sind meist leichter zu bewerten als Managementoptionen, weil sie gehandelt werden und ihre Marktwerte als Schätzwerte dienen können.
 - Vor dem Kurs-Buchwert-Verhältnis ist der geschätzte Marktwert der Managementoptionen und der Wandlungsoptionen in Anleihen und Vorzugsaktien zum Marktwert des Eigenkapitals zu addieren.
 - Bei einer kleinen Vergleichsgruppe und einem großen, zwischen den Firmen stark schwankenden Optionsanteil am Eigenkapitalwert soll diese Anpassung erfolgen. Bei großen Stichproben und unbedeutenden Optionen bleibt der übliche Marktwert des Eigenkapitals.
+- Anleger müssen die Anreize des Managements der Firmen im Blick behalten, in die sie investieren.
 
 ## Risiken und Grenzen
 
@@ -152,6 +158,7 @@ aktualisiert: 2026-11-29
 - Werden zugeteilte Optionen nicht ausgeübt, überzeichnet GAAP den Lohnaufwand. Werden sie ausgeübt, unterzeichnet GAAP den Lohnaufwand typischerweise.
 - Ausstehende Pflichten, Aktien unter Marktpreis auszugeben, stehen nicht in der Bilanz. Dazu gehört der Option Overhang aus offenen Aktienoptionen.
 - Ohne diese Anpassung werden Firmen mit mehr ausstehenden Optionen beim Vergleich der Kurs-Buchwert-Verhältnisse leicht als unterbewertet eingeordnet, weil der Marktwert der gehandelten Stammaktien durch den Optionsüberhang niedriger ist.
+- Das Management gedrückter Aktien fürchtet gewöhnlich eine feindliche Übernahme zum niedrigen Preis; Shark-Repellent- und Anti-Takeover-Klauseln in der Satzung vieler Spin-offs schützen das Management vor Übernehmern.
 
 ## Beispiele
 
@@ -172,6 +179,10 @@ aktualisiert: 2026-11-29
 - Im Treasury-Stock-Ansatz wurden nur die 208 Millionen Optionen im Geld angesetzt, mit einem mittleren Ausübungspreis von 15,07 Dollar und Erlösen von 3.135 Millionen Dollar: (113.331 plus 3.135) geteilt durch (5.528 plus 208) gleich 20,30 Dollar je Aktie. Auch aus dem Geld liegende Optionen in diesen Ansatz zu nehmen, würde den Wert je Aktie weiter nach oben schieben.
 - Mit Black-Scholes, verwässerungsbereinigt, Kurs 16,26 Dollar, mittlerem Ausübungspreis 21,39 Dollar, Laufzeit 3,94 Jahre, Standardabweichung 40 Prozent und Dividendenrendite 1,48 Prozent, ergaben sich 2,96 Dollar je Option und 2.165 Millionen Dollar für alle 732 Millionen Optionen. Der Wert je Stammaktie war dann (113.331 minus 2.165) geteilt durch 5.528 gleich 20,10 Dollar, über dem voll verwässerten und unter dem Treasury-Stock-Wert, und deutlich über dem Marktpreis von 16,26 Dollar.
 - Wird statt des Marktpreises der geschätzte Wert je Aktie iteriert, steigt der Nachsteuerwert der Cisco-Optionen auf 2.637 Millionen Dollar und der Wert je Aktie sinkt auf 20,00 Dollar. In der Cisco-Bewertung blieben die aktuellen Margen unverändert und damit die Optionszuteilungen auf ihrem damaligen Anteil am Umsatz.
+- Steht die Aktie bei 25 Dollar und der innere Wert bei 50 Dollar, kann ein auf den Aktienkurs ausgerichtetes Management den Marktpreis fast sicher durch Ankündigung eines Spin-offs, einer Rekapitalisierung oder eines Asset-Verkaufs anheben und die Lücke verengen.
+- Der Rückkauf eigener Aktien am offenen Markt zu 25 Dollar hebt voraussichtlich den Kurs und lässt den inneren Wert der verbleibenden Aktien über 50 Dollar steigen.
+- Bei einer Thrift-Conversion kaufen Insider praktisch immer neben dem Publikum und zum selben Preis; es ist die einzige Anlage, bei der Volumen und Preis der Insiderkäufe vorab vollständig offengelegt sind und das Publikum zu gleichen Bedingungen mitgehen kann.
+- Das Management von Jamaica Savings Bank kaufte im Börsengang 1990 eine bedeutende Menge Aktien für sich selbst.
 
 ## Unterschiedliche Quellenpositionen
 

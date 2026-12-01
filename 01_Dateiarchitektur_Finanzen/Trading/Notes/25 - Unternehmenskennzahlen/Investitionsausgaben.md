@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Investitionsausgaben
@@ -247,6 +247,11 @@ aktualisiert: 2026-11-29
 - Bei Infrastrukturbetrieben sind die Investitionen im Verhältnis zur Abschreibung unverhältnismäßig groß. Deshalb sind die Cashflows an die Firma und an das Eigenkapital in der Aufbauphase oft negativ, auch wenn das Geschäft nicht krank ist.
 - Wert entsteht erst, wenn die Investitionen sinken, sobald die Infrastrukturinvestitionen getätigt sind, und wenn die operativen Margen steigen. Dann werden die Cashflows in späteren Jahren positiv, und die Firma hat heute einen Wert.
 - Das Dividendenmodell ist angezeigt, wenn sich die Reinvestitionen nicht zuverlässig schätzen lassen, weil die Information fehlt oder widersprüchlich ist.
+- Investitionsausgaben sind die direkte Gegenbuchung zu den Abschreibungen. Erstere sind ein ebenso sicherer Cash-Verbrauch, wie Letztere eine Quelle sind. Werden abgenutzte Anlagen nicht ersetzt, muss Cash verfügbar sein.
+- Viele Leveraged Takeovers der 1980er prognostizierten stetig steigende Cashflows zum Teil aus erwarteten scharfen Kürzungen der Investitionsausgaben. Ohne ausreichende Investitionsausgaben ist ein stetig steigender Cashflow extrem unwahrscheinlich, und die Ergebnisse sinken fast sicher.
+- Liegen die Investitionsausgaben über einen langen Zeitraum unter der Abschreibung, befindet sich die Firma in einer allmählichen Liquidation.
+- Die nötige Höhe ist nicht leicht zu bestimmen. Firmen investieren, um im Geschäft zu bleiben, zu konkurrieren, zu wachsen und zu diversifizieren. Die ersten beiden Zwecke sind unbedingt nötig, Wachstum ist wichtig, aber gewöhnlich nicht essenziell, Diversifikation ist oft gar nicht nötig.
+- Die notwendigen Ausgaben zu erkennen verlangt intime Kenntnis, die typischerweise nur Insidern vorliegt. Weil detaillierte Angaben nicht ohne Weiteres verfügbar waren, haben Anleger sie vielleicht einfach außer Acht gelassen.
 
 ## Funktionsweise
 
@@ -297,6 +302,9 @@ aktualisiert: 2026-11-29
 - Der Shareholder Value at Risk einer Barofferte ist die Prämie geteilt durch den Marktwert des Käufers vor der Ankündigung; ohne Synergien ist das ein direkter Vermögenstransfer, und können die Käufer mehr als die Prämie verlieren, unterschätzt die Kennzahl das Risiko.
 - Übernahmen sind schwer vorherzusagen, besonders wenn sie groß und selten sind. Werden ihre Kosten und ihr Nutzen ignoriert, werden Firmen unterbewertet, die durch gute Käufe Wert schaffen, und Firmen überbewertet, die durch Überzahlung Wert zerstören.
 - Nur die steuerlich abzugsfähige Abschreibung aus Übernahmen zählt. Ist die Abschreibung nicht abzugsfähig, wird der operative Gewinn vor dieser Abschreibung betrachtet, und sie geht nicht in die Nettoinvestitionen ein.
+- Die Ansicht, sämtliche Investitionsausgaben ließen sich extern finanzieren, ist fehlerhaft. Mietereinbauten und Maschinenteile sind typischerweise nicht finanzierbar. Firmen in Not haben nur begrenzten Zugang zu externer Finanzierung für jeden Zweck.
+- Eine übermäßig gehebelte Firma, die ihre Abschreibungsbeträge für den Schuldendienst ausgegeben hat, kann abgenutzte Anlagen vielleicht nicht ersetzen und wird schließlich in Konkurs oder Liquidation gezwungen.
+- Firma Y muss ihre Abschreibung von 20 Millionen Dollar, wegen Inflation möglicherweise mehr, reinvestieren, um abgenutzte Maschinen zu ersetzen. Wird ein Teil dieser EBITDA für Cash-Zinsen verwendet, fehlt später das Geld für den Ersatz, und die Firma geht schließlich bankrott.
 
 ## Beispiele
 

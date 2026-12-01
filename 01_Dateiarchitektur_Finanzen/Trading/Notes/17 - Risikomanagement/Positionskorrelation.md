@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Positionskorrelation
@@ -26,6 +26,10 @@ aktualisiert: 2026-11-05
 - Drei Korrelationen werden verwendet: die Stichprobenkorrelation 0,473, die gemeinsam geschätzte konstante Korrelation 0,475 und die prognostizierte zeitvariable Korrelation 0,345 am Ursprung t gleich 2275.
 - Die zugehörigen Gesamt-VaR betragen 57.117 Dollar, 58.180 Dollar und 57.648 Dollar. Die Spanne ist etwa 1.100 Dollar.
 - Die Einzel-VaR betragen univariat 27.360 Dollar für Cisco und 38.840 Dollar für Intel, bei konstanter Korrelation 30.432 und 37.195 Dollar, bei zeitvariabler Korrelation 30.504 und 39.512 Dollar.
+- Diversifikation bemisst sich nicht nach der Zahl der Positionen, sondern danach, wie verschieden die Risiken sind, die sie tragen; die Streuung von Junk Bonds über mehrere Branchen schützte nicht vor einem breiten Abschwung oder einer Kreditkontraktion.
+- Schon zehn bis fünfzehn verschiedene Positionen genügen gewöhnlich, um das Portfoliorisiko auf ein akzeptables Niveau zu senken.
+- Das gemeinsame Marktrisiko der Positionen lässt sich nicht wegdiversifizieren, aber durch den Verkauf von Index-Futures begrenzen; danach bleibt die relative Performance der eigenen Bestände gegenüber dem Markt.
+- Insolvente Schuldtitel schwanken eher mit dem Fortschritt der Reorganisation als mit dem Gesamtmarkt und damit eher miteinander entlang dieses Verfahrens als mit den Aktien- und Anleiheindizes.
 
 ## Funktionsweise
 
@@ -47,6 +51,7 @@ aktualisiert: 2026-11-05
 - Nach dem Einfaktor-Marktmodell bleiben zwischen den 13 Aktien große residuale Kreuzkorrelationen, darunter 0,45 zwischen Caterpillar und Alcoa und 0,48 zwischen General Motors und Ford.
 - Im BARRA-Modell mit drei Branchenfaktoren ist die modellierte Korrelation innerhalb der Branche höher als die Stichprobenkorrelation. Caterpillar und Procter & Gamble korrelieren in der Stichprobe mit 0,1 und im angepassten Modell mit 0,6.
 - Die zweite Hauptkomponente der fünf Monatsrenditen von IBM, Hewlett-Packard, Intel, J.P. Morgan Chase und Bank of America trennt die Technologiewerte von den Finanzwerten und wird als Branchenkomponente gelesen. Die erste ist eine ungefähr gleich gewichtete Marktkomponente.
+- Der Kauf der nachrangigen Anleihen der Bank of New England und der gleich große Leerverkauf der Aktie stellt die beiden Positionen gegeneinander: Bei Insolvenz wird die Aktie wertlos und gleicht den Anleiheverlust mindestens aus, bei einer überraschenden Erholung steigt die Anleihe prozentual voraussichtlich stärker, und bei einem Tausch in Aktien würde die Aktie durch die Verwässerung fallen, während die Anleihe von der Tauschprämie profitierte.
 
 ## Unterschiedliche Quellenpositionen
 

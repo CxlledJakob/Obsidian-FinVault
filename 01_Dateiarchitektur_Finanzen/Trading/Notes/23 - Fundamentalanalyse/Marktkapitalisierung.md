@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Marktkapitalisierung
@@ -85,6 +85,21 @@ aktualisiert: 2026-11-29
 - Bei einem Closed-End-Fonds bleibt die Zahl der Anteile fest und der Anteilpreis ändert sich. Der Marktwert der Fondsanteile kann über oder unter dem Marktwert der Wertpapiere liegen, die der Fonds hält.
 - Sind Beteiligungen börsennotiert, kann der Marktwert der Beteiligung den selbst geschätzten Wert ersetzen. Das übernimmt Bewertungsfehler des Markts, ist aber zeitsparender, sobald die Beteiligungen zahlreich werden.
 - Der Schritt vom Eigenkapitalwert zum Wert je Aktie ist die Division durch die ausstehenden Aktien und wird durch Optionen von Management und Mitarbeitern verkompliziert.
+- Das verwaltete Vermögen stieg von 107 Milliarden Dollar 1950 auf mehr als 500 Milliarden 1968, auf etwa 2 Billionen 1980 und auf 6 Billionen 1990. Über dieselben vierzig Jahre stieg der Anteil institutionellen Eigentums an allen börsennotierten US-Aktien von 8 auf 45 Prozent.
+- Institutionelle Anleger stellen heute grob drei Viertel des Börsenumsatzes. Ihr Gewicht trifft alle Anleger über die Kurse.
+- Ein Portfolio von 1 Milliarde Dollar, das 50 Millionen in jede von 20 Aktien legt und höchstens 5 Prozent der ausstehenden Aktien hält, braucht Firmen mit mindestens 1 Milliarde Dollar Marktkapitalisierung. Anfang 1991 gab es nur 559 solche Firmen. Tausende kleinere bleiben unabhängig vom Verdienst außen vor, weil die meisten großen Häuser nur Large Caps prüfen.
+- Home Shopping Network erreichte Anfang 1987 trotz großer operativer Verluste eine Börsenkapitalisierung von 4,2 Milliarden Dollar, über den meisten etablierten Kaufhausketten mit Hunderten Filialen. Ein Jahr später lag die Aktie mehr als 90 Prozent unter dem Allzeithoch.
+- Je mehr Vermögen ein Haus verwaltet, desto mehr verdient es, weil die Vergütung ein Prozentsatz des Vermögens ist und nicht an den Ergebnissen hängt. Die Rendite je Dollar sinkt zugleich, vor allem weil gute Ideen knapp sind.
+- Die meisten großen Vermögensverwalter prüfen nur Large Caps, weil sich in kleinen und mittleren Firmen nur bescheidene Beträge anlegen ließen. Tausende Firmen sind unabhängig vom einzelnen Wert ausgeschlossen.
+- Der Run der Institutionen ins Indexieren kann ein wesentlicher Faktor für die deutliche Divergenz zwischen Large Caps und Small Caps von 1983 bis 1990 gewesen sein.
+- Seit der zweiten Hälfte 1983 hat der S&P 500 den breiteren Wilshire 5000 in 23 von 29 Quartalen geschlagen. Die zusammengesetzte jährliche Gesamtrendite lag bei 12,7 Prozent für den S&P 500 und bei 10,7 Prozent für den Wilshire 5000.
+- Von 1980 bis 1990 stieg das indexierte Vermögen von 10 Milliarden auf etwa 170 Milliarden Dollar, davon 90 Prozent auf Standard-&-Poor's-Portfolios. Weitere 100 Milliarden Dollar oder mehr gelten als closet-indexed auf den S&P 500.
+- Selbst sehr große Kapitalisierungen haben zu einem gegebenen Zeitpunkt nur begrenzte Liquidität. Small-Cap-Aktien haben gewöhnlich nur begrenzte Liquidität, sodass schon geringe Umsätze den Preis stark bewegen.
+- Die Preisbildung großer Kapitalisierungen ist tendenziell effizienter als die kleiner Kapitalisierungen, notleidender Anleihen und anderer weniger beliebter Anlagen.
+- Hunderte Anlageanalysten folgen IBM, wenige oder keine decken Tausende Small-Cap-Aktien und obskure Junk Bonds ab.
+- Ineffizient bepreiste Papiere findet man deshalb eher außerhalb des Standard & Poor’s 100 als darin.
+- Selbst unter den höchstkapitalisierten Papieren erzeugt Groupthink häufig Preisineffizienzen.
+- Der institutionelle Verkauf eines niedrigpreisigen Small-Cap-Spin-offs kann ein vorübergehendes Ungleichgewicht von Angebot und Nachfrage erzeugen und das Papier unterbewerten.
 
 ## Funktionsweise
 
@@ -97,6 +112,9 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Die Kombination aus 50 Millionen Dollar je Position bei zwanzig Aktien und höchstens 5 Prozent der ausstehenden Aktien impliziert Firmen mit einer Marktkapitalisierung von mindestens 1 Milliarde Dollar. 5 Prozent von 1 Milliarde Dollar sind 50 Millionen Dollar.
+- Anfang 1991 gab es nur 559 Firmen mit einer so großen Marktkapitalisierung, ein ziemlich kleines Universum.
+- Die Größe des Portfolios erzwingt diese Beschränkung. Sie ist eine selbst auferlegte Grenze, aber keine völlig willkürliche Regel der Verwalter.
 
 ## Risiken und Grenzen
 
@@ -119,6 +137,15 @@ aktualisiert: 2026-11-29
 - Hyundai Heavy, Mai 2008, börsennotierte Beteiligungen über die Marktkapitalisierung: Hyundai Merchant Marine 17,60 Prozent von 4.806 Milliarden Won gleich 845,86; Hyundai Motors 3,46 Prozent von 17.540 gleich 606,88; Hyundai Elevator 2,16 Prozent von 688 gleich 14,86; Hyundai Corp 0,36 Prozent von 602 gleich 2,17. Alles in Milliarden Won.
 - Tata Motors: die börsennotierten Beteiligungen Tata Steel mit 13.527 Millionen Rupien und Tata Chemicals mit 24,3 Millionen Rupien werden vom Text mit einem Marktwert von zusammen 13.596 Millionen angesetzt und ersetzen einen Buchwert von 2.701 Millionen. Weitere Kreuzbeteiligungen bleiben zum Buchwert von 137.875 Millionen, zusammen 151.471 Millionen Rupien.
 - Microsoft hatte in den 1990ern mehr als 40 Milliarden Dollar Kasse angesammelt und hielt im Jahr 2000 noch 23,798 Milliarden Dollar kassennahe Anlagen sowie 17,726 Milliarden Dollar riskantere Wertpapiere.
+- Mitte 1983 wiesen die Kapitalmärkte zwölf börsennotierten, von Venture Capital finanzierten Herstellern von Winchester-Festplatten zusammen einen Marktwert von über 5 Milliarden Dollar zu.
+- Zwischen 1977 und 1984 erhielten 43 verschiedene Hersteller von Winchester-Laufwerken Venture-Capital-Finanzierung.
+- Die Harvard-Business-School-Studie Capital Market Myopia errechnete, dass die Branchengrundlagen Mitte 1983 weder damals noch in absehbarer Zukunft die gesamte Marktkapitalisierung dieser Firmen gerechtfertigt hätten. Wenige könnten die Branche beherrschen, viele würden kämpfen oder scheitern, und die hohen möglichen Renditen der Gewinner würden die Verluste der übrigen nicht ausgleichen.
+- Die gesamte Marktkapitalisierung dieser Festplattenfirmen fiel von 5,4 Milliarden Dollar Mitte 1983 auf 1,5 Milliarden Dollar zum Jahresende 1984.
+- Im September 1989 wurde der Spain Fund von ungefähr dem Nettoinventarwert auf mehr als das Doppelte geboten. Der Nettoinventarwert ist der zusammengefasste Marktwert der zugrunde liegenden Anlagen geteilt durch die Zahl der ausstehenden Anteile. Ein identisches Portfolio war am spanischen Markt zum halben Preis der Fondsanteile zu kaufen. Innerhalb von Monaten näherte sich der Kurs wieder dem NAV, der selbst nie deutlich geschwankt hatte.
+- Ruane und Cunniff: Der Wert der amerikanischen Industrie insgesamt war vom 1. Januar bis zum 25. August 1987 sicher nicht um 44 Prozent gestiegen, und es ist höchst unwahrscheinlich, dass er am 19. Oktober 1987 an einem Tag um 23 Prozent fiel.
+- Harcourt Brace Jovanovich hatte im August 1989 eine gesamte Marktkapitalisierung aus Schuld- und Eigenkapitalpapieren von 4,6 Milliarden Dollar, die Junk Bonds notierten über pari; nach dem Parkverkauf für 1,1 Milliarden Dollar, 1,0 Milliarden netto Steuern, hätte sie logisch 3,6 Milliarden betragen, am 31. Januar 1990 lag sie bei nur 1 Milliarde, ein Rückgang um mehr als zwei Drittel in vier Monaten.
+- Die Bank of New England hatte nach dem Sturz der Nachranganleihen auf 10 bis 13 etwa 700 Millionen Dollar Nennwert an vorrangiger und nachrangiger Holding-Schuld mit einem Marktwert von weniger als 100 Millionen Dollar, während die Stammaktie bei etwa 3,50 Dollar eine Marktkapitalisierung von etwa 250 Millionen Dollar hatte und den Holding-Anleihen nachrangig war.
+- Ein diversifiziertes Portfolio von Aktien mit großer Kapitalisierung lässt sich durch den Verkauf einer passenden Menge S&P-500-Index-Futures gegen das Marktrisiko hedgen.
 
 ## Unterschiedliche Quellenpositionen
 

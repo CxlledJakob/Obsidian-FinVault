@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Bid-Ask-Spread
@@ -19,6 +19,11 @@ aktualisiert: 2026-11-29
 ## Kurzdefinition
 
 - Der Bid-Ask-Spread ist die Spanne zwischen Offer und Bid; im Roll-Modell ist c die Hälfte dieser Spanne.
+- Ein illiquides Wertpapier wird selten gehandelt und hat gewöhnlich eine große Spanne zwischen Bid und Asked.
+- Ein liquides Wertpapier wird häufig und innerhalb einer engen Spanne zwischen Bid und Asked gehandelt.
+- Der Asked Price, auch Offer, ist der Preis, zu dem ein Wertpapier zum Verkauf angeboten wird.
+- Der Bid Price ist der Preis, den ein potenzieller Käufer für ein Wertpapier zu zahlen bereit ist.
+- Making a Market heißt, als Wertpapierhändler gleichzeitig für ein Papier zu bieten und es anzubieten.
 
 ## Kernaussagen
 

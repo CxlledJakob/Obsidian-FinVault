@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Gier
@@ -18,6 +18,7 @@ aktualisiert: 2026-11-05
 
 ## Kurzdefinition
 
+- Gier ist die Neigung, bei steigenden Kursen übermäßig enthusiastisch zu werden.
 
 ## Kernaussagen
 
@@ -75,6 +76,34 @@ aktualisiert: 2026-11-05
 - Bei sehr hohem Sentiment, Index über 0,9, beträgt die Überschussrendite der nächsten zwölf Monate gegenüber Cash nur 1,7 Prozent. Bei sehr niedrigem Sentiment, unter −2, rund 13 Prozent.
 - Templeton: Verkaufen, wenn andere gierig kaufen, zahlt die größte Belohnung und verlangt die größte Standhaftigkeit. Die Zeit maximalen Optimismus ist die beste Zeit zu verkaufen.
 - Die Faszination für Junk-Equity niedrigster Qualität und die Liebe zu riskanten Assets sind der sichtbare Ausdruck dieser Gier. Hohe Qualität ist darüber relativ billig geblieben.
+- Bei allgemein steigenden Preisen führt Gier Anleger dazu, zu spekulieren, große riskante Wetten auf optimistische Prognosen einzugehen und auf die Rendite zu schauen, während das Risiko ignoriert wird.
+- Die Verlockung des schnellen Geldes ist groß, und vielen Anlegern fällt es schwer, gegen die Menge zu handeln.
+- Spekulation bietet die Aussicht auf sofortige Befriedigung; die Frage lautet, warum langsam reich werden, wenn es schnell geht.
+- Der falsche Weg besteht darin, emotionalen Reaktionen nachzugeben, die von Gier und Angst diktiert werden, sowie einer kurzfristigen Orientierung aus dem Relative-Performance-Rennen.
+- Junk-Bond-Käufer nahmen gierig das Versprechen eines kostenlosen Mittagessens an und übernahmen bereitwillig neue, unerprobte Analysemethoden. Weder die Wall Street noch die institutionelle Anlagegemeinde widersprachen laut der massenhaften Verbreitung dieser fehlerhaften Papiere.
+- Das schnelle Wachstum des Marktes für neu ausgegebene Junk Bonds wurde nur möglich durch die Mittäterschaft von Anlegern, die den Unglauben aussetzten.
+- Die Junk-Bond-Manie war keine einmalige Jahrtausendverrücktheit, sondern Teil des historischen Pendelns der Anlegerstimmung zwischen Gier und Angst. Anleger müssen aus diesem vermeidbaren Debakel lernen, um der nächsten verlockenden Marktmode zu entgehen, die unweigerlich kommt.
+- Die gierige Neigung, alles besitzen zu wollen, was zuletzt gestiegen ist, lockt viele in Spekulationen.
+- Viele erfolglose Anleger sehen den Aktienmarkt als Weg, Geld ohne Arbeit zu verdienen, statt als Weg, Kapital für eine anständige Rendite anzulegen. Die Aussicht auf mühelosen Gewinn stachelt die Gier an.
+- Gier sucht Abkürzungen: heiße Tipps statt des Zinseszinses der Rendite über die Zeit. Nicht gefragt wird, wie der Tippgeber wertvolle Information besitzen könnte, die nicht illegal erlangt ist, und warum er sie weitergibt, wenn sie so wertvoll ist.
+- Gier zeigt sich als unangebrachter Optimismus oder als Selbstzufriedenheit bei schlechten Nachrichten und kann den Fokus von langfristigen Zielen auf kurzfristige Spekulation verschieben.
+- Hohe Gier erzeugt New-Era-Denken, dieses Mal sei anders. Die Wahrheit wird gedehnt, konservative Annahmen werden revidiert, um immer höhere Preise zu rechtfertigen. Widerstand gegen die Manie ist kurzfristig schwer, weil auf dem Papier viel verdient wird. Am Gipfel weicht die Gier der Angst, und die Verluste können enorm sein.
+- Viele suchen gierig eine erfolgreiche Anlageformel, den heiligen Gral der Anlagewelt, weil es in der menschlichen Natur liegt, einfache Lösungen für komplexe Probleme zu suchen.
+- Der Junk-Bond-Boom wäre ohne die begeisterte Aufnahme der Marktteilnehmer nicht entstanden. Gier und möglicherweise Unwissenheit der Privatanleger, die Kurzfristorientierung der Institutionen und die Neigung der Wall Street, den Eigennutz über alles zu stellen, ließen in den 1980er Jahren einen Markt von 200 Milliarden Dollar praktisch aus dem Nichts entstehen.
+- Das Eigeninteresse der Beteiligten an der Fortdauer war so groß, dass sie mit ihrem gemeinsamen Einfluss das wachsende Gewicht der Evidenz gegen Junk Bonds jahrelang abwehrten.
+- Viele institutionelle Anleger suchen dauernd nach einer magischen Formel. Eine erfolgreiche Formel würde das Investieren mühelos machen, das Marketing zum Kinderspiel und sie fast sofort extrem reich. Die Suche ist verfehlt und für die Kunden als Versuchskaninchen teuer.
+- Neu emittierte Junk Bonds wurden als sichere Anlage mit sehr attraktiver Rendite gepriesen, obwohl sie über einen vollständigen Konjunkturzyklus nicht erprobt waren. Bis 1990 waren sie als ernsthaft fehlerhaft entlarvt, die Ausfälle erreichten Rekordstände, und die Kurse vieler Emissionen stürzten.
+- Anleger wollten glauben, sie könnten viel höhere Renditen als je zuvor erzielen, bei nicht größerem und möglicherweise sogar geringerem Risiko. Alle, die von Junk Bonds profitieren würden, Privatanleger, Institutionen, Underwriter und Broker, bekamen Religion.
+- Was als Versuch begonnen hatte, Gebühren und Provisionen aus dem Anleiheverkauf zu ziehen, nahm Mitte der 1980er die Züge eines moralischen Kreuzzugs an.
+- Die größte Ironie der Junk-Bond-Geschichte mag sein, dass einer der größten Finanzschwindel aller Zeiten, neu emittierte Junk Bonds, bis Ende der 1980er jedes große Wall-Street-Haus neben Drexel Burnham Lambert verstrickt hatte. Lange nach dem Ende von Drexel leckte der Rest der Wall Street die von Junk Bonds geschlagenen Wunden.
+- Privatanleger in den 1980ern wollten die hohen Nominalrenditen bewahren, an die sie sich gerade gewöhnt hatten. Diese Yield Pigs waren anfällig für den Hype um den Junk-Bond-Markt, verschärft durch die wohlwollende Behandlung in den Medien.
+- Der spekulative Drang in den meisten von uns ist stark. Die Aussicht auf ein kostenloses Mittagessen kann zwingend sein, besonders wenn andere offenbar schon zugegriffen haben. Es kann schwer sein, sich auf mögliche Verluste zu konzentrieren, während andere gierig nach Gewinnen greifen und der Broker Aktien der jüngsten heißen Neuemission anbietet.
+- Von Eigennutz beziehungsweise Gier getrieben rationalisierten Underwriter und Käufer von Junk Bonds ihr Handeln. Sie akzeptierten die Behauptung einer niedrigen Ausfallquote und nutzten EBITDA als Hauptdeterminante des Werts.
+- Gierige Privatanleger, die Markttrends und Moden folgen, erreichen keine Sicherheitsmarge. Die einzige Marge, die Käufer von Wall-Street-Emissionen oder Finanzmarkt-Innovationen gewöhnlich erleben, ist eine Marge der Gefahr.
+- Die gierigen institutionellen Käufer der CBO-Senior-Tranche verdienten eine Handvoll Basispunkte über anderen Investment-Grade-Papieren und opferten die Bonität für zusätzliche laufende Rendite. Diese Yield Pigs handelten wie üblich.
+- Wenn der Gesamtmarkt stark ist, sind profitable Anlagen leicht zu finden, Fehler nicht teuer, und hohe Risiken scheinen sich auszuzahlen, sodass sie im Rückblick vernünftig wirken. Man erkennt nicht, wer nackt schwimmt, bevor die Ebbe kommt.
+- Anleger müssen lernen, dieser Gier zu widerstehen; die passende Reaktion auf Kursschwankungen ist der entscheidende Faktor im Handel.
+- Offene Fonds haben heißes Geld von Spekulanten angezogen und sogar ermutigt, die schnelle Gewinne suchen, ohne das Risiko oder die Mühe direkten Aktienbesitzes.
 
 ## Funktionsweise
 
@@ -98,6 +127,16 @@ aktualisiert: 2026-11-05
 
 ## Beispiele
 
+- Vor den 1980ern bestand der gesamte Junk-Bond-Markt nur aus wenigen Milliarden Dollar an Fallen Angels. Neu ausgegebene Junk Bonds waren eine Erfindung der 1980er, über einen vollen Konjunkturzyklus unerprobt, und wurden trotzdem als wichtige Finanzinnovation akzeptiert, bei einem Emissionsvolumen von über 200 Milliarden Dollar. Käufer wichen gierig von historischen Maßstäben der Bewertung und Kreditwürdigkeit ab. Nach dem Platzen der Blase klammerten sich viele Verfechter weiter an das Konzept.
+- Wenige Fälle von Gier waren so unerbittlich wie das jahrzehntelange Reach for Yield der 1980er. Zweistellige Zinsen auf US-Staatsanleihen früh im Jahrzehnt weckten den Appetit auf hohe Nominalrenditen. Als die Zinsen einstellig wurden, opferten viele, an der Wall Street Yield Pigs genannt, die Kreditqualität. Die Wall Street antwortete mit Instrumenten, die hohe laufende Renditen versprachen, weil Gebühren zu verdienen waren.
+- US-Staatsanleihen gelten hinsichtlich der Kreditqualität als risikofrei. Deutlich höhere laufende Cash-Renditen verlangen, entweder den Kapitalverlust zu riskieren oder seine sichere Aufzehrung hinzunehmen. Junk Bonds bieten höhere Renditen als Staatsanleihen, aber mit dem Risiko des Kapitalverlusts. Die Fonds lenkten den Blick auf die laufende Rendite und verbargen das Ausfallrisiko.
+- Bei Sammlerstücken kaufen Menschen, weil andere kürzlich gekauft haben. Das treibt die Preise, zieht Publizität an und erzeugt die Illusion attraktiver Renditen. Solche Logik kann jederzeit scheitern.
+- Der Wettbewerb der Publikumsfonds drehte sich um die Gesellschaft und die ausgewiesene laufende Rendite, weil die Mittel dem Fonds mit der höchsten Rendite zuflossen. Auf relative Performance orientierte Manager hatten einen starken finanziellen Anreiz, immer minderwertigeren Junk zu kaufen, um die ausgewiesene Rendite zu heben.
+- Bei den Thrifts gehörten die hohen ausgewiesenen Renditen den Eigentümern und dem Management, solange die Junk Bonds nicht in großer Zahl ausfielen. Fielen sie aus, trug die FSLIC die Verluste. Mehr Risiko gab kurzfristig den Anschein höherer Profitabilität und erlaubte höhere Gehälter und größere Dividenden.
+- Die gierigen institutionellen Käufer der CBO-Senior-Tranche verdienten eine Handvoll Basispunkte über der Rendite anderer Investment-Grade-Papiere und opferten dafür wie üblich die Bonität zugunsten der laufenden Rendite.
+- Ohne hochpreisige Übernahmen gäbe es keine Upfront-Investmentbanking-Gebühren, keine Underwriting-Gebühren auf neue Junk-Emissionen und keine Verwaltungsgebühren auf Junk-Bond-Portfolios. Die Mittel wurden dem Zweck angepasst.
+- Käufer, die mit dem Geld anderer ausgestattet waren, zahlten immer höhere Preise. Morgan Stanley, First Boston und Goldman Sachs, einst von Milkens Reich bedroht, hatten Mitte der 1980er eigene umfangreiche Junk-Bond-Kapazitäten aufgebaut und profitierten ebenfalls.
+- Das Muster von 20 Prozent in neun Jahren und dann minus 15 Prozent hat einen verständlichen, wenn auch unwirtschaftlichen Reiz. Dieser Anleger schlägt den stetigen Anleger in neun von zehn Jahren und zieht daraus psychisches Einkommen.
 
 ## Unterschiedliche Quellenpositionen
 

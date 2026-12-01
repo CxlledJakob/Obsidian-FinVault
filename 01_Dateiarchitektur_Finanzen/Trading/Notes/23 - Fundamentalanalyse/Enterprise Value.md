@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Enterprise Value
@@ -204,6 +204,9 @@ aktualisiert: 2026-11-29
 - Sind die Anleihen öffentlich gehandelt, lässt sich ihr Marktwert vom Firmenwert abziehen und das Eigenkapital direkter bestimmen. Der Optionsweg bleibt nützlich, wenn die Schuld nicht gehandelt wird, wenn gehandelte Anleihen falsch bewertet sind, und weil der Firmenwert vom Liquidationswert abweichen kann, da er erwartetes Wachstum enthält.
 - Ein Weg zum Assetwert addiert die Marktwerte von Schuld und Eigenkapital und nimmt die Summe als näherungsweisen Liquidationswert. Das ist intern inkonsistent, weil das Optionsmodell danach andere Werte für beide auswirft, und es setzt Fortführungswert und Liquidationserlös gleich.
 - Ein zweiter Weg diskontiert die erwarteten Cashflows mit den Kapitalkosten, soll aber nur die vorhandenen Investitionen erfassen, weil der Optionsinput der Liquidationswert ist. Ein dritter Weg setzt ein Umsatzmultiple reifer Vergleichsfirmen an.
+- Der erste Schritt bei einem finanziell angeschlagenen oder insolventen Schuldner ist, die Assets zu bewerten; ist die Größe des Kuchens bekannt, lässt sich überlegen, wie er geteilt wird.
+- Die Assets sind zu teilen in die des fortgeführten Geschäfts und die bei der Reorganisation an die Gläubiger verteilbaren, etwa überschüssiges Cash, zum Verkauf gehaltene Assets und Wertpapieranlagen.
+- Bei der Bewertung eines fortgeführten Geschäfts in Chapter 11 soll jede der in Kapitel 8 beschriebenen Bewertungsmethoden genutzt werden; das Geschäft ist oft ein bewegliches Ziel.
 
 ## Voraussetzungen
 
@@ -336,6 +339,10 @@ aktualisiert: 2026-11-29
 - Illustration 32.1: Firmenwert 170,85 Millionen Dollar gleich 100 Millionen eingesetztes Kapital plus 50 Millionen Barwert des EVA der bestehenden Assets plus 20,85 Millionen Barwert des EVA der Neuinvestitionen der ersten fünf Jahre. Der Wert der bestehenden Assets ist 150 Millionen. Investitionen nach Jahr 5 zu genau den Kapitalkosten erzeugen keinen zusätzlichen Wert. Market Value Added 70,85 Millionen.
 - Lululemon: der Wert der operativen Anlagen ist 2.951,809 Tausend, identisch in der Free-Cashflow- und in der EVA-Rechnung.
 - Wird das Kapital in Illustration 32.1 mit 50 statt 100 Millionen gemessen, bleibt der Firmenwert 170,85 Millionen. Im Leasing-Beispiel fällt er auf 168,85 Millionen, während das EVA steigt. Im Wachstumstausch, Rendite auf bestehende Assets 16 statt 15 Prozent und auf künftige Investitionen 12 statt 15 Prozent, fällt der Firmenwert auf 168,34 Millionen, das EVA der ersten drei Jahre liegt aber höher. Im Risikotausch, Renditen 16,25 statt 15 Prozent und nach Jahr 5 11 statt 10 Prozent, Kapitalkosten zugleich 11 Prozent, fällt der Firmenwert auf 167,31 Millionen, obwohl das EVA jedes der fünf Jahre höher ist.
+- Harcourt Brace Jovanovich hatte im August 1989 eine gesamte Marktkapitalisierung aus Schuld- und Eigenkapitalpapieren von 4,6 Milliarden Dollar, und die Junk Bonds notierten über pari; nach dem Verkauf der Themenparks an Anheuser-Busch für 1,1 Milliarden Dollar, 1,0 Milliarden netto Steuern, hätte die Kapitalisierung logisch auf 3,6 Milliarden fallen sollen, am 31. Januar 1990 lag sie bei nur 1 Milliarde, ein Rückgang um mehr als zwei Drittel in vier Monaten.
+- Im Januar 1990 war das Geschäft von Harcourt fast sicher 1,4 bis 1,7 Milliarden Dollar wert, vielleicht mehr; General Cinema bot ein Jahr später 1,5 Milliarden, und die Nachranganleihen sollten fast 50 Cent je Dollar erhalten. Der Nennwert der vorrangigen Schuld betrug nur etwa 800 Millionen, sodass 600 bis 900 Millionen Dollar Wert 950 Millionen Dollar Nachrangschuld gegenüberstanden, gehandelt zu 25 Cent.
+- Anleger in die vorrangigen Ansprüche von AM International erhielten bei der Reorganisation erhebliche Beträge des überschüssigen Cash; Anleger in der ersten Braniff-Insolvenz 1983 erhielten Zertifikate eines Liquidating Trust, hinterlegt durch ein direktes Interesse an Flugzeug-Assets.
+- Die Bank of New England hatte etwa 700 Millionen Dollar Nennwert vorrangiger und nachrangiger Schuldverschreibungen mit einem Marktwert von weniger als 100 Millionen Dollar, während die nachrangige Stammaktie etwa 250 Millionen Dollar Marktkapitalisierung hatte.
 
 ## Unterschiedliche Quellenpositionen
 

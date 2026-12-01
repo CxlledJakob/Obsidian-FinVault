@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Überkonfidenz
@@ -268,6 +268,37 @@ aktualisiert: 2026-11-29
 - Ist das Motiv das Eigeninteresse der Manager, folgt die Wahl der Zielfirma den Interessen der Manager und nicht ökonomischen Gründen. Die Zielfirma hat dann die Merkmale, die Ego und Machtbedürfnis des CEO am besten bedienen.
 - Werte von Firmen mit willensstarken CEOs sind möglicherweise schon abdiskontiert, wenn die heutige Kapitalrendite und die Reinvestitionsquote die gescheiterten Übernahmen spiegeln und dieselbe Kapitalrendite fortgeschrieben wird. Fehlt dem neuen CEO dieser Drang, kann die künftige Kapitalrendite deutlich höher liegen, und der Wert steigt. Ein Wechsel an der Spitze ist ein Grund, die Bewertung neu aufzusetzen.
 - ITT wurde später selbst Ziel eines feindlichen Gebots von Hilton Hotels und trennte sich von dem, was es als Nicht-Kerngeschäfte bezeichnete, also von den in der Konglomeratsphase zugekauften Geschäften.
+- Manche sehen Mr. Market die Preise heben und kaufen, als wisse er mehr als sie. Er weiß nichts und ist nur das gemeinsame Handeln vieler, die nicht immer fundamental motiviert sind.
+- Steigt der Kurs nach dem Kauf, hält man das Papier leicht für mehr wert als zuvor gedacht und setzt das Markturteil über das eigene, sogar wenn die Grundlagen sich verschlechtern.
+- New-Era-Denken dehnt die Wahrheit, um überbewertete Papiere zu rechtfertigen: Dieses Mal sei anders, und konservative Annahmen werden für immer höhere Preise revidiert.
+- Selbst nach dem Platzen der Junk-Bond-Blase klammerten sich viele Verfechter an die Gültigkeit des Konzepts, obwohl die Papiere über einen vollen Konjunkturzyklus unerprobt gewesen waren und das Emissionsvolumen 200 Milliarden Dollar überstieg.
+- Im Länderfonds-Boom erschien der Kauf neuer Emissionen als schneller, leichter und fast sicherer Weg zum Geld. Der Spain Fund stieg von 92 Prozent des NAV im Juni 1989 auf über 260 Prozent drei Monate später und fiel bis zum Spätsommer 1990 wieder zum NAV zurück.
+- Wer die eigenen jüngsten Erfahrungen fortschreibt, behandelt jeden künftigen Ausverkauf, unabhängig von der Ursache, wie Pawlows Hund als Kaufgelegenheit, weil 1987, der Schock vom Oktober 1989 und der Junk-Bond-Kollaps 1990 sich schnell erholten.
+- Ein paar optimistische Annahmen genügen, um für praktisch jede Aktie oder Anleihe einen vernünftig klingenden Anlagefall zu bauen. Bei so viel Blick auf die Oberseite gerät das Risiko leicht aus dem Blick. Für die Wall Street ist es leicht, bullisch zu sein.
+- Die Wall Street hat eine starke bullische Neigung, die mit dem Eigeninteresse zusammenfällt. In guten Märkten lassen sich mehr Emissionen platzieren, Broker machen mehr Geschäft und haben glücklichere Kunden, und Handelsbestände steigen im Preis. Optimismus eines Analysten oder Brokers ist mit Vorsicht zu nehmen.
+- Research zielt stark auf Kauf- statt Verkaufsempfehlungen, auch weil jeder mit Geld ein Kaufkandidat ist, aber nur Besitzer verkaufen können, und ein optimistischer Bericht mehr Geschäft bringt. Negative Aussagen über begleitete Firmen werden gescheut.
+- Auch Anleger, Firmen und Aufsicht bevorzugen steigende Kurse. Ein steigender Kurs gilt als Vertrauensbeweis, hebt den Wert der Aktien und Optionen des Managements und erleichtert weiteres Eigenkapital. Die Aufsicht will das Vertrauen erhalten; ein Abschwung soll geordnet und ohne Panik verlaufen. Ungeordnet steigende Märkte sind offenkundig kein Thema. Die ungleiche Circuit-Breaker-Regel kann dazu ermutigen, überbewertete Papiere zu kaufen und zu halten.
+- Der frühe Erfolg einer Finanzinnovation sagt ihren endgültigen Wert nicht verlässlich. Käufer und Verkäufer müssen an den kurzfristigen Nutzen glauben, sonst verlässt sie das Reißbrett. Weder kapitalshungrige Emittenten noch gierige Anleger prüfen notwendig jedes denkbare Wirtschaftszenario. Was neu und verbessert scheint, kann sich als fehlerhaft oder trügerisch erweisen. Gelingt ein Geschäft, sieht die Wall Street darin das Zeichen, dass noch eines geht, und erzeugt Angebot, bis es die Nachfrage übersteigt.
+- Anleger sind oft zu optimistisch über die Dauer eines Trends, die Marktdurchdringung und die Gewinnspannen.
+- Die Käufer von IOs und POs nahmen optimistisch an, die zwei Teile seien mindestens so viel wert wie die ungeteilte Hypothek, vielleicht mehr. Es war möglich, dass sie weniger wert waren.
+- Der durchgängige Optimismus der Anleger führte zu einer Lockerung der Anlagestandards. Emittenten, Underwriter und Anleger gaben etablierte Wertmaßstäbe zugunsten neuer, weniger strenger Kriterien auf.
+- Emittenten und Anleger nahmen an, der Cashflow werde immer wachsen und Fälligkeiten ließen sich immer refinanzieren. Die meisten waren sich wahrscheinlich nicht bewusst, wie viel sie damit über die anhaltende Gesundheit der Wirtschaft und des Junk-Bond-Marktes unterstellten.
+- Anleger wollten glauben, viel höhere Renditen bei nicht größerem oder sogar geringerem Risiko zu erzielen. High-Yield-Anleihen wurden von optimistischen, kurzfristig orientierten und leichtgläubigen Käufern gekauft, nicht von vorsichtigen.
+- Die frühen Erfolge erzeugten unrealistische Erwartungen und machten andere mutig. Selbst schlechte Deals, die von Wachstum und höheren Bewertungen gerettet wurden, festigten die Vorstellung einer niedrigen Ausfallquote.
+- Die Lockerung der Standards war so subtil, dass viele Junk-Bond-Käufer sie wahrscheinlich nicht einmal bemerkt haben.
+- Viele Menschen glauben heute, das Risiko komme nicht vom Besitz von Aktien, sondern davon, keine zu besitzen, und Aktien würden wie in der Vergangenheit Anleihen oder Cash über die Zeit schlagen. Glauben das genug Anleger, können sie Geld in Aktien schütten und die Kurse auf Niveaus bieten, auf denen die überlegene Rendite nicht mehr besteht.
+- Es ist möglich, jede gewünschte Rendite als erreichbar vorherzusagen, indem man nur die Schätzung künftiger Aktienkurse zurechtbiegt. Das Anvisieren von Renditezielen lenkt den Blick auf das Aufwärtspotenzial statt auf das Abwärtsrisiko.
+- In der Inflation können Anleger nachlässig werden und die Standards lockern, sodass sie 1 Dollar Assets für 70 oder 80 Cent oder sogar 1,10 Dollar statt für 50 Cent kaufen.
+- In einem starken Markt scheinen hohe Risiken sich auszuzahlen und im Rückblick vernünftig. Man erkennt nicht, wer nackt schwimmt, bevor die Ebbe kommt. Ein Abschwung ist der wahre Test der Anlagephilosophie.
+- Wer zu einem Preis gekauft hat, der übermäßig optimistische Annahmen abbildete, erleidet Verluste, wenn der Kurs schließlich auf den zugrunde liegenden Wert zurückfällt.
+- Der Kurs von Compaq am 6. März 1991 bei 72 bildete Erwartungen hohen Gewinnwachstums ab. Als das Unternehmen einen Rückgang des Gewinns im ersten Quartal meldete, fiel die Aktie bis zum 14. Mai auf 36.
+- Von Eigennutz und Gier getrieben akzeptierten Underwriter und Käufer die Behauptung einer niedrigen Ausfallquote, nutzten EBITDA als Hauptdeterminante des Werts und argumentierten sogar, ein gut diversifiziertes Junk-Bond-Portfolio sei sicher. Als der Markt 1990 zusammenbrach, wurden die bullischen Annahmen durch bärische ersetzt.
+- Viele Anleger bestehen darauf, ihren Anlagen exakte Werte anzuheften, und suchen Präzision in einer ungenauen Welt. Die Fähigkeit, NPV und IRR auf viele Stellen zu rechnen, wird mit der Fähigkeit verwechselt, zutreffend zu bewerten, und erzeugt ein falsches Gefühl von Sicherheit.
+- Die Tabelle erzeugt die Illusion gründlicher Analyse selbst bei planlosen Versuchen. Das Gewicht liegt auf dem Output, die Annahmen werden kaum beachtet.
+- Wachstumsorientierte Anleger zeigen häufig mehr Vertrauen in ihre Fähigkeit, die Zukunft vorherzusagen, als gerechtfertigt ist, und lassen sich von vorübergehend robusten Ergebnissen zu übermäßig optimistischen Projektionen verleiten.
+- Anleger sind in der Beurteilung der Zukunft oft übermäßig optimistisch. Abschreibungen werden enthusiastisch begrüßt, und die danach höhere Eigenkapitalrendite wird fortgeschrieben, als sei die Vergangenheit fehlerfrei und als werde kein profitables Geschäft je sauer.
+- Viele nutzen 10 Prozent als Diskontsatz unabhängig von der Anlage, weil die Zahl rund und leicht zu merken ist.
+- Sich auf das Urteil eines Unternehmerskäufers zu verlassen kann Anleger selbstzufrieden machen, sodass sie die eigene unabhängige Bewertung unterlassen. Klarman bewertet danach, was er selbst zahlen würde.
 
 ## Funktionsweise
 
@@ -312,6 +343,11 @@ aktualisiert: 2026-11-29
 - Eine Blase wird wahrscheinlicher bei vielen unerfahrenen gegenüber erfahrenen Händlern, größerer Unsicherheit über den Fundamentalwert, hohen Lotterieeigenschaften, möglichem Margin-Kauf und schwierigem Leerverkauf.
 - Fishers Glaube an die Rationalität des Marktes wurde vom Crash 1929 zerstört. Dieselbe Liste, mit der er die Bewertungen gerechtfertigt hatte, geänderte Gewinnerwartungen, höhere einbehaltene Gewinne, geänderte Risikoprämien und längere Horizonte, war in der späteren Blase wieder zu hören.
 - Neue Bewertungsmaße, vom Kurs-Umsatz-Verhältnis über Pro-forma-Gewinne bis zu Eyeballs, Clicks und ARPU, und in Japan Tobins Q sowie stille Reserven, dienen dazu, die Preise der neuen Ära zu rechtfertigen.
+- Marvin Roffman, Analyst bei Janney Montgomery Scott, verlor 1990 offenbar seine Stelle, weil er einen negativen Bericht über die Atlantic-City-Hotels und Kasinos von Donald Trump schrieb, einem möglichen Kunden des Hauses.
+- Home Shopping Network wurde Anfang 1987 mit 4,2 Milliarden Dollar bewertet, was nur die optimistischsten Annahmen trugen. Ein Jahr später war die Aktie mehr als 90 Prozent gefallen.
+- Das Reset wurde als fast eiserne Garantie akzeptiert, obwohl der gesamte Reset-Markt viel kleiner war als die RJR-Emission allein und die bisherigen Versuche erbärmlich verlaufen waren. Käufer von Zeros glaubten, eine attraktive Rendite bis zur Fälligkeit festzuschreiben.
+- Die Ratingagenturen legten Studien vor, die das Investment-Grade-Rating der CBO-Senior-Tranche als gerechtfertigt zeigen sollten, und vernachlässigten Rezession und Kreditklemme.
+- Solange die Einlagen bis 100.000 Dollar je Konto über die FSLIC versichert waren, mussten die meisten Einleger nicht auf die Bonität des Thrifts oder seiner Assets schauen. Der Markt konnte dem Anlageverhalten keine Disziplin auferlegen und tat es nicht.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Verlustaversion
@@ -102,6 +102,12 @@ aktualisiert: 2026-11-29
 - Diese zweite Erklärung zielt auf die möglicherweise falsche Einschätzung, wie riskant das Halten von Aktien ist, während die Prospect Theory die Toleranz gegenüber einem gegebenen Risikoniveau betrifft.
 - Studien zur Risikoaversion finden zwei Abweichungen: Menschen sind verlustscheu, sie gewichten den Schmerz eines Verlusts stärker als die Freude eines gleich großen Gewinns, und sie bewerten sehr große positive Auszahlungen weit höher, als es die Wahrscheinlichkeit rechtfertigt.
 - Das Mean-Variance-Rahmenwerk gewichtet Aufwärtsvolatilität und Abwärtsbewegungen gleich. Bei einer symmetrischen Verteilung ist dieser Unterschied belanglos, weil beide Seiten gleich sind. Bei asymmetrischen Verteilungen kann das Abwärtsrisiko vom Aufwärtsrisiko abweichen.
+- Den Verlust von beispielsweise 30 Prozent des Nettovermögens für einen gleich großen Gewinn zu riskieren würden nicht viele, weil der Verlust einer erheblichen Geldsumme den Lebensstandard beeinträchtigen kann, während ein vergleichbarer Gewinn ihn nicht im selben Maß verbessert.
+- Mit 1.000 Dollar alles oder nichts auf einen fairen Münzwurf zu setzen würden die meisten wahrscheinlich ablehnen. Das gesamte Nettovermögen auf so eine Wette zu setzen kommt nicht infrage.
+- Wer zur großen Mehrheit der risikoaversen Anleger gehört, muss die Verlustvermeidung zum Eckstein seiner Anlagephilosophie machen.
+- Es kann schwer sein, sich auf mögliche Verluste zu konzentrieren, während andere gierig nach Gewinnen greifen und der Broker die jüngste heiße Neuemission anbietet.
+- Das Muster hoher Renditen mit einem großen Verlust am Ende hat einen verständlichen, aber unwirtschaftlichen Reiz, weil es in neun von zehn Jahren besser aussieht und psychisches Einkommen liefert. Das kann erklären, warum Verlustvermeidung nicht der primäre Fokus der meisten Institutionen ist.
+- Es gibt einen mathematischen Grund, Verlust zu vermeiden: Die Aufzinsung selbst moderater Renditen über viele Jahre ist zwingend, und ein einzelner großer Verlust kann diese Wirkung vieler Jahre auf einmal zerstören.
 
 ## Funktionsweise
 

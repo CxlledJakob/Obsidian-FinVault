@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Narrative Bias
@@ -112,6 +112,23 @@ aktualisiert: 2026-11-05
 - Sobald eine kohärente mentale Darstellung steht, zerlegen die Leute die Geschichte nicht in ihre Bausteine und nutzen diese nicht unabhängig, selbst wenn das vernünftig oder rational wäre. Reihenfolgeeffekte passen zur erklärungsbasierten Urteilslehre und sind nach den traditionellen Theorien der Anlagefinanzierung offenkundig irrational.
 - Anleger rahmen ihre Welt wie Geschworene in Geschichten statt in Fakten. Genau das macht Geschichten gefährlich. Zu oft werden sie in plausibel klingende Geschichten gezogen. Unter einigen der bekanntesten Blasen der Geschichte liegen wahre Kerne.
 - Die Geschichte, das Internet werde ändern, wie die Welt Geschäfte macht, ist wahrscheinlich wahr und bedeutet trotzdem nicht notwendig Gewinne für die Anleger. Die Abhängigkeit von Geschichten beim Entscheiden ist ein Grund, warum Anleger Jahr für Jahr in die Wachstumsfalle stolpern.
+- Hohe Gier lässt New-Era-Denken aufkommen, das den Kauf oder das Halten überbewerteter Papiere rechtfertigt: Dieses Mal sei anders als alles zuvor. Während die Wahrheit gedehnt wird, wird das Verhalten ins Extrem getragen.
+- Die Wall Street verwischt zuweilen den Unterschied zwischen Investment und Spekulation. Salomon Brothers setzte im Juni 1989 auf dieselbe Renditeliste US-Schatzwechsel, Aktien, impressionistische und alte Meister sowie chinesische Keramik. Die Sammlerstücke standen an der Spitze, weit vor den Renditen echter Investments.
+- Sammlerstücke erzeugen über zirkuläres Kaufen, Publizität und steigende Preise die Illusion attraktiver Renditen, obwohl sie keinen Cashflow abwerfen.
+- Junk-Bond-Fonds der 1980er wirkten wie Taschenspielerei: Die Augen lagen auf der hohen laufenden Rendite, das Kapitalrisiko aus Ausfällen blieb verborgen.
+- Viele Halter von Ginnie Maes halten die gesamte monatliche Ausschüttung für die Rendite. Die wahre Rendite ist nur der Zins geteilt durch den ausstehenden Kapitalbetrag. Options-Income-Fonds preisen Zinsen plus Optionsprämien als laufende Rendite an und berichten die Kapitalerosion damit als Ertrag.
+- Im Boom der Länderfonds 1989 erschien der Kauf neuer Emissionen als schneller, leichter und fast sicherer Weg, Geld zu verdienen, obwohl derselbe Zweck über bestehende No-Load-Fonds billiger zu haben war.
+- Die Predigt wechselte von der niedrigen historischen Ausfallquote zu einem neuen Thema: Junk Bonds als die ökonomische Rettung Amerikas. Die hartnäckigen Probleme langsamen Wachstums, sinkender Produktivität und verminderter internationaler Wettbewerbsfähigkeit würden durch mehr Junk-Bond-Emissionen schnell gelöst.
+- Das Bild war, kleine unbekannte Firmen würden sonst kein Kapital finden, dann aber innovieren, wachsen, Jobs schaffen, investieren und weiter wachsen. Nur ein kleiner Teil der Emittenten passte auf diese Beschreibung, und solche Firmen hätten offenkundig Mühe, große High-Yield-Schulden zu bedienen. Das waren trotzdem die großen Striche, die Milken, seine Kollegen, eine Reihe von Akademikern und viele Medien malten.
+- Gleichzeitig wurden Junk Bonds als Feind der großen etablierten Firma inszeniert. Große Kapitalgesellschaften wurden als ineffizient, aufgebläht oder korrupt dargestellt. Es steckten Kerne von Wahrheit darin, aber es wurde kaum geprüft, ob eine erdrückende Schuldenlast das beste Mittel war.
+- Praktisch niemand bemerkte, dass Junk Bonds ihre früher stark publizierte Rolle der Finanzierung kleiner Firmen nicht mehr erfüllten. Die Darstellung als finanzielles Aspirin gegen alles ging trotzdem durch.
+- Erkannten die Anleger die Attraktivität nicht selbst, malten Analysten und Verkäufer der Wall Street ihnen ein Bild. Alte Bewertungsmaße wurden verworfen, neue erfunden, und Ergebnisse optimistisch immer weiter in die Zukunft fortgeschrieben und aufgezinst.
+- Top-down-Anleger kaufen nicht auf Basis des Werts, sondern auf Basis eines Konzepts, eines Themas oder eines Trends. Eine definierbare Obergrenze für den Preis, den sie zahlen sollten, gibt es nicht, weil der Wert nicht Teil der Kaufentscheidung ist.
+- Kaufen Top-down-Anleger Anteile an Geschäften, von denen sie wirklich glauben, dass sie künftig gut laufen, investieren sie. Kaufen sie, was andere ihrer Ansicht nach bald kaufen werden, spekulieren sie möglicherweise.
+- Einen übermäßig optimistischen Anleger kurzfristig zu widerlegen ist schwer, weil der Wert nicht genau messbar ist und Aktien lange überbewertet bleiben können. Der Käufer nahezu jedes Papiers kann sich deshalb zumindest eine Weile als Value-Investor bezeichnen.
+- Der Missbrauch des Value-Etiketts beschleunigte sich Mitte der 1980er nach der Publizität der langfristigen Erfolge von Buffett bei Berkshire Hathaway, Michael Price und dem verstorbenen Max L. Heine bei Mutual Series Fund sowie William Ruane und Richard Cunniff bei Sequoia Fund.
+- Value Pretenders sind Anlage-Chamäleons, die ihre Strategien häufig wechseln, um Kapital zur Verwaltung anzuziehen. Sie nutzen aufgeblähte Unternehmensbewertungen, überzahlen und erreichen für ihre Kunden keine Sicherheitsmarge.
+- Auch später waren viele Value Pretenders ihres Value-Mantels nicht entkleidet. Finanzzeitschriften schilderten 1990 die schlechten Ergebnisse vieler sogenannter Value-Investoren, und die Spitze der Liste wurde von Pretenders beherrscht.
 
 ## Funktionsweise
 
@@ -147,6 +164,9 @@ aktualisiert: 2026-11-05
 - Business Week vom 30. Dezember 1996: Der Markt sei kaum verrückt, unter dem Aktienboom stehe eine New Economy auf globalen Märkten und der Informationsrevolution. Die Zitate stammen aus Rothchild 1998, Quelle Jim Stack.
 - In der japanischen Blase erschienen zahllose Bücher, warum japanische Managementmethoden die Welt dominieren würden und für Manager anderswo nur Nachahmung oder Untergang bleibe. Im Land selbst war von einem Wechsel von der produktionsgetriebenen Wirtschaft zu einer neuen Ära konsumgestützter Entwicklung die Rede.
 - Fishers vier Rechtfertigungen von 1929, geänderte Gewinnerwartungen, höhere einbehaltene Gewinne, geänderte Risikoprämien und längere Anlegerhorizonte, sind späteren Anlegern unheimlich vertraut. Dieselben Argumente waren in der späteren Blase sämtlich zu hören.
+- Was als Gebührengeschäft begonnen hatte, nahm Mitte der 1980er die Züge eines moralischen Kreuzzugs an. Die Beteiligten beteten, Junk Bonds würden sich als so wundersam erweisen, wie Milken predigte.
+- Die Yield to Reset ersetzte als meistzitierte Rendite der RJR-Papiere die laufende Rendite und die Rendite bis zur Fälligkeit. Erhebliche Summen wurden auf dieses unerprobte Konzept gesetzt.
+- Das Reset wurde als fast eiserne Garantie akzeptiert und erzeugte enorme Begeisterung, obwohl der gesamte Reset-Markt viel kleiner war als diese eine Emission und die bisherigen Reset-Versuche erbärmlich verlaufen waren.
 
 ## Unterschiedliche Quellenpositionen
 

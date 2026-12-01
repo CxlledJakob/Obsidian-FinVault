@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Beta-Exposure
@@ -178,6 +178,18 @@ aktualisiert: 2026-11-29
 - Firmen können das operative Risiko senken, indem sie Produkte und Leistungen für die Kunden weniger diskretionär machen. Werbung spielt eine Rolle, neue Verwendungen eine andere. Das senkt das unlevered Beta und damit die Eigenkapitalkosten sowie das Ausfallrisiko und damit die Fremdkapitalkosten.
 - Der operative Leverage misst den Anteil der fixen Kosten. Sonst gleich sind die Gewinne umso volatiler und die Kapitalkosten umso höher, je größer der Fixkostenanteil ist. Weniger fixe Kosten machen die Firma weniger riskant und senken die Kapitalkosten.
 - Eine flexiblere Kostenstruktur, etwa über externe Auftragnehmer oder an den Umsatz gebundene Löhne, senkt das unlevered Beta wegen geringeren operativen Leverage, senkt die Fremdkapitalkosten wegen geringeren Ausfallrisikos und erhöht die optimale Schuldenquote. Alle drei senken die Kapitalkosten und erhöhen den Firmenwert.
+- Klarman hält es für absurd, dass eine einzige Zahl vergangener Kursschwankungen das Risiko eines Wertpapiers vollständig beschreiben könne.
+- Beta betrachtet Risiko allein aus der Sicht der Marktpreise und lässt konkrete Geschäftsgrundlagen und wirtschaftliche Entwicklungen außer Acht.
+- Beta ignoriert das Kursniveau: IBM zu 50 Dollar je Aktie wäre danach kein geringeres Risiko als dieselbe IBM zu 100 Dollar je Aktie.
+- Beta lässt außer Acht, dass Anleger das Risiko ihrer Bestände selbst beeinflussen können, durch Proxy Contests, Aktionärsbeschlüsse, Gespräche mit dem Management oder den Kauf so vieler Aktien, dass sie die Kontrolle und damit direkten Zugang zum inneren Wert erlangen.
+- Beta unterstellt, Aufwärtspotenzial und Abwärtsrisiko einer Anlage seien im Wesentlichen gleich und lediglich eine Funktion ihrer Volatilität gegenüber dem Gesamtmarkt.
+- Die vergangene Kursvolatilität sagt die künftige Anlageperformance und selbst die künftige Volatilität nicht zuverlässig voraus und ist deshalb ein schlechtes Risikomaß.
+- High-Beta-Aktien sind solche, die in einem steigenden Markt prozentual stärker steigen als die Durchschnittsaktie und in einem fallenden Markt stärker fallen; wegen der höheren Volatilität gelten sie als riskanter als Low-Beta-Aktien.
+- Beta unterscheidet nicht zwischen der Wahrscheinlichkeit eines dauerhaften Verlusts und zwischenzeitlichen Kursschwankungen ohne Bezug zum inneren Wert.
+- Die Sicht, das Risiko hänge sowohl von der Art der Anlage als auch vom Marktpreis ab, unterscheidet sich von der Beschreibung durch Beta.
+- Marktrisiko, das Risiko eines Rückgangs des Gesamtaktienmarkts, lässt sich nicht durch Diversifikation senken, aber durch Hedging begrenzen.
+- Der Verkauf einer passenden Menge S&P-500-Index-Futures gegen ein diversifiziertes Portfolio großer Aktien beseitigt Gewinne und Verluste aus breiten Marktschwankungen; danach hängt der Erfolg von der Performance der eigenen Bestände gegenüber dem Markt ab.
+- Insolvente Schuldtitel, besonders vorrangige, reagieren wenig auf Schwankungen des Aktien- oder Anleihemarkts; sie bewegen sich im Kurs eher mit dem Fortschritt der Reorganisation als mit dem Gesamtmarkt, ähnlich wie Risk-Arbitrage-Anlagen.
 
 ## Funktionsweise
 
@@ -301,6 +313,8 @@ aktualisiert: 2026-11-29
 - Graham misst echtes Anlagerisiko nicht am prozentualen Kursrückgang einer Aktie relativ zum Gesamtmarkt in einer Periode, sondern an der Gefahr, Qualität und Ertragskraft durch wirtschaftliche Änderungen oder eine Verschlechterung des Managements zu verlieren.
 - Frank Martins Dreifaltigkeit aus Geschäftsrisiko, Finanzrisiko und Bewertungsrisiko ist für Montier ein besserer Leitfaden als die relative Preisvolatilität der klassischen Finanztheorie.
 - Mankiw führt an, Vanguards S&P-500-Fonds habe über zehn Jahre 74 Prozent der vergleichbaren Fonds vor Steuern und 86 Prozent nach Steuern geschlagen, der steuermanagte Capital-Appreciation-Fonds 90 Prozent nach Steuern, und schließt, die Effizienzmarkthypothese sei nicht streng wahr, aber wahr genug, dass die meisten Anleger besser daran täten, sie zu glauben. Montier nennt das die Verwechslung von fehlender Evidenz mit der Evidenz des Fehlens nach Taleb (2005): Underperformance kann aus institutionellen Zwängen oder Verhaltensverzerrungen stammen und beweist keine effizienten Märkte.
+- Eine durchgängig positive Korrelation von Risiko und Rendite gälte nur in einem effizienten Markt. Sie ist ein Grundsatz des Capital-Asset-Pricing-Modells, das an nahezu allen Business Schools gelehrt wird, trifft aber nicht immer zu.
+- Größeres Risiko garantiert keine größere Rendite. Risiko zehrt die Rendite auf, indem es Verluste erzeugt. Eine Mehrrendite, die das Risiko mehr als voll ausgleicht, entsteht erst, wenn Anleger hochriskante Anlagen meiden und dadurch deren Preise drücken. Für sich genommen erzeugt Risiko keine Mehrrendite; das leistet nur der Preis.
 
 ## Eigene Erkenntnisse
 

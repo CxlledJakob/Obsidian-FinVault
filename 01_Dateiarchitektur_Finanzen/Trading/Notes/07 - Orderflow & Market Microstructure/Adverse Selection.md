@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Adverse Selection
@@ -39,6 +39,11 @@ aktualisiert: 2026-11-05
 - Die große Mehrheit der Antworten liegt zwischen 50 und 75 Dollar, mit der Begründung, die Gesellschaft sei im Schnitt 50 Dollar und für den Käufer 75 Dollar wert. Das ignoriert, dass das Zielunternehmen das Bohrergebnis abwarten kann und nur gewinnbringende Gebote annimmt.
 - Ball, Bazerman und Carroll (1991): Über 20 Runden zeigt sich kein klarer Lertrend. Nur fünf von 72 MBA-Studenten einer Spitzenuniversität lernten die richtige Antwort.
 - Grosskopf und Bereby-Meyer (2002): Auch über 1000 Runden, ausgewertet in Blöcken von zehn Spielen, lernten die Spieler die richtige Antwort nicht.
+- Bei jeder Neuemission stehen ein gewiefter Emittent und ein gieriger Underwriter auf der Gegenseite. Sie haben überlegene Information und die Kontrolle über Zeitpunkt, Preis und Zuteilung der Aktien oder Anleihen. Das Blatt ist fast immer gegen die Käufer gemischt.
+- Große Gebühren können eine Firma motivieren, überteuerte oder sehr riskante Papiere zu zeichnen und die wenigen Emissionskunden gegenüber den vielen kleinen Käufern zu bevorzugen.
+- Broker werden dafür bezahlt, was sie tun, nicht wie wirksam sie es tun. Kunden wären oft mit provisionsarmen US-Schatzwechseln oder provisionsfreien No-Load-Fonds besser bedient, Broker sind aber finanziell motiviert, hochprovisionshaltige Papiere zu verkaufen und auf diskretionären Konten übermäßig kurzfristig zu handeln, das sogenannte Churning.
+- Im Handel der Wall Street stehen Firma und Kunde oft auf entgegengesetzten Seiten eines Nullsummenspiels.
+- Junk-Bond-Fonds der 1980er lenkten die Augen fast nur auf die attraktive laufende Rendite, während das hohe Kapitalrisiko aus Ausfällen verborgen blieb.
 
 ## Funktionsweise
 

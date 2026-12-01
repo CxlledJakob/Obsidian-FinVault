@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Panik
@@ -33,6 +33,21 @@ aktualisiert: 2026-11-05
 - Im GLD lag das Volumen der Kerzen fünf, sechs und sieben am Folgetag jeweils über 6 Millionen, bei einem Durchschnitt um 500.000.
 - Der Hammer mit seinem Volumen reichte nicht, das Momentum zu verlangsamen.
 - Die einzelne weite Aufwärtskerze auf hohem Volumen fand keine Folge. Danach zeigten vier Abwärtskerzen mit steigendem Volumen weiteren Verkaufsdruck.
+- Erfolgreiche Anleger zeigen Vorsicht in schaumigen Märkten und standhafte Überzeugung in panischen.
+- Fällt der Kurs nach dem Kauf, ist es leicht, in Panik zu geraten und genau zur falschen Zeit zu verkaufen. War das Papier ein Schnäppchen, wäre mehr zu kaufen der rationale Weg.
+- Eine Manie erreicht vorhersehbar einen Gipfel, wird als solche erkannt, dreht und wird zur Verkaufspanik. Gier weicht der Angst, und die Verluste können enorm sein.
+- Fiele die dreißigjährige US-Treasury als Spekulationsvehikel aus der Gunst, könnten die kurzfristigen Halter auf einmal verkaufen wollen. Nach Wojnilower halten sie Papiere mit zehn oder mehr Jahren Laufzeit im Durchschnitt nur zwanzig Tage und denken nicht daran, sie bis zur Fälligkeit zu behalten.
+- In panischen Märkten steigt die Zahl unterbewerteter Papiere, und auch das Ausmaß der Unterbewertung wächst. Wenn attraktive Gelegenheiten reichlich sind, können Value-Anleger alle Schnäppchen sorgfältig nach den attraktivsten sieben.
+- Finanzpaniken mag es nur ein- oder zweimal im Jahrhundert geben, Depressionen ebenso. Der umsichtige, weitsichtige Anleger führt das Portfolio in dem Wissen, dass finanzielle Katastrophen vorkommen können und vorkommen.
+- Ein Marktabschwung ist der wahre Test einer Anlagephilosophie. Bei starkem Markt hebt die Flut die meisten Boote, Fehler sind nicht teuer, und hohe Risiken scheinen sich auszuzahlen. Man erkennt nicht, wer nackt schwimmt, bevor die Ebbe kommt.
+- Als der Junk-Bond-Markt 1990 zusammenbrach, wurden bullische Annahmen durch bärische ersetzt. Der Blick verschob sich von dem, was richtig laufen könnte, zu dem, was schiefgehen könnte, und die Kurse stürzten.
+- In gedrückten Finanzmärkten sind manche Papiere so unbeliebt, dass man sie nicht verschenken kann.
+- Wenn andere in Panik zu Preisen weit unter dem zugrunde liegenden Geschäftswert verkaufen, erzeugen sie Kaufgelegenheiten für Value-Investoren.
+- In einer Marktpanik kann die Liquidität, die im Aufschwung meilenweit schien, nur zolltief gewesen sein.
+- In der ersten Phase direkt nach dem Chapter-11-Antrag ist der Markt für die Papiere des Schuldners in Unordnung, und viele Halter sind gezwungen, unabhängig vom Preis zu verkaufen.
+- Angst ist die Neigung, bei fallenden Kursen in Panik zu geraten; Anleger müssen lernen, ihr zu widerstehen.
+- Der einzelne entscheidende Faktor im Handel ist die passende Reaktion auf Kursschwankungen, und dazu gehört, diese Panik zu unterlassen.
+- Wer dem Impuls nicht widerstehen kann, sollte nicht in engem Kontakt mit dem Markt bleiben.
 
 ## Funktionsweise
 
@@ -63,6 +78,8 @@ aktualisiert: 2026-11-05
 - Der GLD eröffnete am nächsten Tag erneut mit einer Abwärtslücke, auf dem dreifachen Volumen der Eröffnung des Vortags, und setzte den bärischen Ton dramatisch fort.
 - Im inhomogenen Poisson-Modell der täglichen IBM-Logrenditen von 1962 bis 1998 ist der Panikverkaufsindikator x2t für Lage, Skala und Form der Intensität nicht signifikant; auch der Indikator für Oktober, November und Dezember ist für alle drei Parameter nicht signifikant.
 - 2002 war keine Kapitulation zu sehen. Die meisten Strategen waren noch erstaunlich bullisch, und die Umsätze blieben sehr hoch. Die falschen Akteure des Bullenmarkthochs wurden gerade bloßgestellt, und eine starke Liquiditätspräferenz bestand bereits.
+- Unmittelbar nach der Chapter-11-Anmeldung von Texaco 1987 stürzten Aktien und Anleihen, obwohl die Assets selbst im Worst Case alle Verbindlichkeiten zu decken schienen. Die 11,875-prozentigen Anleihen handelten nach dem Börsencrash vom Oktober 1987 bei 90.
+- Bei Harcourt Brace Jovanovich setzte breiter Verkauf ein, sobald die ernste Überverschuldung klar war; die gesamte Marktkapitalisierung aus Schuld und Eigenkapital fiel bis zum 31. Januar 1990 auf 1 Milliarde Dollar, mehr als zwei Drittel unter der nur vier Monate zuvor implizierten Kapitalisierung von 3,6 Milliarden, erklärbar nur durch das Zerbrechen der Wahrnehmung als gutes Junk.
 
 ## Unterschiedliche Quellenpositionen
 

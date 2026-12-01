@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Outcome Bias
@@ -33,6 +33,11 @@ aktualisiert: 2026-11-05
 - An den Jahresrenditen allein lassen sich der beste und der schlechteste Manager kaum trennen. Der beste endete bei 5,2 Prozent Alpha, der schlechteste bei 1 Prozent, beide aus demselben wahren Alpha von 3 Prozent.
 - Mulligan und Hastie (2005) finden, dass Teilnehmer in der Geschichtenreihenfolge ihre Anlageentscheidung vor allem auf den Ergebnisbaustein stützen, also darauf, ob das neue Produkt als erfolgreich bezeichnet wurde. Das mittlere Regressionsgewicht dieses Bausteins springt, wenn die Geschichte in der richtigen Ordnung erzählt wird.
 - Ist die Geschichte einmal kohärent, nutzen die Leute ihre Bausteine nicht mehr unabhängig, selbst wo es vernünftig wäre, das Ergebnis von Kontext, Problem, Reaktion und Plan zu trennen.
+- Eine trockene Probebohrung, ein Anleiheausfall oder ein Kurseinbruch gelten als riskant. Wird die Bohrung ein Volltreffer, wird die Anleihe planmäßig fällig und steigt die Aktie stark, lässt sich daraus nicht schließen, die Anlage sei beim Eingehen nicht riskant gewesen.
+- In den meisten Fällen weiß man nach Abschluss einer Anlage nicht mehr über ihr Risiko als zu Beginn. Anders als die Rendite ist das Risiko am Ende nicht quantifizierbarer als am Anfang.
+- Bei den meisten Anlagen lässt sich der erzielte Gewinn erst nach Fälligkeit oder Verkauf kennen.
+- Value Pretenders erzielten in den steigenden Märkten der zweiten Hälfte der 1980er trotz Unvorsicht gute und sogar spektakuläre Ergebnisse. Als die Unternehmensbewertungen 1990 auf historische Niveaus zurückkehrten, erlitten die meisten erhebliche Verluste.
+- Die konservativsten echten Value-Investoren wurden Ende der 1980er für übertriebene Vorsicht kritisiert. Diese Vorsicht erwies sich 1990 als begründet.
 
 ## Funktionsweise
 

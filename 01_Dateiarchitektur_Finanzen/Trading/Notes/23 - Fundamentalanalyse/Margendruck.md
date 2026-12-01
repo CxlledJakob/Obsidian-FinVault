@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Margendruck
@@ -30,6 +30,10 @@ aktualisiert: 2026-11-29
 - Verengt sich der Crack Spread oder wird er negativ, werden die Raffineriemargen stark gedrückt, und Raffinerien wie Valero, Tesoro und Sunoco drosseln die Produktion. Ist der Crack hoch, laufen dieselben Raffinerien gut. Der Crack ist die Marge zwischen Rohöl und den Fertigprodukten Benzin und Heizöl.
 - Die Marge der Raffinerien drücken Angebotsstaus in Cushing und andere Faktoren, die WTI verbilligen, sowie schwache Fahrnachfrage nach Benzin. Weiten können sie Raffineriestillstände und Hurrikane, die Raffinerien und Angebot stilllegen.
 - Am 1. Juni 2012 lag der theoretische 3:2:1-Crack bei 27,95 Dollar je Barrel, gerechnet aus WTI 83,23 Dollar, Benzin 265,68 Cent und Heizöl 262,79 Cent, nach Umrechnung von Cent je Gallone in Dollar je Barrel bei 42 Gallonen.
+- Vor der Deregulierung der späten 1970er lebten Thrifts nach dem Witz 3-6-3: Einlagen zu 3 Prozent, Ausleihung zu 6 Prozent, um 15 Uhr auf dem Golfplatz.
+- Nach der Deregulierung durften die Zinsen auf die Einlagen mit den Marktzinsen schwanken, während die meisten Assets als Wohnungsbaudarlehen feste Zinsen trugen; bei vielen stiegen die Refinanzierungskosten über die Asset-Rendite, die Zinsspanne wurde negativ, und die Branche verlor Geld.
+- Thrifts mit niedrigen Overhead-Kosten sind Hochkosteninstituten vorzuziehen, weil sie profitabler sind und bei engen Zinsspannen mehr Flexibilität haben.
+- Erträge aus der wiederkehrenden Spanne zwischen Kreditzins und Einlagenzins sind weit wertvoller als einmalige Gewinne oder volatile Erträge aus Kreditvergabegebühren.
 
 ## Funktionsweise
 

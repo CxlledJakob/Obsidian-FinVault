@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Ankereffekt
@@ -90,6 +90,14 @@ aktualisiert: 2026-11-29
 - Der Ankereffekt trifft alle Trader, ist aber wahrscheinlich am häufigsten bei Einzelaktien-Investoren, die aus der Fundamentalanalyse einen Fair Value ableiten und an der These hängen bleiben.
 - Ein solcher Fair Value kann zum Beispiel Buchwert und Free-Cashflow-Rendite sein. Wer zu stark daran gebunden ist, beurteilt den Trade schwer objektiv.
 - Niemand ist immun. Wer einen Preis im Kopf hat, zu dem das Asset handeln sollte, muss ihn hinterfragen, sonst handelt er mit falscher Sicherheit.
+- Die meisten Anlageformeln projizieren die jüngere Vergangenheit in die Zukunft, so wie viele Generäle den letzten Krieg weiterkämpfen.
+- Eine Formelart projiziert die jüngsten eigenen Erfahrungen in die Zukunft. Viele Anleger gingen in die 1990er Jahre mit falschen und potenziell gefährlichen Lehren aus der lebhaften Marktperformance der 1980er.
+- Zweistellige Zinsen auf US-Staatsanleihen Anfang der 1980er weckten den Appetit auf hohe Nominalrenditen. Als die Zinsen einstellig wurden, blieben viele Anleger auf höhere Renditen fixiert und opferten dafür die Kreditqualität, am Anleihemarkt oder in Aktien.
+- Die gierige Neigung, alles besitzen zu wollen, was zuletzt im Preis gestiegen ist, lockt viele in den Kauf von Spekulationen.
+- Steigt eine Aktie nach dem Kauf, verführt das positive Feedback von Mr. Market dazu, das Papier für mehr wert zu halten als zuvor gedacht, den Verkauf zu unterlassen und das Urteil des Marktes über das eigene zu setzen, manchmal sogar nachzukaufen und sich verschlechternde Geschäftsgrundlagen oder einen sinkenden inneren Wert zu ignorieren.
+- Viele Anleger nutzen routinemäßig 10 Prozent als Allzweck-Diskontsatz, unabhängig von der Art der Anlage. Zehn Prozent ist eine runde, leicht merkbare Zahl, aber nicht immer eine gute Wahl. Klarman nennt die Wahl des Diskontsatzes ein Beispiel dafür, dass Anleger zur Vereinfachung neigen.
+- Private-Market-Value stützt sich auf die Multiples zuletzt beobachteter vergleichbarer Transaktionen. Diese Multiples ändern sich über die Zeit, und die Bewertung kann seit der letzten ähnlichen Transaktion eine andere sein.
+- In der zweiten Hälfte der 1980er verließen sich Anleger auf Private-Market-Values, die nicht mehr die Preise kluger und vorsichtiger Geschäftsleute waren, sondern die Preise, die ein junkbondfinanzierter Käufer zahlen mochte.
 
 ## Funktionsweise
 

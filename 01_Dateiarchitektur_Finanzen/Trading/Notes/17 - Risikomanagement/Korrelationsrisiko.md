@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Korrelationsrisiko
@@ -58,6 +58,10 @@ aktualisiert: 2026-11-29
 - Der Diversifikationsrat, Immobilien ins Portfolio zu nehmen, stützte sich auf die niedrigen oder negativen Korrelationen von 1947 bis 1982; nach drei Jahrzehnten Verbriefung kann dieser Rat überholt sein, weil Immobilien sich wie andere Finanzaktiva verhalten.
 - Anfang der 1980er Jahre lief die Immobilienrisikoprämie unabhängig von Aktien- und Anleiheprämien; ab Mitte der 1990er Jahre und beschleunigt im letzten Jahrzehnt der Reihe bis 2010 konvergierte sie mit beiden.
 - Mit mehr Immobilienkapitalgesellschaften und REITs ist eine deutlich höhere Korrelation der Immobilienpreise über verschiedene Regionen zu erwarten.
+- Marktrisiko lässt sich nicht durch Diversifikation senken, weil es den Positionen gemeinsam ist.
+- Diversifikation ist nicht die Zahl der Positionen, sondern wie verschieden ihre Risiken sind; die Streuung von Junk Bonds über mehrere Branchen schützte die Anleger nicht vor einem breiten Abschwung oder einer Kreditkontraktion.
+- Insolvente Schuldtitel, besonders vorrangige, sind wenig empfindlich gegenüber Schwankungen des Aktien- oder Anleihemarkts und bewegen sich eher mit dem Fortschritt der Reorganisation.
+- Liquidität erscheint in allgemein stabilen Zeiten hoch und hängt eng mit der Anlagemode zusammen; in der Panik kann sie nur zolltief sein.
 
 ## Funktionsweise
 
@@ -81,6 +85,7 @@ aktualisiert: 2026-11-29
 
 ## Beispiele
 
+- Puts auf den japanischen Aktienmarkt sollten US-Aktien gegen einen Rückgang schützen, der japanische Markt fiel bis Mitte 1990 aber um 40 Prozent, ohne dass die US-Kurse wesentlich fielen; der unterstellte Gleichlauf trat nicht ein.
 
 ## Unterschiedliche Quellenpositionen
 

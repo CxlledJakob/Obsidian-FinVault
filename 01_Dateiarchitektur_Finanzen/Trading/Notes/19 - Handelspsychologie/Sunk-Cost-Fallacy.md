@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Sunk-Cost-Fallacy
@@ -27,6 +27,9 @@ aktualisiert: 2026-11-29
 - Wer nur kauft, wenn Aktien mit ausreichendem Abschlag zu ihrem Erwartungswert notieren, vermeidet diese irrationale Eskalation.
 - Einen schiefgegangenen Zusammenschluss rückgängig zu machen ist schwierig und extrem teuer; Manager, deren Glaubwürdigkeit auf dem Spiel steht, verschärfen das Problem oft, indem sie gutes Geld schlechtem hinterherwerfen, in der flüchtigen Hoffnung, mehr Zeit und mehr Geld würden ihnen recht geben.
 - Übernahmen verlangen die volle Zahlung im Voraus für einen Nutzen, der erst später kommt, während Investitionen in Forschung, Kapazität oder Marketingkampagnen oft in Stufen erfolgen können; die finanzielle Uhr läuft bei einer Übernahme vom ersten Tag an auf die gesamte Investition.
+- Enorme Summen gingen verloren, weil Anleger Papiere weiterhielten, nachdem der Grund des Besitzes nicht mehr galt.
+- Beim Investieren ist es nie falsch, die Meinung zu ändern. Falsch ist nur, die Meinung zu ändern und nichts daraus zu machen.
+- Gilt der ursprüngliche Grund nicht mehr, weil der innere Wert sich geändert hat, das Management sich als unfähig oder korrupt zeigt oder der Kurs den Unternehmenswert voller abbildet, kann ein disziplinierter Anleger neu bewerten und gegebenenfalls verkaufen.
 
 ## Funktionsweise
 

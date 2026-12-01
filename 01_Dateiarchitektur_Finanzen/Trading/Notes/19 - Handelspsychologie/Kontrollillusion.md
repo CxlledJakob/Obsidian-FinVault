@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Kontrollillusion
@@ -64,6 +64,12 @@ aktualisiert: 2026-11-05
 - In der Euphorie der New Era lassen Überoptimismus und Überkonfidenz Menschen Renditen überschätzen, das Risiko unterschätzen und sich ihres Wissens und ihrer Fähigkeit, die Lage zu kontrollieren, viel zu sicher sein.
 - Tabelle 40.1 führt die Kontrollillusion als Verhaltensgrundlage von Mode-Blasen (Fads).
 - Längere Horizonte verlangen, die Kontrollillusion und die Wissensillusion zu zerstreuen, sodass Fondsmanager zugeben, Aktien oder Märkte auf kurze Sicht nicht treffen zu können.
+- Anlagerenditen sind keine direkte Funktion davon, wie lange oder hart man arbeitet oder wie viel man verdienen möchte. Ein Anleger kann nicht beschließen, härter nachzudenken oder Überstunden zu machen, um eine höhere Rendite zu erzielen.
+- Ein Ziel zu setzen, etwa 15 Prozent im Jahr, macht diese Rendite nicht erreichbar und sagt nichts darüber, wie sie zu erreichen wäre. Ganz gleich welches Ziel, es kann außer Reichweite liegen.
+- Weil Aktienkurse ungleichmäßig schwanken, lässt sich fast jede Prognose rechtfertigen. Es ist möglich, das Erreichen jeder gewünschten Rendite vorherzusagen, indem man nur die Schätzung der künftigen Kurse zurechtbiegt.
+- Niemand weiß, ob die Wirtschaft schrumpft oder wächst, wie hoch die Inflation sein wird und ob Zinsen und Kurse steigen oder fallen. Die Zukunft ist unvorhersehbar und kann sich stark von Gegenwart oder jüngerer Vergangenheit unterscheiden.
+- Selbst wenn alles über eine Anlage bekannt sein könnte, sind Unternehmenswerte nicht konstant. Wer des Werts nicht sicher sein kann, kann nicht sicher sein, mit einem Abschlag zu kaufen. Man kann es nicht.
+- Anleger können nicht vorhersagen, wann Unternehmenswerte steigen oder fallen. Die Bewertung soll deshalb immer konservativ erfolgen.
 
 ## Funktionsweise
 
@@ -83,6 +89,8 @@ aktualisiert: 2026-11-05
 
 ## Risiken und Grenzen
 
+- Viele glauben, das Risiko komme davon, keine Aktien zu besitzen, und Aktien würden wie in der Vergangenheit die besten langfristigen Renditen liefern. Glauben das genug Anleger, können sie die Kurse auf Niveaus bieten, auf denen diese überlegene Rendite nicht mehr besteht.
+- Ein Versprechen ist nur so gut wie die Einheit, die es gibt. Das gilt für Zusicherungen, die Kapitalschutz vortäuschen.
 
 ## Beispiele
 

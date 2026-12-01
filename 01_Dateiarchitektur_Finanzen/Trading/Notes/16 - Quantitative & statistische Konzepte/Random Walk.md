@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Random Walk
@@ -235,6 +235,11 @@ aktualisiert: 2026-11-29
 - Eine serielle Korrelation von null weist die Idee zurück, aus vergangenen Preisänderungen auf künftige zu schließen, und ist mit unkorrelierten aufeinanderfolgenden Änderungen vereinbar.
 - Lange Ketten von Anstiegen und Rückgängen allein sind kein Beleg gegen den Zufall, weil solches Verhalten mit Preisänderungen im Random Walk vereinbar ist.
 - Erst die Wiederkehr solcher Ketten kann als Beleg gegen Zufälligkeit der Preise gelten.
+- Die Effizienzmarkthypothese hat nach Burton G. Malkiel, A Random Walk down Wall Street, 4. Auflage, 1985, S. 174–175, drei Formen.
+- Die schwache Form besagt, vergangene Aktienkurse lieferten keine nützliche Information über die künftige Kursrichtung. Die technische Analyse vergangener Kursschwankungen kann Anlegern nicht helfen.
+- Die halbstrenge Form besagt, keine veröffentlichte Information helfe, unterbewertete Papiere auszuwählen, weil der Markt alle öffentlich verfügbare Information bereits in die Kurse eingepreist hat.
+- Die strenge Form besagt, keine Information, öffentlich oder privat, nütze den Anlegern. Aus halbstrenger und strenger Form folgt, dass Fundamentalanalyse nutzlos ist und Anleger Aktien ebenso gut zufällig wählen könnten.
+- Klarman hält nur die schwache Form für gültig und die technische Analyse für Zeitverschwendung. Der Markt nimmt neue Information in die Preise auf, die Kurse sind weder zufällig noch ignorieren sie verfügbare Information völlig, doch der Markt ist weit von Effizienz entfernt.
 
 ## Funktionsweise
 

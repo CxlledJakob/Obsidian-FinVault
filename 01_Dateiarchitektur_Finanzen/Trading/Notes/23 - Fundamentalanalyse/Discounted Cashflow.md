@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Discounted Cashflow
@@ -502,6 +502,14 @@ aktualisiert: 2026-11-29
 - Es gibt kein bestes Modell. Zeit und Ressourcen gehen verloren, wenn ein Asset in ein vorher festgelegtes Modell gepresst wird, weil es als das beste gilt oder die Wahl nicht durchdacht ist. Das passende Modell hängt von den Merkmalen des Assets ab.
 - Ein langer Zeithorizont spricht für den Discounted Cashflow, ein kurzer für die Relativbewertung. Der Discounted Cashflow behandelt die Firma als Going Concern bis in die Ewigkeit. Die Liquidationsbewertung unterstellt, dass der Betrieb heute endet. Relativbewertung und Contingent Claims liegen dazwischen.
 - Der Discounted Cashflow unterstellt, dass Marktpreise vom inneren Wert abweichen und sich über lange Zeiträume korrigieren. Marktneutral bleibt eine solche Bewertung, wenn die implizite Risikoprämie des Marktes die Eigenkapitalkosten setzt und Margen und Betas vergleichbarer Firmen in die Fundamentaldaten eingehen.
+- Der Unternehmenswert lässt sich nicht genau bestimmen. Jeder Versuch, Unternehmen mit Präzision zu bewerten, liefert Werte, die präzise ungenau sind. Die Fähigkeit, genaue Prognosen zu rechnen, wird leicht mit der Fähigkeit verwechselt, zutreffende Prognosen zu machen.
+- Die NPV-Rechnung liefert einen Einpunktwert, indem sie geschätzte künftige Cashflows auf die Gegenwart diskontiert. Die IRR rechnet aus Annahmen über künftige Cashflows und den gezahlten Preis die Rendite auf so viele Dezimalstellen wie gewünscht. Beide sind nur so genau wie die verwendeten Cashflow-Annahmen.
+- Die Tabellenkalkulation hat die Illusion gründlicher Analyse selbst bei den planlosesten Versuchen verschärft. Typischerweise liegt großes Gewicht auf dem Output und wenig auf den Annahmen. Klarman nennt das Garbage in, garbage out.
+- NPV und IRR fassen die Rendite einer gegebenen Cashflow-Reihe zusammen, absolut beziehungsweise in Prozent. Sind die Cashflows vertraglich bestimmt wie bei einer Anleihe und treffen alle Zahlungen pünktlich ein, liefert die IRR die genaue Rendite und die NPV den Wert bei gegebenem Diskontsatz. Über die Wahrscheinlichkeit, dass die vertraglichen Zahlungen wirklich eintreffen, sagen die Werkzeuge nichts.
+- Unternehmen haben anders als Schuldtitel keine vertraglichen Cashflows und lassen sich deshalb nicht so genau bewerten wie Anleihen.
+- Sind künftige Cashflows einigermaßen prognostizierbar und lässt sich ein passender Diskontsatz wählen, ist die NPV-Analyse eine der genauesten Methoden. Gewöhnlich sind die Cashflows unsicher, oft hochgradig, und die Wahl des Diskontsatzes kann willkürlich sein.
+- Es besteht ein unauflösbarer Widerspruch: Für die Barwertanalyse muss man die Zukunft prognostizieren, doch die Zukunft ist nicht zuverlässig prognostizierbar, außer in ziemlich weiten Grenzen.
+- Value-Investoren begegnen dieser Notwendigkeit allein mit Konservatismus. Optimistische Projektionen stellen den Anleger auf einen unsicheren Ast, weil nahezu alles gut gehen muss, sonst drohen Verluste. Konservative Prognosen lassen sich leichter erreichen oder übertreffen. Investiert wird nur mit erheblichem Abschlag zu den daraus abgeleiteten Bewertungen.
 
 ## Funktionsweise
 
@@ -581,6 +589,15 @@ aktualisiert: 2026-11-29
 - Der Endwert sinkt über die Zeit, wenn der Vermögenswert durch Nutzung an Wert verliert oder eine begrenzte Lebensdauer hat, und kann in manchen Fällen null sein.
 - Bei Urheberrecht oder Marke laufen die ausschließlichen Rechte nur eine endliche Frist, die Cashflows werden nur für diese Frist geschätzt, und ein Terminal Value entfällt in der Regel.
 - Der Wert einer Franchise hängt an der Fähigkeit, über ihre Lebensdauer Überrenditen zu erzielen; alles, was diese Überrenditen trifft, trifft den Franchisewert.
+- Ein Diskontsatz ist der Zinssatz, der einen Anleger indifferent zwischen heutigen und künftigen Dollar macht. Wer Gegenwartskonsum stark vorzieht oder die Sicherheit der Gegenwart der Unsicherheit der Zukunft, nutzt einen hohen Satz. Wer eher darauf setzt, dass die Prognosen halten, nutzt einen niedrigen Satz, der künftige Cashflows nahezu so wertvoll macht wie heutige.
+- Es gibt keinen einzelnen richtigen Diskontsatz und keinen genauen Weg, ihn zu wählen. Er hängt von der Präferenz für Gegenwartskonsum, vom eigenen Risikoprofil, vom wahrgenommenen Risiko der Anlage und von den Renditen alternativer Anlagen ab.
+- Eine kurzfristige risikofreie Anlage, falls es sie gibt, ist mit der Rendite kurzfristiger US-Treasuries zu diskontieren, die als Stellvertreter des risikofreien Zinses gelten. Low-Grade-Anleihen diskontiert der Markt mit 12 bis 15 Prozent oder mehr.
+- Diskontsätze sind so konservativ zu wählen wie die Cashflow-Prognosen. Je nach Zeitpunkt und Größe der Cashflows können schon bescheidene Unterschiede im Diskontsatz den Barwert erheblich verändern. Der Unternehmenswert hängt damit auch von Zinsschwankungen ab.
+- Klarman sieht kein richtiges Zinsniveau. Die Zinsen sind, was der Markt sagt, und niemand kann vorhersagen, wohin sie gehen. Er gibt den aktuellen risikofreien Zinsen den Vertrauensvorschuss. Hohe Zinsen führen zu Wirtschaftsänderungen, die niedrigere Zinsen vorbereiten, und umgekehrt, doch den Zyklus vorherzusehen ist fast unmöglich, bevor er Tatsache ist.
+- Die Barwertanalyse lässt sich auf zwei Arten anwenden: den Barwert des Geschäfts rechnen und damit seine Papiere bewerten, oder den Barwert der Cashflows rechnen, die die Inhaber erhalten, also Zins und Tilgung bei Anleihen und Dividenden sowie geschätzte künftige Kurse bei Aktien.
+- Vertragliche Zins- und Tilgungszahlungen zu diskontieren ist der beste Weg, eine Anleihe zu bewerten. Die Analyse des Geschäfts hilft dann, die Wahrscheinlichkeit zu bestimmen, dass diese Cashflows eintreffen. Die Cashflows des Geschäfts zu analysieren ist der beste Weg, eine Aktie zu bewerten.
+- Das Dividenden-Diskontmodell ist für Aktien kein nützliches Werkzeug. Bei den meisten Aktien sind Dividenden nur ein kleiner Teil des gesamten Unternehmens-Cashflows und müssten mindestens mehrere Jahrzehnte voraus projiziert werden. So weit voraus genau zu prognostizieren ist unmöglich.
+- Klarman hält drei Methoden für nützlich: den Going-Concern-Wert als NPV aller erwarteten künftigen Cashflows, den Liquidationswert und den Börsenwert. Der Börsenwert ist weniger verlässlich und nur gelegentlich ein Maßstab. Keine Methode ist stets genau. Weichen die Werte deutlich ab, ist in der Regel konservativ zu irren.
 
 ## Voraussetzungen
 
@@ -663,6 +680,11 @@ aktualisiert: 2026-11-29
 - Die Wahl des Bewertungsmodells wird weitgehend von den Merkmalen der Firma getrieben: der Höhe der Gewinne, dem Wachstumspotenzial, den Quellen des Gewinnwachstums, der Stabilität der Verschuldung und der Dividendenpolitik. Das Modell an die Firma anzupassen ist so wichtig wie das Verständnis der Modelle und die richtigen Inputs.
 - Der Wert einer Firma kann deutlich höher sein, wenn man unterstellt, dass sie optimal geführt wird, als unter dem amtierenden Management. Ein Erwerber, der das Management austauschen will, bewertet mit den optimalen Politiken. Ob er diesen Betrag zahlt, hängt von seiner Verhandlungsmacht ab und davon, wie lange die Umstellung der Führung dauert.
 - Ein Kleinanleger kann das Management nicht selbst austauschen, aber eine Prämie zahlen, wenn Wechsel möglich ist. Sind feindliche Übernahmen häufig und werden schlechte Manager schnell ersetzt, konvergiert der Wert schnell auf den optimalen Wert. Ist das Management schwer zu entfernen, wird unter seiner fortgesetzten Führung bewertet. Ein institutioneller Anleger liegt dazwischen und kann am Wechsel mitwirken, auch ohne selbst zu übernehmen.
+- Die NPV ist am passendsten für ein ertragsstarkes Geschäft mit stabilen Cashflows wie ein Konsumgüterunternehmen und für ein Geschäft mit regulierter Kapitalrendite wie einen Versorger. Der Liquidationswert eines solchen Konsumgütergeschäfts läge viel zu niedrig.
+- Die Liquidationsanalyse passt am ehesten für ein unprofitables Geschäft deutlich unter Buchwert. Ein Closed-End-Fonds ist nur nach der Börsenmethode zu bewerten.
+- Oft sind mehrere Methoden zugleich zu nutzen. Bei einem Konglomerat mit mehreren verschiedenen Geschäften kann ein Teil der Assets nach der einen und der Rest nach einer anderen Methode bewertet werden. Mehrere Methoden für dasselbe Geschäft liefern eine Wertspanne. Zu wählen sind die niedrigeren Werte, außer es spricht ein starker Grund dagegen.
+- Konservatismus kann dazu führen, Anlagen auszulassen, die im Rückblick erfolgreich gewesen wären. Er verhindert aber auch erhebliche Verluste, die aus weniger konservativen Unternehmensbewertungen folgen würden.
+- Klarman gleicht die Laufzeit der Cashflows an die Laufzeit des US-Treasury-Papiers an, dessen Zins er als Diskontsatz nimmt. Ob kurze oder lange Zinsen anzusetzen sind, ist akademisch umstritten.
 
 ## Risiken und Grenzen
 
@@ -735,6 +757,7 @@ aktualisiert: 2026-11-29
 - Optionen nicht doppelt zählen. Unerschlossene Ölreserven dürfen als Optionen bewertet werden. Dieser Wert darf nicht zu einem Discounted Cashflow addiert werden, dessen erwartete Wachstumsrate schon wegen dieser Reserven höher angesetzt ist.
 - Chancen sind nicht immer Optionen. Wachstumspotenzial allein begründet keine wertvolle eingebettete Option. Nötig ist ein Maß an Exklusivität, aus rechtlichen Wettbewerbsbeschränkungen oder aus einem deutlichen Wettbewerbsvorsprung.
 - Optionen sind sparsam zu verwenden, dort wo sie den Wert am stärksten ändern. Das ist in der Regel bei kleineren Firmen, die den Großteil ihres Wertes aus Assets ziehen, die Optionen ähneln. Patente als Optionen zu bewerten, ist für eine kleine Biotechnologiefirma sinnvoller als für einen Pharmakonzern wie Merck. Merck kann Dutzende Patente haben und dennoch den Großteil des Wertes aus dem Portfolio entwickelter Medikamente und deren Cashflows ziehen.
+- Manche Geschäfte sind so vielfältig oder so schwer zu verstehen, dass sie sich einfach nicht bewerten lassen. Anleger müssen nicht auf jeden Wurf schlagen. Selektivität verbessert die Ergebnisse. Wer sich auf das beschränkt, was er versteht, hat einen erheblichen Vorteil.
 
 ## Beispiele
 
@@ -854,6 +877,12 @@ aktualisiert: 2026-11-29
 - Nach der Zulassung betragen die Entwicklungskosten und die jährlichen Cashflows über 15 Jahre 500 Millionen und 300 Millionen Dollar bei nur Typ 1, 500 Millionen und 125 Millionen bei nur Typ 2 sowie 600 Millionen und 400 Millionen bei beiden Typen. Die Cashflows nach Phase 3 werden um zusätzliche sieben Jahre abgezinst.
 - Die Entwicklung nur gegen Typ-2-Diabetes hat am Endknoten einen Barwert von minus 97,43 Millionen Dollar, das Aufgeben einen von minus 328,74 Millionen Dollar. Einmal durch alle drei Phasen gelaufen, sind die Testkosten versunken. Marginal in Jahr 7 gilt minus 500 plus 125 mal den Rentenbarwert bei 10 Prozent über 15 Jahre gleich plus 451 Millionen Dollar, deshalb wird das Medikament entwickelt.
 - Exxon Mobil wird im März 2009 im stabilen Wachstum von 2 Prozent bewertet. Beim normalisierten Ölpreis von 45 Dollar je Barrel beträgt das normalisierte operative Ergebnis 34.614 Millionen Dollar, der Wert der operativen Assets 320.472 Millionen Dollar. Plus Kasse von 32.007 Millionen minus Schulden von 9.400 Millionen, geteilt durch 4.941,63 Millionen Aktien, ergibt 69,43 Dollar je Aktie gegen einen Kurs von 64,83 Dollar.
+- Ein vollkommenes Bewertungsobjekt wäre eine Annuität mit jährlich konstantem oder stetig wachsendem Cashstrom. Wirkliche Unternehmen, auch die besten, sind keine Annuitäten. Coca-Cola wird im nächsten Jahr Limonade verkaufen und ziemlich sicher mehr als in diesem Jahr, denn das tat sie jedes Jahr seit 1980. Wie viel mehr und wie viel sie daran verdient, ist unklar, weil Preis, Preiselastizität, Wettbewerber und Körperschaftsteuersätze die Profitabilität treffen können.
+- Southland Corporation und Interco, Inc., hoch gehebelte Firmen, verfehlten 1990 eigene angeblich vernünftige Prognosen von wenigen Jahren zuvor um mehr als 50 Prozent.
+- Bliebe Esco dauerhaft auf dem gedrückten Niveau, betrüge der Cashflow fünf Jahre 45 Cent je Aktie und danach 90 Cent, sobald die Garantiezahlungen an Emerson enden. Der Barwert dieser Ströme ist 5,87 Dollar bei 12 Prozent und 4,70 Dollar bei 15 Prozent. Die Sätze spiegeln erhebliche Unsicherheit. Höherer Cashflow ergäbe einen höheren Wert.
+- Stiege der Free Cashflow von Esco nur um 2,2 Millionen Dollar im Jahr, 20 Cent je Aktie, über die nächsten zehn Jahre und liefe dann flach, läge der Barwert bei 14,76 Dollar zu 12 Prozent und bei 10,83 Dollar zu 15 Prozent.
+- Je nach Annahme lag der konservativ gerechnete Nettobarwert von Esco zwischen 4,70 und 14,76 Dollar je Aktie, beides deutlich über dem Kurs von 3 Dollar und ohne hoch optimistische Annahmen.
+- Die Abschreibung hatte ungefähr den Investitionsausgaben entsprochen; das fortzuschreiben war konservativ. Aus der Normalisierung der Working-Capital-Quote, die etwa 80 Millionen Dollar freisetzen könnte, projizierte Klarman zur Konservativität keinen Free Cashflow.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -862,6 +891,9 @@ aktualisiert: 2026-11-29
 - Der Build-up-Ansatz addiert auf risikolosen Satz plus Marktbeta mal Equity Risk Premium eine Small-Cap-Prämie und eine Illiquiditätsprämie. Die Small-Cap-Prämie sehr kleiner börsennotierter Firmen über der Marktrendite lag 1928 bis 2010 bei etwa 4 bis 5 Prozent. Die größte Gefahr ist die Doppelzählung, weil die Small-Cap-Prämie nur die geringere Liquidität kleiner Firmen spiegeln kann.
 - Implizite private Eigenkapitalkosten werden aus Transaktionspreisen und den erwarteten Cashflows als interne Zinsfüße rückgerechnet. Diese Sätze sind die impliziten Eigenkapitalkosten der Käufer.
 - Ein Gutachter bewertete 711 Third Avenue mit Discounted Cashflow auf 70 Millionen Dollar, etwa ein Drittel unter den 101,48 Millionen Dollar dieser Rechnung, weil er Vorsteuer-Cashflows ohne Steuervorteil aus Abschreibung verwendete, einen Umfragesatz von 11,5 Prozent als Diskontsatz ansetzte und den Terminal Value mit einer Umfrage-Kapitalisierungsrate von 9,0 Prozent auf den operativen Gewinn des fünften Jahres bildete.
+- Graham und Dodd in Security Analysis: Die Wertpapieranalyse sucht nicht genau zu bestimmen, was der innere Wert eines gegebenen Papiers ist. Sie muss nur feststellen, dass der Wert ausreicht, etwa eine Anleihe zu schützen oder einen Aktienkauf zu rechtfertigen, oder dass der Wert erheblich höher oder erheblich niedriger ist als der Marktpreis. Dafür kann ein unbestimmtes und ungefähres Maß genügen.
+- William A. Sahlman, Harvard Business School, Fallstudie vom Juni 1990, A Cautionary Tale about Discounted Cash Flow Analysis, behandelt die Schwierigkeiten, aus der Discounted-Cashflow-Analyse brauchbare Bewertungen zu gewinnen.
+- Manche Anleger diskontieren Gewinne statt Cashflows. Bei Banken und Sparinstituten nähert der Gewinn den Cashflow und darf ersatzweise dienen. In den meisten Fällen ist der Cashflow der Maßstab.
 
 ## Eigene Erkenntnisse
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Szenarioanalyse
@@ -108,6 +108,14 @@ aktualisiert: 2026-11-29
 - Mehr Szenarien sind realistischer und schwerer zu unterscheiden. Cashflows unter fünf Szenarien zu schätzen ist leichter als unter fünfzehn. Die Zahl hängt davon ab, wie verschieden die Szenarien sind und wie gut sich die Cashflows darunter prognostizieren lassen.
 - Für makroökonomische Szenarien zu Wechselkursen, Zinsen und Wirtschaftswachstum kann man auf Prognosedienste zurückgreifen. Für Branche und Wettbewerber braucht man Kenntnis der Industrie. Die Wahrscheinlichkeiten summieren sich nur dann auf eins, wenn die Szenarien das volle Spektrum abdecken. Bei einer Teilmenge lässt sich kein Erwartungswert rechnen.
 - Das Ergebnis sind die Werte unter jedem Szenario und, wenn die Wahrscheinlichkeiten vorliegen, der Erwartungswert über die Szenarien. Sind die Szenarien unvollständig, gibt es keinen Erwartungswert.
+- In der Theorie lassen sich zahlreichen Cashflow-Szenarien Wahrscheinlichkeiten zuordnen und zum Erwartungswert verrechnen, Wahrscheinlichkeit mal Barwert, summiert. In der Praxis begnügt man sich wegen der Schwierigkeit dieser Zuordnung mit wenigen wahrscheinlichen Szenarien.
+- Die Sensitivitätsanalyse prüft die Wirkung verschiedener Cashflow-Prognosen und verschiedener Diskontsätze auf den Barwert. Ändern bescheidene Annahmen den NPV erheblich, ist Vorsicht geboten.
+- Die Zukunft ist außer in ziemlich weiten Grenzen nicht prognostizierbar. Was schiefgehen kann, übersteigt zahlenmäßig das, was gut gehen kann.
+- Michael Price unterscheidet drei Phasen der Insolvenz mit unterschiedlichem Risiko und unterschiedlicher Berechenbarkeit: direkt nach dem Antrag die größte Unsicherheit und die besten Schnäppchen, während der Planverhandlung mehr Information bei bleibender Unsicherheit über die Behandlung der Klassen, und zwischen fertigem Plan und Austritt die niedrigsten, aber berechenbarsten Renditen.
+- Die dritte Phase dauert gewöhnlich drei Monate bis ein Jahr, sofern der Plan nicht angefochten, von einer Klasse abgelehnt wird oder an einer Schlüsselbedingung scheitert, und ähnelt am ehesten einer Risk-Arbitrage-Anlage.
+- Voll gedeckte ungesicherte Ansprüche werden zu Nullkuponanleihen: Pari kommt am Ende, die Rendite hängt von der Dauer ab, und der pessimistischere Käufer zahlt weniger für dieselbe Rendite.
+- Der Schuldner will nach der Reorganisation maximales Cash und minimale Schuld und hohe Investitionen während Chapter 11; die Gläubiger wollen maximale Ausschüttungen und lehnen überhöhte Investitionen ab. Der Konflikt wird in der Planverhandlung und zuletzt vom Insolvenzgericht gelöst.
+- Ein Plan braucht die Zustimmung des Insolvenzrichters sowie die Mehrheit der Anzahl und zwei Drittel des Dollarbetrags jeder Gläubigerklasse.
 
 ## Voraussetzungen
 
@@ -127,6 +135,10 @@ aktualisiert: 2026-11-29
 - Diskretes, korreliertes und gleichzeitiges Risiko wird der Szenarioanalyse zugeordnet. Diskretes, unabhängiges und sequenzielles Risiko dem Entscheidungsbaum. Stetiges Risiko den Simulationen.
 - In der extremen Form werden bester und schlechtester Fall dem Erwartungswert gegenübergestellt. In der allgemeineren Form wird der Wert unter einer kleinen Zahl wahrscheinlicher Szenarien geschätzt, von optimistisch bis pessimistisch.
 - Mit mehr Daten und Rechenleistung ist eine Kapitalbudgetierung mit 20 bis 30 Szenarien nicht ungewöhnlich.
+- Mehrere Bewertungsmethoden liefern eine Spanne. Zu nehmen sind die niedrigeren Werte, außer ein starker Grund spricht dagegen.
+- Ein Schnäppchen ist auf verborgene Fehler zu prüfen, etwa Eventualverbindlichkeiten, anhängende Prozesse oder ein überlegenes Wettbewerbsprodukt. Ein Haus in den Vororten von Boston, das 1990 mindestens 300.000 Dollar kosten sollte und für 150.000 Dollar angeboten wird, wirft zuerst die Frage auf, was daran falsch ist.
+- Vor dem Kauf finanziell angeschlagener Papiere ist jedes der drei Szenarien zu prüfen: der Emittent zahlt Zins und Tilgung weiter, er bietet einen Tausch an, oder er fällt aus und meldet Insolvenz an.
+- Die Wirkung der Not auf die Ergebnisse reicht von vorübergehend, mit Erholung auf historische Profitabilität nach Tausch, frischem Kapital oder Reorganisation, bis zu einem dauerhaften Schatten des früheren Geschäfts.
 
 ## Risiken und Grenzen
 
@@ -136,6 +148,7 @@ aktualisiert: 2026-11-29
 - Die Szenarioanalyse passt zu diskreten Ausgängen. Bei stetigem Risiko oder sehr vielen möglichen Werten werden Szenarien schwer zu setzen.
 - Gefahr ist die Doppelzählung. Eine im Erwartungswert unterbewertete Anlage abzulehnen, weil sie in einem Szenario deutlich überbewertet wirkt, zählt Risiko doppelt, das schon im Erwartungswert steckt oder das diversifizierbar ist und in der Entscheidung keine Rolle spielen sollte.
 - Mit mehr Szenarien und größerer Unsicherheit wird die Szenarioanalyse komplizierter und potenziell nützlicher.
+- Am riskanten Ende des Spektrums liegen Ames Department Stores und Integrated Resources, am risikoarmen Ende die gesicherten Anleihen der Public Service Company of New Hampshire und von Jones & Laughlin Steel.
 
 ## Beispiele
 
@@ -160,6 +173,32 @@ aktualisiert: 2026-11-29
 - Ist die jüngere Historie zu ruhig, werden Extremszenarien wie der Oktober 1987, das Japan-Erdbeben 2011 und die Herabstufung der USA auf den heutigen Gewinn und Verlust gelegt, weil sie im VaR und in einem Stresstest der letzten 500 Tage fehlen können.
 - Die Verstaatlichung einer venezolanischen Firma wird in zwei Szenarien gefasst: Going Concern, die Eigentümer behalten die Cashflows, und Verstaatlichung, der Erlös für die Eigentümer entspricht nicht dem fairen Wert. Der Erwartungswert ist der gewichtete Durchschnitt der beiden Werte.
 - Statt eines einzigen Mischwerts für Wells Fargo werden drei Szenarien mit 10, 60 und 30 Prozent Wahrscheinlichkeit gerechnet. Zum Kurs Anfang 2009 wirkt die Aktie unterbewertet, die Bewertung hängt aber an diesen Wahrscheinlichkeiten.
+- Coca-Cola wird im nächsten Jahr Limonade verkaufen und ziemlich sicher mehr als in diesem Jahr, denn das geschah jedes Jahr seit 1980. Wie viel mehr und welcher Gewinn daraus entsteht, bleibt unklar, weil Preis, Nachfrageempfindlichkeit, Wettbewerber und Steuersätze wirken.
+- Southland und Interco verfehlten 1990 eigene Prognosen von wenigen Jahren zuvor um mehr als 50 Prozent.
+- Für Esco war ein vernünftiger, vielleicht der wahrscheinlichste Fall, dass die derzeit bei null liegenden Gewinne allmählich steigen, unprofitable Verträge auslaufen und auf angesammeltem Cashflow Zinsen verdient werden. Die Alternative war, dass die Ergebnisse auf dem gedrückten Niveau bleiben.
+- Ein nachteiliger Ausgang der zwei anhängigen Vertragsstreitigkeiten mit der US-Regierung hätte Esco Zigmillionen Dollar Cash kosten und zu hohen Verlusten zwingen können. Hinzu kamen mögliche Kürzungen der Verteidigungsausgaben und die Schwierigkeit, kleiner als die meisten Wettbewerber ohne Emerson zu arbeiten.
+- Andererseits konnte Esco beide Streitigkeiten gewinnen oder zu annehmbaren Bedingungen vergleichen. Sie wurden tatsächlich innerhalb von Monaten nach dem Spin-off vorläufig zu für Esco günstigen Bedingungen beigelegt. Das neue Management wollte Cashflow statt Umsatz maximieren und Verträge nach risikoarmer Profitabilität annehmen.
+- Im dauerhaft gedrückten Fall lag der Barwert bei 5,87 Dollar zu 12 Prozent und 4,70 Dollar zu 15 Prozent. Bei einem zusätzlichen Free Cashflow von 20 Cent je Aktie über zehn Jahre lag er bei 14,76 und 10,83 Dollar.
+- Der Worst Case eines erheblichen Verlusts aus den strittigen Verträgen war im Kurs von 3 Dollar wahrscheinlich schon enthalten. Nach den öffentlichen Filings kaufte der Vorsitzende des Boards kurz nach dem Spin-off Aktien auf eigene Rechnung am offenen Markt.
+- Bei der BankAmerica-Vorzugsaktie aus der Seafirst-Übernahme 1983 konnte der Rücknahmepreis nach bestimmten Problemkrediten neu gesetzt werden: überstiegen die Verluste 500 Millionen Dollar auf einem Pool von 1,2 Milliarden, würde die Vorzugsaktie mit 25 Dollar ursprünglichem Nennwert voraussichtlich zu nur 2 Dollar eingezogen, und der Kurs fiel zeitweise auf Niveaus, die selbst dann attraktiv waren.
+- Die Contingent-Value Rights, die Dow Chemical im Dezember 1989 den Aktionären von Marion Laboratories gab, wurden zwei oder drei Jahre später nach Wahl von Dow in bar eingelöst, wenn die Marion-Aktie festgelegte Niveaus verfehlte: die Differenz am 30. September 1991 zwischen 45,77 Dollar und dem durchschnittlichen Marion-Kurs vom 19. Juni bis 18. September 1991, höchstens 15,77 Dollar je Right.
+- Dow hielt rund 67 Prozent von Marion Merrell Dow, das Publikum die übrigen 92 Millionen Aktien und eine ähnliche Zahl Contingent-Value Rights.
+- Bei Becor durften höchstens 57,5 Prozent der Aktien die Cash-Gegenleistung erhalten; wählten alle möglichst viel Cash, entfielen je Aktie 9,775 Dollar Cash, 1,275 Dollar einjährige Notes, 4,25 Dollar fünfzehnjährige Schuldverschreibungen, 0,085 Vorzugsaktien und 0,255 Warrants.
+- Die Cash-Option bei Becor war fast sicher mehr wert als das Papierpaket; ein kleiner Teil der Halter wählte sie nicht und erhöhte damit den Wert für die große Mehrheit.
+- Selbst bei vernachlässigbaren Warrant-Preisen lag die Becor-Gegenleistung bei mindestens 14 Dollar: die einjährigen Notes nahe pari, weil pro forma fast genug Cash zu ihrer Tilgung da war, die fünfzehnjährigen Titel nach Vergleichspapieren bei mindestens 50 Prozent des Nennwerts, die Vorzugsaktie konservativ bei 25 Prozent ihres Liquidationsvorzugs; am Markt war sie etwa 14,25 Dollar wert.
+- Becor zu 10 Dollar war ein Schnäppchen, ob die Fusion kam oder nicht; bei Ablehnung erschien eine Liquidation ähnlich werthaltig, der Buchwert lag bei 12 Dollar und bestand fast ganz aus Cash.
+- Im Bezugsrechtsbeispiel XYZ mit 1 Million Anteilen zum Nettoinventarwert von 25 Dollar sinkt der Wert auf 20 Dollar, wenn alle das Recht zu 15 Dollar ausüben; zeichnen 50.000 nicht, liegt er bei 20,13 Dollar.
+- Die MKT-Certificates von 1958 berechtigten nur zu Einzahlungen in einen Tilgungsfonds, und nur nachdem die kumulierten Gewinne ein in der Anleihebedingung festgelegtes Niveau erreicht hatten.
+- Company X muss die Schuld von 100 auf 75 Millionen Dollar senken und bietet Anleihen bei 50 Cent den Tausch in neue Anleihen gleicher Seniorität im Wert von 75; stimmen nur manche zu, opfern sie 25 Prozent, und scheitert der Schuldner trotzdem, haben sie einen kleineren Insolvenzanpruch als die, die gehalten haben.
+- Das Tauschangebot entspricht dem Gefangenendilemma: Kollusion würde beide frei lassen, Isolation gibt jedem den Anreiz zu gestehen; Tauschangebote setzen deshalb oft eine sehr hohe Annahmequote voraus.
+- Beim Prepack stimmen die Gläubiger vor dem Antrag zu, die Abwicklung dauert Monate statt Jahre, und bis zu ein Drittel des Dollarbetrags einer Klasse kann gezwungen werden, weil Mehrheit der Anzahl und zwei Drittel des Betrags genügen.
+- Bei Jamaica Savings Bank hätte die in der Holding gehaltene Hälfte des Erlöses, 80 Millionen Dollar, bei einem Rückkauf zu zwei Dritteln des Buchwerts, einem Aufschlag von 40 Prozent auf den Ausgabepreis, ein Drittel der gerade ausgegebenen Aktien zurückkaufen und den Pro-forma-Buchwert von 21,12 auf 25,00 Dollar heben können, plus 18 Prozent; die meisten Aktionäre hätten zu dem Preis vielleicht nicht verkauft, der Kurs wäre aber fast sicher gestiegen.
+- Kapitalintensive Betriebe bleiben auf lange Sicht relativ unberührt, vertrauens- oder imageabhängige können unumkehrbar leiden; eine Holding kann Insolvenz anmelden, während die Töchter weiterarbeiten, wie bei Texaco, Schuld auf operativer Ebene erzeugt größere Verwerfungen.
+- Bei der Bank of New England kostete 1 Million Dollar Nennwert der Nachranganleihen zu 10 1/2 genau 105.000 Dollar und entsprach dem Erlös aus 30.000 leerverkauften Aktien zu 3,50 Dollar.
+- Szenario Insolvenz, wie Anfang 1991 eingetreten: Die Anleihen verlieren im schlimmsten Fall den Einsatz und können etwas zurückerhalten, die Aktie wird sicher wertlos, der Leerverkauf gleicht den Verlust mindestens aus, dazu kommen Zinsen auf den Leerverkaufserlös und Kupons, tatsächlich zwei halbjährliche Zahlungen.
+- Szenario Überleben: Verdoppelt sich der Aktienkurs nicht nur, sondern verdreifacht er sich auf 10,50 Dollar, scheinen die Anleihen deutlich über 30 bis 40 zu handeln, dem Break-even der Anleihehalter, zusätzlich zu Kupons und Zinsen auf dem Short-Guthaben.
+- Szenario Tausch in Eigenkapital, von der Bank ernsthaft geprüft und letztlich undurchführbar: Die Anleihen hätten von der Prämie über dem Markt profitiert, die zum Tausch nötig gewesen wäre, die Aktie wäre durch Verwässerung und Verkaufsdruck aus der Ausgabe großer Mengen neuer Aktien gefallen.
+- Harcourt Brace Jovanovich war im Januar 1990 fast sicher 1,4 bis 1,7 Milliarden Dollar wert, vielleicht mehr, bei etwa 800 Millionen Dollar vorrangiger Schuld und 950 Millionen Dollar Nachrang zu 25 Cent; selbst pessimistisch und bei schlechteren Ergebnissen blieb der Nachrang attraktiv. In der Insolvenz wäre sein Wert gestiegen, weil die Zinsen an ungesicherte Senior-Gläubiger ausgesetzt worden wären. General Cinema bot ein Jahr später 1,5 Milliarden Dollar, die Nachranganleihen sollten fast 50 Cent erhalten.
 
 ## Unterschiedliche Quellenpositionen
 

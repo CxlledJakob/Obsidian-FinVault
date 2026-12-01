@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Verschuldungsgrad
@@ -21,6 +21,11 @@ aktualisiert: 2026-11-29
 - Finanzielle Hebelung ist FLEV gleich Nettofinanzverbindlichkeiten geteilt durch das Eigenkapital der Stammaktionäre. Günstige finanzielle Hebelung ist ein Anstieg der Eigenkapitalrendite über die Rendite auf die Nettobetriebsaktiva, hervorgerufen durch Kreditaufnahme.
 - Die Financial Leverage Ratio FLEV ist Net financial obligations / Common stockholders’ equity, und der Index setzt Leverage auf Seite 366 an.
 - Die Schuldenquote im verkürzten Free Cashflow to Equity ist (aufgenommene Schulden minus Tilgungen) geteilt durch (Investitionsausgaben minus Abschreibungen plus Änderung des Working Capital).
+- Die Debt-to-Equity-Ratio ist das Verhältnis der ausstehenden Schulden einer Firma zum Buchwert ihres Eigenkapitals und ein Maß ihrer finanziellen Hebelung.
+- Die Interest-Coverage-Ratio ist das Verhältnis des Vorsteuergewinns zum Zinsaufwand.
+- Financial Distress ist der Zustand eines Geschäfts, dem die Kasse fehlt, um den operativen Bedarf und den planmäßigen Schuldendienst zu decken.
+- Default ist der Status einer Firma, die eine Zins- oder Tilgungszahlung auf ein Schuldpapier nicht zum geforderten Termin leistet.
+- Die Default Rate von Junk Bonds rechnen viele Marktteilnehmer als Dollarvolumen der Ausfälle eines Jahres geteilt durch das gesamte ausstehende Junk-Bond-Volumen.
 
 ## Kernaussagen
 
@@ -248,6 +253,33 @@ aktualisiert: 2026-11-29
 - Miller-Modigliani in der Originalfassung: ohne Steuern und ohne Ausfall ist der Firmenwert unabhängig vom Finanzierungs-Mix. Mit Steuern und Ausfallrisiko kann mehr Schuld den Wert erhöhen, senken oder unverändert lassen.
 - Buchwertige Kapitalkosten unterschätzen die Kapitalkosten der meisten Firmen und stärker bei hoch verschuldeten als bei gering verschuldeten Firmen. Die Unterschätzung überschätzt das EVA. Die Kapitalkosten werden deshalb aus Marktwerten von Schuld und Eigenkapital geschätzt, auch wenn das eingesetzte Kapital aus dem Buchwert kommt.
 - Equity EVA ist für Finanzdienstleister das bessere Performancemaß als das EVA auf das Gesamtkapital, weil ein so großer Teil der Firma als Schuld eingeordnet werden könnte, dass die Abgrenzung von Schuld und Kapital Messprobleme öffnet. Dieselbe Logik führt dazu, Finanzdienstleister mit Eigenkapitalmodellen und Multiples zu bewerten. Banken und Versicherer können beim Equity EVA die Spiele mit eingesetztem Kapital, Wachstum und Risiko ebenso spielen wie andere Firmen beim klassischen EVA.
+- Non-Cash-Pay-Papiere, Zero-Coupon oder Pay-in-Kind, lassen eine wachsende Schuldenlast auflaufen, die aus den laufenden Cashflows nicht bedient wird und oft nicht bedienbar ist. Sie können deshalb letztlich eher ausfallen als Cash-Pay-Papiere.
+- Das Ausbleiben von Cash-Zinsen erleichtert die Schuldendienstlast und macht einen Ausfall vor Fälligkeit weniger wahrscheinlich. Der Ausfall wird dadurch aufgeschoben, nicht dauerhaft gesenkt.
+- Underwriter nahmen bis zu 25 bis 50 Prozent mehr Cash auf, als sofort gebraucht wurde, um kommende Cashflow-Lücken zu finanzieren und marginale Kredite zu stützen.
+- Die meisten übermäßig gehebelten Junk-Bond-Emittenten fallen nicht sofort aus. Es dauert, bis das Geld ausgeht. Braniff, Inc. und Flight Transportation Corporation gingen bankrott, ohne eine einzige Zinszahlung geleistet zu haben.
+- Equity Stubs, niedrig bewertete und stark gehebelte Aktien, können Warrants ähneln: hohe mögliche Rendite bei erheblichem Risiko.
+- Bei einem hoch gehebelten Unternehmen mit naher Schuldfälligkeit entscheidet das Kreditvotum des Marktes, ob refinanziert werden kann oder die Verpflichtungen verfehlt werden.
+- Viele Firmen führten in den 1980ern Rekapitalisierungen durch, liehen Geld und schütteten es als außerordentliche Dividende aus. Das senkte den Buchwert stark, manchmal unter null.
+- Eine unterkapitalisierte Bank braucht einen hohen Aktienkurs, um durch Ausgabe weiterer Aktien ausreichend kapitalisiert zu werden. Im niedrigen einstelligen Bereich kann die Aufnahme scheitern.
+- Nach der Deregulierung wurde die Zinsspanne vieler Thrifts negativ, weil die Einlagenzinsen mit dem Markt schwankten und die Hypothekenzinsen fest blieben.
+- Der Garn-St. Germain Act von 1982 öffnete zunehmend riskante Kredit- und Anlagegeschäfte und führte zu Verlusten von Hunderten Milliarden Dollar und zahlreichen Insolvenzen.
+- Die hohe finanzielle Hebelung von Thrifts vergrößert die operativen Risiken; in den Aktien dünn kapitalisierter Institute mit esoterischen oder riskanten Assets gibt es keine Sicherheitsmarge.
+- Viele Junk-Bond-Emittenten der 1980er gerieten fast nur durch die Last übermäßiger Schulden in finanzielle Not.
+- Überverschuldete Holdings können Insolvenz anmelden, während lebensfähige Töchter weiterarbeiten; Schuld auf der Ebene der operativen Tochter erzeugt größere Verwerfungen.
+- Chapter 11 soll den Schuldner mit einer tragfähigeren Kapitalstruktur reorganisieren und ist typischerweise der letzte Ausweg.
+- Mit dem Insolvenzantrag wird die Zahlung von Zins und Tilgung außer auf voll besicherte Schuld ausgesetzt.
+- Ein überbesicherter Anspruch erhält die nach dem Antrag aufgelaufenen Zinsen bis zur Höhe der Übersicherung; ist die Sicherheit kleiner als der Anspruch, erhalten die Halter den Wert der Sicherheit plus einen vorrangigen, aber ungesicherten Anspruch in Höhe der Lücke.
+- Der Schuldner will nach der Reorganisation möglichst wenig Schuld und möglichst viel Cash, die Gläubiger wollen die Ausschüttungen an sich maximieren.
+- Überverschuldete kapitalintensive Schuldner mit Monopol oder Beinahe-Monopol liegen am risikoarmen Ende der Insolvenzanlagen; hoch gehebelte Finanzfirmen, die vom Vertrauen abhängen, am riskanten Ende.
+- Ein diverses Portfolio überteuerter nachrangiger Schuldtitel ist höchst riskant, und die Streuung von Junk Bonds über Branchen schützte nicht vor Abschwung oder Kreditkontraktion.
+- Verliert das Geschäft Cash schon vor dem Zinsaufwand, beschleunigen sich die Verluste bei hoher Hebelung.
+- Restrukturierungen sind Verhandlungen; eine Sperrminorität von einem Drittel des ausstehenden Betrags einer kleinen, eng gehaltenen Schuldemission kann dieser Klasse eine bessere Behandlung verschaffen als ähnlichen, breiter gehaltenen Emissionen.
+- Der Inhaber einer Sperrminorität selbst im nachrangigsten Papier kann den Austritt aus der Insolvenz verzögern und seiner Klasse eine weit bessere Behandlung verschaffen, als die reine Rangfolge erlauben würde; die Position hat Hold-up-Wert, weil sie das Verfahren aufhält und aus einem sonst fast wertlosen Anspruch einen Lästigkeitswert zieht.
+- Eine Rekapitalisierung ist die finanzielle Umstrukturierung, bei der die Firma gegen ihre Assets Schulden aufnimmt und den Erlös an die Aktionäre ausschüttet.
+- Equity Stubs sind niedrig bepreiste, hoch gehebelte Aktien, oft das Ergebnis einer solchen Rekapitalisierung.
+- Ein Leveraged Buyout ist der Erwerb eines Geschäfts durch eine Investorengruppe, die sich stark auf Fremdfinanzierung stützt.
+- Potenzielle Anlagen in hoch gehebelten Firmen lassen sich, zusammen mit schlechter Führung, unattraktivem Geschäft oder fehlendem Verständnis, vor dem Kauf erkennen und ablehnen.
+- Leverage ist für die meisten Anleger weder nötig noch angemessen; dazu gehört auch eine Investition von mehr als 100 Prozent durch geliehenes Geld.
 
 ## Funktionsweise
 
@@ -278,6 +310,11 @@ aktualisiert: 2026-11-29
 - Hat eine junge Firma Schulden und kein Rating, scheitert das synthetische Rating am negativen Zinsdeckungsgrad. Ein Ausweg ist der erwartete künftige Zinsdeckungsgrad aus dem prognostizierten operativen Gewinn.
 - Einer von drei Wegen, negative Gewinne in der Bewertung positiv werden zu lassen, ist, den Hebel zu senken. Die Wahl hängt davon ab, warum die Gewinne negativ sind.
 - Bei jungen Firmen können neben Bankschulden und Anleihen Vorzugsansprüche bestehen, die bewertet und abgezogen werden, bevor man den Wert des Stammkapitals erhält.
+- Nonrecourse-Junk-Bond-Schulden sind Schulden, bei denen der Gläubiger nur auf die aufnehmende Einheit schaut. Ihre zunehmende Verfügbarkeit trieb die gezahlten Multiples.
+- Zero-Coupon- und PIK-Finanzierung erlaubte finanzielle Rücksichtslosigkeit und historisch beispiellose Multiples, weil der Cash-Schuldendienst aufgeschoben wird.
+- Auf dem Höhepunkt des Booms war häufig das gesamte EBIT oder mehr als das gesamte EBIT nötig, um Zinsen zu zahlen.
+- Weil Zinsen steuerlich abzugsfähig sind, hat eine stark gehebelte Firma mehr verfügbaren Cashflow als dasselbe Geschäft mit weniger Hebel: Geld, das sonst in Steuern gegangen wäre, geht an die Gläubiger.
+- Eine übermäßig gehebelte Firma, die Abschreibungen für den Schuldendienst verbraucht, kann Anlagen nicht ersetzen und wird schließlich in Konkurs oder Liquidation gezwungen. Zero- und PIK-Emittenten können mehr Verbindlichkeiten als Vermögen haben und trotzdem im Geschäft bleiben.
 
 ## Voraussetzungen
 
@@ -418,6 +455,22 @@ aktualisiert: 2026-11-29
 - In der SAP-Tabelle bleibt der Steuersatz bis 40 Prozent Schulden bei 36,54 Prozent und fällt danach, weil der Steuervorteil nicht voll nutzbar ist: 22,08 Prozent bei 50 Prozent Schulden, 18,40 bei 60, 15,77 bei 70, 13,80 bei 80 und 12,26 Prozent bei 90 Prozent.
 - Blockbuster: Schuldenquote 51,4 Prozent, Eigenkapitalgewicht 48,6 Prozent, Verhältnis Schuld zu Eigenkapital 106 Prozent. Die Kapitalkosten sind 8,50 Prozent mal 0,486 plus 3,97 Prozent mal 0,514, also 6,17 Prozent. Die Schuld in der Brücke beträgt 1.847 Millionen bei 330 Millionen Cash.
 - Im stabilen Wachstum von SAP steigt die Schuldenquote im Status quo auf 20 Prozent. In der auf 30 Prozent umgestellten Fassung bleibt sie bei 30 Prozent.
+- Nach Wigmore wuchs das Verhältnis der Schulden zu den materiellen Nettovermögenswerten von 1980 bis 1988 auf das Dreifache, bis die Emittenten doppelt so viel schuldeten, wie der Buchwert ihrer Assets betrug.
+- Die typische Zinsdeckung neu emittierter Junk Bonds fiel im selben Zeitraum unter 1,0. Der Vorsteuergewinn lag unter dem Zinsaufwand der durchschnittlichen neuen Emission.
+- RJR Nabisco wurde für 25 Milliarden Dollar per Leveraged Buyout gekauft. KKR drückte 1989 ehemalige Aktionäre mit 5 Milliarden Dollar Nennwert rücksetzbarer PIK-Papiere als Merger-Gegenleistung ab.
+- Viele Emittenten hatten eine hauchdünne oder nicht vorhandene Zinsdeckung und nicht genug Cashflow für kommende Tilgungen.
+- Esco wurde mit konservativer Kapitalstruktur abgespalten, nur 45 Millionen Dollar Schuld gegen fast 500 Millionen Dollar Eigenkapital.
+- Marriott Corporation konnte Anfang 1991 refinanzieren, weil der Markt sie für kreditwürdig hielt. Mortgage and Realty Trust verfehlte 1990 nach einem negativen Kreditvotum die Verpflichtungen.
+- Citicorp notierte Anfang 1991 im Teenagerbereich und fand Käufer für neu ausgegebene Papiere.
+- Jamaica Savings Bank hatte vor der Conversion eine materielle Kapitalquote von 13,5 Prozent, eine der höchsten im Land, und damit niedrige Hebelung.
+- Texaco ging in die Insolvenz, die meisten Töchter stellten keinen Antrag.
+- Company X musste die Schuld von 100 auf 75 Millionen Dollar senken, um außerhalb der Insolvenz zu überleben.
+- Harcourt Brace Jovanovich war ernsthaft überverschuldet: im August 1989 4,6 Milliarden Dollar Marktkapitalisierung aus Schuld und Eigenkapital, Junk Bonds über pari, nach Tilgung der Bankschuld aus dem Parkerlös am 31. Januar 1990 nur noch 1 Milliarde. Die vorrangige Schuld hatte etwa 800 Millionen Dollar Nennwert, der Nachrang 950 Millionen und handelte zu 25 Cent, bei einem Geschäftswert von 1,4 bis 1,7 Milliarden.
+- Eine große Verlustmeldung im Januar 1990 stürzte die Nachranganleihen der Bank of New England von Niveaus in den 70ern auf 10 bis 13; etwa 700 Millionen Dollar Nennwert vorrangiger und nachrangiger Schuld waren weniger als 100 Millionen Dollar wert, die nachrangige Aktie etwa 250 Millionen. Anfang 1991 wurde die Bank insolvent.
+- Am risikoarmen Ende stehen die gesicherten Anleihen der Public Service Company of New Hampshire und von Jones & Laughlin Steel, am riskanten Ende die hoch gehebelte Integrated Resources.
+- Ron Labow kaufte den Großteil der Bankschuld von Wheeling Pittsburgh Steel auf und diktierte einen Reorganisationsplan, der ihm die Kontrolle der reorganisierten Firma ließ.
+- Die Insolvenz von Food Fair Stores 1978 löschte eine Reihe von Ladenmietverträgen, deren Barwert zu Ansprüchen gegen den Schuldner wurde; Wheeling Pittsburgh Steel lehnte 1985 Erz- und Kohlelieferverträge ab und verhandelte sie zu niedrigeren Preisen neu, wodurch Cleveland-Cliffs und Hanna Mining zu erheblichen Gläubigern wurden. Continental Airlines nutzte 1983 den Antrag, um den Tarifvertrag zu beseitigen und die gewerkschaftliche Belegschaft durch nicht gewerkschaftliche Arbeit zu ersetzen; das wäre heute nicht mehr möglich.
+- Wegen der Fähigkeit, Verträge fast jeder Art abzulehnen, wird eine insolvente Firma nach der Reorganisation häufig zu einem Niedrigkosten-Wettbewerber: unprofitable teure Standorte werden geschlossen oder verkauft, über dem Markt liegende Mieten auf Marktniveau gesenkt und überbewertete Assets auf den Zeitwert abgeschrieben, was die künftigen Abschreibungen senkt.
 
 ## Unterschiedliche Quellenpositionen
 

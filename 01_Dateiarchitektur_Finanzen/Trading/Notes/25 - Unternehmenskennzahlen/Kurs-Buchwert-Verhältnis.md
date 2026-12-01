@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Kurs-Buchwert-Verhältnis
@@ -22,6 +22,8 @@ aktualisiert: 2026-11-29
 - Das unlevered Kurs-Buchwert-Verhältnis ist der Wert der Net operating assets geteilt durch die Net operating assets.
 - Das Markt-zu-Buchwert-Verhältnis setzt den Marktwert des Eigenkapitals ins Verhältnis zum buchhalterischen Buchwert der Assets und gilt locker als Maß der Billigkeit; die höchsten Verhältnisse sind die teuersten Growth-Firmen, die niedrigsten die billigsten Value-Firmen, und die Anlage in niedrige Verhältnisse heißt manchmal Value Investing.
 - Das Kurs-Buchwert-Verhältnis ist der Marktpreis je Aktie geteilt durch den aktuellen Buchwert des Eigenkapitals je Aktie, gleichwertig der Marktwert des Eigenkapitals geteilt durch den Buchwert des Eigenkapitals.
+- Der Buchwert ist die historische Bilanzierung des Eigenkapitals, also der Rest, nachdem die Verbindlichkeiten von den Assets abgezogen wurden.
+- Pro-forma-Finanzinformation passt Gewinn und Buchwert an eine jüngste oder vorgeschlagene Fusion, Rekapitalisierung, ein Tender Offer oder eine andere außerordentliche Transaktion an.
 
 ## Kernaussagen
 
@@ -300,6 +302,20 @@ aktualisiert: 2026-11-29
 - Der Zusammenhang mit der Eigenkapitalrendite sollte bei Finanzfirmen enger sein als bei anderen, weil der Buchwert des Eigenkapitals den Marktwert des in bestehenden Vermögenswerten investierten Eigenkapitals eher abbildet und die Eigenkapitalrendite weniger von Bilanzierungsentscheidungen verzerrt wird.
 - Bei gegebener Eigenkapitalrendite haben riskantere Banken ein niedrigeres Kurs-Buchwert-Verhältnis. Banken mit größerem Wachstumspotenzial haben bei sonst gleichen Fundamentaldaten ein höheres Verhältnis.
 - Ein Stand unter Buchwert ist ohne die Eigenkapitalrendite kein Kaufsignal. Viele der europäischen Banken unter Buchwert haben eine Eigenkapitalrendite unter 8 Prozent und niedriges erwartetes Wachstum.
+- Materielle Assets lassen sich genauer bewerten als immaterielle und geben größeren Schutz vor Verlust, weil sie gewöhnlich Wert in einer anderen Verwendung haben.
+- In einem breiten Wertrückgang sind Immobilien, die zu historischen Kosten bilanziert sind, vielleicht nicht mehr unterbewertet. Versteckte Assets können zu versteckten Verbindlichkeiten werden.
+- Graham hatte kein Interesse, 1 Dollar für 1 Dollar Wert zu zahlen, weil ein heute mit 1 Dollar bewertetes Geschäft bald 75 Cent oder 1,25 Dollar wert sein kann und er sich auch über den heutigen Wert irren konnte.
+- Der Buchwert ist die historische Verbuchung des Eigenkapitals. Vergangene Anschaffungskosten sind nicht notwendig der heutige Wert. Manchmal trifft er, oft liegt er weit daneben, sodass er als Bewertungsmaßstab wenig nützlich ist und nur eine Komponente einer vollständigeren Analyse sein sollte.
+- Umlaufvermögen liegt gewöhnlich nahe am Buchwert, bestimmte Vorräte veralten schnell. Anlagen können erheblich weniger wert sein als der Buchwert oder, wenn sie voll abgeschrieben sind oder Abschreibungen hinter sich haben, erheblich mehr.
+- Inflation, Technologie und Regulierung verschieben Assetwerte an der Historical-Cost-Rechnung vorbei. Alte Immobilien können viel mehr wert sein. Eine durch Umweltrecht unerschwingliche neue Raffinerie gibt alten Anlagen Knappheitswert. Alternde integrierte Stahlwerke können gegenüber Minimills veraltet sein und einen erheblich überzeichneten Buchwert tragen.
+- Abschreibungen sind willkürlich und können den Buchwert stark treffen. Ausgabe, Rückkauf und die Wahl von Purchase oder Pooling ändern ihn ebenfalls. Rekapitalisierungen der 1980er mit Kreditaufnahme und außerordentlicher Dividende senkten Buchwerte stark, manchmal unter null.
+- Zwei Firmen mit identischen materiellen Aktiva und Verbindlichkeiten können sehr verschiedene ausgewiesene Buchwerte haben.
+- Die Liquidationsanalyse passt am ehesten für ein unprofitables Geschäft, dessen Aktie deutlich unter dem Buchwert handelt.
+- Bei einer typischen Börseneinführung verwässert der Buchwert die Zeichner: Haben Insider 1 Million Aktien zu 1 Dollar gekauft und zeichnet das Publikum 1 Million neue Aktien zu 11 Dollar, stehen 2 Millionen Aktien und 12 Millionen Dollar Erlös, der Pro-forma-Buchwert beträgt 6 Dollar, und das Publikum ist um 5 Dollar je Aktie verwässert, 45 Prozent des Kaufpreises, während die Insider denselben Zufallsgewinn haben.
+- Eine Thrift-Conversion arbeitet anders: Bei 10 Millionen Dollar vorhandenem Nettovermögen und 1 Million neuen Aktien zu 10 Dollar wird der Erlös addiert, pro forma stehen 20 Millionen Dollar Eigenkapital und, weil es keine Altaktien gibt, 20 Dollar Nettovermögen je Aktie, sofort mehr als der eigene Beitrag.
+- Viele Thrifts sind weniger wert als der ausgewiesene Buchwert, und manche sind insolvent.
+- Der Buchwert ist bei Thrifts gewöhnlich eine niedrige Schätzung des Private-Market-Werts; die meisten Übernahmen erfolgen mit Aufschlag auf den Buchwert.
+- Neue Conversion-Aktien wurden häufig mit spürbarem Abschlag auf die Multiples anderer börsennotierter Thrifts ausgegeben.
 
 ## Funktionsweise
 
@@ -331,6 +347,7 @@ aktualisiert: 2026-11-29
 
 - Den ausgewiesenen Minderheitenanteil vom Firmenwert abzuziehen entfernt nicht den richtigen Anspruch, weil die Minderheiten den Buchwert und nicht den Marktwert zeigen.
 - Private Beteiligungen lassen sich mit dem Kurs-Buchwert-Verhältnis schätzen, zu dem börsennotierte Firmen desselben Geschäfts typischerweise handeln, angewendet auf den Buchwert der Beteiligung. Bei sehr vielen Beteiligungen kann ein Multiple auf den kumulierten Buchwert genügen.
+- Verkaufsregeln, die auf einem bestimmten Kurs-Buchwert-Verhältnis beruhen, ergeben keinen Sinn.
 
 ## Risiken und Grenzen
 
@@ -387,6 +404,17 @@ aktualisiert: 2026-11-29
 - Von 55 europäischen Banken im Mai 2011 notieren 37 unter Buchwert. Alpha Bank steht bei 0,42 mal Buchwert, 2,64 Prozent Eigenkapitalrendite, minus 46,30 Prozent erwartetem Wachstum und Beta 1,30.
 - Die Regression lautet Kurs-Buchwert gleich 0,712 plus 7,20 mal Eigenkapitalrendite plus 0,40 mal erwartetes Wachstum minus 0,42 mal Beta, R-Quadrat 42,7 Prozent, t-Statistiken 4,33, 5,51, 1,81 und 3,76. Alpha Bank kommt auf 0,17 und ist bei 0,42 kein Schnäppchen.
 - Goldman Sachs notierte im Mai 2011 mit 75,4 Milliarden Dollar Marktkapitalisierung knapp unter dem Buchwert des Eigenkapitals von 78,228 Milliarden Dollar. Das Excess-Return-Modell kommt auf 86,068 Milliarden Dollar Eigenkapitalwert.
+- Dr Pepper/Seven-Up, Inc. wird wegen der immateriellen Rezepturen mit einem hohen Multiple des materiellen Buchwerts bewertet. Geht mit diesen immateriellen Werten etwas schief, ist die Sicherheitsmarge recht niedrig.
+- Anfang 1987 notierte Telefonos de Mexico bis hinunter zu zehn Cent. Für 1988 wurden etwa fünfundsiebzig Cent Buchwert und fünfzehn Cent Jahresgewinn prognostiziert. Der Markt ließ den Buchwert völlig außer Acht und bewertete zu extrem niedrigen Multiples auf Gewinn und Cashflow.
+- In gedrückten Finanzmärkten handeln viele Aktien mit einem deutlichen Abschlag auf den Buchwert. Manche notieren unter dem Net Working Capital je Aktie, einige unter dem Netto-Cash je Aktie.
+- Esco hatte über 25 Dollar materiellen Buchwert je Aktie und über 15 Dollar Net-Net-Working-Capital. Bei 3 Dollar waren das 12 Prozent des materiellen Buchwerts. Ein Anstieg um 400 Prozent hätte die Aktie immer noch unter die Hälfte des materiellen Buchwerts gelassen.
+- Die meisten vergleichbaren Rüstungsfirmen handelten bei 60 bis 100 Prozent des Buchwerts und historisch erheblich darüber.
+- Das Doppelte des Kurses von 3 Dollar wäre 40 Prozent des Net-Net-Working-Capital und weniger als 25 Prozent des materiellen Buchwerts gewesen. 10 Dollar je Aktie waren auf Basis einer allmählichen Liquidation wahrscheinlich gerechtfertigt. Erlöse unter den 15 Dollar Net-Net je Aktie sind in einem Szenario, in dem bestehende Verträge auslaufen und kein Neugeschäft gesucht wird, schwer vorstellbar.
+- Der Buchwert von Becor Western betrug 12 Dollar je Aktie und bestand fast ganz aus Cash; nach dem Crash 1987 fiel die Aktie unter 10 Dollar, also unter Buchwert und unter das Cash in den Büchern.
+- Bei Kursen von 12 Dollar oder darunter war das Abwärtsrisiko bei Becor gering, und selbst bei Ablehnung der Fusion durch die Aktionäre erschien eine Liquidation ähnlich werthaltig.
+- Mehrere große Halter von Becor-Aktien erhöhten die Wahrscheinlichkeit, dass der innere Wert in irgendeiner Form realisiert würde.
+- Jamaica Savings Bank wurde zu nur 47 Prozent des Buchwerts angeboten, die Aktie lag deutlich unter dem materiellen Buchwert; der Pro-forma-Buchwert betrug 21,12 Dollar je Aktie und wäre nach einem Rückkauf zu zwei Dritteln des Buchwerts auf 25,00 Dollar gestiegen, ein Plus von 18 Prozent. Die materielle Kapitalquote vor der Conversion lag bei 13,5 Prozent.
+- InterTAN hatte einen Buchwert von etwa 15 Dollar und ein Net-Net-Working-Capital nach allen Schulden von rund 11 Dollar je Aktie und handelte bei 11 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

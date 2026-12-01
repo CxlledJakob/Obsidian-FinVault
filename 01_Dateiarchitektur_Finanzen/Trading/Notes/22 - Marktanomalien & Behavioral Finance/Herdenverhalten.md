@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Herdenverhalten
@@ -228,6 +228,77 @@ aktualisiert: 2026-11-29
 - Führen die Modelle zu ähnlichen Prognosen, versuchen die Investoren dieselben Papiere zur selben Zeit zu kaufen und treiben die Preise ohne jede fundamentale Nachricht nach oben.
 - Der Informationsgewinn aus einer größeren Analystenzahl wird dadurch geschmälert, dass die meisten Analysten nicht unabhängig handeln. Die Revisionen der erwarteten Gewinne sind über die Analysten hoch korreliert.
 - Analysten machen erhebliche Fehler bei der Gewinnprognose auch deshalb, weil sie dieselben Datenquellen nutzen, die falsch oder irreführend sein können.
+- Herden privater Anleger, die im Gleichschritt handeln, können die Kurse mancher Papiere auf verrückte Niveaus treiben, während andere ignoriert oder unsanft abgestoßen werden.
+- Spekulation geht mit der Menge und nicht gegen sie. Im Konsens liegt Trost, und die Mehrheit gewinnt Zuversicht aus ihrer schieren Zahl.
+- Die Verlockung des schnellen Geldes ist groß, und vielen Anlegern fällt es schwer, gegen die Menge zu handeln.
+- Der falsche Weg ist ein scheinbar müheloser Pfad, der den Trost des Konsenses bietet, und besteht darin, den Kräften nachzugeben, die die meisten Marktteilnehmer leiten.
+- Auf relative Performance ausgerichtete Anleger, schon auf kurzfristige Renditen fixiert, werden häufig von der jüngsten Marktmode als Quelle überlegener relativer Performance angezogen.
+- Das Handeln anderer Anleger und Spekulanten erzeugt oft unbeabsichtigt Gelegenheiten für Value-Investoren.
+- Der scheinbare Wert von Sammlerstücken beruht auf zirkulärem Denken: Menschen kaufen, weil andere kürzlich gekauft haben. Das treibt die Preise, zieht Publizität an und erzeugt die Illusion attraktiver Renditen. Solche Logik kann jederzeit scheitern.
+- Wenn Kaufen weiteres Kaufen und Verkaufen weiteres Verkaufen auslöst, müssen Anleger gegen die Neigung kämpfen, den Marktkräften zu kapitulieren.
+- Manche, eigentlich Spekulanten, sehen Mr. Market einen niedrigeren Preis setzen und verkaufen überstürzt, ohne die eigene Einschätzung des inneren Werts zu beachten. Andere sehen ihn die Preise heben und kaufen zum höheren Kurs, als wisse er mehr.
+- Mr. Market weiß nichts. Er ist das Ergebnis des gemeinsamen Handelns von Tausenden Käufern und Verkäufern, die nicht immer von Anlagegrundlagen motiviert sind.
+- Kurzfristig bestimmen Angebot und Nachfrage allein die Marktpreise. Viele große Verkäufer und wenige Käufer lassen die Preise fallen, manchmal über das Vernünftige hinaus. Ungleichgewichte entstehen aus Jahresend-Steuerverkäufen, einem institutionellen Ansturm aus einer Aktie mit enttäuschenden Gewinnen oder einem unangenehmen Gerücht.
+- Die vorherrschende Mentalität institutioneller Anleger ist Konsens, Groupthink. Mit der Menge zu handeln sichert annehmbare Mittelmäßigkeit; unabhängig zu handeln riskiert unannehmbare Unterperformance. Die kurzfristige relative Orientierung macht den Ausdruck institutioneller Anleger zu einem Widerspruch.
+- Weil Kunden häufig die schlechtesten Manager ersetzen und die Manager das fürchten, vermeiden die meisten, aus der Menge herauszustechen. Durchschnittliche Ergebnisse verlieren deutlich seltener Mandate als die schlechtesten. Mittelmäßige Performance gilt den meisten als annehmbar. Das Risiko von Fehlern, die Kunden kosten, wiegt gewöhnlich schwerer als die Chance, mit unkonventionellen Treffern neue Kunden zu gewinnen.
+- Relative-Performance-Anleger handeln als Spekulanten. Sie urteilen nicht darüber, ob einzelne Aktien und Anleihen absolut attraktiv sind, sondern raten, was andere tun werden, und versuchen, es zuerst zu tun. Die anderen raten zugleich, und die Aufgabe wird, das Raten der Rater zu raten.
+- Eine neuartige oder gegenläufige Idee trägt persönliches Risiko in der Firma zusätzlich zum Anlagerisiko. Irrtum kostet neben Geld auch Marketing und Karriere. Deshalb legen Institutionen selten unkonventionell an und halten voll oder zu hoch bewertete Papiere, bis ein Verkaufskonsens schon da ist. Zu lange zu halten ist gewöhnlich das kleinere mehrdimensionale Risiko als zu früh zu verkaufen.
+- Würden mehr Institutionen gute absolute statt relative Renditen anstreben, wäre der Markt weniger zur Überbewertung geneigt und Moden liefen seltener ins Extrem. Gekauft würde nur bei einer zwingenden Gelegenheit und nicht, um mit der Herde mitzuhalten.
+- Professionelle Verwalter fallen denselben Kräften zum Opfer wie Privatanleger: der gierigen Suche nach schnellem leichtem Gewinn, dem Trost des Konsenses und der Angst vor fallenden Kursen.
+- In den vorangegangenen Jahren ist die Summe, die von Leuten verwaltet wird, die die Fundamentaldaten der gehaltenen Anlagen wissentlich ignorieren, enorm gestiegen. Indexierung ist der wichtigste Ausfluss für Anleger, die an die Effizienzmarkthypothese und das Capital Asset Pricing Model glauben.
+- Das in indexierten Konten verwaltete Geld stieg von 1980 bis 1990 schätzungsweise von 10 Milliarden auf etwa 170 Milliarden Dollar. 90 Prozent davon waren auf Standard-&-Poor's-Portfolios indexiert. Weitere 100 Milliarden Dollar oder mehr gelten als closet-indexed, sie folgen dem S&P 500, ohne ihn genau abzubilden.
+- Der S&P hat den durchschnittlichen Aktienfonds der Lipper-Umfrage in 24 der vorangegangenen 31 Quartale geschlagen. Seit der zweiten Hälfte 1983 hat der S&P 500 den Wilshire 5000 in 23 von 29 Quartalen geschlagen, bei einer zusammengesetzten jährlichen Gesamtrendite von 12,7 Prozent gegen 10,7 Prozent.
+- Taktische Asset Allocation, die für einen Privatanleger als Spinnerei gegolten hätte, wurde eine populäre institutionelle Strategie.
+- Junk Bonds blieben trotz großer Anlegerverluste populär. Einzigartig waren Tempo und Ausmaß ihres Aufstiegs, ihr schädlicher Einfluss auf andere Papiere, Märkte und das Verhalten von Unternehmen und ihre anhaltende Beliebtheit angesichts der Verluste.
+- Sich selbst erfüllende Prophezeiungen trugen zu den erfolgreichen Junk-Bond-Erfahrungen der frühen bis mittleren 1980er bei. Frühe Anleger schnitten gut ab und ermutigten andere. Selbst schlechte Deals wurden von einer wachsenden Wirtschaft und höheren Unternehmensbewertungen gerettet und festigten die Vorstellung einer niedrigen Ausfallquote.
+- Die großen Häuser Morgan Stanley, First Boston und Goldman Sachs hatten Mitte der 1980er, wenn auch in geringerem Maß als Milken, umfangreiche eigene Kapazitäten für Underwriting, Vertrieb und Handel von Junk Bonds aufgebaut.
+- Eine Reihe von Wettbewerbern der Versicherer fühlte sich gezwungen, um GIC-Geschäft mitzubieten, trotz des Risikos, selbst Junk-Bond-Anleger zu werden.
+- Publikumsfonds-Manager kauften und hielten gelegentlich wacklige Junk Bonds entgegen ihrem eigenen besseren Urteil, weil sie der Vorgabe unterliegen, voll investiert zu sein.
+- Greshams Gesetz der Junk Bonds: Immer schlechtere Anleihen verdrängten die guten, weil die Mittel der höchsten ausgewiesenen Rendite folgten.
+- Value-Anleger zu sein heißt gewöhnlich, abseits der Menge zu stehen, konventionelle Weisheit infrage zu stellen und gegen den herrschenden Anlagewind zu gehen. Es kann sehr einsam sein.
+- Die meisten Marktteilnehmer fühlen sich gezwungen, ebenso häufig zu schlagen. Wahllose Privatanleger und beschränkte Institutionen können sich damit trösten, dass die meisten sich ebenso gezwungen fühlen. Viele Privatanleger können, wie Amateurspieler, einen guten Wurf nicht von einem wilden unterscheiden.
+- Heute glauben viele, das Risiko komme nicht vom Aktienbesitz, sondern davon, keine Aktien zu besitzen, und Aktien als Gruppe würden Anleihen oder Cash über die Zeit schlagen, so wie in der Vergangenheit. Indexierung ist eine Erscheinungsform dieser Ansicht, die dauernde Vollinvestition eine andere.
+- Als dieser Markt 1990 zusammenbrach, wurden Junk Bonds zum finanziellen Gegenstück von Kakerlaken-Motels: Man kam hinein, aber nicht wieder heraus. Bullische Annahmen wurden durch bärische ersetzt. Der Blick verschob sich von dem, was richtig laufen könnte, zu dem, was schiefgehen könnte, und die Kurse stürzten.
+- Neue Anlagemoden werden kommen und sich über die rationalen Grenzen der Innovation hinaus ausdehnen. Ebenso sicher wird keine Glocke läuten, die den Exzess ankündigt. Wer das Junk-Bond-Debakel studiert, kann diese Moden als das erkennen, was sie sind, und sie meiden.
+- Selbst bei den höchstkapitalisierten Papieren werden Anleger häufig durch Groupthink geblendet und erzeugen so Preisineffizienzen.
+- Gute relative Performance, besonders die kurzfristige, wird häufig entweder durch Nachahmung dessen gesucht, was andere tun, oder durch den Versuch zu erraten, was andere tun werden.
+- Relativ orientierte Anleger investieren in das gerade Beliebte, weil anders zu handeln die kurzfristigen Ergebnisse gefährden würde.
+- In der zweiten Hälfte der 1980er fanden Value Pretenders breite Anerkennung und erzielten hohe, sogar spektakuläre Renditen. Viele profitierten von den überhöhten Private-Market-Values jener Jahre. Kehrten die Unternehmensbewertungen 1990 auf historische Niveaus zurück, erlitten die meisten erhebliche Verluste.
+- Viele echte Value-Investoren gerieten Ende der 1980er in Ungnade, weil sie voll bewertete und überbewertete Papiere mieden, die die Pretenders als Schnäppchen ausgaben, und vorübergehend schlechter abschnitten. Die konservativsten wurden für übertriebene Vorsicht kritisiert, die sich 1990 als begründet erwies.
+- Value Investing ist seiner Natur nach konträr. Unbeliebte Papiere können unterbewertet sein, beliebte fast nie. Was die Herde kauft, ist definitionsgemäß in Mode, bereits auf optimistischen Erwartungen hochgeboten und kaum übersehener guter Wert.
+- Wert liegt eher in dem, was die Herde verkauft, nicht kennt oder ignoriert. Verkauft die Herde ein Papier, kann der Kurs weit über das Vernünftige hinaus fallen. Ignorierte, obskure oder neu geschaffene Papiere können ebenfalls unterbewertet sein oder werden.
+- Kontrarier liegen anfangs fast immer falsch und erleiden eine Zeit lang Buchverluste. Mitglieder der Herde liegen eine Weile nahezu immer richtig. Kontrarier können öfter und länger falsch liegen, weil Markttrends lange über jede vom inneren Wert gedeckte Grenze hinaus weiterlaufen.
+- Eine Gegenmeinung nützt nur, wenn die Mehrheitsmeinung den Ausgang oder die Chancen beeinflusst. Der Konsens, dass die Sonne morgen aufgeht, beeinflusst den Ausgang nicht.
+- Strömt die Herde in Aktien der häuslichen Pflege und senkt durch höhere Kurse die verfügbaren Renditen, hat sie das Chance-Risiko-Verhältnis zu Gunsten der Kontrarier verschoben.
+- Value Investing ist von Natur aus konträr: unpopuläre Papiere können unterbewertet sein, populäre fast nie.
+- Was die Herde kauft, ist definitionsgemäß in Mode; solche Papiere sind auf Basis optimistischer Erwartungen bereits hochgeboten und stellen kaum übersehenen Wert dar.
+- Wert liegt eher in dem, was die Herde verkauft, nicht kennt oder ignoriert; beim Verkauf kann der Kurs weit über das Vernünftige hinaus fallen.
+- Ignorierte, obskure oder neu geschaffene Papiere können ebenso unterbewertet sein oder werden.
+- Contrarians können nie sicher sein, ob oder wann sie recht behalten; gegen die Menge liegen sie anfangs fast immer falsch und erleiden voraussichtlich eine Zeit lang Buchverluste, während die Herde eine Weile fast immer richtig liegt.
+- Contrarians können öfter und länger falschliegen, weil Trends weit über die vom inneren Wert gesetzten Grenzen hinauslaufen.
+- Eine Gegenmeinung nützt nicht immer: Beeinflusst die verbreitete Meinung den Ausgang nicht, bringt Schwimmen gegen den Strom nichts; der Konsens, dass morgen die Sonne aufgeht, ändert das Ergebnis nicht.
+- Beeinflusst die Mehrheitsmeinung den Ausgang oder die Odds, lässt sich die Gegenmeinung nutzen.
+- Die Herdenmentalität der Anleger kann alle Firmen einer unpopulären Branche, so verschieden sie sind, mit demselben Pinsel teeren; so geschah es den Thrifts.
+- Wird ein Spezialfeld populär, bieten die Zuflüsse die Preise hoch und erzeugen eine sich teilweise selbst erfüllende Prophezeiung; folgen schlechte Ergebnisse, erzwingen die Abzüge Verkauf und drücken die Preise weiter, bis das heiße Geld geht.
+- Viele Empfänger von Spin-off-Aktien verkaufen schnell, oft aus denselben Gründen, aus denen die Mutter die Tochter abgab: sie wissen wenig über das Geschäft, große Institutionen finden das neue Gebilde zu klein, und Indexfonds verkaufen unabhängig vom Preis, wenn der Spin-off nicht in ihrem Index ist.
+- Wenn Spin-off-Aktien auf den Markt geworfen werden, wissen die Verkäufer nicht mehr als die Käufer, sondern deutlich weniger.
+- Anleger haben den Papieren finanziell angeschlagener Firmen traditionell ein Stigma angehängt und sie als höchst riskant und unklug angesehen; weil die meisten sie weder analysieren können noch wollen, entstehen Value-Gelegenheiten.
+- Außer in kurzen Phasen, in denen Thrifts bei Privatanlegern populär waren, wurde das Feld praktisch ignoriert.
+- Wegen des Stigmas der Insolvenz, der unsicheren Ausgänge finanzieller Not und der analytischen Komplexität kaufen oder halten nur wenige Anleger diese Papiere; die Gelegenheiten entstehen weitgehend aus dem unökonomischen Verhalten anderer.
+- Wird ein solches Feld populär, wie die Anlage in angeschlagenen Papieren Anfang 1991, müssen Anleger darauf achten, nicht zu viel zu zahlen.
+- In der ersten Phase nach dem Chapter-11-Antrag ist der Markt für die Papiere des Schuldners in Unordnung, und viele Halter müssen unabhängig vom Preis verkaufen.
+- Die Nähe zum Markt birgt die Tendenz, sich von der jüngsten Kursbewegung mitreißen zu lassen und mit der Herde statt gegen sie zu gehen; wer diesem Impuls nicht widerstehen kann, sollte den engen Marktkontakt meiden und das anzulegende Vermögen einem Profi übergeben.
+- Liquidität hängt eng mit der Anlagemode zusammen: In einer Panik kann die Liquidität, die im Aufschwung meilenweit schien, nur zolltief gewesen sein, und Papiere, die in Mode in hohem Volumen handelten, handeln kaum noch, wenn sie aus der Mode geraten.
+- Es ist ironisch, dass viele der Junk-Bond-Manager und -Analysten von gestern die heutigen Akteure in finanziell angeschlagenen und insolventen Papieren sind.
+- Es besteht die Neigung, sich von der jüngsten Marktbewegung mitreißen zu lassen und mit der Herde statt gegen sie zu gehen.
+- Die Angst vor Mittelabflüssen nach schlechter relativer Performance erzeugt bei den Managern offener Fonds erheblichen Druck, mit der Anlageherde mitzugehen.
+- Fondsorganisationen verdienen an Verwaltungsgebühren in Prozent der verwalteten Mittel; die Gebühren hängen nicht unmittelbar vom Ergebnis ab.
+- Offene Fonds ziehen Mittel an und verlieren sie entsprechend den jüngsten Ergebnissen, und viele Manager nehmen am kurzfristigen Rennen um relative Performance teil.
+- Viele hoch spezialisierte Fonds, etwa für Biotechnologie, Umwelt oder die Dritte Welt, wurden gegründet, um das Interesse an der jüngsten Marktmode auszunutzen.
+- Marketingorganisationen haben die Begeisterung angefacht, mit Fondsgeschäften im Einzelhandel, stündlicher Preisstellung und telefonischem Umschichten, und sie halten Fondsbriefe und Switching-Dienste nicht ab.
+- Viele Anleger wählen Manager wie Pferde auf der Rennbahn: sie sehen, wer zuletzt gut gelaufen ist, und setzen auf ihn.
+- Es gibt Zyklen der Anlagemode; verschiedene Ansätze kommen in Mode und wieder heraus, parallel zu den jüngsten Ergebnissen ihrer Anwender.
+- Hat ein Manager mit gutem Langfristergebnis zuletzt schwach abgeschnitten, kann er auf einem Gebiet tätig sein, das vorübergehend aus der Mode ist.
 
 ## Funktionsweise
 
@@ -245,6 +316,7 @@ aktualisiert: 2026-11-29
 - Sie können Portfolios wählen, die übermäßig nahe an der Benchmark liegen, etwa am S&P 500, um das Risiko zu mindern, diese Benchmark zu untertreffen.
 - Sie können zuletzt gut gelaufene Aktien künstlich ins Portfolio nehmen und zuletzt schlecht gelaufene verkaufen, damit die Berichte zum Jahresende gut aussehen; für Pensionsfondsmanager gibt es Evidenz für solches Window-Dressing (Lakonishok et al. 1991).
 - Im Einklang mit diesen kostspieligen Verzerrungen unterperformen Pensions- und Publikumsfondsmanager im Durchschnitt passive Strategien (Ippolito 1989, Lakonishok et al. 1992) und können in manchen Lagen selbst die maßgeblichen Noise Trader sein.
+- Institutionelle Anleger handeln häufig wie schwerfällige Kolosse: Sie treten manche Papiere auf große Abschläge zum zugrunde liegenden Wert herunter und ignorieren andere oder verbieten sich, sie zu kaufen. Was sie beschließen zu kaufen, kaufen sie mit Wucht; viele dieser Favoriten werden deutlich überbewertet und schaffen Verkaufs- und vielleicht Leerverkaufsgelegenheiten.
 
 ## Voraussetzungen
 
@@ -260,6 +332,10 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- Institutionen dominieren den Handel an den Finanzmärkten. Anleger, die das institutionelle Verhalten nicht verstehen, werden voraussichtlich immer wieder überrollt.
+- Reichliche Gelegenheiten können in den Papieren liegen, die die meisten institutionellen Anleger von vornherein ausschließen. Die Krümel der Anlage-Elefanten durchzugehen kann sich lohnen.
+- Indexfonds-Manager haben die Abschlüsse der Firmen, in die sie investieren, möglicherweise nie gelesen und wissen vielleicht nicht, in welchem Geschäft diese Firmen stehen. In einem Proxy Fight ist es ihnen gleichgültig, wer gewinnt, obwohl der Ausgang für die Kunden finanziell erheblich sein kann.
+- Wer indexiert, hat implizit die Überzeugung ausgedrückt, die eigene Stimme im Proxy Fight könne ohnehin keinen vorhersehbaren finanziellen Unterschied machen. Selbst wenn Indexierer wertmaximierend stimmen wollten, wüssten sie typischerweise nicht, welche Seite das wäre.
 
 ## Beispiele
 
@@ -278,6 +354,35 @@ aktualisiert: 2026-11-29
 - Ende 2011 kamen 61 Prozent der weltweiten Hedgefonds-Anlagen aus institutionellen Quellen.
 - Das Hedgefonds-Vermögen wuchs von 60 Milliarden Dollar 1990 auf 200 Milliarden Dollar 1999 und auf mehr als 2,7 Billionen Dollar im ersten Quartal 2014.
 - Bhardwaj, Gorton und Rouwenhorst (2013) führen das anhaltende Interesse an Managed Futures darauf zurück, dass die schlechte Performance der Anleger nicht allgemein bekannt ist.
+- Im Juni 1989 notierte der Spain Fund bei 92 Prozent des NAV, einem Abschlag von 8 Prozent. Drei Monate später handelten die Anteile bei mehr als 260 Prozent des NAV und blieben bis Februar 1990 bei mehr als dem Doppelten. Im Spätsommer 1990 näherte sich der Kurs wieder dem NAV, der etwas niedriger lag als ein Jahr zuvor. Mehrere andere Länderfonds machten ähnliche Schwankungen durch.
+- Die Begeisterung für Länderfonds wurde vom Zusammenbruch des Kommunismus und der Demokratisierung Osteuropas gestützt. Fonds entstanden für Orte wie Österreich, Brasilien, Irland, Thailand und die Türkei. Monate nach dem Emissionshöhepunkt fiel der Irak in Kuwait ein, der Ölpreis stieg scharf, Rezessionsängste wuchsen, und die Aktienmärkte stürzten weltweit. Neu bärische Anleger warfen die Fonds ab, bis praktisch alle spürbar unter dem NAV lagen.
+- Der periodische Boom geschlossener Fonds ist ein Barometer der Stimmung: Neue Emissionen gibt es reichlich, wenn Anleger optimistisch sind und die Märkte steigen. Die Wall Street zwingt niemanden zum Kauf und steht bereit, ein praktisch unbegrenztes Angebot auszugeben, begrenzt nur durch die Leichtgläubigkeit der Käufer. Auf den Boom folgt ein Bust. Underwriter und manchmal Schnäppchenjäger verdienen; wer beim Börsengang oder später mit großem Aufschlag zum NAV kauft, verliert.
+- In den 1980ern standen Energie, Technologie, Biotechnologie, Glücksspiel, Warehouse-Shopping und Rüstung jeweils eine Zeit im Rampenlicht. Früher Erfolg zog Scharen von Anlegern an, Börsengänge folgten, und oft entstanden geschlossene Fonds. Die Gewinne der Wall Street blieben, nachdem die Begeisterung vergangen war.
+- Spät in den 1980ern entstand schnell ein Nifty Fifty, mehrere Dutzend institutionelle Favoriten zu deutlich höheren Multiples als der Rest des Marktes. Fast alles wurde zur Franchise erklärt, auch Silk Greenhouse und TCBY, die Anfang des Jahrzehnts kaum existierten.
+- Ist eine Branche in Mode, treiben die Käufer die Preise und rechtfertigen damit die Begeisterung. Am Gipfel werden dieselben Käufer zu Verkäufern und verschärfen das Überangebot.
+- Milken hatte Legionen treuer Anhänger, von denen er vielen geholfen hatte, unglaublich reich zu werden. Analysten, Kollegen, Akademiker und viele Medien malten die großen Striche der Rettungsgeschichte, obwohl nur ein kleiner Teil der Emittenten dazu passte.
+- Die Ratingagenturen gaben der Senior-Tranche der CBOs ein Investment-Grade-Rating. Die Käufer dieser Tranche opferten Bonität für ein paar Basispunkte Mehrverzinsung.
+- Die Überbewertung von Junk Bonds erlaubte viele Übernahmen zu überhöhten Bewertungen. Die Überschussgewinne der Aktionäre der übernommenen Firmen waren ungefähr gleich den Verlusten, die die Käufer dieses Junk schließlich erlitten.
+- Cash, das Aktienanleger aus junkfinanzierten Akquisitionen erhielten, floss an den Aktienmarkt zurück und bot die Kurse noch unabhängiger Firmen hoch. Die Marktpreise in Arbitrage, Umtauschangeboten und Reorganisationen wurden alle von den überhöhten Bewertungen beeinflusst. Selbst wer keine Junk Bonds hielt, entkam ihrem Einfluss nur schwer ganz.
+- Telefonos de Mexico stieg von Preisen bis zu zehn Cent Anfang 1987 auf über 3,25 Dollar Anfang 1991 und wurde vom Außenseiter zum institutionellen Favoriten. Die Haupterklärung war ein höheres Multiple aus einem Wandel der Anlegerpsychologie.
+- In gedrückten Märkten sind manche Papiere so unbeliebt, dass man sie nicht verschenken kann. Compaq fiel vom 6. März 1991 bei 72 auf einen Schlusskurs von 36 am 14. Mai, als die hohen Gewinnerwartungen nicht eintraten. Solche Papiere ohne Sicherheitsmarge heißen manchmal Torpedo-Aktien.
+- 1983 ignorierten oder verrissen Anleger Nabisco, sodass die Aktie mit Abschlag zu anderen Lebensmittelkonzernen handelte und eine Kaufgelegenheit entstand.
+- Viele Emerson-Aktionäre verkauften ihre kleinen Esco-Stücke schnell. Der Spin-off war zu Marktpreisen nur fünfzehn Cent je Emerson-Aktie wert, die selbst um 40 Dollar notierte. Anfang 1991 ließ der Verkaufsdruck aus dem Spin-off nach, Rüstungsaktien erholten sich, und Esco stieg auf über 8 Dollar.
+- Viele institutionelle Anleger werden zu großen Verkäufern von Papieren in Risk-Arbitrage-Transaktionen, weil ihr Auftrag laufende Geschäfte sind und nicht die Spekulation auf Übernahmen. Der Verkaufsdruck drückt die Kurse.
+- Institutionelle Anleger sind häufig unwillig, niedrigpreisige Papiere zu kaufen oder zu halten. Nahezu niemand an der Wall Street verfolgt kleine, eng gehaltene und selten gehandelte Firmen.
+- Drängte die Herde in Home-Health-Care-Aktien, bot sie die Kurse hoch und senkte die verfügbaren Renditen; Contrarians konnten mit zu ihren Gunsten verzerrten Odds dagegen wetten.
+- 1983 wurde Nabisco ignoriert oder verrissen und handelte mit Abschlag zu anderen Lebensmittelkonzernen, wodurch das Chance-Risiko-Verhältnis günstiger wurde.
+- Die meisten Aktienanleger wollen oder müssen Anteile an fortgeführten Geschäften halten; Firmen in Liquidation sind das Gegenteil, selbst manche Risk-Arbitrageure meiden sie als zu unsicher oder langwierig, abschätzig Cigar-Butt-Investing genannt.
+- Weil andere Liquidationen verachten und meiden, können sie für Value-Investoren besonders attraktiv sein.
+- Die Anteile des City Investing Liquidating Trust wurden von den meisten Käufern ignoriert und in hohem Volumen zu etwa 3 Dollar gehandelt, deutlich unter dem inneren Wert.
+- Enttäuschte City-Investing-Anleger warfen die Trust-Anteile ab; Käufer, die City nur wegen des Home-Insurance-Spin-offs gehalten hatten, verkauften die Anteile bei Erhalt; der Stückpreis lag unter der Mindestpreisschwelle vieler Institutionen.
+- Nach dem Home-Insurance-Spin-off wurde der Trust von der New York Stock Exchange genommen und handelte nur noch im Pink-Sheet-Markt ohne Tickersymbol; Kurse waren online und in den meisten Zeitungen nicht zu bekommen, was weiteren Verkauf auslöste und Käufer abschreckte.
+- Die große Mehrheit der institutionellen Tandy-Aktionäre warf die 1986 ausgegliederten InterTAN-Aktien ab; Wellen institutionellen Verkaufs erzeugten ein vorübergehendes Ungleichgewicht, und Value-Investoren konnten große Positionen zu attraktiven Preisen aufbauen.
+- Bis 1989 hatten Wall-Street-Analysten, die InterTAN ignoriert hatten, die Aktie plötzlich ins Herz geschlossen, die Anleger sorgten sich nicht mehr darum, was schiefgehen könnte, sondern was gutgehen könnte, und der Kurs erreichte in jenem Jahr ein Hoch von 62 3/4.
+- Der Sturz von Harcourt Brace Jovanovich erklärt sich nur aus dem Zerbrechen der Wahrnehmung als gutes Junk: Sobald die ernste Überverschuldung klar war, setzte breiter Verkauf ein, und die gesamte Marktkapitalisierung aus Schuld und Eigenkapital fiel bis zum 31. Januar 1990 auf 1 Milliarde Dollar, mehr als zwei Drittel unter der vier Monate zuvor implizierten Kapitalisierung.
+- Unkundige Anleger haben viel Geld verloren, indem sie die überteuerten Stammaktien insolventer Firmen kauften, selbst nachdem die ungünstigen Bedingungen des Reorganisationsplans weit bekannt waren.
+- Vielleicht war Michael Milken nicht verrückt, sondern nur gierig, als er die Gelegenheit in angeschlagenen und insolventen Papieren auf neu emittierte Papiere extrapolierte, die er selbst platzierte.
+- Japanische Finanzinstitute hielten die Sicht, der Aktienmarkt werde indirekt vom Staat kontrolliert und nicht notwendig von den Fundamentaldaten begrenzt, und verkauften Puts im Vertrauen darauf, dass der Markt weiter steige.
 
 ## Unterschiedliche Quellenpositionen
 

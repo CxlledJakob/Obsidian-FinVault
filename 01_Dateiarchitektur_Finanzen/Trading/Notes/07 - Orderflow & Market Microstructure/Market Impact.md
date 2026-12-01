@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Market Impact
@@ -70,6 +70,8 @@ aktualisiert: 2026-11-29
 - Bei dünn gehandelten Verliereraktien können schon kleine Trades den Preis verändern und einen höheren Kaufpreis oder einen niedrigeren Verkaufspreis erzeugen.
 - Mehrere Studien schließen, dass Blocktransaktionen die Preise beeinflussen.
 - Zum Preiseinfluss gehören neben Ausführungsgebühren und Bid-Ask-Spreads die Preisänderungen, die der eigene Handel auslöst; ein vollständiger Test berücksichtigt sie, bevor er über eine Strategie urteilt.
+- Große Summen lassen sich nicht augenblicklich zwischen Aktien- und Anleihenmarkt umschichten, ohne die Märkte zu bewegen und erhebliche Transaktionskosten zu verursachen.
+- Käufe von Small-Cap-Indexfonds treiben die Kurse nach oben, Verkäufe bei Rückgaben drücken sie nach unten. Window Dressing verschärft Kursbewegungen in beide Richtungen.
 
 ## Funktionsweise
 
@@ -104,6 +106,11 @@ aktualisiert: 2026-11-29
 - Nick Leeson konnte die Positionen, die Barings zu Fall brachten, nicht auflösen, ohne den Markt gegen den eigenen Kauf und Verkauf zu bewegen.
 - Die Histogramme von Kyles, Amihuds und Hasbroucks Lambdas sind auf E-mini-S&P-500-Futures geschätzt.
 - Die mittleren abnormalen Ankündigungsrenditen, Überschuss über die wertgewichtete CRSP-Marktrendite, steigen von 2,32 Prozent 1976 bis 1980 über 2,70 Prozent 1981 bis 1985 und 4,25 Prozent 1986 bis 1990 auf 4,87 Prozent 1991 bis 1996; der Anteil positiver Werte steigt von 85 auf 100 Prozent.
+- Am 24. Oktober 1989 entschied der Computer von Renaissance Investment Management, rund 1 Milliarde Dollar aus US-Schatzwechseln in den Aktienmarkt zu schwenken. In praktisch jeder der sechzig gekauften Aktien kam es zu einem starken Kursanstieg.
+- Elf der zwanzig größten prozentualen Gewinner an der NYSE an diesem Tag waren Renaissance-Ziele. Die Aktien stiegen nicht wegen der Geschäftsgrundlagen, sondern weil der Computer darauf bestand, Aktien im Wert von 1 Milliarde Dollar bis 16 Uhr zu erwerben.
+- Die Broker waren angewiesen, so zu kaufen, dass der Durchschnittskaufpreis jeder Aktie unter dem Tagesschluss lag. Ein Broker mit dieser Auflage drängt spät am Tag in den Markt und macht den Schlusskurs leicht zum Tageshoch.
+- Am 19. Oktober 1987 trieb der Verkauf der Portfolio-Versicherer die Aktienindex-Futures bis zu 10 Prozent unter die Aktienkurse. Arbitrageure kauften die Futures und verkauften die Aktien, und dieser Verkauf trieb die Aktienkurse noch tiefer.
+- Aktien, die in den S&P 500 aufgenommen werden, schlugen den Markt nach Barron's in der ersten Woche nach der Aufnahme um fast 4 Prozent. Bei Blockbuster stieg die Marktkapitalisierung am Aufnahmetag um über 155 Millionen Dollar oder 9,1 Prozent, ohne fundamentale Änderung.
 
 ## Unterschiedliche Quellenpositionen
 

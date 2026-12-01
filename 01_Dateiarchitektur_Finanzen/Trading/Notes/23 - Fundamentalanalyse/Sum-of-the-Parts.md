@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Sum-of-the-Parts
@@ -43,6 +43,16 @@ aktualisiert: 2026-11-29
 - Undurchsichtige Beteiligungsstrukturen, die nicht erklärt werden, führen oft dazu, dass der Marktwert die versteckten Bestände untertreibt. Abhilfe: Strukturen vereinfachen, private und öffentliche Beteiligungen offenlegen, auch schlechte Nachrichten berichten, oder die Beteiligungen verkaufen oder abspalten.
 - Immobilieninvestoren, die Objekte als ertragsbringende Anlagen kaufen, werden am einfachsten bewertet, indem jedes gehaltene Objekt einzeln bewertet und die Werte addiert werden.
 - Auf diese Summe kann ein Aufschlag kommen, wenn das Unternehmen wiederholt gezeigt hat, dass es unterbewertete Objekte kaufen kann.
+- Der Breakup Value, eine Variante der Liquidationsanalyse, setzt jeden Bestandteil eines Geschäfts zu seiner höchsten Bewertung an, ob als Teil eines Going Concern oder nicht.
+- Selbst wenn ein laufendes Geschäft zerlegt wird, werden viele Teile nicht wirklich liquidiert, sondern intakt als operative Einheiten verkauft. Die meisten angekündigten Unternehmensliquidationen sind in Wahrheit Breakups. Der Going-Concern-Wert wird erhalten, sobald er den Liquidationswert übersteigt.
+- Der Liquidationswert ist eine konservative Taxierung, die nur materielle Assets ansetzt und Immaterielles wie den Going-Concern-Wert auslässt. Er ist in der Regel der Worst Case, weil die Assets als Teil eines laufenden Geschäfts typischerweise mehr wert sind.
+- Der Börsenwert schätzt den Preis, zu dem ein Unternehmen oder seine getrennt betrachteten Töchter am Aktienmarkt handeln würden. Bei einer Beteiligung an einer fachfremden Tochter oder einem Joint Venture treten neben NPV, Private-Market-Value und Liquidationswert auch die Börsenbewertungen vergleichbarer Geschäfte.
+- Die Markteinschätzung einer Branche, etwa das Achtfache des Vorsteuer-Cashflows bei Zeitungen, hilft, den nahen Handelspreis einer Tochter zu schätzen, die an die Aktionäre eines Konzerns abgespalten werden soll. Daraus den Wert jedes Unternehmens der Branche abzuleiten wäre zirkulär.
+- Liquidation oder Breakup ist ein Katalysator, der den inneren Unternehmenswert realisiert.
+- Eine Firma mit nur einer profitablen Sparte zieht den Verkauf einer Liquidation vor, um die Doppelbesteuerung auf Gesellschafts- und Anteilseignerebene zu vermeiden.
+- Eine Firma mit verschiedenen Geschäftsfeldern kann in der Liquidation oder Zerschlagung den wertmaximierenden Weg sehen, besonders wenn der Prozess einen Verlust auslöst, der eine Steuererstattung bringt.
+- Einige der attraktivsten Unternehmensliquidationen des vorangegangenen Jahrzehnts betrafen die Zerschlagung von Konglomeraten und Investmentgesellschaften.
+- Die geordnete Veräußerung oder Liquidation realisiert den Wert vollständig; Spin-offs, Rückkäufe, Rekapitalisierungen und größere Asset-Verkäufe gewöhnlich nur teilweise.
 
 ## Funktionsweise
 
@@ -94,6 +104,12 @@ aktualisiert: 2026-11-29
 - Gulf Oil: unentwickelte Reserven 13.306 Millionen plus Förderung im Bestand 5.066 Millionen gleich Firmenwert 18.372 Millionen Dollar, minus Schulden 9.900 Millionen gleich Eigenkapital 8.472 Millionen, 51,25 Dollar je Aktie gegen 70 Dollar Markt.
 - Secure Mail: 111,54 Millionen Dollar Discounted Cashflow plus 56,30 Millionen Expansionsoption.
 - Der Discounted Cashflow unterschätzt Rohstofffirmen am stärksten, wenn ein hoher Wertanteil aus unentwickelten Reserven stammt und die Preisvolatilität des Rohstoffs hoch ist.
+- Mitte 1990 setzte der Schaefer Value Trust, ein Closed-End-Fonds, eine Abstimmung über die Liquidation an. Der maßgebliche Liquidationswert war der Börsenwert, also der Erlös, den die Bestände bei sofortigem Verkauf am Aktienmarkt gebracht hätten. Keine andere Methode wäre angemessen gewesen. Bei einem Closed-End-Fonds ist der Börsenwert oft die einzige relevante Methode.
+- City Investing war ein Konglomerat; die wertvollste Tochter Home Insurance war besonders schwer zu bewerten, der Verkauf scheiterte, sie wurde an die Aktionäre ausgegliedert, und der Rest kam in den City Investing Liquidating Trust.
+- Der Trust war ein Sammelsurium von Assets; die konservative Wertermittlung lag bei 5,02 Dollar je Anteil, und die Pace-Beteiligung aus dem KKR-Kauf von Rheem, Uarco und World Color Press im Dezember 1984 war fast sicher mehr wert als die historischen Kosten.
+- Etwa die Hälfte des City-Werts bestand aus liquiden Assets und marktgängigen Wertpapieren.
+- Consolidated Oil and Gas brachte 1984 die Tochter Princeville Development per Bezugsrecht an die Börse, um hawaiianische Immobilien vom überverschuldeten Energiegeschäft zu trennen und ihren Wert in den Händen der Aktionäre zu halten; der Ausgabepreis von 3,25 Dollar war laut Prospekt willkürlich und lag deutlich unter den Anschaffungskosten von Consolidated.
+- Becor verkaufte das Luftfahrtgeschäft für 109,3 Millionen Dollar in bar und behielt 185 Millionen Dollar Cash, über 11 Dollar je Aktie, bei nur 30 Millionen Dollar Schulden, plus das unprofitable, aber an Assets reiche Bergbaumaschinengeschäft Bucyrus-Erie.
 
 ## Unterschiedliche Quellenpositionen
 

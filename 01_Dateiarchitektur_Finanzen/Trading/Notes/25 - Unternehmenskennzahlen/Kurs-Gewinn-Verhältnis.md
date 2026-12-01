@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Kurs-Gewinn-Verhältnis
@@ -24,6 +24,7 @@ aktualisiert: 2026-11-29
 - Das Trailing-Kurs-Gewinn-Verhältnis ist der Kurs je Aktie geteilt durch den jüngsten Jahresgewinn je Aktie. Das rollierende Verhältnis teilt durch die Summe der Gewinne je Aktie der jüngsten vier Quartale.
 - Das Forward enterprise Kurs-Gewinn-Verhältnis ist der Wert der Operationen geteilt durch den Forward operating income.
 - Das Kurs-Gewinn-Verhältnis ist der Marktpreis je Aktie geteilt durch den Gewinn je Aktie. Es ist das am weitesten verbreitete und am meisten missbrauchte Multiple. Seine Einfachheit macht es attraktiv, von der Bepreisung von Börsengängen bis zum Urteil über den relativen Wert, aber der Bezug zu den Fundamentaldaten wird oft ignoriert.
+- Der Gewinn je Aktie ist der Nachsteuergewinn einer Firma geteilt durch die Gesamtzahl der ausstehenden Aktien.
 
 ## Kernaussagen
 
@@ -375,6 +376,9 @@ aktualisiert: 2026-11-29
 - Eine Strategie, die höheres Wachstum und ein höheres Kurs-Gewinn-Verhältnis durch Zukauf erkaufen will, scheitert, wenn mehr als der faire Wert gezahlt wird: Dalton erhöht nach dem Kauf von Lube & Auto sein Kurs-Gewinn-Verhältnis, der Aktienkurs fällt aber, sobald der Preis 4.020,91 Dollar übersteigt.
 - Steigt der Gewinn je Aktie durch eine akkrete Übernahme, kann das Kurs-Gewinn-Verhältnis zugleich sinken, und der Kurs kann je nach Kaufpreis höher oder niedriger liegen.
 - Das Kurs-Gewinn-Verhältnis gehört zu den Multiples, mit denen Übernahmepreise über Vergleichsfirmen gerechtfertigt werden, neben Kurs-Cashflow-, Kurs-Buchwert- und Kurs-Umsatz-Verhältnissen; die Wahl lässt sich an die gewünschte Schlussfolgerung anpassen.
+- Der Gewinn je Aktie ist historisch der häufigste Bewertungsmaßstab und zugleich ungenau, manipulationsanfällig und nahezu unmöglich zu prognostizieren. Er misst nicht den Cash des Geschäfts.
+- Goodwill-Abschreibung kann das KGV über einen künstlich gedrückten Gewinn zu hoch erscheinen lassen. Einmalige Gewinne können es über nicht nachhaltige Ergebnisse zu niedrig erscheinen lassen und sollten ignoriert werden.
+- Aktien sollten nicht wegen einer hohen Dividendenrendite gekauft werden. Oft ist die hohe Rendite die Folge eines gefallenen Kurses, und die gehaltene Ausschüttung schwächt eine strauchelnde Firma. Die Dividende kann eine Kapitalrückzahlung sein.
 
 ## Funktionsweise
 
@@ -417,6 +421,8 @@ aktualisiert: 2026-11-29
 - Vergleicht man Stahlfirmen über das Kurs-Gewinn-Verhältnis und hat eine Firma wegen eines Streiks sehr niedrige Gewinne ausgewiesen, wirkt sie ohne Normalisierung gegenüber der Branche überbewertet, weil der Kurs bereits erwartet, dass die Arbeitskonflikte vorbei sind.
 - In einer Rezession lässt sich für viele Verlustfirmen der Branche kein Kurs-Gewinn-Verhältnis rechnen. Normalisierte Gewinne ergeben Multiples, die den wahren Wert verlässlicher messen.
 - Dieselbe Rezession trifft die Gewinne der Autofirmen je nach operativem und finanziellem Hebel sehr unterschiedlich stark, deshalb bleibt die Normalisierung nötig, auch wenn die ganze Branche betroffen ist.
+- Bei Thrifts sind Gewinne um einmalige Posten zu bereinigen, und Erträge aus der wiederkehrenden Zinsspanne sind weit wertvoller als einmalige Gewinne oder volatile Erträge aus Kreditvergabegebühren.
+- Verkaufsregeln, die auf einem bestimmten Kurs-Gewinn-Verhältnis beruhen, ergeben keinen Sinn.
 
 ## Risiken und Grenzen
 
@@ -507,9 +513,19 @@ aktualisiert: 2026-11-29
 - Aon hat ein Kurs-Gewinn-Verhältnis von 21,94 bei 23,90 Prozent Ausschüttung, 9,38 Prozent Eigenkapitalrendite, 7,50 Prozent erwartetem Wachstum und Beta 0,61. Der Text nennt ein prognostiziertes Verhältnis von 13,44 und wertet Aon als überbewertet.
 - JPMorgan Chase, Sektor-Kurs-Gewinn-Verhältnisse auf den Gewinn 2010: Investmentbanken 12,15, große Finanzdienstleister für Retail und Kreditkarten je 14,8, Geschäftsbanken 10,8, Fondsgesellschaften 15,67, Private-Equity-Firmen 8,08. Die Summe der so bewerteten Eigenkapitalwerte ist 219,865 Milliarden Dollar gegen 168,29 Milliarden Marktkapitalisierung.
 - Der faire Marktwert von Lube & Auto ist 4.020,91 Millionen, bei 20 Prozent Cashflow-Wachstum über fünf Jahre gegen 10 Prozent bei Dalton. Zahlt Dalton mehr, fällt der eigene Aktienkurs, obwohl die Kombination schneller wächst und das Kurs-Gewinn-Verhältnis von Dalton steigt.
+- Esco notierte bei 3 Dollar nur beim Dreifachen des Gewinns, wenn man die Goodwill-Abschreibung und die Sonderbelastung von 7,4 Millionen Dollar ignoriert.
+- Leicht das Doppelte von 3 Dollar wäre nur das Sechsfache der bereinigten Gewinne gewesen.
+- Die meisten Rüstungsfirmen handelten beim Vier- bis Sechsfachen des Gewinns. Alliant Techsystems handelte beim Zweifachen der geschätzten Gewinne.
+- Money-Center-Banken hielten durch die meisten 1980er hohe Dividenden, um die Kurse zu stützen, obwohl die Zahlung die Firmen weiter schwächte.
+- Die Aktien von Jamaica Savings Bank wurden 1990 zu einem Pro-forma-Kurs-Gewinn-Verhältnis von zehn und zu nur 47 Prozent des Buchwerts angeboten.
+- Das abgetrennte Bahngeschäft von Burlington Northern ließ sich zu etwa 19 Dollar je Aktie festschreiben, bei von Analysten erwarteten 3,50 Dollar Gewinn je Aktie und 1,20 Dollar Jahresdividende; das erschien attraktiv gegen absolute Wertmaßstäbe und gegen vergleichbare Gesellschaften, und bis 1990 hatten sich die Aktien etwa verdoppelt.
 
 ## Unterschiedliche Quellenpositionen
 
+- Klarman: Die simple Formel, Aktien mit niedrigem KGV zu kaufen, weil ein niedriges Vielfaches der Gewinne ein ungeliebtes Schnäppchen sei, ist Fahren nur mit Blick in den Rückspiegel. Solche Aktien sind oft gedrückt, weil der Kurs einen scharfen Gewinnrückgang schon abgezinst hat. Das KGV kann anschließend steigen, weil die Gewinne fallen.
+- Formeln, die Fundamentalgrößen einbeziehen, darunter Kurs-Gewinn-Verhältnisse, Kurs-Buchwert-Verhältnisse, Umsatz- oder Gewinnwachstum, Dividendenrenditen und das Zinsniveau, haben sich nach Klarman trotz enormem Aufwand keine als funktionierend erwiesen.
+- Die Finanzmärkte sind zu komplex für eine Formel. Könnte eine erfolgreiche Formel ersonnen werden, würde sie ausgenutzt, bis der Wettbewerb die Überschussgewinne beseitigt, und die Suche begänne von vorn.
+- Anleger wären besser daran, die für Formeln aufgewendete Zeit in die Fundamentalanalyse konkreter Gelegenheiten umzulenken.
 
 ## Eigene Erkenntnisse
 

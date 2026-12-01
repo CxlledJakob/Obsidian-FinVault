@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Bewertungsmultiple
@@ -21,6 +21,9 @@ aktualisiert: 2026-11-29
 - Die Vergleichsmethode bewertet Aktien anhand von Preismultiples, dem Kurs geteilt durch Gewinn, Buchwert, Umsatz oder andere Abschlusszahlen, die bei ähnlichen Firmen beobachtet werden. Das Multiple-Screening trennt unter- und überbewertete Aktien nach relativen Multiples, etwa Kauf bei niedrigem und Verkauf bei hohem Kurs-Gewinn-Verhältnis, oder nach Kurs-Buchwert, Kurs-Umsatz und weiteren Multiples.
 - Die relative Bewertung sucht den Wert eines Assets daraus, wie ähnliche Assets gerade am Markt bepreist sind. Der Discounted Cashflow sucht den Wert aus Cashflow, Wachstum und Risiko.
 - Branchenspezifische Multiples standardisieren den Wert mit den operativen Einheiten, die Umsatz und Gewinn erzeugen. Der Zähler ist in der Regel der Enterprise Value, Marktwert von Eigenkapital plus Marktwert der Schulden minus Kasse und marktgängige Wertpapiere.
+- Der Private-Market-Value ist der Preis, den ein sachkundiger Geschäftsmann für ein Geschäft wahrscheinlich zahlt, anhand der Bewertungsmultiples vergleichbarer Transaktionen.
+- Das Takeover-Multiple ist das Multiple von Gewinn, Cashflow oder Umsatz, das beim Erwerb einer Firma gezahlt wird.
+- Pro-forma-Finanzinformation passt Gewinn und Buchwert an eine jüngste oder geplante Fusion, Rekapitalisierung, ein Übernahmeangebot oder eine andere außerordentliche Transaktion an.
 
 ## Kernaussagen
 
@@ -245,6 +248,23 @@ aktualisiert: 2026-11-29
 - Statistisch wird jedes Multiple auf die Fundamentaldaten regressiert, die seinen Wert bestimmen, und das R-Quadrat misst, wie gut das Multiple in der Branche funktioniert. Das Multiple mit dem höchsten R-Quadrat lässt sich am besten aus den Fundamentaldaten erklären und soll die Firmen dieser Branche bewerten.
 - Über die Zeit wird gewöhnlich ein bestimmtes Multiple zum meistgenutzten einer Branche. Bei Finanzdienstleistern ist das am häufigsten das Kurs-Buchwert-Verhältnis.
 - Im Idealfall treffen sich die drei Wege: die Fundamentalgröße, die den Wert am besten erklärt, hat auch das höchste R-Quadrat und ist das konventionelle Multiple der Branche. Weicht das konventionelle Multiple von den Fundamentaldaten ab, etwa weil die Branche im Übergang oder im Wandel ist, werden die Wertschätzungen irreführend.
+- Die zunehmende Verfügbarkeit von Nonrecourse-Junk-Bond-Schulden führte dazu, dass für Unternehmensvermögen immer höhere Multiples gezahlt wurden. Käufer mit dem Geld anderer entwickelten eine verzerrte Sicht von Risiko und Rendite gegenüber Käufern, die eigenes Geld einsetzten, und zahlten immer höhere Preise.
+- Frühe Anleger schnitten gut ab und ermutigten andere. Die folgenden Deals liefen zu noch höheren Multiples auf Gewinn und Cashflow. Dr Pepper, Jack-in-the-Box und Colt Industries, Inc. wurden jeweils mehr als einmal zu nacheinander höheren Preisen gekauft und verkauft.
+- Unabhängig von möglichen Vorzügen früherer Emissionen mussten die Junk Bonds der späten 1980er scheitern, weil die Emittenten routinemäßig zu viel für Unternehmensvermögen zahlten.
+- Zero-Coupon- und Pay-in-Kind-Finanzierung erlaubte in der Mitte bis zum Ende der 1980er historisch beispiellose Multiples, weil Bieter, die den Tag der Abrechnung weit in die Zukunft schieben können, nicht an die finanzielle Realität gebunden sind.
+- Die Wall Street verwarf alte Bewertungsmaße, erfand neue und beherrschte die Kunst, Ergebnisse optimistisch immer weiter in die Zukunft fortzuschreiben und aufzuzinsen, um Nachfrage zu erzeugen, die das wachsende Junk-Bond-Angebot erreichte und zeitweise überstieg.
+- Der Kreditzyklus, das periodische Anziehen und Lockern der Kreditverfügbarkeit, beeinflusst die Multiples, die Käufer für Firmen zu zahlen bereit sind. Käufer zahlen bereitwillig höhere Multiples, wenn sie niedrig verzinsliche Nonrecourse-Finanzierung bekommen, als in einer ungehebelten Transaktion.
+- In einem inflationären Umfeld können Anleger nachlässig werden. Solange Assets im Wert steigen, erscheint es attraktiv, die Standards zu lockern und 1 Dollar Assets nicht für 50 Cent, sondern für 70 oder 80 Cent oder vielleicht sogar für 1,10 Dollar zu kaufen.
+- Diese Lockerheit kann teuer werden, wenn die Inflation von den meisten Anlegern antizipiert wird und sie die Kurse hochbieten. Eine anschließende Verlangsamung der Inflation kann einen Kursrückgang verursachen.
+- In gedrückten Märkten handeln viele Aktien zu einem ungewöhnlich niedrigen Multiple des laufenden Gewinns und Cashflows und mit einem deutlichen Abschlag auf den Buchwert. Manche Aktien notieren unter dem Net Working Capital je Aktie, einige unter dem Netto-Cash je Aktie, also Kasse abzüglich aller Schulden.
+- Eine Aktie zum halben zugrunde liegenden Wert kann attraktiv sein, eine andere zum Viertel ihres Werts ist das bessere Schnäppchen. Ein guter absoluter Wert allein genügt nicht. Zu wählen sind nur die besten absoluten Werte unter den gerade verfügbaren.
+- Zeigt ein Unternehmen zuletzt schnelles Wachstum, kann es zu einem Growth-Multiple gehandelt werden, weit über dem Preis, den ein Value-Investor zahlen würde.
+- Verbessern sich die Fundamentaldaten, können Anleger sowohl von besseren Ergebnissen als auch von einem höheren Multiple auf diese Ergebnisse profitieren.
+- Private-Market-Value bewertet Unternehmen anhand der Multiples, die kluge, vorsichtige Geschäftsleute zuletzt für ähnliche Unternehmen gezahlt haben, also der Preise, zu denen vergleichbare Geschäfte zuvor als Ganzes gekauft und verkauft wurden. Klarman hält diesen häufig genutzten Shortcut der Going-Concern-Bewertung für fehlerhaft.
+- Private-Market-Value unterscheidet nicht zwischen den Unternehmen derselben Branche oder desselben Geschäfts. Die gezahlten Multiples ändern sich über die Zeit, und Käufer von Unternehmen zahlen nicht notwendig vernünftige Preise.
+- Die Gültigkeit des Private-Market-Value setzt voraus, dass Geschäftsleute wissen, was sie tun. Wären die Preise regelmäßig zu hoch, würden spätere Verluste die nächsten Käufer zu niedrigeren Preisen bringen. Wären sie zu niedrig, würden hohe Renditen andere Bieter anziehen, bis Übergewinne verschwinden. Tatsächlich können die gezahlten Preise lange von der zugrunde liegenden Ökonomie abweichen.
+- Wertpapiere anhand von Übernahmepreisen zu bewerten, bei denen Wertpapiere als Währung dienen, ist zirkulär, weil höhere Kurse zur sich selbst erfüllenden Prophezeiung werden.
+- Den Börsenwert zu nutzen, um jedes Unternehmen einer Branche zu taxieren, ist ebenfalls zirkulär. Dass Zeitungsunternehmen am Markt beispielsweise mit dem Achtfachen des Vorsteuer-Cashflows handeln, sagt nicht, dass sie das wert sein müssen. Die Markteinschätzung hilft aber, den nahen Handelspreis einer Zeitungstochter zu schätzen, die an die Aktionäre eines Medienkonzerns abgespalten werden soll.
 
 ## Funktionsweise
 
@@ -295,6 +315,9 @@ aktualisiert: 2026-11-29
 - Die enge Vergleichsgruppe umfasst Firmen, die nicht nur im selben Geschäft tätig sind, sondern der eigenen Firma in Größe oder bedientem Markt ähneln. Die weite Gruppe liefert viel mehr Vergleichsfirmen. Wer Unterschiede subjektiv kontrolliert, bleibt bei der engen Gruppe. Wer sie statistisch kontrolliert, etwa mit einer Regression, nimmt die weite Definition.
 - Die sektorbezogene Relativbewertung fragt, ob die Firma angesichts der Bepreisung der anderen Firmen des Geschäfts unter- oder überbewertet ist. Die marktbezogene fragt, ob sie angesichts der Bepreisung der anderen Firmen des Marktes unter- oder überbewertet ist. Eine Firma kann gegenüber der Branche unterbewertet und gegenüber dem Markt überbewertet sein, wenn die ganze Branche falsch bepreist ist.
 - Wer eng bei der Branche bleibt und nur dort unter- und überbewertete Titel sucht, nutzt die sektorbezogene Relativbewertung. Wer über den Markt sucht, nutzt den Marktvergleich, gegebenenfalls zusätzlich zum ersten.
+- Die NPV passt am ehesten für ein ertragsstarkes Geschäft mit stabilen Cashflows, etwa ein Konsumgüterunternehmen, dessen Liquidationswert viel zu niedrig läge, und für ein Geschäft mit regulierter Rendite auf die Aktiva wie einen Versorger.
+- Die Liquidationsanalyse passt am ehesten für ein unprofitables Geschäft, dessen Aktie deutlich unter dem Buchwert handelt. Ein Closed-End-Fonds oder eine Firma, die nur marktfähige Papiere besitzt, ist nach der Börsenmethode zu bewerten.
+- Aktien sollten nicht aufgrund der Dividendenrendite gekauft werden. Die Kennzahl ist zum Relikt geworden.
 
 ## Risiken und Grenzen
 
@@ -327,6 +350,11 @@ aktualisiert: 2026-11-29
 - Kein Picasso gleicht dem anderen, Stil und Wert unterscheiden sich erheblich, und Fälschung und Betrug sind nur mit fachkundigem Blick erkennbar; die relative Bewertung bleibt deshalb bei Gutachtern, die wie andere Analysten für Marktstimmungen anfällig sind.
 - Zynisch nimmt der Verkäufer das Multiple mit dem höchsten Wert und der Käufer das mit dem niedrigsten. Das überschreitet die Grenze von der Analyse zur Manipulation und ist häufiger, als man denkt. Wer die Wahl von Multiple und Vergleichsfirmen dem Analysten überlässt, lässt ihn die Spielregeln schreiben. Bei einem Wert aus einem Multiple ist zu prüfen, was ein alternatives Multiple ergeben hätte.
 - Ein Dutzend Multiples lässt sich als Spanne vom niedrigsten bis zum höchsten Wert darstellen. Die Spanne ist gewöhnlich so weit, dass sie für Entscheidungen unbrauchbar wird. Ein einfacher Durchschnitt gewichtet jedes Multiple gleich, obwohl manche präziser sind. Ein gewichteter Durchschnitt setzt das Gewicht nach der Präzision, subjektiv oder als Standardfehler einer Regressionsprognose.
+- EBITDA wurde möglicherweise als Bewertungsinstrument benutzt, weil keine andere Methode die damals üblichen hohen Übernahmepreise hätte rechtfertigen können. Das wäre ein klarer Fall zirkulären Denkens.
+- Erweist sich ein historisch akzeptierter Anlage-Maßstab als zu eng, ist der Weg des geringsten Widerstands, einen neuen Standard zu erfinden.
+- Anleger, die sich nur auf EBITDA stützen, würden Firma X und Firma Y gleich bewerten. Bei gleichen Preisen würden die meisten aber X vorziehen, die 20 Millionen Dollar verdient, gegenüber Y, die nichts verdient. Die EBITDA ist identisch, der Wert nicht.
+- Oft zeigen strauchelnde Firmen hohe Dividendenrenditen, weil der Kurs gefallen ist und nicht weil die Dividende erhöht wurde. Aus Angst vor weiterem Kursrückgang halten die Leitungen die Ausschüttung und schwächen die Firma weiter. Die hohe Dividende ist dann eine Rückzahlung von Kapital, die das Geschäft liquidiert, und keine Rendite auf das eingesetzte Kapital.
+- Money-Center-Banken nutzten diese Dividendenmanipulation durch die meisten 1980er und stützten damit ihre Aktienkurse.
 
 ## Beispiele
 
@@ -389,6 +417,26 @@ aktualisiert: 2026-11-29
 - Im März 2000 wurde Amazon mit einem Discounted Cashflow bei 30 Dollar je Aktie bewertet und notierte bei 70 Dollar, war also klar überbewertet. Gegenüber anderen Dotcom-Firmen war es gleichzeitig unterbewertet. Überbewertung im Discounted Cashflow und Unterbewertung in der Relativbewertung zeigen gewöhnlich, dass die Branche gegenüber ihren Fundamentaldaten überbewertet ist.
 - Im März 2001 war der Kurs von Amazon auf 15 Dollar gefallen, und die Internetaktien hatten um fast 90 Prozent nachgegeben. Der Discounted Cashflow zeigte Unterbewertung, die Relativbewertung Überbewertung gegenüber der Branche. Das zeigt eine gegenüber den Fundamentaldaten unterbewertete Branche.
 - Optimal kauft man Firmen, die nach Discounted Cashflow und nach Relativbewertung unterbewertet sind. Man verdient dann an Korrekturen über die Zeit und an Korrekturen über die Firmen hinweg.
+- Die Aktien von Telefonos de Mexico, S.A. notierten Anfang 1987 bei Preisen bis hinunter zu zehn Cent. Analysten prognostizierten für 1988 einen Jahresgewinn von fünfzehn Cent und einen Buchwert von ungefähr fünfundsiebzig Cent. Der Markt ignorierte praktisch jedes Wertkriterium und bewertete die Aktien zu extrem niedrigen Multiples auf Gewinn und Cashflow, während er den Buchwert völlig außer Acht ließ.
+- Anfang 1991 stieg der Kurs von Telefonos auf über 3,25 Dollar. Etwas bessere operative Ergebnisse trugen zu dieser enormen Kurssteigerung bei, die Haupterklärung war aber ein höheres Multiple. Das höhere Multiple spiegelte einen Wandel der Anlegerpsychologie mehr als fundamentale Entwicklungen der Firma.
+- Compaq Computer Corporation notierte am 6. März 1991 bei 72. Bis zum 24. April war die Aktie auf 61 7/8 gefallen. Am nächsten Tag stürzte sie weiter, und am 14. Mai schloss sie bei 36. Der Kurs vom 6. März hatte hohe Gewinnerwartungen abgebildet. Als die Firma einen Rückgang des Gewinns im ersten Quartal meldete, wurde die Aktie torpediert.
+- Dr Pepper/Seven-Up, Inc. wird wegen der Rezepturen, die den Getränken ihren Geschmack geben, mit einem hohen Multiple des materiellen Buchwerts bewertet.
+- Graham: Die Sicherheitsmarge hängt immer vom gezahlten Preis ab. Für jedes Papier ist sie bei einem Preis groß, bei einem höheren Preis klein und bei einem noch höheren Preis nicht vorhanden.
+- Anfang 1987 notierten die Aktien von Telefonos de Mexico, S.A., bei Preisen bis zu zehn Cent. Analysten prognostizierten für 1988 einen Jahresgewinn von fünfzehn Cent und einen Buchwert von etwa fünfundsiebzig Cent.
+- Die Anleger sahen bei Telefonos nur die fortlaufende Verwässerung aus vierteljährlichen Stockdividenden von 6,25 Prozent und aus der Ausgabe von Aktien an neue Telefonkunden, angeblich zur Finanzierung der nötigen Anschlussinvestitionen.
+- Der Markt ignorierte bei Telefonos nahezu jedes Wertkriterium, bewertete die Aktien mit extrem niedrigen Multiples auf Gewinn und Cashflow und ließ den Buchwert völlig außer Acht.
+- Anfang 1991 stieg der Kurs von Telefonos auf über 3,25 Dollar. Ein Teil der enormen Kurssteigerung kam aus besseren operativen Ergebnissen, die hauptsächliche Erklärung war aber ein höheres Multiple, das die Anleger zu zahlen bereit waren.
+- Das höhere Multiple bei Telefonos spiegelte einen Wandel der Anlegerpsychologie mehr als fundamentale Entwicklungen des Unternehmens.
+- In der zweiten Hälfte der 1980er waren die Private-Market-Values, auf die Anleger sich verließen, nicht mehr die Preise vorsichtiger Käufer. Finanziers mit den Erlösen aus Nonrecourse-Junk-Bonds und fast ohne eigenes Geld waren durch eine extreme Schiefe von eigenem Risiko und eigener Belohnung sowie durch enorme Vorabgebühren motiviert, bei Übernahmen zu viel zu zahlen.
+- Die Einschätzung des Private-Market-Value wurde in vielen Fällen zum Preis, den ein junkbondfinanzierter Käufer zahlen könnte. Die Anleger übersahen, dass diese Käufer in die Insolvenz liefen, weil die Preise überhöht waren.
+- Fernsehsender, die viele Jahre mit etwa dem Zehnfachen des Vorsteuer-Cashflows bewertet worden waren, kamen auf das Dreizehn- bis Fünfzehnfache. Viele andere Geschäfte mit wahrgenommenen Consumer Franchises wurden ähnlich aufgebläht.
+- Wer aufgeblähte Übernahmepreise mit verlässlichem Private-Market-Value gleichsetzte, überzahlte Mitte der 1980er für Aktien und Junk Bonds. Als Nonrecourse-Finanzierung 1989 und 1990 weniger frei verfügbar wurde, fielen die Multiples auf historische Normen oder darunter, und diese Anleger erlitten erhebliche Verluste.
+- Im Konglomerate-Boom der späten 1960er und frühen 1970er nutzten Unternehmen mit außerordentlich hohen Aktienkursen ihr überbewertetes Eigenkapital als Währung. Als die überbewerteten Konglomeratsaktien einbrachen, folgten die Übernahme-Multiples.
+- 1989 vermarktete Campeau Corporation Bloomingdale’s, Harcourt Brace Jovanovich versteigerte Sea World, und Hilton Hotels bot sich selbst zum Verkauf an. Die Wertschätzungen der Wall Street lagen weit auseinander, die höchste Schätzung bis zum Doppelten der niedrigsten.
+- Esco notierte bei 3 Dollar je Aktie nur bei 12 Prozent des materiellen Buchwerts. Der Kurs könnte von dort um 400 Prozent steigen und läge immer noch unter der Hälfte des materiellen Buchwerts.
+- Die meisten vergleichbaren Rüstungsfirmen handelten beim Vier- bis Sechsfachen des Gewinns und bei 60 bis 100 Prozent des Buchwerts, historisch erheblich darüber. Alliant Techsystems, ein anderer frischer Rüstungs-Spin-off, handelte beim Zweifachen der geschätzten Gewinne.
+- Esco war weniger profitabel als die meisten anderen Rüstungsfirmen, notierte aber nur beim Dreifachen des Gewinns, wenn Goodwill-Abschreibung und die Sonderbelastung von 7,4 Millionen Dollar ignoriert werden.
+- Esco schien leicht das Doppelte des Preises von 3 Dollar wert: nur das Sechsfache der bereinigten Gewinne, 40 Prozent des Net-Net-Working-Capital und weniger als 25 Prozent des materiellen Buchwerts.
 
 ## Unterschiedliche Quellenpositionen
 

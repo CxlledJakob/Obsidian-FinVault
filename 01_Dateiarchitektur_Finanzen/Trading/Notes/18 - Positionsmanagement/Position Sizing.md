@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Position Sizing
@@ -192,6 +192,19 @@ aktualisiert: 2026-11-29
 - Am Rand wird der Ertrag aus einer größeren Position in einem Asset, das alle für fehlbewertet halten, durch das zusätzliche Preisrisiko aufgewogen.
 - Je länger der Horizont, desto größer die Anfangsposition, weil Dividenden einen Teil des Wiederverkaufsrisikos versichern und mehrere Liquidationszeitpunkte das Risiko senken.
 - Hebel auf den Royal-Dutch-Trade gegen Shell hätte die etwa 7 Prozent pro Jahr heben können, musste aber die Kosten des Hebels und eine mögliche Zwangsliquidation einpreisen; die Ausweitung eines Abschlags von 10 auf fast 25 Prozent in sechs Monaten hat gehebelte Positionen vielleicht geschlossen.
+- Für eine vernünftige, nicht übertriebene Streuung kann ein Verwalter von 1 Milliarde Dollar 50 Millionen Dollar in jede von zwanzig Aktien legen.
+- Um illiquide Positionen zu vermeiden, wird eine Anlage auf höchstens 5 Prozent der ausstehenden Aktien begrenzt. Zusammen mit 50 Millionen Dollar je Titel folgt eine Mindestmarktkapitalisierung von 1 Milliarde Dollar. Anfang 1991 kamen nur 559 Firmen infrage.
+- Die meisten Geldverwalter werden nicht nach den Ergebnissen bezahlt, sondern mit einem Prozentsatz des verwalteten Vermögens. Der Anreiz ist, das Vermögen zu vergrößern. Gute Performance wird mit wachsendem Vermögen schwieriger, und der Konflikt wird typischerweise zugunsten des Verwalters gelöst.
+- Gebühren neuer Kunden sind fast reiner Gewinn. Verlorene Gebühren treffen den Gewinn fast Dollar für Dollar, weil es wenige variable Kosten gibt, die sich kürzen ließen.
+- Gute Ideen sind knapp, und die Rendite je investiertem Dollar sinkt mit der verwalteten Summe. Große Häuser schließen kleine und mittlere Firmen aus, weil dort nur bescheidene Beträge unterzubringen sind.
+- Wenige institutionelle Verwalter legen eigenes Geld parallel zu den Kunden an. Täten sie es, würden sie die relative Orientierung aufgeben und die Rendite unter vernünftigen Risikogrenzen maximieren. Gekauft würde nur bei einer zwingenden Gelegenheit.
+- Im Beispiel eines Portfolios von 1 Milliarde Dollar legt der Verwalter zur angemessenen, aber nicht übertriebenen Diversifikation 50 Millionen Dollar in jede von zwanzig Aktien.
+- Um illiquide Positionen zu vermeiden, werden Anlagen auf höchstens 5 Prozent der ausstehenden Aktien einer Firma begrenzt.
+- Zusammen ergeben diese Regeln eine Mindest-Marktkapitalisierung von 1 Milliarde Dollar. Die Portfoliogröße erzwingt diese Positionsgrenze.
+- Anleger sollten gewöhnlich davon absehen, eine volle Position, den maximal beabsichtigten Dollareinsatz in einem Wertpapier, auf einmal zu kaufen.
+- Wer das missachtet, muss einen folgenden Kursrückgang hilflos mitansehen und hat keine Kaufkraft in Reserve.
+- Eine Teilposition lässt Reserven, um bei fallenden Kursen nachzukaufen und so die durchschnittlichen Kosten je Aktie zu senken.
+- Eine volle Position ist so viel von einem Wertpapier, wie der Anleger zu halten bereit ist.
 
 ## Risiken und Grenzen
 
@@ -207,6 +220,8 @@ aktualisiert: 2026-11-29
 - Werden nach dem Signal nicht beide Seiten als Market Order geschickt, bleiben bei Teilausführung kleiner Orderbruchteile zeitweise kleine ungehedgte Positionen.
 - Wer glaubt, den Markt zu kennen, die Risikosregeln bricht, das Konto mit weitem Stop bindet und gegen den Lauf nachkauft, verliert groß oder wird vom Broker aus der Margin genommen.
 - Für die Kehrwert-der-Volatilität-Gewichtung müssen Lookback-Intervall und Messfrequenz festgelegt werden. Das führt Data-Snooping-Bias ein. Weil Volatilität und Korrelation instabil und nichtstationär sind, kommt Schätzrisiko und mögliche Portfolioinstabilität hinzu.
+- Die Rendite je investiertem Dollar sinkt, wenn das verwaltete Vermögen steigt, vor allem weil gute Anlageideen knapp sind.
+- Für große Verwalter fallen dadurch Tausende kleinere Firmen unabhängig vom einzelnen Wert aus der Anlageprüfung.
 
 ## Beispiele
 

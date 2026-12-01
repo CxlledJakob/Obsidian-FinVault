@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Debt-to-Equity
@@ -97,6 +97,8 @@ aktualisiert: 2026-11-29
 - Wird das Branchenverhältnis Schulden zu Eigenkapital für das gehebelte Beta verwendet, ist für die Kapitalkosten das Branchenverhältnis Schulden zu Gesamtkapital zu verwenden. Wird das Zielverhältnis für das Beta verwendet, ist das Zielverhältnis Schulden zu Gesamtkapital für die Kapitalkosten zu verwenden.
 - Geschätzte Marktwerte von Eigenkapital und Schulden als Gewicht erzeugen einen Zirkel, weil die Kapitalkosten den Wert brauchen und der Eigenkapitalwert die Kapitalkosten. Der Ausweg ist die Iteration vom Buchwertverhältnis aus, bis Schulden und Eigenkapital in der Kapitalkostenrechnung mit den geschätzten Werten übereinstimmen. Die Fußnote hält fest, dass die Werte immer konvergieren.
 - In der Querschnittsregression vom Januar 2011 auf 2.239 US-Firmen ist DC der Buchwert der Schulden geteilt durch Buchschulden plus Bucheigenkapital. Der Koeffizient beträgt 0,17. Firmen mit höherem Schuldenanteil am Kapital haben höhere Betas.
+- Die Betonung der nachrangigen Ansprüche gegen eine Firma ist ein Greater-Fool-Argument. Der Wert eines Geschäfts liegt auf der Aktivseite, nicht auf der Passivseite.
+- Zu wissen, dass andere Anleger nachrangige Ansprüche haben, ist bei der Beurteilung der eigenen Anlage von geringem oder gar keinem Wert, auch wenn es oberflächlich beruhigt.
 
 ## Funktionsweise
 
@@ -176,6 +178,9 @@ aktualisiert: 2026-11-29
 - Das Branchenverhältnis von 22,08 Prozent Schulden zu Eigenkapital entspricht bei Chez Pierre einem Marktverhältnis Schulden zu Gesamtkapital von 18,09 Prozent.
 - Bei 333 Softwarefirmen liegt das Marktverhältnis Schulden zu Eigenkapital bei 5,61 Prozent und das ungehebelte Beta bei 1,08. Bei 108 Small-Cap-Softwarefirmen unter 1 Milliarde Dollar Marktkapitalisierung sind es 6,35 Prozent und 1,60. Bei 26 Entertainment-Softwarefirmen sind es 4,55 Prozent und 1,45.
 - InfoSoft hat keine ausstehenden Schulden und keine Aufnahmepläne. Das gehebelte Beta gleicht dem ungehebelten Beta von 1,60. Nach Jahr 10 steigt die Verschuldungsquote von 0 auf 10 Prozent.
+- Eine Studie von Barrie Wigmore, Limited Partner bei Goldman Sachs, zeigte, dass die typische Zinsdeckung neu emittierter Junk Bonds von 1980 bis 1988 drastisch sank, bis sie unter 1,0 fiel. Der Vorsteuergewinn lag damit unter dem Zinsaufwand der durchschnittlichen neuen Junk-Emission.
+- Das Verhältnis der Schulden zu den materiellen Nettovermögenswerten wuchs im selben Zeitraum auf das Dreifache, bis auf ein Niveau, auf dem die Emittenten doppelt so viel schuldeten, wie der Buchwert ihrer Assets betrug.
+- Beim RJR-Beispiel wären die vorrangigen Gläubiger mit zusätzlichen 4 Milliarden Dollar Cram-down-Vorzügen, entsprechend 129 statt 109 Dollar je Aktie, nicht besser gestellt. Die verbesserte Debt-to-Equity-Ratio wäre für ihre Sicherheit irrelevant gewesen, weil nur Goodwill per Buchung stiege und keine zusätzlichen materiellen Assets entstünden.
 
 ## Unterschiedliche Quellenpositionen
 

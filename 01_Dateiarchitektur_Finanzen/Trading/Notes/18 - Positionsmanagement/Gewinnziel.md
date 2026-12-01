@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-01
 ---
 
 # Gewinnziel
@@ -75,6 +75,8 @@ aktualisiert: 2026-11-01
 - Ein relativ kleiner Gewinn auf einer Einheit wird schnell mitgenommen, damit der Zwei-Einheiten-Trade auch bei einem Fehlschlag der größeren These netto vorn liegen kann.
 - Das Aufwärtspotenzial einer Momentum-Strategie ist unbegrenzt, solange keine willkürliche Gewinnobergrenze gesetzt wird; eine solche Obergrenze ist unratsam.
 - Das Aufwärtspotenzial einer Mean-Reversion-Strategie ist durch den Mean begrenzt, zu dem die Preise zurückkehren.
+- Ohne Kauf auf Basis des inneren Werts fehlt die Grundlage für die Entscheidung, wann verkauft wird.
+- Wer in Papieren über dem inneren Wert spekuliert, hat für Gewinnmitnahme oder Verlustbegrenzung nur das Kriterium, wie sie sich verhalten, und das ist kein Maßstab.
 
 ## Funktionsweise
 
@@ -110,6 +112,15 @@ aktualisiert: 2026-11-01
 - In einem starken Trend kann die Hälfte am Median eines Regressionskanals und der Rest an dessen Oberseite genommen werden.
 - Ein Tagestrade kann das Ziel an der 100-Prozent-APP haben und ohne mehrere Einheiten geführt werden.
 - Nach Abschluss eines korrektiven Intraday-Hochs oder -Tiefs folgen oft schnelle Bewegungen, besonders auf der Short-Seite.
+- Die einzige gültige Verkaufsregel ist, dass jede Anlage zum richtigen Preis zu verkaufen ist.
+- Verkaufsentscheidungen müssen wie Kaufentscheidungen auf dem zugrunde liegenden Unternehmenswert beruhen.
+- Verkaufsregeln auf bestimmten Kurs-Buchwert- oder Kurs-Gewinn-Multiples ergeben keinen Sinn.
+- Regeln, nach einem Gewinn von X Prozent zu verkaufen, ergeben keinen Sinn.
+- Verkaufspreisziele, die schon beim Kauf gesetzt werden, als könne nichts in der Zwischenzeit die Entscheidung beeinflussen, ergeben keinen Sinn.
+- Wann genau verkauft wird, hängt von den verfügbaren alternativen Gelegenheiten ab.
+- Auf den zusätzlichen Bruchteil eines Punkts zu warten ist töricht, wenn die Aktie knapp unter dem inneren Wert notiert und der Markt viele Schnäppchen bietet.
+- Eine Aktie mit Gewinn zu verkaufen und darauf Steuern zu zahlen ist unerwünscht, wenn sie noch deutlich unterbewertet ist und keine besseren Schnäppchen verfügbar sind.
+- Steuererwägungen können ein zusätzlicher Faktor der Verkaufsentscheidung sein.
 
 ## Risiken und Grenzen
 

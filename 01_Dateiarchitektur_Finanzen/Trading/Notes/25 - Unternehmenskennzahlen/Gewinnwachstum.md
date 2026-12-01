@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Gewinnwachstum
@@ -385,6 +385,14 @@ aktualisiert: 2026-11-29
 - Eine Vergütungsbank, die einen Teil des EVA erst nach drei oder vier Jahren freigibt, hat zwei Grenzen. Die begrenzte Amtszeit lässt das Maß höchstens drei oder vier Jahre vorausblicken, die wahren Kosten des Wachstumstauschs zeigen sich oft erst viel später. Steigt das EVA weiter, nur langsamer als auf dem nicht beobachteten Pfad ohne Tausch, ist eine Bestrafung schwer zu bauen.
 - Bei wachstumsstarken Firmen, besonders in der Technologie, stammen 80 bis 90 Prozent des Werts aus künftigem Wachstumspotenzial. Das Risiko, künftiges Wachstum gegen heutiges EVA zu tauschen, ist dort vergrößert und bei jungen Firmen schwer zu überwachen. Auf Spartenebene haben die wachstumsstärksten Sparten oft das niedrigste und manchmal ein negatives EVA. Die Versuchung, dort Kapital zu kürzen, ist stark, weil das EVA der Firma dann besser aussieht.
 - Holt Associates lässt den CFROI über die Zeit zum realen Kapitalkostensatz faden. Madden (1998) hält diese Rückkehr für weit verbreitet und zumindest teilweise vorhersagbar. Die größten 1.000 Firmen, nach CFROI sortiert, konvergieren zu einem Durchschnitt. Den Fade zu verlangsamen erhöht den Wert und entspricht der Verlängerung der Hochwachstumsperiode. Der Fade kann im Endjahr abrupt oder über eine Übergangsperiode laufen.
+- Erwartet man aus einer Top-down-Prognose 10 Prozent Wachstum im Jahr und kauft die Aktie auf diese Wette, kann man Geld verlieren, wenn der Marktpreis Erwartungen von 15 Prozent Wachstum enthält und tatsächlich eine niedrigere Rate erreicht wird. Die Erwartungen anderer gehören deshalb zu jeder Top-down-Entscheidung.
+- Ein Unternehmen mit zuletzt enttäuschenden Ergebnissen kann von Anlegern abgestoßen werden, die ausschließlich auf die Gewinne sehen, sodass der Kurs deutlich unter den inneren Wert fällt.
+- Viele Anleger entscheiden allein nach eigenen Prognosen des künftigen Wachstums. Je schneller Gewinn oder Cashflow wächst, desto größer ist der Barwert. Solche Anleger zeigen häufig mehr Vertrauen in ihre Prognosefähigkeit, als gerechtfertigt ist.
+- Bei schnell wachsenden Unternehmen können schon kleine Unterschiede in der geschätzten jährlichen Wachstumsrate die Bewertung gewaltig verändern.
+- Weil so viele Anleger Wachstumswerte kaufen wollen, können die Preise der Konsenswahl Niveaus erreichen, die von den Fundamentaldaten nicht getragen werden. Der Eintritt in die Business Hall of Fame führt häufig durch eine Drehtür. Vorübergehend robuste Ergebnisse verleiten zu übermäßig optimistischen Projektionen und dazu, für mittelmäßige Unternehmen zu viel zu zahlen.
+- Ist das Wachstum erwartet und damit in den Kursen schon diskontiert, enttäuschen Verfehlungen die Anleger und die Kurse fallen.
+- Wachstum wird oft zu einer einzigen Zahl vereinfacht, besteht aber aus Teilen unterschiedlicher Prognostizierbarkeit: höherer Absatz durch Bevölkerungswachstum, höherer Verbrauch je Kunde, höherer Marktanteil, tiefere Durchdringung oder Preiserhöhungen.
+- Wachstum aus Bevölkerungszunahme ist erheblich sicherer als Wachstum aus Verhaltensänderungen. Die Reaktion der Kunden auf Preiserhöhungen ist immer unsicher. Die möglichen Wachstumsquellen zu benennen ist weit leichter, als zu prognostizieren, wie viel Wachstum entsteht und wie es den Gewinn trifft.
 
 ## Funktionsweise
 
@@ -474,6 +482,7 @@ aktualisiert: 2026-11-29
 - Gewinne sind abnormal, wenn sie nicht zur eigenen Gewinnhistorie der Firma passen. Sind sie negativ oder abnormal aus vorübergehender Ursache, kann ein normalisierter Wert aus der Historie oder aus Branchenschnitten an ihre Stelle treten.
 - Bei langfristigen operativen, strategischen oder finanziellen Problemen überbewertet ein ersetzter Normalgewinn die Firma. Droht der Ausfall, bleiben das Optionspreismodell bei hohem Hebel oder der Liquidationswert. Ist die Firma angeschlagen, aber nicht insolvenznah, werden die Margen über die Zeit angehoben.
 - Junge Start-ups weisen früh negative Gewinne aus, weil sie Ideen in kommerzielle Produkte verwandeln. Die Bewertung verbindet hohes Umsatzwachstum mit sich verbessernden operativen Margen.
+- Kleine Änderungen von Umsatz oder Aufwand erzeugen weit größere prozentuale Gewinnänderungen. Was schiefgehen kann, ist zahlreicher als das, was gut gehen kann. Unsicherheit zu beherrschen liegt in der Regel jenseits der Fähigkeit des Managements und sollte von Anlegern nicht erwartet werden.
 
 ## Beispiele
 
@@ -604,6 +613,9 @@ aktualisiert: 2026-11-29
 - In Illustration 32.1 wächst der Nachsteuer-Betriebsgewinn nach Jahr 5 mit 5 Prozent, die neuen Investitionen verdienen aber nur die Kapitalkosten von 10 Prozent. Diese marginalen Investitionen erzeugen keinen zusätzlichen Wert.
 - Lululemon: 50 Prozent Reinvestition mal 35 Prozent Kapitalrendite ergibt 17,50 Prozent Wachstum in der Hochwachstumsphase. Stabil sind es 30 Prozent mal 10 Prozent, also 3 Prozent. In der Transition linear: Jahr 6 Wachstum 14,60 Prozent bei 46 Prozent Reinvestition, Jahr 7 11,70 bei 42, Jahr 8 8,80 bei 38, Jahr 9 5,90 bei 34, Jahr 10 3,00 Prozent bei 30 Prozent Reinvestition.
 - Wachstumstausch in Illustration 32.1: die Rendite auf bestehende Assets steigt von 15 auf 16 Prozent, die auf künftige Investitionen fällt von 15 auf 12 Prozent. Der Firmenwert sinkt von 170,85 auf 168,34 Millionen. Das EVA der Assets in Place steigt von 50 auf 60 Millionen, der Barwert des EVA der fünf Neuinvestitionen fällt, und in jedem der ersten drei Jahre liegt das EVA über dem Pfad ohne Tausch.
+- Buffett im Berkshire-Hathaway-Geschäftsbericht 1982, S. 5: Für den Anleger kann ein zu hoher Kaufpreis für die Aktie eines ausgezeichneten Unternehmens die Wirkungen eines folgenden Jahrzehnts günstiger Geschäftsentwicklung zunichtemachen.
+- Eine Brauerei kann mehr Bier erwarten, wenn die Bevölkerung im Trinkalter wächst, und zusätzlich mehr Bier je Kopf anstreben. Budweiser hofft, den Marktanteil gegenüber Miller zu steigern. Die Branche möchte Whiskeytrinker zu Biertrinkern machen oder Abstinente mit alkoholfreiem Bier erreichen und die Preise soweit erhöhen, wie das den Gewinn steigert.
+- Southland Corporation und Interco verfehlten 1990 eigene Prognosen von wenigen Jahren zuvor um mehr als 50 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

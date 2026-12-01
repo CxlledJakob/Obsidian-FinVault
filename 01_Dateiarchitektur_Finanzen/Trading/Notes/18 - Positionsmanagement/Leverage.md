@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Leverage
@@ -120,6 +120,13 @@ aktualisiert: 2026-11-29
 - Daraus folgt nicht, dass der Eigenkapitalwert mit der Hebelung steigt. Der Diskontsatz ist die Eigenkapitalkosten, und das Beta steigt mit der Hebelung.
 - Das gehebelte Beta ist das ungehebelte Beta mal [1 plus (1 minus Steuersatz) mal Schulden durch Eigenkapital]. Der höhere Cashflow und die höheren Eigenkapitalkosten wirken gegeneinander.
 - Stabile Wachstumsfirmen nutzen tendenziell mehr Schulden als Hochwachstumsfirmen. Beta und Schuldenquote sind im stabilen Wachstum anzupassen, Betas liegen näher an 1.
+- Leverage ist für die meisten Anleger weder nötig noch angemessen.
+- Zu prüfen ist, ob der Manager jederzeit voll investiert war oder durch geliehenes Geld sogar zu mehr als 100 Prozent investiert war.
+- Aktien hoch gehebelter Firmen gelten als besonders riskante Anlagen im zugrunde liegenden Portfolio.
+- Die Debt-to-Equity-Ratio ist das Verhältnis der ausstehenden Schulden zum Buchwert des Eigenkapitals und ein Maß der finanziellen Hebelung der Firma.
+- Equity Stubs sind niedrig bepreiste, hoch gehebelte Aktien, oft das Ergebnis einer Rekapitalisierung.
+- Ein Leveraged Buyout ist der Erwerb eines Geschäfts durch eine Investorengruppe, die sich stark auf Schuldenfinanzierung stützt.
+- Eine Rekapitalisierung ist eine finanzielle Umstrukturierung, bei der die Firma gegen ihre Assets Schulden aufnimmt und den Erlös an die Aktionäre ausschüttet.
 
 ## Funktionsweise
 

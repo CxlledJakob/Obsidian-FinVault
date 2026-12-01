@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Handelsvolumen
@@ -20,6 +20,7 @@ aktualisiert: 2026-11-29
 
 - Volumen misst, wie erfolgreich eine Auktionsgelegenheit war.
 - Die gewöhnliche Volumenspalte zeigt nur das Gesamtvolumen zur Preisspanne der Kerze und nicht das Volumen auf den einzelnen Preisniveaus.
+- Volumen ist die Zahl der gehandelten Aktien.
 
 ## Kernaussagen
 

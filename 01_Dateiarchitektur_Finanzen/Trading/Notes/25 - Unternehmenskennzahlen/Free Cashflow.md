@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Free Cashflow
@@ -34,6 +34,9 @@ aktualisiert: 2026-11-29
 - Dieser Cashflow liegt vor den Schuldzahlungen und heißt deshalb ungehebelter Cashflow. Den Steuervorteil der Zinsen enthält er absichtlich nicht, weil der Nachsteuer-Fremdkapitalkostensatz im WACC ihn schon erfasst; ein zweites Mal im Cashflow wäre Doppelzählung.
 - FCFE ist FCFF minus Zins mal (1 minus Steuersatz) minus Tilgung plus neu begebene Schuld minus Vorzugsdividende. Mit den Eigenkapitalkosten diskontiert ergibt das den Eigenkapitalwert.
 - Der Equity-Cashflow einer Immobilie ist der Betrag nach allen Betriebsausgaben, nach Schuldendienst aus Zins und Tilgung und nach Investitionen; der Cashflow an alle Investoren ist der Betrag vor dem Schuldendienst und entspricht dem Cashflow an die Firma.
+- Private Käufer ganzer Firmen haben sie am Free Cashflow bewertet. Anleger in Publikumsgesellschaften haben sie historisch am ausgewiesenen Gewinn bewertet.
+- Vor der Junk-Bond-Ära bestand der betrachtete Cashflow aus dem Nachsteuergewinn plus Abschreibungen minus Investitionsausgaben.
+- Der wahre Cashflow aus dem laufenden Ertragsstrom ist der Nachsteuergewinn plus der Teil des EBIT, der zur Zahlung des Zinsaufwands geht.
 
 ## Kernaussagen
 
@@ -263,6 +266,13 @@ aktualisiert: 2026-11-29
 - Cashflows an die Firma werden mit den Kapitalkosten abgezinst, Cashflows an das Eigenkapital mit den Eigenkapitalkosten. Die Eigenkapital-Cashflows sind Dividenden oder Free Cashflows to Equity.
 - Außer wenn die Cashflows nicht schätzbar sind oder die Barrückgabe stark beschränkt ist, liefert der Free Cashflow to Equity realistischere Firmenwerte als die Dividende. Er kann höher oder niedriger sein als die Dividende.
 - Bei instabiler Verschuldung ist der Firmenansatz einfacher, weil Zins und Tilgung nicht projiziert werden müssen. Fehler in der Verschuldungsänderung treffen den Cashflow an das Eigenkapital viel stärker als die Kapitalkosten.
+- Anleger in einer Aktie erwarten, auf mindestens einem von drei Wegen zu verdienen: aus dem Free Cashflow des zugrunde liegenden Geschäfts, der sich schließlich in einem höheren Aktienkurs niederschlägt oder als Dividende ausgeschüttet wird; aus einem Anstieg des Multiples, das Anleger für das Geschäft zu zahlen bereit sind; oder aus der Verengung der Lücke zwischen Aktienkurs und zugrunde liegendem Geschäftswert.
+- Kluge Private-Market-Käufer projizieren im Allgemeinen den Free Cashflow, rechnen den Barwert dieser Cashflows und prüfen die Wirkung verschiedener Annahmen auf die Bewertung. Sie machen also eine Barwertanalyse.
+- Private-Market-Value unterscheidet sich von der eigenen Barwertanalyse durch den Mittelsmann, den erfahrenen Geschäftsmann. Ein großer eigener Kapitaleinsatz dieses Mittelsmanns kann die eigene Barwertanalyse stützen. Sich auf sein Urteil zu verlassen kann Anleger aber selbstzufrieden machen, sodass sie die eigene unabhängige Bewertung als Gegenprobe unterlassen.
+- Klarman Regel: Unternehmen sind danach zu bewerten, was man selbst für den Besitz zahlen würde, nicht danach, was andere zahlen. Private-Market-Value ist höchstens einer von mehreren Inputs und nicht der ausschließliche letzte Schiedsrichter des Werts.
+- Cashflow lässt sich weniger durch Bilanzmarotten verzerren als der Gewinn, kann aber manipuliert werden. Geringere Investitionsausgaben erhöhen ihn vorübergehend und verschlechtern das Geschäft schließlich.
+- In den meisten Fällen ist der Cashflow der passende Bewertungsmaßstab. Bei Banken und Sparinstituten darf der Gewinn ersatzweise dienen, weil er den Cashflow nähert.
+- Eine hohe Dividende strauchelnder Firmen ist oft eine Rückzahlung von Kapital und damit eine Liquidation des Geschäfts, keine Rendite auf das eingesetzte Kapital.
 
 ## Funktionsweise
 
@@ -323,6 +333,17 @@ aktualisiert: 2026-11-29
 - Der stabile Firmenwert lässt sich näherungsweise über den CFROI schreiben: (CFROI mal Bruttoinvestition minus Abschreibung und Amortisation) mal (1 minus Steuersatz), minus (Investitionsausgaben minus Abschreibung und Amortisation), minus die Änderung des Working Capital, geteilt durch (Kapitalkosten minus Wachstumsrate).
 - Der Nachsteuer-Betriebsgewinn, aus dem die Free Cashflows gerechnet werden, muss dem Nachsteuer-Betriebsgewinn im EVA entsprechen. Anpassungen für Operating Leases und Forschung gelten für beide Rechnungen.
 - Am Endknoten eines Entscheidungsbaums werden der endgültige Cashflow und der Wert geschätzt. Das Aufgeben eines Testmarktprodukts ist das dafür ausgegebene Geld. Eine nationale Einführung verlangt die erwarteten Cashflows über die Lebensdauer des Produkts, abgezinst auf einen Wert.
+- Cashflow entsteht außerdem aus dem Überschuss der Abschreibungen über die Investitionsausgaben. Abschreibungen sind eine Cash-Quelle, Investitionsausgaben zum Ersatz abgenutzter Anlagen ein ebenso sicherer Cash-Verbrauch. Der zeitliche Ablauf kann auseinanderfallen.
+- Liegen die Investitionsausgaben über lange Zeit unter der Abschreibung, befindet sich die Firma in einer allmählichen Liquidation.
+- Die Abschreibung von Goodwill über vierzig Jahre bildet nicht notwendig einen realen Wertrückgang ab und muss voraussichtlich nicht ausgegeben werden, um das Geschäft zu erhalten. Sie stellt gewöhnlich Free Cashflow dar.
+- Investitionsausgaben, um im Geschäft zu bleiben und zu konkurrieren, sind unbedingt nötig. Ausgaben für Wachstum sind wichtig, aber gewöhnlich nicht essenziell. Ausgaben zur Diversifikation sind oft gar nicht nötig.
+- Firma X ohne Investitionserfordernisse hat über die Zeit erheblichen kumulierten Free Cashflow. Firma Y, die ihre Abschreibung reinvestieren muss, hat über die Zeit keinen Free Cashflow, obwohl die EBITDA identisch ist.
+- Insolvente Firmen bauen aus mehreren Gründen erhebliche Cash-Bestände auf: Kosten sinken durch Ablehnung von Verträgen oder gewöhnliche Sparmaßnahmen, und mehr vom Free Cashflow bleibt erhalten, weil Zinszahlungen auf ungesicherte Schuld ausgesetzt und Stamm- und Vorzugsdividenden gestoppt werden.
+- Viele insolvente Firmen haben erhebliche steuerliche Verlustvorträge aus früheren Verlusten oder aus Abschreibungen in der Insolvenz; sie verrechnen aktuell fällige Steuern und mehren das Cash.
+- Investitionen, besonders in beziehungslose Diversifikation und in neue oder riskante Aktivitäten, werden gekürzt, und unpassende, unprofitable oder schlecht sitzende Geschäfte werden verkauft, beides mit weiterem Cash-Aufbau.
+- Cash steht bis zur Genehmigung und zum Vollzug eines Reorganisationsplans nicht zur Ausschüttung bereit und wächst aus Zinseszins auf die vorhandenen Bestände.
+- Ein führender Insolvenzberater nennt das die Geldmarkt-Theorie der Insolvenz: Baut sich genug Cash auf, wird ein für alle akzeptabler Plan leichter, weil über den Wert von Cash keine Meinungsverschiedenheit besteht und mehr Gläubiger voll bedient werden können.
+- Gläubiger ziehen den Cash-Aufbau vor und können Investitionen ablehnen, die sie während der Reorganisation für überhöht halten; der Schuldner will nach dem Austritt möglichst viel Cash und möglichst wenig Schuld und hält die Investitionen im Verfahren hoch, um das Geschäft lebensfähig zu lassen.
 
 ## Voraussetzungen
 
@@ -365,6 +386,9 @@ aktualisiert: 2026-11-29
 - Barausgaben aus der Umstrukturierung senken die erwarteten Cashflows der ersten Fusionsjahre und können Synergiegewinne ausgleichen oder mindern.
 - Wer keine Erhaltungsinvestitionen tätigt, erzeugt höhere Nachsteuer-Cashflows und eine viel kürzere Lebensdauer der Anlagen. Wer die gesamten Abschreibungs-Cashflows in die Erhaltung reinvestiert, kann die Lebensdauer deutlich verlängern. Firmen übersehen diesen Tausch oft bei Kostensenkungen und können Wert verlieren, weil die Anlagen schneller aufgezehrt werden.
 - Maßgeblich ist die marginale Kapitalrendite auf die tatsächliche Zusatzinvestition, nicht die durchschnittliche. Firmen nehmen die attraktivsten Projekte zuerst. Eine durchschnittliche Kapitalrendite von 18 Prozent bei Kapitalkosten von 12 Prozent kann auf den marginalen Projekten nur 11 Prozent bedeuten. Bei einer starken Erhöhung der Reinvestitionsquote fällt die marginale Rendite noch weiter.
+- 100 Prozent der EBITDA sind nicht freier Vorsteuer-Cashflow für den Schuldendienst. Die Ansicht, sämtliche Investitionsausgaben ließen sich extern finanzieren, ist fehlerhaft.
+- Die nötige Höhe der Investitionsausgaben ist nicht leicht zu bestimmen und verlangt intime Kenntnis, die typischerweise nur Insidern vorliegt. Weil detaillierte Angaben den Anlegern nicht ohne Weiteres vorlagen, haben sie sie vielleicht einfach außer Acht gelassen.
+- Verliert ein Geschäft operativ Cash schon vor dem Zinsaufwand, folgen oft sich beschleunigende Verluste, besonders bei hoher Hebelung; kommt die Wende nicht schnell, kommt sie vielleicht gar nicht.
 
 ## Beispiele
 
@@ -471,6 +495,13 @@ aktualisiert: 2026-11-29
 - Im stabilen Wachstum ist der Wert der operativen Assets von Exxon Mobil gleich dem operativen Ergebnis mal (1 plus 2 Prozent) mal (1 minus 38 Prozent) mal (1 minus 9,52 Prozent), geteilt durch (8,18 Prozent minus 2 Prozent), gleich 320.472 Millionen Dollar. Die 9,52 Prozent sind die Reinvestitionsquote, Wachstum geteilt durch die Kapitalrendite.
 - Sinkt im Exxon-Simulationsschritt das operative Ergebnis, sinkt bei sonst gleichen Bedingungen der Free Cashflow und damit der Wert. Zusätzlich wird die Kapitalrendite bei festem investiertem Kapital neu gerechnet. Sie fällt, und die Firma muss mehr reinvestieren, um die stabile Wachstumsrate von 2 Prozent zu halten.
 - Bei Infrastrukturbetrieben sind die Cashflows an die Firma und an das Eigenkapital oft negativ, weil die Investitionen im Verhältnis zur Abschreibung unverhältnismäßig groß sind. Wert setzt voraus, dass die Investitionen nach dem Aufbau der Infrastruktur sinken.
+- Die Goodwill-Abschreibung von Esco aus Hazeltine betrug etwa 5 Millionen Dollar im Jahr, war nicht abzugsfähig und zahlungsunwirksam. Allein daraus entstanden 5 Millionen Dollar Free Cashflow oder 45 Cent je Aktie.
+- Ab 1996 kamen weitere 45 Cent Nachsteuergewinn je Jahr hinzu, weil die Garantiegebühr von 7,4 Millionen Dollar an Emerson endete.
+- Bliebe Esco auf dem gedrückten Niveau, betrüge der Cashflow fünf Jahre 45 Cent je Aktie und danach 90 Cent. Der Barwert war 5,87 Dollar bei 12 Prozent und 4,70 Dollar bei 15 Prozent Diskont.
+- Ein Anstieg des Free Cashflow um nur 2,2 Millionen Dollar im Jahr, 20 Cent je Aktie, über zehn Jahre, danach flach, ergab 14,76 Dollar Barwert bei 12 Prozent und 10,83 Dollar bei 15 Prozent.
+- Die Abschreibung hatte den Investitionsausgaben zuletzt ungefähr entsprochen. Diese Fortschreibung war konservativ. Working Capital in unprofitablen Verträgen würde irgendwann frei, der Zeitpunkt war unsicher.
+- Eine Angleichung der aufgeblähten Working-Capital-zu-Umsatz-Quote an vergleichbare Rüstungselektronikfirmen hätte rund 80 Millionen Dollar zusätzliches Cash freigesetzt. Klarman projizierte daraus keinen Free Cashflow, um konservativ zu bleiben.
+- Das neue Management wollte den Cashflow maximieren und nicht den Umsatz. Neue Verträge sollten nach risikoarmer Profitabilität angenommen werden, nicht nach Prestige oder dem Wunsch nach Umsatzwachstum.
 
 ## Unterschiedliche Quellenpositionen
 

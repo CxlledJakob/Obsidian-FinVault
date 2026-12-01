@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Skaleneffekte
@@ -121,6 +121,7 @@ aktualisiert: 2026-11-29
 - Die Übernahme von Continental Airlines durch United Airlines war von möglichen Kosteneinsparungen aus Skaleneffekten motiviert.
 - Compaq erwartete bei Digital Kosteneinsparungen aus Skaleneffekten und höheres Wachstum, weil Compaq an die Kunden von Digital verkaufen würde.
 - In der Synergierechnung senken Skaleneffekte die Kosten um etwa 100 Millionen Dollar im Jahr und heben die operative Marge der Kombination von 9,11 auf 9,36 Prozent.
+- Anfang 1991 war Hasbro bereit, für Tonka mehr zu zahlen als jeder andere Käufer, weil sich aus der Zusammenlegung der beiden Betriebe Einsparungen ergeben hätten. Tonka hätte für Hasbro spürbar höhere Cashflows erzeugt als als selbstständiges Geschäft oder für die meisten anderen Käufer.
 
 ## Unterschiedliche Quellenpositionen
 

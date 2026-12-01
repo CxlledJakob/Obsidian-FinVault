@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Gewinn je Aktie
@@ -201,6 +201,10 @@ aktualisiert: 2026-11-29
 - Nach dieser Anpassung bleiben die Gewinne schwankungsanfällig und von Bilanzwahlrechten beeinflusst. Das erwartete Wachstum der Gewinne vor Forschung und Entwicklung ist selbst zu schätzen, weil Konsensschätzungen der Analysten für diese Größe fehlen.
 - Die akkrete Übernahmestrategie nennt eine Übernahme gut, wenn sie den Gewinn je Aktie des Käufers erhöht, und verwässernd, wenn sie ihn senkt; Damodaran hält die Strategie für sinnlos.
 - Kauft die Firma mit dem höheren Kurs-Gewinn-Verhältnis, Lube & Auto, die Firma Dalton, steigt der Gewinn je Aktie des Käufers, zugleich sinkt das Kurs-Gewinn-Verhältnis, und der Kurs kann je nach gezahltem Preis steigen oder fallen.
+- Der Gewinn je Aktie ist historisch der von Anlegern am häufigsten genutzte Bewertungsmaßstab. Er ist ungenau, manipulations- und bilanzanfällig, misst nicht den erzeugten oder verbrauchten Cash und ist als Zukunftsgröße nahezu unmöglich zu prognostizieren.
+- Leitungen massieren den ausgewiesenen Gewinn sanft zu einem stetigen Aufwärtstrend, weil viele Anleger auf dieses Wachstum sehen. Skrupellose verwandeln sich verschlechternde Ergebnisse in bessere, Verluste in Gewinne und kleine Gewinne in große.
+- Die Goodwill-Abschreibung nach GAAP kann den ausgewiesenen Gewinn künstlich drücken. Einmalige Gewinne können ihn auf nicht nachhaltige Niveaus heben und sollten ignoriert werden.
+- Gewinn und Buchwert haben einen Platz, aber nur mit Vorsicht und als Teil einer umfassenderen Bewertung. Die Zahlen sind ein Mittel, das wirkliche Geschehen zu verstehen.
 
 ## Funktionsweise
 
@@ -261,6 +265,10 @@ aktualisiert: 2026-11-29
 - Der maximale Wert je Digital-Aktie ist (6.964 Millionen Dollar Firmenwert minus 1.006 Millionen Dollar Schulden) geteilt durch 146,789 Millionen Aktien, also 40,59 Dollar, ohne Kasse.
 - Der geschätzte Wert je Compaq-Aktie ist (38.546,91 Millionen Dollar Firmenwert minus 3,2 Milliarden Dollar Schulden) geteilt durch 1.305,76 Millionen Aktien, also 27,00 Dollar, ebenfalls ohne Kasse.
 - Compaq zahlte 30 Dollar bar und bot 0,945 Compaq-Aktien je Digital-Aktie; mit 27,07 Dollar je Compaq-Aktie sind das 55,58 Dollar je Digital-Aktie gegen einen geschätzten Wert von 40,59 Dollar, eine Überzahlung von 14,99 Dollar.
+- Esco verdiente 1985 nach Steuern 36,3 Millionen Dollar, 1989 pro forma 6,7 Millionen nach 8,2 Millionen einmaliger Belastungen und machte 1990 pro forma 5,2 Millionen Verlust nach 13,8 Millionen einmaliger Belastungen.
+- Bear Stearns schätzte für das Geschäftsjahr 1991 ein ausgeglichenes Ergebnis nach einer neuen Belastung von 7,4 Millionen Dollar jährlich von 1991 bis 1995 an Emerson. Die Belastung war eher ein außerordentlicher Posten als ein echter Geschäftsaufwand. Als verzinsliche Schuld hätte dieselbe Zahlung weniger als die Hälfte der Gewinnwirkung gehabt, weil ein Großteil Tilgung gewesen wäre.
+- Bei 3 Dollar notierte Esco nur beim Dreifachen des Gewinns, wenn Goodwill-Abschreibung und die Sonderbelastung von 7,4 Millionen Dollar ignoriert werden. Das Doppelte dieses Kurses wäre nur das Sechsfache der bereinigten Gewinne gewesen.
+- Die meisten Rüstungsfirmen handelten damals nur beim Vier- bis Sechsfachen des Gewinns. Alliant Techsystems handelte beim Zweifachen der geschätzten Gewinne.
 
 ## Unterschiedliche Quellenpositionen
 

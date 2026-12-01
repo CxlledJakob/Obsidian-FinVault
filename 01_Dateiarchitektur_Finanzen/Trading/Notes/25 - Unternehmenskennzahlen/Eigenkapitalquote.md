@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Eigenkapitalquote
@@ -22,6 +22,10 @@ aktualisiert: 2026-11-29
 
 ## Kernaussagen
 
+- Nur profitable und ausreichend kapitalisierte Thrifts konnten durch die Umwandlung in eine Aktiengesellschaft neue Aktien verkaufen; verlustbringende Institute konnten in der Regel kein neues Kapital aufnehmen und blieben, wenn sie auf Gegenseitigkeit organisiert waren, auf Gegenseitigkeit.
+- Solange ein Thrift vor der Conversion einen positiven Geschäftswert hat, wird der Emissionserlös dem vorhandenen Kapital zugeschlagen und den neuen Aktionären ohne Kosten übergeben.
+- Wegen der hohen finanziellen Hebelung von Thrifts gibt es keine Sicherheitsmarge in den Aktien dünn kapitalisierter Institute, die esoterische oder riskante Assets halten.
+- Bei hoch gehebelten Finanzinstituten ist konservative Bewertung noch wichtiger, weil die Kapitalstruktur die operativen Risiken vergrößert.
 
 ## Funktionsweise
 
@@ -46,6 +50,13 @@ aktualisiert: 2026-11-29
 ## Beispiele
 
 - Deutsche Bank Anfang 2009: regulatorische Kapitalquote 10,20 Prozent auf 312.882 Millionen Euro Aktiva, regulatorisches Kapital 31.914 Millionen Euro. Die Quote sinkt über fünf Jahre in Schritten auf das Ziel von 10 Prozent, die Aktiva wachsen mit 4 Prozent auf 380.669 Millionen, das regulatorische Kapital auf 38.067 Millionen. Die jährliche Zunahme des regulatorischen Kapitals wird vom Gewinn abgezogen und ergibt die potenzielle Dividende.
+- Ein Thrift mit 10 Millionen Dollar Nettovermögen, der 1 Million Aktien zu 10 Dollar ausgibt, addiert 10 Millionen Dollar Erlös; pro forma beträgt das Eigenkapital 20 Millionen Dollar und, weil nur diese Aktien ausstehen, 20 Dollar je Aktie.
+- Jamaica Savings Bank hatte am 31. Dezember 1989 1,5 Milliarden Dollar Aktiva und 197,1 Millionen Dollar einbehaltene Gewinne, eine Quote des materiellen Kapitals zu den Aktiva von 13,5 Prozent vor der Conversion, eine der höchsten im Land.
+- Zwei Drittel der Assets von JSB lagen in US-Treasuries, Papieren anderer Bundesstellen oder Zahlungsmitteläquivalenten, nur 30 Prozent in Krediten, praktisch alles Wohnungsbaudarlehen; das Institut war liquide, gut kapitalisiert und ohne wesentliches Geschäftsrisiko.
+- Die hohe Kapitalquote von JSB spiegelte niedrige finanzielle Hebelung, und die Hälfte des Emissionserlöses, 80 Millionen Dollar, sollte als überschüssiges Kapital in der Holding bleiben.
+- Vor der Deregulierung der späten 1970er galt für Thrifts der Witz 3-6-3: Einlagen zu 3 Prozent hereinnehmen, zu 6 Prozent ausleihen und um 15 Uhr auf dem Golfplatz sein.
+- Nach der Deregulierung durften die Zinsen auf Einlagen mit dem Markt schwanken, während die meisten Assets als Wohnungsbaudarlehen feste Zinsen trugen; bei vielen stiegen die Kapitalkosten über die Asset-Rendite, und die Zinsspanne wurde negativ.
+- Der Garn-St. Germain Act von 1982 erlaubte Thrifts neue, zunehmend riskante Kredit- und Anlagegeschäfte und führte letztlich zu Verlusten von Hunderten Milliarden Dollar, die zahlreiche Institute insolvent machten.
 
 ## Unterschiedliche Quellenpositionen
 

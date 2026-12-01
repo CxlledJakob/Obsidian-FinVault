@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Compound Annual Growth Rate
@@ -53,6 +53,11 @@ aktualisiert: 2026-11-05
 - Das Ende der Stichprobe 1998 statt 2001, wegen der schwersten US-Gewinnrezession seit den 1930ern im Jahr 2001, ändert diese CAGR-Schlussfolgerung kaum.
 - Die Indexverwässerung, Wachstum des Verhältnisses von Marktkapitalisierung zu Preis 1970–2002, beträgt im Vereinigten Königreich 4,7 Prozent, in Deutschland 4,5, in Frankreich 8,7 und in Japan 3,2 Prozent.
 - Die mediane geometrische nominale Zehnjahresrendite beim Kauf im KGV-Quartil 32- bis 20-fach beträgt 5,7 Prozent pro Jahr, im Quartil 13,5- bis 4,0-fach 15 Prozent pro Jahr, Stichprobe 1926–1992.
+- Die Wirkungen des Aufzinsens selbst moderater Renditen über viele Jahre sind zwingend. Beharrlichkeit bei selbst relativ bescheidenen Renditen ist für das Aufzinsen des Nettovermögens von größter Bedeutung.
+- Eine Folgerung ist, dass es sehr schwer ist, sich von auch nur einem großen Verlust zu erholen. Er kann die nützlichen Wirkungen vieler Jahre Anlageerfolg auf einmal zerstören.
+- Ein Anleger tut wahrscheinlicher gut daran, stetig gute Renditen bei begrenztem Abwärtsrisiko zu erzielen, als volatile und manchmal spektakuläre Gewinne bei erheblichem Kapitalrisiko.
+- Ein Anleger mit 16 Prozent Jahresrendite über ein Jahrzehnt hat am Ende mehr Geld als ein Anleger mit 20 Prozent pro Jahr in neun Jahren und einem Verlust von 15 Prozent im zehnten Jahr.
+- Das zweite Muster schlägt das erste in neun von zehn Jahren und liefert erhebliches psychisches Einkommen. Sind beide professionelle Verwalter, hat der zweite möglicherweise eine zufriedenere Kundschaft, die in 90 Prozent der Zeit besser abschneidet, und damit eine erfolgreichere Firma. Das kann erklären, warum Risikovermeidung nicht der primäre Fokus der meisten Institutionen ist.
 
 ## Funktionsweise
 
@@ -71,12 +76,21 @@ aktualisiert: 2026-11-05
 
 ## Regeln und Kriterien
 
+- Buffett sagt gern, die erste Regel des Investierens sei, kein Geld zu verlieren, und die zweite, die erste nie zu vergessen. Verlustvermeidung soll das primäre Ziel jedes Anlegers sein. Das heißt nicht, niemals irgendein Verlustrisiko einzugehen. Es heißt, dass ein Portfolio über mehrere Jahre keinem spürbaren Kapitalverlust ausgesetzt sein soll.
+- Verlustvermeidung ist der sicherste Weg zu einem profitablen Ergebnis. Vermeiden von Verlusten ist die wichtigste Voraussetzung für Anlageerfolg.
+- Ein Ziel einer bestimmten Rendite zu setzen macht diese Rendite nicht erreichbar. Zu sagen, man wolle beispielsweise 15 Prozent im Jahr verdienen, sagt nichts darüber, wie das zu erreichen ist. Renditen sind keine direkte Funktion davon, wie lange oder hart man arbeitet oder wie viel man verdienen möchte.
+- Ein Grabenarbeiter kann eine Überstunde für zusätzlichen Lohn arbeiten. Ein Anleger kann nicht beschließen, härter nachzudenken oder Überstunden zu machen, um eine höhere Rendite zu erzielen. Alles, was er tun kann, ist einem durchgehend disziplinierten und strengen Ansatz zu folgen. Über die Zeit kommen die Renditen.
+- Werfen dreißigjährige Staatsanleihen 8 Prozent ab, lässt sich eine Weile eine Jahresrendite von 15 Prozent durch Kursgewinne aus fallenden Zinsen erzielen. Werden die Anleihen bis zur Fälligkeit gehalten, beträgt die Rendite 8 Prozent. Werfen Schatzwechsel 6 Prozent ab, lässt sich aus ihrem Besitz nicht mehr erzielen.
 
 ## Risiken und Grenzen
 
 - Ein unterschätzter Hebel lässt nur eine untermaximale Wachstumsrate; ein überschätzter kann zum Ruin führen.
 - CPPI erzeugt nicht dieselbe zusammengesetzte Rendite wie der Hebel f mal D auf dem Gesamtkonto, außer jede Periode ist positiv.
 - Ob CPPI langfristig dieselbe Wachstumsrate wie der Hebel f mal D hat, ist dem Autor kein mathematischer Beweis bekannt.
+- Das Anvisieren von Renditezielen lenkt den Blick auf das Aufwärtspotenzial statt auf das Abwärtsrisiko. Je nach Kursniveau müssen Anleger erhebliches Abwärtsrisiko eingehen, um eine Chance auf vorgegebene Renditeziele zu haben.
+- Aktien haben kein festes mathematisches Band wie die vertraglichen Cashflows einer hochwertigen Anleihe, kein Fälligkeitsdatum und keinen Fälligkeitspreis. Der Eigentümer erhält die Cashflows des Geschäfts nicht. Er profitiert von der Kurssteigerung.
+- Weil Aktienkurse nicht vorhersehbar steigen, sondern ungleichmäßig schwanken, lässt sich fast jede Prognose aufstellen und rechtfertigen. Jede gewünschte Rendite lässt sich vorhersagen, indem man nur die Schätzung der künftigen Kurse zurechtbiegt.
+- Langfristig sind auch Aktienkurse an die Leistung des zugrunde liegenden Geschäfts gebunden, wenn auch lockerer als Anleihen. Ist der herrschende Kurs durch den zugrunde liegenden Wert nicht gerechtfertigt, fällt er schließlich. Wer zu einem Preis gekauft hat, der selbst übermäßig optimistische Annahmen abbildete, erleidet Verluste.
 
 ## Beispiele
 

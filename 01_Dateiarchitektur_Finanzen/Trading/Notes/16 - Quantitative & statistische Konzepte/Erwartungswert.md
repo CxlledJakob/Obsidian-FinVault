@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Erwartungswert
@@ -451,6 +451,9 @@ aktualisiert: 2026-11-29
 - Simulationen liefern keine besseren Schätzungen des Erwartungswerts als konventionelle risikoadjustierte Modelle. Der Erwartungswert über die Simulationen liegt nahe an dem Wert, den man erhält, wenn jeder Input mit seinem Erwartungswert eingesetzt wird und nicht mit der ganzen Verteilung.
 - Bei Entscheidungsbäumen und Simulationen summieren sich die Wahrscheinlichkeiten der Ausgänge auf eins. Deshalb lässt sich ein Erwartungswert über die Ausgänge berechnen, und dieser Wert ist mit der einzelnen risikoadjustierten Schätzung vergleichbar. In der Szenarioanalyse kann die Summe der betrachteten Wahrscheinlichkeiten unter eins liegen.
 - Über 10.000 Simulationen lag der durchschnittliche Wert je Aktie von Exxon Mobil bei 69,59 Dollar, bei einem Minimum von 2,25 Dollar und einem Maximum von 324,42 Dollar.
+- Hickman zeigte, dass die höheren Renditen niedrig eingestufter Anleihen in einem gut diversifizierten Portfolio die Kapitalverluste aus Ausfällen mehr als ausgleichen und damit eine höhere Rendite als ein hochwertiges Anleihenportfolio möglich ist.
+- Die neue Behauptung für Junk Bonds lautete, das Risiko sei ebenfalls niedrig, weil Ausfallverluste durch die Zusatzrendite mehr als ausgeglichen würden. Diese Behauptung war der Kern der bullischen Begründung und zerfällt nach Klarman schon bei flüchtiger Prüfung.
+- Die Ausfallquote wurde als Stellvertreter der Anlegerverluste aus schlecht gelaufenen Junk Bonds angeboten. Ausfälle und Anlegerverluste sind nicht dasselbe: Ein Fallen Angel, der ausfällt, hat weniger weit zu fallen als ein Junk Bond am Nennwert.
 
 ## Funktionsweise
 
@@ -498,6 +501,8 @@ aktualisiert: 2026-11-29
 - Das Zurückfalten rechnet die Erwartungswerte vom Ende des Baums zur Wurzel. Der heutige Erwartungswert schließt Aufwärtspotenzial, Abwärtspotenzial und die Handlungen ein, mit denen man unterwegs auf das Risiko reagiert.
 - Die Wahrscheinlichkeiten der Ausgänge eines Knotens müssen sich auf eins summieren. Die Wahrscheinlichkeit eines späteren Ausgangs kann von einem früheren Ausgang abhängen, etwa die Chance einer erfolgreichen nationalen Einführung nach nur durchschnittlichem Testmarkt.
 - Der Wert besserer Information lässt sich im Baum messen. Ein Testmarkt verbessert die Einschätzung der späteren Erfolgschance, und der Erwartungswert dieser Information wird mit den Kosten des Testmarketings verglichen.
+- In der Theorie könnten Anleger zahlreichen Cashflow-Szenarien Wahrscheinlichkeiten zuordnen und den Erwartungswert bilden, indem sie die Wahrscheinlichkeit jedes Szenarios mit dessen Barwert multiplizieren und die Produkte summieren.
+- In der Praxis ist es extrem schwer, zahlreichen Prognosen Wahrscheinlichkeiten zuzuordnen. Anleger begnügen sich mit wenigen wahrscheinlichen Szenarien und prüfen in einer Sensitivitätsanalyse die Wirkung verschiedener Cashflow-Prognosen und Diskontsätze auf den Barwert.
 
 ## Voraussetzungen
 

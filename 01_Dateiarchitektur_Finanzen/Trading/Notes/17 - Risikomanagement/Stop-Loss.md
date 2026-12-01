@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Stop-Loss
@@ -284,6 +284,10 @@ aktualisiert: 2026-11-29
 - Praktisch keine Veröffentlichung berücksichtigt den Stop-Loss, wenn sie Beobachtungen labelt, und das kennzeichnet für den Autor den Zustand der Anlage-Literatur.
 - Die pauschale Aussage, der Stop-Loss senke immer die Performance von Mean-Reversion-Strategien, ist durch Survivorship Bias verzerrt.
 - Er senkt sie, solange Mean Reversion bleibt, und verbessert sie, wenn ein Regimewechsel zum Trend einsetzt.
+- Manche Anleger legen Stop-Loss-Orders, die gewöhnlich knapp unter ihren Einstandskosten liegen.
+- Steigen die Kurse, werden diese Orders nicht ausgeführt; fallen die Kurse ein Stück, in der Annahme eines danach steileren Falls, werden sie ausgeführt.
+- Die Strategie scheint das Abwärtsrisiko zu begrenzen, ist nach Klarman aber verrückt.
+- Wer sie nutzt, stockt bei Rückgängen nicht auf, sondern handelt so, als kenne der Markt die Vorzüge der Anlage besser als er selbst.
 
 ## Eigene Erkenntnisse
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Wettbewerbsvorteil
@@ -239,6 +239,11 @@ aktualisiert: 2026-11-29
 - Chancen sind nicht immer Optionen. Eine Chance wird zur wertvollen Option erst mit einem Maß an Exklusivität für die betreffende Firma. Die Exklusivität kann aus rechtlichen Wettbewerbsbeschränkungen oder aus einem deutlichen Wettbewerbsvorsprung kommen.
 - Optionen ändern den Wert am stärksten bei kleineren Firmen, die den Großteil ihres Wertes aus optionähnlichen Assets ziehen. Patente als Optionen zu bewerten, ist für eine kleine Biotechnologiefirma sinnvoller als für Merck. Merck kann Dutzende Patente haben und dennoch den Großteil des Wertes aus dem Portfolio entwickelter Medikamente und deren Cashflows ziehen.
 - Optionen nicht doppelt zählen. Unerschlossene Ölreserven dürfen als Optionen bewertet werden, dieser Wert darf aber nicht auf einen Discounted Cashflow aufgesattelt werden, dessen erwartete Wachstumsrate schon wegen dieser Reserven höher liegt.
+- Firmen mit sogenannten Business Franchises waren eine vorübergehende Mode der späten 1980er. Rasch entstand ein Nifty Fifty, mehrere Dutzend institutionelle Favoriten zu deutlich höheren Multiples als der Rest des Marktes. Fast alles wurde zur Franchise erklärt.
+- Manche Firmen haben wertvolle Geschäftsfranchises, aber sie sind weder so dauerhaft noch so widerstandsfähig, wie viele Anleger glauben.
+- Der Wert einer Firma mit einem Modenprodukt hängt von der Profitabilität, dem Produktlebenszyklus, den Wettbewerbsschranken und der Fähigkeit ab, den aktuellen Erfolg zu wiederholen.
+- Anleger sind oft zu optimistisch über die Dauer eines Trends, den erreichten Marktanteil und die Gewinnspannen. Der Markt schreibt einem Cabbage-Patch-Konzept häufig ein Coca-Cola-Multiple zu.
+- Eine Mode wird gefährlich, wenn die Kurse von den konservativ bewerteten Werten der Geschäfte nicht getragen werden. Mode und echten Trend zu unterscheiden ist nicht leicht, weil viele Moden in echten Trends beginnen.
 
 ## Funktionsweise
 
@@ -318,6 +323,9 @@ aktualisiert: 2026-11-29
 - Ein zeitlicher Vorsprung lässt sich als höhere Cashflows während der Vorlaufzeit und danach abfallende Cashflows abbilden. Das senkt Barwert und Optionswert. Einfacher ist eine Obergrenze des Barwerts, weil Wettbewerb begrenzt, wie groß der Kapitalwert werden kann. Bei einer Obergrenze von 2 Milliarden Dollar fällt der Optionswert auf 142 Millionen.
 - Strategische Vorteile einer Übernahme können der frühere Eintritt in einen großen Markt sein, etwa der Kauf eines mexikanischen Händlers durch eine US-Firma, proprietäre Technik oder ein Markenname. Der Optionswert muss den Übernahmeaufschlag übersteigen, sonst gewinnen die Aktionäre nicht.
 - Secure Mail begründet die Exklusivität mit proprietärer Technik und dem Zugang zu Kundenlisten aus dem Antivirenprogramm. Die Firma kann die Markteinschätzung anhand dieses Programms schärfen und das Datenbankprogramm an die gesammelte Information anpassen.
+- Silk Greenhouse und TCBY, Anfang der 1980er kaum vorhanden, wurde Ende des Jahrzehnts beträchtlicher Franchisewert zugesprochen. Beide fielen aus der Gunst, und Franchisewert wird nur noch abfällig erwähnt.
+- Echte frühere Konsumentenfranchises gingen in den 1980ern verloren: Eastern, Pan Am, Continental und TWA; Crazy Eddie ging bankrott; E. F. Hutton wurde nicht mehr gehört; B. Altman stellte das Geschäft ein; die Bank of New England wurde von den Aufsehern übernommen. Eastman Kodak und American Express sahen Wettbewerber deutlich in ihre Franchises eindringen.
+- Home Shopping Network erreichte Anfang 1987 trotz großer operativer Verluste 4,2 Milliarden Dollar Börsenkapitalisierung, nur unter den optimistischsten Annahmen zu Wachstum, Profitabilität und Geschäftswert zu rechtfertigen. Die kurze Historie und die unbewiesene Profitabilität trugen das nicht. Ein Jahr später lag die Aktie mehr als 90 Prozent unter dem Hoch.
 
 ## Unterschiedliche Quellenpositionen
 

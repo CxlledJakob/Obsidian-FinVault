@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Chance-Risiko-Verhältnis
@@ -84,6 +84,59 @@ aktualisiert: 2026-11-29
 - Weil ein Großteil der technischen Analyse Charts nutzt, um mögliche Preisbewegungen zu messen, zwingt sie Makro-Trader, nur Trades mit dem passenden Chance-Risiko-Gleichgewicht aufzusetzen.
 - Technische Analyse im Prozess hilft, Verzerrungen zu vermeiden und objektive Gewinnmitnahmen und Stop-Losses zu setzen, die die eigenen Chance-Risiko-Ziele treffen.
 - Der Kauf von CDS-Schutz hat ein attraktives Chance-Risiko-Profil. Auf 10.000.000 Dollar Nominal bei 100 Basispunkten Spread zahlt der Anleger 100.000 Dollar im Jahr und hat ein fast unbegrenztes Aufwärtspotenzial bis zum Nominal von 10.000.000 Dollar. Das ist ein asymmetrischer Payoff und der Kern von Nassim Talebs Black-Swan-Strategie.
+- Anleger kaufen Wertpapiere, die für das eingegangene Risiko eine attraktive Rendite zu bieten scheinen, und verkaufen, wenn die Rendite das Risiko nicht mehr rechtfertigt.
+- Die meisten Anleger richten sich vor allem auf die Rendite, also darauf, wie viel sie verdienen können, und achten wenig auf das Risiko, also darauf, wie viel sie verlieren können.
+- Bei allgemein steigenden Preisen führt Gier dazu, auf die Rendite zu schauen und das Risiko zu ignorieren.
+- Institutionelle Anleger werden üblicherweise nach der relativen Performance gegenüber dem Gesamtmarkt, einem relevanten Marktsektor oder ihren Vergleichsanlegern beurteilt und messen sich selbst daran.
+- Value Investing hat eine lange Geschichte, ausgezeichnete Anlageergebnisse bei sehr begrenztem Abwärtsrisiko zu liefern.
+- Steigen die Kurse stetig, ist ein Value-Ansatz gewöhnlich ein Handicap, weil ungeliebte Papiere tendenziell weniger steigen als die Favoriten des Publikums.
+- Wird der Markt auf dem Weg zur Überbewertung voll bewertet, schneiden Value-Investoren schlecht ab, weil sie zu früh verkaufen.
+- Die günstigste Zeit für einen Value-Investor ist ein fallender Markt, denn dann zählt das Abwärtsrisiko, und wer nur darauf geachtet hat, was gut gehen könnte, trägt die Folgen übertriebenen Optimismus.
+- Neu emittierte Junk Bonds, die um den Nennwert handeln, haben sehr begrenztes Aufwärtspotenzial, aber erhebliches Abwärtsrisiko. Fallen Angels gleicher Bonität handeln deutlich unter dem Nennwert und haben dadurch weniger Abwärtsrisiko.
+- Anleihen unter dem Nennwert haben mehr Aufwärtspotenzial, wenn sich die Bonität verbessert oder die Zinsen fallen. Anleihen am Nennwert sind gewöhnlich vor Fälligkeit kündbar und haben deshalb sehr begrenztes Aufwärtspotenzial.
+- Unter sonst gleichen Bedingungen tragen neu emittierte Junk Bonds ein größeres Verlustrisiko bei geringerer möglicher Rendite als Fallen Angels. Diesen Unterschied hat Milken zumindest öffentlich nicht gemacht.
+- W. Braddock Hickman hatte zwei Jahrzehnte vor Milken gezeigt, dass ein gut diversifiziertes Portfolio niedrig eingestufter Anleihen eine höhere Rendite erzielen kann als ein hochwertiges Anleihenportfolio, weil die höheren Renditen Kapitalverluste aus Ausfällen mehr als ausgleichen.
+- Diese Gelegenheit bestand, weil risikoaverse Anleger niedrig eingestufte Anleihen unabhängig von der möglichen Rendite mieden. Die Treiber der attraktiven Renditen waren niedrige Preise, nicht hohe Kupons.
+- Mit 1.000 Dollar würde man wahrscheinlich nicht alles oder nichts auf einen fairen Münzwurf setzen. Das gesamte Nettovermögen auf so eine Wette zu setzen kommt nicht infrage. Den Verlust von beispielsweise 30 Prozent des Nettovermögens für einen gleich großen Gewinn zu riskieren würden nicht viele, weil ein erheblicher Verlust den Lebensstandard beeinträchtigen kann, während ein vergleichbarer Gewinn ihn nicht im selben Maß hebt.
+- Die verbreitete Ansicht, hohe Rendite sei nur durch hohes Risiko zu haben und langfristiger Erfolg nur, indem man Risiko sucht und trägt statt es zu meiden, hält Klarman für falsch. Risikovermeidung ist für ihn das wichtigste Element eines Anlageprogramms.
+- Aktien sollten über die Jahre Anleihen und Cash schlagen, weil sie nachrangig sind, keine vertraglichen Cashflows und keine Fälligkeit haben und in der Liquidation nur den Rest nach allen Verbindlichkeiten erhalten. Anleger müssen mit der Aussicht auf höhere Renditen gelockt werden.
+- Das tatsächliche Risiko einer bestimmten Anlage lässt sich nicht aus historischen Daten bestimmen. Es hängt vom gezahlten Preis ab. Glauben genug Anleger, Aktien böten die besten langfristigen Renditen, können sie die Kurse auf Niveaus bieten, auf denen die überlegene Rendite nicht mehr besteht. Das Verlustrisiko aus der Stellung des Eigenkapitals in der Kapitalstruktur wird durch einen höheren Preis verschärft.
+- Riskante Anlagen sollten nur eingegangen werden, wenn sie deutlich höhere Renditen versprechen als Schatzwechsel. Eine sichere Rendite von 10 Prozent lässt man liegen, wenn eine ebenso sichere von 15 Prozent sehr wahrscheinlich bald kommt.
+- In ineffizienten Märkten lassen sich Anlagen mit hoher Rendite bei niedrigem Risiko finden, wenn Information nicht weit verfügbar ist, die Analyse besonders kompliziert ist oder Anleger aus wertfremden Gründen kaufen und verkaufen. Ebenso häufig sind hochriskante Anlagen mit niedriger Rendite.
+- Weil die Finanzmärkte einen guten Teil der Zeit ineffizient sind, kann man nicht ein Risikoniveau wählen und sicher sein, dass es sich in der begleitenden Rendite spiegelt. Risiko und Rendite sind für jede Anlage unabhängig zu beurteilen.
+- Das Risiko einer Anlage wird durch die Wahrscheinlichkeit und das mögliche Ausmaß des Verlusts beschrieben.
+- Bei einem marktfähigen Papier ist Gewinn oder Verlust nicht allein im zugrunde liegenden Geschäft angelegt, sondern hängt auch vom gezahlten Preis ab, den der Markt setzt.
+- Anders als die Rendite ist das Risiko am Ende einer Anlage nicht quantifizierbarer als am Anfang. Risiko lässt sich nicht durch eine einzige Zahl beschreiben.
+- Wer Papiere findet, deren Preise deutlich vom inneren Wert abweichen, kann häufig überdurchschnittliche Renditen bei unterdurchschnittlichem Risiko erzielen.
+- Value-Investoren achten auf Risiko und auf Rendite. Die meisten anderen Anleger sind damit beschäftigt, wie viel sie verdienen können, und gar nicht damit, wie viel sie verlieren können.
+- Wenn die Herde in Aktien der häuslichen Pflege strömt, die Kurse bietet und damit die verfügbaren Renditen senkt, hat die Mehrheit das Chance-Risiko-Verhältnis verändert. Kontrarier können dann gegen die Menge wetten, mit Chancen, die zu ihren Gunsten verzerrt sind.
+- Eine entgegenstehende Meinung nützt nicht immer. Beeinflusst die weit geteilte Ansicht die Sache nicht, bringt Schwimmen gegen den Strom nichts. Der Konsens, dass die Sonne morgen aufgeht, beeinflusst den Ausgang nicht. Beeinflusst die Mehrheitsmeinung den Ausgang oder die Chancen, lässt sich die Gegenmeinung nutzen.
+- Kontrarier liegen anfangs fast immer falsch und erleiden eine Zeit lang voraussichtlich Buchverluste. Die Herde liegt eine Weile nahezu immer richtig. Kontrarier können öfter und länger falsch liegen, weil Trends weit über jede vom inneren Wert gedeckte Grenze hinaus weiterlaufen können.
+- Bei Esco zu 3 Dollar spiegelte der Preis ein Desaster. Jeder andere Ausgang schien einen höheren Kurs zu erzwingen. Ein erheblicher Verlust aus den strittigen Verträgen war der Worst Case, war im niedrigen Kurs aber wahrscheinlich schon enthalten. Man musste nicht genau wissen, was die Aktie wert war.
+- Drängt die Herde in Home-Health-Care-Aktien, bietet sie die Kurse hoch und senkt die verfügbaren Renditen; die Mehrheit hat das Chance-Risiko-Verhältnis verändert und erlaubt Contrarians, gegen die Menge mit zu ihren Gunsten verzerrten Odds zu wetten.
+- Ein Katalysator senkt das Risiko: Schließt sich die Lücke zwischen Preis und innerem Wert voraussichtlich schnell, sinkt die Wahrscheinlichkeit, durch Marktschwankungen oder ungünstige Geschäftsentwicklung Geld zu verlieren.
+- Ohne Katalysator kann der innere Wert erodieren, und die Lücke zwischen Preis und Wert kann sich mit den Launen des Marktes weiten.
+- Bei Risk Arbitrage bestimmt vor allem die Spanne zwischen dem gezahlten Preis und dem Betrag bei erfolgreichem Abschluss die Rendite; scheitert die Transaktion, kehrt das Papier gewöhnlich auf das frühere Handelsniveau zurück, typischerweise weit unter dem Übernahmepreis.
+- Komplexe Wertpapiere können wegen Unbekanntheit und Einzigartigkeit für ein gegebenes Risiko ungewöhnlich attraktive Renditen bieten; nicht alle sind lohnend, sie können überteuert oder zu schwer bewertbar sein.
+- Wird ein Feld wie Risk Arbitrage oder Insolvenzanlage populär, fließt mehr Geld zu den Spezialisten, die Käufe bieten die Preise hoch, steigern die kurzfristigen Renditen und ziehen noch mehr Anleger an; die höheren Preise senken die künftigen Renditen.
+- Ende der 1980er boten relativ unkundige Privatanleger und Konzerne in der Risk Arbitrage die Preise hoch, die Spreads zwischen Aktienkurs und Deal-Wert wurden enger, und die Renditen sanken bei mehr Risiko, bis die früheren Überschussrenditen verschwanden.
+- 1990 platzten mehrere große Übernahmen, die Fusionstätigkeit verlangsamte sich dramatisch, viele Risk-Arbitrageure erlitten erhebliche Verluste, und erhebliches Kapital wurde abgezogen.
+- Anders als neu emittierte Junk Bonds notieren finanziell angeschlagene und insolvente Papiere deutlich unter pari, wo das Chance-Risiko-Verhältnis für kundige und geduldige Anleger attraktiv sein kann.
+- Bei Thrifts mit hohem Risiko ist die mögliche Rendite gewöhnlich nicht durch Risiko und Unsicherheit gerechtfertigt; wegen der hohen finanziellen Hebelung gibt es keine Sicherheitsmarge in den Aktien dünn kapitalisierter Institute mit esoterischen oder riskanten Assets.
+- Richtig umgesetzt kann die Anlage in angeschlagenen Firmen weniger Risiko tragen als traditionelles Investieren und doch deutlich höhere Renditen bieten; schlecht gemacht können die Ergebnisse desaströs sein, und nachrangige Papiere können vollständig ausgelöscht werden.
+- Die besten Schnäppchen erscheinen in der Unsicherheit und dem hohen Risiko der ersten Phase direkt nach dem Insolvenzantrag; die niedrigsten, aber berechenbarsten Renditen gibt es in der dritten Phase, nachdem der Reorganisationsplan öffentlich ist.
+- Die Rendite hängt stark vom Timing ab: Ungesicherte, aber voll gedeckte Ansprüche, die bei der Reorganisation 100 Cent je Dollar erhalten, werden faktisch zu Nullkuponanleihen, und die Rendite der Käufer hängt von der Dauer des Verfahrens ab.
+- Wer eine lange Insolvenz erwartet, zahlt natürlich weniger als ein optimistischerer Anleger, wenn er dieselbe Rendite erzielen will.
+- Vorrangige Papiere bieten häufig weniger Rendite als nachrangige Ansprüche, aber auch viel weniger Risiko; solange sie nicht voll oder fast voll bedient werden, erhalten nachrangige Klassen kaum wesentlichen Wert.
+- Fulcrum Securities, die Klasse, die durch die Assetwerte nur teilweise gedeckt ist, liegen in der Mitte des Risikospektrums: Sie profitieren am direktesten von Wertsteigerungen und leiden am direktesten unter Wertverlust.
+- Nachrangige Papiere können spektakuläre Renditen bringen und desaströs enden; sie dienen oft als aus dem Geld liegende Optionen auf bessere Ergebnisse oder einen höheren Wert.
+- Die Stammaktien insolventer Firmen handeln häufig deutlich über ihrem Reorganisationswert, der oft nahe null liegt; als Regel sollte man sie zu praktisch jedem Preis meiden, weil das Risiko groß und die Rendite sehr unsicher ist.
+- Steigt der Marktpreis, sinkt die Sicherheitsmarge: die mögliche Rendite nimmt ab und das Abwärtsrisiko steigt.
+- Renditen sind immer im Kontext des eingegangenen Risikos zu prüfen.
+- Manager über ihre Renditen zu vergleichen ist einfach; die Risiken, die sie dafür eingegangen sind, lassen sich außer im Rückblick nicht bewerten.
+- Risiko ist der Betrag und die Wahrscheinlichkeit eines möglichen Verlusts.
+- Return ist der mögliche Gewinn.
+- Die Rendite einer kurzen Periode ist vom Glück beeinflusst; nach den Gesetzen der Wahrscheinlichkeit kann fast jeder über einen gegebenen Messzeitraum phänomenalen Erfolg erreichen.
 
 ## Funktionsweise
 
@@ -91,6 +144,10 @@ aktualisiert: 2026-11-29
 - Die Belohnungsschätzung soll auf denselben Faktoren beruhen wie die Trade-Entscheidung, nicht auf einem davon unabhängigen Faktor.
 - Glaubt man, eine Korrektur stehe vor dem Abschluss, ist die Mindestbelohnung ein neues Extrem jenseits des Hochs oder Tiefs, an dem die Korrektur begann. Die 100-Prozent-Alternate-Price-Projection ist ein weiteres logisches Ziel und wird oft, nicht immer, vom nächsten Abschnitt erreicht.
 - Genannte Arten, eine Belohnung zu berechnen, sind typische E-Wave-Preisziele, frühere Unterstützung oder früherer Widerstand, die Wahrscheinlichkeit, ein Swing-Hoch oder Swing-Tief zu überschreiten, und die prozentuale Preisänderung. Manches davon ist logisch und nützlich, manches nur ein Vorwand, eine Zahl zu erzeugen.
+- Portfolio Insurance sollte das Abwärtsrisiko eines Aktienportfolios gegen eine leichte Kürzung der möglichen Rendite kappen. Bei jedem Marktrückgang von 3 Prozent sollten Anleger Aktienindex-Futures verkaufen und damit jedes weitere Marktrisiko beseitigen.
+- In der Theorie war der größte Verlust, unabhängig vom weiteren Marktrückgang, die ersten 3 Prozent. Bei einer Erholung sollten die Futures zurückgekauft und das Marktrisiko wieder aufgebaut werden.
+- Folgt auf den Rückgang von 3 Prozent eine Erholung, müssen die Futures mit Verlust zurückgekauft werden. Ist die Volatilität viel höher als erwartet, bricht die Theorie zusammen, weil sich Verluste von jeweils 3 Prozent wiederholen.
+- Eine Anleihe einer insolventen Firma kann zum richtigen Preis die Risiko- und Renditemerkmale einer Aktienanlage haben. Versorgeraktien können die stabilen Cashflow-Merkmale hochwertiger Anleihen zeigen. Equity Stubs, niedrig bewertete stark gehebelte Aktien, können Warrants ähneln: hohe mögliche Rendite bei erheblichem Risiko.
 
 ## Voraussetzungen
 
@@ -176,6 +233,7 @@ aktualisiert: 2026-11-29
 - Ohne Beachtung des Chance-Risiko-Verhältnisses werden über die Zeit Verlustwetten gemacht, weil nach Kosten, menschlichem Fehler und anderen Risiken die Trefferchance unter 50 Prozent liegt.
 - Mit mindestens 1:3 lassen sich Verlierer früh schneiden und Gewinner laufen. Fehlt die Disziplin, verkaufen die meisten Gewinner zu früh und reiten Verlierer zu lange.
 - Die Einstiegsgründe gehören ins Journal. Fällt die ursprüngliche These, kann der Trade vom Tisch, aber das ist keine Ausrede für einen frühen Ausstieg.
+- Die Unsicherheiten eines Bottom-up-Anlegers sind begrenzt: was das Geschäft wert ist, ob dieser Wert hält, bis die Aktionäre von seiner Realisierung profitieren, wie wahrscheinlich die Lücke zwischen Preis und Wert sich schließt, und welches Risiko und welche Belohnung der aktuelle Marktpreis bietet.
 
 ## Risiken und Grenzen
 
@@ -195,6 +253,11 @@ aktualisiert: 2026-11-29
 - Stop-Losses passen zu Momentum, weil ein Richtungswechsel in die Gegenposition führt und dieser neue Einstieg den Stop der verlierenden Position ersetzt; sie passen nicht zu Mean Reversion, weil sie deren Einstiegssignalen widersprechen.
 - Große Positionen können große Verluste erzeugen, die emotional und finanziell schwer aufzuholen sind.
 - Ein weiter Stop, um der Position Luft zu geben, und das Nachkaufen gegen den Lauf brechen die Risikoregeln und enden oft im großen Verlust oder darin, dass der Broker die Position schließt, wenn die Margin aufgebraucht ist.
+- Wer die künftige Marktrichtung vorhersagen könnte, würde bei bevorstehendem Anstieg voll und mit geliehenem Geld teilnehmen und vor dem Rückgang aussteigen. Viel mehr Anleger behaupten diese Fähigkeit, als sie besitzen; Klarman hat keinen einzigen getroffen, der sie wirklich hat.
+- Wer weiß, dass er Wertpapierkurse nicht genau vorhersagen kann, ist nach Klarman gut beraten, Value Investing zu erwägen, eine in allen Anlageumfeldern sichere und erfolgreiche Strategie.
+- Das Buch ist ein Bauplan, der bei sorgfältiger Befolgung eine gute Möglichkeit von Anlageerfolg bei begrenztem Risiko bietet. Eine narrensichere Formel gibt es nicht, und mehr können Anleger vernünftigerweise nicht erhoffen.
+- Überteuerte Anlagen sind oft verfügbar, weil die Finanzmärkte zur Überbewertung neigen und weil Marktkräfte eine Überbewertung schwer korrigieren, solange genug Spekulanten weiter zu viel zahlen. Skrupellose Anbieter sind gesetzlich nicht verpflichtet, zu einem fairen Preis zu verkaufen.
+- Ein Dollar für Biotechnologieforschung ist riskanter als ein Dollar für Versorgungsausrüstung: Die Verlustwahrscheinlichkeit ist höher, und ein größerer Anteil des Einsatzes steht auf dem Spiel.
 
 ## Beispiele
 
@@ -224,6 +287,24 @@ aktualisiert: 2026-11-29
 - Die Fehlbewertung von Royal Dutch gegen Shell von etwa 30 Prozent im September 1980 brauchte rund vier Jahre, um zu verschwinden, und warf für das Tragen des Noise-Trader-Risikos etwa 7 Prozent pro Jahr ab; diese 7 Prozent sind ex post aus einer Periode, in der die Lücke sich schloss, sie hätte sich ausweiten und einen Verlust bringen können.
 - Hebel hätte die Durchschnittsrendite heben können, dann mussten aber die Kosten des Hebels und das Risiko einer ungünstigen Liquidation bei weiterer Ausweitung eingerechnet werden; ex ante war der Trade bei 30 Prozent Fehlbewertung und fundamental identischen Papieren vielleicht nicht besonders attraktiv.
 - Wer Mitte 1983 die relativ billige Royal Dutch bei 10 Prozent Abschlag kaufte und die entsprechende Zahl Shell leerverkaufte, sah den Abschlag sechs Monate später auf nahezu 25 Prozent steigen.
+- Junk Bonds boten mehrere hundert Basispunkte jährlich über US-Staatsanleihen, das Risiko aber den möglichen Verlust der gesamten Anlage. Das war zu wenig Rendite für das erhebliche Risiko.
+- Die 11,875-prozentigen Texaco-Schuldverschreibungen fällig 1. Mai 1994 handelten nach dem Crash vom Oktober 1987 aktiv bei 90, flat, der Preis enthielt ungefähr achtzehn Monate aufgelaufener Zinsen. Bei voller Zahlung von Kapital und Zinsen nach dem Chapter 11 hätten Käufe bei 90 annualisierte Renditen von 44,1 Prozent, 25,4 Prozent und 19,5 Prozent gebracht, je nach Haltedauer von einem, zwei oder drei Jahren ab dem 1. November 1987.
+- Die 18-prozentigen Zweithypotheken-Anleihen der Public Service Company of New Hampshire handelten Anfang 1989 etwa zum Nennwert. Außer der Möglichkeit einer fast verdoppelten Zinsrate war das Abwärtsrisiko neben kurzfristigen Schwankungen unwesentlich. Anleger konnten annualisierte Renditen von 18 Prozent bei sehr niedrigem Risiko erzielen, wegen des unsicheren Zeitpunkts der Rückzahlung.
+- Erie Lackawanna notierte Ende 1987 bei Kursen bis hinunter zu 110 Dollar je Aktie, bei fast 140 Dollar Cash je Aktie plus einem erheblichen, gut unterlegten Steuererstattungsanspruch gegen den IRS. Der Abschlag galt schon auf den Netto-Cash je Aktie ohne den Erstattungsanspruch. Das Abwärtsrisiko schien null zu sein.
+- Ein Anleger mit 16 Prozent Jahresrendite über ein Jahrzehnt hat am Ende mehr Geld als einer mit 20 Prozent in neun Jahren und dann einem Verlust von 15 Prozent im zehnten Jahr.
+- Nur bei den sichersten Anlagen ist die Rendite beim Kauf bekannt: Ein einjähriger Treasury Bill zu 6 Prozent bringt am Ende des Jahres 6 Prozent. Kauft man hundert Aktien der Chrysler Corporation, hängt die Rendite fast ganz vom Kurs beim Verkauf ab; erst dann lässt sie sich berechnen.
+- 1983 ignorierten oder verrissen Anleger die Aktie von Nabisco, sodass sie mit Abschlag zu anderen Lebensmittelkonzernen handelte. Das Chance-Risiko-Verhältnis wurde günstiger und schuf eine Kaufgelegenheit für Kontrarier.
+- Der konservativ gerechnete Nettobarwert von Esco lag je nach Annahme zwischen 4,70 und 14,76 Dollar je Aktie, in beiden Fällen deutlich über dem Kurs von 3 Dollar und ohne hoch optimistische Annahmen. Bei über 25 Dollar materiellem Buchwert je Aktie und geringer Schuld war die Sicherheitsmarge hoch.
+- Becor Western fiel nach dem Crash 1987 unter 10 Dollar, bei 12 Dollar Buchwert fast ganz in Cash; die Fusionsgegenleistung lag bei mindestens 14 Dollar und am Markt bei etwa 14,25 Dollar, sodass bei 12 Dollar oder darunter wenig Abwärtsrisiko und eine spürbare, prompte Rendite gegenüberstanden.
+- Die BankAmerica-Vorzugsaktie aus der Seafirst-Übernahme 1983 fiel zeitweise auf Niveaus, die selbst im schlechtesten Fall attraktiv waren: überstiegen die Verluste 500 Millionen Dollar auf einem festgelegten Pool von 1,2 Milliarden Dollar problematischer Kredite, würde die Vorzugsaktie mit 25 Dollar ursprünglichem Nennwert voraussichtlich zu nur 2 Dollar je Aktie eingezogen.
+- Die Contingent-Value Rights von Dow an die Marion-Aktionäre waren Puts auf die Marion-Aktie mit einer Obergrenze von 15,77 Dollar je Right.
+- Jamaica Savings Bank bot im Juni 1990 16 Millionen Aktien zu 10 Dollar an, nur 47 Prozent des Buchwerts und das Zehnfache des Pro-forma-Gewinns; die Hälfte des Erlöses, 80 Millionen Dollar, blieb in der Holding und hätte bei einem Rückkauf zu zwei Dritteln des Buchwerts ein Drittel der gerade ausgegebenen Aktien aufnehmen können, wodurch der Pro-forma-Buchwert je Aktie von 21,12 auf 25,00 Dollar gestiegen wäre, ein Plus von 18 Prozent.
+- Der erste Handel in JSB lag 30 Prozent über dem Ausgabepreis, und die Aktie blieb auch im späteren Kursrückgang des Marktes mit einem Aufschlag.
+- Im Tauschbeispiel muss Company X die Schuld von 100 auf 75 Millionen Dollar senken und bietet Anleihehaltern, deren Papiere bei 50 Cent notieren, neue Anleihen gleicher Seniorität im Wert von 75 Cent; wer tauscht, während andere halten, opfert 25 Prozent, und scheitert der Schuldner trotzdem, stehen die Tauschenden wegen des geringeren Nennbetrags schlechter da.
+- Am riskanten Ende stehen stark umkämpfte oder modeabhängige Geschäfte, die an wenigen Schlüsselpersonen hängen und wenige materielle Assets besitzen, Firmen mit kundenspezifischen Produkten und Finanzfirmen, die besonders vom Vertrauen von Anlegern und Kunden abhängen, etwa Ames Department Stores und die hoch gehebelte Integrated Resources.
+- Am risikoarmen Ende stehen überverschuldete kapitalintensive Schuldner, möglicherweise mit Monopol oder Beinahe-Monopol, und Geschäfte mit homogenen Produkten ohne offene rechtspolitische Fragen, etwa die gesicherten Anleihen der Public Service Company of New Hampshire und von Jones & Laughlin Steel, einer Tochter von LTV.
+- Die nachrangigen Anleihen von Harcourt Brace Jovanovich handelten im Januar 1990 bei 25 Cent, während das Geschäft fast sicher 1,4 bis 1,7 Milliarden Dollar wert war, vielleicht mehr, bei nur etwa 800 Millionen Dollar vorrangiger Schuld und 950 Millionen Dollar Nachrang; selbst im pessimistischen Fall und bei schlechteren Ergebnissen war das außerordentlich attraktiv.
+- Der gleichzeitige Kauf der nachrangigen Anleihen der Bank of New England zu 10 bis 13 und der Leerverkauf der Aktie zu etwa 3,50 Dollar in gleichem Dollarbetrag wirkte unter jedem denkbaren Szenario risikoarm.
 
 ## Unterschiedliche Quellenpositionen
 

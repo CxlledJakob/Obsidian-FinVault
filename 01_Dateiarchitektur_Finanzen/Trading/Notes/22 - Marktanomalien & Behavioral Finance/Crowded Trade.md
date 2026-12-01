@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Crowded Trade
@@ -77,9 +77,20 @@ aktualisiert: 2026-11-29
 - Wer in den letzten Jahren den S&P verkauft oder leerverkauft hätte, abgesichert oder nicht, wäre inzwischen mit Sicherheit aus dem Geschäft.
 - Das Wachstum des institutionellen Investierens im Index hat Anlagen in Aktien außerhalb des Index, gemessen an der relativen Performance, zunehmend teuer gemacht.
 - Historische Bewertungen geben wenig Führung für das, was kommen wird, und selbst die negativen Gewinnüberraschungen von 1998 schienen den Markt nicht zu erschüttern.
+- Portfolio Insurance ist für einen einzelnen Anleger schon unpraktisch und wird gefährlich, wenn viele Anleger sie zugleich betreiben.
+- Verkaufen zu viele Portfolio-Versicherer hektisch Aktienindex-Futures, können die Futures unter die Aktienkurse fallen. Arbitrageure kaufen dann die billigen Futures und verkaufen die Aktien. Dieser Verkauf drückt die Aktien weiter und kann weitere Futures-Verkäufe der Versicherer erzwingen. Ein Teufelskreis kann entstehen.
+- Am Montag, dem 19. Oktober 1987, wurden nach einem scharfen Rückgang in der Vorwoche Aktienindex-Futures im Wert von Abermilliarden Dollar in unablässigen Wellen von Portfolio-Versicherern verkauft. Die Futures fielen dadurch bis zu 10 Prozent unter die Aktienkurse.
+- Die Vorstellung, Abwärtsrisiko lasse sich durch den Verkauf von Futures entkommen, war an diesem Tag innerhalb weniger Stunden widerlegt. Eine scheinbar konservative Strategie zur Verlustvermeidung spielte eine wichtige Rolle im schwersten Debakel der jüngeren Finanzgeschichte.
+- Indexierung wird selbstzerstörerisch, je mehr Anleger sie übernehmen. Je höher der Anteil der Indexierer, desto ineffizienter werden die Märkte, weil immer weniger Recherche und Fundamentalanalyse stattfinden.
+- Im Extrem, wenn alle indexieren, würden sich die Aktienkurse relativ zueinander nie mehr ändern, weil niemand mehr übrig wäre, der sie bewegt.
 
 ## Funktionsweise
 
+- In spezialisierten Feldern wie Insolvenz und Risk Arbitrage gibt es einen Zyklus der Ergebnisse, der an der relativen Popularität des Ansatzes zu einem Zeitpunkt hängt.
+- Wird ein Feld populär, fließt mehr Geld zu den Spezialisten; die zusätzlichen Käufe bieten die Preise hoch, steigern die kurzfristigen Renditen und erzeugen teilweise eine sich selbst erfüllende Prophezeiung, die noch mehr Anleger anzieht.
+- Der Zufluss erzeugt starke Ergebnisse für die frühesten Anleger, die daraus folgenden höheren Preise senken aber die künftigen Renditen.
+- Die gute Performance, weitgehend von denen erzeugt, die vor der Popularität dabei waren, endet, und es folgt eine Phase mittelmäßiger oder schlechter Ergebnisse; die Hineingestürmten werden ernüchtert, und Kunden ziehen Gelder so schnell ab, wie sie sie wenige Jahre zuvor eingezahlt haben.
+- Die Rückgaben zwingen die Manager, Positionen zu verkaufen; der Verkaufsdruck drückt die Preise und verschärft die schlechte Performance, bis viel des heißen Geldes das Feld verlässt und die kleinere verbleibende Zahl die bestehenden Gelegenheiten und die neuen Schnäppchen aus dem Zwangsverkauf nutzen kann.
 
 ## Voraussetzungen
 
@@ -95,6 +106,11 @@ aktualisiert: 2026-11-29
 - Ein einseitiger, von momentumbasierten zynischen Anlegern getriebener Markt ist sehr riskant. Fehlende fundamentale Überzeugung, kurze Horizonte, Überkonfidenz, vor dem Hoch auszusteigen, und die Einigkeit der Positionierung lassen die Abwicklung viel schneller laufen, als viele erwarten.
 - Eine starke Implikation positiver Rückkopplungssysteme ist, dass eine moderate Bewegung außergewöhnlich unwahrscheinlich ist. Die Preise bewegen sich entweder kaum oder sehr scharf.
 - Eine fast rationale Blase aus Kurzsichtigkeit und Überkonfidenz passte nach Montier, Global Equity Strategy vom 12. Januar 2004, am ehesten auf die damaligen Marktbedingungen.
+- Barron's beschreibt eine sich selbst verstärkende Rückkopplung: Der Erfolg des Indexierens hebt die Performance des Index, und das fördert weiteres Indexieren. Dreht der Markttrend, wirkt der Verkauf auf die Indexierer zurück und verschärft den Run auf die Ausgänge.
+- Window Dressing, der Kauf der besten Performer des Quartals und der Verkauf deutlicher Underperformer vor dem Bericht an die Kunden, verschärft Kursbewegungen in beide Richtungen. Fallen gedrückte Titel weiter, können daraus Gelegenheiten für Value-Anleger entstehen.
+- Risk Arbitrage ist keine plötzliche Mode wie Home-Shopping-Firmen oder geschlossene Länderfonds; langfristig bleibt das Feld attraktiv, weil die Komplexität der Analyse die Zahl fähiger Teilnehmer begrenzt und die Renditen, die im Allgemeinen unabhängig vom Gesamtmarkt anfallen, nicht zu den Zielen relativ-performance-orientierter Anleger passen.
+- Weil die große Mehrheit der Anleger Risk Arbitrage meidet, besteht eine erhebliche Wahrscheinlichkeit, dass die Handvoll, die fähig ist und durchhält, attraktive Renditen erzielt.
+- Außer in kurzen Phasen, in denen Thrifts bei Privatanlegern populär waren, wurde dieses Feld praktisch ignoriert; nur eine kleine Zahl professioneller Anleger blieb über Jahre dabei.
 
 ## Beispiele
 
@@ -103,6 +119,14 @@ aktualisiert: 2026-11-29
 - Der Dollar-Yen-Carry war seit 1995 hoch profitabel: Aufwertung des Dollar gegen den Yen mit kurzer Pause 1997 plus positivem Zinsdifferential, Leihe in Yen und Kauf von Dollar-Assets. Die lange Aufwertung zog die Trendfolger an, und fast alle nutzten den Trade massiv aus, vergleichbar dem Reflation-Trade.
 - Die Umkehr begann mit dem russischen Ausfall im August 1998. Bis Anfang Oktober fiel der Dollar gegen Yen und D-Mark um weniger als 10 Prozent. In der Woche ab dem 5. Oktober schloss der Dollar 15 Prozent schwächer, während Dollar/D-Mark dieselbe Woche um weniger als 2 Prozent fiel. Der Spread zwischen Dreimonatsgeld und langen Anleihen stieg außerhalb Japans in einer Woche um fast 100 Basispunkte. Das weist kumulativ auf die Abwicklung des Yen-Carry.
 - Der Börsenkrach 1987 enthält viel positives Feedback durch Portfolio Insurance, dynamisches Hedging und informelle Stop-Losses, nach Shiller 1987 und 1989. Schnabel und Shin (2003) sehen Parallelen zwischen LTCM und den europäischen Märkten von 1763.
+- Wird eine Aktie in einen Index aufgenommen, müssen Hunderte oder Tausende Portfoliomanager sie sofort kaufen, um jederzeit voll im Index investiert zu sein. Am Aufnahmetag springt der Kurs wegen der begrenzten Liquidität oft deutlich, ohne dass sich etwas Fundamentales geändert hat.
+- Als Blockbuster Entertainment Anfang 1991 in den S&P 500 aufgenommen wurde, stieg die Marktkapitalisierung an einem Tag um über 155 Millionen Dollar oder 9,1 Prozent, weil so viele Fondsmanager kaufen mussten.
+- Barron's hat berechnet, dass Aktien nach Aufnahme in den S&P 500 den Markt in der ersten Woche um fast 4 Prozent schlugen.
+- Small-Cap-Indexfonds haben nur begrenzte Liquidität. Zuflüsse treiben die Kurse nach oben, Rückgaben drücken sie nach unten. Wer so unvermeidlich teuer kauft und billig verkauft, wird seinen Index fast sicher underperformen.
+- Am 24. Oktober 1989 schichtete der Computer von Renaissance Investment Management rund 1 Milliarde Dollar aus US-Schatzwechseln in den Aktienmarkt um. Elf der zwanzig größten prozentualen Gewinner an der NYSE an diesem Tag waren Renaissance-Ziele. Die Kurse stiegen nicht wegen der Geschäftsgrundlagen, sondern weil der Computer die Aktien bis 16 Uhr gekauft haben wollte.
+- Anfang der 1980er gab es nur ein paar Dutzend Risk-Arbitrageure mit jeweils kleinen Kapitalpools; ihre wiederholten Erfolge wurden publik, neue Boutiquen entstanden, und die Konkurrenz zerstörte die Renditen nicht sofort, weil das Angebot solcher Anlagen durch die gleichzeitige Beschleunigung der Übernahmen mitstieg.
+- Ende der 1980er waren viele neue Teilnehmer in der Risk Arbitrage, darunter relativ unkundige Privatanleger und Konzerne; sie verengten die Spreads, senkten die Renditen bei mehr Risiko, und die früheren Überschussrenditen verschwanden.
+- 1990 platzten mehrere große Übernahmen, die Fusionstätigkeit brach dramatisch ein, viele Arbitrageure erlitten erhebliche Verluste, Kapital wurde abgezogen, Arbitrage-Abteilungen großer Wall-Street-Firmen wurden geschlossen und zahlreiche Boutiquen gaben auf; das erhöht die Wahrscheinlichkeit höherer künftiger Renditen für die, die weitermachen.
 
 ## Unterschiedliche Quellenpositionen
 

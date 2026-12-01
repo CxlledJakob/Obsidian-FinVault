@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Operativer Cashflow
@@ -119,6 +119,10 @@ aktualisiert: 2026-11-29
 - Der Gross Cash Flow des laufenden Jahres auf dem bestehenden Asset ist gewöhnlich der Nachsteuer-Betriebsgewinn plus die nicht zahlungswirksamen Belastungen, Abschreibung und Amortisation.
 - Der Nachsteuer-Betriebsgewinn der Free-Cashflow-Rechnung und der Nachsteuer-Betriebsgewinn der EVA-Rechnung müssen übereinstimmen. Anpassungen für Operating Leases und Forschungsausgaben gelten für beide.
 - In der stabilen CFROI-Formel steht (CFROI mal Bruttoinvestition minus Abschreibung und Amortisation) mal (1 minus Steuersatz) als operativer Nachsteuerterm vor den Nettoinvestitionen und der Änderung des Working Capital.
+- In der Insolvenz steigt der Cashflow, wenn Kosten durch die Ablehnung von Verträgen oder durch gewöhnliche Sparmaßnahmen sinken, und mehr vom Free Cashflow bleibt erhalten, weil Zinsen auf ungesicherte Schuld ausgesetzt und Dividenden auf Stamm- und Vorzugsaktien gestoppt werden.
+- Steuerliche Verlustvorträge aus früheren Verlusten oder aus Abschreibungen in der Insolvenz verrechnen aktuell fällige Steuern und mehren das Cash.
+- Zinsen auf das überschüssige Cash, das sich während der Insolvenz aufbaut, sind keine Ertragsquelle der reorganisierten Firma.
+- Die hohen Kosten eines Chapter-11-Verfahrens für Investmentbanking, Recht und Verwaltung, oft zusammen mehrere Prozent oder mehr des Werts der Masse, enden mit dem Austritt und verzerren bis dahin den Cashflow.
 
 ## Voraussetzungen
 
@@ -133,6 +137,8 @@ aktualisiert: 2026-11-29
 
 - Die Begründung, EBITDA sei der operative Cashflow der Firma, trägt nicht. Viele der Firmen, für die das EBITDA-Multiple genutzt wird, haben Investitionsausgaben, die den Cashflow abziehen.
 - Der Free Cashflow an die Firma ist der Gewinn vor Zinsen und nach Steuern minus (Investitionsausgaben minus Abschreibung und Amortisation plus Änderung des Working Capital). Er ist damit enger als ein EBITDA, das die Reinvestition nicht abzieht.
+- Es ist leicht, den scheinbaren Schutz einer Anleihe durch Assets anzusehen und Probleme bei Gewinn oder Cashflow zu ignorieren; Anleger sollten bei den festverzinslichen Papieren sich schnell verschlechternder Geschäfte vorsichtig sein.
+- Verliert ein Geschäft operativ Cash schon vor dem Zinsaufwand, folgen oft sich beschleunigende Verluste, besonders bei hoher Hebelung; kommt die Wende nicht schnell, kommt sie vielleicht gar nicht.
 
 ## Beispiele
 

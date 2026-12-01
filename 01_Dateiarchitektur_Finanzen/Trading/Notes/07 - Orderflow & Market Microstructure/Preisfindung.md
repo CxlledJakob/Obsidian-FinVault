@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Preisfindung
@@ -56,6 +56,16 @@ aktualisiert: 2026-11-29
 - Erdgas notiert in US-Dollar je Million British thermal units. Ein Btu ist die Wärmemenge, die nötig ist, um ein Pfund Wasser um ein Grad Fahrenheit zu erwärmen. Das physische Volumen wird in Mcf gemessen, tausend Kubikfuß, grob gleich einem MMBtu.
 - Benzin und Heizöl notieren in Cent je Gallone, Rohöl in Dollar je Barrel. Ein Barrel sind 42 Gallonen, deshalb wird der Crack Spread von Cent und Gallonen auf Dollar und Barrel umgerechnet. Am 1. Juni 2012 ergab das beim 3:2:1 einen theoretischen Crack von 27,95 Dollar je Barrel.
 - Die USA sind in fünf Petroleum Administration for Defense Districts geteilt. Für den Rohölpreis und den Crack zählen PADD II und PADD III, weil dort die meisten US-Raffinerien sitzen. Die Heizölnachfrage kommt vor allem aus PADD I und ist für den Heizölpreis entscheidend.
+- Wertpapierkurse werden kurzfristig durch Angebot und Nachfrage bestimmt, und diese Kräfte korrelieren zu einem gegebenen Zeitpunkt nicht notwendig mit dem Wert.
+- Graham und Dodd: Der Markt ist keine Waage, sondern eine Wahlmaschine, auf der zahllose Einzelne Entscheidungen registrieren, die teils aus Vernunft und teils aus Emotion entstehen.
+- Langfristig bewegen sich die Kurse tendenziell auf den inneren Wert zu, ohne ihm künftig genau zu gleichen. Stets entfernen sich manche Papiere, während andere sich nähern.
+- Mr. Market kann sehr attraktive Gelegenheiten zum Kauf und zum Verkauf schaffen.
+- Vorübergehende Kursvolatilität aus kurzfristigem Angebot und Nachfrage von Kursbewegungen zu trennen, die aus den Geschäftsgrundlagen kommen, ist nicht immer leicht. Die Wirklichkeit kann erst im Nachhinein klar werden.
+- Märkte bestehen wegen Meinungsunterschieden. Wäre der Wert genau bestimmbar, gäbe es weniger Differenzen, die Kurse schwankten seltener und der Handel nähme ab.
+- Jedes gehandelte Asset hat eine Wertspanne, begrenzt durch den Wert für den Käufer und den Wert für den Verkäufer. Der Transaktionspreis liegt dazwischen. Die Differenz kann aus verschiedenen Zukunftsannahmen, verschiedenen Nutzungen und verschiedenen Diskontsätzen stammen.
+- Eine Liquidation legt offen, ob Aktien Papierstücke sind, die endlos hin und her gehandelt werden, oder anteilige Rechte an Unternehmen. Sie kehrt den Eigentümern die Barerlöse des Verkaufs an den Meistbietenden aus und zwingt unter- oder überbewertete Kurse auf den inneren Wert.
+- Das Votum des Aktienmarkts ist besonders auf lange Sicht nicht notwendig zutreffend, liefert aber eine ungefähre nahe Einschätzung des Werts.
+- Der Börsenwert vergleichbarer Geschäfte ist ein Maßstab dafür, was ein Papier morgen erlösen könnte, und kein Eingeständnis der Markteffizienz.
 
 ## Funktionsweise
 
@@ -103,6 +113,7 @@ aktualisiert: 2026-11-29
 
 ## Beispiele
 
+- Anfang 1991 bestand zwischen den Finanzmärkten und Hasbro ein scharfer Bewertungsunterschied bei Tonka. Hasbro zahlte mehr als andere Bieter, weil die Zusammenlegung höhere Cashflows versprach als der Stand-alone-Betrieb. Die Übernahme löste den Unterschied auf.
 
 ## Unterschiedliche Quellenpositionen
 

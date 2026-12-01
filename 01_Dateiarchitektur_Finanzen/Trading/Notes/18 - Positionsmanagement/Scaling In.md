@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-01
 ---
 
 # Scaling In
@@ -21,6 +21,7 @@ aktualisiert: 2026-11-01
 - Scaling-in, in der Tradersprache auch Averaging-in, heißt bei einem linearen mean-revertierenden Modell, bei jedem Preisschritt zu kaufen oder zu verkaufen.
 - Scaling-in, auch averaging-in, vergrößert das investierte Kapital, je weiter der Preis eines Assets, eines Spreads oder eines Portfolios vom Mittel abweicht, weil der mögliche Gewinn aus der späteren Umkehr mitwächst.
 - Genau das tut die lineare Mean-Reversion-Strategie.
+- Average-down heißt, mehr von einem Wertpapier unter den früheren Kaufpreisen zu kaufen, sodass die durchschnittlichen Kosten sinken.
 
 ## Kernaussagen
 
@@ -57,6 +58,12 @@ aktualisiert: 2026-11-01
 - Die Schwelle p-Dach ist (F minus L1) geteilt durch (F minus L2); darunter schlägt all-in bei L1 sowohl all-in bei L2 als auch average-in, darüber schlägt all-in bei L2 die beiden anderen.
 - Es gibt damit keinen Fall, in dem average-in bei konstantem p den höchsten erwarteten Gewinn hat.
 - Die Rechnung nimmt an, dass die Rückkehr nach F auf die eine oder andere Weise sicher ist.
+- Eine Teilposition lässt die Reserve, bei fallenden Kursen den Durchschnitt zu verbilligen.
+- Die eigene Bereitschaft, nachzukaufen, hilft, eine künftige Anlage von einer Spekulation zu unterscheiden.
+- Ist das Papier wirklich eine gute Anlage und keine Spekulation, will man es bei niedrigeren Preisen in größerer Menge besitzen.
+- Wer schon vor dem Kauf merkt, dass er bei tieferen Kursen nicht nachkaufen will, sollte den Kauf wahrscheinlich unterlassen.
+- Über diese fehlende Bereitschaft lassen sich schlecht geführte, hoch gehebelte, in unattraktiven Geschäften tätige oder unverständliche Firmen erkennen und ablehnen.
+- Stop-Loss-Orders knapp unter dem Einstand nutzen den Kursrückgang nicht, um die Bestände zu erhöhen.
 
 ## Risiken und Grenzen
 

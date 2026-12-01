@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Inflation
@@ -187,6 +187,11 @@ aktualisiert: 2026-11-29
 - Die Bruttoinvestition für den CFROI entsteht, indem zum Buchwert die kumulierte Abschreibung und Inflationsanpassungen addiert werden. Der erwartete Restwert am Ende der Lebensdauer, in heutigen Dollar, ist gewöhnlich der nicht abschreibbare Teil der Anfangsinvestition, etwa Grund und Gebäude, auf heutige Dollar angepasst.
 - Der CFROI ist der interne Zinsfuß auf reale, nicht nominale Cashflows und wird mit den realen Kapitalkosten verglichen. Die interne-Zinsfuß-Analyse eines Projekts kann ganz nominal erfolgen und dann mit nominalen Kapitalkosten verglichen werden, oder ganz real und dann mit realen Kapitalkosten.
 - Der Fade des CFROI läuft auf die realen Kapitalkosten zu. Holt projiziert eine Firma mit 20 Prozent aktuellem CFROI und 8 Prozent realen Kapitalkosten mit über die Zeit sinkendem CFROI.
+- Niemand weiß, ob die Wirtschaft schrumpft oder wächst und wie schnell, wie hoch die Inflation sein wird und ob Zinsen und Aktienkurse steigen oder fallen.
+- Trends von Inflation oder Deflation lassen Unternehmenswerte schwanken. Value Investing kann in einem inflationären Umfeld sehr gut funktionieren.
+- Kauft man für fünfzig Cent einen Dollar Wert in einem Asset, das mit der Inflation im Wert steigt, etwa Rohstoffvorkommen oder Immobilien, kann eine Investition von fünfzig Cent heute zur Realisierung eines Werts führen, der deutlich über einem Dollar liegt.
+- In der Inflation können Anleger nachlässig werden und 1 Dollar Assets für 70 oder 80 Cent oder sogar 1,10 Dollar statt für 50 Cent kaufen. Wird die Inflation von den meisten antizipiert und werden die Kurse hochgeboten, kann eine anschließende Verlangsamung der Inflationsrate einen Kursrückgang verursachen.
+- In einem deflationären Umfeld neigen Assets dazu, im Wert zu fallen. Einen Dollar Assets für fünfzig Cent zu kaufen ist kein Schnäppchen, wenn der Assetwert fällt.
 
 ## Funktionsweise
 
@@ -214,6 +219,12 @@ aktualisiert: 2026-11-29
 - Eine aus Fundamentaldaten gerechnete Wachstumsrate kann für stabiles Wachstum in einer Währung mit niedriger erwarteter Inflation zu hoch sein. Bei Telesp wären 5,46 Prozent ein solcher Fall; der risikofreie Satz in Real lag im Mai 2011 bei 7 Prozent.
 - Keine Firma kann dauerhaft schneller wachsen als das langfristige nominale Wachstum der Wirtschaft.
 - Der risikofreie Satz ist ein brauchbarer Proxy für dieses langfristige nominale Wachstum, weil er aus zwei Teilen besteht: der erwarteten Inflation und der erwarteten Realrendite. Die Realrendite muss langfristig dem realen Wachstum entsprechen.
+- Weil Anleger nicht vorhersagen können, wann Werte steigen oder fallen, soll die Bewertung immer konservativ erfolgen und dem Liquidationswert im Worst Case neben anderen Methoden erhebliches Gewicht geben.
+- Anleger, die Deflation fürchten, könnten einen größeren Abschlag als gewöhnlich zwischen Preis und zugrunde liegendem Wert verlangen, um neu zu investieren oder Positionen zu halten. Normalerweise schon selektive Anleger würden dann wahrscheinlich noch mehr Würfe vorbeigehen lassen.
+- Die Aussicht auf Asset-Deflation erhöht die Bedeutung des Zeithorizonts und eines Katalysators für die Realisierung des zugrunde liegenden Werts. Kann man nicht sagen, ob und wann man den Wert realisiert, will man sich vielleicht gar nicht engagieren.
+- Wird der zugrunde liegende Wert kurzfristig direkt zugunsten der Aktionäre realisiert, werden die längerfristigen Kräfte, die den Wert mindern könnten, gegenstandslos.
+- Die Möglichkeit anhaltender Rückgänge des Unternehmenswerts ist ein Dolch ins Herz des Value Investing. Wenn der Wert erheblicher Erosion unterliegen kann, wie groß ist dann ein ausreichender Abschlag?
+- Hyperinflation mag die US-Wirtschaft nie ruinieren, und Depressionen oder Finanzpaniken mag es nur ein- oder zweimal im Jahrhundert geben. Der umsichtige Anleger führt das Portfolio in dem Wissen, dass finanzielle Katastrophen vorkommen können und vorkommen. Der Fluss tritt vielleicht nur ein- oder zweimal im Jahrhundert über die Ufer, und trotzdem kauft man jedes Jahr eine Hochwasserversicherung.
 
 ## Risiken und Grenzen
 

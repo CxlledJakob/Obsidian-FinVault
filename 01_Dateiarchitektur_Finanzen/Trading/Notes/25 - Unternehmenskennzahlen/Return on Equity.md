@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Return on Equity
@@ -181,6 +181,8 @@ aktualisiert: 2026-11-29
 - Die Companion Variable des Kurs-Buchwert-Verhältnisses ist die Eigenkapitalrendite. Niedrige Kurs-Buchwert-Verhältnisse gehen meist mit niedriger oder negativer Eigenkapitalrendite einher, die vor einer Billig-Einstufung zu prüfen ist.
 - Die Eigenkapitalrendite in der Umsatzbewertung ist Nettomarge mal Umsatz je Buchwert des Eigenkapitals. Das erwartete Wachstum der ersten Jahre ist diese Rendite mal der Thesaurierungsquote.
 - In der Fundamental-Beta-Regression vom Januar 2011 auf 2.239 US-Firmen hat die Eigenkapitalrendite den Koeffizienten minus 0,04. Firmen mit höherer Eigenkapitalrendite haben niedrigere Betas.
+- Nach einer Abschreibung weist das Unternehmen in der Regel eine höhere Eigenkapitalrendite und bessere Gewinnmargen aus. Diese verbesserten Ergebnisse werden in die Zukunft projiziert und rechtfertigen eine höhere Börsenbewertung.
+- Anleger sollten die gelöschten historischen Fehler nicht als fehlerfreie Vergangenheit fortschreiben und nicht prognostizieren, kein heute profitables Geschäft werde sauer und keine schlechte Investition werde je wieder getätigt.
 
 ## Funktionsweise
 

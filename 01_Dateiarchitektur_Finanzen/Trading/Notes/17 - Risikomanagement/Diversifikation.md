@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Diversifikation
@@ -21,6 +21,7 @@ aktualisiert: 2026-11-29
 - Diversifikation nur nach Assetklasse, Sektor und Einzeltitel genügt nicht; nötig ist zusätzlich Diversifikation nach Timeframe.
 - Timeframe-Diversifikation setzt die Analyse in Long- und Short-Ideen um und nicht nur in mögliche Long-Positionen.
 - Ein diversifiziertes Portfolio berücksichtigt die Korrelationen zwischen den Anlagen, statt alles in die Titel mit den höchsten erwarteten Renditen zu legen.
+- Diversifikation ist der Besitz vieler statt weniger Wertpapiere; ihr Ziel ist, das Risiko unternehmensspezifischer Ereignisse für das Portfolio insgesamt zu begrenzen.
 
 ## Kernaussagen
 
@@ -313,6 +314,30 @@ aktualisiert: 2026-11-29
 - Wer die Standardabweichung der simulierten Werte zum Risikomaß macht, unterstellt, dass jedes Risiko für die Anlageentscheidung zählt und nicht nur das Risiko, das sich nicht wegdiversifizieren lässt.
 - Eine Anlage kann wegen hoher Standardabweichung der simulierten Werte abgelehnt werden, obwohl sie im Portfolio wenig zusätzliches Risiko bringt, weil ein großer Teil ihres Risikos diversifizierbar ist.
 - Für einen Anleger, der sein gesamtes Vermögen in eine einzige Anlage legt, ist diese Sicht vertretbar. Für einen Portfoliomanager, der zwei riskante Aktien für ein diversifiziertes Portfolio vergleicht, führt sie in die Irre. Die abgelehnte Aktie mit der höheren Varianz der simulierten Werte kann mit den übrigen Anlagen unkorreliert sein und kaum marginales Risiko haben.
+- Gruppenscheidung institutioneller Anleger erzeugt Konformität, Trägheit und übertriebene Diversifikation.
+- Ein Verwalter eines Portfolios von 1 Milliarde Dollar kann für eine vernünftige, aber nicht übertriebene Streuung 50 Millionen Dollar in jede von zwanzig Aktien legen.
+- Um illiquide Positionen zu vermeiden, kann die Anlage auf höchstens 5 Prozent der ausstehenden Aktien begrenzt werden. Mit 50 Millionen Dollar je Titel folgt eine Mindestmarktkapitalisierung von 1 Milliarde Dollar, denn 5 Prozent von 1 Milliarde sind 50 Millionen. Anfang 1991 gab es nur 559 solche Firmen. Tausende andere fallen unabhängig vom einzelnen Verdienst heraus.
+- Die meisten großen Häuser prüfen nur Large Caps, weil in kleine und mittlere Firmen nur bescheidene Beträge passen und sich die Analyse nicht rechtfertigt.
+- Gute Anlageideen sind knapp. Die Rendite je investiertem Dollar sinkt, wenn das verwaltete Vermögen steigt.
+- Ein Urteil des US-Arbeitsministeriums von 1979, der Prudent-Man-Standard gelte für das ganze Portfolio und nicht für jedes einzelne Papier, öffnete Strategien, die das Risiko Anlage für Anlage ignorieren.
+- Die meisten großen Vermögensverwalter prüfen nur Large-Cap-Titel. Sie können die Analyse kleiner und mittlerer Firmen nicht rechtfertigen, in die sich nur bescheidene Beträge anlegen ließen.
+- Es gibt Diseconomies of Scale: Die Rendite je investiertem Dollar sinkt, wenn das verwaltete Vermögen steigt. Der Hauptgrund ist, dass gute Anlageideen knapp sind.
+- Hickman zeigte, dass ein gut diversifiziertes Portfolio niedrig eingestufter Anleihen eine höhere Rendite erzielen kann als ein hochwertiges Anleihenportfolio, weil die Mehrrendite Ausfallverluste mehr als ausgleicht.
+- High-Yield-Publikumsfonds schienen professionelles Management, Diversifikation, niedrige Transaktionskosten und Vorsicht zu bieten, während ihre Prospekte, sofern sie jemand las, die Risiken von Junk Bonds untertrieben oder ignorierten.
+- Greshams Gesetz der Junk Bonds war am Werk: Immer schlechtere Anleihen verdrängten die guten, weil die Mittel dem Fonds mit der höchsten ausgewiesenen Rendite zuflossen und die Manager deshalb Anreiz hatten, immer minderwertigeren Junk zu kaufen.
+- Collateralized Bond Obligations sind diversifizierte Anlagepools aus Junk Bonds, die eigene Papiere begeben, besichert durch die zugrunde liegenden Junk Bonds. Gewöhnlich entstehen mehrere Tranchen unterschiedlicher Seniorität, deren Risiko und Rendite von denen der zugrunde liegenden Anleihen abweichen.
+- Selbst relativ sichere Anlagen haben eine, wenn auch kleine, Wahrscheinlichkeit von Abwärtsrisiko; die Wirkung solcher unwahrscheinlichen Ereignisse lässt sich am besten durch umsichtige Diversifikation mildern.
+- Die Zahl der Papiere, die das Portfoliorisiko auf ein akzeptables Niveau senkt, ist nicht groß; schon zehn bis fünfzehn verschiedene Positionen genügen gewöhnlich.
+- Diversifikation um ihrer selbst willen ist nicht sinnvoll; das ist die Indexfonds-Mentalität, den Markt zu sein, wenn man ihn nicht schlagen kann.
+- Verfechter extremer Diversifikation, von Klarman Überdiversifikation genannt, fürchten firmenspezifische Risiken und meinen, Verluste aus unerwarteten Ereignissen könnten nicht groß sein, wenn keine einzelne Position groß ist.
+- Ein Anleger ist besser dran, viel über wenige Anlagen zu wissen als wenig über jede von sehr vielen Positionen; die besten Ideen erzeugen für ein gegebenes Risiko voraussichtlich höhere Renditen als die hundertste oder tausendste Idee.
+- Diversifikation ist nicht, wie viele verschiedene Dinge man besitzt, sondern wie verschieden die Risiken der Dinge sind, die man besitzt.
+- Marktrisiko lässt sich nicht durch Diversifikation senken, sondern nur durch Hedging begrenzen.
+- Portfoliomanagement achtet auf das Ganze, also Diversifikation, mögliche Hedges und den Portfolio-Cashflow, und ist über die einzelne Anlageentscheidung hinaus ein Mittel der Risikosenkung.
+- Solide Kauf- und Verkaufsstrategien, angemessene Diversifikation und umsichtiges Hedging sind für alle Anleger wichtig, auch wenn Persönlichkeit und Ziele die Technik mitprägen.
+- Ein Manager kann das Portfoliorisiko durch Diversifikation, durch Hedging oder durch Anlage in vorrangige Wertpapiere senken.
+- Publikumsfonds verbinden in der Theorie professionelles Management, niedrige Transaktionskosten, sofortige Liquidität und angemessene Diversifikation.
+- In der Praxis wirtschaften die meisten Publikumsfonds mittelmäßig; Ausnahmen von dieser Regel gibt es nur wenige.
 
 ## Funktionsweise
 
@@ -342,6 +367,10 @@ aktualisiert: 2026-11-29
 - Die Gruppengrenzen von Cremers und Petajisto: konzentrierte Stockpicker Active Share über 80 Prozent und Tracking Error über 8 Prozent; diversifizierte Stockpicker Active Share über 80 Prozent und Tracking Error unter 8 Prozent; Sektorwetten Active Share unter 80 Prozent und Tracking Error über 6 Prozent; Closet Indexer Active Share unter 60 Prozent und Tracking Error unter 6 Prozent. Indexfonds haben effektiv Active Share null und sehr niedrigen Tracking Error.
 - Um unternehmensspezifische Aktienrisiken wesentlich zu senken, soll man Portfolios aus mindestens 25 bis 30 verschiedenen Aktien bauen; diversifizierbares Risiko so zu beseitigen ist so nah an einem Free Lunch, wie Investieren kommt.
 - Warren Buffett: Diversifikation ist Schutz gegen Unwissen; breite Diversifikation braucht man nur, wenn Anleger nicht verstehen, was sie tun.
+- Klarman rät, die Bestände zu diversifizieren und zu hedgen, wenn das finanziell attraktiv ist.
+- Value-Anleger vergleichen fortlaufend mögliche neue Anlagen mit den aktuellen Beständen, um nur die am stärksten unterbewerteten Gelegenheiten zu halten. Keine Anlage ist heilig, wenn eine bessere kommt, auch wenn der Verkauf der alten Verluste realisiert.
+- Gegen Risiko können Anleger nur weniges tun: ausreichend diversifizieren, wo angemessen hedgen und mit einer Sicherheitsmarge investieren.
+- Ein Bottom-up-Anleger entscheidet sich nur dann für volle Investition, wenn ein diversifiziertes Portfolio attraktiver Anlagen verfügbar ist.
 
 ## Risiken und Grenzen
 
@@ -359,6 +388,19 @@ aktualisiert: 2026-11-29
 - Verzögerte Liquidationen, Diversifikation und Arbitrageure, deren Mittel nicht auf vergangene Performance reagieren, mildern die Instabilität performanceabhängiger Arbitrage, beseitigen sie aber voraussichtlich nicht vollständig, besonders nicht in einer Krise.
 - Der Nontrading-Bias senkt die Korrelation der Aktienrendite mit dem Markt, weil handelsfreie Perioden mit Rendite null eingehen, obwohl der Markt sich bewegt hat. Das geschätzte Beta und der als Marktrisiko gelesene Anteil fallen zu niedrig aus, besonders bei kleinen Firmen und Tagesrenditen.
 - Die unterschiedliche Reaktion von Immobilien und Finanzaktiva auf Inflation bedeutet, dass das Risiko von Immobilien in einem Portfolio mit Finanzaktiva anders ausfällt als bei isolierter Betrachtung.
+- Zu enge Kategorien sind ein verbreiteter Fehler. Der Aktienanteil darf typischerweise keine Anleihen insolventer Firmen halten, Junk-Bond-Mandate bleiben in Junk Bonds, auch wenn attraktive Gelegenheiten fehlen, und ein Kommunalanleihen-Portfolio darf gewöhnlich keine steuerpflichtigen Schuldtitel halten.
+- Starre Kategorien vereinfachen die Entscheidung, aber nur um den Preis möglicherweise niedrigerer Renditen. Viele attraktive Anlagen liegen außerhalb der üblichen Kategorien.
+- Die historischen Renditen, die Anleger in eine Kategorie ziehen, können erzielt worden sein, bevor die Kategorie als solche erkannt war. Als Leveraged Buyouts eine gesuchte institutionelle Kategorie wurden, waren die hohen Renditen der frühen Deals nicht mehr zu haben.
+- Eine Anleihe einer insolventen Firma kann zum richtigen Preis Risiko und Rendite einer Aktienanlage haben. Versorgeraktien können den stabilen Cashflow hochwertiger Anleihen zeigen.
+- Die Ratingagenturen gaben der Senior-Tranche, gewöhnlich etwa 75 Prozent der Gesamtemission, in einer sehr entgegenkommenden Entscheidung ein Investment-Grade-Rating. Ein Emittent konnte ein Portfolio von Junk Bonds mit 14 Prozent Rendite zusammenstellen und eine Senior-Tranche zu beispielsweise 10 Prozent verkaufen, mit einem Erlös von vielleicht 75 Prozent der Portfoliokosten, und die riskanteren Junior-Tranchen zu viel höheren Renditen abgeben.
+- Die Existenz der CBOs setzte dieses Investment-Grade-Rating der Senior-Tranche voraus. Die Studien der Agenturen nutzten eine historische Ausfallanalyse und vernachlässigten eine längere Rezession oder eine Kreditklemme, die Refinanzierungen praktisch beseitigen könnte.
+- Unter solchen Umständen würden sehr viele Junk Bonds ausfallen. Selbst die Senior-Tranche eines CBO könnte erhebliche Kapitalverluste erleiden. Ein Haufen Junk bleibt Junk, ganz gleich wie man ihn stapelt.
+- Underwriter und Käufer argumentierten sogar, ein gut diversifiziertes Portfolio von Junk Bonds sei sicher. Sie akzeptierten die Behauptung einer niedrigen Ausfallquote und nutzten EBITDA als Hauptdeterminante des zugrunde liegenden Werts.
+- Collateralized Bond Obligations sind diversifizierte Pools. Die Senior-Tranche, gewöhnlich etwa 75 Prozent der Emission, bekam ein Investment-Grade-Rating. Ein Portfolio mit 14 Prozent Rendite ließ sich als Senior-Tranche zu beispielsweise 10 Prozent verkaufen, mit einem Erlös von vielleicht 75 Prozent der Kosten. Ein Haufen Junk bleibt Junk, ganz gleich wie man ihn stapelt.
+- Bei einer längeren Rezession oder einer Kreditklemme, die Refinanzierungen praktisch beseitigt, würden sehr viele Junk Bonds ausfallen. Selbst die Senior-Tranche könnte erhebliche Kapitalverluste erleiden.
+- In panischen Märkten steigt die Zahl unterbewerteter Papiere und auch das Ausmaß der Unterbewertung. Value-Anleger können dann sorgfältig die attraktivsten Schnäppchen heraussieben. Sind attraktive Gelegenheiten knapp, braucht es große Selbstdisziplin, um die Integrität der Bewertung zu wahren und den gezahlten Preis zu begrenzen.
+- Diversifikation kann ein Trojanisches Pferd sein: Junk-Bond-Experten behaupteten lautstark, ein diversifiziertes Junk-Bond-Portfolio trage wenig Risiko, und Anleger, die ihnen glaubten, setzten Vielfalt an die Stelle von Analyse und Urteil.
+- Ein diverses Portfolio überteuerter nachrangiger Papiere, über die der Anleger jeweils wenig weiß, ist höchst riskant; die Streuung von Junk Bonds über mehrere Branchen schützte nicht vor einem breiten konjunkturellen Abschwung oder einer Kreditkontraktion.
 
 ## Beispiele
 
@@ -386,6 +428,8 @@ aktualisiert: 2026-11-29
 - Steigt nach der Fusion die Verschuldung von 30 auf 40 Prozent, weil die Varianz sinkt, steigt der Wert der Kombination von 9.781,38 auf 11.429,35 Millionen.
 - Lube & Auto hat einen Firmenwert von 100 Millionen Dollar, zehnjährige Zero-Coupon-Schuld mit Nennwert 80 Millionen und eine Standardabweichung des Firmenwerts von 40 Prozent. Gianni Cosmetics hat 150 Millionen Firmenwert, 50 Millionen Zero-Coupon-Schuld und 50 Prozent Standardabweichung. Die Korrelation der Cashflows ist 0,4, der zehnjährige Bondsatz 10 Prozent. Die Varianz des kombinierten Firmenwerts ist 0,154.
 - Das Eigenkapital beider Firmen ist vor der Fusion zusammen 210,42 Millionen Dollar, 75,94 plus 134,48, und danach 207,58 Millionen. Der Schuldenwert steigt von 24,06 plus 15,52 auf 42,42 Millionen, um denselben Betrag.
+- Ein Verwalter eines Portfolios von 1 Milliarde Dollar, der zur angemessenen, aber nicht übertriebenen Diversifikation 50 Millionen Dollar in jede von zwanzig Aktien legt und zur Vermeidung illiquider Positionen höchstens 5 Prozent der ausstehenden Aktien einer Firma hält, kommt auf eine Mindest-Marktkapitalisierung von 1 Milliarde Dollar je Firma.
+- Anfang 1991 gab es nur 559 Firmen mit einer so großen Marktkapitalisierung. Tausende Firmen fallen für die Kunden großer Verwalter unabhängig von ihrem einzelnen Wert aus der Prüfung.
 
 ## Unterschiedliche Quellenpositionen
 

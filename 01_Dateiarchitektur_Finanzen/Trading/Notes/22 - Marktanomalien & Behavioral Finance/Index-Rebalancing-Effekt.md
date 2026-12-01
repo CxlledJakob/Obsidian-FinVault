@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Index-Rebalancing-Effekt
@@ -46,6 +46,9 @@ aktualisiert: 2026-11-29
 - Viele Pensions- und Publikumsfonds halten S&P-Aktien, um den Tracking Error gegenüber dem Index zu begrenzen, an dem ihre Manager gemessen werden.
 - Weitere institutionelle Investoren bevorzugen S&P-Aktien, weil sie hohe Liquidität haben und deshalb billig zu handeln sind.
 - Shleifer führt als offenes Problem, wohin Indexierung und Quasi-Indexierung führen, wie groß die Indexprämie werden kann und was sie beseitigt, falls überhaupt etwas.
+- Indexfonds verkaufen die Aktien eines Spin-offs unabhängig vom Preis, wenn der Spin-off nicht Mitglied ihres zugewiesenen Index ist.
+- Spin-off-Aktien passen typischerweise nicht in institutionelle Vorgaben und werden von institutionellen Anlegern schnell verkauft.
+- Dieser erzwungene Verkauf, zusammen damit, dass Spin-offs oft unbemerkt bleiben, lässt die Aktien anfangs voraussichtlich zu gedrückten Kursen handeln.
 
 ## Funktionsweise
 
@@ -70,6 +73,9 @@ aktualisiert: 2026-11-29
 - Jedes Jahr werden einige Titel aus dem Index genommen, meist weil die Unternehmen übernommen werden, und durch andere ersetzt, vor allem um die Repräsentativität des Index zu erhalten.
 - Tabelle 2.1, 236 Aufnahmen ohne gleichzeitige Nachrichten zwischen dem 22. September 1976 und dem 21. Mai 1996, abnormale Rendite als Überschuss über die wertgewichtete CRSP-Marktrendite: 1976 bis 1980 bei 42 Aufnahmen 2,32 Prozent und 85 Prozent positive Werte; 1981 bis 1985 bei 76 Aufnahmen 2,70 Prozent und 91 Prozent; 1986 bis 1990 bei 84 Aufnahmen 4,25 Prozent und 99 Prozent; 1991 bis 1996 bei 34 Aufnahmen 4,87 Prozent und 100 Prozent.
 - Abbildung 2.3 nutzt 191 Aufnahmen vom 22. September 1976 bis 30. September 1989 ohne gleichzeitige Nachrichten, schließt die extremen zwei Quartile des Arbitragerisikos aus, wenn nur der Marktindex als Hedge dient, und teilt die verbleibenden 96 Aktien am Median des Dollarschocks.
+- Ein Institut mit 1 Milliarde Dollar und 25 Positionen zu je etwa 40 Millionen hätte bei 1 Million Tandy-Aktien zu 40 Dollar durch den Spin-off Ende 1986 200.000 InterTAN-Aktien im Wert von 2,2 Millionen Dollar erhalten; eine solche Position ist unerheblich und wird entweder auf 40 Millionen aufgestockt oder verkauft, und der Verkauf ist der Weg des geringsten Widerstands.
+- 40 Millionen Dollar InterTAN wären zum geltenden Kurs 45 Prozent der Firma gewesen und hätten fast sicher eine andere Vorgabe zu Eigentum und Kontrolle verletzt, sodass ein Aufstocken unwahrscheinlich war.
+- Die große Mehrheit der institutionellen Tandy-Aktionäre warf die InterTAN-Aktien ab und erzeugte ein vorübergehendes Angebots-Nachfrage-Ungleichgewicht.
 
 ## Unterschiedliche Quellenpositionen
 

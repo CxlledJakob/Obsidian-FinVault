@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Tail Risk
@@ -117,6 +117,11 @@ aktualisiert: 2026-11-29
 - Jarrow und Rosenfeld leiten 1984 ein CAPM mit Sprungkomponente ab. Sie erfasst die Wahrscheinlichkeit von Marktsprüngen und die Korrelation der einzelnen Anlage mit diesen Sprüngen.
 - Sprungmodelle haben in der Optionsbewertung etwas Fuß gefasst, an Aktienmärkten wenig, weil sich die Parameter kaum präzise schätzen lassen. Einigkeit besteht, dass Kurse springen. Wenig Einigkeit besteht darüber, wie oft, ob die Sprünge diversifizierbar sind und wie sie in Risikomaße eingehen.
 - Die Kurtosis der Renditen steht für die Sprungneigung. Ein volleres Risikomaß soll die großen Sprünge aufnehmen, aber nur den nicht diversifizierbaren Teil, die Co-Kurtosis.
+- Selbst relativ sichere Anlagen haben eine kleine Wahrscheinlichkeit von Abwärtsrisiko; umsichtige Diversifikation mildert die Wirkung solcher unwahrscheinlichen Ereignisse, und schon zehn bis fünfzehn Positionen genügen gewöhnlich.
+- Schlecht gemachte Anlagen in angeschlagenen und insolventen Papieren können desaströs enden, und nachrangige Papiere können vollständig ausgelöscht werden.
+- Die Stammaktie insolventer Firmen hat einen Reorganisationswert, der oft nahe null liegt, und unkundige Anleger haben mit überteuerten Aktien viel Geld verloren, selbst nachdem der ungünstige Plan bekannt war.
+- Verliert ein Geschäft operativ Cash schon vor Zinsen, beschleunigen sich die Verluste bei hoher Hebelung; kommt die Wende nicht schnell, kommt sie vielleicht gar nicht.
+- In einer Panik kann Liquidität, die im Aufschwung meilenweit schien, nur zolltief sein.
 
 ## Funktionsweise
 
@@ -149,6 +154,9 @@ aktualisiert: 2026-11-29
 - Am 31. Dezember 1998 beträgt das VaR einer IBM-Long-Position von 10 Millionen Dollar bei Tail-Wahrscheinlichkeit 0,05 genau 303.756 Dollar und bei Tail-Wahrscheinlichkeit 0,01 genau 497.425 Dollar.
 - Am 30. Dezember 1998, nach einem Tag mit großer Bewegung, beträgt dasselbe 5-Prozent-VaR 269.139 Dollar und das 1-Prozent-VaR 448.323 Dollar.
 - Mit Extremalindex 0,823 liegt das 1-Prozent-VaR der negativen IBM-Logrenditen bei Teilperiode n gleich 63 bei 3,2714, ohne Extremalindex bei 3,0497.
+- Venture-Capital-Verluste sind oft vollständige Auslöschungen, und ein großer Teil der Anlage steht auf dem Spiel.
+- Japanische Institute hielten einen ernsthaften Rückgang für unwahrscheinlich und verkauften Puts sehr billig; bis Mitte 1990 fiel der Markt um 40 Prozent, und die Käufer der Puts verdienten ein Vielfaches des Einsatzes.
+- Die Streuung von Junk Bonds über mehrere Branchen schützte nicht vor einem breiten wirtschaftlichen Abschwung oder einer Kreditkontraktion.
 
 ## Unterschiedliche Quellenpositionen
 
