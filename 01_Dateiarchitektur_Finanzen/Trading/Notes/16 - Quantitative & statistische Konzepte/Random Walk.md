@@ -240,6 +240,14 @@ aktualisiert: 2026-12-01
 - Die halbstrenge Form besagt, keine veröffentlichte Information helfe, unterbewertete Papiere auszuwählen, weil der Markt alle öffentlich verfügbare Information bereits in die Kurse eingepreist hat.
 - Die strenge Form besagt, keine Information, öffentlich oder privat, nütze den Anlegern. Aus halbstrenger und strenger Form folgt, dass Fundamentalanalyse nutzlos ist und Anleger Aktien ebenso gut zufällig wählen könnten.
 - Klarman hält nur die schwache Form für gültig und die technische Analyse für Zeitverschwendung. Der Markt nimmt neue Information in die Preise auf, die Kurse sind weder zufällig noch ignorieren sie verfügbare Information völlig, doch der Markt ist weit von Effizienz entfernt.
+- Im Nagelbrett, auch Quincunx oder Galton-Brett, folgt die Kugel einem Random Walk. An jedem Nagel geht sie mit 50 Prozent nach links und mit 50 Prozent nach rechts. Nach dem Eintritt lässt sich der Weg weder ändern noch vorhersagen.
+- Viele Kugeln häufen sich in der Mitte und werden nach außen seltener. Unendlich viele Kugeln nähern eine symmetrische Glockenkurve an, mit dem Gipfel in der Mitte und mit Schwänzen, die vom Zentrum weg nach unten laufen.
+- Dieselbe Kurve kann das Ergebnis von 15 Münzwürfen darstellen. Trog 0 ist keinmal Kopf, Trog 15 ist fünfzehnmal Kopf. Alles Kopf oder alles Zahl wäre überraschend. Ein Ausgang dazwischen ist wahrscheinlicher, wenn die Münze ausgeglichen ist.
+- Wird die Seitwärtsbewegung als Kurs des Underlyings und die Abwärtsbewegung als Zeit gelesen, stehen die Kurven für Preisverteilungen bei mittlerer, niedriger und hoher Volatilität, sofern der Kurs einem Random Walk folgt. Weniger Seitwärtsbewegung ergibt einen höheren Gipfel und schmalere Schwänze. Größere Seitwärtsschritte ergeben einen niedrigeren Gipfel und eine schnellere Ausbreitung. Die Verteilung bleibt normal.
+- Louis Bachelier nahm als Erster an, die Preise des Underlyings seien normalverteilt. Die Annahme hat logische Probleme und wurde später angepasst. In der angepassten Form trägt sie viele Preismodelle, darunter Black-Scholes.
+- Black-Scholes nimmt an, die Preise folgen einem Random Walk bei konstanter Volatilität. Auf einem einzelnen solchen Pfad weicht der Wert aus dem dynamischen Hedging fast sicher vom Black-Scholes-Wert ab; im Mittel über sehr viele normalverteilte Pfade derselben Volatilität liegt jeder Strike nahe am Modellwert.
+- Der Kurs einer Anleihe folgt keinem Random Walk. Gegen Fälligkeit läuft er unausweichlich auf Pari zu und hat bei Fälligkeit einen festen, bekannten Wert, unabhängig vom Zinsniveau.
+- Selbst wenn die Zinsen zufällig laufen und ihre Volatilität konstant ist, ändert sich die Preisvolatilität von Zinsinstrumenten über die Zeit, weil verschiedene Restlaufzeiten verschieden stark auf Zinsänderungen reagieren. Ein Black-Scholes-Modell ist dafür ungeeignet.
 
 ## Funktionsweise
 

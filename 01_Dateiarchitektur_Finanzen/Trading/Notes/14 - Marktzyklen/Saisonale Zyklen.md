@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Saisonale Zyklen
@@ -85,6 +85,10 @@ aktualisiert: 2026-11-29
 - Der Lebenszyklus eines Kaffeebaums liegt bei etwa 20 Jahren, sodass unklar ist, wie lange der Baum trägt. Die gleichmäßigere Verteilung hoher und niedriger Ernten braucht mehrere Jahre.
 - In der Blüte ist Wasser für Kaffee kritisch und bestimmt oft die Produktionsprognosen. In der Ernteperiode wird der Kaffee verfügbar.
 - Abbildung 10.39 stellt ertragsstarke und ertragsschwächere Kaffeejahre von 2008–2009 bis zur Prognose 2013–2014 gegenüber. Quelle ist USDA Coffee World Markets and Trade 2013.
+- In Agrarmärkten handeln Sommerverfälle wegen möglicher extremer Hitze und Dürren das ganze Jahr über zu höherer impliziter Volatilität als andere Monate.
+- In Energiemärkten können sehr kalte Winter und sehr heiße Sommer einzelne Monate dauerhaft teurer machen, weil Brennstoff im Winter zum Heizen und im Sommer zum Kühlen gebraucht wird.
+- In solchen Märkten ist ein verlässliches Modell der Volatilitätstermstruktur schwer zu bauen.
+- Die glatte Termstruktur um das Mittel gilt, wenn nur die jüngste Basisvolatilität und das Mittel wirken. In manchen Märkten kommt ein saisonaler Volatilitätsfaktor hinzu.
 
 ## Funktionsweise
 
@@ -132,6 +136,11 @@ aktualisiert: 2026-11-29
 - Beim CRSP-Decile-1-Index von Januar 1970 bis Dezember 2008 geht das saisonale Verhalten der monatlichen einfachen Rendite hauptsächlich auf den Januar-Effekt zurück: nach einer Januar-Dummy verschwinden die Autokorrelationen bei den Lags 12, 24 und 36 weitgehend.
 - Die Maximum-Likelihood-Schätzungen sind (σ̂e, σ̂η, σ̂ω) = (2,044516 × 10 hoch −6, 7,269655 × 10 hoch −2, 2,931691 × 10 hoch −2).
 - Die geglättete Saison γt|T mit T = 84 verändert ihr Muster über die Zeit; Abbildung 11.6 zeigt Trend und Saison mit punktweisen 95-Prozent-Bereichen.
+- Bei Optionen auf Natural-Gas-Futures 2009 liegt über der Rückkehr der langen Impliziten zu etwa 40 Prozent ein saisonaler Faktor.
+- Die Oktober-Implizite ist 2009 in jeder gemessenen Termstruktur erhöht und im Durchschnitt höher als die jedes anderen Verfallmonats.
+- Die atlantische Hurrikansaison läuft etwa von Anfang Juni bis Ende November, der Höhepunkt liegt im August und September.
+- Die US-Erdgasförderung sitzt an der nördlichen Küste des Golfs von Mexiko. Ein großer Hurrikan kann den Betrieb stören.
+- Oktober-Optionen verfallen gegen Ende September und erfassen die Volatilität auf dem Höhepunkt der Hurrikansaison. Deshalb handeln sie dauerhaft zu höherer impliziter Volatilität.
 
 ## Unterschiedliche Quellenpositionen
 

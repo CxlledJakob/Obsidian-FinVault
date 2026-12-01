@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-01
 ---
 
 # Limit Order
@@ -18,6 +18,9 @@ aktualisiert: 2026-11-01
 
 ## Kurzdefinition
 
+- Eine Limit Order ist eine Order, die zu einem bestimmten Preis oder besser auszuführen ist.
+- Eine Stop-Limit-Order ist eine Kontingenzorder, die zu einer Limit Order wird, wenn der Kontrakt zu einem bestimmten Preis handelt.
+- Limit bezeichnet außerdem die größte zulässige Preisbewegung eines börsengehandelten Kontrakts über einen Zeitraum. Ein Locked Market ist ein Börsenmarkt, in dem der Handel angehalten wurde, weil die Preise das von der Börse erlaubte Limit erreicht haben.
 
 ## Kernaussagen
 
@@ -29,6 +32,9 @@ aktualisiert: 2026-11-01
 - Wer die große Kauforder für Flipping hält, kann an die Flipper verkaufen und die Short-Position unter dem ursprünglichen Bid decken, sobald Bid und Ask nachgeben.
 - Nach Füllung der kleinen NBBO-Orders quoten Market Maker wieder zu denselben Preisen; große Quotes werden auch vermieden, weil ihre Füllung große Inventare erzeugt.
 - Große institutionelle Orders werden in winzige Child Orders zerlegt, über Handelsplätze gestreut und über den Tag ausgeführt.
+- Ein Optionsspread wird am häufigsten entweder als Market Order eingereicht, Ausführung zum aktuellen Marktpreis, oder als Limit Order, Ausführung nur zu einem bestimmten Preis.
+- Daneben werden Kontingenzorders verwendet: All or none, Fill or kill, Immediate or cancel, Market if touched, Market on close, Not held, One cancels the other, Stop-Limit-Order und Stop-Loss-Order. Sie sind im Anhang des Textes definiert.
+- Der ausführende Broker hat besondere Anweisungen einzuhalten. Konkrete Ausführungsanweisungen sind angebracht, wenn die Marktbedingungen nicht genau bekannt sind oder das Vertrauen in den Broker begrenzt ist. Stückzahl, Verfallsmonate, Ausübungspreise, Optionstyp und Kauf oder Verkauf sollen vor dem Absenden geprüft werden, weil falsche Angaben leicht mitgehen.
 
 ## Funktionsweise
 

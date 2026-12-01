@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Volatility Smile
@@ -19,6 +19,7 @@ aktualisiert: 2026-11-05
 ## Kurzdefinition
 
 - Das Volatility Smile ist die konvexe Funktion zwischen der impliziten Volatilität und dem Ausübungspreis einer Option.
+- Im Glossar ist der Volatility Smile dasselbe wie der Volatility Skew: die Tendenz, dass Optionen an verschiedenen Ausübungspreisen zu verschiedenen impliziten Volatilitäten handeln.
 
 ## Kernaussagen
 
@@ -26,6 +27,14 @@ aktualisiert: 2026-11-05
 - Empirische Studien finden, dass das Diffusionsmodell auf Basis der Brownschen Bewegung das Volatility Smile der impliziten Volatilitäten nicht erklärt (Bakshi, Cao und Chen 1997).
 - Jump-Diffusion-Modelle und Modelle mit stochastischer Volatilität wurden vorgeschlagen, um diese Lücke zu schließen (Merton 1976, Duffie 1995).
 - Das einfache Sprungdiffusionsmodell von Kou (2002), geometrische Brownsche Bewegung plus Sprünge mit Poisson-Intensität und doppelt exponentialverteilter Sprunggröße, kann das Volatility Smile nachbilden und liefert analytische Preise für viele Optionen.
+- Die Verteilung der impliziten Volatilitäten über die Strikes heißt je nach Form Volatility Skew, Volatility Smile oder Volatility Smirk.
+- Ein Balanced Skew hat keine Dominanz hoher oder niedriger Strikes. Die impliziten Volatilitäten liegen eher symmetrisch um den aktuellen Basispreis, und niedrigere wie höhere Strikes können beide aufgebläht sein. Die Verteilung muss nicht flach sein. Im Devisenbeispiel sichern beide Seiten, die einen einen steigenden, die anderen einen fallenden Euro, und erzeugen diese Form.
+- Der Investment Skew des Aktienmarkts ist keine symmetrische Smile-Form. Niedrige Strikes tragen höhere implizite Volatilität, hohe niedrigere. Der FTSE 100 am 16. März 2012 zeigt diesen ausgeprägten Investment Skew.
+- Positive Kurtosis des Skews bläht beide Flügel gegenüber der am Geld liegenden impliziten Volatilität auf und krümmt die Kurve. Kurtosis null ist eine Gerade.
+- In den meisten Aktien- und Rohstoffoptionsmärkten tragen Ausübungspreise, die weiter vom aktuellen Basispreis entfernt sind, zunehmend höhere implizite Volatilitäten. Daher der Begriff Volatility Smile.
+- Die Skews der VIX-Optionen am 19. März 2012 weichen davon erheblich ab. Die implizite Volatilität der niedrigeren Ausübungspreise fällt sehr schnell ab. Höhere Ausübungspreise tragen höhere implizite Volatilitäten, doch ab einem Punkt steigen sie nicht weiter und flachen ab. Die Form lässt sich als halbes Stirnrunzeln beschreiben, nicht als Smile.
+- Die abgebildeten Skews gelten für April bis August, also ein bis fünf Monate Restlaufzeit, bei einem VIX von 15,04.
+- Der zweite Einwand gegen den ursprünglichen VIX war, dass nur am Geld liegende Optionen eingingen, während Skew oder Smile für das Volatilitätsumfeld und die Strategien immer wichtiger wurden.
 
 ## Funktionsweise
 
@@ -44,6 +53,7 @@ aktualisiert: 2026-11-05
 
 ## Beispiele
 
+- Die aus den Juni-VIX-Optionen am 19. März 2012 mit der Butterfly-Methode abgeleitete Verteilung, bei noch etwa drei Monaten und einem Juni-Future von 23,95, hat gegenüber einer Lognormalverteilung einen deutlich beschränkteren linken Schwanz: fast keine Chance, dass der VIX am Juni-Verfall unter 10,00 liegt. Der rechte Schwanz ist ebenfalls beschränkter, große Aufwärtsbewegungen sind weniger wahrscheinlich als lognormal, am äußersten rechten Ende scheint der Markt eine etwas höhere Chance einer sehr großen Aufwärtsbewegung zu implizieren.
 
 ## Unterschiedliche Quellenpositionen
 

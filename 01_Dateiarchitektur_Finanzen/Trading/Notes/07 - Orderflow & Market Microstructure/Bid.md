@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Bid
@@ -32,6 +32,18 @@ aktualisiert: 2026-11-05
 - Der Bid-Preis P^b_j bildet zusammen mit dem Ask P^a_j das Mittel, an dem der Indikator IBS eine Transaktion als über, auf oder unter der Quote klassifiziert.
 - Der in Ticks gemessene Spread zwischen Ask und Bid zum vorherigen Trade beeinflusst im Ordered Probit die bedingte Varianz der latenten Preisänderung.
 - Für IBM 1988 liegt der mittlere Spread bei 1,9470 Ticks.
+- Wer Calls kauft oder Puts verkauft, ist long im Markt und hedgt durch Verkauf des Underlyings. In das Preismodell gehört dann ein Preis nahe am Bid, weil das der Preis ist, zu dem das Underlying voraussichtlich verkauft werden kann.
+- Im Beispiel steht der letzte Handel bei 75,25 und der Spread bei 75,20 bis 75,40. Das Bid ist 75,20.
+- In einem illiquiden Markt mit sehr weitem Spread und wenigen Kontrakten je Preis ist selbst eine kleine Verkaufsorder zum quotierten Bid schwer ausführbar, besonders bei schnellen Preisänderungen.
+- In einem sehr liquiden Markt mit engem Spread und vielen Kontrakten je Preis kann bei einem schnellen Entschluss ein Preis nahe der Mitte an die Stelle des Bid treten.
+- Im Beispiel der Kontrakte A 128/131, B 47/49 und C 68/70 ist der Bid des Spreads aus Kauf von A und Verkauf von B und C gleich 128 minus 49 minus 70, also 9.
+- Ein Market Maker quotet denselben Spread im Beispiel mit 11 Bid statt 9, enger als der aus den Einzelquotes abgeleitete Bid, weil die Ausführung aller Beine auf einmal für ihn weniger Risiko bedeutet.
+- Beim Straddle-Quote 6,25 zu 6,75 ist 6,25 der Bid. Wer den Straddle verkaufen will, handelt zum Bid von 6,25.
+- Der Market Maker nennt für den ganzen Spread einen Bid und einen Ask. Bei Straddle, Strangle, Butterfly oder Kalender geschieht das gewöhnlich schnell. Bei mehreren Optionen in ungewöhnlichen Verhältnissen kann die Berechnung mehrere Minuten dauern.
+- Verkauft wird zum Bid und gekauft zum Offer. Im Beispiel mit drei Monaten, 4,00 Prozent und 0,25 Dividende liegen die Bids bei Aktie 51,45, 50-Call 4,10 und 50-Put 2,35.
+- Der synthetische Put aus Call zum Offer 4,20 und Aktie zum Bid 51,45 folgt aus 4,20 − Put = 51,45 − 50 + 50 × 0,04 × 3/12 − 0,25 = 1,70. Der synthetische Put kostet damit 2,50 und ist teurer als der Put zum Offer 2,40.
+- Die Conversion verkauft den Call zum Bid 4,10, kauft den Put zum Offer 2,40 und die Aktie zum Offer 51,50. Die Näherung ergibt 4,10 − 2,40 = 1,70 gegen 51,50 − 50 + 50 × 0,04 × 3/12 − 0,25 = 1,75. Synthetisch wird die Aktie bei 1,70 verkauft und bei 1,75 gekauft.
+- Im Call-Butterfly bringt der Verkauf zweier 50-Calls zum Bid 4,10 eine Gutschrift von 8,20. Im Put-Butterfly bringt der Verkauf zweier 50-Puts zum Bid 2,35 eine Gutschrift von 4,70. Im Iron Butterfly werden der 50-Put zum Bid 2,35 und der 50-Call zum Bid 4,10 verkauft.
 
 ## Funktionsweise
 
@@ -48,9 +60,15 @@ aktualisiert: 2026-11-05
 
 ## Anwendung im Trading
 
+- Um bei negativem Gamma eher zu kaufen, kann er Bid und Offer gemeinsam anheben, von 63,00 bis 65,00 auf 63,50 bis 65,50, wenn der theoretische Wert 64,00 ist.
 
 ## Regeln und Kriterien
 
+- Bei einer Höchstweite von 2,00 folgt aus einem Offer von 47,00 ein Bid von mindestens 45,00, und aus einem Bid von 63,00 ein Offer von höchstens 65,00.
+- Der Market Maker darf enger quotieren, zum Beispiel 45,75 bis 46,25.
+- Er muss zum quotierten Bid die Mindestzahl Kontrakte kaufen. Ist das Minimum 100, muss er mindestens 100 kaufen und darf mehr anbieten.
+- Die quotierte Größe darf unbalanciert sein, etwa 500 Kontrakte zum Bid und 200 zum Offer bei 63,50 bis 64,50.
+- Ist der Kunde bereit, zum Bid des Market Makers zu verkaufen, und quotieren zwei weitere dieselbe Seite, kann dem Market Maker 50 Prozent der Order zustehen und den beiden anderen je 25 Prozent.
 
 ## Risiken und Grenzen
 

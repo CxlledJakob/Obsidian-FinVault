@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/13 - Volatilität/13 - Volatilität|13 - Volatilität]]"
 weitere_hauptthemen: []
 unterthema: "Volatilitätsmessung"
@@ -10,19 +10,24 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-01
 ---
 
 # Volatility Cone
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Graphen aus Minimum, Maximum und Durchschnitt der realisierten Volatilität über verschieden lange Fenster haben typischerweise Kegelform: kurze Fenster variieren stark, lange Fenster eng.
 
 ## Kernaussagen
 
+- Solche Graphen dienen dazu, die Termstruktur der Volatilität zu zeigen, also wie wahrscheinlich die Volatilität über eine gesetzte Frist in eine gegebene Spanne fällt.
+- Mit längerem Fenster laufen die Ergebnisse auf eine mittlere Volatilität zu.
+- Wegen der Kegelform ist langfristige Volatilität oft leichter zu prognostizieren als kurzfristige.
+- Volatilität ist eine durchschnittliche Schwankung. Über lange Fristen gleichen sich große und kleine Preisbewegungen aus.
+- Das widerspricht der Erwartung, über lange Fristen sei die Schwankung größer als über kurze.
+- Zur Vertiefung nennen die Autoren Galen Burghardt und Morton Lane, „How to Tell If Options Are Cheap“, Journal of Portfolio Management, Winter 1990, Seiten 72–78.
 
 ## Funktionsweise
 
@@ -38,9 +43,13 @@ aktualisiert: 2026-10-26
 
 ## Risiken und Grenzen
 
+- Langfristige Optionen haben größeres Vega. Ein Fehler von zwei oder drei Punkten bei langer Laufzeit kann mehr wirken als ein Fehler von fünf oder sechs Punkten bei kurzer Laufzeit.
 
 ## Beispiele
 
+- Beim S&P 500, 2001 bis 2010, lag über alle Zweiwochefenster das Minimum bei etwa 5 Prozent, das Maximum knapp über 100 Prozent und der Durchschnitt bei etwa 18 Prozent.
+- Über alle 300-Wochen-Fenster lagen Minimum, Maximum und Durchschnitt bei etwa 14, 24 und 19 Prozent.
+- Gold-Futures und Bund-Futures 2001 bis 2010 zeigen über 2 bis 300 Wochen dieselbe Verengung zum Mittel.
 
 ## Unterschiedliche Quellenpositionen
 

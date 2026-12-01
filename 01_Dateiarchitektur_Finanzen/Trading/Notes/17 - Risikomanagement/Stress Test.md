@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Stress Test
@@ -27,6 +27,16 @@ aktualisiert: 2026-11-29
 - Der erste Weg backtestet den eigenen Gewinn und Verlust über die letzten 500 Handelstage. Bei etwa 252 Handelstagen im Jahr sind das rund zwei Jahre.
 - Die Tage werden vom besten zum schlechtesten sortiert. Angesehen werden der Durchschnitt der fünf schlechtesten Tage, also das schlechteste eine Prozent aller Tage, und der schlechteste Tag. Diese Zahl liegt über dem VaR.
 - So wird sichtbar, was in Bewegungen von drei Standardabweichungen oder in Tail-Ereignissen verloren werden kann.
+- Große Bewegungen kommen häufiger vor, als man erwartet. Politische und wirtschaftliche Umbrüche, wissenschaftliche Durchbrüche, Naturkatastrophen und Übernahmen können Märkte dramatisch verschieben.
+- Optionen, die unmöglich ins Geld laufen sollten, sind dann genau das geworden.
+- Die Netto-Kontraktposition zeigt, was bleibt, wenn bei einem dramatischen Fall alle Puts wie kurze Basiswerte wirken oder bei einem dramatischen Anstieg alle Calls wie lange Basiswerte.
+- Wer sehr weit aus dem Geld verkauft hat und die Optionen für wertlos hält, stellt der Clearingstelle trotzdem Margin je kurzer Option. Zurückkaufen lohnt, wenn der Preis unter dieser Margin liegt und das Kapital anders besser arbeitet.
+- Viele Börsen erlauben ein Cabinet Bid von gewöhnlich einer Währungseinheit. Ist das Mindestpreis an einer US-Börse 5,00 Dollar, kann das Cabinet Bid 1,00 Dollar sein, damit als wertlos geltende Long- oder Short-Optionen aus dem Konto genommen werden. Die Bedingungen setzt jede Börse.
+- Ein Clearinghaus kann Kapital für eine Bewegung des Basiswerts um 20 Prozent in beide Richtungen verlangen oder für eine Verdopplung der impliziten Volatilität. Sonst wird nachgeschossen oder die Position verkleinert.
+- Die Analyse soll vorab festlegen, wie Gewinne bei günstigem Verlauf vergrößert und Verluste bei ungünstigem begrenzt werden.
+- Bei schnellem Fall kann das Überleben vor der Theorie stehen: Puts zum Markt kaufen, auch zu überhöhten Preisen und bei steigender impliziter Volatilität.
+- Ist die Firma ein Übernahmeziel, ist wenigstens ein Teil des Aufwärtsrisikos zu decken, etwa durch höhere Calls, auch wenn diese wegen der bekannten Übernahme teuer sind.
+- Die Analyse deckt nicht jede Lage. Ändert sich die implizite Volatilität anders als erwartet, ist die Analyse falsch und die Handlung muss sich den neuen Bedingungen anpassen.
 
 ## Funktionsweise
 
@@ -51,6 +61,10 @@ aktualisiert: 2026-11-29
 - Tabelle 2.1 nennt als Stresstage den 6. Oktober 1973, Beginn des Jom-Kippur-Kriegs und der Ölkrise 1973, den 19. Oktober 1987, Black Monday, den 2. August 1990, Beginn des Golfkriegs, den 22. Dezember 1994, Peso-Krise und Aufgabe des Zielbandes, den 2. Juli 1997, Asienkrise und Abwertung des thailändischen Baht, und den 17. August 1998, russischer Default und Abwertung des Rubel.
 - Weitere Tage derselben Tabelle sind der 23. September 1998, LTCM, der 23. Dezember 2001, Argentinien fällt auf 132 Milliarden Dollar aus, der 19. März 2003, Einmarsch in den Irak, der 29. September 2006, Kollaps von Amaranth, und der 17. März 2008, JPMorgan Chase bietet 2 Dollar für Bear Stearns.
 - Die Tabelle nennt außerdem den 15. September 2008, Lehman-Pleite, den 6. Mai 2010, Flash Crash, den 11. März 2011, Japan-Erdbeben, den 18. März 2011, koordinierter G7-Verkauf des Yen, und den 5. August 2011, S&P stuft die Bonität der USA herab.
+- Im Risk Reversal wirken sehr tiefe Kurse wie short 5 Basiswerte: 10 lange 95-Puts zusammen mit 5 langen Basisverträgen. Sehr hohe Kurse wirken ebenfalls wie short 5, weil 10 kurze 105-Calls plus 5 lange Basiswerte bleiben. Das Delta läuft in beide Richtungen gegen minus 500.
+- Die größte Gefahr der Aktienposition ist ein heftiger Anstieg. Über 85 wird das Delta negativ, danach verliert weiterer Anstieg Geld. Die Aufwärts-Kontraktposition ist minus 76.
+- Springt der Basiswert des anderen Buchs auf 150, kollabieren die Puts gegen null und die Calls wirken wie Basiswerte. Netto short 7 Calls plus 13 lange Basiswerte ergeben long 6 und potenziell unbegrenzten Gewinn.
+- Abwärts ist die Kontraktposition plus 8: netto long 5 Puts plus 13 lange Basiswerte. Ein heftiger Fall lässt den Händler long 8 Basiswerte, mit potenziell verheerendem Ergebnis.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Standardabweichung
@@ -27,6 +27,8 @@ aktualisiert: 2026-11-29
 - Die ersten zwei Momente einer Zufallsvariablen legen eine Normalverteilung eindeutig fest.
 - Die Matrix D ist die k-mal-k-Diagonalmatrix der Standardabweichungen der Komponenten rit, also diag aus den Wurzeln der Diagonalelemente von Γ0. Die Kreuzkorrelation entsteht, indem die Kreuzkovarianz von links und rechts mit D hoch minus 1 multipliziert wird.
 - Die Standardabweichung misst die Streuung um einen Durchschnitt und zeigt, wie stark Renditen über die Zeit schwanken; ist sie hoch, ist die prognostizierte Leistungsspanne weit und die Volatilität größer.
+- Volatilität ist eine Standardabweichung, in Prozent, über ein Jahr.
+- Sigma, σ, ist die übliche Bezeichnung der Standardabweichung. Weil die Volatilität gewöhnlich als Standardabweichung ausgedrückt wird, bezeichnet dasselbe Zeichen oft auch die Volatilität.
 
 ## Kernaussagen
 
@@ -209,6 +211,65 @@ aktualisiert: 2026-11-29
 - Die Standardabweichung der simulierten Werte als Risikomaß zu verwenden, während schon mit einem risikoadjustierten Satz abgezinst wurde, zählt das Risiko doppelt.
 - Im Beispiel haben zwei Assets denselben simulierten Erwartungswert von 100. Asset A ist mit 12 Prozent abgezinst und hat 15 Prozent Standardabweichung, Asset B ist mit 15 Prozent abgezinst und hat 21 Prozent Standardabweichung.
 - Zwischen zwei gleich unterbewerteten Aktien kann die Aktie mit der weniger volatilen Verteilung des Wertes als die bessere Anlage gelten.
+- Ist eine Verteilung normal, legen Mittelwert und Standardabweichung sie vollständig fest. Grafisch ist der Mittelwert die Lage des Gipfels und die Standardabweichung das Maß, wie schnell die Verteilung auseinanderläuft. Hohe Standardabweichung heißt schnelle Ausbreitung, niedrige heißt langsame.
+- Numerisch ist der Mittelwert der durchschnittliche Ausgang, die Summe der Ergebnisse geteilt durch die Zahl der Fälle. Dieser Durchschnitt muss kein einzelner möglicher Ausgang sein.
+- Eine Standardabweichung umfasst etwa 68,3 Prozent aller Fälle, ungefähr zwei Drittel. Zwei Standardabweichungen umfassen etwa 95,4 Prozent, ungefähr 19 von 20. Drei Standardabweichungen umfassen etwa 99,7 Prozent, ungefähr 369 von 370. Wegen der Symmetrie trägt jede Angabe ein Plus und ein Minus, Auf- und Abwärtsbewegung sind gleich wahrscheinlich.
+- Standardabweichungen sind additiv. Im Nagelbrett mit Mittel 7,50 und Standardabweichung 3, die genauen Werte 7,49 und 3,02 auf 7,50 und 3,00 gerundet, liegen die Tröge 5 bis 10 innerhalb einer Standardabweichung, also 4,50 bis 10,50. Etwa zwei von drei Kugeln enden dort. Unter 5 oder über 10 liegt etwa eine von drei, exakt 100 Prozent minus 68,3 Prozent = 31,7 Prozent.
+- Zwei Standardabweichungen reichen im selben Beispiel von 1,50 bis 13,50. Die Tröge 14 und 15 liegen außerhalb. Jenseits von zwei Standardabweichungen liegt etwa 1 Chance in 20, und wegen der Symmetrie liegt die Chance speziell für die Tröge 14 oder 15 bei etwa 1 in 40. Quoten von 30 zu 1 reichen dafür nicht.
+- Volatilität ist der Händlername für die Standardabweichung. Das Sigma bezeichnet beide. Wer eine Volatilität in ein Preismodell eingibt, gibt eine Standardabweichung ein.
+- Die Arbeitsdefinition lautet: die eingegebene Volatilität ist eine Preisänderung von einer Standardabweichung, in Prozent, über ein Jahr.
+- Bei einem Einjahres-Forward von 100 und 20 Prozent Volatilität liegt der Kurs nach einem Jahr mit 68 Prozent Wahrscheinlichkeit zwischen 80 und 120, mit 95 Prozent zwischen 60 und 140 und mit 99,7 Prozent zwischen 40 und 160.
+- Eine Aktie bei 100 Dollar mit 20 Prozent Volatilität, 8 Prozent Zins und ohne Dividende hat den Einjahres-Forward 108. Eine Standardabweichung ist 20 Prozent mal 108 = 21,60 Dollar. Nach einem Jahr liegt der Kurs etwa 68 Prozent der Zeit zwischen 86,40 und 129,60, etwa 95 Prozent zwischen 64,80 und 151,20 und etwa 99,7 Prozent zwischen 43,20 und 172,80.
+- Ein Kurs von 35 nach einem Jahr, ausgehend von einem Forward von 100 bei angenommener Volatilität von 20 Prozent, ist eine Bewegung von mehr als drei Standardabweichungen. Die Wahrscheinlichkeit eines Falls von 100 auf 35 innerhalb eines Jahres ist kleiner als 1 zu 1.500, aber nicht null. Ob die Volatilität falsch war, zeigt erst eine große Zahl von Preisänderungen. Fünfzehnmal Kopf bei einer fairen Münze hat eine Chance von weniger als 1 zu 32.000 und kann trotzdem eintreten.
+- Volatilität wird wie der Zins als Jahreszahl ausgedrückt. Sie skaliert mit der Wurzel der Zeit, nicht mit der Zeit selbst. Die Volatilität über die Frist t in Jahren ist die Jahresvolatilität mal der Wurzel aus t.
+- Bei börsengehandelten Kontrakten gibt es etwa 250 bis 260 Handelstage im Jahr. Viele Händler setzen 256 an, weil die Wurzel 16 eine ganze Zahl ist. Die tägliche Standardabweichung ist dann ungefähr die Jahresvolatilität geteilt durch 16. Je nach Kontrakt und Börse kann es sinnvoll sein, alle 365 Tage zu betrachten.
+- Bei Kurs 100 und 20 Prozent Jahresvolatilität ist eine tägliche Standardabweichung 20 Prozent geteilt durch 16 = 1,25 Prozent, also 1,25 Punkte. Eine Änderung von 1,25 oder weniger wird an etwa zwei von drei Handelstagen erwartet, eine von 2,50 oder weniger an etwa 19 von 20 Tagen, und eine von mehr als 2,50 an etwa einem von 20 Tagen.
+- Eine Woche rechnet mit allen 52 Handelswochen, weil es keine volle Woche ohne Handel gibt. Die Wurzel aus 52 ist etwa 7,2. Die wöchentliche Standardabweichung ist die Jahresvolatilität geteilt durch 7,2. Bei 20 Prozent sind das etwa 2,78 Punkte auf einen Kurs von 100. Eine Änderung von 2,78 oder weniger wird in zwei von drei Wochen erwartet, eine von 5,56 oder weniger in 19 von 20 Wochen, und eine von mehr als 5,56 in einer von 20 Wochen.
+- Für eine möglichst genaue tägliche oder wöchentliche Standardabweichung wäre zuerst der Ein-Tages- oder Ein-Wochen-Forward zu rechnen. Über kurze Fristen liegt er so nahe am aktuellen Kurs, dass die Verteilung der Bequemlichkeit halber um den aktuellen Kurs gelegt wird.
+- Volatilität lässt sich nicht direkt beobachten, und eine aktuelle Volatilität gibt es nicht. Tägliche und wöchentliche Bänder aus der Jahresvolatilität dienen dazu zu prüfen, ob die eingegebene Volatilität in den Kursen ankommt. Der Erfolg einer Richtungsposition ist am Kurs sichtbar.
+- Beim Skalieren der Volatilität über die Zeit bleiben die Wahrscheinlichkeiten dieselben. Etwa 68 Prozent der Fälle liegen innerhalb einer Standardabweichung und etwa 95 Prozent innerhalb von zwei.
+- Für die Volatilitätsrechnung ist die Preisänderung die Settlement-zu-Settlement-Änderung. Eine tägliche Standardabweichung von 1,04 Dollar meint 1,04 Dollar vom Settlement eines Tages zum nächsten. Hoch-Tief oder Eröffnung-Schluss können davon abweichen.
+- Eine Änderung von mehr als zwei Standardabweichungen tritt etwa einmal in 20 Fällen auf. Weil ein Monat ungefähr 20 Handelstage hat, erwarten die meisten Händler etwa einmal im Monat einen täglichen Fall von zwei Standardabweichungen.
+- Bei stetiger Aufzinsung sind eine Standardabweichung nach oben und nach unten im Kursbetrag ungleich. Auf 1.000 Dollar sind stetige 12 Prozent plus 127,50 Dollar und stetige minus 12 Prozent minus 113,08 Dollar, obwohl der Satz in beiden Richtungen 12 Prozent ist.
+- Bei Eurodollar-Futures zu 93,00 und 26 Prozent Volatilität wird die Standardabweichung aus dem Satz 7 gerechnet, nicht aus dem Preis 93. Täglich sind das ungefähr 0,11 und wöchentlich ungefähr 0,25.
+- Für kurze Fristen zentrieren die meisten Händler die Tages- oder Wochenverteilung um den aktuellen Kurs, weil der Forward ihm nahe liegt. Genauer wäre der Ein-Tages- oder Ein-Wochen-Forward der Mittelpunkt.
+- Je nach Mittelwert und Standardabweichung gibt es viele verschiedene Normalverteilungen. Die Standardnormalverteilung n(x) hat den Mittelwert 0 und die Standardabweichung 1. Die Fläche unter ihrer Kurve ist genau 1.
+- Im Black-Scholes-Modell ist σ die jährliche Standardabweichung des Aktienkurses in Prozent. Die Geschwindigkeit, mit der sich der Kurs ändert, steht in der Gleichung als diese Standardabweichung beim Gamma.
+- N(x), die kumulierte Standardnormalverteilung, gibt für eine Anzahl x von Standardabweichungen die Wahrscheinlichkeit eines Ausgangs kleiner als x an, also die Fläche von minus unendlich bis x.
+- Die größere Streuung der Jahresrenditen ging im Fünfjahresbeispiel mit der niedrigeren Gesamtrendite einher. Manager 3 schwankt von plus 65 bis minus 35 Prozent bei einer Standardabweichung von plus 36,28 Prozent und einem Gesamtergebnis von plus 33,20 Prozent. Manager 1 schwankt von plus 27 bis minus 14 Prozent bei plus 17,01 Prozent Standardabweichung und plus 44,29 Prozent Gesamtergebnis. Manager 4 hat die Standardabweichung 0 und plus 46,93 Prozent über fünf Jahre.
+- Über eine Zeitspanne t ist eine Standardabweichung gleich σ mal der Wurzel aus t. Teilt man den um Zins und Lognormal-Mittelwert angepassten Abstand von Kurs und Ausübungspreis durch diesen Wert, erhält man d1, den Abstand in Standardabweichungen.
+- Der Mittelwert der Lognormalverteilung liegt um σ zum Quadrat mal t durch 2 rechts vom Modus. Der Median liegt um eine Standardabweichung, σ mal der Wurzel aus t, links vom Mittelwert.
+- Der Gipfel der Standardnormalverteilung mit Mittelwert 0 und Standardabweichung 1 liegt bei etwa 0,399, genauer 0,398942. Eine Volatilität von 1 Prozent ist ein Hundertstel einer Standardabweichung, deshalb ist der zugehörige Modellwert 0,399 geteilt durch 100 gleich 0,00399.
+- Die 40-Prozent-Regel rundet 0,00399 auf 0,004. Der Erwartungswert einer am Termin liegenden Option ist danach ungefähr 40 Prozent einer Standardabweichung, und eine Standardabweichung ist der Terminkurs F mal σ mal der Wurzel aus t.
+- Bei Zins null, einem Jahr Laufzeit, 1 Prozent Volatilität und einer Option genau am Geld sind d1 gleich 0,005 und d2 gleich minus 0,005. N(d1) ist 0,501995 und N(d2) ist 0,498005. Die Differenz 0,003990 mal dem Ausübungspreis ist der Wert des Calls.
+- Zwei übliche Berechnungen ziehen die Wurzel aus der Summe der quadrierten Abweichungen vom Mittelwert. Die eine teilt durch n, die andere durch n minus 1. Die Punkte heißen x, der Mittelwert μ und die Anzahl n.
+- Teilen durch n ist die Standardabweichung der Grundgesamtheit, wenn alle Punkte bekannt sind. Eine Stichprobe verfehlt eher extreme Punkte der größeren Grundgesamtheit, deshalb wird der Nenner auf n minus 1 verkleinert. Das ist die Stichproben-Standardabweichung.
+- Die Volatilität ist die Abweichung vom Durchschnitt. Steigt ein Kurs zehn Tage lang täglich um 1 Prozent, ist die Standardabweichung über diese zehn Tage null, weil die Änderung nie von ihrem Mittelwert abweicht.
+- Die meisten Berechnungen der historischen Volatilität setzen den Mittelwert μ immer auf null, unabhängig vom tatsächlichen Mittelwert der Preisrenditen.
+- Im Binomialbaum ist jede Auf- und jede Abbewegung eine Preisänderung von einer Standardabweichung über den Zeitabschnitt: u gleich e hoch σ mal der Wurzel aus t durch n, und d gleich e hoch minus denselben Wert.
+- Über jedes Zeitintervall ist die Preisbewegung, die den Zeitwertverfall gerade ausgleicht, gleich einer Standardabweichung. Das bleibt eine Näherung, weil Theta sich mit der Zeit ändert, u und d aber konstant bleiben. Bei langen Intervallen oder wenig Restlaufzeit wird sie ungenauer.
+- Volatilität ist eine Standardabweichung.
+- Die Populationsstandardabweichung teilt durch n, die Stichprobenstandardabweichung durch n minus 1.
+- Eine Stichprobe aus einer größeren Population verfehlt eher extreme Punkte, die Schätzung fällt zu niedrig aus, und der kleinere Nenner hebt sie an.
+- Historische Volatilität nutzt meist den Nenner n minus 1, weil sie eine künftige Volatilität schätzt.
+- Weicht die tägliche Preisänderung nie vom Mittel ab, etwa plus 1 Prozent an zehn Tagen, ist die Standardabweichung 0.
+- Die meisten Volatilitätsrechnungen setzen dieses Mittel trotzdem auf 0.
+- Zur Annualisierung wird die Standardabweichung mit der Wurzel aus der Zahl der Handelsperioden im Jahr multipliziert. Für 365 Tage ist der Faktor näherungsweise 19,1.
+- Im EWMA ist die geschätzte Varianz das Quadrat der Standardabweichung.
+- Im Modell ist eine Standardabweichung der Preisänderung über die Laufzeit dieselbe, gleich ob der Basiswert steigt oder fällt. Steht der Kontrakt bei 100 und die Volatilität bei 20 Prozent, bleibt die Ein-Standardabweichungs-Änderung auf diese 20 Prozent bezogen, auch wenn der Kurs später bei 125 oder bei 75 steht.
+- Die Stichproben Januar 2003 bis Dezember 2012 haben diese Tages-Standardabweichungen und Volatilitäten: S&P 500 1,31 Prozent und 20,81 Prozent bei 2.535 Tagen, Rohöl 2,25 Prozent und 35,67 Prozent bei 2.514 Tagen, Euro 0,651 Prozent und 10,52 Prozent bei 2.609 Tagen, Bund 0,364 Prozent und 5,81 Prozent bei 2.551 Tagen.
+- Wie viele Standardabweichungen ein Strike im oder aus dem Geld liegt, ist ln(X/S) geteilt durch σ mal der Wurzel aus t. Genau am Geld ist der Wert 0. Mit dem Forward F statt dem Spot S hat die At-the-Forward-Option den Wert 0.
+- Der größte S&P-Anstieg von 11,58 Prozent ist bei 1,31 Prozent Standardabweichung ein 8,84-Standardabweichungs-Move. Der größte Rückgang von 9,03 Prozent ist im Fließtext 6,75 und in der zugehörigen Tabelle 6,89 Standardabweichungen.
+- Dieselbe Umrechnung der größten Moves: Rohöl 14,27 Prozent sind 6,34 und 10,80 Prozent sind 4,80 Standardabweichungen bei 2,25 Prozent; der Euro 3,52 Prozent sind 5,41 und 2,40 Prozent sind 3,69 bei 0,651 Prozent; der Bund 1,98 Prozent sind 5,40 und 1,50 Prozent sind 4,10 bei 0,364 Prozent.
+- Am Verfall ist der Wert eines Kontrakts auf realisierte Volatilität gleich der annualisierten Standardabweichung der logarithmischen Preisrenditen über die Laufzeit. Die Renditen stammen typischerweise aus den täglichen Settlement-Preisen der Primärbörse, und der Annualisierungsfaktor folgt der Zahl der Handelstage dieser Börse.
+- Bei 252 Handelstagen ist die Settlement-Volatilität die mit 252/n annualisierte Wurzel aus der Summe der quadrierten ln(xi), wobei xi die Tagesrendite aus heutigem geteilt durch gestrigem Settlement-Preis ist und n die Zahl der Handelstage der Berechnungsperiode.
+- Verwendet wird die Populations-Standardabweichung, geteilt durch n und nicht durch n minus 1, weil der Verfallswert die wahre Volatilität der Periode ist und keine Schätzung.
+- Der Mittelwert wird null gesetzt. Gerechnet wird mit ln(xi) statt mit ln(xi) minus µ, damit die Standardabweichung von einem Preistrend unabhängig ist. Diese Konvention ist bei den meisten Kontrakten auf realisierte Volatilität üblich.
+- Wird die Standardabweichung aus der gesamten Population berechnet, teilt man die Summe der quadrierten Abweichungen (x_i − µ)² durch n; für die Schätzung aus einer Stichprobe teilt man durch n − 1.
+- Die Stichprobenstandardabweichung wird manchmal mit s statt mit σ bezeichnet.
+- In einer Standardnormalverteilung ist µ = 0 und σ = 1.
+- Die geschätzte Standardabweichung ist stets größer als die Populationsstandardabweichung.
+- Volatilität wird gewöhnlich als Stichprobenstandardabweichung berechnet; oft wird der Mittelwert null gesetzt. σ bezeichnet dann die jährliche Volatilität oder Standardabweichung.
 
 ## Funktionsweise
 
@@ -236,6 +297,7 @@ aktualisiert: 2026-11-29
 - D-Dach, die Diagonalmatrix der Stichproben-Standardabweichungen der Komponenten, skaliert die geschätzte Kreuzkovarianz zur geschätzten Kreuzkorrelation.
 - Das Black-Scholes-Modell verlangt zeitlich konsistente Inputs; die eingegebene Standardabweichung der ln(Aktienkurse) muss annualisiert sein.
 - Ist die Varianz der ln(Aktienkurse) geschätzt, lassen sich die Auf- und Abwärtsfaktoren des Binomialbaums daraus bilden: u = Exp[(r − σ²/2)(T/m) + √(σ² T/m)] und d = Exp[(r − σ²/2)(T/m) − √(σ² T/m)], mit T als Optionslaufzeit und m als Zahl der Teilperioden.
+- Bei einem Zeitintervall t in Jahren wird die Standardabweichung zur Annualisierung durch die Wurzel aus t geteilt. Im Beispiel ist t = 7/365, also Teilung durch die Wurzel aus 7/365.
 
 ## Voraussetzungen
 
@@ -267,6 +329,8 @@ aktualisiert: 2026-11-29
 - Der Verlust jenseits des VaR soll zeigen, was in Bewegungen von drei Standardabweichungen verloren werden kann. Dafür werden im 500-Tage-Backtest der Durchschnitt der fünf schlechtesten Tage und der schlechteste Tag angesehen.
 - Im Getränkesektor geht die annualisierte Standardabweichung der Aktienkurse über die vorangegangenen zwei Jahre als Risikomaß in die PEG-Regression ein: PEG gleich 3,61 minus 2,86 mal erwartetes Wachstum minus 3,38 mal Standardabweichung. Der Koeffizient der Standardabweichung ist negativ.
 - Hansen Natural hat eine Standardabweichung von 62,45 Prozent, fast das Doppelte des Sektors, und ein PEG von 0,57. Das höhere Risiko kann neben dem höheren Wachstum von 17 Prozent ein niedrigeres PEG erklären. Die Regression prognostiziert für diese Standardabweichung und dieses Wachstum ein PEG von 1,01.
+- Eine Spanne von n Standardabweichungen um den Forwardpreis F nach der Zeit t in Jahren reicht von F mal e hoch (−nσ√t) bis F mal e hoch (nσ√t).
+- Die Zahl der Standardabweichungen bis zum Ausübungspreis X ist ln(X/F) geteilt durch σ√t.
 
 ## Regeln und Kriterien
 
@@ -392,6 +456,13 @@ aktualisiert: 2026-11-29
 - Das riskante Projekt hebt die Standardabweichung auf 50 Prozent und die Varianz auf 0,25. Das Eigenkapital steigt von 75,94 auf 77,71 Millionen Dollar, obwohl der Firmenwert um 2 Millionen fällt.
 - Eurotunnel: logarithmische Standardabweichung des Aktienpreises 41 Prozent, der Anleihe 17 Prozent. Daraus wird die Varianz des Firmenwerts 0,0335. Die Datendatei optvar.xls fasst Standardabweichungen von Eigenkapital und Firmenwert nach Branchen für US-Firmen zusammen.
 - Ein Simulationsbeispiel setzt das Umsatzwachstum normalverteilt an, mit einem Erwartungswert von 15 Prozent und einer Standardabweichung von 10 Prozent.
+- Eine Aktie bei 45 Dollar mit 37 Prozent Jahresvolatilität hat eine tägliche Standardabweichung von etwa 45 mal 37 Prozent geteilt durch 16, also etwa 1,04 Dollar. Eine Standardabweichung reicht etwa von 43,96 bis 46,04, zwei von 42,92 bis 47,08. Die wöchentliche Standardabweichung ist 45 mal 37 Prozent geteilt durch 7,2 = 2,31 Dollar, eine Standardabweichung etwa von 42,69 bis 47,31 und zwei von 40,38 bis 49,62. Etwa 68 Prozent der Fälle liegen innerhalb einer Standardabweichung und etwa 95 Prozent innerhalb von zwei.
+- Fünf Settlement-Änderungen von plus 0,98, minus 0,65, minus 0,70, plus 0,25 und minus 0,85 bleiben alle unter der täglichen Standardabweichung von etwa 1,04 Dollar, die zu 37 Prozent Jahresvolatilität bei einer Aktie von 45 Dollar gehört. Erwartet würde etwa an einem von drei Tagen eine größere Änderung. Die fünf Änderungen entsprechen 27,8 Prozent.
+- Die Standardabweichungen der vier Portfoliomanager betragen plus 17,01 Prozent, plus 26,71 Prozent, plus 36,28 Prozent und 0. Die Durchschnittsrenditen dazu sind plus 9, plus 10, plus 12 und plus 8 Prozent, die Sharpe Ratios 0,5291, 0,3744 und 0,3308. Für die Standardabweichung 0 weist die Tabelle keine Sharpe Ratio aus.
+- Im Dreiperiodenbeispiel mit u gleich 1,05, neun Monaten und drei Perioden ist die Wurzel aus t durch n gleich 0,5. Der natürliche Logarithmus von 1,05 ist 0,0488 und gleich 0,5 mal σ. Die Volatilität σ ist 0,0976, also 9,76 Prozent.
+- Im Aktienoptionsbeispiel betragen die annualisierten Werte: Population mit tatsächlichem Mittelwert 37,62 Prozent, Population mit Mittelwert null 37,88 Prozent, Schätzung mit tatsächlichem Mittelwert 39,65 Prozent, Schätzung mit Mittelwert null 39,93 Prozent.
+- Die Populationsrechnung mit tatsächlichem Mittelwert ist die Wurzel aus 0,027140/10 = 0,052096, geteilt durch 0,138485 = 0,3762. Die Summe der quadrierten Abweichungen ist 0,027140 bei zehn Renditen.
+- In der Pinball-Verteilung der Abbildung 6-2 ist der Mittelwert 7,4935 bei 77 Fällen, und die Summe aus quadrierter Abweichung mal Häufigkeit ist 695,2440.
 
 ## Unterschiedliche Quellenpositionen
 

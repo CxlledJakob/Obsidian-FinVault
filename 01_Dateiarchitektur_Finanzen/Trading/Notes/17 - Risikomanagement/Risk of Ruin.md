@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Risk of Ruin
@@ -34,6 +34,18 @@ aktualisiert: 2026-11-29
 - De Long et al. (1991) zeigen, dass überkonfidente Noise Trader bessere langfristige Überlebenschancen haben können als rationalere, stärker risikoaverse Arbitrageure, wenn beide risikoaverser sind als bei logarithmischer Präferenz.
 - Selbst wenn Noise Trader Vermögen verlieren, kehren sie zurück, weil sie Arbeitseinkommen verdienen und in jeder Periode neue Noise Trader hinzukommen; der Satz, Irrationalität werde aus dem Markt gedrängt, ist deshalb nicht haltbar.
 - Wird eine Wertpapierleihe gekündigt, muss der Leerverkäufer sofort zurückkaufen, und ein Short Squeeze durch große Halter kann die Prämie sehr groß machen.
+- Ein Preis über dem Erwartungswert garantiert dem Anbieter Gewinn nur, wenn er die lange Frist im Geschäft bleibt. Über lange Zeit gleichen sich Glück und Pech aus.
+- Vor der langen Frist muss die kurze Frist überlebt werden. Dass die Zahl eines Spielers zwanzigmal nacheinander trifft, ist sehr unwahrscheinlich, nach den Wahrscheinlichkeitsgesetzen aber möglich. Geht der Anbieter dadurch aus dem Geschäft, erreicht er die lange Frist nie.
+- Auch ein richtig berechneter theoretischer Optionswert lässt offen, wie das kurzfristige Pech beherrscht wird, das zu jeder Wahrscheinlichkeitsrechnung gehört. Risikosteuerung ist mindestens so wichtig wie die Berechnung des theoretischen Werts.
+- Ist das Kasino nur mit 50.000 Dollar hinterlegt, ruiniert ein Verlust von 70.000 Dollar auf eine Wette von 2.000 Dollar den Betrieb. Die Auszahlung ist 72.000 Dollar abzüglich des Einsatzes. Mit dem Ende des Betriebs entfällt der 5-Prozent-Vorteil, weil diese Erwartung nur langfristig gilt.
+- Zwei sich ausschließende Wetten von je 1.000 Dollar begrenzen den schlimmsten Verlust auf 34.000 Dollar, bei derselben möglichen Einnahme von 2.000 Dollar wie bei der einzelnen Wette von 2.000 Dollar.
+- Wer kurzfristig aus dem Spiel ausscheidet, kann die langfristige Wahrscheinlichkeit nicht mehr nutzen. Spreading ist das Mittel, dieses Ausscheiden durch kurzfristiges Pech zu vermeiden.
+- Bei der Größe 400 mal 100 wird aus einem erhofften Gewinn von 200,00 ein Verlust von 200,00, wenn die zu 4,00 verkauften Calls bei einer Volatilität von 45 statt 35 Prozent 4,50 wert sind.
+- Eine Strategie, die in der Hälfte der Fälle 7000 Dollar Gewinn und in der anderen Hälfte 5000 Dollar Verlust macht, hat langfristig im Schnitt 1000 Dollar Gewinn. Verliert sie beim ersten Mal 5000 Dollar und sind nur 3000 Dollar Kapital da, kann der Händler die späteren Gewinnfälle nicht mehr erleben.
+- Kein Händler geht eine Strategie ein, bei der kurzfristiges Pech die Handelskarriere beenden kann. Glück und Pech gleichen sich nur über lange Zeiträume aus. Jeder Händler muss seine Finanzen so führen, dass die unvermeidlichen Pechphasen ihn nicht ruinieren, auch wenn er geschickt handelt.
+- Wer eine vernünftige Fehlermarge lässt, soll selbst mit seinen Verlusten nicht im finanziellen Ruin enden.
+- Wer eine Position nur dadurch anpasst, dass er immer weiter überteuerte Optionen verkauft, vergrößert sie, im Beispiel von 20 auf 48 mal 31. Eine sehr schnelle Bewegung kann er dann nicht überleben. Einem neuen Händler wird geraten, Anpassungen zu vermeiden, die die Größe erhöhen.
+- Manchmal ist die richtige Antwort, den Spread zu verkleinern und dabei Theoretical Edge aufzugeben. Wer das nicht über sich bringt, etwa verkaufte Optionen billiger zurückzukaufen, riskiert eine kurze Handelskarriere.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Rebalancing
@@ -61,6 +61,15 @@ aktualisiert: 2026-11-29
 - Backtests zeigen, dass eine Ausweitung über Aktien und Festzins hinaus zusammen mit dynamischer Positionsverschiebung und dem Halten einer festen Volatilität Sharpe Ratios maximieren und Drawdowns minimieren kann.
 - Der Benchmark dieses Risk Parity ist 60 Prozent S&P 500 und 40 Prozent Barclays U.S. Aggregate Bond Index; Abbildung 6.3 zeigt die historische indexierte Gesamtrendite unter der Annahme von Compounding.
 - Im klassischen Gewicht von etwa 60 Prozent Aktien stecken grob 90 Prozent des Risikos, deshalb reicht die statische Gewichtsaufteilung als Risikoausgleich nicht.
+- Ein gleichgewichteter Index gibt jeder Aktie anfangs denselben prozentualen Anteil, im ABC-Beispiel Summe aus Preis geteilt durch sich selbst gleich 3, also je 33,33 Prozent. Sobald einzelne Aktien andere schlagen, verschieben sich die Gewichte, und der Index ist nicht mehr gleichgewichtet.
+- Gleichgewichtete Indizes werden periodisch rebalanciert, damit jede Aktie wieder ungefähr denselben Wertanteil hat.
+- Beispiel: Startkurse 80, 20 und 50, später 76, 25 und 51. Der Index steht bei 76/80 + 25/20 + 51/50 = 0,95 + 1,25 + 1,02 = 3,22, B hat den größten Anteil. Das Rebalancing setzt 76/76 + 25/25 + 51/51 = 3,00.
+- Damit die Reihe stetig bleibt, wird der Index nach dem Rebalancing mit dem Zuwachs der vorigen Periode multipliziert. Im Beispiel ist der Faktor 3,22/3,00 = 1,0733, weil der Index um 7,33 Prozent gestiegen ist.
+- Eine seltenere Variante gewichtet geometrisch. Der Wert eines Index aus n Aktien ist die n-te Wurzel des Produkts der Preisverhältnisse. Der Startwert des ABC-Index ist (80/80 × 20/20 × 50/50) hoch 1/3 = 1,00; danach ist er das Produkt aus heutigem durch gestrigem Kurs, gezogen zur Potenz 1/n.
+- Ein Portfoliomanager, der ein Portfolio periodisch rebalancieren muss, trägt mit Näherrücken der Rebalancing-Periode eine Short-Volatilitäts-Position. Die Kosten des Rebalancings sind typischerweise höher bei hoher Volatilität, weil sich die Bid-Ask-Spreads weiten.
+- Diese Short-Volatilitäts-Position lässt sich absichern, indem eine Long-Volatilitäts-Position im VIX eingegangen wird.
+- Dynamisches Hedging kauft oder verkauft den Basiswert periodisch, um eine gewünschte Position zu halten, am häufigsten eine delta-neutrale Optionsposition.
+- Bei der theoretischen VIX-Nachbildung heben sich die Gammas der gekauften und der verkauften Strip ungefähr auf. Das Gesamtgamma liegt nahe null, und ein delta-neutrales Nachsichern ist nicht nötig. Die Position kann bis zum Verfall des VIX-Kontrakts getragen werden.
 
 ## Funktionsweise
 

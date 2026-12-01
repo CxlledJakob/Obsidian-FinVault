@@ -127,6 +127,9 @@ aktualisiert: 2026-12-01
 - Equity Stubs sind niedrig bepreiste, hoch gehebelte Aktien, oft das Ergebnis einer Rekapitalisierung.
 - Ein Leveraged Buyout ist der Erwerb eines Geschäfts durch eine Investorengruppe, die sich stark auf Schuldenfinanzierung stützt.
 - Eine Rekapitalisierung ist eine finanzielle Umstrukturierung, bei der die Firma gegen ihre Assets Schulden aufnimmt und den Erlös an die Aktionäre ausschüttet.
+- Weit aus dem Geld oder tief im Geld liegende Vertical Spreads haben sehr niedrige Deltas. Eine stark gehebelte Position entsteht, indem jeder Spread viele Male gehandelt wird.
+- Bei einem Basispreis von 100 ist der 115/120-Call-Spread sehr billig, weil er mit hoher Wahrscheinlichkeit wertlos verfällt, und lässt sich deshalb oft wiederholen. Steigt der Markt über 120, weitet er sich auf den Höchstwert 5,00, und der Gewinn wird sehr groß.
+- Dieselbe Richtungslage von 500 Deltas lässt sich mit wenigen Basiskontrakten oder mit vielen Spreads geringeren Deltas aufbauen: fünf Basiskontrakte oder 25 Vertical-Call-Spreads mit Delta 20. Der Spread begrenzt Risiko und Gewinn, der Basiswert nicht.
 
 ## Funktionsweise
 

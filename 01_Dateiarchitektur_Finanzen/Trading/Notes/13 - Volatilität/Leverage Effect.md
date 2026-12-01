@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Leverage Effect
@@ -67,6 +67,16 @@ aktualisiert: 2026-11-05
 - Die zugehörige Zustandsübergangsgleichung zt+1 = α zt + ρ ση εt + η*t wird nach Einsetzen von εt = (rt − x't β) exp(−zt/2) / σ0 nichtlinear: zt+1 = G(zt) + η*t mit G(zt) = α zt + ρ ση (rt − x't β) exp(−zt/2) / σ0.
 - Wegen dieser nichtlinearen Übergangsgleichung gilt der Kalman-Filter aus (12.45) nicht mehr; die Näherung ist ein zeitvariabler linearer Kalman-Filter mit zt+1|t = G(zt|t) und der Varianzfortschreibung g(zt|t)² mal der geglätteten Zustandsvarianz plus σ²η(1 − ρ²), wobei g die erste Ableitung von G an zt|t ist.
 - Im Vergleichsmodell ohne Leverage-Effekt sind {εt} und {ηt} zwei unabhängige gaußsche weiße Rauschreihen; mit Leverage-Effekt ist ihre Korrelation gleich ρ.
+- Die Modellannahme, die Volatilität sei vom Preis des Basiswerts unabhängig, widerspricht der Handelserfahrung. Ein Aktienindex-Händler erwartet typischerweise mehr Volatilität bei fallenden Kursen, ein Rohstoffhändler mehr Volatilität bei steigenden Kursen.
+- In manchen Märkten wird bei einer Abwärtsbewegung mehr und bei einer Aufwärtsbewegung weniger Volatilität erwartet, in anderen Märkten umgekehrt. Die Volatilität hängt von der Richtung der Preisbewegung ab.
+- Das Constant-Elasticity-of-Variance-Modell lässt die Volatilität mit dem Basispreis variieren. Die Preisänderungen bleiben zufällig, Ausmaß und Volatilität hängen aber vom Preis ab. Das Modell ist mathematisch komplex, braucht die funktionale Beziehung zwischen Volatilität und Preis und hat sich unter Optionshändlern wenig durchgesetzt. Quellen sind Cox und Ross, Journal of Financial Economics, März 1976, Seiten 145–166; Beckers, Journal of Finance, Juni 1980, Seiten 661–673; Schroder, Journal of Finance 44(1), 1989, Seiten 211–219; Haug, 2. Auflage 2006.
+- Fällt eine Aktie von 100, wird der 95-Put stärker am Geld und sein Vega steigt; wird der Markt zugleich volatiler, steigt der Volatilitätswert dieses Puts. Der 105-Call gewinnt bei einem Anstieg weniger, weil der Markt dann weniger volatil wird. Der 95-Put trägt deshalb eine höhere implizite Volatilität als der 105-Call.
+- Märkte mit Investment-Skew, typisch Aktien und Aktienindizes, zeigen einen inversen Zusammenhang: steigt der Basispreis, fällt die implizite Volatilität tendenziell, und fällt der Basispreis, steigt die implizite Volatilität tendenziell.
+- Märkte mit Demand-Skew, typisch Agrar- und Energieprodukte, zeigen einen direkten Zusammenhang: steigt der Basispreis, steigt die implizite Volatilität tendenziell, und fällt er, fällt sie.
+- Ein theoretisch delta-neutrales am Geld liegendes Straddle ist in einem Aktienindexmarkt real delta-negativ, weil der Händler höhere Volatilität bevorzugt und diese eher in einem fallenden Markt auftritt. In einem Rohstoffmarkt, der bei steigenden Preisen volatiler wird, ist dasselbe Straddle real delta-positiv. Das reale Delta hängt davon ab, wie schnell die Volatilität mit dem Basispreis steigt oder fällt.
+- Theoretisch ist die Volatilität unabhängig von der Richtung des Basiswerts. In der Praxis werden manche Märkte volatiler, wenn der Preis steigt, und andere, wenn er fällt. Weit verbreitet ist die Ansicht, dass Aktienindexmärkte zum zweiten Typ gehören.
+- Der VIX ist im Allgemeinen negativ mit dem S&P 500 korreliert: fällt der Index, steigt der VIX, und steigt der Index, fällt der VIX. Für 2003 bis 2012 beträgt die Korrelation der prozentualen Tagesänderungen minus 0,7444, und die prozentuale VIX-Änderung ist ungefähr 5,7-mal so groß wie die des S&P 500, in entgegengesetzter Richtung.
+- Im Vergleich von 30-Tage-Indexänderung und realisierter 30-Tage-Volatilität, 2003 bis 2012, liegen mehr Fälle hoher Volatilität links der Null, also bei fallendem Index, und mehr Fälle niedriger Volatilität rechts. Die Korrelation beträgt minus 0,3895. Es gibt damit einen Grund anzunehmen, dass fallende Aktienmärkte volatiler sind als steigende.
 
 ## Funktionsweise
 

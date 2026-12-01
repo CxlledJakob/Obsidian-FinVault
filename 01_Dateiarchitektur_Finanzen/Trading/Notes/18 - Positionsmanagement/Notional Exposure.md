@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/18 - Positionsmanagement/18 - Positionsmanagement|18 - Positionsmanagement]]"
 weitere_hauptthemen: []
 unterthema: "Positionsgröße"
@@ -10,19 +10,33 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-01
 ---
 
 # Notional Exposure
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Ein Forward tauscht Geld gegen Ware erst zu einem späteren Termin. Bei Geschäftsabschluss fließt kein Geld, ein Barwert ist damit nicht verbunden. Der Kontrakt hat aber einen Notional Value oder Nominalwert.
+- Der Notional Value eines Aktienindex-Futures ist der Indexstand mal dem Index-Multiplikator, den die Börse dem Kontrakt zuweist. Die Aktienmenge zur Nachbildung richtet sich nach diesem Betrag.
 
 ## Kernaussagen
 
+- Bei physischen Waren ist der Nominalwert die Zahl der bei Fälligkeit zu liefernden Einheiten mal dem Stückpreis. 1.000 Einheiten zu 75 Dollar ergeben einen Nominalwert von 75.000 Dollar.
+- Ist die physische Lieferung unpraktisch, etwa bei einem Aktienindex, weil alle Aktien im richtigen Verhältnis und teils als Bruchstücke geliefert werden müssten, ist der Nominalwert der Kassepreis des Index oder Instruments mal dem Point Value. Ein Index bei 825,00 mit einem Point Value von 200 Dollar hat einen Nominalwert von 165.000 Dollar.
+- Die Börse setzt den Point Value so, dass der Nominalwert als handelbar gilt. Ist er zu hoch, kann der Kontrakt für die meisten Teilnehmer zu riskant sein. Ist er zu niedrig, können die Transaktionskosten untragbar werden, weil für das gewünschte Ergebnis sehr viele Kontrakte gehandelt werden müssen.
+- Eine Preisänderung wirkt auf den vollen Nominalwert. Steigt der Preis im Beispiel von 75 auf 80 Dollar, beträgt die Variation 5 mal 1.000, also 5.000 Dollar, die die Börse vom Verkäufer auf den Käufer überträgt.
+- Beispiel: kapitalisierungsgewichteter Index mit Divisor 68.000 notiert bei 100,00, der Multiplikator ist 1.000 Dollar je Punkt. Der Notional Value ist 100,00 × 1.000 Dollar = 100.000 Dollar.
+- Ein preisgewichteter Index wird durch dieselbe Stückzahl jeder Komponente nachgebildet, weil das Gewicht proportional zum Kurs ist. Bei 100.000 Dollar sind das je etwa 667 Aktien von A zu 80, B zu 20 und C zu 50. Beim kapitalisierungsgewichteten Index sind es etwa 147 A, 2.941 B und 588 C. Beide Bestände ergeben etwa 100.000 Dollar.
+- Nachzubilden ist der Future, nicht der Kassaindex. Ohne Dividenden steigt der Future je Indexpunkt um 1 + r × t, sodass der Aktienbestand den Notional der reinen Indexnachbildung um diesen Faktor übersteigt.
+- Bei vier Monaten und 6 Prozent Zins ist der Faktor 1,02: aus 147, 2.941 und 588 Aktien werden etwa 150, 3.000 und 600. Nach einem Monat, noch drei Monate Laufzeit, ist der Faktor 1,015 und der Bestand etwa 149, 2.985 und 597.
+- Bei langfristigen Futures in einem hohen Zinsumfeld liegt der nötige Aktien-Notional deutlich über der Futures-Position. Nahe dem Verfall oder bei niedrigen Zinsen sind beide fast gleich.
+- Gewinn oder Verlust eines Kontrakts auf realisierte Volatilität am Verfall hängt vom Preis des Eröffnungsgeschäfts, vom Nominalbetrag des Geschäfts und vom Verfallswert ab.
+- Quotierungen enthalten typischerweise einen Preis in Volatilitätspunkten und eine Volatilitätsexposition als Vega-Nominal. Ein Market Maker, der realisierte Volatilität mit 19,50 bis 20,50 für 10.000 Dollar Vega-Nominal stellt, kauft bei 19,50 Prozent und verkauft bei 20,50 Prozent, und jeder Volatilitätspunkt ist 10.000 Dollar wert.
+- Eine Kundenorder, 25.000 Dollar Vega-Nominal bei 30 zu kaufen, ist bereit, 30 Prozent Volatilität zu zahlen, wobei jeder Volatilitätspunkt 25.000 Dollar wert ist.
+- Wird in Volatilitätspunkten mit Vega-Nominal quotiert, aber in Varianzpunkten abgerechnet, ist jeder Varianzpunkt laut Konvention das Vega-Nominal geteilt durch das Doppelte des Volatilitätspreises.
+- Zahlt der Käufer 20 für 10.000 Dollar Vega-Nominal und wird in Varianzpunkten abgerechnet, ist jeder Varianzpunkt 10.000 geteilt durch (2 mal 20) gleich 250 Dollar wert.
 
 ## Funktionsweise
 
@@ -32,6 +46,7 @@ aktualisiert: 2026-10-26
 
 ## Anwendung im Trading
 
+- Die Margin richtet sich nach dem Risiko für die Börse und hängt vom Nominalwert sowie von möglichen Preisschwankungen über die Laufzeit ab. Bei 75.000 Dollar Nominalwert kann die Börse 3.000 Dollar verlangen, die Käufer und Verkäufer sofort hinterlegen.
 
 ## Regeln und Kriterien
 
@@ -41,6 +56,9 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Kauft jemand realisierte Volatilität bei 20 Prozent mit 1.000 Dollar je Volatilitätspunkt und beträgt die realisierte Volatilität 23,75 Prozent, ist der Gewinn 1.000 mal (23,75 minus 20,00) gleich 3.750 Dollar. Beträgt sie 18,60 Prozent, ist der Verlust 1.000 mal (18,60 minus 20,00) gleich 1.400 Dollar.
+- Bei 250 Dollar je Varianzpunkt und Kaufpreis 20 ist der Verlust bei 19 Prozent realisierter Volatilität 250 mal (361 minus 400) gleich 9.750 Dollar. Bei 23 Prozent ist der Gewinn 250 mal (529 minus 400) gleich 32.250 Dollar. Bei 50 Prozent ist der Gewinn 250 mal (2.500 minus 400) gleich 525.000 Dollar, der Verkäufer verliert denselben Betrag.
+- Ein Volatilitäts-Cap von 40, Varianz 1.600, begrenzt Gewinn und Risiko in diesem Beispiel auf 250 mal (1.600 minus 400) gleich 300.000 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

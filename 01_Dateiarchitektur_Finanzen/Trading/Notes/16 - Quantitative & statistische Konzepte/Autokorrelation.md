@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Autokorrelation
@@ -223,6 +223,12 @@ aktualisiert: 2026-11-29
 - Die Standardfehler historischer Aktienrisikoprämien sind wahrscheinlich unterschätzt, weil sie unkorrelierte Jahresrenditen unterstellen. Es gibt erhebliche empirische Belege, dass Renditen über die Zeit korreliert sind; der Standardfehler wäre dann deutlich größer.
 - Fama und French (1988) finden niedrige Einjahreskorrelationen der Aktienrenditen, aber stark negative Fünfjahreskorrelationen in allen Größenklassen.
 - In vielen Immobilienrendite-Reihen, besonders in jenen auf Gutachtenbasis, besteht eine hohe positive serielle Korrelation, die Damodaran auf die Glättung der verwendeten Gutachten zurückführt.
+- Volatilität zeigt serielle Korrelation: ohne weitere Information ist die beste Schätzung für die nächste Periode das, was in der letzten Periode geschah.
+- Die Volatilität einer Periode hängt von der Volatilität der vorigen Periode gleicher Länge ab.
+- Lag die Volatilität der letzten vier Wochen bei 15 Prozent, liegt die der nächsten vier Wochen eher nahe bei 15 Prozent als weit davon entfernt.
+- Wegen dieser Korrelation erhält das historische Fenster das größte Gewicht, dessen Länge der Restlaufzeit der Optionen am nächsten kommt.
+- Das exponentiell gewichtete Mittel EWMA ignoriert die wahrscheinliche Korrelation aufeinanderfolgender Renditen.
+- GARCH enthält eine Korrelationskomponente, weil die Größe aufeinanderfolgender Renditen korreliert: große Renditen folgen auf große und kleine auf kleine.
 
 ## Funktionsweise
 

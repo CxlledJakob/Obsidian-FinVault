@@ -77,6 +77,10 @@ aktualisiert: 2026-12-01
 - Das Aufwärtspotenzial einer Mean-Reversion-Strategie ist durch den Mean begrenzt, zu dem die Preise zurückkehren.
 - Ohne Kauf auf Basis des inneren Werts fehlt die Grundlage für die Entscheidung, wann verkauft wird.
 - Wer in Papieren über dem inneren Wert spekuliert, hat für Gewinnmitnahme oder Verlustbegrenzung nur das Kriterium, wie sie sich verhalten, und das ist kein Maßstab.
+- Ein Covered Write kann einen Zielpreis für den Verkauf oder den Kauf des Basiswerts festlegen.
+- Wer eine Aktie besitzt und ab einem bestimmten Kurs verkaufen will, verkauft einen Call mit diesem Ausübungspreis. Erreicht der Kurs den Strike, ist der Verkauf festgelegt. Erreicht er ihn nicht, behält der Investor die erhaltene Prämie.
+- Wer kaufen will, wenn der Kurs um einen festgelegten Betrag fällt, verkauft einen Put mit Ausübungspreis gleich dem Zielkaufpreis. Fällt der Kurs unter den Strike, wird er zugeteilt und kauft. Fällt er nicht darunter, behält er die Put-Prämie.
+- Unternehmen nutzen den Verkauf von Puts mit Ausübungspreis gleich dem gewünschten Rückkaufpreis für Aktienrückkäufe. Entweder kaufen sie die eigene Aktie zu diesem Preis zurück oder sie verdienen die Put-Prämie.
 
 ## Funktionsweise
 
@@ -121,6 +125,8 @@ aktualisiert: 2026-12-01
 - Auf den zusätzlichen Bruchteil eines Punkts zu warten ist töricht, wenn die Aktie knapp unter dem inneren Wert notiert und der Markt viele Schnäppchen bietet.
 - Eine Aktie mit Gewinn zu verkaufen und darauf Steuern zu zahlen ist unerwünscht, wenn sie noch deutlich unterbewertet ist und keine besseren Schnäppchen verfügbar sind.
 - Steuererwägungen können ein zusätzlicher Faktor der Verkaufsentscheidung sein.
+- Der Call-Verkauf zur Festlegung eines Verkaufspreises wird durch den Besitz der Aktie besichert. Der Put-Verkauf zur Festlegung eines Kaufpreises muss mit genug Barmitteln für den Kauf besichert werden. Ein cash-gesicherter Put verlangt eine Einlage in Höhe des Ausübungspreises.
+- Ist der Put europäisch und eine vorzeitige Ausübung ausgeschlossen, genügt als Einlage der Barwert des Ausübungspreises, X geteilt durch 1 plus r mal t.
 
 ## Risiken und Grenzen
 

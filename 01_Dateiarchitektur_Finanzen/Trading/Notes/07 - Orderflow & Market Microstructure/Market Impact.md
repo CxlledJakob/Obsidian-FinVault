@@ -72,6 +72,15 @@ aktualisiert: 2026-12-01
 - Zum Preiseinfluss gehören neben Ausführungsgebühren und Bid-Ask-Spreads die Preisänderungen, die der eigene Handel auslöst; ein vollständiger Test berücksichtigt sie, bevor er über eine Strategie urteilt.
 - Große Summen lassen sich nicht augenblicklich zwischen Aktien- und Anleihenmarkt umschichten, ohne die Märkte zu bewegen und erhebliche Transaktionskosten zu verursachen.
 - Käufe von Small-Cap-Indexfonds treiben die Kurse nach oben, Verkäufe bei Rückgaben drücken sie nach unten. Window Dressing verschärft Kursbewegungen in beide Richtungen.
+- Wollen alle eine Reverse Conversion, also das billigere Synthetikum kaufen und den teureren Future verkaufen, entsteht Aufwärtsdruck auf den Call, Abwärtsdruck auf den Put und Abwärtsdruck auf den Future. Steigt nur der Call auf 5,50, gilt 5,50 − 1,50 = 104,00 − 100. Fällt nur der Put auf 1,25, gilt 5,25 − 1,25 = 104,00 − 100. Fällt nur der Future auf 103,75, gilt 5,25 − 1,50 = 103,75 − 100. Am Ende muss C − P = F − X gelten. Der Ausgangsunterschied 3,75 gegen 4,00 ist ohne Transaktionskosten ein Arbitragegewinn von 0,25, wenn alle Geschäfte zu diesen Preisen zustande kommen.
+- Erfahrene Händler kennen die Put-Call-Parität, deshalb sind Preisungleichgewichte sehr kurzlebig. Tun alle dasselbe, werden die Preise schnell ins Gleichgewicht gedrückt. Ungleichgewichte der synthetischen Beziehung sind gewöhnlich klein und dauern selten länger als ein paar Sekunden.
+- Große Market-on-Close-Orders aus der Indexarbitrage verursachten gegen Geschäftsschluss am letzten Handelstag unerwartete Kurssprünge der Indexaktien und störten den normalen Handel.
+- Die meisten Indizes werden aus dem letzten Trade jeder Aktie gerechnet. Dieser letzte Kurs muss den Handel nicht treffen. Beispiel: Geld-Brief 43,10–43,30, letzter Trade 300 Stück zu 43,30, davor 2.400 zu 43,15 und 1.800 zu 43,10.
+- Manche Börsen setzen deshalb einen volumengewichteten Durchschnittspreis über eine festgelegte Spanne vor dem Schluss. In dem Beispiel ist der Schlusskurs (300 × 43,30 + 2.400 × 43,15 + 1.800 × 43,10) / (300 + 2.400 + 1.800) = 43,14, und dieser Wert geht in den Index.
+- Ist eine Indexaktie ausgesetzt, bleibt der Index auf dem letzten Trade stehen, der vom erwarteten Wiedereröffnungskurs stark abweichen kann. Beispiel: Index 1.425,50, letzter Trade 63,00, Indikation 67,50 bis 68,00, Gewicht 2,5 Prozent. Mit 67,75 wird der Index auf 1.425,50 × [1 + 0,025 × (67,75 – 63,00) / 63,00] = 1.428,19 geschätzt.
+- Kennt der Händler den Indexeffekt je Aktienpunkt, hier 0,57, lautet dieselbe Schätzung 1.425,50 + (4,75 × 0,57) = 1.428,21.
+- Eine Aktie wird am häufigsten ausgesetzt, wenn wichtige Unternehmensnachrichten anstehen. Die Börse will den Anlegern Zeit geben, die Information aufzunehmen.
+- Die prozentuale Indexänderung aus einer Aktie ist die prozentuale Aktienänderung mal dem Gewicht der Aktie, gleich ob der Index preis-, kapitalisierungs- oder gleichgewichtet ist. Der neue Indexstand ist der alte mal (1 + Summe aus prozentualer Änderung der Aktie i mal ihrem Gewicht).
 
 ## Funktionsweise
 

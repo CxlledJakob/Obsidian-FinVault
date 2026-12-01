@@ -338,6 +338,10 @@ aktualisiert: 2026-12-01
 - Ein Manager kann das Portfoliorisiko durch Diversifikation, durch Hedging oder durch Anlage in vorrangige Wertpapiere senken.
 - Publikumsfonds verbinden in der Theorie professionelles Management, niedrige Transaktionskosten, sofortige Liquidität und angemessene Diversifikation.
 - In der Praxis wirtschaften die meisten Publikumsfonds mittelmäßig; Ausnahmen von dieser Regel gibt es nur wenige.
+- Ein Market Maker streut sein Risiko über die Ausübungspreise, so wie ein Anleger seine Anlagen streut.
+- Jede Ballung an einem Strike, einem Verfall oder in einer einzelnen großen Sensitivität ist ein Anlass zur Sorge.
+- Sein letztes Ziel ist, die Position so weit wie möglich zu diversifizieren. Der Markt macht das nicht immer möglich.
+- Bei langen Optionen muss eine Ballung heute nicht kritisch sein. Nähert sich der Basiswert später diesem Strike, wächst das Risiko, deshalb wird vorher geglättet.
 
 ## Funktionsweise
 
@@ -430,6 +434,7 @@ aktualisiert: 2026-12-01
 - Das Eigenkapital beider Firmen ist vor der Fusion zusammen 210,42 Millionen Dollar, 75,94 plus 134,48, und danach 207,58 Millionen. Der Schuldenwert steigt von 24,06 plus 15,52 auf 42,42 Millionen, um denselben Betrag.
 - Ein Verwalter eines Portfolios von 1 Milliarde Dollar, der zur angemessenen, aber nicht übertriebenen Diversifikation 50 Millionen Dollar in jede von zwanzig Aktien legt und zur Vermeidung illiquider Positionen höchstens 5 Prozent der ausstehenden Aktien einer Firma hält, kommt auf eine Mindest-Marktkapitalisierung von 1 Milliarde Dollar je Firma.
 - Anfang 1991 gab es nur 559 Firmen mit einer so großen Marktkapitalisierung. Tausende Firmen fallen für die Kunden großer Verwalter unabhängig von ihrem einzelnen Wert aus der Prüfung.
+- Im Beispiel ist das Gesamtgamma 0, aber minus 2.388 Gamma sitzen allein im Strike 95. Die übrigen Strikes von 75 bis 120 tragen plus 110, plus 425, plus 300, plus 68, plus 92, plus 244, plus 616, plus 338 und plus 195.
 
 ## Unterschiedliche Quellenpositionen
 

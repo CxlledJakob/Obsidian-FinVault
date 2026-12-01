@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Realisierte Volatilität
@@ -20,6 +20,7 @@ aktualisiert: 2026-11-29
 
 - Die horizontalen Barrieren sind eine dynamische Funktion der geschätzten Volatilität, gleich ob realisiert oder implizit.
 - Die realisierte Volatilität der Tages-Logrendite r_t ist RV_t = Σ_{i=1}^{n} r²_{t,i}, wobei n gleichabständige Intraday-Logrenditen sich zu r_t summieren (Andersen, Bollerslev, Diebold und Labys, 2001a, 2001b).
+- Am Verfall ist der Wert eines Kontrakts auf realisierte Volatilität gleich der annualisierten Standardabweichung der logarithmischen Preisrenditen über die Laufzeit des Kontrakts.
 
 ## Kernaussagen
 
@@ -57,6 +58,75 @@ aktualisiert: 2026-11-29
 - Variance Units gleich Vega-Nominal geteilt durch (2 mal Strike). Im Beispiel Strike 24, Vega-Nominal 1.000.000 und realisierte Volatilität 29 hat der Kontrakt 20.833 Variance Units, weil 1.000.000 geteilt durch (2 mal 24), und der Payoff ist 5.520.833 Dollar, weil (29 im Quadrat minus 24 im Quadrat) mal 20.833.
 - Der Payoff ist (realisierte Volatilität im Quadrat minus Strike im Quadrat) mal Variance Units. Er ist konvex und nichtlinear. Wer long Varianz ist, profitiert von Gewinnen und Verlusten relativ zur realisierten Volatilität, Abbildung 8.6.
 - Variance Swaps sind OTC, geben reines Varianz-Exposure und sichern Long-Aktienportfolios ab. Sie verlangen Margin, und beim Auflösen eines Gewinns nehmen Händler einen sehr großzügigen Spread, besonders wenn der Trade gewinnt.
+- Bei Natenberg ist die realisierte Volatilität die annualisierte Standardabweichung der prozentualen Preisänderungen eines Underlyings über eine Zeitspanne. Anzugeben sind das Intervall der Preisänderungen und die Zahl der Intervalle.
+- Die 50-Tage-Volatilität rechnet aus den täglichen Änderungen über 50 Tage. Die 52-Wochen-Volatilität rechnet aus den wöchentlichen Änderungen über 52 Wochen. Jeder Punkt einer 50-Tage-Grafik ist die annualisierte Standardabweichung der täglichen Änderungen der vorigen 50 Tage, bei der 52-Wochen-Grafik entsprechend der vorigen 52 Wochen.
+- Die künftige realisierte Volatilität beschreibt die künftige Verteilung der Preisänderungen. Theoretisch ist sie die Eingabe ins Modell über die Laufzeit der Option. Wer sie kennt, hat die richtigen Quoten und erzeugt passende theoretische Werte. Kurzfristig kann Pech Verlust bringen, langfristig ist bei günstigen Wahrscheinlichkeiten ein Gewinn hinreichend sicher. Niemand kennt sie, also muss sie geschätzt werden. Die historische realisierte Volatilität ist die der Vergangenheit.
+- Prognosemodelle versuchen, die künftige realisierte Volatilität genauer zu treffen. Hält ein Händler eine Prognose für verlässlich, nutzt er sie für diese Schätzung.
+- Um Preisänderungen in stetig verzinste Renditen zu verwandeln, wird die Volatilität meist aus logarithmischen Preisänderungen gerechnet, dem natürlichen Logarithmus des aktuellen Preises geteilt durch den vorherigen. Der praktische Unterschied zu prozentualen Änderungen ist meist gering.
+- Bei börsengehandelten Kontrakten gehen in tägliche Intervalle typischerweise nur Geschäftstage ein. Fünf Handelstage je Woche bedeuten, dass 50 Tage etwa zehn Wochen decken.
+- Die gebräuchlichste Methode nimmt Settlement-zu-Settlement-Änderungen. Die Tages- oder Wochenpanne vom Hoch zum Tief oder von der Eröffnung zum Schluss kann davon abweichen.
+- Es gibt keine aktuelle Volatilität, die man ablesen könnte. Wer eine Volatilität weiterverwendet, die zu den tatsächlichen Preisänderungen nicht passt, hat die falsche Volatilität, damit die falschen Wahrscheinlichkeiten und falsche theoretische Werte.
+- Bei Eurodollar- und Euribor-Futures wird die Volatilität aus dem zugehörigen Satz gerechnet, der Satzvolatilität, und nicht aus dem Kontraktpreis. Der notierte Preis ist 100 minus dem Satz. LIBOR von 7,00 Prozent entspricht einem Eurodollar-Future von 93,00 an der CME. Euribor von 4,50 Prozent entspricht einem Future von 95,50 an der LIFFE. Bei 93,00 und 26 Prozent ist eine tägliche Standardabweichung ungefähr (100 minus 93) mal 26 Prozent geteilt durch 16, also 0,11, und eine wöchentliche ungefähr (100 minus 93) mal 26 Prozent geteilt durch 7,2, also 0,25.
+- Damit die Rechnung konsistent bleibt, werden auch die Strikes von 100 aus gezählt und Calls mit Puts vertauscht. Ein notierter 93,00-Call ist ein Put auf 7,00 Prozent, weil der Future über 93 steigt, wenn der Satz unter 7 Prozent fällt. Ein richtig aufgesetztes Modell macht das von selbst.
+- Für die meisten Anleihen und Notes entfällt diese Umkehrung, weil ihre Preise je nach Kupon frei über 100 steigen können. Optionen auf Bond- und Note-Futures werden meist mit einem herkömmlichen Modell bewertet. Zinsprodukte können trotzdem eigene Modelle verlangen.
+- Dieselbe Reihe lässt sich als Renditevolatilität aus den Änderungen der laufenden Rendite oder als Preisvolatilität aus den Änderungen des Marktpreises rechnen. Zinshändler unterscheiden beide.
+- Das Gamma misst, ob eine höhere oder niedrigere realisierte Volatilität gewünscht ist, also ob der Basiswert stärker oder schwächer schwanken soll. Das Vega misst die gewünschte implizite Volatilität.
+- Die Volatilität des Basiswerts und Änderungen der impliziten Volatilität sind oft korreliert, aber nicht immer. Der Basiswert kann volatiler werden, während die implizite Volatilität fällt, und er kann ruhiger werden, während die implizite Volatilität steigt.
+- Eine negative Gamma-Position will einen ruhigen oder nur sehr langsam schwankenden Basiswert. In Position 1 mit Gamma minus 28 kommt der Gewinn bei einem nahe 99,50 verharrenden Kurs aus dem Theta von plus 0,34 je Tag ohne Bewegung.
+- Der nicht direkt beobachtbare Input ist die künftige realisierte Volatilität der Aktie über die nächsten zehn Wochen. Im Beispiel beträgt sie 37,62 Prozent. Die zehn Preisänderungen der Hedge-Abbildung sind genau diese annualisierte Volatilität; die Rechnung steht in Anhang B.
+- Nach Beginn des Hedges zählt für den Händler nur noch die realisierte Volatilität, also die Preisschwankungen des Basismarkts. Sie bestimmen Größe und Häufigkeit der Anpassungen, und die Anpassungen bestimmen den Gewinn des Hedges.
+- Liegt die realisierte Volatilität über 37,62 Prozent, sind die Preisschwankungen größer und die Anpassungen zahlreicher und größer. Beim gekauften, unter dem theoretischen Wert liegenden Call steigt damit der Gewinn, im Einklang damit, dass höhere Volatilität den Optionswert erhöht. Liegt sie darunter, werden die Anpassungen seltener und kleiner und der Gewinn sinkt.
+- Ist die realisierte Volatilität niedrig genug, deckt der Anpassungsgewinn die übrigen Bestandteile gerade und der Gesamtgewinn des Hedges ist genau null. Diese Gewinnschwellen-Volatilität ist die implizite Volatilität zum ursprünglichen Handelspreis, beim Juni-100-Call zu 5,00 also 32,40 Prozent.
+- Über 32,40 Prozent realisierter Volatilität wird für den Hedge einschließlich Anpassungen und Zinsen ein Gewinn erwartet, darunter ein Verlust. Bei genau 32,40 Prozent gehen Anpassungsgewinn und Zeitwertverlust unentschieden aus.
+- Jede neue Wette des delta-neutralen Hedges hängt nur von der Volatilität des Basiswerts ab, nicht von seiner Richtung. Volatilität und Zins werden im Beispiel über die Laufzeit als konstant behandelt.
+- Long-Straddle, Long-Strangle und Short-Butterfly wollen sowohl eine höhere Volatilität des Basiswerts als auch eine höhere implizite Volatilität. Short-Straddle, Short-Strangle und Long-Butterfly wollen beide niedriger.
+- Beim Kalenderspread wirken die Volatilität des Basiswerts und die implizite Volatilität entgegengesetzt. Ein ruhiger Basiswert oder steigende implizite Volatilität hilft dem Long-Kalender. Eine große Bewegung des Basiswerts oder fallende implizite Volatilität hilft dem Short-Kalender.
+- Eine ausreichend große Bewegung lässt auch die langfristige Option fast den gesamten Zeitwert verlieren, sobald sie tief ins Geld oder weit aus dem Geld läuft, und der Kalender bricht zusammen. Am Geld ist der Zeitwert am größten, und eine langfristige Option hat mehr Zeitwert als eine kurzfristige.
+- Wer die Vega-Leitlinie bricht, schätzt, wie sich die implizite Volatilität mit der realisierten Volatilität ändert. Ein Long-Kalender bleibt bei hoher impliziter Volatilität sinnvoll, wenn der Markt stagniert, der Basiswert sich nicht bewegt und die implizite Volatilität hoch bleibt. Ein Short-Kalender bleibt bei niedriger impliziter Volatilität sinnvoll, wenn der Basiswert eine große Bewegung macht, ohne dass die implizite Volatilität entsprechend steigt.
+- Positives Gamma zusammen mit positivem Vega will einen volatileren Basiswert und steigende implizite Volatilität. Negatives Gamma zusammen mit negativem Vega will einen weniger volatilen Basiswert und fallende implizite Volatilität. Die gemischten Fälle trennen beides: volatilerer Basiswert bei fallender impliziter Volatilität, oder weniger volatiler Basiswert bei steigender impliziter Volatilität.
+- In der Theorie bezieht sich Vega auf die Volatilität des Basiswerts über die Laufzeit. In der Praxis wird Vega an die implizite Volatilität geknüpft.
+- Das Modell behandelt Volatilität als stetiges Maß der Marktgeschwindigkeit. Gemessen wird sie über regelmäßige Intervalle. Wer die Schätzung aus täglichen Preisänderungen gewinnt, passt täglich an. Wer sie aus wöchentlichen gewinnt, passt wöchentlich.
+- Verfallen alle Optionen eines Spreads gleichzeitig, entscheidet theoretisch die eine für die Laufzeit angenommene Volatilität, ob der Spread gewinnt oder verliert.
+- Volatilitätsrisiko hat für den Optionshändler zwei Formen: die realisierte Volatilität des Basiswerts über die Laufzeit der Strategie falsch zu schätzen, und eine Änderung der impliziten Volatilität im Optionsmarkt.
+- Jeder Spread mit Gamma oder Vega ungleich null hat Volatilitätsrisiko.
+- Wird die Volatilität überschätzt und bewegt sich der Markt langsamer als erwartet, kann ein anfangs delta-positiver Volatilitätsspread delta-negativ werden. Vergeht Zeit ohne Kursbewegung, laufen die Deltas von 50 weg: steigt das Delta des Juni-100-Calls auf 70 und fällt das des Juni-110-Calls auf 15, dreht das Positionsdelta von plus 28 auf minus 25.
+- Die drei Spreads mit negativem Vega gewinnen über die Laufzeit mehr als erwartet, wenn die Volatilität unter 18 Prozent liegt, und geraten in ein Problem, wenn sie darüber liegt.
+- Abbildung 13-5 lässt sich als Risiko lesen, über die Laufzeit der Optionen die falsche Volatilität zu verwenden. Die Break-even-Volatilitäten liegen etwa bei 21 Prozent für den Short Straddle, etwa bei 23 Prozent für den Ratio Spread und etwa bei 21,5 Prozent für den Long Butterfly, bei einer Schätzung von 18 Prozent.
+- Fällt die Volatilität weit unter 18 Prozent, geht der Gewinn des Ratio Spreads schließlich fast auf 0 zurück, während der Gewinn des Long Butterfly beschleunigt. Steigt sie auf 30 oder 40 Prozent, verliert der Ratio Spread fast so schnell wie der Short Straddle, und der Butterfly flacht ab.
+- Je länger eine Optionsposition gehalten wird, desto wichtiger wird die realisierte Volatilität des Basiswerts und desto unwichtiger die implizite. Wird die Position bis zum Verfall gehalten, ist die realisierte Volatilität die einzige Überlegung.
+- Der deltaneutrale Anpassungsprozess bestimmt am Ende Gewinn oder Verlust der Position, unabhängig von Änderungen der impliziten Volatilität. Der Wert der Optionsposition wird durch die Volatilität des Basiswerts bestimmt.
+- Eine Prognose der künftigen realisierten Volatilität beginnt oft bei historischen Volatilitätsdaten, weil die realisierte Volatilität über die Laufzeit Änderungen der impliziten schließlich dominiert.
+- Um den Zeitwertverfall über ein Zeitintervall gerade auszugleichen, muss der Basiswert sich ungefähr um eine Standardabweichung bewegen. Auf- und Abbewegung im Binomialbaum sind diese Eine-Standardabweichungs-Schritte. Die Näherung ist bei kurzen Intervallen oder viel Restlaufzeit brauchbar und wird schlechter, wenn wenig Zeit bleibt, weil Theta sich ändert und die Schrittgrößen konstant bleiben.
+- Historische Volatilität ist ein Anhalt für die künftige realisierte Volatilität.
+- Wird eine Optionsposition bis zum Verfall gehalten, bestimmt theoretisch allein die realisierte Volatilität des Basiswerts ihren Wert.
+- Unter der Effizienzmarkthypothese sollte die implizite Volatilität diese künftige realisierte am besten vorhersagen. In den S&P-Beispielen tut sie das nicht genau.
+- Die implizite Volatilität ist höchstens ein unvollkommener Prediktor der künftigen realisierten Volatilität.
+- Gamma gleich null wird als fehlendes Risiko aus der realisierten Volatilität gelesen. Das gilt nur unter den aktuellen Bedingungen.
+- Gamma ist bei am Geld liegenden Optionen am größten.
+- Fällt der Basiswert von 99,60 Richtung 95, steigt das Gamma des langen 95-Puts und fällt das des kurzen 105-Calls. Das Positionsgamma wird positiv, und das anfangs neutrale Delta wird negativ.
+- Steigt der Kurs Richtung 105, wird das Positionsgamma negativ, und das Delta wird ebenfalls negativ.
+- Positives Gamma zeichnet sich als Lächeln: Kursbewegung in beide Richtungen erhöht den Wert. Negatives Gamma zeichnet sich als Stirnrunzeln: Bewegung senkt den Wert.
+- Unter 99,60 ist das Gamma der Beispielposition positiv, darüber negativ. Der Kurs 99,60 ist der Wendepunkt, an dem die Kurve im Wesentlichen eine Gerade ist.
+- Bei niedrigerer Volatilität ist die Krümmung größer, bei höherer gedämpft.
+- Negatives Gamma ist das Risiko steigender realisierter Volatilität.
+- Eine negative Gamma-Position will deltaneutral werden. Ihr Gewinn wird tendenziell maximal, wenn das Delta null ist.
+- Die schnelle Schätzung, aktuelles Delta geteilt durch aktuelles Gamma, setzt konstantes Gamma voraus. Das Gamma ist nicht konstant, deshalb verschiebt sich der deltaneutrale Kurs.
+- Ist die angesetzte Volatilität über die Laufzeit richtig und wird deltaneutral dynamisch gehedgt, entspricht der erwartete Gewinn dem theoretischen Edge.
+- Positives Speed heißt, das Gamma steigt mit dem Kurs. Negatives Speed heißt, es fällt. Niedrigere Volatilität erhöht das Speed, höhere senkt es.
+- Zwei spiegelbildliche Verläufe über 80 Handelstage haben dieselbe Close-to-Close-Realized-Volatilität von 28 Prozent, Anfangs- und Endpreis jeweils 100. Für den dynamisch gehedgten Optionswert zählt die Reihenfolge der realisierten Schwankungen.
+- Bei fallender realisierter Volatilität sind 100-Call und 100-Put in der Hedge-Simulation je 2,97 wert, der Straddle 5,94. Bei steigender realisierter Volatilität je 6,41 und der Straddle 12,82. Black-Scholes bei Zins 0 und 80 Tagen setzt je 5,23 und den Straddle auf 10,46.
+- Der 80-Put und der 120-Call sind bei 28 Prozent nach Black-Scholes 0,21 und 0,54 wert. Dieselbe realisierte Volatilität, fallend entfaltet, macht sie 0,44 und 0,89 wert, steigend entfaltet 0,05 und 0,14.
+- Eine Strategie, der höhere realisierte Volatilität hilft, profitiert am meisten, wenn die hohen Schwankungen in die Phase des größten Gammas fallen. Bei am Geld liegenden Optionen ist das nahe dem Verfall, bei aus dem Geld liegenden früh in der Laufzeit.
+- Stellt der VIX eine 30-Tage-Implizite dar und liegt der Markt richtig, müssten die nächsten 30 Tage volatiler sein als die vorherigen 30, wenn der VIX steigt, und weniger volatil, wenn er fällt. Je stärker der VIX steigt oder fällt, desto größer sollte die Änderung der realisierten Volatilität sein.
+- In der zehnjährigen Stichprobe ist dieser Zusammenhang nicht erkennbar. Die Korrelation zwischen der täglichen VIX-Änderung und der Änderung der realisierten Volatilität, nächste 30 Tage gegen vorherige 30 Tage, beträgt plus 0,1561, sehr klein und wahrscheinlich bedeutungslos. Der VIX hat damit keinen Vorhersagewert dafür, ob die realisierte Volatilität steigt oder fällt.
+- Was den VIX treibt, ist möglicherweise nicht die Erwartung künftiger realisierter Volatilität, sondern der Wunsch, sich in einem fallenden Aktienmarkt abzusichern. In einem fallenden Markt kommen mehr Hedger, und sie zahlen oft höhere Preise für schützende Optionen, ohne auf die realisierte Volatilität zu achten. Getrieben werden sie von der Furcht vor weiteren Rückgängen. Deshalb heißt der VIX manchmal Fear Index.
+- Fallende Aktienmärkte waren in der Stichprobe 2003 bis 2012 volatiler als steigende. Die Korrelation von 30-Tage-Preisänderung des S&P 500 und realisierter 30-Tage-Volatilität beträgt minus 0,3895. Mehr Hochvolatilitätsfälle liegen bei fallendem Index, mehr Niedrigvolatilitätsfälle bei steigendem.
+- Eine Varianzposition wird nachgebildet, indem über alle Ausübungspreise Optionen im Verhältnis 1/X² gekauft und die gesamte Position über die Laufzeit des Variance Swaps dynamisch delta-neutral gehalten wird. Der Gesamtwert entspricht dann genau der realisierten Varianz des Varianzkontrakts.
+- Dieselbe Strip im Verhältnis 1/X² erzeugt eine konstante Exposition gegenüber der Varianz, aber keine konstante Exposition gegenüber der Volatilität. Bei einer realisierten Varianz von 400 stimmen Varianz- und Volatilitätsergebnis überein. Je weiter die realisierte Varianz davon entfernt ist, desto größer wird der Unterschied.
+- Ein Händler mit einer Meinung dazu, ob die realisierte Volatilität steigt oder fällt, kann spekulieren, indem er einen Variance Swap kauft oder verkauft.
+- Eine realisierte Volatilitätsposition, positives oder negatives Gamma, lässt sich mit Variance-Kontrakten absichern. Eine implizite Volatilitätsposition, positives oder negatives Vega, lässt sich mit VIX-Kontrakten absichern.
+- Dieselbe Strip erzeugt keine konstante Volatilitätsexposition. Steigt oder fällt die realisierte Volatilität, ist unsicher, ob sie eine Volatilitätsposition genau ausgleicht. Diese Unsicherheit ist der Grund, solche Kontrakte gewöhnlich in Varianzpunkten abzurechnen.
+- Bei einer realisierten Varianz von 400, entsprechend 20 Prozent Volatilität, sind Varianz- und Volatilitätsergebnis gleich. Je größer der Abstand zwischen dem Kontraktpreis 400 und der realisierten Varianz, desto größer der Unterschied der beiden Ergebnisse.
 
 ## Funktionsweise
 
@@ -64,6 +134,13 @@ aktualisiert: 2026-11-29
 - Die Tagesrendite ist der Schlusskurs geteilt durch den Schlusskurs einen Tag zuvor, minus 1.
 - Der voreingestellte Span dieser Schätzung beträgt 100 Tage.
 - Die Ausgabe setzt die Vorgabe für die Grenzen von Gewinnmitnahme und Stop-Loss.
+- Die Renditen werden typischerweise aus den täglichen Settlement-Preisen der Primärbörse des Kontrakts gerechnet. Der Annualisierungsfaktor hängt von der Zahl der Handelstage eines Jahres an dieser Börse ab.
+- Bei 252 Handelstagen ist die Settlement-Volatilität die Wurzel aus (252 geteilt durch n) mal der Summe der quadrierten ln(xi). Jeder Datenpunkt xi ist die Tagesrendite pi geteilt durch pi minus 1, also heutiger Settlement-Preis durch gestrigen, und n ist die Zahl der Handelstage in der Berechnungsperiode.
+- Der Verfallswert ist die wahre Volatilität der Berechnungsperiode und keine Schätzung. Verwendet wird die Populations-Standardabweichung, geteilt durch n und nicht durch n minus 1.
+- Die Rechnung ist von einem Preistrend unabhängig. Der Mittelwert wird null gesetzt: verwendet wird ln(xi) und nicht ln(xi) minus µ. Diese Konventionen gelten für die meisten Kontrakte auf realisierte Volatilität.
+- Kontrakte auf realisierte Volatilität werden in die realisierte Volatilität eines Basiswerts über einen festgelegten Zeitraum abgerechnet. Kontrakte auf implizite Volatilität werden in die implizite Volatilität der Optionen auf einen Basiswert an einem festgelegten Datum abgerechnet.
+- Die meisten Kontrakte auf realisierte Volatilität werden in Varianzpunkten abgerechnet, wobei die Varianz das Quadrat der Volatilität ist. Sie heißen deshalb oft Varianzkontrakte oder Variance Swaps. Eine Varianzposition lässt sich zur Absicherung leichter nachbilden als eine Volatilitätsposition.
+- Die Varianz ist proportional zur Zeit. Deshalb lassen sich Varianzkontrakte über aufeinanderfolgende Zeiträume kombinieren, auch wenn die Zeiträume ungleich lang sind.
 
 ## Voraussetzungen
 
@@ -77,12 +154,36 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- Weil die Varianz das Quadrat der Volatilität ist, kann der Abrechnungswert bei höherer Volatilität schnell eskalieren. Eine realisierte Volatilität von 50 bringt dem Käufer im Beispiel mit 250 Dollar je Varianzpunkt und Preis 20 einen Gewinn von 525.000 Dollar.
+- Viele Variance Swaps haben einen Cap. Caps sind am häufigsten bei Einzelaktien und seltener bei breiten Indizes. Die Kontrakte werden am häufigsten außerbörslich gehandelt, und die Parteien können die Spezifikationen einschließlich eines Caps aushandeln.
+- Die realisierte Volatilität ist für die Optionsbewertung wichtig, lässt sich aber zumindest im jeweiligen Moment nicht direkt beobachten.
 
 ## Beispiele
 
 - Die realisierte Bar-Volatilität beträgt im Beispiel 0,0001 in der Nachtsitzung und 0,01 um die Eröffnung.
 - Die Datei aa-rv-20m.txt enthält die realisierte Tagesvolatilität der Alcoa-Aktienrenditen vom 2. Januar 2003 bis 7. Mai 2004, konstruiert aus 20-Minuten-Intraday-Logrenditen.
 - Aufgabe 11.2 verlangt ein ARIMA(0,1,1) für die Log-Volatilität sowie die Schätzung des lokalen Trendmodells mit Zeitplots der gefilterten und geglätteten Zustände und punktweisen 95-Prozent-Intervallen.
+- Eine Aktie bei 45 Dollar und 37 Prozent Jahresvolatilität hat eine tägliche Standardabweichung von etwa 1,04 Dollar. Die Settlement-Änderungen plus 0,98, minus 0,65, minus 0,70, plus 0,25 und minus 0,85 bleiben alle darunter, obwohl etwa an einem von drei Tagen eine größere Änderung erwartet wird. Diese fünf Änderungen gehören zu 27,8 Prozent, nicht zu 37 Prozent. Fünf Tage tragen einen drastischen Schluss kaum. Üblich sind eher 20, 50 oder 100 Tage.
+- Im April/Juni-100-Call-Kalender bei konstantem Basispreis 100 und konstanter Volatilität von 20 Prozent ist der Spread anfangs 1,34, der Juni-Call 4,60 und der April-Call 3,26. Nach einem Monat ohne Bewegung verliert der April-Call 0,96 auf 2,30 und der Juni-Call 0,61 auf 3,99, der Spread steigt auf 1,69. Nach zwei Monaten gibt der April-Call seinen Rest von 2,30 ganz ab, der Juni-Call verliert 0,73 auf 3,26, und der Spread steht bei 3,26. Grund ist, dass das Theta einer am Geld liegenden Option mit kürzerer Restlaufzeit zunimmt.
+- Bei Basispreisen 80, 90, 100, 110 und 120 betragen die Juni-100-Calls 0,10, 1,07, 4,60, 11,39 und 20,31, die April-100-Calls 0,01, 0,36, 3,26, 10,51 und 20,04 und der Spread 0,09, 0,71, 1,34, 0,88 und 0,27.
+- Basis 100, acht Wochen, Zins null, Kauf des 100er-Straddles zu 6,25, dem Preis bei 20 Prozent impliziter Volatilität. Steigt der Basiswert sofort auf 105, während die implizite Volatilität auf 18 Prozent fällt, ist der Straddle 7,09 wert. Der Gewinn aus der Bewegung ist 0,84.
+- Fällt der Basiswert in demselben Beispiel sofort auf 95 und die implizite Volatilität auf 18 Prozent, ist der Straddle 6,87 wert. Der Gewinn ist 0,62. Der Nachteil der gesunkenen impliziten Volatilität wird durch die realisierte Bewegung mehr als ausgeglichen.
+- Bewegt sich der Basiswert nicht und steigt die implizite Volatilität über drei Wochen nur langsam von 20 auf 22 Prozent, fällt der Straddle von 6,25 auf 5,43. Der Verlust von 0,82 zeigt, dass der Zeitwertverfall den Vorteil der höheren impliziten Volatilität überwiegen kann, solange keine realisierte Bewegung dazukommt.
+- In Abbildung 20-9 ist die Dreimonatsrealisierte des S&P 500, etwa 63 Handelstage, so verschoben, dass jeder Punkt die realisierte Volatilität der folgenden drei Monate ist.
+- Die Zwölfmonatsrealisierte in Abbildung 20-10 umfasst etwa 252 Handelstage.
+- Am 8. September 2008 betrug die künftige Dreimonatsvolatilität 72 Prozent, am 20. November 2008 betrug sie 45 Prozent.
+- Über weite Teile 2002 bis 2010 lag die implizite um bis zu 10 Prozentpunkte über der später realisierten Volatilität. 2008 wich sie einmal um fast 50 Prozentpunkte nach unten und einmal um 20 Prozentpunkte nach oben ab.
+- Die Abbildungen 20-6 bis 20-8 zeigen Minimum, Maximum und Durchschnitt der realisierten Volatilität von S&P 500, Gold-Futures und Bund-Futures 2001 bis 2010 über Fenster von 2 bis 300 Wochen.
+- Abbildung 21-1 zeigt den Positionswert bei 14, 18 und 22 Prozent. Nahe 99,60 ist die Kurve bei 18 Prozent waagerecht. Bei höherer Volatilität ist die Position durchweg delta-negativ, bei niedrigerer um den aktuellen Kurs delta-positiv.
+- Im Buch von Abbildung 21-9 sind Delta minus 297,4, Gamma minus 24,13, Kurs 101,25, Volatilität 27 Prozent und sechs Wochen Restlaufzeit. Der günstigste Fall scheint ein langsamer Abwärtsmove, der ungünstigste ein schneller Aufwärtsmove.
+- Die Näherung 101,25 minus (297,4 geteilt durch 24,13) ergibt 101,25 minus 12,32 gleich 88,93 als deltaneutralen Kurs.
+- In Abbildung 21-10 liegt der maximale Abwärtsgewinn bei 27 Prozent eher bei etwa 95, wo das Delta null ist, weil das Gamma im Fall deutlich negativer wird als minus 24,13 und das Delta schneller ausgleicht.
+- Auf der Abwärtsseite erreicht das Gamma bei einem Kurs von 93 ein Extrem von etwa minus 80.
+- Bei Kurs 104 wird das Gamma positiv, bei 112 das Delta. Ab etwa 124 beginnt die Position Gewinn zu zeigen. Abbildung 21-10 geht nur bis 120.
+- Zwischen 93 und 114 ist das Speed positiv, darunter und darüber negativ.
+- Ist 27 Prozent über sechs Wochen richtig, bringt ein Edge von 6,00 beim deltaneutralen dynamischen Hedgen einen erwarteten Gewinn von 6,00. Das Anfangsdelta von minus 297 wird dazu zuerst ausgeglichen.
+- Annualisierte Volatilität 25 über zwei Monate und 22 über den folgenden Monat ergeben über die gesamten drei Monate die annualisierte Varianz [(2/12) mal 625 plus (1/12) mal 484] geteilt durch (3/12) gleich 578.
+- Im Vergleich bei 10.000 Dollar Vega und Kaufpreis 20, Varianzpunkt 250 Dollar, Volatilitätspunkt 10.000 Dollar: Varianz 250 und Volatilität 15,81 ergeben minus 37.500 gegen minus 41.900 Dollar, Varianz 550 und Volatilität 23,45 ergeben plus 37.500 gegen plus 34.500 Dollar, und nur bei 400 und 20 sind beide Ergebnisse null.
 
 ## Unterschiedliche Quellenpositionen
 

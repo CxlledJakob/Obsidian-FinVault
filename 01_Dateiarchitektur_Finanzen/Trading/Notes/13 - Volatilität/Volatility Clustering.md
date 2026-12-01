@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Volatility Clustering
@@ -67,6 +67,10 @@ aktualisiert: 2026-11-29
 - Mandelbrot argumentierte, dass selbst ohne Autokorrelation der Preise ihre Volatilität über die Zeit korreliert: große Kursausschläge clustern, und eine überdurchschnittliche Bewegung wird wahrscheinlich, auch wenn die Richtung unbekannt bleibt.
 - Weil diese Annahme und die Normalverteilung falsch sind, unterschätzen Modelle wie das CAPM das Marktrisiko und das Kapital, das Finanzinstitute halten sollten.
 - Shiller zeigte 1981, dass Aktien historisch volatiler waren, als spätere Dividendenänderungen bei strikt rationalen Investoren rechtfertigen.
+- Volatilität kann über längere Abschnitte in eine Richtung laufen und darin kürzere Gegenläufe zeigen.
+- Volatilitätscharts zeigen darin Züge von Preischarts. Grundsätze der technischen Analyse lassen sich übertragen, müssen aber an die Volatilität angepasst werden.
+- Preisänderung und Volatilität hängen zusammen und sind doch nicht dasselbe. Dieselben technischen Regeln können gegenstandslos sein oder geändert werden müssen.
+- GARCH ergänzt eine Schätzung wie das EWMA um eine Komponente für die Korrelation der Größe aufeinanderfolgender Renditen.
 
 ## Funktionsweise
 
@@ -92,6 +96,8 @@ aktualisiert: 2026-11-29
 - Das an die IBM-Tageslogrenditen angepasste IGARCH(1,1) ohne Drift wird von Q(10) = 56,19 der quadrierten standardisierten Residuen verworfen.
 - Das homogene Poisson-Modell für die negativen IBM-Renditen bei Schwelle 2,5 Prozent lässt in den Prüfgrößen der Dauern und der Exzesse signifikante serielle Korrelationen zurück und besteht die Unabhängigkeitsprüfung nicht.
 - Für die negativen täglichen IBM-Logrenditen von 1962 bis 1998 wird wegen schwacher serieller Abhängigkeit die Blockgröße k gleich 10 gewählt; bei Schwelle 0,025 ist der Extremalindex-Schätzer 0,823.
+- Die Goldvolatilität fiel von Anfang 2004 bis Mitte 2005 anhaltend, stieg von Mitte 2005 bis Mitte 2006 deutlich und nahm von Anfang 2007 durch den größten Teil von 2008 stufenweise bis über 40 Prozent zu.
+- Innerhalb dieser großen Läufe stieg und fiel die Volatilität über kurze Abschnitte.
 
 ## Unterschiedliche Quellenpositionen
 

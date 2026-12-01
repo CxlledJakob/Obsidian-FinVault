@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Serial Correlation
@@ -191,6 +191,14 @@ aktualisiert: 2026-11-29
 - Die serielle Korrelation des Gewinnwachstums ist bei aufeinanderfolgenden Einjahresperioden durchgängig höher als bei Dreijahres- und Fünfjahresperioden.
 - In vielen Immobilienrendite-Reihen, besonders in den auf Gutachtendaten beruhenden, besteht eine hohe positive serielle Korrelation, zurückgeführt auf die Glättung der Gutachten in diesen Reihen.
 - Gutachtenbasierte Reihen können die wahre Volatilität unterzeichnen; der NCREIF verwendet Gutachtenwerte, weil einzelne Gewerbeimmobilien und Farmland selten transaktiert werden, während Case und Shiller tatsächliche Transaktionspreise für Wohnimmobilien nutzen.
+- Temperaturablesungen heißen seriell korreliert: ohne weitere Information ist die beste Schätzung für die nächste Periode das Ergebnis der letzten.
+- Volatilität zeigt diese serielle Korrelation. Was künftig geschieht, hängt oft davon ab, was vergangen ist.
+- Die Volatilität einer Periode korreliert mit der Volatilität der vorigen Periode, wenn beide dieselbe Länge haben.
+- Lag die Vierwochenvolatilität bei 15 Prozent, liegt die nächsten vier Wochen eher nahe bei 15 Prozent als weit davon entfernt.
+- Das historische Fenster mit der Länge, die der Restlaufzeit am nächsten kommt, erhält deshalb das größte Gewicht: lange Daten für lange Optionen, kurze für kurze.
+- Für Optionen mit fünf Monaten Restlaufzeit, näher an 26 als an 12 oder 52 Wochen, erhält die 26-Wochen-Volatilität das größte Gewicht.
+- Das EWMA ignoriert die wahrscheinliche Korrelation aufeinanderfolgender Renditen.
+- Die Korrelationskomponente von GARCH bildet ab, dass die Größe aufeinanderfolgender Renditen korreliert.
 
 ## Funktionsweise
 

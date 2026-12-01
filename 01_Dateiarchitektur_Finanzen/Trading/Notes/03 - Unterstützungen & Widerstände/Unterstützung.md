@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Unterstützung
@@ -121,6 +121,7 @@ aktualisiert: 2026-11-29
 - Fehlt in einem steigenden Markt der Tail am Tagestief, ist die Unterstützung schwach. Gewinne sind früher mitzunehmen, weil eine Umkehr möglich ist.
 - Der Stop kann in den unteren Bereich dieser Unterstützungszone gelegt werden, nachdem der Bruch bestätigt ist.
 - Der Rücktest der neuen Unterstützung soll auf niedrigem Volumen kommen. Steigendes Volumen auf dem Test würde den Schutz infrage stellen.
+- Im Anpassungsbeispiel steht der Basiswert bei 50,00, die Position ist delta-neutral mit Gamma minus 200. Nach einem Fall auf 48,00 werden ungefähr 400 Deltas long geschätzt. Gilt 48,00 als starke Unterstützung und als wahrscheinlicher Rückprall, kann die Delta-Anpassung unterbleiben. Bricht der Markt durch diese Unterstützung weiter nach unten, war das Unterlassen falsch. Genutzt wird das nur, wenn das Urteil häufiger richtig als falsch ist.
 
 ## Regeln und Kriterien
 

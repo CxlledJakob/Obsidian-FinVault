@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Ask
@@ -40,6 +40,22 @@ aktualisiert: 2026-11-05
 - Der geltende Bid-Ask-Spread zum Zeitpunkt t_{i−1}, gemessen in Ticks, heißt AB_{i−1} und geht in die bedingte Varianz des latenten Preisänderung ein.
 - Für die 206.794 IBM-Trades von 1988 betragen Mittelwert und Standardabweichung des Bid-Ask-Spreads 1,9470 und 1,4625 Ticks.
 - Die Verkleinerung der Tick-Größe von einem Achtel auf ein Sechzehntel Dollar soll den Bid-Ask-Spread verringern.
+- Wer Calls verkauft oder Puts kauft, ist short im Markt und hedgt durch Kauf des Underlyings. In das Preismodell gehört dann ein Preis nahe am Ask, weil das der Preis ist, zu dem das Underlying voraussichtlich gekauft werden kann.
+- Im Beispiel steht der letzte Handel bei 75,25 und der Bid-Ask-Spread bei 75,20 bis 75,40. Der Ask ist 75,40. Eine weitere mögliche Modelleingabe ist die Mitte 75,30.
+- In einem sehr liquiden Markt mit engem Spread und vielen Kontrakten auf jedem Preis kann ein Händler, der schnell entscheiden muss, einen Preis nahe der Mitte verwenden.
+- In einem illiquiden Markt mit sehr weitem Spread und nur wenigen Kontrakten je Preis ist selbst eine kleine Kauforder zum quotierten Ask schwer ausführbar, besonders wenn sich die Preise schnell ändern.
+- Damit ein 105-Call im Modell 3,60 statt 2,94 wert ist, müsste die Aktie von 98,50 auf 100,16 steigen. Das liegt bei einem aktiv gehandelten Underlying fast sicher außerhalb des Ask.
+- Ein Quote für einen Spread besteht typischerweise aus einem Bid und einem Offer, unabhängig davon, wie komplex der Spread ist.
+- Im Beispiel der Kontrakte A 128/131, B 47/49 und C 68/70 ist der Ask des Spreads aus Kauf von A und Verkauf von B und C gleich 131 minus 47 minus 68, also 16.
+- Ein Market Maker im Spread stellt oft einen für den Händler günstigeren Ask als die Summe der Einzelmärkte, im Beispiel 14 statt 16, weil die gleichzeitige Ausführung aller Kontrakte für ihn weniger Risiko bedeutet.
+- Ein Market Maker quotet einen Straddle im Beispiel mit 6,25 zu 6,75. Wer den Straddle kaufen will, zahlt den Ask von 6,75.
+- Ob für den Call 3,75 und für den Put 3,00 gezahlt wird oder 2,00 und 4,75, ist Käufer und Market Maker gleich, solange Call und Put zusammen den Ask von 6,75 ergeben.
+- Spreads werden mit einem einzigen Offer für den ganzen Spread quotiert, unabhängig von der Komplexität. Der Market Maker bemüht sich um diesen einen Ask zusammen mit einem Bid.
+- Gekauft wird zum Offer und verkauft zum Bid. Im Beispiel mit drei Monaten, 4,00 Prozent Zins und 0,25 Dividende liegen die Offers bei Aktie 51,50, 50-Call 4,20 und 50-Put 2,40. Der outright gekaufte 50-Straddle kostet 4,20 + 2,40 = 6,60.
+- Der synthetische Call aus Put zum Offer 2,40 und Aktie zum Offer 51,50 kostet 4,15 und unterbietet das Call-Offer 4,20. Der so gekaufte Straddle kostet 4,15 + 2,40 = 6,55, also 0,05 weniger als der outright-Straddle.
+- Der 45/50/55-Call-Butterfly kauft den 45-Call zum Offer 7,55 und den 55-Call zum Offer 2,00 und verkauft zwei 50-Calls zum Bid. Der Debit ist 1,35. Der Put-Butterfly kostet 1,30 und ist damit etwas günstiger.
+- Der Iron Butterfly kauft den 45-Put zum Offer 0,75 und den 55-Call zum Offer 2,00. Zusammen mit dem Verkauf von 50-Put und 50-Call zum Bid ergibt das eine Gutschrift von 3,70. Call-Butterfly, Put-Butterfly und Iron Butterfly müssen sich zum Barwert des Strike-Abstands addieren, 5,00 / (1 + 0,04 × 3/12) = 4,95. Die zum Put-Butterfly von 1,30 äquivalente Iron-Gutschrift ist 4,95 − 1,30 = 3,65, der Verkauf zu 3,70 ist also 0,05 besser.
+- Die Reverse Conversion kauft den Call zum Offer 4,20, verkauft den Put zum Bid 2,35 und die Aktie zum Bid 51,45. Die Näherung ergibt 4,20 − 2,35 = 1,85 auf der Optionsseite und 51,45 − 50 + 50 × 0,04 × 3/12 − 0,25 = 1,70 auf der Aktienseite. Synthetisch wird die Aktie bei 1,85 gekauft und bei 1,70 verkauft.
 
 ## Funktionsweise
 
@@ -49,6 +65,8 @@ aktualisiert: 2026-11-05
 
 ## Anwendung im Trading
 
+- Wer nur den Spread verdienen will, kauft zum Bid und verkauft zum Offer, ohne theoretischen Wert. Solch ein Händler heißt mitunter Scalper. Das ist im Open Outcry üblich.
+- Liegt der theoretische Wert bei 64,00, kann die normale Quote 63,00 bis 65,00 sein. Will er bei negativem Gamma lieber kaufen, hebt er beide Seiten auf 63,50 bis 65,50. Wird 65,50 trotzdem genommen, verkauft er wenigstens teurer.
 
 ## Regeln und Kriterien
 
@@ -57,6 +75,11 @@ aktualisiert: 2026-11-05
 - Scheitert die Verkaufsorder, wird zum ursprünglichen Best Bid verkauft, mit dem Verlust der Kommission plus einem Tick.
 - Nach einem Uptick kann am Best Ask verkauft werden, wenn der Bid-Ask-Spread größer ist als die Round-Trip-Kommission pro Aktie.
 - Beim Flipping wird zusammen mit einer großen Buy-Limit-Order am Best Bid eine kleine Sell-Limit-Order am Best Ask gelegt.
+- Ein Market Maker quotiert ständig einen Preis, zu dem er kauft, und einen Preis, zu dem er verkauft.
+- Darf der Bid-Ask-Spread höchstens 2,00 weit sein, folgt aus einem Bid von 63,00 ein Offer von höchstens 65,00, und aus einem Offer von 47,00 ein Bid von mindestens 45,00.
+- Enger ist erlaubt, etwa 63,50 bis 64,50 oder 45,75 bis 46,25. Weiter als die Börsenregel ist nicht erlaubt.
+- Die Weitenregel gilt meist nur für die Mindestgröße. Bei einer Order von 1.000 Kontrakten darf er wegen des höheren Risikos weiter stellen, zum Beispiel 62,00 bis 66,00.
+- Der Kunde zeigt bei einer großen Order gewöhnlich an, dass er eine Quote für Größe will.
 
 ## Risiken und Grenzen
 

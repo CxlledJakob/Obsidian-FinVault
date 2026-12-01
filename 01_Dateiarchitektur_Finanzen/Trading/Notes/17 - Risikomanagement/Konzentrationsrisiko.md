@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Konzentrationsrisiko
@@ -73,6 +73,11 @@ aktualisiert: 2026-11-29
 - Die OPEC stellt über 35 Prozent der Weltölförderung. Von den zehn größten Produzenten sind fünf OPEC-Mitglieder.
 - Die Elfenbeinküste exportiert rund 30 Prozent des Weltkakaos. Saudi-Arabien hat die größten Ölreserven, den venezolanischen Orinoco-Gürtel ausgenommen, und Ghawar ist das größte Ölfeld.
 - Die USA sind der größte Ölimporteur und stehen für 19 Prozent der Ölimporte.
+- Konzentrationsrisiko liegt vor, wenn eine Sensitivität an einem Strike oder Verfall gebündelt ist, auch wenn die Summe über alle Strikes klein ist.
+- Bei langen Laufzeiten muss die Ballung heute nicht kritisch sein. Nähert sich der Markt später diesem Strike, wächst das Risiko stark.
+- Dieselbe Sorge gilt für einen einzelnen Verfall und für eine einzelne große Sensitivität.
+- Das Ziel ist, das Risiko gleichmäßiger zu legen und die Position so weit wie möglich zu streuen. Der Markt wirkt nicht immer mit.
+- Ein aktives Buch ist oft viel größer als das Beispiel, mit hunderten oder tausenden Optionen je Strike. Die Analyse der verkleinerten Position bleibt dieselbe.
 
 ## Funktionsweise
 
@@ -96,6 +101,9 @@ aktualisiert: 2026-11-29
 ## Beispiele
 
 - Die Standardabweichungen im Zahlenbeispiel sind ähnlich, 0,4486 für CLA und 0,4640 für Hierarchical Risk Parity, obwohl CLA die Hälfte des Anlageuniversums verwirft.
+- Die Gammas der Strikes 75 bis 120 sind plus 110, plus 425, plus 300, plus 68, minus 2.388, plus 92, plus 244, plus 616, plus 338 und plus 195. Die Summe ist 0, minus 2.388 sitzen im Strike 95.
+- Im Aktienbuch steckt das meiste negative Theta im April, vor allem in einer großen Long-Position der April-70-Calls. Nahe am Geld beschleunigt deren Theta, wenn der Kurs bei etwa 70 bleibt.
+- Die Aufwärts-Kontraktposition, Summe aller Calls plus Aktien, ist minus 76. Über einem Aktienkurs von 85 wird das Delta negativ, weiterer Anstieg verliert Geld.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Volatilitätsrisikoprämie
@@ -35,6 +35,16 @@ aktualisiert: 2026-11-29
 - Wer eine Option kauft, zahlt implizit die implizite Volatilität, die meist über der realisierten Volatilität liegt.
 - Variance Swaps werden mit der realisierten Volatilität bepreist und geben dem Käufer unter den meisten Marktbedingungen etwas mehr Edge als der Kauf der impliziten Volatilität über Optionen.
 - Sie sind OTC, verlangen Margin und sichern wie ein Long-VIX ein Long-Aktienportfolio ab. Beim Auflösen eines Gewinns nehmen Händler einen sehr großzügigen Spread, besonders wenn der Trade zugunsten des Anlegers läuft.
+- Unter normalen Bedingungen scheint die implizite Volatilität zu hoch. Käufer zahlen die Extra-Prämie für die seltenen Fälle, in denen sie dramatisch zu tief liegt und die Volatilität explodiert.
+- Ein vernünftiger Versicherungskäufer weiß, dass der Preis fast sicher über dem Wert liegt, sonst hätte der Versicherer keinen Gewinnerwartungswert, und zahlt ihn für den seltenen Schadenfall.
+- Der Verkäufer, etwa ein Market Maker, kann die Kosten der Replikation durch dynamisches Hedging an den Kunden weitergeben.
+- Schwächen des Modells, aus dem die implizite Volatilität stammt, können die aufgeblähten Preise zusätzlich tragen.
+- Am S&P 500 von 2002 bis 2010 lag die implizite über weite Strecken um bis zu 10 Prozentpunkte über der später realisierten Volatilität.
+- 2008 war die Ausnahme: einmal lag die Dreimonatsimplizite um fast 50 Prozentpunkte zu tief, einmal um 20 Prozentpunkte zu hoch.
+- Am 8. September 2008 standen 72 Prozent künftige Volatilität gegen 22 Prozent implizite, am 20. November 2008 standen 45 gegen 65 Prozent.
+- Was den VIX treibt, ist möglicherweise nicht die Erwartung der künftigen realisierten Volatilität, sondern der Wunsch, in einem fallenden Aktienmarkt Schutz zu kaufen. Mehr Hedger kommen in den Markt und zahlen oft höhere Preise für schützende Optionen, ohne die realisierte Volatilität zu berücksichtigen. Sie werden von der Furcht vor weiteren Rückgängen getrieben.
+- Deshalb wird der VIX manchmal Fear Index genannt.
+- Die Daten stützen keine verlässliche Vorhersage der realisierten Volatilität durch den VIX. Die Korrelation zwischen der täglichen VIX-Änderung und der Änderung der realisierten Volatilität über die nächsten gegen die vorherigen 30 Tage beträgt plus 0,1561 und ist sehr klein und wahrscheinlich bedeutungslos.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Parkinson-Volatilität
@@ -35,6 +35,16 @@ aktualisiert: 2026-11-05
 - Die tägliche Spanne der Logpreise wird in der Literatur als robuste Alternative zur Volatilitätsmodellierung verwendet (Chou 2005).
 - Für Apple vom 4. Januar 1999 bis 20. November 2007, 2235 Beobachtungen, betragen Mittelwert, Standardabweichung, Minimum und Maximum der Logpreis-Range 0,0407, 0,0218, 0,0068 und 0,1468.
 - Die zwei 2:1-Splits von Apple am 21. Juni 2000 und am 28. Februar 2005 erfordern keine Anpassung, weil die tägliche Spanne der Logpreise verwendet wird.
+- Die Extremwertmethode von Michael Parkinson schätzt die historische Volatilität aus Hoch und Tief einer 24-Stunden-Periode.
+- Sie zeichnet ein vollständigeres Bild als nur Schlusskurse und hilft, wenn kein eindeutiges Settlement vorliegt.
+- Die Quelle ist Michael Parkinson, „The Extreme Value Method of Estimating the Variance of the Rate of Return“, Journal of Business 53(1):61–64, 1980.
+- In der Formel ist n die Zahl der Preisrenditen, h_i das Hoch und l_i das Tief im Intervall, ln der natürliche Logarithmus und t die Länge jedes Intervalls in Jahren.
+- Der Schätzer wird annualisiert, indem durch die Quadratwurzel von t geteilt wird.
+- Für den EuroStoxx 50, Dreimonatsvolatilität 2001 bis 2010, liegt der Hoch-Tief-Schätzer durchgehend unter Schluss-zu-Schluss.
+- Parkinson wird nur bei offenem Markt und stetigem Handel verwendet.
+- Der EuroStoxx 50 wird nur knapp zehn Stunden berechnet, etwa von 9:00 bis 18:50 Uhr. Danach ist die Volatilität nicht beobachtbar.
+- Für Teilzeithandel kann die beobachtbare Volatilität mit dem offenen Tagesanteil gewichtet und der Rest dem Schluss-zu-Schluss gegeben werden. Meist wiegt dann Schluss-zu-Schluss mehr.
+- Bei stetigem Handel gilt der Schätzer als genauer, deshalb kann sein Gewicht erhöht werden. Eine praktische Lösung ist gleiches Gewicht mit Schluss-zu-Schluss.
 
 ## Funktionsweise
 

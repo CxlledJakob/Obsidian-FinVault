@@ -94,6 +94,55 @@ aktualisiert: 2026-12-01
 - Eigenkapital einer Privatfirma ist wie eine Aktie, die nie handelt. Auf diesem Kontinuum ist ein hoher Bid-Ask-Spread zu erwarten, und er misst im Wesentlichen den Illiquiditätsabschlag.
 - Geschätzt wird der Spread, indem der Bid-Ask-Spread börsennotierter Aktien auf Größen regressiert wird, die auch für ein Privatgeschäft messbar sind, etwa Umsatz und eine Dummy für Profitabilität. Das Handelsvolumen kann aufgenommen und für die Privatfirma auf null gesetzt werden.
 - Die größte Grenze der Restricted-Stock-Studien sind kleine Stichproben. Der Bid-Ask-Spread liefert eine viel größere Stichprobe von Illiquidität.
+- Manche Teilnehmer treten als Mittler auf, kaufen und verkaufen als Entgegenkommen für andere und wollen an der Differenz zwischen Bid-Preis und Ask-Preis verdienen.
+- Die Optionsprämie entsteht durch Angebot und Nachfrage. Käufer und Verkäufer stellen konkurrierende Bids und Offers; fallen Bid und Offer zusammen, kommt ein Geschäft zustande.
+- Zu jedem Zeitpunkt gibt es einen Bid und einen Ask. Für das Preismodell kann unklar sein, ob der Bid, der Ask oder ein Preis dazwischen eingeht. Im Beispiel ist der letzte Handel 75,25, der Spread 75,20 bis 75,40 und die Mitte 75,30.
+- Der Underlying-Preis im Modell soll der Preis sein, zu dem die gegenläufige Hedge-Transaktion voraussichtlich möglich ist. Beim Verkauf des Underlyings liegt er nahe am Bid, beim Kauf nahe am Ask.
+- Ist der Markt sehr liquide, der Spread eng und liegen auf jedem Preis viele Kontrakte, ist die Mitte bei einem schnellen Entschluss eine brauchbare Schätzung des ausführbaren Preises.
+- Ist der Markt illiquide, der Spread sehr weit und liegen nur wenige Kontrakte auf jedem Preis, braucht der eingegebene Preis besondere Überlegung. Bei schnellen Änderungen ist selbst eine kleine Order zu den quotierten Preisen schwer ausführbar.
+- Bei den meisten aktiv gehandelten Underlyings ist der Spread zu eng, um eine Differenz von 0,66 im Wert eines 105-Calls zu erklären. Für einen Modellwert von 3,60 müsste der Kurs von 98,50 auf 100,16 steigen, fast sicher außerhalb des Spreads.
+- Bid-Ask-Spread und Liquidität des Optionsmarkts können eine große Lambda-Position gegenüber einer vergleichbaren Position im Basiswert unpraktisch machen.
+- Aus den Einzelquotes A 128/131, B 47/49 und C 68/70 folgt für den Spread Kauf A und Verkauf B und C ein Markt von 9 Bid und 16 Ask. Ein Market Maker quotet oft enger, im Beispiel 11 Bid und 14 Offer.
+- Ein Scalper quotet einen Bid-Ask-Spread um einen Gleichgewichtspreis, der das Gleichgewicht von Käufern und Verkäufern abbildet, und versucht, zum Bid zu kaufen und zum Offer zu verkaufen. Scalping braucht einen hochliquiden Markt, und Optionsmärkte sind selten liquide genug dafür.
+- Options-Spreads werden mit einem einzigen Bid und einem einzigen Offer quotiert. Im Straddle-Beispiel ist der Markt 6,25 zu 6,75, Verkauf zum Bid 6,25 und Kauf zum Ask 6,75.
+- Elektronische Börsen nehmen Gebote und Offerten für die häufigsten Spreads an: einfache Call- oder Put-Spreads, Straddles, Strangles und Kalender. Butterflies, Christmas Trees und ungewöhnliche Verhältnisse werden stückweise ausgeführt oder einem Broker für den Präsenzhandel gegeben, wo die Beschreibung direkt an Market Maker gehen kann.
+- Ein dreiseitiger Spread wie der Butterfly kann im Markt schwerer auszuführen sein als ein zweiseitiger und über den Bid-Ask-Spread mehr kosten.
+- Lässt sich der ganze Spread nicht auf einmal zu den Zielpreisen handeln und wird Bein für Bein ausgeführt, besteht bis zu den übrigen Beinen das Risiko adverser Marktänderungen.
+- Mit wachsender Größe können die Preise ungünstiger werden. Für einen Retail-Kunden kann die größere Stückzahl höhere Transaktionskosten bedeuten.
+- Neben dem Risikoprofil gehen die Leichtigkeit der Ausführung und ihre Kosten in die Spreadwahl ein.
+- Die engste Geld-Brief-Spanne haben gewöhnlich kurzfristige Optionen, die am Geld oder leicht aus dem Geld liegen. In diesen Kontrakten wollen meist viele Händler kaufen oder verkaufen.
+- Zur längeren Laufzeit oder tiefer ins Geld weitet sich die Spanne, und immer weniger Händler sind interessiert. Tief im Geld liegende langfristige Optionen können wochenlang nicht gehandelt werden, während kurzfristige Optionen am Geld ständig aktiv sind.
+- In weniger liquiden Märkten ist weniger Handelsaktivität, die Spanne aber viel weiter. Daraus entsteht bei jedem Abschluss ein größerer Theoretical Edge.
+- Im Beispiel eines limitierten Futures streuen die äquivalenten synthetischen Futurespreise von 133,20 bis 133,30. Mögliche Gründe sind, dass die Preise den Bid-Ask-Spread nicht abbilden oder dass die Optionspreise nicht zeitgleich quotiert wurden.
+- Die Auflösung einer am Geld liegenden Conversion oder Reversal zum geltenden Markt zwingt dazu, jeden Kontrakt ungünstig zu handeln, zum Offer zu kaufen oder zum Bid zu verkaufen, und führt wahrscheinlich zu einem Verlust.
+- An Optionsbörsen suchen Händler Gegenparteien für Conversions oder Reversals zu Even Money, also zu einem für alle fairen Preis, damit beide Seiten das Pin-Risiko loswerden, ohne die Spanne zu kreuzen. Der erwartete Gewinn stammt aus dem Eröffnungsgeschäft, nicht aus dem Schließen.
+- Ist der Juni-90/100-Call-Spread bei 6,00 handelbar und die Box bei drei Monaten und 8 Prozent 9,80 wert, muss der Put-Spread 3,80 sein. Der Händler stellt den Markt um diesen Wert, zum Beispiel 3,70 Bid und 3,90 Ask. Kauf des Put-Spreads zu 3,70 plus Call-Spread zu 6,00 kostet 9,70 für eine Box mit theoretischem Wert 9,80. Verkauf des Put-Spreads zu 3,90 plus Call-Spread zu 6,00 verkauft die Box zu 9,90.
+- Im Beispiel sind die Spannen Aktie 51,45/51,50, 50-Call 4,10/4,20 und 50-Put 2,35/2,40, bei drei Monaten, 4,00 Prozent und 0,25 Dividende. Wer zum Bid verkauft und zum Offer kauft, zahlt für den 50-Straddle outright 6,60 und synthetisch 6,55.
+- Die Spannen erlauben den synthetischen Straddle um 0,05 günstiger und lassen trotzdem keine Arbitrage. Die Conversion verkauft die Aktie synthetisch bei 1,70 und kauft bei 1,75. Die Reverse Conversion kauft synthetisch bei 1,85 und verkauft bei 1,70.
+- Ein synthetisch besserer Preis als der echte Preis sieht nach Arbitrage aus. Im Beispiel gibt es keine, weil auf der ungünstigen Seite der Spanne gekauft und verkauft werden muss. Das Ziel war ein Volatilitätsspread, und die Spannen machten den synthetischen Straddle um 0,05 billiger.
+- Ob eine Ersparnis von 0,05 zählt, hängt von der Größe, der Liquidität sowie den Ausführungs- und Brokerkosten ab. Ein Berufshändler mit sehr niedrigen Kosten und großem Volumen nimmt 0,05 gern mit. Ein Privatkunde kann den outright-Straddle aus zwei statt drei Kontrakten günstiger und leichter ausführen und die 0,05 aufgeben.
+- Der Put-Butterfly kostet 1,30, der Call-Butterfly 1,35. Der Iron Butterfly ist zu 3,70 verkaufbar, 0,05 besser als die zum Put-Butterfly äquivalente Gutschrift von 3,65. Butterfly und Iron Butterfly müssen sich zu 5,00 / (1 + 0,04 × 3/12) = 4,95 addieren.
+- Leichte Ausführung und Transaktionskosten können den theoretisch besten Weg überwiegen, hier den Verkauf des Iron Butterfly zu 3,70. Bei sonst gleichen Bedingungen ist das der beste Weg, den 45/50/55-Butterfly zu kaufen.
+- Synthetische Beziehungen sind gewöhnlich sehr effizient, deshalb lässt sich eine Strategie meist nicht synthetisch verbessern. Gelegentlich ist die synthetische Seite leicht günstiger, und über eine Handelskarriere summieren sich auch kleine Ersparnisse.
+- Ist eine Option tief genug im Geld, um frühes Ausüben zu rechtfertigen, ist ihr Markt relativ illiquide. Der Bid-Ask-Spread ist dann voraussichtlich so weit, dass ein Verkauf fast sicher zu einem Preis geschehen muss, der nicht über dem inneren Wert liegt.
+- Liegt der Optionspreis genau auf dem inneren Wert, besteht kein Unterschied zwischen Ausüben und dem Verkauf plus Ersatz durch eine Basisposition. Liegt er darüber und spielen Transaktionskosten keine Rolle, ist Verkaufen immer besser. Praktisch ist der Verkauf eines Early-Exercise-Kandidaten meist keine brauchbare Alternative.
+- Sollen der 85-Call und der 90-Call beide aus Dividendengründen ausgeübt werden, ist der 85/90-Call-Spread genau 5,00 wert, die Differenz der Strikes. Statt etwa 4,90 Bid und 5,10 Ask kann ein Market Maker Bid und Ask identisch bei 5,00 stellen. Er gibt die Spanne ab, weil nicht ausgeübte Short-Optionen einen Gewinn ungefähr in Höhe der Dividende lassen. Kauf des Spreads mit sofortigem Ausüben des 85-Calls und Verkauf des Spreads mit sofortigem Ausüben des 90-Calls sind beide dieses Dividend Play.
+- Der Market Maker ist Käufer oder Verkäufer letzter Instanz, weil er ständig einen Bid-Ask-Spread quotiert. Der Kunde handelt zum besseren Preis, wenn andere höher kaufen oder tiefer verkaufen.
+- Die Börse setzt Höchstweite und Mindestgröße. Bei Höchstweite 2,00 folgt aus Bid 63,00 ein Offer von höchstens 65,00 und aus Offer 47,00 ein Bid von mindestens 45,00.
+- Enger ist erlaubt, weiter nicht. Die Weitenregel gilt in der Regel nur für die Mindestgröße.
+- Für 1.000 Kontrakte darf der Spread wegen des höheren Risikos auf beispielsweise 62,00 bis 66,00 geweitet werden.
+- Die quotierte Größe darf unbalanciert sein, etwa 500 zum Bid und 200 zum Offer.
+- Als Gegenleistung kann er sehr niedrige Börsengebühren oder Vorrang erhalten, etwa 50 Prozent einer Order gegen je 25 Prozent für zwei Mitbieter auf derselben Bid-Seite.
+- Durch Verschieben des Spreads steuert er, welche Seite er eher handelt. Hebt er bei einem Wert von 64,00 die Quote von 63,00 bis 65,00 auf 63,50 bis 65,50, wird ein Kauf wahrscheinlicher.
+- Ein Scalper verdient nur den Spread und ignoriert den theoretischen Wert. Das ist im Open Outcry üblich.
+- Kurz zu Tagesbeginn bei wenig Information können Market-Maker-Quotes den Preis bestimmen. Danach spiegeln sie die aktuelle Aktivität. Ein Market Maker setzt Preise so wenig, wie ein Thermometer die Temperatur setzt.
+- In der VIX-Rechnung ist der Optionswert an jedem Ausübungspreis der Durchschnitt aus gestelltem Bid und Ask.
+- Für das Settlement wird der Verfallswert des VIX nicht aus dem Mittel von Bid und Ask gerechnet, sondern aus den tatsächlichen Eröffnungspreisen der SPX-Optionen am Verfalls-Mittwoch. Die Preise entstehen in einer besonderen Eröffnungsrotation, in der vorliegende Kauf- und Verkaufsorders automatisch zu einem Eröffnungspreis je Option zusammengeführt werden.
+- Kommt in einer Option kein Handel zustande, fällt der Preis auf den Durchschnitt von Bid und Ask zurück. Unmittelbar nach der Feststellung des Verfallswerts kehrt die Rechnung zur normalen Methode mit dem Mittel des Bid-Ask-Spreads zurück.
+- Handeln alle Optionen zur Eröffnung am Ask, ein Buy-Print, liegt der Verfallswert tendenziell höher als erwartet. Handeln alle am Bid, ein Sell-Print, liegt er tendenziell niedriger. Das Verfahren kann am Verfall ungewöhnliche Sprünge im VIX erzeugen.
+- Wer die kurze Optionsstrip einer VIX-Nachbildung am Verfalls-Mittwoch selbst schließt, muss an jeder Option den Bid-Ask-Spread abgeben. Das kann teuer sein.
+- Die Kosten eines periodischen Rebalancings sind typischerweise höher in Zeiten hoher Volatilität, weil sich die Bid-Ask-Spreads dann weiten.
+- Ein Cabinet Bid ist ein Optionspreis unter dem normalerweise zulässigen Mindestpreis. An manchen Börsen ist er zwischen Händlern zulässig, die sehr weit aus dem Geld liegende Positionen schließen wollen.
 
 ## Funktionsweise
 
@@ -127,6 +176,7 @@ aktualisiert: 2026-12-01
 - Nach dem Kauf zum Best Bid plus einem Tick wird zum Best Ask minus einem Tick verkauft; der angestrebte Gewinn beträgt mindestens einen Tick.
 - Bleibt dieser Verkauf ungefüllt, beträgt der Verlust die Kommission plus einen Tick, bei Verkauf zum ursprünglichen Best Bid.
 - Am Best Ask kann nach einem Uptick verkauft werden, wenn der Spread größer ist als die Round-Trip-Kommission pro Aktie.
+- Viele Börsen verlangen, dass bei einem als ein Trade ausgeführten Spread die Preise der Einzelkontrakte gemeldet werden. Für die Parteien zählt, dass diese Preise den vereinbarten Spreadpreis ergeben, im Beispiel 14. Die Börse will Preise, die den aktuellen Markt widerspiegeln. Meldungen wie 200, 86 und 100, die sich ebenfalls zu 14 addieren, können wie unethische oder illegale Marktaktivität wirken.
 
 ## Risiken und Grenzen
 
@@ -143,6 +193,7 @@ aktualisiert: 2026-12-01
 - Bei IBM vom 1. November 1990 bis 31. Januar 1991, Tick-Größe 1/8 Dollar = 0,125 Dollar, liegen die Häufigkeiten der Intraday-Preisänderung bei 0,66, 1,33, 14,53, 67,06, 14,53, 1,27 und 0,63 Prozent für ≤ −3, −2, −1, 0, 1, 2 und ≥ 3 Ticks.
 - Rund zwei Drittel der Intraday-Transaktionen hatten keine Preisänderung, etwa 29 Prozent änderten sich um einen Tick, 2,6 Prozent um zwei Ticks und etwa 1,3 Prozent um drei oder mehr Ticks; positive und negative Änderungen sind näherungsweise symmetrisch.
 - Für Chez Pierre nennt der Text die Kasse mit 1 Prozent der Umsätze und setzt in der Rechnung 0,03 für Kasse zu Firmenwert ein, dazu Umsatz 1,2 Millionen, positiven Gewinn und Volumen null. Der Spread ist 0,145 minus 0,0022 mal ln(1,2) minus 0,015 minus 0,016 mal 0,03 gleich 0,1294, also 12,94 Prozent Illiquiditätsabschlag.
+- Abbildung 13-17 zeigt Schluss-Spannen und Volumen der S&P-500-Indexoptionen an der CBOE am 1. März 2010 bei einem Indexstand von 1115,71, nur als Teilliste. Im Allgemeinen sind die Volumen niedriger und die Spannen weiter bei späteren Fälligkeiten oder tief im Geld liegenden Optionen als bei der vorderen Fälligkeit oder bei Optionen am Geld und aus dem Geld. Die März-1150-Calls notierten 2,80 bis 3,00 bei Volumen 12350, die März-1200-Calls 0,20 bis 0,30 bei Volumen 22595, die März-600-Calls 513,40 bis 515,70 bei Volumen 0, die März-1100-Calls 24,00 bis 25,50 bei Volumen 21 und die Dezember-1100-Calls 50,60 bis 52,90 bei Volumen 3881.
 
 ## Unterschiedliche Quellenpositionen
 

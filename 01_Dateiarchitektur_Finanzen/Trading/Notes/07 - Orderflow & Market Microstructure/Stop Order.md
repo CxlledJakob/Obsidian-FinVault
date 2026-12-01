@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-01
 ---
 
 # Stop Order
@@ -18,6 +18,9 @@ aktualisiert: 2026-11-01
 
 ## Kurzdefinition
 
+- Eine Stop-Order, auch Stop-Loss-Order, ist eine Kontingenzorder, die zu einer Market Order wird, wenn der Kontrakt zu einem bestimmten Preis handelt.
+- Eine Stop-Limit-Order ist eine Kontingenzorder, die zu einer Limit Order wird, wenn der Kontrakt zu einem bestimmten Preis handelt.
+- Eine Kontingenzorder wird erst wirksam, wenn eine vorher bestimmte Bedingung im Markt erfüllt ist. Bei einer One-Cancels-the-Other-Order werden zwei Orders gleichzeitig eingegeben, und die Ausführung der einen streicht die andere automatisch.
 
 ## Kernaussagen
 

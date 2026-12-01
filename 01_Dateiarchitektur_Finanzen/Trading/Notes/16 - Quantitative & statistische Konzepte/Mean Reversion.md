@@ -289,6 +289,11 @@ aktualisiert: 2026-12-01
 - Nachdem die Bewertungsmultiples in der zweiten Hälfte der 1980er über historische Normen gestiegen waren, fielen sie 1989 und 1990, als Nonrecourse-Finanzierung knapper wurde, auf historische Normen oder darunter zurück.
 - Liegt ein gutes Langfristergebnis vor und ein schwaches jüngstes, weil das Gebiet vorübergehend aus der Mode ist, können die Renditen mit der Zeit zu ihrem langfristigen Mittel zurückkehren.
 - Mehrere schlechte Jahre können von mehreren starken Jahren gefolgt werden.
+- Beobachtet ein Händler, dass Ware B zum Dreifachen von Ware A handelt, weichen die Preise gelegentlich ab und kehren schließlich zu diesem Verhältnis 3 zu 1 zurück.
+- Bei Ware A zu 120 und Ware B zu 390, dem 3,25-Fachen, kauft er drei Kontrakte A zu 120 und verkauft einen Kontrakt B zu 390, Gutschrift 30. Kehren die Preise zu 3 zu 1 zurück, schließt er ohne Kosten und behält 30, unabhängig von den absoluten Preisen, solange das Verhältnis gilt.
+- Mean Reversion heißt hier, dass eine Bewegung zum Mittel wahrscheinlicher ist als eine Bewegung vom Mittel weg.
+- Liegt die heutige Höchsttemperatur über dem jahreszeitlichen Mittel, liegt eine vernünftige Schätzung für morgen unter der heutigen Höchsttemperatur. Liegt sie darunter, liegt die Schätzung darüber.
+- Der Preis eines Basiswerts kann lange in eine Richtung laufen. Die Volatilität scheint dagegen zu einem Gleichgewicht zurückzukehren.
 
 ## Funktionsweise
 
@@ -493,6 +498,8 @@ aktualisiert: 2026-12-01
 - Die Ladung der BHP-Logrendite auf die Abweichung vom Spreadmittel ist negativ, die Ladung der VALE-Logrendite positiv: −0,067 und 0,026. Das entspricht der erwarteten Rückkehr zum Gleichgewicht.
 - 1968 bis 2004, Median des Cum-Dividend-Gewinnwachstums je Aktie. Hohes KGV, Schnitt 49,8: Jahr 0 −35,8 Prozent, dann 54,1, 16,6, 19,1 und 17,2 Prozent. Mittleres KGV 13,1: Jahr 0 18,4 Prozent, danach 14,8, 13,1, 14,8 und 15,6 Prozent, also 13 bis 16 Prozent. Niedriges KGV 6,5: Jahr 0 23,9 Prozent, dann 2,2, 7,1, 11,5 und 14,4 Prozent.
 - General Electric: Eigenkapitalrendite von 29,9 Prozent im Jahr 2000 und Residualgewinne von 7.628 Millionen Dollar auf 9,9 Prozent Rendite und −2.463 Millionen Residualgewinn im Jahr 2010. Der Kurs fiel von 52 auf 14 Dollar. Der Umsatz wuchs nach 2000 weiter, das Residualgewinnwachstum nicht.
+- Gold stieg 2001 bis 2010 von unter 300 auf über 1400 Dollar je Unze und erreichte die Tiefs von 2001 nicht wieder.
+- Die Goldvolatilität schwankte in derselben Spanne zwischen 9 und über 40 Prozent und kehrte stets in den Bereich von 10 bis 20 Prozent zurück.
 
 ## Unterschiedliche Quellenpositionen
 

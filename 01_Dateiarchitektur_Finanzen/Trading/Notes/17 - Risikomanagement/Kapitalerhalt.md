@@ -95,6 +95,9 @@ aktualisiert: 2026-12-01
 - Value Investing ist ein risikoaverser Anlageansatz, der Wertpapiere mit Abschlag vom zugrunde liegenden Wert kauft.
 - Risiko ist der Betrag und die Wahrscheinlichkeit eines möglichen Verlusts.
 - Treasury Bills sind unverzinsliche Verbindlichkeiten der US-Regierung, begeben mit Abschlag und mit Ursprungslaufzeiten von drei Monaten bis zu einem Jahr; der Zins ist die Differenz zwischen Kaufpreis und Nennwert.
+- Wer mit Optionen erfolgreich sein will, muss langfristig im Spiel bleiben. Zwingt kurzfristiges Pech zum Ausstieg, nützt die langfristige Wahrscheinlichkeitstheorie nichts. Spreading ist das Hauptmittel, diese kurzfristigen Folgen zu begrenzen.
+- Ein Kasino, das nur mit 50.000 Dollar hinterlegt ist, scheidet durch einen Verlust von 70.000 Dollar auf eine einzelne Wette von 2.000 Dollar aus. Die Auszahlung wäre 72.000 Dollar abzüglich des Einsatzes. Einsatzgrenzen sollen verhindern, dass ein einzelner großer Gewinn das Kasino überwältigt.
+- Die Mittel eines erfahrenen Händlers bestimmen mit, welches Risiko er annimmt. Ebenso bestimmt die Zahl der Wege, auf denen er Risiko wegspreaden kann. Dadurch kann sein Risiko kleiner sein als das eines viel kleineren Händlers ohne diese Wege.
 
 ## Funktionsweise
 

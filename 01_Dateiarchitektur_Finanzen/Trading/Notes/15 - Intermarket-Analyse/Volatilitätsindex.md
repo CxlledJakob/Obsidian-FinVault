@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Volatilitätsindex
@@ -69,6 +69,31 @@ aktualisiert: 2026-11-29
 - Weitere Indizes: V2X für den Euro Stoxx, im Fragment als Euro Stoxx 500 Volatility Index bezeichnet, VXN für den Nasdaq, VXD für den DJIA, RVX für den Russell 2000, GVZ für Gold und OVX für Rohöl.
 - Abbildung 8.4, CBOE und Bloomberg, zeigt Korrelation der Tagesrenditen von VIX und S&P 500 sowie den durchschnittlichen täglichen VIX-Schluss für 2004 bis 2011. In der gedruckten Reihenfolge sind die Korrelationen −0,76, −0,83, −0,82, −0,85, −0,84, −0,75, −0,84 und −0,86, die Schlüsse 15,5, 12,8, 12,8, 17,5, 32,7, 31,5, 22,5 und 24,2.
 - Die implizite Drei-Monats-Volatilität von AUD/USD gibt fast dieselbe Anzeige wie der VIX, ist hoch mit ihm korreliert und invers zum S&P 500, Abbildung 8.18. Der VIX ist der wirksamere Faktor, beide zusammen auf absoluter Basis glätten Fehler.
+- 1993 begann die CBOE, Werte für den Volatilitätsindex VIX zu verbreiten, eine theoretische 30-Tage-Implizite, berechnet aus den Preisen von Optionen auf den OEX, das Options Exchange Index und damals ihr meistgehandeltes Produkt.
+- Der VIX wurde ein weithin anerkannter Finanzindikator, nicht nur in der Optionsgemeinde. Andere Börsen schufen eigene Volatilitätsindizes, der VIX blieb der bekannteste.
+- Zuerst stammten die verbreiteten VIX-Werte aus OEX-Optionen. 2003 begann die CBOE, den VIX aus den Preisen von S&P-500-Optionen mit dem Kürzel SPX zu rechnen, weil SPX den OEX als meistgehandeltes Indexprodukt abgelöst hatte und der S&P 500 breiter beachtet war als der OEX.
+- Der ursprüngliche VIX wurde aus Calls und Puts an den zwei Ausübungspreisen gerechnet, die den Indexpreis einklammerten, im Wesentlichen den am Geld liegenden Optionen. Je Verfallsmonat wurden Call- und Put-Implizite an jedem dieser Strikes gemittelt und mit dem Abstand zwischen Ausübungspreis und Indexpreis gewichtet. Die zwei nahen Verfälle wurden danach zu einer theoretischen 30-Tage-Impliziten gewichtet.
+- Die Börsen suchten eine einzige Zahl für das allgemeine Umfeld der impliziten Volatilität, weil es viele Basiswerte und je Basiswert viele Ausübungspreise und Verfallsmonate gibt.
+- Die ursprüngliche VIX-Methode beschreibt Robert Whaley, „Derivatives on Market Volatility: Hedging Tools Long Overdue“, Journal of Derivatives, Herbst 1993, Seiten 71 bis 84.
+- Im Beispiel der ursprünglichen Methode, Index 863,40, Strikes 860 und 870, 14 und 42 Tage, ergibt die veröffentlichte 30-Tage-Rechnung 21,0204 und wird auf 21,02 gerundet. Die Monatsimpliziten im Text sind 21,9835 und 20,0769, in der Schlussinterpolation stehen 20,0769 und 22,2785 mit den Gewichten 0,5714 und 0,4286.
+- Zwei Einwände erzwangen die neue Methode: Streit über das Bewertungsmodell und seine Inputs, einschließlich vorzeitiger Ausübung des amerikanischen OEX, und die Beschränkung auf am Geld liegende Optionen. Die neue Methode folgt dem Goldman-Sachs-Papier von Demeterfi, Derman, Kamal und Zou vom März 1999.
+- Der VIX ist die Kosten einer Strip aus Optionen an jedem verfügbaren Strike, aus den zwei Verfällen, die 30 Tage einklammern. Verwendet werden nur aus dem Geld liegende Preise gegenüber dem Forward, der über Put-Call-Parität am nächsten am Geld liegenden Strike bestimmt wird. Je Strike gilt das Mittel von Bid und Ask. Zwei aufeinanderfolgende Bids ungleich null beenden die Einbeziehung weiterer äußerer Strikes. Der Beitrag wird nach dem Strike-Abstand gewichtet. Ein Bewertungsmodell ist nicht nötig, nur der Treasury-Bill-Satz nahe dem Verfall.
+- Gehandelte VIX-Kontrakte verfallen typischerweise 30 Tage vor den zugehörigen SPX-Optionen, gewöhnlich am dritten Mittwoch des Vormonats. Am Verfall bestimmt die besondere Eröffnungsrotation die Preise. Ein Buy-Print hebt den Verfallswert tendenziell, ein Sell-Print senkt ihn. Fehlt ein Handel, gilt das Mittel von Bid und Ask.
+- Die CBOE begann 2004 mit VIX-Futures, Kürzel UX oder VX je nach Kurslieferanten. Sie werden in den VIX zur Eröffnung am Verfalls-Mittwoch abgerechnet, und jeder Volatilitätspunkt ist 1.000 Dollar wert.
+- VIX-Optionen werden seit 2006 gehandelt. Sie sind europäisch, also ohne vorzeitige Ausübung, werden ebenfalls in den Eröffnungs-VIX am Verfalls-Mittwoch abgerechnet, und jeder Volatilitätspunkt ist 100 Dollar wert.
+- Anders als ein Aktienindex lässt sich der VIX nicht leicht nachbilden, weil Komponenten und Gewichte sich ständig ändern, sobald Optionen ins Geld oder aus dem Geld laufen. Für die meisten Händler sind Futures, Optionen oder daran gekoppelte Produkte der einzige praktische Weg. Die Derivate folgen dem Index nicht immer, und neue Händler sind vom Ergebnis oft überrascht.
+- Von 2003 bis 2012 beträgt die Korrelation der täglichen prozentualen Änderungen von S&P 500 und VIX minus 0,7444. Die prozentuale VIX-Änderung ist ungefähr 5,7-mal so groß wie die des S&P 500 und läuft entgegengesetzt.
+- Der VIX sagt die folgende realisierte Volatilität nicht erkennbar voraus. Die Korrelation der VIX-Änderung mit der Änderung der realisierten Volatilität über die nächsten gegen die vorherigen 30 Tage ist plus 0,1561. Der Index wird manchmal Fear Index genannt, weil Hedger in einem fallenden Markt Schutz kaufen, ohne auf die realisierte Volatilität zu achten.
+- Über 2003 bis 2012 erreichte die 50-Tage-Volatilität des VIX gelegentlich fast 200 Prozent und fiel selten unter 50 Prozent. Der VIX kann sich kurzfristig verdoppeln oder verdreifachen. Der Frontmonat-Future ist selten so volatil wie der Index, rückwärtige Monate sind noch weniger volatil.
+- Auf sehr niedrigem VIX-Niveau ist ein Anstieg wahrscheinlicher, auf sehr hohem ein Rückgang. Eine Aktienindex-Implizite unter 5 Prozent oder über 100 Prozent würde überraschen. Am 19. März 2012, VIX 15,04 und Juni-Future 23,95, implizieren die VIX-Optionen fast keine Chance, dass der VIX im Juni unter 10,00 liegt. Ihr Skew ist ein halbes Stirnrunzeln: niedrige Strikes verlieren die Implizite sehr schnell, hohe Strikes flachen ab.
+- Die VIX-Methode wandelt die Kosten einer Optionsstrip in einen Volatilitätswert mit konstanter Varianzexposition um, analog dazu, aus einem Optionspreis eine implizite Volatilität zu machen.
+- Am Verfall bestimmt eine einzelne Strip von SPX-Optionen mit 30 Tagen Restlaufzeit den VIX-Kontrakt. Vorher werden zwei Strips, die 30 Tage einklammern, passend gewichtet. Theoretisch wird jede Strip dynamisch delta-neutral gehalten. Kauf der einen und Verkauf der anderen heben die Gammas ungefähr auf, das Gesamtgamma liegt nahe null, und Nachsichern entfällt.
+- Die Nachbildung ist praktisch schwer. Die kurze Strip verfällt am Freitag vor oder nach dem Mittwoch. Schließt der Händler sie selbst, gibt er an jeder Option den Bid-Ask ab. Liegt der Freitag vorher, trägt er die lange Strip fünf Tage nackt. Eine gute Lösung fehlt.
+- Im Geld gelaufene Optionen müssen in aus dem Geld liegende umgewandelt werden, weil der VIX aus aus dem Geld liegenden Preisen gerechnet wird. Je im Geld liegender Option wird ein Basiskontrakt ge- oder verkauft, synthetisch die gegenläufige aus dem Geld liegende Option. Einen leicht handelbaren SPX-Korb aus 500 Aktien gibt es nicht. Gleichzeitig verfallende S&P-500-Futures können als Proxy dienen, sonst Combos mit demselben Strike.
+- Für die meisten Händler ist die Nachbildung eines realisierten Varianz- oder VIX-Kontrakts nicht realistisch. Eine professionelle Derivatefirma kann sie in manchen Fällen suchen.
+- Die häufigste Verwendung ist die Spekulation. Eine Meinung zur realisierten Volatilität wird über den Variance Swap gehandelt, eine Meinung zur impliziten Volatilität über den VIX-Kontrakt, direkt über VIX-Futures oder über die Volatilität des VIX mit VIX-Optionen.
+- Variance-Kontrakte sichern eine Gamma-Position ab, VIX-Kontrakte eine Vega-Position. Ein long Aktienportfolio kann wegen der inversen Korrelation von Aktienmarkt und impliziter Volatilität mit gekauften VIX-Futures, gekauften VIX-Calls oder verkauften VIX-Puts abgesichert werden.
+- Market Maker sind indirekt long Volatilität, weil höheres Volumen oft aus höherer Volatilität folgt, und shorten manchmal den VIX, aber nicht so groß, dass die Market-Making-Tätigkeit leidet. Wer rebalancieren muss, ist mit Näherrücken der Periode short Volatilität, weil weite Spreads das Rebalancing verteuern, und kann long VIX gehen. Ein Covered-Call-Schreiber, der einen stillen Markt will, ist short Volatilität und sichert sich gewöhnlich durch Kauf von VIX-Futures.
 
 ## Funktionsweise
 
@@ -108,6 +133,7 @@ aktualisiert: 2026-11-29
 - Die FSTX-Opening-Gap-Strategie hatte vom 16. Juli 2004 bis 17. Mai 2012 etwa 13 Prozent annualisierte Durchschnittsrendite und eine Sharpe Ratio von 1,4.
 - Bei einem VIX des Vortags über 35 fallen diese Werte auf 2,6 Prozent und eine Sharpe Ratio von 0,16; der VIX sagt hier, am Folgetag nicht zu handeln.
 - Die im Kapitel genannte weltweite Finanzkrise ging mit einem starken Anstieg der Marktvolatilität einher, unter anderem des Volatilitätsindex VIX der Chicago Board Options Exchange, und mit starken Rückgängen der Marktindizes.
+- Das Rechenbeispiel setzt einen Indexpreis von 863,40 voraus, eingeklammert von den Ausübungspreisen 860 und 870. Der nächste Kontrakt, Monat 1, hat noch 14 Tage bis zum Verfall, der zweite Kontrakt hat noch 42 Tage.
 
 ## Unterschiedliche Quellenpositionen
 

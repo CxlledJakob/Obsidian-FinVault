@@ -86,6 +86,25 @@ aktualisiert: 2026-12-01
 - Korrelierte Risiken lassen sich in der Szenarioanalyse subjektiv bündeln. Das Hochzinsszenario enthält zugleich langsameres Wirtschaftswachstum, das Niedrigzinsszenario höheres. Im Entscheidungsbaum sind korrelierte Risiken schwer abzubilden. Simulationen können die Korrelationen ausdrücklich modellieren, wenn man sie schätzen und prognostizieren kann.
 - Bei neuem und unberechenbarem Risiko fallen Analysten auf die Szenarioanalyse zurück, trotz ihrer unsystematischen und subjektiven Behandlung des Risikos.
 - Werden die drei Verfahren als Ergänzung genutzt, bleiben die Cashflows erwartete und nicht risikoadjustierte Cashflows, und der Diskontsatz ist risikoadjustiert. Der risikofreie Satz kann erwartete Cashflows nicht abzinsen. Der risikoadjustierte Satz darf sich je nach Ausgang ändern.
+- Risikobasierte Margin untersucht die Optionsposition unter einer breiten Spanne von Marktbedingungen. Das System der Options Clearing Corporation für US-Aktien- und Indexoptionen und SPAN der Chicago Mercantile Exchange an Futures-Börsen bilden ein Raster möglicher Ausgänge für den Basispreis und für die angenommene Geschwindigkeit, mit der sich dieser Preis ändert. Daraus setzt das Clearinghouse die Margin.
+- Bei Verfall lässt sich der Optionswert für jeden Basispreis angeben, weil er dann genau der innere Wert ist. Ein 95-Call ist bei 95 oder darunter wertlos und gewinnt darüber einen Punkt je Punkt Anstieg. Ein 110-Put ist bei 110 oder darüber wertlos und gewinnt darunter einen Punkt je Punkt Rückgang.
+- Ein Paritätsdiagramm zeigt den Wert der Optionsposition bei Verfall als Funktion des Basispreises. Parität ist ein anderer Name für den inneren Wert. Die vier Grundformen, Long- und Short-Call sowie Long- und Short-Put, heißen wegen ihrer Form Hockeyschläger-Diagramme.
+- Spreads mit ähnlichem Theoretical Edge werden gegen den Basispreis, gegen die Volatilität und gegen die vergehende Zeit gehalten, um zu sehen, ab wann der Gewinn zum Verlust wird. Aktuelles Gamma oder Vega allein reicht nicht, weil sich beide mit den Marktbedingungen ändern.
+- Bei Basispreis 48,40 und Volatilität 18 Prozent zeigen die drei angeglichenen Spreads ungefähr denselben theoretischen Gewinn. Der Short Straddle verliert bei einer sehr großen Bewegung in beide Richtungen unbegrenzt, der Ratio Spread unbegrenzt aufwärts und abwärts bis zu einem sehr kleinen Gewinn, der Long Butterfly beidseitig begrenzt. Die leichten Anfangs-Deltas lassen Spread 1 und 2 bei einem kleinen Anstieg zuerst etwas gewinnen und Spread 3 bei einem kleinen Fall.
+- Die Break-even-Volatilitäten liegen etwa bei 21, 23 und 21,5 Prozent. Bei 30 oder 40 Prozent verliert der Ratio Spread fast wie der Short Straddle, der Butterfly flacht ab. Weit unter 18 Prozent fällt der Gewinn des Ratio Spreads fast auf 0, der des Butterfly beschleunigt.
+- Ein Rechner kann die Risikoprofile mehrerer Strategien unter verschiedenen Marktbedingungen bestimmen. Fehlt er oder bewegt sich der Markt zu schnell, bleibt oft nur die Erfahrung. Nicht jedes denkbare Risiko ist prüfbar.
+- Die aktuellen Greeks sind nur der erste Schritt. Zu fragen ist, was geschieht, wenn der Basiswert steigt oder fällt, die implizite Volatilität steigt oder fällt und Zeit vergeht.
+- Ein Graph des Positionswerts über eine breite Spanne von Bedingungen zeigt das Risiko vollständiger als die Greeks allein.
+- Für negatives Delta läuft der Graph von links oben nach rechts unten, für positives von links unten nach rechts oben. Delta-neutral ist er am aktuellen Kurs waagerecht.
+- Negatives Gamma krümmt den Graphen als Stirnrunzeln nach unten, positives als Lächeln nach oben.
+- Gamma und Theta haben stets entgegengesetztes Vorzeichen. Positives Gamma verliert ohne Kursbewegung an Wert, wenn Zeit vergeht. Negatives Gamma gewinnt.
+- Gamma und Vega können dasselbe oder entgegengesetztes Vorzeichen haben. Positives Vega will steigende implizite Volatilität, negatives fallende.
+- Ohne Kursänderung werden Gamma, Theta und Vega der Beispielposition durch Zeit oder Volatilität kaum verändert.
+- Die Änderung von Delta, Gamma, Theta und Vega im Detail ist ohne Rechner kaum zu durchrechnen. Graphen des Risikos sind dann der leichtere Weg.
+- Drei Fragen eröffnen die Analyse: Was tun, wenn der Markt gegen die Position läuft, was tun, wenn er für sie läuft, und was jetzt tun, damit ein späterer Gegenlauf weniger schadet.
+- Risikoanalyse dient dazu, die Handlung vor der Änderung der Bedingungen festzulegen.
+- Manche Händler ziehen eine Tabelle der Sensitivitäten bei verschiedenen Kursen den Graphen vor. Höhere Ordnungen zeigen, wie sich die Risiken selbst ändern.
+- Ein Aktiensplit ändert bei sonst gleichen Bedingungen die ökonomische Position nicht, nur die Verbuchung, sodass das Eigenkapital erhalten bleibt. Theta, Vega und Rho bleiben gleich. Angepasst werden Delta und Gamma.
 
 ## Funktionsweise
 
@@ -116,6 +135,8 @@ aktualisiert: 2026-12-01
 - Voll gedeckte ungesicherte Ansprüche werden zu Nullkuponanleihen: Pari kommt am Ende, die Rendite hängt von der Dauer ab, und der pessimistischere Käufer zahlt weniger für dieselbe Rendite.
 - Der Schuldner will nach der Reorganisation maximales Cash und minimale Schuld und hohe Investitionen während Chapter 11; die Gläubiger wollen maximale Ausschüttungen und lehnen überhöhte Investitionen ab. Der Konflikt wird in der Planverhandlung und zuletzt vom Insolvenzgericht gelöst.
 - Ein Plan braucht die Zustimmung des Insolvenzrichters sowie die Mehrheit der Anzahl und zwei Drittel des Dollarbetrags jeder Gläubigerklasse.
+- Die Steigung ist die Änderung des Positionswerts geteilt durch die Änderung des Basispreises. Aus dem Geld ist sie null. Im Geld ist sie beim Long-Call plus 1, beim Short-Call minus 1, beim Long-Put minus 1 und beim Short-Put plus 1. Ein Long-Basiswert hat immer die Steigung plus 1, ein Short-Basiswert immer minus 1.
+- Long-Call und Long-Put desselben Ausübungspreises haben unter dem Strike zusammen die Steigung minus 1 und darüber plus 1. Der Wert steigt, wenn der Basispreis sich in beide Richtungen vom Strike entfernt. Die Position hängt von der Größe der Bewegung ab, nicht von der Richtung.
 
 ## Voraussetzungen
 
@@ -149,6 +170,7 @@ aktualisiert: 2026-12-01
 - Gefahr ist die Doppelzählung. Eine im Erwartungswert unterbewertete Anlage abzulehnen, weil sie in einem Szenario deutlich überbewertet wirkt, zählt Risiko doppelt, das schon im Erwartungswert steckt oder das diversifizierbar ist und in der Entscheidung keine Rolle spielen sollte.
 - Mit mehr Szenarien und größerer Unsicherheit wird die Szenarioanalyse komplizierter und potenziell nützlicher.
 - Am riskanten Ende des Spektrums liegen Ames Department Stores und Integrated Resources, am risikoarmen Ende die gesicherten Anleihen der Public Service Company of New Hampshire und von Jones & Laughlin Steel.
+- Zins- und Dividendenrisiko von Volatilitätsspreads ist gewöhnlich klein gegen Gamma- und Vega-Risiko. Bei großer Position und wesentlichem Änderungsrisiko von Zins oder Dividende ist es trotzdem zu beachten. Verfallen alle Optionen gleichzeitig, bleibt das Risiko relativ klein, weil alle mit demselben Forwardpreis bewertet werden; Straddles, Strangles, Ratio Spreads und Butterflies ändern sich nur leicht, wenn Zins oder Dividende den Forwardpreis verschieben. Calendar Spreads nutzen zwei Forwardpreise, sodass lange und kurze Optionen unterschiedlich reagieren. Bei Futures-Optionen ist der Zinseffekt je nach Settlement meist klein und wird als Risiko des Basispreises bewertet, nicht als Zinsrisiko.
 
 ## Beispiele
 
@@ -199,6 +221,27 @@ aktualisiert: 2026-12-01
 - Szenario Überleben: Verdoppelt sich der Aktienkurs nicht nur, sondern verdreifacht er sich auf 10,50 Dollar, scheinen die Anleihen deutlich über 30 bis 40 zu handeln, dem Break-even der Anleihehalter, zusätzlich zu Kupons und Zinsen auf dem Short-Guthaben.
 - Szenario Tausch in Eigenkapital, von der Bank ernsthaft geprüft und letztlich undurchführbar: Die Anleihen hätten von der Prämie über dem Markt profitiert, die zum Tausch nötig gewesen wäre, die Aktie wäre durch Verwässerung und Verkaufsdruck aus der Ausgabe großer Mengen neuer Aktien gefallen.
 - Harcourt Brace Jovanovich war im Januar 1990 fast sicher 1,4 bis 1,7 Milliarden Dollar wert, vielleicht mehr, bei etwa 800 Millionen Dollar vorrangiger Schuld und 950 Millionen Dollar Nachrang zu 25 Cent; selbst pessimistisch und bei schlechteren Ergebnissen blieb der Nachrang attraktiv. In der Insolvenz wäre sein Wert gestiegen, weil die Zinsen an ungesicherte Senior-Gläubiger ausgesetzt worden wären. General Cinema bot ein Jahr später 1,5 Milliarden Dollar, die Nachranganleihen sollten fast 50 Cent erhalten.
+- Für Basispreise von 80, 85, 90, 95, 100, 105, 110, 115, 120 und 125 betragen die Verfallswerte des 95-Calls 0, 0, 0, 0, 5, 10, 15, 20, 25 und 30 und die des 110-Puts 30, 25, 20, 15, 10, 5, 0, 0, 0 und 0.
+- Spread 4, kurzer Put-Calendar, Edge plus 5,95, Delta plus 85, Gamma plus 289,0, Theta minus 0,3060, Vega minus 2,635, hat eine implizite Volatilität von etwa 20,5 Prozent. Spread 5, diagonaler Call-Spread, Edge plus 6,00, Delta plus 100, Gamma plus 240,0, Theta minus 0,2500, Vega minus 1,500, etwa 22 Prozent. Spread 6, diagonaler Put-Ratio-Spread, Edge plus 5,50, Delta minus 40, Gamma minus 52,0, Theta plus 0,0530, Vega minus 2,870, etwa 20 Prozent.
+- Spread 6 verliert bei einem Fall des Basiswerts potenziell unbegrenzt und behält bei einem sehr großen Anstieg noch etwas Gewinn. Spread 4 gewinnt bei einer großen Bewegung in beide Richtungen etwa gleich. Spread 5 gewinnt aufwärts mehr als abwärts; sein Gewinn ist dadurch begrenzt, dass Mai-52-Call minus Juli-54-Call nie über 2,00 liegen kann.
+- Im Zeitverlauf bis zum Mai-Verfall verliert Spread 4 immer schneller an Wert, das typische Profil eines kurzen Calendar Spreads nahe am Geld. Bei Spread 5 wird der Verfall nach fünf Wochen positiv, sodass ohne Bewegung am Ende ein kleiner Gewinn entsteht. Spread 6 steigt anfangs leicht und hat nach sieben Wochen keinen möglichen Gewinn mehr.
+- Zins und Dividende sind weitere Szenarien bei Aktienoptionen. Steigende Zinsen oder fallende Dividenden heben Calls und senken Puts, fallende Zinsen oder steigende Dividenden umgekehrt, und langfristige Optionen reagieren stärker als kurzfristige. Die Zinssensitivität ist die Punktänderung des Optionswerts je Prozentpunkt Zins, die Dividendensensitivität die Punktänderung je Punkt Dividende. Spread 7, plus 20 Juni-100-Calls gegen minus 20 März-100-Calls, hat Rho plus 2,340 und Dividendensensitivität minus 11,600. Call-Spreads 7 und 9 haben positives Rho und negative Dividendensensitivität, Put-Spreads 8 und 10 das Gegenteil.
+- Bei Aktie 99,25, Dividende 0,50 in vier Wochen und danach alle 13 Wochen, März 8 Wochen, Juni 21 Wochen, Zins 6 Prozent und Volatilitätsschätzung 29 Prozent liegen die impliziten Volatilitäten darunter, deshalb werden Long Calendar Spreads und Diagonal Spreads mit positivem Vega geprüft. Bewegung des Basiswerts oder fallende Volatilität senken ihren Wert, steigende Volatilität hebt ihn. Spreads 7 und 8 sind in der Volatilität fast nicht zu unterscheiden.
+- Abbildung 21-1 zeichnet die Position bei 14, 18 und 22 Prozent Volatilität.
+- Fällt der Basiswert, werden Delta negativ, Gamma positiv, Theta negativ und Vega positiv. Steigt er, werden Delta negativ, Gamma negativ, Theta positiv und Vega negativ.
+- Vergeht Zeit ohne Kursänderung, wird das Delta positiv, weil die fünf Basisverträge die weiter aus dem Geld laufenden Optionen dominieren.
+- Steigt die Volatilität, wird das Delta negativ. Fällt sie, wird das Delta positiv. Nahe 99,60 bleibt das Gamma von der Volatilitätsänderung unberührt, wird bei fallendem Kurs positiv und bei steigendem negativ.
+- Im Aktienbuch werden plus und minus 20 Prozent Volatilität relativ zum aktuellen Niveau und über die Termstruktur gerechnet: April etwa 41,12 oder 27,42, Juni etwa 38,34 oder 28,06, August etwa 35,56 oder 28,71 Prozent.
+- Über 85 wird das Delta negativ. Ein Fall gegen 62 bei steigender Impliziter trifft zunehmend negatives Vega. Das maximale positive Gamma liegt etwa bei den Kursen 53 und 72. Bleibt der Kurs dort, ist der Zeitverfall am schnellsten.
+- Unter 55 wird das Delta negativ, ein Kollaps hilft. Die Abwärts-Kontraktposition aus Puts plus Aktien ist minus 29. Ein Anstieg gegen 85 bei fallender Impliziter ist sehr günstig.
+- Das Theta ist etwa minus 1,90 und überwiegend in den langen April-70-Calls. Bleibt der Kurs nahe 70, beschleunigt der Zeitverfall. Abbildung 21-19 zeigt den Wert nach einer und nach zwei Wochen.
+- Die erwartete Dividende ist 0,58 in zehn Wochen und vielleicht noch nicht angekündigt. April mit vier Wochen Restlaufzeit ist davon unberührt. Weil 3.300 Aktien long sind, ändert sich der Positionswert ungefähr um die Dividendendifferenz mal 3.300.
+- Das Rho ist plus 12,70. Je vollem Punkt, 100 Basispunkte, fallender Zinsen fällt der Positionswert um 12,70. Ein Basispunkt ist 0,0001.
+- Abbildung 21-20 tabelliert von Aktienkurs 45 bis 95 in Fünferschritten neben den klassischen Greeks auch Vanna, Charm, Speed, Color, Volga, Vega Decay und Zomma.
+- Bei einem Split Y für X, jede X Aktien werden durch Y ersetzt, werden neuer Kurs und neuer Strike mit X/Y multipliziert, neue Optionszahl und neues Delta mit Y/X. Der Basisvertrag bleibt 100 Aktien, solange Y eine ganze Zahl ist.
+- Beispiel 2 für 1 bei Kurs 60, ein May-60-Call mit Delta 50 und Gamma 5: danach zwei May-30-Calls und Delta-Position plus 100. Steigt der Kurs auf 31, entsprechend 62 vor dem Split, wird das neue Delta 120 und das Gamma der Position plus 20.
+- Bei 3 für 2 entstünde rechnerisch eine halbe Option. Die Clearingstelle ersetzt jeden May-60-Call durch einen May-40-Call und setzt den Basisvertrag auf 150 Aktien. Delta wird 75, Gamma 11,25. Bei Kurs 41 entspricht der Call etwa 86,25 Aktien.
+- Die Zusammenfassung im Text setzt den neuen Kurs und den neuen Ausübungspreis mit X/Y an, die neue Optionszahl und das neue Delta mit Y/X und das neue Gamma mit (X/Y) zum Quadrat.
 
 ## Unterschiedliche Quellenpositionen
 

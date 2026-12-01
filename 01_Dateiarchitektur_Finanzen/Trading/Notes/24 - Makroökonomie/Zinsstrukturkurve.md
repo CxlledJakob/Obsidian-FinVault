@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Zinsstrukturkurve
@@ -102,6 +102,8 @@ aktualisiert: 2026-11-29
 - Im Juli 2000 betrug die Korrelation der Länder-KGVs mit dem Abstand zwischen langem und kurzem Zins plus 0,70, die mit dem Zehnjahreszins minus 0,73. Die Querschnittsregression lautet PE gleich 42,62 minus 360,9 mal Zehnjahreszins plus 846,61 mal (Zehnjahreszins minus Zweijahreszins), R² 59 Prozent.
 - Die Abstände von Zehnjahres- minus Zweijahreszins im Juli 2000 betrugen unter anderem im Vereinigten Königreich minus 0,08 Prozent, in Deutschland plus 0,26 Prozent, in Frankreich plus 0,37 Prozent, in Japan plus 1,27 Prozent, in den USA minus 0,20 Prozent und in Australien minus 0,04 Prozent.
 - Anfang 2011 stand der T-Bill-Satz bei 0,13 Prozent und der T-Bond-Satz bei 3,29 Prozent. Damodaran setzt in die Prognose EP gleich 0,026 plus 0,6869 mal 0,0329 minus 0,3655 mal 0,0013 gleich 0,0481, das zugehörige KGV ist 20,77, gegen ein tatsächliches S&P-500-KGV von 15.
+- An den Festzinsmärkten ist eine übliche Strategie, kurzfristige Zinsinstrumente zu kaufen oder zu verkaufen und die Gegenposition in langfristigen Zinsinstrumenten einzugehen. Der Wert dieses Spreads hängt von Änderungen der Zinsstrukturkurve ab, der Beziehung zwischen kurz- und langfristigen Zinsen.
+- Treasury-Preise bewegen sich gegenläufig zu den Zinsen. Steigen die Zinsen, fallen die Treasury-Preise. Fallen die Zinsen, steigen die Treasury-Preise. Die Notierung erfolgt in Punkten und 32steln des Nennwerts.
 
 ## Funktionsweise
 
@@ -132,6 +134,8 @@ aktualisiert: 2026-11-29
 - Monatliche Treasury-Sätze, April 1953 bis Februar 2009, T = 671, in Prozent, als Mittel, Standardabweichung, Schiefe, Exzess-Kurtosis, Minimum und Maximum: 1 Jahr 5,59, 2,98, 1,02, 1,32, 0,44, 16,72; 3 Jahre 5,98, 2,85, 0,95, 0,95, 1,07, 16,22; 5 Jahre 6,19, 2,77, 0,97, 0,82, 1,52, 15,93; 10 Jahre 6,40, 2,69, 0,95, 0,61, 2,29, 15,32.
 - Wöchentliche Treasury-Bill-Sätze, Ende 27. März 2009: 3 Monate ab 8. Januar 1954, n = 2882, Mittel 5,07, Standardabweichung 2,82, Schiefe 1,08, Exzess-Kurtosis 1,80, Minimum 0,02, Maximum 16,76; 6 Monate ab 12. Dezember 1958, n = 2625, Mittel 5,52, Standardabweichung 2,73, Schiefe 0,99, Exzess-Kurtosis 1,53, Minimum 0,20, Maximum 15,76.
 - Monatliche Fama-Bond-Portfolio-Renditen, Januar 1952 bis Dezember 2008, T = 684, in Prozent, als Mittel, Standardabweichung, Schiefe, Exzess-Kurtosis, Minimum und Maximum: 1–12 Monate 0,45, 0,35, 2,47, 13,14, −0,40, 3,52; 12–24 Monate 0,49, 0,67, 1,88, 15,44, −2,94, 6,85; 24–36 Monate 0,52, 0,98, 1,37, 12,92, −4,90, 9,33; 48–60 Monate 0,53, 1,40, 0,60, 4,83, −5,78, 10,06; 61–120 Monate 0,55, 1,69, 0,65, 4,79, −7,35, 10,92.
+- Der NOB-Spread, Notes over Bonds, ist im Beispiel ein 10-Jahres-Treasury-Note-Future zu 116 und 14/32 gegen einen 30-Jahres-Treasury-Bond-Future zu 118 und 27/32. Der Spread ist 2 und 13/32.
+- Erwartet der Händler steigende Zinsen und dass die langfristigen Sätze schneller steigen als die kurzfristigen, verkauft er den 10-Jahres- gegen 30-Jahres-Spread. Wird er später zu 115 und 10/32 gegen 113 und 7/32 gehandelt, also 2 und 3/32, ist der Gewinn gegenüber 2 und 13/32 gleich 10/32.
 
 ## Unterschiedliche Quellenpositionen
 

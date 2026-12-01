@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # GARCH
@@ -125,6 +125,14 @@ aktualisiert: 2026-11-05
 - Gilt α1j = α2j für alle j, liegt in allen Zuständen dasselbe GARCH-Modell vor; ersetzt man βi√ht durch die Konstante βi, reduziert sich (12.55) auf ein einfaches Markov-Switching-GARCH-Modell.
 - Zur Identifizierbarkeit wird β2 > β1 gesetzt, sodass Zustand 2 die höhere Risikoprämie trägt; die Beschränkung dient der eindeutigen Beschriftung der Zustände.
 - GARCH-Modelle behandeln die Parameter in der Prognose als fest gegeben und neigen dazu, die Volatilität gegenüber der impliziten Volatilität aus der Derivatebewertung zu unterschätzen, weil sie die Parameterunsicherheit nicht einbeziehen.
+- Die zur Volatilitätsprognose meistgenutzten Zeitreihenmodelle gingen aus dem ARCH-Modell hervor, das Robert Engle 1982 vorschlug.
+- Engles Aufsatz ist „Autoregressive Conditional Heteroskedasticity with Estimates of the Variance of United Kingdom Inflation“, Econometrica 50(4):987–1000, 1982.
+- Engle erhielt 2003 den Wirtschaftsnobelpreis.
+- Die ARCH-Verfahren wurden zur Familie der GARCH-Modelle der Volatilitätsprognose erweitert.
+- Ein GARCH-Modell hat drei Komponenten: eine Volatilitätsschätzung wie das EWMA, eine Korrelationskomponente und eine Mean-Reversion-Komponente.
+- Die Korrelationskomponente bildet ab, dass große Renditen auf große und kleine auf kleine folgen.
+- Die Mean-Reversion-Komponente gibt an, wie schnell die Volatilität zu ihrem Mittel zurückkehrt.
+- Eine vertiefte Darstellung von GARCH liegt außerhalb dieses Textes; sie steht in fortgeschrittenen Büchern zur Zeitreihenanalyse.
 
 ## Funktionsweise
 

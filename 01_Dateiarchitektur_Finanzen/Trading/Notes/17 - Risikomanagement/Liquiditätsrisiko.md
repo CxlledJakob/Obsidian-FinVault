@@ -165,6 +165,29 @@ aktualisiert: 2026-12-01
 - Für die Gemeinschaft der Anleger gibt es keine Liquidität außer durch Übernahmen und Aktienrückkäufe; der Einzelne wird nur liquide, indem ein anderer kauft.
 - Mit dem Insolvenzantrag wird die Zahlung von Zins und Tilgung außer auf voll besicherte Schuld ausgesetzt, und Zahlungen an Lieferanten und sogar an Mitarbeiter werden einbehalten.
 - Das in der Insolvenz aufgebaute Cash steht bis zur Genehmigung und zum Vollzug eines Plans nicht zur Verteilung bereit.
+- Ist eine Aktie schwer oder gar nicht zu leihen, entsteht ein Short-Stock-Squeeze. Die meisten aktiv gehandelten Titel lassen sich verhältnismäßig leicht leihen, gewöhnlich über die Clearing-Firma des Händlers.
+- Erreicht ein Future das tägliche Preislimit, gilt der Markt als locked oder locked limit. Bei Limit-up oder Limit-down wird nicht weiter gehandelt, bis der Preis das Limit verlässt, also jemand zum Up-Limit oder billiger verkauft oder zum Down-Limit oder teurer kauft.
+- Viele Derivatstrategien halten eine gegenläufige Aktienposition bis zum Verfall und lösen sie dann auf. Gegen Handelsschluss am Verfallsfreitag störten die dadurch entstehenden großen Kauf- und Verkaufsorders den Handel oder verzerrten die Preise.
+- Um diese Ungleichgewichte am Verfall zu mildern, setzen manche Derivatebörsen gemeinsam mit den Aktienbörsen den Verfallswert auf den Eröffnungskurs des Basiswerts, die AM-Expiration, üblich bei Aktienindexkontrakten. Optionen auf einzelne Aktien bleiben bei der PM-Expiration: Ihr Wert folgt dem Schlusskurs der Aktie am letzten Handelstag.
+- Kann keine Aktie geliehen werden, kann der Inhaber eines Call-Kalenders gezwungen sein, die langfristige Option auszuüben und damit ihren Zeitwert zu verlieren. Das wird manchmal Short Squeeze genannt.
+- Zahlt die Aktie keine Dividende, soll der Call-Kalender immer über 0 wert sein, mindestens die Carrying Costs zwischen den Verfallsmonaten, auch bei sehr niedriger Volatilität. Voraussetzung ist, dass eine Aktien-Leerposition zwischen den Monaten getragen werden kann.
+- Hoch genug gesetzte Zinsen können den Put-Kalender negativ machen, der langfristige Put ist dann weniger wert als der kurzfristige. Hoch genug erhöhte Dividenden können dasselbe beim Call-Kalender bewirken.
+- Fehlt in den Mai-46-, 48- und 50-Puts die Liquidität für 100 mal 200 mal 100, lässt sich der Butterfly nicht in der Größe handeln, die den Theoretical Edge von plus 6,00 liefern soll.
+- Mit der Größe verschlechtert sich der erzielbare Preis, und beim Retail-Kunden steigen die Transaktionskosten. Der auf dem Papier gerechnete Edge kann dadurch aufgezehrt werden.
+- Wer einen mehrbeinigen Spread Bein für Bein aufbaut, bleibt mit dem schon gehandelten Bein dem Markt ausgesetzt, bis die übrigen Beine stehen.
+- Jede offene Optionsposition trägt Risiko. Selbst wenn es auf den aktuellen Wert der Optionen begrenzt ist, steht dieser Wert auf dem Spiel, solange die Position offen bleibt. Schließen heißt meist, Short-Optionen zurückzukaufen und Long-Optionen zu verkaufen; manchmal geht es über vorzeitige Ausübung oder eine Arbitrage aus einer gegenläufigen Position.
+- Bei illiquiden Optionen ist zu fragen, ob man die Position bis zum Verfall halten will. In einem sehr illiquiden Markt kann der Verfall der einzige Zeitpunkt sein, zu einem annähernd fairen Preis herauszukommen. Bei langfristigen Optionen kann diese Bindung sehr lange dauern.
+- Jede offene Optionsposition trägt Risiko, selbst wenn es nur den aktuellen Optionswert betrifft. Diesen Wert verliert man, solange die Position offen bleibt. Schließen geht meist nur, indem Short-Optionen zurückgekauft und Long-Optionen verkauft werden; manchmal über vorzeitige Ausübung oder eine Arbitrage.
+- Bei illiquiden Optionen muss der Händler bereit sein, die Position bis zum Verfall zu halten. In einem sehr illiquiden Markt kann das der einzige Zeitpunkt sein, zu einem annähernd fairen Preis auszusteigen. Bei langfristigen Optionen kann diese Bindung sehr lange dauern; wer das Kapital nicht so lange festlegen will, soll die Position meiden.
+- Die gefährlichsten Märkte sind die, in denen Optionen und Basiswert zugleich inaktiv gehandelt werden. Nur die erfahrensten und kenntnisreichsten Händler sollen sie betreten.
+- In einem illiquiden Optionsmarkt ist die Anpassung über Optionen schwer. Ist der Basiswert liquide, bleibt wenigstens die Anpassung dort möglich. Sind beide inaktiv, fehlt auch dieser Ausweg.
+- Ein Fehler in einem Markt mit weiter Spanne muss lange getragen werden. Dafür ist der Theoretical Edge je Abschluss größer. Von einem erfahrenen Händler wird erwartet, dass solche Fehler selten bleiben.
+- Ein Future kann ein Tages-Preislimit haben. Ist es erreicht, ist der Markt locked, und der Handel steht, bis der Kurs vom Limit zurückkommt, sonst bis zum nächsten Geschäftstag. Der Basiswert ist dann nicht frei kauf- oder verkaufbar.
+- Auch bei gesperrtem Future lässt sich die Schranke manchmal umgehen: über den Kassamarkt, über einen Spread, dessen andere Seite noch handelt, oder über synthetische Futures, wenn der Optionsmarkt offen ist. Beispiel: Juni ist am Limit, der Händler kauft den Juni/März-Spread und kauft März zurück, sobald März noch handelt, und bleibt long Juni.
+- Eine Aktienbörse hält den Handel an, wenn ein festgelegter Aktienindex an einem Tag um einen vorbestimmten Prozentsatz steigt oder fällt. Die Circuit Breaker bestimmen, wie lange die Pause bei einer gegebenen Indexänderung dauert.
+- Leerverkäufe können untersagt oder zeitlich beschränkt sein. Kann die Aktie nicht frei verkauft werden, werden Puts gegenüber Calls tendenziell teurer.
+- Händler haben keine unbegrenzte Kreditlinie. Wer eine gestiegene Margin nicht stellen kann, muss die Position vor Verfall glattstellen. Das Modell nimmt an, Margin sei über denselben Satz leihbar, die Clearingstelle zahle darauf Zinsen, und die Position bleibe bis zum Verfall haltbar.
+- Transaktionskosten fallen bei Eröffnung, Glattstellung und jeder Anpassung an und können eine Strategie unwirtschaftlich machen, besonders bei hohem Gamma und vielen Nachsicherungen.
 
 ## Funktionsweise
 
@@ -192,6 +215,7 @@ aktualisiert: 2026-12-01
 - Nach der Chapter-11-Anmeldung von Texaco 1987 waren viele Anleger plötzlich daran gehindert, Texaco-Papiere zu halten, wie bei jeder Insolvenz. Selbst die öffentliche Erklärung der Firma, die Anleihegläubiger würden das gesamte Kapital sowie Zinsen nach und vor dem Antrag erhalten, hob die Kurse nicht stark.
 - In gedrückten Finanzmärkten heißt es, manche Papiere seien so unbeliebt, dass man sie nicht verschenken kann.
 - Die 11,875-prozentigen Texaco-Schuldverschreibungen handelten nach dem Crash vom Oktober 1987 bei 90, obwohl die Assets selbst im Worst Case alle Verbindlichkeiten mehr als vollständig zu decken schienen.
+- Butterflies, Christmas Trees und Spreads mit ungewöhnlichen Verhältnissen lassen sich an elektronischen Börsen oft nicht als eine Spreadorder einreichen. Sie werden stückweise ausgeführt oder über einen Broker im Präsenzhandel, wo die genaue Beschreibung an einen oder mehrere Market Maker geht.
 
 ## Beispiele
 

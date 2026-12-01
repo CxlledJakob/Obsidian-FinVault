@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Trendfolge
@@ -195,6 +195,10 @@ aktualisiert: 2026-11-29
 - Trend und Value sind negativ korreliert; zeigen beide dieselbe Richtung, wird die Größe erhöht, und das Modell senkt sie, sobald der kurze Trend wieder mit dem langen gleichläuft.
 - Der Erfolg hängt davon ab, die Bewegung bei ihrem Beginn zu erwischen.
 - Trend ist einer von vier Stilen neben Value, Carry und Fundamentals, und die vier summieren sich zu 100 Prozent.
+- Viele Optionshändler beginnen im Basiswert, wo die Richtung zählt, und behalten einen Stil: Trendfolge nach dem Satz, der Trend sei der Freund, oder antizyklisch nach dem Satz, Schwäche kaufen und Stärke verkaufen. Diesen Stil bauen sie ein, indem sie vorweg bedenken, welche Anpassungen eine Strategie braucht, wenn der Markt sich bewegt.
+- Ein Händler mit negativem Gamma passt immer mit dem Trend des Basiswerts an, einer mit positivem Gamma immer gegen den Trend.
+- Wer mit dem Trend handeln will, wählt positives Gamma mit seltener Anpassung oder negatives Gamma mit häufiger Anpassung. Wer gegen den Trend handeln will, wählt negatives Gamma mit seltener Anpassung oder positives Gamma mit häufiger Anpassung.
+- Für den rein theoretischen Händler gibt es keinen Trend, weil die Preismodelle die Bewegung des Basiswerts als zufällig annehmen. Für viele andere sind die Gewohnheiten, mit oder gegen den Trend zu handeln, schwer abzulegen.
 
 ## Funktionsweise
 
@@ -245,6 +249,11 @@ aktualisiert: 2026-11-29
 - Ein Trendtrader soll so viele Tage wie möglich long im Trend sein. Es gibt keinen Grund, warum das nicht 75 bis 80 Prozent der Zeit sein kann.
 - Je früher die Trendwende erkannt wird, desto früher der Ausstieg. Wird der kürzere Durchschnitt negativ, kann die Position geschlossen oder verkleinert werden.
 - Wer die Position schneidet, bevor die Trendwende beginnt, schützt mehr Gewinne. Der Text sagt, der Trend sei der Freund.
+- Der Verkäufer von Straddles hat negatives Gamma. Steigt der Markt, wird sein Delta negativ, fällt er, wird es positiv. Handelt er gegen den Trend, vermeidet er Anpassungen, weil die Position den Rücksetzer von selbst sucht, egal wohin der Markt läuft. Handelt er mit dem Trend, passt er bei jeder Gelegenheit an und kauft im Anstieg Basiskontrakte und verkauft sie im Fall, um delta-neutral zu bleiben.
+- Der Käufer von Straddles hat positives Gamma. Steigt der Markt, wird das Delta positiv, fällt er, negativ. Handelt er mit dem Trend, passt er möglichst wenig an, weil er eine Fortsetzung erwartet. Handelt er gegen den Trend, passt er so oft wie möglich an; jede Anpassung ist eine Gewinnchance, wenn der Markt tatsächlich dreht.
+- Wer mit dem Trend handelt und short Straddles ist, passt bei jeder Gelegenheit an. Um delta-neutral zu bleiben, kauft er Basiskontrakte, wenn der Markt steigt, und verkauft sie, wenn er fällt.
+- Negatives Gamma wird immer mit dem Trend des Basiswerts angepasst, positives Gamma immer gegen den Trend. Mit dem Trend passen positives Gamma und seltene Anpassung oder negatives Gamma und häufige Anpassung. Gegen den Trend passen negatives Gamma und seltene Anpassung oder positives Gamma und häufige Anpassung.
+- Der rein theoretische Händler muss diese Wahl nicht treffen, weil es für ihn keinen Trend gibt. Für viele andere sind die Gewohnheiten, mit oder gegen den Trend zu handeln, schwer abzulegen.
 
 ## Risiken und Grenzen
 

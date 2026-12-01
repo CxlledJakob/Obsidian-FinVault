@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-01
 ---
 
 # Exposure-Limit
@@ -46,6 +46,13 @@ aktualisiert: 2026-10-30
 - Die übliche Empfehlung, alle Kelly-Hebel mit Fmax geteilt durch die Summe ihrer Beträge zu multiplizieren, ist unter der Nebenbedingung nicht mehr wachstumsoptimal.
 - Ist Fmax viel kleiner als die Kelly-Summe, ist es oft optimal, die gesamte Kaufkraft in die Strategie mit dem höchsten mittleren Excess Return zu legen.
 - Risikomanager, beim unabhängigen Händler vielleicht der Ehepartner, können einen viel kleineren Drawdown als 1 vorschreiben.
+- Der Market Maker setzt zunächst ein Höchstrisiko unter den aktuellen Bedingungen und begrenzt die Position in Delta, Gamma, Theta, Vega und Rho.
+- Ist eine Grenze erreicht, quotiert er so, dass das Risiko sinkt. Nahe am maximalen negativen Gamma bevorzugt er den Kauf von Optionen.
+- Er muss weiter beide Seiten stellen, kann den Spread aber verschieben, etwa von 63,00 bis 65,00 auf 63,50 bis 65,50 bei einem Wert von 64,00.
+- Die Weitenregel gilt nur für die Mindestgröße. Bei 1.000 Kontrakten darf er weiter stellen, etwa 62,00 bis 66,00, weil das Risiko steigt.
+- Ein Clearinghaus kann Kapital für eine Bewegung des Basiswerts um 20 Prozent in beide Richtungen verlangen oder für eine Verdopplung der impliziten Volatilität.
+- Reicht das Kapital nicht, muss er nachschießen oder die Position so verkleinern, dass sie in die Vorgabe passt.
+- Wird das Risiko zu groß, kann eine adverse Bewegung ihn handlungsunfähig machen oder aus dem Geschäft drängen, weil er die Quotierungspflicht nicht mehr erfüllt.
 
 ## Risiken und Grenzen
 
@@ -54,6 +61,7 @@ aktualisiert: 2026-10-30
 
 - Als Beispiel, nicht als feste Empfehlung: Wer bis zu drei Futures gleichzeitig handelt, beschränkt sich auf einen Maximum-Trade zur selben Zeit, also auf eine große langfristige Position.
 - Zwei gaußische, unkorrelierte Strategien haben Kelly-Hebel 4,4 und 4,9, zusammen 9,3; bei Fmax gleich 2 ist das Wachstumsoptimum, die gesamte Kaufkraft auf die zweite Strategie zu legen.
+- Bei einem theoretischen Edge von 6,00 und Vega minus 0,759 gegen eine Volatilitätsschätzung von 27 Prozent liegt die Fehlermarge bei 7,90 Punkten, die Break-even-Volatilität bei 34,90 Prozent. Ob das eng oder weit ist, hängt vom Markt ab.
 
 ## Unterschiedliche Quellenpositionen
 

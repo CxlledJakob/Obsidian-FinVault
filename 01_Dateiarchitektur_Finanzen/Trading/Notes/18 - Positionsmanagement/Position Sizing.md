@@ -75,6 +75,27 @@ aktualisiert: 2026-12-01
 - Selbst wenn das Modell einen bestimmten Betrag handelt, wird die Größe über Risikofaktoren optimiert, etwa wenn eine Schwellenländerwährung sehr weit handelt.
 - Risk Parity rebalanciert die Portfoliogrößen anhand einer festen Risikoallokation, statt die Gewichte statisch zu lassen.
 - Wegen des Risikos, dass sich der Abschlag eines Closed-End-Fonds nach Aufbau der Arbitrage weitet, nehmen Arbitrageure nur begrenzte Positionen gegen die Noise Trader ein, und die Fehlbewertung kann fortbestehen.
+- Der theoretische Vorteil von 2,00 aus vier Calls gegen einen Basiswert wird bei 40 mal 10 zu 20,00 und bei 400 mal 100 zu 200,00. Dieselbe Vergrößerung macht aus dem Gewinn einen Verlust von 200,00, wenn die Volatilität 45 statt 35 Prozent wird und die zu 4,00 verkauften Calls dann 4,50 wert sind.
+- Die Größe richtet sich nach dem Fehlerspielraum, den der Händler überlebt. Hält er nur bis 40 Prozent Volatilität aus, 5 Prozentpunkte über der Schätzung von 35 Prozent, macht er den Spread vielleicht nur 40 mal 10. Kann er die Breakeven-Volatilität auf 45 Prozent heben, kann er 400 mal 100 vertreten.
+- Eine theoretisch profitable Strategie beliebig oft zu wiederholen ist auch dann nicht vernünftig, wenn der Markt die Größe aufnehmen kann. Potenzieller Gewinn und Risiko werden zusammen betrachtet.
+- Die gehandelte Größe eines erfahrenen Optionshändlers hängt von seinen Mitteln ab und davon, auf wie viele Arten er das Risiko über andere Optionen, Futures und Kassakontrakte verteilen kann.
+- Butterflies werden oft viel größer gehandelt als Straddles, weil 300 Butterflies im Verhältnis 300 mal 600 mal 300 weniger riskant sein können als der Verkauf von 100 Straddles. Stückzahl und Risiko gehen im Optionshandel nicht immer zusammen.
+- Das Verhältnis eines Butterfly ist immer 1 mal 2 mal 1 und ändert sich nie. Das Verhältnis eines Condor ist immer 1 mal 1 mal 1 mal 1.
+- Ratio-Spreads werden als einzelner Trade meist in einfachen Verhältnissen eingereicht, am häufigsten 2 zu 1, daneben 3 zu 1, 4 zu 1 oder 3 zu 2.
+- Kalenderspreads sind meist eins zu eins. Sie können im Verhältnis gestellt werden, um eine bullische, bärische oder neutrale Haltung abzubilden.
+- Für zehn Call-Kalender mit Deltas nahe 50 werden fünf Futures je Seite gehandelt: fünf der kürzeren Futures gekauft und fünf der längeren verkauft.
+- Die Delta-Grenze, ab der eine Anpassung erfolgt, hängt von der typischen Positionsgröße, der Kapitalisierung und der Erfahrung ab. Ein neuer unabhängiger Händler kann schon 200 Deltas long oder short als unangenehm empfinden. Eine große Handelsfirma kann mehrere tausend Deltas noch als näherungsweise delta-neutral behandeln. Eine im Text genannte selbst gesetzte Grenze sind 500 Deltas.
+- Fünf verkaufte Straddles können ein maximales Delta von plus oder minus 500 annehmen. Wer gar nicht anpasst, akzeptiert dieses Richtungsrisiko und spart die späteren Transaktionskosten.
+- Bei Gamma minus 200 wird eine vorher delta-neutrale Position nach einem Fall des Basiswerts von 50,00 auf 48,00 ungefähr 400 Deltas long. An dieser Schätzung wird die eigene Anpassungsgrenze geprüft.
+- Die Richtungswirkung einer Optionsposition hängt an zwei Größen: dem Delta des gewählten Spreads und der Stückzahl, in der er ausgeführt wird.
+- Fünfhundert Deltas long entstehen durch zehnmal einen Spread mit Delta 50 oder durch zwanzigmal einen Spread mit Delta 25.
+- Wer sehr sicher ist, nimmt eine große Richtungsposition, wer weniger sicher ist, nur eine begrenzte. Bevor die Stückzahl feststeht, bestimmt der Zeithorizont die Fälligkeit: ist im Mai ein Anstieg innerhalb von zwei Monaten unwahrscheinlich, passen Juni- oder Juli-Optionen schlecht; bei langfristiger Erwartung können September oder Dezember nötig sein, wobei die Liquidität mit der Laufzeit zum Problem werden kann.
+- Die Stückzahl soll von der Riskanz der Position abhängen, und die Riskanz davon, wie viel schiefgehen darf, bevor die Strategie gegen den Händler dreht.
+- Auch der Spread mit dem besten Chance-Risiko-Profil wird klein gehandelt, wenn die Fehlermarge klein ist. Ist die Fehlermarge sehr groß, darf er deutlich größer gehandelt werden. Größe ist relativ: für ein gut kapitalisiertes, erfahrenes Konto kann selbst 100 mal 50 ein kleiner Trade sein.
+- Spread 2 wird zum Vergleich von 10 mal 20 auf 35 mal 70 vergrößert, der Edge von 1,80 auf 6,30. Spread 3 wird auf 100 mal 200 mal 100 vergrößert, der Edge von 0,60 auf 6,00. Spread 1 bleibt bei minus 15 Mai-48-Calls und minus 20 Mai-48-Puts mit Edge 6,65.
+- Conversions und Reversals werden wegen ihres geringen Risikos oft in sehr großer Stückzahl gemacht. Wer beim Pin-Risiko falsch liegt, steht am Tag nach dem Verfall nicht mit einem oder zwei, sondern mit vielen ungedeckten Basiskontrakten long oder short.
+- Nähert sich der Verfall und liegt der Basiswert nahe 100, ist bei einer großen Zahl von Juni-100-Conversions oder Reversals der vernünftige Weg, das Pin-Risiko durch eine kleinere Position zu senken. Wer nicht verkleinert, gerät unter wachsenden Druck, viele riskante Kontrakte noch vor dem Verfall zu schließen.
+- Zwei Deltas long oder short beunruhigen unter normalen Umständen wenige Händler. 300 der Beispiel-Conversions haben ein Deltarisiko von 300 × +2 = +600, entsprechend sechs zusätzlichen Long-Futures. Das Risiko sind die Zinsen auf Gutschrift oder Belastung aus der Bewegung des Futures.
 
 ## Funktionsweise
 
@@ -205,6 +226,12 @@ aktualisiert: 2026-12-01
 - Wer das missachtet, muss einen folgenden Kursrückgang hilflos mitansehen und hat keine Kaufkraft in Reserve.
 - Eine Teilposition lässt Reserven, um bei fallenden Kursen nachzukaufen und so die durchschnittlichen Kosten je Aktie zu senken.
 - Eine volle Position ist so viel von einem Wertpapier, wie der Anleger zu halten bereit ist.
+- Einsatzgrenzen begrenzen, wie viel ein einzelner Spieler auf ein Ergebnis setzen darf, damit ein einzelner Gewinn den langfristigen Vorteil des Kasinos nicht auslöscht.
+- Ein Christmas Tree kauft oder verkauft eine Option und handelt je eine Option an zwei weiteren Ausübungspreisen. Alle Optionen sind vom selben Typ und verfallen gleichzeitig. Die Ausübungspreise werden meist so gewählt, dass die Position delta-neutral ist.
+- Beim Condor darf der Abstand der beiden inneren Ausübungspreise variieren. Der Abstand der beiden niedrigsten und der Abstand der beiden höchsten müssen gleich sein. Butterflies und Condors heißen gemeinsam Wingspreads.
+- Liegen alle Optionen nahe am Geld und verfallen gleichzeitig, ist das Spread-Delta umso größer, je weiter die Strikes auseinanderliegen. Bei sehr tief im Geld oder sehr weit aus dem Geld liegenden Spreads liegen beide Deltas nahe 100 oder 0, und der Strike-Abstand ändert das Gesamt-Delta kaum.
+- Sind die Deltas weit aus dem Geld oder tief im Geld sehr klein, entsteht die gewünschte Richtung erst durch viele Durchführungen. Der 115/120-Call-Spread bei Basispreis 100 ist deshalb billig und oft wiederholbar; über 120 erreicht er 5,00.
+- Die Stückzahl darf nicht allein den Theoretical Edge hochskalieren. Spread 2 von 10 mal 20 auf 50 mal 100 zu verfünffachen verfünffacht den Edge von 1,80 auf 9,00, ohne dass der Spread dadurch die bessere Strategie wäre.
 
 ## Risiken und Grenzen
 
@@ -222,6 +249,7 @@ aktualisiert: 2026-12-01
 - Für die Kehrwert-der-Volatilität-Gewichtung müssen Lookback-Intervall und Messfrequenz festgelegt werden. Das führt Data-Snooping-Bias ein. Weil Volatilität und Korrelation instabil und nichtstationär sind, kommt Schätzrisiko und mögliche Portfolioinstabilität hinzu.
 - Die Rendite je investiertem Dollar sinkt, wenn das verwaltete Vermögen steigt, vor allem weil gute Anlageideen knapp sind.
 - Für große Verwalter fallen dadurch Tausende kleinere Firmen unabhängig vom einzelnen Wert aus der Anlageprüfung.
+- Anpassungen, die nur den Theoretical Edge erhöhen, vergrößern die Position. Aus 20 verkauften 95/105-Strangles werden im Beispiel 48 Puts mal 31 Calls. Ein neues Konto soll solche vergrößernden Anpassungen vermeiden. Irgendwann muss die Größe sinken, auch wenn dabei Edge aufgegeben wird, oder die Anpassung erfolgt im Basiswert.
 
 ## Beispiele
 
@@ -244,6 +272,10 @@ aktualisiert: 2026-12-01
 - Ein thematischer Trade ist der Short in zehnjährigen japanischen Staatsanleihen. Die Schuldenquote Japans ist nicht nachhaltig, und die Demografie arbeitet dagegen. Die Trader bekamen zuletzt recht, verloren aber jahrelang, weil die Anleihen stiegen und die Shorts zusätzlich Short Carry waren.
 - Selbst nachdem Shinzō Abe gewählt wurde und ein höheres Inflationsziel ankündigte, stiegen die zehnjährigen JGBs zunächst noch.
 - Wer in den zehn Jahren davor Gold long war, hat deutlich besser abgeschnitten als der Markt.
+- Der delta-neutrale Call-Ratio kauft einen Juni-100-Call mit Delta 56 und verkauft zwei Juni-110-Calls mit Delta 28. Die bullische Größe kauft zwei und verkauft drei, Gesamtdelta plus 28. Der delta-neutrale Backspread kauft zwei Juni-110-Calls und verkauft einen Juni-100-Call. Die bullische Größe kauft drei und verkauft einen, ebenfalls Delta plus 28. Basis 101, zehn Wochen, Volatilität 30 Prozent, Zins 0.
+- Diagonale Spreads werden oft eins zu eins gehandelt, eine langfristige Option je kurzfristiger. Sie können mit ungleicher Zahl langer und kurzer Kontrakte im Verhältnis gestellt werden.
+- Bei einer Volatilitätsschätzung von 25 Prozent und einem 2-mal-1-Ratio-Spread mit impliziter Volatilität 23 Prozent, also nur zwei Prozentpunkten Fehlermarge, bleibt die Größe klein, etwa zehnmal, also 20 mal 10. Hat derselbe Spread eine implizite Volatilität von 18 Prozent, sieben Punkte Marge, und ist eine so niedrige Volatilität extrem selten, kann die Größe auf etwa 100 mal 50 steigen.
+- Der Butterfly braucht für einen vergleichbaren Edge die Größe 100 mal 200 mal 100. Tragen die Mai-46-, 48- und 50-Puts diese Größe nicht, ist das Gewinnziel so nicht erreichbar; mit der Größe werden die Preise ungünstiger, und beim Retail-Kunden steigen die Transaktionskosten.
 
 ## Unterschiedliche Quellenpositionen
 

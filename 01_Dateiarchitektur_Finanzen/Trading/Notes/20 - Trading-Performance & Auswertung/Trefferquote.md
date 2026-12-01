@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Trefferquote
@@ -85,6 +85,9 @@ aktualisiert: 2026-11-05
 - Trendhandel akzeptiert eine relativ niedrige Trefferquote für einen relativ hohen Profit Factor.
 - Sind die Indikatoren tatsächlich prädiktiv, hat kurzfristiger Handel eine höhere Trefferquote.
 - Auch bei relativ hoher Trefferquote und hohem Profit Factor streuen die Equity-Kurven einer Strategie erheblich.
+- Bei sorgfältig gewählten Expiration Straddles tritt in der großen Mehrheit der Fälle kein Gap ein. Im einzelnen Fall ist ein Verlust wahrscheinlicher als ein Gewinn.
+- Eine Roulette-Zahl trifft im Mittel nur 1 von 38 Mal, also 37 Verluste auf einen Gewinn. Liegt der Einsatz unter dem theoretischen Wert von 95 Cent, selbst bei 50 Cent, bleibt das Spiel langfristig vorteilhaft, weil der eine Gewinn die kleinen Verluste überwiegt. Dieselbe Häufigkeitsstruktur trägt der Text auf billige Expiration Straddles über.
+- Weil Verluste häufiger sind als Gewinne, wird nur ein Betrag eingesetzt, dessen Verlust verkraftbar ist. Die Rechnung setzt voraus, dass der Händler im Geschäft bleibt.
 
 ## Funktionsweise
 

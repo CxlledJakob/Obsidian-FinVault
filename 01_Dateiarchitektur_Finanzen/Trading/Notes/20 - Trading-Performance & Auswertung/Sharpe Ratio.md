@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Sharpe Ratio
@@ -23,6 +23,7 @@ aktualisiert: 2026-11-29
 - Die Sharpe Ratio einer Handelstrajektorie ist die über die Horizonte summierte erwartete Überschussrendite nach Transaktionskosten, geteilt durch die Wurzel der summierten quadratischen Formen ω′h Vh ωh.
 - Die Sharpe Ratio ist die annualisierte durchschnittliche Rendite über dem risikofreien Satz, zum Beispiel 90-Tage-Schatzwechseln, geteilt durch die Standardabweichung der Renditen auf annualisierter Basis.
 - Die Sharpe Ratio ist die Überschussrendite geteilt durch die Standardabweichung dieser Rendite, also die Belohnung je Risikoeinheit: (Rendite minus risikofreie Rendite) geteilt durch die Standardabweichung der Rendite.
+- Den Tausch von Rendite und Volatilität drückt die Sharpe Ratio aus, die William Sharpe 1966 vorschlug: durchschnittliche Rendite geteilt durch die Standardabweichung der Renditen. Je größer die Ratio, desto günstiger der Tausch von Risiko, gemessen als Volatilität, und Ertrag.
 
 ## Kernaussagen
 
@@ -146,6 +147,10 @@ aktualisiert: 2026-11-29
 - Risk Parity hat über die Zeit bessere Renditen gegenüber einer Assetklasse gezeigt als Standardallokationen.
 - Backtests einer Ausweitung über Aktien und Festzins hinaus, mit dynamischer Positionsverschiebung und fester Volatilität, können die Sharpe Ratios maximieren.
 - Das Ziel beim Aufbau der systematischen Strategie ist die höchste Sharpe Ratio bei kontrolliertem Drawdown.
+- Die Renditen für die Sharpe Ratio werden manchmal als Überschuss über eine Benchmark ausgedrückt, etwa ein risikofreies Treasury-Papier.
+- Portfoliomanager 1 hat die Jahresrenditen plus 19, minus 14, plus 27, minus 9 und plus 22 Prozent. Durchschnitt plus 9 Prozent, Fünfjahresergebnis plus 44,29 Prozent, Standardabweichung plus 17,01 Prozent, Sharpe Ratio 0,5291.
+- Portfoliomanager 4 erzielt in jedem der fünf Jahre genau plus 8 Prozent. Er hat den niedrigsten Durchschnitt und mit plus 46,93 Prozent das höchste Fünfjahresergebnis, bei einer Standardabweichung von 0. Die Tabelle weist für ihn keine Sharpe Ratio aus.
+- Manager 3 hat die höchste Durchschnittsrendite und das schwächste Fünfjahresergebnis. Manager 1 liegt mit plus 44,29 Prozent um 11 Prozent über den plus 33,20 Prozent von Manager 3. Die höhere Volatilität drückte die Gesamtrendite.
 
 ## Funktionsweise
 
@@ -171,6 +176,7 @@ aktualisiert: 2026-11-29
 - Bei reinen Intraday-Positionen sind die Finanzierungskosten null. Bei einem dollarneutralen Long-Short-Aktienportfolio liegen sie nahe null, auch wenn der Habenzins meist etwas unter dem Betrag des Sollzinses liegt.
 - Bei Futures sind die Finanzierungskosten null, weil es Kontrakte und keine zu finanzierenden Assets sind. Die Margin wird nicht abgezogen, weil das Cash auf dem Konto Zinsen trägt.
 - Bei Kreuzkursen sind sie null, sobald der Rollover in die Rendite eingeht, als log(1 + Zins der Basis) minus log(1 + Zins der Kurswährung) zusätzlich zur Log-Preisänderung.
+- Das Fünfjahresergebnis ist das Produkt der Jahresfaktoren. Bei Manager 1 ist 1,19 mal 0,86 mal 1,27 mal 0,91 mal 1,22 gleich 1,4429. Bei Manager 2 ist 1,25 mal 0,80 mal 0,77 mal 1,44 mal 1,24 gleich 1,3749. Bei Manager 3 ist 1,35 mal 1,15 mal 0,65 mal 1,65 mal 0,80 gleich 1,3320.
 
 ## Voraussetzungen
 

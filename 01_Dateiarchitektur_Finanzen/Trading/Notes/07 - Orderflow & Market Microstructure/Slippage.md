@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-01
 ---
 
 # Slippage
@@ -28,6 +28,12 @@ aktualisiert: 2026-11-01
 - Strategien scheitern oft an falschen Annahmen über Ausführungskosten.
 - Slippage geht zusammen mit den Brokergebühren in die Dollar-Performance und in die Rendite auf die Ausführungskosten ein.
 - Die Rendite auf die Ausführungskosten soll ein großes Vielfaches sein, sodass die Strategie eine schlechtere Ausführung übersteht.
+- Die marktweise Auflösung einer am Geld liegenden Conversion oder Reversal zwingt dazu, jeden Kontrakt ungünstig zu handeln, zum Offer zu kaufen oder zum Bid zu verkaufen, und führt wahrscheinlich zu einem Verlust. Oft lässt sich die Position auf einmal zu einem fairen Preis gegen eine Gegenseite mit dem entgegengesetzten Pin-Risiko kreuzen, zu Even Money.
+- Beinweises Ausführen birgt immer das Risiko einer adversen Preisänderung vor dem Abschluss. Wer zuerst Puts und den Basiswert kauft, kann den Call nicht mehr profitabel verkaufen, wenn die Callpreise fallen. Auch ein Börsenprofi kann Call-Kauf und Put-Verkauf für eine günstige synthetische Long-Position halten und den Basiswert danach billiger vorfinden als erwartet.
+- Der Arbitragegewinn von 0,25 aus dem Unterschied 3,75 gegen 4,00 gilt nur, wenn Transaktionskosten ignoriert werden und alle Geschäfte wirklich zu diesen Preisen zustande kommen.
+- Die synthetischen Futurespreise bei geschlossenem Future streuen von 133,20 bis 133,30, möglicherweise weil die Notierungen den Bid-Ask-Spread nicht abbilden oder nicht zeitgleich sind. Wäre der Future noch offen, läge er wahrscheinlich in dieser Spanne, und ein synthetischer Kauf oder Verkauf ist innerhalb dieser Spanne zu erwarten.
+- Kann eine Firma kurzfristiges Geld nur über den Verkauf von Boxen aufnehmen, muss sie die Boxen wahrscheinlich unter dem theoretischen Wert verkaufen. Das erhöht die Kreditkosten. Margin und Transaktionskosten erhöhen sie weiter.
+- Eine fehlbewertete Conversion oder Reversal ist klein und sehr kurzlebig. Daraus profitiert wahrscheinlich nur ein Berufshändler mit niedrigen Transaktionskosten und sofortigem Marktzugang.
 
 ## Funktionsweise
 

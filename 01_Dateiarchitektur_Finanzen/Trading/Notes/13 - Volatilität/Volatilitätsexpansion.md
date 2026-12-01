@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-01
 ---
 
 # Volatilitätsexpansion
@@ -22,6 +22,9 @@ aktualisiert: 2026-10-30
 ## Kernaussagen
 
 - Nach Jahren unter dem historischen Volatilitätsdurchschnitt stieg die Volatilität mit dem Bruch schnell an.
+- Steigt die Volatilität und fällt die hohe Schwankung in die Phase des größten Gammas, hebt das einen langen am Geld liegenden Straddle über den Black-Scholes-Wert. Nahe dem Verfall ist das Gamma am Geld am höchsten; im steigenden Szenario bei 28 Prozent über 80 Tage wird der 100-Straddle in der Hedge-Simulation 12,82 wert gegen 10,46 nach Black-Scholes.
+- Bei aus dem Geld liegenden Optionen liegt das größte Gamma früh in der Laufzeit. Steigende Volatilität macht den 80-Put 0,05 und den 120-Call 0,14 wert, weniger als die Black-Scholes-Werte 0,21 und 0,54.
+- Liegt der Basiswert überwiegend zwischen 95 und 105, sind die Strikes 95, 100 und 105 im Szenario steigender Volatilität mehr wert als nach Black-Scholes. Strikes unter 90 oder über 110 sind dann weniger wert.
 
 ## Funktionsweise
 

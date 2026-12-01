@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Erwartungswert pro Trade
@@ -22,6 +22,11 @@ aktualisiert: 2026-11-29
 
 ## Kernaussagen
 
+- Bei Expiration Straddles ist im einzelnen Fall ein Verlust wahrscheinlicher als ein Gewinn, weil meist kein Gap eintritt. Entscheidend ist nicht das Ergebnis eines Trades, sondern was langfristig geschieht.
+- Die Roulette-Analogie: eine Zahl gewinnt im Mittel nur 1 von 38 Mal. Liegt der theoretische Wert bei 95 Cent und der Einsatz darunter, ist der langfristige Erwartungswert positiv. Selbst bei 50 Cent verliert man 37 von 38 Mal, und der eine Gewinn überwiegt die kleinen Verluste. Dieselbe Rechnung gilt für billige am Geld liegende Straddles nahe dem Verfall.
+- Der Händler kann mehrere Verluste hintereinander sehen. Wenn die Bedingungen stimmen, sollen Gaps oder starke Volatilitätsanstiege langfristig oft genug auftreten, damit die Strategie profitabel wird.
+- Weil Verluste häufiger sind als Gewinne, wird nur ein Betrag eingesetzt, dessen Verlust verkraftbar ist. Die Überlegung setzt voraus, dass der Händler den Verlust tragen kann und im Geschäft bleibt.
+- Beispiel mit drei Tagen Restlaufzeit: Black-Scholes setzt einen am Geld liegenden Call auf 0,75. Handelt er bei 0,65, liegt er unter dem Modellwert und ist nach dem Text wahrscheinlich zusätzlich unter dem realen Wert, weil das Modell Gaps nicht kennt.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Historische Volatilität
@@ -19,6 +19,7 @@ aktualisiert: 2026-11-29
 ## Kurzdefinition
 
 - Chang und Osler definieren die Volatilität V eines Marktes als die Standardabweichung der täglichen prozentualen Preisänderungen über die jüngsten 100 Handelstage.
+- Volatilität ist mathematisch eine Standardabweichung, in Prozent, über ein Jahr.
 
 ## Kernaussagen
 
@@ -73,6 +74,37 @@ aktualisiert: 2026-11-29
 - Diese Standardfehler sind wahrscheinlich zu niedrig, weil sie unkorrelierte Jahresrenditen unterstellen. Empirisch sind Renditen über die Zeit korreliert, der Standardfehler also größer.
 - Tabelle 7.4, Dimson, Marsh und Staunton, Credit Suisse Global Investment Returns Sourcebook 2011, 1970 bis 2010, Aktien minus langfristige Staatsanleihen, geometrisches Mittel, arithmetisches Mittel, Standardfehler und Standardabweichung in Prozent: Australien 5,9, 7,8, 1,9, 19,8; Belgien 2,5, 4,9, 2,0, 21,4; Kanada 3,7, 5,3, 1,7, 18,2; Dänemark 2,0, 3,4, 1,6, 17,2; Finnland 5,6, 9,2, 2,9, 30,3; Frankreich 3,2, 5,6, 2,2, 22,9; Deutschland 5,4, 8,8, 2,7, 28,4; Irland 2,9, 4,9, 1,9, 19,8; Italien 3,7, 7,2, 2,8, 29,6; Japan 5,0, 9,1, 3,1, 32,8; Niederlande 3,5, 5,8, 2,1, 22,2; Neuseeland 3,8, 5,4, 1,7, 18,1; Norwegen 2,5, 5,5, 2,7, 28,0; Südafrika 5,5, 7,2, 1,9, 19,6; Spanien 2,3, 4,3, 2,0, 20,8; Schweden 3,8, 6,1, 2,1, 22,3; Schweiz 2,1, 3,6, 1,7, 17,6; Großbritannien 3,9, 5,2, 1,6, 17,0; USA 4,4, 6,4, 1,9, 20,5; Welt ohne USA 3,8, 5,0, 1,5, 15,5; Welt 3,8, 5,0, 1,5, 15,5.
 - Der Standardfehler jeder Schätzung in Tabelle 7.4 ist hoch, obwohl der Zeitraum sehr lang ist. In Schwellenländer-Aktienmärkten mit kurzer Historie und sehr großen jährlichen Standardabweichungen ist das Rauschen noch größer.
+- Die historische realisierte Volatilität ist die realisierte Volatilität der Vergangenheit. Sie ist der übliche Start für die Schätzung der künftigen realisierten Volatilität, die in das Preismodell gehört.
+- Lag die Volatilität eines Kontrakts über zehn Jahre nie unter 10 und nie über 30 Prozent, ist eine Schätzung von 5 oder 40 Prozent ohne außergewöhnliche Umstände kaum sinnvoll. Die Spanne von 10 bis 30 Prozent bleibt weit. Die Historie ist ein Start, keine Grenze des Möglichen.
+- Die gebräuchlichste Rechnung bei börsengehandelten Kontrakten nimmt Settlement-zu-Settlement-Änderungen. Eine tägliche Standardabweichung von 1,04 Dollar meint 1,04 Dollar vom Settlement eines Tages zum Settlement des nächsten. Die High-Low- oder Open-Close-Spanne kann größer oder kleiner sein.
+- Tägliche Intervalle bei börsengehandelten Kontrakten zählen in der Regel nur Geschäftstage, weil nur dann Kurse sich ändern. Bei fünf Handelstagen je Woche deckt eine 50-Tage-Volatilität etwa zehn Wochen ab.
+- Die 250-Tage-Volatilität, die 52-Wochen-Volatilität und die 12-Monats-Volatilität decken je etwa ein Jahr ab, gerechnet aus täglichen, wöchentlichen und monatlichen Änderungen. Bei den meisten Underlyings ändert das Intervall das Ergebnis nicht stark. Große Tagesbewegungen bei unveränderter Woche sind die Ausnahme.
+- Die 250-Tage-Volatilität des S&P 500 von 2003 bis 2012, gerechnet aus täglichen, wöchentlichen und vierwöchentlichen Änderungen, ergibt keine identischen Graphen, aber ähnliche Verläufe. Es gibt keinen klaren Beleg, dass ein Intervall durchgängig höhere oder niedrigere Volatilität liefert.
+- Fünf Tage sind eine sehr kleine Stichprobe, analog zu fünf Münzwürfen. Händler wollen vor drastischen Schlüssen über die Volatilität eher 20, 50 oder 100 Tage sehen. Eine Feiertagswoche kann eine ruhige Stichprobe erklären, ohne dass die bisherige Volatilitätsschätzung falsch wird.
+- Wenn der Handel stetig ist oder kein klares tägliches Settlement existiert, nennt Natenberg als andere Schätzer Parkinson 1980, Garman und Klass 1980 und Beckers 1983.
+- Beim Gold war in den dreieinhalb Jahren bis Juli 2012 eine Änderung der Acht-Wochen-Historie, gerechnet über 40 Handelstage, um 4 Prozentpunkte nichts Ungewöhnliches.
+- Unter den Eingaben eines theoretischen Optionsmodells ist nur die Volatilität nicht direkt am Markt beobachtbar. Liegt eine Datenbank historischer Kursänderungen der Aktie vor, lässt sich daraus eine Schätzung der Volatilität bilden.
+- Im Black-Scholes-Modell ist diese Volatilität die jährliche Standardabweichung des Aktienkurses in Prozent. Einmal gewählt, bleibt sie über die Laufzeit der Option konstant.
+- Weil die realisierte Volatilität über die Laufzeit einer Option Änderungen der impliziten Volatilität schließlich dominiert, beginnt eine Prognose der künftigen realisierten Volatilität oft bei der historischen Volatilität.
+- Historische Volatilität soll meist eine künftige Volatilität schätzen und wird deshalb meist mit der Stichproben-Standardabweichung berechnet, also mit dem Nenner n minus 1 statt n.
+- Ist die gesamte Grundgesamtheit bekannt, teilt die Populations-Standardabweichung durch n. Eine Stichprobe aus einer größeren Grundgesamtheit verfehlt eher extreme Punkte, deshalb wäre die Schätzung der Streuung der Grundgesamtheit zu niedrig. Der kleinere Nenner n minus 1 vergrößert die Schätzung.
+- Die Datenpunkte sind Preisrenditen, entweder die prozentuale Änderung, neuer Preis minus alter Preis geteilt durch den alten Preis, oder häufiger die logarithmische Änderung, der Logarithmus des neuen Preises durch den alten.
+- Die Periodenlänge darf beliebig sein. Bei börsengehandelten Kontrakten beruhen die Renditen gewöhnlich auf der Änderung von einem Tagessettlement zum nächsten.
+- Die meisten Berechnungen der historischen Volatilität setzen den Mittelwert der Preisrenditen auf null, unabhängig vom tatsächlichen Mittelwert.
+- Zwei Tagescharts über 80 Handelstage können dieselbe Close-to-Close-Volatilität von 28 Prozent haben und trotzdem Spiegelbilder sein: einmal fallen die Schwankungen, einmal steigen sie. Ein Preismodell rechnet in beiden Fällen mit denselben 28 Prozent.
+- Anfangs- und Endpreis liegen in beiden Charts bei 100. Für die Rechnung werden 80 Kalendertage bis zum Verfall angesetzt und jeder Tag als Handelstag gezählt, also ohne Wochenenden und Feiertage.
+- Über lange Zeiträume liegt die durchschnittliche historische Volatilität eines Basiswerts fast immer unter der durchschnittlichen impliziten Volatilität desselben Marktes.
+- Der FTSE 100 kann über die 13 Wochen vom 16. März 2012 bis zum Juni-Verfall nur eine Volatilität haben. Sie lässt sich erst im Rückblick als historische Volatilität über dieses Fenster berechnen und ist vorher unbekannt.
+- Die Histogramme täglicher prozentualer Preisänderungen von Januar 2003 bis Dezember 2012 weisen als Volatilität 20,81 Prozent für den S&P 500, 35,67 Prozent für Rohöl, 10,52 Prozent für den Euro gegen den Dollar und 5,81 Prozent für den Bund aus.
+- Über die zehn Jahre 2003 bis 2012 erreichte die 50-Tage-Volatilität des VIX gelegentlich Höhen von fast 200 Prozent und fiel selten unter 50 Prozent. Abgebildet sind die 50- und die 250-Tage-Volatilität.
+- Der VIX kann sich über kurze Zeiträume verdoppeln oder verdreifachen. VIX-Futures sind weniger volatil als der Index, weil sich Futurepreise langsamer ändern als der Indexpreis.
+- Die 50-Tage-Volatilität des Frontmonats liegt selten so hoch wie die des Index. Die rückwärtigen Monate werden fortschreitend weniger volatil, im Einklang mit der zusammenlaufenden Termstruktur.
+- Im Vergleich der 30-Tage-Preisänderung des S&P 500 mit der realisierten Volatilität derselben 30 Tage, Stichprobe 2003 bis 2012, liegen mehr Hochvolatilitätsfälle links der Nulllinie und mehr Niedrigvolatilitätsfälle rechts. Die Korrelation beträgt minus 0,3895.
+- Ein theoretischer Händler, der dynamisch absichert, sollte seine Erwartung an die VIX-Volatilität an die historische Volatilität des absichernden Futures knüpfen, nicht an die des Index.
+- Volatilität wird gewöhnlich als Stichprobenstandardabweichung berechnet, und es ist üblich, einen Mittelwert von null anzunehmen.
+- Volatilität ist eine stetig verzinste Rendite; Exponential- und Logarithmusfunktion werden deshalb für gleichartige Rechnungen benutzt.
+- Die geschätzte Standardabweichung ist stets größer als die Populationsstandardabweichung.
+- Zwischen der Rechnung mit dem tatsächlichen Mittelwert und mit Mittelwert null besteht nur ein sehr kleiner Unterschied.
 
 ## Funktionsweise
 
@@ -86,12 +118,26 @@ aktualisiert: 2026-11-29
 - Die ins Black-Scholes-Modell eingegebene Varianz muss eine annualisierte Varianz sein.
 - Die relative Standardabweichung eines Landes ist seine Aktienstandardabweichung geteilt durch die der USA und skaliert die US-Prämie zur gesamten Länderaktienprämie. Indonesien 35 Prozent gegen USA 20 Prozent, bei 4,31 Prozent US-Prämie, ergibt 7,54 Prozent.
 - Für den gemischten Länderaufschlag wird die Aktienvolatilität an der Volatilität der Staatsanleihe gemessen. Brasilien: 17,65 Prozent Aktien gegen 7,32 Prozent dollardenominierte Anleihe.
+- Historische Volatilität wird meist als Stichprobenstandardabweichung gerechnet, Nenner n minus 1, weil sie eine künftige Volatilität schätzen soll.
+- Kennt man die ganze Population, teilt man durch n. Eine begrenzte Stichprobe verfehlt eher extreme Punkte und unterschätzt die Standardabweichung; der Nenner n minus 1 hebt die Schätzung an.
+- Die Datenpunkte sind Preisrenditen, entweder die prozentuale Änderung (p_n minus p_{n-1}) geteilt durch p_{n-1} oder, häufiger, der logarithmische Zuwachs ln(p_n durch p_{n-1}).
+- Bei börsengehandelten Kontrakten ist die Rendite meist die Änderung von einem Tagessettlement zum nächsten. Die Periode darf jede Länge haben.
+- Steigt ein Kontrakt zehn Tage hintereinander um je 1 Prozent, ist die Volatilität über diese Spanne 0, weil die Änderung nie von ihrem Mittel abwich.
+- Die meisten Rechnungen setzen dieses Mittel μ trotzdem auf 0, unabhängig vom tatsächlichen Mittel.
+- Weil Volatilität immer auf Jahresbasis quotiert wird, wird die Standardabweichung mit der Wurzel aus der Zahl der Perioden im Jahr multipliziert. Für 365 Tage ist der Faktor näherungsweise 19,1.
+- Bei Mittelwert null ist x_i = ln(p_n/p_{n−1}), der natürliche Logarithmus des aktuellen Preises geteilt durch den vorherigen Preis, und t das Zeitintervall in Jahren zwischen den Preisänderungen. Die geschätzte annualisierte Volatilität ist die Stichprobenstandardabweichung dieser x_i mit Teiler n − 1, annualisiert durch Teilen durch die Wurzel aus t.
+- Zur Annualisierung wird durch die Wurzel aus t geteilt. Im Beispiel liegen die Preisänderungen im Abstand von sieben Tagen, also t = 7/365, und geteilt wird durch die Wurzel aus 7/365.
+- Die gezeigte Beispielrechnung ist die Populationsstandardabweichung: geteilt wird durch n statt durch n − 1, und sie benutzt den tatsächlichen Mittelwert der Preisänderungen.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Für sehr lange Optionen ist die langfristige mittlere Volatilität die vernünftigste Prognose, weil die Rückkehr zum Mittel kurze Schwankungen entwertet. Die Gewichte hängen von der Restlaufzeit ab.
+- Überlappende Fenster bilden keine echte Zeitreihe: die 52-Wochen-Volatilität überdeckt 26, 12 und 6 Wochen. Die zugrunde liegenden Renditen sind eine echte Zeitreihe, auf die sich ein Zeitreihenmodell anwenden lässt.
+- Eine Preisspanne von n Standardabweichungen reicht von F mal e hoch (−nσ√t) bis F mal e hoch (nσ√t). F ist ein Forwardpreis nach der Zeit t, t die Zeit bis zum Verfall in Jahren und σ die jährliche Volatilität oder Standardabweichung.
+- Die Zahl der Standardabweichungen bis zum Ausübungspreis X ist ln(X/F) geteilt durch σ√t.
 
 ## Regeln und Kriterien
 
@@ -99,6 +145,12 @@ aktualisiert: 2026-11-29
 - Eine Schwellenmenge, die für ein Instrument gut ist, muss für ein anderes nicht gut sein, weil die Instrumente unterschiedliche Volatilität haben.
 - Die Kopplung der Schwellen an V erlaubt, den Schulter-Kopf-Schulter-Algorithmus über Märkte mit verschiedener Volatilität zu verallgemeinern.
 - Die Tauglichkeit der gewählten Koeffizienten wurde durch Sichtprüfung von Charts durch Praktiker der Technischen Analyse bestätigt, die übereinstimmten, dass die zehn Filter Schulter-Kopf-Schulter-Muster vernünftig erkennen.
+- Üblich ist ein Handelsjahr von 250 bis 260 Tagen ohne Wochenenden und Feiertage.
+- Mit allen 365 Tagen und der Preisänderung 0 an handelsfreien Tagen lassen sich Produkte an Börsen mit verschiedenen Handelskalendern vergleichen.
+- Die beiden Kalender ergeben leicht verschiedene Werte. Dient die historische Volatilität nur als Anhalt für die künftige realisierte Volatilität, sind die Unterschiede kaum bedeutsam.
+- Ist ein Kontrakt von Tag zu Tag volatil, ist er ebenso von Woche zu Woche und von Monat zu Monat volatil. Tagesrenditen werden vor allem genutzt, weil mehr Punkte die Schätzung glätten und genauer machen.
+- Für die meisten Händler ändert die Methodenwahl wenig, weil die Ergebnisse sich kaum unterscheiden. Die Interpretation zählt mehr als die genaue Rechenart.
+- Ist der Basiswert eine Aktie, sollen die Renditen x_i theoretisch den Forwardpreis von p_{n−1} über die jeweilige Periode abbilden. Außer bei sehr hohen Zinsen oder einer Dividende ändert der tatsächliche Preis statt des Forwardpreises das Ergebnis kaum.
 
 ## Risiken und Grenzen
 
@@ -122,6 +174,15 @@ aktualisiert: 2026-11-29
 - AT&T, 6. März 2001: die annualisierte Standardabweichung der Log-Aktienkurse aus vergangenen Kursen wird auf 60 Prozent geschätzt.
 - Avatek, März 2001: die Standardabweichung der ln(Aktienkurse) beträgt 93 Prozent.
 - Im Aufgabenbeispiel Microsoft beträgt die Standardabweichung der ln(Aktienkurse) auf Basis historischer Daten 30 Prozent, bei Merck 20 Prozent, bei Go Video 60 Prozent und beim NYSE Composite Index 15 Prozent.
+- Steigt ein Kontrakt an zehn aufeinanderfolgenden Tagen jeden Tag um 1 Prozent, ist seine Volatilität über diese zehn Tage null, weil die Änderung nie vom Mittelwert abweicht. Für die meisten Händler fühlt sich das falsch an, die Berechnung mit dem tatsächlichen Mittelwert ergibt trotzdem null.
+- In Abbildung 20-1 sind die Dreimonatsvolatilitäten des S&P 500 von 2001 bis 2010 aus nur Handelstagen, etwa 252 im Jahr, und aus allen 365 Tagen kaum zu unterscheiden.
+- In Abbildung 20-2 schwankt die Dreimonatsvolatilität von Gold 2001 bis 2010 aus Wochenrenditen etwas stärker als aus Tagesrenditen, bei 13 statt 91 Punkten.
+- Aus 28, 22, 19 und 18 Prozent über 6, 12, 26 und 52 Wochen ergibt gleiches Gewicht 21,75 Prozent.
+- Gewichte von 40 Prozent auf sechs Wochen und je 20 Prozent auf die drei längeren Fenster ergeben 23,0 Prozent. Die regressive Staffel 40, 30, 20 und 10 Prozent ergibt 23,4 Prozent.
+- Für fünf Monate, näher an 26 Wochen, ergeben die Gewichte 15, 25, 35 und 25 Prozent auf 28, 22, 19 und 18 Prozent die Prognose 20,85 Prozent.
+- Für drei Monate, größtes Gewicht auf zwölf Wochen, ergeben 25, 35, 25 und 15 Prozent die Prognose 22,15 Prozent.
+- Für das Aktienoptionsbeispiel ergeben sich als annualisierte Volatilität: Populationsstandardabweichung mit tatsächlichem Mittelwert 37,62 Prozent, mit Mittelwert null 37,88 Prozent, geschätzte Standardabweichung mit tatsächlichem Mittelwert 39,65 Prozent und mit Mittelwert null 39,93 Prozent.
+- Die Beispielrechnung ist (0,027140/10) geteilt durch die Wurzel aus 7/365 = 0,052096/0,138485 = 0,3762, also 37,62 Prozent. Die Summe der quadrierten Abweichungen ist 0,027140 bei zehn Renditen.
 
 ## Unterschiedliche Quellenpositionen
 

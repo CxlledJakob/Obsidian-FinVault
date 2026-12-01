@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/13 - Volatilität/13 - Volatilität|13 - Volatilität]]"
 weitere_hauptthemen: []
 unterthema: "Optionsvolatilität"
@@ -10,28 +10,45 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-01
 ---
 
 # Forward Volatility
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Die Forward-Volatilität ist die Volatilität, die der Markt zwischen dem Verfall der kurzen Option bei t1 und dem Verfall der langen Option bei t2 impliziert.
 
 ## Kernaussagen
 
+- Aus der Diskussion der Forward Volatility folgt, dass die Varianz proportional zur Zeit ist: Ist die Varianz über den Zeitraum t1 gleich σ1² und die Varianz über einen anschließenden Zeitraum t2 gleich σ2², ist die Varianz über beide Zeiträume zusammen (σ1² mal t1 plus σ2² mal t2) geteilt durch (t1 plus t2).
+- Weil die Varianz proportional zur Zeit ist, lassen sich Varianzkontrakte über aufeinanderfolgende Zeiträume kombinieren, auch wenn die Zeiträume ungleich lang sind.
+- Der VIX ist eine theoretische 30-Tage-Implizite. Sein Wert wird aus Optionsstrips in den zwei Monatsverfällen gebildet, die 30 Tage einklammern. Die Strips werden danach gewichtet, wie nah ihr Verfall an 30 Tagen liegt.
+- Gehandelte Kontrakte auf den VIX verfallen typischerweise 30 Tage vor dem Verfall der Optionen, aus denen die VIX-Werte gerechnet werden, gewöhnlich am dritten Mittwoch des Vormonats. Der Januar-VIX verfällt 30 Tage vor den Februar-SPX-Optionen, der Februar-VIX 30 Tage vor den März-SPX-Optionen, und so weiter.
+- Liegen genau 30 Tage bis zum Verfall der SPX-Optionen, bestimmt allein der Verfallsmonat dieser SPX-Optionen den Wert des VIX am Verfall.
+- Im ursprünglichen VIX wurden die zwei nahen Verfälle nach ihrer Nähe zu 30 Tagen gewichtet. Bei Restlaufzeiten von 14 und 42 Tagen ist das Gewicht (30 minus 14) durch 28 für den ferneren und (42 minus 30) durch 28 für den näheren Monat.
 
 ## Funktionsweise
 
+- Sie entspricht einem Forward-Zins: welcher Satz zwischen zwei Fälligkeiten gelten muss, damit keine Arbitrage bleibt.
+- Zinsen sind proportional zur Zeit, Volatilität zur Quadratwurzel der Zeit.
+- Die Rechnung folgt daraus, dass die Varianz direkt proportional zur Zeit ist: die Forward-Varianz mal (t2 minus t1) ist gleich der langen Varianz mal t2 abzüglich der kurzen Varianz mal t1.
+- Die Beziehung lässt sich auf beliebig viele aufeinanderfolgende Zeitstücke erweitern. Die Volatilität von t0 bis tn setzt sich aus den zeitgewichteten Forward-Varianzen zusammen.
+- Der Graph der Forward-Volatilitäten hat dieselbe Grundform wie der Graph der Kalenderspread-Impliziten. Beide heben die Fehlbepreisung einzelner Verfallmonate hervor.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Die Implizite eines Kalenderspreads ist die eine Volatilität, die auf beide Monate angewandt den Spreadwert gleich dem Marktpreis macht.
+- Sie dient dem Vergleich der Monate untereinander, nicht der Frage, ob die implizite des ganzen Komplexes zu hoch oder zu tief ist.
+- Bei abwärts geneigter Termstruktur liegen alle Kalenderspread-Impliziten unter der Kurve, bei aufwärts geneigter darüber.
+- Liegen alle Impliziten auf der Best-Fit-Linie, ist die Kurve glatt und kein Kalenderspread offensichtlich fehlbewertet.
+- Für einen am Geld liegenden Spread schätzt man die Implizite näherungsweise als Spreadpreis geteilt durch Spread-Vega, also (O2 minus O1) geteilt durch (V2 minus V1), weil das Vega am Geld gegenüber der Volatilität relativ konstant ist.
+- Die Näherung ist wegen Rundung und der leichten Vega-Änderung ungenau, taugt aber zur schnellen Einordnung.
+- Settlementpreise müssen den handelbaren Markt nicht treffen. Wer sie als Signal nimmt, kann die Option dort nicht handeln können.
 
 ## Regeln und Kriterien
 
@@ -41,6 +58,12 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Am 5. Februar 2010, EuroStoxx 50 am Geld, Basis 100, ohne Zins: Februar 14 Tage, 29,61 Prozent, Call 2,31, Vega 0,078; März 42 Tage, 28,06 Prozent, Call 3,80, Vega 0,135. Der Spread kostet 1,49 und hat die Implizite 25,94 Prozent bei einem Spread-Vega von 0,057.
+- Dieselbe gemeinsame Volatilität muss unter 28,06 Prozent liegen, weil der März dort fair wäre, der Februar aber zu teuer, und der Spread sonst mehr als 1,49 wert wäre.
+- Die weiteren Spread-Impliziten desselben Tages sind März/April 24,02 Prozent bei Preis 0,94, April/Juni 21,50 bei 1,41, Juni/September 23,28 bei 1,67, September/Dezember 22,70 bei 1,32, Dezember/Juni 2011 21,13 bei 1,99 und Juni/Dezember 2011 22,67 Prozent bei 1,76.
+- Juni 2010 mit 25,61 Prozent lag unter der Best-Fit-Linie und war gegenüber nahen Verfällen unterbewertet. September mit 25,08 und Dezember mit 24,71 Prozent lagen darüber, September war deutlich überbewertet.
+- Kauf des April/Juni-Kalenderspreads und Verkauf des Juni/September-Kalenderspreads ergeben zusammen einen Time Butterfly.
+- Ist die annualisierte Volatilität über zwei Monate 25 und über den folgenden Monat 22, beträgt die annualisierte Varianz über die gesamten drei Monate [(2/12) mal 625 plus (1/12) mal 484] geteilt durch (3/12) gleich 578.
 
 ## Unterschiedliche Quellenpositionen
 

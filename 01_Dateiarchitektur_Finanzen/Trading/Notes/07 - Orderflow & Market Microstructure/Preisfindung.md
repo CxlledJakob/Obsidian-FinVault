@@ -66,6 +66,16 @@ aktualisiert: 2026-12-01
 - Eine Liquidation legt offen, ob Aktien Papierstücke sind, die endlos hin und her gehandelt werden, oder anteilige Rechte an Unternehmen. Sie kehrt den Eigentümern die Barerlöse des Verkaufs an den Meistbietenden aus und zwingt unter- oder überbewertete Kurse auf den inneren Wert.
 - Das Votum des Aktienmarkts ist besonders auf lange Sicht nicht notwendig zutreffend, liefert aber eine ungefähre nahe Einschätzung des Werts.
 - Der Börsenwert vergleichbarer Geschäfte ist ein Maßstab dafür, was ein Papier morgen erlösen könnte, und kein Eingeständnis der Markteffizienz.
+- Die Prämie einer Option entsteht durch Angebot und Nachfrage. Ein Geschäft kommt zustande, wenn Bid und Offer zusammenfallen.
+- Vor dem Verfall können viele Marktkräfte den Optionspreis beeinflussen, ein eindeutiger Wert ist dann nicht offensichtlich. Bei Verfall sollte Einigkeit bestehen: Die Option ist genau ihren inneren Wert wert, null aus dem Geld, sonst die Differenz zwischen Basispreis und Ausübungspreis.
+- Der innere Wert eines Calls ist das Maximum aus null und S minus X, der eines Puts das Maximum aus null und X minus S. S ist der Kassapreis des Basiswerts, X der Ausübungspreis. Der innere Wert kann nicht unter null liegen und hängt nicht vom Verfallsdatum ab.
+- Die Prämie besteht immer genau aus innerem Wert und Zeitwert. Der Zeitwert, auch Time Premium oder Extrinsic Value, ist der Aufschlag über den inneren Wert, den Händler vor allem wegen des Schutzes gegenüber einer ungedeckten Position zahlen. Ist der Zeitwert null, handelt die Option at parity.
+- Eine europäische Option kann negativen Zeitwert haben und unter Parität handeln. Gewöhnlich enthält die Prämie einen Zeitwert von mindestens null.
+- Die einfachste Market-Making-Technik sucht einen Gleichgewichtspreis, um den gleich viele Käufer und Verkäufer stehen, und verdient nur den Spread.
+- Dieser Gleichgewichtspreis ändert sich ständig, wenn neue Käufer und Verkäufer kommen.
+- Im sehr schnellen Markt kann der gesetzte Gleichgewichtspreis falsch sein. Dann kauft oder verkauft der Market Maker mehr, als er will.
+- Die andere Preisquelle ist der theoretische Modellwert. Darunter wird gekauft, darüber verkauft, und die Position dynamisch gehedgt.
+- Ein Market Maker setzt den Preis letztlich nicht. Seine Quotes folgen der aktuellen Aktivität, analog zu einem Thermometer. Nur kurz, meist zu Tagesbeginn bei wenig Information, können Quotes den Preis bestimmen.
 
 ## Funktionsweise
 
@@ -101,6 +111,11 @@ aktualisiert: 2026-12-01
 - Eine Gap entsteht, wenn die längere Zeitebene den Preis als von der Value entfernt wahrnimmt und aggressiv eintritt.
 - Doppelte TPOs durch einen späteren Test etablieren Value innerhalb des Spikes und heben das Extrem als Referenz auf.
 - Kommen am Anfang keine höheren Gebote, wird das Gebot gesenkt, damit die Auktion in Gang kommt.
+- Im Geld ist eine Option um ihren positiven inneren Wert. Aus dem Geld hat sie keinen inneren Wert, der Preis besteht nur aus Zeitwert. Ein Call braucht dafür einen Ausübungspreis unter dem aktuellen Basispreis, ein Put einen darüber. Ist der Call im Geld, ist der Put desselben Strikes und Basiswerts aus dem Geld, und umgekehrt.
+- Am Geld ist der Ausübungspreis gleich dem aktuellen Basispreis. Technisch ist eine solche Option auch aus dem Geld, weil der innere Wert null ist. Händler trennen die Begriffe, weil Am-Geld-Optionen besondere erwünschte Eigenschaften haben und meist am aktivsten gehandelt werden. Bei börsengehandelten Optionen meint am Geld gewöhnlich Call und Put, deren Strike dem Basispreis am nächsten liegt.
+- An vielen Aktienoptionsbörsen ist der Verfall der dritte Freitag des Verfallsmonats. Für die meisten Aktienoptionen ist das auch der letzte Handelstag. Fällt Karfreitag auf den dritten Freitag im April, ist der letzte Handelstag der Donnerstag davor.
+- Manche Derivatebörsen setzen den Verfallswert auf den Eröffnungskurs des Basiswerts, die AM-Expiration, üblich bei Aktienindexkontrakten. Optionen auf einzelne Aktien bleiben bei der PM-Expiration, dem Schlusskurs am letzten Handelstag.
+- Am Ex-Dividendentag werden die Notierungen als ex-div gekennzeichnet und um die Dividende gekürzt ausgewiesen.
 
 ## Risiken und Grenzen
 
@@ -114,6 +129,10 @@ aktualisiert: 2026-12-01
 ## Beispiele
 
 - Anfang 1991 bestand zwischen den Finanzmärkten und Hasbro ein scharfer Bewertungsunterschied bei Tonka. Hasbro zahlte mehr als andere Bieter, weil die Zusammenlegung höhere Cashflows versprach als der Stand-alone-Betrieb. Die Übernahme löste den Unterschied auf.
+- Steht der Basiswert bei 83, haben ein März-70-Call und ein September-70-Call beide den inneren Wert 13. Ein Juni-90-Put und ein Dezember-90-Put haben beide den inneren Wert 7.
+- Ein 400-Call zu 50 bei einem Basiswert von 435 hat 35 inneren Wert und 15 Zeitwert. Ein 70-Put zu 11 bei einem Basiswert von 62 hat 8 inneren Wert und 3 Zeitwert.
+- Bei einer Aktie von 74 und Ausübungspreisen im Abstand von 5 Dollar, also 65, 70, 75, 80, sind der 75-Call und der 75-Put die Am-Geld-Optionen.
+- Schluss vor dem Ex-Tag 67,50 und Dividende 0,40 ergäben bei unveränderter Eröffnung 67,10. Die Eröffnung bei 68,25 ist ein Anstieg von 1,15; die Notierung lautet 68,25 plus 1,15 ex-div 0,40.
 
 ## Unterschiedliche Quellenpositionen
 

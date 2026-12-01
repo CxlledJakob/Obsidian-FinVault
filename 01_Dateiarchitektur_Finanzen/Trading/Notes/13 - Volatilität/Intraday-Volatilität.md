@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Intraday-Volatilität
@@ -41,6 +41,12 @@ aktualisiert: 2026-11-05
 - Die verwendete Reihe ist der Logarithmus dieser täglichen realisierten Volatilität. Sie wird aus Hochfrequenzdaten gebaut und ist Markt-Mikrostrukturrauschen ausgesetzt.
 - Die Standardabweichung des Messfehlers et ist die Skala für die Wirkung dieses Mikrostrukturrauschens.
 - Im angepassten lokalen Trendmodell ist die Messfehlerstreuung σe-Dach gleich 0,4803 größer als die Zustandsinnovation ση-Dach gleich 0,0735. Das bestätigt Messfehler in den hochfrequenten Intraday-Renditen.
+- Schwankt der Kurs im Tag stark und schließt unverändert, zeichnen nur Settlementkurse ein unvollständiges Bild der historischen Volatilität.
+- Die Extremwertmethode von Parkinson verwendet Hoch und Tief einer 24-Stunden-Periode und kann auch helfen, wenn kein eindeutiges Settlement vorliegt.
+- Parkinson und Garman-Klass werden nur verwendet, solange der Markt offen ist und der Handel stetig läuft.
+- Der EuroStoxx 50 wird nur knapp unter zehn Stunden berechnet, etwa von 9:00 bis 18:50 Uhr europäischer Zeit. In den übrigen Stunden ist seine Volatilität nicht beobachtbar.
+- Deshalb liegen für seine Dreimonatsvolatilität 2001 bis 2010 Parkinson und Garman-Klass durchgehend unter dem Schluss-zu-Schluss-Schätzer.
+- Für Kontrakte mit Handel nur über einen Teil des Tages empfehlen Garman und Klass, der beobachtbaren Volatilität ein Gewicht nach dem offenen Tagesanteil und den Rest dem Schluss-zu-Schluss zu geben.
 
 ## Funktionsweise
 

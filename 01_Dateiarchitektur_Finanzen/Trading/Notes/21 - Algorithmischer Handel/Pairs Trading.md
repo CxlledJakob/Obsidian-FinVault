@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Pairs Trading
@@ -83,6 +83,9 @@ aktualisiert: 2026-11-29
 - Die fundamentale Variante fragt, ob die Rendite bis zur Fälligkeit das in der Kreditanalyse gesehene Ausfallrisiko entschädigt. Diese Rendite ist der interne Zinsfuß, der die Anleihe-Cashflows auf den Marktpreis diskontiert.
 - Der gleichzeitige Kauf eines unterbewerteten Closed-End-Fonds und der Leerverkauf seines Portfolios ist kein risikoloses Paar, sobald in endlicher Zeit liquidiert werden muss: weitet sich der Abschlag seit Aufbau der Position, entsteht ein Verlust.
 - Erhielten die Arbitrageure den vollen Leerverkaufserlös, wäre die Anfangsinvestition negativ und eine Liquidation unnötig. Zusätzlich begrenzen die schwierige exakte Replikation des Portfolios und die Zinsen auf geliehene Wertpapiere das Paar; Pontiff (1996) findet höhere solche Kosten bei stärker fehlbewerteten Fonds.
+- Ein Spread besteht aus gegenläufigen Positionen in verschiedenen, aber verwandten Instrumenten. Er ist nur dann profitabel angelegt, wenn sich die Werte unterschiedlich schnell ändern. Ändern sie sich gleich schnell, ändert sich der Spreadwert nicht.
+- Ein Intermarket-Spread kauft in einem Markt und verkauft in einem anderen, sobald der Preisspread eine erkennbare Beziehung verletzt.
+- Viele Spreads sind Arbitragebeziehungen, Kauf und Verkauf desselben oder eng verwandter Instrumente in verschiedenen Märkten. Cash-and-Carry an Rohstoffmärkten ist dieses Muster.
 
 ## Funktionsweise
 
@@ -240,6 +243,9 @@ aktualisiert: 2026-11-29
 - Mitte 1983 weitete sich ein Trade bei 10 Prozent Abschlag in sechs Monaten auf fast 25 Prozent aus. Die 30-Prozent-Lücke vom September 1980 brauchte etwa vier Jahre und warf ex post etwa 7 Prozent pro Jahr ab.
 - Royal Dutch läuft mit dem niederländischen Markt, Shell mit dem britischen, sodass der Paararbitrageur beiden Märkten ausgesetzt ist.
 - American Depositary Receipts notieren in den USA zu anderen Preisen als die identischen Aktien am Heimatmarkt, und ähnliche Fehlbewertungen sind am Anleihemarkt häufig.
+- Gilt Ware B gleich 3 mal Ware A und stehen die Preise bei 120 und 390, also beim 3,25-Fachen, werden drei Kontrakte A gekauft und ein Kontrakt B verkauft. Der Gewinn von 30 ist unabhängig von den absoluten Preisen, solange das Verhältnis 3 zu 1 wieder gilt. Ungleiche Kontraktzahlen heißen Ratio-Strategie.
+- Gold gegen Silber, Mais gegen Sojabohnen und der S&P 500 gegen den Dow Jones Industrial Average sind solche Spreads. Ihre Beziehung ist beobachtet und weniger scharf bestimmt als Kasse gegen Future oder verschiedene Future-Monate und trägt deshalb größere Unsicherheit und größeres Risiko.
+- Ein Spread kann viele Beine haben, solange eine Preisbeziehung erkennbar ist. Der Crack Spread stellt Rohöl-Futures gegen Benzin und Heizöl. Der Crush Spread stellt Soja-Futures gegen Sojaöl und Sojaschrot.
 
 ## Unterschiedliche Quellenpositionen
 

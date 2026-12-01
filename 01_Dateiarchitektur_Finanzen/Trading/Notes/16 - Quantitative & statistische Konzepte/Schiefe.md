@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Schiefe
@@ -23,6 +23,7 @@ aktualisiert: 2026-11-29
 - Schiefe betrifft die Symmetrie der Renditeverteilung: Positive Schiefe bedeutet eine größere Varianz der positiven Renditen, negative Schiefe eine größere Varianz der negativen Renditen.
 - Schiefe misst die Symmetrie einer Verteilung: Ist der linke Schwanz ausgeprägter, liegt negative Schiefe vor, ist der rechte ausgeprägter, positive Schiefe.
 - Eine schiefe Verteilung von Ausgängen hat in einem Extrem eine höhere Wahrscheinlichkeit als im anderen.
+- Negative Schiefe des Volatilitätsskews heißt, dass niedrigere Ausübungspreise höhere implizite Volatilitäten tragen. Positive Schiefe heißt, dass höhere Ausübungspreise höhere implizite Volatilitäten tragen. Schiefe null heißt, dass der Skew symmetrisch ist.
 
 ## Kernaussagen
 
@@ -93,10 +94,36 @@ aktualisiert: 2026-11-29
 - Im Januar 2011 lag bei US-Firmen der Durchschnitt des Current-KGV bei 49,82 gegen einen Median von 19,50, beim Trailing-KGV bei 38,19 gegen 17,79 und beim Forward-KGV bei 21,40 gegen 16,16. Die Asymmetrie ist in den Schiefewerten festgehalten. Für diese Kennzahlen wurde ein KGV über 200 auf 200 gesetzt.
 - Ausreißer mit einem KGV von 500, 2.000 oder 10.000 entstehen auch, wenn der Gewinn auf den Bruchteil eines Cent fällt, und ziehen den Durchschnitt von der Stichprobe weg. Perzentile sind nützlicher als Minimum und Maximum.
 - Die Verteilung der PEG-Verhältnisse im Januar 2011 ähnelt der Verteilung der Kurs-Gewinn-Verhältnisse. Der Durchschnitt liegt in beiden Gruppen weit über dem Median: am Gesamtmarkt 6,82 gegen 2,13 bei einer Standardabweichung von 73,21 und 1.914 Firmen, bei Technologiefirmen 4,68 gegen 2,06 bei einer Standardabweichung von 12,8 und 116 Firmen. Das PEG ist bei 10 gedeckelt. Quelle Value Line.
+- Sind die prozentualen Preisänderungen normalverteilt und wird die Volatilität stetig aufgezinst, ist die Preisverteilung bei Verfall lognormal und zur Oberseite schief. Aufwärtsänderungen sind im Betrag größer als Abwärtsänderungen.
+- Bei der Normalverteilung liegen Modus und Mittelwert in der Mitte. Bei der Lognormalverteilung ist der rechte Schwanz offen und länger als der linke, der bei null endet. Mehr Gewicht rechts vom Gipfel legt den Mittelwert rechts vom Gipfel.
+- Stetige plus 12 Prozent auf 1.000 Dollar ergeben nach einem Jahr 1.127,50 Dollar, also plus 127,50. Stetige minus 12 Prozent ergeben 886,92 Dollar, also minus 113,08. Ist die Volatilität 12 Prozent, ist eine Standardabweichung nach oben plus 127,50 Dollar und nach unten minus 113,08 Dollar.
+- Bei einem Forward von 100, sechs Monaten und 30 Prozent Volatilität sind ein 90-Put und ein 110-Call unter der Normalverteilung beide 4,37 wert, weil beide 10 Prozent aus dem Geld liegen. Unter der Lognormalverteilung von Black-Scholes ist der 110-Call 4,74 und der 90-Put 4,00 wert. Der Call kann unbegrenzt steigen. Der Put kann höchstens 90 erreichen, weil der Kurs nicht unter null fallen kann.
+- Nichts zwingt den 90-Put, billiger zu handeln als den 110-Call. Solche Preise kommen in vielen Märkten vor. Eine mögliche Erklärung ist, dass der Markt die Lognormalverteilung nicht für ein zutreffendes Bild der möglichen Kurse hält.
+- Stetige Aufzinsung lässt den Wert nicht unter null fallen, weil nicht mehr als 100 Prozent einer Anlage verloren werden können. Die Lognormalverteilung ist deshalb nach unten durch null begrenzt.
+- In einer perfekten Normalverteilung fallen Modus, Mittelwert und Median zusammen, genau in der Mitte. In der an eine Lognormalverteilung angenäherten Verteilung der Abbildung liegen sie auseinander: der Modus bei etwa 9,3, der Median bei etwa 10,5 und der Mittelwert bei etwa 12,7.
+- Der Modus ist der Gipfel, die Stelle mit den meisten Ausgängen. Der Mittelwert ist der Balancepunkt des Werts, also Ausgänge je Trog mal Trognummer, mit der Hälfte des Werts links und der Hälfte rechts. Der Median halbiert die Zahl der Ausgänge.
+- Eine Lognormalverteilung hat einen verlängerten rechten Schwanz, deshalb liegt der Mittelwert rechts vom Modus. Je höher die Standardabweichung, desto länger ist dieser Schwanz und desto weiter rückt der Mittelwert nach rechts. Die Verschiebung beträgt σ zum Quadrat mal t durch 2.
+- Der Median einer Lognormalverteilung liegt links vom Mittelwert, und zwar um σ mal der Wurzel aus t. Deshalb ist d2 gleich d1 minus σ mal der Wurzel aus t.
+- Eine vollkommen normale Verteilung hat die Schiefe 0. Die Lognormalverteilung ist positiv schief, ihr rechter Schwanz ist länger als der linke.
+- Von Januar 2003 bis Dezember 2012 ist die Schiefe der täglichen Preisänderungen beim S&P 500 –0,536, bei Rohöl –0,188, beim Euro gegen den Dollar +0,0669 und beim Bund –0,0270. Der Euro ist positiv schief, die drei anderen negativ.
+- Am Volatility Skew heißt die Neigung, der Unterschied der impliziten Volatilität niedriger gegen hoher Strikes, ebenfalls Skewness. Negative Schiefe, ein längerer linker Schwanz, bedeutet eine größere Chance großer Abwärtsmoves und mehr Nachfrage nach niedrigen Strikes, die dann höhere implizite Volatilität tragen. Positive Schiefe bedeutet das Spiegelbild bei den hohen Strikes. Schiefe null heißt, der Volatilitäts-Skew ist symmetrisch.
+- Im Polynom y gleich a plus b mal x plus c mal x² steht b für die Schiefe des Volatilitätsskews. b kann positiv oder negativ sein, je nachdem ob höhere oder niedrigere Ausübungspreise aufgebläht sind. Heben oder Senken von b erhöht oder senkt die Schiefe.
+- In den meisten Skew-Modellen ist der am Geld liegende Ausübungspreis der Drehpunkt. Eine genau am Geld liegende Option hat Schiefe-Sensitivität null. Im Geld und aus dem Geld liegende Optionen können eine positive oder eine negative Schiefe-Sensitivität haben.
+- Steigt der Schiefe-Input, steigt die Volatilität der höheren Ausübungspreise und fällt die der niedrigeren. Höhere Ausübungspreise haben positive, niedrigere negative Schiefe-Sensitivität.
+- In vielen Skew-Modellen haben Puts mit Delta minus 25 und Calls mit Delta plus 25 die größte Schiefe-Sensitivität. Ein übliches Maß der Schiefe ist die Differenz zwischen der impliziten Volatilität des Puts mit Delta minus 25 und des Calls mit Delta plus 25.
+- Fällt der Optionswert um 0,15, wenn b um eine Einheit steigt, ist die Schiefe-Sensitivität minus 0,15. Liegt b üblicherweise zwischen 0,20 und 0,40, ist 0,01 eine sinnvolle Einheit. Mit Multiplikator 0,001 lautet das Modell y gleich a plus 0,001 mal b mal x plus c mal x², und eine Erhöhung des ausgewiesenen b um 1 hebt b real um 0,001.
+- Händler meinen mit Schiefe typischerweise die Sensitivität der Option oder der Gesamtposition auf eine Einheitsänderung des Schiefe-Inputs.
+- Wird der Skew flacher erwartet, verkauft der Händler in einem Investment-Skew die niedrigeren Ausübungspreise und kauft die höheren, in einem Demand-Skew verkauft er die höheren und kauft die niedrigeren. Wird er steiler erwartet, kehren sich beide Richtungen um.
+- Umgesetzt wird das meist mit aus dem Geld liegenden Optionen, sehr oft Calls mit Delta 25 und Puts mit Delta minus 25, weil diese am empfindlichsten auf die Steigung des Skews reagieren.
+- Die aus Black-Scholes-Butterfly-Preisen bei Basis 100, drei Monaten, 20 Prozent Volatilität und Zins null abgeleitete diskrete Verteilung ist rechtsschief, wie es die unterstellte Lognormalverteilung erwarten lässt.
+- Gegenüber einer klassischen Lognormalverteilung impliziert der FTSE-100-Markt am 16. März 2012 mehr kleine bis mittlere Aufwärtsbewegungen, mehr große Abwärtsbewegungen, weniger kleine bis mittlere Abwärtsbewegungen und weniger große Aufwärtsbewegungen. Das ist typisch für die meisten Aktienindexmärkte.
+- Die Schiefe ist m3 geteilt durch (m2 mal die Wurzel aus m2).
+- Eine vollkommen normale Verteilung hat die Schiefe 0.
 
 ## Funktionsweise
 
 - Die Stichprobenschiefe ist 1/((T − 1) σ̂x hoch 3) mal der Summe der dritten Potenzen der Abweichungen vom Stichprobenmittel.
+- Stichprobenmomente für die Schiefe lassen sich durch Teilen durch n − 1 statt durch n bilden.
 
 ## Voraussetzungen
 
@@ -127,6 +154,8 @@ aktualisiert: 2026-11-29
 - Die Verteilung der Enterprise-Value-zu-EBITDA-Multiples US-Firmen im Januar 2011 ist stark rechtsschief: Der Durchschnitt liegt bei 54,8, der Median näher bei 10. Positive Ausreißer schieben den Mittelwert über den Median. Dieselbe Schiefe zeigen die Verteilungen in Europa, in den Schwellenländern und in Japan.
 - Die Verteilung der Kurs-Buchwert-Verhältnisse US-Firmen im Januar 2011 ist ebenfalls stark rechtsschief. Der Durchschnitt liegt bei 4,59, der Median bei 1,79.
 - Dieselbe rechtsschiefe Form gilt für die Verteilung der Kurs-Gewinn-Verhältnisse, an der die EBITDA-Verteilung gemessen wird.
+- Im Pinball-Beispiel ist die Schiefe 1,1095 / (9,0291 mal die Wurzel aus 9,0291) = +0,0409, mit m3 = 1,1095 und m2 = 9,0291.
+- Bei der Schiefe +0,0409 ist der rechte Rand der Verteilung nur ganz geringfügig länger als der linke.
 
 ## Unterschiedliche Quellenpositionen
 

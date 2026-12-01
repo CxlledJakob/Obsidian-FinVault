@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Kurtosis
@@ -91,6 +91,29 @@ aktualisiert: 2026-11-29
 - Anleger bevorzugen Verteilungen mit geringerer Sprungwahrscheinlichkeit, also niedrigerer Kurtosis, und wägen höhere erwartete Rendite und positivere Schiefe gegen höhere Varianz und höhere Kurtosis ab.
 - Aktienrenditen haben dicke Ränder und neigen zu sehr großen positiven Werten, weil die Rendite nicht unter minus 100 Prozent fallen kann. Die Verteilung hat deshalb höhere Kurtosis und positive Schiefe.
 - Kritiker des Mean-Variance-Ansatzes wollen nicht die gesamte Kurtosis der Anlage, sondern nur den marktbezogenen, nicht diversifizierbaren Teil, die Co-Kurtosis.
+- Die Kurtosis beschreibt, wie stark die Mitte einer Verteilung ungewöhnlich hoch oder flach ist. Ein hoher Gipfel heißt leptokurtisch, ein flacher platykurtisch, die Normalform mesokurtisch. In der üblichen Darstellung wird von der mathematischen Kurtosis 3 abgezogen, sodass eine Normalverteilung den Wert 0 hat.
+- Positive Kurtosis sieht zunächst wie eine kleine Standardabweichung aus, weil beide einen hohen Gipfel haben. Eine kleine Standardabweichung hat kurze Ränder, positive Kurtosis verlängerte. Man kann sie als Normalverteilung lesen, deren Mittelteil beidseits des Gipfels nach innen gedrückt wird, sodass Gipfel und Ränder nach außen wandern.
+- Fast alle börsengehandelten Basiswerte zeigen diese positive Kurtosis, von Händlern Fat Tails genannt: mehr Tage mit kleinen Moves, mehr Tage mit großen Moves und weniger Tage mit mittleren Moves, als eine Normalverteilung vorhersagt.
+- Der S&P 500 von Januar 2003 bis Dezember 2012, 2.535 Tage, hat die Kurtosis +10,4150. Das ist ungewöhnlich groß. Die Standardabweichung ist 1,31 Prozent, der größte Anstieg 11,58 Prozent am 13. Oktober 2008, der größte Rückgang 9,03 Prozent am 15. Oktober 2008.
+- Der Anstieg von 11,58 Prozent ist ein 8,84-Standardabweichungs-Ereignis mit einer Wahrscheinlichkeit von etwa 1 zu 2.000.000.000.000.000.000. Der Rückgang von 9,03 Prozent ist im Fließtext ein 6,75-Standardabweichungs-Ereignis mit etwa 1 zu 350.000.000.000; die Tabelle nennt 6,89 Standardabweichungen und 1 zu 358.000.000.000. Unter einer Normalverteilung träten beide praktisch nie ein. Taleb nennt solche Fälle Black Swans.
+- Rohöl, 2.514 Tage: Kurtosis +2,6550, Standardabweichung 2,25 Prozent. Größter Anstieg 14,27 Prozent am 31. Juli 2008, 6,34 Standardabweichungen, 1 zu 8.700.000.000. Größter Rückgang 10,80 Prozent am 7. Januar 2009, 4,80 Standardabweichungen, 1 zu 1.260.000.
+- Euro gegen Dollar, 2.609 Tage: Kurtosis +1,4113, Standardabweichung 0,651 Prozent. Anstieg 3,52 Prozent am 18. März 2009, 5,41 Standardabweichungen, 1 zu 31.700.000. Rückgang 2,40 Prozent am 24. Oktober 2008, 3,69 Standardabweichungen, 1 zu 8.900.
+- Bund, 2.551 Tage: Kurtosis +1,4388, Standardabweichung 0,364 Prozent. Anstieg 1,98 Prozent am 1. November 2011, 5,40 Standardabweichungen, 1 zu 30.000.000. Rückgang 1,50 Prozent am 2. September 2003, 4,10 Standardabweichungen, 1 zu 48.000.
+- Am Volatility Skew ist die Kurtosis die Krümmung: wie stark die implizite Volatilität beider Flügel gegenüber der am Geld liegenden impliziten Volatilität aufgebläht ist. Fette Ränder erhöhen die Nachfrage nach aus dem Geld liegenden Optionen. Mit steigender positiver Kurtosis wird der Skew gekrümmter; Kurtosis null ist eine Gerade. Negative Kurtosis-Skews lässt der Text weg, weil fast alle börsengehandelten Märkte positive Kurtosis zeigen.
+- Im Skew-Polynom y gleich a plus b mal x plus c mal x² steht c für die Kurtosis des Volatilitätsskews. Heben oder Senken von c erhöht oder senkt die Kurtosis.
+- An börsengehandelten Märkten ist c fast immer positiv, weil die Wahrscheinlichkeitsverteilungen dieser Märkte stets etwas Fat-Tail-Charakter haben.
+- Nimmt die Kurtosis zu, wird der Volatilitätsskew stärker gekrümmt, und die implizite Volatilität sowohl der niedrigeren als auch der höheren Ausübungspreise steigt. Kurtosis null bedeutet, dass der Skew eine Gerade ist.
+- In den meisten Skew-Modellen ist der am Geld liegende Ausübungspreis der Drehpunkt. Eine genau am Geld liegende Option hat Kurtosis-Sensitivität null. Steigt der Kurtosis-Input, hat jede nicht genau am Geld liegende Option eine positive Kurtosis-Sensitivität.
+- Ein Standardmaß wie die Differenz der 25-Delta-Impliziten gibt es für die Kurtosis nicht. In vielen Modellen haben Puts mit Delta ungefähr minus 5 und Calls mit Delta plus 5 die größte Sensitivität gegenüber einer Kurtosis-Änderung.
+- Steigt der Optionswert um 0,08, wenn c um eine Einheit steigt, ist die Kurtosis-Sensitivität 0,08. Die Einheit hängt davon ab, wie das Skew-Modell gebaut ist; c lässt sich wie b über einen Multiplikator in einfachen Einheiten ausdrücken.
+- Händler meinen mit Kurtosis typischerweise die Sensitivität der Option oder der Gesamtposition auf eine Einheitsänderung des Kurtosis-Inputs.
+- Wird eine steigende Kurtosis erwartet, steigen die Preise an beiden Enden der Ausübungspreise, und der Händler kauft Strangles aus aus dem Geld liegenden Calls und Puts. Wird eine fallende Kurtosis erwartet, verkauft er solche Strangles.
+- Gekaufte oder verkaufte Kurtosis über Strangles hat ein ausgeprägtes positives oder negatives Vega. Selbst bei richtiger Kurtosis-Einschätzung kann eine Änderung der gesamten impliziten Volatilität die Position belasten.
+- Wer nur die Kurtosis handeln will, neutralisiert das Vega, ohne die Kurtosis der Position zu ändern, durch eine gegenläufige Vega-Position in am Geld liegenden Straddles. Am Geld liegende Optionen sind bezüglich der Kurtosis neutral. Sind die gewählten Strangles und Straddles delta-neutral, ist die Gesamtposition ebenfalls delta-neutral.
+- Hat der Strangle genau das halbe Vega des Straddles, besteht die vega-neutrale Position aus zwei Strangles je Straddle. Im Verhältnis 2 zu 1 heißt sie manchmal Dragonfly.
+- Scheint die Kurtosis zweier Verfallmonate relativ fehlbewertet, kann der Händler Juni-Strangles kaufen und März-Strangles verkaufen und Strangles mit ungefähr gleichem Vega wählen, damit die Strategie nur auf Kurtosis-Änderungen reagiert. Wirkt die implizite Volatilität im Juni zugleich niedrig gegen März, sind die Juni-Optionen relativ zu März sowohl in der Volatilität als auch in der Kurtosis billig.
+- Die Kurtosis wird aus den Momenten als m4/m2² gebildet. Wird sie so normiert, dass eine Normalverteilung die Kurtosis 0 hat, wird 3 abgezogen.
+- Ein flacher Gipfel heißt platykurtic, ein hoher Gipfel leptokurtic.
 
 ## Funktionsweise
 
@@ -99,6 +122,7 @@ aktualisiert: 2026-11-29
 - Bei einer Skalenmischung ist die Logrendite bedingt normal mit Mittel µ und Varianz σ², wobei σ² selbst zufällig ist und einer positiven Verteilung folgt, zum Beispiel σ hoch −2 einer Gammaverteilung.
 - Ein Beispiel einer endlichen Mischung ist rt = (1 − X) N(µ, σ1²) + X N(µ, σ2²), wobei X Bernoulli mit P(X = 1) = α und 0 < α < 1 ist, σ1² klein und σ2² vergleichsweise groß.
 - Mit α = 0,05 folgen 95 Prozent der Renditen N(µ, σ1²) und 5 Prozent N(µ, σ2²). Das große σ2² legt mehr Masse auf die Ränder, der kleine Anteil aus der zweiten Komponente lässt die Mehrheit der Renditen einer einfachen Normalverteilung folgen.
+- Stichprobenmomente, aus denen die Kurtosis berechnet wird, lassen sich durch Teilen durch n − 1 statt durch n bilden.
 
 ## Voraussetzungen
 
@@ -131,6 +155,10 @@ aktualisiert: 2026-11-29
 - In Tabelle 8.1 beträgt die Überschusskurtosis der monatlichen prozentualen Logrenditen von Januar 1926 bis Dezember 2008 für IBM 2,622 und für den S&P 500 7,927.
 - Die vier Tagesrenditen von Euro-Kurs, Yen-Kurs, IBM und Dell, Januar 1999 bis Dezember 2004, 1496 Beobachtungen, haben schwere Ränder mit positiver Exzess-Kurtosis. Die Werte sind 2,7090 für den Euro-Kurs, 2,0332 für den Yen-Kurs, 6,2164 für IBM und 3,3054 für Dell.
 - Die standardisierten Innovationen des zugehörigen DCC-Modells werden als multivariate Student-t-Verteilung modelliert. Die geschätzten Freiheitsgrade liegen je nach Spezifikation bei 7,8729, 7,8772, 7,9180 und im Hebelmodell bei 8,4527.
+- Bei einem Basispreis nahe 100 lautet eine Long-Kurtosis-Position: plus 35 Juni-90-Puts mit Vega 0,11 und plus 35 Juni-110-Calls mit Vega 0,12, gegen minus 20 Juni-100-Calls und minus 20 Juni-100-Puts mit Vega jeweils 0,20.
+- Die gegenläufige Position lautet: minus 26 Dezember-80-Puts mit Vega 0,08 und minus 26 Dezember-120-Calls mit Vega 0,09, gegen plus 10 Dezember-100-Calls und plus 10 Dezember-100-Puts mit Vega jeweils 0,22.
+- Im Pinball-Beispiel sind m2 = 9,0291, m3 = 1,1095 und m4 = 222,7640. Die normierte Kurtosis ist (222,7640 / 9,0291²) − 3 = −0,2675.
+- Bei der Kurtosis −0,2675 liegt der Gipfel der Verteilung etwas niedriger und die Ränder sind etwas kürzer als bei einer echten Normalverteilung.
 
 ## Unterschiedliche Quellenpositionen
 

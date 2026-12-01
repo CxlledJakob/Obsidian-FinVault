@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Monte-Carlo-Simulation
@@ -134,6 +134,10 @@ aktualisiert: 2026-11-29
 - Eine gut gemachte Simulation liefert mehr als einen Erwartungswert. Sie zwingt dazu, historische und Querschnittsdaten jedes Inputs zu prüfen, bevor Verteilung und Parameter gesetzt werden, und vermeidet die Nachlässigkeit bloßer Punktschätzungen. Viele Discounted-Cashflow-Bewertungen stützen das erwartete Wachstum auf Angaben von Managern oder Analysten, oft ohne sachliche Grundlage.
 - Die Simulation liefert eine Verteilung des Wertes statt einer Punktschätzung. Das macht sichtbar, dass Wertschätzungen riskanter Assets ungenau sind, und erklärt, warum verschiedene Analysten dasselbe Asset verschieden bewerten.
 - Zwei Ansprüche werden nicht erhoben. Simulationen liefern keine besseren Erwartungswerte als konventionelle risikoadjustierte Modelle, und der simulative Erwartungswert liegt nahe an dem Wert aus den Erwartungswerten der Inputs. Zweitens führen Erwartungswert und Verteilung nicht automatisch zu besseren Entscheidungen, weil Doppelzählung und die falsche Risikoart den Nutzen mehr als aufzehren können.
+- Die Simulation des dynamischen Hedgings rechnet am Ende jedes Handelstags das Delta aus Schlusskurs, Restlaufzeit und einer bekannten Volatilität und kauft oder verkauft die nötige Zahl Basiswerte, um delta-neutral zu bleiben.
+- Für den 100-Straddle, 80 Tage, jeder Tag ein Handelstag, Zins 0 und Volatilität 28 Prozent, ergibt diese Simulation bei fallender Volatilität einen Straddlewert von 5,94 und bei steigender von 12,82. Black-Scholes setzt 10,46.
+- Dieselbe Simulation für den 80-Put und den 120-Call liefert bei fallender Volatilität 0,44 und 0,89, bei steigender 0,05 und 0,14, gegen Black-Scholes-Werte von 0,21 und 0,54.
+- Über sehr viele zufällige Preispfade mit normalverteilten Änderungen und derselben Volatilität von 28 Prozent liegt jeder Strike im Mittel der Hedge-Simulation sehr nahe am Black-Scholes-Wert. Auf einem einzelnen Pfad weicht der Wert fast sicher ab.
 
 ## Funktionsweise
 

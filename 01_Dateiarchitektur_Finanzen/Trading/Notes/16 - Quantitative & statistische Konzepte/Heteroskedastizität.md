@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Heteroskedastizität
@@ -128,6 +128,9 @@ aktualisiert: 2026-11-05
 - Das bivariate GARCH erzeugt für den S&P 500 um 1993 einen zusätzlichen Varianzgipfel, der univariaten, BEKK- und SV-Verläufen fehlt und als scheinbar, induziert durch die Abhängigkeit von IBM, beschrieben wird.
 - GARCH erzeugt zudem höhere Spitzenwerte der bedingten Varianz und für IBM einen zusätzlichen Gipfel 1993.
 - Die angepassten Volatilitäten des S&P 500 im bivariaten SV-Modell ähneln der univariaten Analyse.
+- ARCH bezeichnet die autoregressive bedingte Heteroskedastizität und wurde 1982 von Robert Engle vorgeschlagen, am Beispiel der Varianz der britischen Inflation.
+- Die Verallgemeinerung ist die Familie GARCH, generalized autoregressive conditional heteroskedasticity, zur Prognose der Volatilität.
+- GARCH setzt die bedingte Varianz aus einer Schätzung wie dem EWMA, einer Korrelation der Größen aufeinanderfolgender Renditen und einer Komponente für die Rückkehr zum Mittel zusammen.
 
 ## Funktionsweise
 

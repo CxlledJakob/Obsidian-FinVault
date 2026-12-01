@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-01
 ---
 
 # Garman-Klass-Volatilität
@@ -22,6 +22,18 @@ aktualisiert: 2026-11-05
 
 ## Kernaussagen
 
+- Garman und Klass erweitern Parkinson, indem die historische Volatilität neben Hoch und Tief auch Eröffnung und Schluss verwendet.
+- Die Quelle ist Mark B. Garman und Michael J. Klass, „On the Estimation of Security Price Volatilities from Historical Data“, Journal of Business 53(1):67–78, 1980.
+- Wie der Schluss-zu-Schluss-Schätzer wird Garman-Klass annualisiert, indem durch die Quadratwurzel von t geteilt wird, der Länge jedes Preisintervalls in Jahren.
+- Das Teilen durch die Wurzel aus t ist dasselbe wie die Multiplikation mit der Wurzel aus der Zahl der Intervalle in einem Jahr.
+- Für die Dreimonatsvolatilität des EuroStoxx 50 von 2001 bis 2010 liegt Garman-Klass durchgehend unter dem Schluss-zu-Schluss-Schätzer.
+- Garman-Klass gilt nur bei geöffnetem Markt und stetigem Handel.
+- Der EuroStoxx 50 wird nur knapp unter zehn Stunden berechnet, etwa von 9:00 bis 18:50 Uhr europäischer Zeit; in den übrigen Stunden ist die Indexvolatilität nicht beobachtbar.
+- Für Kontrakte, die nur einen Teil des Tages handeln, empfehlen Garman und Klass, dem Schluss-zu-Schluss-Schätzer ein Gewicht zu geben.
+- Ein Ansatz gewichtet die beobachtbare Volatilität mit dem Tagesanteil, an dem der Markt offen ist, und den Rest mit Schluss-zu-Schluss.
+- Weil viele Märkte länger geschlossen als offen sind, erhält Schluss-zu-Schluss dabei meist das größere Gewicht.
+- Bei stetigem Handel gelten Parkinson und Garman-Klass als genauer, deshalb kann ihr Gewicht gegenüber Schluss-zu-Schluss erhöht werden.
+- Garman und Klass geben eine genaue Gewichtungsformel an; eine praktische Lösung ist, die Schätzer gleich zu gewichten.
 
 ## Funktionsweise
 

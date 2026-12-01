@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Mean Reversion der Volatilität
@@ -55,6 +55,22 @@ aktualisiert: 2026-11-29
 - Bei scharfem Ausverkauf und Spike des VIX-Spot handeln die VIX-Futures typischerweise in Backwardation, in Erwartung, dass der VIX-Spot schließlich zurückkommt.
 - Sonst handeln VIX-Futures typischerweise in Contango. Basisgeschäfte kaufen einen Monat und verkaufen einen anderen, sodass die Basis enger oder weiter wird, und vereinnahmen zusätzlich Carry.
 - Abbildung 8.4, CBOE und Bloomberg, zeigt die durchschnittlichen täglichen VIX-Schlüsse der Jahre 2004 bis 2011 in der gedruckten Reihenfolge bei 15,5, 12,8, 12,8, 17,5, 32,7, 31,5, 22,5 und 24,2. Abbildung 8.5 zeigt den historischen VIX-Spot von 1990 bis 2013.
+- Volatilität scheint mean-reverting: eine Bewegung zum Mittel ist wahrscheinlicher als eine Bewegung davon weg.
+- Liegt die Volatilität über dem Mittel, fällt sie schließlich zurück. Liegt sie darunter, steigt sie schließlich. Sie kreist durch dieses Mittel.
+- Mean Reversion der Volatilität ist eine gemeinsame Eigenschaft fast aller gehandelten Basiswerte.
+- Anders als der Basispreis, der lange in eine Richtung laufen kann, kehrt die Volatilität zu einem Gleichgewicht zurück.
+- Mit längerem Rechenfenster konvergieren Minimum, Maximum und Durchschnitt der realisierten Volatilität zu diesem Mittel.
+- Deshalb ist langfristige Volatilität oft leichter zu prognostizieren als kurzfristige. Volatilität ist eine durchschnittliche Schwankung; über lange Fristen gleichen sich große und kleine Bewegungen aus.
+- Das wirkt widersinnig, weil man über lange Fristen größere Schwankung erwartet als über kurze.
+- Für sehr lange Optionen ist die vernünftigste Prognose die langfristige mittlere Volatilität, weil die Rückkehr kurze Schwankungen entwertet.
+- Das EWMA ignoriert diese Rückkehr. GARCH enthält eine Komponente, die angibt, wie schnell die Volatilität zum Mittel zurückkehrt.
+- Über lange Fristen ist die Rückkehr wahrscheinlicher als über kurze. Die implizite Volatilität entfernter Verfälle bleibt deshalb näher am Mittel, und selbst eine große Änderung der kurzen impliziten bewegt die lange weniger.
+- Bei Optionen auf Natural-Gas-Futures 2009 ist erkennbar, dass die langfristige implizite Volatilität zu einem Mittel zurückkehrt, vielleicht um 40 Prozent.
+- Zusätzlich hebt ein saisonaler Faktor einzelne Monate dauerhaft von diesem Mittel ab.
+- Der Oktober handelt wegen der Hurrikansaison unabhängig von der sonstigen Termstruktur zu erhöhter impliziter Volatilität.
+- Der VIX wird von der Mean-Reversion-Eigenschaft der Volatilität beeinflusst. Auf sehr niedrigem Niveau ist ein Anstieg wahrscheinlicher, auf sehr hohem Niveau ein Rückgang.
+- Über einen gegebenen Zeitraum gibt es praktische Grenzen, jenseits derer die implizite Volatilität kaum geht. Ein Händler wäre überrascht, die implizite Volatilität eines Aktienindex unter 5 Prozent oder über 100 Prozent zu sehen, ganz gleich wie lange er den Markt beobachtet.
+- Deshalb unterscheiden sich die Erwartungen an VIX-Preise von den Erwartungen an herkömmliche Basiswerte. Diese Erwartungen zeigen sich im Volatilitätsskew der VIX-Optionen.
 
 ## Funktionsweise
 
@@ -76,10 +92,20 @@ aktualisiert: 2026-11-29
 
 - Gleichung 5.7 gilt nur, wenn der Basiswert des Futures ein gehandeltes Asset ist; der VIX ist keines, und die Log-VX-Preise gegen die Restlaufzeit fallen nicht auf eine Gerade.
 - Vorgeschlagene alternative Formeln für VX, darunter Dupoyet, Daigler und Chen 2011, erklären nach dem Befund des Autors die mean-reverting Eigenschaft der VX-Kalender-Spreads nicht.
+- Langfristige Optionen haben größeres Vega als kurzfristige. Je nach Restlaufzeit kann ein Fehler von zwei oder drei Volatilitätspunkten bei einer langen Option mehr wirken als ein Fehler von fünf oder sechs Punkten bei einer kurzen.
+- Bei einem Mittel von 25 Prozent können zu einem März von 30 Prozent ein Juni von 28 und ein September von 26 Prozent gehören. Fällt der März auf 20, können Juni 22 und September 24 Prozent stehen.
 
 ## Beispiele
 
 - Ab dem Prognoseursprung Dezember 1999 lauten die GARCH-Volatilitätsprognosen der Horizonte 1 bis 5: 17,98, 18,12, 18,24, 18,34 und 18,42.
+- Gold 2001 bis 2010: der Preis stieg von unter 300 auf über 1400 Dollar je Unze. Die Volatilität schwankte von 9 bis über 40 Prozent und kehrte in den Bereich 10 bis 20 Prozent zurück.
+- Die Dreimonatsvolatilität des S&P 500 aus Tagesrenditen 2001 bis 2010 kehrt zu einem Mittel irgendwo zwischen 15 und 20 Prozent zurück.
+- Beim deutlich ruhigeren Bund liegt dieses Mittel um 5 Prozent.
+- Über alle Zweiwochefenster des S&P 500 von 2001 bis 2010 lag das Minimum bei etwa 5 Prozent, das Maximum knapp über 100 Prozent und der Durchschnitt bei etwa 18 Prozent.
+- Über alle 300-Wochen-Fenster lagen Minimum, Maximum und Durchschnitt bei etwa 14, 24 und 19 Prozent.
+- Gold-Futures und Bund-Futures zeigen über Fenster von 2 bis 300 Wochen dasselbe Zusammenlaufen. Gold- und Bund-Volatilität in den Abbildungen wurden aus den Settlementkursen des Frontmonats gerechnet.
+- Im Aktienbeispiel ist die mittlere Volatilität, zu der die implizite zurückkehrt, 30 Prozent. April ist der Primärmonat.
+- Juni ändert sich mit 75 Prozent der April-Änderung, August mit 50 Prozent. April 34,27 liegt 4,27 über dem Mittel, Juni 33,20 liegt 3,20 darüber, August 32,14 liegt 2,14 darüber.
 
 ## Unterschiedliche Quellenpositionen
 

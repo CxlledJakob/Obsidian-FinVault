@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Market Making
@@ -21,6 +21,11 @@ aktualisiert: 2026-11-29
 - Market Maker, bei Ney die Specialists oder Insider, sind lizenzierte Großhändler, die beide Seiten des Marktes sehen und in den Aktien einen Markt machen.
 - Ein langfristiges Gleichgewicht von null entspricht dem Geschäft von Market Makern, die Liquidität bereitstellen und erwarten, dass Abweichungen vom aktuellen Preisniveau sich im Zeitverlauf korrigieren.
 - Market Maker sind in diesen Modellen die Liquiditätsanbieter, die den informierten Position Takern gegenüberstehen.
+- Manche Teilnehmer handeln als Mittler. Sie kaufen und verkaufen als Entgegenkommen für andere Marktteilnehmer und wollen an der Differenz zwischen Bid-Preis und Ask-Preis verdienen.
+- Ein Market Maker ist ein unabhängiger Händler oder eine Handelsfirma, gewöhnlich von einer Börse bestellt, bereit, in einem bestimmten Markt Kontrakte zu kaufen und zu verkaufen. Er muss in seinem Kontrakt sowohl einen Bid als auch einen Offer quotieren.
+- Ein Specialist ist ein Market Maker mit ausschließlichem Recht, in einem bestimmten Kontrakt oder einer Kontraktgruppe den Markt zu stellen. Er darf für eigene Rechnung handeln oder als Broker für andere auftreten und muss einen fairen und geordneten Markt aufrechterhalten.
+- Ein Local ist ein unabhängiger Händler an einer Rohstoffbörse. Locals erfüllen Funktionen, die denen von Market Makern an Aktien- und Aktienoptionsbörsen ähnlich sind.
+- Ein Order Book Official ist ein Börsenbeamter, der Market- oder Limit-Orders für Publikumskunden ausführt.
 
 ## Kernaussagen
 
@@ -71,6 +76,26 @@ aktualisiert: 2026-11-29
 - Große Quotes werden auch vermieden, weil ihre Füllung große Inventare erzeugt.
 - Ein erstklassiger OTC-Market-Maker konnte ein Profitcenter sein, unter anderem weil die Bid/Offer-Spreads von OTC-Papieren manchmal sehr groß waren.
 - Harris Upham hatte eine der besten OTC-Abteilungen; Smith Barney behielt sie nach der Übernahme, weil OTC-Market-Making ohne elektronischen Marktplatz ein eigenes Geschäft war.
+- In einem Wettbewerbsmarkt entsteht die Optionsprämie durch Angebot und Nachfrage. Käufer und Verkäufer stellen konkurrierende Bids und Offers; fallen sie zusammen, kommt der Handel zustande.
+- Ein Scalper liest aus der Aktivität einen Gleichgewichtspreis zwischen Käufern und Verkäufern, quotet darum einen Bid-Ask-Spread und versucht, zum Bid zu kaufen und zum Offer zu verkaufen, ohne längere Zeit long oder short zu sein. Den theoretischen Wert des Kontrakts bestimmt er nicht.
+- Ein Market Maker in einem Spread hat weniger Risiko, wenn er alle Kontrakte auf einmal ausführt, und stellt deshalb oft einen für den Händler günstigeren Preis. Im Beispiel wird aus 9 Bid und 16 Ask der Einzelmärkte ein Spreadmarkt von 11 Bid und 14 Offer.
+- Ein Market Maker bemüht sich, für einen ganzen Spread immer einen Bid und einen Ask zu nennen. Bei Straddle, Strangle, Butterfly oder Kalender geht das gewöhnlich schnell. Bei mehreren verschiedenen Optionen in ungewöhnlichen Verhältnissen kann die Berechnung mehrere Minuten dauern.
+- Im Beispiel ist der Straddle 6,25 zu 6,75. Die Aufteilung auf Call und Put ist den Parteien gleich, solange die Summe dem Spreadpreis entspricht, etwa 3,75 und 3,00 oder 2,00 und 4,75 für einen Kauf zu 6,75.
+- Spreadorders sind an fast allen Optionsmärkten üblich, elektronisch und im Präsenzhandel. Elektronische Plattformen nehmen meist die häufigsten Typen an. Komplexere Spreads gehen im Open Outcry an einen oder mehrere Market Maker.
+- Ein erfahrener Händler, besonders ein Market Maker, arbeitet oft lieber in weniger liquiden Märkten. Dort ist weniger Handelsaktivität, die Geld-Brief-Spanne aber viel weiter, und jeder Abschluss hat mehr Theoretical Edge.
+- Ein Fehler in so einem Markt bleibt lange bestehen. Von einem erfahrenen Händler wird erwartet, dass er Fehler selten hält.
+- Neuen Händlern wird geraten, in liquiden Märkten zu beginnen, damit sich ein verlustbringender Fehler relativ leicht schließen lässt und der Verlust klein bleibt.
+- Ein Market Maker garantiert fortlaufend Bid und Offer und ist Käufer oder Verkäufer letzter Instanz. Der Kunde darf zum besseren Preis anderer handeln.
+- Drei Fragen steuern Preis und Risiko: Was hält der Markt die Option wert, was hält der Market Maker sie wert, und welche Positionen trägt er.
+- Die einfachste Technik verdient nur den Spread, ohne Preistheorie, um einen Gleichgewichtspreis mit gleich vielen Käufern und Verkäufern. Solch ein Händler heißt Scalper und ist im Open Outcry üblich.
+- Der Gleichgewichtspreis ändert sich ständig. Im sehr schnellen Markt kann er falsch liegen, dann kauft oder verkauft der Market Maker mehr, als er will.
+- Die zweite Gewinnquelle ist theoretische Fehlbepreisung. Arbitrage wird geschlossen. Liegt der Markt unter oder über dem Modellwert, wird dynamisch bis zum Verfall oder bis zur Rückkehr zum theoretischen Wert gehedgt.
+- Sein wiederkehrendes Geschäft ist, einen Edge zu holen und das Risiko zu steuern, immer wieder.
+- Nach einem positiven Edge wäre das Ideal, alle Risiken auf null zu bringen, ohne Gewinn aufzugeben. Bei einem großen komplexen Buch ist das praktisch unmöglich.
+- Praktisch fragt er, welche Änderung die größte unmittelbare Gefahr ist. Die Antwort hängt von Risikobereitschaft, Kapital, Erfahrung und Marktkenntnis ab.
+- Ein Market Maker setzt die Preise nicht dauerhaft. Kurz zu Tagesbeginn bei wenig Information können Quotes den Preis bestimmen. Danach folgen sie der Aktivität, wie ein Thermometer die Temperatur anzeigt.
+- Ein Options-Market-Maker verdient typischerweise an höherem Optionshandelsvolumen, und höheres Volumen ist oft die Folge höherer Volatilität. Bei größerer Volatilität ist die Nachfrage nach Optionen größer. Er hat damit indirekt eine Long-Volatilitäts-Position, ohne sie absichtlich eingegangen zu sein.
+- Um diese indirekte Long-Position abzusichern, nehmen Market Maker manchmal eine Short-Volatilitäts-Position in Volatilitätskontrakten, am häufigsten im VIX. Abgesichert wird eigentlich das Handelsvolumen. Die VIX-Position darf nicht so groß sein, dass sie die Aufmerksamkeit von der eigentlichen Market-Making-Tätigkeit abzieht.
 
 ## Funktionsweise
 
@@ -118,6 +143,12 @@ aktualisiert: 2026-11-29
 - Anstiege müssen auf der Oberseite dramatischer werden, um das öffentliche Interesse für den Absatz der gewachsenen Lager zu wecken.
 - Die aktivsten Aktien brauchen längere Zeit für ihre Distribution.
 - Die Wirtschaft wird nach Ney zunehmend dramatischen Einbrüchen ausgesetzt, mit Inflation, Arbeitslosigkeit, hohen Zinsen und Rohstoffknappheit.
+- Bei Höchstweite 2,00 folgt aus Bid 63,00 ein Offer von höchstens 65,00 und aus Offer 47,00 ein Bid von mindestens 45,00. Enger ist erlaubt.
+- Ist das Minimum 100 Kontrakte, muss er mindestens 100 handeln. Die Größe darf größer und unbalanciert sein, etwa 500 mal 200.
+- Die Weitenregel gilt für diese Mindestgröße. Für 1.000 Kontrakte darf er etwa 62,00 bis 66,00 stellen.
+- Als Gegenleistung sind sehr niedrige Gebühren oder Vorrang möglich, etwa 50 Prozent einer Order gegen je 25 Prozent für zwei andere auf derselben Seite.
+- Er begrenzt Delta, Gamma, Theta, Vega und Rho. Nahe am Limit verschiebt er den Spread, bei zu negativem Gamma etwa von 63,00 bis 65,00 auf 63,50 bis 65,50 bei einem Wert von 64,00, damit Käufe wahrscheinlicher werden.
+- Ein Clearinghaus kann Kapital für 20 Prozent Kursbewegung in beide Richtungen oder für eine Verdopplung der impliziten Volatilität verlangen.
 
 ## Risiken und Grenzen
 
@@ -126,6 +157,11 @@ aktualisiert: 2026-11-29
 - Sie stellten weiter Liquidität zu übermäßig großzügigen Kursen, bis der Stop-out eine Liquiditätskrise auslöste.
 - Ein weiterer Bid-Ask-Spread hätte den verkaufsseitigen Orderflow stoppen können, weil die Verkäufer diese Abschläge nicht mehr akzeptiert hätten.
 - Ein weiterer Grund, große Quotes zu vermeiden, ist, dass aus ihrer Füllung große Inventare entstehen, die Market Maker nicht halten wollen.
+- Wird das Risiko zu groß, kann er nicht mehr frei handeln oder die Quotierungspflicht erfüllen und aus dem Geschäft gedrängt werden.
+- Hat er positives Speed, wird negatives Gamma bei weiter steigendem Kurs weniger negativ. Den zwischenzeitlichen Verlust kann er hinnehmen, weil das Gamma-Risiko danach sinkt.
+- Gesamtgamma 0 bei minus 2.388 allein im Strike 95 ist ein Warnzeichen. Inventar mit geballtem Risiko an einem Strike, einem Verfall oder in einer Sensitivität soll gestreut werden.
+- Drei Planungsfragen: Was tun, wenn der Markt gegen die Position läuft, was tun, wenn er für sie läuft, und was jetzt tun, damit ein späterer Gegenlauf weniger schadet.
+- Keine noch so genaue Analyse deckt jede Lage. Die implizite Volatilität kann sich anders ändern als erwartet, dann muss die Handlung unter den neuen Bedingungen Verlust begrenzen oder Gewinn sichern.
 
 ## Beispiele
 

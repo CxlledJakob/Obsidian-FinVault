@@ -18,6 +18,7 @@ aktualisiert: 2026-12-01
 
 ## Kurzdefinition
 
+- Händler in Forwards oder Futures nennen Basis die Differenz zwischen Kassapreis und Forward-Preis.
 
 ## Kernaussagen
 
@@ -63,15 +64,68 @@ aktualisiert: 2026-12-01
 - Zur Unvollkommenheit dieses Hedges gehören die schwierige exakte Nachbildung des Fondsportfolios und die Zinsen auf geliehene Wertpapiere; Pontiff (1996) findet im Querschnitt, dass höhere derartige Kosten mit größerer Fehlbewertung des Fonds gegenüber seinem Portfolio einhergehen.
 - Die in Japan gezeichneten und in Privatgeschäften an US-Anleger verkauften Puts auf den japanischen Aktienmarkt waren theoretisch ein attraktiver, aber ungenauer Hedge für jedes Aktienportfolio.
 - Ein Hedge eines diversifizierten Portfolios großer Aktien durch den Verkauf einer passenden Menge S&P-500-Index-Futures beseitigt Gewinne und Verluste aus breiten Marktbewegungen; der Anlageerfolg hängt danach davon ab, wie die eigenen Bestände gegenüber dem Markt abschneiden.
+- Der faire Forward-Preis ist der aktuelle Kassapreis plus die Kosten des sofortigen Kaufs minus die Vorteile des sofortigen Kaufs. Im Forward entfallen Kosten und Vorteile nicht, sie werden nur aufgeschoben und gehören deshalb in den Forward-Preis.
+- In den meisten Fällen ist die Basis negativ, weil die Kosten des sofortigen Kaufs die Vorteile überwiegen.
+- Ein normaler oder Contango-Warenmarkt ist ein Markt, in dem langfristige Futures mit einem Aufschlag gegenüber kurzfristigen Kontrakten handeln.
+- Liegt der Kassapreis einer Ware über dem Futures-Preis, ist der Markt backward oder in Backwardation. Zins- und Lagerkosten sind stets positiv; ein solcher Markt entsteht, wenn knappes Angebot einen Nutzer zwingt, für sofortige Ware so viel zu zahlen, dass die Kasse über dem Future liegt, etwa weil sonst die Fabrik vorübergehend geschlossen werden müsste.
+- Der Vorteil, die Ware sofort zu erhalten, heißt Convenience Yield. Ein genauer Wert ist schwer festzulegen. Sind Zins-, Lager- und Versicherungskosten bekannt, lässt sich die Convenience Yield aus dem Verhältnis von Kassapreis und Futures-Preisen ableiten.
+- Der Terminpreis im Cash-and-Carry ist Kassapreis plus Zinsen plus Lager- und Versicherungskosten. Bei 700 Dollar Kasse, 6 Prozent Jahreszins und 5 Dollar Lager und Versicherung im Monat ist der Zweimonats-Forward 700 plus (700 mal 0,06 mal 2/12) plus (2 mal 5), also 717 Dollar.
+- Liegt der Zweimonats-Forward bei 725 Dollar, kauft der Händler die Ware für 700, verkauft den Forward für 725 und trägt die Position bis zur Fälligkeit. Der Gewinn ist 8 Dollar und bleibt 8 Dollar, ob die Ware auf 800 steigt oder auf 600 fällt, weil alle Zahlungsströme beim Einstieg festliegen.
+- Die umgekehrte Arbitrage, die Ware zu verkaufen und einen Forward zu kaufen, ist an Rohstoffmärkten gewöhnlich nicht möglich, weil Rohstoffe anders als Finanzinstrumente nicht geliehen und leerverkauft werden können.
+- Cash-and-Carry nimmt einen großen Teil des Richtungsrisikos, weil langer Kassakontrakt und kurzer Forward gegenläufig tendieren. Zins-, Lager- und Versicherungsänderungen bleiben als Risiko.
+- Im Aktienoptionsmarkt ist der Basiswert aller Verfälle derselbe. General-Electric-Optionen haben immer die GE-Aktie, und die Aktie hat zu einem Zeitpunkt nur einen Preis. Bei Futures-Optionen kann jeder Verfall einen anderen Future als Basiswert haben.
+- Sind Serialmonate verfügbar, haben eine April- und eine Juni-Option denselben Basiswert, den Juni-Future. Ein März/Juni-Kalender hat für die März-Optionen den März-Future und für die Juni-Optionen den Juni-Future.
+- März- und Juni-Futures müssen sich nicht gemeinsam bewegen. Besonders an Rohstoffmärkten können kurzfristiges Angebot und kurzfristige Nachfrage Futures derselben Ware in verschiedene Richtungen treiben.
+- Wer einen Call-Kalender auf Juni gegen März kauft, muss die Möglichkeit einrechnen, dass der März-Future gegenüber dem Juni-Future steigt.
+- Weil Kauf oder Verkauf eines Futures keine Carrying Costs haben, wirken Zinsen auf Futures-Optionen nur gering und auf Futures-Options-Volatilitätsspreads nur relativ gering. Zinsen können den relativen Wert verschiedener Futures-Monate trotzdem verschieben. Der Ausgleich ist ein Futures-Spread zusammen mit dem Options-Kalender.
+- Bei Aktienoptionen mit zwei Verfallsdaten gibt es zwei Forwards, die nicht gleich zinssensitiv sind. Bei Aktie 100, Zins 8 Prozent, Dividende 0, drei Monaten bis März und sechs Monaten bis Juni sind die Forwards 102,00 und 104,00. Bei 10 Prozent werden sie 102,50 und 105,00. Der Juni-Forward reagiert stärker.
+- Bei ungefähr gleichen Deltas weitet ein Long-Call-Kalender, wenn die Zinsen steigen, und verengt sich, wenn sie fallen. Der Long-Call-Kalender in Aktien hat positives Rho, der Short-Call-Kalender negatives Rho.
+- Bei Puts ist die Zinswirkung umgekehrt. Steigen die Zinsen von 8 auf 10 Prozent, fällt der Juni-Put stärker als der März-Put, und der Put-Kalender verengt sich. Sinken die Zinsen, weitet er sich. Der Long-Put-Kalender hat negatives Rho, der Short-Put-Kalender positives Rho.
+- Die Zinswirkung hängt vor allem vom Zeitabstand der Verfälle ab. Sechs Monate, etwa März gegen September, wirken viel stärker als ein Monat, etwa März gegen April.
+- Hedgt ein Future eine physische Ware oder ein Wertpapier, bleibt Gewinn oder Verlust der physischen Position unrealisiert, während der Future die Variation sofort realisiert. Der korrekte Hedge ist deshalb nicht eins zu eins, sondern bestimmt sich aus den Zinsen auf die Variation. Hedger nennen dieses Risiko Tailing.
+- Im Futures-Optionsmarkt kann der Juni-Basiswert ein Juni-Future und der August-Basiswert ein August-Future sein. Weil das verschiedene Kontrakte sind, heben sich Long und Short nicht auf, und die Verbindung aus Conversion in einem Monat und Reversal in einem anderen ist kein echter Roll.
+- Rolls stehen am häufigsten im Aktienoptionsmarkt, weil alle Verfälle dieselbe Aktie haben und die Long-Aktienposition eines Monats die Short-Aktienposition des anderen immer ausgleicht.
+- Ein Roll beseitigt das Risiko der Basisposition nur bis zum kurzen Verfall. Danach kauft oder verkauft der Händler die Aktie zum Ausübungspreis. Die Position bleibt für Zins und Dividende empfindlich, und zwar umso stärker, je mehr Zeit zwischen den Verfällen liegt.
+- Für Aktienoptionen wird zuerst der Forwardpreis gebraucht. Bei sechs Monaten, 4,00 Prozent Zins und 0,45 erwarteter Dividende auf eine Aktie von 68,50 ist F = 68,50 × (1 + 0,04 × 6/12) − 0,45 = 69,42.
+- Bei den Euro-Bund-Optionen an der Eurex vom 25. Mai 2010 sind Juli und August Serial Months ohne eigenen Future. Basiswert der Juli-, August- und September-Optionen ist der September-Future bei 128,90. Der Juni-Future steht bei 129,38. In jedem aufgeführten Strike gilt Call minus Put gleich Future minus Ausübungspreis.
+- Der faire Preis eines Aktienindex-Forwards addiert zum Index die Zinskosten und zieht die erwarteten Dividenden ab: F = S × (1 + r × t) – D. Viele Händler nähern den Dividendenfluss als negativen Zins: F = S × [1 + (r – d) × t], wobei d die durchschnittliche annualisierte Dividende in Prozent ist.
+- Beispiel der Näherung: Index 100, vier Monate, Zins 6 Prozent, annualisierte Dividende 2,25 Prozent ergibt 100 × [1 + (0,06 – 0,0225) × 4/12] = 101,25. Für langfristige Forwards ist das ein brauchbarer Kompromiss; bei kurzfristigen Kontrakten erzeugen diskrete, ungleich über die Laufzeit verteilte Dividenden große Fehler.
+- Beim Dow Jones Industrial Index von Oktober bis Dezember 2012 liegt die annualisierte Dividende bei etwa 2,75 Prozent. Am Anfang des Dreimonatszyklus passt diese Schätzung; nach Zahlung aller Dividenden gegen Periodenende liegt die wahre Ausschüttung nahe null, und 2,75 Prozent überschätzt stark. Liegt die wahre annualisierte Restausschüttung über 2,75 Prozent, unterschätzt die pauschale Schätzung.
+- Die exakte Forward-Berechnung braucht je Aktie Dividendenhöhe, Zahltag und Indexgewicht und dazu die Zinsen, die auf jede Dividende vom Zahltag bis zur Fälligkeit verdient werden können.
+- Liegt der Future nicht auf dem fairen Wert des Haltens der Indexaktien, kauft der Händler das eine und verkauft das andere. Der Gewinn aus der Fehlbewertung wird erst bei Verfall voll realisiert, wenn Future und Indexwert konvergieren.
+- Indexarbitrage trägt Basisrisiken aus einem nicht festgeschriebenen Zins, aus falsch geschätzten Dividenden, aus Leerverkaufsbeschränkungen und aus dem Short-Zinssatz; jeder dieser Punkte kann die Strategie unpraktisch oder unprofitabel machen.
+- Eine den Index exakt nachbildende Aktienposition ist ein unvollkommener Hedge gegen den Future, weil eine Seite Stock-Type-Settlement und die andere Futures-Type-Settlement unterliegt. Aktiengewinn oder -verlust bleibt bis zum Verfall unrealisiert, der Future wird täglich als Variation gutgeschrieben oder belastet und verzinst sich; das ändert den erwarteten Arbitragegewinn. Der Text nennt das Settlement Risk.
+- Ohne Dividenden ist der faire Forward F = S × (1 + r × t). Je Indexpunkt soll der Future um 1 + r × t steigen. Diese Basis hängt von Restlaufzeit und Zinsniveau ab und muss angepasst werden, wenn Zeit vergeht oder die Zinsen sich ändern.
+- Portfoliomanager sichern fast immer lange Aktienbestände und verkaufen dazu Index-Futures. Der einseitige Verkaufsdruck drückt die Futures unter den theoretischen Wert. In Aktienindexmärkten weltweit besteht ständiger Abwärtsdruck; Futures über dem fairen Wert kommen vor, sind aber die Ausnahme.
+- Arbitrageure können diesen Abwärts-Bias nicht sicher beseitigen, weil ein Aktienkorb den Index nicht immer nachbildet und Leerverkäufe verboten sein oder nicht den vollen Zins einbringen können. Kauf- und Verkaufsdruck sind nicht symmetrisch; mehr Faktoren drücken den Future als sie ihn heben.
+- Kein Aktienindex-Future wird durch physische Lieferung der Indexaktien erfüllt, weil die Lieferung vieler Aktien einschließlich Bruchteilen für das Clearing unhandhabbar wäre. Der Barausgleich ist die Differenz zwischen dem Indexwert im Verfallsmoment und dem Settlement des Vortags. Bei Index 462,50, Vortag 461,00 und 100 Dollar je Punkt erhält der Long 150 Dollar, der Short zahlt denselben Betrag.
+- Die meisten Aktienindex-Futures und -Optionen werden zum Verfall anhand der Eröffnungspreise der Indexaktien abgerechnet, AM Expiration. PM Expiration auf den Schlusskursen gilt noch für eine kleine Zahl von Kontrakten. Optionen auf ETFs unterliegen der herkömmlichen PM Expiration; ihr Wert hängt von den Schlusskursen am Verfallstag ab.
+- Der Hedge einer Cash-Index-Option mit dem Index-Future ist unvollkommen, weil Future und Kassaindex nicht identisch sind. Der Future kann über oder unter seinem theoretischen Wert gegenüber dem Kassaindex handeln.
+- Bei den Quartalsverfällen März, Juni, September und Dezember konvergieren im Verfallsmoment der Kassawert des Index und der zugehörige Future. Für einen Serienmonat ohne eigenen Future ist der spätere Future nicht der richtige Forward.
+- Die Rückrechnung lautet F des späteren Monats gleich F des früheren mal (1 + r × t) minus den Dividenden dazwischen. Sie verlangt eine Schätzung der Dividenden zwischen den beiden Verfällen; diese Schätzung verschiebt die Basis zwischen den Forwards.
+- Aus Put-Call-Parität nah am Geld liegender November-Optionen, Call 34,80 und Put 29,85, zwei Monate, Zins 6 Prozent, folgt ein impliziter November-Forward von (34,80 – 29,85) × 1,01 + 1.000 = 1.005. Steht der Dezember-Future bei 1.010, beträgt die Basis 5,00, und November-Cash-Optionen werden mit Dezember-Future minus 5,00 bewertet, solange diese Differenz hält.
+- VIX-Futures müssen sich nicht im selben Maß ändern wie der VIX. Steigt oder fällt der Index, können die Futures um einen anderen Betrag steigen oder fallen, und sie können sich auch gar nicht ändern. Der VIX ist nicht leicht handelbar, deshalb fehlt die Arbitrage, die in einem Aktienindexfuture Futures und Index gleich schnell zwingt.
+- In einem herkömmlichen Future, in dem der Basiswert long oder short nachbildbar ist, müssen sich die Futures ungefähr gleich schnell ändern wie der Basiswert, sonst entsteht Arbitrage. Am Verfall laufen Index und Future zusammen. Je näher der VIX-Future am Verfall ist, desto enger folgt er einer Indexänderung. Eine Indexänderung am Verfall erscheint sofort im Futurepreis.
+- Der Futurepreis bildet ab, wo der Markt die implizite Volatilität des SPX am Verfall des Futures erwartet, nicht unbedingt den heutigen Indexstand. Ein Anstieg des Index muss den Future deshalb nicht um denselben Betrag heben.
+- Im normalen Contango verliert der Future bei unveränderten Marktbedingungen mit der Zeit an Wert, weil er die Termstrukturkurve hinunterläuft.
+- Für die meisten Händler ist die Nachbildung des Index keine realistische Wahl. Futurepreise sind deshalb oft unabhängig vom Indexpreis zu beurteilen. Die Änderung des Futures ist fast immer kleiner als die Änderung des Index.
 
 ## Funktionsweise
 
+- Für eine physische Ware gilt F = C mal (1 plus r mal t) plus (s mal t) plus (i mal t). C ist der Warenpreis, t die Restlaufzeit des Forwards, r der Zinssatz, s die jährlichen Lagerkosten je Einheit und i die jährlichen Versicherungskosten je Einheit. Lagerung und Versicherung werden bei physischen Waren gewöhnlich als ein Preis quotiert.
+- Kosten des Sofortkaufs sind bei einer physischen Ware der Zins auf den Kassapreis, Lagerung und Versicherung, der Vorteil ist die Convenience Yield. Bei Aktien sind die Kosten der Zins auf den Aktienkurs, die Vorteile Dividenden und Zinsen auf die Dividenden. Bei Anleihen und Notes sind die Kosten der Zins auf den Kurs, die Vorteile die Kupons und die Zinsen darauf. Bei Fremdwährung sind die Kosten der Zins für die Aufnahme der Inlandswährung, der Vorteil der auf der Fremdwährung verdiente Zins.
+- Der Viermonats-Forward rechnet den Zins aufgezinst: 700 Dollar zwei Monate zu 6 Prozent und danach 717 Dollar zwei Monate zu 6 Prozent kosten 7,00 plus 7,17, also 14,17 Dollar, zuzüglich 20 Dollar Lager und Versicherung, zusammen 734,17 Dollar. Die Rechnung nimmt einen konstanten Zins an, obwohl die Kreditkosten der zweiten Periode abweichen können, und lässt die Kreditkosten für Lager und Versicherung weg.
+- Zwischen Zwei- und Viermonatskontrakt sollen 17,17 Dollar Spread liegen. Ist der Spread 20 Dollar, ist er um 2,83 Dollar zu teuer, und der Händler kauft den Zweimonatskontrakt und verkauft den Viermonatskontrakt.
+- Wird der Spread aus Kauf des Zweimonats-Forwards zu 717 und Verkauf des Viermonats-Forwards zu 737 bis zur Fälligkeit getragen, ist der Gewinn 2,83 Dollar: minus 7,17 Dollar Zinsen auf 717, minus 717 Kauf, minus 10 Lager und Versicherung, plus 737 Lieferung.
 
 ## Voraussetzungen
 
+- Die Rechnung des fairen Forwards setzt hier denselben Zinssatz für Aufnahme und Anlage voraus. Für einen Händler liegen die Kreditkosten fast immer über dem Satz, den er beim Verleihen erzielt.
 
 ## Anwendung im Trading
 
+- An Rohstoff-Futures-Märkten wird ein Optionskalender häufig mit einer gegenläufigen Futures-Position ausgeglichen. Kauft der Händler zehn Call-Kalender, zehn Juni-Calls und zehn verkaufte März-Calls, und liegen beide Deltas nahe 50, ist er 500 Deltas long Juni und 500 Deltas short März. Nur noch volatilitätssensitiv wird die Position durch Kauf von fünf März-Futures und Verkauf von fünf Juni-Futures.
+- Dieser Futures-Ausgleich ist bei Aktienoptionen nicht nötig und nicht möglich, weil der Basiswert aller Monate identisch ist.
 
 ## Regeln und Kriterien
 
@@ -79,6 +133,10 @@ aktualisiert: 2026-12-01
 ## Risiken und Grenzen
 
 - Für Aktien oder Anleihen als Ganzes gibt es kein Ersatzportfolio und deshalb keine risikolose Absicherung, wenn die ganze Klasse fehlbewertet ist (Figlewski 1979, Campbell und Kyle 1993).
+- Werden nur Futures gehandelt, verschieben Zinsänderungen sowie Änderungen der Lager- und Versicherungskosten die Preisbeziehung der Monate. Steigen Zinsen und Lagerkosten nach dem Einstieg, weitet sich der Spread zwischen Zwei- und Viermonatskontrakt, und der Gewinn wird kleiner oder wird zum Verlust.
+- Der physische Rohstoffmarkt ist oft von großen Unternehmen dominiert. Den Spread in Futures auszuführen kann einfacher und billiger sein als der Zugang zur Ware, auch wenn Verkauf des Viermonats-Forwards und Kauf der Ware dasselbe Ergebnis hätten.
+- Werden die Zinsen hoch genug gesetzt, kann der Put-Kalender negativ werden, der langfristige Put ist dann weniger wert als der kurzfristige. Dasselbe gilt für den Call-Kalender, wenn die Dividenden hoch genug steigen.
+- Zahlt die Aktie keine Dividende, soll ein Call-Kalender immer über 0 wert sein, mindestens in Höhe der Carrying Costs der Aktie zwischen den Verfallsmonaten, auch bei sehr niedriger Volatilität. Das gilt nur, wenn eine Leerposition in der Aktie zwischen den Monaten getragen werden kann.
 
 ## Beispiele
 
@@ -86,6 +144,18 @@ aktualisiert: 2026-12-01
 - Wurgler und Zhuravskaya (1999) messen die Substitute im Geist von Roll (1988) danach, wie viel der vergangenen Rendite sich nachbilden lässt, und finden, dass sich selbst historisch schwer Portfolios bauen lassen, die mehr als 25 Prozent der Varianz mit der aufgenommenen Aktie teilen.
 - Die japanischen Puts waren viel billiger als Puts auf den US-Markt und boten deutlich mehr Potenzial, falls Japan auf historische Bewertungsniveaus fiel, weil der Markt nach US-Kriterien erheblich überbewertet war.
 - Bis Mitte 1990 war der japanische Aktienmarkt um 40 Prozent gegenüber den Niveaus weniger Monate zuvor gefallen, und die Put-Halter verdienten je nach Kontraktbedingungen ein Vielfaches des Einsatzes; der Rückgang ging nicht mit einem wesentlichen Fall der US-Kurse einher, sodass die Puts kein nötiger Hedge der US-Bestände waren, sondern eine gute Anlage, die unter anderen Umständen als Hedge hätte dienen können.
+- Im Landbeispiel kostet der Sofortkauf 100.000 Dollar. Bei 8 Prozent Jahreszins sind das 8.000 Dollar Zins. Die Grundsteuer von 2.000 Dollar ist in neun Monaten fällig; für die restlichen drei Monate kommen 40 Dollar Zins hinzu, zusammen 2.040 Dollar. Die Kosten des Sofortkaufs betragen 10.040 Dollar.
+- Die Vorteile des Sofortkaufs sind Öleinnahmen von 500 Dollar je Monat, über zwölf Monate 6.000 Dollar, plus 220 Dollar Zins auf die monatlichen Eingänge, zusammen 6.220 Dollar. Der faire Einjahres-Forward ist 103.820 Dollar. Stimmen beide Seiten den Rechnungen zu, ist der Sofortkauf zu 100.000 Dollar dem Forward zu 103.820 Dollar gleichwertig.
+- Die Basis in diesem Beispiel ist 100.000 minus 103.820, also minus 3.820 Dollar. Sie wird positiv, wenn die Öleinnahmen eines Jahres samt Zinsen die Kosten von 10.040 Dollar übersteigen; dann liegt der Forward-Preis unter dem Kassapreis.
+- Bei einem Dreimonats-Forward von 77,40 Dollar, 8 Prozent Zins, jährlichen Lagerkosten von 3,00 Dollar und jährlichen Versicherungskosten von 0,60 Dollar folgt aus der Forward-Formel ein Kassapreis von 75,00 Dollar. Liegt die Kasse im Markt bei 76,25 Dollar, beträgt die Convenience Yield 1,25 Dollar, der Aufpreis für sofortigen Zugang zur Ware.
+- Der Preis des 3:2:1-Crack-Spreads ist (2 mal Benzin) plus (1 mal Heizöl) minus (3 mal Rohöl), hier als 3 Gallonen Rohöl, die 2 Gallonen Benzin und 1 Gallone Heizöl ergeben. Den Spread kaufen heißt die Produkte kaufen und Rohöl verkaufen, weil die Raffinate mehr wert sind als das Rohöl.
+- Der Crack Spread weitet sich, wenn die Raffinierkosten oder die Nachfrage nach den Raffinaten steigen, und verengt sich, wenn Kosten oder Nachfrage fallen. Wer fallende Produktnachfrage erwartet, verkauft den Spread, wer steigende erwartet, kauft ihn.
+- Ein vergleichbarer dreiseitiger Spread im Sojamarkt ist der Crush Spread: Soja-Futures kaufen oder verkaufen und die Gegenposition in Sojaöl und Sojaschrot nehmen.
+- Bei Aktie 100, Volatilität 20 Prozent, Dividende 0, drei Monaten bis März und sechs bis Juni steigt der Call-Kalender bei Zinsen von 0, 3, 6, 9 und 12 Prozent von 1,65 über 2,01, 2,41 und 2,83 auf 3,29. Der Put-Kalender fällt von 1,65 über 1,27, 0,94 und 0,66 auf 0,42.
+- Eine höhere Dividende senkt den Aktien-Forward, eine niedrigere erhöht ihn. Liegt mindestens eine Dividendenzahlung zwischen den Verfällen, verengt eine Dividendenerhöhung den Call-Kalender und weitet den Put-Kalender. Eine Senkung wirkt umgekehrt. Der Call-Kalender hat negatives Dividendenrisiko, der Put-Kalender positives. Einen griechischen Buchstaben für das Dividendenrisiko gibt es nicht.
+- Bei Quartalsdividenden von 0, 0,50, 1,00, 1,50 und 2,00, Aktie 100, Volatilität 20 Prozent und Zins 6 Prozent, fällt der Call-Kalender von 2,41 über 2,11, 1,81 und 1,54 auf 1,28. Der Put-Kalender steigt von 0,94 über 1,13, 1,32 und 1,54 auf 1,78.
+- Über vier Tage im Juli 2011 stieg der VIX von ungefähr 19,4 auf 23,7, also um 4,4 Punkte. Der Frontmonat August, mit noch etwa drei Wochen bis zum Verfall, stieg nur um 2,0, von 19,3 auf 21,3. An den letzten beiden Tagen stieg der Index von 23,0 auf 23,8, die Futures änderten sich kaum.
+- Über vier Tage im Dezember 2008 fiel der VIX von ungefähr 52,4 auf 44,9, also um 7,5 Punkte. Der Frontmonat Januar fiel nur um 5,0, von 52,4 auf 47,4.
 
 ## Unterschiedliche Quellenpositionen
 

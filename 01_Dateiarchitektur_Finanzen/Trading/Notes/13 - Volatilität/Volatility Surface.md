@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/13 - Volatilität/13 - Volatilität|13 - Volatilität]]"
 weitere_hauptthemen: []
 unterthema: "Optionsvolatilität"
@@ -10,19 +10,21 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-01
 ---
 
 # Volatility Surface
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Die Volatility Surface entsteht, indem die Volatilitäts-Termstruktur über die Verfalldaten mit dem Volatilitätsskew über die Ausübungspreise verbunden wird.
 
 ## Kernaussagen
 
+- Eine Volatility Surface ist manchmal schwer vorstellbar, kann einem Händler aber die grundlegenden Volatilitätseigenschaften eines Optionsmarkts leichter sichtbar machen.
+- Je mehr Ausübungspreise und Verfalldaten verfügbar sind, desto genauer wird die Volatility Surface.
+- Die abgebildete Fläche der FTSE-100-Optionen vom 16. März 2012 entstand bei einem Indexstand von 5.966. Die Weizenfläche vom 27. Januar 2012 entstand bei einem Front-Month-Weizenfuture von 647. Dargestellt sind implizite Volatilität, Ausübungspreis und Monate bis zum Verfall.
 
 ## Funktionsweise
 

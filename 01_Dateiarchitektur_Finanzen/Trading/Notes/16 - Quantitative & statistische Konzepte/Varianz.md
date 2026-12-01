@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Varianz
@@ -292,6 +292,24 @@ aktualisiert: 2026-11-29
 - Vulture Investing behandelt Risiko als Verbündeten. Eigenkapital tief notleidender Firmen in volatilen Sektoren ist mehr wert als Eigenkapital ebenso notleidender Firmen in stabilen Sektoren.
 - Weil Eigenkapital eine Call-Option auf den Firmenwert ist, steigt der Wert des Eigenkapitals, sonst gleich, wenn die Varianz des Firmenwerts steigt. Aktionäre können deshalb in riskante Projekte mit negativem Kapitalwert investieren, die sie besserstellen und Anleihen sowie die Firma schlechterstellen.
 - Bei Konglomeratsfusionen nicht vollkommen korrelierter Ertragsströme sinkt die Varianz der Gewinne und Cashflows. Der Wert des kombinierten Eigenkapitals fällt, die Gläubiger gewinnen.
+- Die Forward-Volatilität folgt daraus, dass die Varianz, das Quadrat der Volatilität, direkt proportional zur Zeit ist.
+- Die Forward-Varianz mal (t2 minus t1) ist gleich der Varianz der langen Option mal t2 abzüglich der Varianz der kurzen Option mal t1.
+- Zinsen sind proportional zur Zeit, die Volatilität zur Quadratwurzel der Zeit. Deshalb lässt sich die Varianz über aneinanderliegende Intervalle zeitgewichtet zusammensetzen.
+- Die meisten Kontrakte auf realisierte Volatilität werden in Varianzpunkten abgerechnet. Die Varianz ist das Quadrat der Volatilität, und die Volatilität ist die Wurzel der Varianz. Deshalb heißen sie oft Varianzkontrakte oder Variance Swaps.
+- Zur Absicherung lässt sich eine Varianzposition wesentlich leichter nachbilden als eine Volatilitätsposition.
+- Die Varianz ist proportional zur Zeit. Ist die Varianz über t1 gleich σ1² und über einen anschließenden Zeitraum t2 gleich σ2², ist die Varianz über beide Zeiträume (σ1² mal t1 plus σ2² mal t2) geteilt durch (t1 plus t2). Varianzkontrakte lassen sich deshalb über ungleich lange aufeinanderfolgende Zeiträume kombinieren.
+- Wird in Volatilitätspunkten mit Vega-Nominal quotiert, aber in Varianzpunkten abgerechnet, ist jeder Varianzpunkt laut Konvention das Vega-Nominal geteilt durch das Doppelte des Volatilitätspreises.
+- Weil die Varianz das Quadrat der Volatilität ist, eskaliert der Abrechnungswert bei höherer Volatilität schnell. Viele Swaps haben deshalb einen Cap. Caps sind bei Einzelaktien häufiger als bei breiten Indizes. Außerbörslich können die Parteien jeden Cap aushandeln.
+- Verkauft ein Händler einen realisierten Varianzkontrakt bei einer Volatilität von 20, also einer Varianz von 400, verliert er, wenn die realisierte Volatilität darüber liegt, und gewinnt, wenn sie darunter liegt.
+- Nachgebildet wird die Varianz durch eine Optionsstrip über alle Ausübungspreise. Für eine konstante Varianzexposition wird von jeder Option 1/X² gekauft, wobei X der Ausübungspreis ist. Wird die gesamte Position über die Laufzeit des Variance Swaps dynamisch delta-neutral gehalten, entspricht ihr Gesamtwert genau der realisierten Varianz des Kontrakts.
+- Weil die Volatilität die Wurzel der Varianz ist, kann die Volatilitätsexposition nicht konstant sein, wenn die Varianzexposition konstant ist. Dieselbe Strip im Verhältnis 1/X² sichert die Varianz konstant ab, die Volatilität nicht.
+- Steigt oder fällt die realisierte Volatilität, kann ein Händler, der eine Volatilitätsposition mit einer solchen Strip absichert, nicht sicher sein, dass die Strip die Position genau ausgleicht. Diese Unsicherheit macht Volatilität schwer absicherbar. Deshalb werden solche Kontrakte gewöhnlich in Varianzpunkten abgerechnet.
+- Bei einer realisierten Varianz von 400, Volatilität 20, sind Varianz- und Volatilitätsergebnis gleich. Je größer der Abstand zwischen dem Varianzpreis 400 und der realisierten Varianz, desto größer wird der Unterschied der beiden Ergebnisse.
+- Lässt sich die nachbildende Long-Position zu einer Volatilität von 19 aufbauen, Varianz 361, gegen eine Short-Position bei 20, Varianz 400, ist der Arbitrage-Gewinn bei Abrechnung in Varianzpunkten 39 mal 250 Dollar gleich 9.750 Dollar. Jeder Varianzpunkt ist dabei das Vega-Nominal geteilt durch das Doppelte des Volatilitätspreises, hier 10.000 durch (2 mal 20) gleich 250 Dollar.
+- Die VIX-Methode wandelt die Kosten der Strip in einen Volatilitätswert um, analog zur impliziten Volatilität einer einzelnen Option, aber mit konstanter Varianzexposition.
+- Die Populationsvarianz teilt die Summe der quadrierten Abweichungen vom Mittelwert durch n, die geschätzte Stichprobenvarianz durch n − 1.
+- Wird der Mittelwert null gesetzt, gehen die quadrierten logarithmischen Renditen x_i² in die Rechnung ein.
+- Stichprobenmomente werden durch n − 1 statt durch n geteilt.
 
 ## Funktionsweise
 
@@ -332,6 +350,13 @@ aktualisiert: 2026-11-29
 - Die Varianz des Firmenwerts ist das Quadrat des Marktwertgewichts des Eigenkapitals mal der Aktienvarianz plus das Quadrat des Schuldgewichts mal der Anleihevarianz plus zweimal beide Gewichte mal die Korrelation mal die beiden Standardabweichungen.
 - Werden die eigenen Anleihen nicht gehandelt, werden Varianz und Korrelation ähnlich gerateter Anleihen eingesetzt.
 - In der finanziellen Not kann die firmeneigene Schätzung irreführen, weil Aktien- und Anleihepreise volatiler werden. Eine oft zuverlässigere Alternative ist die durchschnittliche Varianz der Firmenwerte anderer Firmen der Branche.
+- Das EWMA schätzt die Varianz der nächsten Periode als gewichtete Summe quadrierter Renditen. Die jüngste Rendite trägt das größte Gewicht.
+- Alle Gewichte summieren sich zu 1,00, und das Gewicht einer jüngeren Rendite ist größer als das einer älteren.
+- Ein Parameter λ zwischen 0 und 1, nie genau 1, erfüllt diese Nebenbedingungen.
+- Ein kleineres λ gibt jüngeren Renditen fortschreitend mehr Gewicht und diskontiert alte Renditen.
+- Ein größeres λ unterscheidet weniger zwischen alten und neuen Renditen. Geht λ gegen 1, konvergiert jedes Gewicht gegen 1,00 geteilt durch n.
+- In vielen Risikomanagementprogrammen liegt λ nahe 0,94.
+- Das EWMA ignoriert die Korrelation aufeinanderfolgender Renditen und die Rückkehr der Volatilität zum Mittel.
 
 ## Voraussetzungen
 
@@ -410,6 +435,12 @@ aktualisiert: 2026-11-29
 - Das Projekt mit Kapitalwert minus 2 Millionen setzt die Varianz des Firmenwerts von 0,16 auf 0,25. Das Eigenkapital steigt von 75,94 auf 77,71 Millionen Dollar, die Schuld fällt von 24,06 auf 20,29 Millionen.
 - Ausgangslage: Vermögenswert 100 Millionen Dollar, Nennwert zehnjähriger Zero-Coupon-Schuld 80 Millionen, Standardabweichung 40 Prozent, Eigenkapital 75,94 Millionen, Schuld 24,06 Millionen. Ein Projekt mit Kapitalwert minus 2 Millionen hebt die Standardabweichung auf 50 Prozent, die Varianz auf 0,25. Inputs: Basiswert 98 Millionen, Ausübungspreis 80 Millionen, Laufzeit 10 Jahre, risikoloser Satz 10 Prozent. Black-Scholes: Eigenkapital 77,71 Millionen, Schuld 20,29 Millionen, Firma 98 Millionen.
 - Lube & Auto und Gianni Cosmetics, Korrelation der Cashflows 0,4, Gewichte 0,4 und 0,6, Standardabweichungen 40 und 50 Prozent: die kombinierte Varianz ist 0,154. Das kombinierte Eigenkapital fällt von 210,42 auf 207,58 Millionen Dollar.
+- Annualisierte Volatilität 25 über zwei Monate und 22 über den folgenden Monat ergeben die annualisierte Varianz über drei Monate von 578, gerechnet als [(2/12) mal 625 plus (1/12) mal 484] geteilt durch (3/12).
+- Zahlt der Käufer 20 für 10.000 Dollar Vega-Nominal, ist jeder Varianzpunkt 250 Dollar wert. Bei realisierter Volatilität 19 Prozent ist der Verlust 250 mal (361 minus 400) gleich 9.750 Dollar, bei 23 Prozent der Gewinn 32.250 Dollar und bei 50 Prozent der Gewinn 525.000 Dollar.
+- Ein Cap bei Volatilität 40, Varianz 1.600, begrenzt Gewinn und Risiko auf 250 mal (1.600 minus 400) gleich 300.000 Dollar.
+- Bei 10.000 Dollar Vega und Preis 20 lauten Varianz, Varianz-Ergebnis, Volatilität und Volatilitäts-Ergebnis: 250 und minus 37.500 Dollar bei 15,81 und minus 41.900; 300 und minus 25.000 bei 17,32 und minus 26.800; 350 und minus 12.500 bei 18,71 und minus 12.900; 400 und null bei 20 und null; 450 und plus 12.500 bei 21,21 und plus 12.100; 500 und plus 25.000 bei 22,36 und plus 23.600; 550 und plus 37.500 bei 23,45 und plus 34.500.
+- Im Pinball-Beispiel ist das zweite Moment m2 = 9,0291. Die Summe aus quadrierter Abweichung mal Häufigkeit ist 695,2440 bei 77 Fällen und Mittelwert 7,4935.
+- Im Aktienbeispiel ist die Summe der quadrierten Abweichungen der logarithmischen Renditen 0,027140 bei zehn Renditen. 0,027140/10 ist der Durchschnitt der quadrierten Abweichungen, und dessen Wurzel ist 0,052096.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -499,3 +530,5 @@ aktualisiert: 2026-11-29
 - Practical Portfolio Performance Measurement and Attribution -- Bacon, Carl R_ -- 10_1002_9781119206309, 2012 jan 02 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781119206309 -- bc9440f8ca87cf4e34d9c3fda66edb46 -- Anna.pdf, S. 96–115 → [[Trading/Pilot/blocks/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r-block-006-p096-p115|S. 96–115]]
 
 ## Verwandte Themen
+
+- Parkinsons Aufsatz von 1980 schätzt die Varianz der Rendite aus den Extremwerten Hoch und Tief.

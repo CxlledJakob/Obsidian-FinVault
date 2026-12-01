@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-01
 ---
 
 # Market Order
@@ -20,6 +20,11 @@ aktualisiert: 2026-10-30
 
 - Kauf aus dem Orderbuch heißt Kauf zum Ask-Preis und ist gleichbedeutend mit einer Market Order zum Kauf.
 - Orderflow ist bei Lyons (2001) vorzeichenbehaftetes Transaktionsvolumen: plus 100 beim Kauf von 100 Einheiten, minus 100 beim Verkauf von 100 Einheiten.
+- Eine Market Order ist eine Order, die sofort zum aktuellen Marktpreis auszuführen ist.
+- Eine Market-on-Close-Order ist zum Marktpreis am Ende des Handelstags auszuführen.
+- Eine Market-if-Touched-Order ist eine Kontingenzorder, die zur Market Order wird, wenn der Kontrakt zu oder jenseits eines bestimmten Preises handelt.
+- Eine Stop-Order, auch Stop-Loss-Order, ist eine Kontingenzorder, die zur Market Order wird, wenn der Kontrakt zu einem bestimmten Preis handelt.
+- Eine Immediate-or-Cancel-Order wird automatisch gestrichen, wenn sie nicht sofort ausgeführt werden kann, und muss nicht vollständig gefüllt werden. Eine Fill-or-Kill-Order wird gestrichen, wenn sie nicht sofort und vollständig ausgeführt werden kann. Eine All-or-None-Order muss ganz oder gar nicht gefüllt werden.
 
 ## Kernaussagen
 
@@ -28,6 +33,9 @@ aktualisiert: 2026-10-30
 - Lernt ein großer Hedgefonds eine wichtige Nachricht, senden seine Algorithmen in Sekundenbruchteilen große Market Orders desselben Vorzeichens.
 - Die Dringlichkeit dieser Market Orders zeigt, dass die Information neu und nicht weit bekannt ist.
 - Market Maker schließen daraus auf informierte Händler und passen Bid und Ask sofort an.
+- Ein Optionsspread wird am häufigsten als Market Order eingereicht, also zur Ausführung zum aktuellen Marktpreis des Spreads, oder als Limit Order nur zu einem bestimmten Preis.
+- Eine Market Order auf einen Spread zielt auf den als ein Bid und ein Offer quotierten Spreadmarkt. Im Straddle-Beispiel ist das 6,25 zu 6,75.
+- Weitere oft verwendete Kontingenzorders sind All or none, Fill or kill, Immediate or cancel, Market if touched, Market on close, Not held, One cancels the other, Stop-Limit-Order und Stop-Loss-Order.
 
 ## Funktionsweise
 

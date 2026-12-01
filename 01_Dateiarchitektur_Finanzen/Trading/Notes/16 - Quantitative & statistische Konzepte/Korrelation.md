@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-01
 ---
 
 # Korrelation
@@ -348,6 +348,10 @@ aktualisiert: 2026-11-29
 - Bei einer Konglomeratfusion sinkt die Varianz von Ergebnis und Cashflows der verbundenen Firma, wenn die Ertragsströme nicht vollkommen korreliert sind. Das verbundene Eigenkapital verliert an Wert, die Gläubiger gewinnen.
 - Die Varianz des Firmenwerts ist das Quadrat des Eigenkapitalgewichts mal der Aktienvarianz plus das Quadrat des Schuldgewichts mal der Anleihevarianz plus zweimal beide Gewichte mal die Korrelation von Aktie und Anleihe mal die beiden Standardabweichungen. Das ist die Varianz eines Portfolios aus zwei Assets.
 - Werden die Anleihen der Firma nicht gehandelt, dienen die Varianz ähnlich gerateter Anleihen und die Korrelation dieser Anleihen mit der Aktie der Firma als Schätzer.
+- Der VIX ist im Allgemeinen negativ mit dem S&P 500 korreliert. Fällt der Index, steigt der VIX tendenziell, und steigt der Index, fällt der VIX tendenziell. Das zeigen die Abbildungen für 2003 bis 2012.
+- Die Korrelation der täglichen prozentualen Änderungen von S&P 500 und VIX über 2003 bis 2012 beträgt minus 0,7444. Die Ausgleichsgerade besagt, dass die prozentuale Änderung des VIX ungefähr 5,7-mal so groß ist wie die prozentuale Änderung des S&P 500, aber in der entgegengesetzten Richtung.
+- Die Korrelation zwischen der täglichen VIX-Änderung und der Änderung der realisierten Volatilität, nächste 30 Tage gegen vorherige 30 Tage, beträgt plus 0,1561. Sie ist sehr klein und wahrscheinlich bedeutungslos.
+- Die Korrelation zwischen der 30-Tage-Preisänderung des S&P 500 und der realisierten 30-Tage-Volatilität beträgt in der Stichprobe 2003 bis 2012 minus 0,3895. Das ist eine mäßige inverse Korrelation: fallende Aktienmärkte waren volatiler als steigende.
 
 ## Funktionsweise
 
@@ -403,6 +407,7 @@ aktualisiert: 2026-11-29
 - Bei Positionen mit umgekehrter Korrelation, die sich ausgleichen, können die Größen größer sein.
 - Zusätzlich soll die Volatilität N der kombinierten Positionen gerechnet werden, damit das Portfolio passend dimensioniert ist.
 - Je mehr vordefinierte Regeln die Positionsgröße auf Portfolioebene anpassen, desto erfolgreicher wird der Trade.
+- Zwischen der Bewegung des Aktienmarkts und Änderungen der impliziten Volatilität besteht eine inverse Korrelation, abgebildet für S&P 500 und VIX. Ein Portfoliomanager, der Aktien long ist, kann deshalb long VIX gehen, durch Kauf von VIX-Futures, Kauf von VIX-Calls oder Verkauf von VIX-Puts, damit ein Aktienrückgang wenigstens teilweise durch einen steigenden VIX ausgeglichen wird.
 
 ## Regeln und Kriterien
 

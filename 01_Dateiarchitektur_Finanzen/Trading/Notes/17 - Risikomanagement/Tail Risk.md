@@ -122,6 +122,26 @@ aktualisiert: 2026-12-01
 - Die Stammaktie insolventer Firmen hat einen Reorganisationswert, der oft nahe null liegt, und unkundige Anleger haben mit überteuerten Aktien viel Geld verloren, selbst nachdem der ungünstige Plan bekannt war.
 - Verliert ein Geschäft operativ Cash schon vor Zinsen, beschleunigen sich die Verluste bei hoher Hebelung; kommt die Wende nicht schnell, kommt sie vielleicht gar nicht.
 - In einer Panik kann Liquidität, die im Aufschwung meilenweit schien, nur zolltief sein.
+- Große Bewegungen treten real häufiger auf, als man erwartet. Politische und wirtschaftliche Umbrüche, wissenschaftliche Durchbrüche, Naturkatastrophen und Firmenübernahmen können Märkte dramatisch verschieben.
+- Dabei laufen Optionen ins Geld, von denen der Händler annahm, das sei unmöglich.
+- Die Netto-Kontraktposition am Rand ist das Restexposure nach einem solchen Lauf.
+- Wer sehr weit aus dem Geld verkauft hat, zahlt weiter Margin je kurzer Option, auch wenn er sie für wertlos hält. Er kauft nur zurück, wenn der Preis unter dieser Margin liegt.
+- Viele Börsen erlauben ein Cabinet Bid, meist eine Währungseinheit, unter dem normalen Mindestpreis. Bei einem Minimum von 5,00 Dollar an einer US-Börse kann das Gebot 1,00 Dollar sein. Die Bedingungen setzt die Börse.
+- Ein scheinbar begrenztes Buch kann an einem Rand unbegrenzten Gewinn und am anderen ein verheerendes Ergebnis haben, sobald alle Optionen wie Basiswerte wirken.
+- Bei dramatisch hoher Volatilität dreht ein zunächst negatives Delta ins Positive, sodass Aufwärtsbewegung erwünscht wird. Dafür müssten die Optionsdeltas sich 50 nähern.
+- Fallen Volatilität oder vergeht Zeit, laufen die Deltas von 50 weg. Im Extrem will die Position dann Abwärtsbewegung.
+- Über einem Aktienkurs von 85 wird das Delta der Beispielaktienposition negativ. Ein Übernahmeziel zwingt zur teilweisen Deckung durch höhere Calls, auch wenn diese teuer sind.
+- Die Histogramme täglicher Preisänderungen von S&P 500, Rohöl, Euro und Bund, Januar 2003 bis Dezember 2012, zeigen mehr große Moves, als die Ränder einer Normalverteilung vorhersagen, dazu mehr kleine und weniger mittlere Moves. Händler nennen das Fat Tails. Studien finden dasselbe bei fast allen börsengehandelten Basiswerten, nicht nur beim S&P 500 und nicht nur wegen 2008.
+- Beim S&P 500, Standardabweichung 1,31 Prozent, ist der größte Anstieg 11,58 Prozent am 13. Oktober 2008 ein 8,84-Standardabweichungs-Ereignis mit etwa 1 Chance in 2.000.000.000.000.000.000. Der größte Rückgang, 9,03 Prozent am 15. Oktober 2008, ist im Fließtext ein 6,75-Standardabweichungs-Ereignis mit etwa 1 in 350.000.000.000 und in der Tabelle eines mit 6,89 Standardabweichungen und 1 in 358.000.000.000. Taleb nennt solche unter der Normalverteilung praktisch unmöglichen Fälle Black Swans.
+- Bei 2.500 bis 2.600 Tagen treten diese größten Moves in der Stichprobe auf, während eine Normalverteilung sie nur einmal in vielen Millionen Fällen erwarten ließe.
+- Rohöl: +14,27 Prozent am 31. Juli 2008, 6,34 Standardabweichungen, 1 in 8.700.000.000; –10,80 Prozent am 7. Januar 2009, 4,80 Standardabweichungen, 1 in 1.260.000. Euro: +3,52 Prozent am 18. März 2009, 5,41 Standardabweichungen, 1 in 31.700.000; –2,40 Prozent am 24. Oktober 2008, 3,69 Standardabweichungen, 1 in 8.900. Bund: +1,98 Prozent am 1. November 2011, 5,40 Standardabweichungen, 1 in 30.000.000; –1,50 Prozent am 2. September 2003, 4,10 Standardabweichungen, 1 in 48.000.
+- Fette Ränder bedeuten eine größere Chance großer Moves in beide Richtungen und damit mehr Nachfrage nach aus dem Geld liegenden Optionen. Am Skew zeigt sich das als positive Kurtosis, eine stärkere Krümmung mit aufgeblähten Flügeln.
+- An börsengehandelten Märkten ist der Kurtosis-Koeffizient c im Skew-Polynom fast immer positiv, weil die Wahrscheinlichkeitsverteilungen stets etwas Fat-Tail-Charakter aufweisen.
+- Ein einmaliges dramatisches Ereignis, das die Volatilität über die Berechnungsperiode auf 50 treibt, bringt dem Käufer eines Variance Swaps im Beispiel mit 250 Dollar je Varianzpunkt und Preis 20 einen Gewinn von 250 mal (2.500 minus 400) gleich 525.000 Dollar. Der Verkäufer erleidet denselben Verlust und ist oft nicht bereit, dieses Risiko zu tragen.
+- Viele Variance Swaps begrenzen den Verfallswert durch einen Cap. Bei einem Preis von 20 und einem Volatilitäts-Cap von 40, Varianz 1.600, können Gewinn und Risiko nie größer werden als 300.000 Dollar.
+- Caps sind am häufigsten bei Variance Swaps auf Einzelaktien, wo ein einmaliges Ereignis die Volatilität drastisch heben kann, und seltener bei breiten Indizes, wo ein Ereignis in einer Komponente die Volatilität des gesamten Index kaum entsprechend stark trifft.
+- Gegenüber einer Lognormalverteilung impliziert der Optionsmarkt des FTSE 100 am 16. März 2012 eine größere Wahrscheinlichkeit einer großen Abwärtsbewegung und eine kleinere Wahrscheinlichkeit einer großen Aufwärtsbewegung.
+- Der Weizenoptionsmarkt am 27. Januar 2012 impliziert gegenüber einer echten Lognormalverteilung etwas mehr große Aufwärtsbewegungen und etwas weniger mittlere Aufwärtsbewegungen.
 
 ## Funktionsweise
 
@@ -157,6 +177,13 @@ aktualisiert: 2026-12-01
 - Venture-Capital-Verluste sind oft vollständige Auslöschungen, und ein großer Teil der Anlage steht auf dem Spiel.
 - Japanische Institute hielten einen ernsthaften Rückgang für unwahrscheinlich und verkauften Puts sehr billig; bis Mitte 1990 fiel der Markt um 40 Prozent, und die Käufer der Puts verdienten ein Vielfaches des Einsatzes.
 - Die Streuung von Junk Bonds über mehrere Branchen schützte nicht vor einem breiten wirtschaftlichen Abschwung oder einer Kreditkontraktion.
+- Im Beispiel ist die Kontraktposition an beiden Rändern short fünf. Das Delta nähert sich in beide Richtungen minus 500.
+- Bei sehr tiefen Kursen wirken 10 lange September-95-Puts plus 5 lange Basiswerte wie short 5. Bei sehr hohen Kursen wirken 10 kurze September-105-Calls plus 5 lange Basiswerte ebenfalls wie short 5.
+- Springt der Basiswert auf 150, ist die Aufwärtsposition long 6: netto short 7 Calls wirken wie kurze Basiswerte, 13 lange Basiswerte bleiben. Der Gewinn ist potenziell unbegrenzt, weil das Gamma positiv wird und das Delta schließlich positiv.
+- Abwärts ist die Position long 8: netto long 5 Puts wirken wie kurze Basiswerte, dazu 13 lange Basiswerte. Ein heftiger Fall ist potenziell verheerend.
+- Im Extrem hoher Volatilität ist das Delta minus 7 mal 50, plus 5 mal minus 50, plus 1.300 aus 13 Basisverträgen, zusammen plus 700. Vorher wird das Delta von minus 297 weniger negativ und dann positiv.
+- Im Extrem sinkender Volatilität oder vergehender Zeit, netto short 2 im Geld liegende Calls und netto long 20 im Geld liegende Puts, wird das Delta minus 200 minus 2.000 plus 1.300 gleich minus 900.
+- Die Aufwärts-Kontraktposition der Aktienposition, alle Calls plus Aktien, ist minus 76.
 
 ## Unterschiedliche Quellenpositionen
 

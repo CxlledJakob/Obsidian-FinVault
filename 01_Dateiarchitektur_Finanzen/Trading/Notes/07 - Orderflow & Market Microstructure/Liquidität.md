@@ -164,6 +164,34 @@ aktualisiert: 2026-12-01
 - Anlegen ist ein endloser Prozess der Liquiditätssteuerung: Cash wird in weniger liquide Anlagen getauscht und bei Fruchtung der Anlagen wiederhergestellt.
 - Der Austritt aus Chapter 11 ist ein verflüssigendes Ereignis für die Anspruchsinhaber: Eigner kleiner, illiquider Handelsforderungen oder großer Beträge von Bankschuld erleben eine wesentliche Verbesserung der Liquidität ihrer Bestände.
 - Die größte Liquidität brächte eine reine Cash-Zuteilung, aber selbst neue Schuld- oder Eigenkapitaltitel bieten voraussichtlich mehr Liquidität als Ansprüche gegen einen insolventen Schuldner.
+- In einem sehr liquiden Underlying-Markt mit engem Bid-Ask-Spread und vielen Kontrakten auf jedem Preis kann ein Händler, der schnell entscheiden muss, die Mitte des Spreads in das Preismodell eingeben. Sie ist dann eine brauchbare Schätzung, wo das Underlying gekauft oder verkauft werden kann.
+- In einem illiquiden Markt mit sehr weitem Spread und nur wenigen Kontrakten je Preis braucht der Underlying-Preis im Modell besondere Überlegung. Ändern sich die Preise schnell, ist selbst eine kleine Order zu den quotierten Preisen schwer ausführbar.
+- Bei den meisten aktiv gehandelten Underlyings trägt der Spread eine Differenz von 0,66 im Optionswert nicht. Ein 105-Call erreicht im Modell 3,60 erst, wenn die Aktie von 98,50 auf 100,16 steigt.
+- Scalping verlangt einen hochliquiden Markt, und Optionsmärkte sind selten liquide genug, um diese Handelsart zu tragen. Der Gewinn je Abschluss ist klein, deshalb muss oft genug gehandelt werden.
+- Bid-Ask-Spread und Liquidität können eine große Lambda-Position unpraktisch machen, verglichen mit einer ähnlichen Position im Basiswert.
+- Im Geld liegende Optionen werden tendenziell weniger aktiv gehandelt als die entsprechenden aus dem Geld liegenden Optionen. Ein nur durch Monat und Ausübungspreise benannter Strangle wird deshalb als aus dem Geld liegend verstanden.
+- Damit der Put-Butterfly einen mit den Spreads 1 und 2 vergleichbaren Theoretical Edge hat, muss er auf 100 mal 200 mal 100 in den Mai-46-, 48- und 50-Puts wachsen. Reicht die Liquidität dieser Puts nicht, ist die für das Gewinnziel nötige Größe nicht ausführbar.
+- Ein Teil des Spreads kann zu günstigen Preisen liegen; mit der Größe werden die Preise ungünstiger. Für Retail-Kunden steigen mit der Größe die Transaktionskosten.
+- Der Butterfly ist ein dreiseitiger Spread, Short Straddle und Ratio Spread sind zweiseitig. Der dreiseitige ist schwerer auf einmal zu den Zielpreisen zu bekommen.
+- Liquide Optionsmärkte mit vielen Käufern und Verkäufern sind deutlich weniger riskant als illiquide Märkte mit wenigen. Ein Spread aus sehr liquiden Optionen ist deutlich weniger riskant als einer mit einer oder mehreren illiquiden Optionen.
+- Ob ein Trade eingegangen wird, hängt oft daran, wie leicht er sich umkehren lässt. Liquide Optionsmärkte mit vielen Käufern und Verkäufern sind deutlich weniger riskant als illiquide Märkte mit wenigen. Ein Spread aus sehr liquiden Optionen ist weniger riskant als einer mit einer oder mehreren illiquiden Optionen.
+- Die liquidesten Optionen eines Marktes sind gewöhnlich kurzfristig und am Geld oder leicht aus dem Geld. Sie haben die engste Spanne, und viele Händler wollen sie handeln. Bei längerer Laufzeit oder tiefer im Geld weitet sich die Spanne, das Interesse nimmt ab, und tief im Geld liegende langfristige Optionen können wochenlang nicht handeln, während kurzfristige Optionen am Geld ständig aktiv sind.
+- Neuen Händlern wird der Beginn in liquiden Märkten geraten. Ein Fehler lässt sich dort relativ leicht schließen, und der Verlust bleibt klein. Ein erfahrener Händler, besonders ein Market Maker, bevorzugt oft weniger liquide Märkte: weniger Aktivität, aber eine viel weitere Spanne und mehr Theoretical Edge je Abschluss.
+- Neben der Liquidität der Optionen zählt die des Basiswerts. In einem illiquiden Optionsmarkt ist die Anpassung mit Optionen schwer; ist der Basiswert liquide, geht sie dort relativ leicht. Am gefährlichsten sind Märkte, in denen Optionen und Basiswert zugleich inaktiv sind. Dort sollen nur die erfahrensten Händler hinein.
+- Weil längere Kapitalbindung riskanter ist als kurze, soll eine Position in langfristigen Optionen einen größeren Theoretical Edge bieten. Aus demselben Grund liegen langfristige Zinsen tendenziell über den kurzfristigen.
+- Ist eine Option tief genug im Geld, um frühes Ausüben zu rechtfertigen, ist ihr Markt relativ illiquide. Der Bid-Ask-Spread ist dann voraussichtlich so weit, dass ein Verkauf fast sicher zu höchstens dem inneren Wert erfolgen muss.
+- Liegt der Preis genau auf dem inneren Wert, ist Ausüben gleich dem Verkauf und dem Ersatz durch den Basiswert. Liegt der Preis darüber und spielen Transaktionskosten keine Rolle, ist Verkaufen immer besser. Praktisch ist der Verkauf eines solchen Early-Exercise-Kandidaten meist keine brauchbare Alternative.
+- Dividend Plays waren in der Frühzeit des Optionshandels häufiger, als viele Optionen nicht ausgeübt wurden, die es hätten werden sollen. In effizienteren Märkten versucht das nur noch ein Berufshändler mit sehr niedrigen Transaktionskosten, und auch er wird auf die große Mehrheit der verkauften Calls assigned. Die Zuteilung der meisten börsengehandelten Optionen ist zufällig. Je größer das Open Interest des verkauften Calls, desto geringer die Wahrscheinlichkeit des Assignments.
+- Börsen setzen einen oder mehrere Market Maker ein, damit in einem Produkt Liquidität da ist. Er garantiert, fortlaufend einen Kauf- und einen Verkaufspreis zu quotieren.
+- Dadurch ist immer eine Gegenseite da. Der Kunde muss nicht mit ihm handeln, wenn andere besser kaufen oder billiger verkaufen.
+- Er ist der Käufer oder Verkäufer letzter Instanz.
+- Er hält Spreadsweite und Mindestgröße der Börse ein und darf bei sehr großen Orders wegen des Risikos weiter stellen.
+- Dafür kann er sehr niedrige Gebühren oder Vorrang erhalten, etwa 50 Prozent einer Order gegen je 25 Prozent für zwei Mitbieter.
+- Market Maker sind meist nur ein kleiner Teil der Teilnehmer und können doch über Erfolg oder Misserfolg eines börsengelisteten Produkts entscheiden.
+- Wird sein Risiko zu groß, kann er nicht mehr frei handeln und verliert den Vorteil seiner Rolle. Im Extrem erfüllt er die Quotierungspflicht nicht mehr.
+- Die Kosten eines periodischen Portfolio-Rebalancings sind typischerweise höher bei hoher Volatilität, weil sich die Bid-Ask-Spreads dann weiten.
+- Ein Scalper ist ein Floors-Händler, der fortlaufend zum Bid kaufen und zum Offer verkaufen will und gewöhnlich versucht, am Ende jedes Handelstags alle Positionen zu schließen.
+- Ein Market Maker, meist von der Börse bestellt, ist bereit, in einem bestimmten Markt zu kaufen und zu verkaufen, und muss sowohl einen Bid als auch einen Offer stellen.
 
 ## Funktionsweise
 
@@ -195,6 +223,8 @@ aktualisiert: 2026-12-01
 
 - Wird der Local zu long, senkt er zuerst das Gebot, um den Verkaufsfluss zu stoppen. Schneiden tiefere Preise den Verkauf nicht ab, liquidiert er die Longs und verstärkt den Verkauf.
 - Fällt die Zahl der Transaktionen unter das Niveau eines liquiden Marktes, wird Volumen nicht mehr als Marktanteil gelesen, sondern als absolute Zahl.
+- Bei einem mehrbeinigen Spread sind manche Beine wegen der Liquidität ihrer Märkte schwerer ausführbar. Das schwierigere Bein wird meist zuerst gehandelt, damit der Rest leichter folgt. Wird das leichtere zuerst ausgeführt und gelingen die übrigen nicht rechtzeitig oder zu einem vernünftigen Preis, bleibt eine nackte Position.
+- Gibt es keine Gegenpartei für den ganzen Spread, muss jedes Bein einzeln ausgeführt werden. Bis der Spread vollständig ist, trägt der Händler das Ausführungsrisiko des offenen Beins.
 
 ## Risiken und Grenzen
 
@@ -228,6 +258,7 @@ aktualisiert: 2026-12-01
 - Nach dem Home-Insurance-Spin-off wurde der City Investing Liquidating Trust von der New York Stock Exchange genommen und handelte zunächst nur im Pink-Sheet-Markt ohne Tickersymbol; Kurse waren weder online noch in den meisten Zeitungen erhältlich, was weiteren Verkauf auslöste und potenzielle Käufer abschreckte.
 - Die Trust-Anteile wurden zugleich in hohem Volumen zu etwa 3 Dollar gehandelt, deutlich unter dem inneren Wert.
 - Jamaica Savings Bank hielt zwei Drittel der Assets in US-Treasuries, Papieren anderer Bundesstellen oder Zahlungsmitteläquivalenten und war liquide, gut kapitalisiert und ohne wesentliches Geschäftsrisiko.
+- Am 1. März 2010 stand der S&P-500-Index bei 1115,71. In den an der CBOE gehandelten SPX-Optionen sind Volumen im Allgemeinen niedriger und die Geld-Brief-Spannen weiter bei späteren Fälligkeiten oder tief im Geld liegenden Optionen als bei der vorderen Fälligkeit oder bei Optionen am Geld und aus dem Geld. Abbildung 13-17 ist nur eine Teilliste; es gab mehr Strikes und Fälligkeiten, als sich abbilden ließen.
 
 ## Unterschiedliche Quellenpositionen
 
