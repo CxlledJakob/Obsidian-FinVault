@@ -125,5 +125,7 @@ aktualisiert: 2026-12-01
 - Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 77–96 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-005-p077-p096|S. 77–96]]
 - Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 153–172 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-009-p153-p172|S. 153–172]]
 - Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 191–210 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-011-p191-p210|S. 191–210]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 229–248 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-013-p229-p248|S. 229–248]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 248–267 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-014-p248-p267|S. 248–267]]
 
 ## Verwandte Themen

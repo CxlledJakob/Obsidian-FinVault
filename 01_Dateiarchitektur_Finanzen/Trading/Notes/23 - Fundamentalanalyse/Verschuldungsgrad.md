@@ -542,5 +542,12 @@ aktualisiert: 2026-12-01
 - Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 191–210 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-011-p191-p210|S. 191–210]]
 - Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 210–229 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-012-p210-p229|S. 210–229]]
 - Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 229–248 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-013-p229-p248|S. 229–248]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 134–153 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-008-p134-p153|S. 134–153]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 153–172 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-009-p153-p172|S. 153–172]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 172–191 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-010-p172-p191|S. 172–191]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 210–229 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-012-p210-p229|S. 210–229]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 248–267 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-014-p248-p267|S. 248–267]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 267–286 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-015-p267-p286|S. 267–286]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 514–533 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-028-p514-p533|S. 514–533]]
 
 ## Verwandte Themen

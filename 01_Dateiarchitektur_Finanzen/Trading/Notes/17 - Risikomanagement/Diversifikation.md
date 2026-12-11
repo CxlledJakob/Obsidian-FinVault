@@ -523,6 +523,15 @@ aktualisiert: 2026-12-01
 - Option Volatility and Pricing_ Advanced Trading Strategies -- Sheldon Natenberg -- 2nd ed, 2014 -- McGraw Hill Professional -- isbn13 9780071818773 -- 6a48d008bd9beef283debf7bad0b2e4a -- Anna’s Archive.pdf, S. 438–457 → [[Trading/Pilot/blocks/option-volatility-and-pricing/option-volatility-and-pricing-block-024-p438-p457|S. 438–457]]
 - Practical Portfolio Performance Measurement and Attribution -- Bacon, Carl R_ -- 10_1002_9781119206309, 2012 jan 02 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781119206309 -- bc9440f8ca87cf4e34d9c3fda66edb46 -- Anna.pdf, S. 77–96 → [[Trading/Pilot/blocks/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r-block-005-p077-p096|S. 77–96]]
 - Practical Portfolio Performance Measurement and Attribution -- Bacon, Carl R_ -- 10_1002_9781119206309, 2012 jan 02 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781119206309 -- bc9440f8ca87cf4e34d9c3fda66edb46 -- Anna.pdf, S. 343–362 → [[Trading/Pilot/blocks/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r-block-019-p343-p362|S. 343–362]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 305–324 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-017-p305-p324|S. 305–324]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 343–362 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-019-p343-p362|S. 343–362]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 419–438 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-023-p419-p438|S. 419–438]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 438–457 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-024-p438-p457|S. 438–457]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 457–476 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-025-p457-p476|S. 457–476]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 476–495 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-026-p476-p495|S. 476–495]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 495–514 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-027-p495-p514|S. 495–514]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 514–533 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-028-p514-p533|S. 514–533]]
+- Quantitative financial analytics_ the path to investment profits.pdf, S. 552–571 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-030-p552-p571|S. 552–571]]
 
 ## Verwandte Themen
 
