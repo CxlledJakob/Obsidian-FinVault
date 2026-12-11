@@ -515,5 +515,7 @@ aktualisiert: 2026-12-11
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 438–457 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-024-p438-p457|S. 438–457]]
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 476–495 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-026-p476-p495|S. 476–495]]
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 552–571 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-030-p552-p571|S. 552–571]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 115–134 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-007-p115-p134|S. 115–134]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 419–438 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-023-p419-p438|S. 419–438]]
 
 ## Verwandte Themen

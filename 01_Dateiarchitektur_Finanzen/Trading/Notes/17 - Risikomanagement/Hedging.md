@@ -697,6 +697,9 @@ aktualisiert: 2026-12-11
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 77–96 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-005-p077-p096|S. 77–96]]
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 381–400 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-021-p381-p400|S. 381–400]]
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 400–419 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-022-p400-p419|S. 400–419]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 20–39 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-002-p020-p039|S. 20–39]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 39–58 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-003-p039-p058|S. 39–58]]
+- Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 419–438 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-023-p419-p438|S. 419–438]]
 
 ## Verwandte Themen
 
