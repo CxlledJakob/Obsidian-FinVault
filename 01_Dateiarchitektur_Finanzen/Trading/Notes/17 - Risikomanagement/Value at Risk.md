@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Value at Risk
@@ -23,6 +23,7 @@ aktualisiert: 2026-11-29
 - Aus Sicht einer Aufsicht ist der VaR der minimale Verlust unter außergewöhnlichen Marktverhältnissen; beide Definitionen führen zum selben VaR.
 - Ist die Verteilungsfunktion des Verlusts stetig und bekannt, ist der VaR ihr (1 minus p)-Quantil, manchmal als oberes p-Quantil bezeichnet.
 - Das tägliche Gesamt-VaR eines Anlegers mit zwei Aktienpositionen ist die Wurzel aus VaR1 zum Quadrat plus VaR2 zum Quadrat plus 2 ρ mal VaR1 mal VaR2. VaR1 und VaR2 sind die VaR der Einzelpositionen.
+- Der VaR misst den schlimmsten erwarteten Verlust über ein gegebenes Zeitintervall unter normalen Marktbedingungen bei gegebenem Konfidenzniveau. Er liegt weit vom größtmöglichen Verlust entfernt.
 
 ## Kernaussagen
 
@@ -85,6 +86,13 @@ aktualisiert: 2026-11-29
 - Value at Risk ist das am weitesten verbreitete Risikomaß.
 - Am gebräuchlichsten sind ein tägliches VaR mit 99 Prozent und eines mit 95 Prozent Konfidenz. VaR kann auch über längere Zeiträume gemessen werden.
 - Ein tägliches VaR von 99 Prozent ist sehr konservativ, eines von 95 Prozent ist aggressiver.
+- In der Übersicht der beschreibenden Statistiken ist der VaR der erwartete maximale Verlust bei einem bestimmten Konfidenzniveau. Der Conditional VaR, der Expected Shortfall, ist der Tail Loss. Der modifizierte VaR ist der für Kurtosis und Schiefe angepasste VaR.
+- Der Potential Gain ist das positive, rechtsseitige Gegenstück zum Value at Risk.
+- Die Risikoeffizienz lässt sich als ex-post-VaR geteilt durch ex-ante-VaR messen, analog zu realisiertem Risiko geteilt durch prognostiziertes Risiko. Idealerweise ist das Verhältnis 1. Liegt es deutlich über 1, unterschätzt das Prognosewerkzeug das relative Risiko.
+- Ex-post-Risikomaße ändern sich nicht dramatisch. Für wirksame Risikokontrolle ist der von internen Systemen berechnete prognostizierte VaR mit dem tatsächlich realisierten Risiko der Portfolios zu vergleichen.
+- In der EIPC-Guidance ist Value at Risk ein Beispiel für ein absolutes Risikomaß, neben der Volatilität. Der Tracking Error ist das Beispiel für ein relatives Maß. Gemessen wird ex post, historisch, und ex ante, prognostiziert.
+- Im Beispielbericht wird ein prognostizierter Value at Risk bei 97,7 Prozent von 10.878.425 ausgewiesen. Er wird mit der parametrischen Varianz-Kovarianz-Methode berechnet.
+- Die Ex-ante-Analyse des Beispiels zeigt neben dem VaR den prognostizierten annualisierten Tracking Error und die prognostizierte annualisierte Gesamtvolatilität. Ex post wird der historische annualisierte Tracking Error gezeigt.
 
 ## Funktionsweise
 
@@ -110,6 +118,14 @@ aktualisiert: 2026-11-29
 - Ändern sich die Volatilitäten zugleich, was äußerst wahrscheinlich ist, ist diese Korrektur nur der Anfang. Die Volatilitäten könnten sich gegenüber den aktuellen Niveaus leicht verdreifachen. Die Unterschätzung des im Aktienmarkt eingegangenen Risikos ist potenziell massiv.
 - Das Portfolio wird gebacktestet und die Tage vom schlechtesten zum besten sortiert. Daraus wird eine Normalverteilung der Renditen gebildet.
 - Hat ein Portfolio bei 95 Prozent ein Ein-Tages-VaR von 3 Prozent, wird erwartet, dass es an 1 von 20 Tagen 3 Prozent oder mehr verliert.
+- Ein jährlicher VaR von 5 Millionen Pfund bei 95 Prozent Konfidenz bedeutet, dass der Jahresverlust nur einmal in 20 Jahren 5 Millionen Pfund überschreitet.
+- Wie der Tracking Error kann der VaR ex post oder ex ante berechnet werden. Üblich ist ex ante; ex post ist zusätzlich nützlich, um die Risikoeffizienz zu überwachen.
+- Die Varianz-Kovarianz-Methode, auch parametrisch, nimmt normalverteilte Portfoliorenditen an und braucht nur Mittelwert und Standardabweichung. Bei 95 Prozent ist der VaR gleich r quer minus 1,65 σ, bei 99 Prozent r quer minus 2,33 σ.
+- Die historische Simulation, auch nichtparametrisch, ordnet die tatsächlichen historischen Renditen vom schlechtesten zum besten Wert. Der VaR liegt am 95.-Perzentil.
+- Die Monte-Carlo-Simulation wählt ein Modell künftiger Portfoliorenditen, erzeugt mit einem Zufallsgenerator tausende hypothetische Renditen und bestimmt den VaR aus dieser Verteilung.
+- Die VaR-Ratio ist der VaR geteilt durch das Vermögen, also der prozentuale Anteil des Portfolios, der im Risiko steht.
+- Die Reward-to-VaR-Ratio ist (rP minus rF) geteilt durch die VaR-Ratio.
+- Der modifizierte VaR nach Favre und Galeano (2002) passt Schiefe und Kurtosis per Cornish-Fisher-Entwicklung an. zc ist 1,96 bei 95 Prozent und 2,33 bei 99 Prozent Konfidenz. Bei Normalverteilung, Schiefe und Exzess-Kurtosis null, reduziert er sich auf r quer minus zc mal σ.
 
 ## Voraussetzungen
 
@@ -124,6 +140,8 @@ aktualisiert: 2026-11-29
 ## Regeln und Kriterien
 
 - Neben dem Konfidenzintervall gibt der Trader sich ein Limit vor, zum Beispiel maximal 5 Prozent Verlust bei einem täglichen VaR von 95 Prozent.
+- Welches Risikomaß auch im Vordergrund steht, die Veränderung dieses Maßes über die Zeit ist zu überwachen. Ein plötzlicher Sprung kann von Datenfehlern, System- oder Modellfehlern, geänderten Modellannahmen oder einer beabsichtigten oder unbeabsichtigten Änderung des Portfoliorisikos kommen und ist mit dem Portfolio-Manager zu klären.
+- Risikocontroller dürfen nicht annehmen, das Maß sei genau; die Veränderung über die Zeit liefert die zusätzliche Information.
 
 ## Risiken und Grenzen
 
@@ -137,6 +155,11 @@ aktualisiert: 2026-11-29
 - LTCM nutzte VaR als Risikokontrolle, ebenso die Bond-Arbitrage-Desks mit denselben Trades. Als die Modelle Gefahr zeigten, folgte die Rückkopplung und ein Notverkauf epischen Ausmaßes.
 - Investmentbanken sahen ihre VaR steigen, während sie schwindenden Marktrenditen nachjagten. Das ist beunruhigend, weil die VaR bei fallender Volatilität hätten sinken sollen.
 - Dynamisches Hedging und VaR verstärken Markttrends. Fehlt ein fundamentaler Auslöser und scheitert der gemeinsame Reflation-Trade nur, weil alle ihn halten, laufen die Systeme just am Ausgang hoch.
+- Der VaR sagt nichts über die Form des Randes und die erwartete Verlustgröße jenseits des Konfidenzniveaus und ist insofern unbefriedigend. Der Conditional VaR berücksichtigt die Randform.
+- Der Tracking Error deckt als Ein-Standardabweichungs-Maß etwa 68 Prozent der Renditen. Eine Strategieänderung kann den Tracking Error senken und zugleich den VaR in den Rändern erhöhen. Die Präferenz des Kunden entscheidet, welches Maß relevanter ist.
+- Die Varianz-Kovarianz-Methode ist am leichtesten umzusetzen, scheitert aber an der Normalannahme. Portfoliorenditen und insbesondere Hedgefonds-Renditen sind nicht normalverteilt.
+- Die historische Simulation ist konzeptionell leichter zu erklären und für alle Assetarten geeignet, braucht aber sehr große historische Datenmengen. Die Monte-Carlo-Simulation ist komplexer und hat ein größeres Modellrisiko.
+- Die Cornish-Fisher-Anpassung arbeitet schlechter bei extremerer Schiefe und Exzess-Kurtosis.
 
 ## Beispiele
 
@@ -195,3 +218,6 @@ aktualisiert: 2026-11-29
 - Practical Portfolio Performance Measurement and Attribution -- Bacon, Carl R_ -- 10_1002_9781119206309, 2012 jan 02 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781119206309 -- bc9440f8ca87cf4e34d9c3fda66edb46 -- Anna.pdf, S. 286–305 → [[Trading/Pilot/blocks/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r-block-016-p286-p305|S. 286–305]]
 
 ## Verwandte Themen
+
+- Der Value at Risk misst die Unterseite; das Upside Potential misst den entsprechenden besterwarteten Gewinn.
+- Die Conditional Sharpe Ratio ist (rP minus rF) geteilt durch den Conditional VaR, die Modified Sharpe Ratio (rP minus rF) geteilt durch den modifizierten VaR.

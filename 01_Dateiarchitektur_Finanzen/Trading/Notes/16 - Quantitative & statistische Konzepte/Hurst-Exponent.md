@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-11
 ---
 
 # Hurst-Exponent
@@ -21,6 +21,7 @@ aktualisiert: 2026-11-05
 - Die Varianz der Logpreisänderung über die Spanne τ wird angenähert durch τ hoch 2H, und H ist der Hurst-Exponent.
 - Für einen geometrischen Random Walk ist H gleich 0,5, für eine mean-reverting Reihe ist H kleiner als 0,5, und für eine trendende Reihe ist H größer als 0,5.
 - Je weiter H gegen null sinkt, desto stärker ist die Mean Reversion, und je weiter H gegen 1 steigt, desto stärker ist der Trend; H misst also den Grad von Mean Reversion oder Trend.
+- Der Hurst-Index einer Renditereihe ist H gleich log(m) geteilt durch log(n), mit m gleich (Maximum der ri minus Minimum der ri) geteilt durch die Standardabweichung und n gleich der Zahl der Beobachtungen.
 
 ## Kernaussagen
 
@@ -36,6 +37,9 @@ aktualisiert: 2026-11-05
 - Der Hurst-Koeffizient hängt mit der spektralen Leistungsdichte des Rauschens und mit der fraktalen Dimension zusammen; Ehlers verwendet die Begriffe austauschbar.
 - Ein Hurst-Koeffizient zwischen 0,5 und 1 zeigt „persistentes Verhalten“, also langfristige Abhängigkeit; ein Wert zwischen 0 und 0,5 zeigt „antipersistentes Verhalten“.
 - Bei einem Wert von 0,5 (echter Random Walk) gibt es keine Korrelation zwischen einem Element und einem künftigen Element.
+- Ein Hurst-Index zwischen 0 und 0,5 spricht dafür, dass die Renditereihe eines Portfolio-Managers mean-reverting, also antipersistent, ist. Der Wert 0,5 spricht für eine völlig zufällige Reihe. Ein Wert zwischen 0,5 und 1 spricht für Persistenz, also Gedächtnis in der Renditereihe.
+- Persistente positive Renditen oder Überschussrenditen wären für einen Asset Manager eine wünschenswerte Eigenschaft.
+- H. E. Hurst entwickelte den Hurst-Index ursprünglich, um die optimale Wasserspeicherung am Nil zu bestimmen. Nilfluten sind extrem persistent mit einem Hurst-Index von 0,9. Aktienmärkte haben einen Hurst-Index von etwa 0,7, nach Clarkson (2001).
 
 ## Funktionsweise
 

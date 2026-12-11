@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Zinsstrukturkurve
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-01
 ## Kurzdefinition
 
 - Der Duration Spread, auch Steigung der Zinsstrukturkurve genannt, ist die Differenz der Renditen von Schuldpapieren gleicher Kreditqualität und verschiedener Duration, also verschiedener Restlaufzeit.
+- Die Zinskurve ist ein Graph verschiedener Rückzahlungsrenditen von Anleihen gegen die Restlaufzeit, eine Momentaufnahme der aktuellen Marktrenditen.
 
 ## Kernaussagen
 
@@ -104,6 +105,20 @@ aktualisiert: 2026-12-01
 - Anfang 2011 stand der T-Bill-Satz bei 0,13 Prozent und der T-Bond-Satz bei 3,29 Prozent. Damodaran setzt in die Prognose EP gleich 0,026 plus 0,6869 mal 0,0329 minus 0,3655 mal 0,0013 gleich 0,0481, das zugehörige KGV ist 20,77, gegen ein tatsächliches S&P-500-KGV von 15.
 - An den Festzinsmärkten ist eine übliche Strategie, kurzfristige Zinsinstrumente zu kaufen oder zu verkaufen und die Gegenposition in langfristigen Zinsinstrumenten einzugehen. Der Wert dieses Spreads hängt von Änderungen der Zinsstrukturkurve ab, der Beziehung zwischen kurz- und langfristigen Zinsen.
 - Treasury-Preise bewegen sich gegenläufig zu den Zinsen. Steigen die Zinsen, fallen die Treasury-Preise. Fallen die Zinsen, steigen die Treasury-Preise. Die Notierung erfolgt in Punkten und 32steln des Nennwerts.
+- Portfoliomanager wollen Wert schaffen, indem sie die sich ändernde Form der Zinskurve über die Zeit antizipieren. Die Performance festverzinslicher Anlagen wird von diesen Formänderungen getrieben.
+- Am kurzen Ende links stehen die Kurzfristzinsen. Nach rechts steigen die Renditen, weil über längere Zeiträume mehr Risiko erwartet wird; im abgebildeten Beispiel steigt die Kurve.
+- Die tatsächliche Form der Zinskurve spiegelt erwartete Änderungen der Kurzfristzinsen und die Risikoprämie für das Halten langfristiger Assets. Eine inverse Zinskurve kann anzeigen, dass eine Rezession erwartet wird.
+- Die Yield to Maturity oder Gross Redemption Yield berücksichtigt das Muster der künftigen Kuponzahlungen, die Restlaufzeit und die kapitalmäßige Rückzahlung am Ende. Sie entspricht dem internen Zinsfuß der Anleihe, dem Satz, der die abgezinsten Cashflows dem aktuellen Preis gleichsetzt.
+- Die Kupon-Zinskurve zeigt nur Anleihen mit demselben Kuponsatz. Die Par-Zinskurve zeigt nur Anleihen, die aktuell nahe am Nennwert notieren. Die Zero-Coupon- oder Spot-Kurve verwendet die Rendite von Nullkuponanleihen, die nur einen einzigen Cashflow bei Fälligkeit haben.
+- Anleihen sind eine Reihe definierter künftiger Cashflows und deshalb relativ leicht zu bepreisen. Systematisches Risiko in Form der Duration ist im Rentenprozess zentral.
+- Die sich ändernde Form der Zinsstrukturkurve lässt sich in drei Bewegungen zerlegen: Shift, Twist oder Slope, und Curvature oder Butterfly.
+- Der Shift-Effekt unterstellt eine parallele Verschiebung der Renditen an allen Laufzeitpunkten. Gemessen wird sie an bestimmten Laufzeiten oder als durchschnittliche Verschiebung über die ganze Kurve.
+- Twist oder Slope misst die Wirkung von Steigungsänderungen und anderen nicht parallelen Bewegungen. Die Kurve kann um einen Drehpunkt rotieren oder sich an einem Ende weniger stark bewegen als am anderen und dadurch steiler oder flacher werden.
+- Curvature misst die sich ändernde Krümmung der Kurve, etwa wenn sich die Renditen in der Mitte stärker ändern als am langen oder am kurzen Ende.
+- Carry ist ein zusätzlicher Renditebeitrag allein aus der Zeit. Bei sonst gleichen Bedingungen entsteht er aus der Konvergenz oder dem Rolldown, wenn die Anleihe der Fälligkeit näher kommt, und aus der Kuponrendite, wenn Zinsen auflaufen und gezahlt werden.
+- Die Gesamtrendite eines Anleiheportfolios lässt sich in Carry, die Bewegung der Zinsstrukturkurve, gemessen durch Shift, Slope und Curvature, und die Änderung der Credit Spreads zerlegen.
+- Portfoliomanager ziehen die Genauigkeit von Bottom-up-Modellen vor, die die Zinseffekte je Anleihe oder Instrument im Portfolio und in der Benchmark zerlegen und zu einer Attribution aggregieren, die zum Anlageentscheidungsprozess passt. Das unterscheidet sie von den Top-down-Ansätzen von van Breukelen und Campisi.
+- Im detaillierten Treasury-Beispiel beträgt die Zinsänderung bei der Benchmark-Duration von 4,88 genau −1,25 Prozent. Die Parallelverschiebung kostet (3,94 − 4,88) mal 1,25 Prozent = 118 Basispunkte, die nicht parallele Bewegung weitere 74 Basispunkte, weil die langen Sätze stärker fallen als die kurzen.
 
 ## Funktionsweise
 
@@ -115,6 +130,7 @@ aktualisiert: 2026-12-01
 - Fehlt eine gehandelte lange Lokalwährungskurve, liefern Forwards und Futures über die Zinsparität einen Satz. Bei einem Kassakurs von 38,10 Baht je Dollar, einem Zehnjahres-Forward von 61,36 und einem zehnjährigen US-Treasury-Satz von 5 Prozent ergibt sich ein zehnjähriger thailändischer risikofreier Satz von 10,12 Prozent. Formel: Forward gleich Kassa mal (1 plus thailändischer Zins) hoch t geteilt durch (1 plus US-Zins) hoch t.
 - Existiert nur ein Einjahres-Forward, wird der Einjahres-Lokalzins herausgerechnet, der Aufschlag über den einjährigen Treasury Bill auf die langfristige Treasury Bond gelegt. Mit Forward 39,95, einjährigem US-Satz 4 Prozent, thailändischem Einjahressatz 9,04 Prozent und Aufschlag 5,04 Prozent auf 5 Prozent zehnjährige US-Rendite folgen 10,04 Prozent auf zehn Jahre.
 - Die größte Grenze dieses Weges: Forwards über ein Jahr hinaus sind in vielen Schwellenmärkten schwer zu bekommen, gerade dort, wo man sie bräuchte.
+- Van Breukelen nähert die lokale Anleiherendite durch den Zins der Währung minus modifizierte Duration der Kategorie mal der Yield-Änderung dieser Kategorie. Der Zinssatz ist der lokale Zins im Sinne von Karnosky und Singer. Die implizite Yield-Änderung wird als (Rendite minus risikoloser Satz) geteilt durch die modifizierte Duration rückgerechnet.
 
 ## Voraussetzungen
 
@@ -136,6 +152,7 @@ aktualisiert: 2026-12-01
 - Monatliche Fama-Bond-Portfolio-Renditen, Januar 1952 bis Dezember 2008, T = 684, in Prozent, als Mittel, Standardabweichung, Schiefe, Exzess-Kurtosis, Minimum und Maximum: 1–12 Monate 0,45, 0,35, 2,47, 13,14, −0,40, 3,52; 12–24 Monate 0,49, 0,67, 1,88, 15,44, −2,94, 6,85; 24–36 Monate 0,52, 0,98, 1,37, 12,92, −4,90, 9,33; 48–60 Monate 0,53, 1,40, 0,60, 4,83, −5,78, 10,06; 61–120 Monate 0,55, 1,69, 0,65, 4,79, −7,35, 10,92.
 - Der NOB-Spread, Notes over Bonds, ist im Beispiel ein 10-Jahres-Treasury-Note-Future zu 116 und 14/32 gegen einen 30-Jahres-Treasury-Bond-Future zu 118 und 27/32. Der Spread ist 2 und 13/32.
 - Erwartet der Händler steigende Zinsen und dass die langfristigen Sätze schneller steigen als die kurzfristigen, verkauft er den 10-Jahres- gegen 30-Jahres-Spread. Wird er später zu 115 und 10/32 gegen 113 und 7/32 gehandelt, also 2 und 3/32, ist der Gewinn gegenüber 2 und 13/32 gleich 10/32.
+- Im Drei-Länder-Beispiel sind die so rückgerechneten Yield-Änderungen im Portfolio 0,59 Prozent für britische Anleihen bei Duration 7,8, 0,40 Prozent für japanische bei Duration 1,0, 0,75 Prozent für US-Anleihen bei Duration 4,0 und 0,62 Prozent für das Portfolio bei Duration 5,3. In der Benchmark sind es 0,50 Prozent bei Duration 5,0, 0,20 Prozent bei Duration 2,0, 0,93 Prozent bei Duration 3,0 und 0,62 Prozent gesamt bei Duration 3,9. Die Yields fallen bei den britischen und japanischen Beständen stärker als in der Benchmark und bei den US-Anleihen schwächer.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-11
 ---
 
 # Hurst-Trendpersistenz
@@ -26,6 +26,11 @@ aktualisiert: 2026-11-05
 - Je weiter H gegen null sinkt, desto stärker ist die Mean Reversion. Auf USD.CAD ist H gleich 0,49, die Reihe ist also schwach mean-reverting und nicht trendend.
 - Der Variance-Ratio-Test prüft die Null, dass H wirklich 0,5 ist. Für USD.CAD ist h gleich 0 und pValue gleich 0,367281, ein Random Walk bleibt möglich.
 - Stationarität bedeutet hier nicht, dass die Varianz zeitunabhängig und H gleich null ist, sondern nur, dass die Varianz langsamer wächst als bei normaler Diffusion.
+- Ein Hurst-Index zwischen 0,5 und 1 bedeutet, dass die Renditereihe persistent ist, also Gedächtnis hat. Persistente positive Renditen oder Überschussrenditen sind für einen Asset Manager wünschenswert.
+- Ein Hurst-Index zwischen 0 und 0,5 bedeutet mean-reverting oder antipersistent, der Wert 0,5 eine völlig zufällige Reihe.
+- Der Hurst-Index ist H gleich log(m) geteilt durch log(n), wobei m die Spannweite der Renditen geteilt durch die Standardabweichung und n die Zahl der Beobachtungen ist.
+- Aktienmärkte haben einen Hurst-Index von etwa 0,7, Nilfluten einen von 0,9, nach Clarkson (2001).
+- Lipper Micropal nutzt für das Persistenz-Ranking den Hurst-Index. Für den Kapitalerhalt verwendet Lipper die Summe der negativen Renditen über die kumulierte Periode.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Tail Risk
@@ -142,6 +142,13 @@ aktualisiert: 2026-12-01
 - Caps sind am häufigsten bei Variance Swaps auf Einzelaktien, wo ein einmaliges Ereignis die Volatilität drastisch heben kann, und seltener bei breiten Indizes, wo ein Ereignis in einer Komponente die Volatilität des gesamten Index kaum entsprechend stark trifft.
 - Gegenüber einer Lognormalverteilung impliziert der Optionsmarkt des FTSE 100 am 16. März 2012 eine größere Wahrscheinlichkeit einer großen Abwärtsbewegung und eine kleinere Wahrscheinlichkeit einer großen Aufwärtsbewegung.
 - Der Weizenoptionsmarkt am 27. Januar 2012 impliziert gegenüber einer echten Lognormalverteilung etwas mehr große Aufwärtsbewegungen und etwas weniger mittlere Aufwärtsbewegungen.
+- Der VaR sagt nichts über die Form des Randes und nichts über die erwartete Verlustgröße jenseits des Konfidenzniveaus. Conditional VaR, Expected Shortfall, Tail VaR und Tail Loss berücksichtigen die Form des Randes.
+- Aktienmärkte haben tendenziell dicke Ränder, also eine höhere Wahrscheinlichkeit extremer Ereignisse, als die Normalverteilung nahelegt. Tracking Error und VaR unter Normalannahmen können das Risiko unterschätzen.
+- Der Tracking Error ist ein Ein-Standardabweichungs-Maß und deckt etwa 68 Prozent der Renditen. Innerhalb einer Standardabweichung um den Mittelwert kann eine Strategieänderung den Tracking Error senken und zugleich den VaR in den Rändern erhöhen.
+- Anleger suchen tendenziell dünnere Ränder, also niedrigere Kurtosis.
+- Der modifizierte VaR passt Schiefe und Kurtosis per Cornish-Fisher-Entwicklung an und arbeitet schlechter bei extremerer Schiefe und Exzess-Kurtosis.
+- Historische Simulation ohne Normalannahme eignet sich besonders für den Conditional VaR.
+- Der Value at Risk misst die Unterseite; das Upside Potential misst den entsprechenden besterwarteten Gewinn.
 
 ## Funktionsweise
 

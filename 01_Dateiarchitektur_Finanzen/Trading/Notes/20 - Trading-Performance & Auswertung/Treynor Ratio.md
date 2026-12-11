@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/20 - Trading-Performance & Auswertung/20 - Trading-Performance & Auswertung|20 - Trading-Performance & Auswertung]]"
 weitere_hauptthemen: []
 unterthema: "Risikoadjustierte Kennzahlen"
@@ -10,19 +10,23 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-11
 ---
 
 # Treynor Ratio
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Die Treynor Ratio, Reward to Volatility, hat denselben Zähler wie die Sharpe Ratio, die Rendite über dem risikofreien Satz, im Nenner aber das systematische Risiko in Form des Betas: (rP minus rF) geteilt durch βP.
 
 ## Kernaussagen
 
+- Ist das Portfolio voll diversifiziert und ohne spezifisches Risiko, erzeugen Treynor Ratio und Sharpe Ratio dieselbe Rangfolge.
+- Die modifizierte Treynor Ratio setzt im Nenner das systematische Risiko σS gleich Beta mal Marktrisiko ein, (rP minus rF) geteilt durch σS, und liegt damit näher an der Form der Sharpe Ratio.
+- In der Übersicht steht die Treynor Ratio als Reward to Volatility: Rendite über dem risikofreien Satz geteilt durch systematisches Risiko oder Volatilität. Sie wurde vor der Sharpe Ratio definiert und wird in der Praxis selten genutzt.
+- Reward to Duration ist die Treynor Ratio für Rentenportfolios, wobei die modifizierte Duration das Beta als Maß des systematischen Risikos ersetzt: (rP minus rF) geteilt durch die modifizierte Duration.
+- Das Duration-Beta ist die Duration des Portfolios geteilt durch die Duration der Benchmark und misst die Sensitivität gegenüber Renditeänderungen im Verhältnis zur Benchmark, analog zum Beta.
 
 ## Funktionsweise
 
@@ -38,6 +42,8 @@ aktualisiert: 2026-10-26
 
 ## Risiken und Grenzen
 
+- Die Treynor Ratio ist durch MBA-Lehrpläne sehr bekannt und wird seltener genutzt, weil sie das spezifische Risiko ausblendet.
+- Sharpe bevorzugte die Treynor Ratio, weil er den Mehrwert unvollständiger Diversifikation für vorübergehend hielt. Der Performance-Analyst kann spezifisches Risiko bei historischen Renditen nicht ignorieren.
 
 ## Beispiele
 
@@ -55,3 +61,7 @@ aktualisiert: 2026-10-26
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 476–495 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-026-p476-p495|S. 476–495]]
 
 ## Verwandte Themen
+
+- Die Appraisal Ratio, auch Treynor-Black-Ratio, von Treynor und Black (1973) teilt Jensens Alpha durch das spezifische Risiko und misst die um systematisches Risiko bereinigte Belohnung je Einheit spezifischen Risikos. Sie wird selten genutzt; Bacon hält sie für erwägenswert.
+- Modified Jensen nach Smith und Tito (1969) teilt Jensens Alpha durch das systematische Risiko Beta und misst die systematisch bereinigte Rendite je Einheit systematischen Risikos. Die naheliegende Alternative teilt Alpha durch σS.
+- Fama (1972) erweitert die Treynor Ratio in „Components of investment performance“ zu einer weiteren Zerlegung der Portfoliorendite.

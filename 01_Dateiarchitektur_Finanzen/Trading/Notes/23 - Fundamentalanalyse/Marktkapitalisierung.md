@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Marktkapitalisierung
@@ -112,9 +112,17 @@ aktualisiert: 2026-12-01
 - Jeder weitere Punkt derselben Aktie hat denselben Punkteffekt auf den preisgewichteten Index. Der kleinere prozentuale Zuwachs wird dadurch ausgeglichen, dass der Punkt zugleich das Gewicht der Aktie erhöht.
 - In einem Total-Return-Index gelten alle Dividenden als sofort wieder angelegt. Ein Kursrückgang nur wegen der Dividende senkt den Index nicht; der Divisor wird bei jeder Dividende angepasst. Der DAX ist der bekannteste. Der S&P 500 erscheint als traditioneller und als Total-Return-Index; der traditionelle wird viel stärker beachtet.
 - Beispiel Total Return: Divisor 1,50, Index 100. A zahlt 1,00 und eröffnet bei 79. Der traditionelle Index öffnet bei (79 + 20 + 50) / 1,50 = 99,33. Der Total-Return-Index bleibt 100, der Divisor wird auf 1,49 gesetzt, weil (79 + 20 + 50) / 1,49 = 100.
+- Kursindizes und geometrische Indizes sind weder investierbar noch zugänglich. Die meisten Indizes der Performancemessung sind deshalb kapitalisierungsgewichtet: das Gewicht eines Titels ist normalerweise seine Marktkapitalisierung.
+- Ein Indexanbieter kann dieses Gewicht mit einem Streubesitzfaktor anpassen, wenn nicht die ganze Marktkapitalisierung dem allgemeinen Anlegerpublikum zur Verfügung steht.
+- Bei internationalen Indizes ist das Ländergewicht die Summe der für den Index qualifizierten Titel dieses Landes. Manche Indizes gewichten ganze Länder proportional zum BIP um, damit das Gewicht die Wirtschaftskraft besser abbildet.
+- Die Coverage eines Index ist der prozentuale Anteil der Marktkapitalisierung der enthaltenen Titel an der gesamten Marktkapitalisierung aller Titel dieses Marktes.
 
 ## Funktionsweise
 
+- Die Mehrheit der kapitalisierungsgewichteten Indizes ist ein Laspeyres-Index nach Étienne Laspeyres. Das Gewicht jedes Titels wird am Periodenanfang fixiert, die Indexrendite wird je endlicher Periode, typisch ein Monat, gerechnet, und die Monatsrenditen werden verkettet.
+- Der Laspeyres-Index der Periode ist die Summe aus Anfangsgewicht W_i mal dem Kursverhältnis P_t,i zu P_t−1,i. Mit Sektorrenditen lautet die Standardformel der meisten kommerziellen Indizes b = Summe W_i mal b_i.
+- Ein Paasche-Index nach Hermann Paasche verwendet die Gewichte am Periodenende. Für die Inflationsmessung überzeichnet Laspeyres die Inflation und unterzeichnet Paasche sie, weil Nachfrager bei steigenden Preisen die Menge senken. Für den Portfoliomanager ist Paasche nicht investierbar, weil die Menge erst am Periodenende bekannt ist. In der Performancemessung ist Laspeyres die relevante Form.
+- Marshall-Edgeworth mittelt Anfangs- und Endgewicht arithmetisch. Fisher nimmt das geometrische Mittel aus Laspeyres- und Paasche-Index. Beide sind nicht investierbar und werden in der Performancemessung selten verwendet.
 
 ## Voraussetzungen
 
@@ -130,6 +138,9 @@ aktualisiert: 2026-12-01
 
 ## Risiken und Grenzen
 
+- Der Index-Turnover ist die Marktkapitalisierung der Aufnahmen plus Löschungen, geteilt durch das Zweifache der durchschnittlichen gesamten Marktkapitalisierung. Aufnahmen und Löschungen entstehen durch Übernahmen, Geschäftsaufgaben oder große Änderungen der Marktkapitalisierung.
+- Der Turnover ist in Mid-Cap-Indizes am höchsten, weil Titel in den Large-Cap-Index aufsteigen und frühere Large Caps in den Mid-Cap-Index fallen.
+- Indizes tragen keine Transaktionskosten dieser Änderungen, Portfoliomanager schon. Bei sonst gleichen Bedingungen ist ein Index mit hohem Turnover schwerer zu schlagen. Manager starten gegenüber Indizes mit einem kleinen strukturellen Nachteil.
 
 ## Beispiele
 
@@ -158,9 +169,13 @@ aktualisiert: 2026-12-01
 - Harcourt Brace Jovanovich hatte im August 1989 eine gesamte Marktkapitalisierung aus Schuld- und Eigenkapitalpapieren von 4,6 Milliarden Dollar, die Junk Bonds notierten über pari; nach dem Parkverkauf für 1,1 Milliarden Dollar, 1,0 Milliarden netto Steuern, hätte sie logisch 3,6 Milliarden betragen, am 31. Januar 1990 lag sie bei nur 1 Milliarde, ein Rückgang um mehr als zwei Drittel in vier Monaten.
 - Die Bank of New England hatte nach dem Sturz der Nachranganleihen auf 10 bis 13 etwa 700 Millionen Dollar Nennwert an vorrangiger und nachrangiger Holding-Schuld mit einem Marktwert von weniger als 100 Millionen Dollar, während die Stammaktie bei etwa 3,50 Dollar eine Marktkapitalisierung von etwa 250 Millionen Dollar hatte und den Holding-Anleihen nachrangig war.
 - Ein diversifiziertes Portfolio von Aktien mit großer Kapitalisierung lässt sich durch den Verkauf einer passenden Menge S&P-500-Index-Futures gegen das Marktrisiko hedgen.
+- Beim aggregierten Kursindex bestimmt der Kurs das Gewicht, nicht die Marktkapitalisierung. Der Dow Jones Industrial Average, erstmals 1928 mit 30 Titeln, und der Nikkei Stock Average, erstmals 1950 mit 225 Titeln, sind solche Indizes. Bei Kapital- oder Zusammensetzungänderung wird der Divisor so angepasst, dass der Indexstand erhalten bleibt.
+- Ein geometrischer oder Jevons-Index multipliziert die Wealth Ratios der Titel, zieht die n-te Wurzel und multipliziert mit dem Basisindex. Eine prozentuale Kursänderung jedes Titels wirkt gleich stark. Solche Indizes lassen sich in echten Portfolios nicht nachbilden. Fiele ein Titel auf null, fiele theoretisch der ganze Index auf null; in der Praxis wird ein ausfallender Titel vorher entfernt. Der FT30 von 1935 ist ein Beispiel.
 
 ## Unterschiedliche Quellenpositionen
 
+- Ein Argument für Gleichgewichtung ist, dass der Manager jeden Titel gleichermaßen kaufen kann und Kapitalisierungsgewichte willkürlich seien. Solche Indizes geben definitionsgemäß relativ illiquiden kleineren Gesellschaften dasselbe Gewicht und sind für die ganze Branche nicht praktikabel.
+- Fundamentale Indizes behandeln die Marktkapitalisierung als schlechtes Gewicht, weil sie überbewertete Titel über- und unterbewertete untergewichtet. Die Gewichte stammen dann aus Buchwert, Umsatz, freiem Cashflow oder Dividenden. Am Ende entscheiden die Anforderungen des Kunden.
 
 ## Eigene Erkenntnisse
 

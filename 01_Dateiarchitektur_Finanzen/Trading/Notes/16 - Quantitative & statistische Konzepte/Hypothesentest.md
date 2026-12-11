@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Hypothesentest
@@ -27,6 +27,7 @@ aktualisiert: 2026-11-29
 - Prognosen einer stetigen Zielvariablen, etwa in einem Regressionsmodell, werden typischerweise mit einer Verlustfunktion bewertet, zum Beispiel dem quadratischen oder dem absoluten Fehler, wobei der Fehler gleich Prognose minus Istwert ist.
 - Eine notwendige Bedingung ist erforderlich, erzeugt die Wirkung aber nicht allein: Fehlt X, tritt Y nicht ein, doch das Vorliegen von X sichert Y nicht. Eine hinreichende Bedingung erzeugt die Wirkung: Wenn W, dann Y.
 - Die multivariate Portmanteau-Statistik Qk(m) prüft die Null, dass die ersten m Kreuzkorrelationsmatrizen ρ1 bis ρm alle null sind, gegen die Alternative, dass mindestens eine davon ungleich null ist.
+- Der Bera-Jarque-Test prüft Normalität, weil eine Normalverteilung Schiefe nahe 0 und Kurtosis nahe 3 haben soll: BJ gleich (n geteilt durch 6) mal (S zum Quadrat plus KE zum Quadrat geteilt durch 4).
 
 ## Kernaussagen
 
@@ -473,6 +474,7 @@ aktualisiert: 2026-11-29
 - Ein Betrag der t-Statistik über 1,6 genügt, um mit 95 Prozent sicher zu sein, dass sich die Mittel von hohem und niedrigem Portfolio unterscheiden und dass die Long-Short-Rendite nicht null ist.
 - Alle Länderstrategien bestehen beide Tests, und die Alphas zeigen in allen Fällen starke statistische Signifikanz; die t-Tests stehen in Klammern neben Alpha und Beta.
 - Die im Text genannten Signifikanzschwellen der t-Statistik sind einseitig 2,33 bei 1 Prozent und 1,66 bei 5 Prozent, zweiseitig 2,55 bei 1 Prozent und 1,96 bei 5 Prozent.
+- Bei einem Konfidenzniveau von 5 Prozent wird die Verteilung als normal verworfen, wenn die Bera-Jarque-Statistik 5,99 überschreitet, bei 1 Prozent wenn sie 9,21 überschreitet. Vollkommen normale Verteilungen haben BJ gleich 0.
 
 ## Risiken und Grenzen
 
@@ -621,6 +623,7 @@ aktualisiert: 2026-11-29
 - Am Ankündigungstag allein gibt es keinen Effekt, die durchschnittliche Überschussrendite ist 0,01 Prozent, kumuliert 0,46 Prozent, t = 1,27; über das ganze Fenster gibt es schwache positive Evidenz, am Tag plus 10 ist die kumulative Überschussrendite 1,80 Prozent bei t = 1,91, und die t-Statistiken sind auf dem 5-Prozent-Niveau knapp signifikant.
 - Die zwei Hypothesen dazu sind, dass Optionen Spekulanten anziehen und die Aktienvolatilität erhöhen, oder dass sie die Wahlmöglichkeiten und den Informationsfluss vergrößern und so Volatilität senken und Kurse heben.
 - Im KGV-Portfoliotest werden NYSE-Firmen Ende 1987 in fünf Klassen geteilt, die Renditen 1988 bis 1992 gleichgewichtet berechnet, die Betas aus Monatsrenditen 1983 bis 1987 gemittelt; ob die Unterschiede signifikant sind, sollen ein F-Test, ein Chi-Quadrat-Test oder ein t-Test zwischen niedrigster und höchster Klasse zeigen.
+- Im Beispiel sind Schiefe 0,08, Exzess-Kurtosis minus 0,57 und BJ gleich 0,35, aus n gleich 24. Stichprobenschiefe 0,09 und Stichproben-Exzess-Kurtosis minus 0,41.
 
 ## Unterschiedliche Quellenpositionen
 

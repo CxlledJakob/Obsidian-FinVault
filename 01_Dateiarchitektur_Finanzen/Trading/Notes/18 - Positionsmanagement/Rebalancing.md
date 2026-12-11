@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Rebalancing
@@ -70,6 +70,14 @@ aktualisiert: 2026-12-01
 - Diese Short-Volatilitäts-Position lässt sich absichern, indem eine Long-Volatilitäts-Position im VIX eingegangen wird.
 - Dynamisches Hedging kauft oder verkauft den Basiswert periodisch, um eine gewünschte Position zu halten, am häufigsten eine delta-neutrale Optionsposition.
 - Bei der theoretischen VIX-Nachbildung heben sich die Gammas der gekauften und der verkauften Strip ungefähr auf. Das Gesamtgamma liegt nahe null, und ein delta-neutrales Nachsichern ist nicht nötig. Die Position kann bis zum Verfall des VIX-Kontrakts getragen werden.
+- Darf das anfängliche feste Gewicht mit der Performance der Kategorien gleiten, kann der Unterschied zu einem echt festen Gewicht erheblich sein.
+- Der quartalsweise auf die festen Gewichte zurückgesetzte Index schlägt den Index mit gleitenden Gewichten. Der größte Teil dieser Outperformance entsteht im dritten Quartal.
+- Das feste Gewicht senkt das Aktienexposure zu Beginn der Periode unmittelbar vor einem starken Marktrückgang.
+- Die Jahresrendite aus festen 50-zu-50-Gewichten auf den Jahresrenditen der Kategorien wird quartalsweise nur mit gleitenden Gewichten nachgebildet, nicht mit in jedem Quartal erneut festen 50-zu-50-Gewichten.
+- Bei der Renditeattribution und bei der Risikoattribution sind die Rebalancing-Regeln der Benchmark offenzulegen. Bei einem Benchmarkwechsel sind die alte Benchmark und das Datum anzugeben.
+- Im Beispiel wird monatlich rebalanciert. Die Benchmark besteht aus 5 Prozent EUR Cash Index Z, 60 Prozent EUR Stock Index X und 35 Prozent World Stock Index Y.
+- Für die Ex-ante-Risikoanalyse wird angenommen, dass die strategische Asset-Struktur des Portfolios bei monatlichem Rebalancing über die Zeit stabil bleibt.
+- Firmen müssen den Einfluss des Portfolioumschlags offenlegen und wie dieser Umschlag ihre Annahme über die Stabilität der künftigen Asset-Struktur beeinflusst.
 
 ## Funktionsweise
 
@@ -80,6 +88,11 @@ aktualisiert: 2026-12-01
 - Im Beispiel mit 100.000 Dollar Startkapital, Hebel 5 und Tagesverlust von 10.000 Dollar werden zusätzlich 40.000 Dollar liquidiert, damit der Marktwert 450.000 Dollar beträgt.
 - Nach anschließendem Gewinn von 20.000 Dollar werden 80.000 Dollar Wertpapiere ergänzt, um auf 550.000 Dollar Marktwert zu kommen.
 - Bei CPPI wird das Handels-Subkonto nur bei einem neuen High Water Mark wieder auf den Anteil D des Gesamtkapitals aufgefüllt; bei Verlusten fließt kein Cash zurück.
+- Um die Jahresrendite nachzubilden, die aus 50 zu 50 Prozent auf den Jahresrenditen der Kategorien entsteht, müssen die Gewichte jedes Quartal mit der Marktentwicklung gleiten. 50 Prozent mal 8,56 Prozent plus 50 Prozent mal 14,22 Prozent ergibt 11,39 Prozent.
+- Nach dem ersten Quartal werden 50 Prozent mal 1,104 = 55,2 Prozent Aktien und 50 Prozent mal 1,023 = 51,15 Prozent Renten auf die Summe 106,35 Prozent normiert, also 51,9 und 48,1 Prozent.
+- Nach dem zweiten Quartal werden 51,9 Prozent mal 1,035 = 53,72 Prozent und 48,1 Prozent mal 1,013 = 48,72 Prozent auf die Summe 102,44 Prozent normiert, also 52,44 und 47,56 Prozent.
+- Nach dem dritten Quartal werden 52,44 Prozent mal (1 minus 0,157) = 44,21 Prozent und 47,56 Prozent mal 1,014 = 48,23 Prozent auf die Summe 92,43 Prozent normiert, also 47,83 und 52,17 Prozent für das vierte Quartal.
+- Mit diesen gleitenden Gewichten zinsen sich die Quartals-Benchmarkrenditen auf 11,39 Prozent auf. Mit festen Quartalsgewichten zinsen sie sich auf 11,94 Prozent auf.
 
 ## Voraussetzungen
 
@@ -99,6 +112,8 @@ aktualisiert: 2026-12-01
 - Regelbasiertes Momentum kauft die stärksten 10 bis 30 Prozent über 6 bis 12 Monate, hält 1 bis 3 Monate und bewertet das Portfolio dann neu und rebalanciert es.
 - DWA bewertet und rebalanciert seine Momentum-Portfolios vierteljährlich, AQR gewöhnlich vierteljährlich, der iShares-ETF auf den MSCI USA Momentum Index halbjährlich bei Gewichtung nach Volatilität.
 - Wer eine klare Meinung zur Richtung der Zinsen hat, soll die Mischung aus Aktien, Anleihen und Cash neu gewichten. Zinsprognosen für die Auswahl einzelner Aktien sind ein Verlustspiel.
+- Maßgeschneiderte Indizes werden oft mit festen Gewichten für Anlagekategorien definiert. Die Häufigkeit des Rebalancings dieser festen Gewichte muss in der Benchmarkdefinition stehen, weil die Kategorieperformance auseinanderläuft und die ursprüngliche strategische Allokation verschiebt.
+- Wegen Aufsicht oder Kundenwunsch enthalten maßgeschneiderte Indizes oft Höchstgrenzen für Titel, Länder oder Branchen. Diese Grenzen werden als feste Gewichte abgebildet, entweder an der Höchstgrenze oder auf einem festen Niveau darunter, damit der Manager ein Übergewicht halten kann.
 
 ## Risiken und Grenzen
 
@@ -109,12 +124,14 @@ aktualisiert: 2026-12-01
 - Verkäufe der Long-ETFs an einem starken Aufwärtstag könnten das Rebalancing-Momentum neutralisieren; die Backtests zeigen, dass das nicht oft geschah.
 - Der Effekt trifft auch ungehebelte ETFs wie SPY nahe dem Schluss; der gehebelte ETF vergrößert ihn nur.
 - Dieses Verkaufen in Verluste gilt als Ansteckungskanal von Krisen, unter anderem für den Quant-Einbruch im August 2007, weil ähnliche Bücher vieler Fonds eine Liquidationsspirale auslösen.
+- Ein gleichgewichteter Index muss zur Erhaltung der gleichen Gewichte positiv gelaufene Titel verkaufen und negativ gelaufene kaufen. Das erzeugt Transaktionskosten. Sind die Titelrenditen anhaltend, ist das fortlaufende Verkaufen eines gut laufenden Titels keine gute Strategie. Solche Indizes sind für passive Manager schwer nachzubilden.
 
 ## Beispiele
 
 - Ende Januar 2009 lag das Vermögen gehebelter ETFs bei 19 Milliarden Dollar; 1 Prozent Bewegung im SPX erzwingt Käufe oder Verkäufe von etwa 17 Prozent des Market-on-Close-Volumens.
 - DRN selbst lieferte vom 12. Oktober 2011 bis 25. Oktober 2012 eine APR von 15 Prozent und eine Sharpe Ratio von 1,8.
 - Hsu, Kaleshik und Li (2012) nennen jährliche Umschlagraten von 6,7 Prozent für S&P-500-Indexing, 14 Prozent für Fundamentalindexierung, 22,9 Prozent für Equal Weight und 49,2 Prozent für Minimum Variance, Daten 1967 bis 2000.
+- In Tabelle 3.3 bleiben die festen Gewichte bei je 50 Prozent Aktien und Renten. Die Jahresrenditen der Kategorien sind 8,56 Prozent Aktien und 14,22 Prozent Renten, die Jahresrendite des festen Index 11,94 Prozent. Beim gleitenden Gewicht ist die Jahresrendite 11,39 Prozent. Die Aktiengewichte gleiten über die vier Quartale von 50 über 51,90 und 52,44 auf 47,83 Prozent, die Rentengewichte von 50 über 48,10 und 47,56 auf 52,17 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

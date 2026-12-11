@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-11
 ---
 
 # Drawdown-Duration
@@ -19,10 +19,17 @@ aktualisiert: 2026-10-30
 ## Kurzdefinition
 
 - Die Drawdown-Dauer, Time under Water, ist die Zeit zwischen einem Höchststand und dem Moment, in dem der Gewinn den vorherigen Höchststand wieder übertrifft.
+- Bacon nennt die Drawdown-Dauer Recovery Time: die Zeit, bis ein einzelner Drawdown oder der Maximum Drawdown wieder auf das Ausgangsniveau zurückgeholt ist.
 
 ## Kernaussagen
 
 - Häufige Runs gleichen Vorzeichens erhöhen das Abwärtsrisiko, und die Time under Water ist eine Kennzahl für dieses Risiko.
+- Der Ulcer Index bindet die Dauer ein, indem je Periode die negative Rendite unter dem vorherigen Hoch, der High-Water-Mark, verwendet wird. Lange und tiefe Drawdowns wirken stark, weil die Underperformance seit dem letzten Hoch quadriert wird.
+- Dieses Vorgehen hängt von der Frequenz der Zeitperiode ab und bestraft Manager, die lange brauchen, um frühere Hochs wieder zu erreichen; es berücksichtigt Tiefe und Dauer zugleich.
+- Pain Ratio und Martin Ratio bestrafen Manager mit frühem High-Water-Mark. Bei diesen Ratios ist ein späterer Höchststand günstiger als ein früher.
+- Die Lake Ratio von Seykota (2003) verbindet Drawdown-Größe und Drawdown-Dauer: das Volumen der Täler der Performancekurve geteilt durch das Gesamtvolumen unter der kumulierten Rendite. Niedrigere Lake Ratios sind besser.
+- Die Lake Ratio gleicht frühe hohe Peaks zum Teil aus, weil sie Dauer und Zeitpunkt der Peaks berücksichtigt.
+- Das Talvolumen der Lake Ratio entspricht dem Pain Index. Die Peak Ratio ist die Inverse der Lake Ratio und liegt näher an den üblichen Rendite-Risiko-Ratios.
 
 ## Funktionsweise
 

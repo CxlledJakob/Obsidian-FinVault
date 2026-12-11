@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Korrelation
@@ -352,6 +352,12 @@ aktualisiert: 2026-12-01
 - Die Korrelation der täglichen prozentualen Änderungen von S&P 500 und VIX über 2003 bis 2012 beträgt minus 0,7444. Die Ausgleichsgerade besagt, dass die prozentuale Änderung des VIX ungefähr 5,7-mal so groß ist wie die prozentuale Änderung des S&P 500, aber in der entgegengesetzten Richtung.
 - Die Korrelation zwischen der täglichen VIX-Änderung und der Änderung der realisierten Volatilität, nächste 30 Tage gegen vorherige 30 Tage, beträgt plus 0,1561. Sie ist sehr klein und wahrscheinlich bedeutungslos.
 - Die Korrelation zwischen der 30-Tage-Preisänderung des S&P 500 und der realisierten 30-Tage-Volatilität beträgt in der Stichprobe 2003 bis 2012 minus 0,3895. Das ist eine mäßige inverse Korrelation: fallende Aktienmärkte waren volatiler als steigende.
+- Im Performancemessungs-Kontext ist die Korrelation von Portfolio und Benchmark das systematische Risiko geteilt durch das Gesamtrisiko.
+- Beta und Korrelation sind verbunden durch Beta gleich Korrelation mal σP geteilt durch σM.
+- Die Korrelation misst, welcher Teil der Portfoliovariabilität systematisch ist, verglichen mit der gesamten Variabilität.
+- R², der Determinationskoeffizient, ist das Quadrat der Korrelation und gleich systematische Varianz geteilt durch Gesamtvarianz.
+- Der Tracking Error ist σP mal der Wurzel aus (1 minus Korrelation zum Quadrat). Steigt die Variabilität, steigt der Tracking Error.
+- Bei zukunftsgerichteten Risikomaßen müssen Firmen breit beschreiben, mit welchen Methoden sie die Korrelation von Einzeltiteln, Sektoren oder Märkten untereinander schätzen.
 
 ## Funktionsweise
 
@@ -511,6 +517,7 @@ aktualisiert: 2026-12-01
 - Bei Lube & Auto und Gianni Cosmetics ist die Korrelation der Firmen-Cashflows 0,4. Die Gewichte sind 0,4 und 0,6, die Varianzen 0,16 und 0,25. Die kombinierte Varianz beträgt 0,154. Weil die Ertragsströme nicht vollkommen korreliert sind, fällt das kombinierte Eigenkapital von 210,42 auf 207,58 Millionen Dollar, und die Gläubiger gewinnen denselben Betrag.
 - In der McCaw-Aufgabe beträgt die Korrelation zwischen Aktien- und Anleihepreisen 0,5, die annualisierte Standardabweichung des Aktienkurses 35 Prozent und die der gehandelten Anleihen 15 Prozent, bei einer durchschnittlichen Schuldenquote von 60 Prozent über die letzten Jahre.
 - In der Aufgabe mit Lebensmittelverarbeitung und Autoreparatur beträgt die Korrelation zwischen den Geschäften 0,5. Die Standardabweichung des Firmenwerts liegt bei 25 Prozent in der Lebensmittelverarbeitung und bei 40 Prozent in der Autoreparatur.
+- Im Standardbeispiel ist die Korrelation 0,97, bei Kovarianz 14,1 sowie monatlichen Standardabweichungen 3,87 Prozent und 3,76 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -628,3 +635,5 @@ aktualisiert: 2026-12-01
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 552–571 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-030-p552-p571|S. 552–571]]
 
 ## Verwandte Themen
+
+- Muralindar (2000) schlägt mit M³ eine Erweiterung von M² vor, die Renditen zusätzlich auf eine Zielkorrelation für einen gewünschten Tracking Error anpasst und die Portfoliovariabilität auf die der Benchmark bringt. Tracking-Error-Ziele und absolute Renditeziele gelten gewöhnlich als unvereinbar.

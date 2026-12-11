@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Sharpe Ratio
@@ -24,6 +24,7 @@ aktualisiert: 2026-12-01
 - Die Sharpe Ratio ist die annualisierte durchschnittliche Rendite über dem risikofreien Satz, zum Beispiel 90-Tage-Schatzwechseln, geteilt durch die Standardabweichung der Renditen auf annualisierter Basis.
 - Die Sharpe Ratio ist die Überschussrendite geteilt durch die Standardabweichung dieser Rendite, also die Belohnung je Risikoeinheit: (Rendite minus risikofreie Rendite) geteilt durch die Standardabweichung der Rendite.
 - Den Tausch von Rendite und Volatilität drückt die Sharpe Ratio aus, die William Sharpe 1966 vorschlug: durchschnittliche Rendite geteilt durch die Standardabweichung der Renditen. Je größer die Ratio, desto günstiger der Tausch von Risiko, gemessen als Volatilität, und Ertrag.
+- Bacon nennt die Sharpe Ratio Reward to Variability, die Belohnung im Verhältnis zur Variabilität.
 
 ## Kernaussagen
 
@@ -151,6 +152,14 @@ aktualisiert: 2026-12-01
 - Portfoliomanager 1 hat die Jahresrenditen plus 19, minus 14, plus 27, minus 9 und plus 22 Prozent. Durchschnitt plus 9 Prozent, Fünfjahresergebnis plus 44,29 Prozent, Standardabweichung plus 17,01 Prozent, Sharpe Ratio 0,5291.
 - Portfoliomanager 4 erzielt in jedem der fünf Jahre genau plus 8 Prozent. Er hat den niedrigsten Durchschnitt und mit plus 46,93 Prozent das höchste Fünfjahresergebnis, bei einer Standardabweichung von 0. Die Tabelle weist für ihn keine Sharpe Ratio aus.
 - Manager 3 hat die höchste Durchschnittsrendite und das schwächste Fünfjahresergebnis. Manager 1 liegt mit plus 44,29 Prozent um 11 Prozent über den plus 33,20 Prozent von Manager 3. Die höhere Volatilität drückte die Gesamtrendite.
+- Anleger gelten als risikoavers: bei gleicher Rendite ziehen sie das Portfolio mit dem geringeren Risiko vor und übernehmen zusätzliches Risiko nur gegen höhere Rendite. Die Sharpe Ratio vergleicht Portfolios, deren Rendite und deren Risiko sich zugleich unterscheiden.
+- Hedgefonds-Stile sind überwiegend auf asymmetrische Renditen angelegt: Variabilität auf der Oberseite, nicht auf der Unterseite. Daraus entsteht eine erweiterte Familie risikobereinigter Maße für Anleger, die absolute und nicht relative Renditen suchen.
+- Die Adjusted Sharpe Ratio von Pézier und White (2006) ist die Sharpe Ratio mal [1 plus (S geteilt durch 6) mal SR minus ((K minus 3) geteilt durch 24) mal SR zum Quadrat] und bestraft negative Schiefe und Exzess-Kurtosis.
+- Die Conditional Sharpe Ratio ist (rP minus rF) geteilt durch den Conditional VaR. Ist der Expected Shortfall das Hauptanliegen, ist sie der Reward-to-VaR-Ratio vorzuziehen.
+- Die Modified Sharpe Ratio ist (rP minus rF) geteilt durch den modifizierten VaR, der für Schiefe und Kurtosis angepasst ist.
+- Die Omega-Sharpe-Ratio ist Omega minus 1 und erzeugt dieselbe Rangfolge wie die Omega Ratio.
+- Die Sharpe-Omega-Ratio ist der Spezialfall Kappa K1 nach Kaplan und Knowles (2004).
+- Die Reward-to-VaR-Ratio ist eine Sharpe-artige Kennzahl, in der die VaR-Ratio die Standardabweichung als Risikomaß im Nenner ersetzt.
 
 ## Funktionsweise
 
@@ -177,6 +186,17 @@ aktualisiert: 2026-12-01
 - Bei Futures sind die Finanzierungskosten null, weil es Kontrakte und keine zu finanzierenden Assets sind. Die Margin wird nicht abgezogen, weil das Cash auf dem Konto Zinsen trägt.
 - Bei Kreuzkursen sind sie null, sobald der Rollover in die Rendite eingeht, als log(1 + Zins der Basis) minus log(1 + Zins der Kurswährung) zusätzlich zur Log-Preisänderung.
 - Das Fünfjahresergebnis ist das Produkt der Jahresfaktoren. Bei Manager 1 ist 1,19 mal 0,86 mal 1,27 mal 0,91 mal 1,22 gleich 1,4429. Bei Manager 2 ist 1,25 mal 0,80 mal 0,77 mal 1,44 mal 1,24 gleich 1,3749. Bei Manager 3 ist 1,35 mal 1,15 mal 0,65 mal 1,65 mal 0,80 gleich 1,3320.
+- In der Grafik ist die Rendite die senkrechte und das Risiko die waagerechte Achse. Eine Gerade läuft vom risikofreien Satz auf der senkrechten Achse zum Punkt aus annualisierter Rendite und annualisierter Variabilität des Portfolios. Die Steigung dieser Geraden ist die Sharpe Ratio.
+- Je steiler die Steigung, desto weiter liegt das Portfolio im linken oberen Quadranten aus hoher Rendite und niedrigem Risiko.
+- Im Rendite-Risiko-Diagramm ist die Sharpe Ratio die Steigung der Geraden vom risikofreien Satz durch das Portfolio. Je steiler die Gerade, desto weiter liegt das Portfolio im Quadranten hoher Rendite und niedrigen Risikos.
+- Für den Vergleich aller Portfolios ist derselbe risikofreie Satz zu verwenden. Diese Rendite ist ohne Variabilität erreichbar.
+- M² ist die Rendite eines Portfolios mit derselben Sharpe Ratio, aber beim Risiko der Benchmark: rP plus Sharpe Ratio mal (σM minus σP). Gleichwertig ist (rP minus rF) mal σM geteilt durch σP plus rF.
+- M² trägt den Namen, weil Leah Modigliani (1997) und ihr Großvater Franco Modigliani das Maß vorgeschlagen haben.
+- Die arithmetische M²-Überschussrendite ist M² minus Benchmarkrendite. Bacon bevorzugt die geometrische Form (1 plus M²) geteilt durch (1 plus b) minus 1.
+- Die Differential Return passt die Benchmarkrendite an das Risiko des Portfolios an: rP minus [rF plus (b minus rF) mal σP geteilt durch σM].
+- M²-Überschussrendite und Differential Return desselben Portfolios weichen voneinander ab, weil die Sharpe-Geraden von Portfolio und Benchmark auseinanderlaufen.
+- GH1 von Graham und Harvey (1997) entspricht der Differential Return auf einer Effizienzgrenze aus Benchmark und risikofreiem Satz. Die Variabilität des risikofreien Satzes ist dabei nicht notwendig null.
+- GH2 entspricht M²: steigende Gewichte der tatsächlichen Portfoliorendite werden mit sinkenden Gewichten des risikofreien Satzes kombiniert und beim Risiko der Benchmark gemessen.
 
 ## Voraussetzungen
 
@@ -219,6 +239,9 @@ aktualisiert: 2026-12-01
 - Strategien mit hoher Rendite und niedriger Sharpe Ratio, im Beispiel 30 Prozent bei 0,3, lohnen den Backtest nicht; die hohe Durchschnittsrendite kann ein Zufall sein und wiederholt sich live wahrscheinlich nicht.
 - Sharpe Ratios sollte man mit durchschnittlichen Monatsrenditen und monatlichen Standardabweichungen berechnen, nicht mit annualisierten Größen.
 - Wer bei der Sharpe Ratio die zusammengesetzte Jahreswachstumsrate statt der Durchschnittsrendite verwendet, zählt den Effekt der Volatilität doppelt.
+- Für alle verglichenen Portfolios muss derselbe risikofreie Satz verwendet werden. Er ist die Rendite einer risikolosen Anlage, zum Beispiel Zinsen auf Kasse oder Treasury Bills, und ist ohne Variabilität erreichbar.
+- Zum Vergleich mehrerer Portfolios ist M² der Sharpe Ratio und der Differential Return überlegen, weil die angepasste Benchmarkrendite für alle Portfolios dieselbe bleibt. Die Differential Return verlangt je Portfolio eine eigene risikoangepasste Benchmarkrendite.
+- Anleger sollen hohe Durchschnittsrenditen, niedrigere Varianz oder Standardabweichung, positive Schiefe und niedrigere Kurtosis bevorzugen.
 
 ## Risiken und Grenzen
 
@@ -238,6 +261,8 @@ aktualisiert: 2026-12-01
 - Der Ulcer Index ist ein alternatives und möglicherweise überlegenes Risikomaß, das die Größe der Equity-Rücksetzer betrachtet, die von der Sharpe Ratio nicht direkt berücksichtigt werden.
 - Eine Sharpe Ratio von 6 bei einem neuronalen Netz mit etwa 100 Knoten belegt keine Prognosekraft, weil die Parameterzahl proportional zur Knotenzahl ist und jede Reihe so angepasst werden kann.
 - Eine Hochfrequenzstrategie auf den E-mini S&P 500 mit 200 Prozent durchschnittlicher Jahresrendite, Sharpe Ratio 6 und 50 Sekunden mittlerer Haltedauer ist als Backtest skeptisch zu sehen, weil Ordertypen, Ausführung und Mikrostruktur die Leistung bestimmen.
+- Negative Renditen erzeugen negative Sharpe Ratios, die weiterhin Bedeutung haben. Bei negativen Renditen ist mehr Variabilität günstiger als weniger, deshalb sind negative Sharpe Ratios schwer zu lesen, wenn höhere Variabilität stets als unerwünscht gilt.
+- Die Sharpe Ratio wird manchmal als risikobereinigte Rendite bezeichnet; sie ist eine Ratio. Sie ordnet Portfolios, die Größe der relativen Performance bleibt aber schwer zu beurteilen.
 
 ## Beispiele
 
@@ -308,12 +333,16 @@ aktualisiert: 2026-12-01
 - Die Fundamentalindizes haben eine höhere Rendite je Risiko als die kapitalisierungsgewichteten MSCI-Indizes, gezeigt für Welt, Australien, Frankreich, Deutschland, Hongkong, Italien, Japan, UK und USA, 1984 bis 2004.
 - Abbildung 1.1 vergleicht den Dow Jones Credit Suisse Global Macro Hedge Fund Index mit dem S&P 500 von Januar 1995 bis September 2013. Quelle sind Dow Jones, Credit Suisse und Bloomberg.
 - Tabelle 2.2 nennt für 2013 bei Rohstoffen eine Sharpe Ratio von 1,78 kurzfristig, 2,29 mittelfristig und 1,83 langfristig, bei Devisen 1,62, 1,80 und 1,00.
+- Bei risikofreiem Satz 2 Prozent hat Portfolio A 7,9 Prozent Rendite, 5,5 Prozent Risiko und Sharpe Ratio 1,07, Portfolio B 6,9 Prozent, 3,2 Prozent und 1,53, die Benchmark 7,5 Prozent, 4,5 Prozent und 1,22. B ist risikoadjustiert besser als A und die Benchmark.
+- M² beträgt 6,83 Prozent für A und 8,74 Prozent für B. Die arithmetische M²-Überschussrendite ist 6,8 minus 7,5 gleich minus 0,7 Prozent für A und 8,7 minus 7,5 gleich 1,2 Prozent für B.
+- Die Differential Return ist für A etwa minus 0,8 Prozent, aus 7,9 minus [2 plus (7,5 minus 2) mal 5,5 geteilt durch 4,5], und für B etwa 1,0 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 
 - Sorgen negative Renditen die Anleger, ist die Sharpe Ratio das falsche Performancemaß, weil sie die gewöhnliche Standardabweichung nutzt und Aufwärtsschwankung bestraft. Die Sortino Ratio teilt die Überschussrendite durch die Standardabweichung nur der negativen Überschussrenditen und bestraft Aufwärtsvolatilität nicht.
 - Für den US-Markt seit 1953 liegt die Sharpe Ratio bei etwa 0,34 und die Sortino Ratio bei 0,46. Die Chance eines absoluten Verlusts gegenüber Cash ist damit kleiner, als die Sharpe Ratio nahelegt.
 - Die rollierenden Fünfjahreswerte für den US-Aktienmarkt zeigen zu verschiedenen Zeiten eine höhere Sortino Ratio als Sharpe Ratio für alle, denen Underperformance gegenüber Cash wichtig ist.
+- Sharpe bevorzugte die Treynor Ratio, weil er den Mehrwert unvollständiger Diversifikation für vorübergehend hielt.
 
 ## Eigene Erkenntnisse
 

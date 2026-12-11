@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Survivorship Bias
@@ -45,6 +45,64 @@ aktualisiert: 2026-11-29
 - Märkte mit langer Historie und ohne systematisch geänderte Risikoaversion, Damodaran nimmt den US-Markt als Beispiel, sind Survivor-Märkte. Hätte man 1928 in die zehn größten Aktienmärkte der Welt investiert, die USA darunter, hätten bis 2010 nur wenige andere Märkte eine so hohe Prämie erzielt wie der US-Markt.
 - Manche dieser Märkte, etwa Österreich, hätten über 1928 bis 2010 wenig oder sogar negative Renditen gebracht.
 - Der Survivor Bias lässt historische Prämien für Märkte wie die USA größer ausfallen als die erwarteten Prämien, selbst wenn Anleger rational sind und Risiko in die Preise einrechnen.
+- Peer Groups leiden unter Survivorship Bias, weil schlecht laufende Portfolios geschlossen oder aus dem Universum genommen werden: der Assetmanager will ein schwaches Portfolio nicht in der Umfrage lassen.
+- Dadurch wird die langfristige Performance der Peer Group immer besser, denn die schlechten Portfolios gehören der langfristigen Historie nicht mehr an.
+- Mitte der 1980er Jahre in den USA zeigte die überwältigende Mehrheit der Managerpräsentationen überdurchschnittliche Performance. Ein Teil der unterdurchschnittlichen Manager wies dabei überdurchschnittliche Renditen aus.
+- Manager stellten den Track Record selektiv dar: Sie zeigten die günstigste Periode und oft ein einzelnes repräsentatives Konto, das zu den besser laufenden Konten der Strategie gehörte. Lief dieses Konto schlecht, wurde ein Grund gefunden, ein neues zu wählen.
+- GIPS verlangen, alle diskretionären Portfolios in mindestens einem Composite ähnlichen Stils oder ähnlicher Strategie zu führen und alle auf diese Strategie gemanagten Konten einschließlich verlorener Konten aufzunehmen. Das soll das Cherry-Picking gut laufender Konten beseitigen.
+- Jedes Portfolio muss mindestens einem Composite angehören, damit der Performance-Nachweis eines schlecht laufenden Kontos nicht verloren geht. Composite-Definitionen dürfen sich deshalb überlappen.
+- Die Firmendefinition muss sinnvoll, rational und fair sein und darf nicht eng dazu genutzt werden, schlecht laufende Produktbereiche aus dem Track Record auszuschließen. Empfohlen wird die breiteste sinnvolle Definition.
+- Innerhalb einer Organisation dürfen mehrere Firmen definiert werden, und nicht alle müssen gleichzeitig compliant sein. Diese oft geografisch genutzte Flexibilität darf nicht dazu dienen, einen underperformenden Unternehmensteil auszuschließen.
+- Die Möglichkeit, die Firma bis zum 1. Januar 2005 nur über die in einer oder mehreren Basiswährungen verwalteten Assets zu definieren, entfällt danach. Zuvor hatten britische Firmen erreicht, für die AIMR-Standards nur ihre US-Dollar-Assets einbeziehen zu müssen.
+- GIPS verlangen anfangs mindestens fünf Jahre jährlich dargestellte Performancehistorie und den Aufbau auf zehn Jahre, sobald die Daten vorliegen. Das soll das Cherry-Picking von Zeiträumen vermeiden und etwas über die Stetigkeit der Performance zeigen.
+- Beendete Portfolios müssen in den historischen Renditen des zuständigen Composites bis zur letzten vollen Messperiode enthalten bleiben, in der das Portfolio unter Verwaltung stand (3.A.4).
+- Alle tatsächlichen, gebührenpflichtigen, diskretionären Portfolios müssen in mindestens einem Composite enthalten sein. Gebührenfreie diskretionäre Portfolios dürfen mit angemessener Offenlegung enthalten sein. Nichtdiskretionäre Portfolios dürfen nicht in die Composites einer Firma (3.A.1).
+- Composites dürfen nur Assets under Management innerhalb der definierten Firma enthalten. Firmen dürfen simulierte oder Modellportfolios nicht mit der tatsächlichen Performance verknüpfen (3.A.8).
+- Portfolios dürfen nur bei dokumentierten Änderungen der Kundenvorgaben oder bei Neudefinition des Composites von einem Composite in ein anderes wechseln. Der historische Track Record muss beim zuständigen Composite bleiben (3.A.5).
+- Neue Portfolios müssen zeitnah und einheitlich aufgenommen werden, sobald sie unter Verwaltung kommen, sofern der Kunde nichts anderes vorschreibt (3.A.3).
+- Prüfer müssen feststellen, dass alle tatsächlichen diskretionären gebührenpflichtigen Portfolios in einem Composite enthalten sind, dass die Discretion-Definition über die Zeit einheitlich gilt, dass jederzeit alle zugehörigen Konten enthalten und keine ausgeschlossen sind und dass die Richtlinien zur Bildung der Composites einheitlich angewandt werden.
+- Setzt eine Firma eine Mindestvermögensgrenze, darf kein Portfolio darunter in das Composite. Änderungen dieser composite-spezifischen Grenze dürfen nicht rückwirkend angewandt werden (3.A.9).
+- Enthält ein Composite nicht gebührenpflichtige Portfolios, muss zum Ende jeder Jahresperiode der Anteil der Composite-Assets ausgewiesen werden, der auf diese Portfolios entfällt (5.A.7).
+- Alle Closed-End-Private-Equity-Investments, einschließlich Fund of Funds, Partnerships und Direct Investments, müssen in ein Composite nach Strategie und Vintage Year. Partnership- oder Fund-Investments, Direct Investments und Open-End-Private-Equity wie Evergreen Funds müssen in getrennten Composites stehen (7.A.6 und 7.A.7).
+- Für alle geschlossenen, eingestellten Composites müssen Firmen das endgültige Realisierungs- oder Liquidationsdatum des Composites offenlegen (7.A.9).
+- Ein Composite bündelt einzelne Portfolios mit ähnlichem Mandat, Ziel oder Strategie und ist das Hauptvehikel, um Performance gegenüber potenziellen Kunden zu zeigen. Alle tatsächlichen, gebührenpflichtigen, diskretionären Portfolios müssen in mindestens einem Composite sein. So können Firmen nicht ihre besten Portfolios herauspicken.
+- Die Kriterien der Composite-Definition müssen einheitlich gelten. Die Firma darf nicht nur einzelne Portfolios auswählen, die die Definition erfüllen, sondern muss alle Portfolios aufnehmen, die die Aufnahmekriterien erfüllen.
+- Ohne die Pflicht, jedes gebührenpflichtige diskretionäre Portfolio in mindestens einem Composite zu führen, könnten Firmen schwach laufende Portfolios aus dem passenden Composite ausschließen oder sie mit nicht vermarkteten Portfolios gruppieren. Die Standards sind ethische Leitlinien für faire Darstellung und volle Offenlegung, keine Marketingrichtlinien.
+- Portfolios dürfen nur bei dokumentierten, kundengetriebenen Änderungen der Anlageziele oder Vorgaben oder bei einer Neudefinition des Composites hinein- oder herausbewegt werden. Die Historie bleibt beim zuständigen Composite. Dokumentation umfasst unter anderem Briefe, Faxe, E-Mails und interne Vermerke über Kundengespräche.
+- Eingestellte Composites müssen noch fünf Jahre nach der Einstellung auf der Composite-Liste der Firma bleiben. Auf Anfrage ist für jedes Composite dieser Liste eine konforme Präsentation zu liefern.
+- Wird ein Portfolio wegen Unterschreitens der Mindestvermögensgrenze entfernt, bleibt seine bisherige Historie im Composite. Die Firma muss festlegen, welcher Marktwert gegen die Grenze geprüft wird, zum Beispiel Anfangswert, Endwert oder Anfangswert plus Cashflows, und die Policy einheitlich anwenden. Eine neue Grenze darf nicht rückwirkend gelten. Zur Begrenzung von Wechseln kann eine Schwelle von 5 Prozent der Mindestgrenze und eine Mindestdauer von zwei Perioden über oder unter der Grenze vor Entfernung oder Aufnahme dienen.
+- Fallen nach der Policy alle Portfolios eines Composites unter die Mindestgrenze und werden entfernt, endet der Performance-Record. Kommen später wieder Portfolios über die Grenze oder neue hinzu, soll die alte Historie gezeigt, aber nicht mit den laufenden Composite-Ergebnissen verknüpft werden.
+- Die Performance eines Proprietary-, Seed- oder Incubator-Portfolios aus tatsächlichen verwalteten Assets darf in ein Composite. Wird es geschlossen, bleibt die Historie wie bei jedem beendeten Konto bis zur letzten vollen Messperiode im Composite und bleibt Teil der Historie, wenn weitere Portfolios derselben Strategie hinzukommen.
+- Gebührenfreie Portfolios dürfen enthalten sein, unterliegen dann denselben Regeln und dürfen nicht ohne dokumentierte Änderung der Kundenvorgaben oder Neudefinition des Composites hinein- und herausbewegt werden. Ihr Anteil an den Composite-Assets ist zum Ende jeder Jahresperiode offenzulegen.
+- Nichtdiskretionäre Portfolios dürfen nicht in die diskretionären Composites. Eine Zusammenfassung nichtdiskretionärer Portfolios ist nach den Standards kein Composite und darf nicht auf der Composite-Liste stehen.
+- Discretion ist die Fähigkeit, die beabsichtigte Strategie umzusetzen. Dokumentierte Kundenvorgaben, die das wesentlich hindern, können das Portfolio nichtdiskretionär machen. Nicht jede Vorgabe tut das automatisch. Beispiele sind bedingte Handelsfreigabe, eine vom Kunden festgelegte Asset-Allokation, Steuerrücksichten, Verkaufsgrenzen bei einzelnen Titeln, Kaufverbote, regelmäßige große Cash-Ausschüttungen und rechtliche Schranken. Die Auslagerung von Performancemessung oder Buchführung macht Assets nicht nichtdiskretionär.
+- Bei kundenbeschränkten Titeln, etwa Aktien mit niedriger Einstandsbasis oder Held-to-Maturity-Papieren, darf der beschränkte Teil als nichtdiskretionär, auch un-managed oder un-supervised, ausklammern werden. Der übrige Teil bleibt im Composite, wenn er die Strategie noch repräsentiert, und unterliegt allen Berechnungs- und Konstruktionspflichten.
+- Änderungen an Composites dürfen nicht rückwirkend angewandt werden. Datum und Art einer Neudefinition sind offenzulegen. Strategieänderungen führen in der Regel zu einem neuen Composite, dessen Track Record erst beginnt, wenn Portfolios der neuen Definition hinzukommen. Bleibt das Anlageziel gleich und ändert sich nur der Prozess, entsteht kein neues Composite. Im Beispiel bleibt das quantitative Modell, und ein fundamentaler Portfolio-Manager wird nur als zusätzliche Schicht ergänzt.
+- Ein Portfolio muss in jedem Composite stehen, dessen Kriterien es erfüllt, und kann deshalb in mehr als einem Composite sein. Erfüllt es All-Cap-Equity und Large-Cap-Equity, muss es in beide.
+- Composites dürfen im Allgemeinen nicht allein nach dem Auflagedatum gebildet werden. Der Text nennt als sehr spezifische Ausnahmen Venture-Capital-Composites, After-Tax-Composites und Municipal-Bond-Composites.
+- Allein die Rechtsstruktur, etwa Limited Partnerships und getrennt verwaltete Konten in öffentlich gehandelten Aktien derselben Strategie, rechtfertigt keine getrennten Composites. Führen die Rechtsstrukturen zu unterschiedlichen Ergebnissen, trennt der Manager sie.
+- Änderungen in der Organisation einer Firma dürfen historische Composite-Ergebnisse nicht verändern.
+- Änderungen von Anlagestil oder Personal sind kein gültiger Grund, die Firma neu zu definieren, es sei denn, sie tritt dadurch gegenüber der Öffentlichkeit wesentlich anders auf. Eine bloße Namensänderung genügt nicht, die Firma neu zu definieren und den Performance-Record neu zu starten. Wird die Firma neu definiert, sind Datum und Grund offenzulegen.
+- In manchen Fällen ändert sich die Firmendefinition, ohne dass die Performancehistorie verloren geht. Der Text verweist dafür auf das Guidance Statement on Performance Record Portability.
+- Die Firmendefinition darf nicht die Composite-Definition ersetzen, etwa indem die Firma so eng gefasst wird, dass sie nur ein Produkt umfasst. Die GIPS sind firmenweit anzuwenden. Empfohlen wird die breiteste, sinnvollste Definition, einschließlich aller geografischen Büros unter derselben Marke, unabhängig vom Namen der einzelnen Gesellschaft.
+- Weder die Auslagerung von Buchführung oder Performancemessung an Dritte noch inkompatible Systeme sind ein gültiger Grund, Assets aus der Firmendefinition auszuschließen. Compliance kann nicht nur für die Assets beansprucht werden, die auf kompatiblen Systemen gemessen werden.
+- Alle tatsächlichen, gebührenpflichtigen, diskretionären Portfolios müssen in mindestens einem Composite enthalten sein. Die gesamten Firm-Assets sind die Summe der Marktwerte aller diskretionären und nichtdiskretionären Assets unter Verwaltung innerhalb der definierten Firma, gebührenpflichtig und gebührenfrei, einschließlich Assets, die außerhalb, etwa von Subadvisors, verwaltet werden und über die die Firma Ermessen hat.
+- Kann die Firma den Subadvisor einsetzen oder entlassen, muss sie dessen Performance für die von ihr zugewiesenen Assets als eigene Historie ausweisen und diese Assets in die Firm-Assets einbeziehen. Sie darf nur den Record dieser zugewiesenen Assets übernehmen. Ohne Ermessen über die Auswahl darf sie die Performance des Subadvisors nicht in ihre Historie aufnehmen. Ab dem 1. Januar 2006 sind Einsatz und Zeiträume eines Subadvisors offenzulegen.
+- Assets, auf die die Standards nicht anwendbar sind, darunter Anlagevehikel auf Kosten- oder Buchwertbasis statt Marktwerten, bleiben bei der Compliance außen vor und zählen nicht zu den Firm-Assets. Geldmarktfonds, Certificates of Deposit und andere Cash-Substitute zählen, weil ein Marktwert bestimmbar ist.
+- Stellt eine Firma einen Carve-out nach dem 1. Januar 2010 ein, den sie zuvor mit Cash-Allokation geführt hat, weil sie danach keine Methode zur Erfassung der Cash-Position anwendet, muss der vergangene Performance-Record in denselben Composites unverändert bleiben.
+- Doppelte Zählung stellt die Assets nicht fair dar. Im Beispiel eines Europaanleihenfonds mit Nettovermögen 20, eines Länderfonds mit 30 und eines Privatportfolios mit 10, das nur in diese beiden Fonds investiert, hat das Composite drei Portfolios und Nettoassets von 50. Ohne weitere Assets betragen die Firm-Assets 50.
+- War eine Abteilung schon als eigene Firma compliant, ohne die Mutter in dieser Definition, kann der Compliance-Anspruch nach einem Buy-out fortbestehen, wenn sie eine eigenständige Geschäftseinheit bleibt. Waren Abteilung und Mutter zuvor eine gemeinsame Firmendefinition, hat sich die Definition geändert und der Compliance-Anspruch ist neu zu prüfen. Wesentliche Ereignisse, die den Performance-Record verständlich machen, sind gegebenenfalls offenzulegen.
+- Performance ist der Record der Firma, nicht der einzelnen Person.
+- Änderungen in der Organisation dürfen die historischen Composite-Ergebnisse nicht verändern.
+- Ein Composite muss alle Konten enthalten, die ein Mitglied der Firma verwaltet hat, auch wenn die für die früheren Ergebnisse verantwortliche Person die Firma verlassen hat.
+- Portfolios, die Mitglieder der Firma verwaltet haben, bevor sie zur Firma kamen, dürfen nicht enthalten sein, außer die Voraussetzungen von Provision 5.A.4 sind erfüllt.
+- Sind alle Portabilitätsvoraussetzungen erfüllt und gehört die übernommene Firma zur Definition der neuen Firma, muss deren historische Performance verwendet werden; sie wegzulassen wäre Cherry-Picking und widerspräche der fairen Darstellung der GIPS.
+- Verknüpft werden darf nur die vollständige Composite-Historie der alten Firma einschließlich aller Portfolios, nicht ein nur aus den Portfolios neu gebauter Record, die zur neuen Firma wechseln; die Firma muss alle Unterlagen haben, die diese Historie belegen.
+- Ein surviving Composite ist das Composite, das die Kontinuität von Anlagestrategie, Prozess und Personal abbildet; Personal und Entscheidungsprozess müssen in der neuen Firma intakt und unabhängig bleiben.
+- Die Performancehistorie des surviving Composite darf dargestellt und mit der laufenden Performance des verschmolzenen Composites verknüpft werden.
+- Sind die Composites C und D zu CD verbunden und ist C das surviving Composite, gehen die Assets von D in CD ein, die Performancehistorie von D wird nicht verknüpft und soll auf Anfrage als Supplemental Information verfügbar sein.
+- Behält keines der beiden Composites alle Elemente der Kontinuität, hat keine Verschmelzung der Composites stattgefunden, keine der historischen Reihen darf mit dem laufenden Record verknüpft werden, und beide sollen als Supplemental Information gezeigt werden.
+- Ändert sich der Anlageprozess oder das Anlagepersonal, darf die historische Reihe des Managers nur als Supplemental Information gezeigt und nicht mit dem laufenden Record der Firma verknüpft werden.
 
 ## Funktionsweise
 
@@ -64,6 +122,15 @@ aktualisiert: 2026-11-29
 - Erwähnt der Autor nicht ausdrücklich, dass die Daten delistete Aktien enthalten, ist von Survivorship Bias auszugehen, und die Rendite ist wahrscheinlich aufgebläht.
 - Bei einem reinen Long-Modell ist zu prüfen, ob die Daten frei von Survivorship Bias sind.
 - Deshalb wird der Stop-Loss größer gewählt als der maximale Intraday-Drawdown des Backtests.
+- Nach 5.A.4 muss die Performancehistorie der früheren Firma verknüpft oder als Historie der neuen Firma verwendet werden, wenn im Wesentlichen alle Anlageentscheider, also Research, Portfoliomanager und anderes relevantes Personal, in der neuen Firma beschäftigt sind, Personal und Entscheidungsprozess dort intakt und unabhängig bleiben und Unterlagen die ausgewiesene Performance belegen.
+- Die neue Firma muss offenlegen, dass die Performanceergebnisse der früheren Firma mit dem Performance-Record der neuen Firma verknüpft sind.
+- Tritt eine Firma einer bestehenden Firma bei, muss zusätzlich die Performance der Composites beider Firmen mit den laufenden Renditen verknüpft werden, wenn im Wesentlichen alle Assets aus dem Composite der früheren Firma übergehen.
+- Sind nicht alle Voraussetzungen erfüllt, darf der frühere Performance-Record nicht mit dem laufenden Record der neuen Firma verknüpft werden; als Supplemental Information ist er zulässig, wenn er relevant ist und klar als Record der früheren Firma gekennzeichnet wird.
+- Über die zulässige Portabilität entscheidet nicht die frühere Einhaltung der GIPS, sondern ob die übernehmende Firma die ursprüngliche Strategie des Composites mit allen fortbestehenden Faktoren weiterführt.
+- Eine Performancehistorie kann nie selbst GIPS-konform werden; Compliance mit den Standards ist nur für die Firma als Ganzes möglich.
+- Erfüllt der Manager alle Regeln der Portabilität und bringt er die stützenden Unterlagen in die neue Firma mit, darf diese daraus eine Composite-Historie aufbauen, die verwendet werden kann.
+- Nicht portable Performance einer früheren Firma, die mit der laufenden Performance verknüpft ist, dürfen GIPS-konforme Firmen nicht ausweisen, außer ein aktueller oder potenzieller Kunde verlangt das ausdrücklich in einer Eins-zu-eins-Präsentation.
+- Ob ein Portfolio wegen eines Significant Cash Flow aus dem Composite genommen wird, darf nicht nachträglich neu entschieden werden, sobald erkennbar ist, ob der Cashflow der Performance genutzt oder geschadet hat.
 
 ## Risiken und Grenzen
 
@@ -98,6 +165,7 @@ aktualisiert: 2026-11-29
 ## Unterschiedliche Quellenpositionen
 
 - Genauer senkt der Stop-Loss die Performance nur, solange die Preise mean-reverting bleiben, und verbessert sie, wenn ein Regimewechsel zum Trend einsetzt.
+- Zufallsportfolios aus einer Monte-Carlo-Simulation unter den Mandatsrestriktionen haben dieses Survivorship-Problem nicht, ebenso wenig eine Verzerrung durch die Konstruktion der Wettbewerber.
 
 ## Eigene Erkenntnisse
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Expected Shortfall
@@ -22,6 +22,7 @@ aktualisiert: 2026-11-29
 - Der Expected Shortfall ist der Erwartungswert der Verlustfunktion, gegeben dass der Value at Risk überschritten wird.
 - Der Expected Shortfall heißt auch Conditional Value at Risk.
 - Der Expected Shortfall zu einem gegebenen VaR ist der erwartete Verlust gegeben, dass der VaR überschritten wird.
+- Der Conditional VaR heißt auch Expected Shortfall, Mean Expected Loss, Tail VaR und Tail Loss und berücksichtigt die Form des Randes.
 
 ## Kernaussagen
 
@@ -36,6 +37,9 @@ aktualisiert: 2026-11-29
 - Conditional Value at Risk, auch Expected Shortfall, nutzt die tatsächliche Renditeverteilung, um den erwarteten Verlust eines Portfolios für den Fall zu bestimmen, dass ein Verlust eintritt.
 - Expected Shortfall ist schwer zu berechnen, und die Ergebnisse sind nicht intuitiv eingängig.
 - Der Autor kann mit den CVaR-Werten wenig anfangen und bevorzugt ein Boxplot, das auf einem Vergleichschart Medianrenditen, Interquartilsabstände und erwartete Extremwerte zeigt.
+- Der VaR sagt nichts über die Form des Randes und nichts über die erwartete Verlustgröße jenseits des Konfidenzniveaus. In diesem Sinn ist er ein unbefriedigendes Risikomaß; interessanter ist der Conditional VaR.
+- Historische Simulation, die keine Normalverteilungsannahme trifft, eignet sich besonders zur Berechnung des Conditional VaR.
+- Die Conditional Sharpe Ratio ersetzt im Nenner der Reward-to-VaR-Ratio den VaR durch den Conditional VaR: (rP minus rF) geteilt durch CVaR. Ist der Expected Shortfall das Hauptanliegen, ist sie der Reward-to-VaR-Ratio vorzuziehen.
 
 ## Funktionsweise
 

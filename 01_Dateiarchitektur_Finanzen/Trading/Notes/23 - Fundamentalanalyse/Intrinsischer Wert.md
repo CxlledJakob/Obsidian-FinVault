@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Intrinsischer Wert
@@ -621,6 +621,8 @@ aktualisiert: 2026-12-01
 - Geschlossene Fonds haben eine feste Anteilzahl und notieren nach Angebot und Nachfrage zu Preisen, die nicht notwendig dem Nettoinventarwert entsprechen.
 - Geschlossene Fonds sollten nie in der Erstemission gekauft werden.
 - Nach Emission und einiger Handelszeit kann ein geschlossener Fonds attraktiv sein, der mindestens 10 Prozent unter dem Nettoinventarwert notiert, wenn der Manager fähig und die Gebührenstruktur fair ist.
+- Value-Investoren suchen Gesellschaften, deren Wert im aktuellen Preis nicht abgebildet ist. Mit Discounted Cashflow berechnen sie einen aktuellen fairen Preis und kaufen, wenn der Marktpreis darunter liegt, in der Annahme, andere Investoren erkannten die Unterbewertung schließlich.
+- Growth-Investoren suchen starkes Gewinnwachstum, das höhere Dividenden und damit Käufe anderer Investoren und höhere Kurse nach sich zieht. Sie interessieren sich weniger für den aktuellen Wert als für die künftigen Aussichten.
 
 ## Funktionsweise
 

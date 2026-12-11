@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Standardabweichung
@@ -270,6 +270,27 @@ aktualisiert: 2026-12-01
 - In einer Standardnormalverteilung ist µ = 0 und σ = 1.
 - Die geschätzte Standardabweichung ist stets größer als die Populationsstandardabweichung.
 - Volatilität wird gewöhnlich als Stichprobenstandardabweichung berechnet; oft wird der Mittelwert null gesetzt. σ bezeichnet dann die jährliche Volatilität oder Standardabweichung.
+- Das CFA Institute, früher die AIMR, stützt im Performance Presentation Standards Handbook, zweite Auflage 1997, den Nenner n, weil n den Maximum-Likelihood-Schätzer der Standardabweichung liefert.
+- Die Quadratwurzel der Stichprobenvarianz mit Nenner n minus 1 ist kein erwartungstreuer Schätzer der Populations-Standardabweichung. Der erwartungstreue Schätzer hängt über eine umständliche Konstante von der Stichprobengröße ab und ist unpraktisch.
+- Die Begründung für n minus 1 setzt zufällige und unabhängige Stichproben aus einer Normalverteilung voraus. Die Renditen des Managers sind nicht zufällig, argumentierbar nicht unabhängig und müssen nicht normalverteilt sein.
+- Ex post ist die historische Risikomessung nach dem Ereignis, ex ante eine vorausschauende Schätzung aus dem aktuellen Bestand. Beide Rechnungen unterscheiden sich wesentlich und können zu völlig anderen Schlüssen führen. Die Differenz selbst liefert zusätzliche Information. Die Performancemessung betrachtet vor allem das Ex-post-Risiko.
+- Bei einem Composite interessieren neben den vermögensgewichteten Renditen die Streuung der Renditen innerhalb des Composites, Dispersion oder internes Risiko genannt. Eine weite Dispersion kann auf schwache Investmentkontrollen in der Firma hinweisen.
+- Die Standards schreiben kein bestimmtes Dispersionsmaß vor.
+- Die gleichgewichtete Standardabweichung nach Formel (11.1) verwendet die quadrierten Abweichungen der Portfoliorendite Ri vom Mittel R̄, geteilt durch die Anzahl n der Portfolios.
+- Die vermögensgewichtete Dispersion nach Formel (11.2) gewichtet die quadrierte Abweichung der Portfoliorendite Ri von der Composite-Rendite R mit dem Composite-Gewicht Wi.
+- GIPS verlangen ein Dispersionsmaß für jedes Jahr. Einzubeziehen sind nur die Renditen der Portfolios, die die gesamte Jahresperiode im Composite waren.
+- High-Low, also die höchste und die niedrigste Rendite im Composite, und die gleichgewichtete Standardabweichung sind verbreitete Maße. High-Low ist dem Autor zu aggressiv, weil Hoch oder Tief Ausreißer sein können und dann kein wahres Dispersionsmaß liefern. Der Interquartilsabstand, die Differenz zwischen dem 25. und dem 75. Perzentil, ist für ihn eine gute Alternative zu High-Low.
+- Dispersionsmaße sind nur bei genügend Portfolios im Composite sinnvoll. Bei fünf oder weniger Portfolios muss kein Dispersionsmaß berechnet werden.
+- High-Low und die gleichgewichtete Standardabweichung sind verbreitete Dispersionsmaße. High-Low, die höchste und die niedrigste Rendite, ist dem Autor zu aggressiv, weil einer der beiden Werte ein Ausreißer sein kann. Der Interquartilsabstand zwischen dem 25. und dem 75. Perzentil ist für ihn eine gute Alternative.
+- Bei fünf oder weniger Portfolios im Composite muss kein Dispersionsmaß berechnet werden.
+- Im GIPS-Sample 1 wird die interne Dispersion als gleichgewichtete Standardabweichung aller Portfolios berechnet, die das ganze Jahr im Composite enthalten waren.
+- Im Sample 3 wird die Composite-Dispersion als vermögensgewichtete Standardabweichung der Portfoliorenditen gemessen.
+- Für jede Jahresperiode muss ein Dispersionsmaß der einzelnen Portfoliorenditen berichtet werden. Enthält das Composite fünf oder weniger Portfolios für das volle Jahr, ist ein Dispersionsmaß nicht erforderlich (5.A.1.d, korrigiert September 2005).
+- Firmen müssen offenlegen, welches Dispersionsmaß ausgewiesen wird (4.A.26).
+- Prüfer sollen eine angemessene Stichprobe der Composite-Berechnungen nehmen und dabei die Vermögensgewichtung der Renditen, die geometrische Verkettung zu Jahresrenditen und die Dispersion der Einzelrenditen um die aggregierte Composite-Rendite prüfen.
+- GIPS 5.B.2 empfiehlt, über die Zeit Risikomaße von Composite und Benchmark auszuweisen, darunter Beta, Tracking Error, Modified Duration, Information Ratio, Sharpe Ratio, Treynor Ratio, Credit Ratings, Value at Risk und Volatilität (korrigiert September 2005).
+- Im Sample 4 ist die Dispersion der Portfoliorenditen in allen Jahren null, weil in jeder Periode nur ein Fonds im Composite ist.
+- Die gleichgewichtete Standardabweichung im Sample 1 beträgt 1995 4,5, 1996 2,0, 1997 5,7, 1998 2,8, 1999 3,1, 2000 2,8, 2001 2,9, 2002 3,1, 2003 3,5 und 2004 2,5.
 
 ## Funktionsweise
 
@@ -298,6 +319,15 @@ aktualisiert: 2026-12-01
 - Das Black-Scholes-Modell verlangt zeitlich konsistente Inputs; die eingegebene Standardabweichung der ln(Aktienkurse) muss annualisiert sein.
 - Ist die Varianz der ln(Aktienkurse) geschätzt, lassen sich die Auf- und Abwärtsfaktoren des Binomialbaums daraus bilden: u = Exp[(r − σ²/2)(T/m) + √(σ² T/m)] und d = Exp[(r − σ²/2)(T/m) − √(σ² T/m)], mit T als Optionslaufzeit und m als Zahl der Teilperioden.
 - Bei einem Zeitintervall t in Jahren wird die Standardabweichung zur Annualisierung durch die Wurzel aus t geteilt. Im Beispiel ist t = 7/365, also Teilung durch die Wurzel aus 7/365.
+- Die Formeln von Bacon rechnen die Standardabweichung in der Frequenz der Daten, täglich, monatlich oder vierteljährlich, mit dem Nenner n: Wurzel aus der Summe der quadrierten Abweichungen vom Mittelwert, geteilt durch n. Zum Vergleich wird sie normalerweise annualisiert.
+- Die annualisierte Standardabweichung ist die Standardabweichung der Periode mal der Quadratwurzel aus der Zahl der Beobachtungen im Jahr. Monatlich wird mit der Quadratwurzel aus 12 multipliziert, vierteljährlich mit der Quadratwurzel aus 4, also mit 2.
+- Die Stichproben-Standardabweichung verwendet n minus 1. Bei großem n ist der Unterschied klein. Die meisten Performanceanalysten verwenden n; Bacon bevorzugt n wegen Konsistenz und Vergleichbarkeit.
+- Die monatliche Standardabweichung im Beispiel ist die Wurzel aus der Summe der quadrierten Abweichungen geteilt durch n, nicht durch n minus 1: Wurzel aus 359,74 geteilt durch 24 gleich 3,87 Prozent. Annualisiert mit der Wurzel aus 12 sind das 13,4 Prozent.
+- Die Benchmark hat die monatliche Standardabweichung 3,76 Prozent, Wurzel aus 338,83 geteilt durch 24, und annualisiert 13,0 Prozent. Die mittlere absolute Abweichung beträgt 3,1 Prozent im Portfolio und 2,9 Prozent in der Benchmark.
+- Die Annualisierung stützt sich auf den zentralen Grenzwertsatz. Für Monatsdaten wird mit der Wurzel aus 12 multipliziert, gleichbedeutend mit mal 12 und danach geteilt durch die Wurzel aus 12.
+- Der zentrale Grenzwertsatz besagt: der Mittelwert der Stichprobenmittel gleicht dem Populationsmittel; die Standardabweichung des Stichprobenmittels ist die Populations-Standardabweichung geteilt durch die Wurzel der Beobachtungszahl; auch bei stark nicht normaler Ausgangsverteilung nähert sich die Verteilung der Stichprobenmittel einer Normalverteilung, wenn die Stichprobe wächst.
+- Der Tracking Error ist die Standardabweichung der Überschussrendite, arithmetisch oder geometrisch.
+- Das spezifische Risiko ist die annualisierte Standardabweichung des Regressions-Fehlerterms. Gesamtrisiko zum Quadrat gleich systematisches Risiko zum Quadrat plus spezifisches Risiko zum Quadrat.
 
 ## Voraussetzungen
 
@@ -343,6 +373,11 @@ aktualisiert: 2026-12-01
 - Weil diese Standardabweichung von Instrument zu Instrument verschieden ist, wäre ein fester Schwellenkatalog nicht übertragbar; die Vielfachen erlauben die Verallgemeinerung über Märkte mit unterschiedlicher Volatilität.
 - Die horizontalen Linien in den Autokorrelationsplots von zti und wti sind die asymptotischen Grenzen von zwei Standardfehlern.
 - Die theoretische QQ-Gerade unter der Standard-Exponentialverteilung geht durch den Ursprung und hat die Steigung 1.
+- Der Industriestandard verlangt mindestens 36 Monatsperioden und 20 Quartalsperioden. Bacon würde notfalls Risikokennzahlen aus 24 Monaten liefern, nie aus weniger; darunter ist die Information bedeutungslos.
+- Tagesdaten sind für langfristige Anlageportfolios zu verrauscht und sollen ignoriert werden, auch wenn sie für kurze Zeiträume verlocken.
+- Portfolios dürfen nicht mit Risikostatistiken verglichen werden, die auf unterschiedlichen Frequenzen beruhen.
+- Ist die Variabilität stabil, verbessern mehr Beobachtungen die Genauigkeit. Ist sie nicht stabil, sind lange Messzeiträume genauer, spiegeln Strukturbrüche aber langsam, kurze Zeiträume spiegeln die jüngsten Bedingungen, sind aber ungenauer.
+- Sind die Renditen normalverteilt, liegen etwa 68 Prozent innerhalb einer Standardabweichung um die mittlere Rendite, etwa 95 Prozent innerhalb von zwei und etwa 99,7 Prozent innerhalb von drei. Genauer sind es 68,2689 Prozent, 95,4499 Prozent und 99,7300 Prozent.
 
 ## Risiken und Grenzen
 
@@ -463,9 +498,14 @@ aktualisiert: 2026-12-01
 - Im Aktienoptionsbeispiel betragen die annualisierten Werte: Population mit tatsächlichem Mittelwert 37,62 Prozent, Population mit Mittelwert null 37,88 Prozent, Schätzung mit tatsächlichem Mittelwert 39,65 Prozent, Schätzung mit Mittelwert null 39,93 Prozent.
 - Die Populationsrechnung mit tatsächlichem Mittelwert ist die Wurzel aus 0,027140/10 = 0,052096, geteilt durch 0,138485 = 0,3762. Die Summe der quadrierten Abweichungen ist 0,027140 bei zehn Renditen.
 - In der Pinball-Verteilung der Abbildung 6-2 ist der Mittelwert 7,4935 bei 77 Fällen, und die Summe aus quadrierter Abweichung mal Häufigkeit ist 695,2440.
+- Über 24 Monatsrenditen mit Mittelwert 0,9 Prozent ist die Summe der quadrierten Abweichungen 359,74, die monatliche Standardabweichung die Quadratwurzel aus 359,74 geteilt durch 24 = 3,87 Prozent, und die annualisierte Standardabweichung 3,87 Prozent mal der Quadratwurzel aus 12 = 13,4 Prozent.
+- Bei täglich bewerteten Publikumsfonds können die über etwa fünf Jahre gerechneten annualisierten Standardabweichungen auf täglicher, wöchentlicher, monatlicher und vierteljährlicher Basis stark auseinanderliegen. Das spricht dafür, den dominierenden monatlichen Standard zu verwenden.
+- Im Beispiel ist das annualisierte spezifische Risiko 3,29 Prozent, das systematische Risiko 13,0 Prozent und das Gesamtrisiko 13,4 Prozent.
+- In der Kurtosis-Rechnung desselben Beispiels beträgt die Stichproben-Standardabweichung mit Teiler n minus 1 3,95 Prozent, gegenüber 3,87 Prozent mit Teiler n.
 
 ## Unterschiedliche Quellenpositionen
 
+- Bacon reserviert Volatilität für Beta und nennt die Standardabweichung Variabilität, weil Volatilität inzwischen fast durchgängig für die Standardabweichung und austauschbar mit Variabilität gebraucht wird.
 
 ## Eigene Erkenntnisse
 
@@ -603,3 +643,4 @@ aktualisiert: 2026-12-01
 - Bollinger Bands
 - Standardabweichungsbänder
 - Volatilität ist das Maß der Bewegung einer Datenreihe und verweist im Glossar auch auf die Standardabweichung.
+- Neben Varianz und Standardabweichung misst die mittlere absolute Abweichung die Streuung um die mittlere Rendite: Summe der Beträge der Abweichungen vom Mittelwert, geteilt durch n. Im Beispiel mit 24 Monaten ist diese Summe 74,6 und die mittlere absolute Abweichung 3,1 Prozent.

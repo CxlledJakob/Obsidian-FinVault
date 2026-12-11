@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Notional Exposure
@@ -37,9 +37,29 @@ aktualisiert: 2026-12-01
 - Eine Kundenorder, 25.000 Dollar Vega-Nominal bei 30 zu kaufen, ist bereit, 30 Prozent Volatilität zu zahlen, wobei jeder Volatilitätspunkt 25.000 Dollar wert ist.
 - Wird in Volatilitätspunkten mit Vega-Nominal quotiert, aber in Varianzpunkten abgerechnet, ist jeder Varianzpunkt laut Konvention das Vega-Nominal geteilt durch das Doppelte des Volatilitätspreises.
 - Zahlt der Käufer 20 für 10.000 Dollar Vega-Nominal und wird in Varianzpunkten abgerechnet, ist jeder Varianzpunkt 10.000 geteilt durch (2 mal 20) gleich 250 Dollar wert.
+- Overlay-Strategien setzen Derivate mit Bezug auf die unterlegten oder Kernanlagen ein, oft über einen weiteren, unabhängigen Manager. Der Overlay-Manager kann wenig, keine oder negative physische Vermögenswerte halten.
+- Traditionelle Renditemethoden mit negativen Vermögenswerten sind dann ungeeignet. In den Nenner gehört der Wert der unterlegten Anlagen oder ihr Nominalwert.
+- Ein Aktienindex-Future ist eine Vereinbarung, Barausgleichszahlungen auf Basis der Bewegung eines Aktienindex auszutauschen; physische Assets werden nicht geliefert. Er hat im Portfolio keinen Marktwert, sondern zwei Beine ökonomischen Exposures von jeweils gleichem Wert, eines für den Aktienindex und eines für ökonomisches oder notionelles Cash.
+- Der Kauf eines Aktienindex-Futures erzeugt eine lange Aktienposition und eine kurze Cash-Position; der Verkauf erzeugt eine kurze Aktienposition und eine lange Cash-Position. Aktienindex-Futures selbst erzeugen kein Währungs-Exposure.
+- Gewinne und Verluste werden täglich im Variation-Margin-Konto realisiert, das ein Vermögenswert des Portfolios bleibt. Ökonomische Exposures und Rendite lassen sich in zwei gleich große notionelle Assets zerlegen, eines long und eines short. Libor auf dem notionellen Cash-Asset erfasst den Zinseffekt; dieses synthetische Einkommen ist Teil der realisierten Rendite im Variation-Margin-Konto.
+- Die Allokationseffekte umfassen sowohl die physischen als auch die notionellen Futures-Assets. Ob die Futures mit den Sektoren zusammengefasst oder getrennt ausgewiesen werden, folgt daraus, ob die Sektor-Manager oder der Asset Allocator für die Kontrakte verantwortlich sind.
+- Jedes Bein eines Swaps lässt sich durch ein passendes notionelles ökonomisches Asset darstellen; die Differenz beider ist der unrealisierte Gewinn oder Verlust des Kontrakts. Beim Plain-Vanilla-Zinsswap ist der Nominal normalerweise fest, das Festzinsbein steht als notionelles Asset in der Anleihekategorie, das variable Libor-Bein als Cash.
+- Aktienindex-Swaps lassen sich ähnlich wie Aktienindex-Futures durch notionelle Assets abbilden, mit dem Unterschied, dass die notionellen Werte nicht identisch sein müssen. Die Differenz sind unrealisierte Verluste und Gewinne, die an jedem Zahlungstermin realisiert werden. Der Nominal kann konstant bleiben oder sich mit dem Aktienindex ändern.
+- Beim Standard-Aktienindex-Swap zahlt eine Partei periodisch die Wertänderung eines Aktienindex plus Dividendenrendite auf einen Nominalwert und erhält einen festen oder variablen Zins auf denselben Nominalwert. Fällt der Index, kann der Verkäufer zusätzliche Zahlungen für die negative Wertänderung plus Zinsen erhalten.
+- Beim Credit Default Swap sind die notionellen Assets die passenden Sektoren Unternehmensanleihe und Staatsanleihe, laufzeitbereinigt, wenn das zum Entscheidungsprozess passt. Die Prämie ist eine Anzahl Basispunkte per annum auf den Nominalwert des Referenzassets.
+- In der Leverage-Formel zählen physische und ökonomische Assets, notionelles Cash bleibt außen vor. Ein Contract for Difference bildet eine virtuelle Position: der Käufer zahlt dem Verkäufer die Wertdifferenz des Referenzassets zwischen heutigem Wert und Kontraktzeitpunkt, bei negativer Differenz zahlt der Verkäufer.
+- Für die Attribution mit Optionen ist das ökonomische Exposure über das Delta zu verwenden. Die Option liefert nur einen Teil der Bewertung; der Rest des ökonomischen Werts wird über notionelle Assets ergänzt. Die Grundlagen dafür legt Stannard (1996).
+- Im Beispiel Long Call auf Massive Firm Inc. stehen Aktienkurs und Strike bei 100 Dollar, der Optionspreis bei 10 Dollar und das Delta bei 50 Prozent. Am Periodenende notiert die Aktie bei 102 und die Option bei 11. Der ökonomische Wert ist 5.000, der Optionsanfangswert 1.000, der nötige notionelle Cashbestand 4.000.
+- Das notionelle Exposure von 4.000 rentiert mit dem Libor von 0,1 Prozent auf 4.004. Zusammen mit der Option, die von 1.000 auf 1.100 und damit um 10,0 Prozent steigt, ergibt das auf 5.000 eine kombinierte Rendite von 2,08 Prozent. Gewichtet mit dem verbleibenden Cash von 5.000 zu 0,1 Prozent entsteht die Portfoliorendite von 1,09 Prozent auf 10.000.
+- Delta und Exposure ändern sich laufend. Werden die notionellen Asset-Exposures täglich neu berechnet, lässt sich der Einfluss von Gamma deutlich verringern.
+- Equitised Cash zur synthetischen Nachbildung des Underlyings einer Wandelanleihe ist als notionelles Equity und als notionelles negatives Cash in die Attribution aufzunehmen, auch wenn es nicht entlang des Deltas der eingebetteten Option angepasst wird.
+- Die Participation Rate einer Wandelanleihe beschreibt im Unterschied zum Delta das Exposure des gesamten Instruments gegenüber Kursänderungen des Underlyings. Weil ein großer Teil der Bewertung aus dem Anleiheelement stammt, ist die Beteiligung am Anstieg typischerweise größer als am Rückgang, im Beispiel 75 Prozent Upside-Capture gegen 65 Prozent Teilnahme am Abwärtspfad.
+- Nach den EIPC-Nutzerfragen sind die Attributionseffekte von Derivaten auf das ökonomische Exposure zu stützen, wenn das den Investmententscheidungsprozess zutreffend abbildet.
+- Der Einfluss von Derivaten ist wie bei jeder anderen Assetklasse entlang des Entscheidungsprozesses zu rechnen. Es kann unpassend sein, die Wirkung der Derivate für sich allein auszuweisen.
 
 ## Funktionsweise
 
+- Der Nenner der Rendite überlagerter Anlagen enthält den Nominalwert der überlagerten Anlagen plus den Wert der Overlay-Anlagen einschließlich unrealisierter Gewinne und Verluste. Der Zähler stammt ausschließlich aus den Overlay-Anlagen.
 
 ## Voraussetzungen
 

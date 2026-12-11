@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Basisrisiko
@@ -109,6 +109,14 @@ aktualisiert: 2026-12-01
 - Der Futurepreis bildet ab, wo der Markt die implizite Volatilität des SPX am Verfall des Futures erwartet, nicht unbedingt den heutigen Indexstand. Ein Anstieg des Index muss den Future deshalb nicht um denselben Betrag heben.
 - Im normalen Contango verliert der Future bei unveränderten Marktbedingungen mit der Zeit an Wert, weil er die Termstrukturkurve hinunterläuft.
 - Für die meisten Händler ist die Nachbildung des Index keine realistische Wahl. Futurepreise sind deshalb oft unabhängig vom Indexpreis zu beurteilen. Die Änderung des Futures ist fast immer kleiner als die Änderung des Index.
+- Der Preis eines Aktienindex-Futures enthält implizit den Dividendenstrom des Index bis zum Verfall und die Cost of Carry aus den Zinsen. Deshalb weicht der Futures-Preis naturgemäß vom zugrunde liegenden Index ab, abgezinst um die Differenz aus Dividenden- und Zinseinkommen.
+- Der Aktienindex-Future kann gegenüber dem Fair Value mit Abschlag oder Aufschlag handeln, je nach Angebot und Nachfrage des Kontrakts relativ zum Referenz- oder Kassaindex. Er konvergiert mit dem Kassaindex nur zum Verfallzeitpunkt.
+- Der Futures-Kontrakt handelt nicht notwendig im Gleichlauf mit dem Kassaindex. Im Beispiel liegt die Rendite der UK-Futures unter der UK-Futures-Benchmark, am ehesten wegen Timing, möglicherweise aber wegen eben dieser Abweichung vom Kassaindex.
+- Die Futures-Benchmark und die Benchmark der zugrunde liegenden Assetkategorie stimmen oft nicht überein, weil es keinen Futures-Indexkontrakt auf die tatsächliche Sektorbenchmark des Kontos gibt. Die Wirkung dieser Abweichung ist unvermeidbar, lässt sich aber messen.
+- Der Futures-Mismatch ist die Differenz zwischen dem Index des Futures-Kontrakts und der zugrunde liegenden Benchmark. Im Beispiel entstehen 7 Basispunkte Verlust aus dem Index-Mismatch der kurzen US-Futures-Position, weil der Kontraktindex die zugrunde liegende Benchmark outperformt.
+- Der theoretische Terminkurs eines Devisentermingeschäfts folgt aus dem aktuellen Kassakurs und den Zinssätzen der beiden Währungen. Bei einem £:€-Spot von 1,5, 0,5 Prozent Sterlingzins und 0,25 Prozent Eurozins pro Monat werden 1.000.000 £ in einem Monat 1.005.000 £ und 1.500.000 € werden 1.503.750 €; der theoretische Terminkurs ist 1.503.750 / 1.005.000 = 1,49627.
+- Im Devisenbeispiel notiert das Pfund mit Abschlag zum Euro, weil die Zinsen im Vereinigten Königreich höher sind. Der Anleger hat effektiv Pfund verkauft oder geliehen und zahlt einen höheren Zins, als er auf die Euro erhält.
+- Die Währungsrendite zwischen Kassakursen lässt sich in die Forward-Währungsrendite und die Forward-Prämie, das Zinsdifferenzial, zerlegen.
 
 ## Funktionsweise
 

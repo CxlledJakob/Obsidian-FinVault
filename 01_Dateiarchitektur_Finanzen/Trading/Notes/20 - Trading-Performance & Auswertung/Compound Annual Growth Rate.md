@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Compound Annual Growth Rate
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-01
 
 - Die k-Perioden-Bruttorendite ist das Produkt der k Einperioden-Bruttorenditen und heißt Compound Return; die k-Perioden-Nettorendite ist (Pt − Pt−k)/Pt−k.
 - Die annualisierte Durchschnittsrendite über k Jahre ist das geometrische Mittel dieser k Einperioden-Bruttorenditen minus eins, also das Produkt hoch 1/k minus 1, gleich exp[(1/k) Summe ln(1 + Rt−j)] minus 1.
+- Die geometrische Durchschnittsrendite, also die annualisierte Rendite, ist der konstante Satz, der mit sich selbst über die kumulierte Periode aufgezinst genau die kumulierte Rendite ergibt.
 
 ## Kernaussagen
 
@@ -58,6 +59,9 @@ aktualisiert: 2026-12-01
 - Ein Anleger tut wahrscheinlicher gut daran, stetig gute Renditen bei begrenztem Abwärtsrisiko zu erzielen, als volatile und manchmal spektakuläre Gewinne bei erheblichem Kapitalrisiko.
 - Ein Anleger mit 16 Prozent Jahresrendite über ein Jahrzehnt hat am Ende mehr Geld als ein Anleger mit 20 Prozent pro Jahr in neun Jahren und einem Verlust von 15 Prozent im zehnten Jahr.
 - Das zweite Muster schlägt das erste in neun von zehn Jahren und liefert erhebliches psychisches Einkommen. Sind beide professionelle Verwalter, hat der zweite möglicherweise eine zufriedenere Kundschaft, die in 90 Prozent der Zeit besser abschneidet, und damit eine erfolgreichere Firma. Das kann erklären, warum Risikovermeidung nicht der primäre Fokus der meisten Institutionen ist.
+- Sind die Renditen nicht konstant, ist das arithmetische Mittel positiv verzerrt und die annualisierte Rendite liegt immer darunter.
+- Aufgezinst über die ganze Periode trifft die annualisierte Rendite die ursprüngliche kumulierte Rendite, das arithmetische Mittel nicht. Sie ist der bessere Indikator für das Endvermögen. Performanceanalysten sollen annualisierte Renditen verwenden.
+- Für die historische Performance ist der konstante Aufzinsungssatz nötig, der denselben Endwert erzeugt wie die historische Renditereihe.
 
 ## Funktionsweise
 
@@ -67,6 +71,8 @@ aktualisiert: 2026-12-01
 - Bei optimalen Hebeln und risikofreiem Zins null ist die annualisierte zusammengesetzte Wachstumsrate g gleich F transponiert mal C mal F, geteilt durch 2.
 - Bei stetiger Verzinsung ist der Nettowert A = C exp(r × n), wobei r der Jahreszins, C das Anfangskapital und n die Zahl der Jahre ist. Der Barwert ist C = A exp(−r × n).
 - Die Näherung der annualisierten Rendite durch das arithmetische Mittel der Einperiodenrenditen kann in manchen Anwendungen zu ungenau sein.
+- Bacon rechnet sie als Produkt der Faktoren (1+r_i) über n Perioden, erhoben zur Potenz f/n, minus 1. f ist die Zahl der Perioden im Jahr, monatlich 12 und vierteljährlich 4, n die Zahl der beobachteten Perioden.
+- Das arithmetische Mittel teilt die Summe der Periodenrenditen durch n. Arithmetisch meint additive Beziehungen, geometrisch multiplikative oder aufzinsende.
 
 ## Voraussetzungen
 
@@ -81,6 +87,8 @@ aktualisiert: 2026-12-01
 - Ein Ziel einer bestimmten Rendite zu setzen macht diese Rendite nicht erreichbar. Zu sagen, man wolle beispielsweise 15 Prozent im Jahr verdienen, sagt nichts darüber, wie das zu erreichen ist. Renditen sind keine direkte Funktion davon, wie lange oder hart man arbeitet oder wie viel man verdienen möchte.
 - Ein Grabenarbeiter kann eine Überstunde für zusätzlichen Lohn arbeiten. Ein Anleger kann nicht beschließen, härter nachzudenken oder Überstunden zu machen, um eine höhere Rendite zu erzielen. Alles, was er tun kann, ist einem durchgehend disziplinierten und strengen Ansatz zu folgen. Über die Zeit kommen die Renditen.
 - Werfen dreißigjährige Staatsanleihen 8 Prozent ab, lässt sich eine Weile eine Jahresrendite von 15 Prozent durch Kursgewinne aus fallenden Zinsen erzielen. Werden die Anleihen bis zur Fälligkeit gehalten, beträgt die Rendite 8 Prozent. Werfen Schatzwechsel 6 Prozent ab, lässt sich aus ihrem Besitz nicht mehr erzielen.
+- Renditen über Zeiträume von weniger als einem Jahr zu annualisieren ist schlechte Performancepraxis, weil die bisherige Jahresrendite nicht für den Rest des Jahres fortgeschrieben werden darf.
+- Eine Lücke in der Performancehistorie, wie kurz auch immer, lässt sich nicht überbrücken. Kumulierte und damit annualisierte Renditen lassen sich dann nicht verketten. Einen Index für die Lücke einzusetzen ist nicht Best Practice.
 
 ## Risiken und Grenzen
 
@@ -109,6 +117,10 @@ aktualisiert: 2026-12-01
 - Der umgebende Text ordnet dieselben Renditen von 6,6 %, 7,8 %, 17,8 % und 22,4 % p.a. einer Anlage von 100 Dollar seit 1990 zu und nennt für das Long/Short-Portfolio den Zeitraum 1990 bis 2004.
 - Das Long-only-Portfolio hatte höheres Risiko als die Buy-and-hold-Strategien; wird das Risiko angeglichen, bleibt eine Rendite von 13,2 % p.a.
 - Das Long/Short-Portfolio lieferte die Mehrrendite mit weniger Risiko als die Buy-and-hold-Strategien.
+- Jahresrenditen 10,5 Prozent, minus 5,6 Prozent, 23,4 Prozent, minus 15,7 Prozent und 8,9 Prozent ergeben kumuliert 18,2 Prozent.
+- Das arithmetische Mittel von 4,3 Prozent ergibt fünfmal aufgezinst 23,4 Prozent, über der kumulierten Rendite von 18,2 Prozent.
+- Die annualisierte Rendite von 3,4 Prozent ergibt fünfmal aufgezinst weiterhin 18,2 Prozent.
+- Plus 20 Prozent und danach minus 20 Prozent führen 100 Pfund über 120 Pfund auf 96 Pfund. Das arithmetische Mittel ist 0 Prozent, die annualisierte Rendite minus 2,02 Prozent, und minus 2,02 Prozent aufgezinst trifft 96 Pfund.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -136,3 +148,6 @@ aktualisiert: 2026-12-01
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 476–495 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-026-p476-p495|S. 476–495]]
 
 ## Verwandte Themen
+
+- Der stetig verzinste Satz zu einer Effektivrendite r ist ln(1+r). Für 12 Prozent effektiv sind das 11,33 Prozent. Einfache Renditen sind positiv verzerrt, stetig verzinste nicht, und sie sind additiv über die Teilperioden.
+- Dieselbe effektive Rendite von 12 Prozent entspricht je Halbjahr 5,83 Prozent, nominal 11,66 Prozent, und nominal monatlich 11,39 Prozent. Die Effektivrendite ist (1 + Nominalrendite/n) hoch n minus 1.

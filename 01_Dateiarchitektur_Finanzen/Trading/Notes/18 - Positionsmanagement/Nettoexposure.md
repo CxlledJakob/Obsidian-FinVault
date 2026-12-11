@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-11
 ---
 
 # Nettoexposure
@@ -22,6 +22,11 @@ aktualisiert: 2026-10-30
 
 ## Kernaussagen
 
+- Ein marktneutraler Fonds besteht theoretisch aus 100 Prozent Long, ausgeglichen durch 100 Prozent Short im selben Markt. Das resultierende Exposure soll 100 Prozent Cash plus die Überschussrendite der Titelauswahl auf der Long- und der Short-Seite sein.
+- Im Zahlenbeispiel heben sich Long und Short in UK-Aktien auf. Übrig bleibt ein Netto-Long von 10 Prozent in japanischen Aktien, 70 Prozent Long gegen 60 Prozent Short, mit einer Allokationswirkung von −0,68 Prozent.
+- Ein 130/30-Fonds hält 130 Prozent Long gegen 30 Prozent Short und behält damit ein Netto-Marktexposure. Im Beispiel bleibt die Benchmark bei netto 100 Prozent UK-Aktien: 130 Prozent Long, 30 Prozent Short und 0 Prozent Cash.
+- Das für die Attribution maßgebliche ökonomische Exposure einer Option wird über das Delta bestimmt und ändert sich laufend. Im Long-Call-Beispiel ist das Delta 50 Prozent, der ökonomische Wert 5.000 und der Optionsmarktwert 1.000, sodass 4.000 notionelles Cash die Differenz schließen.
+- Bei einem Long Call liegt das Delta aus dem Geld unter 50 Prozent und geht tief aus dem Geld gegen null, am Geld bei etwa 50 Prozent und im Geld über 50 Prozent, tief im Geld gegen 100 Prozent, sodass die Option dann mit dem Underlying mitläuft.
 
 ## Funktionsweise
 

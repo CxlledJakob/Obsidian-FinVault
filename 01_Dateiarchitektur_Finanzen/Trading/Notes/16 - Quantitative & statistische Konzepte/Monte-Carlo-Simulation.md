@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Monte-Carlo-Simulation
@@ -138,6 +138,8 @@ aktualisiert: 2026-12-01
 - Für den 100-Straddle, 80 Tage, jeder Tag ein Handelstag, Zins 0 und Volatilität 28 Prozent, ergibt diese Simulation bei fallender Volatilität einen Straddlewert von 5,94 und bei steigender von 12,82. Black-Scholes setzt 10,46.
 - Dieselbe Simulation für den 80-Put und den 120-Call liefert bei fallender Volatilität 0,44 und 0,89, bei steigender 0,05 und 0,14, gegen Black-Scholes-Werte von 0,21 und 0,54.
 - Über sehr viele zufällige Preispfade mit normalverteilten Änderungen und derselben Volatilität von 28 Prozent liegt jeder Strike im Mittel der Hedge-Simulation sehr nahe am Black-Scholes-Wert. Auf einem einzelnen Pfad weicht der Wert fast sicher ab.
+- Die Konstruktion des Medianportfolios ist im Voraus unbekannt. Enges Nachbilden des Index ist damit unmöglich, und es gibt keine Verzerrung durch die Konstruktion der Wettbewerber und keinen Survivorship Bias.
+- Zufallsportfolios umgehen die meisten Einwände gegen Peer Groups, nämlich Survivorship Bias, ineffiziente Konstruktion, Investierbarkeit und Erreichbarkeit, und gegen Indizes, nämlich die Wahl der Titelgewichte und Closet Indexing.
 
 ## Funktionsweise
 
@@ -238,6 +240,8 @@ aktualisiert: 2026-12-01
 - David Hertz schlug 1964 in der Harvard Business Review vor, für die Inputs Verteilungen statt einer einzelnen besten Schätzung zu nutzen, weil der Output informativer wird. In seinem Beispiel hatte die Anlage mit der höheren erwarteten Rendite auch die höhere Chance, Geld zu verlieren, und das galt als Zeichen ihres Risikos.
 - Nach gemischten Ergebnissen einer ersten Welle ist das Interesse an Simulationen als Werkzeug der Risikobeurteilung wieder gestiegen, besonders bei Derivaten.
 - Ein zweiter Gebrauch betrifft Schranken, deren Verletzung sehr hohe Kosten erzeugt und die Firma sogar untergehen lassen kann. Die Simulation prüft die Wahrscheinlichkeit der Verletzung bei den heutigen Merkmalen der Firma und die Folgen für den Wert.
+- Mit Monte-Carlo-Simulationen lassen sich alle möglichen Ergebnisse unter den Restriktionen des Mandats erzeugen. Liegt die tatsächliche Performance des Managers weit oben in dieser Menge, ist sie gut; liegt sie weit unten, ist sie schlecht.
+- Zur VaR-Berechnung ähnelt die Monte-Carlo-Simulation der historischen Simulation, nutzt aber statt beobachteter Änderungen der Marktfaktoren ein Modell künftiger Portfoliorenditen und einen Zufallsgenerator für tausende hypothetische Portfoliorenditen. Der Value at Risk wird aus dieser Verteilung bestimmt.
 
 ## Voraussetzungen
 
@@ -285,6 +289,10 @@ aktualisiert: 2026-12-01
 - Der simulative Cashflow ist ein erwarteter Cashflow und nicht risikoadjustiert. Abzuzinsen ist er mit einem risikoadjustierten Satz. Die Ausnahme tritt ein, wenn die Standardabweichung der simulierten Werte selbst das Risikomaß ist und die Entscheidung darauf gestützt wird. Dann zählt ein risikoadjustierter Diskontsatz das Risiko doppelt.
 - Die Varianz der simulierten Werte um den Erwartungswert erinnert sichtbar daran, dass der Wert in unsicherer Umgebung geschätzt wird. Zwischen zwei gleich unterbewerteten Aktien kann die mit der weniger volatilen Wertverteilung die bessere Anlage sein.
 - Auch zufällige Inputs erzeugen gut aussehenden Output. Reale Daten passen selten in statistische Verteilungen. Korrelationen müssen stabil und prognostizierbar bleiben, sonst werden sie schwer modellierbar. Verschiebungen der Marktstruktur ändern Form oder Parameter der Verteilung.
+- Ob ein Zufallsportfolio investierbar oder erreichbar ist, ist strittig. Sicher unmöglich ist, das Portfolio zu Periodenbeginn so zu bauen, dass es die Medianrendite aller möglichen Ergebnisse trifft. Der Manager muss von Anfang an Positionen eingehen.
+- Die Monte-Carlo-Simulation ist aufwendiger als die anderen VaR-Verfahren und trägt ein größeres Modellrisiko.
+- Die Varianz-Kovarianz-Methode ist am leichtesten umzusetzen, setzt aber normalverteilte Renditen voraus. Portfoliorenditen und insbesondere Hedgefonds-Renditen sind nicht normalverteilt.
+- Die historische Simulation gilt als möglicherweise am genauesten, passt zu allen Assetarten und ist Treuhändern leichter zu erklären, verlangt aber die Verarbeitung sehr großer historischer Datenmengen.
 
 ## Beispiele
 

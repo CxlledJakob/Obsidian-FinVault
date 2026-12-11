@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Kovarianz
@@ -25,6 +25,7 @@ aktualisiert: 2026-11-29
 - Eine k-dimensionale Reihe rt ist schwach stationär, wenn die ersten und zweiten Momente zeitlich unveränderlich sind; Mittelwertvektor und Kovarianzmatrix sind dann konstant.
 - Der Mittelwert ist μ gleich E(rt), die gleichzeitige Kovarianzmatrix Γ0 gleich E[(rt minus μ)(rt minus μ)′]. Das i-te Diagonalelement ist die Varianz von rit, das Element (i, j) die Kovarianz zwischen rit und rjt.
 - Im VAR(1) ist {at} eine Folge seriell unkorrelierter Zufallsvektoren mit Mittel 0 und Kovarianzmatrix Σ. Σ muss positiv definit sein, sonst lässt sich die Dimension von rt reduzieren. Oft wird at als multivariat normal angenommen.
+- Die Kovarianz misst die Neigung von Portfolio- und Benchmarkrenditen, sich gemeinsam zu bewegen: Summe von (rPi minus r quer P) mal (bi minus b quer), geteilt durch n.
 
 ## Kernaussagen
 
@@ -175,6 +176,9 @@ aktualisiert: 2026-11-29
 - Die Kovarianz der Cholesky-transformierten Schocks bt ist die Diagonalmatrix Gt. Die Determinante der bedingten Kovarianz ist das Produkt der positiven Diagonaleinträge gii,t.
 - Im schwach stationären Constant-Correlation-Modell, alle Eigenwerte von alpha1 plus beta1 positiv und kleiner als 1, sind die unbedingten Varianzen (I minus alpha1 minus beta1) hoch minus 1 mal phi0, und die unbedingte Kovarianz ist die konstante Korrelation mal dem Produkt der unbedingten Standardabweichungen.
 - Die ℓ-Schritt-Prognose der Kovarianz zweier Schocks im Constant-Correlation-Modell ist die geschätzte Korrelation mal der Wurzel aus dem Produkt der beiden prognostizierten bedingten Varianzen.
+- Je Periode wird die Portfoliorendite über dem Portfoliomittel mit der Benchmarkrendite über dem Benchmarkmittel multipliziert. Gleiches Vorzeichen liefert einen positiven Beitrag, ungleiches Vorzeichen einen negativen.
+- Positive Kovarianz heißt, die Renditen gehören zusammen und bewegen sich gemeinsam. Negative Kovarianz heißt, sie laufen gegenläufig. Eine niedrige oder fast null betragende Kovarianz heißt, zwischen Portfolio und Benchmark besteht kein Zusammenhang.
+- Für sich genommen ist die Kovarianz schwer zu deuten; die Korrelation standardisiert sie.
 
 ## Voraussetzungen
 
@@ -213,6 +217,7 @@ aktualisiert: 2026-11-29
 - Die Datengewichte des globalen Minimum-Varianz-Portfolios lauten Alcoa −0,0073, A.G. Edwards −0,0085, Caterpillar 0,0866, Ford −0,0232, FedEx 0,0943, General Motors 0,0916, Hewlett-Packard 0,0345, Kimberly-Clark 0,2296, Mellon 0,0495, New York Times 0,1790, Procter & Gamble 0,2651, Chicago Tribune 0,0168 und Texas Instruments −0,0080.
 - Die Hauptkomponentenanalyse der Stichprobenkovarianz der fünf Monats-Logrenditen von IBM, Hewlett-Packard, Intel, J.P. Morgan Chase und Bank of America hat die Eigenwerte 284,17, 112,93, 57,43, 46,81 und 29,87, die Anteile 0,535, 0,213, 0,108, 0,088 und 0,056 sowie die kumulierten Anteile 0,535, 0,748, 0,856, 0,944 und 1.
 - Für Hang Seng und Nikkei 225 beträgt der EWMA-Parameter lambda etwa 0,9305.
+- Im Beispiel ist die Kovarianz 338,44 geteilt durch 24 gleich 14,1. Das Regressions-Beta ist diese Kovarianzbeziehung geteilt durch die Benchmark-Abweichungsquadratsumme, 338,44 geteilt durch 338,83 gleich 1,0.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Faktor-Exposure
@@ -145,6 +145,21 @@ aktualisiert: 2026-11-29
 - Im Arbitrage-Pricing- und im Multifaktormodell ist die erwartete Rendite der langfristige Staatsanleihesatz plus die Summe von Faktorbeta mal Faktorprämie. Das Faktorbeta kommt aus historischen Daten oder aus Fundamentaldaten, die Faktorprämie aus historischen Daten.
 - Dieselben drei Bestimmungsgrößen, Geschäftsart, operativer Hebel und finanzieller Hebel, lassen sich für die Faktorbetas dieser Modelle verwenden, nicht nur für das CAPM-Beta.
 - Die Länderexposur hängt an fast jedem Betriebsteil: Standort der Fabriken, Kunden, Währung der Verträge und das Management des Wechselkursrisikos. Vieles davon ist intern und von außen nicht sichtbar.
+- Die Performance festverzinslicher Portfolios wird von Änderungen der Form der Zinskurve getrieben. Das systematische Risiko in Form der Duration ist ein zentraler Teil des Anlageprozesses. Fixed-Income-Attribution ist eine spezielle Form risikoadjustierter Attribution.
+- Van Breukelen (2000) attributiert Top-down-Rentenprozesse über den Hauptrisikofaktor gewichtete Duration und verbindet Wagner und Tito mit dem Brinson-Modell. Es ist eine risikoadjustierte Variante von Brinson, mit der Duration als Maß des systematischen Risikos.
+- Das Produkt aus Gewicht und modifizierter Duration entspricht dem Gewicht einer Aktienposition. Der Rentenmanager erhöht das Exposure, indem er entweder das Gewicht oder die modifizierte Duration erhöht.
+- Das Duration-Beta, modifizierte Portfolioduration geteilt durch modifizierte Benchmarkduration, entspricht einem Aktien-Beta und wird genauso verwendet. Der Gesamtdurationseffekt wird nur gemessen, wenn er Teil des Entscheidungsprozesses ist.
+- Im Balanced-Portfolio bleibt der Brinson-Ansatz, die Duration wird aber nur im Rententeil berücksichtigt. Der Risikofaktor der Aktien ist das Kategoriegewicht, der Risikofaktor der Anleihen die gewichtete Duration.
+- Wagner und Tito (1977) setzen in der Fama-Zerlegung für Anleihen die Duration an die Stelle des Beta. Der Abstand zwischen der bei der Portfolioduration erwarteten Rendite und der Benchmarkrendite ist der Mehrwert aus Zinsänderungen; der verbleibende Abstand zur Portfoliorendite ist der Mehrwert aus der Emissionsauswahl.
+- Der erste Schritt der Risikoattribution ist die Risikodekomposition: die Quellen des Portfoliorisikos ex post und ex ante, absolut und relativ zur gewählten Benchmark. Das kann die Zerlegung in systematisches und spezifisches Risiko oder in Faktoren wie Branche, Stil, Land, Währung und Kreditqualität umfassen, sowie den Beitrag einzelner Titel zum Gesamtrisiko.
+- Der weitere Schritt misst den Beitrag der Investmententscheidungen zum aktiven Portfoliorisiko, zum Beispiel zum Tracking Error. Für diese Guidance betrifft Risikoattribution nur das Investmentrisiko, nicht operationelle oder andere Geschäftsrisiken.
+- Im Beispiel umfasst die Ex-ante-Analyse die prognostizierte annualisierte Gesamtvolatilität und ihre Zerlegung in faktorspezifische Komponenten, Stil und Branche, sowie Stock Selection. Ex post wird der historische annualisierte Tracking Error gezeigt.
+- Im Bericht für Portfolio XYZ zum 31.03.2001 beträgt das Ex-ante-Gesamtrisiko 15,76 Prozent gegen 15,31 Prozent der Benchmark. Das faktorspezifische Risiko ist 15,53 gegen 15,20 Prozent, davon Stil 4,91 gegen 4,29 und Branche 11,95 gegen 11,80 Prozent. Das Stock-Selection-Risiko ist 2,72 gegen 1,83 Prozent.
+- Der Ex-post-Tracking-Error im Beispiel beträgt 2,29 Prozent, der Ex-ante-Tracking-Error 2,35 Prozent. Das R-Quadrat ist 0,98, das beta-adjustierte Risiko 15,59 gegen 15,31 Prozent, das prognostizierte Beta 1,02. Das Portfolio hält 99 Titel gegen 576 in der Benchmark und zwei Währungen gegen zwei.
+- Bei zukunftsgerichteten Risikomaßen ist breit zu beschreiben, wie Bestände und die voraussichtliche Höhe relativer Renditen von Titeln, Sektoren oder Märkten sowie deren Korrelation geschätzt werden, und wie der Portfolioumschlag die Annahme einer stabilen künftigen Asset-Struktur beeinflusst.
+- Für die Ex-ante-Analyse im Beispiel wird angenommen, dass die strategische Asset-Struktur bei monatlichem Rebalancing über die Zeit stabil bleibt. Methodik und Annahmen stammen aus dem proprietären Modell der Firma WWW.
+- Die Risikoattribution soll nach Möglichkeit Ex-post- und Ex-ante-Analyse verbinden und beide abstimmen, um die Gültigkeit des Modells zu prüfen. Ändert sich das Modell im Analysezeitraum, sind Änderungen, Begründung und Folgen für die Analysehistorie offenzulegen.
+- Ein publiziertes Risikomodell ist mit Namen und Quelle zu nennen, eine Variante zusätzlich mit den Änderungen, ein proprietäres Modell mit einer groben Beschreibung. Dieselbe Offenlegung gilt für das Renditeattributionsmodell.
 
 ## Funktionsweise
 
@@ -164,6 +179,7 @@ aktualisiert: 2026-11-29
 - Der einfachste Lambda-Schätzer ist der Erlösanteil der Firma in einem Land geteilt durch den Erlösanteil der durchschnittlichen Firma dieses Landes. Embraer 2008 etwa 9 Prozent aus Brasilien, durchschnittliche brasilianische Firma 60 Prozent, Lambda 0,15. Weitere riskante Schwellenmärkte im restlichen Umsatz verlangen eigene Lambdas.
 - Der zweite Weg regressiert die Aktienrendite auf die Länderanleihe. Die Anleiherendite bildet die Änderung des Länderrisikos ab: die Kurse steigen, wenn das Länderrisiko sinkt, und fallen, wenn es steigt. Die Steigung misst, wie sensibel der Aktienkurs auf diese Wahrnehmung reagiert.
 - Embraer gegen die dollardenominierte brasilianische Staatsanleihe 2006 bis 2008: Steigung 0,27. Die Aktienrendite bewegte sich um 0,27 Prozent je 1 Prozent Änderung der Anleiherendite. Mit diesem Lambda, Beta 0,88, Treasury 3,8 Prozent, reifer Prämie 4 Prozent und Länderprämie 3,66 Prozent folgen Dollar-Eigenkapitalkosten von 8,31 Prozent.
+- Van Breukelen nähert die lokale Anleiherendite durch den Zins der Währung minus modifizierte Duration mal Yield-Änderung. Der Zinssatz der Währung ist der aus Karnosky und Singer. Zwei Notionalsfonds trennen, ohne Währung, Gesamtduration, Marktallokation und Emissionsauswahl: den Gesamtdurationsfonds und den durationadjustierten semi-notionalen Fonds.
 
 ## Voraussetzungen
 

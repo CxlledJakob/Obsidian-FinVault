@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Kontrahentenrisiko
@@ -54,6 +54,8 @@ aktualisiert: 2026-12-01
 - Wird ein Kontrakt zwischen privaten Parteien ohne Börse als Zwischeninstanz gehandelt, kommt die Möglichkeit hinzu, dass eine Seite ausfällt. Dieses Kontrahentenrisiko kann im außerbörslichen Markt wichtig sein.
 - Kontrakte auf realisierte Volatilität werden am häufigsten außerbörslich gehandelt. Banken und Eigenhandelsfirmen stellen dort den Markt.
 - Variance Swaps sind vor allem ein außerbörsliches Produkt. Käufer und Verkäufer können die Kontraktspezifikationen, einschließlich eines Caps, frei so aushandeln, wie es beiden passt.
+- Bacon führt das Gegenpartei- oder Kreditrisiko als eine von vier Risikoklassen der Vermögensverwaltung, neben Compliance-Risiko, operativem Risiko und Portfoliorisiko.
+- Es umfasst ausstehende Gewinne auf einem Derivatekontrakt, unabgewickelte Geschäfte und die Nichtrückgabe von Aktien aus der Wertpapierleihe, Letzteres auch dann, wenn angemessene Sicherheiten vorhanden sind.
 
 ## Funktionsweise
 
@@ -78,6 +80,7 @@ aktualisiert: 2026-12-01
 ## Risiken und Grenzen
 
 - Börse und Clearinghouse können getrennte Stellen sein. Der Text benutzt die beiden Begriffe der Einfachheit halber gelegentlich gleichbedeutend.
+- Reputationsrisiko ist bei Bacon keine eigene Klasse. Ein Fehlschlag in jeder der vier Klassen, also auch beim Kontrahenten, kann dem Ruf des Hauses erheblich schaden.
 
 ## Beispiele
 

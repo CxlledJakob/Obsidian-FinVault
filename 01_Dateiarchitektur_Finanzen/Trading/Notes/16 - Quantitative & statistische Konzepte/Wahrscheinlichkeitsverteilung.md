@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Wahrscheinlichkeitsverteilung
@@ -466,6 +466,21 @@ aktualisiert: 2026-12-01
 - In einer Standardnormalverteilung ist µ = 0 und σ = 1.
 - Viele Maße einer Verteilung werden aus den Momenten abgeleitet. Das j-te Moment m_j um den Mittelwert µ ist (1/n) mal die Summe von (x_i − µ) hoch j von i = 1 bis n.
 - Eine vollkommen normale Verteilung hat die Schiefe 0 und die Kurtosis 3.
+- Eine Verteilung heißt normal, wenn eine Beobachtung mit hoher Wahrscheinlichkeit nahe am Mittel und mit niedriger Wahrscheinlichkeit weit davon liegt. Die Dichte hat ihren Gipfel beim Mittelwert.
+- Sind Renditen oder Überschussrenditen normalverteilt, beschreiben mittlere Rendite und Standardabweichung die Verteilung: etwa 68 Prozent der Renditen liegen innerhalb einer Standardabweichung, etwa 95 Prozent innerhalb von zwei und etwa 99,7 Prozent innerhalb von drei. Genauer 68,2689 Prozent, 95,4499 Prozent und 99,7300 Prozent.
+- Diese Eigenschaft dient dazu, die Wahrscheinlichkeit eines Ereignisses außerhalb einer vorgegebenen Renditespanne zu berechnen. Normalverteilungen sind verbreitet, weil viele Zufallsereignisse sich durch sie annähern lassen.
+- Der zentrale Grenzwertsatz besagt, dass der Mittelwert der Stichprobenmittel dem Populationsmittel gleicht, die Standardabweichung des Stichprobenmittels die Populations-Standardabweichung geteilt durch die Wurzel der Beobachtungszahl ist und die Verteilung der Stichprobenmittel sich auch bei stark nicht normaler Ausgangsverteilung mit wachsender Stichprobe einer Normalverteilung nähert.
+- Auf den zentralen Grenzwertsatz stützt sich die Annualisierung von Standardabweichungen verschiedener Frequenzen; Monatsdaten werden mit der Wurzel aus 12 multipliziert.
+- Fishers Schiefe einer Normalverteilung ist 0. Mehr extreme Renditen im rechten Rand heißen positive Schiefe, mehr im linken Rand negative Schiefe.
+- Pearsons Kurtosis misst das Gewicht der Renditen in den Rändern relativ zur Standardabweichung und wird häufiger als Maß der Flachheit oder Spitzheit gelesen.
+- Bacon nennt Kurtosis 3 mesokurtisch, Kurtosis über 3 eine spitze Verteilung mit dicken Rändern und platykurtisch, Kurtosis unter 3 eine weniger spitze Verteilung mit dünnen Rändern und leptokurtisch.
+- Aktienmärkte haben tendenziell dicke Ränder. Tracking Error und VaR, die unter Normalannahmen gerechnet werden, können das Risiko unterschätzen.
+- Die Varianz-Kovarianz-Methode des VaR setzt normalverteilte Portfoliorenditen voraus. Portfoliorenditen und insbesondere Hedgefonds-Renditen sind nicht normalverteilt.
+- Das l-te untere partielle Moment in stetiger Form ist das Integral bis rT von (rT minus r) hoch l dF(r). Aus diskreten Renditen wird es als (1 geteilt durch n) mal der Summe von max(rT minus ri, 0) hoch l geschätzt.
+- Bacon bevorzugt die diskrete Form, weil sie leichter zu verstehen und zu rechnen ist, keine geschätzte Wahrscheinlichkeitsfunktion braucht und die meist monatlichen Renditeperioden betrachtet, die den Anleger am stärksten betreffen.
+- Ein festes Monatsziel zu erreichen ist eine andere Aufgabe, als jedes Jahr das annualisierte Äquivalent zu erreichen; viele Anleger achten auf monatliche Performance unter dem Ziel.
+- Shortfall Risk, auch Downside Frequency, ist der Anteil der Renditen unter dem Ziel an allen Renditen, nd geteilt durch n.
+- Die Omega Ratio passt implizit an Schiefe und Kurtosis an. Ob positive oder negative Schiefe und ob höhere oder niedrigere Kurtosis gewünscht ist, hängt von der Art der Renditereihe ab.
 
 ## Funktionsweise
 
@@ -534,6 +549,7 @@ aktualisiert: 2026-12-01
 
 - Bei Fat Tails soll die Wachstumsrate per Monte Carlo statt per Kelly optimiert werden.
 - Die QQ-Gerade der Standard-Exponentialverteilung geht durch den Ursprung und hat Steigung 1. Abweichungen des QQ-Plots von zti zeigen im homogenen IBM-Modell eine Unzulänglichkeit der Verteilungsannahme.
+- Der Bera-Jarque-Test verwirft Normalität bei 5 Prozent Konfidenz, wenn BJ 5,99 überschreitet, und bei 1 Prozent, wenn BJ 9,21 überschreitet. Vollkommen normale Verteilungen haben BJ gleich 0. Im Beispiel ist BJ 0,35.
 
 ## Risiken und Grenzen
 

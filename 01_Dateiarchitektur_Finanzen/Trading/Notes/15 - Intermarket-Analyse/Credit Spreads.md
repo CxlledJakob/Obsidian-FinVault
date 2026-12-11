@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Credit Spreads
@@ -106,6 +106,17 @@ aktualisiert: 2026-11-29
 - Im Zahlenbeispiel ist ein Fremdkapitalkostensatz von 7 Prozent ein Default Spread von 2 Prozentpunkten über dem risikofreien Satz von 5 Prozent, und dieser Satz ist bereits unter Einrechnung der hohen Kasse gesetzt.
 - Der Default Spread wird aus dem synthetischen Rating gelesen und zum risikofreien Satz addiert. Das ergibt die Vorsteuerkosten der Schuld; der Grenzsteuersatz macht daraus die Nachsteuerkosten.
 - Mit steigender Schuldenquote fallen Rating und steigt der Default Spread, deshalb wächst der Zinsaufwand überproportional mit der Schuld.
+- Der Spread ist die Risikoprämie, mit der Anleger die Unsicherheit entschädigen, dass manche Schuldner ausfallen; für höheres Risiko verlangen sie höhere Renditen. Ein Teil der Anleiherendite kann aus der Einengung oder Ausweitung der Spreads gegenüber Treasuries stammen.
+- Spreads sinken in der wirtschaftlichen Expansion und weiten sich in Abschwüngen und in Phasen hohen Risikos.
+- Im Campisi-Framework ist die Sektorrendite ri = Ii − Di·Δyi − Di·Δysi + εi. Ii ist die Einkommensrendite des Sektors i, Di die modifizierte Duration, Δyi die Änderung der Treasury-Zinsen bei dieser Duration, Δysi die Änderung der Benchmark-Spreads und εi das Residuum, das Einkommen, Treasury-Effekt und Spread nicht erklären.
+- Die Benchmarkrendite im Campisi-Framework ist bi = Ibi − Dbi·Δyi − Dbi·Δysi. In der Benchmark wird kein Residuum angesetzt: jede Rendite, die Einkommen und Treasury-Effekt nicht erklären, gilt als Spread-Effekt.
+- Im Campisi-Beispiel beträgt der Spread-Beitrag des Portfolios 0,17 Prozent und der der Benchmark 0,15 Prozent, der Mehrwert aus dem Spread-Effekt also 0,02 Prozentpunkte; das Portfolio profitiert strukturell von einer Einengung der Credit Spreads.
+- Tabelle 7.8 staffelt die Ratings von S&P, Moody’s und Fitch. Investment Grade: AAA/Aaa/AAA höchste Qualität, AA/Aa/AA hohe Qualität, A/A/A obere Qualität, BBB/Baa/BBB mittlere obere Qualität. Non-Investment Grade: BB/Ba/BB niedrige Qualität, B/B1/B spekulativ, B/B3/B hochspekulativ. High Yield oder Ausfall: CCC/Caa/CCC hohes Risiko, CC/Ca/CC extrem spekulativ, C/C/C, sowie D beziehungsweise DDD im Ausfall.
+- Die Credit-Default-Prämie liegt sehr nahe am Credit Spread des Referenzassets gegenüber Staatsanleihen.
+- Im Standard-Credit-Default-Swap zahlt der Käufer der Absicherung dem Verkäufer eine periodische Prämie von einer Anzahl Basispunkten per annum auf den Nominalwert des Referenzassets. Tritt eines einer festgelegten Menge von Kreditereignissen ein, etwa Insolvenz, ausbleibende Zahlungen oder eine Herabstufung des Ratings, muss der Verkäufer die Assets zu einem festgesetzten Preis übernehmen oder bar entschädigen.
+- Die notionellen Assets eines Credit Default Swap sind die passenden Sektoren Unternehmensanleihe und Staatsanleihe, laufzeitbereinigt, wenn das zum Anlageentscheidungsprozess passt.
+- Total Return Swaps übertragen die gesamte ökonomische Performance eines Referenzassets oder Index einschließlich aller Zahlungsströme. Sie dienen oft dazu, das gesamte Kreditrisiko eines Instruments zu übertragen und dafür zinsbezogene Zahlungen zu erhalten.
+- In der Entwicklung der Fixed-Income-Attribution bezieht Campisi Duration und Credit Spreads von oben nach unten ein. Die volle Zerlegung der Zinsstrukturkurve analysiert die Wirkung der geänderten Kurvenform für jedes Instrument von unten nach oben.
 
 ## Funktionsweise
 

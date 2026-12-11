@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Maximum Drawdown
@@ -23,6 +23,7 @@ aktualisiert: 2026-11-29
 - Der Maximum Drawdown ist hier die größte Erosion des Kapitals von einem Hoch zu einem folgenden Tief, gerechnet auf Monatsendbasis.
 - Ein Drawdown ist die Differenz zwischen der höchsten Bewertung eines Portfolios und seiner niedrigsten nachfolgenden Bewertung, also der prozentuale Kursrückgang nach einem neuen Hoch.
 - Der Maximum Drawdown ist der größte einzelne Rückgang vom Hoch zum Tief im Wert eines Assets oder Portfolios über seine gesamte Historie.
+- Für einen Absolute-Return-Anleger, der Verluste vermeiden will, ist jede zusammenhängende Verlustperiode, ein Drawdown, vielleicht das einfachste Risikomaß einer Renditereihe.
 
 ## Kernaussagen
 
@@ -107,6 +108,12 @@ aktualisiert: 2026-11-29
 - Der Nachteil von Risikoprämien-Strategien sind große Drawdowns, und seit sie voller geworden sind, wahrscheinlich größeres Tail Risk, das Backtests verpassen.
 - Ein Risk-Parity-Portfolio auf eine feste Volatilität zu zielen kann Drawdowns in turbulenten Zeiten potenziell senken.
 - Backtests zeigen, dass Ausweitung über Aktien und Festzins, dynamische Positionsverschiebung und feste Volatilität Drawdowns minimieren können.
+- Der Maximum Drawdown DMax ist vom größten einzelnen Drawdown zu unterscheiden. Er ist der maximale potentielle Verlust über einen bestimmten Zeitraum, typischerweise drei Jahre, und der größte Verlust, wenn der Anleger am höchsten Punkt kauft und am tiefsten verkauft.
+- Der größte einzelne Drawdown DLar ist der größte ununterbrochene Verlust in der Renditereihe.
+- Der durchschnittliche Drawdown ist die mittlere zusammenhängende negative Rendite über den Anlagezeitraum, typischerweise drei Jahre: Summe der Dj geteilt durch die Zahl der Drawdowns d.
+- Manche Anleger beschränken d auf eine feste Obergrenze, etwa die 3 oder 5 größten Drawdowns, damit Portfolios fair vergleichbar sind.
+- Wie bei jeder Statistik ist der Vergleich über denselben Zeitraum erforderlich.
+- Die Drawdown-Abweichung ist eine Standardabweichungs-artige Größe aus den einzelnen Drawdowns: Wurzel aus der Summe der Dj zum Quadrat geteilt durch n.
 
 ## Funktionsweise
 
@@ -169,6 +176,8 @@ aktualisiert: 2026-11-29
 - Käufer langfristiger Staatsanleihen von 1941 warteten bis 1991 auf die Gewinnschwelle; die realen Anleiherenditen waren von 1940 bis 1981 negativ, und der Bärenmarkt von 1946 bis 1981 gipfelte in mittelfristigen Treasury-Renditen von über 15 Prozent.
 - Steigt die Jahresrendite mittelfristiger Anleihen auf den langfristigen Schnitt von 6,75 Prozent, könnten sie die Hälfte ihres Werts verlieren.
 - Die Krise 2007 bis 2008 brachte einen schweren Drawdown über viele Anlageklassen.
+- Im Beispiel beträgt der Maximum Drawdown 15,47, der größte einzelne Drawdown 9,57, und der Durchschnitt der drei größten Drawdowns (9,57, 6,99 und 6,50) ist 7,69.
+- Bei Portfoliorendite 10,37 Prozent und risikofreiem Satz 0 ist die Calmar Ratio 10,37 geteilt durch 15,47 gleich 0,67.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -209,3 +218,6 @@ aktualisiert: 2026-11-29
 - Practical Portfolio Performance Measurement and Attribution -- Bacon, Carl R_ -- 10_1002_9781119206309, 2012 jan 02 -- John Wiley & Sons, Inc_ -- doi 10_1002_9781119206309 -- bc9440f8ca87cf4e34d9c3fda66edb46 -- Anna.pdf, S. 96–115 → [[Trading/Pilot/blocks/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r/practical-portfolio-performance-measurement-and-attribution-bacon-carl-r-block-006-p096-p115|S. 96–115]]
 
 ## Verwandte Themen
+
+- Die Burke Ratio von Burke (1994) teilt (rP minus rF) durch die Wurzel aus der Summe der quadrierten Drawdowns und bestraft große Drawdowns stärker als viele milde. Die Zahl der Drawdowns kann auf eine feste Zahl der größten beschränkt werden.
+- Die modifizierte Burke Ratio setzt die Drawdown-Abweichung in den Nenner. Ohne Beschränkung auf die größten Drawdowns erzeugen gewöhnliche und modifizierte Burke Ratio dieselbe Rangfolge.

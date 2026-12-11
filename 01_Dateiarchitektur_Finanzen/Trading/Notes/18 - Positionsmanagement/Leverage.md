@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Leverage
@@ -130,6 +130,33 @@ aktualisiert: 2026-12-01
 - Weit aus dem Geld oder tief im Geld liegende Vertical Spreads haben sehr niedrige Deltas. Eine stark gehebelte Position entsteht, indem jeder Spread viele Male gehandelt wird.
 - Bei einem Basispreis von 100 ist der 115/120-Call-Spread sehr billig, weil er mit hoher Wahrscheinlichkeit wertlos verfällt, und lässt sich deshalb oft wiederholen. Steigt der Markt über 120, weitet er sich auf den Höchstwert 5,00, und der Gewinn wird sehr groß.
 - Dieselbe Richtungslage von 500 Deltas lässt sich mit wenigen Basiskontrakten oder mit vielen Spreads geringeren Deltas aufbauen: fünf Basiskontrakte oder 25 Vertical-Call-Spreads mit Delta 20. Der Spread begrenzt Risiko und Gewinn, der Basiswert nicht.
+- Unrealisierte Gewinne und Verluste bleiben in Devisenterminkontrakten stehen, anders als bei Futures, wo sie über das Marginkonto laufen. Die daraus entstehende Netto-Terminposition dämpft die Performance bei unrealisierten Gewinnen und stellt bei unrealisierten Verlusten Hebel bereit.
+- Leverage, auch Gearing, entsteht, wenn der Gesamtwert der physischen und ökonomischen Assets ohne notionelles Cash größer ist als der Gesamtwert des Portfolios. Leverage = Gesamtwert der ökonomischen Assets / gesamter Portfoliowert − 1. Eins wird abgezogen, weil das natürliche Exposure des Portfolios 100 Prozent ist.
+- Leverage misst, in welchem Grad ein Anleger geliehenes Geld einsetzt. Das Gegenteil ist Damping, der Gesamtwert der Cash-Assets geteilt durch den gesamten Portfoliowert.
+- Weil die Initial Margin deutlich kleiner ist als das ökonomische Exposure, lässt sich mit Aktienindex-Futures erhebliches Leverage erreichen. Derivate können extremes Leverage und damit große Verluste erzeugen.
+- Bei einem britischen Investment Trust entscheidet oft das Trust Board über das Leverage, üblicherweise umgesetzt durch Kredite zum Kauf weiterer Assets, während die Managementgesellschaft die übrigen Anlageentscheidungen trifft. Dieser Prozess lässt sich als Folge notioneller Fonds abbilden.
+- Der Gearing-Beitrag ist die geometrische Differenz zwischen der Performance der Total Assets einschließlich Gearing und den Gross Assets ohne Gearing. Im Beispiel ist das 1,124 / 1,11 − 1 = 1,3 Prozent, von Gross Assets 11,0 Prozent auf Total Assets vor Gebühren von 12,4 Prozent.
+- Leverage-Entscheidungen können statt auf der Ebene des Trust Boards Teil des gewöhnlichen Anlageprozesses auf Kategorie- oder Sektorebene sein.
+- Im Beispiel der Tabelle 10.4 ist das gesamte Leverage 300 Prozent / 100 Prozent − 1 = 200 Prozent. Die Portfoliorendite beträgt 27,50 Prozent, die semi-notionale Rendite 15,0 Prozent und die Benchmarkrendite 6,4 Prozent; die geometrische Asset Allocation beträgt 8,08 Prozent und die geometrische Stock Selection einschließlich Interaktion 10,87 Prozent.
+- Neben dem höheren Gewicht in UK- und US-Aktien, das positive Asset Allocation erzeugt, kommt zusätzlicher Wert aus der Short-Position in Cash, dem Leverage von 200 Prozent. Die Stock Selection wird durch die höheren Gewichte in outperformance-Kategorien, den UK-Aktien, und in underperformance-Kategorien, den US-Aktien, vergrößert.
+- Wert entsteht in diesem Beispiel sowohl aus dem Leverage selbst als auch aus dem höheren Exposure in den Assets, die mit dem dadurch verfügbar gemachten Cash gekauft werden.
+- Ein Contract for Difference ist eine Vereinbarung, bei der der Käufer dem Verkäufer die Wertdifferenz eines Referenzassets zwischen dem aktuellen Wert und dem Wert zum Kontraktzeitpunkt zahlt; ist der Wert negativ, zahlt der Verkäufer dem Käufer. CFDs vermeiden Stamp Duty, bieten Leverage und sind weniger transparent, sodass sich große virtuelle Positionen in einem einzelnen Titel aufbauen lassen.
+- 130/30-Fonds, einschließlich Gewichtungsvarianten wie 120/20, sind eine jüngere Abwandlung marktneutraler Fonds: 30 Prozent Short werden durch 130 Prozent Long ausgeglichen. Das Marktexposure bleibt, und der Manager darf einen begrenzten Anteil der Assets shorten.
+- Im 130/30-Beispiel wird die Outperformance im Long-Sektor durch die Allokation von 120 Prozent um 20 Prozent gehebelt. Zusätzlich trägt bei, dass die geshorteten Titel die Benchmark untertrafen.
+- Bei theoretisch 100 Prozent Long gegen 100 Prozent Short sollen gute Stockpicker die doppelte Überschussrendite erzeugen, ohne Marktexposure zu halten.
+- Die EIPC-Nutzerfragen verlangen zu klären, ob die Attribution Gearing oder Leverage enthält und ob sie auf einer All-Cash-Analyse beruht.
+- Setzt der Manager Gearing ein, ist es nach dem Investmententscheidungsprozess zu attribuieren. Offenzulegen ist, ob das Gearing auf Portfolio- oder auf Asset-Ebene liegt.
+- Wird Leverage eingesetzt, müssen Firmen offenlegen, wie die Hebeleffekte entsprechend dem Investmententscheidungsprozess in der Renditeattribution zugerechnet werden.
+- Enthält das Portfolio diskretionären Hebel, ist offenzulegen, ob die Portfoliorenditen auf tatsächlicher Basis oder auf All-Cash-Basis gerechnet werden. Die Guidance verweist für All-Cash-Rechnungen auf das AIMR-PPS Handbook von 1997, Appendix B, Seite 117. Dieselbe Angabe gilt bei der Risikoattribution.
+- Im Beispielbericht für Portfolio XYZ wird kein Leverage eingesetzt.
+- Die GIPS-Vorschriften für Immobilien gelten für alle Anlagen, deren Rendite vor allem aus Halten, Handel, Entwicklung oder Management von Immobilien stammt, einschließlich Land, im Bau befindlicher und fertiger Gebäude. Sie gelten auch bei Leverage oder Gearing, unabhängig von der Kontrolle über das Management und unabhängig davon, ob die Anlage Ertrag abwirft.
+- Firmen müssen Vorhandensein, Einsatz und Ausmaß von Leverage oder Derivaten offenlegen, wenn sie wesentlich sind, einschließlich einer hinreichenden Beschreibung von Einsatz, Häufigkeit und Eigenschaften der Instrumente, damit die Risiken erkennbar sind (4.A.5).
+- Prüfer müssen die Policies der Firma zum Einsatz von Leverage und anderen Derivaten feststellen.
+- Bei Immobilien gehört zur offenzulegenden Bewertung die Bewertung der zu zahlenden Schulden, soweit sie den Wert gehebelter Immobilien bestimmt (6.A.3.c).
+- Im Sample 3 werden die Renditen in US-Dollar und netto von Leverage ausgewiesen. Der NCREIF Property Index ist unleveraged.
+- Portfolios, die Leverage, Derivate und/oder Hedging nutzen, folgen nach dem GIPS-Guidance im Allgemeinen einer anderen Strategie als Portfolios ohne diese Instrumente. Die Firma muss prüfen, ob sie getrennt von Portfolios zu führen sind, denen Leverage, Derivate oder Hedging untersagt sind.
+- Anzeigen mit Performance müssen Einsatz und Ausmaß von Leverage und Derivaten beschreiben, wenn Leverage oder Derivate aktiver Teil der Strategie des Composites sind und nicht nur effizientes Portfoliomanagement. Haben sie keine wesentliche Wirkung auf die Renditen, ist keine Offenlegung erforderlich.
+- Ein Beispiel für ein Composite nach mehreren Kundenmerkmalen ist Growth Equity für steuerpflichtige Kunden, die Leverage erlauben, mit einem angestrebten Tracking Error von 4 Prozent.
 
 ## Funktionsweise
 
@@ -142,6 +169,7 @@ aktualisiert: 2026-12-01
 - Start bei 100.000 Dollar Eigenkapital und Hebel 5 bedeutet 500.000 Dollar Portfoliomarktwert.
 - Nach einem Tagesverlust von 10.000 Dollar auf 90.000 Dollar Eigenkapital und 490.000 Dollar Marktwert müssen weitere 40.000 Dollar liquidiert werden, damit der Marktwert 5 mal 90.000 gleich 450.000 Dollar beträgt.
 - Nach einem Gewinn von 20.000 Dollar am nächsten Tag soll der Marktwert 5 mal 110.000 gleich 550.000 Dollar sein; vom dann aktuellen 470.000 Dollar müssen 80.000 Dollar Wertpapiere ergänzt werden.
+- Diese Netto-Terminposition aus aufgelaufenen unrealisierten Gewinnen oder Verlusten ist in der Multi-Currency-Attribution ein eigener zurechenbarer Faktor.
 
 ## Voraussetzungen
 

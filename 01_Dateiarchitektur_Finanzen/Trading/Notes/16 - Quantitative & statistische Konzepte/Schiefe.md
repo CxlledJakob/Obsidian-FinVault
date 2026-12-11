@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Schiefe
@@ -24,6 +24,7 @@ aktualisiert: 2026-12-01
 - Schiefe misst die Symmetrie einer Verteilung: Ist der linke Schwanz ausgeprägter, liegt negative Schiefe vor, ist der rechte ausgeprägter, positive Schiefe.
 - Eine schiefe Verteilung von Ausgängen hat in einem Extrem eine höhere Wahrscheinlichkeit als im anderen.
 - Negative Schiefe des Volatilitätsskews heißt, dass niedrigere Ausübungspreise höhere implizite Volatilitäten tragen. Positive Schiefe heißt, dass höhere Ausübungspreise höhere implizite Volatilitäten tragen. Schiefe null heißt, dass der Skew symmetrisch ist.
+- Fishers Momentenschiefe ist S gleich (1 geteilt durch n) mal der Summe von ((ri minus r quer) geteilt durch σP) hoch 3. Eine Normalverteilung hat die Schiefe 0.
 
 ## Kernaussagen
 
@@ -119,11 +120,21 @@ aktualisiert: 2026-12-01
 - Gegenüber einer klassischen Lognormalverteilung impliziert der FTSE-100-Markt am 16. März 2012 mehr kleine bis mittlere Aufwärtsbewegungen, mehr große Abwärtsbewegungen, weniger kleine bis mittlere Abwärtsbewegungen und weniger große Aufwärtsbewegungen. Das ist typisch für die meisten Aktienindexmärkte.
 - Die Schiefe ist m3 geteilt durch (m2 mal die Wurzel aus m2).
 - Eine vollkommen normale Verteilung hat die Schiefe 0.
+- Anleger suchen tendenziell positive Schiefe und niedrigere Kurtosis. Ob positive oder negative Schiefe vorzuziehen ist, hängt von der gewünschten Art der Renditereihe ab.
+- Hedgefonds-Anleger sollen hohe Durchschnittsrenditen, niedrigere Varianz, positive Schiefe und niedrigere Kurtosis bevorzugen.
+- Die Volatility Skewness nach Rom und Ferguson (2001) ist die Upside-Varianz geteilt durch die Downside-Varianz. Werte über 1 zeigen positive Schiefe, Werte unter 1 negative Schiefe.
+- Die Volatility Skewness belohnt extreme positive Ereignisse und bestraft extreme negative Ereignisse. Wer einmalige extreme positive Ereignisse nicht überbelohnen will, nimmt eher die Upside-Potential-Ratio.
+- Die Variability Skewness ist das Upside-Risiko geteilt durch das Downside-Risiko, also die Quadratwurzel der Volatility Skewness. Die Rangfolge bleibt dieselbe.
+- Die Adjusted Sharpe Ratio von Pézier und White (2006) bestraft negative Schiefe über den Term (S geteilt durch 6) mal SR.
+- Die Skewness-Kurtosis-Ratio von Watanabe (2006) ist S geteilt durch K und wird zur Sharpe Ratio addiert, statt Portfolios allein nach der Sharpe Ratio zu ordnen. Höhere Werte sind besser.
+- Positiv schiefe Renditen erzeugen niedrigere d-Ratios.
 
 ## Funktionsweise
 
 - Die Stichprobenschiefe ist 1/((T − 1) σ̂x hoch 3) mal der Summe der dritten Potenzen der Abweichungen vom Stichprobenmittel.
 - Stichprobenmomente für die Schiefe lassen sich durch Teilen durch n − 1 statt durch n bilden.
+- Extreme Werte erhalten größeres Gewicht, weil sie kubiert werden und dabei ihr Vorzeichen behalten.
+- Die Schiefe weicht von null in die Richtung der größeren Abweichungen vom Mittel ab und erlaubt ein Urteil über die Möglichkeit großer negativer oder positiver Ausreißer beim Vergleich von Portfoliorenditen.
 
 ## Voraussetzungen
 
@@ -134,6 +145,8 @@ aktualisiert: 2026-12-01
 ## Regeln und Kriterien
 
 - Getestet wird H0: S(r) = 0 gegen Ha: S(r) ≠ 0 mit t = Stichprobenschiefe / Wurzel(6/T). Verworfen wird zum Niveau α, wenn der Betrag von t das obere 100(α/2)-Quantil der Standardnormalverteilung übersteigt oder der p-Wert kleiner als α ist.
+- Die Stichprobenschiefe ist die Summe von ((ri minus r quer) geteilt durch die Stichproben-Standardabweichung) hoch 3, mal n geteilt durch ((n minus 1) mal (n minus 2)).
+- Die Excel-Funktion mit dem Namen Schiefe ist tatsächlich die Stichprobenschiefe.
 
 ## Risiken und Grenzen
 
@@ -156,6 +169,7 @@ aktualisiert: 2026-12-01
 - Dieselbe rechtsschiefe Form gilt für die Verteilung der Kurs-Gewinn-Verhältnisse, an der die EBITDA-Verteilung gemessen wird.
 - Im Pinball-Beispiel ist die Schiefe 1,1095 / (9,0291 mal die Wurzel aus 9,0291) = +0,0409, mit m3 = 1,1095 und m2 = 9,0291.
 - Bei der Schiefe +0,0409 ist der rechte Rand der Verteilung nur ganz geringfügig länger als der linke.
+- Im Beispiel beträgt die Schiefe 0,08 und die Stichprobenschiefe 0,09, bei Summe der kubierten Abweichungen 114,99 und n gleich 24.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -201,3 +215,5 @@ aktualisiert: 2026-12-01
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 533–552 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-029-p533-p552|S. 533–552]]
 
 ## Verwandte Themen
+
+- Der Bera-Jarque-Test setzt für Normalität eine Schiefe nahe 0 voraus. Bei 5 Prozent Konfidenz wird verworfen, wenn BJ 5,99 überschreitet, bei 1 Prozent wenn BJ 9,21 überschreitet.

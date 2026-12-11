@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Liquiditätsrisiko
@@ -188,6 +188,10 @@ aktualisiert: 2026-12-01
 - Leerverkäufe können untersagt oder zeitlich beschränkt sein. Kann die Aktie nicht frei verkauft werden, werden Puts gegenüber Calls tendenziell teurer.
 - Händler haben keine unbegrenzte Kreditlinie. Wer eine gestiegene Margin nicht stellen kann, muss die Position vor Verfall glattstellen. Das Modell nimmt an, Margin sei über denselben Satz leihbar, die Clearingstelle zahle darauf Zinsen, und die Position bleibe bis zum Verfall haltbar.
 - Transaktionskosten fallen bei Eröffnung, Glattstellung und jeder Anpassung an und können eine Strategie unwirtschaftlich machen, besonders bei hohem Gamma und vielen Nachsicherungen.
+- Die Grenze für einen Significant Cash Flow kann je Composite von der Marktliquidität, der Marktvolatilität und den Handelsfähigkeiten des Managers abhängen.
+- Theoretisch soll die Wesentlichkeit vor allem auf der Liquidität der Assetklasse und auf der eingesetzten Anlagestrategie beruhen.
+- Feste Wesentlichkeitsgrenzen für jede Assetklasse sind unpraktisch, weil die globalen Märkte sich ändern und die Einschätzung subjektiv bleibt.
+- Bei einem Emerging-Market-Fixed-Income-Composite kann schon 10 Prozent des Portfoliomarktwerts als Significant Cash Flow gelten, bei einem liquideren Composite wie europäischen Aktien erst ein Betrag von mehr als 50 Prozent des Marktwerts.
 
 ## Funktionsweise
 
@@ -200,6 +204,8 @@ aktualisiert: 2026-12-01
 
 ## Regeln und Kriterien
 
+- Das Maß der Wesentlichkeit muss entweder ein fester Geldbetrag sein, zum Beispiel 50.000.000 Euro, oder ein Prozentsatz der Portfolio-Assets auf Basis der letzten Bewertung.
+- Zu den Unterlagen für die Neuberechnung von Portfolio-Renditen können Bewertungen und Preisberechnungen für nicht leicht bewertbare oder dünn gehandelte Wertpapiere gehören.
 
 ## Risiken und Grenzen
 
@@ -216,6 +222,10 @@ aktualisiert: 2026-12-01
 - In gedrückten Finanzmärkten heißt es, manche Papiere seien so unbeliebt, dass man sie nicht verschenken kann.
 - Die 11,875-prozentigen Texaco-Schuldverschreibungen handelten nach dem Crash vom Oktober 1987 bei 90, obwohl die Assets selbst im Worst Case alle Verbindlichkeiten mehr als vollständig zu decken schienen.
 - Butterflies, Christmas Trees und Spreads mit ungewöhnlichen Verhältnissen lassen sich an elektronischen Börsen oft nicht als eine Spreadorder einreichen. Sie werden stückweise ausgeführt oder über einen Broker im Präsenzhandel, wo die genaue Beschreibung an einen oder mehrere Market Maker geht.
+- Das Herausnehmen von Portfolios wegen Significant Cash Flows soll selten bleiben, besonders in Composites der größeren und liquidesten Assetklassen.
+- Ein Portfolio wird dabei in einer Phase entfernt, in der die Transaktionskosten voraussichtlich hoch sind.
+- Die Absicht dieser Guidance ist nicht, Transaktionskosten zu verbergen, sondern die potenziell stärker störenden Folgen eines Significant Cash Flow aus der Composite-Messung zu nehmen.
+- Cashflows, die auf Composite-Ebene relativ klein und auf Portfolio-Ebene relativ groß sind, können die Performance des Portfolios verzerren und das Maß der Composite-Dispersion verfälschen.
 
 ## Beispiele
 

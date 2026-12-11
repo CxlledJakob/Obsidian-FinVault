@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Bewertungsmultiple
@@ -265,6 +265,17 @@ aktualisiert: 2026-12-01
 - Die Gültigkeit des Private-Market-Value setzt voraus, dass Geschäftsleute wissen, was sie tun. Wären die Preise regelmäßig zu hoch, würden spätere Verluste die nächsten Käufer zu niedrigeren Preisen bringen. Wären sie zu niedrig, würden hohe Renditen andere Bieter anziehen, bis Übergewinne verschwinden. Tatsächlich können die gezahlten Preise lange von der zugrunde liegenden Ökonomie abweichen.
 - Wertpapiere anhand von Übernahmepreisen zu bewerten, bei denen Wertpapiere als Währung dienen, ist zirkulär, weil höhere Kurse zur sich selbst erfüllenden Prophezeiung werden.
 - Den Börsenwert zu nutzen, um jedes Unternehmen einer Branche zu taxieren, ist ebenfalls zirkulär. Dass Zeitungsunternehmen am Markt beispielsweise mit dem Achtfachen des Vorsteuer-Cashflows handeln, sagt nicht, dass sie das wert sein müssen. Die Markteinschätzung hilft aber, den nahen Handelspreis einer Zeitungstochter zu schätzen, die an die Aktionäre eines Medienkonzerns abgespalten werden soll.
+- Die GIPS Private Equity Valuation Principles gelten für Vehikel, die Private-Equity-Investments tätigen, nicht für Open-End- oder Evergreen-Fonds. In der Fair-Value-Hierarchie steht zuerst eine jüngere unabhängige Dritttransaktion über eine wesentliche Beteiligung im Rahmen einer neuen Finanzierungsrunde oder eines Equity-Verkaufs, solange sie relevant bleibt.
+- Fehlt eine weiter relevante Dritttransaktion, darf der Fair Value mit Gewinn- oder anderen marktbezogenen Multiples berechnet werden. Das Multiple soll zum bewerteten Geschäft passen. Genannt werden unter anderem Kurs zu Gewinn, Enterprise Value zu EBIT und Enterprise Value zu EBITDA.
+- Reichen direkt vergleichbare Unternehmen nicht aus, dürfen Sektordurchschnitts-Multiples von Unternehmen vergleichbarer Größe verwendet werden. Bei Aktivitäten über mehr als einen Sektor darf jeder Ertragsstrom unabhängig bewertet werden.
+- Die Entry-Multiples einer Beteiligung sollen nur als letztes Mittel dienen, wenn keine vergleichbaren börsennotierten Unternehmen verfügbar sind.
+- Branchenmaße wie Preis pro Abonnent können in der passenden Branche und ohne anwendbare Dritttransaktion die primäre Methode sein. Sie dürfen nicht auf stärker diversifizierte Firmen übertragen werden. Die Firma muss begründen, dass das Maß die angemessenste und genaueste Fair-Value-Methode ist.
+- Empfohlen wird die Bewertungsmethode mit den wenigsten Schätzungen. Führt eine Methode mit zusätzlichen subjektiven Annahmen zu einer genaueren und sinnvolleren Bewertung, soll diese verwendet werden.
+- Im Sample 4 Buy-out Composite wird jede Beteiligung entweder über die jüngste Transaktion oder über ein Gewinn-Multiple bewertet, auf Fair-Value-Basis nach den GIPS Private Equity Valuation Principles. Das Valuation Committee erstellt die Werte, ein unabhängiger Beirat prüft sie.
+- Lag eine Dritttransaktion nicht at arm’s length oder investierte der neue Investor überwiegend strategisch und nicht allein als Finanzinvestor, soll der Manager erwägen, diese Bewertung zu ignorieren oder einen angemessenen Abschlag anzusetzen.
+- Kosten dürfen als Fair Value gelten, wenn die Beteiligung gerade eingegangen wurde, weil sie die jüngste Transaktion abbilden, nicht weil sie historische Anschaffungskosten sind. Kosten als Basis sind nur zulässig, wenn ein Fair Value nicht verlässlich bestimmt werden kann.
+- Wird eine Nicht-Fair-Value-Basis verwendet, muss die Firma begründen, warum Fair Value nicht anwendbar ist, und je Composite die Zahl dieser Beteiligungen, ihren Total Value und ihren Anteil an den Composite- oder Fondsassets offenlegen.
+- Quasi-Equity-Investments sollen als Eigenkapital bewertet werden, es sei denn, ihr realisierbarer Wert lässt sich als etwas anderes als der Equity-Wert nachweisen. Loan Stock und Vorzugsaktien neben einer Eigenkapitalbeteiligung sollen im Allgemeinen nicht nach ihrer Rendite bewertet werden, sondern zu Kosten plus vollständig aufgelaufener Prämie oder aufgelaufener Zinsen, abzüglich einer angemessenen Rückstellung oder eines Abschlags.
 
 ## Funktionsweise
 

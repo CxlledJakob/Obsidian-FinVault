@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Lineare Regression
@@ -187,6 +187,14 @@ aktualisiert: 2026-11-29
 - Orley Ashenfelter hat ein Regressionsmodell entwickelt, das Temperatur und Niederschlag in den Anbaugebieten einbezieht, um Jahrgänge von Bordeaux, kalifornischem Cabernet Sauvignon, rotem Burgunder, Sauternes und Port zu bewerten, und veröffentlicht Schätzungen des Werts je Flasche im Newsletter Liquid Assets.
 - Das Analogon aus der Aktienbewertung ist, Kurs-Gewinn-Verhältnisse über Firmen zu vergleichen und dabei für Risiko und Wachstum zu kontrollieren.
 - Die Regression des Preises je Quadratfuß von acht vergleichbaren Manhattan-Objekten auf die Auslastung lautet minus 2.535,50 plus 2.857,86 mal Auslastung, mit einem R-Quadrat von 46 Prozent und t-Werten von 2,07 und 2,25; bei acht Beobachtungen und sehr ähnlichen Auslastungen bleibt die Erklärungskraft begrenzt.
+- Die rendite- oder regressionsbasierte Attribution identifiziert die Renditequellen eines Portfolios mit einer Regressionsanalyse.
+- Diese Renditequellen oder Faktoren können statistisch aus einer Hauptkomponentenanalyse, aus makroökonomischen Faktoren oder aus fundamentalen Faktoren stammen.
+- Aktienspezifische Faktoren sind im gewählten Ansatz normalerweise das Residuum.
+- Faktormodelle können nützliche Information liefern; Genauigkeit ist dabei nie garantiert.
+- Die Regressionsgleichung (4.14) lautet rp − rF = α + β (b − rF). Unter Vernachlässigung des Fehlerterms zerlegt sie die Portfoliorendite in Selektivität, Jensens Alpha, und die aus dem systematischen Risiko stammende Rendite: rp = Selektivität + rF + β (b − rF).
+- Die um systematisches Risiko angepasste Benchmarkrendite eines Landes ist b′i = xi + βi (bi − xi), mit xi als risikofreiem Satz, bi als Benchmarkrendite und βi als systematischem Risiko des Landes.
+- Im Standardbeispiel ergeben die angepassten Benchmarkrenditen für UK-Aktien 1,0 Prozent + 1,3 mal (10,0 Prozent − 1,0 Prozent) = 12,7 Prozent, für japanische Aktien 0,1 Prozent + 1,0 mal (−4,0 Prozent − 0,1 Prozent) = −4,0 Prozent und für US-Aktien 0,2 Prozent + 0,8 mal (8,0 Prozent − 0,2 Prozent) = 6,44 Prozent.
+- Der notionelle Fonds, der die Portfoliogewichte auf diese regressierten Benchmarkrenditen anwendet, rentiert 40 Prozent mal 12,7 Prozent + 30 Prozent mal −4 Prozent + 30 Prozent mal 6,44 Prozent = 5,81 Prozent. Die Selektivität gegen diesen Fonds beträgt 2,35 Prozent, der Beitrag des systematischen Risikos gegen den semi-notionalen Fonds 0,58 Prozent.
 
 ## Funktionsweise
 
@@ -293,6 +301,12 @@ aktualisiert: 2026-11-29
 - Bei Immobilien in einem Ort sind die ursächlichen Variablen Leerstandsquoten, Größe und die Fähigkeit, Einkommen zu erzeugen, sodass sich der Preis je Quadratfuß auf diese Variablen regressieren lässt.
 - Der statistische Weg zum besten Multiple regressiert jedes Multiple auf die Fundamentaldaten, die seinen Wert bestimmen, und nimmt das R-Quadrat als Maß, wie gut das Multiple in der Branche funktioniert. Das Multiple mit dem höchsten R-Quadrat lässt sich am besten aus den Fundamentaldaten erklären und soll die Firmen dieser Branche bewerten.
 - Werden mehrere Multiple-Werte zu einem gewichteten Durchschnitt verbunden, kann das Gewicht der Standardfehler einer Prognose aus einer Regression sein. Präzisere Schätzungen erhalten das höhere Gewicht.
+- Portfoliorenditen werden gegen die zugehörigen Benchmarkrenditen im Streudiagramm gezeichnet. Die Ausgleichsgerade minimiert den senkrechten Abstand jedes Punkts von der Geraden.
+- Die Regressionsgleichung lautet rp gleich Regressions-Alpha plus Regressions-Beta mal b plus Regressions-Epsilon. Alpha ist der Schnitt mit der senkrechten Achse, Beta die Steigung.
+- Das Regressions-Beta ist die Summe von (ri minus r quer) mal (bi minus b quer), geteilt durch die Summe von (bi minus b quer) zum Quadrat.
+- Das Regressions-Epsilon ist der Fehlerterm und misst den senkrechten Abstand zwischen der von der Gleichung vorhergesagten Rendite und dem tatsächlichen Ergebnis.
+- Im CAPM wird der risikofreie Satz einbezogen: rp minus rF gleich Alpha plus Beta mal (b minus rF). Für Ex-post-Rechnungen wird der Fehlerterm weggelassen.
+- Ist der risikofreie Satz konstant, ist das Regressions-Beta gleich dem CAPM-Beta.
 
 ## Voraussetzungen
 
@@ -336,6 +350,7 @@ aktualisiert: 2026-11-29
 - Ein R-Quadrat nahe null und ein negatives Vorzeichen der aktuellen Marge, wie bei den Internet-Händlern im Juli 2000, bedeuten, dass die aktuelle Profitabilität die Kurse nicht erklärt. Solchen Prognosen ist wenig Gewicht zu geben, wenn die Firmen sich von Periode zu Periode stark verändern.
 - Die Übertragung der Silber-Regression, die auf einer kleinen Stichprobe von Restricted Stock geschätzt ist, auf Privatfirmen ist gefährlich. Sie liefert immerhin einen Fahrplan, wie der Abschlag mit Umsatz und Gewinnlage variiert.
 - Die Regression des operativen Ergebnisses auf den Ölpreis trägt bei Exxon Mobil, muss aber bei kleineren und volatileren Rohstofffirmen nicht tragen.
+- Ein niedriges R², deutlich unter 0,8, bedeutet stärker gestreute Renditen, eine weniger verlässliche Ausgleichsgerade und instabile Alphas und Betas. Solche Alphas, Betas und abgeleitete Statistiken sollten ignoriert werden.
 
 ## Beispiele
 
@@ -410,6 +425,7 @@ aktualisiert: 2026-11-29
 - Das operative Ergebnis von Exxon Mobil gegen den durchschnittlichen Ölpreis je Barrel, 1985 bis 2008, lautet minus 6.395 plus 911,32 mal den Ölpreis. Das R-Quadrat beträgt 90,2 Prozent, die t-Statistiken 2,95 und 14,59.
 - Das operative Ergebnis von Exxon steigt um etwa 9,11 Milliarden Dollar je 10 Dollar höherem Ölpreis. 90 Prozent der Schwankung der Gewinne über die Zeit stammen aus den Ölpreisbewegungen.
 - Der Zusammenhang ist bei Exxon sehr stark, weil die Firma seit Jahrzehnten groß und stabil ist. Bei kleineren, sich noch entwickelnden Ölfirmen ist der Zusammenhang von Gewinn und Ölpreis voraussichtlich schwächer.
+- Im Beispiel sind Regressions-Beta 1,0 und Regressions-Alpha minus 0,1, aus mittlerer Monatsrendite 0,9 Prozent minus 1,0 mal 1,0 Prozent Benchmark. Die annualisierte Standardabweichung des Fehlerterms, das spezifische Risiko, beträgt 3,29 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

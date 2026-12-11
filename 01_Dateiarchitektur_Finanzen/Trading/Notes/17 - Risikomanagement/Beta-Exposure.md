@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Beta-Exposure
@@ -27,6 +27,8 @@ aktualisiert: 2026-12-01
 - Alpha ist das risikobereinigte Performancemaß: die Überschussrendite relativ zur Überschussrendite einer Benchmark.
 - Im CAPM ist die Rendite jedes Wertpapiers proportional zu seinem Risiko, gemessen am Markt-Beta; das Modell beschreibt den Zusammenhang von Risiko und erwarteter Rendite für die Preisbildung von Wertpapieren.
 - Beta-Risiko ist das Risikomaß, das passive Anleger vom Analysten verlangen. Quantitative Analysten liefern es mit dem Capital Asset Pricing Model und seinen Varianten. Diese Verfahren heißen Beta-Technologien.
+- Das Regressions-Beta ist die Steigung der Regressionsgeraden der Portfoliorenditen auf die Benchmarkrenditen: Summe von (ri minus r quer) mal (bi minus b quer), geteilt durch die Summe von (bi minus b quer) zum Quadrat.
+- Im CAPM lautet die Regression rp minus rF gleich Alpha plus Beta mal (b minus rF). Jensens Alpha ist der Achsenabschnitt und die um systematisches Risiko bereinigte Überschussrendite.
 
 ## Kernaussagen
 
@@ -190,6 +192,28 @@ aktualisiert: 2026-12-01
 - Marktrisiko, das Risiko eines Rückgangs des Gesamtaktienmarkts, lässt sich nicht durch Diversifikation senken, aber durch Hedging begrenzen.
 - Der Verkauf einer passenden Menge S&P-500-Index-Futures gegen ein diversifiziertes Portfolio großer Aktien beseitigt Gewinne und Verluste aus breiten Marktschwankungen; danach hängt der Erfolg von der Performance der eigenen Bestände gegenüber dem Markt ab.
 - Insolvente Schuldtitel, besonders vorrangige, reagieren wenig auf Schwankungen des Aktien- oder Anleihemarkts; sie bewegen sich im Kurs eher mit dem Fortschritt der Reorganisation als mit dem Gesamtmarkt, ähnlich wie Risk-Arbitrage-Anlagen.
+- Ist der risikofreie Satz konstant, sind Regressions-Beta und CAPM-Beta identisch.
+- Beta und Korrelation hängen über Beta gleich Korrelation mal σP geteilt durch σM zusammen. Die Korrelation ist zugleich systematisches Risiko geteilt durch Gesamtrisiko.
+- Jensen (1969) nennt Beta systematisches Risiko. Bacon bildet systematisches Risiko als Beta mal Marktrisiko σM, in denselben Einheiten wie die Variabilität.
+- Spezifisches oder residuales Risiko ist die Standardabweichung des Fehlerterms der Regression und ist nicht allgemeinen Marktbewegungen zuzurechnen.
+- Weil spezifisches und systematisches Risiko unabhängig sind, gilt Gesamtrisiko zum Quadrat gleich systematisches Risiko zum Quadrat plus spezifisches Risiko zum Quadrat.
+- Das Bull-Beta ist die Regression nur auf positive Marktrenditen, das Bear-Beta die Regression nur auf negative Marktrenditen.
+- Die Beta-Timing-Ratio soll gute Timer der Asset Allocation erkennen: erwünscht ist ein Beta über 1 in steigenden Märkten und unter 1 in fallenden Märkten.
+- R² ist der Anteil der Fondsvarianz, der mit der Benchmarkvarianz zusammenhängt, gleich dem Quadrat der Korrelation. Liegt R² deutlich unter 0,8, sollen Alphas, Betas und daraus abgeleitete Statistiken ignoriert werden.
+- Das Fama-Beta ist σP geteilt durch σM, das effektive Beta, bei dem das systematische Risiko dem Gesamtrisiko des Portfolios entspricht.
+- Wagner und Tito (1977) schlagen für Anleihen eine Fama-Zerlegung vor, die als Maß des systematischen Risikos die Duration statt des Beta verwendet.
+- Die Fama-Zerlegung passt zur Rentenanalyse besser als zur Aktienanalyse, weil die Duration im Rentenentscheidungsprozess das relevantere Maß des systematischen Risikos ist.
+- Das Duration-Beta ist die modifizierte Portfolioduration geteilt durch die modifizierte Benchmarkduration. Es entspricht einem Aktien-Beta und wird genauso verwendet.
+- Van Breukelen skaliert die benchmarkgewichtete Duration mit dem Duration-Beta, bevor die Marktallokation gerechnet wird. Der Gesamtdurationseffekt wird nur gemessen, wenn diese Durationsentscheidung Teil des Anlageprozesses ist, und ist dann eine einzige Allokationszahl.
+- Im Balanced-Portfolio ist der Risikofaktor der Aktien das Kategoriegewicht und der Risikofaktor der Anleihen die gewichtete Duration.
+- Brinson et al. (1991) schlagen in einem Folgeartikel vor, Maße des systematischen Risikos wie Beta oder Duration zusammen mit ihrem Standardmodell zu verwenden. Das ist nur angemessen, wenn der Manager systematisches Risiko im Anlageentscheidungsprozess einsetzt.
+- Ein Aktienmanager kann das Beta einer Kategorie erhöhen, statt oder zusätzlich dazu überzugewichten, und damit einen Allokationseffekt erzielen. Die Wirkung dieser Entscheidung wird im Brinson-Modell mit der Regressionsgleichung über systematisch risikobereinigte Renditen gemessen.
+- Unter Vernachlässigung des Fehlerterms zerlegt die Regressionsgleichung die Rendite in Selektivität, Jensens Alpha, und die aus dem systematischen Risiko stammende Rendite: rp = Selektivität + rF + β (b − rF).
+- Die um systematisches Risiko angepasste Zwischenbenchmark ist b′i = xi + βi (bi − xi), mit xi als risikofreiem Satz im Land i, bi als Benchmarkrendite und βi als systematischem Risiko. Im notionellen Fonds für systematisches Risiko werden die Allokationsgewichte des tatsächlichen Fonds auf diese bereinigten Benchmarkrenditen angewendet.
+- Im erweiterten Standardbeispiel betragen die Betas 1,3 für UK-Aktien, 1,0 für japanische Aktien und 0,8 für US-Aktien, die risikofreien Sätze 1,0 Prozent, 0,1 Prozent und 0,2 Prozent. Die bereinigten Benchmarkrenditen sind 12,7 Prozent, −4,0 Prozent und 6,44 Prozent; der notionelle Fonds für systematisches Risiko rentiert 5,81 Prozent.
+- Der Beitrag der UK-Aktienallokation aus systematischem Risiko beträgt 1,03 Prozent, weil das Beta mit 1,3 über eins liegt und der Markt steigt. Ein Teil der 20,0 Prozent UK-Rendite stammt aus hohem systematischem Risiko und ist damit nicht vollständig Stock Selection.
+- Die Beiträge aus systematischem Risiko und aus der Asset Allocation lassen sich zur gesamten Asset-Allocation-Wirkung aufzinsen. Der Asset-Allocation-Term selbst bleibt gegenüber dem Standardmodell unverändert. Weil Portfolios selten so gesteuert werden, wird die risikobereinigte Attribution für Aktien selten verwendet.
+- Wagner und Tito ist eine Variante der Fama-Zerlegung, die Duration als Maß des systematischen Risikos verwendet. Die Attribution mit gewichteter Duration nach van Breukelen ist eine risikobereinigte Form des Brinson-Modells.
 
 ## Funktionsweise
 
@@ -303,6 +327,9 @@ aktualisiert: 2026-12-01
 - Eine Regression der Renditen eines gutachtenbasierten Immobilienindex gegen einen Aktienindex, die ein Beta von 0,20 ergibt, steht vor dem Einwand, dass Gutachtenreihen geglättet sind, die Volatilität unterzeichnen und hohe positive serielle Korrelation aufweisen.
 - SAP im Mai 2005: unlevered Beta der Sektoren 1,25, Beta 1,26, Eigenkapitalkosten 8,77 Prozent bei risikolosem Euro-Satz 3,41 Prozent, Risikoprämie 4 Prozent und Länder-Risikoprämie 2,50 Prozent bei Lambda 0,10. Bei 0 Prozent Schulden ist das Beta 1,25 und die Eigenkapitalkosten sind 8,72 Prozent. Bei 30 Prozent Schulden ist das Beta 1,59 und die Eigenkapitalkosten sind 10,16 Prozent. Im stabilen Wachstum fällt das Beta auf 1,00.
 - Blockbuster im April 2005: Beta 1,10, unlevered Beta der Sektoren 0,77, risikoloser Satz 4,10 Prozent, Risikoprämie 4 Prozent, Eigenkapitalkosten 8,50 Prozent. Die Schuldenquote ist 51,4 Prozent, das Eigenkapitalgewicht 48,6 Prozent, das Verhältnis Schuld zu Eigenkapital 106 Prozent.
+- Im Standardbeispiel betragen Kovarianz 14,1, Korrelation 0,97, Regressions-Beta 1,0 und Regressions-Alpha minus 0,1, bei mittlerer Monatsrendite 0,9 Prozent im Portfolio und 1,0 Prozent in der Benchmark.
+- Annualisiertes spezifisches Risiko 3,29 Prozent, systematisches Risiko 1,0 mal 13,0 Prozent gleich 13,0 Prozent, und Gesamtrisiko 13,4 Prozent, weil 13,0 zum Quadrat plus 3,29 zum Quadrat gleich 13,4 zum Quadrat ist.
+- Im Drei-Länder-Beispiel ist die modifizierte Portfolioduration 5,3 und die Benchmarkduration 3,9, das Duration-Beta also 5,3 geteilt durch 3,9. Die Duration liegt deutlich über der Benchmark; weil die Märkte steigen, trägt dieses Duration-Exposure 0,87 Prozent bei.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -315,6 +342,9 @@ aktualisiert: 2026-12-01
 - Mankiw führt an, Vanguards S&P-500-Fonds habe über zehn Jahre 74 Prozent der vergleichbaren Fonds vor Steuern und 86 Prozent nach Steuern geschlagen, der steuermanagte Capital-Appreciation-Fonds 90 Prozent nach Steuern, und schließt, die Effizienzmarkthypothese sei nicht streng wahr, aber wahr genug, dass die meisten Anleger besser daran täten, sie zu glauben. Montier nennt das die Verwechslung von fehlender Evidenz mit der Evidenz des Fehlens nach Taleb (2005): Underperformance kann aus institutionellen Zwängen oder Verhaltensverzerrungen stammen und beweist keine effizienten Märkte.
 - Eine durchgängig positive Korrelation von Risiko und Rendite gälte nur in einem effizienten Markt. Sie ist ein Grundsatz des Capital-Asset-Pricing-Modells, das an nahezu allen Business Schools gelehrt wird, trifft aber nicht immer zu.
 - Größeres Risiko garantiert keine größere Rendite. Risiko zehrt die Rendite auf, indem es Verluste erzeugt. Eine Mehrrendite, die das Risiko mehr als voll ausgleicht, entsteht erst, wenn Anleger hochriskante Anlagen meiden und dadurch deren Preise drücken. Für sich genommen erzeugt Risiko keine Mehrrendite; das leistet nur der Preis.
+- Bacon bevorzugt für Beta den Begriff Volatilität statt systematisches Risiko und für die Standardabweichung den Begriff Variabilität.
+- Portfolio-Manager meinen mit Alpha meist die Überschussrendite über der Benchmark, selten das Regressions-Alpha oder Jensens Alpha. Akademiker nennen Überschussrendite oft die Rendite über dem risikofreien Satz.
+- Finanzmedien und Portfolio-Manager verwenden Beta oft für Marktrenditen, obwohl es das systematische Risiko relativ zum Markt ist.
 
 ## Eigene Erkenntnisse
 

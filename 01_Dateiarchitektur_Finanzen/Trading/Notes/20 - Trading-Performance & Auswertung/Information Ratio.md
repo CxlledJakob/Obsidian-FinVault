@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-11
 ---
 
 # Information Ratio
@@ -19,6 +19,7 @@ aktualisiert: 2026-11-05
 ## Kurzdefinition
 
 - Die Information Ratio ist das Gegenstück zur Sharpe Ratio für eine Performance gegenüber einer Benchmark.
+- Die Information Ratio ist die annualisierte Überschussrendite geteilt durch den annualisierten Tracking Error, die Standardabweichung der Überschussrendite. Ein anderer Name ist modifizierte Sharpe Ratio.
 
 ## Kernaussagen
 
@@ -38,6 +39,7 @@ aktualisiert: 2026-11-05
 - Die Breite einer Buch-zu-Preis-Strategie über 800 Aktien mit vierteljährlicher Neugewichtung ist nicht 800, weil die Sichten je Aktie nicht unabhängig sind. Sie ist größer als vier, die Zahl der Neugewichtungen im Jahr.
 - Dieselbe Erkenntnis in vielen Märkten erhöht die gezählte Breite und ist trotzdem keine Diversifikation, wie LTCM zeigte, das eine Konvergenzidee geografisch vervielfachte.
 - US-Aktien gegenüber Cash haben eine Information Ratio von 0,37, billige Länder eine Haltedauer von sechs Jahren und das taktische Modell von sieben Jahren, bis die Ex-ante-Information-Ratio 90 Prozent Sicherheit gegenüber der Benchmark bedeutet. Für Aktien gegen Cash sind es 14 Jahre.
+- In der Übersicht der Reward-to-Risk-Ratios steht bei der Information Ratio Überschussrendite im Zähler und Tracking Error, das relative Risiko, im Nenner. Sie wird häufig genutzt und von institutionellen Asset Managern bevorzugt.
 
 ## Funktionsweise
 
@@ -50,6 +52,9 @@ aktualisiert: 2026-11-05
 - Die Ex-post-Information-Ratio ist das Verhältnis der annualisierten Residualrendite zum annualisierten Residualrisiko, gleich dem Verhältnis von Alpha zu seinem Standardfehler, geteilt durch die Wurzel aus der Zahl der Beobachtungsperioden T.
 - Grinold (1989) nennt das Fundamentalgesetz des aktiven Managements: Die Information Ratio ist der Informationskoeffizient mal der Wurzel aus der Breite. Die Breite hat zwei Dimensionen und ist das Produkt aus der Zahl der abgedeckten Assets und der Zahl der unabhängigen Entscheidungen.
 - Die Ex-ante-Information-Ratio wird in der Länderstudie als Anteil richtiger Calls mal der Wurzel der Breite beschrieben. Sie lag dort deutlich unter den realisierten Information Ratios.
+- Auf der senkrechten Achse steht die Überschussrendite, auf der waagerechten der Tracking Error. Ein risikofreier Satz entfällt, die Geraden gehen stets vom Ursprung aus.
+- Der Tracking Error aus arithmetischen Überschussrenditen ist die Wurzel aus der Summe der quadrierten Abweichungen vom mittleren arithmetischen Überschuss, geteilt durch n. Für geometrische Überschussrenditen gilt dieselbe Form.
+- Der Tracking Error ist auch σP mal der Wurzel aus (1 minus Korrelation zum Quadrat). Steigt die Variabilität, steigt der Tracking Error.
 
 ## Voraussetzungen
 
@@ -59,14 +64,22 @@ aktualisiert: 2026-11-05
 - In der Attribution kann je Risikoklasse eine Sharpe Ratio oder eine Information Ratio berechnet werden.
 - Der passende Vergleichsmaßstab einer Long-only-Strategie ist die Rendite einer Buy-and-hold-Position, also die Information Ratio und nicht die Sharpe Ratio.
 - Die Long-only-Rohöl-Futures-Strategie von 2007 mit 20 Prozent Rendite und einer Sharpe Ratio von 1,5 war dem Halten des Front-Month-Kontrakts mit 47 Prozent und einer Sharpe Ratio von 1,7 nicht überlegen.
+- Das Sterne-Rating von Standard & Poor’s Micropal beruht auf der Information Ratio gegenüber der durchschnittlichen oder medianen Performance der Fonds derselben Peer Group über 36 Monate.
+- Die Sterne werden so vergeben: die obersten 10 Prozent fünf Sterne, 10 bis 30 Prozent vier, 30 bis 50 Prozent drei, 50 bis 75 Prozent zwei, das unterste Viertel einen Stern.
+- Weil die Benchmark der Information Ratio die Durchschnittsrendite der Peer Group ist, kann ein Fonds mit geringerer absoluter Variabilität schlechter dastehen, allein weil er gegenüber dem Wettbewerb variabler ist. Niedriges absolutes Risiko wird in diesem Rating nicht notwendig belohnt.
 
 ## Regeln und Kriterien
 
 - Kahn (2002): eine Information Ratio über 0,5 liegt im oberen Viertel aktiver Manager, eine Information Ratio über 1 im oberen Zehntel.
 - Alle ausgewiesenen Information Ratios der Länderstrategien gelten als höchst respektabel.
+- Zum Vergleich müssen Datenfrequenz, Gesamtzeitraum, arithmetische oder geometrische Überschussrendite, arithmetisches oder geometrisches Mittel, n oder n minus 1 und ex post oder ex ante offengelegt werden, weil die Rechenart die Ergebnisse verändert.
+- Goodwin (1998) zitiert Grinold und Kahn: eine Information Ratio von 0,5 ist gut, 0,75 sehr gut und 1,0 außergewöhnlich. Das deckt sich mit Bacons Erfahrung, wenn sie über 3 bis 5 Jahre gehalten wird.
+- Eine positive Information Ratio zeigt Outperformance, eine negative Underperformance. Bei Underperformance gilt konsistente Underperformance mit niedrigem Tracking Error als schlechter als inkonsistente mit hohem Tracking Error.
+- Eine gute Information Ratio in einer einzelnen Periode ist leicht zu erreichen; die Entwicklung ist über die Zeit zu betrachten. Goodwin hält es für schwieriger, eine Information Ratio über 0,5 durchzuhalten, als Grinold und Kahn darstellen.
 
 ## Risiken und Grenzen
 
+- Ein ex-ante-Tracking-Error im Nenner ist nur eine Prognose aus einem aktuellen Schnappschuss. Der Manager kann das Portfolio zum Messzeitpunkt glätten, Wetten zurücknehmen, den prognostizierten Tracking Error senken und die Information Ratio scheinbar verbessern.
 
 ## Beispiele
 
@@ -77,9 +90,13 @@ aktualisiert: 2026-11-05
 - Der Momentum-Länderkorb hat eine Information Ratio von 1,19, einen Informationskoeffizienten von 0,34 und 67 Prozent richtige Calls.
 - Der Kurs-Gewinn-Länderkorb hat eine Information Ratio von 0,46, einen Informationskoeffizienten von 0,13 und 57 Prozent richtige Calls.
 - Die erneut ausgewiesene Dividendenrendite hat eine Information Ratio von 0,60, einen Informationskoeffizienten von 0,17 und 59 Prozent richtige Calls.
+- Im Beispiel sind die annualisierte Portfoliorendite 10,37 Prozent und die Benchmarkrendite 11,80 Prozent. Der monatliche Tracking Error ist 0,95 Prozent, annualisiert 3,293 Prozent, die arithmetische Information Ratio (10,37 minus 11,80) geteilt durch 3,293 gleich minus 0,43.
+- Geometrisch ist der annualisierte Tracking Error 3,223 Prozent und die Information Ratio (1,1037 geteilt durch 1,1180 minus 1) geteilt durch 3,223 gleich minus 0,40.
+- Der annualisierte Tracking Error liegt im Beispiel nahe am spezifischen Risiko, weil die Korrelation 0,97 beträgt.
 
 ## Unterschiedliche Quellenpositionen
 
+- Institutionelle Asset Manager nutzen die Information Ratio in großem Umfang; sie wird oft als Maß für das Können des Portfolio-Managers beschrieben.
 
 ## Eigene Erkenntnisse
 

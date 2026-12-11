@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-11
 ---
 
 # Look-Ahead Bias
@@ -55,6 +55,10 @@ aktualisiert: 2026-11-05
 - Dieser Prognosetest beginnt 1988 und umfasst 17 Jahre, weil Analystenprognosen in der weiter zurückreichenden Historie fehlen.
 - In den Prognoseregressionen zum Konjunkturzyklus werden die Renditen verzögert, sodass sie nur die Information abbilden, die zum Zeitpunkt der erforderlichen Prognose verfügbar war.
 - Dieselbe Verzögerung gilt für die Sektorrotation: verwendet wird nur, was bei der Prognose schon bekannt war.
+- Nach GIPS sollen Benchmarks und Composites ex ante gebildet oder gewählt werden, nicht im Nachhinein. Die Standards stützen sich auf die Integrität der Eingangsdaten.
+- Für die Attribution relativer Rendite und relativen Risikos muss eine zur Strategie passende Benchmark verwendet werden. Sie soll im Voraus festgelegt sein und die Kriterien Investierbarkeit, Transparenz und Messbarkeit erfüllen.
+- Hat sich die Benchmark geändert, sind die alte Benchmark und das Datum der Änderung offenzulegen. Wird die Risikoattribution zusammen mit der Renditeattribution gezeigt, soll dieselbe Benchmark verwendet werden; bei einer anderen ist die Begründung offenzulegen.
+- Liegt der Attribution keine Benchmark zugrunde, ist die Begründung offenzulegen. Anlagen außerhalb von Umfang oder Profil der Benchmark verlangen die Offenlegung, wie ihre Wirkung behandelt wird.
 
 ## Funktionsweise
 

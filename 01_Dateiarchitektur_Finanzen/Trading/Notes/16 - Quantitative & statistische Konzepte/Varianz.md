@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Varianz
@@ -310,6 +310,20 @@ aktualisiert: 2026-12-01
 - Die Populationsvarianz teilt die Summe der quadrierten Abweichungen vom Mittelwert durch n, die geschätzte Stichprobenvarianz durch n − 1.
 - Wird der Mittelwert null gesetzt, gehen die quadrierten logarithmischen Renditen x_i² in die Rechnung ein.
 - Stichprobenmomente werden durch n − 1 statt durch n geteilt.
+- Der Nenner n minus 1 macht die Stichprobenvarianz zu einem erwartungstreuen Schätzer der wahren Varianz. Diese Eigenschaft setzt zufällige und unabhängige Stichproben aus einer Normalverteilung voraus. Managerrenditen sind nicht zufällig, argumentierbar nicht unabhängig und müssen nicht normalverteilt sein.
+- Die Quadratwurzel dieser Stichprobenvarianz ist dennoch kein erwartungstreuer Schätzer der Populations-Standardabweichung. Das CFA Institute stützt deshalb im AIMR Performance Presentation Standards Handbook von 1997 für die Standardabweichung den Nenner n als Maximum-Likelihood-Schätzer.
+- Ex post beschreibt die Varianz die historische Streuung nach dem Ereignis. Ex ante ist eine Prognose aus dem aktuellen Bestand. Beide Rechnungen können völlig verschiedene Ergebnisse liefern; die Performancemessung nutzt vor allem die Ex-post-Rechnung.
+- R² ist der Anteil der Varianz der Fondsrenditen, der mit der Varianz der Benchmarkrenditen zusammenhängt, gleich systematische Varianz geteilt durch Gesamtvarianz und gleich dem Quadrat der Korrelation.
+- Je näher R² an 1 liegt, desto mehr wird die Portfoliovarianz durch die Benchmarkvarianz erklärt. Ein niedriges R² zeigt stärker gestreute Renditen, eine unzuverlässigere Ausgleichsgerade und instabile Alphas und Betas.
+- Liegt R² deutlich unter 0,8, sollten Alphas, Betas und abgeleitete Statistiken ignoriert werden.
+- Die Varianz ist das Quadrat der Standardabweichung oder Variabilität. Gesamtrisiko zum Quadrat gleich systematisches Risiko zum Quadrat plus spezifisches Risiko zum Quadrat.
+- Die Varianz ist das zweite Moment um den Mittelwert, die Schiefe das dritte und die Kurtosis das vierte.
+- Die Downside-Varianz ist das Quadrat des Downside-Risikos, Summe von min(ri minus rT, 0) zum Quadrat geteilt durch n, und das zweite untere partielle Moment LPM2(rT).
+- Das Downside Potential ist das erste untere partielle Moment LPM1(rT). In beiden Formeln steht die gesamte Beobachtungszahl n.
+- Die Upside-Varianz ist die entsprechende Größe mit max(ri minus rT, 0). Die Volatility Skewness ist Upside-Varianz geteilt durch Downside-Varianz.
+- Die Varianz-Kovarianz-Methode des VaR nimmt normalverteilte Renditen an und braucht nur mittlere Rendite und Standardabweichung.
+- Hedgefonds-Anleger sollen hohe Durchschnittsrenditen, niedrigere Varianz oder Standardabweichung, positive Schiefe und niedrigere Kurtosis bevorzugen.
+- In der Omega Excess Return wird die Downside-Varianz der Style-Benchmark mit 3 mal dem Style-Beta multipliziert. Die 3 ist willkürlich und unterstellt, dass der Anleger drei Renditeeinheiten je Varianz-Einheit verlangt.
 
 ## Funktionsweise
 
@@ -357,6 +371,9 @@ aktualisiert: 2026-12-01
 - Ein größeres λ unterscheidet weniger zwischen alten und neuen Renditen. Geht λ gegen 1, konvergiert jedes Gewicht gegen 1,00 geteilt durch n.
 - In vielen Risikomanagementprogrammen liegt λ nahe 0,94.
 - Das EWMA ignoriert die Korrelation aufeinanderfolgender Renditen und die Rückkehr der Volatilität zum Mittel.
+- Die Varianz der Renditen ist der Mittelwert der quadrierten Abweichungen vom Mittelwert: Summe von (r_i minus r̄) im Quadrat, geteilt durch n.
+- Die Stichprobenvarianz teilt dieselbe Summe durch n minus 1.
+- Die Abweichungen vom Mittelwert werden quadriert. Dadurch heben sich negative und positive Abweichungen nicht auf, und größere Abweichungen werden stärker bestraft.
 
 ## Voraussetzungen
 
@@ -441,6 +458,7 @@ aktualisiert: 2026-12-01
 - Bei 10.000 Dollar Vega und Preis 20 lauten Varianz, Varianz-Ergebnis, Volatilität und Volatilitäts-Ergebnis: 250 und minus 37.500 Dollar bei 15,81 und minus 41.900; 300 und minus 25.000 bei 17,32 und minus 26.800; 350 und minus 12.500 bei 18,71 und minus 12.900; 400 und null bei 20 und null; 450 und plus 12.500 bei 21,21 und plus 12.100; 500 und plus 25.000 bei 22,36 und plus 23.600; 550 und plus 37.500 bei 23,45 und plus 34.500.
 - Im Pinball-Beispiel ist das zweite Moment m2 = 9,0291. Die Summe aus quadrierter Abweichung mal Häufigkeit ist 695,2440 bei 77 Fällen und Mittelwert 7,4935.
 - Im Aktienbeispiel ist die Summe der quadrierten Abweichungen der logarithmischen Renditen 0,027140 bei zehn Renditen. 0,027140/10 ist der Durchschnitt der quadrierten Abweichungen, und dessen Wurzel ist 0,052096.
+- Über 24 Monatsrenditen mit Mittelwert 0,9 Prozent beträgt die Summe der quadrierten Abweichungen 359,74. Die Varianz mit Nenner 24 ist 359,74 geteilt durch 24, und ihre Quadratwurzel ist die monatliche Standardabweichung von 3,87 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -541,3 +559,4 @@ aktualisiert: 2026-12-01
 ## Verwandte Themen
 
 - Parkinsons Aufsatz von 1980 schätzt die Varianz der Rendite aus den Extremwerten Hoch und Tief.
+- Zur Streuung der Renditen um den Mittelwert nennt Bacon drei verwandte Maße: die mittlere absolute Abweichung, die Varianz und die Standardabweichung. Im Beispiel ist die Summe der absoluten Abweichungen 74,6 und die mittlere absolute Abweichung 74,6 geteilt durch 24 = 3,1 Prozent.

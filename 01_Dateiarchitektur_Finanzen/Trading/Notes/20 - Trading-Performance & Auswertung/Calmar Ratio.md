@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/20 - Trading-Performance & Auswertung/20 - Trading-Performance & Auswertung|20 - Trading-Performance & Auswertung]]"
 weitere_hauptthemen: []
 unterthema: "Risikoadjustierte Kennzahlen"
@@ -10,19 +10,20 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-11
 ---
 
 # Calmar Ratio
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Die Calmar Ratio ist ein Sharpe-artiges Maß, das im Nenner den Maximum Drawdown statt der Standardabweichung verwendet: (rP minus rF) geteilt durch DMax.
 
 ## Kernaussagen
 
+- Im Hedgefonds-Kontext kann der größtmögliche Verlust vom Hoch zum Tief das passendere Risikomaß sein als die Standardabweichung.
+- Die Sterling-Calmar-Ratio setzt im Nenner den durchschnittlichen jährlichen Maximum Drawdown über drei Jahre ein: (rp minus rF) geteilt durch den mittleren Dmax. Bacon schlägt diese Standarddefinition vor, um Sterling- und Calmar-Idee gemeinsam und einheitlich zu nutzen.
 
 ## Funktionsweise
 
@@ -41,6 +42,7 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Im Beispiel mit Portfoliorendite 10,37 Prozent und risikofreiem Satz 0 beträgt der Maximum Drawdown 15,47 und die Calmar Ratio 0,67.
 
 ## Unterschiedliche Quellenpositionen
 

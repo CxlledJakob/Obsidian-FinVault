@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Konzentrationsrisiko
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-01
 
 - Konzentrationsrisiko entsteht, wenn ein Optimierer das Gewicht auf wenige Anlagen bündelt und das Portfolio dadurch idiosynkratischen Schocks aussetzt.
 - Die entropieinspirierte Portfoliokonzentration nach Meucci (2009) ist eins minus das Produkt aus dem Kehrwert von N und der Exponentialfunktion der negativen Summe der Produkte aus Risikoanteil und Logarithmus des Risikoanteils.
+- Die Konzentration eines Index misst den prozentualen Gewichtungsanteil der wenigen größten Titel.
 
 ## Kernaussagen
 
@@ -78,6 +79,9 @@ aktualisiert: 2026-12-01
 - Dieselbe Sorge gilt für einen einzelnen Verfall und für eine einzelne große Sensitivität.
 - Das Ziel ist, das Risiko gleichmäßiger zu legen und die Position so weit wie möglich zu streuen. Der Markt wirkt nicht immer mit.
 - Ein aktives Buch ist oft viel größer als das Beispiel, mit hunderten oder tausenden Optionen je Strike. Die Analyse der verkleinerten Position bleibt dieselbe.
+- Kunden achten auf Coverage und Konzentration. Coverage ist der Anteil der Marktkapitalisierung der im Index enthaltenen Titel an der gesamten Marktkapitalisierung aller Titel dieses Marktes.
+- Carve-outs sind Teile größerer Portfolios und enthalten typischerweise weniger Titel als ein eigenständiges Portfolio. Sie sind deshalb potenziell riskanter.
+- Wettgrößen werden bei Carve-outs übertrieben, besonders wenn der Carve-out nur einen kleinen Anteil der Gesamtstrategie ausmacht.
 
 ## Funktionsweise
 
@@ -97,6 +101,7 @@ aktualisiert: 2026-12-01
 - Stress bei den fünf größten CLA-Positionen trifft das Portfolio stärker als dasselbe Ereignis bei Hierarchical Risk Parity.
 - CLA-Allokationen reagieren erratisch auf idiosynkratische und gemeinsame Schocks.
 - Werden Rebalancing-Kosten berücksichtigt, wäre die CLA-Performance sehr negativ gewesen.
+- Ein stark konzentrierter Index kann für den Kunden erhebliches spezifisches Risiko einführen.
 
 ## Beispiele
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Vergleichsunternehmen
@@ -159,6 +159,14 @@ aktualisiert: 2026-12-01
 - Für ein Konsumgütergeschäft mit stabilen Cashflows und für einen regulierten Versorger passt die NPV. Für ein unprofitables Geschäft deutlich unter Buchwert passt die Liquidation. Für einen Closed-End-Fonds passt nur der Börsenwert. Bei einem Konglomerat können verschiedene Teile verschiedene Methoden verlangen.
 - Aktien aus neuen Thrift-Conversions wurden häufig mit einem spürbaren Abschlag auf die Bewertungsmultiples anderer börsennotierter Thrifts ausgegeben, damit Anleger sie überhaupt bemerkten und kauften.
 - Die Sell-Side beschäftigte historisch wenige Thrift-Analysten, die Buy-Side noch weniger; die wenigen verfolgten typischerweise nur die zehn oder zwanzig größten öffentlichen Thrifts, vor allem in Kalifornien und New York, und kein großes Haus erfasste alle vielen Hundert umgewandelten Institute.
+- Fehlt eine weiter relevante unabhängige Dritttransaktion über eine wesentliche Beteiligung, darf der Fair Value einer Private-Equity-Beteiligung mit marktbezogenen Multiples berechnet werden, darunter Kurs zu Gewinn, Enterprise Value zu EBIT und Enterprise Value zu EBITDA. Das Multiple soll zum bewerteten Geschäft passen.
+- Eine jüngere unabhängige Dritttransaktion im Rahmen einer neuen Finanzierungsrunde oder eines Equity-Verkaufs steht in der Hierarchie vor den Vergleichsmultiples, solange sie relevant bleibt.
+- Sind nicht genug direkt vergleichbare Unternehmen auffindbar, dürfen Sektordurchschnitts-Multiples auf Basis von Unternehmen vergleichbarer Größe verwendet werden. Machen Aktivitäten über mehrere Sektoren vergleichbare Unternehmen oder Sektoren unpraktikabel, darf jeder Ertragsstrom getrennt bewertet werden.
+- Die Entry-Multiples einer Beteiligung sollen nur das letzte Mittel sein, wenn keine vergleichbaren börsennotierten Unternehmen verfügbar sind.
+- Maße wie Preis pro Abonnent sind auf ihre Branche spezialisiert und dürfen nicht auf stärker diversifizierte Firmen übertragen werden. Wird ein solches Maß verwendet, muss die Firma begründen, dass es die angemessenste und genaueste Fair-Value-Methode ist.
+- War die Dritttransaktion nicht at arm’s length oder handelte der neue Investor überwiegend strategisch und nicht als reiner Finanzinvestor, soll die Bewertung ignoriert oder ein angemessener Abschlag angesetzt werden.
+- Für Firmen, deren Wert überwiegend aus den zugrunde liegenden Assets und nicht aus den Gewinnen stammt, kann die Net-Asset-Methode vorgezogen werden und ohne anwendbare Dritttransaktion die primäre Methode der Branche sein. Die Firma muss das begründen.
+- Im Sample 4 werden alle Beteiligungen des Buy-out-Composites entweder über die jüngste Transaktion oder über ein Gewinn-Multiple bewertet.
 
 ## Funktionsweise
 

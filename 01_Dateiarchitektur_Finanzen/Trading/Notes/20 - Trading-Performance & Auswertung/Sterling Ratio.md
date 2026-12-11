@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/20 - Trading-Performance & Auswertung/20 - Trading-Performance & Auswertung|20 - Trading-Performance & Auswertung]]"
 weitere_hauptthemen: []
 unterthema: "Risikoadjustierte Kennzahlen"
@@ -10,19 +10,23 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-11
 ---
 
 # Sterling Ratio
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Die Sterling Ratio ersetzt in der Calmar Ratio den Maximum Drawdown durch den durchschnittlichen Drawdown über den Analysezeitraum.
 
 ## Kernaussagen
 
+- Es gibt mehrere gebräuchliche Varianten, was die Nutzung über verschiedene Assetkategorien und auch außerhalb der Finanzwelt spiegelt.
+- Die ursprüngliche Definition, Deanne Sterling Jones zugeschrieben (McCafferty, 2003), ist die Portfoliorendite geteilt durch den durchschnittlichen größten Drawdown plus 10 Prozent. Der Zuschlag von 10 Prozent ist ein willkürlicher Ausgleich dafür, dass der durchschnittliche größte Drawdown zwangsläufig kleiner ist als der Maximum Drawdown.
+- Üblicherweise wird nur eine feste Zahl der größten Drawdowns gemittelt. Bacon schlägt vor, die 10 Prozent wegzulassen und die Sharpe-Form zu nutzen: (rp minus rF) geteilt durch den mittleren Drawdown. Die Zahl d der Beobachtungen setzt der Anleger fest.
+- Die häufigste Variante, die Sterling-Calmar-Ratio, setzt im Nenner den durchschnittlichen jährlichen Maximum Drawdown über drei Jahre: (rp minus rF) geteilt durch den mittleren Dmax.
+- Beim Rangordnen muss dieselbe Definition über denselben Zeitraum und mit derselben Datenfrequenz verwendet werden.
 
 ## Funktionsweise
 
@@ -41,6 +45,7 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Im Beispiel mit Portfoliorendite 10,37 Prozent und risikofreiem Satz 0 beträgt die Sterling Ratio 10,37 geteilt durch 9,57 gleich 1,08. Der Durchschnitt der drei größten Drawdowns ist 7,69 aus 9,57, 6,99 und 6,50.
 
 ## Unterschiedliche Quellenpositionen
 

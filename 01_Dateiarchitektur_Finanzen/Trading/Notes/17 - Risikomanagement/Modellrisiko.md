@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Modellrisiko
@@ -263,6 +263,11 @@ aktualisiert: 2026-12-01
 - Wer ein Modell sklavisch für jede Handelsentscheidung nutzt, steuert auf ein Desaster zu. Nur wer vollständig versteht, was ein Modell kann und was es nicht kann, macht das Modell zum Diener statt zum Herrn.
 - Eine Strip im Verhältnis 1/X² hält die Varianz konstant, nicht die Volatilität, weil die Volatilität die Wurzel der Varianz ist. Der Händler kann nicht sicher sein, dass die Strip eine Volatilitätsposition genau ausgleicht. Deshalb werden solche Kontrakte gewöhnlich in Varianzpunkten abgerechnet.
 - Die theoretische VIX-Nachbildung scheitert praktisch daran, dass die kurze Strip am Freitag vor oder nach dem Mittwoch-Verfall endet, das Schließen den Bid-Ask jeder Option kostet, eine nackte lange Strip fünf Tage liegen kann und im Geld gelaufene Optionen synthetisch umgewandelt werden müssen. Einen leicht handelbaren SPX-Korb gibt es nicht. Für die meisten Händler ist die Nachbildung nicht realistisch.
+- Die Risikoattribution soll nach Möglichkeit Ex-post- und Ex-ante-Maße abstimmen, um die Gültigkeit des Modells zu beurteilen.
+- Im Beispiel wird diese Abstimmung vierteljährlich vorgenommen, um das Modellrisiko zu prüfen. Seit Auflage des Portfolios liegt der durchschnittliche Modellfehler in einer Bandbreite von 200 bis 300 Basispunkten.
+- Nutzer sind auf die Grenzen solcher Prognoseverfahren und auf die Annahmen der Risikomaße hinzuweisen, darunter die Normalverteilung der Renditen.
+- Ändert sich das Risikoattributionsmodell im Analysezeitraum, sind die Änderungen, ihre Begründung und die Folgen für die Analysehistorie offenzulegen. Dieselbe Pflicht gilt für Änderungen des Renditeattributionsmodells.
+- Für die Ex-ante-Risikoanalyse im Beispiel wird angenommen, dass die strategische Asset-Struktur bei monatlichem Rebalancing stabil bleibt. Die Parameter stammen aus dem proprietären Modell der Firma WWW.
 
 ## Funktionsweise
 

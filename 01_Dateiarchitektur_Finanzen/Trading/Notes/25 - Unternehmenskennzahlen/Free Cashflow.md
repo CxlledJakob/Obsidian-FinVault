@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Free Cashflow
@@ -273,6 +273,7 @@ aktualisiert: 2026-12-01
 - Cashflow lässt sich weniger durch Bilanzmarotten verzerren als der Gewinn, kann aber manipuliert werden. Geringere Investitionsausgaben erhöhen ihn vorübergehend und verschlechtern das Geschäft schließlich.
 - In den meisten Fällen ist der Cashflow der passende Bewertungsmaßstab. Bei Banken und Sparinstituten darf der Gewinn ersatzweise dienen, weil er den Cashflow nähert.
 - Eine hohe Dividende strauchelnder Firmen ist oft eine Rückzahlung von Kapital und damit eine Liquidation des Geschäfts, keine Rendite auf das eingesetzte Kapital.
+- Im Sample-3-Core-Real-Estate-Composite beruhen die internen und die externen Immobilienbewertungen vor allem darauf, Marktdiskontsätze auf künftige Projektionen der Free Cashflows anzuwenden. Free Cashflows sind dort ungehebelte Cashflows, ergänzt um kapitalisierte Terminal Values über die erwartete Haltedauer jeder Immobilie.
 
 ## Funktionsweise
 

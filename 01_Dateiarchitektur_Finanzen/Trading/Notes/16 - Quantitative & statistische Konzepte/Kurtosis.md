@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Kurtosis
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-01
 - Die Kurtosis der Renditen ist ein Eingang der Probabilistic Sharpe Ratio.
 - Die Kurtosis ist das normierte vierte zentrale Moment K(x) = E[(X − µx) hoch 4 geteilt durch σx hoch 4]; das vierte zentrale Moment misst das Randverhalten von X.
 - K(x) − 3 heißt Exzess-Kurtosis, weil K(x) für eine Normalverteilung gleich 3 ist; die Exzess-Kurtosis einer normalverteilten Zufallsvariablen ist damit null.
+- Pearsons Kurtosis (Pearson, 1905) misst formal das Gewicht der Renditen in den Rändern der Verteilung relativ zur Standardabweichung und wird häufiger als Maß für Flachheit oder Spitzheit der Renditeverteilung gelesen.
 
 ## Kernaussagen
 
@@ -114,6 +115,13 @@ aktualisiert: 2026-12-01
 - Scheint die Kurtosis zweier Verfallmonate relativ fehlbewertet, kann der Händler Juni-Strangles kaufen und März-Strangles verkaufen und Strangles mit ungefähr gleichem Vega wählen, damit die Strategie nur auf Kurtosis-Änderungen reagiert. Wirkt die implizite Volatilität im Juni zugleich niedrig gegen März, sind die Juni-Optionen relativ zu März sowohl in der Volatilität als auch in der Kurtosis billig.
 - Die Kurtosis wird aus den Momenten als m4/m2² gebildet. Wird sie so normiert, dass eine Normalverteilung die Kurtosis 0 hat, wird 3 abgezogen.
 - Ein flacher Gipfel heißt platykurtic, ein hoher Gipfel leptokurtic.
+- Bacon nennt die Kurtosis 3 einer Normalverteilung mesokurtisch, eine Kurtosis über 3 eine spitze Verteilung mit dicken Rändern und platykurtisch, eine Kurtosis unter 3 eine weniger spitze Verteilung mit dünnen Rändern und leptokurtisch.
+- Die Exzess-Kurtosis, auch Fishers Kurtosis, ist Pearsons Kurtosis minus 3. Die Begriffe Kurtosis und Exzess-Kurtosis werden oft verwechselt.
+- Die Varianz ist das zweite Moment um den Mittelwert, die Schiefe das dritte und die Kurtosis das vierte.
+- Aktienmärkte haben tendenziell dicke Ränder. Fallende Märkte veranlassen Manager zum Verkauf, steigende zum Kauf; extreme Ereignisse sind wahrscheinlicher, als die Normalverteilung nahelegt. Tracking Error und VaR unter Normalannahmen können das Risiko deshalb unterschätzen.
+- Anleger suchen tendenziell positive Schiefe und niedrigere Kurtosis, also dünnere Ränder. Ob höhere oder niedrigere Kurtosis vorzuziehen ist, hängt von der gewünschten Art der Renditereihe ab.
+- Die Adjusted Sharpe Ratio von Pézier und White (2006) bestraft Exzess-Kurtosis über den Term ((K minus 3) geteilt durch 24) mal SR zum Quadrat.
+- Der modifizierte VaR nach Favre und Galeano (2002) passt den VaR per Cornish-Fisher-Entwicklung an Kurtosis und Schiefe an und arbeitet schlechter bei extremerer Schiefe und Exzess-Kurtosis.
 
 ## Funktionsweise
 
@@ -123,6 +131,9 @@ aktualisiert: 2026-12-01
 - Ein Beispiel einer endlichen Mischung ist rt = (1 − X) N(µ, σ1²) + X N(µ, σ2²), wobei X Bernoulli mit P(X = 1) = α und 0 < α < 1 ist, σ1² klein und σ2² vergleichsweise groß.
 - Mit α = 0,05 folgen 95 Prozent der Renditen N(µ, σ1²) und 5 Prozent N(µ, σ2²). Das große σ2² legt mehr Masse auf die Ränder, der kleine Anteil aus der zweiten Komponente lässt die Mehrheit der Renditen einer einfachen Normalverteilung folgen.
 - Stichprobenmomente, aus denen die Kurtosis berechnet wird, lassen sich durch Teilen durch n − 1 statt durch n bilden.
+- Die Formel ist K gleich (1 geteilt durch n) mal der Summe von ((ri minus r quer) geteilt durch σ) hoch 4.
+- Die Stichproben-Kurtosis multipliziert die mittlere vierte Potenz der standardisierten Abweichungen mit n mal (n plus 1) geteilt durch ((n minus 1) mal (n minus 2) mal (n minus 3)).
+- Die Excel-Funktion mit der Bezeichnung Kurtosis ist tatsächlich die Stichproben-Exzess-Kurtosis.
 
 ## Voraussetzungen
 
@@ -159,6 +170,7 @@ aktualisiert: 2026-12-01
 - Die gegenläufige Position lautet: minus 26 Dezember-80-Puts mit Vega 0,08 und minus 26 Dezember-120-Calls mit Vega 0,09, gegen plus 10 Dezember-100-Calls und plus 10 Dezember-100-Puts mit Vega jeweils 0,22.
 - Im Pinball-Beispiel sind m2 = 9,0291, m3 = 1,1095 und m4 = 222,7640. Die normierte Kurtosis ist (222,7640 / 9,0291²) − 3 = −0,2675.
 - Bei der Kurtosis −0,2675 liegt der Gipfel der Verteilung etwas niedriger und die Ränder sind etwas kürzer als bei einer echten Normalverteilung.
+- Im Beispiel beträgt die Kurtosis 2,43, die Exzess-Kurtosis minus 0,57 und die Stichproben-Exzess-Kurtosis minus 0,41, bei Summe der vierten Potenzen 13 116,28 und n gleich 24.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -202,3 +214,5 @@ aktualisiert: 2026-12-01
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 533–552 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-029-p533-p552|S. 533–552]]
 
 ## Verwandte Themen
+
+- Die Bera-Jarque-Statistik nutzt die quadrierte Exzess-Kurtosis. Bei 5 Prozent Konfidenz wird Normalität verworfen, wenn BJ 5,99 überschreitet, bei 1 Prozent wenn BJ 9,21 überschreitet.

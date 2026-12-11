@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Volatilitätsrisiko
@@ -219,6 +219,23 @@ aktualisiert: 2026-12-01
 - Periodisches Rebalancing wird bei hoher Volatilität teurer, weil sich die Bid-Ask-Spreads weiten. Der Manager ist mit Näherrücken der Rebalancing-Periode short Volatilität und kann long VIX gehen.
 - Ein Covered Call gegen ein breites Aktienportfolio ist eine Short-Volatilitäts-Position, weil beide Ziele, Wertzuwachs des Portfolios und Schlagen der Benchmark, zusammen gelingen, wenn der Markt stillsteht oder sich kaum bewegt. Steigt der Markt zu weit, begrenzen die ausgeübten Calls den Gewinn. Fällt er stark genug, ist der Schutz nur teilweise. Ein Teil des Risikos lässt sich durch eine Long-VIX-Position absichern, gewöhnlich gekaufte VIX-Futures.
 - Die inverse Korrelation von Aktienmarkt und impliziter Volatilität erlaubt, ein long Aktienportfolio mit long VIX abzusichern, über Futures, gekaufte Calls oder verkaufte Puts. Ein Aktienrückgang soll dann wenigstens teilweise durch den steigenden VIX ausgeglichen werden.
+- Das ökonomische Exposure von Optionskontrakten ist nicht linear, sondern konvex, und ändert sich danach, wie nah der Preis des Basiswerts am Ausübungs- oder Strike-Preis liegt.
+- Der Gesamtwert einer Option besteht aus innerem Wert und Zeitwert. Der innere Wert ist der Wert, der bei sofortiger Ausübung realisiert würde. Würde kein Wert realisiert, ist der innere Wert null und nie negativ, weil der Inhaber nie zur Ausübung gezwungen werden kann; die Option heißt dann out of the money.
+- Der Zeitwert spiegelt die Möglichkeit, dass die Option vor Verfall ins Geld geraten kann, und ist eine Funktion von Zeit und Volatilität. Er erreicht sein Maximum um den Ausübungspreis. Liegt der Basispreis weit unter dem Strike, gibt es keinen inneren Wert und wenig Zeitwert. Tief im Geld ist die Ausübung nahezu sicher, und der Zeitwert ist ebenfalls niedrig.
+- Die Bewertung nach dem Black-Scholes-Modell braucht den Preis des Basiswerts, den Strike oder Ausübungspreis, die Restlaufzeit, die Variabilität oder Volatilität des Basiswerts und die Cost of Carry.
+- Die Preissensitivitäten der Option heißen Greeks. Delta ist die Wertänderung bei einer kleinen Änderung des Basispreises, Gamma die Änderung des Delta bei einer kleinen Änderung des Basispreises, Theta die Wertänderung im Zeitverlauf bei sonst konstanten Faktoren, Vega, manchmal Kappa genannt, die Wertänderung bei einer gegebenen Änderung der Volatilität, und Rho die Wertänderung bei einer gegebenen Änderung der Zinsen. Vega ist, anders als die übrigen Greeks, kein griechischer Buchstabe.
+- Delta ist aus Sicht von Performance Measurement und Attribution der wichtigste Greek. Bei einem langen Call liegt Delta unter 50 Prozent, wenn er aus dem Geld ist, und konvergiert gegen null, je tiefer er aus dem Geld liegt. Am Geld ist Delta ungefähr 50 Prozent; die Chance, dass der Preis in die eine oder die andere Richtung läuft, ist 50 zu 50. Im Geld liegt Delta über 50 Prozent und konvergiert gegen 100 Prozent, wenn die Option tief im Geld ist und sich dann im Gleichlauf mit dem Preis des Basiswerts bewegt.
+- Tabelle 10.5 fasst die Wirkung einer positiven Änderung jedes Greek für Long Call, Long Put, Short Call und Short Put zusammen.
+- Die EIPC-Guidance nennt die Volatilität als Beispiel eines absoluten Risikomaßes, historisch und prognostiziert. Der Tracking Error ist das zugehörige Beispiel eines relativen Maßes.
+- Im Beispiel ist das Ex-ante-Gesamtrisiko die annualisierte Volatilität: 15,76 Prozent im Portfolio gegen 15,31 Prozent in der Benchmark.
+- Davon sind 15,53 gegen 15,20 Prozent faktorspezifisch, aufgeteilt in Stil 4,91 gegen 4,29 Prozent und Branche 11,95 gegen 11,80 Prozent. Das Stock-Selection-Risiko beträgt 2,72 gegen 1,83 Prozent.
+- Das beta-adjustierte Risiko im Beispiel beträgt 15,59 gegen 15,31 Prozent bei einem prognostizierten Beta von 1,02. Der Ex-post-Tracking-Error ist 2,29 Prozent, der Ex-ante-Tracking-Error 2,35 Prozent.
+- Die Prognose der Risikoparameter unterstellt Annahmen wie normalverteilte Renditen. Nutzer des Berichts sollen auf die Grenzen solcher Prognoseverfahren und auf diese Annahmen hingewiesen werden.
+- Portfolios mit unterschiedlichen Risikomerkmalen, etwa angestrebtem Tracking Error, Beta, Volatilität oder Information Ratio, und unterschiedlichen Renditezielen dürfen nach dem GIPS-Guidance in verschiedene Composites gelegt werden.
+- Ein Japanese-Equity-Composite mit angestrebter Überschussrendite von 1 Prozent und angestrebtem Tracking Error von 2 Prozent ist ein anderes Composite als ein Japanese-Equity-Composite mit angestrebter Überschussrendite von 3 Prozent und angestrebter maximaler Volatilität von 6 Prozent.
+- Ein enger gefasstes Beispiel ist ein Composite aus Growth Equity, steuerpflichtigen Kunden, die Leverage erlauben, mit einem angestrebten Tracking Error von 4 Prozent.
+- Bei Private Equity ist die Volatilität der Assetwerte oft hoch und verstärkt den Eindruck, eine historische Bewertung sei falsch gewesen. Der Fehler einer Bewertungsmethode kann oft größer sein als der Unterschied zwischen alternativen Methoden.
+- Die Dispersion der Portfoliorenditen im Composite zeigt erst im Nachhinein, wie einheitlich die Strategie umgesetzt wurde, und darf deshalb nicht als Kriterium der Composite-Definition dienen. Eine allgemeine Obergrenze für die Composite-Dispersion gibt es nicht. Die Firma soll ein breites, inklusives Composite mit weiter Dispersion gegen ein enges, exklusives Composite mit engerer Dispersion abwägen.
 
 ## Funktionsweise
 

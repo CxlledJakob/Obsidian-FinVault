@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Discounted Cashflow
@@ -510,6 +510,18 @@ aktualisiert: 2026-12-01
 - Sind künftige Cashflows einigermaßen prognostizierbar und lässt sich ein passender Diskontsatz wählen, ist die NPV-Analyse eine der genauesten Methoden. Gewöhnlich sind die Cashflows unsicher, oft hochgradig, und die Wahl des Diskontsatzes kann willkürlich sein.
 - Es besteht ein unauflösbarer Widerspruch: Für die Barwertanalyse muss man die Zukunft prognostizieren, doch die Zukunft ist nicht zuverlässig prognostizierbar, außer in ziemlich weiten Grenzen.
 - Value-Investoren begegnen dieser Notwendigkeit allein mit Konservatismus. Optimistische Projektionen stellen den Anleger auf einen unsicheren Ast, weil nahezu alles gut gehen muss, sonst drohen Verluste. Konservative Prognosen lassen sich leichter erreichen oder übertreffen. Investiert wird nur mit erheblichem Abschlag zu den daraus abgeleiteten Bewertungen.
+- Performancepräsentationen für Immobilien müssen die Bewertungsmethoden und -verfahren offenlegen, zum Beispiel das Discounted-Cashflow-Bewertungsmodell, den Capitalized-Income-Ansatz, den Sales-Comparison-Ansatz und die Bewertung der zu zahlenden Schulden bei der Wertermittlung gehebelter Immobilien (6.A.3.c).
+- Im Sample 3 stützen interne und externe Immobilienbewertungen sich vor allem auf Marktdiskontsätze, angewandt auf künftige Projektionen der Free Cashflows, dort ungehebelte Cashflows, und auf kapitalisierte Terminal Values über die erwartete Haltedauer jeder Immobilie.
+- Im Sample 3 werden Hypotheken, Notes und Kredite mit den geltenden Zinssätzen vergleichbarer Immobilienkredite auf den Markt bewertet, wenn die Bedingungen der bestehenden Kredite eine sofortige Rückzahlung ausschließen. Etwaige Rückzahlungsgebühren werden im projizierten Verkaufsjahr berücksichtigt.
+- Die Assets werden im Sample 3 vierteljährlich von der Firma bewertet und jährlich von einem unabhängigen Member of the Appraisal Institute geschätzt.
+- In der Fair-Value-Hierarchie der GIPS Private Equity Valuation Principles, die nicht für Open-End- oder Evergreen-Fonds gelten, ist die Methode der diskontierten erwarteten künftigen Cashflows der dritte Schritt, nach der Markttransaktion und nach den marktbezogenen Multiples.
+- Diese Discounted-Cashflow-Methode soll den Barwert der risikoadjustierten erwarteten Cashflows darstellen, diskontiert mit dem risikofreien Satz.
+- Fair Value soll den Betrag darstellen, zu dem ein Asset in einer aktuellen Transaktion zwischen willigen Parteien erworben oder verkauft werden könnte, wobei jede Partei sachkundig, vorsichtig und ohne Zwang handelt. Der Fair-Value-Ansatz wird empfohlen und ist mit internationalen Rechnungslegungsgrundsätzen vereinbar.
+- Wie genau der Wert eines einzelnen Private-Equity-Assets bestimmt werden kann, ist im Allgemeinen mit erheblicher Unsicherheit behaftet. Bevorzugt wird deshalb die Methode mit den wenigsten Schätzungen, außer eine Methode mit mehr subjektiven Annahmen ist genauer und sinnvoller.
+- Auch wenn Fair Value empfohlen wird, müssen alle Bewertungen mindestens eine Wertminderung erkennen. Bewertungen sind mindestens jährlich zu erstellen, vierteljährlich wird empfohlen, und sie müssen von Periode zu Periode einheitlich und vergleichbar sein. Ein Wechsel von Basis oder Methode muss erklärt werden; bei wesentlicher Wertänderung soll auch die Wirkung offengelegt werden.
+- Eine wesentliche Wertminderung kann unter anderem folgen aus Covenant-Bruch, ausbleibendem Schuldendienst, Gläubigerschutz oder Insolvenz, einer großen Klage besonders über Schutzrechte, Verlust oder Wechsel des Managements, Betrug, einer wesentlichen Abwertung der Beteiligungswährung gegenüber der Fondswährung, erheblichen Änderungen notierter Marktbedingungen oder daraus, dass die Profitabilität deutlich unter das Niveau zum Investmentzeitpunkt fällt oder der Plan nachhaltig verfehlt wird.
+- Der Fehler einer einzelnen Bewertungsmethode kann oft größer sein als der Unterschied zwischen alternativen Methoden. Die Volatilität der Assetwerte ist oft hoch und verstärkt den Eindruck, eine historische Bewertung sei falsch gewesen. Cash-to-Cash-Renditen bleiben die Hauptkennzahl, doch Private-Equity-Fonds werben Kapital zum Teil auf Basis unrealisierter Zwischenrenditen ein, deren zugrunde liegende Bewertung entscheidend ist.
+- Besonders bei Early-Stage-Venture-Investments, die über Jahre nicht profitabel werden, bleiben praktische Probleme, und der Nutzen der Fair-Value-Basis braucht breitere Unterstützung, bevor ein Konsens über detaillierte Leitlinien wahrscheinlich ist.
 
 ## Funktionsweise
 
@@ -611,6 +623,8 @@ aktualisiert: 2026-12-01
 - Das Risiko liegt nicht darin, ob die Firma absolut gut oder schlecht abschneidet, sondern relativ zu den Erwartungen. 35 Prozent Gewinnwachstum bei erwarteten 50 Prozent ist eine schlechte Nachricht und drückt den Kurs wahrscheinlich. Ein Gewinnrückgang von 20 Prozent bei erwarteten minus 40 Prozent hebt den Kurs in der Regel.
 - Gute Firmen sind nicht immer gute Anlagen. Die Rendite hängt davon ab, wie die Firma relativ zu den Erwartungen geführt wird. Eine nach allen finanziellen Maßstäben exzellente Firma kann eine schlechte Anlage sein, wenn der Markt zu viel erwartet, und eine schlecht angesehene Firma eine gute, wenn die Erwartungen zu niedrig sind. Empirische Studien deuten darauf, dass als gut geführt geltende Firmen als Anlagen schlechter abschneiden als weniger gut angesehene.
 - Anleger sollen auf nachhaltige Margen und auf das Überleben achten statt auf Quartals- oder Jahresschwankungen der Profitabilität. Die meisten Start-ups erleben die versprochenen Wachstumsaussichten nie. Markteintrittsbarrieren und Wettbewerbsvorteile bestimmen weitgehend, ob hohes Wachstum anhält. Bei diesen Aktien liegt man einzeln spektakulär falsch und spektakulär richtig; über die Zeit sollen die Erfolge die Fehlschläge überwiegen.
+- Value-Investoren berechnen mit Discounted Cashflow einen aktuellen fairen Preis.
+- Liegt der Marktpreis unter diesem fairen Preis, kaufen sie, in der Annahme, andere Investoren erkannten schließlich, dass die Gesellschaft unterbewertet ist.
 
 ## Regeln und Kriterien
 

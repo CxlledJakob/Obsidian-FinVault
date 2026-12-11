@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Verlustaversion
@@ -108,9 +108,11 @@ aktualisiert: 2026-12-01
 - Es kann schwer sein, sich auf mögliche Verluste zu konzentrieren, während andere gierig nach Gewinnen greifen und der Broker die jüngste heiße Neuemission anbietet.
 - Das Muster hoher Renditen mit einem großen Verlust am Ende hat einen verständlichen, aber unwirtschaftlichen Reiz, weil es in neun von zehn Jahren besser aussieht und psychisches Einkommen liefert. Das kann erklären, warum Verlustvermeidung nicht der primäre Fokus der meisten Institutionen ist.
 - Es gibt einen mathematischen Grund, Verlust zu vermeiden: Die Aufzinsung selbst moderater Renditen über viele Jahre ist zwingend, und ein einzelner großer Verlust kann diese Wirkung vieler Jahre auf einmal zerstören.
+- Watanabe verweist darauf, dass Menschen Verlust stärker empfinden als Gewinn, ein in der Prospect Theory von Kahneman und Tversky (1979) beschriebenes Phänomen, und bestraft Verluste in der Prospect Ratio.
 
 ## Funktionsweise
 
+- Die Prospect Ratio ist der Mittelwert von [max(ri, 0) plus 2,25 mal min(ri, 0)] minus die Zielrendite rT, geteilt durch das Downside-Risiko. Der Faktor 2,25 liegt auf den Verlusten.
 
 ## Voraussetzungen
 

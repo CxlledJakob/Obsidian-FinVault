@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Mean Reversion
@@ -294,6 +294,9 @@ aktualisiert: 2026-12-01
 - Mean Reversion heißt hier, dass eine Bewegung zum Mittel wahrscheinlicher ist als eine Bewegung vom Mittel weg.
 - Liegt die heutige Höchsttemperatur über dem jahreszeitlichen Mittel, liegt eine vernünftige Schätzung für morgen unter der heutigen Höchsttemperatur. Liegt sie darunter, liegt die Schätzung darüber.
 - Der Preis eines Basiswerts kann lange in eine Richtung laufen. Die Volatilität scheint dagegen zu einem Gleichgewicht zurückzukehren.
+- Ein Hurst-Index zwischen 0 und 0,5 spricht dafür, dass die Renditereihe eines Portfolio-Managers mean-reverting, also antipersistent, ist.
+- Ein Hurst-Index von 0,5 spricht für eine völlig zufällige Renditereihe, ein Index zwischen 0,5 und 1 für Persistenz mit Gedächtnis in der Reihe.
+- Der Index ist H gleich log(m) geteilt durch log(n), mit m gleich der Spannweite der Renditen geteilt durch die Standardabweichung und n gleich der Beobachtungszahl.
 
 ## Funktionsweise
 

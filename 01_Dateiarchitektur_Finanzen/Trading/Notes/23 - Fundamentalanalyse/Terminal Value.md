@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Terminal Value
@@ -189,6 +189,10 @@ aktualisiert: 2026-11-29
 - Investitionen nach dem Jahr, ab dem die Kapitalrendite nur noch den Kapitalkosten entspricht, erzeugen im EVA-Ansatz keinen zusätzlichen Endwert, auch wenn der operative Gewinn weiter wächst. In Illustration 32.1 ist das ab Jahr 6 der Fall, bei 5 Prozent Wachstum und 10 Prozent Rendite gleich 10 Prozent Kapitalkosten.
 - Stimmt die Kapitalrendite nach dem Endjahr mit den Kapitalkosten überein, ist der Endwert gleich dem zu Beginn des Endjahres eingesetzten Kapital. Sonst muss das Kapital zur ewigen Rendite passen. Bei 1,2 Milliarden Nachsteuer-Betriebsgewinn und 10 Prozent ewiger Rendite sind das 12 Milliarden eingesetztes Kapital.
 - Der Endwert in traditionellen Modellen, in dem kleine Annahmenänderungen große Wertänderungen erzeugen, wird handhabbarer, wenn man in Überrenditen auf die Investitionen denkt statt nur in Wachstum und Diskontsätze. Die empirischen Fade-Faktoren aus der CFROI-Praxis sind dort brauchbar, wo sonst unterstellt wird, die heutigen Renditen liefen ewig.
+- GIPS 6.B.7 empfiehlt für Immobilien, wenn der Manager die Capital-Call-Tranchen zeitlich steuern kann, eine annualisierte Since-Inception-Internal-Rate-of-Return und eine zeitgewichtete Rendite, deren Terminal Value der Ending Market Value der Nettoaktiva des Composites bis zum letzten ausgewiesenen Jahr ist, brutto und netto Gebühren einschließlich Incentive Allocations.
+- Dieselbe Empfehlung nennt eine zweite Variante dieser beiden annualisierten Since-Inception-Renditen, die nur realisierte Cashflows verwendet und unrealisierte Gewinne ausschließt.
+- Im Sample 3 beruht der Terminal Value der annualisierten zeitgewichteten Rendite seit Auflage auf dem Ending Market Value der Nettoaktiva des Composites. Der Since-Inception-IRR verwendet Einlagen und Ausschüttungen seit dem 1. Januar 1995 und einen Terminal Value gleich dem Ending Market Value der Nettoaktiva zum 31. Dezember 2004. Gerechnet wird mit monatlichen Cashflows.
+- Die Immobilienbewertungen im Sample 3 wenden Marktdiskontsätze auf künftige ungehebelte Free Cashflows und auf kapitalisierte Terminal Values über die erwartete Haltedauer jeder Immobilie an.
 
 ## Funktionsweise
 

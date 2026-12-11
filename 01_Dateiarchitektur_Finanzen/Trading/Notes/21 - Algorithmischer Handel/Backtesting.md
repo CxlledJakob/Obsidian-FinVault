@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Backtesting
@@ -426,6 +426,11 @@ aktualisiert: 2026-11-29
 - Jeder Test der Markteffizienz ist zugleich ein Test des Modells der erwarteten Rendite, sei es das CAPM, das Arbitrage-Pricing-Modell oder die Rendite ähnlicher Anlagen.
 - Überschussrenditen in einem solchen Test können Marktineffizienz, ein falsches Modell der erwarteten Rendite oder beides anzeigen.
 - Bleiben die Schlüsse bei verschiedenen Modellspezifikationen bestehen, ist es viel wahrscheinlicher, dass echte Ineffizienzen und nicht nur Fehlspezifikationen die Ergebnisse treiben.
+- GIPS-konforme Firmen dürfen Modell-, hypothetische, gebacktestete oder simulierte Ergebnisse nicht mit tatsächlichen Performanceergebnissen verknüpfen, weil das irreführend und nicht repräsentativ ist; ausgenommen ist nur der Fall, dass ein aktueller oder potenzieller Kunde die Darstellung ausdrücklich in einer Eins-zu-eins-Präsentation verlangt.
+- Für die Einhaltung der GIPS-Standards dürfen Firmen verschiedene Carve-outs oder Composites nicht zu einem neuen, simulierten Strategie-Composite verbinden.
+- Ein aus einem Equity-Carve-out und einem Fixed-Income-Carve-out gebildetes simuliertes Balanced Composite gilt trotz tatsächlicher Einzelrenditen als hypothetisch, weil es keine realen Asset-Allocation-Entscheidungen abbildet, und wird unter den GIPS-Standards als Modell- oder Simulationsergebnis behandelt.
+- Diese Information darf nur als Supplemental Information gezeigt werden und darf nicht mit tatsächlichen Renditen verknüpft werden.
+- Modell-, hypothetische, gebacktestete oder simulierte Renditen sind Beispiele für Supplemental Information.
 
 ## Funktionsweise
 
@@ -580,6 +585,11 @@ aktualisiert: 2026-11-29
 - Ein Anlageschema ist immer auf einem anderen Zeitraum als dem seiner Herleitung zu testen oder auf einem anderen Universum als dem, aus dem es abgeleitet wurde.
 - Ohne Kontrolle der Marktperformance wirkt eine Strategie erfolgreich, nur weil der Markt gut lief, oder erfolglos, nur weil er schlecht lief.
 - Ohne Risikokontrolle werden Strategien mit hohem Risiko zu leicht akzeptiert und solche mit niedrigem Risiko zu leicht verworfen, weil Erstere höhere und Letztere niedrigere Renditen als der Markt haben sollten, ohne dass das Überschussrenditen wären.
+- Supplemental Information muss dem Grundsatz fairer Darstellung und voller Offenlegung entsprechen.
+- Supplemental Information darf der konformen Composite-Präsentation nicht widersprechen oder mit ihr in Konflikt stehen.
+- Supplemental Information muss klar gekennzeichnet und als Ergänzung einer bestimmten Composite-Präsentation ausgewiesen sein.
+- Eine vollständig GIPS-konforme Präsentation muss vor oder zusammen mit jeder Supplemental Information bereitgestellt werden.
+- Supplemental Information unterliegt nicht der Verifikation nach den GIPS-Standards.
 
 ## Risiken und Grenzen
 

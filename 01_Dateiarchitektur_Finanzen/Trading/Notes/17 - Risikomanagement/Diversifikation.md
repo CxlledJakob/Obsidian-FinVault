@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Diversifikation
@@ -342,6 +342,21 @@ aktualisiert: 2026-12-01
 - Jede Ballung an einem Strike, einem Verfall oder in einer einzelnen großen Sensitivität ist ein Anlass zur Sorge.
 - Sein letztes Ziel ist, die Position so weit wie möglich zu diversifizieren. Der Markt macht das nicht immer möglich.
 - Bei langen Optionen muss eine Ballung heute nicht kritisch sein. Nähert sich der Basiswert später diesem Strike, wächst das Risiko, deshalb wird vorher geglättet.
+- R² misst die Portfoliodiversifikation als Anteil der Fondsvarianz, der durch die Benchmarkvarianz erklärt wird, und ist gleich dem Quadrat der Korrelation. Je näher R² an 1 liegt, desto mehr Portfoliovarianz erklärt die Benchmark.
+- Liegt R² deutlich unter 0,8, ist die Ausgleichsgerade unzuverlässig und Alphas, Betas sowie abgeleitete Statistiken sollten ignoriert werden.
+- Ist ein Portfolio vollständig diversifiziert und ohne spezifisches Risiko, liefern Treynor-Ratio und Sharpe Ratio dieselbe Rangfolge.
+- In der Fama-Zerlegung ist die Diversifikationskomponente stets positiv. Sie ist die Rendite, die nötig ist, um das für das eingegangene spezifische Risiko aufgegebene Maß an Diversifikation zu rechtfertigen.
+- Das Fama-Beta βF gleich σP geteilt durch σM ist das effektive Beta, bei dem das systematische Risiko dem Gesamtrisiko des Portfolios entspricht.
+- Die zur Rechtfertigung nötige Rendite ist d gleich (βF minus βP) mal (b minus rF).
+- Die Nettoselektivität ist die Selektivität minus d. Ist sie negativ, hat der Manager den Verlust an Diversifikation nicht gerechtfertigt.
+- Vollständig diversifiziert heißt, es gibt kein spezifisches Risiko und das Gesamtrisiko gleicht dem systematischen Risiko. Manager geben Diversifikation auf, um zusätzliche Rendite zu suchen.
+- Ein Carve-out ist ein Segment einer oder mehrerer Assetklassen aus einem Portfolio mit mehreren Assetklassen. Er soll einen Track Record für ein engeres Mandat aus einem Portfolio erzeugen, das auf ein breiteres Mandat gesteuert wird. Beispiele sind die asiatischen Titel eines Europa-Pazifik-Portfolios und der Aktienanteil eines ausgewogenen Portfolios. Übliche Schnitte sind Assetklasse, geografische Region oder Branchensektor.
+- Weil ein Carve-out nur einen Teil einer breiteren, stärker diversifizierten Strategie zeigt, sind seine Renditen nur dann ein gültiger Track Record, wenn sie repräsentativ dafür sind, was ein Portfolio erreicht hätte, das allein der herausgelösten Strategie gewidmet ist.
+- Carve-outs können den Eindruck erwecken, die Firma habe Erfahrung mit Portfolios, die einer bestimmten Strategie gewidmet sind, auch wenn das nicht zutrifft. Der Carve-out der britischen Aktien aus einem globalen Aktienportfolio, das nur zwei britische Aktien hält, ist nicht repräsentativ für ein diversifiziertes reines Großbritannien-Portfolio.
+- Das Aktiensegment eines ausgewogenen Portfolios kann anders strukturiert sein als ein getrennt verwaltetes Aktienportfolio, weil zusätzliche Risiken im Aktiensegment durch geringeres Risiko im Rentensegment ausgeglichen werden können. Die Firma muss prüfen, ob das herausgelöste Segment diskretionär ist, materiell gleich strukturiert ist und ein im Wesentlichen ähnliches Risikoprofil hat wie ein dieser Strategie gewidmetes Portfolio.
+- Jeder als Track Record verwendete Carve-out muss repräsentativ für ein tatsächlich getrennt geführtes Portfolio dieser Strategie sein.
+- Wird ein Segment einer Strategie herausgelöst, müssen alle ähnlichen Segmente, die auf diese Strategie gesteuert werden, ebenfalls herausgelöst und in das Composite aufgenommen werden, sofern die Bedingungen des Guidance erfüllt sind. Andere Teile desselben Portfolios müssen nicht herausgelöst werden.
+- Vor dem 1. Januar 2010 soll das Carve-out-Segment wie ein eigenes Portfolio geführt werden und nicht nur als Teil eines größeren Portfolios. Ab diesem Datum muss es so geführt werden. In beiden Zeiträumen muss es für ein Stand-alone-Portfolio derselben Strategie repräsentativ sein.
 
 ## Funktionsweise
 
@@ -444,6 +459,7 @@ aktualisiert: 2026-12-01
 - Graham argumentiert, eine Anlage könne in einer Gruppe von Papieren gerechtfertigt sein, die einzeln nicht sicher genug wäre, sodass Diversifikation nötig sein kann, um das Risiko der einzelnen Papiere auf das mit den Anforderungen der Anlage noch vereinbare Minimum zu senken.
 - Graham hält Diversifikation für einen integralen Teil aller Standardoperationen der Stammaktienanlage.
 - Manche argumentieren, Länderrisiko sei diversifizierbar und eine Länderprämie entfalle. Damodaran hält die Märkte für teilweise segmentiert: ein Teil des Länderrisikos ist durch die gestiegene Korrelation nicht mehr diversifizierbar.
+- Sharpe bevorzugte die Treynor Ratio, weil er jeden Mehrwert aus unvollständiger Diversifikation für vorübergehend hielt. Der Performance-Analyst kann spezifisches Risiko bei der Beurteilung historischer Renditen nicht ausblenden.
 
 ## Eigene Erkenntnisse
 

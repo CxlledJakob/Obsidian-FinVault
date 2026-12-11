@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Sortino Ratio
@@ -22,15 +22,31 @@ aktualisiert: 2026-11-29
 - Bloomberg definiert die Sortino Ratio als Rendite-Risiko-Maß, das gute und schlechte Volatilität in der Sharpe Ratio unterscheidet.
 - Sie misst, wie effizient ein Fonds auf risikobereinigter Basis ist, statt nur auf absoluter Performance. Je höher die Ratio, desto größer die Rendite je Einheit Abwärtsvolatilität.
 - Die Ratio ist der annualisierte Durchschnitt der Monatsrenditen des Vorjahres minus die Rendite einer risikofreien Anlage, geteilt durch die Downside-Abweichung desselben Zeitraums.
+- Die Sortino Ratio nach Sortino und van der Meer (1991) ist (rP minus rT) geteilt durch das Downside-Risiko σD.
 
 ## Kernaussagen
 
+- In der Übersicht der Reward-to-Risk-Ratios gilt die Sortino Ratio als die passendste Downside-Risiko-Statistik: Rendite über dem risikofreien Satz geteilt durch das Downside-Risiko.
+- M² für Downside-Risiko wird selten genutzt, ist aber nachweislich besser als die Sortino Ratio, weil die Ratio nur eine Rangfolge liefert und die risikoadjustierte Rendite den Vorsprung in Renditeeinheiten zeigt.
+- Theoretisch lässt sich M² für jede Risikostatistik berechnen, nicht nur für Gesamtrisiko und Downside-Risiko.
+- Bei Downside-Maßen soll die Mindestakzeptanz- oder Zielrendite zu den Anlagezielen und zur Strategie des Managers passen. Ein Fächer von Zielrenditen hat wenig Wert, wenn der Manager relative Rendite anstrebt.
+- Im Kappa ist der Fall l gleich 2 die Sortino Ratio und der Fall l gleich 1 die Sharpe-Omega-Ratio.
 
 ## Funktionsweise
 
 - Die Formel lautet S gleich (R minus Rf) geteilt durch Sigma d. R ist die Fondsrendite, Rf der risikofreie Satz, Sigma d die Standardabweichung nur der negativen Überschussrenditen.
 - Die Downside-Semivarianz ist die Standardabweichung, berechnet allein mit den negativen Renditen. Das Maß erfasst Überschussrendite je Einheit Abwärtsrisiko.
 - Eine Variante ersetzt den risikofreien Satz durch die Mindestakzeptanzrendite und misst das Risiko als Unterschreitung dieser geforderten Rendite. Montier hält das für ein halbwegs brauchbares Maß des geschaffenen Mehrwerts.
+- Sie führt Sharpe Ratio und Sharpe-Omega-Ratio fort, indem im Nenner das Downside-Risiko steht.
+- Das Downside-Risiko ist die Wurzel aus der Summe von min(ri minus rT, 0) zum Quadrat, geteilt durch n. Alle positiven Renditen gehen als null ein. Die Mindestzielrendite kann der risikofreie Satz, die Benchmark oder eine andere vom Kunden gesetzte Schwelle sein.
+- Weil positive Renditen ausgeschlossen sind, können wenige oder keine Beobachtungen unter dem Ziel liegen. Es müssen genügend Unterschreitungen vorliegen, damit die Rechnung aussagekräftig ist.
+- Alternativ wird eine Verteilung an die Punkte angepasst und per Integral die Wahrscheinlichkeit von Renditen unter dem Mindestziel modelliert, nach Sortino und Satchell (2001), eine Art Semi-ex-ante-Analyse.
+- Die Downside-Varianz ist das Quadrat des Downside-Risikos und das zweite untere partielle Moment LPM2(rT). Das Downside Potential ist der Mittelwert der Unterschreitungen und das erste untere partielle Moment LPM1(rT).
+- In diesen Gleichungen steht immer die gesamte Beobachtungszahl n, unabhängig von der Zahl der Beobachtungen über oder unter dem Ziel.
+- Loss- und Gain-Standardabweichung messen nur die Streuung der Renditen unter beziehungsweise über dem Ziel und teilen durch deren Anzahl. In der Performanceanalyse werden sie üblicherweise nicht verwendet.
+- M² für die Sortino Ratio ist die Rendite eines Portfolios mit derselben Sortino Ratio beim Downside-Risiko der Benchmark: rP plus Sortino Ratio mal (σDM minus σD).
+- Die Omega Excess Return, nicht verwandt mit der Omega Ratio, ist die Portfoliorendite minus 3 mal Style-Beta mal Downside-Varianz der Style-Benchmark. Die 3 ist willkürlich. Das Style-Beta ist das Downside-Risiko des Portfolios geteilt durch das der Style-Benchmark.
+- Bacon bevorzugt M² für Sortino gegenüber der Omega Excess Return, analog zu seiner Bevorzugung der M²-Überschussrendite gegenüber der Differential Return.
 
 ## Voraussetzungen
 
@@ -41,6 +57,10 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Die Mindestakzeptanzrendite soll in den meisten Fällen über dem risikofreien Satz liegen, weil der Anleger sonst kein Risiko auf sich nehmen müsste.
+- Bei Kappa nach Kaplan und Knowles (2004) ist K2 die Sortino Ratio und K1 die Sharpe-Omega-Ratio. K3 und K4 entsprechen dem dritten und vierten Moment und sind schwer zu deuten.
+- Bacon bevorzugt die Sortino Ratio, weil die tatsächliche Rendite im Zähler für die meisten Anleger relevant ist.
+- Bacon zieht M² für Sortino der Omega Excess Return vor, aus demselben Grund, aus dem er die M²-Überschussrendite der Differential Return vorzieht.
 
 ## Risiken und Grenzen
 
@@ -52,6 +72,9 @@ aktualisiert: 2026-11-29
 - Für den US-Markt seit 1953 liegt die Sharpe Ratio bei etwa 0,34 und die Sortino Ratio bei 0,46. Die Chance eines absoluten Verlusts gegenüber Cash ist kleiner, als die Sharpe Ratio nahelegt.
 - Die rollierenden Fünfjahres-Sharpe- und Sortino-Ratios des S&P 500 zeigen zu verschiedenen Zeiten einen höheren Sortino-Wert für alle, denen Underperformance gegenüber Cash wichtig ist.
 - Keine der beiden Varianten ist nach Montier höhere Mathematik, aber das Maß wird, soweit er sieht, nicht oft verwendet. Angesichts der Verlustaversion ergibt es deutlich mehr Sinn als die übliche Sharpe Ratio.
+- Bei Monatsziel 0,5 Prozent, Jahresziel 6,17 Prozent und Portfoliorendite 10,37 Prozent betragen das monatliche Downside-Risiko 2,55 Prozent, das annualisierte 8,85 Prozent und die Sortino Ratio (10,37 minus 6,17) geteilt durch 8,85 gleich 0,48.
+- Im selben Beispiel sind Upside Potential 1,77 Prozent, Downside Potential 1,37 Prozent und die Upside-Potential-Ratio 0,20.
+- M² für Sortino beträgt im Benchmarkvergleich 10,42 Prozent plus 0,48 mal (8,72 Prozent minus 8,84 Prozent) gleich 10,36 Prozent. Das annualisierte Downside-Risiko der Benchmark ist 8,72 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -68,3 +91,7 @@ aktualisiert: 2026-11-29
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 476–495 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-026-p476-p495|S. 476–495]]
 
 ## Verwandte Themen
+
+- Die postmoderne Portfoliotheorie erkennt an, dass Anleger Upside-Risiko gegenüber Downside-Risiko vorziehen, und nutzt die Semi-Standardabweichung. Standardabweichung und die symmetrische Normalverteilung tragen die moderne Portfoliotheorie.
+- Die Upside-Potential-Ratio nach Sortino und Koautoren (1999) ist die Summe der max(ri minus rT, 0) geteilt durch das Downside-Risiko.
+- Die Omega Excess Return nach Sortino und Koautoren (1997), nicht verwandt mit der Omega Ratio, ist rp minus 3 mal Style-Beta mal Downside-Varianz der Style-Benchmark. Die 3 ist willkürlich und unterstellt drei Renditeeinheiten je Varianz-Einheit. Das Style-Beta ist σD geteilt durch das Downside-Risiko der Style-Benchmark.

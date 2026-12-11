@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Bid-Ask-Spread
@@ -143,6 +143,9 @@ aktualisiert: 2026-12-01
 - Wer die kurze Optionsstrip einer VIX-Nachbildung am Verfalls-Mittwoch selbst schließt, muss an jeder Option den Bid-Ask-Spread abgeben. Das kann teuer sein.
 - Die Kosten eines periodischen Rebalancings sind typischerweise höher in Zeiten hoher Volatilität, weil sich die Bid-Ask-Spreads dann weiten.
 - Ein Cabinet Bid ist ein Optionspreis unter dem normalerweise zulässigen Mindestpreis. An manchen Börsen ist er zwischen Händlern zulässig, die sehr weit aus dem Geld liegende Positionen schließen wollen.
+- Transaktionsbasierte Attribution misst alle Renditequellen einschließlich der Timing-Effekte innerhalb der Messperiode, des Bid-Offer-Spreads und der Transaktionskosten, weil der Transaktionspreis direkt vorliegt.
+- Auf Einzeltitelebene enthält der Timing-Effekt die Transaktionskosten, die Wirkung des Bid-Offer-Spreads und Gewinn oder Verlust daraus, dass zu anderen Preisen als zum Periodenende gehandelt wird, typischerweise untertägig.
+- Ein positiver Handels- oder Timing-Effekt setzt einen hinreichend vorteilhaften Preis voraus, der Transaktionskosten und Bid-Offer-Spread deckt. Typischerweise sind Timing-Effekte deshalb negativ.
 
 ## Funktionsweise
 
