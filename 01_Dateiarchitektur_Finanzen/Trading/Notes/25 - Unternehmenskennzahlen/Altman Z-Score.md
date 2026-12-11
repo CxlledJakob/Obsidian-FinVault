@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Altman Z-Score
@@ -45,9 +45,14 @@ aktualisiert: 2026-11-29
 - Der Altman-Z-Score dient als Stellvertreter des Ausfallrisikos und ist eine Funktion von fünf Finanzkennzahlen, die gewichtet einen Z-Score erzeugen.
 - Die Kennzahlen und ihre relativen Gewichte werden üblicherweise geschätzt, indem vergangene Ausfälle betrachtet werden.
 - Im zweiten Schritt wird die Höhe des Scores einer Anleiheratingklasse zugeordnet, analog zu den Tabellen, die Zinsdeckungsquoten auf Ratings und Spreads abbilden.
+- Die Diskriminanzfunktion in Gleichung (6.9) wurde für Firmen mit einer Bilanzsumme von 1 bis 25 Millionen Dollar bestimmt; bei Consolidated Electric Appliance, deren Vermögen deutlich über 25 Millionen Dollar liegt, kann dieselbe Gleichung in die Irre führen.
+- Wo die Umstände es verlangen, soll der Analyst eine eigene Diskriminanzfunktion aufstellen und sich nicht allein auf die vorgegebene Funktion verlassen; neben dem Z-Wert sind insbesondere die Gewinnprognosen und die übrigen Kennzahlen zu prüfen.
+- Liegen eine schwache Gewinnprognose und allgemein schwache Kennzahlen zusammen mit einem Z unter dem Trennpunkt, kann der Analyst künftige Schwierigkeiten erwarten.
 
 ## Funktionsweise
 
+- Gleichung (6.9) lautet Z = 0,012X1 + 0,014X2 + 0,033X3 + 0,006X4 + 0,999X5, mit X1 = Working Capital zu Gesamtvermögen, X2 = einbehaltene Gewinne zu Gesamtvermögen, X3 = EBIT zu Gesamtvermögen, X4 = Marktwert des Eigenkapitals zum Buchwert der gesamten Schuld und X5 = Umsatz zu Gesamtvermögen.
+- X1 bis X4 gehen als ganze Zahlen ein, 10 Prozent also als 10, X5 als Dezimalzahl, 10 Prozent also als 0,10.
 
 ## Voraussetzungen
 
@@ -69,6 +74,8 @@ aktualisiert: 2026-11-29
 - Die fünf Z-Score-Inputs für 1998 lauten bei Coca-Cola minus 0,12, 1,05, 0,29, 15,4 und 0,98, bei Nike 0,34, 0,58, 0,15, 9,0 und 1,67, bei Reebok 0,43, 0,66, 0,06, 0,7 und 1,85, bei Hewlett-Packard 0,24, 0,50, 0,13, 3,6 und 1,40.
 - Dieselben Inputs lauten bei Dell 0,38, 0,09, 0,31, 27,9 und 2,65, bei Gateway 0,27, 0,34, 0,19, 5,2 und 2,59 und bei Microsoft 0,45, 0,34, 0,32, 46,7 und 0,65. Die Reihenfolge ist Working Capital, einbehaltene Gewinne, EBIT und Umsatz, je zum Gesamtvermögen, sowie Marktwert des Eigenkapitals zum Buchwert der Verbindlichkeiten.
 - In der Kreditqualitätsübung fielen von 2011 auf 2012 der Umsatz von 4.238 auf 3.276 Millionen Dollar, das EBIT von 154 auf minus 423, das Umlaufvermögen von 1.387 auf 976, der Buchwert des Eigenkapitals von 1.765 auf 1.388 und die einbehaltenen Gewinne von 865 auf 488. Die kurzfristigen Verbindlichkeiten stiegen von 1.292 auf 1.390. Der Kurs fiel von 25 auf 15 Dollar bei 80 Millionen Aktien.
+- Für Consolidated Electric Appliance 2015 setzt das Beispiel Working Capital zu Gesamtvermögen 0,15, einbehaltene Gewinne zu Gesamtvermögen 0,20, EBIT zu Gesamtvermögen 0,07, Marktwert des Eigenkapitals zum Buchwert der Schuld 1,50 und Umsatz zu Gesamtvermögen 0,50 an und erhält Z = (0,012)(15) + (0,014)(20) + (0,033)(7) + (0,006)(150) + (0,999)(0,5) = 2,09.
+- Z = 2,09 liegt unter dem Trennpunkt 2,675; wegen der anderen Grundgesamtheit hält der Text einen unmittelbar bevorstehenden Zusammenbruch von Consolidated dennoch für unwahrscheinlich.
 
 ## Unterschiedliche Quellenpositionen
 

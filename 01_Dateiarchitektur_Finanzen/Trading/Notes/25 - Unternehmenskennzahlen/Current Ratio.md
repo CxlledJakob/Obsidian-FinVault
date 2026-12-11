@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Current Ratio
@@ -37,6 +37,14 @@ aktualisiert: 2026-11-29
 - Eine sehr hohe Current Ratio kann eine ungesunde Firma anzeigen, die ihr Lager nicht abbaut. Firmen haben in den letzten Jahren ihre Current Ratios gesenkt und das Nettoumlaufvermögen besser gesteuert.
 - Die Kennzahl lässt sich um den Stichtag leicht so steuern, dass Sicherheit vorgetäuscht wird.
 - Steigen Umlaufvermögen und kurzfristige Verbindlichkeiten um denselben Betrag, fällt die Current Ratio, wenn sie vorher über 1 lag, und steigt, wenn sie vorher unter 1 lag.
+- Die Current Ratio misst die Fähigkeit, kurzfristige Schulden mit dem Umlaufvermögen zu decken, Umlaufvermögen geteilt durch kurzfristige Verbindlichkeiten.
+- Historisch galt Analysten eine Current Ratio von 2:1 als gut. Höhere Quoten zeigen größere relative Liquidität, doch hängt viel von der Art der Firma ab.
+- Manche Geschäfte schließen das Jahr mit viel Kasse und bald eingehenden Forderungen. Die Current Ratio kann im Jahresverlauf sinken, wenn die Forderungen eingezogen werden und die Kasse ausgegeben wird.
+- Bei American Funeral Supplies lag die Current Ratio Ende 2013 bei 3,01, aus 2.821 Millionen Dollar Umlaufvermögen und 936 Millionen kurzfristigen Verbindlichkeiten, also knapp über 3:1. Die Reihe lautet 0,74 (2010), 1,14 (2011), 2,01 (2012) und 3,01 (2013).
+- Bei AFS sind Current Ratio, Cash Ratio und Quick Ratio über vier Jahre deutlich positiver geworden. Das Net Working Capital war 2010 negativ und 2013 stark positiv.
+- Die Current Ratio von American Funeral Supplies stieg 2010 bis 2013 von 0,74 über 1,14 und 2,01 auf 3,01.
+- Current Ratio, Cash Ratio und Quick Ratio wurden über die vier Jahre deutlich positiver; die Kassenposition verbesserte sich stark, und die Notes payable wurden vollständig getilgt.
+- American Funeral Supplies hat eine starke Liquidität und könnte sie sogar abbauen, wenn ein attraktiver Übernahmekandidat auftaucht.
 
 ## Funktionsweise
 
@@ -55,9 +63,16 @@ aktualisiert: 2026-11-29
 
 ## Beispiele
 
+- Die Current Ratio von CEA beträgt 2010 bis 2014 3,2, 3,4, 3,9, 2,8 und 3,3.
+- Vor der Sachinvestition verbessert sich die Current Ratio, weil Kasse aufgebaut wird. 2013, als die Ausgabe erfolgt zu sein scheint, wird Kasse verausgabt und die Current Ratio fällt.
+- 2014 bis 2017 dürfte die Current Ratio steigen, weil thesaurierte Gewinne die Form zusätzlicher Kasse oder marktfähiger Wertpapiere annehmen. 2018 sinkt die Liquidität, wenn Kasse und Wertpapiere in Anlagen und Ausrüstung umgewandelt werden.
+- Die Current Ratio von Winstone betrug 2010 das 1,4-Fache, 2011 das 1,7-Fache und 2012 das 1,9-Fache; der Branchendurchschnitt 2014 liegt beim 2,6-Fachen.
 
 ## Unterschiedliche Quellenpositionen
 
+- Der Analyst hält die kurzfristige Schuldenposition von Winstone für gefährlich hoch; das Management entgegnet, der hohe Anteil des Umlaufvermögens am Anlagevermögen erlaube erhebliche kurzfristige Verbindlichkeiten.
+- Das Management verweist auf die niedrigen Kosten dieser Finanzierung: 2014 wurden nur 92.000 Dollar Zinsen gezahlt, obwohl die Verbindlichkeiten 5,6 Millionen Dollar betrugen.
+- Das Management will keine langfristige Anleihe erwägen und künftiges Wachstum aus einbehaltenen Gewinnen und steigenden kurzfristigen Verbindlichkeiten finanzieren.
 
 ## Eigene Erkenntnisse
 

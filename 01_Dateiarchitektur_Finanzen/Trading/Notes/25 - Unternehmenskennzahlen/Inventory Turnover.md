@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Inventory Turnover
@@ -41,6 +41,14 @@ aktualisiert: 2026-11-29
 - Der Index führt Inventory turnover auf Seite 377.
 - Der Lagerumschlag ist die Herstellungskosten geteilt durch den durchschnittlichen Lagerbestand und misst, wie schnell das Lager in Umsatz übergeht.
 - Die Tage der Lagerhaltung sind 365 geteilt durch diesen Umschlag und verlängern die erforderliche Finanzierungsdauer.
+- Der Inventory Turnover wird hier als Umsatzkosten geteilt durch den durchschnittlichen Lagerbestand gemessen und zeigt die Liquidität des Lagers und die Neigung zur Überbevorratung.
+- Die durchschnittliche Lagerdauer ist (durchschnittlicher Lagerbestand mal 365 oder 360) geteilt durch die Umsatzkosten.
+- Bei American Funeral Supplies beträgt der Lagerumschlag 2013 4,75, aus 4.320 geteilt durch 910 Millionen Dollar, und die Lagerdauer 77 Tage, aus (910 mal 365) geteilt durch 4.320. Die Umschlagsreihe lautet 4,83, 4,88, 4,76 und 4,75, die Tage 76, 75, 77 und 77 für 2010 bis 2013.
+- Vorräte zu Gesamtaktiva betragen bei AFS 2013 0,22, aus 910 geteilt durch 4.136. Die Reihe lautet 0,18, 0,18, 0,21 und 0,22. Die Vermögensstruktur legt das Gewicht stark auf die Vorräte. Ein Großteil wird von anderen Herstellern gekauft, die eigene Fertigung beschränkt sich auf eine schmale Linie von Grabzeichen.
+- Lagerumschlag und Lagerdauer gehören zu den Working-Capital-Umschlägen, die den Cash-Zyklus anzeigen. Die Beziehungen von AFS sind recht stabil und sollen mit vergleichbaren Geschäften verglichen werden.
+- Der Lagerumschlag von American Funeral Supplies betrug 2010 bis 2013 4,83, 4,88, 4,76 und 4,75; die durchschnittliche Lagerdauer 76, 75, 77 und 77 Tage.
+- Die Vorräte in Prozent der Aktiva stiegen von 0,18 über 0,18 und 0,21 auf 0,22, bei Vorratsbeständen von 593, 591, 757 und 910 Millionen Dollar.
+- Die Vermögensstruktur betont die Vorräte stark: Flüssigkeiten, Kleidung und Särge werden von anderen Herstellern gekauft, selbst gefertigt wird nur eine begrenzte Linie von Grabmarkierungen.
 
 ## Funktionsweise
 

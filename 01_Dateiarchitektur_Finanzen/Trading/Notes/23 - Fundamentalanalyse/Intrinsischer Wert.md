@@ -55,6 +55,7 @@ aktualisiert: 2026-12-11
 - Value Investing ist ein risikoaverser Anlageansatz, der Wertpapiere mit Abschlag vom zugrunde liegenden Wert kauft.
 - Der Stock-Market-Proxy schätzt den Preis, zu dem eine Firma oder ihre getrennt betrachteten Tochtergesellschaften am Aktienmarkt handeln würden.
 - Spekulation ist ein Asset ohne zugrunde liegende Ökonomie, das keinen Cashflow zugunsten seines Eigentümers abwirft.
+- Der mathematische Wert eines Warrants ist V = (Pc − Po) mal N. Pc ist der Marktpreis der Aktie, Po der Bezugspreis, N die Zahl der je Warrant beziehbaren Aktien. Über diesem Bezugspreis wird der Warrant mathematisch wertvoll. Der Bezugspreis kann über die Laufzeit fest bleiben oder sich ändern, meist steigt er mit dem Alter des Warrants. Die Laufzeit reicht von wenigen Tagen bis zur Unendlichkeit.
 
 ## Kernaussagen
 
@@ -623,6 +624,55 @@ aktualisiert: 2026-12-11
 - Nach Emission und einiger Handelszeit kann ein geschlossener Fonds attraktiv sein, der mindestens 10 Prozent unter dem Nettoinventarwert notiert, wenn der Manager fähig und die Gebührenstruktur fair ist.
 - Value-Investoren suchen Gesellschaften, deren Wert im aktuellen Preis nicht abgebildet ist. Mit Discounted Cashflow berechnen sie einen aktuellen fairen Preis und kaufen, wenn der Marktpreis darunter liegt, in der Annahme, andere Investoren erkannten die Unterbewertung schließlich.
 - Growth-Investoren suchen starkes Gewinnwachstum, das höhere Dividenden und damit Käufe anderer Investoren und höhere Kurse nach sich zieht. Sie interessieren sich weniger für den aktuellen Wert als für die künftigen Aussichten.
+- Die Gleichungen auf dem Cover laufen auf den wahren Wert der Aktien zu, bestimmt durch Gewinn und Dividendenpotenzial.
+- 1910 galt der Buchwert je Aktie als Value; die spekulativen Exzesse der 1920er Jahre fasst die Darstellung als „whatever a bigger fool will pay“.
+- In der modernen Gleichung ist eine Aktie den diskontierten Barwert eines unendlichen Dividendenstroms wert, kapitalisiert mit einem Diskontsatz aus dem Capital Asset Pricing Model.
+- Nach der Effizienzmarkthypothese empfehlen Analysten den Kauf, solange eine Aktie mehr wert ist als der laufende Kurs, bis der Preis kein Schnäppchen mehr ist, und den Verkauf, wenn der Kurs über dem inneren Wert liegt, bis das Papier nicht mehr überteuert ist.
+- Akademische Finanzökonomen sehen die Aktienmärkte als Phänomene aus innerem Wert und Random Walk. Die meisten Fundamentalanalysten schlagen den Markt deshalb nicht; nur sehr wenige Experten, die schwer auffindbare Daten aufdecken, erzielen Überrenditen, und Jahre harter Arbeit machen es unwahrscheinlich, dass eine bestimmte Person solche Daten dauerhaft entdeckt.
+- Die stärkste Form der Effizienzmarkthypothese hält den Markt für vollkommen effizient. Die Kosten von Recherche und Untersuchung lassen sich durch Schnäppchen, also unterbewertete Aktien, nicht rechtfertigen.
+- Von Graham und Dodd 1934 bis Graham und Dodd 2008 gingen Analysten davon aus, dass es überteuerte und unterbewertete Aktien gibt und dass der Analyst beide sucht. Die Vertreter der Effizienzmarkthypothese halten die Vielzahl dieser Suchenden für den Grund, warum niemand den Gesamtmarkt dauerhaft schlägt.
+- Mit wachsender Wirtschaft und steigenden Unternehmensgewinnen lässt sich an der Börse Geld verdienen, auf lange Sicht aber nur durchschnittliche, risikoadjustierte Renditen.
+- Unternehmer eignen sich nach den Autoren besonders als Anleger, weil sie längerfristig denken und den realen ökonomischen Wert eines Geschäfts verstehen wollen; das ist der Ansatz von Warren Buffett.
+- Eine aus Massenpsychologie entstandene konventionelle Bewertung kann sich heftig ändern wegen Faktoren, die den voraussichtlichen Ertrag kaum berühren (Keynes, 1936, S. 154).
+- Die Autoren halten die Wertpapieranalyse für nötig, weil sich Risiko und Rendite sonst nicht bestimmen lassen. Prognosen der erwarteten Risiko-Rendite-Beziehung brauche jede Entscheidung außer den simpelsten Algorithmen, und die so gewonnenen Inputs sollen in der Portfolioverwaltung das langfristige Vermögen maximieren.
+- Bei hinreichend konstanter Dividende über sehr lange Zeit ist der Wert für den Anleger der Dividendenstrom, bewertet wie eine Vorzugsaktie mit P0 gleich D/i.
+- Der Kursanstieg einer noch nicht ausschüttenden Wachstumsaktie ist der steigende Barwert des künftigen Dividendenstroms, der mit der Zeit näher rückt.
+- Auch wer hohe Kurs-Gewinn-Verhältnisse für Wachstumsaktien zahlt und Kapitalgewinne sucht, kauft einen wachsenden erwarteten künftigen Dividendenstrom. Die Kurssteigerung folgt aus der verbesserten Fähigkeit, Dividenden zu zahlen, auch wenn jahrelang nichts ausgeschüttet wird.
+- Der Kurs einer Wachstumsaktie wird bei konstantem g und i mit g kleiner als i durch P0 gleich D geteilt durch (i minus g) zusammengefasst.
+- Entspricht der Marktpreis dem Barwert der erwarteten Dividenden und des erwarteten Endkurses, erwartet der Anleger genau die eingesetzte Rendite. Ein niedrigerer Marktpreis bedeutet eine höhere erwartete Rendite, ein höherer eine niedrigere.
+- Ein effizienter und rationaler Markt erkennt eine rein finanzielle Fusion. Sinkt das Risiko nicht, darf der Kurs der übernehmenden Aktie nicht steigen. Wurde eine Prämie gezahlt, lässt sich vertreten, dass der Kurs fällt.
+- In unvollkommenen Märkten hebt eine Fusion, die einen Dollar Gewinn weniger riskant macht, den Aktienkurs, weil dieser Dollar mit einem niedrigeren Satz abgezinst wird.
+- Unter sehr besonderen Umständen sind in der Renditegleichung auch Aktiva zu berücksichtigen, wenn ein großer Vermögensbestand keinen großen künftigen Gewinnstrom erzeugt, aber in ertragreichere Form umgewandelt oder an die Aktionäre ausgeschüttet werden könnte.
+- Wird überschüssige Liquidität weder in ertragbringende Aktiva gelegt noch ausgeschüttet, geht sie in die Bewertung nur soweit ein, wie erhebliche Liquidität das Risiko senkt. Hohe Liquidität löst häufig Übernahmeangebote aus, die den Kurs gewöhnlich heben.
+- Firmen mit Buchwert über dem Marktpreis bieten selten gute Renditen, weil die Aktiva im Allgemeinen viel weniger wert sind als der ausgewiesene Buchwert. Produzierende Firmen können solche Aktiva häufig nur zu Notpreisen liquidieren, ihre Vermögenswerte haben dann praktisch keine reale Bedeutung.
+- Die Bilanz ist eine unzuverlässige Aussage über den Unternehmenswert, weil Preisniveau, Abschreibungsabweichungen und der niedrigere Wert aus Anschaffungskosten und Markt die Marktwerte von den Buchwerten lösen. Howard Ross stellt fest, dass die Abschlüsse nicht einmal beanspruchen, Zahlungsfähigkeit, Profitabilität oder den Nettowert zu zeigen.
+- Eine Aktiendividende und ein Split ändern den ökonomischen Wert nicht. Das Nettovermögen bleibt gleich, der prozentuale Anteil der Aktionäre bleibt gleich, und jeder Anteil ist anteilig weniger wert. Der Nennwert hat für den Kurs keinerlei Bedeutung, außer wenn Aktien unter Nennwert ausgegeben werden.
+- Die einzige reale Wirkung eines Splits ist die Schaffung von mehr Aktien, die zu niedrigeren Kursen notieren sollen. Die begeisterte Aufnahme durch Analysten und Anleger kann die Entscheidung gleichwohl als sich selbst erfüllende Prophezeiung rechtfertigen.
+- Aktien zu sehr hohen Kursen, etwa eine Aktie zu 5.000 Dollar, sollten gesplittet werden, weil die Stückelung unmöglich wird und manche Anleger aus dem Markt gepreist werden. Will das Management die Aktien kleinen Anlegern vorenthalten, erzeugt diese Politik zweifellos einen niedrigeren gesamten Marktwert der Firma.
+- Das primäre Ziel des Aktienanalysten ist eine fundamentale Bewertung des Unternehmenswerts auf Dauer, die sich im Aktienkurs niederschlagen soll, und nicht die Bestimmung der Insolvenzwahrscheinlichkeit.
+- Selbst mit den ausgefeiltesten Verfahren schwankt der Aktienkurs im Zeitverlauf erheblich, auch wenn die Fundamentalanalyse eine stetige Bewertung zeigt.
+- Eine Wandelanleihe hat zwei Fundamentalwerte: den Wandlungswert aus dem Recht, in Stammaktien zu tauschen, und den Anlagewert, also den Preis, zu dem das Papier auch ohne Wandlungsrecht als Straight Debt oder Straight Preferred verkauft würde.
+- Wäre eine Anleihe in 20 Aktien zu 60 Dollar wandelbar, betrüge der Wandlungswert 1.200 Dollar, und sie würde nicht darunter gehandelt, weil Arbitrageure die Anleihe kaufen und wandeln könnten.
+- Der Anlagewert ist eine zweite Untergrenze, unabhängig vom Aktienkurs: Ein niedrigerer Preis würde eine höhere Rendite bedeuten als bei gleichwertigen Straight-Papieren, und Arbitrageure würden den Kurs hochbieten, bis die Renditen ausgeglichen sind.
+- Eine Wandelanleihe fällt nicht unter den höheren von Wandlungswert und Anlagewert, kann wegen des Optionswerts aber über beiden liegen; Aufschläge über die Untergrenzen sind begrenzt, weil die meisten Wandelanleihen kündbar sind, und über dem Wandlungswert zahlt im kündbaren Bereich niemand einen Aufschlag, weil der Call die Wandlung erzwingt.
+- Die Wandlungsprämie in Prozent ist (Wandlungspreis minus Marktpreis) geteilt durch den Marktpreis und reicht von vernachlässigbaren Beträgen bis über 25 Prozent.
+- Unerfahrene Firmen müssen Wandelpapiere begeben, um überhaupt Schulden verkaufen zu können, und die Wandlungsprämie ist dann klein; etablierte Firmen verkaufen Wandelpapiere in sehr bullischen Phasen häufig mit großen Prämien.
+- Wandelpapiere rentieren im Allgemeinen weniger als gleichwertige Straight-Papiere, und Kupon wie Vorzugsdividende werden niedriger angesetzt als bei einer Emission ohne Wandlungsrecht.
+- In Haussemärkten steigt die Nachfrage, weil institutionelle Anleger, denen Stammaktien verboten sind, Wandelanleihen kaufen dürfen; diese Zusatzfrage erhöht die Wandlungsprämien und senkt die Renditen.
+- Eine Call-Option wird meist mit dem Basispreis am aktuellen Kurs geschrieben und hat dann keinen mathematischen oder inneren Wert, V = Pc − Po = 0, sondern nur Zeitwert. Käufer zahlen einen positiven Preis, weil sie erwarten, der Kurs steige in der Laufzeit genug, um die Kosten hereinzuholen und eine akzeptable Rendite zu liefern.
+- Wird die Option unter dem aktuellen Kurs geschrieben, hat sie einen inneren Wert. Dieser wird zum Zeitwert addiert; die Summe ist die Optionsprämie, also der Marktpreis.
+- Der theoretische Wert eines Bezugsrechts gleicht dem mathematischen Wert eines Warrants. Anleger zahlen oft eine Prämie für den Optionswert des Rechts; sie ist meist kleiner als bei einem Warrant, weil die Ausübungsfrist eines Rechts gewöhnlich kurz ist.
+- Längere Optionen notieren meist höher als kurze, oft näherungsweise nach einer Wurzelfunktion: Sechsmonatsoptionen kosten etwa das 1,4-Fache von Dreimonatsoptionen auf dieselbe Aktie, weil die Wahrscheinlichkeit einer Aufwärtsbewegung mit der Zeit steigt.
+- Graham und Dodd (1934) unterscheiden überbewertete, unterbewertete und korrekt bewertete Aktien. Die Aufgabe des Analysten ist, die Schnäppchen zu finden und die teuren Aktien zu verkaufen. Diese Sicht steht der Effizienzmarkthypothese entgegen.
+- Im CAPM liegen falsch bewertete Aktien über oder unter der Securities Market Line, und die Fehlbewertung soll sich rasch korrigieren, bis die Aktie auf der Linie liegt und in das Modell eingeht.
+- Liegt der Marktpreis unter dem Fundamentalwert, ist die erwartete Rendite höher als die vom Beta verlangte. Der Kurs steigt, bis beide übereinstimmen und der Preis im Gleichgewicht ist.
+- Portfoliotheorie mit CAPM und die fundamentale Graham-und-Dodd-Bewertung sollen ähnliche Ergebnisse liefern, ohne dass die Märkte als effizient vorausgesetzt werden.
+- Der Text schließt, die Wertpapiermärkte seien nicht effizient, und das sei gut, weil sich mit den gezeigten Daten auf Gewinn investieren lasse. Effizienz so umzudefinieren, dass sie zu den Fakten passt, nennt er Sophisterei.
+- Zugleich seien die Märkte vielleicht nicht so ineffizient, wie der Analyst im Beispiel unterstellte.
+- Ein wesentlicher Grundsatz des Buches ist, dass die angemessene Analyse der Finanzdaten eines untersuchten Unternehmens dessen innewohnende fundamentale Bewertung offenbart.
+- Diese Bewertung kann sich in der Marktnotierung eines börsennotierten Unternehmens niederschlagen oder auch nicht.
+- Die in Kapitel 10 dargelegten Prinzipien von Graham und Dodd hängen davon ab, dass diese Bewertung bestimmt wird.
+- Genaue historische Unternehmensdaten sind als Grundlage für jede wesentliche Prognose künftiger Ergebnisse erforderlich.
 
 ## Funktionsweise
 
@@ -645,9 +695,20 @@ aktualisiert: 2026-12-11
 - Insolvente Firmen können die Abschlüsse absichtlich hässlich machen, damit weniger zur Verteilung erscheint; der Wert zeigt sich nach der Reorganisation, Insider haben dann aber schon billige Aktien oder Optionen aufgenommen.
 - Ein überbesicherter Anspruch erhält die nach dem Antrag aufgelaufenen Zinsen bis zur Höhe der Übersicherung; ist gesicherte Schuld nicht voll gesichert, erhalten die Halter den Wert ihrer Sicherheit plus einen vorrangigen, aber ungesicherten Anspruch in Höhe der Untersicherung.
 - Fulcrum Securities sind nur teilweise durch die Assetwerte gedeckt und reagieren am direktesten auf Wertänderungen; nachrangige Papiere sind oft aus dem Geld liegende Optionen, und die Stammaktie handelt häufig deutlich über einem Reorganisationswert nahe null.
+- Ein Aktienwarrant ist ein von der Gesellschaft ausgegebenes Recht, die Stammaktie zu einem festgelegten Preis innerhalb einer festgelegten Frist zu kaufen; die drei Elemente sind das Umtauschrecht, meist ein Warrant gegen eine Aktie, der Bezugspreis, über dem der Warrant mathematisch wertvoll wird, und die Laufzeit von wenigen Tagen bis unbefristet.
+- Der mathematische Wert ist V gleich (Pc minus Po) mal N; Pc ist der Aktienkurs, Po der Bezugspreis und N die Zahl der Aktien je Warrant.
+- Der Marktpreis des Warrants ist eine Funktion von Bezugspreis, Restlaufzeit, Aktienkurs, potenzieller Verwässerung und künftigem Aktienkurs: Pw gleich f(Po, Tn, Pc, Di, Fc).
+- Wegen des Optionselements notieren Warrants gewöhnlich über dem mathematischen Wert; steigt der Aktienkurs deutlich über den Bezugspreis, nähert sich der Marktpreis diesem mathematischen Wert.
+- Pw geteilt durch Po kann nicht größer sein als Pc geteilt durch Po, weil der Warrant sonst teurer wäre als die Aktie; liegt der mathematische Wert über dem Marktpreis, kaufen Arbitrageure den Warrant, üben aus und verkaufen die Aktie, bis Pc minus Po gleich Pw ist.
+- Längere Restlaufzeiten gehören empirisch zu steileren Funktionen und höheren Prämien: Liegt die Laufzeitklasse B über A, gilt Pw(B) geteilt durch Pc(B) größer als Pw(A) geteilt durch Pc(A).
+- Solange die Aktie cum-rights notiert, ist der theoretische Wert eines Rechts Ro = (Pc − Ps) geteilt durch (N + 1). Pc ist der Kurs mit Recht, Ps der Bezugspreis, N die Zahl der Rechte für eine neue Aktie. Am Ex-Tag soll der Kurs auf Px = (Pc mal N + Ps) geteilt durch (N + 1) fallen, und der Wert des Rechts wird Rx = (Px − Ps) geteilt durch N.
+- Am Ex-Tag muss der Aktienkurs um den Wert des Rechts fallen. Fällt er nicht, wäre er an diesem Tag sonst gestiegen: Notiert die Aktie am Vortag bei 15 Dollar mit einem Recht im Wert von 1 Dollar und am nächsten Tag weiter bei 15, während das Recht separat bei 1 Dollar handelt, wäre der Kurs sonst von 15 auf 16 Dollar gestiegen.
 
 ## Voraussetzungen
 
+- Die Zahlen sind endgültig, im eingereichten Stand und nicht rückwirkend angepasst, durchweg in Millionen US-Dollar, außer bei Kennzahlen und Beträgen je Aktie.
+- Sämtliche Daten stammen aus öffentlich zugänglichen Quellen wie 10-K-Meldungen bei der SEC, Pressemitteilungen auf der Unternehmenswebsite oder anderen Primärquellen und wurden über die Workstation von FactSet Research Systems Inc. abgerufen.
+- Definitionen der anwendbaren Bilanzkennzahlen stehen in Kapitel 4.
 
 ## Anwendung im Trading
 
@@ -657,6 +718,7 @@ aktualisiert: 2026-12-11
 - Für Manager junger Firmen ist es leichter, eine als schwach geltende Firma zu führen als einen Star, weil die Erwartungen niedriger sind. Steve Jobs hatte es bei Apple 1998 leichter, als der Kurs auf einem Zehnjahrestief lag, als zwei Jahre später, nachdem sich die Wahrnehmung geändert und der Kurs verzehnfacht hatte.
 - Manager müssen verstehen, warum Anleger die Firma so bewerten, wie sie es tun, und welche Wettbewerbsvorteile sie ihr zuschreiben, nicht nur die Gewinn- oder Umsatzschätzung des nächsten Quartals. Werden Erwartungen unaufhörlich heruntergeredet, obwohl sie vernünftig sind, leidet die Glaubwürdigkeit. Microsoft entwickelte in den 1990er Jahren den Ruf, die Erwartungen herunterzureden und sie danach regelmäßig zu schlagen.
 - Erkennt das Management, dass die Erwartungen wegen Branche oder Gesamtwirtschaft nicht mehr zu erfüllen sind, ist es besser, das sofort auszuweisen. Firmen, die den Tag der Abrechnung mit Gewinnverschiebungen oder Bilanztricks hinauszögern, werden viel stärker bestraft.
+- Eine solche Analyse gibt einem Anleger eine reelle Chance, unterbewertete Aktien zu kaufen und überbewertete zu verkaufen.
 
 ## Regeln und Kriterien
 
@@ -671,6 +733,8 @@ aktualisiert: 2026-12-11
 - Der Wert mit eingebauter Kontrolle und Synergie ist eine Preisobergrenze; spiegelt der Marktpreis einer schlecht geführten Firma bereits eine hohe Wahrscheinlichkeit des Managementwechsels, bleibt aus Kontrolle wenig oder kein Wertgewinn.
 - Ist der Beitrag des Bieters zur Synergie leicht ersetzbar, fällt der Großteil des Synergienutzens dem Ziel zu; ist er einzigartig, wird der Nutzen deutlich gleichmäßiger geteilt.
 - Kauft eine Firma mit Cash-Überschuss eine Firma mit vielen hochrentablen Projekten, entsteht Wert; gibt es viele Firmen mit Cash-Überschuss und wenige mit hochrentablen Projekten, fällt der Großteil des Synergiewerts den Letzteren zu.
+- Unter sehr besonderen Umständen gehören Assets neben den Gewinnen in die Renditegleichung, wenn ein erhebliches Assetvolumen keinen großen künftigen Gewinnstrom erzeugt, diese Assets aber in höher rentierliche Form umgewandelt oder an die Aktionäre ausgeschüttet werden könnten.
+- Wird überschüssige Liquidität weder in ertragbringende Assets getauscht noch ausgeschüttet, geht sie nur insoweit in die Bewertung ein, als erhebliche Liquidität das Risiko der Firma senken kann.
 
 ## Risiken und Grenzen
 
@@ -693,6 +757,11 @@ aktualisiert: 2026-12-11
 - Bei kurzem Anlagehorizont kann das Dividendenmodell die versprochene Überschussrendite verfehlen, weil es in einzelnen Jahren deutlich hinter dem Markt zurückbleibt.
 - Ist der geschätzte Firmenwert niedriger als der Marktwert der Schulden und sind beide Schätzungen richtig, ist das Eigenkapital nichts wert. Es kann als Call-Option auf die Aktiva der Firma trotzdem noch einen Preis haben, auch wenn der Marktpreis des Eigenkapitals nicht unter null fallen kann.
 - Wert liegt wie Schönheit im Auge des Betrachters. Nahezu jedes Papier kann jemandem als Schnäppchen erscheinen. Wert ist nicht genau messbar, und Aktien können lange überbewertet bleiben, sodass sich ein übermäßig optimistischer Anleger kurzfristig schwer widerlegen lässt.
+- Die Untergrenze aus dem Anlagewert ist nicht statisch: Sinkt der Aktienkurs, weil die Ertragskraft nachlässt, steigt das Risiko, der Straight-Debt-Satz steigt, und der Anlagewert aller Anleihen der Firma fällt; ein Anstieg des allgemeinen Zinsniveaus wirkt ebenso, und fallende Aktienkurse lassen die Aufschläge über dem Wandlungswert schwinden.
+- Viele Anleger, die Wandelanleihen kauften, weil sie das Abwärtsrisiko für begrenzt hielten, fanden die Anleihen danach mit großen Abschlägen, als die zugrunde liegende Aktie abstürzte.
+- Intuitiv steigt der Optionswert mit der Restlaufzeit, empirisch wird die Laufzeit aber erst nahe dem Verfall wichtig, und Unterschiede jenseits einer bestimmten Zahl von Jahren sind unwichtig; eine theoretische Grundlage für diesen Abschneideeffekt gibt es nicht.
+- Viele Finanzökonomen halten fest, dass Warrants oft verfallen, während die Aktie noch unter dem Bezugspreis steht, obwohl mehr Zeit der Aktie einen mathematischen Warrantwert verschaffen könnte.
+- Service Corporation International hat diese Daten weder gebilligt noch ihre Echtheit geprüft.
 
 ## Beispiele
 
@@ -870,6 +939,41 @@ aktualisiert: 2026-12-11
 - Jamaica Savings Bank bot 16 Millionen Aktien zu 10 Dollar an, nur 47 Prozent des Buchwerts und das Zehnfache des Pro-forma-Gewinns; der Pro-forma-Buchwert je Aktie lag bei 21,12 Dollar und wäre nach einem hypothetischen Rückkauf des überschüssigen Kapitals auf 25,00 Dollar gestiegen. Der erste Handel lag 30 Prozent über dem Ausgabepreis.
 - Harcourt Brace Jovanovich war im Januar 1990 fast sicher 1,4 bis 1,7 Milliarden Dollar wert, vielleicht mehr, bei etwa 800 Millionen Dollar vorrangiger Schuld; 600 bis 900 Millionen Dollar Wert standen 950 Millionen Dollar Nachrang gegenüber, gehandelt zu 25 Cent. General Cinema bot ein Jahr später 1,5 Milliarden, die Nachranganleihen sollten fast 50 Cent erhalten.
 - Die Bank of New England hatte nach dem Kurseinbruch der Nachranganleihen auf 10 bis 13 etwa 700 Millionen Dollar Nennwert an Holding-Schuld mit weniger als 100 Millionen Dollar Marktwert, während die nachrangige Stammaktie bei etwa 3,50 Dollar eine Marktkapitalisierung von etwa 250 Millionen Dollar hatte.
+- Alpha, Beta und Gamma sind ab Jahr 4 jeweils 10 Dollar wert, weil sie dann dauerhaft 1 Dollar zahlen und die Anleger 10 Prozent verlangen. Gamma, das vorher nichts zahlt, ist heute 7,51 Dollar wert und steigt allein durch das Näherrücken des Dividendenstroms auf 10 Dollar.
+- Income-Aktien von Firmen ohne große Rendite auf die investierten Aktiva, die das meiste Verdiente bar ausschütten, notieren fast nur auf der reinen Dividendenrendite, weil die Kurssteigerung aus Thesaurierung begrenzt ist.
+- Bei Ace ist dieser Barwert bei 10 Prozent 19,13 Dollar. Notiert die Aktie bei 11,19 Dollar, also eine Standardabweichung darunter, und sind die Verteilungen normal, ist die Wahrscheinlichkeit, weniger als 10 Prozent zu verdienen, etwa 0,16.
+- MTV zahlt für Stagnant eine Prämie von 20 Prozent, 240 Dollar für einen Wert von 200 Dollar. Bliebe der Kurs bei 240 Dollar, fiele das Multiple von 40 auf 34. Hielte ein weniger effizienter Markt das alte Multiple von 40, stiege der Kurs auf 40 mal 7,04 gleich 281,60 Dollar.
+- Amerikanische Eisenbahnen notierten mit großen Abschlägen zum Buchwert, weil die Ertragskraft niedrig und eine Umwandlung oder Liquidation regulatorisch kaum möglich war. Nach Deregulierung wurden Union Pacific und BNSF sehr rentabel, und Berkshire Hathaway kaufte BNSF, weil die Vermögenswerte in erhebliche Ertragskraft umgewandelt wurden.
+- Leafy hat einen Buchwert von 5 Dollar, einen Kurs von 3 Dollar und einen Netto-Kassewert von 1,50 Dollar je Aktie. Ohne Diversifikation bleibt der fünfjährige Ertrag bei 8 Prozent auf den Kurs von 3 Dollar. Mit Diversifikation und einem 2019er Kurs von 12 mal 0,45 gleich 5,40 Dollar liegt die Rendite knapp unter 20 Prozent.
+- Cameo soll nach der Emission nicht fallen, sondern bei weiterhin angemessenen 9 Prozent auf einen Barwert von 160,10 Dollar steigen, gegenüber 104,96 Dollar ohne Emission bei einem Kurs von 105 Dollar.
+- Viele populäre Wachstumswerte wie Google, Apple, Netflix, Baidu und Berkshire Hathaway notieren deutlich über 100 Dollar je Aktie. Die Courtage kann für denselben Dollarbetrag bei höherpreisigen Aktien sogar niedriger sein. Hundert Aktien zu 50 Dollar sind dieselbe Anlage von 5.000 Dollar wie zehn Aktien zu 500 Dollar.
+- In Abbildung 7.2 hat die Anleihe noch 10 Jahre Laufzeit, ist zu 105 kündbar, trägt 5 Prozent Kupon und einen Wandlungspreis von 50 Dollar, während gleichwertige Straight-Anleihen 6 Prozent rentieren; der Anlagewert ist 923 Dollar.
+- Bei einem Aktienkurs von 40 Dollar ist der Wandlungswert 20 mal 40 gleich 800 Dollar, die Untergrenze aber der Anlagewert von 923 Dollar, und mit Optionsaufschlag kann der Marktpreis 950 Dollar betragen.
+- Bei einem Aktienkurs von 50 Dollar ist der Wandlungswert 1.000 Dollar, der Anlagewert bleibt 923 Dollar, sofern sich Risiko und Marktzinsen nicht geändert haben, und ein leichter Aufschlag führt auf einen Marktpreis von 1.020 Dollar.
+- Bei einem Aktienkurs von 60 Dollar ist der Wandlungswert 1.200 Dollar zugleich der Marktpreis, weil jenseits von 1.050 Dollar Kündbarkeit besteht; bei 52,50 Dollar entspricht der Wandlungswert genau dem Call-Preis von 105.
+- Die Wandlung erfolgt, wenn der Emittent kündigt oder wenn die Rendite der Stammaktie die der Wandelanleihe übersteigt; verkauft das Papier deutlich über dem Call-Preis, wandelt der rationale Anleger, notfalls um die Aktien sofort zu verkaufen, statt die Barzahlung zum Call-Preis anzunehmen.
+- Bei Wandlungsverhältnis 10, Aktie 150 Dollar und damit Wandlungswert 1.500 Dollar, Kündbarkeit zu 1.050 Dollar, 4-Prozent-Kupon von 40 Dollar und Dividende von 5 Dollar je Aktie bringt die Wandlung 10 mal 5 gleich 50 Dollar Dividende; jede prozentuale Wertsteigerung der Wandelanleihe wird von derselben prozentualen Wertsteigerung der Aktie begleitet.
+- Steht die XYZ-Aktie bei 25 Dollar und berechtigt jeder Warrant zum Kauf einer Aktie zu 15 Dollar, beträgt der mathematische Wert 10 Dollar.
+- Die unbefristeten ABC-Warrants zu 3,75 Dollar werden mathematisch genau um die Differenz von Aktienkurs und 3,75 Dollar wertvoll, sobald die Aktie über 3,75 Dollar steigt.
+- Für Laufzeiten von sechs Monaten bis einem Jahr wurde Y gleich 0,2753 mal X hoch 1,8545 geschätzt, für unbefristete Warrants Y gleich 0,5509 mal X hoch 1,2155, mit einem Bestimmtheitsmaß über 0,94 bei vier von sechs Funktionen; Y ist das Verhältnis Warrantpreis zu Bezugspreis und X das Verhältnis Aktienkurs zu Bezugspreis.
+- Der Barwert der Keystone-Dividenden und des Endkurses von 50 Dollar beträgt bei 16 Prozent 26,29 Dollar, zusammengesetzt aus 0,41, 0,45, 0,48, 0,55 und 24,40 Dollar; bei einem Kurs von 26,25 Dollar liegt die Rendite bei etwa 16 Prozent.
+- Der Keystone-Warrant, eine Aktie zu 30 Dollar, Verfall 2020, hat bei einem Aktienkurs von 26,25 Dollar einen mathematischen Wert von minus 3,75 Dollar und kostet 5 Dollar, also eine Prämie von 8,75 Dollar; ohne Prämie wäre er 2018 20 Dollar wert, und die erwartete Rendite liegt bei etwa 32 Prozent.
+- Der Keystone-Warrant, Verfall 2020, berechtigt zum Kauf einer Aktie zu 30 Dollar. Bei einem Kurs von 26,25 Dollar ist der mathematische Wert (26,25 − 30) mal 1 gleich −3,75 Dollar. Der Warrant notiert bei 5 Dollar, die Prämie über dem mathematischen Wert beträgt 8,75 Dollar. Ohne Prämie wäre er bei einem Kurs von 50 Dollar 20 Dollar wert; bestünde die Prämie fort, könnte er höher liegen.
+- Unter den revidierten Daten, Kurs 25,50 Dollar, ist der mathematische Wert (25,50 − 30) mal 1 gleich −4,50 Dollar. Bei unveränderter Prämie von 8,75 Dollar beträgt der Warrant-Preis 4,25 Dollar.
+- Edmundston: ein neues Papier je 20 gehaltene Aktien, Kurs 101 Dollar, Bezugspreis 80 Dollar. Der theoretische Wert jedes Rechts cum-rights ist (101 − 80) geteilt durch 21 gleich 1 Dollar. Ex-rights soll der Kurs auf (101 mal 20 + 80) geteilt durch 21 gleich 100 Dollar fallen; der Wert des Rechts ist dann (100 − 80) geteilt durch 20 gleich 1 Dollar.
+- Der AIG-Warrant AIGWS, Verfall 19. Januar 2021 an der NYSE, hat einen Bezugspreis von 45 Dollar. Anfang 2017 notierte die Aktie um 66 Dollar, der innere Wert war 66 minus 45 gleich 21 Dollar. Bei 4 Dollar Prämie kostet der Warrant 25 Dollar. Steigt die Aktie in vier Jahren auf 99 Dollar, ist der Warrant ohne Prämie 54 Dollar wert. Fällt sie zum Verfall auf 45 Dollar, verfällt der Warrant wertlos.
+- Am 4. Mai kostet die ABC-Oktober-Option mit Basis 40 im Schluss 7 Dollar, die Aktie schließt bei 41,75 Dollar. Der mathematische Wert ist 1,75 Dollar, die Zeitwertprämie 5,25 Dollar für das Recht, bis 31. Oktober, 179 Tage, zu 40 Dollar zu kaufen. Steht die Aktie am 15. August bei 50 und die Option bei 14, beträgt der Gewinn 100 Prozent; der Käufer an diesem Tag zahlt 4 Dollar Zeitwert bei dann 10 Dollar mathematischem Wert. Am letzten Handelstag werden Optionen ausgeübt, wenn der Aktienkurs den Optionspreis übersteigt.
+- Der Analyst sieht AFS bei etwa 84 Dollar als unterbewertet und kaufenswert bis etwa 100 Dollar im Jahr 2014. Beim Zehnfachen des für 2018 prognostizierten Gewinns von 18,32 Dollar liegt ein Fünfjahreskurs bei 183,20 Dollar.
+- Von 84,23 auf 183,20 Dollar plus die Dividenden der fünf Jahre sind etwa 20 Prozent Gesamtrendite, bei einem Beta, das weniger als die Hälfte davon verlangt. Graham-und-Dodd-Anleger halten mindestens bis zum Fünfjahresziel, manche darüber hinaus, bis die Aktie deutlich überbewertet ist.
+- Bewegt sich der Kurs schon in ein oder zwei Jahren auf diesen Gleichgewichtswert, können die Renditen weit über 20 Prozent liegen. Buffett könnte eine große Beteiligung aufbauen und die Firma ganz übernehmen, wie bei der heute vollständig Berkshire Hathaway gehörenden BNSF Railway.
+- Für die Stammaktie der Service Corporation International, CUSIP 81756510, werden 37 jährliche Geschäftsjahresperioden historischer Daten für 1980 bis 2016 bereitgestellt.
+- SCI ist seit 1969 börsennotiert und seit 1974 an der New York Stock Exchange notiert und war über den größten Teil dieses Zeitraums der größte börsennotierte Anbieter von Bestattungsdienstleistungen, also Bestattungsinstituten und Friedhofsbetrieben.
+- SCI wurde ursprünglich unter dem NYSE-Kürzel SRV gehandelt, bis das Symbol 2004 zu SCI wechselte.
+- Der Großteil der Daten folgt einem im Dezember endenden Geschäftsjahr; bis 1988 endete das Geschäftsjahr im April, und für den Übergang von April 1987 bis Dezember 1988 ist ein Abrechnungszeitraum von 20 Monaten ausgewiesen.
+- Aktien werden an tatsächlichen vergangenen Tagen nie zu angepassten Kursen gehandelt; in der monatlichen Kursgrafik von SCI zeigt die durchgezogene Linie die tatsächlichen Kurse und die gestrichelte die darübergelegten splitbereinigten Kurse.
+- Seit 1981 gab es sieben Aktiensplits: 12. Juni 1981 im Verhältnis 4 für 3; 21. Januar 1983, 31. Oktober 1984, 1. November 1985, 2. Februar 1987 und 1. Juli 1992 jeweils 3 für 2; 3. September 1996 im Verhältnis 2 für 1.
+- Das Unternehmen zahlt seit 1977 eine durchgehende, steigende Dividende und setzte sie nur in den Geschäftsjahren 2000 bis 2005 aus, während es sich nach einer Reihe von Übernahmen im Ausland neu aufstellte.
+- Nicht rückwirkend angepasste Abschlussdaten stehen in den Tabellen C.1 bis C.30.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -886,6 +990,8 @@ aktualisiert: 2026-12-11
 - Klarman glaubt, dass Value-Anleger den Markt über die Zeit schlagen werden und dass die Entscheidung, ihn nur nachzubilden, faul und kurzsichtig ist.
 - Graham und Dodd, mit Sidney Cottle, Security Analysis, 1962, S. 42: Der Markt ist keine Waage, auf der der Wert jedes Papiers durch einen genauen unpersönlichen Mechanismus nach seinen Eigenschaften verzeichnet wird. Der Markt ist eine Wahlmaschine, auf der zahllose Einzelne Entscheidungen registrieren, die teils aus Vernunft und teils aus Emotion entstehen.
 - Graham und Dodd: Die Analyse muss den inneren Wert nicht genau bestimmen. Es genügt festzustellen, dass er ausreicht, eine Anleihe zu schützen oder einen Aktienkauf zu rechtfertigen, oder dass er erheblich über oder unter dem Marktpreis liegt. Ein unbestimmtes, ungefähres Maß kann dafür reichen.
+- Die meisten praktizierenden Analysten und die meisten Anleger suchen Schnäppchen oder Verkaufskandidaten und hoffen, der Markt schließe sich ihnen an. Das Graham-und-Dodd-Vorgehen war ein Grundstein des Erfolgs von Warren Buffett.
+- Viele Jahre vertraten Finanzakademiker, solche Fehlbewertungen dürften nicht vorkommen. Zahlreiche Beispiele haben viele Professoren überzeugt, dass die Märkte nicht vollkommen effizient sind.
 
 ## Eigene Erkenntnisse
 

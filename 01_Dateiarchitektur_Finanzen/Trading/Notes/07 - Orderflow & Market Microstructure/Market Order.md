@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Market Order
@@ -36,6 +36,9 @@ aktualisiert: 2026-12-01
 - Ein Optionsspread wird am häufigsten als Market Order eingereicht, also zur Ausführung zum aktuellen Marktpreis des Spreads, oder als Limit Order nur zu einem bestimmten Preis.
 - Eine Market Order auf einen Spread zielt auf den als ein Bid und ein Offer quotierten Spreadmarkt. Im Straddle-Beispiel ist das 6,25 zu 6,75.
 - Weitere oft verwendete Kontingenzorders sind All or none, Fill or kill, Immediate or cancel, Market if touched, Market on close, Not held, One cancels the other, Stop-Limit-Order und Stop-Loss-Order.
+- Die einfachste Order an den Broker, ein Wertpapier zum besten verfügbaren Preis zu kaufen oder zu verkaufen, ist eine Market Order.
+- Im Freiverkehr prüft der Broker die Händlerquoten und führt zum besten verfügbaren Preis aus. An der Börse ermittelt er typischerweise den besten verfügbaren Preis und führt die Order aus.
+- Eine Stop Order nennt einen Preis über oder unter dem aktuellen Markt; erreicht der Markt diesen Preis, soll eine Kauf-Market-Order beziehungsweise eine Verkaufs-Market-Order ausgelöst werden.
 
 ## Funktionsweise
 

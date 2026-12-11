@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Autokorrelation
@@ -229,6 +229,12 @@ aktualisiert: 2026-12-01
 - Wegen dieser Korrelation erhält das historische Fenster das größte Gewicht, dessen Länge der Restlaufzeit der Optionen am nächsten kommt.
 - Das exponentiell gewichtete Mittel EWMA ignoriert die wahrscheinliche Korrelation aufeinanderfolgender Renditen.
 - GARCH enthält eine Korrelationskomponente, weil die Größe aufeinanderfolgender Renditen korreliert: große Renditen folgen auf große und kleine auf kleine.
+- Sind die jährlichen Cashflows über die Zeit abhängig, wie es in der Wirklichkeit wahrscheinlich ist, folgt auf ein schlechtes Jahr ein weiteres, und die Firma geht bald das Bargeld aus.
+- Unabhängigkeit der Jahresverteilungen würde bedeuten, dass ein ungewöhnlich niedriger Umsatz in einem Jahr durch einen ebenso hohen Umsatz in späteren Jahren wieder aufgefüllt werden kann.
+- Die Renditen von Wertpapieren scheinen über die Zeit unabhängig zu sein, mit wenig oder gar keiner seriellen Korrelation, und damit unabhängig von der Haltedauer. Trotzdem blieb die skizzierte Portfolio- und Kapitalmarkttheorie im Wertpapierbereich im Wesentlichen unumgesetzt.
+- Die frühen Random-Walk-Arbeiten wollten zeigen, dass aufeinanderfolgende Preisänderungen statistisch unabhängig sind und dass Preisänderungen von Transaktion zu Transaktion unabhängige, identisch verteilte Zufallsvariablen mit endlichen Varianzen sind.
+- Die verfeinerte Theorie nimmt keinen echten Random Walk mit Erwartungswert null an, sondern ein Submartingal mit Erwartungswert größer als null, und sie kann eine sehr bescheidene serielle Korrelation aufeinanderfolgender Preisänderungen akzeptieren.
+- Angesichts des allgemeinen Aufwärtstrends der Preise überraschte viele Beobachter, wie schwach der statistische Fall gegen die absolute Unabhängigkeit aufeinanderfolgender Preisänderungen war.
 
 ## Funktionsweise
 
@@ -336,6 +342,7 @@ aktualisiert: 2026-12-01
 
 ## Unterschiedliche Quellenpositionen
 
+- Cootner (1964, S. 232): Außer der Wertsteigerung durch einbehaltene Gewinne ist die bedingte Erwartung des morgigen Preises, gegeben den heutigen Preis, der heutige Preis. Weil kein Grund besteht, dass neue Information nichtzufällig auftritt, sollten die Preisänderungen von Periode zu Periode zufällige, voneinander statistisch unabhängige Bewegungen sein.
 
 ## Eigene Erkenntnisse
 

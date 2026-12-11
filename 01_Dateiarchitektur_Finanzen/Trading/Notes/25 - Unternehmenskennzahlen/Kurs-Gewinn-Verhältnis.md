@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Kurs-Gewinn-Verhältnis
@@ -379,6 +379,28 @@ aktualisiert: 2026-12-01
 - Der Gewinn je Aktie ist historisch der häufigste Bewertungsmaßstab und zugleich ungenau, manipulationsanfällig und nahezu unmöglich zu prognostizieren. Er misst nicht den Cash des Geschäfts.
 - Goodwill-Abschreibung kann das KGV über einen künstlich gedrückten Gewinn zu hoch erscheinen lassen. Einmalige Gewinne können es über nicht nachhaltige Ergebnisse zu niedrig erscheinen lassen und sollten ignoriert werden.
 - Aktien sollten nicht wegen einer hohen Dividendenrendite gekauft werden. Oft ist die hohe Rendite die Folge eines gefallenen Kurses, und die gehaltene Ausschüttung schwächt eine strauchelnde Firma. Die Dividende kann eine Kapitalrückzahlung sein.
+- In den 1940er Jahren bewerteten viele Autoritäten Gewinne mit dem Kurs-Gewinn-Verhältnis; dieselben Formeln wurden als Gewinnkapitalisierung mit dem Satz ke geschrieben.
+- Bei 3 Dollar Gewinn je Aktie, 10 Prozent Kapitalisierungssatz und 3 Prozent erwartetem Gewinnwachstum ist der Wert 3 Dollar / (0,10 − 0,03) = 42,86 Dollar, das Kurs-Gewinn-Verhältnis also 42,86 / 3 ≈ 14,3.
+- Grahams älteres Multiple wog die Dividende dreimal so stark wie den Gewinn: bei 3 Dollar Gewinn, 1 Dollar Dividende und Multiple zehn ergibt P = 10 × (3 Dollar / 3 + 1 Dollar) = 20 Dollar je Aktie.
+- Das Kurs-Gewinn-Verhältnis dieser Systematik ist der Marktpreis der Stammaktie geteilt durch den Gewinn je Stammaktie.
+- Die Kurs- und Renditekennzahlen der Gruppe VIII sind die wichtigste einzelne Gruppe, weil sie die prozentualen Einkommensrenditen der Wertpapiere der Firma liefern und die Auswahl des optimalen Portfolios tragen.
+- Research-Analysten nutzen für vergangene Jahre typischerweise den Durchschnitt aus Höchst- und Tiefstkurs und für die Gegenwart den aktuellen Kurs.
+- Bei American Funeral Supplies, Kurs als Durchschnitt aus Hoch und Tief, beträgt das Kurs-Gewinn-Verhältnis 2013 8,4, aus 72,06 geteilt durch 8,57 Dollar. Die Reihe lautet 6,4 (2010), 7,7 (2011), 6,3 (2012) und 8,4 (2013).
+- Die Kurse je Aktie, Hoch, Tief und Durchschnitt: 2010 47,86, 27,80 und 37,83 Dollar; 2011 56,86, 36,06 und 46,46; 2012 65,62, 45,22 und 55,42; 2013 92,03, 52,09 und 72,06.
+- Die Dividendenrendite der Stammaktie ist auf diesen Durchschnitten 2010 bis 2012 null und 2013 3,3 Prozent, aus 2,19 geteilt durch 72,06 Dollar. Die Earnings Yield auf denselben Kursen lautet 15,7, 12,9, 15,8 und 11,9 Prozent.
+- Auf Basis der Durchschnittskurse betrug das Kurs-Gewinn-Verhältnis von American Funeral Supplies 2010 bis 2013 6,4, 7,7, 6,3 und 8,4; die Gewinnrendite 15,7 Prozent, 12,9 Prozent, 15,8 Prozent und 11,9 Prozent.
+- Die Durchschnittskurse waren 37,83, 46,46, 55,42 und 72,06 Dollar; die Spannen Hoch/Tief lagen 2010 bei 47,86/27,80, 2011 bei 56,86/36,06, 2012 bei 65,62/45,22 und 2013 bei 92,03/52,09 Dollar.
+- Die Dividendenrendite war 2010 bis 2012 null und 2013 3,1 Prozent; Anleihen und Vorzugsaktien stehen nicht aus, deshalb sind von fünf Rendite- und Preiskennzahlen nur drei anwendbar.
+- Betrachtet wird die Aktie unmittelbar nach der Gewinnveröffentlichung Anfang 2014.
+- Das Kurs-Gewinn-Verhältnis ist das Verhältnis von Marktpreis zu Gewinn. Bei konstantem Gewinn und voller Ausschüttung ist es der Kehrwert der erwarteten Rendite, P0/E gleich 1/i.
+- Das Multiple erfüllt M gleich f(i, σ, g) und ist negativ mit dem Marktzins und dem Risiko sowie positiv mit dem Gewinnwachstum verbunden.
+- Das Unternehmensrisiko ist nach Ansicht vieler Analysten die wichtigste Bestimmungsgröße, außer bei Gewinnwachstum über 10 Prozent jährlich zusammengesetzt für mindestens zehn Jahre.
+- Bei zyklischen Aktien fällt das Multiple in sehr guten Jahren und steigt in schlechten, weil die Gewinne sich stärker bewegen als die Kurse.
+- Sind Ausschüttungsquote und Kurs-Gewinn-Verhältnis konstant, entspricht das Gewinnwachstum dem Kurswachstum, und die Gesamtrendite ist Dividendenrendite plus Kapitalgewinn in Höhe von g.
+- In dem Sonderfall, in dem thesaurierte Gewinne genau die geforderte Eigenkapitalrendite verdienen, liefert der Kehrwert des Kurs-Gewinn-Verhältnisses die erwartete Rendite der Aktie.
+- Das Multiple des Endjahres ist höchstwahrscheinlich von der Gewinn- und Dividendenentwicklung der früheren Jahre beeinflusst. Die Annahme, es sei vom prognostizierten Gewinn unabhängig, muss nicht gelten.
+- Wegen des steigenden Dividendenpotenzials bei lang anhaltendem Gewinnwachstum zahlen Aktionäre für Wachstumsaktien hohe Kurs-Gewinn-Verhältnisse; manche führenden Titel wurden zum 50-Fachen und sogar zum 100-Fachen der laufenden Gewinne verkauft.
+- Käufer dieser Vielfachen erwerben einen wachsenden erwarteten künftigen Dividendenstrom; die Kurssteigerung folgt aus der verbesserten Dividendenfähigkeit und entsteht auch, wenn jahrelang keine Dividende gezahlt wird und eine größere Dividende erst bei sinkender Wachstumsrate kommt.
 
 ## Funktionsweise
 
@@ -423,6 +445,8 @@ aktualisiert: 2026-12-01
 - Dieselbe Rezession trifft die Gewinne der Autofirmen je nach operativem und finanziellem Hebel sehr unterschiedlich stark, deshalb bleibt die Normalisierung nötig, auch wenn die ganze Branche betroffen ist.
 - Bei Thrifts sind Gewinne um einmalige Posten zu bereinigen, und Erträge aus der wiederkehrenden Zinsspanne sind weit wertvoller als einmalige Gewinne oder volatile Erträge aus Kreditvergabegebühren.
 - Verkaufsregeln, die auf einem bestimmten Kurs-Gewinn-Verhältnis beruhen, ergeben keinen Sinn.
+- Innerhalb eines Jahres kann das Multiple weit streuen. Bei einem Kurs zwischen 20 und 30 und 2 Dollar Gewinn läuft es von 10 bis 15. Der normalisierte Kurs ist das Mittel aus Hoch und Tief, hier 25, das Multiple 12 bis 13. Bei einem Wachstumsmuster können Jahresultimo oder Jahreshoch vertreten werden.
+- Eine historische Spanne von 12 bis 14 über zehn Jahre bleibt voraussichtlich bestehen, wenn die Zinsen nicht sehr stark schwanken und Risiko sowie Wachstum sich nicht radikal ändern. Das S&P-Rating wählt die Spanne, Zins und Wachstum die Lage darin.
 
 ## Risiken und Grenzen
 
@@ -519,6 +543,24 @@ aktualisiert: 2026-12-01
 - Money-Center-Banken hielten durch die meisten 1980er hohe Dividenden, um die Kurse zu stützen, obwohl die Zahlung die Firmen weiter schwächte.
 - Die Aktien von Jamaica Savings Bank wurden 1990 zu einem Pro-forma-Kurs-Gewinn-Verhältnis von zehn und zu nur 47 Prozent des Buchwerts angeboten.
 - Das abgetrennte Bahngeschäft von Burlington Northern ließ sich zu etwa 19 Dollar je Aktie festschreiben, bei von Analysten erwarteten 3,50 Dollar Gewinn je Aktie und 1,20 Dollar Jahresdividende; das erschien attraktiv gegen absolute Wertmaßstäbe und gegen vergleichbare Gesellschaften, und bis 1990 hatten sich die Aktien etwa verdoppelt.
+- CEA steht bei 138 Dollar auf 6,60 Dollar Gewinn, das Verhältnis ist 21. Die historische Spanne ist 18 bis 22. Für ein Industrieunternehmen mit A+ wird 14 bis 15 genannt, mit Wachstum darüber. Bei leicht sinkenden Zinsen, unverändertem Risiko und ähnlichen Wachstumsaussichten nach 2019 ist ein Multiple von 20 für 2019 vertretbar, der Kurs ist 199,40 Dollar.
+- Führende Wachstumsaktien notierten zum 50-Fachen und zum 100-Fachen der laufenden Gewinne. Bei konstanter Thesaurierung und konstanten Zinsen bleibt das Verhältnis konstant, weil Dividenden- und Gewinnwachstum übereinstimmen.
+- MTV notiert zum 40-Fachen von 6 Dollar, also bei 240 Dollar. Stagnant notiert zum 10-Fachen von 2 Dollar, also bei 20 Dollar. Bliebe der MTV-Kurs nach der Fusion bei 240 Dollar, fiele das Multiple auf 240 geteilt durch 7,04 gleich 34, was rational ist, weil die fusionierte Firma riskanter ist und das operative Wachstum sinkt.
+- Hielte ein weniger effizienter Markt das alte Multiple von 40 auf den neuen Gewinn von 7,04 Dollar, stiege der Kurs auf 281,60 Dollar. Für die Fortsetzung der Kette muss der Markt Gewinnen sinkender Qualität ein konstantes Multiple geben.
+- Im Steuerbeispiel notiert die Aktie zum 18-Fachen eines Gewinns von 5 Dollar und soll in fünf Jahren dasselbe Multiple auf 6 Dollar Gewinn behalten, der Kurs steigt von 90 auf 108 Dollar.
+- Für Ace werden die Endmultiples 10 mit Wahrscheinlichkeit 0,6 und 12 mit Wahrscheinlichkeit 0,4 angesetzt und mit der Gewinnverteilung des dritten Jahres zum erwarteten Kurs von 21,60 Dollar verbunden.
+- Bei Leafy soll das laufende Kurs-Gewinn-Verhältnis in der Zukunft beibehalten werden. Der Kurs ist 3 Dollar, die Dividende seit zehn Jahren 0,24 Dollar. Diversifiziert die Firma, bewertet der Markt sie 2019 mit dem 12-Fachen des Gewinns, (12) mal 0,45 Dollar gleich 5,40 Dollar.
+- XYZ verdient 1,00 Dollar je Aktie bei 1 Million Aktien und notiert bei 20 Dollar, also zum 20-Fachen. Nach Verwässerung auf 0,91 Dollar ergäbe dasselbe Multiple 18,20 Dollar. Steigt der langfristige Gewinn auf 1,05 Dollar und hält das Multiple 20, steigt der Kurs auf 21 Dollar.
+- Das laufende Multiple von Cameo bei einem Kurs von 105 Dollar ist hoch, aber angesichts des für 2015 bis 2018 prognostizierten Gewinnmusters vertretbar. Weil das Wachstum nach 2018 die zusammengesetzten 50 Prozent pro Jahr nicht halten soll, fällt das Multiple 2018 auf etwa das 20-Fache.
+- Ohne Emission steht in der 9-Prozent-Rechnung ein Endkurs von 140 Dollar, mit Erweiterung ein Endkurs von 212,80 Dollar, jeweils passend zum etwa 20-Fachen des jeweiligen Gewinns 2018 von 7,00 beziehungsweise 10,64 Dollar.
+- Ein Split ändert die ökonomische Lage nicht: hundert Aktien zu 10 Dollar mit 1 Dollar Gewinn entsprechen zweihundert Aktien zu 5 Dollar mit 0,50 Dollar Gewinn.
+- Das Kurs-Gewinn-Verhältnis von Winstone betrug 2011 das 42-Fache und 2012 das 20-Fache; der Branchendurchschnitt 2014 liegt beim 14-Fachen, und für 2010 ist kein Vielfaches angegeben.
+- Der durchschnittliche Marktpreis von Winstone war 2013 5 Dollar und 2014 9,375 Dollar; das S&P-Rating ist B+, bis 2019 soll die Firma deutlich größer und etwas weniger riskant werden, die hohen kurzfristigen Verbindlichkeiten lassen sie aber riskanter als andere der Branche, und die Zinsen sollen sich bis 2019 nicht nennenswert ändern.
+- International notiert als Wachstumskonglomerat beim 50-Fachen der laufenden Gewinne; die Aufgabe stellt den Fall, dass die fusionierte Firma riskanter ist als International vor der Fusion, und den Fall, dass der Markt das alte Vielfache beibehält.
+- Cote notierte typischerweise beim 20-Fachen, und der Analyst erwartet, dass dieses Vielfache hält; die 4-Prozent-Wandelanleihe wäre als Straight Debt derzeit mit 6,3 Prozent zu bewerten und ist zu 108 kündbar, bei einem Aktienkurs von 16 Dollar im Jahr 2014.
+- AFS wirkt bei etwa 84 Dollar mit einem KGV von 7,8 günstig. Über die letzten vier Jahre lag das Multiple im Schnitt bei 7,2 und damit deutlich unter den Marktmultiples.
+- Bei 100 Dollar wäre das KGV 9,3 und läge weiter unter den aktuellen Marktdurchschnitten. Beim Zehnfachen des für 2018 prognostizierten Gewinns von 18,32 Dollar ergäbe sich ein Kurs von 183,20 Dollar.
+- Ein Teil des niedrigen Multiples wird mit der flachen Sterberate in den USA erklärt. Sie soll deutlich anziehen, wenn die Babyboomer sterben. Die Wall Street hielt AFS zudem für zu konservativ, weil die Firma kaum Schulden hatte.
 
 ## Unterschiedliche Quellenpositionen
 

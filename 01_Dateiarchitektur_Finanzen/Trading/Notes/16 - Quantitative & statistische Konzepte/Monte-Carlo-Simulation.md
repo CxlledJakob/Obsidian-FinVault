@@ -140,6 +140,13 @@ aktualisiert: 2026-12-11
 - Über sehr viele zufällige Preispfade mit normalverteilten Änderungen und derselben Volatilität von 28 Prozent liegt jeder Strike im Mittel der Hedge-Simulation sehr nahe am Black-Scholes-Wert. Auf einem einzelnen Pfad weicht der Wert fast sicher ab.
 - Die Konstruktion des Medianportfolios ist im Voraus unbekannt. Enges Nachbilden des Index ist damit unmöglich, und es gibt keine Verzerrung durch die Konstruktion der Wettbewerber und keinen Survivorship Bias.
 - Zufallsportfolios umgehen die meisten Einwände gegen Peer Groups, nämlich Survivorship Bias, ineffiziente Konstruktion, Investierbarkeit und Erreichbarkeit, und gegen Indizes, nämlich die Wahl der Titelgewichte und Closet Indexing.
+- Statt sich auf naive durchschnittliche Wachstumsraten zu stützen, ist es ökonomisch sinnvoller, die natürliche Schwankung der jährlichen Wachstumsraten in die Schätzung einzubeziehen. Die zwei Hauptwege sind die parametrische und die nichtparametrische Simulation.
+- Die parametrische Simulation modelliert die interessierende Größe mit einer statistischen Wahrscheinlichkeitsverteilung. Der Prognostiker zieht daraus einen Wert, etwa eine Umsatzwachstumsrate, berechnet den resultierenden Umsatz und wiederholt das N-mal, entsprechend der Zahl der Prognoseperioden.
+- Es gibt unendlich viele passende Verteilungen, unterschieden nach den Parameterwerten oder nach der Form. Verteilungen können zusammengesetzt sein, zum Beispiel als Frequency-and-Severity-Modelle, und ein Bayes-Ansatz kann angebracht sein.
+- Eine Normalverteilung für das Umsatzwachstum blind anzusetzen, kann grob falsch sein. Die Spezifikation verlangt erhebliche Sorgfalt und Erfahrung.
+- Bei vielen möglichen Ausgängen ist die Rechnung von Hand nicht machbar. Eine deterministische Lösung auf dem Rechner, die alle Beobachtungen aller Verteilungen verrechnet, ist möglich. Mehr Flexibilität bei geringeren Kosten bringt gewöhnlich eine Monte-Carlo-Simulation.
+- Die Monte-Carlo-Simulation liefert oft eine Näherung, wenn eine deterministische Lösung nicht möglich ist, indem sie zufällig aus den Verteilungen der Variablen zieht.
+- Am klarsten ist der Fall, in dem alle Variablen voneinander unabhängig sind.
 
 ## Funktionsweise
 
@@ -242,9 +249,18 @@ aktualisiert: 2026-12-11
 - Ein zweiter Gebrauch betrifft Schranken, deren Verletzung sehr hohe Kosten erzeugt und die Firma sogar untergehen lassen kann. Die Simulation prüft die Wahrscheinlichkeit der Verletzung bei den heutigen Merkmalen der Firma und die Folgen für den Wert.
 - Mit Monte-Carlo-Simulationen lassen sich alle möglichen Ergebnisse unter den Restriktionen des Mandats erzeugen. Liegt die tatsächliche Performance des Managers weit oben in dieser Menge, ist sie gut; liegt sie weit unten, ist sie schlecht.
 - Zur VaR-Berechnung ähnelt die Monte-Carlo-Simulation der historischen Simulation, nutzt aber statt beobachteter Änderungen der Marktfaktoren ein Modell künftiger Portfoliorenditen und einen Zufallsgenerator für tausende hypothetische Portfoliorenditen. Der Value at Risk wird aus dieser Verteilung bestimmt.
+- Für jede Variable wird eine Wahrscheinlichkeitsverteilung bestimmt. Stetige Verteilungen werden in diskrete Intervalle zerlegt, jedes Intervall steht für 1 Prozent oder 0,1 Prozent oder einen anderen bequemen Anteil, und vertreten wird es durch seinen Mittelpunkt.
+- Jedem Intervall wird eine Nummer von 1 bis n zugewiesen. Bei 100 Intervallen erhält das erste Perzentil die Nummer 1 und das hundertste die Nummer 100.
+- Die Renditeverteilung wird in Intervalle ganzer Prozentpunkte mit Zählern bei null gelegt, zum Beispiel 0,5 Prozent kleiner oder gleich i1 kleiner als 1,5 Prozent und 1,5 Prozent kleiner oder gleich i2 kleiner als 2,5 Prozent.
+- Für die erste unabhängige Verteilung wird eine Zufallszahl aus dem Rechner oder einer Tabelle gezogen, bei weniger als 101 Intervallen eine zweistellige. Das Intervall mit dieser Nummer liefert seinen Mittelpunkt. Dasselbe geschieht für die übrigen Verteilungen, sodass je Variable eine Beobachtung vorliegt.
+- Aus dem gezogenen Satz wird die Rendite i gelöst aus P0 gleich der Summe von t gleich 1 bis 6 von Dt geteilt durch (1 plus i) hoch t plus P6 geteilt durch (1 plus i) hoch 6. Der Zähler des passenden Renditeintervalls steigt um eins. Ein erstes i von 5,7 Prozent erhöht den Zähler i6.
+- Die Schritte werden N-mal wiederholt und erzeugen eine Häufigkeitsverteilung. Jeder Zähler wird durch N geteilt und ergibt eine Wahrscheinlichkeit. Daraus werden Mittelwert, Standardabweichung oder jede andere Statistik berechnet. Je größer N, desto besser die Schätzung, wie bei jeder Zufallsstichprobe.
+- Sind zwei Variable vollkommen positiv oder negativ korreliert, werden ihre Verteilungen als eine Variable simuliert, oder es wird in jedem Durchgang für beide dieselbe Zufallszahl verwendet.
 
 ## Voraussetzungen
 
+- Nach der Wahl der Verteilung ist die Parameterschätzung das nächste Problem. Konfidenzgrenzen dieser Schätzungen können die Prognosen erheblich verändern, deshalb ist eine Sensitivitätsanalyse nötig.
+- Keines der Schätzverfahren arbeitet sehr gut, wenn wenig historische Daten vorliegen, was bei Finanzproblemen gewöhnlich der Fall ist. Für einen Unternehmer ohne Erfolgsgeschichte oder mit sehr kurzer Historie ist das nahezu sicher ein echtes Problem.
 
 ## Anwendung im Trading
 
@@ -340,6 +356,14 @@ aktualisiert: 2026-12-11
 - Für Exxon wurden 10.000 Simulationen gerechnet, in denen der Ölpreis variiert und Firma und Wert je Aktie jeweils neu bewertet werden. Der durchschnittliche Wert je Aktie betrug 69,59 Dollar, das Minimum 2,25 Dollar und das Maximum 324,42 Dollar.
 - Die Wahrscheinlichkeit, dass der Wert je Aktie unter dem Kurs von 64,83 Dollar liegt, ist größer als 50 Prozent. Die Wahrscheinlichkeit, dass die Firma wirklich unterbewertet ist, liegt damit unter 50 Prozent. Diese Information geht in die Anlageentscheidung ein.
 - Neben dem Erwartungswert von 69,59 Dollar je Aktie wurden eine Standardabweichung dieses Wertes und eine Gliederung nach Perzentilen geschätzt.
+- Bei SCI sprachen Vorprüfungen dafür, dass ein Normalmodell nicht schlecht ist. Dasselbe zeigt der Vergleich mit dem nichtparametrischen Ansatz. Das Modell ist Gt verteilt wie normal mit Mittel 10,04 Prozent und Standardabweichung 18,6 Prozent, geschätzt mit den Standardschätzern.
+- Die Standardschätzer werden bei Thompson, Williams und Findlay (2003), Seiten 229 bis 231, dargestellt.
+- Für 2011 und für 2012 wurden je 500 Simulationen gezogen. Die Medianprognosen betragen 2,425 und 2,603 Milliarden Dollar.
+- Die parametrische Verteilung 2011 hat Minimum 1,216, erstes Quartil 2,135, Median 2,425, Mittel 2,418, drittes Quartil 2,703 und Maximum 3,593 Milliarden Dollar.
+- Median und Mittelwert liegen sehr nahe beieinander, ein weiteres Indiz, dass die Normalverteilung nicht völlig falsch ist. Die ganze Schwankungsbreite ist auszuweisen, nicht nur ein Punkt.
+- Ex post betrugen die Umsätze 2,316 Milliarden Dollar 2011 und 2,410 Milliarden 2012. Im Zweijahresvergleich hat der Normal-Median MAE 129, RMSE 133 und MAPE 0,054, der Normal-Mittelwert MAE 151, RMSE 166 und MAPE 0,063.
+- Über 2011 bis 2014 lagen naive und SMA-Prognosen bei etwa 16 Prozent Prognosefehler, die stochastischen bei etwa 6 bis 7 Prozent. Der Normal-Median hat MAE 159, RMSE 170 und MAPE 0,062, der Normal-Mittelwert MAE 222, RMSE 240 und MAPE 0,085.
+- Im Beispiel ist das parametrische Modell leicht besser als das nichtparametrische, nur weil das prozentuale Umsatzwachstum symmetrisch und unter Diagnose nicht signifikant nichtnormal ist. Ist ein parametrisches Modell angezeigt und verfügbar, soll man es nutzen.
 
 ## Unterschiedliche Quellenpositionen
 

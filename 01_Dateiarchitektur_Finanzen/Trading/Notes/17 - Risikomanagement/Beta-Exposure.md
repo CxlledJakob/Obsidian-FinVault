@@ -214,6 +214,20 @@ aktualisiert: 2026-12-11
 - Der Beitrag der UK-Aktienallokation aus systematischem Risiko beträgt 1,03 Prozent, weil das Beta mit 1,3 über eins liegt und der Markt steigt. Ein Teil der 20,0 Prozent UK-Rendite stammt aus hohem systematischem Risiko und ist damit nicht vollständig Stock Selection.
 - Die Beiträge aus systematischem Risiko und aus der Asset Allocation lassen sich zur gesamten Asset-Allocation-Wirkung aufzinsen. Der Asset-Allocation-Term selbst bleibt gegenüber dem Standardmodell unverändert. Weil Portfolios selten so gesteuert werden, wird die risikobereinigte Attribution für Aktien selten verwendet.
 - Wagner und Tito ist eine Variante der Fama-Zerlegung, die Duration als Maß des systematischen Risikos verwendet. Die Attribution mit gewichteter Duration nach van Breukelen ist eine risikobereinigte Form des Brinson-Modells.
+- Sharpe (1964) sieht das Risiko eines Wertpapiers nicht als sein isoliertes Risiko, sondern als die Änderung des Gesamtrisikos des Portfolios, die das Hinzufügen dieses Wertpapiers verursacht.
+- Weil die Kapitalmarkttheorie annimmt, dass jeder das vollkommen diversifizierte Marktportfolio hält, ist der Risikozuwachs jener Teil des Einzelrisikos, der sich durch Diversifikation mit allen anderen Wertpapieren im Markt nicht beseitigen lässt.
+- Dieser nicht diversifizierbare Teil ist die Kovarianz der Renditen zwischen dem Wertpapier und dem Markt: CiM gleich σi mal σM mal riM.
+- Die Rendite soll nur insoweit eine Risikoprämie enthalten, wie das Risiko tatsächlich getragen wird, also den nicht durch Diversifikation eliminierbaren Teil. Er heißt nicht diversifizierbares oder systematisches Risiko, sofern nicht alle Wertpapiere vollkommen positiv korreliert sind.
+- Die Security Market Line setzt die Rendite einzelner Wertpapiere zu ihrer Kovarianz mit dem Markt in Beziehung.
+- Sind die Kapitalmärkte im Gleichgewicht und gelten die Annahmen des Kapitels, liegen die Parameter jedes Wertpapiers auf der Security Market Line.
+- Das Risiko eines Portfolios ist die gewichtete Summe des nicht diversifizierbaren Risikos seiner Bestandteile, deshalb liegen im Gleichgewicht auch alle Portfolios auf der Security Market Line.
+- Als allgemeine Regel liegt kein einzelnes Wertpapier auf der Capital Market Line. Alle liegen rechts von ihr, obwohl alle Portfolios auf der Security Market Line liegen.
+- Mehrere Autoren unterscheiden defensive und aggressive Wertpapiere danach, ob die Kovarianz des Wertpapiers mit dem Markt kleiner oder größer ist als die Varianz der Marktrendite.
+- Ist CiM kleiner als σ²M, sind die durch Marktänderungen verursachten Renditeänderungen des Wertpapiers kleiner als die Marktänderungen selbst, und das Wertpapier gilt als defensiv.
+- Beta eines Wertpapiers misst die Kovarianz seiner Renditen mit denen des Marktportfolios, bezogen auf die Varianz des Marktportfolios.
+- Das Marktmodell verwendet einen Marktindex, der eine Teilmenge des CAPM-Marktportfolios ist, und ist kein Marktgleichgewichtsmodell; sein Beta ähnelt dem CAPM-Beta.
+- Das CAPM trennt das Gesamtrisiko eines Wertpapiers in eine Markt- und eine Nichtmarktkomponente. Ein Teil lässt sich wegdiversifizieren, der andere nicht.
+- Bei Beta 1,0 soll die Aktie langfristig etwa die Marktrendite bringen. Eine erwartete Rendite von 20 Prozent bei diesem Beta liegt deutlich über der Securities Market Line, und der Kurs sollte steigen, bis die erwartete Rendite auf 9 bis 10 Prozent fällt.
 
 ## Funktionsweise
 
@@ -237,9 +251,26 @@ aktualisiert: 2026-12-11
 - Diese Rendite-Reihen beruhen auf geglätteten Gutachten und können die wahre Volatilität unterzeichnen, und sie liegen nur für längere Intervalle vor, jährlich oder vierteljährlich.
 - Die Risikoparameter gehandelter Immobilienwertpapiere, REITs und Master Limited Partnerships, können als Stellvertreter dienen; verbriefte Anlagen können sich anders verhalten als direkte Immobilien, und Klassenschätzungen sind schwer, sofern sich nicht REITs auf eine Klasse wie Gewerbeimmobilien beschränken.
 - Bei abgeleiteter Nachfrage, etwa einem Einkaufszentrum aus der Einzelhandelsfläche, sollen die Risikoparameter des Objekts mit denen börsennotierter Einzelhändler zusammenhängen, bereinigt um Unterschiede im operativen und finanziellen Hebel.
+- Die Steigung der Capital Market Line ist der sogenannte Marktpreis des Risikos, (µ des Marktes minus reiner Zins) geteilt durch σ des Marktes: die zusätzliche Rendite, die der Markt verlangt, um einen Risikoanstieg zu rechtfertigen.
+- Die Capital Market Line ist linear, weil sie die Kombination eines riskanten Portfolios mit einem risikolosen Wertpapier darstellt. Das verwendete Portfolio ist das Marktportfolio, also die Gesamtheit aller verfügbaren Wertpapiere.
+- Im Gleichgewicht ist jedes individuelle Portfolio ein Abbild des Marktes: der Anteil jedes Wertpapiers entspricht dem Verhältnis seines gesamten Marktwerts zum gesamten Marktwert aller Wertpapiere.
+- Im Indexmodell von Sharpe gilt µi gleich ai plus bi mal µI plus ci. Sharpes Beta bei gegebenem µI ist die Kovarianz CiI geteilt durch die Varianz des Index σ²I.
+- Stellt der Index den Markt gültig dar, ist bi gleich CiM geteilt durch σ²M. Die Abszisse eines Punkts auf der Security Market Line in Beta-Einheiten ist das 1/σ²M-fache derselben Abszisse in Kovarianz-Einheiten, und beide sind direkt vergleichbar.
+- Die Gleichgewichts-Risikoprämie ist (µi minus reiner Zins) gleich [(µM minus reiner Zins) geteilt durch σ²M] mal CiM, und das ist gleich (µI minus reiner Zins) mal bi.
+- Defensive Wertpapiere haben ein bi kleiner als eins, aggressive ein bi größer als eins. Ist CiM größer als σ²M, reagiert das Wertpapier überproportional auf Marktänderungen und gilt als aggressiv.
+- Der Vorteil der Beta-Sprache ist, dass der Regressionskoeffizient unmittelbar das systematische Risiko des Assets schätzt.
+- Der Marktpreis des systematischen Risikos ist die Steigung der Security Market Line. Ein statisches Gleichgewicht endet, wenn neue Information über systematisches Risiko, erwartete Dollarrenditen oder diese Steigung wahrgenommen wird.
+- R ist die zu einer gegebenen Höhe systematischen Risikos passende Rendite von der Security Market Line. Im Gleichgewicht gilt die bedingte Erwartung der Rendite der nächsten Periode gegeben I0 gleich R gleich r0.
+- Ändert sich R durch eine Verschiebung der Security Market Line oder durch eine Änderung des systematischen Risikos der Aktie, gibt es ein neues R* ungleich R und einen potenziellen Windfall ω zwischen t gleich 0 und t gleich 1 bei vollständiger Anpassung. Die bedingte erwartete Rendite ist R plus λ mal ω, gleich R plus λ mal (P̃*1 minus P̃1) geteilt durch P0.
+- λ ist der einperiodige Preisanpassungskoeffizient. In effizienten Märkten ist λ gleich 1, die Anpassung ist sofort, und ab der zweiten Periode wird nur noch die neue Gleichgewichtsrendite R* erwartet.
+- Bei 0 kleiner λ kleiner 1 ist der gesamte Windfall nicht verteilt, bevor profitabel gehandelt werden kann. Bei λ kleiner 0, einer vollständigen Fehldeutung, kann der Windfall größer als ω werden, wenn der Markt die Information später richtig deutet. Bei λ größer 1 überreagiert der Markt, und ein Windfall in der Gegenrichtung ist möglich.
+- Konvergenz ist die Bewegung der Kurse von den erwarteten Niveaus zu denen, die der Analyst für gerechtfertigt hält. Auf der Security Market Line bieten Nachfrager ein unterbewertetes Papier A hoch, bis es die Linie bei A' erreicht und die Rendite von µA auf das niedrigere µ'A fällt. Ein überbewertetes B wird heruntergeboten, bis die erwartete Rendite von B auf µ'B an der Linie steigt.
 
 ## Voraussetzungen
 
+- Damit µ und σ ein Portfolio für die Entscheidung hinreichend beschreiben, U gleich f von σ und µ, muss die Verteilung der Wertpapierrenditen normal oder die Nutzenfunktion quadratisch sein.
+- Die Anleger können beliebig viel zum reinen Zins aufnehmen und anlegen. Alle haben dieselben Erwartungen, dieselben verfügbaren Portfolios und denselben Zeithorizont, oder es wird ein gewichteter Durchschnitt abweichender Erwartungen mit stabilen Gewichten und stabiler proportionaler Reaktion auf neue Information verwendet. Diese Bedingung heißt idealized uncertainty.
+- Steuern, Transaktionskosten, Inflation und Zinsänderungen werden ignoriert. Unter diesen Annahmen haben alle Anleger dieselbe Effizienzgrenze, denselben Kredit- und Anlagezins und dasselbe optimale Portfolio X, das alle vorhandenen Wertpapiere enthalten muss.
 
 ## Anwendung im Trading
 
@@ -268,6 +299,16 @@ aktualisiert: 2026-12-11
 - Wird ein Index von wenigen Titeln beherrscht, ist das Beta irreführend. Nokia war Ende der 1990er etwa 75 Prozent des Helsinki-Index. Die Regression auf den HEX hat einen Standardfehler von nur 0,03, ist aber eine Regression von Nokia auf sich selbst. Alle anderen finnischen Aktien hatten damals ein Beta unter 1, obwohl das gewichtete Mittel 1 ist, weil Nokias Beta über 1 liegt und drei Viertel des Index stellt.
 - In Schwellenmärkten mit dünner Liquidität sind Betas aus kurzen Intervallen noch stärker verzerrt; Tages- oder sogar Wochenrenditen messen das Marktrisiko schlecht. Fünf Jahre Renditen können eine Firma und einen Markt beschreiben, die es so nicht mehr gibt. Der Bovespa wurde jahrelang von Telebras dominiert, fast die Hälfte des Index; der DAX von Allianz, Deutscher Bank, Siemens und Daimler. Betas der dominanten Titel liegen nahe 1, die übrigen schwanken wild.
 - Regressionsbetas sind nach Damodaran fast immer entweder zu verrauscht oder durch Fenster, Intervall und Index verzerrt, um das Aktienrisiko zu messen. Die Eigenkapitalkosten sind ein zu wichtiger Eingang einer Discounted-Cashflow-Bewertung, um sie dem statistischen Zufall zu überlassen. Bilanzbetas würden fast nie verwendet, historische Marktbetas einzelner Firmen fast ebenso ungern; Bottom-up ist der bevorzugte Schätzer, weil er Geschäftsmix und Verschuldung auch vor dem Wirksamwerden abbildet, über viele Firmen mittelt und Betas je Geschäft liefert.
+- Beta unterliegt allen Annahmen der Regressionsanalyse und der Effizienzmarkthypothese. Statistische Probleme und ökonomische Unvollkommenheiten können seinen Nutzen untergraben.
+- Beta ist bestenfalls ein Surrogat für ein Risikomaß und kein Indikator künftiger Renditen. Die Vorstellung, viel Risiko erzeuge hohe Renditen, kommt nur langfristig in leidlich effizienten Märkten der Richtigkeit nahe und ignoriert selbst dann Nutzenüberlegungen.
+- Betas kleiner Portfolios und einzelner Wertpapiere über kurze Zeiträume können empirisch hoch instabil sein. Für Betas großer Portfolios über lange Haltedauern gibt es Hinweise auf angemessene Stabilität.
+- Eine der wenigen gültigen Anwendungen von Beta ist ein Risiko-Rendite-Maß für große Portfolios.
+- Sharpe-, Treynor- und Jensen-Maß sind gegen Portfolios mit hohem Risiko verzerrt, weil sie die Ungleichheit von Aufnahme- und Anlagezins und die daraus folgende Nichtlinearität von Security Market Line und Capital Market Line nicht anerkennen.
+- Die Empirie legt λ nahe bei 1. Die semi-starken Studien prüften aber offensichtliche Information wie Gewinnmeldungen und Aktiensplits, nicht andere Information, die sich nicht sauber messen lässt.
+- Nur wer das Papier hält, wenn die neue Information den Markt erreicht, erhält den Windfall, weil er zu schnell entsteht, um noch profitabel zu handeln, sofern die Perioden zu kurz zum Handeln zwischen t gleich 0 und t gleich 1 sind.
+- Wer über dem Markt liegen will, muss fortlaufend unter- oder überbewertete Papiere finden, kaufen oder leerverkaufen und hoffen, dass der Markt bald zustimmt. Effizienzmarktvertreter bestreiten, dass jemand wiederholt Papiere abseits der Security Market Line finde, und werten selbst den Kapitalgewinn daraus nicht als Schlagen des Marktes, weil der Ausgleichsmechanismus ihn ermöglicht habe.
+- Der Analyst verdient die Windfall-Anpassung nur, wenn der Markt seine Einsicht irgendwann teilt. Lernt der Markt nie, λ gleich 0 in allen künftigen Perioden, bleibt ihm nur die höhere Rendite je Risiko gegenüber der Gleichgewichtswahrnehmung des Marktes. Erkennt der Markt gleichzeitig mit ihm, λ gleich 1, sind keine übernormalen Renditen zu erwarten.
+- Die Elastizität der Erwartungen über Gleichgewichtsrenditen bei gegebener Höhe systematischen Risikos ist εx gleich E von (R̃ der nächsten Periode minus Rt) geteilt durch (Rt minus Rt−1).
 
 ## Beispiele
 
@@ -330,6 +371,13 @@ aktualisiert: 2026-12-11
 - Im Standardbeispiel betragen Kovarianz 14,1, Korrelation 0,97, Regressions-Beta 1,0 und Regressions-Alpha minus 0,1, bei mittlerer Monatsrendite 0,9 Prozent im Portfolio und 1,0 Prozent in der Benchmark.
 - Annualisiertes spezifisches Risiko 3,29 Prozent, systematisches Risiko 1,0 mal 13,0 Prozent gleich 13,0 Prozent, und Gesamtrisiko 13,4 Prozent, weil 13,0 zum Quadrat plus 3,29 zum Quadrat gleich 13,4 zum Quadrat ist.
 - Im Drei-Länder-Beispiel ist die modifizierte Portfolioduration 5,3 und die Benchmarkduration 3,9, das Duration-Beta also 5,3 geteilt durch 3,9. Die Duration liegt deutlich über der Benchmark; weil die Märkte steigen, trägt dieses Duration-Exposure 0,87 Prozent bei.
+- Jensens Maß ist (µi minus reiner Zins) minus bi mal (µM minus reiner Zins). Es ist in Renditeeinheiten über oder unter dem reinen Zins einer Parallele zur Security Market Line durch die Parameter des Wertpapiers oder Portfolios ausgedrückt und per Regression schätzbar. Direkte Vergleiche zwischen Fonds scheitern im Allgemeinen an der Behandlung unterschiedlichen Risikos.
+- Erwartet der Analyst für Wertpapier C beim Kurs von 100 Dollar 12 Prozent und der Markt nur die Gleichgewichtsrendite von 10 Prozent, steigt der Preis bei Recht des Analysten auf 12 geteilt durch 0,1 gleich 120 Dollar, sofern die Aktie in der 10-Prozent-Risikoklasse bleibt. Zieht der Markt innerhalb eines Jahres nach, ist die Rendite (120 plus 12 minus 100) geteilt durch 100 gleich 32 Prozent.
+- Mit Wiederanlage wäre der Kurs bei t gleich 1 gleich 132 Dollar, ohne Anerkennung 110 Dollar. Bei λ gleich 1 ist die erwartete Rendite 10 Prozent plus (132 minus 110) geteilt durch 100 gleich 32 Prozent.
+- Dauert die Konvergenz drei Jahre, werden in den Jahren eins und zwei 12 Dollar gezahlt und der Markt erst bei t gleich 3 überzeugt, ergibt die Rechnung bei 18 Prozent minus 100 plus 12 mal 2,174 gleich plus 26,09 plus 120 mal 0,609 gleich plus 73,08, netto minus 0,83, also knapp unter 18 Prozent.
+- Bessere Einsicht als der Markt brächte im Beispiel 2 Prozentpunkte mehr, 12 minus 10. Einsicht in die Muster der Markterwartungen könnte zusätzlich 20 Prozentpunkte bringen, 32 minus 12.
+- Das Beta von AFS wurde mit dem S&P 500 inklusive Dividenden aus monatlichen Daten über zehn Jahre, 120 Punkte, berechnet und liegt bei etwa 1,00, also nahe am Risiko des Gesamtmarkts.
+- Seit 1926 lag die langfristige Rendite mittelgroßer bis großer Aktien bei 9 bis 10 Prozent. Der risikolose Zins lag bei etwa 3 Prozent, die Marktrisikoprämie bei 6 bis 7 Prozent. Für AFS mit Beta 1,0 werden deshalb Eigenkapitalkosten von 9,5 Prozent angesetzt.
 
 ## Unterschiedliche Quellenpositionen
 

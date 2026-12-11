@@ -146,6 +146,12 @@ aktualisiert: 2026-12-11
 - Transaktionsbasierte Attribution misst alle Renditequellen einschließlich der Timing-Effekte innerhalb der Messperiode, des Bid-Offer-Spreads und der Transaktionskosten, weil der Transaktionspreis direkt vorliegt.
 - Auf Einzeltitelebene enthält der Timing-Effekt die Transaktionskosten, die Wirkung des Bid-Offer-Spreads und Gewinn oder Verlust daraus, dass zu anderen Preisen als zum Periodenende gehandelt wird, typischerweise untertägig.
 - Ein positiver Handels- oder Timing-Effekt setzt einen hinreichend vorteilhaften Preis voraus, der Transaktionskosten und Bid-Offer-Spread deckt. Typischerweise sind Timing-Effekte deshalb negativ.
+- Zwischen Bid und Ask liegt typischerweise ein Spread, der diejenigen entschädigt, die in dem Papier einen Markt machen. Je nach Markttiefe reicht er von 1 oder 2 Prozent bis zu 5 Prozent.
+- Früher wurde in Achteln und Vierteln gehandelt, 12,5 Cent und 25 Cent. Bei „10 1/2 bid, 10 5/8 asked“ betrug der Spread 0,125 Dollar und floss oft den Brokern zu, die das Geschäft machten.
+- Heute wird in Pennies notiert, die Spreads sind viel niedriger. Mit ausgehandelten Kommissionen und Preiswettbewerb kommen Geschäfte bei Discount-Brokern oft fast ohne Spread und mit weniger als einem Penny Kommission je Aktie zustande.
+- Geringere Einnahmen bei höheren Geschäftskosten haben weniger effiziente Brokerhäuser scheitern, fusionieren oder freiwillig liquidieren lassen. Mehrere große Investmentbanken brachen 2008 bis 2009 zusammen, darunter Lehman Brothers und Bear Stearns. Der stärkere Wettbewerb hat die Effizienz des Aktienmarkts erhöht.
+- Treasury Bills gelten wegen des großen Umlaufs, der engen Spanne zwischen Bid und Asked und des fehlenden Kreditrisikos als sehr begehrte Liquiditätsinstrumente.
+- Dem Kapitalmarkt fehlt im technischen Sinn meist die Breite und Tiefe des Geldmarkts: die Spanne zwischen Bid und Asked ist größer, und die Preisänderung von Geschäft zu Geschäft ist ebenfalls in der Regel größer.
 
 ## Funktionsweise
 

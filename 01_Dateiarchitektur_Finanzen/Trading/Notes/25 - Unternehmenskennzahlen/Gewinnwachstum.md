@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Gewinnwachstum
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-01
 - Anormales Gewinnwachstum ist Gewinnwachstum über das normale Wachstum hinaus, und normales Wachstum ist Wachstum mit einer Rate gleich der geforderten Rendite.
 - Eine Wachstumsfirma kann Residualgewinne steigern. Residualgewinn ist Gewinn minus der geforderten Rendite auf das Eigenkapital der Vorperiode. Übergewinnwachstum ist gleich der Änderung der Residualgewinne. Kein Residualgewinnwachstum bedeutet Übergewinnwachstum von null, also eine Firma ohne Wachstum.
 - Eine Wachstumsfirma kann ihre Residualgewinne steigern. Dazu gehören nachhaltig wachsender Umsatz, hohe oder steigende Core-Gewinnmargen und ein hoher oder sich verbessernder Asset Turnover. Wachstum aus finanziellem Hebel ist davon zu trennen.
+- Eine Aktie, die über längere Zeit deutlich überdurchschnittliche Zuwächse bei Umsatz und Gewinn zeigt, heißt Wachstumsaktie; diese Titel schlagen die Wirtschaft und die meisten anderen Aktien ihrer jeweiligen Branchen.
 
 ## Kernaussagen
 
@@ -393,6 +394,34 @@ aktualisiert: 2026-12-01
 - Ist das Wachstum erwartet und damit in den Kursen schon diskontiert, enttäuschen Verfehlungen die Anleger und die Kurse fallen.
 - Wachstum wird oft zu einer einzigen Zahl vereinfacht, besteht aber aus Teilen unterschiedlicher Prognostizierbarkeit: höherer Absatz durch Bevölkerungswachstum, höherer Verbrauch je Kunde, höherer Marktanteil, tiefere Durchdringung oder Preiserhöhungen.
 - Wachstum aus Bevölkerungszunahme ist erheblich sicherer als Wachstum aus Verhaltensänderungen. Die Reaktion der Kunden auf Preiserhöhungen ist immer unsicher. Die möglichen Wachstumsquellen zu benennen ist weit leichter, als zu prognostizieren, wie viel Wachstum entsteht und wie es den Gewinn trifft.
+- Die Hauptschwäche einer naiven Gewinnfortschreibung ist, dass die zugrunde liegenden Bestimmungsgrößen des Gewinns nicht berücksichtigt werden.
+- Der Analyst nimmt dabei blind an, die vergangene Leistung wiederhole sich immer. Diese Annahme steckt ausdrücklich auch in vielen der anspruchsvolleren Verfahren.
+- Wächst der Gewinn mit 20 Prozent jährlich compounded, kann der Analyst diesen Betrag einfach auf den laufenden Gewinn schlagen, um den Gewinn des nächsten Jahres zu erhalten.
+- Wächst der Umsatz um einen gegebenen Prozentsatz und wird die Nettomarge konstant gesetzt, muss die Gewinnwachstumsrate gleich der Umsatzwachstumsrate sein.
+- Im Ceteris-paribus-Modell bleibt die Wachstumsrate von Gewinn oder Umsatz relativ konstant. Das führt im Zeitablauf zu einem exponentiellen Niveau, das die meisten als nicht nachhaltig erkennen.
+- Das Wachstum einer Firma wird gewöhnlich als S-förmige Kurve beschrieben, mit Gründung und Entwicklung, Wachstum, schnellem Wachstum, Reife und Niedergang.
+- Zu wissen, wo die Firma auf dieser Kurve steht, hilft zu bestimmen, welche naiven Annahmen tragen.
+- Eine Wachstumsaktie zeigt über längere Zeit deutlich überdurchschnittliche Zuwächse bei Umsatz und Gewinn, schlägt die Wirtschaft und die meisten anderen Aktien ihrer Branche, schüttet typischerweise vernachlässigbare Dividenden aus und gibt viel für Forschung und Entwicklung aus.
+- Anhaltendes Gewinnwachstum erhöht das Dividendenpotenzial. Deshalb zahlen die Aktionäre hohe Kurs-Gewinn-Verhältnisse. Einige führende Wachstumswerte notierten zum 50-Fachen und zum 100-Fachen der laufenden Gewinne.
+- Ist die Thesaurierungsquote konstant, muss das Dividendenwachstum dem Gewinnwachstum gleichen. Bei zusätzlich konstanten Zinsen bleibt das Kurs-Gewinn-Verhältnis konstant, und das Gewinnwachstum bestimmt den Kapitalgewinnteil der Rendite.
+- Das Wachstum der CEA-Gewinne von 2015 bis 2019 liegt knapp über 7 Prozent zusammengesetzt und reicht nicht für die Einstufung als Growth-Aktie. Die Schwelle, ab der das Wachstum statt des Risikos die Multiples prägt, liegt über 10 Prozent jährlich zusammengesetzt für mindestens zehn Jahre.
+- Bei reiner Eigenfinanzierung aus Thesaurierung ist das Gewinnwachstum vor Steuern g gleich b mal r. Nach Steuern ist g gleich b mal (1 minus t) mal r. Dabei ist b die Thesaurierungsquote und r die Rendite auf die Aktiva, EBIT zu Gesamtaktiva.
+- Mit Fremdkapital ist g gleich (1 minus t) mal b mal [L mal (r minus c) plus r]. Jeder Mehrertrag der Investition über die Zinsen an die Anleihegläubiger hinaus beeinflusst die Gewinnwachstumsrate der Aktionäre.
+- Sind Steuer, Zins und Verschuldungsgrad konstant, ist g gleich b mal R, und R ist die Eigenkapitalrendite nach Steuern.
+- Der wichtigste Bestimmungsgrund von g ist die Rendite auf die investierten Aktiva. Das beste einzelne Maß der Vorsteuerrendite ist EBIT zu Gesamtaktiva und soll bei jeder Wachstumsaktie genau geprüft werden. Der zweite ist der finanzielle Hebel und der Abstand zwischen den Zahlungen an die Anleihegläubiger und der Ertragskraft. Der dritte ist die Thesaurierungsquote. Jeder thesaurierte und wieder angelegte Dollar soll sich in der Wachstumsrate zeigen.
+- Sind Ausschüttungsquote und Kurs-Gewinn-Verhältnis konstant, entspricht das Gewinnwachstum dem Wachstum des Aktienkurses, und der Kapitalgewinnteil der Rendite ist g.
+- Ein Aktiensplit ist kein Vorzeichen von Wachstum. Die Wachstumsrate von Umsatz und Gewinn bleibt dieselbe, unabhängig davon, wie viele Aktien ausstehen. Nur der Verkauf neuer Aktien, der Kapital zur Investition zuführt, kann dieses Wachstum beeinflussen.
+- Viele Firmen erhöhen nach einem Split die Ausschüttung. Wächst die Firma schnell, wäre es die bessere Politik, die Ausschüttung zu senken und in rentable Projekte zu reinvestieren.
+- Cameo soll 2015 bis 2018 ein zusammengesetztes Gewinnwachstum je Aktie von 50 Prozent pro Jahr erreichen. Der Analyst erwartet, dass die Rate nach 2018 dieses Tempo nicht hält, und setzt das Multiple 2018 deshalb auf etwa das 20-Fache.
+- Wachstumsfirmen zahlen typischerweise vernachlässigbare Dividenden, weil die Einbehaltung und Reinvestition in Anlagen und Ausrüstung den Aktionären mehr nützt; sie suchen aggressiv nach neuen profitablen Gelegenheiten und geben typischerweise viel für Forschung und Entwicklung aus.
+- Viele Wachstumsaktien sind zugleich Blue Chips; Apple und Microsoft werden als Beispiele genannt.
+- Bei anhaltendem Gewinnwachstum über lange Zeit steigt das Dividendenpotenzial, und Aktionäre zahlen hohe Kurs-Gewinn-Verhältnisse; manche führenden Wachstumstitel wurden zum 50-Fachen und sogar zum 100-Fachen der laufenden Gewinne gehandelt.
+- Wer diese Preise zahlt, kauft einen wachsenden erwarteten künftigen Dividendenstrom; die Kurssteigerung folgt aus der verbesserten Fähigkeit, Dividenden zu zahlen, und entsteht auch dann, wenn jahrelang keine Dividende fließt und eine größere Dividende erst gezahlt wird, wenn die Wachstumsrate sinkt.
+- Behält eine Firma Gewinne für die Reinvestition in profitable Projekte ein, verbessert sie den langfristigen Gewinnstrom und die langfristige Dividendenfähigkeit, und diese Verbesserung soll sich im Aktienkurs niederschlagen.
+- Soweit fusionierte Firmen so zusammenwirken, dass sie tun können, was keine allein konnte, der Synergismus oder der Effekt 2 plus 2 gleich 5, kann die Fusion gerechtfertigt sein und der Aktienkurs steigen.
+- Die Fusion von Firmen in völlig verschiedenen Geschäftsfeldern ohne anschließende Wechselwirkung schafft kein reales Wachstum, auch wenn Wachstum zu entstehen scheint.
+- Die Wachstumsprojektionen von AFS ließen sich nur durch eine große Übernahme oder durch internes Wachstum über steigende Marktanteile tragen. Das Unternehmen wählte die Übernahme eines großen Wettbewerbers für 1 Milliarde Dollar.
+- AFS ist kein Wachstumsgeschäft, auch wenn die Sterberate steigen sollte, sobald die nach dem Zweiten Weltkrieg geborenen Babyboomer altern. Weitere Übernahmeziele können trotzdem bleiben.
 
 ## Funktionsweise
 
@@ -429,9 +458,14 @@ aktualisiert: 2026-12-01
 - Zu hohe Risikovorsorge unterzeichnet Eigenkapitalrendite und Thesaurierung. Weil das erwartete Wachstum ihr Produkt ist, sinkt der Eigenkapitalwert. Anlagebeschränkungen der Regulierung können die Eigenkapitalrendite auf Dauer niedrig halten und das Wachstumswertpotenzial begrenzen.
 - Große Überrenditen ziehen Wettbewerb an und laufen aus. Die Prognose des Gewinnwachstums nach der Hochwachstumsphase soll dieses Auslaufen abbilden, bis die Eigenkapitalrendite auf die Eigenkapitalkosten fällt und kein zusätzlicher Wert mehr entsteht.
 - Bei Tesla wird vom vorgestellten Erfolgsumsatz rückwärts gerechnet, nicht von einer jedes Jahr frei gesetzten Rate. Zwei Prinzipien: Das frühe Wachstum knüpft an die jüngste Vergangenheit an, und die Rate soll sinken, wenn die Umsätze größer werden. Entscheidend sind Anfangs- und Endumsatz, nicht die Raten Jahr für Jahr. Die Bewertung reagiert stark auf Erstere und schwächer auf Letztere.
+- Die hergeleitete Wachstumsrate der Gewinne der verschuldeten Firma ist g gleich (1 minus t) mal b mal [L mal (r minus c) plus r]. Sie entsteht, wenn thesauriert wird und Anleihen verkauft werden, um ein optimales Verhältnis von Schulden zu Eigenkapital zu halten.
+- b ist 1 minus Dividende durch Gewinn. Aktienverkäufe werden in der Herleitung ignoriert. Das Wachstum der Aktiva hängt an der Thesaurierungsquote und an der Beziehung von Schulden zu Eigenkapital.
 
 ## Voraussetzungen
 
+- Die Formel g gleich b mal (1 minus t) mal r setzt voraus, dass die Firma sich vollständig aus thesaurierten Gewinnen finanziert und dass Steuersatz und Investitionsrendite konstant bleiben. Beides muss in der Wirklichkeit nicht gelten, ist aber nicht von großer Bedeutung.
+- Auch die Formel mit Schulden unterstellt konstante Steuer und konstante Investitionsrendite. Sinkende Steuersätze verbessern die Gewinnwachstumsraten. Bessere Kostenkontrolle, also Margen, oder bessere Umsatz-Aktiva-Beziehungen, also Umschläge, können höhere Wachstumsraten bringen.
+- Vorhandene Quoten EBIT zu Gesamtaktiva dürfen die Investitionsrendite nur vertreten, wenn das Verhältnis auch künftig gelten soll. Sonst sind erwartete Pro-forma-Quoten zu verwenden.
 
 ## Anwendung im Trading
 
@@ -470,6 +504,7 @@ aktualisiert: 2026-12-01
 - Die Geschwindigkeit des Verlusts hängt von der Art des Vorteils ab. Ein Markenname bei Konsumgütern ist schwerer zu überwinden und erzeugt länger Wachstum. Ein First-Mover-Vorteil erodiert viel schneller.
 - Kompetenteres Management kann den Verlust des Vorteils verlangsamen, nicht aufhalten. Es sucht neue Märkte, in denen der bestehende Vorteil ausgenutzt wird, und versucht, neue Quellen eines Vorteils zu finden.
 - Je höher die Barrieren für den Eintritt in das Geschäft der Firma, durch Kapitalbedarf oder durch technische Faktoren, desto langsamer geht der Wettbewerbsvorteil verloren.
+- Werden Quotenwerte angenommen, soll der Analyst sicher sein, dass die Annahmen nicht intern widersprüchlich sind.
 
 ## Risiken und Grenzen
 
@@ -483,6 +518,9 @@ aktualisiert: 2026-12-01
 - Bei langfristigen operativen, strategischen oder finanziellen Problemen überbewertet ein ersetzter Normalgewinn die Firma. Droht der Ausfall, bleiben das Optionspreismodell bei hohem Hebel oder der Liquidationswert. Ist die Firma angeschlagen, aber nicht insolvenznah, werden die Margen über die Zeit angehoben.
 - Junge Start-ups weisen früh negative Gewinne aus, weil sie Ideen in kommerzielle Produkte verwandeln. Die Bewertung verbindet hohes Umsatzwachstum mit sich verbessernden operativen Margen.
 - Kleine Änderungen von Umsatz oder Aufwand erzeugen weit größere prozentuale Gewinnänderungen. Was schiefgehen kann, ist zahlreicher als das, was gut gehen kann. Unsicherheit zu beherrschen liegt in der Regel jenseits der Fähigkeit des Managements und sollte von Anlegern nicht erwartet werden.
+- Eine Prognose des Ergebnisses braucht neben dem Umsatz Schätzungen künftiger Margen und Aufwandquoten, gegebenenfalls auch Eventualposten. Abbildung 5.5 zu den SCI-Margen 1980 bis 2010 zeigt, dass die naive Annahme ziemlich stabiler Margen als Basis eines einfachen Modells wenig hilfreich sein kann.
+- Über die stochastische Technik lässt sich eine recht anspruchsvolle Prognose von EBITDA oder Gewinn erstellen, die stärker an der Realität hängt als der naive Ansatz und ohne allzu viel zusätzlichen Aufwand erreichbar ist.
+- Wandelanleihen, Optionsscheine oder anderes Funny Money können die scheinbare Wachstumsrate noch spektakulärer machen. Rein finanzielle Transaktionen sind mit Misstrauen zu betrachten, sofern keine klaren realen ökonomischen Vorteile entstehen.
 
 ## Beispiele
 
@@ -616,6 +654,29 @@ aktualisiert: 2026-12-01
 - Buffett im Berkshire-Hathaway-Geschäftsbericht 1982, S. 5: Für den Anleger kann ein zu hoher Kaufpreis für die Aktie eines ausgezeichneten Unternehmens die Wirkungen eines folgenden Jahrzehnts günstiger Geschäftsentwicklung zunichtemachen.
 - Eine Brauerei kann mehr Bier erwarten, wenn die Bevölkerung im Trinkalter wächst, und zusätzlich mehr Bier je Kopf anstreben. Budweiser hofft, den Marktanteil gegenüber Miller zu steigern. Die Branche möchte Whiskeytrinker zu Biertrinkern machen oder Abstinente mit alkoholfreiem Bier erreichen und die Preise soweit erhöhen, wie das den Gewinn steigert.
 - Southland Corporation und Interco verfehlten 1990 eigene Prognosen von wenigen Jahren zuvor um mehr als 50 Prozent.
+- Bei Recensement wuchsen die Gewinne um 40 Prozent jährlich. Der Gewinn 2014 ist 0,09 mal 500.000 Dollar gleich 45.000 Dollar. Die Fortschreibung setzt 0,4 mal 45.000 gleich 18.000 und den Gewinn 2015 auf 63.000 Dollar.
+- Die Pro-forma-Rechnung weist einen Jahresüberschuss von 58.250 Dollar aus. Die anschließende Wachstumsrechnung verwendet (58.500 minus 45.000) geteilt durch 45.000 gleich 30 Prozent und damit eine niedrigere Rate als die naiven 40 Prozent.
+- Bei Polaroid fiel das Wachstum gegenüber dem Vorjahr von 30 Prozent in den frühen 1960er Jahren auf negatives Wachstum vor der Insolvenz 2001. Die Umsätze 1962 bis 2000 wirken wie der lineare Abschnitt der Lebenszykluskurve. Entwicklung, Einführung und schnelles Wachstum der prägenden Produkte lagen etwa 1948 bis 1980.
+- Intel zeigt von 1972 bis 2012 Entwicklung, Einführung, schnelles Wachstum und Reife. Eine naive Fortschreibung des durchschnittlichen Wachstums von 20 Prozent kann in der nahen Zukunft tragen, solange das Wachstum in der Reife anhält.
+- Apple zeigt von der Börseneinführung 1980 bis Mitte der 1990er Jahre Einführung und schnelles Wachstum, danach eine scheinbare Reife. Die Wachstumsraten waren 1996 bis 1998 negativ. Der exponentielle Umsatzgipfel von 1995 wird vom Aufschwung nach den frühen 2000er Jahren weit übertroffen.
+- Bei Boheme wird unterstellt, der Umsatz steige nach dem bisherigen Muster um 100 Prozent, die EBIT-Marge bleibe etwa auf dem Stand von 2014, und Schuldenstand sowie Steuersatz bleiben konstant.
+- Der Gewinn je Stammaktie von Boheme betrug 0,16 Dollar im Jahr 2012 und 0,40 Dollar im Jahr 2013.
+- Boheme zahlte 2012 und 2013 keine Dividende und schüttete 2014 ein Drittel des Gewinns aus. Die Bardividende je Aktie soll 2015 verdoppelt werden.
+- Das Kurs-Gewinn-Verhältnis von Boheme lag 2012 und 2013 im Schnitt beim 20-Fachen. Am 2. Januar 2015 kostete die Aktie 15 Dollar.
+- Wachstumsfirmen thesaurieren, weil sie den Aktionären mehr nützen, wenn sie in Anlagen reinvestieren. Auch wenn jahrelang keine Dividende fließt, steigt der Kurs, weil die Firma eine größere Dividende zahlen könnte und sie zahlt, sobald die Wachstumsrate sinkt. Apple und Microsoft sind Beispiele für Wachstumsaktien, die zugleich Blue Chips sind.
+- International hat eine Vorsteuerrendite auf die Aktiva von 0,25 und einen Steuersatz von 50 Prozent. Ohne Thesaurierung ist g gleich 0, die Aktiva wachsen nicht, der Umsatz steigt nicht, und der Gewinn bleibt gleich. Bei 40 Prozent Thesaurierung wachsen die Aktiva um 50.000 auf 1.050.000 Dollar, der Gewinn nach Steuern von 125.000 auf 131.250 Dollar, also um 5 Prozent. Volle Thesaurierung ergibt 12,5 Prozent.
+- Mit L gleich 1, b gleich 0,4, r gleich 0,25 und c gleich 6 Prozent beträgt das Wachstum 8,8 Prozent, davon 5,0 Punkte aus dem Eigenkapital und 3,8 aus den Schulden.
+- Ist r gleich 0,05 und c gleich 0,08, sinkt das Wachstum bei voller Thesaurierung von 2,5 Prozent ohne Schulden auf 1,0 Prozent, wenn die Hälfte mit Anleihen finanziert wird.
+- MTV zeigt ohne operative Änderung einen Anstieg des Gewinns je Aktie von 6,00 auf 7,04 Dollar, also 17,3 Prozent, und mit einer zweiten gleich gebauten Fusion auf 8,01 Dollar, also 13,8 Prozent. Damit die scheinbare Rate nicht fällt, braucht die Firma immer größere Partner, und der Markt muss Gewinnen immer schlechterer Qualität ein konstantes Kurs-Gewinn-Verhältnis geben.
+- Equatoroid ist eine vor allem aus einbehaltenen Gewinnen finanzierte Wachstumsfirma, zahlt 50 Prozent Steuern auf die Gewinne, verdient 25 Prozent auf die Asset-Investition und behält 80 Prozent der Gewinne ein.
+- Equatoroid hält zusätzlich ein Verhältnis von Schulden zu Eigenkapital von 0,4 und zahlt den Anleihegläubigern 6 Prozent.
+- Die Anleger erwarten bei Jiminex auf lange Sicht jährliche Gewinnsteigerungen von etwa 10 Prozent; verkauft die Firma 1 Million neue Aktien zum aktuellen Kurs, hebt das aufgenommene Kapital die Gewinnwachstumsrate nach Ansicht eines Analysten auf 12,5 Prozent, sofern der Markt dieselbe geforderte Rendite weiter akzeptiert.
+- Eine Aktie mit 4 Dollar Gewinn je Aktie soll diesen Gewinn um 10 Prozent jährlich zusammengesetzt wachsen lassen; die Dividende von 1 Dollar soll nach zwei Jahren auf 1,20 Dollar und im fünften Jahr auf 1,50 Dollar steigen.
+- Der Kurs der Old Conservative National Bank ist mit derselben Rate gestiegen wie die langfristigen Gewinne, etwa 2 Prozent pro Jahr, und die Aktie notiert bei 20 Dollar.
+- Bei Dynamic Sinculator wurden 16.000.000 Dollar einbehalten, bei 20.000.000 Dollar Jahresüberschuss und 4.000.000 Dollar Dividende; Gewinnwachstum, Kurswachstum, Assetwachstum und Umsatzwachstum sind bei konstantem Total Asset Turnover und konstanten Relationen zu bestimmen.
+- Der Analyst erwartet 2014 ein Umsatzwachstum von 14 Prozent auf 7.846 Millionen Dollar und einen Anstieg des Gewinns je Aktie um etwa 25 Prozent von 8,57 auf 10,75 Dollar.
+- Die Fortschreibung setzt die Umsätze auf 8.945, 10.197, 11.625 und 13.253 Millionen Dollar für 2015 bis 2018. FFS selbst wird ohne Wachstum im stationären Zustand angesetzt.
+- Der Gewinnbeitrag der einen Übernahme hebt das EPS nur um knapp über 5 Prozent. Das prognostizierte EPS von 10,75 Dollar verlangte zusätzlich organisches Wachstum und weitere Übernahmen.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -623,6 +684,7 @@ aktualisiert: 2026-12-01
 - Crichfield, Dyckman und Lakonishok (1978) am Earnings Forecaster von Standard & Poor’s, der Prognosen von mehr als 50 Häusern bündelt: Zeitreihenmodelle schlagen die Analysten von April bis August, die Analysten schlagen die Zeitreihen von September bis Januar. Die Autoren vermuten mehr firmenspezifische Information in der zweiten Jahreshälfte.
 - O’Brien (1988) vergleicht den I/B/E/S-Konsens mit Zeitreihen: die Analysten sind ein und zwei Quartale voraus besser, drei Quartale gleichauf und vier Quartale schlechter. Der Vorteil aus firmenspezifischer Information verfällt mit dem Horizont.
 - Für drei oder fünf Jahre gibt es wenig Belege, dass Analysten überlegen sind. Cragg und Malkiel (1968) fanden die Langfristprognosen von fünf Investmenthäusern 1962 und 1963 gegenüber dem Wachstum der folgenden drei Jahre schwach. Vander Weide und Carleton (1988) halten die I/B/E/S-Konsensprognose des Fünfjahreswachstums historischen Maßen für überlegen. Der Vorsprung bei langen Horizonten ist überraschend klein, und vergangene Raten prägen die Analystenprognosen stark.
+- Givoly und Lakonishok (1984) zeigen die Überlegenheit der Schätzungen des Value Line Investment Survey gegenüber anspruchsvollen Zeitreihenmodellen.
 
 ## Eigene Erkenntnisse
 

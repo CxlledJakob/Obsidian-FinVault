@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Asset Turnover
@@ -104,6 +104,21 @@ aktualisiert: 2026-11-29
 - Ein höheres Sales-to-Capital-Verhältnis senkt den Reinvestitionsbedarf und hebt den Cashflow. Zugleich steigt die künftige Kapitalrendite. Übersteigt sie die Kapitalkosten deutlich, treten neue Wettbewerber ein, und operative Margen sowie Umsatzwachstum werden schwerer haltbar.
 - Wertvollere Markennamen erlauben entweder höhere Preise als die Konkurrenz für dieselben Produkte, also höhere Margen, oder mehr Absatz zum gleichen Preis, also höhere Turnover Ratios. Solche Firmen haben gewöhnlich höhere Kapitalrenditen und einen höheren Wert als die Wettbewerber der Branche.
 - Ein Kostenvorteil wirkt auf zwei Wegen auf den Wert: gleicher Preis bei deutlich höherer operativer Marge, oder niedrigere Preise bei deutlich höherem Capital Turnover. Der Nettoeffekt höherer Margen oder höherer Umschlagshäufigkeit hebt die Kapitalrendite und darüber das erwartete Wachstum.
+- Der Total Asset Turnover ist der Nettoumsatz geteilt durch die Gesamtaktiva und misst die Fähigkeit des investierten Kapitals, Roherlös zu erzeugen.
+- Hohe Gewinnmargen genügen nicht. Die Firma kann unprofitabel bleiben, wenn eine große Vermögensinvestition nur ein geringes Umsatzvolumen erzeugt.
+- Die Ertragskraft der Gesamtinvestition ist das Produkt aus der EBIT-Quote und dem Total Asset Turnover. Die Rendite auf die Investition hängt zugleich davon ab, billig zu produzieren, also von den Margen, und in Menge zu verkaufen, also vom Umschlag.
+- Umschlagskennzahlen bilden neben den Liquiditätskennzahlen auch die Liquidität ab. Besonders die Working-Capital-Quoten geben Hinweise auf den Cash-Zyklus, also darauf, Forderungen und Vorräte in Kasse zu verwandeln.
+- Bei American Funeral Supplies beträgt der Total Asset Turnover 2013 1,66, aus 6.883 geteilt durch 4.136 Millionen Dollar. Die Reihe lautet 1,43 (2010), 1,47 (2011), 1,64 (2012) und 1,66 (2013).
+- Lebensmittelläden arbeiten oft mit Margen unter 3 Prozent und werden profitabel, indem sie das Lager viele Male im Jahr umschlagen. Stahl, Autohersteller und derzeit auch Eisenbahnen haben hohe Margen und brauchen dafür eine sehr hohe Vermögensbasis. Einzelhändler und kleinere Hersteller verbinden niedrige Margen mit mehrfachem Umschlag der Vermögensbasis.
+- AFS verbindet recht starke Gewinnquoten mit fast ebenso starkem Asset Turnover und kann recht hohe Preise auf einer relativ kleinen Vermögensbasis durchsetzen. Die Umschlagbeziehungen sind recht stabil und sollen mit vergleichbaren Geschäften verglichen werden.
+- Der Gesamtvermögensumschlag von American Funeral Supplies lag 2010 bis 2013 bei 1,43, 1,47, 1,64 und 1,66.
+- Die Umschlagskennzahlen zeigen recht stabile Beziehungen und sind mit ähnlichen Geschäften zu vergleichen, um zu sehen, ob je Dollar investierten Vermögens mehr, weniger oder ähnlich viel Umsatz erzeugt wird.
+- Die starken Renditen auf die Investition entstehen aus recht starken Gewinnquoten zusammen mit fast ebenso starken Vermögensumschlägen: Die Firma kann recht hohe Preise auf einer verhältnismäßig kleinen Vermögensbasis durchsetzen.
+- Viele Geschäfte haben hohe Gewinnmargen, brauchen dafür aber eine sehr hohe Vermögensbasis; andere haben niedrige Margen und verdienen trotzdem gut, indem sie die Vermögensbasis mehrmals im Jahr umschlagen.
+- Der Working-Capital-Umschlag ist 2010 nicht anwendbar, weil das Net Working Capital negativ ist; 2011 bis 2013 beträgt er 21,30, 5,48 und 3,65.
+- Der Fixed Asset Turnover von CEA beträgt 2010 bis 2014 0,59, 0,65, 0,69, 0,57 und 0,61. Der Durchschnitt ist 0,62, und daraus folgt, dass ein zusätzlicher Umsatzdollar etwa 1,61 Dollar zusätzliche Sachanlagen erfordert, weil 1,00 geteilt durch 1,61 gleich 0,62 ist.
+- Je 1,61 Dollar gekaufter Sachanlagen ist der Jahresumsatz historisch um etwa 1,00 Dollar gestiegen. Die Schätzung ist grob und setzt voraus, dass die langfristige Beziehung zwischen Sachanlagen und Umsatz konstant bleibt.
+- Solange die Anlage abgeschrieben wird und der Umsatz steigt, nimmt der Fixed Asset Turnover zu. Wird die Anlage schneller aufgebaut als der Umsatz, fällt er.
 
 ## Funktionsweise
 
@@ -172,6 +187,14 @@ aktualisiert: 2026-11-29
 - Coca-Cola setzt 2010 je Dollar investierten Kapitals 1,11 Dollar Umsatz um, der Generikahersteller Cott 2,88. Generische Hochvolumenanbieter können mehr Umsatz je Kapitaldollar erzeugen.
 - Verliert Coca-Cola die Marke und übernimmt Cotts Marge und Cotts Umsatz-Kapital-Verhältnis, fällt die Kapitalrendite von 16,00 auf 9,49 Prozent, das Verhältnis Enterprise Value zu Umsatz von 3,51 auf 1,22 und der Unternehmenswert von 123.199 auf 42.968 Millionen Dollar.
 - Sunmask hat einen Nachsteuer-Betriebsgewinn von 300 Millionen Dollar auf 10 Milliarden Umsatz und ein Capital-Turnover-Verhältnis, Umsatz zum Buchwert des Kapitals, von 2,5. Die Firma reinvestiert 60 Prozent des Nachsteuer-Betriebsgewinns und ist voll eigenfinanziert bei 10 Prozent Kapitalkosten. Die betrachtete Änderung hebt die operative Marge von 3 auf 5 Prozent bei unverändertem Capital Turnover, senkt die Reinvestitionsquote auf 40 Prozent und die Kapitalkosten auf 9 Prozent am optimalen Verschuldungsgrad.
+- Der Umsatz von CEA soll von 120 Millionen Dollar 2014 auf 127,62 Millionen 2018 steigen. Für eine ähnlich große Ausweitung von 2019 bis 2023 ist 2018 eine Ausgabe von 1,61 mal 7,62 Millionen gleich 12,27 Millionen Dollar nötig.
+- Die Kapazität aus den Zugängen von 2013 ist voraussichtlich etwa 2018 ausgelastet. Weitere Umsatzverbesserungen hängen dann von größerer Kapazität ab.
+- Cameo unterstellt ohne Emission einen konstanten Asset Turnover von 2 für jedes Jahr: Umsatz zu Aktiva 100 zu 50 Millionen 2015, 120 zu 60 Millionen 2016, 150 zu 75 Millionen 2017 und 200 zu 100 Millionen 2018.
+- Nach der Emission und der sofortigen Erweiterung projiziert der Analyst einen Asset Turnover von 1,8 im Jahr 2015 und 2016, 1,9 im Jahr 2017 und 2,0 im Jahr 2018, weil die Firma eine Weile Überkapazität hat.
+- Die Aktiva wachsen ohne Emission nur um die thesaurierten Gewinne: 50 Millionen 2015, plus 10 Millionen auf 60 Millionen 2016, plus 15 Millionen auf 75 Millionen 2017, plus 25 Millionen auf 100 Millionen 2018.
+- Der Total Asset Turnover von Winstone betrug 2010 das 2,1-Fache und 2011 wie 2012 das 2,0-Fache; der Branchendurchschnitt 2014 liegt beim 2,0-Fachen.
+- Für die projizierten starken Umsatzsteigerungen muss die Assetbasis wachsen, über größere Forderungen und Vorräte und Zugänge zum Anlagevermögen, und der Analyst erwartet einen stetigen Asset Turnover von etwa 2,0.
+- Die Proforma setzt die Gesamtaktiva mit 0,5 mal dem Umsatz an; für 2015 stehen darin Umsatz 23.000 und Gesamtaktiva 11.500, in der Beschriftung in Millionen.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Wettbewerbsvorteil
@@ -244,6 +244,9 @@ aktualisiert: 2026-12-01
 - Der Wert einer Firma mit einem Modenprodukt hängt von der Profitabilität, dem Produktlebenszyklus, den Wettbewerbsschranken und der Fähigkeit ab, den aktuellen Erfolg zu wiederholen.
 - Anleger sind oft zu optimistisch über die Dauer eines Trends, den erreichten Marktanteil und die Gewinnspannen. Der Markt schreibt einem Cabbage-Patch-Konzept häufig ein Coca-Cola-Multiple zu.
 - Eine Mode wird gefährlich, wenn die Kurse von den konservativ bewerteten Werten der Geschäfte nicht getragen werden. Mode und echten Trend zu unterscheiden ist nicht leicht, weil viele Moden in echten Trends beginnen.
+- Hinter den starken Renditen von American Funeral Supplies steht der Hinweis, dass die Firma relativ wenige Wettbewerber haben kann und diese weniger effiziente Kostenstrukturen haben können. Sie kann recht hohe Preise auf einer relativ kleinen Vermögensbasis durchsetzen. Nicht viele Firmen sind so gestellt.
+- Anlagevermögen zu Gesamtaktiva beträgt bei AFS 2013 nur 0,02, aus 88 geteilt durch 4.136 Millionen Dollar. Die Reihe lautet 0,03, 0,02, 0,02 und 0,02. Sachanlagen sind vor allem Büroausstattung und Fahrzeuge, dazu wenig Fertigungsequipment für Grabzeichen.
+- Stahl, Autohersteller und derzeit Eisenbahnen erzielen hohe Margen nur auf einer sehr hohen Vermögensbasis. Einzelhändler und kleinere Hersteller haben niedrige Margen und verdienen, indem sie die Vermögensbasis mehrmals im Jahr umschlagen. Lebensmittelläden liegen oft unter 3 Prozent Marge und schlagen das Lager viele Male um.
 
 ## Funktionsweise
 

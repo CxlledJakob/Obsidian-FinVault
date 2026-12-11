@@ -193,6 +193,18 @@ aktualisiert: 2026-12-11
 - Dieselbe Empfehlung nennt eine zweite Variante dieser beiden annualisierten Since-Inception-Renditen, die nur realisierte Cashflows verwendet und unrealisierte Gewinne ausschließt.
 - Im Sample 3 beruht der Terminal Value der annualisierten zeitgewichteten Rendite seit Auflage auf dem Ending Market Value der Nettoaktiva des Composites. Der Since-Inception-IRR verwendet Einlagen und Ausschüttungen seit dem 1. Januar 1995 und einen Terminal Value gleich dem Ending Market Value der Nettoaktiva zum 31. Dezember 2004. Gerechnet wird mit monatlichen Cashflows.
 - Die Immobilienbewertungen im Sample 3 wenden Marktdiskontsätze auf künftige ungehebelte Free Cashflows und auf kapitalisierte Terminal Values über die erwartete Haltedauer jeder Immobilie an.
+- Geht ein konstanter Einkommensstrom unendlich weiter, wird der Barwert unter stetiger Abzinsung zu Betrag durch Satz. Diese Kapitalisierung bewertet eine ewige Anleihe, die einen konstanten Kupon für immer verspricht.
+- In der Cashflow-Prognose werden die nahen Jahre detailliert geschätzt und die späteren Jahre mit dieser Kapitalisierung modelliert, unter Verwendung einer ökonomischen Wachstumsrate für die Ewigkeit.
+- Für eine Firma mit einigermaßen konstanter Dividende reicht Betrag durch Satz. Bei einer Wachstumsaktie, deren Dividende über die Zeit steigt, ist die Annahme eines konstanten Stroms verletzt und die Gleichung unpassend.
+- Bei endlichem Horizont, konstantem Strom und konstantem Satz ist der stetige Barwert Betrag durch Satz mal (1 minus e hoch minus (Satz mal n)). Der unendliche Fall ist der Grenzwert, wenn n gegen unendlich geht.
+- Der Endwert einer Anlage ist historisch leicht beobachtbar. Einen künftigen Endwert zu bestimmen ist das Kernproblem der Investmentanalyse. Der terminale Bruttorenditefaktor ist Endwert durch Anfangswert und hängt nicht davon ab, ob die Preise monatlich, jährlich, täglich oder sporadisch vorliegen, solange Anfang und Ende erfasst sind.
+- Der Endkurs Pn ist die beste Schätzung des Barwerts der Dividenden ab t gleich n plus 1. Setzt man ihn in die Haltedauerformel ein, entsteht wieder das unendliche Dividendenmodell.
+- Für den Endkurs wird das Kurs-Gewinn-Verhältnis des letzten Haltedauerjahres prognostiziert. Der erwartete Kurs ist dieses Multiple mal dem prognostizierten Gewinn je Aktie des Endjahres, und in der Bewertung steht dieser Betrag geteilt durch (1 plus i) hoch n.
+- Bei Wachstumsaktien ist der Endkurs durch den Dividendenstrom nach dem Horizont bestimmt. Der Dividendenstrom innerhalb des Horizonts ist oft vernachlässigbar oder null.
+- Bei zyklischen Aktien ist die Endkursprognose schwieriger als bei Income-Aktien, weil neben Zinsniveau und Unternehmensrisiko weitere Faktoren zählen, und das Multiple fällt im sehr guten Jahr eher und steigt im schlechten eher.
+- Bei Blue Chips sind die Probleme der Endkursbestimmung weniger schwer, weil selbst zyklische Blue Chips keine weiten Bewegungen des ausgewiesenen Gewinns je Aktie haben.
+- Für eine Aktie mit konstanter jährlicher Dividende ist der Barwert nach Gleichung (2.13) PV = D/i.
+- Der Free Cashflow von FFS wird ohne eigenen Prognosezeitraum als ewige, wachstumslose Rente bewertet, PV = FCF/WACC, weil die Zahlungen jedes Jahr gleich sind und sich Abschreibung und Investition im stationären Zustand aufheben.
 
 ## Funktionsweise
 
@@ -350,6 +362,11 @@ aktualisiert: 2026-12-11
 - Lululemon: der Endwert ist der Nachsteuer-Betriebsgewinn des Jahres 10 mal (1 plus Wachstum) mal (1 minus Reinvestitionsquote), geteilt durch (Kapitalkosten minus Wachstum), also 363.228 mal 1,03 mal (1 minus 0,30) geteilt durch (0,078 minus 0,03), im Text 5.455.994 Tausend, bei 7,80 Prozent Kapitalkosten und 3 Prozent Wachstum.
 - Lululemon: der Endwert ist 363.228 mal 1,03 mal (1 minus 0,30) geteilt durch (0,078 minus 0,03), also 5.455.994 Tausend. Zusammen mit dem Barwert der Wachstums-Cashflows von 789,123 Millionen, der Endwert diskontiert mit dem Faktor 2,5228, ergibt das einen Wert der operativen Anlagen von 2.951.809 Tausend.
 - Das aus der ewigen Rendite imputierte Kapital am Beginn des Endjahres ist 3.741.253 Tausend, das fortgeschriebene Discounted-Cashflow-Kapital nur 1.412.696 Tausend. Die Differenz von 2.328.557 hat einen Barwert von 923.010 Tausend. Der Barwert des EVA nach Jahr 10 ist 1.714.741 Tausend, gerechnet als Nachsteuer-Betriebsgewinn mal 1,03 minus imputiertes Kapital mal 0,078, geteilt durch (0,078 minus 0,03).
+- Bei Grand Union Power ist der erwartete Kurs in fünf Jahren 2 Dollar geteilt durch 0,08, also 25 Dollar, wenn die Aktie dann 8 Prozent rentieren soll.
+- Bei CEA ergibt ein Multiple von 20 auf 9,97 Dollar Gewinn je Aktie 2019 einen Endkurs von 199,40 Dollar.
+- Im Beispiel Alpha, Beta und Gamma ist der Kurs zu Beginn des vierten Jahres und danach 10 Dollar, weil ab dann jeder dauerhaft 1 Dollar Dividende zahlt und die Anleger 10 Prozent verlangen.
+- Beim Zehnfachen des für 2018 prognostizierten Gewinns von 18,32 Dollar ist der Verkaufskurs nach fünf Jahren 183,20 Dollar. Bei 20 Prozent beträgt sein Barwert 73,65 Dollar und damit den größten Teil des heutigen Kurses von 84,23 Dollar.
+- 99 Millionen Dollar Free Cashflow geteilt durch einen WACC von 0,09 ergeben 1,1 Milliarden Dollar Barwert für FFS.
 
 ## Unterschiedliche Quellenpositionen
 

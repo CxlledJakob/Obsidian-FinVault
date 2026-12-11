@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Positionskorrelation
@@ -30,6 +30,8 @@ aktualisiert: 2026-12-01
 - Schon zehn bis fünfzehn verschiedene Positionen genügen gewöhnlich, um das Portfoliorisiko auf ein akzeptables Niveau zu senken.
 - Das gemeinsame Marktrisiko der Positionen lässt sich nicht wegdiversifizieren, aber durch den Verkauf von Index-Futures begrenzen; danach bleibt die relative Performance der eigenen Bestände gegenüber dem Markt.
 - Insolvente Schuldtitel schwanken eher mit dem Fortschritt der Reorganisation als mit dem Gesamtmarkt und damit eher miteinander entlang dieses Verfahrens als mit den Aktien- und Anleiheindizes.
+- Die Varianz eines Portfolios aus zwei Positionen mit Anteilen α ist αy² σy² + αx² σx² + 2 αy αx ρxy σy σx. Die Korrelation der Positionen bestimmt den gemeinsamen Term.
+- In Kovarianzform ist das αy² V(Y) + αx² V(X) + 2 αy αx Cov(Y, X).
 
 ## Funktionsweise
 
@@ -52,6 +54,8 @@ aktualisiert: 2026-12-01
 - Im BARRA-Modell mit drei Branchenfaktoren ist die modellierte Korrelation innerhalb der Branche höher als die Stichprobenkorrelation. Caterpillar und Procter & Gamble korrelieren in der Stichprobe mit 0,1 und im angepassten Modell mit 0,6.
 - Die zweite Hauptkomponente der fünf Monatsrenditen von IBM, Hewlett-Packard, Intel, J.P. Morgan Chase und Bank of America trennt die Technologiewerte von den Finanzwerten und wird als Branchenkomponente gelesen. Die erste ist eine ungefähr gleich gewichtete Marktkomponente.
 - Der Kauf der nachrangigen Anleihen der Bank of New England und der gleich große Leerverkauf der Aktie stellt die beiden Positionen gegeneinander: Bei Insolvenz wird die Aktie wertlos und gleicht den Anleiheverlust mindestens aus, bei einer überraschenden Erholung steigt die Anleihe prozentual voraussichtlich stärker, und bei einem Tausch in Aktien würde die Aktie durch die Verwässerung fallen, während die Anleihe von der Tauschprämie profitierte.
+- Bei den Aktien X und Y erzwingt die Rechnung mit nur zwei Marktzuständen je Position eine Korrelation von 1. Die gemeinsame Varianz ist 9.000.000 + 250.000 + 2 mal 1.500.000 = 12.250.000, der Kovarianzterm geht also voll ein.
+- Dieselbe Streuung auf beide Positionen senkt die Varianz gegenüber einem verdoppelten Einsatz nur in X, 36.000.000, und senkt zugleich den erwarteten Gewinn von 2.000 auf 1.500 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

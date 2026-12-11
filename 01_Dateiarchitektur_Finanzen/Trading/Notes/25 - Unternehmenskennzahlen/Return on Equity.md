@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Return on Equity
@@ -183,6 +183,16 @@ aktualisiert: 2026-12-01
 - In der Fundamental-Beta-Regression vom Januar 2011 auf 2.239 US-Firmen hat die Eigenkapitalrendite den Koeffizienten minus 0,04. Firmen mit höherer Eigenkapitalrendite haben niedrigere Betas.
 - Nach einer Abschreibung weist das Unternehmen in der Regel eine höhere Eigenkapitalrendite und bessere Gewinnmargen aus. Diese verbesserten Ergebnisse werden in die Zukunft projiziert und rechtfertigen eine höhere Börsenbewertung.
 - Anleger sollten die gelöschten historischen Fehler nicht als fehlerfreie Vergangenheit fortschreiben und nicht prognostizieren, kein heute profitables Geschäft werde sauer und keine schlechte Investition werde je wieder getätigt.
+- Der Nettogewinn zum Stammkapital ist der Jahresüberschuss geteilt durch das gesamte Stammkapital und misst die Nettoertragskraft des Stammkapitals.
+- Bei American Funeral Supplies beträgt diese Quote 2013 0,27, aus 857 geteilt durch 3.200 Millionen Dollar. Die Reihe lautet 0,55 (2010), 0,36 (2011), 0,34 (2012) und 0,27 (2013).
+- Das Stammkapital in den AFS-Abschlüssen ist das Capital-Stock-Konto von 20 Millionen Dollar, 100 Millionen ausgegebene nennwertlose Stammaktien, plus die Gewinnrücklagen. Ende 2013 beträgt das Eigenkapital 3.200 Millionen Dollar.
+- Die Renditekennzahlen von AFS sind hoch, weil starke Margen und ein starker Asset Turnover zusammentreffen. Alle drei Renditequoten, darunter der Nettogewinn zum Stammkapital, sind im letzten Jahr gesunken.
+- Der Nettogewinn zum Stammkapital von American Funeral Supplies fiel 2010 bis 2013 von 0,55 über 0,36 und 0,34 auf 0,27.
+- Das Eigenkapital, Kapitalstock plus einbehaltene Gewinne, stieg von 1.086 über 1.686 und 2.562 auf 3.200 Millionen Dollar, der Buchwert je Aktie von 10,86 auf 32,00 Dollar.
+- Der Rückgang aller drei Renditekennzahlen im letzten Jahr wird als ein Besorgnispunkt genannt, obwohl die Renditen auf die Investition im Vergleich zu anderen börsennotierten Firmen stark bleiben.
+- Sind Steuersatz, Zins und Debt-Equity-Verhältnis konstant, ist die Eigenkapitalrendite nach Steuern R gleich (1 minus t) mal [L mal (r minus c) plus r], und die Gewinnwachstumsrate ist g gleich b mal R.
+- Die Nettorendite der Aktionäre ist der Jahresüberschuss im Verhältnis zum Eigenkapital der Aktionäre. Sie steigt durch Fremdfinanzierung, wenn die Rendite auf die Aktiva über dem Kupon liegt, und sie fällt, wenn die Rendite auf die Aktiva unter dem Kupon liegt.
+- Bei regulierten Versorgern wird oft unterstellt, dass thesaurierte Gewinne die geforderte Eigenkapitalrendite verdienen, sodass R gleich i ist.
 
 ## Funktionsweise
 
@@ -307,6 +317,8 @@ aktualisiert: 2026-12-01
 - Die Eigenkapitalrendite von Wells Fargo betrug 2007 17,56 Prozent, 2006 20,86 Prozent, 2005 20,26 Prozent, 2004 20,35 Prozent, 2003 20,46 Prozent, 2002 19,97 Prozent und 2001 12,92 Prozent. Der Durchschnitt 2001 bis 2007 liegt bei 18,91 Prozent, die durchschnittliche Ausschüttungsquote bei 43,73 Prozent und die durchschnittliche Wachstumsrate bei 12,28 Prozent. Die Wachstumsrate 2008 betrug minus 64,73 Prozent.
 - Die offene Frage Anfang 2009 ist, ob 2008 eine Ausnahme ist und ob Gewinn, Dividende und Eigenkapitalrendite auf die normalisierten Durchschnitte 2001 bis 2007 zurückgesetzt werden.
 - Im stabilen Wachstum ist der Eigenkapitalwert gleich dem erwarteten Gewinn des nächsten Jahres mal (1 minus Wachstum geteilt durch die Eigenkapitalrendite), geteilt durch (Eigenkapitalkosten minus Wachstum). Der erwartete Gewinn ist Buchwert mal Eigenkapitalrendite. Bei schneller Normalisierung sind das 9.006,45 Millionen Dollar Gewinn auf 18,91 Prozent Rendite.
+- Bei International mit hälftiger Fremdfinanzierung, r gleich 0,25 und c gleich 6 Prozent hebt der Abstand über den Kupon das Gewinnwachstum um 3,8 Prozentpunkte zusätzlich zu 5,0 Punkten aus dem Eigenkapital.
+- Liegt r bei 0,05 und der Kupon bei 0,08, sinkt das Wachstum bei voller Thesaurierung von 2,5 Prozent ohne Schulden auf 1,0 Prozent mit hälftiger Anleihefinanzierung. Der Hebel ist dann ungünstig für die Rendite der Aktionäre.
 
 ## Unterschiedliche Quellenpositionen
 

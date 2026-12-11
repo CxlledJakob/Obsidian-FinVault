@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Lagerreichweite
@@ -30,6 +30,8 @@ aktualisiert: 2026-11-29
 - Der Index führt Days in inventory auf Seite 377.
 - Die Tage der Lagerhaltung sind 365 geteilt durch den Lagerumschlag, und dieser Umschlag ist die Herstellungskosten geteilt durch den durchschnittlichen Lagerbestand. Sie messen, wie schnell das Lager in Umsatz übergeht.
 - Die Lagertage verlängern die erforderliche Finanzierungsdauer und erhöhen damit das kurzfristige Liquiditätsrisiko.
+- Die durchschnittliche Lagerdauer ist (durchschnittlicher Lagerbestand mal 365 oder 360) geteilt durch die Umsatzkosten.
+- Bei American Funeral Supplies blieb das Lager 2013 durchschnittlich 77 Tage im Haus, gerechnet als (910 mal 365) geteilt durch 4.320 Millionen Dollar Umsatzkosten. Die Reihe lautet 76, 75, 77 und 77 Tage für 2010 bis 2013.
 
 ## Funktionsweise
 

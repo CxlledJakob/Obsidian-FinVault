@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Inflationserwartungen
@@ -42,6 +42,11 @@ aktualisiert: 2026-11-29
 - Der Realzins in diesen Beispielen ist der Nominalzins minus die erwartete Inflation. Im ersten Zeitpunkt lagen die erwartete Inflation bei 5 Prozent und der T-Bond-Satz bei 11 Prozent, im zweiten die Inflation bei 4 Prozent und der T-Bond-Satz bei 6 Prozent.
 - Das erwartete Kurs-Gewinn-Verhältnis steigt von 6,35 auf 10,65 vor allem, weil die Realzinsen fallen.
 - Das Nominalwachstum, das in das erwartete Kurs-Gewinn-Verhältnis eingeht, ist die reale Wachstumsrate plus die erwartete Inflation. In beiden Musterländern des Quervergleichs beträgt die erwartete Inflation 4 Prozent, das reale BSP-Wachstum 2 beziehungsweise 3 Prozent, das nominale Wachstum damit 6 beziehungsweise 7 Prozent.
+- Aus der These, dass hohe Zuwachsraten der Geldmenge mit hohen und nicht mit niedrigen Zinsen einhergehen, folgt, dass sich ein großer Teil der Änderung des Zinses risikoloser Papiere Inflationserwartungen zuschreiben lässt. Die empirischen Belege für diesen Zinszusammenhang sind umstritten.
+- In einer Inflation will jeder Schuldner sein, um später aus höheren Einkommen billigere Dollar zurückzuzahlen. Die Kreditgeber zögern dann, und nur immer höhere Zinsen räumen den Markt.
+- Nach monetaristischer Sicht werden die erwarteten Einjahreszinssätze an die antizipierte künftige Inflation angepasst. Die reine Erwartungshypothese bleibt dann gültig, wenn ihre übrigen Annahmen halten.
+- Falsch geschätzte künftige Inflation verändert die Erwartungen im Zeitablauf und lässt die aus Gleichung (3.22) abgeleiteten Prognosen scheitern.
+- Ständige Ausweitungen der Geldmenge können Inflationserwartungen anheizen und die Zinssätze nach oben treiben, obwohl die reichlichere Geldmenge die Wertpapierkurse zunächst nach oben und die Sätze nach unten drückt.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Preissetzungsmacht
@@ -91,6 +91,10 @@ aktualisiert: 2026-11-29
 - Wie stark das Umsatzwachstum bei einer Preiserhöhung fällt, hängt davon ab, wie elastisch die Nachfrage ist und wie wettbewerbsintensiv der Produktmarkt ist. Der Nettoeffekt bestimmt den Wert.
 - Ein rechtliches Monopol oder eine ausschließliche Lizenz ist ein gemischter Segen. Die verleihende Stelle, oft der Staat, behält meist das Recht, Preise und Margen per Regulierung zu begrenzen. Firmen können an Wert gewinnen, wenn sie das Monopol aufgeben und dafür Preisfreiheit bekommen. In der Telekommunikation ist das großteils schon geschehen, in anderen regulierten Geschäften steht es bevor. Nach der Deregulierung gewinnen die Firmen, die Wettbewerbsvorteile behalten, auf Kosten der anderen.
 - Firmen mit Kostenvorteil können denselben Preis wie die Konkurrenz verlangen und eine deutlich höhere operative Marge haben, oder niedrigere Preise verlangen und ein deutlich höheres Capital Turnover haben.
+- Die wirtschaftliche Lage von American Funeral Supplies erlaubt recht hohe Preise und damit starke Gewinnmargen auf einer relativ kleinen Vermögensbasis. Nicht viele Firmen sind so gestellt.
+- Hinter dieser Lage steht der Hinweis, dass AFS relativ wenige Wettbewerber haben kann und diese weniger effiziente Kostenstrukturen haben können.
+- Das älteste und stärkste Motiv einer Fusion ist der Wunsch, die Macht über den Markt zu vergrößern; die größere Marktmacht kann die Gewinne heben und die Fähigkeit stärken, das Produzierte abzusetzen.
+- Zu den genannten Betriebswirkungen gehören Großeinkäufe, wechselseitige Käufe, Werberabatte, bessere Vertriebskanäle von mehr Güterwagen bis zu mehr Regalfläche sowie besserer Zugang und eine bessere Verhandlungsposition bei externen Mitteln, dazu der Erwerb vieler Führungs- und Forschungskräfte.
 
 ## Funktionsweise
 

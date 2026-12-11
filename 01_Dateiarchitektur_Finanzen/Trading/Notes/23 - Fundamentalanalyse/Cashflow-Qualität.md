@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Cashflow-Qualität
@@ -128,6 +128,19 @@ aktualisiert: 2026-12-01
 - Cashflow wird durch Bilanzmarotten weniger verzerrt als der Gewinn, lässt sich aber ebenfalls manipulieren. Er kann vorübergehend durch geringere Investitionsausgaben steigen; das verschlechtert das Geschäft schließlich.
 - Bei Banken und Sparinstituten nähert der Gewinn den Cashflow und darf ersatzweise diskontiert werden. In den meisten Fällen ist der Cashflow der passende Bewertungsmaßstab.
 - Die hohe Dividende strauchelnder Firmen ist oft keine Rendite auf das eingesetzte Kapital, sondern eine Rückzahlung von Kapital, also die Liquidation des Geschäfts.
+- Zinszahlungen werden aus Cashflows geleistet, nicht nur aus dem Ergebnis vor Zinsen und Steuern. Eine Firma kann die Zinsen weiterzahlen, obwohl sie Verluste macht.
+- Cash aus Abschreibungen kann für Zinsen verwendet werden, statt Anlagen zu ersetzen. Nutzt eine Firma die Abschreibungszuflüsse so, sinkt ihr langfristiges Ertragspotenzial.
+- Ein angesammelter Kassenbestand kann die Zinsen finanzieren. Sind die Cashflows über die Zeit unabhängig, wird die Kasse in schlechten Jahren genutzt und in guten Jahren wieder aufgefüllt.
+- Sind die Cashflows, wie wahrscheinlicher, über die Zeit abhängig, folgt auf ein schlechtes Jahr das nächste, und der Kassenbestand ist bald erschöpft.
+- Kredit, um Zinsverpflichtungen zu erfüllen, wird selten gewährt und nur dann, wenn der Ergebnisrückgang vorübergehend erscheint.
+- Eine Firma kann einen großen Cashflow und zugleich einen vernachlässigbaren Jahresüberschuss ausweisen, etwa wegen hoher Abschreibungen. Sie kann den Cashflow in rentablere Vorhaben reinvestieren oder teilweise liquidierende Dividenden zahlen. Ist eines von beiden wahrscheinlich, gehört es in die Bewertung.
+- Firmen mit großen Kassebeständen oder erheblichen liquiden Wertpapieren zeigen oft eine schlechte Gewinnentwicklung. Erscheint es möglich, die Liquidität durch den Kauf ertragbringender Aktiva zu senken, ist das in der Gewinnprognose zu berücksichtigen.
+- Ist eine liquidierende oder teilweise liquidierende Bardividende möglich, gehört ihre Höhe in die Renditegleichung. Hält die Firma die Liquidität auf Kosten ertragbringender Aktiva und wird der Überschuss den Aktionären voraussichtlich nicht ausgeschüttet, bleibt die zusätzliche Liquidität in der Bewertung außer Betracht, außer soweit sie das Risiko senkt.
+- Hohe Liquidität löst häufig Übernahmeangebote auf die Kontrolle aus. Deren Wirkung ist gewöhnlich ein höherer Aktienkurs. Ist die Wahrscheinlichkeit eines solchen Angebots erheblich, soll der Analyst seinen Erwartungswert quantifizieren.
+- Finanzfirmen halten große Bestände liquider Aktiva. Gelegentlich ist ihre schlechte Gewinnentwicklung genau darauf zurückzuführen. Ein findiges Management kann die Investitionsrendite heben, indem es Liquidität abbaut und aus Kasse in Hypotheken oder sogar Konsumentenkredite wechselt. Das zu quantifizieren ist sehr schwer und verlangt Annahmen über das Managementverhalten.
+- Eine Firma, die einen großen Cashflow erzeugt, aber einen vernachlässigbaren Nettogewinn ausweist, etwa wegen hoher Abschreibungen, kann den Cashflow in profitablere Vorhaben reinvestieren oder teilweise liquidierende Dividenden an die Aktionäre zahlen.
+- Erscheint eines dieser beiden Ereignisse wahrscheinlich, soll der Analyst die Möglichkeit in die Beurteilung aufnehmen.
+- Firmen ohne großen Cashflow, aber mit großen Working-Capital-Positionen, besonders Kasse, können in höher rentierliche Assets wechseln oder eine Liquidationsdividende zahlen; gewöhnlich ist dafür ein Managementwechsel nötig.
 
 ## Funktionsweise
 
@@ -160,6 +173,7 @@ aktualisiert: 2026-12-01
 - Firma X und Firma Y haben identische EBITDA, sind aber nicht gleich wertvoll. X könnte ein Dienstleister ohne abschreibbare Assets sein und hat keine Investitionserfordernisse und über die Zeit erheblichen kumulierten Free Cashflow. Y könnte ein Hersteller in einer wettbewerbsintensiven Branche sein, muss die Abschreibung, wegen Inflation möglicherweise mehr, reinvestieren und hat über die Zeit keinen Free Cashflow.
 - Wer Y auf gehebelter Basis kauft, gerät in Schwierigkeiten. Soweit von den jährlichen 20 Millionen Dollar EBITDA Cash-Zinsen gezahlt werden, fehlt das Geld für Investitionsausgaben, wenn Anlagen ersetzt werden müssen. Y ginge schließlich bankrott. X könnte ein attraktiver Buyout-Kandidat sein.
 - Die Verschiebung des Anlegerblicks vom Nachsteuergewinn zu EBIT und dann zu EBITDA hat wichtige Unterschiede zwischen Geschäften verdeckt und vielen Anlegern Verluste gebracht.
+- Wege, die Zinszahlungen unter gedrückten Bedingungen aufrechterhalten, können den Ausfall hinauszögern. Sie sind tendenziell Notbehelfe, die das Unvermeidliche nur verschieben.
 
 ## Beispiele
 
@@ -184,6 +198,12 @@ aktualisiert: 2026-12-01
 - Wäre die aufgeblähte Working-Capital-zu-Umsatz-Quote von Esco auf das Niveau vergleichbarer Rüstungselektronikfirmen gefallen, wären rund 80 Millionen Dollar zusätzliches Cash frei geworden. Zur Konservativität projizierte Klarman aus dieser Quelle keinen Free Cashflow.
 - Bliebe Esco auf dem gedrückten Ergebnisniveau, betrüge der Cashflow fünf Jahre 45 Cent je Aktie und danach 90 Cent. Der Barwert lag bei 5,87 Dollar mit 12 Prozent und bei 4,70 Dollar mit 15 Prozent Diskont.
 - Bear Stearns schätzte für das Geschäftsjahr 1991 ein ausgeglichenes Ergebnis nach der neuen Belastung von 7,4 Millionen Dollar an Emerson. Die Belastung senkte den ausgewiesenen Gewinn, war aber kein echter Geschäftsaufwand.
+- Historisch bedienten Eisenbahnen den Schuldendienst, indem sie die Instandhaltung von Gerät und Fahrweg aufschoben und Anlagen verfallen ließen, die später repariert oder ersetzt werden mussten.
+- Der Bahnanalyst prüft die Maintenance Ratio, wenn er die Lage einer Eisenbahn analysiert.
+- Die Konsolidierung der Bahnen von über 90 Class-I-Gesellschaften vor 50 Jahren auf nur noch sieben hat das Aufschieben der Instandhaltung deutlich reduziert.
+- Union Pacific und die BNSF, früher Burlington Northern Santa Fe und heute eine Tochter von Warren Buffetts Berkshire Hathaway, sind finanziell recht stark.
+- Bei Consolidated betragen die jährlichen operativen Fixkosten 80 Millionen Dollar, davon 40 Millionen Dollar Abschreibung.
+- Leafy Tobacco hat einen Netto-Kassewert, Kasse minus alle Verbindlichkeiten, von 1,50 Dollar je Aktie. Eine teilweise liquidierende Dividende wäre möglich, das Management zeigt dazu aber keine Neigung, und ein neues Management ist in nächster Zeit nicht wahrscheinlich.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -78,6 +78,10 @@ aktualisiert: 2026-12-11
 - Im Beispiel wird monatlich rebalanciert. Die Benchmark besteht aus 5 Prozent EUR Cash Index Z, 60 Prozent EUR Stock Index X und 35 Prozent World Stock Index Y.
 - Für die Ex-ante-Risikoanalyse wird angenommen, dass die strategische Asset-Struktur des Portfolios bei monatlichem Rebalancing über die Zeit stabil bleibt.
 - Firmen müssen den Einfluss des Portfolioumschlags offenlegen und wie dieser Umschlag ihre Annahme über die Stabilität der künftigen Asset-Struktur beeinflusst.
+- Portfoliorevision ist der allgemeine Fall von Erwerb und Veräußerung. Die Portfolioselektion ist der Spezialfall der Revision eines reinen Cash-Portfolios und teilt alle Probleme der Selektion plus weitere.
+- Erwartungen an Ertragskraft, Dividendenpotenzial, Risiko, Kovarianz mit anderen Papieren, der Kurs, das Zinsniveau oder die Nutzenfunktion und die vom Vermögen abhängige Risikoaversion können sich ändern. Jeder dieser Faktoren kann das Portfolio suboptimal machen und eine Revision nötig machen.
+- Ein mit Gewinn verkauftes Asset wird besteuert und senkt die reinvestierbaren Mittel. Eine leicht unterlegene Position zu halten kann besser sein, wenn die Kapitalertragsteuer jeden Vorteil aufzehrt.
+- Kauf oder Verkauf verursacht Transaktionskosten. In der Selektion ließ sich das ignorieren, weil die Kosten unabhängig von der Auswahl anfallen sollten. Bei der Revision nicht.
 
 ## Funktionsweise
 
@@ -93,6 +97,12 @@ aktualisiert: 2026-12-11
 - Nach dem zweiten Quartal werden 51,9 Prozent mal 1,035 = 53,72 Prozent und 48,1 Prozent mal 1,013 = 48,72 Prozent auf die Summe 102,44 Prozent normiert, also 52,44 und 47,56 Prozent.
 - Nach dem dritten Quartal werden 52,44 Prozent mal (1 minus 0,157) = 44,21 Prozent und 47,56 Prozent mal 1,014 = 48,23 Prozent auf die Summe 92,43 Prozent normiert, also 47,83 und 52,17 Prozent für das vierte Quartal.
 - Mit diesen gleitenden Gewichten zinsen sich die Quartals-Benchmarkrenditen auf 11,39 Prozent auf. Mit festen Quartalsgewichten zinsen sie sich auf 11,94 Prozent auf.
+- µi ist die erwartete Rendite, Cij die Kovarianz zwischen i und j, αi der Bestand am Periodenanfang, βi der Bestand am Periodenende vor der Revision, γi der Bestand danach. δi und ωi sind Zu- und Abnahme. bi und si sind proportionale Kauf- und Verkaufstransferkosten, für Cash beide null.
+- Die realisierte Rendite ri ist Bardividendenrendite rc,i plus Kursgewinnrendite rg,i. tc und tg sind die Steuersätze auf gewöhnliches Einkommen und auf Kapitalgewinne.
+- Das Cashkonto am Jahresende ist β0 gleich α0 plus der Summe der rc,i mal αi, multipliziert mit (1 minus tc). Der Bestand im i-ten Risikoasset ist βi gleich (1 plus rg,i) mal αi.
+- Leerverkäufe und Kreditaufnahme sind ausgeschlossen, αi, βi und γi sind nichtnegativ. Die Nettoänderung erfüllt δi minus ωi gleich γi minus βi, beide Änderungen sind nichtnegativ, und mindestens eine ist null.
+- Die Budgetnebenbedingung setzt die Summe der γi gleich der Summe der βi minus der Summe von δi mal bi plus ωi mal [si plus (1 plus rg,i) hoch minus 1 mal (rg,i minus si minus rg,i mal si) mal tg].
+- Unter diesen Nebenbedingungen wird Z maximiert: Summe von (1 plus µi) mal γi minus λ mal der Doppelsumme γi mal γj mal Cij.
 
 ## Voraussetzungen
 
@@ -125,6 +135,9 @@ aktualisiert: 2026-12-11
 - Der Effekt trifft auch ungehebelte ETFs wie SPY nahe dem Schluss; der gehebelte ETF vergrößert ihn nur.
 - Dieses Verkaufen in Verluste gilt als Ansteckungskanal von Krisen, unter anderem für den Quant-Einbruch im August 2007, weil ähnliche Bücher vieler Fonds eine Liquidationsspirale auslösen.
 - Ein gleichgewichteter Index muss zur Erhaltung der gleichen Gewichte positiv gelaufene Titel verkaufen und negativ gelaufene kaufen. Das erzeugt Transaktionskosten. Sind die Titelrenditen anhaltend, ist das fortlaufende Verkaufen eines gut laufenden Titels keine gute Strategie. Solche Indizes sind für passive Manager schwer nachzubilden.
+- Mehrperiodenmodelle nutzen dynamische Programmierung, optimieren zuerst die letzte Periode und arbeiten rückwärts zur Gegenwart. Praktische Anwendungen scheiterten außer bei sehr kleinen Portfolios über eine begrenzte Zahl von Perioden.
+- Einperiodenplanung ist über viele Perioden kurzsichtig, sofern die Nutzenfunktion keine Log- oder Potenzfunktion ist. Bei risikoaversen Anlegern und vollkommenen Märkten ist sie mit der langfristigen Optimierung vereinbar.
+- Die Modelle enthalten Steuern und Transaktionskosten, aber keine Informationskosten. Ohne diese könnte fortlaufend revidiert werden. Wie oft eine Revision zu prüfen ist, bleibt offen, weil Information und Rechnung Zeit und Geld kosten.
 
 ## Beispiele
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Verwässerungsrisiko
@@ -131,6 +131,28 @@ aktualisiert: 2026-12-01
 - Anders als bei vielen Börsengängen, bei denen Insider, die sehr billig gekauft haben, einen Teil ihrer Aktien mitverkaufen, kaufen Insider bei einer Thrift-Conversion praktisch immer neben dem Publikum und zum selben Preis.
 - Bei der Thrift-Conversion gibt es keine früheren Aktionäre; alle danach ausstehenden Aktien werden bei der Umwandlung ausgegeben und verkauft, und der Erlös wird dem vorhandenen Kapital zugeschlagen, das die neuen Aktionäre umsonst erhalten.
 - Ein Teil-Spin-off ist die Ausschüttung oder, nach der Definition mancher Analysten, der Börsengang von weniger als 100 Prozent der Tochter.
+- Verwässerung ist die Senkung des laufenden Gewinns je Aktie, wenn eine Firma zusätzliche Aktien verkauft. Viele Analysten meinen, die Emission und die anschließende Verwässerung drückten den Kurs.
+- Die sekundären Wirkungen eines Aktienverkaufs sind gewöhnlich sehr positiv, und die reale Lage der Firma kann sich verbessern. Die Emission kann Kapital bringen, um Kapazität zu erweitern, den Umsatz zu verbessern und die langfristigen Gewinne zu steigern.
+- Steigt der langfristige Gewinn je Aktie um mehr, als die kurzfristige Verwässerung ihn senkt, soll der Kurs steigen. Es lässt sich nicht behaupten, jede Emission leiste das. Man soll aber nicht einfach annehmen, eine Emission drücke den Kurs, sondern die langfristige Gewinnwirkung des neuen Kapitals schätzen.
+- Eine Aktiendividende ist nur die Umbuchung thesaurierter Gewinne in das dauerhafte Kapital. Bei den meisten Firmen ändert sich ökonomisch nichts: Das Nettovermögen bleibt gleich, der prozentuale Anteil der Aktionäre bleibt gleich, und jeder Anteil ist anteilig weniger wert. Bei Geschäftsbanken kann die Umbuchung gesetzlich verlangt sein.
+- Ein Split ähnelt der Aktiendividende. Der Anleger hat mehr Papier, sein prozentualer Anteil ist derselbe. Ein Split 2 zu 1 halbiert den Nennwert. Der Nennwert hat für den Kurs keine Bedeutung, außer bei Ausgabe unter Nennwert.
+- Nur der Verkauf neuer Aktien, der zusätzliches Kapital bringt, kann das Wachstum von Umsatz und Gewinn beeinflussen. Die Wachstumsrate bleibt bei einem Split dieselbe, unabhängig von der Zahl der Anteile.
+- Die potenzielle Verwässerung Di ist das Verhältnis der Zahl ausstehender Warrants zur Zahl ausstehender Stammaktien und eine Bestimmungsgröße des Warrantpreises in Pw gleich f(Po, Tn, Pc, Di, Fc).
+- Warrants erhalten keine Dividenden; Inhaber können ausüben, um die Dividende zu bekommen, sofern die Aktie eine Dividende zahlt und die Prämie gegenüber dieser Dividende unbedeutend geworden ist. Viele Emittenten von Aktienwarrants zahlen keine Dividenden.
+- Zusätzliche Aktien unter dem Marktpreis können den Gewinn je Aktie langfristig verwässern, wenn der Barwert der Gewinne aus den mit dem Emissionserlös gekauften Anlagen kleiner ist als der Preis, den die Warrantinhaber für ihre Aktien zahlen; das trifft den Aktienkurs und damit den Warrantwert.
+- Ein erhebliches Volumen ausstehender Warrants kann den Marktpreis je Warrant drücken.
+- Es gibt empirische Hinweise, dass Firmen mit hoher Ausschüttung langsamer im Gewinn wachsen, was Warrants auf solche hoch rentierenden Aktien weniger attraktiv machen kann; Studien fanden für die Dividendenrendite einen negativen Regressionskoeffizienten, höhere Renditen gehen mit niedrigeren Warrantwerten einher.
+- Die Zahl ausstehender Warrants ist durch die Emission begrenzt und kann nicht wie das Open Interest von Optionen beliebig steigen.
+- Die Ausübung von Warrants und die Wandlung wandelbarer Wertpapiere verwässern den kurzfristigen Gewinn je Aktie.
+- Bei Warrants kann der langfristige Verwässerungseffekt geringer sein, weil die Mittel aus dem Verkauf der neuen Aktien an die Warrant-Inhaber in Assets fließen können, die einen größeren künftigen Ertragsstrom je Aktie erzeugen.
+- Nach der Wandlung von Wandelanleihen entfällt die Zinszahlung. Das erhöht den Gewinn vor Steuern und setzt Mittel zur Reinvestition frei.
+- Nach der Wandlung wandelbarer Vorzugsaktien entfällt die Dividende. Der ausgewiesene Gewinn vor und/oder nach Steuern kann dadurch steigen.
+- Langfristig ist Ausübung oder Wandlung nicht negativ, wenn die zusätzlichen Mittel einen ausreichend großen künftigen Ertragsstrom je Aktie erzeugen.
+- Der aktuelle Kurs muss selbst dann nicht fallen, wenn die kurzfristige Verwässerung den zusätzlichen Ertragsstrom übersteigt, weil die Warrant-Ausübung die Eigenkapitalbasis vergrößert und das Risiko senkt und weil die Wandlung von Schuldverschreibungen die Schulden senkt und die Eigenkapitalbasis vergrößert.
+- Die Buchhalter verlangen den Gewinn je Aktie unter Annahme der Wandlung aller Stammaktienäquivalente, also aller Aktienoptionen an Management und andere, aller ausstehenden Warrants und aller Wandelpapiere, und zusätzlich einen voll verwässerten Gewinn je Aktie.
+- Die Verwässerung durch Aktienverkauf an Warrant-Inhaber gleicht einer Neuemission, nur ist der erzielte Preis niedriger.
+- Bezugsrechte entstehen, wenn die Gesellschaft neue Aktien an die eigenen Aktionäre ausgibt und diese im Gesellschaftsvertrag das Bezugsrecht behalten haben, ihren proportionalen Anteil zu wahren. Jeder Aktionär erhält Rechte nach seinem Bestand.
+- Bezugsrechte sind Warrants mit sehr kurzer Laufzeit. Sie haben Wert, weil der Bezugspreis stets unter dem dann geltenden Marktpreis angesetzt wird.
 
 ## Funktionsweise
 
@@ -140,6 +162,9 @@ aktualisiert: 2026-12-01
 - Bietet die Firma Aktien an, obwohl das Management an den Synergien zweifelt, mindert die Verwässerung des Anteils die Verluste der Käuferaktionäre, wenn die Synergien ausbleiben.
 - Die Zirkularität wird gelöst, indem man mit einem angenommenen Warrantwert beginnt, etwa dem Ausübungswert oder dem Marktpreis, den Warrant neu schätzt und den Schätzwert wieder einsetzt, bis die Werte konvergieren.
 - Bei nicht gehandelten Managementoptionen ist dieser Iterationsprozess nötig, weil kein Marktpreis vorliegt.
+- Im XYZ-Beispiel, Aktie 25 Dollar, Warrant 10,25 Dollar, Bezugspreis 15 Dollar, läge der Kauf der Aktie über den Verkauf des Warrants bei 14,75 Dollar und damit unter dem Bezugspreis; ist der Turn aus Provisionen und Steuern größer als die Differenz von 0,25 Dollar, die der Prämie entspricht, kann die Ausübung zu 15 Dollar trotzdem erfolgen, ist die Prämie größer als der Turn, unterbleibt sie.
+- Das setzt voraus, dass die zusätzliche Dividende dem Inhaber mehr wert ist als die erwartete Warrant-Rendite; ein Anstieg der Aktie um 20 Prozent von 25 auf 30 Dollar verlangt einen Anstieg des Warrants auf mindestens 15 Dollar, fast 50 Prozent, sodass der Spekulant höherer Kurse den Warrant unabhängig von der Dividende bevorzugt.
+- Gegenüber einer Wandelanleihe kann der Inhaber eines vorrangigen Papiers mit anhängenden Warrants den Warrant verkaufen und das Original behalten, die Laufzeit kann die Firma nicht verkürzen oder beenden, und Warrants erzielen gewöhnlich eine höhere Prämie über dem realisierbaren Wert als eine vergleichbare Wandelanleihe.
 
 ## Voraussetzungen
 
@@ -149,10 +174,17 @@ aktualisiert: 2026-12-01
 
 ## Regeln und Kriterien
 
+- Rechte verfallen zu lassen, ohne sie auszuüben oder zu verkaufen, ist töricht; solche Anleger gibt es dennoch. Fällt der Kurs jedoch unter den Bezugspreis und bleibt er dort bis zum Verfall, sind die Rechte wertlos, und die Nichtausübung kostet nichts. Dann können die Aktien am Markt billiger sein als über die Zeichnung.
+- Der Vorstand kündigt das Bezugsrechtsangebot den zum Stichtag eingetragenen Aktionären an. Ausübbar sind die Rechte zwischen Zuteilung und Verfall. Bis zum Ex-Tag, fünf Geschäftstage vor dem Stichtag, notiert die Aktie mit Recht: ein Kauf enthält das Recht auf neue Aktien. Danach notiert sie ex-rights, Aktie und Recht werden getrennt gehandelt, und ein Handel auf When-issued-Basis entsteht meist bald nach der Ankündigung. Am Ex-Tag muss der Kurs um den Wert des Rechts fallen.
+- Um den Verfall von Warrants und bei vorzeitigen Rückkäufen durch den Emittenten ist Aufmerksamkeit des Anlegers nötig.
 
 ## Risiken und Grenzen
 
 - Der Option Overhang aus ausstehenden Mitarbeiteroptionen ist eine außerbilanzielle Verpflichtung, Aktien unter Marktpreis auszugeben, und steht nicht in der Bilanz.
+- Manche Vorstände glauben, sie könnten die Aktionäre täuschen, indem sie Aktien statt Kasse ausschütten. Ein Anleger in hoher Steuerklasse kann einen Teil seines ursprünglichen Bestands verkaufen und ist genauso gestellt, auch wenn die Aktie seit dem Kauf gestiegen ist. Eine Aktiendividende ist dafür nicht nötig.
+- Viele Firmen erhöhen nach einem Split die Bardividende. Das lässt sich auch ohne Split tun. Wächst die Firma schnell, nützt eine niedrigere Ausschüttung und die Reinvestition in rentable Projekte den Aktionären mehr.
+- Warrants aus Insolvenzreorganisationen, bei denen Aktionäre und andere nachrangige Inhaber für ihre alten Papiere Warrants der reorganisierten Firma erhalten, sind mit Vorsicht zu sehen, weil die Reorganisation auf künftige Unsicherheit der Aktie und des Warrants deutet; nach der Reorganisation tendieren solche Warrants dazu, gedrückt zu sein, auch wenn es Comebacks gab, etwa bei der St. Louis Southwestern Railroad.
+- Dienen Warrants als Teilvergütung der Investmentbanken oder als Sweetener einer anderen Emission, sagt das nichts über die künftige Wertentwicklung; viele etablierte Firmen nutzen den Warrant als Sweetener einer Anleihe und damit als Alternative zur Wandelanleihe.
 
 ## Beispiele
 
@@ -194,6 +226,17 @@ aktualisiert: 2026-12-01
 - Ein Thrift mit 10 Millionen Dollar Nettovermögen und 1 Million neuen Aktien zu 10 Dollar hat pro forma 20 Dollar Nettovermögen je Aktie.
 - Bei Jamaica Savings Bank hätte ein Rückkauf mit den 80 Millionen Dollar überschüssigem Kapital zu zwei Dritteln des Buchwerts ein Drittel der gerade ausgegebenen Aktien einziehen und den Buchwert je Aktie von 21,12 auf 25,00 Dollar heben können, ein Plus von 18 Prozent.
 - Bis die Aktienoptionen eines Spin-offs auf Basis der Anfangskurse gewährt sind, hat das Management einen Anreiz, den Kurs niedrig zu halten.
+- XYZ hat 1 Million Aktien zu 20 Dollar und verdient 1,00 Dollar je Aktie. Nach 100.000 neuen Aktien ist der bereinigte Gewinn 1.000.000 geteilt durch 1.100.000 gleich 0,91 Dollar. Beim Multiple 20 wäre der Kurs 18,20 Dollar. Die Angebotskurve verschiebt sich von S nach S′ und tendiert dazu, den Kurs zu drücken.
+- Steigt der langfristige Gewinn von XYZ infolge der Emission auf 1,05 Dollar je Aktie und hält das Multiple 20, steigt der Kurs auf 21 Dollar. Das entspricht einer Verschiebung der Nachfragekurve von D nach D′.
+- Cameo hat 10 Millionen Aktien und bietet den bisherigen Aktionären 500.000 neue Aktien zu 100 Dollar an, also 50 Millionen Dollar. Ohne operative Änderung fallen die Gewinne je Aktie von 2,00, 3,00, 4,50 und 7,00 Dollar auf 1,90, 2,86, 4,28 und 6,67 Dollar.
+- Mit sofortiger Erweiterung hat Cameo eine Weile Überkapazität. Die neue Gewinnfunktion ist Umsatz minus (60 Millionen plus 0,5 mal Umsatz), vorher Umsatz minus (30 Millionen plus 0,5 mal Umsatz). Die neuprognostizierten Gewinne je Aktie sind 2,86, 4,14, 6,66 und 10,64 Dollar, höher als ohne Emission.
+- Bei unverändertem Risiko und weiterhin angemessenen 9 Prozent soll der Kurs von Cameo zum Zeitpunkt der Emission auf 160,10 Dollar steigen und nicht fallen. Ohne Emission liegt der Barwert bei 104,96 Dollar gegenüber einem Kurs von 105 Dollar.
+- Eine Aktiendividende von 10 Prozent bei einem Kurs von 150 Dollar überträgt 15 Millionen Dollar aus den Gewinnrücklagen. Für Dividenden unter 20 bis 25 Prozent wird der Marktpreis und nicht der Buchwert angesetzt. Das Eigenkapital bleibt 100 Millionen Dollar. Ein Split 3 zu 1 ändert nur Nennwert und Stückzahl, die Eigenkapitalsumme bleibt 100 Millionen Dollar.
+- International hat 10 Millionen Aktien, verdient 2 Dollar je Aktie und notiert beim 50-Fachen; Sinking Offshore Shipping hat 5 Millionen Aktien, einen Gewinn je Aktie von 1 Dollar und einen Kurs von 10 Dollar, und die Fusion soll Aktien im Verhältnis der aktuellen Marktpreise bieten.
+- Jiminex hat 5 Millionen Aktien und notiert bei 60 Dollar; der Verkauf von 1 Million neuen Aktien zum aktuellen Marktpreis ist der Fall der Gewinn- und Dividendenverwässerung, während ein Analyst die Gewinnwachstumsrate dadurch von etwa 10 auf 12,5 Prozent steigen sieht.
+- Eine 5-Prozent-Stockdividende kann an die Stelle einer Bardividende von 5 Dollar treten, und ein Split von 5 zu 1 verändert die Stückzahl, wenn weder Bar- noch Stockdividende gezahlt wird; in der Aufgabe wurde die Aktie vor zwei Jahren zu 90 Dollar gekauft und notiert jetzt bei 100 Dollar.
+- Bei 100 Millionen Dollar 5-Prozent-Wandelanleihen, wandelbar zu 20 Dollar je Aktie, fällt der Gewinn je Aktie von 1,15 Dollar auf 0,93 Dollar. Vorher: EBIT 28 Millionen, Zinsen 5 Millionen, Steuern 50 Prozent, Jahresüberschuss 11,5 Millionen, 10 Millionen Aktien. Nachher: kein Zins, Jahresüberschuss 14 Millionen, 15 Millionen Aktien. 1,15 Dollar ist der primäre Gewinn, 0,93 Dollar der voll verwässerte.
+- Der anfängliche Bezugspreis des AIG-Warrants von 45 Dollar wird gegen Verwässerung angepasst bei (i) künftigen Aktiendividenden, Ausschüttungen, Unterteilungen oder Zusammenlegungen, (ii) Ausgabe unter dem Markt von Bezugsrechten, Optionen oder Warrants, die höchstens sechzig Tage zum Kauf von AIG-Stammaktien berechtigen, (iii) Dividenden oder anderen Ausschüttungen von Kapitalanteilen außer AIG-Stammaktien sowie Rechten auf Kapital, Schulden oder andere Assets, mit bestimmten Ausnahmen, (iv) Bardividenden, die in zwölf Monaten je Aktie insgesamt 0,675 Dollar übersteigen, und (v) bestimmten Rückkaufangeboten des Emittenten über dem Markt für mehr als 30 Prozent der dann ausstehenden Stammaktien.
 
 ## Unterschiedliche Quellenpositionen
 

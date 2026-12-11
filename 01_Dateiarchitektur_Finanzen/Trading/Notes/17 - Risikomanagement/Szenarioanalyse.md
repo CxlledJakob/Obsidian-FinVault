@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Szenarioanalyse
@@ -105,6 +105,8 @@ aktualisiert: 2026-12-01
 - Risikoanalyse dient dazu, die Handlung vor der Änderung der Bedingungen festzulegen.
 - Manche Händler ziehen eine Tabelle der Sensitivitäten bei verschiedenen Kursen den Graphen vor. Höhere Ordnungen zeigen, wie sich die Risiken selbst ändern.
 - Ein Aktiensplit ändert bei sonst gleichen Bedingungen die ökonomische Position nicht, nur die Verbuchung, sodass das Eigenkapital erhalten bleibt. Theta, Vega und Rho bleiben gleich. Angepasst werden Delta und Gamma.
+- Die Sicherheit von Zins und Tilgung wird mit der historischen Deckung von Zins und Tilgungsfonds und mit Pro-forma-Rechnungen dieser Deckung auf Basis von EBIT-Projektionen geprüft.
+- Welche Rendite der Analyst verwendet, die bis zur Endfälligkeit oder die bis zur ersten Kündigung, hängt von seiner langfristigen Zinsprognose ab.
 
 ## Funktionsweise
 
@@ -160,6 +162,10 @@ aktualisiert: 2026-12-01
 - Ein Schnäppchen ist auf verborgene Fehler zu prüfen, etwa Eventualverbindlichkeiten, anhängende Prozesse oder ein überlegenes Wettbewerbsprodukt. Ein Haus in den Vororten von Boston, das 1990 mindestens 300.000 Dollar kosten sollte und für 150.000 Dollar angeboten wird, wirft zuerst die Frage auf, was daran falsch ist.
 - Vor dem Kauf finanziell angeschlagener Papiere ist jedes der drei Szenarien zu prüfen: der Emittent zahlt Zins und Tilgung weiter, er bietet einen Tausch an, oder er fällt aus und meldet Insolvenz an.
 - Die Wirkung der Not auf die Ergebnisse reicht von vorübergehend, mit Erholung auf historische Profitabilität nach Tausch, frischem Kapital oder Reorganisation, bis zu einem dauerhaften Schatten des früheren Geschäfts.
+- Erscheint eine Reinvestition liquider Mittel in ertragbringende Aktiva oder eine liquidierende Dividende wahrscheinlich, gehört diese Möglichkeit in die Bewertung. Ist ein Übernahmeangebot wegen hoher Liquidität erheblich wahrscheinlich, ist sein Erwartungswert zu quantifizieren.
+- Eine vollständige kumulierte Verteilung der Renditen entsteht, indem Barwert und Standardabweichung für ein anfängliches i berechnet, das Z mit Vμ plus Z mal σ gleich dem heutigen Kurs gelöst, die Wahrscheinlichkeit einer geringeren Rendite abgelesen und die Schritte mit variierendem i wiederholt werden.
+- Die Winstone-Proforma setzt die Bruttomarge mit 0,07 des Umsatzes an, den Verkaufsaufwand mit dem budgetierten Betrag, die Verwaltung 2015 mit 50.000 Dollar und danach mit etwa 20.000 Dollar jährlichem Anstieg, die Zinsen mit 2,0 Prozent der gesamten kurzfristigen Verbindlichkeiten des Vorjahres und die sonstigen Erträge 2015 mit minus 23.000 Dollar und danach mit null.
+- Weitere feste Annahmen der Proforma sind Steuern von 50 Prozent des Gewinns vor Steuern, eine Ausschüttungsquote von 0,20, Gesamtaktiva gleich 0,5 mal Umsatz sowie konstantes Stammkapital und konstantes Agio.
 
 ## Risiken und Grenzen
 
@@ -242,6 +248,17 @@ aktualisiert: 2026-12-01
 - Beispiel 2 für 1 bei Kurs 60, ein May-60-Call mit Delta 50 und Gamma 5: danach zwei May-30-Calls und Delta-Position plus 100. Steigt der Kurs auf 31, entsprechend 62 vor dem Split, wird das neue Delta 120 und das Gamma der Position plus 20.
 - Bei 3 für 2 entstünde rechnerisch eine halbe Option. Die Clearingstelle ersetzt jeden May-60-Call durch einen May-40-Call und setzt den Basisvertrag auf 150 Aktien. Delta wird 75, Gamma 11,25. Bei Kurs 41 entspricht der Call etwa 86,25 Aktien.
 - Die Zusammenfassung im Text setzt den neuen Kurs und den neuen Ausübungspreis mit X/Y an, die neue Optionszahl und das neue Delta mit Y/X und das neue Gamma mit (X/Y) zum Quadrat.
+- Beim Ale-Schuldschein stehen drei Szenarien mit den Wahrscheinlichkeiten 0,8, 0,1 und 0,1 und den Renditen 6 Prozent, etwa 5,8 Prozent und etwa 1,8 Prozent.
+- Für Consolidated Electric Appliance ergibt die EBIT-Prognose eine Deckung von Zins plus Tilgungsfonds von 5,76-fach 2015, 6,04-fach 2016, 4,19-fach 2017, 4,44-fach 2018 und 0,69-fach 2019.
+- Die Reorganisation der New York and Pennsylvania Railroad wird einmal unter absoluter und einmal unter relativer Priorität durchgerechnet; bei relativer Priorität ist die Basis der Marktwert von 500 Millionen Dollar, der dem Wert der zu verteilenden Papiere entspricht.
+- Für Leafy stehen zwei Zukünfte. Im Status quo bleibt die Dividende bei 0,24 Dollar, das Kurs-Gewinn-Verhältnis bleibt, der Kurs bleibt 3 Dollar, und die fünfjährige Rendite ist 8 Prozent. Die Wahrscheinlichkeit ist 0,8.
+- Im Diversifikationsszenario wird der Netto-Kassewert von 1,50 Dollar je Aktie in zwei Jahren in die Süßwarenfertigung gelegt und verdient netto mindestens 10 Prozent, also 0,15 Dollar je Aktie. Die Gewinne je Aktie 2017 bis 2019 werden 0,41, 0,43 und 0,45 Dollar, die Dividende steigt 2018 auf 0,30 Dollar, und 2019 gilt das 12-Fache, der Kurs ist 5,40 Dollar. Die Rendite liegt knapp unter 20 Prozent. Die Wahrscheinlichkeit ist 0,2.
+- Das Management zeigt keine Neigung zu einer teilweise liquidierenden Dividende, und ein neues Management ist in nächster Zeit nicht wahrscheinlich. Wahrscheinlicher ist das Interesse an der Diversifikation in Süßwaren.
+- Die erwartete Rendite der beiden Ergebnisse ist 10,4 Prozent, die Standardabweichung 4,8 Prozent.
+- Die Proforma-Gewinnrechnung 2015, in der Beschriftung in Millionen, zeigt Umsatz 23.000, Umsatzkosten 21.390, Bruttomarge 1.610, Verkaufsaufwand 77, Verwaltung 50, Zinsen 112, operatives Ergebnis 1.371, sonstige Erträge netto minus 23, Gewinn vor Steuern 1.348, Steuern 674, für die Stammaktionäre verfügbar 674, Dividende 135, Zuwachs des Überschusses 539, Überschuss zu Jahresbeginn 1.544 und Überschuss am Jahresende 2.083.
+- Die Proforma-Bilanz 2015, ebenfalls in Millionen beschriftet, zeigt Gesamtaktiva 11.500, kurzfristige Verbindlichkeiten 7.726, keine festen Verbindlichkeiten, Stammaktien 1.466, eingezahltes Agio 225 und verdienten Überschuss 2.083.
+- Für die Old Conservative wird ein Managementwechsel mit Wahrscheinlichkeit etwa 0,4 durchgerechnet: überschüssige Reserven in neue Kredite, zusätzlich 1.000.000 Dollar neue Sichteinlagen, deren Erzeugungs- und Kreditkosten 40.000 Dollar betragen, und Umschichtung von 20 Millionen Dollar aus marktfähigen Wertpapieren in Kredite, bei sonst konstanten Variablen.
+- Die Bank hält 20 Prozent Reserve gegen Sichteinlagen von 50 Millionen Dollar und 4 Prozent gegen Termineinlagen von 60 Millionen Dollar; gesetzliche Reserven sind Kassenbestand plus Einlagen bei der zuständigen Federal Reserve Bank.
 
 ## Unterschiedliche Quellenpositionen
 

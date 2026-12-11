@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Umsatzwachstum
@@ -154,6 +154,24 @@ aktualisiert: 2026-11-29
 - Firmen müssen Umsatzwachstum und Margen gegeneinander tauschen. Preiserhöhungen verbessern die Marge und senken das Umsatzwachstum. Als Volumenführer braucht die Firma einen Kostenvorteil, damit Preiskriege nicht alle schlechter stellen. Als Preisführer hängt der Rückgang des Umsatzwachstums an der Preiselastizität und an der Wettbewerbsintensität des Marktes.
 - Jede Firma wird zur Stable-Growth-Firma mit einer Wachstumsrate gleich oder unter der ihrer Volkswirtschaft. Wachstum schafft nur bei Überrenditen Wert. Die Länge der Hochwachstumsperiode mit Überrenditen erhöht den Wert, sonst gleich.
 - Weniger Umsatzwachstum kann mehr Wert sein. 2011 lagen etwa 35 Prozent der globalen Firmen mit der zusammengesetzten Kapitalrendite unter den Kapitalkosten. Hört eine Firma mit 10 Millionen Dollar Nachsteuer-Betriebsgewinn, 10 Prozent Kapitalkosten und 50 Prozent Reinvestition zu 6 Prozent Rendite auf zu reinvestieren, steigt der Wert von 73,57 auf 100 Millionen Dollar, während die Wachstumsrate von 3 Prozent auf null fällt.
+- Die einfache Wachstumsquote (Umsatz dieses Jahres minus Umsatz des Vorjahres) geteilt durch den Vorjahresumsatz ist ein bedeutender erster Schritt und bleibt grob: Sie sagt nicht, warum der Umsatz gestiegen ist und ob der Anstieg anhält. Im Lehrbeispiel von 125.000 auf 150.000 Dollar sind das 20 Prozent.
+- Der Nettoumsatz von American Funeral Supplies beträgt 4.666, 4.814, 5.976 und 6.883 Millionen Dollar in den Jahren 2010 bis 2013.
+- Seit der Gründung 1984 wuchs der Umsatz von unter 10 Millionen Dollar auf knapp 7 Milliarden, eine auf dem HP-12C gerechnete jährliche zusammengesetzte Rate von 24,4 Prozent über mehr als 30 Jahre.
+- Ein großer Teil dieses Wachstums kommt aus dem Erwerb kleinerer Firmen derselben Geschäftszweige. Der Rest stammt aus interner Umsatzentwicklung und umfangreichem Marketing.
+- Ein häufiges Verfahren projiziert den Umsatz ein oder zwei Jahre voraus und wendet dann historische Quoten an, um Pro-forma-Gewinnrechnung und Bilanz zu erzeugen. Zeichnet sich eine Änderung der Quoten ab, kann sie eingebaut werden.
+- Ist die Nettomarge konstant, muss die Gewinnwachstumsrate der Umsatzwachstumsrate gleichen.
+- Teil des Ceteris-paribus-Modells ist, dass die Wachstumsrate von Umsatz oder Gewinn relativ konstant bleibt. Das führt zu einem exponentiellen Niveau, das nicht nachhaltig ist.
+- Das Wachstum wird gewöhnlich als S-Kurve beschrieben, mit Gründung und Entwicklung, Wachstum, schnellem Wachstum, Reife und Niedergang. Die Position auf der Kurve hilft zu bestimmen, welche naiven Annahmen tragen.
+- Der Umsatz von American Funeral Supplies betrug 2010 bis 2013 4.666, 4.814, 5.976 und 6.883 Millionen Dollar.
+- Die Wachstumsraten waren 3,2 Prozent, 24,1 Prozent und 15,2 Prozent, im Durchschnitt 14,2 Prozent; die zusammengesetzte Rate über die drei Schritte beträgt 13,8 Prozent.
+- Über 30 Jahre wuchs der Umsatz von unter 10 Millionen auf knapp unter 7 Milliarden Dollar mit 24,4 Prozent zusammengesetzt; ein großer Teil kam aus Zukäufen, der Rest aus organischer Entwicklung und Marketing.
+- Die Projektion wählt eine aggressive Umsatzsicht, weil das Wachstum 2010/11 nur bescheiden war, und setzt die Rate auf 0,14 statt auf den Durchschnitt 0,142 oder das zusammengesetzte g = 0,138.
+- Bei 14 Prozent Wachstum lauten die Umsätze der fünf Folgejahre 7.846, 8.945, 10.197, 11.625 und 13.253, ausgehend von 6.883 Millionen Dollar 2013.
+- 14 Prozent jährlich zusammengesetztes Wachstum verlangt nach Gesprächen mit dem Management und den öffentlichen Ankündigungen entweder eine erhebliche Investition in neues Kapital, eine größere Übernahme oder beides.
+- Jede Wachstumsprognose muss ausdrücklich die Politik des Vermögenserwerbs enthalten, weil die Kapitalinvestition der Lebensnerv der Firma ist.
+- Jede Wachstumsprognose muss die Sachinvestition ausdrücklich enthalten, weil weiteres Umsatzwachstum Kapazität braucht.
+- Steigt der Umsatz schneller als die vor allem fixen Kosten, verbessern sich die Gewinnmargen, bis eine Sachinvestition die Fixkosten anhebt.
+- Eine Wachstumsaktie zeigt über längere Zeit deutlich überdurchschnittliche Zuwächse bei Umsatz und Gewinn und schlägt die Wirtschaft sowie die meisten anderen Aktien ihrer Branche.
 
 ## Funktionsweise
 
@@ -197,11 +215,15 @@ aktualisiert: 2026-11-29
 - Die Wahl des Wachstumsmusters hängt von der Höhe des jüngeren Wachstums der Umsätze und der Gewinne ab. Firmen, deren Umsätze und Gewinne auf der stabilen Rate wachsen, werden gut mit konstantem Wachstum bewertet. Liegt das Wachstum moderat darüber, genügt das zweistufige Modell. Liegt es deutlich höher, kann der längere Übergang ein drei- oder n-stufiges Modell verlangen.
 - Junge Start-ups werden bewertet, indem hohes Umsatzwachstum mit sich verbessernden operativen Margen über die Zeit verbunden wird.
 - Bei hohem Wachstum und negativen Gewinnen unterstellen die üblichen Umsatzmultiples, Kurs-Umsatz-Verhältnis und Value-to-Sales, dass die künftigen Margen positiv werden.
+- Der Analyst soll sicher sein, dass die angenommenen Quoten und die Umsatzannahme nicht intern widersprüchlich sind.
 
 ## Risiken und Grenzen
 
 - Das Verhältnis von Forschung zu Umsatz über die nächsten Jahre ist im Pharmafall ein Indikator für die Qualität der prognostizierten Ergebnisse, weil die sofortige Aufwandserfassung die frühen Gewinne drückt, solange die Umsätze den Aufwand noch nicht tragen.
 - Umsatzwachstum und operative Marge lassen sich im Best Case nicht unabhängig auf das Maximum setzen. Hohes Umsatzwachstum kann niedrigere Preise und niedrigere Margen verlangen. Zu wählen ist die zulässige Kombination, die den höchsten Wert ergibt.
+- Was eine faire Darstellung der durchschnittlichen Wachstumsrate über einen Konjunkturzyklus ist, ist nicht sofort erkennbar. Die naiven Prognosen wirken optimistisch.
+- Ad-hoc-Abschwächungen, etwa durch Expertenmeinung, können eingesetzt werden. Dem Verfahren treu bleibend lässt der Text die naiven Prognosen unverändert.
+- Rückgänge des Wachstums werden tendenziell von weiteren Rückgängen begleitet, und umgekehrt. Diese Korrelation ließe sich in die stochastische Umsatzprognose einbauen.
 
 ## Beispiele
 
@@ -287,6 +309,24 @@ aktualisiert: 2026-11-29
 - Die zusammengesetzte durchschnittliche Wachstumsrate über zehn Jahre beträgt 45,24 Prozent. Der Wert je Aktie steigt mit dieser Rate. Um den Kurs von 29 Dollar zu rechtfertigen, braucht es bei sonst gleichen Annahmen 50 bis 55 Prozent.
 - Der Umsatzanstieg je Jahr geteilt durch das Umsatz-Kapital-Verhältnis von 2,00 ergibt die Reinvestition, im ersten Jahr 175 Millionen Dollar mehr Umsatz und 88 Millionen Dollar Reinvestition.
 - Ein Simulationsbeispiel setzt das Umsatzwachstum normalverteilt an, Erwartungswert 15 Prozent und Standardabweichung 10 Prozent. Wirklich normalverteilt kann es nicht sein, weil der niedrigste Wert minus 100 Prozent ist.
+- Bei Recensement stieg der Umsatz um 30 Prozent jährlich, der Umsatz 2014 betrug 500.000 Dollar. Der Analyst rechnet mit derselben Rate und setzt den Pro-forma-Umsatz auf 500.000 plus 0,3 mal 500.000 gleich 650.000 Dollar.
+- Bei Polaroid, Umsätze 1962 bis 2000, fiel das Wachstum gegenüber dem Vorjahr von 30 Prozent in den frühen 1960er Jahren auf negatives Wachstum vor der Insolvenz 2001. Die Reihe wirkt wie der lineare Abschnitt. Einführung und schnelles Wachstum der Produkte lagen etwa 1948 bis 1980.
+- Intel, Umsätze 1972 bis 2012, zeigt Entwicklung, Einführung, schnelles Wachstum und Reife bis 2012. Eine naive Fortschreibung von durchschnittlich 20 Prozent Wachstum kann in der nahen Zukunft tragen, solange das Wachstum in der Reife anhält.
+- Apple zeigt von der Börseneinführung 1980 bis Mitte der 1990er schnelles Wachstum, danach fallende Raten bis zu negativem Wachstum 1996 bis 1998. Der Umsatzgipfel 1995 wird vom Aufschwung nach den frühen 2000er Jahren weit übertroffen.
+- Die naiven SCI-Prognosen auf Basis durchschnittlicher Wachstumsraten betragen 5,8 Prozent über fünf Jahre, minus 0,8 Prozent über zehn, minus 3,2 Prozent über fünfzehn und 10,0 Prozent über 29 Jahre.
+- Daraus folgen, in Milliarden Dollar und in der Reihenfolge Fünf-, Zehn-, Fünfzehn- und 29-Jahres-Fenster, für 2011 die Umsätze 2,317, 2,173, 2,260 und 2,411 sowie für 2012 die Umsätze 2,451, 2,156, 2,332 und 2,653.
+- Das parametrische Modell des Umsatzwachstums ist normal mit Mittel 10,04 Prozent und Standardabweichung 18,6 Prozent. Die Medianprognosen liegen bei 2,425 und 2,603 Milliarden Dollar.
+- Die tatsächlichen Wachstumsraten betrugen 5,73 Prozent 2011, 4,08 Prozent 2012, 5,85 Prozent 2013 und 17,37 Prozent 2014. Die Umsätze betrugen 2,316, 2,410, 2,551 und 2,994 Milliarden Dollar.
+- Bei Boheme soll der Umsatz nach dem bisherigen Muster um 100 Prozent steigen.
+- Wegen der Trendumkehren setzt der dreijährige gleitende Durchschnitt den SCI-Umsatz für die nächsten zwei Jahre auf ein Niveau von 2,133 Milliarden Dollar.
+- Der Umsatz von CEA soll von 120 Millionen Dollar 2014 auf 122,00, 123,56, 125,96, 127,62 und 130,52 Millionen in den Jahren 2015 bis 2019 steigen.
+- Von 2014 bis 2018 wird ein Anstieg von 120 auf 127,62 Millionen Dollar erwartet. Die Kapazität für eine ähnlich große Ausweitung von 2019 bis 2023 soll 2018 mit einer Ausgabe von 12,27 Millionen Dollar geschaffen werden.
+- Die variablen Betriebskosten steigen mit dem Umsatz in der revidierten Rechnung auf 24,40, 24,70, 25,19, 25,52 und 26,10 Millionen Dollar.
+- Die Gewinn- und Verlustrechnung von Winstone, gekennzeichnet mit (000's), weist einen Nettoumsatz von 11.486.842 im Jahr 2013 und von 17.035.617 im Jahr 2014 aus.
+- Der Branchenumsatz folgt SI gleich 240 plus 0,07 mal CS plus 1,23 mal WOM, mit SI in Millionen, CS in Milliarden und WOM als Zahl der Frauen von 14 bis 65 in Millionen; die eingesetzten CS- und Bevölkerungszahlen für 2015 bis 2019 sind angenommen.
+- Der Firmenumsatz folgt SW gleich minus 1,54 plus 0,05 mal SI plus 0,02 mal SEL, und das Budget der Verkaufsausgaben soll von 2015 bis 2019 jährlich verdoppelt werden.
+- Für die projizierten starken Umsatzsteigerungen müssen Forderungen, Vorräte und Anlagevermögen mitwachsen; der Analyst erwartet einen stetigen Asset Turnover von etwa 2,0.
+- Bei Dynamic Sinculator betragen die Erlöse 100.000.000 Dollar, und das Umsatzwachstum ist bei konstantem Total Asset Turnover aus den konstant gehaltenen Relationen abzuleiten.
 
 ## Unterschiedliche Quellenpositionen
 

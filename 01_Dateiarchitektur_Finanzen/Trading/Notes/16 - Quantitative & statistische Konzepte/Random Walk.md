@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Random Walk
@@ -248,6 +248,19 @@ aktualisiert: 2026-12-01
 - Black-Scholes nimmt an, die Preise folgen einem Random Walk bei konstanter Volatilität. Auf einem einzelnen solchen Pfad weicht der Wert aus dem dynamischen Hedging fast sicher vom Black-Scholes-Wert ab; im Mittel über sehr viele normalverteilte Pfade derselben Volatilität liegt jeder Strike nahe am Modellwert.
 - Der Kurs einer Anleihe folgt keinem Random Walk. Gegen Fälligkeit läuft er unausweichlich auf Pari zu und hat bei Fälligkeit einen festen, bekannten Wert, unabhängig vom Zinsniveau.
 - Selbst wenn die Zinsen zufällig laufen und ihre Volatilität konstant ist, ändert sich die Preisvolatilität von Zinsinstrumenten über die Zeit, weil verschiedene Restlaufzeiten verschieden stark auf Zinsänderungen reagieren. Ein Black-Scholes-Modell ist dafür ungeeignet.
+- Akademische Finanzökonomen bezeichnen die Aktienmärkte als Phänomene aus innerem Wert und Random Walk. Die meisten Fundamentalanalysten schlagen den Markt deshalb nicht; nur sehr wenige, die schwer entdeckbare Daten finden, erzielen Überrenditen.
+- Nach der Effizienzmarkthypothese enthält der aktuelle Kurs alle dem Markt verfügbare Information, und nur neue Information ändert die Kurse. Weil neue Information zufällig eintrifft, gibt es keinen Grund, systematische Bewegungen von Kursen oder Renditen zu erwarten.
+- Fama (1965, 1970) und andere prüften die Hypothese früh. Das Spektrum reicht von der Chartisten- oder Technikerthese, vergangene Kurse prognostizierten künftige, bis zur Fundamentalthese, unterbewertete Aktien ließen sich über berichtete Gewinne, Umsätze, Kurs-Gewinn-Multiples und andere ökonomische, bilanzielle oder finanzielle Daten finden.
+- Bei so vielen Analysten, die Schnäppchen und überteuerte Leerverkaufskandidaten suchen, halten die Vertreter der Effizienzmarkthypothese es für unmöglich, den Gesamtmarkt dauerhaft zu übertreffen.
+- In den Quellen des Kapitels stehen Fama, „Random Walks in Stock Market Prices“, Financial Analysts Journal, September–Oktober 1965, S. 55–59, und Fama, „Efficient Capital Markets: A Review of Theory and Empirical Work“, Journal of Finance, Mai 1970, S. 383–423, sowie Cootner als Herausgeber von The Random Character of Stock Market Prices, M.I.T. Press, Cambridge 1964.
+- Die Zusammenfassung des Kapitels wiederholt die Effizienzmarkthypothese: neue Information trifft zufällig ein, deshalb ist kein Grund für systematische Bewegungen von Kursen oder Renditen zu erwarten.
+- Der Crash von 1929 ist für die Autoren ein Beleg, dass Markteffizienz gelten mag, aber nur in einer Welt, in der die Teilnehmer überhaupt nicht rational sind.
+- Die frühesten empirischen Arbeiten zur Random-Walk-Hypothese richteten sich gegen technische Analysten, die aus vergangenen Preisbewegungen künftige Bewegungen und übernormale Gewinne vorhersagen wollten.
+- Cootner (1964, S. 232): Außer der Wertsteigerung durch einbehaltene Gewinne ist die bedingte Erwartung des morgigen Preises gegeben den heutigen der heutige Preis. Neue Information tritt ohne Grund nichtzufällig auf, also sollten Preisänderungen von Periode zu Periode zufällig und statistisch unabhängig sein.
+- Die frühen Arbeiten zeigten statistische Unabhängigkeit aufeinanderfolgender Preisänderungen, keine dem Buy-and-Hold statistisch überlegenen mechanischen Regeln und Preisänderungen von Transaktion zu Transaktion als unabhängige, identisch verteilte Zufallsvariablen mit endlichen Varianzen. Nach dem zentralen Grenzwertsatz sind die Änderungen über zahlreiche Transaktionen dann normalverteilt, siehe Fama, S. 399.
+- Neuere Theorie: Preisänderungen folgen keinem echten Random Walk mit Erwartungswert null, sondern einem Submartingal mit Erwartungswert größer als null.
+- Ein Martingal setzt die bedingte Erwartung der (n+1)-ten Beobachtung gleich der n-ten. Oft wird E(Pt gegeben It−1) gleich Pt−1 angenommen. Ein Submartingal hat E(Pt gegeben It−1) größer oder gleich Pt−1, und Aktienkurse werden allgemein so modelliert.
+- Ein Random Walk ist die sehr strenge Martingalform, die nicht nur den Mittelwert, sondern die gesamte Verteilung als unverändert annimmt. Die verfeinerte Theorie kann langfristige Preistrends und eine sehr bescheidene serielle Korrelation akzeptieren.
 
 ## Funktionsweise
 
@@ -292,6 +305,9 @@ aktualisiert: 2026-12-01
 - Malkiel hält den Markt für zufällig; der Text teilt diese extreme Position nicht, stimmt aber zu, dass Menschen Ordnung in zufälligen Daten falsch wahrnehmen, und deshalb ist die visuelle Inspektion von Preischarts nicht vertrauenswürdig.
 - In einer zufälligen Lichtfolge mit festen Anteilen von 70 und 30 Prozent suchen Menschen ein Muster, selbst wenn ihnen gesagt wird, die Folge sei zufällig. Frequency Matching trifft nur in 58 Prozent der Fälle, immer das häufigere Licht zu wählen in 70 Prozent.
 - Ratten und Tauben wählen die optimale Strategie und schlagen damit die meisten Menschen. Wolford et al. (2000) führen das darauf zurück, dass Menschen auch in einer als zufällig bezeichneten Folge ein Muster vermuten und es entschlüsseln wollen.
+- Der statistische Fall gegen die absolute Unabhängigkeit aufeinanderfolgender Preisänderungen war angesichts des Aufwärtstrends überraschend schwach. Die Herausforderung an die Techniker wurde, größere als normale Gewinne ihrer Regeln zu zeigen.
+- Es wurde vertreten, Preisänderungen gehörten nicht zur Normalverteilung um einen Trend, sondern zu stabilen Pareto-Verteilungen, deren Grenzfall die Normalverteilung ist. Diese fat-tailed Verteilungen haben unendliche Varianz, sodass der übliche Portfolioansatz mit σ nicht verwendet werden kann. Fama (1965) zeigt eine ähnliche Analyse mit einem anderen Streuungsparameter.
+- Effizienz ist eine notwendige Bedingung für das Gleichgewicht, aber nicht hinreichend. Ein Beweis der Kapitalmarkteffizienz bestätigt nicht alle Annahmen von Kapitel 9.
 
 ## Beispiele
 
@@ -331,6 +347,16 @@ aktualisiert: 2026-12-01
 - Warren Buffett schrieb 1988, wer richtig beobachtet, dass der Markt häufig effizient ist, und schließt, er sei immer effizient, verwechsle zwei Sätze, die so verschieden sind wie Tag und Nacht.
 - George Soros, mit 39,6 Milliarden Dollar Nettogewinnen, nannte die Effizienzmarkthypothese market fundamentalism.
 - Robert Shiller nannte 1992 das Argument für die Effizienzmarkthypothese einen der bemerkenswertesten Irrtümer in der Geschichte des ökonomischen Denkens.
+- Die schwachen Tests betreffen die Unfähigkeit, künftige Preise aus vergangenen Preisen gewinnbringend vorherzusagen. Die semi-starken Tests prüfen, ob neue Information, etwa Splits, Gewinne, Dividenden und Zinsänderungen, schnell und unverzerrt in einen neuen Gleichgewichtspreis eingeht, sodass spätere Anpassungen ebenso wahrscheinlich in die eine wie in die andere Richtung gehen.
+- Die Tests fanden eher schnelle Anpassungen nach der ersten öffentlichen Bekanntgabe und eine im Allgemeinen unverzerrte erste Anpassung. Ein Preistrend aus langsamer Verbreitung, der schnelles Handeln belohnen würde, tritt danach nicht auf.
+- Die starke Form fragt, ob irgendeine Information nicht im Preis steckt, sodass jemand überdurchschnittliche Gewinne erwarten kann. Gälte sie, wäre jeder Tag so gut wie jeder andere, irgendein Papier zu kaufen. Auch in akademischen Kreisen hat sie eine deutlich kleinere Anhängerschaft als die beiden anderen Tests.
+- Studien deuten an, dass Unternehmensinsider überlegene Information und höhere erwartete Renditen haben können. Andere Anleger haben nicht durchgängig höhere Renditen erzeugt. Die durchschnittliche Fondsperformance ist, wenn überhaupt, schlechter als der Markt, und vergangener Erfolg einzelner Fonds ist ein unzuverlässiger Wegweiser.
+- Der Anleger könnte bei zufälliger Auswahl besser abschneiden als mit dem durchschnittlichen Fonds. Weil Fonds als Träger von ebenso viel Information, Analyse und Diversifikation gelten wie irgendein Anleger, gilt das als starker Beleg der starken Form. Die starken Tests beruhen fast ganz auf der Fondsperformance.
+- Das Ausbildungsniveau einer Anzahl von Fondsmanagern ist nicht sehr hoch. Viele Fonds werden von kompetent ausgebildeten Managern geführt, noch mehr aber nicht.
+- Die Vergütung der meisten Fonds fördert suboptimales Verhalten: kleine Fonds gehen übermäßige Risiken ein, um die Jahresperformance-Listen anzuführen, neue Anteilseigner zu gewinnen und prozentuale Verwaltungsgebühren auf das Vermögen zu verdienen.
+- Große Fonds können wesentliche Beträge einer aussichtsreichen Emission nicht erwerben, ohne den Preis zu beeinflussen, außer die Position wird über die Zeit aufgebaut, und eine große Position in einem dünn gehandelten Titel lässt sich nicht leicht auflösen, ohne den Preis zu beeinflussen.
+- Selbst sehr lukrative kleine Unternehmen machten nur einen kleinen Prozentsatz des Vermögens eines großen Fonds aus, sodass die Fondsrendite nicht wesentlich stiege.
+- Gesetzliche Vorgaben zwingen offene Investmentfonds zu überdiversifizierten Portfolios.
 
 ## Eigene Erkenntnisse
 

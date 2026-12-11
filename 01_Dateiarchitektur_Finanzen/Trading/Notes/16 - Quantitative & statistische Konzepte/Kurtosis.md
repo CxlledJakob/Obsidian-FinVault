@@ -122,6 +122,11 @@ aktualisiert: 2026-12-11
 - Anleger suchen tendenziell positive Schiefe und niedrigere Kurtosis, also dünnere Ränder. Ob höhere oder niedrigere Kurtosis vorzuziehen ist, hängt von der gewünschten Art der Renditereihe ab.
 - Die Adjusted Sharpe Ratio von Pézier und White (2006) bestraft Exzess-Kurtosis über den Term ((K minus 3) geteilt durch 24) mal SR zum Quadrat.
 - Der modifizierte VaR nach Favre und Galeano (2002) passt den VaR per Cornish-Fisher-Entwicklung an Kurtosis und Schiefe an und arbeitet schlechter bei extremerer Schiefe und Exzess-Kurtosis.
+- Die Kurtosis gehört zum vierten Moment um den Mittelwert. Sie misst die Spitzheit einer Verteilung und das Verhalten der Ränder.
+- Eine normale, glockenförmige Verteilung heißt mesokurtisch, eine flachere platykurtisch und eine steilere leptokurtisch.
+- Größere KU bedeuten eine spitzere Verteilung. Für eine mesokurtische Verteilung ist KU = +3, niedrigere Werte sind platykurtisch, höhere leptokurtisch.
+- Über die Wünschbarkeit der Kurtosis gibt es keine allgemeine Einigkeit, außer dass stark platykurtische Verteilungen unendliche Momente haben können und die Finanzanalyse erschweren.
+- Die Normalverteilung ist vollkommen symmetrisch und mesokurtisch.
 
 ## Funktionsweise
 
@@ -171,6 +176,7 @@ aktualisiert: 2026-12-11
 - Im Pinball-Beispiel sind m2 = 9,0291, m3 = 1,1095 und m4 = 222,7640. Die normierte Kurtosis ist (222,7640 / 9,0291²) − 3 = −0,2675.
 - Bei der Kurtosis −0,2675 liegt der Gipfel der Verteilung etwas niedriger und die Ränder sind etwas kürzer als bei einer echten Normalverteilung.
 - Im Beispiel beträgt die Kurtosis 2,43, die Exzess-Kurtosis minus 0,57 und die Stichproben-Exzess-Kurtosis minus 0,41, bei Summe der vierten Potenzen 13 116,28 und n gleich 24.
+- Im Dynamo-Quebec-Beispiel ist KU = 0,08598 / 0,03066 = 2,80. Die Verteilung ist leicht platykurtisch.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Leitzins
@@ -62,9 +62,18 @@ aktualisiert: 2026-11-29
 - Am 8. Oktober 1990, dem Tag des EWS-Beitritts zum Kurs von 1 Pfund je 2,95 D-Mark, begann die Bank of England, die Sätze von einem Hoch von 14,875 Prozent zu senken. Die letzte Senkung vor dem Black Wednesday war am 5. Mai 1992, 50 Basispunkte auf 9,875 Prozent.
 - Am 16. Juli 1992 hob die Bundesbank den Diskontsatz um 75 Basispunkte von 8,00 auf 8,75 Prozent an. Die Währung mit dem höheren Zins tendiert zur Aufwertung gegenüber der Währung mit dem niedrigeren Zins. Weil das Vereinigte Königreich kaum BIP-Wachstum hatte, konnte es die Sätze nicht anheben und musste intervenieren, um das untere Band von 2,778 D-Mark je Pfund zu halten.
 - Am 16. September 1992 hob die Bank of England den Leitzins auf 15 Prozent an und beschloss noch am selben Tag, das Europäische Währungssystem zu verlassen. Am Abend wurde die Anhebung auf 15 Prozent zurückgenommen.
+- Historisch steuert die Fed über das Offenmarktkomitee die Geldmenge einigermaßen, indem sie kurzlaufende Treasuries kauft und verkauft, den Zinssatz festlegt, den sie den Mitgliedsbanken zahlt, nahezu alle Banken sind eingeschlossen, und den Federal-Funds-Satz vorgibt.
+- Federal Funds sind Reserven über dem von der Fed verlangten Satz der Mitgliedsbanken. Sie werden unbesichert und über Nacht an Teilnehmer verliehen, denen die Kasse für Kreditvergabe und Reservepflicht fehlt.
+- Dieser Satz ist in den letzten Jahren stark umstritten. Die Fed senkte ihn nahe null und hebt ihn seither nur ganz leicht an.
+- Bis 1913 hatten die USA keine Zentralbank. Die Bank von England ist über drei Jahrhunderte alt. Die Panik von 1907 setzte die Ereignisse in Gang, die zum Federal Reserve System führten.
+- Geldpolitik und Staatsfinanzierung treffen den Satz der Treasuries, besonders den der Bills, unter den ersten. Geldmarktinstrumente sind untereinander stark substituierbar, deshalb schlägt eine Änderung der Bill-Sätze schnell auf die Sätze der anderen Instrumente durch.
 
 ## Funktionsweise
 
+- Die Investition hängt gegenläufig vom Zins ab: sie ist gleich dem Niveau bei Zins null minus der Zinselastizität mal dem Zins. Höhere Zinsen erhöhen die Kapitalkosten und senken, unter sonst gleichen Bedingungen, die Bereitschaft, in Anlagen und Ausrüstung zu investieren.
+- In der keynesianischen Kette kaufen Anleger mit überschüssigem Geld Anleihen, die Kurse steigen, und der Zins fällt, bis die Geldmenge freiwillig gehalten wird. Der niedrigere Zins steigert die Investition. Das reißt in der Liquiditätsfalle oder wenn die Investition auf den Zins nicht reagiert.
+- Die Kreditaufnahme des Bundes ist im Modell der leihbaren Fonds nicht zinssensitiv. Der Bund leiht oft mehr, wenn die Zinsen hoch sind, als wenn sie niedrig sind.
+- Mehr Geldmenge senkt im IS-LM-Schnitt den Zins und hebt das Einkommen. Mehr Staatsausgaben oder Investition hebt das Einkommen zu höheren Zinsen. Wirken beide zugleich, ist die Richtung des Zinses nicht festgelegt.
 
 ## Voraussetzungen
 

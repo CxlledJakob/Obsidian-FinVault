@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Market Impact
@@ -81,6 +81,20 @@ aktualisiert: 2026-12-01
 - Kennt der Händler den Indexeffekt je Aktienpunkt, hier 0,57, lautet dieselbe Schätzung 1.425,50 + (4,75 × 0,57) = 1.428,21.
 - Eine Aktie wird am häufigsten ausgesetzt, wenn wichtige Unternehmensnachrichten anstehen. Die Börse will den Anlegern Zeit geben, die Information aufzunehmen.
 - Die prozentuale Indexänderung aus einer Aktie ist die prozentuale Aktienänderung mal dem Gewicht der Aktie, gleich ob der Index preis-, kapitalisierungs- oder gleichgewichtet ist. Der neue Indexstand ist der alte mal (1 + Summe aus prozentualer Änderung der Aktie i mal ihrem Gewicht).
+- In einem sehr dünnen Markt muss der Käufer deutlich über dem letzten Preis bieten und der Verkäufer deutlich darunter verlangen.
+- Eine Aktie mit nur 100.000 Stück in Publikumsbesitz, die jährlich nur 10 Prozent der ausgegebenen und ausstehenden Aktien umschlägt, also 10.000 Aktien, kann von Abschluss zu Abschluss erhebliche Preissprünge zeigen. Kein einzelner Käufer oder Verkäufer kann dabei mehr als wenige Stücke auf einmal umsetzen, ohne den Preis zu bewegen.
+- In einem vollkommen wettbewerblichen Markt kann kein einzelner Käufer oder Verkäufer den Preis beeinflussen. Die Wertpapiermärkte erfüllen das für manche Papiere und für andere nicht.
+- Verkaufeten viele Anleger zugleich auf Margin, trieb ihr gemeinsamer Verkauf den Markt stärker nach unten, als er sonst gefallen wäre. 1929 erzeugte das Unterschreiten der Margin-Grenzen weitere Verkäufe und weitere Rückgänge; Thompson, Williams und Findlay (2003, S. 22) führen darauf den Crash vom 29. Oktober zurück.
+- Leerverkauf kann Abwärtsbewegungen der Kurse verstärken. Der Securities Exchange Act von 1934 erlaubt der SEC, dafür Regeln zu setzen.
+- Die Emissionsbank setzt den Preis einer Neuemission nach Marktbedingungen, Kursen vergleichbarer Papiere und den eigenen Vertriebskosten. Beim Firm Commitment garantiert das Konsortium diesen Preis, bei Best Efforts verkaufen die Banken nur als Agenten.
+- Im Primärmarkt, besonders bei jungen Firmen, fördern die Usancen der Emissionsbanken die Effizienz nicht. Ein nie gehandeltes Papier ist sehr schwer zu bepreisen, und nach der Erstemission steigen viele Aktien stark.
+- Beim wöchentlichen Angebot an Treasury Bills über mehrere Milliarden Dollar sollte ein Geschäft über mehrere Millionen den Markt kaum verrücken.
+- Länger laufende Emissionen sind kleiner. Wer am Markt 10 Millionen Dollar einer Unternehmensanleihe von 200 Millionen erwerben will, muss den Preis unter Umständen deutlich hinaufbieten, um die Order zu füllen.
+- Am Kapitalmarkt ist die Preisänderung aufeinanderfolgender Geschäfte in der Regel größer als am Geldmarkt.
+- Ratings mildern den Preiseinfluss in dünnen Märkten. Wer statt einer einzelnen Emission 10 Millionen Dollar Aa-gerateter Industrieanleihen mit Fälligkeit in 10 bis 15 Jahren sucht, erhält mehrere verschiedene Papiere zu einem deutlich angemesseneren Preis.
+- Große Fonds können wesentliche Beträge einer aussichtsreichen Emission nicht erwerben, ohne den Marktpreis zu beeinflussen, außer sie bauen die Position über die Zeit auf.
+- Eine große Position in einem dünn gehandelten Titel lässt sich nicht leicht auflösen, ohne den Preis zu beeinflussen.
+- Deshalb steigt die Rendite eines großen Fonds nicht wesentlich, selbst wenn die Aktien kleiner Firmen den Markt deutlich schlagen, weil diese Titel nur einen kleinen Prozentsatz des Fondsvermögens ausmachen.
 
 ## Funktionsweise
 
@@ -89,6 +103,7 @@ aktualisiert: 2026-12-01
 - High-Frequency-Händler können nahe einer Unterstützung große Sell Orders legen, um den nächsten Tick nach unten zu treiben.
 - Große institutionelle Orders, die früher als Block Trades liefen, werden in winzige Child Orders zerlegt, über Handelsplätze verteilt und über den Tag ausgeführt.
 - Wer ein großes Bid für Flipping hält, kann an die Flipper verkaufen und den Bid-Preis nach unten drücken.
+- Kauf oder Verkauf eines Wertpapiers verursacht Transaktionskosten, die den zu investierenden Betrag verringern. In der Portfolioselektion wurde das ignoriert, weil die Kosten unabhängig davon anfallen, was gekauft wird. Bei der Revision gilt das nicht.
 
 ## Voraussetzungen
 

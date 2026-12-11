@@ -131,6 +131,13 @@ aktualisiert: 2026-12-11
 - Alternativ dürfen solche Anzeigen die jährlichen Composite-Renditen mit klar genanntem Periodenende ausweisen oder, liegt die Auflage weniger als fünf Jahre zurück, die Renditen seit Auflage, ebenfalls über denselben Zeitraum wie die konforme Präsentation.
 - Die Beispielanzeige Global Equity Growth, Ergebnisse in US-Dollar vor Gebühren, mit den Stichtagen 31. März 2004 und 31. Dezember 2003, zeigt minus 3,84 Prozent Period-to-Date über drei Monate, minus 19,05 Prozent über ein Jahr, minus 14,98 Prozent per annum über drei Jahre und 0,42 Prozent per annum über fünf Jahre. Der MSCI World steht bei minus 4,94 Prozent, minus 19,54 Prozent, minus 16,37 Prozent und minus 1,76 Prozent.
 - Die GIPS Advertising Guidelines ersetzen die GIPS-Standards nicht. Sie gelten verpflichtend nur für Firmen, die in der Anzeige einen Compliance-Anspruch nach diesen Guidelines aufnehmen, und nur für Firmen, die die Standards bereits firmenweit erfüllen. Perioden unter einem Jahr bleiben auch in der Anzeige von der Annualisierung ausgenommen.
+- Das geometrische Mittel der Bruttorenditen ist höchstens so groß wie ihr arithmetisches Mittel, und die Compound Average Growth Rate liegt damit höchstens beim Durchschnitt der prozentualen Periodenrenditen.
+- Stets gilt, dass der terminale Bruttorenditefaktor höchstens so groß ist wie das arithmetische Mittel der Bruttorenditen, erhoben zur Zahl der Perioden. Dieses Mittel stellt den Endwert nicht wieder her.
+- Die CAGR wird manchmal interner Zinsfuß genannt. Der Text bevorzugt CAGR, weil der interne Zinsfuß zu dieser einfachen Analyse nicht vollkommen passt.
+- Um Über- oder Unterrenditen gegenüber dem Markt festzustellen, braucht man ein Maß der durchschnittlichen Aktienperformance. Einen vollkommenen Indikator gibt es nicht. Am weitesten verbreitet ist der DJIA, vor allem ein Blue-Chip-Maß, obwohl viele Anleger ihn für die gesamte Marktaktivität nutzen. Die S&P-Indizes haben eine breitere Basis als die Dow-Durchschnitte und sind der Dow-Rechnung statistisch überlegen.
+- Bei stetiger Aufzinsung und konstanten Sätzen mit g kleiner als i ist der Kurs einer Wachstumsaktie P0 gleich D geteilt durch (i minus g), und die Rendite zerfällt in die Dividendenrendite D/P0 plus das Wachstum der erwarteten Dividenden.
+- Die einfachste Rendite i gleich D/P0 gilt nur, wenn die Dividende über sehr lange Zeit hinreichend konstant bleibt, was bei manchen Income-Aktien und bestimmten Versorgern nicht völlig unrealistisch ist.
+- Ein Käufer von CEA zum Kurs von 138 Dollar am Ende von 2014 erwartet eine zusammengesetzte Jahresrendite von 12 Prozent, wenn die Dividende 2014 schon gezahlt ist und die Dividenden 2015 bis 2019 sowie der Endkurs von 199,40 Dollar mit 12 Prozent auf 138,03 Dollar barwertig werden.
 
 ## Funktionsweise
 
@@ -152,6 +159,13 @@ aktualisiert: 2026-12-11
 - Liegt der Cashflow am 236. Tag des dritten Jahres und dauert die Messperiode fünf Jahre, ist W^y_t = 5 minus (2 plus 236/365) = 2 plus 129/365.
 - Bacon rechnet sie als r_G = Produkt von i = 1 bis n von (1+r_i), erhoben zu f/n, minus 1. n ist die Zahl der Perioden, f die Zahl der Perioden im Jahr, monatlich 12 und vierteljährlich 4.
 - Das arithmetische Mittel ist die Summe der Periodenrenditen geteilt durch n. Arithmetisch steht für additive Beziehungen, geometrisch für multiplikative oder aufzinsende Beziehungen.
+- Die 72er-Regel setzt die ungefähre Zahl der Jahre bis zur Verdopplung als 72 geteilt durch den Zinssatz an. Sie gibt nur eine grobe Vorstellung der Aufzinsung und führt zu Endwerten, die durchweg unanschaulich sind.
+- Der Grenzwert der unterjährigen Aufzinsung ist die stetige: (1 + r/m) hoch (m t) geht gegen e hoch (r t), der Endwert ist Anfangswert mal e hoch (r t).
+- Bei 12 Prozent wachsen 1.000 Dollar in einem Jahr jährlich auf 1.120, halbjährlich auf 1.123,60, vierteljährlich auf 1.125,51, täglich bei 360 Tagen auf 1.127,47 und stetig auf 1.127,50 Dollar. Der Schritt von 360 Tagen zur stetigen Aufzinsung ist klein.
+- Der stetige Faktor über 20 Jahre bei 12 Prozent ist e hoch (0,12 mal 20) = 11,0231. Denselben Endwert erreicht ein Satz von 5 Prozent erst nach 48 Jahren.
+- In den meisten praktischen Anwendungen genügt eine Aufzinsung im Halbquartal, im Quartal oder monatlich. Stetige Aufzinsung dient vor allem der Näherung und der Mathematik und ist im Financial Engineering weit verbreitet.
+- Bei Festzinsanlagen sind 360 und 365 Kalendertage die gebräuchlichsten Jahreskonventionen; welche gilt, sagt der Zusammenhang oder der Branchenstandard. Handelstage sind etwa 252 im Jahr. Die tatsächliche Jahreslänge 365,25 wird fast nie verwendet.
+- Treasury Bills werden auf Diskontbasis quotiert. Bei 3 Prozent und 300 Tagen ist der Diskont 3 Prozent mal 300/360 = 2,5 Prozent, der Preis 975 Dollar je 1.000 Dollar Nennwert. Die genäherte wahre Rendite ist (25/975) mal (365/300) = 3,12 Prozent. Die Näherung unterstellt jährliche Aufzinsung. Die äquivalente Anleiherendite rechnet die Regierung aufwendiger mit halbjährlicher Aufzinsung.
 
 ## Voraussetzungen
 
@@ -175,10 +189,12 @@ aktualisiert: 2026-12-11
 - Ein Maßstab, der die Nullhypothese für den Signifikanztest der Renditen von Long-Short-Signalen darstellt, ist ein Zufallssignal mit demselben Anteil von Long- und Short-Positionen.
 - Renditen für Zeiträume unter einem Jahr zu annualisieren ist schlechte Performancepraxis. Anzunehmen, die im Jahr bisher erzielte Rendite halte für den Rest des Jahres an, ist unangebracht.
 - Jede Lücke in der Performancehistorie, wie kurz auch immer, macht es unmöglich, die Lücke zu überbrücken und die Renditen zu kumulierten und damit annualisierten Renditen zu verketten. Einen Index für die Lücke einzusetzen ist nicht Best Practice.
+- Die 72er-Regel gibt Paciolis Zusammenfassung von 1494 grob so wieder: Wer wissen will, in wie vielen Jahren ein Kapital bei gegebenem Jahresprozentsatz sich verdoppelt, wenn der Zins dem Kapital zugeschlagen wird, behält 72 im Sinn, teilt sie durch den Zins, und in so vielen Jahren ist das Kapital verdoppelt.
 
 ## Risiken und Grenzen
 
 - Die interne Rendite, deren jährliche Form diese Gleichung löst, unterstellt eine einzige konstante Renditekraft über die ganze Messperiode. Die Annahme trifft selten zu, weil Anlagerenditen kaum konstant sind, und sie verhindert die Zerlegung der internen Rendite in Anlagekategorien.
+- Log-Renditen sind mathematisch nützlich, in der Finanzpraxis aber weniger verbreitet als Prozentzahlen. Der Text hält prozentuale Renditen von 10.500 Prozent für kognitiv bedeutungslos und verlangt eine andere Skala. Die Näherung des Logarithmus gilt nur für Beträge der prozentualen Rendite unter 1, und in vielen Jahren verlieren Hunderte von Aktien 50 Prozent oder mehr, während Dutzende über 100 Prozent gewinnen.
 
 ## Beispiele
 
@@ -244,6 +260,13 @@ aktualisiert: 2026-12-11
 - Das arithmetische Mittel dieser fünf Jahre ist 4,3 Prozent. Fünfmal mit sich selbst aufgezinst ergibt es 23,4 Prozent und liegt damit über der kumulierten Rendite von 18,2 Prozent.
 - Die annualisierte Rendite desselben Beispiels ist 3,4 Prozent. Fünfmal aufgezinst bleibt die kumulierte Rendite bei 18,2 Prozent.
 - Bei plus 20 Prozent und danach minus 20 Prozent wird aus 100 Pfund zuerst 120 Pfund und dann 96 Pfund. Das arithmetische Mittel ist 0 Prozent. Die annualisierte Rendite ist (1,2 mal 0,8) hoch 1/2 minus 1 = minus 2,02 Prozent und trifft aufgezinst den Endwert von 96 Pfund.
+- Bei den Bruttorenditen 1,10, 1,05, 0,95 und 1,20 ist der terminale Faktor 1,3167. Das arithmetische Mittel 1,075 ergibt zur vierten Potenz 1,3355. Das geometrische Mittel ist 1,07123, die CAGR 0,07123, und diese vierte Potenz trifft 1,3167. Der Durchschnitt der prozentualen Renditen ist 0,075.
+- Seit 1926 warf der durchschnittliche 30-Tage-Bill etwa 3 Prozent ab. Nach dem Kollaps 2007 hielt die Fed die Sätze extrem niedrig. 30-Tage-Bills warfen regelmäßig nur wenige Basispunkte ab, und an einigen Tagen wurden die Renditen negativ. Ein Basispunkt ist ein Hundertstel eines Prozents.
+- 2012 lag eine Bill-Rendite bei nur etwa 20 Basispunkten. Auf 100.000 Dollar sind das 200 Dollar im Jahr, nach 36 Prozent Bundeseinkommensteuer 128 Dollar oder 0,128 Prozent.
+- Elmira Gas zahlt seit 30 Jahren konstant 1 Dollar Dividende und soll das fortsetzen. Bei einem Kurs von 10 Dollar ist die Rendite 10 Prozent, und bei einer geforderten Rendite von 10 Prozent ist der Kurs 10 Dollar.
+- Fällt die von den Anlegern geforderte Rendite auf Elmira auf 9 Prozent, steigt der Kurs auf 11,11 Dollar. Der Käufer zu 10 Dollar erhält die Dividende von 1 Dollar und einen Kursgewinn von 1,11 Dollar, der allein aus der Änderung des allgemeinen Zinsniveaus stammt und ebenso auf Elmira-Anleihen hätte entstehen können.
+- Mrs. Ima Widow hält Grand Union Power fünf Jahre. Die Dividende ist 2 Dollar, der Kurs 23,375 Dollar, und bei einer erwarteten Rendite von 8 Prozent in fünf Jahren ist der Kurs dann 25 Dollar. Mit 12 Prozent kommt der Barwert auf 23,39 Dollar, die erwartete Rendite also auf etwa 12 Prozent.
+- Hat Grand Union die Dividende gerade gezahlt, liegt der Kurs um 2 Dollar niedriger bei 21,375 Dollar, und der Barwert bei 12 Prozent ist 21,39 Dollar, die Rendite bleibt also etwa 12 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

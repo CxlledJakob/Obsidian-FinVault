@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Kapitalerhalt
@@ -98,6 +98,14 @@ aktualisiert: 2026-12-01
 - Wer mit Optionen erfolgreich sein will, muss langfristig im Spiel bleiben. Zwingt kurzfristiges Pech zum Ausstieg, nützt die langfristige Wahrscheinlichkeitstheorie nichts. Spreading ist das Hauptmittel, diese kurzfristigen Folgen zu begrenzen.
 - Ein Kasino, das nur mit 50.000 Dollar hinterlegt ist, scheidet durch einen Verlust von 70.000 Dollar auf eine einzelne Wette von 2.000 Dollar aus. Die Auszahlung wäre 72.000 Dollar abzüglich des Einsatzes. Einsatzgrenzen sollen verhindern, dass ein einzelner großer Gewinn das Kasino überwältigt.
 - Die Mittel eines erfahrenen Händlers bestimmen mit, welches Risiko er annimmt. Ebenso bestimmt die Zahl der Wege, auf denen er Risiko wegspreaden kann. Dadurch kann sein Risiko kleiner sein als das eines viel kleineren Händlers ohne diese Wege.
+- Das versicherte Einlagenkonto einer Geschäftsbank bietet Sicherheit des Kapitals und Liquidität; historisch lagen die Renditen nahe an der Inflationsrate, und als Anlage verlangt es wenig Analyse.
+- Wird eine gescheiterte Bank vom Staat übernommen, kann der Einleger Wochen oder länger auf sein Geld warten. Die Einlagenversicherung der Federal Deposit Insurance Company ist der Höhe nach begrenzt, sodass Verwalter großer Summen sie nicht nutzen können und typischerweise in US-Treasury Bills oder Äquivalente gehen.
+- Viele sonst erfolgreiche Menschen haben nur vage Ziele wie Kapitalzuwachs oder Sicherheit des Kapitals und ersetzen solide Fakten durch allgemeine Eindrücke.
+- Zwischen der erwarteten Rendite und dem übernommenen Risiko besteht im Allgemeinen eine positive Korrelation. Die Entscheidungen müssen Fähigkeit und Wunsch des Anlegers abbilden, Risiko zu tragen.
+- Unternehmer sollten ihr Anlageportfolio besonders beachten, weil sie oft einen großen Vermögensanteil in den eigenen Geschäften halten und ihre persönlichen Risikopräferenzen für die Auswahl bestimmen müssen.
+- Am Geldmarkt stehen Sicherheit des Kapitals und Liquidität an erster Stelle. Er ist ein Markt geldnaher Papiere von in der Regel hoher Anlagequalität, auf dem vorübergehend ungenutzte Mittel eine gewisse Rendite bringen sollen.
+- Zur Erwartung einer Rendite in angemessener Frist gehört die Sicherheit dieser Rendite und die Sicherheit der Anlage selbst.
+- Nominal gilt das Kapital in US-Staatsanleihen als frei von Ausfallrisiko, weil der Staat Geld schaffen kann. Das erhält die Kaufkraft nicht: bei einer Bill-Rendite von etwa 20 Basispunkten, 36 Prozent Steuer und Inflation über 2,50 Prozent verliert der Anleger real etwa 2,37 Prozent im Jahr.
 
 ## Funktionsweise
 
@@ -107,6 +115,7 @@ aktualisiert: 2026-12-01
 
 ## Anwendung im Trading
 
+- Weil die Assets der Banken die Gelder der Einleger sind und die Anlagen der Lebensversicherer die Reserven der Versicherungsnehmer, galt, dass wenig Risiko eingegangen werden darf; die Portfolioregulierung spiegelt das. Fonds stehen näher am Geschäftsrisiko und sind beim Risiko der haltbaren Assets weniger streng reguliert.
 
 ## Regeln und Kriterien
 
@@ -138,6 +147,7 @@ aktualisiert: 2026-12-01
 - Konservative Bewertungen können dazu führen, Anlagen auszulassen, die im Rückblick erfolgreich gewesen wären. Sie verhindern aber erhebliche Verluste, die aus weniger konservativen Unternehmensbewertungen folgen würden.
 - Ein Schnäppchen ist zu prüfen und erneut zu prüfen. Allein irrationaler oder gleichgültiger Verkauf kann es billig gemacht haben, es können aber auch Eventualverbindlichkeiten, anhängige Prozesse oder ein überlegenes Produkt eines Wettbewerbers dahinterstehen.
 - Wer sich auf das beschränkt, was er bewerten kann, und nicht auf jeden Wurf schlägt, verbessert seine Ergebnisse. Für jedes nicht bewertbare Geschäft gibt es viele bewertbare.
+- Eine Faustregel legt genug des Portfolios in Anleihen, dass die Zinsen plus eine symbolische Dividende aus dem Aktienrest die Mindesteinnahme in allen außer den allerschlechtesten Jahren decken.
 
 ## Risiken und Grenzen
 
@@ -160,6 +170,7 @@ aktualisiert: 2026-12-01
 - Das Zins-Reset gibt den Anschein einer sinnvollen Zusicherung des Kapitalerhalts und ist praktisch wertlos. Es gibt keinen Zinssatz, der die Anleihen eines schwer notleidenden Emittenten zum Nennwert handeln lässt.
 - Eine Emission 16-prozentiger Anleihen der Western Union Corporation wurde auf einen Kupon von 19,25 Prozent zurückgesetzt, als Western Union schon mit einem Fuß im Grab stand. Die Kurse reagierten nicht und fielen schnell aus den 80ern in die 40er und dann noch tiefer.
 - Die Anleihen von Maxxam, Inc. waren ein Beinahe-Erfolg: auf Handel zum Nennwert zurückgesetzt, verkauften sie sich trotz damals starker Geschäftsergebnisse nicht über 95. Drexel konnte 1989 die Anleihen der Jim Walter Corporation nicht zurücksetzen, und die Firma musste Insolvenz anmelden.
+- Scheitert die sprichwörtliche Witwe daran, das benötigte Einkommen zu verdienen, ist ihr Kapital rasch aufgezehrt, und sie wird zum Fürsorgefall. Ihr Einkommensbedarf ist groß im Verhältnis zum Kapital und dauert lange; der Manager legt deshalb den größten Teil oder das ganze Portfolio in Staatsanleihen, Aktien höchstens von defensiver Einkommensart.
 
 ## Beispiele
 

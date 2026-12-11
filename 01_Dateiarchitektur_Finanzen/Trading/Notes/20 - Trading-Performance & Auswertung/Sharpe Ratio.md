@@ -197,6 +197,11 @@ aktualisiert: 2026-12-11
 - M²-Überschussrendite und Differential Return desselben Portfolios weichen voneinander ab, weil die Sharpe-Geraden von Portfolio und Benchmark auseinanderlaufen.
 - GH1 von Graham und Harvey (1997) entspricht der Differential Return auf einer Effizienzgrenze aus Benchmark und risikofreiem Satz. Die Variabilität des risikofreien Satzes ist dabei nicht notwendig null.
 - GH2 entspricht M²: steigende Gewichte der tatsächlichen Portfoliorendite werden mit sinkenden Gewichten des risikofreien Satzes kombiniert und beim Risiko der Benchmark gemessen.
+- Sharpe (1966) schlägt eine Reward-to-Variability-Ratio vor, verwandt mit der Steigung der Capital Market Line: (µi minus reiner Zins) geteilt durch σi.
+- Sharpe berechnet die Steigung der Borrowing-Lending-Linie durch das gegebene Portfolio. Eine größere Steigung ist wünschenswerter.
+- Über die Portfolios J und K lässt sich a priori nichts sagen, bevor die Borrowing-Lending-Linien ergänzt sind. Danach dominiert eine Kombination aus dem Portfolio J mit größerer Rendite je Variabilität und risikolosen Anlagen jede Kombination aus K und Anlagen.
+- Die Ratio wird regelmäßig benutzt, um Portfoliorenditen um das Risiko zu bereinigen und diese risikobereinigten Renditen mit Marktdurchschnitten wie S&P 500 und DJIA zu vergleichen.
+- Sharpe- und Treynor-Ratio messen beide die Überschussrendite je Risikoeinheit. Die Sharpe Ratio liefert sie je Einheit Gesamtrisiko, gemessen als Standardabweichung, die Treynor Ratio je Einheit systematischen Risikos.
 
 ## Voraussetzungen
 
@@ -242,6 +247,9 @@ aktualisiert: 2026-12-11
 - Für alle verglichenen Portfolios muss derselbe risikofreie Satz verwendet werden. Er ist die Rendite einer risikolosen Anlage, zum Beispiel Zinsen auf Kasse oder Treasury Bills, und ist ohne Variabilität erreichbar.
 - Zum Vergleich mehrerer Portfolios ist M² der Sharpe Ratio und der Differential Return überlegen, weil die angepasste Benchmarkrendite für alle Portfolios dieselbe bleibt. Die Differential Return verlangt je Portfolio eine eigene risikoangepasste Benchmarkrendite.
 - Anleger sollen hohe Durchschnittsrenditen, niedrigere Varianz oder Standardabweichung, positive Schiefe und niedrigere Kurtosis bevorzugen.
+- Lintner (1965) setzt die Überschussrendite Xi gleich µi minus reiner Zins. Für das Zwei-Asset-Portfolio mit risikolosem zweiten Asset folgt µ gleich reiner Zins plus θ mal σ, mit θ gleich (µ1 minus reiner Zins) geteilt durch σ1. Wer θ maximiert, maximiert µ für gegebenes σ und gegebenen reinen Zins.
+- Das optimale Portfolio nach dem Excess-Return-Kriterium ist der Tangentialpunkt eines Strahls aus dem reinen Zins mit der Effizienzgrenze. Wird Roys Katastrophenniveau D gleich dem reinen Zins gesetzt, wählen Roy und Lintner dasselbe Portfolio.
+- Das Excess-Return-Kriterium ist für Risikoaverse nur universell anwendbar, wenn das Separationstheorem gilt, das unter anderem annimmt, das Portfolio könne zum selben Satz, dem reinen Zins, Kredit aufnehmen und vergeben.
 
 ## Risiken und Grenzen
 
@@ -263,6 +271,11 @@ aktualisiert: 2026-12-11
 - Eine Hochfrequenzstrategie auf den E-mini S&P 500 mit 200 Prozent durchschnittlicher Jahresrendite, Sharpe Ratio 6 und 50 Sekunden mittlerer Haltedauer ist als Backtest skeptisch zu sehen, weil Ordertypen, Ausführung und Mikrostruktur die Leistung bestimmen.
 - Negative Renditen erzeugen negative Sharpe Ratios, die weiterhin Bedeutung haben. Bei negativen Renditen ist mehr Variabilität günstiger als weniger, deshalb sind negative Sharpe Ratios schwer zu lesen, wenn höhere Variabilität stets als unerwünscht gilt.
 - Die Sharpe Ratio wird manchmal als risikobereinigte Rendite bezeichnet; sie ist eine Ratio. Sie ordnet Portfolios, die Größe der relativen Performance bleibt aber schwer zu beurteilen.
+- Sharpe-, Treynor- und Jensen-Maß sind gegen Portfolios mit hohem Risiko verzerrt, weil sie die Ungleichheit von Aufnahme- und Anlagezins und die resultierende Nichtlinearität von Security Market Line und Capital Market Line nicht anerkennen.
+- Ex-post-Renditen nützen für eine heutige Anlage nur, wenn vergangene überdurchschnittliche Fähigkeit etwas über künftige Fähigkeit sagt. Die angeführte Empirie stützt das kaum.
+- Die Autoren betonen return variability statt Risiko, weil die Ergebnisse vergangener Ereignisse heute mit Sicherheit bekannt sind. Die Verwendung der Renditevariabilität als Risiko ist hier ein anderer Risikobegriff.
+- Für operative Entscheidungen muss man annehmen, dass das vergangene Risiko-Rendite-Verhalten von Managern oder Portfolios künftig erhalten bleibt. Manager sollen nicht allein nach der Rendite beurteilt werden, sondern nach der um das Risiko bereinigten Rendite.
+- Anleger schneiden im Durchschnitt gleich gut oder besser ab, wenn sie Wertpapiere zufällig wählen, als mit dem durchschnittlichen Investmentfonds. Die neuere Arbeit verlangt, dass Fonds in riskanteren Papieren höhere Renditen aufweisen.
 
 ## Beispiele
 

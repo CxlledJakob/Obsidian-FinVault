@@ -192,9 +192,43 @@ aktualisiert: 2026-12-11
 - Theoretisch soll die Wesentlichkeit vor allem auf der Liquidität der Assetklasse und auf der eingesetzten Anlagestrategie beruhen.
 - Feste Wesentlichkeitsgrenzen für jede Assetklasse sind unpraktisch, weil die globalen Märkte sich ändern und die Einschätzung subjektiv bleibt.
 - Bei einem Emerging-Market-Fixed-Income-Composite kann schon 10 Prozent des Portfoliomarktwerts als Significant Cash Flow gelten, bei einem liquideren Composite wie europäischen Aktien erst ein Betrag von mehr als 50 Prozent des Marktwerts.
+- Für die fehlende Marktgängigkeit einer Privatplatzierung erhalten die Geber einen etwas höheren Kupon. Die Ersterwerber halten das Papier in der Regel bis zur Fälligkeit.
+- Direkt platziertes Commercial Paper hat keinen Sekundärmarkt. Nur im Härtefall kauft der Emittent es vorzeitig zurück.
+- Kleine Kommunalemissionen haben oft eher illiquide Sekundärmärkte.
+- In einem dünnen Markt kann eine große Order den Preis bewegen. Wer 10 Millionen Dollar einer Unternehmensanleihe von 200 Millionen am Markt kaufen will, muss den Preis unter Umständen deutlich hinaufbieten.
+- Jenseits von sechs Monaten wird der Devisenterminmarkt der meisten Währungen dünn, und selbst bei den aktivsten Währungen ist eine Zusage über wenige Jahre hinaus schwer. Das Währungsrisiko langer Auslandsanlagen lässt sich damit kaum decken.
+- Bei Eurodollar-Einlagen sind Panik oder Ausfall nicht auszuschließen. Die Bank schafft eine Dollarverbindlichkeit, die ihre eigene Regierung in der Krise nicht stellen muss, und Regulierung, Offenlegung sowie Einlagensicherung lassen zu wünschen übrig.
+- Am Kapitalmarkt ist die Preisänderung von Geschäft zu Geschäft in der Regel größer als am Geldmarkt, und die Geld-Brief-Spanne ist weiter.
+- Kurzfristige Gläubiger, Anleihegläubiger und Aktionäre achten auf die Liquidität der Firma. Für kurzfristige Gläubiger hängt die Zahlung ihrer Ansprüche davon ab, ob die Firma Vermögen in Kasse verwandeln kann. Für Anleihegläubiger kann nachlassende Liquidität die Sicherheit der Schuld beeinträchtigen. Für Aktionäre können die Dividenden gefährdet sein.
+- Selbst bei ausreichendem Anlagevermögen kann die Umwandlung in Kasse teuer sein, unter dem ökonomischen Wert liegen und Zeit kosten. Muss Anlagevermögen verwertet werden, um kurzfristige Verbindlichkeiten zu decken, kann die langfristige Ertragskraft leiden.
+- Sind die kassennahen Aktiva, also Kasse, Forderungen und in manchen Fällen Vorräte, niedrig im Vergleich zu bald fälligen Verbindlichkeiten, kann die Zinszahlung an die Gläubiger gefährdet sein.
+- Eine Firma kann technisch insolvent sein, obwohl die Bilanz mehr Gesamtaktiva als Gesamtverbindlichkeiten zeigt. Verpflichtungen von den Löhnen bis zu den langfristigen Gläubigern hängen an der Kasse und nicht an einem positiven Nettovermögen.
+- Geht der Firma die Kasse aus, kann sie zu suboptimalen operativen und finanziellen Entscheidungen gezwungen werden.
+- Das Basic Defensive Interval misst, wie lange die Firma Barverpflichtungen aus liquiden Mitteln decken kann: (Kasse plus kurzfristige Wertpapiere plus Forderungen) geteilt durch die täglichen operativen Ausgaben.
+- Bei American Funeral Supplies 2013 werden die täglichen Ausgaben als (4.320 plus 874) geteilt durch 365 gleich 14,2 Millionen Dollar angesetzt. Die liquiden Mittel sind 951 plus 239 plus 630 gleich 1.820 Millionen. Das Intervall beträgt etwa 128 Tage, rund vier Monate ohne neue Zahlungseingänge aus künftigen Umsätzen, vorausgesetzt alle Forderungen gehen in dieser Frist ein.
+- Die Reihe des Basic Defensive Interval von AFS lautet 102, 121, 113 und 128 Tage für 2010 bis 2013.
+- Bei AFS haben sich Kasse und die Liquiditätsquoten über vier Jahre stark verbessert, die Note Payables sind vollständig getilgt, und das Net Working Capital ist von negativ im Jahr 2010 auf stark positiv im Jahr 2013 gestiegen. Die Liquidität ist so hoch, dass sie sogar abgebaut werden könnte, wenn ein attraktives Übernahmeziel käme.
+- Umschlagskennzahlen, besonders die des Working Capital, geben zusätzlich Hinweise auf den Cash-Zyklus, also die Umwandlung von Forderungen und Vorräten in Kasse.
+- Ist ein Kassenbestand aufgebaut und sind die Cashflows über die Zeit unabhängig, kann die Kasse in schlechten Jahren die Zinsen tragen und in guten Jahren wieder aufgefüllt werden. Hängen die Ströme, wie wahrscheinlicher, zusammen, folgt ein schlechtes Jahr auf das andere, und die Kasse ist bald erschöpft.
+- Kredit, um Zinsverpflichtungen zu erfüllen, wird selten gewährt und nur, wenn der Ergebnisrückgang vorübergehend erscheint.
+- Weil ein Konkurs verwaltungsmäßig teuer ist, machen viele Gläubiger große Zugeständnisse, um das Verfahren zu vermeiden.
+- Kasse, gehaltene marktgängige Wertpapiere und in manchen Fällen ungenutzte Bankkreditlinien können zum Cashflow im Nenner der Variationsbeziehung addiert werden und senken so die Wahrscheinlichkeit, dass die Mittel für die Ansprüche nicht reichen.
+- Über die Laufzeit einer Anleihe gilt das nur, wenn die Verteilungen der Jahres-Cashflows unabhängig sind; Liquiditätsbestände schützen die Wertpapierhalter gegen kurzfristige Schwankungen der Emittentenflüsse, nicht gegen einen langfristigen Trend.
+- In dünnen Märkten können die Käufe des Emittenten zur Erfüllung des Tilgungsfonds den Kurs nach oben zwingen.
+- Viele Kommunalanleihen unterliegen neben Zinsänderungs- und Ausfallrisiko einem Liquiditätsrisiko; etliche Emissionen werden sehr dünn gehandelt und können für einen schnellen Verkauf erhebliche Abschläge verlangen.
+- Die meisten Anleihen von Bundesstaaten und von Staaten garantierte Anleihen sind praktisch frei von Ausfallrisiko; Anleihen von Städten, Countys und Distrikten können beträchtliches Kupon- und Tilgungsrisiko tragen.
+- Bei American Funeral Supplies stieg das Basic Defensive Interval von 102 über 121 und 113 auf 128 Tage, und die Liquiditätsquoten wurden über vier Jahre deutlich besser.
+- Die Märkte für Wertpapiere gelten als verhältnismäßig effizient hinsichtlich Transaktionskosten und Liquidität. Dieser Vorteil gilt für alternative Anlagen wie Immobilien und Private Equity nicht ebenso, und sie lassen sich nicht vollständig befriedigend in die Portfolioselektion integrieren.
+- Große Fonds können von einer aussichtsreichen Emission keine wesentlichen Beträge erwerben, ohne den Marktpreis zu beeinflussen, außer die Position wird über die Zeit aufgebaut.
+- Hat ein Fonds eine große Position in einem dünn gehandelten Titel aufgebaut, lässt sich die Position nicht leicht auflösen, ohne den Preis zu beeinflussen.
+- Selbst wenn große Fonds kleine Unternehmen mit sehr lukrativem Kurspotenzial fänden, wären diese Aktien nur ein kleiner Prozentsatz des Fondsvermögens und könnten die Rendite nicht wesentlich heben.
 
 ## Funktionsweise
 
+- Eine Stundung gibt dem Schuldner mehr Zeit zur Zahlung. Sie ist besonders attraktiv, wenn die Zinsen noch ganz oder teilweise fließen und nur die Tilgung ausfällt.
+- Ein Vergleich, bei dem weniger als der geschuldete Betrag als volle Zahlung gilt, wird gewöhnlich genutzt, wenn die Zinszahlung gestoppt ist. Viele Gläubiger akzeptieren das, weil das Geld rasch anderweitig angelegt werden kann und die Einigung höher ausfallen kann als das Ergebnis eines Verfahrens.
+- Wird liquidiert, verkauft ein bestellter Verwalter die Aktiva zum besten erreichbaren Preis. Zuerst werden die Liquidationskosten bezahlt, dann rückständige Steuern, fällige Löhne und bestimmte andere Ansprüche.
+- Besicherte Gläubiger erhalten den Erlös der Aktiva, an denen sie Rechte haben. Deckt der Erlös den Anspruch nicht, werden sie für den Rest allgemeine Gläubiger. Reicht die Masse nicht, wird nach der Höhe der Forderungen anteilig verteilt. Danach kommen nachrangige Gläubiger, dann Vorzugsaktionäre. Ein Rest geht an die Stammaktionäre.
 
 ## Voraussetzungen
 
@@ -226,6 +260,9 @@ aktualisiert: 2026-12-11
 - Ein Portfolio wird dabei in einer Phase entfernt, in der die Transaktionskosten voraussichtlich hoch sind.
 - Die Absicht dieser Guidance ist nicht, Transaktionskosten zu verbergen, sondern die potenziell stärker störenden Folgen eines Significant Cash Flow aus der Composite-Messung zu nehmen.
 - Cashflows, die auf Composite-Ebene relativ klein und auf Portfolio-Ebene relativ groß sind, können die Performance des Portfolios verzerren und das Maß der Composite-Dispersion verfälschen.
+- Kauf oder Verkauf senkt über Transaktionskosten den anzulegenden Betrag. Bei der erstmaligen Selektion ließ sich das ignorieren, weil die Kosten unabhängig von der Auswahl anfallen sollten. Bei der Revision nicht.
+- Die Revisionsmodelle enthalten Steuern und Transaktionskosten, aber keine Informationskosten. Ohne letztere könnte fortlaufend revidiert werden. Weil Information und Rechnung Zeit und Geld kosten, ist offen, wie oft eine Revision zu prüfen ist.
+- Für alternative Anlagen fehlen Marktdaten selbst für Ex-post-Schätzungen von Risiko und Rendite, die Assetrenditen sind nicht unabhängig, und die Geschäfte sind nicht replizierbar.
 
 ## Beispiele
 
@@ -238,6 +275,10 @@ aktualisiert: 2026-12-11
 - Distressed und insolvente Papiere sind oft illiquide, und Anleger müssen Dutzende Situationen prüfen, um eine lohnende zu finden.
 - Ein nicht übertragbarer Kommanditanteil oder Aktien einer nicht öffentlichen Firma schließen den Anleger ein; er kann seine Meinung zu keinem Preis ändern. Eine liquide Aktie wie IBM lässt sich vor dem erwarteten Ereignis mit voraussichtlich geringen Folgen verkaufen.
 - Venture-Capital-Verluste sind oft vollständig, und die Illiquidität über die Laufzeit macht es schwer, selbst aus erfolgreichen Beteiligungen herauszukommen.
+- Bei Singleton lassen sich die Forderungen mit 80 Prozent des Buchwerts verwerten, die Vorräte mit 70 Prozent und das Anlagevermögen mit 40 Prozent. Die Liquidationskosten werden mit etwa 100 Millionen Dollar erwartet.
+- Die Verwertungserlöse betragen in der Aufstellung in Tausend 575.000. Davon haben die erstrangigen Hypothekengläubiger Anspruch auf 200 Millionen Dollar aus dem Verkauf der Anlagen.
+- Bei lebenswichtigen öffentlichen Diensten, etwa Versorgern und Eisenbahnen, wird fast immer reorganisiert statt liquidiert. In der Großen Depression der 1930er Jahre standen viele Bahnen 20 Jahre unter Receivership, bevor eine Reorganisation gelang.
+- Bei der Peel Corp. steigen die Wahrscheinlichkeiten voller Zinszahlung, wenn 1 Million Dollar Kasse zur Verfügung steht, bei der vorrangigen Anleihe von 0,9812 auf 0,9982 und bei der nachrangigen von 0,9671 auf 0,9962.
 
 ## Unterschiedliche Quellenpositionen
 

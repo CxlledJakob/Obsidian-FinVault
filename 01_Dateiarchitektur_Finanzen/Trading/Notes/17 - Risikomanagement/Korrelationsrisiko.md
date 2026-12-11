@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Korrelationsrisiko
@@ -62,9 +62,17 @@ aktualisiert: 2026-12-01
 - Diversifikation ist nicht die Zahl der Positionen, sondern wie verschieden ihre Risiken sind; die Streuung von Junk Bonds über mehrere Branchen schützte die Anleger nicht vor einem breiten Abschwung oder einer Kreditkontraktion.
 - Insolvente Schuldtitel, besonders vorrangige, sind wenig empfindlich gegenüber Schwankungen des Aktien- oder Anleihemarkts und bewegen sich eher mit dem Fortschritt der Reorganisation.
 - Liquidität erscheint in allgemein stabilen Zeiten hoch und hängt eng mit der Anlagemode zusammen; in der Panik kann sie nur zolltief sein.
+- Bei unabhängigen Zahlungsströmen ist das Gesamtrisiko die Wurzel aus der Summe der quadrierten und mit (1 plus i) hoch 2t abgezinsten Standardabweichungen der Dividenden und des Endkurses. Bei Ace und 10 Prozent ergibt das 7,94 Dollar.
+- Bei vollkommen korrelierten Rückflüssen wird jede Abweichung vom Mittel in einer Periode in allen anderen Perioden genau entsprechend gespiegelt. Das Gesamtrisiko ist dann die Summe der abgezinsten Standardabweichungen, bei Ace 9,52 Dollar.
+- Das Gesamtrisiko ist bei vollkommener Korrelation größer als bei Unabhängigkeit. Der Barwert von Dividendenstrom und Endkurs bleibt derselbe.
+- Notiert Ace bei 11,19 Dollar, also 19,13 minus 7,94, und sind die Verteilungen normal, ist die Wahrscheinlichkeit, weniger als 10 Prozent zu verdienen, etwa 0,16.
+- Das Gesamtrisiko ist bei vollkommen korrelierten Rückflüssen größer als bei unabhängigen. Im gemischten Fall liegt es dazwischen.
+- Im gemischten Fall stehen unter der Wurzel die abgezinsten Varianzen des unabhängigen Teils und zusätzlich die Quadrate der abgezinsten Standardabweichungen jedes vollkommen korrelierten Stroms.
+- Bei Ace, wenn der Dividendenstrom vollkommen korreliert ist und 80 Prozent der Kursschwankung am Dividendenrisiko hängen, beträgt die Gesamtstandardabweichung 8,09 Dollar und liegt zwischen den Extremen vollkommener Korrelation und Unabhängigkeit.
 
 ## Funktionsweise
 
+- Die Rechnung verwendet für den unabhängigen Kursteil 2,10 Dollar, abgezinst mit dem Faktor 0,564, und für den korrelierten Teil die Dividendenabweichungen 0,58, 0,64 und 0,76 Dollar mit den Faktoren 0,909, 0,826 und 0,751 sowie 8,40 Dollar Kursabweichung mit dem Faktor 0,751. Der Diskontsatz ist 10 Prozent.
 
 ## Voraussetzungen
 

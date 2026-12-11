@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Kapitalrendite
@@ -244,6 +244,27 @@ aktualisiert: 2026-11-29
 - Eine höhere Kapitalrendite bei unveränderten Kapitalkosten erhöht den Wert, in der Regel ohne gegenläufigen Effekt. Kommt die höhere Rendite aus deutlich riskanteren neuen Geschäften, können die Kapitalkosten so stark steigen, dass sie den Wachstumseffekt aufheben. Projekte schaffen Wert, solange ihre marginale Kapitalrendite ihre eigenen Kapitalkosten übersteigt, wie riskant sie auch sind.
 - Verdient eine Firma weniger als ihre Kapitalkosten, steigt der Wert durch bessere Projekte, noch stärker aber dadurch, dass sie gar nicht investiert und das Geld an die Eigentümer zurückgibt. Liquidation oder Teilliquidation kann der wertsteigerndste Weg sein, wenn die Kapitalkosten in dem Geschäft nicht verdient werden können.
 - Das Economic Value Added ist (Kapitalrendite minus Kapitalkosten) mal eingesetztes Kapital, gleich Nachsteuer-Betriebsgewinn minus Kapitalkosten mal eingesetztes Kapital. Der Kapitalwert eines Projekts ist der Barwert dieses Überschusses über die Projektlaufzeit.
+- Die Rendite auf die Investition ist eine Funktion der Fähigkeit, billig zu produzieren, also der Margen, und in Menge zu verkaufen, also des Umschlags. Die Renditekennzahlen fassen die Ertragslage der Firma zusammen.
+- Die Net-Earning-Power-Ratio ist der Jahresüberschuss geteilt durch die Gesamtaktiva. Bei American Funeral Supplies 2013: 857 geteilt durch 4.136 Millionen Dollar gleich 0,21. Die Reihe lautet 0,18, 0,18, 0,24 und 0,21 für 2010 bis 2013.
+- Die Ertragskraft der Gesamtinvestition ist EBIT geteilt durch die Gesamtaktiva, zugleich EBIT-Quote mal Total Asset Turnover. Sie misst das Einkommen für alle Investoren, Anleihegläubiger und Aktionäre, und nimmt den Leverage-Effekt aus der Relation Nettogewinn zu Gesamtaktiva. Bei AFS 2013: 1.530 geteilt durch 4.136 gleich 0,37. Die Reihe lautet 0,28, 0,33, 0,43 und 0,37.
+- Der Nettogewinn zum Stammkapital ist der Jahresüberschuss geteilt durch das gesamte Stammkapital. Bei AFS 2013: 857 geteilt durch 3.200 gleich 0,27. Die Reihe lautet 0,55, 0,36, 0,34 und 0,27.
+- Wenige börsennotierte Firmen verdienen auf das investierte Vermögen so viel wie AFS, weil recht starke Gewinnquoten mit fast ebenso starkem Asset Turnover zusammentreffen: recht hohe Preise auf einer relativ kleinen Vermögensbasis. Dahinter kann stehen, dass AFS relativ wenige Wettbewerber hat und diese weniger effiziente Kostenstrukturen haben. Alle drei Quoten sind im letzten Jahr gesunken.
+- Lebensmittelläden arbeiten oft mit Margen unter 3 Prozent, schlagen das Lager aber viele Male im Jahr um und erreichen so eine ansehnliche Rendite auf die Investition. Stahl, Autohersteller und derzeit Eisenbahnen haben hohe Margen und brauchen dafür eine sehr hohe Vermögensbasis.
+- Eine Firma mit nur vernachlässigbarer Rendite auf die investierten Aktiva ist außerstande, Dividenden zu zahlen.
+- Firmen mit sehr guten Investitionsrenditen schütten manchmal bewusst wenig aus und thesaurieren, weil die Wiederanlage in rentable Aktiva die künftigen Gewinne, das langfristige Dividendenpotenzial und den Kurs hebt.
+- Income-Aktien sind Papiere von Firmen, die auf das in den Aktiva investierte Kapital keine großen Renditen erzielen und den größten Teil des Verdienten bar ausschütten. Sie notieren fast nur auf der reinen Dividendenrendite.
+- Bei regulierten Firmen begrenzt die erlaubte Rendite auf Anlagen und Ausrüstung die Wachstumsrate. Die besten Beispiele für Income-Aktien mit unterdurchschnittlichem Risiko sind die Aktien amerikanischer Versorger.
+- Income-Aktien können auch überdurchschnittlich riskante Papiere schrumpfender Firmen sein, die ihre rentabelsten Wiederanlagemöglichkeiten ausgeschöpft haben, etwa Feuer- und Unfallversicherer und undiversifizierte Tabakaktien.
+- In der Wachstumsgleichung ist r die Rendite auf die Aktivbasis, und das EBIT ist r mal die Aktiva. Das Gewinnwachstum hängt an r und am Abstand r minus c auf dem fremdfinanzierten Teil.
+- Steigt die ausgewiesene Rendite auf die Gesamtinvestition von 20 auf 21 Prozent, ist nicht klar, dass eine Verbesserung stattgefunden hat, weil Gewinne und Gesamtinvestition über die Zeit und zwischen Firmen nicht streng vergleichbar sind.
+- Finanzfirmen mit schlechter Gewinnentwicklung wegen hoher Liquidität bieten einem findigen Management die Chance, die Investitionsrendite zu steigern, indem es aus Kasse in Hypotheken oder Konsumentenkredite wechselt.
+- Amerikanische Eisenbahnen hatten eine niedrige Ertragskraft ihrer Aktiva und notierten deshalb mit großen Abschlägen zum Buchwert. Nach der Deregulierung wurde diese Ertragskraft erheblich, und Berkshire Hathaway kaufte BNSF aus diesem Grund.
+- Steigt die Rendite auf die Gesamtinvestition von 20 auf 21 Prozent, ist nicht klar, dass eine Verbesserung stattgefunden hat, weil Gewinne und Gesamtinvestition nicht streng vergleichbar sind.
+- Eine Firma mit nur vernachlässigbarer Rendite auf die Asset-Investition ist nicht in der Lage, Dividenden zu zahlen; auch Firmen mit sehr guten Renditen auf die Investition schütten manchmal wenig aus, weil die Einbehaltung und Reinvestition in profitable Assets höhere künftige Gewinne und ein besseres langfristiges Dividendenpotenzial erzeugt.
+- Income Shares sind Aktien von Firmen, die keine großen Renditen auf ihre Asset-Investition erzeugen, aber den größten Teil des Verdienten als Bardividende ausschütten; sie notieren fast nur auf der reinen Dividendenrendite, weil die Wertsteigerung aus einbehaltenen Gewinnen begrenzt ist.
+- Income Stocks können überdurchschnittlich riskante Papiere schrumpfender Firmen sein, die ihre profitabelsten Reinvestitionsgelegenheiten ausgeschöpft haben, etwa Feuer- und Unfallversicherer und undiversifizierte Tabakaktien.
+- Income Stocks können auch unterdurchschnittlich riskante Papiere von Firmen sein, deren Kapitalrendite der Staat reguliert; ihre Wachstumsraten sind durch die erlaubte Rendite auf Anlagen und Ausrüstung begrenzt, und die besten Beispiele sind amerikanische öffentliche Versorger.
+- Finanzunternehmen halten große Bestände liquider Assets und zeigen deshalb gelegentlich eine schlechte Gewinnbilanz; eine einfallsreiche Geschäftsleitung kann die Rendite auf die Investition erhöhen, indem sie Liquidität abbaut und etwa von Kasse in Hypotheken oder Konsumentenkredite wechselt.
 
 ## Funktionsweise
 
@@ -283,6 +304,8 @@ aktualisiert: 2026-11-29
 
 ## Anwendung im Trading
 
+- Gewinn-, Umschlags- und Rendite-auf-Investition-Kennzahlen der Firma in vergangenen Jahren und vergleichbarer Unternehmen der Branche können als Leistungskriterien für die künftigen Aussichten dienen.
+- Sieht der Analyst eine starke Chance, dass ein Finanzunternehmen die Liquidität zugunsten ertragbringender Assets abbaut, soll er die möglichen Ergebnisse zu quantifizieren versuchen; das verlangt schwierige Annahmen über das Managementverhalten.
 
 ## Regeln und Kriterien
 
@@ -387,6 +410,11 @@ aktualisiert: 2026-11-29
 - Bruttoinvestition 2.431 Millionen, Gross Cash Flow 390 Millionen, Restwert 607,8 Millionen, Laufzeit 10 Jahre: konventioneller CFROI 11,71 Prozent gegen 8 Prozent reale Kapitalkosten. Mit ökonomischer Abschreibung 10,87 Prozent.
 - Drei Jahre nach der ursprünglichen Investition bleibt der CFROI bei unveränderten Inputs 11,71 Prozent. Ist der Marktwert des Assets auf 2,5 Milliarden gestiegen, beträgt die interne Rendite über die restlichen sieben Jahre 6,80 Prozent und liegt unter den realen Kapitalkosten von 8 Prozent.
 - Eine Firma mit 20 Prozent CFROI und 8 Prozent realen Kapitalkosten wird von Holt mit über die Zeit sinkendem CFROI projiziert. Madden (1998) belegt die Konvergenz an den größten 1.000 Firmen, nach CFROI sortiert und über die Zeit verfolgt.
+- Leafy könnte den Netto-Kassewert von 1,50 Dollar je Aktie in der Süßwarenfertigung zu einer Nettorendite von mindestens 10 Prozent anlegen. Das ergäbe 0,15 Dollar zusätzlichen Gewinn je Aktie.
+- Die Net-Earning-Power-Ratio von Winstone betrug 2011 0,02 und 2012 0,04; der Branchendurchschnitt 2014 liegt bei 0,06, und für 2010 ist kein Wert angegeben.
+- Equatoroid verdient 25 Prozent auf ihre Asset-Investition.
+- Die Old Conservative National Bank verdiente 2014 im Schnitt 5 Prozent auf marktfähige Wertpapiere, 10 Prozent auf Kredite und 8 Prozent auf Investments, dazu 1 Million Dollar Portfoliogewinne und 3,5 Millionen Dollar aus Kundendiensten, bei Betriebskosten von 9,9 Millionen Dollar, einem durchschnittlichen Satz von 2,18 Prozent auf Sicht- und Termineinlagen und einem durchschnittlichen Steuersatz von 50 Prozent.
+- Bei Dynamic Sinculator betragen das EBIT 41.000.000 Dollar und die Aktiva 50.000.000 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

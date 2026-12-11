@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Realzins
@@ -62,6 +62,11 @@ aktualisiert: 2026-11-29
 - In den Zeitvergleichen ist der Realzins der Nominalzins minus die erwartete Inflation. Der Anstieg des erwarteten Kurs-Gewinn-Verhältnisses von 6,35 auf 10,65 kommt vor allem aus dem Fall dieses Realzinses: In Periode 1 stehen 11 Prozent Nominalzins und 5 Prozent erwartete Inflation, in Periode 2 stehen 6 Prozent und 4 Prozent.
 - Bei sonst gleichen Bedingungen sollten Länder mit höheren Realzinsen niedrigere Kurs-Gewinn-Verhältnisse haben als Länder mit niedrigeren Realzinsen.
 - Land 1 hat 10 Prozent T-Bond-Satz und 4 Prozent erwartete Inflation, Land 2 hat 5 Prozent T-Bond-Satz und ebenfalls 4 Prozent Inflation. Das erwartete KGV ist 6,625 gegen 15,29. Mitunterschieden haben sich die Marktprämie, 4 gegen 5,5 Prozent, und das reale BSP-Wachstum, 2 gegen 3 Prozent, bei gleicher Ausschüttung von 50 Prozent. Der Abstand lässt sich über die Fundamentaldaten rechtfertigen.
+- Ein Käufer von Treasury Bills zu etwa 20 Basispunkten verdient auf 100.000 Dollar im Jahr 200 Dollar. Nach 36 Prozent Bundeseinkommensteuer bleiben 128 Dollar oder 0,128 Prozent. Bei einer Inflation über 2,50 Prozent hat er auf das Jahr gerechnet etwa 2,37 Prozent verloren.
+- Nach 2007 hielt die Fed die Sätze extrem niedrig. 30-Tage-Bills warfen regelmäßig nur wenige Basispunkte ab, und an einigen Tagen wurden die Renditen negativ: Anleger zahlten dem Staat dafür, ihm Geld leihen zu dürfen.
+- Seit 1926 lag die Rendite des durchschnittlichen 30-Tage-Bills bei etwa 3 Prozent.
+- Die reine Erwartungshypothese bezieht sich auf nominale Marktzinsen. Antizipierte künftige Inflation wird nach monetaristischer Sicht in die erwarteten Einjahreszinssätze eingearbeitet, und das Modell bleibt gültig, solange die übrigen Annahmen halten.
+- Falsch geschätzte künftige Inflation wirkt wie jeder andere Grund, der die Erwartungen verändert und die Prognosen aus Gleichung (3.22) scheitern lässt.
 
 ## Funktionsweise
 

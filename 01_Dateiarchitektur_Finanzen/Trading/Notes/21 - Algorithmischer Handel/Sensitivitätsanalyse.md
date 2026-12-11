@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Sensitivitätsanalyse
@@ -18,6 +18,7 @@ aktualisiert: 2026-12-01
 
 ## Kurzdefinition
 
+- Die Sensitivitätsanalyse zeigt, wie groß die Änderung des Werts einer einzelnen unabhängigen Variable sein muss, um das prognostizierte Ergebnis erheblich zu verändern.
 
 ## Kernaussagen
 
@@ -53,6 +54,10 @@ aktualisiert: 2026-12-01
 - Je nach Zeitpunkt und Größe der Cashflows können schon bescheidene Unterschiede im Diskontsatz den Barwert erheblich verändern.
 - Bei schnell wachsenden Unternehmen können schon kleine Unterschiede in der geschätzten jährlichen Wachstumsrate die Bewertung gewaltig treffen.
 - Private-Market-Käufer prüfen die Wirkung abweichender Annahmen auf die Bewertung, nachdem sie den Free Cashflow projiziert und diskontiert haben.
+- Die den exogenen Variablen in einem System von Prognosegleichungen zugewiesenen Werte sind selten mit Sicherheit bekannt. Der Analyst kann zuerst wahrscheinliche Werte einsetzen und die Ergebnisse dann prüfen, während weniger wahrscheinliche Werte verwendet werden.
+- Das Prognoseergebnis einer abhängigen Variable ist nicht genauer als der für die unabhängigen Variablen angenommene Input.
+- Die unabhängigen Variablen jeder Regressionsgleichung können Sensitivitätstests unterzogen werden. Die Analyse ist in mehreren Zusammenhängen einsetzbar.
+- Wird der Aktienkurs direkt prognostiziert, ohne die in diesem Buch empfohlene umfangreiche Fundamentalanalyse, kann die Sensitivitätsanalyse eine nötige Ergänzung werden.
 
 ## Funktionsweise
 
@@ -81,6 +86,8 @@ aktualisiert: 2026-12-01
 
 ## Risiken und Grenzen
 
+- Selbst ergänzt um die Sensitivitätsanalyse lässt das direkte Kursprognoseverfahren der Second Philadelphia zu wünschen übrig. R², die Koeffizienten der partiellen Bestimmung und F-Tests werden nicht mitgegeben.
+- Prognosegleichungen dieser Art sind mit großer Vorsicht zu nutzen. Angemessener, wenn auch schwieriger, ist es, Aktienwerte statt Preise über fundamentale Beziehungen zu projizieren.
 
 ## Beispiele
 
@@ -94,6 +101,9 @@ aktualisiert: 2026-12-01
 - Erhöht General Mills die Werbung um 200 Millionen auf 1.109 Millionen Dollar und gewinnt 1.200 Millionen Umsatz bei unveränderter Bruttomarge von 39,7 Prozent, entstehen 476 Millionen zusätzliche Bruttomarge. Abzüglich der zusätzlichen Werbung bleiben 276 Millionen Vorsteuergewinn und 173 Millionen nach Steuern. Die Marge steigt auf 8,4 Prozent. Wachsen Forderungen, Lager und sonstige Nettoaktiva proportional, bleibt der ATO bei 1,27 und die RNOA wird 10,7 Prozent. Wären die Zusatzumsätze margenärmer, fiele die RNOA geringer aus.
 - Der Nike-Analyst hält das Modell bereit, um Proforma und Wert zu ändern, wenn neue Information kommt. Nach dem höheren operativen Gewinn 2005 von 1.209 Millionen Dollar setzt er den Wert von 76,20 auf 82 Dollar. Zusätzlich prüft er, wie empfindlich der Wert auf andere Zukunftsszenarien reagiert, darunter steigende Zinsen, die die 8,6 Prozent Kapitalkosten heben.
 - 1989 lag bei Bloomingdale’s, Sea World und Hilton Hotels die höchste Wall-Street-Schätzung bis beim Doppelten der niedrigsten.
+- Bei Second Philadelphia ergibt die Basisschätzung mit einem Umsatz je Aktie von 10 Dollar einen Kurs von 22,04 Dollar. Bei 11 Dollar Umsatz je Aktie wird der Kurs 23,38 Dollar, bei 9 Dollar wird er 20,70 Dollar.
+- Eine Abweichung des Umsatzes je Aktie um 10 Prozent kann den prognostizierten Kurs um 6 Prozent verändern, angesetzt als 1,34 geteilt durch 22,04.
+- Liegt der Prime Rate bei 0,05 statt 0,06, steigt der Kurs um 0,26 Dollar. Liegt er bei 0,07, sinkt der Kurs um 0,26 Dollar. Diese Variable erscheint wenig sensitiv.
 
 ## Unterschiedliche Quellenpositionen
 

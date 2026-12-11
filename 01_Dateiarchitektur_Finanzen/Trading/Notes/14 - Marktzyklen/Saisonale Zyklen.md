@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Saisonale Zyklen
@@ -89,6 +89,10 @@ aktualisiert: 2026-12-01
 - In Energiemärkten können sehr kalte Winter und sehr heiße Sommer einzelne Monate dauerhaft teurer machen, weil Brennstoff im Winter zum Heizen und im Sommer zum Kühlen gebraucht wird.
 - In solchen Märkten ist ein verlässliches Modell der Volatilitätstermstruktur schwer zu bauen.
 - Die glatte Termstruktur um das Mittel gilt, wenn nur die jüngste Basisvolatilität und das Mittel wirken. In manchen Märkten kommt ein saisonaler Volatilitätsfaktor hinzu.
+- Bei Juli-Magerschweinen tendieren die Preise im August zu einem Minimum und steigen danach stetig bis zu einem Hoch im folgenden Mai.
+- Der Kauf von August-Magerschweinen am 12. Februar und der Verkauf am 1. Mai war über 15 Jahre in mehr als 80 Prozent der Fälle profitabel; viele saisonale Strategien haben in 100 Prozent der Fälle Gewinne gezeigt.
+- Rober Robens: Saisonale Preisbewegungen folgen normalen Marktbedingungen und Beziehungen, auf die Ökonomen und Analysten Empfehlungen stützen; verlässlich sind sie, wenn die treibenden Variablen feststehen, bei Rohstoffen oft Erzeugung und Ernte, freie Bestände und Lager, inländischer Verbrauch und Exportnachfrage.
+- Obwohl die Preise selbst schwer prognostizierbar sein können, gilt der Spread zwischen Kalenderkontrakten oder verwandten Rohstoffkontrakten als besser prognostizierbar.
 
 ## Funktionsweise
 
@@ -141,6 +145,7 @@ aktualisiert: 2026-12-01
 - Die atlantische Hurrikansaison läuft etwa von Anfang Juni bis Ende November, der Höhepunkt liegt im August und September.
 - Die US-Erdgasförderung sitzt an der nördlichen Küste des Golfs von Mexiko. Ein großer Hurrikan kann den Betrieb stören.
 - Oktober-Optionen verfallen gegen Ende September und erfassen die Volatilität auf dem Höhepunkt der Hurrikansaison. Deshalb handeln sie dauerhaft zu höherer impliziter Volatilität.
+- Der Kauf von Juli-Magerschweinen und der Verkauf von Juni-Magerschweinen am 9. März, gehalten bis zum 8. Mai, war von 1993 bis 2008 in 100 Prozent der Fälle erfolgreich, nach dem CME Group Commodity Products, 2008 Moore Research Report, Pork.
 
 ## Unterschiedliche Quellenpositionen
 

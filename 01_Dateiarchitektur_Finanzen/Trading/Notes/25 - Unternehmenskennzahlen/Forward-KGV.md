@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Forward-KGV
@@ -159,6 +159,9 @@ aktualisiert: 2026-11-29
 - Eine Firma mit einem aktuellen Verlust von 2,00 Dollar je Aktie, für die in fünf Jahren 1,50 Dollar Gewinn je Aktie erwartet werden, erhält ein Kurs-Gewinn-Verhältnis aus dem heutigen Kurs geteilt durch diese 1,50 Dollar.
 - Amylin Pharmaceuticals notierte im Mai 2011 bei 13,28 Dollar. Der Verlust der letzten zwölf Monate war 1,05 Dollar je Aktie, für 2011 und 2012 wurden Verluste von etwa 90 Cent je Aktie prognostiziert, für 2016 ein Gewinn von 1,25 Dollar je Aktie. Das Zukunfts-Kurs-Gewinn-Verhältnis ist 13,28 geteilt durch 1,25, also 10,62.
 - Amgens damaliges Kurs-Gewinn-Verhältnis von 12,42 bezieht sich auf Gewinne von 2010 und ist mit Amylins 10,62 auf den Gewinn 2016 nicht vergleichbar. Amgens Kurs-Gewinn-Verhältnis auf den für 2016 prognostizierten Gewinn je Aktie beträgt 7,45.
+- AFS notiert bei etwa 84 Dollar auf das für 2014 prognostizierte EPS von 10,75 Dollar mit einem KGV von 7,8. Der Analyst hält die Aktie deshalb für günstig.
+- Er rechnet mit einer Ausweitung des Multiples auf 9,3 für 2014. Bei 100 Dollar je Aktie läge das KGV bei 9,3 und weiter unter den aktuellen Marktdurchschnitten.
+- Das EPS des Vorjahres von 8,57 Dollar soll 2014 um etwa 25 Prozent auf 10,75 Dollar steigen. Historisch lag das Multiple über vier Jahre im Schnitt bei 7,2 und damit klar unter den Marktmultiples.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Handelsvolumen
@@ -143,6 +143,14 @@ aktualisiert: 2026-12-01
 - Beim Goldpreisrückgang 2013 fiel die Netto-Long-Positionierung nichtkommerzieller und nichtmeldepflichtiger Spekulanten drastisch auf Zehnjahrestiefs der Long-Positionen.
 - In der Bid-Ask-Spread-Regression für Nasdaq-Aktien zum Ende 2000 ist das monatliche Handelsvolumen in Dollar, geteilt durch den Firmenwert, eine unabhängige Variable mit dem Koeffizienten minus 0,11. Für eine Privatfirma wird dieses Volumen auf null gesetzt.
 - Die Gleichung lautet Spread gleich 0,145 minus 0,0022 mal ln des Jahresumsatzes minus 0,015 mal der Dummy für positiven Gewinn minus 0,016 mal Kasse zu Firmenwert minus 0,11 mal monatliches Handelsvolumen zu Firmenwert.
+- Bei ausreichendem Handelsvolumen, also zahlreichen Transaktionen, können Geschäfte sehr nahe am letzten Transaktionspreis stattfinden.
+- In sehr dünnen Märkten ist die Zahl der Abschlüsse so klein, dass Kaufgebote deutlich über und Verkaufsgebote deutlich unter dem letzten Preis liegen. Davon sind zahlreiche Aktien und noch mehr Anleihen betroffen.
+- Eine Aktie mit nur 100.000 Stück im Publikum, die jährlich nur 10 Prozent der ausgegebenen und ausstehenden Aktien umschlägt, also 10.000 Aktien, hat wahrscheinlich keine Tiefe und kann von Abschluss zu Abschluss stark springen.
+- Täglich werden in den USA Aktien und Anleihen im Wert von Milliarden Dollar gehandelt. Das gesamte Dollarvolumen an den Börsen ist geringer als im Freiverkehr, je Papier ist es bei gelisteten Titeln im Allgemeinen höher.
+- Der Staatsanleihenmarkt läuft fast ausschließlich außerbörslich, und das Dollarvolumen einzelner Staatstitel kann sehr groß sein.
+- An der Börse wird jeder Abschluss festgehalten; der Anleger sieht den letzten Preis, die Eröffnung des Tages und die aktuelle Notiz. Im Freiverkehr kann die Information über die letzte Transaktion fehlen.
+- Eine nur selten gehandelte Aktie ist gewöhnlich kein Listing-Kandidat.
+- Unter festen Kommissionen je 100 Aktien brachten große Orders, etwa über 100.000 Aktien, den Brokern enorme Provisionen. Bei Discount-Brokern liegen die Kommissionen heute oft unter einem Penny je Aktie.
 
 ## Funktionsweise
 

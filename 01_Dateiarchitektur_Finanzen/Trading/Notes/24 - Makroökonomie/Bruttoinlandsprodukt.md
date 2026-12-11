@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Bruttoinlandsprodukt
@@ -149,6 +149,12 @@ aktualisiert: 2026-11-29
 - In der Europäischen Union steigen mit der Alterung die Ausgaben, während die Einnahmen wahrscheinlich fallen, sofern die Arbeitsproduktivität nicht um denselben Betrag steigt. Das ist höchst unwahrscheinlich, wenn nicht unmöglich.
 - Die Sozialleistungen der EU-27 in Prozent des BIP steigen in der Projektion von 2010 auf 2035 bei den Renten von 10,2 auf 11,8, bei der Gesundheit von 6,8 auf 7,7 und bei der Langzeitpflege von 1,3 auf 1,8. Die Summe steigt von 18,3 auf 21,3 Prozent.
 - Seit 1970 wuchs die Weltbevölkerung um 90 Prozent, von 3.696 auf 7.022 Millionen. Die ab 65-Jährigen nahmen um 180 Prozent zu, die 0- bis 14-Jährigen um 33 Prozent, die 15- bis 64-Jährigen laut Abbildung um 119 Prozent. Das Medianalter vieler europäischer Länder liegt in den 40ern, das der Schwellenländer in den 20ern und 30ern.
+- Das moderne Bruttosozialprodukt entwickelte Simon Kuznets 1934 für einen Bericht an den US-Kongress. Damals war es das bevorzugte Maß der gesamtwirtschaftlichen Produktion. In den 1980er Jahren ersetzte es ein leicht abweichender Begriff, das Bruttoinlandsprodukt.
+- Coyle (2014): Die tatsächliche BIP-Zahl ist das Produkt eines gewaltigen Flickenteppichs von Statistiken und eines komplizierten Verfahrens, das die Rohdaten in den konzeptionellen Rahmen zwingt.
+- Im keynesianischen Modell ist das Niveau der gesamtwirtschaftlichen Aktivität Y die Summe aus Konsum, Unternehmensinvestition, Staatsausgaben und Nettoexporten. In der folgenden Multiplikatorrechnung lässt der Text die Nettoexporte weg, weil sie relativ klein sind und die Analyse verkomplizieren.
+- Die langfristige Wertpapierrendite und die kurzfristigen Marktpreise hängen vom Niveau der Wirtschaftsaktivität ab. Deshalb bleibt dieses Niveau für Wertpapieranalysten und Portfoliomanager von dauerhaftem Interesse.
+- Vor den 1930er Jahren galten die Makromärkte als bloße Aggregation der Mikromärkte. Die Große Depression änderte das Denken. Mit Keynes’ General Theory of Employment, Interest, and Money von 1936 entstand die Makroökonomie. Sie behandelt Produktion und Einkommen, das aggregierte Preisniveau und die Arbeitslosigkeit. Mehr Volkseinkommen bedeutet typischerweise einen höheren Lebensstandard.
+- Halten Branchenumsatz und Marktanteil Schritt, sollte ein höheres Volkseinkommen in größeren Cashflows der Firma, sichereren Anleihen und höherem Dividendenpotenzial erscheinen. Der erste Effekt, vorbehaltlich späterer Einschränkung, ist Aufwärtsdruck auf Aktien- und Anleihekurse, besonders bei Firmen, die von der höheren Gesamtnachfrage am meisten profitieren.
 
 ## Funktionsweise
 
@@ -208,3 +214,5 @@ aktualisiert: 2026-11-29
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 96–115 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-006-p096-p115|S. 96–115]]
 
 ## Verwandte Themen
+
+- In der Quantitätsgleichung dieses Textes ist das Produkt aus Preisniveau und Endproduktion der Stellvertreter für das BIP. Die Umlaufgeschwindigkeit ist die Zahl der Umschläge der Geldmenge beim Kauf dieser Endproduktion.

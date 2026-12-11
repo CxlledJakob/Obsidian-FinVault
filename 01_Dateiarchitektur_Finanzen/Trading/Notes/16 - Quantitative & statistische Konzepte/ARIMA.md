@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # ARIMA
@@ -94,6 +94,11 @@ aktualisiert: 2026-11-29
 - Die j-Schritt-Prognose eines Zustandsraummodells ist analog zu ARMA-Modellen der bedingte Erwartungswert yt(j) = E(yt+j | Ft).
 - Moving-Average-Parameter eines ARMA-Modells sind nichtlineare Parameter; ihre bedingte Posterior hat keine geschlossene Form, sodass Gibbs-Sampling selbst mit Metropolis–Hastings aufwendig wird.
 - Für die wöchentlichen US-Treasury-Zinsänderungen wurde in Kapitel 2 eine lineare Regression mit MA(1)-Fehler verwendet; hier wird stattdessen ein AR(2)-Fehlerprozess angesetzt.
+- Die moderne Zeitreihenanalyse wurzelt in der ARIMA-Methodik, auch wenn seither fast zahllose Erweiterungen und Verallgemeinerungen entstanden sind.
+- Die Parameter p, d und q sind nichtnegative ganze Zahlen.
+- Gleichung 5.1 schreibt das Modell so: (1 minus die Summe von i gleich 1 bis p von φi mal L hoch i) mal (1 minus L) hoch d mal Xt gleich μ plus (1 plus die Summe von i gleich 1 bis q von θi mal L hoch i) mal εt.
+- Xt ist die Zeitreihe, t eine ganze Zahl, L der Lag-Operator mit L hoch k mal Zt gleich Zt minus k, μ der Gesamtmittelwert, φi die Parameter der Autoregression, θi die des Moving Average und εt die Fehlerterme.
+- ARIMA und seine Abkömmlinge und Verwandten sind äußerst flexibel und geben starken Einblick in Zeitreihenphänomene. Sie sind stark darin, Trends und Saisonalität zu diagnostizieren und zu prognostizieren.
 
 ## Funktionsweise
 
@@ -104,6 +109,7 @@ aktualisiert: 2026-11-29
 - Foster (1977) setzt SARIMA(1, 0, 0) × (0, 1, 0)s=4 an: EPSt = φ1 EPSt−1 + EPSt−4 − φ1 EPSt−5 + θ0 + εt.
 - Griffin und Watts ergänzen einen Moving-Average-Parameter, SARIMA(0, 1, 1) × (0, 1, 1)s=4: EPSt = EPSt−1 + EPSt−4 − EPSt−5 − θ1 εt−1 − Θ εt−4 − Θ θ1 εt−5 + εt; θ1 ist der MA(1)-Parameter, Θ der saisonale MA-Parameter erster Ordnung, εt die Störung am Quartalsende.
 - Brown und Rozeff (1979) nutzen SARIMA(1, 0, 0) × (0, 1, 1)s=4: EPSt = φ1 EPSt−1 + EPSt−4 − φ1 EPSt−5 + θ0 − Θ εt−4.
+- Die meisten Statistik- und Tabellenkalkulationsprogramme haben Zeitreihenfunktionen, weil alle diese Verfahren rechenintensiv sind.
 
 ## Voraussetzungen
 
@@ -123,6 +129,8 @@ aktualisiert: 2026-11-29
 ## Risiken und Grenzen
 
 - Überdifferenzierung kann entstehen, wenn einzelne Komponenten eines kointegrierten Systems differenziert werden. Vermutet man das, wird die exakte Maximum-Likelihood-Methode wichtig.
+- ARIMA-Modelle haben diejenigen durchweg enttäuscht, die damit Finanzphänomene prognostizieren wollten.
+- Selbst eine einführende Darstellung der Kernbegriffe läge außerhalb des vorgesehenen Rahmens dieses Buchs.
 
 ## Beispiele
 
@@ -133,6 +141,7 @@ aktualisiert: 2026-11-29
 
 ## Unterschiedliche Quellenpositionen
 
+- Akademische Forschung, beschrieben bei Givoly und Lakonishok (1984), zeigt die Überlegenheit der Schätzungen des Value Line Investment Survey gegenüber anspruchsvollen Zeitreihenmodellen.
 
 ## Eigene Erkenntnisse
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Stop-Loss
@@ -103,6 +103,7 @@ aktualisiert: 2026-12-01
 - Absolutes Momentum reagiert nicht auf kurze Korrekturen wie die vom Oktober 1987, die oft überverkaufte Lagen und schnelle Erholungen erzeugen.
 - An den Gipfeln 1981, 1989, 2000 und 2007 stieg es nicht exakt aus, begrenzte aber den Rückschlag der aufgelaufenen Gewinne und verließ den Markt früh im jeweiligen Bärenmarkt.
 - Technische Analyse im Prozess hilft, Verzerrungen zu vermeiden und objektive Gewinnmitnahme-Niveaus und Stop-Losses zu setzen, die die eigenen Chance-Risiko-Ziele treffen.
+- Eine Stop-Loss-Order kann wenige Punkte unter dem aktuellen Marktpreis eingegeben werden, um das Abwärtsrisiko zu begrenzen. Wird dieser Preis erreicht, kommt die Order in die Reihe zur Ausführung.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Marktanteil
@@ -111,6 +111,9 @@ aktualisiert: 2026-11-29
 - Consolidated Edison hat ein Beinahe-Monopol bei Erzeugung und Verkauf von Strom im Umkreis von New York. Dafür sind Investition und Preispolitik beschränkt, eine Regulierungsbehörde setzt Preiserhöhungen an der Rendite der Investitionen an, und die Stromnachfrage ist stabil, weil die Bevölkerung nicht mehr wächst. Die Firma ist schon eine stabile Wachstumsfirma, mit wenig Potenzial für hohes Wachstum oder Überrenditen.
 - Procter & Gamble hat einen großen Marktanteil in einem reifen US-Markt. Die Marken sind im Ausland weniger bekannt und tragen dort weniger leicht einen Aufschlag. Der Text setzt deshalb nur fünf Jahre Wachstum über der stabilen Rate an, länger, wenn die Marken ins Ausland getragen werden.
 - Whole Foods prüft eine Preissenkung um 10 Prozent, um Marktanteil zurückzugewinnen. Die Nettomarge fällt von 2,73 auf 2,5 Prozent, der Umsatz gleicher Läden steigt um 15 Prozent, der Umsatz von 9.006 auf 10.356,90 Millionen Dollar. Das Kurs-Umsatz-Verhältnis steigt von 0,55 auf 0,56, der Eigenkapitalwert von 4.967,36 auf 5.812,63 Millionen Dollar.
+- Seit Winstone vor 12 Jahren in das Bekleidungsgeschäft eingetreten ist, lag der Marktanteil im Schnitt bei 3,7 Prozent; von 2010 bis 2014 gab es einen deutlichen Aufwärtstrend, und der Analyst hält schließlich 10 Prozent des Marktes für erreichbar.
+- Aus den Umsatzprognosen von Branche und Firma ist der Marktanteil 2015 bis 2019 mit der Erwartung zu vergleichen, die Firma könne schließlich 10 Prozent erreichen.
+- Das Management plant eine fortgesetzte aggressive Kampagne zur Steigerung des Marktanteils, und das Budget der Verkaufsausgaben soll von 2015 bis 2019 jedes Jahr verdoppelt werden.
 
 ## Unterschiedliche Quellenpositionen
 

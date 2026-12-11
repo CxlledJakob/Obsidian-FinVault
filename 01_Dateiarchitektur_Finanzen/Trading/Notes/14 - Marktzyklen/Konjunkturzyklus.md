@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Konjunkturzyklus
@@ -20,6 +20,7 @@ aktualisiert: 2026-11-29
 
 - Komplexe charakteristische Wurzeln eines AR(2) erzeugen das Verhalten stochastischer Konjunkturzyklen und sind in ökonomischen Zeitreihenmodellen deshalb üblich.
 - Die saisonbereinigte vierteljährliche zivile US-Arbeitslosenquote von 1948 bis 1993 bewegt sich gegenzyklisch zu den US-Konjunkturzyklen: sie steigt schnell und fällt langsam.
+- Aktien mit ausgeprägter Volatilität von Umsatz, Gewinn und Dividenden heißen zyklische Aktien; die gesamtwirtschaftliche Aktivität wirkt deutlich auf ihre Performance, und ihre Bewertung hängt von einer genauen Prognose des Konjunkturzyklus ab.
 
 ## Kernaussagen
 
@@ -78,6 +79,16 @@ aktualisiert: 2026-11-29
 - Solange die Gewinne nicht negativ sind, kann man das kurzfristige Gewinnwachstum anheben, wenn Firma und Wirtschaft gedrückt sind und eine schnelle Erholung erwartet wird, und es senken, wenn ein Boom die Gewinne aufbläht und eine Abschwächung erwartet wird.
 - Die Genauigkeit des Werts hängt dann an der Treffsicherheit der Makroprognose. Das lässt sich kaum vermeiden, weil eine zyklische Firma ohne Annahmen über das künftige Wirtschaftswachstum schwer zu bewerten ist.
 - Das Gewinnwachstum in Wendepunktjahren lässt sich an der Erfahrung dieser Firma oder ähnlicher Firmen in früheren Rezessionen schätzen.
+- Friedman vertrat, dass Änderungen der Geldmenge die meisten Schwankungen der Wirtschaft erklären, die er den Konjunkturzyklus nennt, in der Zeit nach der industriellen Revolution.
+- Änderungen der Wachstumsrate der Geldmenge beeinflussen den Konjunkturzyklus und damit Kurse und Renditen der Wertpapiere. Konjunkturzyklen können von den Märkten vorweggenommen werden und schlagen sich deshalb in den Wertpapierkursen nieder.
+- Die Große Depression war nach Friedman nicht die Folge eines Börsenkrachs oder fallender Nachfrage. Das seien Symptome, nicht die Ursache. Der Fehler war die Geldpolitik: die Geldmenge sank infolge von Bankenzusammenbrüchen, und die Fed erhöhte die Geldbasis nicht, obwohl sie es hätte tun müssen.
+- Keynesianer hielten die Fiskalpolitik für wirksamer gegen Rezessionen als die Geldpolitik, weil die IS-Kurve steil ist und Zinsänderungen die Unternehmensinvestition kaum treffen. Zusätzliche Bundesausgaben können eine träge Wirtschaft oder eine Rezession anregen, und auch Defizite können nötig sein.
+- Eine höhere Geldmenge hebt das Einkommen, und das ist ein realer Gewinn, soweit Arbeitslosigkeit bestand. Gemeinsame lockere Geldpolitik und expansive Fiskalpolitik heben das Realeinkommen, soweit das neue Einkommen unter dem Produktionsniveau bei Vollbeschäftigung liegt.
+- Die geldpolitische Übertragung kann in der Depression reißen, wenn eine Liquiditätsfalle besteht oder die Investition auf den Zins nicht reagiert. Deshalb bevorzugten die Anhänger von Keynes für eine schnelle Erholung die Fiskalpolitik.
+- Der Renditeabstand zwischen hoch- und niedriggradigen Anleihen verengt sich nahe dem Hoch des Zyklus und weitet sich im Tief.
+- Die Verengung am Hoch wird entweder damit erklärt, dass das gute Geschäft die marginale Firma erreicht und die Zinszahlung sicherer macht, oder damit, dass euphorische Anleger alles kaufen; die Weitung im Tief folgt aus den entgegengesetzten Gründen.
+- Die gesamtwirtschaftliche Aktivität hat einen deutlichen Einfluss auf zyklische Aktien, und ihre Bewertung hängt von einer zutreffenden Prognose des Konjunkturzyklus ab.
+- Typische zyklische Aktien, deren Bewertung am Konjunkturzyklus hängt, sind die meisten Stahl-, Luftfahrt-, Automobil-, Eisenbahn- und Investitionsgüterwerte.
 
 ## Funktionsweise
 
@@ -93,6 +104,8 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Die Aktienbewertung beginnt wie die Anleiheanalyse mit gesamtwirtschaftlichen Projektionen, danach folgt eine umfassende Bewertung der Branche, und schließlich wird die künftige Gewinnlage der Firma so weit wie möglich prognostiziert.
+- Die meisten Blue Chips werden ähnlich wie zyklische Aktien beurteilt; die Probleme der Kursbestimmung zum Endzeitpunkt sind bei ihnen weniger bedeutsam, und auch zyklische Blue Chips zeigen keine weiten Bewegungen im ausgewiesenen Gewinn je Aktie.
 
 ## Risiken und Grenzen
 
@@ -110,6 +123,10 @@ aktualisiert: 2026-11-29
 - Dasselbe periodische Merkmal ist bei Wachstumsraten nationaler Volkswirtschaften verbreitet und findet sich ähnlich bei vielen OECD-Ländern.
 - Das Modell (1 minus 0,6 B plus 0,4 B zum Quadrat) rt gleich at hat phi1 zum Quadrat plus 4 phi2 gleich minus 1,24 und damit zwei komplexe charakteristische Wurzeln; seine Autokorrelation zeigt gedämpfte Sinus- und Kosinuswellen.
 - Die Lösungen des charakteristischen Polynoms des BSP-AR(3) sind 1,590253 plus 1,063882 i, minus 1,920152 und 1,590253 minus 1,063882 i, mit Beträgen 1,913308, 1,920152 und 1,913308.
+- Typische zyklische Aktien sind die meisten Stahl-, Luftfahrt-, Automobil-, Eisenbahn- und Investitionsgüterproduzenten.
+- Stabile und relativ rezessionssichere Aktien heißen defensive Aktien; Nahrungs- und Pharmafirmen gelten als defensiv, ihre Dividendenrenditen sind gewöhnlich niedrig, und ihre Aktien haben Wachstumspotenzial.
+- Goldbergbau- und Brennereiaktien werden typischerweise ebenfalls als defensiv eingeordnet, und viele, besonders die Goldbergbauaktien, zahlen keine Dividenden.
+- Die risikoarmen Income Shares amerikanischer Versorger sind gewöhnlich auch in Rezessionen stabil und relativ sicher; sie können Gewinne einbehalten und Kurssteigerungen zeigen, ihre Wachstumsraten bleiben aber durch die regulierte Rendite begrenzt.
 
 ## Unterschiedliche Quellenpositionen
 

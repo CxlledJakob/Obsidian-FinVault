@@ -56,6 +56,10 @@ aktualisiert: 2026-12-11
 - Wird die Net-of-Fees-Performance eines Composites mit Carve-outs ausgewiesen, müssen die Gebühren von den Carve-out-Renditen abgezogen werden.
 - Diese Gebühren müssen den Gebühren eines separat geführten Portfolios der herausgelösten Assetklasse entsprechen und den Gebührenplan des Composites berücksichtigen, das die Carve-outs enthält.
 - Jedem Segment sind Gebühren zuzuordnen, die zur jeweiligen Assetklasse passen.
+- Bei 20 Basispunkten auf Treasury Bills verdient ein Käufer von 100.000 Dollar im Jahr 200 Dollar. Nach 36 Prozent Bundeseinkommensteuer bleiben 128 Dollar oder 0,128 Prozent.
+- Kommunalzinse sind in den meisten Fällen von der Bundessteuer befreit und gewöhnlich auch von der Steuer des Emissionsstaats. Bietet ein sonst vergleichbares Kommunalpapier mehr als 0,128 Prozent, ist der Nachsteuerertrag attraktiver als der des Bills. Wegen geringerer Bonität müssen viele Kommunalpapiere mehr abwerfen, im Beispiel irgendwo zwischen 0,128 und 0,20 Prozent.
+- Auf die meisten langfristigen ausländischen Wertpapiere wird Quellensteuer auf Zinsen und Dividenden einbehalten. Die meisten kurzfristigen Auslandspapiere sind ausgenommen. Je nach Doppelbesteuerungsabkommen ist die einbehaltene Steuer eine Gutschrift oder nur ein Abzug in der US-Erklärung. Nur ein Abzug bedeutet eine höhere Gesamtsteuer. Selbst bei voller Gutschrift kann ein Verlust entstehen, wenn der ausländische Satz über dem amerikanischen liegt, oft bei Finanzinstituten und offensichtlich bei steuerbefreiten Organisationen.
+- Beim Kauf der meisten Anleihen zahlt der Anleger den genannten Kurs plus aufgelaufene Zinsen. Income Bonds und Papiere im Verzug werden flat gehandelt, ohne aufgelaufene Zinsen.
 
 ## Funktionsweise
 

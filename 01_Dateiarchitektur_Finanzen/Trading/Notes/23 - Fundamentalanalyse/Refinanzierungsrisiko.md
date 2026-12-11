@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Refinanzierungsrisiko
@@ -71,6 +71,15 @@ aktualisiert: 2026-12-01
 - Ein Prepackaged Bankruptcy lässt die Gläubiger dem Plan vor dem Antrag zustimmen, wird in Monaten statt Jahren erwartet und kann bis zu ein Drittel des Dollarbetrags einer Klasse zwingen, weil Mehrheit der Anzahl und zwei Drittel des Betrags genügen.
 - Chapter 11 ist typischerweise der letzte Ausweg, weil der Insolvenz noch erhebliches Stigma anhaftet.
 - Verlustbringende Thrifts konnten in der Regel kein neues Kapital aufnehmen.
+- Die Gesamtfälligkeit ist tragbar, wenn der Emittent erstklassige Bonität hat und fällige Schuld ohne Schwierigkeiten durch neue Anleihen ersetzt; geringere Bonitäten können Schwierigkeiten haben, die Schuld zu ersetzen, mit Nachteil für den Halter der fälligen Emission.
+- Die Zinskurve sehr riskanter Papiere kann nach unten geneigt sein, weil das größte Ausfallrisiko eintritt, wenn die Emission nahe der Fälligkeit weder zurückgezahlt noch refinanziert werden kann.
+- Gekündigt zur Refinanzierung wird nur, wenn der Emittent zu einem Satz unter dem laufenden Kupon refinanzieren kann.
+- Bei Consolidated Electric Appliance beträgt die Deckung von Zins und Tilgungsfonds 2019 nur 0,69-fach; der Text hält Zins und Tilgung dennoch kaum für gefährdet, weil die Firma die Schuld voraussichtlich rolliert und bei der Stabilität des EBIT 2019 keine Schwierigkeit haben sollte, die Emission zu refinanzieren.
+- Kurzfristige US-Staatsanleihen gelten als praktisch risikolos; langfristige tragen Kursrisiko. Die USA sind so hoch verschuldet, dass ihre Anleihen als privater Schuldner sogar Ramsch sein könnten, sie besitzen aber die Notenpresse, sodass die Bundesschuld als rückzahlbar gilt, möglicherweise in stark entwerteten Dollar.
+- Kommunalanleihen sind nicht als ausfallrisikofrei zu behandeln. Bundesstaaten mit schweren Pensionslasten, etwa Pensionsverpflichtungen gewerkschaftlich organisierter Lehrer, sollen gemieden werden; genannt werden Illinois und Kalifornien. Als riskant gelten auch New York und Massachusetts wegen der Neigung, ausgabefreudige Amtsträger zu wählen.
+- Geht mehr als ein Viertel des Kommunalhaushalts in den Schuldendienst, Zins plus Tilgung, gilt die Fähigkeit der Körperschaft, ihren Verpflichtungen nachzukommen, als gefährdet.
+- Die Sicherheit von Revenue Bonds hängt von der Profitabilität des finanzierten Projekts ab; die Nettoumsätze einer Turnpike-Behörde wären der beste einzelne Faktor. Öffentliche, privat finanzierte Projekte sollen keine großen Gewinne erzielen, deshalb gelten Deckungen vom 1,5- bis 2-Fachen der Belastungen als durchaus akzeptabel.
+- American Funeral Supplies hat die Notes payable von 1,75 Milliarden Dollar auf null getilgt, hält keine langfristige Schuld und gilt als unzureichend gehebelt; eine größere kreditfinanzierte Übernahme wird erwogen.
 
 ## Funktionsweise
 
@@ -107,6 +116,9 @@ aktualisiert: 2026-12-01
 - Tauschen nur manche und der Schuldner scheitert trotzdem, stehen die Tauschenden schlechter da, weil sie mit geringerem Nennbetrag einen kleineren Anspruch in der Insolvenz haben.
 - Das Tauschangebot gleicht dem Gefangenendilemma: Könnten die Anleihehalter kolludieren, würden sie gemeinsam zustimmen; isoliert hat jeder einen finanziellen Anreiz auszuscheren.
 - Viele Junk-Bond-Emittenten der 1980er gerieten fast nur durch die Last übermäßiger Schulden in finanzielle Not.
+- Öffentliche Versorger zahlen häufig die ganze Emission am Fälligkeitstag und ersetzen sie durch eine neue; auch die Bundesregierung tilgt ihre Schuld tendenziell auf diese Weise.
+- Die New York City General Obligation 6s of 2031 notieren zu pari. Ein Einwohner im Grenzsteuersatz von 40 Prozent bundeslich, bereinigt um den Abzug der Staatseinkommensteuer, und 12 Prozent für Staat und Stadt New York braucht eine Vorsteuerrendite von 0,06 / (1 − 0,52) = 12,5 Prozent, um die steuerfreie Kommunalrendite zu erreichen; selbst 12,5 Prozent können für die Schuld eines verschwenderischen Staates wie New York unzureichend sein, und derzeit liegen die Bruttorenditen der New-York-Anleihen deutlich unter 6 Prozent.
+- Ein Einwohner, der eine General-Obligation-Anleihe von New York City hält und dort wohnt, zahlt auf die Zinsen weder Bundes-, noch Staats-, noch Stadteinkommensteuer.
 
 ## Unterschiedliche Quellenpositionen
 

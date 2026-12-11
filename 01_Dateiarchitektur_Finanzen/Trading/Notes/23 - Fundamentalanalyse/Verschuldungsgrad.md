@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Verschuldungsgrad
@@ -280,6 +280,44 @@ aktualisiert: 2026-12-01
 - Ein Leveraged Buyout ist der Erwerb eines Geschäfts durch eine Investorengruppe, die sich stark auf Fremdfinanzierung stützt.
 - Potenzielle Anlagen in hoch gehebelten Firmen lassen sich, zusammen mit schlechter Führung, unattraktivem Geschäft oder fehlendem Verständnis, vor dem Kauf erkennen und ablehnen.
 - Leverage ist für die meisten Anleger weder nötig noch angemessen; dazu gehört auch eine Investition von mehr als 100 Prozent durch geliehenes Geld.
+- Die Kennzahlen der Gruppe V zeigen, wie Fremdkapital den Gewinn für die Aktionäre verbessert, und prüfen die Vermögenssicherheit der Fremdmittel sowie das Risiko, das Anleihegläubigern und Aktionären aus der finanziellen Hebelung entsteht. Sie zeigen auch die Ertragssicherheit von Anleihe- und Vorzugsaktionären.
+- Die Gesamtschuld zum Stammkapital ist (kurzfristige Verbindlichkeiten plus langfristige Schuld) geteilt durch das Stammkapital. Die Gesamtschuld zum Gesamtkapital teilt dieselbe Schuldsumme durch sich selbst plus Vorzugsaktien plus Stammkapital. Die Gesamtschuld zu den Gesamtaktiva teilt sie durch die Gesamtaktiva. Die langfristige Schuld zum Stammkapital setzt nur die langfristige Schuld in den Zähler.
+- Die Tangible-Assets-Debt-Coverage ist (Gesamtaktiva minus Immaterielle minus kurzfristige Verbindlichkeiten) geteilt durch die langfristige Schuld und misst die Vermögenssicherheit der langfristigen Fremdfinanzierung. Total Debt plus Preferred to Equity setzt kurzfristige Verbindlichkeiten, langfristige Schuld und Vorzugsaktien ins Verhältnis zum Stammkapital.
+- Bei American Funeral Supplies, ohne langfristige Schuld und ohne Vorzugsaktien, beträgt die Gesamtschuld zum Eigenkapital 2013 0,29 und zum Gesamtkapital wie zu den Gesamtaktiva 0,23. Die Reihe der Debt-to-Equity lautet 2,00, 0,94, 0,42 und 0,29. Debt zum Gesamtkapital und zu den Aktiva lauten jeweils 0,67, 0,48, 0,30 und 0,23 für 2010 bis 2013.
+- AFS hat die Note Payables von 1,75 Milliarden Dollar auf null gesenkt und das Eigenkapital von 1,1 auf 3,2 Milliarden Dollar erhöht. Der Text hält die Firma danach für unzureichend gehebelt und nennt Kreditaufnahme für Aktienrückkäufe oder für künftige Übernahmen als Ausgleich, beides zugunsten der bestehenden Aktionäre.
+- Viele Anleiheemittenten verlangen noch Sinking Funds, regelmäßige Einzahlungen in einen Fonds zur Tilgung. Pflichttilgungen durch Kündigung oder Käufe am Markt werden zunehmend üblich. Außer Banken und bestimmten anderen Finanzinstituten begeben nur wenige börsennotierte Firmen Vorzugsaktien. Weil AFS keine langfristige Schuld hat, bleiben für die Rechnung nur drei Leverage-Quoten.
+- Hohe Leasingaufwendungen können eine Firma zeigen, die wenig Schulden ausweist und doch durch Leasingverträge stark verpflichtet ist. Die Regeln aktivieren die meisten Leasingzahlungen als Aktivum und als Verbindlichkeit und erhöhen damit in der Regel das Anlagevermögen und die langfristige Schuld.
+- Der Kauf der Aktien bringt auch Verbindlichkeiten mit, die heute nicht in der Bilanz stehen. Diese bedingten Verbindlichkeiten aus früheren Ereignissen können erheblich sein. Sie zu finden ist ein wesentlicher Teil der Due Diligence. Ein Kauf der Vermögenswerte kann dieses Risiko vermeiden. Eine Personenfirma oder eine Partnerschaft wird immer über einen Asset Deal gekauft, weil diese Einheiten keine Aktien ausgeben.
+- Bei einer Fusion im engeren Sinn, Typ A, muss der Erwerber sämtliche Aktiva und Verbindlichkeiten der verkauften Firma übernehmen, auch solche, die seiner Strategie entgegenstehen. Die Anordnung ist unflexibel. Eine Konsolidierung lässt eine neue Gesellschaft alle Aktiva und Verbindlichkeiten der verbundenen Firmen übernehmen, die alten Gesellschaften werden aufgelöst.
+- Bei einer Reorganisation vom Typ B bleibt die erworbene Gesellschaft Tochter der erwerbenden. Verträge mit ihr werden in der Regel nicht hinfällig, und die Tochter kann eine zusätzliche Haftungsschicht bilden, auch wenn Alter-Ego-Klagen oft Erfolg haben. Dafür sind getrennte Bücher zu führen und zusätzliche staatliche Franchise-Steuern zu zahlen.
+- Bei einer Reorganisation vom Typ C werden Stimmrechtsaktien der erwerbenden Gesellschaft für im Wesentlichen alle Aktiva der erworbenen Gesellschaft hingegeben. Verbindlichkeiten werden nicht übernommen, im Wesentlichen alle Aktiva müssen aber gekauft werden. Boot, also Kasse oder Schuldtitel, ist bis zu 20 Prozent des Kaufpreises zulässig. Das ist flexibler als Typ A und leichter zu vollziehen, wenn die verkaufte Firma viele Aktionäre hat.
+- Beim Kauf gegen Kasse kann der Erwerber die Aktiva häufig für zusätzliche Abschreibung hochschreiben. Beim Kauf gegen Aktien übernimmt er sie nur zum Buchwert. Ein Gewinn aus Kasse oder Schuldtiteln ist sofort steuerpflichtig, ein Aktientausch schiebt die Steuer bis zur Veräußerung der erhaltenen Aktien auf.
+- Bei Typ A darf neben Aktien auch Boot gegeben werden, und die Aktien müssen keine Stimmrechtsaktien sein, Vorzugsaktien sind zulässig. Boot muss unter 50 Prozent des Kaufpreises bleiben, damit die Continuity-of-Interest-Doktrin erhalten bleibt, und jedes Boot ist steuerpflichtig. Typ B verlangt ausschließlich Stimmrechtsaktien für mindestens 80 Prozent jeder Aktienklasse. Verlustvorträge lassen sich dort nicht ohne eine weitere Umstrukturierung übernehmen.
+- Geschäftsbanken sind hoch gehebelt, und der Analyst muss die Quote aus Kapital zu Einlagen sorgfältig prüfen.
+- Um profitabel zu sein, kann eine Bank nicht zu viel Kapital im Verhältnis zu ihren Einlagen halten.
+- Ist die Kapital-zu-Einlagen-Quote zu niedrig, kann ein kleiner Wertrückgang der Aktiva, durch Kreditausfälle oder Verluste im Anleiheportfolio, die Anlage der Aktionäre auslöschen und sogar die Stellung der Einleger bedrohen.
+- Aufsichtsbehörden setzen eine Bank mit niedriger Kapital-zu-Einlagen-Quote unter Druck.
+- Institute mit hoher Quote aus Risikoaktiva zu Kapital sollen am oberen Ende der Spanne liegen, Banken mit niedriger Quote am unteren Ende.
+- Zu den Risikoaktiva einer Bank zählen Kredite, Diskonte, Kommunalanleihen, Unternehmensanleihen und sonstige Aktiva.
+- Der Grad der finanziellen Hebelung einer Firma lässt sich durch verschiedene Debt-to-Equity- und Debt-to-Total-Capital-Quoten anzeigen.
+- In der Kursgleichung der Second Philadelphia ist L der für Periode t erwartete finanzielle Hebel, Debt to Equity, mit dem Koeffizienten minus 8,24. Bei L gleich 0,40 senkt dieser Term den prognostizierten Kurs um 3,30 Dollar.
+- Die Hauptdeterminanten der Fähigkeit, die Zinsen zu zahlen, sind der Umfang der je Periode geschuldeten Zinsen und der dafür verfügbare Gewinn.
+- Kapitalstruktur- und Vermögensdeckungsquoten, etwa die Schuldendeckung durch materielle Aktiva, sagen vor allem, was die Inhaber bei Liquidation oder Reorganisation erhalten könnten.
+- Bei American Funeral Supplies fiel die Gesamtschuld zum Eigenkapital von 2,00 auf 0,29 und die Schuld zum Gesamtkapital wie zum Gesamtvermögen von 0,67 auf 0,23; das Eigenkapital ist Kapitalstock plus einbehaltene Gewinne, und das Gesamtkapital gleicht hier dem Gesamtvermögen.
+- Die Notes payable sanken von 1,75 Milliarden Dollar auf null, das Eigenkapital stieg von 1,1 auf 3,2 Milliarden Dollar; der Text hält die Firma für unzureichend gehebelt und nennt Aktienrückkauf auf Kredit oder kreditfinanzierte Übernahmen als Ausgleich.
+- Bei allgemeinen Kommunalobligationen gilt eine Schuld von 8 bis 10 Prozent der steuerlichen Bewertung der Immobilien als akzeptabel; höhere Quoten können durchgehen, wenn andere Steuerquellen wie Umsatz- und Einkommensteuer verfügbar sind.
+- Die Pro-Kopf-Schuld im niedrigen Tausenderbereich gilt je nach Einwohnerzahl als akzeptabel, größere Beträge bei größeren Emittenten.
+- Übersteigt der Schuldendienst ein Viertel des Kommunalhaushalts, gilt die Fähigkeit, den Verpflichtungen nachzukommen, als gefährdet.
+- Gerichtsurteile in den USA haben die langfristige Bedeutung der Grundsteuer für die Kommunalfinanzierung infrage gestellt; ersetzen andere Steuern die Grundsteuer, müssen neue Quoten für die Sicherheit von Kommunalanleihen entwickelt werden.
+- Die Vermögenssicherheit der Verpflichtungen wird mit Kapitalstruktur- und Vermögensdeckungsquoten geprüft, zum Beispiel der Schuldendeckung durch materielle Aktiva; am nützlichsten sind sie als Hinweis darauf, was die Gläubiger in Liquidation oder Reorganisation erhalten.
+- Wenig Verschuldung und große Vermögensbestände sind erst dann eine Sicherheitsreserve, wenn Kupon und Tilgung bereits durch die künftigen Gewinne als ausreichend geschützt gelten.
+- New York City hat 14 Prozent Schuld zum steuerlichen Immobilienwert, 5.000 Dollar Pro-Kopf-Schuld und 10 Prozent Schuldendienst am Haushalt; Atlanta 11 Prozent, 4.500 Dollar und 8 Prozent bei 6,45 Prozent Rendite bis zur Endfälligkeit; Houston 9 Prozent, 3.500 Dollar und 6 Prozent bei 5,45 Prozent.
+- Die Renditeformel Yield = i + (0,100)(D) + (0,0003)(P) + (0,250)(B) setzt auf den reinen Satz Zuschläge für diese drei Schuldenmaße.
+- Die Central Railroad hat 100 Millionen Dollar erstrangige Hypothekenanleihen zu 5 Prozent, 50 Millionen zweitrangige zu 6 Prozent und 50 Millionen Nachranganleihen zu 8 Prozent, dazu 40 Millionen Dollar 7-Prozent-Vorzugsaktien zum Nennwert 100; der Steuersatz auf das Ergebnis vor Steuern beträgt 50 Prozent.
+- Zum Buchwert beträgt die pro-forma Debt-to-Equity-Ratio nach der Emission 700 zu 3.200 Millionen Dollar, also 0,22. Zum Marktwert wiegen dieselben Schulden nur 0,7 von 9,12 Milliarden Dollar Gesamtkapital, also 8 Prozent, das Eigenkapital 92 Prozent.
+- Es gibt keine Pflicht, das Kapital der Notes zu tilgen, also keinen Sink-Fonds. Die Banker verweisen zusätzlich auf ausgezeichnete Deckungsquoten.
+- Wegen der geringen Verschuldung ist der WACC hoch. Bei künftigen schuldenfinanzierten Übernahmen und einer Struktur von je 50 Prozent Schulden und Eigenkapital, bei unveränderten Kapitalkosten, fiele er auf 6,45 Prozent.
+- Mehr Schulden erhöhen das Risiko für Gläubiger und Aktionäre. Beide Kostensätze steigen typischerweise, bis der Vorteil des billigeren Fremdkapitals gegenüber dem Eigenkapital ausgeglichen ist.
 
 ## Funktionsweise
 
@@ -346,6 +384,14 @@ aktualisiert: 2026-12-01
 - Instabile Verschuldung heißt, die Firma hat zu viel oder zu wenig Schulden und will sich im Bewertungszeitraum auf die optimale oder die Ziel-Schuldenquote zubewegen. Der Firmenansatz ist dann einfacher und weniger empfindlich gegen Fehler in dieser Änderung. Wer Annahmen über Schulden in Dollar statt über Quoten bevorzugt, wechselt zum Adjusted Present Value.
 - Droht der Ausfall und ist der finanzielle Hebel hoch, liefern das Optionspreismodell oder ein Modell auf Basis des Liquidationswerts die sinnvollen Wertmaße.
 - Scheint der Ausfall unmittelbar zu drohen und ist der finanzielle Hebel hoch, sind das Optionspreismodell oder ein Modell auf Basis des Liquidationswerts die Modelle, die sinnvolle Wertmaße liefern.
+- Kreditverluste werden gewöhnlich nicht vom operativen Nettoergebnis abgezogen, sondern getrennt ausgewiesen. Die Quote der Netto-Kreditverluste zum operativen Nettoergebnis ist genau zu prüfen.
+- Von hoch profitablen Banken, die riskantere Kredite vergeben, ist eine größere Netto-Kreditverlustquote zu erwarten als von weniger profitablen Banken. Das trifft nicht immer zu.
+- Seit dem Zusammenbruch 2008 unterliegen Geschäftsbanken stark verschärfter Aufsicht. Neue Quoten werden unter anderem von der FDIC, der Federal Reserve und dem Comptroller of the Currency festgelegt, um Solvenz und Überlebensfähigkeit zu überwachen.
+- Diese Quoten genügen nicht als Ersatz dafür, dass Kupon und Tilgung durch künftige Gewinne geschützt sind. Wenig Schulden oder eine im Notfall gut besicherte Anleihe sollen den Analysten nicht schon zufriedenstellen.
+- Erst wenn Kupon und Tilgung durch künftige Gewinne ausreichend geschützt sind, können niedrige Verschuldung und große Vermögensbestände als Sicherheitspuffer für einen sehr schlechten Verlauf gelten.
+- Das Ziel der neuen Kapitalstruktur in einer Reorganisation ist eine wieder lebensfähige Firma. Gewöhnlich heißt das, die Firma nicht übermäßig mit festen Belastungen zu belegen.
+- Zinsen auf Income Bonds sind nur zu zahlen, wenn sie verdient werden. Dieser Titel ist zum Standardbestandteil vieler Reorganisationen geworden. Sein allgemein schlechter Ruf erklärt sich aus eben diesem Einsatz.
+- Unter der Absolute-Priority-Regel müssen alle vorrangigen Ansprüche voll erfüllt sein, bevor nachrangige bedient werden. Unter Relative Priority nehmen alle Anspruchsteller einschließlich der Stammaktionäre teil, die nachrangigen tragen aber schwerere Verluste.
 
 ## Risiken und Grenzen
 
@@ -359,6 +405,10 @@ aktualisiert: 2026-12-01
 - Diese Kosten werden als indirekte Insolvenzkosten eingeordnet. Dazu gehören der Verlust von Kunden, engere Lieferantenkredite und höhere Mitarbeiterfluktuation. Der Eindruck, die Firma sei in Schwierigkeiten, erzeugt weitere Schwierigkeiten.
 - Simulationen beziffern die Wahrscheinlichkeit einer Notlage und bauen die indirekten Insolvenzkosten in die Bewertung ein, indem die Wirkung der Notlage auf erwartete Cashflows und Diskontsätze ausdrücklich modelliert wird.
 - In den USA gibt es mehrere hundert Firmen mit negativem Buch-Eigenkapital, manche mit beträchtlichem Marktwert, die das überleben. In Teilen Europas müssen Firmen mit negativem Buch-Eigenkapital frisches Eigenkapital aufnehmen, bis der Buchwert über null liegt. In manchen Ländern Asiens dürfen sie keine Dividenden zahlen. In den USA können Kreditklauseln den Gläubigern zumindest teilweise Kontrolle geben, wenn der Buchwert des Eigenkapitals negativ wird.
+- Große Banken können weiterhin too big to fail sein. Kleinere Banken sind es sicher nicht.
+- Eisenbahnen haben typischerweise hohe feste Belastungen aus Anleihezinsen und lassen in mageren Zeiten die aufschiebbare Instandhaltung zurückfallen. Dann können später teure Reparaturen anfallen.
+- Bei Consolidated würden die operativen Fixkosten von 80 Millionen Dollar dazu führen, dass ein Umsatzrückgang von 11,5 Prozent das EBIT vollständig aufzehrt. Bei geringerem operativem Hebel ist ein größerer Umsatzrückgang verkraftbar, bevor die Zinsen gefährdet sind.
+- Neben der Umsatzstabilität soll der Analyst die Kostenstruktur prüfen, um die Wahrscheinlichkeit zu bestimmen, dass die Zinsen bei fallendem Umsatz noch gedeckt sind.
 
 ## Beispiele
 
@@ -471,6 +521,10 @@ aktualisiert: 2026-12-01
 - Ron Labow kaufte den Großteil der Bankschuld von Wheeling Pittsburgh Steel auf und diktierte einen Reorganisationsplan, der ihm die Kontrolle der reorganisierten Firma ließ.
 - Die Insolvenz von Food Fair Stores 1978 löschte eine Reihe von Ladenmietverträgen, deren Barwert zu Ansprüchen gegen den Schuldner wurde; Wheeling Pittsburgh Steel lehnte 1985 Erz- und Kohlelieferverträge ab und verhandelte sie zu niedrigeren Preisen neu, wodurch Cleveland-Cliffs und Hanna Mining zu erheblichen Gläubigern wurden. Continental Airlines nutzte 1983 den Antrag, um den Tarifvertrag zu beseitigen und die gewerkschaftliche Belegschaft durch nicht gewerkschaftliche Arbeit zu ersetzen; das wäre heute nicht mehr möglich.
 - Wegen der Fähigkeit, Verträge fast jeder Art abzulehnen, wird eine insolvente Firma nach der Reorganisation häufig zu einem Niedrigkosten-Wettbewerber: unprofitable teure Standorte werden geschlossen oder verkauft, über dem Markt liegende Mieten auf Marktniveau gesenkt und überbewertete Assets auf den Zeitwert abgeschrieben, was die künftigen Abschreibungen senkt.
+- Bei Boheme betrug die Gesamtschuld im Verhältnis zum Gesamtkapital 0,75 im Jahr 2012 und 0,74 im Jahr 2013. Die Zinsdeckung lag bei 1,4-fach beziehungsweise 2,0-fach.
+- Bei der Central Railroad betragen, in Tausend, das EBIT 5.745 und die Schuldzinsen 5.173. Der Gewinn vor Steuern ist 572, der Jahresüberschuss 300.
+- Ronald-Race Motors hat 25 Millionen Dollar Kasse, 75 Millionen Forderungen, 100 Millionen Vorräte und 300 Millionen Anlagevermögen gegen 50 Millionen kurzfristige Verbindlichkeiten, 50 Millionen vorrangige Schuldverschreibungen, 200 Millionen nachrangige Schuldverschreibungen und 200 Millionen Stammkapital. Die Firma hat die Zinsen auf die nachrangigen Titel ausgesetzt.
+- In der Liquidation brächten Forderungen zwei Drittel und Vorräte die Hälfte ihres Buchwerts, das Anlagevermögen ein Drittel; unter den kurzfristigen Verbindlichkeiten sind 20 Millionen aufgelaufene Löhne und 15 Millionen aufgelaufene Steuern, Rechts- und Liquidationskosten betragen 30 Millionen Dollar. Angeboten wird ein Vergleich von 80 Prozent in neuen Einkommensanleihen mit 6 Prozent Kupon und 50 Jahren Laufzeit, gegen den bisherigen 8-Prozent-Kupon der Nachrangtitel.
 
 ## Unterschiedliche Quellenpositionen
 

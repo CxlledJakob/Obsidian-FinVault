@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Bullenmarkt
@@ -90,6 +90,12 @@ aktualisiert: 2026-11-29
 - Baker und Wurgler (2000) zeigen, dass der Anteil der Aktienemissionen an allen Aktien- und Anleiheemissionen in Bullenmärkten besonders hoch ist.
 - Ein hoher Anteil sagt niedrige künftige aggregierte Aktienrenditen vorher und im obersten Quartil seiner Verteilung sogar negative; Abbildung 2.2 zeigt die mittleren jährlichen realen Renditen der CRSP-Indizes, wertgewichtet und gleichgewichtet, nach dem Quartil des Vorjahresanteils, 1928 bis 1997, deflationiert mit dem Verbraucherpreisindex von Ibbotson.
 - Das legt nahe, dass Unternehmen Aktien emittieren, wenn Aktien insgesamt überbewertet sind; Arbitrageure gründen in heißen Branchen Firmen und bringen sie an die Börse, und historisch war die Ausweitung des Angebots in Preisblasen wichtig (Kindleberger 1978).
+- Ineffizienz-Vertreter halten Bullen- und Bärenmärkte für Spiegel des Optimismus oder Pessimismus des Tages; die Menschen würden vor allem von ihren Emotionen geleitet, und die Ökonomie spiele gegenüber der Anlegerpsychologie eine geringe Rolle.
+- Raserei und ungezügelter Optimismus erzeugen Bullenmärkte; Optimismus und Pessimismus haben oft wenig Grundlage in ökonomischen Tatsachen, und die Kurse folgen der Stimmung des Publikums.
+- Nach dem Ersten Weltkrieg folgte in den USA auf eine Rezession ein unglaublicher Finanzboom; der Rausch begann 1924 mit dem Florida-Landboom und endete im Oktober 1929 mit dem Börsencrash.
+- Abbildung 1.1 zeigt den DJIA von 1920 bis 2016 mit einem Aufwärtstrend durch die meisten 1920er Jahre. Ende der 1920er brach der Trend; die meisten Analysten hielten das für eine normale Korrektur des vorangegangenen Bullenmarkts, bis sich die Meinung am 24. Oktober 1929, Black Thursday, dramatisch änderte.
+- Irrational Exuberance war neben institutionellen Mängeln eine der wichtigsten Ursachen des Crashs. Viele dieser Mängel korrigierten die New-Deal-Gesetze der 1930er Jahre, die Irrationalität bleibt.
+- Die Zusammenfassung wiederholt die These der Ineffizienz-Vertreter: Bullenmärkte sind der Optimismus des Tages, oft mit wenig Grundlage in ökonomischen Tatsachen.
 
 ## Funktionsweise
 

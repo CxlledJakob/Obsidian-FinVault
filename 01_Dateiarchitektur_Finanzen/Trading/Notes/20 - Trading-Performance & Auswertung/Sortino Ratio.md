@@ -47,6 +47,10 @@ aktualisiert: 2026-12-11
 - M² für die Sortino Ratio ist die Rendite eines Portfolios mit derselben Sortino Ratio beim Downside-Risiko der Benchmark: rP plus Sortino Ratio mal (σDM minus σD).
 - Die Omega Excess Return, nicht verwandt mit der Omega Ratio, ist die Portfoliorendite minus 3 mal Style-Beta mal Downside-Varianz der Style-Benchmark. Die 3 ist willkürlich. Das Style-Beta ist das Downside-Risiko des Portfolios geteilt durch das der Style-Benchmark.
 - Bacon bevorzugt M² für Sortino gegenüber der Omega Excess Return, analog zu seiner Bevorzugung der M²-Überschussrendite gegenüber der Differential Return.
+- Anfang der 1980er Jahre entwickelte Frank Sortino eine relative Risikorelation auf Basis der unteren Semivarianz gegenüber einer Zielrendite. Er wollte sie mean-lower partial moment ranking ratio nennen. Geprägt wurde der Name Sortino Ratio.
+- Die Ratio ist (µi minus rDTR) geteilt durch σD. DTR ist die gewünschte Zielrendite, früher MAR, minimum acceptable return.
+- σD, die Downside-Abweichung oder untere Semivarianz, ist die Wurzel aus (1/n) mal der Summe von t gleich 1 bis n von (µt minus rDTR) zum Quadrat mal I(µt kleiner rDTR). Der Text definiert die Indikatorfunktion als I(x) gleich 1, wenn x größer oder gleich 0 ist, und I(x) gleich 0, wenn x kleiner 0 ist.
+- Aufwärtsvarianz ist für Portfoliorenditen ein positives Ergebnis. Schädlich ist die Abwärtsabweichung gegenüber einer Zielrendite. Die Unterscheidung soll Risiko schärfer fassen als Volatilität.
 
 ## Voraussetzungen
 
@@ -78,6 +82,7 @@ aktualisiert: 2026-12-11
 
 ## Unterschiedliche Quellenpositionen
 
+- Markowitz (1959, S. 194, 1. Auflage) schreibt, eine Analyse auf Basis der Semivarianz erzeuge tendenziell bessere Portfolios als eine auf Basis der Varianz. Die Varianz behandle extrem hohe und extrem niedrige Renditen als gleich wünschenswert und suche beide Extreme zu beseitigen. Die Semivarianz konzentriere sich auf die Verringerung von Verlusten.
 
 ## Eigene Erkenntnisse
 
@@ -95,3 +100,4 @@ aktualisiert: 2026-12-11
 - Die postmoderne Portfoliotheorie erkennt an, dass Anleger Upside-Risiko gegenüber Downside-Risiko vorziehen, und nutzt die Semi-Standardabweichung. Standardabweichung und die symmetrische Normalverteilung tragen die moderne Portfoliotheorie.
 - Die Upside-Potential-Ratio nach Sortino und Koautoren (1999) ist die Summe der max(ri minus rT, 0) geteilt durch das Downside-Risiko.
 - Die Omega Excess Return nach Sortino und Koautoren (1997), nicht verwandt mit der Omega Ratio, ist rp minus 3 mal Style-Beta mal Downside-Varianz der Style-Benchmark. Die 3 ist willkürlich und unterstellt drei Renditeeinheiten je Varianz-Einheit. Das Style-Beta ist σD geteilt durch das Downside-Risiko der Style-Benchmark.
+- Sortino hat mit Robert van der Meer und Auke Plantinga die Upside Potential Ratio vertreten, Aufwärtspotenzial geteilt durch Downside-Abweichung, Sortino et al. 1999. Die Belohnung ist das Aufwärtspotenzial über DTR, nicht die erwartete Rendite. Das Risiko ist die Abwärtsvolatilität der Renditen, die DTR verfehlen.

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Bruttomarge
@@ -53,6 +53,14 @@ aktualisiert: 2026-11-29
 - General Motors wies 2003 einen Vorsteuergewinn aus fortgeführten Aktivitäten von 3,6 Milliarden Dollar aus. Die Herstellungskosten lagen durch eine LIFO-Liquidation um 200 Millionen Dollar niedriger.
 - Operatives Ergebnis minus Nettozinsaufwand ergibt das Ergebnis vor Steuern. Davon abzüglich Steuern folgt das Ergebnis nach Steuern und vor außerordentlichen Posten.
 - Der Index führt Gross margin auf den Seiten 36 und 39 und Gross profit auf den Seiten 39 und 59.
+- Die Bruttogewinnmarge dieser Systematik ist der Bruttogewinn je Umsatzdollar, (Nettoumsatz minus Umsatzkosten) geteilt durch den Nettoumsatz.
+- Bei American Funeral Supplies beträgt die Bruttomarge 2013 0,37, aus (6.883 minus 4.320) geteilt durch 6.883 Millionen Dollar. Die Reihe lautet 0,38 (2010), 0,40 (2011), 0,40 (2012) und 0,37 (2013).
+- Die Kennzahlen der Gruppe II prüfen, ob die Firma die Kosten beherrscht und die Gewinnmargen hält. Stabile Margen sind nötig, um Schulden zu bedienen, Dividenden zu zahlen und die Gewinne zu steigern.
+- Die langfristige Profitabilität ist für Anleihegläubiger und Aktionäre weit wichtiger als die Vermögenssicherheit von Fremd- und Eigenkapital, weil die Verwertung der Aktiva nur der letzte Ausweg der unprofitablen Firma ist. Deshalb haben die Margenkennzahlen für alle Investoren der Firma die wichtigste Rolle.
+- Die Margen von AFS sind recht stabil. Sie sollen mit denselben Quoten vergleichbarer Geschäfte verglichen werden, um zu sehen, ob die Firma profitabler, weniger profitabel oder etwa gleich profitabel ist.
+- Die Bruttomarge von American Funeral Supplies betrug 2010 bis 2013 0,38, 0,40, 0,40 und 0,37.
+- Die Profitabilitätsquoten zeigen ziemlich stabile Margen und sollen mit denselben Quoten ähnlicher Geschäfte verglichen werden.
+- Hinter den starken Margen steht die Möglichkeit, recht hohe Preise auf einer kleinen Vermögensbasis zu verlangen; das deutet auf verhältnismäßig wenige Wettbewerber hin, deren Kostenstrukturen weniger effizient sein können.
 
 ## Funktionsweise
 
@@ -94,6 +102,11 @@ aktualisiert: 2026-11-29
 - Vitesse schrieb 2001 46,5 Millionen Dollar und 2002 30,5 Millionen auf veraltete Vorräte ab. Solche Belastungen treffen die Umsatzkosten im Jahr der Abschreibung und drücken die Bruttomarge dieses Jahres. Danach kann die Marge auf der bereinigten Kostenbasis höher ausfallen.
 - Bei Maytag fiel der Bruttogewinn in Prozent des Umsatzes von 25,3 Prozent im Jahr 2000 über 20,7, 21,5 und 17,9 Prozent auf 14,0 Prozent im Jahr 2004. Die Beträge in Tausend Dollar waren 985.481, 864.842, 1.004.602, 859.531 und 660.219.
 - Die Umsätze in Tausend Dollar betrugen 3.891.500, 4.185.051, 4.666.031, 4.791.866 und 4.721.538. Der operative Gewinn in Prozent des Umsatzes fiel von 11,3 auf 0,9 Prozent.
+- 2013 betrug der Umsatz 6.883 Millionen Dollar, die Umsatzkosten 4.320 Millionen und der Bruttogewinn 2.563 Millionen; 2012 waren es 5.976, 3.600 und 2.376 Millionen, 2011 4.814, 2.882 und 1.932 Millionen, 2010 4.666, 2.895 und 1.771 Millionen.
+- Die Bruttomarge von Winstone betrug 2010 0,02, 2011 0,03 und 2012 0,04; der Branchendurchschnitt 2014 liegt bei 0,07.
+- Winstone arbeitete von der Gründung 2002 bis 2011 nahe dem Break-even, verlor in den ersten fünf Geschäftsjahren Geld und hatte auch 2009 und 2010 Defizite.
+- Die großen Margenverbesserungen von 2010 bis 2014 können nach Ansicht des Analysten nicht anhalten, weil sie typisch für eine Firma waren, die sich vom Break-even entfernt; er hält künftig die durchschnittliche Branchen-Bruttomarge für erreichbar.
+- Die Proforma 2015 setzt die Bruttomarge mit 0,07 des Umsatzes an: Umsatz 23.000, Umsatzkosten 21.390 und Bruttomarge 1.610, in der Beschriftung in Millionen.
 
 ## Unterschiedliche Quellenpositionen
 

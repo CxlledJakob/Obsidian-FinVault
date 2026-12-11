@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Liquidität
@@ -192,6 +192,25 @@ aktualisiert: 2026-12-01
 - Die Kosten eines periodischen Portfolio-Rebalancings sind typischerweise höher bei hoher Volatilität, weil sich die Bid-Ask-Spreads dann weiten.
 - Ein Scalper ist ein Floors-Händler, der fortlaufend zum Bid kaufen und zum Offer verkaufen will und gewöhnlich versucht, am Ende jedes Handelstags alle Positionen zu schließen.
 - Ein Market Maker, meist von der Börse bestellt, ist bereit, in einem bestimmten Markt zu kaufen und zu verkaufen, und muss sowohl einen Bid als auch einen Offer stellen.
+- Ein Wertpapier ist ein begebbares Instrument, das Eigentum oder eine Schuld bezeichnet und marktfähig sein kann oder auch nicht. Wertpapiere sind die beliebteste Form halbliquider Anlage: marktfähig, aber möglicherweise nicht nahe dem Kaufpreis verkäuflich.
+- Das versicherte Bankkonto bietet Sicherheit des Kapitals und Liquidität und liegt am liquiden Ende. Am anderen Ende stehen Immobilien, Ölquellenanteile, Gemälde, Münzen, Briefmarken, Antiquitäten und Unternehmensbesitz; sie verlangen sehr spezielle Due Diligence und liegen außerhalb des Buchumfangs.
+- Ein wettbewerblicher Markt ist gewöhnlich groß genug, dass jeder Käufer oder Verkäufer jede gewünschte Menge zum laufenden Preis handeln kann, der aus dem Zusammenwirken aller Käufer und Verkäufer entsteht.
+- Die US-Wertpapiermärkte erfüllen diese Größe im Allgemeinen, weil täglich Aktien und Anleihen im Wert von Milliarden Dollar gehandelt werden. Einen guten Markt hat deshalb noch nicht jedes ausstehende Papier.
+- Bei ausreichendem Handelsvolumen können Abschlüsse sehr nahe am letzten Transaktionspreis liegen. In sehr dünnen Märkten, bei zahlreichen Aktien und noch mehr Anleihen, ist die Zahl der Abschlüsse so klein, dass man zum Kauf deutlich über dem letzten Preis bieten oder zum Verkauf deutlich darunter verlangen muss. Ein solcher Markt ist weder vollkommen noch effizient.
+- Ein vollkommen wettbewerblicher Markt hat viele Käufer und Verkäufer, von denen keiner den Preis beeinflussen kann, vollkommene Information für alle Teilnehmer, ein homogenes Gut und freien Eintritt. Die Wertpapiermärkte erfüllen das für manche Papiere und für andere nicht.
+- Börsennotierte Aktien haben im Allgemeinen einen effizienteren Markt als Titel im Freiverkehr, weil die Börsen Listing-Anforderungen stellen, die die Markttiefe sichern sollen.
+- Doppellisting und der Third Market vergrößern die Tiefe und tragen zu größerer Markteffizienz bei. Der Third Market ist der außerbörsliche Handel von Aktien, die auch an einer Börse notiert sind. Ein Vorteil des Doppellistings sind zusätzliche Handelsstunden.
+- Im Freiverkehr kann ein Abschluss ohne formales Signal an die übrigen Anleger stattfinden, und die letzte Transaktion kann unbekannt sein; verfügbar sind dann Bid und Ask. Der Spread, der die Marktmacher entschädigt, liegt je nach Tiefe bei 1 oder 2 Prozent bis 5 Prozent.
+- Mit dem Penny-Handel und ausgehandelten Kommissionen werden Geschäfte oft fast ohne Spread und bei Discount-Brokern mit unter einem Penny Kommission je Aktie ausgeführt. Der Wettbewerb hat die Effizienz des Aktienmarkts erhöht.
+- Der Primärmarkt ist der Erstabsatz; alle IPOs sind Neuemissionen. Sobald Anleihe oder Aktie im Publikum ist, ist jeder weitere Handel ein Sekundärmarkt, an der Börse oder im Freiverkehr.
+- Käufe im Primärmarkt laufen gewöhnlich über Emissionsbanken, die Neuemissionen auflegen, zeichnen und an das Publikum bringen. Der Preis spiegelt die Marktbedingungen, die Kurse vergleichbarer Papiere und die Vertriebskosten der Banken.
+- Beim Firm Commitment übernimmt das Zeichnungskonsortium das Papier und garantiert den Preis. Kleine Gesellschaften müssen sich oft mit Best Efforts begnügen, bei denen die Banken nur als Verkaufsagenten auftreten.
+- Besonders bei jungen Firmen beeinträchtigen die Praktiken der Emissionsbanken die Markteffizienz. Ein noch nie gehandeltes Papier ist sehr schwer zu bepreisen, und viele Aktien steigen nach dem Erstverkauf stark, deshalb ist der IPO-Markt bei spekulativen Anlegern beliebt.
+- Der Geldmarkt umfasst handelbare Papiere mit Laufzeit von einem Jahr oder weniger, der Kapitalmarkt die längeren Papiere einschließlich Aktien mit theoretisch unendlicher Laufzeit. Die Trennung bei einem Jahr ist mehr als eine künstliche Grenze: Am Geldmarkt zählen Sicherheit des Kapitals und Liquidität, am Kapitalmarkt werden Mittel für längere Zeit und über alle Risikograde gebunden.
+- Langfristige Staats- und Agency-Papiere werden mit nahender Fälligkeit selbst zu Geldmarktinstrumenten.
+- Treasury Bills laufen 28, 91 und 182 Tage, dazu neun und zwölf Monate, tragen keinen Kupon und werden unter Nennwert verkauft. Großer Umlauf, enge Geld-Brief-Spanne und fehlendes Kreditrisiko machen sie zu sehr begehrten Liquiditätsinstrumenten.
+- Dem Kapitalmarkt fehlt technisch oft Breite und Tiefe des Geldmarkts: die Geld-Brief-Spanne ist größer, und die Preisänderung aufeinanderfolgender Geschäfte ist in der Regel größer. Reguliert wird er durch die SEC und ihre Selbstregulierungsorgane in vielen konkreteren Weisen als der Geldmarkt.
+- Die Emissionsgröße stützt einen aktiven Sekundärmarkt. Steht wenig aus, ist er schwer aufrechtzuerhalten. Jede wöchentliche Bill-Auktion umfasst mehrere Milliarden Dollar, ein Geschäft über mehrere Millionen sollte den Markt kaum verrücken. Länger laufende Emissionen sind kleiner.
 
 ## Funktionsweise
 
@@ -206,6 +225,10 @@ aktualisiert: 2026-12-01
 - Sobald neue Kreditgeber ihrer vorrangigen Stellung sicher sind, wird Debtor-in-Possession-Finanzierung verfügbar und liefert Cash für Löhne, das Auffüllen geleerter Lager und Vertrauen bei Kunden und Lieferanten.
 - Lieferanten nach dem Insolvenzantrag haben einen vorrangigen Anspruch gegenüber ungesicherten Gläubigern von vor dem Antrag, und die meisten nehmen die Lieferungen wieder auf.
 - In der Insolvenz beginnt sich gewöhnlich Cash aufzubauen.
+- Ratings machen dünne Märkte effizienter. Statt 10 Millionen Dollar einer einzelnen Unternehmensanleihe von 200 Millionen, deren Kauf den Preis deutlich hinauftreiben kann, sucht der Anleger 10 Millionen Dollar Aa-gerateter Industrieanleihen mit Fälligkeit in den nächsten 10 bis 15 Jahren. Der Broker nimmt die angebotenen Papiere dieser Art, und der Anleger erhält mehrere verschiedene Anleihen zu einem deutlich angemesseneren Preis.
+- Negotiable Certificates of Deposit sind Ansprüche auf Termineinlagen, die vor Fälligkeit verkauft werden dürfen. Die Einlage selbst hat eine feste Frist, der Satz hängt an der Laufzeit, und sie darf nicht vorzeitig abgezogen werden. Die Handelbarkeit gibt praktisch dieselbe Liquidität wie ein Abzug und erlaubt die höheren Sätze längerer Einlagen.
+- Direkt platziertes Commercial Paper wird so verkauft, dass es an jedem vom Geber gewünschten Tag in 3 bis 270 Tagen fällig wird. Einen Sekundärmarkt gibt es nicht; in der Not kann der Emittent früh zurückkaufen. Händlerplatziertes Papier verlangt, dass der Emittent offene Banklinien hält, um die Rückzahlung zu sichern.
+- Eine Privatplatzierung wird in der Regel bis zur Fälligkeit von den Ersterwerbern gehalten. Für die fehlende Marktgängigkeit gibt es einen etwas höheren Kupon und die Möglichkeit, einen größeren Teil der Emission zu zeichnen.
 
 ## Voraussetzungen
 
@@ -243,6 +266,10 @@ aktualisiert: 2026-12-01
 - Der Markt für angeschlagene und insolvente Papiere ist illiquid, Händler können unkundige Anleger ausnutzen, quotierte Preise können wenig mit den tatsächlichen Handelsniveaus zu tun haben, und ein uninformierter Käufer kann deutlich zu viel zahlen.
 - In einem illiquiden Markt bestimmt nicht so sehr die Fundamentalanalyse den Preis wie das Handelsgeschick der Teilnehmer; bei angeschlagenen und insolventen Anleihen kann ein kluger Händler manchmal wichtiger sein als ein kluger Analyst.
 - Der Markt für eine solche Anleihe kann aus nur wenigen Käufern und Verkäufern bestehen und manchmal nur aus den Market-Makern selbst.
+- Kommunalemissionen sind oft klein, die Sekundärmärkte deshalb eher illiquid. Nur Papiere mit einem der zwei oder drei besten Ratings haben die Qualität eines echten Geldmarktinstruments.
+- Bei Bankakzepten führen große Banken und Händler eine breite Spanne an Größen und Laufzeiten, ein genauer Wunsch lässt sich aber nicht immer treffen.
+- Eurodollar-Anlagen sind aus Sicht des Gebers der Kauf von Dollar-CDs bei Banken außerhalb der USA. Regulierung, Offenlegung und Einlagensicherung lassen zu wünschen übrig.
+- Der Devisenterminmarkt der meisten Währungen wird jenseits von sechs Monaten dünn, und selbst in den aktivsten Währungen ist eine Bindung über wenige Jahre hinaus schwer.
 
 ## Beispiele
 

@@ -291,6 +291,33 @@ aktualisiert: 2026-12-11
 - GIPS 5.B.2 empfiehlt, über die Zeit Risikomaße von Composite und Benchmark auszuweisen, darunter Beta, Tracking Error, Modified Duration, Information Ratio, Sharpe Ratio, Treynor Ratio, Credit Ratings, Value at Risk und Volatilität (korrigiert September 2005).
 - Im Sample 4 ist die Dispersion der Portfoliorenditen in allen Jahren null, weil in jeder Periode nur ein Fonds im Composite ist.
 - Die gleichgewichtete Standardabweichung im Sample 1 beträgt 1995 4,5, 1996 2,0, 1997 5,7, 1998 2,8, 1999 3,1, 2000 2,8, 2001 2,9, 2002 3,1, 2003 3,5 und 2004 2,5.
+- Die Standardabweichung des Umsatzes ist die Wurzel aus der Summe der wahrscheinlichkeitsgewichteten quadrierten Abweichungen (Si − µs); nach variablen Kosten ist σavc = Z σs, und auch nach Fixkosten bleibt σafc = Z σs.
+- Fixkosten ändern die Standardabweichung des Flusses nicht, senken aber den Mittelwert und erhöhen dadurch den Variationskoeffizienten über σs/µs.
+- Bei der Peel Corp. ist µs = 10 Millionen Dollar, σs = 3 Millionen Dollar, der Umsatz normalverteilt, das variable Kostenverhältnis 0,6 und die operativen Fixkosten 1 Million Dollar; Z beträgt 0,4, sodass Zσs = 1,2 Millionen Dollar.
+- Für die verfeinerte Renditeverteilung der Royal 5s of 2034 bei zehn Jahren Haltedauer beträgt die Varianz 0,7673 mal 10 hoch minus 4 und die Standardabweichung die Wurzel aus 0,00007673, also 0,88 Prozent, bei einem Erwartungswert von 6,55 Prozent.
+- Die Varianzbeiträge der vier Ausgänge sind (0,09)(0,588) = 0,0529 mal 10 hoch minus 4 für 6,25 Prozent, (0,26)(0,294) = 0,0764 für 7,06 Prozent, (1,51)(0,098) = 0,1480 für 7,78 Prozent und (24,50)(0,020) = 0,4900 für den Ausfall bei 1,60 Prozent.
+- Bei unabhängigen Strömen ist die Standardabweichung um den Barwert die Wurzel aus der Summe der mit (1 plus i) hoch 2t abgezinsten quadrierten Standardabweichungen der Dividenden und des Endkurses.
+- Bei vollkommener Korrelation ist die Standardabweichung um den Barwert die Summe der einzeln abgezinsten Standardabweichungen der Dividenden und des Endkurses. Das Gesamtrisiko ist dann größer als bei Unabhängigkeit.
+- Im gemischten Fall aus unabhängigen und vollkommen korrelierten Teilen liegt die Gesamtstandardabweichung zwischen den Extremen vollkommener Korrelation und Unabhängigkeit.
+- Der Interquartilsabstand der kumulierten Renditeverteilung, geteilt durch 1,35, liefert eine Schätzung der Standardabweichung der Rendite.
+- Sind die zugrunde liegenden Verteilungen normal und liegt der Kurs eine Standardabweichung unter dem Barwert, ist die Wahrscheinlichkeit einer Rendite unter dem angesetzten Satz etwa 0,16.
+- Die Streuung der möglichen Ergebnisse um den Mittelwert ist hier als Risikomaß definiert. Ein risikoaverser Entscheider verlangt eine höhere erwartete Rendite µ, um eine größere Streuung σ zu akzeptieren und gleich zufrieden zu sein. Seine Indifferenzkurven im (µ, σ)-Raum sind positiv geneigt und konkav, weil die erste Ableitung des Nutzens nach dem Vermögen positiv und die zweite negativ ist, also dσ/dµ positiv.
+- Bei linearem Nutzen, konstantem Grenznutzen, ist 200.000 Dollar genau doppelt so begehrenswert wie 100.000 Dollar. Der erwartete Nutzen der Ergebnisse gleicht dann dem Nutzen des Erwartungswerts, und alle Chancen mit demselben Erwartungswert haben denselben Nutzen, unabhängig vom Risiko. Die Indifferenzkurven sind senkrecht, weil die zweite Ableitung null ist und dσ/dµ unendlich wird. Eine solche Person heißt risikoneutral.
+- Bei steigendem Grenznutzen ist 200.000 Dollar mehr als doppelt so begehrenswert wie 100.000 Dollar. Riskante Kombinationen haben dann denselben Nutzen wie eine Sicherheit, aber einen niedrigeren Erwartungswert. Die Indifferenzkurven sind konkav und negativ geneigt, weil die zweite Ableitung positiv ist und dσ/dµ negativ wird. Eine solche Person heißt risikosuchend.
+- Ist die Nutzenfunktion quadratisch, U gleich a plus b mal x minus c mal x zum Quadrat, sind die Indifferenzkurven konzentrische Kreise mit Mittelpunkt bei σ gleich 0 und µ gleich dem X, das den Nutzen maximiert, also minus b geteilt durch 2c. Für andere Nutzenfunktionen ist die Form nicht annähernd so einfach anzugeben.
+- Jeder Punkt einer Indifferenzkurve stiftet denselben Nutzen wie jeder andere Punkt derselben Kurve. Jeder Punkt einer zweiten Kurve derselben Person zur selben Zeit stiftet um einen konstanten Betrag mehr oder weniger Nutzen. Zu jeder sicheren Summe gehört eine solche Kurve; es gibt unendlich viele. Indifferenzkurven lassen sich aus der Nutzenfunktion auch über die Entwicklung einer Taylor-Reihe gewinnen. Im weiteren wird mit den Kurven im (σ, µ)-Raum gearbeitet; die des Risikoaversen sind dort positiv geneigt und von oben konkav, und die genaue Form hängt von der Nutzenfunktion des Vermögens ab.
+- Die Capital Market Line ist im CAPM die Gleichgewichtsbeziehung zwischen der erwarteten Rendite und der Standardabweichung aller effizienten Portfolios.
+- Das Tangentialportfolio wird mit erwarteter Rendite und Standardabweichung bestimmt. Das optimale Portfolio liegt dort, wo eine Indifferenzkurve die Effizienzmenge berührt, aber nicht schneidet.
+- Es besteht aus einer Anlage im Tangentialportfolio plus Kreditaufnahme oder Kreditvergabe zum risikofreien Zins entlang einer Geraden, weil die effiziente Menge linear ist.
+- Die Standardabweichung wird manchmal anstelle der Varianz als Streuungsmaß benutzt, weil ihre Einheiten dieselben sind wie die der Daten.
+- In vielen Finanztexten stehen µ und σ für Mittelwert und Standardabweichung. Für Stichproben sind x quer und s passender.
+- Standardabweichung und Varianz sind absolute Streuungsmaße und vergleichen nicht immer gut. Der Variationskoeffizient CV(X) = Wurzel aus V(X) geteilt durch E(X), also σ/µ, misst die relative Streuung.
+- Die Semivarianz erfasst nur die Variabilität nach unten, mit der Nebenbedingung xi − E(X) < 0, und bestraft bessere Werte als erwartet nicht.
+- Bei der Normalverteilung liegen etwa zwei Drittel der Masse innerhalb einer Standardabweichung um den Mittelwert, etwa 95 Prozent innerhalb von zwei und alle bis auf einen Bruchteil von 1 Prozent innerhalb von drei.
+- Die Standardisierung Z = (X − µ) / σ hat Mittelwert null und Varianz eins. Bei normalen Daten ist Z ebenfalls normal mit (0, 1); die Werte heißen z-Scores. Nicht-normale Daten lassen sich genauso standardisieren, ihre Verteilung bleibt aber oft unbekannt.
+- Die Stichprobenstandardabweichung ist S = Wurzel aus 1/(n−1) mal Summe (Xi − X quer)². Analoge Stichprobenmaße werden für Schiefe und Kurtosis ebenso berechnet.
+- Die Standardabweichung des Stichprobenmittels ist σ/√n. Ersetzt man das unbekannte σ durch s, ist (X quer − µ) / (s/√n) t-verteilt mit ν = n − 1 und nicht normal.
+- Der Standardfehler der Regressionsschätzung sy·x = Wurzel aus Summe (Y − Ŷ)² / (n − 1) misst die Abweichung der beobachteten Werte um die Trendgerade. Ist er null, liegen alle Werte auf der Geraden. Ohne linearen Zusammenhang ist er gleich sy.
 
 ## Funktionsweise
 
@@ -328,6 +355,22 @@ aktualisiert: 2026-12-11
 - Der zentrale Grenzwertsatz besagt: der Mittelwert der Stichprobenmittel gleicht dem Populationsmittel; die Standardabweichung des Stichprobenmittels ist die Populations-Standardabweichung geteilt durch die Wurzel der Beobachtungszahl; auch bei stark nicht normaler Ausgangsverteilung nähert sich die Verteilung der Stichprobenmittel einer Normalverteilung, wenn die Stichprobe wächst.
 - Der Tracking Error ist die Standardabweichung der Überschussrendite, arithmetisch oder geometrisch.
 - Das spezifische Risiko ist die annualisierte Standardabweichung des Regressions-Fehlerterms. Gesamtrisiko zum Quadrat gleich systematisches Risiko zum Quadrat plus spezifisches Risiko zum Quadrat.
+- Als Nächstes ist der Standardfehler der Schätzung erneut zu prüfen. Hält der Analyst die zugrunde liegende Verteilung für im Wesentlichen normal, lässt sich damit die Wahrscheinlichkeit bestimmen, dass eine Projektion schlechter ausfällt als erwartet.
+- Ein Regressionsschätzer zeigt für sich nur Trends. Der Standardfehler der Schätzung ist eines der zusätzlichen Maße, mit denen die Wahrscheinlichkeit eines noch schlechteren Verlaufs bestimmt werden kann.
+- Die Standardabweichung eines Portfolios aus zwei Titeln ist die Wurzel aus α1 zum Quadrat mal σ1 zum Quadrat plus 2 mal α1 mal α2 mal σ1 mal σ2 mal r12 plus α2 zum Quadrat mal σ2 zum Quadrat.
+- Bei Korrelation plus 1 wird diese Standardabweichung zu α1 mal σ1 plus α2 mal σ2. Bei Korrelation minus 1 wird sie zum Betrag von α1 mal σ1 minus α2 mal σ2 und ist null, wenn α1 gleich σ2 geteilt durch (σ1 plus σ2) ist. Bei Korrelation null ist sie die Wurzel aus α1 zum Quadrat mal σ1 zum Quadrat plus α2 zum Quadrat mal σ2 zum Quadrat.
+- Der Punkt minimaler Standardabweichung im Zwei-Titel-Fall liegt bei der Ableitung von σ nach α1 gleich 0. Das Gewicht ist α′ gleich (σ2 zum Quadrat minus σ1 mal σ2 mal r12) geteilt durch (σ1 zum Quadrat plus σ2 zum Quadrat minus 2 mal σ1 mal σ2 mal r12).
+- Ist der zweite Titel risikolos, seine Standardabweichung also gleich null, ist die Standardabweichung des Portfolios gleich α1 mal σ1, proportional zum Anteil des riskanten Titels.
+- Ein Portfolio ist effizient, wenn sich keine kleinere Standardabweichung erzielen lässt, ohne im Durchschnitt Rendite aufzugeben, und keine höhere Durchschnittsrendite ohne größere Standardabweichung.
+- Ist das zweite Asset risikolos, gilt für die Kombination mit einem riskanten Portfolio oder Wertpapier σ gleich α1 mal σ1. Wird per Kredit α1 größer als 1, steigt σ linear mit α1.
+- Die Steigung der Capital Market Line, (µ des Marktes minus reiner Zins) geteilt durch σ des Marktes, ist der Marktpreis des Risikos.
+- Damit µ und σ ein Portfolio für die Entscheidung beschreiben, muss die Renditeverteilung normal oder die Nutzenfunktion quadratisch sein.
+- Die Reward-to-Variability-Ratio von Sharpe (1966) teilt (µi minus reiner Zins) durch σi und misst damit die Überschussrendite je Einheit Gesamtrisiko, das als Standardabweichung gefasst ist.
+- Die untere Konfidenzgrenze ist µ minus Kσ. Bei angenommener Normalverteilung entspricht K gleich 1 einem einseitigen Anteil von 16 Prozent und K gleich 2 einem Anteil von 2 Prozent.
+- Lintners θ ist (µ1 minus reiner Zins) geteilt durch σ1, und es gilt µ gleich reiner Zins plus θ mal σ. Die Maximierung von θ maximiert die Überschussrendite je Risikoeinheit.
+- Nach Differenzieren, Nullsetzen und Lösen liegt das Minimum der Tschebyscheff-Schranke von Roy bei σ geteilt durch (µ minus D).
+- Die Downside-Abweichung σD ist die Wurzel aus (1/n) mal der Summe der quadrierten Abweichungen (µt minus rDTR), mal dem Indikator, dass µt unter der Zielrendite liegt. Der Text nennt sie untere Semivarianz.
+- Sind Preisänderungen von Transaktion zu Transaktion unabhängige, identisch verteilte Zufallsvariablen mit endlichen Varianzen, sind sie nach dem zentralen Grenzwertsatz über zahlreiche Transaktionen normalverteilt.
 
 ## Voraussetzungen
 
@@ -385,6 +428,11 @@ aktualisiert: 2026-12-11
 - Die Standardfehler sind wahrscheinlich unterschätzt, weil sie unkorrelierte Jahresrenditen unterstellen. Bei Korrelation über die Zeit wird der Standardfehler deutlich größer.
 - Illiquide Schwellenmärkte können trotz hohem Risiko niedrige Standardabweichungen haben; die Prämie wird dann unterschätzt. Außerdem ist die US-Größe eine Dollar-Standardabweichung und die indonesische eine Rupien-Standardabweichung, solange nicht beide in derselben Währung gemessen werden.
 - Siegel (Stocks for the Very Long Run, 2007) findet, dass die Standardabweichungen der Aktienmärkte mit dem Zeithorizont tendenziell sinken.
+- Aufwärtsvarianz gilt als positives Ergebnis. Die schädliche Komponente ist die Abwärtsabweichung gegenüber einer Zielrendite, im Unterschied zur gewöhnlichen Standardabweichung, die beide Seiten erfasst.
+- Stabile Pareto-Verteilungen mit fetten Rändern haben eine unendliche Varianz. Der übliche Portfolioansatz, der σ verwendet, lässt sich nicht benutzen, wenn Preise und damit Renditen so verteilt sind.
+- Fama (1965) hat gezeigt, dass eine ähnliche Analyse mit einem anderen Streuungsparameter möglich ist.
+- Die Bestimmung von σ und µ für alternative Anlagen wie Immobilien oder Private Equity ist erheblich schwierig. Wertpapierrenditen lassen sich über die Fiktion einer jährlichen Haltedauer gegen Indexrenditen regressieren. Bei alternativen Anlagen geht das nicht auf dieselbe Weise.
+- Bei einer stetigen Verteilung hat ein einzelner Punkt keine Wahrscheinlichkeit, sodass P(X ≤ x) = P(X < x) und P(X > x) = 1 − P(X ≤ x).
 
 ## Beispiele
 
@@ -502,6 +550,38 @@ aktualisiert: 2026-12-11
 - Bei täglich bewerteten Publikumsfonds können die über etwa fünf Jahre gerechneten annualisierten Standardabweichungen auf täglicher, wöchentlicher, monatlicher und vierteljährlicher Basis stark auseinanderliegen. Das spricht dafür, den dominierenden monatlichen Standard zu verwenden.
 - Im Beispiel ist das annualisierte spezifische Risiko 3,29 Prozent, das systematische Risiko 13,0 Prozent und das Gesamtrisiko 13,4 Prozent.
 - In der Kurtosis-Rechnung desselben Beispiels beträgt die Stichproben-Standardabweichung mit Teiler n minus 1 3,95 Prozent, gegenüber 3,87 Prozent mit Teiler n.
+- Angenommen, die Umsatzverteilung von Consolidated ist normal mit einem Standardfehler von 2 Millionen Dollar. Dann ist die Wahrscheinlichkeit, dass der Umsatz höchstens 106,25 Millionen Dollar beträgt, näherungsweise null.
+- Dafür müsste ein Wert eintreten, der fast acht Standardfehler vom Erwartungswert entfernt liegt. Der Text setzt diesen Abstand mit (122 minus 106) geteilt durch 2 an. Die Wahrscheinlichkeit dieses Ereignisses ist äußerst klein.
+- Für die vorrangigen Anleihen der Peel Corp. mit 500.000 Dollar Zinsbedarf ist 1,2 Millionen geteilt durch 2,5 Millionen der Abstand, und P(X ≥ 0) = P(X ≥ µ − 2,08σ) = 0,9812; für die nachrangigen Anleihen mit zusätzlich 300.000 Dollar ist es 1,2 zu 2,2 Millionen und P(X ≥ µ − 1,84σ) = 0,9671.
+- Mit 1 Million Dollar verfügbarer Kasse werden die Abstände 1,2 zu 3,5 Millionen und 1,2 zu 3,2 Millionen, also P(X ≥ µ − 2,92σ) = 0,9982 und P(X ≥ µ − 2,67σ) = 0,9962.
+- Bei Ace betragen die Standardabweichungen im ersten Jahr 0,72 Dollar beim Gewinn je Aktie und 0,58 Dollar bei der Dividende, im zweiten Jahr 0,85 und 0,64 Dollar, im dritten Jahr 0,95 und 0,76 Dollar.
+- Der erwartete Kurs hat den Mittelwert 21,60 Dollar und die Standardabweichung 10,50 Dollar. Die Renditeverteilung der acht Kombinationen bei einem Kurs von 8 Dollar hat die Standardabweichung 22,6 Prozent um den Erwartungswert 41,8 Prozent.
+- Bei 10 Prozent ist die Standardabweichung um den Barwert 7,94 Dollar, wenn die Ströme unabhängig sind, und 9,52 Dollar, wenn sie vollkommen korreliert sind.
+- Liegt der Kurs eine Standardabweichung unter dem Barwert von 19,13 Dollar, also bei 11,19 Dollar, und sind die Verteilungen normal, ist die Wahrscheinlichkeit einer Rendite unter 10 Prozent etwa 0,16.
+- Wenn etwa 80 Prozent der Kursschwankung in Periode 3 am Dividendenstrom hängen und 20 Prozent unabhängig sind, beträgt die Gesamtstandardabweichung bei 10 Prozent 8,09 Dollar.
+- In die Wurzel gehen (2,10) zum Quadrat mal 0,564 und das Quadrat der Summe aus 0,58 mal 0,909, 0,64 mal 0,826, 0,76 mal 0,751 und 8,40 mal 0,751 ein.
+- Bei den zwei möglichen Ergebnissen für Leafy, 8 Prozent mit Wahrscheinlichkeit 0,8 und 20 Prozent mit Wahrscheinlichkeit 0,2, ist die Standardabweichung der Rendite 4,8 Prozent um den Erwartungswert von 10,4 Prozent. Die Varianzrechnung summiert sich auf 23,04, und die Wurzel daraus ist 4,8 Prozent.
+- Ein Anleger erwartet fünf Jahresdividenden mit Mittelwert 10 Dollar und Standardabweichung 1 Dollar sowie einen Endverkaufspreis mit Mittelwert 100 Dollar und Standardabweichung 10 Dollar.
+- Die simulierte Renditeverteilung eines Papiers hat den Mittelwert 12 Prozent und die Standardabweichung 4 Prozent und wird als näherungsweise normal behandelt.
+- Für die Umsatz- und Kostenverteilungen der Jahre 1 bis 3, mit 10 Millionen Aktien und einer Ausschüttung von einem Drittel, ist die Standardabweichung der erwarteten Dividende zu bestimmen, ebenso die Standardabweichung des Marktpreises im Jahr 3 bei einem Kurs-Gewinn-Verhältnis von 16 mit Wahrscheinlichkeit 0,4 und von 18 mit Wahrscheinlichkeit 0,6.
+- Die Streuung der Barwert-Preisverteilung ist einmal unter unabhängigen Renditen und einmal unter perfekt korrelierten Renditen zu bestimmen.
+- Beim Managementwechsel der Old Conservative, angesetzt mit einer Wahrscheinlichkeit von etwa 0,4, ist die Standardabweichung der zwei möglichen Ausgänge zu bestimmen.
+- Bei Nutzen gleich der Quadratwurzel des Vermögens, 0 Dollar gleich 0 Nutzeneinheiten und 1 Million gleich 1000, stiften drei Chancen jeweils 500 Nutzeneinheiten. A ist sichere 250.000 Dollar, µA gleich 250.000, σA gleich 0. D ist 50 zu 50 auf 90.000 oder 490.000 Dollar, Nutzen 300 und 700, µD gleich 290.000, σD gleich 200.000. G ist 50 zu 50 auf 10.000 oder 810.000 Dollar, Nutzen 100 und 900, µG gleich 410.000, σG gleich 400.000.
+- Für zwei Titel mit Standardabweichungen von 3 und 7 Prozent und Korrelation null liegt das Minimum der Portfolio-Standardabweichung bei einer erwarteten Rendite von 11,55 Prozent. Die erwarteten Renditen der Titel sind 10 und 20 Prozent.
+- Die ungeteilte Münzwette von 1 Dollar gegen 2 Dollar hat eine Standardabweichung von 1,50 Dollar. Im Maßstab 100.000 gegen 200.000 Dollar beträgt sie 150.000 Dollar. Bei hälftiger Aufteilung auf beide Seiten derselben Münze ist die Standardabweichung null.
+- Im Drei-Titel-Beispiel zum Sharpe-Modell beträgt die Portfolio-Standardabweichung 16,8 Prozent, die Wurzel aus 0,02836, bei Gewichten 0,2, 0,5 und 0,3, residualen Standardabweichungen 0,03, 0,20 und 0,10 und einer Index-Standardabweichung von 0,10.
+- Bei einem riskanten Portfolio mit σ gleich 10 Prozent senkt eine Hälfte Verleihen die Standardabweichung auf 5 Prozent, und 150 Prozent im Portfolio heben sie auf 15 Prozent.
+- Im selben Beispiel mit µ gleich 15 Prozent und reinem Zins 6 Prozent fällt die erwartete Rendite beim hälftigen Verleihen auf 10,5 Prozent und steigt bei 50 Prozent Kreditaufnahme auf 19,5 Prozent.
+- Im Konfidenzgrenzenbeispiel hat Portfolio A σ gleich 1 und Portfolio B σ gleich 3. Bei K gleich 2 liegen die unteren Grenzen bei 2 Prozent und 4 Prozent.
+- Zwei Aktien mit erwarteten Kursen von 10 und 100 Dollar und Standardabweichungen von 1 und 5 Dollar: Nur die Standardabweichung lässt die zweite riskanter erscheinen. Die Variationskoeffizienten sind 1/10 und 5/100, also ist die erste relativ riskanter.
+- Bei Dynamo Quebec ist die Varianz 0,174, die Standardabweichung 0,42 Dollar, der Variationskoeffizient 0,42/2,00 = 0,21 und die Semivarianz 0,018 + 0,081 = 0,099.
+- Die Normalverteilung weist seltenen Ereignissen sehr kleine Wahrscheinlichkeiten zu: P(Z ≤ −3) = 0,0013499, P(Z ≤ −4) = 3,1671 mal 10 hoch −5, P(Z ≤ −5) = 2,8665 mal 10 hoch −7 und P(Z ≤ −6) = 9,8659 mal 10 hoch −10.
+- Ein kurzfristiger Aktienkurs sei normalverteilt mit Mittel 20 Dollar und Standardabweichung 3 Dollar. Der Kurs 15 Dollar liegt 1,67 Standardabweichungen darunter. P(Z < −1,67) = 0,0475, also etwa 5 Prozent Wahrscheinlichkeit eines Verlusts bis zum nächsten Monat.
+- Hochwertige Versorgeranleihen mit Mittel 8 Prozent und Standardabweichung 1 Prozent: 7 Prozent liegt genau eine Standardabweichung unter dem Mittel. Werte darunter haben etwa Wahrscheinlichkeit 0,16, Werte von 7 Prozent oder mehr Wahrscheinlichkeit 0,84.
+- Ein Aktienkurs mit Mittel 20 Dollar und Standardabweichung 3 Dollar: 15 Dollar hat den z-Wert −1,67, und die Wahrscheinlichkeit eines Kurses darunter ist 0,0475, etwa 5 Prozent.
+- Hochwertige Versorgeranleihen mit Mittel 8 Prozent und Standardabweichung 1 Prozent: Die Wahrscheinlichkeit, nicht unter 7 Prozent zu liegen, ist 0,84, weil 7 Prozent genau eine Standardabweichung unter dem Mittel liegt und die Unterschreitungswahrscheinlichkeit etwa 0,16 beträgt.
+- Bei CAT beträgt die Stichprobenstandardabweichung der Tagesrendite 2,212 Prozent bei 20 Tagen. Der Standardfehler ist 0,02212/√20 = 0,00507. Über ein Handelsjahr mit ν = 251 nennt der Text einen Standardfehler von 0,0014 gegenüber 5,07 Basispunkten.
+- Im Zwei-Aktien-Beispiel sind die Standardabweichungen 3.000 und 500 Dollar, die Wurzeln aus den Varianzen 9.000.000 und 250.000.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Gewinn je Aktie
@@ -205,6 +205,36 @@ aktualisiert: 2026-12-01
 - Leitungen massieren den ausgewiesenen Gewinn sanft zu einem stetigen Aufwärtstrend, weil viele Anleger auf dieses Wachstum sehen. Skrupellose verwandeln sich verschlechternde Ergebnisse in bessere, Verluste in Gewinne und kleine Gewinne in große.
 - Die Goodwill-Abschreibung nach GAAP kann den ausgewiesenen Gewinn künstlich drücken. Einmalige Gewinne können ihn auf nicht nachhaltige Niveaus heben und sollten ignoriert werden.
 - Gewinn und Buchwert haben einen Platz, aber nur mit Vorsicht und als Teil einer umfassenderen Bewertung. Die Zahlen sind ein Mittel, das wirkliche Geschehen zu verstehen.
+- Der Gewinn je Aktie ist der für die Stammaktien verfügbare Jahresüberschuss geteilt durch die Zahl der ausstehenden Aktien.
+- Bei American Funeral Supplies, 100 Millionen ausstehende nennwertlose Stammaktien, beträgt der Gewinn je Aktie 2013 8,57 Dollar, aus 857 geteilt durch 100 Millionen.
+- Der Cashflow je Aktie ist (Jahresüberschuss plus Abschreibung) geteilt durch die Aktienzahl und misst den je Aktie einbehaltenen Cashflow der Vermögensinvestition. Bei AFS 2013 sind das (857 plus 36) geteilt durch 100 gleich 8,93 Dollar.
+- Die Dividende je Aktie 2013 beträgt 2,19 Dollar, aus 219 geteilt durch 100. Das sind 26 Prozent des Jahresgewinns, Ausschüttungsquote 0,26. Der Rest, 8,57 minus 2,19 Dollar, bleibt einbehalten und erhöht die Gewinnrücklagen.
+- Die Kennzahlen der Gruppe VII bilden die Vermögenssicherheit, die Ertragssicherheit, die Dividendensicherheit und das Leverage-Risiko der Stammaktie ab.
+- Der Gewinn je Aktie von American Funeral Supplies lautet 5,95 Dollar (2010), 6,00 (2011), 8,76 (2012) und 8,57 (2013).
+- Der Cashflow je Aktie lautet 6,02, 6,32, 9,06 und 8,93 Dollar für 2010 bis 2013. Gewinn und Cashflow je Aktie sind über die vier Jahre gestiegen, und die Ertragssicherheit der Stammaktie hat sich verbessert.
+- Die Dividende je Aktie ist 2010 bis 2012 null und 2013 erstmals seit dem Börsengang 2,19 Dollar. Sie begann im ersten Quartal 2013 mit 0,50 Dollar, blieb im zweiten und dritten Quartal gleich und wurde im vierten Quartal auf 0,69 Dollar erhöht.
+- Die Dividende von 2,19 Dollar ist durch fast das Vierfache des Gewinns gedeckt. Der Text hält die Ausschüttungsquote von 0,26 für konservativ und weitere Dividendenerhöhungen für möglich.
+- Der Buchwert je Aktie lautet 10,86, 16,86, 25,62 und 32,00 Dollar und hat sich über vier Jahre verdreifacht. Der materielle Buchwert je Aktie, nach Abzug des Goodwill, ging von minus 0,14 über 6,86 und 16,62 auf 24,00 Dollar. Ende 2013 stehen 32,00 Dollar Buchwert und 24,00 Dollar materielle Vermögenswerte je Aktie, letztere nach Abzug von 800 Millionen Dollar Goodwill bei 100 Millionen Aktien.
+- Der Gewinn je Aktie von American Funeral Supplies betrug 2010 bis 2013 5,95, 6,00, 8,76 und 8,57 Dollar; der Cashflow je Aktie 6,02, 6,32, 9,06 und 8,93 Dollar.
+- Die Dividende je Aktie war 2010 bis 2012 null und 2013 2,19 Dollar, bei einer Ausschüttungsquote von 0,26.
+- Die Dividende von 2,19 Dollar ist fast vierfach durch den Gewinn gedeckt, die Quote gilt als konservativ, und weitere Erhöhungen sind künftig denkbar.
+- Buchwert je Stammaktie stieg von 10,86 über 16,86 und 25,62 auf 32,00 Dollar, der materielle Vermögenswert je Aktie von minus 0,14 über 6,86 und 16,62 auf 24,00 Dollar.
+- Für Gläubiger sind diese Quoten wichtig, weil eine solide Eigenkapitalentwicklung weitere Aktienemissionen ermöglichen kann, die die Stellung der Schuldhalter stärken.
+- Die offenkundige kurzfristige Folge einer Ausgabe zusätzlicher Aktien ist ein niedrigerer laufender Gewinn je Aktie. Das heißt Verwässerung.
+- Steigt der langfristige Gewinn je Aktie um mehr als die kurzfristige Verwässerung, soll der Aktienkurs steigen. Nicht jede Emission erzeugt einen so großen langfristigen Gewinnanstieg. Man darf aber nicht einfach annehmen, eine Emission drücke den Kurs, sondern muss die langfristige Gewinnwirkung des neuen Kapitals schätzen.
+- Die Wachstumsrate von Umsatz und Gewinn ist unabhängig von der Zahl der ausstehenden Aktien dieselbe. Nur der Verkauf neuer Aktien, der zusätzliches Kapital zur Investition bringt, kann Umsatz- und Gewinnwachstum beeinflussen.
+- Eine Aktiendividende und ein Split ändern die ökonomische Lage nicht. Der Aktionär hat mehr Anteile, jeder ist anteilig weniger wert, der Anteil am Unternehmen bleibt gleich. Hundert Aktien zu 10 Dollar mit 1 Dollar Gewinn und 0,50 Dollar Dividende entsprechen zweihundert Aktien zu 5 Dollar mit 0,50 Dollar Gewinn und 0,25 Dollar Dividende.
+- Verdient eine Firma 1,00 Dollar je Aktie 2014 und 1,05 Dollar 2015, liegt keine Verbesserung vor, wenn das allgemeine Preisniveau ebenfalls um 5 Prozent gestiegen ist. Gewinne sind über die Jahre und zwischen Firmen nicht streng vergleichbar.
+- Verdient eine Firma 2014 1,00 Dollar je Aktie und 2015 1,05 Dollar, hat sie keine Verbesserung gezeigt, wenn das allgemeine Preisniveau ebenfalls um 5 Prozent gestiegen ist.
+- Auch Blue Chips, die zugleich zyklische Aktien sind, zeigen keine weiten Bewegungen im ausgewiesenen Gewinn je Aktie.
+- Blue-Chip-Aktien der größten Unternehmen mit langer ununterbrochener Gewinn- und Dividendengeschichte werden von S&P mit A+ und A bewertet und gelten als die Form der Stammaktie mit dem insgesamt niedrigsten Risiko; genannt werden Exxon Mobil, Johnson & Johnson und Microsoft.
+- Die Ausübung von Warrants und die Wandlung wandelbarer Wertpapiere verwässern den kurzfristigen Gewinn je Aktie.
+- Weil Warrants und Wandelpapiere eine mögliche Verwässerung bedeuten, ist der Gewinn je Aktie unter der Annahme zu berechnen, dass alle Stammaktienäquivalente gewandelt werden: sämtliche vom Unternehmen an Management und andere ausgegebenen Aktienoptionen, alle ausstehenden Warrants und alle Wandelpapiere. Auszuweisen ist außerdem ein voll verwässerter Gewinn je Aktie.
+- Bei Warrants kann der langfristige Effekt geringer ausfallen, weil das Kapital aus dem Verkauf zusätzlicher Aktien an die Warrant-Inhaber Assets kaufen kann, die einen größeren künftigen Ertragsstrom je Aktie erzeugen.
+- Nach der Wandlung von Wandelanleihen entfällt die Zinszahlung; das erhöht den ausgewiesenen Gewinn vor Steuern und setzt Mittel zur Reinvestition frei. Die Zusammenfassung ergänzt Dividenden auf Vorzugsaktien: der ausgewiesene Gewinn vor und/oder nach Steuern kann steigen.
+- Langfristig ist Ausübung oder Wandlung nicht negativ, wenn die zusätzlichen Mittel einen ausreichend großen künftigen Ertragsstrom je Aktie erzeugen.
+- Der Kurs je Stammaktie muss selbst dann nicht fallen, wenn die kurzfristige Verwässerung den zusätzlichen Ertragsstrom übersteigt: Die Warrant-Ausübung vergrößert die Eigenkapitalbasis und senkt damit das Risiko, die Wandlung von Schuldverschreibungen senkt die ausstehenden Schulden und vergrößert zugleich die Eigenkapitalbasis.
+- Die Verwässerung durch den Verkauf von Stammaktien an Warrant-Inhaber gleicht einer Neuemission, nur ist der erzielte Preis niedriger.
 
 ## Funktionsweise
 
@@ -225,9 +255,12 @@ aktualisiert: 2026-12-01
 - Bei negativen Gewinnen kann es angemessen sein, die historische Wachstumsrate als nicht aussagekräftig zu verwerfen und sie für die Prognose zu ignorieren.
 - Analysten prognostizieren in der Regel den Gewinn je Aktie. Das Wachstum des operativen Ergebnisses ist gewöhnlich niedriger als das des Gewinns je Aktie. Analystenraten sind deshalb anzupassen, wenn das operative Ergebnis oder der Umsatz prognostiziert wird.
 - Für das Eigenkapital insgesamt wird mit dem Nettogewinn begonnen, für eine Aktie mit dem Gewinn je Aktie.
+- Das Management zahlt höchstens 2 Dollar Dividende, schüttet bei einem Gewinn je Aktie zwischen 1 und 2 Dollar 75 Prozent aus und zahlt unter 1 Dollar Gewinn keine Dividende.
 
 ## Risiken und Grenzen
 
+- Bei zyklischen Aktien kann der für das Endjahr prognostizierte Gewinn deutlich über oder unter dem Durchschnitt liegen. Die Kurse laufen in überdurchschnittlichen Jahren gut und in unterdurchschnittlichen schlecht, erreichen aber selten die Extreme des Gewinnmusters.
+- Selbst jene Blue Chips, die zugleich zyklisch sind, haben keine weiten Bewegungen des ausgewiesenen Gewinns je Aktie. Blue Chips sind mit A+ und A von S&P bewertet und gelten als die Form von Stammaktien mit dem geringsten Gesamtrisiko.
 
 ## Beispiele
 
@@ -269,6 +302,33 @@ aktualisiert: 2026-12-01
 - Bear Stearns schätzte für das Geschäftsjahr 1991 ein ausgeglichenes Ergebnis nach einer neuen Belastung von 7,4 Millionen Dollar jährlich von 1991 bis 1995 an Emerson. Die Belastung war eher ein außerordentlicher Posten als ein echter Geschäftsaufwand. Als verzinsliche Schuld hätte dieselbe Zahlung weniger als die Hälfte der Gewinnwirkung gehabt, weil ein Großteil Tilgung gewesen wäre.
 - Bei 3 Dollar notierte Esco nur beim Dreifachen des Gewinns, wenn Goodwill-Abschreibung und die Sonderbelastung von 7,4 Millionen Dollar ignoriert werden. Das Doppelte dieses Kurses wäre nur das Sechsfache der bereinigten Gewinne gewesen.
 - Die meisten Rüstungsfirmen handelten damals nur beim Vier- bis Sechsfachen des Gewinns. Alliant Techsystems handelte beim Zweifachen der geschätzten Gewinne.
+- Der Jahresüberschuss betrug 2013 857 Millionen Dollar, 2012 876 Millionen, 2011 600 Millionen und 2010 595 Millionen; das gezeichnete Kapital ist 20 Millionen Dollar nennwertlose Stammaktien, genehmigt 100 Millionen Stück.
+- CEA hat 1 Million Stammaktien ausstehend. 2014 beträgt der Gewinn 6,60 Dollar je Aktie und die Dividende 5,35 Dollar.
+- In der revidierten Prognose betragen die Gewinne je Aktie 2015 bis 2019 7,56, 8,31, 9,46, 8,57 und 9,97 Dollar und die Dividenden je Aktie 6,05, 6,65, 7,57, 6,86 und 7,98 Dollar. 2018 fällt der Gewinn je Aktie, weil die Sachinvestition die fixen Kosten hebt.
+- Der Endkurs wird als Multiple mal dem für das Endjahr prognostizierten Gewinn je Aktie geschätzt. Bei CEA ist das 20 mal 9,97 gleich 199,40 Dollar.
+- MTV hat 5 Millionen Aktien und verdient 6 Dollar je Aktie, der Kurs ist das 40-Fache, also 240 Dollar. Stagnant Steel hat 4 Millionen Aktien und verdient 2 Dollar je Aktie, der Markt zahlt nur das 10-Fache, also 20 Dollar.
+- Für den Kauf von Stagnant werden 400.000 neue MTV-Aktien ausgegeben, die neue Kapitalisierung ist 5.400.000 Aktien. Der zusammengefasste Gewinn wird mit 38 Millionen Dollar angegeben, der Gewinn je Aktie mit 38 Millionen geteilt durch 5,4 Millionen gleich 7,04 Dollar, ein Anstieg von 6,00 Dollar um 17,3 Prozent, ohne dass sich der Betrieb ändert.
+- Die zweite, gleich gebaute Fusion gibt je Stagnant-Aktie 0,085 MTV-Aktien aus, das sind 340.000 neue Aktien und zusammen 5.740.000. Der neue Gesamtgewinn ist 46 Millionen Dollar, der Gewinn je Aktie 8,01 Dollar, das Wachstum gegen 7,04 Dollar beträgt 13,8 Prozent.
+- Ace hat 10 Millionen Aktien. Die Verteilung des Gewinns je Aktie lautet 3,00 Dollar mit Wahrscheinlichkeit 0,06, 2,50 mit 0,05, 2,00 mit 0,22, 1,50 mit 0,35, 1,00 mit 0,16, 0,50 mit 0,10 und 0,00 mit 0,06.
+- Die erwarteten Gewinne je Aktie über die dreijährige Haltedauer sind 1,50, 1,80 und 2,00 Dollar. Die Gewinnverteilung des dritten Jahres für die Kursrechnung lautet 3,50 Dollar mit 0,2, 2,00 mit 0,6 und 0,50 mit 0,2.
+- Leafy hat für 2015 bis 2019 die Gewinne je Aktie 0,30, 0,28, 0,26, 0,28 und 0,30 Dollar prognostiziert und zahlt seit zehn Jahren 0,24 Dollar Dividende. Nach einer Diversifikation, die ab 2017 0,10 mal 1,50 Dollar gleich 0,15 Dollar je Aktie zusätzlich verdient, lauten die Gewinne 0,30, 0,28, 0,41, 0,43 und 0,45 Dollar.
+- XYZ hat 1 Million Aktien und verdient 1,00 Dollar je Aktie, zusammen 1 Million Dollar. Nach Ausgabe von 100.000 Aktien ist der bereinigte Gewinn 1.000.000 geteilt durch 1.100.000 gleich 0,91 Dollar. Beim Multiple 20 wäre der Kurs 18,20 Dollar. Steigt der langfristige Gewinn auf 1,05 Dollar, wäre der Kurs 21 Dollar.
+- Cameo hat ohne Emission die Gewinne je Aktie 2,00, 3,00, 4,50 und 7,00 Dollar für 2015 bis 2018. Allein durch 500.000 neue Aktien auf 10,5 Millionen fallen sie auf 1,90, 2,86, 4,28 und 6,67 Dollar. Mit der sofortigen Erweiterung und der neuen Gewinnfunktion lauten sie 2,86, 4,14, 6,66 und 10,64 Dollar.
+- Das erwartete zusammengesetzte Gewinnwachstum je Aktie von Cameo 2015 bis 2018 von 50 Prozent pro Jahr soll sich nach 2018 nicht fortsetzen. Deshalb fällt das Multiple auf etwa das 20-Fache des Gewinns 2018.
+- Winstone wies 2010 einen Verlust von 0,02 Dollar je Aktie aus, 2011 einen Gewinn von 0,09 Dollar und 2012 einen Gewinn von 0,19 Dollar; der durchschnittliche Marktpreis betrug 2013 5 Dollar und 2014 9,375 Dollar.
+- In den sonstigen Erträgen von Winstone stecken 56.938 Dollar 2013 und 56.996 Dollar 2014 erstattete Bundessteuern, und die erwarteten Steuern sollen 50 Prozent des Gewinns vor Steuern sein; der Gewinn je Aktie ist unbereinigt und bereinigt zu rechnen.
+- Der für die Stammaktionäre verfügbare Gewinn von Winstone, in der mit (000's) gekennzeichneten Aufstellung, beträgt 2013 322.939 und 2014 728.995, die Stammdividenden 73.287 und 146.575.
+- Old Conservative National Bank, Gewinn und Dividende je Aktie: 2005 1,18 und 0,90; 2006 1,20 und 0,90; 2007 1,23 und 0,90; 2008 1,19 und 0,90; 2009 1,23 und 0,90; 2010 1,27 und 0,90; 2011 1,30 und 1,00; 2012 1,24 und 1,00; 2013 1,26 und 1,00; 2014 1,30 und 1,00.
+- International Transportation and Telecommunication hat 10 Millionen Aktien und verdient 2 Dollar je Aktie; Sinking Offshore Shipping hat 5 Millionen Aktien und einen laufenden Gewinn je Aktie von 1 Dollar.
+- Für Cote werden Gewinne je Aktie von 1,00 Dollar 2015, 1,20 Dollar 2016, 1,50 Dollar 2017, 2,00 Dollar 2018 und 2,50 Dollar 2019 prognostiziert; die Firma schüttet etwa die Hälfte der Gewinne aus.
+- Jiminex verdiente 2014 30 Millionen Dollar, für 2015 werden 33 Millionen Dollar Nettogewinn projiziert, bei 5 Millionen Aktien und einer Ausschüttung von etwa drei Vierteln des Nettogewinns.
+- Eine Firma hat 100 Millionen Dollar 5-Prozent-Wandelanleihen, wandelbar in Stammaktien zu 20 Dollar je Aktie. Vor der Wandlung: EBIT 28 Millionen, Zinsen 5 Millionen, Gewinn vor Steuern 23 Millionen, Steuern 50 Prozent 11,5 Millionen, Jahresüberschuss 11,5 Millionen, 10 Millionen Aktien, Gewinn je Aktie 1,15 Dollar. Nach der Wandlung: kein Zins, Gewinn vor Steuern 28 Millionen, Steuern 14 Millionen, Jahresüberschuss 14 Millionen, 15 Millionen Aktien, Gewinn je Aktie 0,93 Dollar. Ausgewiesen wird 1,15 Dollar als primärer Gewinn und 0,93 Dollar als voll verwässerter Gewinn.
+- Für 2014 prognostiziert der Analyst bei AFS 7.846 Millionen Dollar Umsatz, 1.962 Millionen operativen Gewinn, 42 Millionen Zinsen auf die neuen Notes, 44 Prozent Steuer und 1.075 Millionen Dollar Jahresüberschuss.
+- Daraus folgen 10,75 Dollar Gewinn je Aktie bei 100 Millionen Aktien und 2,80 Dollar Dividende je Aktie bei 26 Prozent Ausschüttung.
+- Das EPS von 8,57 Dollar im Vorjahr soll um etwa 25 Prozent auf 10,75 Dollar steigen. Seit 2010 wuchs der Gewinn je Aktie von 5,95 auf 8,57 Dollar. Die Dividende soll von 2,19 auf etwa 2,80 Dollar steigen.
+- Unter denselben Annahmen lauten die EPS 12,29 Dollar für 2015, 14,04 für 2016, 16,04 für 2017 und 18,32 für 2018. Die Dividenden je Aktie in dieser Folge sind 3,20, 3,65, 4,17 und 4,76 Dollar.
+- Der Zusatzgewinn der Übernahme von 88 Millionen Dollar wird durch 200 Millionen Aktien geteilt und ergibt 0,44 Dollar zusätzliches EPS, von 8,57 auf etwa 9,01 Dollar, ein Anstieg von knapp über 5 Prozent.
+- Für die Analystenprognose von 10,75 Dollar reichen diese 0,44 Dollar nicht. Es brauchte organisches Wachstum und weitere Übernahmen. Der Text hält die Prognose angesichts des Preises der FFS-Übernahme möglicherweise für zu optimistisch.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Transaktionskostenmodell
@@ -59,6 +59,12 @@ aktualisiert: 2026-11-29
 - Die Zahl handelbarer Korbeinheiten ist das Minimum der Quotienten aus Volumen und absolutem vorherigem Bestand und wird damit vom am wenigsten aktiven Glied bestimmt.
 - Die Kosten gehen in den Zähler der Sharpe Ratio ein, weil sie von den erwarteten Überschussrenditen abgezogen werden.
 - Für jede diskrete Trajektorie werden die Transaktionskosten über die Horizonte hinweg bewertet, bevor die Sharpe Ratio verglichen wird.
+- Kauf oder Verkauf verursacht Transaktionskosten, die den anzulegenden Betrag senken. In der Portfolioselektion ließ sich das ignorieren, weil die Kosten unabhängig davon anfallen, was gekauft wird. Bei der Revision gilt das nicht.
+- bi und si sind die Kauf- und Verkaufstransferkosten des i-ten Assets und werden der Bequemlichkeit halber proportional angenommen. Für Cash gilt b0 gleich s0 gleich 0.
+- tc und tg sind die Steuersätze auf gewöhnliches Einkommen und auf Kapitalgewinne. Die Rendite ri ist die Bardividendenrendite rc,i plus die Kursgewinnrendite rg,i.
+- Das Cashkonto am Jahresende ist β0 gleich α0 plus der Summe rc,i mal αi, multipliziert mit (1 minus tc). Der Bestand im i-ten Risikoasset vor der Revision ist βi gleich (1 plus rg,i) mal αi.
+- Die Budgetnebenbedingung lautet: die Summe der Bestände nach der Revision γi ist gleich der Summe der Bestände βi minus der Summe von δi mal bi plus ωi mal [si plus (1 plus rg,i) hoch minus 1 mal (rg,i minus si minus rg,i mal si) mal tg].
+- Die Zielfunktion maximiert die Summe (1 plus µi) mal γi minus λ mal der Doppelsumme γi mal γj mal Cij, bei nichtnegativen Beständen und ohne gleichzeitigen Kauf und Verkauf desselben Titels.
 
 ## Voraussetzungen
 
@@ -91,6 +97,9 @@ aktualisiert: 2026-11-29
 - Market Orders auf beiden Beinen nach einem NBBO-Signal können erheblichen Slippage erzeugen. Die praktische Antwort sind Limit Orders mit Teilausführung und aktiver Nachsteuerung.
 - Die Intraday-Variante des linearen Long-Short-Modells verdoppelt die Transaktionskosten gegenüber einem Handel pro Tag. Diese Kosten stecken nicht in den berichteten Renditen.
 - MOO-, LOO-, MOC- und LOC-Fills liegen am Open oder Close der Primärbörse, der Backtest nutzt aber konsolidierte Eröffnungen und Schlüsse. Die tatsächlichen Renditen sind deshalb gewöhnlich niedriger.
+- Ein mit Gewinn verkauftes Asset unterliegt der Steuer und senkt die reinvestierbaren Mittel. Eine leicht unterlegene Position zu halten kann wünschenswert sein, wenn die Kapitalertragsteuer jeden Vorteil aufzehrt.
+- Die Modelle enthalten Steuern und Transaktionskosten, aber keine Informationskosten. Ohne Informationskosten könnte fortlaufend revidiert werden. Wie oft eine Revision zu prüfen ist, bleibt offen.
+- Die Märkte für Wertpapiere sind hinsichtlich der Transaktionskosten verhältnismäßig effizient. Für alternative Anlagen gilt das nicht ebenso, und die individuelle Steuer- und Haltedauerstruktur erschwert die Renditeschätzung aus einem allgemeinen Index.
 
 ## Beispiele
 

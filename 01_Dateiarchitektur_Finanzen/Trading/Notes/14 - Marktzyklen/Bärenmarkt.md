@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Bärenmarkt
@@ -83,6 +83,20 @@ aktualisiert: 2026-11-29
 - In den sechzig Jahren seit der ersten Prognose von R. N. Elliott auf Basis des Wellenprinzips hat dieses noch nicht versagt, die Grundlage für eine treffende langfristige Perspektive zu liefern.
 - Das reichliche Erdgas in den USA und sein Abfackeln sind einer der größten Treiber des anhaltenden Bärenmarkts der Erdgaspreise der letzten Jahre.
 - Die US-Regulierung zwingt Produzenten zeitweise, nach Erdgas zu suchen, auch wenn keine Nachfrage besteht, und erhöht so das Abfackeln. Wer die Konzession gewinnt, darf oft nicht auf den Reserven sitzen und muss mit dem Bohren beginnen, ob es einen Abnehmer gibt oder nicht.
+- Trübsinn und schwerer Pessimismus erzeugen Bärenmärkte; diese Stimmungen haben oft wenig Grundlage in ökonomischen Tatsachen.
+- Viele Praktiker halten Laune und Fancy für wichtiger als Ertragsrechnungen: die Kurse steigen oder fallen mit der Stimmung des Publikums.
+- Keynes hielt eine konventionelle Bewertung aus der Massenpsychologie vieler unwissender Personen für anfällig gegen heftige Meinungsumschwünge aus Faktoren, die den voraussichtlichen Ertrag kaum ändern (The General Theory, 1936, S. 154).
+- Die spekulativen Exzesse bis zum Börsencrash im Oktober 1929 wurden von der Großen Depression gefolgt; vor diesem Hintergrund schrieb Keynes 1936 The General Theory of Employment, Interest, and Money.
+- Am 24. Oktober 1929, Black Thursday, eröffnete der DJIA bei 306, fiel im Tagesverlauf um etwa 11 Prozent und schloss nur 2 Prozent tiefer.
+- Der Rückgang setzte den Abstieg vom Rekordschluss 381 am 3. September fort. Rückgänge von 20 Prozent hatte der Markt schon erlebt; ein so scharfer Einbruch in wenigen Wochen war dennoch alarmierend.
+- Ein Konsortium New Yorker Banken, darunter Morgan, Chase und National City Bank, kaufte am Freitag, um Vertrauen zu stiften. In früheren Paniken hatte das Haus Morgan allein eine Bärenwelle stoppen können; diesmal war der Markt zu groß für eine Bank oder selbst für drei der größten des Landes.
+- Am Freitag stieg der Markt, am Montag fiel er auf 260. Am 29. Oktober 1929, Black Tuesday, fiel der DJIA an diesem Tag allein um 11 Prozent auf 230.
+- Der Fall von 381 auf 230, also 40 Prozent, dauerte weniger als zwei Monate. Die Margin Calls liefen in Massen ein, und an diesem einen Tag gingen viele Vermögen verloren.
+- Der Boden war erst der 8. Juli 1932 mit einem Schluss von 41,22. Bis dahin hatte der Markt etwa 90 Prozent seines Wertes verloren, und die Große Depression war voll im Gang.
+- Das alte Hoch von 381 wurde erst am 23. November 1954 wieder erreicht. Wer 1897 geboren war, war beim Crash 32 Jahre alt und ohne Dividenden erst mit 57 wieder auf dem Ausgangskurs. Die Dividenden fielen in den 1930ern weitgehend weg und wurden von den 1940ern bis 1954 gezahlt.
+- Zu den Ursachen gehörten institutionelle Mängel und Irrational Exuberance. Viele Mängel behob der New Deal, die Irrationalität besteht fort. Die Autoren sehen darin einen Beleg, dass Markteffizienz nur in einer Welt gelten mag, in der die Teilnehmer überhaupt nicht rational sind.
+- Fielen die Kurse unter die Margin-Grenzen, erzwang die Liquidation weitere Rückgänge und weitere Verkäufe. Thompson, Williams und Findlay (2003, S. 22) führen den Crash vom 29. Oktober 1929 und den folgenden Zusammenbruch von Aktienmarkt und amerikanischer Wirtschaft auf diese Schneeballeffekte zurück.
+- Leerverkauf kann Abwärtsbewegungen verstärken, sodass ungeregelter Gebrauch spekulative Exzesse begünstigt. Der Securities Exchange Act von 1934 erlaubt der SEC, Regeln für Leerverkäufe zu setzen.
 
 ## Funktionsweise
 

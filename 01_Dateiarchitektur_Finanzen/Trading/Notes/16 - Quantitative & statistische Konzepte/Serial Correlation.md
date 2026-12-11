@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Serial Correlation
@@ -199,6 +199,15 @@ aktualisiert: 2026-12-01
 - Für Optionen mit fünf Monaten Restlaufzeit, näher an 26 als an 12 oder 52 Wochen, erhält die 26-Wochen-Volatilität das größte Gewicht.
 - Das EWMA ignoriert die wahrscheinliche Korrelation aufeinanderfolgender Renditen.
 - Die Korrelationskomponente von GARCH bildet ab, dass die Größe aufeinanderfolgender Renditen korreliert.
+- Serielle Korrelation ist zu vermuten, wenn eine der unabhängigen Variablen eine verzögerte Fassung der abhängigen Variable ist.
+- In der Kursgleichung der Second Philadelphia ist der durchschnittliche Kurs der Vorperiode, Pt minus 1, mit dem Koeffizienten 0,76 eine unabhängige Variable.
+- Die Renditen von Wertpapieren scheinen über die Zeit unabhängig, mit wenig oder gar keiner seriellen Korrelation, und deshalb von der Haltedauer unabhängig.
+- Die frühen Random-Walk-Arbeiten wollten zeigen, dass aufeinanderfolgende Preisänderungen statistisch voneinander unabhängig sind.
+- Preisänderungen von Transaktion zu Transaktion werden als unabhängige, identisch verteilte Zufallsvariablen mit endlichen Varianzen beschrieben.
+- Die verfeinerte Theorie kann eine sehr bescheidene serielle Korrelation aufeinanderfolgender Preisänderungen akzeptieren, weil sie keinen Random Walk mit Erwartungswert null, sondern ein Submartingal mit Erwartungswert größer als null annimmt.
+- Der statistische Fall gegen die absolute Unabhängigkeit aufeinanderfolgender Preisänderungen war angesichts des allgemeinen Aufwärtstrends überraschend schwach.
+- Serielle Korrelation der Störterme einer Regression tritt besonders bei Zeitreihendaten auf und senkt die Effizienz der Schätzer.
+- Der Durbin-Watson-Test kann serielle Korrelation erkennen. Die weitere Behandlung liegt außerhalb dieses Buchs.
 
 ## Funktionsweise
 
@@ -228,6 +237,8 @@ aktualisiert: 2026-12-01
 
 ## Risiken und Grenzen
 
+- Prognosegleichungen dieser Art sind mit großer Vorsicht zu nutzen.
+- Bei den Cashflows einer Firma ist der abhängige Fall der wahrscheinlichere: auf ein schlechtes Jahr folgt dann ein weiteres, und ein für schlechte Jahre angesammelter Kassenbestand ist bald erschöpft.
 
 ## Beispiele
 

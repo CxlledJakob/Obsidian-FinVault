@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Angebot und Nachfrage
@@ -152,6 +152,11 @@ aktualisiert: 2026-12-01
 - Anleihefonds, die nur Investment-Grade-Schuld halten dürfen, stoßen eine Anleihe sofort ab, nachdem die Ratingagenturen sie unter BBB herabgestuft haben.
 - Jahresend-Steuerverkäufe und quartalsweises Window Dressing können Marktineffizienzen erzeugen, weil Wertüberlegungen anderen Faktoren untergeordnet werden.
 - Viele Kräfte, die die Kurse vom inneren Wert entfernen, sind vorübergehend.
+- In der Fundamentalanalyse von Futures wird untersucht, was das weltweite Angebot und die weltweite Nachfrage bewegt, weil der Preis im Schnittpunkt von Angebot und Nachfrage liegen soll.
+- Typische Faktoren eines Agrarrohstoffhändlers sind die erwartete Ernte, der Ertrag je Acre, der Stand der Lagerbestände, das Wetter, der globale Klimawandel und die Politik, zum Beispiel bei Mais und Kraftstoffen.
+- In die Rinderpreise gehen diese Faktoren und weitere ein, dazu die aktuellen weltweiten Trends beim Essen.
+- Rober Robens: Saisonale Preisbewegungen sind eine Funktion normaler Marktbedingungen, und verlässlich werden sie erst, wenn die treibenden Variablen identifiziert sind; bei Rohstoffen sind das oft Erzeugung und Ernte, freie Bestände und Lager, der inländische Verbrauch und die Exportnachfrage.
+- Kommerzielle Nutzer wollen das Angebot oder einen künftigen Verkaufspreis festschreiben; die Nachfrage der Spekulanten hält die Ineffizienzen des Marktes gefüllt.
 
 ## Funktionsweise
 

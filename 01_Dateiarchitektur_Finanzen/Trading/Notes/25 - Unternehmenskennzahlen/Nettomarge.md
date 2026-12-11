@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Nettomarge
@@ -69,6 +69,19 @@ aktualisiert: 2026-11-29
 - Aktuelle Nettomargen erklären die Kurse nicht, wenn sie mit den erwarteten künftigen Margen kaum korrelieren. Bei Internet-Händlern im Juli 2000 ist der Zusammenhang zwischen Kurs-Umsatz-Verhältnis und aktueller Nettomarge fast null und negativ, weil die meisten Firmen negativen Gewinn haben.
 - Die Analyse der Fundamentaldaten von Kurs-Umsatz- und Wert-Umsatz-Verhältnissen stellt die Gewinnmarge neben die übrigen Treiber. Vergleiche zwischen Firmen müssen Unterschiede der Gewinnmargen berücksichtigen.
 - Niedrige Margen bei hohen Umsatzmultiples sprechen für überbewertete Firmen, hohe Margen bei niedrigen Umsatzmultiples für unterbewertete. Die Querschnittsregression ist der Weg, der die übrigen Fundamentaldaten mit kontrolliert.
+- Ein einzelner Vergleich, im Beispiel ein Jahresüberschuss von 15.000 Dollar bei 150.000 Dollar Umsatz und damit 10 Prozent des Umsatzes, ist für sich wenig brauchbar. Hat dieselbe Beziehung über die Zeit ziemlich stetig gehalten, lässt sich eher ein Schluss ziehen.
+- Kennzahlvergleiche sind zeitliche Vergleiche oder Vergleiche mehrerer Größen zum selben Zeitpunkt. Kein Kennzahlensatz ist unverrückbar, und andere Vergleiche können nötig sein, wenn die Bedingungen sich ändern. Analysten haben dennoch einen Kern standardisiert, für die aktuelle Finanzlage, ihren Trend und die Lage gegenüber anderen Firmen.
+- Die Nettogewinnmarge dieser Systematik ist der Jahresüberschuss je Umsatzdollar, Jahresüberschuss geteilt durch den Nettoumsatz.
+- Bei American Funeral Supplies beträgt die Nettogewinnmarge 2013 0,12, aus 857 geteilt durch 6.883 Millionen Dollar. Die Reihe lautet 0,13 (2010), 0,12 (2011), 0,15 (2012) und 0,12 (2013).
+- Stabile Gewinnmargen sind nötig, um Schulden zu bedienen, Dividenden zu zahlen und die Gewinne zu steigern. Die Kennzahlen der Gruppe II prüfen, ob die Firma die Kosten beherrscht und die Margen hält.
+- Die langfristige Profitabilität ist für Anleihegläubiger und Aktionäre weit wichtiger als die Vermögenssicherheit, weil die Verwertung der Aktiva nur der letzte Ausweg der unprofitablen Firma ist. Deshalb haben die Margenkennzahlen für alle Investoren die wichtigste Rolle.
+- Die Margen von AFS sind recht stabil und sollen mit denselben Quoten vergleichbarer Geschäfte verglichen werden.
+- In der Common-Size-Darstellung werden alle Erlös- und Aufwandsposten in Prozent des Nettoumsatzes ausgedrückt, alle Aktivposten in Prozent der Gesamtaktiva und alle Passiv- und Eigenkapitalposten in Prozent der Summe aus Verbindlichkeiten und Eigenkapital. Das erlaubt den unmittelbaren Vergleich über die Zeit und zwischen Firmen zu einem Zeitpunkt.
+- Die Nettomarge von American Funeral Supplies betrug 2010 bis 2013 0,13, 0,12, 0,15 und 0,12.
+- Die Margen sind ziemlich stabil und mit ähnlichen Geschäften zu vergleichen.
+- Der Jahresüberschuss betrug 595, 600, 876 und 857 Millionen Dollar bei Umsätzen von 4.666, 4.814, 5.976 und 6.883 Millionen Dollar; alle drei Renditekennzahlen auf die Investition gingen im letzten Jahr zurück.
+- War die Pro-forma-Nettogewinnmarge aus einer Regressionsprognose deutlich höher, als die Firma sie jemals zuvor erreicht hatte, sollte der Analyst seine Prognosegleichungen revidieren.
+- Pro-forma-Kennzahlen aus den prognostizierten Daten werden mit vergangenen Kennzahlen und Branchendurchschnitten verglichen, um die relative Leistung zu messen; an Umsatz, Kosten und vor allem an den Jahresüberschuss werden Wahrscheinlichkeitsschätzungen gehängt.
 
 ## Funktionsweise
 
@@ -87,9 +100,13 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Wächst der Umsatz um einen gegebenen Prozentsatz und wird die Nettomarge konstant angenommen, muss die Gewinnwachstumsrate gleich der Umsatzwachstumsrate sein.
+- Eine Prognose des Ergebnisses braucht neben der Umsatzprognose Schätzungen künftiger Margen und Aufwandquoten, gegebenenfalls auch Eventualposten.
+- Liegt die aus einer Regression prognostizierte Pro-forma-Nettomarge deutlich über jedem bisher erreichten Wert, sind die Prognosegleichungen zu revidieren.
 
 ## Risiken und Grenzen
 
+- Abbildung 5.5 zu den Margen von SCI von 1980 bis 2010 zeigt, dass die naive Annahme ziemlich stabiler Margen als Grundlage eines einfachen Modells wenig hilfreich sein kann. Für eine Ergebnisprognose ist ein anpassungsfähigeres Modell nötig.
 
 ## Beispiele
 
@@ -106,6 +123,15 @@ aktualisiert: 2026-11-29
 - Whole Foods: Nettomarge und Kurs-Umsatz-Verhältnis liegen im Januar 2007 bei 3,41 Prozent und 1,40, die zweithöchste Marge und das höchste Verhältnis im Sektor, regressionsgerecht 0,97. Im Januar 2009 bei 2,77 Prozent und 0,31 gegen prognostiziert 0,36. Im Januar 2010 bei 1,44 Prozent und 0,50 gegen 0,22. Im Mai 2011 bei 2,73 Prozent und 1,11 gegen 0,34.
 - In der US-Marktregression vom Mai 2011 hat die Nettomarge den Koeffizienten 14,44 und die t-Statistik 35,90, das höchste Gewicht der Gleichung. Whole Foods mit 2,73 Prozent Marge, 23,12 Prozent Ausschüttung, Beta 1,00 und 10 Prozent erwartetem Wachstum kommt auf ein Kurs-Umsatz-Verhältnis von 1,17.
 - Unter der Premiumpreisstrategie von Whole Foods ist die erwartete Eigenkapitalrendite 15,11 Prozent, unter der Niedrigpreisstrategie 15,90 Prozent, bei unverändertem Wachstum von 10 Prozent und einer Ausschüttung, die von 33,82 auf 37,10 Prozent steigt.
+- Bei Recensement stieg die Nettomarge von 0,06 im Jahr 2012 über 0,07 im Jahr 2013 auf 0,09 im Jahr 2014.
+- Die Bruttomarge von Recensement stieg von 0,22 über 0,23 auf 0,24, die EBIT-Quote von 0,15 über 0,16 auf 0,17.
+- Der Analyst setzt die langfristige Bruttomarge bei etwa 24 Prozent des Umsatzes an und lässt EBIT-Quote und Nettomarge auf dem Stand von 2014 weiterlaufen, also bei 0,17 und 0,09.
+- In der Pro-forma-Rechnung bei 650.000 Dollar Umsatz ist das EBIT 0,17 mal 650.000 gleich 110.500 Dollar und der Jahresüberschuss 0,09 mal 650.000 gleich 58.250 Dollar.
+- Bei Boheme wird unterstellt, die EBIT-Marge bleibe etwa auf dem Stand von 2014, während der Umsatz nach dem bisherigen Muster um 100 Prozent steigt und Schuldenstand sowie Steuersatz konstant bleiben.
+- Die Nettogewinnmargen von CEA betragen 2010 bis 2014 0,059, 0,063, 0,071, 0,053 und 0,058.
+- Die Pro-forma-Nettomargen, Jahresüberschuss zu Umsatz, lauten für 2015 bis 2019 vor der Fixkostenkorrektur 0,062, 0,067, 0,075, 0,082 und 0,089 und steigen klar.
+- Historisch steigen die Margen von 2010 bis 2012 und fallen 2013 scharf, passend zu einer großen Sachinvestition: Vorher wächst der Umsatz schneller als die vor allem fixen Kosten, danach steigen die Fixkosten.
+- In der rekonstruierten Gewinnrechnung 2014 stehen 120 Millionen Dollar Umsatz und 6,60 Millionen Dollar Jahresüberschuss.
 
 ## Unterschiedliche Quellenpositionen
 

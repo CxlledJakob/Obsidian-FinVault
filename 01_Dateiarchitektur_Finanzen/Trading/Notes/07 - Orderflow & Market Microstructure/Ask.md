@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Ask
@@ -56,6 +56,10 @@ aktualisiert: 2026-12-01
 - Der 45/50/55-Call-Butterfly kauft den 45-Call zum Offer 7,55 und den 55-Call zum Offer 2,00 und verkauft zwei 50-Calls zum Bid. Der Debit ist 1,35. Der Put-Butterfly kostet 1,30 und ist damit etwas günstiger.
 - Der Iron Butterfly kauft den 45-Put zum Offer 0,75 und den 55-Call zum Offer 2,00. Zusammen mit dem Verkauf von 50-Put und 50-Call zum Bid ergibt das eine Gutschrift von 3,70. Call-Butterfly, Put-Butterfly und Iron Butterfly müssen sich zum Barwert des Strike-Abstands addieren, 5,00 / (1 + 0,04 × 3/12) = 4,95. Die zum Put-Butterfly von 1,30 äquivalente Iron-Gutschrift ist 4,95 − 1,30 = 3,65, der Verkauf zu 3,70 ist also 0,05 besser.
 - Die Reverse Conversion kauft den Call zum Offer 4,20, verkauft den Put zum Bid 2,35 und die Aktie zum Bid 51,45. Die Näherung ergibt 4,20 − 2,35 = 1,85 auf der Optionsseite und 51,45 − 50 + 50 × 0,04 × 3/12 − 0,25 = 1,70 auf der Aktienseite. Synthetisch wird die Aktie bei 1,85 gekauft und bei 1,70 verkauft.
+- Ein Ask-Preis ist der Betrag, den ein Verkäufer für das Wertpapier verlangt.
+- Im Freiverkehr kann die letzte Transaktion unbekannt sein; der Broker beschafft dann nur Bid- und Ask-Preise.
+- Bei der alten Notierung „10 1/2 bid, 10 5/8 asked“ verlangten die Verkäufer 10,625 Dollar je Aktie.
+- Heute wird in Pennies gehandelt, zum Beispiel 10,50 Dollar Bid und 10,51 Dollar Asked.
 
 ## Funktionsweise
 

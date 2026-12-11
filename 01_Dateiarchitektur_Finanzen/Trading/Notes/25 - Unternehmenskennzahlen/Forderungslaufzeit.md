@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Forderungslaufzeit
@@ -34,6 +34,14 @@ aktualisiert: 2026-11-29
 - Unter den Qualitätsdiagnostiken stehen Net sales / Net accounts receivable, Bad debt expense / Sales, Bad debt expense / Actual credit losses und Bad debt reserves / Accounts receivable brutto, mit Verweisen auf die Seiten 603 und 604.
 - Der Forderungsumschlag ist der Umsatz geteilt durch die durchschnittlichen Forderungen. Die ausstehenden Tage sind 365 geteilt durch diesen Umschlag und messen, wie schnell Forderungen zu Cash werden.
 - Die Forderungstage sind der erste Summand der erforderlichen Finanzierungsdauer. Je länger diese Dauer, desto größer das kurzfristige Liquiditätsrisiko.
+- Der Forderungsumschlag ist der Nettokreditumsatz geteilt durch die durchschnittlichen Forderungen und misst Qualität und Liquidität der Forderungen. Die durchschnittliche Einzugsfrist ist (durchschnittliche Forderungen mal 365 oder 360) geteilt durch den Nettokreditumsatz.
+- Bei American Funeral Supplies beträgt der Forderungsumschlag 2013 10,93, aus 6.883 geteilt durch 630 Millionen Dollar, und die Einzugsfrist 33 Tage, aus (630 mal 365) geteilt durch 6.883. Die typische Forderung war 33 Tage offen, von der Rechnung bis zum Eingang. Die Umschlagsreihe lautet 16,60, 13,48, 13,13 und 10,93, die Fristen 22, 27, 28 und 33 Tage für 2010 bis 2013.
+- Forderungen zu Gesamtaktiva, durchschnittliche Forderungen geteilt durch die Gesamtaktiva, betragen bei AFS 2013 0,15, aus 630 geteilt durch 4.136. Die Reihe lautet 0,09, 0,11, 0,12 und 0,15.
+- AFS verkauft an Bestattungsinstitute gegen Kasse im Voraus oder, bei langjährigen Kunden, mit Zahlung 30 Tage nach Versand. Gemessen am Umsatzvolumen sind die Forderungen nicht groß.
+- Die Umschlagbeziehungen von AFS sind recht stabil und sollen mit vergleichbaren Geschäften verglichen werden. Forderungsumschlag und Einzugsfrist geben zusammen mit den anderen Working-Capital-Umschlägen Hinweise auf den Cash-Zyklus.
+- Der Forderungsumschlag von American Funeral Supplies fiel 2010 bis 2013 von 16,60 über 13,48 und 13,13 auf 10,93; die durchschnittliche Einzugsfrist stieg von 22 über 27 und 28 auf 33 Tage.
+- Die Forderungen in Prozent der Aktiva stiegen von 0,09 über 0,11 und 0,12 auf 0,15.
+- Die Forderungen nach Wertberichtigung betragen 2010 bis 2013 281, 357, 455 und 630 Millionen Dollar.
 
 ## Funktionsweise
 

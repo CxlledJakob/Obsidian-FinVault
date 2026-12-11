@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Zinsdeckungsgrad
@@ -45,6 +45,34 @@ aktualisiert: 2026-12-01
 - Fehlt ein Anleiherating, wird aus der Zinsdeckung ein synthetisches Rating und daraus der Ausfallspread abgeleitet, der zum risikolosen Satz addiert die Vorsteuer-Fremdkapitalkosten ergibt.
 - Die Tabellen wurden Anfang 2011 gebildet, indem alle gerateten Firmen unter beziehungsweise über 5 Milliarden Dollar Marktkapitalisierung mit ihren Zinsdeckungen aufgelistet und nach dem Anleiherating sortiert wurden. Die Spannen wurden bereinigt, um Ausreißer zu streichen und Überlappungen zu vermeiden. Quelle der Rohdaten: Capital IQ und BondsOnline.com.
 - Bei großen Firmen mit einer Marktkapitalisierung über 5 Milliarden Dollar liegt die Zinsdeckung für jedes gegebene Rating niedriger als bei kleinen Firmen unter 5 Milliarden Dollar.
+- Der Zinsdeckungsgrad Times Interest Earned ist hier EBIT geteilt durch den Zins der langfristigen Schuld und misst die Ertragssicherheit der langfristigen Schuld.
+- Die Cashflow-Variante ist (EBIT plus Abschreibung) geteilt durch den Zins der langfristigen Schuld und misst die kurzfristige Fähigkeit, die Zinszahlungen zu leisten.
+- Übersteigt die Abschreibung die Sinking-Fund-Zahlungen, ist die Deckung von Zins und Sinking Fund (EBIT plus Abschreibung) geteilt durch (Zins plus Sinking Fund).
+- Liegt die Abschreibung unter den Sinking-Fund-Zahlungen, lautet die Deckung (EBIT plus Abschreibung) geteilt durch [Zins plus (Sinking Fund minus Steuersatz mal Abschreibung) geteilt durch (1 minus Steuersatz)].
+- Die Deckung von Zins plus Vorzugsdividenden ist EBIT geteilt durch [Zins der langfristigen Schuld plus Vorzugsdividenden geteilt durch (1 minus Steuersatz)] und misst die Ertragssicherheit der Vorzugsaktie.
+- American Funeral Supplies hat keine langfristige Schuld, deshalb werden diese Deckungsgrade dort nicht berechnet. Viele Emittenten verlangen noch Sinking Funds als regelmäßige Einzahlungen zur Tilgung, während Pflichttilgungen durch Kündigung oder Marktkauf zunehmend üblich sind.
+- Stehen mehrere Anleihen aus, lassen sich mehrere Varianten der Times-Interest-Earned-Quote berechnen. Die einfachste addiert alle Zinszahlungen und teilt das EBIT durch diese Summe. Das Ergebnis heißt Overall-Interest-Coverage-Ratio.
+- Cumulative-Deduction-Coverage-Quoten unterscheiden die Anleihen nach ihrem Anspruch auf den Gewinn und, bei Liquidation, auf das Vermögen, damit sicherere Titel eine höhere Deckung zeigen.
+- Die Zinsdeckung wird in der Rangfolge berechnet. Zuerst werden nur die Zinsen des vorrangigsten Titels in das EBIT geteilt. Danach werden die Ansprüche der nachrangigen Titel nacheinander dem Nenner zugeschlagen.
+- Die Prior-Deductions-Methode zieht die vorrangigen Zinsen vom Zähler, dem EBIT, ab, statt sie dem Nenner zuzuschlagen. Die Deckung ist (EBIT minus vorrangige Belastungen) geteilt durch die Zinsen des untersuchten Titels.
+- Diese Methode kann das absurde Ergebnis liefern, dass eine nachrangige Pflicht sicherer erscheint als ein vorrangiger Titel. Sie liefert keine nützliche Information, und der Analyst soll sie meiden.
+- Viele Investmentbanken nutzten die Prior-Deductions-Methode früher, um eine Anleihe, die sie zeichnen wollten, täuschend günstig darzustellen.
+- Die Sicherheit von Zins und Tilgung lässt sich mit einer Deckung aus Zins und Tilgungsfonds messen; das historische Muster dieser Quote zusammen mit Pro-forma-Rechnungen auf Basis prognostizierter Ergebnisse vor Zinsen und Steuern ist ein guter Gesamttest der Fähigkeit, Zins und Tilgungsfonds zu bedienen.
+- Im gewöhnlichen Jahr ist die Deckung (EBIT + Abschreibung) geteilt durch (Zins + Tilgungsfonds).
+- Im Jahr der großen Resttilgung verwendet das Beispiel den Nenner (Zins + Tilgungsfonds − Steuersatz mal Abschreibung) geteilt durch (1 − Steuersatz).
+- Firmen mit großen operativen Fixkosten können gewöhnlich nur wenig Schuld aufnehmen, ohne erhebliche Risikoprämien zu zahlen; öffentliche Versorger können große operative und finanzielle Fixkosten zu vertretbaren Sätzen tragen, wenn die Umsatzschwankung klein ist.
+- Weil schon der Ausfall der nachrangigsten Emission die Insolvenz auslösen kann, müssen auch die Inhaber vorrangiger Titel darauf achten, dass sämtliche Fixkosten gedeckt werden.
+- Bei Vorzugsaktien ist die einzige zusätzliche Quote gegenüber der Anleiheanalyse die Deckung aus verdientem Zins plus Vorzugsdividende.
+- Weil die Vorzugsdividende aus dem Nachsteuergewinn zu zahlen ist, wird sie im Nenner durch (1 − Steuersatz) hochgerechnet: EBIT geteilt durch Zins plus Vorzugsdividende durch (1 − Steuersatz).
+- Vorzugsaktien rentieren häufig weniger als die nachrangigen Anleihen derselben Firma, weil in den USA die meisten Vorzugsdividenden für körperschaftliche Halter zu 70 Prozent steuerfrei sind, um die Doppelbesteuerung zu mildern.
+- Bei Revenue Bonds gelten Deckungen vom 1,5- bis 2-Fachen als durchaus akzeptabel, niedriger als bei Unternehmensanleihen, weil öffentliche Projekte keine großen Gewinne erzielen sollen.
+- Rechtlich ist die Vorzugsaktie Eigenkapital, wirtschaftlich die nachrangigste Form der Anleihe. Partizipierende Vorzüge werden wie Vorzugsaktien bewertet, wenn die Wahrscheinlichkeit einer Mehrzahlung klein ist, und wie Stammaktien, wenn sie groß ist.
+- Times Interest Earned und ähnliche Deckungsquoten vergangener Jahre werden berechnet und mit denen anderer Firmen desselben Geschäfts verglichen; zusätzlich wird der Trend der Quote bei der Firma selbst geprüft.
+- Diese Quoten ersetzen die Prognose nicht, sondern geben den Projektionsergebnissen zusätzliche Perspektive.
+- Die wesentlichen Bestimmungsgrößen der Fähigkeit, die Zinsen zu zahlen, sind das Volumen der in jeder Periode geschuldeten Zinsen und die für diese Zahlungen verfügbaren Gewinne.
+- Die Aufgabe unterscheidet für die Central Railroad die Gesamtdeckung der Zinsen, die Cumulative Deduction Coverage und die Prior Deduction Coverage.
+- Bei High Flyer Airlines beträgt das Cumulative-Deduction-Times-Interest-Earned auf den prognostizierten Gewinn nur 2,4-fach im nächsten Jahr und 2,7-fach in den beiden folgenden Jahren.
+- In der Diskriminanzfunktion für Firmen mit über 100 Millionen Dollar Vermögen ist X2 das EBIT geteilt durch die gesamten Zinszahlungen; Z über 0,99 steht für die Grundgesamtheit der Nichtinsolvenzen.
 
 ## Funktionsweise
 
@@ -83,10 +111,16 @@ aktualisiert: 2026-12-01
 - In Schwellenländern sinkt die Zinsdeckung, wenn die Zinsen steigen, sodass die Deckungsquoten entwickelter Märkte schwerer zu erreichen sind. Abhilfe ist, die US-Tabellen anzupassen oder Zinsaufwand und Zinsdeckung in Dollar umzurechnen.
 - Für Firmen mit Marktkapitalisierung über 5 Milliarden Dollar, Stand Anfang 2009: Zinsdeckung über 8,5 Rating AAA und Spread 1,25 Prozent; 6,5 bis 8,5 AA und 1,75 Prozent; 5,5 bis 6,5 A+ und 2,25 Prozent; 4,25 bis 5,5 A und 2,50 Prozent; 3,0 bis 4,25 A− und 3,00 Prozent; 2,5 bis 3,0 BBB und 3,50 Prozent; 2,25 bis 2,5 BB+ und 4,25 Prozent; 2,0 bis 2,25 BB und 5,00 Prozent; 1,75 bis 2,0 B+ und 6,00 Prozent; 1,5 bis 1,75 B und 7,25 Prozent; 1,25 bis 1,5 B− und 8,50 Prozent; 0,8 bis 1,25 CCC und 10,00 Prozent; 0,65 bis 0,8 CC und 12,00 Prozent; 0,2 bis 0,65 C und 15,00 Prozent; unter 0,2 D und 20,00 Prozent.
 - Eine Deckung von 2,75 ergibt BBB und einen Default Spread von 3,50 Prozent über dem risikofreien Satz.
+- Die genaue Rangfolge lässt sich nur den Indentures der betreffenden Titel entnehmen. Die allgemeine Ordnung ist: erstrangige Hypothekenanleihen und Gleichgestellte wie Equipment Trust Certificates und Collateral Trust Agreements, dann zweitrangige Hypothekenanleihen, Debentures, nachrangige Debentures, junior nachrangige Debentures, Vorzugsaktien und zuletzt Stammaktien.
+- Der Analyst berechnet die Times-Interest-Earned-Quote vergangener Jahre, vergleicht sie mit anderen Firmen desselben Geschäfts und prüft den Trend der Quote.
+- Die Quoten sollen die Prognose nicht ersetzen. Sie geben den Ergebnissen der Projektionen zusätzliche Perspektive.
+- Die Hauptdeterminanten der Fähigkeit, die Zinsen zu zahlen, sind der Umfang der je Periode geschuldeten Zinsen und der dafür verfügbare Gewinn.
 
 ## Risiken und Grenzen
 
 - Ein synthetisches Rating nur aus der Zinsdeckung lässt Information aus den übrigen Kennzahlen der Ratingagenturen aus. Der Altman-Z-Score aus fünf gewichteten Kennzahlen kann bessere Ratings liefern, doch Änderungen aus solchen Scores sind schwerer zu erklären. Deshalb wird die einfachere Zinsdeckung vorgezogen.
+- Selbst wenn der Umsatz auf 106,25 Millionen Dollar fällt, folgt daraus nicht notwendig ein Ausfall der Anleihezinsen, weil Zinsen aus Cashflows gezahlt werden und nicht nur aus dem EBIT.
+- Ein Umsatzrückgang von 11,5 Prozent würde das EBIT von Consolidated wegen der operativen Fixkosten von 80 Millionen Dollar vollständig aufzehren.
 
 ## Beispiele
 
@@ -106,6 +140,21 @@ aktualisiert: 2026-12-01
 - Der Text nennt für eine BB-Anleihe einen Default Spread von 4 Prozent und setzt im folgenden Satz den Vorsteuer-Fremdkapitalkostensatz mit 3,5 Prozent plus 5 Prozent gleich 7,5 Prozent an. Nach Steuer sind es 7,5 Prozent mal (1 minus 0,40) gleich 4,5 Prozent. Die anschließende Kapitalkostenrechnung verwendet 4,5 Prozent.
 - Viele Junk-Bond-Emittenten hatten eine hauchdünne oder nicht vorhandene Zinsdeckung und nicht genug Cashflow für die kommenden Tilgungen.
 - Nach der Studie von Barrie Wigmore sank die typische Zinsdeckung neu emittierter Junk Bonds von 1980 bis 1988 drastisch, bis sie unter 1,0 fiel. Der Vorsteuergewinn lag damit unter dem Zinsaufwand der durchschnittlichen neuen Junk-Emission.
+- Bei Atlantic and Pacific beträgt das EBIT 10.750.000 Dollar und die Summe der Zinsen 5.375.000 Dollar. Die Gesamtdeckung ist 2,0-fach.
+- Die Zinsen betragen 1.210.000 Dollar auf die First Mortgage 5s of 2025 über 24,2 Millionen, 1.625.000 Dollar auf die Second Mortgage 8 1/8s of 2019 über 20 Millionen, 2.000.000 Dollar auf die Collateral Trust Notes 4s of 2025 über 50 Millionen und 540.000 Dollar auf die Subordinated Debentures 9s of 2030 über 6 Millionen.
+- Die kumulative Deckung beträgt 8,9-fach für die erstrangige Hypothek, 3,8-fach für die zweitrangige, 2,2-fach für die Collateral Trust Notes und 2,0-fach für die nachrangigen Debentures. Die Deckung des nachrangigsten Titels gleicht der Gesamtdeckung.
+- Nach der Prior-Deductions-Methode lauten die Deckungen 8,9-fach, 5,9-fach, 3,9-fach und 10,9-fach. Die nachrangigen Debentures wirken damit sicherer als die erstrangige Hypothek.
+- Für Consolidated lauten die erwarteten Times-Interest-Earned-Quoten 3,52-fach 2015, 3,77-fach 2016, 4,15-fach 2017, 4,42-fach 2018 und 4,88-fach 2019, bei jährlichen Zinsen von 5 Millionen Dollar.
+- Die zugehörigen EBIT-Werte sind 17,60, 18,85, 20,77, 22,10 und 24,42 Millionen Dollar.
+- Der Umsatz müsste 2015 auf 106,25 Millionen Dollar fallen, 11,5 Prozent unter den Umsatz von 2014 und 12,9 Prozent unter die Prognose für 2015, bevor die Zinszahlung gefährdet wäre.
+- Consolidated Electric Appliance hat 100 Millionen Dollar 5-Prozent-Nachranganleihen ausstehen, mit Tilgungsfonds von 5 Prozent 2015 und 2016, 10 Prozent 2017 und 2018 und dem Rest von 70 Prozent 2019.
+- Die Deckung beträgt 2015 (17,60 + 40,00) / (5,00 + 5,00) = 5,76-fach, 2016 bei auf 4,75 Millionen gesunkenem Zins (18,85 + 40,00) / (4,75 + 5,00) = 6,04-fach, 2017 bei 4,50 Millionen Zins (20,77 + 40,00) / (4,50 + 10,00) = 4,19-fach und 2018 bei 4,00 Millionen Zins (22,10 + 40,00) / (4,00 + 10,00) = 4,44-fach.
+- 2019 lautet die Deckung (24,42 + 40,00) / [(3,50 + 70,00 − (0,4)(40,00)) / (1 − 0,4)] = 0,69-fach; die Quoten gelten als respektabel, und wegen der EBIT-Stabilität wird eine Refinanzierung 2019 für machbar gehalten.
+- Consolidated Electric Appliance hat zusätzlich 20 Millionen Dollar 5-Dollar-Vorzugsaktien zum Nennwert 100, also 1 Million Dollar Jahresdividende. Die Deckung 2015 ist 17,60 / (5,00 + 1,00 / (1 − 0,4)) = 17,60 / 6,67 = 2,64-fach; 2016 18,85 / 6,42 = 2,94-fach, 2017 20,77 / 6,17 = 3,37-fach, 2018 22,10 / 5,67 = 3,90-fach und 2019 24,42 / 5,17 = 4,72-fach.
+- Die 5-Dollar-Vorzüge notieren bei 75 Dollar. Ohne Kündigung ist die Rendite 5 / 75 = 6,67 Prozent; wird eine Kündigung in 25 Jahren zum Nennwert erwartet, wird sie (5 + (100 − 75) / 25) / ((100 + 75) / 2) = 6 / 87,5 = 6,86 Prozent.
+- Der Zinsaufwand von American Funeral Supplies fiel von 92 Millionen Dollar 2010 über 63 und 42 auf 6 Millionen Dollar 2013, während der operative Gewinn von 948 auf 1.516 Millionen Dollar stieg.
+- Die Central Railroad hat jährliche operative Fixkosten von 50 Millionen Dollar, darin 10 Millionen Abschreibung, eine variable Betriebskostenquote von 0,4 und Anleihen von 100 Millionen Dollar zu 5 Prozent, 50 Millionen zu 6 Prozent und 50 Millionen zu 8 Prozent; zusätzlich stehen 40 Millionen Dollar 7-Prozent-Vorzugsaktien aus, und die Deckung aus Zins und Vorzugsdividende ist für 2015 bis 2024 zu rechnen, ohne Tilgungsfonds.
+- Die sogenannte Franchise Tax in der Gewinnrechnung von American Funeral Supplies ist tatsächlich die Summe der Staatseinkommensteuern in allen Staaten, in denen die Firma tätig ist; für die Pro-forma-Gewinnrechnung sind künftige Zinserträge, künftiger Zinsaufwand und die Bundes- und Staatssteuern noch zu schätzen.
 
 ## Unterschiedliche Quellenpositionen
 

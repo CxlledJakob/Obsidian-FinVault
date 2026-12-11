@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Investitionsausgaben
@@ -252,6 +252,17 @@ aktualisiert: 2026-12-01
 - Liegen die Investitionsausgaben über einen langen Zeitraum unter der Abschreibung, befindet sich die Firma in einer allmählichen Liquidation.
 - Die nötige Höhe ist nicht leicht zu bestimmen. Firmen investieren, um im Geschäft zu bleiben, zu konkurrieren, zu wachsen und zu diversifizieren. Die ersten beiden Zwecke sind unbedingt nötig, Wachstum ist wichtig, aber gewöhnlich nicht essenziell, Diversifikation ist oft gar nicht nötig.
 - Die notwendigen Ausgaben zu erkennen verlangt intime Kenntnis, die typischerweise nur Insidern vorliegt. Weil detaillierte Angaben nicht ohne Weiteres verfügbar waren, haben Anleger sie vielleicht einfach außer Acht gelassen.
+- Die Kapitalinvestition ist der Lebensnerv der Firma; jede Wachstumsprognose muss ausdrücklich die Politik der Vermögenszugänge enthalten.
+- Weil die Kapitalinvestition Finanzierung braucht, muss der Analyst die künftigen Finanzierungsquellen projizieren.
+- Kapitalinvestition und künftige Finanzierung können für die Anleiheanalyse unwichtig genug sein, um weggelassen zu werden, und wurden in Kapitel 6 der Bequemlichkeit halber ignoriert; für die Aktienanalyse sind sie entscheidend.
+- Zwei weitere Projektionen sind nötig, bevor eine genaue Prognose der künftigen Gewinne steht: die Kapitalinvestition und die Finanzierung.
+- Gespräche mit dem Management und öffentliche Ankündigungen legen nahe, dass 14 Prozent jährlich zusammengesetztes Wachstum von American Funeral Supplies eine erhebliche Investition in neues Kapital, eine größere Übernahme oder beides verlangt.
+- Eine Fußnote lässt einen Rückgang der Investition in Patente und Warenzeichen erwarten; die dadurch sinkende Amortisation verbessert die operative Gewinnmarge.
+- Die Sachinvestition ist die Lebensader der Firma. Jede Wachstumsprognose muss die Politik des Vermögenserwerbs ausdrücklich enthalten, und weil die Investition finanziert werden muss, sind die künftigen Finanzierungsquellen zu projizieren.
+- Investition und künftige Finanzierung können für die Anleiheanalyse unwichtig genug sein, um weggelassen zu werden. Für die Aktienanalyse sind beide entscheidend.
+- Idealerweise stammen die Investitionsausgaben aus dem langfristigen Kapitalbudget. Fehlt es, schätzt der Analyst die umsatzerzeugende Kapazität der Anlage und unterstellt Zugänge, sobald die prognostizierte Ausbringung diese Kapazität überschreitet.
+- Um die bestehende Ausbringung zu halten, ist anzunehmen, dass die Firma mindestens die Abschreibungszuflüsse reinvestiert und die Sachanlagen von 2015 bis 2017 konstant hält.
+- Die Ausgabe von 2018 kann aus thesaurierten Gewinnen, der Ausgabe neuer Aktien und dem Verkauf weiterer Anleihen finanziert werden. Fehlt eine Geschichte von Aktienemissionen, wird die Firma voraussichtlich auch künftig keine Aktien verkaufen. Eine ziemlich konstante Ausschüttungsquote deutet die künftige Thesaurierung an, ein stabiles Debt-to-Equity die künftige Verschuldung.
 
 ## Funktionsweise
 
@@ -376,6 +387,11 @@ aktualisiert: 2026-12-01
 - Intel hielt den Wettbewerbsvorteil gegen die Chip-Klone von AMD, indem es die Vorlaufzeit nutzte und schnell in die nächste Chipgeneration investierte. Levin, Klevorick, Nelson und Winter (1987) schätzen drei bis fünf Jahre für die Duplikation eines patentierten Produkts oder Verfahrens und ein bis drei Jahre ohne Patent.
 - Zahlenbeispiel: Bruttoinvestition 2.431 Millionen, Gross Cash Flow 390 Millionen, Restwert in heutigen Dollar 607,8 Millionen, Lebensdauer 10 Jahre. Der konventionelle CFROI ist 11,71 Prozent. Die ökonomische Abschreibung bei 8 Prozent Kapitalkosten ist 125,86 Millionen, der alternative CFROI 10,87 Prozent. Mit ökonomischer Abschreibung zum Satz von 11,71 Prozent beträgt sie 105,37 Millionen und der CFROI wieder 11,71 Prozent.
 - Lululemon, Jahr 10: Reinvestition 108,969 Millionen auf einem Nachsteuer-Betriebsgewinn von 363,228 Millionen bei 30 Prozent Quote. Das fortgeschriebene Kapital zu Beginn von Jahr 11 ist 1.303,728 plus 108,969, also 1.412,696 Tausend. Das aus 10 Prozent ewiger Rendite imputierte Kapital ist 3.741,253 Tausend.
+- Aus dem durchschnittlichen Fixed Asset Turnover von 0,62 folgt ein Bedarf von etwa 1,61 Dollar Sachanlagen je zusätzlichem Umsatzdollar. Für den Anstieg von 120 Millionen Dollar Umsatz 2014 auf 127,62 Millionen 2018 und eine gleich große Ausweitung danach beträgt die Ausgabe 2018 12,27 Millionen Dollar.
+- Etwa die Hälfte der fixen Betriebskosten sind Abschreibungen. Die Sachanlagen werden linear über im Schnitt fünf Jahre abgeschrieben, manche Anlage hält 20 Jahre, die meiste Ausrüstung nur zwei oder drei. Die zusätzliche Abschreibung 2018 bis 2023 ist 0,2 mal 12,27 Millionen gleich 2,45 Millionen Dollar, die fixen Kosten steigen von 80 auf 82,45 Millionen.
+- Die durchschnittliche Ausschüttung 2010 bis 2014 ist (0,77 plus 0,78 plus 0,79 plus 0,85 plus 0,81) geteilt durch 5 gleich 0,80, die Thesaurierung also 0,20. Daraus stehen 2015 bis 2017 (0,20) mal (7,56 plus 8,31 plus 9,46) gleich 5,07 Millionen Dollar zur Reinvestition bereit.
+- 2014 wurden bei einer Ausschüttung von 0,81 von 6,60 Millionen Gewinn 1,25 Millionen thesauriert. Die Thesaurierung 2014 bis 2017 beträgt 6,32 Millionen. Bei einem Schulden-Eigenkapital-Verhältnis von 0,94 kommen 5,94 Millionen neue Schulden hinzu, zusammen 12,26 Millionen, fast genau der Bedarf von 12,27 Millionen.
+- Langfristige Zunahmen anderer fixer Kosten neben der Abschreibung werden im Beispiel ignoriert, der Analyst soll sie aber prognostizieren, wo das möglich ist. Gelegentliche Kapitalzugänge sind nötig, um das verbesserte Umsatzmuster zu tragen.
 
 ## Unterschiedliche Quellenpositionen
 

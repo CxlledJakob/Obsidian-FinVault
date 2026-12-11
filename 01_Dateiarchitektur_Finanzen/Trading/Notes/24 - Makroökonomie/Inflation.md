@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Inflation
@@ -192,6 +192,23 @@ aktualisiert: 2026-12-01
 - Kauft man für fünfzig Cent einen Dollar Wert in einem Asset, das mit der Inflation im Wert steigt, etwa Rohstoffvorkommen oder Immobilien, kann eine Investition von fünfzig Cent heute zur Realisierung eines Werts führen, der deutlich über einem Dollar liegt.
 - In der Inflation können Anleger nachlässig werden und 1 Dollar Assets für 70 oder 80 Cent oder sogar 1,10 Dollar statt für 50 Cent kaufen. Wird die Inflation von den meisten antizipiert und werden die Kurse hochgeboten, kann eine anschließende Verlangsamung der Inflationsrate einen Kursrückgang verursachen.
 - In einem deflationären Umfeld neigen Assets dazu, im Wert zu fallen. Einen Dollar Assets für fünfzig Cent zu kaufen ist kein Schnäppchen, wenn der Assetwert fällt.
+- Die Inflationsrate lag zuletzt über 2,50 Prozent. Ein Anleger in Treasury Bills hat dadurch auf das Jahr gerechnet etwa 2,37 Prozent verloren.
+- Nach manchen Definitionen gehört die Hyperinflation neben Krieg und Revolution zu den wenigen Ereignissen, die eine Rückzahlung der Staatsschuld durch Geldschöpfung verhindern könnten. Dieselben Ereignisse würden alle anderen auf Dollar lautenden Verpflichtungen ohnehin wertlos machen.
+- In der gröbsten Quantitätstheorie, bei konstanter Umlaufgeschwindigkeit und kurzfristig konstanter Endproduktion unter Vollbeschäftigung, schlagen Geldmengenänderungen direkt und proportional auf das Preisniveau durch. Geldpolitik ist dann nicht nur unwirksam, sondern schädlich.
+- Neuere Fassungen lassen eine höhere Geldmenge zugleich auf das Preisniveau und auf die Produktion drücken. Die Anteile hängen davon ab, wie nah die Wirtschaft an der Vollbeschäftigung ist. Die Umlaufgeschwindigkeit schwankt gegenläufig zur Geldmenge, aber nicht so stark, dass der Nettoeffekt verschwindet.
+- Geldmengenwachstum über dem Realwachstum tendiert zu Inflation, grob Änderung der Geldmenge minus Änderung der Realproduktion ungefähr gleich Änderung des Preisniveaus. Belege aus vielen Ländern und Epochen stützen diese Tendenz.
+- Wird die monetäre Ausweitung bis zur Vollbeschäftigung und darüber hinaus fortgesetzt, erzeugt die Inflation noch stärkeren Aufwärtsdruck auf den Zins. In einer Inflation will jeder Schuldner sein, um aus höheren künftigen Einkommen billigere Dollar zurückzuzahlen. Die Geber zögern, und nur immer höhere Zinsen räumen den Markt.
+- Der Kursdruck höherer Zinsen aus einer Ausgabe, die bei konstanter Geldmenge finanziert wird, mildert sich, wenn die Geldmenge mit steigt. Das gilt vorbehaltlich der Inflation.
+- Die reine Erwartungshypothese der Zinsstruktur handelt von nominalen Marktzinsen. Wird künftige Inflation antizipiert, passen sich nach monetaristischer Sicht die erwarteten Einjahreszinssätze entsprechend an, und das Modell bleibt gültig, solange die übrigen Annahmen halten.
+- Ist die künftige Inflation falsch geschätzt, wird die unerwartete Inflation ein weiterer Grund, warum sich die Erwartungen über die Zeit ändern und die mit Gleichung (3.22) gebildeten Zinsprognosen nicht eintreten.
+- In den späten 1970er Jahren erzeugte die von der Fiskal- und Geldpolitik der Carter-Regierung ausgelöste Hyperinflation eine extreme inverse Zinskurve, bei der die kurzen Sätze viele Basispunkte über den langen lagen.
+- Eine größere Geldmenge macht Geld im Portfolio gegenüber Wertpapieren reichlicher und drückt die Kurse nach oben und die Sätze nach unten. Ständige Geldzufuhr kann zugleich die Inflationserwartungen anheizen und die Sätze nach oben treiben.
+- Finanzberichte werden unter der Annahme stabiler Preise aufgestellt. Soweit sich die Preise über die Zeit ändern, werden die ausgewiesenen Vermögenswerte und möglicherweise auch die Schulden ungenau.
+- Weil die buchhalterischen Kosten gewöhnlich auf historischen Preisen beruhen, kann eine falsche Aussage über den Wert eines Vermögensgegenstands den Jahresüberschuss ungenau machen.
+- Ein Jahresüberschuss einer Periode ist einem identischen Überschuss einer anderen Periode nicht gleichwertig, wenn das aggregierte Preisniveau sich geändert hat.
+- Verdient eine Firma 1,00 Dollar je Aktie im Jahr 2014 und 1,05 Dollar im Jahr 2015, hat sie keine Verbesserung gezeigt, wenn das allgemeine Preisniveau ebenfalls um 5 Prozent gestiegen ist.
+- Änderungen des Preisniveaus sind ein Grund, warum die Marktwerte der Aktiva zu ihren Buchwerten in keiner Beziehung stehen müssen. Steigt die Rendite auf die Gesamtinvestition von 20 auf 21 Prozent, ist deshalb nicht klar, dass eine Verbesserung stattgefunden hat.
+- Ein Nettogewinn einer Periode ist einem identischen Nettogewinn einer anderen Periode nicht gleichwertig, wenn sich das aggregierte Preisniveau geändert hat: 1,00 Dollar je Aktie 2014 und 1,05 Dollar 2015 bedeuten keine Verbesserung, wenn das Preisniveau ebenfalls um 5 Prozent gestiegen ist.
 
 ## Funktionsweise
 

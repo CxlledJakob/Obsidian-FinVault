@@ -157,6 +157,34 @@ aktualisiert: 2026-12-11
 - Portfolios, die Leverage, Derivate und/oder Hedging nutzen, folgen nach dem GIPS-Guidance im Allgemeinen einer anderen Strategie als Portfolios ohne diese Instrumente. Die Firma muss prüfen, ob sie getrennt von Portfolios zu führen sind, denen Leverage, Derivate oder Hedging untersagt sind.
 - Anzeigen mit Performance müssen Einsatz und Ausmaß von Leverage und Derivaten beschreiben, wenn Leverage oder Derivate aktiver Teil der Strategie des Composites sind und nicht nur effizientes Portfoliomanagement. Haben sie keine wesentliche Wirkung auf die Renditen, ist keine Offenlegung erforderlich.
 - Ein Beispiel für ein Composite nach mehreren Kundenmerkmalen ist Growth Equity für steuerpflichtige Kunden, die Leverage erlauben, mit einem angestrebten Tracking Error von 4 Prozent.
+- Ein Margin-Kauf ist der Kauf oder Leerverkauf von Aktien, ohne den vollen Preis einzuzahlen; der Rest wird beim Broker, einer Bank oder einem anderen Institut geliehen. Margin hebt oder senkt die Rendite und erhöht das Risiko.
+- Beispiel: 400 Apple-Aktien zu 149,90 Dollar auf 50 Prozent Margin kosten 59.960 Dollar plus 40 Dollar Discount-Kommission, zusammen 60.000 Dollar. Einzuzahlen sind 30.000 Dollar, geliehen werden 30.000 Dollar.
+- Steigt Apple um 15 Punkte, beträgt der Gewinn 6.000 Dollar. Ungehebelt sind das 6.000 / 60.000 = 10 Prozent. Bei 5 Prozent Zins auf den Marginsaldo und einem Jahr Haltedauer bleiben 6.000 minus 0,05 mal 30.000 = 4.500 Dollar, also 4.500 / 30.000 = 15 Prozent, abzüglich Kommission beim Verkauf.
+- Fällt Apple um 15 Punkte, beträgt der Verlust 6.000 plus 1.500 = 7.500 Dollar, also 7.500 / 30.000 = 25 Prozent, und beim Verkauf kommen die Kommissionen noch hinzu.
+- Vor den New-Deal-Reformen konnten Anleger auf weniger als 10 Prozent Margin kaufen. Solange die Kurse stiegen, entstanden hohe gehebelte Renditen; als die Kurse Ende 1929 einbrachen, waren viele binnen Tagen ausgelöscht.
+- Im Anstieg stockten Anleger die Position mit den Gewinnen auf. Wer im Januar 1929 mit 1.000 Dollar Aktien im Wert von 10.000 Dollar hielt und nach 20 Prozent Anstieg im Februar den Gewinn von 2.000 Dollar für weitere 10.000 Dollar Aktien nutzte, hatte weiterhin nur 1.000 Dollar eingesetzt und besaß Aktien für 20.000 Dollar.
+- Bei einem weiteren Ausbau auf 25.000 Dollar blieb der Einschuss 1.000 Dollar, also 4 Prozent des Wertes. Schon 1 Prozent Rückgang, 250 Dollar, löste einen Margin Call aus; weitere 250 Dollar waren typischerweise bis zum nächsten Handelstag aufzubringen, sonst wurden Aktien verkauft. Weitere 4 Prozent Rückgang löschten den gesamten Einsatz.
+- Verkaufeten viele Anleger gleichzeitig auf Margin, drückte ihr gemeinsamer Verkauf den Markt stärker, als er sonst gefallen wäre. Das Unterschreiten der Margin-Grenzen erzwang weitere Verkäufe und weitere Rückgänge.
+- Thompson, Williams und Findlay (2003, S. 22) führen die Schneeballeffekte dieser Liquidationen als Ursache des Crashs vom 29. Oktober 1929 an; sie trugen zum Zusammenbruch von Aktienmarkt und amerikanischer Wirtschaft bei.
+- Der Securities Exchange Act von 1934 gab dem Board of Governors der Federal Reserve das Recht, die Margin-Sätze für alle Aktien und Anleihen festzusetzen. Seit 1934 waren Sätze von 40 Prozent erlaubt und auch 100 Prozent, also ohne Kredit. Die Erfahrung von 1929 erzeugte danach eine natürliche Abkehr vom Margin-Kauf.
+- Über Wandelanleihen ist mehr Kreditkraft verfügbar als über reine Aktien: Früher lagen die regulierten Margin-Anforderungen für Wandelanleihen unter denen für Stammaktien, und Banken leihen auf eine Wandelanleihe häufig mehr als auf die zugrunde liegende Stammaktie.
+- Dieser zusätzliche Hebel kann die Hebelposition eines Spekulanten verbessern und führt zugleich zu höheren Prämien und niedrigeren Renditen der Wandelanleihen.
+- Vor den börsengehandelten Aktienoptionen 1973 waren Warrants eine wichtige Quelle spekulativen Hebels; Preisbewegungen von Warrants sind prozentual im Allgemeinen gegenüber einer gegebenen Aktienbewegung verstärkt, nach oben und nach unten.
+- Steigt die XYZ-Aktie um 20 Prozent von 25 auf 30 Dollar, muss ein Warrant, der bei 10,25 Dollar notiert, mindestens auf den mathematischen Wert von 15 Dollar steigen, fast 50 Prozent; fällt die Aktie um 20 Prozent von 25 auf 20 Dollar, kann der Warrant bis zu 50 Prozent verlieren, weil der mathematische Wert nur noch 5 Dollar beträgt, auch wenn sich bei niedrigerem Preis häufig eine größere Prämie bildet.
+- Beim WTI-Kontrakt über 1.000 Barrel sind 3.400 Dollar Margin bei 100 Dollar je Barrel 3,4 Prozent des Kontraktwerts und ein Hebel von über 9 zu 1; ein Anstieg um 1 Dollar je Barrel bringt 1.000 Dollar, also 20 Prozent auf die Margin.
+- Im Januar 2017 gab es laut commonstockwarrants.com 183 öffentlich gehandelte Warrants auf 164 US- und kanadische Firmen, gegen etwa 12.000 Optionen auf 3.817 US-Firmen; die Warrantmärkte sind dünn und haben gewöhnlich große Geld-Brief-Spannen.
+- Warrants können längere Laufzeiten haben als börsengehandelte Optionen, deren Maximum bei 3 Jahren auf einer kleineren Aktienauswahl liegt; die Zahl ausstehender Warrants ist durch die Emission begrenzt, während das Open Interest von Optionen wachsen kann, sobald zwei Parteien einen neuen Kontrakt schließen.
+- Warrants sind riskanter als Stammaktien, weil ihre Renditen gehebelt sind: gute Renditen der Aktie erzeugen bessere Warrant-Renditen, schlechte erzeugen schlechtere.
+- Unter günstigen Annahmen ist die Warrant-Rendite doppelt so hoch wie die der Stammaktie, etwa 32 gegen 16 Prozent. Unter ungünstigen erzielt die Aktie 1,7 Prozent, der Warrant verliert 3 Prozent.
+- Kredit gegen das Portfolio, also Leverage, wird durch negative αi dargestellt, die gegen das Portfolio verkaufte Verbindlichkeiten anzeigen. Dieselbe Wirkung entstünde durch negative µ, das würde aber die Konvention unterlaufen, dass die Summe der αi gleich 1 ist.
+- Wird α2 negativ, wird α1 größer als 1, und α1 mal σ1 steigt linear. Unter der unrealistischen Annahme, der Anleger könne auch zum risikolosen Satz aufnehmen, ist die Kreditlinie nur die Verlängerung der Anlage-Linie über Portfolio 1 hinaus.
+- Man nimmt oder vergibt Kredit gegen jenes Portfolio, das für einen gegebenen Risikoanstieg den größten Renditeanstieg liefert, also gegen die Borrowing-Lending-Linie mit der größten verfügbaren Steigung.
+- Das optimale erreichbare Borrowing-Lending-Portfolio liegt auf der Geraden, die vom reinen Zins ausgeht und die Effizienzgrenze tangiert. Alle effizienten Portfolios bestehen dann aus diesem Portfolio O plus Kreditaufnahme oder -vergabe.
+- Das Separationstheorem besagt, dass die Anlageentscheidung von der Finanzierungsentscheidung unabhängig ist. Die Anleger wählen Portfolio O, ohne darauf zu achten, ob sie danach Kredit dagegen aufnehmen oder überschüssige Mittel risikolos anlegen.
+- Leverage ist nicht umsonst. Es erhöht das Risiko der Firma für Gläubiger und für Aktionäre, und beide Kapitalkosten steigen typischerweise, je mehr Schulden aufgenommen werden.
+- Irgendwann wird der Vorteil, billigeres Fremdkapital an die Stelle teureren Eigenkapitals zu setzen, durch die steigenden Kosten beider Finanzierungen aufgezehrt.
+- Der WACC von AFS ist hoch, weil die Firma kaum gehebelt ist. Blieben die Kapitalkosten bei einer Struktur von 50 Prozent Schulden und 50 Prozent Eigenkapital unverändert, fiele er auf 6,45 Prozent.
+- Eigenkapitalrenditen sind steuerlich nicht abzugsfähig. Die sehr niedrigen Zinsen der letzten Jahre können die Kapitalkosten etwas gesenkt haben.
 
 ## Funktionsweise
 
@@ -170,9 +198,19 @@ aktualisiert: 2026-12-11
 - Nach einem Tagesverlust von 10.000 Dollar auf 90.000 Dollar Eigenkapital und 490.000 Dollar Marktwert müssen weitere 40.000 Dollar liquidiert werden, damit der Marktwert 5 mal 90.000 gleich 450.000 Dollar beträgt.
 - Nach einem Gewinn von 20.000 Dollar am nächsten Tag soll der Marktwert 5 mal 110.000 gleich 550.000 Dollar sein; vom dann aktuellen 470.000 Dollar müssen 80.000 Dollar Wertpapiere ergänzt werden.
 - Diese Netto-Terminposition aus aufgelaufenen unrealisierten Gewinnen oder Verlusten ist in der Multi-Currency-Attribution ein eigener zurechenbarer Faktor.
+- Ein Portfolio mit gegebenem µ und σ hätte nach dem Separationstheorem denselben Nutzen, ob es aus 100 Prozent Wertpapieren, aus weniger als 100 Prozent plus risikolosen Anlagen oder aus mehr als 100 Prozent plus Kredit besteht.
+- Es ist ziemlich unwahrscheinlich, dass das Separationstheorem in der wirklichen Welt gilt. Die Modelle des restlichen Kapitels beruhen darauf, und die praktische Schwierigkeit wird vorerst ignoriert.
+- Kann der Anleger nur teurer aufnehmen als anlegen, ergeben die Tangenten von rB und von rL das Lending-Portfolio O und das Borrowing-Portfolio U. Die revidierte Effizienzgrenze ist Verleihen von rL bis O, die Effizienzgrenze von O bis U und Kredit von U entlang UZ.
+- Ausgehend von vollem Einsatz in Portfolio 1 kann man einen Teil zum reinen Satz anlegen und sich Richtung µ2 bewegen oder zum reinen Satz aufnehmen, mehr in Portfolio 1 investieren und die Linie hinaufwandern.
+- Das Einperioden-Revisionsmodell schließt Leerverkäufe und Kreditaufnahme aus. αi, βi und γi sind größer oder gleich null.
+- Kauf- und Verkaufstransferkosten bi und si werden der Bequemlichkeit halber proportional angenommen. Für Cash gilt b0 gleich s0 gleich 0.
+- Einperiodenplanung ist über viele Perioden kurzsichtig, sofern die Nutzenfunktion keine Log- oder Potenzfunktion ist. Sind die Anleger risikoavers und die Märkte vollkommen, ist Einperiodenplanung mit der langfristigen Optimierung vereinbar.
+- Mehrperiodenmodelle nutzen dynamische Programmierung, optimieren zuerst die letzte Periode und arbeiten rückwärts. Praktische Anwendungen scheiterten außer bei sehr kleinen Portfolios über wenige Perioden.
 
 ## Voraussetzungen
 
+- Die Kapitalmarkttheorie nimmt an, dass Anleger beliebig viel zum reinen Zins aufnehmen und anlegen können. Der risikolose Satz wird oft durch die Rendite kurzfristiger US-Schatzwechsel angenähert.
+- Der Lending-Fall bedeutet, dass ein Teil der Mittel zum reinen oder risikolosen Zins verliehen und der Rest in Portfolio 1 investiert wird.
 
 ## Anwendung im Trading
 
@@ -232,6 +270,13 @@ aktualisiert: 2026-12-11
 - LTCM war für extreme Hebelung bekannt und verlor im August 1998 fast die Hälfte seines Eigenkapitals von 3 bis 4 Milliarden Dollar; übrig blieben praktisch kein Bargeld, große Portfolioverluste und massive Nachschussforderungen.
 - Kleinere Fonds, die überlebten, waren stärker diversifiziert, weniger gehebelt und gegenüber den Gläubigern besser aufgestellt.
 - Im Herbst 1998 erwirtschaftete der gerettete LTCM-Fonds deutlich positive Renditen, im Einklang mit der Modellvorhersage, dass in der Krise Positionen liquidiert werden, obwohl ihre erwartete Rendite positiv ist.
+- Die in der Futures-Margin gebundenen Mittel haben Opportunitätskosten, auch wenn bei Beginn kein Kaufpreis des Underlyings fließt; ein Margin Call kann zur Schließung auch profitabler Positionen führen.
+- Für einen einzelnen kleinen Rohstoffspekulanten ist ein Überleben von mehr als fünf Jahren an den Märkten ungewöhnlich.
+- Viele sehen den Optionsmarkt nur als Kauf eines Calls auf eine schwankungsreiche Aktie durch einen Kleinanleger in der Hoffnung auf einen gehebelten Gewinn. Das ist eine sehr enge Sicht der Marktfunktion.
+- Das Separationstheorem, die Unabhängigkeit von Anlage- und Finanzierungsentscheidung, gilt in der wirklichen Welt sehr wahrscheinlich nicht.
+- Viele Institute dürfen nicht leerverkaufen, Privatpersonen sind dabei beschränkt. Beide sind beim Kredit gegen das Portfolio stark eingeschränkt. Manche Institute dürfen nur begrenzte oder gar keine Schulden haben, Privatpersonen unterliegen den Margin-Vorschriften der Federal Reserve.
+- Deshalb lässt sich nicht einmal vorgeben, die Anlageentscheidung sei von der Finanzierungsentscheidung unabhängig.
+- Solange einige Teilnehmer Kredit aufnehmen und andere vergeben können und jedes Wertpapier von mindestens einigen gehalten werden kann, argumentieren Effizienzvertreter mit einem stabilen gewichteten Durchschnitt. Das scheitert, soweit Änderungen der Vermögensverteilung die Gewichte verschieben oder Erwartungen nicht proportional zu neuer Information revidiert werden.
 
 ## Beispiele
 
@@ -251,6 +296,23 @@ aktualisiert: 2026-12-11
 - Der Median des Buch-Leverage, Netto-Finanzverbindlichkeiten zu Eigenkapital, börsennotierter US-Firmen über 200 Millionen Dollar Marktkapitalisierung zeigt von 1963 bis 2010 nach 2000 einen Schuldenabbau und 2008 erneut Druck, vor allem bei hoch gehebelten Finanzfirmen.
 - Im Zahlenbeispiel steigen die Eigenkapitalkosten durch zusätzliches Leverage von 10 auf 12,5 Prozent, die Eigenkapitalrendite von 12 auf 16,7 Prozent. Der Wert je Aktie bleibt 2,00 Dollar.
 - Bei Disney 2001 bis 2010 beträgt die Nettoschuldenquote der Reinvestition 15,96 Prozent: aufgenommene minus getilgte Schulden 1.371 Millionen Dollar im Saldo, geteilt durch Nettoinvestition plus Working-Capital-Änderung.
+- RKO-Warrants stiegen von 0,0625 Dollar 1942 in vier Jahren auf 13 Dollar, das 208-Fache; Hoffman-Radio-Warrants von einem Nickel 1948 innerhalb von zwei Jahren bis auf 25 Dollar, das 500-Fache.
+- General Tire Common stieg von August 1956 bis Dezember 1959 bereinigt von 50 auf 280 Dollar, plus 460 Prozent; die 60-Dollar-Warrants von 7,25 auf 215 Dollar, plus 2.865 Prozent, und die 70-Dollar-Warrants von 4,50 auf 205 Dollar, plus 4.455 Prozent.
+- Tri-Continental-Warrants stiegen von 1942 bis 1962 um 123.077 Prozent, die dramatischste Entwicklung in der Geschichte der Aktienwarrants; Universal-Pictures-Warrants fielen von 39 Dollar 1945 auf 1,50 Dollar 1947.
+- Tief aus dem Geld liegende AAPL-Calls, 200 Punkte, kosteten im Januar 2012 14,50 Dollar und waren im September 2012 für über 100 Dollar verkaufbar; zehn Calls brachten 85.500 Dollar Gewinn auf 14.500 Dollar Einsatz, etwa 589 Prozent, dieselbe Summe in 36 Aktien 25.375 geteilt durch 14.500 gleich 175 Prozent.
+- Zehn Februar-AAPL-450-Puts, am Verfallstag im Januar 2013 zu 0,70 Dollar verkauft und 65 Punkte aus dem Geld, mussten vier Handelstage später zu 15,06 Dollar zurückgekauft werden: Verlust 14,36 Dollar je Kontrakt, 14.360 Dollar auf einen möglichen Gewinn von 700 Dollar, 1.950 Prozent. Die Februar-500-Puts zu 8,00 Dollar hätten zu 53,50 Dollar zurückgekauft werden müssen, Verlust 45.500 Dollar.
+- Sechsmonatige Baumwoll-Puts, im April 2012 fünf Cent aus dem Geld zu 1,64 Cent oder 820 Dollar je Kontrakt, waren fünf Monate später nach einem Rückgang der Baumwolle um 20 Cent je Kontrakt um 10.000 Dollar mehr wert, eine Rendite von 1.219 Prozent.
+- Dreijährige Credit Default Swaps auf griechische Staatsanleihen kosteten 2007 etwa 15 Basispunkte, rund 150.000 Dollar im Jahr auf 100 Millionen Dollar; auf dem Höhepunkt der Krise notierten sie bei etwa 5.000 Basispunkten, ein Gewinn von 3.333 Prozent. Der Nennwert entspricht 10.000 Basispunkten, und die Käufer zahlten ein Drittel des Nennwerts allein für die Versicherung.
+- Als Gold 2005 die 500 Dollar je Unze durchbrach, stieg der Preis in sieben Jahren von 400 auf fast 1.800 Dollar, eine zusammengesetzte Rate von 23,5 Prozent.
+- Ein Konto von 5.000 Dollar bei einem Futures-Broker genügt dem Text nach, um beispielsweise Rohöl zu handeln.
+- AIG-Aktie Anfang 2017 um 66 Dollar, Warrant mit Bezugspreis 45 Dollar und 4 Dollar Prämie, also 25 Dollar. Steigt die Aktie in vier Jahren auf 99 Dollar, sind das 50 Prozent; ohne Prämie ist der Warrant 54 Dollar wert und hat sich mehr als verdoppelt. Fällt die Aktie zum Verfall auf 45 Dollar, sind das etwa 32 Prozent Verlust von 66 auf 45, der Warrant verfällt wertlos, Verlust 100 Prozent.
+- Eine Aktie steht bei 40 Dollar, ein 90-Tage-Call auf 100 Aktien kostet 200 Dollar. Bei 45 Dollar ist der Gewinn 300 Dollar, 150 Prozent. Bei 42 Dollar ist die Position bei null. Bei 41 Dollar beträgt der Verlust 100 Dollar, 50 Prozent. Bei 38 Dollar wird der Call nicht ausgeübt, der Verlust ist 100 Prozent.
+- Ein Straddle auf 100 Aktien kostet 400 Dollar für ein Jahr, die Aktie steht bei 40 Dollar. Bei 30 Dollar ist der Gewinn 600 Dollar, 150 Prozent. Bei 36 Dollar ist die Position bei null. Bei 40 Dollar beträgt der Verlust 400 Dollar, 100 Prozent, ohne Ausübung. Bei 42 Dollar ist der Verlust 200 Dollar, 50 Prozent. Bei 46 Dollar ist der Gewinn 200 Dollar, 50 Prozent.
+- Bei µ gleich 15 Prozent, σ gleich 10 Prozent und reinem Zins 6 Prozent ergibt 50 Prozent Portfolio und 50 Prozent Verleihen µ gleich 10,5 Prozent und σ gleich 5 Prozent.
+- 150 Prozent im Portfolio und 50 Prozent Kreditaufnahme ergeben µ gleich 19,5 Prozent und σ gleich 15 Prozent. Verleihen senkt beide Parameter, Kreditaufnahme erhöht beide.
+- Ein sehr risikoaverser Anleger wie Mr. A wählt Portfolio M aus Portfolio O plus risikolosen Anlagen. Ein weniger risikoaverser Anleger wie Mr. B wählt Portfolio N, das Portfolio O hebelt.
+- AFS finanziert die Übernahme von 1 Milliarde Dollar mit 700 Millionen Dollar zehnjährigen Notes zu 6 Prozent Rendite, begeben zu pari, ohne Abschlag und ohne Kündigungsrecht, und mit 300 Millionen der 951 Millionen Dollar Kasse. Die jährlichen Zinsen sind 0,06 mal 700 Millionen = 42 Millionen Dollar, gezahlt in halbjährlichen Coupons.
+- Selbst bei einem Cashflow von 88 Millionen Dollar ohne Synergien wäre der Barwert beim gesunkenen WACC von 6,45 Prozent 88/0,0645 = 1.364 Millionen Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

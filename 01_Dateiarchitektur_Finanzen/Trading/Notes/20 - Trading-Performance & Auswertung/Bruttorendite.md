@@ -19,6 +19,7 @@ aktualisiert: 2026-12-11
 ## Kurzdefinition
 
 - Die Bruttorendite ist die vom Portfoliomanager erzielte Anlagerendite, nach Transaktionskosten und vor der Verwaltungsgebühr. Sie ist normalerweise die passende Vergleichsgröße, weil institutionelle Kunden die Gebühren verhandeln können.
+- Bruttorenditen heißen auch Gesamtrenditen. Die Einperioden-Bruttorendite ist der Wachstumsfaktor Rt = St geteilt durch St−1, und es gilt S1 = S0 mal R1.
 
 ## Kernaussagen
 
@@ -56,6 +57,10 @@ aktualisiert: 2026-12-11
 - Das GAM European Equity Composite weist die Ergebnisse brutto von Investment-Management-Gebühren, netto von Trading Expenses und netto von Quellensteuern auf Dividenden, Kapitalgewinne und Zinsen aus. Die Benchmarks sind brutto von Quellensteuern auf Dividenden. Die maximale Managementgebühr beträgt 1,5 Prozent pro Jahr und kann nach Produkt und Rechtsraum variieren.
 - Die Berichtswährung des GAM-Composites ist EUR, vor Dezember 1998 DEM. Unter den brutto ausgewiesenen Composite-Renditen stehen 1997 48,76 Prozent gegen 44,90 Prozent Benchmark, 2000 15,44 gegen 1,93 Prozent und 2006 20,56 gegen 20,18 Prozent. Year-to-Date stehen 9,00 Prozent gegen 6,52 Prozent. Benchmark ist der MSCI Europe Index, nur zum Vergleich; das Composite wird nicht auf einen bestimmten Benchmark gesteuert.
 - Die Wechselkurse für die Bewertung der Fonds und Portfolios im GAM-Composite sind GMT 23:00, die Wechselkurse für Benchmark und Zusammensetzungsrechnung GMT 16:00.
+- Die terminale Bruttorendite ist RT = ST/S0 gleich dem Produkt der Einperioden-Bruttorenditen. Sie hängt nicht von der zeitlichen Feinheit der Preisreihe ab und auch nicht von ungleichen Abständen, solange Anfangs- und Enddatum Daten haben und richtig erfasst sind.
+- Bruttorenditen sind immer größer oder gleich null. Diskontieren und Aufzinsen ist damit unkomplizierter als bei Barwert oder Endwert wechselnder Einkommensströme.
+- Der Untersuchungsgegenstand ist der Endwert der Anlage. Historisch ist er leicht beobachtbar. Einen künftigen Endwert zu bestimmen ist das Kernproblem der Investmentanalyse.
+- Zerlegt man den Wachstumsfaktor in Kapitalrückzahlung plus einfachen Satz r, gilt S1 = S0 mal (1 + r). Das ist die Definition einer marginalen Rendite. Bruttorenditen liefern den einfacheren Analyserahmen.
 
 ## Funktionsweise
 
@@ -77,12 +82,16 @@ aktualisiert: 2026-12-11
 
 ## Risiken und Grenzen
 
+- Wechselt der Zahlungsstrom das Vorzeichen, wird die Renditerechnung schwierig. Bei Anleihen und Aktien ist das selten: nur ein Wechsel vom negativen Investmentzeitpunkt zu positiven späteren Zahlungen. Bei einer Maschine oder Anlage können spätere Mittelzuführungen den Nettozahlungsstrom negativ machen.
+- Jeder Vorzeichenwechsel kann eine weitere Lösung erzeugen, im Kern ein Polynom mit n Wurzeln. Ein Vorzeichenwechsel ergibt eine Lösung, positiv oder negativ. Viele Wechsel können viele Lösungen ergeben, darunter positive und negative reelle, irrationale oder imaginäre Zahlen.
 
 ## Beispiele
 
 - In Tabelle 2.3 wird eine Gebühr von 1,2 Prozent pro Jahr monatlich im Nachhinein gerechnet und zur Monatsmitte des Folgemonats gezahlt. Die Sechsmonatsrendite ist netto 35,0 Prozent, brutto tatsächlich 35,794 Prozent und per Hochrechnung geschätzt 35,810 Prozent.
 - Die arithmetische Differenz 35,8 Prozent minus 35,0 Prozent = 0,8 Prozentpunkte überzeichnet die Gebühr. Für 1,2 Prozent pro Jahr über sechs Monate wären 0,6 Prozentpunkte erwartet. Die geometrische Differenz 1,358 geteilt durch 1,35 minus 1 = 0,6 Prozentpunkte bildet die berechnete Gebühr besser ab.
 - Zeitpunkt der Gebühren-Cashflows, Zahlung im Voraus oder im Nachhinein und die Rechenfrequenz, monatlich oder vierteljährlich, verändern die Bruttorendite nur gering.
+- Bei einem Anfangswert 100 und den Faktoren 1,10, 1,05, 0,95 und 1,20 wird der Bestand 110, dann 115,5, dann 109,725 und am Ende 131,67. Der terminale Bruttorenditefaktor ist 1,3167.
+- Baumwolle fiel vom 8. September 2011 bis 6. September 2012 an 252 Handelstagen von 105,02 auf 75,59 Cent je Pfund. Die terminale Rendite 0,736 ist dieselbe, ob die Preise monatlich, jährlich, täglich oder sporadisch vorliegen.
 
 ## Unterschiedliche Quellenpositionen
 

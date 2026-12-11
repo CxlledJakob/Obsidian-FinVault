@@ -236,6 +236,11 @@ aktualisiert: 2026-12-11
 - Ein enger gefasstes Beispiel ist ein Composite aus Growth Equity, steuerpflichtigen Kunden, die Leverage erlauben, mit einem angestrebten Tracking Error von 4 Prozent.
 - Bei Private Equity ist die Volatilität der Assetwerte oft hoch und verstärkt den Eindruck, eine historische Bewertung sei falsch gewesen. Der Fehler einer Bewertungsmethode kann oft größer sein als der Unterschied zwischen alternativen Methoden.
 - Die Dispersion der Portfoliorenditen im Composite zeigt erst im Nachhinein, wie einheitlich die Strategie umgesetzt wurde, und darf deshalb nicht als Kriterium der Composite-Definition dienen. Eine allgemeine Obergrenze für die Composite-Dispersion gibt es nicht. Die Firma soll ein breites, inklusives Composite mit weiter Dispersion gegen ein enges, exklusives Composite mit engerer Dispersion abwägen.
+- Streuung und Risiko werden in der Finanzlehre häufig gleichgesetzt. Je größer die Streuung einer erschöpfenden Verteilung, desto schlechter schätzt der Erwartungswert den Ausgang und desto riskanter ist die Verteilung.
+- Bei Sicherheit ist die Varianz null. Bei Unsicherheit lassen sich nicht allen Ausgängen Wahrscheinlichkeiten geben oder ihre Summe ist kleiner als 1, und die Varianz ist undefiniert. Risiko liegt vor, wenn alle Ausgänge bekannt und wahrscheinlichkeitsbelegt sind, der einzelne Ausgang aber nicht.
+- Die Normalverteilung weist seltenen Ereignissen sehr kleine Wahrscheinlichkeiten zu: P(Z ≤ −3) = 0,0013499, P(Z ≤ −4) = 3,1671 mal 10 hoch −5, P(Z ≤ −5) = 2,8665 mal 10 hoch −7 und P(Z ≤ −6) = 9,8659 mal 10 hoch −10.
+- Die Semivarianz misst nur die Variabilität unter dem Erwartungswert und bestraft bessere Werte als erwartet nicht.
+- Der Variationskoeffizient σ/µ kann eine kleinere absolute Standardabweichung als relativ riskanter ausweisen: 1 Dollar Streuung auf 10 Dollar erwarteten Kurs gegen 5 Dollar auf 100 Dollar.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Bid
@@ -44,6 +44,9 @@ aktualisiert: 2026-12-01
 - Der synthetische Put aus Call zum Offer 4,20 und Aktie zum Bid 51,45 folgt aus 4,20 − Put = 51,45 − 50 + 50 × 0,04 × 3/12 − 0,25 = 1,70. Der synthetische Put kostet damit 2,50 und ist teurer als der Put zum Offer 2,40.
 - Die Conversion verkauft den Call zum Bid 4,10, kauft den Put zum Offer 2,40 und die Aktie zum Offer 51,50. Die Näherung ergibt 4,10 − 2,40 = 1,70 gegen 51,50 − 50 + 50 × 0,04 × 3/12 − 0,25 = 1,75. Synthetisch wird die Aktie bei 1,70 verkauft und bei 1,75 gekauft.
 - Im Call-Butterfly bringt der Verkauf zweier 50-Calls zum Bid 4,10 eine Gutschrift von 8,20. Im Put-Butterfly bringt der Verkauf zweier 50-Puts zum Bid 2,35 eine Gutschrift von 4,70. Im Iron Butterfly werden der 50-Put zum Bid 2,35 und der 50-Call zum Bid 4,10 verkauft.
+- Ein Bid-Preis ist der Betrag, der für den Kauf eines Wertpapiers geboten wird.
+- Im Freiverkehr, wo oft keine Information über die letzte Transaktion vorliegt, kann der Broker nur Bid- und Ask-Preise einholen.
+- Bei „10 1/2 bid, 10 5/8 asked“ waren die Bieter bereit, 10,50 Dollar je Aktie zu zahlen. Heute lautet eine enge Notiz etwa 10,50 Dollar Bid und 10,51 Dollar Asked.
 
 ## Funktionsweise
 

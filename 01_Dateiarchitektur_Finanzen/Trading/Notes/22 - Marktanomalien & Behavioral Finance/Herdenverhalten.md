@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Herdenverhalten
@@ -299,6 +299,16 @@ aktualisiert: 2026-12-01
 - Viele Anleger wählen Manager wie Pferde auf der Rennbahn: sie sehen, wer zuletzt gut gelaufen ist, und setzen auf ihn.
 - Es gibt Zyklen der Anlagemode; verschiedene Ansätze kommen in Mode und wieder heraus, parallel zu den jüngsten Ergebnissen ihrer Anwender.
 - Hat ein Manager mit gutem Langfristergebnis zuletzt schwach abgeschnitten, kann er auf einem Gebiet tätig sein, das vorübergehend aus der Mode ist.
+- Keynes vergleicht die Börse mit einem Zeitungswettbewerb um die hübschesten Gesichter: der Preis geht an den, der den Gesichtern am nächsten kommt, die die übrigen am häufigsten wählen, und jeder schätzt, wen die anderen für die hübschesten halten. An der Börse treten Aktien an diese Stelle, von denen ein Spekulant glaubt, sie gefielen anderen Spekulanten.
+- Eine konventionelle Bewertung aus der Massenpsychologie einer großen Zahl unwissender Personen kann sich heftig ändern, wenn die Meinung plötzlich schwankt, und zwar wegen Faktoren, die am voraussichtlichen Ertrag wenig ändern, weil keine starken Überzeugungen sie festhalten (Keynes, The General Theory, 1936, S. 154).
+- Keynes hielt Animal Spirits für einflussreicher auf viele ökonomische Entscheidungen als die unsichtbare Hand und den Aktienmarkt für einen Wettstreit wie Snap, Old Maid oder Musical Chairs, nicht für ein ernsthaftes Mittel der Ressourcenlenkung.
+- Nach Keynes liefert das vorhandene Wissen keine hinreichende Grundlage für eine berechnete mathematische Erwartung; in die Marktbewertung gehen Erwägungen ein, die für den voraussichtlichen Ertrag irrelevant sind, und die Annahme arithmetisch gleicher Wahrscheinlichkeiten aus Unwissen führt zu Absurditäten (1936, S. 152).
+- Ineffizienz-Vertreter sehen die Menschen vor allem von Emotionen geleitet. Bullen- und Bärenmärkte seien der Optimismus oder Pessimismus des Tages, und die Anlegerpsychologie wiege schwerer als die Ökonomie.
+- Mackay beschreibt, dass ganze Gemeinwesen plötzlich einen Gegenstand fixieren und darin wahnsinnig werden und dass Millionen gleichzeitig einem Wahn folgen, bis ein neuer sie fängt. Geld war oft Anlass für den Wahn der Menge; nüchterne Nationen wurden auf einmal verzweifelte Spieler und setzten fast ihre Existenz auf ein Stück Papier (Memoirs of Extraordinary Popular Delusions and the Madness of Crowds, 1869).
+- Die Bigger-Fool-Theorie des Investierens wurde anhand der Tulpenmanie geprägt: ein Spekulant kauft, um teurer an den nächsten zu verkaufen, der noch teurer an einen weiteren verkauft.
+- Acht Jahrzehnte nach Keynes stimmen viele Praktiker ihm zu: Laune sei wichtiger als Ertragsrechnungen, Raserei und ungezügelter Optimismus machten Bullenmärkte, Trübsinn und schwerer Pessimismus Bärenmärkte.
+- Wissen darüber, was andere Manager tun, kann wichtig sein, und das Marktgefühl eines Erfahrenen kann einem theoretischen Modell überlegen sein; zu oft ersetzen auch professionelle Verwalter Gerücht und Ahnung durch gründliche Untersuchung.
+- Auch bei ähnlicher Information bleiben die Meinungen auseinander: manche sehen günstige, andere ungünstige Zeichen, und mit denselben Daten lassen sich künftige Gewinne sehr verschieden genau prognostizieren, je nach analytischer und systematischer Methode.
 
 ## Funktionsweise
 
@@ -389,6 +399,9 @@ aktualisiert: 2026-12-01
 - Robert Shiller hält populäre Schilderungen der Anlagepsychologie für unglaubwürdig, wonach Anleger in Booms euphorisch oder im Crash panisch seien und blind der Herde folgen wie Schafe ohne eigenen Verstand.
 - Menschen seien rationaler, als diese Pop-Psychologie nahelegt; bei den bedeutendsten Finanzereignissen sind die meisten mit persönlichen Angelegenheiten beschäftigt und nicht mit den Märkten, sodass der Markt als Ganzes kaum die beschriebenen Emotionen spiegelt.
 - Surowiecki (2004), The Wisdom of Crowds, vertritt, die vielen seien klüger als die wenigen. Das gilt nach Montier nur für statistische Gruppen unter den drei Unabhängigkeitsbedingungen, nicht für die übliche deliberative Kommission.
+- Die Autoren halten analytisches Studium der Anlagen für ergiebiger als den Weg über Psychologie oder Metaphysik. Keynes und seinesgleichen haben eine Prüfung der Annahmen erzwungen, und seine gesamtwirtschaftliche Politik habe den Konjunkturzyklus weniger volatil gemacht, sodass überlegene Langfristprognosen den Markt wenigstens beeinflussen können.
+- Die Märkte seien weder so vollkommen, dass jede Chance auf überdurchschnittliche Renditen verschwindet, noch so unvollkommen, dass rationale Wahl unmöglich wird. Dieselbe Rechenleistung, die große Datenmengen auswertbar macht, hat schnelle Rechnungen ermöglicht, die zu systemischen Crashs und Ansteckung im 21. Jahrhundert beitragen.
+- Wer gegen die Menge stand, eine schwächere Firma erwartete als die übrigen und verkaufte oder leerverkaufte, hätte von der Enttäuschung der Profis profitiert; bessere Prognose oder besseres Verständnis ermöglichen überdurchschnittliche Renditen.
 
 ## Eigene Erkenntnisse
 

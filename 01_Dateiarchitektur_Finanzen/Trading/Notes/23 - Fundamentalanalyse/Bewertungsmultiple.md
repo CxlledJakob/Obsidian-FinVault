@@ -276,6 +276,20 @@ aktualisiert: 2026-12-11
 - Kosten dürfen als Fair Value gelten, wenn die Beteiligung gerade eingegangen wurde, weil sie die jüngste Transaktion abbilden, nicht weil sie historische Anschaffungskosten sind. Kosten als Basis sind nur zulässig, wenn ein Fair Value nicht verlässlich bestimmt werden kann.
 - Wird eine Nicht-Fair-Value-Basis verwendet, muss die Firma begründen, warum Fair Value nicht anwendbar ist, und je Composite die Zahl dieser Beteiligungen, ihren Total Value und ihren Anteil an den Composite- oder Fondsassets offenlegen.
 - Quasi-Equity-Investments sollen als Eigenkapital bewertet werden, es sei denn, ihr realisierbarer Wert lässt sich als etwas anderes als der Equity-Wert nachweisen. Loan Stock und Vorzugsaktien neben einer Eigenkapitalbeteiligung sollen im Allgemeinen nicht nach ihrer Rendite bewertet werden, sondern zu Kosten plus vollständig aufgelaufener Prämie oder aufgelaufener Zinsen, abzüglich einer angemessenen Rückstellung oder eines Abschlags.
+- Graham beschrieb in den frühen Ausgaben von Security Analysis, zuerst 1934 erschienen, ein angemessenes Multiple je nach Status der Aktie als Wachstumswert, Value-Wert oder zyklischer Wert.
+- Grahams Formel gibt der Dividende nach der Bird-in-the-Hand-Idee das Dreifache des Gewichts des Gewinns.
+- Verdiente die Southern Pacific 3 Dollar je Aktie und schüttete 1 Dollar Dividende aus, lautet die Gleichung von 1930 bei einem Multiple von zehn: P = 10 × (3 Dollar / 3 + 1 Dollar) = 20 Dollar je Aktie.
+- Spätere Formeln, auch bei Graham und Dodd, wurden von J. B. Williams geprägt, der 1938 The Theory of Investment Value schrieb und Gewinn- sowie Dividendenwachstum betonte.
+- In den 1940er Jahren bewerteten viele Autoritäten die Gewinne mit Kurs-Gewinn-Multiples; dieselben Ansätze wurden als Gewinnkapitalisierung mit dem Satz ke dargestellt.
+- In den 1960er Jahren ging das Wachstum ausdrücklich ein: bei 3 Dollar Gewinn, 10 Prozent Kapitalisierungssatz und 3 Prozent erwartetem Gewinnwachstum ist P = 3 Dollar / (0,10 − 0,03) = 42,86 Dollar, entsprechend einem Multiple von etwa 14,3.
+- Das Kurs-Gewinn-Multiple ist eine nützliche Stellvertretergröße der erwarteten Rendite. Bei konstantem Gewinnstrom und voller Ausschüttung ist es der Kehrwert der erwarteten Rendite.
+- Das Multiple ist eine Funktion M gleich f von i, σ und g. Es hängt negativ vom allgemeinen Marktzins und vom Unternehmensrisiko ab und positiv von der Wachstumsrate des Gewinnstroms.
+- Viele Analysten halten das Unternehmensrisiko für die wichtigste Bestimmungsgröße der Multiples, außer bei außergewöhnlich hohem Gewinnwachstum von über 10 Prozent jährlich zusammengesetzt über mindestens zehn Jahre.
+- Das S&P-Rating kann die passende Multiple-Spanne wählen. Ob die Aktie am oberen oder unteren Ende liegt, hängt vom allgemeinen Zinsniveau und vom Wachstumspotenzial ab.
+- Hat eine Firma in den letzten zehn Jahren zwischen dem 12- und dem 14-Fachen der Gewinne notiert, wird sie diese Spanne voraussichtlich halten, sofern die Zinsen nicht sehr stark schwanken und Risiko und Wachstum sich nicht radikal ändern.
+- Für den künftigen Aktienkurs zählen die erwarteten künftigen Gewinne, die erwarteten künftigen Dividenden und der erwartete künftige Multiplikator auf den Gewinn je Aktie zum Zeitpunkt des Verkaufs.
+- Für Keystone erwartet der Analyst 2018 ein Gewinnmultiple von 20 bei einer Ausschüttung von etwa 50 Prozent; aus 2,50 Dollar Gewinn je Aktie folgt ein Kurs am Endzeitpunkt von 20 mal 2,50 gleich 50,00 Dollar.
+- Das Verhältnis von Warrantpreis zu Bezugspreis wird als abhängige Größe auf das Verhältnis von Aktienkurs zu Bezugspreis gefittet, in der Form Y gleich a mal X hoch b; das Maximum liegt bei Gleichheit der beiden Verhältnisse, weil der Warrant sonst teurer wäre als die Aktie.
 
 ## Funktionsweise
 
@@ -329,6 +343,9 @@ aktualisiert: 2026-12-11
 - Die NPV passt am ehesten für ein ertragsstarkes Geschäft mit stabilen Cashflows, etwa ein Konsumgüterunternehmen, dessen Liquidationswert viel zu niedrig läge, und für ein Geschäft mit regulierter Rendite auf die Aktiva wie einen Versorger.
 - Die Liquidationsanalyse passt am ehesten für ein unprofitables Geschäft, dessen Aktie deutlich unter dem Buchwert handelt. Ein Closed-End-Fonds oder eine Firma, die nur marktfähige Papiere besitzt, ist nach der Börsenmethode zu bewerten.
 - Aktien sollten nicht aufgrund der Dividendenrendite gekauft werden. Die Kennzahl ist zum Relikt geworden.
+- Tägliche Kursstörungen erzeugen innerhalb eines Jahres weite Multiple-Spannen. Verkauf eine Aktie zwischen 20 und 30 und verdiente sie 2 Dollar, läge das Multiple je nach Kurs zwischen 10 und 15. Eine gute Praxis ist ein normalisierter Kurs aus dem Mittel von Hoch und Tief, hier 25, und das Multiple wird 12 bis 13.
+- Bei einem Wachstumsmuster im Kurs lässt sich für das Multiple der Jahresultimokurs oder sogar das Jahreshoch vertreten.
+- Der Endkurs der Haltedauer wird als Multiple des letzten Jahres mal dem prognostizierten Gewinn je Aktie dieses Jahres angesetzt und in der Bewertung mit (1 plus i) hoch n abgezinst.
 
 ## Risiken und Grenzen
 
@@ -448,6 +465,10 @@ aktualisiert: 2026-12-11
 - Die meisten vergleichbaren Rüstungsfirmen handelten beim Vier- bis Sechsfachen des Gewinns und bei 60 bis 100 Prozent des Buchwerts, historisch erheblich darüber. Alliant Techsystems, ein anderer frischer Rüstungs-Spin-off, handelte beim Zweifachen der geschätzten Gewinne.
 - Esco war weniger profitabel als die meisten anderen Rüstungsfirmen, notierte aber nur beim Dreifachen des Gewinns, wenn Goodwill-Abschreibung und die Sonderbelastung von 7,4 Millionen Dollar ignoriert werden.
 - Esco schien leicht das Doppelte des Preises von 3 Dollar wert: nur das Sechsfache der bereinigten Gewinne, 40 Prozent des Net-Net-Working-Capital und weniger als 25 Prozent des materiellen Buchwerts.
+- CEA notiert am Ende von 2014 bei 138 Dollar auf 6,60 Dollar Gewinn, das Multiple ist 21. Historisch lag es bei 18 bis 22. Ein Industrieunternehmen mit Rating A+ sollte in der Spanne 14 bis 15 liegen, mit Wachstumsperspektive darüber. Für 2019 wird ein Multiple von 20 angesetzt, der Kurs ist 20 mal 9,97 gleich 199,40 Dollar.
+- Einige führende Wachstumsaktien wurden zum 50-Fachen und sogar zum 100-Fachen der laufenden Gewinne gehandelt, weil anhaltendes Gewinnwachstum das künftige Dividendenpotenzial hebt.
+- Für Warrants mit Laufzeiten von sechs Monaten bis einem Jahr wurde Y gleich 0,2753 mal X hoch 1,8545 geschätzt, für unbefristete Warrants Y gleich 0,5509 mal X hoch 1,2155; das Bestimmtheitsmaß übersteigt bei vier von sechs Funktionen 0,94.
+- Im revidierten Keystone-Beispiel gilt 2018 ein Gewinnmultiple von 17 auf einen Gewinn je Aktie von 1,50 Dollar; der angesetzte Kurs ist 17 mal 1,50 gleich 25,50 Dollar, und die Stammaktionäre erzielen dann 1,7 Prozent statt der erwarteten 16 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

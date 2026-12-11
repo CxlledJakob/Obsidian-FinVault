@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Simple Moving Average
@@ -76,6 +76,9 @@ aktualisiert: 2026-11-29
 - Kreuzt in einem Aufwärtstrend der kürzere Durchschnitt über den längeren, gilt der Markt typischerweise als bullisch; kreuzt der kürzere unter den längeren, gilt das Umgekehrte.
 - Eine weitere Methode liest die Richtung beider Durchschnitte: sind beide positiv, ist man long im Trend.
 - Viele Techniker nutzen exponentiell gewichtete Durchschnitte, die aktuelle Tage stärker gewichten, um den Trend schneller zu erfassen.
+- Weit verbreitete Prognosetechniken glätten die Datenreihe. Glätten nimmt die scheinbar zufälligen Schwankungen heraus, macht zugrunde liegende Trends besser quantifizierbar und erlaubt Prognosen über n Perioden.
+- Eindimensionale Glätter sind typischerweise einfache oder exponentielle gleitende Durchschnitte.
+- Eindimensionale Glätter sind typischerweise einfache oder exponentielle gleitende Durchschnitte. Glätten nimmt die scheinbar zufälligen Schwankungen heraus, macht Trends quantifizierbar und erlaubt Prognosen über n Perioden.
 
 ## Funktionsweise
 
@@ -152,6 +155,8 @@ aktualisiert: 2026-11-29
 - Die Hedge Ratio im ungleichen Paar kommt nicht aus diesen 20 Tagen, sondern aus einem Johansen-Fenster von 250 Tagen. Die 20 Tage bleiben für Mittel und Standardabweichung.
 - Beim CL-Kalenderspread werden gleitender Durchschnitt und gleitende Standardabweichung der Rollrendite mit einem Lookback gleich der gerundeten Halbwertszeit berechnet, etwa 36 Tage.
 - Ehlers empfiehlt die Fensterberechnung, weil die schrittweise Berechnung fehlschlägt, wenn die Länge des Durchschnitts über den Datensatz variiert, etwa bei Anpassung an Volatilität oder an eine gemessene Zyklusperiode.
+- Eine Aufgabe verlangt, mit einem 20-Tage-Simple-Moving-Average den Aktienkurs drei Perioden im Voraus für drei frei gewählte börsennotierte Aktien zu prognostizieren.
+- Nach drei Tagen ist der tatsächliche Kurs festzuhalten und daraus MAE, RMSE und MAPE der Prognosen zu berechnen.
 
 ## Regeln und Kriterien
 
@@ -203,6 +208,11 @@ aktualisiert: 2026-11-29
 - Solange der Testdatensatz nur dieses eine Mal benutzt wird, sind die 15 Prozent eine unverzerrte Schätzung der künftigen Leistung der Regel und nichts weiter als gewöhnliche Parameteroptimierung.
 - Die einfache Regel aus zwei gleitenden Durchschnitten verdiente 30 Prozent in den Trainingsdaten und 15 Prozent im Testset.
 - Die Vier-Parameter-Regel mit kurzer und langer Durchschnittsspanne sowie rsi_max und rsi_min verdiente 50 Prozent im Training und 20 Prozent im Test.
+- Die Umsätze von Solid Cyrogenics von Dezember 1988 bis Dezember 2010 werden mit einem dreijährigen Simple Moving Average der Umsätze überlagert. Der Durchschnitt glättet die Umsatzzahlen.
+- Wegen der Trendumkehren von 2000 bis 2005 und zurück ist eine Niveauprognose von 2,133 Milliarden Dollar auf Basis des geglätteten Durchschnitts als Zweijahresprognose am sinnvollsten.
+- Die SMA(3)-Prognose bleibt 2011 und 2012 bei 2,133 Milliarden Dollar. Gegen die Ist-Umsätze von 2,316 und 2,410 Milliarden Dollar ergeben sich MAE 230, RMSE 235 und MAPE 0,097.
+- Über 2011 bis 2014 bleibt die SMA(3)-Prognose bei 2,133 Milliarden Dollar. MAE ist 435, RMSE 507 und MAPE 0,161.
+- Über diesen Vierjahreszeitraum lagen die naiven und die SMA-Prognosen bei etwa 16 Prozent Prognosefehler, die stochastischen Fehler bei etwa 6 bis 7 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

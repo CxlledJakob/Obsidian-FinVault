@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Quick Ratio
@@ -27,6 +27,12 @@ aktualisiert: 2026-11-29
 - Die Cash Ratio ist enger und enthält nur Kasse und kurzfristige Anlagen. Die Current Ratio nimmt das gesamte Umlaufvermögen, einschließlich Vorräten und Rechnungsabgrenzung.
 - Die unterschiedlichen Zähler zeigen unterschiedliche Cash-Fälligkeiten.
 - Der Index führt die Acid test ratio auf Seite 685.
+- Die Quick Ratio, auch Acid Test, misst die Fähigkeit, kurzfristige Schulden mit den liquideren Teilen des Umlaufvermögens zu decken: (Kasse plus kurzfristige Wertpapiere plus Forderungen) geteilt durch die kurzfristigen Verbindlichkeiten.
+- Bei American Funeral Supplies beträgt die Quick Ratio 2013 1,94, aus (951 plus 239 plus 630) geteilt durch 936 Millionen Dollar. Die Reihe lautet 0,45 (2010), 0,74 (2011), 1,25 (2012) und 1,94 (2013).
+- Bei AFS sind Current Ratio, Cash Ratio und Quick Ratio über vier Jahre deutlich positiver geworden.
+- Die Quick Ratio von American Funeral Supplies stieg 2010 bis 2013 von 0,45 über 0,74 und 1,25 auf 1,94.
+- Die Cash Ratio stieg parallel von 0,32 über 0,52 und 0,83 auf 1,27.
+- Current Ratio, Cash Ratio und Quick Ratio wurden sämtlich deutlich positiver, die Kasse verbesserte sich stark, und die Notes payable wurden vollständig getilgt.
 
 ## Funktionsweise
 

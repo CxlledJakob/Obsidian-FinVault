@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Cash Ratio
@@ -27,6 +27,11 @@ aktualisiert: 2026-11-29
 - Die Quick Ratio ist weiter und nimmt Forderungen hinzu. Die Current Ratio nimmt das gesamte Umlaufvermögen.
 - Kurzfristige Liquiditätskennzahlen interessieren Lieferanten, Halter kurzfristiger Papiere und langfristige Gläubiger, deren Schuld bald fällig wird. Übersteht die Firma die kurze Frist nicht, gibt es keine lange Frist.
 - Der Index führt die Cash Ratio auf Seite 685.
+- Die Cash Ratio misst die Fähigkeit, kurzfristige Schulden mit der vorhandenen Kasse und kurzfristigen Wertpapieren zu decken: (Kasse plus kurzfristige Wertpapiere) geteilt durch die kurzfristigen Verbindlichkeiten.
+- Bei American Funeral Supplies beträgt die Cash Ratio 2013 1,27. In den Zähler gehen die Kasse von 951 Millionen Dollar und die Note Receivable von 239 Millionen; in den Vorjahren erschiene nur die Kasse. Die Reihe lautet 0,32 (2010), 0,52 (2011), 0,83 (2012) und 1,27 (2013).
+- Eine Firma kann technisch insolvent sein, obwohl die Gesamtaktiva die Gesamtverbindlichkeiten übersteigen. Verpflichtungen von den Löhnen bis zu den langfristigen Gläubigern hängen an der Kasse und nicht an einem positiven Nettovermögen.
+- Geht der Firma die Kasse aus, kann sie zu suboptimalen Entscheidungen in operativen und finanziellen Fragen gezwungen werden. Sind Kasse, Forderungen und in manchen Fällen Vorräte niedrig gegenüber bald fälligen Verbindlichkeiten, kann schon die Zinszahlung an die Gläubiger gefährdet sein.
+- Bei AFS hat sich die Kassenposition über vier Jahre stark verbessert, und die Note Payables sind vollständig getilgt. Current Ratio, Cash Ratio und Quick Ratio sind deutlich positiver geworden.
 
 ## Funktionsweise
 

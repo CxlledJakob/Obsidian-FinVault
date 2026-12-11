@@ -274,6 +274,9 @@ aktualisiert: 2026-12-11
 - In den meisten Fällen ist der Cashflow der passende Bewertungsmaßstab. Bei Banken und Sparinstituten darf der Gewinn ersatzweise dienen, weil er den Cashflow nähert.
 - Eine hohe Dividende strauchelnder Firmen ist oft eine Rückzahlung von Kapital und damit eine Liquidation des Geschäfts, keine Rendite auf das eingesetzte Kapital.
 - Im Sample-3-Core-Real-Estate-Composite beruhen die internen und die externen Immobilienbewertungen vor allem darauf, Marktdiskontsätze auf künftige Projektionen der Free Cashflows anzuwenden. Free Cashflows sind dort ungehebelte Cashflows, ergänzt um kapitalisierte Terminal Values über die erwartete Haltedauer jeder Immobilie.
+- Beim Kauf eines abschreibbaren Vermögenswerts mit endlicher Lebensdauer wird die Abschreibung zum Jahresüberschuss addiert, um den Free Cashflow zu erhalten.
+- Bei einer Übernahme wird die Abschreibung ebenfalls addiert, die Investitionsausgaben, die das Geschäft am Laufen halten, werden aber abgezogen.
+- Im stationären Zustand ohne Wachstum heben sich Abschreibung und Investitionsausgaben auf, sodass der Free Cashflow dem Jahresüberschuss entspricht.
 
 ## Funktionsweise
 
@@ -503,6 +506,9 @@ aktualisiert: 2026-12-11
 - Die Abschreibung hatte den Investitionsausgaben zuletzt ungefähr entsprochen. Diese Fortschreibung war konservativ. Working Capital in unprofitablen Verträgen würde irgendwann frei, der Zeitpunkt war unsicher.
 - Eine Angleichung der aufgeblähten Working-Capital-zu-Umsatz-Quote an vergleichbare Rüstungselektronikfirmen hätte rund 80 Millionen Dollar zusätzliches Cash freigesetzt. Klarman projizierte daraus keinen Free Cashflow, um konservativ zu bleiben.
 - Das neue Management wollte den Cashflow maximieren und nicht den Umsatz. Neue Verträge sollten nach risikoarmer Profitabilität angenommen werden, nicht nach Prestige oder dem Wunsch nach Umsatzwachstum.
+- FFS hat etwa 600 Millionen Dollar Umsatz, 360 Millionen Herstellungskosten und 90 Millionen Verwaltungskosten, also 150 Millionen operativen Gewinn. Bei 44 Prozent Steuer bleiben 84 Millionen Dollar Jahresüberschuss, und das ist hier zugleich der jährliche Free Cashflow.
+- Synergien von 15 Millionen Dollar nach Steuern, aus Verwaltung, Gehältern, wegfallenden Kosten der Altgesellschafter, Einkauf und zusammengelegtem Vertrieb, heben den Free Cashflow auf 99 Millionen Dollar je Jahr.
+- Dieser Free Cashflow, diskontiert mit dem WACC von 9 Prozent, hat einen Barwert von 1,1 Milliarden Dollar. Der Zuschussgewinn der Übernahme wird im Text mit 88 Millionen Dollar angesetzt.
 
 ## Unterschiedliche Quellenpositionen
 

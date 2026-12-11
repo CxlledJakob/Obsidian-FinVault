@@ -358,6 +358,35 @@ aktualisiert: 2026-12-11
 - R², der Determinationskoeffizient, ist das Quadrat der Korrelation und gleich systematische Varianz geteilt durch Gesamtvarianz.
 - Der Tracking Error ist σP mal der Wurzel aus (1 minus Korrelation zum Quadrat). Steigt die Variabilität, steigt der Tracking Error.
 - Bei zukunftsgerichteten Risikomaßen müssen Firmen breit beschreiben, mit welchen Methoden sie die Korrelation von Einzeltiteln, Sektoren oder Märkten untereinander schätzen.
+- Hohe und statistisch signifikante R²-Werte lassen sich erzeugen, indem man beliebige zwei oder mehr Variablen korreliert.
+- Eine Umsatzprognose, die auf den Mondphasen beruht, wäre kaum zu verteidigen. Selbst wenn hoher Umsatz und Vollmond einen sehr guten, statistisch signifikanten Fit hätten, fehlte eine ökonomische Erklärung.
+- Auf jeder Stufe der Prognose muss der Analyst unabhängige Variablen wählen, die a priori als Bestimmungsgrößen sinnvoll sind.
+- Für den Diversifikationsnutzen einer Fusion muss der Korrelationskoeffizient der Gewinne unter plus 1 liegen, und je näher an minus 1, desto besser. Dann ist die Gewinnverteilung der neuen Firma weniger gestreut.
+- Bei vollkommen positiver Gewinnkorrelation von plus 1 zwischen MTV und Stagnant und rationalem Markt, der den Kurs nicht anhebt, fällt das Multiple von 40 auf 34, weil 240 geteilt durch 7,04 gleich 34 ist. Das ist rational, weil die fusionierte Firma riskanter ist und das operative Gewinnwachstum sinkt.
+- Läuft eine Firma in den frühen Jahren der Haltedauer schlecht, läuft sie in der Regel auch danach schlecht. Die späteren Dividendenverteilungen hängen dann von den früheren Ergebnissen ab.
+- Die Gewinnverteilung des Endjahres ist fast immer mit der Dividendenverteilung desselben Jahres korreliert, und das Multiple des Endjahres wird höchstwahrscheinlich von der früheren Gewinn- und Dividendenentwicklung beeinflusst.
+- Die Annahme, das Kurs-Gewinn-Verhältnis sei von dem prognostizierten Gewinn je Aktie unabhängig, muss nicht gelten. Wo es passt, sind bedingte Wahrscheinlichkeiten zu bilden.
+- In der Wirklichkeit ist es ungewöhnlich, dass die Rückflüsse entweder vollkommen korreliert oder unabhängig sind.
+- Bei vollkommen korrelierten Rückflüssen wird jede Abweichung vom Mittelwert eines Stroms in einer Periode in allen anderen Perioden genau entsprechend gespiegelt.
+- In der Wirklichkeit ist es ungewöhnlich, dass die Renditen entweder vollkommen korreliert oder unabhängig sind. Wahrscheinlicher ist eine Mischung, in der Teile des Rückflusses unabhängig und andere Teile vollkommen korreliert sind.
+- Ist der Dividendenstrom vollkommen korreliert, bedeutet eine schlechte Entwicklung in Periode 1, die eine Dividende unter dem Erwartungswert erzeugt, auch eine schlechte Entwicklung in den Perioden 2 und 3.
+- Weil der Kurs in Periode 3 von den Dividenden nach Periode 3 abhängt und diese von der früheren schlechten Entwicklung beeinflusst werden, ist mindestens ein Teil der Kursschwankung vollkommen mit den Schwankungen des Dividendenstroms korreliert. Andere Faktoren wie das allgemeine Zinsniveau oder bloße Zufallsereignisse machen einen weiteren Teil unabhängig.
+- Sind zwei Variable miteinander vollkommen positiv oder negativ korreliert, lassen sie sich in der Simulation als eine Variable zusammenfassen. Dasselbe Ergebnis entsteht, wenn in jedem Durchgang für beide Verteilungen dieselbe Zufallszahl verwendet wird.
+- Übernimmt eine Firma andere Firmen, deren Gewinne nicht sehr eng korrelieren, mit einem Korrelationskoeffizienten kleiner als plus 1 und je näher an minus 1 desto besser, soll die Wahrscheinlichkeitsverteilung der Gewinne der neuen Firma weniger Streuung zeigen und weniger riskant sein.
+- Die Kovarianz der Renditen zweier Titel ist Cij gleich rij mal σi mal σj. rij ist der Korrelationskoeffizient. Die Standardabweichung des Portfolios ist die Wurzel der Doppelsumme von αi mal αj mal σi mal σj mal rij. Ist i gleich j, dann ist rij gleich 1, und Cij ist die Varianz.
+- Der Korrelationskoeffizient lässt sich als Erwartungswert von (I minus µi) mal (J minus µj), geteilt durch σi mal σj, schreiben. Damit ist Cij gleich diesem Erwartungswert oder gleich dem Erwartungswert von I mal J minus µi mal µj.
+- Bei zwei Titeln mit erwarteten Renditen von 10 und 20 Prozent und Standardabweichungen von 3 und 7 Prozent gilt: Bei rij gleich plus 1 ist die Portfolio-Standardabweichung α1 mal σ1 plus α2 mal σ2, es gibt keine Diversifikationsgewinne. Bei rij gleich minus 1 ist sie der Betrag von α1 mal σ1 minus α2 mal σ2, und sie ist null bei α1 gleich σ2 geteilt durch (σ1 plus σ2). Bei rij gleich 0 ist sie die Wurzel aus α1 zum Quadrat mal σ1 zum Quadrat plus α2 zum Quadrat mal σ2 zum Quadrat, und das Minimum liegt bei 11,55 Prozent erwarteter Rendite.
+- Bei normalverteilten Renditen ist eine Korrelation von null dasselbe wie statistische Unabhängigkeit, also die bedingte Wahrscheinlichkeit von I gegeben J gleich der Wahrscheinlichkeit von I.
+- Das Gewicht am Punkt minimaler Standardabweichung im Zwei-Titel-Fall folgt aus dσ geteilt durch dα1 gleich 0 und lautet α′ gleich (σ2 zum Quadrat minus σ1 mal σ2 mal r12) geteilt durch (σ1 zum Quadrat plus σ2 zum Quadrat minus 2 mal σ1 mal σ2 mal r12).
+- Im Sharpe-Modell ist der Fehlerterm eines Titels unkorreliert mit der Indexrendite, unkorreliert mit sich selbst über die Zeit und unkorreliert mit dem Fehlerterm jedes anderen Titels. Die Korrelation der Titel läuft nur über den gemeinsamen Index.
+- Die Kovarianz der Renditen zwischen Wertpapier i und dem Markt ist CiM gleich σi mal σM mal riM, wobei riM die Korrelation der Wertpapierrendite mit der Marktrendite ist.
+- Ein Teil des Einzelrisikos wird durch Diversifikation beseitigt, sofern nicht alle Wertpapiere vollkommen positiv korreliert sind. Nur für den dann noch getragenen Teil soll die Rendite eine Risikoprämie enthalten.
+- Umgestellt gilt Cov(X, Y) = ρxy σx σy. Die Stichprobenkorrelation ist rxy = Sxy / (Sx Sy), mit SXY = 1/(n−1) mal Summe (Xi − X quer)(Yi − Y quer).
+- Aus der Regression ist ry·x = Wurzel aus (1 minus s²y·x / s²y). Das Quadrat r² ist das Bestimmtheitsmaß, der Anteil der durch die lineare Regression erklärten Variation, und liegt zwischen 0 und 1.
+- Bei perfekter Korrelation ist der Standardfehler der Schätzung null und r² = 1. Sind die Variablen völlig unkorreliert, ist s²y·x = s²y und r² = 0.
+- R² misst Kovariation, nicht Kausalität. Hohe R² können bei sehr kleinem n entstehen, einfach weil zu wenige Beobachtungen die Streuung zeigen.
+- Zwei Zufallsvariablen sind genau dann unabhängig, wenn P(X, Y) = P(X) mal P(Y).
+- Die Steigung der Kleinste-Quadrate-Geraden ist b = rxy mal (sy / sx).
 
 ## Funktionsweise
 
@@ -403,6 +432,8 @@ aktualisiert: 2026-12-11
 - Ideal ist eine hohe Korrelation bei ähnlichem wirtschaftlichem Umfeld und möglichst wenigen Variablen. Rund 80 Prozent Korrelation, wenn beide Phasen Erholungen waren, ist aussagekräftiger als ein Vergleich bei unterschiedlicher Preisbewegung und unterschiedlichem Klima.
 - Die Länge der Vergleichsphase heißt Analog-Periode.
 - Die Varianz des kombinierten Firmenwerts nach einer Fusion ist w1 zum Quadrat mal σ1 zum Quadrat plus w2 zum Quadrat mal σ2 zum Quadrat plus 2 mal w1 mal w2 mal ρ12 mal σ1 mal σ2.
+- Multiple Regression und Korrelationsanalyse erlauben, Werte für eine weit größere Zahl von Variablen genauer festzulegen als die naiven Methoden.
+- Um die tragenden unabhängigen Variablen zu finden, probiert der Analyst Kombinationen und prüft die Koeffizienten der partiellen Bestimmung, das R² und die statistische Signifikanz der Ergebnisse.
 
 ## Voraussetzungen
 
@@ -447,6 +478,8 @@ aktualisiert: 2026-12-11
 - Korrelationen zwischen den Inputs lassen sich in der Simulation nur nutzen, wenn sie stabil und prognostizierbar bleiben. Ändern sie sich über die Zeit, wird die Modellierung deutlich schwieriger.
 - Korrelierte Risiken, die gleichzeitig wirken, sind im Entscheidungsbaum schwer abzubilden. Die Szenarioanalyse bündelt sie subjektiv: das Hochzinsszenario enthält zugleich langsameres Wirtschaftswachstum, das Niedrigzinsszenario höheres Wachstum.
 - Die Aktie mit der höheren Varianz der simulierten Werte kann mit den übrigen Anlagen eines diversifizierten Portfolios unkorreliert sein und kaum marginales Risiko beitragen. Sie nur wegen dieser Varianz abzulehnen, führt den Portfoliomanager in die Irre.
+- Als Erweiterung lässt sich argumentieren, dass die Wachstumsraten einer Firma korreliert sind: Rückgänge des Wachstums werden tendenziell von weiteren Rückgängen begleitet, und umgekehrt.
+- Hohe und statistisch signifikante R²-Werte lassen sich erzeugen, indem beliebige Variablen korreliert werden. Eine Umsatzprognose aus den Mondphasen bliebe ohne ökonomische Erklärung dennoch kaum zu verteidigen, selbst bei sehr gutem Fit.
 
 ## Beispiele
 
@@ -518,6 +551,12 @@ aktualisiert: 2026-12-11
 - In der McCaw-Aufgabe beträgt die Korrelation zwischen Aktien- und Anleihepreisen 0,5, die annualisierte Standardabweichung des Aktienkurses 35 Prozent und die der gehandelten Anleihen 15 Prozent, bei einer durchschnittlichen Schuldenquote von 60 Prozent über die letzten Jahre.
 - In der Aufgabe mit Lebensmittelverarbeitung und Autoreparatur beträgt die Korrelation zwischen den Geschäften 0,5. Die Standardabweichung des Firmenwerts liegt bei 25 Prozent in der Lebensmittelverarbeitung und bei 40 Prozent in der Autoreparatur.
 - Im Standardbeispiel ist die Korrelation 0,97, bei Kovarianz 14,1 sowie monatlichen Standardabweichungen 3,87 Prozent und 3,76 Prozent.
+- Zwischen dem Umsatz von Peason-Jackson und der Zahl der beschäftigten Verkäufer N besteht eine hohe Korrelation. Die angepasste Gleichung lautet Sp gleich minus 50,6 plus 0,18 mal Si plus 0,03 mal N, mit Sp in Millionen.
+- Bei einem Branchenumsatz Si von 367,1 und N gleich 1280 ergibt die Gleichung Sp gleich 53,878, also 53.878.000 Dollar.
+- Im Beispiel lassen sich etwa 80 Prozent der Kursschwankung in Periode 3 auf das Risiko des Dividendenstroms zurückführen und 20 Prozent auf andere, unabhängige Faktoren.
+- Die beiden Seiten derselben Münze sind perfekt negativ korreliert. Deshalb verschwindet bei einer Wette mit Quote 1 gegen 2 das Risiko, wenn der Einsatz je zur Hälfte auf Kopf und auf Zahl liegt, während der Erwartungswert 0,50 Dollar bleibt. Die ungeteilte Wette hat eine Standardabweichung von 1,50 Dollar bei 1 gegen 2 und von 150.000 Dollar bei 100.000 gegen 200.000.
+- Im Beispiel der Aktien X und Y ist die Korrelation 1.500.000 / (3.000 mal 500) = 1,00. Werden nur je zwei Werte verwendet, erzwingt der Freiheitsgradverlust einen Korrelationskoeffizienten von eins.
+- Im Mehrfachregressionsbeispiel stehen unter den unabhängigen Variablen die partiellen Bestimmtheitsmaße 0,82, 0,91 und 0,41, und R² = 0,86. 82 Prozent der Variation von Y, die nicht mit X2 oder X3 zusammenhängt, hängen zusätzlich mit X1 zusammen.
 
 ## Unterschiedliche Quellenpositionen
 

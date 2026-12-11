@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Earnings Yield
@@ -80,6 +80,13 @@ aktualisiert: 2026-11-29
 - Jeder zusätzliche Prozentpunkt im T-Bond-Satz erhöht die Gewinnrendite um 0,6869 Prozentpunkte. Jeder zusätzliche Prozentpunkt Abstand zwischen T-Bond- und T-Bill-Satz senkt die Gewinnrendite um 0,3655 Prozentpunkte.
 - Flachere oder negativ geneigte Zinskurven gehen mit niedrigeren Kurs-Gewinn-Verhältnissen einher, nach oben geneigte mit höheren. Die Steigung der Zinskurve war in den USA ein Frühindikator des Wirtschaftswachstums, stärkere Aufwärtsneigung mit höherem Wachstum.
 - Anfang 2011, T-Bill-Satz 0,13 Prozent und T-Bond-Satz 3,29 Prozent, setzt Damodaran EP gleich 0,026 plus 0,6869 mal 0,0329 minus 0,3655 mal 0,0013 gleich 0,0481 und das zugehörige Kurs-Gewinn-Verhältnis gleich 1 geteilt durch 0,0481 gleich 20,77. Der S&P 500 handelte Anfang 2011 zum 15-Fachen der Gewinne, nach dieser Rechnung war der Markt unterbewertet.
+- Die Earnings Yield dieser Systematik ist der Gewinn je Stammaktie geteilt durch den Marktpreis der Stammaktie, mal 100 Prozent.
+- Die Kurs- und Renditekennzahlen der Gruppe VIII sind die wichtigste einzelne Gruppe. Sie liefern die prozentualen Einkommensrenditen für Anleihegläubiger, Vorzugsaktionäre und Stammaktionäre und tragen die Auswahl des optimalen Wertpapierportfolios.
+- Research-Analysten setzen für vergangene Jahre typischerweise den Durchschnitt aus Höchst- und Tiefstkurs an und für die Gegenwart den aktuellen Kurs. Von den fünf Rendite- und Kurskennzahlen sind bei American Funeral Supplies nur drei anwendbar, weil weder Anleihen noch Vorzugsaktien ausstehen.
+- Die Earnings Yield von AFS, Gewinn je Aktie geteilt durch den Durchschnitt aus Hoch und Tief, beträgt 2013 11,9 Prozent, aus 8,57 geteilt durch 72,06 Dollar. Die Reihe auf den Jahresdurchschnitten lautet 15,7 Prozent (2010), 12,9 Prozent (2011), 15,8 Prozent (2012) und 11,9 Prozent (2013).
+- Die Durchschnittskurse von AFS, jeweils aus Hoch und Tief, lauten 37,83, 46,46, 55,42 und 72,06 Dollar je Aktie für 2010 bis 2013. Die Höchstkurse sind 47,86, 56,86, 65,62 und 92,03, die Tiefstkurse 27,80, 36,06, 45,22 und 52,09 Dollar.
+- Zahlt eine Firma mit konstantem Gewinnstrom den gesamten Gewinn als Dividende aus, ist die Gewinnrendite E/P0 gleich der erwarteten Rendite, und das Kurs-Gewinn-Verhältnis ist ihr Kehrwert.
+- Werden nicht alle Gewinne ausgeschüttet und wachsen die Gewinne, können Kurs-Gewinn-Verhältnis und erwartete Rendite auseinanderfallen. Es bleibt eine grobe allgemeine Beziehung.
 
 ## Funktionsweise
 
@@ -115,6 +122,7 @@ aktualisiert: 2026-11-29
 - In der Pharmakosimulation beträgt das E/P bei sofortiger Aufwandserfassung der Forschung im Jahr 14 minus 0,043, im Jahr 20 0,016, im Jahr 26 0,098 und im Jahr 32 0,096.
 - Bei Vollkostenaktivierung lauten die E/P-Verhältnisse minus 0,012, 0,029, 0,101 und 0,097; bei Successful Efforts minus 0,035, 0,018, 0,098 und 0,096.
 - Die Preise in diesen E/P- und Kurs-Buchwert-Verhältnissen sind innere Werte aus der Prognose der Cashflows der Simulation.
+- Die laufende Dividendenrendite von CEA am Ende von 2014 beträgt 5,35 geteilt durch 138 gleich 3,9 Prozent. Der Gewinn je Aktie ist 6,60 Dollar, die Dividende 5,35 Dollar, gerechnet als 6,60 minus 1,25.
 
 ## Unterschiedliche Quellenpositionen
 

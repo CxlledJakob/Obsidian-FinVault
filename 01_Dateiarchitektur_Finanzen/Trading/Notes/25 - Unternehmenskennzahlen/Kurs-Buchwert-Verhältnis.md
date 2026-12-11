@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Kurs-Buchwert-Verhältnis
@@ -316,6 +316,14 @@ aktualisiert: 2026-12-01
 - Viele Thrifts sind weniger wert als der ausgewiesene Buchwert, und manche sind insolvent.
 - Der Buchwert ist bei Thrifts gewöhnlich eine niedrige Schätzung des Private-Market-Werts; die meisten Übernahmen erfolgen mit Aufschlag auf den Buchwert.
 - Neue Conversion-Aktien wurden häufig mit spürbarem Abschlag auf die Multiples anderer börsennotierter Thrifts ausgegeben.
+- Manche Nichtfinanzfirmen haben Buchwerte, die über dem Marktpreis der Aktien liegen. Solche Firmen bieten selten gute Anlagerenditen, weil ihre Aktiva im Allgemeinen viel weniger wert sind als die ausgewiesenen Buchwerte.
+- Die Marktwerte der Aktiva können zu den Buchwerten in keiner Beziehung stehen. Preisniveauänderungen, Abweichungen von den Abschreibungsschätzungen und der niedrigere Wert aus Anschaffungskosten und Markt machen die Bilanz unzuverlässig als Aussage über den Unternehmenswert.
+- Der Nennwert hat für den Kurs absolut keine Bedeutung, außer wenn eine Firma Aktien unter ihrem Nennwert ausgibt. Viele Gesellschaften setzen ihren Aktien gar keinen Nennwert mehr zu.
+- Manche Nichtfinanzunternehmen haben Buchwerte über dem Marktpreis der Aktien und bieten selten gute Anlagerenditen, weil ihre Assets im Allgemeinen viel weniger wert sind als die ausgewiesenen Buchwerte.
+- Amerikanische Eisenbahnen notierten historisch mit großen Abschlägen zum Buchwert, weil die Ertragskraft ihrer Assets niedrig war und Umwandlung in profitablere Assets oder Liquidation wegen regulatorischer Schranken sehr unwahrscheinlich war.
+- Nach Konsolidierung auf wenige große Bahnen und weitgehender Deregulierung wurden die Bahnen sehr profitabel; besonders Union Pacific und BNSF haben ausgezeichnete Renditen erzeugt, und Warren Buffetts Berkshire Hathaway kaufte die BNSF, weil ihre Assetwerte in erhebliche Ertragskraft umgewandelt worden waren.
+- Fertigungsunternehmen mit erheblichen Assets, die wenig Cashflow erzeugen, können diese Assets häufig nur zu Notpreisen liquidieren, sodass diese Assetwerte praktisch keine reale Bedeutung haben.
+- Die Marktwerte der Assets können wegen Preisniveauänderungen, abweichender Abschreibungsschätzungen und der Bewertung zum niedrigeren von Kosten oder Markt nichts mit den Buchwerten zu tun haben.
 
 ## Funktionsweise
 
@@ -415,6 +423,11 @@ aktualisiert: 2026-12-01
 - Mehrere große Halter von Becor-Aktien erhöhten die Wahrscheinlichkeit, dass der innere Wert in irgendeiner Form realisiert würde.
 - Jamaica Savings Bank wurde zu nur 47 Prozent des Buchwerts angeboten, die Aktie lag deutlich unter dem materiellen Buchwert; der Pro-forma-Buchwert betrug 21,12 Dollar je Aktie und wäre nach einem Rückkauf zu zwei Dritteln des Buchwerts auf 25,00 Dollar gestiegen, ein Plus von 18 Prozent. Die materielle Kapitalquote vor der Conversion lag bei 13,5 Prozent.
 - InterTAN hatte einen Buchwert von etwa 15 Dollar und ein Net-Net-Working-Capital nach allen Schulden von rund 11 Dollar je Aktie und handelte bei 11 Dollar.
+- Amerikanische Eisenbahnen notierten historisch mit großen Abschlägen zum Buchwert, weil die Ertragskraft der Aktiva niedrig war und Regulierung eine Umwandlung in rentablere Aktiva oder eine Liquidation sehr unwahrscheinlich machte. Nach Konsolidierung und Deregulierung wurden die überlebenden Bahnen, vor allem Union Pacific und BNSF, sehr rentabel für die Anleger.
+- Berkshire Hathaway kaufte BNSF, weil deren Vermögenswerte in erhebliche Ertragskraft umgewandelt worden waren.
+- Leafy hat einen Buchwert von 5 Dollar je Aktie und einen Kurs von 3 Dollar, dazu einen Netto-Kassewert von 1,50 Dollar je Aktie, definiert als Kasse minus alle Verbindlichkeiten.
+- Bei Aktiendividenden unter 20 bis 25 Prozent wird der Marktpreis und nicht der Buchwert für die Umgliederung verwendet. Eine Dividende von 10 Prozent bei 1 Million Aktien und einem Kurs von 150 Dollar überträgt 0,10 mal 150 Millionen gleich 15 Millionen Dollar aus den Gewinnrücklagen in das dauerhafte Kapital. Das Eigenkapital bleibt 100 Millionen Dollar.
+- Nach dieser Umbuchung stehen 1,1 Millionen Aktien zu 10 Dollar Nennwert, 11 Millionen Dollar Grundkapital, 34 Millionen Dollar über Nennwert und 55 Millionen Dollar Gewinnrücklagen. Ein Split 3 zu 1 senkt den Nennwert auf 3,33 Dollar und ein Drittel, macht 3 Millionen Aktien und lässt Grundkapital, Über-Nennwert-Konto und Gewinnrücklagen in der Summe unverändert bei 100 Millionen Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

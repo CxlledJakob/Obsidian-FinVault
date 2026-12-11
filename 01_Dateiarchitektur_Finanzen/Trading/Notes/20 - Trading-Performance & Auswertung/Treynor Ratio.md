@@ -30,6 +30,9 @@ aktualisiert: 2026-12-11
 
 ## Funktionsweise
 
+- Treynors Maß ist (µi minus reiner Zins) geteilt durch bi. Die Linie im (Beta, Rendite)-Raum, reiner Zins plus (µi minus reiner Zins) geteilt durch bi, wird als charakteristische Linie des Wertpapiers oder Portfolios i bezeichnet. Siehe Treynor (1965) und Treynor und Mazuy (1966).
+- Die Methode ähnelt der von Sharpe, nutzt aber die Security Market Line statt der Capital Market Line und kann deshalb einzelne Wertpapierpositionen ebenso bewerten wie Portfolios.
+- Die Treynor Ratio misst die Überschussrendite je Einheit systematischen Risikos. Die Sharpe Ratio misst sie je Einheit Gesamtrisiko, der Standardabweichung.
 
 ## Voraussetzungen
 
@@ -44,9 +47,12 @@ aktualisiert: 2026-12-11
 
 - Die Treynor Ratio ist durch MBA-Lehrpläne sehr bekannt und wird seltener genutzt, weil sie das spezifische Risiko ausblendet.
 - Sharpe bevorzugte die Treynor Ratio, weil er den Mehrwert unvollständiger Diversifikation für vorübergehend hielt. Der Performance-Analyst kann spezifisches Risiko bei historischen Renditen nicht ignorieren.
+- Die Genauigkeit der Rangfolge hängt teilweise von der in der Security Market Line enthaltenen Annahme ab, der bewertete Fonds wäre in einem ansonsten vollkommen diversifizierten Portfolio gehalten worden.
+- Wie Sharpe- und Jensen-Maß ist das Treynor-Maß gegen Portfolios mit hohem Risiko verzerrt, weil es die Ungleichheit von Aufnahme- und Anlagezins und die resultierende Nichtlinearität von Security Market Line und Capital Market Line nicht anerkennt.
 
 ## Beispiele
 
+- In der charakteristischen Linie lässt sich die relative Performance der Portfolios J und K erst beurteilen, nachdem diese Linien eingezeichnet sind. Die Richtung zunehmender Wünschbarkeit folgt der größeren Steigung.
 
 ## Unterschiedliche Quellenpositionen
 

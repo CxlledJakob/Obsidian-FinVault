@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # EBIT-Marge
@@ -134,6 +134,24 @@ aktualisiert: 2026-11-29
 - Bei Preiserhöhungen steigt die operative Marge und das Umsatzwachstum fällt. Porter unterscheidet den Volumenführer, der die Preise senkt und auf Ausgleich durch mehr Umsatz hofft und dafür einen Kostenvorteil braucht, damit Preiskriege nicht alle Firmen schlechter stellen, und den Preisführer, der die Preise erhöht und hofft, der Mengeneffekt sei kleiner als der Margengewinn. Wie stark das Umsatzwachstum fällt, hängt von der Preiselastizität und der Wettbewerbsintensität ab. Der Nettoeffekt bestimmt den Wert.
 - Setzt man im Best Case Umsatzwachstum und operative Marge gleichzeitig auf das höchstmögliche Niveau und den Diskontsatz auf das niedrigste, kann das unzulässig sein. Hohes Umsatzwachstum kann niedrigere Preise und damit niedrigere Margen verlangen.
 - Der realistischere Best Case wählt die zulässige Kombination aus Wachstum und Marge, die den höchsten Wert ergibt. Das ist aufwendiger.
+- Die Operating-Income-Quote ist der operative Gewinn vor Zinsen und Steuern je Umsatzdollar: (Nettoumsatz minus Umsatzkosten minus Vertriebs- und Verwaltungskosten) geteilt durch den Nettoumsatz.
+- Die EBIT-Quote ist der Gewinn vor Zinsen und Steuern je Umsatzdollar: (Nettoumsatz minus Umsatzkosten minus Vertriebs- und Verwaltungskosten plus nichtoperatives Ergebnis) geteilt durch den Nettoumsatz.
+- Bei AFS wird die Rückstellung für Abschreibung immaterieller Werte den Vertriebs- und Verwaltungskosten zugerechnet, sodass die operative Gewinnquote der operative Gewinn geteilt durch den Nettoumsatz ist. Die EBIT-Quote addiert das sonstige Ergebnis zum operativen Gewinn.
+- AFS 2013: operative Gewinnquote 1.516 geteilt durch 6.883 Millionen Dollar gleich 0,22. Die EBIT-Quote ist (1.516 plus 14) geteilt durch 6.883 gleich 0,22. Die 14 Millionen sind das sonstige Ergebnis, Zinsertrag 20 minus Zinsaufwand 6. Die operative Reihe lautet 0,20, 0,23, 0,24 und 0,22, die EBIT-Reihe 0,20, 0,20, 0,20 und 0,22 für 2010 bis 2013.
+- Die Ertragskraft der Gesamtinvestition ist EBIT geteilt durch die Gesamtaktiva und zugleich das Produkt aus EBIT-Quote und Total Asset Turnover. Sie nimmt den Leverage-Effekt aus der Relation Nettogewinn zu Gesamtaktiva. Bei AFS 2013 steht im Zähler der Gewinn vor Steuern von 1.530 Millionen, geteilt durch 4.136 gleich 0,37. Die Reihe lautet 0,28, 0,33, 0,43 und 0,37.
+- Die Operating Ratio setzt die operativen Aufwendungen ins Verhältnis zum Nettoumsatz. Bei AFS 2013 einschließlich der Abschreibungsrückstellung: (4.320 plus 874 plus 173) geteilt durch 6.883 gleich 0,78. Die Reihe lautet 0,80, 0,77, 0,76 und 0,78.
+- Die Margen von AFS bleiben recht stabil und sollen mit vergleichbaren Geschäften verglichen werden. Die Kennzahlen der Gruppe II prüfen Kostenkontrolle und den Erhalt der Marge, der nötig ist, um Schulden zu bedienen, Dividenden zu zahlen und Gewinne zu steigern.
+- Die operative Gewinnmarge von American Funeral Supplies betrug 2010 bis 2013 0,20, 0,23, 0,24 und 0,22; die EBIT-Quote in derselben Tabelle 0,20, 0,20, 0,20 und 0,22; die operative Aufwandsquote 0,80, 0,77, 0,76 und 0,78.
+- Die Margen sind ziemlich stabil und mit ähnlichen Geschäften zu vergleichen.
+- Der operative Gewinn in der Gewinnrechnung beträgt 2013 1.516 Millionen Dollar, 2012 1.460 Millionen, 2011 1.085 Millionen und 2010 948 Millionen, bei Umsätzen von 6.883, 5.976, 4.814 und 4.666 Millionen Dollar.
+- Operatives Ergebnis zu Umsatz von American Funeral Supplies betrug 2010 bis 2013 0,20, 0,23, 0,24 und 0,22, im Durchschnitt 0,223; Umsatzkosten zu Umsatz 0,62, 0,60, 0,60 und 0,63, im Durchschnitt 0,613; Vertriebs- und Verwaltungskosten zu Umsatz 0,14, 0,14, 0,13 und 0,13, im Durchschnitt 0,135.
+- Die Projektion setzt eine konservative Umsatzkostenquote von 0,63 an, wegen des Anstiegs 2013, und eine etwas weniger konservative Vertriebs- und Verwaltungsquote von 0,13.
+- Eine Fußnote lässt einen Rückgang der Investition in Patente und Warenzeichen und damit der Amortisation erwarten; das verbessert die operative Gewinnmarge, die für die nächsten fünf Jahre mit 0,25 angesetzt wird.
+- Der projizierte operative Gewinn bei 0,25 Marge beträgt 1.962, 2.236, 2.549, 2.906 und 3.313, parallel zu den Umsätzen 7.846, 8.945, 10.197, 11.625 und 13.253.
+- Die Pro-forma-Quoten EBIT zu Umsatz von CEA für 2015 bis 2019 lauten vor der Korrektur der Fixkosten 0,144, 0,153, 0,165, 0,176 und 0,187 und zeigen einen klaren Aufwärtstrend.
+- Die historischen EBIT-Quoten 2010 bis 2014 liegen bei 0,133, 0,145, 0,159, 0,124 und 0,133: Anstieg bis 2012 und scharfer Rückgang 2013 mit der großen Sachinvestition.
+- Die Margen steigen, solange der Umsatz schneller wächst als die vor allem fixen Kosten, und sie fallen, wenn nach der Investition die Fixkosten steigen.
+- Die sehr guten ersten Ergebnisse der Prognosegleichungen entstehen zum Teil aus hohem operativem und finanziellem Hebel. Ein Umsatzanstieg bei konstanten Fixkosten und Zinsen garantiert kräftige Gewinnverbesserungen, deshalb ist die Annahme konstanter Fixkosten zu revidieren.
 
 ## Funktionsweise
 
@@ -264,6 +282,8 @@ aktualisiert: 2026-11-29
 - Marks and Spencer lag 2000 mit den Nachsteuer-Operativmargen sowohl unter dem eigenen Durchschnitt der vorangegangenen fünf Jahre als auch unter dem Sektordurchschnitt 2000. Der Wert je Aktie reagiert empfindlich auf die operative Marge, und ein Werterhöhungsplan muss die Margenverbesserung ins Zentrum stellen.
 - Für US-Softwarefirmen liegt im Januar 2011 eine Querschnittsverteilung der Vorsteuer-Operativmargen vor. Wer sie in der Simulation direkt verwendet, unterstellt dieselbe zugrunde liegende Margenverteilung für alle Softwarefirmen.
 - Ein Simulationsbeispiel setzt die operativen Margen als Gleichverteilung zwischen 0 und 35 Prozent an.
+- 2014 setzt sich die Gewinnrechnung von CEA aus 120 Millionen Dollar Umsatz, 80 Millionen fixen und 24 Millionen variablen Betriebskosten, 16 Millionen EBIT, 5 Millionen Zinsen, 11 Millionen Ergebnis vor Steuern, 4,40 Millionen Steuern und 6,60 Millionen Jahresüberschuss zusammen.
+- In der revidierten Rechnung betragen die Umsätze 2015 bis 2019 122,00, 123,56, 125,96, 127,62 und 130,52 Millionen Dollar, die fixen Betriebskosten 80, 80, 80, 82,45 und 82,45 Millionen und das EBIT 17,60, 18,85, 20,77, 19,65 und 21,97 Millionen.
 
 ## Unterschiedliche Quellenpositionen
 

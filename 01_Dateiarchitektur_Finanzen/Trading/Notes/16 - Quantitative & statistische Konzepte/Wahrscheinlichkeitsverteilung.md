@@ -481,6 +481,52 @@ aktualisiert: 2026-12-11
 - Ein festes Monatsziel zu erreichen ist eine andere Aufgabe, als jedes Jahr das annualisierte Äquivalent zu erreichen; viele Anleger achten auf monatliche Performance unter dem Ziel.
 - Shortfall Risk, auch Downside Frequency, ist der Anteil der Renditen unter dem Ziel an allen Renditen, nd geteilt durch n.
 - Die Omega Ratio passt implizit an Schiefe und Kurtosis an. Ob positive oder negative Schiefe und ob höhere oder niedrigere Kurtosis gewünscht ist, hängt von der Art der Renditereihe ab.
+- Die parametrische Simulation modelliert die interessierende Größe mit einer statistischen Wahrscheinlichkeitsverteilung, aus der der Prognostiker zieht.
+- Es gibt unendlich viele passende Verteilungen, unterschieden nach Parameterwerten oder nach der Form. Sie können zusammengesetzt sein, zum Beispiel als Frequency-and-Severity-Modelle, und ein Bayes-Ansatz kann angebracht sein.
+- Eine Normalverteilung für das Umsatzwachstum blind festzulegen, kann grob falsch sein.
+- Das Ergebnis der nichtparametrischen Ziehung ist eine vollständige Verteilung der Umsatzniveaus, ohne dass eine Modellverteilung festgelegt oder Parameter geschätzt werden. Daraus wird ein repräsentativer Wert gewählt, gewöhnlich Mittelwert oder Median, bei starker Abweichung der Median.
+- Im Idealfall projiziert der Anleiheanalyst über die gesamte Laufzeit. Aus dieser Prognose kann er jährliche Wahrscheinlichkeitsverteilungen der Zins- und der Tilgungszahlungen aufstellen.
+- Aus dieser Schar von Verteilungen lassen sich Risiko und Rendite des Kaufs des Titels bestimmen.
+- Welche Wahrscheinlichkeit dem Ereignis zukommt, dass der Umsatz 2015 unter 106,25 Millionen Dollar liegt, ist die schwerste und sehr subjektive Frage des Analysten.
+- Abbildung 6.1 zeigt drei hypothetische Renditeverteilungen bis zur Endfälligkeit: Fall A ist die sichere Rendite von US-Staatsanleihen, Fall B eine mäßig riskante und Fall C eine stark riskante Anleihe; B und C sind stark schief.
+- Der Erhalt der Nominalrendite ist bei den riskanten Anleihen in der Regel das beste Ergebnis, Ausfälle ziehen sich nach links; mit kürzerer Haltedauer wird die Verteilung symmetrischer, und bei einem Jahr Haltedauer liegt sie wahrscheinlich nahe an der Normalverteilung.
+- In der Zeichnung liegt die erwartete Rendite der riskanten Anleihen über dem risikolosen Satz.
+- Für die Royal 5s of 2034 hält der Analyst sechs von zehn Chancen für wahrscheinlich, dass die Renditen über den derzeitigen 6,67 Prozent gleichwertiger Papiere liegen, und einen Rückgang um bis zu 167 Basispunkte für möglich.
+- Die Haltedauerverteilung bis 2024 ohne Ausfall ist Wahrscheinlichkeit 0,6 auf 6,25 Prozent, 0,3 auf 7,06 Prozent und 0,1 auf 7,78 Prozent.
+- Mit der Ausfallwahrscheinlichkeit 0,02 im Jahr 10 und 0 in den Jahren 1 bis 9 wird die Verteilung auf (0,6)(0,98) = 0,588 für 6,25 Prozent, (0,3)(0,98) = 0,294 für 7,06 Prozent, (0,1)(0,98) = 0,098 für 7,78 Prozent und 0,020 für 1,60 Prozent verfeinert.
+- Aus der Gewinnprognose, im Idealfall über die ganze Laufzeit der Anleihe, bildet der Analyst jährliche Wahrscheinlichkeitsverteilungen der Zins- und Tilgungszahlungen und bestimmt daraus Risiko und Rendite.
+- Bei Aktien werden Wahrscheinlichkeitsschätzungen an Umsatz, maßgebliche Kosten und vor allem an den Jahresüberschuss gehängt.
+- Die Umsätze der Central Railroad werden als normalverteilt mit einem Standardfehler der Schätzung von 10 Millionen Dollar angesetzt; die Punktprognose in Millionen lautet 2015 106, 2016 108, 2017 114, 2018 105, 2019 118, 2020 126, 2021 131, 2022 117, 2023 109 und 2024 112.
+- Die Ausfallwahrscheinlichkeit der Aufgabe unterstellt unabhängige Jahresumsätze; Abhängigkeit, bei der schwache Jahre noch schwächere ankündigen, wird als mögliche Änderung des Urteils vorgelegt.
+- Der Analyst gibt eine Wahrscheinlichkeitsverteilung des Umsatzes vor, dazu eine bedingte Verteilung der Kosten gegeben jede Umsatzhöhe, und berechnet daraus eine Verteilung von Jahresüberschuss und Dividende.
+- Eine Fusion mit geringer Gewinnkorrelation soll die Wahrscheinlichkeitsverteilung der Gewinne der neuen Firma weniger gestreut machen als die der alten.
+- Sind die einzelnen Renditeverteilungen in der Wirklichkeit abhängig, sind bedingte Wahrscheinlichkeiten zu bilden. Schlechte frühe Jahre setzen sich in der Regel fort, der Endgewinn ist fast immer mit der Dividende desselben Jahres korreliert, und das Endmultiple hängt höchstwahrscheinlich an der früheren Entwicklung.
+- Korrelieren die Gewinne übernommener Firmen mit denen des Käufers mit einem Koeffizienten kleiner als plus 1, und je näher an minus 1 desto besser, soll die Wahrscheinlichkeitsverteilung der Gewinne der neuen Firma weniger Streuung zeigen und damit weniger riskant sein.
+- Sind die Renditen nicht sicher, sondern Wahrscheinlichkeitsverteilungen mit mathematischen Erwartungen von 20 und 10 Prozent unterworfen, nähert das Gesetz der großen Zahlen die tatsächliche Rendite der erwarteten nur an, wenn unendlich viele unabhängige Versuche je einen unendlich kleinen Vermögensanteil binden.
+- Im Petersburger Spiel ist die Wahrscheinlichkeit von Kopf im n-ten Wurf 1 durch 2 hoch n, die Zahlung 2 hoch (n minus 1) Dukaten. Jeder Term trägt einen halben Dukaten zum Erwartungswert bei, und die Summe divergiert.
+- Nach dem Axiom der zusammengesetzten Wahrscheinlichkeiten handelt das Subjekt allein nach den Endergebnissen und ihren Wahrscheinlichkeiten, wenn die Ergebnisse eines riskanten Ereignisses selbst riskante Ereignisse sind. Ist man indifferent zwischen αA und B und ist α das Produkt α1 mal α2, besteht Indifferenz zwischen α1α2A und B.
+- Wird A dem Status quo vorgezogen und ist α1 größer als α2, wird α1A gegenüber α2A vorgezogen. Die Stetigkeit verlangt ein α streng zwischen 0 und 1, bei dem Indifferenz zwischen αA und einem schlechteren, aber dem Status quo vorgezogenen B besteht.
+- Die Neigung vieler Menschen, sehr kleine Wahrscheinlichkeiten, sehr kleine Wahrscheinlichkeitsunterschiede und sehr kleine Geldbeträge außer Acht zu lassen, lässt sich nach Menger in kein geordnetes Axiomensystem einfügen.
+- Friedman und Savage beschreiben die Feuerversicherung als Präferenz für einen sicheren kleinen Verlust gegenüber der kleinen Wahrscheinlichkeit eines großen Verlusts bei großer Wahrscheinlichkeit keines Verlusts, eingegangen zu unfairen Quoten. Dieselben Personen bevorzugen beim Glücksspiel eine große Wahrscheinlichkeit eines kleinen Verlusts zusammen mit der kleinen Wahrscheinlichkeit eines großen Gewinns gegenüber keiner Änderung, ebenfalls zu unfairen Quoten. Mehr als ein Preis je Lotterie bedeutet die Präferenz für eine höhere Wahrscheinlichkeit, einen kleineren Preis zu gewinnen.
+- Damit µ und σ ein Portfolio für die Anlageentscheidung hinreichend beschreiben, muss die Verteilung der Wertpapierrenditen normal sein oder die Nutzenfunktion des Anlegers quadratisch.
+- Sind die Renditen nicht sicher, sondern Gegenstand von Wahrscheinlichkeitsverteilungen mit den Erwartungen X und Y Prozent, nähert sich die tatsächliche Rendite der erwarteten nur unter unendlich vielen unabhängigen Versuchen mit jeweils unendlich kleinem Vermögensanteil. Das sagt das Gesetz der großen Zahlen.
+- Die moderne kardinale Nutzentheorie seit von Neumann und Morgenstern behauptet nur, dass sich unter bestimmten Annahmen und Präferenzdaten die Wahl einer Person in bestimmten riskanten Situationen vorhersagen lässt.
+- Ein Random Walk ist die sehr strenge Form des Martingals, in der nicht nur der Mittelwert, sondern die gesamte Verteilung gleich bleibt. Ein Martingal setzt E(Pt gegeben It−1) gleich Pt−1. Ein Submartingal setzt diese Erwartung größer oder gleich Pt−1, und Aktienkurse werden allgemein so angenommen, also nicht als Random Walk mit Erwartungswert null.
+- Preisänderungen werden auch der Familie stabiler Pareto-Verteilungen zugerechnet, deren Grenzfall die Normalverteilung ist. Die fat-tailed stabilen Verteilungen haben unendliche Varianz.
+- Sind die Preisänderungen von Transaktion zu Transaktion unabhängige, identisch verteilte Zufallsvariablen mit endlichen Varianzen, sind sie nach dem zentralen Grenzwertsatz über zahlreiche Transaktionen normalverteilt.
+- Im Fair Game haben überschüssiger Marktwert und überschüssige erwartete Rendite gegeben die verfügbare Information den Erwartungswert null. Preis plus Ausschüttung und die Rendite sind zum Zeitpunkt null Zufallsvariablen, und der Preis schwankt um die Linie der erwarteten Preisänderung.
+- Eine Zufallsvariable entzieht sich der Vorhersage, hat aber eine bestimmte Menge möglicher Werte und zu jedem Wert eine feste Wahrscheinlichkeit. In der Finanzwelt hängen viele Größen von künftigen Ereignissen ab, die selten sicher bekannt sind.
+- Die Zuordnung der Wahrscheinlichkeiten ist in der Regel subjektiv. Statistische Verfahren können die Unsicherheit über die relativen Likelihoods mindern.
+- Eine erschöpfende Menge von Wahrscheinlichkeiten für alle möglichen Ausgänge eines künftigen Ereignisses heißt Wahrscheinlichkeitsverteilung. Für den Kurs einer Aktie in zehn Jahren bilden die geschätzte Spanne und die Wahrscheinlichkeiten eine solche Verteilung.
+- Bei einer erschöpfenden Verteilung ist die Summe der Wahrscheinlichkeiten 1. Sicherheit heißt, der Ausgang ist bekannt. Unsicherheit heißt, die Summe ist kleiner als 1 oder Wahrscheinlichkeiten lassen sich nicht zuordnen, und die Varianz ist undefiniert. Risiko heißt, alle Ausgänge und ihre Wahrscheinlichkeiten sind bekannt, der einzelne Ausgang aber nicht.
+- Die Normalverteilung beschreibt stetige Daten, ist vollkommen symmetrisch und mesokurtisch, und Mittelwert, Median und Modus fallen zusammen. Etwa zwei Drittel der Masse liegen innerhalb einer Standardabweichung, etwa 95 Prozent innerhalb von zwei, und bis auf einen Bruchteil von 1 Prozent alles innerhalb von drei.
+- Standardisierte normale Daten haben Mittel 0 und Varianz 1. Einem einzelnen Punkt kommt bei stetiger Verteilung keine Wahrscheinlichkeit zu, sodass P(X ≤ x) = P(X < x).
+- Außer bei erfragten Wahrscheinlichkeiten arbeitet der Analyst fast immer mit Stichproben aus einer Verteilung, deren Parameter in Wirklichkeit unbekannt sind.
+- Außer bei erfragten Wahrscheinlichkeiten stammen Mittelwert und Varianz aus Stichproben einer Verteilung, deren wahre Parameter unbekannt sind.
+- Bei einer stetigen Verteilung hat ein einzelner Punkt die Wahrscheinlichkeit null, sodass P(X ≤ x) = P(X < x) und P(X > x) = 1 − P(X ≤ x).
+- Die t-Verteilung ähnelt der Normalverteilung, hat aber außer den Freiheitsgraden ν keine Parameter. Für das Stichprobenmittel ist ν = n − 1. Bei großen n nähert sie sich der Standardnormalverteilung, bei kleinen wird sie platykurtischer, und bei n = 1 wird sie zur Cauchy-Verteilung ohne endliche Momente.
+- Zwei Zufallsvariablen sind genau dann unabhängig, wenn P(X, Y) = P(X) mal P(Y). Dann beeinflusst kein Wert von Y die Wahrscheinlichkeit von X und umgekehrt.
+- Die bedingte Wahrscheinlichkeit ist P(Y|X) = P(Y, X) / P(X). P(Y|X) ist die Wahrscheinlichkeit von Y, gegeben dass X eingetreten ist, P(X) die Wahrscheinlichkeit von X und P(Y, X) die gemeinsame Wahrscheinlichkeit.
 
 ## Funktionsweise
 
@@ -535,6 +581,17 @@ aktualisiert: 2026-12-11
 - In der risikoneutralen Welt gilt p mal S mal u plus (1 minus p) mal S mal d gleich S, also p gleich (1 minus d) geteilt durch (u minus d). Für eine dividendenlose Aktie ist der Zielwert der Terminkurs, und p gleich (1 plus r mal t minus d) geteilt durch (u minus d).
 - Sind u und d multiplikative Inverse, führt Auf dann Ab zum selben Preis wie Ab dann Auf. Die Endkurse sind S mal u hoch j mal d hoch (n minus j) für j von 0 bis n. Die Zahl der Pfade zu einem Endkurs ist n Fakultät geteilt durch j Fakultät mal (n minus j) Fakultät.
 - Ein Call am Termin hat ein Delta über 50, wenn auch nur knapp. Das Put-Delta ist das Call-Delta minus 100 und damit im Betrag kleiner als 50. Ein Straddle am Termin hat deshalb ein positives Delta. Genau deltaneutral ist er, wenn d1 null ist, also bei einem Kurs S gleich X mal e hoch minus (r plus σ zum Quadrat durch 2) mal t. Mit mehr Zeit oder höherer Volatilität sinkt dieser Kurs weiter unter den Ausübungspreis.
+- Eine Verteilung der Renditen entsteht, indem zuerst Barwert und Standardabweichung für ein anfängliches i berechnet werden.
+- Dann wird die Zahl der Standardabweichungen Z aus der Gleichung Barwert plus Z mal Standardabweichung gleich heutigem Kurs gelöst.
+- Die Wahrscheinlichkeit, dass der Barwert unter dem heutigen Kurs liegt, wird aus dem Anhang abgelesen. Sie ist die Wahrscheinlichkeit, dass die Rendite unter diesem i liegt, und wird in eine kumulierte Verteilung eingetragen.
+- Die Schritte werden mit variierendem i wiederholt, bis die kumulierte Verteilung vollständig ist, und dann in eine diskrete Wahrscheinlichkeitsverteilung der Renditen umgewandelt.
+- In der Wirklichkeit ist eine Mischung aus unabhängigen und vollkommen korrelierten Teilen der Rückflüsse wahrscheinlicher als jedes der beiden Extreme. Der Barwert folgt weiter der Barwertformel, die Standardabweichung wird erheblich komplizierter.
+- Die Monte-Carlo-Simulation normalisiert die Zähler der Renditeintervalle durch die Zahl der Ziehungen und erzeugt so eine Wahrscheinlichkeitsverteilung. Je größer diese Zahl, desto besser die Schätzung.
+- Roys Safety-First-Kriterium benutzt die Tschebyscheff-Ungleichung und verlangt keine spezielle Form der Wahrscheinlichkeitsverteilung: P(X gegeben X kleiner oder gleich D) ist kleiner oder gleich σ² geteilt durch (µ minus D) zum Quadrat.
+- Die Indikatorfunktion in der unteren Semivarianz der Sortino Ratio ist im Summanden an die Bedingung µt kleiner rDTR geknüpft. Der Text definiert I(x) gleich 1 für x größer oder gleich 0 und I(x) gleich 0 für x kleiner 0.
+- Der Ankunftszeitpunkt neuer Information wird als Zufallsvariable behandelt. Verschiebungen der erwarteten Preisänderungslinie und Bewegungen um sie herum sind dann zufällige Ereignisse.
+- Die semi-starken Tests prüfen, ob die Preisanpassung eine unverzerrte Bewertung ist, sodass spätere Anpassungen ebenso wahrscheinlich in die eine wie in die andere Richtung gehen. Die erste Anpassung nach der öffentlichen Bekanntgabe erfolgt eher schnell und wurde im Allgemeinen unverzerrt gefunden.
+- In effizienten Märkten ist der Anpassungskoeffizient λ gleich 1. Bei 0 kleiner λ kleiner 1 bleibt ein handelbarer Rest des Windfalls. λ kleiner 0 ist eine vollständige Fehldeutung und kann einen Windfall größer als ω eröffnen. λ größer 1 ist eine Überreaktion mit möglichem Windfall in der Gegenrichtung. Die Empirie legt λ nahe 1, geprüft an Gewinnmeldungen und Splits.
 
 ## Voraussetzungen
 
@@ -550,6 +607,10 @@ aktualisiert: 2026-12-11
 - Bei Fat Tails soll die Wachstumsrate per Monte Carlo statt per Kelly optimiert werden.
 - Die QQ-Gerade der Standard-Exponentialverteilung geht durch den Ursprung und hat Steigung 1. Abweichungen des QQ-Plots von zti zeigen im homogenen IBM-Modell eine Unzulänglichkeit der Verteilungsannahme.
 - Der Bera-Jarque-Test verwirft Normalität bei 5 Prozent Konfidenz, wenn BJ 5,99 überschreitet, und bei 1 Prozent, wenn BJ 9,21 überschreitet. Vollkommen normale Verteilungen haben BJ gleich 0. Im Beispiel ist BJ 0,35.
+- First-degree stochastic dominance verlangt nur dU/dW größer 0. B dominiert A, wenn für jedes Renditeniveau die kumulierte Wahrscheinlichkeit, darunter zu fallen, bei B kleiner oder gleich der bei A ist und die strikte Ungleichung mindestens einmal gilt.
+- Second-degree stochastic dominance verlangt zusätzlich d²U/dW² kleiner oder gleich 0. SSD(ri) gleich SSD der vorherigen Stufe plus (ri minus ri−1) mal der FSD der vorherigen Stufe. B wird vorgezogen, wenn dieser Wert für alle Renditen nichtnegativ und mindestens einmal strikt positiv ist.
+- Third-degree stochastic dominance verlangt zusätzlich d³U/dW³ größer oder gleich 0. Nach dem Arbeitsblatt ist TSD(ri) gleich TSD(ri−1) plus (ri minus ri−1) mal [SSD(ri) plus SSD(ri−1)] geteilt durch 2. Zusätzlich muss µB größer oder gleich µA sein.
+- Bei angenommener Normalverteilung entspricht die untere Konfidenzgrenze µ minus Kσ einem einseitigen Test: K gleich 1 lässt 16 Prozent Unterschreitungen zu, K gleich 2 lässt 2 Prozent zu.
 
 ## Risiken und Grenzen
 
@@ -560,6 +621,14 @@ aktualisiert: 2026-12-11
 - Bei Hochfrequenzdaten wird die Stetigkeit zum Problem. An der NYSE änderten sich Aktienkurse vor Juli 1997 in Achteldollar und von Juli 1997 bis Januar 2001 in Sechzehnteldollar; ab dem 29. Januar 2001 handelten alle NYSE- und AMEX-Aktien in Dezimalen. Die Tick-Rendite einer dort gelisteten Aktie ist nicht stetig.
 - Mischungsparameter, etwa α bei der endlichen Normalmischung, sind schwer zu schätzen.
 - Umsatzwachstum kann nicht wirklich normalverteilt sein, Untergrenze minus 100 Prozent. Man nimmt eine Verteilung, die nahe genug liegt, dass die Fehler den Schluss nicht zerstören. Die Parameter bleiben zu schätzen, aus der Historie oder aus Unterschieden in der Vergleichsgruppe.
+- Konfidenzgrenzen der Parameterschätzungen können die Prognosen erheblich verändern.
+- Keines der Verfahren zur Parameterschätzung arbeitet sehr gut, wenn die historischen Daten knapp sind, was in Finanzproblemen gewöhnlich zutrifft.
+- Regressionsverfahren zeigen nur Trends, positive oder negative. Ein Regressionsschätzer hilft für sich nicht, die Wahrscheinlichkeit zu bestimmen, dass eine Projektion schlechter ausfällt als erwartet.
+- Ein niedriges R² kann das Vertrauen in den Schätzwert mindern und dazu führen, die historischen Daten auf große frühere Einbrüche zu prüfen.
+- Liegen alle möglichen Ergebnisse auf dem horizontalen Abschnitt einer nach oben beschränkten Nutzenfunktion, ist das riskante Ereignis ebenso wünschenswert wie eine Sicherheit gleich seinem Erwartungswert und ebenso wie eine Sicherheit gleich dem schlechtesten oder dem besten möglichen Ergebnis.
+- Das Petersburger Paradox von Daniel Bernoulli zeigt die Grenzen eines allein auf den mathematischen Erwartungswert gestützten Rangordnungskriteriums. Die historischen Lösungen nutzen logarithmische und quadratische Nutzenfunktionen.
+- Nach dem zentralen Grenzwertsatz geht die Wahrscheinlichkeit, dass das Portfolio mit maximalem geometrischem Mittel höheres Endvermögen erreicht als jedes andere, gegen eins, wenn n gegen unendlich geht.
+- Samuelson (1971) zeigt, dass bei endlichem n Klassen von Nutzenfunktionen existieren, für die die Maximierung des geometrischen Mittels keine gute Näherung ist, und Klassen, für die keine uniforme Strategie optimal ist.
 
 ## Beispiele
 
@@ -622,6 +691,39 @@ aktualisiert: 2026-12-11
 - Die Dreimonatsverteilung aus Weizenoptionen am 27. Januar 2012, Future 661,75, liegt näher an der theoretischen Lognormalverteilung, impliziert aber mehr kleine Bewegungen, etwas weniger mittlere Aufwärtsbewegungen und etwas mehr große Aufwärtsbewegungen als eine echte Lognormalverteilung.
 - Für die Juni-VIX-Optionen am 19. März 2012, noch etwa drei Monate, Juni-Future bei 23,95, ist der linke Schwanz gegenüber der Lognormalverteilung stark beschränkt: fast keine Chance, dass der VIX am Juni-Verfall unter 10,00 liegt. Der rechte Schwanz ist ebenfalls beschränkter, große Aufwärtsbewegungen sind weniger wahrscheinlich als lognormal. Am äußersten rechten Ende impliziert der Markt eine etwas höhere Chance einer sehr großen Aufwärtsbewegung. Der VIX stand bei 15,04.
 - Für die Pinball-Verteilung sind m2 = 9,0291, m3 = 1,1095 und m4 = 222,7640. Die Schiefe ist +0,0409, die normierte Kurtosis −0,2675: der rechte Rand ist nur ganz geringfügig länger als der linke, der Gipfel etwas niedriger und die Ränder etwas kürzer als bei einer echten Normalverteilung.
+- Vorprüfungen der Umsatzwachstumsraten von SCI zeigten, dass ein Normalmodell nicht schlecht ist. Gt ist verteilt wie normal mit Mittel 10,04 Prozent und Standardabweichung 18,6 Prozent.
+- Je 500 Ziehungen für 2011 und 2012 erzeugen eine Endverteilung der Umsätze. Median und Mittelwert liegen sehr nahe, ein weiteres Indiz, dass die Normalannahme nicht völlig falsch ist.
+- Die parametrische Verteilung 2011 reicht von 1,216 bis 3,593 Milliarden Dollar, bei Median 2,425 und Mittel 2,418. Die Verteilung 2012 reicht von 0,832 bis 4,754, bei Median 2,603 und Mittel 2,644.
+- Im Beispiel ist das prozentuale Umsatzwachstum symmetrisch und unter Diagnose nicht signifikant nichtnormal. Deshalb ist das parametrische Modell hier leicht besser als das nichtparametrische, und ein angezeigtes, verfügbares parametrisches Modell soll genutzt werden.
+- Ein Umsatzrückgang dieser Größe ist in vielen Branchen möglich. Bei einer Eisenbahn könnte die Wahrscheinlichkeit recht hoch sein. Bei einem Versorger ist die Chance eines Rückgangs von über 3 oder 4 Prozent nicht groß. Bei Industrieunternehmen ist die Erfahrung der Vorjahre der beste Anhalt.
+- Ist die Umsatzverteilung von Consolidated normal mit einem Standardfehler von 2 Millionen Dollar, ist die Wahrscheinlichkeit eines Umsatzes von höchstens 106,25 Millionen Dollar näherungsweise null, weil dafür ein Wert fast acht Standardfehler unter dem Erwartungswert von 122 Millionen Dollar liegen müsste, angesetzt als (122 minus 106) geteilt durch 2.
+- Der Ale-Schuldschein hat eine diskrete Verteilung mit den Wahrscheinlichkeiten 0,8, 0,1 und 0,1 auf die Renditen 6 Prozent, etwa 5,8 Prozent und etwa 1,8 Prozent.
+- Der Umsatz der Peel Corp. wird als normalverteilt angesetzt; die Wahrscheinlichkeiten voller Zahlung werden als Abstände in Standardabweichungen vom Mittelwert abgelesen, 2,08σ, 1,84σ, 2,92σ und 2,67σ.
+- Steigen die Renditen auf 7,80 Prozent, bleibt der Kurs bei etwa 800 Dollar; fallen sie auf 6,30 Prozent, steigt er auf etwa 900 Dollar; fallen sie auf 5,00 Prozent, also auf den Kupon, steigt er auf pari.
+- Der zehnjährige Baxter-Schuldschein zu 7 Prozent hat sieben Ereignisse mit den Wahrscheinlichkeiten 0,75 für planmäßige Zahlung, 0,10 für ab Jahr sechs um ein Jahr verspätete und am Laufzeitende nachgeholte Zinsen, 0,05 für verspätete und nur hälftige, am Ende nachgeholte Zinsen, 0,04 für denselben Fall ohne Nachholung, 0,03 für eine ab Jahr drei auf 3 Prozent herunterverhandelte Kuponzahlung, 0,02 für Insolvenz in der Mitte des Jahres fünf mit 50 Prozent Nennwerterlös und 0,01 für sofortige Insolvenz ohne Erlös.
+- Für High Flyer ist die Kursverteilung über drei Jahre 0,1 auf 81, 0,3 auf 87 und 0,6 auf 93; die Ausfallrenditen sind minus 28,4 Prozent mit 0,03, minus 22,8 Prozent mit 0,05 und minus 17,0 Prozent mit 0,08.
+- Die Zinsverteilung gleichwertiger Papiere im nächsten Jahr für die Consolidated 5s ist 0,2 auf 7,4 Prozent, 0,5 auf 6,8 Prozent und 0,3 auf 6,2 Prozent.
+- Die Gewinnverteilung je Aktie von Ace lautet 3,00 Dollar mit 0,06, 2,50 mit 0,05, 2,00 mit 0,22, 1,50 mit 0,35, 1,00 mit 0,16, 0,50 mit 0,10 und 0,00 mit 0,06.
+- Die Dividendenverteilung lautet 2,00 Dollar mit 0,11, 1,50 mit 0,22, 1,125 mit 0,35, 0,75 mit 0,16 und 0,00 mit 0,16.
+- Die Multiple-Verteilung des Endjahres ist 10 mit Wahrscheinlichkeit 0,6 und 12 mit Wahrscheinlichkeit 0,4. Unter der Annahme, sie sei vom Gewinn unabhängig, entsteht zusammen mit der Gewinnverteilung des dritten Jahres eine Kursverteilung mit Erwartungswert 21,60 Dollar und Standardabweichung 10,50 Dollar.
+- Acht Ergebnisse einer zweijährigen Haltedauer bei einem Kurs von 8 Dollar haben die Renditen 5,6, 10,4, 23,1, 28,2, 40,7, 46,1, 68,1 und 74,1 Prozent mit den Wahrscheinlichkeiten 0,08, 0,08, 0,12, 0,12, 0,15, 0,15, 0,15 und 0,15. Der Erwartungswert ist 41,8 Prozent, die Standardabweichung 22,6 Prozent.
+- Sind die Verteilungen normal und liegt der Kurs eine Standardabweichung unter dem Barwert, ist die Wahrscheinlichkeit einer Rendite unter dem angesetzten Satz etwa 0,16.
+- Bei mehr Ausgängen und längerer Spanne wird die Rechnung von Hand übermäßig mühsam, und der Analyst muss den Rechner einsetzen.
+- Leafy hat zwei Ergebnisse: 8 Prozent mit Wahrscheinlichkeit 0,8 und 20 Prozent mit Wahrscheinlichkeit 0,2. Der Erwartungswert ist 10,4 Prozent, die Standardabweichung 4,8 Prozent.
+- Sind die Verteilungen normal und notiert die Aktie eine Standardabweichung unter dem Barwert, ist die Wahrscheinlichkeit einer geringeren Rendite als der angesetzte Satz etwa 0,16.
+- Jahre 1 und 2: Umsatz 25 Millionen mit Wahrscheinlichkeit 0,4 und 30 Millionen mit Wahrscheinlichkeit 0,6; Kosten 0,6 des Umsatzes mit Wahrscheinlichkeit 0,5 und 0,7 des Umsatzes mit Wahrscheinlichkeit 0,5. Jahr 3: Umsatz 30 Millionen mit 0,3 und 40 Millionen mit 0,7, Kostenverteilung unverändert, 10 Millionen Aktien.
+- Das Kurs-Gewinn-Verhältnis im Jahr 3 ist 16 mit Wahrscheinlichkeit 0,4 und 18 mit Wahrscheinlichkeit 0,6.
+- Die Dividenden über fünf Jahre haben den Mittelwert 10 Dollar und die Standardabweichung 1 Dollar, der Endverkaufspreis den Mittelwert 100 Dollar und die Standardabweichung 10 Dollar; der Kalkulationszins der Aufgabe ist 8 Prozent und der Kurs 94 Dollar.
+- Eine simulierte Renditeverteilung hat den Mittelwert 12 Prozent und die Standardabweichung 4 Prozent und wird zunächst als näherungsweise normal behandelt; danach werden positive und negative Schiefe gegenübergestellt.
+- Die zwei Ausgänge beim möglichen Managementwechsel haben eine Wahrscheinlichkeit von etwa 0,4 für den Wechsel, und die Streuung der Barwertverteilung ist für unabhängige und für perfekt korrelierte Renditen getrennt angesetzt.
+- Caius rechnet damit, dass von 100 Schiffen von Amsterdam nach Petersburg zu dieser Jahreszeit fünf verloren gehen. Die Erwartung ohne Versicherung schreibt er als hundertste Wurzel aus (X plus 10.000) hoch 95 mal X hoch 5, gleich der zwanzigsten Wurzel aus (X plus 10.000) hoch 19 mal X.
+- Ein Beispiel für eine riskante Lage hat die Verteilung plus 10.000 mit Wahrscheinlichkeit 0,3, plus 90.000 mit 0,5 und plus 490.000 mit 0,2.
+- Markowitz nennt als Grund, sehr große Verluste unterhalb eines Niveaus kaum noch zusätzlich zu gewichten, dass die Wahrscheinlichkeit eines Katastrophenverlusts meist so klein und die Versicherung relativ so teuer ist, dass die meisten Menschen die Möglichkeit ignorieren, etwa auf einem einzelnen Einkaufsweg bei einem Autounfall getötet zu werden.
+- Im FSD-Beispiel sind die Wahrscheinlichkeiten von A bei 5, 10, 15 und 20 Prozent gleich 0,2, 0,3, 0,4 und 0,1, die von B gleich 0,1, 0,2, 0,3 und 0,4. Die Differenzen der Verteilungsfunktionen sind plus 0,1, plus 0,2, plus 0,3 und 0, also dominiert B.
+- Im TSD-Beispiel haben A und B dieselbe Verteilungskennzahl µ gleich 14 Prozent und σ gleich 3. Die TSD-Werte des Arbeitsblatts sind 0, plus 0,000125, plus 0,000125 und 0, sodass B im dritten Grad dominiert, obwohl Mittel und Streuung gleich sind.
+- Bei 34 Fonds zwischen 1954 und 1963 dominierte keiner den Dow Jones Industrial Index. Der Index zeigte Second-Degree Stochastic Dominance über sechs Fonds und Third-Degree Stochastic Dominance über neun.
+- In der gemeinsamen Tabelle ist P(X = 100 Dollar) = 0,40, P(X = 200) = 0,60 und P(Y = 10) = P(Y = 500) = 0,50. Gegeben X = X1 ist P(Y1) = 0,30/0,40 = 0,75 und P(Y2) = 0,10/0,40 = 0,25. P(X1|Y2) = 0,10/0,50 = 0,20. P(X1 und Y1) = 0,30.
+- Tritt Y1 in irgendeinem Fall auf, ist P(Y1) = P(Y1, X1) + P(Y1, X2) = 0,3 + 0,2 = 0,5.
 
 ## Unterschiedliche Quellenpositionen
 

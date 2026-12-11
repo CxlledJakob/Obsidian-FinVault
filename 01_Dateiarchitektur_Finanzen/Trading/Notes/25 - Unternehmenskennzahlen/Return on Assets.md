@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Return on Assets
@@ -51,6 +51,23 @@ aktualisiert: 2026-11-29
 - Kapitalrendite und Return on Invested Capital werden gleichgesetzt: operativer Gewinn geteilt durch den Buchwert des investierten Kapitals nach Abzug der Kasse. Diese Rendite wird mit den Kapitalkosten verglichen.
 - Die Rendite auf die Aktiva ist ein gemischtes Maß. Sie teilt den Jahresüberschuss oder den operativen Gewinn durch die gesamten Aktiva und ist damit weder mit den Eigenkapitalkosten noch mit den Kapitalkosten direkt vergleichbar. Sie soll in der Bewertung nicht verwendet werden.
 - Alle diese Renditen werden bevorzugt als Gewinn eines Jahres geteilt durch den Buchwert am Ende des Vorjahres gerechnet. Ein Durchschnitt über das Jahr muss durchgehend verwendet werden.
+- Die Net-Earning-Power-Ratio setzt den Jahresüberschuss ins Verhältnis zu den Gesamtaktiva. Bei American Funeral Supplies 2013 beträgt sie 0,21, aus 857 geteilt durch 4.136 Millionen Dollar. Die Reihe lautet 0,18, 0,18, 0,24 und 0,21 für 2010 bis 2013.
+- Die Ertragskraft der Gesamtinvestition ist EBIT geteilt durch die Gesamtaktiva und zugleich das Produkt aus EBIT-Quote und Total Asset Turnover. Sie misst das Einkommen für Anleihegläubiger und Aktionäre zusammen und nimmt den Leverage-Effekt aus der Relation Nettogewinn zu Gesamtaktiva. Bei AFS 2013 beträgt sie 0,37, aus 1.530 geteilt durch 4.136. Die Reihe lautet 0,28, 0,33, 0,43 und 0,37.
+- Die Rendite auf die Investition hängt von den Margen und vom Umschlag ab. Wenige börsennotierte Firmen verdienen auf das Vermögensinvestment so viel wie AFS, weil starke Gewinnquoten und ein fast ebenso starker Asset Turnover zusammentreffen. Alle drei Renditequoten sind im letzten Jahr gesunken.
+- Die Net Earning Power von American Funeral Supplies betrug 2010 bis 2013 0,18, 0,18, 0,24 und 0,21; die Earning Power of Total Investment 0,28, 0,33, 0,43 und 0,37.
+- Die Renditen auf die Investition gelten als recht stark; wenige börsennotierte Firmen verdienen auf ihre Vermögensanlage so viel wie American Funeral Supplies.
+- Ein Grund ist die Kombination ziemlich starker Gewinnquoten mit fast ebenso starkem Vermögensumschlag: hohe Preise auf einer verhältnismäßig kleinen Vermögensbasis, bei vermutlich wenigen und kosteneffizient schwächeren Wettbewerbern.
+- Alle drei Renditekennzahlen auf die Investition gingen im letzten Jahr zurück.
+- In den Wachstumsgleichungen ist r die Rendite auf die Aktiva, definiert als EBIT zu Gesamtaktiva. Sie ist das beste einzelne Maß der Vorsteuerrendite auf die Aktiva und soll bei jeder Wachstumsaktie genau geprüft werden.
+- Die Rendite auf die Aktiva ist der wichtigste Bestimmungsgrund der Gewinnwachstumsrate. Nach Steuer ist sie (1 minus t) mal r, und bei reiner Thesaurierungsfinanzierung ist g gleich b mal (1 minus t) mal r.
+- Vorhandene Quoten EBIT zu Gesamtaktiva dürfen als Stellvertreter der Investitionsrendite nur dienen, wenn das Verhältnis auch künftig gelten soll. Sonst sind erwartete Pro-forma-Quoten zu verwenden.
+- Bessere Kostenkontrolle, also Margen, oder bessere Beziehungen von Umsatz zu Aktiva, also Umschläge, können höhere Wachstumsraten erzeugen. Die Formeln unterstellen, dass die Investitionsrendite konstant bleibt.
+- In der Herleitung der Wachstumsrate ist r die Rendite auf die Aktivbasis, und das EBIT ist r mal die Aktiva.
+- Ein Anstieg der Rendite auf die Gesamtinvestition von 20 auf 21 Prozent ist nicht schon eine Verbesserung, weil die Gewinne von Jahr zu Jahr und zwischen Firmen nicht streng vergleichbar sind und die Gesamtinvestition über die Zeit völlig unvergleichbar werden kann.
+- Bei Finanzfirmen kann der Abbau von Liquidität, der Tausch von Kasse gegen Hypotheken oder Konsumentenkredite, die Rendite auf die Investition erhöhen, wenn der Analyst eine solche Politik für wahrscheinlich hält.
+- Ein Anstieg der Rendite auf die Gesamtinvestition von 20 auf 21 Prozent belegt keine Verbesserung, solange Gewinne und Gesamtinvestition über die Zeit und zwischen Firmen nicht streng vergleichbar sind.
+- Eine Firma mit nur vernachlässigbarer Rendite auf die Investition in ihre Assets ist nicht in der Lage, Dividenden zu zahlen.
+- Finanzunternehmen mit schlechter Gewinnbilanz wegen hoher Bestände an Kasse und marktfähigen Wertpapieren können die Rendite auf die Investition steigern, indem sie Liquidität abbauen und in Hypotheken oder Konsumentenkredite wechseln.
 
 ## Funktionsweise
 
@@ -60,6 +77,7 @@ aktualisiert: 2026-11-29
 
 ## Anwendung im Trading
 
+- Hält der Analyst einen solchen Politikwechsel für sehr wahrscheinlich, soll er die möglichen Ergebnisse quantifizieren; das ist schwierig und verlangt Annahmen über das Managementverhalten, wird aber oft hoch belohnt.
 
 ## Regeln und Kriterien
 
@@ -69,6 +87,14 @@ aktualisiert: 2026-11-29
 
 ## Beispiele
 
+- International hat im Gleichgewicht eine Rendite auf die Aktiva von 0,25, aus 250.000 Dollar EBIT auf 1.000.000 Dollar Aktiva. Wird nichts thesauriert, können die Aktiva nicht wachsen. Bei 40 Prozent Thesaurierung und fortgesetzter Rendite von 0,25 wird das EBIT auf der neuen Basis von 1.050.000 Dollar zu 262.500 Dollar.
+- Der mit Eigenkapital finanzierte Teil verdient (1 minus t) mal r. Bei 50 Prozent Steuer und r gleich 0,25 sind das 12,5 Prozent. Der mit Schulden finanzierte Teil verdient zusätzlich den Abstand r minus c.
+- Leafy legt den Netto-Kassewert von 1,50 Dollar je Aktie in der Diversifikation zu einer Nettorendite von mindestens 10 Prozent an. Der zusätzliche Gewinn je Aktie ist 0,10 mal 1,50 gleich 0,15 Dollar.
+- Die Aktiva von Cameo wachsen ohne Emission nur mit den thesaurierten Gewinnen, von 50 Millionen Dollar 2015 über 60 und 75 Millionen auf 100 Millionen 2018. Nach der Emission von 50 Millionen Dollar springt die Aktivbasis 2015 auf 100 Millionen Dollar.
+- Equatoroid verdient 25 Prozent auf ihre Investition in die Aktiva, zahlt 50 Prozent der Gewinne als Steuern und behält 80 Prozent der Gewinne ein.
+- Die Net-Earning-Power-Ratio von Winstone lag 2011 bei 0,02 und 2012 bei 0,04, der Branchendurchschnitt 2014 bei 0,06.
+- Die Old Conservative National Bank verdiente 2014 im Schnitt 5 Prozent auf marktfähige Wertpapiere von 50 Millionen Dollar, 10 Prozent auf Kredite von 50 Millionen Dollar und 8 Prozent auf Investments von 30 Millionen Dollar, bei Gesamtaktiva von 160 Millionen Dollar.
+- Bei Dynamic Sinculator stehen 41.000.000 Dollar EBIT auf 50.000.000 Dollar Aktiva.
 
 ## Unterschiedliche Quellenpositionen
 

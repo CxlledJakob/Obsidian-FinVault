@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Weighted Average Cost of Capital
@@ -178,6 +178,10 @@ aktualisiert: 2026-11-29
 - CFROI-Praktiker schätzen die Kapitalkosten aus dem Markt statt aus Risiko-Rendite-Modellen. Aus aktuellen Marktwerten der Aktien und ihren Schätzungen der erwarteten aggregierten Cashflows rechnen sie interne Zinsfüße und verwenden sie als Kapitalkosten. Das entspricht dem Vorgehen, eine implizite Risikoprämie zu schätzen und sie dann in traditionelle Modelle einzusetzen.
 - Der CFROI wird mit den realen Kapitalkosten verglichen. Ein höherer Spread kann den Firmenwert trotzdem senken, wenn der Barwerteffekt der höheren Kapitalkosten den höheren CFROI dominiert.
 - Der Fade des CFROI läuft auf die realen Kapitalkosten zu, nicht auf einen nominalen Satz.
+- Der WACC ist der passende Diskontsatz für Investitionen und Übernahmen, weil er die Opportunitätskosten ist: Statt neue Assets zu kaufen, könnte die Firma Aktien zurückkaufen und Schulden im Verhältnis ihrer Kapitalstruktur abbauen.
+- Vorausgesetzt wird, dass die geprüften Assets oder Übernahmen dasselbe Gesamtrisiko haben wie die Firma selbst.
+- Eigenkapitalkosten sind steuerlich nicht abzugsfähig. Die niedrigen Zinsen der letzten Jahre können die Sätze etwas gedrückt haben.
+- Bleiben die Kostensätze bei mehr Schulden gleich, sinkt der WACC. In der Regel steigen aber beide Sätze, bis der Vorteil billigeren Fremdkapitals aufgezehrt ist.
 
 ## Funktionsweise
 
@@ -213,6 +217,8 @@ aktualisiert: 2026-11-29
 - Bei stabiler Verschuldung geht die Schuldenquote in die Schätzung der Kapitalkosten im Firmenmodell ein.
 - Ändert sich die Verschuldung, reagieren die Kapitalkosten weniger stark als der Cashflow an das Eigenkapital. Die Kapitalkosten brauchen trotzdem eine Schätzung der Schuldenquote.
 - Wer lieber mit Schuldenbeträgen in Dollar als mit Schuldenquoten arbeitet, wechselt zum Adjusted Present Value.
+- Die einzige Schuld von AFS ist die neue 6-Prozent-Anleihe. Bei 44 Prozent Steuer sind die Nachsteuer-Fremdkapitalkosten (0,06) mal (1 minus 0,44) = (0,06) mal 0,56 = 3,4 Prozent.
+- Die Eigenkapitalkosten kommen aus dem CAPM. Die langfristige Marktrendite liegt bei 9 bis 10 Prozent, der risikolose Zins bei etwa 3 Prozent, die Risikoprämie bei 6 bis 7 Prozent. Bei Beta 1,0 werden 9,5 Prozent angesetzt, der Mittelwert aus 9 und 10 Prozent.
 
 ## Voraussetzungen
 
@@ -363,6 +369,9 @@ aktualisiert: 2026-11-29
 - Exxon hatte 9,4 Milliarden Dollar Schulden und 320,4 Milliarden Dollar Marktkapitalisierung, 4.941,63 Millionen Aktien zu 64,83 Dollar, also eine Schuldenquote von 2,85 Prozent. Als AAA-Adresse betragen die Fremdkapitalkosten 3,75 Prozent. Mit 38 Prozent Grenzsteuersatz, nicht dem effektiven Satz, sind die Kapitalkosten 8,35 Prozent mal 0,9715 plus 3,75 Prozent mal (1 minus 0,38) mal 0,0285 gleich 8,18 Prozent.
 - Die venezolanische Firma hat Kapitalkosten von 12 Prozent. Darin steckt eine Länderrisikokomponente für das makroökonomische Risiko und nicht für die Verstaatlichung.
 - Die Biotechnologiefirma rechnet im Medikamentenbaum mit Kapitalkosten von 10 Prozent.
+- Gesamtkapital von AFS: 0,7 Milliarden Dollar Schulden plus 8,42 Milliarden Eigenkapital = 9,12 Milliarden. Die Gewichte sind 0,7/9,12 = 0,08 und 8,42/9,12 = 0,92.
+- Der WACC ist (0,08) mal 3,4 Prozent plus (0,92) mal 9,5 Prozent = 0,3 Prozent plus 8,7 Prozent = 9,0 Prozent.
+- Bei 50 Prozent Schulden und 50 Prozent Eigenkapital und unveränderten Kostensätzen wäre der WACC (0,5) mal 3,4 Prozent plus (0,5) mal 9,5 Prozent = 6,45 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

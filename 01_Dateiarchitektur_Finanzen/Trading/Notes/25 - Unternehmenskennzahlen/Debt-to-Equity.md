@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Debt-to-Equity
@@ -99,6 +99,28 @@ aktualisiert: 2026-12-01
 - In der Querschnittsregression vom Januar 2011 auf 2.239 US-Firmen ist DC der Buchwert der Schulden geteilt durch Buchschulden plus Bucheigenkapital. Der Koeffizient beträgt 0,17. Firmen mit höherem Schuldenanteil am Kapital haben höhere Betas.
 - Die Betonung der nachrangigen Ansprüche gegen eine Firma ist ein Greater-Fool-Argument. Der Wert eines Geschäfts liegt auf der Aktivseite, nicht auf der Passivseite.
 - Zu wissen, dass andere Anleger nachrangige Ansprüche haben, ist bei der Beurteilung der eigenen Anlage von geringem oder gar keinem Wert, auch wenn es oberflächlich beruhigt.
+- Die Total-Debt-to-Equity-Ratio ist (kurzfristige Verbindlichkeiten plus langfristige Schulden) geteilt durch das gesamte Stammkapital und misst die Schuldenhebelung je Dollar Stammkapital.
+- Total Debt to Total Capital ist (kurzfristige Verbindlichkeiten plus langfristige Schuld) geteilt durch diese Summe plus Vorzugsaktien plus Stammkapital. Total Debt to Total Assets ist (kurzfristige Verbindlichkeiten plus langfristige Schuld) geteilt durch die Gesamtaktiva und misst die Vermögenssicherheit der Fremdfinanzierung.
+- Bei American Funeral Supplies, ohne langfristige Schuld, beträgt die Debt-to-Equity-Ratio 2013 0,29, aus 936 geteilt durch 3.200 Millionen Dollar. Debt to Total Capital und Debt to Total Assets liegen beide bei 0,23. Die beiden letzten Quoten fallen zusammen, weil keine langfristige Schuld aussteht und das Gesamtkapital hier den Gesamtaktiva entspricht.
+- In den AFS-Abschlüssen ist das Eigenkapital das Capital-Stock-Konto plus die einbehaltenen Gewinne.
+- Die Debt-to-Equity-Reihe von AFS lautet 2,00 (2010), 0,94 (2011), 0,42 (2012) und 0,29 (2013). Debt to Total Capital und Debt to Total Assets lauten jeweils 0,67, 0,48, 0,30 und 0,23.
+- AFS hat die Note Payables in vier Jahren von 1,75 Milliarden Dollar auf null gesenkt und das Eigenkapital von 1,1 auf 3,2 Milliarden Dollar erhöht. Alle ausgewiesenen Leverage-Quoten haben sich dadurch stark verbessert.
+- Der Text hält AFS an diesem Punkt für unzureichend gehebelt. Ausgleich wäre, Geld aufzunehmen, um eigene Aktien zurückzukaufen, oder um künftige Übernahmen zu finanzieren. Beides spreche für die bestehenden Aktionäre.
+- In der Kursregression der Second Philadelphia ist L der Grad der finanziellen Hebelung, definiert als Debt to Equity, der für Periode t erwartet wird.
+- Die geschätzte Gleichung enthält den Term minus 8,24 mal L. Bei L gleich 0,40 trägt die Hebelung minus 3,30 Dollar zum prognostizierten Kurs bei.
+- Der Grad der finanziellen Hebelung lässt sich durch verschiedene Debt-to-Equity- und Debt-to-Total-Capital-Quoten anzeigen.
+- Kapitalstruktur- und Vermögensdeckungsquoten sind vor allem Hinweise darauf, was die Inhaber bei Liquidation oder Reorganisation erhalten könnten.
+- Die Gesamtschuld zum Eigenkapital von American Funeral Supplies fiel 2010 bis 2013 von 2,00 über 0,94 und 0,42 auf 0,29.
+- Gesamtschuld zu Gesamtkapital und Gesamtschuld zu Gesamtvermögen fielen jeweils von 0,67 über 0,48 und 0,30 auf 0,23; in diesem Abschluss ist das Gesamtkapital gleich dem Gesamtvermögen, weil das Eigenkapital als Kapitalstock plus einbehaltene Gewinne definiert ist.
+- Die Notes payable sanken in vier Jahren von 1,75 Milliarden Dollar auf null, das Eigenkapital stieg von 1,1 auf 3,2 Milliarden Dollar, und alle Leverage-Quoten verbesserten sich dramatisch.
+- Der Text argumentiert, American Funeral Supplies sei an diesem Punkt unzureichend gehebelt; ein Ausgleich wäre, Geld zum Rückkauf der Stammaktien aufzunehmen oder künftige Übernahmen auf Kredit zu finanzieren. Beides spreche für die bestehenden Aktionäre.
+- Langfristige Schuld steht nicht aus, aber eine größere Übernahme, die durch Kredit finanziert würde, wird erwogen.
+- Vergangene Debt-to-Equity-Verhältnisse informieren über die Schuldenpolitik. Wird ein stabiles Verhältnis angenähert, lässt sich das künftige Schuldenniveau abschätzen.
+- Die Total Debt to Equity von CEA beträgt 2010 bis 2014 0,96, 0,94, 0,92, 0,95 und 0,93, die vergangene Kapitalstruktur also etwa 0,94.
+- Im Wachstumsmodell ist L das Verhältnis von Schulden zu Eigenkapital. Die Gewinnwachstumsrate lautet g gleich (1 minus t) mal b mal [L mal (r minus c) plus r], mit b als Thesaurierungsquote, r als Rendite auf die Aktiva und c als durchschnittlichem Kupon.
+- Sind Steuersatz, Zinskosten und Debt-Equity-Verhältnis konstant, ist die Eigenkapitalrendite nach Steuern R gleich (1 minus t) mal [L mal (r minus c) plus r], und die Wachstumsrate ist g gleich b mal R.
+- Ist r größer als c, ist der Hebel günstig: Fremdfinanzierung verbessert die Nettorendite der Aktionäre, definiert als Jahresüberschuss zum Eigenkapital, und die Gewinnwachstumsrate. Ist r kleiner als c, senkt Fremdfinanzierung beide.
+- Die pro-forma Debt-to-Equity-Ratio von AFS nach Ausgabe der Notes beträgt 700 Millionen Dollar Schulden zu 3.200 Millionen Dollar Eigenkapital, also 0,22, und wird als Beleg für ein Investment-Grade-Rating angeführt.
 
 ## Funktionsweise
 
@@ -119,9 +141,15 @@ aktualisiert: 2026-12-01
 - Die Standardformel legt das gesamte Marktrisiko auf die Eigenkapitalgeber und unterstellt den vollen Steuervorteil auch bei sehr hohen Schuldenquoten. Beides kann unrealistisch sein, vor allem bei hohem Schuldenstand.
 - Eine alternative Formel zieht das vom Fremdkapital getragene Marktrisiko ab: gehebeltes Beta gleich ungehebeltes Beta mal [1 plus (1 minus Steuersatz) mal D/E] minus Beta der Schuld mal (1 minus Steuersatz) mal D/E. Die so gehebelten Betas liegen in der Regel unter der Standardformel.
 - Das Beta der Schuld kann aus dem Rating kommen, aus einer Regression der Anleiherenditen einer Ratingklasse auf einen Marktindex, oder aus dem Default Spread zurückgerechnet werden.
+- Die ertragbringenden Aktiva sind gleich Schulden plus Eigenkapital, A gleich B plus S. Das EBIT ist r mal A. Vor Steuern bleibt den Stammaktionären EBIT minus c mal B, nach Steuern (1 minus t) mal (EBIT minus c mal B).
+- Das Wachstum der Aktiva ist die Änderung der Schulden plus die Änderung des Eigenkapitals. Thesaurierung erhöht das Eigenkapital um Gewinn minus Dividende. Bei einem optimalen Verhältnis L von Schulden zu Eigenkapital ist die Änderung der Schulden gleich L mal der Änderung des Eigenkapitals.
+- Daraus folgt die Wachstumsrate g gleich (1 minus t) mal b mal [L mal (r minus c) plus r], wobei b gleich 1 minus Dividende durch Gewinn ist. Das ist dieselbe Gleichung wie die zuvor genannte Formel für die verschuldete Firma.
+- Die Herleitung unterstellt eine optimale oder zumindest konstante Kombination von Schulden und Eigenkapital. Aktienverkäufe werden ignoriert. Das Wachstum der Aktiva stammt aus der Thesaurierung und aus Anleiheemissionen.
 
 ## Voraussetzungen
 
+- Die levered Wachstumsformel behält eine konstante Steuer und eine konstante Investitionsrendite. Für g gleich b mal R müssen zusätzlich Zins und Verschuldungsgrad konstant sein.
+- Die Gleichungen unterstellen, die einzige Eigenkapitalquelle sei die Thesaurierung. Der Verkauf zusätzlicher Aktien durch bereits börsennotierte Gesellschaften außerhalb von Börsengängen macht in einem Jahr nur einen vernachlässigbaren Teil der Finanzierung großer US-Kapitalgesellschaften aus.
 
 ## Anwendung im Trading
 
@@ -133,6 +161,10 @@ aktualisiert: 2026-12-01
 - Der Finanzierungsanteil an Nettoinvestitionen und Working-Capital-Änderungen muss in Buchwerten fest sein. In Marktwerten darf er schwanken.
 - Für künftige Free Cashflows to Equity ist die Ziel- oder optimale Schuldenquote zu verwenden. Für vergangene Perioden kann die durchschnittliche Schuldenquote der Periode die Cashflows näherungsweise liefern.
 - Bei Disney 2001 bis 2010 ist die Nettoschuldenquote der Reinvestition (20.313 minus 18.942) geteilt durch (21.813 minus 14.276 plus 1.052) Millionen Dollar, also 15,96 Prozent.
+- Diese Quoten ersetzen nicht die Prüfung, ob Kupon und Tilgung durch künftige Gewinne geschützt sind. Der Analyst soll nicht schon zufrieden sein, nur weil die Firma wenig Schulden hat oder die Anleihe im Notfall gut durch Aktiva besichert ist.
+- Sind Kupon und Tilgung durch künftige Gewinne ausreichend geschützt, können niedrige Verschuldung und große Vermögensbestände als Sicherheitspuffer gelten, falls ein sehr schlechter Verlauf eintritt.
+- Unter der Absolute-Priority-Regel werden Ansprüche strikt nach ihrer rechtlichen Rangfolge bedient, und alle vorrangigen Ansprüche müssen voll erfüllt sein, bevor nachrangige bedient werden.
+- Unter Relative Priority nehmen alle Anspruchsteller einschließlich der Stammaktionäre an der Reorganisation teil, wobei nachrangige Ansprüche größere Verluste tragen. Eine Verteilung kann sich nach den Marktwerten der alten Titel richten.
 
 ## Risiken und Grenzen
 
@@ -181,6 +213,18 @@ aktualisiert: 2026-12-01
 - Eine Studie von Barrie Wigmore, Limited Partner bei Goldman Sachs, zeigte, dass die typische Zinsdeckung neu emittierter Junk Bonds von 1980 bis 1988 drastisch sank, bis sie unter 1,0 fiel. Der Vorsteuergewinn lag damit unter dem Zinsaufwand der durchschnittlichen neuen Junk-Emission.
 - Das Verhältnis der Schulden zu den materiellen Nettovermögenswerten wuchs im selben Zeitraum auf das Dreifache, bis auf ein Niveau, auf dem die Emittenten doppelt so viel schuldeten, wie der Buchwert ihrer Assets betrug.
 - Beim RJR-Beispiel wären die vorrangigen Gläubiger mit zusätzlichen 4 Milliarden Dollar Cram-down-Vorzügen, entsprechend 129 statt 109 Dollar je Aktie, nicht besser gestellt. Die verbesserte Debt-to-Equity-Ratio wäre für ihre Sicherheit irrelevant gewesen, weil nur Goodwill per Buchung stiege und keine zusätzlichen materiellen Assets entstünden.
+- Im Liquidationsbeispiel Singleton werden die Hypothekenanleihegläubiger voll bedient, die übrigen Verbindlichkeiten zu etwa 39 Prozent ihres Anspruchs und die Inhaber der Nachranganleihen zu etwa 20 Prozent.
+- Hält CEA das Verhältnis von etwa 0,94, kann sie 2018 Schulden von 0,94 mal 6,32 Millionen gleich 5,94 Millionen Dollar aufnehmen. Zusammen mit 6,32 Millionen thesaurierter Gewinne stehen 12,26 Millionen bereit, fast genau die benötigten 12,27 Millionen.
+- Die Anleihe 2018 wird zu Jahresbeginn zu einem Kupon von 6 Prozent verkauft.
+- International Copy Machines finanziert je zur Hälfte mit Anleihen und Eigenkapital, also L gleich 1, Anleihen 500.000 Dollar zu 6 Prozent und Eigenkapital 500.000 Dollar. Bei b gleich 0,4, Steuersatz 50 Prozent, r gleich 0,25 und c gleich 6 Prozent stammen 5,0 Prozentpunkte des Gewinnwachstums aus dem Eigenkapital und 3,8 aus den Schulden, zusammen 8,8 Prozent.
+- In der Tabelle stehen zu Beginn EBIT 250.000, Zinsen 30.000, Ergebnis vor Steuern 220.000, Steuern 110.000, Jahresüberschuss 110.000, Dividenden 66.000 und thesaurierte Gewinne 44.000 Dollar. Eine Anleiheemission von 44.000 Dollar finanziert mit der Thesaurierung Anlagenkäufe von 88.000 Dollar. In der nächsten Periode betragen die Aktiva 1.088.000 Dollar, die Anleihen 544.000 und das Eigenkapital 544.000, der Gewinn 119.680 Dollar, das Wachstum 8,8 Prozent.
+- Bei r gleich 0,05, c gleich 0,08 und voller Thesaurierung beträgt das Wachstum ohne Anleihen 2,5 Prozent. Finanziert die Firma zur Hälfte mit Anleihen, fällt es auf 1,0 Prozent.
+- Die Total-Debt-to-Equity-Ratio von Winstone betrug 2010 0,86, 2011 0,94 und 2012 1,00; der Branchendurchschnitt 2014 liegt bei 0,75.
+- Winstone weist in den Bilanzen 2013 und 2014 keine festen Verbindlichkeiten aus und will künftiges Wachstum aus einbehaltenen Gewinnen und höheren kurzfristigen Verbindlichkeiten finanzieren, ohne eine langfristige Emission.
+- Equatoroid versucht, ein Verhältnis von Schulden zu Eigenkapital von 0,4 zu halten, und zahlt den Anleihegläubigern 6 Prozent.
+- Bei Dynamic Sinculator stehen 20.000.000 Dollar Anleihen einem Nettovermögen von 30.000.000 Dollar gegenüber, bei Aktiva von 50.000.000 Dollar und einem Zinsaufwand von 1.000.000 Dollar.
+- Die fehlende Verschuldung spräche für ein hohes Rating. Fehlender Sink-Fonds, die geringe Größe der Emission und die Marktkapitalisierung von 8,4 Milliarden Dollar begrenzen es auf höchstens BBB bei S&P und Baa bei Moody’s.
+- BBB und Baa liegen gerade noch im Investment Grade. Viele mögliche Käufer solcher Schulden, darunter Versicherungen, dürfen überwiegend nur Investment-Grade-Papiere halten.
 
 ## Unterschiedliche Quellenpositionen
 

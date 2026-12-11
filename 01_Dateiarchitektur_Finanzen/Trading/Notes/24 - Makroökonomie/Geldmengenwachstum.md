@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Geldmengenwachstum
@@ -46,6 +46,12 @@ aktualisiert: 2026-11-29
 - Das Schaffen von Franken zur Verteidigung der Grenze von 1,20 wird inflationär wirken. Weil der Verbraucherpreisindex negativ bleibt, konzentrieren sich die Verantwortlichen vorerst darauf, überhaupt etwas Inflation zu erzeugen, und wollen Kapitalzuflüsse in den sicheren Hafen abschrecken.
 - Ende der 1970er senkte die Schweizerische Nationalbank die Zinsen ins Negative und führte Kapitalverkehrskontrollen ein. Der Franken schwächte sich dadurch nicht ab. Im Oktober 1978 lag die Inflation bei 0,40 Prozent, und sie setzte eine Obergrenze von 0,80 Franken je D-Mark.
 - Nach dieser Politik stieg die Schweizer Inflation in wenig mehr als einem Jahr von unter 1,0 Prozent auf 5,0 Prozent. Die Nationalbank hob die Obergrenze auf, und die Schweiz fiel 1982 in die Rezession.
+- Die Geldmenge, alles Bargeld und alle Sichteinlagen im Publikum, setzt die Fed fest und ist in der Analyse exogen. Eine größere Geldmenge verschiebt die LM-Kurve nach außen, zu höherem Einkommen und niedrigerem Zins. Der Einkommensgewinn ist real, soweit Arbeitslosigkeit bestand.
+- Geldmengenwachstum über dem Wachstum der Realproduktion tendiert zu Inflation, grob Änderung der Geldmenge minus Änderung der Realproduktion ungefähr gleich Änderung des Preisniveaus. Dafür gibt es Belege aus vielen Ländern und Epochen. Friedman forderte, die Geldmenge automatisch mit Produktivität und Realwachstum zu steigern, 1958 und 1960.
+- Hohe Zuwachsraten der Geldmenge gehen tendenziell mit hohen, nicht mit niedrigen Zinsen einher. Die Begründung ist die höhere Nachfrage nach leihbaren Fonds aus dem zweiten Effekt. Empirische Belege gibt es, sie sind aber umstritten.
+- Änderungen der Wachstumsrate der Geldmenge beeinflussen den Konjunkturzyklus und damit Kurse und Renditen der Wertpapiere.
+- Friedman und Schwartz (1963) belegten Geldpolitik und den Zusammenhang von Geld und Produktion in den USA über mehr als ein Jahrhundert. Friedman führt die meisten Konjunkturschwankungen seit der industriellen Revolution auf die Geldmenge zurück.
+- Die Große Depression war nach Friedman nicht Folge des Börsenkrachs oder fallender Nachfrage. Das seien Symptome. Ursache sei ein geldpolitischer Fehler: die Geldmenge sank infolge von Bankenzusammenbrüchen. Die Fed hätte die Geldbasis erhöhen müssen und tat es nicht. Die Fed kann mindestens so sehr destabilisieren wie stabilisieren.
 
 ## Funktionsweise
 
@@ -55,6 +61,15 @@ aktualisiert: 2026-11-29
 - Minsky hält monetäre Expansion und Kreditschöpfung für weitgehend endogen. Geld entsteht im bestehenden Bankensystem, durch neue Banken, durch neue Kreditinstrumente und durch Personalkredit außerhalb der Banken.
 - Wie Feuer Sauerstoff braucht, braucht ein Boom Liquidität. Die Nachfrage übersteigt irgendwann das Angebot, die Preise steigen, und neue Investition erhöht das Einkommen, das weitere Investition anregt.
 - Diese Liquidität sucht sich ein Zuhause, meist eine Mischung aus realen und finanziellen Assets. Der reale Anteil erzeugt einen massiven Investitionsboom. Blasen sind selten rein finanziell, sehr oft auch realwirtschaftlich.
+- Die keynesianische Übertragung: Wer relativ zu Anleihen mehr Geld hält, als er zum herrschenden Zins will, kauft Anleihen, treibt die Kurse und senkt den Zins, bis die gesamte Geldmenge freiwillig gehalten wird. Der niedrigere Zins steigert die Investition und über den Multiplikator Einkommen und Konsum.
+- Dieser Weg reißt, wenn die Zinsen schon so niedrig und die Anleihekurse so hoch sind, dass niemand einen Kapitalverlust riskieren und weitere Anleihen kaufen will, die Liquiditätsfalle, oder wenn die Investition auf den Zins nicht reagiert. Deshalb zogen Keynesianer für eine schnelle Erholung aus der Depression die Fiskalpolitik vor.
+- Die Transaktions- und Vorsichtskasse steigt proportional mit dem Einkommen. Die Spekulationskasse fällt mit dem Zins: geringe Nachfrage nach langen Anleihen, wenn die Zinsen niedrig, die Kurse hoch sind und ein Zinsanstieg wahrscheinlich ist. Die Spekulationskasse wird gekrümmt gezeichnet, obwohl die Formel linear ist, damit die Liquiditätsfalle möglich bleibt.
+- Die Tauschgleichung Geldmenge mal Umlaufgeschwindigkeit gleich Preisniveau mal Endproduktion ist definitorisch. Für alle Transaktionen gilt Geldmenge mal Transaktionsgeschwindigkeit gleich Preisniveau mal Transaktionen. In der gröbsten Quantitätstheorie ist die Umlaufgeschwindigkeit institutionell konstant, und bei Vollbeschäftigung ist die Produktion kurzfristig maximal und konstant. Geldmengenänderungen wirken dann direkt und proportional auf die Preise, und Geldpolitik ist nicht nur unwirksam, sondern schädlich.
+- Neuere Fassungen lassen die Umlaufgeschwindigkeit gegenläufig zur Geldmenge schwanken, aber nicht so stark, dass der Nettoeffekt verschwindet, und die Produktion je nach Beschäftigung mit variieren. Mehr Geld drückt auf Preise und auf Produktion. Die Anteile hängen davon ab, wie nah die Wirtschaft an der Vollbeschäftigung ist.
+- Monetaristen lassen die Geldmenge direkt auf die Güternachfrage wirken, nicht nur indirekt über Zins und Investition. Mehr Geld macht Geld gegenüber allen Gütern weniger begehrt, nicht nur gegenüber Anleihen. Der erste sichtbare Effekt kann höhere Anleihekurse und niedrigere Zinsen sein. Wichtiger ist der zweite: mehr Liquidität und höhere Preise finanzieller Assets steigern den Konsum, auch weil sich das Publikum reicher fühlt. Der Konsum hängt von Einkommen und von der Lücke zwischen gewünschter und tatsächlicher realer Kasse ab.
+- Der zusätzliche Konsum zieht Investition nach, erhöht die Nachfrage nach leihbaren Fonds und drückt die Zinsen nach oben. Jenseits der Vollbeschäftigung verstärkt die Inflation diesen Druck. Jeder will Schuldner sein, um später billigere Dollar zurückzuzahlen, die Geber zögern, und nur immer höhere Zinsen räumen den Markt.
+- Historisch steuert die Fed über das Offenmarktkomitee die Geldmenge einigermaßen, indem sie kurzlaufende Treasuries kauft und verkauft, den Satz festlegt, den sie den Mitgliedsbanken zahlt, und den Federal-Funds-Satz vorgibt. Federal Funds sind Reserven über der Pflicht, unbesichert über Nacht verliehen. Den Satz senkte die Fed nahe null und hebt ihn seither nur ganz leicht an.
+- Das Angebot leihbarer Fonds in einer Periode ist die Änderung der Geldmenge plus das Sparen, das von Einkommen und Zins abhängt, minus die Änderung der Geldnachfrage, auch Horten genannt. Die Nachfrage ist die zinsabhängige Unternehmensinvestition plus die Nettokreditaufnahme des Bundes plus die der Länder und Gemeinden. Die Bundesaufnahme gilt als nicht zinssensitiv.
 
 ## Voraussetzungen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Skaleneffekte
@@ -86,6 +86,9 @@ aktualisiert: 2026-12-01
 - Geringere Produktionskosten aus Skaleneffekten sind ein allgemeiner Wettbewerbsvorteil und eine Quelle höheren erwarteten Wachstums. Dieser Vorteil erodiert über die Zeit, wenn neue Wettbewerber eintreten.
 - Wachstum aus solchen allgemeinen Vorteilen geht eher allmählich zurück. Wachstum aus rechtlichen Zutrittsbarrieren fällt nach dem Ende der Barriere eher abrupt auf die stabile Rate.
 - Je größer die Eintrittsbarrieren durch Kapitalbedarf oder technische Faktoren, desto langsamer geht der Wettbewerbsvorteil verloren.
+- Zusätzliche Marktmacht aus einer Fusion kann die Gewinne über Betriebsersparnisse heben, darunter Mengeneinkäufe, Gegengeschäfte, Werberabatte, bessere Vertriebskanäle von mehr Güterwagen bis zu mehr Regalfläche und eine bessere Verhandlungsposition bei externen Mitteln.
+- Soweit die fusionierten Firmen ihre Fähigkeiten so verbinden, dass sie tun, was keine allein konnte, kann dieser Synergismus die Fusion rechtfertigen und den Aktienkurs heben.
+- Größere Marktmacht aus einer Fusion kann die Gewinne durch Betriebsökonomien heben, genannt werden Großeinkäufe, wechselseitige Käufe, Werberabatte, bessere Vertriebskanäle von mehr Güterwagen bei Bedarf bis zu mehr Regalfläche sowie besserer Zugang und eine bessere Verhandlungsposition bei externen Mitteln.
 
 ## Funktionsweise
 

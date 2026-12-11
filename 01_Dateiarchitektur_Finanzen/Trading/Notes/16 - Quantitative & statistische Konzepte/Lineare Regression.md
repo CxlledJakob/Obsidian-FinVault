@@ -195,6 +195,29 @@ aktualisiert: 2026-12-11
 - Die um systematisches Risiko angepasste Benchmarkrendite eines Landes ist b′i = xi + βi (bi − xi), mit xi als risikofreiem Satz, bi als Benchmarkrendite und βi als systematischem Risiko des Landes.
 - Im Standardbeispiel ergeben die angepassten Benchmarkrenditen für UK-Aktien 1,0 Prozent + 1,3 mal (10,0 Prozent − 1,0 Prozent) = 12,7 Prozent, für japanische Aktien 0,1 Prozent + 1,0 mal (−4,0 Prozent − 0,1 Prozent) = −4,0 Prozent und für US-Aktien 0,2 Prozent + 0,8 mal (8,0 Prozent − 0,2 Prozent) = 6,44 Prozent.
 - Der notionelle Fonds, der die Portfoliogewichte auf diese regressierten Benchmarkrenditen anwendet, rentiert 40 Prozent mal 12,7 Prozent + 30 Prozent mal −4 Prozent + 30 Prozent mal 6,44 Prozent = 5,81 Prozent. Die Selektivität gegen diesen Fonds beträgt 2,35 Prozent, der Beitrag des systematischen Risikos gegen den semi-notionalen Fonds 0,58 Prozent.
+- Prognosetechniken reichen von den einfachsten naiven Fortschreibungen bis zur Entwicklung komplizierter Regressionsmodelle der gesamten Unternehmenstätigkeit.
+- Naive Prognosen genügen einigermaßen, wenn der Analyst nur ein oder zwei Jahre in die Zukunft projiziert. Für längere Horizonte sind anspruchsvollere Verfahren nötig.
+- Die Regressionsanalyse unterstellt einen zugrunde liegenden Trend in den untersuchten Daten. Fehlt ein Trend, kurz- oder langfristig, taugen die Ergebnisse zur Prognose wenig.
+- Der Wechsel von einem Aufschwung zu einem Abschwung oder umgekehrt lässt sich mit der Methode der kleinsten Quadrate nicht vorhersagen.
+- Bei einer zyklischen Firma ohne langfristigen Trend, aber mit kurzfristig beständiger Leistung, kann die Lage mit Regressions- und Korrelationsanalyse prognostiziert werden, solange der Aufschwung oder der Abschwung anhält.
+- Zwei Hauptprobleme der multiplen Regression als Prognose sind, welches die zentralen unabhängigen Variablen sind und wie empfindlich das prognostizierte Ergebnis auf Änderungen dieser Variablen reagiert.
+- Das Prognoseergebnis einer abhängigen Variable ist nicht genauer als die für die unabhängigen Variablen angenommenen Inputs.
+- Wie die naiven Verfahren unterstellt die Regression einen zugrunde liegenden Trend. Fehlt er kurz- und langfristig, taugen die Ergebnisse zur Prognose wenig.
+- Ein Regressionsschätzer zeigt nur Trends, positive oder negative, und hilft für sich nicht dabei, die Wahrscheinlichkeit zu bestimmen, dass eine Projektion schlechter ausfällt als erwartet.
+- Kennzahlen können die Verlässlichkeit von Projektionen prüfen, die mit Regressionstechniken erstellt wurden.
+- Liegt die Pro-forma-Nettomarge aus einer Regressionsprognose deutlich höher, als die Firma sie je zuvor erreicht hat, sollte der Analyst seine Prognosegleichungen überarbeiten.
+- Prognosegleichungen und Kennzahlenanalyse sind keine sich ausschließenden Alternativen, sondern ergänzende Untersuchungsverfahren.
+- Der Analyst der Central Railroad hält die Umsätze für normalverteilt mit einem Standardfehler der Schätzung von 10 Millionen Dollar.
+- Kennzahlen prüfen die Verlässlichkeit von Prognosen aus Regressionen. Liegt die Pro-forma-Nettomarge aus einer Regressionsprognose deutlich über allem, was die Firma bisher erreicht hat, sollte der Analyst seine Prognosegleichungen revidieren.
+- Prognosegleichungen und Kennzahlenanalyse sind ergänzende Untersuchungsmethoden.
+- Im Sharpe-Diagonalmodell können die Konstanten ai und bi geschätzt, durch eine Regressionsanalyse berechnet oder auf beide Arten bestimmt werden. Das Modell vereinfacht die Inputs, weil es der Regression direkt zugänglich ist.
+- Die angenommene Beziehung lautet: Rendite des Titels i gleich ai plus bi mal Rendite des Index plus ein Fehlerterm ci. Der Index kann der Dow Jones, der S&P 500, das Bruttoinlandsprodukt oder ein anderer sein. ci hat den Erwartungswert null und eine konstante Standardabweichung und ist mit der Indexrendite, mit sich selbst über die Zeit und mit den Fehlertermen der anderen Titel unkorreliert.
+- Die einfache Regression betrifft zwei Variablen, die multiple Regression mehr als zwei. Eine Variable wird als abhängig gewählt, die übrigen sind unabhängig; die Wahl hängt von der Sache der Variablen ab.
+- Die Beziehung kann linear oder nichtlinear sein. Ein Streudiagramm der Wertepaare hilft zu entscheiden, welche Form passt.
+- Die Kleinste-Quadrate-Gerade erfüllt Summe (Y − Ŷ) = 0 und minimiert die Summe der quadrierten Abweichungen. Dieselben Eigenschaften hat das arithmetische Mittel einer Wahrscheinlichkeitsverteilung.
+- Die Gerade lautet Y = a + bX. Die Normalgleichungen sind Summe Y = n a + b Summe X und Summe XY = a Summe X + b Summe X².
+- Der Achsenabschnitt ist a = Y quer − b mal X quer. Die Steigung ist b = (Summe XY − (Summe X mal Summe Y)/n) / (Summe X² − (Summe X)²/n), und das ist gleich rxy mal (sy/sx).
+- Ab etwa 20 Eingaben wird die Handrechnung lästig. Rechner erledigen auch multiple Regression und nichtlineare Kleinste Quadrate; die Handformeln erklären den mathematischen Vorgang, statt das Werkzeug der Lösung zu sein.
 
 ## Funktionsweise
 
@@ -307,6 +330,21 @@ aktualisiert: 2026-12-11
 - Das Regressions-Epsilon ist der Fehlerterm und misst den senkrechten Abstand zwischen der von der Gleichung vorhergesagten Rendite und dem tatsächlichen Ergebnis.
 - Im CAPM wird der risikofreie Satz einbezogen: rp minus rF gleich Alpha plus Beta mal (b minus rF). Für Ex-post-Rechnungen wird der Fehlerterm weggelassen.
 - Ist der risikofreie Satz konstant, ist das Regressions-Beta gleich dem CAPM-Beta.
+- Eine typische Analyse beginnt mit einer Prognose der gesamtwirtschaftlichen Aktivität, etwa Bruttoinlandsprodukt, Preise und Zinsniveau.
+- Manche Analysten erstellen eigene Aggregatprognosen. Andere stützen sich auf große ökonometrische Modelle, etwa das der Wharton School der University of Pennsylvania, heute betrieben als IHS Global Insight, und das der Brookings Institution.
+- Das Ergebnis der Aggregatprognose geht in das Branchenmodell, und der Output des Branchenmodells ist der Input der Firmenprognose.
+- Multiple Regression und Unternehmensmodellierung legen Werte für weit mehr Variablen genauer fest als die naiven Methoden.
+- Budgets und Abschlüsse spielen in fast jeder Prognosetechnik eine Rolle, auch wenn der Aufwand ihrer Nutzung stark schwankt.
+- Der Analyst probiert Kombinationen von Variablen und prüft die Koeffizienten der partiellen Bestimmung, das R² und die statistische Signifikanz, um die Kombination mit der besten Prognose zu finden.
+- Second Philadelphia setzt den Kurs als Funktion von Pt minus 1, Dt minus 1, St, L, r und i an. Pt ist der Kurs in Periode t, Pt minus 1 der durchschnittliche Kurs der Vorperiode, Dt minus 1 die Dividende der Vorperiode, St der erwartete Umsatz je Aktie, L der finanzielle Hebel als Debt to Equity, r die erwartete Kapitalrendite als EBIT zu Gesamtvermögen und i der erwartete Prime Rate.
+- Die geschätzte Gleichung lautet Pt gleich minus 6,50 plus 0,76 mal Pt minus 1 plus 0,15 mal Dt minus 1 plus 1,34 mal St minus 8,24 mal L plus 12,54 mal r minus 26,12 mal i.
+- Sharpes Indexmodell lautet µi gleich ai plus bi mal µI plus ci. Der Koeffizient bi ist bei gegebenem µI die Kovarianz CiI geteilt durch die Varianz des Index.
+- Stellt der Index den Markt gültig dar, ist bi gleich CiM geteilt durch σ²M, und der Regressionskoeffizient schätzt unmittelbar das systematische Risiko des Assets.
+- Jensens Maß, (µi minus reiner Zins) minus bi mal (µM minus reiner Zins), lässt sich per Regression schätzen.
+- Der Standardfehler der Schätzung ist sy·x = Wurzel aus Summe (Y − Ŷ)² / (n − 1). Ist er null, liegen alle beobachteten Werte auf der Geraden. Ohne linearen Zusammenhang ist er gleich der Standardabweichung sy der abhängigen Variable.
+- ry·x = Wurzel aus (1 − s²y·x / s²y). r² ist der Anteil der durch das lineare Modell erklärten Variation und liegt zwischen 0 und 1.
+- Die multiple Regression hat die Form Y = a ± b X1 ± c X2 ± d X3. R², das multiple Bestimmtheitsmaß, misst die Nähe zum gemeinsamen Bündel der unabhängigen Variablen. Partielle Bestimmtheitsmaße halten die übrigen unabhängigen Variablen konstant und sind von den einzelnen Bestimmtheitsmaßen verschieden.
+- Hohe R² bei sehr kleinem n können entstehen, weil zu wenige Beobachtungen Variabilität zeigen. R² misst Kovariation, nicht Kausalität. Ob das bestimmte R² von null abweicht, lässt sich mit dem F-Test prüfen. Serielle Korrelation der Störterme, besonders bei Zeitreihen, senkt die Effizienz der Schätzer; der Durbin-Watson-Test kann sie anzeigen.
 
 ## Voraussetzungen
 
@@ -337,6 +375,7 @@ aktualisiert: 2026-12-11
 - Serielle Restkorrelation ist mit der Ljung-Box-Statistik zu prüfen und nicht nur mit Durbin-Watson, das allein Lag 1 sieht.
 - Der Bau eines VAR umfasst drei Schritte: Ordnung über M(i) oder ein Informationskriterium, Schätzung per Kleinste Quadrate und gegebenenfalls Neuschätzung nach Streichen insignifikanter Parameter, dann Prüfung der Residuen mit Qk(m).
 - Damodaran würde Bilanzbetas fast nie verwenden und historische Marktbetas einzelner Firmen fast ebenso ungern. Bottom-up-Betas mitteln viele Regressionsbetas, passen Geschäftsmix und Verschuldung an und erlauben Betas je Geschäft. Die einzelnen Vergleichsbetas bleiben Regressionen, ihr Durchschnitt hat aber einen viel kleineren Standardfehler.
+- Auf jeder Stufe sind diejenigen unabhängigen Variablen zu wählen, die a priori als Bestimmungsgrößen sinnvoll sind. Ein statistisch sehr guter Fit ohne ökonomische Erklärung, etwa zwischen Umsatz und Vollmond, ist kaum zu verteidigen.
 
 ## Risiken und Grenzen
 
@@ -351,6 +390,14 @@ aktualisiert: 2026-12-11
 - Die Übertragung der Silber-Regression, die auf einer kleinen Stichprobe von Restricted Stock geschätzt ist, auf Privatfirmen ist gefährlich. Sie liefert immerhin einen Fahrplan, wie der Abschlag mit Umsatz und Gewinnlage variiert.
 - Die Regression des operativen Ergebnisses auf den Ölpreis trägt bei Exxon Mobil, muss aber bei kleineren und volatileren Rohstofffirmen nicht tragen.
 - Ein niedriges R², deutlich unter 0,8, bedeutet stärker gestreute Renditen, eine weniger verlässliche Ausgleichsgerade und instabile Alphas und Betas. Solche Alphas, Betas und abgeleitete Statistiken sollten ignoriert werden.
+- Für eine Reihe von Firmen gibt es keine langfristigen Trends der Leistung. Wirken Umsatz, Kosten und Gewinne annähernd stabil, besteht kaum ein Prognoseproblem. Firmen dieser Art sind jedoch nicht zahlreich.
+- Statistische Verfahren, die den Wechsel zwischen Auf- und Abschwung zu erfassen versuchen, liegen außerhalb des Rahmens dieses Buchs.
+- Für die Gleichung der Second Philadelphia werden R², die Koeffizienten der partiellen Bestimmung und F-Tests nicht angegeben. Serielle Korrelation ist zu vermuten, weil eine unabhängige Variable die verzögerte abhängige Variable ist.
+- Prognosegleichungen dieser Art sind mit großer Vorsicht zu nutzen. Angemessener ist, Aktienwerte statt Preise über fundamentale Beziehungen zu projizieren, etwa den Firmenumsatz zum Branchenumsatz und die Kosten zum Umsatz.
+- Ein niedriges R² kann das Vertrauen in den Schätzwert senken und Anlass geben, die historischen Eingangsdaten darauf zu prüfen, ob früher große Rückgänge vorkamen.
+- Das Beta-Konzept unterliegt allen Annahmen der Regressionsanalyse und der Effizienzmarkthypothese. Statistische Probleme und ökonomische Unvollkommenheiten können seinen Nutzen untergraben.
+- Betas kleiner Portfolios und einzelner Wertpapiere über kurze Zeiträume können hoch instabil sein. Für Betas großer Portfolios über lange Haltedauern gibt es Hinweise auf angemessene Stabilität.
+- Eine der wenigen gültigen Anwendungen dieses Regressionskoeffizienten ist ein Risiko-Rendite-Maß für große Portfolios. Beta ist bestenfalls ein Surrogat des Risikomaßes und kein Indikator künftiger Renditen.
 
 ## Beispiele
 
@@ -426,6 +473,19 @@ aktualisiert: 2026-12-11
 - Das operative Ergebnis von Exxon steigt um etwa 9,11 Milliarden Dollar je 10 Dollar höherem Ölpreis. 90 Prozent der Schwankung der Gewinne über die Zeit stammen aus den Ölpreisbewegungen.
 - Der Zusammenhang ist bei Exxon sehr stark, weil die Firma seit Jahrzehnten groß und stabil ist. Bei kleineren, sich noch entwickelnden Ölfirmen ist der Zusammenhang von Gewinn und Ölpreis voraussichtlich schwächer.
 - Im Beispiel sind Regressions-Beta 1,0 und Regressions-Alpha minus 0,1, aus mittlerer Monatsrendite 0,9 Prozent minus 1,0 mal 1,0 Prozent Benchmark. Die annualisierte Standardabweichung des Fehlerterms, das spezifische Risiko, beträgt 3,29 Prozent.
+- Für den jährlichen Lehrbuchabsatz der Branche gilt Si gleich 140,3 plus 2,7 mal Y plus 5,94 mal P. Si wird in Millionen gemessen, Y in Tausend und P in Millionen.
+- Bei einem Medianeinkommen Y von 40.000 Dollar und einer College-Bevölkerung P von 20.000.000 lautet die Projektion Si gleich 140,3 plus 2,7 mal 40 plus 5,94 mal 20 gleich 367,10, also 367.100.000 Dollar.
+- Mit Pt minus 1 gleich 22 Dollar, Dt minus 1 gleich 1 Dollar, St gleich 10, L gleich 0,40, r gleich 0,25 und i gleich 0,06 ergibt die Projektion einen Kurs von 22,04 Dollar.
+- Für Peason-Jackson gilt Sp gleich minus 50,6 plus 0,18 mal Si plus 0,03 mal N. Bei Si gleich 367,1 und N gleich 1280 ist Sp gleich 53,878 Millionen Dollar.
+- Für Consolidated lautet die Umsatzgleichung R gleich 72,72 plus 0,004 mal Y plus 4,26 mal P. R ist der Jahresumsatz in Millionen, Y das Pro-Kopf-Einkommen im Absatzgebiet und P die Bevölkerung des Absatzgebiets in Millionen.
+- Die Regressionsprognose des Umsatzes von Consolidated lautet 122,00 Millionen Dollar für 2015, 123,56 für 2016, 125,96 für 2017, 127,62 für 2018 und 130,52 für 2019.
+- Die dafür eingesetzten Werte sind für 2015 ein Y von 3.000 und ein P von 8,75 Millionen, für 2016 3.125 und 9,00, für 2017 3.300 und 9,40, für 2018 3.500 und 9,60, für 2019 3.800 und 10,00.
+- Für die Damenbekleidungsbranche hat ein Analyst die Gleichung SI gleich 240 plus 0,07 mal CS plus 1,23 mal WOM bestimmt; SI ist der Branchenumsatz in Millionen, CS der Bekleidungsumsatz in Milliarden und WOM die Zahl der Frauen zwischen 14 und 65 Jahren in Millionen.
+- Die eingesetzten Werte sind angenommen und keine Prognosen des US-Handels- oder Arbeitsministeriums: Bekleidungsumsatz in Milliarden und Frauen von 14 bis 65 in Millionen betragen 2015 1.553 und 90,5, 2016 1.620 und 91,3, 2017 1.710 und 92,1, 2018 1.806 und 91,0, 2019 1.926 und 90,5.
+- Für Winstone lautet die Gleichung SW gleich minus 1,54 plus 0,05 mal SI plus 0,02 mal SEL; SW ist der Firmenumsatz in Millionen, SI der Branchenumsatz in Millionen und SEL die Verkaufsausgaben in Tausend.
+- Das Verkaufsbudget von Winstone soll von 2015 bis 2019 jedes Jahr verdoppelt werden, weil das Management den Marktanteil weiter aggressiv steigern will.
+- Alberich Mining regressiert den Nettogewinn Y auf den Umsatz X der Jahre 2009 bis 2013. Summe Y = 10, Summe X = 60, Summe XY = 127, Summe X² = 730, n = 5, Angaben in Millionen. Daraus folgen b = 0,7 und a = −6,4, also Yc = −6,4 + 0,7X.
+- Im Illustrationsbeispiel der partiellen Maße, Y = a + b X1 + c X2 + d X3 mit (0,82), (0,91) und (0,41) sowie R² = 0,86, hängen 82 Prozent der Variation von Y, die nicht mit X2 oder X3 verbunden ist, zusätzlich mit X1 zusammen.
 
 ## Unterschiedliche Quellenpositionen
 

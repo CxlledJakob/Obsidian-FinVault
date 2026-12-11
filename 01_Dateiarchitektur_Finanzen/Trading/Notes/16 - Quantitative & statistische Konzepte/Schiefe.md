@@ -128,6 +128,12 @@ aktualisiert: 2026-12-11
 - Die Adjusted Sharpe Ratio von Pézier und White (2006) bestraft negative Schiefe über den Term (S geteilt durch 6) mal SR.
 - Die Skewness-Kurtosis-Ratio von Watanabe (2006) ist S geteilt durch K und wird zur Sharpe Ratio addiert, statt Portfolios allein nach der Sharpe Ratio zu ordnen. Höhere Werte sind besser.
 - Positiv schiefe Renditen erzeugen niedrigere d-Ratios.
+- Werden mäßig riskante und stark riskante Anleihen bis zur Endfälligkeit gehalten, sind ihre Renditeverteilungen stark schief: Der Erhalt der Nominalrendite ist in der Regel das beste Ergebnis, manchmal erhöht eine Kündigung über pari die Rendite, und Ausfälle verschiedener Grade ziehen sich nach links.
+- Die Verteilung der Renditen wird symmetrischer, je kürzer die betrachtete Haltedauer ist; bei einem Jahr Haltedauer liegt sie wahrscheinlich nahe an der Normalverteilung.
+- Die theoretische Rechtfertigung dafür, dass die erwartete Rendite riskanter Anleihen über dem risikolosen Satz liegt, ist die Abneigung der Anleger gegen Risiko im Allgemeinen und besonders gegen die Richtung der Schiefe.
+- Eine nicht schiefe Verteilung heißt symmetrisch. Positive Werte des Schiefemaßes SK werden negativen im Allgemeinen vorgezogen.
+- Positive Schiefe ist eine notwendige, aber nicht hinreichende Bedingung der Präferenz, ceteris paribus, für alle Familien von Nutzenfunktionen, die die Voraussetzungen stochastischer Dominanz dritten Grades erfüllen.
+- Die Normalverteilung ist vollkommen symmetrisch, deshalb fallen Mittelwert, Median und Modus zusammen.
 
 ## Funktionsweise
 
@@ -170,6 +176,7 @@ aktualisiert: 2026-12-11
 - Im Pinball-Beispiel ist die Schiefe 1,1095 / (9,0291 mal die Wurzel aus 9,0291) = +0,0409, mit m3 = 1,1095 und m2 = 9,0291.
 - Bei der Schiefe +0,0409 ist der rechte Rand der Verteilung nur ganz geringfügig länger als der linke.
 - Im Beispiel beträgt die Schiefe 0,08 und die Stichprobenschiefe 0,09, bei Summe der kubierten Abweichungen 114,99 und n gleich 24.
+- Im Dynamo-Beispiel summieren sich die gewichteten dritten Potenzen der Abweichungen auf −0,0408, und SK = −0,0404 / 0,0730 = −0,56. Die Verteilung ist negativ schief.
 
 ## Unterschiedliche Quellenpositionen
 

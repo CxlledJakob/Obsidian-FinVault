@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Working Capital
@@ -128,6 +128,28 @@ aktualisiert: 2026-12-01
 - Graham rechnete häufig das Net Working Capital je Aktie als groben Liquidationswert und gestand damit still ein, den Unternehmenswert oft nicht genauer bestimmen zu können.
 - Selbst bei geringem laufendem Geschäftswert schützt ein Kauf unter dem Net-Net-Working-Capital durch den ungefähren Liquidationswert des Umlaufvermögens allein, solange das Working Capital nicht überzeichnet ist und der Betrieb nicht schnell Kasse verbraucht. Die Firma könnte liquidieren, alle Verbindlichkeiten tilgen und mehr als den Marktpreis ausschütten.
 - Laufende Verluste können das Net-Net-Working-Capital schnell aufzehren. Vor dem Kauf ist der Zustand des laufenden Betriebs zu prüfen, ebenso außerbilanzielle und Eventualverbindlichkeiten wie unterfinanzierte Pensionspläne und Liquidationslasten aus Werkschließung und Umweltrecht.
+- Working Capital zu Gesamtaktiva ist (Umlaufvermögen minus kurzfristige Verbindlichkeiten) geteilt durch die Gesamtaktiva und misst die Liquidität der Gesamtaktiva samt der Working-Capital-Position.
+- Bei American Funeral Supplies beträgt diese Quote 2013 0,46, aus (2.821 minus 936) geteilt durch 4.136 Millionen Dollar. Die Reihe lautet minus 0,18, 0,07, 0,30 und 0,46 für 2010 bis 2013.
+- Der Working-Capital-Umschlag ist der Nettoumsatz geteilt durch (Umlaufvermögen minus kurzfristige Verbindlichkeiten) und zeigt den Cash-Zyklus der Firma. Bei AFS 2013 beträgt er 3,65, aus 6.883 geteilt durch (2.821 minus 936).
+- Die Reihe des Working-Capital-Umschlags lautet für 2010 nicht anwendbar, weil das Net Working Capital negativ ist, dann 21,30 (2011), 5,48 (2012) und 3,65 (2013).
+- Das Net Working Capital von AFS war 2010 negativ und 2013 stark positiv und macht einen ziemlich großen Anteil der Gesamtaktiva aus.
+- Die Working-Capital-Umschlagskennzahlen, vom Forderungsumschlag bis zum Working-Capital-Umschlag, geben Hinweise darauf, wie die Firma Forderungen und Vorräte in Kasse verwandelt.
+- Das Net Working Capital von American Funeral Supplies, Umlaufvermögen minus kurzfristige Verbindlichkeiten, war 2010 negativ und 2013 stark positiv und machte einen ziemlich großen Teil der Aktiva aus; Working Capital zu Gesamtvermögen lief von minus 0,18 über 0,07 und 0,30 auf 0,46.
+- Der Working-Capital-Umschlag ist 2010 nicht anwendbar, weil das Net Working Capital negativ ist, und beträgt danach 21,30, 5,48 und 3,65.
+- Das Basic Defensive Interval stieg von 102 über 121 und 113 auf 128 Tage.
+- Die Firma könnte die starke Liquidität abbauen, wenn ein attraktiver Übernahmekandidat kommt.
+- Firmen ohne großen Cashflow, aber mit großen Working-Capital-Positionen, insbesondere Kasse, können in ertragreichere Aktiva umschichten oder eine liquidierende Dividende zahlen. Dafür ist gewöhnlich ein Wechsel des Managements nötig.
+- Große Kassebestände oder erhebliche Bestände liquider Wertpapiere gehen oft mit einer schlechten Gewinnentwicklung einher. Wird die Liquidität durch den Kauf ertragbringender Aktiva abgebaut, gehört das in die Gewinnprognose.
+- Ist eine liquidierende oder teilweise liquidierende Bardividende möglich, gehört der Betrag in die Renditegleichung. Wird die Liquidität auf Kosten ertragbringender Aktiva gehalten und den Aktionären voraussichtlich nichts ausgeschüttet, bleibt die zusätzliche Liquidität außer Betracht, außer soweit sie das Risiko senkt.
+- Hohe Liquidität löst häufig Angebote auf die Kontrolle aus und hebt gewöhnlich den Aktienkurs. Ist die Wahrscheinlichkeit erheblich, ist der Erwartungswert zu quantifizieren.
+- Der Netto-Kassewert ist die Kasse minus alle Verbindlichkeiten. Finanzfirmen halten große Bestände an Kasse und marktfähigen Wertpapieren. Der Wechsel aus Kasse in Hypotheken oder Konsumentenkredite kann die Investitionsrendite heben.
+- Firmen mit großen Kassebeständen oder erheblichen Beständen liquider Wertpapiere zeigen oft eine schlechte Gewinnbilanz.
+- Erscheint es möglich, die Liquidität durch den Kauf ertragbringender Assets zu senken, soll der Analyst das in der Projektion des künftigen Gewinnstroms berücksichtigen.
+- Ist eine liquidierende oder teilweise liquidierende Bardividende möglich, gehört ihr Betrag in die Renditegleichung.
+- Wird der Liquiditätsüberschuss weder investiert noch ausgeschüttet, geht die zusätzliche Liquidität nur insoweit in die Bewertung ein, als sie das Risiko der Firma senken kann.
+- Hohe Liquidität löst häufig Übernahmeangebote auf die Kontrollmehrheit aus, und deren Wirkung ist gewöhnlich ein höherer Aktienkurs; ist die Wahrscheinlichkeit erheblich, soll der Analyst den Erwartungswert quantifizieren.
+- Finanzunternehmen halten häufig große Bestände liquider Assets und bieten deshalb gelegentlich die Chance, die Rendite zu erhöhen, indem Liquidität in Hypotheken oder Konsumentenkredite getauscht wird.
+- Firmen ohne großen Cashflow, aber mit großen Working-Capital-Positionen, besonders Kasse, können in höher rentierliche Assets wechseln oder eine Liquidationsdividende zahlen; gewöhnlich ist dafür ein Managementwechsel nötig.
 
 ## Funktionsweise
 
@@ -204,6 +226,8 @@ aktualisiert: 2026-12-01
 - Furniture Depot hat ein Noncash Working Capital von 1 Milliarde Dollar bei 5 Milliarden Umsatz, einen Nachsteuer-Betriebsgewinn von 250 Millionen, Nettoinvestitionsausgaben von 100 Millionen, ewiges Wachstum von 5 Prozent und Kapitalkosten von 9 Prozent. Die Aufgabe betrachtet eine Halbierung des Working-Capital-Bedarfs und daneben den Fall, dass das Gewinnwachstum dadurch auf 4,75 Prozent fällt.
 - In gedrückten Finanzmärkten notieren manche Aktien unter dem Net Working Capital je Aktie, und einige notieren unter dem Netto-Cash je Aktie, definiert als Kasse abzüglich aller Schulden.
 - InterTAN hatte Ende 1986 ein Net-Net-Working-Capital nach allen Schulden von rund 11 Dollar je Aktie, bei etwa 15 Dollar Buchwert und einem Kurs von 11 Dollar.
+- 2013 betragen die kurzfristigen Aktiva 2.821 Millionen Dollar und die kurzfristigen Verbindlichkeiten 936 Millionen, 2010 waren es 1.602 gegen 2.176 Millionen Dollar.
+- Leafy hat einen Netto-Kassewert von 1,50 Dollar je Aktie bei einem Buchwert von 5 Dollar und einem Kurs von 3 Dollar. Eine teilweise liquidierende Dividende wäre möglich, das Management zeigt dazu keine Neigung, und ein Managementwechsel ist in nächster Zeit unwahrscheinlich. Wahrscheinlicher ist die Anlage dieses Netto-Kassewerts in der Süßwarenfertigung zu mindestens 10 Prozent netto.
 
 ## Unterschiedliche Quellenpositionen
 

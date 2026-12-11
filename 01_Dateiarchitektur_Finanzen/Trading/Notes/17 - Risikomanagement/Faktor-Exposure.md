@@ -160,6 +160,12 @@ aktualisiert: 2026-12-11
 - Für die Ex-ante-Analyse im Beispiel wird angenommen, dass die strategische Asset-Struktur bei monatlichem Rebalancing über die Zeit stabil bleibt. Methodik und Annahmen stammen aus dem proprietären Modell der Firma WWW.
 - Die Risikoattribution soll nach Möglichkeit Ex-post- und Ex-ante-Analyse verbinden und beide abstimmen, um die Gültigkeit des Modells zu prüfen. Ändert sich das Modell im Analysezeitraum, sind Änderungen, Begründung und Folgen für die Analysehistorie offenzulegen.
 - Ein publiziertes Risikomodell ist mit Namen und Quelle zu nennen, eine Variante zusätzlich mit den Änderungen, ein proprietäres Modell mit einer groben Beschreibung. Dieselbe Offenlegung gilt für das Renditeattributionsmodell.
+- Das Sharpe-Diagonalmodell von 1963 setzt die Rendite eines Titels zu einem Index in Beziehung, etwa Dow Jones, S&P 500, Bruttoinlandsprodukt oder ein anderer: Rendite i gleich ai plus bi mal Rendite des Index plus ci. Für die Erwartungswerte gilt µi gleich ai plus bi mal µ des Index plus ci. ai und bi sind Konstanten, µ des Index ist die Indexrendite einschließlich Dividenden, und ci ist ein Fehlerterm mit Erwartungswert null und konstanter Standardabweichung.
+- Der Fehlerterm ci ist unkorreliert mit der Indexrendite, unkorreliert mit sich selbst über die Zeit und unkorreliert mit dem Fehlerterm jedes anderen Titels. Die Titel sind damit nur über ihre gemeinsame Beziehung zum Index korreliert. µi lässt sich als ai plus bi mal µ des Index schätzen.
+- σ von ci ist die Variation von µi, die nicht aus der Beziehung zum Index stammt. σi minus σ von ci ist der Teil der Gesamtvariation von µi, der aus der Variation der Indexrendite stammt.
+- Die Portfoliorendite ist die Summe von αi mal (ai plus ci) plus die Summe von αi mal bi, mal der Indexrendite. Der erste Term gilt als Anlage in die Eigenart der Titel, der zweite als Anlage in den Index.
+- Das Portfoliorisiko ist die Wurzel aus der Summe der Quadrate von αi mal σ von ci plus dem Quadrat der Summe von αi mal bi, mal der Varianz des Index. Der erste Term ist das Risiko aus den besonderen Merkmalen der einzelnen Titel, der zweite das Risiko aus dem Index.
+- Weil die Titel nur über den Index zusammenhängen, sind die von null verschiedenen Elemente der Kovarianzmatrix auf die Diagonale reduziert. Das erleichtert die Rechnung gegenüber der Schätzung und Invertierung der vollen Matrix.
 
 ## Funktionsweise
 
@@ -215,6 +221,7 @@ aktualisiert: 2026-12-11
 - Anleger in PRF zahlen eine zusätzliche Gebühr für einen Index, der einem traditionellen Mid-Cap-Value-Index sehr ähnlich ist.
 - PDP, das PowerShares DWA Momentum Portfolio, nutzt relative Stärke auf Einzelaktien, und Morningstar nennt als Benchmark den Russell Midcap Growth Index.
 - IWP, der iShares Russell Mid-Cap Growth, kostet 0,25 Prozent im Jahr bei 25 Prozent Umschlag, PDP kostet 0,67 Prozent bei 66 Prozent Umschlag.
+- Im Sharpe-Beispiel steht der Index bei 1000 und wird mit reinvestierten Dividenden am Jahresende bei 1100 erwartet, die Index-Standardabweichung ist 0,10, die Gewichte sind 0,2, 0,5 und 0,3. Die durchgerechnete Rendite ist (0,2) mal (0,06) plus (0,5) mal (−0,03) plus (0,3) mal (0,00), also 0,012 minus 0,015, plus 1,32 mal 0,10 gleich 12,9 Prozent. Der Faktor 1,32 ist (0,2) mal 0,1 plus (0,5) mal 2 plus (0,3) mal 1. Die Standardabweichung ist die Wurzel aus (0,2 mal 0,03) zum Quadrat plus (0,5 mal 0,20) zum Quadrat plus (0,3 mal 0,10) zum Quadrat plus 1,32 zum Quadrat mal 0,10 zum Quadrat, gleich der Wurzel aus 0,000036 plus 0,01 plus 0,0009 plus 0,017424, gleich der Wurzel aus 0,02836, gleich 16,8 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Gewinnzyklik
@@ -82,6 +82,9 @@ aktualisiert: 2026-11-29
 - Eine zyklische Firma weist im Abschwung gedrückte und im Boom hohe Gewinne aus. Keines von beiden trifft notwendig die wahre Ertragskraft.
 - Ist die Ursache vorübergehend, wird der laufende Gewinn durch einen normalisierten Wert ersetzt, geschätzt aus der Historie der Firma oder aus Branchenschnitten, und die Firma auf dieser Basis bewertet. Das ist der einfachste Weg.
 - Unterstellt wird, dass die Gewinne schnell auf ein normales Niveau zurückkehren und dass wenig verloren geht, wenn man diese Rückkehr sofort annimmt.
+- Aktien mit ausgeprägten Schwankungen von Umsatz, Gewinn und Dividende heißen zyklische Aktien. Die gesamtwirtschaftliche Aktivität prägt ihre Entwicklung deutlich, und ihre Bewertung hängt von einer zutreffenden Konjunkturprognose ab.
+- Typische zyklische Aktien sind die meisten Stahl-, Luftfahrt-, Automobil-, Eisenbahn- und Investitionsgüterwerte.
+- Die Dividenden zyklischer Aktien dürfen nicht als konstant angesetzt werden. Für jedes Jahr der Haltedauer ist die Dividende zu prognostizieren, und der Endkurs ist schwieriger als bei einer Income-Aktie, weil neben Zinsniveau und Unternehmensrisiko weitere Faktoren zählen.
 
 ## Funktionsweise
 
@@ -102,6 +105,8 @@ aktualisiert: 2026-11-29
 ## Risiken und Grenzen
 
 - Dieselbe Leistung kann je nach Markt verschieden zyklisch sein. Telefondienst gilt in den meisten entwickelten Märkten als nicht diskretionär und in Schwellenmärkten als diskretionär. Ein Durchschnittsbeta aus Telekomfirmen entwickelter Märkte unterschätzt das wahre Beta einer Telekomfirma im Schwellenmarkt.
+- Bei zyklischen Aktien fällt das Multiple in sehr guten Jahren, weil die Gewinne schneller steigen als die Kurse, und es steigt in schlechten Jahren, weil die Gewinne schneller fallen als die Kurse. Das ist bei der Prognose des Endkurses zu beachten.
+- Die Kurse zyklischer Aktien laufen in überdurchschnittlichen Jahren gut und in unterdurchschnittlichen schlecht, erreichen aber selten die Extreme des Gewinnmusters. Selbst zyklische Blue Chips haben keine weiten Bewegungen des ausgewiesenen Gewinns je Aktie.
 
 ## Beispiele
 

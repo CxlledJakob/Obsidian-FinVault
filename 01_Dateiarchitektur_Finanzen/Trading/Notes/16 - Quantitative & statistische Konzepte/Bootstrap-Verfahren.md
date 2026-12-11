@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Bootstrap-Verfahren
@@ -78,6 +78,8 @@ aktualisiert: 2026-11-29
 - Bootstrapping kann Konfidenzniveaus stützen, besonders bei bescheidenen Datenmengen, hängt aber von Annahmen darüber ab, wie die Märkte funktionieren, und diese Annahmen können unrealistisch sein.
 - Genaue Zeitreihen-Bootstraps und Simulationen setzen Ergodizität und Stationarität der Daten voraus.
 - Weil Finanzmärkte nichtstationär und nicht-ergodisch sind und Preissprünge sowie nicht-endliche Varianzen möglich sind, können Bootstrap-Simulationen eigene Probleme haben.
+- Der nichtparametrische Ansatz gilt als die vorherrschende Methode des Modellbaus, wenn kein parametrisches Modell unmittelbar passt, wenn Daten fehlen, oder beides.
+- Im Beispiel ist der stochastische Ansatz, das Resampling eingeschlossen, dem naiven Ansatz unter MAE, RMSE und MAPE überlegen, und die Medianprognose ist der Mittelwertprognose vorzuziehen.
 
 ## Funktionsweise
 
@@ -130,6 +132,9 @@ aktualisiert: 2026-11-29
 - Dieselben Realisationen liefern eine empirische Verteilung von x_{T+ℓ}; werden die Parameter als fest behandelt, ist das eine bedingte prädiktive Verteilung.
 - Eine prädiktive Verteilung im strengen Sinn enthält zusätzlich die Parameterunsicherheit; die Bootstrap-Verteilung hier tut das nicht, sofern die geschätzten Parameter als gegeben gelten.
 - Das zur Prognose verwendete Modell umfasst die dynamische Struktur und die Verteilung der Innovationen und soll vorher streng geprüft worden sein.
+- In der nichtparametrischen Simulation lässt man die Daten für sich sprechen, indem mit Zurücklegen aus den beobachteten Umsatzwachstumsraten der Stichprobe neu gezogen wird.
+- Es werden zwei jährliche Wachstumsfaktoren gezogen und daraus die Umsatzniveaus der Prognosejahre zusammengesetzt. Das wird vielfach wiederholt, im Beispiel 500-mal, und ergibt je Jahr eine Verteilung der Umsatzniveaus, ohne eine Modellverteilung festzulegen oder Parameter zu schätzen.
+- Aus der Ergebnisverteilung wählt der Prognostiker einen repräsentativen Wert. Gewöhnlich werden Mittelwert oder Median verwendet. Weichen sie stark voneinander ab, wird der Median vorgezogen.
 
 ## Voraussetzungen
 
@@ -167,6 +172,9 @@ aktualisiert: 2026-11-29
 - Für TT-4-91 liegt das 80-Prozent-Intervall auf der bei der beobachteten Rendite von plus 4,84 Prozent positionierten Bootstrap-Verteilung zwischen plus 0,62 und plus 9,06 Prozent.
 - Würde TT-4-91 auf 100 unabhängigen Stichproben gebacktestet und um jede mittlere Rendite ein 80-Prozent-Intervall gelegt, schlösse das Intervall in ungefähr 80 Stichproben die wahre erwartete Rendite ein.
 - Die 1- bis 5-Quartals-Prognosen der nichtlinearen Modelle für die US-Arbeitslosenquote werden mit diesem parametrischen Bootstrap berechnet.
+- Das Median-Resampling für SCI liefert 2,391 Milliarden Dollar für 2011 und 2,604 Milliarden für 2012, mit MAE 132, RMSE 144 und MAPE 0,055. Das Mittelwert-Resampling liefert 2,411 und 2,651, mit MAE 168, RMSE 183 und MAPE 0,071.
+- Über 2011 bis 2014 lauten die Median-Resampling-Prognosen 2,391, 2,604, 2,896 und 3,071 Milliarden Dollar, mit MAE 173, RMSE 205 und MAPE 0,068.
+- Die tatsächlichen Umsätze betrugen 2,316, 2,410, 2,551 und 2,994 Milliarden Dollar. Der Text hält das parametrische Modell im Beispiel nur deshalb für leicht besser, weil das prozentuale Umsatzwachstum symmetrisch und unter Diagnose nicht signifikant nichtnormal ist.
 
 ## Unterschiedliche Quellenpositionen
 

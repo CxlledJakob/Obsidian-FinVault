@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Holding Period
@@ -111,6 +111,28 @@ aktualisiert: 2026-11-29
 - Die meisten Firmen brauchen über zehn Jahre wertschaffender Cashflows, um ihren Aktienkurs zu rechtfertigen.
 - Nur etwa 10 bis 15 Prozent des Preises der Aktien im Dow Jones Industrial Average stammen aus den Dividenden der nächsten fünf Jahre.
 - Hochfrequenzhandel und quantitative Fonds sind heute prominenter als in früheren Generationen. Der vermögensgewichtete Umschlag von Publikumsfonds ist seit dem Dotcom-Hoch im Jahr 2000 gesunken.
+- Neben Rendite und Sicherheit der Anleihe ist die gewünschte Haltedauer zu beurteilen; neben dem Geschäfts- und Finanzrisiko des Emittenten besteht ein Marktrisiko, weil das Zinsniveau mit den Wirtschaftsbedingungen schwankt und die Kurse sich gegenläufig zum Marktzins bewegen.
+- Ein jäher Kursrückgang durch höhere Zinsen kann den Halter zwingen, die Anleihe bis zur Endfälligkeit zu behalten, den sogenannten Lock-in-Effekt, um realisierte Kapitalverluste zu vermeiden; ein Opportunitätsverlust entsteht, ob er realisiert wird oder nicht.
+- Erfordert Planung oder Notwendigkeit einen Verkauf vor Fälligkeit, erzeugt der dann geltende Zins einen Kapitalverlust oder -gewinn; dieses zusätzliche Risiko aus Lock-in oder Kapitalverlust ist beim Kauf zu berücksichtigen.
+- Die gewünschte Haltedauer kann außerhalb der Kontrolle des Anlegers liegen: Losziehung im Tilgungsfonds kann sie verkürzen, und die meisten Unternehmensanleihen sind kündbar, sodass eine Kündigung die erwartete Haltedauer verkürzt.
+- Viele Vertragsurkunden enthalten einen aufgeschobenen Kündigungsschutz, gewöhnlich fünf bis zehn Jahre. Zur Refinanzierung wird nur gekündigt, wenn der Emittent zu einem Satz unter dem laufenden Kupon refinanzieren kann.
+- Der beste Kündigungsschutz in Hochzinsphasen sind früher zu niedrigeren Kupons begebene Anleihen; sie notieren mit großem Abschlag und müssten stark steigen, bevor der Kurs den Kündigungspreis erreicht.
+- Anleihen sind typischerweise bis nahe zur Endfälligkeit etwas über pari kündbar; ein starker Zinsrückgang kann den Emittenten auch gegen eine Prämie zur Kündigung bewegen und die tatsächliche Laufzeit verkürzen. Die Kündigungsmöglichkeit kann verhindern, dass der Kurs bei fallenden Zinsen eine erhebliche Prämie erreicht.
+- Zwei ähnliche Anleihen, eine mit großem Abschlag und eine mit hohem Kupon, können wegen dieses impliziten Unterschieds im Kündigungsschutz zu verschiedenen Renditen bis zur Endfälligkeit notieren.
+- Erwartet der Analyst fallende Zinsen, soll er sich auf Anleihen mit stärkerem Kündigungsschutz konzentrieren, zum Beispiel tief im Abschlag, die nicht notwendig gekündigt werden; die passende Rendite ist dann die bis zur Endfälligkeit. Erwartet er steigende Zinsen, ist schon der Kauf langfristiger Anleihen infrage zu stellen.
+- Die Renditeabstände von Anleihen mit verschiedenen Kündigungsmerkmalen, also angebotenen Prämien und Aufschubfristen, weiten sich in Hochzinsphasen und gehen zurück, wenn die Zinsen niedrig sind.
+- Die Kündigungsklausel hat insgesamt die realisierten Renditen von Unternehmensanleihen gesenkt, die bei hohen Zinsen begeben wurden.
+- Auch die Kurse der bestbewerteten Anleihen fallen, wenn das allgemeine Zinsniveau steigt; die Kurse risikoarmer Anleihen reagieren stärker auf Zinsänderungen als die hochriskanter Titel, weil der reine Zinsanteil an ihrer Rendite höher und der Risikoanteil kleiner ist.
+- Käufer von 2,5-Prozent-AAA-Anleihen Anfang der 1950er Jahre, die keinen Kursrückgang für möglich hielten, sahen in den 1960er Jahren Abschläge von 30 und 40 Punkten unter pari; bei dem durch die Fed-Politik mit QE-1, QE-2 und weiteren Programmen erzeugten Niedrigzinsumfeld kann sich die Geschichte wiederholen.
+- Langfristige US-Staatsanleihen tragen Kursschwankungsrisiko, weil alle Anleihekurse sich mit den Zinsen ändern; selbst hinsichtlich Kupon und Tilgung sicherste Anleihen können mit großem Abschlag notieren.
+- Die Ba/BB-Anleihen von High Flyer Airlines werden für spekulative Konten auf eine Haltedauer von drei Jahren geprüft; Kupon 6 Prozent, Kaufkurs 84, und es wird erwartet, dass der Kurs mit fallenden Zinsen steigt, bei einer gewissen Chance des Rückgangs.
+- Die geschätzte Kursverteilung über drei Jahre ist Wahrscheinlichkeit 0,1 auf 81, 0,3 auf 87 und 0,6 auf 93.
+- Die Consolidated 5s, von S&P mit AA und von Moody’s mit Aaa bewertet, haben minimales Ausfallrisiko, aber ein Zinsanstieg kann vor der Fälligkeit einen Kapitalverlust oder eine eingefrorene Position erzeugen.
+- Die Prognose der Zinsen gleichwertiger Papiere im nächsten Jahr ist Wahrscheinlichkeit 0,2 auf 7,4 Prozent, 0,5 auf 6,8 Prozent und 0,3 auf 6,2 Prozent; gefragt ist die Wahrscheinlichkeit eines buchmäßigen Kapitalverlustes bis zum nächsten Jahr und die erwartete Rendite bei Verkauf im nächsten Jahr. Gekauft wird die zu 90 notierende Emission 2014.
+- Die Haltedauer ist bei Aktien wie bei Anleihen und Vorzugsaktien wichtig, weil niemand ein Papier unendlich hält. Beim Verkauf entstehen Kursgewinne oder Kursverluste.
+- Preisänderungen über die Haltedauer entstehen aus drei Quellen: geänderte Marktzinsen, ein geändertes Risikoprofil der Firma oder geänderte Erwartungen über die Dividenden nach der Haltedauer.
+- Die Rendite eines Käufers, der heute P0 zahlt und in n Jahren zu Pn verkauft, erfüllt P0 gleich der Summe der abgezinsten Dividenden von t gleich 0 bis n plus Pn geteilt durch (1 plus i) hoch n.
+- Die beste Schätzung von Pn im Zeitpunkt 0 ist der Barwert der Dividenden ab dem Jahr n plus 1. Setzt man sie ein, entsteht wieder das unendliche Dividendenmodell.
 
 ## Funktionsweise
 
@@ -141,6 +163,8 @@ aktualisiert: 2026-11-29
 - Bei reinen Intraday-Positionen sind die Finanzierungskosten null.
 - Die Strategie niedriger gegen hoher Trailing-Kurs-Gewinn-Verhältnisse am MSCI World von 1980 bis 2005 wird mit einjähriger Haltedauer und jährlichem Rebalancing gemessen: die Dezile entstehen zu Jahresbeginn, die Performance über die folgenden zwölf Monate.
 - An jedem Handelstag wird jeder Trade so objektiv wie möglich einer Haltedauer zugeordnet, zusammen mit Strategie, Produktgruppe und Überzeugung.
+- Ob die Rendite bis zur Endfälligkeit oder die Rendite bis zur ersten Kündigung zu verwenden ist, hängt von der langfristigen Zinsprognose ab: Bleiben die Sätze oder fallen sie weiter, wird die Anleihe mit hoher Sicherheit gekündigt, und die Rendite bis zur ersten Kündigung ist richtig; wird ein Anstieg erwartet, besonders über den laufenden Kupon hinaus, lässt sich für die Rendite bis zur Endfälligkeit argumentieren.
+- Wird die Anleihe bis zur Endfälligkeit gehalten, ist die Verteilung der Renditen riskanter Anleihen stark schief; bei kürzerer Haltedauer wird sie symmetrischer, und bei einem Jahr Haltedauer, Endkurs plus Einkommen gegen Anfangskurs, liegt sie wahrscheinlich nahe an der Normalverteilung.
 
 ## Risiken und Grenzen
 
@@ -163,6 +187,12 @@ aktualisiert: 2026-11-29
 - Dieselbe Tabelle zeigt als Jahressumme Devisen 3,3 Prozent, Rohstoffe 5,1 Prozent, Festzins minus 0,6 Prozent, Aktien minus 0,1 Prozent und Cross-Sectional 1,2 Prozent.
 - Der Großteil dieser Beispielrenditen kommt aus Devisen und Rohstoffen und aus den kurzen und mittleren Fristen.
 - Die Einzelwerte lauten, kurz, mittel und lang: Devisen 2,1, 0,9 und 0,3 Prozent, Festzins 0,5, minus 0,5 und minus 0,6 Prozent, Rohstoffe 0,8, 3,2 und 1,1 Prozent, Aktien minus 0,3, 1,2 und minus 1,0 Prozent, Cross-Sectional 0,3, 1,0 und minus 0,1 Prozent.
+- Für die Royal 5s of 2034, 2014 zu 800 gekauft und zehn Jahre gehalten, beträgt die Haltedauerrendite 6,25 Prozent bei unverändertem Kurs 80, 7,06 Prozent bei Kurs 90 und 7,78 Prozent bei pari; die Wahrscheinlichkeiten dieser Zinspfade sind 0,6, 0,3 und 0,1, und die Rendite bis zur Endfälligkeit von 6,67 Prozent liegt über der erwarteten Zehnjahresrendite von 6,55 Prozent.
+- Mit Wahrscheinlichkeit 0,588 werden wegen steigender Zinsen nur 6,25 Prozent verdient, mit Wahrscheinlichkeit 0,020 im Ausfall nur 1,60 Prozent.
+- Grand Union Power wird fünf Jahre gehalten, Dividende 2 Dollar, Kaufkurs 23,375 Dollar, erwarteter Kurs in fünf Jahren 25 Dollar bei einem dann erwarteten Yield von 8 Prozent. Die erwartete Rendite ist etwa 12 Prozent.
+- Bei zyklischen Aktien ist für jedes Jahr der Haltedauer eine eigene Dividende zu prognostizieren, und der Endkurs ist schwieriger als bei Income-Aktien.
+- Bei Wachstumsaktien sind die Dividenden in der nahen Haltedauer oft vernachlässigbar oder null. Die Rendite entsteht aus der Kurssteigerung bis zum Endkurs, und dieser Endkurs hängt am Dividendenstrom nach dem Horizont.
+- Der CEA-Käufer vom Ende 2014 bis 2019 erwartet bei Kauf zu 138 Dollar und Endkurs 199,40 Dollar eine zusammengesetzte Jahresrendite von 12 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -148,6 +148,28 @@ aktualisiert: 2026-12-11
 - Eine Kovarianz von 55 Prozent, im Beispiel Boeing mit dem Markt, sagt allein nicht, ob die Anlage riskanter oder sicherer ist als der Durchschnitt. Deshalb wird durch die Marktvarianz standardisiert.
 - Das Beta aus der Regression der Aktienrendite auf die Marktrendite ist die Steigung, und diese Steigung ist die Kovarianz der beiden Renditen geteilt durch die Varianz der Marktrendite.
 - Der Nontrading-Bias drückt die Kovarianz und damit das Beta: Renditen in Zeiten ohne Handel werden null gesetzt, obwohl der Markt sich bewegt hat, und die Korrelation der Aktienrendite mit dem Markt sinkt.
+- Für die Bewertung optimaler Portfolios werden zwei Parameter gebraucht: die erwartete Rendite aus dem Halten eines Papiers und die Kovarianzen der Renditen aller Papiere im Portfolio.
+- Die Varianz muss vorliegen, bevor die Kovarianzen geschätzt werden können.
+- Die Standardabweichung eines Portfolios ist die Wurzel aus der Doppelsumme über i und j von αi mal αj mal Cij, wobei Cij die Kovarianz der Renditen von Titel i und j ist.
+- Neben der erwarteten Rendite und der Standardabweichung jedes Titels ist die Kovarianz jedes Titels mit jedem anderen zu schätzen. Das sind (n zum Quadrat minus n) geteilt durch 2 Kovarianzen, bei n gleich 1000 also 499.500.
+- Die Rechenverfahren verlangen in der Regel, die Kovarianzmatrix für jedes zu analysierende Portfolio zu invertieren. Die Inversion einer 1000-mal-1000-Matrix ist selbst mit Computer extrem zeitaufwendig.
+- Das Minimum-Risiko-Portfolio bei vorgegebener erwarteter Rendite µ* und voller Anlage minimiert die Doppelsumme αi αj Cij plus λ1 mal (Summe αi µi minus µ*) plus λ2 mal (Summe αi minus 1). Die λ sind Lagrange-Multiplikatoren und konzeptionell ein Dual der Programmierung oder ein Schattenpreis.
+- Die Varianz eines Drei-Titel-Portfolios ist α1 zum Quadrat mal σ1 zum Quadrat plus α2 zum Quadrat mal σ2 zum Quadrat plus α3 zum Quadrat mal σ3 zum Quadrat plus 2 α1 α2 C12 plus 2 α1 α3 C13 plus 2 α2 α3 C23. Nach Einsetzen der Gewichtssumme eins ist das die Gleichung einer Ellipse. Alle Portfolios mit derselben Varianz liegen auf einer solchen Isovarianzkurve; größere gleiche Varianzen bilden größere Ellipsen mit demselben Zentrum, und dieses Zentrum ist das Minimum-Varianz-Portfolio.
+- Quadratische Programmierung kann Ungleichungen als Nebenbedingungen verarbeiten, aber keine negativen Variablen wie Hebel oder Leerverkäufe. Die Verfahren über Ableitungen verhalten sich in beiden Punkten umgekehrt. Künstliche Variablen oder zusätzliche Lagrange-Nebenbedingungen heben diese Grenzen auf. Die Inputs µi, σi und Cij sind in allen Fällen dieselben.
+- Das Sharpe-Diagonalmodell nimmt an, dass Titel nur über einen Index korreliert sind, und reduziert damit die von null verschiedenen Elemente der Kovarianzmatrix auf die Diagonale.
+- Der nicht diversifizierbare Teil des Risikos eines einzelnen Wertpapiers ist die Kovarianz seiner Renditen mit dem Markt insgesamt: CiM gleich σi mal σM mal riM.
+- Sharpe (1964) bestimmt den Preis eines Wertpapiers nicht nach seinem Gesamtrisiko, weil es mit anderen kombiniert wird und ein Teil des Einzelrisikos durch Diversifikation entfällt, sofern nicht alle vollkommen positiv korreliert sind.
+- Die Security Market Line setzt die Rendite einzelner Wertpapiere zu ihrer Kovarianz mit dem Markt in Beziehung. Im Gleichgewicht und unter den Annahmen des Kapitels liegen die Parameter jedes Wertpapiers auf dieser Linie.
+- Das Risiko eines Portfolios ist die gewichtete Summe des nicht diversifizierbaren Risikos seiner Bestandteile, deshalb liegen im Gleichgewicht auch alle Portfolios auf der Security Market Line.
+- Ist CiM kleiner als die Varianz der Marktrendite σ²M, sind die marktbedingten Renditeänderungen des Wertpapiers kleiner als die Marktänderungen selbst, und das Wertpapier gilt als defensiv.
+- Mehrere Autoren unterscheiden defensive und aggressive Wertpapiere danach, ob die Kovarianz mit dem Markt kleiner oder größer ist als die Varianz der Marktrendite.
+- Im CAPM müssen neben den erwarteten Renditen, den Varianzen und dem risikofreien Zins die Kovarianzen aller Wertpapiere untereinander bestimmt werden.
+- Das relevante Risikomaß ist die erwartete Rendite eines Wertpapiers im Verhältnis zu seiner Kovarianz mit dem Marktportfolio. Die Beziehung zwischen Marktkovarianz und erwarteter Rendite heißt Securities Market Line.
+- Beta setzt diese Kovarianz der Wertpapierrenditen mit dem Marktportfolio ins Verhältnis zur Varianz des Marktportfolios.
+- Die Kovarianz zweier Zufallsvariablen ist Cov(X, Y) = E[(X − µX)(Y − µY)] und nach dem Ausmultiplizieren E(XY) − µX µY. Sie zeigt, wie die beiden Größen sich gemeinsam verändern.
+- Es gilt Cov(X, Y) = ρxy σx σy.
+- Die Varianz der Summe ist V(Y) + V(X) + 2 Cov(X, Y). Bei Renditeanteilen α wird die Kovarianz mit 2 αy αx gewichtet: V = αy² V(Y) + αx² V(X) + 2 αy αx Cov(Y, X).
+- Die Stichprobenkovarianz ist SXY = 1/(n−1) mal Summe (Xi − X quer)(Yi − Y quer). Vereinfacht gilt (n−1)SXY = Summe Xi Yi minus n mal X quer mal Y quer.
 
 ## Funktionsweise
 
@@ -179,6 +201,16 @@ aktualisiert: 2026-12-11
 - Je Periode wird die Portfoliorendite über dem Portfoliomittel mit der Benchmarkrendite über dem Benchmarkmittel multipliziert. Gleiches Vorzeichen liefert einen positiven Beitrag, ungleiches Vorzeichen einen negativen.
 - Positive Kovarianz heißt, die Renditen gehören zusammen und bewegen sich gemeinsam. Negative Kovarianz heißt, sie laufen gegenläufig. Eine niedrige oder fast null betragende Kovarianz heißt, zwischen Portfolio und Benchmark besteht kein Zusammenhang.
 - Für sich genommen ist die Kovarianz schwer zu deuten; die Korrelation standardisiert sie.
+- Sharpes Beta bei gegebenem µI ist die Kovarianz des Wertpapiers mit dem Index, CiI, geteilt durch die Varianz des Index σ²I. Stellt der Index den Markt gültig dar, ist bi gleich CiM geteilt durch σ²M.
+- Die Gleichgewichts-Risikoprämie ist (µi minus reiner Zins) gleich [(µM minus reiner Zins) geteilt durch σ²M] mal CiM, gleich (µI minus reiner Zins) mal bi.
+- Die Abszisse eines Punkts auf der Security Market Line in Einheiten von bi ist das 1/σ²M-fache der Abszisse desselben Punkts in Einheiten von CiM.
+- Ist die Kovarianz CiM größer als die Varianz der Marktrendite, reagiert das Wertpapier überproportional auf Marktänderungen und gilt als aggressiv. Ist sie kleiner, gilt es als defensiv.
+- Defensive Wertpapiere haben ein bi kleiner als eins, aggressive ein bi größer als eins.
+- Ein Markowitz-Ansatz für alternative Anlagen müsste die Kovarianz der Renditen zwischen jedem Bestand und jedem anderen Bestand schätzen. Dafür ist ein Indexansatz nötig.
+- Der Sharpe-Einzelindex ist für gemischte Assetportfolios wahrscheinlich zu grob, weil kein einzelner Index wie das Bruttoinlandsprodukt oder der Prime Rate alle Assets treffen könnte, ohne viel Rauschen einzuschließen.
+- Die erste Form des Mehrfachindexmodells bezieht die Renditen jeder Assetklasse auf ihren passenden Index und verknüpft die Indizes mit einem Markowitz-Kovarianzansatz. Die zweite stapelt ein Indexmodell auf ein anderes, oft mit dem Bruttoinlandsprodukt als oberem Index.
+- Im Einperioden-Revisionsmodell ist Cij die Kovarianz der Rendite zwischen Wertpapier i und j. Maximiert wird Z gleich der Summe von (1 plus µi) mal γi minus λ mal der Doppelsumme γi mal γj mal Cij.
+- Leerverkäufe und Kreditaufnahme sind in diesem Revisionsmodell ausgeschlossen: αi, βi und γi sind für alle i von 0 bis n größer oder gleich null.
 
 ## Voraussetzungen
 
@@ -190,6 +222,7 @@ aktualisiert: 2026-12-11
 - Prognostizierte Renditen, Ledoit-Wolf-Shrinkage und Black-Litterman-Sichten lassen sich in den hierarchischen Ansatz einbauen.
 - Dieselbe Idee, Matrixinversionen zu vermeiden, kann instabile Verfahren wie VAR oder VECM ersetzen.
 - Weitere Einsätze bei fast singulärer Kovarianzmatrix sind die Kapitalallokation auf Manager, algorithmische Strategien, Bagging, Boosting und Random-Forest-Prognosen.
+- Die Aufgabe des Analysten ist die Schätzung der Wertpapierrendite, des Risikos und der Kovarianz mit den Renditen der anderen Wertpapiere.
 
 ## Regeln und Kriterien
 
@@ -201,6 +234,8 @@ aktualisiert: 2026-12-11
 - Die Annahme einer diagonalen Kovarianzmatrix bringt dem Inverse-Varianz-Portfolio etwas Stabilität, seine Varianz liegt aber weiter über der von Hierarchical Risk Parity.
 - Simulierte Renditen verfehlen serielle Korrelationen, die in historischen Strategierenditen stecken können, in die Zukunft fortbestehen und den maximalen Drawdown in der realen Welt senken können.
 - Historische Strategierenditen erfassen diese Korrelationen vollständig.
+- Die zweite Indexform ist leichter zu lösen, weil das Sharpe-Modell zweimal läuft, zuerst auf den Assets und dann auf den Indizes. Das zweistufige Schätzen erzeugt viel Rauschen.
+- Über die Zeit ändern sich die Kovarianz der Aktie mit anderen Wertpapieren, die Erwartungen an Ertragskraft und Dividende, das Risiko, der Kurs und das Zinsniveau. Jeder dieser Faktoren kann das Portfolio suboptimal machen und eine Revision erfordern.
 
 ## Beispiele
 
@@ -218,6 +253,8 @@ aktualisiert: 2026-12-11
 - Die Hauptkomponentenanalyse der Stichprobenkovarianz der fünf Monats-Logrenditen von IBM, Hewlett-Packard, Intel, J.P. Morgan Chase und Bank of America hat die Eigenwerte 284,17, 112,93, 57,43, 46,81 und 29,87, die Anteile 0,535, 0,213, 0,108, 0,088 und 0,056 sowie die kumulierten Anteile 0,535, 0,748, 0,856, 0,944 und 1.
 - Für Hang Seng und Nikkei 225 beträgt der EWMA-Parameter lambda etwa 0,9305.
 - Im Beispiel ist die Kovarianz 338,44 geteilt durch 24 gleich 14,1. Das Regressions-Beta ist diese Kovarianzbeziehung geteilt durch die Benchmark-Abweichungsquadratsumme, 338,44 geteilt durch 338,83 gleich 1,0.
+- Für die Aktien X und Y ist E(XY) = (4.000)(1.000)(0,5) + (−2.000)(0)(0,5) = 2.000.000, das Produkt der Mittel (1.000)(500) = 500.000 und die Kovarianz 1.500.000.
+- Die Portfoliovarianz ist 9.000.000 + 250.000 + 2 mal 1.500.000 = 12.250.000.
 
 ## Unterschiedliche Quellenpositionen
 

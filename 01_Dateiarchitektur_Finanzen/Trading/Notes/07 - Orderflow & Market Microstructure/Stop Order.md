@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Stop Order
@@ -32,6 +32,8 @@ aktualisiert: 2026-12-01
 - Ein Bruch der Unterstützung löst die dort liegenden Sell-Stops aus und treibt den Preis weiter nach unten; beim Widerstand ist es symmetrisch.
 - Diese Niveaus können die täglich von Banken oder Brokern gemeldeten sein oder runde Zahlen nahe dem aktuellen Preis.
 - High-Frequency-Händler legen nahe der Unterstützung große Verkaufsorders, um den nächsten Tick zu drücken, die Stops auszulösen und die Shorts danach zu decken.
+- Eine Stop Order setzt einen Preis über oder unter dem aktuellen Kurs. Erreicht der Markt diesen Preis, soll eine Kauf-Market-Order beziehungsweise eine Verkaufs-Market-Order ausgelöst werden.
+- Eine Stop-Loss-Order kann wenige Punkte unter dem aktuellen Markt liegen, um das Abwärtsrisiko zu begrenzen. Ist der Preis erreicht, wird die Order in die Reihe zur Ausführung gestellt.
 
 ## Funktionsweise
 

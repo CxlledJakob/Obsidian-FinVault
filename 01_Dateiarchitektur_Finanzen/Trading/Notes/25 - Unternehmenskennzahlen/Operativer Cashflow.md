@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Operativer Cashflow
@@ -110,6 +110,13 @@ aktualisiert: 2026-12-01
 - Das Ausfallrisiko hängt erstens an der Fähigkeit, operative Cashflows zu erzeugen, und zweitens an den finanziellen Verpflichtungen aus Zins und Tilgung. Hohe Cashflows relativ zu diesen Pflichten senken das Risiko. Firmen mit bedeutenden bestehenden Investitionen, die hohe Cashflows erzeugen, haben niedrigeres Ausfallrisiko als Firmen ohne solche Investitionen.
 - Auch die Volatilität zählt: stabilere operative Cashflows senken das Ausfallrisiko. Dividenden und neue Investitionsausgaben sind keine finanziellen Verpflichtungen in diesem Sinn, weil sie sich ohne rechtliche Folgen aufschieben lassen.
 - Standard & Poor’s definiert Funds from Operations zu Schuld als Jahresüberschuss plus Abschreibungen, geteilt durch die Schuld. In derselben Tabelle wird der freie operative Cashflow zu Schuld als Funds from Operations zu Schuld geführt und der diskontierte Cashflow zu Schuld als diskontierte Cashflows geteilt durch die Schuld.
+- Variable Kosten ändern das Risiko des Cashflows nicht: Die Wahrscheinlichkeit, dass Umsatz minus variable Kosten unter null liegt, gleicht der Wahrscheinlichkeit, dass der Umsatz unter null liegt, sofern die variablen Kosten je Umsatz unter 1 sind; sie senken den Mittelwert und ziehen die Streuung proportional zusammen, sodass σavc/µavc = σs/µs.
+- Fixkosten erhöhen das Risiko der Firmenflüsse: σafc/µafc = Zσs / (Zµs − FC) ist größer als σs/µs, und die Wahrscheinlichkeit steigt, dass der Fluss aufgezehrt ist, bevor der Anspruch eines bestimmten Gläubigers bedient ist.
+- Die Wirkung der Fixkosten ist dieselbe, ob sie aus operativem Hebel, etwa Gehältern, oder aus finanziellem Hebel, also Zinsen, stammen.
+- Definiert man FC als die Fixkosten des eigenen Anspruchs zuzüglich aller vorrangigen Ansprüche, steigt die Variation, je weiter man zu nachrangigeren Papieren geht.
+- Operative Fixkosten haben in der Regel den höchsten Rang; sind sie groß, kann selbst der vorrangigste Anleihegläubiger gefährdet sein. Weil schon der Ausfall der nachrangigsten Emission die Firma in die Insolvenz werfen kann, müssen auch die vorrangigen Gläubiger darauf achten, dass alle Fixkosten gedeckt sind.
+- Firmen mit großen operativen Fixkosten können gewöhnlich nur eine bescheidene Schuld aufnehmen, ohne erhebliche Risikoprämien zu zahlen; große operative und finanzielle Fixkosten relativ zu µs sind zu vertretbaren Sätzen möglich, wenn die Umsatzschwankung σs klein ist, zum Beispiel bei öffentlichen Versorgern.
+- In der Modellierung wird die Reinvestition gleich der Abschreibung gesetzt, sodass Periodenabgrenzung und Cashflow übereinstimmen.
 
 ## Funktionsweise
 

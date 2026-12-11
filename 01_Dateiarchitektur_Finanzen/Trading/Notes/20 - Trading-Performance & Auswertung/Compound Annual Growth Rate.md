@@ -62,6 +62,18 @@ aktualisiert: 2026-12-11
 - Sind die Renditen nicht konstant, ist das arithmetische Mittel positiv verzerrt und die annualisierte Rendite liegt immer darunter.
 - Aufgezinst über die ganze Periode trifft die annualisierte Rendite die ursprüngliche kumulierte Rendite, das arithmetische Mittel nicht. Sie ist der bessere Indikator für das Endvermögen. Performanceanalysten sollen annualisierte Renditen verwenden.
 - Für die historische Performance ist der konstante Aufzinsungssatz nötig, der denselben Endwert erzeugt wie die historische Renditereihe.
+- Die CAGR ist das geometrische Mittel der Bruttorenditen minus eins und hat die definierende Eigenschaft, dass ihre N-fache Aufzinsung den terminalen Bruttorenditefaktor immer wiederherstellt. Der interne Zinsfuß wird dafür manchmal genannt, passt aber nicht vollkommen, deshalb bleibt der Text bei CAGR.
+- Das geometrische Mittel der Bruttorenditen ist höchstens das arithmetische, also liegt die CAGR höchstens beim Durchschnitt der prozentualen Renditen. Stets ist der terminale Faktor höchstens das arithmetische Mittel hoch N, und dieses Mittel stellt den Endwert nicht wieder her.
+- Weder die Summe noch der Durchschnitt der prozentualen Renditen, auf den Anfangskurs angewendet, stellt den Endwert wieder her. Diese Eigenschaft braucht die spätere, widerspruchsfreie Analyse.
+- Über 30 Jahre wuchs der Umsatz von American Funeral Supplies von weniger als 10 Millionen Dollar auf knapp unter 7 Milliarden Dollar, mit einer zusammengesetzten Rate von 24,4 Prozent.
+- Die Jahreswachstumsraten des Umsatzes betrugen 2010/11 (4.814 − 4.666) / 4.666 = 0,032, 2011/12 (5.976 − 4.814) / 4.814 = 0,241 und 2012/13 (6.883 − 5.976) / 5.976 = 0,152, im Durchschnitt 0,142.
+- Die Aufzinsung über die Vierjahresperiode ergibt 4.666(1 + g) hoch 3 = 6.883 und damit g = 0,138.
+- Die Projektion für American Funeral Supplies setzt das Umsatzwachstum auf 0,14, als aggressive Sicht vor dem Hintergrund des nur bescheidenen Wachstums 2010/11, und nicht auf das zusammengesetzte g = 0,138 aus 4.666(1 + g) hoch 3 = 6.883.
+- Gespräche mit dem Management und die öffentlich angekündigten Absichten legen nahe, dass 14 Prozent jährlich zusammengesetztes Wachstum entweder eine erhebliche Investition in neues Kapital, eine größere Übernahme oder beides verlangt.
+- Die fortgeschriebenen Umsätze bei 14 Prozent lauten 7.846, 8.945, 10.197, 11.625 und 13.253, in derselben Millionen-Dollar-Einheit wie der Umsatz 2013 von 6.883.
+- Die zusammengesetzte jährliche Wachstumsrate der CEA-Gewinne von 7,56 Dollar je Aktie 2015 auf 9,97 Dollar 2019 liegt knapp über 7 Prozent: 7,56 geteilt durch 9,97 ist 0,758, der Vierjahresfaktor bei 7 Prozent ist 0,763, und das reicht nicht, die Aktie als Growth-Aktie einzustufen.
+- Außergewöhnlich hohes Gewinnwachstum, bei dem das Wachstum und nicht das Unternehmensrisiko die Multiples bestimmt, liegt über 10 Prozent jährlich zusammengesetzt und das über mindestens zehn Jahre.
+- Ist die Thesaurierungsquote b konstant, muss das Dividendenwachstum dem Gewinnwachstum gleichen. Bleiben auch die Zinsen konstant, notiert die Aktie zu einem konstanten Kurs-Gewinn-Verhältnis.
 
 ## Funktionsweise
 
@@ -73,12 +85,24 @@ aktualisiert: 2026-12-11
 - Die Näherung der annualisierten Rendite durch das arithmetische Mittel der Einperiodenrenditen kann in manchen Anwendungen zu ungenau sein.
 - Bacon rechnet sie als Produkt der Faktoren (1+r_i) über n Perioden, erhoben zur Potenz f/n, minus 1. f ist die Zahl der Perioden im Jahr, monatlich 12 und vierteljährlich 4, n die Zahl der beobachteten Perioden.
 - Das arithmetische Mittel teilt die Summe der Periodenrenditen durch n. Arithmetisch meint additive Beziehungen, geometrisch multiplikative oder aufzinsende.
+- Der arithmetische Satz über ein Intervall ist die prozentuale Änderung geteilt durch die Intervalllänge. Im Grenzwert ist die momentane Rendite (1/S) mal dS/dt. Der logarithmische Satz hat denselben Grenzwert. Bei konstantem Satz ist der Kurs Anfangswert mal e hoch (Satz mal Zeit), die Zinseszinsformel. Beide momentanen Sätze liefern dieselbe Kursentwicklung.
+- Die Log-Rendite ist der Logarithmus der Bruttorendite und liegt nahe an der prozentualen Rendite, weicht bei großen Unterschieden aber stark ab. Die Entwicklung des Logarithmus zeigt, dass die Log-Rendite unter der prozentualen liegt. Die Näherung taugt nur, wenn der Betrag der prozentualen Rendite unter 1 liegt.
+- Log-Renditen sind symmetrisch, weil der Logarithmus von 1/R gleich dem negativen Logarithmus von R ist. Prozentzahlen haben diese Symmetrie nicht. Eine Verdopplung ist +100 Prozent und +0,693 im Logarithmus, eine Halbierung −50 Prozent und −0,693.
+- Stetige Aufzinsung ist der Grenzwert immer häufigerer Aufzinsung, Endwert gleich Anfangswert mal e hoch (Satz mal Zeit). Bei gleichen periodischen Einzahlungen und konstantem Satz und Betrag ist der Endwert der Annuität Betrag durch Satz mal (e hoch (Satz mal n) minus 1).
+- Die 72er-Regel teilt 72 durch den Zinssatz und nennt so ungefähr die Jahre bis zur Verdopplung. Die Endwerte bleiben unanschaulich. Bei 12 Prozent stetig über 20 Jahre ist der Faktor 11,0231; bei 5 Prozent dauert derselbe Endwert 48 Jahre.
 
 ## Voraussetzungen
 
+- Das Endvermögen nach n Perioden folgt aus drei Annahmen: dieselben Anlagemöglichkeiten stehen in jeder Periode bereit, ihre Ergebnisse sind über die Zeit unabhängig, und alles Einkommen wird reinvestiert.
+- Wi,n gleich W0 mal dem Produkt von j gleich 1 bis n von (1 plus ρi,j). Die Erwartung der n-ten Wurzel von Wi,n geteilt durch W0, minus 1, ist gleich der Erwartung der n-ten Wurzel des Produkts der Bruttorenditen, minus 1.
 
 ## Anwendung im Trading
 
+- Über einen Zeitraum lässt sich die geometrische Mittelrendite eines Portfolios mit der anderer Portfolios oder eines Marktindex vergleichen.
+- Ist das Intervall hinreichend lang, sollte übertriebenes Risiko sich in vielen niedrigen Periodenrenditen und damit in einem kleineren geometrischen Mittel zeigen. Endvermögen ist in diesem Zusammenhang ein gleichwertiger Begriff. Tritt das nicht ein, wird die Gleichsetzung historischer Variabilität mit Risiko zunehmend zweifelhaft.
+- Das geometrische Mittel erlaubt sehr kurze Anlageperioden. Weil Fonds ihre Bestände ein- bis viermal täglich oder öfter bewerten, lassen sich bis zu tausend Beobachtungen je Jahr gewinnen.
+- Jede neue Beobachtung kann aufgenommen werden, ohne alte zu verwerfen. Daraus ließe sich eine kumulative Verwaltungs-Performancegebühr bestimmen, von der ein Teil gegen schwache künftige Performance einbehalten wird.
+- Die Vergangenheit ist im Allgemeinen ein versunkener Aufwand. Erscheinen Kontinuitätsannahmen nicht gültig, ist die Prognosekraft dieser Maße ernsthaft zweifelhaft.
 
 ## Regeln und Kriterien
 
@@ -99,6 +123,9 @@ aktualisiert: 2026-12-11
 - Aktien haben kein festes mathematisches Band wie die vertraglichen Cashflows einer hochwertigen Anleihe, kein Fälligkeitsdatum und keinen Fälligkeitspreis. Der Eigentümer erhält die Cashflows des Geschäfts nicht. Er profitiert von der Kurssteigerung.
 - Weil Aktienkurse nicht vorhersehbar steigen, sondern ungleichmäßig schwanken, lässt sich fast jede Prognose aufstellen und rechtfertigen. Jede gewünschte Rendite lässt sich vorhersagen, indem man nur die Schätzung der künftigen Kurse zurechtbiegt.
 - Langfristig sind auch Aktienkurse an die Leistung des zugrunde liegenden Geschäfts gebunden, wenn auch lockerer als Anleihen. Ist der herrschende Kurs durch den zugrunde liegenden Wert nicht gerechtfertigt, fällt er schließlich. Wer zu einem Preis gekauft hat, der selbst übermäßig optimistische Annahmen abbildete, erleidet Verluste.
+- In den meisten praktischen Anwendungen genügt Aufzinsung im Halbquartal, im Quartal oder monatlich. Stetige Aufzinsung dient der Näherung, der Mathematik und dem Financial Engineering.
+- Log-Renditen sind mathematisch nützlich, aber weniger verbreitet als Prozentzahlen. Der Text hält Prozentzahlen von 10.500 Prozent für kognitiv bedeutungslos. In jedem betrachteten Jahr gibt es viele US- und kanadische Aktien, die Marktkapitalisierung und Liquidität erfüllen und im Einjahreshorizont entweder über 100 Prozent gewinnen oder über 50 Prozent verlieren. Im Januar 2008 waren es 5.050 Titel: 2.080 oder 41,19 Prozent verloren mindestens 50 Prozent, 783 oder 15,50 Prozent mindestens 75 Prozent, 223 oder 4,42 Prozent mindestens 90 Prozent, 18 oder 0,36 Prozent mindestens 99 Prozent, und nur 15 oder 0,30 Prozent gewannen 100 Prozent oder mehr.
+- Eine Dezibelskala, zehn mal der Zehnerlogarithmus der Bruttorendite, gilt als für die menschliche Wahrnehmung natürlich, überrascht aber weiterhin. Für den negativen Bereich, für Wechsel vom Negativen ins Positive und für Sprünge von sehr kleinen zu mittleren Werten fehlt noch eine bessere Skala.
 
 ## Beispiele
 
@@ -121,6 +148,7 @@ aktualisiert: 2026-12-11
 - Das arithmetische Mittel von 4,3 Prozent ergibt fünfmal aufgezinst 23,4 Prozent, über der kumulierten Rendite von 18,2 Prozent.
 - Die annualisierte Rendite von 3,4 Prozent ergibt fünfmal aufgezinst weiterhin 18,2 Prozent.
 - Plus 20 Prozent und danach minus 20 Prozent führen 100 Pfund über 120 Pfund auf 96 Pfund. Das arithmetische Mittel ist 0 Prozent, die annualisierte Rendite minus 2,02 Prozent, und minus 2,02 Prozent aufgezinst trifft 96 Pfund.
+- Bei den vier Bruttorenditen 1,10, 1,05, 0,95 und 1,20 ist der terminale Faktor 1,3167, das geometrische Mittel 1,07123 und die CAGR 0,07123. Der Durchschnitt der prozentualen Renditen ist 0,075, das arithmetische Mittel der Bruttorenditen 1,075, und 1,075 hoch 4 ergibt 1,3355 statt 1,3167.
 
 ## Unterschiedliche Quellenpositionen
 

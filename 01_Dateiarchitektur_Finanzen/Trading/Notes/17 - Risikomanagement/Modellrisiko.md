@@ -268,6 +268,18 @@ aktualisiert: 2026-12-11
 - Nutzer sind auf die Grenzen solcher Prognoseverfahren und auf die Annahmen der Risikomaße hinzuweisen, darunter die Normalverteilung der Renditen.
 - Ändert sich das Risikoattributionsmodell im Analysezeitraum, sind die Änderungen, ihre Begründung und die Folgen für die Analysehistorie offenzulegen. Dieselbe Pflicht gilt für Änderungen des Renditeattributionsmodells.
 - Für die Ex-ante-Risikoanalyse im Beispiel wird angenommen, dass die strategische Asset-Struktur bei monatlichem Rebalancing stabil bleibt. Die Parameter stammen aus dem proprietären Modell der Firma WWW.
+- Gleichung (6.9) gilt für Firmen mit 1 bis 25 Millionen Dollar Gesamtvermögen; sie auf Consolidated Electric Appliance mit deutlich mehr als 25 Millionen Dollar Vermögen anzuwenden, kann irreführen, und der Analyst soll nötigenfalls eine eigene Diskriminanzfunktion bilden.
+- Es wäre unklug, eine mögliche Insolvenz allein aus der Diskriminanzfunktion abzuleiten; alle Evidenz ist zu prüfen, besonders die Prognosen der künftigen Ertragskraft.
+- Gleiches Rating heißt nicht gleiches Risiko, und die Marktstruktur ist keine Schar gleichriskanter Zinskurven, die sauber übereinanderliegen und sich gemeinsam bewegen.
+- Es lässt sich argumentieren, dass es keine risikolose langfristige Anlage gibt und dass sich nicht alle Risiken vermeiden lassen; selbst kurzfristige Papiere setzen das tatsächlich in künftigen Perioden verdiente Einkommen aufs Spiel, und das Inflationsrisiko, genauer das Risiko einer Änderung der erwarteten Inflation, trifft alle Anlagen einschließlich des Geldes.
+- Portfolio- und Kapitalmarkttheorie verlangen, Preis und Risikoprämie nicht aus dem isolierten Risiko des einzelnen Papiers abzuleiten, sondern aus seinem Beitrag zum Portfoliorisiko.
+- Dass ein Papier die Form einer Festzinsanleihe hat, sichert seine Sicherheit nicht; die Stammaktien mancher Unternehmen sind weniger riskant als die Anleihen anderer.
+- Zinsdeckung und ähnliche Quoten sind kein Ersatz für die Prognose, sondern zusätzliche Daten, die den Projektionen Perspektive geben.
+- Kapitalstruktur- und Vermögensdeckungsquoten sagen vor allem, was die Gläubiger in Liquidation oder Reorganisation erhalten könnten; der Analyst soll sich nicht damit zufriedengeben, dass wenig Schulden ausstehen oder die Anleihe im Notfall gut durch Vermögen gedeckt ist.
+- Sind Kupon und Tilgung durch künftige Gewinne ausreichend geschützt, sind niedrige Verschuldung und große Vermögensbestände eine zusätzliche Sicherheitsreserve für einen sehr schlechten Verlauf.
+- Für bestimmte US-Publikumsgesellschaften mit mehr als 100 Millionen Dollar Vermögen wird eine andere Diskriminanzfunktion angegeben: Z = 0,04X1 + 0,09X2 + 1,50X3, mit X1 = EBIT zu Gesamtvermögen mal 100, X2 = EBIT zu den gesamten Zinszahlungen und X3 = Umsatz zu Gesamtvermögen; Werte über Z = 0,99 ordnen die Firma der Grundgesamtheit der Nichtinsolvenzen zu.
+- Die in der Aufgabe berechnete Ausfallwahrscheinlichkeit setzt voraus, dass die Umsätze von Jahr zu Jahr unabhängig sind; die Aufgabe fragt, ob Abhängigkeit, bei der schwache Jahre noch schwächere ankündigen, das Urteil über die Ausfallwahrscheinlichkeit ändert.
+- Liegt die Pro-forma-Nettomarge einer Regressionsprognose deutlich über jeder bisherigen Erfahrung der Firma, sind die Prognosegleichungen zu überarbeiten.
 
 ## Funktionsweise
 
@@ -397,6 +409,10 @@ aktualisiert: 2026-12-11
 - Die Delta-Beispiele für bullische und bärische Ratios setzen den Zins auf null, um Aktien- und Futures-Optionen zu vereinheitlichen. Die Bewertungstabelle nimmt europäische Optionen an, deshalb können Werte unter dem inneren Wert liegen.
 - Einige Studien legen nahe, dass das für Portfolio Insurance nötige dynamische Hedging den Krach vom 19. Oktober 1987 verschärfte, weil die Versicherer immer größere Mengen Index-Futures verkaufen mussten und ein Kaskadeneffekt entstand.
 - Nach dem Krach 1987 gaben die meisten Fondsmanager Portfolio Insurance auf, weil die Replikation unter den verletzten Annahmen deutlich teurer wurde als vorausgesehen.
+- Die sehr guten ersten Ergebnisse der Prognosegleichungen entstehen zum Teil aus hohem operativem und finanziellem Hebel. Ein Umsatzanstieg bei konstant gehaltenen Fixkosten und Zinsen erzeugt zwangsläufig kräftige Gewinnverbesserungen, deshalb ist die Annahme konstanter Fixkosten zu revidieren.
+- Die Schätzung nötiger Sachinvestitionen aus dem historischen Fixed Asset Turnover ist nur eine sehr grobe Methode und ruht darauf, dass die langfristige Beziehung zwischen Sachanlagen und Umsatz konstant bleibt.
+- Die Integration zum Kurs P0 gleich D geteilt durch (i minus g) setzt konstante Wachstumsrate, konstanten Zins und g kleiner als i voraus. Die einfachste Rendite i gleich D/P0 gilt nur bei hinreichend konstanter Dividende über sehr lange Zeit.
+- Das Kurs-Gewinn-Verhältnis eines einzelnen Tages kann irreführen, weil der Kurs innerhalb eines Jahres weit streut, und bei zyklischen Aktien passt das Multiple des Endjahres nicht zu einem extrem guten oder schlechten Gewinn dieses Jahres.
 
 ## Beispiele
 

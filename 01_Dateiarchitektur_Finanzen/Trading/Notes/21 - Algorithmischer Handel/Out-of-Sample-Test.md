@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Out-of-Sample-Test
@@ -197,6 +197,9 @@ aktualisiert: 2026-11-29
 - Die Grenze zwischen Underfitting und Overfitting ist der Punkt, an dem die Leistung im Testsatz gipfelt und zu sinken beginnt.
 - Wird die Komplexität vor diesem Punkt angehalten, erfasst die Regel nicht alle gültigen Muster der Daten und gilt als unterangepasst.
 - Im Beispiel der Zwei-Durchschnitt-Regel ist die Testrendite von 15 Prozent eine unverzerrte Schätzung, solange der Testsatz nur einmal benutzt wird; sobald weitere Komplexitätsstufen denselben Testsatz erneut besuchen, ist die spätere Testleistung, etwa 20 Prozent der Vier-Parameter-Regel, nicht mehr unverzerrt.
+- Im Sonnenfleckenproblem werden die jüngsten 250 Monate der Aktivität zensiert, ungefähr die letzten zwei Zyklen. Die davor genutzten Daten nennt der Text In-Sample-Daten.
+- Mit diesen In-Sample-Daten sollen Zeitpunkt und Intensität der Sonnenfleckenaktivität bis zur Gegenwart prognostiziert werden. Das sind die Out-of-Sample-Daten von vor 250 Monaten bis heute.
+- Die Vorhersage ist auf den nächsten Monat einzuengen.
 
 ## Voraussetzungen
 
@@ -222,6 +225,8 @@ aktualisiert: 2026-11-29
 - Out-of-Sample-Tests sind der letzte allgemeine Aspekt der Strategieentwicklung, der nicht übersehen werden darf.
 - Wer für den Out-of-Sample-Test neu optimiert, betrügt nur sich selbst und wird im realen Handel enttäuscht.
 - Sind die Out-of-Sample-Ergebnisse zufriedenstellend, ist die Strategie robust und kann mit größerem Vertrauen gehandelt werden.
+- Der Vergleich der Prognose mit den tatsächlichen Daten soll MAE, RMSE und MAPE der Vorhersagen liefern.
+- Prognosen ausgewählter SCI-Kennzahlen vom 31. Dezember 2013 bis zum 31. Dezember 2018, darunter auch der Aktienkurs, dürfen an Abschlussdaten geprüft werden, die später verfügbar geworden sind.
 
 ## Risiken und Grenzen
 

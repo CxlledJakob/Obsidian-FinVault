@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Konfidenzintervall
@@ -88,6 +88,11 @@ aktualisiert: 2026-11-29
 - Der Standardfehler der Betaschätzung übersetzt die Steigung der Regression in ein Konfidenzintervall für das wahre Beta.
 - Boeing, Regressionsbeta 0,56 und Standardfehler 0,23: eine Standardabweichung, 67 Prozent Konfidenz, von 0,33 bis 0,79; zwei Standardabweichungen, 95 Prozent, von 0,10 bis 1,02.
 - Solche Intervalle sind für die meisten US-Firmen nicht ungewöhnlich. Regressionsbetas sollen deshalb mit Vorsicht verwendet werden.
+- Ist die Populationsstandardabweichung unbekannt und wird die Stichprobenstandardabweichung s eingesetzt, ist (X quer − µ) / (s/√n) t-verteilt mit ν = n − 1 und nicht normal.
+- Die Standardabweichung des Stichprobenmittels ist σ/√n. Der Stichprobenmittelwert ist unverzerrt, E(X quer) = µ. Bei bekanntem σ ist das standardisierte Mittel normal mit Mittel null und Varianz eins.
+- Ein übliches Konfidenzintervall für t-verteilte Daten lautet µ ∈ x quer ± (t mit n−1 und α/2) mal (s/√n).
+- Bei sehr großen Stichproben nähert sich die t-Verteilung der Standardnormalverteilung. Bei kleinen wird sie platykurtischer, bis sie bei n = 1 zur Cauchy-Verteilung ohne endliche Momente wird.
+- Ist σ unbekannt, soll in der Zahlenarbeit fast immer die t-Verteilung benutzt werden. Unterschiede von vielen Millionen Dollar können an einer einzigen Dezimalstelle hängen.
 
 ## Funktionsweise
 
@@ -112,6 +117,9 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Eine untere Konfidenzgrenze lässt sich bei µ minus Kσ setzen. Portfolios mit niedriger Rendite, die von dieser Regel dominiert werden, können von der Effizienzgrenze gestrichen werden.
+- K ist eine Funktion der Risikoaversion des Anlegers. Kann die Rendite als normalverteilt gelten, bestimmt ein einseitiger Test den hingenommenen Anteil der Unterschreitungen: 16 Prozent bei K gleich 1 und 2 Prozent bei K gleich 2.
+- Wer niedrige Renditen ignorieren will, die höchstens 2 Prozent der Zeit auftreten, setzt K gleich 2, weil das dem linken Rand einer Normalverteilung zwei Standardabweichungen unter dem Mittel entspricht.
 
 ## Risiken und Grenzen
 
@@ -147,6 +155,11 @@ aktualisiert: 2026-11-29
 - Für die Trendkomponente reicht die obere Grenze bis 2,795702 und die untere bis −0,5948943.
 - Für die saisonale Komponente reicht die obere Grenze bis 0,3788652 und die untere bis −0,3552441.
 - Aufgabe 11.2 verlangt Zeitplots der gefilterten und geglätteten Zustände der Alcoa-Logvolatilität mit punktweisem 95-Prozent-Konfidenzintervall.
+- Auf einer Effizienzgrenze hat A µ gleich 4 Prozent und σ gleich 1, also µ minus 2σ gleich 2 Prozent. B hat µ gleich 10 Prozent und σ gleich 3, also µ minus 2σ gleich 4 Prozent.
+- Keiner der beiden Punkte ist ineffizient, weil B höhere Rendite bei größerem Risiko hat. Die wahrgenommene schlechteste Folge von B, die untere Konfidenzgrenze von 4 Prozent, liegt aber über der von A mit 2 Prozent, sodass A und andere Portfolios im unteren Bereich der Effizienzgrenze durch das Konfidenzgrenzenkriterium entfallen können.
+- Bei einem Stichproben-s von 1 Prozent und n = 10 ist die Wahrscheinlichkeit, dass der Satz hochwertiger Versorgeranleihen nicht unter 7 Prozent liegt, eine t-Wahrscheinlichkeit P(T > −1). Die Tabelle gibt für ν = 10 beim Wert 1,0 etwa 0,15, also 85 Prozent. Software nennt 0,1705 und damit 83 Prozent, etwas unter den 84 Prozent bei bekannter Normalverteilung, weil s zusätzliche Streuung in den Nenner bringt.
+- Für die Tagesrendite von CAT aus 20 Tagen, Mittel 0,000716, s = 2,212 Prozent, ist s/√n = 0,02212/√20 = 0,00507 und t mit 19 Freiheitsgraden und 0,05 gleich 1,729. Das 90-Prozent-Intervall ist 0,0716 ± 1,729 mal 0,5074 = (−0,81 Prozent, 0,95 Prozent). Weil es null enthält, ist nicht statistisch sicher, dass die wahre mittlere Rendite von null abweicht.
+- Mit einem Handelsjahr, ν = 251, gibt der Text den Standardfehler mit s/√251 = 0,0014 gegen 5,07 Basispunkte an und das 90-Prozent-Intervall der mittleren Tagesrendite mit 6,9 bis 7,4 Basispunkten.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -324,6 +324,34 @@ aktualisiert: 2026-12-11
 - Die Varianz-Kovarianz-Methode des VaR nimmt normalverteilte Renditen an und braucht nur mittlere Rendite und Standardabweichung.
 - Hedgefonds-Anleger sollen hohe Durchschnittsrenditen, niedrigere Varianz oder Standardabweichung, positive Schiefe und niedrigere Kurtosis bevorzugen.
 - In der Omega Excess Return wird die Downside-Varianz der Style-Benchmark mit 3 mal dem Style-Beta multipliziert. Die 3 ist willkürlich und unterstellt, dass der Anleger drei Renditeeinheiten je Varianz-Einheit verlangt.
+- Die Varianz der Renditen muss vorliegen, bevor die Kovarianzen der Papiere im Portfolio geschätzt werden können.
+- Bei unabhängigen Zahlungsströmen geht das Gesamtrisiko von den quadrierten Standardabweichungen der Dividenden und des Endkurses aus, jeweils abgezinst mit (1 plus i) hoch 2t, und die Wurzel dieser Summe ist bei Ace 7,94 Dollar.
+- Weniger Streuung der Gewinnverteilung nach einer Fusion bedeutet weniger Risiko. In unvollkommenen Märkten wird ein weniger riskanter Dollar Gewinn mit einem niedrigeren Satz abgezinst.
+- Manche Autoren setzen eine quadratische Nutzenfunktion U von x gleich a plus b mal x minus c mal x zum Quadrat, mit Konstanten a, b und c, wobei b und c positiv sind. Sie ist mit der Annahme vollständig vereinbar, dass Assets nur nach den ersten zwei Momenten um den Mittelwert der Renditeverteilung gewählt werden.
+- Die quadratische Nutzenfunktion ist nach oben beschränkt und hat ein Maximum, jenseits dessen der Nutzen sinkt. Als relevant gilt nur der Bereich links von diesem Maximum. Wird die Steigung negativ, steigt der Nutzen, wenn man Geld wegwirft; das passt nicht zu den Rationalitätsannahmen.
+- Die Effizienzgrenze lässt sich erzeugen, indem eine Funktion der Art Varianz minus θ mal erwartete Rendite minimiert wird. Bei θ gleich unendlich erhält man den Titel mit der höchsten Rendite; weil Diversifikation die Rendite nicht erhöhen kann, besteht dieses Portfolio ganz aus ihm. Bei θ gleich 0 erhält man das Minimum-Varianz-Portfolio.
+- Die iterativen Verfahren bestimmen nur Eckportfolios, also die Punkte, an denen ein Titel in das effiziente Portfolio eintritt oder es verlässt. Zwischen zwei Eckportfolios ist die Effizienzgrenze eine Linearkombination der Eckportfolios.
+- Das Minimum-Risiko-Portfolio bei Zielrendite µ* und voller Anlage minimiert Z gleich der Doppelsumme αi αj Cij plus λ1 mal (Summe αi µi minus µ*) plus λ2 mal (Summe αi minus 1). Das Minimum liegt dort, wo alle partiellen Ableitungen von Z nach den Gewichten und nach den λ null sind und die Bedingungen zweiter Ordnung gelten. Die λ sind Lagrange-Multiplikatoren und entsprechen einem Schattenpreis.
+- Eine Maximierung setzt Z gleich φ mal der Summe αi µi minus der Doppelsumme αi αj Cij plus λ mal (1 minus der Summe der αi). Das Maximum liegt bei den partiellen Ableitungen nach den Gewichten und nach λ gleich null. φ ist ein Kennzeichen der Rendite-Risiko-Präferenz.
+- Ist i gleich j, ist die Kovarianz Cij die Varianz des Titels.
+- Im Drei-Titel-Fall liegen alle Portfolios mit derselben Varianz auf einer Ellipse. Die Isovarianzkurven sind konzentrische Ellipsen; ihr Zentrum ist das Minimum-Varianz-Portfolio. Die Critical Line geht stets durch dieses Zentrum.
+- Abbildung 9.17 zeigt die Effizienzgrenze im Raum aus Varianz σ² und erwarteter Rendite µ.
+- Das erreichbare Portfolio kleinster Varianz ist der Tangentialpunkt der Isovarianzkurven mit der α1-Achse. Die Effizienzkurve läuft von dort entlang der Grenze zur kritischen Linie, diese hinauf zur α2-Grenze und dann entlang der α2-Grenze.
+- Die Beschreibung eines Portfolios allein durch µ und σ verlangt entweder normalverteilte Wertpapierrenditen oder eine quadratische Nutzenfunktion.
+- Ein Wertpapier gilt als defensiv, wenn seine Kovarianz mit dem Markt CiM kleiner ist als die Varianz der Marktrendite σ²M.
+- Markowitz (1959, S. 194, 1. Auflage): Eine Analyse auf Basis der Semivarianz erzeugt tendenziell bessere Portfolios als eine auf Basis der Varianz. Die Varianz behandelt extrem hohe und extrem niedrige Renditen als gleich wünschenswert und sucht beide Extreme zu beseitigen. Die Semivarianz konzentriert sich auf die Verringerung von Verlusten.
+- Roy (1952) minimiert die Wahrscheinlichkeit eines katastrophalen Verlustniveaus D mit der Tschebyscheff-Ungleichung, die keine spezielle Form der Renditeverteilung verlangt: P(X gegeben X kleiner oder gleich D) ist kleiner oder gleich σ² geteilt durch (µ minus D) zum Quadrat.
+- Differenziert, null gesetzt und gelöst, liegt diese minimale Wahrscheinlichkeit bei σ geteilt durch (µ minus D). Das Safety-First-Portfolio ist der Tangentialpunkt einer Linie vom Katastrophenniveau D an die Effizienzgrenze.
+- Markowitz entwickelte den Algorithmus der quadratischen Programmierung, um die Effizienzgrenze zu erzeugen.
+- Um das optimale Portfolio im CAPM zu bestimmen, müssen die Varianzen aller in Frage kommenden Wertpapiere geschätzt werden, zusammen mit den erwarteten Renditen, sämtlichen Kovarianzen und dem risikofreien Zins.
+- Beta misst die Kovarianz der Wertpapierrenditen mit dem Marktportfolio im Verhältnis zur Varianz dieses Marktportfolios.
+- Als Summe [xi − E(X)]² mal p(xi) ist die Varianz ein Kleinste-Quadrate-Maß der Abweichung um den Mittelwert und dient oft als Indikator der Riskanz einer Verteilung.
+- Bei Sicherheit ist die Varianz null, weil xi = E(X). Bei Unsicherheit, wenn die Summe der Wahrscheinlichkeiten kleiner als 1 ist oder sich Wahrscheinlichkeiten nicht zuordnen lassen, ist die Varianz undefiniert. Bei Risiko ist die Verteilung erschöpfend, und je größer die Varianz, desto riskanter ist sie.
+- Varianz und Standardabweichung sind absolute Streuungsmaße. Für Vergleiche eignet sich der Variationskoeffizient σ/µ besser.
+- Die Semivarianz beschränkt die Varianzgleichung auf Abweichungen xi − E(X) < 0 und bestraft bessere Ausgänge als erwartet nicht.
+- Mittelwert und Varianz werden in der praktischen Arbeit aus der Stichprobe geschätzt, weil die Parameter der Verteilung unbekannt sind. Die Stichprobenstandardabweichung teilt die Summe der quadrierten Abweichungen durch n − 1.
+- Die Varianz der Summe zweier Zufallsvariablen ist σy² + σx² + 2 σy σx ρxy, gleich V(Y) + V(X) + 2 Cov(X, Y).
+- Bei Anteilen α ist die Portfoliovarianz die Doppelsumme αi αj ρij σi σj. Für zwei Anlagen: αy² σy² + αx² σx² + 2 αy αx ρxy σy σx, in Kovarianzform αy² V(Y) + αx² V(X) + 2 αy αx Cov(Y, X).
 
 ## Funktionsweise
 
@@ -374,6 +402,10 @@ aktualisiert: 2026-12-11
 - Die Varianz der Renditen ist der Mittelwert der quadrierten Abweichungen vom Mittelwert: Summe von (r_i minus r̄) im Quadrat, geteilt durch n.
 - Die Stichprobenvarianz teilt dieselbe Summe durch n minus 1.
 - Die Abweichungen vom Mittelwert werden quadriert. Dadurch heben sich negative und positive Abweichungen nicht auf, und größere Abweichungen werden stärker bestraft.
+- Die Downside-Abweichung der Sortino Ratio wird als untere Semivarianz bezeichnet: die Wurzel aus (1/n) mal der Summe von (µt minus rDTR) zum Quadrat mal dem Indikator, dass die Rendite unter der Zielrendite DTR liegt.
+- Die Upside Potential Ratio teilt das Aufwärtspotenzial über der Zielrendite durch die Downside-Abweichung. Die Belohnung ist das Aufwärtspotenzial, nicht die erwartete Rendite.
+- Die frühen Random-Walk-Formulierungen nahmen Preisänderungen von Transaktion zu Transaktion als unabhängige, identisch verteilte Zufallsvariablen mit endlichen Varianzen an. Der zentrale Grenzwertsatz impliziert dann Normalverteilung über zahlreiche Transaktionen.
+- Die Zielfunktion der Einperiodenrevision lautet Z gleich der Summe (1 plus µi) mal γi minus λ mal der Doppelsumme γi mal γj mal Cij, wobei Cij die Kovarianz zwischen i und j ist.
 
 ## Voraussetzungen
 
@@ -402,6 +434,14 @@ aktualisiert: 2026-12-11
 - Mandelbrot zeigte, dass Marktpreise keiner Normalverteilung folgen, sondern einer mit instabiler Varianz und dickeren Rändern, von ihm als Cauchy-Verteilung identifiziert, auch stable Paretian, Pareto-Levy oder Levy-Mandelbrot genannt; die unbeschränkte, nicht endliche Varianz war schwer zu rechnen.
 - High-Volatility-Aktien lieferten empirisch nicht den Renditevorteil, den das Drei- oder Vier-Faktor-CAPM vorsah.
 - Relatives Momentum senkt die Volatilität kaum und kann sie gegenüber Buy-and-Hold sogar erhöhen.
+- Quadratische Programmierung kann Ungleichungen als Nebenbedingungen setzen, aber keine negativen Variablen wie Hebel oder Leerverkäufe. Die Minimierung über Ableitungen kann negative Variablen, aber keine Ungleichungen. Künstliche Variablen oder zusätzliche Lagrange-Nebenbedingungen heben diese Grenzen auf. Eine Lösung von Hand ist außer bei den einfachsten Problemen sehr mühsam.
+- Wird die Steigung der Nutzenfunktion negativ, also der Grenznutzen des Vermögens negativ wie im quadratischen Fall, lässt sich der Nutzen steigern, indem man Geld wegwirft. Solche Folgerungen passen schlecht zu den Rationalitätsannahmen.
+- Nach oben beschränkte Nutzenfunktionen, die einen Grenznutzen des Vermögens von null implizieren, verletzen die Vorstellung, dass mehr Vermögen besser ist als weniger, und machen riskante Situationen unbestimmt.
+- Liegen alle möglichen Ergebnisse eines riskanten Ereignisses auf dem horizontalen Teil der Nutzenfunktion, ist es ebenso wünschenswert wie eine Sicherheit in Höhe seines Erwartungswerts und ebenso wie eine Sicherheit in Höhe seines schlechtesten oder besten Ergebnisses. Die Gleichwertigkeit mit dem Erwartungswert gilt für alle linearen Nutzenfunktionen.
+- Annahmen extremer Risikoaversion, entsprechend sehr niedrigem oder negativem Grenznutzen des Vermögens bei hohem Vermögen, passen schlecht zu beobachtetem Verhalten. Ihre theoretische Grundlage ist dunkel, und eine empirische Rechtfertigung gibt es praktisch nicht.
+- Portfolios mit niedrigem µ und σ werden vom Effizienzkriterium gegenüber Portfolios mit viel höherem µ und nur wenig größerem σ nicht ausgeschieden, selbst wenn die Wahrscheinlichkeit sehr klein ist, dass das beste Ergebnis der ersten das schlechteste Ergebnis der zweiten jemals übertrifft. Deshalb lässt sich eine untere Konfidenzgrenze bei µ minus Kσ setzen.
+- Die fat-tailed stabilen Pareto-Verteilungen haben eine unendliche Varianz, sodass der übliche Portfolioansatz mit σ nicht verwendet werden kann, wenn Preise und Renditen so verteilt sind. Fama (1965) zeigt eine ähnliche Analyse mit einem anderen Streuungsparameter.
+- Die Bestimmung von σ und µ für alternative Anlagen ist erheblich schwierig, unter anderem weil Marktdaten selbst für Ex-post-Schätzungen von Risiko und Rendite fehlen.
 
 ## Beispiele
 
@@ -459,6 +499,13 @@ aktualisiert: 2026-12-11
 - Im Pinball-Beispiel ist das zweite Moment m2 = 9,0291. Die Summe aus quadrierter Abweichung mal Häufigkeit ist 695,2440 bei 77 Fällen und Mittelwert 7,4935.
 - Im Aktienbeispiel ist die Summe der quadrierten Abweichungen der logarithmischen Renditen 0,027140 bei zehn Renditen. 0,027140/10 ist der Durchschnitt der quadrierten Abweichungen, und dessen Wurzel ist 0,052096.
 - Über 24 Monatsrenditen mit Mittelwert 0,9 Prozent beträgt die Summe der quadrierten Abweichungen 359,74. Die Varianz mit Nenner 24 ist 359,74 geteilt durch 24, und ihre Quadratwurzel ist die monatliche Standardabweichung von 3,87 Prozent.
+- Für zwei Titel mit erwarteten Renditen von 10 und 20 Prozent, Standardabweichungen von 3 und 7 Prozent und Korrelation null ist das effiziente Portfolio bei einer Zielrendite von 15 Prozent je zur Hälfte investiert. Die Lagrange-Multiplikatoren sind λ1 gleich −0,04 und λ2 gleich 0,0031, gedeutet als Ableitung des optimalen Z nach der jeweiligen Nebenbedingung, mit den Nennern 0,15 für λ1 und 1 für λ2.
+- Im Beispiel zur Dominanz ersten Grades hat B µ gleich 15 Prozent und σ gleich 5,0, A µ gleich 12 Prozent und σ gleich 4,6. B dominiert A im ersten Grad, obwohl die Streuung höher ist.
+- Im SSD-Beispiel haben A und B dasselbe µ von 12,5 Prozent. σ von A ist 5,1, σ von B ist 4,03. Keines zeigt Dominanz ersten Grades. B wird im zweiten Grad vorgezogen, wenn SSD(ri) überall nichtnegativ und mindestens einmal strikt positiv ist.
+- Im TSD-Beispiel haben A und B beide µ gleich 14 Prozent und σ gleich 3. Weder erster noch zweiter Grad trennt sie. B dominiert A im dritten Grad, der zusätzlich d³U/dW³ größer oder gleich 0 und µB größer oder gleich µA verlangt.
+- Im Dynamo-Quebec-Beispiel ist die Varianz des Gewinns je Aktie 0,174 und die Semivarianz 0,099.
+- Aktie X hat bei den Zuständen 4.000 und −2.000 Dollar, je Wahrscheinlichkeit 0,5, den Erwartungswert 1.000 und die Varianz 9.000.000. Aktie Y hat bei 1.000 und 0 den Erwartungswert 500 und die Varianz 250.000.
+- Die Varianz der Summe ist 9.000.000 + 250.000 + 2 mal 1.500.000 = 12.250.000. Wird der Einsatz in X verdoppelt, werden die Ergebnisse zu 8.000 und −4.000 bei Erwartungswert 2.000, und die Varianz steigt auf 36.000.000.
 
 ## Unterschiedliche Quellenpositionen
 

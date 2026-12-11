@@ -116,6 +116,15 @@ aktualisiert: 2026-12-11
 - Ein Indexanbieter kann dieses Gewicht mit einem Streubesitzfaktor anpassen, wenn nicht die ganze Marktkapitalisierung dem allgemeinen Anlegerpublikum zur Verfügung steht.
 - Bei internationalen Indizes ist das Ländergewicht die Summe der für den Index qualifizierten Titel dieses Landes. Manche Indizes gewichten ganze Länder proportional zum BIP um, damit das Gewicht die Wirtschaftskraft besser abbildet.
 - Die Coverage eines Index ist der prozentuale Anteil der Marktkapitalisierung der enthaltenen Titel an der gesamten Marktkapitalisierung aller Titel dieses Marktes.
+- Im Marktportfolio des CAPM wird jedes Wertpapier proportional zu seinem Marktwert gegenüber allen anderen Wertpapieren gewichtet.
+- Die langfristige Rendite mittelgroßer bis großer Aktien seit 1926, einschließlich Dividenden und Kursgewinnen, lag bei 9 bis 10 Prozent.
+- Als der Dow Jones Industrial Average am 29. März 1999 die Marke von 10.000 überschritt, betrug die Marktkapitalisierung der Dow-Jones-Industrials 2,65 Billionen US-Dollar; auf dem Niveau von 20.000 liegt sie bei 5,74 Billionen US-Dollar.
+- Der Anstieg von 2,65 auf 5,74 Billionen US-Dollar entspricht nominal 116 Prozent.
+- Real stieg die Marktkapitalisierung von 2,65 auf 3,81 Billionen US-Dollar, also um 45 Prozent.
+- Der Anhang gibt Bestandsdaten eine Woche nach der Amtseinführung von Donald J. Trump; der Dow Jones Industrial Average stand bei 20.093.
+- In diesem Zeitraum hat sich ungefähr die Hälfte der Indexmitglieder geändert: 13 alte Aktien sind ausgeschieden und neue hinzugekommen.
+- Von den übrigen 17 durchgehend gehandelten Aktien sinkt bei der Mehrheit der überlebenden Unternehmen der relative Anteil an der Marktkapitalisierung, zugunsten der Neueinsteiger, darunter AAPL, CSCO, HD, INTC und GS.
+- Abbildung D.1 zeigt die Veränderung des prozentualen Anteils an der gesamten Marktkapitalisierung zwischen dem 29. März 1999 und dem 27. Januar 2017; die Marktkapitalisierung ist dort in Tausend US-Dollar angegeben.
 
 ## Funktionsweise
 
@@ -171,6 +180,15 @@ aktualisiert: 2026-12-11
 - Ein diversifiziertes Portfolio von Aktien mit großer Kapitalisierung lässt sich durch den Verkauf einer passenden Menge S&P-500-Index-Futures gegen das Marktrisiko hedgen.
 - Beim aggregierten Kursindex bestimmt der Kurs das Gewicht, nicht die Marktkapitalisierung. Der Dow Jones Industrial Average, erstmals 1928 mit 30 Titeln, und der Nikkei Stock Average, erstmals 1950 mit 225 Titeln, sind solche Indizes. Bei Kapital- oder Zusammensetzungänderung wird der Divisor so angepasst, dass der Indexstand erhalten bleibt.
 - Ein geometrischer oder Jevons-Index multipliziert die Wealth Ratios der Titel, zieht die n-te Wurzel und multipliziert mit dem Basisindex. Eine prozentuale Kursänderung jedes Titels wirkt gleich stark. Solche Indizes lassen sich in echten Portfolios nicht nachbilden. Fiele ein Titel auf null, fiele theoretisch der ganze Index auf null; in der Praxis wird ein ausfallender Titel vorher entfernt. Der FT30 von 1935 ist ein Beispiel.
+- AFS hat 100 Millionen ausstehende Aktien zum letzten Kurs von 84,23 Dollar, also eine Marktkapitalisierung von 8,4 Milliarden Dollar. In der Kapitalstrukturrechnung werden 8,42 Milliarden angesetzt.
+- Diese Marktkapitalisierung, zusammen mit der geringen Größe der Anleihe, begrenzt das Rating der Notes auf höchstens BBB bei S&P und Baa bei Moody’s.
+- Die in Abbildung D.1 je überlebendem Unternehmen ausgewiesene Veränderung des prozentualen Anteils lautet: MMM 0,71, CVX 0,70, CAT 0,58, UTX 0,38, BA 0,38, DIS 0,18, JNJ 0,13, XOM −0,08, PG −0,20, MCD −0,23, AXP −0,42, KO −0,48, DD −0,52, IBM −0,52, WMT −0,56, MRK −0,60 und GE −0,67.
+- General Electric wird mit 367.005.520 Tausend US-Dollar für 1999 und 265.480.164 Tausend US-Dollar für 2017 geführt.
+- Wal-Mart Stores wird mit 211.228.035 Tausend US-Dollar für 1999 und 201.785.655 Tausend US-Dollar für 2017 geführt.
+- Merck & Company wird mit 194.738.801 Tausend US-Dollar für 1999 und 170.253.272 Tausend US-Dollar für 2017 geführt.
+- Exxon Mobil wird mit 177.479.717 Tausend US-Dollar für 1999 und 354.583.718 Tausend US-Dollar für 2017 geführt.
+- International Business Machines wird mit 162.916.958 Tausend US-Dollar für 1999 und 168.586.592 Tausend US-Dollar für 2017 geführt.
+- Tabelle D.1 weist für Apple im Februar 2017 eine Marktkapitalisierung von 641,19 Milliarden US-Dollar aus.
 
 ## Unterschiedliche Quellenpositionen
 
