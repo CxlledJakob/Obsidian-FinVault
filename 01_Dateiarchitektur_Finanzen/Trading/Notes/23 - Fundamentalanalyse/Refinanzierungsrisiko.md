@@ -139,5 +139,8 @@ aktualisiert: 2026-12-11
 - Margin of safety _ risk-averse value investing strategies -- Seth A_ Klarman -- 1st, First Edition, PS, 1991 -- HarperCollins -- isbn13 9780887305108 -- f0d928a3e232d80c61139c66c2f66c6a -- Anna’s.pdf, S. 191–210 → [[Trading/Pilot/blocks/margin-of-safety/margin-of-safety-block-011-p191-p210|S. 191–210]]
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 229–248 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-013-p229-p248|S. 229–248]]
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 248–267 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-014-p248-p267|S. 248–267]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 590–609 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-032-p590-p609|S. 590–609]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 628–647 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-034-p628-p647|S. 628–647]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 647–666 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-035-p647-p666|S. 647–666]]
 
 ## Verwandte Themen

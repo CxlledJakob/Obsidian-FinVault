@@ -86,5 +86,7 @@ aktualisiert: 2026-12-11
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 248–267 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-014-p248-p267|S. 248–267]]
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 286–305 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-016-p286-p305|S. 286–305]]
 - Quantitative financial analytics_ the path to investment profits.pdf, S. 362–381 → [[Trading/Pilot/blocks/quantitative-financial-analytics/quantitative-financial-analytics-block-020-p362-p381|S. 362–381]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 286–305 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-016-p286-p305|S. 286–305]]
+- Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 628–647 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-034-p628-p647|S. 628–647]]
 
 ## Verwandte Themen
