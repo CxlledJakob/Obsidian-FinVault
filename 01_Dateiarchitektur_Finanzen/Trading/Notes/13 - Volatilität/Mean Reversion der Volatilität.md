@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Mean Reversion der Volatilität
@@ -71,6 +71,14 @@ aktualisiert: 2026-12-01
 - Der VIX wird von der Mean-Reversion-Eigenschaft der Volatilität beeinflusst. Auf sehr niedrigem Niveau ist ein Anstieg wahrscheinlicher, auf sehr hohem Niveau ein Rückgang.
 - Über einen gegebenen Zeitraum gibt es praktische Grenzen, jenseits derer die implizite Volatilität kaum geht. Ein Händler wäre überrascht, die implizite Volatilität eines Aktienindex unter 5 Prozent oder über 100 Prozent zu sehen, ganz gleich wie lange er den Markt beobachtet.
 - Deshalb unterscheiden sich die Erwartungen an VIX-Preise von den Erwartungen an herkömmliche Basiswerte. Diese Erwartungen zeigen sich im Volatilitätsskew der VIX-Optionen.
+- Im GARCH(1, 1) sind Phasen hoher Volatilität tendenziell persistent, weil der Betrag von Xt groß ausfallen kann, wenn der vorige Betrag oder die vorige Volatilität groß war; im simulierten Beispiel bleibt die Volatilität länger hoch und fällt danach auf niedrigere Niveaus.
+- Im Vergleich mit einem ARCH(1) mit α0 = α1 = 0,5 hält ein GARCH(1, 1) mit α0 = 0,5, α1 = 0,1 und β = 0,85 die Volatilität länger auf hohem Niveau, bevor sie abfällt.
+- Ein kovarianzstationäres GARCH(1, 1) hat die endliche unbedingte Varianz α0/(1 − α1 − β), und das gilt genau dann, wenn α1 + β < 1.
+- IGARCH ist der Grenzfall, in dem die Summe der ARCH- und GARCH-Koeffizienten gleich 1 ist; die Varianz ist dann unendlich, und der Prozess ist nicht kovarianzstationär. Bei täglichen oder höherfrequenten Renditen liegt die geschätzte Summe oft sehr nahe bei eins, manchmal knapp darüber.
+- Ist diese Summe mindestens 1, bleibt die Varianz unendlich. Für den ARCH(1) ist die endliche unbedingte Varianz α0/(1 − α1) genau bei α1 < 1.
+- Im kovarianzstationären GARCH(1,1) konvergiert die Prognose der quadrierten Volatilität für wachsenden Horizont fast sicher gegen die unbedingte Varianz α0 / (1 − α1 − β).
+- Die Analogie der EWMA-Prognose zu einem IGARCH mit α0 = 0 trägt diese Rückkehr zur unbedingten Varianz nicht: solche Modelle sind nicht wohldefiniert, und IGARCH ist nicht kovarianzstationär.
+- Abbildung 4.12 zeigt für die Microsoft-Renditen neben der geschätzten Volatilität der letzten Tage des Jahres 2000 und der GARCH(1,1)-Prognose der ersten zehn Tage 2001 auch die geschätzte unbedingte Volatilität; das Modell ist ohne Leverage-Term.
 
 ## Funktionsweise
 

@@ -114,6 +114,7 @@ aktualisiert: 2026-12-11
 - Manche Anleger beschränken d auf eine feste Obergrenze, etwa die 3 oder 5 größten Drawdowns, damit Portfolios fair vergleichbar sind.
 - Wie bei jeder Statistik ist der Vergleich über denselben Zeitraum erforderlich.
 - Die Drawdown-Abweichung ist eine Standardabweichungs-artige Größe aus den einzelnen Drawdowns: Wurzel aus der Summe der Dj zum Quadrat geteilt durch n.
+- In der Hedgefondsbranche sind Risikomaße verbreitet, die auf dem Peak-to-Bottom-Verlust über einen gegebenen Zeitraum in der Performancekurve einer Anlage beruhen. Sie heißen (maximale) Drawdown-Risikomaße.
 
 ## Funktionsweise
 

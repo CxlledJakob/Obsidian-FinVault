@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Implizite Volatilität
@@ -191,6 +191,10 @@ aktualisiert: 2026-12-01
 - Ein Händler mit einer Meinung dazu, ob die implizite Volatilität steigt oder fällt, kann mit einem VIX-Kontrakt spekulieren. Direkt auf die implizite Volatilität geht das über VIX-Futures, auf die Volatilität des VIX über VIX-Optionen.
 - Eine positive oder negative Vega-Position, also implizite Volatilität, lässt sich mit VIX-Kontrakten absichern. Eine positive oder negative Gamma-Position, also realisierte Volatilität, lässt sich mit Variance-Kontrakten absichern.
 - Die häufigste Verwendung von VIX- und Varianzkontrakten ist die Spekulation auf Volatilität. Daneben dienen sie als Hedge für Volatilitätspositionen, die Market Maker und Hedgefonds manchmal unbeabsichtigt aus ihrer Markttätigkeit aufbauen.
+- Im Black-Scholes-Modell sind Zins und Volatilität konstant; an realen Märkten ändern sich die Zinsen ständig, und Praktiker verwenden als Eingabe für den Volatilitätsparameter die impliziten Volatilitäten.
+- Für einen europäischen Call auf eine dividendenlose Aktie werden deshalb als Risikofaktoren der logarithmische Aktienkurs, der stetig verzinste risikofreie Zins und die Volatilität gewählt.
+- Die partielle Ableitung der Black-Scholes-Preisformel nach der Volatilität heißt, in leichter Abweichung von der griechischen Sprache, Vega.
+- Vorausschauende Information, die die Erwartungen der Marktteilnehmer spiegelt, etwa implizite Volatilitäten, soll zusammen mit statistischen Schätzungen aus Vergangenheitsdaten in die Kalibrierung von Modellen der Verlustverteilung eingehen.
 
 ## Funktionsweise
 

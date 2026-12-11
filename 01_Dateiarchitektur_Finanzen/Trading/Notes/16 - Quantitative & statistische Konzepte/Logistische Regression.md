@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Logistische Regression
@@ -31,6 +31,12 @@ aktualisiert: 2026-11-29
 - Ein Cutoff von 0,038 minimierte bei Ohlson die Gesamtzahl der Fehler vom Typ I und Typ II, unter der Annahme gleich teurer Fehler.
 - Die Schätzungen sind alt und neu zu schätzen. Nicht-Accounting-Information kann eingehen. Konditionale Modelle können sich zwischen Rezession und Boom unterscheiden.
 - Logit-Scores und Z-Scores ergänzen das Urteil des Analysten. Kombinierte Scores sind typischerweise ein Rang von eins bis sieben oder eins bis neun.
+- Die Logit-Normal-Mischung setzt Q = F(µ + σΨ) für standardnormales Ψ, mit der Verteilungsfunktion der logistischen Verteilung F(x) = (1 + exp(−x))⁻¹.
+- Als Link in Einfaktor-Bernoulli-Mischungen mit Kovariaten dient neben der Normalverteilung die logistische Funktion, in pi(Ψ) = h(µ + β′xi + σΨ).
+- Das Logit-Normal-Mischungsmodell ist als Einfaktor-Version von CreditPortfolioView von Wilson (1997a,b) zu lesen. Einzelheiten stehen in Abschnitt 5 von Crouhy, Galai und Mark (2000).
+- Werden zwei der Größen π, π2 und ρY festgehalten, liegen µ und σ fest, und die gemeinsamen Ausfallwahrscheinlichkeiten höherer Ordnung folgen automatisch. Die Integrale für die Verteilung von M und für πk sind numerisch auszuwerten.
+- In Abbildung 8.3 hat bei π = 0,049 und π2 = 0,00313 die Logit-Normal-Mischung den schwersten Rand der vier verglichenen Mischungen. Die Ränder trennen sich erst um das 99-Prozent-Quantil, in der Abbildung bei der Linie 10⁻².
+- Tabelle 8.6 gibt für die Logit-Normal-Mischung bei gleichen π und π2 wie die übrigen Modelle für CCC µ = −1,56 und σ = 0,553, für B µ = −3,1 und σ = 0,556 und für BB µ = −4,71 und σ = 0,691.
 
 ## Funktionsweise
 

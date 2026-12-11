@@ -20,6 +20,8 @@ aktualisiert: 2026-12-11
 
 - Der Duration Spread, auch Steigung der Zinsstrukturkurve genannt, ist die Differenz der Renditen von Schuldpapieren gleicher Kreditqualität und verschiedener Duration, also verschiedener Restlaufzeit.
 - Die Zinskurve ist ein Graph verschiedener Rückzahlungsrenditen von Anleihen gegen die Restlaufzeit, eine Momentaufnahme der aktuellen Marktrenditen.
+- Die stetig verzinste Rendite einer Nullkuponanleihe ist y(s, T) gleich minus 1 geteilt durch (T minus s) mal dem Logarithmus des Preises p(s, T); der Preis ist damit die Exponentialfunktion von minus (T minus s) mal y(s, T).
+- Die Abbildung der Fälligkeit T auf y(s, T) heißt die stetig verzinste Zinskurve zur Zeit s.
 
 ## Kernaussagen
 
@@ -149,6 +151,26 @@ aktualisiert: 2026-12-11
 - Der laufende Zinssatz hängt mit der Laufzeit zusammen, deshalb ist die Lebensdauer der Anleihe für den Anleger wichtig; bei Losziehung im Tilgungsfonds rechnen Analysten häufig die Rendite auf die durchschnittliche Restlaufzeit statt der Rendite bis zur Endfälligkeit.
 - Die Aufgabenstellung setzt Treasury Bills auf 5 Prozent, 25-jährige Staatsanleihen auf 6,5 Prozent, 25-jährige Aaa-Unternehmensanleihen auf 7 Prozent und 25-jährige Aaa-Kommunalanleihen auf 5 Prozent, sodass die Kommunalpapiere trotz 25 Jahren Laufzeit auf der Höhe der Bills liegen und die Unternehmenskurve über der Staatskurve.
 - Die Kommunalrendite wird als reiner Satz plus linearen Zuschlägen für die Schuld in Prozent der steuerlichen Immobilien, die Pro-Kopf-Schuld und den Schuldendienst in Prozent des Haushalts angesetzt: Yield = i + (0,100)(D) + (0,0003)(P) + (0,250)(B), mit i = 0,02 Prozent.
+- Mit Reduced-Form-Modellen lässt sich die ausgearbeitete Bewertungsmaschinerie ausfallfreier Zinsstrukturmodelle auf ausfallbare Papiere anwenden.
+- Ausgelassen werden unter anderem Forward-Rate-Modelle vom Typ Heath–Jarrow–Morton für Unternehmensanleihen und eine Analyse des Kreditrisikos in Zinsswaps.
+- Der Preis einer Unternehmens-Nullkuponanleihe mit Recovery null ist, solange noch kein Ausfall eingetreten ist, der bedingte Erwartungswert von exp der negativen Integrale von rs + γs, gegeben die Hintergrundinformation; solche Ausdrücke werden mit den Techniken ausfallfreier Zinsstrukturmodelle berechnet.
+- Im Zahlenbeispiel beträgt der risikofreie einfache Zinssatz 5 Prozent, und der Preis der zugehörigen ausfallfreien einjährigen Anleihe ist (1,05) hoch −1 = 0,952.
+- Für eine doppelt stochastische Ausfallzeit lässt sich die Bewertung von Vulnerable Claims und von Recovery-Zahlungen auf ein ausfallfreies Bewertungsproblem zurückführen, indem der ausfallfreie Zins rt durch die Summe rt + γt aus Zins und Hazard Rate ersetzt wird.
+- Unter Recovery of Market Value ist der Vor-Ausfall-Wert der bedingte Erwartungswert der mit rs + δs γs abgezinsten versprochenen Zahlung; bei durchgängig δ = 1 ist das der gewöhnliche Vulnerable Claim, bei durchgängig δ = 0 die ausfallfreie Standardformel.
+- Der instantane Kreditspread gleicht unter allen drei Recovery-Annahmen dem Produkt aus prozentualem Loss Given Default und Hazard Rate.
+- Martingalmodellierung, der Begriff stammt von Björk (1998) aus ausfallfreien Short-Rate-Modellen, wird häufig in ausfallfreien Zinsstrukturmodellen und in Reduced-Form-Modellen für kreditrisikobehaftete Papiere verwendet.
+- Das einfachste an Marktquotierungen kalibrierbare Modell hält Zins, Recovery und risikoneutrale Hazard Rate deterministisch und passt sich an eine gegebene Zinsstruktur ausfallfreier Zinsen und an CDS-Spreads an; der ausfallfreie Nullkuponpreis ist die Exponentialfunktion des negativen Integrals des stetigen Satzes r(t).
+- Eine affine Zinsstruktur bedeutet, dass stetig verzinste Anleiherenditen zur Zeit t affine Funktionen des Zustandsprozesses sind; für Nullkuponanleihen ist die passende Endbedingung die konstante Funktion 1.
+- Unter Recovery of Treasury nach Jarrow und Turnbull (1995) erhält der Inhaber bei Ausfall (1 − δτ) Einheiten der ausfallfreien Nullkuponanleihe gleicher Fälligkeit; bei konstantem δ ist die Zahlung bei Fälligkeit (1 − δ) plus δ mal dem Überlebensindikator, und der Preis ist (1 − δ) mal dem ausfallfreien Preis plus δ mal dem Preis des reinen Überlebensclaims.
+- Das Wurzel-Diffusionsmodell von Cox, Ingersoll und Ross (1985) für den Kurzfristzins lautet dΨt = κ(θ̄ − Ψt) dt + σ√Ψt dWt mit positiven Parametern und Zustandsraum [0, ∞); in der affinen Darstellung sind k0 = κθ̄, k1 = −κ, h0 = 0 und h1 = σ².
+- Die Riccati-Gleichungen haben dort eine geschlossene Lösung. Mit Restlaufzeit τ und γ gleich der Wurzel aus κ² + 2σ²ρ1 ist β(τ) = −2ρ1(e hoch γτ − 1) geteilt durch (γ − κ + e hoch γτ mal (γ + κ)), und α(τ) = −ρ0τ plus (2κθ̄/σ²) mal dem natürlichen Logarithmus des Bruchs mit Zähler 2γ e hoch (τ(γ + κ)/2) und ebendiesem Nenner.
+- Diese Formeln bewerten Anleihen, wenn risikofreier Kurzfristzins und Ausfallintensitäten affine Funktionen unabhängiger Wurzelprozesse sind.
+- Im Drei-Faktor-Modell ist der ausfallfreie Nullkuponpreis wegen der Unabhängigkeit e hoch −r0(T − t) mal dem Erwartungswert von exp(−∫ Ψ2) mal dem Erwartungswert von exp(+∫ Ψ1), weil der Kurzfristzins r0 + Ψ2 − Ψ1 ist; bei Recovery of Treasury und konstantem prozentualem Loss Given Default δ ist der ausfallbare Preis (1 − δ) mal dem ausfallfreien Preis plus δ mal dem Erwartungswert der Abzinsung mit Zins plus Hazard Rate.
+- Eine affine Struktur liegt vor, wenn Diskont, Drift und Varianzrate affine Funktionen des Zustands sind, die Varianzrate und der Diskont auf dem Zustandsraum nicht negativ werden, und die Lösung die Form exp(α + β mal Zustand) mit nach oben beschränktem β mal Zustand hat.
+- Die Gleichung für β ist eine Riccati-Gleichung; explizite Lösungen gibt es nur in Sonderfällen, numerisch ist sie leicht lösbar, und α folgt durch Integration, sobald β bekannt ist. Für Nullkuponanleihen ist die Endbedingung u = 0.
+- Bei einer affinen Sprung-Diffusion mit Sprungintensität l0 + l1 mal Zustand tritt in den Gleichungen für α und β zusätzlich der Term Sprunggewicht mal (Laplace-Stieltjes-Transformierte der Sprungverteilung an −β, minus 1) auf.
+- Für exponentialverteilte Sprunghöhen mit Mittel μ ist diese Transformierte 1/(1 + μu), solange u > −1/μ, und sonst unendlich.
+- Wichtige Originalarbeiten zu affinen Zinsstrukturmodellen sind Duffie und Kan (1996) für Diffusionen und Duffie, Pan und Singleton (2000) für Sprung-Diffusionen; empirische Arbeiten zu affinen Modellen ausfallbarer Anleihen sind Duffee (1999) und Driessen (2005).
 
 ## Funktionsweise
 
@@ -162,6 +184,12 @@ aktualisiert: 2026-12-11
 - Die größte Grenze dieses Weges: Forwards über ein Jahr hinaus sind in vielen Schwellenmärkten schwer zu bekommen, gerade dort, wo man sie bräuchte.
 - Van Breukelen nähert die lokale Anleiherendite durch den Zins der Währung minus modifizierte Duration der Kategorie mal der Yield-Änderung dieser Kategorie. Der Zinssatz ist der lokale Zins im Sinne von Karnosky und Singer. Die implizite Yield-Änderung wird als (Rendite minus risikoloser Satz) geteilt durch die modifizierte Duration rückgerechnet.
 - Wer unter der reinen Erwartungshypothese zehn Jahre anlegen und den Gewinn maximieren will, kann zehn einjährige Papiere nacheinander kaufen, zwei fünfjährige, ein einziges zehnjähriges oder ein zwanzigjähriges, das er nach zehn Jahren verkauft.
+- In einer detaillierten Analyse der Wertänderung eines Anleiheportfolios werden alle Renditen y(s, Ti) als Risikofaktoren genommen; viele Festzinsinstrumente wie Kuponanleihen oder Standard-Swaps lassen sich als Portfolios von Nullkuponanleihen auffassen.
+- Der Nennwert p(T, T) wird auf eins normiert.
+- Ist die Zinskurve flach, also y(s, T) gleich y(s) unabhängig von T, und sind die einzigen möglichen Zinsänderungen Parallelverschiebungen um einen Betrag δ, dann ist der linearisierte Verlust minus Portfoliowert mal (Rendite mal Horizont minus Duration mal δ).
+- Die Duration ist die Summe der mit dem Anteil des diskontierten Cashflows am Portfoliowert gewichteten Restlaufzeiten und misst die Empfindlichkeit gegenüber Parallelverschiebungen.
+- Die Immunisierung legt die Mittel so an, dass die Duration des Gesamtportfolios aus Anleiheanlage und Verbindlichkeiten null ist und die Position gegen diese Parallelverschiebungen immunisiert ist; anderen Änderungen der Zinskurve bleibt sie ausgesetzt.
+- Flache Kurve und reine Parallelverschiebungen sind klar unrealistisch, werden in der Praxis aber häufig unterstellt.
 
 ## Voraussetzungen
 
@@ -169,6 +197,9 @@ aktualisiert: 2026-12-11
 
 ## Anwendung im Trading
 
+- Bei großen Festzinsportfolios, etwa der gesamten Festzinsposition einer großen Bank, wird die Rendite jeder Anleihe als eigener Risikofaktor unpraktisch, weil die Verteilung der Änderungen nicht mehr schätzbar ist.
+- Man wählt deshalb je Land wenige Benchmark-Renditen und bildet Cashflows zwischen den Benchmark-Terminen mit einem mehr oder weniger ad hoc gewählten Verfahren auf die beiden nächsten Benchmark-Punkte ab; Einzelheiten stehen in Abschnitt 6.2 des RiskMetrics Technical Document von JPMorgan 1996.
+- Im Kreditbeispiel ist die ausfallfreie Rendite y(t, T) neben den Ausfallindikatoren und dem Kreditspread ein Risikofaktor; der riskante Kredit wird mit der Summe aus dieser Rendite und dem Spread diskontiert.
 
 ## Regeln und Kriterien
 
@@ -176,6 +207,9 @@ aktualisiert: 2026-12-11
 ## Risiken und Grenzen
 
 - Auch Staaten sind nicht immer nominal risikofrei. Die Annahme scheitert, wenn eine Regierung Ansprüche früherer Regime nicht anerkennt oder in fremder Währung schuldet. In vielen Schwellenländern und einigen entwickelten Märkten trauen Anleger dem Staat einen Ausfall sogar bei lokalen Schulden zu, und manche Staaten leihen sich langfristig nicht in eigener Währung.
+- Ein genanntes Stressszenario ist ein gleichzeitiger Anstieg wichtiger Zinssätze rund um den Globus.
+- Recovery of Face Value macht die Bewertung der Recovery-Zahlung schwieriger als Recovery of Treasury, weil der Wert der Recovery bei Fälligkeit selbst bei deterministischem Loss Given Default und deterministischen Zinsen vom genauen Ausfallzeitpunkt abhängt.
+- Probleme bei der Modellierung negativer Korrelation zwischen Zustandsvariablen in einem affinen Rahmen behandelt Abschnitt 5.8 von Lando (2004).
 
 ## Beispiele
 

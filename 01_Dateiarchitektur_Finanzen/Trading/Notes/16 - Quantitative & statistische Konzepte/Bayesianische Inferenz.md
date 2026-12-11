@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Bayesianische Inferenz
@@ -89,6 +89,11 @@ aktualisiert: 2026-11-29
 - Zwei aufeinanderfolgende Schocks desselben Vorzeichens senken q, das Gewicht von Modell 2 steigt; ein Schock mit entgegengesetztem Vorzeichen erhöht q, das Gewicht des mean-reverting Modells 1 steigt.
 - Anders als in einem üblichen Lernmodell wechselt er nie das Prognosemodell. Selbst nach einer sehr langen Gewinnreihe geht er nicht zu einem Random Walk über; er lernt nur, welches der beiden Regime gerade erzeugt.
 - Mathematisch würde er den wahren Random Walk irgendwann lernen, wenn dieser im Träger seiner Vorverteilung läge; psychologisch lernen Menschen langsam und lösen Konservatismus und Repräsentativität schwer ab.
+- Für verallgemeinerte lineare gemischte Modelle des Kreditrisikos ist eine bayesianische Inferenz mit Markov-Chain-Monte-Carlo attraktiv, weil sie komplexere Modelle zulässt als der Likelihood-Rahmen, etwa seriell abhängige zufällige Effekte.
+- Der bayesianische Zugang passt zur erheblichen Parameterunsicherheit im Portfolio-Kreditrisiko, besonders bei höher gerateten Gegenparteien mit spärlichen Ausfalldaten.
+- A-priori-Verteilungen drücken Meinungen über die Parameter vor der Datenanalyse aus. Mit den Daten und dem Satz von Bayes entsteht die Posterior-Verteilung. So lässt sich Parameterinformation aus nichtstatistischen Industriemodellen mit der Evidenz historischer Daten verbinden.
+- McNeil und Wendin (2003) passen das Ausfallmodell bayesianisch mit Markov-Chain-Monte-Carlo an und können Modelle schätzen, in denen die zufälligen Effekte eine autoregressive Zeitreihenstruktur haben.
+- Wendin und McNeil (2004) zeigen, wie zufällige Effekte in geordnete Probit-Modelle für Rating-Migrationen eingehen, und diskutieren die bayesianische Inferenz dafür.
 
 ## Funktionsweise
 

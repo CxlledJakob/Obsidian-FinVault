@@ -134,6 +134,26 @@ aktualisiert: 2026-12-11
 - Eine nicht schiefe Verteilung heißt symmetrisch. Positive Werte des Schiefemaßes SK werden negativen im Allgemeinen vorgezogen.
 - Positive Schiefe ist eine notwendige, aber nicht hinreichende Bedingung der Präferenz, ceteris paribus, für alle Familien von Nutzenfunktionen, die die Voraussetzungen stochastischer Dominanz dritten Grades erfüllen.
 - Die Normalverteilung ist vollkommen symmetrisch, deshalb fallen Mittelwert, Median und Modus zusammen.
+- Die Varianz unterscheidet nicht zwischen positiven und negativen Abweichungen vom Mittel und ist als Risikomaß nur für Verteilungen brauchbar, die ungefähr symmetrisch um den Mittelwert liegen, etwa die Normalverteilung oder eine Student-t mit endlicher Varianz.
+- In Kredit- und operationellem Risikomanagement sind die Verlustverteilungen stark schief. Dort versagt die Varianz als Risikomaß aus diesem konzeptionellen Grund.
+- Obere partielle Momente gewichten nur den oberen Teil der Verlustverteilung. Je größer der Exponent k, desto konservativer das Maß, weil große Abweichungen vom Referenzpunkt q stärker zählen.
+- Elliptische Symmetrie erzwingt starr symmetrische eindimensionale Ränder. Das widerspricht der häufigen Beobachtung bei Aktienrenditen, dass negative Renditen, also Verluste, schwerere Ränder haben als positive Renditen.
+- Mean-Variance-Mischungen erzeugen Asymmetrie, indem Normalverteilungen mit unterschiedlichen Mitteln und unterschiedlichen Varianzen gemischt werden. Mit γ = 0 entfällt die Asymmetrie und es bleibt eine Varianzmischung.
+- Die schiefe t-Verteilung ist der Grenzfall λ = −ν/2, χ = ν und ψ = 0 der verallgemeinerten hyperbolischen Familie. Für γ gegen 0 geht ihre Dichte in die gewöhnliche multivariate t-Dichte über.
+- Elliptische Symmetrie macht alle eindimensionalen Ränder starr symmetrisch. Für Gruppen ähnlicher Renditen wirken multivariate Daten oft ungefähr elliptisch, und die asymmetrischen GH-Versionen verbessern die symmetrischen Modelle bei den US-Aktien kaum.
+- Ein Likelihood-Quotienten-Test zeigt eine signifikante Verbesserung, p < 0,05, eines asymmetrischen t-, NIG- oder hyperbolischen Modells gegenüber dem symmetrischen nur bei den Wochenrenditen von Citigroup und Intel und bei keiner der Tagesreihen.
+- Bei Intel-Wochenrenditen ist der linke Rand, der den Verlusten entspricht, schwerer. Nach der Likelihood ist die asymmetrische t die beste Anpassung. Die Log-Likelihood steigt von 611,0 beim symmetrischen t mit ν = 5,2 auf 614,2 beim asymmetrischen t mit ν = 6,3. Die p-Werte betragen in allen drei Fällen 0,01.
+- Bei Citigroup betragen die p-Werte der asymmetrischen Erweiterung 0,06 für die t, 0,04 für die NIG und 0,04 für die hyperbolische Verteilung.
+- Im zehndimensionalen Tagesmodell ist die schiefe t der beste Spezialfall. Ihre Log-Likelihood 52174,62 wird vom allgemeinen GH-Modell mit einem zusätzlichen Parameter nicht erkennbar verbessert, p = 1,00. Alle anderen nicht elliptisch symmetrischen Untermodelle werden verworfen.
+- Wöchentlich liegen NIG mit Log-Likelihood 7638,59 und p = 0,23 und die schiefe t mit 7638,56 und p = 0,22 vorn. Hyperbolisch wird mit p = 0,02 verworfen, Varianz-Gamma mit p = 0,00.
+- Bei den vier Wechselkursen hat die schiefe t auf Tagesdaten p = 0,09 gegen das allgemeine Modell und wird zum 10-Prozent-Niveau verworfen. Auf Wochendaten ist die Log-Likelihood 2890,65 gleich der des allgemeinen Modells, p = 1,00.
+- Eine schiefe Normal-Mischungs-Copula ist die Copula einer Normal-Mischung, die nicht elliptisch symmetrisch ist. Ein Zufallsvektor mit schiefer t-Verteilung und ν Freiheitsgraden wird X ~ GHd(−ν/2, ν, 0, µ, Σ, γ) geschrieben; die Ränder sind Xi ~ GH1(−ν/2, ν, 0, µi, Σii, γi), und die Copula hängt von ν, P = ℘(Σ) und γ ab.
+- Der Hauptvorteil der schiefen t-Copula gegenüber der gewöhnlichen t-Copula ist die Asymmetrie: entgegengesetzte Ecken können unterschiedliche Tail Dependence tragen. Im Marktrisiko wird oft behauptet, gemeinsame negative Aktienrenditen zeigten mehr Tail Dependence als gemeinsame positive.
+- Abbildung 5.11 zeigt 10 000 Punkte der bivariaten schiefen t-Copula bei ν = 5 und ρ = 0,8 für neun Kombinationen der Schiefeparameter aus −0,8, 0 und 0,8. Nur γ = (0, 0) ist die gewöhnliche t-Copula. Austauschbar sind die drei Fälle gleichen Vorzeichens (0,8, 0,8), (0, 0) und (−0,8, −0,8); die übrigen sechs sind nicht austauschbar. Alle außer (0, 0) sind nicht radialsymmetrisch.
+- Die Simulation der schiefen t-Copula transformiert eine Ziehung aus GHd(−ν/2, ν, 0, 0, P, γ) mit den Randverteilungsfunktionen der schiefen univariaten t-Verteilung GH1(−ν/2, ν, 0, 0, 1, γi). Deren Auswertung erfordert die numerische Integration der schiefen univariaten t-Dichte.
+- Für eine zusammengesetzte Poisson-Verteilung ist die Schiefe E((SN − E(SN)) hoch 3) geteilt durch (var(SN)) hoch 3/2 gleich E(X1 hoch 3) geteilt durch die Quadratwurzel aus λ mal (E(X1 hoch 2)) hoch 3, und dieser Wert ist positiv, weil die Schadenhöhe fast sicher nichtnegativ ist.
+- Eine Approximation durch eine Verteilung mit positiver Schiefe verbessert die Normalapproximation besonders im Rand. Die übersetzte Gamma-Approximation setzt SN gleich k plus einer Gamma-Zufallsvariable und gleicht Mittelwert, Varianz und Schiefe an.
+- Die Anpassungsgleichungen lauten k + α/β = λ E(X1), α/β zum Quadrat = λ E(X1 hoch 2) und 2 geteilt durch die Quadratwurzel aus α gleich der Schiefe der zusammengesetzten Poisson-Summe.
 
 ## Funktionsweise
 
@@ -153,6 +173,8 @@ aktualisiert: 2026-12-11
 - Getestet wird H0: S(r) = 0 gegen Ha: S(r) ≠ 0 mit t = Stichprobenschiefe / Wurzel(6/T). Verworfen wird zum Niveau α, wenn der Betrag von t das obere 100(α/2)-Quantil der Standardnormalverteilung übersteigt oder der p-Wert kleiner als α ist.
 - Die Stichprobenschiefe ist die Summe von ((ri minus r quer) geteilt durch die Stichproben-Standardabweichung) hoch 3, mal n geteilt durch ((n minus 1) mal (n minus 2)).
 - Die Excel-Funktion mit dem Namen Schiefe ist tatsächlich die Stichprobenschiefe.
+- Die Stichprobenschiefe √b ist der Betrag des mittleren dritten zentralen Moments, geteilt durch das mittlere zweite Moment hoch 3/2. Sie schätzt √β = E(Z − μ)³/σ³, das für eine normalverteilte Größe null ist. Werte weit weg von null können die Normalität im Jarque-Bera-Test ablehnen.
+- Mardias multivariate Schiefe bd mittelt die dritten Potenzen der Mahalanobis-Winkel Dij. Asymptotisch ist n bd / 6 chi-quadrat-verteilt mit d(d + 1)(d + 2)/6 Freiheitsgraden. Für d = 1 fällt bd auf das univariate Maß zurück. Der Test ist einseitig.
 
 ## Risiken und Grenzen
 
@@ -177,6 +199,10 @@ aktualisiert: 2026-12-11
 - Bei der Schiefe +0,0409 ist der rechte Rand der Verteilung nur ganz geringfügig länger als der linke.
 - Im Beispiel beträgt die Schiefe 0,08 und die Stichprobenschiefe 0,09, bei Summe der kubierten Abweichungen 114,99 und n gleich 24.
 - Im Dynamo-Beispiel summieren sich die gewichteten dritten Potenzen der Abweichungen auf −0,0408, und SK = −0,0404 / 0,0730 = −0,56. Die Verteilung ist negativ schief.
+- Im Dow-Jones-Beispiel beträgt Mardias b10 9,31 täglich, 9,91 wöchentlich, 21,10 monatlich und 50,10 vierteljährlich, mit p-Werten 0, 0, 0 und 0,02. Der Schiefetest verwirft auch bei Quartalsrenditen.
+- Die Tages-Schiefe reicht von −1,93 bei EK bis 0,21 bei C, die Wochen-Schiefe von −1,13 bei EK bis 0,44 bei C. Alle zehn Reihen scheitern täglich und wöchentlich am univariaten Normalitätstest.
+- Für λ = 100 und standard-exponentiales X1 werden die Gleichungen zu k + α/β = 100, α/β zum Quadrat = 200 und 2 geteilt durch die Quadratwurzel aus α = 0,2121, mit Lösung α = 88,89, β = 0,67 und k = −32,72.
+- Das Histogramm von n = 100 000 Ziehungen dieser zusammengesetzten Poisson-Summe zeigt eine leichte Schiefe und zugleich einen deutlichen Effekt des zentralen Grenzwertsatzes.
 
 ## Unterschiedliche Quellenpositionen
 

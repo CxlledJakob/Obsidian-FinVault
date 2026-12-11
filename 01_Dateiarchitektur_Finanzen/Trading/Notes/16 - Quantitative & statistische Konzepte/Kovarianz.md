@@ -170,6 +170,58 @@ aktualisiert: 2026-12-11
 - Es gilt Cov(X, Y) = ρxy σx σy.
 - Die Varianz der Summe ist V(Y) + V(X) + 2 Cov(X, Y). Bei Renditeanteilen α wird die Kovarianz mit 2 αy αx gewichtet: V = αy² V(Y) + αx² V(X) + 2 αy αx Cov(Y, X).
 - Die Stichprobenkovarianz ist SXY = 1/(n−1) mal Summe (Xi − X quer)(Yi − Y quer). Vereinfacht gilt (n−1)SXY = Summe Xi Yi minus n mal X quer mal Y quer.
+- Bei einer elliptischen Darstellung sind Dispersionsmatrix und charakteristischer Generator nur bis auf eine positive Konstante bestimmt. Sind die zweiten Momente endlich, ist die Kovarianzmatrix proportional zur Dispersionsmatrix, und es gibt eine Darstellung, in der Σ die Kovarianz ist.
+- Stichprobenmittel und Stichprobenkovarianz sind bei iid oder unkorrelierten Vektorbeobachtungen unverzerrt für Mittelwert und Kovarianz und unter schwachen Annahmen konsistent. Bei schweren Rändern und kontaminierten Daten sind sie nicht notwendig die besten Schätzer von Lage und Dispersion.
+- Maronnas M-Schätzer von Lage und Dispersion gewichten Beobachtungen mit großem Mahalanobis-Abstand herab. Der Dispersionschätzer ist im Allgemeinen verzerrt für die wahre Kovarianz.
+- Der Algorithmus startet mit Stichprobenmittel und Stichprobenkovarianz, erneuert die Lage als gewichtetes Mittel mit w1(Di) und die Dispersion als Mittel der mit w2(D²_i) gewichteten äußeren Produkte, und wiederholt das bis zur Konvergenz.
+- Die Gewichte w1(x) = (d + ν)/(x² + ν) und w2(x²) = w1(x) entsprechen genau der EM-Schätzung einer multivariaten td(ν, μ, Σ) mit bekanntem ν.
+- Eine andere Wahl gibt dem Zentrum volles Gewicht und senkt nur Ausreißer: w1(x) = 1 für x ≤ a, w1(x) = a/x für x > a, und w2(x²) = (w1(x))².
+- Aus einer bivariaten Korrelationsschätzung und dem Verhältnis der Standardabweichungen λ = (σ22/σ11)^{1/2} wird eine Dispersionsmatrix mit 1 und λ² auf der Diagonale und λρ daneben. λ kann aus gestutzten Stichprobenstandardabweichungen kommen, bei denen in beiden Reihen gleich viele Ausreißer entfallen.
+- Werden t- oder NIG-Modelle angepasst, liefern das beste Modell einen Mittelwertschätzer und die impliziten Schätzungen von Kovarianz- und Korrelationsmatrix.
+- Die Faltung unabhängiger elliptischer Vektoren bleibt elliptisch, wenn beide dieselbe Dispersionsmatrix haben. Unterscheiden sich die Dispersionsmatrizen um mehr als einen konstanten Faktor, bleibt die Faltung nicht notwendig elliptisch, selbst bei identischen Generatoren.
+- Das lineare Faktormodell erzwingt die Kovarianzstruktur Σ = BΩB′ + Υ mit Faktor-Kovarianz Ω und diagonaler Fehlerkovarianz Υ; nach Orthogonalisierung der Faktoren gilt Σ = B*(B*)′ + Υ.
+- Die theoretischen Hauptkomponenten sind unkorreliert mit Kovarianzmatrix Λ, also Varianz λj in der j-ten Komponente, und die Summe der Eigenwerte ist die Spur von Σ.
+- Die Stichprobenkovarianz wird als Sx = (1/n) Summe (Xt − X̄)(Xt − X̄)′ gebildet; die rotierten Daten haben die diagonale Stichprobenkovarianz aus den geordneten Eigenwerten von Sx.
+- Werden die ersten k Hauptkomponenten als Faktoren verwendet, hat der verbleibende Term Γ2 Y2 keine diagonale Kovarianz; seine Einträge sind nur klein gegenüber der Kovarianz von Γ1 Y1.
+- M-Schätzer von Dispersionsmatrizen sind lokal robust gegen kleine Datenstörungen, haben in hohen Dimensionen aber relativ niedrige Bruchpunkte und können bei größerer Kontamination schlecht werden.
+- Im Äquikorrelationsmodell mit standardisierten Rändern ist Σ = ρ Jd + (1 − ρ) Id, wobei Jd die Matrix aus Einsen und Id die Einheitsmatrix ist.
+- Die Autokovarianzfunktion ist γ(t, s) = E((Xt − µ(t))(Xs − µ(s))); es gilt γ(t, s) = γ(s, t) und γ(t, t) = var(Xt).
+- Kovarianzstationarität verlangt existierende erste und zweite Momente, einen konstanten Mittelwert µ(t) = µ und γ(t, s) = γ(t + k, s + k); die Kovarianz hängt dann nur vom Lag ab, und man schreibt γ(h) = γ(h, 0).
+- Eine streng stationäre Reihe mit endlicher Varianz ist kovarianzstationär; Prozesse mit unendlicher Varianz, darunter gewisse ARCH- und GARCH-Prozesse, können streng stationär und zugleich nicht kovarianzstationär sein.
+- Für einen kausalen linearen Prozess ist γ(h) = σε² mal der Summe ψi ψi+|h|.
+- Für den kausalen AR(1) ist γ(h) = φ hoch |h| mal σε² geteilt durch (1 − φ²).
+- Eine Martingaldifferenzenfolge mit endlicher Varianz hat Autokovarianzen null.
+- Systematische Änderungen des Mittels, der Varianz oder der Kovarianzen gleich abständiger Beobachtungen sind mit Stationarität unvereinbar.
+- Die Stichprobenautokovarianz zum Lag h ist (1/n) mal der Summe (Xt+h − X̄)(Xt − X̄) von t = 1 bis n − h.
+- Überlappende Wochenrenditen aus täglichem weißem Rauschen mit Varianz σ² haben im Abstand l die Kovarianz (5 − l)σ² für l = 0, 1, 2, 3, 4 und die Kovarianz 0 für l mindestens 5.
+- Die Kovarianzmatrixfunktion einer multivariaten Zeitreihe ist Γ(t, s) = E((Xt − µ(t))(Xs − µ(s))'), sofern die Momente existieren, und Γ(t, t) = cov(Xt). Die Elemente erfüllen γij(t, s) = γji(s, t), also Γ(t, s) = Γ(s, t)'.
+- Kovarianzstationarität verlangt existierende erste und zweite Momente, einen konstanten Mittelwert und Γ(t, s) = Γ(t+k, s+k). Die Kovarianz zwischen Xt und Xs hängt dann nur vom Lag ab; anders als univariat ist das Vorzeichen des Lags bedeutsam. Man schreibt Γ(h) = Γ(h, 0), und Γ(0) = cov(Xt).
+- Die Stichproben-Kovarianzmatrixfunktion ist Γ̂(h) = (1/n) mal der Summe von t = 1 bis n−h von (Xt+h − X̄)(Xt − X̄)' für 0 ≤ h < n; X̄ ist das Stichprobenmittel und schätzt µ.
+- Ein kausaler VARMA-Prozess hat die Darstellung Xt = Summe von i = 0 bis unendlich von Ψi εt−i mit absolut summierbaren Matrixeinträgen. Für h ≥ 0 ist Γ(h) = Summe von i = 0 bis unendlich von Ψ_{i+h} Σε Ψi'.
+- Ein VAR(1), Xt = Φ Xt−1 + εt, besitzt genau dann eine kausale Lösung, wenn alle Eigenwerte von Φ betragsmäßig kleiner als eins sind. Die eindeutige Lösung ist das VMA(∞) Xt = Summe Φ^i εt−i, und Γ(h) = Φ^h Γ(0) für h = 0, 1, 2, ….
+- Volle VARMA-Modelle sind seltener als die Unterfamilien VAR und VMA, unter anderem wegen Identifizierbarkeit: ein VARMA(1,1) kann mit völlig anderen Parametermatrizen dieselbe Gleichung erfüllen. VAR-Modelle lassen sich leichter schätzen, von multivariaten Kleinste-Quadrate-Schätzungen ohne starke Verteilungsannahme bis zur vollen Maximum Likelihood; VAR mit multivariatem GARCH schätzt man bedingt per Maximum Likelihood.
+- Im multivariaten GARCH ist die bedingte Kovarianz cov(Xt | Ft−1) = Σt, und die unbedingte Kovarianz eines kovarianzstationären Prozesses ist Σ = E(Σt).
+- Im CCC-GARCH ist Σt fast sicher positiv definit, sobald Pc positiv definit ist und die Einzelvolatilitäten strikt positiv sind. Kovarianzstationarität gilt genau dann, wenn jede Komponentenpersistenz kleiner als 1 ist; die Cauchy-Schwarz-Ungleichung sichert dann endliche unbedingte Kovarianzen σij = ρij E(σt,i σt,j).
+- Das VEC-Modell spezifiziert die Dynamik nur für vech(Σt), einen Vektor der Länge d(d+1)/2. In der allgemeinen Form hat es (1 + (p+q) d(d+1)/2) d(d+1)/2 Parameter; ein trivariates Modell hat bereits 78. Die übliche Vereinfachung macht die Parametermatrizen diagonal und ergibt das DVEC-Modell.
+- Das DVEC mit Hadamard-Produkt verlangt symmetrische Parametermatrizen. Hinreichend für eine fast sicher positiv definite bedingte Kovarianz ist ein positiv definites A0 zusammen mit positiv semidefiniten Ai und Bj. Eine Cholesky-Parametrisierung, eine Rang-1-Form ai ai' oder ein positives Vielfaches der Einheitsmatrix erzwingt das.
+- Im bivariaten DVEC(1,1) lauten die drei Gleichungen: die bedingte Varianz der ersten Reihe hängt von ihrem eigenen Quadrat und ihrer eigenen vergangenen Varianz ab, die bedingte Kovarianz vom Produkt der beiden verzögerten Werte und von der vergangenen Kovarianz, und die zweite Varianz analog nur von der zweiten Reihe.
+- Das BEKK sichert die positive Definitheit der bedingten Kovarianz konstruktiv. Für die Ordnung 1 und v ungleich 0 ist v'Σt v gleich v'A0 v plus einem Quadrat plus einer quadratischen Form in Σt−1, also strikt positiv, sobald A0 positiv definit ist.
+- Für den linearisierten Verlust −(ct + b't x) ist die bedingte Kovarianz b't Σt+1 bt.
+- Im PC-GARCH haben bedingte und unbedingte Kovarianz die Spektralform Σt = Γ Δ²_t Γ' und Σ = Γ E(Δ²_t) Γ' mit orthogonalem Γ. Beide Matrizen sind symmetrisch und positiv definit.
+- Die multivariate EWMA aktualisiert die ganze bedingte Kovarianzmatrix als Σ̂_{t+1} = α Xt Xt' + (1−α) Σ̂_t mit α etwa 0,04, gleich einer exponentiell gewichteten Summe der vergangenen Xt Xt'.
+- Die Parameterzahl des VEC ist d(d+1) (1 + (p+q) d(d+1)/2) / 2. Bei p = q = 1 sind das 21, 465 und 6105 Parameter in den Dimensionen 2, 5 und 10. BEKK hat dann 11, 65 und 255, das Cholesky-DVEC 9, 45 und 165.
+- Im idealen GARCH-Faktormodell ist die Kovarianz der idiosynkratischen Fehler diagonal. Ob das zutrifft, prüft man an der Korrelationsmatrix der GARCH-Residuen und ihrer Nähe zur Einheitsmatrix.
+- Höffdings Formel: sind die Varianzen endlich, ist cov(X1, X2) das Doppelintegral über die ganze Ebene von F(x1, x2) − F1(x1) F2(x2).
+- Der Beweis setzt 2 cov(X1, X2) = E((X1 − X̃1)(X2 − X̃2)) mit einer unabhängigen Kopie und schreibt die Differenz a − b als Integral der Differenz der Indikatoren I{b ≤ x} − I{a ≤ x}.
+- Bei festen Rändern wird der Integrand von Höffding punktweise maximiert, wenn die gemeinsame Verteilung die obere Fréchet-Schranke hat, und minimiert bei der unteren Schranke. Die extremen Korrelationen liegen damit genau bei Komonotonie und Kontramonotonie.
+- Kovarianz und Korrelation hängen nicht nur von der Copula ab, sondern auch an den Randverteilungen. Deshalb können die erreichbaren Korrelationen ein echtes Teilintervall von [−1, 1] bilden, sobald die Varianzen endlich und positiv sind.
+- Für die lognormalen Grenzen mit ln X1 standardnormal und ln X2 normal mit Mittel 0 und Varianz σ² gilt bei Komonotonie (X1, X2) verteilt wie (e^Z, e^{σ Z}) und bei der minimalen Korrelation wie (e^Z, e^{−σ Z}), Z standardnormal. Daraus folgen ρmax = ρ(e^Z, e^{σ Z}) und ρmin = ρ(e^Z, e^{−σ Z}).
+- Die analytischen Grenzen sind ρmin = (e^{−σ} − 1) / Quadratwurzel aus (e − 1)(e^{σ²} − 1) und ρmax = (e^σ − 1) / Quadratwurzel aus (e − 1)(e^{σ²} − 1). Abbildung 5.8 zeigt, wie beide Grenzen mit wachsendem σ rasch gegen null rücken.
+- Spearmans Rho nutzt die Kovarianz der wahrscheinlichkeits-transformierten Variablen. Weil jede davon uniform mit Varianz 1/12 ist, gilt ρS = 12 cov(F1(X1), F2(X2)), und Höffdings Formel auf diese uniformen Ränder liefert die Integraldarstellung über die Copula.
+- In höherer Dimension ist die Matrix von Kendalls Tau eine Kovarianzmatrix, nämlich die Kovarianz der komponentenweisen Vorzeichen von X − X̃, und deshalb positiv semidefinit. Die Matrix von Spearmans Rho ist eine Korrelationsmatrix transformierter Variablen und ebenfalls positiv semidefinit.
+- Das Kovarianzprinzip der Kapitalallokation: Ist das Risikomaß die Standardabweichung des Portfoliverlusts und Σ die Kovarianzmatrix der Einzelverluste, dann ist das auf eine Einheit von Li im Portfolio λ entfallende Kapital die i-te Komponente von Σλ, geteilt durch die Standardabweichung von L(λ), also cov(Li, L(λ)) geteilt durch die Wurzel aus der Varianz von L(λ).
+- Für das Ausgangsportfolio λ = 1 ist das der Anlage i zugeteilte Kapital cov(Li, L) geteilt durch die Wurzel aus der Varianz von L, mit L = L(1).
+- Korollar 6.27: Bei elliptischen, um null zentrierten Verlusten L ~ Ed(0, Σ, ψ) ist das Verhältnis der Euler-Kapitalien von i und j gleich dem Verhältnis der Zeilensummen von Σ, für jedes positiv homogene, nur verteilungsabhängige Risikomaß. Die Kovarianzmatrix legt die relativen Anteile fest, das Risikomaß nur das zu verteilende Gesamtkapital.
 
 ## Funktionsweise
 
@@ -211,6 +263,16 @@ aktualisiert: 2026-12-11
 - Die erste Form des Mehrfachindexmodells bezieht die Renditen jeder Assetklasse auf ihren passenden Index und verknüpft die Indizes mit einem Markowitz-Kovarianzansatz. Die zweite stapelt ein Indexmodell auf ein anderes, oft mit dem Bruttoinlandsprodukt als oberem Index.
 - Im Einperioden-Revisionsmodell ist Cij die Kovarianz der Rendite zwischen Wertpapier i und j. Maximiert wird Z gleich der Summe von (1 plus µi) mal γi minus λ mal der Doppelsumme γi mal γj mal Cij.
 - Leerverkäufe und Kreditaufnahme sind in diesem Revisionsmodell ausgeschlossen: αi, βi und γi sind für alle i von 0 bis n größer oder gleich null.
+- Sind Mittelvektor µ und Kovarianzmatrix Σ der Risikofaktoränderungen bekannt, sind die ersten beiden Momente des linearisierten Aktienportfolio-Verlusts sofort berechenbar: der Erwartungswert ist minus Portfoliowert mal w′µ, die Varianz ist das Quadrat des Portfoliowerts mal w′Σw.
+- Dieselbe Rechnung mit dem bedingten Mittelvektor und der bedingten Kovarianzmatrix liefert die ersten beiden Momente der bedingten Verlustverteilung, mit den unbedingten Größen die der unbedingten Verlustverteilung.
+- Im Varianz-Kovarianz-Ansatz, auch Delta-Normal-Ansatz genannt, wird bei linearisierten Verlusten und multivariat normalverteilten Risikofaktoränderungen die resultierende Verlustverteilung normal, und der VaR ist µ plus σ mal dem α-Quantil der Standardnormalverteilung.
+- In der Varianz-Kovarianz-Methode sind die Risikofaktoränderungen, unbedingt oder bedingt, multivariat normal Nd(μ, Σ) mit Mittelwertvektor μ und Kovarianzmatrix Σ.
+- Der linearisierte Verlustoperator hat die Form −(ct + b′t x). Eine lineare Funktion multivariat normaler Risikofaktoränderungen ist univariat normal, mit Mittel −ct − b′t μ und Varianz b′t Σ bt.
+- VaR dieser Verlustverteilung folgt aus der Normalformel, der Expected Shortfall aus ESα = μ + σ φ(Φ^{−1}(α)) / (1 − α).
+- Stichprobenmittel und Stichprobenkovarianz der historischen Risikofaktoränderungen ergeben die unbedingte Analyse und unterstellen stillschweigend einen stationären Prozess.
+- Die bedingte Fassung setzt Xt+1 gegeben Ft als Nd(μ_{t+1}, Σ_{t+1}) und ersetzt diese Momente durch Prognosen, etwa aus einem multivariaten GARCH oder aus EWMA.
+- Dieselbe geschlossene Rechnung trägt auf andere multivariate Familien, die unter linearen Operationen abgeschlossen sind, darunter multivariate t-Verteilungen und multivariate verallgemeinerte hyperbolische Verteilungen.
+- Für Xt+1 ~ td(ν, μ, Σ) ist der linearisierte Verlust t-verteilt mit demselben ν, Lage −ct − b′t μ und Dispersion b′t Σ̃ bt. VaR und Expected Shortfall folgen dann aus den t-Formeln.
 
 ## Voraussetzungen
 
@@ -226,6 +288,16 @@ aktualisiert: 2026-12-11
 
 ## Regeln und Kriterien
 
+- Sind die Risikofaktoränderungen iid Nd(0, Σ), ist die Summe über h Perioden Nd(0, hΣ), und der linearisierte h-Perioden-Verlust ist normal mit Varianz h b′t Σ bt. Varianz skaliert also linear mit h.
+- Das Element σij der Kovarianzmatrix ist E(Xi Xj) − E(Xi)E(Xj). Die Diagonale enthält die Varianzen der Komponenten.
+- Unter linearen Abbildungen gilt cov(BX + b) = B cov(X) B′. Deshalb ist jede Kovarianzmatrix positiv semidefinit: a′Σa = var(a′X) ≥ 0 für jedes a. Sie ist positiv definit und invertierbar, wenn a′Σa > 0 für alle a ≠ 0.
+- Eine positiv definite Kovarianzmatrix hat eine Cholesky-Zerlegung Σ = AA′ mit unterer Dreiecksmatrix A und positiven Diagonalelementen. A wird mit Σ^{1/2} bezeichnet, die Inverse mit Σ^{−1/2}. Andere Wurzeln, etwa die symmetrische Zerlegung, werden hier nicht so bezeichnet.
+- Die Stichprobenkovarianz S = (1/n) Summe (Xi − X̄)(Xi − X̄)′ ist verzerrt. Die unverzerrte Fassung ist Su = nS/(n − 1). Bei iid oder unkorrelierten identisch verteilten Vektoren gilt cov(X̄) = Σ/n und n E(S) = nΣ − Σ.
+- Bei iid multivariater Normalität sind Stichprobenmittel und Stichprobenkovarianz die Maximum-Likelihood-Schätzer. Für finanzielle Risikofaktorrenditen über kurze Fristen, oft auch über längere, ist die Normalverteilung kein gutes Modell, und andere Schätzer von μ und Σ können effizienter und robuster sein.
+- Effizienter heißt ein kleinerer erwarteter Schätzfehler. Robuster heißt, dass Ausreißer die Güte weniger beeinträchtigen.
+- Bei einer normalen Varianzmischung mit endlichem E(W) ist cov(X) = E(W) Σ. Die Dispersionsmatrix Σ ist nur dann die Kovarianz von X, wenn E(W) = 1. μ und Σ heißen allgemein Lagevektor und Dispersionsmatrix.
+- Bei der multivariaten t-Verteilung ist cov(X) = (ν/(ν − 2)) Σ, definiert nur für ν > 2, weil E(W) = ν/(ν − 2).
+- Bei der Mean-Variance-Mischung mit m(W) = μ + Wγ und endlicher Varianz von W ist cov(X) = E(W) Σ + var(W) γγ′. Nur für γ = 0 reduzieren sich die Momentformeln auf die der Varianzmischung.
 
 ## Risiken und Grenzen
 
@@ -236,6 +308,8 @@ aktualisiert: 2026-12-11
 - Historische Strategierenditen erfassen diese Korrelationen vollständig.
 - Die zweite Indexform ist leichter zu lösen, weil das Sharpe-Modell zweimal läuft, zuerst auf den Assets und dann auf den Indizes. Das zweistufige Schätzen erzeugt viel Rauschen.
 - Über die Zeit ändern sich die Kovarianz der Aktie mit anderen Wertpapieren, die Erwartungen an Ertragskraft und Dividende, das Risiko, der Kurs und das Zinsniveau. Jeder dieser Faktoren kann das Portfolio suboptimal machen und eine Revision erfordern.
+- Die Bequemlichkeit kostet zwei grobe Annahmen. Die Linearisierung trifft die Beziehung zwischen wahrem Verlust und Risikofaktoränderungen nicht immer, und Normalität ist für Tagesdaten unrealistisch, wahrscheinlich auch für Wochen- und Monatsdaten.
+- Sind die Risikofaktorrenditen leptokurtisch und schwerer schwänzig als die Gauß-Verteilung, unterschätzt die Normalannahme den Rand der Verlustverteilung und damit VaR und Expected Shortfall. Das gilt auch für die bedingte Fassung, weil die Innovationen meist schwerer schwänzig sind als normal.
 
 ## Beispiele
 

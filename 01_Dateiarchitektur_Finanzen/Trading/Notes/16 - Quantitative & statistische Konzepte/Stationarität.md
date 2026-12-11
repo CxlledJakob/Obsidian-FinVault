@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Stationarität
@@ -41,6 +41,8 @@ aktualisiert: 2026-11-29
 - Der Extremalindex und Leadbetters Sätze sind für streng stationäre Reihen formuliert, nicht nur für schwach stationäre.
 - Notwendig und hinreichend für die schwache Stationarität eines VAR(1) ist, dass alle Eigenwerte von Φ betragsmäßig kleiner als 1 sind, sofern die Kovarianzmatrix von at existiert. Im univariaten AR(1) reduziert sich das auf den Betrag von φ kleiner als 1.
 - Eine Reihe heißt Unit-Root-stationär und I(0), also nicht integriert, wenn alle Nullstellen der Determinante |Φ(B)| außerhalb des Einheitskreises liegen.
+- Bilden die Risikofaktoränderungen eine stationäre Zeitreihe mit stationärer Verteilung, ist die Verteilung der Reihe gegenüber Zeitverschiebungen invariant.
+- Strenge Stationarität bedeutet, dass (Xt1, …, Xtn) für alle Zeitpunkte, alle Verschiebungen k und alle n dieselbe Verteilung hat wie die um k verschobene Auswahl; Kovarianzstationarität, auch schwache oder Stationarität zweiter Ordnung, bedeutet konstante erste und zweite Momente, also konstantes µ und eine nur vom Lag abhängende Autokovarianz.
 
 ## Kernaussagen
 
@@ -250,6 +252,45 @@ aktualisiert: 2026-11-29
 - Im Modell ist der wahre Prozess ein Random Walk, also nicht mean-reverting; der Anleger hält zeitweise das stationärere Modell 1 für richtig, in dem Schocks eher umgekehrt werden.
 - Der Random Walk ist nur eine konkrete Fassung: die Gewinnwachstumsraten sind auf ein bis drei Quartale tatsächlich leicht positiv autokorreliert. Nötig ist allein die relative Fehleinschätzung der Stationarität.
 - Künftige Wachstumsraten sind stationärer, als es die aus den Bewertungsmultiplikatoren abgelesenen Erwartungen unterstellen; diese Erwartungen bleiben zu eng an das vergangene Wachstum gebunden.
+- Die meisten in der Praxis für Risikofaktoränderungen verwendeten Zeitreihenmodelle erfüllen diese Stationarität.
+- In den meisten für das Risikomanagement relevanten stationären Modellen ist die bedingte Verteilung der nächsten Änderung gegeben die aktuelle Information nicht gleich der stationären Verteilung; bei einer unabhängig und identisch verteilten Reihe stimmen beide überein.
+- Die unbedingte Verlustverteilung ist die Verteilung des Verlustoperators unter der stationären Verteilung der Risikofaktoränderungen und beschreibt den Portfolioverlust bei einer generischen Änderung mit derselben Verteilung wie die beobachteten Änderungen.
+- Selbst in einer stationären Umgebung ist es schwierig, die Verlustverteilung genau zu schätzen, besonders bei großen Portfolios.
+- Ändern sich die Gesetze der Finanzmärkte, sind auf der Vergangenheit beruhende Schätzungen der Verlustverteilung für die Vorhersage künftigen Risikos nur begrenzt brauchbar.
+- Die Historical Simulation ist unbedingt. Ist der Prozess der Risikofaktoränderungen stationär mit Verteilungsfunktion FX, dann ist die empirische Verteilungsfunktion unter weiteren technischen Bedingungen ein konsistenter Schätzer von FX, und die empirische Verteilungsfunktion der historisch simulierten Verluste schätzt konsistent die Verteilung von l[t](X).
+- Stichprobenmittel und Stichprobenkovarianz in der Varianz-Kovarianz-Methode analysieren die unbedingte Verlustverteilung und unterstellen stillschweigend, dass die Risikofaktoränderungen aus einem stationären Prozess stammen.
+- Wie Risikomaße des h-Perioden-Verlusts mit h skalieren, hängt davon ab, ob die unbedingte Verteilung oder die bedingte Verteilung gegeben Ft betrachtet wird. Für beide Fragen gibt es wenig Theorie.
+- Eine streng stationäre Reihe mit endlicher Varianz ist kovarianzstationär; Prozesse mit unendlicher Varianz, darunter gewisse ARCH- und GARCH-Prozesse, können streng stationär sein, ohne kovarianzstationär zu sein.
+- Systematische Änderungen von Mittel, Varianz oder den Kovarianzen gleich abständiger Beobachtungen sind mit Stationarität unvereinbar.
+- Nach der hier verwendeten Definition gibt es keinen ARMA-Prozess, der nicht kovarianzstationär ist; ob er zusätzlich streng stationär ist, hängt vom Innovationsprozess ab und gilt, wenn die Innovationen iid oder selbst streng stationär sind.
+- Ein ARMA ist genau dann kausal, wenn AR- und MA-Polynom keine gemeinsame Wurzel haben und das AR-Polynom keine Wurzel im Einheitskreis |z| ≤ 1 hat; Invertierbarkeit verlangt, dass das MA-Polynom keine Wurzel in diesem Kreis hat.
+- Für d > 1 sind ARIMA-Prozesse nichtstationär; integrated bezeichnet einen nichtstationären Prozess, der durch Differenzieren stationär werden kann.
+- Die Stationaritätsannahme wird fraglicher, wenn das Datenfenster lang ist oder bekannte wirtschaftspolitische Brüche enthält; zwischen möglichst aktuellen Daten und genügend Daten für präzise Schätzung besteht ein Spannungsverhältnis, und ob ein halbes Jahr, ein Jahr, fünf oder zehn Jahre passen, hängt von der Situation ab.
+- Ein zentraler Grenzwertsatz gilt für viele stationäre Zeitreihen, einschließlich der GARCH-Modelle, auch wenn die täglichen Renditen nicht als iid gelten.
+- Ein ARCH(1) hat genau dann eine streng stationäre Lösung, wenn E(ln(α1 Z²t)) < 0. Bei standardnormalen Innovationen liegt die Schranke ungefähr bei α1 < 3,562, bei skalierter t-Verteilung mit vier Freiheitsgraden und Varianz eins bei α1 < 5,437.
+- Kovarianzstationarität des ARCH(1) gilt genau bei α1 < 1 und hängt nicht von der Verteilung der Innovationen ab; strenge Stationarität hängt davon ab. Für α1 = 1,2 und α1 = 3 mit gaußschen Innovationen ist der Prozess streng stationär, aber nicht kovarianzstationär; α1 = 4 erzeugt einen explosiven, nicht stationären Pfad.
+- Der GARCH(1, 1) ist streng stationär, wenn E(ln(α1 Z²t + β)) < 0, und kovarianzstationär genau dann, wenn α1 + β < 1.
+- Für GARCH(p, q) ist die notwendige und hinreichende Bedingung der Kovarianzstationarität, dass die Summe der αi und der βj kleiner als 1 ist. Die Bedingung der strengen Stationarität haben Bougerol und Picard (1992) hergeleitet.
+- IGARCH, die Summe der Koeffizienten gleich 1, hat unendliche Varianz und ist nicht kovarianzstationär. Ist die Summe größer als 1, gilt dasselbe. Geschätzte Summen für tägliche oder höherfrequente Renditen liegen oft sehr nahe bei eins, manchmal knapp darüber.
+- Die Lösung der stochastischen Rekursion ist streng stationär, weil sie eine Funktion iid-Variablen ist; der Schlüssel dazu ist E(ln|At|) < 0.
+- Exponentielles Glätten setzt kein stationäres Modell voraus. Es ist zugleich die bedingte-Erwartungswert-Prognose eines nichtstationären ARIMA(0, 1, 1).
+- Ein ARMA mit GARCH-Fehlern wird hier als kovarianzstationär definiert und verlangt dafür, dass die Summe der GARCH-Koeffizienten kleiner als 1 ist; die AR- und MA-Polynome dürfen keine Wurzel im Einheitskreis und keine gemeinsame Wurzel haben.
+- Strenge Stationarität einer multivariaten Zeitreihe bedeutet, dass jede endliche Familie von Zufallsvektoren dieselbe Verteilung hat wie die um eine ganze Zahl k verschobene Familie, für jedes n und jede Wahl der Zeitpunkte.
+- Kovarianzstationarität, auch schwache Stationarität oder Stationarität zweiter Ordnung, verlangt existierende erste und zweite Momente, einen zeitlich konstanten Mittelwert und eine Kovarianzmatrixfunktion, die nur vom zeitlichen Abstand abhängt.
+- Strenge Stationarität zusammen mit einer endlichen Kovarianzmatrix impliziert Kovarianzstationarität. Prozesse mit unendlicher Varianz, darunter gewisse multivariate ARCH- und GARCH-Prozesse, können streng stationär und zugleich nicht kovarianzstationär sein.
+- Die Bedingung für die Kovarianzstationarität von GARCH gab Bollerslev (1986). Die Bedingung für strikte Stationarität bewies Nelson (1990) für GARCH(1,1) und Bougerol und Picard (1992) für GARCH(p, q).
+- Kausale lineare Prozesse mit absolut summierbaren Koeffizienten sind kovarianzstationär. Ein VAR(1) ist genau dann kausal, wenn alle Eigenwerte der Matrix Φ betragsmäßig kleiner als eins sind.
+- Ein CCC-GARCH ist genau dann kovarianzstationär, wenn für jede Komponente die Summe der zugehörigen ARCH- und GARCH-Koeffizienten kleiner als eins ist.
+- IGARCH ist nicht kovarianzstationär. Die Volatilitätsprognose im GARCH(1,1) setzt Kovarianzstationarität voraus, damit E(X²_t) = E(σ²_t) endlich ist.
+- Annahme 4.28 verlangt, dass der Verlustprozess einem stationären Modell der Form Lt = µt + σt Zt folgt, mit Ft−1-messbaren µt und σt und Innovationen aus striktem weißem Rauschen.
+- Ein homogener Poisson-Prozess mit Intensität λ > 0 ist ein Zählprozess mit N(0) = 0 fast sicher, stationären und unabhängigen Zuwächsen und N(t) poissonverteilt mit Parameter λt.
+- Für 0 < u < v sind die Zuwächse auf disjunkten Intervallen unabhängig, und N(v) − N(u) hat dieselbe Verteilung wie N(v − u), also Poi(λ(v − u)).
+- Äquivalent gelten P(N(t) = 1) = λt + o(t) und P(N(t) ≥ 2) = o(t) für t gegen 0. Die Intensität ist der Grenzwert von (1/t) mal P(N(t) = 1), und der Prozess lässt keine Häufung von Ereignissen zu, weil der Grenzwert von P(N(t) ≥ 2) null ist.
+- Die Zwischenereigniszeiten sind unabhängig und identisch Exp(λ)-verteilt. Der einzige Markovsche Erneuerungsprozess ist der homogene Poisson-Prozess; bei einem allgemeinen Erneuerungsprozess bleiben die Zwischenzeiten unabhängig und identisch, folgen aber einer allgemeinen Verteilung.
+- Ein inhomogener Poisson-Prozess hat unabhängige, aber nicht notwendig stationäre Zuwächse: N(t) − N(s) ist poissonverteilt mit Parameter gleich der Differenz der kumulativen Intensitäten Λ(t) − Λ(s), wobei Λ(t) das Integral der deterministischen Rate λ(s) ist.
+- Der inhomogene Poisson-Prozess modelliert einen deterministischen Trend oder eine Saison in der Verlusthäufigkeit.
+- Ist die kumulative Intensität streng wachsend, ist der zeittransformierte Prozess N von Λ hoch −1 ein homogener Poisson-Prozess mit Intensität 1 und damit stationären Zuwächsen.
+- Das rechtfertigt die vereinfachende Annahme, ein Verlusthäufigkeitsmodell sei homogen Poisson mit Rate 1, oft nur in operationaler Zeit: die ursprüngliche Zeitskala wird so verlangsamt oder beschleunigt, dass der transformierte Prozess im Mittel einen Schaden je Zeiteinheit hat, während der ursprüngliche im Mittel Λ(1) Schäden hat.
 
 ## Funktionsweise
 

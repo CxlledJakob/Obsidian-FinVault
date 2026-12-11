@@ -26,6 +26,7 @@ aktualisiert: 2026-12-11
 - Das zweite zentrale Moment, bezeichnet mit σ²x, misst die Streuung von X und heißt Varianz. Die positive Quadratwurzel der Varianz ist die Standardabweichung.
 - Die ersten zwei Momente einer Zufallsvariablen legen eine Normalverteilung eindeutig fest; für andere Verteilungen sind auch höhere Momente von Interesse.
 - Für jede Option gibt es eine Varianz, die implizite Varianz, bei der der geschätzte Modellwert gleich dem Marktpreis ist.
+- Eine normale Varianzmischung ist X = μ + √W A Z, mit Z ~ Nk(0, Ik), W ≥ 0 unabhängig von Z, und Σ = AA′. Bedingt auf W = w gilt X ~ Nd(μ, wΣ). Die Mischung selbst ist nicht multivariat normal.
 
 ## Kernaussagen
 
@@ -352,6 +353,98 @@ aktualisiert: 2026-12-11
 - Mittelwert und Varianz werden in der praktischen Arbeit aus der Stichprobe geschätzt, weil die Parameter der Verteilung unbekannt sind. Die Stichprobenstandardabweichung teilt die Summe der quadrierten Abweichungen durch n − 1.
 - Die Varianz der Summe zweier Zufallsvariablen ist σy² + σx² + 2 σy σx ρxy, gleich V(Y) + V(X) + 2 Cov(X, Y).
 - Bei Anteilen α ist die Portfoliovarianz die Doppelsumme αi αj ρij σi σj. Für zwei Anlagen: αy² σy² + αx² σx² + 2 αy αx ρxy σy σx, in Kovarianzform αy² V(Y) + αx² V(X) + 2 αy αx Cov(Y, X).
+- Die Varianz der Portfolio-Wertänderung gehört neben dem Mittelwert und dem 99. Perzentil zu den Funktionalen der Verteilungsfunktion, mit denen das Risiko des Portfolios gemessen wird.
+- Neben dem Mittelwert und dem 99. Perzentil ist die Varianz ein Funktional der Verteilungsfunktion der Portfolio-Wertänderung, das zur Risikomessung dient.
+- Die Varianz gehört neben Value at Risk und Expected Shortfall zu den modernen Risikomaßen, die als statistische Größen die bedingte oder unbedingte Verlustverteilung über einen vorgegebenen Horizont beschreiben.
+- Sich auf eine einzelne Statistik zu verlassen, um das in einer Verteilung enthaltene Risiko zusammenzufassen, ist problematisch.
+- Die Varianz des linearisierten Verlusts eines Aktienportfolios ist das Quadrat des Portfoliowerts mal der quadratischen Form aus Gewichtsvektor und Kovarianzmatrix der Risikofaktoränderungen.
+- In GARCH-Modellen ist die Varianz der bedingten Verteilung der nächsten Risikofaktoränderung eine Funktion vergangener Änderungen und möglicherweise ihrer eigenen verzögerten Werte.
+- Bei einer normalen Verlustverteilung mit Varianz σ² ist der VaR µ plus σ mal dem Standardnormalquantil; bei der t-Verteilung mit ν Freiheitsgraden und Skala σ ist die Varianz, sofern ν größer als 2 ist, νσ² geteilt durch (ν minus 2).
+- Historisch war die Varianz der Gewinn- und Verlustverteilung das beherrschende Risikomaß in der Finanzwirtschaft, weitgehend wegen der Portfoliotheorie von Markowitz (1952). Sie ist analytisch leicht zu handhaben.
+- Technisch setzt die Varianz voraus, dass das zweite Moment der Verlustverteilung existiert. Das ist für die meisten Renditeverteilungen unproblematisch, kann aber in der Nichtlebenversicherung und bei operationellen Verlusten scheitern.
+- Konzeptionell unterscheidet die Varianz nicht zwischen positiven und negativen Abweichungen vom Mittel. Sie ist nur für Verteilungen ein gutes Risikomaß, die ungefähr symmetrisch um den Mittelwert liegen, etwa die Normalverteilung oder eine Student-t mit endlicher Varianz. Kredit- und operationelle Verlustverteilungen sind stark schief.
+- Das obere partielle Moment UPM(k, q) ist das Integral von q bis unendlich von (l − q) hoch k bezüglich der Verlustverteilung und liegt in [0, ∞]. Für k = 0 ergibt es P(L ≥ q), für k = 1 den Erwartungswert E((L − q) Indikator{L ≥ q}), für k = 2 und q = E(L) die obere Semivarianz.
+- Je größer k, desto konservativer das partielle Moment, weil große Abweichungen vom Referenzpunkt q stärker gewichtet werden.
+- Bei iid normalverteilten Risikofaktoränderungen Nd(0, Σ) hat der linearisierte h-Perioden-Verlust die Varianz h b′t Σ bt. Die Varianz skaliert linear mit dem Horizont.
+- Bei Risikofaktorrenditen lässt sich die Mischvariable W als Schock aus neuer Information lesen, der die Volatilitäten aller Titel trifft.
+- Ist E(W) endlich, gilt cov(X) = E(W) Σ. Σ, die Kovarianz von AZ, ist die Kovarianz von X nur für E(W) = 1. Die Korrelationsmatrizen von X und Z stimmen überein.
+- Die Zweipunktmischung lässt W die verschiedenen positiven Werte k1 und k2 mit Wahrscheinlichkeiten p und 1 − p annehmen. Ist k2 groß gegen k1 und p groß, entstehen ein gewöhnliches Regime und ein Stressregime mit kleiner Wahrscheinlichkeit 1 − p. Die Konstruktion trägt auf k-Punkt-Mischungen.
+- Ohne Punktmasse von W bei null und bei positiv definiter Σ hängt die Dichte nur über die quadratische Form (x − μ)′Σ^{−1}(x − μ) von x ab. Solche Dichten sind elliptisch.
+- Varianzmischungen sind unter linearen Transformationen abgeschlossen. Y = BX + b bleibt eine Varianzmischung mit demselben Transformierten Ĥ, der Lage Bμ + b und der Dispersion BΣB′. Eine Linearkombination einer multivariaten t mit ν Freiheitsgraden ist univariat t mit denselben ν Freiheitsgraden.
+- Bei der Mean-Variance-Mischung mit endlicher Varianz von W tritt zur Kovarianz der Term var(W) γγ′ hinzu.
+- Im Äquikorrelations-Einfaktormodell ist die Varianz der gleichgewichteten Portfoliorendite var(Z(d)) = ρ + (1 − ρ)/d und strebt mit wachsendem d gegen ρ.
+- Die Varianz der j-ten Hauptkomponente ist der Eigenwert λj; die erste Hauptkomponente hat unter allen standardisierten Linearkombinationen die größte Varianz, die letzte die kleinste.
+- Der Anteil der durch die ersten k Hauptkomponenten erklärten Variabilität ist die Summe dieser Eigenwerte geteilt durch die Spur der Kovarianzmatrix.
+- Sind die Stichprobenvarianzen der Komponenten sehr verschieden, dominiert die größte Varianz den ersten Ladungsvektor; die Hauptkomponentenanalyse wird dann oft auf die Korrelationsmatrix statt auf die Kovarianzmatrix angewandt.
+- Für die Normal-Simulation zu den DAX-Logrenditen werden Mittel und Varianz als µ = X̄ und σ² = n hoch −1 mal der Summe (Xi − X̄)² aus den Daten gesetzt.
+- Waren die letzten Renditen groß, soll die Verteilung der nächsten Rendite eine große Varianz haben, auch wenn der bedingte Erwartungswert nahe null bleibt.
+- Für einen kausalen ARMA-Prozess ist die Varianz σε² mal der Summe der quadrierten ψ-Koeffizienten und damit endlich, weil die Koeffizienten absolut summierbar sind.
+- Die Varianz des kausalen AR(1) ist σε² geteilt durch (1 − φ²).
+- Gewisse ARCH- und GARCH-Prozesse können unendliche Varianz haben und trotzdem streng stationär sein; sie sind dann nicht kovarianzstationär.
+- Tägliche Logrenditen deuten oft auf ein unendliches viertes Moment.
+- Die Varianz überlappender Wochenrenditen aus täglichem weißem Rauschen der Varianz σ² ist 5σ².
+- Die bedingte Varianz eines kovarianzstationären ARCH ist σ²t = α0 + Summe αi X²t−i; die unbedingte Varianz des ARCH(1) ist α0/(1 − α1), genau dann endlich, wenn α1 < 1.
+- Die bedingte Varianz eines GARCH(1, 1) ist α0 + α1 X²t−1 + β σ²t−1, und die unbedingte Varianz des kovarianzstationären Prozesses ist α0/(1 − α1 − β), endlich genau bei α1 + β < 1.
+- Für GARCH(p, q) ist die unbedingte Varianz endlich genau dann, wenn die Summe aller ARCH- und GARCH-Koeffizienten kleiner als 1 ist.
+- Ist diese Summe mindestens 1, ist die Varianz unendlich. IGARCH ist der Fall der Summe gleich 1.
+- Ein ARCH(1) kann streng stationär und zugleich von unendlicher Varianz sein, etwa bei gaußschen Innovationen mit α1 = 1,2 oder α1 = 3; α1 = 4 ist explosiv.
+- Ein endliches Moment der Ordnung 2m existiert beim streng stationären ARCH(1) genau dann, wenn E(Z hoch 2m) endlich ist und α1 kleiner ist als (E(Z hoch 2m)) hoch −1/m.
+- Das vierte Moment des GARCH(1, 1) ist genau dann endlich, wenn (α1 + β)² < 1 − (κZ − 1) α1².
+- In einem ARMA mit GARCH-Fehlern ist σ²t die bedingte Varianz var(Xt gegeben Ft−1).
+- Im kovarianzstationären GARCH(1,1) ist die unbedingte Varianz α0 / (1 − α1 − β). Die h-Schritt-Prognose der bedingten Varianz konvergiert dagegen fast sicher.
+- Ist das vierte Moment endlich, ist σ²_{t+1} = α0 + α1 X²_t + β σ²_t die optimale Prognose von X²_{t+1} im quadratischen Fehler.
+- Im ARMA(1,1)–GARCH(1,1) folgt die bedingte Varianz der Rendite derselben Rekursion, angetrieben von ε²_t und σ²_t statt von der quadrierten beobachteten Rendite.
+- Für Bernoulli-Verletzungsindikatoren mit Erfolgswahrscheinlichkeit p gilt var(Yt − p) = p(1−p).
+- Skalierte t-Innovationen werden mit der Quadratwurzel aus (ν−2)/ν multipliziert, damit ihre Varianz eins ist.
+- Die unbedingte Kovarianzmatrix eines kovarianzstationären multivariaten GARCH ist der Erwartungswert der bedingten Kovarianzmatrix Σt.
+- Im CCC-GARCH sichert die Cauchy-Schwarz-Ungleichung, dass die unbedingte Kovarianz endlich ist, sobald jede Komponente kovarianzstationär ist: E(σt,i σt,j) ist höchstens die Wurzel aus dem Produkt der beiden unbedingten Varianz-Erwartungen.
+- Die bedingte Kovarianz des linearisierten Verlusts −(ct + b't x) ist b't Σt+1 bt, der bedingte Erwartungswert −ct − b't µt+1.
+- Die multivariate EWMA schätzt die bedingte Kovarianzmatrix als exponentiell gewichtete Summe der Matrizen Xt Xt' mit einem α von typischerweise etwa 0,04.
+- Im PC-GARCH sind die Eigenwerte der bedingten Kovarianz die GARCH-aktualisierten Diagonalelemente von Δ²_t. Die unbedingte Kovarianz ist Γ E(Δ²_t) Γ'.
+- Bei p = q = 1 hat ein zehndimensionales VEC 6105 Parameter, BEKK 255, DCC 77 und CCC 75. Der Parameterzuwachs mit der Dimension ist der praktische Grund, die bedingte Kovarianz nicht mit einem vollen VEC zu modellieren.
+- Im BEKK erster Ordnung enthält die bedingte Varianz der ersten Komponente Quadrate und Produkte beider verzögerter Reihen sowie die ganze vergangene bedingte Kovarianzmatrix, nicht nur die eigene vergangene Varianz.
+- Hinreichend für positive Definitheit der DVEC-Kovarianz ist ein positiv definites A0 und positiv semidefinite übrige Koeffizientenmatrizen. Das BEKK erzwingt die positive Definitheit durch die quadratische Form A' X X' A und B' Σ B, sobald A0 positiv definit ist.
+- Korrelation ist nur definiert, wenn die Varianzen von X1 und X2 endlich sind. Diese Beschränkung auf Modelle mit endlicher Varianz ist für ein Abhängigkeitsmaß ungünstig und wird bei heavy-tailed Verteilungen zum Problem.
+- Theorem 5.25 setzt endliche, strikt positive Varianzen voraus. Die erreichbaren Korrelationen bilden dann ein abgeschlossenes Intervall, dessen Endpunkte strikt negativ beziehungsweise strikt positiv sind, sofern keine der Randverteilungen entartet ist.
+- Im lognormalen Beispiel hat ln X1 Varianz 1 und ln X2 Varianz σ². Die erreichbaren Korrelationen von X1 und X2 ziehen sich mit wachsendem σ gegen null zusammen, obwohl die Logarithmen perfekt linear abhängig sein können.
+- Spearmans Rho benutzt, dass eine standarduniforme Zufallsvariable die Varianz 1/12 hat. Deshalb ist ρS = 12 cov(F1(X1), F2(X2)).
+- Für die bedingte Verteilung der bivariaten t gilt: gegeben X1 = x ist die mit der Quadratwurzel aus (ν+1)/(ν+x²) skalierte und um ρx zentrierte Größe X2, geteilt durch die Quadratwurzel aus 1−ρ², t-verteilt mit ν+1 Freiheitsgraden.
+- Höffdings Formel drückt die Kovarianz, sofern sie endlich ist, als Doppelintegral der Differenz aus gemeinsamer Verteilungsfunktion und Produkt der Ränder aus. Die extremen Kovarianzen bei festen Rändern liegen bei den Fréchet-Schranken.
+- Proposition 6.13: Ist X elliptisch mit endlichen Komponentenvarianzen, sind die Gewichte auf Summe 1 beschränkt und ist der Verlust das V-fache der gewichteten Summe, dann minimiert bei fester erwarteter Rendite m jedes nur verteilungsabhängige, positiv homogene und translationsinvariante Risikomaß dasselbe Portfolio wie die Varianz. Für Verluste auf der Menge mit erwarteter Rendite m gilt ϱ(L) = k mal der Wurzel aus der Varianz von L, minus mV.
+- In dieser elliptischen Welt liefern VaR oder Expected Shortfall andere Zahlen als die Varianz, ändern aber die Auswahl des risikominimierenden Portfolios nicht. Die Begründung ist, dass jeder solche Portfoliverlust vom selben Typ ist, sodass das Risikomaß nach Standardisierung eine Konstante wird.
+- Liegt die Verteilung einer nichtnegativen Zufallsvariablen für ein kleines ε > 0 im Fréchet-Anziehungsbereich von H mit Form 1/2 + ε, ist die Varianz unendlich. Liegt sie im Anziehungsbereich von H mit Form 1/4 + ε, ist das vierte Moment unendlich. Allgemein ist E(X hoch k) unendlich für jedes k > 1/ξ, wenn die Verteilung zu ξ > 0 gehört.
+- Eine positive Zufallsvariable im Gumbel-Anziehungsbereich hat endliche Momente jeder positiven Ordnung, also auch endliche Varianz. Das gilt für die Normalverteilung und die Lognormalverteilung ebenso wie für Gamma, Chi-Quadrat und die hyperbolischen Verteilungen außer dem Student-t-Randfall.
+- Operationelle Verluste lassen sich nach Abschnitt 10.1.4 vernünftig durch schwerschwänzige Pareto-Verteilungen mit unendlicher Varianz modellieren. Das Rechenbeispiel nimmt Li ~ Pa(1,5, 1) mit E(Li) = 2.
+- Ist das Risikomaß die Standardabweichung, also die Wurzel aus der Portfoliovarianz λ'Σλ, dann ist die Euler-Ableitung nach dem i-ten Gewicht die i-te Komponente von Σλ, geteilt durch diese Standardabweichung. Bei elliptischen, um null zentrierten Verlusten bestimmt die Kovarianzmatrix die relativen Kapitalanteile jedes positiv homogenen Risikomaßes.
+- Die Varianz des Importance-Sampling-Schätzers bei n Zügen ist (1/n) mal (Eg(h(X)² r(X)²) − θ²). Die Varianz des gewöhnlichen Monte-Carlo-Schätzers ist (1/n) mal (E(h(X)²) − θ²).
+- Theoretisch lässt sich die Varianz des IS-Schätzers auf null senken, wenn h nichtnegativ ist und die Ziehdichte proportional zu f(x) h(x) gewählt wird. Ein einzelner Zug trifft den Erwartungswert dann exakt. Diese Dichte ist praktisch unerreichbar, weil sie den gesuchten Wert voraussetzt.
+- Im an S&P 1981 bis 2000 angepassten Einfaktormodell ist die Varianz des systematischen Faktors für alle Firmen und alle Jahre gleich. Der Maximum-Likelihood-Schätzer des Skalenparameters σ beträgt 0,24 mit Standardfehler 0,05.
+- Lässt man diese Varianz nach Ratingklassen variieren, steigt die Zahl der Parameter um vier. Die maximierte Log-Likelihood verbessert sich nur von −2557,7 auf −2557,4, und ein Likelihood-Ratio-Test zeigt keine signifikante Verbesserung.
+- Im verallgemeinerten linearen gemischten Modell soll der zufällige Effekt die Variabilität der Antworten auffangen, die sich nicht durch die beobachteten Kovariaten erklären lässt.
+- Für große Portfolios abhängiger Kredite entsteht der größte Teil der Variation des Portfolioverlusts durch Schwankungen der ökonomischen Faktoren, nicht durch die bedingt unabhängigen Einzelausfälle.
+- Der relative RMSE in der Simulationsstudie ist die Wurzel des geschätzten mittleren quadratischen Fehlers, geteilt durch den wahren Parameterwert. Verglichen werden Momentenschätzung und Beta-Maximum-Likelihood über 5000 Wiederholungen.
+- Im austauschbaren Bernoulli-Mischmodell lässt sich jede Ausfallkorrelation im offenen Intervall von 0 bis 1 erreichen, indem die Varianz der Mischvariable hoch genug gewählt wird.
+- Im Duffie-Gârleanu-Modell ohne idiosynkratischen Faktor entstehen deshalb hohe Ausfallkorrelationen, wenn die Varianz des Integrals der systematischen Hazard Rate bis T hoch genug ist.
+- Diese Varianz lässt sich durch eine hohe Diffusionsvolatilität σ, eine hohe mittlere Sprunghöhe oder eine hohe Sprungintensität vergrößern.
+- Ein hohes σ schlägt sich in sehr volatilen täglichen Bewegungen der Kreditspreads nieder, die dem Verhalten realer Anleihepreise widersprechen können; sehr hohe Ausfallkorrelationen sind mit reinen Diffusions-Hazard-Raten deshalb schwer zu erzeugen.
+- Unter unabhängigen, identisch verteilten Schadenhöhen, unabhängig von N, mit endlichem E(N) und endlichem zweiten Schadenmoment gilt var(SN) = var(N) mal (E(X1)) zum Quadrat plus E(N) mal var(X1).
+- Die Formel verbindet die Zufälligkeit der Häufigkeit, var(N), mit der Zufälligkeit der Schadenhöhe, var(X1).
+- Im zusammengesetzten Poisson-Fall mit Intensität λ verkürzt sich das zu var(SN) = λ mal E(X1 zum Quadrat) = λ mal μ2.
+- Ist P(N = n) = 1, dann ist var(N) = 0 und var(SN) = n mal var(X1).
+- Die übersetzte Gamma-Approximation gleicht auch die Varianz an: α/β zum Quadrat = λ mal E(X1 zum Quadrat). Für λ = 100 und standard-exponentiales X1 ist die rechte Seite 200; die Lösung ist α = 88,89, β = 0,67 und Translationsparameter k = −32,72.
+- Ist N gemischt Poisson mit Strukturverteilung von Λ, gilt var(N) = E(Λ) + var(Λ). Für nicht entartetes Λ ist N überdispers, var(N) > E(N). Beim gewöhnlichen Poisson-Modell gilt dagegen var(N) = λ = E(N); Zähldaten zeigen oft Overdispersion.
+- Die negative Binomialverteilung NB(α, p) hat die Varianz α(1 − p)/p zum Quadrat, bei α > 0 und 0 < p < 1. Sie entsteht als Gamma-Mischung einer Poisson-Intensität.
+- Die Gamma-Verteilung Ga(α, β) hat die Varianz α/β zum Quadrat. Die Exponentialverteilung Exp(λ) hat die Varianz λ hoch −2 und ist der Spezialfall α = 1.
+- Die inverse Gamma-Verteilung Ig(α, β) hat für α > 2 die Varianz β zum Quadrat geteilt durch (α − 1) zum Quadrat mal (α − 2).
+- Die F-Verteilung F(ν1, ν2) hat für ν2 > 4 die Varianz 2 mal (ν2/(ν2 − 2)) zum Quadrat mal (ν1 + ν2 − 2) geteilt durch (ν1 mal (ν1 − 4)).
+- Für die Pareto-Verteilung Pa(α, κ) existiert das n-te Moment nur für α > n, mit E(X hoch n) = κ hoch n mal n! geteilt durch das Produkt (α − i) von i = 1 bis n. Das zweite Moment und damit die Varianz verlangen also α > 2.
+- Zehn Pfade eines homogenen Poisson-Prozesses mit λ = 100 auf [0, 1] fallen in ein enges Band. Zehn Pfade eines gemischten Poisson-Prozesses mit Ga(100, 1) und demselben Erwartungswert 100 zeigen eine deutlich größere Streuung.
+- Unter stärkeren Regularitätsbedingungen gilt für den skalaren Maximum-Likelihood-Schätzer in einer hinreichend großen Stichprobe var(θ̂) ≈ 1 / (n I(θ)).
+- Die rechte Seite 1 / (n I(θ)) ist die Cramér-Rao-Untergrenze, eine untere Schranke für die Varianz eines unverzerrten Schätzers von θ aus einer unabhängig identisch verteilten Stichprobe X1 bis Xn.
+- Der Maximum-Likelihood-Schätzer ist asymptotisch effizient, weil er diese untere Varianzschranke asymptotisch erreicht.
+- Asymptotische Effizienz umfasst asymptotische Normalität und Konsistenz.
+- Für einen Parametervektor mit p > 1 gilt bei hinreichend großem n unter geeigneten Regularitätsbedingungen θ̂n ≈ Np(θ, n⁻¹ I(θ)⁻¹); die asymptotische Kovarianzmatrix ist n⁻¹ I(θ)⁻¹.
+- Die Momente von N ∼ NB(α, p) mit α > 0 und 0 < p < 1 sind E(N) = α(1 − p) / p und var(N) = α(1 − p) / p².
 
 ## Funktionsweise
 
@@ -406,12 +499,21 @@ aktualisiert: 2026-12-11
 - Die Upside Potential Ratio teilt das Aufwärtspotenzial über der Zielrendite durch die Downside-Abweichung. Die Belohnung ist das Aufwärtspotenzial, nicht die erwartete Rendite.
 - Die frühen Random-Walk-Formulierungen nahmen Preisänderungen von Transaktion zu Transaktion als unabhängige, identisch verteilte Zufallsvariablen mit endlichen Varianzen an. Der zentrale Grenzwertsatz impliziert dann Normalverteilung über zahlreiche Transaktionen.
 - Die Zielfunktion der Einperiodenrevision lautet Z gleich der Summe (1 plus µi) mal γi minus λ mal der Doppelsumme γi mal γj mal Cij, wobei Cij die Kovarianz zwischen i und j ist.
+- Simulation bei positiv definiter Σ: Z ~ Nd(0, Σ) ziehen, unabhängig eine positive Mischvariable W erzeugen, X = μ + √W Z setzen. Für die multivariate t soll ν/W chi-quadrat-verteilt mit ν Freiheitsgraden sein.
+- Ist X gammaverteilt Ga(α, β) und k > 0, dann ist kX gammaverteilt Ga(α, β/k). Zwei unabhängige Gamma-Variable mit demselben β und Formen α1 und α2 summieren sich zu Ga(α1 + α2, β). Ga(ν/2, 1/2) ist chi-quadrat-verteilt mit ν Freiheitsgraden.
+- Die Fisher-Information einer Beobachtung ist im skalaren Fall I(θ) = E[(∂ ln L(θ; X) / ∂θ)²].
+- Unter den Regularitätsbedingungen lässt sich dieselbe Information als I(θ) = −E[∂² ln L(θ; X) / ∂θ²] berechnen.
+- Die erwartete Fisher-Informationsmatrix eines Parametervektors hat die Einträge I(θ)ij = E[(∂ ln L / ∂θi) (∂ ln L / ∂θj)] = −E[∂² ln L / (∂θi ∂θj)].
+- Die geschätzte asymptotische Varianz von θ̂j ist das j-te Diagonalelement von n⁻¹ I(θ̂)⁻¹ oder von n⁻¹ Ī(θ̂)⁻¹.
+- Die beobachtete Informationsmatrix Ī(θ) = −(1/n) Σ von i = 1 bis n der zweiten Ableitung ∂² ln L(θ; Xi) / (∂θ ∂θ′) konvergiert nach dem Gesetz der großen Zahlen gegen die erwartete Fisher-Information.
+- Efron und Hinkley (1978) vermuten, dass die beobachtete Fisher-Information in manchen Situationen zu genauerer Inferenz führt.
 
 ## Voraussetzungen
 
 - Die Quadratwurzel-Senkung der Varianz des Mittelwerts setzt unabhängige Beobachtungen voraus.
 - Der Zentrale Grenzwertsatz verlangt, dass die Varianz der Elternpopulation endlich ist, neben einem endlichen Mittelwert und unabhängigen Beobachtungen aus derselben Population.
 - Der Grundsatz, dass größere Stichproben besser sind, gilt für stationäre Prozesse. Bei höchstwahrscheinlich nichtstationären Finanzzeitreihen können größere Stichproben nicht besser sein.
+- Die Varianznäherungen für den Maximum-Likelihood-Schätzer sind für unabhängig identisch verteilte Komponenten hergeleitet, bei denen die Log-Likelihood die Summe der ln f(Xi; θ) ist.
 
 ## Anwendung im Trading
 
@@ -422,6 +524,11 @@ aktualisiert: 2026-12-11
 
 ## Regeln und Kriterien
 
+- Ist X sphärisch normal Nd(0, Id), dann ist R² = X′X chi-quadrat-verteilt mit d Freiheitsgraden, und E(R²) = d. Daraus folgt cov(S) = Id/d für die gleichverteilte Richtung auf der Einheitssphäre.
+- Bei einer sphärischen normalen Varianzmischung X = √W Y mit Y ~ Nd(0, Id) unabhängig von W gilt R² = W R̃² mit R̃² ~ χ²_d, unabhängig von W.
+- Bei der sphärischen multivariaten t ist R²/d F-verteilt mit d und ν Freiheitsgraden, weil ν/W chi-quadrat-verteilt mit ν Freiheitsgraden ist und das Verhältnis unabhängiger, durch ihre Freiheitsgrade geteilter Chi-Quadrat-Größen F-verteilt ist.
+- Der Mittelwert einer F(d, ν)-Verteilung ist ν/(ν − 2). Deshalb ist cov(X) = E(R²) Id / d = (ν/(ν − 2)) Id für die sphärische t, sofern ν > 2.
+- Der M-Schätzer der Dispersionsmatrix setzt Σ auf das Mittel der gewichteten äußeren Produkte w2(D²_i) (Xi − μ̂^{[k]})(Xi − μ̂^{[k]})′, geteilt durch n. Dieses Σ ist im Allgemeinen verzerrt für die wahre Kovarianz.
 
 ## Risiken und Grenzen
 

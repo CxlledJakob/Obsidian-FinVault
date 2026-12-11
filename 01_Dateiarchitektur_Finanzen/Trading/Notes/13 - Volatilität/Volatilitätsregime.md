@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Volatilitätsregime
@@ -50,6 +50,9 @@ aktualisiert: 2026-11-29
 - Im GE-Beispiel von 1926 bis 1999 erscheinen die Differenzen der Posterior-Mittel der Volatilitätsparameter zwischen den Zuständen unsignifikant, die Posterior-Verteilungen zeigen aber unterschiedliche Merkmale.
 - Der Persistenzparameter αi1 + αi2 von Zustand 1 erreicht häufig die Grenze 1,0, der von Zustand 2 nicht; die erwarteten Dauern der beiden Volatilitätszustände liegen bei etwa 11 und 9 Monaten.
 - Das einfache GARCH-M erzeugt eine glattere Volatilitätsreihe mit niedrigeren geschätzten Volatilitäten als das zweistufige Markov-Switching-GARCH-M; beide Reihen folgen dem Muster der quadrierten Logrenditen.
+- Die Zweipunkt-Normalmischung kann zwei Volatilitätsregime definieren: ein gewöhnliches Regime, das die meiste Zeit gilt, und ein Stressregime mit kleiner Wahrscheinlichkeit 1 − p, indem k2 groß gegen k1 und p groß gewählt wird.
+- Bedingt auf die Mischvariable W = w ist die Kovarianzmatrix wΣ. Ein großer Wert von W hebt also die Varianzen aller Komponenten gemeinsam.
+- W lässt sich als Schock aus neuer Information lesen, der die Volatilitäten aller Aktien trifft. Die Idee trägt von zwei auf k Punkte.
 
 ## Funktionsweise
 

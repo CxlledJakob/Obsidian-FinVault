@@ -95,6 +95,13 @@ aktualisiert: 2026-12-11
 - Große Fonds können wesentliche Beträge einer aussichtsreichen Emission nicht erwerben, ohne den Marktpreis zu beeinflussen, außer sie bauen die Position über die Zeit auf.
 - Eine große Position in einem dünn gehandelten Titel lässt sich nicht leicht auflösen, ohne den Preis zu beeinflussen.
 - Deshalb steigt die Rendite eines großen Fonds nicht wesentlich, selbst wenn die Aktien kleiner Firmen den Markt deutlich schlagen, weil diese Titel nur einen kleinen Prozentsatz des Fondsvermögens ausmachen.
+- Der Akt der Liquidation selbst bewegt den Preis gegen den Händler, der eine Long-Position veräußert oder eine Short-Position glattstellt.
+- Der Preiseinfluss des Handels einer bestimmten Menge eines Wertpapiers zu einem gegebenen Zeitpunkt ist schwer zu messen und hängt von der Marktstimmung und von der Verteilung der ökonomischen Information unter den Anlegern ab.
+- In illiquiden Märkten schließen Händler die Position allmählich, um den Preiseinfluss ihrer Transaktionen zu minimieren.
+- Für große Positionen und illiquide Instrumente können die Kosten der Liquidation erheblich sein, insbesondere wenn schnell geschlossen werden muss.
+- Ein Markt, in dem ein Handelsversuch einen großen Einfluss auf den Preis hat, wird illiquide genannt.
+- In illiquiden Märkten schließen Händler eine Position schrittweise über die Zeit, um den Preiseinfluss ihrer Transaktionen klein zu halten.
+- Der Zeittakt dieser Liquidation hängt davon ab, wie groß die zu schließende Position relativ zum Markt ist.
 
 ## Funktionsweise
 

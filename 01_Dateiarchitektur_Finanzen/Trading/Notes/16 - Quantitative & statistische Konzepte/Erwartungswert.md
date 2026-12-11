@@ -597,6 +597,86 @@ aktualisiert: 2026-12-11
 - Der Stichprobenmittelwert X quer = (1/n) mal Summe Xi ist unverzerrt: E(X quer) = µ.
 - Der Erwartungswert der Summe zweier oder mehr Zufallsvariablen ist die Summe der einzelnen Erwartungswerte: E(Y + X) = E(Y) + E(X).
 - Sind die Größen Renditen in Prozent, ist der Erwartungswert des Portfolios der gewichtete Durchschnitt E = Summe αi Ei. αi ist der Anteil der i-ten Anlage.
+- Die Risikomessung eines Portfolios, dessen Wertänderung X die gewichtete Summe der Wertänderungen der Einzelanlagen ist, besteht im Wesentlichen darin, die Verteilungsfunktion von X oder Funktionale dieser Verteilung zu bestimmen, darunter den Mittelwert, die Varianz oder das 99. Perzentil.
+- Als eine mögliche Definition finanziellen Risikos nennt der Text die quantifizierbare Wahrscheinlichkeit eines Verlusts oder von Renditen unter der Erwartung; keine Ein-Satz-Definition sei in allen Kontexten ganz befriedigend.
+- Unter einem typischen Steuerregime ist die Steuer einer Unternehmung eine konvexe Funktion des Gewinns; Risikomanagement kann durch geringere Schwankung des Cashflows daher zu einem höheren erwarteten Gewinn nach Steuern führen.
+- Ohne Risikomanagement schlägt die höhere Cashflow-Schwankung entweder in stärker schwankenden extern zu beschaffenden Mitteln oder in stärker schwankenden Investitionen durch; bei steigenden Grenzkosten externen Kapitals und fallenden Grenzgewinnen neuer Investitionen sinken dadurch die erwarteten Gewinne.
+- Eine zentrale Herausforderung des quantitativen Risikomanagements ist der Umgang mit unerwarteten, abnormalen oder extremen Ausgängen statt mit den erwarteten, normalen oder durchschnittlichen Ausgängen, auf die viele klassische Anwendungen zielen.
+- Die Risikomessung bestimmt die Verteilungsfunktion der Portfolio-Wertänderung oder Funktionale davon, ausdrücklich genannt werden Mittelwert, Varianz und das 99. Perzentil.
+- Für integrierbares L mit stetiger Verteilungsfunktion ist der bedingte Erwartungswert E(L | L ≥ VaR_α) gleich E(L; L ≥ q_α(L)) geteilt durch 1 − α.
+- Bei unstetiger Verlustverteilung gilt diese Darstellung nicht für jedes α. Stattdessen ist der Expected Shortfall 1/(1 − α) mal (E(L; L ≥ q_α) plus q_α mal (1 − α minus P(L ≥ q_α))).
+- Das obere partielle Moment zum Exponenten 1 ist der Erwartungswert E((L − q) Indikator{L ≥ q}). Zum Exponenten 0 ergibt dasselbe Moment die Wahrscheinlichkeit P(L ≥ q), zum Exponenten 2 mit Referenzpunkt q = E(L) die obere Semivarianz.
+- Für iid Verluste konvergiert der Durchschnitt der [n(1 − α)] größten Ordnungsstatistiken fast sicher gegen den Expected Shortfall zum Niveau α. [n(1 − α)] ist die größte ganze Zahl, die n(1 − α) nicht übersteigt.
+- Der Mittelwertvektor eines Zufallsvektors X ist E(X) = (E(X1), …, E(Xd))′, sofern er existiert. Unter linearen Abbildungen gilt E(BX + b) = B E(X) + b.
+- Eine multivariate Normalverteilung Nd(μ, Σ) hat den Erwartungswert μ und ist durch Mittelwertvektor und Kovarianzmatrix festgelegt.
+- Bei einer normalen Varianzmischung X = μ + √W A Z mit endlichem E(√W) ist E(X) = μ. Der Lagevektor μ ist nur dann der Mittelwert, wenn E(√W) endlich ist.
+- Bei einer Mean-Variance-Mischung mit m(W) = μ + Wγ und endlicher Varianz von W ist E(X) = μ + E(W) γ. Die Parameter μ und Σ sind dann im Allgemeinen weder Mittelwertvektor noch Kovarianzmatrix.
+- Der Stichprobenmittelvektor ist ein unverzerrter Schätzer von μ. Sind die Daten iid multivariat normal, sind Stichprobenmittel und Stichprobenkovarianz die Maximum-Likelihood-Schätzer von μ und Σ.
+- Bei der multivariaten t-Verteilung ist E(W) = ν/(ν − 2), sobald ν > 2. Der Erwartungswert der Mischung selbst verlangt E(√W) endlich.
+- Für die gleichverteilte Richtung S auf der Einheitssphäre gilt E(S) = 0, weil der Erwartungswert eines standardnormalen Vektors das Produkt E(R) E(S) ist und verschwindet.
+- Eine F(d, ν)-Verteilung hat den Mittelwert ν/(ν − 2). Für die sphärische multivariate t folgt daraus E(R²) = d ν/(ν − 2), sofern ν > 2.
+- Ein stilisiertes Faktum täglicher Reihen von Risikofaktoränderungen ist, dass die bedingten erwarteten Renditen nahe bei null liegen.
+- Im orthogonalisierten Faktormodell ist µ = E(X), und die Darstellung lautet X = µ + B* F* + ε mit mittelwertfreien orthogonalen gemeinsamen Faktoren.
+- Die Hauptkomponenten Y = Γ′(X − µ) haben den Erwartungswert null.
+- Die bedingten erwarteten Renditen liegen nahe bei null; aus der fehlenden seriellen Korrelation der Rohrenditen folgt, dass sich die nächste Rendite aus der Historie allein kaum prognostizieren lässt, und für die DAX-Daten ist die beste Schätzung der morgigen Rendite null.
+- Eine Martingaldifferenzenfolge erfüllt E(Xt gegeben Ft−1) = 0, ist an die Filtration angepasst und hat endlichen Erwartungswert des Betrags; der unbedingte Erwartungswert ist dann ebenfalls null, und sie modelliert die Gewinne eines fairen Spiels.
+- Hat eine Martingaldifferenzenfolge endliche Varianz, sind alle Autokovarianzen null; ist die Varianz zusätzlich über die Zeit konstant, ist der Prozess weißes Rauschen.
+- Ist das weiße Rauschen eines invertierbaren ARMA eine Martingaldifferenz, dann ist der bedingte Erwartungswert E(Xt gegeben Ft−1) gleich dem durch die Vergangenheit bis t − 1 bestimmten µt; ARMA strukturiert damit den bedingten Mittelwert.
+- Unter allen Prognosen auf Basis der unendlichen Historie bis t minimiert der bedingte Erwartungswert E(Xt+h gegeben Ft) den mittleren quadratischen Prognosefehler.
+- Für ein angepasstes ARMA(1, 1) ist die Einschrittprognose µ + φ(Xt − µ) + θ εt und die h-Schritt-Prognose µ + φ hoch h mal (Xt − µ) + φ hoch (h − 1) mal θ εt; für wachsendes h konvergiert sie fast sicher gegen µ.
+- Ohne die gesamte Historie ist diese Prognose nicht exakt auswertbar, bei großem n aber gut durch Einsetzen des Modellresiduums anstelle von εt anzunähern.
+- Die Mittelwertfunktion einer Zeitreihe ist µ(t) = E(Xt), sofern der Erwartungswert existiert.
+- Unter allen Prognosen aus der unendlichen Historie bis t minimiert E(Xt+h gegeben Ft) den mittleren quadratischen Prognosefehler; für das ARMA(1, 1) lautet diese Prognose µ + φ hoch h mal (Xt − µ) + φ hoch (h − 1) mal θ εt und konvergiert für großes h fast sicher gegen µ.
+- Ein ARCH-Prozess mit endlichem Erwartungswert des Betrags ist eine Martingaldifferenz: E(Xt gegeben Ft−1) = 0.
+- Die Varianz, also der zweite Moment, eines kovarianzstationären ARCH(1) ist α0/(1 − α1); die eines kovarianzstationären GARCH(1, 1) ist α0/(1 − α1 − β).
+- Beim IGARCH ist E(X²t) unendlich.
+- In einem ARMA mit GARCH-Fehlern sind µt der bedingte Erwartungswert E(Xt gegeben Ft−1) und σ²t die bedingte Varianz.
+- Exponentielles Glätten prognostiziert den nächsten Wert als Summe α(1 − α) hoch i mal Yt−i von i = 0 bis n − 1, mit 0 < α < 1; die Gewichte fallen exponentiell und summieren sich nahezu zu eins. Die Rekursion lautet Prognose zur Zeit t gleich α Yt plus (1 − α) mal die Prognose zur Zeit t − 1.
+- Für die Existenz des Moments der Ordnung 2m eines streng stationären ARCH(1) ist notwendig und hinreichend, dass E(Z hoch 2m) endlich ist und α1 < (E(Z hoch 2m)) hoch −1/m.
+- Im kovarianzstationären reinen GARCH(1,1) ist E(X²_t) = E(σ²_t) endlich. Weil (Xt) eine Martingaldifferenz ist, sind die optimalen Prognosen von Xt+h gleich null.
+- Die natürliche Prognose von X²_{t+1} gegeben Ft ist der bedingte Erwartungswert σ²_{t+1} = α0 + α1 X²_t + β σ²_t. Ist E(X⁴_t) endlich, ist das die optimale Prognose im quadratischen Fehler.
+- Diese Prognose ist zur Zeit t bekannt, weil σ²_{t+1} eine Funktion der unendlichen Vergangenheit ist; der Prozess (σt) heißt previsibel.
+- Für h > 1 gilt E(X²_{t+h} | Ft) = E(σ²_{t+h} | Ft) = α0 mal der Summe von i = 0 bis h−1 von (α1+β)^i, plus (α1+β)^{h−1} mal (α1 X²_t + β σ²_t).
+- Für h gegen unendlich konvergiert E(σ²_{t+h} | Ft) fast sicher gegen α0 / (1 − α1 − β), also gegen die unbedingte Varianz des Prozesses.
+- Im ARMA(1,1)–GARCH(1,1) mit Xt − µt = εt = σt Zt und Ft−1-messbaren µt und σt ist E(Xt+h | Ft) = µ + φ^h (Xt − µ) + φ^{h−1} θ εt.
+- Die bedingte Varianz desselben Modells ist var(Xt+h | Ft) = α0 mal der Summe von i = 0 bis h−1 von (α1+β)^i, plus (α1+β)^{h−1} mal (α1 ε²_t + β σ²_t).
+- Die Mittelwertfunktion einer multivariaten Zeitreihe ist µ(t) = E(Xt). Bei Kovarianzstationarität ist dieser Mittelwert konstant.
+- Ein kovarianzstationäres multivariates GARCH hat die multivariate Martingaldifferenz-Eigenschaft E(Xt | Ft−1) = 0; der unbedingte Erwartungswert ist damit ebenfalls null.
+- Die unbedingte Kovarianzmatrix eines solchen Prozesses ist Σ = E(Σt).
+- Die unbedingte Korrelation ist im Allgemeinen nicht der Erwartungswert der bedingten Korrelationsmatrix: ρij = E(ρt,ij σt,i σt,j) / Quadratwurzel aus E(σ²_{t,i}) E(σ²_{t,j}).
+- Beim exponentiellen Glätten fallen die Erwartungen von X²_{t+1} und σ²_{t+1} zusammen, sodass dasselbe Schema als Glättung der unbeobachteten quadrierten Volatilität gelesen werden kann.
+- Für einen linearisierten Verlustoperator der Form −(ct + b't x) ist der bedingte Erwartungswert des Verlusts E(L̃_{t+1} | Ft) = −ct − b't µt+1.
+- Im DVEC-Beispiel 4.48 mit konstantem Mittel und multivariaten t-Innovationen geht der Lageanteil von VaR und Expected Shortfall des linearisierten Portfolioverlusts als −Vt w't µ ein.
+- Im DCC entspricht die Matrix Pc dem langfristigen Niveau, analog zur unbedingten Varianz in einem kovarianzstationären univariaten GARCH, dessen Volatilitätsgleichung sich als gewichtete Summe aus diesem Niveau und den verzögerten Quadraten und Varianzen schreiben lässt.
+- Proposition 5.2 zur Quantiltransformation: ist U standarduniform und G^{←} die verallgemeinerte Inverse einer Verteilungsfunktion G, dann hat G^{←}(U) die Verteilungsfunktion G. Ist Y stetig mit Verteilungsfunktion G, dann ist G(Y) standarduniform.
+- Im risikoneutralen Ansatz werden Preise als erwartete abgezinste Werte unter einem äquivalenten Martingalmaß berechnet; der Ansatz beruht auf Arbitragefreiheit und dynamischem Hedging und ist Standard für gehandelte Papiere wie Unternehmensanleihen und Credit Default Swaps.
+- Ein äquivalentes Martingalmaß ist ein zum physischen Maß äquivalentes künstliches Maß, unter dem der abgezinste Preisprozess jedes Papiers ein Martingal ist; nach dem ersten Hauptsatz der Preistheorie ist ein Preismodell genau dann arbitragefrei, wenn es, bis auf technische Feinheiten, mindestens ein solches Maß zulässt.
+- Im versicherungsmathematischen Ansatz ist der Preis die Summe aus der erwarteten Auszahlung unter dem physischen Maß und einer Risikoprämie, deren Höhe oft am ökonomischen Kapital hängt; angewendet wird er vor allem auf nicht gehandelte Kredite oder strukturierte Produkte illiquider Papiere.
+- Ein an eine Filtration adaptierter integrierbarer Prozess ist ein Martingal, wenn der bedingte Erwartungswert des künftigen Werts gleich dem aktuellen Wert ist; der aktuelle Wert ist dann die beste Prognose des künftigen Werts im quadratischen Mittel.
+- In einem vollständigen Markt ist der Preis eines Derivats der mathematische Erwartungswert der abgezinsten Auszahlung unter einem risikoneutralen Maß; die ökonomische Rechtfertigung stammt aus dem Hedge und gilt streng genommen nur für erreichbare Claims, was die Literatur zur Bewertung kreditrisikobehafteter Papiere weitgehend vernachlässigt hat.
+- Die physische Ausfallwahrscheinlichkeit geht in das Replikationsargument des Ein-Perioden-Zwei-Zustands-Modells nicht ein; der faire Preis lässt sich trotzdem als erwarteter abgezinster Payoff unter dem risikoneutralen Maß berechnen.
+- Im Martingalmodell ist der Preis zur Zeit t eines Papiers mit nichtnegativem Wert H bei Fälligkeit T gleich Numéraire zur Zeit t mal dem bedingten risikoneutralen Erwartungswert des durch das Numéraire bei T geteilten H; das Numéraire ist oft das ausfallfreie Sparkonto.
+- Beim versicherungsmathematischen Kreditspread ist der erwartete Verlust der Erwartungswert unter dem physischen Maß; bei Unabhängigkeit von Ausfall und Recovery ist er das Produkt aus jährlicher Ausfallwahrscheinlichkeit und erwartetem prozentualem Loss Given Default.
+- Der Unexpected Loss ist der Verlust minus seinem Erwartungswert; das ökonomische Kapital des gesamten Kreditportfolios wird üblicherweise durch ein Risikomaß auf diesen Unexpected Loss bestimmt, während der erwartete Verlust dem Kreditnehmer direkt berechnet wird.
+- Unter Recovery of Market Value ist der Vor-Ausfall-Wert der bedingte Erwartungswert von exp der negativen Integrale von rs + δs γs, mal der versprochenen Zahlung, gegeben die Hintergrundinformation.
+- Unter der Annahme unabhängiger, identisch verteilter Schadenhöhen, unabhängig von der Anzahl N, mit E(N) endlich und endlichem zweiten Schadenmoment gilt für die zusammengesetzte Summe E(SN) = E(N) mal E(X1).
+- Im zusammengesetzten Poisson-Fall mit Intensität λ ist E(SN) = λ mal μ1, also E(N) mal E(X1).
+- Ist die Anzahl deterministisch, P(N = n) = 1, gilt E(SN) = n mal μ1.
+- Im austauschbaren Modell mit interagierenden Intensitäten ist die Ausfallwahrscheinlichkeit einer Firma (1/m) mal E(MT); analoge Ausdrücke gelten für die Default-Wahrscheinlichkeiten höherer Ordnung.
+- Die Größe 1 − e hoch −λ-quer t misst den erwarteten Anteil ausgefallener Firmen zur Zeit t.
+- Die übersetzte Gamma-Approximation gleicht den Mittelwert an: k + α/β = λ mal E(X1). Im Beispiel λ = 100 und standard-exponentialem X1 wird daraus k + α/β = 100.
+- Ist N gemischt Poisson mit Strukturverteilung der positiven Intensität Λ, gilt E(N) = E(Λ).
+- Ist die mischende Intensität gammaverteilt Ga(α, β), dann ist N negativ binomialverteilt NB(α, β/(β + 1)).
+- Die negative Binomialverteilung NB(α, p) mit α > 0 und 0 < p < 1 hat den Erwartungswert α(1 − p)/p.
+- Für einen gemischten Poisson-Prozess ist die Überlebenswahrscheinlichkeit der Zeit bis zum ersten Kreditereignis die Laplace-Stieltjes-Transformierte der Mischverteilung an der Stelle t.
+- Ist die mischende Intensität Ga(α, β), gilt P(T1 > t) = β hoch α mal (t + β) hoch −α für t ≥ 0, also ist T1 Pareto-verteilt Pa(α, β).
+- Für einen homogenen Poisson-Prozess mit Intensität λ gilt P(T1 > t) = e hoch −λt.
+- Für die Pareto-Verteilung Pa(α, κ) gilt, sofern α > n, E(X hoch n) = κ hoch n mal n! geteilt durch das Produkt von (α − i) für i von 1 bis n.
+- Die Gamma-Verteilung Ga(α, β) hat den Mittelwert α/β. Zusätzlich ist E(ln X) = ψ(α) − ln(β), mit der Digamma-Funktion ψ; das wird bei der EM-Schätzung der multivariaten t-Verteilung in Abschnitt 3.2.4 verwendet.
+- Die F-Verteilung F(ν1, ν2) hat den Mittelwert ν2/(ν2 − 2), vorausgesetzt ν2 > 2.
+- Die inverse Gamma-Verteilung Ig(α, β) hat den Mittelwert β/(α − 1), vorausgesetzt α > 1, und E(ln X) = ln(β) − ψ(α).
+- Für die verallgemeinerte inverse Gauß-Verteilung mit χ > 0 und ψ > 0 ist E(X hoch α) gleich (χ/ψ) hoch α/2 mal K von λ+α an der Stelle Quadratwurzel(χψ), geteilt durch K von λ an derselben Stelle, für jedes reelle α.
+- Durch den Zeitwechsel auf operationale Zeit hat der transformierte Zählprozess im Mittel einen Schaden je Zeiteinheit, der ursprüngliche Prozess im Mittel Λ(1) Schäden.
 
 ## Funktionsweise
 
@@ -668,6 +748,12 @@ aktualisiert: 2026-12-11
 - Bei εx = 0 sind die Erwartungen starr unelastisch: historische Renditeänderungen ändern die erwarteten künftigen Renditen nicht. Das liegt der Effizienzmarkthypothese am nächsten. Firmen, die einen festen Diskontsatz auf alle künftigen Zahlungen anwenden, unterstellen implizit εx = 0.
 - Bei εx = 1 verschieben historische Muster die erwarteten künftigen Renditen in derselben Richtung und im selben Verhältnis; Anleger extrapolieren einen Trend. Bei εx < 0 deuten sie die Änderung als Höhepunkt einer Schwankung.
 - Hicks hielt die Zinselastizität der Erwartungen für klein, wenn nicht null. Andere Elastizitäten können auftreten, wenn die Zinsen sehr schnell steigen oder fallen; wer die Erwartungen über künftige Sätze richtig beurteilt, erzielt überlegene Renditen.
+- Folgt der Vektor der Risikofaktoränderungen einer Verteilung mit Mittelvektor µ und Kovarianzmatrix Σ, ist der Erwartungswert des linearisierten Verlusts eines Aktienportfolios gleich minus Portfoliowert mal w′µ, und seine Varianz ist das Quadrat des Portfoliowerts mal w′Σw.
+- Auf den bedingten Mittelvektor und die bedingte Kovarianz der Risikofaktoränderungen angewandt, liefert diese Rechnung die ersten beiden Momente der bedingten Verlustverteilung; auf Mittelvektor und Kovarianz der unbedingten Verteilung angewandt, die ersten beiden Momente der unbedingten Verlustverteilung.
+- Ist der Verlustoperator an der Stelle null gleich null, was bei kurzem Risikohorizont vernünftig ist, lässt sich das Produkt aus Szenariogewicht und Szenarioverlust als Erwartungswert des Verlustoperators unter einem Maß lesen, das dem Szenario die Masse des Gewichts und dem Punkt null die Masse eins minus dieses Gewicht gibt.
+- Ein verallgemeinertes Szenario ist das Maximum der Erwartungswerte des Verlustoperators über eine Menge von Wahrscheinlichkeitsmaßen auf dem Raum der Risikofaktoränderungen.
+- Der E-Schritt des EM-Algorithmus für die verallgemeinerte hyperbolische Verteilung ersetzt jede Funktion der latenten Mischvariablen durch ihren bedingten Erwartungswert gegeben die Beobachtung und die aktuellen Parameter. Gebraucht werden E(Wi | Xi), E(1/Wi | Xi) und E(ln Wi | Xi).
+- Die bedingte Verteilung ist eine GIG: Wi gegeben Xi folgt N^{−}(λ − d/2, (Xi − μ)′Σ̃^{−1}(Xi − μ) + χ, ψ + γ′Σ^{−1}γ). Der bedingte Erwartungswert von ln Wi verlangt Ableitungen einer Bessel-Funktion nach der Ordnung und wird numerisch genähert.
 
 ## Voraussetzungen
 
@@ -680,6 +766,8 @@ aktualisiert: 2026-12-11
 - Wegweiser bestätigen die These, wenn sie wie erwartet eintritt: wer dem Umsatzwachstum über 10 Prozent im nächsten Jahr 70 Prozent Wahrscheinlichkeit gibt, sollte diese Rate mit dieser Häufigkeit sehen, und abweichende Ergebnisse sind der Anlass, die These ehrlich zu prüfen und die Zeit auf bessere Chancen zu verlegen.
 - An Umsatz, einschlägige Kostengrößen und vor allem den Nettogewinn werden, wo es passt, Wahrscheinlichkeitsschätzungen gehängt.
 - Ist die Wahrscheinlichkeit eines Übernahmeangebots erheblich, soll der Analyst versuchen, dessen Erwartungswert zu quantifizieren.
+- Im Marktrisiko ist der Unterschied zwischen gewöhnlichem VaR und Mean-VaR von geringer Bedeutung, weil der Horizont kurz und µ nahe null ist; im Kreditrisiko mit längerem Horizont wird der Mean-VaR in der Kreditbepreisung genutzt, um das ökonomische Kapital als Puffer gegen unerwartete Verluste eines Kreditportfolios zu bestimmen.
+- Die Erwartung der Gewinn-und-Verlust-Verteilung zu berücksichtigen ist auch im wachsenden Feld des Asset-Management-Risikos wichtig.
 
 ## Regeln und Kriterien
 
@@ -692,6 +780,9 @@ aktualisiert: 2026-12-11
 - Sind die Noise Trader im Schnitt bärisch, gibt es keinen Hold-more-Effekt und sie verdienen keine höhere Durchschnittsrendite. Sind sie zu bullisch, dominiert der mit dem Quadrat von p* steigende Price-Pressure-Effekt ebenfalls gegen sie. Bei mittlerer Bullishness verdienen sie mehr, und je größer die absolute Risikoaversion, desto größer ist dieser Bereich von p*.
 - Ein positives p* entspricht übertriebenem Optimismus, den Kahneman und Riepe (1998) als verbreitete Urteilsverzerrung beschreiben.
 - Bei der Volatilitätsberechnung ist es üblich, einen Mittelwert von null anzunehmen.
+- Ist die Verlustverteilung normal mit Mittel µ und Varianz σ², gilt VaRα gleich µ plus σ mal der Umkehrfunktion der Standardnormalverteilung an der Stelle α, und der Mean-VaR ist σ mal dieser Umkehrfunktion.
+- Für eine Verlustverteilung der Lage-Skalen-Familie der Student-t-Verteilung mit ν Freiheitsgraden, Lage µ und Skala σ ist der Erwartungswert µ, und für ν größer als 2 ist die Varianz νσ² geteilt durch (ν minus 2); der VaRα ist µ plus σ mal dem α-Quantil der Standard-t-Verteilung.
+- Der Mean-VaR ist der gewöhnliche VaR abzüglich des Mittelwerts µ der Verlustverteilung; bei eintägigem Horizont heißt er manchmal Daily Earnings at Risk.
 
 ## Risiken und Grenzen
 
@@ -838,6 +929,13 @@ aktualisiert: 2026-12-11
 - Für den Gewinn je Aktie von Dynamo Quebec lauten die Möglichkeiten 2,50 Dollar mit Wahrscheinlichkeit 0,3, 2,00 mit 0,4, 1,70 mit 0,2 und 1,10 mit 0,1. Der Erwartungswert ist 0,75 + 0,80 + 0,34 + 0,11 = 2,00 Dollar. Modus und Median liegen ebenfalls bei 2,00 Dollar.
 - Aktie X hat unter Bullenmarkt 4.000 Dollar Gewinn und unter Bärenmarkt −2.000, je mit Wahrscheinlichkeit 0,5, also E(X) = 1.000 Dollar. Aktie Y hat 1.000 und 0, also E(Y) = 500 Dollar. Das gemeinsame Portfolio erwartet 1.500 Dollar. Wird der Einsatz in X verdoppelt, ist der Erwartungswert 2.000 Dollar.
 - Bei CAT ist die geschätzte mittlere Tagesrendite aus 20 Tagen 0,0716 Prozent oder 7,16 Basispunkte. Das 90-Prozent-Konfidenzintervall (−0,81 Prozent, 0,95 Prozent) enthält null, sodass nicht statistisch sicher ist, dass die wahre mittlere Rendite von null abweicht. Mit einem Handelsjahr, ν = 251, nennt der Text ein 90-Prozent-Intervall von 6,9 bis 7,4 Basispunkten.
+- In der abgebildeten Verlustverteilung ist der mittlere Verlust negativ und beträgt minus 2,6, was einen erwarteten Gewinn anzeigt; der 95-Prozent-VaR liegt ungefähr bei 2,2.
+- Im Anleihebeispiel beträgt der erwartete abgezinste Wert (1,05) hoch −1 mal (0,99 · 1 + 0,01 · 0,6) = 0,949 und liegt über dem Marktpreis 0,941, weil Anleger eine Prämie für das Ausfallrisiko verlangen.
+- Im stilisierten CDO mit homogener einjähriger Ausfallwahrscheinlichkeit 0,5 Prozent, Loss Given Default 0,5 und Gesamtexposure 1000 ist der erwartete Verlust E(L1) = 25, sowohl bei einer Ausfallkorrelation von 2 Prozent als auch bei unabhängigen Ausfällen.
+- Der erwartete abgezinste Payoff des Default-Puts unter der risikoneutralen Ausfallwahrscheinlichkeit 3 Prozent ist (1,05) hoch −1 mal 0,03 = 0,0285 und damit gleich dem Wert des Replikationsportfolios.
+- Bei zufälligem Recovery liegen die arbitragefreien Werte des Default-Puts, also die erwarteten abgezinsten Payoffs über die äquivalenten Martingalmaße, ungefähr zwischen 0,023 und 0,038.
+- Für α = r natürliche Zahl ist N + r die Wartezeit bis zum r-ten Erfolg in unabhängigen Bernoulli-Versuchen mit Erfolgswahrscheinlichkeit p. Für α = 1 hat N + 1 eine geometrische Verteilung.
+- Der Mittelwert der Exponentialverteilung Exp(λ) ist 1/λ. Der Mittelwert der Beta-Verteilung wird als α/(α + β) angegeben.
 
 ## Unterschiedliche Quellenpositionen
 

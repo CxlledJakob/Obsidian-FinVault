@@ -235,6 +235,26 @@ aktualisiert: 2026-12-11
 - Die frühen Random-Walk-Arbeiten wollten zeigen, dass aufeinanderfolgende Preisänderungen statistisch unabhängig sind und dass Preisänderungen von Transaktion zu Transaktion unabhängige, identisch verteilte Zufallsvariablen mit endlichen Varianzen sind.
 - Die verfeinerte Theorie nimmt keinen echten Random Walk mit Erwartungswert null an, sondern ein Submartingal mit Erwartungswert größer als null, und sie kann eine sehr bescheidene serielle Korrelation aufeinanderfolgender Preisänderungen akzeptieren.
 - Angesichts des allgemeinen Aufwärtstrends der Preise überraschte viele Beobachter, wie schwach der statistische Fall gegen die absolute Unabhängigkeit aufeinanderfolgender Preisänderungen war.
+- Für einen kovarianzstationären Prozess ist die Autokorrelationsfunktion ρ(h) = γ(h)/γ(0); die Untersuchung dieser seriellen Korrelationen heißt Analyse im Zeitbereich.
+- Ein kausaler Prozess Xt = Summe ψi εt−i mit absolut summierbaren Koeffizienten hat ρ(h) gleich der Summe ψi ψi+|h| geteilt durch die Summe der ψi².
+- Beim MA(q) ist ρ(h) = 0 für |h| > q, die Autokorrelationsfunktion bricht also beim Lag q ab; für |h| ≤ q ist ρ(h) die Summe θi θi+|h| von i = 0 bis q − |h|, geteilt durch die Summe θi² von i = 0 bis q, mit θ0 = 1.
+- Der AR(1) Xt = φ Xt−1 + εt ist genau dann kausal, wenn |φ| < 1; dann ist ρ(h) = φ hoch |h| und γ(h) = φ hoch |h| mal σε² geteilt durch (1 − φ²), also exponentiell abfallend und möglicherweise im Vorzeichen wechselnd, und der Prozess ist ein MA(∞).
+- Für den ARMA(1, 1) mit φ + θ ungleich 0 ist |φ| < 1 die Kausalitätsbedingung, und für h ungleich 0 gilt ρ(h) = φ hoch (|h| − 1) mal (φ + θ)(1 + φθ) geteilt durch (1 + θ² + 2φθ); |θ| < 1 ist die Invertierbarkeitsbedingung und liefert eine AR(∞)-Darstellung.
+- Die Stichprobenautokovarianz ist γ̂(h) = (1/n) mal der Summe von t = 1 bis n − h von (Xt+h − X̄)(Xt − X̄), und die Stichprobenautokorrelation ist γ̂(h)/γ̂(0).
+- Für striktes weißes Rauschen konvergiert die Wurzel aus n mal der Vektor der Stichprobenautokorrelationen gegen eine Standardnormalverteilung; etwa 95 Prozent der Schätzungen liegen in (−1,96/√n, 1,96/√n), und mehr als 5 Prozent außerhalb gelten als Evidenz gegen striktes weißes Rauschen.
+- Die Ljung-Box-Statistik QLB = n(n + 2) mal der Summe von j = 1 bis h von ρ̂(j)²/(n − j) ist unter striktem weißem Rauschen asymptotisch chi-quadrat-verteilt mit h Freiheitsgraden und wird der Box-Pierce-Statistik n mal Summe ρ̂(j)² vorgezogen, deren Chi-Quadrat-Näherung in kleinen Stichproben schlechter sein kann.
+- Tests auf striktes weißes Rauschen werden hier lieber auf die Beträge als auf die Quadrate angewandt, weil die quadrierte Reihe nach der verwendeten Definition nur dann striktes weißes Rauschen ist, wenn das vierte Moment endlich ist; tägliche Logrenditen deuten oft auf ein unendliches viertes Moment.
+- Für GARCH-Prozesse gelten die üblichen gaußschen Konfidenzbänder der Stichprobenautokorrelationen nicht immer; entscheidend ist die Schwere des Randes der stationären Verteilung.
+- Überlappende fünftägige Renditen aus täglichem weißem Rauschen mit Varianz σ² haben die Korrelationsstruktur eines MA(4): die Kovarianz im Abstand l ist (5 − l)σ² für l = 0 bis 4 und 0 für l mindestens 5.
+- Ist das vierte Moment eines kovarianzstationären ARCH(1) endlich, folgen die Quadrate einem AR(1) mit Mittel α0/(1 − α1) und Autokorrelation ρ(h) = α1 hoch |h|.
+- Ist das vierte Moment eines kovarianzstationären GARCH(1, 1) endlich, folgen die Quadrate einem ARMA(1, 1).
+- Ein quadrierter GARCH(p, q) hat die Struktur eines ARMA(max(p, q), q) und ist formal ein solcher Prozess, wenn das vierte Moment endlich ist.
+- Für ein ARMA(1, 1) mit Martingaldifferenz-Innovationen ist die h-Schritt-Prognose µ + φ hoch h mal (Xt − µ) + φ hoch (h − 1) mal θ εt, und sie konvergiert für wachsendes h fast sicher gegen den unbedingten Mittelwert µ.
+- Bei den Microsoft-Tageslogrenditen 1997 bis 2000, 1009 Werte, zeigen die Rohrenditen keine serielle Korrelation, die Beträge scheitern am Ljung-Box-Test auf den ersten zehn Korrelationen zum 5-Prozent-Niveau; die standardisierten Residuen eines GARCH(1, 1) mit Hebelterm zeigen weder in den Rohwerten noch in den Beträgen serielle Korrelation und bestehen die Ljung-Box-Tests.
+- Die Diagonaleinträge ρii(h) der Korrelationsmatrixfunktion P(h) einer kovarianzstationären multivariaten Zeitreihe sind die Autokorrelationsfunktion der i-ten Komponentenreihe.
+- Im Kreuzkorrelogramm ist die i-te Diagonalabbildung das Korrelogramm der i-ten Komponentenreihe, die Punkte (h, ρ̂ii(h)) für h = 0, 1, 2, ….
+- Für kausale Prozesse, die von multivariatem striktem weißem Rauschen getrieben werden, sind die Komponenten der Stichproben-Korrelationsmatrixfunktion konsistente Schätzer der theoretischen Größen.
+- Die asymptotische Verteilung von Kreuzkorrelationsschätzern ist im Allgemeinen komplizierter als das univariate Resultat für Autokorrelationsschätzer in Theorem 4.13; einschlägig sind Kapitel 11 von Brockwell und Davis (1991) und Kapitel 7 von Brockwell und Davis (2002).
 
 ## Funktionsweise
 
@@ -339,6 +359,11 @@ aktualisiert: 2026-12-11
 - Bei Dollar General (DG) über etwa ein Jahr wird der Autokorrelationsindikator am unteren Rand bei jeder Preisumkehr rot und zwischen den Umkehren grün; nach oben wird die Darstellung wegen der stärkeren Glättung bei längeren Lags wolkenartig und liefert gemischte Signale, etwa Antikorrelation um 20 Bars und gute Korrelation bei 30 bis 40 Bars im selben Zeitraum.
 - Mit der minimalen Mittelungslänge von drei Bars zeigt der Indikator bei Preisumkehren für alle Lags einen scharfen Wechsel von Rot zu Grün bzw. Grün zu Rot sowie eine zeitlich variierende Dicke und Anzahl der Balken über die Lags.
 - Bei einer theoretischen 20-Bar-Sinuswelle erfolgen die scharfen Farbwechsel genau drei Bars nach Gipfeln und Tälern, und der Lag-Abstand vom unteren Rand eines roten Balkens zum nächsten roten Balken darüber beträgt genau 20 Bars, also die Periodizität der Welle.
+- In den Korrelogrammen der DAX-Logrenditen 1985 bis 1994 liegt bei den Rohdaten kaum serielle Korrelation vor, bei den Beträgen liegen deutlich mehr als 5 Prozent der Schätzungen außerhalb der 95-Prozent-Bänder für iid-Zufallsvariablen mit endlicher Varianz; dasselbe Bild ergäbe sich für die quadrierten Renditen.
+- Ljung-Box-Tests für die 30 Dow-Jones-Titel 1993 bis 2000 sprechen besonders bei den Beträgen der Tagesrenditen stark gegen die iid-Hypothese; bei nicht überlappenden Monatsrenditen wird die iid-Null für 20 der 30 Titel auf dem 5-Prozent-Niveau weder bei den Rohdaten noch bei den Beträgen verworfen.
+- Ein kleiner positiver erster Lag kann eine Tendenz andeuten, dass das Vorzeichen einer Rendite in der nächsten Periode erhalten bleibt; in den DAX-Daten ist das nicht zu sehen.
+- Das simulierte ARCH(1) mit α0 = α1 = 0,5 und gaußschen Innovationen ist kovarianzstationär mit Varianz eins und endlichem viertem Moment, weil α1 < 1/√3, und die Quadrate folgen einem AR(1).
+- Das simulierte GARCH(1, 1) mit α0 = 0,5, α1 = 0,1 und β = 0,85 hat endliches viertes Moment, und die Quadrate folgen einem ARMA(1, 1).
 
 ## Unterschiedliche Quellenpositionen
 

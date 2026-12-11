@@ -28,6 +28,7 @@ aktualisiert: 2026-12-11
 - Ein anderes Backtesting erzeugt aus der Historie einen synthetischen Datensatz mit den statistischen Eigenschaften, die an den beobachteten Daten geschätzt wurden.
 - Backtest-Statistiken sind Kennzahlen, mit denen Anleger Strategien beurteilen und vergleichen.
 - Out-of-Sample-Daten sind Daten, die nicht zum Backtesten der Regel verwendet wurden.
+- Backtesting meint hier die fortlaufende Überwachung von Schätzverfahren für Risikomaße: zu jedem Zeitpunkt t werden VaR und Expected Shortfall für eine und für h Perioden geschätzt und danach mit dem eingetretenen Verlust verglichen.
 
 ## Kernaussagen
 
@@ -431,6 +432,26 @@ aktualisiert: 2026-12-11
 - Ein aus einem Equity-Carve-out und einem Fixed-Income-Carve-out gebildetes simuliertes Balanced Composite gilt trotz tatsächlicher Einzelrenditen als hypothetisch, weil es keine realen Asset-Allocation-Entscheidungen abbildet, und wird unter den GIPS-Standards als Modell- oder Simulationsergebnis behandelt.
 - Diese Information darf nur als Supplemental Information gezeigt werden und darf nicht mit tatsächlichen Renditen verknüpft werden.
 - Modell-, hypothetische, gebacktestete oder simulierte Renditen sind Beispiele für Supplemental Information.
+- Die Indikatoren It+1 = I{Lt+1 > VaR^t_α} für Verletzungen der Quantile der bedingten Verlustverteilung bilden unter Annahme 4.28 einen iid-Bernoulli-Prozess mit Erfolgswahrscheinlichkeit 1−α, weil It+1 = I{Zt+1 > q_α(Z)} und die Innovationen iid sind.
+- Lemma 4.29: Ist (Yt) eine an die Filtration angepasste Folge von Bernoulli-Indikatoren mit E(Yt | Ft−1) = p > 0 für alle t, dann ist (Yt) iid Bernoulli. Der Beweis nutzt, dass (Yt−p) eine Martingaldifferenz mit Varianz p(1−p) ist und identisch verteilte unkorrelierte Bernoulli-Variablen iid sind.
+- In der Praxis setzt man Ît+1 = I{Lt+1 > geschätztes VaR^t_α}. Bei erfolgreicher Schätzung der bedingten Quantile verhalten sich diese empirischen Verletzungsindikatoren wie iid-Bernoulli-Versuche mit Erfolgswahrscheinlichkeit 1−α.
+- Die Prüfung hat zwei Teile: ob die Zahl der Verletzungen im Mittel stimmt und ob das Muster der Verletzungen mit iid-Verhalten vereinbar ist.
+- Für VaR-Schätzungen zu den Zeiten t = 1, …, m ist die Summe der Ît unter der Null binomialverteilt mit Parametern m und 1−α. Das prüft ein zweiseitiger Binomialtest; Abweichungen sprechen für systematische Unter- oder Überschätzung des VaR.
+- Die Unabhängigkeit der Bernoulli-Indikatoren lässt sich mit einem Runs-Test nach David (1947) prüfen: Läufe aufeinanderfolgender Nullen oder Einsen werden gezählt und mit der Stichprobenverteilung der Laufzahl bei iid-Bernoulli-Daten verglichen.
+- Das Backtesting bedingter VaR-Schätzungen für die Verlustverteilung über h Perioden muss auf nicht überlappenden Perioden beruhen. Bei einem Zweiwochen-VaR liefert der Vergleich nur alle zwei Wochen relativ wenige Verletzungsdaten.
+- Überlappende Perioden, etwa ein täglicher Verletzungsindikator für den Verlust der vorangegangenen zwei Wochen, erzeugen abhängige Bernoulli-Versuche, für die formale Inferenz schwierig ist.
+- Ist ES^t_α der Expected Shortfall der stetigen bedingten Verlustverteilung und St+1 = (Lt+1 − ES^t_α) It+1, dann ist (St) für einen beliebigen Verlustprozess eine Martingaldifferenz mit E(St+1 | Ft) = 0.
+- Unter Annahme 4.28 und den Formeln für VaR und Expected Shortfall gilt St+1 = σt+1 (Zt+1 − ES_α(Z)) I{Zt+1 > q_α(Z)}, also die Volatilität mal einer iid-Folge von Innovationen mit Mittel null.
+- Die Verletzungsresiduen setzt man als R̂t+1 = Ŝt+1 / σ̂t+1 mit Ŝt+1 = (Lt+1 − geschätztes ES^t_α) Ît+1. Sie sollen sich wie iid-Ziehungen aus einer Verteilung mit Mittel null und einem Wahrscheinlichkeitsatom der Größe α bei null verhalten.
+- Das Mittel-null-Verhalten der von null verschiedenen Verletzungsresiduen prüft ein Bootstrap-Test ohne Annahme über ihre Verteilung; beschrieben bei Efron und Tibshirani (1994, S. 224).
+- Für die ganze prädiktive Verteilung setzt man Ut+1 = F_{Lt+1|Ft}(Lt+1). Unter Annahme 4.28 ist Ut+1 = G_Z(Zt+1), also striktes weißes Rauschen; ist G_Z stetig, ist die unbedingte Verteilung von (Ut) standarduniform.
+- Schätzt man die prädiktive Verteilung an den Tagen t = 0, …, m−1, sollen Û1, …, Ûm wie iid-uniforme Daten aussehen. Das prüfen Chi-Quadrat- oder Kolmogorov-Smirnov-Test. Die Werte Φ^{−1}(Ût) sollen wie iid-standardnormale Daten aussehen.
+- Das Backtesting-Material stammt vor allem aus McNeil und Frey (2000), mit Beispielen zum Binomialtest der Verletzungszahlen und zum Expected-Shortfall-Test über Überschreitungsresiduen.
+- Den Runs-Test für die Zufälligkeit von VaR-Verletzungen schlagen Christoffersen, Diebold und Schuermann (1998) vor. Lehmann (1986) zeigt, dass dieser Test gleichmäßig trennscharf gegen Markov-Alternativen ist.
+- Dieselben Autoren schlagen einen weiteren Zufälligkeitstest vor, der auf dem nichttrivialen Eigenwert der Übergangsmatrix eines Markovketten-Modells für die Verletzungsindikatoren beruht.
+- Die Idee, die Schätzung der prädiktiven Verteilung zu testen, stammt von Berkowitz (2001, 2002). Berkowitz und O’Brien (2002) untersuchen allgemeiner die Genauigkeit der VaR-Modelle von Geschäftsbanken.
+- Das primäre Interesse gilt den Maßen des Randrisikos; das Backtesting der ganzen prädiktiven Verteilung gibt zusätzliche Bestätigung für das Verfahren, mit dem die Risikomaße geschätzt werden.
+- Dieselbe Methodik lässt sich auf Portfolioverluste in der historischen Simulation anwenden, indem man sie auf die konstruierte Reihe der simulierten Verluste anwendet; so wurde in Abschnitt 2.3.6 verfahren.
 
 ## Funktionsweise
 
@@ -590,6 +611,11 @@ aktualisiert: 2026-12-11
 - Supplemental Information muss klar gekennzeichnet und als Ergänzung einer bestimmten Composite-Präsentation ausgewiesen sein.
 - Eine vollständig GIPS-konforme Präsentation muss vor oder zusammen mit jeder Supplemental Information bereitgestellt werden.
 - Supplemental Information unterliegt nicht der Verifikation nach den GIPS-Standards.
+- Bei stetiger Verlustverteilung gilt P(L_{t+h} > VaR^{t,h}_α) = 1 − α, die Wahrscheinlichkeit einer VaR-Verletzung ist also 1 − α.
+- Sind die Schätzungen brauchbar, verhalten sich die Verletzungsindikatoren wie Bernoulli-Zufallsvariablen mit Erfolgswahrscheinlichkeit nahe 1 − α. Über viele Vergleiche soll der Anteil der Verletzungen etwa 1 − α betragen.
+- Bei Ein-Schritt-Schätzungen eines bedingten Einperioden-VaR mit einem dynamischen Verfahren sollen die Verletzungsindikatoren iid Bernoulli mit Erwartungswert 1 − α sein. Die Zahl der Verletzungen über m Perioden ist dann binomial mit Erwartungswert m(1 − α).
+- Für den einperiodigen Expected Shortfall folgt bei stetiger Verlustverteilung E((L_{t+1} − ES^t_α) Indikator{L_{t+1} > VaR^t_α}) = 0. Die Abweichung L_{t+1} minus geschätzter Expected Shortfall an Tagen mit VaR-Verletzung soll aus einer Verteilung mit Mittel null stammen.
+- Modelle, die VaR-Zahlen erzeugen, sollen auch auf niedrigeren Konfidenzniveaus gebacktestet werden, damit mehr Beobachtungen vorliegen, in denen der realisierte Verlust den prognostizierten VaR übersteigt.
 
 ## Risiken und Grenzen
 
@@ -785,6 +811,13 @@ aktualisiert: 2026-12-11
 - Wer am 5. Juli 2012 XAUGBP oder den FTSE 100 nach dieser Query gehandelt hätte, hätte Geld verloren. Das Pfund fiel, wie die Query erwarten ließ, Abbildung 3.1. Wer statt des Pfund-Shorts den FTSE long war, verlor ebenfalls, Abbildung 3.2.
 - Die Query betrachtet unter anderem den FTSE 100, den US-Dollar-Index, das Pfund, Gold in Pfund und in Dollar, WTI Crude, den FTSE-Bankensektor und zweijährige, fünfjährige und zehnjährige Gilts. Gilts sind in Basispunkten der Änderung notiert, nicht in Prozent.
 - Ein Beispiel für die Frage an die Historie: Morgen tagt das FOMC, der Markt erwartet eine Anhebung um 25 Basispunkte. Was geschieht mit dem Portfolio und mit den Assetpreisen über die nächste Woche, den nächsten Monat oder das nächste Quartal, lässt sich nicht sicher sagen.
+- Im Beispiel eines GBP-Anlegers in FTSE 100, S&P 500 und SMI mit Gewichten 30, 40 und 30 Prozent und Wechselkursrisiken USD und CHF werden für 1996 bis 2003 VaR-Schätzungen zu 95 und 99 Prozent aus den letzten 1000 Tagen gebildet, bei rund 260 Handelstagen je Jahr und künstlichen Nullrenditen an lokalen Feiertagen.
+- Erwartet werden je Jahr etwa 13 Verletzungen des 95-Prozent-VaR und 2,6 Verletzungen des 99-Prozent-VaR. Die Fehlerspalte ist die mittlere absolute Abweichung je Jahr zwischen beobachteter und erwarteter Zahl.
+- Die drei unbedingten Verfahren VC, HS und VC-t unterliegen den bedingten Verfahren. 1997, 1998 und 2002 erzeugen zu viele Verletzungen auf beiden Niveaus.
+- Historical Simulation ist auf dem 99-Prozent-Niveau der Varianz-Kovarianz-Methode vorzuziehen, schneidet auf dem 95-Prozent-Niveau aber schlechter ab. Eine multivariate t-Verteilung verbessert die unbedingte Varianz-Kovarianz-Methode auf 99 Prozent und verschlechtert sie auf 95 Prozent.
+- Die mittleren absoluten Fehler auf 95 Prozent betragen 2,75 für HS-CONDEVT, 3,38 für HS-GARCH und VC-EWMA, 3,62 für HS-EWMA, 3,75 für HS-GARCH-t, 4,50 für VC-MGARCH, 5,50 für VC-MGARCH-t, 7,88 für VC, 8,12 für HS und 10,25 für VC-t.
+- Auf 99 Prozent betragen sie 1,35 für HS-CONDEVT, 1,93 für HS-GARCH-t, 2,10 für VC-MGARCH-t, 2,65 für VC-EWMA, 2,92 für HS-EWMA, 3,20 für HS, 3,27 für HS-GARCH, 3,40 für VC-MGARCH, 4,08 für VC-t und 5,58 für VC.
+- 2002, mit 260 Handelstagen, verletzt die gewöhnliche Historical Simulation den 95-Prozent-VaR 26-mal und den 99-Prozent-VaR 7-mal, etwa doppelt so oft wie erwartet. HS-GARCH-t, das auf die Volatilitätsänderungen reagiert, kommt auf 19 und 4 Verletzungen.
 
 ## Unterschiedliche Quellenpositionen
 

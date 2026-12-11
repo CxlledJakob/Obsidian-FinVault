@@ -208,6 +208,35 @@ aktualisiert: 2026-12-11
 - Der statistische Fall gegen die absolute Unabhängigkeit aufeinanderfolgender Preisänderungen war angesichts des allgemeinen Aufwärtstrends überraschend schwach.
 - Serielle Korrelation der Störterme einer Regression tritt besonders bei Zeitreihendaten auf und senkt die Effizienz der Schätzer.
 - Der Durbin-Watson-Test kann serielle Korrelation erkennen. Die weitere Behandlung liegt außerhalb dieses Buchs.
+- Finanzielle Risikofaktoränderungen haben geringe serielle Korrelation, zeigen aber Volatilitätsmuster, die mit einem iid-Modell unvereinbar sind.
+- Überlappende Risikofaktorrenditen vermeiden den Datenverlust bei der Aggregation auf niedrigere Frequenz, führen aber neue serielle Abhängigkeiten ein und werden nicht empfohlen, weil sie die statistische Modellierung stark verkomplizieren.
+- Bei Ein-Schritt-Schätzungen eines bedingten Einperioden-VaR sollen die Verletzungsindikatoren sich wie iid Bernoulli-Zufallsvariablen mit Erwartungswert 1 − α verhalten.
+- Ein stilisiertes Faktum ist, dass Renditereihen nicht iid sind, obwohl sie wenig serielle Korrelation zeigen.
+- Ein weiteres stilisiertes Faktum ist, dass Reihen absoluter oder quadrierter Renditen eine ausgeprägte serielle Korrelation zeigen.
+- Diese Beobachtungen gelten für die Mehrheit täglicher Logrenditen von Aktien, Indizes, Wechselkursen und Rohstoffpreisen und bleiben oft bei wöchentlichen, monatlichen und untertägigen Intervallen bestehen.
+- Im Finanzbereich kann man nicht allgemein annehmen, dass die Beobachtungen iid-Zufallsvektoren sind; verlangt wird mindestens eine identische Verteilung.
+- Die beschriebenen Tests auf elliptische Symmetrie vernachlässigen die serielle Abhängigkeit der Daten.
+- Die Rohrenditen der DAX-Reihe 1985 bis 1994 und der simulierten Vergleichsreihen zeigen kaum serielle Korrelation; die Beträge der echten Finanzdaten zeigen serielle Abhängigkeit, und mehr als 5 Prozent der geschätzten Korrelationen liegen außerhalb der 95-Prozent-Bänder.
+- Diese serielle Abhängigkeit der Beträge wäre bei den quadrierten Renditen ebenso sichtbar und bestätigt die Volatilitätscluster; für die DAX-Renditen gibt es starke Evidenz gegen die iid-Hypothese, für die echt iid simulierten Reihen nicht.
+- Ljung-Box-Tests der Dow-Jones-30-Titel 1993 bis 2000 sprechen vor allem bei den Beträgen der Tagesrenditen gegen iid; bei Monatsrenditen ist serielle Abhängigkeit deutlich schwerer nachzuweisen, für 20 von 30 Titeln wird die Null bei Rohdaten und Beträgen auf 5 Prozent nicht verworfen.
+- Weil die Rohrenditen kaum seriell korreliert sind, lässt sich die nächste Rendite aus der Historie kaum vorhersagen; ein kleiner positiver erster Lag kann eine Vorzeichenträgheit andeuten, in den DAX-Daten ist sie nicht sichtbar.
+- Weißes Rauschen ist kovarianzstationär mit serieller Korrelation 1 bei Lag 0 und 0 sonst; striktes weißes Rauschen ist die engere iid-Fassung mit endlicher Varianz. Kovarianzstationäre ARCH- und GARCH-Prozesse sind weißes Rauschen, aber nicht striktes.
+- Selbst iid-Ausgangsdaten erzeugen serielle Abhängigkeit, sobald man überlappende h-Perioden-Renditen bildet; überlappende Wochenrenditen aus täglichem weißem Rauschen haben die Abhängigkeit eines MA(4).
+- Für GARCH hängt es von der Randschwere ab, ob die üblichen gaußschen Bänder der seriellen Korrelation gelten.
+- Ein kovarianzstationärer ARCH oder GARCH ist weißes Rauschen und damit ohne serielle Korrelation der Reihe selbst; die quadrierten Werte sind seriell abhängig.
+- Bei endlichem viertem Moment ist die Autokorrelation der Quadrate eines ARCH(1) gleich α1 hoch |h|, und die Quadrate eines GARCH(1, 1) folgen einem ARMA(1, 1).
+- Die Microsoft-Rohrenditen 1997 bis 2000 zeigen keine serielle Korrelation, ihre Beträge scheitern am Ljung-Box-Test auf den ersten zehn Korrelationen zum 5-Prozent-Niveau.
+- Die standardisierten Residuen des angepassten GARCH(1, 1) mit Hebelterm zeigen keine serielle Korrelation und bestehen die Ljung-Box-Tests auf Rohwerten und Beträgen; sie sollen sich wie striktes weißes Rauschen verhalten.
+- Multivariates weißes Rauschen ist kovarianzstationär mit Korrelationsmatrix P bei Lag null und der Nullmatrix bei jedem anderen Lag. Serielle Kreuzkorrelation fehlt, gleichzeitige Kreuzkorrelation bleibt zulässig.
+- Eine multivariate Martingaldifferenz mit endlicher Kovarianz hat Γ(t, s) = 0 für t ungleich s. Ist die Kovarianzmatrix zusätzlich für alle t dieselbe, ist der Prozess multivariates weißes Rauschen.
+- Stammen die Daten aus multivariatem striktem weißem Rauschen, konvergieren die Stichproben-Kreuzkorrelationen für Lag ungleich null mit wachsender Stichprobe gegen null.
+- Identisch verteilte unkorrelierte Bernoulli-Variablen sind iid. Das nutzt der Nachweis, dass VaR-Verletzungsindikatoren mit konstantem bedingtem Erwartungswert p iid Bernoulli sind.
+- Unabhängigkeit der Mischungsvariablen über verschiedene Jahre kann wegen der Konjunkturzyklen unrealistisch sein. Die Maximum-Likelihood-Methode fehlspezifiziert dann die serielle Abhängigkeit, bleibt aber als Quasi-Maximum-Likelihood brauchbar, weil sie die Randverteilung der jährlichen Ausfälle korrekt spezifiziert.
+- Serielle Abhängigkeit der Ausfallzahlen aufeinanderfolgender Perioden lässt sich erfassen, indem die systematischen Faktoren eine seriell abhängige Zeitreihenstruktur erhalten, oder indem Kovariaten den Zustand der Wirtschaft abbilden.
+- Die im Buch für die Likelihood verwendete Vereinfachung nimmt an, die jährlichen zufälligen Effekte seien unabhängig und identisch normalverteilt. Dann zerfällt die Likelihood in ein Produkt eindimensionaler Integrale.
+- McNeil und Wendin (2003) schätzen mit Markov-Chain-Monte-Carlo Modelle, in denen die zufälligen Effekte eine autoregressive Zeitreihenstruktur haben.
+- Lando und Skodeberg (2002) schätzen stetige Markov-Ketten aus S&P-Daten mit den exakten Transitionszeitpunkten und finden nicht-markovsches Verhalten sowie Ratings-Momentum: die frühere Ratinghistorie jenseits des aktuellen Ratings sagt das Herabstufungsrisiko voraus.
+- Ohne die Annahme unabhängiger zufälliger Effekte von Periode zu Periode ist die Likelihood ein n-dimensionales Integral, bei p Faktoren je Periode ein (n mal p)-dimensionales.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Lead-Lag-Beziehung
@@ -52,6 +52,11 @@ aktualisiert: 2026-11-29
 - Kupfer gilt oft als Frühindikator und wird Dr. Copper genannt, so als habe es einen Doktortitel in Ökonomie. Es ist eines der besten Werkzeuge im Global-Macro-Handel.
 - Kupferpreise laufen im Gleichlauf mit den Wachstumserwartungen Chinas. Kupfer gilt als einer der ersten Inputs einer Wirtschaft, die urbanisiert und gesellschaftliche Entwicklung durchläuft.
 - Gold und Silber reagieren stärker auf Konjunktur und Zentralbankpolitik, Platin auf andere Treiber wie Autokatalysatoren. Das Verständnis jedes Edelmetalls hilft Händlern an den Devisenmärkten.
+- Ein Lead-Lag-Effekt liegt vor, wenn vergangene Werte einer Komponentenreihe mit künftigen Werten einer anderen stärker korreliert sind als umgekehrt. Er zeigt sich darin, dass Kovarianz- und Korrelationsmatrixfunktion im Allgemeinen nicht symmetrisch sind: P(h) = P(−h)', aber P(h) ungleich P(−h).
+- Im Kreuzkorrelogramm trägt für i < j die Darstellung der Punkte (h, ρ̂ij(h)) mit h ≥ 0 und für i > j die Darstellung der Punkte (−h, ρ̂ij(h)) mit h ≥ 0; so wird die Richtung der Führung lesbar.
+- Bei den Tages-Logrenditen von Dow Jones, Nikkei und Schweizer Marktindex, 26. Juli 1996 bis 25. Juli 2001, liegt die gleichzeitige Korrelation Dow Jones–Nikkei etwa bei 0,14 und die Schätzung zum Lag −1 etwa bei 0,28. Letztere wird als Führung des amerikanischen Marktes gegenüber dem japanischen gelesen. Der amerikanische Markt führt ebenso den Schweizer: Renditen von Tag t−1 in den USA sind recht stark mit Renditen von Tag t in der Schweiz korreliert.
+- Die Beobachtungen beziehen sich auf denselben Handelstag, sind wegen der Zeitzonen aber nicht sauber synchronisiert; die Lead-Lag-Effekte bleiben trotzdem interpretierbar.
+- Die gaußschen Bänder ±1,96/√n an den Nebendiagonalen des Kreuzkorrelogramms sind nur grobe Orientierung und tragen die Aussage über eine Führung nicht allein.
 
 ## Funktionsweise
 

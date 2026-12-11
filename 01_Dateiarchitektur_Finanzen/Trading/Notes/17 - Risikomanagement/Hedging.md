@@ -26,6 +26,8 @@ aktualisiert: 2026-12-11
 - Ein Hedger betritt den Markt mit der ausdrücklichen Absicht, eine bestehende Position in einem Basiswert zu schützen. Das Delta heißt auch Hedge Ratio.
 - Portfolio Insurance passt den Bestand im Basiswert periodisch so an, dass er die Eigenschaften einer Option auf diesen Basiswert nachbildet. Das ähnelt dem delta-neutralen dynamischen Hedging, mit dem der Wert einer fehlbewerteten Option eingefangen wird.
 - Ein Risk Reversal ist eine long oder short Basisposition zusammen mit einem long oder short aus dem Geld liegenden Put und einem short oder long aus dem Geld liegenden Call. Beide Optionen verfallen gleichzeitig. Es heißt auch Split-Strike-Conversion und entspricht einem Collar. Ein Zero-Cost-Collar ist ein Collar, bei dem die Preise der gekauften und der verkauften Option gleich sind.
+- Ein Derivat ist ein Finanzinstrument, das von einem Basiswert abgeleitet ist, zum Beispiel eine Option, ein Future oder ein Swap.
+- Ein europäischer Call mit Ausübungspreis K und Fälligkeit T gibt dem Inhaber das Recht, aber nicht die Pflicht, das Underlying bei Fälligkeit zum Preis K vom Verkäufer zu beziehen; ein europäischer Put gibt das Recht, das Underlying zum Preis K abzugeben.
 
 ## Kernaussagen
 
@@ -382,6 +384,16 @@ aktualisiert: 2026-12-11
 - Ein Portfolio, das eine Aktie aus Steuer- oder anderen Gründen halten muss, aber von ihrer kurzfristigen Kursentwicklung wenig hält, kann durch den Verkauf von Calls gegen das Papier einen Gewinn von 20 Prozent oder mehr erzielen.
 - Ist der Portfoliomanager von einem Wertpapier überzeugt, kann er Geld verdienen, indem er Puts schreibt.
 - Richtig eingesetzt können Optionen die Rendite eines Portfolios erhöhen und sein Risiko senken.
+- Dunbar (2000) liest eine Stelle im Codex Hammurabi aus Babylon von 1800 v. Chr. als frühen Beleg für den Optiongedanken zur finanziellen Deckung bei Ernteausfall.
+- Joseph de la Vega beschreibt 1688 in Confusión de Confusiones Optionen an der Amsterdamer Börse, ihren Einsatz zur Anlage und zum Risikomanagement und auch den Leerverkauf; durch die Prämie übergebe man Werte, um den Bestand zu sichern oder einen Gewinn zu erzielen, als Segel bei günstiger Lage und als Anker in einem Sturm.
+- Die Ölkrisen der 1970er Jahre und die Abschaffung des Bretton-Woods-Systems fester Wechselkurse 1970 machten Energiepreise und Wechselkurse zu hoch volatilen Risikofaktoren; Kunden verlangten Produkte, um sie abzusichern.
+- Greenspan führt das Wachstum der Derivate über fünfzehn Jahre auf billigeres Hedging durch Fortschritte in der Optionsbewertung sowie in Rechner- und Fernmeldetechnik zurück; das Gegenparteikreditrisiko der Derivate sei durch rechtlich durchsetzbares Netting und zunehmend durch Besicherungsvereinbarungen gemindert worden.
+- Nach dem Modigliani-Miller-Theorem von 1958 ist in einer idealen Welt ohne Steuern, Insolvenzkosten und Informationsasymmetrien und mit friktionslosen, arbitragefreien Kapitalmärkten die Finanzstruktur einer Firma und damit auch ihre Risikomanagement-Entscheidung, etwa das Hedgen einer Fremdwährungsposition oder das Halten von Risikokapital, für den Firmenwert irrelevant.
+- Gründe, aus denen Risikomanagement den Firmenwert trotzdem erhöhen kann, sind geringere Steuerkosten, besserer Kapitalmarktzugang der Firma gegenüber einzelnen Anlegern, geringere Insolvenzwahrscheinlichkeit bei Insolvenzkosten und ein geringerer Einfluss teurer Außenfinanzierung auf den Firmenwert, weil die optimale Investition leichter erreicht wird.
+- Black und Scholes (1973) und Merton (1973) zeigten, dass sich die Auszahlung eines Derivats oft durch dynamischen Handel in den Basiswerten replizieren lässt; das Risiko des Verkäufers entfällt dann, und der faire Preis ist der Anfangspreis des Replikationsportfolios.
+- Ein Derivat heißt erreichbar, wenn eine dynamische Strategie in gehandelten Basiswerten seine Auszahlung repliziert; Modelle, in denen jedes Derivat erreichbar ist, heißen vollständig.
+- Ein Claim mit beschränkter Auszahlung ist genau dann erreichbar, wenn die Menge der zulässigen Werte aus einer einzigen Zahl besteht; ein arbitragefreier Markt ist genau dann vollständig, wenn es genau ein äquivalentes Martingalmaß gibt. Das ist der zweite Hauptsatz der Preistheorie.
+- Realistische Modelle der Dynamik finanzieller Zeitreihen sind typischerweise unvollständig; Konzepte, die das Restrisiko durch eine Handelsstrategie mildern und für den Rest einen Preis vorschlagen, werden auf kreditrisikobehaftete Papiere noch kaum systematisch angewendet.
 
 ## Funktionsweise
 
@@ -461,6 +473,11 @@ aktualisiert: 2026-12-11
 - Die gehegte Benchmarkrendite ist (1 plus Basiswährungs-Benchmarkrendite) geteilt durch (1 plus Terminrendite) minus 1 und zugleich (1 plus lokale Benchmarkrendite) mal (1 plus Zinsdifferenzial) minus 1. Sie ist also entweder die Lokalrendite aufgezinst mit dem Zinsdifferenzial oder die Basisrendite geteilt durch die Terminwährungsrendite.
 - Jede Wette des Währungsmanagers muss aus einem Termin, fiktiv oder tatsächlich, oder einem anderen Währungsderivat stammen. Die implizite oder semi-notionale Währungsrendite wird deshalb um die Abweichung vom Benchmarkgewicht korrigiert, indem diese Abweichung mit der Terminrendite statt mit der Spotrendite bewertet wird.
 - Ein Call gibt das Recht, eine Stammaktie oder ein anderes Wertpapier zu einem genannten Preis für eine genannte Frist zu kaufen. Ein Put gibt das Recht, zu diesem Preis zu verkaufen. Ein Straddle ist der Kauf von Put und Call auf dasselbe Papier, dieselbe Frist und denselben Preis. Ein Spread gleicht dem Straddle, doch der Put-Preis liegt unter dem Call-Preis; wird am aktuellen Kurs geschrieben, liegt der Put unter und der Call über dem Markt. Ein Strip ist ein Straddle plus ein Put, ein Strap ein Straddle plus ein Call.
+- Die Bezeichnung des linearisierten Verlusts mit dem Delta-Symbol stammt aus der üblichen Delta-Terminologie beim Hedgen von Derivaten.
+- Die Griechen spielen eine wichtige Rolle im Risikomanagement von Derivateportfolios.
+- Die klassische durationsbasierte Strategie gegen Zinsrisiko heißt Immunisierung: der Assetmanager legt Mittel so in Anleihen an, dass die Duration des Gesamtportfolios aus Anleiheinvestition und Verbindlichkeiten null ist.
+- Duration null bedeutet, dass die Position gegen Parallelverschiebungen der Zinskurve immunisiert ist; anderen Arten von Änderungen der Zinskurve bleibt sie ausgesetzt.
+- Eine Long-Position in einem Devisentermingeschäft ist gleichwertig zu einer Long-Position in einer ausländischen und einer Short-Position in einer inländischen Nullkuponanleihe.
 
 ## Voraussetzungen
 
@@ -571,6 +588,11 @@ aktualisiert: 2026-12-11
 - Manche Autoren sprechen von einer unendlichen Rendite, weil Futures bei Beginn keinen Mittelumtausch verlangen; die in der Margin gebundenen Mittel haben aber Opportunitätskosten. Ein Punkt im S&P-500-Future sind nur 1,04 Prozent auf 24.000 Dollar Margin, 10 Punkte sind 2.500 Dollar oder 10,4 Prozent.
 - Für einen einzelnen kleinen Rohstoffspekulanten ist es ungewöhnlich, länger als fünf Jahre an den Märkten zu überleben.
 - Die größte Gefahr beim Optionskauf ist, langfristig recht und kurzfristig unrecht zu haben: Die Aktie tut bis zum Verfall nichts und steigt danach stark. Spekulanten, die stark kaufen und kaum Barreserven halten, können dann keine zweite Option kaufen und verlieren alles oder das meiste, obwohl die Grundannahme stimmte.
+- Der Glass-Steagall Act von 1933 verbot Geschäftsbanken in den USA nach der Depression von 1929, Versicherungen und die meisten Arten von Wertpapieren zu zeichnen, und begünstigte indirekt das Entstehen von Investmentbanken; 1999 ersetzte ihn der Financial Services Act und hob viele zentrale Verbote auf.
+- E. Gerald Corrigan, Präsident der New York Fed, warnte im Januar 1992, Wachstum und Komplexität außerbilanzieller Aktivitäten und das damit verbundene Kreditabwicklungsrisiko müssten der obersten Leitung ebenso verstanden sein wie Händlern und Rocket Scientists.
+- Als Forbes nach dem amerikanischen Börsencrash 1978 die Black-Scholes-Merton-Formel verantwortlich machte, sagte Scholes, nicht so sehr die Formel sei schuld gewesen, sondern dass die Händler im Umgang mit ihr noch nicht erfahren genug gewesen seien.
+- Durationbasiertes Hedging bleibt bei Praktikern beliebt, ist theoretisch aber wenig befriedigend.
+- Im Nominalwert-Ansatz würde eine durch ein gegenläufiges Devisentermingeschäft abgesicherte Fremdwährungsposition als das Doppelte des Risikos der ungesicherten Position gezählt, weil Long und Short nicht verrechnet werden.
 
 ## Beispiele
 
@@ -638,6 +660,14 @@ aktualisiert: 2026-12-11
 - Ein S&P-500-Indexfuture verlangte 2014 eine Margin von 24.000 Dollar bei 250 Dollar je Indexpunkt.
 - In einem simulierten Versuch von Put- und Call-Käufen brachten Calls im großen Bullenmarkt nach dem Zweiten Weltkrieg hohe Renditen, Puts verloren Geld; die Gewinne aus dem Halten von Stammaktien übertrafen die aus dem Optionskauf.
 - Eine Analyse der Jahre 1957 bis 1960 ergab, dass Optionskäufer große Verluste von 60 bis 80 Prozent pro Jahr erlitten hätten. Wer Optionen gegen Aktien schrieb, die er besaß oder zu kaufen versprach, hätte 18 bis 32 Prozent pro Jahr verdienen können, wenn das Engagement groß genug war und die Angebote häufig überarbeitet wurden.
+- Der letzte Auslöser des Barings-Zusammenbruchs war ein Straddle auf den Nikkei von Nick Leeson in Singapur: eine Short-Position in Call und Put mit demselben Ausübungspreis, die gewinnt, wenn der Index sich nicht zu weit bewegt, und erhebliches Verlustpotenzial hat, wenn der Index stark fällt oder steigt, wie beim Erdbeben von Kobe.
+- Barings, 1761 gegründet, musste am 26. Februar 1995 den Handel einstellen; ein Verlust von 700 Millionen Pfund ruinierte die älteste Merchant-Bank-Gruppe Großbritanniens, neben zahlreichen operativen Fehlern.
+- Nach Hurrikan Andrew, der an der Ostküste der USA 20 Milliarden Dollar versicherte Schäden verursachte, führte die Chicago Board of Trade 1992 Katastrophen-Futures ein; Verluste sollten künftig auch über Anleihen gedeckt werden, deren Kupons und Tilgung vom Eintreten genau definierter Naturkatastrophen wie Stürmen und Erdbeben abhängen.
+- Die Chicago Climate Futures Exchange bot Futures auf Schwefeldioxid-Emissionen an, gehandelt von Industrieunternehmen, die den Schadstoff erzeugen und die Kosten der Verschmutzung als weiteres Risiko behandeln müssen.
+- Der Default-Put, der bei Ausfall eine Einheit und sonst null zahlt, wird im Zwei-Zustands-Modell durch einen Leerverkauf von 2,5 Einheiten der ausfallbaren Anleihe und einen Kassenbestand von 50/21, etwa 2,38, repliziert; sein fairer Preis bei t = 0 ist (−2,5) · 0,941 + 50/21 ≈ 0,0285.
+- Im Ausfall ist der Hedge (–2,5) · 0,6 + (50/21) · 1,05 = 1, ohne Ausfall (–2,5) · 1 + (50/21) · 1,05 = 0, also jeweils gleich der Optionsauszahlung.
+- Bei zufälligem Loss Given Default von entweder 30 oder 50 Prozent, Anleihepreis 0,941 und risikolosem Zins 5 Prozent hat der Hedge drei Gleichungen und nur zwei Unbekannte und keine Lösung; der Default-Put ist nicht erreichbar.
+- Die äquivalenten Martingalmaße sind nicht mehr eindeutig: q1 liegt im offenen Intervall von 0 bis 0,024, q2 ist (10/3) mal (1 − 1,05 · 0,941 − 0,5 · q1). An der Grenze q1 = 0 ist die risikoneutrale Ausfallwahrscheinlichkeit mit 4 Prozent maximal, an der Grenze q1 = 2,4 Prozent mit q2 = 0 minimal; diese beiden Randmaße selbst gehören nicht dazu, weil sie nicht äquivalent zum physischen Maß sind.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -737,3 +767,4 @@ aktualisiert: 2026-12-11
 
 - Diversifikation
 - Das Gamma ist eine Sensitivität zweiter Ordnung, die Sensitivität des Deltas gegenüber dem Basispreis. Die Sensitivität des Gammas gegenüber den Marktbedingungen ist deshalb dritter Ordnung. Höhere Ordnungen behandelt Espen Gaarder Haug in The Complete Guide to Option Pricing Formulas, McGraw-Hill, New York 2007, und in Know Your Weapon, Teil 1, Wilmott Magazine, Mai 2003, Seiten 49 bis 57, sowie Teil 2, Juli bis August 2003, Seiten 50 bis 56.
+- Quadratisches Hedging geht auf Föllmer und Sondermann (1986) sowie Föllmer und Schweizer (1991) zurück, Superhedging auf El Karoui und Quenez (1995) und Kramkov (1996), Quantil-Hedging auf Föllmer und Leukert (1999); Becherer (2004) behandelt nutzenbasierte Hedges ausdrücklich für Kreditrisikomodelle.

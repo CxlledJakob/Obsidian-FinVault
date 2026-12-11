@@ -318,6 +318,16 @@ aktualisiert: 2026-12-11
 - Es gibt keine Pflicht, das Kapital der Notes zu tilgen, also keinen Sink-Fonds. Die Banker verweisen zusätzlich auf ausgezeichnete Deckungsquoten.
 - Wegen der geringen Verschuldung ist der WACC hoch. Bei künftigen schuldenfinanzierten Übernahmen und einer Struktur von je 50 Prozent Schulden und Eigenkapital, bei unveränderten Kapitalkosten, fiele er auf 6,45 Prozent.
 - Mehr Schulden erhöhen das Risiko für Gläubiger und Aktionäre. Beide Kostensätze steigen typischerweise, bis der Vorteil des billigeren Fremdkapitals gegenüber dem Eigenkapital ausgeglichen ist.
+- Im Merton-Modell besteht die Schuld aus einer einzigen Nullkuponanleihe mit Nennwert B und Fälligkeit T. Bei friktionslosen Märkten ist der Vermögenswert Vt = St + Bt. Die Firma zahlt keine Dividenden und begibt keine neue Schuld. Ausfall ist nur zu T möglich.
+- Liegt VT über B, erhalten die Gläubiger B und die Aktionäre VT − B. Liegt VT bei oder unter B, üben die Aktionäre die Haftungsbeschränkung aus, und es gilt BT = VT sowie ST = 0.
+- Das Eigenkapital zur Fälligkeit ist (VT − B)+ und entspricht einem europäischen Call auf VT mit Ausübungspreis B. Die Schuld ist B − (B − VT)+ und entspricht dem Nennwert minus einem europäischen Put auf VT mit demselben Ausübungspreis.
+- Der Leverage d = B p0(t, T)/Vt ist das Verhältnis des Barwerts der Schuld zum Vermögenswert. Bei fester Restlaufzeit hängt der Credit Spread nur von σV und d ab.
+- Die Ausfallwahrscheinlichkeit P(VT ≤ B) steigt in B, fällt in V0 und in µV und steigt für V0 > B in σV.
+- Die Annahme, der Asset-Wert sei unabhängig von der Finanzierungsstruktur und insbesondere von B, ist fraglich: ein sehr hoher Schuldenstand und eine hohe Ausfallwahrscheinlichkeit können die Geschäftsfähigkeit und damit den Vermögenswert beeinträchtigen. Das ist ein Fall der indirekten Insolvenzkosten aus Abschnitt 1.4.2.
+- Im KMV-Modell ist die Distance to Default DD = (V0 − B̃)/(σV V0). Sie nähert das Argument der Merton-Ausfallwahrscheinlichkeit, weil µV und σV² klein sind und ln V0 − ln B̃ ungefähr (V0 − B̃)/V0 ist.
+- In der implementierten KMV-Version ist der Eigenkapitalwert nicht mehr der Black-Scholes-Call, sondern eine numerisch berechnete Funktion f(t, Vt; r, σV, d, T, c). Darin ist d die Leverage-Quote und c der durchschnittliche Kupon der langfristigen Schuld.
+- KMV beobachtet V0 nicht direkt, sondern schließt es iterativ aus dem Eigenkapital: aus einer Startvolatilität wird eine Zeitreihe der Asset-Werte rückgerechnet, daraus eine neue Volatilität geschätzt, und das Verfahren mehrfach wiederholt.
+- Für Philip Morris Ende April 2001 stehen Buchverbindlichkeiten von 64 062 Millionen Dollar einer Ausfallschwelle von 47 499 und einem Asset-Wert von 170 558 gegenüber, bei σV = 0,21, DD = 3,5 und einer Einjahres-EDF von 0,25 Prozent.
 
 ## Funktionsweise
 

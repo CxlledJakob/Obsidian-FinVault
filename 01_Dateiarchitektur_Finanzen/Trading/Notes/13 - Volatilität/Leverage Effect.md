@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Leverage Effect
@@ -77,6 +77,14 @@ aktualisiert: 2026-12-01
 - Theoretisch ist die Volatilität unabhängig von der Richtung des Basiswerts. In der Praxis werden manche Märkte volatiler, wenn der Preis steigt, und andere, wenn er fällt. Weit verbreitet ist die Ansicht, dass Aktienindexmärkte zum zweiten Typ gehören.
 - Der VIX ist im Allgemeinen negativ mit dem S&P 500 korreliert: fällt der Index, steigt der VIX, und steigt der Index, fällt der VIX. Für 2003 bis 2012 beträgt die Korrelation der prozentualen Tagesänderungen minus 0,7444, und die prozentuale VIX-Änderung ist ungefähr 5,7-mal so groß wie die des S&P 500, in entgegengesetzter Richtung.
 - Im Vergleich von 30-Tage-Indexänderung und realisierter 30-Tage-Volatilität, 2003 bis 2012, liegen mehr Fälle hoher Volatilität links der Null, also bei fallendem Index, und mehr Fälle niedriger Volatilität rechts. Die Korrelation beträgt minus 0,3895. Es gibt damit einen Grund anzunehmen, dass fallende Aktienmärkte volatiler sind als steigende.
+- Ein Haupteinwand gegen Standard-ARCH und Standard-GARCH ist, dass die Volatilität auf jüngere Renditen unabhängig vom Vorzeichen starr symmetrisch reagiert.
+- Die ökonomische Begründung des Leverage-Effekts ist, dass schlechte Nachrichten, die den Aktienwert senken, die Volatilität erhöhen: der fallende Aktienwert hebt das Verhältnis von Fremd- zu Eigenkapital, den Leverage, und die Aktie sollte dadurch volatiler werden.
+- Weniger theoretisch können fallende Aktienkurse mehr Nervosität der Anleger auslösen als Anstiege derselben Größe.
+- Ein GARCH(1, 1) mit Hebel erweitert die Varianzgleichung zu σ²t = α0 + α1 (Xt−1 + δ |Xt−1|)² + β σ²t−1, mit δ im abgeschlossenen Intervall von −1 bis 1 und α1 ≥ 0.
+- Für nichtnegative Xt−1 wirkt dabei der Faktor α1(1 + δ)², für negative der Faktor α1(1 − δ)². Erwartet wird δ < 0, sodass schlechte Nachrichten die größere Wirkung haben.
+- Dieselbe Gleichung ist ein Threshold-GARCH mit Schwelle null: σ²t = α0 + α̃1 X²t−1 + δ̃ mal dem Indikator von Xt−1 < 0 mal X²t−1 + β σ²t−1, wobei α̃1 = α1(1 + δ)² und δ̃ = −4 δ α1.
+- Threshold-GARCH kann auch Schwellen ungleich null setzen und ist damit allgemeiner als GARCH mit Hebelterm. Eine seltenere Variante lässt den Koeffizienten der vergangenen bedingten Varianz vom Vorzeichen abhängen, zusätzlich δ mal dem Indikator von Xt−1 < 0 mal σ²t−1.
+- Asymmetrie lässt sich auch über eine asymmetrische, auf Mittel null und Varianz eins normierte Innovationenverteilung einführen, etwa aus der verallgemeinerten hyperbolischen Familie.
 
 ## Funktionsweise
 
@@ -114,6 +122,7 @@ aktualisiert: 2026-12-01
 - Ohne Leverage lauten die Posterior-Mittel μ = 0,0080, σo = 0,0775, α = −0,0613 und ση = 2,5827 bei Standardfehlern 0,0279, 0,0266, 0,1164 und 0,3783.
 - Der Text hebt ρ̂ = −0,39 hervor und nennt diesen Wert nahe an dem in der Literatur üblichen; die posterioren Mittel der geschätzten Volatilität mit und ohne Leverage-Effekt liegen sehr nah beieinander.
 - Gegenüber der kürzeren Reihe in Beispiel 12.3 haben die geschätzten Volatilitäten ähnliche Muster und dieselbe Größenordnung.
+- Bei den Microsoft-Tageslogrenditen 1997 bis 2000 verbessert ein Hebelterm das GARCH(1, 1). Die Maximum-Likelihood-Schätzung unter t-Innovationen ist δ = −0,178 bei Standardfehler 0,123, Verhältnis −1,45; zugleich α1 = 0,108 (Standardfehler 0,0369) und β = 0,778 (0,0673). Die Freiheitsgrade sind 6,30 bei Standardfehler 1,07.
 
 ## Unterschiedliche Quellenpositionen
 

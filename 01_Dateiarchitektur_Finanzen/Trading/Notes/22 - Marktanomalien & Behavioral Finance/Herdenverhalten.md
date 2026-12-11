@@ -20,6 +20,7 @@ aktualisiert: 2026-12-11
 
 - Herdenverhalten ist nicht schon Ähnlichkeit des Handelns, denn gleiche Handlungen können auch aus unabhängigen Entscheidungen entstehen. Herdenverhalten meint Ähnlichkeit, die aus Nachahmung entsteht, und die Entscheidung zur Nachahmung kann vollständig rational sein.
 - Herdenverhalten ist irrationales Gruppenverhalten, etwas zu tun oder zu glauben, vor allem weil andere dasselbe tun oder glauben, und es führt zu Überreaktion.
+- Risk-Management-Herding bezeichnet den Fall, dass Institute, die ähnlichen, etwa VaR-basierten Regeln folgen, in Krisen alle denselben Ausgang ansteuern und eine schon prekäre Lage weiter destabilisieren.
 
 ## Kernaussagen
 
@@ -346,6 +347,7 @@ aktualisiert: 2026-12-11
 - Reichliche Gelegenheiten können in den Papieren liegen, die die meisten institutionellen Anleger von vornherein ausschließen. Die Krümel der Anlage-Elefanten durchzugehen kann sich lohnen.
 - Indexfonds-Manager haben die Abschlüsse der Firmen, in die sie investieren, möglicherweise nie gelesen und wissen vielleicht nicht, in welchem Geschäft diese Firmen stehen. In einem Proxy Fight ist es ihnen gleichgültig, wer gewinnt, obwohl der Ausgang für die Kunden finanziell erheblich sein kann.
 - Wer indexiert, hat implizit die Überzeugung ausgedrückt, die eigene Stimme im Proxy Fight könne ohnehin keinen vorhersehbaren finanziellen Unterschied machen. Selbst wenn Indexierer wertmaximierend stimmen wollten, wüssten sie typischerweise nicht, welche Seite das wäre.
+- Damit verwandt nennt der Text prozyklische Effekte der Finanzregulierung: Kapitalanforderungen können in der Rezession steigen und in der Expansion fallen und die Verfügbarkeit von Liquidität gerade dann beeinträchtigen, wenn sie am nötigsten ist.
 
 ## Beispiele
 
@@ -393,6 +395,7 @@ aktualisiert: 2026-12-11
 - Unkundige Anleger haben viel Geld verloren, indem sie die überteuerten Stammaktien insolventer Firmen kauften, selbst nachdem die ungünstigen Bedingungen des Reorganisationsplans weit bekannt waren.
 - Vielleicht war Michael Milken nicht verrückt, sondern nur gierig, als er die Gelegenheit in angeschlagenen und insolventen Papieren auf neu emittierte Papiere extrapolierte, die er selbst platzierte.
 - Japanische Finanzinstitute hielten die Sicht, der Aktienmarkt werde indirekt vom Staat kontrolliert und nicht notwendig von den Fundamentaldaten begrenzt, und verkauften Puts im Vertrauen darauf, dass der Markt weiter steige.
+- Dieses Herdenverhalten wurde im Zusammenhang mit dem Crash von 1987 und den Ereignissen um die LTCM-Krise 1998 vermutet.
 
 ## Unterschiedliche Quellenpositionen
 

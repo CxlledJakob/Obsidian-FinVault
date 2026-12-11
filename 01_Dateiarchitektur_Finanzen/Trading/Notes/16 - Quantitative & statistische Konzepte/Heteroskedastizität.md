@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Heteroskedastizität
@@ -131,6 +131,18 @@ aktualisiert: 2026-12-01
 - ARCH bezeichnet die autoregressive bedingte Heteroskedastizität und wurde 1982 von Robert Engle vorgeschlagen, am Beispiel der Varianz der britischen Inflation.
 - Die Verallgemeinerung ist die Familie GARCH, generalized autoregressive conditional heteroskedasticity, zur Prognose der Volatilität.
 - GARCH setzt die bedingte Varianz aus einer Schätzung wie dem EWMA, einer Korrelation der Größen aufeinanderfolgender Renditen und einer Komponente für die Rückkehr zum Mittel zusammen.
+- ARCH ist bedingt heteroskedastisch, weil sich die bedingte Varianz fortlaufend ändert; der Name bezeichnet diese bedingte Heteroskedastizität zusammen mit der autoregressiven Struktur.
+- Für einen kovarianzstationären ARCH gilt var(Xt gegeben Ft−1) = σ²t, und σt ist eine sich fortlaufend ändernde Funktion der vorangegangenen quadrierten Prozesswerte.
+- Sind einer oder mehrere der Beträge |Xt−1| bis |Xt−p| besonders groß, wird Xt effektiv aus einer Verteilung mit großer Varianz gezogen.
+- Im GARCH hängt diese bedingte Varianz zusätzlich von früheren bedingten Varianzen ab, nicht nur von früheren quadrierten Beobachtungen.
+- Die bedingte Risikomessung für den nächsten Tag setzt einen stationären Verlustprozess Lt = µt + σt Zt voraus, in dem die Volatilität σt mit der Information bis t−1 variiert und die Innovationen striktes weißes Rauschen mit Varianz eins sind.
+- Im kovarianzstationären GARCH(1,1) ist die bedingte Varianz der nächsten quadrierten Rendite zur Zeit t bekannt, während die unbedingte Varianz α0 / (1 − α1 − β) der Wert ist, gegen den die Mehrschrittprognose fast sicher konvergiert.
+- Bestimmte multivariate ARCH- und GARCH-Prozesse können streng stationär sein und trotzdem keine endliche Kovarianzmatrix besitzen, also nicht kovarianzstationär sein.
+- Im CCC-GARCH hängt die bedingte Varianz jeder Komponente nur von den eigenen vergangenen Quadraten und der eigenen vergangenen bedingten Varianz ab; eine große Rendite einer anderen Reihe erhöht sie nicht direkt.
+- IGARCH ist nicht kovarianzstationär. Modelle mit verschwindendem Absolutglied α0 sind nicht wohldefiniert.
+- Im DVEC, im CCC und im DCC wird die bedingte Varianz einer Komponentenreihe nur von großen verzögerten Werten derselben Reihe getrieben. Im BEKK kann ein großer verzögerter Wert einer anderen Komponente diese bedingte Varianz direkt beeinflussen.
+- Im PC-GARCH erhalten die Eigenwerte der bedingten Kovarianzmatrix, die Diagonalelemente von Δ²_t, jeweils eine univariate GARCH-Dynamik, während die Eigenvektoren zeitlich fest bleiben.
+- Im idealen Faktormodell mit GARCH-Fehlern ist die bedingte Kovarianz der idiosynkratischen Fehler diagonal. Große gemeinsame Bewegungen laufen dann über die Faktoren, nicht über eine sich ändernde Korrelation der Fehler.
 
 ## Funktionsweise
 

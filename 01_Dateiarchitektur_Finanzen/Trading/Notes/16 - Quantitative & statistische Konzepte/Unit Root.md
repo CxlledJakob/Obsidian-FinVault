@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-11
 ---
 
 # Unit Root
@@ -85,6 +85,11 @@ aktualisiert: 2026-11-05
 - Die Startwerte μ1 und β1 sind normal mit Mittel null und Varianz ξ, wobei ξ eine große reelle Zahl ist, zum Beispiel 10 hoch 8.
 - Wegen Unit-Root-Nichtstationarität sind die abhängige und die unabhängige Variable die wöchentlichen Änderungen der dreijährigen und der einjährigen Treasury Constant Maturity Rate, nicht die Zinsniveaus.
 - Die Originalzinsen rit werden in Prozent gemessen; die Änderungen laufen vom 5. Januar 1962 bis zum 10. April 2009.
+- Ein ARMA-Prozess ist genau dann kausal, wenn das AR-Polynom und das MA-Polynom keine gemeinsame Wurzel haben und das AR-Polynom keine Wurzel im Einheitskreis |z| ≤ 1 hat.
+- Die Invertierbarkeitsbedingung des allgemeinen ARMA(p, q) ist, dass das MA-Polynom keine Wurzel im Einheitskreis |z| ≤ 1 hat; die praktisch angepassten Modelle sind kausale und invertierbare Lösungen.
+- Beim AR(1) liegt die Wurzel z = 1/φ genau dann außerhalb des Einheitskreises, wenn |φ| < 1; das ist die Kausalitätsbedingung, und die eindeutige Lösung ist die MA(∞)-Reihe mit Koeffizienten φ hoch i.
+- Beim ARMA(1, 1) ist |φ| < 1 die Bedingung, dass die AR-Wurzel außerhalb des Einheitskreises liegt, sofern φ + θ ungleich 0 ist; |θ| < 1 hält die MA-Wurzel außerhalb des Einheitskreises.
+- Für d > 1 sind ARIMA-Prozesse nichtstationär; integrated meint einen nichtstationären Prozess, der durch Differenzieren stationär werden kann. Folgen die Logrenditen einem ARMA(p, q), folgt ln St einem ARIMA(p, 1, q).
 
 ## Funktionsweise
 

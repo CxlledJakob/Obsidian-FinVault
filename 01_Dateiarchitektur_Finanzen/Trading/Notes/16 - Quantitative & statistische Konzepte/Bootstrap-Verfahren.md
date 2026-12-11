@@ -80,6 +80,7 @@ aktualisiert: 2026-12-11
 - Weil Finanzmärkte nichtstationär und nicht-ergodisch sind und Preissprünge sowie nicht-endliche Varianzen möglich sind, können Bootstrap-Simulationen eigene Probleme haben.
 - Der nichtparametrische Ansatz gilt als die vorherrschende Methode des Modellbaus, wenn kein parametrisches Modell unmittelbar passt, wenn Daten fehlen, oder beides.
 - Im Beispiel ist der stochastische Ansatz, das Resampling eingeschlossen, dem naiven Ansatz unter MAE, RMSE und MAPE überlegen, und die Medianprognose ist der Mittelwertprognose vorzuziehen.
+- Beim Backtesting des Expected Shortfall prüft ein Bootstrap-Test das Mittel-null-Verhalten der von null verschiedenen Verletzungsresiduen und macht dabei keine Annahme über deren Verteilung; die Beschreibung steht bei Efron und Tibshirani (1994, S. 224).
 
 ## Funktionsweise
 

@@ -160,6 +160,10 @@ aktualisiert: 2026-12-11
 - Die Omega-Sharpe-Ratio ist Omega minus 1 und erzeugt dieselbe Rangfolge wie die Omega Ratio.
 - Die Sharpe-Omega-Ratio ist der Spezialfall Kappa K1 nach Kaplan und Knowles (2004).
 - Die Reward-to-VaR-Ratio ist eine Sharpe-artige Kennzahl, in der die VaR-Ratio die Standardabweichung als Risikomaß im Nenner ersetzt.
+- Im Merton-Modell ist der Korrekturterm (μ − r)/σ die Sharpe Ratio des Firmenwerts V und ein gängiges Maß der Risikoprämie, die die Firma verdient.
+- Die physische Ausfallwahrscheinlichkeit über [0, T] ist Φ von (ln F − ln V0 − (μ − ½σ²)T) geteilt durch σ√T; die risikoneutrale ersetzt die Drift μ durch den ausfallfreien Kurzfristzins r.
+- Daraus folgt die Übergangsformel q̄ = Φ(Φ hoch −1 von p̄ plus (μ − r)/σ mal √T).
+- Beim Übergang vom physischen zum risikoneutralen Maß wird in Firmenwertmodellen wie dem Merton-Modell die Drift des Asset-Wert-Prozesses von einem beliebigen μ auf den ausfallfreien Kurzfristzins r geändert.
 
 ## Funktionsweise
 

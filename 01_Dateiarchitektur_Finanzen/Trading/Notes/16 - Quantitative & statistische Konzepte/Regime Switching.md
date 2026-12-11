@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Regime Switching
@@ -19,6 +19,7 @@ aktualisiert: 2026-11-29
 ## Kurzdefinition
 
 - Ein Regimewechsel ist der Übergang von einem Marktregime in ein anderes, etwa von einem Mean-Reversion-Muster zu einem Momentum-Muster.
+- Ersetzt man die konstante Intensität eines Poisson-Prozesses durch eine Markov-Kette mit endlichem Zustandsraum, entsteht ein Regime-Switching-Modell: in jedem Zustand hat die Intensität ein anderes konstantes Niveau, und der Prozess verweilt dort eine exponentialverteilte Zeit, bevor er in einen anderen Zustand springt.
 
 ## Kernaussagen
 
@@ -97,6 +98,8 @@ aktualisiert: 2026-11-29
 - Weil die Rendite von der Volatilität abhängt, ist sie seriell korreliert; künftige Zustände sind unbekannt, die Prognose ist eine Mischung über Zustandskonfigurationen, und die Punktprognose hat oft hohe Unsicherheit.
 - Das Parity-Portfolio mit Absolute Momentum umging durch Anpassung an den Regimewechsel die großen Aktienmarkteinbrüche seit Datenbeginn 1974.
 - Trendbestimmung durch Absolute Momentum kann die Persistenz von Regimes nutzen.
+- Das Regime-Switching-Modell ist der Spezialfall eines doppelt stochastischen Poisson-Prozesses, in dem die Intensität eine Markov-Kette ist. Alternativ kann die Intensität eine Diffusion sein.
+- Doppelt stochastische Zufallszeiten entsprechen dem ersten Sprung eines doppelt stochastischen Poisson-Prozesses.
 
 ## Funktionsweise
 
@@ -168,6 +171,7 @@ aktualisiert: 2026-11-29
 - Zustand 1 hat die Posterior-Mittel α10 = 2,070, α11 = 0,844 und α12 = 0,033, Zustand 2 α20 = 2,740, α21 = 0,869 und α22 = 0,068, jeweils aus den letzten 2000 von 5000 plus 2000 Gibbs-Iterationen.
 - Die angepassten Volatilitäten des einfachen GARCH-M und des Markov-Switching-GARCH-M folgen beide den quadrierten Logrenditen; das einfache GARCH-M ist glatter und liefert niedrigere geschätzte Volatilitäten.
 - Die Priors sind β1 ~ N(0,3, 0,09), β2 ~ N(1,3, 0,09) und ei ~ Beta(5, 95); Abbildung 12.14(b) zeigt die Posterior-Wahrscheinlichkeit für Zustand 2.
+- Abbildung 10.10 zeigt einen Pfad, der zufällig zwischen λ = 10 und λ = 100 wechselt.
 
 ## Unterschiedliche Quellenpositionen
 

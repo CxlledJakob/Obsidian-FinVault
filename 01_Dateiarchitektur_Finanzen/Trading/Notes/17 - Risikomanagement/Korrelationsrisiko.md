@@ -69,6 +69,37 @@ aktualisiert: 2026-12-11
 - Das Gesamtrisiko ist bei vollkommen korrelierten Rückflüssen größer als bei unabhängigen. Im gemischten Fall liegt es dazwischen.
 - Im gemischten Fall stehen unter der Wurzel die abgezinsten Varianzen des unabhängigen Teils und zusätzlich die Quadrate der abgezinsten Standardabweichungen jedes vollkommen korrelierten Stroms.
 - Bei Ace, wenn der Dividendenstrom vollkommen korreliert ist und 80 Prozent der Kursschwankung am Dividendenrisiko hängen, beträgt die Gesamtstandardabweichung 8,09 Dollar und liegt zwischen den Extremen vollkommener Korrelation und Unabhängigkeit.
+- Ein multivariates stilisiertes Faktum ist, dass Korrelationen zwischen gleichzeitigen Renditen über die Zeit variieren; modellieren lässt sich das als sprunghafte Regimewechsel bei innerhalb des Regimes konstanter Korrelation oder als fortlaufende dynamische bedingte Korrelation.
+- Die Formulierung, Korrelationen gingen in Marktstress gegen eins, soll ausdrücken, dass die Abhängigkeit zwischen Aktienrenditen in volatilen Phasen höher wirkt.
+- Dass bedingte Korrelationen bei hoher Volatilität groß werden, kann teilweise zutreffen; gleichzeitige Extremwerte lassen sich auch durch Tail- oder Extremalabhängigkeit in der gemeinsamen Verteilung beschreiben.
+- Monatsweise Korrelationen täglicher Reihen können von Monat zu Monat stark schwanken, ohne dass sich die wahre Korrelation geändert hat, weil der Schätzfehler kleiner Stichproben groß ist, besonders bei schweren Rändern wie einer multivariaten t-Verteilung.
+- Ob und wie sich die Korrelation ändert, lässt sich nur entscheiden, indem verschiedene Modelle für veränderliche Korrelation angepasst und formal verglichen werden.
+- Trugschluss 3: Maximal korrelierte, also komonotone Risiken liefern nicht allgemein den schlimmsten VaR der Summe. Im superadditiven Fall liegt dieser VaR über der Summe der Einzel-VaR, die dem komonotonen und damit korrelationsmaximalen Fall entspricht. Der schlimmere Fall hat eine kleinere Korrelation.
+- Die Schranken für ein Risikomaß eines aggregierten Verlusts bei bekannten Rändern und fehlender oder teilweiser Abhängigkeitsinformation sind ein Stresstest des Risikomaßes bezüglich der Abhängigkeitsstruktur. Der obere Wert ist die schlimmstmögliche Risikoausprägung der Position.
+- Für den Expected Shortfall bleibt Komonotonie der schlimmste Fall. Dasselbe gilt für den VaR, sobald der Verlustvektor elliptisch und der VaR damit kohärent ist.
+- Die Relation ≥ auf Copulas ist keine vollständige Ordnung. Für zwei Dimensionen deckt C0 gleich der Fréchet-Untergrenze den unbeschränkten Fall ab, weil W dort eine echte Copula ist; ab drei Dimensionen ist der unbeschränkte Fall kein Spezialfall der Schranke C ≥ C0.
+- Beispiel 6.22: Zwei standardnormale Verluste, α = 0,95. Die obere Schranke für den VaR der Summe ist 3,92, der komonotone Wert ist 3,29 = 1,645 + 1,645. Falsche Sicherheit aus der maximalen Korrelation unterschätzt diesen Worst Case. Die Dichte der zugehörigen Verteilung zeigen Kontur und Perspektive in Abbildung 6.2.
+- Im operationellen Risiko ist der VaR auf dem Niveau 99 Prozent oder höher über bis zu 56 Risikoklassen zu rechnen, und die Abhängigkeit zwischen den Verlusten dieser Klassen ist meist unbekannt. Man steht dann vor dem unbeschränkten Optimierungsproblem für den VaR der Summe. Abschnitt 10.1.4 modelliert solche Verluste vernünftig mit schwerschwänzigen Pareto-Verteilungen unendlicher Varianz.
+- Tabelle 6.1, Werte in Tausend, für Summen von Pa(1,5, 1)-Risiken mit Erwartungswert 2, Spalten com und dual: bei 8 Risiken und α = 0,90, 0,95, 0,99, 0,999 lauten com/dual 0,03/0,08, 0,05/0,14, 0,16/0,41 und 0,79/1,93. Bei 56 Risiken 0,20/0,67, 0,36/1,10, 1,15/3,32 und 5,54/15,63. Bei 100 Risiken 0,36/1,23, 0,64/2,00, 2,05/6,05 und 9,90/28,43. Bei 1000 Risiken 3,64/12,73, 6,37/20,77, 20,54/62,66 und 99,00/294,47. Die duale Schranke liegt in jedem Tabellenfeld über dem komonotonen VaR. Die Größen 8 und 56 zielen auf das operationelle Risiko, 100 und 1000 auf typische Kreditportfolios.
+- Trugschluss 3 hört auf, ein Trugschluss zu sein, wenn der VaR durch den Expected Shortfall oder ein spektrales Risikomaß ersetzt wird: dort ist der komonotone Fall der schlimmste. Dasselbe gilt für den VaR auf elliptischen Verlustvektoren, weil er dort kohärent ist.
+- Die Ausfallabhängigkeit wirkt entscheidend auf den oberen Rand der Kreditverlustverteilung eines großen Portfolios.
+- Bei 1000 Firmen, einer Ausfallwahrscheinlichkeit von etwa 1 Prozent und im Mittel 10 erwarteten Ausfällen erzeugt eine Ausfallkorrelation von nur etwa 0,5 Prozent eine schiefe Verlustverteilung mit wesentlich schwererem rechtem Rand als Unabhängigkeit. Dieses Portfolio ist repräsentativ für 1000 homogene BB-Kredite.
+- Mehr Abhängigkeit zeigt sich als Verschiebung des Modus nach links und als längerer rechter Rand.
+- Außerhalb der multivariaten Normalverteilung bestimmt die Korrelation der kritischen Variablen die Ausfallkorrelation nicht vollständig, mit ernsthaften Folgen für den Rand der Verteilung der Ausfallzahl M.
+- Die Wahl der Copula kann den Rand der Ausfallzahl stark verändern. Bei 10 000 Firmen hebt der Übergang von der Gauß-Copula zu einer t-Copula mit 10 Freiheitsgraden das 99-Prozent-Quantil in Gruppe A von 21 auf 118, in Gruppe B von 157 auf 589 und in Gruppe C von 2206 auf 3067.
+- Die Gruppen sind A mit Ausfallwahrscheinlichkeit 0,06 Prozent und Asset-Korrelation 2,58 Prozent, B mit 0,50 Prozent und 3,80 Prozent, C mit 7,50 Prozent und 9,21 Prozent. Der Copula-Effekt auf das 99-Prozent-Quantil ist in Gruppe A am stärksten, dort fast ein Faktor sechs.
+- Bei festgehaltener Gauß-Copula und Ausfallwahrscheinlichkeit 0,50 Prozent hebt eine höhere Asset-Korrelation q0,99(M) von 133 bei 2,58 Prozent auf 250 bei 9,21 Prozent. Der Effekt ist erheblich, aber weniger drastisch und weniger überraschend als der Copula-Wechsel.
+- Kalibrierungen nur aus marginalen Ausfallwahrscheinlichkeiten und groben Faktorschätzungen aus Asset-Renditen sind erheblichem Modellrisiko ausgesetzt, besonders wenn der Rand der Verlustverteilung zählt.
+- In großen Einfaktor-Bernoulli-Mischungen treibt der Rand der Mischungsvariable den Rand der Kreditverluste. Ist der Rand der ersten Mischungsverteilung schwerer als der der zweiten, ist für große Portfolios auch der Rand der Ausfallzahl im ersten Modell schwerer.
+- Bei festem π = 0,049 und π2 = 0,00313, grob die S&P-Kategorie B, unterscheiden sich die Ränder von Probit-Normal, Beta, Logit-Normal und Clayton erst deutlich nach dem 99-Prozent-Quantil. Logit-Normal hat den schwersten Rand.
+- Ist π und die Ausfallkorrelation fest, ist die parametrische Form der Mischung praktisch von geringerer Bedeutung. Der Rand der Ausfallzahl bleibt aber empfindlich gegenüber π und besonders gegenüber der Ausfallkorrelation, und diese Parameter sind nicht leicht zu schätzen.
+- Systematisches Recovery-Risiko kann den Loss Given Default in einem schweren Abschwung nach Frye (2000) nahezu verdoppeln und das ökonomische Kapital ähnlich erhöhen. Modelle der ersten Generation, die es auslassen, können das nötige Kapital deutlich unterschätzen.
+- Bei m = 500 Firmen und nahezu unveränderter Einjahres-Ausfallwahrscheinlichkeit von etwa 0,03199 steigt die Ausfallkorrelation von 0,00041579 bei a1 = 0 über 0,0050753 bei a1 = 1 auf 0,058283 bei a1 = 3.
+- Dieselben Quantile des Ausfallanteils steigen mit: das 0,99-Quantil von 0,054 bei a1 = 0 auf 0,072 bei a1 = 1 und auf 0,19 bei a1 = 3; q0,9, q0,95 und q0,975 steigen von 0,044, 0,046 und 0,05 auf 0,096, 0,128 und 0,156.
+- Für a1 > 0 verstärkt sich eine bereits ungewöhnlich hohe oder niedrige Ausfallzahl selbst, weil die Intensität der übrigen Firmen steigt oder fällt; der Ausfallanteil erhält mehr Masse in den Rändern. Bei a1 = 0 sind die Ausfälle bedingt unabhängig.
+- Werden die Value-at-Risk-Werte der Geschäftsfelder addiert, entspricht das dem komonotonen Szenario. Für ein kohärentes Risikomaß ist dieselbe Summe eine obere Schranke des Gesamtrisikos.
+- Das Poolen verschiedener Verlusttypen kann unterschiedliches Randverhalten überdecken und zeigt die Gefahr statistischer Analysen, die den datenerzeugenden Mechanismus nicht beachten.
+- Gemeinsame Schocks erzeugen Abhängigkeit zwischen den Verlusthäufigkeiten verschiedener Arten; ohne gemeinsames Modell bleibt nur die Summation der Risikomaße über bis zu 56 Verlustzellen.
 
 ## Funktionsweise
 
@@ -94,6 +125,7 @@ aktualisiert: 2026-12-11
 ## Beispiele
 
 - Puts auf den japanischen Aktienmarkt sollten US-Aktien gegen einen Rückgang schützen, der japanische Markt fiel bis Mitte 1990 aber um 40 Prozent, ohne dass die US-Kurse wesentlich fielen; der unterstellte Gleichlauf trat nicht ein.
+- Am 19. Oktober 1987, am 16. Oktober 1989 und am 19. August 1991 hatten BMW und Siemens gleichzeitig große negative Logrenditen, und diese drei Punkte liegen im Streudiagramm unten links auf der Diagonalen.
 
 ## Unterschiedliche Quellenpositionen
 

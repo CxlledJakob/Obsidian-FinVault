@@ -58,6 +58,18 @@ aktualisiert: 2026-12-11
 - Das Prognoseergebnis einer abhängigen Variable ist nicht genauer als der für die unabhängigen Variablen angenommene Input.
 - Die unabhängigen Variablen jeder Regressionsgleichung können Sensitivitätstests unterzogen werden. Die Analyse ist in mehreren Zusammenhängen einsetzbar.
 - Wird der Aktienkurs direkt prognostiziert, ohne die in diesem Buch empfohlene umfangreiche Fundamentalanalyse, kann die Sensitivitätsanalyse eine nötige Ergänzung werden.
+- Die Sensitivität der Risikomaße gegenüber der Schwellenwahl wird bei den AT&T-Wochenverlusten untersucht, indem ξ, der 99-Prozent-Value-at-Risk und der Expected Shortfall über Schwellen mit 20 bis 150 Überschreitungen verglichen werden.
+- In diesem Vergleich bleibt ξ ungefähr bei 0,2, der 99-Prozent-Value-at-Risk ungefähr bei 12 %, und der Expected Shortfall variiert mäßig im Gleichlauf mit ξ. Verschiedene Schwellen führen nicht zu drastisch verschiedenen Schlüssen.
+- Weil ξ das Gewicht des Randes und das Verhältnis von Quantil und Expected Shortfall bestimmt, wird seine Sensitivität gegenüber der Schwelle zuerst betrachtet. Das 95-Prozent-Intervall aus dem Standardfehler wird mit mehr Überschreitungen enger.
+- Hill-Plots über alle möglichen Anzahlen oberer Ordnungsstatistiken können irreführen. Praktische Erfahrung spricht für relativ kleine k, etwa 10 bis 50 Ordnungsstatistiken bei einem Stichprobenumfang von 1000.
+- Bei den dänischen Feuerschäden liegen die Hill-Schätzungen von α zwischen 1,5 und 2, also die von ξ zwischen 0,5 und 0,67. Die Schätzung aus der verallgemeinerten Pareto-Verteilung an derselben Reihe war ξ̂ = 0,50.
+- Bei den positiven wöchentlichen AT&T-Verlusten hat der Hill-Plot keine besonders stabile Region. Die α-Schätzungen für k von 2 bis 60 liegen meist zwischen 2 und 4, also ξ zwischen 0,25 und 0,5, höher als die Pareto-Schätzungen über verschiedene Schwellen um etwa 0,2.
+- Die Sensitivität der Verteilung der Ausfallzahl gegenüber der Annahme gaußscher Abhängigkeit ist von besonderem Interesse, weil industrielle Schwellenmodelle meist die Gauß-Copula nutzen.
+- Bei 10 000 Firmen verändert der Freiheitsgrad das 99-Prozent-Quantil der Ausfallzahl in Gruppe A von 21 über 49 auf 118, in Gruppe B von 157 über 261 auf 589 und in Gruppe C von 2206 über 2400 auf 3067, für ν = ∞, 50 und 10.
+- Die 95-Prozent-Quantile reagieren schwächer: Gruppe A 14, 23 und 24; Gruppe B 109, 153 und 239; Gruppe C 1618, 1723 und 2085.
+- Bei festgehaltener Gauß-Copula und Ausfallwahrscheinlichkeit 0,50 Prozent verändert die Asset-Korrelation das 95-Prozent-Quantil von 98 über 109 auf 148 und das 99-Prozent-Quantil von 133 über 157 auf 250, wenn ρ die Werte 2,58, 3,80 und 9,21 Prozent durchläuft.
+- Der Effekt der Asset-Korrelation ist beträchtlich, aber weniger drastisch und weniger überraschend als der Effekt des Copula-Wechsels. Für das 99-Prozent-Quantil ist der Copula-Effekt in der besten Gruppe am stärksten.
+- Abbildung 8.3 zeigt, dass sich die Ränder von Beta, Probit-Normal, Logit-Normal und Clayton bei identischem π = 0,049 und π2 = 0,00313 erst um das 99-Prozent-Quantil deutlich trennen. Logit-Normal hat den schwersten Rand.
 
 ## Funktionsweise
 

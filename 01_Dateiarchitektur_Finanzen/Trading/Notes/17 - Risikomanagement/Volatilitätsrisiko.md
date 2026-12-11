@@ -241,6 +241,20 @@ aktualisiert: 2026-12-11
 - Die Normalverteilung weist seltenen Ereignissen sehr kleine Wahrscheinlichkeiten zu: P(Z ≤ −3) = 0,0013499, P(Z ≤ −4) = 3,1671 mal 10 hoch −5, P(Z ≤ −5) = 2,8665 mal 10 hoch −7 und P(Z ≤ −6) = 9,8659 mal 10 hoch −10.
 - Die Semivarianz misst nur die Variabilität unter dem Erwartungswert und bestraft bessere Werte als erwartet nicht.
 - Der Variationskoeffizient σ/µ kann eine kleinere absolute Standardabweichung als relativ riskanter ausweisen: 1 Dollar Streuung auf 10 Dollar erwarteten Kurs gegen 5 Dollar auf 100 Dollar.
+- Im Black-Scholes-Modell ist die Volatilität konstant; an realen Märkten ändern sich die impliziten Volatilitäten, die Praktiker als Eingabe für den Volatilitätsparameter verwenden, und die Volatilität wird deshalb neben Log-Preis und Zins als Risikofaktor geführt.
+- Vega ist die partielle Ableitung des Black-Scholes-Optionspreises nach der Volatilität und misst die Empfindlichkeit des Optionswerts gegenüber diesem Risikofaktor.
+- Die ersten vierzehn Margin-Szenarien der Chicago Mercantile Exchange kombinieren eine Aufwärts- oder Abwärtsbewegung der Volatilität mit keiner, einer Aufwärts- oder einer Abwärtsbewegung des Futures-Preises um ein Drittel, zwei Drittel oder drei Drittel einer vorgegebenen Spanne.
+- Volatilitätscluster in den Risikofaktoränderungen zu übersehen ist ein Beispiel dafür, dass Annahmen eines Risikomanagement-Modells in der Praxis nicht gelten und das Institut Modellrisiko trägt.
+- In GARCH-Modellen hängt die Varianz der bedingten Verteilung der nächsten Risikofaktoränderung von vergangenen Änderungen und möglicherweise von eigenen verzögerten Varianzen ab, sodass die bedingte Verteilung nicht die stationäre Verteilung ist.
+- Unter dem physischen Maß folgt der Vermögenswert der geometrischen Brownschen Bewegung dVt = µV Vt dt + σV Vt dWt. Dann ist ln VT normal mit Mittel ln V0 + (µV − ½ σV²)T und Varianz σV² T.
+- Die Ausfallwahrscheinlichkeit steigt für V0 > B in der Asset-Volatilität σV und ist ansonsten steigend in B sowie fallend in V0 und µV.
+- Der Wert einer Option steigt mit der Volatilität des Underlyings, sofern der Mittelwert nicht leidet. Aktionäre haben deshalb ein Interesse an sehr riskanten Projekten; Gläubiger sind short einen Put auf die Aktiva und wollen eine geringere Asset-Volatilität.
+- Der Credit Spread steigt in σV. Abbildung 8.2 zeigt ihn gegen die Firmenvolatilität bei Restlaufzeit 2 Jahre und Leverage d = 0,6.
+- Unter dem risikoneutralen Maß wird der Drift µV durch den risikofreien Zins r ersetzt. Die risikoneutrale Ausfallwahrscheinlichkeit gegeben die Information bis t ist 1 − Φ(dt,2); zum Zeitpunkt 0 ist sie 1 − Φ(d0,2).
+- Der Aktienwert im Merton-Modell ist der Black-Scholes-Call St = Vt Φ(dt,1) − B e^{−r(T−t)} Φ(dt,2), mit dt,1 = [ln(Vt/B) + (r + ½ σV²)(T − t)] / (σV √(T − t)) und dt,2 = dt,1 − σV √(T − t).
+- Lognormale Vermögenswerte können die tatsächlichen Ausfallwahrscheinlichkeiten zu einfach beschreiben; die Werte können einer Verteilung mit schweren Rändern folgen.
+- Wegen der zu niedrigen kurzfristigen Spreads gibt es Erweiterungen mit stochastischer Volatilität des Firmenwertprozesses, Overbeck und Schmidt (2003), und mit Sprüngen im Firmenwert, Zhou (2001).
+- Für Philip Morris Ende April 2001 setzt KMV die Asset-Volatilität auf 0,21. Die Distance to Default von 3,5 ist (170 − 47)/(0,21 × 170) und wird praktisch als Zahl der Standardabweichungen bis zur Ausfallschwelle gelesen.
 
 ## Funktionsweise
 

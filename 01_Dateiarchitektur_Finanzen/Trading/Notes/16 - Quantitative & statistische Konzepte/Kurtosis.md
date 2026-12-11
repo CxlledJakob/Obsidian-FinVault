@@ -127,6 +127,22 @@ aktualisiert: 2026-12-11
 - Größere KU bedeuten eine spitzere Verteilung. Für eine mesokurtische Verteilung ist KU = +3, niedrigere Werte sind platykurtisch, höhere leptokurtisch.
 - Über die Wünschbarkeit der Kurtosis gibt es keine allgemeine Einigkeit, außer dass stark platykurtische Verteilungen unendliche Momente haben können und die Finanzanalyse erschweren.
 - Die Normalverteilung ist vollkommen symmetrisch und mesokurtisch.
+- Ein stilisiertes Faktum ist, dass die Verteilung finanzieller Risikofaktorrenditen leptokurtisch und schwerer schwänzig ist als die Gauß-Verteilung. Belege dafür liefert die spätere Untersuchung täglicher, wöchentlicher, monatlicher und vierteljährlicher Aktienrenditen.
+- Unter dieser Leptokurtosis unterschätzt eine Gauß-Annahme für die Risikofaktoren den Rand der Verlustverteilung und die darauf gestützten Maße VaR und Expected Shortfall, auch in der bedingten Varianz-Kovarianz-Methode.
+- Tägliche Finanzrenditen haben eine deutlich höhere Kurtosis, als mit der Normalverteilung vereinbar ist; leptokurtisch heißt hier schmaler in der Mitte und mit längeren, schwereren Rändern als die Normalverteilung.
+- Der Jarque-Bera-Test auf Basis der empirischen Schiefe und Kurtosis verwirft die Normalhypothese für diese Renditen klar.
+- Beim Übergang von Tages- zu Wochen-, Monats-, Quartals- und Jahresrenditen werden die Reihen weniger leptokurtisch; wegen der Summenstruktur der h-Perioden-Logrendite wirkt ein zentraler Grenzwertsatz, der auch für viele stationäre Reihen einschließlich GARCH gilt.
+- Tägliche Logrenditen deuten oft auf Modelle mit unendlichem viertem Moment; deshalb werden Tests auf striktes weißes Rauschen hier auf die Beträge statt auf die Quadrate gestützt, denn die quadrierte Reihe ist nur bei endlichem viertem Moment striktes weißes Rauschen.
+- Ob die üblichen gaußschen Konfidenzbänder der Stichprobenautokorrelation bei einem GARCH gelten, hängt von der Schwere des Randes der stationären Verteilung ab.
+- Selbst bei gaußschen Innovationen ist die stationäre Verteilung eines ARCH(1) nicht gaußsch, sondern leptokurtisch mit langsamer abfallenden Rändern.
+- Die Kurtosis des stationären ARCH(1) ist κX = κZ mal (1 − α1²) geteilt durch (1 − α1² κZ), wobei κZ die Kurtosis der Innovationen ist. Für κZ > 1 liegt sie über der Kurtosis der Innovationen; für gaußsche oder t-Innovationen ist κX > 3.
+- Ein endliches viertes Moment des ARCH(1) verlangt endliches E(Z hoch 4) und α1 < 1/√3 bei gaußschen Innovationen sowie α1 < 1/√6 bei t-Innovationen mit sechs Freiheitsgraden; bei t-Innovationen mit vier Freiheitsgraden ist das vierte Moment nicht definiert.
+- Das vierte Moment des ARCH(1) ist, sofern es existiert, α0² E(Z hoch 4) (1 − α1²) geteilt durch (1 − α1)² (1 − α1² E(Z hoch 4)).
+- Ein endliches viertes Moment des kovarianzstationären GARCH(1, 1) gilt genau dann, wenn E((α1 Z²t + β)²) < 1, gleichwertig (α1 + β)² < 1 − (κZ − 1) α1².
+- Die Kurtosis des GARCH(1, 1) ist κX = κZ mal (1 − (α1 + β)²) geteilt durch (1 − (α1 + β)² − (κZ − 1) α1²). Sie ist größer als κZ, sobald κZ > 1, also auch bei gaußschen und skalierten t-Innovationen.
+- Die asymptotische Normalität der Quasi-Maximum-Likelihood-Schätzer eines GARCH verlangt ein endliches viertes Moment der wahren Innovationenverteilung.
+- Das simulierte ARCH(1) mit α0 = α1 = 0,5 und gaußschen Innovationen hat Kurtosis 9; das simulierte GARCH(1, 1) mit α0 = 0,5, α1 = 0,1 und β = 0,85 hat Kurtosis 3,77.
+- Für die Microsoft-Logrenditen 1997 bis 2000 ist die geschätzte Freiheitsgradzahl der skalierten t-Innovationen im Hebel-GARCH 6,30 bei Standardfehler 1,07.
 
 ## Funktionsweise
 
@@ -150,6 +166,8 @@ aktualisiert: 2026-12-11
 
 - Der Test H0: K(r) − 3 = 0 gegen Ha: K(r) − 3 ≠ 0 verwendet t = (Stichprobenkurtosis − 3) / Wurzel(24/T) und verwirft H0 genau dann, wenn der p-Wert kleiner als das Signifikanzniveau α ist.
 - Jarque und Bera (1987) kombinieren Schiefe und Exzess-Kurtosis zu JB = Schiefequadrat / (6/T) + (Kurtosis − 3) zum Quadrat / (24/T), asymptotisch chi-quadrat mit 2 Freiheitsgraden.
+- Die Stichprobenkurtosis k ist das mittlere vierte Potenzabweichungsmoment, geteilt durch das Quadrat des mittleren zweiten. Sie schätzt κ = E(Z − μ)⁴/σ⁴. Werte weit weg von 3 können im Jarque-Bera-Test zur Ablehnung der Normalität führen.
+- Mardias multivariate Kurtosis kd ist das Mittel der vierten Potenzen der Mahalanobis-Abstände Di. Unter multivariater Normalität ist (kd − d(d + 2)) geteilt durch die Wurzel aus 8d(d + 2)/n asymptotisch standardnormal. Der Test ist einseitig, große Werte sprechen gegen das Modell.
 
 ## Risiken und Grenzen
 
@@ -177,6 +195,9 @@ aktualisiert: 2026-12-11
 - Bei der Kurtosis −0,2675 liegt der Gipfel der Verteilung etwas niedriger und die Ränder sind etwas kürzer als bei einer echten Normalverteilung.
 - Im Beispiel beträgt die Kurtosis 2,43, die Exzess-Kurtosis minus 0,57 und die Stichproben-Exzess-Kurtosis minus 0,41, bei Summe der vierten Potenzen 13 116,28 und n gleich 24.
 - Im Dynamo-Quebec-Beispiel ist KU = 0,08598 / 0,03066 = 2,80. Die Verteilung ist leicht platykurtisch.
+- Bei zehn Dow-Jones-Titeln, 1993 bis 2000, scheitern alle Tagesreihen (n = 2020) und Wochenreihen (n = 416) am Jarque-Bera-Test. Die Tageskurtosis von EK ist 31,20, von BA 10,89, von DIS 9,39 und von AXP 5,09. Wöchentlich erreicht EK 14,40.
+- Mardias k10 beträgt 242,45 täglich, 177,04 wöchentlich, 142,65 monatlich und 120,83 vierteljährlich, mit p-Werten 0, 0, 0 und 0,44. Der multivariate Kurtosistest verwirft die Normalität der Quartalsrenditen nicht.
+- Gegenüber der multivariaten Normalen steigen die Konturen gleicher Dichte einer multivariaten t im Zentrum schneller an und fallen an den unteren Hängen langsamer ab. Die Ränder der Randverteilungen sind schwerer.
 
 ## Unterschiedliche Quellenpositionen
 

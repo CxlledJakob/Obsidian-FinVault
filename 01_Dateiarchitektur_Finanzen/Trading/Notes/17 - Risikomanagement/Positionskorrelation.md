@@ -32,6 +32,32 @@ aktualisiert: 2026-12-11
 - Insolvente Schuldtitel schwanken eher mit dem Fortschritt der Reorganisation als mit dem Gesamtmarkt und damit eher miteinander entlang dieses Verfahrens als mit den Aktien- und Anleiheindizes.
 - Die Varianz eines Portfolios aus zwei Positionen mit Anteilen α ist αy² σy² + αx² σx² + 2 αy αx ρxy σy σx. Die Korrelation der Positionen bestimmt den gemeinsamen Term.
 - In Kovarianzform ist das αy² V(Y) + αx² V(X) + 2 αy αx Cov(Y, X).
+- Im Einperioden-Portfoliomodell mit m Schuldnern ist Yi der Ausfallindikator, M = Σ Yi die Zahl der Ausfälle und L = Σ δi ei Yi der Verlust, mit Exposure ei und Verlustanteil 0 ≤ δi ≤ 1.
+- Austauschbarkeit des Zustandsvektors formalisiert homogene Gruppen: für jedes k stimmen alle k-dimensionalen Randverteilungen überein. π ist die Ausfallwahrscheinlichkeit jeder Firma, πk die gemeinsame Ausfallwahrscheinlichkeit einer beliebigen Teilgruppe von k Firmen.
+- Bei austauschbaren Ausfallindikatoren gilt cov(Yi, Yj) = π2 − π² und damit ρY = (π2 − π²)/(π − π²).
+- Die Abhängigkeit der Positionen entsteht aus der Abhängigkeit der kritischen Variablen. Direkte Kreditgeber-Kreditnehmer-Beziehungen tragen dazu bei, treten bei sehr großen Kreditportfolios aber hinter die gemeinsamen Faktoren zurück.
+- Zwei Modelle heißen äquivalent, wenn ihre Zustandsvektoren dieselbe Verteilung haben. Verschiedene Kreditrisikomodelle können dieselbe multivariate Verteilung der Ausfallindikatoren erzeugen.
+- Im Beispiel zweier homogener Portfolios aus je 1000 Krediten mit Ausfallwahrscheinlichkeit 1 Prozent hat das Portfolio mit Ausfallkorrelation 0,5 Prozent den deutlich schwereren rechten Rand der Verlustverteilung.
+- Die Portfolioversionen von KMV und CreditMetrics modellieren die gemeinsame Ausfallverteilung mit demselben Gauß-Copula-Mechanismus und unterscheiden sich in der Bestimmung der individuellen Ausfallwahrscheinlichkeiten.
+- Bei 10 000 Gegenparteien und einer Ausfallwahrscheinlichkeit von 0,50 Prozent steigt das 99-Prozent-Quantil der Ausfallzahl von 133 auf 250, wenn die Asset-Korrelation von 2,58 Prozent auf 9,21 Prozent steigt.
+- In austauschbaren Bernoulli-Mischungen ist die Ausfallkorrelation zwischen verschiedenen Schuldnern stets nichtnegativ und kann jeden Wert in [0, 1] annehmen.
+- Bedingte Ausfallwahrscheinlichkeiten eines Einfaktor-Modells mit steigendem Link sind komonoton: ein Zustand mit hoher Ausfallwahrscheinlichkeit einer Gegenpartei ist ein Zustand mit hoher Ausfallwahrscheinlichkeit aller Gegenparteien.
+- Für große Portfolios konvergiert der Verlust je Position bedingt auf die Faktoren fast sicher gegen eine Funktion nur dieser Faktoren.
+- Im homogenen Clayton-Modell bestimmen π und θ gemeinsam den abhängigen Ausfallmechanismus der ganzen Gruppe.
+- Die aus dem S&P-Einfaktormodell 1981 bis 2000 geschätzten Ausfallkorrelationen derselben Klasse steigen mit fallender Bonität: 0,00040 für A, 0,00149 für BBB, 0,00440 für BB, 0,01328 für B und 0,02788 für CCC.
+- Diese Korrelationen betreffen Indikatoren sehr seltener Ereignisse und sind notwendig sehr klein. Die Kreuzkorrelation von A und CCC beträgt 0,00304, die von B und CCC 0,01906.
+- Der Diversity Score von Moody’s ersetzt m abhängige Gegenparteien durch d < m unabhängige Gegenparteien mit angepassten Exposures und derselben Ausfallwahrscheinlichkeit.
+- Für die Konsistenz des Momentenschätzers der gemeinsamen Ausfallwahrscheinlichkeiten und damit der Ausfallkorrelation braucht es viele Jahre. Ein großer Pool in einem einzigen Jahr genügt nicht, wenn die Mischungsvariable zufällig ist.
+- In der Simulationsstudie steigt der relative Schätzfehler der Ausfallkorrelation mit der Kreditqualität. Bei BB und wahrer Logit-Normal-Mischung beträgt der relative RMSE der Momentenschätzung 0,752 und der der Beta-Maximum-Likelihood 0,517.
+- Ein großer Kredit, der fast unabhängig vom Gesamtportfolio ist, kann weniger zum Gesamtrisiko beitragen als ein kleinerer Kredit, der wahrscheinlich in genau den Umständen ausfällt, in denen das Portfolio große Verluste erzeugt.
+- Die Kapitalallokation bildet diese Beiträge formal über Prinzipien wie Standardabweichungsbeiträge oder Expected-Shortfall-Beiträge ab.
+- Bei bedingt unabhängigen doppelt stochastischen Ausfallzeiten ist die Ausfallinformation über die übrigen Schuldner für die Prognose des Ausfalls einer bestimmten Firma nutzlos; Martingalintensität und Hazard Rate stimmen deshalb auch unter der gemeinsamen Information überein.
+- In Copula-Modellen gilt das im Allgemeinen nicht: Der kompensierte Ausfallindikator ist bezüglich der eigenen Firmeninformation ein Martingal, bezüglich der Information über die Ausfälle der anderen Schuldner aber nur, wenn die Copula die Unabhängigkeitscopula ist.
+- Die erste Ausfallzeit ist doppelt stochastisch mit Hazard Rate gleich der Summe der einzelnen Hazard Rates; die bedingte Wahrscheinlichkeit, dass Firma i die erste ist, gegeben diese Zeit und die volle Hintergrundinformation, ist ihre Hazard Rate zu diesem Zeitpunkt geteilt durch die Summe.
+- Verschwindet der idiosynkratische Faktor, folgt der Vektor der Ausfallindikatoren zu einem festen Zeitpunkt einem Bernoulli-Mischmodell, dessen Faktoren die Integrale der systematischen Prozesse bis zu diesem Zeitpunkt sind.
+- Im homogenen Duffie-Gârleanu-Modell ohne idiosynkratischen Faktor ist dieser Vektor ein austauschbares Bernoulli-Mischmodell; die Mischvariable ist 1 minus exp des negativen Integrals des systematischen Faktors.
+- Sind die Ausfallzahlungen eines First-to-Default-Swaps für alle Firmen gleich, lässt er sich wie ein Single-Name-CDS bewerten, dessen Hazard Rate die Summe der einzelnen Hazard Rates ist.
+- Preisformeln für Single-Name-Produkte aus einem Einzelfirmenmodell bleiben im Portfolio gültig, solange die Ausfälle bedingt unabhängig sind, und verlieren diese Gültigkeit, sobald man bedingte Unabhängigkeit verlässt.
 
 ## Funktionsweise
 

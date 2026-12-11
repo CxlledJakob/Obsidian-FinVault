@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Exponential Moving Average
@@ -32,6 +32,20 @@ aktualisiert: 2026-11-29
 - Viele Techniker nutzen exponentiell gewichtete Moving Averages, weil sie aktuelle Tage stärker gewichten als vergangene und den Trend so schneller erfassen.
 - Trendtrader wollen definitionsgemäß long sein, wenn kurzer und langer Durchschnitt positiv sind, und setzen dafür häufig diese Gewichtung ein.
 - Der MACD von Gerald Appel vergleicht exponentiell gewichtete Durchschnitte: die schnellere Linie ist die Differenz aus 12- und 26-Tage-EWMA, die langsamere ist die 9-Tage-EWMA, manchmal Signallinie genannt.
+- Exponentielles Glätten dient der Prognose und der Trendschätzung und ist mit dem exponentiell gewichteten gleitenden Durchschnitt zur Volatilitätsprognose verwandt, siehe Abschnitt 4.4.1. Es setzt keine deterministische Saison voraus und nicht notwendig ein stationäres Modell.
+- Die Prognose gewichtet die Beobachtungen vom jüngsten zum ältesten Wert mit α(1 − α) hoch i, wobei 0 < α < 1 ist; diese Gewichte summieren sich nahezu zu eins.
+- Die Wahl von α ist subjektiv: je größer α, desto stärker wiegt die jüngste Beobachtung. Ein passendes α kann durch Validierung an verschiedenen Datensätzen bestimmt werden.
+- Das Verfahren eignet sich schlecht für Renditereihen mit häufig wechselndem Vorzeichen und besser für nicht differenzierte Preis- oder Wertreihen.
+- Obwohl es als modellfreie Prognose gilt, ist es die Prognose über den bedingten Erwartungswert für ein nichtstationäres ARIMA(0, 1, 1).
+- Die EWMA-Prognose der quadrierten Volatilität folgt der Rekursion σ̂²_{t+1} = α X²_t + (1−α) σ̂²_t. Gleichwertig ist das Glättungsschema für die quadrierten Beobachtungen, P_t X²_{t+1} = α X²_t + (1−α) P_{t−1} X²_t.
+- Der Vergleich mit der Einschritt-Rekursion des GARCH(1,1) legt nahe, EWMA als Schätzung über den bedingten Erwartungswert in einem IGARCH mit α0 = 0 zu lesen; diese Analogie ist mit Vorsicht zu gebrauchen.
+- GARCH- und IGARCH-Modelle mit α0 = 0 sind nicht wohldefiniert, die Lösung der stochastischen Rekurrenz verschwindet, und IGARCH ist nicht kovarianzstationär.
+- EWMA ist deshalb als sinnvoller modellfreier Zugang zur Volatilitätsprognose aufzufassen, der auf dem klassischen exponentiellen Glätten beruht.
+- In der einfachsten bedingten Risikoschätzung schätzt EWMA die Volatilität σt+1, und der bedingte Mittelwert µt+1 wird auf null gesetzt, weil er weniger wichtig ist. Mit gaußschen Innovationen ist das im Wesentlichen RiskMetrics.
+- Statt der Gauß-Annahme lassen sich die Verluste Lt−n+1, …, Lt durch die EWMA-Volatilitätsschätzungen teilen; aus den so gewonnenen Residuen schätzt man die Innovationsverteilung wie im zweistufigen GARCH-Verfahren.
+- Die multivariate EWMA-Fortschreibung der bedingten Kovarianzmatrix ist Σ̂_{t+1} = α Xt Xt' + (1−α) Σ̂_t, mit kleinem positiven α, typischerweise von der Größenordnung 0,04.
+- Diese Fortschreibung ist die Einschrittprognose der bedingten Kovarianz und eine einfache Alternative zur DVEC-Rekursion. Sie entspricht der Schätzung von Σt+1 durch eine gewichtete Summe vergangener Matrizen Xt−i Xt−i', deren Gewichte exponentiell abklingen: Σ̂_{t+1} = α mal der Summe von i = 0 bis n−1 von (1−α)^i Xt−i Xt−i'.
+- Die multivariate Form ist das Analogon der univariaten EWMA-Gleichung für die quadrierte Volatilität.
 
 ## Funktionsweise
 

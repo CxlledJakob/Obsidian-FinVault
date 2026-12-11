@@ -21,6 +21,7 @@ aktualisiert: 2026-12-11
 - Illiquidität ist in diesem Text ein Risiko, zu dem eine Prämie gehört.
 - Liquiditätsrisiko ist das Risiko, zu einem vom inneren Wert abweichenden Preis handeln zu müssen, weil es an Handelspartnern mangelt. Es ist neben dem Marktineffizienzrisiko eine der zwei Formen des Preisrisikos.
 - Der Float ist die Zahl der handelbaren Aktien. Er wird geschätzt, indem man von den ausstehenden Aktien die Bestände von Insidern und von Eigentümern mit 5 Prozent oder mehr sowie die Rule-144-Aktien abzieht. Rule 144 bezeichnet eingeschränkte Aktien, die nicht gehandelt werden dürfen.
+- Liquiditätsrisiko lässt sich grob als das Risiko aus mangelnder Marktgängigkeit einer Anlage definieren, die nicht schnell genug gekauft oder verkauft werden kann, um einen Verlust zu verhindern oder zu begrenzen.
 
 ## Kernaussagen
 
@@ -222,6 +223,23 @@ aktualisiert: 2026-12-11
 - Große Fonds können von einer aussichtsreichen Emission keine wesentlichen Beträge erwerben, ohne den Marktpreis zu beeinflussen, außer die Position wird über die Zeit aufgebaut.
 - Hat ein Fonds eine große Position in einem dünn gehandelten Titel aufgebaut, lässt sich die Position nicht leicht auflösen, ohne den Preis zu beeinflussen.
 - Selbst wenn große Fonds kleine Unternehmen mit sehr lukrativem Kurspotenzial fänden, wären diese Aktien nur ein kleiner Prozentsatz des Fondsvermögens und könnten die Rendite nicht wesentlich heben.
+- Liquiditätsrisiko und Modellrisiko tauchen in nahezu allen Risikokategorien auf und bilden neben Markt-, Kredit- und operationellem Risiko keine erschöpfende Liste.
+- Liquidität wird als Sauerstoff eines gesunden Marktes beschrieben: sie wird zum Überleben gebraucht, bleibt aber die meiste Zeit unbemerkt; ihr Fehlen wird meist sofort erkannt und hat oft verheerende Folgen.
+- Lawrence und Robinson (1995) antworten auf die Frage, ob man zu 98 Prozent sicher sein könne, bei der Liquidation einer Position nicht mehr als den VaR auf dem Niveau 0,98 zu verlieren, mit Nein: die Liquidation selbst bewegt den Preis gegen den Händler, der eine Long-Position abbaut oder eine Short-Position schließt.
+- Bei großen Positionen und illiquiden Instrumenten können die Liquidationskosten erheblich sein, besonders wenn Geschwindigkeit verlangt ist.
+- Sie schließen, dass jedes nützliche VaR-Maß die Kosten der Liquidation im voraussichtlichen Verlust berücksichtigen muss.
+- Die Ereignisse um die Beinahe-Insolvenz des Hedgefonds LTCM im Sommer 1998 zeigten, dass diese Bedenken mehr als berechtigt sind.
+- Illiquidität der Märkte gilt heute bei vielen Risikomanagern als die wichtigste Quelle von Modellrisiko.
+- In vielen praktischen Lagen kann der Risikomanager den Effekt der Marktliquidität bei der Berechnung von VaR oder verwandten Risikomaßen nur ignorieren und sich der daraus folgenden Deutungsprobleme bewusst bleiben.
+- LTCM hatte 1998 ein scheinbar ausgereiftes VaR-System. Fehler in der Parameterschätzung, unerwartet große Marktbewegungen und insbesondere schwindende Marktliquidität trieben den Fonds nahe an die Insolvenz und lösten weltweite finanzielle Turbulenzen aus.
+- Wer die Marktliquidität bei der Berechnung von VaR-Zahlen ignoriert, muss mit Folgeproblemen bei der Interpretation der Ergebnisse rechnen.
+- Ist der Markt eines riskanten Assets wenig liquide, kann ein Institut auch ohne vertragliche Bindung gezwungen sein, eine verlustbringende Position weiterzuhalten.
+- Der versicherungsmathematische Ansatz wird vor allem für die Bewertung relativ illiquider Kredite und verwandter Produkte verwendet.
+- Der finanzmathematische Ansatz ist die Methode der Wahl, wo Kreditrisiko aktiv gehandelt wird und der Markt verwandter Produkte relativ liquide ist; fehlen ausreichende Marktpreise, sind Preise aus einem ad hoc gewählten risikoneutralen Maß weitgehend aus der Luft gegriffen.
+- Martingalmodellierung eignet sich am ehesten bei einem relativ liquiden Markt der zugrunde liegenden Papiere: Dann reichen die Preise zur Kalibrierung, und Fragen der Marktvollständigkeit treten zurück.
+- Der CDS-Markt gehört zu den liquidesten Märkten für kreditrisikobehaftete Papiere; Modelle, die CDS-Spreads als Input nutzen, sind in der Praxis häufig.
+- Kredite an mittlere oder kleine Unternehmen sind ein Musterfall, in dem verwandte Kreditinstrumente relativ illiquide sind und wenig oder keine Preisinformation vorliegt, sodass der versicherungsmathematische Ansatz passt.
+- Werden Kreditmärkte liquider, gewinnt das finanzmathematische Bewertungsparadigma an Gewicht; dieselbe Kreditposition kann dann in Kreditabteilung und Handelsdesk unterschiedlich bepreist werden, und ein solides Risikomanagement muss diese Inkonsistenzen klein halten.
 
 ## Funktionsweise
 

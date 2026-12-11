@@ -297,6 +297,12 @@ aktualisiert: 2026-12-11
 - Ein Hurst-Index zwischen 0 und 0,5 spricht dafür, dass die Renditereihe eines Portfolio-Managers mean-reverting, also antipersistent, ist.
 - Ein Hurst-Index von 0,5 spricht für eine völlig zufällige Renditereihe, ein Index zwischen 0,5 und 1 für Persistenz mit Gedächtnis in der Reihe.
 - Der Index ist H gleich log(m) geteilt durch log(n), mit m gleich der Spannweite der Renditen geteilt durch die Standardabweichung und n gleich der Beobachtungszahl.
+- Für das invertierbare ARMA(1, 1) konvergiert die Prognose E(Xt+h gegeben Ft) mit wachsendem Horizont h fast sicher gegen µ, den unbedingten Mittelwert des Prozesses.
+- Die CIR-Wurzel-Diffusion von Cox, Ingersoll und Ross (1985), dΨt = κ(θ̄ − Ψt) dt + σ√Ψt dWt mit positiven Parametern und Start über null, ist ein Mean-Reversion-Prozess: Weicht der Zustand vom Niveau θ̄ ab, zieht ihn die Drift dorthin zurück.
+- Ist die Mean Reversion stark genug relativ zur Volatilität, erreichen die Pfade nie null. Genauer: Liegt κθ̄ bei mindestens der Hälfte von σ², ist die Wahrscheinlichkeit, jemals null zu treffen, null; liegt κθ̄ darunter, ist diese Wahrscheinlichkeit eins.
+- Eine globale Lösung ist nicht trivial, weil die Wurzelfunktion nicht Lipschitz-stetig ist und die Lösung für alle t im Zustandsraum [0, ∞) bleiben muss.
+- Im Duffie-Gârleanu-Modell sind Mean-Reversion-Geschwindigkeit, Volatilität und mittlere Sprunghöhe von systematischem und idiosynkratischem Faktor identisch.
+- Der Erwartungswert des Basic Affine Jump Diffusion geht für große t gegen θ̄ + Sprungintensität mal mittlere Sprunghöhe, geteilt durch κ; im abgebildeten Pfad startet der Prozess auf diesem Langfristniveau.
 
 ## Funktionsweise
 

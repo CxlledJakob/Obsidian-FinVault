@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Risikobudget
@@ -25,6 +25,12 @@ aktualisiert: 2026-11-29
 - Dieselben Risikomanager mit nachlaufender Korrelation und Volatilität sagen bei fallenden Märkten als Erste, die Positionen zu verkaufen.
 - Montier vergleicht Risikomanager mit Leuten, die an trockenen Tagen Schirme ausgeben und sie zurücknehmen, sobald es zu regnen beginnt.
 - Der durchschnittliche Fondsmanager sorgt sich mehr um Tracking Error und Benchmark-Risiko als darum, die beste Anlage für seine Kunden zu finden.
+- Das Risikomaß ϱ(L) ist das Kapital, das einer Position mit Verlust L zugeführt werden muss, damit sie für einen externen oder internen Risikocontroller akzeptabel wird. Ist das Maß ≤ 0, ist die Position ohne Kapitalzufuhr akzeptabel; ist es negativ, darf Kapital entnommen werden. Zur Vereinfachung sind die Zinsen null, es wird nicht abgezinst.
+- Translationsinvarianz, ϱ(L + l) = ϱ(L) + l, ist für diese Kapitaldeutung nötig. Fügt man einer Position mit positivem ϱ(L) genau diesen Betrag zu, sinkt der Verlust um denselben Betrag und das Maß der angepassten Position ist 0. Die Deutung von L als Verlust kehrt gegenüber Artzner und Koautoren (1999), wo L der künftige Wert ist, Vorzeichen um.
+- Ein nicht-subadditives Aufsichtsmaß gibt dem Institut einen Anreiz, sich rechtlich aufzuspalten, um das regulatorische Kapital zu senken. Ein nicht-subadditives Margin-Maß einer Börse gibt dem Anleger einen Anreiz, je Position ein eigenes Konto zu führen.
+- Ist das Maß subadditiv, lässt sich ein Kapitalbudget M auf Handelstische verteilen: Schranken mit Summe ≤ M sichern, dass der Gesamtverlust die Vorgabe einhält, sobald jeder Tisch seine Schranke einhält.
+- Die Leistung eines Handelstisches wird oft als Verhältnis von Gewinn zu Risikokapital gemessen. Wird dieses Kapital als VaR bestimmt, haben die Händler ähnliche Anreize wie unter der direkten Maximierung von erwartetem Gewinn minus β mal VaR. Solche Optimierungen sind in der Praxis häufig.
+- Risikobereinigte Performancemaße werden in der Industrie für Kapitalbudgetierung und Performancemessung genutzt. Einen Überblick der Praxis gibt Kapitel 14 von Crouhy, Galai und Mark (2001); die ökonomische Analyse von Risikomanagement und Kapitalbudgetierung von Instituten geben Froot und Stein (1998).
 
 ## Funktionsweise
 
@@ -42,6 +48,11 @@ aktualisiert: 2026-11-29
 
 ## Anwendung im Trading
 
+- Eine Hauptfunktion des Risikomanagements im Finanzsektor ist, das Kapital zu bestimmen, das ein Institut als Puffer gegen unerwartete künftige Verluste seines Portfolios halten muss, um eine an der Solvenz interessierte Aufsicht zu erfüllen.
+- Ein verwandtes Problem ist die Festsetzung angemessener Margin-Anforderungen für Anleger an einer organisierten Börse, typischerweise durch das Clearinghaus.
+- Als Steuerungsinstrument begrenzen Risikomaße, wie viel Risiko eine Einheit eingehen darf; Händler einer Bank unterliegen oft der Regel, dass der tägliche 95-Prozent-Value-at-Risk ihrer Position eine vorgegebene Schranke nicht überschreiten darf.
+- In der Kreditbepreisung dient der Mean-VaR dazu, das ökonomische Kapital als Puffer gegen unerwartete Verluste eines Kreditportfolios zu bestimmen.
+- Versicherungsprämien entschädigen den Versicherer dafür, das Risiko der versicherten Schäden zu tragen, und die Höhe dieser Entschädigung lässt sich als Maß für das Risiko dieser Schäden auffassen.
 
 ## Regeln und Kriterien
 
@@ -53,6 +64,12 @@ aktualisiert: 2026-11-29
 - Auf der Verlustseite sinkt das Limit im Beispiel von 5 Prozent auf 4 Prozent, wenn das Portfolio 2,5 Prozent im Minus ist, und auf 3,0 Prozent, wenn es auf das Jahr 5 Prozent im Minus ist.
 - Keine dieser Zahlen ist eine feste Regel, sondern ein Vorschlag. Wichtiger als das inkrementelle VaR nach oben sind die vorgegebenen Limits nach unten.
 - Jedes neue Jahr startet bei 0 Prozent Rendite, auch wenn das Vorjahr sehr stark war, damit die Positionen kleiner bleiben und Blow-up-Risiko vermieden wird.
+- Für Zwecke der Kapitaladäquanz ist ein hohes Konfidenzniveau des VaR geboten; ist die Verlustverteilung einmal geschätzt, lassen sich Quantile auf verschiedenen Konfidenzniveaus gleichzeitig leicht berechnen.
+- Faktor-Sensitivitätsmaße sind für Entscheidungen über die Kapitaladäquanz wenig nützlich und können zusammen mit anderen Maßen für Positionslimits dienen.
+- Der Gesamtspread eines Kredits, also die Differenz zwischen dem zu fordernden Kreditzins und dem Zins einer ähnlichen ausfallfreien Anleihe, setzt sich schematisch zusammen aus Verwaltungskosten, erwartetem Verlust und Risikoprämie.
+- In modernen Kreditpreissystemen entsteht die Risikoprämie, indem ein vom Management gesetzter Ziel- oder Hurdle-Zins auf das ökonomische Kapital angewendet wird, das als Puffer gegen Verluste aus dem Geschäft nötig ist; der Hurdle-Zins spiegelt die angestrebte Eigenkapitalrendite.
+- Das ökonomische Kapital des gesamten Kreditportfolios wird bestimmt, indem Value at Risk oder Expected Shortfall auf den Unexpected Loss angewendet wird; der erwartete Verlust wird dem Schuldner direkt belastet. Danach wird das gesamte Kapital auf die einzelnen Kredite verteilt.
+- In der Praxis wird diese Spread-Formel nicht durchgängig strikt angewendet; Wettbewerbsdruck anderer Kreditgeber und eine lange Geschäftsbeziehung zwischen Schuldner und Gläubiger bestimmen den Yield Spread mit.
 
 ## Risiken und Grenzen
 

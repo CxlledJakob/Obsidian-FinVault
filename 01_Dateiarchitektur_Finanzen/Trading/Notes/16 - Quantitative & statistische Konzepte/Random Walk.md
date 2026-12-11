@@ -261,6 +261,10 @@ aktualisiert: 2026-12-11
 - Neuere Theorie: Preisänderungen folgen keinem echten Random Walk mit Erwartungswert null, sondern einem Submartingal mit Erwartungswert größer als null.
 - Ein Martingal setzt die bedingte Erwartung der (n+1)-ten Beobachtung gleich der n-ten. Oft wird E(Pt gegeben It−1) gleich Pt−1 angenommen. Ein Submartingal hat E(Pt gegeben It−1) größer oder gleich Pt−1, und Aktienkurse werden allgemein so modelliert.
 - Ein Random Walk ist die sehr strenge Martingalform, die nicht nur den Mittelwert, sondern die gesamte Verteilung als unverändert annimmt. Die verfeinerte Theorie kann langfristige Preistrends und eine sehr bescheidene serielle Korrelation akzeptieren.
+- Sind finanzielle Logrenditen nicht iid, widerspricht das der verbreiteten Random-Walk-Hypothese für die zeitdiskrete Entwicklung der Logpreise oder Indexstände.
+- Sind die Logrenditen weder iid noch normal, widerspricht das der geometrischen Brownschen Bewegung für die zeitstetige Preisentwicklung, auf der die Black-Scholes-Merton-Preistheorie beruht.
+- Die Ljung-Box-Tests der 30 Dow-Jones-Titel 1993 bis 2000 liefern besonders für die Beträge der Tagesrenditen starke Evidenz gegen die iid-Hypothese und damit gegen diesen Random Walk der Logpreise.
+- Lo und MacKinlay (1999) behandeln die Random-Walk-Hypothese für Aktienrenditen und ihre Schwächen.
 
 ## Funktionsweise
 

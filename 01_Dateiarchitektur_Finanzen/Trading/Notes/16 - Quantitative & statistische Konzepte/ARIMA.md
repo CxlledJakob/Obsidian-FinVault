@@ -99,6 +99,13 @@ aktualisiert: 2026-12-11
 - Gleichung 5.1 schreibt das Modell so: (1 minus die Summe von i gleich 1 bis p von φi mal L hoch i) mal (1 minus L) hoch d mal Xt gleich μ plus (1 plus die Summe von i gleich 1 bis q von θi mal L hoch i) mal εt.
 - Xt ist die Zeitreihe, t eine ganze Zahl, L der Lag-Operator mit L hoch k mal Zt gleich Zt minus k, μ der Gesamtmittelwert, φi die Parameter der Autoregression, θi die des Moving Average und εt die Fehlerterme.
 - ARIMA und seine Abkömmlinge und Verwandten sind äußerst flexibel und geben starken Einblick in Zeitreihenphänomene. Sie sind stark darin, Trends und Saisonalität zu diagnostizieren und zu prognostizieren.
+- Die Reihe Yt heißt ARIMA(p, d, q), wenn die d-fach differenzierte Reihe Xt = ∇ hoch d von Yt ein ARMA(p, q) ist; der Differenzenoperator ist ∇Yt = Yt − Yt−1, und für d > 1 ist ∇ hoch d gleich ∇ hoch d−1 angewandt auf Yt − Yt−1.
+- Für d größer als 1 sind ARIMA-Prozesse nichtstationär; einmaliges oder mehrmaliges Differenzieren soll eine offensichtlich nichtstationäre Reihe in eine Reihe überführen, die sich plausibel durch einen stationären ARMA-Prozess beschreiben lässt.
+- Integrated meint hier einen nichtstationären Prozess, der durch Differenzieren stationär werden kann.
+- Modelliert man die täglichen Logrenditen einer Preisreihe St durch einen ARMA(p, q), dann folgt die logarithmierte Preisreihe ln St einem ARIMA(p, 1, q).
+- Die Box-Jenkins-Prognose verwendet angepasste ARMA- oder ARIMA-Modelle.
+- Exponentielles Glätten ist, obwohl oft als modellfrei angesehen, die natürliche Prognose über den bedingten Erwartungswert für ein nichtstationäres ARIMA(0, 1, 1).
+- Beim IGARCH(1, 1) erfüllt die quadrierte Reihe ∇X²t = α0 − (1 − α1) Vt−1 + Vt und erinnert an ein ARIMA(0, 1, 1); Vt ist aber weder weißes Rauschen noch eine Martingaldifferenz im Sinn der Definition, weil E(σ²t) unendlich und damit E|Vt| nicht definiert ist.
 
 ## Funktionsweise
 

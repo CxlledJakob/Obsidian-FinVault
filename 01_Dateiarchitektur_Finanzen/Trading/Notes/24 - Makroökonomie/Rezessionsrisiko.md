@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-11
 ---
 
 # Rezessionsrisiko
@@ -33,6 +33,14 @@ aktualisiert: 2026-11-29
 - 1987 und 2007 lag die Jahresveränderung der Rohstoffpreise über dem mittleren Bereich. Darauf folgten inflatorische Drücke und in beiden Fällen deutliche Marktverkäufe, Abbildung 8.12.
 - Eine Inversion weiter außen auf der Zinskurve bedeutet typischerweise, dass der Markt Ausfallrisiko einpreist. Liegt sie näher am kurzen Ende und ist sie weniger steil, sind eher Zinssenkungen wahrscheinlich. Diese Lage ist ein übliches Maß, um Rezessionen vorherzusagen.
 - An der portugiesischen Kurve lag die Fünfjahresrendite um mehrere Prozentpunkte höher, die Kurve war also invertiert. Weitere europäische Inversionen derselben Zeit zeigten Griechenland (PXGR), Spanien (PXSP), Italien (PXIT) und Belgien (PXBE).
+- Frye (2000) findet an Moody’s-Recovery-Daten gerateter Unternehmensanleihen, dass die Recovery Rates in wirtschaftlichen Rezessionen deutlich unter dem Durchschnitt liegen.
+- In einem schweren Abschwung könnten die Recoveries 20 bis 25 Prozentpunkte unter dem Normaljahr liegen. Das könnte den Loss Given Default nahezu verdoppeln und das ökonomische Kapital ähnlich erhöhen.
+- Dieses systematische Recovery-Risiko fehlt in Kreditrisikomodellen der ersten Generation. Diese Modelle können das von Banken benötigte Kapital deshalb deutlich unterschätzen.
+- Unabhängigkeit der jährlichen Mischungsvariablen kann wegen der Konjunkturzyklen unrealistisch sein.
+- Konjunktureffekte lassen sich durch Kovariaten wie Änderungen des BIP oder den Chicago Fed National Activity Index erfassen oder durch eine seriell abhängige Struktur der systematischen Faktoren.
+- Der jährliche zufällige Effekt wird als Zustand der Wirtschaft in dieser Periode beschrieben, alternativ als systematisches Risiko.
+- Nickell, Perraudin und Varotto (2000) finden mit einem geordneten Probit-Modell ohne zufällige Effekte zeitliche Variation der Ausfallraten, die makroökonomischen Faktoren zuzuschreiben ist. Eine ähnliche Aussage steht bei Bangia et al. (2002).
+- Crowder, Davis und Giampieri (2005) nutzen eine verborgene Markov-Struktur mit zwei Zuständen, um Phasen hohen und niedrigen Ausfallrisikos abzubilden. Siehe auch Gagliardini und Gourieroux (2005).
 
 ## Funktionsweise
 

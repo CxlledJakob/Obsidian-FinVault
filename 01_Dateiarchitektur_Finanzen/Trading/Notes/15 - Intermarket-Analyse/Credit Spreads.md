@@ -23,6 +23,8 @@ aktualisiert: 2026-12-11
 - Beim Aaa-Rating gilt es als höchst unwahrscheinlich, dass drastische Änderungen eintreten, die die grundsätzlich starke Stellung dieser Papiere aushöhlen, auch wenn sich schützende Elemente immer ändern können.
 - Baa-Anleihen gelten als mittelgradige Verpflichtungen. Sie sind weder hoch geschützt noch schlecht besichert. Zinszahlungen und die Sicherheit des Kapitals erscheinen für die Gegenwart ausreichend, doch bestimmte Schutzelemente können fehlen.
 - Baa-Papiere können über eine lange Zeit unzuverlässig sein. Ihnen fehlen herausragende Anlageeigenschaften, und sie sind deshalb zugleich für Spekulanten attraktiv.
+- Der Kreditspread ci(t, T) der Gesellschaft i zur Fälligkeit T ist der Aufschlag auf die Rendite y(t, T) einer ausfallfreien Nullkuponanleihe, mit dem der Cashflow eines riskanten Kredits diskontiert wird.
+- Der Credit Spread c(t, T) misst den Unterschied der stetig verzinsten Rendite bis zur Fälligkeit zwischen einer ausfallfreien Nullkuponanleihe p0(t, T) und einer ausfallbaren Nullkuponanleihe p1(t, T).
 
 ## Kernaussagen
 
@@ -142,6 +144,38 @@ aktualisiert: 2026-12-11
 - Johnson-&-Johnson-Stammaktien sind etwas riskanter als die eigenen AAA-Anleihen, ein Rating, das nur noch mit Microsoft geteilt wird. Exxon Mobil war jahrzehntelang das ikonische AAA-Unternehmen der USA und wurde 2016 von Standard & Poor’s auf AA+ herabgestuft, wegen niedriger Energiepreise und höherer Schuldenlast.
 - Für New York City, Atlanta und Houston werden Schuld zu steuerlichem Immobilienwert, Pro-Kopf-Schuld und Schuldendienst in Prozent des Haushalts mit 14 und 5.000 und 10, mit 11 und 4.500 und 8 sowie mit 9 und 3.500 und 6 angegeben; Atlanta rentiert 6,45 Prozent bis zur Endfälligkeit, Houston 5,45 Prozent.
 - Die angegebene Renditeformel für die Kommunalrendite lautet Yield = i + (0,100)(D) + (0,0003)(P) + (0,250)(B), mit i als reinem Zinssatz, D als Schuld in Prozent der steuerlichen Immobilien, P als Pro-Kopf-Schuld und B als Schuld in Prozent des Haushalts; i wird mit 0,02 Prozent als steuerbereinigter Äquivalenzrendite steuerpflichtiger kurzfristiger Staatspapiere angesetzt.
+- Ein Kreditportfolio unterliegt vor allem dem Ausfallrisiko, dem Zinsrisiko, also einem geringeren Barwert künftiger Cashflows bei steigenden Zinsen, und dem Risiko von Verlusten durch steigende Kreditspreads.
+- Definiert ist c(t, T) = −1/(T − t) mal (ln p1(t, T) − ln p0(t, T)), also −1/(T − t) ln(p1(t, T)/p0(t, T)).
+- Im Merton-Modell ist p1(t, T) = Bt/B, und der Spread lautet c(t, T) = −1/(T − t) ln[Φ(dt,2) + (Vt/(B p0(t, T))) Φ(−dt,1)].
+- Bei fester Restlaufzeit hängt c(t, T) nur von der Asset-Volatilität σV und vom Leverage d = B p0(t, T)/Vt ab, dem Verhältnis des Barwerts der Schuld zum Vermögenswert.
+- Der Credit Spread steigt in σV, weil der Preis des europäischen Puts auf den Vermögenswert in der Volatilität steigt; das folgt aus Gleichung (8.8).
+- Für eine Restlaufzeit von weniger als ungefähr drei Monaten ist der vom Merton-Modell implizierte Credit Spread im Wesentlichen null. Das stimmt mit den meisten empirischen Studien zu Spreads von Unternehmensanleihen nicht überein.
+- Reduced-Form-Modelle erzeugen ein vernünftigeres Verhalten der kurzfristigen Credit Spreads; das wird in Abschnitt 9.4.4 gezeigt.
+- Die unrealistisch niedrigen Spreads für kleine Restlaufzeiten τ = T − t haben Erweiterungen des Merton-Modells ausgelöst: Sprünge im Firmenwert bei Zhou (2001), zeitvariable Ausfallschwellen bei Hull und White (2001), stochastische Volatilität mit zeitabhängiger Dynamik bei Overbeck und Schmidt (2003) sowie unvollständige Information über Firmenwert oder Ausfallschwelle bei Duffie und Lando (2001) und Giesecke (2005).
+- Credit Default Swaps sind das Arbeitspferd der Kreditderivate; nach Patel (2002) lag ihr Marktanteil am Kreditderivatemarkt 2002 bei etwa 67 Prozent.
+- Der CDS-Spread ist die als annualisierter Prozentsatz des Nominals des Referenzwerts quotierte Prämie; es gibt keine Anfangszahlung, die Prämie wird typischerweise viertel- oder halbjährlich gezahlt und endet mit dem Ausfall der Referenzeinheit.
+- Im Zwei-Zustands-Modell mit Recovery 60 Prozent ist der Kreditspread c(0, 1) = −ln((1 − q̄) · 1 + q̄ · 0,6) = −ln(1 − q̄ · 0,4) ≈ q̄ · 0,4, also näherungsweise das Produkt aus risikoneutraler Ausfallwahrscheinlichkeit und prozentualem Loss Given Default.
+- Analoge Beziehungen gelten in allgemeineren Reduced-Form-Modellen, sodass Spread-Daten von Unternehmensanleihen zur Schätzung risikoneutraler Ausfallwahrscheinlichkeiten dienen können.
+- In Reduced-Form-Kreditrisikomodellen hängen Martingal-Ausfallintensitäten und Kreditspreads ausfallbarer Anleihen eng zusammen.
+- Die Profitabilität von CDS ist kaum von Steuerfragen betroffen, anders als die von Unternehmensanleihen; weil der Markt für CDS auf größere Unternehmen zudem recht liquide ist, werden Modelle für portfoliobezogene Kreditderivate üblicherweise an quotierte CDS-Spreads kalibriert.
+- Schwanken der ausfallfreie Zins und die risikoneutrale Hazard Rate nicht zu stark, gilt näherungsweise γ^Q ≈ fairer CDS-Spread geteilt durch den als deterministisch angenommenen prozentualen Loss Given Default; bei doppelt stochastischer Ausfallzeit liegt diese Hazard Rate zudem nahe der bedingten risikoneutralen einjährigen Ausfallwahrscheinlichkeit.
+- Bei flacher Spread-Kurve, konstantem risikofreiem Zins, gleichmäßigen Zahlungsabständen und viertel- oder halbjährlichen Prämien ist eine gute und in der Praxis häufig genutzte Näherung der impliziten konstanten risikoneutralen Hazard Rate ebenfalls der faire Swap-Spread geteilt durch den prozentualen Loss Given Default.
+- Der laufzeitabhängige Kreditspread ist c(t, T) = −1/(T − t) mal (ln p1(t, T) − ln p0(t, T)); der instantane Spread ist der Grenzwert für T gegen t.
+- Unter Recovery of Market Value, Recovery of Face Value und Recovery of Treasury ist der instantane Kreditspread bei bereits überlebter Zeit t gleich dem Produkt aus prozentualem Loss Given Default und Hazard Rate; für positive Restlaufzeit unterscheiden sich die Spreads der drei Recovery-Modelle.
+- Für extreme Parameter, lange Laufzeiten und hohen risikofreien Zins, kann Recovery of Face Value zu negativen Kreditspreads führen.
+- Bei einem CDS mit nur einer quotierten Laufzeit und konstanter risikoneutraler Hazard Rate gibt es genau eine implizite Hazard Rate, weil der Wert der Prämienzahlungen in der Hazard Rate fällt und der Wert der Ausfallzahlungen steigt.
+- Spreads mehrerer CDS auf dieselbe Referenzeinheit mit verschiedenen Laufzeiten lassen sich mit einer zeitunabhängigen Hazard Rate im Allgemeinen nicht treffen; üblich sind stückweise konstante oder stückweise lineare Hazard-Funktionen, außer im genannten flachen Sonderfall.
+- Die Annahme einer konstanten risikoneutralen Hazard Rate lässt sich nicht an historischen Ausfallmustern prüfen: Unter dem historischen Maß können die Intensitäten zeitabhängig und unter einem risikoneutralen Maß konstant sein, und umgekehrt.
+- Bei doppelt stochastischer Ausfallzeit mit Hazard Rate gleich dem Faktorprozess strebt der Kreditspread für schwindende Restlaufzeit gegen das Produkt aus Loss Given Default und aktuellem Faktorwert und bleibt positiv; in Firmenwertmodellen ist der instantane Kreditspread typischerweise null.
+- Ausfallansteckung bedeutet, dass die bedingte Ausfallwahrscheinlichkeit einer noch nicht ausgefallenen Firma bei der Nachricht vom Ausfall einer anderen Firma üblicherweise nach oben springt und der Kreditspread ihrer Anleihen steigt; mathematisch springt die Martingal-Ausfallintensität zu den Ausfallzeiten der anderen Firmen.
+- Nicht jeder Ausfall eines großen Unternehmens ändert die Kreditspreads der übrigen Firmen, sodass bedingte Unabhängigkeit oft realistisch ist.
+- Hohes σ der Diffusion in der Hazard Rate erzeugt sehr volatile tägliche Schwankungen der Kreditspreads, die dem Verhalten realer Anleihepreise widersprechen können.
+- Der Credit Spread einer Nullkuponanleihe der Firma i mit Laufzeit T und Recovery null ist ci(t, T) = −1/(T − t) mal dem Logarithmus von Q(τi > T gegeben Ht), unter dem risikoneutralen Maß Q und der Ausfallhistorie Ht.
+- Der momentane Credit Spread, der Grenzwert von ci(t, T) für T gegen t, ist gleich der Martingal-Ausfallintensität λt,i dieser Zero-Recovery-Anleihe unter dem äquivalenten Martingalmaß.
+- Der Preis der Anleihe zur Zeit t vor dem eigenen Ausfall ist p1,i(t, T) = exp(−∫ von t bis T von r(s) ds) mal Q(τi > T gegeben Ht), bei deterministischem risikolosem Kurzfristzins r(t) ≥ 0.
+- Für t > 0 verwendet dieser Preis die Überlebenswahrscheinlichkeit gegeben die Ausfallhistorie aller Schuldner. Im Ein-Firmen-Modell wird nur auf die eigene Bedingung τi > t bedingt; die beiden bedingten Überlebenswahrscheinlichkeiten unterscheiden sich für t > 0 im Allgemeinen.
+- Zur Zeit t = 0 werden die marginalen risikoneutralen Hazardraten an eine gegebene Zinsstruktur von Credit Spreads aus ausfallgefährdeten Anleihen oder an CDS-Spreads kalibriert.
+- Deterministische Zinsen sind in der Bewertung von Portfolio-Kreditderivaten üblich, weil der Preiseinfluss stochastischer Zinsen gering ist gegenüber dem Einfluss der Annahmen über die Ausfallabhängigkeit.
 
 ## Funktionsweise
 
@@ -157,9 +191,13 @@ aktualisiert: 2026-12-11
 - Wandelrechte und andere Sonderrechte verändern den Preis und damit den geschätzten Zins. Unternehmensanleihen sind oft illiquide, ihre Zinssätze müssen nicht den aktuellen Marktsätzen entsprechen.
 - Werden Kasse und Schuld saldiert, trägt das operative Geschäft einen höheren Fremdkapitalkostensatz als den ausgewiesenen Satz der Firma, weil die Gläubiger die Kasse schon in den heutigen Satz eingepreist haben.
 - Im Beispiel mit 400 Millionen Dollar Bruttoschuld, 200 Millionen Dollar Kasse, 7 Prozent Fremdkapitalkosten und 5 Prozent risikofrei steigt der passende Satz auf die Nettoschuld auf 9 Prozent: (0,07 mal 400 minus 0,05 mal 200) geteilt durch (400 minus 200).
+- Der Wert eines solchen Kredits zur Zeit t ist die Exponentialfunktion von minus (T minus t) mal (y(t, T) plus ci(t, T)), multipliziert mit dem Exposure ei.
+- Kreditspreads werden oft aus den Preisen gehandelter Unternehmensanleihen von Gesellschaften ähnlicher Kreditqualität bestimmt; alternativ dient ein formales Preismodell, das etwa den Marktwert der Aktie der Gegenpartei als Haupteingabe nutzt.
+- Im stilisierten Kreditportfolio sind die Risikofaktoren die Ausfallindikatoren der Gegenparteien, die ausfallfreie Rendite y(t, T) und der Kreditspread c(t, T).
 
 ## Voraussetzungen
 
+- Im Beispiel werden alle Kredite am selben Termin T zurückgezahlt, es gibt keine Zahlungen vor T, die Verwertungsquote ist null, und Schwankungen der Kreditqualität werden ignoriert, sodass ci(t, T) für alle i gleich c(t, T) ist.
 
 ## Anwendung im Trading
 
@@ -195,11 +233,27 @@ aktualisiert: 2026-12-11
 - Die Ale Corp. begab einen Fünfjahres-Schuldschein zu 6 Prozent mit jährlichen Zinsen: Wahrscheinlichkeit 0,8 für planmäßige Zahlung und 6 Prozent Rendite, 0,1 dafür, dass die Zinsen der Jahre drei und vier ausfallen und am Ende des Jahres fünf nachgezahlt werden, Rendite etwa 5,8 Prozent, und 0,1 dafür, dass die Firma im Jahr fünf in die Insolvenz geht und der Halter am Ende des Jahres sieben insgesamt 1.000 Dollar Liquidation erhält, Rendite etwa 1,8 Prozent.
 - Die erwartete Rendite des Ale-Schuldscheins ist r = (0,8)(0,06) + (0,1)(0,058) + (0,1)(0,018) = 5,56 Prozent, bei einer Nominalrendite von 6 Prozent.
 - High Flyer Airlines, Rating Ba bei Moody’s und BB bei S&P, hat auf den prognostizierten Gewinn nur eine Cumulative-Deduction-Zinsdeckung von 2,4-fach im nächsten Jahr und 2,7-fach in den beiden folgenden; die geschätzten Ausfallrenditen bis zum Jahr drei sind minus 28,4 Prozent mit Wahrscheinlichkeit 0,03, minus 22,8 Prozent mit 0,05 und minus 17,0 Prozent mit 0,08.
+- Abbildung 8.2 zeigt den Credit Spread in Prozent gegen die Firmenvolatilität und gegen die Restlaufzeit bei festem Leverage d = 0,6; in Teil (a) ist die Restlaufzeit 2 Jahre, in Teil (b) ist σV = 0,25.
+- Im statischen Beispiel sind Recovery 60 Prozent, reale Ausfallwahrscheinlichkeit 1 Prozent, risikofreier einfacher Zins 5 Prozent, Anleihepreis 0,941 und Preis der ausfallfreien Anleihe (1,05) hoch −1 = 0,952; die eindeutig bestimmte risikoneutrale Ausfallwahrscheinlichkeit beträgt 3 Prozent und liegt über der physischen.
+- Zinsen auf Unternehmensanleihen werden oft höher besteuert als Zinsen auf Treasury-Anleihen, und Liquidität wirkt zusätzlich; beide Faktoren senken den Preis von Unternehmensanleihen relativ zu Treasuries.
+- Berndt et al. (2004) schätzen an mehr als 18.000 CDS-EDF-Beobachtungen von September 2000 bis August 2003 aus nordamerikanischem Öl und Gas, Gesundheitswesen sowie Rundfunk und Unterhaltung die Beziehung fairer Swap-Spread = 52,26 + 1,627 mal fünfjährige EDF, beide in Basispunkten; ein Basispunkt ist 0,01 Prozent.
+- Unter dieser Geraden steigt der faire Swap-Spread um etwa 16 Basispunkte je 10 Basispunkte Anstieg der fünfjährigen EDF; ohne den Achsenabschnitt ist das Verhältnis Spread zu EDF etwa 1,6.
+- Bei risikoneutralem Loss Given Default 0,75, von den Autoren als sehr konservativ und hoch bezeichnet, und über die Zeit relativ stabilen Intensitäten folgt ein Verhältnis risikoneutraler zu physischer Intensität von etwa 2,13; bei Loss Given Default 0,5 steigt das Verhältnis der Ausfallwahrscheinlichkeiten auf etwa 3,2.
+- Die fünfjährige EDF einer Firma mit börsengehandelter Aktie ist eine annualisierte Schätzung der physischen fünfjährigen Ausfallwahrscheinlichkeit.
+- Der Achsenabschnitt von 52,26 Basispunkten ist unplausibel, weil er selbst bei historischer Ausfallwahrscheinlichkeit nahe null einen Swap-Spread in der Größenordnung von 50 Basispunkten impliziert; das Verhältnis Spread zu EDF variiert zudem über Branchen, was unterschiedliche Recovery Rates spiegelt, und über die Zeit, und es ist bei hochwertigen Firmen mit niedrigem EDF höher als bei Firmen niedriger Qualität.
+- Im Duffie-Gârleanu-Modell mit Startwert etwa 0,0533, deterministischem risikofreiem Zins 6 Prozent und Loss Given Default 0,5 werden die Spreads von Unternehmens-Nullkuponanleihen unter Zero Recovery, Recovery of Market Value, Recovery of Face Value und Recovery of Treasury gezeichnet.
+- Im selben Modell mit halbjährlichen Prämien liegt der faire CDS-Spread bei kleiner Restlaufzeit ungefähr bei δ mal Ψ0, also etwa 2,7 Prozent, sowohl mit als auch ohne aufgelaufene Prämienzahlungen.
+- Im Herbst 2001 führte die Nachricht, Enron habe illegale Bilanzpraktiken genutzt, zu steigenden Kreditspreads vieler anderer Unternehmen, weil Anleiheinvestoren das Vertrauen in deren Abschlüsse verloren.
+- Collin-Dufresne, Goldstein und Helwege (2003) finden, dass die Rendite großer Unternehmensanleiheindizes in Monaten mit einer deutlichen Spreadausweitung von über 200 Basispunkten bei einer oder mehreren großen Firmen selbst nach Kontrolle anderer makroökonomischer Einflüsse signifikant niedriger ist als in anderen Monaten.
+- Yu (2005b) nennt für ein Portfolio hochwertiger Kredite als Größenordnung a0 ungefähr 1 Prozent und a1 ungefähr 0,1 Prozent. Simulationsstudien deuten darauf, dass das Modell bestimmte Merkmale der Credit Spreads am Markt für europäische Telekomanleihen erklären kann.
+- Am Markt synthetischer CDOs wird der Tranchenpreis als implizite Asset-Korrelation quotiert, nachdem die marginalen Überlebenswahrscheinlichkeiten an die CDS-Spreads des Asset-Pools kalibriert wurden.
 
 ## Unterschiedliche Quellenpositionen
 
 - Der Text führt den Lehman-Zusammenbruch darauf zurück, dass ein Großteil des Fiaskos vom US-Finanzministerium betrieben wurde, und hält es für ironisch, dass S&P den Preis für das Handeln der US-Regierung zahlt: Ein Autor ging am Freitag mit A-bewerteten Lehman-Anleihen zu Bett und fand die Insolvenz über das Wochenende vor.
 - Zunächst wurde nur S&P verfolgt, bis politischer Druck auch eine Klage gegen Moody’s brachte; das folgte auf S&Ps Herabstufung der USA von AAA, während Moody’s und Fitch die US-Schuld trotz der Schuldenexplosion 2008 bis 2014 nicht herabstuften, und ein US-Finanzminister sagte, S&P werde den Tag bereuen, an dem es den USA das AAA entzog.
+- Die empirische Forschung, darunter Fons (1994), Bohn (2000), Driessen (2005), Huang und Huang (2003) sowie Berndt et al. (2004), zeigt, dass physische und risikoneutrale Ausfallwahrscheinlichkeiten erheblich auseinanderfallen können und auseinandergehalten werden müssen.
+- Der Fließtext führt negative Kreditspreads bei großer Restlaufzeit auf Recovery of Face Value zurück: Die feste Zahlung 1 − δ sofort bei Ausfall kann, wenn der ausfallfreie Zins relativ groß ist, weniger wert sein als ein über die gesamte Laufzeit bis T abgezinster Anspruch derselben Wahrscheinlichkeit, selbst bei positivem δ. Die Bildunterschrift der zugehörigen Abbildung schreibt negative Spreads bei großer Restlaufzeit dem Recovery-of-Treasury-Modell zu.
 
 ## Eigene Erkenntnisse
 

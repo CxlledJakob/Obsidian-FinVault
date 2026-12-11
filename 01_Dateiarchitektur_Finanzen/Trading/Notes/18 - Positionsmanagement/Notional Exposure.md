@@ -20,6 +20,7 @@ aktualisiert: 2026-12-11
 
 - Ein Forward tauscht Geld gegen Ware erst zu einem späteren Termin. Bei Geschäftsabschluss fließt kein Geld, ein Barwert ist damit nicht verbunden. Der Kontrakt hat aber einen Notional Value oder Nominalwert.
 - Der Notional Value eines Aktienindex-Futures ist der Indexstand mal dem Index-Multiplikator, den die Börse dem Kontrakt zuweist. Die Aktienmenge zur Nachbildung richtet sich nach diesem Betrag.
+- Im Nominalwert-Ansatz, dem ältesten Verfahren zur Quantifizierung des Risikos eines Portfolios, ist das Risiko die Summe der Nominalwerte der einzelnen Wertpapiere, wobei jeder Nominalwert mit einem Faktor für die Risikoeinschätzung der breiten Assetklasse gewichtet sein kann.
 
 ## Kernaussagen
 
@@ -67,18 +68,25 @@ aktualisiert: 2026-12-11
 ## Anwendung im Trading
 
 - Die Margin richtet sich nach dem Risiko für die Börse und hängt vom Nominalwert sowie von möglichen Preisschwankungen über die Laufzeit ab. Bei 75.000 Dollar Nominalwert kann die Börse 3.000 Dollar verlangen, die Käufer und Verkäufer sofort hinterlegen.
+- Varianten dieses Ansatzes sind weiterhin im standardisierten Ansatz der Baseler Regeln in Gebrauch, etwa beim operationellen Risiko.
 
 ## Regeln und Kriterien
 
 
 ## Risiken und Grenzen
 
+- Der Vorteil ist die scheinbare Einfachheit; ökonomisch ist der Ansatz aus mehreren Gründen fehlerhaft.
+- Er unterscheidet nicht zwischen Long- und Short-Positionen und kennt kein Netting: eine durch ein gegenläufiges Devisentermingeschäft abgesicherte Fremdwährungsposition zählt als das Doppelte des Risikos der ungesicherten Position.
+- Er bildet keinen Diversifikationsnutzen ab; Kredite an m mehr oder weniger unabhängig ausfallende Gesellschaften erscheinen genauso riskant, als wäre der gesamte Betrag an eine Gesellschaft verliehen.
+- Bei Derivateportfolios versagt er, weil der Nominalbetrag des Underlyings und der ökonomische Wert der Derivateposition weit auseinanderliegen können.
 
 ## Beispiele
 
 - Kauft jemand realisierte Volatilität bei 20 Prozent mit 1.000 Dollar je Volatilitätspunkt und beträgt die realisierte Volatilität 23,75 Prozent, ist der Gewinn 1.000 mal (23,75 minus 20,00) gleich 3.750 Dollar. Beträgt sie 18,60 Prozent, ist der Verlust 1.000 mal (18,60 minus 20,00) gleich 1.400 Dollar.
 - Bei 250 Dollar je Varianzpunkt und Kaufpreis 20 ist der Verlust bei 19 Prozent realisierter Volatilität 250 mal (361 minus 400) gleich 9.750 Dollar. Bei 23 Prozent ist der Gewinn 250 mal (529 minus 400) gleich 32.250 Dollar. Bei 50 Prozent ist der Gewinn 250 mal (2.500 minus 400) gleich 525.000 Dollar, der Verkäufer verliert denselben Betrag.
 - Ein Volatilitäts-Cap von 40, Varianz 1.600, begrenzt Gewinn und Risiko in diesem Beispiel auf 250 mal (1.600 minus 400) gleich 300.000 Dollar.
+- Ein Devisentermingeschäft ist die Vereinbarung, einen vorab festgelegten Betrag ausländischer Währung zu einem künftigen Zeitpunkt zu einem vorab festgelegten Kurs zu kaufen oder zu verkaufen.
+- Der Nennwert einer ausfallfreien Nullkuponanleihe wird auf eins normiert.
 
 ## Unterschiedliche Quellenpositionen
 

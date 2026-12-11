@@ -89,6 +89,13 @@ aktualisiert: 2026-12-11
 - Die Verengung am Hoch wird entweder damit erklärt, dass das gute Geschäft die marginale Firma erreicht und die Zinszahlung sicherer macht, oder damit, dass euphorische Anleger alles kaufen; die Weitung im Tief folgt aus den entgegengesetzten Gründen.
 - Die gesamtwirtschaftliche Aktivität hat einen deutlichen Einfluss auf zyklische Aktien, und ihre Bewertung hängt von einer zutreffenden Prognose des Konjunkturzyklus ab.
 - Typische zyklische Aktien, deren Bewertung am Konjunkturzyklus hängt, sind die meisten Stahl-, Luftfahrt-, Automobil-, Eisenbahn- und Investitionsgüterwerte.
+- Empirische Ausfallraten schwanken mit der Wirtschaft: sie sind in Rezessionen hoch und in Expansionsphasen niedrig.
+- Ein erheblicher Teil dieser zeitlichen Variation lässt sich durch Schwankungen der BIP-Wachstumsraten erklären, mit steigenden Ausfallraten in Rezessionen und fallenden in der Erholung.
+- Die von Standard & Poor’s oder Moody’s geschätzten Übergangsraten sind historische Durchschnitte über längere Zeiträume, die mehrere Konjunkturzyklen umfassen.
+- Ratingagenturen setzen das Rating auf die durchschnittliche Kreditqualität durch den Konjunkturzyklus. Die Ausfallwahrscheinlichkeiten des Migrationsansatzes schätzen deshalb die durchschnittliche Ausfallwahrscheinlichkeit, unabhängig vom aktuellen wirtschaftlichen Umfeld.
+- Für Point-in-Time-Schätzungen, die das aktuelle makroökonomische Umfeld abbilden, etwa bei der Bepreisung eines kurzfristigen Kredits, sind Anpassungen dieser langfristigen Durchschnitte nötig. Aktienkurse können dafür wie im KMV-Ansatz als zusätzliche Information dienen.
+- Die Expected Default Frequency von KMV bildet das aktuelle makroökonomische Umfeld ab. Die Distance to Default steigt in Expansionsphasen, im Wesentlichen wegen höherer Aktienkurse, und fällt in Rezessionen.
+- Die historischen Übergangswahrscheinlichkeiten von Moody’s und Standard & Poor’s reagieren relativ unempfindlich auf das aktuelle makroökonomische Umfeld. Die EDFs von KMV können deshalb über kurze Horizonte die besseren Prädiktoren der Ausfallwahrscheinlichkeit sein.
 
 ## Funktionsweise
 

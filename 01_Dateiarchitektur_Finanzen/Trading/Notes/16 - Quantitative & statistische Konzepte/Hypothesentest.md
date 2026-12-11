@@ -326,6 +326,49 @@ aktualisiert: 2026-12-11
 - Ein Test der Markteffizienz ist immer ein gemeinsamer Test der Markteffizienz und des Modells der erwarteten Rendite.
 - Evidenz für Überschussrenditen kann bedeuten, dass die Märkte ineffizient sind, dass das Modell der erwarteten Rendite falsch ist, oder beides.
 - Sind die Schlüsse unempfindlich gegenüber verschiedenen Modellspezifikationen, werden die Ergebnisse eher von echten Ineffizienzen getrieben als nur von Fehlspezifikation.
+- Der Test auf elliptische Symmetrie prüft, ob eine Stichprobe identisch verteilter Datenvektoren einer elliptischen Verteilung Ed(µ, Σ, ψ) für irgendwelche µ, Σ und einen Generator ψ folgt; µ und Σ werden geschätzt und der Schätzfehler in den anschließenden Verfahren ignoriert.
+- Mit Yi = Σ̂ hoch −1/2 mal (Xi − µ̂) wird elliptische Symmetrie auf sphärische Symmetrie der Yi zurückgeführt.
+- Im bivariaten Fall prüft man die Gleichverteilung der auf [0, 1] gebrachten Winkel Ui = Θi/(2π) etwa mit einem Chi-Quadrat-Anpassungstest oder einem Kolmogorov-Smirnov-Test und die Unabhängigkeit der Paare (Ri, Ui) mit Spearmans Rangkorrelation; serielle Abhängigkeit wird dabei vernachlässigt.
+- Für 2000 simulierte bivariate t-Daten mit vier Freiheitsgraden sind die p-Werte von Chi-Quadrat-Test, Kolmogorov-Smirnov-Test und Spearman-Test 0,99, 0,90 und 0,10; für 2000 tägliche Logrenditen von Intel und Microsoft sind sie 0,08, 0,12 und 0,19, also ohne starken Widerspruch zur elliptischen Hypothese.
+- Simulierte Daten aus leicht schiefen Mitgliedern der verallgemeinerten hyperbolischen Familie bestehen diese Tests oft nicht.
+- Lemma 3.32: Eine Statistik T mit T(aY) = T(Y) fast sicher für jedes a > 0 hat für jeden sphärischen Vektor dieselbe Verteilung.
+- Für standardnormales und damit für jedes sphärische Y ist die Statistik T1 t-verteilt mit d − 1 Freiheitsgraden und T2 beta-verteilt mit Parametern k/2 und (d − k)/2; Li, Fang und Zhu (1997) wählen k ungefähr gleich d − k.
+- Die QQplots der Beta-Statistik mit d = 10 und k = 5 sind für tägliche und wöchentliche Renditen von zehn Dow-Jones-Titeln gekrümmt und sprechen gegen elliptische Symmetrie; 2000 simulierte Beobachtungen aus einer zehndimensionalen t-Verteilung mit vier Freiheitsgraden dienen als Vergleich.
+- Die explorative Prüfung stabiler Korrelationen außerhalb wachsender Ellipsen erlaubt keinen formalen Schluss.
+- Unter striktem weißem Rauschen ist die Ljung-Box-Statistik QLB = n(n + 2) mal der Summe ρ̂(j)²/(n − j) asymptotisch chi-quadrat-verteilt mit h Freiheitsgraden; sie wird der Box-Pierce-Statistik vorgezogen, deren Chi-Quadrat-Näherung in kleineren Stichproben schlechter sein kann.
+- Liegen mehr als 5 Prozent der Stichprobenautokorrelationen außerhalb von (−1,96/√n, 1,96/√n), gilt das als Evidenz gegen die Null, die Daten seien striktes weißes Rauschen.
+- Der Jarque-Bera-Test, gestützt auf die empirische Schiefe und Kurtosis, verwirft die Normalhypothese für tägliche und längere Finanzrenditen klar.
+- Portmanteau-Tests und Korrelogramme sollen zusätzlich auf die Beträge angewandt werden; die Quadrate sind nur dann striktes weißes Rauschen, wenn das vierte Moment endlich ist, und tägliche Logrenditen deuten oft auf ein unendliches viertes Moment.
+- Für 20 von 30 Dow-Jones-Titeln 1993 bis 2000 wird die iid-Null bei nicht überlappenden Monatsrenditen auf dem 5-Prozent-Niveau im Ljung-Box-Test weder für die Rohrenditen noch für die Beträge verworfen; bei Tagesrenditen sprechen besonders die Tests auf den Beträgen stark gegen iid.
+- Wechselnde Korrelation lässt sich nicht dadurch belegen, dass man Korrelationen zweier Tagesreihen in Monatsstichproben berechnet und starke Schwankungen beobachtet; der Schätzfehler kleiner Stichproben ist erheblich, besonders bei schweren Rändern wie einer multivariaten t-Verteilung statt einer Gauß-Verteilung. Belastbar ist nur der Vergleich ausdrücklich angepasster Modelle.
+- Die absoluten Microsoft-Tageslogrenditen 1997 bis 2000 scheitern am Ljung-Box-Test auf den ersten zehn geschätzten Korrelationen zum 5-Prozent-Niveau; die Rohrenditen zeigen keine serielle Korrelation.
+- Die standardisierten Residuen des GARCH(1, 1) mit Hebelterm bestehen die Ljung-Box-Tests, sowohl in den Rohresiduen als auch in den Beträgen, und die Korrelogramme zeigen keine serielle Korrelation.
+- Nach bestandener Hypothese strikten weißen Rauschens für die standardisierten Residuen wird die im Maximum-Likelihood-Fit verwendete Verteilung mit QQplots und Anpassungstests für die Normalverteilung oder die skalierte t-Verteilung geprüft.
+- Wirken die GARCH-Dynamik passend beschrieben, die gaußsche Annahme aber zweifelhaft, werden die Standardfehler der Parameterschätzungen aus der Sandwich-Kovarianz der Quasi-Maximum-Likelihood gebildet.
+- Die Zahl der VaR-Verletzungen über m Zeitpunkte ist unter korrekter bedingter Quantilschätzung binomialverteilt mit Parametern m und 1−α. Ein zweiseitiger Binomialtest prüft das; Abweichungen deuten auf systematische Unter- oder Überschätzung des VaR.
+- Der Runs-Test nach David (1947) prüft die Unabhängigkeit der Verletzungsindikatoren über die Zahl der Läufe aufeinanderfolgender Nullen oder Einsen. Lehmann (1986) zeigt, dass der Test gleichmäßig trennscharf gegen Markov-Alternativen ist.
+- Christoffersen, Diebold und Schuermann (1998) schlagen zusätzlich einen Zufälligkeitstest über den nichttrivialen Eigenwert der Übergangsmatrix einer Markovkette für die Verletzungsindikatoren vor.
+- Für den Expected Shortfall prüft ein Bootstrap-Test ohne Verteilungsannahme, ob die von null verschiedenen Verletzungsresiduen den Mittelwert null haben.
+- Die Wahrscheinlichkeitstransformation der realisierten Verluste mit der geschätzten bedingten Verlustverteilung soll iid uniform sein. Das prüfen ein Chi-Quadrat-Test oder ein Kolmogorov-Smirnov-Test; nach Transformation mit der inversen Standardnormalverteilung sollen die Werte iid standardnormal sein.
+- Die Annahme strikten weißen Rauschens für diese transformierte Reihe lässt sich mit dem in Abschnitt 4.2.3 beschriebenen Vorgehen prüfen.
+- Lemma 4.29 rechtfertigt den Bernoulli-Test schon ohne das volle GARCH-Modell: bedingter Erwartungswert p > 0 für einen angepassten Bernoulli-Indikator genügt für die iid-Eigenschaft.
+- Im Likelihood-Ratio-Test der Null, ein Gumbel-Modell passe zu den jährlichen maximalen Tagesverlusten des S&P von 1960 bis zum 16. Oktober 1987, also H0: ξ = 0, wird die Null bei 28 Blockmaxima nicht abgelehnt.
+- Derselbe Likelihood-Ratio-Test der Gumbel-Null ξ = 0 wird bei 56 halbjährlichen Maxima derselben S&P-Tagesverluste abgelehnt.
+- Konfidenzintervalle für Return Levels und Return Periods werden auf die Likelihood-Ratio-Statistik gestützt, indem die verallgemeinerte Extremwertverteilung in der interessierenden Größe umparametrisiert wird.
+- Die Maximum-Likelihood-Schätzung der verallgemeinerten Extremwertverteilung ist ein irreguläres Likelihood-Problem, weil der Parameterraum von den beobachteten Blockmaxima abhängt. Konsistenz und asymptotische Effizienz gelten für ξ > −1/2.
+- Ob die Marken eines selbstanregenden Peaks-over-Threshold-Modells unvorhersagbar sind, wird durch den Vergleich α = 0 gegen α > 0 mit einem Likelihood-Ratio-Test geprüft.
+- Bei den 200 täglichen S&P-Verlusten über der Schwelle 1,5 % ist die Log-Likelihood des Modells mit unvorhersagbaren Marken −783,4 und die des Modells mit vorhersagbaren Marken −779,3 bei einem zusätzlichen Parameter. Der p-Wert des Likelihood-Ratio-Tests ist 0,004.
+- Im bivariaten Tail-Modell für Dollar-Euro und Dollar-Yen ist die maximierte Log-Likelihood −1064,7, gegen −1076,4 in einem Modell mit Tail-Unabhängigkeit, also einer Gumbel-Copula mit θ = 1.
+- Die Likelihood-Inferenz des bivariaten Gumbel-Tail-Modells ist im Wesentlichen regulär, wenn θ > 0 und die Formparameter der Ränder größer als −1/2 sind. Der Test auf Unabhängigkeit der Extreme bei θ = 1 ist schwieriger, weil θ = 1 ein Randpunkt des Parameterraums ist.
+- Der Randfall θ = 1 ist im Text für Umweltanwendungen möglicherweise interessanter als für finanzielle Reihen, in denen eher Abhängigkeit der Extremwerte erwartet wird.
+- Für hinreichend großes n ist die Wald-Statistik Z = (θ̂j − θj) / se(θ̂j) näherungsweise standardnormal.
+- Mit der Wald-Statistik wird die Nullhypothese H0: θj = θj,0 gegen die Alternative H1: θj ≠ θj,0 geprüft.
+- Bei einem asymptotischen Wald-Test der Größe α wird H0 abgelehnt, wenn |Z| mindestens Φ⁻¹(1 − α/2) beträgt.
+- Die Likelihood-Ratio-Statistik für H0: θ ∈ Θ0 gegen H1: θ im Komplement von Θ0, mit Θ0 ⊂ Θ, ist λ(X) = sup über θ in Θ0 von L(θ; X), geteilt durch das sup über θ in Θ von L(θ; X).
+- Unter der Nullhypothese, bei unabhängig und identisch verteilten X1 bis Xn und passenden Regularitätsbedingungen, konvergiert −2 ln λ(X) für n → ∞ in Verteilung gegen eine χ²-Verteilung mit ν Freiheitsgraden; ν ist im Wesentlichen die Zahl der freien Parameter in Θ minus die Zahl der freien Parameter unter θ ∈ Θ0.
+- Ist θ′ = (θ1′, θ2′), hat θ1 die Dimension q und θ2 die Dimension p − q, so gilt für H0: θ1 = θ1,0 gegen H1: θ1 ≠ θ1,0 asymptotisch −2 ln λ(X) = −2 (ln L(θ1,0, θ̂2,0; X) − ln L(θ̂1, θ̂2; X)) ∼ χ² mit q Freiheitsgraden.
+- In dieser Zerlegung sind θ̂1 und θ̂2 die unrestringierten Maximum-Likelihood-Schätzer von θ1 und θ2, und θ̂2,0 ist der unter der Null restringierte Maximum-Likelihood-Schätzer von θ2.
+- H0 wird abgelehnt, wenn −2 ln λ(X) größer ist als c_{q, 1−α}, das (1 − α)-Quantil der χ²-Verteilung mit q Freiheitsgraden.
 
 ## Funktionsweise
 
@@ -397,6 +440,11 @@ aktualisiert: 2026-12-11
 - Immer wenn der Backtest größer als null ausfällt, begünstigt die Stichprobe tatsächlich die Alternativhypothese. Der Test verlangt aber zwingende Evidenz, nicht bloß vernünftige, bevor die angenommene Wahrheit der Nullhypothese aufgegeben wird.
 - Unter der Normalannahme lässt sich der Likelihood-Quotient für den Rang von Π über die kanonische Korrelationsanalyse der bereinigten Reihen bilden.
 - Die Grenzverteilungen der Kointegrationstests hängen von der Spezifikation der deterministischen Funktion μt ab. Die fünf im Text unterschiedenen Fälle sind μt = 0, restricted constant μt = α c0, freies μ0, restricted trend μt = μ0 + α c1 t und ein unrestringierter linearer Trend μt = μ0 + μ1 t.
+- Die asymptotischen Testaussagen stehen im klassischen Modell unabhängig identisch verteilter Komponenten, in dem die Log-Likelihood die Summe der einzelnen ln f(Xi; θ) ist.
+- Für die Konsistenz des skalaren Maximum-Likelihood-Schätzers, also die Konvergenz in Wahrscheinlichkeit gegen den wahren θ bei wachsendem n, nennt der Anhang als Regularitätsbedingungen die Identifizierbarkeit (aus θ ≠ θ̃ folgt f(x; θ) ≠ f(x; θ̃)), einen wahren Parameter im Inneren von Θ und einen Träger von f(x; θ), der nicht von θ abhängt.
+- Die asymptotische Effizienz, aus der die Normalapproximation der Wald-Statistik folgt, verlangt stärkere Regularitätsbedingungen nach Casella und Berger (2002, S. 516): im skalaren Fall konvergiert √n (θ̂n − θ) in Verteilung gegen N(0, I(θ)⁻¹), und für einen Parametervektor der Länge p > 1 analog gegen Np(0, I(θ)⁻¹).
+- Für hinreichend großes n gilt θ̂n ≈ Np(θ, n⁻¹ I(θ)⁻¹); diese Normalapproximation (A.19) ist der Ausgangspunkt des Wald-Tests.
+- Der Anhang lässt die Beweise aus; Einzelheiten zu den Regularitätsbedingungen der asymptotischen Aussagen geben Serfling (1980), Lehmann (1983), Schervish (1995) und Stuart, Ord und Arnold (1999).
 
 ## Anwendung im Trading
 
@@ -475,6 +523,20 @@ aktualisiert: 2026-12-11
 - Alle Länderstrategien bestehen beide Tests, und die Alphas zeigen in allen Fällen starke statistische Signifikanz; die t-Tests stehen in Klammern neben Alpha und Beta.
 - Die im Text genannten Signifikanzschwellen der t-Statistik sind einseitig 2,33 bei 1 Prozent und 1,66 bei 5 Prozent, zweiseitig 2,55 bei 1 Prozent und 1,96 bei 5 Prozent.
 - Bei einem Konfidenzniveau von 5 Prozent wird die Verteilung als normal verworfen, wenn die Bera-Jarque-Statistik 5,99 überschreitet, bei 1 Prozent wenn sie 9,21 überschreitet. Vollkommen normale Verteilungen haben BJ gleich 0.
+- Ein QQplot stellt empirische Quantile den theoretischen Quantilen einer Referenzverteilung gegenüber. Fehlende Linearität spricht gegen die Referenz. Die täglichen Disney-Renditen 1993 bis 2000 bilden gegen die Normalverteilung eine invertierte S-Kurve, die empirischen Quantile sind größer als die normalen.
+- Neben Jarque-Bera werden Anderson-Darling, Shapiro-Wilk und D’Agostino genannt. Jarque-Bera ist ein Omnibus-Momententest auf Schiefe und Kurtosis zugleich. Die Statistik ist unter der Null der Normalität asymptotisch chi-quadrat-verteilt mit zwei Freiheitsgraden. Stichprobenkurtosis weit weg von 3 oder Schiefe weit weg von 0 können zur Ablehnung führen.
+- Die Stichprobenschiefe ist der Betrag des dritten zentralen Stichprobenmoments, geteilt durch das zweite hoch 3/2. Die Stichprobenkurtosis ist das vierte zentrale Stichprobenmoment, geteilt durch das Quadrat des zweiten. Sie schätzen √β = E(Z − μ)³/σ³ und κ = E(Z − μ)⁴/σ⁴.
+- Univariate Normalität der Ränder genügt nicht für multivariate Normalität. Es gibt Verteilungen mit normalen Rändern, die selbst nicht multivariat normal sind. Zusätzlich muss jede Linearkombination a′X iid univariat normal sein.
+- Bei positiv definiter Σ ist (X − μ)′Σ^{−1}(X − μ) chi-quadrat-verteilt mit d Freiheitsgraden. Das prüft die gemeinsame Normalität.
+- Die quadrierten Mahalanobis-Abstände D²_i = (Xi − X̄)′S^{−1}(Xi − X̄) sind auch bei unabhängigen Xi nicht unabhängig, weil Mittel und Kovarianz aus denselben Daten stammen. Unter der Null gilt n(n − 1)^{−2} D²_i ~ Beta(d/2, (n − d − 1)/2), für großes n nah an der Chi-Quadrat-Verteilung.
+- Mardias multivariate Schiefe ist das Mittel der dritten Potenzen der Mahalanobis-Winkel, die multivariate Kurtosis das Mittel der vierten Potenzen der Mahalanobis-Abstände. Asymptotisch ist n bd / 6 chi-quadrat-verteilt mit d(d + 1)(d + 2)/6 Freiheitsgraden, und (kd − d(d + 2)) geteilt durch die Wurzel aus 8d(d + 2)/n ist standardnormal. Für d = 1 fallen die Maße auf die univariaten zurück.
+- Mardias Test vergleicht diese Statistiken mit den Referenzverteilungen, meist getrennt und einseitig, weil große Werte gegen die multivariate Normalität sprechen. Es gibt auch gemeinsame Omnibus-Tests.
+- Die allgemeinen d-dimensionalen GH-Modelle werden per Likelihood-Quotienten-Test gegen die Spezialfälle geprüft. Das allgemeine Modell hat ½d(d + 1) Dispersionsparameter, d Lageparameter, d Schiefeparameter und drei GIG-Parameter, abzüglich einer Identifizierbarkeitsnebenbedingung, also ½(d(d + 5) + 4) freie Parameter.
+- Ein explorativer Test der elliptischen Symmetrie schätzt die bedingte Korrelation gegeben, dass die quadratische Form (x − μ̂)′Σ̂^{−1}(x − μ̂) mindestens c ist, für verschiedene c. Bei elliptischen Daten sollen die Schätzungen über einen Bereich von c ungefähr stabil bleiben. Das Verfahren erlaubt keinen formalen Schluss.
+- Die bedingte Korrelation wird dabei mit der Kendall-Tau-Transformation auf den Punkten außerhalb der Ellipse geschätzt, nicht mit dem gewöhnlichen Korrelationskoeffizienten.
+- QQplot-Verfahren von Li, Fang und Zhu (1997) prüfen nach Standardisierung mit den Schätzern von μ und Σ die sphärische Symmetrie und sind besonders für große d nützlich. Eine Statistik T mit T(aY) = T(Y) für jedes a > 0 hat für jeden sphärischen Vektor ohne Punktmasse im Ursprung dieselbe Verteilung.
+- In der Finanzanwendung wird nicht unterstellt, dass die Beobachtungen iid sind, sondern nur, dass sie identisch verteilt sind. Selbst bei unabhängigen Daten erzeugt die Schätzung von μ und Σ aus der gesamten Stichprobe Abhängigkeit in den Prüfgrößen.
+- Der Likelihood-Ratio-Test vergleicht geschachtelte Modelle: ein Modell entsteht als Spezialfall eines allgemeineren, indem bestimmte Parameterwerte festgehalten werden.
 
 ## Risiken und Grenzen
 
@@ -500,6 +562,7 @@ aktualisiert: 2026-12-11
 - Anekdotische Evidenz kann dieselbe Hypothese stützen oder verwerfen, weil jedes Schema bei verrauschten Kursen manchmal gelingt und manchmal scheitert.
 - Eine nicht zufällige kleine Stichprobe, insbesondere nur Aktien, die gut gelaufen sind, kann Ergebnisse erzeugen, die im größeren Universum nicht stimmen.
 - Ohne Kontrolle von Marktperformance und Risiko werden Hochrisikostategien in guten Märkten zu leicht angenommen und Niedrigrisikostrategien zu leicht verworfen.
+- Die Standardnormalverteilung der Wald-Statistik und die χ²-Verteilung der Likelihood-Ratio-Statistik sind Grenzaussagen für n → ∞ unter den Regularitätsbedingungen.
 
 ## Beispiele
 
@@ -624,6 +687,18 @@ aktualisiert: 2026-12-11
 - Die zwei Hypothesen dazu sind, dass Optionen Spekulanten anziehen und die Aktienvolatilität erhöhen, oder dass sie die Wahlmöglichkeiten und den Informationsfluss vergrößern und so Volatilität senken und Kurse heben.
 - Im KGV-Portfoliotest werden NYSE-Firmen Ende 1987 in fünf Klassen geteilt, die Renditen 1988 bis 1992 gleichgewichtet berechnet, die Betas aus Monatsrenditen 1983 bis 1987 gemittelt; ob die Unterschiede signifikant sind, sollen ein F-Test, ein Chi-Quadrat-Test oder ein t-Test zwischen niedrigster und höchster Klasse zeigen.
 - Im Beispiel sind Schiefe 0,08, Exzess-Kurtosis minus 0,57 und BJ gleich 0,35, aus n gleich 24. Stichprobenschiefe 0,09 und Stichproben-Exzess-Kurtosis minus 0,41.
+- Bei zehn beliebigen Dow-Jones-Titeln, 1993 bis 2000, scheitern alle Tagesreihen (n = 2020) und alle Wochenreihen (n = 416) am Jarque-Bera-Test. Auffällig sind große Kurtosen, täglich 31,20 bei EK und 10,89 bei BA, wöchentlich 14,40 bei EK.
+- Monatlich (n = 96) wird die univariate Normalität bei vier der zehn Titel nicht verworfen, p-Wert über 0,05. Vierteljährlich (n = 32) bei fünf Titeln, bei kleiner Stichprobe.
+- Mardias Tests auf allen zehn Titeln: b10 beträgt 9,31, 9,91, 21,10 und 50,10 für Tag, Woche, Monat und Quartal, mit p-Werten 0, 0, 0 und 0,02. k10 beträgt 242,45, 177,04, 142,65 und 120,83, mit p-Werten 0, 0, 0 und 0,44.
+- Tages-, Wochen- und Monatsdaten scheitern an beiden multivariaten Tests. Beim Quartal verwirft der Kurtosistest nicht, der Schiefetest schon. Der QQplot der D²-Werte gegen die χ²_10 wirkt dort etwas linearer. Ein Effekt des zentralen Grenzwertsatzes ist möglich, die Stichprobe aber zu klein für einen belastbaren Schluss.
+- Die Evidenz gegen die multivariate Normalverteilung ist für Tages-, Wochen- und Monatsdaten erdrückend. Drei Hauptmängel: zu dünne univariate Ränder, zu wenig Gewicht auf gemeinsamen Extremen, und die starke elliptische Symmetrie.
+- Univariate Modelle werden unter der vereinfachenden iid-Annahme per Maximum-Likelihood angepasst, univariat mit einem Quasi-Newton-Verfahren statt EM. Tagesumfang 2020, Wochenumfang 468. Alle Mischungsmodelle passen deutlich besser als das Gauß-Modell und werden nach dem Akaike-Kriterium vorgezogen.
+- Täglich ziehen acht von zehn Aktien die t-Verteilung der hyperbolischen und der NIG-Verteilung vor, wöchentlich sechs von zehn. Insgesamt ist NIG das zweitbeste Modell. Ein asymmetrisches Modell verbessert das symmetrische zum Niveau 5 Prozent nur bei den Wochenrenditen von Citigroup und Intel, bei keiner Tagesreihe.
+- Bei Intel sind die p-Werte des Likelihood-Quotienten-Tests in allen drei asymmetrischen Fällen 0,01. Bei Citigroup betragen sie 0,06 für die t, 0,04 für die NIG und 0,04 für die hyperbolische Verteilung.
+- Im zehndimensionalen Tagesmodell hat das allgemeine asymmetrische GH 77 Parameter und die Log-Likelihood 52174,62. Die schiefe t erreicht denselben Wert bei 76 Parametern, p = 1,00. NIG, hyperbolisch und Varianz-Gamma werden verworfen, p = 0,00. Die symmetrische t hat 66 Parameter, Log-Likelihood 52170,14 und p = 0,63 gegen das allgemeine Modell.
+- Wöchentlich betragen die p-Werte gegen das allgemeine asymmetrische GH 0,23 für NIG, 0,22 für die schiefe t, 0,02 für hyperbolisch und 0,00 für Varianz-Gamma. Die symmetrische t hat p = 0,33, das Gauß-Modell p = 0,00 bei Log-Likelihood 7433,77 gegen 7639,32 des allgemeinen Modells.
+- Bei vier Wechselkursen, Pfund, Euro, Yen und Franken gegen den Dollar, Januar 2000 bis Ende März 2004, 1067 Tages- und 222 Wochenrenditen, wird täglich nur das Varianz-Gamma-Modell zum 5-Prozent-Niveau verworfen, p = 0,00, die schiefe t zum 10-Prozent-Niveau, p = 0,09. NIG hat p = 0,85.
+- Wöchentlich wird keiner der Spezialfälle zum 5-Prozent-Niveau verworfen. Varianz-Gamma wird zum 10-Prozent-Niveau verworfen, p = 0,07 asymmetrisch und 0,09 symmetrisch. Die Gauß-Verteilung hat p = 0,00. Die symmetrische t hat p = 0,28.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -716,3 +791,7 @@ aktualisiert: 2026-12-11
 - Quantitative Risk Management_ Concepts, Techniques, and -- Alexander J_ McNeil, Rüdiger Frey, Paul Embrechts -- Princeton series in finance, -- isbn13 9780691122557 -- 478a0059673fecd0c76229cd3d8884e7 -- Anna’s Arc.pdf, S. 514–533 → [[Trading/Pilot/blocks/quantitative-risk-management/quantitative-risk-management-block-028-p514-p533|S. 514–533]]
 
 ## Verwandte Themen
+
+- Für m Modelle M1 bis Mm, auch ungeschachtelte und mit unterschiedlich vielen Parametern, wählt Akaikes Kriterium das Modell mit dem kleinsten AIC(Mj) = −2 ln Lj(θ̂j; X) + 2 kj; kj ist die Parameterzahl von Modell j und θ̂j ihr Maximum-Likelihood-Schätzer.
+- Der AIC-Zuschlag ist eine Strafe in Höhe der Parameterzahl kj auf den maximierten Log-Likelihood-Wert; bevorzugt wird das Modell mit dem größten penalisierten Log-Likelihood ln Lj(θ̂j; X) − kj.
+- Das Bayes-Informationskriterium von Schwartz bestraft die Parameterzahl mit einem anderen Zuschlag als das AIC; Burnham und Anderson (2002) behandeln den Modellvergleich mit diesen Kriterien.

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-11
 ---
 
 # Principal Component Analysis
@@ -24,6 +24,7 @@ aktualisiert: 2026-11-05
 - Die orthogonalen Hauptkomponenten, die einen vorgegebenen Anteil der Gesamtvarianz erklären, sind das Produkt P = Z W̃ aus der Datenmatrix Z und ausgewählten Eigenvektoren.
 - Die Hauptkomponentenanalyse wird als das vermutlich gebräuchlichste statistische Verfahren der Dimensionsreduktion eingeführt. Sie ist die Grundmethode der statistischen Faktorenanalyse und kann auch die Dimension in der multivariaten Analyse senken.
 - Für einen k-dimensionalen Zufallsvektor r mit Kovarianzmatrix Σr sucht die Hauptkomponentenanalyse wenige Linearkombinationen der Komponenten, die die Struktur von Σr erklären. Bei monatlichen Logrenditen von k Assets sind das die Hauptquellen der Variation. Das Stichwort ist wenige, damit die multivariate Analyse sich vereinfacht.
+- Die Hauptkomponentenanalyse sucht wenige unkorrelierte Linearkombinationen, die den größten Teil der Variabilität stark korrelierter Daten erklären; sie ist keine Modellklasse, sondern eine Drehung der Daten, und dient hier vor allem dazu, Faktoren zu konstruieren.
 
 ## Kernaussagen
 
@@ -52,6 +53,22 @@ aktualisiert: 2026-11-05
 - Die PCA der Kovarianz der Innovationen at aus dem bivariaten AR(3) der monatlichen prozentualen Logrenditen von IBM und dem S&P 500 hat die Eigenwerte 63,373 und 13,489. Die erste Komponente erklärt 82,2 Prozent der verallgemeinerten Varianz. Der gemeinsame Faktor ist xt gleich 0,797 a1t plus 0,604 a2t.
 - Weil die serielle Abhängigkeit der Renditen schwach ist, liefert die PCA direkt auf rt fast dieselben Eigenwerte 63,625 und 13,513. Die erste Komponente erklärt etwa 82,5 Prozent, xt gleich 0,796 r1t plus 0,605 r2t. Der Effekt der bedingten Mittelwertgleichungen auf die PCA ist vernachlässigbar.
 - Der eine Faktor erklärt nur etwa 82,5 Prozent der verallgemeinerten Varianz. Das danach gebaute Volatilitätsmodell behandelt die bedingte Heteroskedastizität vor allem bei höheren Lags nicht ausreichend.
+- Jede symmetrische Matrix A besitzt die Spektralzerlegung A = ΓΛΓ′ mit fallend geordneten Eigenwerten in der Diagonalmatrix Λ und einer orthogonalen Matrix Γ aus standardisierten Eigenvektoren der Länge eins.
+- Für eine Kovarianzmatrix sind alle Eigenwerte nichtnegativ. Die Transformation Y = Γ′(X − µ) zentriert und dreht X; die j-te Hauptkomponente ist Yj = γ′j(X − µ), und γj heißt j-ter Ladungsvektor.
+- Es gilt E(Y) = 0 und cov(Y) = Λ, die Hauptkomponenten sind also unkorreliert, und ihre Varianzen sind die Eigenwerte, von der größten zur kleinsten geordnet.
+- Die erste Hauptkomponente ist die standardisierte Linearkombination mit maximaler Varianz, var(γ′1 X) = max{var(a′X) : a′a = 1}; die j-te maximiert die Varianz unter allen standardisierten Linearkombinationen, die zu den ersten j − 1 orthogonal sind, und die letzte hat die minimale Varianz.
+- Der durch die ersten k Hauptkomponenten erklärte Anteil ist die Summe der ersten k Eigenwerte geteilt durch die Summe aller Eigenwerte; diese Summe ist die Spur von Σ und gleich der Summe der einzelnen Varianzen.
+- Die Stichproben-Hauptkomponenten entstehen aus der Spektralzerlegung der Stichprobenkovarianz Sx = (1/n) Summe (Xt − X̄)(Xt − X̄)′; die rotierten Vektoren sind unkorreliert und nach Stichprobenvarianz geordnet.
+- Bei sehr unterschiedlichen Stichprobenvarianzen dominiert die varianzstärkste Komponente den ersten Ladungsvektor; die Daten werden dann oft varianznormiert, sodass die Analyse auf der Stichprobenkorrelationsmatrix läuft. Auch robuste Korrelations- oder Dispersionsmatrizen können zugrunde gelegt werden.
+- Als Faktorkonstruktion schreibt man X = µ + Γ1 Y1 + ε mit ε = Γ2 Y2. Der Fehler hat keine diagonale Kovarianz. Üblich ist, die ersten k Hauptkomponenten als Faktoren und die zugehörigen Eigenvektoren als Ladungen zu nehmen und die Fehler zu ignorieren; Ft besteht aus γ′1 X bis γ′k X.
+- Ein PC-GARCH, auch orthogonales GARCH, liegt vor, wenn eine orthogonale Matrix Γ existiert, ΓΓ' = Γ'Γ gleich der Einheitsmatrix, sodass die gedrehte Reihe Γ'Xt einem rein diagonalen GARCH folgt.
+- Die gedrehte Reihe Yt = Γ'Xt erfüllt Yt = Δt Zt mit striktem weißem Rauschen der Einheitskovarianz und einer diagonalen Volatilitätsmatrix, deren Einträge univariat per GARCH aus den vergangenen Y-Komponenten fortgeschrieben werden. Weil Xt = Γ Δt Zt ist, gilt Σt = Γ Δ²_t Γ' und Σ = Γ E(Δ²_t) Γ'.
+- Das ist eine Spektralzerlegung der bedingten und der unbedingten Kovarianz. Die Eigenwerte der bedingten Kovarianz, die Diagonale von Δ²_t, erhalten die GARCH-Dynamik. Die Eigenvektoren sind die Spalten von Γ und erzeugen die Hauptkomponententransformation von Xt.
+- Trotz dieser einfachen Struktur ist die bedingte Korrelationsmatrix von Xt nicht konstant.
+- Die Schätzung erfolgt in Stufen. Zuerst die Spektralzerlegung der Stichproben-Kovarianz, die einen Schätzer G von Γ liefert. Die gedrehten Reihen G'Xt sollen zu einem rein diagonalen Modell passen und bei keinem Lag Kreuzkorrelation zeigen. Danach passt man jeder Hauptkomponentenreihe ein univariates GARCH an; die Residuen sollen striktes weißes Rauschen mit Einheitskovarianz sein.
+- Die Hauptmotivation ist Dimensionsreduktion. Eine Teilmenge der Hauptkomponenten soll den Großteil der Variabilität sowohl der bedingten als auch der unbedingten Kovarianz erklären. Die ersten k Ladungsvektoren, gesammelt in Γ1, definieren Faktoren Ft = Γ1' Xt der Dimension k kleiner als d.
+- Diese Faktoren folgen selbst einem rein diagonalen Modell der Dimension k. Das PC-GARCH wird dann als Faktormodell Xt = Γ1 Ft + εt gelesen, wobei der Fehler praktisch meist ignoriert wird und Σt durch Γ1 Δ̃²_t Γ1' angenähert wird. Zu schätzen sind nur die GARCH-Modelle der ersten k Stichproben-Hauptkomponenten.
+- Zuerst beschrieben wurde das Modell von Ding (1994). Alexander (2001) untersuchte es unter dem Namen orthogonales GARCH als Dimensionsreduktion für die bedingten Kovarianzen einer größeren Zahl von Assetrenditen.
 
 ## Funktionsweise
 
@@ -129,6 +146,10 @@ aktualisiert: 2026-11-05
 - Dieselbe Zerlegung direkt auf den Renditen liefert die Eigenwerte 63,625 und 13,513, im Wesentlichen dieselben Werte. Der erste Faktor erklärt etwa 82,5 Prozent und lautet xt gleich 0,796 mal r1t plus 0,605 mal r2t. Weil die serielle Abhängigkeit der Renditen schwach ist, ist der Effekt der bedingten Mittelgleichungen auf die Hauptkomponentenanalyse vernachlässigbar. Für die weitere Modellierung wird der renditebasierte Faktor verwendet.
 - Die neun Blasen mit Gipfeljahr sind South Sea 1720, UK 1840er mini 1837, UK 1840er maxi 1845, US 1929, Silber 1980, Gold 1980, Japan 1990, Thailand 1996 und Chinese Red Chips 1997.
 - Die Regression des S&P 500 auf diese erste Hauptkomponente und die daraus erzeugten Prognosen stützen das frühere Blasenmodell.
+- In Beispiel 3.38 erklären die ersten zwei Hauptkomponenten von zehn Dow-Jones-30-Renditen fast 50 Prozent der Variation; die kumulierten Anteile der ersten acht Komponenten sind 0,352, 0,468, 0,56, 0,637, 0,712, 0,786, 0,848 und 0,907.
+- Der erste Ladungsvektor gewichtet alle zehn Titel positiv und beschreibt eine Art Indexportfolio; die Gewichte summieren sich nicht zu eins, lassen sich aber zu einem die Hauptkomponente nachbildenden Portfolio skalieren.
+- Der zweite Ladungsvektor gewichtet die Konsumtitel positiv und die Technologietitel negativ und entspricht als Portfolio einem Leerverkauf von Technologie gegen Käufe der Konsumtitel.
+- Diese zwei PCA-Faktoren erklären mehr Variation als der beobachtete Indexfaktor von Beispiel 3.36; Intel hat mit r² = 0,75 den höchsten Wert. Die Residuen bleiben unvollkommen und enthalten zusätzlich größere negative Korrelationen.
 
 ## Unterschiedliche Quellenpositionen
 

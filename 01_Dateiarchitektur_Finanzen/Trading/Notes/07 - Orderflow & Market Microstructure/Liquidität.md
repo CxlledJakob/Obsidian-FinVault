@@ -22,6 +22,8 @@ aktualisiert: 2026-12-11
 - Liquidität heißt, reichlich Kasse zur Hand zu haben.
 - Ein liquides Wertpapier wird häufig und innerhalb einer engen Spanne zwischen Bid und Asked gehandelt.
 - Ein illiquides Wertpapier wird selten gehandelt, gewöhnlich mit einer großen Spanne zwischen Bid und Asked.
+- Ein Markt für ein Wertpapier heißt liquide, wenn Anleger große Beträge in kurzer Zeit kaufen oder verkaufen können, ohne den Preis stark zu beeinflussen.
+- Ein Markt heißt illiquide, wenn ein Handelsversuch den Preis stark bewegt oder Handel unmöglich ist, weil keine Gegenpartei die andere Seite des Geschäfts übernehmen will.
 
 ## Kernaussagen
 
@@ -211,6 +213,19 @@ aktualisiert: 2026-12-11
 - Treasury Bills laufen 28, 91 und 182 Tage, dazu neun und zwölf Monate, tragen keinen Kupon und werden unter Nennwert verkauft. Großer Umlauf, enge Geld-Brief-Spanne und fehlendes Kreditrisiko machen sie zu sehr begehrten Liquiditätsinstrumenten.
 - Dem Kapitalmarkt fehlt technisch oft Breite und Tiefe des Geldmarkts: die Geld-Brief-Spanne ist größer, und die Preisänderung aufeinanderfolgender Geschäfte ist in der Regel größer. Reguliert wird er durch die SEC und ihre Selbstregulierungsorgane in vielen konkreteren Weisen als der Geldmarkt.
 - Die Emissionsgröße stützt einen aktiven Sekundärmarkt. Steht wenig aus, ist er schwer aufrechtzuerhalten. Jede wöchentliche Bill-Auktion umfasst mehrere Milliarden Dollar, ein Geschäft über mehrere Millionen sollte den Markt kaum verrücken. Länger laufende Emissionen sind kleiner.
+- Der Preiseinfluss des Handels einer bestimmten Menge zu einem gegebenen Zeitpunkt ist schwer zu messen und hängt von flüchtigen Faktoren wie der Marktstimmung oder der Verteilung der ökonomischen Information unter den Anlegern ab.
+- In illiquiden Märkten müssen Händler eine Position allmählich über die Zeit schließen, um den Preiseinfluss zu begrenzen; der Zeitmaßstab hängt von der Positionsgröße im Verhältnis zum Markt ab.
+- Unterschiedliche Zeithorizonte für verschieden große Positionen würden die Aggregation von Risikomaßen über Portfolios unmöglich machen.
+- Der Risikomanagement-Horizont soll die Frist abbilden, über die ein Institut an sein Portfolio gebunden ist; diese Frist hängt von vertraglichen und rechtlichen Schranken und von Liquiditätserwägungen ab und unterscheidet sich typischerweise zwischen Märkten.
+- Auch ohne vertragliche Bindung kann ein Institut gezwungen sein, eine verlustbringende Position zu halten, wenn der Markt für das Asset wenig liquide ist; für solche Positionen kann ein relativ langer Horizont angemessen sein.
+- Für das unternehmensweite Risikomanagement muss ein Institut einen Horizont wählen, der seine Hauptexposures am besten trifft, weil die Liquidität sich zwischen Märkten unterscheidet.
+- In illiquiden Märkten müssen Händler eine Position schrittweise über die Zeit schließen. Der Zeittakt hängt von der Positionsgröße relativ zum Markt ab und erzeugt unterschiedliche Zeithorizonte, sodass sich Risikomaße über Portfolios nicht aggregieren lassen.
+- In vielen praktischen Lagen kann der Risikomanager die Marktliquidität bei VaR und verwandten Maßen nur ignorieren und muss die Deutungsprobleme der Ergebnisse kennen.
+- Der Risikomanagement-Horizont soll die Zeit abbilden, über die das Institut an sein Portfolio gebunden ist. Vertrag, Recht und Liquidität prägen diese Frist, und sie unterscheidet sich zwischen Märkten. Unternehmensweit bleibt meist nur der Horizont des Kerngeschäfts.
+- Versicherer sind typischerweise ein Jahr an ihr Schadenportfolio gebunden und können es in dieser Zeit weder wesentlich umschichten noch die Prämien neu verhandeln. Ein Jahr ist dann auch der passende Horizont für das Marktrisiko ihrer Anlagen.
+- Auch ohne Vertragszwang kann ein Institut eine verlustbringende Position halten müssen, wenn der Markt wenig liquide ist. Für solche Positionen kann ein relativ langer Horizont angemessen sein.
+- Praktische Gründe sprechen für einen kleinen Horizont: der linearisierte Verlustoperator ist nur bei kleinen Risikofaktoränderungen tragfähig, die Annahme unveränderter Portfoliozusammensetzung nur bei kurzer Haltedauer, und Kalibrierung wie Tests sind leichter, weil bei kleinem Horizont mehr Daten vorliegen.
+- Die akademische Liquiditätsliteratur behandelt vor allem Geld-Brief-Spannen und Transaktionskosten. Risikomanagement und Absicherung in illiquiden Märkten sind wenig bearbeitet: Almgren und Chriss (2001) zum Abbau einer Position, Jarrow (1994), Frey (1998, 2000), Schönbucher und Wilmott (2000) sowie Bank und Baum (2004) zur Absicherung von Derivaten.
 
 ## Funktionsweise
 

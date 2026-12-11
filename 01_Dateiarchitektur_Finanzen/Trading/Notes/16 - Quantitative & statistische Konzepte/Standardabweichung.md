@@ -318,6 +318,31 @@ aktualisiert: 2026-12-11
 - Die Stichprobenstandardabweichung ist S = Wurzel aus 1/(n−1) mal Summe (Xi − X quer)². Analoge Stichprobenmaße werden für Schiefe und Kurtosis ebenso berechnet.
 - Die Standardabweichung des Stichprobenmittels ist σ/√n. Ersetzt man das unbekannte σ durch s, ist (X quer − µ) / (s/√n) t-verteilt mit ν = n − 1 und nicht normal.
 - Der Standardfehler der Regressionsschätzung sy·x = Wurzel aus Summe (Y − Ŷ)² / (n − 1) misst die Abweichung der beobachteten Werte um die Trendgerade. Ist er null, liegen alle Werte auf der Geraden. Ohne linearen Zusammenhang ist er gleich sy.
+- Harry Markowitz legte 1952 die Grundlage der Portfolioselektion, indem er die Wünschbarkeit einer Anlage in ein Risiko-Rendite-Diagramm abbildete, in dem das Risiko mit der Standardabweichung gemessen wurde; über die Effizienzgrenze lässt sich die Rendite für ein gegebenes Risikoniveau optimieren.
+- Vor den 1950er Jahren wurde die Wünschbarkeit einer Anlage hauptsächlich mit ihrer Rendite gleichgesetzt.
+- Ist der Verlust so verteilt, dass (L minus µ) geteilt durch σ einer Standard-t-Verteilung mit ν Freiheitsgraden folgt, dann ist der Erwartungswert µ und, sofern ν größer als 2 ist, die Varianz gleich νσ² geteilt durch (ν minus 2); σ ist in dieser Parametrisierung nicht die Standardabweichung.
+- Der VaR dieser t-Verteilung auf dem Niveau α ist µ plus σ mal dem α-Quantil der Standard-t-Verteilung.
+- Ist die Verlustverteilung normal mit Mittel µ und Varianz σ², ist der VaRα gleich µ plus σ mal dem α-Quantil der Standardnormalverteilung, und der Mean-VaR ist σ mal diesem Quantil.
+- Volatilität wird oft formal als die bedingte Standardabweichung der Finanzrenditen gegeben die historische Information modelliert.
+- Obwohl die bedingten erwarteten Renditen durchgehend nahe null liegen, ändern sich die bedingten Standardabweichungen bei Volatilitätsclustern fortlaufend und teilweise vorhersehbar.
+- Waren die Renditen der letzten Tage wegen Marktunruhe groß, gibt es Grund anzunehmen, dass die Verteilung, aus der die morgige Rendite gezogen wird, eine große Varianz und damit eine große bedingte Standardabweichung hat.
+- ARCH- und GARCH-Prozesse strukturieren die bedingte Varianz und damit diese bedingte Standardabweichung.
+- Im ARCH ist die bedingte Standardabweichung σt, die Volatilität, eine sich fortlaufend ändernde Funktion der vorangegangenen quadrierten Werte.
+- Im GARCH hängt σt zusätzlich von früheren Werten von σ ab, nicht nur von früheren quadrierten Beobachtungen.
+- Die positive Prozessgröße σt ist bezüglich der Information bis t − 1 messbar, und die bedingte Varianz ist ihr Quadrat.
+- Für die Microsoft-Logrenditen 1997 bis 2000 zeigt die aus einem GARCH(1, 1) mit Hebelterm geschätzte bedingte Standardabweichung die zeitlich veränderliche Volatilität der Reihe.
+- Im multivariaten GARCH ist σt,i = Quadratwurzel aus σt,ii die bedingte Standardabweichung, also die Volatilität, der i-ten Komponentenreihe. Die Volatilitätsmatrix Δt ist die Diagonalmatrix dieser Werte.
+- Exponentielles Glätten auf den quadrierten Beobachtungen dient der Prognose einer bedingten Standardabweichung, wenn man das parametrische Modell nicht festlegen will. Die Einschrittprognose der quadrierten Volatilität ist σ̂²_{t+1} = α X²_t + (1−α) σ̂²_t.
+- Bei gaußschen Innovationen gehen Quantil und Expected Shortfall der Standardnormalverteilung in die bedingten Risikomaße ein: q_α(Z) = Φ^{−1}(α) und ES_α(Z) = φ(Φ^{−1}(α)) / (1−α).
+- Skalierte t-Innovationen werden so normiert, dass ihre Varianz eins ist; Quantil und Expected Shortfall der Standard-t werden dafür mit der Quadratwurzel aus (ν−2)/ν multipliziert.
+- Im PC-GARCH sind die Eigenwerte der bedingten Kovarianzmatrix die quadrierten bedingten Standardabweichungen der Hauptkomponenten, und genau diese Eigenwerte werden univariat per GARCH fortgeschrieben.
+- Der linearisierte bedingte Verlust hat die bedingte Varianz b't Σt+1 bt. Unter Gauß-Innovationen ist er univariat normal, unter skalierten t-Innovationen univariat t-verteilt; die Skalierung in den Risikomaßen enthält die Quadratwurzel aus w't Σt+1 wt mal (ν−2)/ν.
+- Die Volatilitätsmatrix Δt des multivariaten GARCH bleibt die Diagonalmatrix der bedingten Standardabweichungen der Komponenten, auch wenn die bedingte Korrelation im DCC oder PC-GARCH zeitlich variiert.
+- Die Standardabweichung des Portfoliverlusts ist positiv homogen und fällt damit unter das Euler-Prinzip, zusammen mit kohärenten Maßen und dem VaR. Das auf die i-te Anlage des Ausgangsportfolios entfallende Kapital ist cov(Li, L) geteilt durch die Standardabweichung von L.
+- Bei elliptischen, um null zentrierten Verlusten sind die relativen Euler-Anteile für jedes positiv homogene, nur verteilungsabhängige Risikomaß dieselben wie bei der Standardabweichung. Das Verhältnis des Kapitals von i zu dem von j ist das Verhältnis der entsprechenden Zeilensummen der Kovarianzmatrix.
+- Die Herleitung nutzt, dass der Portfolioverlust einer elliptischen, um null zentrierten Familie nach positiver Homogenität gleich der Wurzel aus λ'Σλ mal dem Risikomaß der ersten sphärischen Komponente ist. Die Ableitung nach den Gewichten ist dann Σλ geteilt durch diese Wurzel, mal demselben Risikomaß.
+- Der asymptotische Standardfehler se(θ̂j) ist eine Schätzung der asymptotischen Standardabweichung der Komponente θ̂j des Maximum-Likelihood-Schätzers.
+- se(θ̂j) ist die Quadratwurzel des j-ten Diagonalelements von n⁻¹ I(θ̂)⁻¹, gebildet mit der erwarteten Fisher-Information, oder die Quadratwurzel des j-ten Diagonalelements von n⁻¹ Ī(θ̂)⁻¹, gebildet mit der beobachteten Information.
 
 ## Funktionsweise
 
@@ -371,6 +396,9 @@ aktualisiert: 2026-12-11
 - Nach Differenzieren, Nullsetzen und Lösen liegt das Minimum der Tschebyscheff-Schranke von Roy bei σ geteilt durch (µ minus D).
 - Die Downside-Abweichung σD ist die Wurzel aus (1/n) mal der Summe der quadrierten Abweichungen (µt minus rDTR), mal dem Indikator, dass µt unter der Zielrendite liegt. Der Text nennt sie untere Semivarianz.
 - Sind Preisänderungen von Transaktion zu Transaktion unabhängige, identisch verteilte Zufallsvariablen mit endlichen Varianzen, sind sie nach dem zentralen Grenzwertsatz über zahlreiche Transaktionen normalverteilt.
+- Das Verhältnis der Standardabweichungen λ = (σ22/σ11)^{1/2} lässt sich robust durch gestutzte Stichprobenstandardabweichungen schätzen: aus jeder der beiden univariaten Reihen wird dieselbe Zahl von Ausreißern entfernt, und die Standardabweichung wird aus den übrigen Beobachtungen berechnet.
+- Zusammen mit einer per Kendall-Tau geschätzten Korrelation ρ entsteht daraus eine robuste Dispersionsmatrix mit Einträgen 1 und λ² auf der Diagonale und λρ außerhalb.
+- Die Wald-Statistik teilt die Differenz θ̂j − θj durch diesen Standardfehler; für hinreichend großes n ist der Quotient näherungsweise N(0, 1).
 
 ## Voraussetzungen
 
@@ -421,6 +449,8 @@ aktualisiert: 2026-12-11
 - Portfolios dürfen nicht mit Risikostatistiken verglichen werden, die auf unterschiedlichen Frequenzen beruhen.
 - Ist die Variabilität stabil, verbessern mehr Beobachtungen die Genauigkeit. Ist sie nicht stabil, sind lange Messzeiträume genauer, spiegeln Strukturbrüche aber langsam, kurze Zeiträume spiegeln die jüngsten Bedingungen, sind aber ungenauer.
 - Sind die Renditen normalverteilt, liegen etwa 68 Prozent innerhalb einer Standardabweichung um die mittlere Rendite, etwa 95 Prozent innerhalb von zwei und etwa 99,7 Prozent innerhalb von drei. Genauer sind es 68,2689 Prozent, 95,4499 Prozent und 99,7300 Prozent.
+- Sind die Risikofaktoränderungen iid Nd(0, Σ), ist der linearisierte h-Perioden-Verlust normal mit Varianz h b′t Σ bt. Die Standardabweichung skaliert mit der Wurzel aus h, und mit σ² = b′t Σ bt gilt ES^{(h)}_α = √h σ φ(Φ^{−1}(α)) / (1 − α).
+- Im Aktienbeispiel wird eine Jahresvolatilität von 20 Prozent in die Tagesstandardabweichung σ = 0,2/√250 übersetzt. Dieselbe Standardabweichung erhält die Vergleichs-t-Verteilung mit 4 Freiheitsgraden.
 
 ## Risiken und Grenzen
 
@@ -433,6 +463,7 @@ aktualisiert: 2026-12-11
 - Fama (1965) hat gezeigt, dass eine ähnliche Analyse mit einem anderen Streuungsparameter möglich ist.
 - Die Bestimmung von σ und µ für alternative Anlagen wie Immobilien oder Private Equity ist erheblich schwierig. Wertpapierrenditen lassen sich über die Fiktion einer jährlichen Haltedauer gegen Indexrenditen regressieren. Bei alternativen Anlagen geht das nicht auf dieselbe Weise.
 - Bei einer stetigen Verteilung hat ein einzelner Punkt keine Wahrscheinlichkeit, sodass P(X ≤ x) = P(X < x) und P(X > x) = 1 − P(X ≤ x).
+- Die Wurzel-der-Zeit-Skalierung ist praktisch verbreitet, doch empirische Risikofaktoränderungen stützen weder die Gauß-Annahme noch die iid-Annahme. Die wahre Skalierung kann stark von √h abweichen.
 
 ## Beispiele
 

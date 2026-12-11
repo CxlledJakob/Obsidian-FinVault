@@ -93,6 +93,27 @@ aktualisiert: 2026-12-11
 - Ein übliches Konfidenzintervall für t-verteilte Daten lautet µ ∈ x quer ± (t mit n−1 und α/2) mal (s/√n).
 - Bei sehr großen Stichproben nähert sich die t-Verteilung der Standardnormalverteilung. Bei kleinen wird sie platykurtischer, bis sie bei n = 1 zur Cauchy-Verteilung ohne endliche Momente wird.
 - Ist σ unbekannt, soll in der Zahlenarbeit fast immer die t-Verteilung benutzt werden. Unterschiede von vielen Millionen Dollar können an einer einzigen Dezimalstelle hängen.
+- Für striktes weißes Rauschen sollen etwa 95 Prozent der Stichprobenautokorrelationen im Intervall (−1,96/√n, 1,96/√n) liegen; Korrelogramme werden mit Konfidenzbändern an diesen Grenzen gezeichnet.
+- Die gestrichelten Linien in den Korrelogrammen der DAX-, Normal- und t-Reihen sind die üblichen 95-Prozent-Konfidenzintervalle für die Autokorrelationen eines iid-Prozesses mit endlicher Varianz.
+- Für weißes Rauschen im weiteren Sinn, einschließlich ARCH und GARCH, gelten diese gaußschen Bänder nicht in jedem Fall; beim GARCH hängt das davon ab, wie schwer der Rand der stationären Verteilung ist.
+- Mehr als 5 Prozent der geschätzten Korrelationen außerhalb dieser Bänder gelten als Evidenz gegen striktes weißes Rauschen.
+- Im Kreuzkorrelogramm werden die Bilder neben der Diagonale üblicherweise mit gaußschen Bändern bei −1,96/√n und +1,96/√n gezeichnet. Diese Bänder sind nur eine grobe Orientierung und sollen Schlussfolgerungen nicht allein tragen.
+- Für das GARCH(1,1) mit Leverage auf den Microsoft-Logrenditen 1997–2000 betragen die Standardfehler von µ, α0, α1, β und δ der Reihe nach 7,21×10^−4, 3,07×10^−5, 0,0369, 0,0673 und 0,123; der Standardfehler der t-Freiheitsgrade 6,30 ist 1,07. Die Verhältnisse aus Schätzung und Standardfehler sind 1,30, 2,54, 2,91, 11,57 und −1,45.
+- Konfidenzintervalle für Return Levels und Return Periods sollen den Fehler der Parameterschätzung der verallgemeinerten Extremwertverteilung abbilden. Dazu wird die Verteilung in der interessierenden Größe umparametrisiert, beim Return Level etwa φ gleich dem (1 − 1/k)-Quantil mit Parameter (φ, ξ, σ) statt (ξ, μ, σ), und das Intervall aus der Likelihood-Ratio-Statistik gebildet.
+- Für die S&P-Daten bis zum 16. Oktober 1987 ist die Punktschätzung des Zehnjahres-Return-Levels 4,3 % mit einem 95-Prozent-Konfidenzintervall (3,4; 7,1). Das 20-Semester-Return-Level ist 4,5 % mit Intervall (3,5; 7,4).
+- Die Punktschätzung eines 50-Jahres-Return-Levels aus 28 S&P-Jahresmaxima ist 7,0 % mit einem 95-Prozent-Konfidenzintervall (4,7; 22,2).
+- Die Return Period eines Tagesverlusts von 20,5 % hat aus den Jahresmaxima die Punktschätzung 2100 Jahre. Das 95-Prozent-Konfidenzintervall reicht von 45 Jahren bis im Wesentlichen nie. Aus den Halbjahresmaxima ist die Punktschätzung 1400 Semester, das Intervall reicht von 100 bis 1,6 Millionen Semestern.
+- Bei den 28 S&P-Jahresmaxima sind die Standardfehler von ξ̂, μ̂ und σ̂ gleich 0,21; 0,16 und 0,14. Bei 56 Halbjahresmaxima sind sie 0,15; 0,09 und 0,08.
+- Für die Schätzungen von Schwanzwahrscheinlichkeit, Value at Risk und Expected Shortfall aus der verallgemeinerten Pareto-Verteilung berücksichtigen die Konfidenzintervalle die Unsicherheit in ξ̂ und β̂ und vernachlässigen die Unsicherheit von Nu / n als Schätzer der Schwanzwahrscheinlichkeit über der Schwelle.
+- Für die wöchentlichen AT&T-Verluste über der Schwelle 2,75 % sind Punktschätzung und 95-Prozent-Konfidenzintervall des 99-Prozent-Quantils 11,7 % und (9,6; 16,1). Für den 99-Prozent-Expected-Shortfall sind sie 17,0 % und (12,7; 33,6).
+- Die Grenzen des 95-Prozent-Intervalls für den AT&T-Value-at-Risk sind die beiden Schnitte einer horizontalen Linie mit der Profil-Likelihood-Kurve des Value at Risk als Parameter der verallgemeinerten Pareto-Verteilung. Dieselbe Linie auf der Marke 99 % ergäbe ein 99-Prozent-Konfidenzintervall für die Schätzung des 99-Prozent-Quantils.
+- Für die AT&T-Wochenverluste bleibt die ξ-Schätzung über Schwellen mit 20 bis 150 Überschreitungen ungefähr bei 0,2. Ein symmetrisches 95-Prozent-Konfidenzintervall aus dem Standardfehler wird enger, wenn die Schwelle sinkt oder die Zahl der Überschreitungen steigt.
+- Ein asymptotisches 100(1 − α)%-Wald-Konfidenzintervall für die Komponente θj besteht aus den Werten θj,0, für die H0: θj = θj,0 nicht abgelehnt wird, und hat die Grenzen θ̂j ± se(θ̂j) Φ⁻¹(1 − α/2).
+- Der Standardfehler se(θ̂j) in diesem Intervall ist die Quadratwurzel des j-ten Diagonalelements von n⁻¹ I(θ̂)⁻¹ oder von n⁻¹ Ī(θ̂)⁻¹.
+- Eine asymptotische 100(1 − α)%-Konfidenzmenge für den q-dimensionalen Teilparameter θ1 ist die Menge aller θ1,0 mit ln L(θ1,0, θ̂2,0; x) ≥ ln L(θ̂1, θ̂2; x) − 0,5 c_{q, 1−α}; das sind die Werte, deren Nullhypothese der Likelihood-Ratio-Test nicht ablehnt.
+- Für q = 1 ist das Likelihood-Ratio-Konfidenzintervall die Menge aller θ1,0 mit ln L(θ1,0, θ̂2,0; x) ≥ ln L(θ̂1, θ̂2; x) − 0,5 c_{1, 1−α}.
+- Ein Likelihood-Ratio-Intervall liegt im Allgemeinen asymmetrisch um den Maximum-Likelihood-Schätzer θ̂1: der Abstand vom Schätzer zur oberen Grenze und der Abstand zur unteren Grenze sind verschieden.
+- Das Wald-Intervall liegt starr symmetrisch um θ̂j.
 
 ## Funktionsweise
 
@@ -108,6 +129,11 @@ aktualisiert: 2026-12-11
 - Efron und Tibshirani behandeln Bootstrap-Verfahren für Standardfehler, Konfidenzintervalle und andere Maße der statistischen Genauigkeit.
 - Efron wird mit Better Bootstrap Confidence Intervals als Quelle für Bootstrap-Konfidenzintervalle angeführt.
 - Die Standardfehler der Impulsantworten im S-Plus-Beispiel werden asymptotisch berechnet. Bei Lag 0 betragen sie 0,1569 für die IBM-Antwort auf den eigenen orthogonalen Schock, 0,1558 für die S&P-Antwort auf den IBM-Schock und 0,0948 für die S&P-Antwort auf den eigenen Schock.
+- Die Kurve (θ1,0, ln L(θ1,0, θ̂2,0; x)) heißt mitunter Profil-Log-Likelihood-Kurve für θ1 und erreicht ihr Maximum bei θ̂1.
+- Aus der für hinreichend großes n geltenden Näherung θ̂n ≈ Np(θ, n⁻¹ I(θ)⁻¹) werden asymptotische Konfidenzregionen für den Parametervektor θ und Intervalle für einzelne Komponenten θj gebildet.
+- Praktisch wird die erwartete Fisher-Information oft durch die beobachtete Informationsmatrix Ī(θ) = −(1/n) mal die Summe der zweiten Ableitungen ∂² ln L(θ; Xi) / (∂θ ∂θ′) ersetzt; nach dem Gesetz der großen Zahlen konvergiert Ī(θ) gegen die erwartete Information.
+- Efron und Hinkley (1978) führen an, dass die beobachtete Information in manchen Situationen zu genauerer Inferenz führt.
+- Beide Informationsmatrizen hängen von den unbekannten Parametern ab und werden üblicherweise an der Stelle θ̂ ausgewertet, als I(θ̂) oder Ī(θ̂).
 
 ## Voraussetzungen
 
@@ -125,6 +151,7 @@ aktualisiert: 2026-12-11
 
 - Die Monte-Carlo-Permutation kann im Vergleich zu White's Reality Check keine Konfidenzintervalle erzeugen, weil sie keine Hypothese über die mittlere Rendite der Regel testet; ihre Null lautet nur, dass die Ausgaben aller getesteten Regeln zufällig mit dem künftigen Marktverhalten korreliert sind.
 - Ein enges Intervall ist kein Beleg für ein brauchbares Beta, wenn der Index von der Aktie beherrscht wird. Nokia gegen den Helsinki-Index hat einen Standardfehler von nur 0,03, weil Nokia etwa 75 Prozent des Index stellte; das Beta ist eine Regression der Aktie auf sich selbst.
+- Wald- und Likelihood-Ratio-Intervalle sind asymptotische 100(1 − α)%-Bereiche und gelten für hinreichend großes n unter den Regularitätsbedingungen der Likelihood-Theorie.
 
 ## Beispiele
 

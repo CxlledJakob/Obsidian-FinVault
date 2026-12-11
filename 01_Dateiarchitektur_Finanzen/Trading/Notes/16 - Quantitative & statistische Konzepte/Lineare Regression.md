@@ -218,6 +218,13 @@ aktualisiert: 2026-12-11
 - Die Gerade lautet Y = a + bX. Die Normalgleichungen sind Summe Y = n a + b Summe X und Summe XY = a Summe X + b Summe X².
 - Der Achsenabschnitt ist a = Y quer − b mal X quer. Die Steigung ist b = (Summe XY − (Summe X mal Summe Y)/n) / (Summe X² − (Summe X)²/n), und das ist gleich rxy mal (sy/sx).
 - Ab etwa 20 Eingaben wird die Handrechnung lästig. Rechner erledigen auch multiple Regression und nichtlineare Kleinste Quadrate; die Handformeln erklären den mathematischen Vorgang, statt das Werkzeug der Lösung zu sein.
+- Die Zeitreihenregression einer einzelnen Rendite lautet Xt,j = aj + b′j Ft + εt,j; die Parameter werden mit gewöhnlichen kleinsten Quadraten geschätzt, und bedingt auf die Faktoren sollen die Fehler identisch verteilt und seriell unkorreliert sein.
+- Die multivariate Formulierung ist X = FB2 + E, und unter denselben Fehlerannahmen ist die OLS-Schätzung B̂2 = (F′F) hoch −1 mal F′X.
+- r², der Determinationskoeffizient, misst die Stärke des Zusammenhangs zwischen Aktienrendite und Faktor und wird als Anteil der durch den Faktor erklärten Variation gelesen.
+- Berndt et al. (2004) schätzen zunächst das lineare Modell fairer fünfjähriger CDS-Spread = 52,26 + 1,627 mal fünfjährige EDF plus Residuum, beide Variablen in Basispunkten, an mehr als 18.000 Beobachtungen von September 2000 bis August 2003 aus drei nordamerikanischen Branchen.
+- Das lineare Modell ist aus drei Gründen unpassend: Der Achsenabschnitt von 52,26 Basispunkten erzwingt selbst bei Ausfallwahrscheinlichkeit nahe null einen Spread um 50 Basispunkte, das Verhältnis Spread zu EDF variiert zwischen Branchen und über die Zeit, und die Beziehung zwischen Swap-Spreads und EDFs wirkt konkav.
+- Ein verfeinertes logarithmisches Regressionsmodell passt die Daten deutlich besser.
+- Über die gezeigte Regression hinaus schätzen Berndt et al. ein volles Zeitreihenmodell für die gemeinsame Entwicklung risikoneutraler und tatsächlicher Ausfallintensitäten.
 
 ## Funktionsweise
 
@@ -486,6 +493,8 @@ aktualisiert: 2026-12-11
 - Das Verkaufsbudget von Winstone soll von 2015 bis 2019 jedes Jahr verdoppelt werden, weil das Management den Marktanteil weiter aggressiv steigern will.
 - Alberich Mining regressiert den Nettogewinn Y auf den Umsatz X der Jahre 2009 bis 2013. Summe Y = 10, Summe X = 60, Summe XY = 127, Summe X² = 730, n = 5, Angaben in Millionen. Daraus folgen b = 0,7 und a = −6,4, also Yc = −6,4 + 0,7X.
 - Im Illustrationsbeispiel der partiellen Maße, Y = a + b X1 + c X2 + d X3 mit (0,82), (0,91) und (0,41) sowie R² = 0,86, hängen 82 Prozent der Variation von Y, die nicht mit X2 oder X3 verbunden ist, zusätzlich mit X1 zusammen.
+- Im Single-Index-Beispiel 3.36 liegen die univariaten r² zwischen 0,14 bei Eastman Kodak und 0,33 bei Coca-Cola; etwa 20 Prozent der Variation der Einzelrendite werden durch die Indexrendite erklärt.
+- Im PCA-Faktormodell von Beispiel 3.38 sind die r² höher; Intel wird mit 0,75 am besten erklärt, weiter Microsoft 0,56, Hewlett-Packard 0,55, Coca-Cola und Wal-Mart je 0,42, Disney 0,41, Philip Morris und IBM je 0,35, McDonald’s 0,34 und Eastman Kodak 0,18.
 
 ## Unterschiedliche Quellenpositionen
 

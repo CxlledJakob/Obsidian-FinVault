@@ -21,6 +21,7 @@ aktualisiert: 2026-12-11
 - Ein Szenario ist die Proforma unter einer bestimmten Bedingung. Die Szenarioanalyse wiederholt die Proforma unter alternativen Zukünften.
 - Ein Value-at-Risk-Profil ist die Verteilung der Werte über die möglichen Ergebnisse, also wie der Wert vom erwarteten Wert abweichen kann. Es ist nicht das VaR eines Handelportfolios.
 - In der Szenarioanalyse werden erwartete Cashflows und Assetwerte unter verschiedenen Szenarien geschätzt, um die Wirkung des Risikos auf den Wert zu sehen. Die engste Form betrachtet den besten Fall, den wahrscheinlichsten Fall und den schlechtesten Fall, danach wird die Analyse verallgemeinert.
+- Im szenariobasierten Ansatz betrachtet man mögliche künftige Änderungen der Risikofaktoren, etwa einen Anstieg wichtiger Wechselkurse um 10 Prozent, einen gleichzeitigen Rückgang wichtiger Aktienindizes um 20 Prozent oder einen gleichzeitigen Anstieg wichtiger Zinsen weltweit, und misst das Risiko als den maximalen Portfolioverlust über alle Szenarien, wobei bestimmte extreme Szenarien herabgewichtet werden können.
 
 ## Kernaussagen
 
@@ -107,6 +108,9 @@ aktualisiert: 2026-12-11
 - Ein Aktiensplit ändert bei sonst gleichen Bedingungen die ökonomische Position nicht, nur die Verbuchung, sodass das Eigenkapital erhalten bleibt. Theta, Vega und Rho bleiben gleich. Angepasst werden Delta und Gamma.
 - Die Sicherheit von Zins und Tilgung wird mit der historischen Deckung von Zins und Tilgungsfonds und mit Pro-forma-Rechnungen dieser Deckung auf Basis von EBIT-Projektionen geprüft.
 - Welche Rendite der Analyst verwendet, die bis zur Endfälligkeit oder die bis zur ersten Kündigung, hängt von seiner langfristigen Zinsprognose ab.
+- Kohärente Risikomaße auf endlichen Zustandsräumen sind genau die Maße aus verallgemeinerten Szenarien: zu einer Menge P von Wahrscheinlichkeitsmaßen ist das Maß von L das Supremum der Erwartungswerte von L unter den Maßen in P. Der Definitionsbereich sind die Verluste, deren Betrag unter jedem Maß in P endlichen Erwartungswert hat.
+- Ist der Zustandsraum endlich, gibt es zu jedem kohärenten Risikomaß auf allen reellwertigen Verlusten eine solche Menge P. Die Kennzeichnung auf unendlichen Räumen ist technischer; Delbaen (2000, 2002) behandelt sie. Artzner und Koautoren (1999) kennzeichnen die kohärenten Maße über verallgemeinerte Szenarien.
+- Szenariobasierte Risikomaße werden in der Praxis an der Chicago Mercantile Exchange verwendet. Die Axiomatik der Risikomaße berührt die älteren Axiomensysteme für Prämienprinzipien in der Versicherungsmathematik, etwa Goovaerts und Koautoren (2003).
 
 ## Funktionsweise
 
@@ -139,6 +143,9 @@ aktualisiert: 2026-12-11
 - Ein Plan braucht die Zustimmung des Insolvenzrichters sowie die Mehrheit der Anzahl und zwei Drittel des Dollarbetrags jeder Gläubigerklasse.
 - Die Steigung ist die Änderung des Positionswerts geteilt durch die Änderung des Basispreises. Aus dem Geld ist sie null. Im Geld ist sie beim Long-Call plus 1, beim Short-Call minus 1, beim Long-Put minus 1 und beim Short-Put plus 1. Ein Long-Basiswert hat immer die Steigung plus 1, ein Short-Basiswert immer minus 1.
 - Long-Call und Long-Put desselben Ausübungspreises haben unter dem Strike zusammen die Steigung minus 1 und darüber plus 1. Der Wert steigt, wenn der Basispreis sich in beide Richtungen vom Strike entfernt. Die Position hängt von der Größe der Bewegung ab, nicht von der Richtung.
+- Formal ist bei einer Menge von Risikofaktoränderungen und Gewichten zwischen 0 und 1 einschließlich das Risiko das Maximum der Produkte aus Gewicht und Verlustoperator, angewandt auf das jeweilige Szenario.
+- Ist der Verlust bei unveränderten Risikofaktoren null, lässt sich jedes solche Produkt als Erwartungswert unter einem Maß lesen, das dem Szenario die Masse des Gewichts und dem Ursprung die Masse eins minus Gewicht zuordnet.
+- Ersetzt man diese Menge von Maßen durch eine beliebige Teilmenge aller Wahrscheinlichkeitsmaße auf dem Raum der Risikofaktoränderungen, heißt das Maximum der zugehörigen Erwartungswerte ein verallgemeinertes Szenario; verallgemeinerte Szenarien sind wichtig in der Theorie kohärenter Risikomaße.
 
 ## Voraussetzungen
 
@@ -177,6 +184,9 @@ aktualisiert: 2026-12-11
 - Mit mehr Szenarien und größerer Unsicherheit wird die Szenarioanalyse komplizierter und potenziell nützlicher.
 - Am riskanten Ende des Spektrums liegen Ames Department Stores und Integrated Resources, am risikoarmen Ende die gesicherten Anleihen der Public Service Company of New Hampshire und von Jones & Laughlin Steel.
 - Zins- und Dividendenrisiko von Volatilitätsspreads ist gewöhnlich klein gegen Gamma- und Vega-Risiko. Bei großer Position und wesentlichem Änderungsrisiko von Zins oder Dividende ist es trotzdem zu beachten. Verfallen alle Optionen gleichzeitig, bleibt das Risiko relativ klein, weil alle mit demselben Forwardpreis bewertet werden; Straddles, Strangles, Ratio Spreads und Butterflies ändern sich nur leicht, wenn Zins oder Dividende den Forwardpreis verschieben. Calendar Spreads nutzen zwei Forwardpreise, sodass lange und kurze Optionen unterschiedlich reagieren. Bei Futures-Optionen ist der Zinseffekt je nach Settlement meist klein und wird als Risiko des Basispreises bewertet, nicht als Zinsrisiko.
+- Szenariomaße sind sehr nützlich für Portfolios mit einer relativ kleinen Menge von Risikofaktoren und ergänzen Maße, die auf Statistiken der Verlustverteilung beruhen.
+- Das Hauptproblem ist, eine geeignete Menge von Szenarien und Gewichten zu bestimmen; der Vergleich von Portfolios, die von verschiedenen Risikofaktoren betroffen sind, ist schwierig.
+- Risikomaße auf der Verlustverteilung sollen durch Information aus hypothetischen Szenarien ergänzt werden.
 
 ## Beispiele
 
@@ -259,6 +269,9 @@ aktualisiert: 2026-12-11
 - Die Proforma-Bilanz 2015, ebenfalls in Millionen beschriftet, zeigt Gesamtaktiva 11.500, kurzfristige Verbindlichkeiten 7.726, keine festen Verbindlichkeiten, Stammaktien 1.466, eingezahltes Agio 225 und verdienten Überschuss 2.083.
 - Für die Old Conservative wird ein Managementwechsel mit Wahrscheinlichkeit etwa 0,4 durchgerechnet: überschüssige Reserven in neue Kredite, zusätzlich 1.000.000 Dollar neue Sichteinlagen, deren Erzeugungs- und Kreditkosten 40.000 Dollar betragen, und Umschichtung von 20 Millionen Dollar aus marktfähigen Wertpapieren in Kredite, bei sonst konstanten Variablen.
 - Die Bank hält 20 Prozent Reserve gegen Sichteinlagen von 50 Millionen Dollar und 4 Prozent gegen Termineinlagen von 60 Millionen Dollar; gesetzliche Reserven sind Kassenbestand plus Einlagen bei der zuständigen Federal Reserve Bank.
+- Die Chicago Mercantile Exchange bestimmt die Initial Margin eines einfachen Portfolios aus einem Future sowie Call- und Put-Optionen darauf über sechzehn Szenarien.
+- Die ersten vierzehn Szenarien bestehen aus einer Auf- oder Abwärtsbewegung der Volatilität, kombiniert mit keiner Bewegung oder einer Auf- oder Abwärtsbewegung des Futures-Preises um ein Drittel, zwei Drittel oder drei Drittel einer vorgegebenen Spanne; ihre Gewichte sind eins.
+- Zwei zusätzliche extreme Szenarien haben die Gewichte 0,35; die von der Börse als Margin verlangte Kapitalmenge wird als das Maximum der gewichteten Szenarioverluste berechnet.
 
 ## Unterschiedliche Quellenpositionen
 

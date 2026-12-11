@@ -228,6 +228,17 @@ aktualisiert: 2026-12-11
 - Das Marktmodell verwendet einen Marktindex, der eine Teilmenge des CAPM-Marktportfolios ist, und ist kein Marktgleichgewichtsmodell; sein Beta ähnelt dem CAPM-Beta.
 - Das CAPM trennt das Gesamtrisiko eines Wertpapiers in eine Markt- und eine Nichtmarktkomponente. Ein Teil lässt sich wegdiversifizieren, der andere nicht.
 - Bei Beta 1,0 soll die Aktie langfristig etwa die Marktrendite bringen. Eine erwartete Rendite von 20 Prozent bei diesem Beta liegt deutlich über der Securities Market Line, und der Kurs sollte steigen, bis die erwartete Rendite auf 9 bis 10 Prozent fällt.
+- Im Ein-Faktor-Modell gilt E(Xj) = aj + Bj E(F); die höchsten Werte von B entsprechen den sogenannten High-Beta-Aktien, die potenziell hohe erwartete Renditen relativ zum Markt bieten, aber oft riskantere Titel sind.
+- Sharpes Single-Index-Modell ist ein beobachtbares Ein-Faktor-Modell: die Faktorreihe ist die Rendite eines Marktindex, und die einzelnen Aktienrenditen werden durch diese Marktrendite erklärt.
+- Der Determinationskoeffizient r² misst den Anteil der Variation der Aktienrendite, der durch die Variation der Marktrendite erklärt wird.
+- Im Faktormodell von CreditMetrics und KMV, nach Standardisierung der Ränder auf die Standardnormalverteilung, gilt X = BF + ε mit F ∼ Np(0, Ω), p < m, Ladungsmatrix B und von F unabhängigen, untereinander unabhängigen normalen Fehlern ε. F steht für Länder- und Brancheneffekte.
+- Das systematische Risiko von Xi ist βi = b′i Ω bi, der von den gemeinsamen Faktoren erklärte Anteil der Varianz. Das idiosynkratische Risiko ist var(εi) = 1 − βi, weil var(Xi) = 1 ist.
+- Die Kovarianz von X ist die Korrelationsmatrix P = BΩB′ + Υ, wobei Υ die diagonale Kovarianz von ε ist.
+- Bei KMV gelten die Faktoren als beobachtbar. Eine Zeitreihe der Faktorrenditen entsteht aus Indizes der Vermögenswerte börsennotierter Firmen. Die Ladungen in B werden mit nichtquantitativen ökonomischen Argumenten und Regression bestimmt.
+- Im äquivalenten Bernoulli-Mischungsmodell haben die individuellen stochastischen Ausfallwahrscheinlichkeiten eine Probit-Normal-Verteilung mit µi = Φ⁻¹(p̄i)/√(1 − βi) und σi² = βi/(1 − βi).
+- Im Einfaktor-Äquikorrelationsmodell Zi = √ρ F + √(1 − ρ) εi ist ρ zugleich die Asset-Korrelation und das systematische Risiko jedes Schuldners der homogenen Gruppe.
+- In der IRB-Formel von Basel II liegt ρ im Intervall (0,12, 0,24) und wird als Asset-Korrelation gelesen. Das Risikokapital der Gegenpartei i ist für den Anpassungsfaktor c = 1 ihr asymptotischer Beitrag zum 99,9-Prozent-VaR in einem Einfaktor-Gauß-Schwellenmodell mit dieser Korrelation.
+- Basel II setzt ρ durch feste Regeln, unabhängig von den wahren Asset-Korrelationen und unabhängig von der Struktur des konkreten Portfolios.
 
 ## Funktionsweise
 
@@ -378,6 +389,9 @@ aktualisiert: 2026-12-11
 - Bessere Einsicht als der Markt brächte im Beispiel 2 Prozentpunkte mehr, 12 minus 10. Einsicht in die Muster der Markterwartungen könnte zusätzlich 20 Prozentpunkte bringen, 32 minus 12.
 - Das Beta von AFS wurde mit dem S&P 500 inklusive Dividenden aus monatlichen Daten über zehn Jahre, 120 Punkte, berechnet und liegt bei etwa 1,00, also nahe am Risiko des Gesamtmarkts.
 - Seit 1926 lag die langfristige Rendite mittelgroßer bis großer Aktien bei 9 bis 10 Prozent. Der risikolose Zins lag bei etwa 3 Prozent, die Marktrisikoprämie bei 6 bis 7 Prozent. Für AFS mit Beta 1,0 werden deshalb Eigenkapitalkosten von 9,5 Prozent angesetzt.
+- Im Beispiel 3.36, zehn Dow-Jones-30-Tagesrenditen von 1992 bis 1998 mit der Rendite des Dow-Jones-30-Index als Faktor, haben die vier Technologietitel die höchsten Betas: Hewlett-Packard 1,12, Intel 1,12, Microsoft 1,11 und IBM 1,07.
+- Die übrigen Betas in diesem Beispiel sind Disney 1,03, Wal-Mart 1,02, Coca-Cola 1,01, Philip Morris 0,87, McDonald’s 0,86 und Eastman Kodak 0,77.
+- Der höchste r² in Beispiel 3.36 ist der von Coca-Cola mit 33 Prozent; im Allgemeinen erklärt die Marktrendite etwa 20 Prozent der Variation der Einzelaktienrendite, der niedrigste ausgewiesene r² ist 0,14 bei Eastman Kodak.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-11
 ---
 
 # Stress Test
@@ -37,6 +37,19 @@ aktualisiert: 2026-12-01
 - Bei schnellem Fall kann das Überleben vor der Theorie stehen: Puts zum Markt kaufen, auch zu überhöhten Preisen und bei steigender impliziter Volatilität.
 - Ist die Firma ein Übernahmeziel, ist wenigstens ein Teil des Aufwärtsrisikos zu decken, etwa durch höhere Calls, auch wenn diese wegen der bekannten Übernahme teuer sind.
 - Die Analyse deckt nicht jede Lage. Ändert sich die implizite Volatilität anders als erwartet, ist die Analyse falsch und die Handlung muss sich den neuen Bedingungen anpassen.
+- Die Schranken für ein Risikomaß eines aggregierten Verlusts, wenn nur die Randverteilungen bekannt sind, lassen sich als Stresstest des Risikomaßes bezüglich der Abhängigkeitsstruktur lesen. Der obere Wert ist die schlimmstmögliche Risikoausprägung der Position. Scharf heißt eine Schranke, wenn jede engere Schranke von irgendeinem Zufallsvektor verletzt wird, der mit den gegebenen Rändern vereinbar ist.
+- Typische Aggregate in diesem Stresstest sind die Summe der Verluste, der maximale Einzelverlust, ein Excess-of-Loss-Vertrag als Summe der positiven Überschüsse über Schwellen, ein Stop-Loss auf die Summe und eine kombinierte Position, die den größten Verlust nur zahlt, wenn die Summe ihr hohes Quantil überschreitet. Im Kreditrisiko kann die letzte Position einem Korb entsprechen, der den größten Verlust nur bei einem sehr hohen Gesamtverlust auszahlt.
+- Verallgemeinerte Szenarien erzeugen das kohärente Maß als Supremum der Erwartungswerte von L unter allen Wahrscheinlichkeitsmaßen einer Menge P, eingeschränkt auf Verluste mit endlichem Erwartungsbetrag unter jedem dieser Maße. Auf einem endlichen Zustandsraum ist jedes kohärente Risikomaß von dieser Form. Szenariobasierte Maße werden an der Chicago Mercantile Exchange verwendet.
+- Die oberen VaR-Schranken bei gegebenen Rändern sind der Abhängigkeitstresstest. Bei zwei standardnormalen Risiken liegt der schlimmstmögliche VaR der Summe bei 95 Prozent bei 3,92, der komonotone Vergleichswert bei 3,29. Abbildung 6.1 zeigt die Worst-Case-Kurve über der komonotonen Kurve.
+- Für identische Pareto-Ränder Pa(1,5, 1) mit Erwartungswert 2 gibt Tabelle 6.1 die dualen Oberschranken und die komonotonen Werte der Summe in Tausend. Bei 56 Risiken und α = 0,99 stehen 3,32 gegen 1,15, bei 1000 Risiken und α = 0,999 stehen 294,47 gegen 99,00. In jedem Feld der Tabelle, Dimensionen 8, 56, 100 und 1000 sowie Niveaus 0,90, 0,95, 0,99 und 0,999, liegt die duale Schranke über dem komonotonen Wert. Die Größen 8 und 56 gehören zum operationellen Risiko mit bis zu 56 Klassen und VaR bei 99 Prozent oder höher, 100 und 1000 zu typischen Kreditportfolios.
+- Ein angepasstes Modell der verallgemeinerten Extremwertverteilung für Blockmaxima dient der Analyse von Stressverlusten auf zwei Wegen: die Häufigkeit des Stressereignisses festlegen und seine Größe schätzen, das Return-Level-Problem, oder die Größe festlegen und die Häufigkeit schätzen, das Return-Period-Problem.
+- Das k-n-Block-Return-Level ist das (1 − 1/k)-Quantil der Verteilung des n-Block-Maximums und wird grob als das Niveau gelesen, das im Mittel in einem von k Blöcken überschritten wird. Der Zehn-Handelsjahr-Return-Level rechnet mit 260 Handelstagen je Jahr, nur als Durchschnitt.
+- Die Return Period des Ereignisses, dass das n-Block-Maximum die Schwelle u überschreitet, ist 1 geteilt durch die Überlebensfunktion von H an der Stelle u. Sie ist so definiert, dass das zugehörige Return-Level gleich u ist. Bei starker Clusterneigung können innerhalb dieses einen Blocks mehrere Überschreitungen von u auftreten.
+- Aus den S&P-Daten bis zum Abend des 16. Oktober 1987 ist das Zehnjahres-Return-Level 4,3 % mit 95-Prozent-Konfidenzintervall (3,4; 7,1), das 20-Semester-Return-Level 4,5 % mit Intervall (3,5; 7,4).
+- Der S&P-Fall vom 19. Oktober 1987 um 20,5 % an einem Tag liegt außerhalb des 95-Prozent-Intervalls für einen Zehnjahresverlust. Die Punktschätzung eines 50-Jahres-Return-Levels ist 7,0 % mit Intervall (4,7; 22,2), sodass der Crash nahe der Obergrenze des Intervalls für dieses seltenere Ereignis liegt.
+- Die Return Period eines Verlusts von 20,5 % hat aus den Jahresmaxima die Punktschätzung 2100 Jahre, das 95-Prozent-Intervall reicht von 45 Jahren bis im Wesentlichen nie. Aus den Halbjahresmaxima ist die Punktschätzung 1400 Semester, das Intervall reicht von 100 bis 1,6 Millionen Semestern.
+- Am 16. Oktober 1987 ließ sich über ein Ereignis dieser Größenordnung mit den vorhandenen Maxima nichts Sinnvolles sagen. 28 Maxima sind zu wenige für ein 50-Jahres-Ereignis.
+- Bei den dänischen Feuerschäden von 1980 bis 1990 lässt sich mit der angepassten verallgemeinerten Pareto-Verteilung die erwartete Schadenhöhe schätzen, gegeben dass der Schaden eine vorgegebene Schicht erreicht, etwa die Schwelle von 10 Millionen Kronen oder eine höhere Schwelle, über die lineare mittlere Exzessfunktion.
 
 ## Funktionsweise
 
@@ -50,6 +63,8 @@ aktualisiert: 2026-12-01
 ## Regeln und Kriterien
 
 - Für die VaR-Berechnung nennt der Text als interessierende Wahrscheinlichkeit p = 0,01 im Risikomanagement und p = 0,001 im Stresstest.
+- Im fortgeschrittenen Messansatz müssen Banken Stressszenarien sowohl für die Verlusthöhe, als Parameterschocks auf die Modellparameter, als auch für die Korrelation zwischen Verlustarten ergänzen.
+- Diese Stressszenarien treten neben interne Daten repetitiver Hochfrequenzverluste über drei bis fünf Jahre und relevante externe Daten nicht-repetitiver Niederfrequenzverluste.
 
 ## Risiken und Grenzen
 

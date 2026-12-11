@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-11
 ---
 
 # Parameterstabilität
@@ -41,6 +41,10 @@ aktualisiert: 2026-11-05
 - Nach einem jüngeren schweren Drawdown ist zweifelhaft, ob diese Erwartungen noch gelten; die Erfahrung bevorzugt dann Kelly auf jede Strategie einzeln.
 - Indikatoren nutzen Parameter, etwa die Länge eines gleitenden Durchschnitts; Handelsplattformen erlauben, sie zur Maximierung der Performance auf dem gewählten Datensatz zu variieren, was Optimierung heißt.
 - Die Berechnungsperiode eines Oszillators kann für ein bestimmtes Symbol optimiert werden, um das beste Timing für Ein- und Ausstiege zu erhalten.
+- Bei den wöchentlichen AT&T-Verlusten bleiben die Schätzungen von ξ über Schwellen, die zwischen 20 und 150 Überschreitungen liefern, ungefähr konstant um 0,2.
+- Die Unsicherheit über ξ, gemessen an einem symmetrischen 95-Prozent-Intervall aus dem Standardfehler, nimmt ab, wenn die Schwelle gesenkt oder die Zahl der Schwellenüberschreitungen erhöht wird.
+- Die Punktschätzungen des 99-Prozent-Value-at-Risk bleiben über diese Schwellen bemerkenswert konstant um etwa 12 %. Der 99-Prozent-Expected-Shortfall variiert mäßig und folgt im Wesentlichen der Variabilität von ξ.
+- Verschiedene Schwellen führen bei den AT&T-Wochenverlusten nicht zu drastisch verschiedenen Schlüssen über ξ, den 99-Prozent-Value-at-Risk und den Expected Shortfall.
 
 ## Funktionsweise
 
