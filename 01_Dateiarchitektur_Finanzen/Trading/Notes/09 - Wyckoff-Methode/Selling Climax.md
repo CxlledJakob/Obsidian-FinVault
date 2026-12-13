@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Selling Climax
@@ -46,6 +46,10 @@ aktualisiert: 2026-10-30
 - Erscheint sie, ist sie für einen Volume-Price-Händler sofort sichtbar, auf dem Monats-, Wochen- oder Tageschart.
 - Volumen lässt sich nicht verstecken, deshalb lässt sich auch diese Phase nicht aus dem Chart nehmen.
 - Ein gleichmäßiger Aufwärtstrend kann viele Monate laufen und dann mit einer Selling Climax den Dampf verlieren.
+- Selling Climaxes sind normalerweise bullisch.
+- Steigt der Preis aus einem Selling Climax bei fallendem Volumen, ist das normal und eine Ausnahme davon, dass steigender Preis bei fallendem Volumen bärisch ist.
+- Steigender Preis bei fallendem Volumen ist als bärisches Merkmal die Norm, die Regel arbeitet aber nicht in jeder Chartsituation.
+- Rekordvolumen ist im Vergleich zu Selling Climax, fallendem Volumen und steigendem Volumen allgemein das stärkste und verlässlichere Signal, auch wenn es kein perfekter Indikator ist.
 
 ## Funktionsweise
 
@@ -88,6 +92,7 @@ aktualisiert: 2026-10-30
 ## Unterschiedliche Quellenpositionen
 
 - Viele bezeichnen Klimaxe aus der Sicht der eigenen Orders umgekehrt. Hier bildet der Selling Climax den Verkauf der Insider am Hoch ab, der Buying Climax ihren Kauf am Tief.
+- Ein milder Selling Climax liegt vor, wenn der Preisoszillator mäßig überverkauft und die Volumenreihe überkauft ist.
 
 ## Eigene Erkenntnisse
 

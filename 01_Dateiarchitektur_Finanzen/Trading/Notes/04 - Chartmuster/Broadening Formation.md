@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/04 - Chartmuster/04 - Chartmuster|04 - Chartmuster]]"
 weitere_hauptthemen: []
 unterthema: "Dreiecke und Keile"
@@ -10,16 +10,15 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Broadening Formation
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Eine kleine Broadening Formation hat auseinanderlaufende Trendlinien und entspricht keinem der in diesem Kapitel beschriebenen Muster Flagge, Wimpel oder Keil.
 
 ## Kernaussagen
 
@@ -41,6 +40,7 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Muster A im ADC-Telecom-Chart hat divergierende Trendlinien und ist, wenn überhaupt eines der kleinen Muster, eine kleine Broadening Formation.
 
 ## Unterschiedliche Quellenpositionen
 

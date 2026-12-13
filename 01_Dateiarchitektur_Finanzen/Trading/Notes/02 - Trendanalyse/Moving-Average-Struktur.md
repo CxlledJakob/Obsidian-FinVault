@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Moving-Average-Struktur
@@ -34,6 +34,10 @@ aktualisiert: 2026-11-29
 - Ausgangspunkt ist die Position des Traders. Ist er long, während beide Durchschnitte negativ sind, ist er counter-trend. Ist er short, während beide positiv sind, ist er ebenfalls counter-trend.
 - Wer im Countertrend short ist, zählt als long den Trend. Dafür werden die Vorzeichen von Tabelle 2.3 umgedreht.
 - Eine Trendwende liegt vor, wenn der kurze Durchschnitt negativ zu drehen beginnt. Ein neuer Trend liegt vor, wenn der kurze Durchschnitt im Countertrend positiv dreht, und das kann auch ein False Breakout sein.
+- Ein gewichteter gleitender Durchschnitt gewichtet die Daten nach vorn. Ein einfacher behandelt alle Daten gleich. Ein exponentieller gewichtet die Daten ebenfalls nach vorn.
+- Ein zentrierter gleitender Durchschnitt bildet Trendwechsel genauer ab und löst Signale weniger rechtzeitig aus. Ein nicht zentrierter löst Kauf- und Verkaufssignale aus, wenn der Preis ihn kreuzt.
+- Je kürzer die Zeitspanne, desto größer die Empfindlichkeit. Je länger die Zeitspanne, desto bedeutsamer das Signal.
+- Richtungswechsel eines gleitenden Durchschnitts sind bedeutsamer als Kreuzungen und weniger rechtzeitig.
 
 ## Voraussetzungen
 
@@ -45,6 +49,12 @@ aktualisiert: 2026-11-29
 
 - Dreht der kurze Durchschnitt negativ, kann ein Ausstieg oder eine kleinere Positionsgröße die Performance verbessern.
 - Wer sich als Trendtrader sieht, soll so viele Tage wie möglich long im Trend sein und kann 75 bis 80 Prozent der Zeit dort liegen. Der Text sagt, der Trend sei der Freund.
+- Unter sonst gleichen Bedingungen ist eine Kreuzung am verlässlichsten, wenn der Durchschnitt relativ flach verläuft.
+- Die 3-Prozent-Crossover-Regel passt eher zu einem gleitenden Durchschnitt mit einer Zeitspanne von 40 Wochen als zu 10 Tagen, 10 Wochen oder 120 Stunden.
+- Eine brauchbare Kombination sind ein 10-Tage- und ein 25-Tage-SMA. Ein 10- und ein 11-Tage-SMA, ein 3- und ein 65-Wochen-EMA sowie ein 30- und ein 31-Stunden-SMA liegen zu nah beieinander oder zu weit auseinander und sind praktisch nicht brauchbar.
+- Kommen drei gleitende Durchschnitte mit deutlich verschiedenen Zeitspannen zusammen, sind Käufer und Verkäufer im Gleichgewicht, und der Preis steht vor einer relativ großen Bewegung in eine der beiden Richtungen.
+- Einen gleitenden Durchschnitt vorzuziehen, verringert die Whipsaws, und manche Signale kommen weniger rechtzeitig. Sind Zeitspanne und Zahl der vorgezogenen Perioden sorgfältig gewählt, ist das ein guter Ansatz.
+- Trendlinien können die Analyse gleitender Durchschnitte wirksamer machen. Werden Trendlinie und Durchschnitt ungefähr gleichzeitig durchstoßen, verstärken sich beide Ereignisse.
 
 ## Risiken und Grenzen
 
@@ -54,6 +64,7 @@ aktualisiert: 2026-11-29
 - Ein Beispiel hält den S&P 500 long, wenn das Verhältnis aus Schlusskurs des Dow-Jones-Transportation-Average und Schlusskurs des S&P 500 über seinem 50-Tage-Durchschnitt liegt, und sonst short.
 - Tabelle 2.4, ein Jahresbeispiel mit 252 Tagen und 8,9 Prozent Rendite: Trend 162 Tage, 64 Prozent der Tage, plus 9,8 Prozent. Trendwende 39 Tage, 15 Prozent, minus 2,2 Prozent. Neuer Trend 29 Tage, 12 Prozent, plus 2,4 Prozent. Countertrend 22 Tage, 9 Prozent, minus 1,1 Prozent.
 - Der Fließtext nennt für dieselbe Trendwende minus 2,4 Prozent bei 15 Prozent der Handelstage.
+- Im Chart mit zwei Durchschnitten über je 50 Tage ist die durchgezogene Linie der gewichtete Durchschnitt, weil sie als frontgewichtete Linie schneller dreht.
 
 ## Unterschiedliche Quellenpositionen
 

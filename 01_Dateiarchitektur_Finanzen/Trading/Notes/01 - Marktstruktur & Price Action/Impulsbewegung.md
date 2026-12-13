@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Impulsbewegung
@@ -57,6 +57,9 @@ aktualisiert: 2026-11-29
 - Das Ende des Anstiegs kann die langfristigen Trendlinien in einem Throw-over übertreffen.
 - Eine vollendete Formation folgt von Anfang bis Ende allen Regeln und Leitlinien.
 - Das Dreieck der Welle IV alterniert mit dem Zigzag der Welle II.
+- Eine primäre Intermediate-Preisbewegung entwickelt sich in Richtung des Haupttrends.
+- Sie dauert tendenziell viel länger und hat ein größeres Ausmaß als eine sekundäre Korrektur.
+- Preisbewegungen in Trendrichtung enden seltener als Whipsaws als Contratrend-Bewegungen.
 
 ## Funktionsweise
 

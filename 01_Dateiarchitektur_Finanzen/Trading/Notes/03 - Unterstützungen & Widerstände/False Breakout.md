@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # False Breakout
@@ -49,6 +49,8 @@ aktualisiert: 2026-11-29
 - Preisumkehren fallen immer wieder nicht mit den Umkehren des Trendindikators zusammen.
 - Ein New Trend, bei dem der kurzfristige gleitende Durchschnitt im Countertrend positiv dreht, kann der Beginn eines neuen Trends oder ein False Breakout sein.
 - Wer in dieselbe Richtung long geht wie der kürzere Durchschnitt, soll vorsichtig vorgehen.
+- Ein einzelner Fehlausbruch kann die Bedeutung einer Trendlinie erhöhen: am Gipfel 1987, markiert durch den Rechtspfeil, konnte der Preis nicht über der Linie halten und zeigte damit ihre Bedeutung als Widerstandsbereich.
+- Zu viele Brüche dieser Art würden die Bedeutung der Linie senken.
 
 ## Funktionsweise
 

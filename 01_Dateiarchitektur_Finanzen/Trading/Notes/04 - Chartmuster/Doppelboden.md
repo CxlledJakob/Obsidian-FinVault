@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/04 - Chartmuster/04 - Chartmuster|04 - Chartmuster]]"
 weitere_hauptthemen: []
 unterthema: "Umkehrmuster"
@@ -10,13 +10,11 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Doppelboden
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
@@ -35,12 +33,14 @@ aktualisiert: 2026-10-26
 
 ## Regeln und Kriterien
 
+- Idealerweise ist das Volumen bei der Bildung des zweiten Bodens deutlich geringer als beim ersten Boden.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Im Chart von Consol Stores CP ist ein Doppelboden markiert, zusammen mit einem Kopf-Schulter-Top und einem gescheiterten umgekehrten Kopf-Schulter.
 
 ## Unterschiedliche Quellenpositionen
 

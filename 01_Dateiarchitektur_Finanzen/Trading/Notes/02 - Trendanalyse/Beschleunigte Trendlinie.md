@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/02 - Trendanalyse/02 - Trendanalyse|02 - Trendanalyse]]"
 weitere_hauptthemen: []
 unterthema: "Trendlinien"
@@ -10,19 +10,20 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Beschleunigte Trendlinie
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Ein extrem scharfer Aufwärtstrend oder Abwärtstrend ist nicht haltbar.
+- Der Antwortschlüssel wertet die Verletzung einer Trendlinie mit extrem steilem Anstiegswinkel als eher von einer Umkehr als von einer Konsolidierung gefolgt; die Erläuterung erwartet danach eine Fortsetzung des Trends in langsamerem Tempo.
+- Die im Chart des S&P Composite dargestellte Eigenschaft ist ein Exhaustion-Move.
 
 ## Funktionsweise
 

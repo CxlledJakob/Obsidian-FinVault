@@ -264,6 +264,16 @@ aktualisiert: 2026-12-13
 - Bei erhöhtem allgemeinem Risiko, gezeigt durch gestiegene Volatilität, wird diese Hurdle angehoben; die Regel gilt breit, wenn die Variation allgemein steigt und nicht auf bestimmte Sektoren oder Aktien fokussiert ist.
 - Länger in einem lokalen Trend zu warten ist ein Dauerkriterium statt eines Kriteriums der erwarteten Rendite.
 - Algorithmen werden von Menschen entworfen und kodiert, deshalb steckt die Regel, auf einen deutlichen Rückgang zu warten, in ihrem Verhalten, auch ohne dass sie Furcht haben.
+- Mechanische Systeme ersetzen Urteil und Denken nicht.
+- Besser ist eine profitabel konsistente, unvollkommene historische Passung über viele Wertpapiere als eine perfekte Passung an einem Papier oder ein riesiger Gewinn aus einem oder zwei Signalen.
+- Gut entworfene mechanische Systeme entfernen die Subjektivität und lassen an jeder lohnenden Bewegung teilnehmen.
+- Nachteile automatisierter Systeme: Backtesting bildet nicht notwendig das tatsächliche Geschehen ab, Zufallsereignisse gefährden ein schlecht konzipiertes System, und auch die besten Systeme versagen über lange Phasen.
+- Ein Kaufsignal ohne gegenläufiges Verkaufssystem heißt, das System ist nicht präzise entworfen.
+- Geht mit einem bewährten System das ganze Kapital verloren, wurden wahrscheinlich nicht alle Signale fraglos befolgt, nicht genug Kapital für die schlimmste Verlustserie der Testperiode vorgehalten oder nicht über mehrere Systeme diversifiziert.
+- Hebel übertreibt Gewinne und Verluste, hängt von ihrer Reihenfolge ab und garantiert bei profitabel getesteten Systemen keine größeren Gewinne. Ein Kontountergang ist nicht ausgeschlossen.
+- Die schlimmste Verlustkette von einem Open-Equity-Hoch ist der größte Drawdown.
+- Eine konsistent steigende Equity-Kurve ist einer zu volatilen und einer verlierenden vorzuziehen.
+- Zu wenige Regeln machen Stichprobe und Echtzeit nicht unprofitabel, die Drawdown-Größe bleibt bei einem profitablen System wichtig, und ein großer Gewinn am Anfang der Echtzeit sichert das System nicht.
 
 ## Funktionsweise
 

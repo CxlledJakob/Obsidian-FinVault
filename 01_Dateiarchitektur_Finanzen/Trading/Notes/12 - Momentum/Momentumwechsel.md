@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Momentumwechsel
@@ -27,6 +27,7 @@ aktualisiert: 2026-10-30
 - Die langsame Linie eines Indikators ist gewöhnlich nur ein gleitender Durchschnitt der schnellen Linie und reagiert langsamer auf eine Momentumänderung.
 - Eine bärische Momentumumkehr ist der Wechsel von einem bullischen zu einem bärischen Momentumtrend; bei einem Zweilinien-Indikator kreuzt die schnelle Linie unter die langsame.
 - Eine bullische Momentumumkehr ist der Wechsel von einem bärischen zu einem bullischen Momentumtrend; die schnelle Linie kreuzt über die langsame.
+- Momentum-Trendumkehren sind neben den Momentum-Eigenschaften eine der zwei großen Gruppen der Momentum-Deutung.
 
 ## Kernaussagen
 
@@ -141,9 +142,13 @@ aktualisiert: 2026-10-30
 - Ist das höhere Tagesmomentum bärisch überverkauft und das Tief in der Lage einer Welle 5 von 5, wird der Schutzstop näher an den Markt gezogen.
 - Wird der Einstieg ausgeführt, liegt der initiale Schutzstop einen Tick unter dem Swing-Tief oder über dem Swing-Hoch, das vor dem Einstieg entstanden ist.
 - Eine vollständig objektive Ausstiegsform zieht den Stop nach einer Momentum-Umkehr am One-Bar-High oder One-Bar-Low nach.
+- Nulllinien-Kreuze von Oszillatoren erzeugen die meiste Zeit zu viele Whipsaws für einen praktischen Nutzen. Ausnahmen gibt es vor allem bei langfristigen Zeitrahmen. Die langfristige Historie muss zeigen, dass der Ansatz für den gewählten Titel und Zeitrahmen trägt.
+- Durchstoßen Preis und Momentum gleichzeitig ihre Trendlinien, ist das Signal gewöhnlich viel stärker.
+- Eine negative Divergenz wird zum Verkauf, wenn ein Trendbruch im Preis sie bestätigt. Eine weitere Divergenz kann sich noch bilden.
 
 ## Risiken und Grenzen
 
+- Oszillatoren arbeiten schlecht in linearen Aufwärtstrends, linearen Abwärtstrends und in jedem Verlauf ohne normalen zyklischen Rhythmus. Im linearen Aufwärtstrend versagen Momentum-Indikatoren normalerweise, bis der Preis bestätigt.
 
 ## Beispiele
 

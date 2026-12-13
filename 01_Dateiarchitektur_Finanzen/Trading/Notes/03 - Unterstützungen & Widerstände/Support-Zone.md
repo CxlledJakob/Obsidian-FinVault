@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Support-Zone
@@ -56,6 +56,14 @@ aktualisiert: 2026-10-30
 - Erreicht der Markt die Zone, sind die Preisbedingungen einer wahrscheinlichen Umkehr erfüllt; die Umkehr selbst ist damit nicht sicher.
 - Mehrere Preisprojektionen können eine enge Zone bilden, die als Unterstützung für ein Welle-C-Tief dient.
 - Ein vorher benannter Rücklaufbereich kann die Unterstützung sein, an der ein Aufwärtstrend vor der Fortsetzung korrigiert.
+- Unterstützung ist eine Konzentration von Nachfrage, die einen Rückgang vorübergehend aufhält; sie entsteht auf dem Weg nach unten.
+- Eine Unterstützungszone kann an runden Zahlen, emotionalen Punkten, bedeutenden Trendlinien und an proportionalen Retracement- und Projektionsniveaus liegen.
+- Mäßig overbought Niveaus haben keine große Bedeutung.
+- Die Bedeutung hängt von der Aktivität an dem Punkt, von der Menge des dort zuvor gewechselten Assets, von Tempo und Ausmaß der vorangegangenen Bewegung und von der seit dem letzten Kontakt verstrichenen Zeit ab.
+- Die Zahl der zuvor ausgestoppten Teilnehmer begründet diese Bedeutung nicht.
+- Frühere Hochs und Tiefs sind potenzielle Unterstützungsniveaus; im Kupferbeispiel lag die nächste Unterstützung bei D, weil dort zwei frühere kleinere Tiefs liegen.
+- Aufwärtstrendlinien und steigende gleitende Durchschnitte sind dynamische Unterstützung, wenn der Preis in ihre Nähe fällt.
+- Unterstützung wird zum Widerstand, wenn sie nach unten durchstoßen wird; ein bloßes Abprallen kehrt die Rolle nicht um.
 
 ## Funktionsweise
 

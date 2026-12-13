@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/11 - Indikatoren/11 - Indikatoren|11 - Indikatoren]]"
 weitere_hauptthemen: []
 unterthema: "Oszillatoren"
@@ -10,19 +10,18 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Chande Momentum Oscillator
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Der Chande Momentum Oscillator erreicht Überkauft- und Überverkauft-Extreme häufiger als der RSI und eignet sich deshalb besser für die Overbought-Oversold-Analyse.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Relative Strength Index
@@ -21,6 +21,7 @@ aktualisiert: 2026-11-29
 - Welles Wilder definierte den RSI als RSI = 100 − 100 / (1 + RS) mit RS = CU / CD; CU ist die Summe der positiven Schlusskursdifferenzen über die Beobachtungsperiode, CD die Summe der negativen Schlusskursdifferenzen, ausgedrückt als positive Zahl.
 - Nach Einsetzen und Vereinfachen ist der RSI der prozentuale Anteil der Summe der Aufwärts-Schlusskursdifferenzen an der Summe aller Schlusskursdifferenzen der Beobachtungsperiode: RSI = 100 · CU / (CU + CD).
 - Wilders ursprünglicher RSI ist RSI = 100 − 100 / (1 + RS), mit RS = Durchschnitt der Closes Up über 14 Tage geteilt durch Durchschnitt der Closes Down über 14 Tage.
+- Der RSI ist nicht mit der vergleichenden Relative Strength zu verwechseln.
 
 ## Kernaussagen
 
@@ -43,6 +44,11 @@ aktualisiert: 2026-11-29
 - Sie können helfen, das Ende eines Trends zu timen, sind für sich aber nicht so kraftvoll wie Preischart oder Trendanalyse und müssen mit anderen Indikatoren kombiniert werden.
 - Oszillatoren werden unten im Preischart gezeichnet; der Mittelpunkt heißt Nulllinie, auch wenn die Skala von 0 bis 100 läuft und 50 die Nulllinie ist.
 - Kreuzen Oszillatoren nach diesem Text den Mittelpunkt von oben, erzeugen sie ein Kaufsignal; kreuzen sie von unterhalb der Mittellinie, erzeugen sie ein Verkaufssignal.
+- Gegenüber dem Rate of Change ist der RSI glatter, zwischen 0 und 100 begrenzt und besser geeignet, das Momentum verschiedener Titel zu vergleichen.
+- Die Standardbänder für überkauft und überverkauft eines 14-Tage-RSI liegen bei 70 und 30.
+- Der RSI wird volatiler, je kürzer die Zeitspanne wird. Ein 9-Tage-RSI hat eine volatile Handelsspanne. Ein 45-Wochen-RSI ist ein relativ glattes und gleichmäßiges Band.
+- Comparative Relative Strength darf nie mit dem Relative Strength Indicator verwechselt werden.
+- Relative Stärke im vergleichenden Sinn misst die Beziehung zwischen zwei Wertpapieren und ist nicht der RSI.
 
 ## Funktionsweise
 
@@ -81,6 +87,9 @@ aktualisiert: 2026-11-29
 - Im SwamiCharts RSI erscheinen kurzfristige Abschwünge im Kontext von Vorsicht gegenüber Aufwärtstrends; dreht der Markt nach unten, dehnen sich die kurzfristigen roten Bereiche in den längerfristigen Abwärtsmarkt aus.
 - Die Antizipationsregel, long unter der unteren und short über der oberen Schwelle, gilt auch für den Zwei-Pol-RSI.
 - Im Vergleich in Abbildung 16.4 sagen SwamiCharts RSI und SwamiCharts Stochastic im Wesentlichen dasselbe über den Markt; beim Vergleich der Standardversionen ist diese Übereinstimmung kaum zu erkennen.
+- Der RSI lässt sich über die Abfolge von Gipfeln und Tälern deuten.
+- Zur Deutung dienen Trendlinien und Preismuster, gleitende Durchschnitte, Failure Swings sowie die Overbought-Oversold-Analyse.
+- Der Chande Momentum Oscillator erreicht Überkauft- und Überverkauft-Extreme häufiger als der RSI und eignet sich deshalb besser für diese Extremzonen-Analyse.
 
 ## Regeln und Kriterien
 
@@ -111,6 +120,7 @@ aktualisiert: 2026-11-29
 - Dieselbe Serie mit 8 Tagen roher Lookback-Periode machte die Momentumumkehren an Hochs und Tiefs tendenziell in den Overbought- und Oversold-Zonen und auf oder innerhalb von ein oder zwei Bars zum Preishoch oder -tief.
 - Mit 13 Tagen roher Lookback-Periode war der DTosc unter den drei geprüften Einstellungen die beste für diese Daten.
 - Auf Dollar General (DG) über etwa ein Jahr erreicht der adaptive RSI 0 oder 1 nur, wenn die Preise einen zyklischen Schwung über die halbe dominante Zyklusperiode hatten. Das geschieht relativ selten und zeigt, dass der Indikator richtig abgestimmt ist (Abbildung 11.1).
+- Von zwei RSIs im selben Chart ist der volatilere im mittleren Panel der wahrscheinlichere 6-Tage-RSI, weil die kürzere Zeitspanne den Indikator volatiler macht.
 
 ## Unterschiedliche Quellenpositionen
 

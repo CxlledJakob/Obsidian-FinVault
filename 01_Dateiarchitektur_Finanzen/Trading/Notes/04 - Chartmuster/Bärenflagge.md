@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/04 - Chartmuster/04 - Chartmuster|04 - Chartmuster]]"
 weitere_hauptthemen: []
 unterthema: "Fortsetzungsmuster"
@@ -10,13 +10,11 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Bärenflagge
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
@@ -35,12 +33,16 @@ aktualisiert: 2026-10-26
 
 ## Regeln und Kriterien
 
+- Eine typische Flagge auf dem Tageschart bildet sich in etwa drei Wochen, als Phase kontrollierter Gewinn- oder Verlustmitnahmen. Länger als drei bis vier Wochen weist gewöhnlich auf etwas anderes hin.
+- Idealerweise fällt das Volumen deutlich und schrumpft fast auf null, als feines Gleichgewicht zwischen Käufern und Verkäufern.
+- Zwei steigende zusammenlaufende Linien, die sich erst ein Stück hinter dem Apex treffen, über drei Wochen und bei schrumpfendem Volumen, beschreiben eine bärische Flagge nicht. Das Gebilde ist ein bärischer Keil.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Muster B im ADC-Telecom-Chart ähnelt am ehesten einer Flagge. Das ideal fallende Volumen bis fast null liegt dort nicht vor, das Volumen weitet sich aber beim Abwärtsbruch.
 
 ## Unterschiedliche Quellenpositionen
 

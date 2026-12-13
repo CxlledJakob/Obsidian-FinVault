@@ -405,6 +405,30 @@ aktualisiert: 2026-12-13
 - Jedes wirtschaftliche, politische oder sonstige Geschehen, das Anleger allgemein ängstlich macht, pflanzt eine Verkaufsmentalität ein.
 - In Ereignisphasen, und Ereignis ist darin fast gleichbedeutend mit schlechter Nachricht, ist Abverkauf immer das Ergebnis: als schwach wahrgenommene Aktien werden zuerst und stärker verkauft als als stark oder zumindest nicht schwach wahrgenommene.
 - Dieses Muster ist die Umkehrung dessen, was von einem Fonds erwartet wird, der Rückgabeaufträge bedient.
+- Spezialisten und Insider handeln als Gruppe entgegen der Mehrheit und liegen als Gruppe gewöhnlich richtig. Marktbriefautoren und Trader gehören nicht zu dieser Gruppe.
+- Marktbriefautoren sind als Gruppe ein Kontra-Indikator. Sind 90 Prozent der Marktbriefautoren bärisch, ist das ein bullisches Zeichen.
+- Der Trend des Sentiments kann ebenso wichtig sein wie das Niveau.
+- Kontratrend-Signale sind gewöhnlich schwächer als Pro-Trend-Signale. Ein extrem niedriges bullisches Market-Vane-Reading für Anleihen in einem Bärenmarkt ist deshalb das stärkere Signal gegenüber einem extrem hohen bullischen Reading in einem Bullenmarkt.
+- Hochs von Bullenmärkten entstehen eher, wenn das Sentiment ernsthaft negativ divergiert, als aus extrem hohen Ständen. Am letzten Hoch sind die Zahlen manchmal ungewöhnlich hoch, in den meisten Fällen sind Divergenzen wahrscheinlicher.
+- Fällt die Margin Debt unter ihren 12-Monats-Durchschnitt, ist das gewöhnlich bärisch, weil schrumpfende Margin Debt mangelndes Vertrauen anzeigt.
+- Ein Extrem der bullischen Market-Vane-Zahlen für Anleihen gehört gewöhnlich zu einem kurzfristigen oder mittelfristigen Wendepunkt, nicht zu einem Wendepunkt des Primärtrends, weil der Indikator kurzfristig ist.
+- Die Cash-Asset-Quoten von Publikumsfonds sind zugleich Sentimentindikatoren und Flow-of-Funds-Indikatoren.
+- Bewegt eine Nachricht, die den Preis normalerweise bewegen sollte, den Preis nicht, ist die Nachricht, ob gut oder schlecht, bereits im Preis enthalten.
+- Trendlinienverletzungen in Sentimentindikatoren geben gelegentlich gute Kauf- und Verkaufssignale. Dann soll immer ein Trendbestätigungssignal vom Preis selbst dazukommen.
+- Fehlen Sentimentindikatoren, lässt sich ein Momentumindikator ersetzen, weil beide Reihen Stimmungsänderungen von Händlern und Anlegern spiegeln.
+- Short-Interest-Zahlen sind wahrscheinlich verzerrt, weil Futures und Optionen die Arbitragemöglichkeiten vergrößert haben.
+- Der Leitstern des Anlage-Kontrarianismus ist nicht, dass die Mehrheitsmeinung immer falsch ist. Die Mehrheitsmeinung verfestigt sich zu einem Dogma, während ihre Grundannahmen die ursprüngliche Gültigkeit verlieren und am Markt zunehmend fehlbewertet werden.
+- Drei Schritte einer Contrary Opinion sind, herauszufinden, was die Menge denkt, zu bestimmen, wann sie ein Extrem erreicht, und alternative Szenarien zu bilden.
+- Erreicht die Menge ein Extrem, ist die Frage nicht ob, sondern wann und um wie viel.
+- Mehrere bullische Titelseiten nach einem über zwei Jahre deutlichen Preisanstieg sind kein sicheres Kaufsignal. Die Menge kann ein Extrem weit über jede Erwartung treiben. Ein technisches Signal soll bestätigen.
+- Konträr zu gehen ist schwer wegen des Bedürfnisses, sich anzupassen, wegen des Trostes durch Expertenrat, wegen des Glaubens, das Establishment habe alle Antworten, und aus Angst vor Spott.
+- Ein guter Kontrarian geht nicht um des Konträrseins willen gegen den Strom, lernt umgekehrt zu denken, entwirft Alternativen zur Menge und prüft, warum die Menge falsch liegen kann. Er wird nicht schon bullisch, nur weil alle anderen bärisch sind, und er versucht nicht, früh zu sein, als wäre die Theorie ziemlich präzise.
+- Politiker sind ein nachlaufender Indikator. Als Gruppe reagieren sie auf die öffentliche Meinung und nehmen Schwankungen der Menge selten vorweg. Greifen sie ein Thema auf, hat die Menge gewöhnlich schon ein Extrem erreicht, und dann ist meist die Zeit, nach einem neuen Trend zu suchen.
+- Titelseiten, Bestseller, die Reaktion von Politikern, Extreme von Sentimentindikatoren und grobe Über- oder Unterbewertungen sind Zeichen, dass die Menge ein Extrem erreicht hat.
+- Contrary Analysis soll als ein weiterer Indikator im Weight-of-the-Evidence-Ansatz genutzt werden.
+- Ist eine Aktie scharf gestiegen, sind bullische Nachrichten verbreitet und haben die Medien sich in sie verliebt, gilt sie als overowned. Im umgekehrten Fall gilt sie als underowned.
+- Eine overowned Aktie wird nicht sofort geshortet. Sie kann eine Zeit overowned bleiben, bevor sie dreht, und wird nur geshortet, wenn die technische Lage das rechtfertigt.
+- Über die Massenpsychologie schrieben Gustave Le Bon, Charles Mackay, Neil Humphrey und John Schultz.
 
 ## Funktionsweise
 

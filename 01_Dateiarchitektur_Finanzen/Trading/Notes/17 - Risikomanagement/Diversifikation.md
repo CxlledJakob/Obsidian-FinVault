@@ -490,6 +490,8 @@ aktualisiert: 2026-12-13
 - Ein tiefes und wachsendes Verständnis einzelner Branchen erlaubt es, inländische und ausländische Gelegenheiten innerhalb eines Kompetenzkreises zu beurteilen.
 - Geschmack und Recht unterscheiden sich lokal. Die grundlegende Ökonomik von Herstellung, Vermarktung und Verteilung der meisten Güter und Dienste geht über Landesgrenzen hinweg.
 - Manche amerikanischen Anleger sichern jedes Fremdwährungsengagement in US-Dollar ab. Russo hält die Streuung der Währungsbestände für besser, weil Amerikaner bei den Gütern und Diensten, die sie kaufen, mehreren Währungen ausgesetzt sind.
+- Der Verlust des gesamten Kapitals bei einem bewährten, gut entworfenen System wird unter anderem dem Fehlen einer Diversifikation über mehrere Systeme zugleich zugeschrieben, neben dem Nichtbefolgen jedes Signals und zu wenig Kapital für die schlimmste Verlustserie der Testperiode.
+- Nicht alle Märkte bewegen sich ständig in dieselbe Richtung.
 
 ## Funktionsweise
 

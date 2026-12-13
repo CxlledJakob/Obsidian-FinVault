@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Abwärtstrend
@@ -97,6 +97,9 @@ aktualisiert: 2026-11-29
 - Ein Failed Fifth ist ein Umkehrmuster; in einem Abwärtstrend wird er bullisch, und die Bewegung in die andere Richtung ist im Allgemeinen sehr aggressiv.
 - Für ein Umkehrmuster muss ein ursprünglicher Trend vorliegen; je länger Trend und Bewegung, desto größer kann das Umkehrmuster werden.
 - Viele Techniker stützen sich stark auf Volumen und Open Interest, um Umkehrmuster zu bestimmen.
+- Das Umkehrsignal einer Serie fallender Tiefs lag im Beispiel bei E und nicht bei D, weil die Serie fallender Tiefs bei D noch intakt war.
+- Bei B war die Serie steigender Hochs und Tiefs nicht umgekehrt: gedreht hatten nur die steigenden Tiefs, die steigenden Hochs blieben intakt.
+- Die Beziehung zwischen Preis und Ichimoku-Wolke identifiziert grundlegende Abwärtstrends.
 
 ## Funktionsweise
 

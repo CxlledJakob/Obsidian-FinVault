@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Higher Low
@@ -38,6 +38,8 @@ aktualisiert: 2026-10-30
 - Der SPX bildete über mehr als zwei Jahre höhere Tiefs und höhere Hochs, obwohl die aufeinanderfolgenden bullischen Abschnitte einander überlappten.
 - Der EUR/USD war seit November 2005 in einem beständigen Bullentrend und machte höhere Hochs und höhere Tiefs.
 - Es gab keinen Musterfaktor, der nahelegte, dass dieser Bullentrend aus höheren Hochs und höheren Tiefs vorbei war. Die Woche zum 17. August 2007 wurde als weiteres Korrekturtief in diesem Trend gelesen, nicht als Trendende.
+- Bei B wurde nur die Serie steigender Tiefs umgekehrt; die steigenden Hochs blieben intakt.
+- Solange eine Serie fallender Tiefs intakt ist, liegt das Umkehrsignal noch nicht vor; im Beispiel war sie bei D intakt, und das Signal lag am Ende des Pfeils bei E.
 
 ## Funktionsweise
 

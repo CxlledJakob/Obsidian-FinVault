@@ -106,6 +106,16 @@ aktualisiert: 2026-12-13
 - Zuckergewinnung, Dünger und landwirtschaftliche Geräte gelten als von der Quartalsberichtspflicht ausgenommen oder nehmen sich selbst aus, weil ihre Ergebnisse saisonaler Natur sind.
 - Saisonale Schwankungen lassen sich verbergen, indem quartalsweise ein gleitender Gewinn über zwölf Monate veröffentlicht wird. Das tut die Continental Can Company.
 - Im März 1936 schlug die New Yorker Börse vor, alle notierten Gesellschaften sollten dieses Zwölfmonatsverfahren statt der üblichen Quartalsgewinne nutzen. Nach großem Widerstand wurde der Vorschlag im nächsten Monat zurückgezogen.
+- Der bullischste Monat nach prozentualem Gewinn oder Verlust ist der Dezember, der bärischste der September.
+- Die bullischsten Jahre sind Jahre, die auf 5 enden, die bärischsten Jahre, die auf 7 enden.
+- Die bullischste Zeit des Monats sind die letzten zwei und die ersten drei Handelstage.
+- Der bärischste Wochentag ist der Montag.
+- Die schwächsten sechs Monate des Jahres sind Mai bis Oktober.
+- Nach Sam Stovall bei S&P Capital IQ bieten Consumer Staples und Health Care im bärischen Mai-bis-Oktober-Zeitraum überdurchschnittliche Renditen; das sind defensive Gruppen, die in schwächeren Aktienumfeldern tendenziell besser abschneiden, und die Zahlen sind Durchschnitte, die sich nicht jedes Jahr wiederholen.
+- Handelssitzungen vor Feiertagen neigen dazu, für Aktien bullisch zu sein; zwischen 1963 und 1982 war Thanksgiving der bullischste, vor Presidents’ Day, Independence Day und Weihnachten.
+- Die Regel von Yale Hirsch, dass der Januar des S&P das ganze Jahr anzeigt, ist im Grund zutreffend und stimmt die meiste Zeit.
+- Von 1897 bis 1986 brachten die vier Tage vor der dritten Handelssitzung eines neuen Monats bei Aktien höhere Renditen als der durchschnittliche Handelstag.
+- Diese Monatswendung erlaubt den Kauf am letzten Handelstag und die Glattstellung am dritten Tag des Monats, verlangt vorher einen Blick auf die kurzfristigen Oszillatoren und gilt als ein Indikator im Weight-of-the-Evidence-Ansatz.
 
 ## Funktionsweise
 

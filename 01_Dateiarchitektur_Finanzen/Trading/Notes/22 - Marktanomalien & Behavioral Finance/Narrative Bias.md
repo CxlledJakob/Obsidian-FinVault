@@ -154,6 +154,9 @@ aktualisiert: 2026-12-13
 - Anleger romantisieren die Vergangenheit und sprechen wehmütig von Grahams Zeit, als Aktien zum Siebenfachen der Gewinne und unter dem Working Capital notierten. Abrams hielt die damalige Liste ebenfalls für beneidenswert leicht, bis er Gelegenheiten des eigenen Lebens dagegenhielt, die Graham neidisch gemacht hätten.
 - Graham und Dodd haben die Parabel von Mr. Market geprägt. Sein Rat ist nie anzunehmen, gleich ob er sich als Freund oder als Feind zeigt.
 - Viele Anleger formulieren weiter eine Marktmeinung und hören Marktstrategen, obwohl die Analyse einzelner Titel und nicht die Wette auf die Marktrichtung der Ansatz von Graham und Dodd ist. Abrams sieht darin das Fortbestehen der großen Illusion.
+- Mehrere bullische Titelseiten nach einem über zwei Jahre deutlichen Preisanstieg sind kein sicheres Kaufsignal. Die Menge kann das Extrem weit über jede Erwartung treiben. Ein technisches Signal soll bestätigen.
+- Titelseiten, Bestseller, die Reaktion von Politikern, Extreme von Sentimentindikatoren und grobe Über- oder Unterbewertung sind Zeichen, dass die Menge ein Extrem erreicht hat.
+- Ist eine Aktie scharf gestiegen, sind bullische Nachrichten verbreitet und haben die Medien sich in sie verliebt, gilt die Aktie als overowned.
 
 ## Funktionsweise
 

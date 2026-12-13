@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Rollenwechsel
@@ -33,6 +33,11 @@ aktualisiert: 2026-11-29
 - Werden Unterstützung oder Widerstand gebrochen, kehren sie die Rollen um; eine gebrochene Unterstützungslinie kann das neue Widerstandsniveau werden.
 - Im klassischen Schulter-Kopf-Schulter bricht der Preis die Nackenlinie nach Edwards und Magee um etwa 3 Prozent, rallyt zur Nackenlinie zurück und fällt dann um den Abstand zwischen Kopf und Nackenlinie.
 - Dieselbe Quelle erwartet nach dem Nackenlinienbruch eines bärischen Musters einen Abverkauf von etwa 3 Prozent und danach eine Rally von etwa 3 Prozent, bevor es tiefer bricht.
+- Unterstützung wechselt zur Widerstand, sobald sie nach unten durchstoßen wird; Widerstand wechselt zur Unterstützung, sobald er nach oben durchstoßen wird.
+- Ein Abprallen von der Unterstützung kehrt die Rolle nicht um.
+- Widerstand kehrt die Rolle auf dem Weg nach oben nicht um, solange der Durchstoß nach oben fehlt.
+- Nach dem Bruch wird die Trendlinie verlängert; kommt der Preis zu ihr zurück, wird aus Unterstützung Widerstand und aus Widerstand Unterstützung.
+- Die verlängerte Linie kann dabei große Bedeutung behalten.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Inflationserwartungen
@@ -47,6 +47,7 @@ aktualisiert: 2026-12-11
 - Nach monetaristischer Sicht werden die erwarteten Einjahreszinssätze an die antizipierte künftige Inflation angepasst. Die reine Erwartungshypothese bleibt dann gültig, wenn ihre übrigen Annahmen halten.
 - Falsch geschätzte künftige Inflation verändert die Erwartungen im Zeitablauf und lässt die aus Gleichung (3.22) abgeleiteten Prognosen scheitern.
 - Ständige Ausweitungen der Geldmenge können Inflationserwartungen anheizen und die Zinssätze nach oben treiben, obwohl die reichlichere Geldmenge die Wertpapierkurse zunächst nach oben und die Sätze nach unten drückt.
+- Das Verhältnis inflationsgeschützter Anleihen (TIP) zu Staatsanleihen (TLT) prognostiziert Trends der Rohstoffpreise besser als die Preise inflationsgeschützter Anleihen allein oder die Preise von Treasury-Anleihen.
 
 ## Funktionsweise
 

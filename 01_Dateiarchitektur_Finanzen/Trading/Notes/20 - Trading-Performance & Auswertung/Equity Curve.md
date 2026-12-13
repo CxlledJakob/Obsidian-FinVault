@@ -27,6 +27,8 @@ aktualisiert: 2026-12-13
 - Die kumulierten Renditen der querschnittlichen Futures-Strategie in Abbildung 6.5 erholen sich nach dem Einbruch 2008 bis 2009; die Aktienkurve in Abbildung 6.6 stabilisiert sich nach 2009, ohne das frühere Hoch wieder zu erreichen.
 - Jeder Peak-to-Trough dieser Kurve ist ein Drawdown; ob die Kurve sehr holprig ist, lässt sich mit dem Auge prüfen.
 - Abbildung 2.1 zeigt Drawdown, Maximum Drawdown und Maximum-Drawdown-Duration, mit der Equity in Dollar und einer Zeitachse von 2000 bis 2003.
+- Unter Equity-Kurven bietet die mit einem konsistent steigenden Trend die besten Ergebnisse. Eine zu volatile Kurve ist schlechter, eine verlierende Kurve ebenfalls.
+- Die schlimmste Verlustkette von einem bestimmten Open-Equity-Hoch heißt größter Drawdown.
 
 ## Funktionsweise
 

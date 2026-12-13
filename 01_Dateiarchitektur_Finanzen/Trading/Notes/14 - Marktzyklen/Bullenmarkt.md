@@ -116,6 +116,40 @@ aktualisiert: 2026-12-13
 - Seit 1933 ist besonders schwer zu bestimmen, welche Gewinne als normal gelten sollen, um daraus Normalwerte zu rechnen. Eine so einfache Idee erfasst die breiten Marktschwünge nicht mit hoher Genauigkeit. Wer ihre Grenzen kennt, kann sie dennoch brauchen, weil sie im Durchschnitt voraussichtlich zu Käufen auf innerlich attraktiven Niveaus führt, und das ist mehr als die halbe Schlacht bei der Stammaktienanlage.
 - Wirkt der Gesamtmarkt gefährlich hoch, soll der Analyst zögern, wenig bekannte Stammaktien zu empfehlen, auch wenn sie statistisch wie Schnäppchen aussehen. Käufe in scheinbar unterbewerteten Stammaktien setzen außerdem voraus, dass Engagements zu Zeiten vermieden werden, in denen der Gesamtmarkt statistisch viel zu hoch ist.
 - Der Spekulant will vor allem Action und ist bereit, zu dieser Action beizutragen, wenn man ihm irgendeinen Vorwand für bullische Erregung gibt. Ob aus Heuchelei oder Selbsttäuschung, die Kundschaft der Brokerhäuser weigert sich meist zuzugeben, dass sie nur mit den Notierungen des Kursstreifens spielt, und besteht auf einem vorgeschobenen Grund für ihre Käufe. Stockdividenden und andere günstige Entwicklungen dieser Art liefern die gewünschten Vorwände und werden von professionellen Marktoperateuren ausgenutzt, manchmal im Einvernehmen mit den Unternehmensleitungen.
+- Ist der Vorlauf der Anleihen vor den Aktien an einem Markttief besonders lang, ist ein überdurchschnittlich starker Aktien-Bullenmarkt zu erwarten.
+- Der lange Vorlauf zeigt eine schwache Wirtschaft, in der starke Kostensenkungen die Gewinnschwellen senken; in der Expansion geht der Umsatzzuwachs direkt ins Ergebnis, und steigende Gewinne heben normalerweise die Aktienkurse.
+- Sind Aktien und Anleihen bullisch und Rohstoffe bärisch, ist das Stage II.
+- Eine Intermediate-Rally im Bullenmarkt dauerte von 1932 bis 1982 im Schnitt 24 Wochen und damit viel länger als eine Intermediate-Rally im Bärenmarkt mit im Schnitt 7 Wochen.
+- Ein primärer Bullentrend wird signalisiert, wenn beide Durchschnitte eine Serie steigender Intermediate-Hochs und -Tiefs bestätigen.
+- Intermediate-Korrekturen im Bullenmarkt können extrem tückisch sein; Contratrend-Bewegungen enden eher als Whipsaws als Bewegungen in Trendrichtung.
+- Je größer die Intermediate-Rally im Bullenmarkt, desto kleiner tendenziell das Retracement; je stärker die Rally, desto schwächer das Retracement, auch wenn das nicht immer zutrifft.
+- Ist gegen Ende einer sekundären Reaktion im Bullenmarkt die Ansicht weit verbreitet, die Kurse müssten noch viel weiter korrigieren, weil erst ein Bruchteil des Anstiegs zurückgegeben wurde, ist die Korrektur wahrscheinlich vorbei und ein neues Aufwärtsbein beginnt.
+- Nach Gartleys Beobachtung des Aktienmarkts von 1895 bis 1935 sind zwei Liquidationsphasen die Norm einer Intermediate-Korrektur im Bullenmarkt; die zweite Welle leitet oft die Give-up-Phase ein, in der die Teilnehmer das Papier um jeden Preis abgeben, allerdings nicht in jedem Fall.
+- Vier Einflüsse wirken jederzeit auf die Preise und sind sämtlich legitime Gründe für eine Korrektur: psychologische, technische, monetäre und ökonomische.
+- Als legitime Ursachen einer Intermediate-Korrektur im Bullenmarkt gelten ein sich verschlechterndes politisches Klima, fallende Zinsen, steigende Zinsen und gesenkte Erwartungen für die Unternehmensgewinne.
+- In starken säkularen Bullenmärkten neigt die Dow-Theorie zu Whipsaws und arbeitet gegenüber Buy-and-Hold nicht ebenso gut wie in mehrjährigen Trading-Ranges.
+- Ein Bullenmarkt ist im Text eine ausgedehnte Periode, gewöhnlich zwischen 9 Monaten und 2 Jahren, in der die meisten Aktien die meiste Zeit steigen.
+- Ein steigender Indextrend von im Schnitt 9 Monaten bis 2 Jahren und eine ebenso lange Periode, in der man auf der Long-Seite schwer Geld verliert, sind technisch zutreffend, aber nicht die im Text beschriebene Definition eines Bullenmarkts.
+- In jedem säkularen Bullenmarkt sind primäre Bärenmärkte im Umfang begrenzt, und primäre Bullenmärkte haben bedeutendes Ausmaß und bedeutende Dauer.
+- Schwere primäre Bärenmärkte oder das völlige Ausbleiben primärer Bärenmärkte sind in einem säkularen Bullenmarkt nicht die Erwartung.
+- Überraschungen kommen typischerweise in Richtung des Trends: Primärtrends, die in dieselbe Richtung wie der säkulare Trend laufen, haben überdurchschnittliche Dauer.
+- Ein Bärenmarkt in einem säkularen Aufwärtstrend kann auf der Unterseite überraschend begrenzt ausfallen.
+- Ein säkularer Aktien-Bullenmarkt beginnt oder steht bevor, wenn das langfristige Momentum der Rohstoffpreise, das säkulare Trends abbildet, gipfelt, das Shiller-KGV im Bereich des 7- bis 8-Fachen liegt und die Dividendenrenditen 6 bis 7 Prozent betragen.
+- Säkulare Trends der Aktienkurse werden am besten über inflationsbereinigte Preise verfolgt.
+- Über eine relativ kurze Zeit hat Inflation kaum Wirkung auf Aktienkurse; über die langen Zeiträume säkularer Trends kann sie die realen Renditen verheerend treffen.
+- Ein Magnitude Failure liegt vor, wenn in einem Bullenmarkt ein zyklisches Hoch unter seinem Vorgänger entsteht; im Bärenmarkt ist jedes tiefere Folgehoch normal und kein Failure.
+- Ein Zyklushoch, das deutlich nach dem Halbzeitpunkt des idealisierten Zyklus kommt, spiegelt wahrscheinlich eine überdurchschnittliche Rally, entsteht wahrscheinlich in einem Bullenmarkt und ist gewöhnlich das Zeichen eines sehr starken Trends.
+- Ein vernünftiger Bereich für die Länge des durchschnittlichen säkularen Trends bei Anleihen, Aktien oder Rohstoffen ist 15 bis 20 Jahre, wobei die Dauer stark schwankt.
+- In Bullenmärkten steigen Volumen und damit die Brokerprovisionen, weil Händler und Anleger Gewinne leichter realisieren als Verluste.
+- Verdienen Händler Geld, entscheiden sie schneller, und das bläht den Handel auf.
+- In einem Bullenmarkt gehen mehr Unternehmen an die Börse, weil sie einen höheren Preis für die Aktie erzielen, und die Emissionsgebühren steigen.
+- Zinssätze führen den Aktienmarkt tendenziell. Die Finanzierungskosten der Broker fallen am Beginn eines Aktien-Bullenmarkts und erhöhen die Gewinne.
+- Hochs von Bullenmärkten entstehen eher, wenn das Sentiment ernsthaft negativ divergiert, als aus extrem hohen Sentimentständen. Am letzten Hoch sind die Zahlen manchmal ungewöhnlich hoch, in den meisten Fällen sind Divergenzen wahrscheinlicher.
+- Die Verzerrung der Short-Interest-Zahlen wird dem Aufkommen von Futures und Optionen und den größeren Arbitragemöglichkeiten zugeschrieben, nicht dem großen Bullenmarkt der 1980er und 1990er Jahre.
+- Die Regel Three Step and Stumble: drei Anhebungen des Diskontsatzes lassen die Uhr für den Aktien-Bullenmarkt ticken. Der Markt wird verwundbar. Die Vorläufe seit Gründung der Federal Reserve schwanken von Zyklus zu Zyklus stark. Das Hoch ist nicht gesehen, und die Kurse stolpern nicht sofort.
+- Mehrere bullische Titelseiten bei einem über die vorangegangenen zwei Jahre deutlich gestiegenen Preis sind kein sicheres Kaufsignal. Die Menge kann das Extrem weit über jede Erwartung treiben. Besser ist die Bestätigung durch ein technisches Signal.
+- Wachstumsaktien eignen sich am besten für Buy-and-Hold, nicht Zykliker und nicht Aktien mit hohem Beta.
+- Entwickelt sich der Vierjahreszyklus in einem säkularen Bullenmarkt, wird aus dem, was normalerweise ein dem Konjunkturzyklus zugeordneter Bärenmarkt wäre, gelegentlich ein Trading-Range-Markt.
 
 ## Funktionsweise
 

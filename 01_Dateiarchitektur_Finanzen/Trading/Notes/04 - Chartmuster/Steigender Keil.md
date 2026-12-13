@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/04 - Chartmuster/04 - Chartmuster|04 - Chartmuster]]"
 weitere_hauptthemen: []
 unterthema: "Dreiecke und Keile"
@@ -10,16 +10,15 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Steigender Keil
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Ein bärischer Keil wird von zwei steigenden zusammenlaufenden Linien begrenzt, die sich erst ein Stück hinter dem Apex treffen.
 
 ## Kernaussagen
 
@@ -35,6 +34,9 @@ aktualisiert: 2026-10-26
 
 ## Regeln und Kriterien
 
+- Das beschriebene bärische Keilmuster entsteht über eine Frist von drei Wochen bei schrumpfendem Volumen.
+- Ein bullischer Keil ist das Gebilde mit zwei fallenden zusammenlaufenden Linien.
+- Entwickelt sich ein Keil in einem Bärenmarkt, gehören zu einer scharfen Preisbewegung eine deutliche Volumenausweitung und ein entschiedener Preisbruch. Die Ausweitung beim Abwärtsbruch ist nicht zwingend und zeigt dann Verkaufsdruck statt nur fehlender Käufer.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Zyklusphase
@@ -28,6 +28,24 @@ aktualisiert: 2026-11-05
 - Ein voller Zyklus im Zeitbereich ist abgeschlossen, wenn die Vektoren in der komplexen Ebene volle 360 Grad rotiert sind.
 - Die Sinuswelle startet bei null und steigt zu ihrem Maximum, die Kosinuswelle startet bei ihrem Maximum und nimmt ab.
 - Der Phasenwinkel wird aus dem analytischen Signal als Arkustangens des Verhältnisses von imaginärer zu reeller Komponente berechnet; die Kreisfrequenz ist die Änderungsrate der Phase.
+- Der Konjunkturzyklus läuft von einer deflationären in eine inflationäre Phase; an den Böden führen die deflations- oder liquiditätssensitiven Gruppen, nicht die inflations- oder gewinngetriebenen.
+- Früh und liquiditätsgetrieben sind Utilities, Tobacco, Soft Drinks und Property-Casualty-Versicherer.
+- Spät und gewinngetrieben sind Mines, Oils und Chemicals.
+- Stähle bilden oft gleichzeitig mit dem S&P Composite einen Boden, ihre beste relative Performance liegt am Ende des Zyklus.
+- Electric Utilities führen den S&P an Markthochs; gipfelt der Markt, haben sie zusammen mit den Versicherungen den primären Bärenmarkt wahrscheinlich schon begonnen.
+- Gelegentlich übersteuern besondere Fundamentaldaten den normalen Ablauf der Rotation.
+- Die Beziehung von Aktienmarkt und Konjunkturzyklus ist eng, aber nicht präzise.
+- Kommt das Zyklushoch kurz nach dem Zyklustief, ist der Aufwärtsteil schwach, die Gesamtstärke liegt auf der Abwärtsseite, und jedes folgende Zyklustief liegt normalerweise tiefer.
+- Ein spätes Zyklushoch, deutlich nach dem Halbzeitpunkt des idealisierten Zyklus, ist gewöhnlich das Zeichen eines sehr starken Trends, einer überdurchschnittlichen Rally und wahrscheinlich eines Bullenmarkts.
+- Entsteht das Zyklushoch zu der Zeit, zu der ein Tief erwartet wird, heißt der Zyklus invertiert.
+- Ein Magnitude Failure ist ein zyklisches Hoch unter dem Vorgänger im Bullenmarkt; im Bärenmarkt ist ein tieferes Folgehoch normal.
+- Je mehr Zyklen gleichzeitig einen Boden bilden, desto bedeutender ist das Tief wahrscheinlich, und je länger der Zyklus, desto größer seine Bedeutung.
+- Zyklische Hochs können in regelmäßigen Abständen auftreten.
+- Zyklen sind unvollkommen und immer zusammen mit anderen Indikatoren zu nutzen, nicht nur mit Oszillatoren.
+- In einem säkularen Bullenmarkt sind primäre Bärenmärkte im Umfang begrenzt und primäre Bullenmärkte von bedeutendem Ausmaß und bedeutender Dauer.
+- Ein säkularer Aktien-Bullenmarkt kann beginnen, wenn das langfristige Rohstoff-Momentum gipfelt, das Shiller-KGV 7 bis 8 beträgt und die Dividendenrendite 6 bis 7 Prozent beträgt.
+- Überraschungen kommen in Richtung des dominanten Trends: Primärtrends mit dem säkularen Trend dauern überdurchschnittlich, und ein Bärenmarkt im säkularen Aufwärtstrend kann auf der Unterseite überraschend begrenzt sein.
+- Unter dem Kondratieff-Szenario beginnt die Aufwärtswelle, nachdem der strukturelle Überbau des vorigen Zyklus weitgehend abgebaut ist.
 
 ## Funktionsweise
 

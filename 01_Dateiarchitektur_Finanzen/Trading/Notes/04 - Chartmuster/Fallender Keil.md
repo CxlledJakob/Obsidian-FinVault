@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/04 - Chartmuster/04 - Chartmuster|04 - Chartmuster]]"
 weitere_hauptthemen: []
 unterthema: "Dreiecke und Keile"
@@ -10,16 +10,15 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Fallender Keil
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Ein bullischer Keil hat zwei zusammenlaufende Linien, die fallen.
 
 ## Kernaussagen
 
@@ -35,6 +34,7 @@ aktualisiert: 2026-10-26
 
 ## Regeln und Kriterien
 
+- Entwickelt sich ein Keil in einem Bärenmarkt, werden für eine scharfe Preisbewegung eine deutliche Volumenausweitung und ein entschiedener Preisbruch erwartet. Die Volumenausweitung beim Abwärtsbruch ist nicht zwingend und betont dann die Stärke, weil sie Verkaufsdruck statt fehlender Käufer anzeigt.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Widerstand
@@ -89,6 +89,21 @@ aktualisiert: 2026-11-29
 - Werden Unterstützung oder Widerstand gebrochen, kehren sie die Rollen um.
 - Im aufsteigenden Dreieck ist die obere Linie horizontal, im absteigenden Dreieck fällt sie.
 - Beim klassischen Schulter-Kopf-Schulter ist die Nackenlinie zunächst Unterstützung und wird nach dem Bruch von etwa 3 Prozent und der Rückrally zur Verkaufszone, bevor der Kurs um den Abstand von Kopf zu Nackenlinie fällt.
+- Widerstand ist eine Konzentration von Angebot, die eine Rally vorübergehend anhält.
+- Widerstand entsteht auf dem Weg nach oben, Unterstützung auf dem Weg nach unten.
+- Widerstand wird zur Unterstützung, wenn er nach oben durchstoßen wird; Unterstützung wird zum Widerstand, wenn sie nach unten durchstoßen wird.
+- Ein Abprallen von der Unterstützung kehrt deren Rolle nicht um, und Widerstand wechselt die Rolle nicht schon auf dem Weg nach oben.
+- Runde Zahlen, emotionale Punkte, bedeutende Trendlinien und proportionale Retracement- und Projektionsniveaus können Widerstand erzeugen; mäßig overbought Niveaus haben keine große Bedeutung.
+- Die Bedeutung hängt von der Aktivität an dem Punkt, von Tempo und Ausmaß der vorangegangenen Bewegung, von der Menge des zuvor gewechselten Assets und von der Zeit seit dem letzten Kontakt ab.
+- Die Zahl der zuvor ausgestoppten Teilnehmer ist nicht die Quelle dieser Bedeutung.
+- Eine Trendlinie ist ein dynamischer Bereich von Unterstützung und Widerstand.
+- In einem steigenden Markt heißt die obere Kanallinie Return-Linie.
+- Am Gipfel 1987 hielt der Preis nach einem Fehlausbruch nicht über der Trendlinie; das zeigte ihre Bedeutung als Widerstand, während zu viele solche Brüche die Bedeutung senken würden.
+- Kehrt der Preis zu einer verlängerten, zuvor verletzten Trendlinie zurück, wird aus Unterstützung Widerstand und umgekehrt.
+- Eine Kurslücke ist ein emotionaler Punkt im Chart. Obere und untere Begrenzung der Lücke werden oft zu späteren Unterstützungs- und Widerstandspunkten.
+- Point-and-Figure-Charts bilden Unterstützung und Widerstand gut ab.
+- Die künftige Ichimoku-Wolke zeigt mögliche Unterstützungs- und Widerstandsbereiche.
+- Die Prinzipien der Proportion, darunter die 50-Prozent-Regel als bekanntestes, gehören auf Ratio-Charts und werden zusammen mit anderen Indikatoren genutzt.
 
 ## Funktionsweise
 
@@ -173,6 +188,7 @@ aktualisiert: 2026-11-29
 - Das korrektive Hoch im ES lag am 50-Prozent-Retracement. IBM berührte ebenfalls das 50-Prozent-Preisretracement am 100-Prozent-Zeitretracement.
 - Der ES hatte am Morgen des 10. März 2008 eine größere Widerstandszone erreicht, mit drei kleineren 100-Prozent-APPs, dem 127-Prozent-Ext-Ret von Welle B, dem 50-Prozent-Retracement vom Hoch des 7. März und dem 78,6-Prozent-Retracement vom frühen Hoch desselben Morgens.
 - Die Sojabohnen wurden am 13. Juli geschlossen, als die Zwei-Standardabweichungs-Decke des Regressionskanals berührt wurde.
+- Beim Goldman-Sachs-Software-ETF dient die obere Hülle in etwa 19 Monaten Daten nur einmal als Widerstand. Sie ist zu weit konstruiert, um regelmäßig praktisch nützlich zu sein.
 
 ## Unterschiedliche Quellenpositionen
 

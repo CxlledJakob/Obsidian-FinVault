@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Moving Average Convergence Divergence
@@ -19,6 +19,7 @@ aktualisiert: 2026-11-29
 ## Kurzdefinition
 
 - Der MACD misst die Differenz zwischen zwei gleitenden Durchschnitten und wird gewöhnlich im Indikatorfenster als Histogramm aus senkrechten Balken dargestellt.
+- Der MACD ist eine Form eines Trendabweichungsindikators.
 
 ## Kernaussagen
 
@@ -41,6 +42,7 @@ aktualisiert: 2026-11-29
 - Jede dieser Lagen ist eine engere Spanne zwischen kürzerfristigem und längerfristigem Durchschnitt, also eine Abnahme des Momentums, und damit eine Änderung der Preis-Rate-of-Change.
 - Gewöhnlich fällt diese Momentumänderung mit einer Änderung des Preistrends zusammen, manchmal nicht.
 - Der MACD hat keine Overbought- und Oversold-Zonen; für Dual-Time-Frame-Momentum-Strategien genügt die Änderung der Balkenhöhe.
+- Ein Trendabweichungsindikator wird berechnet, indem zwei einfache gleitende Durchschnitte verglichen werden, indem zwei exponentielle gleitende Durchschnitte verglichen werden, oder indem der Schlusskurs als Abweichung von einem gewichteten gleitenden Durchschnitt ausgedrückt wird.
 
 ## Voraussetzungen
 
@@ -48,6 +50,8 @@ aktualisiert: 2026-11-29
 ## Anwendung im Trading
 
 - Für den MACD sind die Regeln selbst abzuleiten: Zuerst wird festgelegt, welche Indikatoraktivität eine Momentumänderung ist, etwa ein höherer oder tieferer Histogrammbalken, und dann werden Regeln für die vier Lagen des Momentums der höheren Zeitebene gebildet.
+- Nach dem Text wird der MACD am besten über Trendlinienverletzungen und über Kreuze der Overbought- und Oversold-Marken gedeutet.
+- Der MACD auf dem Monatschart ist ein brauchbarer Ersatz für den KST und unterliegt dabei vielen Whipsaws.
 
 ## Regeln und Kriterien
 
@@ -58,6 +62,8 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- Signallinien-Kreuze gelten vielen als brauchbare Signale, besonders wenn die Parameter einen geglätteten Indikator ergeben. Mit den Standardwerten auf Tagescharts lösen sie zahlreiche Whipsaws aus.
+- Ein Mega-Reverse-Divergence gibt es als Konzept nicht.
 
 ## Beispiele
 

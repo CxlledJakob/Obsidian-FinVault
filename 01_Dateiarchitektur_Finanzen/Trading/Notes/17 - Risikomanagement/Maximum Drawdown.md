@@ -131,6 +131,9 @@ aktualisiert: 2026-12-13
 - Im Sommer 2007 machten enorme Hedgefonds angesehener Manager in wenigen Tagen Verluste in Milliardenhöhe. Manche hatten sich bis Monatsende erholt.
 - Auch der unabhängige Handel hat von Zeit zu Zeit unvermeidliche heftige Drawdowns.
 - Die Verluste erinnerten an Long-Term Capital Management und Amaranth Advisors, betrafen diesmal aber mehrere Fonds in kurzer Zeit.
+- Die schlimmste Kette von Verlusten von einem bestimmten Open-Equity-Hoch heißt größter Drawdown.
+- Die Größe des Drawdowns bleibt wichtig, auch wenn das System wirklich profitabel ist.
+- Wer nicht genug Kapital vorhält, um die schlimmste Verlustserie der Testperiode zu überleben, kann mit einem bewährten System das ganze Kapital verlieren.
 
 ## Funktionsweise
 

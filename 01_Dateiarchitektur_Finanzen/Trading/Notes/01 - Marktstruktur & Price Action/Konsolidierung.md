@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Konsolidierung
@@ -62,6 +62,11 @@ aktualisiert: 2026-10-30
 - Konsolidierungen sind der Ort, an dem Trends entstehen oder pausieren, bevor es weitergeht.
 - Zeit ist das dritte Element neben Volumen und Preis. Ohne sie fehlt die Beurteilung, wie kraftvoll der folgende Trend wird.
 - Diese Beurteilung ist eine Säule der Volume Price Analysis.
+- Die zwei Arten eines Trendlinienbruchs sind Umkehr und Fortsetzung oder Konsolidierung.
+- Der Antwortschlüssel wertet die Verletzung einer Trendlinie mit extrem steilem Anstiegswinkel als eher von einer Umkehr als von einer Konsolidierung gefolgt; die Erläuterung sagt, ein extrem scharfer Trend sei unhaltbar und die Verletzung werde wahrscheinlich von einer langsameren Fortsetzung des Trends gefolgt.
+- Übergangsphasen zeigen sich auf den Charts typischerweise als Preisformationen oder Preismuster.
+- Je länger ein Muster zur Bildung braucht, desto größer ist der Kampf zwischen Käufern und Verkäufern und desto bedeutsamer das Ergebnis. Die Tiefe des Musters spiegelt das Ausmaß der psychologischen Schwankung zwischen Käufern und Verkäufern.
+- Area-Gaps entstehen während einer Trading Range. Breakaway-Gaps entstehen, wenn der Preis aus einer Trading Range ausbricht.
 
 ## Funktionsweise
 
@@ -108,6 +113,7 @@ aktualisiert: 2026-10-30
 - Ein Index kann Tage oder Wochen eng laufen, ein Währungspaar Monate, Anleihen besonders in der damaligen Finanzkrise sehr eng, Aktien monatelang festliegen. Minuten oder Stunden kommen ebenso vor.
 - Für Time-Band-Ziele sind die relevanten Pivots meist die offensichtlichen Swing-Hochs und Swing-Tiefs. Zusätzlich werden Phasen der Marktkonsolidierung gesucht, die zu den typischen High-High-Zählungen passen.
 - Für die Time-Band-Pivots werden neben den offensichtlichen Swing-Hochs und Swing-Tiefs auch Konsolidierungsphasen gesucht, die zu den typischen High-High-Zählungen passen.
+- Der Zeitrahmen ändert die Gültigkeit eines Ausbruchs aus einer Formation nicht, nur seine Bedeutung. Ein Ausbruch auf dem Tageschart wiegt weniger als einer auf dem Monatschart.
 
 ## Risiken und Grenzen
 

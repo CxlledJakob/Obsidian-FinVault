@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Trendfortsetzung
@@ -77,6 +77,10 @@ aktualisiert: 2026-10-30
 - Ein Bruch aus einer irregulären Korrektur kann der Wiedereinstieg in den laufenden Aufwärtstrend sein.
 - Eine bestätigte dreiwellige Gegenbewegung impliziert die Fortsetzung der vorherigen Richtung; die Gegenposition wird dann geschlossen.
 - Ein mit dem Ausbruch bestätigter neuer Abschnitt, hier Welle 3, setzt den Trend fort und füllt eine zuvor offene Lücke.
+- Fortsetzung oder Konsolidierung ist neben der Umkehr eine der zwei Arten eines Trendlinienbruchs.
+- Normal läuft das Volumen mit dem Trend, führt den Preis und zieht sich zusammen, wenn die Preise fallen.
+- Fallen das Volumen und steigt der Preis, ist der Trend verdächtig und mündet gewöhnlich in einen Rückgang, ohne dass das garantiert wäre.
+- Wird eine Trendlinie verletzt und ungefähr gleichzeitig ein Umkehr-Preis-Muster abgeschlossen, ist eine Umkehr wahrscheinlich; der Abschluss des Musters zeigt die wahrscheinliche Umkehr.
 
 ## Funktionsweise
 

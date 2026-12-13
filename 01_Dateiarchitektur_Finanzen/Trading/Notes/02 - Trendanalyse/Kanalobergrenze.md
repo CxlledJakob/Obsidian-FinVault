@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Kanalobergrenze
@@ -37,6 +37,9 @@ aktualisiert: 2026-11-29
 - Welle V hat die obere Linie des parallelen Trendkanals erreicht, der achtzehn Jahre zuvor gezeichnet wurde.
 - Im Throw-over geht Welle [5] über die langfristigen Trendlinien hinaus.
 - Der Markt kann die obere Linie kurzfristig erneut berühren; die Einordnung als Gipfel der Welle V bleibt bestehen.
+- In einem steigenden Markt heißt die obere Linie eines Trendkanals Return-Linie.
+- Zwei parallel gezeichnete Abwärtstrendlinien bilden einen Trendkanal.
+- Das Measuring Objective wird als maximaler Abstand zwischen Preis und Trendlinie berechnet; im Beispiel wäre der Bullenmarkt-Gipfel im März 2000 der richtige Messpunkt gewesen.
 
 ## Funktionsweise
 

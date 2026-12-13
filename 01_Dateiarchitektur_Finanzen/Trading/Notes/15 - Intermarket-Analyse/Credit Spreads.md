@@ -180,6 +180,8 @@ aktualisiert: 2026-12-13
 - Diese Theorie setzt Anleihezinsen den Versicherungssätzen gleich und unterstellt, sie mäßen das Risiko auf einer einigermaßen genauen versicherungsmathematischen Basis. Dann müssten sich die Erträge hoch und niedrig rentierender Anlagen tendenziell angleichen, weil das, was die ersten an Einkommen gewinnen, durch einen höheren Anteil an Kapitalverlusten aufgezehrt wird.
 - Graham und Dodd halten das für kaum verwandt mit der Wirklichkeit des Anleiheinvestments. Kurse und Renditen werden nicht durch eine genaue mathematische Berechnung des erwarteten Risikos bestimmt, sondern hängen von der Beliebtheit des Papiers ab. Diese spiegelt in groben Zügen die Risikoeinschätzung der Anleger, wird aber stark auch von der Vertrautheit des Publikums mit Firma und Emission, dem Seasoning, und von der Verkäuflichkeit beeinflusst.
 - Einkommensrendite und Kapitalverlustrisiko sind als unvergleichbar zu behandeln. Anerkannte Risiken, das Kapital zu verlieren, werden nicht schon durch einen hohen Kupon ausgeglichen, sondern nur durch eine entsprechende Chance auf Wertsteigerung des Kapitals, etwa den Kauf deutlich unter pari oder ein ungewöhnlich attraktives Wandelrecht.
+- Das Verhältnis der Rendite der 20-jährigen konstanten Staatsanleihe zu Moodys BAA-Rendite misst das Vertrauen am Anleihemarkt und hilft, mögliche Trendwechsel im Aktienmarkt zu erkennen.
+- HYG, der IBOXX Corporate High Yield Bond Fund, und TLT, der Barclays 20-Year Trust als Staatsanleihen-ETF, sind zwei an der NYSE gelistete Bond-ETFs, die steigendes und fallendes Vertrauen in die Kreditmärkte abbilden.
 
 ## Funktionsweise
 

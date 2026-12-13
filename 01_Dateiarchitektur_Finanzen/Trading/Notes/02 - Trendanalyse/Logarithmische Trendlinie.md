@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Logarithmische Trendlinie
@@ -31,6 +31,12 @@ aktualisiert: 2026-11-29
 - Die Notwendigkeit der Semilog-Skala zeigt eine Welle, die sich aus massenpsychologischen Gründen beschleunigt.
 - Bei einem Kursziel und einer gegebenen Zeit lässt sich vom selben Ursprung auf beiden Skalen ein brauchbarer hypothetischer Elliott-Kanal zeichnen, indem die Neigung der Wellen angepasst wird. Ob der parallele Kanal arithmetisch oder semilogarithmisch zu erwarten ist, bleibt als feste Lehre ungelöst.
 - Liegt die Entwicklung nicht sauber zwischen zwei Parallelen auf der benutzten Skala, wird auf die andere gewechselt. Um alle Entwicklungen zu sehen, soll der Analyst immer beide Skalen benutzen.
+- Aufwärtstrendlinien werden auf einer Ratio-Skala schneller verletzt, Abwärtstrendlinien auf einer arithmetischen Skala schneller.
+- Preise bewegen sich auf arithmetischen Charts nicht proportional.
+- Die Messimplikationen von Trendlinien auf der Ratio-Skala und von gleitenden Durchschnitten auf logarithmischer Skala sind Beispiele für Proportion; die Messimplikationen von Preismustern auf arithmetischen Charts sind es nicht.
+- Die Prinzipien der Proportion gelten für Ratio-Charts, Projektionen danach sind immer mit anderen Indikatoren zu verbinden, und proportionale Bewegungen beruhen immer auf Ratio-Charts.
+- Es gibt keine bekannte Technik, die Ausmaß und Dauer einer Preisbewegung in frei gehandelten Märkten verlässlich vorhersagt; die Trendlinienprojektion gehört dazu.
+- Misst der Chart Preis und Zeit gleich, ist der wahre Anstieg einer 45-Grad-Linie von einem Pivot 1 mal 1.
 
 ## Funktionsweise
 

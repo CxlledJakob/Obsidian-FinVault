@@ -165,6 +165,33 @@ aktualisiert: 2026-12-13
 - Orders bis zu einer als Sichtbarkeitsschwelle bezeichneten Größe haben an Tagen mit großem Volumen weniger Impact auf den Preis.
 - Aus den geschürften Daten wurden Muster des Transaktionsvolumens nach Aktie, Wochentag, Tageszeit und Volumen des laufenden Tages gebaut.
 - Allein die Fähigkeit, mit messbarer Wirksamkeit zu prognostizieren, wie viel vom aktuellen Kurs aufzugeben ist, um eine bestimmte Stückzahl in einer festen Frist zu kaufen oder zu verkaufen, war für Händler eine verblüffende Entwicklung.
+- Die Bedeutung einer Unterstützungs- oder Widerstandszone hängt davon ab, wie viel von einem Asset zuvor in diesem Bereich den Besitzer wechselte, von Tempo und Ausmaß der vorangegangenen Preisbewegung und davon, wie viel Zeit seit dem letzten Kontakt vergangen ist.
+- Eine Support-Resistance-Zone gewinnt Bedeutung aus der Aktivität an einem bestimmten Punkt und aus der Geschwindigkeit der vorangegangenen Bewegung.
+- Die Zahl der Teilnehmer, die an diesem Niveau zuvor ausgestoppt wurden, ist nicht die Quelle dieser Bedeutung.
+- In der Dow-Theorie ist Volumen ein Hintergrundfaktor zur Deutung von Wendepunkten und kein integraler Bestandteil der Theorie.
+- Normal ist, dass das Volumen mit dem Trend läuft, den Preis führt und sich zusammenzieht, wenn die Preise fallen.
+- Volumen läuft gewöhnlich mit dem Trend und führt den Preis oft.
+- Volumen ist eine vom Preis völlig unabhängige Variable, und diese Unabhängigkeit hilft bei der Interpretation der Charts.
+- Volumen spricht nicht jederzeit.
+- Steigendes Volumen bei fallenden Preisen ist ein bärisches Merkmal.
+- Rekordvolumen ist gewöhnlich ein starkes und verlässliches Signal, auch wenn es kein perfekter Indikator ist; im Vergleich zu Selling Climax, fallendem Volumen und steigendem Volumen ist es das stärkste.
+- In der technischen Analyse gibt es keine Gewissheiten.
+- Volumen führt den Preis während Rallys gewöhnlich.
+- Ein hoher Wert im Volumen-Rate-of-Change zeigt nur ein hohes Volumenniveau; das kann in einer Rally oder in einem Rückgang auftreten und ist nicht schon overbought oder oversold.
+- Fallen der Preis und steigt das Volumen, ist das bärisch.
+- Werden in diesem Fall die Trendlinien von Preis und Volumenoszillator verletzt, fällt der Preis.
+- Erreicht der Volumenoszillator einen Gipfel und beginnt zu drehen, ist das eine wahrscheinliche Erschöpfungsbewegung im Volumen, der oft eine Trendumkehr oder eine Trading Range folgt.
+- Der Demand Index verbindet Preis und Volumen in einem Indikator und bewegt sich, anders als Volumen-Rate-of-Change und Volumenoszillator, immer in derselben Richtung wie der Preis.
+- Ein hoher Stand des Demand Index zeigt eine overbought Lage.
+- Der Demand Index wird mit Overbought-Oversold-Niveaus, mit Trendlinienbrüchen und mit Divergenzanalyse gelesen.
+- Der Arms Index bewegt sich invers zum Preis und wird aus Volumen- und Breadth-Daten gebildet.
+- Ein Wert der 10-Tage-Reihe des Arms Index über 1,5 ist bullisch.
+- Ein hoher Volumenstand zeigt nur hohes Volumen an. Er kann in einer Rally oder in einem Rückgang entstehen.
+- Fällt der Preis und steigt das Volumen, ist das bärisch.
+- Ein Gipfel im Oszillator zeigt eine wahrscheinliche Erschöpfungsbewegung im Volumen an, der oft eine Trendumkehr oder eine Trading Range folgt.
+- Der Demand Index bewegt sich, anders als die Volume Rate of Change und der Volumenoszillator, immer in dieselbe Richtung wie der Preis.
+- Spricht nur die Chance für eine Ausweitung des Volumens, ist die Richtung der kommenden Preisbewegung daraus nicht gegeben.
+- In Bullenmärkten steigt das Volumen tendenziell, weil Händler und Anleger Gewinne leichter realisieren als Verluste.
 
 ## Funktionsweise
 
@@ -269,6 +296,14 @@ aktualisiert: 2026-12-13
 - Volumen validiert den Preis. Zuerst kommt die Kerze, dann die Volumenbar als Bestätigung oder Anomalie.
 - Ein Shooting Star gewinnt seine Bedeutung erst durch das zugehörige Volumen. Die Preisaktion allein nennt nur mögliche Schwäche.
 - Mehrere gleiche Kerzen im selben Preisbereich steigern die Stimmung schon über die Preisaktion. Das Volumen hebt diese Lesart auf die nächste Stufe.
+- Beim Aufwärtsausbruch ist das Volumen wichtig. Nimmt es ab, ist der Ausbruch verdächtig. Steigt es deutlich, gibt das erweiterte Volumen dem Ausbruch Glaubwürdigkeit.
+- Beim Abwärtsausbruch kann der Preis bei schrumpfender oder bei steigender Aktivität fallen, und der Ausbruch ist in beiden Fällen gültig. Expandierendes Volumen gibt dem Signal mehr Gewicht.
+- Beim Kopf-Schulter-Top sind schweres Volumen auf der linken Schulter und/oder dem Kopf und leichtes Volumen auf der rechten Schulter kennzeichnend. Das Volumen des Abwärtsausbruchs ist nicht das entscheidende Merkmal.
+- Beim Kopf-Schulter-Boden ist eine deutliche Volumenausweitung während des Ausbruchs ein kennzeichnendes Merkmal.
+- Beim Doppeltop und beim Doppelboden soll das Volumen an der zweiten Extremstelle jeweils deutlich unter dem Volumen der ersten liegen.
+- Bei einer Flagge fällt das Volumen idealerweise deutlich und schrumpft fast auf null. Das gilt als feines Gleichgewicht zwischen Käufern und Verkäufern.
+- Beim Abwärtsbruch eines Keils im Bärenmarkt ist mehr Volumen nicht zwingend. Kommt es, zeigt es Verkaufsdruck und nicht nur ein Fehlen von Käufern und verstärkt den Bruch.
+- Die Volumenmuster eines Rounded Top und eines Untertassenbodens sind weitgehend gleich. Völlig verschieden ist die Preisaktion.
 
 ## Risiken und Grenzen
 

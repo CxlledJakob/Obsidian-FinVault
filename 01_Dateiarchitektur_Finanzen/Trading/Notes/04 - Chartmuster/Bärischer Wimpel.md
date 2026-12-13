@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/04 - Chartmuster/04 - Chartmuster|04 - Chartmuster]]"
 weitere_hauptthemen: []
 unterthema: "Fortsetzungsmuster"
@@ -10,19 +10,19 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Bärischer Wimpel
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Ein Wimpel wird aus zwei zusammenlaufenden Trendlinien gebildet.
+- Zwei steigende zusammenlaufende Linien über eine Dreiwochenfrist bei schrumpfendem Volumen, die sich erst hinter dem Apex treffen, sind kein bärischer Wimpel. Das Muster ist ein bärischer Keil.
 
 ## Funktionsweise
 
@@ -44,6 +44,8 @@ aktualisiert: 2026-10-26
 
 ## Unterschiedliche Quellenpositionen
 
+- Nach der Antwort auf Frage 2 ist ein Wimpel so gebaut, dass eine Linie steigt und die andere fällt.
+- Nach der Antwort auf Frage 5 laufen die beiden zusammenlaufenden Linien eines Wimpels in dieselbe Richtung. Unterschiedliche Neigungen ergeben ein kleines Dreieck.
 
 ## Eigene Erkenntnisse
 

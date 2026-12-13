@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Sektorrelative Stärke
@@ -28,6 +28,16 @@ aktualisiert: 2026-11-29
 - Abbildung 9.4, 1993 bis 2013, trennt die Beiträge von relativem und absolutem Momentum. Absolutes Momentum hat höhere Rendite und wesentlich niedrigeren Drawdown. Die relative Stärke liefert zeitweise zusätzlich höhere Renditen.
 - Die Rotation kann vor Markthochs in defensive Sektoren wie defensiven Konsum und Versorger wechseln, die nach den Hochs oft halten, bevor absolutes Momentum alle Aktienpositionen verlässt.
 - Die Morningstar-Sektoren beginnen im Januar 1992. Die Strategie war 77 Prozent der Zeit in Aktien und 23 Prozent in US-Aggregate-Bonds. Der Vergleich läuft 1993 bis 2013.
+- Stähle bilden oft gleichzeitig mit dem S&P Composite einen Boden, ihre beste relative Performance liegt aber am Ende des Zyklus.
+- Electric Utilities neigen dazu, den S&P an Markthochs zu führen.
+- An den Böden führen die deflations- oder liquiditätssensitiven Gruppen relativ den Markt, nicht die inflations- oder gewinngetriebenen.
+- Zeigt die technische Lage einen Wechsel zu inflationssensitiven Sektoren, dürfen Mines und Oils gekauft werden, sofern ihre eigene technische Lage ebenfalls positiv ist.
+- Bricht die RS-Linie des FTSE nach oben gegen den World Stock Index aus und die Schwedens nicht, ist bei ignorierten Währungen der FTSE der bessere Kauf.
+- Ein Bruch der starken Aufwärtstrendlinie im NASDAQ/S&P-Verhältnis plus vollendetes Schulter-Kopf-Schulter-Top zeigt, dass der S&P den NASDAQ danach übertrifft.
+- IGE geteilt durch XLP, Natural Resources durch Consumer Staples, ist die einfache ETF-Fassung des Verhältnisses inflationssensitiver zu deflationssensitiven Gruppen und korreliert leidlich mit Industrie-Rohstoffpreisen und Zinsen.
+- Verbessert sich die relative Aktion der Basiskonsumgüter, outperformen diese defensiven Aktien den Markt. Das zeigt Vertrauensverlust der Anleger und erzwingt keinen Marktrückgang.
+- Anleger gehen bei Sorge in Nahrungsmittel und Basiskonsumgüter: geringere Zyklizität, bessere Dividenden, beständiges Gewinn- und Dividendenwachstum und solide Bilanzen.
+- Kreuzt der relative KST der Basiskonsumgüter über den KST des SPY, ist das bärisch.
 
 ## Funktionsweise
 

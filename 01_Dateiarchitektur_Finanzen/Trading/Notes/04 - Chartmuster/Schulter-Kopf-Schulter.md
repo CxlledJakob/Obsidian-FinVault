@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Schulter-Kopf-Schulter
@@ -19,6 +19,7 @@ aktualisiert: 2026-11-29
 ## Kurzdefinition
 
 - Ein Schulter-Kopf-Schulter-Top soll nach seiner Vollendung einen Abwärtstrend vorhersagen.
+- Ein Kopf-Schulter-Top besteht aus einer finalen Rally, die von zwei kleineren Rallys getrennt ist.
 
 ## Kernaussagen
 
@@ -64,6 +65,9 @@ aktualisiert: 2026-11-29
 - Der Vorteil ist ein sehr günstiges Chance-Risiko, weil die Bewegung groß ist; selbst wenn das Muster nicht immer hält, ist das Verhältnis zugunsten des Händlers verzerrt.
 - Viele Techniker stützen sich bei Umkehrmustern stark auf Volumen und Open Interest.
 - Dieselbe Quelle erwartet nach dem Bruch der Nackenlinie eines bärischen Musters einen Abverkauf von etwa 3 Prozent, dann eine Rally von etwa 3 Prozent, bevor es tiefer bricht.
+- Je länger ein Muster zur Bildung braucht, desto größer ist der Kampf zwischen Käufern und Verkäufern und desto bedeutsamer das Ergebnis. Die Tiefe spiegelt die psychologische Schwankung.
+- Ein vollendetes Head-and-Shoulders-Top im NASDAQ/S&P-Verhältnis zusammen mit dem Bruch der starken Aufwärtstrendlinie ist das Signal, den NASDAQ zu shorten und den S&P zu kaufen.
+- Dieser Bruch zeigt, dass der S&P den NASDAQ nun übertrifft, und nicht, dass eine der beiden Komponenten den eigenen Trend umgekehrt hat.
 
 ## Funktionsweise
 
@@ -94,6 +98,8 @@ aktualisiert: 2026-11-29
 - Diese Grenze ist über die inneren Proportionen des Musters definiert und nicht über eine feste Zahl von Zeiteinheiten, damit sie unabhängig von Zeitrahmen und Skala gilt.
 - Ist die Zigzag-Schwelle größer als der prozentuale Abstand der rechten Schulter zur Nackenlinie, darf die Kreuzung nicht als Signal gelten, bevor E erkannt ist; im Beispiel mit 4 Prozent Abstand und 10 Prozent Schwelle ist der günstigere Einstieg 4 Prozent unter E unzulässig, eingestiegen wird erst nach der Erkennung von E.
 - Die Regeln stufen einen Kandidaten eindeutig als Schulter-Kopf-Schulter oder als Nicht-Schulter-Kopf-Schulter ein.
+- Kennzeichnend sind schweres Volumen auf der linken Schulter und/oder dem Kopf und leichtes Volumen auf der rechten Schulter. Das Volumen des Abwärtsausbruchs ist dafür nicht maßgebend.
+- Ein Kopf-Schulter ist gewöhnlich verlässlicher als Dreiecke. Die Verlässlichkeit von Dreiecken steigt, je öfter die Begrenzungslinien berührt oder angenähert wurden.
 
 ## Risiken und Grenzen
 
@@ -104,6 +110,7 @@ aktualisiert: 2026-11-29
 - Bis Punkt A ist der Chart mehrdeutig und kann die bärische Schulter-Kopf-Schulter-Lesart ebenso stützen wie eine bullische Flaggenlesart.
 - Liegt der Kurs von A nach B im Abwärtstrend, lässt der Hindsight Bias einen Betrachter an B das Schulter-Kopf-Schulter-Top bemerken, das richtig lag, und die bullische Flagge übersehen, deren Prognose falsch war.
 - Wer das Muster erstmals lernt und in historischen Charts nach Beispielen sucht, kommt leicht zu dem Eindruck, es funktioniere, und kann dabei dem Hindsight Bias erliegen.
+- Im Chart von Consol Stores CP ist ein Kopf-Schulter-Top markiert, zusammen mit einem Doppelboden und einem gescheiterten umgekehrten Kopf-Schulter.
 
 ## Unterschiedliche Quellenpositionen
 

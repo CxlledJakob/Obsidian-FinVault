@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Risk-off
@@ -35,6 +35,8 @@ aktualisiert: 2026-11-29
 - Im Mai 2012 verkauften sich Aktienmärkte und Risikoanlagen. Zusammen mit der Devisenintervention der brasilianischen Zentralbank wertete der Real von 1,70 Ende Februar auf 2,10 Ende Mai ab, mehr als 20 Prozent.
 - Das Misstrauen gegen die Kreditwürdigkeit vieler europäischer Staaten führte zu Kapitalabflüssen aus Europa und einem schwächeren Euro. Peripherie-Schuld wurde verkauft, Anleihen und deutsche Schuld wurden gekauft.
 - Die deutsche Zweijährige notierte zeitweise mit negativer Rendite. Der Text liest das so, dass die Leute ihren Banken nicht mehr vertrauten, aber damit rechneten, Deutschland werde das Geld im Fall eines Euro-Zusammenbruchs decken und notfalls D-Mark ausgeben.
+- Verbessert sich die relative Stärke der Basiskonsumgüter, verlieren die Anleger Vertrauen, weil diese defensiven Aktien den Markt schlagen.
+- Besorgte Anleger gehen in Nahrungsmittel und Basiskonsumgüter, weil geringe Zyklizität, bessere Dividenden, beständiges Gewinn- und Dividendenwachstum und solide Bilanzen die Erträge verlässlicher machen als bei zyklischen Minenaktien.
 
 ## Funktionsweise
 

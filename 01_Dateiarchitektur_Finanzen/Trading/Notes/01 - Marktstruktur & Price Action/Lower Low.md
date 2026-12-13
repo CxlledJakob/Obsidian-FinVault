@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Lower Low
@@ -39,6 +39,9 @@ aktualisiert: 2026-10-30
 - Beim 15-Minuten-EUR/USD wurde ein Schwungtief genommen, was gewöhnlich den Abschluss der Korrektur signalisiert, und der Kurs machte ein neues Tief unter dem Beginn der Korrektur.
 - Beim 60-Minuten-Mini-Dow, dessen Überlappungen eine Korrektur im Aufwärtstrend nahelegten, entstand statt eines neuen Hochs ein starkes neues Tief.
 - Die Überlappung beim Philadelphia Gold and Silver Index warnte, dass kein Bärentrend zu neuen Tiefs lief, und der Markt handelte nicht unter das Tief des vorherigen Trends.
+- Eine Serie fallender Tiefs war bei D noch intakt; das Umkehrsignal lag deshalb bei E und nicht bei D.
+- Entwickelt sich das Zyklushoch kurz nach dem Zyklustief, ist der Aufwärtsteil schwach, die Stärke liegt auf der Abwärtsseite, und jedes Zyklustief liegt normalerweise tiefer als das vorige.
+- Für die Identifikation von Zyklen ist der Abstand zwischen den Tiefs wichtig, nicht ob aufeinanderfolgende Tiefs höher oder tiefer als der Vorgänger liegen.
 
 ## Funktionsweise
 

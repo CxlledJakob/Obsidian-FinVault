@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Kondratjew-Zyklus
@@ -28,6 +28,16 @@ aktualisiert: 2026-11-29
 - Die Welle ist schwer präzise zu messen, hält aber fest, dass Booms und Busts eine wiederkehrende Kraft über lange Zeiträume sind.
 - Zyklen sind periodische Preisänderungen in gemeinsamen, wiederholten Mustern; ihr Zweck ist, Regimewechsel zu projizieren, weil die Wirtschaft im Kapitalismus nie geradlinig steigt, sondern Expansionen und Rezessionen durchläuft.
 - Die wichtigsten Merkmale beim Beobachten von Zyklen sind Phase, Amplitude und Periode: die Phase ist der Stand im laufenden Zyklus, die Amplitude die Höhe von Hoch zu Tief, die Periode der Abstand zwischen den Tiefs.
+- Die Kondratieff-Welle dauert ungefähr 50 bis 54 Jahre und besteht aus zwei säkularen Trends, getrennt durch eine Plateau-Periode von 8 bis 10 Jahren.
+- Die Dauer einer vollständigen Kondratieff-Welle ist nicht typisch für einen säkularen Trend.
+- Ein vernünftiger Bereich für die Länge des durchschnittlichen säkularen Trends bei Anleihen, Aktien oder Rohstoffen ist 15 bis 20 Jahre; die Dauer schwankt stark.
+- Unter dem Kondratieff-Szenario beginnt eine Aufwärtswelle, nachdem der strukturelle Überbau des vorigen Zyklus weitgehend abgebaut ist, und ein trough war event entwickelt sich oft zu dieser Zeit als Katalysator.
+- Relativ am zuverlässigsten ist der 4-Jahres-Zyklus, nicht die Kondratieff-Welle; alle Zyklen scheitern von Zeit zu Zeit.
+- Werkzeuge für säkulare Umkehren sind nicht völlig anders als die für Intraday-Charts: Peak-Trough-Analyse, Trendlinien, gleitende Durchschnitte, Preismuster und Momentum gelten für jeden Zeitrahmen, die Parameter können abweichen, die Signale sind viel bedeutender, und die Interpretationsprinzipien sind identisch.
+- Die Schwierigkeit säkularer Trendumkehren liegt an den wenigen Datenpunkten, die die Zuverlässigkeit der Signale untergraben; die Werkzeuge funktionieren, wenn die Parameter angepasst werden, etwa ein 96-Monats-Durchschnitt anstelle eines 52-Wochen-Durchschnitts.
+- Eine gute Kreuzung gleitender Durchschnitte für säkulare Schwünge der Renditen ist der 9-Monats-EMA gegen den 96-Monats-EMA.
+- Säkulare Aktientrends werden am besten an inflationsbereinigten Preisen beobachtet, weil Inflation über diese langen Zeiträume die realen Renditen verheerend treffen kann.
+- Überraschungen kommen in Richtung des dominanten Trends: Primärtrends in Richtung des säkularen Trends dauern überdurchschnittlich, und ein Bärenmarkt im säkularen Aufwärtstrend kann auf der Unterseite überraschend begrenzt sein.
 
 ## Funktionsweise
 

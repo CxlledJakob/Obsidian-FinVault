@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Moving-Average-Envelopes
@@ -39,6 +39,8 @@ aktualisiert: 2026-10-30
 
 ## Regeln und Kriterien
 
+- Wo eine Hülle gezeichnet wird, hängt von der Volatilität des Titels und von der Zeitspanne des gleitenden Durchschnitts ab, aus dem die Hülle gebaut wird.
+- Hüllen werden am besten durch Versuch und Irrtum und durch das Studium der bisherigen Historie des betreffenden Titels konstruiert.
 
 ## Risiken und Grenzen
 
@@ -46,6 +48,7 @@ aktualisiert: 2026-10-30
 ## Beispiele
 
 - Ein Beispiel legt Bänder von +3 Prozent und −3 Prozent um den gleitenden Durchschnitt des Dow Jones Transportation Average und ist im S&P 500 short, solange der Index unter dem unteren Band liegt, und sonst long.
+- Die Hülle des Goldman-Sachs-Software-ETF ist zu weit gezeichnet, um regelmäßig und verlässlich nützlich zu sein. In etwa 19 Monaten Daten dient die obere Hülle nur einmal als Widerstandszone.
 
 ## Unterschiedliche Quellenpositionen
 

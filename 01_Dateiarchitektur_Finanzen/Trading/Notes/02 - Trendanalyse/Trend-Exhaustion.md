@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Trend-Exhaustion
@@ -18,6 +18,8 @@ aktualisiert: 2026-10-30
 
 ## Kurzdefinition
 
+- Exhaustion-Gaps entstehen am Ende eines Trends.
+- Ein Exhaustion Bar lässt eine Kurslücke links des Balkens. Ein Ein-Balken-Island-Reversal lässt Lücken auf beiden Seiten.
 
 ## Kernaussagen
 
@@ -27,6 +29,16 @@ aktualisiert: 2026-10-30
 - Drei ultrahohe Volumenbalken unter engen Kerzen am Trendende zeigen einen schwachen Markt, und der Kurs kann scharf fallen. Bleibt das Verkaufsvolumen nur durchschnittlich, ist das noch kein großer Wendepunkt.
 - Steigt der Markt auf flachem oder wegfallendem Volumen, tragen die Insider ihn nicht weit.
 - Es ist unvernünftig, auf zehn Aufwärtskerzen in Folge jeweils höheres Volumen als auf der vorherigen zu verlangen.
+- Gipfelt eine Rally in einem parabolischen Blow-off des Volumens, ist das ein Erschöpfungszeichen, und die Chancen sprechen für ein Top.
+- Ein parabolischer Blow-off ist normalerweise mit einem Top verbunden; ein neues Hoch unmittelbar danach ist sehr unwahrscheinlich.
+- Ein solcher Blow-off ist kein sicheres Zeichen für ein Top, weil es in der technischen Analyse keine Gewissheiten gibt.
+- Die im Chart des S&P Composite dargestellte Eigenschaft ist ein Exhaustion-Move.
+- Steigt der Preis bei fallendem Volumen, ist der Trend verdächtig und mündet gewöhnlich in einen Rückgang; eine Garantie dafür gibt es nicht.
+- Ein extrem scharfer Aufwärtstrend oder Abwärtstrend ist nicht haltbar; nach der Verletzung einer so steilen Trendlinie erwartet die Erläuterung eine Fortsetzung des Trends in langsamerem Tempo.
+- Ein- und Zwei-Balken-Muster haben nur kurzfristige Bedeutung und erscheinen dennoch oft an wichtigen Hochs und Tiefs.
+- Lücken werden gewöhnlich, aber nicht immer, geschlossen.
+- Führt eines von mehreren eng verwandten Papieren die Gruppe und signalisiert dieser Führer kein neues Hoch, oder im fallenden Trend kein neues Tief, ist das gewöhnlich ein Zeichen der Erschöpfung und nach Bestätigung gewöhnlich von einer Trendumkehr gefolgt.
+- Dass dann automatisch neue Führung übernimmt oder die führende Gruppe sich schnell fängt und durch Short Covering zu neuen Hochs explodiert beziehungsweise durch Margin-Liquidation zu neuen Tiefs fällt, ist nicht die beschriebene Folge.
 
 ## Funktionsweise
 

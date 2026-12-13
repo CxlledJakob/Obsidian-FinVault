@@ -107,6 +107,29 @@ aktualisiert: 2026-12-13
 - Ein schwerer Rückgang des Gesamtmarkts trifft alle Aktienkurse. Die weniger umsatzstarken Titel können gegenüber Notverkäufen besonders verwundbar sein. Deshalb ist Zurückhaltung gegenüber wenig bekannten Stammaktien geboten, wenn der Gesamtmarkt gefährlich hoch erscheint, auch wenn sie wie Schnäppchen aussehen.
 - In längeren Receivership- oder Konkursverfahren besteht oft die Tendenz, dass die Aktien zu hoch notieren, nicht nur gegenüber den Anleihen, sondern auch absolut, also gegenüber ihrem wahrscheinlichen Endwert. Das kommt vom spekulativen Interesse, das ein scheinbar niedriges Kursniveau anzieht. Bei den vorrangigen Titeln lässt das Publikuminteresse stetig nach, und der Kurs sinkt tendenziell, je länger das Verfahren dauert. Die tiefsten Stände werden deshalb oft kurze Zeit bevor ein Reorganisationsplan bekanntgegeben werden kann erreicht.
 - Wo am Ende erhebliche Werte aus einer Zwangsverwaltung realisiert werden, haben die vorrangigen Papiere viel zu niedrig notiert. Das gilt für Emissionen, die eine Reorganisation unversehrt überstehen, und für solche, die herabgesetzt oder sonst angepasst werden. Am stetigsten gilt es, wo Liquidation oder ein Verkauf an Außenstehende am Ende eine Barverteilung oder deren Gegenwert bringt.
+- Eine Intermediate-Rally im Bärenmarkt ist ein antizyklischer Trend und dauert typischerweise viel kürzer als eine Intermediate-Rally im Bullenmarkt.
+- Von 1932 bis 1982 dauerte eine Intermediate-Rally im Bärenmarkt im Schnitt 7 Wochen, eine Intermediate-Rally im Bullenmarkt im Schnitt 24 Wochen.
+- Geben die Industrials ein Verkaufssignal, während die Transports eine Line-Formation weiterzeichnen, ist ein Dow-Theorie-Bärenmarkt erst bestätigt, wenn der Preis unter das untere Niveau der Line bricht.
+- Contratrend-Bewegungen enden eher als Whipsaws als Preisbewegungen in Trendrichtung.
+- Gipfelt der Markt, haben Electric Utilities und Versicherungsgesellschaften ihren primären Bärenmarkt wahrscheinlich schon begonnen.
+- 2002 fiel der Markt, obwohl die Wirtschaft aus der Rezession kam; normalerweise steigt der Markt, wenn die Wirtschaft die Rezession verlässt.
+- Die beste Beschreibung säkularer Bärenmärkte bei Aktienkursen sind sich zusammenziehende Kurs-Gewinn-Verhältnisse, weil Anleger durch häufige Rezessionen aus strukturellen und finanziellen Ungleichgewichten allmählich entmutigt werden.
+- Technisch ebenfalls Ursachen säkularer Bärenmärkte sind langfristige KGV-Schwankungen, rasche Anstiege der Rohstoffpreise und Überbau in der Wirtschaft.
+- Eine Ursache säkularer Bärenmärkte bei Aktien sind instabile Rohstoffpreise nach oben und nach unten, nicht nur der scharfe Anstieg, nicht nur der scharfe Fall und nicht das Abziehen von Reserven durch die Fed.
+- Im Bärenmarkt ist jedes folgende zyklische Hoch unter dem Vorgänger ein normales Phänomen und kein Magnitude Failure.
+- Entwickelt sich das Zyklushoch kurz nach dem Zyklustief, ist der Aufwärtsteil schwach, die Gesamtstärke liegt auf der Abwärtsseite, und jedes Zyklustief liegt normalerweise tiefer als das vorige.
+- Der bärischste Monat nach prozentualem Gewinn oder Verlust ist der September.
+- Der bärischste Wochentag ist der Montag.
+- Die bärischsten Jahre sind Jahre, die auf 7 enden.
+- Die schwächsten sechs Monate des Jahres sind Mai bis Oktober.
+- Ein Bärenmarkt in einem säkularen Aufwärtstrend kann auf der Unterseite überraschend begrenzt ausfallen.
+- Unter dem Kondratieff-Szenario beginnt eine Aufwärtswelle, nachdem der strukturelle Überbau des vorigen Zyklus weitgehend abgebaut ist.
+- Erreicht ein kurzfristiger Oszillator über mehrere Monate kein überkauftes Niveau und lösen überverkaufte Stände keine Rally aus, zeigt das ein primäres Bärenmarktumfeld.
+- Kurzfristige Zinsen führen Aktienmarkttiefs fast immer. Sie haben nicht jedes Tief zwischen 1921 und 2009 geführt. 1987 ist eine seltene Ausnahme ohne Rezession. Der Crash erfüllte die Größenordnung eines Bärenmarkts und nicht die Dauer.
+- Eine Rally vom Tief eines Bärenmarkts macht nicht jede Aktie kaufbar. Kein Titel ist ohne eigene Prüfung sicher zu kaufen.
+- Im säkularen Bullenmarkt wird ein normalerweise konjunkturzyklusgebundener Bärenmarkt des Vierjahreszyklus gelegentlich zu einem Trading-Range-Markt.
+- Der Crash 1987 war eine weltweite Angelegenheit und hat wahrscheinlich die engere Korrelation der Aktienmärkte einzelner Länder begünstigt. Er war nicht auf die Vereinigten Staaten beschränkt.
+- Eine sehr starke relative Linie während fallender Preise deutete im Beispiel auf einen Primärbärenmarkt des World Index, der 2002 tatsächlich bestand.
 
 ## Funktionsweise
 

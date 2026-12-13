@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Primärtrend
@@ -47,6 +47,28 @@ aktualisiert: 2026-11-29
 - Extensionen in fünften Wellen entstehen bei Rohstoffen am häufigsten in Bullenmärkten des Primary- oder Cycle-Grades.
 - Cycle- und Supercycle-Wellen bewegen sich in breiten Preisbändern und sind die wichtigsten Strukturen.
 - Schwünge von etwa 100 Punkten tragen, solange der Cycle-Trend neutral ist, und bleiben zurück, sobald ein wirklich anhaltender Trend einsetzt.
+- Die drei am weitesten genutzten Trends sind Short, Intermediate und Primary; der säkulare Trend ist wichtig, wird aber nicht breit verfolgt.
+- Die typische Dauer eines Primärtrends liegt bei 9 Monaten bis 2 Jahren.
+- Der säkulare Trend ist der einflussreichste Trend und bestimmt die Eigenschaften des Primärtrends.
+- Anleger brauchen die Richtung des langfristigen Trends, um sich für die lange Frist zu positionieren.
+- Auch kurzfristige Händler brauchen eine Meinung zum Primärtrend, weil Contratrend-Bewegungen oft schwach sind und viele Whipsaws erzeugen.
+- Ein primärer Bullentrend wird ausgelöst, wenn beide Durchschnitte eine Serie steigender Intermediate-Hochs und -Tiefs bestätigen.
+- Ein eindeutiges Dow-Signal einer primären Trendwende ist ein sehr wichtiges Beweisstück und keine Garantie, dass ein neuer Primärtrend läuft.
+- Das Signal prognostiziert Ausmaß und Dauer des nächsten Primärtrends nicht; es gibt keine bekannte Methode, Ausmaß und Dauer eines kommenden Preistrends genau und zuverlässig zu prognostizieren.
+- In der klassischen technischen Theorie ist drei die etablierte Norm dafür, wie viele Intermediate-Trends ein Primärtrend umfasst, bei zahlreichen Ausnahmen.
+- Das Erkennen von Intermediate-Trends ist Evidenz, dass der herrschende Primärtrend kurz vor der Umkehr steht oder gerade gedreht hat.
+- Die Dow-Theorie befasst sich mit der Richtung einer Bewegung, nicht mit ihrer Dauer.
+- Langfristige Trends variieren in der Länge. Neun Monate bis zwei Jahre erfassen die Mehrheit dieser Bewegungen, ohne Ausreißer einzuschließen.
+- Ein preisbestätigtes langfristiges KST-Kaufsignal aus einem Stand unter null ist ein klassisches primäres Bullentrend-Signal und wird unter sonst gleichen Bedingungen von der größten Trendumkehr gefolgt, größer als ein langfristiges KST-Kaufsignal weit über null und größer als die Kombinationen aus kurzfristigem und intermediärem KST.
+- Der Special K gibt einen Hinweis auf die Reife des laufenden Primärtrends.
+- Der Special K gipfelt und bildet Tiefs in der großen Mehrheit der Fälle zusammen mit den Wendepunkten des Primärtrends des beobachteten Titels.
+- Ein säkularer Preistrend ist dominanter als der Primärtrend, weil er über mehrere Konjunkturzyklen länger dauert.
+- Erreicht ein kurzfristiger Oszillator über mehrere Monate kein überkauftes Niveau und lösen überverkaufte Bedingungen keine Rally aus, liegt ein primäres Bärenmarktumfeld vor.
+- Richtungswechsel des Diskontsatzes signalisieren verlässlich Umkehren des Primärtrends der kurzfristigen Zinsen.
+- Drei Anhebungen des Diskontsatzes machen den Aktienmarkt verwundbar, ohne dass das Hoch des Bullenmarkts damit gesehen wäre. Die Vorläufe schwanken seit Gründung der Federal Reserve stark.
+- Eine sehr starke Relative-Stärke-Linie während fallender Preise deutet auf einen Primärbärenmarkt des World Index. Bleibt die relative Aktion positiv, wenn der Primärtrend nach oben dreht, outperformt der Länder-ETF den Rest der Welt.
+- Im Beispiel von 2002 war der World Index tatsächlich in einem Primärbärenmarkt.
+- Liegen Preis und relative Reihe unter ihren langfristigen Durchschnitten und ist der langfristige KST des absoluten Preises bärisch, während die relative Aktion fällt, ist der ETF nicht zu kaufen.
 
 ## Funktionsweise
 
@@ -59,11 +81,13 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Ein klassisches Verkaufssignal ist ein negatives Kreuzen des KST mit seinem gleitenden Durchschnitt, das der Preis durch ein Kreuz gleitender Durchschnitte oder einen gültigen Trendlinienbruch bestätigt.
 
 ## Risiken und Grenzen
 
 - Trends, die Monate oder länger laufen, sind durch Hochfrequenzhandel, Manipulation und elektronischen Handel fast vorbei.
 - Ein Intraday-Scalper handelt in diesem Rahmen fast sicher nicht den Primärtrend selbst, sondern einen kleinen Trend, der in ihm liegen kann.
+- Der Special K gipfelt oder trogt voraussichtlich nicht zusammen mit der Preisreihe, wenn der beobachtete Primärzyklus deutlich länger oder kürzer als normal ist, und ebenso während eines ausgedehnten linearen Aufwärts- oder Abwärtstrends.
 
 ## Beispiele
 

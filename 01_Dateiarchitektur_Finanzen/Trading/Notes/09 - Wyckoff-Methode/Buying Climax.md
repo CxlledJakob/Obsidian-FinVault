@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Buying Climax
@@ -83,6 +83,7 @@ aktualisiert: 2026-10-30
 ## Unterschiedliche Quellenpositionen
 
 - Viele beschreiben Klimaxe aus der Sicht des Publikums. Hier ist der Buying Climax ausdrücklich der Kauf der Insider am Tief, nicht der Kaufansturm der Masse am Hoch.
+- Ein Buying Climax liegt hier vor, weil beide Oszillatoren überkauft sind.
 
 ## Eigene Erkenntnisse
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Sektorrotation
@@ -62,6 +62,24 @@ aktualisiert: 2026-11-29
 - Abbildung 8.3 ordnet der Kontraktion Gesundheit, Telekommunikation, Basiskonsum und Versorger zu und der Erholung Finanzwerte, Grundstoffe, zyklischen Konsum und Technologie.
 - Der Expansion ordnet sie Industrie, Energie, Grundstoffe und Technologie zu, dem nachlassenden Wachstum Finanzwerte, Telekommunikation, Basiskonsum und Versorger.
 - Im Top-down-Ansatz geht die Sicht vom Globalen zu den Ländern, die outperformen, und dann zu den besten Firmen in Land und Sektor. Die größte Belohnung liegt typischerweise in diesen Einzeltiteln, weil der Index über viele Branchen diversifiziert ist.
+- In den Stages IV und V tendieren ertragsgetriebene Branchengruppen dazu, sich gut zu entwickeln.
+- Sind Aktien und Anleihen bullisch und Rohstoffe bärisch, ist das Stage II.
+- Die Verzerrungen eines Zyklus sitzen von Zyklus zu Zyklus in anderen Sektoren: 1970 Wohnen, 1973 Rohstoffe, Mitte der 1980er die S&Ls, 2000 Technologie und 2007 wieder Wohnen.
+- Obwohl der Konjunkturzyklus von einer deflationären in eine inflationäre Phase läuft, führen an den Böden die deflations- oder liquiditätssensitiven Gruppen und nicht die inflations- oder gewinngetriebenen.
+- Liquiditätsgetrieben sind Utilities, Tobacco, Soft Drinks und Property-Casualty-Versicherer.
+- Gewinngetrieben sind Mines, Oils und Chemicals.
+- Stähle bilden oft gleichzeitig mit dem S&P Composite einen Boden, ihre beste relative Performance liegt am Ende des Zyklus, und Electric Utilities neigen dazu, den S&P an Markthochs zu führen.
+- Gelegentlich übersteuern ungewöhnliche Fundamentaldaten einer Branche oder Gruppe den normalen Rotationsablauf.
+- Fallende Zinsen als Umfeld, in dem inflationssensitive Sektoren gut laufen, und scharf steigende Rohstoffpreise als Umfeld, in dem liquiditätsgetriebene Gruppen gut laufen, sind nicht die zutreffenden Sätze; zutreffend ist die Ausnahme durch besondere Fundamentaldaten.
+- Zeigt die technische Lage einen Wechsel zugunsten inflationssensitiver Sektoren, dürfen Mines und Oils gekauft werden, sofern ihre eigene technische Lage positiv ist.
+- Gipfelt der Markt, haben Electric Utilities und Versicherungen ihren primären Bärenmarkt wahrscheinlich schon begonnen.
+- Zwischen Aktienmarkt und Konjunkturzyklus besteht eine enge, aber keine präzise Beziehung; 2002 kam die Wirtschaft aus der Rezession und der Markt fiel, obwohl er normalerweise dann steigt.
+- Der S&P Composite ist im weiten Sinn ein koinzidenter Indikator für den Markt, weil er einigen Sektoren nachläuft und anderen vorauseilt.
+- Sektoren lassen sich in Industry Groups teilen; eine Industry Group lässt sich nicht in Sektoren teilen.
+- Das Verhältnis inflationssensitiver zu deflationssensitiven Gruppen korreliert leidlich mit Industrie-Rohstoffpreisen und Zinsen; die einfache ETF-Fassung ist IGE geteilt durch XLP.
+- Ein Verhältnis wie Aluminium zu Banken zeigt den Wechsel des Zyklus in ein inflationäres Stadium. Spätzykliker dürfen gekauft werden, wenn ihre technische Verfassung solide ist. Im Allgemeinen bleibt man bei ihnen, weil die Wahrscheinlichkeiten für sie sprechen. Andere Gruppen können unter besonderen Umständen den Markt schlagen und bei solider Technik gekauft werden.
+- Top-down wählt die Aktie, wenn der Markt stimmt, die Branchengruppe positiv aussieht und die Aktie besonders gegen die Gruppe attraktiv ist.
+- Wachstumsaktien eignen sich besser für Buy-and-Hold als Zykliker und als Aktien mit hohem Beta.
 
 ## Funktionsweise
 

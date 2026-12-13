@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Aktien-Anleihen-Korrelation
@@ -44,6 +44,15 @@ aktualisiert: 2026-11-29
 - Die Fünfjahres-Rollkorrelation zwischen dem Ibbotson Long-Term U.S. Government Bond Index und dem S&P 500 ist seit 1931 mehr als die Hälfte der Zeit größer als null.
 - In der Finanzkrise 2007 bis 2008 hielten sich Anleihen relativ zu Aktien vergleichsweise gut; das war nicht immer so.
 - Anleger nutzen Anleihen typischerweise, um Aktienportfolios zu diversifizieren und die Portfoliovolatilität zu senken, und halten genug niedrigvolatile Assets, um periodische Aktieneinbrüche zu überstehen.
+- Für Wirtschaft und Aktienkurse ist gewöhnlich die Änderungsrate der kurzfristigen Zinsen wichtiger als das Niveau der Kurzfristzinsen, das Niveau der Langfristzinsen und die Änderungsrate der Langfristzinsen.
+- Änderungen des Primärtrends der kurzfristigen Zinsen haben die Aktienmarkttiefs von 1921 bis 2009 fast immer geführt, mit seltenen Ausnahmen wie 1987. Der Crash 1987 war nicht an eine Rezession gebunden, erfüllte die Größenordnung eines Bärenmarkts und nicht die Dauer.
+- Zinsänderungen beeinflussen Aktienkurse, weil Kreditmarktinstrumente mit dem Eigenkapitalgeld konkurrieren, weil Aktien oft auf Margin gekauft werden und die Margin-Kosten Kauf und Verkauf ändern, und weil die Zinsen die Wirtschaftsaktivität und damit indirekt die Unternehmensgewinne treffen.
+- Diese Wirkungen sind unvollständig: Zinsänderungen treffen auch die Kapitalkosten und beeinflussen die Unternehmensgewinne damit direkt.
+- Das lange Ende des Anleihemarkts hat eine Laufzeit von mindestens 10 Jahren, Geldmarktinstrumente eine Laufzeit von einem Jahr oder weniger, Zwischenlaufzeiten liegen zwischen 1 und 10 Jahren.
+- Federal Funds, Dreimonats-Eurodollar und Dreimonats-T-Bills sind Geldmarktinstrumente. Die Federal Reserve beeinflusst diese Sektoren stärker als die langfristigen Zinsen.
+- Die drei Hauptsektoren des US-Anleihemarkts sind Tax Exempt, Corporate und Government.
+- Richtungswechsel des Diskontsatzes geben verlässliche Signale für Primärtrendwenden der kurzfristigen Zinsen, weil sie die Politik der Zentralbank spiegeln und die Zentralbank das Kurzfristzinsniveau im Wesentlichen steuert.
+- Nach der Regel Three Step and Stumble lassen drei Anhebungen des Diskontsatzes die Uhr für den Aktien-Bullenmarkt ticken. Der Markt wird verwundbar. Die Vorläufe seit Gründung der Federal Reserve schwanken von Zyklus zu Zyklus erheblich. Das Hoch ist damit nicht gesehen, und die Kurse stolpern nicht sofort.
 
 ## Funktionsweise
 

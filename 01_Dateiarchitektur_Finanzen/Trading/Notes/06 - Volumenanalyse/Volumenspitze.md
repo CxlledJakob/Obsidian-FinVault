@@ -35,6 +35,9 @@ aktualisiert: 2026-12-13
 - In der historischen Analyse sind Fahnen ungewöhnlicher Aktivität äußerst wichtig für die Beurteilung von Simulationsergebnissen.
 - Volumengipfel in historischen Daten zu erkennen, unterscheidet sich kaum von der gezeigten Gipfelerkennung in Preishistorien.
 - Im Live-Handel ist die vorausschauende Überwachung steigenden Handelsvolumens ein wichtiges Risikowerkzeug und subtil anders: der Volumenanstieg muss während des Aufbaus markiert werden, bevor ein Gipfel erkennbar ist, weil die Erkennung danach gewöhnlich zu spät kommt, um die Wirkung auf ein Portfolio zu mildern.
+- Rekordvolumen ist allgemein das stärkste und verlässlichere Signal, verglichen mit Selling Climax, fallendem Volumen und steigendem Volumen, auch wenn es kein perfekter Indikator ist.
+- Gipfelt eine Rally in einem parabolischen Blow-off des Volumens, sprechen die Chancen für ein Top; der Blow-off ist ein Erschöpfungszeichen und normalerweise mit einem Top verbunden.
+- Ein neues Hoch unmittelbar nach diesem Blow-off ist sehr unwahrscheinlich, und ein sicheres Top ist er nicht, weil die technische Analyse keine Gewissheiten kennt.
 
 ## Funktionsweise
 

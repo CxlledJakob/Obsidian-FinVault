@@ -159,6 +159,10 @@ aktualisiert: 2026-12-13
 - Ein gemeinsamer Volumenfußabdruck für alle Aktien, der Elefantenfuß aus einem generischen Säugetierfuß, leidet unter unnötig großer Fehlervarianz.
 - Die Sorge um alles kann zu fortwährendem Basteln an einem korrekt arbeitenden System führen, als Reaktion auf eingebildete Phantome in den Daten.
 - Getrennte Modelle für Auf- und Abwärtstage können Interaktionen zwischen Volumen, Tagesrichtung und Kauf oder Verkauf nicht schätzen; für das Verständnis ist das eine ernste Lücke.
+- Ein System mit perfekter historischer Passung an einem einzigen Wertpapier ist schlechter als eines mit profitabel konsistenter, aber unvollkommener Passung über viele Wertpapiere. Ein riesiger Gewinn aus einem oder zwei Signalen macht ein System ebenfalls nicht besser.
+- Backtesting simuliert nicht notwendig, was tatsächlich geschehen wäre.
+- Ein großer Gewinn am Start in Echtzeit bedeutet nicht, dass das System gesichert ist.
+- Die Behauptung, zu wenige Regeln machten die Stichprobendaten und die Echtzeitanwendung unprofitabel, trifft nicht zu.
 
 ## Funktionsweise
 

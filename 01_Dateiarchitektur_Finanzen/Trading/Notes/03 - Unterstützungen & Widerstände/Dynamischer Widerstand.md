@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Dynamischer Widerstand
@@ -28,6 +28,10 @@ aktualisiert: 2026-10-30
 - Über dieser Zone sollte der Kurs wahrscheinlich bis nahe an das 78,6%-Retracement laufen und das 61,8%-Retracement übergehen.
 - Ein Schluss über dem 78,6%-Retracement bedeutet typischerweise, dass keine Korrektur vorliegt, sondern der Trend zu einem neuen Hoch oder Tief weiterläuft.
 - Um das Retracement herum muss eine relativ enge Preiszone erkennbar sein, damit die Umkehr nicht genau auf dem Retracement-Preis erwartet wird.
+- Eine Trendlinie ist ein dynamischer Bereich von Unterstützung und Widerstand.
+- In einem steigenden Markt heißt die obere Linie des Trendkanals Return-Linie.
+- Wird eine verletzte Trendlinie verlängert und der Preis kehrt zu ihr zurück, kehrt sich ihre Rolle um: was Unterstützung war, wird Widerstand, und umgekehrt.
+- Ein Fehlausbruch über die Linie, im Beispiel der Rechtspfeil am Gipfel 1987, zeigt ihre Bedeutung als Widerstand, weil der Preis darüber nicht halten konnte.
 
 ## Funktionsweise
 

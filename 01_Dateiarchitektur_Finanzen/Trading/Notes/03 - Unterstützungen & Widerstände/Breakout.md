@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Breakout
@@ -80,6 +80,9 @@ aktualisiert: 2026-11-29
 - Zum Stand von 1978 sind wahrscheinlich zwei Primary-Wellen abgeschlossen, und die dritte Primary des Cycle ab 1974 sollte einen Ausbruch zu neuen Allzeithochs begleiten.
 - Der Ausbruch nach oben aus dem trägen inversen Schulter-Kopf-Schulter-Muster im Dow fiel auf Freitag, den 14. April 1978. Montag, der 17. April, war der explosive Tag mit einem Rekordumsatz von 63,5 Millionen Aktien.
 - Die Charts von Kmart und Houston Oil and Minerals brechen ihre langfristigen Unterstützungskanallinien erst, nachdem zufriedenstellende Wellenzählungen abgeschlossen sind.
+- Bricht die RS-Linie des UK FTSE nach oben gegen den World Stock Index aus und die des schwedischen Marktes nicht, ist bei ignorierten Währungsschwankungen allein aus dieser Beziehung der FTSE der bessere Kauf.
+- Der Bruch einer starken Aufwärtstrendlinie im NASDAQ/S&P-Verhältnis zusammen mit einem vollendeten Schulter-Kopf-Schulter-Top zeigt, dass der S&P den NASDAQ nun übertrifft; der NASDAQ wird geshortet und der S&P gekauft, ohne dass eine der Komponenten den eigenen Trend umgekehrt haben muss.
+- Ein Schluss, der den Preis über den gleitenden Durchschnitt und über die Abwärtstrendlinie hebt, gibt eine vernünftige Chance, dass der Preis steigt. Im Beispiel lag die Schwelle bei 19,50 Dollar.
 
 ## Funktionsweise
 
@@ -100,6 +103,7 @@ aktualisiert: 2026-11-29
 - Sind die Bedingungen für einen Trade erfüllt, wird ein Go-long- oder Go-short-Einstieg einen Tick über beziehungsweise unter dem jüngsten Swing-Hoch oder Swing-Tief ausgelöst.
 - Der initiale Schutz-Stop-Loss wird einen Tick unter beziehungsweise über dem Swing-Hoch oder Swing-Tief platziert, das vor dem Einstieg entstanden ist.
 - Das Prinzip ist, dass die Bedingungen für eine Umkehr oder eine Trendfortsetzung erfüllt sind und der Trade eingegangen wird, wenn der Markt ein Swing-Hoch oder Swing-Tief in der erwarteten Trendrichtung über- oder unterschreitet.
+- Ein Breakaway-Gap entsteht, wenn der Preis aus einer Trading Range ausbricht.
 
 ## Voraussetzungen
 
@@ -230,6 +234,9 @@ aktualisiert: 2026-11-29
 - Ein Short kann ausgeführt werden, wenn ein kleineres Swing-Tief oder ein Ein-Bar-Tief unterschritten wird.
 - Ein alternativer Auslöser neben dem Bruch des Ein-Bar-Tiefs ist ein Indikator-Kreuz, hier der 3-Minuten-CCI mit Periode 14 unter die Nulllinie.
 - Die empfohlenen Einstiegsstrategien sind vollständig objektiv, sobald die Trade-Bedingungen erfüllt sind.
+- Zur Gültigkeit eines Ausbruchs gehören die Volatilität des Titels und die Frage, ob der Ausbruch länger als zwei Sitzungen hält. Der Chart-Zeitrahmen ändert die Gültigkeit nicht, nur die Bedeutung: ein Tageschart-Ausbruch ist weniger wichtig als ein Monatschart-Ausbruch.
+- Das Volumen eines Aufwärtsausbruchs ist wichtig. Nimmt es beim Ausbruch ab, ist der Ausbruch verdächtig. Steigt es deutlich, gibt das erweiterte Volumen dem Ausbruch Glaubwürdigkeit.
+- Der vorherrschende Trend gilt so lange als intakt, bis das Gewicht der Evidenz das Gegenteil zeigt. Der wahrscheinliche Ausbruch liegt in Richtung dieses Trends.
 
 ## Risiken und Grenzen
 
@@ -271,6 +278,7 @@ aktualisiert: 2026-11-29
 - Die Sojabohnen brachen aus einer sechstägigen Konsolidierung nach oben aus; der Stop wurde auf das Tief vom 29. Juni bei 875 gelegt.
 - Vier Sessions nach diesem Ausbruch erreichten die Bohnen am 13. Juli die Oberseite des Regressionskanals.
 - Im ES wurde der Short ausgeführt, als das Ein-Bar-Tief 1291,75 genommen wurde, mit Stop bei 1294,50; der alternative Einstieg lag zwei Ticks unter dem nachgezogenen Ein-Bar-Tief von 1291,50.
+- Im Costco-Chart wird der Ausbruch nach oben erwartet, weil der vorherrschende Trend als weiter in Kraft angenommen wird, bis er widerlegt ist.
 
 ## Unterschiedliche Quellenpositionen
 

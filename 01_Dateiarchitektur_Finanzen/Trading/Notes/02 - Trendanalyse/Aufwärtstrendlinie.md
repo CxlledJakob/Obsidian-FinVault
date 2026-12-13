@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Aufwärtstrendlinie
@@ -25,6 +25,14 @@ aktualisiert: 2026-10-30
 - Der erste Marker ist ein Pivot-Hoch. Der Markt dreht davon zurück, das Volumen fällt, und ein Pivot-Tief setzt den zweiten Marker.
 - Liegt das nächste Pivot-Hoch über dem vorherigen, liegt ein Aufwärtstrend vor. Liegt das nächste Pivot-Tief höher als das vorherige, bleibt man in der Position.
 - Das dritte höhere Pivot-Hoch begrenzt die obere Region, das dritte höhere Pivot-Tief die untere.
+- Aufwärtstrendlinien sind dynamische Unterstützung, wenn der Preis in ihre Nähe fällt; dasselbe gilt für steigende gleitende Durchschnitte.
+- Bedeutende Trendlinien gehören zu den technischen Merkmalen, die einen Unterstützungs- oder Widerstandspunkt erzeugen können.
+- Aufwärtstrendlinien werden auf einer Ratio-Skala schneller verletzt, Abwärtstrendlinien auf einer arithmetischen Skala schneller.
+- Eine Trendlinie ist ein dynamischer Bereich von Unterstützung und Widerstand.
+- Qualifiziert ist eine Trendlinie erst nach zwei Berührungen; eine Linie durch nur einen Punkt ist keine Trendlinie, sondern eine Linie im Raum, die den zugrunde liegenden Trend kaum trifft.
+- Bedeutung entsteht aus der Länge, aus der Zahl der Berührungen oder Annäherungen und aus dem Steigungswinkel; die längere Linie ist die bedeutsamere.
+- Im Beispiel war die bedeutsamste Linie länger, mehrfach berührt oder angenähert und nicht zu steil; die größte anschließende Bewegung ist nicht das Auswahlkriterium.
+- In einem steigenden Markt heißt die obere Linie eines aus parallelen Trendlinien gebildeten Kanals Return-Linie.
 
 ## Funktionsweise
 

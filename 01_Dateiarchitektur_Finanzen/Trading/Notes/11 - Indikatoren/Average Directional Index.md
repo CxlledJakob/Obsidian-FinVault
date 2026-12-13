@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/11 - Indikatoren/11 - Indikatoren|11 - Indikatoren]]"
 weitere_hauptthemen: []
 unterthema: "Trendindikatoren"
@@ -10,13 +10,11 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Average Directional Index
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
@@ -32,9 +30,13 @@ aktualisiert: 2026-10-26
 
 ## Anwendung im Trading
 
+- Spricht die Wahrscheinlichkeit für zunehmende direktionale Bewegung, folgt daraus allein weder ein Kauf noch ein Verkauf. +DI und −DI und weitere Indikatoren zeigen erst die wahrscheinliche Richtung des Preistrends, danach wird gehandelt.
+- Kreuzt +DI unter −DI und vollendet der Preis ein Kopf-Schulter-Top, wird verkauft. Das DI-Kreuz ist das Momentum-Verkaufssignal, das Kopf-Schulter die Bestätigung durch den Preis. Auf einen Gipfel des ADX wird dabei nicht gewartet.
 
 ## Regeln und Kriterien
 
+- Die Fortsetzung eines steigenden Preistrends wird im Beispiel durch drei Faktoren gestützt: den Ausbruch aus einem umgekehrten Kopf-Schulter im Preis, den Ausbruch des ADX und ein +DI, das über dem −DI bleibt.
+- Ein ADX, der von einem Stand über 40 aus gipfelt, zeigt, dass die direktionale Bewegung gegipfelt hat. Die Bedeutung der Marke 40 ist ohne die bisherige Historie unbekannt, weil jeder Titel eine andere Volatilität hat.
 
 ## Risiken und Grenzen
 

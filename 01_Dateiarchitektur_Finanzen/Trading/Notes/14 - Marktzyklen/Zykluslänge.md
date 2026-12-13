@@ -77,6 +77,19 @@ aktualisiert: 2026-12-13
 - Von 2002 bis 2004 verlangsamte sich das Tempo der Reversion, es beschleunigte sich nicht.
 - Die Dynamik wurde erratisch, mit variabel längeren oder kürzeren Haltedauern.
 - Die Erkennung einer Dynamikänderung dauert, weil sich die Evidenz im Rauschen ansammeln muss, und die Verzögerung senkt die Rendite.
+- Ein Zyklus ist ein erkennbares Preismuster oder eine Bewegung, die mit einem gewissen Maß an Regelmäßigkeit in einer bestimmten Zeitspanne auftritt.
+- Zyklen können von wenigen Tagen bis zu vielen Jahrzehnten laufen.
+- Zu jedem Zeitpunkt laufen mehrere Zyklen gleichzeitig, und das Zusammenspiel ihrer wechselnden Beziehungen verzerrt oft das Timing eines bestimmten Zyklus.
+- Weil zwei Zyklen nur selten gleich lang sind, wird eine durchschnittliche oder nominale Periode berechnet; diese theoretische Zeitspanne dient als Basis der Prognose.
+- Das Variationsprinzip besagt, dass Ausmaß und Dauer nominaler Zyklen sich wegen fundamentaler und psychologischer Gründe unterscheiden, auch wenn die Aktien ähnliche Zyklen durchlaufen.
+- Für die Identifikation ist der Abstand zwischen den Tiefs wichtig, nicht das Niveau der aufeinanderfolgenden Tiefs.
+- Ein vernünftiger Bereich für die Länge des durchschnittlichen säkularen Trends bei Anleihen, Aktien oder Rohstoffen ist 15 bis 20 Jahre; die Dauer schwankt stark.
+- Die Kondratieff-Welle dauert etwa 50 bis 54 Jahre, besteht aus zwei säkularen Trends und einem Plateau von 8 bis 10 Jahren und ist damit nicht typisch für einen einzelnen säkularen Trend.
+- Der Juglar wird dem 9,2-Jahres-Zyklus zugeordnet, in der Frage zugleich dem 7- bis 11-Jahres-Zyklus, und der Kitchin ist der 41-Monats-Zyklus.
+- Relativ am zuverlässigsten ist der 4-Jahres-Zyklus, vor Kondratieff, 18-Jahres-Zyklus und 9,2-Jahres-Zyklus; alle Zyklen scheitern von Zeit zu Zeit.
+- Zeit betrifft die Anpassung: Je länger ein Trend bis zur Vollendung braucht, desto größer die psychologische Akzeptanz und desto nötiger die Preisbewegung in die Gegenrichtung.
+- Primärtrends in Richtung des säkularen Trends haben überdurchschnittliche Dauer.
+- Das Proportionalitätsprinzip meint eine Reaktion, die der vorangegangenen Aktion entspricht, und das Summationsprinzip das Zusammenfassen mehrerer Zyklen zu einem.
 
 ## Funktionsweise
 

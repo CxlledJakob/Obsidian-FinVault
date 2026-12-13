@@ -216,6 +216,12 @@ aktualisiert: 2026-12-13
 - Für den vermögenden Einzelanleger ist die mögliche Inflation ein schwereres Nebenproblem als für den Kleinanleger.
 - Seit 1932 spricht ein starkes Argument des gesunden Menschenverstands dafür, einige Stammaktien als Abwehr gegen Inflation zu halten.
 - Ein erheblicher Aktienbestand entspricht zudem der traditionellen Haltung und Praxis des vermögenden Einzelnen.
+- Über eine relativ kurze Zeit hat Inflation kaum Wirkung auf Aktienkurse; über die langen Zeiträume säkularer Trends kann sie die realen Renditen verheerend treffen.
+- Säkulare Trends der Aktienkurse werden am besten über inflationsbereinigte Preise verfolgt, nicht über nominale Preise und nicht über Preise, die für Änderungen der Anleihepreise bereinigt sind.
+- Instabile Rohstoffpreise nach oben und nach unten sind eine Ursache säkularer Bärenmärkte bei Aktien.
+- Rasche Anstiege der Rohstoffpreise sind technisch ebenfalls eine Ursache säkularer Bärenmärkte bei Aktien.
+- Ein Gipfel im langfristigen Momentum der Rohstoffpreise, das säkulare Trends abbildet, ist ein Zeichen, dass ein säkularer Aktien-Bullenmarkt beginnen kann, zusammen mit einem Shiller-KGV von 7 bis 8 und Dividendenrenditen von 6 bis 7 Prozent.
+- Ein Verhältnis wie Aluminium zu Banken zeigt, dass der Zyklus in ein inflationäres Stadium gewechselt ist. Spätzykliker dürfen dann gekauft werden, wenn ihre technische Verfassung solide ist. Im Allgemeinen bleibt man bei den Spätzyklern, weil die Wahrscheinlichkeiten für sie sprechen. Andere Gruppen können unter besonderen Umständen den Markt schlagen und bei solider Technik ebenfalls gekauft werden.
 
 ## Funktionsweise
 

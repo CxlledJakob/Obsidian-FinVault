@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Marktbreite
@@ -28,6 +28,28 @@ aktualisiert: 2026-11-29
 - Ein Stand über 1 gilt als bärisch, ein Stand unter 1 als bullischer. Ein gleitender Durchschnitt glättet die Volatilität. Der Zweck ist, zu messen, wie weit ein Extrem reicht, und das Timing zu unterstützen.
 - Abbildung 8.16, Bloomberg, zeigt den ARMS mit Glättung über 100 Tage, um die Volatilität zu entfernen, mit den Marken überverkauft und überkauft.
 - Rohstoffpreise sind ein Maß für die Breite eines Aktien-Bullenmarkts sowie für BIP-Wachstum und Inflationserwartungen.
+- Die zwei gebräuchlichsten Berechnungen der Advance-Decline-Linie kumulieren die tägliche Mehrheit aus steigenden und fallenden Titeln oder die Differenz aus Advances und Declines geteilt durch die unveränderten Titel. Es gibt weitere Wege.
+- Advance-Decline-Linien lassen sich für jeden Markt bauen, der einen Korb von Komponenten enthält.
+- Vor dem Vergleich einer Advance-Decline-Linie ist zu prüfen, ob sie eine historische Abwärtsneigung hat. Manche Linien haben sie, nicht alle.
+- Die gebräuchlichste Interpretation sind positive und negative Divergenzen. Weitere Wege sind Trendlinienverletzungen, vollendete Preismuster und Kreuzungen gleitender Durchschnitte.
+- Breitendaten lassen sich als Advance-Decline-Linie oder als Oszillator ausdrücken.
+- Der McClellan-Oszillator vergleicht zwei exponentielle gleitende Durchschnitte der täglichen Advance-Decline-Linie eines bestimmten Marktes.
+- Liegt der McClellan-Oszillator über null, addiert er zum Summation Index, der deshalb steigt. Der Index selbst kann über oder unter null liegen.
+- Die Advance-Decline-Linie führt den Markt an den Hochs, weil viele Titel zinssensitiv sind und die Zinsen die Aktien führen, und weil das Vertrauen in kleinere Unternehmen vor dem in größere schwindet.
+- Die Advance-Decline-Linie ist ein besserer Leitwert für den Gesamtmarkt als DJIA, S&P Composite oder NASDAQ Composite, weil sie Stärken und Schwächen der breiten gehandelten Liste spiegelt.
+- Ein Diffusionsindikator misst den Prozentsatz eines Wertpapierkorbs, der einen positiven Trend erlebt.
+- Kehrt ein Diffusionsindikator von einem Extrem um, kehrt der überwachte Index gewöhnlich mit um. Folgt er nicht, während der Diffusionsindikator weiter korrigiert, korrigieren viele der enthaltenen Titel selbst. Die Umkehr des Index ist nicht garantiert.
+- Beim saisonalen Momentum signalisiert ein hohes und dann umkehrendes Niveau im Winter oft große Kaufgelegenheiten.
+- Große Rückgänge werden unter dem saisonalen Momentum manchmal vermieden, wenn der Herbst in den Sommer übergeht statt in den Winter.
+- Netto-Neuhochs müssen nicht immer über 52 Wochen gerechnet werden. Kurzfristige Trends können mit 30 Tagen gemessen werden. 52 Wochen passen besser zu primären oder mittelfristigen Bewegungen.
+- Ein Neuhoch-Indikator auf der kumulierten Mehrheit der täglichen Netto-Neuhochs ergänzt die Breitenindikatoren und lässt sich nach dem Text mit einem 100-Tage-Durchschnitt für bullische und bärische Umfelder nutzen.
+- Netto-Neuhoch-Oszillatoren oder eine kumulative Linie lassen sich für jede Zeitspanne, jeden repräsentativen Wertpapierkorb und jeden Markt bauen, auch aus einem Korb von Goldaktien.
+- Advance-Decline-Linien für einen Aktienkorb in jedem Land sind darauf zu prüfen, ob sie eine Abwärtsneigung haben, ob sie die Bewegungen des Länderindex spiegeln und gelegentlich Divergenzen aufsetzen, und ob sie eine breite Vielfalt von Branchen enthalten.
+- Diffusionsindikatoren aus einem Korb von Länderindizes lassen sich über Divergenzanalyse, Trendlinienanalyse und Überkauft-überverkauft-Analyse lesen. Die relative Aktion wurde im Text dafür nicht behandelt.
+- Machen weniger Länderindizes neue Hochs, während der World Index steigt, ist das ein negatives Zeichen, aber kein Verkaufssignal, bis der World Index mit einem negativen Trendwechselsignal bestätigt.
+- Diffusionsindizes lassen sich mit dem World Index verwenden. Die Behauptung, dafür gebe es nicht genug Daten, ist unzutreffend. Der MSCI World Index ist nicht der einzige brauchbare Index.
+- Nicht alle Märkte bewegen sich ständig in dieselbe Richtung.
+- Der MSCI World Stock Index, ETF-Symbol ACWI, ist nach Marktkapitalisierung gewichtet.
 
 ## Funktionsweise
 

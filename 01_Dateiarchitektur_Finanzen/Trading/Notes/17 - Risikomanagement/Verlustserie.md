@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Verlustserie
@@ -27,6 +27,10 @@ aktualisiert: 2026-11-05
 - Fast die Hälfte des Universums erlebte eine Serie von drei Jahren Underperformance unmittelbar hintereinander.
 - Trotz 3 Prozent Alpha per Konstruktion kommen Serien von bis zu acht aufeinanderfolgenden Jahren Underperformance vor.
 - 70 Prozent der Manager erlitten drei oder mehr Jahre Underperformance und wären höchstwahrscheinlich mehrfach entlassen worden, obwohl der Mehrwert per Konstruktion wahr war.
+- Die schlimmste Kette von Verlusten von einem bestimmten Open-Equity-Hoch ist der größte Drawdown.
+- Auch die besten Systeme versagen über lange Phasen.
+- Wer nicht genug Kapital hat, um die schlimmste Verlustserie der Testperiode zu überleben, kann mit einem bewährten System das ganze Kapital verlieren.
+- Die Größe des Drawdowns bleibt wichtig, auch wenn das System wirklich profitabel ist.
 
 ## Funktionsweise
 

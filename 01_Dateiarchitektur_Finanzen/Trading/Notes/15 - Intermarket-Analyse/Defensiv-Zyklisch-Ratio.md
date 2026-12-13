@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Defensiv-Zyklisch-Ratio
@@ -27,6 +27,12 @@ aktualisiert: 2026-11-05
 - 1984–2003, t-Statistik und adjustiertes R²: ISM über 12 Monate −4,1 und 0,22, über 1 Monat −1,1 und 0,00, über 3 Monate 0,79 und 0,00; MCI über 12 Monate 4,3 und 0,21, über 1 Monat 2,5 und 0,02, über 3 Monate −0,46 und 0,00.
 - Weitere Zwölfmonatswerte desselben Wechsels: Earnings Momentum t = −2,4 und R² 0,10; OECD-Frühindikator t = −2,22 und 0,06; prognostiziertes BIP t = −1,97 und 0,05.
 - Die Zahl statistisch signifikanter Beziehungen übersteigt die auf der Ebene der Assetklasse deutlich.
+- Eine Gruppe inflationssensitiver Branchen, geteilt durch ein vergleichbares Maß deflationssensitiver Titel, korreliert leidlich mit dem Trend der Industrie-Rohstoffpreise und der Zinsen.
+- Derselbe Vergleich aus zwei ETFs ist IGE geteilt durch XLP, der Goldman Sachs Natural Resource ETF durch den Spider Consumer Staples.
+- An den Böden führen die deflations- oder liquiditätssensitiven Gruppen, nicht die inflations- oder gewinngetriebenen.
+- Liquiditätsgetrieben sind Utilities, Tobacco, Soft Drinks und Property-Casualty-Versicherer.
+- Gewinngetrieben sind Mines, Oils und Chemicals.
+- Gipfelt der Markt, haben Electric Utilities und Versicherungen ihren primären Bärenmarkt wahrscheinlich schon begonnen.
 
 ## Funktionsweise
 

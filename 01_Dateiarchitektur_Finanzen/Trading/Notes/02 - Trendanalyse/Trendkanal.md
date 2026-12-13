@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Trendkanal
@@ -38,6 +38,10 @@ aktualisiert: 2026-11-29
 - Throw-overs großen Grades durchstoßen manchmal die Kanäle der kleineren Grade nach oben.
 - Der parallele Trendkanal, achtzehn Jahre vor März 1997 in Elliott Wave Principle gezeichnet, wird von Welle V an seiner oberen Linie erreicht.
 - Welle [5] trifft ihre langfristigen Trendlinien und geht in einem Throw-over darüber hinaus.
+- Zwei Abwärtstrendlinien, die parallel gezeichnet werden können, bilden einen Trendkanal.
+- In einem steigenden Markt heißt die obere Linie Return-Linie.
+- Das Measuring Objective ist der maximale Abstand zwischen dem Preis und der Trendlinie.
+- Im Beispiel war der Bullenmarkt-Gipfel im März 2000 der richtige Punkt, um diesen Abstand zu messen; das eingezeichnete Ziel war falsch.
 
 ## Funktionsweise
 

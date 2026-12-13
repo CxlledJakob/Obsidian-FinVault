@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/05 - Candlestick-Formationen/05 - Candlestick-Formationen|05 - Candlestick-Formationen]]"
 weitere_hauptthemen: []
 unterthema: "Zweikerzenmuster"
@@ -10,19 +10,21 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Dark Cloud Cover
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Ein Dark-Cloud-Muster verlangt, dass die Eröffnung der zweiten Kerze das Hoch der vorherigen Kerze übersteigt und der Schluss mehr als die Hälfte unter den weißen realen Körper der ersten Kerze fällt.
+- Eine Piercing Line ist das bullische Gegenstück zum Dark Cloud Cover.
+- Kerzencharts brauchen den Eröffnungskurs; ohne ihn lässt sich kein korrektes Kerzenchart zeichnen, und keines dieser Muster kann geplottet werden.
+- Kerzen lassen sich für jeden Zeitrahmen plotten, und die Kerzentechnik wird stärker, wenn sie mit westlichen Charttechniken kombiniert wird.
 
 ## Funktionsweise
 

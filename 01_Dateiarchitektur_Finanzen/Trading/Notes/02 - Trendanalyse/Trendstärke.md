@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Trendstärke
@@ -39,6 +39,13 @@ aktualisiert: 2026-10-30
 - Das Ausbleiben der Oversold-Zone macht den Indikator bei bullischem Trend der größeren Zeitebene nicht wertlos.
 - Ist dieser größere Trend bullisch, bleibt jede bullische Umkehr der kleineren Zeitebene unter der Overbought-Zone ein Long-Setup.
 - Der MACD identifizierte in einem starken Aufwärtstrend mit nur wenige Tage dauernden Korrekturen die kleineren Hochs und Tiefs innerhalb von ein oder zwei Bars und damit Einstiege in Richtung des größeren Trends.
+- Laufen mehrere Zyklen in dieselbe Richtung, ist nach dem Prinzip der Commonality eine stärkere Bewegung zu erwarten.
+- Die Fortsetzung eines steigenden Trends wird gestützt, wenn der Preis aus einem umgekehrten Kopf-Schulter ausbricht, der ADX ausbricht und +DI über −DI bleibt.
+- Ein Zyklushoch, das spät kommt, also deutlich nach dem Halbzeitpunkt des idealisierten Zyklus, ist gewöhnlich das Zeichen eines sehr starken Trends und einer überdurchschnittlichen Rally, wahrscheinlich in einem Bullenmarkt.
+- Kommt das Zyklushoch kurz nach dem Zyklustief, ist der Aufwärtsteil schwach und die Gesamtstärke liegt auf der Abwärtsseite.
+- Je länger der Zyklus, desto größer seine Bedeutung.
+- Volumen führt den Preis während Rallys gewöhnlich.
+- Primärtrends, die in dieselbe Richtung wie der säkulare Trend laufen, haben überdurchschnittliche Dauer, weil Überraschungen typischerweise in Richtung des Trends kommen.
 
 ## Funktionsweise
 
@@ -65,6 +72,8 @@ aktualisiert: 2026-10-30
 - Durchschnittliches oder schwächeres Volumen bei steigendem Preis ist ein Trend ohne Momentum. Es fehlt Energie, und Käufer wie Verkäufer nehmen nicht teil.
 - Fehlende Pivots sind die frühe Warnung fehlender nachhaltiger Stärke und zeigen sich zusätzlich im Volumen.
 - Ein Bruch durch eine alte Zone, an der der Markt früher gescheitert ist, hat mehr Gewicht. Ein erneutes Scheitern dort spricht für einen extrem schwachen Markt.
+- Ein ADX-Gipfel von einem Stand über 40 zeigt, dass die direktionale Bewegung gegipfelt hat. Wie bedeutsam das ist, bleibt ohne die bisherige Historie offen, weil die Volatilität von Titel zu Titel verschieden ist.
+- Eine steigende Wahrscheinlichkeit direktionaler Bewegung legt allein nicht fest, ob gekauft oder verkauft wird. Die Richtung zeigen andere Indikatoren, darunter +DI und −DI.
 
 ## Risiken und Grenzen
 

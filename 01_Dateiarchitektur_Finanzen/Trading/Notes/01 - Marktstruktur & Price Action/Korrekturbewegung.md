@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Korrekturbewegung
@@ -177,6 +177,16 @@ aktualisiert: 2026-11-29
 - Das Dreieck der Welle IV alterniert mit dem Zigzag der Welle II.
 - In den Subwellen I, III und V ist jede Primary-Welle [2] ein Zigzag und jede Primary-Welle [4] ein Expanded Flat.
 - Welle IV bleibt über dem Preisgebiet der Welle I.
+- Eine sekundäre Reaktion ist eine antizyklische Preisbewegung; die primäre Intermediate-Preisbewegung läuft in Richtung des Haupttrends und ist länger und größer.
+- Sekundäre Korrekturen können seitwärts verlaufen und müssen keine Aufwärts- oder Abwärtsbewegung sein.
+- Eine Intermediate-Rally im Bärenmarkt ist antizyklisch und dauerte von 1932 bis 1982 im Schnitt 7 Wochen, gegenüber 24 Wochen für eine Intermediate-Rally im Bullenmarkt.
+- Intermediate-Korrekturen im Bullenmarkt können extrem tückisch sein; Contratrend-Bewegungen enden eher als Whipsaws als Protrend-Bewegungen.
+- Nach Gartley, Aktienmarkt 1895 bis 1935, sind zwei Liquidationsphasen die Norm einer Intermediate-Korrektur im Bullenmarkt; die zweite Welle leitet oft die Give-up-Phase ein, in der Teilnehmer um jeden Preis verkaufen, das gilt aber nicht in jedem Fall.
+- Legitime Ursachen einer solchen Korrektur sind ein sich verschlechterndes politisches Klima, fallende Zinsen, steigende Zinsen und gesenkte Gewinnerwartungen.
+- Vier Einflüsse wirken jederzeit auf die Preise und rechtfertigen eine Korrektur: psychologische, technische, monetäre und ökonomische.
+- Je stärker die vorangegangene Intermediate-Rally im Bullenmarkt, desto schwächer tendenziell das Retracement.
+- Erwarten die Kommentare am Ende einer sekundären Reaktion im Bullenmarkt breit eine viel tiefere Korrektur nach nur einem Bruchteil Retracement, ist die Korrektur wahrscheinlich vorbei und ein neues Aufwärtsbein beginnt.
+- Intermediate-Trends werden von der Haltung der Teilnehmer zu den entstehenden Fundamentaldaten bestimmt; Zinsen und andere Fundamentaldaten zählen, entscheidend bleibt diese Haltung, die frühere Anlässe auch ignorieren kann.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Doppeltop
@@ -37,6 +37,7 @@ aktualisiert: 2026-10-30
 
 ## Regeln und Kriterien
 
+- Idealerweise ist das Volumen bei der Bildung des zweiten Tops deutlich geringer als beim ersten Top. Dieselbe Regel, deutlich weniger Volumen als bei der ersten Extremstelle, gilt für den zweiten Boden eines Doppelbodens.
 
 ## Risiken und Grenzen
 

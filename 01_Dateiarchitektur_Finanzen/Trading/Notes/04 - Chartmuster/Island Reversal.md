@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/04 - Chartmuster/04 - Chartmuster|04 - Chartmuster]]"
 weitere_hauptthemen: []
 unterthema: "Umkehrmuster"
@@ -10,25 +10,31 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Island Reversal
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Ein Ein-Balken-Island-Reversal lässt auf beiden Seiten des Balkens eine Kurslücke. Ein Exhaustion Bar lässt die Lücke nur auf der linken Seite.
 
 ## Kernaussagen
 
+- Diese Muster haben nur kurzfristige Bedeutung und werden in Graustufen gelesen, nicht als Schwarz oder Weiß.
+- Sie können an Gipfeln eines Bullenmarkts und an Tiefs eines Bärenmarkts auftreten und tun das oft.
+- Die Bedeutung eines Musters hängt von der Zeit ab, die seine Bildung braucht.
+- Lücken werden gewöhnlich geschlossen, aber nicht immer.
+- Die obere und die untere Begrenzung einer Lücke werden oft zu späteren Unterstützungs- und Widerstandspunkten. Eine Lücke ist ein emotionaler Punkt im Chart.
+- Lücken sind auf Intraday-Charts häufiger als auf Tagescharts, weil dort Opening-Gaps und klassische Gaps erscheinen, auf Tagescharts dagegen nur klassische Gaps.
 
 ## Funktionsweise
 
 
 ## Voraussetzungen
 
+- Ein- und Zwei-Balken-Muster müssen auf einen starken Preistrend folgen.
 
 ## Anwendung im Trading
 
@@ -38,9 +44,11 @@ aktualisiert: 2026-10-26
 
 ## Risiken und Grenzen
 
+- Auch wenn alle Merkmale vorliegen, sind Ein- und Zwei-Balken-Muster keine sicheren Signale starker Trendumkehren. Die technische Analyse arbeitet mit Wahrscheinlichkeiten und nie mit Sicherheiten.
 
 ## Beispiele
 
+- In dem Chart zu den Ein-Tages-Umkehrstäben ist ein Muster ein 1-Day-Island-Reversal, das andere ein Key-Reversal-Bar.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -140,6 +140,25 @@ aktualisiert: 2026-12-13
 - In der Zwischenzeit, in der die durchschnittlichen Kurse keine eindeutigen Zeichen geben, zu niedrig oder zu hoch zu sein, finden sich gewöhnlich Stammaktien, die statistisch eindeutig unterbewertet scheinen. Ende 1938 und Ende 1939 erschien das Niveau der Industrietitel weder besonders hoch noch besonders tief.
 - Das Verhalten des Marktes seit 1933 erschwert mechanische Formeln besonders dort, wo aus normalen Gewinnen Normalwerte zu rechnen sind. Eine so einfache Idee erfasst die breiten Schwünge nicht mit hoher Genauigkeit, führt aber für den, der die Grenzen kennt, im Durchschnitt voraussichtlich zu Käufen auf innerlich attraktiven Niveaus.
 - Engagements in scheinbar unterbewerteten Stammaktien sind zu Zeiten zu vermeiden, in denen der Gesamtmarkt statistisch viel zu hoch ist. Wirkt er gefährlich hoch, ist auch bei wenig bekannten Titeln Zurückhaltung geboten, die wie Schnäppchen aussehen, weil ein schwerer Rückgang alle Kurse trifft.
+- Die chronologische Folge der Hochs und Tiefs an den Finanzmärkten über den Konjunkturzyklus ist Anleihen, Aktien, Rohstoffe.
+- Trends an den Finanzmärkten entstehen aus den Erwartungen der Anleger an die Wirtschaft, aus der voraussichtlichen Wirkung auf den Preis des jeweiligen Assets und aus der psychologischen Haltung zu diesen Fundamentaldaten.
+- Jeder Konjunkturzyklus hat eigene Merkmale, weil sich Verzerrungen in unterschiedlichen Sektoren aufbauen: 1970 am Wohnungsmarkt, 1973 bei den Rohstoffen, Mitte der 1980er bei den S&Ls, 2000 im Technologieboom und 2007 wieder am Wohnungsmarkt.
+- Ohne Rezession gibt es weiterhin einen Finanzmarktzyklus: Growth Recessions, also Double Cycles, durchlaufen die Finanzmarkt-Rotation.
+- Ein Double Cycle liegt vor, wenn die Erholung über die normalen vier Jahre ohne Rezession hinausgeht und sich das Wachstum in der Mitte spürbar verlangsamt; die Finanzmärkte durchlaufen dabei die übliche chronologische Folge.
+- Ist der Vorlauf der Anleihen vor den Aktien an einem Boden besonders lang, folgt ein überdurchschnittlich starker Aktien-Bullenmarkt, weil die schwache Wirtschaft die Gewinnschwellen durch Kostensenkungen senkt und der spätere Umsatzzuwachs direkt ins Ergebnis geht.
+- Rohstoffe bilden in einer Rezession am ehesten einen Boden, wenn die vorangegangene Rohstoffrally besonders spekulativ war, weil spekulative Positionen über Margin Calls sehr schnell abgebaut werden.
+- Eine tragfähige Rohstoffrally entsteht erst, wenn die Wirtschaft eng genug wird, dass die Nachfrage fundamental steigt.
+- Sind Aktien und Anleihen bullisch und Rohstoffe bärisch, ist das Stage II.
+- In den Stages IV und V tendieren ertragsgetriebene Branchengruppen dazu, sich gut zu entwickeln.
+- Die zyklische Lage einzelner Märkte wird bestimmt, indem mehrere technische Indikatoren je Markt zueinander in Beziehung gesetzt werden; langfristige gleitende Durchschnitte allein sind der unvollständigere Weg, der Weight-of-the-Evidence-Ansatz ist die vollständigere Antwort.
+- Zwischen Aktienmarkt und Konjunkturzyklus besteht eine enge, aber keine präzise Beziehung.
+- Manchmal ignoriert der Markt die Wirtschaft: 2002 kam die Wirtschaft aus der Rezession, und der Markt fiel; normalerweise steigt er unter solchen Bedingungen.
+- Der Zyklus läuft von einer deflationären in eine inflationäre Phase; an den Böden führen die deflations- oder liquiditätssensitiven Gruppen, nicht die inflations- oder gewinngetriebenen.
+- Der S&P Composite ist im weiten Sinn ein koinzidenter Indikator für den Markt, weil er einigen Sektoren nachläuft und anderen vorauseilt.
+- Gelegentlich bringen besondere Fundamentaldaten einer Branche oder Gruppe die normale Rotation aus der Reihe.
+- Tiefs des vierjährigen Konjunkturzyklus lagen in den Jahren 1986, 1990, 1994, 1998 und 2002.
+- Der globale Vierjahres-Aktienzyklus wiederholt sich ungefähr alle vier Jahre und nicht exakt. Gute Funktion seit den 1960er Jahren garantiert die künftige Funktion nicht.
+- Entwickelt sich der Vierjahreszyklus in einem säkularen Bullenmarkt, wird aus dem, was normalerweise ein dem Konjunkturzyklus zugeordneter Bärenmarkt wäre, gelegentlich ein Trading-Range-Markt.
 
 ## Funktionsweise
 

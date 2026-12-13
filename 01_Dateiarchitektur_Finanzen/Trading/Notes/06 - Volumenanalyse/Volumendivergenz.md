@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Volumendivergenz
@@ -52,6 +52,18 @@ aktualisiert: 2026-10-30
 - Steigende Preise bei fallenden Volumen auf einer Erholung sind weitere Schwäche.
 - Im Equivolume-Chart sind die schmale hohe Box und die flache breite Box die Anomalien. Gutes Volumen mit solider Preisspanne und das Extrem aus beidem sind im Einklang.
 - Eine Aufwärtskerze mit sehr hohem Volumen, die nirgendwohin läuft, ist Verkauf und nicht Kauf.
+- Steigt der Preis und fällt das Volumen, ist der Trend verdächtig und mündet gewöhnlich in einen Rückgang; die Chancen sprechen dafür, eine Garantie gibt es nicht.
+- Steigender Preis bei fallendem Volumen ist gewöhnlich ein bärisches und abnormales Merkmal.
+- Nicht in jeder Situation ist diese Kombination bärisch: der Anstieg aus einem Selling Climax bei fallendem Volumen ist normal, und Selling Climaxes sind normalerweise bullisch.
+- Die Regel versagt auch sonst in manchen Chartsituationen, obwohl sie die Norm ist.
+- Steigt der Preis bei schrumpfendem Volumen und fällt der Preis danach bei expandierendem Volumen, ist das bärisch.
+- Fallender Preis bei steigendem Volumen ist ebenfalls abnormal und bärisch.
+- Volumen läuft gewöhnlich mit dem Trend und führt den Preis oft, spricht aber nicht jederzeit.
+- Die stärkste Lesart des Chaikin Money Flow sind Divergenzen; gleitende Durchschnitte, Overbought-Oversold-Kreuzungen und Trendlinien sind zulässig, aber schwächer.
+- On-Balance Volume wird am besten über Divergenzen und Trendlinien gelesen.
+- Das OBV ist kein Oszillator und hat keine Overbought-Oversold-Zustände.
+- Der Demand Index wird mit Divergenzanalyse, mit Overbought-Oversold-Niveaus und mit Trendlinienbrüchen interpretiert.
+- Ein Gipfel des Volumenoszillators, der zu drehen beginnt, zeigt eine wahrscheinliche Erschöpfung des Volumens, der oft eine Trendumkehr oder eine Trading Range folgt.
 
 ## Funktionsweise
 

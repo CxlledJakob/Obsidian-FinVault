@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/11 - Indikatoren/11 - Indikatoren|11 - Indikatoren]]"
 weitere_hauptthemen: []
 unterthema: "Trendindikatoren"
@@ -10,16 +10,15 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Directional Movement Index
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- +DI steht für Positive Directional Movement.
 
 ## Kernaussagen
 
@@ -32,9 +31,12 @@ aktualisiert: 2026-10-26
 
 ## Anwendung im Trading
 
+- Nimmt die direktionale Bewegung wahrscheinlich zu, zeigen +DI und −DI die Richtung, bevor gehandelt wird.
+- Ein Kreuz von +DI unter −DI ist ein Momentum-Verkaufssignal. Vollendet der Preis dazu ein Kopf-Schulter-Top, wird verkauft. Auf einen ADX-Gipfel oder ein Kreuz geglätteter DIs wird nicht gewartet.
 
 ## Regeln und Kriterien
 
+- Bleibt +DI über −DI, stützt das zusammen mit einem ADX-Ausbruch und dem Ausbruch aus einem umgekehrten Kopf-Schulter im Preis die Fortsetzung des steigenden Trends.
 
 ## Risiken und Grenzen
 

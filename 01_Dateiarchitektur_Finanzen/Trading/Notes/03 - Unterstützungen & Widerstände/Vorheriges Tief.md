@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Vorheriges Tief
@@ -23,6 +23,9 @@ aktualisiert: 2026-10-30
 
 - Käufer starten eine Aufwärtsauktion mit Überzeugung oft erst, nachdem sie unter diesem Tief geprüft haben, ob dort neues Geschäft liegt.
 - Bekannte Referenzpunkte sind Kontrollpunkte, an denen die Richtungsüberzeugung lesbar wird, bevor die Gelegenheit entgleitet.
+- Frühere Hochs und Tiefs sind potenzielle Unterstützungsniveaus.
+- Die nächste Unterstützung im Kupferbeispiel lag bei D, weil dieses Niveau zwei frühere kleinere Tiefs enthält.
+- Unterstützung entsteht auf dem Weg nach unten und ist eine Konzentration von Nachfrage, die den Rückgang vorübergehend aufhält.
 
 ## Funktionsweise
 

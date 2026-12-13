@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Polarity Principle
@@ -31,6 +31,11 @@ aktualisiert: 2026-10-30
 - Wird ein Dreifachtop doch gebrochen, entsteht aus der alten Decke ein extrem starkes Unterstützungsfundament.
 - Folgt ein Short unter einem Dreifachboden durch, liegt über dem Markt starker Widerstand.
 - Im aufsteigenden Dreieck wird die überwundene Decke zur Unterstützung und zur natürlichen Barriere für den Stop.
+- Unterstützung wird zum Widerstand, wenn sie nach unten durchstoßen wird; Widerstand wird zur Unterstützung, wenn er nach oben durchstoßen wird.
+- Ein Abprallen des Preises von einem Unterstützungsniveau kehrt dessen Rolle nicht um.
+- Widerstand wird nicht schon auf dem Weg nach oben zur Unterstützung, solange er nicht nach oben durchstoßen ist.
+- Kehrt der Preis zu einer verlängerten, zuvor verletzten Trendlinie zurück, kehrt sich ihre frühere Rolle um: was Unterstützung war, wird Widerstand, und umgekehrt.
+- Eine solche verlängerte Linie kann große Bedeutung haben.
 
 ## Funktionsweise
 

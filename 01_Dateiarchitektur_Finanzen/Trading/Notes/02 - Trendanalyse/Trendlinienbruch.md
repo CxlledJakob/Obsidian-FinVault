@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Trendlinienbruch
@@ -31,6 +31,20 @@ aktualisiert: 2026-11-29
 - Nahe dem Ende eines Contracting Triangle ist ein Fehlausbruch typisch; im Weizenchart führt ihn Welle 2 von C aus, Welle e dagegen nicht.
 - Ein Throw-over liegt vor, wenn Welle [5] ihre langfristigen Trendlinien trifft und darüber hinausgeht.
 - Das Erreichen der oberen Linie des parallelen Trendkanals markiert die Kulmination der Welle V, und ein nochmaliges Berühren der Linie ändert diese Lesart nicht.
+- Die zwei Arten eines Trendlinienbruchs sind Umkehr und Fortsetzung oder Konsolidierung.
+- Wird eine Trendlinie verletzt und ungefähr gleichzeitig ein Umkehr-Preis-Muster abgeschlossen, kehrt der Trend um; der Abschluss des Musters zeigt, dass eine Umkehr wahrscheinlich ist.
+- Aufwärtstrendlinien werden auf einer Ratio-Skala schneller verletzt, Abwärtstrendlinien auf einer arithmetischen Skala schneller.
+- Nach der Verletzung wird die Linie verlängert und auf künftige Unterstützung oder künftigen Widerstand beobachtet; bei einer Rückkehr kehrt sich die frühere Rolle um.
+- Der Antwortschlüssel wertet eine Verletzung bei extrem steilem Anstiegswinkel als eher von einer Umkehr als von einer Konsolidierung gefolgt; die Erläuterung nennt extrem scharfe Auf- und Abwärtstrends unhaltbar und erwartet eine Fortsetzung in langsamerem Tempo.
+- Ein einzelner Fehlausbruch, etwa der Rechtspfeil am Gipfel 1987, kann die Bedeutung der Linie als Widerstand erhöhen, weil der Preis darüber nicht hielt; zu viele solche Brüche senken die Bedeutung.
+- Die Bedeutung der Linie selbst kommt aus ihrer Länge, der Zahl der Berührungen oder Annäherungen und dem Winkel; eine nur einmal berührte Linie ist keine Trendlinie.
+- Wird eine starke Aufwärtstrendlinie im NASDAQ/S&P-Verhältnis gebrochen und ein Schulter-Kopf-Schulter-Top vollendet, ist der NASDAQ zu shorten und der S&P zu kaufen.
+- Der Bruch zeigt, dass der S&P den NASDAQ nun übertrifft; ein Beleg, dass eine der beiden Komponenten den Trend umgekehrt hat, liegt damit nicht vor.
+- Trendlinienverletzungen gehören zu den Interpretationen der Advance-Decline-Linie und sind weniger gebräuchlich als Divergenzen.
+- Trendlinienverletzungen in Sentimentindikatoren geben gelegentlich gute Kauf- und Verkaufssignale. Sie sollen dann durch ein Trendbestätigungssignal des Preises selbst ergänzt werden.
+- Die Verletzung einer Abwärtstrendlinie durch den kurzfristigen KST und der Bruch des Preises über eine einjährige Abwärtstrendlinie sollen den Verlauf eines fein ausbalancierten langfristigen KST umkehren und ein langfristiges Kaufsignal vorwegnehmen.
+- Ein Schluss über der Abwärtstrendlinie gibt eine vernünftige Chance auf einen Anstieg. Im Beispiel lag die Schwelle bei 19,50 Dollar und hob den Preis zugleich über den gleitenden Durchschnitt.
+- Trendlinienanalyse ist eine zulässige Lesart von Diffusionsindikatoren aus Länderindizes, neben Divergenzanalyse und Überkauft-überverkauft-Analyse.
 
 ## Funktionsweise
 
@@ -43,6 +57,11 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Werden eine Trendlinie und ein gleitender Durchschnitt ungefähr gleichzeitig durchstoßen, verstärken sich beide Ereignisse.
+- Durchstoßen Preis und Momentum gleichzeitig Trendlinien, ist das Signal gewöhnlich viel stärker.
+- Ein klassisches KST-Verkaufssignal ist ein negatives Kreuzen des KST mit seinem gleitenden Durchschnitt, bestätigt durch den Preis über ein Kreuz gleitender Durchschnitte oder einen gültigen Trendlinienbruch.
+- Der MACD wird nach dem Text am besten über Verletzungen von Trendlinien und über Kreuze der Overbought- und Oversold-Marken gedeutet.
+- Trendlinienanalyse gehört zu den Deutungsverfahren des KST, zusammen mit Kreuzen gleitender Durchschnitte und Divergenzen.
 
 ## Risiken und Grenzen
 

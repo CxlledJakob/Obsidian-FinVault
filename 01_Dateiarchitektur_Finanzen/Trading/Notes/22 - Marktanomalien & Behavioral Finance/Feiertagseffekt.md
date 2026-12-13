@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Feiertagseffekt
@@ -23,6 +23,8 @@ aktualisiert: 2026-11-29
 
 - Die Renditen an Handelstagen nach Handelsfeiertagen sind im Allgemeinen positiv und nicht negativ.
 - Die negativen Montagsrenditen lassen sich deshalb nicht allein damit erklären, dass über das Wochenende nicht gehandelt wird.
+- Handelssitzungen vor Feiertagen neigen dazu, für Aktien bullisch zu sein.
+- Zwischen 1963 und 1982 war Thanksgiving der bullischste dieser Vorfeiertags-Handelstage, vor Presidents’ Day, dem Independence Day und Weihnachten.
 
 ## Funktionsweise
 

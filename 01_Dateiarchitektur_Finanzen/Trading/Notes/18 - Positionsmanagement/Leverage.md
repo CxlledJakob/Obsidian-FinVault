@@ -271,6 +271,7 @@ aktualisiert: 2026-12-13
 - Das Ausnutzen der wiederkehrenden Übertreibungen des Gesamtmarkts ist vom gewöhnlichen spekulativen Standpunkt, also mit Käufen auf Margin und mit Leerverkäufen, undurchführbar.
 - Der Marginhändler ist notwendig auf unmittelbare Ergebnisse angewiesen. Er schwimmt mit der Flut, hofft, den genauen Augenblick der Wende zu treffen, und den Schlag im Augenblick davor umzukehren. Darin hat er selten Erfolg. Seine typische Erfahrung ist vorübergehender Erfolg, der in völligem Desaster endet.
 - Der Volleigentümer kann es sich leisten, zu früh zu kaufen und zu früh zu verkaufen. Er muss sogar erwarten, beides zu tun und den Markt nach dem Kauf weiter fallen und nach dem Verkauf weiter steigen zu sehen.
+- Hebel bei mechanischen Systemen hängt von der zeitlichen Reihenfolge der Gewinne und Verluste ab und übertreibt die Ergebnisse nach oben und nach unten. Größere Gewinne sind bei profitabel getesteten Systemen nicht garantiert. Ein Totalverlust des Kontos ist nicht auszuschließen.
 
 ## Funktionsweise
 

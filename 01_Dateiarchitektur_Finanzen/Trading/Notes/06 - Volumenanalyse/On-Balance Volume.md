@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # On-Balance Volume
@@ -23,6 +23,9 @@ aktualisiert: 2026-10-30
 
 ## Kernaussagen
 
+- On-Balance Volume wird am besten mit Divergenzen und mit Trendlinienanalyse interpretiert.
+- Das OBV ist kein Oszillator und kennt keine Overbought- oder Oversold-Zustände.
+- Das On-Balance Volume ist kein Oszillator und kennt keine überkauften oder überverkauften Zustände.
 
 ## Funktionsweise
 

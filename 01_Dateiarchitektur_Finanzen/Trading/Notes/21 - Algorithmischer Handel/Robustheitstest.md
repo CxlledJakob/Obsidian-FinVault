@@ -40,6 +40,11 @@ aktualisiert: 2026-12-13
 - Als Robustheitshinweis war GEM über die Daten konsistent und hatte in jeder der vier Dekaden deutlich höhere Sharpe Ratios und niedrigere maximale Drawdowns als der ACWI.
 - Als Robustheitsprüfung zeigt Tabelle 8.5 GEM mit Lookbacks von 3 bis 12 Monaten, und alle Varianten sind dem ACWI bei Sharpe Ratio und maximalem Drawdown überlegen.
 - Die Ergebnisse bleiben nahezu identisch, wenn statt des S&P 500 ein breiterer US-Index wie der Russell 3000 oder der MSCI US Broad Market Index verwendet wird.
+- Die bessere Systemwahl ist eine profitabel konsistente, unvollkommene Passung über viele Wertpapiere, nicht die perfekte Passung an einem Papier und nicht der Gewinn aus ein oder zwei Signalen.
+- Backtesting simuliert nicht notwendig das tatsächliche Geschehen.
+- Auch die besten Systeme versagen über lange Zeiträume.
+- Zufallsereignisse können ein schlecht konzipiertes System gefährden.
+- Ein großer Gewinn zu Beginn der Echtzeit sichert das System nicht.
 
 ## Funktionsweise
 

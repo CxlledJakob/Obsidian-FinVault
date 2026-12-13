@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Breakdown
@@ -24,6 +24,7 @@ aktualisiert: 2026-11-29
 - Je länger eine Unterstützungslinie besteht, desto größer ist die Bedeutung, wenn sie gebrochen wird; das führt typischerweise dazu, dass der Assetpreis fällt.
 - Wird eine Unterstützungslinie gebrochen, kann sie zum neuen Widerstandsniveau werden.
 - Werden Unterstützung oder Widerstand gebrochen, kehren sie die Rollen um.
+- Entwickelt sich ein Keil in einem Bärenmarkt, gehören zu einer scharfen Preisbewegung eine deutliche Volumenausweitung und ein entschiedener Preisbruch. Die Volumenausweitung beim Abwärtsbruch ist nicht zwingend und betont die Stärke, weil sie Verkaufsdruck anzeigt und nicht bloß fehlende Käufer.
 
 ## Funktionsweise
 
@@ -44,6 +45,10 @@ aktualisiert: 2026-11-29
 - Die Abschlussregel ist erfüllt, wenn dieser zeitliche Abstand D4 kleiner ist als der Schulterabstand D3, und nicht erfüllt, wenn D4 größer als D3 ist.
 - Ein Leerverkaufssignal wegen Nackenlinienpenetration ist unzulässig, bis der Zigzag-Filter die rechte Schulter erkannt hat, weil der Kurs die Nackenlinie schon vorher kreuzen kann.
 - Liegt die rechte Schulter nur 4 Prozent über der Nackenlinie und beträgt die Zigzag-Schwelle 10 Prozent, wäre ein Einstieg nur 4 Prozent unter der Schulter günstiger als der erst nach einem Rückgang von 10 Prozent zulässige Punkt, und dieser günstigere Einstieg ist nicht zulässig.
+- Ein Abwärtsausbruch ist gültig, wenn der Preis bei schrumpfender Aktivität fällt, und ebenso gültig, wenn die Aktivität steigt. Expandierendes Volumen gibt dem Signal mehr Gewicht.
+- Zur Gültigkeit eines Ausbruchs gehören die Volatilität des Titels und die Frage, ob der Ausbruch länger als zwei Sitzungen hält.
+- Der Zeitrahmen des Charts berührt die Gültigkeit eines Ausbruchs nicht, nur seine Bedeutung. Ein Ausbruch auf dem Tageschart ist weniger wichtig als einer auf dem Monatschart.
+- Beim Kopf-Schulter-Top ist das Volumen des Abwärtsausbruchs nicht das kennzeichnende Merkmal. Kennzeichnend ist das relativ leichte Volumen bei der Bildung der rechten Schulter.
 
 ## Risiken und Grenzen
 

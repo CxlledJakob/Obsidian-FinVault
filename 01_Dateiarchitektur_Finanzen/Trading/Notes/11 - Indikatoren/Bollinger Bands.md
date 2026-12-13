@@ -70,6 +70,7 @@ aktualisiert: 2026-12-13
 - Zu einem nichtlinearen Modell liefert die Taylor-Entwicklung meist eine einfachere lineare Näherung; eine Begründung ist nötig, warum sie nicht genügt, außer in den seltenen Fällen, in denen die Terme niedriger Ordnung verschwinden und die realistische Finanzzeitreihen selten beschreiben.
 - Eine einfache Mean-Reversion auf dem ES geht short, wenn der Preis plus zwei gleitende Standardabweichungen seines gleitenden Durchschnitts überschreitet, und kauft, wenn er minus zwei unterschreitet.
 - Geschlossen wird, wenn der Preis wieder innerhalb einer gleitenden Standardabweichung um den gleitenden Durchschnitt liegt.
+- Bollinger-Bänder weiten sich, wenn die Preise volatiler werden.
 
 ## Voraussetzungen
 
@@ -98,6 +99,7 @@ aktualisiert: 2026-12-13
 - Ist die Volatilität nicht konstant, ist auch p nicht konstant, und Scaling-in liefert dann voraussichtlich eine bessere realisierte Sharpe Ratio, wenn schon nicht mehr Gewinn.
 - Scaling-in ist in der Stichprobe nie optimal, kann die All-in-Methode außer Stichprobe aber übertreffen.
 - Das Bollinger-Band als Schwellenmodell ist anfälliger für Data-Snooping-Bias als das lineare Gegenstück, weil nichtlineare Modelle komplizierter sind und gewöhnlich mehr freie Parameter haben.
+- Ein hoher Standardabweichungsfaktor lässt die Bänder übermäßig vom Preis abweichen, sodass sie praktisch wenig nützen.
 
 ## Beispiele
 

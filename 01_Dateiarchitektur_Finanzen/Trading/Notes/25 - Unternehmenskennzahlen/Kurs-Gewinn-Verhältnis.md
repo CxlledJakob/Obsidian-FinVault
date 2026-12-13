@@ -452,6 +452,7 @@ aktualisiert: 2026-12-13
 - Gruppe A, Ende 1938 oder 1939: Stammaktien zu weniger als dem Siebenfachen des Gewinns des letzten Jahres und zugleich unter dem Netto-Umlaufwert je Aktie. Gruppe B: zu zwei Dritteln oder weniger des Netto-Umlaufwerts und zugleich zu weniger als dem Zwölffachen entweder des Gewinns des letzten Jahres oder des Durchschnittsgewinns. Das Industrieniveau erschien damals weder besonders hoch noch besonders tief.
 - Für erstklassige Anleihen fehlt ein dem Earnings-Ratio-Test der Stammaktien entsprechender Maßstab, wann Kurse billig oder teuer sind.
 - Standardwerte übertreiben am Markt regelmäßig die Gewinnschwankungen von Jahr zu Jahr. Es ist absurd, 20 Dollar auf den Kurs zu legen, nur weil die Dividende von 5 auf 6 Dollar steigt: der Käufer zahlt im Voraus alle zusätzlichen Dividenden der nächsten 20 Jahre.
+- Das Kurs-Gewinn-Verhältnis spiegelt das Sentiment, weil es zeigt, wie viel Anleger für eine Aktie zu zahlen bereit sind. Ein hohes KGV bedeutet Optimismus, ein niedriges das Gegenteil.
 
 ## Funktionsweise
 

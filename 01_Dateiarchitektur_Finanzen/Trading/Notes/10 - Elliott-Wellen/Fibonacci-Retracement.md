@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Fibonacci-Retracement
@@ -85,6 +85,24 @@ aktualisiert: 2026-11-29
 - Korrekturbewegungen legen tendenziell 61,8 Prozent, 38,2 Prozent oder 23,6 Prozent der vorangehenden Bewegung zurück.
 - In Fortsetzungsmustern werden die Ziele allgemein auf 61,8 Prozent, 138,2 Prozent und 161,8 Prozent der vorangehenden Impulsbewegung gelegt.
 - Abbildung 5.28 zeigt den S&P 500, der 61,8 Prozent abverkauft, bevor er wieder steigt.
+- Ein 61,8-Prozent-Fibonacci-Retracement nach einer Rally ist ein mögliches Unterstützungsniveau, an dem eine Rally wahrscheinlich ist, aber keine Garantie.
+- Das Retracement allein ist kein Verkaufssignal für einen neuen Abwärtstrend und kein Kauf ohne weitere Prüfung.
+- Retracements sind vernünftige Orte, eine Umkehr zu erwarten; für bessere Ergebnisse bleibt der Weight-of-the-Evidence-Ansatz mit den übrigen Indikatoren nötig.
+- Proportionale Retracement- und Projektionsniveaus gehören zu den technischen Merkmalen, an denen Unterstützung oder Widerstand entstehen kann.
+- Es gibt keine bekannte Technik, die Ausmaß und Dauer einer Preisbewegung in frei gehandelten Märkten verlässlich vorhersagt; Fibonacci-Retracements gehören dazu ebenso wie proportionale Retracements, Trendlinienprojektion und Kurszielmuster.
+- Die Massenpsychologie, wie sie sich in den Marktpreisen zeigt, neigt dazu, sich in bestimmten proportionalen Beträgen zu bewegen, die sich wiederholen, aber nicht in einem vorhersagbaren Muster.
+- Die 50-Prozent-Regel ist das bekannteste Prinzip der Proportion.
+- Die Prinzipien der Proportion gelten für Ratio-Charts und nicht für arithmetische Charts, Projektionen danach sind immer zusammen mit anderen Indikatoren zu nutzen, und proportionale Bewegungen beruhen immer auf Ratio-Charts.
+- Preise bewegen sich auf arithmetischen Charts nicht proportional.
+- Nicht jede Anwendung wartet vor einem Kauf auf ein Retracement von 50 oder 66 Prozent.
+- Das Zwei-Drittel-Retracement ist nur eine Richtlinie, nach der die meisten Retracements innerhalb dieser Spanne liegen sollten.
+- Ein Retracement von mehr als zwei Dritteln einer Rally erlaubt nicht den Schluss, der Trend sei umgekehrt.
+- Ein Preis kann 100 Prozent einer Bewegung und mehr zurücklaufen, ohne dass dies allein die Trendumkehr anzeigt.
+- Fibonacci markiert nur eine vernünftige Stelle, an der eine Umkehr zu erwarten ist; die Prüfung anderer Indikatoren ist zwingend.
+- Fällt der Preis auf eine Fibonacci-Fan-Linie zurück, ist ein Kauf nur zusammen mit anderen Indikatoren zu erwägen.
+- Wird eine Fibonacci-Fan-Linie durchstoßen, sind tiefere Preise zu erwarten, aber erst nach Prüfung der übrigen Indikatoren; der Preis kann dort zum Beispiel oversold sein.
+- 6 ist keine Fibonacci-Zahl; 1, 3 und 144 sind Fibonacci-Zahlen.
+- 50 ist keine Fibonacci-Zahl; 8, 23,6, 38,2 und 161,8 gelten nach diesem Lösungsschlüssel als Fibonacci-Zahlen.
 
 ## Funktionsweise
 

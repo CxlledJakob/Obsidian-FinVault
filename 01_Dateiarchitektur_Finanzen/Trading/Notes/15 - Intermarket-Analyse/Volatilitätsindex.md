@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Volatilitätsindex
@@ -94,6 +94,9 @@ aktualisiert: 2026-12-01
 - Die häufigste Verwendung ist die Spekulation. Eine Meinung zur realisierten Volatilität wird über den Variance Swap gehandelt, eine Meinung zur impliziten Volatilität über den VIX-Kontrakt, direkt über VIX-Futures oder über die Volatilität des VIX mit VIX-Optionen.
 - Variance-Kontrakte sichern eine Gamma-Position ab, VIX-Kontrakte eine Vega-Position. Ein long Aktienportfolio kann wegen der inversen Korrelation von Aktienmarkt und impliziter Volatilität mit gekauften VIX-Futures, gekauften VIX-Calls oder verkauften VIX-Puts abgesichert werden.
 - Market Maker sind indirekt long Volatilität, weil höheres Volumen oft aus höherer Volatilität folgt, und shorten manchmal den VIX, aber nicht so groß, dass die Market-Making-Tätigkeit leidet. Wer rebalancieren muss, ist mit Näherrücken der Periode short Volatilität, weil weite Spreads das Rebalancing verteuern, und kann long VIX gehen. Ein Covered-Call-Schreiber, der einen stillen Markt will, ist short Volatilität und sichert sich gewöhnlich durch Kauf von VIX-Futures.
+- Steigen die Preise stetig, sinkt das Volatilitätsniveau im Allgemeinen, weil Selbstzufriedenheit einsetzt.
+- Fällt ein Markt, führt wachsende Angst zu einem sich ausweitenden Volatilitätstrend.
+- Als Kontra-Indikator gilt: je höher der VIX, desto bullischer der Markt, und je niedriger der VIX, desto bärischer der Markt.
 
 ## Funktionsweise
 

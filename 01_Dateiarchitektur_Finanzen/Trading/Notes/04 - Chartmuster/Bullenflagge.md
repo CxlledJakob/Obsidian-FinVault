@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Bullenflagge
@@ -33,6 +33,9 @@ aktualisiert: 2026-10-30
 
 ## Regeln und Kriterien
 
+- Eine typische Flagge auf dem Tageschart braucht etwa drei Wochen. Sie ist eine Phase kontrollierter Gewinn- oder Verlustmitnahmen.
+- Dauert die Formation länger als drei bis vier Wochen, zeigt das gewöhnlich etwas anderes als eine Flagge an.
+- Idealerweise fällt der Volumentrend deutlich und das Volumen schrumpft fast auf null. Das zeigt ein feines Gleichgewicht zwischen Käufern und Verkäufern.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Lower High
@@ -38,6 +38,8 @@ aktualisiert: 2026-10-30
 - Abbildung 3.1 zeigt einen starken Bärentrend, der tiefere Tiefs und tiefere Hochs macht.
 - Die letzte Kerze dieses Bärentrends mit tieferen Hochs ist ein Outside-Down-Tag mit weiter Spanne und oft ein Fortsetzungssignal; deutet die Musterposition auf die Endphase, wird der Short wahrscheinlich vermieden oder nur mit minimalen Erwartungen genommen.
 - Am Folgetag nach diesem Outside-Down-Tag mit weiter Spanne drehte der Markt zu einem wesentlichen Anstieg.
+- Ein Magnitude Failure ist ein zyklisches Hoch, das in einem Bullenmarkt unter dem vorangehenden Hoch entsteht.
+- Im Bärenmarkt ist jedes folgende zyklische Hoch unter dem Vorgänger erwartet und normal und heißt deshalb nicht Failure.
 
 ## Funktionsweise
 

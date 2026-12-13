@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/12 - Momentum/12 - Momentum|12 - Momentum]]"
 weitere_hauptthemen: []
 unterthema: "Divergenzen"
@@ -10,19 +10,25 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Breadth-Divergenz
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Die gebräuchlichste Interpretation der Advance-Decline-Linie sind Divergenzen, negative wie positive. Trendlinienverletzungen, vollendete Preismuster und Kreuzungen gleitender Durchschnitte sind weitere, weniger gebräuchliche Wege.
+- Breitendaten lassen sich als Advance-Decline-Linie oder als Oszillator ausdrücken. Beide Formen dienen dazu, positive und negative Divergenzen zu erkennen.
+- Die Advance-Decline-Linie führt den Markt an den Hochs tendenziell, weil viele Titel zinssensitiv sind und die Zinssätze die Aktien führen, und weil die Teilnehmer das Vertrauen in kleinere Unternehmen verlieren, bevor sie es in größere verlieren.
+- Der gemeinsame Faden zwischen einer negativen Divergenz der Advance-Decline-Linie und der relativen Aktion der Basiskonsumgüter ist ein breites Maß für einen subtilen Vertrauensverlust der Marktteilnehmer.
+- Bestätigt ein Vertrauensverhältnis ein neues Tief eines Marktdurchschnitts nicht, ist das ein Stärkezeichen. Nach Bestätigung durch die Preisaktion des Durchschnitts folgen gewöhnlich höhere Preise.
+- Positive und negative Divergenzen zwischen dem Broker-ETF IAI oder dem Amex Brokers Index und einem Gesamtmarktmaß wie dem S&P Composite helfen, latente Stärken oder Schwächen zu erkennen.
+- Zwischen der Größe einer solchen Divergenz und dem Ausmaß der folgenden Preisbewegung besteht kein konsistenter Zusammenhang.
+- Kehrt ein Diffusionsindikator von einem Extrem um, kehrt der überwachte Index gewöhnlich mit um. Folgt der Index nicht und korrigiert der Diffusionsindikator weiter, korrigieren viele der Titel, aus denen er gebaut ist. Eine Umkehr des Index ist nicht garantiert.
 
 ## Funktionsweise
 

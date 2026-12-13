@@ -49,6 +49,7 @@ aktualisiert: 2026-12-13
 - Ein lockereres Kriterium erfasst bei anderer Fensterlänge nicht immer jedes Tal, das ein strengeres Kriterium markiert hat. Die Ereignisse sind statistisch und können Sentiment ohne benennbare Ursache spiegeln.
 - Zur Risikominimierung sollen die Täler der beiden Aktien zeitnah liegen und die Bewegungen zwischen den Ereignissen ähnlich groß sein. Solche Paare reagieren nach einer Marktstörung weniger wahrscheinlich divergent, außer vielleicht unmittelbar danach.
 - Im Popcorn-Prozess kann auf einen fernen Tiefpunkt ein weiterer ferner Tiefpunkt folgen, ohne dass dazwischen ein ferner Gipfel liegt. Zwei Täler sind durch einen Gipfel getrennt, aber dieser Gipfel muss nicht deutlich über dem Mittel liegen.
+- Das Umkehrsignal einer Serie fallender Tiefs liegt nicht schon an dem Punkt, an dem die Serie noch intakt ist; im Beispiel war sie bei D intakt, und das Signal lag bei E.
 
 ## Funktionsweise
 

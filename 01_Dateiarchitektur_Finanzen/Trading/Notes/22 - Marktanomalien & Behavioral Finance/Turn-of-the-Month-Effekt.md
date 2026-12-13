@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/22 - Marktanomalien & Behavioral Finance/22 - Marktanomalien & Behavioral Finance|22 - Marktanomalien & Behavioral Finance]]"
 weitere_hauptthemen: []
 unterthema: "Kalendereffekte"
@@ -10,19 +10,22 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Turn-of-the-Month-Effekt
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Die bullischste Zeit des Monats sind die letzten zwei und die ersten drei Handelstage.
+- Forschung von 1897 bis 1986 zeigt, dass die vier Tage vor der dritten Handelssitzung eines neuen Monats bei Aktien höhere Renditen bringen als der durchschnittliche Handelstag.
+- Daraus folgt, am letzten Handelstag zu kaufen und am dritten Tag des Monats glattzustellen.
+- Vor dem Trade ist die Lage der kurzfristigen Oszillatoren zu prüfen.
+- Der Befund ist ein Indikator im Weight-of-the-Evidence-Ansatz und nicht die alleinige Entscheidungsregel.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Aufwärtstrend
@@ -122,6 +122,20 @@ aktualisiert: 2026-11-29
 - Viele Techniker nutzen Volumen und Open Interest, um Umkehrmuster zu bestimmen.
 - Fortsetzungsmuster markieren eine Seitwärtspause, deren Ausbruch mit dem ursprünglichen Trend zusammenfällt, und brauchen gewöhnlich viel weniger Zeit als Umkehrmuster.
 - Trotz gebrochener Trendlinie kann der Preis zum Trend zurückkehren; vordefinierte Regeln und passende Positionsgrößen begrenzen Verluste und das Rauschen vor der Umkehr.
+- Ein legitimes Hoch in der Peak-and-Trough-Analyse verlangt, dass die Rally zwischen einem Drittel und zwei Dritteln des vorangegangenen Rückgangs zurückholt.
+- Im Citigroup-Beispiel lagen das vorangehende Hoch bei 6 und das Tief bei 4, der Schluss der Rally bei A bei 4,25; das war kein legitimes Hoch.
+- Bei B blieb die Serie steigender Hochs intakt, umgekehrt waren nur die steigenden Tiefs, sodass die Serie steigender Hochs und Tiefs nicht umgekehrt war.
+- Eine bekannte Handelsregel lautet, immer in Richtung des Trends zu handeln.
+- Ein primärer Bullentrend wird ausgelöst, wenn beide Durchschnitte eine Serie steigender Intermediate-Hochs und -Tiefs bestätigen.
+- Eine primäre Intermediate-Preisbewegung läuft in Richtung des Haupttrends, dauert tendenziell viel länger und hat ein größeres Ausmaß als eine sekundäre Korrektur.
+- Als allgemeine Tendenz gilt: je größer die Intermediate-Rally im Bullenmarkt, desto kleiner das anschließende Retracement; je stärker die Rally, desto schwächer das Retracement, wenn auch nicht immer.
+- Erwarten gegen Ende einer sekundären Reaktion im Bullenmarkt viele Kommentare eine viel tiefere Korrektur, obwohl erst ein Bruchteil des Anstiegs zurückgegeben wurde, ist die Korrektur wahrscheinlich vorbei und ein neues Aufwärtsbein beginnt.
+- Die Beziehung zwischen Preis und Ichimoku-Wolke identifiziert grundlegende Aufwärtstrends.
+- Die Qualität des Aufwärtstrends wird stärker, wenn Leading Span A, die dicke Wolkengrenze, steigt und über Leading Span B, der dünnen Wolkengrenze, liegt.
+- Es gibt keine bekannte Technik, die Ausmaß und Dauer einer Preisbewegung in frei gehandelten Märkten verlässlich vorhersagt.
+- Bei einer positiven RS-Divergenz braucht es weitere Belege, dass die relative Stärke gedreht hat, und vor allem den Beleg, dass die Aktie selbst nun in einem Aufwärtstrend ist.
+- Bleibt der Aufwärtstrend des absoluten Preises intakt, während der säkulare Trend der Relative-Stärke-Linie umkehrt, ist bei positiven Marktbedingungen der Wechsel in eine nicht überdehnte Aktie mit positivem absolutem und relativem Trend besser als das Halten bis zur Umkehr des absoluten Preises. Der Verkauf in Cash ist nicht die beste Strategie.
+- Ein Bruch des Preises über eine einjährige Abwärtstrendlinie zusammen mit der Verletzung einer Abwärtstrendlinie durch den kurzfristigen KST soll einen fein ausbalancierten langfristigen KST umkehren.
 
 ## Funktionsweise
 

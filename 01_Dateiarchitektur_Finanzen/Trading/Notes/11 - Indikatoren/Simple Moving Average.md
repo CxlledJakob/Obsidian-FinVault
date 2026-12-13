@@ -21,6 +21,7 @@ aktualisiert: 2026-12-13
 - Ein Simple Moving Average ist der Durchschnittspreis eines handelbaren Instruments über einen festgelegten Zeitraum.
 - In den Simple Moving Average geht gewöhnlich der Schlusskurs der vergangenen x Bars ein.
 - Die Lookback-Periode ist die Zahl der Bars, aus denen dieser gleitende Durchschnitt berechnet wird.
+- Ein einfacher gleitender Durchschnitt behandelt alle Daten gleich. Ein gewichteter und ein exponentieller gewichten die Daten nach vorn.
 
 ## Kernaussagen
 
@@ -85,6 +86,8 @@ aktualisiert: 2026-12-13
 - Für gutartige Reihen liegen MA(10), MA(30) und MA(60) nahe bei EWMA mit Diskontfaktor 0,20, 0,09 und 0,04; die beiden Prognosen trennen sich spürbar nur, wenn die Rohreihe dramatisch springt.
 - Bei starken Änderungen hinkt der Moving Average der EWMA-Anpassung hinterher: ein EWMA mit Diskontfaktor 0,09 entspricht sonst einem Durchschnitt von etwa 25 Tagen.
 - Prognoseüberwachung und Anpassung sind auch mit dem Moving Average möglich, praktisch aber umständlicher als der einmalige Eingriffs-Diskontfaktor des EWMA.
+- Liegen absolute Preisreihe und Relative-Stärke-Reihe unter ihren langfristigen gleitenden Durchschnitten, spricht das im Beispiel gegen den Kauf des Länder-ETF, zusammen mit einem bärischen langfristigen KST des absoluten Preises und fallender relativer Aktion.
+- Ein Schluss, der den Preis über seinen gleitenden Durchschnitt und über die Abwärtstrendlinie hebt, gibt eine vernünftige Chance auf steigende Preise. Im Beispiel lag die Marke bei 19,50 Dollar.
 
 ## Funktionsweise
 
@@ -135,6 +138,9 @@ aktualisiert: 2026-12-13
 - Der sechselementige SMA [1 1 1 1 1 1] / 6 eliminiert Zwei-, Drei- und Fünf-Bar-Perioden vollständig; seine kritische Periode liegt bei 13,7 Bars.
 - Beim sechselementigen SMA ändert sich die Dämpfung zwischen den Nullstellen gegenüber dem vierelementigen nicht nach der Nummer der Nebenkeule und steigt von Keule zu Keule nur leicht.
 - Ein symmetrisch gewichteter Filter [1 2 2 1] / 6 eliminiert statt Zwei- und Vier-Bar- die Zwei- und Drei-Bar-Perioden und dämpft zwischen den Nullstellen mit mindestens −25 dB, hat aber eine kürzere kritische Periode von 7,4 Bars.
+- Je kürzer die Zeitspanne, desto empfindlicher der Durchschnitt. Je länger die Zeitspanne, desto bedeutsamer das Signal.
+- Ein zentrierter Durchschnitt bildet Trendwechsel genauer ab und löst Signale weniger rechtzeitig aus. Ein nicht zentrierter löst Kauf und Verkauf aus, wenn der Preis ihn kreuzt.
+- Richtungswechsel des Durchschnitts sind bedeutsamer als Kreuzungen und weniger rechtzeitig.
 
 ## Voraussetzungen
 
@@ -192,6 +198,12 @@ aktualisiert: 2026-12-13
 - Die zwei Parameter sind die Look-back-Spannen des kurzfristigen und des langfristigen gleitenden Durchschnitts.
 - Ein einfacher gleitender Durchschnitt wird zentriert, indem der Durchschnittswert in die Mitte des Datenfensters eingetragen wird.
 - Ist N die Zahl der Perioden des Durchschnitts, wird der Durchschnitt so eingetragen, dass er einem um (n − 1)/2 Datenpunkte verzögerten Wert entspricht.
+- Die verlässlichste Kreuzung entsteht unter sonst gleichen Bedingungen, wenn der Durchschnitt relativ flach liegt.
+- Die 3-Prozent-Crossover-Regel passt eher zu einer Zeitspanne von 40 Wochen als zu 10 Tagen, 10 Wochen oder 120 Stunden.
+- Ein 10-Tage-SMA zusammen mit einem 25-Tage-SMA ist eine brauchbare Paarung. 10 und 11 Tage, 3 und 65 Wochen sowie 30 und 31 Stunden sind zu eng oder zu weit auseinander und praktisch nicht brauchbar.
+- Drei Durchschnitte deutlich verschiedener Zeitspannen, die zusammenlaufen, zeigen ein Gleichgewicht von Käufern und Verkäufern und einen Preis, der vor einer relativ großen Bewegung in eine der beiden Richtungen steht.
+- Einen Durchschnitt vorzuziehen, senkt die Zahl der Whipsaws, und ein Teil der Signale kommt weniger rechtzeitig. Sorgfältig gewählte Zeitspanne und Vorziehperiode machen das zu einem guten Ansatz.
+- Werden eine Trendlinie und der gleitende Durchschnitt ungefähr gleichzeitig durchstoßen, verstärken sich beide Ereignisse.
 
 ## Risiken und Grenzen
 

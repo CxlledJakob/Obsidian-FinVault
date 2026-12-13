@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Chaikin Money Flow
@@ -22,6 +22,9 @@ aktualisiert: 2026-10-30
 
 ## Kernaussagen
 
+- Die Berechnung des Chaikin Money Flow unterstellt, dass die Preise in einem Anstieg bei steigendem Volumen nahe dem Hoch schließen und in einem Rückgang bei steigendem Volumen nahe dem Tief.
+- Die stärkste Interpretationsmethode ist die Divergenz.
+- Gleitende Durchschnitte, Overbought-Oversold-Kreuzungen und Trendlinienanalyse sind ebenfalls zulässige Lesarten, die Divergenz ist aber die stärkste Eigenschaft des Indikators.
 
 ## Funktionsweise
 

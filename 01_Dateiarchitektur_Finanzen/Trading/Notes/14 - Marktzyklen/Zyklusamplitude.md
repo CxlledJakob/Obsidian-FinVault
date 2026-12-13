@@ -33,6 +33,11 @@ aktualisiert: 2026-12-13
 - Der mögliche Gewinn aus dem Rauschen ist in Abbildung 9.4 viel kleiner.
 - Abbildung 9.5 zeigt die Sinuswelle mit vorübergehender Störung: der Spread wird weit aus dem normalen Bereich gestoßen und kehrt danach in das normale Variationsmuster zurück.
 - Die Abbildung kennzeichnet zwischen t1 und t2 einen Verlustabschnitt und einen Rebound.
+- Das Variationsprinzip besagt, dass Aktien ähnliche Zyklen durchlaufen, die Preisausmaße und Dauern dieser nominalen Zyklen aber wegen fundamentaler und psychologischer Gründe verschieden sind.
+- Ein Magnitude Failure entsteht in einem Bullenmarkt, wenn ein zyklisches Hoch unter seinem Vorgänger liegt.
+- Im Bärenmarkt ist ein jedes folgende zyklische Hoch unter dem Vorgänger normal und kein Magnitude Failure.
+- Das Proportionalitätsprinzip ist die Idee einer Reaktion, die der vorangegangenen Aktion entspricht.
+- Werden mehrere Zyklen zu einem verbunden, heißt das Prinzip Summation.
 
 ## Funktionsweise
 

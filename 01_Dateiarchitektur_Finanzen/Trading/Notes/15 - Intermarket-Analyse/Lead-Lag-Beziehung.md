@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Lead-Lag-Beziehung
@@ -57,6 +57,32 @@ aktualisiert: 2026-12-11
 - Bei den Tages-Logrenditen von Dow Jones, Nikkei und Schweizer Marktindex, 26. Juli 1996 bis 25. Juli 2001, liegt die gleichzeitige Korrelation Dow Jones–Nikkei etwa bei 0,14 und die Schätzung zum Lag −1 etwa bei 0,28. Letztere wird als Führung des amerikanischen Marktes gegenüber dem japanischen gelesen. Der amerikanische Markt führt ebenso den Schweizer: Renditen von Tag t−1 in den USA sind recht stark mit Renditen von Tag t in der Schweiz korreliert.
 - Die Beobachtungen beziehen sich auf denselben Handelstag, sind wegen der Zeitzonen aber nicht sauber synchronisiert; die Lead-Lag-Effekte bleiben trotzdem interpretierbar.
 - Die gaußschen Bänder ±1,96/√n an den Nebendiagonalen des Kreuzkorrelogramms sind nur grobe Orientierung und tragen die Aussage über eine Führung nicht allein.
+- Über den Konjunkturzyklus folgen die Hochs und Tiefs der Finanzmärkte chronologisch aufeinander: zuerst Anleihen, dann Aktien, dann Rohstoffe.
+- Ein besonders langer Vorlauf der Anleihen vor den Aktien an einem Markttief kündigt einen überdurchschnittlich starken Aktien-Bullenmarkt an.
+- Der lange Vorlauf zeigt eine schwache Wirtschaft mit starken Kostensenkungen und niedrigeren Gewinnschwellen; expandiert die Wirtschaft, geht der Umsatzzuwachs direkt ins Ergebnis, und steigende Gewinne heben normalerweise die Aktienkurse.
+- Growth Recessions, auch Double Cycles genannt, zeigen die Finanzmarkt-Rotation auch dann, wenn keine Rezession eintritt.
+- Dauert eine Erholung über die normalen vier Jahre ohne Rezession und verlangsamt sich das Wachstum in der Mitte spürbar, liegt ein Double Cycle vor, und die Märkte durchlaufen trotzdem die übliche chronologische Folge.
+- Rohstoffe erreichen ihren Tiefpunkt in einer Rezession am ehesten nach einer besonders spekulativen vorangegangenen Rally, weil Margin Calls die spekulativen Positionen schnell auflösen; eine tragfähige neue Rally wartet auf einen fundamentalen Nachfrageanstieg bei angespannter Wirtschaft.
+- Der DJ Utility Average ist zinssensitiv und führt oft die Industrials.
+- Die Beziehung zwischen DJIA und DJ Utilities wird oft übersehen, weil anderswo gewöhnlich viel Aufregung herrscht, wenn sie divergieren.
+- Electric Utilities neigen dazu, den S&P an Markthochs zu führen.
+- Der NASDAQ hat normalerweise nicht die Führungseigenschaften der Utilities, weil er von Technologieunternehmen dominiert wird, von denen manche, etwa Halbleiter, zum Nachlaufen neigen.
+- Der NASDAQ enthält führende Sektoren wie Financials, hat aber ein höheres Gewicht in Technologie, und manche dieser Sektoren haben eine nachlaufende Tendenz.
+- An den Marktböden führen die deflations- oder liquiditätssensitiven Gruppen, nicht die inflations- oder gewinngetriebenen.
+- Stähle bilden oft gleichzeitig mit dem S&P Composite einen Boden, ihre beste relative Performance liegt aber am Ende des Zyklus.
+- Eine schwächer werdende relative Stärke geht oft einem Hoch im absoluten Preis voraus.
+- Lag die RS-Linie bereits unter ihrem vorherigen Gipfel und führte den Preis, legte das nahe, dass das Tief des absoluten Preises nach unten genommen wird.
+- Führt eines von mehreren eng verwandten Papieren die Gruppe und signalisiert dieser Führer kein neues Hoch, oder im Abwärtstrend kein neues Tief, ist das gewöhnlich Erschöpfung und nach Bestätigung gewöhnlich eine Trendumkehr.
+- Der Markt diskontiert im Allgemeinen die Wirtschaft, und die Broker diskontieren im Allgemeinen den Markt.
+- Broker führen den Markt, weil in Bullenmärkten Volumen und Provisionen steigen, verdienende Händler schneller entscheiden, mehr Börsengänge die Emissionsgebühren erhöhen und die Finanzierungskosten am Beginn eines Aktien-Bullenmarkts fallen, da die Zinsen den Aktienmarkt führen.
+- Es gibt keine Evidenz, dass die Research-Abteilungen der Broker besser prognostizieren als andere Analysten.
+- Die Advance-Decline-Linie führt den Markt an den Hochs, weil viele Titel zinssensitiv sind und die Zinsen die Aktien führen, und weil das Vertrauen in kleinere Unternehmen vor dem Vertrauen in größere schwindet.
+- Zinssätze führen den Aktienmarkt tendenziell.
+- Die Änderungsrate der Kurzfristzinsen beeinflusst Wirtschaft und Aktienkurse gewöhnlich stärker als das Zinsniveau und stärker als Niveau oder Änderungsrate der Langfristzinsen.
+- Kurzfristige Zinsen führen Aktienmarkttiefs fast immer, aber nicht jedes Tief von 1921 bis 2009. 1987 ist eine seltene Ausnahme ohne Rezession. Der Crash erfüllte die Bärenmarktgröße und nicht die Dauer.
+- Richtungswechsel des Diskontsatzes signalisieren verlässlich Primärtrendwenden der Kurzfristzinsen, weil die Zentralbank dieses Zinsniveau im Wesentlichen steuert.
+- Politiker sind ein nachlaufender Indikator. Sie reagieren auf die öffentliche Meinung und nehmen Schwankungen der Menge selten vorweg.
+- Drei Anhebungen des Diskontsatzes lassen die Uhr für den Aktien-Bullenmarkt ticken. Die Vorläufe seit Gründung der Federal Reserve unterscheiden sich von Zyklus zu Zyklus erheblich.
 
 ## Funktionsweise
 

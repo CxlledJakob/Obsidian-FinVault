@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Higher High
@@ -36,6 +36,9 @@ aktualisiert: 2026-10-30
 - Über einen Zeitraum von mehr als zwei Jahren bildete der SPX höhere Hochs und höhere Tiefs, während jeder bullische Abschnitt den vorherigen Abschnitt überlappte.
 - Ein beständiger Aufwärtstrend macht höhere Hochs und höhere Tiefs. Fehlt ein Musterfaktor, der das Ende anzeigt, gilt der Trend als intakt.
 - Ein neues Hoch, dem eine scharfe Umkehr durch das vorige Swing-Tief folgt, hebt die bullische Musterlage auf.
+- Ein legitimes Hoch in der Peak-and-Trough-Analyse setzt voraus, dass die Rally zwischen einem Drittel und zwei Dritteln des vorangegangenen Rückgangs zurückholt.
+- Vorangehendes Hoch 6, Tief 4 und Schluss 4,25 bei A erfüllten dieses Retracement nicht und waren kein legitimes Hoch.
+- Bleiben die steigenden Hochs intakt, ist die Serie steigender Hochs und Tiefs nicht umgekehrt, auch wenn die steigenden Tiefs bereits gedreht haben.
 
 ## Funktionsweise
 

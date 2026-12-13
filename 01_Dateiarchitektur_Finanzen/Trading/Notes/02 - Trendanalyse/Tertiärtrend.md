@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Tertiärtrend
@@ -25,6 +25,10 @@ aktualisiert: 2026-10-30
 - Zu Dows Zeit dauerte ein kleiner Trend 2 bis 3 Tage. Für Intraday-Trader auf elektronischen Charts sind 2 bis 3 Stunden die nähere Größe.
 - Der Trend eines Intraday-Scalpers ist fast sicher ein solcher kleiner Trend.
 - Er kann in derselben Richtung liegen wie der dominante Trend der langsameren Zeitebene, für einen Intraday-Trader etwa der Stundenchart.
+- Die typische Dauer des Short-Trends liegt bei 2 bis 6 Wochen.
+- Der Short-Trend gehört mit Intermediate und Primary zu den drei am weitesten genutzten Trends; der säkulare Trend ist wichtig, wird aber nicht breit verfolgt.
+- Kurzfristige Contratrend-Bewegungen erzeugen oft schwache Preisbewegungen und zahlreiche Whipsaws, deshalb brauchen auch kurzfristige Händler eine Meinung zur Richtung des Primärtrends.
+- Eine bekannte Handelsregel lautet, immer in Richtung des Trends zu handeln.
 
 ## Funktionsweise
 

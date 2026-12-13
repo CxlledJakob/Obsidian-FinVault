@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Sekundärtrend
@@ -32,6 +32,24 @@ aktualisiert: 2026-11-29
 - Sekundäre Reaktionen und Rallys sind die Wellen, die den Primärtrend unterbrechen.
 - Bewegungen kleinerer Größe sind die Kräuselungen auf diesen Wellen.
 - Die Kräuselungen sind im Allgemeinen unwichtig, außer es bildet sich eine Line: seitlich, mindestens drei Wochen lang, innerhalb einer Preisspanne von fünf Prozent.
+- Die typische Dauer eines Intermediate-Trends liegt bei 6 Wochen bis 9 Monaten.
+- Short, Intermediate und Primary sind die drei am weitesten genutzten Trends; der säkulare Trend ist wichtig, wird aber nicht breit verfolgt.
+- Der säkulare Trend bestimmt die Eigenschaften des Primärtrends, und der Primärtrend bestimmt die Eigenschaften des Intermediate-Trends.
+- Eine primäre Intermediate-Preisbewegung läuft in Richtung des Haupttrends, eine sekundäre Reaktion ist eine antizyklische Preisbewegung.
+- Primäre Intermediate-Bewegungen dauern tendenziell viel länger und haben ein größeres Ausmaß als sekundäre Korrekturen.
+- In der klassischen technischen Theorie ist drei die etablierte Norm dafür, wie viele Intermediate-Trends ein Primärtrend umfasst, bei zahlreichen Ausnahmen.
+- Eine Intermediate-Rally im Bärenmarkt ist antizyklisch und dauert typischerweise viel kürzer als eine Intermediate-Rally im Bullenmarkt; von 1932 bis 1982 lag der Schnitt bei 7 Wochen gegen 24 Wochen.
+- Sekundäre Korrekturen können seitwärts verlaufen und müssen keine Auf- oder Abwärtsbewegung sein.
+- Intermediate-Trends der Kurse bestimmt die Haltung der Teilnehmer zu den entstehenden Fundamentaldaten; Zinsniveau und andere Fundamentaldaten sind wichtig, entscheidend ist diese Haltung, die Faktoren ignorieren kann, die früher eine Intermediate-Bewegung ausgelöst hätten.
+- Das Erkennen von Intermediate-Trends zeigt, dass der herrschende Primärtrend kurz vor der Umkehr steht oder gerade gedreht hat, und es liefert Handelsgelegenheiten, weil diese Bewegungen viele Wochen oder Monate dauern.
+- Als allgemeine Tendenz gilt: je größer die Intermediate-Rally im Bullenmarkt, desto kleiner das Retracement; je stärker die Rally, desto schwächer das Retracement, das trifft aber nicht immer zu.
+- Erwarten die Kommentare am Ende einer sekundären Reaktion im Bullenmarkt breit noch eine viel tiefere Korrektur nach nur einem Bruchteil des Anstiegs, ist die Korrektur wahrscheinlich vorbei und ein neues Aufwärtsbein beginnt.
+- Nach Gartleys Beobachtung von 1895 bis 1935 sind zwei Liquidationsphasen die Norm einer Intermediate-Korrektur im Bullenmarkt; die zweite Welle leitet oft die Give-up-Phase ein, in der die Teilnehmer um jeden Preis aufgeben, nicht aber in jedem Fall.
+- Intermediate-Korrekturen im Bullenmarkt können extrem tückisch sein, und Contratrend-Bewegungen enden eher als Whipsaws als Protrend-Bewegungen.
+- Vier Einflüsse wirken jederzeit auf die Preise und sind legitime Korrekturgründe: psychologische, technische, monetäre und ökonomische.
+- Als legitime Ursachen einer Intermediate-Korrektur im Bullenmarkt markiert der Schlüssel ein sich verschlechterndes politisches Klima, fallende Zinsen, steigende Zinsen und gesenkte Erwartungen für die Unternehmensgewinne.
+- Der Special K verbindet den kurzfristigen, den intermediären und den langfristigen KST zu einer Reihe. Wochen- und Tages-Special-K entstehen durch Addition dieser drei KST.
+- Ein kurzfristiges KST-Kaufsignal zusammen mit einem Trendlinienbruch des intermediären KST, und ebenso die Kombination aus kurzfristigem KST-Kauf, intermediärem KST-Kauf und Trendlinienbruch, wird von einer kleineren Trendumkehr gefolgt als ein preisbestätigtes langfristiges KST-Kaufsignal aus einem Stand unter null.
 
 ## Funktionsweise
 

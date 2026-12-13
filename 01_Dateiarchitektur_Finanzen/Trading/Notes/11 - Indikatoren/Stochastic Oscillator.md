@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Stochastic Oscillator
@@ -22,6 +22,7 @@ aktualisiert: 2026-11-29
 - Der Stochastic ist ein sehr verbreiteter Indikator und in jeder Handelssoftware enthalten.
 - Er hat Overbought- und Oversold-Zonen sowie eine schnelle und eine langsame Linie; beide Eigenschaften sind für diese Momentumstrategien hilfreich.
 - Die langsame Linie ist gewöhnlich nur ein gleitender Durchschnitt der schnellen Linie und reagiert langsamer auf Momentumänderungen.
+- Der Stochastic ist ein glatter, gleichmäßiger Indikator und zwischen 0 und 100 begrenzt. Der Rate of Change ist dagegen gezackt und hat keine endliche obere Grenze.
 
 ## Kernaussagen
 
@@ -72,6 +73,8 @@ aktualisiert: 2026-11-29
 - Statt Zähler und Nenner getrennt zu mitteln, glättet Ehlers das Verhältnis Stoc mit dem SuperSmoother-Filter.
 - Der SwamiCharts Stochastic berechnet für jeden Lookback von 5 bis 48 auf der Ausgabe des Roofing-Filters das Verhältnis (Filt − LowestC) / (HighestC − LowestC), wobei HighestC und LowestC Maximum und Minimum des gefilterten Werts über den Lookback sind.
 - Der SwamiCharts Stochastic wird für jeden Lookback mit einem 10-Bar-SuperSmoother geglättet, auf 0 bis 1 begrenzt und als Heatmap in Ampelfarben dargestellt.
+- Die Berechnung des Stochastic nimmt an, dass der Schluss am Ende eines Aufwärtstrends nahe dem Tief der Handelsspanne liegt und am Ende eines Abwärtstrends nahe dem Hoch.
+- %K ist der schnellere und volatilere der beiden Stochastic-Indikatoren. %D ist es nicht.
 
 ## Voraussetzungen
 
@@ -101,6 +104,7 @@ aktualisiert: 2026-11-29
 - Ein Stochastic bleibt in einem Aufwärtstrend auch bei relativ kurzer Rückschau nahe seiner Obergrenze, weil größere und längere zyklische Komponenten in den Daten vorhanden sind (Spectral Dilation).
 - Im Aufwärtstrend liegt der aktuelle Kurs tendenziell im oberen Bereich der Spanne aus Höchst- und Tiefstwert der Rückschau.
 - Da der Stochastic die relative Position in einem Kanal misst, liegt er in Trends nahe der oberen oder unteren Grenze, hat kurzfristig keinen Nullmittelwert und eignet sich daher nicht für die Fisher-Transformation.
+- Ein Stochastic mit passenden Parametern kann den KST ersetzen. Der KST führt an großen Wendepunkten typischerweise den Stochastic und leidet dadurch nicht übermäßig unter Whipsaws.
 
 ## Beispiele
 

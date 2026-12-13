@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Seitwärtsmarkt
@@ -68,6 +68,7 @@ aktualisiert: 2026-11-29
 - Ein Seitwärtsmarkt ist gewöhnlich range-bound.
 - Abbildung 5.14 kennzeichnet am Nikkei von Anfang 1980 bis Anfang 1997 solche Abschnitte als No Trend.
 - Beim Einordnen hilft der Zeithorizont, ob stündlich, täglich, wöchentlich oder monatlich.
+- Im säkularen Bullenmarkt wird aus einem normalerweise konjunkturgebundenen Bärenmarkt des Vierjahreszyklus gelegentlich ein Trading-Range-Markt.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Breakout-Volumen
@@ -80,6 +80,13 @@ aktualisiert: 2026-10-30
 - Fehlt dieses Volumen auf den nächsten Bars, ist die Bewegung eine Falle oder es fehlt das Interesse der Teilnehmer.
 - Der Test der Decke nach einem gültigen Aufwärtsbruch läuft auf niedrigem oder fallendem Volumen. Der Test des Bodens nach einem Abwärtsbruch ebenfalls.
 - Fallende Märkte sollen auf dem Weg nach unten steigendes Volumen zeigen, nicht abnehmendes.
+- Beim Aufwärtsausbruch ist die Volumenhöhe wichtig. Fallendes Volumen macht den Ausbruch verdächtig. Deutlich steigendes Volumen gibt ihm Glaubwürdigkeit.
+- Beim Abwärtsausbruch ist die Volumenhöhe nicht entscheidend. Der Preis kann bei schrumpfender oder bei steigender Aktivität fallen, und der Ausbruch ist in beiden Fällen gültig. Steigendes Volumen gibt dem Signal mehr Gewicht.
+- Eine Volumenausweitung beim Abwärtsbruch eines Keils im Bärenmarkt ist nicht zwingend. Tritt sie ein, unterstreicht sie die Stärke des Bruchs, weil sie Verkaufsdruck anzeigt und nicht nur fehlende Käufer. Für eine scharfe Bewegung werden zusätzlich ein entschiedener Preisbruch und eine deutliche Volumenausweitung erwartet.
+- Beim Kopf-Schulter-Top ist schweres Volumen auf der linken Schulter und/oder dem Kopf und leichtes Volumen auf der rechten Schulter kennzeichnend. Das Volumen des Abwärtsausbruchs ist dabei nicht wichtig.
+- Zu den kennzeichnenden Merkmalen eines Kopf-Schulter-Bodens gehört eine deutliche Volumenausweitung beim Ausbruch.
+- Beim zweiten Top eines Doppeltops und beim zweiten Boden eines Doppelbodens soll das Volumen jeweils deutlich geringer sein als beim ersten Top oder Boden.
+- Eine Flagge bildet sich idealerweise, wenn der Volumentrend deutlich fällt und das Volumen fast auf null schrumpft. Das zeigt ein feines Gleichgewicht zwischen Käufern und Verkäufern.
 
 ## Risiken und Grenzen
 

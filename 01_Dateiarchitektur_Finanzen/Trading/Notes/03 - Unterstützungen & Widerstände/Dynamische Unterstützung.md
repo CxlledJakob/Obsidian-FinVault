@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Dynamische Unterstützung
@@ -22,6 +22,9 @@ aktualisiert: 2026-10-30
 
 ## Kernaussagen
 
+- Aufwärtstrendlinien und steigende gleitende Durchschnitte sind dynamische Unterstützungsniveaus, wenn der Preis in ihre Nähe fällt.
+- Eine Trendlinie ist ein dynamischer Bereich von Unterstützung und Widerstand.
+- Nach einer Verletzung wird die Linie verlängert, um künftige Unterstützung oder künftigen Widerstand zu suchen; kehrt der Preis zu ihr zurück, wird aus früherer Unterstützung Widerstand und umgekehrt.
 
 ## Funktionsweise
 

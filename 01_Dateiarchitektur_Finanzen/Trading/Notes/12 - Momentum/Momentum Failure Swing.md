@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/12 - Momentum/12 - Momentum|12 - Momentum]]"
 weitere_hauptthemen: []
 unterthema: "Divergenzen"
@@ -10,16 +10,15 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Momentum Failure Swing
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Ein bärischer Failure Swing ist mit einer Umkehr von einem Aufwärtstrend in einen Abwärtstrend verbunden.
 
 ## Kernaussagen
 
@@ -32,6 +31,7 @@ aktualisiert: 2026-10-26
 
 ## Anwendung im Trading
 
+- Failure Swings gehören zu den Deutungsverfahren des RSI, zusammen mit Trendlinien- und Preismusteranalyse, der Analyse gleitender Durchschnitte und der Overbought-Oversold-Analyse.
 
 ## Regeln und Kriterien
 
@@ -41,6 +41,7 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Im RSI-Chart ist der mit B markierte Punkt ein bullischer Failure Swing.
 
 ## Unterschiedliche Quellenpositionen
 

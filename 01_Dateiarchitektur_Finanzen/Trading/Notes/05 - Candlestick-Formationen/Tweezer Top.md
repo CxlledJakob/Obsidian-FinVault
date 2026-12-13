@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/05 - Candlestick-Formationen/05 - Candlestick-Formationen|05 - Candlestick-Formationen]]"
 weitere_hauptthemen: []
 unterthema: "Zweikerzenmuster"
@@ -10,19 +10,20 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Tweezer Top
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Ein Tweezer Top verlangt, dass die Hochs zweier Kerzen identisch sind.
+- Zwei weiße Kerzen mit identischen Schlusskursen nach einer Rally sind nur dann ein Tweezer Top, wenn diese Schlusskurse die Hochs der Session waren.
+- Kerzencharts brauchen den Eröffnungskurs; ohne ihn lässt sich kein korrektes Kerzenchart zeichnen, und keines dieser Muster kann geplottet werden.
 
 ## Funktionsweise
 

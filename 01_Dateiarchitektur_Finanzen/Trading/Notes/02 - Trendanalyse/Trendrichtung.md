@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Trendrichtung
@@ -45,6 +45,11 @@ aktualisiert: 2026-10-30
 - Die Art des entstehenden Trends auf der rechten Chartseite ist unbekannt, deshalb gibt es nicht getrennte Momentumregeln für Aufwärtstrend, Abwärtstrend, Handelsspanne, volatile oder ruhige Märkte.
 - Ist der Trend der größeren Zeitebene bullisch, ist jede bullische Momentumumkehr der kleineren Zeitebene unter der Overbought-Zone ein Long-Setup, auch wenn die Korrekturen die Oversold-Zone nicht erreichen.
 - Abbildung 2.24 zeigt bärische Stochastic-Umkehren der kleineren Zeitebene während eines Bärentrends der größeren Zeitebene.
+- Anleger und Händler brauchen beide ein Verständnis von Richtung und Reife des Haupttrends.
+- Der säkulare Trend ist der dominante Trend; er bestimmt die Eigenschaften des Primärtrends, dieser die des Intermediate-Trends.
+- Die drei breit genutzten Trends sind Short, Intermediate und Primary; der säkulare Trend ist wichtig, wird aber nicht breit verfolgt.
+- Die Peak-and-Trough-Analyse ist ein Basiswerkzeug für den Weight-of-the-Evidence-Ansatz und ist nicht auf kurzfristige und Intermediate-Trends beschränkt.
+- Eine bekannte Handelsregel lautet, immer in Richtung des Trends zu handeln.
 
 ## Funktionsweise
 

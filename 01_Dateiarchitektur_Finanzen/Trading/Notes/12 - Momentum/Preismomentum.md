@@ -34,6 +34,8 @@ aktualisiert: 2026-12-13
 - Momentum ist Persistenz der Performance.
 - Momentum ist die Tendenz von Anlagen, in ihrer Performance zu verharren: Gutes bleibt gut, Schlechtes bleibt schlecht.
 - Momentum ist Persistenz der Performance: Assets, die in der jüngeren Vergangenheit höher oder tiefer tendiert haben, tendieren dazu, in naher Zukunft in derselben Richtung weiterzutrendieren.
+- Momentum ist ein allgemeiner Begriff. Die zwei großen Deutungsgruppen sind Momentum-Eigenschaften und Momentum-Trendumkehren.
+- Ein aus dem Preis gebauter Oszillator heißt Preismomentum. Ein aus einem Korb von Werten gebauter Oszillator heißt Breadth-Momentum. Die Deutung beider ist weitgehend gleich.
 
 ## Kernaussagen
 
@@ -272,6 +274,13 @@ aktualisiert: 2026-12-13
 - Geduldige Algorithmen lassen nach, wenn sich die Kurse wiederholt bewegen, Cent für Cent; solche Bewegungen verfolgen Specialists nach der Dezimalisierung gern, und sie sind in manche Algorithmen einprogrammiert.
 - Seit Anfang 2004 gehören zur Beschreibung eine langsame stetige Divergenz, eine schnelle Konvergenz und wiederholte Bewegungen in dieselbe Richtung, die einen lokalen Trend zeichnen.
 - Dieser lokale Trend innerhalb der Periode, die klassisch als lokal konstant galt, ist Teil des Gelegenheitstreibers und darf nicht als Rauschen ignoriert werden.
+- Overbought und Oversold messen extreme Bewegungen.
+- Eine positive Divergenz ist das Zeichen eines möglichen Bodens, eine negative das Zeichen eines möglichen Gipfels.
+- Divergenzen zeigen, ob das zugrunde liegende Momentum schwächer oder stärker wird. Nur der Preis signalisiert eine Trendumkehr.
+- Ein Mega-Overbought verlangt einen vorangegangenen primären Bärenmarkt und einen überkauften Stand über mehrere Jahre. Ein Mega-Oversold ist ein mehrjähriger überverkaufter Stand, der auf einen primären Bullenmarkt folgt.
+- Fehlen Sentimentindikatoren, lässt sich ein Momentumindikator ersetzen, weil beide Reihen Stimmungsänderungen von Händlern und Anlegern spiegeln.
+- Beim saisonalen Momentum signalisiert ein hohes und dann umkehrendes Niveau im Winter oft große Kaufgelegenheiten.
+- Große Rückgänge werden unter dem saisonalen Momentum manchmal vermieden, wenn der Herbst in den Sommer übergeht statt in den Winter.
 
 ## Funktionsweise
 
@@ -362,6 +371,11 @@ aktualisiert: 2026-12-13
 - Momentum, das bärisch bleibt und Oversold nicht erreicht, hält das Trailing-One-Bar-Low-Short-Setup am Leben. Oversold oder eine bullische Umkehr beendet es.
 - Für Daytrades liegen zwei höhere Zeitebenen im passenden Momentum, bevor die kleinste Zeitebene den Einstieg auslöst.
 - Der MACD hat keine Overbought- und Oversold-Zonen. Die Umkehr ist ein kürzerer Bar von unterhalb oder ein längerer Bar von oberhalb der Signallinie.
+- Eine negative Divergenz wird verkauft, nachdem ein Trendbruch im Preis sie bestätigt. Es ist offen, ob sich noch eine weitere Divergenz bildet.
+- Steigt der Oszillator nach einer negativen Divergenz kaum über das Gleichgewicht und bestätigt der Preis das, folgt gewöhnlich ein überdurchschnittlicher Rückgang.
+- Eine komplexe Divergenz wird erkannt, wenn zwei Indikatoren mit weit auseinanderliegenden Zeitspannen übereinandergelegt sind.
+- Ein gleichzeitiger Bruch der Trendlinien von Preis und Momentum ergibt gewöhnlich ein viel stärkeres Signal.
+- Nulllinien-Kreuze werfen meist zu viele Whipsaws ab, um praktisch nützlich zu sein. Ausnahmen liegen vor allem bei langfristigen Zeitrahmen und werden an der langfristigen Historie des Titels und des Zeitrahmens geprüft.
 
 ## Risiken und Grenzen
 
@@ -382,6 +396,7 @@ aktualisiert: 2026-12-13
 - Datenfehler können Mean-Reversion-Backtests aufblähen, Momentum-Backtests dagegen nicht.
 - Nur die Filterregel mit X gleich 0,5 Prozent schlägt Buy-and-hold, mit 11,5 gegen 10,4 Prozent, und nur vor Kosten; 12.514 Trades erzeugen nach Kosten minus 103,6 Prozent.
 - Kleinere Filter erzeugen mehr Transaktionen je Periode und höhere Kosten, und die Anpassung um diese Kosten kann die Überschussrendite aufzehren.
+- Oszillatoren setzen voraus, dass der Preis einen normalen zyklischen Rhythmus hat. Sie arbeiten schlecht in linearen Aufwärtstrends, linearen Abwärtstrends und in jedem Trend ohne diese zyklische Aktivität. Im linearen Aufwärtstrend versagen Momentum-Indikatoren normalerweise, deshalb wird eine Bestätigung durch den Preis abgewartet.
 
 ## Beispiele
 
@@ -420,6 +435,7 @@ aktualisiert: 2026-12-13
 - Die Jahr-für-Jahr-Saisonstrategie nach Heston und Sadka 2007 kauft jeden Monat Titel, die im selben Monat ein Jahr zuvor am besten liefen, und verkauft die damals schlechtesten leer. Vor 2002 lag die durchschnittliche Jahresrendite über 13 Prozent vor Kosten. Der Autor findet den Effekt danach verschwunden.
 - Sein Backtest auf dem S&P 500 vom 23. November 2007, mit Survivorship Bias, ergibt eine durchschnittliche Jahresrendite von minus 0,9167 und eine Sharpe Ratio von minus 0,1055. Die jüngsten fünf Jahre sind noch schlechter.
 - Manche Hochfrequenzstrategien sind trendfolgend, andere mean-reverting. Manche sind marktneutrale Paar-Händler, andere direktionale Long-only-Händler.
+- Benannte Phänomene in den Charts sind die negative Preis-Diskrepanz-Divergenz und der bärische Extreme Swing. Beim Extreme Swing dauert die Preisaktion bis zum Startpunkt mindestens ein Jahr.
 
 ## Unterschiedliche Quellenpositionen
 

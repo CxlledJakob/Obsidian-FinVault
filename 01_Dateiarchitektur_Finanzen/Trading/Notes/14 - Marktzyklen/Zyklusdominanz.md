@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Zyklusdominanz
@@ -27,6 +27,13 @@ aktualisiert: 2026-11-05
 - Ehlers zeigt drei Wege, die zeitvariable dominante Zyklusperiode mit analytischen Signalen zu messen: Dual Differentiator, Phase Accumulation und Homodyne. Alle messen im Kern die momentane Phase und summieren die Phasen zur Schätzung der Zyklusperiode.
 - Ein weit überlegener Ansatz zur Berechnung des dominanten Zyklus ist das Autokorrelations-Periodogramm.
 - Analytische Signale erlauben sehr schnelle Messungen der dominanten Zyklusperiode über die Änderungsrate des Phasenwinkels: Ändert sich der Winkel um 18 Grad pro Bar, beträgt der dominante Zyklus 20 Bars, weil das 360 Grad über 20 Bars ergibt.
+- Je länger der Zyklus, desto größer seine Bedeutung.
+- Je mehr Zyklen gleichzeitig einen Boden bilden, desto bedeutender ist das Tief wahrscheinlich.
+- Werden mehrere Zyklen zu einem verbunden, heißt das das Prinzip der Summation.
+- Zu jedem Zeitpunkt wirken mehrere Zyklen gleichzeitig; weil sie zu verschiedenen Zeiten verschiedene Kräfte ausüben, verzerrt ihr Zusammenspiel oft das Timing eines bestimmten Zyklus.
+- Relativ am zuverlässigsten hat sich der 4-Jahres-Zyklus erwiesen, vor Kondratieff-Welle, 18-Jahres-Zyklus und 9,2-Jahres-Zyklus; alle Zyklen scheitern von Zeit zu Zeit.
+- Zyklische Hochs können in regelmäßigen Abständen auftreten.
+- Zyklen sind nur ein weiteres technisches Werkzeug und alles andere als vollkommen; sie sind immer zusammen mit anderen Indikatoren zu nutzen.
 
 ## Funktionsweise
 

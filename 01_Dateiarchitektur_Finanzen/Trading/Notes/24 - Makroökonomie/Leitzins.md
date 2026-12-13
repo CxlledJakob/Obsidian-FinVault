@@ -75,6 +75,10 @@ aktualisiert: 2026-12-13
 - Höhere Zinsen sind ein Faktor, der die Kurdiskriminierung erhöht und Häufigkeit sowie Reichhaltigkeit der Reversionsgelegenheiten steigert.
 - Der Prozess steigender Zinsen begann Ende 2004.
 - Die Federal Reserve hob die Sätze in einer langen, ungebrochenen Folge kleiner Schritte auf 5 Prozent, und Statistical Arbitrage erzeugte ab 2006 wieder anständige Renditen.
+- Die Regel Three Step and Stumble: drei Anhebungen des Diskontsatzes lassen die Uhr für den Aktien-Bullenmarkt ticken. Der Markt wird verwundbar. Die Vorläufe seit Gründung der Federal Reserve schwanken von Zyklus zu Zyklus erheblich. Das Hoch ist nicht gesehen, und die Kurse stolpern nicht sofort.
+- Richtungswechsel des Diskontsatzes geben verlässliche Signale für Primärtrendwenden der kurzfristigen Zinsen, weil sie die Zentralbankpolitik spiegeln und die Zentralbank das Kurzfristzinsniveau im Wesentlichen kontrolliert.
+- Federal Funds, Dreimonats-Eurodollar und Dreimonats-T-Bills sind Geldmarktinstrumente. Die Federal Reserve beeinflusst sie stärker als die langfristigen Zinsen.
+- Für Wirtschaft und Aktienkurse ist die Änderungsrate der Kurzfristzinsen gewöhnlich wichtiger als das Niveau der Kurzfristzinsen, das Niveau der Langfristzinsen und die Änderungsrate der Langfristzinsen.
 
 ## Funktionsweise
 

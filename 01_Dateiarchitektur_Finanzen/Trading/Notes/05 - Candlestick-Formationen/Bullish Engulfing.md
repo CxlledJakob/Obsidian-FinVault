@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Bullish Engulfing
@@ -23,6 +23,9 @@ aktualisiert: 2026-10-30
 
 - Eine Bullish-Engulfing-Kerze mit nur durchschnittlichem Volumen ist noch kein Zeichen von Stärke.
 - Folgt am nächsten Tag eine Aufwärtslücke mit niedrigem Volumen, wirkt die Bewegung schwach und kann eine Falle der Insider sein.
+- Bei einem Engulfing-Muster umschließt der zweite reale Körper den ersten vollständig.
+- Kerzencharts brauchen den Eröffnungskurs; ohne ihn lässt sich kein korrektes Kerzenchart zeichnen, und keines dieser Muster kann geplottet werden.
+- Kerzen lassen sich für jeden Zeitrahmen plotten, und die Kerzentechnik wird stärker, wenn sie mit westlichen Charttechniken kombiniert wird.
 
 ## Funktionsweise
 

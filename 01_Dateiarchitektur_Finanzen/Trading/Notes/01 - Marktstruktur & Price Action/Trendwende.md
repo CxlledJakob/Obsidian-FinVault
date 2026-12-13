@@ -172,6 +172,64 @@ aktualisiert: 2026-12-13
 - Eine verzögerte lokale Trendschätzung schließt mindestens die fünf jüngsten Beobachtungen aus, weil Katastrophenbewegungen fünf Zeitschritte nach Beginn identifiziert werden.
 - Ohne Steigungsänderung ist der Cuscore identisch null; nach der Änderung machen die kumulierten Abweichungen vom Erwartungswert des Basismodells den Wechsel sichtbar.
 - Je länger die Dauer vor der Änderung, desto größer ist der Anfangsvorteil des Cuscore mit den wahren Steigungen vor und nach dem Wechsel gegenüber dem Standard-Cuscore und desto früher die wahrscheinliche Identifikation.
+- Eine Serie steigender Hochs und Tiefs ist nicht umgekehrt, solange nur die steigenden Tiefs gedreht haben und die steigenden Hochs intakt bleiben.
+- Ein Hoch ist in der Peak-and-Trough-Analyse erst legitim, wenn die Rally zwischen einem Drittel und zwei Dritteln des vorangegangenen Rückgangs zurückholt; Schluss 4,25 nach Hoch 6 und Tief 4 genügte nicht.
+- Eine Serie fallender Tiefs liefert das Umkehrsignal erst, wenn sie nicht mehr intakt ist; bei D war sie intakt, das Signal lag bei E.
+- Ein eindeutiges Dow-Signal einer primären Trendwende ist ein sehr wichtiges Beweisstück und keine Garantie; es prognostiziert Ausmaß und Dauer des nächsten Trends nicht.
+- Es gibt keine bekannte Methode, Ausmaß und Dauer eines kommenden Preistrends genau und zuverlässig zu prognostizieren.
+- Richtig erkannte Intermediate-Trends sind Evidenz, dass der herrschende Primärtrend kurz vor der Umkehr steht oder gerade gedreht hat.
+- Unterstützung wird zum Widerstand, wenn sie nach unten durchstoßen wird, und Widerstand zur Unterstützung, wenn er nach oben durchstoßen wird; ein bloßes Abprallen von der Unterstützung kehrt die Rolle nicht um.
+- Ein 61,8-Prozent-Fibonacci-Retracement ist ein vernünftiger Ort, eine Umkehr zu erwarten, und keine Garantie; die übrigen Indikatoren bleiben im Weight-of-the-Evidence-Ansatz nötig.
+- Ein Verkauf der Industrials ohne Bestätigung der Transports ist noch kein Dow-Bärenmarkt; die Bestätigung kommt, wenn der Preis unter das untere Niveau der Line-Formation bricht.
+- Erwarten gegen Ende einer sekundären Bullenmarkt-Reaktion viele, dass die Korrektur viel weiter läuft, obwohl erst ein Bruchteil retraced wurde, ist die Korrektur wahrscheinlich vorbei und ein neues Aufwärtsbein beginnt.
+- Wird eine Trendlinie verletzt und ungefähr gleichzeitig ein Umkehr-Preis-Muster abgeschlossen, kehrt der Trend um; der Musterabschluss zeigt, dass eine Umkehr wahrscheinlich ist.
+- Die zwei Brucharten einer Trendlinie sind Umkehr und Fortsetzung oder Konsolidierung.
+- Ein parabolischer Volumen-Blow-off am Ende einer Rally ist ein Erschöpfungszeichen, die Chancen sprechen für ein Top, ein neues Hoch unmittelbar danach ist sehr unwahrscheinlich, und sicher ist das Top nicht.
+- Selling Climaxes sind normalerweise bullisch.
+- Steigt der Preis bei fallendem Volumen, ist der Trend verdächtig und mündet gewöhnlich in einen Rückgang, ohne Garantie.
+- Ein extrem scharfer Trend ist nicht haltbar; die Erläuterung zur Verletzung einer so steilen Trendlinie erwartet eine Fortsetzung in langsamerem Tempo, der Antwortschlüssel eine Umkehr eher als eine Konsolidierung.
+- Die im S&P-Composite-Chart gezeigte Eigenschaft ist ein Exhaustion-Move.
+- Übergangsphasen zeigen sich typischerweise als Preisformationen oder Preismuster.
+- Ein- und Zwei-Balken-Muster haben nur kurzfristige Bedeutung, müssen auf einen starken Preistrend folgen und werden in Graustufen gelesen.
+- Sie treten oft an Gipfeln eines Bullenmarkts und an Tiefs eines Bärenmarkts auf.
+- Die Bedeutung eines Musters leitet sich aus der Zeit ab, die seine Vollendung braucht.
+- Divergenzen signalisieren keine vollzogene Trendumkehr. Nur der Preis tut das. Divergenzen zeigen, ob das Momentum schwächer oder stärker wird.
+- Eine positive Divergenz ist das Zeichen eines möglichen Bodens, eine negative das Zeichen eines möglichen Gipfels.
+- Ein Mega-Overbought setzt einen vorangegangenen primären Bärenmarkt und einen mehrjährigen überkauften Stand voraus. Ein Mega-Oversold ist ein mehrjähriger überverkaufter Stand nach einem primären Bullenmarkt.
+- Der Special K gibt einen Hinweis auf die Reife des laufenden Primärtrends und gipfelt und trogt in der großen Mehrheit der Fälle zusammen mit den primären Wendepunkten des beobachteten Titels.
+- Der MACD auf dem Monatschart kann den KST ersetzen und erzeugt dabei viele Whipsaws.
+- Ein Retracement von mehr als zwei Dritteln einer Rally zeigt für sich nicht, dass der Trend umgekehrt hat.
+- Ein Preis kann 100 Prozent einer Bewegung und mehr zurücklaufen, ohne dass dies allein die Trendumkehr anzeigt.
+- Das Zwei-Drittel-Retracement ist nur eine Richtlinie, nach der die meisten Retracements innerhalb dieser Spanne liegen sollten.
+- Es gibt keine bekannte Technik, die Ausmaß und Dauer einer Preisbewegung in frei gehandelten Märkten verlässlich vorhersagt.
+- Ein Umkehrmuster ist eine Preisformation aus einer beliebigen Plottechnik, und seine Vollendung signalisiert eine Trendumkehr; ein Point-and-Figure-Reversal-Chart ist davon nur die Plottechnik.
+- Fibonacci markiert nur eine vernünftige Stelle, an der eine Umkehr zu erwarten ist; andere Indikatoren müssen geprüft werden.
+- Wird eine Fibonacci-Fan-Linie durchstoßen, sind tiefere Preise zu erwarten, aber erst nach Prüfung der übrigen Indikatoren; der Preis kann dort oversold sein.
+- Eine negative Divergenz der Value Line Arithmetic zum S&P Composite macht die technische Lage verdächtig; der Schluss, ein Rückgang sei wahrscheinlich, braucht die Bestätigung durch ein Umkehrsignal des S&P.
+- Scheitert der Führer einer Gruppe eng verwandter Papiere an einem neuen Hoch, oder im Abwärtstrend an einem neuen Tief, ist das gewöhnlich Erschöpfung und nach Bestätigung gewöhnlich eine Trendumkehr.
+- Eine scharf fallende RS-Linie ist kein schlüssiger Beleg, dass eine Rally scheitert, wenn der absolute Preistrend nicht tatsächlich umgekehrt hat.
+- Eine nach unten drehende relative Stärke geht oft einem Hoch im absoluten Preis voraus, beweist aber nicht, dass der Preis folgt.
+- Ein Gipfel des Volumenoszillators, der zu drehen beginnt, zeigt eine wahrscheinliche Erschöpfung des Volumens, der oft eine Trendumkehr oder eine Trading Range folgt.
+- Fallen der Preis und steigt das Volumen, ist das bärisch.
+- Ein Magnitude Failure ist ein zyklisches Hoch unter dem Vorgänger in einem Bullenmarkt; im Bärenmarkt ist das tiefere Folgehoch normal.
+- Entsteht das Zyklushoch zu der Zeit, zu der ein Tief erwartet wird, heißt der Zyklus invertiert.
+- Säkulare Umkehren nutzen dieselben Werkzeuge wie Intraday-Charts, also Peak-Trough-Analyse, Trendlinien, gleitende Durchschnitte, Preismuster und Momentum; die Parameter unterscheiden sich, die Signale sind viel bedeutender, und die Prinzipien bleiben dieselben.
+- Wenige Datenpunkte untergraben die Zuverlässigkeit säkularer Signale; die Werkzeuge funktionieren, wenn die Parameter angepasst werden, etwa ein 96-Monats-Durchschnitt statt eines 52-Wochen-Durchschnitts.
+- Zeichen, dass ein säkularer Aktien-Bullenmarkt beginnt oder bevorsteht, sind ein Gipfel im langfristigen Rohstoff-Momentum, ein Shiller-KGV von 7 bis 8 und Dividendenrenditen von 6 bis 7 Prozent.
+- Je länger ein Trend bis zur Vollendung braucht, desto größer ist seine psychologische Akzeptanz und desto nötiger wird die anschließende Preisbewegung in die Gegenrichtung.
+- Ein Gipfel im Volumenoszillator zeigt eine wahrscheinliche Erschöpfungsbewegung im Volumen an, der oft eine Trendumkehr oder eine Trading Range folgt.
+- Kehrt ein Diffusionsindikator von einem Extrem um, kehrt der überwachte Index gewöhnlich mit um. Folgt er nicht, während der Indikator weiter korrigiert, korrigieren viele enthaltene Titel selbst, und die Indexumkehr ist nicht garantiert.
+- Ein Extrem der bullischen Market-Vane-Anleihezahlen gehört gewöhnlich zu einem kurz- oder mittelfristigen Wendepunkt, nicht zu einem Primärtrend-Wendepunkt.
+- Bestätigt ein Vertrauensverhältnis ein neues Tief eines Marktdurchschnitts nicht, folgen nach Bestätigung durch die Preisaktion gewöhnlich höhere Preise.
+- Beim saisonalen Momentum signalisiert ein hohes und umkehrendes Niveau im Winter oft große Kaufgelegenheiten.
+- Die Größe einer Divergenz zwischen Brokerindex und Gesamtmarkt hat keinen konsistenten Zusammenhang mit dem Ausmaß der folgenden Preisbewegung.
+- Hochs von Bullenmärkten bilden sich eher über eine ernsthafte negative Sentiment-Divergenz als über extrem hohe Sentimentstände.
+- Hat die Menge ein Extrem erreicht, ist es gewöhnlich Zeit, nach einem neuen Trend zu suchen. Politiker greifen das Thema meist erst auf, wenn das Extrem schon da ist.
+- Drei Anhebungen des Diskontsatzes machen den Aktienmarkt verwundbar, ohne das Hoch sofort zu setzen. Die Vorläufe schwanken seit Gründung der Federal Reserve stark.
+- Ein kurzfristiger Oszillator, der über Monate nicht überkauft wird und dessen überverkaufte Stände keine Rally auslösen, zeigt ein primäres Bärenumfeld.
+- Eine overowned Aktie dreht nicht sofort. Sie wird erst geshortet, wenn die technische Lage es rechtfertigt.
+- Mehrere bullische Titelseiten sind kein Kaufsignal, solange kein technisches Signal bestätigt. Die Menge kann das Extrem weit übertreiben.
+- Kehrt der säkulare Relative-Stärke-Trend um und bleibt der absolute Aufwärtstrend intakt, ist der Wechsel in eine nicht überdehnte Aktie mit positivem absolutem und relativem Trend besser als das Warten auf die absolute Umkehr.
 
 ## Funktionsweise
 
@@ -284,6 +342,17 @@ aktualisiert: 2026-12-13
 - Wird das Swing-Extrem, das die Umkehr begründet hat, danach genommen, ist die Umkehr ungültig und die Position wird verlassen.
 - Wer den Trend long ist und die Trendwende einsetzt, verliert wahrscheinlich. Für einen Trendtrader ist das Erkennen dieses Wechsels absolut wichtig.
 - Je früher der Wechsel erkannt wird, desto früher kann ausgestiegen werden. Wird der kürzere Durchschnitt negativ, ist ein Ausstieg oder eine kleinere Positionsgröße das genannte Mittel.
+- Richtungswechsel eines gleitenden Durchschnitts sind bedeutsamer als Kreuzungen und weniger rechtzeitig.
+- Unter sonst gleichen Bedingungen ist eine Kreuzung am verlässlichsten, wenn der Durchschnitt relativ flach verläuft.
+- Eine negative Divergenz wird erst verkauft, wenn ein Trendbruch im Preis sie bestätigt. Eine weitere Divergenz kann noch entstehen.
+- Steigt der Oszillator nach einer negativen Divergenz kaum über das Gleichgewicht und bestätigt der Preis das, folgt gewöhnlich ein überdurchschnittlicher Rückgang.
+- Ein gleichzeitiger Trendlinienbruch von Preis und Momentum ergibt gewöhnlich ein viel stärkeres Signal.
+- Laufen drei Durchschnitte deutlich verschiedener Zeitspannen zusammen, sind Käufer und Verkäufer im Gleichgewicht, und der Preis steht vor einer relativ großen Bewegung in eine der beiden Richtungen.
+- Ein bärischer Failure Swing ist mit der Umkehr von einem Aufwärtstrend in einen Abwärtstrend verbunden.
+- Die größte Trendumkehr im Vergleich der Signale folgt auf ein preisbestätigtes langfristiges KST-Kaufsignal aus einem Stand unter null. Das ist ein klassisches primäres Bullensignal.
+- Klassisch verkauft wird bei einem negativen Kreuzen des KST mit seinem gleitenden Durchschnitt, wenn der Preis das durch ein Durchschnittskreuz oder einen gültigen Trendlinienbruch bestätigt.
+- Kreuzt +DI unter −DI und vollendet der Preis ein Kopf-Schulter-Top, wird verkauft. Das DI-Kreuz ist das Momentum-Signal, das Kopf-Schulter die Preisbestätigung.
+- Der KST führt an großen Wendepunkten typischerweise den Stochastic und leidet dadurch nicht übermäßig unter Whipsaws.
 
 ## Risiken und Grenzen
 
@@ -301,6 +370,10 @@ aktualisiert: 2026-12-13
 - Bei verrauschten Kursdaten verschlechtert sich die Vier-Perioden-Steigung erheblich, und das Unterscheiden der Änderung wird nahezu hoffnungslos.
 - Operativ arbeitet die Statistik gut, doch es kann überlegene Verfahren zur frühen Identifikation geben.
 - Die ersten drei referenzierten Katastrophenbewegungen verstärken einen starken positiven Trend, die folgenden einen unterschiedlich abnehmenden Trend; der Detektor muss die überlagerten Katastrophen von der längerfristigen Trendänderung trennen.
+- Liegen alle Merkmale eines Ein- oder Zwei-Balken-Musters vor, ist das noch kein sicheres Signal einer starken Trendumkehr. Die technische Analyse arbeitet mit Wahrscheinlichkeiten und nie mit Sicherheiten.
+- Im linearen Aufwärtstrend versagen Momentum-Indikatoren normalerweise. Oszillatoren brauchen einen normalen zyklischen Rhythmus und arbeiten in linearen Trends schlecht.
+- Der Special K verfehlt den Gleichlauf mit den Wendepunkten der Preisreihe, wenn der Primärzyklus deutlich länger oder kürzer als normal ist, und in einem ausgedehnten linearen Aufwärts- oder Abwärtstrend.
+- Ein ADX, der von über 40 aus gipfelt, zeigt das Ende der zunehmenden direktionalen Bewegung. Einen bedeutsamen Trendwechsel begründet die Marke 40 allein nicht, solange die bisherige Historie des Titels fehlt.
 
 ## Beispiele
 

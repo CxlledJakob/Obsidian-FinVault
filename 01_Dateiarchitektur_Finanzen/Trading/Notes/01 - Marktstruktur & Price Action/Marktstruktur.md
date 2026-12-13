@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-13
 ---
 
 # Marktstruktur
@@ -50,6 +50,9 @@ aktualisiert: 2026-11-01
 - Eine Momentumumkehr zeigt nicht, wo der Markt im Preistrend steht und ob der Trend selbst an oder nahe einer Umkehr ist; das leistet die Musterposition.
 - Abweichungen des Live-Handels vom Backtest entstehen oft durch einen grundlegenden Wandel der Marktstruktur, einen Regimewechsel infolge staatlicher Regulierung oder makroökonomischer Änderungen, und nicht durch Fallstricke des Backtests.
 - Auch bei einer angeblich automatischen Strategie bleibt die Aufgabe, anhand des fundamentalen Marktverständnisses zu beurteilen, ob die Modelle noch gültig sind.
+- Die Peak-and-Trough-Analyse ist ein grundlegendes Werkzeug der technischen Analyse, das nicht unterschätzt und zusammen mit anderen Werkzeugen im Weight-of-the-Evidence-Ansatz verwendet werden soll.
+- Die Prinzipien der Peak-and-Trough-Progression gelten für jedes Wertpapier in jedem Zeitrahmen, auch auf einem 5-Minuten-Balkenchart.
+- Der säkulare Trend bestimmt die Eigenschaften des Primärtrends, und der Primärtrend bestimmt die Eigenschaften des Intermediate-Trends.
 
 ## Funktionsweise
 

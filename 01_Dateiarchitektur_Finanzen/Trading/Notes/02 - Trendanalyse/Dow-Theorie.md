@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Dow-Theorie
@@ -71,6 +71,18 @@ aktualisiert: 2026-11-29
 - Hat der Industrial Average vier Wellen eines primären Schwungs und einen Teil einer fünften abgeschlossen, während der Transportation Average in Welle B einer Zigzag-Korrektur rallyt, ist eine fehlende Bestätigung unvermeidlich.
 - Eine fehlende Bestätigung nach der Dow-Theorie gibt Anlass, den Elliott-Count darauf zu prüfen, ob eine Umkehr das erwartete Ereignis ist.
 - Die Dow-Theorie ist der Vorläufer des Wellenprinzips und hat neben ihrer historischen Bedeutung eine über die Jahre beständige Leistungsbilanz.
+- Die Dow-Theorie befasst sich mit der Richtung einer Bewegung, nicht mit ihrer Dauer.
+- Ein primärer Bullentrend wird ausgelöst, wenn beide Durchschnitte eine Serie steigender Intermediate-Hochs und -Tiefs bestätigen.
+- Grundsätze sind, dass die Durchschnitte alles diskontieren, dass die Preisaktion den Trend bestimmt und dass die Durchschnitte sich bestätigen müssen.
+- Volumen ist ein Hintergrundfaktor, um Marktwendepunkte zu deuten, und kein integraler Bestandteil der Theorie.
+- William Peter Hamilton hat Dows Grundsätze zu der Theorie ausgebaut, wie sie heute bekannt ist.
+- Dow hat die Theorie nicht selbst entwickelt und nicht nach sich benannt; ihm ging es um die Prognose der Wirtschaftslage über die Aktienkurse, nicht um die Prognose der Aktienkurse.
+- Ein eindeutiges Signal einer primären Trendwende ist ein sehr wichtiges Beweisstück dafür, dass der Primärtrend gedreht hat, aber keine Garantie, dass ein neuer Primärtrend läuft.
+- Das Signal prognostiziert Ausmaß und Dauer des nächsten Primärtrends nicht, weil es keine bekannte Methode gibt, Ausmaß und Dauer eines kommenden Preistrends genau und zuverlässig zu prognostizieren.
+- In starken säkularen Bullenmärkten neigt die Dow-Theorie zu Whipsaws und arbeitet gegenüber Buy-and-Hold nicht ebenso gut wie in mehrjährigen Trading-Ranges.
+- Die Theorie lässt den Analysten oft im Zweifel, weil Intermediate-Preisbewegungen manchmal schwer zu identifizieren sind.
+- Ein Verkaufssignal der Industrials, dem die Transports mit einer weiterlaufenden Line-Formation nicht folgen, wird zum bestätigten Bärenmarkt, sobald der Preis unter das untere Niveau dieser Line bricht.
+- Kein Grundsatz ist, dass der Dow Jones Industrial Average vor einem Top unter 3 Prozent rentieren muss, dass Lines erst nach einer solchen Rendite Tops bilden, oder dass das Volumen bei Rückgängen expandieren muss.
 
 ## Funktionsweise
 

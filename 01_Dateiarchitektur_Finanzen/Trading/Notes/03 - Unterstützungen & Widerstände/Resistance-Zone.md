@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Resistance-Zone
@@ -54,6 +54,12 @@ aktualisiert: 2026-10-30
 - Die ideale Zone enthält je eine Projektion aus den drei Sätzen der Welle 5.
 - Nicht jedes Hoch liegt genau auf dem im Voraus bestimmten Schlüsselziel.
 - Automatische Widerstandsziele sind zu meiden, weil die Programme Annahmen treffen müssen und nicht alle Variablen programmierbar sind.
+- Widerstand ist eine Konzentration von Angebot, die eine Rally vorübergehend anhält; er entsteht auf dem Weg nach oben.
+- Eine Widerstandszone kann an runden Zahlen, emotionalen Punkten, bedeutenden Trendlinien und an proportionalen Retracement- und Projektionsniveaus entstehen.
+- Mäßig overbought Niveaus haben keine große Bedeutung und werden im Text nicht als solches Merkmal genannt.
+- Die Bedeutung kommt aus der Aktivität an dem Punkt, aus der Menge des dort zuvor gewechselten Assets, aus Tempo und Ausmaß der vorangegangenen Bewegung und aus der seit dem letzten Kontakt verstrichenen Zeit.
+- Die Zahl der zuvor an dem Niveau ausgestoppten Teilnehmer begründet diese Bedeutung nicht.
+- Widerstand wird zur Unterstützung, wenn er nach oben durchstoßen wird; ein bloßes Weiterlaufen auf dem Weg nach oben genügt für den Rollenwechsel nicht.
 
 ## Funktionsweise
 

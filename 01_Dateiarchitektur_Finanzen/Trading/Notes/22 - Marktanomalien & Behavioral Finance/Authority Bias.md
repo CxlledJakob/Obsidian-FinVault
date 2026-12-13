@@ -69,6 +69,7 @@ aktualisiert: 2026-12-13
 - Aktionäre einer gegebenen Gesellschaft setzen die Tüchtigkeit ihres Managements als selbstverständlich voraus. Die Kunst der Aktienauswahl soll aber weitgehend darin bestehen, das gut geführte Unternehmen zu wählen und andere abzulehnen. Das setzt voraus, dass viele Gesellschaften schlecht geführt werden, und die Aktionäre sollen offen bleiben, ob ihr Management tüchtig ist oder das Gegenteil.
 - Wo der persönliche Vorteil der leitenden Angestellten den Interessen der Aktionäre entgegenstehen kann, soll die übliche Vermutung überlegenen Wissens und Urteils des Managements nicht gelten. Jede in gutem Glauben vorgebrachte Kritik verdient sorgfältige Prüfung durch die Aktionäre.
 - Eine weitere überlieferte Ansicht lautet, der richtige Schritt eines Aktionärs, der eine wichtige Politik des Managements missbilligt, sei der Verkauf der Aktie.
+- Konträr zu gehen ist schwer, weil der Rat eines Experten Trost gibt, weil die Neigung besteht zu glauben, das Establishment habe alle Antworten, wegen des Bedürfnisses sich anzupassen und aus Angst vor Spott.
 
 ## Funktionsweise
 

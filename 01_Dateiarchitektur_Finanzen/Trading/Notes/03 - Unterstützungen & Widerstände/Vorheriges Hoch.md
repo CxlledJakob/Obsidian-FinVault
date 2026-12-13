@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Vorheriges Hoch
@@ -23,6 +23,9 @@ aktualisiert: 2026-10-30
 
 - Die Teilnehmer brauchen oft die Kenntnis dessen, was über den Hochs liegt, bevor sie den Markt mit Überzeugung in die Gegenrichtung bewegen.
 - Bekannte Referenzpunkte sind Kontrollpunkte. Das Verhalten dort zeigt die Richtungsüberzeugung, bevor die Gelegenheit entgleitet.
+- Frühere Hochs und Tiefs sind potenzielle Unterstützungsniveaus.
+- Im Kupferbeispiel lag die nächste Unterstützung bei dem Niveau, an dem zwei frühere kleinere Tiefs zusammenfallen.
+- Fällt der Preis weiter, sucht er Unterstützung und nicht Widerstand; Unterstützung entsteht auf dem Weg nach unten, Widerstand auf dem Weg nach oben.
 
 ## Funktionsweise
 

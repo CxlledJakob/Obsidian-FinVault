@@ -41,6 +41,7 @@ aktualisiert: 2026-12-13
 - Drexel Burnham Lambert vervollkommnete diese Strategie mit Nullkuponanleihen, die zum Beispiel fünf Jahre keine Zinsen zahlen, und mit Pay-in-kind-Vorzügen, die statt Barzins weitere Vorzugsaktien ausgeben. Fast niemand hielt diese Papiere ihren Nennwert wert, aber die verkaufenden Aktionäre stimmten den Geschäften in der Regel zu.
 - Zum Ende des Jahrzehnts brach der Ramschmarkt zusammen, und mit ihm mehrere Geschäfte von Drexel. Zusammen mit den rechtlichen Schwierigkeiten von Drexel bei der SEC und den Strafverfolgern führte das 1990 zum Insolvenzantrag der Firma. Im folgenden Zusammenbruch hatten die meisten dieser Papiere gar keine Wiedergewinnung.
 - Distressed-Investoren nahmen GPA-Anleihen zu Renditen von 700 bis 950 Basispunkten über Treasuries auf, weil ihnen der Wert der Flugzeugsicherheiten gefiel. Nachdem GE die Verpflichtungen übernommen hatte, wurden die Anleihen ungesicherte Schuld unten in der Bilanz von GE und handelten immer noch nahezu zu pari; über Nacht verdoppelten sie sich nahezu.
+- HYG, der IBOXX Corporate High Yield Bond Fund, und TLT, der Barclays 20-Year Trust, sind zwei an der NYSE notierte Bond-ETFs, die steigendes und fallendes Vertrauen in die Kreditmärkte abbilden.
 
 ## Funktionsweise
 

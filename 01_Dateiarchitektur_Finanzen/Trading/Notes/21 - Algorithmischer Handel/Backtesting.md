@@ -491,6 +491,13 @@ aktualisiert: 2026-12-13
 - Die Haltedauer aus dem Backtest einer Momentum-Strategie zu bestimmen ist anfällig für Data-Snooping-Bias, weil die Zahl historischer Trades begrenzt sein kann.
 - Bei nachrichten- oder ereignisgetriebenem Momentum gibt es dazu keine Alternative. Bei Mean Reversion lässt sich die Haltedauer aus der ganzen Reihe schätzen und hängt nicht an den wenigen Handelstagen.
 - Rohstoff-Saisontrades finden typischerweise nur einmal im Jahr statt. Deshalb ist schwer zu erkennen, ob die Backtest-Leistung Data-Snooping ist. Ein Mittel ist, Ein- und Ausstiegsdaten etwas zu variieren und zu prüfen, ob der Gewinn bleibt.
+- Ein besseres System hat eine profitabel konsistente, aber unvollkommene historische Passung über viele Wertpapiere, nicht eine perfekte Passung an einem Wertpapier und nicht einen riesigen Gewinn aus einem oder zwei Signalen.
+- Backtesting bildet nicht notwendig ab, was tatsächlich geschehen wäre.
+- Ein Kaufsignal ohne gegenläufiges Verkaufssystem bedeutet, dass das System nicht präzise entworfen wurde. Fehlendes Backtesting ist dafür nicht die genannte Ursache.
+- Wer ein bewährtes System handelt, braucht genug Kapital, um die schlimmste Verlustserie der Testperiode zu überleben.
+- Zufallsereignisse können ein schlecht konzipiertes System gefährden, und auch die besten Systeme versagen über lange Phasen.
+- Mechanische Systeme ersetzen Urteil und Denken nicht.
+- Zu wenige Regeln machen Stichprobe und Echtzeitanwendung nicht unprofitabel. Die Größe des Drawdowns bleibt wichtig, auch wenn das System profitabel ist. Ein großer Gewinn am Beginn der Echtzeit sichert das System nicht.
 
 ## Funktionsweise
 

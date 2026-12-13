@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Inverse Schulter-Kopf-Schulter
@@ -18,6 +18,7 @@ aktualisiert: 2026-10-30
 
 ## Kurzdefinition
 
+- Ein Kopf-Schulter-Boden besteht aus einem finalen Rückgang, der von zwei kleineren Rückgängen getrennt ist.
 
 ## Kernaussagen
 
@@ -36,12 +37,14 @@ aktualisiert: 2026-10-30
 
 ## Regeln und Kriterien
 
+- Kennzeichnend ist zusätzlich eine deutliche Volumenausweitung während des Ausbruchs.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Im Chart von Consol Stores CP ist ein gescheitertes umgekehrtes Kopf-Schulter markiert, neben einem Kopf-Schulter-Top und einem Doppelboden.
 
 ## Unterschiedliche Quellenpositionen
 

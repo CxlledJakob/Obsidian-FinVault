@@ -52,6 +52,8 @@ aktualisiert: 2026-12-13
 - In anderen Beispielen erfasst ein weniger strenges Kriterium bei geänderter Fensterlänge nicht immer die vollständige Menge der Wendepunkte eines strengeren Kriteriums. Die Analyse ist strikt statistisch; die Ereignisse spiegeln Sentiment, das von branchenfremden Nachrichten oder von keiner benennbaren Ursache getrieben sein kann.
 - Zur Risikominimierung werden Paare gesucht, deren Gipfel zeitnah liegen und zwischen den Ereignissen ähnlich große Bewegungen zeigen.
 - Im Popcorn-Prozess ist ein Gipfel nur dann von Handelsinteresse, wenn er weit genug vom Mittel entfernt ist, dass die Rückkehr zum Mittel ökonomisch lohnt. Ein Gipfel, der zwei Täler trennt, kann nahe am Mittel liegen.
+- Ein legitimes Hoch in der Peak-and-Trough-Analyse verlangt, dass die Rally zwischen einem Drittel und zwei Dritteln des vorangegangenen Rückgangs zurückholt.
+- Das Beispiel mit vorangehendem Hoch 6, Tief 4 und Schluss 4,25 bei A war kein legitimes Hoch, weil dieses Retracement fehlte.
 
 ## Funktionsweise
 

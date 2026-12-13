@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Bullische Divergenz
@@ -21,11 +21,17 @@ aktualisiert: 2026-10-30
 - Eine positive oder bullische Divergenz liegt vor, wenn eine Reihe in einem etablierten Abwärtstrend weiter sukzessiv tiefere Täler setzt, während die zweite Reihe Täler auf höheren Niveaus bildet; das heißt auch bullische Nonconfirmation.
 - In der objektiven Regel der Fallstudie gilt eine positive Divergenz, wenn der Divergenzindikator über seiner oberen Schwelle liegt.
 - Eine Preis-Momentum-Divergenz nach oben liegt vor, wenn der Preis ein neues Tief macht, der Momentum-Indikator aber ein höheres Tief.
+- Eine positive Divergenz ist das Zeichen eines möglichen Bodens.
 
 ## Kernaussagen
 
 - Sie warnt, dass der Rückgang langsamer wird und bald ein Preistief entstehen kann, dem ein Anstieg folgt.
 - Eine bullische Preis-Momentum-Divergenz warnt, dass der Rückgang sich verlangsamt und bald ein Kurstief entstehen kann, dem ein Anstieg folgt.
+- Bestätigt ein Vertrauensverhältnis ein neues Tief eines Marktdurchschnitts nicht, ist das ein Stärkezeichen. Nach Bestätigung durch die Preisaktion des Durchschnitts folgen gewöhnlich höhere Preise.
+- Positive Divergenzen gehören neben negativen zur gebräuchlichsten Lesart der Advance-Decline-Linie.
+- Breitendaten als Advance-Decline-Linie oder als Oszillator dienen dazu, positive Divergenzen zu erkennen.
+- Positive Divergenzen zwischen dem Broker-ETF IAI oder dem Amex Brokers Index und dem S&P Composite helfen, latente Stärken zu erkennen.
+- Die Größe einer Divergenz hat keinen konsistenten Zusammenhang mit dem Ausmaß der folgenden Preisbewegung.
 
 ## Funktionsweise
 
@@ -56,11 +62,16 @@ aktualisiert: 2026-10-30
 - Es gibt 12 Typen, 38 Begleitreihen, die Schwellenabstände 10 und 20 sowie die Look-backs 15, 30 und 60 Tage, zusammen 2.736 Divergenzregeln.
 - Die 12 Typen entsprechen demselben Satz von Schwellenereignissen wie die Extremwert-Regeln, weil der modifizierte Divergenzindikator ebenfalls von 0 bis 100 läuft und zwei Schwellen hat.
 - D-3-23-10-30 ist die Divergenzregel vom Typ 3 auf Begleitreihe 23, dem 30-Tage-Durchschnitt des Positive Volume Index, mit Schwellenabstand 10, also oberer Schwelle 60 und unterer Schwelle 40, und 30 Tagen Look-back.
+- Divergenzen zeigen, ob das zugrunde liegende Momentum stärker oder schwächer wird. Eine Trendumkehr signalisiert nur der Preis.
+- Die Bestätigung durch den Preis wird abgewartet, weil sich noch eine weitere Divergenz bilden kann.
+- Eine komplexe Divergenz wird erkannt, indem zwei Indikatoren mit weit auseinanderliegenden Zeitspannen übereinandergelegt werden.
+- Durchstoßen Preis und Momentum gleichzeitig Trendlinien, ist das Signal gewöhnlich viel stärker.
 
 ## Risiken und Grenzen
 
 - Subjektive Divergenzanalyse ist weder wiederholbar noch testbar: unklar bleibt, welche nicht zeitgleichen Gipfel und Täler zu vergleichen sind, wie lange die Divergenz bestehen muss und wie viel Bewegung ein neues Tal oder einen neuen Gipfel begründet.
 - Eine abgeschlossene Umkehr wird nicht angenommen, bevor beide Reihen überzeugend gedreht haben und wieder in dieselbe Richtung laufen.
+- In einem linearen Aufwärtstrend arbeiten Momentum-Indikatoren normalerweise nicht. Deshalb braucht es eine Bestätigung durch den Preis. Oszillatoren setzen einen normalen zyklischen Rhythmus voraus und arbeiten schlecht, wo dieser Rhythmus fehlt.
 
 ## Beispiele
 

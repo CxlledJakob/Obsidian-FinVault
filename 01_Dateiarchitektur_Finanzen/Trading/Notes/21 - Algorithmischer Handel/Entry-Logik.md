@@ -63,6 +63,9 @@ aktualisiert: 2026-12-13
 - Bei Katastrophenbewegungen ist längeres Warten in einem lokalen Trend ein Dauerkriterium statt eines Kriteriums der erwarteten Rendite.
 - Länger auf einen größeren Aufbau zu warten bedeutet weniger Gelegenheiten, und die katastrophische Reaktion bleibt unverändert, weil sie auf ein altes, nicht wirklich relevantes Benchmark-Niveau zielt statt auf das Mittel.
 - Online müssen Handelsentscheidungen getroffen werden, bevor spätere Daten eine Katastrophenbewegung bestätigen können; in Vergangenheitsdaten darf diese Bestätigung der Klassifikation vorausgehen.
+- Ein System, das ein Kaufsignal gibt und kein gegenläufiges Verkaufssystem hat, ist nicht präzise entworfen.
+- Gut entworfene mechanische Systeme lassen den Händler an jeder lohnenden Bewegung teilnehmen.
+- Jedes Signal eines bewährten Systems ist ohne Frage zu befolgen.
 
 ## Funktionsweise
 

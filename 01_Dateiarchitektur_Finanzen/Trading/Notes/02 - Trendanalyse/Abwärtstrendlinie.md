@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Abwärtstrendlinie
@@ -25,6 +25,15 @@ aktualisiert: 2026-10-30
 - Tiefere Hochs und tiefere Tiefs beschreiben den Fall, so wie höhere Hochs und höhere Tiefs den Anstieg beschreiben.
 - Der erste Marker nach dem Bruch nach unten ist ein Pivot-Tief, der folgende ein Pivot-Hoch.
 - Statische Linien, die erst nach der Bewegung gezogen werden, zeigen am Ende dasselbe Bild, entstehen aber zu spät.
+- Abwärtstrendlinien werden auf einer arithmetischen Skala schneller verletzt, Aufwärtstrendlinien auf einer Ratio-Skala schneller.
+- Zwei parallel gezeichnete Abwärtstrendlinien bilden einen Trendkanal.
+- Eine Linie muss zweimal berührt werden, um eine Trendlinie zu sein; eine einmal berührte Linie ist keine Trendlinie, weil sie in fast jedem Winkel gezeichnet werden könnte und den zugrunde liegenden Trend nicht trifft.
+- Die Bedeutung kommt aus der Länge der Linie, aus der Zahl der Berührungen oder Annäherungen und aus dem Winkel des Anstiegs oder Abstiegs; je länger die Linie, desto größer die Bedeutung.
+- Die bedeutsamste Linie im Beispiel war die längere, die mehrfach berührt oder angenähert wurde und nicht zu steil war.
+- Ein einzelner Fehlausbruch kann die Bedeutung erhöhen: am Gipfel 1987, markiert durch den Rechtspfeil, hielt der Preis nicht über der Linie und zeigte damit ihre Rolle als Widerstand; zu viele solche Brüche würden die Bedeutung senken.
+- Eine Trendlinie ist ein dynamischer Bereich von Unterstützung und Widerstand.
+- Die Verletzung einer Abwärtstrendlinie durch den kurzfristigen KST und ein Bruch des Preises über eine einjährige Abwärtstrendlinie sollen den Verlauf eines fein ausbalancierten langfristigen KST umkehren und ein langfristiges Kaufsignal vorwegnehmen.
+- Ein Schluss, der den Preis über die Abwärtstrendlinie und über den gleitenden Durchschnitt hebt, gibt eine vernünftige Chance auf steigende Kurse. Im Beispiel lag diese Schwelle bei 19,50 Dollar.
 
 ## Funktionsweise
 

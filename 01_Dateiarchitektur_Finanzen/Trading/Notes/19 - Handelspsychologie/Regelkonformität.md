@@ -45,6 +45,9 @@ aktualisiert: 2026-12-13
 - Die schiefe Ebene: Nach der ersten kleinen Billigung fragwürdiger Bilanzierung, getragen von langer Beziehung und Vertrauen, fällt das Nein zur nächsten Ausweitung im folgenden Quartal schwerer, weil schon etwas Ähnliches gebilligt wurde.
 - Je stärker man manuell in das System eingreift und seine Entscheidung übersteuert, desto schlechter kann die Performance werden.
 - Zwischen Eröffnung und Schluss soll der Handel auf Autopilot laufen.
+- Wer ein bewährtes, gut entworfenes System handelt und das Kapital verliert, hat wahrscheinlich nicht jedes Signal ohne Frage befolgt.
+- Dazu kommt oft zu wenig Kapital, um die schlimmste Verlustserie der Testperiode zu überleben, oder fehlende Diversifikation über mehrere Systeme zugleich.
+- Mechanische Systeme ersetzen Urteil und Denken nicht.
 
 ## Funktionsweise
 

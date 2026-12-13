@@ -37,6 +37,7 @@ aktualisiert: 2026-12-13
 - Im Sommer 1998 wurde das Rating der Unternehmensschulden ein signifikanter diskriminierender Faktor für US-Aktien.
 - Ein Portfolio ohne Beachtung dieses Faktors war direkt dem Bewertungsverlust ausgesetzt, weil niedriger geratete Aktien überproportional fielen.
 - Ob das Portfolio aus gematchten Paaren einer einfachen Pair-Strategie oder aus einem faktorbasierten Renditeprognosemodell bestand, machte zu Beginn keinen Unterschied: Verluste waren unvermeidlich.
+- Das Vertrauen am Anleihemarkt, gemessen am Verhältnis der Rendite der 20-jährigen konstanten Staatsanleihe zu Moodys BAA-Rendite, hilft, mögliche Trendwechsel im Aktienmarkt zu erkennen.
 
 ## Funktionsweise
 

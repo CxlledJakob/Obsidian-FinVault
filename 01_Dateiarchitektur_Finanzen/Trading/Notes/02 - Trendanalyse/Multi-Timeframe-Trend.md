@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Multi-Timeframe-Trend
@@ -132,6 +132,21 @@ aktualisiert: 2026-11-29
 - Der Grund ist, dass bei anhaltendem Momentum die Value-Komponente nicht attraktiv ist und Trend wie Carry negativ korreliert tendieren.
 - Zeigen beide Horizonte und Value dieselbe Seite, wird die Größe erhöht; liegt man falsch, steht der kurze Trend wieder im Vorzeichen des langen, und das Modell senkt die Größe.
 - Mit der Zeit wettet man nicht auf ein einzelnes Asset, sondern auf die Differenz eines Assets zu seinen Peers.
+- Der säkulare Trend ist der dominante Trend; er bestimmt die Eigenschaften des Primärtrends, und dieser bestimmt die Eigenschaften des Intermediate-Trends.
+- Kurzfristige Händler brauchen eine Meinung zur Richtung des Primärtrends, weil kurzfristige Contratrend-Bewegungen oft schwache Preisbewegungen und zahlreiche Whipsaws erzeugen.
+- Die Prinzipien der technischen Analyse und der Peak-and-Trough-Progression gelten in jedem Zeitrahmen und für jedes Wertpapier, auch auf einem 5-Minuten-Chart.
+- Längerfristige Trends sind leichter zu erkennen, weil mit der Länge weniger zufälliges Rauschen bleibt und sich die Erwartungen der Teilnehmer mit den Fundamentaldaten allmählicher entfalten.
+- Je länger die Zeitspanne, desto genauer ist der Indikator im Allgemeinen.
+- Eine bekannte Handelsregel lautet, immer in Richtung des Trends zu handeln.
+- Preise entstehen aus dem Zusammenwirken mehrerer Zeitzyklen.
+- Laufen mehrere Zyklen in dieselbe Richtung, ist eine stärkere Bewegung zu erwarten. Das ist das Prinzip der Commonality. Der gezeigte Chart bildet es nicht ab, weil sich dort jeder Indikator anders verhält.
+- Langfristige Trends sind unterschiedlich lang. Die Spanne von 9 Monaten bis 2 Jahren erfasst die Mehrheit dieser Bewegungen, ohne Ausreißer einzuschließen.
+- Der KST, Know Sure Thing, ist aus vier verschiedenen Zeitspannen gebaut, die verschiedene Zyklen abbilden, und gewichtet die längeren Zyklen stärker. Deshalb arbeitet er einigermaßen beständig.
+- Der Special K liefert die summierte Zyklik, indem der kurzfristige, der intermediäre und der langfristige KST zu einer umfassenden Reihe verbunden werden.
+- Wochen- und Tages-Special-K entstehen, indem der kurzfristige, der intermediäre und der langfristige KST zu einem Indikator addiert werden.
+- Ein säkularer Preistrend dauert über mehrere Konjunkturzyklen und ist wichtiger als der Primärtrend, weil er länger dauert. Er dauert nicht ein bis zwei Jahre.
+- Kehrt der säkulare Trend der Relative-Stärke-Linie um und der absolute Aufwärtstrend nicht, ist bei positivem Markt der Wechsel in eine nicht überdehnte Aktie mit positivem absolutem und relativem Trend besser als das bloße Halten.
+- Die Verletzung einer Abwärtstrendlinie durch den kurzfristigen KST und ein Bruch des Preises über eine einjährige Abwärtstrendlinie sollen einen fein ausbalancierten langfristigen KST umkehren.
 
 ## Funktionsweise
 
@@ -155,6 +170,9 @@ aktualisiert: 2026-11-29
 - Der kurzfristige und der langfristige gleitende Durchschnitt werden zusammen gelesen. Beide positiv heißt mit dem Trend, beide negativ heißt Countertrend.
 - Widersprechen sie sich, ist es entweder eine Trendwende, der kurze Durchschnitt dreht negativ bei noch positivem langem, oder ein neuer Trend, der kurze wird positiv bei noch negativem langem.
 - Gezählt wird von der Position des Traders aus. Long bei zwei negativen Durchschnitten ist counter-trend. Short bei zwei positiven Durchschnitten ist ebenfalls counter-trend. Short im Countertrend zählt als long den Trend.
+- In den langfristigen KST gehen vier Rates of Change ein. Die längste Zeitspanne wird mit einem längeren gleitenden Durchschnitt geglättet als die anderen drei, damit der zugrunde liegende Trend besser zum Ausdruck kommt.
+- Kürzere Zeitspannen drehen den KST an Hochs und Tiefs schneller. Das bleibt sinnvoll, solange die Whipsaws gering bleiben, auch wenn bereits ein 9-Monats-Durchschnitt eines 24-Monats-ROC den langfristigen Trend ziemlich beständig abbildet.
+- Der tägliche KST auf der Tagesvorlage des Special K zeigt, wann der kurzfristige Trend in einer Richtung überdehnt ist. Der Special K zeigt, ob dieser kurzfristige Trend aufwärts oder abwärts weist.
 
 ## Voraussetzungen
 
@@ -183,6 +201,8 @@ aktualisiert: 2026-11-29
 - Ein Alert auf die 15-Minuten-Momentumumkehr genügt. Danach werden Swing-Hoch und Swing-Tief für Buy-Stop und Schutzstop bestimmt. Den ganzen Tag am Bildschirm zu sitzen ist nicht nötig.
 - Die kleinere Zeitebene dient dazu, den Swing Entry mit geringerem Anfangseinsatz zu machen als auf der höheren Zeitebene allein.
 - Währungs-ETFs dienen bei Wochen- und Tages-Setups mit minimalem bis keinem Hebel für mögliche langfristige Positionen.
+- Zur Deutung des KST dienen Kreuze gleitender Durchschnitte, Trendlinienanalyse und Divergenzen. Komplexe Crossover gibt es als Technik in diesem Text nicht.
+- Unter sonst gleichen Bedingungen folgt die größte Trendumkehr auf ein preisbestätigtes langfristiges KST-Kaufsignal aus einem Stand unter null. Das ist ein klassisches primäres Bullentrend-Signal.
 
 ## Regeln und Kriterien
 

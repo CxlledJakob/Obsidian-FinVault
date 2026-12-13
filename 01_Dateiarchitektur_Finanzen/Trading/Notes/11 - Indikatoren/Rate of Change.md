@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Rate of Change
@@ -24,21 +24,32 @@ aktualisiert: 2026-10-30
 - Die meisten preisbasierten Momentum-Indikatoren stellen die Geschwindigkeit des Trends dar.
 - Die meisten Preisindikatoren stellen für diesen Zweck ungefähr dasselbe dar, die Rate-of-Change, und liefern ungefähr dieselben Ergebnisse.
 - Eine Änderung des Momentums ist eine Änderung der Preis-Rate-of-Change.
+- Der Rate of Change ist ein gezackter Indikator ohne endliche obere Grenze.
 
 ## Kernaussagen
 
+- Ein hoher Wert im Volumen-Rate-of-Change zeigt lediglich ein hohes Volumenniveau an.
+- Dieser hohe Wert kann während einer Rally oder eines Rückgangs entstehen und bedeutet nicht schon einen overbought oder oversold Markt.
+- Anders als der Demand Index, der immer mit dem Preis läuft, ist ein hoher Volumen-Rate-of-Change keine Richtungsaussage über den Preis.
 
 ## Funktionsweise
 
 - Gewöhnlich fällt die Änderung der Preis-Rate-of-Change mit einer Änderung des Preistrends zusammen, manchmal nicht.
 - Kreuzt die schnelle Linie die langsame, warnt das, dass sich die Momentumrate ändert, und oft geht eine richtungsgebende Preisänderung um ein paar Bars voraus oder folgt.
 - Stochastic und MACD geben ungefähr dieselbe Momentuminformation, weil beide eine Änderung der Rate-of-Change des Preistrends darstellen.
+- Über sehr lange Zeiträume wird der ROC am besten mit der Divisionsmethode berechnet. Über sehr kurze Zeiträume fällt die Wahl zwischen Division und Subtraktion kaum ins Gewicht. Über lange Zeiträume, in denen die Preise stark steigen oder fallen, verzerrt die Subtraktionsmethode die Werte des Indikators.
+- In die Berechnung des langfristigen KST gehen vier Rates of Change ein.
+- Die längste der vier Zeitspannen wird mit einem längeren gleitenden Durchschnitt geglättet als die anderen drei, damit der zugrunde liegende Trend besser abgebildet wird.
+- Ein 9-Monats-Durchschnitt eines 24-Monats-ROC bildet den langfristigen Trend ziemlich beständig ab.
+- Die kürzeren Zeitspannen im KST drehen den Indikator an Hochs und Tiefs schneller. Das ist erwünscht, solange die Whipsaws gering bleiben.
+- Der KST bleibt einigermaßen beständig, weil die vier Zeitspannen verschiedene Zyklen abbilden und die längeren Zyklen stärker gewichtet sind.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Der ROC eignet sich für Trendlinien, für Preismuster und für Divergenzen und wird zusammen mit gleitenden Durchschnitten verwendet.
 
 ## Regeln und Kriterien
 

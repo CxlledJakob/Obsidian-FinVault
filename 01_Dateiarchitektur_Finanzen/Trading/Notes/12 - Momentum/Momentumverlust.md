@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Momentumverlust
@@ -27,6 +27,8 @@ aktualisiert: 2026-10-30
 - Ultrahohes Volumen ohne die Preisreaktion, die nach den vorherigen Kerzen zu erwarten wäre, zeigt, dass die großen Akteure zu kämpfen beginnen.
 - Fällt das Volumen in einem bärischen Verlauf weg, trägt der Abverkauf nicht weit.
 - Steigende Preise bei fallenden Volumen auf einer Erholung sind weitere Schwäche.
+- Divergenzen zeigen, ob das zugrunde liegende Momentum schwächer oder stärker wird. Die Trendumkehr selbst signalisiert der Preis.
+- Bleibt ein Oszillator nach einer negativen Divergenz kaum über dem Gleichgewicht und bestätigt der Preis das, folgt gewöhnlich ein überdurchschnittlicher Rückgang.
 
 ## Funktionsweise
 
@@ -54,6 +56,7 @@ aktualisiert: 2026-10-30
 
 ## Risiken und Grenzen
 
+- Momentum-Indikatoren versagen in einem linearen Aufwärtstrend normalerweise. Oszillatoren setzen einen normalen zyklischen Rhythmus voraus und arbeiten in linearen Auf- oder Abwärtstrends und in jedem Trend ohne diese zyklische Aktivität schlechter. Deshalb wird die Preisbestätigung abgewartet.
 
 ## Beispiele
 

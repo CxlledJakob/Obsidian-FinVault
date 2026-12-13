@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/09 - Wyckoff-Methode/09 - Wyckoff-Methode|09 - Wyckoff-Methode]]"
 weitere_hauptthemen: []
 unterthema: "Grundkonzepte"
@@ -10,19 +10,29 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Point-and-Figure-Ziel
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Kursziele werden bei Point and Figure mit einem horizontalen Count ermittelt, bei Balkencharts mit einem vertikalen Count.
+- Ein Nachteil ist, dass Kursziele aus unregelmäßigen Formationen verwirrend zu bestimmen sein können.
+- Point-and-Figure-Charts bilden Unterstützung und Widerstand gut ab.
+- Point-and-Figure-Charts ignorieren die Zeit; Zeitintervalle am Fuß der Chart sind nur ein Bezugspunkt und haben keine analytische Bedeutung.
+- Die Aussage, Point-and-Figure-Charts ließen sich nie für Intraday-Intervalle plotten, trifft nicht zu; sie werden auch nicht in festen Zeitintervallen geplottet und zeichnen nicht alle Zeitperioden auf.
+- Steigende Märkte werden mit X gezeichnet, fallende mit O.
+- Ist die Box auf Preisbewegungen von 5 Punkten gesetzt, werden nur Schwankungen größer als 5 geplottet.
+- Für Aktien, die über 20 Dollar handeln, ist die übliche Box 1 Dollar.
+- Beim Plotten sind zwei Entscheidungen nötig: die Boxgröße und ob eine reguläre Point-and-Figure-Formel oder ein Reversal-Chart verwendet wird.
+- Ein Reversal-Chart im Point-and-Figure-Jargon ist eine Plottechnik und nicht dasselbe wie ein Umkehrmuster; das Umkehrmuster ist eine Preisformation aus einer beliebigen Plottechnik, deren Vollendung eine Trendumkehr signalisiert.
+- Je kleiner die Box, desto mehr Preisschwankungen werden erfasst und desto kürzer ist der Zeitraum, der sich vernünftig plotten und untersuchen lässt; die Reversal-Größe wird dadurch nicht größer.
+- Es gibt keine bekannte Technik, die Ausmaß und Dauer einer Preisbewegung in frei gehandelten Märkten verlässlich vorhersagt.
 
 ## Funktionsweise
 

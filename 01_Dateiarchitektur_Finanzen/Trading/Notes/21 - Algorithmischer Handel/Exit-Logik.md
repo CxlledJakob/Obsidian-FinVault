@@ -81,6 +81,7 @@ aktualisiert: 2026-12-13
 - Eine erhebliche Gefahr ist, zu lange zu warten und in eine folgende Katastrophe zu geraten, die die Gewinne der ersten aufhebt.
 - In der Katastrophenbewegung zielt die Reaktion auf ein altes, nicht wirklich relevantes Benchmark-Niveau statt auf das Mittel.
 - Kurzfristige katastrophische Rücknahmen sind gewöhnlich partiell.
+- Fehlt zu einem Kaufsignal ein gegenläufiges Verkaufssystem, ist das System nicht präzise entworfen.
 
 ## Funktionsweise
 

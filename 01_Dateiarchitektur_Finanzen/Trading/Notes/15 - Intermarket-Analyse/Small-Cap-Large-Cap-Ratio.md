@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Small-Cap-Large-Cap-Ratio
@@ -22,6 +22,8 @@ aktualisiert: 2026-11-05
 
 ## Kernaussagen
 
+- Das Verhältnis zwischen Russell 2000 und Russell 1000 misst den Trend der Beziehung zwischen Small-Cap- und Large-Cap-Aktien.
+- Dieses Verhältnis misst nicht Small- gegen Mid-Cap, nicht gute gegen schlechte Aktien und nicht gute gegen schlechte Anleihen.
 
 ## Funktionsweise
 

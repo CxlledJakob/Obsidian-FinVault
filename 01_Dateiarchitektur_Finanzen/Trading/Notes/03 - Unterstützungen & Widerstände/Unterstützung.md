@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Unterstützung
@@ -98,6 +98,27 @@ aktualisiert: 2026-12-01
 - Triple Bottoms haben eine Unterstützungslinie, sind selten und entsprechen dem Three-River-Bottom im Kerzenchart.
 - Die Distanz der Ausbruchsbewegung ist gewöhnlich gleich dem Abstand zwischen dieser Unterstützungslinie und dem Hoch der Spanne.
 - Wird die Unterstützung gebrochen, kann sie das neue Widerstandsniveau werden.
+- Unterstützung ist eine Konzentration von Nachfrage, die einen Rückgang vorübergehend aufhält.
+- Unterstützung entsteht auf dem Weg nach unten, Widerstand auf dem Weg nach oben.
+- Eine Konzentration von Angebot, die eine Rally vorübergehend anhält, ist Widerstand.
+- Technische Merkmale für einen Unterstützungs- oder Widerstandspunkt sind runde Zahlen, emotionale Punkte, bedeutende Trendlinien sowie proportionale Retracement- und Projektionsniveaus.
+- Mäßig overbought Niveaus haben keine große Bedeutung.
+- Die Bedeutung einer Zone kommt aus der Aktivität an dem Punkt und aus der Geschwindigkeit der vorangegangenen Bewegung, außerdem aus der Menge des zuvor gewechselten Assets, dem Ausmaß dieser Bewegung und der Zeit seit dem letzten Kontakt.
+- Die Zahl der Teilnehmer, die dort zuvor ausgestoppt wurden, begründet die Bedeutung nicht.
+- Frühere Hochs und Tiefs sind potenzielle Unterstützungsniveaus; im Kupferbeispiel lag die nächste Unterstützung bei zwei früheren kleineren Tiefs.
+- Aufwärtstrendlinien und steigende gleitende Durchschnitte sind dynamische Unterstützung, wenn der Preis in ihre Nähe fällt.
+- Ein 61,8-Prozent-Retracement kann Unterstützung sein und die Wahrscheinlichkeit einer Rally heben, garantiert sie aber nicht.
+- Eine Trendlinie ist ein dynamischer Bereich von Unterstützung und Widerstand.
+- Nach einer Verletzung wird die Trendlinie verlängert, um künftige Unterstützung oder künftigen Widerstand zu suchen.
+- Kehrt der Preis zur verlängerten Linie zurück, wird aus früherer Unterstützung Widerstand und aus früherem Widerstand Unterstützung.
+- Das Measuring Objective einer Trendlinie ist der maximale Abstand zwischen Preis und Linie; im Beispiel lag der Messpunkt am Bullenmarkt-Gipfel im März 2000.
+- Eine Kurslücke ist ein emotionaler Punkt im Chart. Obere und untere Begrenzung der Lücke werden oft zu späteren Unterstützungs- und Widerstandspunkten.
+- Point-and-Figure-Charts bilden Unterstützung und Widerstand gut ab.
+- Die künftige Ichimoku-Wolke zeigt mögliche Unterstützungs- und Widerstandsbereiche.
+- Eine Fibonacci-Fan-Linie ist eine vernünftige Stelle, eine Umkehr zu erwarten; andere Indikatoren sind zu prüfen, bevor gekauft wird.
+- Wird die Fibonacci-Fan-Linie durchstoßen, sind tiefere Preise zu erwarten, der Preis kann dort aber oversold sein.
+- Die 50-Prozent-Regel ist das bekannteste Prinzip der Proportion.
+- Die meisten Retracements sollten innerhalb der Zwei-Drittel-Regel liegen; ein Rücklauf darüber hinaus, auch von 100 Prozent und mehr, ist allein keine Trendumkehr.
 
 ## Funktionsweise
 

@@ -209,6 +209,10 @@ aktualisiert: 2026-12-13
 - Chartlesen hat sich in der Vergangenheit nicht als verlässliche Methode erwiesen, an der Börse Gewinne zu machen.
 - Die theoretische Grundlage des Chartlesens ruht auf fehlerhafter Logik oder auf bloßer Behauptung.
 - Die Prämisse, das Marktgeschehen spiegele Tun und Haltung der Interessierten, kann durchaus stimmen. Der Schluss, die Aufzeichnung sage deshalb, was als Nächstes geschieht, folgt nicht notwendig. Man kann aus dem Chart viel über die technische Lage eines Titels lernen und doch nicht genug, um ihn mit Gewinn zu handeln.
+- Eine bekannte Handelsregel lautet, immer in Richtung des Trends zu handeln.
+- Kurzfristige Bewegungen gegen den Primärtrend sind oft schwach und erzeugen zahlreiche Whipsaws; auch der kurzfristige Händler braucht deshalb eine Meinung zum Primärtrend.
+- Anleger brauchen die Richtung des langfristigen Trends, um sich für die lange Frist richtig zu positionieren.
+- Perfektion ist an Finanzmärkten, deren Preise von der Psychologie bestimmt werden, nie erreichbar.
 
 ## Funktionsweise
 
@@ -223,6 +227,7 @@ aktualisiert: 2026-12-13
 - Wer den Countertrend short ist, zählt als long den Trend. Die Vorzeichen der Zuordnung werden dafür umgedreht.
 - Eine Trendwende liegt vor, wenn der kurze Durchschnitt negativ zu drehen beginnt und der lange noch positiv ist. Wer dann den Trend long ist, verliert wahrscheinlich.
 - Die zweite Art der Marktanalyse betrachtet wirtschaftliche Faktoren, etwa die allgemeine und die besondere Geschäftslage, die Geldzinsen und die politischen Aussichten. Das Verhalten des Marktes ist dabei nur eines von vielen Elementen. Viel heutige Marktanalyse mischt beides: das Marktgeschehen überwiegt, die allgemeinen Wirtschaftszeichen bleiben nachgeordnet, aber bedeutsam. Beim Deuten der technischen Zeichen und beim Abgleich mit äußeren Faktoren bleibt erheblicher Raum für persönliches Urteil.
+- Continuation-Gaps entstehen während eines Trends.
 
 ## Voraussetzungen
 
@@ -265,6 +270,7 @@ aktualisiert: 2026-12-13
 - Wer mit dem Trend handelt und short Straddles ist, passt bei jeder Gelegenheit an. Um delta-neutral zu bleiben, kauft er Basiskontrakte, wenn der Markt steigt, und verkauft sie, wenn er fällt.
 - Negatives Gamma wird immer mit dem Trend des Basiswerts angepasst, positives Gamma immer gegen den Trend. Mit dem Trend passen positives Gamma und seltene Anpassung oder negatives Gamma und häufige Anpassung. Gegen den Trend passen negatives Gamma und seltene Anpassung oder positives Gamma und häufige Anpassung.
 - Der rein theoretische Händler muss diese Wahl nicht treffen, weil es für ihn keinen Trend gibt. Für viele andere sind die Gewohnheiten, mit oder gegen den Trend zu handeln, schwer abzulegen.
+- Der vorherrschende Trend gilt als intakt, bis das Gewicht der Evidenz das Gegenteil beweist. Der wahrscheinliche Ausbruch wird in Richtung dieses Trends erwartet.
 
 ## Risiken und Grenzen
 

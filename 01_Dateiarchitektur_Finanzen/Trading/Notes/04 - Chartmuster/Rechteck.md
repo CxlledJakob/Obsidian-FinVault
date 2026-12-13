@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/04 - Chartmuster/04 - Chartmuster|04 - Chartmuster]]"
 weitere_hauptthemen: []
 unterthema: "Fortsetzungsmuster"
@@ -10,13 +10,11 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Rechteck
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
@@ -26,6 +24,7 @@ aktualisiert: 2026-10-26
 
 ## Funktionsweise
 
+- Auf einer Verhältnisskala steht jeder vertikale Abstand für dieselbe proportionale Bewegung. Was eine Strecke bedeutet, hängt von der Skalierung ab und kann eine Verdopplung, eine Bewegung von 10 Prozent oder eine von 25 Prozent sein.
 
 ## Voraussetzungen
 
@@ -35,6 +34,10 @@ aktualisiert: 2026-10-26
 
 ## Regeln und Kriterien
 
+- Das Messziel eines Rechtecks kommt aus der Tiefe des Musters, nicht aus seiner sonstigen Größe.
+- Ein Konsolidierungsrechteck und ein Umkehrrechteck mit gleicher Tiefe haben dasselbe Messziel, wenn beide auf einer Verhältnisskala gezeichnet sind.
+- Bei gleicher Tiefe bekommt das Rechteck mit der längeren Bildungsdauer kein größeres Kursziel.
+- Die längere Bildung macht das Ergebnis bedeutsamer, weil der Kampf zwischen Käufern und Verkäufern größer ist. Die Tiefe misst das Ausmaß der psychologischen Schwankung.
 
 ## Risiken und Grenzen
 
