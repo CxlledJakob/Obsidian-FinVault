@@ -323,6 +323,7 @@ aktualisiert: 2026-11-29
 - Elliott Wave Principle_ Key to Market Behavior.pdf, S. 77–96 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-005-p077-p096|S. 77–96]]
 - Elliott Wave Principle_ Key to Market Behavior.pdf, S. 134–138 → [[Trading/Pilot/blocks/elliott-wave-principle/elliott-wave-principle-block-008-p134-p138|S. 134–138]]
 - Study Guide for Technical Analysis Explained Fifth Edition -- Martin J_ Pring -- 5th ed, New York, ©2014 -- McGraw-Hill School Education Group -- isbn13 9780071823982 -- b05f5d7865ff0ca759da617ae4868f89 -- Anna’s Ar.pdf, S. 20–39 → [[Trading/Pilot/blocks/study-guide-for-technical-analysis-explained-fifth-edition-martin-j/study-guide-for-technical-analysis-explained-fifth-edition-martin-j-block-002-p020-p039|S. 20–39]]
+- The Daily Trading Coach_ 101 Lessons for Becoming Your Own -- Brett N_ Steenbarger -- Wiley Trading Series, 1_, Auflage, New York, NY, 2009 -- John -- isbn13 9780470398562 -- f9a2f175961ef21a1a312fda9ac0f3fc -- Anna.pdf, S. 234–246 → [[Trading/Pilot/blocks/the-daily-trading-coach/the-daily-trading-coach-block-016-p234-p246|S. 234–246]]
 
 ## Verwandte Themen
 
