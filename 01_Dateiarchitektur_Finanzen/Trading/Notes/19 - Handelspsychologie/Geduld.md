@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Geduld
@@ -153,12 +153,37 @@ aktualisiert: 2026-12-01
 - Die dritte Phase, zwischen der Finalisierung des Plans und dem Austritt, dauert gewöhnlich drei Monate bis ein Jahr, sofern der Plan nicht angefochten wird, von einer oder mehreren Gläubigerklassen abgelehnt wird oder an einer nicht erfüllten Schlüsselbedingung scheitert.
 - Die Rendite hängt stark vom Timing und damit von der Dauer des Verfahrens ab.
 - Portfoliomanagement geht endlos weiter, auch wenn einzelne Anlagen einen Anfang und ein Ende haben; es gibt keinen aufgestauten Vorrat kommender Renditen.
+- Value Investing verlangt nach Klarman, langfristige Anlageergebnisse zu verfolgen.
+- Eine Orientierung darauf, am Aktienmarkt schnell Geld zu verdienen, ist Spekulation statt Investition und hofft auf steigende Kurse unabhängig von der Bewertung.
+- Geduld, Disziplin und Risikoaversion sind nach Klarman die wesentlichen Eigenschaften des Value-Investors und könnten genetisch bestimmt sein.
+- Eine Value-Strategie nützt dem ungeduldigen Anleger wenig, weil sie gewöhnlich Zeit braucht, bis sie sich auszahlt.
+- Fast alle Geldmanager stehen unter Leistungsdruck mit einem Horizont, der manchmal nur ein Kalenderquartal, ein Monat oder weniger ist.
+- Das allgegenwärtige Börsenfernsehen verschärft die kurzfristige Orientierung und setzt Graham und Dodds geduldigem, hochselektivem Ansatz die Ansicht entgegen, man müsse zu allem eine Meinung haben.
+- Durch Risikokontrolle, gründliche Fundamentalanalyse, strenge Disziplin und endlose Geduld erwarten Value-Investoren gute Ergebnisse bei begrenzter Abwärtsseite: nicht schnell reich werden, das Vorhandene behalten und wahrscheinlich langsam reich werden.
+- Solange sie nicht in falsche Sicherheit geraten, den langfristigen Horizont halten und die Durchhaltekraft sichern, können Verwerfungen durch Fed-Eingriffe oder deren Vorwegnahme eine Gelegenheit sein.
+- Die besondere Gefahr ist, dass wegen dieser Verzögerung neue bestimmende Faktoren eintreten, bevor der Marktpreis sich dem gefundenen Wert anpasst. Bis der Preis den Wert endlich abbildet, kann dieser Wert sich erheblich geändert haben, und die Tatsachen und die Begründung der Entscheidung gelten nicht mehr.
+- Die Methode, unter dem Normalwert zu kaufen und darüber zu verkaufen, verlangt erheblichen menschlichen Mut: man kauft und verkauft, wenn die herrschende Psychologie das Gegenteil nahelegt, sieht die Aktien nach dem Kauf weiter fallen und nach dem Verkauf weiter steigen und bleibt oft lange außerhalb des Marktes, zum Beispiel 1927 bis 1930, während die meisten sich lebhaft für Aktien interessieren.
+- Trotz dieser Nachteile, die Graham nicht verkleinert, hat die Methode für die, die temperamentsmäßig dafür geeignet sind, viel für sich.
+- Käufe auf künftiges Wachstum verdienen den Namen Anlage nur, wenn die zukunftsbestimmenden Elemente mit wirklicher Sorgfalt und gesunder Skepsis geprüft werden, statt über eine bequeme Verallgemeinerung schnell akzeptiert zu werden.
+- Graham und Dodd: es braucht Charakterstärke, entgegengesetzt zur Menge zu denken und zu handeln, und Geduld, auf Gelegenheiten zu warten, die Jahre auseinanderliegen können.
+- Sorgfältige Recherche braucht Zeit und ergibt selten einen klaren Fall für eine große Position; es ist ermüdend, Firma um Firma zu prüfen und zu finden, dass die meisten weder wirklich besonders noch stark unterbewertet sind.
+- Ebenso ermüdend ist es, Anteile an einer guten Firma über eine lange Zeit zu halten; selbst wenn die Anlage gut läuft, fühlt es sich die meiste Zeit an, als trete die Aktie Wasser oder falle sogar.
+- Greenberg findet selten eine Aktie, die den Kriterien genügt; findet er eine, baut er eine große Position, nie unter 5 Prozent des Vermögens und oft bis zu 25 Prozent.
+- Viele, die nach einem Zusammenbruch verkaufen, sind so erschüttert, dass sie sich fürchten, wieder zu kaufen, bis eine Erholung längst da ist.
+- Der fortlaufend notierte Kurs, 6,5 Stunden am Tag an 5 Tagen die Woche über 52 Wochen, verführt zum Wechsel von einer Aktie zur anderen.
+- Der Markt kann die wenigen sorgfältig ausgewählten Aktien tage- und manchmal monatelang völlig ignorieren.
+- Die Information des Analysten kann ihre Relevanz verloren haben, bis er sie besitzt, und jedenfalls bis der Markt endlich bereit ist, auf sie zu reagieren.
+- Das Babson-Schema hätte im Zyklus 1921 bis 1933 den vollständigen Verzicht auf den Markt während des Booms 1927 bis 1929 verlangt und nach dem Rückkauf 1931 einen schweren Wertrückgang gebracht. Ein solches Programm stellt zu schwere Anforderungen an die menschliche Standhaftigkeit.
+- Der Volleigentümer kann es sich leisten, zu früh zu kaufen und zu früh zu verkaufen. Er muss sogar erwarten, beides zu tun und zu sehen, dass der Markt nach dem Kauf weiter fällt und nach dem Verkauf weiter steigt.
+- Ein wesentliches Merkmal der Wertpapieranalyse, wie Graham und Dodd sie verstehen, ist, dass der Zeitfaktor eine untergeordnete Erwägung ist. Vor dem Versuch, den richtigen Kaufzeitpunkt zu genau zu treffen, ist zu warnen. Das Wort ungefähr soll einen Spielraum von mehreren Monaten und manchmal noch länger lassen, wenn der rechte Zeitpunkt des Einstiegs beurteilt wird.
+- Der Marginhändler ist auf unmittelbare Ergebnisse angewiesen, schwimmt mit der Flut und hofft, den Wendepunkt genau zu treffen und den Schlag im Augenblick davor umzukehren. Darin hat er selten Erfolg. Seine typische Erfahrung ist vorübergehender Erfolg, der in völligem Desaster endet.
 
 ## Funktionsweise
 
 
 ## Voraussetzungen
 
+- Die erfolgreichsten Value-Investoren verbinden detaillierte Geschäftsrecherche und Bewertung mit endloser Disziplin und Geduld, einer durchdachten Sensitivitätsanalyse, intellektueller Ehrlichkeit und Jahren analytischer und Anlageerfahrung.
 
 ## Anwendung im Trading
 
@@ -208,6 +233,18 @@ aktualisiert: 2026-12-01
 - Die größte Herausforderung für Value-Anleger ist, die nötige Disziplin zu halten. Es kann ein sehr einsames Unterfangen sein. Über lange Überbewertung kann die Performance schlecht, sogar entsetzlich sein, verglichen mit anderen Anlegern oder dem Markt. Langfristig funktioniert der Ansatz so erfolgreich, dass wenige, wenn überhaupt welche, seiner Vertreter ihn je aufgeben.
 - Anleger, die Verlust vermeiden wollen, müssen bereit sein, wenn nötig auf kurzfristige Rendite zu verzichten, als Versicherungsprämie gegen unerwartete Widrigkeit.
 - Die meisten Institutionen fühlen sich gezwungen, jederzeit voll investiert zu sein. Sie handeln, als riefe ein Schiedsrichter Balls und Strikes aus, überwiegend Strikes, und zwänge sie, nach fast jedem Wurf zu schlagen und Selektivität gegen Häufigkeit aufzugeben.
+- Wer der Spekulation widerstehen und manchmal die Hände stillhalten kann, hat nach Klarman vielleicht eine Veranlagung zum Value Investing.
+- Buffett schreibt, die Idee, Dollarscheine für 40 Cent zu kaufen, greife sofort oder gar nicht, wie eine Impfung; jahrelanges Reden und das Vorlegen von Aufzeichnungen änderten daran nichts.
+- Sind Schnäppchen knapp, müssen die Standards gehalten werden; sie zu senken ist eine schiefe Bahn ins Desaster, und neue Gelegenheiten entstehen, auch wenn Zeitpunkt und Ort unbekannt sind.
+- Value-Investoren kaufen gefundene Schnäppchen unabhängig von Niveau und jüngster Richtung von Markt oder Wirtschaft und weichen nur ohne Schnäppchen auf Cash aus.
+- Der Anleger war traditionell der Mensch mit Geduld und dem Mut seiner Überzeugung, der kaufte, wenn der gehetzte oder entmutigte Spekulant verkaufte.
+- Der verbreitetste Timinggrundsatz, erst zu kaufen, wenn ein Aufschwung sich eindeutig angekündigt hat, widerspricht dem Wesen der Anlage.
+- Hält der Anleger zurück, bis der Markt selbst ihn ermutigt, unterscheidet er sich nicht vom Spekulanten und verdient kein besseres Schicksal.
+- Repräsentative Stammaktien soll er in Zeiten gedrückter Konjunktur und gedrückter Märkte kaufen, weil er sie sonst kaum zu Preisen bekommt, die er später nicht bereut.
+- Der Analyst schützt sich, indem er vorzugsweise Lagen behandelt, die nicht plötzlichem Wandel unterliegen, indem er Papiere bevorzugt, deren öffentliches Interesse rege genug ist, um eine ziemlich rasche Antwort auf die von ihm zuerst erkannten Wertelemente zu versprechen, und indem er sein Vorgehen der Finanzlage anpasst: mehr Gewicht auf unterbewertete Papiere, wenn Geschäft und Markt ziemlich im Gleichmaß liegen, und größere Vorsicht in Zeiten abnormer Anspannung und Unsicherheit.
+- Die klassische Formel, den Aktienmarkt zu schlagen, verlangt Charakterstärke, entgegengesetzt zur Menge zu denken und zu handeln, und Geduld, auf Gelegenheiten zu warten, die Jahre auseinanderliegen können.
+- Der Kauf repräsentativer Stammaktien, wenn das Marktniveau nach objektiven langfristigen Maßstäben klar niedrig ist, verlangt Geduld und Mut und ist nicht frei von der Möglichkeit einer groben Fehlrechnung. Über eine lange Frist sollte diese Politik gute Ergebnisse zeigen.
+- Wirklich ausreichende Sicherheit zusammen mit einem aussichtsreichen Wandelrecht oder einem ähnlichen Recht ist selten, aber keineswegs unbekannt. Sorgfältige Auswahl in diesem Feld sollte gute Ergebnisse bringen, sofern der Anleger die Geduld und die Ausdauer hat, die Gelegenheiten zu finden.
 
 ## Risiken und Grenzen
 
@@ -218,6 +255,9 @@ aktualisiert: 2026-12-01
 - Händler kaufen und verkaufen täglich dreißigjährige US-Treasuries im Wert von Milliarden Dollar. Selbst langfristige Anleger halten sie selten bis zur Fälligkeit. Professionelle Händler und sogenannte Anleger schätzen sie wegen der Liquidität und spekulieren damit auf kurzfristige Zinsbewegungen, ohne je daran zu denken, sie bis zur Fälligkeit zu halten.
 - Wer langfristige Papiere kauft, um sie schnell weiterzuverkaufen statt zu halten, ist ein Spekulant.
 - Kaufen und langfristig Halten, das die Papiere jahrelang in den sprichwörtlichen Tresor legt, mag früher Sinn gehabt haben, erscheint aber verfehlt, weil die Märkte fortlaufend Gelegenheiten erzeugen und wer den Kontakt zum Markt verliert, Kauf- und Verkaufsgelegenheiten verpasst.
+- Die Soundbite-Kultur verstärkt den Eindruck, Investieren sei leicht statt streng und mühsam.
+- Tägliche Kommentatoren frohlocken bei Rallyes und Rekorden und beklagen Rücksetzer, sodass aufwärts als die einzige vernünftige Richtung und Verkaufen oder Abseitsstehen als fast unpatriotisch erscheint.
+- Im langen Marktzyklus 1921 bis 1933 hätte ein Anleger Ende 1925 verkaufen, 1926 bis 1930 draußen bleiben und 1931 wieder kaufen können. Der erste Schritt erschien später als Fehlurteil, der letzte hatte höchst beunruhigende Folgen. Der richtige Zeitpunkt bleibt auch in kleineren Zyklen zweifelhaft.
 
 ## Beispiele
 
@@ -225,6 +265,7 @@ aktualisiert: 2026-12-01
 - Wenige Anleger hatten die Ausdauer, die Anteile des City Investing Liquidating Trust über eine voraussichtlich mehrjährige Liquidation zu halten.
 - Käufer der Trust-Anteile zum Startpreis von etwa 3 Dollar im September 1985 erhielten bis 1991 Ausschüttungen von zusammen etwa 9 Dollar je Anteil, also das Dreifache, einen Großteil davon in den frühen Jahren.
 - Die Participation Certificates der Missouri-Kansas-Texas Railroad von 1958 handelten jahrelang im illiquiden Pink-Sheet-Markt zu sehr niedrigen Preisen, teils aus Vernachlässigung; nach der Fusion in die Missouri Pacific 1985 zielte ein Übernahmeangebot auf ein Mehrfaches des zuvor in jenem Jahr geltenden Marktpreises.
+- Graham brauchte zwanzig Jahre, einen vollen Zyklus vom Bullenmarkt der 1920er durch die frühen 1930er, um seine Anlagephilosophie zu einer Disziplin von der Strenge euklidischer Sätze zu schärfen.
 
 ## Unterschiedliche Quellenpositionen
 

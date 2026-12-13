@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Out-of-Sample-Test
@@ -178,6 +178,8 @@ aktualisiert: 2026-12-11
 - Diese historische Prüfung kann durch spätere Erfahrung aktualisiert werden.
 - Altmans ursprüngliche Analyse fand so einen Z-Score von 2,675 als Cutoff mit der geringsten Gesamtfehlerzahl. Bei Ohlsons Logit lag der entsprechende Cutoff bei einer Wahrscheinlichkeit von 0,038.
 - Dieses einfache Kriterium setzt voraus, dass Fehler vom Typ I und Typ II gleich teuer sind. Sind sie es nicht, werden die Fehler nach ihren Kosten gewichtet. Viele halten den Fehler vom Typ I für teurer.
+- Paper Trading ist ein echter Out-of-Sample-Test. Läuft es einen Monat oder länger, kann es Data-Snooping-Bias sichtbar machen.
+- Die Aufmerksamkeit für die Paper-Performance sinkt mit der Zeit, weil echte Programme Vorrang haben. Vernachlässigung und Bedienfehler verschlechtern das Ergebnis, sodass der Bias gewöhnlich erst beim Handel mit wenig echtem Kapital erkannt wird.
 
 ## Funktionsweise
 
@@ -200,6 +202,10 @@ aktualisiert: 2026-12-11
 - Im Sonnenfleckenproblem werden die jüngsten 250 Monate der Aktivität zensiert, ungefähr die letzten zwei Zyklen. Die davor genutzten Daten nennt der Text In-Sample-Daten.
 - Mit diesen In-Sample-Daten sollen Zeitpunkt und Intensität der Sonnenfleckenaktivität bis zur Gegenwart prognostiziert werden. Das sind die Out-of-Sample-Daten von vor 250 Monaten bis heute.
 - Die Vorhersage ist auf den nächsten Monat einzuengen.
+- Die Historie wird in zwei Teile geteilt. Der jüngere Teil wird für den Out-of-Sample-Test zurückgehalten. Parameter und qualitative Entscheidungen werden auf dem älteren Teil, dem Trainingsset, optimiert. Das fertige Modell wird auf dem jüngeren Teil, dem Testset, geprüft.
+- Die beiden Teile sollen ungefähr gleich groß sein. Reichen die Trainingsdaten nicht, soll das Testset mindestens ein Drittel so groß sein wie das Trainingsset. Die Mindestgröße des Trainingssets folgt aus der Faustregel, 252 Datenpunkte je freiem Parameter.
+- Eine strengere und rechenintensivere Form optimiert die Parameter gleitend. Sie passen sich fortlaufend an, und der Data-Snooping-Bias bezüglich der Parameter entfällt.
+- Paper Trading, das Modell auf tatsächlich ungesehenen Daten, ist der ultimative Out-of-Sample-Test und der verlässlichste Weg außer dem echten Handel. Es deckt oft Look-ahead-Fehler und operative Fragen auf. Die Ausführung steht in Kapitel 5.
 
 ## Voraussetzungen
 
@@ -227,6 +233,11 @@ aktualisiert: 2026-12-11
 - Sind die Out-of-Sample-Ergebnisse zufriedenstellend, ist die Strategie robust und kann mit größerem Vertrauen gehandelt werden.
 - Der Vergleich der Prognose mit den tatsächlichen Daten soll MAE, RMSE und MAPE der Vorhersagen liefern.
 - Prognosen ausgewählter SCI-Kennzahlen vom 31. Dezember 2013 bis zum 31. Dezember 2018, darunter auch der Aktienkurs, dürfen an Abschlussdaten geprüft werden, die später verfügbar geworden sind.
+- Idealerweise ist der optimale Satz des ersten Abschnitts auch im zweiten optimal. Das ist selten. Die Performance auf dem zweiten Teil soll wenigstens vernünftig sein. Sonst steckt Data-Snooping-Bias im Modell, und ein Gegenmittel ist, es zu vereinfachen und Parameter zu streichen.
+- Bedingungen werden gestrichen, solange das Testset nicht wesentlich schlechter wird, auch wenn das Training leidet. Bedingungen oder Parameter dürfen nicht hinzugefügt und Werte nicht so geändert werden, dass das Testset besser wird. Dann wäre das Testset als Trainingsset benutzt, und der Bias kann zurückkehren.
+- Kleine Variationen der verbliebenen Parameter und Bedingungen dürfen die Out-of-Sample-Performance nicht drastisch ändern. Danach kann das Kapital über verschiedene Parameterwerte verteilt werden.
+- Jede Änderung, die das Training verbessert, muss auch das Testset verbessern.
+- Wird eine veröffentlichte Strategie nur nachgerechnet und werden ihre Parameter auf der Spanne zwischen Veröffentlichung und eigenem Test nicht optimiert, ist diese Spanne ein echtes Out-of-Sample und so gut wie Paper Trading.
 
 ## Risiken und Grenzen
 
@@ -263,6 +274,8 @@ aktualisiert: 2026-12-11
 - Die 2×2-Tabelle des 8–4–1-Netzes über 24 Monate lautet 12 und 2 in der Zeile prognostiziertes Aufwärts sowie 8 und 2 in der Zeile prognostiziertes Abwärts; χ² = 0,137 mit p = 0,71.
 - Das Netz trifft Aufwärtsbewegungen gut und Abwärtsbewegungen schlecht und schlägt einen Random Walk mit gleichen Wahrscheinlichkeiten für Auf und Ab nicht signifikant.
 - Ab dem Ursprung 1968.II liegt der relative Fünf-Schritt-MSE des TAR-Modells der Arbeitslosenquote im Gesamtvergleich bei 1,03 und der des Markov-Switching-Modells bei 1,61, der MSE des linearen Benchmarks bei 1,54.
+- Im GLD-GDX-Beispiel sind die ersten 252 gemeinsamen Tage das Trainingsset, der Rest das Testset. Hedge Ratio, Mittel und Standardabweichung des Spreads kommen nur aus dem Training. Mit Einstieg bei 2 und Ausstieg bei 1 Standardabweichung liegt die Sharpe Ratio bei etwa 2,3 im Training und etwa 1,5 im Test.
+- Einstieg bei 1 und Ausstieg bei 0,5 Standardabweichungen heben sie auf etwa 2,9 und etwa 2,1. Oft senkt eine Optimierung auf dem Training das Testset. Dann wird ein Satz mit guter Performance auf beiden Mengen gewählt, nicht unbedingt der beste auf dem Training.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Standardabweichung
@@ -343,6 +343,12 @@ aktualisiert: 2026-12-11
 - Die Herleitung nutzt, dass der Portfolioverlust einer elliptischen, um null zentrierten Familie nach positiver Homogenität gleich der Wurzel aus λ'Σλ mal dem Risikomaß der ersten sphärischen Komponente ist. Die Ableitung nach den Gewichten ist dann Σλ geteilt durch diese Wurzel, mal demselben Risikomaß.
 - Der asymptotische Standardfehler se(θ̂j) ist eine Schätzung der asymptotischen Standardabweichung der Komponente θ̂j des Maximum-Likelihood-Schätzers.
 - se(θ̂j) ist die Quadratwurzel des j-ten Diagonalelements von n⁻¹ I(θ̂)⁻¹, gebildet mit der erwarteten Fisher-Information, oder die Quadratwurzel des j-ten Diagonalelements von n⁻¹ Ī(θ̂)⁻¹, gebildet mit der beobachteten Information.
+- Die Kelly-Näherung unterstellt für jede Strategie i eine feste Standardabweichung si neben einem festen Mittel mi. Die Renditen sind Überschussrenditen nach Finanzierungskosten.
+- In der Wachstumsrate g(f) = r + f m − s hoch 2 mal f hoch 2 / 2 geht die Standardabweichung quadratisch in den Hebel ein und senkt das Wachstum.
+- Beim geometrischen Random Walk mit Einperiodenmittel null ist die zusammengesetzte Rate g = − s hoch 2 / 2. Die Streuung allein macht die langfristige Rate negativ.
+- si wird zusammen mit dem nachlaufenden Mittel periodisch neu geschätzt und in Kelly eingesetzt. Bei Haltedauern von etwa einem Tag ist die Faustregel ein Lookback von sechs Monaten.
+- Bei gleicher durchschnittlicher Rendite ist das Portfolio mit dem kleineren Risiko oder der kleineren Standardabweichung vorzuziehen, weil das Kelly-Wachstum proportional zum Quadrat der Sharpe Ratio ist und nicht zur Durchschnittsrendite.
+- Ein Portfolio aus Niedrig-Beta-Aktien hat nach empirischen Studien im Allgemeinen geringeres Risiko und damit eine höhere Sharpe Ratio.
 
 ## Funktionsweise
 
@@ -399,6 +405,8 @@ aktualisiert: 2026-12-11
 - Das Verhältnis der Standardabweichungen λ = (σ22/σ11)^{1/2} lässt sich robust durch gestutzte Stichprobenstandardabweichungen schätzen: aus jeder der beiden univariaten Reihen wird dieselbe Zahl von Ausreißern entfernt, und die Standardabweichung wird aus den übrigen Beobachtungen berechnet.
 - Zusammen mit einer per Kendall-Tau geschätzten Korrelation ρ entsteht daraus eine robuste Dispersionsmatrix mit Einträgen 1 und λ² auf der Diagonale und λρ außerhalb.
 - Die Wald-Statistik teilt die Differenz θ̂j − θj durch diesen Standardfehler; für hinreichend großes n ist der Quotient näherungsweise N(0, 1).
+- Unter der Annahme seriell unkorrelierter Monatsrenditen, nach Sharpe 1994, ist die jährliche Standardabweichung der Renditen das Wurzel-12-Fache der monatlichen Standardabweichung.
+- Mit dieser jährlichen Standardabweichung wird die annualisierte Sharpe Ratio zum Wurzel-12-Fachen der monatlichen Sharpe Ratio.
 
 ## Voraussetzungen
 
@@ -432,6 +440,9 @@ aktualisiert: 2026-12-11
 - Hansen Natural hat eine Standardabweichung von 62,45 Prozent, fast das Doppelte des Sektors, und ein PEG von 0,57. Das höhere Risiko kann neben dem höheren Wachstum von 17 Prozent ein niedrigeres PEG erklären. Die Regression prognostiziert für diese Standardabweichung und dieses Wachstum ein PEG von 1,01.
 - Eine Spanne von n Standardabweichungen um den Forwardpreis F nach der Zeit t in Jahren reicht von F mal e hoch (−nσ√t) bis F mal e hoch (nσ√t).
 - Die Zahl der Standardabweichungen bis zum Ausübungspreis X ist ln(X/F) geteilt durch σ√t.
+- Mittel und Standardabweichung des GLD-GDX-Spreads werden nur auf dem Trainingsset geschätzt. Der Z-Score ist der Spread minus dieses Mittel, geteilt durch diese Standardabweichung.
+- Gekauft wird bei einem Z-Score von −2 oder darunter, geshortet bei +2 oder darüber, geschlossen bei einem Betrag von höchstens 1. Die Alternative mit 1 und 0,5 Standardabweichungen hebt die Sharpe Ratio im Training von etwa 2,3 auf etwa 2,9 und im Test von etwa 1,5 auf etwa 2,1.
+- Die annualisierte Sharpe Ratio ist die Wurzel aus 252 mal das Mittel der Tages-P&L, geteilt durch die Standardabweichung der Tages-P&L.
 
 ## Regeln und Kriterien
 
@@ -451,6 +462,7 @@ aktualisiert: 2026-12-11
 - Sind die Renditen normalverteilt, liegen etwa 68 Prozent innerhalb einer Standardabweichung um die mittlere Rendite, etwa 95 Prozent innerhalb von zwei und etwa 99,7 Prozent innerhalb von drei. Genauer sind es 68,2689 Prozent, 95,4499 Prozent und 99,7300 Prozent.
 - Sind die Risikofaktoränderungen iid Nd(0, Σ), ist der linearisierte h-Perioden-Verlust normal mit Varianz h b′t Σ bt. Die Standardabweichung skaliert mit der Wurzel aus h, und mit σ² = b′t Σ bt gilt ES^{(h)}_α = √h σ φ(Φ^{−1}(α)) / (1 − α).
 - Im Aktienbeispiel wird eine Jahresvolatilität von 20 Prozent in die Tagesstandardabweichung σ = 0,2/√250 übersetzt. Dieselbe Standardabweichung erhält die Vergleichs-t-Verteilung mit 4 Freiheitsgraden.
+- Bei der Datenprüfung gelten Tagesrenditen, die etwa 4 Standardabweichungen vom Mittel entfernt liegen, als auffällig. Sie sollen zu einer Nachricht oder einem ebenfalls extremen Indextag gehören. Sonst sind die Daten verdächtig.
 
 ## Risiken und Grenzen
 
@@ -613,6 +625,8 @@ aktualisiert: 2026-12-11
 - Hochwertige Versorgeranleihen mit Mittel 8 Prozent und Standardabweichung 1 Prozent: Die Wahrscheinlichkeit, nicht unter 7 Prozent zu liegen, ist 0,84, weil 7 Prozent genau eine Standardabweichung unter dem Mittel liegt und die Unterschreitungswahrscheinlichkeit etwa 0,16 beträgt.
 - Bei CAT beträgt die Stichprobenstandardabweichung der Tagesrendite 2,212 Prozent bei 20 Tagen. Der Standardfehler ist 0,02212/√20 = 0,00507. Über ein Handelsjahr mit ν = 251 nennt der Text einen Standardfehler von 0,0014 gegenüber 5,07 Basispunkten.
 - Im Zwei-Aktien-Beispiel sind die Standardabweichungen 3.000 und 500 Dollar, die Wurzeln aus den Varianzen 9.000.000 und 250.000.
+- SPY hat eine annualisierte Standardabweichung von 16,91 Prozent. Daraus und aus 7,231 Prozent Überschussrendite folgt der Kelly-Hebel 2,528.
+- In der annualisierten Kovarianz von OIH, RKH und RTH sind die Standardabweichungen die Wurzeln der Diagonale 0,1109, 0,0372 und 0,0420.
 
 ## Unterschiedliche Quellenpositionen
 

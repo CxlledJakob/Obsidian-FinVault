@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Sharpe Ratio
@@ -25,6 +25,8 @@ aktualisiert: 2026-12-11
 - Die Sharpe Ratio ist die Überschussrendite geteilt durch die Standardabweichung dieser Rendite, also die Belohnung je Risikoeinheit: (Rendite minus risikofreie Rendite) geteilt durch die Standardabweichung der Rendite.
 - Den Tausch von Rendite und Volatilität drückt die Sharpe Ratio aus, die William Sharpe 1966 vorschlug: durchschnittliche Rendite geteilt durch die Standardabweichung der Renditen. Je größer die Ratio, desto günstiger der Tausch von Risiko, gemessen als Volatilität, und Ertrag.
 - Bacon nennt die Sharpe Ratio Reward to Variability, die Belohnung im Verhältnis zur Variabilität.
+- Die Sharpe Ratio ist der Sonderfall der Information Ratio für dollarneutrale Strategien, mit dem risikofreien Satz als Benchmark.
+- Die meisten Trader nutzen die Sharpe Ratio auch bei direktionalen Strategien, weil der risikofreie Satz festliegt und der Vergleich leichter fällt als bei Information Ratios mit jeweils eigenem Marktindex.
 
 ## Kernaussagen
 
@@ -164,6 +166,31 @@ aktualisiert: 2026-12-11
 - Die physische Ausfallwahrscheinlichkeit über [0, T] ist Φ von (ln F − ln V0 − (μ − ½σ²)T) geteilt durch σ√T; die risikoneutrale ersetzt die Drift μ durch den ausfallfreien Kurzfristzins r.
 - Daraus folgt die Übergangsformel q̄ = Φ(Φ hoch −1 von p̄ plus (μ − r)/σ mal √T).
 - Beim Übergang vom physischen zum risikoneutralen Maß wird in Firmenwertmodellen wie dem Merton-Modell die Drift des Asset-Wert-Prozesses von einem beliebigen μ auf den ausfallfreien Kurzfristzins r geändert.
+- Eine höhere Sharpe Ratio erlaubt höheren Hebel; am Ende zählt die gehebelte Rendite, nicht die nominale Rendite.
+- Die Ansicht, eine höhere nominale Rendite sei einer hohen Sharpe Ratio vorzuziehen, ist falsch.
+- Maximales langfristiges Wachstum liefert die Strategie mit der maximalen Sharpe Ratio, sofern genug Hebel zugänglich ist.
+- Dafür ist eine sehr kurze Haltedauer mit kleiner Jahresrendite und sehr hoher Sharpe Ratio einer langen Haltedauer mit hoher Jahresrendite und niedrigerer Sharpe Ratio vorzuziehen; Schranken sind Steuern und die Margin-Aufnahme.
+- Sharpe Ratio und Drawdown sind hier die zwei wichtigsten Vergleichsmaße. Sie vermeiden die meisten Probleme der Rendite, die vom Nenner abhängen: eine oder beide Kapitalseiten, Kontokapital oder Marktwert, und bei täglich wechselndem Kapital ein gleitender Durchschnitt oder der Wert am Tages- oder Monatsende.
+- Bei optimalem Kelly-Hebel ist die maximale zusammengesetzte Wachstumsrate g = r + S hoch 2 / 2. S ist die Sharpe Ratio des Portfolios. Ein höheres S hebt das maximale Wachstum des Eigenkapitals, sofern dieser Hebel genutzt wird.
+- Für ein Portfolio aus mehreren Strategien ist S die Wurzel aus F* transponiert C F*, und g(F*) = r + F* transponiert C F* / 2.
+- Die Sharpe Ratio hängt von der Zeitskala ab. Der Kelly-Hebel f ist von der Zeitskala unabhängig, sodass Annualisieren von Rendite und Standardabweichung f nicht ändert.
+- Ist eine hohe Sharpe Ratio das Ziel, und das soll sie nach Kapitel 6 sein, dann soll man mit hoher Frequenz handeln statt Aktien über Nacht zu halten.
+- Nach dem Gesetz der großen Zahlen ist die prozentuale Abweichung von der mittleren Rendite umso kleiner, je mehr Wetten man platziert. Im Hochfrequenzhandel sind Hunderte, wenn nicht Tausende Wetten an einem Tag möglich.
+- Ist die Strategie tragfähig und hat sie eine positive mittlere Rendite, ist die Abweichung von Tag zu Tag von dieser Rendite dann minimal.
+- Mit dieser hohen Sharpe Ratio lässt sich der Hebel viel höher setzen als bei längerfristigen Strategien, und die Eigenkapitalrendite steigt oft auf extreme Niveaus.
+- Das Gesetz der großen Zahlen erklärt nicht, warum eine bestimmte Hochfrequenzstrategie überhaupt eine positive mittlere Rendite hat. So viele solcher Strategien wie Fondsmanager gibt es, mean-reverting und trendfolgend, Paarhandel und direktional.
+- Der Backtest der Jahr-für-Jahr-Saisonstrategie gibt eine Sharpe Ratio von minus 0,1055 bei einer durchschnittlichen Jahresrendite von minus 0,9167 aus.
+- Bei Kelly-Hebel ist die langfristige zusammengesetzte Wachstumsrate proportional zum Quadrat der Sharpe Ratio und nicht zur durchschnittlichen Rendite.
+- Bei gleicher Durchschnittsrendite ist das Portfolio mit kleinerem Risiko vorzuziehen. Niedrig-Beta-Portfolios haben empirisch im Allgemeinen geringeres Risiko und damit eine höhere Sharpe Ratio.
+- Hochfrequenzstrategien stützen ihre hohen Sharpe Ratios auf das Gesetz der großen Zahlen.
+- Wegen dieser hohen Sharpe Ratios erzeugen sie typischerweise das höchste langfristige zusammengesetzte Wachstum.
+- Qian will mit 23 zu 77 und einem Hebel von 1,8 eine höhere Sharpe Ratio erreichen und dabei das Risiko einer 60-zu-40-Aufteilung auf Aktien und Anleihen halten.
+- Eine hohe Sharpe Ratio mit einem Konto von 100.000 Dollar zu erzielen ist weit leichter als mit einem Konto von 100 Millionen Dollar.
+- Das ist der Schlüssel zu der Frage, wie ein unabhängiger Händler mit unbedeutendem Eigenkapital und minimaler Infrastruktur eine hohe Sharpe Ratio handelt, während Firmen mit Star-Teams spektakulär scheitern.
+- Kapazität ist der Eigenkapitalbetrag, auf dem eine Strategie noch gute Renditen erzeugt. Viele einfache profitable Strategien funktionieren nur bei niedriger Kapazität und wären für Hedgefonds ungeeignet.
+- Jeder institutionelle Zwang senkt tendenziell die Rendite einer Strategie, wenn nicht auch ihre Sharpe Ratio.
+- Strategien mit längerer Haltedauer haben typischerweise niedrigere Sharpe Ratios, vergrößern die Kapazität aber enorm.
+- Viele unabhängige Händler, die der Autor kennt, machen kleine, stetige, wachsende Gewinne und haben die Phasen, in denen große Fonds Milliarden verloren, nicht nur überlebt, sondern darin floriert.
 
 ## Funktionsweise
 
@@ -229,6 +256,7 @@ aktualisiert: 2026-12-11
 - Dann wird mehr Risiko in Rohstoffe gelegt und anderswo gesenkt. Halten Performance und Sharpe, ist das die bessere Strategie. Leiden sie, wird in Produkte und Haltedauern gewechselt, in denen es besser läuft.
 - Trader mit Festzins-Hintergrund meiden Festzins nicht. Sie verkleinern die Position stark, bis sie kaum noch auf den Gewinn und Verlust wirkt, und warten, bis Performance und Sharpe sich bessern.
 - Bei größeren Query-Stichproben lassen sich aus den historischen Event-Renditen Sharpe Ratios je Trade rechnen. Sechs Beobachtungen, wie bei der BoE-QE-Query, sind dafür klein.
+- Als Performancemaße eines realistischen Backtests nennt die Zusammenfassung die annualisierte Sharpe Ratio und den Maximum Drawdown.
 
 ## Regeln und Kriterien
 
@@ -254,6 +282,19 @@ aktualisiert: 2026-12-11
 - Lintner (1965) setzt die Überschussrendite Xi gleich µi minus reiner Zins. Für das Zwei-Asset-Portfolio mit risikolosem zweiten Asset folgt µ gleich reiner Zins plus θ mal σ, mit θ gleich (µ1 minus reiner Zins) geteilt durch σ1. Wer θ maximiert, maximiert µ für gegebenes σ und gegebenen reinen Zins.
 - Das optimale Portfolio nach dem Excess-Return-Kriterium ist der Tangentialpunkt eines Strahls aus dem reinen Zins mit der Effizienzgrenze. Wird Roys Katastrophenniveau D gleich dem reinen Zins gesetzt, wählen Roy und Lintner dasselbe Portfolio.
 - Das Excess-Return-Kriterium ist für Risikoaverse nur universell anwendbar, wenn das Separationstheorem gilt, das unter anderem annimmt, das Portfolio könne zum selben Satz, dem reinen Zins, Kredit aufnehmen und vergeben.
+- Als Faustregel ist eine Sharpe Ratio unter 1 als alleinstehende Strategie ungeeignet.
+- Eine Strategie, die fast jeden Monat Gewinn macht, hat typischerweise eine annualisierte Sharpe Ratio über 2.
+- Eine Strategie, die fast jeden Tag Gewinn macht, hat gewöhnlich eine Sharpe Ratio über 3.
+- Ein Drawdown von mehr als 10 Prozent oder von vier Monaten und länger macht eine hohe Sharpe Ratio unwahrscheinlich.
+- Handelt eine Strategie nur wenige Male im Jahr, wird die Sharpe Ratio kaum hoch sein; sie kann Teil eines Mehrstrategien-Geschäfts sein und scheidet als Hauptgewinnzentrum aus.
+- Die Rechnung, einschließlich Abzug des risikofreien Satzes und Annualisierung, folgt im nächsten Kapitel für eine dollarneutrale und eine Long-only-Strategie in den Beispielen 3.4, 3.6 und 3.7.
+- Bei einem dollarneutralen Portfolio wird der risikofreie Satz in der Sharpe Ratio nicht abgezogen. Das Portfolio finanziert sich selbst, weil der Leerverkaufserlös die Long-Seite bezahlt. Die Finanzierungskosten aus der Spanne zwischen Soll- und Habenzins sind klein und für viele Backtests vernachlässigbar. Der Marginsaldo verdient einen Habenzins nahe dem risikofreien Satz rF. Ist R die Strategierendite ohne den Beitrag dieses Habenzinses, ist die Überschussrendite R + rF − rF = R.
+- Bei einer reinen Long-Strategie, die nur untertägig handelt und über Nacht nichts hält, wird der risikofreie Satz ebenfalls nicht abgezogen, weil keine Finanzierungskosten anfallen.
+- Allgemein wird der risikofreie Satz von der Strategierendite nur abgezogen, wenn die Strategie Finanzierungskosten verursacht.
+- Die meisten Händler annualisieren die Sharpe Ratio, damit Strategien vergleichbar werden.
+- Sind die Monatsrenditen seriell unkorreliert, nach Sharpe 1994, ist die jährliche Standardabweichung das Wurzel-12-Fache der monatlichen. Die annualisierte Sharpe Ratio ist dann das Wurzel-12-Fache der aus Monatsrenditen berechneten Sharpe Ratio. Die durchschnittliche Jahresrendite ist daneben das Zwölffache der durchschnittlichen Monatsrendite.
+- Werden Mittel und Standardabweichung über eine Periode T berechnet und ist NT die Zahl solcher Perioden in einem Jahr, ist die annualisierte Sharpe Ratio die Wurzel aus NT mal die auf T bezogene Sharpe Ratio.
+- Hält die Strategie nur in den NYSE-Stunden von 9:30 bis 16:00 Eastern Time, ist bei Stundenrenditen NT gleich 252 Handelstage mal 6,5 Stunden, also 1.638. Die annualisierte Sharpe Ratio ist die Wurzel aus 1.638 mal die mittlere Stundenrendite geteilt durch die Standardabweichung der Stundenrenditen. Ein verbreiteter Fehler setzt NT gleich 252 mal 24, also 6.048.
 
 ## Risiken und Grenzen
 
@@ -280,6 +321,13 @@ aktualisiert: 2026-12-11
 - Die Autoren betonen return variability statt Risiko, weil die Ergebnisse vergangener Ereignisse heute mit Sicherheit bekannt sind. Die Verwendung der Renditevariabilität als Risiko ist hier ein anderer Risikobegriff.
 - Für operative Entscheidungen muss man annehmen, dass das vergangene Risiko-Rendite-Verhalten von Managern oder Portfolios künftig erhalten bleibt. Manager sollen nicht allein nach der Rendite beurteilt werden, sondern nach der um das Risiko bereinigten Rendite.
 - Anleger schneiden im Durchschnitt gleich gut oder besser ab, wenn sie Wertpapiere zufällig wählen, als mit dem durchschnittlichen Investmentfonds. Die neuere Arbeit verlangt, dass Fonds in riskanteren Papieren höhere Renditen aufweisen.
+- Eine Strategie mit hoher Sharpe Ratio vor Transaktionskosten kann nach Kosten sehr unprofitabel werden.
+- Professionelle Hochfrequenzfirmen schreiben ihre Strategien in C statt in bequemeren Sprachen und stellen Server neben die Börse oder an ein großes Internet-Rückgrat, um Mikrosekunden zu sparen.
+- Sharpe Ratio und Renditen sind verlockend, wirklich hochfrequenter Handel ist für einen unabhängigen Händler am Anfang aber keineswegs leicht. Man kann sich dem Ziel mit wachsender Erfahrung und wachsenden Mitteln nähern.
+- Backtesting ist dabei nur ein kleiner Teil. Die schnelle Ausführung kann einen großen Teil der tatsächlichen Gewinne oder Verluste ausmachen.
+- Hochfrequenzstrategien sind sehr schwer zu backtesten und in der Ausführung stark technikabhängig.
+- Professionelle Firmen schreiben die Strategien in C und stellen die Server neben die Börse oder an ein großes Internet-Rückgrat, um Mikrosekunden Verzögerung zu vermeiden.
+- Die Sharpe Ratio ist verlockend und die Renditen extrem, wirklich hochfrequenter Handel ist für einen unabhängigen Händler am Anfang aber keineswegs leicht.
 
 ## Beispiele
 
@@ -353,6 +401,16 @@ aktualisiert: 2026-12-11
 - Bei risikofreiem Satz 2 Prozent hat Portfolio A 7,9 Prozent Rendite, 5,5 Prozent Risiko und Sharpe Ratio 1,07, Portfolio B 6,9 Prozent, 3,2 Prozent und 1,53, die Benchmark 7,5 Prozent, 4,5 Prozent und 1,22. B ist risikoadjustiert besser als A und die Benchmark.
 - M² beträgt 6,83 Prozent für A und 8,74 Prozent für B. Die arithmetische M²-Überschussrendite ist 6,8 minus 7,5 gleich minus 0,7 Prozent für A und 8,7 minus 7,5 gleich 1,2 Prozent für B.
 - Die Differential Return ist für A etwa minus 0,8 Prozent, aus 7,9 minus [2 plus (7,5 minus 2) mal 5,5 geteilt durch 4,5], und für B etwa 1,0 Prozent.
+- Die Bollinger-Mean-Reversion auf dem ES im Fünf-Minuten-Takt hat ohne Transaktionskosten eine Sharpe Ratio von etwa 3 und nach Abzug von 1 Basispunkt eine von minus 3.
+- Im Buy-and-Hold von IGE vom Schluss des 26. November 2001 bis zum Schluss des 14. November 2007, bei 4 Prozent risikofreiem Satz per annum und 252 Handelstagen, ist die tägliche Überschussrendite die Tagesrendite minus 0,04/252. Die Sharpe Ratio aus Wurzel 252 mal Mittel durch Standardabweichung dieser Überschussrenditen beträgt 0,789317538.
+- Wird gleichzeitig ein gleich großer Dollarbetrag SPY leerverkauft und werden beide Positionen im November 2007 geschlossen, ist die Nettorendite die Differenz der Tagesrenditen von IGE und SPY geteilt durch 2, weil das doppelte Kapital gebunden ist. Die Sharpe Ratio dieser gehegten Strategie beträgt 0,783681.
+- Im GLD-GDX-Paar, Einstieg bei 2 und Ausstieg bei 1 Standardabweichung des Trainings-Spreads, beträgt die annualisierte Sharpe Ratio etwa 2,3 auf dem Trainingsset und etwa 1,5 auf dem Testset. Gerechnet wird die Wurzel aus 252 mal das Mittel der Tages-P&L durch deren Standardabweichung. Die P&L nutzt die Position des Vortags.
+- Einstieg bei 1 und Ausstieg bei 0,5 Standardabweichungen heben diese Sharpe Ratio auf etwa 2,9 im Training und etwa 2,1 im Test.
+- Transaktionskosten fehlen in dieser Paar-Rechnung. Weil selten gehandelt wird, verändern sie die Sharpe Ratio nicht stark.
+- Die Ein-Tages-Umkehr von Khandani und Lo hat nach den Autoren 2006 ohne Kosten eine Sharpe Ratio von 4,47. Die Nachrechnung auf dem S&P 500 ergibt etwa 0,25 ohne Kosten und etwa −3,19 mit 5 Basispunkten je Einweg-Trade.
+- Dieselbe Strategie mit Positionsupdate zur Eröffnung statt zum Schluss erreicht 4,43 vor Kosten und 0,78 nach Kosten.
+- SPY hat bei 7,231 Prozent mittlerer Jahresüberschussrendite und 16,91 Prozent annualisierter Standardabweichung eine Sharpe Ratio von 0,4275. Mit Kelly-Hebel 2,528 beträgt das gehebelte zusammengesetzte Wachstum 13,14 Prozent.
+- Das Kelly-Portfolio aus OIH, RKH und RTH hat die Sharpe Ratio 0,4751 und eine maximale zusammengesetzte Wachstumsrate von 15,29 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

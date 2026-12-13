@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Tail Risk
@@ -291,6 +291,16 @@ aktualisiert: 2026-12-11
 - Bei λ = 100 und lognormalen Schäden Lognormal(1, 1) fällt der aggregierte Rand wie ein Lognormal-Rand. Die verallgemeinerte Pareto-Verteilung erfasst die Randmerkmale in diesem Fall und bei Pareto-Schäden.
 - Die Panjer-Rekursion für λ = 100 und Lognormal(1, 1) schätzt das 99,9-Prozent-Quantil mit 735, sehr nahe an der GPD-Schätzung. Jenseits von 0,999 werden Rundungsfehler wichtig und der geschätzte Rand driftet ab.
 - Für α < 1 ist die stabile Verteilung St(α, 1, γ, 0) eine Verteilung auf der positiven Halbachse, eine positive stabile Verteilung.
+- Die Gauß-Annahme der Kelly-Formel ist ungenau, weil große Verluste viel häufiger oder in viel größerer Höhe auftreten, als die Glockenkurve erlaubt. Die Anwendung auf stetige Märkte setzt diese Annahme dennoch voraus.
+- Stetig heißt, die Ergebnisse von Wetten liegen auf einem Kontinuum von Gewinnen und Verlusten und nicht in diskreten Fällen wie bei Karten.
+- Wegen dieser Fat Tails, von Taleb 2007 Black Swans genannt, kann selbst Half-Kelly zu aggressiv sein.
+- Der Backtest schätzt grob den größten historischen Einperiodenverlust. Der Hebel ist der kleinere aus Half-Kelly und dem Wert erträglicher Einperioden-Drawdown des Eigenkapitals geteilt durch diesen historischen Verlust. Die Periode ist der Rebalancing-Takt.
+- Ereignisse, die in der Historie fehlen, bleiben in den theoretischen Modellen stumm.
+- In einer Gewinnphase bleibt der Hebel unter der Kelly-Vorgabe und unter der zusätzlichen Vorsicht wegen Fat Tails.
+- Nicht notleidenden Anleihen liegt eine Asymmetrie zugrunde. Die Gewinne sind auf die versprochene Rendite plus vielleicht einige Punkte Kursanstieg begrenzt, während Kreditverluste den größten Teil oder das gesamte Kapital verschwinden lassen können.
+- Anlageverluste verteilen sich nicht gleichmäßig über die Zeit, sondern ballen sich in Abständen während allgemeiner Depressionen. Das typische Anlagerisiko gleicht dem Brand- oder Seuchenrisiko, dem außergewöhnlichen und unberechenbaren Faktor in der Feuer- oder Lebensversicherung, und nicht einem glatt verteilten Einzelrisiko.
+- Viele riskante Anlagen können in einer Depression gemeinsam zusammenbrechen. Auf eine Phase hohen Einkommens, das der Anleger wahrscheinlich ausgibt, folgt dann plötzlich eine Flut von Kapitalverlusten.
+- Selbst eine hohe Sicherheitsmarge in guten Zeiten kann gegen eine Folge von Betriebsverlusten aus langer Widrigkeit wirkungslos sein. Bei vielen Industrieanleihen verschwand 1931 bis 1933 die Ertragskraft plötzlich.
 
 ## Funktionsweise
 
@@ -313,6 +323,8 @@ aktualisiert: 2026-12-11
 - In langen Phasen niedriger Volatilität können die letzten 500 Tage zu zahm sein. Dann zeigen selbst der schlechteste Tag und der Durchschnitt der fünf schlechtesten nicht, wie groß der Tail-Verlust werden kann.
 - Dafür wird der Gewinn und Verlust an extremen historischen Tagen angesehen, etwa am Crash im Oktober 1987, am Japan-Erdbeben 2011 und an der Herabstufung der USA.
 - Für nicht-repetitive Verluste mit niedriger Wahrscheinlichkeit und hoher Schwere ist vor der statistischen Analyse besondere Vorsicht nötig. Eine typische Erfassungsschwelle liegt bei etwa 10 000 Euro.
+- Die Präferenz für gehebelte Niedrig-Beta-Aktien beruht auf der Annahme gaußscher Renditeverteilungen.
+- Die tatsächlichen Renditeverteilungen haben dicke Ränder. Deshalb ist zu viel Hebel auf gewöhnlich niedrig-beta Aktien mit Vorsicht zu verwenden.
 
 ## Beispiele
 
@@ -344,6 +356,10 @@ aktualisiert: 2026-12-11
 - Barings verband unzureichende interne Kontrollen, Betrug und ein externes Ereignis, das Erdbeben von Kobe.
 - Abbildung 10.6, n = 100 000 Ziehungen von λ = 100 und Pareto(4, 1), zeigt lineares Randverhalten; die GPD-Schwelle ist u = 50. Abbildung 10.5 verwendet Lognormal(1, 1), n = 100 000 und die Schwelle u = 650.
 - Der Rekordprozess der Schadenhöhen ist ein inhomogener Poisson-Prozess mit Intensität gleich der Hazardrate der Schadenverteilung. Als Rekorde nennt der Text den größten Tagesverlust von Dollar gegen Yen, den teuersten Hurrikan, den zweitgrößten Verlust durch internen Betrug und die größte Tagesänderung eines Credit Spreads.
+- Der größte historische Tagesverlust des S&P 500 ist etwa 20,47 Prozent am 19. Oktober 1987. Bei höchstens 20 Prozent erträglichem Tages-Drawdown ist der Hebel etwa 1, der Half-Kelly-Hebel 1,26. Half-Kelly hätte Black Monday nicht überstanden.
+- Die Zugehörigkeit zu einer Liste zulässiger Anlagen begrenzt das Extremrisiko nicht. Anleihen, die vor einigen Jahrzehnten AAA waren, und hypothekenbesicherte Papiere, die 2007 von AAA auf Junk fielen, sind der Beleg, den Marks anführt.
+- Von den an der New York Stock Exchange notierten Industrieanleihen behielten 1932 bis 1933 nur 18 von etwa 200 Gesellschaften einen Kurs, der vernünftiges Vertrauen in die Sicherheit ausdrückte.
+- Gulf States Steel verdiente die Zinslasten von 1929 von 1922 bis 1929 jedes Jahr mindestens dreieinhalbmal und sah 1930 und 1931 die Zahlungsfähigkeit durch Betriebsverluste bedroht.
 
 ## Unterschiedliche Quellenpositionen
 

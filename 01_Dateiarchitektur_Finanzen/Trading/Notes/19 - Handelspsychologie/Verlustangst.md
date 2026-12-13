@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Verlustangst
@@ -57,6 +57,8 @@ aktualisiert: 2026-12-01
 - Angst ist die Neigung, bei fallenden Kursen in Panik zu geraten.
 - Anleger müssen lernen, dieser Angst zu widerstehen; das gehört zur passenden Reaktion auf Kursschwankungen, dem entscheidenden Faktor im Handel.
 - Wer der Angst nicht widerstehen kann, sollte nicht in engem Marktkontakt bleiben und das anlegbare Vermögen einem Fachmann übergeben.
+- Geldverlust kann nach Graham auch psychisch verstörend sein.
+- Angst aus dem finanziellen Schaden eines eben erlittenen Verlusts oder die Furcht vor weiterem Verlust kann die Fähigkeit erheblich behindern, die nächste Gelegenheit zu nutzen.
 
 ## Funktionsweise
 
@@ -80,6 +82,7 @@ aktualisiert: 2026-12-01
 
 - Unterkapitalisierung führt zum Tick-Watching. Wer ständig einen Verlust fürchten muss, liest den Markt weniger objektiv und führt die Position schlechter.
 - Wer in dieses Geschäft geht, muss damit rechnen, den Großteil oder das gesamte Kapital zu verlieren und die Erfahrung danach zu rationalisieren, um das Selbstwertgefühl zu halten.
+- Ist das Nettovermögen mit dem Kurs einer unterbewerteten Aktie gefallen, kann es psychologisch schwer sein nachzukaufen, selbst wenn die Fundamentaldaten nach wiederholter Prüfung unverändert sind.
 
 ## Beispiele
 

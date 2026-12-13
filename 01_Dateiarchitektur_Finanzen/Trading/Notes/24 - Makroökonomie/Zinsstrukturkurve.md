@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Zinsstrukturkurve
@@ -171,6 +171,9 @@ aktualisiert: 2026-12-11
 - Bei einer affinen Sprung-Diffusion mit Sprungintensität l0 + l1 mal Zustand tritt in den Gleichungen für α und β zusätzlich der Term Sprunggewicht mal (Laplace-Stieltjes-Transformierte der Sprungverteilung an −β, minus 1) auf.
 - Für exponentialverteilte Sprunghöhen mit Mittel μ ist diese Transformierte 1/(1 + μu), solange u > −1/μ, und sonst unendlich.
 - Wichtige Originalarbeiten zu affinen Zinsstrukturmodellen sind Duffie und Kan (1996) für Diffusionen und Duffie, Pan und Singleton (2000) für Sprung-Diffusionen; empirische Arbeiten zu affinen Modellen ausfallbarer Anleihen sind Duffee (1999) und Driessen (2005).
+- Kurzfristige Notes werden gewöhnlich begeben, wenn die Zinsen allgemein oder für die einzelne Firma als ungewöhnlich hoch gelten und die Firma einen so steilen Satz nicht langfristig binden will. Kehren normale Verhältnisse zurück, sollen langfristige Anleihen zu einem viel niedrigeren Satz platzierbar sein. Das Recht, die Note auch bei etwas geringerem Einkommen in eine langfristige Anleihe zu tauschen, kann dann wertvoll sein.
+- Beim Tausch einer kurzfristigen Note in eine langfristige Anleihe sinkt der Kupon gewöhnlich. Beim Tausch einer Anleihe in eine Vorzugsaktie wird dagegen oft etwas mehr Einkommen geboten, damit die Klausel attraktiv wirkt.
+- Praktisch ist die Wahl zwischen früher Rückzahlung und langfristigem Engagement nur die Chance auf einen mäßigen Gewinn bis zur Fälligkeit, wenn die Firma prosperiert, die Zinsen fallen oder beides eintritt.
 
 ## Funktionsweise
 
@@ -219,6 +222,9 @@ aktualisiert: 2026-12-11
 - Der NOB-Spread, Notes over Bonds, ist im Beispiel ein 10-Jahres-Treasury-Note-Future zu 116 und 14/32 gegen einen 30-Jahres-Treasury-Bond-Future zu 118 und 27/32. Der Spread ist 2 und 13/32.
 - Erwartet der Händler steigende Zinsen und dass die langfristigen Sätze schneller steigen als die kurzfristigen, verkauft er den 10-Jahres- gegen 30-Jahres-Spread. Wird er später zu 115 und 10/32 gegen 113 und 7/32 gehandelt, also 2 und 3/32, ist der Gewinn gegenüber 2 und 13/32 gleich 10/32.
 - Im Drei-Länder-Beispiel sind die so rückgerechneten Yield-Änderungen im Portfolio 0,59 Prozent für britische Anleihen bei Duration 7,8, 0,40 Prozent für japanische bei Duration 1,0, 0,75 Prozent für US-Anleihen bei Duration 4,0 und 0,62 Prozent für das Portfolio bei Duration 5,3. In der Benchmark sind es 0,50 Prozent bei Duration 5,0, 0,20 Prozent bei Duration 2,0, 0,93 Prozent bei Duration 3,0 und 0,62 Prozent gesamt bei Duration 3,9. Die Yields fallen bei den britischen und japanischen Beständen stärker als in der Benchmark und bei den US-Anleihen schwächer.
+- Die Interborough Rapid Transit 7s fällig 1932 waren durch Hinterlegung von 1.736 Dollar First and Refunding 5s fällig 1966 derselben Firma je 1.000-Dollar-Note besichert und in dieses Pfand wandelbar, zuletzt 1.000 Dollar der 5s für 900 Dollar der 7-Prozent-Notes.
+- Shawinigan Water and Power 7,5-Prozent-Gold-Notes, 1920 begeben und 1926 fällig, waren in First and Refunding 6s Series B fällig 1950 wandelbar, die als Sicherheit hinterlegt waren. San Joaquin Light and Power Convertible Collateral Trust 8s, 1920 begeben und 1935 fällig, waren in die verpfändeten Series C First and Refunding 6s fällig 1950 wandelbar. Great Western Power of California Convertible Gold 8s, 1920 begeben und 1930 fällig, waren in verpfändete First and Refunding 7s Series B fällig 1950 wandelbar.
+- Die Dawson Railway and Coal 5s fällig 1951 sind in El Paso and Southwestern First 5s fällig 1965 wandelbar. Solche Fälle sind selten und laden nicht zur Verallgemeinerung ein.
 
 ## Unterschiedliche Quellenpositionen
 

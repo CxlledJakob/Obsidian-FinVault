@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Scaling Out
@@ -52,6 +52,8 @@ aktualisiert: 2026-10-30
 
 ## Regeln und Kriterien
 
+- Verkauft werden solche Käufe, wenn ein Preis wesentlich über dem Normalwert erreicht ist, etwa ein Drittel höher, oder auf einer Skala 20 bis 50 Prozent höher.
+- Der Volleigentümer muss erwarten, zu früh zu verkaufen und den Markt nach dem Verkauf weiter steigen zu sehen. Der Marginhändler kann diesen schrittweisen Ausstieg nicht tragen, weil er auf unmittelbare Ergebnisse angewiesen ist und den Wendepunkt auf den Augenblick treffen will.
 
 ## Risiken und Grenzen
 

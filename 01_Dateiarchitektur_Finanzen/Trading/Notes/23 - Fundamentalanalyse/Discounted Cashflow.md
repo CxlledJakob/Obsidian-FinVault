@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Discounted Cashflow
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-11
 ## Kurzdefinition
 
 - Die Grundlage ist die Barwertregel: Der Wert eines Assets ist der Barwert der erwarteten künftigen Cashflows, Summe von t gleich 1 bis n von CF_t geteilt durch (1 plus r) hoch t. n ist die Lebensdauer, CF_t der Cashflow in Periode t, r der Diskontsatz, der das Risiko der geschätzten Cashflows spiegelt.
+- Der innere Wert ist der Wert eines Unternehmens für jemanden, der es auf Dauer behält, und beruht auf dem Cashflow, der einem fortgesetzten Eigentümer langfristig zufließt, getrennt von einer spekulativen Schätzung des Wiederverkaufswerts.
 
 ## Kernaussagen
 
@@ -557,6 +558,21 @@ aktualisiert: 2026-12-11
 - Der Kapitalwert ist NPV = −P0 plus dieser Barwert. Im allgemeinen Fall gibt es keine geschlossene Lösung; der IRR wird iterativ als Wurzel des Polynoms bestimmt. Mehrfache Wurzeln sind möglich.
 - Nach der Vorzeichenregel von Descartes zeigt die Zahl der Vorzeichenwechsel an, wie viele positive reelle Wurzeln es gibt.
 - Das Polynom vierten Grades ist der höchste Grad, der sich algebraisch lösen lässt. Ferraris Lösung von 1540 für die vier Wurzeln ist sehr lang. Höhere Grade werden iterativ gelöst, etwa mit Jenkins–Traub (1972) über polyroot in R, mit den Finanzfunktionen des HP-12C oder mit Excels Solver.
+- Gelegentlich notieren Papiere unter diesem Wert, darin liegt die Gelegenheit; früher oder später sollen sie dorthin zurückkehren, sonst fehlte der Grund zu investieren, und das verlangt einen kleinen Vertrauenssprung.
+- Die Autoren vermeiden eine genaue Definition, damit nicht der Eindruck entsteht, der Wert lasse sich exakt bestimmen; Anleger sollen in einer Spanne denken.
+- Man kann nach Graham und Dodd auf Seite 66 durch bloßen Augenschein entscheiden, dass eine Frau alt genug zum Wählen ist, ohne ihr Alter zu kennen, oder dass ein Mann zu schwer ist, ohne sein Gewicht zu kennen.
+- Präzision ist unnötig, weil deutlich unter dem inneren Wert gezahlt werden soll; zum vollen errechneten Wert zu kaufen enthält eine spekulative Komponente, weil die Rechnung danebenliegen kann.
+- Greenberg berechnet die Rendite, die in den Free Cashflows steckt, die das Geschäft nach seiner Erwartung auf Dauer erzeugt, unter Einschluss der Investitionen, die die Firma für weiteres Wachstum braucht.
+- Er kauft eine Aktie im Allgemeinen nicht, wenn sie nicht so bepreist ist, dass sie wenigstens 15 Prozent Rendite erwarten lässt; die Hürde ist nach Qualität des Geschäfts und nach den erwarteten Renditen anderer Anlagen zu verfeinern.
+- 1974 wäre die Hürde viel höher gewesen, vielleicht 25 Prozent, weil es so viele unterbewertete Aktien gab und die Zinsen höher waren.
+- Er verkauft, wenn die Rendite im Modell auf 10 Prozent fällt, auch wenn die Alternative Kasse mit weniger als 5 Prozent ist.
+- Gegenüber der hohen einstelligen Rendite, die er für den breiten Markt errechnet, soll der sehr hohe verlangte Satz eine erhebliche Fehlermarge lassen.
+- Der Ansatz ist nur so gut wie die Annahmen über die Zukunft; kleine Änderungen, etwa der langfristigen Wachstumsrate der Cashflows, können die prospektiven Renditen dramatisch verändern.
+- Der Zweck von Teil V ist, die Gewinnrechnungen zu analysieren, um die Ertragskraft zu schätzen und daraus zu bestimmen, ob die Aktie unterbewertet ist; es gibt keine magische Formel, die Zukunft kann der Vergangenheit ähneln oder auch nicht.
+- Nahezu jede Seite dieses Teils ist mit nützlicher Analyse von Firmenzahlen und klarer Überlegung über eine Vielzahl von Branchen gefüllt.
+- Bruce Greenwald: In heutiger Sprache wäre der innere Wert der abgezinste Gegenwartswert der erwarteten künftigen Cashflows, die das Papier erzeugt.
+- Ließen sich diese erwarteten Cashflows und ein passender Diskontsatz aus den verfügbaren Fakten vollkommen berechnen, wären innerer Wert und wahrer Wert gleich. Graham und Dodd erkannten, dass das nie möglich ist.
+- Unzureichende oder unrichtige Daten und die Unsicherheiten der Zukunft bedeuten, dass sich der innere Wert nicht als vollkommener Barwert der Cashflows feststellen lässt.
 
 ## Funktionsweise
 
@@ -824,6 +840,8 @@ aktualisiert: 2026-12-11
 - Manche Geschäfte sind so vielfältig oder so schwer zu verstehen, dass sie sich einfach nicht bewerten lassen. Anleger müssen nicht auf jeden Wurf schlagen. Selektivität verbessert die Ergebnisse. Wer sich auf das beschränkt, was er versteht, hat einen erheblichen Vorteil.
 - Die sehr guten ersten Prognosen entstehen zu einem guten Teil aus hohem operativem und finanziellem Hebel: Steigender Umsatz bei konstant gehaltenen Fixkosten und Zinsen erzeugt kräftige Gewinnverbesserungen. Die Annahme konstanter Fixkosten ist zu revidieren.
 - Wer hohe Multiples für Wachstumsaktien zahlt und Kapitalgewinne zu kaufen glaubt, kauft tatsächlich einen wachsenden erwarteten künftigen Dividendenstrom. Die Kurssteigerung folgt daraus, dass die Firma eine größere Dividende zahlen könnte und sie irgendwann zahlt, wenn die Wachstumsrate sinkt.
+- Die Bewertung von Aktien rechnet, was eine Firma künftig jährlich verdienen können sollte, statt eine Momentaufnahme der Assets zu nehmen; Graham und Dodd billigten das nur widerwillig, weil die Zukunft nie so sicher ist wie die Gegenwart.
+- Der beste Leitfaden ist die Vergangenheit; der Durchschnittsgewinn gibt einen groben Blick nach vorn, der Gewinntrend ist weit weniger verlässlich, und weit genug fortgeschriebene Trends liefern jedes gewünschte Ergebnis.
 
 ## Beispiele
 
@@ -988,6 +1006,7 @@ aktualisiert: 2026-12-11
 - Ein negativer Cashflow von 4.000 Dollar im zweiten Jahr ergibt 10r² + 17r + 11 = 0 mit negativer Diskriminante und den imaginären Wurzeln −0,85 ± 0,614i. Der Graph schneidet die Null nicht.
 - Bei Cashflows von 3.000, 4.000, 6.000 und 2.000 Dollar auf 10.000 Dollar Einsatz ist der realistische IRR 18,50115 Prozent. Die übrigen Wurzeln, −1,258 ± 0,6258i und −1,36812, sind nicht zulässig. Die Barwertfaktoren bei 18,5 Prozent sind 0,8439, 0,7121, 0,6009 und 0,5071, der Kapitalwert ist null.
 - Bei fünf durchweg positiven Cashflows von 3.000, 4.000, 6.000, 2.000 und 5.000 Dollar gibt es einen positiven IRR von 27,3 Prozent. Bei 3.000, 4.000, −2.000, 2.000 und −1.000 Dollar gibt es keinen Vorzeichenwechsel und keine positive reelle Wurzel.
+- Anfang 2007 kaufte Chieftain Ryanair, die nach Passagieren größte Airline der Welt, zum 16-Fachen der Gewinnschätzungen des laufenden Jahres; dann verdoppelte sich der Ölpreis noch einmal, die Aktien fielen seit dem Ersteinstieg um 30 Prozent, und der Gewinnausblick verdüsterte sich, während Greenberg das Franchise für intakt hält.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -999,6 +1018,10 @@ aktualisiert: 2026-12-11
 - Graham und Dodd in Security Analysis: Die Wertpapieranalyse sucht nicht genau zu bestimmen, was der innere Wert eines gegebenen Papiers ist. Sie muss nur feststellen, dass der Wert ausreicht, etwa eine Anleihe zu schützen oder einen Aktienkauf zu rechtfertigen, oder dass der Wert erheblich höher oder erheblich niedriger ist als der Marktpreis. Dafür kann ein unbestimmtes und ungefähres Maß genügen.
 - William A. Sahlman, Harvard Business School, Fallstudie vom Juni 1990, A Cautionary Tale about Discounted Cash Flow Analysis, behandelt die Schwierigkeiten, aus der Discounted-Cashflow-Analyse brauchbare Bewertungen zu gewinnen.
 - Manche Anleger diskontieren Gewinne statt Cashflows. Bei Banken und Sparinstituten nähert der Gewinn den Cashflow und darf ersatzweise dienen. In den meisten Fällen ist der Cashflow der Maßstab.
+- Williams setzt in The Theory of Investment Value den Anlagewert einer Stammaktie als Barwert aller künftigen Dividenden; er hoffte, Anleger würden die Aktien damit nicht wieder bis zum Mond bieten.
+- Graham bezweifelte 1939 in der Rezension für das Journal of Political Economy diese Hoffnung: die Methode verlangt sehr große Annahmen über den künftigen Zins, das Gewinnwachstum und den Terminal Value, wenn das Wachstum aufhört.
+- Graham fragt, ob zwischen dem notwendig groben Charakter dieser Annahmen und der hoch verfeinerten Mathematik, der sie unterworfen werden, nicht eine zu große Lücke klafft.
+- Der Konservatismus sei nicht wirklich in Williams' Formeln angelegt; lässt sich der Anleger durch höhere Algebra zu einer vernünftigen Haltung gegenüber Aktienkursen bewegen, stimmt Graham für höhere Algebra.
 
 ## Eigene Erkenntnisse
 

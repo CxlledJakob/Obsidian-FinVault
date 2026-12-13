@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Cashflow-Qualität
@@ -141,6 +141,53 @@ aktualisiert: 2026-12-11
 - Eine Firma, die einen großen Cashflow erzeugt, aber einen vernachlässigbaren Nettogewinn ausweist, etwa wegen hoher Abschreibungen, kann den Cashflow in profitablere Vorhaben reinvestieren oder teilweise liquidierende Dividenden an die Aktionäre zahlen.
 - Erscheint eines dieser beiden Ereignisse wahrscheinlich, soll der Analyst die Möglichkeit in die Beurteilung aufnehmen.
 - Firmen ohne großen Cashflow, aber mit großen Working-Capital-Positionen, besonders Kasse, können in höher rentierliche Assets wechseln oder eine Liquidationsdividende zahlen; gewöhnlich ist dafür ein Managementwechsel nötig.
+- Graham nahm Unternehmensgewinne und Dividendenzahlungen als Barometer der Unternehmensgesundheit; die meisten Value-Investoren analysieren heute den Free Cashflow.
+- Dem Cash zu folgen, wie es die Geschäftsleitung tun muss, ist nach Klarman das verlässlichste Mittel, ein Unternehmen zu beurteilen, weil ausgewiesene Gewinne eine buchhalterische Fiktion sein können.
+- In den 1930er Jahren mussten Firmen keine Kapitalflussrechnungen veröffentlichen, und praktisch keine tat es; heute sind sie Pflicht und für ernsthafte Anleger unentbehrlich.
+- Die Gewinnrechnung zeigt den buchhalterischen Gewinn, die Kapitalflussrechnung, was mit dem Geld geschah.
+- Geschminkte Gewinne sind eine Weile möglich, Cash lässt sich nicht herstellen, und die Divergenz der beiden Rechnungen ist das Signal, dass etwas faul ist.
+- Eine Firma mit sehr stabilen Cashflows kann hohe Verschuldung und einen schweren Schuldendienst tragen.
+- Eine Firma mit begrenzter Verschuldung und bescheidenen Schuldendienstpflichten kann starke Schwankungen ihres Cashflows überstehen.
+- Die Kombination aus hoher Verschuldung und unzuverlässigem Cashflow kann dazu führen, dass der Schuldendienst ausfällt.
+- Kreditrisiko entsteht vor allem aus dem Ausmaß der Verschuldung und der grundlegenden Instabilität der Firma. Ihr Zusammenwirken kann in schwierigen Zeiten die Marge aufzehren, mit der die Zinsdeckung den Schuldendienst übersteigt.
+- Graham und Dodd nannten den Überschuss Earnings Power oder Owner Earnings: die Kasse, die der Eigentümer einstecken kann, nachdem alle Aufwendungen bezahlt und die zum Erhalt des Geschäfts nötigen Investitionen getätigt sind. Aus diesem freien Cashflow stammen Dividenden, Rückkäufe und Investitionen, die künftige Rückflüsse erhöhen können.
+- Die Rechnung bei Fairholme beginnt mit dem GAAP-Gewinn. Hinzu kommen unbare Aufwendungen wie Abschreibung und Amortisation, die formelhaft auf historischen Kosten beruhen und keinen Rückgang des wahren Werts bedeuten müssen. Abgezogen wird eine Schätzung der Kosten, materielle Vermögenswerte und immaterielle wie Kundenverkehr und Marke zu erhalten. Richtig eingesetzt hält diese Investition die Gewinne im Gleichgewicht.
+- Manche Firmen unterzeichnen den freien Cashflow, weil sie Investitionen in das Wachstum als Aufwand buchen. Neue Kunden in der Autoversicherung können im ersten Jahr 20 bis 30 Prozent mehr kosten, als an Prämie eingeht. Ein Teil ersetzt Kunden, die nicht verlängern. Wächst die Zahl der Versicherungsnehmer, ist ein Teil der Ausgabe eine Investition in Wachstum. Bei GEICO, einer Tochter von Berkshire Hathaway, unterzeichnen die buchhalterischen Gewinne deshalb den freien Cashflow eines Geschäfts im Gleichgewicht.
+- Microsoft erfasst künftige Servicekosten als Teil des Verkaufs eines Windows-Programms und verteilt Erlöse und Aufwendungen über mehrere Jahre. Gewinne werden in spätere Perioden verschoben, und die Firma erhält ein Polster gegen spätere nachteilige Entwicklungen.
+- All diese unbaren Bilanzkonventionen zeigen, wie schwer der laufende freie Cashflow zu bestimmen ist. Danach ist zu fragen, ob der laufende Cashflow den durchschnittlichen vergangenen abbildet und ob er steigt oder fällt, ob die Firma also Gegenwind oder Rückenwind hat.
+- Vorstände setzen Dividenden gewöhnlich so, dass die Gewinne sie bequem decken. In schlechten Zeiten wird die Dividende oft gehalten, auch wenn sie den freien Cashflow übersteigt, um langfristiges Vertrauen zu zeigen. Wachsen die Gewinne, steigt die Dividende meist, aber langsamer als die Gewinne.
+- Anleger lesen die Dividendenpolitik als Fenster darauf, wie dauerhaft das Management den freien Cashflow einschätzt. Gälten Änderungen des Cashflows als vorübergehend, würde die Dividende vermutlich nicht angepasst. Gälten sie als dauerhaft, würde sie angepasst. Gälten neue Investitionen als wenig riskant, könnten sie mit Schulden finanziert werden und die Dividende bliebe. Gälten sie als riskant, müssten sie vielleicht über eine gekürzte Dividende finanziert werden. Ehrliche Befolgung dieser Strategien hilft, vom laufenden auf den wahrscheinlichen künftigen Cashflow und damit auf den Eigenkapitalwert zu schließen. Eine hohe Dividende wäre dann ein positiver Faktor der Aktienbewertung.
+- Die Gefahr ist, dass das Management die Dividende manipuliert, um ein unangemessen günstiges Bild des künftigen Cashflows zu erzeugen. Firmen unter Stress, wie General Motors oder Citigroup es waren, kürzen die Dividende fast immer zu spät. Wer Aktien mit ungewöhnlich hoher Dividendenrendite und sich verschlechternden Fundamentaldaten kauft, fordert Schwierigkeiten heraus; diese Dividenden werden wahrscheinlich geschnitten. Firmen, die Dividenden aus frisch ausgegebenem Eigenkapital statt aus freiem Cashflow zahlen, täuschen Anleger ebenso durch falsche Signale. REITs und Income Trusts, die praktisch ihr ganzes Einkommen ausschütten müssen, senken die ausgewiesenen Ausschüttungen ähnlich ungern.
+- Greenberg und andere Anleger stellen heute auf den Cashflow nach Investitionsausgaben, den Free Cashflow, ab statt auf den Gewinn; ein Vorteil ist, dass sich so viele Spiele abkürzen lassen, die das Management bei der Gewinnausweisung treiben kann.
+- Gewinne sind selten gleichbedeutend mit dem für die Aktionäre verfügbaren Geld, und auf dieses kommt es an.
+- Für Graham und Dodd ist der erste Schritt eine sorgfältige quantitative Analyse mit besonderem Augenmerk auf echte, nicht buchhalterische Gewinne; die Rechnungslegung bot dem Management stets Gelegenheiten, Ergebnisse falsch darzustellen.
+- 1934 liefen einmalige Gewinne durch die Gewinn- und Verlustrechnung, und Abschreibungspläne wurden gestreckt, damit die Gewinne besser aussahen, als sie waren.
+- Manager buchten bestimmte Verluste direkt gegen das Eigenkapital und umgingen so den Nettogewinn, den sie dabei aufblähten.
+- Graham und Dodd waren auch für den Free Cashflow aufmerksam, wie in ihrer Erörterung der Eureka Pipe Line in Kapitel 36 auf der beigelegten CD.
+- Die ersten Fragen eines privaten Investors lauten, wie viel Geld er einsetzen muss, wie viel Geld er zurückbekommt und wie schnell; Anleger in börsennotierten Aktien sollten dieselben Fragen stellen.
+- Heute trüben zahlreiche FASB-Vorgaben das Wasser, darunter Derivate, Hedging, Pensionen, Leasing und die Gewinnrealisierung bei Carried Interests; Firmen können sogar einen Gewinn ausweisen, wenn ihre Schulden herabgestuft werden.
+- Manchmal scheinen die Rechnungslegungsregeln darauf angelegt, weit von der ökonomischen Wirklichkeit wegzuführen, und manche Manager sind bereit, die Anleger auf diese Reise mitzunehmen.
+- Finanzanalyse, nicht der Brief des Vorstandsvorsitzenden, ist der Schlüssel zur Beurteilung eines Geschäfts; in diesem Teil des Buches fehlen Begriffe wie Story, Concept, Paradigm oder Trend als Rechtfertigung einer Anlage.
+- Abschreibung und verwandte Posten unterscheiden sich von gewöhnlichen Betriebsaufwendungen: sie bedeuten keine laufende, entsprechende Barausgabe, sondern die geschätzte Wertminderung der Anlagen durch Verschleiß, Verbrauch oder absehbares Erlöschen.
+- Graham hält die ursprünglichen Kosten für die einfachere und logischere Abschreibungsbasis. Wiederbeschaffungskosten sollen die Bücher erst nach der Ersetzung treffen, die vielleicht nie stattfindet, und nicht vorher.
+- Herabschreibungen der Anlagen senken die künftige Abschreibung und heben den ausgewiesenen Gewinn, ohne dass dafür Kasse geflossen wäre. American Locomotive senkte die Abschreibungen 1933 auf etwa 40 Prozent des früheren Niveaus, nachdem Anlagen um fast 26.000.000 Dollar herabgesetzt worden waren.
+- Große Geräteausgaben der Chesapeake and Ohio 1926–1928, die dem Betriebsaufwand belastet worden waren, erkannte die Interstate Commerce Commission später als Investitionen an. 1933 bestätigten die Gerichte die Kommission.
+- American Can belastete 1922–1936 jährlich pauschal 2.000.000 Dollar Abschreibung und daneben Ersatzbeschaffungen den Betriebsaufwendungen. Form 10-K für 1935 nannte etwa 2.400.000 Dollar, der Bericht nannte für 1936 etwa 3.275.000 Dollar. Ab 1937 betrug die reguläre Abschreibung 5.702.000 Dollar und 1938 6.085.000 Dollar.
+- National Biscuit setzte die Abschreibung viele Jahre vor 1922 mit 300.000 Dollar jährlich an und belastete Ersatz und Gebäudeänderungen direkt dem Betriebsaufwand. Trotz ständiger zusätzlicher Fabriken zeigte das Anlagenkonto kaum Zunahme, außer 1920. Die Kapitalanlagen in weitere Werke wurden gegen die Gewinne verrechnet.
+- Die Bahnen schreiben, mit sehr wenigen Ausnahmen, nur das Gerät ab und rechnen diesen Posten in die Unterhaltskosten. 1937 belasteten die Bahnen der Klasse I 191.798.000 Dollar Abschreibung auf Gerät und nur 5.236.000 Dollar auf Fahrweg und Bauten.
+- McKeesport Tin Plate wies 1937 in der Steuererklärung 803.000 Dollar Abschreibung aus und im Bericht an die Aktionäre 425.000 Dollar. National Enameling belastete 1935–1937 etwa 185.000 Dollar in der Gewinnrechnung und etwa 280.000 Dollar in der Steuererklärung.
+- Bei einem typischen großen Ölproduzenten entspricht die Depletion in gewissem Maß einer laufenden Barausgabe, um Reserven und Förderung zu halten, weil jedes Jahr erhebliche Summen für neue Pachten und neue Bohrungen ausgegeben werden.
+- Neue Bohrungen können im ersten Jahr bis zu 80 Prozent ihrer gesamten Förderung liefern. Fast die ganzen Kosten dieser Flush-Produktion müssen in einer Periode abgeschrieben werden, und der größte Teil der Gewinne daraus ist in Wirklichkeit Rückfluss des eingesetzten Kapitals.
+- Wird diese Investition nicht rasch über Depletion und andere Absetzungen abgeschrieben, werden Gewinn und Wert des Anlagenkontos grob überzeichnet.
+- Gulf Oil erhöhte den ausgewiesenen Gewinn 1932 um 3.621.000 Dollar, indem die immateriellen Bohrkosten aktiviert statt wie bisher sofort abgezogen wurden. Die Barausgabe entfiel dadurch nicht.
+- Die Entwicklung der Bilanz über die Zeit ist eine Prüfung der Gewinnqualität. Heute soll das im Grundsatz die Kapitalflussrechnung leisten, indem sie Ertrags- und Kostenströme mit der Änderung der finanziellen Lage abstimmt.
+- Die Bilanz ist besser standardisiert als die Gewinnrechnung oder die Kapitalflussrechnung und gibt seltener Anlass zur Kritik. Als Momentaufnahme lässt sie sich in diesem Augenblick prüfen. Umsatz und Gewinn sind flüchtige Stromgrößen und müssen über einen längeren Zeitraum beobachtet werden.
+- Dieser Unterschied erklärt die theoretisch höhere Verlässlichkeit der Bilanzzahlen gegenüber den Stromgrößen.
+- Ausgewiesene Gewinne können von den durch die Veränderung des Überschusses in der Bilanz angezeigten Gewinnen weit abweichen, wenn Abschreibungen und Wertberichtigungen direkt dem Überschuss belastet werden und nicht in die Erfolgsrechnung eingehen, aus der die Gesellschaft den Gewinn je Aktie rechnet.
+- Ein Rückgang des Working Capitals trotz Mittelzufluss aus Aktienverkäufen ist weiterer Beleg, dass vor Dividenden Verlust entstand, auch wenn die Erfolgsrechnung einen Überschuss über die Dividenden ausweist.
+- Gewinne aus einer Vorratsinflation, also aus einem enormen spekulativen Anstieg der Rohstoffpreise, sind in ihrer Echtheit fraglich. Die Lage ist zusätzlich gefährlich, wenn große Bankkredite diese überbewerteten Vorräte finanzieren.
+- Vorratsgewinne und Vorratsverluste gehören fast gleichermaßen zur Erfolgsrechnung und zur Bilanzanalyse.
+- Wer nur die ausgewiesenen Gewinne ansieht, kann vollständig in die Irre geführt werden, wenn sich die Finanzlage gleichzeitig verschlechtert. Umgekehrt irrt der Markt, wenn er nur ausgewiesene Verluste ansieht und die gleichzeitige Verbesserung der Bilanz übergeht.
 
 ## Funktionsweise
 
@@ -155,6 +202,8 @@ aktualisiert: 2026-12-11
 - Abschreibungen tragen zum Cash bei, müssen aber schließlich die Investitionsausgaben finanzieren, die abgenutzte Anlagen ersetzen. Investitionsausgaben sind ein ebenso sicherer Cash-Verbrauch, wie Abschreibungen eine Quelle sind. Der zeitliche Ablauf kann abweichen.
 - Wer 100 Prozent der Abschreibungen zu EBIT addiert, um auf EBITDA zu kommen, macht das Maß noch bedeutungsloser. Diese Nutzer ignorierten die Investitionsausgaben oder nahmen an, die Firmen tätigten keine, als nutzten sich Anlagen nicht ab.
 - Viele Leveraged Takeovers der 1980er prognostizierten stetig steigende Cashflows zum Teil aus erwarteten scharfen Kürzungen der Investitionsausgaben. Werden ausreichende Investitionsausgaben nicht getätigt, ist ein stetig steigender Cashflow extrem unwahrscheinlich, und die Ergebnisse werden fast sicher sinken.
+- Analysten prüfen heute neben dem Geschäft das Geschäftsmodell und die Wirkung von Änderungen bei Umsatz, Gewinnmargen und Produktmix.
+- Wettbewerber, Lieferanten und Kunden können die Profitabilität stark beeinflussen und müssen einbezogen werden.
 
 ## Voraussetzungen
 
@@ -164,6 +213,7 @@ aktualisiert: 2026-12-11
 
 ## Regeln und Kriterien
 
+- Graham und Dodd stellen die Stabilität des Cashflows in den Mittelpunkt der Fähigkeit, Schulden in einem ungünstigen Umfeld zu bedienen. Weil eine Branche immer einen gewissen Gewinnrückgang erleiden kann, muss der Anleger das mögliche Ausmaß der Schrumpfung schätzen und mit dem Überschuss über die Zinsanforderungen vergleichen.
 
 ## Risiken und Grenzen
 
@@ -174,6 +224,8 @@ aktualisiert: 2026-12-11
 - Wer Y auf gehebelter Basis kauft, gerät in Schwierigkeiten. Soweit von den jährlichen 20 Millionen Dollar EBITDA Cash-Zinsen gezahlt werden, fehlt das Geld für Investitionsausgaben, wenn Anlagen ersetzt werden müssen. Y ginge schließlich bankrott. X könnte ein attraktiver Buyout-Kandidat sein.
 - Die Verschiebung des Anlegerblicks vom Nachsteuergewinn zu EBIT und dann zu EBITDA hat wichtige Unterschiede zwischen Geschäften verdeckt und vielen Anlegern Verluste gebracht.
 - Wege, die Zinszahlungen unter gedrückten Bedingungen aufrechterhalten, können den Ausfall hinauszögern. Sie sind tendenziell Notbehelfe, die das Unvermeidliche nur verschieben.
+- Computermodelle verlangen eine Reihe von Annahmen über die Zukunft und können eine Scheingenauigkeit erzeugen, der Graham misstraut hätte.
+- Die Betonung stabiler Cashflows trug dazu bei, dass die Leveraged-Buyout-Branche in ihrer Anfangszeit Mitte der 1970er Jahre Käufe auf nichtzyklische Firmen beschränkte. In Haussephasen wird diese Regel oft vergessen, weil Begeisterung und Optimismus die Oberhand gewinnen.
 
 ## Beispiele
 
@@ -204,6 +256,19 @@ aktualisiert: 2026-12-11
 - Union Pacific und die BNSF, früher Burlington Northern Santa Fe und heute eine Tochter von Warren Buffetts Berkshire Hathaway, sind finanziell recht stark.
 - Bei Consolidated betragen die jährlichen operativen Fixkosten 80 Millionen Dollar, davon 40 Millionen Dollar Abschreibung.
 - Leafy Tobacco hat einen Netto-Kassewert, Kasse minus alle Verbindlichkeiten, von 1,50 Dollar je Aktie. Eine teilweise liquidierende Dividende wäre möglich, das Management zeigt dazu aber keine Neigung, und ein neues Management ist in nächster Zeit nicht wahrscheinlich.
+- Lucent zog für viele gelieferte Anlagen kein Geld ein; die Verkäufe standen im Gewinn, die Kapitalflussrechnung nicht.
+- Sunbeam wies steigende Verkäufe aus, ohne den zugehörigen Cashflow.
+- Microsoft muss wenig reinvestieren und kann sein Cash frei verwenden und erzeugt einen gewaltigen Cashflow; eine Airline muss fortlaufend in neue Flugzeuge investieren.
+- Mohawk Industries wurde 2006 erstmals zu Kursen in den niedrigen 60 Dollar gekauft. Der ausgewiesene GAAP-Gewinn betrug 6,70 Dollar je Aktie, die Analyse zeigte 9 Dollar freien Cashflow. Der freie Cashflow lag höher, weil Zukäufe kleinerer Wettbewerber Größenvorteile brachten und Investitionen sowie Working-Capital-Bedarf sanken, und vor allem weil die GAAP-Abschreibung immaterieller Vermögenswerte und Goodwill den Gewinn minderte, ohne Kasse zu entziehen.
+- Mitten im gedrückten Wohnungsbaumarkt 2008 erzeugte Mohawk weiter 6 bis 7 Dollar freien Cashflow je Aktie. Die Konsolidierung hatte den früher heftigen Preiswettbewerb weitgehend beseitigt, und höhere Rohstoffkosten ließen sich an die Kunden weitergeben. Das erhielt Margen und Cashflow. Das Management hielt die Erzeugung freien Cashflows ziemlich stetig, obwohl die Branche mit der Konjunktur schwankt.
+- EchoStar ging im Juni 1995 an die Börse. Im Jahr 2000, auf dem Höhepunkt der Technikbegeisterung, hatte die Firma 3,4 Millionen Abonnenten, einen berichteten Jahresverlust von fast 800 Millionen Dollar und verbrauchte Kasse, um Infrastruktur und Kundenstamm aufzubauen. Fünf Jahre später lag die Abonnentenzahl über 12 Millionen, die Anlaufkosten lagen weitgehend zurück, und der freie Cashflow floss und wuchs, weil monatliche Abonnentengebühren ein ziemlich verlässlicher Strom sind.
+- WorldCom buchte betriebliche Aufwendungen als Investitionen und blähte die Investitionszahlen damit betrügerisch auf. Die Sachanlagen stiegen von Ende 1999 bis Ende 2000 um etwa 8 Milliarden Dollar oder 27 Prozent, nach etwa 5 Milliarden Dollar Zuwachs 1999, während der Umsatz nur um 8 Prozent stieg und sich verlangsamte.
+- Im Jahr 2000 verlor das Management die Kontrolle über die Finanzen: im besten Fall eine höchst riskante Wette auf künftiges Umsatzwachstum, im schlimmsten Fall ein berechneter Versuch, sich verschlechternde operative Margen zu verbergen, indem Aufwendungen aktiviert wurden.
+- Der Markt feierte das Gewinnwachstum von WorldCom, während die Bilanz die Anspannung bereits zeigte. Wer die Bilanz prüfte, hätte Betrug und Insolvenz nicht vollständig vorhersehen müssen, aber genug gesehen, um Aktie und Anleihen als Anlagen ohne Kapitalschutz und ohne Aussicht auf eine zufriedenstellende Rendite zu meiden.
+- United States Industrial Alcohol, 1929 bis 1938: die Erfolgsrechnung zeigt 6.782.000 Dollar Gewinn, die Bilanzen nach 8.846.000 Dollar direkt dem Überschuss belasteten Posten einen Verlust von 2.064.000 Dollar. Die Posten sind 4.500.000 Vorratsabschreibung, 3.969.000 Abschreibungen und Wertberichtigungen verschiedener Aktiva und 377.000 sonstige Anpassungen.
+- Das Working Capital derselben Gesellschaft sank um 3.192.000 Dollar von 11.336.000 auf 8.144.000, obwohl 6.582.000 Dollar aus Aktienverkäufen zuflossen. Die echte Schrumpfung beträgt 9.774.000 Dollar.
+- Bei zwölf Industriegesellschaften wurden 1919 und 1920 zusammen nur 30.000.000 Dollar dem Überschuss zugeführt, während die Vorräte um 141.000.000 stiegen und die übrigen Netto-Umlaufwerte um 101.000.000 sanken.
+- United States Rubber wies 1920 19,76 Dollar Gewinn je Stammaktie aus, zusammen mit 1919 fast 20 Dollar im zweiten Jahr und 37,36 Dollar über beide Jahre. Gleichzeitig fiel das Working Capital ohne Vorräte von plus 23.000.000 Dollar Ende 1918 auf minus 10.700.000 Ende 1920. Anlagen und Vorräte wurden stark ausgeweitet.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Korrelationsrisiko
@@ -100,6 +100,10 @@ aktualisiert: 2026-12-11
 - Werden die Value-at-Risk-Werte der Geschäftsfelder addiert, entspricht das dem komonotonen Szenario. Für ein kohärentes Risikomaß ist dieselbe Summe eine obere Schranke des Gesamtrisikos.
 - Das Poolen verschiedener Verlusttypen kann unterschiedliches Randverhalten überdecken und zeigt die Gefahr statistischer Analysen, die den datenerzeugenden Mechanismus nicht beachten.
 - Gemeinsame Schocks erzeugen Abhängigkeit zwischen den Verlusthäufigkeiten verschiedener Arten; ohne gemeinsames Modell bleibt nur die Summation der Risikomaße über bis zu 56 Verlustzellen.
+- Die Wetten von LTCM schienen oberflächlich unverbunden und hingen thematisch zusammen, jede darauf, dass die Risikoprämien von Anleihen enger werden; als ein Trade fiel, fielen alle, und der Fonds wurde ausgelöscht.
+- Einzelne Aktien sind oft billig, wenn eine ganze Branche oder Gruppe unterschiedslos verkauft wird.
+- Viele riskante Anlagen können in einer Depressionsperiode gemeinsam zusammenbrechen. Der Anleger in hoch rentierenden Papieren erlebt dann eine Phase hoher Einnahmen, die er wahrscheinlich ausgibt, und unmittelbar danach eine Flut von Kapitalverlusten.
+- Anlageverluste verteilen sich nicht gleichmäßig über die Zeit, sondern ballen sich in allgemeinen Depressionen. Das typische Anlagerisiko gleicht dem Brand- oder Seuchenrisiko und nicht unabhängigen Einzelrisiken, wie sie die Lebens- oder Feuerversicherung zugrunde legt.
 
 ## Funktionsweise
 
@@ -121,11 +125,16 @@ aktualisiert: 2026-12-11
 - Die gemischten Halbekorrelationen 1970 bis 2004 sind deutlich negativ, etwa minus 0,62 für USA/Deutschland, minus 0,59 für USA/Japan, minus 0,38 für USA/Großbritannien, minus 0,61 für Deutschland/Großbritannien, minus 0,48 für Deutschland/Japan und minus 0,49 für Großbritannien/Japan.
 - Die Aufwärts-Halbekorrelation ist eine Näherung für das Klima gemeinsam steigender Märkte. Für die Abwicklung des Reflation-Trades ist die Abwärtsumgebung der passendere Maßstab, und dort sind die Korrelationen höher.
 - Der Diversifikationswert von Hedgefonds hat abgenommen.
+- Selbst eine breite eigene Streuung nähert die Risikoteilung einer Versicherungsgesellschaft praktisch nicht an. Wichtiger noch ist, dass viele riskante Papiere gerade in der Depression gemeinsam ausfallen.
 
 ## Beispiele
 
 - Puts auf den japanischen Aktienmarkt sollten US-Aktien gegen einen Rückgang schützen, der japanische Markt fiel bis Mitte 1990 aber um 40 Prozent, ohne dass die US-Kurse wesentlich fielen; der unterstellte Gleichlauf trat nicht ein.
 - Am 19. Oktober 1987, am 16. Oktober 1989 und am 19. August 1991 hatten BMW und Siemens gleichzeitig große negative Logrenditen, und diese drei Punkte liegen im Streudiagramm unten links auf der Diagonalen.
+- Der ansteckende Einbruch der asiatischen Märkte 1997 traf gute und schlechte Firmen gleichermaßen.
+- Nach Enron wurden Versorger-Holdings als Klasse gemieden, obwohl Xcel für die Schulden der schwachen Tochter nicht haftete.
+- Sparkassen waren Anfang der 1980er als Gruppe gedrückt, Energietitel 2001 ebenfalls.
+- WaMu hatte auf steigende Hauspreise gesetzt; bei 60 Prozent der Hypotheken im Gesamtportfolio sollte der Zins binnen eines Jahres angepasst werden.
 
 ## Unterschiedliche Quellenpositionen
 

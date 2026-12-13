@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Terminal Value
@@ -265,6 +265,8 @@ aktualisiert: 2026-12-11
 - Die Ausfallwahrscheinlichkeit lässt sich mit einem Probit aus früheren Pleiten schätzen, etwa alle gelisteten Firmen 1990 und ihre bis dahin sichtbaren Merkmale gegen die Pleiten 1991 bis 1999. Firmen mit hoher Verschuldung und negativem operativem Cashflow fallen eher aus. Oder über das Anleiherating: bei einem B-Rating, im Text am Beispiel Tesla Motors, lag die Ausfallwahrscheinlichkeit von B-Anleihen über das letzte Jahrzehnt bei 36,80 Prozent, geschätzt von Altman. Das Ratingverfahren gilt nur für geratete Firmen und unterstellt, dass die Maßstäbe der Agenturen sich nicht stark geändert haben.
 - Bei Firmen, deren Gewinne negativ bleiben, kann die Annahme unendlicher Lebensdauer, die der Schätzung des Terminal Value zugrunde liegt, scheitern, weil eine Insolvenz möglich ist.
 - Exit-Multiples aus heutigen Preisen vergleichbarer Firmen führen zu groben Fehlbewertungen, wenn der Markt falsch liegt, wie beim 80-fachen Umsatz für Internetfirmen im Jahr 2000.
+- Williams' Methode verlangt nach Graham sehr große Annahmen über den künftigen Zinsverlauf, das Gewinnwachstum und den Terminal Value der Aktien, wenn das Wachstum aufhört.
+- Zwischen dem groben Charakter dieser Annahmen und der verfeinerten Mathematik klafft möglicherweise eine zu große Lücke; der Konservatismus ist nicht wirklich in den Formeln angelegt.
 
 ## Beispiele
 

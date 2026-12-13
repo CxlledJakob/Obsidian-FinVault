@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Korrelation
@@ -525,6 +525,12 @@ aktualisiert: 2026-12-11
 - Beim Value at Risk entspricht die Summe der Risikomaße über die Geschäftsfelder dem komonotonen Szenario.
 - Im fortgeschrittenen Messansatz sind Stressszenarien auch für die Korrelation zwischen Verlustarten zu ergänzen.
 - Ein natürliches Abhängigkeitsmodell für mehrere Poisson-Prozesse sind unabhängige Poisson-Schockprozesse: ein gemeinsamer Schock löst Verluste mehrerer Typen aus und macht die Anzahlen abhängig. In der Versicherung sind die Schocks Naturkatastrophen, im Kreditrisiko konjunkturelle Ereignisse wie lokale oder globale Rezessionen, im operationellen Risiko Ausfälle von IT-Systemen.
+- Viele Pair-Händler kennen die Korrelation und nicht Stationarität und Kointegration. Oberflächlich scheinen beide dasselbe zu meinen. Sie unterscheiden sich deutlich.
+- Die Korrelation zweier Preisreihen ist die Korrelation ihrer Renditen über einen Zeithorizont, konkret etwa einen Tag.
+- Sind zwei Aktien positiv korreliert, laufen ihre Kurse an den meisten Tagen wahrscheinlich in dieselbe Richtung. Über das langfristige Verhalten sagt das nichts. Die Kurse können immer weiter auseinanderlaufen, obwohl sie an den meisten Tagen gemeinsam laufen.
+- Bleiben zwei Aktien kointegriert, laufen die passend gewichteten Kurse unwahrscheinlich auseinander. Ihre Tages-, Wochen- oder sonstigen Renditen können dabei weitgehend unkorreliert sein.
+- Korrelation und Kointegration sind verschieden. Korrelation betrifft das kurzfristige Verhalten der Renditen von zwei oder mehr Aktien, Kointegration das langfristige Verhalten ihrer Preise.
+- Harry Markowitz trug in den 1950er Jahren die Auffassung bei, dass auf Grundlage eines Verständnisses der Korrelation die Hinzunahme eines risikoreichen Assets das Gesamtrisiko eines Portfolios senken kann, weil die Diversifikation zunimmt.
 
 ## Funktionsweise
 
@@ -718,6 +724,8 @@ aktualisiert: 2026-12-11
 - Das stilisierte Beispiel nutzt 1000 Firmen mit Exposure eins, Attachment Points 20, 40 und 60, also 2, 4 und 6 Prozent des Gesamtexposures, Laufzeit ein Jahr, einheitliches Loss Given Default 0,5 und einjährige Ausfallwahrscheinlichkeit 0,5 Prozent; verglichen werden eine Ausfallkorrelation von 2 Prozent und unabhängige Ausfälle, beide mit erwartetem Verlust 25.
 - In der Abbildung zum Duffie-Gârleanu-Modell steigen die Ausfallkorrelationen deutlich, wenn die Sprungintensität erhöht wird; die Überlebenswahrscheinlichkeiten der drei Parametersätze sind im Wesentlichen gleich, die Korrelationsunterschiede stammen allein aus der Abhängigkeit der Ausfallzeiten.
 - In Abbildung 9.12, Clayton-Copula, Portfoliogröße m = 100, marginale Ausfallintensität γ = 0,02 und erster Ausfall nach vier Monaten, erzeugt eine Einjahres-Ausfallkorrelation von 2 Prozent einen stärkeren Ansteckungseffekt auf die Ausfallintensität als eine Korrelation von 0,5 Prozent.
+- Im künstlichen Beispiel sind A und B kointegriert und nicht korreliert. Der Spread der Kurse kehrt nach einer Weile auf etwa 1 Dollar zurück. An den meisten Tagen bewegt sich B nicht.
+- KO und PEP kointegrieren nicht: CADF-t-Statistik −2,14 gegen den 10-Prozent-Kritikwert −3,038, Wahrscheinlichkeit unter 90 Prozent. Die Korrelation ihrer Tagesrenditen ist 0,4849, der P-Wert ist 0, die Korrelation ist statistisch signifikant.
 
 ## Unterschiedliche Quellenpositionen
 

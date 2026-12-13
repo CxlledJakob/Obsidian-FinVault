@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Market Order
@@ -59,6 +59,9 @@ aktualisiert: 2026-12-11
 
 - Ein fehlerhafter Bid von 110 Dollar kann eine Short-Market-Sell-Order auslösen, die bei 100 Dollar gefüllt wird, weil kein Bid bei 110 Dollar vorhanden war.
 - Ein wahrer Spread von 5 Dollar zwischen Ask 105 Dollar und Bid 100 Dollar kann zu klein sein, um eine Market Order zum Kauf von X und Verkauf von Y auszulösen; ein auf 6 Dollar verfälschter Spread, 20 Prozent darüber, kann sie auslösen.
+- Eine Market-on-Open- oder Market-on-Close-Order muss nicht zum historischen Eröffnungs- oder Schlusskurs der Datenreihe gefüllt worden sein.
+- Der historische Preis kann der Kurs der Primärbörse sein, zum Beispiel der New York Stock Exchange, oder ein Composite einschließlich aller Regionalbörsen. Je nach Routing weicht die Füllung von dem gezeigten Eröffnungs- oder Schlusskurs ab.
+- Diese Abweichungen bei Eröffnung und Schluss wirken gewöhnlich schwächer auf die Backtest-Performance als Fehler in Hoch und Tief, weil Letztere die Backtest-Renditen fast immer aufblähen.
 
 ## Beispiele
 

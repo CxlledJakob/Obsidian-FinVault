@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Inventory Turnover
@@ -49,6 +49,8 @@ aktualisiert: 2026-12-11
 - Der Lagerumschlag von American Funeral Supplies betrug 2010 bis 2013 4,83, 4,88, 4,76 und 4,75; die durchschnittliche Lagerdauer 76, 75, 77 und 77 Tage.
 - Die Vorräte in Prozent der Aktiva stiegen von 0,18 über 0,18 und 0,21 auf 0,22, bei Vorratsbeständen von 593, 591, 757 und 910 Millionen Dollar.
 - Die Vermögensstruktur betont die Vorräte stark: Flüssigkeiten, Kleidung und Särge werden von anderen Herstellern gekauft, selbst gefertigt wird nur eine begrenzte Linie von Grabmarkierungen.
+- Der Lebensmittel-Filialhandel trägt Elemente relativer Stabilität in sich, darunter stabile Nachfrage, gestreute Standorte und einen raschen Lagerumschlag.
+- Eine typische große Einheit in diesem Feld, sofern sie sich maßloser Expansion enthält, erleidet voraussichtlich keine gewaltigen Gewinnschwankungen. Der rasche Lagerumschlag gehört zu den Gründen, aus denen das Bild der First-National-Stores-Vorzugsaktie Anfang 1932 mit dem innewohnenden Charakter des Geschäfts übereinstimmte und schwerer wog als die höhere statistische Dividendendeckung von Studebaker.
 
 ## Funktionsweise
 

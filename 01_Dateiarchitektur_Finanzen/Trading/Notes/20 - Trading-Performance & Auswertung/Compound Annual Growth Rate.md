@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Compound Annual Growth Rate
@@ -74,6 +74,19 @@ aktualisiert: 2026-12-11
 - Die zusammengesetzte jährliche Wachstumsrate der CEA-Gewinne von 7,56 Dollar je Aktie 2015 auf 9,97 Dollar 2019 liegt knapp über 7 Prozent: 7,56 geteilt durch 9,97 ist 0,758, der Vierjahresfaktor bei 7 Prozent ist 0,763, und das reicht nicht, die Aktie als Growth-Aktie einzustufen.
 - Außergewöhnlich hohes Gewinnwachstum, bei dem das Wachstum und nicht das Unternehmensrisiko die Multiples bestimmt, liegt über 10 Prozent jährlich zusammengesetzt und das über mindestens zehn Jahre.
 - Ist die Thesaurierungsquote b konstant, muss das Dividendenwachstum dem Gewinnwachstum gleichen. Bleiben auch die Zinsen konstant, notiert die Aktie zu einem konstanten Kurs-Gewinn-Verhältnis.
+- Langfristigen Reichtum zu maximieren ist gleichbedeutend mit der Maximierung der langfristigen zusammengesetzten Wachstumsrate g. Alle Handelsgewinne werden reinvestiert, sodass die gehebelte zusammengesetzte Rate zählt.
+- Kann der Ruin, Eigenkapital null oder darunter, mit positiver Wahrscheinlichkeit eintreten, sind langfristiger Reichtum und langfristige Wachstumsrate sicher null.
+- Bei einem geometrischen Random Walk mit je 50 Prozent Chance auf plus 1 Prozent oder minus 1 Prozent pro Minute verliert ein ungehebelter Kauf, Finanzierungszins null, langfristig 0,005 Prozent oder 0,5 Basispunkte pro Minute. Die zusammengesetzte Rate ist g = m − s hoch 2 / 2 und nicht die Einperiodenrendite m, hier null.
+- Das geometrische Mittel einer Zahlenmenge ist stets kleiner als das arithmetische Mittel, außer alle Zahlen sind gleich. Ist das arithmetische Mittel der Renditen null, ist die durchschnittliche zusammengesetzte Rendite negativ.
+- Risiko senkt deshalb immer die langfristige Wachstumsrate.
+- Bei optimalem Kelly-Hebel ist die maximale zusammengesetzte Wachstumsrate g = r + S hoch 2 / 2, mit S als Sharpe Ratio des Portfolios. Höheres S hebt das maximale Eigenkapitalwachstum, sofern dieser Hebel benutzt wird.
+- Unter der Gauß-Annahme gilt für eine Strategie g(f) = r + f m − s hoch 2 mal f hoch 2 / 2. Für mehrere Strategien ist g(F*) = r + F* transponiert mal C mal F* / 2.
+- Der Kelly-Hebel f hängt nicht von der Zeitskala ab. Ob Rendite und Standardabweichung annualisiert werden, ändert f nicht.
+- Nutzt man den Kelly-Hebel, ist die langfristige zusammengesetzte Wachstumsrate eines Portfolios proportional zum Quadrat der Sharpe Ratio und nicht zur durchschnittlichen Rendite.
+- Haben zwei Portfolios dieselbe Durchschnittsrendite, ist das mit der kleineren Standardabweichung vorzuziehen, weil das Wachstum an der Sharpe Ratio und nicht an der Durchschnittsrendite hängt.
+- Ein hoch gehebeltes Niedrig-Beta-Portfolio sollte ein höheres langfristiges zusammengesetztes Wachstum erzeugen als ein ungehebeltes Hoch-Beta-Portfolio.
+- Hochfrequenzstrategien erzeugen wegen ihrer hohen Sharpe Ratios typischerweise das höchste langfristige zusammengesetzte Wachstum.
+- Das Niedrig-Beta-Portfolio wird gehebelt, um die maximale zusammengesetzte Wachstumsrate zu erreichen, nachdem es gegenüber Hoch-Beta vorgezogen wurde.
 
 ## Funktionsweise
 
@@ -149,6 +162,8 @@ aktualisiert: 2026-12-11
 - Die annualisierte Rendite von 3,4 Prozent ergibt fünfmal aufgezinst weiterhin 18,2 Prozent.
 - Plus 20 Prozent und danach minus 20 Prozent führen 100 Pfund über 120 Pfund auf 96 Pfund. Das arithmetische Mittel ist 0 Prozent, die annualisierte Rendite minus 2,02 Prozent, und minus 2,02 Prozent aufgezinst trifft 96 Pfund.
 - Bei den vier Bruttorenditen 1,10, 1,05, 0,95 und 1,20 ist der terminale Faktor 1,3167, das geometrische Mittel 1,07123 und die CAGR 0,07123. Der Durchschnitt der prozentualen Renditen ist 0,075, das arithmetische Mittel der Bruttorenditen 1,075, und 1,075 hoch 4 ergibt 1,3355 statt 1,3167.
+- SPY: mittlere Jahresrendite 11,23 Prozent, annualisierte Standardabweichung 16,91 Prozent, risikofreier Satz 4 Prozent, mittlere Überschussrendite 7,231 Prozent, Sharpe Ratio 0,4275, Kelly-Hebel 2,528. Die annualisierte gehebelte zusammengesetzte Wachstumsrate einschließlich Finanzierungskosten beträgt 13,14 Prozent. Ungehebelt ist g = 0,1123 − (0,1691) hoch 2 / 2 = 9,8 Prozent und nicht die mittlere Jahresrendite von 11,23 Prozent.
+- Für OIH, RKH und RTH liegt die maximale zusammengesetzte Wachstumsrate des Kelly-Portfolios bei 15,29 Prozent, über den 12,78 Prozent, die OIH allein als Titel mit der höchsten Einperiodenrendite erreicht.
 
 ## Unterschiedliche Quellenpositionen
 

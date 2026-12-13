@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Risk of Ruin
@@ -46,6 +46,12 @@ aktualisiert: 2026-12-01
 - Wer eine vernünftige Fehlermarge lässt, soll selbst mit seinen Verlusten nicht im finanziellen Ruin enden.
 - Wer eine Position nur dadurch anpasst, dass er immer weiter überteuerte Optionen verkauft, vergrößert sie, im Beispiel von 20 auf 48 mal 31. Eine sehr schnelle Bewegung kann er dann nicht überleben. Einem neuen Händler wird geraten, Anpassungen zu vermeiden, die die Größe erhöhen.
 - Manchmal ist die richtige Antwort, den Spread zu verkleinern und dabei Theoretical Edge aufzugeben. Wer das nicht über sich bringt, etwa verkaufte Optionen billiger zurückzukaufen, riskiert eine kurze Handelskarriere.
+- Die Maximierung der langfristigen zusammengesetzten Wachstumsrate schließt den Ruin ein, also Eigenkapital null oder darunter durch einen Verlust. Ist der Ruin irgendwann mit positiver Wahrscheinlichkeit erreichbar, sind langfristiger Reichtum und langfristige Wachstumsrate sicher null.
+- Der eingesetzte Hebel ist der kleinere aus Half-Kelly und dem Hebel, den der schlimmste historische Einperiodenverlust bei dem noch hingenommenen Einperioden-Drawdown erlaubt.
+- Ein historisch noch nie beobachtetes Szenario bleibt in den theoretischen Modellen stumm.
+- Überhebeln kann das Eigenkapital auslöschen. Bei Amaranth Advisors 2006 löschte ein Verlust von 6 Milliarden Dollar auf einem einzigen Natural-Gas-Kalenderspread das Eigenkapital des Fonds.
+- Eine Anlage verlangt das Versprechen der Kapitalsicherheit; ein hoher Grad an Gewissheit ist vorausgesetzt, auch wenn manche Anlagen Geld verlieren.
+- Selbst bei stark günstigen Chancen ist es unklug, alles auf einen einzigen Dreh zu setzen; die kleinen Vorteile zählen wenig, wenn das ganze Geld auf einer Zahl liegt.
 
 ## Funktionsweise
 
@@ -72,6 +78,12 @@ aktualisiert: 2026-12-01
 - Wer die scheinbare Überbewertung des S&P 500 durch einen Leerverkauf ausnutzen wollte, ist voraussichtlich nicht mehr im Geschäft: ein Short Anfang 1998 bei einem Kurs-Gewinn-Verhältnis von 24 verlor bis Jahresende 28,6 Prozent, ein Short Anfang 1997 verlor 33,4 Prozent und danach weitere 28,6 Prozent, und der Hedge long Russell 2000 verlor 30,8 Prozent.
 - Ein Arbitrageur, der Mitte 1983 Royal Dutch bei 10 Prozent Abschlag kaufte und Shell leerverkaufte, sah den Abschlag in sechs Monaten auf nahezu 25 Prozent steigen; war er gehebelt oder musste er die Verluste erklären, hat er sie vielleicht nicht überlebt und die Position zwangsweise geschlossen.
 - Hebel auf die etwa 7 Prozent pro Jahr aus der 30-prozentigen Fehlbewertung hätte die Durchschnittsrendite erhöht und zugleich das Risiko einer Liquidation bei weiterer Ausweitung mitgebracht.
+- Am 19. Oktober 1987 verlor der S&P 500 etwa 20,47 Prozent an einem Tag. Wer nur 20 Prozent Tages-Drawdown auf das Eigenkapital hinnimmt, hat einen Höchsthebel von etwa 1. Half-Kelly von 1,26 hätte Black Monday nicht überstanden.
+- Im August 2007 fiel Goldman Sachs Global Alpha um 22,5 Prozent. Renaissance Technologies verlor in der ersten Augusthälfte 8,7 Prozent und holte das meiste später auf. Mehrere Milliarden Dollar verschwanden in einer Woche. Kaum ein betroffener Fonds hielt Mortgage-backed Securities. Der Verkauf liquider Aktien eines angeschlagenen Fonds drückte die Kurse, andere Statistical-Arbitrage-Fonds ohne solche Papiere verloren mit und verkauften ebenfalls, sodass der Ausverkauf vom Hypothekenmarkt auf den Aktienmarkt übersprang.
+- LTCM wurde ausgelöscht, weil es hoch gehebelt weit mehr riskierte, als es verlieren konnte, und weil alle Wetten fielen, als eine fiel.
+- WaMu setzte auf einen steigenden Immobilienmarkt, gab das Subprime-Geschäft Ende 2007 auf, entließ Tausende, wies im vierten Quartal fast 2 Milliarden Dollar Verlust aus, und die Aktie verlor über das Jahr rund 70 Prozent.
+- Internet Capital Group fiel von einer Bewertung von 46 Milliarden Dollar auf 25 Cent je Aktie.
+- Federated meldete Insolvenz an, und die Anleihen stürzten.
 
 ## Unterschiedliche Quellenpositionen
 

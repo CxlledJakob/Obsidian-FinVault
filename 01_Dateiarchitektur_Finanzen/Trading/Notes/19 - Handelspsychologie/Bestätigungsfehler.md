@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Bestätigungsfehler
@@ -172,6 +172,15 @@ aktualisiert: 2026-11-29
 - Chinese Walls sollten Investmentbanker von Aktienanalysten trennen. Die technische Trennung half, die eigentliche Quelle der Verzerrung, die Vermischung von Bankgeschäft, Handel und Anlageberatung, blieb unberührt.
 - Staatliche Regulierung der Aktienresearch hält Damodaran für unklug, weil Regulierung schwerfällig ist und Nebenkosten schnell den Nutzen übersteigen. Wirksamer diskontieren Portfoliomanager und Investoren Research mit Verzerrungspotenzial oder ignorieren sie in krassen Fällen. Häuser, die nur Anlageberatung liefern, können den Bedarf an unverzerrten Bewertungen decken.
 - Bei zyklischen Firmen in der Tiefe einer Rezession vermischt sich die Cashflow-Schätzung mit der Prognose, wann die Wirtschaft dreht und wie stark der Aufschwung wird. Optimistischere Analysten kommen zu höheren Werten; diese ökonomischen Verzerrungen sind vor der Nutzung einzurechnen.
+- Double-Counting: Anleger kaufen auf den Glauben an das Management und nehmen den folgenden Kursanstieg als weiteren Beweis der Managementkraft und bieten weiter.
+- Anleger schreiben der Führung zu, was der Rest günstiger Bedingungen oder einfach Glück sein kann; objektive Tests der Managementfähigkeit sind selten.
+- Anleger lassen sich vom Gewinntrend verführen, vielleicht weil sie verführt werden wollen; weit genug in die Zukunft getragene Trends liefern jedes gewünschte Ergebnis.
+- Ab 1927 wurden Fakten und Zahlen durch eine Art Pseudoanalyse zurechtgebogen, um die Wahnvorstellungen der New Era zu stützen.
+- Die Vorstellungen davon, was ein gutes Geschäft ist, beruhen teils auf den Finanzergebnissen, teils auf der Kenntnis bestimmter Branchenbedingungen und teils auf Vermutung oder Voreingenommenheit.
+- Es liegt nahe, Branchen unter dem Durchschnitt als ungünstig gelegen zu meiden und das Umgekehrte für überlegene Ergebnisse anzunehmen. Dieser Schluss kann sich oft als ganz falsch erweisen, weil unnormal gute oder schlechte Bedingungen nicht ewig dauern.
+- Weil bei der Fortschreibung des Gewinnetrends Zahlen verwendet werden, glauben die Leute irrtümlich, das Verfahren sei mathematisch solide. Ein vergangener Trend ist eine Tatsache, ein künftiger Trend nur eine Annahme.
+- Es besteht eine starke Neigung, den Managementfaktor doppelt zu zählen. Der Kurs spiegelt die großen Gewinne, die gutes Management hervorgebracht hat, plus einen erheblichen Aufschlag für gutes Management als eigenen Posten. Das zählt denselben Trick zweimal und ist eine häufige Ursache der Überbewertung.
+- Qualitative Faktoren werden, wenn sie überhaupt erkannt werden, in den meisten Fällen überbetont. Werden Werte vor allem durch den Ausblick bestimmt, unterliegen die Urteile keinen mathematischen Kontrollen und werden fast unvermeidlich ins Extrem getrieben.
 
 ## Funktionsweise
 
@@ -238,6 +247,9 @@ aktualisiert: 2026-11-29
 - Populäre Texte zur technischen Analyse argumentieren oft, ein Muster habe Vorhersagekraft, indem sie Fälle erfolgreicher Prognosen zeigen. Wenn das Muster Vorhersagekraft hat, muss es solche historischen Erfolge geben. Diese bestätigende Evidenz ist nötig, aber nicht hinreichend, die Vorhersagekraft logisch zu erweisen.
 - Das zugehörige ungültige Schema lautet: Wenn das Muster Vorhersagekraft hat, sollte es vergangene Erfolge geben. Vergangene Erfolge gibt es, hier sind sie. Also hat das Muster Vorhersagekraft.
 - Wer Fisch bestellen will und dann Steak nimmt, weil alle anderen Steak bestellen, folgt dem Bestätigungsfehler.
+- Coca-Cola wurde auf das 45-Fache der Gewinne getrieben, weil das Vertrauen in Roberto Goizueta über die schon im Gewinn und im Kurs enthaltene Leistung hinausging.
+- Ein Oppenheimer-Analyst schrieb 1997, Coca-Cola habe absolute Kontrolle über die Nahergebnisse; als das Wachstum nachließ, erwies sich das als Mythos, und die Kontrolle bestand im Buchen von Gewinnen aus Abfüllbeteiligungen in das operative Ergebnis.
+- Graham misstraute Führungskräften und besuchte das Management ungern; manche Führungskräfte lügen.
 
 ## Unterschiedliche Quellenpositionen
 

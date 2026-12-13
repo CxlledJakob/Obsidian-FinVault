@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Leitzins
@@ -67,6 +67,8 @@ aktualisiert: 2026-12-11
 - Dieser Satz ist in den letzten Jahren stark umstritten. Die Fed senkte ihn nahe null und hebt ihn seither nur ganz leicht an.
 - Bis 1913 hatten die USA keine Zentralbank. Die Bank von England ist über drei Jahrhunderte alt. Die Panik von 1907 setzte die Ereignisse in Gang, die zum Federal Reserve System führten.
 - Geldpolitik und Staatsfinanzierung treffen den Satz der Treasuries, besonders den der Bills, unter den ersten. Geldmarktinstrumente sind untereinander stark substituierbar, deshalb schlägt eine Änderung der Bill-Sätze schnell auf die Sätze der anderen Instrumente durch.
+- In schwerer Turbulenz senkt die Fed häufig die Zinsen, um die Kurse zu stützen und das Vertrauen wiederherzustellen; die Absicht ist ein geordneter Kapitalmarkt.
+- Aggressive Fed-Taktik, der Greenspan-Put und später der Bernanke-Put, erzeugt einen Moral Hazard, der Spekulation ermutigt und Überbewertung verlängert.
 
 ## Funktionsweise
 
@@ -86,6 +88,8 @@ aktualisiert: 2026-12-11
 
 ## Risiken und Grenzen
 
+- Manche Manager sehen solche Eingriffe als Lizenz zur Spekulation.
+- Verwerfungen durch das Fed-Handeln oder durch seine Vorwegnahme können für Value-Investoren eine Gelegenheit sein, wenn sie nicht in falsche Sicherheit geraten, den Horizont halten und die Durchhaltekraft sichern.
 
 ## Beispiele
 
@@ -94,6 +98,7 @@ aktualisiert: 2026-12-11
 - Nach dem S&L-Debakel der frühen 1990er hielt die Fed die Zinsen zu lange zu niedrig und begann, einen Boom zu erzeugen. Ein weiterer Kreditschub folgte auf die Schwellenländer- und LTCM-Krise und später auf Y2K.
 - Beides ist im Rückblick leichter zu sehen. Zur jeweiligen Zeit konnten die Schritte völlig rational und sogar anerkennenswert wirken.
 - Abbildung 39.3 stellt den Fed-Funds-Satz der Taylor-Regel gegenüber und zeigt den aktuellen Satz sowie Phasen finanziellen Stresses.
+- Graham und Dodd nannten 1940 das Anhalten niedriger Zinsen als Grund, das Thema neu zu behandeln.
 
 ## Unterschiedliche Quellenpositionen
 

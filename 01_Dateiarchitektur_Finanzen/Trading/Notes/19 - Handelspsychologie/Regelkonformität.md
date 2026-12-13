@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Regelkonformität
@@ -43,6 +43,8 @@ aktualisiert: 2026-11-05
 - Ein Schleier des Nichtwissens: Wer mehr Urlaub für Direktoren erwägt, soll sich vorstellen, er wisse nicht, ob er selbst Direktor ist, und entscheide, bevor er es erfährt. Das Verfahren ist unvollkommen und kann trotzdem Anlass geben, Entscheidungen zu hinterfragen.
 - Ein Überwachungssystem gegen unerwünschtes Verhalten kann dieses Verhalten steigern. Mehr Überwachung aus dem Schluss, den Leuten sei nicht zu trauen, löst ein Wettrüsten aus.
 - Die schiefe Ebene: Nach der ersten kleinen Billigung fragwürdiger Bilanzierung, getragen von langer Beziehung und Vertrauen, fällt das Nein zur nächsten Ausweitung im folgenden Quartal schwerer, weil schon etwas Ähnliches gebilligt wurde.
+- Je stärker man manuell in das System eingreift und seine Entscheidung übersteuert, desto schlechter kann die Performance werden.
+- Zwischen Eröffnung und Schluss soll der Handel auf Autopilot laufen.
 
 ## Funktionsweise
 
@@ -63,6 +65,8 @@ aktualisiert: 2026-11-05
 
 ## Risiken und Grenzen
 
+- Extreme Ausschläge der Intraday-P&L verleiten dazu, Positionen manuell zu schließen.
+- Der Drang zum manuellen Eingriff ist besonders stark, wenn zu viel freie Zeit bleibt; andere Tätigkeiten während des Handelstags halten davon ab.
 
 ## Beispiele
 

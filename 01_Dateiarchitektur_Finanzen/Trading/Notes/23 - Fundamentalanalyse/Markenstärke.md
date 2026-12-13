@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Markenstärke
@@ -86,6 +86,14 @@ aktualisiert: 2026-11-29
 - Ein Markenname ist ein allgemeiner Wettbewerbsvorteil, der über die Zeit erworben wird, und eine Quelle höheren erwarteten Wachstums. Solche Vorteile erodieren, wenn neue Wettbewerber eintreten, statt abrupt zu verschwinden, wenn eine rechtliche Barriere fällt.
 - Ein Markenname bei Konsumgütern scheint schwerer zu überwinden als andere Vorteile und erzeugt deshalb über längere Zeit Wachstum. Ein First-Mover-Vorteil erodiert viel schneller.
 - Kompetentes Management kann den Verlust des Markenvorteils verlangsamen, nicht aufhalten, indem es neue Märkte für den bestehenden Vorteil sucht und neue Vorteilsquellen aufbaut.
+- Beim Buchwert werden üblicherweise Handelsnamen ausgeschlossen, zusammen mit Goodwill, Patenten, Konzessionen und Pachtverträgen.
+- Produktportfolios, Kundenbeziehungen, ausgebildete Arbeitskräfte und Markenbekanntheit stehen oft gar nicht in der Bilanz. Verfügbare Information erlaubt heute manchmal, diese Posten brauchbar zu schätzen.
+- Die Kosten, ein nicht durch Patente geschütztes Produktportfolio nachzubauen, lassen sich aus historischen Forschungs- und Entwicklungsdaten der Firma oder anderer Firmen der Branche schätzen.
+- Neue Produkte, neue Läden oder Markteinführungen beruhen fast immer auf detaillierten Geschäftsplänen. Diese nennen die Kosten mit brauchbarer Genauigkeit und den Nutzen eher phantasievoll. Branchenmanager mit erheblicher Erfahrung können solche Kosten schätzen.
+- Viele immaterielle Werte werden gehandelt wie Sachvermögen: Kabelfranchises, Bekleidungsmarken, neue Wirkstofffunde, Ladenketten und Musiklabels. Meist kaufen größere Firmen von kleineren. Die Preise entstehen mit Blick auf die Alternativkosten der eigenen Entwicklung.
+- Kauft eine Firma wie Liz Claiborne eine Marke, die den eigenen Hausmarken ähnelt, für 50 Cent je Dollar Umsatz, liegt das vermutlich nahe an, aber unter den Kosten, die eigenen Marken nachzubilden. Anspruchsvolle Anleger nutzen solche Private-Market-Werte, um immaterielle Werte zu bepreisen.
+- Russos Maßstab sucht Geschäfte zu vernünftigen Preisen mit überlegenen Marken, die einen echten Wettbewerbsvorteil haben.
+- Die Marken erzeugen reichlichen Free Cashflow, den eigentümergeprägte Führungen reinvestieren sollen.
 
 ## Funktionsweise
 
@@ -119,6 +127,8 @@ aktualisiert: 2026-11-29
 - Option 1, die Marke wirkt nur auf die Preissetzung: Coca-Cola behält alle übrigen Merkmale und erhält Cotts Marge von 3,29 Prozent. Die Kapitalrendite fällt auf 3,65 Prozent, das Wachstum auf 2,19 Prozent, Enterprise Value zu Umsatz auf 0,35 und der Unternehmenswert auf 12.325 Millionen Dollar. Der Markenwert ist 123.199 minus 12.325 gleich 110.874 Millionen Dollar, fast 90 Prozent des geschätzten Werts. Im stabilen Wachstum verdient Coca-Cola ohne Markenvorteil nur die Kapitalkosten.
 - Option 2, Preissetzung und Umsatzumschlag: Marge und Umsatz je Kapital werden auf Cotts Werte gesetzt, die Kapitalrendite wird 9,49 Prozent und liegt in der Hochwachstumsphase noch über den Kapitalkosten von 8,03 Prozent. Enterprise Value zu Umsatz fällt auf 1,22, der Unternehmenswert auf 42.968 Millionen Dollar, der Markenwert auf 80.231 Millionen Dollar. Der Text hält das für die realistischste Schätzung bei Coca-Cola.
 - Option 3, alle Überrenditen stammen aus der Marke: die Kapitalrendite der Hochwachstumsphase wird auf die Kapitalkosten von 8,03 Prozent gesetzt, das Wachstum fällt auf 4,82 Prozent, Enterprise Value zu Umsatz auf 0,96 und der Unternehmenswert auf 33.819 Millionen Dollar. Der Markenwert ist 89.380 Millionen Dollar. Die drei Ansätze spannen 80,2 bis 110,9 Milliarden Dollar.
+- Weetabix hat nach Marktforschung und Gesprächen mit weltweiten Wettbewerbern intensiv markentreue Kunden. Wer in England aufgewachsen ist, bleibt dem namengebenden Frühstücksflockenprodukt auffällig treu. Es ähnelt Nabisco Shredded Wheat.
+- Weetabix hatte in seinem Heimatmarkt ein stark markiertes Produkt, und die Leistung verbesserte sich unter Sir Richard George, einem Erben der kontrollierenden Familie.
 
 ## Unterschiedliche Quellenpositionen
 

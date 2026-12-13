@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Durchschnittsvolumen
@@ -41,6 +41,9 @@ aktualisiert: 2026-10-30
 - Volumen klar unter dem Durchschnitt zeigt schon, dass eine Stauzone läuft. Die Pivots helfen nur, Boden und Decke zu sehen.
 - Zwei Kerzen mit ähnlicher Spanne und deutlich unterschiedlichem Volumen werden gegeneinander gelesen, nicht gegen eine feste Zahl.
 - Im Equivolume-Chart wird das Volumen normalisiert, indem das Volumen der Periode durch die Summe des gesamten auf dem Chart gezeigten Volumens geteilt wird.
+- Das durchschnittliche Tagesvolumen ist ein übliches Liquiditätsmaß. Die Lookback-Periode für den Durchschnitt wählt der Händler.
+- Als Faustregel soll jede Order 1 Prozent des durchschnittlichen Tagesvolumens nicht überschreiten, damit der Market Impact begrenzt bleibt.
+- Bei Large Caps aus dem S&P 500 erreicht ein unabhängiger Händler diese Schwelle von 1 Prozent selten.
 
 ## Funktionsweise
 
@@ -79,6 +82,7 @@ aktualisiert: 2026-10-30
 - Im GBP/USD auf der Stunde lag das Volumen der Stauung unter der gepunkteten Durchschnittslinie.
 - Beim Hanging Man sprang das Volumen deutlich über den Durchschnitt.
 - Der Dow kletterte nach der Akkumulation auf durchschnittlichem Volumen ohne besondere Extreme.
+- IRN aus dem S&P 600 SmallCap hatte zum Zeitpunkt des Textes ein Dreimonats-Durchschnittsvolumen von etwa 51.000 Stück und schloss bei 4,45 Dollar. 1 Prozent davon sind 510 Aktien im Wert von nur 2.269 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

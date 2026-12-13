@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Technologierisiko
@@ -46,12 +46,26 @@ aktualisiert: 2026-11-29
 - Exklusive Rechte an einer heute nicht tragfähigen Technologie in einem riskanten Geschäft können sehr viel wert sein.
 - Was ein Projekt in der statischen Analyse unattraktiver macht, kann die Rechte wertvoller machen. Mehr Unsicherheit über Marktgröße und Überschussrenditen erhöht das Projektrisiko und kann den Optionswert trotzdem steigern.
 - Ein plötzlicher technologischer Wandel kann den Projektwert sprunghaft heben oder senken und bricht die Annahme eines stetigen Diffusionsprozesses mit konstanter Varianz.
+- Wegen des Internets ist der Wettbewerbsgraben des Zeitungsgeschäfts, das ein Jahrzehnt zuvor als sehr gutes Geschäft galt, schneller erodiert, als fast jemand erwartet hatte.
+- In raschem technologischem Wandel müssen Anleger auch bei Firmen wachsam sein, die selbst keine Technologie sind, sondern nur davon betroffen sind.
+- Die guten Geschäfte von heute müssen nicht die von morgen sein.
+- 1913 machten Eisenbahn- und Straßenbahnpapiere den Großteil der Anlageanleihen und -aktien aus.
+- Patentschutz, geografische Vorteile oder günstige Arbeitsbedingungen müssen nicht von Dauer sein.
+- Die Ursache zurückbleibender Branchen 1923 bis 1929 war gewöhnlich die Entwicklung konkurrierender Produkte oder Dienste, so bei Kohle, Baumwollwaren und Straßenbahnen, oder übermäßige Produktion und zerrüttende Handelspraktiken.
+- Branchen, die eine sich entwickelnde Nachfrage begünstigte, wurden durch noch schnelleres Angebotswachstum zerrüttet: Radio, Luftfahrt, elektrische Kühlung, Busverkehr und Seidenstrümpfe.
+- Trotz leidlicher Stabilität der Automobilbranche insgesamt unterlag der einzelne Hersteller außerordentlichen Schwankungen, vor allem durch die Launen der Publikumsneigung. Die stabile Gewinnreihe von Studebaker bewies keine besondere und dauerhafte Immunität gegen die Wechselfälle, denen die meisten Wettbewerber unterlagen.
+- Greenberg fragt in der qualitativen Prüfung, ob das Geschäft von einer neuen Technologie oder von wechselndem Verbrauchergeschmack untergraben werden kann.
+- Er fragt weiter, ob es von Importen, von Wal-Mart oder von einem durch das Internet ermöglichten Geschäftsmodell erdrückt wird.
+- Es gibt globale Wettbewerber und disruptive neue Technologien; Technologiefirmen müssen sich ständig neu erfinden.
+- Finanzfirmen haben außergewöhnliche neue Produkte entwickelt, die bis dahin profitabel waren, nun aber auf die Probe gestellt werden.
+- Selbst die stabilsten Geschäfte können überraschen.
 
 ## Funktionsweise
 
 
 ## Voraussetzungen
 
+- Geringes Risiko technologischer Veraltung gehört zu den Merkmalen, die ein Geschäft allgemein als gutes Geschäft ausweisen.
 
 ## Anwendung im Trading
 
@@ -69,6 +83,11 @@ aktualisiert: 2026-11-29
 - Viele Wissensprodukte sind beim ersten Erstellen sehr teuer und digital danach billig zu vervielfältigen. Microsoft gibt jährlich Milliarden für Forschung aus, die Vervielfältigung der Software ist äußerst billig, und nahezu jeder zusätzliche Umsatzdollar erhöht Gewinn und Cashflow. Wissensfirmen können eine Zeit lang steigende statt sinkende Erträge haben.
 - Hat eine Firma das Patent auf eine neue Festplatte und heute einen positiven Kapitalwert für ein Werk, kann sie trotzdem warten, wenn die Fertigungstechnik im Fluss ist, weil bessere Technik die erwarteten Cashflows und den Projektwert heben kann. Dem stehen die entgehenden Cashflows gegenüber.
 - Gillette könnte die Varianz eines neuen Klingenprojekts aus der Varianz ähnlicher früherer Projekte schätzen. Für ein Softwareprojekt kann die durchschnittliche Varianz der Firmenwerte in der Softwarebranche dienen.
+- Bis 1925 war ein großer Teil der Anlage in Straßenbahnen durch das Automobil gefährdet, aber selbst dann bestand keine Neigung, eine ähnliche Bedrohung der Dampfeisenbahnen zu erkennen.
+- Noch um 1936 erkannte der Markt die kritischen Veränderungen in der Lage der Eisenbahnanleihen und der Eisenbahnaktien nicht.
+- Der Markt bevorzugte Branchen, die bald Gegenwind bekamen, darunter Radio und Kühlschränke 1927.
+- Chemieaktien waren wegen ihres Wachstums durch Forschung bevorzugt, Luftfahrt wegen des Zustroms von Rüstungsaufträgen.
+- Coca-Cola galt Ende 1993 wegen Preissetzungsmacht und internationalem Wachstum als das feinste Geschäft der Welt; von 1996 bis 2002 waren die Gewinne flach.
 
 ## Unterschiedliche Quellenpositionen
 

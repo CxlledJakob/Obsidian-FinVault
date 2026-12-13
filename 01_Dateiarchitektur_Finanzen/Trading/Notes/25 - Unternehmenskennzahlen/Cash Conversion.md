@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Cash Conversion
@@ -47,6 +47,9 @@ aktualisiert: 2026-11-29
 - Operativer Cashflow zu operativem Gewinn und zu den Net Operating Assets prüft, ob der Gewinn in Cash übergeht. Die Bilanzierung verändert den operativen Cashflow nicht, ungerechtfertigte Accruals aber das Verhältnis.
 - Der operative Cashflow selbst kann manipuliert werden.
 - Bei Enron und WorldCom fiel der operative Cashflow vor dem Zusammenbruch dramatisch relativ zum operativen Gewinn.
+- Verluste, die allein im Rückgang des Vorratskontos bestehen, sind weniger ernst als Verluste, die durch höhere kurzfristige Verbindlichkeiten finanziert werden müssen. Übersteigt der Vorratsabbau die Verluste, sodass die Kasse steigt oder die Verbindlichkeiten sinken, kann die Finanzlage trotz der Verluste gestärkt sein.
+- Bei der Schätzung des Zerschlagungswerts werden Vorräte gewöhnlich mit etwa 50 bis 75 Prozent des Bilanzansatzes angesetzt, auch bei Bewertung zum niedrigeren Wert aus Kosten oder Markt.
+- Mindestens die Hälfte eines Vorratsrückgangs kann allein auf gefallenen Stückpreisen beruhen, wenn die physische Menge kaum kleiner ist. Plymouth Cordage stellte nach 1932 selbst auf die Normalbestand-Bewertung um. Der Analyst kann die Preiswirkung nur allgemein und nicht exakt herausrechnen, weil ihm die Daten für eine Normalbestand-Rechnung aller Gesellschaften fehlen.
 
 ## Funktionsweise
 
@@ -68,6 +71,9 @@ aktualisiert: 2026-11-29
 - Sunbeam wies 1997 einen Gewinn von 109 Millionen Dollar aus, der operative Cashflow war minus 8,2 Millionen Dollar.
 - Microsoft, Quartal bis 30. September 1999: Umsatz 5,384 Milliarden Dollar nach 4,193 Milliarden im Vergleichsquartal, Jahresüberschuss 2.191 nach 1.683 Millionen, operativer Cashflow 1.990 nach 2.584 Millionen. Der passiven Rechnungsabgrenzung wurden 1.253 Millionen zugeführt und 1.363 Millionen aus Vorperioden erfolgswirksam, 1998 waren es 1.010 und 765 Millionen.
 - Eastman Kodak, drei Quartale 1998: Umsatz 9,843 Milliarden nach 10,759 Milliarden, Jahresüberschuss 1.118 nach 749 Millionen, operativer Cashflow 438 nach 865 Millionen. Forderungen stiegen um 216 nach 57 Millionen, Vorräte um 334 nach 156, Verbindlichkeiten ohne Kredite sanken um 553 nach 285 Millionen.
+- Manhattan Shirt wandelte 1930 bis 1932 den größeren Teil der Vermögenswerte in Kasse und erlitt dabei einen viel kleineren Verlust, als ein konservativer Käufer angesetzt hätte. Kasse und Anleihen zum Markt stiegen von 885.000 auf 1.961.000 Dollar, die Vorräte fielen von 4.330.000 auf 1.289.000, die kurzfristigen Verbindlichkeiten von 2.574.000 auf 100.000.
+- Plymouth Cordage, Grahams Rechnung der in Kasse verwandelten Aktiva: Vorratsabbau 3.000.000 Dollar mit erwartetem Verlust 1.000.000, Forderungsabbau 1.800.000 mit erwartetem Verlust 350.000, Anlagenabbau 1.000.000 mit erwartetem Verlust 750.000, zusammen 5.800.000 gegen erwartete 2.100.000. Der tatsächliche Verlust war 800.000, der Nettoerlös 5.000.000, der Gewinn auf Liquidationswertbasis 1.300.000. Verwendet wurden 700.000 für Stammdividenden, 2.500.000 zur Tilgung von Verbindlichkeiten, 300.000 zur Einlösung von Vorzug, 500.000 zur Einziehung von Stamm und 1.000.000 zur Erhöhung der Kasse. Vom Liquidationswertgewinn entfallen 700.000 auf Dividenden und 600.000 auf einen höheren Liquidationswert.
+- Die Vorräte von Plymouth Cordage fielen vom 30. September 1929 bis 30. September 1932 von 8.059.000 auf 3.150.000 Dollar, um 60 Prozent. Die Faserpreise fielen um mehr als 50 Prozent, und die physische Menge an Fasern, Seilen und Bindfaden war 1932 vermutlich nicht viel kleiner als 1929.
 
 ## Unterschiedliche Quellenpositionen
 

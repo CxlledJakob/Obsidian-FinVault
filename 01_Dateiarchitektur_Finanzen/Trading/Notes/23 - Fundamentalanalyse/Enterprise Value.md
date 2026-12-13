@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Enterprise Value
@@ -177,6 +177,25 @@ aktualisiert: 2026-12-01
 - Im Discounted Cashflow ist der Firmenwert der Barwert der erwarteten Cashflows an die Firma, abgezinst mit einem risikoadjustierten Satz. Zieht man die Schulden ab, bleibt der Eigenkapitalwert.
 - Bei konsistenten Annahmen zu Wachstum und Verschuldung ergibt der Firmenwert abzüglich der ausstehenden Schulden denselben Eigenkapitalwert wie die direkte Bewertung des Eigenkapitals.
 - Der Buchwert des Eigenkapitals ist ein reines Bilanzkonstrukt und bedeutet für sich wenig. Firmen wie Google und Apple notieren zu Marktpreisen, die ein Mehrfaches ihrer Buchwerte sind. Am anderen Ende notieren Firmen deutlich unter dem Buchwert.
+- Im zweiten Quartal 2006 waren Winn-Dixie-Anleihen unter 60 Cent je Dollar zu haben. Das Unternehmen war damit effektiv mit unter 450 Millionen Dollar bewertet, etwa 5 Prozent des Umsatzes von 9,9 Milliarden Dollar. Das war ein seltenes zeitgenössisches Beispiel, ein Unternehmen zum Net Working Capital zu kaufen oder eines, dessen Mark-to-Market-Enterprise-Value unter 10 Prozent des Umsatzes lag.
+- Winn-Dixie trat im Dezember 2006 aus dem Konkurs aus. Bis zum Ende des zweiten Quartals 2007, im Gefolge des Austritts, hatte sich der Enterprise Value auf 1,4 Milliarden Dollar verdreifacht.
+- Der Fortführungswert von MCI wurde auf etwa 12 bis 15 Milliarden Dollar geschätzt, der Liquidationswert auf nur 4 Milliarden Dollar. 2005 verkauften die Eigentümer nach dem Konkurs das Unternehmen für etwa 8,4 Milliarden Dollar an Verizon, komfortabel mehr als der durch die Reorganisation vermiedene Liquidationswert.
+- Bei Adelphia erreichte die Schuld das Elffache der Marktkapitalisierung, verglichen mit 1,28 bei Comcast und 0,45 bei Cox Communications.
+- GPA hatte auf dem Höhepunkt 280 Flugzeuge an 83 Fluggesellschaften verleast und bestellte 1990 700 neue Flugzeuge im Wert von 17 Milliarden Dollar. Mit etwa 10 Milliarden Dollar Schuld aus dieser Bestellung fiel die Schuld auf etwa die Hälfte ihres Nennwerts. Nach der Übernahme der Verpflichtungen durch GE handelten die Anleihen nahezu zu pari.
+- EchoStar hatte im Jahr 2000 bei 3,4 Millionen Abonnenten einen Enterprise Value von etwa 30 Milliarden Dollar, gerechnet als Marktwert des Eigenkapitals plus Nettoschulden, und einen berichteten Jahresverlust von fast 800 Millionen Dollar.
+- Fünf Jahre später lag die Abonnentenzahl über 12 Millionen, und der Enterprise Value betrug 2005 nur noch 17 Milliarden Dollar, obwohl der freie Cashflow floss und wuchs.
+- Drei Industriefirmen mit derselben Ertragskraft von 1.000.000 Dollar erscheinen allein wegen der Kapitalstruktur verschieden wert: Company A ohne Schulden 12.000.000 Dollar, Company B mit 6.000.000 Dollar Anleihen zum Nennwert und Aktien von 9.000.000 Dollar zusammen 15.000.000 Dollar, Company C mit 12.000.000 Dollar Anleihen und Aktien von 6.000.000 Dollar rechnerisch 18.000.000 Dollar.
+- Der faire Wert eines Unternehmens lässt sich nicht willkürlich erhöhen oder senken, indem die Anteile von Vorrangtiteln und Stammaktien umgestellt werden. Die Kapitalstruktur wird von den Kontrollierenden frei bestimmt, die Bewertungsannahmen sind aber nicht in jedem Fall haltbar.
+- Weil die Anleihen von Company C nicht sicher sind, verkaufen sie sich wahrscheinlich mit erheblichem Abschlag vom Nennwert, und die übermäßige Anleihe kann verhindern, dass die Aktie das Zwölffache verdient. Zusammen können Anleihen und Aktien dann weniger als 15.000.000 Dollar oder sogar weniger als 12.000.000 Dollar erlösen, also weniger als die weniger verschuldeten Varianten.
+- Eine spekulative Kapitalstruktur kann das ganze Unternehmen in guten Zeiten relativ hoch bewerten lassen und in der Depression stärker unterbewerten. Sind Anleger nachlässig genug und Spekulanten enthusiastisch genug, können die Titel von Company C am Markt 18.000.000 Dollar oder mehr erzielen. Eine solche Lage wäre ungerechtfertigt und unsolide.
+- Die Bilanz nennt Menge und Art der in einem Geschäft gebundenen Mittel. Bei einem wirtschaftlich lebensfähigen Unternehmen sind diese Mittel die Grundlage seiner Erträge. Im Wettbewerb kann eine Firma ohne Mittel im Allgemeinen keine wesentlichen Gewinne erwarten.
+- Ist das Unternehmen wirtschaftlich nicht lebensfähig, zeigt die Bilanz, welche Mittel sich in der Liquidation zurückholen lassen und wie viel Kasse sie bringen könnten.
+- Eine spekulative oder marginale Lage der Stammaktie kann aus jeder Ursache entstehen, die den für den Stamm verfügbaren Anteil am Rohertrag auf ein unternormales Maß drückt und damit einen unternormalen Wert des Stamms im Verhältnis zum Geschäftsvolumen schafft.
+- Ungewöhnlich hohe Betriebs- oder Produktionskosten haben dieselbe Wirkung wie überhöhte vorrangige Lasten: sie kürzen den Anteil am Rohertrag, der für den Stamm übrig bleibt.
+- Auch ohne vorrangige Papiere entstehen Möglichkeiten wie bei spekulativer Kapitalisierung, wenn der Marktwert der gesamten Stammausgabe im Verhältnis zur Größe des Geschäfts klein ist.
+- Gimbel Brothers, September 1939, ist das Bild spekulativer Kapitalisierung: Anleihen zum Nennwert 26.753.000 Dollar, Vorzüge 9.850.000 Dollar, Stamm 7.816.000 Dollar, Gesamtkapitalisierung 44.419.000 Dollar, Umsatz in den zwölf Monaten bis 31. Juli 1939 87.963.000 Dollar.
+- Mandel Brothers hatte keine vorrangigen Papiere, aber der gesamte Stammwert von 1.485.000 Dollar bei 17.883.000 Dollar Umsatz verlieh ähnliche spekulative Möglichkeiten, in geringerem Grad. Die Mieten 1937 von 867.000 Dollar waren anteilig viel höher als Gimbels 1.401.000 Dollar und entsprachen zu einem guten Teil vorrangigen Papieren.
+- Staley: selbst bei 50 Dollar je Stammaktie 1933 wäre die Struktur spekulativ geblieben, weil Anleihen und Vorzüge zum Nennwert über 90 Prozent der Summe ausgemacht hätten.
 
 ## Funktionsweise
 
@@ -343,6 +362,9 @@ aktualisiert: 2026-12-01
 - Im Januar 1990 war das Geschäft von Harcourt fast sicher 1,4 bis 1,7 Milliarden Dollar wert, vielleicht mehr; General Cinema bot ein Jahr später 1,5 Milliarden, und die Nachranganleihen sollten fast 50 Cent je Dollar erhalten. Der Nennwert der vorrangigen Schuld betrug nur etwa 800 Millionen, sodass 600 bis 900 Millionen Dollar Wert 950 Millionen Dollar Nachrangschuld gegenüberstanden, gehandelt zu 25 Cent.
 - Anleger in die vorrangigen Ansprüche von AM International erhielten bei der Reorganisation erhebliche Beträge des überschüssigen Cash; Anleger in der ersten Braniff-Insolvenz 1983 erhielten Zertifikate eines Liquidating Trust, hinterlegt durch ein direktes Interesse an Flugzeug-Assets.
 - Die Bank of New England hatte etwa 700 Millionen Dollar Nennwert vorrangiger und nachrangiger Schuldverschreibungen mit einem Marktwert von weniger als 100 Millionen Dollar, während die nachrangige Stammaktie etwa 250 Millionen Dollar Marktkapitalisierung hatte.
+- Dodge Brothers verkaufte 1925 Titel mit 160.000.000 Dollar Kapitalbetrag an Anleihen und Vorzugsaktien und etwa 50.000.000 Dollar Marktwert der Stammaktie. Die materiellen Nettoanlagen betrugen nur 80.000.000 Dollar, der Durchschnittsgewinn etwa 16.000.000 Dollar. Ein schwerer Gewinnrückgang 1927 zeigte die Unsolidität; 1928 übernahm Chrysler die Gesellschaft.
+- Im Januar 1933 betrug die gesamte Kapitalisierung von A. E. Staley 6.150.000 Dollar und die von American Maize Products 6.000.000 Dollar. Staley verkaufte sich je Dollar Nettoanlagen nur zu einem Drittel so hoch wie American Maize. Die Nettoanlagen betrugen 15.000.000 gegen 4.827.000 Dollar.
+- Bei Mohawk Rubber bewertete der Kurs von 15 im Jahr 1927 den nachrangigen Titel mit nur 300.000 Dollar, hinter 1.960.000 Dollar Vorzugsaktien.
 
 ## Unterschiedliche Quellenpositionen
 

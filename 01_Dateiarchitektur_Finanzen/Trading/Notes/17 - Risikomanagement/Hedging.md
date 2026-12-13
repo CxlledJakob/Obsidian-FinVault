@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Hedging
@@ -394,6 +394,28 @@ aktualisiert: 2026-12-11
 - Ein Derivat heißt erreichbar, wenn eine dynamische Strategie in gehandelten Basiswerten seine Auszahlung repliziert; Modelle, in denen jedes Derivat erreichbar ist, heißen vollständig.
 - Ein Claim mit beschränkter Auszahlung ist genau dann erreichbar, wenn die Menge der zulässigen Werte aus einer einzigen Zahl besteht; ein arbitragefreier Markt ist genau dann vollständig, wenn es genau ein äquivalentes Martingalmaß gibt. Das ist der zweite Hauptsatz der Preistheorie.
 - Realistische Modelle der Dynamik finanzieller Zeitreihen sind typischerweise unvollständig; Konzepte, die das Restrisiko durch eine Handelsstrategie mildern und für den Rest einen Preis vorschlagen, werden auf kreditrisikobehaftete Papiere noch kaum systematisch angewendet.
+- Eine gehegte Position ist weniger riskant als eine ungehegte und erzeugt entsprechend kleinere Renditen, die den persönlichen Anforderungen nicht genügen können.
+- Ein dollarneutrales Portfolio, also gleiche Marktwerte long und short, oder ein marktneutrales Portfolio braucht doppelt so viel Kapital oder Hebel wie ein reines Long- oder Short-Portfolio.
+- Ob direktionale Trades oder dollarneutrale, also gehegte oder Pair-Trades, infrage kommen, hängt vom verfügbaren Kapital oder Hebel ab.
+- GLD bildet den Spotpreis von Gold ab, GDX einen Korb von Goldminenaktien. Dass sich ihre Preise im Gleichschritt bewegen, ist der Grund für das Paar.
+- Die Kointegrationsanalyse, nach der der Spread long GLD und short GDX auf dem Trainingsset mean-reverting ist, steht in Kapitel 7. Hier legt die Regression nur die Hedge Ratio fest. Danach kommen Ein- und Ausstiegsschwellen.
+- Die Hedge Ratio ist die Zahl der Stücke des zweiten Titels je einem Stück des ersten. Sie kommt aus einer Regression der beiden Preisreihen.
+- Long 1 Stück GLD und short 1,6766 Stück GDX ergeben eine stationäre Portfolioreihe. Die OLS-Beziehung ist GLD = 1,6766 mal GDX plus z, und z = GLD − 1,6766 mal GDX ist der Spread, der stationär sein soll.
+- Ob zwei Reihen kointegriert sind und welches die optimale Hedge Ratio ist, prüft der kointegrierende erweiterte Dickey-Fuller-Test, die Funktion cadf.
+- Die einfachsten kointegrierenden Futures-Paare sind Kalenderspreads: long und short Futures auf denselben Basiswert mit verschiedenen Fälligkeiten. Bei Anleihen entsprechend long und short desselben Emittenten mit verschiedenen Laufzeiten.
+- Graham und Dodd hielten Hedging neben der Diversifikation für einen Schutz der Abwärtsseite eines ganzen Portfolios, zusätzlich zur Risikobegrenzung jeder einzelnen Anlage.
+- Hedgefonds versuchen Portfoliorisiken durch Leerverkauf ähnlicher, aber höher bewerteter Papiere, durch Puts auf Einzeltitel oder Indizes und durch Diversifikation auszugleichen.
+- Ein so gebautes Portfolio kann theoretisch gute mögliche Rendite bei begrenztem Risiko haben, die seine Einzelpositionen nicht haben.
+- Bestimmte Arten von Arbitrage- und Hedging-Geschäften, bei denen der Verkauf eines Papiers gegen den Kauf eines anderen steht, gelten als Anlageoperationen. Das Element der Sicherheit liefert die Verbindung von Kauf und Verkauf.
+- Das erweitert den gewöhnlichen Begriff der Anlage, ist aber völlig logisch.
+- Der Anlagecharakter wohnt nicht immer dem Papier an sich inne. Bei diesen Geschäften entsteht die Sicherheit aus der Kombination und nicht aus dem einzelnen Papier.
+- Bei eindeutig verwandten Titeln lässt sich ein Tausch allein nach den jeweiligen Vorzügen innerhalb dieser Lage beurteilen. Die Verantwortung, in die Lage einzutreten oder darin zu bleiben, muss der Analyst nicht übernehmen.
+- Preisabweichungen dieser Art entstehen häufig, weil der Markt vertragliche Bestimmungen nicht erkennt, und weil spekulative Märkte die Stammaktien beachten und die Senior-Titel vernachlässigen. Sie laden zu direkten Täuschen und zu Hedge-Geschäften ein.
+- Eines der vier Felder, auf die Graham positive Schlüsse beschränkt, sind eindeutige Preisabweichungen zwischen verwandten Titeln, die einen Tausch, einen Hedge oder eine Arbitrage rechtfertigen.
+- Einen Tausch soll der Analyst nur empfehlen, wenn der zu kaufende Titel für sich attraktiv ist oder zwischen den beiden Titeln ein bestimmtes vertragliches Verhältnis besteht.
+- Manche amerikanischen Anleger sichern jedes Fremdwährungsengagement in US-Dollar ab. Russo hält die Interessen der Anleger besser gewahrt, wenn die Währungsbestände gestreut werden, weil Amerikaner bei den Gütern und Diensten, die sie kaufen, mehreren Währungen ausgesetzt sind.
+- Selbst wer hedgen will, tut sich überraschend schwer, den passenden Hedge zu bestimmen, weil die meisten Firmen in mehreren Ländern mit verschiedenen Währungen arbeiten.
+- Die zwingendsten Anlagegelegenheiten entstehen oft gerade dann, wenn die Währungen taumeln und ein Hedge deshalb teuer ist.
 
 ## Funktionsweise
 
@@ -478,6 +500,9 @@ aktualisiert: 2026-12-11
 - Die klassische durationsbasierte Strategie gegen Zinsrisiko heißt Immunisierung: der Assetmanager legt Mittel so in Anleihen an, dass die Duration des Gesamtportfolios aus Anleiheinvestition und Verbindlichkeiten null ist.
 - Duration null bedeutet, dass die Position gegen Parallelverschiebungen der Zinskurve immunisiert ist; anderen Arten von Änderungen der Zinskurve bleibt sie ausgesetzt.
 - Eine Long-Position in einem Devisentermingeschäft ist gleichwertig zu einer Long-Position in einer ausländischen und einer Short-Position in einer inländischen Nullkuponanleihe.
+- Die Hedge Ratio zwischen GLD und GDX wird nur auf dem Trainingsset durch lineare Regression der adjustierten Schlüsse von GLD auf GDX geschätzt. Die Hedge Ratio ist das Beta.
+- Der Spread ist der adjustierte Schluss von GLD minus Hedge-Ratio mal den adjustierten Schluss von GDX.
+- Graham arbitragierte, indem er eine Aktie verkaufte und gleichzeitig eine andere kaufte oder Aktien gegen die Wandelanleihen desselben Emittenten handelte und so einen Gewinn einschloss, der so nahe an einer Garantie lag, wie die Wechselfälle der Finanzmärkte es zuließen.
 
 ## Voraussetzungen
 
@@ -554,6 +579,10 @@ aktualisiert: 2026-12-11
 - Für europäische Optionen mit gleichem Strike und gleicher Fälligkeit muss die Differenz aus Callpreis und Putpreis gleich dem Barwert der Differenz aus Forwardpreis und Strike sein: (C minus P) gleich (F minus X) geteilt durch (1 plus r mal t). Der Forwardpreis der Aktie ist S mal (1 plus r mal t) minus D. Die Identität setzt die Gutschriften einer bis zum Verfall gehaltenen Conversion mit den Belastungen gleich: Callpreis samt Zins darauf, Dividenden und Strike gegen Putpreis, Aktienkurs und die Zinsen auf beide.
 - Bei Futures mit Futures-Type-Settlement ist der effektive Zins null, und es gibt keine Dividenden, also C minus P gleich F minus X. Stehen der Dezember-100-Call bei 5,25 und der Put bei 1,50, ist die Differenz 3,75, und der Dezember-Future muss 103,75 sein. Handelt er bei 104,00, ist 3,75 ungleich 4,00; alle wollen den billigeren synthetischen Long kaufen und den teureren Future verkaufen. Ohne Transaktionskosten ist der Arbitragegewinn 0,25. Die Parität kehrt zurück, wenn der Call auf 5,50 steigt, der Put auf 1,25 fällt, der Future auf 103,75 fällt oder eine Kombination daraus eintritt.
 - Bei Stock-Type-Settlement von Futures-Optionen, üblich an den meisten nordamerikanischen Terminbörsen, wird mit dem Zins abdiskontiert: (C minus P) gleich (F minus X) durch (1 plus r mal t). Die Form ohne Zins wird typischerweise an Terminbörsen außerhalb Nordamerikas verwendet. Beim täglichen Settlement können die Volatilitätswerte uneinheitlich sein, die Settlement-Preise sollen aber zur Put-Call-Parität passen. In Abbildung 15-2, Euro-Bund-Optionen an der Eurex, ist die Parität in jeder Zeile eingehalten. Diese Optionen sind amerikanisch; bei Futures-Type-Settlement besteht effektiv kein Unterschied zwischen europäischer und amerikanischer Option.
+- Statt Puts und Calls nur über Black-Scholes zu bepreisen, lassen sie sich nach Aufwärtspotenzial, Abwärtsrisiko und der Wahrscheinlichkeit der Szenarien prüfen; eine billige Option kann die Risiko-Rendite-Eigenschaften einer Value-Anlage haben.
+- Bei internationalen Anlagen ist das Fremdwährungsrisiko zu bedenken und ein Hedge zu erwägen.
+- Vergleiche eines nicht wandelbaren Vorzugs mit der Stammaktie derselben Firma sind nur verlässlich, wenn der Vorzug kumulative Dividenden trägt.
+- Bei außergewöhnlicher Prosperität kann die Stammaktie am Ende deutlich mehr wert sein als der Vorzug. Dazwischen liegt eine Phase, in der die Vorzugsdividende wieder einsetzt und die Rückstände getilgt werden. Das begünstigt den Vorzug direkt und setzt seinen Marktwert eine Zeit lang wahrscheinlich weit über den der Stammaktie. Bei spürbarer Besserung sollte der auf niedrigem Niveau gekaufte Vorzug besser abschneiden als die Stammaktie.
 
 ## Risiken und Grenzen
 
@@ -593,6 +622,10 @@ aktualisiert: 2026-12-11
 - Als Forbes nach dem amerikanischen Börsencrash 1978 die Black-Scholes-Merton-Formel verantwortlich machte, sagte Scholes, nicht so sehr die Formel sei schuld gewesen, sondern dass die Händler im Umgang mit ihr noch nicht erfahren genug gewesen seien.
 - Durationbasiertes Hedging bleibt bei Praktikern beliebt, ist theoretisch aber wenig befriedigend.
 - Im Nominalwert-Ansatz würde eine durch ein gegenläufiges Devisentermingeschäft abgesicherte Fremdwährungsposition als das Doppelte des Risikos der ungesicherten Position gezählt, weil Long und Short nicht verrechnet werden.
+- Graham und Dodd würden Hedgefonds missbilligen, die auf makroökonomischen Einschätzungen oder spekulativen kurzfristigen Strategien beruhen; solche Fonds erzeugen Gelegenheiten, wenn sie unterbewertete Papiere meiden oder verkaufen.
+- Illiquidität, fehlende Transparenz, riesige Größe, eingebetteter Hebel und hohe Gebühren mancher Hedgefonds wären Warnzeichen; value-orientierte Auswahl würden sie wahrscheinlich billigen.
+- Die übliche Gebühr ist 1 bis 2 Prozent des verwalteten Vermögens jährlich plus 20 Prozent der Gewinne, manchmal mehr; das verwaltete Vermögen lag nahe 2 Billionen Dollar.
+- Anfang der 1990er war ein Hedge der norwegischen Aktien, deren Kurse nach einer vom Golfkrieg ausgelösten Schifffahrtskrise eingebrochen waren, untragbar teuer, weil er weitere Rückgänge der skandinavischen Währungen einpreiste. Die Währung war zusammen mit den Aktien unterbewertet, und das Ende des Golfkriegs wäre für beide bullish gewesen.
 
 ## Beispiele
 
@@ -668,6 +701,21 @@ aktualisiert: 2026-12-11
 - Im Ausfall ist der Hedge (–2,5) · 0,6 + (50/21) · 1,05 = 1, ohne Ausfall (–2,5) · 1 + (50/21) · 1,05 = 0, also jeweils gleich der Optionsauszahlung.
 - Bei zufälligem Loss Given Default von entweder 30 oder 50 Prozent, Anleihepreis 0,941 und risikolosem Zins 5 Prozent hat der Hedge drei Gleichungen und nur zwei Unbekannte und keine Lösung; der Default-Put ist nicht erreichbar.
 - Die äquivalenten Martingalmaße sind nicht mehr eindeutig: q1 liegt im offenen Intervall von 0 bis 0,024, q2 ist (10/3) mal (1 − 1,05 · 0,941 − 0,5 · q1). An der Grenze q1 = 0 ist die risikoneutrale Ausfallwahrscheinlichkeit mit 4 Prozent maximal, an der Grenze q1 = 2,4 Prozent mit q2 = 0 minimal; diese beiden Randmaße selbst gehören nicht dazu, weil sie nicht äquivalent zum physischen Maß sind.
+- Bei einer long-short dollarneutralen Strategie sind 10 Prozent eine recht gute Rendite, weil die Benchmark ein risikoloser Titel ist, etwa die Rendite der dreimonatigen US-Treasury Bill von etwa 4 Prozent zum Zeitpunkt des Schreibens.
+- Für GLD gegen GDX lieferte cadf die t-Statistik −3,35698533 bei einem Lag und einer AR(1)-Schätzung von −0,060892. Die kritischen Werte sind −3,819 bei 1 Prozent, −3,343 bei 5 Prozent und −3,042 bei 10 Prozent. Der Wert −3,36 liegt zwischen 1 und 5 Prozent und bedeutet eine Wahrscheinlichkeit von über 95 Prozent, dass die beiden Reihen kointegriert sind.
+- KO gegen PEP ist das Gegenbeispiel derselben Branche. Die CADF-t-Statistik −2,14 liegt über dem 10-Prozent-Kritikwert −3,038, die Wahrscheinlichkeit der Kointegration liegt unter 90 Prozent. Die lineare Regression führt auf long 1 KO und short 1,01 PEP, und diese Spread-Reihe ist nicht stationär.
+- In den frühen 1920ern bewertete der Markt DuPont allein nach der Beteiligung an General Motors und setzte das übrige Geschäft auf null; Graham kaufte DuPont und leerverkaufte die hedge-passende Zahl GM-Aktien, der Gewinn kam, als die Preislücke in der erwarteten Richtung aufging.
+- Bei der Liquidation der Guggenheim Exploration ging Graham die Aktien von Guggenheim long und die Titel der Gesellschaften short, an denen Guggenheim eine Minderheit hielt; der Gewinn fiel genau wie berechnet an.
+- Graham-Newman ging mit 2,5 Millionen Dollar Kapital in den Bruch von 1929, kontrollierte etwa 2,5 Millionen Dollar gehedgte Positionen und hielt daneben etwa 4,5 Millionen Dollar offene Longs.
+- Mullins gab 1928 eine wandelbare Vorzugsaktie aus, die eine profitable Absicherung ermöglichte: Kauf des Vorzugs und Verkauf der Stammaktie. Sobald die Stammaktie in den Händen der Marktoperateure war, lag sie jenseits analytischen Urteils. Kaufen wie verkaufen war gleichermaßen gefährlich, und die Grenzen von Anstieg und Fall waren nicht abschätzbar. Der Kurs war von 10 im Jahr 1927 auf 95 im Jahr 1928 gestiegen und fiel 1929 auf 10 zurück.
+- Colorado Industrial 5s, fällig am 1. August 1934 und garantiert von Colorado Fuel and Iron, notierten im Mai 1933 bei 43, der dividendenlose 8-Prozent-Vorzug derselben Firma bei 45. Die Anleihe musste binnen 14 Monaten voll zurückgezahlt werden, sonst drohte dem Vorzug die völlige Auslöschung durch Receivership. Damit der Vorzug mehr wert würde als die Anleihe, müssten Rückzahlung zu pari, Wiederaufnahme der Vorzugsdividende und Nachzahlung der Rückstände in dieser kurzen Frist zusammenkommen. Das war nahezu oder ganz unvorstellbar.
+- Der nicht kumulative 5-Prozent-Vorzug der Southern Railway, ohne Dividende, stand im Juli 1933 bei 49, die Stock-Trust-Zertifikate der Mobile and Ohio, eine Verpflichtung derselben Bahn mit ewiger Garantie einer 4-Prozent-Dividende, bei 39¾. Selbst bei sofort wiederaufgenommener und ununterbrochen gezahlter Vorzugsdividende wäre die Rendite nicht höher gewesen als die der vorrangigen Festzinsverpflichtung.
+- 1939 stand der Southern-Railway-Vorzug weiter ohne Dividende bei 35, die 4-Prozent-Zertifikate der Mobile and Ohio bei etwa 40. Der Vorteil lag weiter klar bei der garantierten Emission.
+- Im August 1933 lagen sieben Punkte zwischen der frei handelbaren Stammaktie der American Water Works and Electric Company und den weniger aktiven Voting-Trust-Zertifikaten derselben Emission.
+- Im April 1933 stand die Stammaktie von American and Foreign Power bei 10 und der 7-Dollar Cumulative Second Preferred bei 11. Das Verhältnis war klar ungerechtfertigt.
+- Im Februar 1927 stand die Stammaktie der Chicago Great Western Railroad bei 21½ und der 4-Prozent-Vorzug bei 32½, auf dem 44 Dollar Dividende je Aktie aufgelaufen waren.
+- Vor der Ankunft des Euro im Jahr 1992, so Russo, verlangte europäisches Anlegen die Umrechnung in eine Vielzahl von Währungen. Mehrere Währungspositionen zu führen ist umständlich und manchmal mit hohen Transaktionskosten verbunden.
+- Russo gab Figaro auf, die slowakische Süßwarentochter von Philip Morris, weil das Halten des slowakischen Währungsengagements zu teuer war.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -776,3 +824,4 @@ aktualisiert: 2026-12-11
 - Diversifikation
 - Das Gamma ist eine Sensitivität zweiter Ordnung, die Sensitivität des Deltas gegenüber dem Basispreis. Die Sensitivität des Gammas gegenüber den Marktbedingungen ist deshalb dritter Ordnung. Höhere Ordnungen behandelt Espen Gaarder Haug in The Complete Guide to Option Pricing Formulas, McGraw-Hill, New York 2007, und in Know Your Weapon, Teil 1, Wilmott Magazine, Mai 2003, Seiten 49 bis 57, sowie Teil 2, Juli bis August 2003, Seiten 50 bis 56.
 - Quadratisches Hedging geht auf Föllmer und Sondermann (1986) sowie Föllmer und Schweizer (1991) zurück, Superhedging auf El Karoui und Quenez (1995) und Kramkov (1996), Quantil-Hedging auf Föllmer und Leukert (1999); Becherer (2004) behandelt nutzenbasierte Hedges ausdrücklich für Kreditrisikomodelle.
+- Als Beispiele für Abweichungen, weil eine Firma Papiere einer anderen besitzt, nennt der Text Pierce Petroleum gegen Pierce Oil Vorzug und Stamm 1929, die 5½-Prozent-Anleihen der Central States Electric Corporation gegen North American Common 1934, die Stammaktien von Advance-Rumely und Allis-Chalmers 1933, Ventures, Ltd. gegen Falconbridge Nickel sowie Chesapeake Corporation gegen Chesapeake and Ohio Common 1939.

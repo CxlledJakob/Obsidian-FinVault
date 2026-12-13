@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Framing-Effekt
@@ -53,6 +53,10 @@ aktualisiert: 2026-12-01
 - Junk-Zero-Coupon- und PIK-Papiere Anleihen zu nennen gab ihnen nicht die Risiko- und Renditemerkmale anderer Anleihen, machte sie aber leichter an Anleger verkäuflich.
 - Anleger in Anleihen genossen historisch eine Vermutung von Solvenz, Sicherheit und sogar Vorrang. Ein synthetischer Zero-Coupon auf US-Staatsanleihen kann darauf vertrauen, dass Ertrag und Kapital bei Fälligkeit gezahlt werden. Ein Junk-Zero ist ein Glücksspiel: Bis zur Fälligkeit fließt kein Cash, und dann zahlt er oder fällt aus.
 - Die meistzitierte Rendite der Anleihen und Vorzüge von RJR Nabisco war nicht die laufende Rendite oder die Rendite bis zur Fälligkeit, sondern die neu geprägte Yield to Reset. Erhebliche Summen wurden auf dieses unerprobte Konzept investiert, das nur funktionieren würde, wenn RJR finanziell gesund und der Junk-Bond-Markt nicht in Unordnung wäre.
+- Die Flut von Varianten der Wandlungs- und anderen Privilegien in den 1920er Jahren machte es dem ungeschulten Anleger schwer, das Attraktive, das bloß Harmlose und das positiv Schädliche zu unterscheiden. Er wurde leicht das Opfer unsolider Finanzierung, die früher wegen der Abweichung vom Standard als fragwürdig aufgefallen wäre.
+- Wandelanleihen nach Wahl der Gesellschaft in Vorzugs- oder Class-A-Aktien sind nichts anderes als eine Vorzugsaktie im Gewand einer Anleihe. Wer das weiß und die Vorzugsaktie will, hat keinen Grund zur Klage. Ein solches Konstrukt lädt aber zu Verschleierung und möglicher Falschdarstellung ein.
+- Wandelanleihen mit einem Einführungskurs weit über pari schaffen unter dem Anschein einer attraktiven Anlage ein im Kern spekulatives Papier und sind deshalb abzulehnen. Die Zeichnung zu pari durch Aktionäre ändert daran nichts: Die wesentliche Natur des Engagements bestimmt der anfängliche Marktwert des Papiers, auf das gezeichnet wird.
+- Eine gleitende Skala nach Blöcken täuscht den Inhaber über die wirkliche Natur und den Wert dessen, was er besitzt. Komplizierte Wandlung in Vorzugsaktien, Stammaktien oder eine Mischung soll vermieden werden, weil sie Verwirrung schafft.
 
 ## Funktionsweise
 
@@ -78,6 +82,8 @@ aktualisiert: 2026-12-01
 - Praktisch niemand bemerkte oder kümmerte sich darum, dass Junk Bonds ihre früher stark publizierte Rolle, kleine Firmen zu finanzieren, nicht mehr erfüllten. Es scheint unglaublich, dass die Darstellung als eine Art finanzielles Aspirin gegen alles, was einem fehlt, durchging.
 - Das Reset-Merkmal, von den Käufern als fast eiserne Garantie akzeptiert, erzeugte enorme Begeisterung für das Cram-down-Papier von RJR. Ein Teil der Nachfrage kam von Anlegern, die gewöhnlich keine Junk Bonds kauften, aber vom scheinbaren Versprechen eines zugesicherten Nennwerts angezogen wurden.
 - Neue Kniffe wie Non-Cash-Pay-Anleihen und Zins-Reset-Klauseln tarnen die Lockerung der Standards. Die Ersetzung der Cashflow-Analyse für andere Maßstäbe der Geschäftsleistung trug dazu bei. Der Vorgang war so subtil, dass viele Käufer ihn wahrscheinlich nicht einmal bemerkten.
+- Die Convertible Obligations der Associated Gas and Electric waren nach ihren Bedingungen nach Wahl der Gesellschaft in Vorzugs- oder Class-A-Aktien wandelbar. Sie hießen auch Investment Certificates, Convertible Debenture Certificates und Interest-Bearing Allotment Certificates. 1932 erzwang die Gesellschaft die Wandlung der großen Mehrheit, bot aber zusätzlich den Umtausch in ebenso anomale Convertible Obligations Series A und B fällig 2022 an, wiederum wandelbar nach Wahl der Gesellschaft. Die Zwangswandlung von etwa 17.000.000 Dollar 5,5-Prozent-Investment-Certificates nach dem 15. November 1933 hinderte eine Klausel, die das Wahlrecht der Gesellschaft sperrte, solange die Dividenden der 5,50-Dollar-Dividend-Series-Preferred rückständig waren; auf diese war seit dem 15. Juni 1932 keine Dividende gezahlt worden. Die Pennsylvania Securities Commission verbot den Verkauf dieser Convertible Obligations im Dezember 1932 wegen der anstößigen Klauseln. Die Gesellschaft focht die Anordnung vor dem Federal District Court in Philadelphia an und ließ die Klage später fallen.
+- Die Atchison Convertible 4,5s fällig 1948 handelten bei Einführung im November 1928 an der New York Curb auf When-issued-Basis um 125. Die AT&T Convertible 4,5s fällig 1939 handelten am 1. Mai 1929 an der New York Stock Exchange auf When-issued-Basis bei 142. Zu diesen Kursen war die Anlage vor allem ein Engagement in der Stammaktie, sofort einem erheblichen Kapitalverlust ausgesetzt, wenn die Aktie fiel, und die Rendite lag unter dem Anlagebegriff.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Lineare Regression
@@ -225,6 +225,12 @@ aktualisiert: 2026-12-11
 - Das lineare Modell ist aus drei Gründen unpassend: Der Achsenabschnitt von 52,26 Basispunkten erzwingt selbst bei Ausfallwahrscheinlichkeit nahe null einen Spread um 50 Basispunkte, das Verhältnis Spread zu EDF variiert zwischen Branchen und über die Zeit, und die Beziehung zwischen Swap-Spreads und EDFs wirkt konkav.
 - Ein verfeinertes logarithmisches Regressionsmodell passt die Daten deutlich besser.
 - Über die gezeigte Regression hinaus schätzen Berndt et al. ein volles Zeitreihenmodell für die gemeinsame Entwicklung risikoneutraler und tatsächlicher Ausfallintensitäten.
+- Die Stückzahlen eines kointegrierenden Paares kommen aus einer Regression der beiden Preisreihen aufeinander. Die Hedge Ratio ist der Steigungskoeffizient.
+- Für GLD auf GDX liefert OLS die Hedge Ratio 1,6766 und das Residuum z. Es gilt GLD = 1,6766 mal GDX plus z, und z ist der Spread, der stationär sein soll.
+- Dieselbe lineare Regression von KO auf PEP führt auf einen Spread aus long 1 KO und short 1,01 PEP. Diese Reihe ist nicht stationär.
+- Faktorerträge und spezifische Renditen eines Faktormodells werden nicht direkt berechnet, sondern aus einer multivariaten linearen Regression der Überschussrenditen auf die Faktor-Exposures erschlossen. Jede Aktie ist ein Datenpunkt.
+- Je Zeitraum läuft eine eigene Regression, oder alle Zeiträume werden für einen Durchschnitt zu einem Trainingsset zusammengefasst und in einer Regression geschätzt.
+- Über viele Zeiträume ist der Faktorertrag der Marktkapitalisierung im Fama-French-Dreifaktorenmodell gewöhnlich negativ.
 
 ## Funktionsweise
 
@@ -352,6 +358,12 @@ aktualisiert: 2026-12-11
 - ry·x = Wurzel aus (1 − s²y·x / s²y). r² ist der Anteil der durch das lineare Modell erklärten Variation und liegt zwischen 0 und 1.
 - Die multiple Regression hat die Form Y = a ± b X1 ± c X2 ± d X3. R², das multiple Bestimmtheitsmaß, misst die Nähe zum gemeinsamen Bündel der unabhängigen Variablen. Partielle Bestimmtheitsmaße halten die übrigen unabhängigen Variablen konstant und sind von den einzelnen Bestimmtheitsmaßen verschieden.
 - Hohe R² bei sehr kleinem n können entstehen, weil zu wenige Beobachtungen Variabilität zeigen. R² misst Kovariation, nicht Kausalität. Ob das bestimmte R² von null abweicht, lässt sich mit dem F-Test prüfen. Serielle Korrelation der Störterme, besonders bei Zeitreihen, senkt die Effizienz der Schätzer; der Durbin-Watson-Test kann sie anzeigen.
+- Faktorrenditen und spezifische Renditen werden nicht direkt berechnet, sondern über eine multivariate lineare Regression der Aktien-Überschussrenditen auf die Faktor-Exposures.
+- Jede Aktie ist ein Datenpunkt. Entweder gibt es je Zeitraum eine eigene Regression, oder alle Zeiträume werden zu einem Trainingsset gepoolt und in einer Regression für einen Durchschnitt geschätzt.
+- Im Ornstein-Uhlenbeck-Modell werden θ und µ geschätzt, indem die tägliche Änderung des Spreads linear auf den Spread selbst regressiert wird.
+- Der Code regressiert dz auf die Abweichung des vorigen Spreads von dessen Mittel und setzt die Halbwertszeit auf minus log(2) geteilt durch den Regressionskoeffizienten. Für GLD gegen GDX ergibt das 10,0037.
+- In der Hauptkomponenten-Strategie kommen die Faktorrenditen b aus einer Regression der letzten Spalte der mittelwertbereinigten Renditen auf die Exposure-Matrix X.
+- Die erwartete Rendite der nächsten Periode, wenn die Faktorrenditen konstant bleiben, ist die durchschnittliche Rendite plus X mal b.
 
 ## Voraussetzungen
 
@@ -405,6 +417,7 @@ aktualisiert: 2026-12-11
 - Das Beta-Konzept unterliegt allen Annahmen der Regressionsanalyse und der Effizienzmarkthypothese. Statistische Probleme und ökonomische Unvollkommenheiten können seinen Nutzen untergraben.
 - Betas kleiner Portfolios und einzelner Wertpapiere über kurze Zeiträume können hoch instabil sein. Für Betas großer Portfolios über lange Haltedauern gibt es Hinweise auf angemessene Stabilität.
 - Eine der wenigen gültigen Anwendungen dieses Regressionskoeffizienten ist ein Risiko-Rendite-Maß für große Portfolios. Beta ist bestenfalls ein Surrogat des Risikomaßes und kein Indikator künftiger Renditen.
+- Werden die Koeffizienten einer linearen Regression zweier Preisreihen aus dem gesamten Datensatz genommen und damit die täglichen Handelssignale bestimmt, ist Look-ahead Bias eingeführt.
 
 ## Beispiele
 
@@ -495,6 +508,9 @@ aktualisiert: 2026-12-11
 - Im Illustrationsbeispiel der partiellen Maße, Y = a + b X1 + c X2 + d X3 mit (0,82), (0,91) und (0,41) sowie R² = 0,86, hängen 82 Prozent der Variation von Y, die nicht mit X2 oder X3 verbunden ist, zusätzlich mit X1 zusammen.
 - Im Single-Index-Beispiel 3.36 liegen die univariaten r² zwischen 0,14 bei Eastman Kodak und 0,33 bei Coca-Cola; etwa 20 Prozent der Variation der Einzelrendite werden durch die Indexrendite erklärt.
 - Im PCA-Faktormodell von Beispiel 3.38 sind die r² höher; Intel wird mit 0,75 am besten erklärt, weiter Microsoft 0,56, Hewlett-Packard 0,55, Coca-Cola und Wal-Mart je 0,42, Disney 0,41, Philip Morris und IBM je 0,35, McDonald’s 0,34 und Eastman Kodak 0,18.
+- Im GLD-GDX-Beispiel wird die Regression nur auf dem Trainingsset gerechnet, den ersten 252 gemeinsamen Handelstagen. Das Beta ist die Hedge Ratio. Der Spread ist GLD minus dieses Beta mal GDX.
+- Mittel und Standardabweichung des Spreads für den Z-Score stammen ebenfalls nur aus dem Trainingsset.
+- Die Regression nutzt die Funktion ols aus einem freien Paket von spatialeconometrics.com.
 
 ## Unterschiedliche Quellenpositionen
 

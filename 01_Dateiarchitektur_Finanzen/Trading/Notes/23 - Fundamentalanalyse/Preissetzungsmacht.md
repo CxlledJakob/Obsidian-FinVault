@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Preissetzungsmacht
@@ -95,6 +95,10 @@ aktualisiert: 2026-12-11
 - Hinter dieser Lage steht der Hinweis, dass AFS relativ wenige Wettbewerber haben kann und diese weniger effiziente Kostenstrukturen haben können.
 - Das älteste und stärkste Motiv einer Fusion ist der Wunsch, die Macht über den Markt zu vergrößern; die größere Marktmacht kann die Gewinne heben und die Fähigkeit stärken, das Produzierte abzusetzen.
 - Zu den genannten Betriebswirkungen gehören Großeinkäufe, wechselseitige Käufe, Werberabatte, bessere Vertriebskanäle von mehr Güterwagen bis zu mehr Regalfläche sowie besserer Zugang und eine bessere Verhandlungsposition bei externen Mitteln, dazu der Erwerb vieler Führungs- und Forschungskräfte.
+- Überlegene Branchenergebnisse 1923 bis 1929 hatten ihre Hauptursache im Fehlen oder in der Kontrolle des Wettbewerbs, so bei öffentlichen Versorgern und Dosenherstellern, im ungewöhnlichen Nachfragewachstum, so bei Zigaretten und Film, oder in der Fähigkeit, Geschäft von anderen Trägern zu gewinnen, so bei Filialisten.
+- Zurückbleibende Branchen litten unter konkurrierenden Produkten oder Diensten, so Kohle, Baumwollwaren und Bahnen, oder unter übermäßiger Produktion und zerrüttenden Handelspraktiken.
+- 1933 bis 1938 untergruben Tarifregulierung und unmittelbarer staatlicher Wettbewerb das Vertrauen in die öffentlichen Versorger. Im Boom 1919 waren sie wegen hoher Kosten unbeliebt.
+- Bei einem kleineren Ölförderer entstehen Brutto- und Nettogewinne vor allem aus dem erzielten Preis und der Fördermenge, und beide werden künftig voraussichtlich radikal anders sein.
 
 ## Funktionsweise
 

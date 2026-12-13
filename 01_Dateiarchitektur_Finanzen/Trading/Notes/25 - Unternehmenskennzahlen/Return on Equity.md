@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Return on Equity
@@ -193,6 +193,14 @@ aktualisiert: 2026-12-11
 - Sind Steuersatz, Zins und Debt-Equity-Verhältnis konstant, ist die Eigenkapitalrendite nach Steuern R gleich (1 minus t) mal [L mal (r minus c) plus r], und die Gewinnwachstumsrate ist g gleich b mal R.
 - Die Nettorendite der Aktionäre ist der Jahresüberschuss im Verhältnis zum Eigenkapital der Aktionäre. Sie steigt durch Fremdfinanzierung, wenn die Rendite auf die Aktiva über dem Kupon liegt, und sie fällt, wenn die Rendite auf die Aktiva unter dem Kupon liegt.
 - Bei regulierten Versorgern wird oft unterstellt, dass thesaurierte Gewinne die geforderte Eigenkapitalrendite verdienen, sodass R gleich i ist.
+- In Smiths repräsentativem Fall verdient die Firma im Schnitt 9 Prozent, zahlt 6 Prozent Dividende und legt 3 Prozent dem Surplus zu.
+- Bei guter Führung und vernünftigem Glück steigt der faire Wert der Aktie mit ihrem Buchwert um 3 Prozent jährlich, zusammengesetzt.
+- Das war ein theoretisches Muster, kein Standard; zahlreiche schlechtere Ergebnisse konnten durch Beispiele schnelleren Wachstums ausgeglichen werden.
+- Künftige Gewinne zeigten keine Neigung, vom Umfang der tatsächlichen Investition im Geschäft bestimmt zu werden, sondern hingen ganz von Branchenposition und Unternehmenspolitik ab.
+- Bei den Vorkriegs-Anlageaktien lagen die Gewinne einigermaßen stabil und im Durchschnitt erheblich über den gezahlten Dividenden.
+- United States Steel verdiente auf das durchschnittliche Stammkapital 17,7 Prozent 1903 bis 1912, 18,3 Prozent 1913 bis 1922, 4,8 Prozent 1923 bis 1932 und 9,0 Prozent über dreißig Jahre. Gezahlt wurden 5,9, 5,7, 2,9 und 3,7 Prozent, die letzten beiden ohne Aktiendividende. Das durchschnittliche Stammkapital, Stammaktien plus Überschuss plus Rücklagen, betrug 237, 620, 1.389 und 816 Millionen Dollar.
+- Corn Products Refining verdiente auf das durchschnittliche Stammkapital 2,5 Prozent 1906 bis 1915, 16,4 Prozent 1916 bis 1925, 11,9 Prozent 1926 bis 1935 und 12,2 Prozent über 29 und fünf Sechstel Jahre. Gezahlt wurden null, 5,6, 10,2 und 7,8 Prozent. Das durchschnittliche Stammkapital betrug 16.922.000, 49.413.000, 82.704.000 und 50.213.000 Dollar.
+- Anpassungen von Stammkapital, Überschuss und Rücklagen sind bei Corn Products aus den Gewinnen ausgeschlossen. Sie betragen plus 1.282.000, plus 6.026.000 und minus 5.986.000 Dollar in den drei Perioden und betreffen vor allem Änderungen der sonstigen Rücklagen und die Schrumpfung marktgängiger Wertpapiere. Anlagekonto und Stammkapital sind um eine Abschreibung von 36.000.000 Dollar in den Jahren 1922 und 1923 berichtigt.
 
 ## Funktionsweise
 
@@ -319,6 +327,8 @@ aktualisiert: 2026-12-11
 - Im stabilen Wachstum ist der Eigenkapitalwert gleich dem erwarteten Gewinn des nächsten Jahres mal (1 minus Wachstum geteilt durch die Eigenkapitalrendite), geteilt durch (Eigenkapitalkosten minus Wachstum). Der erwartete Gewinn ist Buchwert mal Eigenkapitalrendite. Bei schneller Normalisierung sind das 9.006,45 Millionen Dollar Gewinn auf 18,91 Prozent Rendite.
 - Bei International mit hälftiger Fremdfinanzierung, r gleich 0,25 und c gleich 6 Prozent hebt der Abstand über den Kupon das Gewinnwachstum um 3,8 Prozentpunkte zusätzlich zu 5,0 Punkten aus dem Eigenkapital.
 - Liegt r bei 0,05 und der Kupon bei 0,08, sinkt das Wachstum bei voller Thesaurierung von 2,5 Prozent ohne Schulden auf 1,0 Prozent mit hälftiger Anleihefinanzierung. Der Hebel ist dann ungünstig für die Rendite der Aktionäre.
+- Bei Corn Products stieg der Saldo für die Stammaktie von 429.000 Dollar im Jahresmittel 1906 bis 1915 auf 8.089.000 1916 bis 1925 und 9.837.000 1926 bis 1935. Stammdividenden betrugen 2.751.000 und 8.421.000 in den beiden späteren Dekaden. Der Saldo zum Überschuss im Jahresmittel war 429.000, 5.338.000 und 1.416.000, über die Perioden 4.290.000, 53.384.000 und 14.159.000. Die Zunahme von Stammkapital, Überschuss und Rücklagen betrug 5.572.000, 59.410.000 und 7.173.000.
+- Manhattan Shirt: der Buchwert je Stammaktie fiel vom 30. November 1929 bis 1932 von 25,00 auf 20,50 Dollar, der geschätzte Liquidationswert stieg von 12,50 auf 14,75. Die Aktienzahl sank von 281.000 auf 246.000. Der Überschuss sank um 1.111.000 Dollar, nach einem Dreijahresverlust von 364.000 nach Vorzugsdividenden, Überschusslasten von 505.000, Stammdividenden von 723.000 und einem Disagio von 481.000 auf zurückgekaufte Aktien.
 
 ## Unterschiedliche Quellenpositionen
 

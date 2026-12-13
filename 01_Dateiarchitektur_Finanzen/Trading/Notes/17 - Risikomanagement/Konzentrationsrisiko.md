@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Konzentrationsrisiko
@@ -97,6 +97,12 @@ aktualisiert: 2026-12-11
 - Die Tranchen der Passivseite heißen in aufsteigender Seniorität Equity, Mezzanine und Senior, manchmal auch Super-Senior.
 - Balance-Sheet-CDOs werden oft von Banken aufgesetzt, die kreditrisikobehaftete Papiere aus der Bilanz verkaufen, um die regulatorischen Kapitalanforderungen zu senken; so kann eine Bank regulatorisches Kapital freisetzen, typischerweise mit einer Balance-Sheet-CLO.
 - Das anfängliche Nominal der Tranche κ ist Kκ − Kκ−1 und wird verringert, sobald der kumulierte Verlust in die Schicht zwischen Kκ−1 und Kκ fällt; es entspricht einem Put-Spread auf den kumulierten Verlust, long Put mit Strike Kκ und short Put mit Strike Kκ−1.
+- Damit der Mehrertrag aus eingegangenen Kreditrisiken die Verluste aus Ausfällen regelmäßig übersteigt, müssen die einzelnen Bestände so klein sein, dass ein einzelner Ausfall nicht einen großen Teil des Portfoliokapitals vernichtet.
+- In High-Yield-Anleihen sollte man nicht investieren, wenn man nicht gründlich diversifizieren kann.
+- Die Petroleum Corporation of America wollte sich auf Anlagen in einem einzigen Feld beschränken, auf Erdöl. Der Raum für Urteil und Analyse wurde dadurch stark eingeengt.
+- Die Mittel wurden weitgehend konzentriert, zuerst in zwei verbundenen Gesellschaften, der Prairie Pipe Line Company und der Prairie Oil and Gas Company, und dann in einem einzigen Nachfolgeunternehmen, der Consolidated Oil Corporation. Die Gesellschaft nahm so den Charakter einer Holding an, und die Ausübung von Managementkönnen erscheint auf ein Minimum reduziert, sobald die ursprünglichen Erwerbe erfolgt sind.
+- Die Größe seiner Anlageneinheit drängt den Großanleger eher dazu, sich auf die beliebten und aktiven Titel zu konzentrieren. Das behindert ihn bei der Technik der unterbewerteten Papiere. Ein schwereres Hindernis vermutet Graham in den Vorlieben und Vorurteilen dieses Anlegers.
+- Buffett sagt, man habe Glück mit 20 großen Ideen im Anlageleben. Eine enge Suche kann eine weniger als optimale Diversifikation ergeben, und die dünne Gelegenheitsmenge ist durch eine breite Suche auszugleichen.
 
 ## Funktionsweise
 
@@ -117,6 +123,7 @@ aktualisiert: 2026-12-11
 - CLA-Allokationen reagieren erratisch auf idiosynkratische und gemeinsame Schocks.
 - Werden Rebalancing-Kosten berücksichtigt, wäre die CLA-Performance sehr negativ gewesen.
 - Ein stark konzentrierter Index kann für den Kunden erhebliches spezifisches Risiko einführen.
+- Solide Versicherungspraxis verlangt eine sehr breite Risikoverteilung, damit der Zufall möglichst wenig wirkt und das Wahrscheinlichkeitsgesetz möglichst viel. Der Anleger kann das durch Streuung anstreben, erreicht aber praktisch nicht die Risikoteilung einer Versicherungsgesellschaft.
 
 ## Beispiele
 
@@ -124,6 +131,7 @@ aktualisiert: 2026-12-11
 - Die Gammas der Strikes 75 bis 120 sind plus 110, plus 425, plus 300, plus 68, minus 2.388, plus 92, plus 244, plus 616, plus 338 und plus 195. Die Summe ist 0, minus 2.388 sitzen im Strike 95.
 - Im Aktienbuch steckt das meiste negative Theta im April, vor allem in einer großen Long-Position der April-70-Calls. Nahe am Geld beschleunigt deren Theta, wenn der Kurs bei etwa 70 bleibt.
 - Die Aufwärts-Kontraktposition, Summe aller Calls plus Aktien, ist minus 76. Über einem Aktienkurs von 85 wird das Delta negativ, weiterer Anstieg verliert Geld.
+- Russo wurde ein sehr großer Käufer von Weetabix. Seine Kunden hielten nahezu 16 Prozent der ausstehenden Anteile.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -155,3 +163,5 @@ aktualisiert: 2026-12-11
 - Security Analysis_ Sixth Edition, Foreword by Warren Buffett -- Benjamin Graham, David Dodd, Warren Buffett -- Security Analysis Prior Editions, 6, -- isbn13 9780071412285 -- 34cb2f3be2fa3845918f33ea6815d640 -- Anna.pdf, S. 761–780 → [[Trading/Pilot/blocks/security-analysis/security-analysis-block-041-p761-p780|S. 761–780]]
 
 ## Verwandte Themen
+
+- Ein legitimer Zweck der Holding ist unter anderem, Anlage und Risiko zu streuen. Die Beschränkung auf ein einziges Feld ist das Gegenteil dieser Streuung.

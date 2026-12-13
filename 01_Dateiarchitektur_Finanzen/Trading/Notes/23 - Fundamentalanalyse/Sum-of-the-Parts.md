@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Sum-of-the-Parts
@@ -53,6 +53,20 @@ aktualisiert: 2026-12-01
 - Eine Firma mit verschiedenen Geschäftsfeldern kann in der Liquidation oder Zerschlagung den wertmaximierenden Weg sehen, besonders wenn der Prozess einen Verlust auslöst, der eine Steuererstattung bringt.
 - Einige der attraktivsten Unternehmensliquidationen des vorangegangenen Jahrzehnts betrafen die Zerschlagung von Konglomeraten und Investmentgesellschaften.
 - Die geordnete Veräußerung oder Liquidation realisiert den Wert vollständig; Spin-offs, Rückkäufe, Rekapitalisierungen und größere Asset-Verkäufe gewöhnlich nur teilweise.
+- Eine häufigere Asset-Strategie schaut durch die Firmenschale auf die Töchter: manchmal sind die Teile mehr wert als das Ganze.
+- Graham hatte eine natürliche Neigung zu solcher rechnerischer Zerlegung.
+- Der Verlust einer Tochter ist nicht schon deshalb ein dauernder Abzug, weil die Gesellschaft etwas besitzt. Sie könnte den Verlust durch Verkauf, Liquidation oder Aufgabe beenden. Bei unterstellter guter Führung wären solche Verluste höchstens vorübergehend.
+- Lässt sich die Tochter ohne nachteilige Wirkung auf das übrige Geschäft abwickeln, sind die Verluste als vorübergehend zu lesen. Liefert sie Absatz, billiges Material oder nimmt sie einen wichtigen Teil der Gemeinkosten auf, kann ihr Verlust eine notwendige Bedingung des Muttergewinns sein.
+- In jeder Analyse sind Tochterverluste zuerst abzuziehen. Ist der Betrag wesentlich, ist zu prüfen, ob sie früh enden können. Fällt die Prüfung günstig aus, darf der Verlust ganz oder teilweise als einmalig gelten.
+- Der Punkt entspricht dem Aufwand stillliegender Anlagen und den unprofitablen Sparten eines Geschäfts. Eine einzige einfache Antwort gibt es nicht, und die Beziehungen gehen meist über die ausgewiesenen Zahlen hinaus.
+- Bei Purity Bakeries waren die Gewinne 1934–1937 ohne Cushman's dreimal so groß, 1,06 gegen 0,36 Dollar je Aktie. Eine Dienstleistungsgebühr legt nahe, dass die Tochter Gemeinkosten aufnahm. 1938 verdiente sie den Vorzugsabzug, und zwei unprofitable Betriebe in Philadelphia und Chicago wurden geschlossen.
+- Bei Lehigh Coal and Navigation sind die verlustbringenden Gruben nicht abtrennbar. Sie lieferten der für 2.268.000 Dollar jährlich verpachteten Bahn wichtige Tonnage. Eine Stilllegung hätte die Pachtzahlung gefährdet. Der Investor konnte nicht sicher hinter das konsolidierte Ergebnis zurückgehen, das 1937 einen Verlust von 306.000 Dollar zeigte, gegen 64 Cent Gewinn je Aktie auf Mutterbasis.
+- Barnsdall Oil trennte 1935 die unprofitablen Raffinerien ab, schüttete die Stammaktien aus und behielt Vorzug und Forderungen. Die Verluste liefen 1936–1938 weiter und wurden gegen die Rücklage geschrieben. Die Börse erzwang 1939 den Hinweis, dass sie die angezeigten Gewinne um mehr als ein Drittel gemindert hätten. Solange die Sparte kontrolliert wird, sind ihre Verluste abzuziehen. Ende 1939 begann die anscheinende vollständige Trennung und der Verkauf.
+- Solange eine Gesellschaft eine unprofitable Sparte kontrolliert, sind deren Verluste von den übrigen Gewinnen abzuziehen. Der Analyst beurteilt die Chance, die Verluste zu beenden, und liest den aktuellen Kurs danach.
+- Stammt ein wesentlicher Teil des Einkommens aus Anlagebeständen oder einer anderen festen Quelle, sind die Quellen getrennt zu bewerten und nicht mit einem einzigen Multiplikator auf den Gesamtgewinn. Der Teil aus den Anlagen folgt dem Wert der erzeugenden Aktiva, der operative Teil einer eigenen, oft niedrigeren Basis.
+- Einmalige Gewinne und Verluste bleiben bei dieser Zerlegung außen vor.
+- Die finanzielle Hülle, die einen festen Vermögenswert in eine spekulativ beeinflusste Aktie packt, ist aus Sicht der Eigentümer widersprüchlich. Die Berichtigung besteht darin, den festen Wert wieder durch ein Papier festen Werts darzustellen oder das nicht betriebsnotwendige Kapital auszuschütten.
+- Solche Lagen sind zahlenmäßig selten, treten aber oft genug auf, um praktisch zu zählen. Sie zeigen den Abstand zwischen der kritischen Analyse und der oberflächlichen Marktbewertung.
 
 ## Funktionsweise
 
@@ -110,6 +124,18 @@ aktualisiert: 2026-12-01
 - Etwa die Hälfte des City-Werts bestand aus liquiden Assets und marktgängigen Wertpapieren.
 - Consolidated Oil and Gas brachte 1984 die Tochter Princeville Development per Bezugsrecht an die Börse, um hawaiianische Immobilien vom überverschuldeten Energiegeschäft zu trennen und ihren Wert in den Händen der Aktionäre zu halten; der Ausgabepreis von 3,25 Dollar war laut Prospekt willkürlich und lag deutlich unter den Anschaffungskosten von Consolidated.
 - Becor verkaufte das Luftfahrtgeschäft für 109,3 Millionen Dollar in bar und behielt 185 Millionen Dollar Cash, über 11 Dollar je Aktie, bei nur 30 Millionen Dollar Schulden, plus das unprofitable, aber an Assets reiche Bergbaumaschinengeschäft Bucyrus-Erie.
+- Xcel Energy besaß 2002 fünf Töchter, vier profitable Versorger und einen mit Schulden überladenen alternativen Energieversorger auf dem Weg in die Insolvenz; die Mutter haftete für diese Schulden nicht.
+- Die gesunden Töchter hatten 4 Milliarden Dollar Buchwert gegen 1 Milliarde Dollar Anleihen der Mutter, die bei 56 Cent je Dollar und 7 Prozent Kupon notierten; auf dem Papier reichte das Vermögen zur Einlösung mit Reserve.
+- Dieselben Töchter verdienten 500 Millionen Dollar, mehr als 1 Dollar je Aktie; die Aktie stand bei 7 Dollar, weniger als dem Siebenfachen, und war weniger sicher als die Anleihe, weil Gläubiger in der Insolvenz zuerst bedient werden.
+- Die schwache Tochter meldete Insolvenz an, ohne den Wert der Mutter zu schmälern; binnen eines Jahres stiegen die Anleihen von 56 auf 105 Dollar, und der Anleger verdoppelte auf Anleihe und Aktie.
+- Die 7-Prozent-Notes der Interborough Rapid Transit waren 1933 beim gleichen Kurs von etwa 62 deutlich mehr wert als die First and Refunding 5s: jede Note über 1.000 Dollar war durch 1.736 Dollar Nennwert der 5s besichert, der Kapitalbetrag war fällig, und die Notes hatten Anspruch auf volle Auszahlung oder auf den Verkauf der Sicherheit.
+- Northern Pipe Line, Durchschnitt 1923 bis 1925: Pipeline-Gewinn 2,92 Dollar je Aktie zu 15 Prozent gleich 20 Dollar, Zins und Mieten 4,10 Dollar zu 5 Prozent gleich 80 Dollar, zusammen 100 Dollar, gegen einen Kurs von 64 im Jahr 1926. Etwa 4 Dollar je Aktie kamen regelmäßig aus Zinsen auf fast 3.200.000 Dollar Liberty Bonds und andere erstklassige Papiere, 80 Dollar je Aktie, plus Mieten.
+- Lackawanna Securities hielt Ende 1931 als einziges wesentliches Aktivum 51.000.000 Dollar Nennwert Glen-Alden-4-Prozent-Erstanleihen, dazu etwa 1 Dollar Kasse je Aktie, bei 844.000 Stammaktien. Der Kurs von 23 entsprach 60 Dollar Nennwert dieser Anleihen zu 37 Cent je Dollar plus 1 Dollar Kasse.
+- Tobacco Products: der Gewinn 1931 stammte ganz aus der Miete von American Tobacco, 2.500.000 Dollar jährlich für 99 Jahre ab 1923. Der Pachtwert lag amortisiert bei etwa 35.600.000 Dollar. Der später nahezu wertlose United-Cigar-Stores-Bestand kürzte diesen Pachtwert nicht. Die Rekapitalisierung stellte 6½-Prozent-Anleihen gegen den Pachtvertrag, später zum Nennwert eingelöst.
+- Northern Pipe Line gab das im Pipeline-Geschäft nicht benötigte Kapital in Sonderausschüttungen von zusammen 70 Dollar je Aktie zurück. Lackawanna wurde ganz aufgelöst, die Glen-Alden-Anleihen gingen pro rata an die Aktionäre statt der Aktien.
+- Davis Coal and Coke: durchschnittlich 2,06 Dollar Gewinn und 2,56 Dollar Dividende je Aktie 1934 bis 1937 kamen vollständig von außerhalb des Kohlegeschäfts. Der Kurs lag bei 35, kurz bevor 1937 bis 1938 50 Dollar je Aktie aus Staatsanleihen ausgeschüttet wurden.
+- Westmoreland Coal notierte 1939 bei 8, obwohl allein die liquiden Mittel etwa 18 Dollar je Aktie betrugen. American Cigarette and Cigar hatte ebenfalls einen langfristigen Pachtvertrag mit American Tobacco, verkompliziert durch eigene verlustbringende Operationen und andere Vermögenswerte.
+- Bei Lehigh Coal and Navigation waren die Bergbauverluste vielleicht nicht von dem großen Einkommen aus der Verpachtung der Eisenbahn zu trennen.
 
 ## Unterschiedliche Quellenpositionen
 

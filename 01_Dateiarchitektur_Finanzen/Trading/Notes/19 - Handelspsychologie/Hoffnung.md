@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Hoffnung
@@ -26,6 +26,13 @@ aktualisiert: 2026-11-05
 - Anleger zahlen für die Hoffnung auf Wachstum zu viel. Montier warnt vor der Wachstumsfalle: Wachstum ist oft nicht das Allheilmittel, als das es scheint.
 - Börsenmakler verkaufen Träume und liefern Albträume, und die Leute hören ihre Sirenengesänge trotzdem gern. Die Hoffnung, die in der Wachstumsgeschichte steckt, zieht sie in die Entscheidung.
 - Ehlers verlässt sich beim Handel auf Technik und kaum auf Psychologie, räumt der Psychologie aber im diskretionären Handel einen Platz ein.
+- Um etwa 1927 stiegen die Aktien ohne Bezug auf etwas anderes als Hoffnung und Prophezeiung, und Wahrsagerei und Chartlesen verdrängten die Wertdisziplin.
+- Der New-Era-Ansatz machte den Gewinntrend zum einzigen Wertkriterium und musste nach Graham in einem erschreckenden Debakel enden.
+- Graham und Dodd warnten vor der Kapitalisierung völlig vermuteter künftiger Aussichten.
+- Eine Anlage verspricht Sicherheit des Kapitals und eine zufriedenstellende Rendite; verspricht meint einen hohen Grad an Gewissheit und keine eiserne Garantie.
+- Von Internet Capital Group hätte niemand gesagt, sie verspreche Sicherheit.
+- Überhöhte Kurse aus Übereifer oder künstlichen Anreizen können unangenehm lange bestehen, ebenso Unterbewertungen aus Vernachlässigung oder Vorurteil.
+- Der Kurs von Wright Aeronautical bei 280 Dollar je Aktie 1928 stellte zum größten Teil die Kapitalisierung völlig vermuteter künftiger Aussichten dar. Der innere Wert lag weit unter der Notierung. Der Gewinn lief mit 8 Dollar gegen 3,77 Dollar im Jahr 1927, die Dividende betrug 2 Dollar, der Nettovermögenswert lag unter 50 Dollar.
 
 ## Funktionsweise
 
@@ -46,6 +53,8 @@ aktualisiert: 2026-11-05
 ## Beispiele
 
 - Im kalten Zustand ist klar, dass nach einer Gewinnwarnung verkauft werden sollte, weil solche schlechten Nachrichten selten allein kommen. Im Moment der Mitteilung werden stattdessen Ausreden gesucht, warum die Aktie in Ordnung sein wird, bis hin zu der Behauptung, im nächsten Quartal werde alles wieder gut.
+- Internet Capital Group wurde Ende 1999 mit 46 Milliarden Dollar bewertet, als lieferten 47 Setzlinge bei etwa 350 Millionen Dollar Einsatz im Schnitt mehr als das Hundertfache; die meisten Anleger erzielen eine Hundertfach-Rendite nicht einmal im Leben, und die Aktie stand wenige Jahre später bei 25 Cent.
+- Wright Aeronautical stand 1928 bei 280 Dollar, und der Kurs war großteils die Kapitalisierung völlig vermuteter Aussichten; der innere Wert lag weit unter der Notierung.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Liquidität
@@ -24,6 +24,7 @@ aktualisiert: 2026-12-11
 - Ein illiquides Wertpapier wird selten gehandelt, gewöhnlich mit einer großen Spanne zwischen Bid und Asked.
 - Ein Markt für ein Wertpapier heißt liquide, wenn Anleger große Beträge in kurzer Zeit kaufen oder verkaufen können, ohne den Preis stark zu beeinflussen.
 - Ein Markt heißt illiquide, wenn ein Handelsversuch den Preis stark bewegt oder Handel unmöglich ist, weil keine Gegenpartei die andere Seite des Geschäfts übernehmen will.
+- Dark-Pool-Liquidität entsteht aus institutionellen Orders abseits der Börsen oder aus dem internen Kreuzen von Kundenorders und wird nicht als Bid und Ask angezeigt.
 
 ## Kernaussagen
 
@@ -226,6 +227,32 @@ aktualisiert: 2026-12-11
 - Auch ohne Vertragszwang kann ein Institut eine verlustbringende Position halten müssen, wenn der Markt wenig liquide ist. Für solche Positionen kann ein relativ langer Horizont angemessen sein.
 - Praktische Gründe sprechen für einen kleinen Horizont: der linearisierte Verlustoperator ist nur bei kleinen Risikofaktoränderungen tragfähig, die Annahme unveränderter Portfoliozusammensetzung nur bei kurzer Haltedauer, und Kalibrierung wie Tests sind leichter, weil bei kleinem Horizont mehr Daten vorliegen.
 - Die akademische Liquiditätsliteratur behandelt vor allem Geld-Brief-Spannen und Transaktionskosten. Risikomanagement und Absicherung in illiquiden Märkten sind wenig bearbeitet: Almgren und Chriss (2001) zum Abbau einer Position, Jarrow (1994), Frey (1998, 2000), Schönbucher und Wilmott (2000) sowie Bank und Baum (2004) zur Absicherung von Derivaten.
+- Ein übliches Liquiditätsmaß ist das durchschnittliche Tagesvolumen. Die Ordergröße, gemessen in Stück, ist an diese Liquidität zu binden.
+- Als Faustregel bleibt jede Order bei höchstens 1 Prozent des durchschnittlichen Tagesvolumens. Bei S&P-500-Large-Caps bleibt ein unabhängiger Händler darunter, bei manchen Small Caps bindet die Schwelle schon bei wenigen Hundert Stück.
+- Fehlt dem Broker der Zugang zu ausreichend tiefer Dark-Pool-Liquidität, gehören die daraus entstehenden Ausführungskosten zur Brokerwahl.
+- Besonders Small Caps und Titel mit geringer Liquidität sind oft hard to borrow: der Broker muss die Stücke von einem Dritten leihen, sonst ist der Leerverkauf unmöglich.
+- Viele frühe Hochfrequenzstrategien liefen zuerst am Devisenmarkt und später an den Futures, weil dort reichlich Liquidität vorhanden war.
+- In den letzten sechs oder sieben Jahren vor diesem Buch wurden sie auch im Aktienhandel verbreitet, wegen steigender Aktienliquidität, historischer Tick-Datenbanken und stark wachsender Rechenleistung.
+- Hochfrequenzstrategien zielen im Allgemeinen auf winzige Ineffizienzen oder darauf, vorübergehenden Liquiditätsbedarf gegen eine kleine Gebühr zu decken.
+- Anders als Wetten auf Makrotrends oder Firmenfundamente, bei denen das Umfeld während der Trade-Lebensdauer umbrechen kann, bleiben solche Ineffizienzen und der Liquiditätsbedarf von Tag zu Tag bestehen und erlauben stetige Tagesgewinne.
+- Der Mini-Benzin-Future QU an der NYMEX hat die halbe Größe von RB und ist illiquide.
+- Die meisten profitablen Strategien mit niedriger Kapazität stellen kurzfristig Liquidität bereit, wenn sie gebraucht wird, und nehmen schnelle Gewinne mit, sobald dieser Bedarf verschwindet.
+- Wer Milliarden verwaltet, wird selbst zur Partei, die Liquidität braucht, und muss dafür zahlen.
+- Um die Kosten dieses Liquiditätsbedarfs zu senken, müssen die Positionen über lange Zeiträume gehalten werden.
+- Solange die Finanzmärkte sofortige Liquidität verlangen, bleibt eine profitable Nische für den quantitativen Handel.
+- Eine hohe Sharpe Ratio mit einem Konto von 100.000 Dollar ist weit leichter zu erreichen als mit einem Konto von 100 Millionen Dollar.
+- In der Anlagepraxis wird auf die Marktgängigkeit stets Gewicht gelegt. Ist es wichtig, dass ein Papier leicht verkäuflich ist, ist es noch wichtiger, dass es einen zufriedenstellenden Preis erzielt.
+- Inhaber von Wertpapieren, welcher Art auch immer, interessieren sich für ihre Marktnotierungen. Die überkommene Ansicht, der Käufer erstklassiger Anleihen achte nicht auf die späteren Marktschwankungen und nur darauf, ob die Anleihen solide bleiben, ist ungenau und etwas scheinheilig.
+- Selbst der Anleger in erstklassigen Anleihen hat ein geringeres, aber starkes psychologisches, wenn nicht finanzielles Interesse an Marktschwankungen. Der Analyst muss deshalb auch Einflüsse berücksichtigen, die den Marktpreis nachteilig bestimmen können, nicht nur jene, die die grundsätzliche Sicherheit betreffen.
+- In fast allen Fällen von Distressed Investing beginnen die Haltedauern bei einem Jahr oder zwei und können sich erheblich länger ziehen, wenn der Anleger eine beherrschende Stellung einnimmt. Es liegt nicht in der Natur einer solchen Anlage, ihr Ziel im Augenblick oder auch nur in einem oder zwei Quartalen zu verwirklichen.
+- Die Anleger können nicht leicht bis zum Ende des Verfahrens mit dem Kauf warten, weil das Papier oft illiquide ist, umso mehr, wenn der Anleger genug Stücke ansammeln will, um die Herrschaft zu erreichen.
+- Anlageemissionen hatten früher eine Preisträgheit und hielten sich zäh an ihren eingeführten Preisniveaus. In jüngerer Zeit bilden die Notierungen jede wesentlich nachteilige Entwicklung prompt ab.
+- Das Rückgaberecht des Inhabers von United States Savings Bonds vor Fälligkeit ist ein sehr wertvolles Merkmal dieser Papiere und ein Grund, warum sie 1940 für Menschen mit mäßigen Mitteln der einzige vernünftige festverzinsliche Kauf waren.
+- Der Kurs der Stammaktie wird großteils von Spekulanten gemacht, die schnelle Gewinne suchen und dafür einen aktiven Markt brauchen. Die eng gehaltene Vorzugsaktie ist verhältnismäßig inaktiv. Spekulanten zahlen mehrere Punkte mehr für die unterlegene Stammaktie, weil sie sich leichter handeln lässt und weil andere Spekulanten voraussichtlich ebenfalls mehr dafür zahlen.
+- Ohne besondere Nachfrage macht relative Knappheit am Wertpapiermarkt eher einen niedrigeren als einen höheren Preis.
+- Dieselbe Anomalie zeigt sich bei eng gehaltenen stimmberechtigten Stammaktien gegenüber der aktiveren stimmrechtslosen Emission derselben Gesellschaft. American Tobacco B und Liggett and Myers Tobacco B, beide ohne Stimmrecht, notierten jahrelang höher als die stimmberechtigte Aktie. Ähnliches galt früher für die beiden Stammaktien von Bethlehem Steel, Pan American Petroleum und anderen.
+- Die New York Stock Exchange notiert stimmrechtslose Stammaktien nicht mehr. In Sanierungen nach Chapter X des Bankruptcy Act von 1938 dürfen sie nicht ausgegeben werden.
+- Die richtige Unternehmenspolitik wäre, dem Inhaber der innerlich wertvolleren Emission das Recht zu geben, sie gegen die aktivere, aber innerlich unterlegene zu tauschen. Die Vorzugsaktionäre können einen Fehler machen, wenn sie tauschen, können das Angebot aber nicht beanstanden. Die Stammaktionäre können durch die Annahme gewinnen und nicht verlieren.
 
 ## Funktionsweise
 
@@ -256,6 +283,9 @@ aktualisiert: 2026-12-11
 - Verkaufen lässt sich nicht ohne einen willigen Käufer; seine wahrscheinliche Anwesenheit muss deshalb ein Faktor der Verkaufsentscheidung sein.
 - Offene Fonds sind wegen des Rückgaberechts, das Liquidität und die Realisierung des aktuellen Nettoinventarwerts sichert, für Anleger in der Regel attraktiver als geschlossene Fonds.
 - Publikumsfonds bieten in der Theorie sofortige Liquidität, zusammen mit professionellem Management, niedrigen Transaktionskosten und angemessener Diversifikation.
+- Die Ausführungsgeschwindigkeit des Brokers und sein Zugang zu Dark-Pool-Liquidität gehen in die Transaktionskosten ein. Die Kommission ist manchmal nur ein kleiner Teil.
+- Zugang zu einem tiefen Liquiditätspool ist eine geforderte Eigenschaft des Kontos, neben relativ niedrigen Kommissionen, einer breiten Produktpalette und einer API für Echtzeitdaten und Orders.
+- Tiefere Dark Pools und ein schnelles Ausführungssystem können den Kurs um mehr als ein paar Cent je Aktie verbessern und höhere Kommissionen ausgleichen.
 
 ## Regeln und Kriterien
 
@@ -285,6 +315,7 @@ aktualisiert: 2026-12-11
 - Bei Bankakzepten führen große Banken und Händler eine breite Spanne an Größen und Laufzeiten, ein genauer Wunsch lässt sich aber nicht immer treffen.
 - Eurodollar-Anlagen sind aus Sicht des Gebers der Kauf von Dollar-CDs bei Banken außerhalb der USA. Regulierung, Offenlegung und Einlagensicherung lassen zu wünschen übrig.
 - Der Devisenterminmarkt der meisten Währungen wird jenseits von sechs Monaten dünn, und selbst in den aktivsten Währungen ist eine Bindung über wenige Jahre hinaus schwer.
+- Hochfrequenzstrategien handeln Wertpapiere typischerweise in bescheidenen Größen. Ohne große Bestände, die abzubauen wären, ist das Risikomanagement vergleichsweise einfach.
 
 ## Beispiele
 
@@ -301,6 +332,11 @@ aktualisiert: 2026-12-11
 - Die Trust-Anteile wurden zugleich in hohem Volumen zu etwa 3 Dollar gehandelt, deutlich unter dem inneren Wert.
 - Jamaica Savings Bank hielt zwei Drittel der Assets in US-Treasuries, Papieren anderer Bundesstellen oder Zahlungsmitteläquivalenten und war liquide, gut kapitalisiert und ohne wesentliches Geschäftsrisiko.
 - Am 1. März 2010 stand der S&P-500-Index bei 1115,71. In den an der CBOE gehandelten SPX-Optionen sind Volumen im Allgemeinen niedriger und die Geld-Brief-Spannen weiter bei späteren Fälligkeiten oder tief im Geld liegenden Optionen als bei der vorderen Fälligkeit oder bei Optionen am Geld und aus dem Geld. Abbildung 13-17 ist nur eine Teilliste; es gab mehr Strikes und Fälligkeiten, als sich abbilden ließen.
+- Liquidnet und Posit von ITG sind genannte Quellen. Ein Broker kann mehrere nutzen, nur intern kreuzen oder keine alternativen Systeme anbinden.
+- Sigma X von REDIPlus routet ins interne Netz und an externe Liquiditätsgeber und liegt in der Erfahrung des Autors oft um mehr als ein paar Cent je Aktie vor der Ausführung bei Interactive Brokers.
+- Westinghouse Preferred notierte 1929 gewöhnlich 5 bis 10 Punkte unter der Stammaktie, obwohl der innere Wert je Aktie nicht geringer sein konnte als der der nachrangigen Aktie.
+- Bei White Rock Mineral Springs war der Abstand zwischen beteiligter Vorzugsaktie und Stammaktie 1929 und 1930 noch viel größer. Nahezu alle Inhaber der beteiligten Vorzugsaktien nahmen den Umtausch in Stammaktien an, obwohl das Einkommen nicht stieg und die Senior-Position verloren ging.
+- Der anhaltend weite Spread zwischen der Stammaktie und der Class B von R. J. Reynolds Tobacco beruht darauf, dass Führungskräfte und Angestellte, die die Stammaktie besitzen, Gewinnbeteiligungen erhalten, die den Inhabern der Class B nicht zustehen.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Skaleneffekte
@@ -89,6 +89,8 @@ aktualisiert: 2026-12-11
 - Zusätzliche Marktmacht aus einer Fusion kann die Gewinne über Betriebsersparnisse heben, darunter Mengeneinkäufe, Gegengeschäfte, Werberabatte, bessere Vertriebskanäle von mehr Güterwagen bis zu mehr Regalfläche und eine bessere Verhandlungsposition bei externen Mitteln.
 - Soweit die fusionierten Firmen ihre Fähigkeiten so verbinden, dass sie tun, was keine allein konnte, kann dieser Synergismus die Fusion rechtfertigen und den Aktienkurs heben.
 - Größere Marktmacht aus einer Fusion kann die Gewinne durch Betriebsökonomien heben, genannt werden Großeinkäufe, wechselseitige Käufe, Werberabatte, bessere Vertriebskanäle von mehr Güterwagen bei Bedarf bis zu mehr Regalfläche sowie besserer Zugang und eine bessere Verhandlungsposition bei externen Mitteln.
+- Die heute profitabelsten Geschäfte verkaufen ein festes Produkt, etwa Software oder eine Aufnahme, millionenfach zu sehr niedrigen Grenzkosten.
+- Gute Geschäfte werden allgemein als solche mit starken Eintrittsbarrieren und begrenztem Kapitalbedarf beschrieben.
 
 ## Funktionsweise
 
@@ -125,6 +127,7 @@ aktualisiert: 2026-12-11
 - Compaq erwartete bei Digital Kosteneinsparungen aus Skaleneffekten und höheres Wachstum, weil Compaq an die Kunden von Digital verkaufen würde.
 - In der Synergierechnung senken Skaleneffekte die Kosten um etwa 100 Millionen Dollar im Jahr und heben die operative Marge der Kombination von 9,11 auf 9,36 Prozent.
 - Anfang 1991 war Hasbro bereit, für Tonka mehr zu zahlen als jeder andere Käufer, weil sich aus der Zusammenlegung der beiden Betriebe Einsparungen ergeben hätten. Tonka hätte für Hasbro spürbar höhere Cashflows erzeugt als als selbstständiges Geschäft oder für die meisten anderen Käufer.
+- Die Idee des besten Geschäfts als Postfach, an das Leute Geld schicken, ist durch Abonnement-Websites überholt, die Kreditkarten annehmen.
 
 ## Unterschiedliche Quellenpositionen
 

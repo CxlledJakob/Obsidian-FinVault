@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Authority Bias
@@ -63,6 +63,12 @@ aktualisiert: 2026-11-29
 - Bei 425 Volt empfängt die Versuchsperson nur noch ein grimmes, totenstilles Schweigen. Über 62 Prozent gehen trotzdem bis 450 Volt, trotz der Schreie und trotz der Beschriftung der Maschine mit schwerer Gefahr und XXX.
 - Ethikkommissionen der Universitäten haben Versuche im Stil Milgrams Ende der 1980er verboten, deshalb fehlen moderne Wiederholungen. Montier sieht wenig Grund anzunehmen, dass sie anders ausfielen als die Mehrheit der vorliegenden Befunde.
 - Am äußersten Gipfel braucht es in vielen Fällen einen autoritativen Segen, um die Blase zu halten.
+- Nur im Finanzfernsehen wird nach Klarman ein Kommentator mit überspannter Persona zur Berühmtheit, deren Verlautbarungen regelmäßig die Märkte bewegen.
+- Eine überlieferte, durch Erbschaft oder Ansteckung aufgenommene Ansicht lautet, das Management wisse mehr über das Geschäft als die Aktionäre und sein Urteil sei deshalb in allen Fragen der Unternehmenspolitik hinzunehmen.
+- Diese Ansicht ist nur eine Halbwahrheit und gerade deshalb gefährlicher, weil sie nicht völlig falsch ist. Fast immer kann das Management am besten beurteilen, welche Politik zweckmäßig ist. Daraus folgt nicht, dass es den für die Aktionäre vorteilhaftesten Weg erkennt oder wählt. Es kann aus Unfähigkeit schwer irren.
+- Aktionäre einer gegebenen Gesellschaft setzen die Tüchtigkeit ihres Managements als selbstverständlich voraus. Die Kunst der Aktienauswahl soll aber weitgehend darin bestehen, das gut geführte Unternehmen zu wählen und andere abzulehnen. Das setzt voraus, dass viele Gesellschaften schlecht geführt werden, und die Aktionäre sollen offen bleiben, ob ihr Management tüchtig ist oder das Gegenteil.
+- Wo der persönliche Vorteil der leitenden Angestellten den Interessen der Aktionäre entgegenstehen kann, soll die übliche Vermutung überlegenen Wissens und Urteils des Managements nicht gelten. Jede in gutem Glauben vorgebrachte Kritik verdient sorgfältige Prüfung durch die Aktionäre.
+- Eine weitere überlieferte Ansicht lautet, der richtige Schritt eines Aktionärs, der eine wichtige Politik des Managements missbilligt, sei der Verkauf der Aktie.
 
 ## Funktionsweise
 

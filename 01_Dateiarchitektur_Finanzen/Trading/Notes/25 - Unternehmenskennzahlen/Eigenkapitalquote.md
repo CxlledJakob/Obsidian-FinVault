@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Eigenkapitalquote
@@ -26,6 +26,10 @@ aktualisiert: 2026-12-01
 - Solange ein Thrift vor der Conversion einen positiven Geschäftswert hat, wird der Emissionserlös dem vorhandenen Kapital zugeschlagen und den neuen Aktionären ohne Kosten übergeben.
 - Wegen der hohen finanziellen Hebelung von Thrifts gibt es keine Sicherheitsmarge in den Aktien dünn kapitalisierter Institute, die esoterische oder riskante Assets halten.
 - Bei hoch gehebelten Finanzinstituten ist konservative Bewertung noch wichtiger, weil die Kapitalstruktur die operativen Risiken vergrößert.
+- Company A ist allein mit 100.000 Stammaktien kapitalisiert, Company B mit 6.000.000 Dollar 4-Prozent-Anleihen und 100.000 Stammaktien, Company C mit 12.000.000 Dollar 4-Prozent-Anleihen und 100.000 Stammaktien. Alle drei haben dieselbe Ertragskraft von 1.000.000 Dollar.
+- Das gesamte Kapital durch die Stammaktionäre aufzubringen ist ein überkonservativer Aufbau. Er macht den Dollar des Aktionärs im Allgemeinen weniger ergiebig, als wenn ein vernünftiger Teil des Kapitals geliehen würde, sofern die Anleihe von 6.000.000 Dollar eine solide Anlage wäre.
+- Ein Teil der Aktie von Company A entspricht im Grund den Anleihen von Company B und wäre theoretisch auf derselben Basis von 4 Prozent zu bewerten, der Rest zum Zwölffachen der Gewinne. Das ergäbe zusammen 15.000.000 Dollar, im Durchschnitt eine Basis von 6⅔ Prozent, denselben Wert wie Anleihen und Aktien von B zusammen. In der Praxis wird dieser Wert gewöhnlich nicht erzielt, weil der Aktienkäufer die Anleihekomponente selten erkennt und nicht extra dafür zahlen will.
+- Die optimale Kapitalstruktur enthält vorrangige Titel in dem Umfang, in dem sie sicher ausgegeben und als Anlage gekauft werden können. Jenseits dieses Punkts hören vorrangige Titel auf, ein Vorteil zu sein.
 
 ## Funktionsweise
 
@@ -57,6 +61,7 @@ aktualisiert: 2026-12-01
 - Vor der Deregulierung der späten 1970er galt für Thrifts der Witz 3-6-3: Einlagen zu 3 Prozent hereinnehmen, zu 6 Prozent ausleihen und um 15 Uhr auf dem Golfplatz sein.
 - Nach der Deregulierung durften die Zinsen auf Einlagen mit dem Markt schwanken, während die meisten Assets als Wohnungsbaudarlehen feste Zinsen trugen; bei vielen stiegen die Kapitalkosten über die Asset-Rendite, und die Zinsspanne wurde negativ.
 - Der Garn-St. Germain Act von 1982 erlaubte Thrifts neue, zunehmend riskante Kredit- und Anlagegeschäfte und führte letztlich zu Verlusten von Hunderten Milliarden Dollar, die zahlreiche Institute insolvent machten.
+- American Maize Products war nicht überkonservativ kapitalisiert, obwohl fast nur Stammaktien ausstanden. Die Schwankungen der Jahresgewinne waren ein guter Grund, einen erheblichen Bestand vorrangiger Titel zu vermeiden. Eine sehr kleine Anleihe oder Vorzugsaktie wäre weder ein besonderer Vorteil noch ein Nachteil gewesen.
 
 ## Unterschiedliche Quellenpositionen
 

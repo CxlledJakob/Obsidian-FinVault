@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Regime Switching
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-11
 
 - Ein Regimewechsel ist der Übergang von einem Marktregime in ein anderes, etwa von einem Mean-Reversion-Muster zu einem Momentum-Muster.
 - Ersetzt man die konstante Intensität eines Poisson-Prozesses durch eine Markov-Kette mit endlichem Zustandsraum, entsteht ein Regime-Switching-Modell: in jedem Zustand hat die Intensität ein anderes konstantes Niveau, und der Prozess verweilt dort eine exponentialverteilte Zeit, bevor er in einen anderen Zustand springt.
+- Ein Regimewechsel liegt vor, wenn sich die Struktur des Finanzmarkts oder das makroökonomische Umfeld so stark ändert, dass zuvor profitable Strategien ihre Profitabilität verlieren.
 
 ## Kernaussagen
 
@@ -100,6 +101,41 @@ aktualisiert: 2026-12-11
 - Trendbestimmung durch Absolute Momentum kann die Persistenz von Regimes nutzen.
 - Das Regime-Switching-Modell ist der Spezialfall eines doppelt stochastischen Poisson-Prozesses, in dem die Intensität eine Markov-Kette ist. Alternativ kann die Intensität eine Diffusion sein.
 - Doppelt stochastische Zufallszeiten entsprechen dem ersten Sprung eines doppelt stochastischen Poisson-Prozesses.
+- Regimewechsel können bedeuten, dass Finanzdaten einer früheren Periode nicht zu dem Modell passen, das heute gilt.
+- Große Wechsel entstehen durch Änderungen der Marktregulierung, etwa die Dezimalisierung der Aktienkurse oder die Abschaffung der Leerverkaufsregel, auf die Kapitel 5 anspielt.
+- Sie entstehen auch durch makroökonomische Ereignisse wie den Zusammenbruch der Subprime-Hypotheken.
+- Solche Wechsel lassen sich in ein aufwendiges Supermodell fassen, wie in Beispiel 7.1.
+- Einfacher ist die Forderung, dass das Modell auf den jüngeren Daten gut abschneidet.
+- Nach den einfachen Diagnosen, Softwarefehler, abweichende Trades, zu hohe Ausführungskosten und Market Impact illiquider Titel, bleiben Data-Snooping-Bias und Regimewechsel die zwei gefürchtetsten Ursachen dafür, dass der Live-Handel hinter dem Backtest zurückbleibt.
+- Zwei öffentlich bekannte Regimewechsel der Markt- und Regelstruktur sind die Dezimalisierung und die Abschaffung der Plus-Tick-Regel.
+- Vor Anfang 2001 liefen US-Kurse in Vielfachen von einem Sechzehntel und einem Achtzehntel eines Penny. Seit dem 9. April 2001 sind alle US-Aktien dezimal. Das trifft Statistical Arbitrage besonders, weil die Dezimalisierung Reibungen der Preisfindung senkt und diese Strategien überwiegend als Market Maker von genau diesen Reibungen leben.
+- Backtests der Statistical Arbitrage vor 2001 sind deshalb voraussichtlich weit besser als die heutige Performance.
+- Bis Juni 2007 durfte eine Aktie nur auf einem Plus-Tick oder Zero-Plus-Tick leerverkauft werden. Backtests, die frühere Tage enthalten, können Shorts zeigen, die so nicht oder nur mit großem Slippage möglich waren, und die Performance vor 2007 gegenüber der damals realisierbaren überhöhen.
+- Davon getrennt sind Titel hard to borrow, besonders Small Caps und illiquide Namen. Ohne Verleiher war ein historisch profitabler Short nicht möglich.
+- Neben diesen bekannten Wechseln kann es leisere Regimewechsel in der eigenen Titelgruppe geben, die kaum bekannt und für die Profitabilität ebenso störend sind.
+- Ein Modell, das Regimewechsel automatisch erkennt, wird als Sonderthema in Kapitel 7 behandelt.
+- Phasen von Mean Reversion und von Trend sind Regime. Der Wechsel zwischen ihnen ist ein eigenes Thema. Bullen- und Bärenmärkte sind Regime, und die Vorhersage solcher Wendepunkte ist so alt wie die Märkte.
+- Wäre die Vorhersage des Wechsels von Bull zu Bear auch nur leicht erfolgreich, könnte sich die ganze Diskussion darauf beschränken. Die Schwierigkeit führt dazu, andere Regimearten zu suchen, die vorhandenen statistischen Werkzeugen zugänglicher sind.
+- Zwei Wechsel der Markt- und Regelstruktur, die nicht zurücksprangen, sind die Dezimalisierung der Aktienkurse 2003 und die Abschaffung der Plus-Tick-Regel 2007. Der Staat kündigt sie an. Die genauen Folgen sagen wenige voraus.
+- Weitere übliche Regime sind inflationär gegen rezessiv, hohe gegen niedrige Volatilität und Mean Reversion gegen Trend. Volatilitätswechsel sind für GARCH am zugänglichsten, nach Klaassen 2002. Die Prognosen helfen Optionshändlern und nicht Aktienhändlern.
+- Markov-Regime-Switching und Hidden-Markov-Modelle unterstellen konstante Übergangswahrscheinlichkeiten und sind für den Handel im Allgemeinen unbrauchbar, weil die Wahrscheinlichkeit des Wechsels aus dem ruhigen in das volatile Regime jederzeit nur sehr klein ist. Händler brauchen den Zeitpunkt, an dem diese Wahrscheinlichkeit gipfelt.
+- Turning-Points-Modelle data-minen nach Chai 2007. Inputs sind unter anderem die aktuelle Volatilität, die Rendite der Vorperiode, Änderungen des Verbrauchervertrauens, Ölpreisänderungen und Anleihepreisänderungen.
+- Schiller 2007 vermutet, das Crescendo der Medienrede über einen bevorstehenden Boom oder Bust sage einen Wendepunkt am Immobilienmarkt vorher.
+- Im GS-Beispiel steht eine große prozentuale Kursänderung als Stellvertreter für Zinsverschiebungen, Makrodaten oder Gewinnmeldungen, weil diese Nachrichten zum Zeitpunkt des Textes noch nicht in der Alphacet-Datenbank waren. Zusätzlich gilt ein N-Tage-Hoch oder -Tief unmittelbar vor diesem Sprung als Zeichen, dass das alte Regime zu Ende geht. N ist der Einfachheit halber 10 und selbst optimierbar.
+- Folge-Einstiegssignale überschreiben bereits aufgebaute Positionen, das ist die Voreinstellung.
+- Ein Perceptron, ein Typ neuronales Netz, gewichtet die Regeln auf einem gleitenden Fenster so, dass der Gesamtgewinn im Fenster maximal wird. Alternativ stehen ein genetischer Algorithmus und K-Nearest-Neighbor bereit.
+- Das Perceptron hält nicht starr N Tage. Jeden Tag entscheidet es Kauf, Verkauf oder nichts aus der neuesten Optimierung.
+- Dieselbe Suche lässt sich nach Einschätzung des Autors profitabel auf viele ETFs, Futures oder den Devisenhandel übertragen. Die Performance kann besser werden, wenn die Kursbewegung mit Makro- oder Unternehmensnachrichten bestätigt wird.
+- Mean-Reversion-Regime sind häufiger als Trendregime.
+- Trendregime werden gewöhnlich durch die Diffusion neuer Information, die Ausführung einer großen institutionellen Order oder durch Herdenverhalten ausgelöst.
+- Regimewechsel lassen sich manchmal mit einem Data-Mining-Ansatz und zahlreichen Eingabemerkmalen erkennen.
+- Faktormodelle haben typischerweise lange Drawdowns wegen Regimewechseln und eine relativ lange Haltedauer.
+- Regime Switching gehört zum Standardwerkzeug der Statistical Arbitrage, wie sie in diesem Buch beschrieben wird.
+- Wer lange halten muss, weil er zu groß ist, um Liquidität billig zu bekommen, setzt das Portfolio makroökonomischen Änderungen aus, also Regimewechseln, die großen Schaden anrichten können.
+- Auch bei tragfähigen Modellen lassen sich die gelegentlichen scharfen Drawdowns daraus nicht vermeiden. Langfristig kann die Strategie trotzdem profitabel bleiben.
+- Umbrüche und große Regimewechsel können etwa einmal im Jahrzehnt auftreten und trotzdem einzelne Strategien plötzlich töten.
+- Solange die Finanzmärkte sofortige Liquidität verlangen, bleibt eine profitable Nische für den quantitativen Handel.
+- Strategien verlieren mit der Zeit ihre Kraft, wenn mehr Händler sie aufgreifen. Es braucht fortlaufende Forschung, die neue Strategien nachliefert.
 
 ## Funktionsweise
 
@@ -172,6 +208,8 @@ aktualisiert: 2026-12-11
 - Die angepassten Volatilitäten des einfachen GARCH-M und des Markov-Switching-GARCH-M folgen beide den quadrierten Logrenditen; das einfache GARCH-M ist glatter und liefert niedrigere geschätzte Volatilitäten.
 - Die Priors sind β1 ~ N(0,3, 0,09), β2 ~ N(1,3, 0,09) und ei ~ Beta(5, 95); Abbildung 12.14(b) zeigt die Posterior-Wahrscheinlichkeit für Zustand 2.
 - Abbildung 10.10 zeigt einen Pfad, der zufällig zwischen λ = 10 und λ = 100 wechselt.
+- Unabhängige Variable sind die Ein-Tages-Renditen von GS, abhängige die künftigen Renditen über 1, 5, 10, 20, 40 und 60 Tage. Kauf- und Verkaufsschwellen sind −1 Prozent, −3 Prozent, 1 Prozent und 3 Prozent. Die Kursreihe beginnt um Dezember 2006 auf Tagesfrequenz.
+- Das beste Ergebnis nutzt ein Fenster von 50 Tagen: 37,93 Prozent Brutto-Gesamtrendite über sechs Monate, 89 Roundtrips, gegen Buy-and-hold 15,77 Prozent mit 14 Prozent Drawdown. Die einzelne 10-Tage-Haltedauer auf der 1-Prozent-Regel kam auf 18,55 Prozent brutto. Der Backtest ist kurz, und die Fenstrelänge selbst wurde nicht optimiert.
 
 ## Unterschiedliche Quellenpositionen
 

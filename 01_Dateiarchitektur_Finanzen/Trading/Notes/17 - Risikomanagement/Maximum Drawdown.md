@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Maximum Drawdown
@@ -24,6 +24,10 @@ aktualisiert: 2026-12-11
 - Ein Drawdown ist die Differenz zwischen der höchsten Bewertung eines Portfolios und seiner niedrigsten nachfolgenden Bewertung, also der prozentuale Kursrückgang nach einem neuen Hoch.
 - Der Maximum Drawdown ist der größte einzelne Rückgang vom Hoch zum Tief im Wert eines Assets oder Portfolios über seine gesamte Historie.
 - Für einen Absolute-Return-Anleger, der Verluste vermeiden will, ist jede zusammenhängende Verlustperiode, ein Drawdown, vielleicht das einfachste Risikomaß einer Renditereihe.
+- Ein Drawdown zum Zeitpunkt t ist die Differenz zwischen dem aktuellen Equity-Wert, ohne Entnahme und ohne Einlage, und dem globalen Maximum der Equity-Kurve an oder vor t.
+- Dieses globale Maximum heißt High Watermark.
+- Der Maximum Drawdown ist die Differenz zwischen dem globalen Maximum der Equity-Kurve und dem globalen Minimum danach; das Minimum muss zeitlich später liegen.
+- In Prozent ist der Nenner die Equity an der High Watermark und der Zähler der Equity-Verlust seit diesem Stand.
 
 ## Kernaussagen
 
@@ -115,6 +119,18 @@ aktualisiert: 2026-12-11
 - Wie bei jeder Statistik ist der Vergleich über denselben Zeitraum erforderlich.
 - Die Drawdown-Abweichung ist eine Standardabweichungs-artige Größe aus den einzelnen Drawdowns: Wurzel aus der Summe der Dj zum Quadrat geteilt durch n.
 - In der Hedgefondsbranche sind Risikomaße verbreitet, die auf dem Peak-to-Bottom-Verlust über einen gegebenen Zeitraum in der Performancekurve einer Anlage beruhen. Sie heißen (maximale) Drawdown-Risikomaße.
+- Eine Strategie erleidet einen Drawdown, sobald sie in der jüngeren Zeit Geld verloren hat.
+- Maximum Drawdown und Maximum-Drawdown-Duration fallen typischerweise nicht auf denselben Zeitraum.
+- In Abbildung 2.1 lag die Equity am Anfang des gezeigten Maximum Drawdowns bei etwa 23.000 Dollar und am Ende bei etwa 5.000 Dollar, der Rückgang beträgt also etwa 18.000 Dollar.
+- Drawdowns dauern wenige Minuten oder wenige Jahre.
+- Der noch hingenommene Einperioden-Drawdown des Eigenkapitals, geteilt durch den größten historischen Einperiodenverlust, begrenzt den Hebel. Die Periode ist der Rebalancing-Takt, Woche, Tag oder Stunde.
+- Genutzt wird der kleinere Hebel aus Half-Kelly und dieser historischen Verlustgrenze.
+- Ein Szenario, das in der Historie fehlt, bleibt für die theoretischen Modelle stumm.
+- In einem langen schweren Drawdown steht das Modell unter dem Druck, ganz abgeschaltet zu werden. Übertrieben selbstsichere Händler verdoppeln stattdessen die Einsätze. Beides ist irrational, wenn die Allokation der Kelly-Formel folgt: sie senkt das Kapital des verlierenden Modells allmählich.
+- Wer wegen der Größe lange halten muss, kann gelegentliche scharfe Drawdowns nicht vermeiden, auch wenn die Modelle tragfähig sind und die Strategie langfristig profitabel bleibt. Diese Drawdowns ziehen Schlagzeilen an.
+- Im Sommer 2007 machten enorme Hedgefonds angesehener Manager in wenigen Tagen Verluste in Milliardenhöhe. Manche hatten sich bis Monatsende erholt.
+- Auch der unabhängige Handel hat von Zeit zu Zeit unvermeidliche heftige Drawdowns.
+- Die Verluste erinnerten an Long-Term Capital Management und Amaranth Advisors, betrafen diesmal aber mehrere Fonds in kurzer Zeit.
 
 ## Funktionsweise
 
@@ -127,6 +143,10 @@ aktualisiert: 2026-12-11
 - Der Hebel an der simulierten Obergrenze verhindert nur den simulierten, nicht den künftigen Drawdown jenseits des Maximums.
 - Nur CPPI oder ein Stop-Loss können garantieren, dass der künftige Drawdown das vorgegebene Maximum nicht überschreitet.
 - Geht bei CPPI das Handels-Subkonto auf null, ist der erlaubte Drawdown minus D erreicht und die Strategie wird aufgegeben.
+- Die High-Watermark zum Tagesende ist die maximale kumulierte Rendite der Strategie bis zu diesem Zeitpunkt.
+- Der Drawdown zum Tagesende ist (1 + High-Watermark) / (1 + aufgezinste kumulierte Rendite) − 1. Der Maximum Drawdown ist das Maximum dieser Reihe.
+- Die aufgezinste kumulierte Rendite bis zum Tag ist (1 + kumulierte Rendite des Vortags) mal (1 + Tagesrendite) − 1.
+- Dieselbe Rechnung über die Equity-Kurve ist gleichwertig, weil das Eigenkapital das Anfangskapital mal eins plus die kumulierte Rendite ist.
 
 ## Voraussetzungen
 
@@ -136,10 +156,14 @@ aktualisiert: 2026-12-11
 - Im Backtest einer erfolgreichen Strategie soll der maximale Drawdown bekannt sein, um den maximal möglichen Verlust zu bestimmen.
 - CTAs mit Trendfolge verdienen über die Zeit und sind großen Drawdowns ausgesetzt. Mögliche Drawdowns aus Vergangenheitsdaten zu projizieren ist sehr nützlich.
 - Für diskretionäre Trader kann ein festes Drawdown-Limit sinnvoll sein. Bei 5 Prozent schließen sie alle Positionen und nehmen als Teil des Prozesses eine Auszeit.
+- Sharpe Ratio und Drawdowns sind in diesem Kapitel die zwei wichtigsten Performancemaße eines Backtests. Die durchschnittliche annualisierte Rendite bleibt außen vor, weil ihr Nenner jeweils erklärt werden müsste.
 
 ## Regeln und Kriterien
 
 - Als Kennzahl wird das 95-Prozent-Perzentil der Drawdown-Reihe berichtet.
+- Als Faustregel macht ein Drawdown von mehr als 10 Prozent eine hohe Sharpe Ratio unwahrscheinlich.
+- Auch ohne genaue Zahlen der Autoren lässt sich der Drawdown an der Equity-Kurve schätzen.
+- Welche Tiefe und Dauer man aushält, ohne zu liquidieren und die Strategie abzuschalten, etwa 20 Prozent und drei Monate oder 10 Prozent und ein Monat, ist mit dem Backtest zu vergleichen.
 
 ## Risiken und Grenzen
 
@@ -179,6 +203,9 @@ aktualisiert: 2026-12-11
 - Die Krise 2007 bis 2008 brachte einen schweren Drawdown über viele Anlageklassen.
 - Im Beispiel beträgt der Maximum Drawdown 15,47, der größte einzelne Drawdown 9,57, und der Durchschnitt der drei größten Drawdowns (9,57, 6,99 und 6,50) ist 7,69.
 - Bei Portfoliorendite 10,37 Prozent und risikofreiem Satz 0 ist die Calmar Ratio 10,37 geteilt durch 15,47 gleich 0,67.
+- Im marktneutralen Beispiel, Kauf von IGE und Leerverkauf eines gleich großen Dollarbetrags SPY vom Schluss des 26. November 2001 bis zum Schluss des 14. November 2007, beträgt der Maximum Drawdown etwa 0,1053, also 10,53 Prozent.
+- Abbildung 3.1 zeigt diesen Maximum Drawdown von 10,53 Prozent an der Kurve der kumulierten Renditen, zusammen mit einer maximalen Drawdown-Dauer von 497 Handelstagen.
+- Der größte historische Tagesverlust des S&P 500 liegt bei etwa 20,47 Prozent am 19. Oktober 1987. Bei höchstens 20 Prozent erträglichem Tages-Drawdown auf das Eigenkapital ist der Hebel etwa 1. Half-Kelly von 1,26 hätte diesen Tag nicht überstanden.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Ungeduld
@@ -64,6 +64,13 @@ aktualisiert: 2026-12-01
 - Offene Fonds haben in den letzten Jahren heißes Geld von Spekulanten angezogen, die schnelle Gewinne suchen, ohne das Risiko oder die Mühe direkten Aktienbesitzes.
 - Ein nebenberuflicher oder sporadischer Einsatz hat wenig Aussicht auf langfristigen Erfolg; nötig ist ein erheblicher fortlaufender Zeiteinsatz, auch ohne selbst professioneller Anleger zu sein.
 - Anlegen ist eine Vollzeitaufgabe, weil die verfügbare Information umfangreich und die Aufgabe komplex ist.
+- Börsenfernsehen verschärft die kurzfristige Orientierung und nährt die Ansicht, zu allem am Markt eine Meinung haben zu müssen.
+- Die Soundbite-Kultur lässt Investieren leicht erscheinen statt streng und mühsam.
+- Die Massensuche nach sofortigem Reichtum und mühelosem Gewinn scheint dauerhaft.
+- Präzise Chartsignale scheinen nur in weiten Abständen aufzutreten. Menschliche Ungeduld und der Zwang des Berufs als Chartleser treiben ihn dazu, aus weniger überzeugenden Daten häufiger Schlüsse zu ziehen.
+- Marktanalyse scheint leichter als Wertpapieranalyse, und ihr Lohn lässt sich viel schneller realisieren. Gerade deshalb enttäuscht sie auf lange Sicht eher.
+- Es gibt keine verlässlichen Wege, leicht und schnell Geld zu verdienen, weder in der Wall Street noch anderswo.
+- Der Aktienspekulant leidet an einem nahezu unheilbaren Leiden. Die Heilung, die er sucht, ist nicht der Verzicht auf Spekulation, sondern Gewinn. Trotz aller Erfahrung redet er sich ein, Gewinne ließen sich erzielen und behalten.
 
 ## Funktionsweise
 
@@ -80,6 +87,8 @@ aktualisiert: 2026-12-01
 - Der erfolgreiche Trader wartet trotzdem nicht auf 100 Prozent Bestätigung durch die Struktur. Er handelt, bevor die Gelegenheit für alle offensichtlich ist.
 - Steuert einen dieses Gefühl, folgt leicht ein impulsiver Trade. Impulsive Trades gehen selten auf.
 - Die Versuchung ist, höher zu verkaufen oder tiefer zu kaufen, als es zuvor möglich war.
+- Der Value-Weg macht nicht schnell reich; er soll das Vorhandene behalten und wahrscheinlich langsam reich machen, und mehr kann ein vernünftiger Anleger nach Klarman nicht hoffen.
+- Graham und Dodd sahen 1934 beim Erscheinen die Schwäche wieder, dass dem Anleger das Geld ein Loch in die Tasche brennt.
 
 ## Risiken und Grenzen
 

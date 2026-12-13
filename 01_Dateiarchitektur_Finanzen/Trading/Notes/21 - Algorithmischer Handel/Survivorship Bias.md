@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Survivorship Bias
@@ -20,6 +20,9 @@ aktualisiert: 2026-12-11
 
 - Survivorship Bias heißt, das heutige Anlageuniversum zu verwenden und damit zu ignorieren, dass Unternehmen auf dem Weg pleitegingen und Titel delisted wurden.
 - Survival Bias entsteht, wenn Forscher vom heutigen Universum börsennotierter Firmen ausgehen und die Strategien rückwärts testen und damit Firmen ausschließen, die in der Periode gescheitert sind.
+- Eine historische Kursdatenbank hat Survivorship Bias, wenn Aktien fehlen, die durch Insolvenz, Delisting, Fusion oder Übernahme verschwunden sind, und nur die Überlebenden bleiben.
+- Derselbe Begriff gilt für Datenbanken von Publikumsfonds oder Hedgefonds, die Fonds auslassen, die das Geschäft aufgegeben haben.
+- Daten ohne diesen Bias heißen manchmal Point-in-Time-Daten.
 
 ## Kernaussagen
 
@@ -103,6 +106,11 @@ aktualisiert: 2026-12-11
 - Sind die Composites C und D zu CD verbunden und ist C das surviving Composite, gehen die Assets von D in CD ein, die Performancehistorie von D wird nicht verknüpft und soll auf Anfrage als Supplemental Information verfügbar sein.
 - Behält keines der beiden Composites alle Elemente der Kontinuität, hat keine Verschmelzung der Composites stattgefunden, keine der historischen Reihen darf mit dem laufenden Record verknüpft werden, und beide sollen als Supplemental Information gezeigt werden.
 - Ändert sich der Anlageprozess oder das Anlagepersonal, darf die historische Reihe des Managers nur als Supplemental Information gezeigt und nicht mit dem laufenden Record der Firma verknüpft werden.
+- Survivorship Bias trifft das Backtesting von Mean-Reversion-Strategien überproportional, wie in Kapitel 3 besprochen.
+- Aktien mit extremen Kursverläufen werden wahrscheinlich entweder übernommen, die Kurse liefen sehr hoch, oder gehen in Konkurs, die Kurse gehen auf null.
+- Eine Mean-Reversion-Strategie leerverkauft die übernommenen Titel und kauft die konkursreifen und verliert in beiden Fällen.
+- Diese Aktien fehlen in einer historischen Datenbank mit Survivorship Bias vollständig. Die Backtest-Performance wird dadurch künstlich aufgebläht.
+- Tabelle 3.1 weist aus, welche Datenbank Survivorship Bias hat.
 
 ## Funktionsweise
 
@@ -131,6 +139,9 @@ aktualisiert: 2026-12-11
 - Erfüllt der Manager alle Regeln der Portabilität und bringt er die stützenden Unterlagen in die neue Firma mit, darf diese daraus eine Composite-Historie aufbauen, die verwendet werden kann.
 - Nicht portable Performance einer früheren Firma, die mit der laufenden Performance verknüpft ist, dürfen GIPS-konforme Firmen nicht ausweisen, außer ein aktueller oder potenzieller Kunde verlangt das ausdrücklich in einer Eins-zu-eins-Präsentation.
 - Ob ein Portfolio wegen eines Significant Cash Flow aus dem Composite genommen wird, darf nicht nachträglich neu entschieden werden, sobald erkennbar ist, ob der Cashflow der Performance genutzt oder geschadet hat.
+- Bei einer günstig kaufenden Strategie mit starker veröffentlichter Performance ist zu fragen, ob sie auf biasfreien Daten getestet wurde; sonst sind die Ergebnisse skeptisch zu sehen. Eine Spielzeugstrategie steht in Beispiel 3.3.
+- Bei niedrigem Kapital bleiben oft tägliche Daten mit Survivorship Bias, eine Nachrichtenquelle mit geringer Abdeckung oder Verzögerung und keine historische Nachrichten- oder Fundamentaldatenbank.
+- Bei hohem Kapital werden hochfrequente historische Daten ohne Survivorship Bias, eine Echtzeit-Nachrichtenquelle mit hoher Abdeckung sowie biasfreie historische Nachrichten- und Fundamentaldaten erschwinglich.
 
 ## Risiken und Grenzen
 
@@ -149,6 +160,16 @@ aktualisiert: 2026-12-11
 - Die Aktien-Backtests dieses Kapitels verwenden Daten mit Survivorship Bias, weil biasfreie Daten umständlicher und teurer zu beschaffen sind.
 - Ein Nachbau auf biasfreien Daten muss die wechselnde Zusammensetzung des Index abbilden, typisch des S&P 500, und braucht die historischen täglichen Indexzusammensetzungen.
 - Die historische Prämienmethode unterstellt zusätzlich, dass die Risikoprämien der Anleger sich über die Zeit nicht geändert haben und das durchschnittliche Risiko der Marktanlage stabil blieb. Diese Annahme hält Damodaran für schwer haltbar. Der Ausweg über einen kürzeren Zeitraum scheitert an den dann unannehmbar hohen Standardfehlern.
+- Ein Backtest auf solchen Daten kann die historische Performance aufblähen und ist besonders gefährlich bei Value-Strategien, die billige Aktien kaufen.
+- Manche Aktien waren billig, weil die Insolvenz nahte; zählt der Backtest nur die sehr billigen Titel, die überlebten und vielleicht gediehen, und lässt die später delisteten aus, fällt er viel besser aus, als ein Händler damals erlitten hätte.
+- Der Bias bläht vor allem die frühe Periode auf, weil weiter zurück mehr Aktien fehlen; eine Long-only-Strategie sieht dort besser aus als die damalige tatsächliche P&L.
+- Daten ohne Survivorship Bias sind viel teurer als Daten mit diesem Bias, und mit Bias kann das Backtest-Ergebnis unzuverlässig sein.
+- Ob die Historie frei von Survivorship Bias ist, kann wichtiger sein als ihre Frequenz.
+- Datenbanken ohne Survivorship Bias sind teuer und für ein Start-up oft unerschwinglich.
+- Ein Ausweg ist, selbst Point-in-Time-Daten zu sammeln: täglich die Preise aller Aktien des eigenen Universums speichern. Daraus wird eine für spätere Backtests von Survivorship Bias freie Datenbank.
+- Ein anderer Ausweg ist, Strategien auf jüngeren Daten zu testen, damit das Ergebnis nicht durch zu viele fehlende Titel verzerrt wird.
+- Survivorship Bias in den für den Backtest genutzten Daten bläht die historische Performance auf.
+- Im Backtest der Ein-Tages-Umkehr wird Survivorship Bias beiseitegelegt, weil solche Daten teuer sind. Die gewonnenen Performanceschätzungen sind Obergrenzen der tatsächlichen Performance der Strategie.
 
 ## Beispiele
 
@@ -161,11 +182,21 @@ aktualisiert: 2026-12-11
 - Eine Strategie, die zu Jahresbeginn die 10 billigsten Aktien kauft und ein Jahr hält, zeigt für 2001 einen Backtest von 388 Prozent; ohne delistete Titel sind das die glücklichen Überlebenden, mit ihnen entstünde fast 100 Prozent Verlust, und die 388 Prozent sind nie realisierbar.
 - Empfiehlt das Schema Aktien mit sehr negativen Gewinnen, weil sie am ehesten von einer Wende profitieren, gehen manche dieser Firmen pleite, und wer sie weglässt, überzeichnet die Rendite der Strategie.
 - Im Kurs-Gewinn-Portfoliotest 1988 bis 1992 wurde Aktien, die pleitegingen oder delisted wurden, eine Rendite von minus 100 Prozent zugewiesen.
+- Die Spielstrategie kauft aus den 1.000 größten Aktien nach Marktkapitalisierung die 10 mit dem niedrigsten Schluss zum Jahresanfang und hält sie ein Jahr mit gleichem Startkapital.
+- Die abgedruckte Auswahl ohne Survivorship Bias zum 2. Januar 2001 nennt ETYS zu 0,2188, MDM zu 0,3125, INTW zu 0,4063, FDHG zu 0,5, OGNC zu 0,6875, MPLX zu 0,7188, GTS zu 0,75, BUYX zu 0,75 und PSIX zu 0,75. Alle außer MDM wurden bis zum 2. Januar 2002 delisted. Die Terminalpreise, der letzte Kurs an oder vor diesem Tag, sind ETYS 0,125, MDM 0,49, INTW 0,11, FDHG 0,33, OGNC 0,2, MPLX 0,8, GTS 0,35, BUYX 0,17 und PSIX 0,2188. Die Portfoliorendite beträgt minus 42 Prozent.
+- Dieselbe Regel auf einer Datenbank, die alle in dem Jahr delisteten Titel auslässt, wählt MDM von 0,3125 auf 0,49, ENGA von 0,8438 auf 0,44, NEOF von 0,875 auf 27,9, ENP von 0,875 auf 0,05, MVL von 0,9583 auf 2,5, URBN von 1,0156 auf 3,0688, FNV von 1,0625 auf 0,81, APT von 1,125 auf 0,88, FLIR von 1,2813 auf 9,475 und RAZF von 1,3438 auf 0,25. Die Portfoliorendite beträgt 388 Prozent.
+- Minus 42 Prozent ist die Rendite, die ein Händler mit dieser Strategie erlebt hätte. 388 Prozent sind eine wegen des Survivorship Bias fiktive Rendite.
+- Die Mitgliederliste des S&P 500 wechselt ständig. Die im Beispiel gespeicherte Liste ist die vom 21. November 2007. Eine später geladene Liste unterscheidet sich davon.
 
 ## Unterschiedliche Quellenpositionen
 
 - Genauer senkt der Stop-Loss die Performance nur, solange die Preise mean-reverting bleiben, und verbessert sie, wenn ein Regimewechsel zum Trend einsetzt.
 - Zufallsportfolios aus einer Monte-Carlo-Simulation unter den Mandatsrestriktionen haben dieses Survivorship-Problem nicht, ebenso wenig eine Verzerrung durch die Konstruktion der Wettbewerber.
+- Finance.yahoo.com ist gratis, split- und dividendenbereinigt und hat Survivorship Bias. Es lässt sich nur ein Symbol auf einmal laden.
+- HQuotes.com ist günstig, liefert dieselben Daten wie finance.yahoo.com, kann mehrere Symbole laden, hat Survivorship Bias und ist split-, aber nicht dividendenbereinigt.
+- CSIdata.com ist günstig, Quelle der historischen Daten von Yahoo! und Google, kann mehrere Symbole laden und hat Survivorship Bias.
+- TrackData.com ist günstig, split- und dividendenbereinigt, kann mehrere Symbole laden, bietet Fundamentaldaten und hat Survivorship Bias.
+- CRSP.com ist frei von Survivorship Bias, aber teuer und wird nur einmal im Monat aktualisiert.
 
 ## Eigene Erkenntnisse
 

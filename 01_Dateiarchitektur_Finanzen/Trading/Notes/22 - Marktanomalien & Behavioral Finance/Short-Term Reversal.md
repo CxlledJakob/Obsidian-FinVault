@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Short-Term Reversal
@@ -43,6 +43,9 @@ aktualisiert: 2026-11-29
 
 ## Funktionsweise
 
+- Die Umkehr von Amir Khandani und Andrew Lo kauft die Aktien mit der schlechtesten Rendite des vorigen Tages und shortet die mit der besten.
+- Das Gewicht ist der negative Abstand der Tagesrendite von der gleich gewichteten Indexrendite, geteilt durch die Zahl der Aktien mit endlichem Schluss. Fehlende Preise oder fehlende Tagesrenditen setzen das Gewicht auf 0. Die P&L verwendet das Gewicht des Vortags.
+- Ohne Kosten ist die Performance seit 1995 stark. Die Autoren nennen für 2006 eine Sharpe Ratio von 4,47. Das Papier liegt unter web.mit.edu/alo/www/Papers/august07.pdf.
 
 ## Voraussetzungen
 
@@ -73,11 +76,15 @@ aktualisiert: 2026-11-29
 - Bei sehr kurzen Renditeintervallen kann diese Verzerrung dominieren und fälschlich nahelegen, aufeinanderfolgende Preisänderungen seien negativ korreliert.
 - Preisabhängigkeit über Minuten oder Stunden ist eher Liquidität und Bid-Ask-Spreads als eine Ineffizienz.
 - Bei Tagesrenditen der Dow-30-Aktien liegen die Runs unter der Zufallserwartung, 735,1 gegen 759,8, was positive und nicht negative Korrelation anzeigt.
+- Die Schätzungen sind Obergrenzen, weil Daten ohne Survivorship Bias als zu teuer beiseitegelassen wurden.
 
 ## Beispiele
 
 - Buy-on-Gap: APR 8,7 Prozent und Sharpe Ratio 1,5 vom 11. Mai 2006 bis 24. April 2012; die Short-Spiegelung: APR 46 Prozent und Sharpe Ratio 1,27.
 - Das lineare Long-Short, das relative Gewinner shortet und relative Verlierer kauft, hat auf dem SPX eine APR von 13,7 Prozent und eine Sharpe Ratio von 1,3; die Intraday-Fassung hat eine APR von 73 Prozent und eine Sharpe Ratio von 4,7.
+- Auf dem S&P 500 beträgt die Sharpe Ratio 2006 nur etwa 0,25. Der Großteil der im Original berichteten Rendite stammt aus Small- und Microcap-Aktien.
+- Fünf Basispunkte Kosten je Trade, ein Kauf oder ein Leerverkauf und kein Roundtrip, nur fällig wenn sich die Gewichte ändern, senken die Sharpe Ratio auf etwa −3,19.
+- Dieselbe Auswahl zum Markt-Open statt zum Schluss erreicht 4,43 vor Kosten und 0,78 nach Kosten.
 
 ## Unterschiedliche Quellenpositionen
 

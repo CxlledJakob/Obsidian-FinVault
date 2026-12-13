@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Wahrscheinlichkeitsverteilung
@@ -673,6 +673,15 @@ aktualisiert: 2026-12-11
 - Bleibt die Hazard Rate über das nächste Jahr relativ stabil und ist γt nicht zu groß, gilt auf dem Überleben bis t näherungsweise die einjährige Ausfallwahrscheinlichkeit 1 − exp(−γt) ≈ γt.
 - Vorausgesetzt wird, dass die Wahrscheinlichkeit eines Ausfalls zur Zeit 0 null ist und die Überlebensfunktion für jedes endliche t positiv bleibt.
 - Die erste Austrittszeit einer Brownschen Bewegung aus einer Schicht unterhalb null lässt keinen bedingten kumulativen Hazard-Prozess bezüglich der von der Brownschen Bewegung erzeugten Filtration zu, weil sie eine Stopping Time dieser Filtration ist; dasselbe gilt für die Ausfallzeit eines First-Passage-Modells bezüglich der vom Firmenwert erzeugten Filtration.
+- Die Kelly-Optimierung unterstellt, die Rendite jeder Strategie i sei gaußverteilt mit festem Mittel mi und fester Standardabweichung si. Die Renditen sind Überschussrenditen nach Finanzierungskosten.
+- Die Näherung ist in der Finanzwelt üblich und ungenau. Große Verluste treten viel häufiger oder in viel größerer Höhe auf, als die Gauß-Verteilung erlaubt.
+- Die wahren Verteilungen haben Fat Tails: die Wahrscheinlichkeit eines Ereignisses weit weg vom Mittel liegt weit über der Glockenkurve. Taleb 2007 nennt diese höchst unwahrscheinlichen Ereignisse Black Swans.
+- Stetige Finanzmärkte bedeuten hier, dass Gewinne und Verluste auf einem Kontinuum liegen und nicht in diskreten Ausgängen wie bei einem Kartenspiel.
+- Bei einem geometrischen Random Walk mit symmetrischen Schritten von 1 Prozent ist die Verteilung der Einperiodenrendite im Mittel null, die Verteilung der zusammengesetzten Rendite hat den Mittelwert −s hoch 2 / 2.
+- Gearbeitet wird in einem Wahrscheinlichkeitsregime. Kein System vermeidet alle Marktschwankungen, die Verluste erzeugen.
+- Der Repräsentativitätsbias, eingeführt bei Ritter 2003, legt auf die jüngste Erfahrung zu viel und auf den langfristigen Durchschnitt zu wenig Gewicht. Nach einem großen Verlust werden Parameter so geändert, dass das geänderte System diesen Verlust vermieden hätte. Das kann einen anderen großen Verlust einladen oder Gewinngelegenheiten streichen. Die geänderte Fassung ist über eine ausreichend lange Backtest-Periode zu prüfen, nicht nur über die letzten Wochen.
+- Die Abwägung von hohem Hebel und hohem Beta setzt gaußsche Renditeverteilungen voraus.
+- Die tatsächlichen Renditeverteilungen haben dicke Ränder. Unter dieser Abweichung von der Gauß-Annahme ist zu viel Hebel auf gewöhnlich niedrig-beta Aktien riskant.
 
 ## Funktionsweise
 

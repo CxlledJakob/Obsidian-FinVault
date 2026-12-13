@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Januar-Effekt
@@ -48,6 +48,11 @@ aktualisiert: 2026-11-29
 - Abbildung 6.15 zeigt einen starken Januar-Effekt in jedem untersuchten großen Finanzmarkt, Haugen und Lakonishok (1988) sowie Gultekin und Gultekin (1983).
 - Der Januar-Effekt ist im Durchschnitt in Jahren nach schlechten Börsenjahren nicht größer als in anderen Jahren.
 - Länder wie Australien haben ein anderes Steuerjahr und trotzdem einen Januar-Effekt.
+- Es gibt viele Versionen des Januar-Effekts. Eine nach Singal 2006 besagt, dass Small-Caps mit den schlechtesten Renditen des vorigen Kalenderjahres im Januar höhere Renditen haben als Small-Caps mit den besten Vorjahresrenditen.
+- Die Begründung ist steuerlich: Anleger verkaufen ihre Verlierer im Dezember, um Verlustverrechnung zu nutzen, und dieser zusätzliche Abwärtsdruck fällt im Januar weg, sodass die Preise sich etwas erholen.
+- Diese Strategie funktionierte 2006 bis 2007 nicht, im Januar 2008 aber sehr gut. Dieser Januar war ein spektakulärer Monat für Mean-Reversal-Strategien.
+- Im Januar 2008 gab es einen großen Handelsskandal bei der Société Générale, der indirekt dazu beigetragen haben kann, dass die Fed vor der Eröffnung eine Notzinssenkung um 75 Basispunkte vornahm. Der Aufruhr traf viele Momentum-Strategien, Mean Reversion profitierte vom ersten scharfen Einbruch und der anschließenden Rettung durch die Fed.
+- Nach der Erfahrung des Autors hat sich ein Großteil der Saisonalität an Aktienmärkten in den letzten Jahren abgeschwächt oder ist verschwunden, möglicherweise weil die Gelegenheit weit bekannt ist.
 
 ## Funktionsweise
 
@@ -76,6 +81,9 @@ aktualisiert: 2026-11-29
 - Die R-Schätzung mit Mittelwert gibt ar1 gleich 0,1769, den saisonalen AR-Koeffizienten 0,9882, den saisonalen MA-Koeffizienten minus 0,9144 und den Intercept 0,0118, mit Standardfehlern 0,0456, 0,0093, 0,0335 und 0,0129; die Residualvarianz wird auf 0,004717 geschätzt.
 - Abbildung 6.12 zeigt die durchschnittlichen Renditen nach Monat für US-Aktien, der Text nennt 1926 bis 1983 und die Bildunterschrift 1927 bis 2010.
 - Abbildung 6.13 zeigt die Januarrenditen nach Größe und Risikoklasse für 1935 bis 1986, Quelle Ritter und Chopra (1989).
+- Der Backtest auf den S&P 600 kauft das unterste Dezil der Vorjahresrenditen und verkauft das oberste leer. Die Portfoliorendite ist die halbe Differenz der mittleren Januar-Renditen minus zweimal 0,0005 Einwegkosten, also zweimal 5 Basispunkte.
+- Das Programm gibt als letzten Haltetag und Portfoliorendite aus: 20051230 minus 0,0244, 20061229 minus 0,0068 und 20071231 plus 0,0881.
+- lastdayofDec beginnt 2004, deshalb wird 2004 aus lastdayofJan entfernt, damit jedes Januar-Ende nach dem zugehörigen Dezember-Ende liegt.
 
 ## Unterschiedliche Quellenpositionen
 

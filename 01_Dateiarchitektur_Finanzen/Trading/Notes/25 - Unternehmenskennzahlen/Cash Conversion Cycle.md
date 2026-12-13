@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Cash Conversion Cycle
@@ -26,6 +26,9 @@ aktualisiert: 2026-11-29
 - Ein besserer Cash Conversion Cycle ist eine Form der Investitionseffizienz, also der Fähigkeit, für ein gegebenes Niveau von Umsatz und operativem Gewinn weniger Kapital zu binden.
 - Die erforderliche Finanzierungsdauer ist die Summe aus ausstehenden Forderungstagen und Tagen der Lagerhaltung, vermindert um die ausstehenden Tage der Lieferantenverbindlichkeiten. Je länger diese Dauer, desto größer das kurzfristige Liquiditätsrisiko.
 - Die drei Umschläge verwenden Durchschnittsbestände: Umsatz zu durchschnittlichen Forderungen, Herstellungskosten zu durchschnittlichem Lager und Einkauf zu durchschnittlichen Verbindlichkeiten. Die Tage sind jeweils 365 geteilt durch den Umschlag.
+- Lebensmitteleinzelhändler genießen einen Float, weil sie den Lagerumschlag realisieren, bevor sie die Ware bezahlen müssen. Winn-Dixie konnte diesen Float nicht nutzen, weil die Lieferanten zögerten, dem Unternehmen Kredit zu geben.
+- Manche Anleger schlossen, Winn-Dixie werde voraussichtlich Kredit erhalten, aufgestautes Working Capital auflösen und den Float nach dem Austritt aus dem Konkurs wieder nutzen.
+- Zum Supermarktgewerbe gehört die Fähigkeit, mit negativem Working Capital zu arbeiten und erhebliche Gebühren für Regalplatz zu erhalten. Die Anleger in Winn-Dixie rechneten mit beidem.
 
 ## Funktionsweise
 

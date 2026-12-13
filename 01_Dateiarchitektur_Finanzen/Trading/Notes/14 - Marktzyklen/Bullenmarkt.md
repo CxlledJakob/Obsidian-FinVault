@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Bullenmarkt
@@ -96,6 +96,26 @@ aktualisiert: 2026-12-11
 - Abbildung 1.1 zeigt den DJIA von 1920 bis 2016 mit einem Aufwärtstrend durch die meisten 1920er Jahre. Ende der 1920er brach der Trend; die meisten Analysten hielten das für eine normale Korrektur des vorangegangenen Bullenmarkts, bis sich die Meinung am 24. Oktober 1929, Black Thursday, dramatisch änderte.
 - Irrational Exuberance war neben institutionellen Mängeln eine der wichtigsten Ursachen des Crashs. Viele dieser Mängel korrigierten die New-Deal-Gesetze der 1930er Jahre, die Irrationalität bleibt.
 - Die Zusammenfassung wiederholt die These der Ineffizienz-Vertreter: Bullenmärkte sind der Optimismus des Tages, oft mit wenig Grundlage in ökonomischen Tatsachen.
+- Zwischen 1924 und 1929 entstand ein bequemes, aber irreführendes Vertrauen in das unbegrenzte künftige Wachstum solider Aktien, sodass jeder Timingfehler durch die Erholung zu immer höheren Niveaus geheilt schien.
+- Das Jahrzehnt bis 1940 zeigte sehr weite Schwankungen ohne langfristigen Aufwärtstrend, außer bei einer relativ kleinen Zahl von Titeln.
+- Vor 1926 unterschätzte der Markt industrielle Stammaktien insgesamt: die Kurse waren eine vorsichtige Bewertung vergangener und laufender Gewinne, ohne Aufschlag für das Wachstum der führenden Unternehmen.
+- Sir John Templeton soll gesagt haben, Bullenmärkte würden im Pessimismus geboren, wüchsen auf Skepsis, reiften im Optimismus und stürben in der Euphorie.
+- In guten Zeiten erlaubt die Wall Street, Schulden aufzunehmen und damit Aktien einzuziehen, was zu einem Übernahmeboom führt. Die Euphorie der Schuldenerzeugungsmaschine führt zum Crash.
+- Es ist schwer, eine Aktie über einen Gewinn von mehr als 200 Prozent zu halten, ohne sich gefährlich der Bullenmarkt-Psychologie zu ergeben (S. 324). Graham und Dodd sagen damit: Sei ein Anleger, kein Spekulant.
+- Die meisten Distressed-Anleger hielten Bradlees nicht über die ganze Fahrt, weil sie wussten, dass es kein Wal-Mart war, aber nicht vorhersagen konnten, wann die Wall Street die Mängel erkennen würde. Der Insolvenzinvestor lebt von den Fehlallokationen, die der Euphorie folgen.
+- Zwischen 1926 und 1929, der größten Mode für Wandelpapiere, nahmen fest verankerte Industrieunternehmen Geld durch den Verkauf von Stammaktien auf, während schwächere oder schwach kapitalisierte Unternehmungen zu bevorrechtigten vorrangigen Papieren griffen. Das Wandelrecht wurde am häufigsten angeboten, um unzureichende Sicherheit auszugleichen.
+- Eine vierte, weniger wichtige Art der Gewinnbeteiligung, die sogenannte optionale Anleihe oder Vorzugsaktie, erschien zuerst im Bullenmarkt 1928 bis 1929. Die Option besteht darin, Zins oder Dividende in einem festen Betrag Stammaktien statt in bar zu nehmen.
+- In der Ausgabe von 1934 stand an dieser Stelle ein Abschnitt über Seniorpapiere von Anlagequalität zu Schnäppchenkursen. Sie waren 1931 bis 1933 reichlich und seither sehr selten geworden, selbst im Marktrückgang von 1937 bis 1938. Der Abschnitt wurde deshalb gestrichen.
+- Im Frühjahr 1951 stand der Dow Jones Industrial Average bei etwa 250. Graham sagte seiner Klasse an der Columbia, der Dow habe seit seiner Einführung 1896 in jedem vollen Jahr irgendwann unter 200 notiert, und schlug vor, Warren Buffett könne seine Anlagekarriere aufschieben, bis der Dow den vorhersehbaren Rückgang unter 200 vollzogen habe. Buffett lehnte ab. Der Dow kehrte in jenem Jahr und in keinem Jahr seither auf 200 zurück.
+- Buffett sagte dem Wall Street Journal, er habe etwa zehntausend Dollar gehabt, als Graham den Rat gab. Hätte er ihn befolgt, hätte er wahrscheinlich immer noch etwa zehntausend Dollar.
+- 1958 fielen die Dividendenrenditen der Aktien erstmals unter die Anleiherenditen. Aus sicherem Abstand eines halben Jahrhunderts scheint es unbestreitbar, dass ein neuer Bewertungsmaßstab gesetzt worden war. Wer auf die Rückkehr des alten Verhältnisses wartete, wartet noch; einmal umgekehrt, hat es sich immer weiter entfernt.
+- In der Wall-Street-Formel sind die Multiplikatoren im Bullenmarkt größer als die in Bärenmärkten verwendeten.
+- Aufgeblähte Kurse entstehen durch ungewöhnliche Prosperität. Ein privates Geschäft kann in einem Boomjahr leicht doppelt so viel verdienen wie in schlechten Zeiten, doch sein Eigentümer würde den Wert seiner Kapitalanlage nie entsprechend heraufsetzen.
+- Im langen Marktzyklus 1921 bis 1933 hätte ein Anleger Ende 1925 verkaufen, 1926 bis 1930 draußen bleiben und im Depressionsjahr 1931 wieder kaufen können. Der erste Schritt erschien später als Fehlurteil.
+- Das Schema von Roger Babson lieferte vor 1925 recht zufriedenstellende Ergebnisse. Im Zyklus 1921 bis 1933, von Tief zu Tief gemessen, hätte es 1921 den Kauf und vermutlich 1926 den Verkauf verlangt und damit den vollständigen Verzicht auf den Markt während des großen Booms 1927 bis 1929, dann 1931 den Rückkauf, gefolgt von einem schweren Wertrückgang. Das hätte der menschlichen Standhaftigkeit viel zu viel abverlangt.
+- Seit 1933 ist besonders schwer zu bestimmen, welche Gewinne als normal gelten sollen, um daraus Normalwerte zu rechnen. Eine so einfache Idee erfasst die breiten Marktschwünge nicht mit hoher Genauigkeit. Wer ihre Grenzen kennt, kann sie dennoch brauchen, weil sie im Durchschnitt voraussichtlich zu Käufen auf innerlich attraktiven Niveaus führt, und das ist mehr als die halbe Schlacht bei der Stammaktienanlage.
+- Wirkt der Gesamtmarkt gefährlich hoch, soll der Analyst zögern, wenig bekannte Stammaktien zu empfehlen, auch wenn sie statistisch wie Schnäppchen aussehen. Käufe in scheinbar unterbewerteten Stammaktien setzen außerdem voraus, dass Engagements zu Zeiten vermieden werden, in denen der Gesamtmarkt statistisch viel zu hoch ist.
+- Der Spekulant will vor allem Action und ist bereit, zu dieser Action beizutragen, wenn man ihm irgendeinen Vorwand für bullische Erregung gibt. Ob aus Heuchelei oder Selbsttäuschung, die Kundschaft der Brokerhäuser weigert sich meist zuzugeben, dass sie nur mit den Notierungen des Kursstreifens spielt, und besteht auf einem vorgeschobenen Grund für ihre Käufe. Stockdividenden und andere günstige Entwicklungen dieser Art liefern die gewünschten Vorwände und werden von professionellen Marktoperateuren ausgenutzt, manchmal im Einvernehmen mit den Unternehmensleitungen.
 
 ## Funktionsweise
 
@@ -113,9 +133,11 @@ aktualisiert: 2026-12-11
 - Der Übergang vom Bracket in den Aufwärtstrend erfolgt, wenn höhere Preise mehr Aufwärtsvolumen anziehen, statt responsive Verkäufe über dem Mittel auszulösen.
 - Ein Bullenmarkt geht selten direkt in einen Bärenmarkt über; der Übergang führt über einen Seitwärtsmarkt.
 - Nach dem Seitwärtsmarkt kehrt der Markt zum bisherigen Trend zurück oder beginnt eine neue Auktion in die Gegenrichtung.
+- Tausende sogenannter Nebenwerte bieten unter fast allen Bedingungen mindestens eine mäßige Zahl echter Anlagegelegenheiten, ausgenommen vielleicht auf dem Höhepunkt eines Bullenmarkts.
 
 ## Risiken und Grenzen
 
+- Auf Margin und per Leerverkauf ist das Ausnutzen der großen Schwünge undurchführbar. Der Marginhändler braucht unmittelbare Ergebnisse, schwimmt mit der Flut und hofft, den Wendepunkt genau zu treffen und den Schlag im Augenblick davor umzukehren. Darin hat er selten Erfolg, und seine typische Erfahrung ist vorübergehender Erfolg, der in völligem Desaster endet.
 
 ## Beispiele
 
@@ -124,6 +146,9 @@ aktualisiert: 2026-12-11
 - Kräftige Insiderverkäufe prägten 2000/1. 2002 verkauften Insider noch viermal so viele Aktien, wie sie kauften.
 - 2002 gab es keine Kapitulation. Die meisten Strategen waren noch erstaunlich bullisch, und die Umsätze blieben sehr hoch.
 - Autoritative Segnung begleitet die historischen Blasen der Tabelle: staatliche und königliche Beteiligung bei der South Sea, Coolidge, Hoover, Mellon und Irving Fisher in den 1920ern, McGeorge Bundy bei den Konglomeraten, Nomuras Ruf nach 80.000 bis 1995 in Japan und Greenspans Anschluss an die New Era in den 1990ern.
+- United States Steel stieg vom Durchschnitt 1933 von 45,5 auf ein Hoch von 126 im März 1937, gestützt auf ein einziges gutes Jahr nach sechs schlechten oder mittelmäßigen. Binnen zwölf Monaten fiel der Kurs auf 42, ein Verlust von zwei Dritteln und über 730.000.000 Dollar Marktwert dieser einen Aktie. Die Spanne von Youngstown Sheet and Tube und Jones and Laughlin Steel war in dieser Zeit noch weiter.
+- Boeing und Glenn L. Martin zeigen 1938 und 1939, wie der Markt noch nicht realisierte Kriegsauftragsgewinne kapitalisierte, als wären sie eine dauerhafte Gewinnbasis. Boeing hatte im Dezember 1938 einen Marktwert von 25.270.000 Dollar bei 2.006.000 Dollar Umsatz 1938 und einem Verlust von 555.000 Dollar, und in den ersten neun Monaten 1939 einen weiteren Verlust von 2.606.000 Dollar bei 4.527.000 Dollar materiellen Aktiva. Martin hatte im November 1939 einen Marktwert von 49.413.000 Dollar bei materiellen Aktiva von 15.200.000 Dollar.
+- Es ist absurd, 20 Dollar auf den Kurs zu legen, nur weil die Jahresdividende von 5 auf 6 Dollar steigt. Der Käufer zahlt damit im Voraus alle zusätzlichen Dividenden der nächsten 20 Jahre. Atlas Tack stieg 1933 von 1 1/2 auf 34 3/4, nachdem ein Split von drei für eine in Aussicht gestellt worden war, und fiel dann auf 10. Bei einem Papier in den 30ern konnte der Split keinen wirklichen Unterschied machen.
 
 ## Unterschiedliche Quellenpositionen
 

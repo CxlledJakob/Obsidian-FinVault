@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Narrative Bias
@@ -129,6 +129,31 @@ aktualisiert: 2026-12-01
 - Der Missbrauch des Value-Etiketts beschleunigte sich Mitte der 1980er nach der Publizität der langfristigen Erfolge von Buffett bei Berkshire Hathaway, Michael Price und dem verstorbenen Max L. Heine bei Mutual Series Fund sowie William Ruane und Richard Cunniff bei Sequoia Fund.
 - Value Pretenders sind Anlage-Chamäleons, die ihre Strategien häufig wechseln, um Kapital zur Verwaltung anzuziehen. Sie nutzen aufgeblähte Unternehmensbewertungen, überzahlen und erreichen für ihre Kunden keine Sicherheitsmarge.
 - Auch später waren viele Value Pretenders ihres Value-Mantels nicht entkleidet. Finanzzeitschriften schilderten 1990 die schlechten Ergebnisse vieler sogenannter Value-Investoren, und die Spitze der Liste wurde von Pretenders beherrscht.
+- Spekulative Gier wird nach Graham hinter einem Schein von Logik und gesundem Menschenverstand verborgen; gäbe es keine Stammaktienanalyse, müsste man sie vortäuschen.
+- Smiths Buch von 1924, nur 129 Seiten, lieferte eine handliche Begründung, dem Markt hinterherzukaufen; nicht ein Jahr später brach der Coolidge-Bullenmarkt aus.
+- Der New-Era-Ansatz, der den Gewinntrend zum einzigen Wertkriterium machte, war nach Graham sicher, in einem erschreckenden Debakel zu enden, und kehrt nach Grant in den CNBC-getriebenen Märkten in Abständen wieder.
+- Die gängige Praxis kennt kaum mehr als den Satz, eine gute Aktie sei eine gute Anlage: entweder führende Firmen mit zufriedenstellender Historie oder jedes gut finanzierte Unternehmen mit besonders attraktiven Gewinnaussichten.
+- Baut der Standard auf Popularität oder Renommee, darf der Markt sich unterwegs neue Maßstäbe erfinden.
+- In der Internetblase hieß es, Aktien brauchten keine Gewinne mehr, und die führenden Häuser empfahlen Firmen ohne Aussicht auf Gewinn.
+- Weil Zahlen verwendet werden, glauben die Leute irrtümlich, die Fortschreibung des Gewinnetrends sei mathematisch solide. Ein künftiger Trend ist nur eine Annahme, und der scheinbar mathematische Bewertungsvorgang ist in Wirklichkeit psychologisch und ganz willkürlich, weil sich nicht festlegen lässt, wie weit der Trend vorausprojiziert werden darf.
+- Die qualitativen Antworten sucht der Analyst in Quellen sehr unterschiedlicher Verlässlichkeit, mit einem großen Anteil bloßer Meinung. Die Vorstellungen von einem guten Geschäft beruhen teils auf Vermutung oder Voreingenommenheit.
+- Werden Werte vor allem durch den Ausblick bestimmt, unterliegen die Urteile keinen mathematischen Kontrollen und werden fast unvermeidlich ins Extrem getrieben. Darauf gehen im Grunde die wiederkehrenden Exzesse der Marktanstiege und Marktrückgänge zurück.
+- Anfang 2000, nahe dem Hoch, sagte Arthur J. Samberg über Critical Path, DoubleClick, Kana Communications und Message Media, er gebe keine Zahlen und keine Preise, er werde nicht sagen, welche Erfolg hätten und welche scheiterten, sie seien alle ziemlich gute Unternehmen, und ein Paket dieser Aktien werde über drei bis vier Jahre sehr gut abschneiden. Das Gerede von einer Blase hielt er für lächerlich: Wer nur die Zahlen benutze, werde sie nicht kaufen.
+- Graham und Dodd hätten protestiert. Zahlen sind der Rohstoff ihrer Suche nach dem Wert, und ob ein Papier ein guter Kauf ist, ist eine Funktion seines Preises im Verhältnis zu seinem Wert. Die Vorstellung, die Wünschbarkeit einer Stammaktie sei von ihrem Preis ganz unabhängig, nennen sie von Natur aus absurd (S. 359).
+- Im Boom werden Sätze, die sonst lächerlich klängen, merkwürdig einleuchtend. Merkin vergleicht das mit Big Julie in Guys and Dolls, der mit Würfeln ohne Augen spielen wollte, außer denen, die er zu sehen behauptete.
+- Viele wiederholen die Formeln des Value Investing; wenige üben sie durchgehend. Es ist leicht, von der Menge mitgerissen zu werden, wenn der Markt boomt, und schwerer zu fragen, was die Papiere wirklich wert sind.
+- Kurse und Renditen werden nicht durch eine genaue mathematische Berechnung des erwarteten Risikos bestimmt, sondern hängen von der Beliebtheit der Emission ab (S. 164).
+- Graham und Dodd verglichen den Markt mit einer Wahlmaschine, deren Ergebnisse teils Vernunft und teils Gefühl sind, und nicht mit einer genauen und unpersönlichen Waage (S. 70). Die Wall Street spricht leichtfertig vom unfehlbaren Urteil des Marktes und davon, eine Aktie sei wert, was man für sie bekommen kann, nicht mehr und nicht weniger.
+- Die Wendung, diesmal sei es anders, hat über all die Jahre das Geld derer vernichtet, die sie wirklich geglaubt haben. 1958 war sie dennoch zutreffend: Die Dividendenrendite fiel erstmals unter die Anleiherendite, und die vorsichtigen Profis, die darin einen Auftrag zum Shorten sahen, lagen falsch.
+- 1951 riet Graham, auf die Rückkehr des Dow unter 200 zu warten, weil das seit 1896 in jedem vollen Jahr geschehen war. Die Regel klang unveränderlich und brach dann für immer. Wann man sicher schließen darf, dass diesmal wirklich alles anders ist, bleibt die schwere Frage, gerade weil es die meisten Male nicht anders ist.
+- Templeton fasste den Bullenmarkt als Geschichte in vier Stimmungen: geboren im Pessimismus, gewachsen auf Skepsis, gereift im Optimismus, gestorben in der Euphorie. Merkin setzt dagegen das Bild der Wall Street als Hai, der weder Bulle noch Bär ist und Kapital auf der Suche nach Nahrung in Massen verschiebt.
+- Jeffrey Lane sagte über den Zusammenbruch von Drexel, es sei die Natur des Finanzdienstleistungsgeschäfts, in einen stetigen Abstieg zu geraten und dann über eine Klippe zu fallen.
+- Die große Illusion des Aktienmarkts ist die Geschichte, Investieren sei leicht und jeder könne mit sehr wenig Aufwand reich werden, weil viele andere reich geworden sind. Sie ist falsch. Vermögen an der Börse verlangte bei allen, die Abrams kennt, sehr harte Arbeit. Graham und Dodd verlangten harte und systematische Arbeit, weil nur der Ausnahmefall einen positiven Analyseschluss trägt.
+- Die Illusion bleibt, weil der Markt sein Aussehen der Zeit anpasst. Einmal zeigt er sich als Blase der Technologiewerte, einmal als absurd überbewerteter japanischer Markt der späten 1980er Jahre, einmal als Nachahmung von David Swensen durch große Anteile für alternative Manager.
+- Manche hielten den japanischen Anstieg der späten 1980er Jahre für eine neue Ära, in der Japan die Weltwirtschaft beherrschen würde. Value-Investoren sahen eine Finanzblase, die sich korrigieren würde.
+- Anleger romantisieren die Vergangenheit und sprechen wehmütig von Grahams Zeit, als Aktien zum Siebenfachen der Gewinne und unter dem Working Capital notierten. Abrams hielt die damalige Liste ebenfalls für beneidenswert leicht, bis er Gelegenheiten des eigenen Lebens dagegenhielt, die Graham neidisch gemacht hätten.
+- Graham und Dodd haben die Parabel von Mr. Market geprägt. Sein Rat ist nie anzunehmen, gleich ob er sich als Freund oder als Feind zeigt.
+- Viele Anleger formulieren weiter eine Marktmeinung und hören Marktstrategen, obwohl die Analyse einzelner Titel und nicht die Wette auf die Marktrichtung der Ansatz von Graham und Dodd ist. Abrams sieht darin das Fortbestehen der großen Illusion.
 
 ## Funktionsweise
 
@@ -167,6 +192,9 @@ aktualisiert: 2026-12-01
 - Was als Gebührengeschäft begonnen hatte, nahm Mitte der 1980er die Züge eines moralischen Kreuzzugs an. Die Beteiligten beteten, Junk Bonds würden sich als so wundersam erweisen, wie Milken predigte.
 - Die Yield to Reset ersetzte als meistzitierte Rendite der RJR-Papiere die laufende Rendite und die Rendite bis zur Fälligkeit. Erhebliche Summen wurden auf dieses unerprobte Konzept gesetzt.
 - Das Reset wurde als fast eiserne Garantie akzeptiert und erzeugte enorme Begeisterung, obwohl der gesamte Reset-Markt viel kleiner war als diese eine Emission und die bisherigen Reset-Versuche erbärmlich verlaufen waren.
+- Der Markt bevorzugte ohne quantitative Bremse Backwaren 1925, Radio und Kühlung 1927, Versorger und Ketten 1928–1929 und Spirituosen 1933, Branchen, die bald Gegenwind bekamen.
+- 1939 galt Abbott Laboratories als glänzend und American Home Products als mittelmäßig; wer die Begeisterung des Marktes für American Home Products und Lambert 1927 erinnert, kann dieser Unterscheidung kaum zu sicher sein.
+- General Electric bei 64 7/8 und bei 27 1/4 als Anlagewerte zu bezeichnen vergeht sich an der Sprache oder am gesunden Menschenverstand.
 
 ## Unterschiedliche Quellenpositionen
 

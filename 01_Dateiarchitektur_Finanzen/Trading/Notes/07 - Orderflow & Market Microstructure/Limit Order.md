@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Limit Order
@@ -35,6 +35,10 @@ aktualisiert: 2026-12-01
 - Ein Optionsspread wird am häufigsten entweder als Market Order eingereicht, Ausführung zum aktuellen Marktpreis, oder als Limit Order, Ausführung nur zu einem bestimmten Preis.
 - Daneben werden Kontingenzorders verwendet: All or none, Fill or kill, Immediate or cancel, Market if touched, Market on close, Not held, One cancels the other, Stop-Limit-Order und Stop-Loss-Order. Sie sind im Anhang des Textes definiert.
 - Der ausführende Broker hat besondere Anweisungen einzuhalten. Konkrete Ausführungsanweisungen sind angebracht, wenn die Marktbedingungen nicht genau bekannt sind oder das Vertrauen in den Broker begrenzt ist. Stückzahl, Verfallsmonate, Ausübungspreise, Optionstyp und Kauf oder Verkauf sollen vor dem Absenden geprüft werden, weil falsche Angaben leicht mitgehen.
+- Limit Orders vermeiden die Liquiditätskosten des Bid-Ask-Spreads, die beim Kauf und Verkauf zu Marktpreisen anfallen.
+- Dafür entstehen Opportunitätskosten, weil die Limit Order unausgeführt bleiben und der mögliche Gewinn des Trades entgehen kann.
+- Im Spread Trader sind die Limitpreise Grenzen auf den Spread, nicht auf die einzelnen Aktien. Lägen die Limits auf den Einzelaktien, genügten gewöhnliche Limit Orders, und der Spread Trader wäre überflüssig.
+- Der Spread Trader von Interactive Brokers gilt nur für Futures-Kalenderspreads. Aktienspreads werden paarweise über Generic Combo vorgegeben. Die fortlaufende Überwachung der Einstiegsbedingung funktioniert für Futures und Aktien.
 
 ## Funktionsweise
 
@@ -50,6 +54,7 @@ aktualisiert: 2026-12-01
 
 ## Anwendung im Trading
 
+- Eine einfache Teilzeitstrategie setzt oder passt einmal am Tag vor der Eröffnung Limit Orders auf wenigen ETFs an.
 
 ## Regeln und Kriterien
 
@@ -59,6 +64,9 @@ aktualisiert: 2026-12-01
 - Wird die große Kauforder tatsächlich gefüllt, kann mit Verlust verkauft werden müssen.
 - Der ursprüngliche Best Bid kann storniert werden, wenn erkannt wird, dass er frontgerannt wurde.
 - Wer den ursprünglichen Best Bid gelegt hat, kann die Aktien teurer als zum eigenen Bid verkaufen wollen und den Bid stornieren, sobald zum Bid plus einem Tick gekauft wurde.
+- Eine Kauf-Limitorder, die unter dem in den Tagesdaten verbuchten Hoch lag, muss historisch nicht gefüllt worden sein. Für eine Verkaufs-Limitorder über dem verbuchten Tief gilt dasselbe.
+- Gründe für eine ausgebliebene Füllung sind eine sehr kleine Ausführung genau am Hoch oder Tief, eine Ausführung an einem Markt, an den die eigene Order nicht geleitet wurde, oder ein falsch gemeldeter Tick, der nicht herausgefiltert wurde.
+- Ein Backtest auf Hoch und Tief ist deshalb weniger verlässlich als einer auf Eröffnung und Schluss. Fehler in Hoch und Tief blähen die Backtest-Renditen fast immer auf.
 
 ## Beispiele
 

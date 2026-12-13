@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Gier
@@ -104,6 +104,28 @@ aktualisiert: 2026-12-01
 - Wenn der Gesamtmarkt stark ist, sind profitable Anlagen leicht zu finden, Fehler nicht teuer, und hohe Risiken scheinen sich auszuzahlen, sodass sie im Rückblick vernünftig wirken. Man erkennt nicht, wer nackt schwimmt, bevor die Ebbe kommt.
 - Anleger müssen lernen, dieser Gier zu widerstehen; die passende Reaktion auf Kursschwankungen ist der entscheidende Faktor im Handel.
 - Offene Fonds haben heißes Geld von Spekulanten angezogen und sogar ermutigt, die schnelle Gewinne suchen, ohne das Risiko oder die Mühe direkten Aktienbesitzes.
+- Gier ist die üblichere Emotion, wenn das Modell eine gute Phase hat und hohe Gewinne erzeugt. Die Versuchung ist, den Hebel schnell zu erhöhen, um schnell reich zu werden.
+- Ein disziplinierter quantitativer Händler hält den Hebel unter der Kelly-Vorgabe und unter der zusätzlichen Vorsicht wegen Fat-Tail-Ereignissen.
+- Gier und Verzweiflung führen beide zum Überhebeln. Bei Gier wird nach ersten Erfolgen zu schnell Kapital nachgeschoben, bei Verzweiflung frisches Kapital, um Verluste zurückzuholen.
+- Die eine goldene Regel des Risikomanagements ist, die Größe des Portfolios jederzeit unter Kontrolle zu halten.
+- Große bekannte Fonds sind am Überhebeln gescheitert: Long-Term Capital Management im Jahr 2000 und Amaranth Advisors im Jahr 2006. Bei Amaranth war der Hebel eines einzelnen Händlers auf einem einzigen Natural-Gas-Kalenderspread so groß, dass ein Verlust von 6 Milliarden Dollar das Eigenkapital des Fonds auslöschte.
+- Spekulative Ansätze, die dem Abwärtsrisiko wenig oder keine Beachtung schenken, sind besonders in steigenden Märkten beliebt.
+- In euphorischen Zeiten halten wenige strenge Standards der Bewertung und der Risikoaversion, besonders wenn die meisten, die diese Standards aufgeben, schnell reich werden.
+- Die Jagd auf sofortigen Reichtum und mühelosen Gewinn scheint nach Klarman dauerhaft; solange Menschen ihr erliegen, bleibt Value Investing ein solider Weg, weil so viele ihm nicht folgen.
+- In einem steigenden Markt verdient jeder Geld, und eine Value-Philosophie scheint unnötig; weil der Markt nicht sicher vorherzusagen ist, muss man ihr jederzeit folgen.
+- Beim Erscheinen der ersten Auflage sahen Graham und Dodd die alte Schwäche wieder, dass dem Anleger das Geld ein Loch in die Tasche brennt.
+- Selbst wenn das Kaufmotiv reine spekulative Gier ist, will die menschliche Natur diesen Antrieb hinter einem Schein von Logik und gesundem Menschenverstand verbergen.
+- Graham wendet Voltaire an: gäbe es keine Stammaktienanalyse, müsste man sie vortäuschen.
+- Gier hat das Verhalten der Anleger immer verzerrt, ist heute aber wegen der Ausbreitung der Hedgefonds besonders präsent.
+- Anleger in diesen Fonds springen von Fonds zu Fonds, um sich an den jeweils heißen Manager zu hängen; die hohen Gebühren ermutigen die Manager zu Schnell-reich-Strategien.
+- Je mehr Geld sie verdienen, desto mehr Geld ziehen sie an, und den Anlegern ist die Verheißung unhaltbar hoher Renditen verkauft worden.
+- Es entsteht ein Zyklus: die Anleger schieben ihr Geld rasch von Fonds zu Fonds, und die Manager versuchen jeden Monat, über den Zaun zu schlagen.
+- Gier ist neben der Abneigung gegen Langeweile und der Neigung der Emotionen, die Vernunft zu überwältigen, der dritte Zug, mit dem Greenberg die Seltenheit disziplinierter Praxis erklärt.
+- Gier hat das Verhalten der Anleger immer verzerrt und ist mit der Ausbreitung der Hedgefonds besonders gegenwärtig.
+- Anleger in diesen Fonds springen von Fonds zu Fonds, um sich an den jeweils heißen Manager zu hängen.
+- Hohe Gebühren treiben die Manager zu Strategien nach dem Muster schnell reich werden. Je mehr sie verdienen, desto mehr Geld ziehen sie an, und den Anlegern ist die Zusage unhaltbar hoher Renditen verkauft worden.
+- Daraus folgt ein Kreislauf: die Anleger verschieben ihr Geld rasch von Fonds zu Fonds, und die Manager versuchen jeden Monat den großen Schlag.
+- Institutioneller Appetit richtete sich auf Hedgefonds und auf Gebühren von 2 und 20.
 
 ## Funktionsweise
 
@@ -124,6 +146,8 @@ aktualisiert: 2026-12-01
 
 - Wer fortlaufend die großen Deals sucht und auf den großen Wurf hofft, geht in der Regel pleite.
 - Der Markt hört dann nicht auf, dagegen zu laufen. Man steigt mit einem großen Verlust aus oder wird vom Broker aus dem Markt genommen, wenn das Kapital für die Margin aufgebraucht ist.
+- Der Greenspan-Put, später Bernanke-Put, erzeugt einen Moral Hazard, der Spekulation ermutigt und Überbewertung verlängert; manche Manager sehen Fed-Eingriffe als Lizenz zur Spekulation.
+- Börsenfernsehen lässt aufwärts als die einzige vernünftige Richtung erscheinen und Verkaufen oder Abseitsstehen als fast unpatriotisch.
 
 ## Beispiele
 
@@ -137,6 +161,7 @@ aktualisiert: 2026-12-01
 - Ohne hochpreisige Übernahmen gäbe es keine Upfront-Investmentbanking-Gebühren, keine Underwriting-Gebühren auf neue Junk-Emissionen und keine Verwaltungsgebühren auf Junk-Bond-Portfolios. Die Mittel wurden dem Zweck angepasst.
 - Käufer, die mit dem Geld anderer ausgestattet waren, zahlten immer höhere Preise. Morgan Stanley, First Boston und Goldman Sachs, einst von Milkens Reich bedroht, hatten Mitte der 1980er eigene umfangreiche Junk-Bond-Kapazitäten aufgebaut und profitierten ebenfalls.
 - Das Muster von 20 Prozent in neun Jahren und dann minus 15 Prozent hat einen verständlichen, wenn auch unwirtschaftlichen Reiz. Dieser Anleger schlägt den stetigen Anleger in neun von zehn Jahren und zieht daraus psychisches Einkommen.
+- Bei den U.S. Open saß Greenberg neben zwei Hedgefonds-Managern, die er nicht kannte; ihr Gespräch während des Matches kreiste ausschließlich um verwaltetes Vermögen und Gebühren, eine Anlageidee kam nicht vor.
 
 ## Unterschiedliche Quellenpositionen
 

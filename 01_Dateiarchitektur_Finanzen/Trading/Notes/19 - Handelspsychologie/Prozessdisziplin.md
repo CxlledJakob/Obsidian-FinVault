@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Prozessdisziplin
@@ -126,6 +126,22 @@ aktualisiert: 2026-12-01
 - Research reduziert große Informationshaufen auf handhabbare und trennt Weizen von Spreu; es gibt viel Spreu und sehr wenig Weizen.
 - Der Research-Prozess erzeugt selbst keine Gewinne; sie entstehen später, und oft ist die heutige Recherche nur Vorarbeit, weil keine sofortige Kaufgelegenheit besteht.
 - Ein Anlageprogramm hält nicht lange durch, wenn nicht fortlaufend hochwertige Research geleistet wird.
+- Jede Nebenbedingung eines Optimierungsproblems senkt den optimalen Zielfunktionswert.
+- Jeder institutionelle Zwang senkt tendenziell die Rendite einer Strategie, wenn nicht auch ihre Sharpe Ratio.
+- Long-only-Strategien sind oft leichter zu finden, einfacher, profitabler und in kleiner Größe nicht riskanter als marktneutrale, können in einem quantitativen Fonds aber verboten sein.
+- Weitere Zwänge können Futures verbieten, neben Marktneutralität auch Sektorneutralität verlangen oder eine Momentum-Strategie fordern, obwohl Mean Reversion funktionieren würde.
+- Manche Zwänge dienen dem Risikomanagement, viele andere sind Launen, Marotten und Vorurteile des Managements.
+- Manche vorgesetzten Manager quantitativer Fonds sind quantitativ wenig bewandert und entscheiden an quantitativen Theorien vorbei.
+- Nach ersten Gewinnen können sie enormen Druck ausüben, schnell zu skalieren. Bei Verlusten können sie die Liquidation und das sofortige Aufgeben der Strategie erzwingen. Keiner dieser Eingriffe ist mathematisch optimal.
+- Der Vorteil des unabhängigen Händlers gilt, wenn mit Disziplin und Sorgfalt gehandelt wird und er emotional fähig ist, die quantitative Disziplin zu halten.
+- Strategien verlieren mit der Zeit ihre Kraft, wenn mehr Händler sie aufgreifen. Es braucht fortlaufende Forschung für neue Strategien.
+- Umbrüche und große Regimewechsel, etwa einmal im Jahrzehnt, können einzelne Strategien plötzlich töten. Auf schnelles Wachstum folgen die stetigen, wenig spektakulären Renditen eines reifen Geschäfts.
+- Value Investing ist kein mechanisches Werkzeug zur Schnäppchensuche, sondern eine umfassende Philosophie aus gründlicher Fundamentalanalyse, langfristigen Ergebnissen, Risikobegrenzung und Widerstand gegen die Massenpsychologie.
+- In euphorischen Zeiten sind wenige diszipliniert genug, strenge Standards der Bewertung und der Risikoaversion zu halten.
+- Value Investing ist kein Malen nach Zahlen; Skepsis und Urteil bleiben nötig, auch wenn Formeln wie der Net-Working-Capital-Test die Analyse stützen.
+- Graham und Dodd wollten Grundsätze, die die Probe der stets rätselhaften Zukunft bestehen.
+- Weil sich nicht sicher sagen lässt, was der Markt tut, ist einer Value-Philosophie jederzeit zu folgen, auch wenn sie in einem steigenden Markt unnötig scheint.
+- Neue Unsicherheiten können den Gegenstand der Analyse verkomplizieren, sollen aber nach Graham und Dodd ihre Grundlagen und Methoden nicht ändern.
 
 ## Funktionsweise
 
@@ -249,6 +265,34 @@ aktualisiert: 2026-12-01
 - Ein Value-Investor kennt morgens seine Orders nicht; sie ergeben sich aus den geltenden Preisen und der fortlaufenden Bewertung der inneren Werte.
 - Nie eine Portfolioentscheidung allein auf den Rat eines Brokers stützen, alles bestätigen, was er sagt, und sich frei fühlen, nein zu sagen.
 - Der für die Aktie gezahlte Preis, nicht nur das Geschäftsergebnis, bestimmt die Rendite des Anlegers.
+- Die Kelly-Formel trägt das Eigenkapital nur bis zur Kapazität exponentiell. Danach kommt Wachstum aus mehr Strategien.
+- Höhere Frequenz verlangt technische Aufrüstung und teure historische Hochfrequenzdaten.
+- Längere Haltedauern haben typischerweise niedrigere Sharpe Ratios, vergrößern die Kapazität aber enorm und brauchen oft teure historische Fundamentaldaten.
+- Futures oder Währungen haben typischerweise höhere Kapazitäten als Aktienmodelle. Fehlen Ideen oder Kenntnisse in einem neuen Markt, kann man mit gleichgesinnten Händlern zusammenarbeiten oder Berater engagieren.
+- Werden es zu viele Strategien für die manuelle Führung, kann die Automatisierung so weit gehen, dass man täglich nur bei Ausnahmen oder Problemen eingreift, oder ein Händler überwacht sie.
+- Übersteigt die Kapazität das umsichtig nach Kelly nutzbare Kapital, können Anleger zumindest die Infrastrukturkosten tragen. Alternativ gehen Strategie und Erfolgsbilanz an einen größeren Hedgefonds gegen Gewinnbeteiligung.
+- Gefundene Schnäppchen werden unabhängig vom Niveau und von der jüngsten Richtung des Marktes oder der Wirtschaft gekauft.
+- Standards zu senken, solange Schnäppchen knapp sind, ist eine schiefe Bahn ins Desaster.
+- Die erfolgreichsten verbinden Recherche und Bewertung mit Disziplin, Geduld, Sensitivitätsanalyse, intellektueller Ehrlichkeit und jahrelanger Erfahrung.
+- Verkaufsziele werden regelmäßig an alle aktuelle Information angepasst, und das Papier ist beim vollen Wert vollständig zu verlassen.
+- Der Verkauf beginnt typischerweise bei 10 bis 20 Prozent Abschlag auf den geschätzten Wert, abhängig von Liquidität, Katalysator, Management, Risiko, Hebel und Vertrauen in die Annahmen.
+- Festwertanlagen werden vom Standpunkt des Unglücks gewählt, und der Student ist vor der Überbetonung des Oberflächlichen und Vorübergehenden zu schützen.
+- Strenge Auswahl und danach vernünftig häufige Prüfung sollen den Anleger vor den meisten schweren Verlusten schützen; hellseherisch muss er nicht sein.
+- Eine Politik des Nichtinvestierens, die auf einen erheblichen Anleihekursverfall wartet, hat viele praktische Einwände; die logischste Reaktion auf die unsichere Lage Anfang 1940 sei eine Vorliebe für Laufzeiten von nicht länger als etwa fünfzehn Jahren ab Kauf.
+- Die Zeiten verlangen Vorsicht gegenüber jeder Theorie über die Zukunft und eine flexible, offene Anlagepolitik.
+- Die Schlüsse des Analysten müssen stets auf den Zahlen und auf feststehenden Prüfungen und Maßstäben ruhen.
+- Ein befriedigendes statistisches Bild ist eine notwendige, aber keineswegs hinreichende Bedingung. Hängt die Verpflichtung in erheblichem Maß von qualitativen Faktoren ab, ist der Preis also erheblich höher, als die Zahlen allein rechtfertigen, fehlt die analytische Grundlage der Zustimmung.
+- Zweifel an der Zukunft oder Misstrauen gegen das Management können trotz befriedigender Statistik zu Recht zur Ablehnung führen. Ungewöhnlich günstige qualitative Faktoren neben einem ausreichenden quantitativen Bild machen die Auswahl viel zuversichtlicher.
+- Das erste Ziel ist, sich gegen mögliche künftige Änderungen zu schützen, nicht aus ihnen Gewinn zu ziehen. Die geschäftliche Zukunft ist eine Gefahr, der die Schlüsse begegnen müssen.
+- Der qualitativen Stabilität gilt das größte Interesse, weil Schlüsse aus vergangenen Ergebnissen dann weniger leicht durch unerwartete Entwicklungen umgeworfen werden.
+- Zwischen reiner Anlage und eingestandener Spekulation gibt es keinen Mittelweg. Der Widerstand gegen den Kompromiss beruht vor allem auf subjektiven Gründen: Das Ergebnis ist gewöhnlich Verwirrung, getrübtes Denken und Selbsttäuschung.
+- Im typischen Fall wandelt der Anleger eine Wandelanleihe nicht. Er hält sie oder verkauft sie. Dieselben Einwände gelten gegen die Ausübung von Bezugsrechts-Warrants an Anleihen, die als Anlage gekauft wurden.
+- Verlässt der Kurs die Anlagespanne, wird verkauft. Der Anleger muss an der konservativen Sicht festhalten, auch wenn die Anleihe danach noch viel höher steigt.
+- Eine fortgesetzte Anlage in privilegierten Emissionen verlangt unter günstigen Bedingungen häufiges Gewinnmitnehmen und Ersetzen durch neue Titel ohne übermäßige Prämie. Eine bei 100 gekaufte Anleihe würde etwa bei 125 verkauft und durch eine andere gute Wandelanleihe um pari ersetzt.
+- Wandelpapiere, die vor allem als Engagement in der Stammaktie gekauft wurden, dürfen für einen größeren Gewinn gehalten werden. Entscheidend ist die Einschätzung, ob die Aktie weit genug gestiegen ist, nicht die Prämie für sich.
+- Befolgten Anleger den empfohlenen Weg allgemein, käme die Wandlung nur dadurch zustande, dass jemand die Anleihe eigens kauft, weil er sich unabhängig entschieden hat, die Aktien zur Spekulation oder zur vermeintlichen Anlage zu erwerben.
+- In der Praxis entstehen Wandlungen oft auch aus Arbitrage: Kauf der Anleihe und gleichzeitiger Verkauf der Aktie leicht über der Wandlungsparität.
+- Der Käufer braucht eine klare Vorstellung vom Zweck des Engagements und vom Risiko. Genau der Kompromiss aus vermeintlich sicherer Anleihe und attraktiven Wandlungsbedingungen ist abzulehnen.
 
 ## Risiken und Grenzen
 
@@ -267,6 +311,9 @@ aktualisiert: 2026-12-01
 - Auf lange Sicht ist Investieren allgemein ein Positivsummenspiel, von Tag zu Tag haben die meisten Transaktionen aber Nullsummenfolgen.
 - Portfoliomanagement geht endlos weiter; es gibt keinen Vorrat kommender Renditen. Heinz hat einen einigermaßen vorhersehbaren Absatz, Anleger in marktgängigen Papieren haben keine vorhersehbaren Jahresergebnisse, und attraktive Renditen der Firma müssen nicht mit den Renditen ihrer Aktionäre zusammenfallen.
 - Wer jedem Auf- und Abwärtstick verfällt, kurzfristig handelt oder mit der Herde geht, sollte den engen Kontakt zum Markt meiden.
+- Wer fremdes Geld handelt, hat fast unbegrenztes Upside und als Downside nur die Entlassung und ist deshalb getrieben, riskantere Strategien am Risikomanager vorbeizuschleusen.
+- Jérôme Kerviel zeigte, dass das nicht schwierig ist. Die Affäre kostete die Société Générale 7,1 Milliarden Dollar und hat möglicherweise indirekt zu einer Notzinssenkung der Fed geführt.
+- Die Kontrollen der Bank entdeckten die unerlaubten Trades drei Jahre lang nicht, weil Kerviel im Backoffice gearbeitet und die Verfahren gekannt hatte, nach Clark 2008.
 
 ## Beispiele
 
@@ -276,10 +323,13 @@ aktualisiert: 2026-12-01
 - Ein gewöhnliches Vier-Schlafzimmer-Kolonialhaus auf einem Viertel Morgen in den Vororten von Boston hätte 1990 mindestens 300.000 Dollar kosten sollen. Ein Angebot zu 150.000 Dollar wirft zuerst die Frage auf, was daran falsch ist.
 - David Dreman erzählt von einem Clorox-Analysten, der Bleichmittelanteile nach Marke in jeder Kleinstadt des Südwestens und die Produktion von Linie 2, Werk 3 aufsagen konnte, die massiven Probleme der Firma aber verpasste; die Aktie fiel von 53 auf 11.
 - Analysten stehen unter Druck, häufig statt klug zu empfehlen, und Branchenanalysten können ihre Aktien kaum gegen konkurrierende Anlagen bewerten: der Pharma-Analyst von Merrill Lynch kann alles über Merck und Pfizer wissen und praktisch nichts über General Motors, Treasury-Renditen und die erstrangigen Hypothekenanleihen von Jones & Laughlin Steel.
+- Graham war an der Spitze von 1929 besorgt und handelte nicht nach seiner bärischen Ahnung; er gab sich weniger die unterlassene Absicherung zur Last als den Abrutsch in einen aufwendigen Lebensstil.
+- Vor dem 1. Januar 1934 liefen 150.000 Aktien 6-prozentige kumulative Vorzugsaktien der United Aircraft and Transport. Je zwei Vorzugsaktien trugen einen nicht abtrennbaren Warrant auf eine Stammaktie zu 30 Dollar, laufend bis zum 1. November 1938. Wurde die Vorzugsaktie vorher gekündigt, war ein abgetrennter Warrant mit demselben Recht vorgesehen. Ein Teil wurde zum 1. Januar 1933 gekündigt und entsprechende Warrants ausgegeben; ein Jahr später folgte der Rest.
 
 ## Unterschiedliche Quellenpositionen
 
 - Manche Schulungen lehren getrennte Momentumregeln für weit schwingende Phasen mit mäßiger bullischer Neigung und für einen stärkeren Aufwärtstrend; das wird verworfen, weil die Trendart auf der rechten Chartseite unbekannt bleibt.
+- Der Kapiteltext sagt, die internen Kontrollen hätten Kerviels Trades drei Jahre lang nicht entdeckt. Der zitierte New-York-Times-Artikel von Nicola Clark vom 21. Februar 2008 trägt den Titel, die Kontrollen der französischen Bank seien zwei Jahre lang gescheitert.
 
 ## Eigene Erkenntnisse
 

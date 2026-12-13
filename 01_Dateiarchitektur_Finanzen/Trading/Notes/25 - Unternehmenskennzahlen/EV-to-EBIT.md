@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # EV-to-EBIT
@@ -31,6 +31,10 @@ aktualisiert: 2026-11-29
 - Höhere Kapitalkosten und niedrigeres erwartetes Wachstum senken den Wert zu EBIT, den Wert zum EBIT nach Steuern und den Wert zum Free Cashflow an die Firma.
 - Eine höhere Reinvestitionsquote senkt den Wert zu EBIT und den Wert zum EBIT nach Steuern, lässt den Wert zum Free Cashflow an die Firma aber unverändert.
 - Von den drei Varianten Wert zu Free Cashflow an die Firma, Wert zu EBIT nach Steuern und Wert zu EBIT reagiert nur der Wert zu EBIT auf einen höheren Steuersatz, weil die beiden anderen Größen Gewinne nach Steuern betrachten.
+- Im Industrievergleich ist der auf die gesamte Kapitalisierung verdiente Prozentsatz der für den Anleihezins verfügbare Netto, geteilt durch die gesamte Kapitalisierung. Diese besteht aus Anleihen zum Nennwert, Vorzugsaktien zum Markt und Stammaktien zum Markt.
+- Der auf den Marktpreis der Stammaktie verdiente Prozentsatz ist in allen Vergleichen eine führende Größe. Fast gleiche Aufmerksamkeit gebührt dem auf die gesamte Kapitalisierung verdienten Prozentsatz. Zusammen mit dem Anteil des Stamm-Marktwerts an Umsatz und an der Kapitalisierung zeigen diese Sätze, welche Rolle konservative oder spekulative Kapitalstrukturen spielen.
+- Es ist nicht sicher, sich darauf zu verlassen, dass die Gewinnquote der Stammaktie über dem Durchschnitt der Branche liegt, wenn nicht auch der auf die gesamte Kapitalisierung verdiente Prozentsatz höher liegt.
+- Bei Bahnen wird die effektive Schuld berechnet, indem der größere Betrag aus Nettoabzügen und Fixkosten mit 22 kapitalisiert wird. Die gesamte Kapitalisierung addiert dazu Vorzug und Stamm jeweils zum Markt. Anzugeben sind die Anteile von effektiver Schuld, Vorzug und Stamm an dieser Summe.
 
 ## Funktionsweise
 
@@ -45,6 +49,8 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Bei der Auswahl vorrangiger Papiere zur Anlage ist neben der durchschnittlichen Deckung auf die Aufteilung der gesamten Kapitalisierung zwischen vorrangigen Papieren und nachrangigem Eigenkapital zu achten. Bei Anleihen zählt der Vorzug zum nachrangigen Eigenkapital. Wird ein Vorzug selbst als Anlage geprüft, ist er der effektiven Schuld zuzurechnen.
+- Beim Versorgervergleich schließen die Fixkosten die Vorzugsdividenden der Töchter ein. Fundierte Schuld und Tochtervorzüge werden der Bilanz entnommen, nicht durch Kapitalisierung der Kosten angesetzt. Die Posten zu den Nettoabzügen entfallen.
 
 ## Risiken und Grenzen
 
@@ -53,6 +59,8 @@ aktualisiert: 2026-11-29
 ## Beispiele
 
 - Bei 13 Prozent Diskontsatz und 3 Prozent Wachstum beträgt die Kapitalisierungsrate (0,13 minus 0,03) geteilt durch 1,03 gleich 9,70 Prozent, und auf den Gewinn des nächsten Jahres angewandt 10 Prozent.
+- Continental Steel, Juli 1938, Dollarwerte ohne die Tausender: Anleihen zum Nennwert 1.202, Vorzug zum Markt 2.450, Stamm zum Markt 3.410, gesamte Kapitalisierung 7.062, Anteil des Stamms 48,3 Prozent. Auf die gesamte Kapitalisierung verdient wurden im Fünfjahresdurchschnitt bis 30. Juni 1938 10,0 Prozent und im Jahr bis dahin 7,9 Prozent. Granite City Steel: Anleihen 1.618, kein Vorzug, Stamm 6.494, gesamte Kapitalisierung 8.112, Stammanteil 80,0 Prozent, verdient 4,1 Prozent und im letzten Jahr ein Verlust. Beide Stammaktien kosteten 17 Dollar.
+- Der geringere Betrag vorrangiger Papiere war der einzige Punkt, in dem Granite City überlegen war. Das ist nicht notwendig ein Vorteil, weil die relativ weniger Stücke der Continental-Stammaktie auf günstige wie auf ungünstige Entwicklungen empfindlicher reagieren.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Quick Ratio
@@ -33,6 +33,7 @@ aktualisiert: 2026-12-11
 - Die Quick Ratio von American Funeral Supplies stieg 2010 bis 2013 von 0,45 über 0,74 und 1,25 auf 1,94.
 - Die Cash Ratio stieg parallel von 0,32 über 0,52 und 0,83 auf 1,27.
 - Current Ratio, Cash Ratio und Quick Ratio wurden sämtlich deutlich positiver, die Kasse verbesserte sich stark, und die Notes payable wurden vollständig getilgt.
+- Das Working Capital ohne Vorräte zeigt die Lage nach Abzug des Postens, der Zeit bis zur Kasse braucht. Es kann sich verbessern, während Vorräte und Überschuss sinken, und es kann sich verschlechtern, während das Working Capital einschließlich Vorräte steigt.
 
 ## Funktionsweise
 
@@ -45,12 +46,21 @@ aktualisiert: 2026-12-11
 
 ## Regeln und Kriterien
 
+- Der Acid Test verlangt, dass das Umlaufvermögen ohne Vorräte mindestens den kurzfristigen Verbindlichkeiten entspricht.
+- Gewöhnlich darf der Anleger erwarten, dass eine Gesellschaft sowohl den 2-zu-1-Test als auch den Acid Test erfüllt. Ist keiner der beiden erfüllt, spricht das in den meisten Fällen stark gegen die Anlagequalität einer Stammaktie, ebenso bei Anleihe oder Vorzugsaktie, und es liefert auch spekulativ ein Argument gegen den Titel.
+- Ausnahmen von diesen willkürlichen Regeln sind zulässig, wenn besondere Umstände sie rechtfertigen.
+- Für Eisenbahnen und öffentliche Versorger gelten der 2-zu-1-Test und der Acid Test nicht als anerkannte Standardanforderungen. Das Working-Capital-Bild ist deshalb nicht unwichtig, es ist nur nicht mit starren Formeln zu prüfen.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Archer-Daniels-Midland, Working Capital ohne Vorräte: am 30. Juni 1933 minus 2.604.000 Dollar, ein Jahr zuvor plus 4.731.000. Die höheren Verbindlichkeiten waren die saisonale Normalpraxis der Pflanzenölbranche. Die Bilanz von 1933 war nicht beunruhigend.
+- Plymouth Cordage, Netto-Umlaufvermögen ohne Vorräte: 30. September 1929 1.895.000 Dollar, 30. September 1932 4.143.000. Die Vorräte fielen von 8.059.000 auf 3.150.000. Die Finanzlage war am Ende stärker, obwohl der Überschuss stark sank.
+- H. R. Mallinson, Netto-Umlaufvermögen ohne Vorräte: 31. Dezember 1929 minus 589.000 Dollar, 31. Dezember 1932 minus 264.000. Das Netto-Umlaufvermögen insgesamt fiel von 2.471.000 auf 357.000.
+- United States Rubber, Working Capital ohne Vorräte: Ende 1918 plus 23.000.000 Dollar, Ende 1920 minus 10.700.000, eine Verschlechterung um 33.700.000. Das Working Capital einschließlich Vorräte stieg von 93.700.000 auf 112.800.000.
+- Manhattan Shirt, 30. November 1929 gegen 1932, Tausender ausgelassen: Kasse und Anleihen zum Markt 885 auf 1.961, Forderungen 2.621 auf 771, Vorräte 4.330 auf 1.289, kurzfristige Verbindlichkeiten 2.574 auf 100. Der größere Teil der Aktiva wurde in Kasse verwandelt.
 
 ## Unterschiedliche Quellenpositionen
 

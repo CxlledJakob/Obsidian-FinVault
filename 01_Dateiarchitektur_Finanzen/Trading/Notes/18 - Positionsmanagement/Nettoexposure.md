@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Nettoexposure
@@ -19,6 +19,9 @@ aktualisiert: 2026-12-11
 ## Kurzdefinition
 
 - Der Nettomarktwert yport des Portfolios ist die Summe aus Stückzahl mal Kurs über alle ETFs und dient als Preis des Einheitsportfolios.
+- Dollar-neutral bedeutet, dass der Marktwert der Long-Positionen dem Marktwert der Short-Positionen gleicht.
+- Marktneutral bedeutet, dass das Beta des Portfolios gegenüber einem Marktindex nahe null ist.
+- Beta misst dabei das Verhältnis der erwarteten Portfoliorendite zur erwarteten Rendite des Marktindex.
 
 ## Kernaussagen
 
@@ -41,6 +44,9 @@ aktualisiert: 2026-12-11
 
 ## Regeln und Kriterien
 
+- Ein dollarneutrales oder marktneutrales Portfolio braucht doppelt so viel Kapital oder Hebel wie ein reines Long- oder Short-Portfolio.
+- Ob direktionale Trades oder dollarneutrale Pair-Trades möglich sind, hängt vom verfügbaren Kapital oder Hebel ab; niedriges Kapital spricht für direktionale Trades, hohes Kapital auch für marktneutrale.
+- Bei einer long-short dollarneutralen Strategie ist die Benchmark ein risikoloser Titel; 10 Prozent Rendite sind dann recht gut gegenüber etwa 4 Prozent der dreimonatigen US-Treasury Bill zum Zeitpunkt des Schreibens.
 
 ## Risiken und Grenzen
 

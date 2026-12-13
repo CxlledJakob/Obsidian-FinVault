@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Stress Test
@@ -50,6 +50,11 @@ aktualisiert: 2026-12-11
 - Die Return Period eines Verlusts von 20,5 % hat aus den Jahresmaxima die Punktschätzung 2100 Jahre, das 95-Prozent-Intervall reicht von 45 Jahren bis im Wesentlichen nie. Aus den Halbjahresmaxima ist die Punktschätzung 1400 Semester, das Intervall reicht von 100 bis 1,6 Millionen Semestern.
 - Am 16. Oktober 1987 ließ sich über ein Ereignis dieser Größenordnung mit den vorhandenen Maxima nichts Sinnvolles sagen. 28 Maxima sind zu wenige für ein 50-Jahres-Ereignis.
 - Bei den dänischen Feuerschäden von 1980 bis 1990 lässt sich mit der angepassten verallgemeinerten Pareto-Verteilung die erwartete Schadenhöhe schätzen, gegeben dass der Schaden eine vorgegebene Schicht erreicht, etwa die Schwelle von 10 Millionen Kronen oder eine höhere Schwelle, über die lineare mittlere Exzessfunktion.
+- Die Fähigkeit, die Verpflichtungen zu erfüllen, soll unter Depressionsbedingungen gemessen werden, nicht unter Prosperität.
+- Jede Anleihe kann sich gut entwickeln, wenn die Bedingungen günstig sind. Erst die Bewährungsprobe der Depression macht den Vorteil starker gegenüber schwachen Papieren sichtbar und entscheidend.
+- Die Jahre 1931 bis 1933 lassen sich als Labortest der Anlagestandards betrachten, mit Belastungen, die in den gewöhnlichen Wechselfällen der Zukunft nicht zu erwarten sind. Selbst wenn jene Bedingungen sich nicht wiederholen, wirft das damalige Verhalten der verschiedenen Papiere Licht auf Anlagefragen.
+- Nahezu alle Eisenbahn- und Versorgeranleihen, die Anfang 1937 einigermaßen strenge quantitative Tests erfüllten, kamen durch den Einbruch 1937 bis 1938 mit vergleichsweise kleinem Kursrückgang und ohne Beeinträchtigung der inneren Stellung. Papiere beider Gruppen mit unterdurchschnittlicher Gewinnabdeckung für 1936 erlitten meist einen wirklich schweren Kursverlust, der in manchen Fällen der Vorbote finanzieller Schwierigkeiten war.
+- Bei Industrieanleihen unterscheiden sich 1937 bis 1938 und 1931 bis 1933 so deutlich, dass die Haltung davon abhängen kann, ob der Anleger sich gegen den schwereren oder den leichteren Depressionsgrad schützen will. Der schwerere Test zeigt, dass eine hohe Marge in guten Zeiten gegen lange Betriebsverluste wirkungslos sein kann. Der leichtere weist eher darauf, dass durch vergangene Gewinne stark abgestützte Papiere Depressionen überstehen.
 
 ## Funktionsweise
 
@@ -65,11 +70,23 @@ aktualisiert: 2026-12-11
 - Für die VaR-Berechnung nennt der Text als interessierende Wahrscheinlichkeit p = 0,01 im Risikomanagement und p = 0,001 im Stresstest.
 - Im fortgeschrittenen Messansatz müssen Banken Stressszenarien sowohl für die Verlusthöhe, als Parameterschocks auf die Modellparameter, als auch für die Korrelation zwischen Verlustarten ergänzen.
 - Diese Stressszenarien treten neben interne Daten repetitiver Hochfrequenzverluste über drei bis fünf Jahre und relevante externe Daten nicht-repetitiver Niederfrequenzverluste.
+- Festwertanlagen sind vom Standpunkt des Unglücks zu wählen.
+- Der Härtetest eines Anleiheemittenten ist nach Graham die Erfüllung der Verpflichtungen in einer Depression, nicht in mittlerem Wohlstand.
+- US Savings Bonds lösen das Problem für den Kleinanleger, weil das Rückgaberecht nach Wahl des Inhabers sie gegen einen niedrigeren Preis schützt; diese Baby Bonds haben die Lage der meisten Wertpapierkäufer revolutioniert.
+- Die logischste Reaktion auf die unsichere Zinslage sei eine Vorliebe für Laufzeiten von nicht länger als etwa fünfzehn Jahren ab Kauf.
+- Umsichtige Anleger haben stets die Verpflichtungen alteingeführter Unternehmen bevorzugt, die gezeigt haben, dass sie schlechte Zeiten ebenso wie gute überstehen.
+- Vertrauen in das Durchstehen einer Depression kann entweder darauf ruhen, dass das Geschäft gegen eine drastische Schrumpfung der Ertragskraft immun ist, oder darauf, dass die Sicherheitsmarge eine solche Schrumpfung ohne Gefahr trägt.
+- Anleihen auf der Grundlage ihrer Fähigkeit auszuwählen, eine Depression zu überstehen, verlangt bei Eisenbahnen in normalen Zeiten eine größere Sicherheitsmarge, als früher für nötig gehalten wurde.
 
 ## Risiken und Grenzen
 
 - In langen Phasen niedriger Volatilität ist noch mehr Vorsicht nötig. Waren die letzten 500 Handelstage vergleichsweise zahm, zeigen selbst die fünf schlechtesten Tage und der schlechteste Tag nicht, wie viel verloren werden kann.
 - Dann wird der Gewinn und Verlust des Portfolios an extremen Tagen angesehen, etwa am Crash im Oktober 1987, am Japan-Erdbeben 2011 und an der Herabstufung der USA. So werden Minen sichtbar, die im VaR oder im Stresstest einer ruhigen Phase fehlen.
+- Graham hielt 1940 ein Rekordhoch der Anleihen zusammen mit zwei katastrophalen Einbrüchen in 20 Jahren und einem laufenden großen Krieg für keinen Grund zu luftiger Zuversicht.
+- Erweisen sich die beispiellos niedrigen Anleiherenditen als vorübergehend und steigen sie auf frühere Niveaus, können langfristige Anleihekurse 25 Prozent oder mehr ihres Marktwerts verlieren, gleich dem Verlust von vielleicht zehn Jahreszinsen.
+- 1934 nahm Graham das ernst, weil die niedrigen Zinsen ein Phänomen unterdurchschnittlicher Konjunktur sein konnten; ihr Anhalten über viele Jahre und trotz der Expansion 1936–1937 spricht dafür, sie als Folge von Kapitalfülle, staatlicher Fiskalpolitik oder beidem zu akzeptieren.
+- Der Erste Weltkrieg brachte einen scharfen Zinsanstieg und einen entsprechend schweren Fall hochwertiger Anleihekurse; die Gefahr eines erheblichen Kursverfalls von den Niveaus Anfang 1940 bleibt real, eine Prognose aus dem Vergleich von 1914 und 1939 ist zu riskant.
+- Erweisen sich die niedrigen Zinsen als vorübergehend, können langfristige Anleihekurse 25 Prozent oder mehr verlieren, gleich etwa zehn Jahreszinsen.
 
 ## Beispiele
 
@@ -80,6 +97,13 @@ aktualisiert: 2026-12-11
 - Die größte Gefahr der Aktienposition ist ein heftiger Anstieg. Über 85 wird das Delta negativ, danach verliert weiterer Anstieg Geld. Die Aufwärts-Kontraktposition ist minus 76.
 - Springt der Basiswert des anderen Buchs auf 150, kollabieren die Puts gegen null und die Calls wirken wie Basiswerte. Netto short 7 Calls plus 13 lange Basiswerte ergeben long 6 und potenziell unbegrenzten Gewinn.
 - Abwärts ist die Kontraktposition plus 8: netto long 5 Puts plus 13 lange Basiswerte. Ein heftiger Fall lässt den Händler long 8 Basiswerte, mit potenziell verheerendem Ergebnis.
+- Wohnimmobilien-Verbriefungen tun sich nach Klarman schon mit dem bescheideneren Test mittlerer Prosperität schwer.
+- Vom Hoch 1929 bis zum Tief 1932 verlor der Dow Jones 87 Prozent; von August 1937 bis März 1938 fielen die Indizes um 50 Prozent, und die Industrieproduktion sank in neun Monaten um 34,5 Prozent, schärfer als 1920 bis 1921.
+- General Electric verlor binnen zwölf Monaten mehr als die Hälfte der Marktbewertung, von 1,87 Milliarden auf 784 Millionen Dollar, ohne dass der Gewinnrückgang 1937 auf 1938 dauerhafte Bedeutung gehabt hätte.
+- Federated stand nach Campeau bei 600 Millionen Dollar Jahreszinsen gegen 400 Millionen Dollar Gewinn und war nicht zwei Jahre später insolvent.
+- AT&T fiel von 494 Dollar 1929 auf 36 Dollar im Depressionstief.
+- Gulf States Steel bestand einen strengen historischen Deckungstest, mindestens dreieinhalbmal die Zinslasten von 1929 in jedem Jahr von 1922 bis 1929, und geriet 1930 und 1931 durch Betriebsverluste dennoch in eine die Zahlungsfähigkeit bedrohende Lage.
+- Graham und Dodd nutzen die Marktreaktion von 1932 als schweren Test ausländischer Staatsanleihen. Von 42 Ländern hatten über die zwölf Jahre bis 1932 nur Kanada, Holland und die Schweiz ein unbestrittenes Anlagerating. Frankreich und Großbritannien galten 1921 bis 1922 als spekulativ. Auf Anlagebasis notierten 1932 Kanada, Frankreich, Großbritannien, die Niederlande und die Schweiz. Grenzländer waren Belgien, Irland, Italien, Norwegen und Schweden.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Holding Period
@@ -133,6 +133,31 @@ aktualisiert: 2026-12-11
 - Preisänderungen über die Haltedauer entstehen aus drei Quellen: geänderte Marktzinsen, ein geändertes Risikoprofil der Firma oder geänderte Erwartungen über die Dividenden nach der Haltedauer.
 - Die Rendite eines Käufers, der heute P0 zahlt und in n Jahren zu Pn verkauft, erfüllt P0 gleich der Summe der abgezinsten Dividenden von t gleich 0 bis n plus Pn geteilt durch (1 plus i) hoch n.
 - Die beste Schätzung von Pn im Zeitpunkt 0 ist der Barwert der Dividenden ab dem Jahr n plus 1. Setzt man sie ein, entsteht wieder das unendliche Dividendenmodell.
+- Wer nur nebenbei handelt, sollte Strategien erwägen, die über Nacht halten; Intraday-Strategien verlangen volle Automatisierung, die meist auf Autopilot läuft und nur bei Problemen alarmiert.
+- Strategien für kurzfristiges Einkommen und für langfristigen Kapitalzuwachs unterscheiden sich vor allem in der Haltedauer.
+- Je regelmäßiger Gewinne realisiert und Einkommen erzeugt werden sollen, desto kürzer sollte die Haltedauer sein.
+- Die Vorstellung mancher Anlageberater, maximales langfristiges Wachstum erreiche man mit Buy-and-Hold, ist mathematisch falsch.
+- Maximales langfristiges Wachstum erreicht die Strategie mit der maximalen Sharpe Ratio, sofern ausreichend hoher Hebel zugänglich ist.
+- Eine sehr kurze Haltedauer mit kleiner Jahresrendite und sehr hoher Sharpe Ratio ist einer langen Haltedauer mit hoher Jahresrendite und niedrigerer Sharpe Ratio vorzuziehen, auch wenn das Ziel langfristiges Wachstum ist; Schranken sind Steuern und die Grenze der Margin-Aufnahme.
+- Wie lange das neue Regime gewöhnlich anhält, ist die Frage nach der optimalen Haltedauer.
+- Im GS-Beispiel sind die Haltedauern selbst Regeln: 1, 5, 10, 20, 40 und 60 Tage. Ein vorgefertigtes Programm Holding Period nimmt diese Parameter auf und lässt sich in Lisp selbst bauen.
+- Ein Perceptron bestimmt die besten Gewichte der Regeln mit verschiedenen Haltedauern auf einem gleitenden historischen Fenster, mit dem Ziel, den Gesamtgewinn in diesem Fenster zu maximieren.
+- Das Perceptron zwingt nicht dazu, eine Position genau N Tage zu halten, auch wenn die Einzelregel im Fenster so gebaut war. Jeden Tag fällt die Entscheidung Kauf, Verkauf oder nichts, aus der neuesten Optimierung und der linear gewichteten Summe der Regeln.
+- Wettbewerb bei Momentum-Strategien verkürzt den Horizont, über den der Trend anhält. Je schneller sich die Nachricht verbreitet und je früher mehr Händler den Trend aufnehmen, desto früher ist der Gleichgewichtspreis erreicht. Ein Trade nach diesem Gleichgewichtspreis ist unprofitabel.
+- Momentum aus Liquiditätsbedarf oder Herdenverhalten hat keinen zuverlässig schätzbaren Horizont und ist deshalb nicht profitabel handelbar.
+- Im GS-Beispiel waren die Haltedauern die einzigen Parameter, über die optimiert werden durfte. Das begrenzt den Data-Snooping-Bias.
+- Eine feste Haltedauer ist der Standardausstieg für Momentum-Modelle, Reversal-Modelle und saisonale Strategien.
+- Eine Quelle von Momentum ist die langsame Diffusion von Information. Dieser Prozess hat eine endliche Lebensdauer, und deren Mittelwert bestimmt die optimale Haltedauer.
+- Diese optimale Haltedauer wird typischerweise kürzer, weil die Diffusion schneller wird und mehr Händler die Gelegenheit aufgreifen. Eine Woche im Backtest kann heute nur noch ein Tag sein, und die Strategie kann ein Jahr später unprofitabel werden.
+- Die Haltedauer aus dem Strategie-Backtest abzuleiten ist anfällig für Data-Snooping, weil die Zahl historischer Trades begrenzt sein kann. Bei nachrichten- oder ereignisgetriebenem Momentum gibt es keine Alternative.
+- Bei Mean Reversion liefert die Halbwertszeit der Ornstein-Uhlenbeck-Formel eine statistisch robustere Haltedauer, weil die ganze Zeitreihe eingeht und nicht nur die Tage mit ausgelöstem Trade.
+- Die Halbwertszeit ist ln(2)/θ und die erwartete Zeit, bis der Spread die Hälfte seiner anfänglichen Abweichung vom Mittel aufgeholt hat.
+- Für den Spread aus GLD und GDX beträgt diese Halbwertszeit 10,0037 Tage, also etwa 10 Tage. Ungefähr so lange soll man den Spread halten, bis er profitabel wird.
+- Zielpreis µ und Halbwertszeit können gemeinsam gelten: aussteigen, sobald eines erfüllt ist.
+- Die Schätzung der optimalen Haltedauer einer Mean-Reversion-Strategie kann wegen der Ornstein-Uhlenbeck-Formel recht robust sein.
+- Die Schätzung der optimalen Haltedauer einer Momentum-Strategie kann wegen der kleinen Zahl von Signalen fehleranfällig sein.
+- Wettbewerb unter Händlern verkürzt tendenziell die optimale Haltedauer eines Momentum-Trades.
+- Faktormodelle haben typischerweise eine relativ lange Haltedauer und lange Drawdowns wegen Regimewechseln.
 
 ## Funktionsweise
 
@@ -142,6 +167,8 @@ aktualisiert: 2026-12-11
 - Wird eine bestehende Position vergrößert, wird die Einstiegszeit mit der Positionsgröße neu gewichtet.
 - Wird die Position verkleinert, geht die seit dem Einstieg verstrichene Zeit mit dem geschlossenen Umfang in den Durchschnitt ein.
 - Beim Drehen der Position wird die Haltedauer der alten Seite mit deren absolutem Umfang festgehalten, und die Einstiegszeit wird neu gesetzt.
+- Läuft das Einstiegsmodell in kürzeren Abständen als die optimale Haltedauer, dient ein neues Einstiegssignal mit entgegengesetztem Vorzeichen als Ausstieg. Man kann glattstellen oder in die Gegenposition wechseln.
+- Viele Hochfrequenz-Experten nennen keine Strategie hochfrequent, die Positionen länger als ein paar Sekunden hält. Der Autor fasst den Begriff weiter und zählt jede Strategie dazu, die keine Position über Nacht hält.
 
 ## Voraussetzungen
 
@@ -165,6 +192,11 @@ aktualisiert: 2026-12-11
 - An jedem Handelstag wird jeder Trade so objektiv wie möglich einer Haltedauer zugeordnet, zusammen mit Strategie, Produktgruppe und Überzeugung.
 - Ob die Rendite bis zur Endfälligkeit oder die Rendite bis zur ersten Kündigung zu verwenden ist, hängt von der langfristigen Zinsprognose ab: Bleiben die Sätze oder fallen sie weiter, wird die Anleihe mit hoher Sicherheit gekündigt, und die Rendite bis zur ersten Kündigung ist richtig; wird ein Anstieg erwartet, besonders über den laufenden Kupon hinaus, lässt sich für die Rendite bis zur Endfälligkeit argumentieren.
 - Wird die Anleihe bis zur Endfälligkeit gehalten, ist die Verteilung der Renditen riskanter Anleihen stark schief; bei kürzerer Haltedauer wird sie symmetrischer, und bei einem Jahr Haltedauer, Endkurs plus Einkommen gegen Anfangskurs, liegt sie wahrscheinlich nahe an der Normalverteilung.
+- Wer Visual Basic, Java, C# oder C++ kann, kann Hochfrequenzstrategien und eine große Zahl von Wertpapieren prüfen; sonst bleiben Strategien, die nur einmal am Tag oder nur wenige Aktien, Futures oder Währungen handeln. Ein beauftragter Programmierer kann diese Grenze aufheben.
+- Eine durchschnittliche Haltedauer von einem Jahr erzeugt wenig Monatseinkommen, außer jeden Monat startet ein neues Teilportfolio, das jeweils ein Jahr gehalten wird.
+- Auch bei durchschnittlich einem Monat Haltedauer schwankt der Monatsgewinn stark, außer das Portfolio hält Hunderte verschiedene Aktien, was aus dieser Staffelung folgen kann; monatliches Einkommen ist dann nicht verlässlich.
+- Handelt eine Strategie nur wenige Male im Jahr, wird ihre Sharpe Ratio kaum hoch sein. Sie kann Teil eines Mehrstrategien-Geschäfts sein und scheidet als Hauptgewinnzentrum aus.
+- Eine Mean-Reversal-Position über die Haltedauer oder eine Gewinnobergrenze zu schließen ist deutlich sinnvoller als über einen Stop-Loss, weil der Stop oft den schlechtesten Zeitpunkt trifft. Ausnahme ist ein plötzlicher Wechsel in ein Momentum-Regime wegen jüngster Nachrichten.
 
 ## Risiken und Grenzen
 
@@ -193,6 +225,7 @@ aktualisiert: 2026-12-11
 - Bei zyklischen Aktien ist für jedes Jahr der Haltedauer eine eigene Dividende zu prognostizieren, und der Endkurs ist schwieriger als bei Income-Aktien.
 - Bei Wachstumsaktien sind die Dividenden in der nahen Haltedauer oft vernachlässigbar oder null. Die Rendite entsteht aus der Kurssteigerung bis zum Endkurs, und dieser Endkurs hängt am Dividendenstrom nach dem Horizont.
 - Der CEA-Käufer vom Ende 2014 bis 2019 erwartet bei Kauf zu 138 Dollar und Endkurs 199,40 Dollar eine zusammengesetzte Jahresrendite von 12 Prozent.
+- Die beste Equity-Kurve nutzt ein Optimierungsfenster von 50 Tagen: 37,93 Prozent Brutto-Gesamtrendite über sechs Monate bei 89 Roundtrips, gegen 15,77 Prozent Buy-and-hold auf GS mit 14 Prozent Drawdown. Die beste einzelne Routine, Haltedauer 10 Tage auf der 1-Prozent-Regel, kam auf 18,55 Prozent brutto. Die Länge des Fensters selbst wäre optimierbar gewesen und wurde ausgelassen.
 
 ## Unterschiedliche Quellenpositionen
 

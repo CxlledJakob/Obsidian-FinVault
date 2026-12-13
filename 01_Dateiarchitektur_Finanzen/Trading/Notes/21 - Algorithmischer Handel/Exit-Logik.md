@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Exit-Logik
@@ -65,6 +65,15 @@ aktualisiert: 2026-11-29
 - Beim Ratio Trade wird verkauft, sobald der Bid um einen oder mehrere Ticks steigt, oder eine Verkaufsorder auf den Best Ask gelegt, wenn der Spread die Round-Trip-Kommission übersteigt; sonst Verkauf zum ursprünglichen Best Bid.
 - Beim Ticking wird zum Best Ask minus einem Tick verkauft; scheitert die Füllung, Verkauf zum ursprünglichen Best Bid mit Verlust der Kommissionen plus einem Tick.
 - Stop Hunting deckt die Short-Position, sobald die Sell-Stops ausgelöst sind und das Abwärtsmomentum läuft.
+- Einstiegssignale sind je Strategie sehr speziell. Ausstiegssignale beruhen dagegen gewöhnlich auf einem von vier Gründen: fester Haltedauer, Zielpreis oder Gewinnobergrenze, dem jüngsten Einstiegssignal oder einem Stop-Preis.
+- Eine feste Haltedauer ist der Standardausstieg für Momentum, Reversal und saisonale Strategien. Saisonale Strategien können momentum- oder reversalbasiert sein.
+- Momentum aus langsamer Informationsdiffusion hat eine endliche Lebensdauer. Deren mittlerer Wert bestimmt die optimale Haltedauer und lässt sich gewöhnlich im Backtest finden.
+- Diese optimale Haltedauer wird typischerweise kürzer, weil Information schneller diffundiert und mehr Händler die Gelegenheit aufgreifen. Was im Backtest mit einer Woche Haltedauer funktionierte, kann jetzt nur noch mit einem Tag funktionieren, und die ganze Strategie kann ein Jahr später unprofitabel sein.
+- Ist das Papier mean-reverting, ist der fertige Zielpreis der historische Mittelwert, µ in der Ornstein-Uhlenbeck-Formel. Zielpreis und Halbwertszeit können gemeinsam als Ausstieg dienen: aussteigen, sobald eines von beiden erfüllt ist.
+- Zielpreise in Momentum-Modellen brauchen ein fundamentales Bewertungsmodell. Fundamentale Bewertung ist höchstens eine ungenaue Wissenschaft, deshalb sind Zielpreise dort schwerer zu rechtfertigen als bei Mean Reversion.
+- Wäre der Gewinn über fundamentale Zielpreise so einfach, müssten Anleger nur täglich die Berichte der Aktienanalysten lesen.
+- Ausstiegssignale sollen für Mean-Reversion- und für Momentum-Strategien unterschiedlich gebildet werden.
+- Ein Stop-Loss kann zu Momentum-Strategien passen, zu Reversal-Strategien aber nicht.
 
 ## Funktionsweise
 
@@ -82,6 +91,14 @@ aktualisiert: 2026-11-29
 - Für den preisbasierten Ausstieg aus einem Verlusttrade wird ein Kanal aus einem SuperSmoother auf Hochs und Tiefs gebildet, auf Wunsch erweitert um einen Bruchteil der durchschnittlichen Barspanne. Fällt der Preis in einer Long-Position unter den unteren Kanal, wird mit Verlust ausgestiegen, eventuell mit Umkehr in eine Short-Position.
 - Der preisbasierte Ausstieg stützt sich darauf, dass der Swing-Trade eine Rückkehr zum Mittel erwartet und die Preise in einem Kanal schwanken; bleibt die Umkehr aus, kommt es wahrscheinlich zum Kanalausbruch.
 - Der Ausstieg nach dem Prinzip Gewinne laufen lassen hält in einer profitablen Long-Position länger, weil die geglätteten Preise bei steigenden Kursen immer über den verzögerten geglätteten Preisen liegen; beim Drehen gibt man etwas aufgelaufenen Gewinn ab, das ist der Preis für die Vermeidung des Whipsaw-Ausstiegs.
+- Läuft das Modell erneut und hat das jüngste Signal das entgegengesetzte Vorzeichen zur offenen Position, gibt es zwei Möglichkeiten: mit dem neuen Signal glattstellen oder die Position schließen und die Gegenposition eröffnen. In beiden Fällen ist das neuere Einstiegssignal der Ausstieg.
+- Das ist ein üblicher Ausstieg, wenn das Modell in kürzeren Abständen laufen kann als die optimale Haltedauer.
+- Bei Momentum bedeutet ein jüngeres Einstiegssignal gegen die bestehende Position, dass die Momentumrichtung gedreht hat und ein Verlust, genauer ein Drawdown, entstanden ist. Der Ausstieg kommt einem Stop-Loss nahe.
+- Statt einen willkürlichen Stop-Preis als zusätzlichen Parameter zu setzen, ist der Ausstieg über das jüngste Einstiegssignal aus der Begründung des Momentum-Modells gerechtfertigt.
+- Bei einem Reversal-Modell erzeugt ein erneuter Lauf nach einem Verlust ein neues Signal mit demselben Vorzeichen. Ein Reversal-Einstiegsmodell empfiehlt deshalb nie einen Stop-Loss.
+- Es kann dagegen einen Zielpreis oder eine Gewinnobergrenze empfehlen, wenn die Umkehr so weit gelaufen ist, dass die gegenüberliegende Einstiegsschwelle erreicht wird.
+- Eine Mean-Reversal-Position über Haltedauer oder Gewinnobergrenze zu schließen ist deutlich sinnvoller als über einen Stop-Loss, weil der Stop hier oft den Ausstieg zum schlechtesten Zeitpunkt bedeutet.
+- Die Ausnahme ist, wenn man glaubt, wegen jüngster Nachrichten plötzlich in ein Momentum-Regime geraten zu sein.
 
 ## Voraussetzungen
 
@@ -133,6 +150,9 @@ aktualisiert: 2026-11-29
 - Absolutes Momentum steigt nicht an den exakten Gipfeln 1981, 1989, 2000 und 2007 aus, gibt vor dem Ausstieg aber relativ wenig Gewinn zurück und verlässt den Markt früh in jedem Bärenmarkt.
 - Kurze Korrekturen wie im Oktober 1987 lösen keinen Ausstieg aus.
 - In Bullenmärkten bleibt die Position ruhend wie bei einem Stop, und anders als bei einem Stop gibt es einen Wiedereinstieg, sobald der Trend wieder positiv ist.
+- Ausstiegsschwellen und die Haltedauer zählen zu den freien Parametern der Faustregel von höchstens fünf Parametern.
+- Ob Positionen über Nacht gehalten werden, ist eine qualitative Entscheidung, die durch wiederholtes Testen auf demselben Datensatz Data-Snooping-Bias aufnehmen kann.
+- In einem Modell ohne freie Parameter ist ein fester Gewinn-Cap kein Eingabeparameter. Er wird bestimmt, indem solche Größen in einem gleitenden Lookback-Fenster dynamisch optimiert werden.
 
 ## Risiken und Grenzen
 
@@ -146,6 +166,9 @@ aktualisiert: 2026-11-29
 
 ## Beispiele
 
+- Im GLD-GDX-Spread wird jede Position geschlossen, wenn der Betrag des Z-Scores höchstens 1 ist, der Spread also innerhalb einer Standardabweichung um sein Trainingsmittel liegt.
+- Mit Einstieg bei 1 und Ausstieg bei 0,5 Standardabweichungen steigt die Sharpe Ratio im Training von etwa 2,3 auf 2,9 und im Test von etwa 1,5 auf 2,1. Dieser Satz ist damit besser.
+- Oft verschlechtert eine auf dem Training optimierte Schwelle das Testset. Dann zählt ein auf beiden Mengen gutes Paar, nicht unbedingt das auf dem Training beste.
 
 ## Unterschiedliche Quellenpositionen
 

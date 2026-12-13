@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Fractional Kelly
@@ -26,6 +26,11 @@ aktualisiert: 2026-10-30
 - Ein unterschätzter Hebel bewirkt nur eine untermaximale zusammengesetzte Wachstumsrate; viele Händler ziehen das vor.
 - Der Kelly-Hebel wird am besten als Obergrenze gesehen und nicht als Hebel, der benutzt werden muss.
 - Die Key Points empfehlen den Half-Kelly-Hebel, wenn das Ziel die Maximierung des langfristigen Nettovermögens ist.
+- Wegen unsicherer Parameterschätzung und weil Renditen real nicht gaußsch sind, halbieren Händler den empfohlenen Hebel. Das heißt Half-Kelly-Betting.
+- Half-Kelly verkleinert die Verkäufe, die das ständige Rebalancing auf die Kelly-Gewichte erzwingt, einschließlich des Realisierens von Verlusten. Die meisten Händler ziehen das vor.
+- Selbst Half-Kelly kann zu aggressiv sein, weil die Kelly-Formel in stetigen Märkten eine Gauß-Verteilung voraussetzt und große Verluste viel häufiger auftreten, als die Glockenkurve erlaubt.
+- Der eingesetzte Hebel ist immer der kleinere aus Half-Kelly und dem Höchsthebel, den der schlimmste historische Einperiodenverlust bei gegebenem erträglichem Einperioden-Drawdown noch zulässt.
+- Auf einem Retail-Konto ist der Gesamt-Hebel auf 2 bei Overnight-Positionen oder 4 bei reinem Intraday-Handel begrenzt. Jedes fi wird dann mit demselben Faktor l geteilt durch die Summe der Beträge aller fi gekürzt. Gegenläufige Positionen, die jeweils mit T-Bills ausgeglichen sind, können einen höheren Hebel erlauben, als diese Formel anzeigt.
 
 ## Funktionsweise
 
@@ -47,6 +52,7 @@ aktualisiert: 2026-10-30
 
 ## Beispiele
 
+- Beim S&P 500 ist der größte historische Tagesverlust etwa 20,47 Prozent am 19. Oktober 1987. Bei höchstens 20 Prozent erträglichem Tages-Drawdown auf das Eigenkapital ist der Höchsthebel etwa 1, Half-Kelly dagegen 1,26. Half-Kelly hätte Black Monday nicht überstanden.
 
 ## Unterschiedliche Quellenpositionen
 

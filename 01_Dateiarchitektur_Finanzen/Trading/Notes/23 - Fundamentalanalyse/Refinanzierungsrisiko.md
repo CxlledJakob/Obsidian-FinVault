@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Refinanzierungsrisiko
@@ -80,6 +80,19 @@ aktualisiert: 2026-12-11
 - Geht mehr als ein Viertel des Kommunalhaushalts in den Schuldendienst, Zins plus Tilgung, gilt die Fähigkeit der Körperschaft, ihren Verpflichtungen nachzukommen, als gefährdet.
 - Die Sicherheit von Revenue Bonds hängt von der Profitabilität des finanzierten Projekts ab; die Nettoumsätze einer Turnpike-Behörde wären der beste einzelne Faktor. Öffentliche, privat finanzierte Projekte sollen keine großen Gewinne erzielen, deshalb gelten Deckungen vom 1,5- bis 2-Fachen der Belastungen als durchaus akzeptabel.
 - American Funeral Supplies hat die Notes payable von 1,75 Milliarden Dollar auf null getilgt, hält keine langfristige Schuld und gilt als unzureichend gehebelt; eine größere kreditfinanzierte Übernahme wird erwogen.
+- Ein hoher Bestand kurzfristiger Schulden oder langfristiger Schulden mit naher Fälligkeit zeigt die Möglichkeit lähmender finanzieller Not. Schon eine leichte Gewinnbeeinträchtigung kann dann einen erheblichen dauerhaften Wertverlust auslösen.
+- Die Passivseite nennt die Finanzierungsquellen und beschreibt die finanzielle Lage. Die Bilanz zeigt, ob diese Lage leicht oder angespannt ist.
+- Eigenkapital in einen fallenden Kurs hinein zu verkaufen kann ein verheerendes Signal an den Markt senden und damit als Ausweg aus der Finanzklemme ausscheiden, sodass nur noch langfristige Schulden bleiben.
+- Bald fällige Schulden können zu einem Refinanzierungsproblem werden. Sorgfältige Käufer prüfen die Bilanz darauf.
+- Bei Eisenbahnen und Versorgern wurden große Bankkredite aufgenommen, um Sachzugänge zu zahlen, fällige Schuld zu bedienen oder nicht verdiente Fixkosten zu tragen, in der Erwartung einer Ablösung durch dauerhafte Finanzierung. In vielen Fällen war die Refinanzierung unmöglich, und es folgte die Receivership. Auf diesem Weg wurde der Zusammenbruch des Insull-Systems von Versorger-Holdinggesellschaften ausgelöst.
+- Eine Besserung der Lage erlaubt die Ablösung solcher Bankkredite. Die Besserung ist aber nur prospektiv, während die Bankkredite selbst sehr real und sehr bedrohlich sind.
+- Besserung der allgemeinen Geschäfte plus niedrige Zinsen, bei den Bahnen zusätzlich ein fehlgeleiteter Optimismus der Anleger, ermöglichten vielen Gesellschaften, Bankkredite zu fundieren, die 1931 bis 1933 gefährlich aussahen.
+- Sind die Gewinne beträchtlich, wird eine Gesellschaft wegen Bankkrediten selten insolvent. Ist die Refinanzierung undurchführbar, wie häufig 1931 bis 1933, können die Gläubiger die Aussetzung der Dividende verlangen, damit alle Gewinne zur Tilgung der Schuld verfügbar werden.
+- Fällige fundierte Schuld ist eine häufige Insolvenzursache. Eine große, bald fällige Anleihe ist bei ungünstigen Betriebsergebnissen ein kritisches Finanzproblem.
+- Selbst wenn die fällige Schuld wahrscheinlich gedeckt werden kann, sind die Kosten der Refinanzierung zu berücksichtigen. Ein zur Ablösung nötiges attraktives Wandlungsrecht beeinträchtigt die Gewinnmöglichkeiten der Stammaktie.
+- Kann die Gesellschaft eine nachrangige Fälligkeit nicht bedienen, werden höchstwahrscheinlich auch vorrangige Anleihen schwer getroffen.
+- Eine freiwillige Verlängerung fälliger Schuld ist keineswegs sicher. Die Nichterfüllung bedeutet höchstwahrscheinlich Insolvenz und die Gefahr, dass die Aktien vollständig ausgelöscht werden.
+- Mehrjährige Bankdarlehen, meist zur Ablösung von Anleihen oder Vorzugsaktien und gewöhnlich in jährlichen Raten zu tilgen, gefährden Dividenden oder Zahlungsfähigkeit, wenn weder die Umlaufvermögenslage stark genug ist, sie wie kurzfristige Verbindlichkeiten zu tragen, noch die Ertragskraft die Refinanzierung einfach macht.
 
 ## Funktionsweise
 
@@ -119,6 +132,18 @@ aktualisiert: 2026-12-11
 - Öffentliche Versorger zahlen häufig die ganze Emission am Fälligkeitstag und ersetzen sie durch eine neue; auch die Bundesregierung tilgt ihre Schuld tendenziell auf diese Weise.
 - Die New York City General Obligation 6s of 2031 notieren zu pari. Ein Einwohner im Grenzsteuersatz von 40 Prozent bundeslich, bereinigt um den Abzug der Staatseinkommensteuer, und 12 Prozent für Staat und Stadt New York braucht eine Vorsteuerrendite von 0,06 / (1 − 0,52) = 12,5 Prozent, um die steuerfreie Kommunalrendite zu erreichen; selbst 12,5 Prozent können für die Schuld eines verschwenderischen Staates wie New York unzureichend sein, und derzeit liegen die Bruttorenditen der New-York-Anleihen deutlich unter 6 Prozent.
 - Ein Einwohner, der eine General-Obligation-Anleihe von New York City hält und dort wohnt, zahlt auf die Zinsen weder Bundes-, noch Staats-, noch Stadteinkommensteuer.
+- WorldCom 2001: die kurzfristigen Schulden verschwanden nahezu, die kurzfristigen Schuldverbindlichkeiten fielen von 7,2 Milliarden auf 172 Millionen Dollar. Die langfristigen Schulden stiegen um etwa 12,5 Milliarden und tatsächlich um etwa 14 Milliarden, weil die Fußnoten zeigten, dass mehr als 1 Milliarde zusätzliche langfristige Schuld durch Entkonsolidierung der zuständigen Tochter verschwunden war.
+- Bei inzwischen sinkenden Umsätzen brauchte WorldCom zusätzlich etwa 7 Milliarden Dollar Finanzierung, alles langfristig. Das hätte bei jedem, der die Bilanz ansah, Alarm auslösen müssen.
+- Das Hauptinstrument war ein öffentlicher Schuldenververkauf von 11,9 Milliarden Dollar im Mai 2001, den Institute mit künftigen Gewinnen und Cashflows rechtfertigten. Der Blick auf die Bilanz hätte genügt, Aktie und Anleihen zu meiden, auch ohne Betrug und Insolvenz vollständig vorherzusehen.
+- 2000 verlor das Management die finanzielle Kontrolle, eine höchst riskante Wette auf Umsatzwachstum oder der Versuch, fallende operative Margen durch Aktivierung von Aufwand zu verbergen. 2001 suchte es langfristige Finanzierung, um sich viele Jahre zur Lösung der Probleme zu kaufen.
+- New York Central wies Ende 1932 68.000.000 Dollar Bankkredite aus, Cities Service am 31. Dezember 1931 69.000.000 Dollar Bills Payable. Konservativere hätten das als starkes Argument gegen sämtliche Titel solcher Gesellschaften genommen, ausgenommen vielleicht Papiere zu einem so niedrigen Preis, dass sie ein eingestandenes, aber attraktives Glücksspiel waren.
+- Die Stammdividende der Brooklyn-Manhattan Transit fiel 1932 aus, die Vorzugsdividende der New York Water Service 1931, obwohl beide Gesellschaften etwa so viel verdienten wie in den Vorjahren. Die Gläubiger verlangten die Aussetzung, damit die Gewinne die Bankschuld tilgen.
+- Anaconda Copper Mining schuldete den Banken Ende 1929 35.000.000 Dollar und drei Jahre später 70.500.000 Dollar.
+- Fisk Rubber konnte Ende 1930 eine Notes-Emission von 8.000.000 Dollar nicht zahlen und geriet in die Receivership. Die vorrangigen First Mortgage 8s, fällig 1941, fielen von 115 im Jahr 1929 auf 16 im Jahr 1932.
+- Colorado Fuel and Iron und die Chicago, Rock Island and Pacific wurden 1933 insolvent im Zusammenhang mit großen Anleihen, die 1934 fällig wurden. Die garantierten Colorado Industrial 5s, fällig 1934, standen im Juni 1933 bei 45, Rendite weit über 100 Prozent im Jahr, die Vorzugsaktie bei 54 und zwei Monate nach der Receivership bei 17,25.
+- Die 1929 begebenen Dreijahres-Notes der New York, Chicago and St. Louis Railroad wurden seit der ersten Fälligkeit 1932 wiederholt verlängert, unter Androhung der Receivership als Alternative.
+- American Rolling Mill löste 14.000.000 Dollar 4,5-Prozent-Notes, fällig 1. November 1933, durch 5-Prozent-Notes ab, wandelbar in Aktien zu 25. Die alten Notes standen im Juni 1933 bei 80, Renditebasis etwa 75 Prozent. Die Stammaktie, von 3 auf 24 gestiegen und mit über 40.000.000 Dollar bewertet, stand im August bei 21 und am Bedienungstag bei 15, die neuen Notes im August bei 101.
+- United Gas zahlte 1936 bis 1939 trotz 26.000.000 Dollar offener Schuld an die Mutter Vorzugsdividenden, musste die vorrangige Dividende 1932 aber aussetzen, weil zusätzlich große Bankkredite bestanden, und das bei etwas höheren Gewinnen als 1939.
 
 ## Unterschiedliche Quellenpositionen
 

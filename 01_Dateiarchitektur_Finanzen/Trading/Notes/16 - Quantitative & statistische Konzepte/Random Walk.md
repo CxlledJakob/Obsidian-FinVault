@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Random Walk
@@ -265,6 +265,15 @@ aktualisiert: 2026-12-11
 - Sind die Logrenditen weder iid noch normal, widerspricht das der geometrischen Brownschen Bewegung für die zeitstetige Preisentwicklung, auf der die Black-Scholes-Merton-Preistheorie beruht.
 - Die Ljung-Box-Tests der 30 Dow-Jones-Titel 1993 bis 2000 liefern besonders für die Beträge der Tagesrenditen starke Evidenz gegen die iid-Hypothese und damit gegen diesen Random Walk der Logpreise.
 - Lo und MacKinlay (1999) behandeln die Random-Walk-Hypothese für Aktienrenditen und ihre Schwächen.
+- Ein echter geometrischer Random Walk hat in jeder Minute 50 Prozent Chance auf plus 1 Prozent und 50 Prozent auf minus 1 Prozent.
+- Wer diese Aktie kauft, verliert langfristig und ohne Finanzierungskosten Geld, und zwar 0,005 Prozent oder 0,5 Basispunkte pro Minute. Die Antwort, die Position bleibe flach, ist falsch.
+- Die durchschnittliche zusammengesetzte Rendite eines geometrischen Random Walk ist nicht die Einperiodenrendite m, hier null, sondern g = m − s hoch 2 / 2. Das folgt aus der Wachstumsformel mit Hebel f = 1 und risikofreiem Satz r = 0.
+- Das geometrische Mittel ist stets kleiner als das arithmetische Mittel, außer alle Werte sind identisch. Ist das arithmetische Mittel der Renditen null, muss die zusammengesetzte Durchschnittsrendite negativ sein.
+- Risiko senkt damit immer die langfristige Wachstumsrate.
+- Handelsstrategien sind nur profitabel, wenn die Kurse mean-reverting oder im Trend sind. Folgen sie einem Random Walk, ist Handel vergeblich.
+- Die akademische Forschung findet Aktienkurse im Durchschnitt sehr nah am Random Walk. Das schließt Mean Reversion oder Trend unter besonderen Bedingungen und auf einem bestimmten Zeithorizont nicht aus.
+- Die meisten Aktienkursreihen sind nicht stationär. Sie zeigen einen geometrischen Random Walk, der sie immer weiter von ihrem Ausgabekurs entfernt.
+- Eine stationäre Reihe entfernt sich nie immer weiter von ihrem Anfangswert und ist I(0). Ein geometrischer Random Walk der Kurse ist das Gegenstück dazu.
 
 ## Funktionsweise
 

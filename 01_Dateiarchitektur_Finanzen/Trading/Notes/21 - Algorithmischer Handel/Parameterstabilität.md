@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Parameterstabilität
@@ -49,6 +49,7 @@ aktualisiert: 2026-12-11
 ## Funktionsweise
 
 - Der Nutzer kann Nebenbedingungen einführen oder den Baum verändern, ohne die Suche des Algorithmus zu gefährden.
+- Werden die Parameter in einem gleitenden Lookback-Fenster dynamisch optimiert, sind sie keine festen Eingaben. Sie passen sich fortlaufend an, und der Data-Snooping-Bias bezüglich dieser Parameter entfällt.
 
 ## Voraussetzungen
 
@@ -59,6 +60,11 @@ aktualisiert: 2026-12-11
 ## Regeln und Kriterien
 
 - Liefert die Optimierung keinen sanften Gipfel, sodass ein Parameter über einen Bereich von Einstellungen wirksam ist, ist die Strategie garantiert nicht robust.
+- Fällt die Performance bei jeder Parameterwahl außer der optimalen so stark, dass sie inakzeptabel wird, leidet das Modell sehr wahrscheinlich unter Data-Snooping-Bias.
+- Kleine Änderungen der Parameter und Bedingungen dürfen die Out-of-Sample-Performance nicht drastisch verändern.
+- Das Handelskapital über verschiedene Parameterwerte und Bedingungssets zu teilen mittelt über die Parameter und hält die echte Performance näher am Backtestergebnis.
+- Oft ist eine Entscheidung aus einem Mittel über verschiedene Parametersätze besser als die Wahl des einen Satzes mit der besten Backtest-Performance.
+- Eine Optimierung auf dem Trainingsset senkt oft die Performance auf dem Testset. Gewählt wird dann ein Satz mit guter, nicht unbedingt bester Performance auf beiden Mengen.
 
 ## Risiken und Grenzen
 

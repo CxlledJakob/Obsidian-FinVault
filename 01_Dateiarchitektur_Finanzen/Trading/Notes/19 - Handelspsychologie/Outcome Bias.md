@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Outcome Bias
@@ -38,6 +38,7 @@ aktualisiert: 2026-12-01
 - Bei den meisten Anlagen lässt sich der erzielte Gewinn erst nach Fälligkeit oder Verkauf kennen.
 - Value Pretenders erzielten in den steigenden Märkten der zweiten Hälfte der 1980er trotz Unvorsicht gute und sogar spektakuläre Ergebnisse. Als die Unternehmensbewertungen 1990 auf historische Niveaus zurückkehrten, erlitten die meisten erhebliche Verluste.
 - Die konservativsten echten Value-Investoren wurden Ende der 1980er für übertriebene Vorsicht kritisiert. Diese Vorsicht erwies sich 1990 als begründet.
+- Hat der Kurs der Wandelanleihe die Anlagespanne verlassen, muss der Anleger verkaufen. Sein Urteil gilt nicht als widerlegt, wenn die Anleihe danach noch viel höher steigt. Sobald die Emission in der spekulativen Spanne ist, geht ihr Marktverhalten ihn nicht mehr an als die Kursschwankungen einer spekulativen Aktie, von der er nichts weiß.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Nettoverschuldung
@@ -235,6 +235,7 @@ aktualisiert: 2026-12-01
 - Bis Mitte 1991 waren kumulierte Liquidationsausschüttungen von 179 Dollar je Aktie gezahlt worden. 115 Dollar wurden 1988 gezahlt und erstatteten einem Käufer von Ende 1987 seine gesamten Kosten. Die Aktie notierte danach noch bei ungefähr 8 Dollar.
 - Die Assets von Texaco schienen selbst im Worst Case alle Verbindlichkeiten mehr als vollständig zu decken, trotz eines Urteilsspruchs von 10 Milliarden Dollar zugunsten von Pennzoil und der Insolvenz 1987. Aktien und Anleihen stürzten unmittelbar nach der Chapter-11-Anmeldung trotzdem.
 - Die Public Service Company of New Hampshire zahlte auf die 18-prozentigen Zweithypotheken-Anleihen weiter die laufenden Zinsen, obwohl sie förmlich insolvent war, weil der Nennbetrag vielfach durch den Wert der versorgenden Assets gedeckt war.
+- Anfang der 2000er handelten mehrere südkoreanische Unternehmen unter der Kasse nach Abzug der Schulden.
 
 ## Unterschiedliche Quellenpositionen
 

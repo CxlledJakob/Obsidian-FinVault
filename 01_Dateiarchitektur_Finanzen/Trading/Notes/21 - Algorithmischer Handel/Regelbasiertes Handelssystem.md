@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Regelbasiertes Handelssystem
@@ -26,6 +26,8 @@ aktualisiert: 2026-11-29
 - Eine Regel ist ein Eingabe-Ausgabe-Prozess. Sie verwandelt eine oder mehrere Zeitreihen in eine neue Zeitreihe aus +1 und −1, die Long- und Short-Positionen im gehandelten Markt, dem S&P 500, anzeigen.
 - Ein Handelssystem ist ein Satz vollständig objektiver Regeln, die die genauen Einstiegs-, Stop-Loss- und Ausstiegspreise bestimmen.
 - Systematisches Trading nutzt vordefinierte Regeln und Modelle, um ein gewünschtes Portfolio zu erzeugen, und findet Handelsgelegenheiten mit regelbasierten Modellen.
+- Quantitatives Trading, auch algorithmisches Trading, handelt Wertpapiere strikt nach den Kauf- und Verkaufsentscheidungen von Computeralgorithmen.
+- Die Algorithmen entwerfen und gegebenenfalls programmieren die Trader selbst, anhand der historischen Performance der kodierten Strategie, geprüft an historischen Finanzdaten.
 
 ## Kernaussagen
 
@@ -223,6 +225,17 @@ aktualisiert: 2026-11-29
 - Die Summe der vier Stile auf einem Asset ist 100 Prozent.
 - Relative Value ist über die Zeit wünschenswerter, braucht aber größeren Hebel und größere Positionsgrößen als Directional-Trades.
 - Systematisches Trading kann relative und direktionale Trades zugleich enthalten.
+- Eine Strategie aus der technischen Analyse kann Teil eines quantitativen Systems sein, wenn sie sich vollständig als Computerprogramm kodieren lässt.
+- Charttechniken wie die Suche nach einer Kopf-Schulter-Formation bleiben draußen, wenn sie subjektiv und nicht quantifizierbar sind.
+- Viele quantitative Systeme verarbeiten Fundamentaldaten, darunter Umsatz, Cashflow und das Verhältnis von Schulden zu Eigenkapital.
+- Beim Vergleich der aktuellen Unternehmensleistung mit Wettbewerbern oder mit der eigenen Historie ist der Computer oft ebenso gut wie menschliche Analysten und kann Tausende Firmen gleichzeitig prüfen.
+- Fortgeschrittene Systeme können Nachrichten als Input nutzen, indem ein Computer Berichte einliest und ungefähr versteht.
+- Information, die sich in Bits und Bytes fassen lässt, die der Computer versteht, kann Teil des quantitativen Tradings sein.
+- Die intelligenteren Chartschüler geben zu, dass sich keine Verfahrensregeln aufstellen lassen, deren automatisches Befolgen Erfolg sichert. Marktprognose ist für sie eine Kunst aus Talent, Urteil, Intuition und anderen persönlichen Eigenschaften.
+- Daraus folgt in der Wall Street die Neigung zu einem zusammengesetzten Ansatz: ein sehr gründliches Studium der Marktperformance wird vor den allgemeinen wirtschaftlichen Hintergrund gestellt, und das Ganze wird mit erfahrenem Urteil bewertet.
+- Die zweite Art mechanischer Prognose baut Indizes wirtschaftlicher Faktoren, etwa Geldzinsen, Waggonladungen und Stahlproduktion, und leitet bevorstehende Marktänderungen aus einer jüngsten Änderung dieser Indizes ab. Werden die Indizes gezeichnet, nimmt die Prognose die Form des Chartlesens an.
+- Die Plausibilität des Chartlesens kommt nach Graham weitgehend von der Spielmaxime, Verluste kurz zu schneiden und Gewinne laufen zu lassen. Sie verhindert gewöhnlich plötzliche große Verluste und erlaubt manchmal einen großen Gewinn. Das Ergebnis ist eher besser als das planlose Folgen von Markttipps.
+- Die Kardinalregel, Verluste zu kürzen und Gewinne zu sichern, indem man bei einsetzendem Rückgang verkauft, führt zum regen Handel. Die Kosten von Kauf und Verkauf werden dadurch in der Summe stark nachteilig. Geschäfte aus der Wertpapieranalyse sind gewöhnlich vom Anlagetyp und brauchen diesen Handel nicht.
 
 ## Funktionsweise
 
@@ -266,6 +279,12 @@ aktualisiert: 2026-11-29
 - Keynes wird zitiert: das professionelle Anlagespiel sei unerträglich langweilig und übergenau für jeden, dem der Spieltrieb fehle; wer ihn habe, zahle den entsprechenden Zoll.
 - Absolute Momentum ist hier ein einfacher regelbasierter Ansatz und leicht umzusetzen.
 - Die Regel verlangt nur zu prüfen, ob die Renditen gegenüber Treasury Bills im vorangegangenen Jahr gestiegen oder gefallen sind.
+- Quantitatives Trading ist von Natur aus hoch automatisiert.
+- Je stärker die Entscheidung des Systems manuell übersteuert wird, desto schlechter kann die Performance werden.
+- Der tägliche Zeitbedarf hängt vom Automatisierungsgrad ab; in einem Hedgefonds kamen Kollegen nur einmal im Monat ins Büro und überwachten die handelnden Rechner sonst aus der Ferne.
+- Bei mittlerer Automatisierung dauern vor der Eröffnung Datendownload, Nachrichten auf dem Alert-Schirm, Ordererzeugung, das Starten der Orderkörbe, das Tagesprogramm und die Aufzeichnung der Vortages-P&L etwa zwei Stunden.
+- Nahe dem Schluss braucht es etwa eine halbe Stunde, um Positionen schließen zu lassen, die Exit-Orders zu prüfen und die Programme herunterzufahren.
+- Zwischen Eröffnung und Schluss soll der Betrieb auf Autopilot laufen.
 
 ## Voraussetzungen
 
@@ -278,6 +297,9 @@ aktualisiert: 2026-11-29
 - Ein Urteilspunkt ist ein bevorstehendes Großereignis, bei dem zu entscheiden ist, ob dem Modell getraut, der Hebel gesenkt oder das Modell vorübergehend abgeschaltet wird.
 - Ein zweiter ist, ob Kelly auf das Eigenkapital des Gesamtportfolios oder auf jede Strategie einzeln angewendet wird.
 - Die Mathematik bevorzugt die erste Lösung nur bei unveränderten erwarteten Renditen und Volatilitäten; der Autor bevorzugt praktisch die zweite, damit schwache Strategien schnell auslaufen.
+- Forschung und Backtests neuer Strategien sind nötig, damit Wettbewerb die laufenden Gewinne nicht auffrisst, und lassen sich zu selbst gewählten Zeiten erledigen.
+- Mit mehr Ertrag lässt sich der Betrieb so weit automatisieren, dass Programme sich selbst starten, Daten laden, Nachrichten deuten, handeln und nach Börsenschluss enden.
+- Der Tagesbetrieb kann dann auch im Urlaub weiterlaufen, solange bei Störungen das Handy oder ein technischer Support alarmiert wird.
 
 ## Regeln und Kriterien
 
@@ -368,6 +390,9 @@ aktualisiert: 2026-11-29
 - Im Bullenmarkt der letzten drei Jahre gewann dieser Anleger jährlich 10,87 Prozent und lag damit 5,31 Prozentpunkte hinter den 16,18 Prozent des S&P 500.
 - Der durchschnittliche Rentenanleger erzielte annualisiert nur 0,71 Prozent, 5,03 Prozentpunkte weniger als die 5,74 Prozent des Barclays US Aggregate Bond Index über 20 Jahre.
 - Aktien- und Rentenanleger lagen über 1, 3, 5, 10 und 20 Jahre hinter ihren Märkten, zu einem großen Teil wegen schlechten Timings aus emotionalen Reaktionen: sie verkaufen nach anhaltenden Verlusten und sind draußen, wenn der Markt steigt.
+- Ein frühes und sehr einfaches Verfahren dieser Art stammt von Colonel Leonard P. Ayres, Cleveland Trust Company: Kurse erreichen gewöhnlich einen Boden, wenn der Anteil der betriebenen Hochöfen durch 60 Prozent fällt, und einen Hochpunkt, wenn er im Aufschwung durch 60 Prozent steigt. Der Höchststand der Anleihekurse liegt danach etwa 14 Monate und der Höchststand der Aktienkurse etwa zwei Jahre nach dem Tief der Roheisenproduktion.
+- Die A-, B- und C-Linien des Harvard Economic Service erschienen in wöchentlichen Briefen vom 3. Januar 1922 bis zum 26. Dezember 1931 und danach bis 1939 in größeren Abständen in The Review of Economic Statistics.
+- Der Independence Fund of North America, Inc. bot 1939 einen Investment Timing Service mit einer einzigen zusammengesetzten Indexlinie an.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Stationarität
@@ -43,6 +43,7 @@ aktualisiert: 2026-12-11
 - Eine Reihe heißt Unit-Root-stationär und I(0), also nicht integriert, wenn alle Nullstellen der Determinante |Φ(B)| außerhalb des Einheitskreises liegen.
 - Bilden die Risikofaktoränderungen eine stationäre Zeitreihe mit stationärer Verteilung, ist die Verteilung der Reihe gegenüber Zeitverschiebungen invariant.
 - Strenge Stationarität bedeutet, dass (Xt1, …, Xtn) für alle Zeitpunkte, alle Verschiebungen k und alle n dieselbe Verteilung hat wie die um k verschobene Auswahl; Kovarianzstationarität, auch schwache oder Stationarität zweiter Ordnung, bedeutet konstante erste und zweite Momente, also konstantes µ und eine nur vom Lag abhängende Autokovarianz.
+- Eine Zeitreihe ist stationär, wenn sie sich nie immer weiter von ihrem Anfangswert entfernt. Technisch ist sie integriert von der Ordnung null, I(0), nach Alexander 2001.
 
 ## Kernaussagen
 
@@ -291,6 +292,16 @@ aktualisiert: 2026-12-11
 - Der inhomogene Poisson-Prozess modelliert einen deterministischen Trend oder eine Saison in der Verlusthäufigkeit.
 - Ist die kumulative Intensität streng wachsend, ist der zeittransformierte Prozess N von Λ hoch −1 ein homogener Poisson-Prozess mit Intensität 1 und damit stationären Zuwächsen.
 - Das rechtfertigt die vereinfachende Annahme, ein Verlusthäufigkeitsmodell sei homogen Poisson mit Rate 1, oft nur in operationaler Zeit: die ursprüngliche Zeitskala wird so verlangsamt oder beschleunigt, dass der transformierte Prozess im Mittel einen Schaden je Zeiteinheit hat, während der ursprüngliche im Mittel Λ(1) Schäden hat.
+- Mehr Daten machen einen Backtest nur dann statistisch robuster, wenn die Finanzzeitreihe von einem stationären Prozess erzeugt wird.
+- Finanzzeitreihen gelten als notorisch nichtstationär, wegen des gewachsenen Wettbewerbs quantitativer Fonds, sich ändernder Bid-Ask-Spreads, Survivorship Bias und Regimewechseln durch Regulierung oder Makroereignisse.
+- Ist die Preisreihe eines Wertpapiers stationär, ist sie ein starker Kandidat für eine Mean-Reversion-Strategie. Die meisten Aktienkurse sind nicht stationär und folgen einem geometrischen Random Walk weg vom Ausgabekurs.
+- Long ein Titel und short ein anderer können einen stationären Marktwert haben. Dann sind die beiden Reihen kointegriert, weil eine Linearkombination I(0) ist.
+- Ist die Preisreihe einer Aktie, eines Paares oder allgemein eines Portfolios stationär und bleibt die Stationarität in der Zukunft bestehen, ist eine Mean-Reversion-Strategie garantiert profitabel. Das Fortbestehen ist keineswegs garantiert.
+- Eine erfolgreiche kurzfristige Mean-Reversion-Strategie setzt keine stationäre Preisreihe voraus. Auch eine nichtstationäre Reihe bietet viele kurzfristige Umkehrungen.
+- Stationarität ist nicht auf Aktienspreads beschränkt. Der Wechselkurs CAD/AUD ist recht stationär, weil beide Rohstoffwährungen sind.
+- Eine stationäre Preisreihe ist für einen Mean-Reversion-Trade ideal.
+- Zwei oder mehr nichtstationäre Preisreihen lassen sich zu einer stationären verbinden, wenn sie kointegrieren.
+- Stationarität und Kointegration gehören zum Standardwerkzeug der in diesem Buch behandelten Statistical Arbitrage.
 
 ## Funktionsweise
 
@@ -388,6 +399,8 @@ aktualisiert: 2026-12-11
 - Der Augmented-Dickey-Fuller-Test auf diesen Residuen mit AR(2) verwirft die Unit Root: Statistik −6,04, p-Wert 0,01.
 - Der Maximum-Likelihood-Spread wt = p1t − 0,718 p2t wird als stationär mit Mittel 1,81 angegeben.
 - Der Text setzt die endliche unbedingte Varianz von rt gleich 0,546/(1 − 1,765 + 0,775) ≈ 49,64.
+- Long 1 GLD und short 1,6766 GDX bilden eine stationäre Reihe.
+- Der Spread long 1 KO und short 1,01 PEP aus der linearen Regression ist nicht stationär. Die CADF-t-Statistik −2,14 liegt über dem 10-Prozent-Kritikwert −3,038.
 
 ## Unterschiedliche Quellenpositionen
 

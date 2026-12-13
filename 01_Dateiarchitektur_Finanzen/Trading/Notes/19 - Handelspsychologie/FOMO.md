@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # FOMO
@@ -38,6 +38,11 @@ aktualisiert: 2026-11-05
 - Dieser Moment, in dem auf die Eröffnung gewartet wird, ist der leichteste Zeitpunkt für eine solche Falle.
 - Wer Google bei 200 Dollar, erneut bei 300 und erneut bei 400 Dollar verpasst hat, sah danach Anstiege von 100, 200 und mehr Dollar innerhalb von Wochen oder Monaten.
 - Die geschilderte Reaktion ist, nach der nächsten Korrektur den Kauf nicht wieder zu verpassen, sich für einen großen Gewinn voll einzudecken, die früheren verpassten Gelegenheiten auszugleichen und sich früh zur Ruhe zu setzen.
+- Es ist leicht, von der Menge mitgerissen zu werden, wenn der Markt boomt, und schwerer, darüber nachzudenken, was die Papiere wirklich wert sind.
+- Die Versuchung zu spekulieren kehrt regelmäßig wieder, wenn die animal spirits die Märkte über Bewertungen hinaustreiben, die die Fundamentaldaten rechtfertigen würden.
+- Es ist nicht leicht, an der Seitenlinie zu bleiben, während andere damit beschäftigt sind, reich zu werden.
+- In der Generation Merkins war das vielleicht letzte Beispiel der Spekulation um der Spekulation willen der Dotcom-Boom. Umsicht und Vorsicht weichen dann der Aufregung, und Sätze, die sonst lächerlich klängen, werden merkwürdig einleuchtend.
+- Anfang 2000, nahe dem Markthoch, nannte Arthur J. Samberg von Pequot Capital Management im Barron’s Roundtable vier Favoriten: Critical Path, DoubleClick, Kana Communications und Message Media. Er gab keine Zahlen und keine Preise und hielt das Gerede von einer Blase für lächerlich.
 
 ## Funktionsweise
 

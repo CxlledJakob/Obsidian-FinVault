@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Leverage
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-11
 - Leverage misst die Verschuldung, die nötig ist, um die berichtete Performance zu erreichen.
 - Finanzrisiko ist nach Frank Martin die oft katastrophale Abwärtsseite des übermäßigen Einsatzes von geliehenem Geld, um den Kauf von Assets zu finanzieren.
 - Leverage steigert die potenzielle Rendite und die Volatilität einer Anlage und wird oft durch Kreditaufnahme umgesetzt.
+- Der Gesamt-Hebel ist das Verhältnis der Portfoliogröße zum Eigenkapital des Kontos.
 
 ## Kernaussagen
 
@@ -185,6 +186,91 @@ aktualisiert: 2026-12-11
 - Irgendwann wird der Vorteil, billigeres Fremdkapital an die Stelle teureren Eigenkapitals zu setzen, durch die steigenden Kosten beider Finanzierungen aufgezehrt.
 - Der WACC von AFS ist hoch, weil die Firma kaum gehebelt ist. Blieben die Kapitalkosten bei einer Struktur von 50 Prozent Schulden und 50 Prozent Eigenkapital unverändert, fiele er auf 6,45 Prozent.
 - Eigenkapitalrenditen sind steuerlich nicht abzugsfähig. Die sehr niedrigen Zinsen der letzten Jahre können die Kapitalkosten etwas gesenkt haben.
+- Hochskalieren heißt oft nur, eine Zahl im Programm zu ändern, und diese Zahl ist der Hebel.
+- Solange die Strategie verlässlich Gewinn macht, lässt sich so von zu Hause aus in Millionenhöhe handeln.
+- Zusätzliches Kapital stellen die Broker bereit; mit Bank oder Wagniskapitalgeber muss dafür nicht verhandelt werden.
+- Als Mitglied einer Proprietary-Trading-Firma kann der Hebel die Grenze der SEC Regulation T weit übersteigen.
+- Es kommt vor, dass eine solche Firma ein Intraday-Portfolio von 2 Millionen Dollar bei nur 50.000 Dollar Eigenkapital erlaubt, also den 40-fachen Hebel.
+- Quantitatives Trading wird für ein Konto mit weniger als 50.000 Dollar Kapital allgemein nicht empfohlen.
+- Die Grenze zwischen niedrigem und hohem Kapital liegt bei 100.000 Dollar.
+- Bei niedrigem Kapital sind Strategien zu suchen, die den maximal verfügbaren Hebel nutzen; höherer Hebel nützt nur bei einer durchgehend profitablen Strategie.
+- Futures, Währungen und Optionen bieten höheren Hebel als Aktien.
+- Intraday-Positionen erlauben unter Regulation T einen Hebel von 4, Overnight-Positionen nur einen Hebel von 2 und brauchen damit für ein gleich großes Portfolio das doppelte Kapital.
+- Ein dollarneutrales oder marktneutrales Portfolio braucht doppelt so viel Kapital oder Hebel wie ein reines Long- oder Short-Portfolio.
+- Eine höhere Sharpe Ratio erlaubt höheren Hebel und am Ende mehr Gewinn; es zählt die gehebelte Rendite, nicht die nominale Rendite der Strategie.
+- Die Begründung, eine höhere Rendite sei einer hohen Sharpe Ratio vorzuziehen, ist falsch.
+- Der optimale Hebel folgt aus Kelly. Bei unabhängigen Strategien ist fi = mi / si hoch 2, mit mi als mittlerer Überschussrendite und si als ihrer Standardabweichung.
+- Der Kelly-Hebel ist von der Zeitskala unabhängig.
+- Retail-Konten begrenzen den Gesamt-Hebel auf 2 bei Positionen über Nacht und auf 4 bei reinem Intraday-Handel. Liegt die Summe der Beträge der fi darüber, wird jedes fi mit demselben Faktor l durch diese Summe gekürzt. Gegeneinander stehende Positionen, die mit T-Bills ausgeglichen sind, können mehr Hebel erlauben.
+- Optimaler Hebel heißt auch, die Positionsgröße zu erhöhen, wenn die Strategie Gewinne erzeugt, und sie bei Verlusten zu senken.
+- Half-Kelly ist die übliche Kürzung wegen Schätzunsicherheit, nichtgaußscher Renditen und weil das enge Kelly-Rebalancing große Verkäufe erzwingt. Liegt selbst das über dem, was der schlimmste historische Einperiodenverlust erlaubt, gilt der kleinere Hebel.
+- Überhebeln entsteht aus Verzweiflung, frisches Kapital zur Verlustaufholung, und aus Gier, zu schnelles Aufstocken nach ersten Erfolgen. Die goldene Regel ist, die Portfoliogröße jederzeit zu begrenzen.
+- Das größte Verlustrisiko durch Überhebelung trägt ein bisher hervorragend laufendes Modell. Ein Modell, das nie gut lief, wird typischerweise nicht überhebelt.
+- Fällt die nachlaufende mittlere Rendite gegen null, geht der Kelly-Hebel gegen null. Das senkt den Hebel allmählich, statt das Modell nach einem großen Drawdown abrupt abzuschalten.
+- Mit der hohen Sharpe Ratio des Hochfrequenzhandels lässt sich der Hebel viel höher setzen als bei längerfristigen Strategien, und dieser Hebel hebt die Eigenkapitalrendite oft auf extreme Niveaus.
+- Hochfrequenzstrategien handeln gewöhnlich kleine Größen. Abbau des Hebels geht bei Verlusten sehr schnell, und man kann den Handel stoppen und vollständig in bar sein, wenn es wirklich rau wird.
+- Die Portfoliorendite lässt sich steigern, indem man den Hebel erhöht oder indem man das Beta durch hoch-beta Aktien erhöht.
+- Ein Niedrig-Beta-Portfolio lässt sich höher hebeln, bis sein Beta dem eines Hoch-Beta-Portfolios entspricht.
+- Sind durchschnittliche Marktkapitalisierung und Buchwert gleich, sind nach Fama-French auch die durchschnittlichen Renditen gleich. Spezifische Renditen zählen umso weniger, je mehr Aktien enthalten sind.
+- Ob man zwischen einem so gehebelten Niedrig-Beta-Portfolio und einem Hoch-Beta-Portfolio indifferent sein soll, verneint der Text.
+- Die Rendite eines Portfolios lässt sich über mehr Hebel oder über höheres Beta steigern. Ein Niedrig-Beta-Portfolio lässt sich so hebeln, dass sein Beta einem Hoch-Beta-Portfolio entspricht.
+- Bei Kelly-Hebel hängt das langfristige Wachstum vom Quadrat der Sharpe Ratio ab und nicht von der Durchschnittsrendite. Deshalb ist das risikoärmere Portfolio vorzuziehen und nicht einfach das mit derselben Durchschnittsrendite nach Beta-Angleichung.
+- Das Niedrig-Beta-Portfolio soll gehebelt werden, bis die maximale zusammengesetzte Wachstumsrate erreicht ist.
+- Ein hoch gehebeltes Niedrig-Beta-Portfolio sollte langfristig höheres zusammengesetztes Wachstum erzeugen als ein ungehebeltes Hoch-Beta-Portfolio.
+- Weil die tatsächlichen Renditen dicke Ränder haben und das Argument gaußsch ist, ist zu viel Hebel auf gewöhnlich niedrig-beta Aktien mit Vorsicht zu verwenden.
+- Der Wettbewerb senkt die Renditen der Hedgefonds-Strategien und drängt den Manager dadurch zum Überhebeln.
+- Wer fremdes Geld handelt, hat nach oben fast unbegrenztes Potenzial und nach unten nur die Entlassung. Trotz formal strenger Risikokontrollen ist er deshalb getrieben, riskantere Strategien zu handeln, solange er am Risikomanager vorbeikommt.
+- Jérôme Kerviel bei der Société Générale hat gezeigt, dass dieses Vorbeikommen keineswegs schwierig ist.
+- Die Kelly-Formel trägt das Eigenkapital nur bis zur Kapazität der vorhandenen Strategien exponentiell. Darüber braucht es mehr Strategien.
+- Hebel steigert die Rendite erfolgreicher Anlagen und vergrößert die Verluste erfolgloser.
+- Klarman steht auf der Seite derer, die Marginschulden nicht eingehen, obwohl manche value-orientierten Hedgefonds und Stiftungen Hebel zur Renditesteigerung nutzen.
+- Ein Kauf per Kasse macht das Geschäft nicht schon zur Anlage. Die spekulativsten Papiere, zum Beispiel Penny-Mining-Aktien, müssen per Kasse gekauft werden, weil niemand Geld darauf leiht. Umgekehrt wurden Liberty Bonds, zu deren Kauf das Publikum im Krieg mit geliehenem Geld gedrängt wurde, gleichwohl allgemein als Anlagen eingestuft.
+- Folgte man strenger Logik, wäre die übliche Praxis umgekehrt: die sichereren Anlagepapiere wären für den Kauf auf Marge geeigneter, und die riskanteren spekulativen Verpflichtungen würden voll bezahlt.
+- Nach der vorgeschlagenen Definition kann eine Anlage denkbar, wenn auch nicht gewöhnlich, in Aktien erfolgen, auf Marge geführt werden und mit dem Hauptinteresse an einem schnellen Gewinn gekauft werden. Verlangt wird dabei eine auf ausreichender Analyse beruhende zufriedenstellende Gewähr der Sicherheit.
+- Der Gegensatz von dauerhaftem Halten und schnellem Umschlag trifft den Charakter von Anlage und Spekulation nur ungenau. Kurzfristige Anlage ist eine feststehende Praxis. Langfristige Spekulation ist ebenso feststehend, als betrübliche Tatsache, wenn der Käufer in der Hoffnung festhält, einen Verlust aufzuholen, und in einigem Umfang auch als absichtliches Vorhaben.
+- Kreditrisiko entsteht vor allem aus dem Ausmaß des Hebels und der grundlegenden Instabilität der Firma. Ihr Zusammenwirken kann in schwierigen Zeiten die Marge aufzehren, mit der die Zinsdeckung den Schuldendienst übersteigt.
+- Eine Firma mit sehr stabilen Cashflows kann hohen Hebel und schweren Schuldendienst tragen.
+- Eine Firma mit begrenztem Hebel und bescheidenem Schuldendienst kann starke Schwankungen ihres Cashflows überstehen.
+- Hoher Hebel und unzuverlässiger Cashflow zusammen können dazu führen, dass die Schulden nicht mehr bedient werden.
+- Die größte Firma kann die schwächste sein, wenn ihre Anleiheschuld unverhältnismäßig groß ist.
+- Ein vernünftiger Betrag fundierter Schuld ist für ein prosperierendes Geschäft von Vorteil, weil die Aktionäre auf das Kapital der Anleihegläubiger einen Gewinn über die Zinslasten hinaus verdienen können. Für die Firma und den Anleger ist wünschenswert, dass die Aufnahme auf einen Betrag begrenzt bleibt, der unter allen Bedingungen sicher bedient werden kann. Zwischen der starken Firma, die Anleihen begibt, und dem Publikum, das sie kauft, besteht dann kein grundsätzlicher Interessenkonflikt.
+- Zwei verbreitete Vorstellungen sind nach Graham und Dodd unrichtig. Die eine sagt, Anleiheemissionen seien ein Element der Schwäche, sodass der Abbau fundierter Schuld immer wünschenswert sei. Die andere sagt, wenn Firmen sich nicht über Aktien finanzieren können, sei es richtig, das Geld über Anleihen aufzunehmen. Beides würde bedeuten, dass nur schwache Firmen Anleihen verkaufen sollten und Anleger sie deshalb nicht kaufen sollten. Eine tragfähige Grundlage für irgendeine Anleihefinanzierung gäbe es dann nicht.
+- Wo Unwillen oder Zwang in die Schaffung einer Anleihe eingeht, ist diese schon deshalb von zweitrangiger Qualität, und es ist unklug, sie auf reiner Anlagebasis zu kaufen.
+- Zwischen 1926 und 1929 nahmen stark verankerte Industrieunternehmen Geld durch den Verkauf von Stammaktien auf, während schwächere oder schwach kapitalisierte Unternehmungen zu privilegierten Senior-Titeln griffen.
+- Spekulanten suchen große Gewinne auf einem kleinen Bareinsatz. Das ist ein unterscheidendes Merkmal von Aktienoptions-Warrants.
+- Die Independent-Oil-and-Gas-Anleihen bedeuteten einen Einsatz von 33,60 Dollar je Stammaktie und damit Eigentum entweder an einem festen Anspruch oder an einer Aktie. Die White-Sewing-Machine-Warrants bedeuteten nur 10 Dollar je Stammaktie und nur das Recht, eine Aktie über dem Marktpreis zu kaufen.
+- Viele Marktteilnehmer setzen Schulden ein, um die Rendite hochzutreiben.
+- Ein schneller, gehebelter Ansatz scheitert über ein Leben hinweg wahrscheinlich irgendwann spektakulär. Das ist unannehmbar, wo eigenes Geld neben Kundengeld investiert wird.
+- Hoher Hebel kann übergroße Renditen bringen und ist eine Form der Spekulation, ähnlich dem Kauf zu einem sehr hohen Kurs-Gewinn-Verhältnis.
+- Schulden in der Kapitalstruktur steigern die Rendite, aber es gibt Grenzen.
+- Anlagegruppen setzen Hebel ein, um die Eigenkapitalrendite beim Privatisieren von Gesellschaften zu steigern, zuerst in den 1980er Jahren verbreitet und heute dramatischer.
+- Solche gehebelten, optionsähnlichen Eigenkapitalgeber gewinnen bei Kopf und lassen bei Zahl die anderen verlieren. Das trifft die persönlich haftenden Gesellschafter der Private-Equity-Firmen.
+- Die erwarteten Renditen der Limited Partner, die große Summen in die Megafonds geben, hängen fast nur am maximalen Hebel. Viele Buy-outs vertragen nur klaren Himmel. Ein allgemeiner Zinsanstieg oder ein Abschwung kann ihr Eigenkapital leicht auslöschen.
+- In Strukturen, die zu 90 Prozent aus Schulden bestanden, wurden covenant-light- und Pay-in-kind-Kredite aufgenommen.
+- Bei gleicher Ertragskraft von 1.000.000 Dollar verändert die Kapitalstruktur den Gewinn je Aktie und seine Empfindlichkeit. Company A ohne Schulden verdient 10 Dollar. Company B mit 6.000.000 Dollar 4-Prozent-Anleihen verdient 7,60 Dollar und reagiert auf eine Gewinnänderung von 25 Prozent mit etwa 33 Prozent. Company C mit 12.000.000 Dollar 4-Prozent-Anleihen verdient 5,20 Dollar, und 25 Prozent mehr Unternehmensgewinn, auf 1.250.000 Dollar, erhöhen den Gewinn je Aktie um etwa 50 Prozent, von 5,20 auf 7,70 Dollar.
+- Die größere Empfindlichkeit der verschuldeten Aktie gegen einen Gewinnrückgang wird durch die größere Empfindlichkeit gegen einen Gewinnanstieg aufgewogen. Wer höhere Gewinne erwartet, kann den Titel wählen, der von einer gegebenen Verbesserung mehr hat. Company B kann deshalb allein wegen der Verteilung zwischen Anleihen und Aktien 3.000.000 Dollar oder 25 Prozent mehr wert sein als Company A.
+- Eine spekulative Kapitalstruktur wirft alle Titel der Gesellschaft aus dem Bereich der Anlage, kann der Stammaktie aber einen bestimmten spekulativen Vorteil geben. In guten Zeiten werden solche Unternehmen in der Summe relativ hoch bewertet, in der Depression stärker unterbewertet. Auf entleerter Basis können sie viel weiter steigen, als sie fallen können.
+- Der Stammaktionär einer spekulativ kapitalisierten Gesellschaft arbeitet mit wenig eigenem und mit viel Geld der vorrangigen Titelinhaber. Zwischen ihm und ihnen gilt: Kopf gewinne ich, Zahl verlieren Sie. Seine Stellung mit relativ kleinem Einsatz ist eine extreme Form des Trading on the Equity, ein billiger Call auf die künftigen Gewinne.
+- In schlechten Zeiten schlägt die spekulative Struktur auch auf den Kurs der Stammaktie zurück, nicht nur auf die Vorrangtitel. Der Stammaktionär zieht dann gegenwärtig keinen Vorteil auf Kosten des Anleihegläubigers. Das schmälert den spekulativen Vorteil.
+- Bevorzugt werden beim Kauf spekulativ kapitalisierter Stammaktien Gesellschaften, deren vorrangiges Kapital großteils aus Vorzugsaktien und nicht aus Anleihen besteht. Das mindert die Gefahr, dass der nachrangige Anspruch in schlechten Zeiten durch einen Ausfall ausgelöscht wird, und erlaubt dem Inhaber, die Stellung bis zur Rückkehr der Prosperität zu halten. Gerade deshalb ist der Vorzugsvertrag für den Vorzugsaktionär selbst nachteilig.
+- Spekulativ kapitalisierte Unternehmen sind durch einen verhältnismäßig großen Bestand vorrangiger Papiere und eine vergleichsweise kleine Stammausgabe gekennzeichnet. Der Stamm notiert meist niedrig je Aktie, muss es aber nicht, wenn die Stückzahl klein ist.
+- Vorzugsaktien statt Anleihen beseitigen oder mindern die Gefahr, dass der nachrangige Stamm in schlechten Zeiten durch Ausfall ausgelöscht wird, und erlauben dem knapp kapitalisierten Stammaktionär, die Position bis zur Rückkehr der Prosperität zu halten. Gerade deshalb ist der Vorzugsvertrag für den Vorzugsaktionär selbst nachteilig.
+- Auch ohne vorrangige Papiere entstehen gleichwertige Möglichkeiten, wo der Marktwert der gesamten Stammausgabe im Verhältnis zur Größe des Geschäfts klein ist.
+- Ungewöhnlich hohe Betriebs- oder Produktionskosten haben genau dieselbe Wirkung wie überhöhte vorrangige Zinslasten: sie drücken den für den Stamm verfügbaren Anteil am Rohertrag.
+- Steigt der Preis des Produkts, legen die Aktien der Hochkostenproduzenten prozentual gewöhnlich stärker zu als die der Niedrigkostenproduzenten. Dieselbe Hebelwirkung hat der Kauf spekulativ kapitalisierter Stammaktien, wenn eine deutliche Verbesserung von Umsatz und Gewinn sicher erwartet wird.
+- Niedrigpreisige Stammaktien scheinen einen rechnerischen Vorteil zu haben, weil sie viel stärker steigen als fallen können. Ein Papier steigt leichter von 10 auf 40 als von 100 auf 400. Das liegt teils an der Vorliebe des spekulativen Publikums für die Spanne von 10 bis 40, teils daran, dass der niedrige Preis einen Anspruch, eine Art Call, auf ein verhältnismäßig großes Unternehmen zu kleinem Einsatz gibt.
+- Sobald ein wesentlicher Gewinn aufgelaufen ist, steckt der Inhaber in einem Dilemma: weiteren Gewinn kann er nur halten, indem er das schon entstandene Risiko wieder eingeht. Mit steigendem Kurs wird aus der knapp kapitalisierten Stammposition eine immer substanziellere Position, analog zur Wandelanleihe, die ihren besonderen Vorteil verliert, sobald der Kurs sie klar aus der reinen Anlageklasse trägt.
+- Warrants und Optionen enthalten Hebel. Graham und Dodd stellen das fest. Ihre Analyse geht aber nicht weit genug und liefert keinen Rahmen, die Warrants richtig zu bewerten.
+- Unterbewertet der Markt die Derivate auf ein bereits fehlbewertetes Papier, entsteht eine doppelte Hebelwirkung aus zwei Fehlbewertungen, der des Basiswerts und der des Derivats. Das kommt nicht oft vor und kann außerordentlich profitabel sein.
+- Heutige Sicherheitsanalysten sind im Nachteil ohne ein gutes Verständnis der Optionspreismodelle und ihrer Grenzen. Derivate sind allgegenwärtig, und viele Gesellschaften und Anlagevehikel nutzen sie sowohl umsichtig als auch rücksichtslos.
+- Die akademische Arbeit, auf der die Derivatepreise beruhen, unterstellt überwiegend effiziente Märkte. Graham und Dodd hielten die Bewertungsprozesse des Marktes häufig für unlogisch und irrig, psychologisch statt mechanisch.
+- Pyramiding schafft eine spekulative Kapitalstruktur mittels einer Holding oder einer Kette von Holdings. Die Organisatoren kontrollieren damit ein großes Geschäft mit wenig oder keinem eigenen Kapital und sichern sich den Hauptteil der Überschussgewinne und des gestiegenen Going-Concern-Werts. Das Mittel wird am häufigsten benutzt, um spekulative Gewinne zu versilbern und die Kontrolle zu behalten.
+- Diese Konstruktion erzeugt und verkauft große Mengen unsolider vorrangiger Papiere. Die Stammaktien der Holdings zeigen in guten Jahren trügerisch schnelle Zunahmen der Ertragskraft.
+- Eine spekulative Kapitalstruktur lässt sich ohne Holding herstellen. Die Rekapitalisierung der Maytag Company ergab, was sonst Gründung einer Holding und Verkauf ihrer vorrangigen Papiere leisten. Bei Continental Baking beruhte die spekulative Struktur ganz auf großen Vorzugsemissionen der Mutter und hätte auch bestanden, wenn alle Werke direkt erworben worden wären. 1938 übernahm die Gesellschaft die Aktiva ihrer wichtigsten Töchter, beseitigte die Holdingform weitgehend und behielt die spekulative Struktur.
+- Der Public Utility Holding Company Act von 1935 enthält das sogenannte Todesurteil für viele bestehende Systeme und verlangt, dass sie ihre Kapitalstrukturen letztlich vereinfachen und Töchter in nicht zusammenhängenden Gebieten abstoßen.
+- Das Ausnutzen der wiederkehrenden Übertreibungen des Gesamtmarkts ist vom gewöhnlichen spekulativen Standpunkt, also mit Käufen auf Margin und mit Leerverkäufen, undurchführbar.
+- Der Marginhändler ist notwendig auf unmittelbare Ergebnisse angewiesen. Er schwimmt mit der Flut, hofft, den genauen Augenblick der Wende zu treffen, und den Schlag im Augenblick davor umzukehren. Darin hat er selten Erfolg. Seine typische Erfahrung ist vorübergehender Erfolg, der in völligem Desaster endet.
+- Der Volleigentümer kann es sich leisten, zu früh zu kaufen und zu früh zu verkaufen. Er muss sogar erwarten, beides zu tun und den Markt nach dem Kauf weiter fallen und nach dem Verkauf weiter steigen zu sehen.
 
 ## Funktionsweise
 
@@ -206,11 +292,17 @@ aktualisiert: 2026-12-11
 - Kauf- und Verkaufstransferkosten bi und si werden der Bequemlichkeit halber proportional angenommen. Für Cash gilt b0 gleich s0 gleich 0.
 - Einperiodenplanung ist über viele Perioden kurzsichtig, sofern die Nutzenfunktion keine Log- oder Potenzfunktion ist. Sind die Anleger risikoavers und die Märkte vollkommen, ist Einperiodenplanung mit der langfristigen Optimierung vereinbar.
 - Mehrperiodenmodelle nutzen dynamische Programmierung, optimieren zuerst die letzte Periode und arbeiten rückwärts. Praktische Anwendungen scheiterten außer bei sehr kleinen Portfolios über wenige Perioden.
+- Umsichtiger Hebel gehört mit Aktienrückkäufen und bewertungsbasierten Übernahmen zu den Hebeln, mit denen Manager die Aktionärsrendite beeinflussen können.
+- Seit 1985 wendet das Analystenteam von Marks eine von Sheldon Stone entwickelte Bonitätsanalyse mit acht Faktoren an: Branche, Stellung der Firma, Management, Zinsdeckung, Kapitalstruktur, alternative Liquiditätsquellen, Liquidationswert und Covenants. Die meisten Elemente entsprechen Überlegungen von Graham und Dodd.
 
 ## Voraussetzungen
 
 - Die Kapitalmarkttheorie nimmt an, dass Anleger beliebig viel zum reinen Zins aufnehmen und anlegen können. Der risikolose Satz wird oft durch die Rendite kurzfristiger US-Schatzwechsel angenähert.
 - Der Lending-Fall bedeutet, dass ein Teil der Mittel zum reinen oder risikolosen Zins verliehen und der Rest in Portfolio 1 investiert wird.
+- Bei niedrigem Handelskapital liefert der Online-Broker wahrscheinlich keine Echtzeitkurse für sehr viele Aktien, und die Mehrkosten eines Drittanbieters sind dann schwer zu rechtfertigen.
+- Hochfrequente historische Aktiendaten kosten mehr als tägliche Daten, sodass eine Hochfrequenz-Aktienstrategie bei kleinen Ausgaben oft nicht machbar ist.
+- Mitglied einer Proprietary-Firma, genannt werden Bright Trading, ECHOtrade und Genesis Securities, wird, wer die NASD-Series-7-Prüfung besteht und als registrierter Vertreter einer Brokerage gilt, eigenes Kapital einzahlt und die weiteren NASD-Auflagen erfüllt.
+- Die Wahl zwischen Retail und Proprietary hängt vom Kapitalbedarf, vom Stil der Strategie und vom Können ab.
 
 ## Anwendung im Trading
 
@@ -225,6 +317,10 @@ aktualisiert: 2026-12-11
 - GEM wird für aggressive Anleger um 30 Prozent gehebelt. Die Aufnahme erfolgt zum Federal-Funds-Satz plus 25 Basispunkte, gezeigt für 1974 bis 2013.
 - Für risikoscheuere Anleger wird GEM mit einer dauerhaften Gewichtung von 30 Prozent in Aggregate Bonds kombiniert, ebenfalls 1974 bis 2013.
 - Risk Parity passt die Allokationen auf dieselbe Volatilität an und wird oft mit Hebel eingesetzt, um niedrigere erwartete Renditen aus großen Festzinsquoten auszugleichen.
+- Eine risikoarme marktneutrale Strategie, die für gute Renditen mehr Hebel braucht, als Regulation T erlaubt, passt eher zum Proprietary-Konto. Hochfrequenter Futures-Handel, der wenig Kapital braucht, passt eher zum Retail-Konto, weil Kosten und Aufwand niedriger sind.
+- Ein sehr erfahrener Händler mit starkem Risikomanagement und emotionaler Stabilität braucht die Führung der Firma weniger. Weniger erfahrene Händler können von den auferlegten Schranken profitieren.
+- Retail-Broker geben volle Freiheit und besseren Kapitalschutz bei kleinerem Hebel. Proprietary-Firmen geben weniger Freiheit und weniger Kapitalschutz, aber viel höheren Hebel.
+- Einen Retail-Broker zu finden dauerte beim Autor weniger als einen Monat, ohne späteren Wechsel. Das Proprietary-Konto dauerte mehrere Monate wegen Verträgen und der Series-7-Prüfung.
 
 ## Regeln und Kriterien
 
@@ -236,6 +332,17 @@ aktualisiert: 2026-12-11
 - Der Schuldenanteil an Nettoinvestitionen und Working-Capital-Änderungen muss in Buchwerten fest sein. In Marktwerten darf er schwanken.
 - Für die Prognose des künftigen Free Cashflow to Equity dient die Ziel- oder optimale Schuldenquote. Für vergangene Jahre kann der Durchschnitt über die Periode stehen.
 - Liegt die Dividende deutlich über dem Free Cashflow to Equity, finanziert die Firma die Lücke aus vorhandener Kasse oder durch Ausgabe neuer Aktien oder Anleihen.
+- Tabelle 2.2: niedriges Kapital spricht für eine Proprietary-Trading-Firma, für Futures, Währungen und Optionen, für nur Intraday und für nur direktionale Trades.
+- Hohes Kapital erlaubt ein Retail-Brokerkonto, auch Aktien, Intra- und Overnight-Positionen sowie direktionale oder marktneutrale Portfolios.
+- Ein Konto bei einer Proprietary-Trading-Firma hebt bei niedrigem Kapital viele dieser Handelsgrenzen auf, nicht aber die Ausgaben für Infrastruktur.
+- Retail-Konto und Proprietary-Konto können gleichzeitig bestehen; ein Grund ist der Vergleich von Ausführungsgeschwindigkeit und Zugang zu Liquidität.
+- Maximales langfristiges Wachstum erreicht die Strategie mit maximaler Sharpe Ratio, sofern ausreichend hoher Hebel zugänglich ist.
+- Im Retail-Konto begrenzt die Regulation T der SEC den Hebel auf ungefähr das Zweifache des Eigenkapitals, wenn Positionen über Nacht gehalten werden.
+- Nach der Übersicht gilt im Retail allgemein zweifacher Hebel für Overnight-Positionen und vierfacher Hebel für Intraday-Positionen.
+- Bei einer Proprietary-Trading-Firma setzt die Firma die Buying Power nach Ermessen. Sie kann für Intraday- oder gehedgte Positionen das 20-Fache oder mehr betragen.
+- Das Startkapital ist im Retail-Konto erheblich und bei der Proprietary-Firma klein. Je nach eingebrachtem Kapital behält man dort den ganzen Gewinn oder nur einen Prozentsatz. Der Verlust ist auf die Einlage begrenzt.
+- Unter angeblich normalen Marktbedingungen, also weder offensichtlich aufgebläht noch entleert, sollte ein Spekulant auf lange Sicht aus solchen Engagements eher erheblich Gewinn ziehen können, wenn er streut und Gesellschaften mit befriedigenden Aussichten mit leidlich gutem Urteil auswählt.
+- Die große Abschreibung bei Staley wirkt als Gegenstück einer schweren festen Belastung und verstärkt damit die Hebelwirkung auf den Gewinn je Stammaktie.
 
 ## Risiken und Grenzen
 
@@ -277,6 +384,32 @@ aktualisiert: 2026-12-11
 - Viele Institute dürfen nicht leerverkaufen, Privatpersonen sind dabei beschränkt. Beide sind beim Kredit gegen das Portfolio stark eingeschränkt. Manche Institute dürfen nur begrenzte oder gar keine Schulden haben, Privatpersonen unterliegen den Margin-Vorschriften der Federal Reserve.
 - Deshalb lässt sich nicht einmal vorgeben, die Anlageentscheidung sei von der Finanzierungsentscheidung unabhängig.
 - Solange einige Teilnehmer Kredit aufnehmen und andere vergeben können und jedes Wertpapier von mindestens einigen gehalten werden kann, argumentieren Effizienzvertreter mit einem stabilen gewichteten Durchschnitt. Das scheitert, soweit Änderungen der Vermögensverteilung die Gewichte verschieben oder Erwartungen nicht proportional zu neuer Information revidiert werden.
+- Quantitatives Trading ist kein Weg zu schnellem Reichtum: realistisch sind stetig steigende Gewinne, höchstwahrscheinlich aber nicht 200 Prozent im Jahr.
+- Überhebeln auf der Jagd nach Reichtum über Nacht ist gefährlich.
+- Manche Futures sind trotz hohen Hebels für ein kleines Konto zu groß.
+- Der Platin-Future an der NYMEX hat nur 8.100 Dollar Margin bei einem Nominalwert von derzeit etwa 100.000 Dollar; eine nicht seltene Tagesbewegung von 6 Prozent bedeutet 6.000 Dollar P&L aus diesem einen Kontrakt.
+- Der E-mini S&P 500, ES, an der CME, die bald mit der NYMEX fusionieren sollte, hat einen Nominalwert von etwa 67.500 Dollar; eine Tagesbewegung von 6 Prozent oder mehr kam in 15 Jahren nur zweimal vor. Die Margin beträgt 4.500 Dollar, 55 Prozent der Platin-Margin.
+- Der höhere Hebel der Proprietary-Firma kommt mit deren Regeln zusätzlich zu SEC und NASD. Beispiele sind das Verbot, Penny-Stocks zu handeln, und das Verbot, Short-Positionen über Nacht zu halten. Das sind Risikogrenzen zum Schutz des Händlers.
+- In guten Zeiten wirken diese Grenzen als Fessel der Flexibilität und der Profitabilität. Nach dem fast unvermeidlichen großen Drawdown wird die fehlende Bremse oft bereut.
+- Das Risikomanagement im Retail-Konto ist überwiegend selbst gesetzt. Bei der Proprietary-Firma ist es umfassender und wird von den Managern vorgegeben.
+- Retail-Kommissionen sind niedrig, vielleicht unter 0,5 Cent je Aktie, mit geringen monatlichen Datengebühren. Proprietary-Firmen haben höhere Kommissionen und deutliche monatliche Gebühren.
+- Training gibt es im Retail-Konto nicht. Die Proprietary-Firma bietet es manchmal gegen Gebühr.
+- Das Schlimmste, was erfolgreichen Hochfrequenzstrategien bei wachsender Verbreitung droht, ist ein langsames Sterben durch allmählich sinkende Renditen. Plötzliche drastische Verluste sind unwahrscheinlich, ebenso ansteckende Verluste über mehrere Konten.
+- Wer beim Benzin weniger Risiko will, kann den Mini-Future QU an der NYMEX handeln, halbe Größe von RB, allerdings illiquide.
+- Erdgas-Futures sind notorisch volatil. Amaranth Advisors verlor 6 Milliarden Dollar, die Bank of Montreal 450 Millionen. Der Text rät deshalb zu geringerem Kapitaleinsatz über den Mini QG mit der halben Größe des vollen NG.
+- Bei Leveraged Buyouts werden Geschäfte zu hohen Preisen überwiegend mit Schulden und einer dünnen Eigenkapitalschicht gekauft; Graham und Dodd fänden dort keine Sicherheitsmarge.
+- Die einzige Value-Begründung für solche Buyouts oder für Venture Capital wäre, sie als fehlbewertete Call-Optionen zu sehen; selbst dann ist unklar, ob das guter Wert ist.
+- Eingebetteter Hebel gehört mit Illiquidität, fehlender Transparenz, Größe und hohen Gebühren zu den Warnzeichen mancher Hedgefonds.
+- Non-Recourse- oder Marginschulden heben das Risiko auf ein unannehmbares Niveau, weil sie die Durchhaltekraft gefährden.
+- Viele Hedgefonds setzen erheblichen Hebel ein, um die Rendite weiter zu steigern; das geht nach hinten los, wenn die Analyse fehlerhaft oder das Urteil falsch ist.
+- Beim Hypothekengarantiegeschäft stieg der Nennbetrag der garantierten Hypotheken auf ein so hohes Vielfaches des Kapitals der Garantiegeber, dass die Garantie bei allgemeinem Wertverfall nur noch den dürftigsten Schutz bot.
+- Die Eisenbahnen finanzierten den Großteil ihres Bedarfs über Anleihen und brachten die fundierte Schuld gegenüber dem Aktienkapital aus dem Gleichgewicht. Schlechte Gewinne machten Aktienverkäufe unpraktikabel. Dieselben Gewinne machten dann auch den Kauf der Anleihen unratsam. Die Anleger handelten unklug, als sie Bahnen Geld liehen, die selbst die Notwendigkeit beklagten, es borgen zu müssen.
+- Viele starke Unternehmen tilgten Schulden durch zusätzliche Aktien, während Anleger schwache Schuldner finanzierten. Der Ersatz niedrig verzinsten Fremdkapitals durch Aktienkapital gibt den Vorteil auf, den dieses Fremdkapital dem Aktionär bringt. Der Schuldenabbau vereinfacht die Aufgaben der Leitung, aber irgendwo muss auch die Rendite der Aktionäre zählen. Sonst würden Firmen ständig Geld bei ihren Eignern aufnehmen und nie einen Teil als Dividende zurückzahlen.
+- Die Manie des Schuldenabbaus 1927 bis 1929 hat die Bankenlage gestört. Sie beseitigte die meisten guten kommerziellen Kreditnehmer und ersetzte sie durch zweitklassige Geschäftsrisiken und durch Kredite auf Aktienkollateral, die reich an Möglichkeiten des Schadens waren.
+- Die meisten Käufer niedrigpreisiger Aktien verlieren Geld. Das Publikum kauft, was ihm verkauft wird, und der Vertrieb nützt dem Verkäufer. Der Großteil dieser Käufe ist der falschen Art: die Firma ist finanziell in schlechter Verfassung, oder der niedrige Kurs ist nur scheinbar und die Ausgabe ist im Verhältnis zur Unternehmensgröße ein voller oder überhöhter Einsatz. Letzteres gilt vorwiegend für Neuemissionen im niedrigpreisigen Bereich.
+- Aktien von Firmen vor der Zwangsverwaltung sind oft lebhafter als solche, die nur wegen schwacher laufender Gewinne niedrig notieren. Insider wollen verkaufen, bevor die Zwangsverwaltung sie auslöscht. Wo ein niedrigpreisiges Papier die Bedingungen spekulativer Attraktivität erfüllt, fehlt meist der Verkaufsdruck und der Aufwand, Käufe zu erzeugen. Das Papier bleibt untätig, und das Publikum übersieht es.
+- Ein ursprüngliches Pyramiding-Element bei United States Steel verschwand in späteren Jahren. Die Finanzstruktur der American Telephone and Telegraph, die überwiegend eine Holding ist, war nie ernsthaft zu kritisieren. Ein Holdingausweis ist nach seinen eigenen Eigenschaften zu beurteilen. American Light and Traction wurde für legitime Zwecke gegründet. Ihr Kontrollerwerb durch United Light and Railways ist als Pyramiding anzusehen.
+- Es liegt im Wesen des Spekulanten, zu kaufen, weil er steigende Kurse erwartet, und nicht, weil die Aktien billig sind, und umgekehrt beim Verkauf. Dieser grundsätzliche Gegensatz der Sicht zum Wertpapieranalysten behindert eine dauerhaft zufriedenstellende Verbindung stark.
 
 ## Beispiele
 
@@ -313,6 +446,36 @@ aktualisiert: 2026-12-11
 - Ein sehr risikoaverser Anleger wie Mr. A wählt Portfolio M aus Portfolio O plus risikolosen Anlagen. Ein weniger risikoaverser Anleger wie Mr. B wählt Portfolio N, das Portfolio O hebelt.
 - AFS finanziert die Übernahme von 1 Milliarde Dollar mit 700 Millionen Dollar zehnjährigen Notes zu 6 Prozent Rendite, begeben zu pari, ohne Abschlag und ohne Kündigungsrecht, und mit 300 Millionen der 951 Millionen Dollar Kasse. Die jährlichen Zinsen sind 0,06 mal 700 Millionen = 42 Millionen Dollar, gezahlt in halbjährlichen Coupons.
 - Selbst bei einem Cashflow von 88 Millionen Dollar ohne Synergien wäre der Barwert beim gesunkenen WACC von 6,45 Prozent 88/0,0645 = 1.364 Millionen Dollar.
+- Für SPY ist der Kelly-Hebel 2,528. Aus 100.000 Dollar Cash werden 252.800 Dollar SPY gekauft. Nach 10 Prozent Verlust am nächsten Tag, Portfolio 227.520 Dollar und Eigenkapital 74.720 Dollar, ist die Position sofort auf 188.892 Dollar zu kürzen.
+- Bei höchstens 20 Prozent erträglichem Tages-Drawdown und dem historischen S&P-500-Tagesverlust von etwa 20,47 Prozent am 19. Oktober 1987 liegt der Höchsthebel bei etwa 1, Half-Kelly bei 1,26.
+- Amaranth Advisors verlor 2006 auf einem einzigen Natural-Gas-Kalenderspread eines einzelnen Händlers 6 Milliarden Dollar und löschte damit das Eigenkapital des Fonds. Long-Term Capital Management scheiterte 2000 ebenfalls am Überhebeln.
+- Qian empfiehlt statt einer 60-zu-40-Aufteilung auf Aktien und Anleihen eine Aufteilung von 23 zu 77 und einen Hebel von 1,8 auf das gesamte Portfolio, bei demselben Risiko und höherer Sharpe Ratio.
+- Die Affäre Société Générale kostete die Bank 7,1 Milliarden Dollar und hat möglicherweise indirekt zu einer Notzinssenkung der Fed in den Vereinigten Staaten geführt.
+- Graham-Newman ging mit 2,5 Millionen Dollar Kapital in den Bruch von 1929 und hielt neben etwa 2,5 Millionen Dollar gehedgten Positionen etwa 4,5 Millionen Dollar offene Longs.
+- Graham erkannte später den Hebel als den taktischen Fehler, verschärft durch die Überzeugung, die Aktien seien billig genug, jeden denkbaren Schlag auszuhalten.
+- Der kumulierte Verlust betrug 70 Prozent: minus 20 Prozent im Schlussquartal 1929, minus 50 Prozent 1930, minus 16 Prozent 1931 und minus 3 Prozent 1932.
+- LTCM war hoch gehebelt, riskierte weit mehr, als es verlieren konnte, und wurde ausgelöscht, obwohl jeder einzelne Trade rechnerisch günstige Chancen hatte und zwei Nobelpreisträger im Haus waren.
+- WaMus Subprime-Bestand von 20 Milliarden Dollar entsprach 80 Prozent des Eigenkapitals und hatte sich in vier Jahren verdoppelt; viele Kredite lagen über 80 Prozent des Hauswerts.
+- Die alternative Energietochter von Xcel war mit Schulden überladen und auf die Insolvenz zu; die Mutter haftete für diese Schulden nicht, ihre Anleihen notierten trotzdem bei 56 Cent je Dollar.
+- Nach dem Wegfall der Zinsobergrenzen zahlten Sparkassen auf kurzfristige Einlagen höhere Zinsen, als sie auf langfristige Kredite erhielten.
+- Nach der Kündigung der General Electric Special fiel der Kurs auf 11. Wer am 15. Januar 1935 zu 11 netto ohne Provision kaufte, konnte 10 Dollar je Aktie zu nicht mehr als 2 Prozent im Jahr leihen. 1.000 Aktien kosteten 11.000 Dollar. Die Rückzahlung am 15. April 1935 zu 11 plus Dividende brachte 11.150 Dollar. Nach Abzug von 50 Dollar Zins für drei Monate auf 10.000 Dollar blieb ein Gewinn von 100 Dollar auf 1.000 Dollar eingesetztes Kapital in drei Monaten, entsprechend 40 Prozent im Jahr. Die Sicherheit folgte allein daraus, dass die Rückzahlung im April 1935 feststand.
+- Rand Kardex 5,5s trugen Warrants auf 22,5 Class-A-Aktien anfangs zu 40, bei einem Kurs von 42. Das spekulative Interesse betrug 945 Dollar je 1.000-Dollar-Anleihe. Reliable Stores 6s von 1927 trugen Warrants auf nur 5 Stammaktien anfangs zu 10, Kurs 12, also nur 60 Dollar je 1.000-Dollar-Anleihe.
+- Jede 1.000-Dollar-Note von Intercontinental Rubber Products 7s war in 100 Aktien wandelbar und berechtigte zusätzlich zum Kauf von 400 weiteren Aktien zu 10. Bei einem Aktienkurs von 10 im Jahr 1925 betrug das spekulative Interesse 5.000 Dollar je Note. Notierten die Notes etwa bei 120, entsprach das 417 Prozent der Anleiheanlage, siebzigmal so viel wie bei Reliable Stores.
+- Steigt die Aktie 25, 50 oder 100 Prozent über den Basispreis, nimmt der Wert der Anleihe bei Reliable Stores um 12,50, 25 beziehungsweise 50 Dollar zu, bei Rand Kardex um 225, 450 beziehungsweise 900 Dollar und bei Intercontinental Rubber um 1.250, 2.500 beziehungsweise 5.000 Dollar.
+- Wer 1921 eine Aktie American Water Works zum Hoch von 6,5 kaufte und die Aktienzuteilungen behielt, besaß etwa 12,5 Aktien, als die Stammaktie 1929 ein Hoch von 199 erreichte. Aus 6,50 Dollar wurden etwa 2.500 Dollar. Der Marktwert der Stammaktien stieg etwa auf das 400-Fache, der Rohertrag nur auf das 2,6-Fache, ein Plus von etwa 160 Prozent. Der Saldo je alte Stammaktie wuchs auf das 14-Fache, weil fast alle zusätzlichen Mittel durch Vorrangtitel aufgenommen wurden.
+- Bei A. E. Staley vergrößert der kleine Stammbestand gegenüber den Vorrangtiteln die Schwankungen des Gewinns je Aktie enorm. Die große Abschreibung wirkt zudem wie eine schwere feste Last. Ein Rückgang des Ergebnisses vor Abschreibung von 3.266.000 auf 1.540.000 Dollar, etwas mehr als 50 Prozent, senkte den Gewinn je Aktie von 84 auf 3,74 Dollar. American Maize Products schwankte im Ergebnis ebenso stark, doch die kleinen Vorlasten machten die Schwankung je Aktie weit weniger spektakulär.
+- Staley-Stamm stand Anfang 1927 bei etwa 75 und ein Jahr später nahe 300. Von einem Tief von 33 im Jahr 1932 stieg sie bis 1939 auf das Äquivalent von 320. Mohawk Rubber stand 1927 bei 15, einer Bewertung von nur 300.000 Dollar hinter 1.960.000 Dollar Vorzugsaktien, verlor 1926 610.000 Dollar auf 6.400.000 Dollar Umsatz und verdiente 1927 630.000 Dollar auf 5.700.000 Dollar Umsatz, über 23 Dollar je Aktie. Der Kurs stieg 1928 auf 251 und fiel nach einem Verlust von 669.000 Dollar 1930 im nächsten Jahr auf das Äquivalent von nur 4.
+- Ein verständiger Käufer von Mohawk bei 15 hätte nicht erwarten können, über 100 hinaus zu halten, auch wenn die Notierung 250 erreichte. Bei 100 oder davor hatte die Aktie den besonderen Charakter eines spekulativ kapitalisierten nachrangigen Titels verloren. Sobald ein erheblicher Gewinn erscheint, kann weiterer Gewinn nur gehalten werden, indem der schon aufgelaufene aufs Spiel gesetzt wird.
+- Im Kupferbeispiel haben Firma B mit 7 Cent Produktionskosten plus 2 Cent Zins je Pfund und Firma C mit 9 Cent Produktionskosten dieselben 9 Cent Gesamtkosten. Firma A hat 7 Cent Gesamtkosten. Ein Preisanstieg von 10 auf 13 Cent erhöht den Wert von A um 100 Prozent, von 30 auf 60 Dollar, und den Wert von B und C um 300 Prozent, von 15 auf 60 Dollar.
+- Der Markt, der Firma B von 15 auf 60 hebt, weil Kupfer von 10 auf 13 Cent steigt, handelt in sich äußerst unlogisch: gewöhnlich spricht nichts dafür, dass der höhere Metallpreis dauerhaft ist. Weil der Markt sich faktisch so verhält, muss der Spekulant dieses Verhalten in seiner Rechnung anerkennen.
+- Mohawk Rubber: ein verständiger Käufer zu 15 konnte nicht erwarten, über 100 hinaus zu halten, obwohl die Notierung 250 erreichte. Bei 100 oder davor hatte die Aktie die besonderen Eigenschaften einer spekulativ kapitalisierten nachrangigen Ausgabe verloren.
+- Staley: selbst bei 50 Dollar je Stammaktie 1933 blieben Anleihen und Vorzüge zum Nennwert über 90 Prozent der Summe, die Struktur also spekulativ. Mandel Brothers hatte keine vorrangigen Papiere, aber Mieten, die anteilig viel höher waren als bei Gimbel und vorrangigen Papieren zu einem guten Teil entsprachen.
+- Credit Default Swaps auf Subprime-Anleihen stiegen beim Zusammenbruch 2007 auf mehr als das 50- oder 60-Fache des riskierten Betrags.
+- Eine Optionsbox, Kauf der 35er Calls, Verkauf der 40er Calls, Kauf der 40er Puts und Verkauf der 35er Puts, ist bei Verfall immer 5 Dollar wert. Zu 4,50 Dollar gekauft, sind das 11 Prozent in weniger als sechs Monaten.
+- Puts auf den Nikkei wurden in den späten 1980er Jahren bemerkenswert billig verkauft. Nach dem Zusammenbruch des absurd überbewerteten japanischen Marktes stiegen sie stark.
+- Die Van Sweringens kauften 1916 die Kontrolle der Nickel Plate der New York Central für 8.500.000 Dollar ab, finanziert mit einem Schuldschein über 6.500.000 Dollar an den Verkäufer und mit 2.000.000 Dollar, die bei einer Bank in Cleveland geliehen waren. Später wurden die Mittel einer schon kontrollierten Bahn benutzt, um weitere Kontrolle zu kaufen: die Nickel Plate erwarb 1923 bis 1925 große Beträge an Aktien der Chesapeake and Ohio und der Pere Marquette.
+- Bei den von den Van Sweringens kontrollierten Bahnen lag der Kapitalanteil weit unter dem Stimmrechtsanteil, unter anderem Nickel Plate 0,7 gegen 49,6 Prozent, Chesapeake and Ohio 1,0 gegen 54,4, Hocking Valley 0,2 gegen 81,0, Erie 0,6 gegen 30,8. Bei Alleghany standen 8,6 Prozent Equity gegen 41,8 Prozent Kontrolle, bei der Chesapeake Corporation 4,1 gegen 71,0, bei der Pere Marquette Corporation 0,7 gegen 100.
+- Die Rock Island Company erwarb ab 1902 über eine Zwischentochter nahezu die gesamte Stammaktie der Betriebsgesellschaft und etwa 60 Prozent der St. Louis and San Francisco und gab dagegen große Beträge an Collateral-Trust-Anleihen, Vorzugs- und Stammaktien aus. 1915 gingen Holding und Zwischentochter in Konkurs. Die Aktie der Betriebsgesellschaft fiel an die Collateral-Trust-Gläubiger, die Holdingaktien wurden vollständig entwertet. Etwa zehn Jahre später kehrten dieselben Praktiken in größerem Maßstab und mit schwereren Verlusten zurück.
 
 ## Unterschiedliche Quellenpositionen
 

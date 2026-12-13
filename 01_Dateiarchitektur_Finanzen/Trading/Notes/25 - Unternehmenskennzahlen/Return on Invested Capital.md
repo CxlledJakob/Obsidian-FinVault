@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Return on Invested Capital
@@ -167,6 +167,12 @@ aktualisiert: 2026-11-29
 - Eine durchschnittliche Kapitalrendite von 18 Prozent bei Kapitalkosten von 12 Prozent kann auf den marginalen Projekten nur 11 Prozent bedeuten, weil die attraktivsten Investitionen zuerst angenommen werden. Bei einer starken Erhöhung der Reinvestitionsquote liegt die marginale Rendite noch niedriger. Große Quotenerhöhungen bei konstant gehaltener heutiger Rendite sind deshalb mit Vorsicht zu behandeln.
 - Projekte schaffen Wert, solange ihre marginale Kapitalrendite ihre eigenen Kapitalkosten übersteigt, auch wenn sie deutlich riskanter sind als das bestehende Geschäft. Steigen die Kapitalkosten überproportional, kann der Wachstumseffekt aufgezehrt werden.
 - Liegt die Kapitalrendite unter den Kapitalkosten, ist der Wertzuwachs durch das Unterlassen neuer Investitionen und die Rückgabe des Geldes an die Eigentümer größer als der Zuwachs durch die Annahme höher rentierlicher Projekte innerhalb dieses Geschäfts.
+- United States Steel verdiente auf das durchschnittliche Gesamtkapital 8,1 Prozent je Jahr 1903 bis 1912, 9,6 Prozent 1913 bis 1922, 5,2 Prozent 1923 bis 1932 und 7,4 Prozent über dreißig Jahre. Das Kapital betrug am Anfang 987 Millionen Dollar, am Ende der ersten Dekade 1.416, am Ende der zweiten 2.072 und Ende 1932 2.112 Millionen. Das durchschnittliche Kapital lag bei etwa 1.200, 1.750, 2.100 und 1.700 Millionen.
+- Gezahlt an Zinsen und Dividenden auf dieses durchschnittliche Kapital wurden 5,8, 5,2, 4,0 und 5,2 Prozent je Jahr, die beiden letzten ohne Aktiendividende.
+- Acht Prozent gelten hier als befriedigender Jahresdurchschnitt auf das eingesetzte Kapital. Die dritte Dekade von US Steel blieb mit 5,2 Prozent darunter. Die Differenz beträgt nahezu 600 Millionen Dollar in zehn Jahren.
+- Corn Products verdiente auf die durchschnittliche Kapitalisierung 5,0, 11,8 und 10,7 Prozent in den drei Perioden und 10,2 Prozent über 29 und fünf Sechstel Jahre. Gezahlt wurden 4,2, 5,6, 9,4 und 7,3 Prozent. Die durchschnittliche Kapitalisierung, Tausender ausgelassen, betrug 59.818, 87.116, 108.730 und 81.432.
+- Bei Corn Products überstiegen die Abschreibungen 1916 bis 1925 die Ausgaben für neue Anlagen, und 1926 bis 1935 stieg die Ertragskraft nahezu mit der vergrößerten Kapitalanlage. Bei US Steel ging die Reinvestition mit Überkapazität und sinkender Gewinnspanne einher: Die Kapazität wurde verdreifacht, die durchschnittliche Jahresproduktion stieg nur um 27 Prozent, der Gewinn vor Zinsen nur um 12 Prozent gegenüber der ersten Dekade.
+- Die Verzinsung ist bei US Steel nach Abschreibung gerechnet und ohne die Sinkfondsbelastungen der Mutter. Ein immaterieller Aufschlag von 508.000.000 Dollar auf das Anlagekonto ist ausgeschieden. Die Abschreibung betrug im Verhältnis zum durchschnittlichen Anlagekonto 2,4, 2,6 und 2,9 Prozent in den drei Dekaden, im Mittel 2,7 Prozent, bei einer Jahresabschreibung von 24, 34, 46 und im Mittel 35 Millionen Dollar.
 
 ## Funktionsweise
 

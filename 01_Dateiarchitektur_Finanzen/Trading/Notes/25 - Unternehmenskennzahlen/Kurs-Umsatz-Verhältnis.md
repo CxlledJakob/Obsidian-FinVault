@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Kurs-Umsatz-Verhältnis
@@ -66,6 +66,12 @@ aktualisiert: 2026-11-29
 - Bei börsennotierten Firmen wird der Marktpreis durch den Umsatz standardisiert, als Kurs zu Umsatz oder Enterprise Value zu Umsatz, neben Gewinnmultiples und Buchwertmultiples. Technisch ginge dieselbe Skalierung bei privaten Transaktionen.
 - Umsatzmultiples sind Gewinnmultiples vorzuziehen, weil Umsätze schwerer zu frisieren sind und der Ermessensspielraum kleiner ist. Unterschiedliche Rechnungslegung macht die Gewinnzeilen von Privatgeschäften ungleich.
 - Der Wert kann auch auf branchenspezifische Einheiten skaliert werden, etwa die Patientenzahl einer allgemeinmedizinischen Praxis oder die Kundenzahl eines Installationsbetriebs.
+- Ein echt niedrig bewertetes Papier zeigt einen Gesamtwert der Ausgabe, der im Verhältnis zu Vermögen, Umsatz und vergangenen oder erwarteten Gewinnen klein ist. Ein nur scheinbar niedriger Kurs kann gegenüber Umsatz und Vermögen eine sehr hohe Bewertung sein.
+- Eine spekulative Lage entsteht aus allem, was den für den Stamm verfügbaren Anteil am Rohertrag unternormal macht und so einen unternormalen Stammwert im Verhältnis zum Geschäftsvolumen schafft. Ungewöhnlich hohe Betriebs- oder Produktionskosten wirken dabei wie überhöhte vorrangige Lasten.
+- Im Bahnvergleich ist das Verhältnis des Bruttos zum gesamten Marktwert der Stammaktie ein Standardposten, ebenso das entsprechende Verhältnis für einen spekulativen Vorzug. Im Industrievergleich ist es das Verhältnis des Umsatzes zum gesamten Marktwert der Stammaktie und, für den spekulativen Vorzug, zum Marktwert des Vorzugs.
+- Eine spekulativ kapitalisierte Bahn zeigt eine hohe Quote der Nettoabzüge zum Brutto und gewöhnlich eine kleine Quote des Stamm-Marktwerts zum Brutto. Bei einer konservativ kapitalisierten Bahn gilt das Umgekehrte.
+- Zeigt das Unternehmen mit dem schwächeren Gewinnausweis einen viel größeren Umsatz je Dollar Stamm-Marktwert, kann es bei einer allgemeinen Geschäftsverbesserung die besseren spekulativen Möglichkeiten haben.
+- Wo die Angaben vorliegen, ergänzen physische Mengen den Vergleich: Stückzahl, Erlös je Stück, Kosten je Stück, Gewinn je Stück, gesamte Kapitalisierung je Stück und Bewertung der Stammaktie je Stück. Beispiele sonstiger Ergänzungen sind die Zahl der betriebenen Läden, Umsatz je Laden, Gewinn je Laden, Erzreserven und Lebensdauer der Grube bei der laufenden oder durchschnittlichen Förderrate.
 
 ## Funktionsweise
 
@@ -118,6 +124,12 @@ aktualisiert: 2026-11-29
 - Von 1987 bis 1991 lagen die R-Quadrate der Jahresregressionen des Kurs-Umsatz-Verhältnisses auf Ausschüttung, Beta, Gewinnwachstum der letzten fünf Jahre und Marge zwischen 0,4434 und 0,8885. Ausschüttung, Wachstum und Marge gingen positiv ein, Beta negativ.
 - Im Januar 2010 lautet Enterprise Value zu Umsatz in Europa 0,38 plus 3,20 mal erwartetes Wachstum plus 12,74 mal operative Marge minus 2,50 mal Steuersatz plus 0,13 mal Reinvestitionsquote, R-Quadrat 73,4 Prozent. In Japan 0,01 plus 6,72 mal operative Marge minus 1,99 mal Steuersatz plus 5,58 mal Schulden zu Kapital, R-Quadrat 26,4 Prozent. In den Schwellenländern 2,15 minus 3,50 mal Steuersatz plus 10,09 mal operative Marge minus 2,01 mal Schulden zu Kapital plus 0,16 mal Reinvestitionsquote, R-Quadrat 40,7 Prozent.
 - Im Mai 2011 beträgt Enterprise Value zu Umsatz bei Facebook 70,42, bei Twitter 4.615,38, bei Skype 9,88 und bei LinkedIn 41,15. Auf dieser Basis wirken alle vier hoffnungslos teuer, während Twitter je Mitglied und Skype je Nutzer vergleichsweise niedrig liegen.
+- Wright-Hargreaves, Juli 1933: 5.500.000 Aktien zu 7 Dollar, Gesamtwert des Stamms 38.500.000 Dollar, bei Umsatz 1932 von 3.983.000 Dollar, Gewinn vor Erschöpfung 2.001.000 Dollar, Nettoumlaufvermögen 1.930.000 Dollar und Nettosachvermögen 4.544.000 Dollar. Der niedrige Stückkurs bildete eine sehr hohe Bewertung ab.
+- Barker Brothers: 148.500 Aktien zu 5 Dollar, Gesamtwert 743.000 Dollar, Umsatz 1932 8.154.000 Dollar, Höchstumsatz 1924 bis 1932 16.261.000 Dollar, Nettoumlaufvermögen 5.010.000 Dollar, Nettosachvermögen 7.200.000 Dollar. Die Bewertung war im Verhältnis zur Unternehmensgröße äußerst klein.
+- Gimbel Brothers: Umsatz 87.963.000 Dollar in den zwölf Monaten bis 31. Juli 1939, Höchstumsatz 1937 100.081.000 Dollar, Gesamtkapitalisierung im September 1939 44.419.000 Dollar, davon Stamm nur 7.816.000 Dollar.
+- Mandel Brothers: Umsatz 17.883.000 Dollar, Höchstumsatz 1937 19.378.000 Dollar, gesamter Stammwert 1.485.000 Dollar und keine vorrangigen Papiere. Die Mieten waren anteilig viel höher als bei Gimbel und ersetzten zu einem guten Teil vorrangige Lasten.
+- 1922 betrug das Brutto im Verhältnis zum Marktwert der Stammaktie bei Union Pacific 62 Prozent und bei Rock Island 419 Prozent, 1927 waren es 51 Prozent gegen 204 Prozent. Das Brutto stieg von 1922 bis 1927 um 5,7 gegen 12,9 Prozent und fiel von 1927 bis 1933 um 46 gegen 54 Prozent.
+- Bei Continental Steel betrug der Umsatz im Verhältnis zum Marktwert der Stammaktie im Fünfjahresdurchschnitt bis 30. Juni 1938 441,5 Prozent und im Jahr bis dahin 409,8 Prozent, bei Granite City Steel 134,3 und 131,8 Prozent. Die Umsätze, in der Tabelle ohne die Tausender, lagen bei 15.049 und 13.989 gegen 8.715 und 8.554. Beide Stammaktien kosteten im Juli 1938 17 Dollar, die Marktkapitalisierung des Stamms betrug 3.410 gegen 6.494.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Basisrisiko
@@ -117,6 +117,8 @@ aktualisiert: 2026-12-11
 - Der theoretische Terminkurs eines Devisentermingeschäfts folgt aus dem aktuellen Kassakurs und den Zinssätzen der beiden Währungen. Bei einem £:€-Spot von 1,5, 0,5 Prozent Sterlingzins und 0,25 Prozent Eurozins pro Monat werden 1.000.000 £ in einem Monat 1.005.000 £ und 1.500.000 € werden 1.503.750 €; der theoretische Terminkurs ist 1.503.750 / 1.005.000 = 1,49627.
 - Im Devisenbeispiel notiert das Pfund mit Abschlag zum Euro, weil die Zinsen im Vereinigten Königreich höher sind. Der Anleger hat effektiv Pfund verkauft oder geliehen und zahlt einen höheren Zins, als er auf die Euro erhält.
 - Die Währungsrendite zwischen Kassakursen lässt sich in die Forward-Währungsrendite und die Forward-Prämie, das Zinsdifferenzial, zerlegen.
+- Wer das Schweizer-Franken-Engagement von Nestlé absichern will, weiß kaum, gegen welche Währung zu hedgen ist. Die Aktie notiert in der Schweiz, aber weniger als 5 Prozent der Umsätze laufen in Franken.
+- Anfang der 1990er brachen die norwegischen Aktien nach einer Schifffahrtskrise ein, die der Golfkrieg ausgelöst hatte. Die skandinavischen Währungen standen so unter Druck, dass ein Hedge, der weitere Währungsrückgänge einpreiste, untragbar teuer gewesen wäre. Unterbewertet waren die Aktien und die Währung. Das Ende des Golfkriegs, das die Aktien heben sollte, wäre zugleich bullish für die Währung gewesen.
 
 ## Funktionsweise
 

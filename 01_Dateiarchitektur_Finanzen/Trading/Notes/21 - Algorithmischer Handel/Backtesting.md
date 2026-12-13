@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Backtesting
@@ -452,6 +452,45 @@ aktualisiert: 2026-12-11
 - Die Idee, die Schätzung der prädiktiven Verteilung zu testen, stammt von Berkowitz (2001, 2002). Berkowitz und O’Brien (2002) untersuchen allgemeiner die Genauigkeit der VaR-Modelle von Geschäftsbanken.
 - Das primäre Interesse gilt den Maßen des Randrisikos; das Backtesting der ganzen prädiktiven Verteilung gibt zusätzliche Bestätigung für das Verfahren, mit dem die Risikomaße geschätzt werden.
 - Dieselbe Methodik lässt sich auf Portfolioverluste in der historischen Simulation anwenden, indem man sie auf die konstruierte Reihe der simulierten Verluste anwendet; so wurde in Abschnitt 2.3.6 verfahren.
+- Eine Handelsidee zu finden ist nicht der schwerste Teil: Hunderte oder Tausende Ideen liegen öffentlich, oft samt vollständiger Methodik und Backtest-Ergebnissen, zu geringen Kosten oder umsonst.
+- Proprietär machen eine Strategie die eigenen Tricks und Varianten; die schlichte Grundfassung ist häufig schon vielen bekannt.
+- Viele akademische Strategien sind zu kompliziert, durch Wettbewerb veraltet oder verlangen teure Daten wie historische Fundamentaldaten.
+- Viele akademische Strategien funktionieren nur bei Small Caps, deren Illiquidität die realen Handelsgewinne weit unter die Backtests drücken kann.
+- Die meisten fertigen Strategien aus Händlerforen bestehen ein sorgfältiges Backtesting nicht: sie galten nur kurze Zeit, nur für eine Aktienklasse oder nur, wenn Transaktionskosten ausbleiben.
+- Eine Grundstrategie wird oft profitabel, wenn die Haltedauer gekürzt und zu anderen Zeiten ein- und ausgestiegen wird als vorgeschlagen.
+- Wer beharrlich mehrere Varianten einer Grundstrategie prüft, findet mit einiger Wahrscheinlichkeit eine hochprofitable.
+- Als unabhängiger Händler lassen sich Ideen leichter sammeln als in der verschlossenen Hedgefonds-Welt, weil andere nicht fürchten müssen, dass 100 Millionen Dollar auf die Strategie gelegt werden.
+- Ein zentraler Unterschied zwischen einem traditionellen und einem quantitativen Investmentprozess ist die Möglichkeit, eine quantitative Strategie daraufhin zu backtesten, wie sie in der Vergangenheit abgeschnitten hätte.
+- Liegt eine Strategie vollständig beschrieben samt allen historischen Performancedaten vor, ist sie trotzdem selbst zu backtesten.
+- Die eigene Replikation prüft, ob die Strategie vollständig verstanden und exakt als Handelssystem nachgebaut wurde, und ob die Originalforschung die üblichen Fehler dieses Prozesses vermieden hat.
+- Der eigene Backtest erlaubt, Varianten der Originalstrategie zu prüfen und sie dadurch zu verfeinern.
+- Ein fehlerhafter Backtest liefert gewöhnlich eine historische Performance, die besser ist als das Ergebnis im tatsächlichen Handel.
+- Sharpe Ratio und Drawdowns sind die zwei wichtigsten Kennzahlen, die ein Backtest liefern soll.
+- Ein Backtest erzeugt die historischen Trades aus der damals verfügbaren Information und ermittelt danach die anschließende Performance dieser Trades.
+- Weitere übliche Fallen liegen im geschriebenen Backtest-Programm oder grundsätzlicher im Bau der Strategie. Die zwei häufigsten sind Look-ahead Bias und Data-Snooping-Bias.
+- Backtesting ist eine realistische historische Simulation. Die Hoffnung ist, dass die künftige Performance der vergangenen ähnelt. Garantiert ist das nicht.
+- Keine Backtest-Performance ist realistisch, solange Transaktionskosten fehlen. Eine Strategie mit hoher Sharpe Ratio vor Kosten kann nach Kosten sehr unprofitabel werden.
+- Das Programm, das die Orders erzeugt, ist oft dasselbe wie das Backtest-Programm. Die Eingabedatei muss auf die jüngsten Daten gebracht werden.
+- Paper Trades und ihr P&L sind mit den theoretischen Trades und dem P&L des Backtests auf denselben jüngsten Daten zu vergleichen. Stammt die Differenz nicht aus Transaktionskosten einschließlich einer erwarteten Ausführungsverzögerung, hat die Software wahrscheinlich Fehler.
+- Ein Backtest zeigt die operativen Schwierigkeiten nicht, darunter wie schnell alle nötigen Daten vor Börsenöffnung geladen werden können und wie die Abläufe in der echten Ausführung zu straffen sind.
+- Weicht der Live-Handel vom Backtest ab, beginnt die Prüfung bei Softwarefehlern, bei der Übereinstimmung der ATS-Trades mit dem Backtest, bei höheren Ausführungskosten als erwartet und bei illiquiden Titeln mit starkem Market Impact.
+- Fällt die Backtest-Performance auseinander, sobald möglichst viele Regeln und Parameter gestrichen werden, liegt wahrscheinlich Data-Snooping-Bias vor und eine neue Strategie ist fällig. Bleibt sie vernünftig, kann die schwache Live-Performance Pech sein.
+- Backtests von Statistical-Arbitrage-Strategien vor 2001 sind wegen der Dezimalisierung voraussichtlich weit besser als die heutige Performance.
+- Backtests von Short-Strategien, die Tage vor Juni 2007 einschließen, können eine künstlich überhöhte Performance zeigen: ohne Plus-Tick oder Zero-Plus-Tick war ein Short verboten oder nur mit großem Slippage möglich.
+- Ein historisch sehr profitabler Short kann unausführbar gewesen sein. Besonders bei Small Caps und geringer Liquidität ist der Titel oft hard to borrow, und ohne Verleiher kommt der Short nicht zustande.
+- Schwache Live-Performance dem Pech zuzuschreiben, und nicht einem Data-Snooping-Bias oder einem Regimewechsel, bleibt eine Überzeugung. Beweisen lässt sie sich nicht.
+- Ein profitables Mean-Reversion-System zu backtesten ist heikel. Historische Kursdatenbanken enthalten fehlerhafte Quotes. Jeder solche Fehler bläht die Performance künstlich auf: die Strategie kauft ein fiktives Quote weit unter einem gleitenden Durchschnitt und verkauft das nächste korrekte Quote, das auf dem Durchschnitt liegt.
+- Vor dem Vertrauen in die Backtest-Performance einer Mean-Reversion-Strategie müssen solche fiktiven Quotes gründlich aus den Daten entfernt sein.
+- Survivorship Bias trifft Mean-Reversion-Backtests überproportional. Extreme Kursverläufe enden oft in einer Übernahme, die Kurse waren sehr hoch, oder im Konkurs, die Kurse gingen auf null. Die Strategie leerverkauft die ersten und kauft die zweiten und verliert in beiden Fällen. Fehlen diese Titel in der Datenbank, ist die ausgewiesene Performance künstlich zu hoch. Tabelle 3.1 zeigt, welche Datenbank Survivorship Bias hat.
+- Data-Snooping-Bias bleibt möglich, auch wenn die Optimierung in einem rückwärts blickenden Fenster läuft: eine ganze Modellklasse wird bei schwacher Performance verworfen und so lange eine neue probiert, bis das Ergebnis besser wird. Das ist beim Backtesting unvermeidbar.
+- Die Hauptkomponenten-Strategie auf den S&P-600-Small-Caps, Schätzfenster 252 Tage, 5 Faktoren, je 50 Titel long und short auf die erwartete Ein-Tages-Rendite, hat eine annualisierte Durchschnittsrendite von minus 1,8099.
+- Diese negative Rendite zeigt nach dem Text, dass die Annahme konstanter Faktorrenditen ziemlich ungenau sein kann oder dass die spezifischen Renditen für die Strategie zu groß sind.
+- Der Backtest der Jahr-für-Jahr-Saisonstrategie enthält Survivorship Bias, weil das Universum der S&P-500-Stand vom 23. November 2007 ist. Die ausgegebene Durchschnittsrendite ist minus 0,9167 im Jahr, die Sharpe Ratio minus 0,1055.
+- Dieselben jüngsten fünf Jahre statt der ganzen Stichprobe liefern noch schlechtere Durchschnittsrenditen.
+- Heston und Sadka 2007 berichten vor 2002 eine durchschnittliche Jahresrendite von mehr als 13 Prozent vor Transaktionskosten. Der Autor findet, dass der Effekt seither verschwunden ist.
+- Die Haltedauer aus dem Backtest einer Momentum-Strategie zu bestimmen ist anfällig für Data-Snooping-Bias, weil die Zahl historischer Trades begrenzt sein kann.
+- Bei nachrichten- oder ereignisgetriebenem Momentum gibt es dazu keine Alternative. Bei Mean Reversion lässt sich die Haltedauer aus der ganzen Reihe schätzen und hängt nicht an den wenigen Handelstagen.
+- Rohstoff-Saisontrades finden typischerweise nur einmal im Jahr statt. Deshalb ist schwer zu erkennen, ob die Backtest-Leistung Data-Snooping ist. Ein Mittel ist, Ein- und Ausstiegsdaten etwas zu variieren und zu prüfen, ob der Gewinn bleibt.
 
 ## Funktionsweise
 
@@ -521,6 +560,10 @@ aktualisiert: 2026-12-11
 - Eine Plattform, die dasselbe Programm für Backtest und Live-Ausführung nutzt, beseitigt Übertragungsfehler zwischen beiden und Look-ahead Bias, weil historische Daten Tick für Tick oder Bar für Bar eingespeist werden, so wie Live-Daten. Dieselbe Identität ermöglicht theoretisch tickbasierte Hochfrequenz-Backtests, sofern die Hardware stark genug ist.
 - Die meisten Plattformen können die Ausführung von Hochfrequenzhandel verkraften, wenn die Strategie Latenzen von 1 bis 10 Millisekunden verträgt. Der Engpass ist meist die Latenz der Live-Daten oder der Orderbestätigung, nicht die Software, außer bei Excel mit VB-Makro oder wenn ein Programm Tausende Symbole überwacht.
 - Das Backtesting von Hochfrequenzhandel ist etwas anderes. Viele Monate Tick-Daten, manchmal Level-2-Quotes, überfordern den Speicher, wenn sie nicht besonders behandelt werden. Die meisten Spezialplattformen können Bid, Ask und Last mit Größen oder Level 2 nicht backtesten. Gewöhnlich ist ein eigenes Programm nötig, und wegen der Heisenbergschen Unschärfe sagt der Backtest über die Live-Profitabilität oft wenig.
+- Excel ist das einfachste und verbreitetste Backtest-Werkzeug im Retail- wie im institutionellen Handel und lässt sich mit Visual-Basic-Makros erweitern. Daten und Programm liegen an einem Ort, und Backtest und Live-Ordererzeugung können aus demselben Blatt kommen. Es eignet sich nur für ziemlich einfache Modelle. Einfache Modelle sind oft die besten.
+- MATLAB ist in großen Häusern eine der üblichsten Plattformen und eignet sich für große Aktienportfolios, etwa 1.500 Symbole. Statistikmodule, darunter die Hauptkomponentenanalyse für Faktormodelle der Statistical Arbitrage, und freie Pakete wie ein Kointegrationspaket sind eingebaut oder nachladbar. Eine Lizenz kostet über 1.000 Dollar. Klone sind O-Matrix, Octave und Scilab, für einige hundert Dollar oder gratis. Teurere Klone sind MATLAB-kompatibler. Als Ausführungsplattform ist MATLAB unhandlich, deshalb entsteht oft ein separates Ausführungssystem in einer anderen Sprache.
+- TradeStation verbindet als Broker Backtest und Ausführung mit den eigenen Servern. Die historischen Daten liegen bereit, und nach dem Backtest kann dasselbe Programm Orders erzeugen und an den Broker senden. Die Strategie bindet an TradeStation als Broker. Die proprietäre Sprache ist weniger flexibel als MATLAB und enthält nicht alle fortgeschrittenen statistischen Funktionen.
+- Die Zusammenfassung nennt als Stellschrauben eines realistischen Backtests die Split- und Dividendenanpassung, das Rauschen in Tageshoch und -tief, Survivorship Bias, die annualisierte Sharpe Ratio, den Maximum Drawdown, Look-ahead Bias, Data-Snooping-Bias samt Stichprobengröße, Out-of-Sample-Test und Sensitivitätsanalyse, die Transaktionskosten und kleine Strategievarianten.
 
 ## Regeln und Kriterien
 
@@ -616,6 +659,29 @@ aktualisiert: 2026-12-11
 - Bei Ein-Schritt-Schätzungen eines bedingten Einperioden-VaR mit einem dynamischen Verfahren sollen die Verletzungsindikatoren iid Bernoulli mit Erwartungswert 1 − α sein. Die Zahl der Verletzungen über m Perioden ist dann binomial mit Erwartungswert m(1 − α).
 - Für den einperiodigen Expected Shortfall folgt bei stetiger Verlustverteilung E((L_{t+1} − ES^t_α) Indikator{L_{t+1} > VaR^t_α}) = 0. Die Abweichung L_{t+1} minus geschätzter Expected Shortfall an Tagen mit VaR-Verletzung soll aus einer Verteilung mit Mittel null stammen.
 - Modelle, die VaR-Zahlen erzeugen, sollen auch auf niedrigeren Konfidenzniveaus gebacktestet werden, damit mehr Beobachtungen vorliegen, in denen der realisierte Verlust den prognostizierten VaR übersteigt.
+- Vor einem gründlichen Backtest entscheiden die verfügbare Zeit, das Programmierkönnen, das Kapital und das Ziel, laufendes Einkommen oder langfristiger Vermögenszuwachs.
+- Dieselbe Vorprüfung verlangt Outperformance gegenüber der Benchmark, eine ausreichend hohe Sharpe Ratio, einen ausreichend kleinen und kurzen Drawdown, ein Backtest ohne irreführenden Survivorship Bias und eine Strategie, die in den letzten Jahren nicht gegenüber den frühen Jahren nachlässt.
+- Die meisten Strategien schneiden im Backtest vor zehn Jahren viel besser ab als heute, auch weil damals weniger Hedgefonds quantitative Strategien fuhren.
+- Werden heutige Transaktionskosten über den ganzen Backtest gelegt, obwohl die Bid-Ask-Spreads früher viel weiter waren, fällt die frühe Periode unrealistisch renditestark aus.
+- Für die Eignung zählt besonders die Performance der letzten Jahre, nicht die Gesamtzahl, die rosige alte Ergebnisse enthält.
+- Mehr Daten machen den Backtest nur dann statistisch robuster, wenn ein stationärer Prozess die Reihe erzeugt.
+- Die Kapazität ist das Kapital, das eine Strategie aufnehmen kann, ohne die Rendite zu schädigen; für ein von Grund auf gestartetes Geschäft ist die Aufnahme vieler Millionen nicht die Frage.
+- Eher noch profitabel sind Nischen unter dem Radar der Institutionen: sehr häufiges Handeln mit kleiner Kapazität, täglich nur sehr wenige Aktien oder sehr seltene Positionen wie saisonale Rohstoff-Futures in Kapitel 7.
+- Diese Nischen sind wahrscheinlich noch nicht von riesigen Hedgefonds vollständig weg-arbitrage worden.
+- Zu den schnellen Vorprüfungen gehört, ob die Strategie eine eigene Nische hat, die sie vor dem intensiven Wettbewerb großer institutioneller Vermögensverwalter schützt.
+- Nach diesen Vorprüfungen ist die Strategie selbst streng zu backtesten, um zu prüfen, ob sie leistet, was ihr nachgesagt wird.
+- Bei einem Split von N zu 1 mit Ex-Datum T sind alle Preise vor T mit 1/N zu multiplizieren. N ist gewöhnlich 2, kann aber ein Bruch wie 0,5 sein. Ist N kleiner als 1, handelt es sich um einen Reverse Split.
+- Bei einer Dividende von d Dollar je Aktie mit Ex-Datum T sind alle Preise vor T mit (Schluss(T−1) − d) / Schluss(T−1) zu multiplizieren. Der Multiplikator lässt die historischen Tagesrenditen vor und nach der Anpassung gleich. Das Abziehen von d lässt die täglichen Preisänderungen gleich, die Tagesrenditen aber nicht. So adjustiert Yahoo! Finance, und das ist die gebräuchlichste Weise.
+- Sind die Daten nicht adjustiert, fällt der Kurs zur Eröffnung des Ex-Datums gegenüber dem Schluss des Vortags, abseits normaler Schwankung, und das kann ein fehlerhaftes Handelssignal auslösen.
+- Empfohlen werden bereits split- und dividendenbereinigte Reihen. Sonst ist eine separate Historie der Splits und Dividenden nötig, etwa earnings.com, und die eigene Anpassung ist mühsam und fehleranfällig.
+- Im Beispiel IGE, 2:1-Split am 9. Juni 2005, ist der zusammengefasste Dividendenmultiplikator der Ausschüttungen vom 9. Juni 2005 bis November 2007 gleich 0,976773 und gilt für alle unangepassten Preise an oder nach diesem Ex-Datum. Mit dem Split, 0,976773 mal 0,5, ergibt sich 0,488386 für alle unangepassten Preise davor. Jede Anpassung ist ein Multiplikator, der Gesamtmultiplikator ihr Produkt. Die adjustierten Schlüsse stimmen mit Yahoo! nach Rundung auf zwei Dezimalstellen überein.
+- Bei fast allen täglichen Aktiendaten sind Hoch und Tief viel verrauschter als Eröffnung und Schluss. Eine Kauf-Limitorder unter dem verbuchten Hoch muss nicht gefüllt worden sein, eine Verkaufs-Limitorder über dem verbuchten Tief ebenso wenig. Ursachen können eine sehr kleine Ausführung am Extrem, eine Ausführung an einem Markt, an den die Order nicht geleitet wurde, oder ein nicht herausgefilterter falsch gemeldeter Tick sein.
+- Ein Backtest auf Hoch und Tief ist weniger verlässlich als einer auf Eröffnung und Schluss. Fehler in Hoch und Tief blähen die Backtest-Renditen fast immer auf. Abweichungen bei Eröffnung und Schluss wirken gewöhnlich schwächer.
+- Auch eine Market-on-Open- oder Market-on-Close-Order muss nicht zum historischen Eröffnungs- oder Schlusskurs gefüllt worden sein. Der historische Preis kann von der Primärbörse stammen, etwa der NYSE, oder ein Composite aller Regionalbörsen sein. Je nach Routing weicht die Füllung ab.
+- Nach dem Abruf werden die Tagesrenditen geprüft, auch Kombinationen wie vom Hoch des Vortags zum heutigen Schluss. Eine Rendite von etwa 4 Standardabweichungen vom Mittel soll zu einer Nachricht oder zu einem ebenfalls extremen Indextag gehören. Sonst sind die Daten verdächtig.
+- Änderungen, die das Trainingsset verbessern, müssen auch das Testset verbessern. Die Verfeinerung soll in der Fundamentalökonomie oder einem gut untersuchten Marktphänomen gründen, nicht in einer willkürlichen Probierregel. Sonst droht Data-Snooping-Bias.
+- Bekannte einfache Strategien, etwa Aktien-Pairs, bleiben teils profitabel, doch die Renditen schwinden, weil zu viele Händler die Marge weghandeln. Weniger bekannte Varianten sind weniger ausgebeutet: Pharmaaktien wegen des Nachrichteneinflusses ausnehmen, Titel mit anstehender Fusion oder Übernahme ausnehmen, Ein- und Ausstiegszeit oder -frequenz ändern, oder das Aktienuniversum wechseln.
+- Was auf Small Caps eine sehr gute Sharpe Ratio hat, kann auf Large Caps sehr unprofitabel werden.
 
 ## Risiken und Grenzen
 
@@ -756,6 +822,15 @@ aktualisiert: 2026-12-11
 - Im KGV-Beispiel Ende 1987 bis 1992 wurden Firmen mit negativem Kurs-Gewinn-Verhältnis ignoriert, was die Ergebnisse verzerren kann, und pleitegegangene oder delistete Aktien erhielten eine Rendite von minus 100 Prozent.
 - Ein vollständiger Test berücksichtigt Transaktionskosten, also Ausführungsgebühren, Bid-Ask-Spreads und Preiseinfluss, bevor er über die Strategie urteilt; welche Kosten angesetzt werden, ist unklar, weil Anleger unterschiedliche Kosten haben.
 - Manche Strategien sehen auf dem Papier gut aus und scheitern an der Ausführung, weil Handelshemmnisse bestehen oder der Handel den Preis bewegt.
+- Haben die historischen Daten Survivorship Bias, kann das Backtest-Ergebnis unzuverlässig sein.
+- Datenbanken ohne Survivorship Bias sind teuer und für ein Start-up oft unerschwinglich. Ein Ausweg ist, täglich die Preise aller Aktien des Universums zu speichern und so eine Point-in-Time-Datenbank aufzubauen. Ein anderer ist, auf jüngeren Daten zu testen, damit weniger fehlende Titel das Ergebnis verzerren.
+- Im Spielbeispiel werden aus den 1.000 größten Aktien nach Marktkapitalisierung die 10 mit dem niedrigsten Schluss zum Jahresanfang ein Jahr mit gleichem Startkapital gehalten. Ohne Survivorship Bias beträgt die Rendite vom 2. Januar 2001 bis zum 2. Januar 2002 minus 42 Prozent. Lässt die Datenbank die in diesem Jahr delisteten Titel aus, beträgt sie 388 Prozent. Minus 42 Prozent hätte ein Händler erlebt. 388 Prozent sind wegen des Bias fiktiv.
+- Am Anfang dürfen einzelne Vorsichtsmaßnahmen aus Zeit- und Ressourcengründen ausfallen, um schnell zu sehen, ob die Strategie Potenzial für eine genauere Prüfung hat.
+- Selbst ein sehr sorgfältiger Backtest zeigt Probleme nicht, die nach einigen Monaten Paper Trading oder echtem Handel offensichtlich werden. Die einzelnen Punkte lassen sich nach dem Livegang erneut prüfen.
+- Sinkt die mittlere Haltedauer auf Minuten oder Sekunden, sind Transaktionskosten im Test entscheidend. Ohne sie scheinen die einfachsten Strategien bei hoher Frequenz zu funktionieren.
+- Schlusskurse allein genügen nicht. Gebraucht werden Bid, Ask und Last, um den Gewinn einer Ausführung am Bid gegen eine Ausführung am Ask zu messen. Manchmal braucht der Backtest historische Orderbuchdaten.
+- Oft ist der einzige echte Test, die Strategie in Echtzeit laufen zu lassen, sofern man keinen äußerst ausgefeilten Simulator hat.
+- Backtesting ist im Hochfrequenzhandel nur ein kleiner Teil. Die schnelle Ausführung kann einen großen Teil der tatsächlichen Gewinne oder Verluste ausmachen.
 
 ## Beispiele
 
@@ -818,6 +893,14 @@ aktualisiert: 2026-12-11
 - Die mittleren absoluten Fehler auf 95 Prozent betragen 2,75 für HS-CONDEVT, 3,38 für HS-GARCH und VC-EWMA, 3,62 für HS-EWMA, 3,75 für HS-GARCH-t, 4,50 für VC-MGARCH, 5,50 für VC-MGARCH-t, 7,88 für VC, 8,12 für HS und 10,25 für VC-t.
 - Auf 99 Prozent betragen sie 1,35 für HS-CONDEVT, 1,93 für HS-GARCH-t, 2,10 für VC-MGARCH-t, 2,65 für VC-EWMA, 2,92 für HS-EWMA, 3,20 für HS, 3,27 für HS-GARCH, 3,40 für VC-MGARCH, 4,08 für VC-t und 5,58 für VC.
 - 2002, mit 260 Handelstagen, verletzt die gewöhnliche Historical Simulation den 95-Prozent-VaR 26-mal und den 99-Prozent-VaR 7-mal, etwa doppelt so oft wie erwartet. HS-GARCH-t, das auf die Volatilitätsänderungen reagiert, kommt auf 19 und 4 Verletzungen.
+- Die Strategie von Khandani und Lo kauft die Aktien mit der schlechtesten Rendite des Vortags und shortet die mit der besten. Die Autoren nennen ohne Kosten für 2006 eine Sharpe Ratio von 4,47. Auf dem S&P 500 ergibt derselbe Backtest nur etwa 0,25, weil der Großteil der Rendite aus Small- und Microcaps stammt.
+- Mit 5 Basispunkten Kosten je Trade, ein Trade ist ein Kauf oder ein Leerverkauf und kein Roundtrip, und nur wenn sich die Gewichte ändern, fällt diese Sharpe Ratio 2006 auf etwa −3,19.
+- Dieselben Signale, umgesetzt zur Markteröffnung statt zum Schluss, heben die Sharpe Ratio vor Kosten auf 4,43 und nach Kosten auf 0,78.
+- Weil auf teure Daten ohne Survivorship Bias verzichtet wurde, sind diese Performanceschätzungen Obergrenzen der tatsächlichen Performance.
+- Die Perceptron-Suche auf GS mit einem gleitenden Fenster von 50 Tagen erzeugte über sechs Monate 37,93 Prozent Brutto-Gesamtrendite bei 89 Roundtrips. Buy-and-hold auf GS lag bei 15,77 Prozent mit 14 Prozent Drawdown. Die beste einzelne Haltedauer, 10 Tage auf der 1-Prozent-Regel, kam auf 18,55 Prozent brutto. Der Backtest-Zeitraum ist kurz.
+- Die Januar-Strategie auf den S&P 600 kauft das unterste Dezil der Vorjahresrenditen und verkauft das oberste Dezil leer. Die Portfoliorendite ist die halbe Differenz der mittleren Januar-Renditen abzüglich zweimal 5 Basispunkten Einwegkosten.
+- Das Programm gibt als letzten Haltetag und Portfoliorendite aus: 20051230 minus 0,0244, 20061229 minus 0,0068 und 20071231 plus 0,0881.
+- Beim Benzin-Future sind die Ergebnisse 2007 und 2008 echte Trades, ausgedrückt als 2 mal QU, die früheren Jahre der Tabelle Backtests. Beim Erdgas ist 2008 ein echter Trade, ausgedrückt als 4 mal QG.
 
 ## Unterschiedliche Quellenpositionen
 

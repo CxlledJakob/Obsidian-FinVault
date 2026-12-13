@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Credit Spreads
@@ -176,6 +176,10 @@ aktualisiert: 2026-12-11
 - Für t > 0 verwendet dieser Preis die Überlebenswahrscheinlichkeit gegeben die Ausfallhistorie aller Schuldner. Im Ein-Firmen-Modell wird nur auf die eigene Bedingung τi > t bedingt; die beiden bedingten Überlebenswahrscheinlichkeiten unterscheiden sich für t > 0 im Allgemeinen.
 - Zur Zeit t = 0 werden die marginalen risikoneutralen Hazardraten an eine gegebene Zinsstruktur von Credit Spreads aus ausfallgefährdeten Anleihen oder an CDS-Spreads kalibriert.
 - Deterministische Zinsen sind in der Bewertung von Portfolio-Kreditderivaten üblich, weil der Preiseinfluss stochastischer Zinsen gering ist gegenüber dem Einfluss der Annahmen über die Ausfallabhängigkeit.
+- Die herkömmliche Theorie teilt den Anleihezins in reinen Zins, den Satz ohne Verlustrisiko, und eine Prämie für das übernommene Risiko. Wird der reine Zins zum Beispiel mit 2 Prozent angesetzt, soll eine 3-Prozent-Anlage eine Verlustchance von 1 zu 100 enthalten und eine 7-Prozent-Anlage das Fünffache, also 1 zu 20. Vermutlich soll das Risiko etwas kleiner sein, damit ein Versicherungsgewinn bleibt.
+- Diese Theorie setzt Anleihezinsen den Versicherungssätzen gleich und unterstellt, sie mäßen das Risiko auf einer einigermaßen genauen versicherungsmathematischen Basis. Dann müssten sich die Erträge hoch und niedrig rentierender Anlagen tendenziell angleichen, weil das, was die ersten an Einkommen gewinnen, durch einen höheren Anteil an Kapitalverlusten aufgezehrt wird.
+- Graham und Dodd halten das für kaum verwandt mit der Wirklichkeit des Anleiheinvestments. Kurse und Renditen werden nicht durch eine genaue mathematische Berechnung des erwarteten Risikos bestimmt, sondern hängen von der Beliebtheit des Papiers ab. Diese spiegelt in groben Zügen die Risikoeinschätzung der Anleger, wird aber stark auch von der Vertrautheit des Publikums mit Firma und Emission, dem Seasoning, und von der Verkäuflichkeit beeinflusst.
+- Einkommensrendite und Kapitalverlustrisiko sind als unvergleichbar zu behandeln. Anerkannte Risiken, das Kapital zu verlieren, werden nicht schon durch einen hohen Kupon ausgeglichen, sondern nur durch eine entsprechende Chance auf Wertsteigerung des Kapitals, etwa den Kauf deutlich unter pari oder ein ungewöhnlich attraktives Wandelrecht.
 
 ## Funktionsweise
 
@@ -211,6 +215,7 @@ aktualisiert: 2026-12-11
 - Der Anleihe-Default-Spread misst das Ausfallrisiko der Staatsanleihe. Die Aktienprämie soll darüber liegen; die Skalierung mit dem Verhältnis der Volatilitäten von Aktienmarkt und Staatsanleihe ist der Schritt von der Anleihe- zur Aktienprämie.
 - Anfang 2009, für Firmen mit großer Marktkapitalisierung, Zuordnung von Zinsdeckung, Rating und typischem Default Spread nach Capital IQ und BondsOnline.com: über 8,5 AAA 1,25 Prozent; 6,5 bis 8,5 AA 1,75 Prozent; 5,5 bis 6,5 A+ 2,25 Prozent; 4,25 bis 5,5 A 2,50 Prozent; 3,0 bis 4,25 A− 3,00 Prozent; 2,5 bis 3,0 BBB 3,50 Prozent; 2,25 bis 2,5 BB+ 4,25 Prozent; 2,0 bis 2,25 BB 5,00 Prozent; 1,75 bis 2,0 B+ 6,00 Prozent; 1,5 bis 1,75 B 7,25 Prozent; 1,25 bis 1,5 B− 8,50 Prozent; 0,8 bis 1,25 CCC 10,00 Prozent; 0,65 bis 0,8 CC 12,00 Prozent; 0,2 bis 0,65 C 15,00 Prozent; unter 0,2 D 20,00 Prozent.
 - Eine Zinsdeckung von 2,75 ergibt nach dieser Tabelle BBB und einen Default Spread von 3,50 Prozent über dem risikofreien Satz.
+- Kanadische Emissionen können von der pauschalen Ablehnung ausländischer Anleihen ausgenommen werden, wegen ihrer Historie und der engen Beziehung zu den Vereinigten Staaten. Andere Länder, von deren Bonität der Anleger überzeugt ist, sollte er für einige Jahre als Ausnahmen von der Regel behandeln, ausländische Anleihen zu meiden, und entsprechend außergewöhnlich starke Belege für Stabilität und Sicherheit verlangen. Die Kriegsbedingungen von 1940 verstärken diese Schlussfolgerung der unverändert aus der Ausgabe von 1934 übernommenen Darstellung.
 
 ## Risiken und Grenzen
 
@@ -224,6 +229,11 @@ aktualisiert: 2026-12-11
 - Die steuerliche Ausschlussregelung für Dividenden zwischen Kapitalgesellschaften hat die ausgewiesene Rendite von Vorzugsaktien unter die weniger riskante Anleiherendite desselben Emittenten gedrückt.
 - Viele Finanzinstitute dürfen faktisch nicht in Papiere geringerer Qualität investieren; dadurch sind die Renditeabstände, nominal und erwartet, größer, als sie sonst wären.
 - Ein Kündigungsrecht kann die tatsächliche Laufzeit unbestimmt machen und die Lage eines Papiers auf der Zinskurve verwischen; Marktsegmentierung und andere institutionelle Faktoren wirken auf die Risikostruktur der Renditen wie auf die Laufzeitenstruktur.
+- Es gibt keine Erfahrungstabellen, aus denen sich die erwartete Sterblichkeit verschiedener Emissionsarten bestimmen ließe. Selbst Tabellen aus langen und erschöpfenden Vergangenheitsstudien hätten für die Zukunft zweifelhaften Nutzen, weil der Zusammenhang von Anlageart und Verlustrisiko zu unbestimmt und mit wechselnden Bedingungen zu veränderlich ist für eine tragfähige mathematische Formulierung.
+- Anlageverluste verteilen sich nicht gleichmäßig über die Zeit, sondern ballen sich in allgemeinen Depressionen. Das typische Anlagerisiko gleicht dem Brand- oder Seuchenrisiko, dem außergewöhnlichen und unberechenbaren Faktor in der Feuer- oder Lebensversicherung.
+- Die Erfahrung begünstigt nicht die typische hoch verzinste Anleihe, die etwa zu pari angeboten wird und bei der man sich zum Beispiel vorstellt, 7 Prozent Zins glichen eine deutlich mindere Bonität aus. Eine Ausnahme ist ein Jahr wie 1921, in dem fest verankerte Anleihen wegen des allgemein hohen Zinsniveaus mit 7 Prozent Kupon angeboten wurden.
+- Eine Schuld eines ausländischen Staates ist ein nicht durchsetzbarer Vertrag. Wird die Zahlung verweigert, hat der Anleihegläubiger kein direktes Rechtsmittel. Selbst verpfändete bestimmte Einnahmen oder Vermögenswerte helfen praktisch nicht, wenn das Pfand gebrochen wird. Wie weit die Ressourcen der Nation tatsächlich für die Auslandsschuld herangezogen werden, hängt zu einem guten Teil von politischer Zweckmäßigkeit ab.
+- Theoretisch kann die Anleihe einer noch so prosperierenden Firma keine bessere Sicherheit haben als die Verpflichtungen des Landes, in dem sie sitzt, weil der Staat über die Steuer eine unbegrenzte vorrangige Forderung auf Vermögen und Gewinne hat. Politische Zweckmäßigkeit begrenzt diese Macht in der Wirklichkeit. Es gibt Fälle, in denen Firmen ihre Dollarverpflichtungen bedienen, während ihr Staat im Ausfall ist. Transferbeschränkungen können die Dollarzinsen trotzdem verhindern, obwohl die Firma reichlich solvent bleibt. Die ungünstige Einschätzung ausländischer Staatsanleihen als festverzinsliche Anlage gilt deshalb auch für Anleihen ausländischer Firmen.
 
 ## Beispiele
 
@@ -247,6 +257,9 @@ aktualisiert: 2026-12-11
 - Collin-Dufresne, Goldstein und Helwege (2003) finden, dass die Rendite großer Unternehmensanleiheindizes in Monaten mit einer deutlichen Spreadausweitung von über 200 Basispunkten bei einer oder mehreren großen Firmen selbst nach Kontrolle anderer makroökonomischer Einflüsse signifikant niedriger ist als in anderen Monaten.
 - Yu (2005b) nennt für ein Portfolio hochwertiger Kredite als Größenordnung a0 ungefähr 1 Prozent und a1 ungefähr 0,1 Prozent. Simulationsstudien deuten darauf, dass das Modell bestimmte Merkmale der Credit Spreads am Markt für europäische Telekomanleihen erklären kann.
 - Am Markt synthetischer CDOs wird der Tranchenpreis als implizite Asset-Korrelation quotiert, nachdem die marginalen Überlebenswahrscheinlichkeiten an die CDS-Spreads des Asset-Pools kalibriert wurden.
+- Im schweren Test von 1932 notierten die Anleihen von Kanada, Frankreich, Großbritannien, den Niederlanden und der Schweiz auf Anlagebasis. Auf spekulativer Basis notierten Argentinien, Australien, Österreich, Bolivien, Brasilien, Bulgarien, Chile, China, Kolumbien, Costa Rica, Kuba, die Tschechoslowakei, Dänemark, die Dominikanische Republik, Estland, Finnland, Deutschland, Guatemala, Griechenland, Haiti, Ungarn, Japan, Jugoslawien, Mexiko, Nicaragua, Panama, Peru, Polen, Rumänien, Russland, Salvador und Uruguay. Grenzländer waren Belgien, Irland, Italien, Norwegen und Schweden. Von 42 Ländern hatten in den zwölf Jahren bis 1932 nur Kanada, Holland und die Schweiz ein unbestrittenes Anlagerating. Frankreich und Großbritannien galten in der Depression 1921 bis 1922 als spekulativ.
+- Ende 1939 notierten die Dollaranleihen nur von Argentinien, Kanada und Kuba auf einer besseren Basis als 6 Prozent, das heißt zu Renditen unter 6 Prozent. Bestimmte kubanische Anleihen rentierten über 6 Prozent. Großbritannien, die Niederlande, Schweden und die Schweiz hatten keine ausstehenden Dollaranleihen.
+- Der Kauf ausländischer Verpflichtungen zu den niedrigen Kursen von 1932 konnte als Spekulation durch die Gewinnmöglichkeiten gerechtfertigt sein. Dieselben stark herabgesetzten Kurse sind ein gewichtiges Argument gegen spätere Käufe neuer ausländischer Emissionen nahe 100 Prozent des Nennwerts, wie hoch der Kupon auch gesetzt wird.
 
 ## Unterschiedliche Quellenpositionen
 

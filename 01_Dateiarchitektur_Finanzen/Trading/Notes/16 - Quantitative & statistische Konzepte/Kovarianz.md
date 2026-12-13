@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Kovarianz
@@ -222,6 +222,15 @@ aktualisiert: 2026-12-11
 - Das Kovarianzprinzip der Kapitalallokation: Ist das Risikomaß die Standardabweichung des Portfoliverlusts und Σ die Kovarianzmatrix der Einzelverluste, dann ist das auf eine Einheit von Li im Portfolio λ entfallende Kapital die i-te Komponente von Σλ, geteilt durch die Standardabweichung von L(λ), also cov(Li, L(λ)) geteilt durch die Wurzel aus der Varianz von L(λ).
 - Für das Ausgangsportfolio λ = 1 ist das der Anlage i zugeteilte Kapital cov(Li, L) geteilt durch die Wurzel aus der Varianz von L, mit L = L(1).
 - Korollar 6.27: Bei elliptischen, um null zentrierten Verlusten L ~ Ed(0, Σ, ψ) ist das Verhältnis der Euler-Kapitalien von i und j gleich dem Verhältnis der Zeilensummen von Σ, für jedes positiv homogene, nur verteilungsabhängige Risikomaß. Die Kovarianzmatrix legt die relativen Anteile fest, das Risikomaß nur das zu verteilende Gesamtkapital.
+- In der Kelly-Allokation ist C die Kovarianzmatrix der Strategie-Renditen. Das Element Cij ist die Kovarianz der Renditen der i-ten und der j-ten Strategie.
+- Die optimale Allokation ist F* = C hoch −1 mal M, mit M als Vektor der mittleren einperiodigen ungehebelten Überschussrenditen.
+- Sind die Strategien statistisch unabhängig, ist C diagonal, und auf der Diagonale stehen die Varianzen der einzelnen Strategien. Dann gilt fi = mi / si hoch 2.
+- Die maximale zusammengesetzte Wachstumsrate ist g(F*) = r + F* transponiert C F* / 2, und die Sharpe Ratio ist die Wurzel aus F* transponiert C F*.
+- Kelly teilt das Kapital zwischen Strategien anhand der Kovarianz ihrer Renditen auf.
+- Konstruiert die Hauptkomponentenanalyse Faktor-Exposures und Faktorrenditen, werden die Faktorrenditen als unkorreliert angenommen, ihre Kovarianzmatrix aus b mal b transponiert ist also diagonal.
+- Nimmt man die Eigenvektoren der Kovarianzmatrix der Renditen als Spalten von X in R = Xb + u, ist diese Kovarianz der Faktorrenditen diagonal, und die Eigenwerte der Renditekovarianz sind die Varianzen der Faktorrenditen b.
+- Im Beispiel wird vor der Kovarianz der Mittelwert der Tagesrenditen über das Fenster abgezogen.
+- Die Funktion smartcov schätzt die Kovarianz aus Tagesrenditevektoren vieler Aktien, ignoriert Tage ohne Rendite, also NaN, und normiert mit N statt mit N minus 1. Die eingebaute MATLAB-Funktion cov tut das nicht.
 
 ## Funktionsweise
 
@@ -329,6 +338,7 @@ aktualisiert: 2026-12-11
 - Im Beispiel ist die Kovarianz 338,44 geteilt durch 24 gleich 14,1. Das Regressions-Beta ist diese Kovarianzbeziehung geteilt durch die Benchmark-Abweichungsquadratsumme, 338,44 geteilt durch 338,83 gleich 1,0.
 - Für die Aktien X und Y ist E(XY) = (4.000)(1.000)(0,5) + (−2.000)(0)(0,5) = 2.000.000, das Produkt der Mittel (1.000)(500) = 500.000 und die Kovarianz 1.500.000.
 - Die Portfoliovarianz ist 9.000.000 + 250.000 + 2 mal 1.500.000 = 12.250.000.
+- Für die Tagesüberschussrenditen von OIH, RKH und RTH, abzüglich 0,04/252, ist die annualisierte Kovarianz 252 mal die Stichprobenkovarianz. Die Matrix lautet zeilenweise 0,1109, 0,0200, 0,0183; 0,0200, 0,0372, 0,0269; 0,0183, 0,0269, 0,0420.
 
 ## Unterschiedliche Quellenpositionen
 

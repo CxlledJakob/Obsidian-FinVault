@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Modellrisiko
@@ -375,6 +375,27 @@ aktualisiert: 2026-12-11
 - Dieselben QIS-Daten, mehr als 47 000 Verluste der zweiten Studie vom Sommer 2002, liefern RC/GI-Verhältnisse von 8,3 Prozent für Retail Banking bis 33,3 Prozent für Payment & Settlement und ein Alpha von 13,3 Prozent gegenüber 15 Prozent im Basisindikatoransatz. Die Spanne ist breiter als die vorgeschriebenen 12 bis 18 Prozent des Standardansatzes.
 - Die Normalapproximation der zusammengesetzten Summe unterschätzt im oberen Rand das Verlustpotenzial und setzt voraus, dass die Schäden nicht zu heavy-tailed sind. Für Lognormal- oder Pareto-Schäden reicht auch die übersetzte Gamma-Approximation nicht.
 - Wegen Nichtstationarität der Verlustdaten über mehrere Jahre sind verfeinerte Extremwertmodelle nötig. Embrechts, Furrer und Kaufmann (2003) simulieren, wie viele Beobachtungen eine vernünftige Schätzung eines hohen Quantils verlangt.
+- Neben dem Positionsrisiko, das Marktrisiko und spezifisches Risiko umfasst, stehen in abnehmender Wahrscheinlichkeit Modellrisiko, Softwarerisiko und das Risiko physischer oder natürlicher Störungen.
+- Modellrisiko heißt, die Verluste stammen nicht aus den statistischen Schwankungen des Marktes, sondern daraus, dass das Handelsmodell falsch ist, etwa durch Data-Snooping-Bias oder Survivorship Bias.
+- Diese Fehler zu beseitigen hilft ein Mitarbeiter oder Berater, der die Backtest-Ergebnisse unabhängig nachrechnet. Das Duplizieren von Ergebnissen ist in der wissenschaftlichen Forschung üblich und in der Finanzforschung ebenso nötig.
+- Modellrisiko entsteht auch ohne Bias im eigenen Backtest: durch mehr Wettbewerb anderer institutioneller Händler mit derselben Strategie oder durch eine grundlegende Änderung der Marktstruktur, den Regimewechsel.
+- Dagegen hilft wenig außer den Hebel mit den Verlusten allmählich bis auf null zu senken, indem Kelly fortlaufend aus nachlaufendem Mittel und nachlaufender Standardabweichung neu gerechnet wird. Geht das Mittel im Lookback gegen null, geht der Kelly-Hebel gegen null. Das ist einem abrupten Abschalten nach einem großen Drawdown vorzuziehen.
+- Softwarerisiko heißt, das ATS, das täglich die Trades erzeugt, bildet das Backtest-Modell nicht treu ab, weil Softwarefehler vorliegen. Die ATS-Trades sind mit den theoretischen Backtest-Trades zu vergleichen.
+- Physische Störungen brauchen kein Erdbeben zu sein. Fällt die Internetverbindung aus, bevor eine Hedge-Position eingeht, oder der Strom mitten in der Orderübermittlung, entstehen große Verluste. Die Vorsorge steht bei der physischen Infrastruktur.
+- Die Behavioral Economics erkennt systematische kognitive Verzerrungen, die Ineffizienzen und Fehlbewertungen erzeugen; Graham wäre das nicht fremd, der akademische Mainstream hat es noch nicht aufgenommen.
+- Mehr und billigere Information für alle hat manche der größten Ineffizienzen korrigiert und Value-Investoren dadurch nicht besser gestellt.
+- Die Effiziente-Markt-Hypothese sagte den auf Marks folgenden Studentengenerationen, Security Analysis sei ein Leitfaden für die unmögliche Aufgabe, einen ineffizienten Markt zu schlagen. Das Studium von Marks Mitte der 1960er Jahre enthielt sie noch nicht, weil die Finanztheorie der Chicago Graduate School neu war und sich noch nicht breit verbreitet hatte.
+- Nach der Chicago School ist die Güte einer Anlage und einer Performance am Verhältnis von Risiko und Rendite zu beurteilen. Eine sichere Anlage ist nicht schon eine gute, eine riskante nicht schon eine schlechte. Ausreichend gute Performanceaussichten können das Risiko ausgleichen und die Anlage attraktiv und umsichtig machen.
+- Trend, Mindestzahl und laufende Zahl des Gewinnbildes eignen sich nicht für starre Regeln.
+- Die unterstellte genaue mathematische Beziehung zwischen Zinssatz und Risikograd hat nach Graham und Dodd wenig mit der Wirklichkeit zu tun. Kurse und Renditen folgen nicht einer exakten Berechnung des erwarteten Risikos, sondern der Beliebtheit des Papiers, zusätzlich beeinflusst von Seasoning und Verkäuflichkeit.
+- Eine versicherungsmathematische Berechnung der Anlagerisiken ist theoretisch wie praktisch ausgeschlossen. Es gibt keine Erfahrungstabellen, aus denen sich die erwartete Sterblichkeit verschiedener Emissionsarten bestimmen ließe. Selbst Tabellen aus langen erschöpfenden Vergangenheitsstudien hätten für die Zukunft zweifelhaften realen Nutzen.
+- In der Lebensversicherung ist der Zusammenhang von Alter und Sterblichkeit klar bestimmt und ändert sich nur allmählich. In geringerem Maß gilt das für Bauarten und Brandrisiko. Der Zusammenhang verschiedener Anlagearten mit dem Verlustrisiko ist zu unbestimmt und mit den Bedingungen zu veränderlich für eine tragfähige mathematische Formulierung.
+- Gäbe es eine genaue mathematische Beziehung von Rendite und Risiko, müsste sie allen Anlegern die am niedrigsten rentierenden und damit sichersten Anleihen empfehlen. Der Einzelne ist nicht geeignet, Versicherer zu sein. Es ist nicht seine Aufgabe, für das Eingehen von Risiken bezahlt zu werden.
+- Die akademische Arbeit, auf der die Derivateanalyse beruht und auf die sich viele an der Wall Street verlassen, unterstellt überwiegend, die Märkte seien effizient. Graham und Dodd hielten diese Prämisse nicht für immer wahr: Die Bewertungsprozesse sind häufig unlogisch und irrig, psychologisch und nicht mechanisch.
+- Bei der Erstveröffentlichung hatten Fischer Black und Myron Scholes ihre Formel zur Bewertung von Aktienoptionen noch nicht entwickelt. Optionen, Zinsfutures, Swaps und Swaptions waren keine festen Bestandteile der Märkte. Graham und Dodd sahen nur das Verhältnis von Derivat und Basiswert, eine primitive Warrant-Analyse, und konnten den Bedarf an den komplexeren Beziehungen nicht voraussehen.
+- Kapitel 46 über Stock-option Warrants ist der veralteteste Teil. Die Beispiele treffen gute Punkte, die Analyse ist für die heutige Welt nicht anspruchsvoll genug und gibt kein Werkzeug, Warrants richtig zu bewerten. Eine Fehlbewertung wie bei Barnsdall, wo der Warrant nur zum inneren Wert notierte, hielte heute nicht lange.
+- Die GAAP-Methoden zur Bewertung von Aktienoptionen, die die Gesellschaft selbst ausgibt, sind dieselben wie für Derivate mit Dritten. Das geht fehl, weil nur die gesellschaftseigenen Optionen die Zahl der künftigen Aktien erhöhen und die heutigen Aktionäre verwässern.
+- Ohne Verständnis der Optionspreismodelle und ihrer Grenzen ist der heutige Analyst im Nachteil. Viele Gesellschaften und Anlagevehikel nutzen Derivate umsichtig und rücksichtslos.
 
 ## Funktionsweise
 
@@ -406,6 +427,10 @@ aktualisiert: 2026-12-11
 - Im Basisindikatoransatz ist das Kapital ein Drittel, genauer 1 geteilt durch die Zahl der Jahre mit positivem Bruttoertrag, mal der Summe von α mal dem positiven Bruttoertrag der letzten drei Jahre. Jahre mit negativem oder null Bruttoertrag fallen aus Zähler und Nenner. Auf Basis der Quantitative Impact Studies setzt der Basler Ausschuss α = 15 Prozent. Die Regel ist eine volumenabhängige Einheitskapitalanforderung.
 - Die Beta-Faktoren des Standardansatzes sind 18 Prozent für Corporate Finance, Trading & Sales und Payment & Settlement, 15 Prozent für Commercial Banking und Agency Services sowie 12 Prozent für Retail Banking, Asset Management und Retail Brokerage.
 - Das Kapital des Standardansatzes ist ein Drittel der Summe über drei Jahre des Maximums aus null und der Summe von Betaj mal Bruttoertrag der Linie j. Negative Anforderungen einer Linie dürfen positive anderer Linien innerhalb eines Jahres ausgleichen, nach Ermessen der nationalen Aufsicht.
+- Die hölzerne Regel, jede Technologie sei unanalysierbar, verletzt den Grundsatz einer faktenbestimmten, firmenspezifischen Analyse; Amazon ist im Kern ein Händler wie Wal-Mart oder Sears, Intel ein reifer Hersteller, dessen Chipmenge mit der Konjunktur schwankt.
+- Yahoo war dem Risiko ausgesetzt, dass jemand eine bessere Suchmaschine erfindet; Google tat das. McDonald's hängt an einer Marke, die sich von Jahr zu Jahr kaum ändert, und niemand erfindet den Hamburger neu, aber auch McDonald's kann nicht stillstehen und nahm Espresso auf, um Starbucks zu begegnen.
+- Anlagetheorie soll sich vor leichten Verallgemeinerungen hüten.
+- Für Größe, für die Gewinnmarge über den Zinsen und für das Verhältnis von Aktien- oder Vermögenswerten zur Anleiheschuld gibt es kein mathematisches Verfahren, das den genauen Schwellenwert bestimmt. Die kritischen Punkte sind Faustregeln. Der Anleger darf andere Beträge wählen. Willkürliche Standards haben trotzdem großen praktischen Nutzen beim Schutz vor unzureichend gesicherten Papieren.
 
 ## Risiken und Grenzen
 
@@ -520,6 +545,22 @@ aktualisiert: 2026-12-11
 - Illiquidität der Märkte gilt bei vielen Risikomanagern als die wichtigste Quelle von Modellrisiko.
 - Risikomaße auf Basis der Verlustverteilung sollen durch Information aus hypothetischen Szenarien ergänzt werden, und vorausschauende Größen wie implizite Volatilitäten sollen neben statistischen Schätzungen in die Kalibrierung eingehen.
 - Operationelles Risiko hat für eine Bank keine Upside. Die Basel-II-Definition umfasst Rechtsrisiko und schließt strategisches Risiko und Reputationsrisiko aus. Verluste aus unglücklichen Managemententscheidungen, etwa vielen Fusionen der 1990er oder Bancassurance-Projekten, sind ausdrücklich nicht enthalten.
+- Die Annahmen dieser Theorien, darunter stetige Märkte, vollkommene Information und niedrige oder keine Transaktionskosten, sind unrealistisch.
+- Tabellenmodelle können durch Annahmen über die Zukunft eine Scheingenauigkeit erzeugen, der Graham misstraut hätte.
+- Generationen von Studenten wurde gelehrt, Wertpapieranalyse sei wertlos, Risiko sei Volatilität, und gute Ideen dürften nicht konzentriert werden.
+- Zwischen dem notwendig groben Charakter der Annahmen über Zinsen, Gewinnwachstum und Terminal Value und der hoch verfeinerten Mathematik von Williams klafft nach Graham möglicherweise eine zu große Lücke.
+- Aus der zunehmenden Instabilität der drei Referenzperioden auf noch größere künftige Instabilität zu schließen wäre tollkühn; ebenso unklug wäre die Rückkehr zur Überzeugung von 1925, man bewege sich stetig zu mehr Stabilität und Wohlstand.
+- Der Wandel ist eine zentrale Tatsache des finanziellen Universums; die Zeiten verlangen Vorsicht gegenüber jeder Theorie über die Zukunft.
+- Ähnlichkeiten und Unterschiede zwischen 1914 und 1939 machen eine Prognose der Zinsfolgen eines europäischen Kriegs zu riskant für Behagen.
+- LTCM rechnete jeden Trade mathematisch, und die bisherige Erfahrung sprach für günstige Chancen; der Fonds wurde trotzdem ausgelöscht, weil der Hebel zu hoch war und die Wetten thematisch gekoppelt waren.
+- Günstige Chancen verleihen nicht das Sicherheitselement, das eine Anlage verlangt.
+- Die Autoren vermeiden eine punktgenaue Wertdefinition, weil Prognosen praktisch begrenzt sind; eine Wertspanne genügt.
+- Die Jahre 1927–1933 sind so außergewöhnlich, dass sie kaum ein gültiger Maßstab für den Nutzen der Analyse sind; der Oktober 1929 überraschte klare Analysten nicht, das Ausmaß des folgenden Geschäftseinbruchs warf ihre Rechnungen aus der Bahn.
+- Der Buchwert allein sagt den Kursverlauf praktisch nicht voraus; gleicher Buchwert kann sehr verschiedene innere Werte bedeuten.
+- Es ist zweifelhaft, ob ein Anleger erfolgreich mit Anleihen handeln kann, um die Marktschwankungen einzufangen. Graham und Dodd sind skeptisch, dass irgendeine bezahlte Stelle verlässliche Prognosen der Marktbewegung von Anleihen oder Aktien liefern kann. Der Versuch, zugleich die Auswahl einzelner hochwertiger Anlagen und den Verlauf der Anleihekurse zu beraten, ist grundsätzlich unlogisch und verwirrend.
+- Wer das Handelsmoment in seine Anlageoperationen einführt, verlagert sein Interesse zwangsläufig in spekulative Richtung, auch wenn er gern genau zum richtigen Zeitpunkt kaufen und verkaufen würde, bevor die Kurse fallen.
+- Anlageverluste ballen sich in Depressionen, statt sich gleichmäßig über die Zeit zu verteilen. Deshalb gleicht das typische Anlagerisiko dem Brand- oder Seuchenrisiko, dem außergewöhnlichen und unberechenbaren Faktor, und nicht dem gewöhnlichen Risiko, das Feuer- oder Lebensversicherung kalkulieren.
+- Das Beispielmodell, reiner Zins 2 Prozent, eine 3-Prozent-Anlage mit einer Verlustchance von 1 zu 100 und eine 7-Prozent-Anlage mit dem Fünffachen oder 1 zu 20, unterstellt eine Präzision, die der Anleihemarkt nicht hat. Ein Jahr wie 1921, in dem fest verankerte Anleihen wegen hoher Geldsätze 7 Prozent trugen, zeigt, dass der Kupon das Ausfallrisiko nicht mechanisch abbildet.
 
 ## Beispiele
 
@@ -533,6 +574,10 @@ aktualisiert: 2026-12-11
 - Der Computer von Renaissance hatte am 24. Oktober 1989 das Timing entschieden, war aber nicht darauf programmiert, gut zu handeln. Die fehlerhafte Orderausführung trieb die Kurse.
 - Beispiele sind, Verluste mit einer Normalverteilung zu modellieren, obwohl die wahre Verteilung schwerschwänzig ist, oder Volatilitätscluster und Tail Dependence bei den Risikofaktoränderungen zu übersehen.
 - Gibson (2000) schreibt, jedes Finanzmodell sei definitionsgemäß eine vereinfachte und damit unvollkommene Darstellung der ökonomischen Welt und der Art, wie Agenten investieren, handeln oder finanzieren; deshalb unterliege jedes Risikomanagement-Modell in gewissem Maß dem Modellrisiko.
+- Die Barnsdall-Oil-Warrants wurden von Graham und Dodd richtig als unterbewertet erkannt, weil der Markt sie zum inneren Wert ansetzte. Einen Rahmen, sie ordnungsgemäß zu bewerten, lieferten die Autoren nicht.
+- Eine Box aus den 35er und 40er Calls und Puts ist bei Verfall immer 5 Dollar wert. Wer nur den einfachen Hebel sieht und das nicht durchrechnet, versteht das Geschäft der Gegenseite nicht.
+- Japanische Institute nahmen die gesamte Prämie mehrjähriger Nikkei-Puts sofort als Ertrag, in der Annahme, der Markt falle nie. Diese Annahme zerbrach mit dem Einbruch.
+- Subprime-Anleihen galten bei Investoren und Ratingagenturen als sicher, also als investment grade, wegen der Annahmen darüber, wie diese Hypotheken sich entwickeln würden. Manche Anleger erkannten, dass die Sicherheiten viel riskanter und stärker nach unten ausgesetzt waren, als die Käufer beim Erwerb der Credit Default Swaps ursprünglich annahmen. 2007 stiegen manche dieser Papiere auf mehr als das 50- oder 60-Fache des riskierten Betrags.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -542,6 +587,14 @@ aktualisiert: 2026-12-11
 - Für die Skalierung unbedingten VaRs über längere Horizonte funktioniert die Wurzel-der-Zeit-Regel nach Kaufmann (2004) oft gut. Für bedingtes VaR über kurze Horizonte legen McNeil und Frey (2000) Evidenz dagegen vor.
 - Yu (2005a) sieht die niedrigen Ausfallkorrelationen bedingt unabhängiger Modelle eher in der Modellierung der Zustandsvariablen begründet als im Ansatz selbst.
 - Das, Duffie und Kapadia finden in etwa 2000 Firmen keine wesentliche Ausfallhäufung über das doppelt stochastische Modell hinaus und halten ein Modell bedingt unabhängiger Ausfälle für das Kreditrisikomanagement möglicherweise für ausreichend; für Bewertung und Hedging von Portfolio-Kreditderivaten hält der Text Ausfallansteckung dagegen für relevant. Die empirischen Befunde werden als vorläufig bezeichnet.
+- Die Effizienzmarkthypothese behauptet, die Preise spiegelten stets und sofort alle verfügbare Information, im Widerspruch zu Graham und Dodd, für die Fundamentalanalyse großen Wert hat.
+- Das Capital Asset Pricing Model setzt Risiko und Rendite in Beziehung, verwechselt aber Volatilität oder Beta mit Risiko.
+- Die Modern Portfolio Theory besteht darauf, höhere erwartete Rendite komme nur mit größerem Risiko, und verwirft damit die Value-Philosophie und ihre langfristige risikoadjustierte Outperformance.
+- Statt Buffetts etwa fünfzigjährige Bilanz zu untersuchen, erklären Akademiker sie als Aberration.
+- Graham hätte die Vorstellung effizienter Märkte abgetan, in denen Information rasch streut, Menschen sie fehlerfrei verarbeiten und Preise sie sofort aufnehmen.
+- Die verbreitete Haltung, als Marks 1978 begann, High-Yield-Anleihen zu analysieren, hielt die Anlage in Anleihen und die Beurteilung der Zukunft für grundsätzlich unvereinbar. Umsichtiges Anleiheinvestieren sollte auf festen Schlüssen aus Vergangenheitsdaten beruhen, nicht auf Spekulation über künftige Ereignisse.
+- Marks hält Kreditrisiko für zukunftsgerichtet. Erhebliches Kreditrisiko lasse sich nur auf der Grundlage geschickter Urteile über die Zukunft intelligent tragen. Diese Lektion war 1940 noch zu lernen. Er übertrug den zukunftsorientierten Prozess der Aktienanalyse auf Anleihen unter Triple-B und eröffnete damit 1978 das High-Yield-Portfolio der First National City Bank.
+- Umfassende Abschlussanalyse ist nach Marks bei weitem nicht so wichtig wie einige wenige geschickte Urteile über die Aussichten der Firma.
 
 ## Eigene Erkenntnisse
 

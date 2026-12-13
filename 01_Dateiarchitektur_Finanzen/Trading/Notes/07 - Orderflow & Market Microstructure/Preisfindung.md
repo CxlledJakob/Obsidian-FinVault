@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Preisfindung
@@ -76,6 +76,9 @@ aktualisiert: 2026-12-01
 - Im sehr schnellen Markt kann der gesetzte Gleichgewichtspreis falsch sein. Dann kauft oder verkauft der Market Maker mehr, als er will.
 - Die andere Preisquelle ist der theoretische Modellwert. Darunter wird gekauft, darüber verkauft, und die Position dynamisch gehedgt.
 - Ein Market Maker setzt den Preis letztlich nicht. Seine Quotes folgen der aktuellen Aktivität, analog zu einem Thermometer. Nur kurz, meist zu Tagesbeginn bei wenig Information, können Quotes den Preis bestimmen.
+- Vor Anfang 2001 wurden US-Aktienkurse in Vielfachen von einem Sechzehntel und einem Achtzehntel eines Penny notiert. Seit dem 9. April 2001 werden alle US-Aktien dezimal notiert.
+- Die Dezimalisierung verringert die Reibungen im Preisfindungsprozess.
+- Statistical Arbitrageure ziehen ihre Gewinne aus diesen Reibungen und Ineffizienzen, weil sie überwiegend als Market Maker auftreten. So Sterge, Columbia, Januar 2008.
 
 ## Funktionsweise
 

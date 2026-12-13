@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Regulierungsrisiko
@@ -98,6 +98,16 @@ aktualisiert: 2026-11-29
 - Zu den Faktoren, um die Szenarien gebaut werden, gehört das Verhalten der Aufsicht, etwa wenn ein reguliertes Unternehmen ein neues Produkt oder eine neue Dienstleistung prüft.
 - Banken und Versicherungen müssen Buch-Eigenkapital als Anteil der Kredite oder anderer Assets auf oder über einer behördlich gesetzten Untergrenze halten. Firmen, die diese Kapitalgrenze verletzen, können von der Aufsicht übernommen werden und müssen den Betrieb einstellen.
 - Finanzdienstleister beobachten den Buchwert des Eigenkapitals und die zugehörigen Quoten genau, weil sich das Risiko ihrer Anlagen oder Positionen als Einbruch des Buch-Eigenkapitals zeigen kann.
+- Die Vorschriften der SEC verlangen die maßvollen Posten der Jahresgewinnrechnung in Formular 10 und in den folgenden Berichten auf Formular 10-K. Vor dem Securities and Exchange Act lieferte weniger als die Hälfte der Industriegesellschaften dieses Maß. Eisenbahnen und Versorger waren seit langem einheitlich ausreichend ausgewiesen.
+- Die New Yorker Börse hat Quartalsberichte mit wachsendem Nachdruck verlangt und ihre Forderungen bei der Notierung neuer oder zusätzlicher Papiere gewöhnlich durchsetzen können. Zuckergewinnung, Dünger und landwirtschaftliche Geräte gelten wegen saisonaler Ergebnisse als ausgenommen.
+- Im März 1936 schlug die Börse vor, alle notierten Gesellschaften sollten statt der üblichen Quartalsgewinne einen gleitenden Zwölfmonatsbetrag veröffentlichen. Der Vorschlag rief großen Widerstand hervor und wurde im nächsten Monat zurückgezogen.
+- Außerbörsliche Papiere unterliegen nicht der SEC. Die Börsen haben eine Gesetzesänderung zugunsten voller Offenlegung auch dort befürwortet, um einen aus ihrer Sicht unbilligen Vorteil zu beseitigen.
+- Der Public Utility Act von 1935 verlangt ähnliche Registrierungen für Holdinggesellschaften, von denen manche nicht unter die andere Gesetzgebung fallen.
+- 1933 bis 1938 untergruben Tarifregulierung und unmittelbarer staatlicher Wettbewerb neben der Inflationsfurcht das Vertrauen des Publikums in die öffentlichen Versorger.
+- Eisenbahnen und die meisten Versorger müssen Bundes- und Einzelstaatsbehörden detailliertere Angaben liefern als den Aktionären. Diese Berichte sind eine nützliche Ergänzung.
+- Zu den Hindernissen globaler Anlage gehören Beschränkungen des Kapitalverkehrs, abweichende Besteuerung, politische Stabilität sowie Sprache und Kultur. Sie haben nachgelassen, bleiben für viele Anleger aber Hindernisse.
+- Staatliche Regeln einzelner Wertpapiermärkte können ausländische Anlagen praktisch verhindern. Russo nennt als Beispiele Indien und China.
+- Abweichungen der impliziten Rendite zwischen Brauern verschiedener Länder können vom lokalen Regulierungsumfeld kommen, nicht nur von missverstandenen Abschlüssen oder anderen Verbraucherpräferenzen.
 
 ## Funktionsweise
 
@@ -116,6 +126,8 @@ aktualisiert: 2026-11-29
 
 - Einlagenversicherung zum fairen Preis ist wertneutral. Ein für alle Banken gleicher Satz, orientiert am durchschnittlichen Ausfall, belastet sichere Portfolios zu hoch und riskante zu niedrig und belohnt zusätzliche Risikofreude. Die Versicherung ist eine Put-Option auf das Kreditportfolio; variiert ihr Preis nicht mit der Volatilität, werden riskante Banken wertvoller und sichere weniger wertvoll.
 - Selbst variable Versicherungssätze können dem sich ändernden Risiko hinterherhinken. Subventionieren die Steuerzahler die Versicherung, werden alle Banken wertvoller.
+- Steuerbefreite Anleger wie Pensionsfonds und Stiftungen tun sich schwer, Quellensteuern zurückzuholen, die lokale Behörden auf ausländische Dividenden einbehalten. Steuerpflichtige Anleger können die gezahlte ausländische Steuer auf ihre US-Steuer anrechnen.
+- Viele ausländische Märkte erheben Gebühren und Steuern obendrauf auf Kommissionen, die hoch und fest bleiben.
 
 ## Beispiele
 
@@ -132,6 +144,13 @@ aktualisiert: 2026-11-29
 - Für Wells Fargo Anfang 2009 gibt es drei regulatorische Welten. Schnelle Rückkehr zur Normalität, Wahrscheinlichkeit 10 Prozent: die Krise geht schnell vorbei, die Kapitalquoten bleiben unverändert, Beta und Eigenkapitalrendite kehren auf Vorkrisenniveau zurück, Beta 1 und Eigenkapitalrendite 18,91 Prozent, Eigenkapitalkosten 9 Prozent, Eigenkapitalwert 126.294 Millionen Dollar.
 - Langsame Rückkehr, Wahrscheinlichkeit 60 Prozent: die Krise klingt langsam ab, höhere regulatorische Kapitalanforderungen senken die Eigenkapitalrendite auf 15 Prozent, höhere Volatilität hebt die Eigenkapitalkosten auf 10 Prozent, der Eigenkapitalwert beträgt 81.648 Millionen Dollar.
 - Neue Ordnung, Wahrscheinlichkeit 30 Prozent: die Krise zieht sich, die Kapitalregeln werden drastisch verschärft, die Eigenkapitalrendite fällt auf 12 Prozent, die Eigenkapitalkosten steigen auf 11 Prozent, der Eigenkapitalwert beträgt 53.582 Millionen Dollar.
+- Trico Products registrierte nicht und fiel aus der Notierung, vermutlich weil die Umsatzzahlen nicht geliefert werden sollten. Der Rückzug der Marlin Rockwell Corporation aus der Notierung 1938 dürfte denselben Grund haben.
+- Consolidated Gas of New York, später Consolidated Edison, war vor 1927 eine Geheimnisaktie, weil sie den Aktionären sehr wenig gab. Vollständige Daten zu Gesellschaft und Töchtern standen in den Jahresberichten der Public Service Commission of New York. Ähnlich berichteten die Mackay Companies den Aktionären keine Einzelheiten, der Interstate Commerce Commission aber erhebliche Information.
+- Nicht veröffentlichte Berichte beim Treuhänder der Mason City and Fort Dodge Railroad Company 4s zeigten, dass der Zins nicht verdient wurde und die Zahlung nur aus Politik der Chicago Great Western Railroad weiterlief. Die Anleihen waren viel verwundbarer, als allgemein vermutet wurde.
+- Der Bericht der United States Coal Commission von 1923, Untersuchungen der Federal Trade Commission über Versorger, Erdgas, Pipelines, Landmaschinen und Automobile, eine Pipeline-Studie von 1933 und die Fernmeldeuntersuchung zum American-Telephone-System ab 1935 haben zuvor unveröffentlichte Finanz- und Betriebsdaten geliefert.
+- Mitte der 1980er durften Russos Anleger in James Burroughs PLC, dem Hersteller von Beefeater's Gin, ein Aktientauschangebot von Whitbread gesetzlich nicht annehmen und nur Bargeld nehmen. Sie konnten an den späteren Übernahmen von Whitbread durch Allied Domecq und von Allied Domecq durch Pernod Ricard nicht teilnehmen und mussten Steuern auf einen unfreiwillig realisierten Gewinn zahlen.
+- Mitte der 1980er durften Nicht-Schweizer bei Nestlé keine echten Aktien kaufen, nur Participation Certificates. Dieselbe Beschränkung galt für Weetabix und für De Telegraaf.
+- Als wenige ausländische Firmen American Depositary Receipts in den USA hatten, konnten viele amerikanische Treuhänder im Ausland praktisch nicht anlegen, weil sie inländische Verwahrung brauchen. Manche Kunden dürfen nur ADRs halten.
 
 ## Unterschiedliche Quellenpositionen
 

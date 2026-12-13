@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # EBIT-Marge
@@ -152,6 +152,11 @@ aktualisiert: 2026-12-11
 - Die historischen EBIT-Quoten 2010 bis 2014 liegen bei 0,133, 0,145, 0,159, 0,124 und 0,133: Anstieg bis 2012 und scharfer Rückgang 2013 mit der großen Sachinvestition.
 - Die Margen steigen, solange der Umsatz schneller wächst als die vor allem fixen Kosten, und sie fallen, wenn nach der Investition die Fixkosten steigen.
 - Die sehr guten ersten Ergebnisse der Prognosegleichungen entstehen zum Teil aus hohem operativem und finanziellem Hebel. Ein Umsatzanstieg bei konstanten Fixkosten und Zinsen garantiert kräftige Gewinnverbesserungen, deshalb ist die Annahme konstanter Fixkosten zu revidieren.
+- Im Industrievergleich ist die Gewinnspanne, margin of profit, das Verhältnis des für den Anleihezins verfügbaren Nettos zum Umsatz.
+- Bei Bahnen gehört zu den Vergleichsposten das Verhältnis des Railway Operating Income, also des Nettos nach Steuern, zum Brutto, und das Verhältnis des Unterhalts zum Brutto.
+- Beim Versorgervergleich tritt an die Stelle des Unterhaltspostens das Verhältnis der Abschreibung zum Brutto. Ein zusätzlicher Posten kann das Verhältnis des Unterhalts zum Brutto zeigen, wo die Gesellschaften ihn veröffentlichen. Unterschiede in der Abschreibungsquote sind ebenso wichtig wie Unterschiede in den Unterhaltsquoten der Bahnen.
+- Abschreibungszahlen eignen sich nicht für exakte Vergleiche. Sie sind nur nützlich, um weite und offenkundige Unterschiede der verwendeten Sätze sichtbar zu machen.
+- Eine weite Differenz der Abschreibungsquote begründet die Vermutung, ein Werk sei übermäßig konservativ oder das andere nicht konservativ genug, aber diese Vermutung ist nicht als gegeben hinzunehmen. Die Frage ist so gründlich wie möglich zu prüfen.
 
 ## Funktionsweise
 
@@ -201,6 +206,8 @@ aktualisiert: 2026-12-11
 ## Risiken und Grenzen
 
 - Wer bei Firmen mit langfristigen operativen, strategischen oder finanziellen Problemen den laufenden Gewinn durch normalisierte Gewinne ersetzt, überbewertet sie.
+- Die Gewinne können überzeichnet sein, weil der Unterhalt unzureichend war oder nicht verdiente Dividenden von Töchtern einbezogen wurden. Die Posten zum Unterhalt und zum nicht ausgeschütteten Tochterergebnis sind deshalb mitzuprüfen.
+- Vor 1934, in den Depressionsjahren von Mitte 1930 bis Mitte 1933, hatte Granite City einen deutlichen Vorteil: sie verdiente und zahlte Dividenden, während Continental Steel mäßige Verluste auswies. In der jüngeren Rezession kehrte sich das Verhältnis genau um. Die Ergebnisse 1937 bis 1938 verdienen mehr Aufmerksamkeit als die weiter zurückliegenden, der Analyst sollte aber die Gründe der Verschiebung so weit wie möglich klären.
 
 ## Beispiele
 
@@ -284,6 +291,10 @@ aktualisiert: 2026-12-11
 - Ein Simulationsbeispiel setzt die operativen Margen als Gleichverteilung zwischen 0 und 35 Prozent an.
 - 2014 setzt sich die Gewinnrechnung von CEA aus 120 Millionen Dollar Umsatz, 80 Millionen fixen und 24 Millionen variablen Betriebskosten, 16 Millionen EBIT, 5 Millionen Zinsen, 11 Millionen Ergebnis vor Steuern, 4,40 Millionen Steuern und 6,60 Millionen Jahresüberschuss zusammen.
 - In der revidierten Rechnung betragen die Umsätze 2015 bis 2019 122,00, 123,56, 125,96, 127,62 und 130,52 Millionen Dollar, die fixen Betriebskosten 80, 80, 80, 82,45 und 82,45 Millionen und das EBIT 17,60, 18,85, 20,77, 19,65 und 21,97 Millionen.
+- Continental Steel und Granite City Steel, beide im Juli 1938 mit einem Stammkurs von 17, Dollarwerte in der Tabelle ohne die Tausender: die Gewinnspanne betrug im Durchschnitt der fünf Jahre bis zum 30. Juni 1938 bei Continental 4,7 Prozent und im Jahr bis zu diesem Datum 4,0 Prozent, bei Granite City 3,9 Prozent und im letzten Jahr einen Verlust. Der Umsatz lag bei 15.049 und 13.989 gegen 8.715 und 8.554, die Abschreibung bei 500 und 445 gegen 390 und 459, der für den Anleihezins verfügbare Netto bei 704 und 559 gegen 336 und 287 Verlust.
+- Die unterdurchschnittliche Geschäftslage im Jahr bis zum 30. Juni 1938 sprach dagegen, dieses eine Jahr zu stark zu gewichten. Deshalb werden Fünfjahresdurchschnitte neben den jüngsten zwölf Monaten gezeigt. Granite City berichtet kalenderjährlich, Continental nutzte 1934 bis 1938 sowohl den 30. Juni als auch den 31. Dezember als Geschäftsjahresende. Quartals- oder Halbjahreszahlen erlauben es, Durchschnitt und Zwölfmonatszahlen auf die Jahresmitte zu stellen.
+- Die operative Marge von Weetabix lag knapp unter 10 Prozent und war nach Branchenmaß noch bescheiden. Das ließ weiteres Margenpotenzial nach oben vermuten.
+- Der operative Gewinn je Aktie von Weetabix drehte von 2,2 Pence Verlust im Jahr 1982 auf 38,6 Pence Gewinn im Jahr 1986.
 
 ## Unterschiedliche Quellenpositionen
 

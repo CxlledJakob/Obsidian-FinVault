@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Trend-Following-System
@@ -66,6 +66,18 @@ aktualisiert: 2026-11-29
 - Beispiel 1.1 erzeugt eine Renditereihe mit der Kurtosis der TU-Futures, aber ohne serielle Autokorrelationen, und trifft in 12 Prozent der Zufallsziehungen die Renditen der TU-Momentum-Strategie.
 - Der kumulierte Verlust aufeinanderfolgender Verlustpositionen kann trotz begrenztem Einzelverlust ruinös sein.
 - Momentum-Strategien überstehen Risiken und können in ihnen gedeihen, schnitten aber in der Folge riskanter Ereignisse schlecht ab.
+- Gilt ein Trend und ist der Kurs derzeit niedrig, wird jetzt leerverkauft und später noch tiefer gekauft. Ist der Kurs hoch, wird jetzt gekauft und später höher verkauft.
+- Trendende Kurse haben Momentum. Die Strategie heißt dann Momentum-Strategie.
+- Ursachen sind die langsame Diffusion von Information, geänderte Gewinnerwartungen mit PEAD, die schrittweise Ausführung großer Orders und Herdenverhalten.
+- Die schrittweise Großorder aus Liquiditätsbedarf oder privaten Entscheidungen erklärt wahrscheinlich die meisten Fälle von kurzfristigem Momentum.
+- Wettbewerb verkürzt den Horizont, über den der Trend anhält. Nach dem Gleichgewichtspreis sind neue Einstiege unprofitabel.
+- Momentum aus Liquiditätsbedarf und aus der Herde hat keinen zuverlässig schätzbaren Horizont und lässt sich darauf nicht profitabel handeln.
+- Prognosen von Volatilitätsregimen mit GARCH helfen Optionshändlern und geben einem Aktien-Trendfolge-System keine Hilfe.
+- Manche Hochfrequenzstrategien sind trendfolgend, andere mean-reverting. Manche sind marktneutrale Paarhändler, andere direktionale Long-only-Händler.
+- Im Allgemeinen nutzen sie winzige Ineffizienzen oder stellen vorübergehend Liquidität gegen eine kleine Gebühr.
+- Die feste Haltedauer ist der Standardausstieg auch für ein Momentum-Modell. Sie wird typischerweise kürzer, wenn mehr Händler die Gelegenheit aufgreifen.
+- Ein Ausstieg, sobald ein jüngeres Einstiegssignal gegen die Position steht, ist bei Momentum aus der Modelllogik begründet und ersetzt einen willkürlichen Stop-Preis.
+- Die Jahr-für-Jahr-Strategie nach Heston und Sadka 2007 ist eine saisonale Trendstrategie: jeden Monat die Titel kaufen, die im selben Monat des Vorjahres am besten waren, und die damals schlechtesten leerverkaufen.
 
 ## Funktionsweise
 
@@ -123,6 +135,8 @@ aktualisiert: 2026-11-29
 - Tabelle 6.1, Fama und Blume (1966) sowie Jensen und Bennington (1970), nennt Strategie-Rendite, Buy-and-hold, Tradezahl und Rendite nach Kosten: 0,5 Prozent ergibt 11,5 gegen 10,4 Prozent, 12.514 Trades, nach Kosten minus 103,6 Prozent; 1 Prozent ergibt 5,5 gegen 10,3, 8.660, minus 74,9; 2 Prozent ergibt 0,2 gegen 10,3, 4.764, minus 45,2; 3 Prozent ergibt minus 1,7 gegen 10,1, 2.994, minus 30,5.
 - Weiter in derselben Tabelle: 4 Prozent ergibt 0,1 gegen 10,1 Prozent, 2.013 Trades, nach Kosten minus 19,5 Prozent; 5 Prozent ergibt minus 1,9 gegen 10,0, 1.484, minus 16,6; 6 Prozent ergibt 1,3 gegen 9,7, 1.071, minus 9,4; 7 Prozent ergibt 0,8 gegen 9,6, 828, minus 7,4; 8 Prozent ergibt 1,7 gegen 9,6, 653, minus 5,0; 9 Prozent ergibt 1,9 gegen 9,6, 539, minus 3,6; 10 Prozent ergibt 3,0 gegen 9,6, 435, minus 1,4.
 - Die längeren Filter derselben Tabelle: 12 Prozent ergibt 5,3 gegen 9,4 Prozent, 289 Trades, nach Kosten 2,3 Prozent; 14 Prozent ergibt 3,9 gegen 10,3, 224, 1,4; 16 Prozent ergibt 4,2 gegen 10,3, 172, 2,3; 18 Prozent ergibt 3,6 gegen 10,0, 139, 2,0; 20 Prozent ergibt 4,3 gegen 9,8, 110, 3,0.
+- Vor 2002 lag ihre durchschnittliche Jahresrendite über 13 Prozent vor Transaktionskosten. Der Autor findet den Effekt danach verschwunden.
+- Sein Backtest auf dem S&P-500-Bestand vom 23. November 2007, mit Survivorship Bias, ergibt minus 0,9167 durchschnittliche Jahresrendite und eine Sharpe Ratio von minus 0,1055. Die jüngsten fünf Jahre sind noch schlechter.
 
 ## Unterschiedliche Quellenpositionen
 

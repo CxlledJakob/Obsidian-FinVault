@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Drawdown-Duration
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-11
 
 - Die Drawdown-Dauer, Time under Water, ist die Zeit zwischen einem Höchststand und dem Moment, in dem der Gewinn den vorherigen Höchststand wieder übertrifft.
 - Bacon nennt die Drawdown-Dauer Recovery Time: die Zeit, bis ein einzelner Drawdown oder der Maximum Drawdown wieder auf das Ausgangsniveau zurückgeholt ist.
+- Die Maximum-Drawdown-Duration ist die längste Zeit, die die Equity-Kurve brauchte, um Verluste wieder aufzuholen.
 
 ## Kernaussagen
 
@@ -30,11 +31,16 @@ aktualisiert: 2026-12-11
 - Die Lake Ratio von Seykota (2003) verbindet Drawdown-Größe und Drawdown-Dauer: das Volumen der Täler der Performancekurve geteilt durch das Gesamtvolumen unter der kumulierten Rendite. Niedrigere Lake Ratios sind besser.
 - Die Lake Ratio gleicht frühe hohe Peaks zum Teil aus, weil sie Dauer und Zeitpunkt der Peaks berücksichtigt.
 - Das Talvolumen der Lake Ratio entspricht dem Pain Index. Die Peak Ratio ist die Inverse der Lake Ratio und liegt näher an den üblichen Rendite-Risiko-Ratios.
+- Maximum Drawdown und Maximum-Drawdown-Duration fallen typischerweise nicht auf denselben Zeitraum.
+- In Abbildung 2.1 läuft der längste Drawdown von etwa Februar 2001 bis etwa Oktober 2002, die Maximum-Drawdown-Duration beträgt also etwa 20 Monate.
 
 ## Funktionsweise
 
 - Die Dauer wird in Jahren gemessen.
 - Die Time under Water wird zusammen mit der Drawdown-Reihe aus einer Renditefolge oder aus einer Dollar-Performance berechnet.
+- Die Dauer des laufenden Drawdowns ist 0, wenn der Drawdown an diesem Tag 0 ist, sonst die Dauer des Vortags plus 1. Die maximale Drawdown-Dauer ist das Maximum dieser Reihe.
+- Die High-Watermark zum Tagesende ist die bis dahin maximale kumulierte Rendite der Strategie.
+- High-Watermark und Drawdown aus der Kurve der kumulierten Rendite sind gleichwertig zur Rechnung aus der Equity-Kurve, weil das Eigenkapital das Anfangskapital mal eins plus die kumulierte Rendite ist.
 
 ## Voraussetzungen
 
@@ -50,6 +56,8 @@ aktualisiert: 2026-12-11
 - Eine niedrige Sharpe Ratio zusammen mit einer langen Drawdown-Dauer zeigt, dass die Strategie nicht konsistent ist.
 - Die lange Drawdown-Dauer macht es unwahrscheinlich, dass die Strategie eine Cross-Validation besteht.
 - Strategien, deren maximale Drawdown-Dauer länger ist, als man selbst oder die Investoren aushalten können, lohnen den Backtest nicht.
+- Als Faustregel gilt: dauert ein Drawdown vier Monate oder länger, ist eine hohe Sharpe Ratio unwahrscheinlich.
+- Auch ohne veröffentlichte Zahlen lässt sich die Dauer an der Equity-Kurve schätzen.
 
 ## Risiken und Grenzen
 
@@ -57,6 +65,8 @@ aktualisiert: 2026-12-11
 ## Beispiele
 
 - Das Beispiel nennt 30 Prozent annualisierte Backtest-Rendite, eine Sharpe Ratio von 0,3 und eine maximale Drawdown-Dauer von zwei Jahren. Die hohe Durchschnittsrendite kann ein Zufall sein und wiederholt sich live wahrscheinlich nicht.
+- Im Beispiel long IGE und short ein gleich großer Dollarbetrag SPY, vom Schluss des 26. November 2001 bis zum Schluss des 14. November 2007, beträgt die maximale Drawdown-Dauer 497 Handelstage.
+- Abbildung 3.1 markiert an der Kurve der kumulierten Renditen diese Dauer von 497 Tagen zusammen mit einem maximalen Drawdown von 10,53 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Margendruck
@@ -34,6 +34,10 @@ aktualisiert: 2026-12-01
 - Nach der Deregulierung durften die Zinsen auf die Einlagen mit den Marktzinsen schwanken, während die meisten Assets als Wohnungsbaudarlehen feste Zinsen trugen; bei vielen stiegen die Refinanzierungskosten über die Asset-Rendite, die Zinsspanne wurde negativ, und die Branche verlor Geld.
 - Thrifts mit niedrigen Overhead-Kosten sind Hochkosteninstituten vorzuziehen, weil sie profitabler sind und bei engen Zinsspannen mehr Flexibilität haben.
 - Erträge aus der wiederkehrenden Spanne zwischen Kreditzins und Einlagenzins sind weit wertvoller als einmalige Gewinne oder volatile Erträge aus Kreditvergabegebühren.
+- Korrigierende Kräfte senken Gewinne, wo sie im Verhältnis zum Kapital übermäßig sind, und stellen sie wieder her, wo sie verschwunden sind. Das gilt für das allgemeine Geschäft und für einzelne Branchen.
+- Branchen mit sich entwickelnder Nachfrage können durch ein noch schnelleres Wachstum des Angebots zerrüttet werden. Das gilt für Radio, Luftfahrt, elektrische Kühlung, Busverkehr und Seidenstrümpfe.
+- Zurückbleibende Branchen 1923 bis 1929 litten gewöhnlich unter konkurrierenden Produkten oder Diensten, so Kohle, Baumwollwaren und Bahnen, oder unter übermäßiger Produktion und zerrüttenden Handelspraktiken, so Papier, Nutzholz und Zucker.
+- Die Gewinne kleinerer Ölförderer entstehen vor allem aus erzieltem Preis und Fördermenge, und beide werden künftig voraussichtlich radikal anders sein als in der Vergangenheit.
 
 ## Funktionsweise
 
@@ -62,6 +66,9 @@ aktualisiert: 2026-12-01
 - Der Umsatz in Tausend Dollar stieg von 3.891.500 im Jahr 2000 auf 4.791.866 im Jahr 2003 und ging 2004 auf 4.721.538 zurück. Im April 2005 stuften alle drei großen Agenturen die Anleihen auf Junk herab.
 - Bei Fruit of the Loom brachten Kostensenkung und die Verlagerung der Produktion Qualitätsprobleme und Schwierigkeiten bei der Lagersteuerung. Die Nettogewinnmarge betrug 1999 nur 1,4 Prozent nach minus 22,8 Prozent im Jahr 1997.
 - In der Pro-forma-Übung fällt die operative Marge im pessimistischen Szenario auf 2 Prozent, während der Umsatz jährlich um 4 Prozent sinkt und der Asset Turnover wegen unflexibler Vermögenswerte auf 0,98 zurückgeht.
+- United States Steel verdiente vor Abschreibung je Tonne Fertigstahl 1929 16,90 Dollar und wies 1932 einen Fehlbetrag von 3,54 Dollar je Tonne aus. Der Zehnjahresdurchschnitt 1923 bis 1932 lag bei 11,03 Dollar. Die normale Rechnung setzt 12,50 Dollar je Tonne bei 100 Dollar Roherlös an.
+- Die enttäuschenden Ergebnisse 1934 bis 1939, im Durchschnitt nicht mehr als 14 Cent je Aktie, werden vor allem mit viel höheren Stückkosten und einer niedrigeren durchschnittlichen Produktion erklärt, während die Verkaufspreise im Ganzen gut gehalten wurden.
+- Im Ölgeschäft hat der fördernde Teil offenbar den größten Teil der Gewinne erbracht; Raffination und Vertrieb verdienten auf ihre Investition wenig oder nichts. Wäre der Gewinn der Maßstab des Werts, fiele der größte Teil des Kurses einer typischen Ölaktie auf die Förderung, und je Barrel wäre eine vergleichsweise hohe Depletion nötig. Nach Buchwerten wären Raffination und Vertrieb groß und die Depletion kleiner. Diese Teilung der Ertragskraft ist künstlich und nicht als dauerhaft anzusehen.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Earnings Yield
@@ -22,6 +22,10 @@ aktualisiert: 2026-12-11
 - Die Earnings Yield des Marktes zerfällt in die Dividendenrendite und die einbehaltene Gewinnrendite.
 - Das Kurs-Gewinn-Verhältnis ist der Kehrwert des E/P-Verhältnisses, das auch Earnings Yield heißt.
 - Die erwartete Gewinnrendite, Forward-Gewinn geteilt durch den Kurs, ist der Kehrwert des Forward-Kurs-Gewinn-Verhältnisses.
+- Die Earnings Ratio, der Earnings Return oder die Earnings Yield ist das Verhältnis des Jahresgewinns zum Marktpreis; eine Aktie, die 6 Dollar verdient und zu 50 steht, hat eine Earnings Yield von 12 Prozent.
+- Der Ausdruck Earnings Basis hat dieselbe Bedeutung wie Earnings Ratio.
+- Die Dividend Ratio, der Dividend Return oder die Dividend Yield ist das Verhältnis der gezahlten Dividende zum Marktpreis; eine Aktie, die jährlich 6 Dollar zahlt und zu 120 steht, hat eine Dividend Ratio von 5 Prozent.
+- Der Ausdruck Dividend Basis ist mehrdeutig, weil er bald den Satz und bald das Verhältnis meint.
 
 ## Kernaussagen
 
@@ -87,6 +91,27 @@ aktualisiert: 2026-12-11
 - Die Durchschnittskurse von AFS, jeweils aus Hoch und Tief, lauten 37,83, 46,46, 55,42 und 72,06 Dollar je Aktie für 2010 bis 2013. Die Höchstkurse sind 47,86, 56,86, 65,62 und 92,03, die Tiefstkurse 27,80, 36,06, 45,22 und 52,09 Dollar.
 - Zahlt eine Firma mit konstantem Gewinnstrom den gesamten Gewinn als Dividende aus, ist die Gewinnrendite E/P0 gleich der erwarteten Rendite, und das Kurs-Gewinn-Verhältnis ist ihr Kehrwert.
 - Werden nicht alle Gewinne ausgeschüttet und wachsen die Gewinne, können Kurs-Gewinn-Verhältnis und erwartete Rendite auseinanderfallen. Es bleibt eine grobe allgemeine Beziehung.
+- Sind die niedrigen Anleiherenditen dauerhaft, müssen die durchschnittlichen Aktienrenditen entsprechend sinken und der Wert eines Dollars erwarteter Ertragskraft gegenüber 1923–1925 steigen.
+- Die großzügigere Gewinnbewertung 1936–1938 am Dow Jones scheint durch die Änderung des langfristigen Zinses gerechtfertigt.
+- Fällt der Zins aber mit dem Ende der säkularen Expansion und mit sinkender durchschnittlicher Rentabilität des eingesetzten Kapitals zusammen, können die Belastungen den Vorteil niedriger Zinsen überwiegen, und ein typischer Dollar Ertragskraft 1936–1938 war dann nicht wirklich mehr wert als anderthalb Jahrzehnte zuvor.
+- Die langfristige Attraktivität von Stammaktien lag darin, dass sie auf ihre Kosten mehr verdienten als den Anleihezins; typisch war eine Aktie, die 10 Dollar verdiente und zu 100 stand.
+- Sobald der Kurs im Verhältnis zu den Gewinnen stark stieg, verschwand dieser Vorteil und mit ihm die gesamte theoretische Grundlage für Anlagekäufe von Stammaktien.
+- Die Bedingung, von der diese Attraktivität abhing, war, dass die Gewinne im Schnitt etwa 10 Prozent des Marktpreises betragen hatten; der Ansturm auf die Aktien selbst erzeugte davon verschiedene Bedingungen.
+- 1929 zahlten Anleger 200 Dollar je Aktie für einen Titel, der 8 Dollar verdiente, und kauften damit eine Ertragskraft nicht über dem Anleihezins, ohne den zusätzlichen Schutz eines vorrangigen Anspruchs.
+- Auf eine gute Stammaktie waren 6 Prozent laufende Rendite der Standard, gegenüber 4,5 Prozent auf eine erstklassige Anleihe.
+- Die New-Era-Vertreter nahmen die vergangene Performance als Grund, das 20- bis 40-Fache der Gewinne zu zahlen, und drehten damit eine tragfähige Prämisse in einen unhaltbaren Schluss.
+- Ein Multiplikator über etwa 20, also eine Gewinnbasis von weniger als 5 Prozent, trägt das Papier aus der Spanne der Anlagepreise.
+- Für Einkommen aus erstklassigen Anlagen ist eine niedrigere Gewinnrendite anzusetzen als für schwankende operative Gewinne. Bei Northern Pipe Line wurde der Zins- und Mietertrag zu 5 Prozent kapitalisiert, der Pipeline-Gewinn wegen des unbefriedigenden Trends zu 15 Prozent.
+- Der Markt bewertete das Zinseinkommen von Lackawanna Securities 1932 auf etwa 10 Prozent und setzte die zugrunde liegenden Glen-Alden-Anleihen damit nur mit 37 Cent je Dollar an.
+- Erstklassige Anlagen von 80 Dollar je Aktie erbringen etwa 3,20 Dollar. Auf einer Gewinnbasis von 10 Prozent, dem Zehnfachen, wären diese 80 Dollar nur 32 Dollar wert.
+- Ausgangspunkt des Vergleichs von Bahnstammaktien, und von Vorzügen, die ihnen gleichzustellen sind, ist der auf den Marktpreis verdiente Prozentsatz. Er kann mehr oder weniger wichtig durch die Unterhaltsquote und durch nicht ausgeschüttete Tochtergewinne oder -verluste eingeschränkt werden.
+- Im Industrievergleich ist der auf den Marktpreis der Stammaktie verdiente Prozentsatz eine führende Größe, und fast gleiche Aufmerksamkeit gebührt dem auf die gesamte Kapitalisierung verdienten Prozentsatz.
+- Es ist nicht sicher, eine Stammaktie deshalb vorzuziehen, weil ihre Gewinnquote über dem Branchendurchschnitt liegt, wenn nicht auch der auf die gesamte Kapitalisierung verdiente Prozentsatz höher liegt. Zeigt das Unternehmen mit dem schwächeren Gewinnausweis einen viel größeren Umsatz je Dollar Stamm-Marktwert, kann es bei einer allgemeinen Geschäftsverbesserung die besseren spekulativen Möglichkeiten haben.
+- Ein angezeigter Normalwert für eine diversifizierte Liste führender Stammaktien, zum Beispiel die des Dow-Jones Industrial Average, entsteht durch einen geeigneten Multiplikator auf die Durchschnittsgewinne. Der Multiplikator kann der Kapitalisierung der Gewinne zum etwa Zweifachen des aktuellen Zinses erstklassiger Industrieanleihen entsprechen. Der Durchschnitt umfasst gewöhnlich sieben bis zehn Jahre. Außergewöhnliche Verhältnisse wie 1931 bis 1933 können ein anderes Verfahren nahelegen, etwa den Durchschnitt ab 1934, wenn man 1939 oder später arbeitet.
+- Zwei Stammaktien, von denen eine spekulativ und die andere konservativ kapitalisiert ist, dürfen anhand der auf den Kurs verdienten Quote nicht verglichen werden. Sie reagieren auf bessere und auf schlechtere Verhältnisse ganz verschieden, sodass ein Vorteil unter den geltenden Bedingungen leicht verloren geht, wenn sich die Verhältnisse ändern.
+- In der Zwischenzeit, in der die durchschnittlichen Kurse keine eindeutigen Zeichen geben, zu niedrig oder zu hoch zu sein, finden sich gewöhnlich Stammaktien, die statistisch eindeutig unterbewertet scheinen. Sie fallen in der Regel in zwei Klassen: solche mit hohem laufendem und durchschnittlichem Gewinn im Verhältnis zum Marktpreis, und solche mit einem leidlich befriedigenden Gewinnausweis, die niedrig im Verhältnis zum Netto-Umlaufwert notieren.
+- Für erstklassige Anleihen gibt es keine ebenso klar gezogenen Maßstäbe, wann ihre Kurse billig oder teuer sind, wie sie der Earnings-Ratio-Test bei Stammaktien liefert. Verkäufe nahe dem Hoch und Rückkäufe nahe dem Tief der Anleihezyklen müssten sich vor allem an einer Technik der Markteinschätzung orientieren, die von der Anlage ziemlich weit entfernt scheint.
+- Standardwerte reagieren fast immer schnell auf Änderungen der berichteten Gewinne und übertreiben regelmäßig die Bedeutung der Schwankungen von Jahr zu Jahr. Bei weniger bekannten Titeln kann der Kurs der Statistik weit hinterherhinken, wenn das Interesse der Operateure fehlt, oder extrem darauf reagieren, wenn Interesse geweckt wird.
 
 ## Funktionsweise
 
@@ -107,9 +132,24 @@ aktualisiert: 2026-12-11
 - Ob der Gewinn je Aktie zu- oder abnimmt, ist völlig unabhängig davon, ob der Kurs über oder unter dem erwarteten Wert liegt: der Rückkauf einer überbewerteten Aktie kann den Gewinn je Aktie erhöhen und den Wert der Verbleibenden senken, der Rückkauf einer unterbewerteten Aktie kann den Gewinn je Aktie senken und ihren Wert erhöhen.
 - Zuschreibung oder Verwässerung des Gewinns je Aktie hat nichts damit zu tun, ob ein Rückkauf ökonomisch sinnvoll ist, denn über Ersteres entscheiden Kurs-Gewinn-Verhältnis und Zins, über Letzteres Kurs und erwarteter Wert.
 - Es widerspricht der ökonomischen Logik, Rückkäufe von Aktien mit hohem Kurs-Gewinn-Verhältnis pauschal als schlecht und solche mit niedrigem pauschal als gut zu bezeichnen.
+- Eine Stammaktie A mit durchschnittlichen Aussichten, die 7 Dollar verdient und 5 Dollar zahlt, sollte zu 100 stehen: 7 Prozent Earnings Ratio und 5 Prozent Dividendenrendite.
+- Eine ähnliche Aktie B, die ebenfalls 7 Dollar verdient, aber nur 4 Dollar zahlt, sollte unter 100 stehen, irgendwo zwischen 80, das eine Dividendenrendite von 5 Prozent ergibt, und 100, das eine Earnings Yield von 7 Prozent ergibt, und eher näher an der unteren Grenze.
+- Eine faire Annäherung für B ist etwa 90, dort beträgt die Dividendenrendite 4,44 Prozent und die Earnings Ratio 7,78 Prozent; wer bei der Dividendenrendite ein kleines Zugeständnis unter den Standard macht, darf eine mehr als entsprechende Steigerung der Ertragskraft über den Standard verlangen.
+- Eine ähnliche Aktie C, die 7 Dollar verdient und 6 Dollar zahlt, hat als Obergrenze 120, wo die Dividend Ratio die Standard-5-Prozent erreicht, die Earnings Ratio aber nur 5,83 Prozent beträgt; der angemessene Preis liegt näher an der unteren als an der oberen Grenze, etwa bei 108, mit 5,56 Prozent Dividendenrendite und 6,48 Prozent Earnings Ratio.
+- Nicht ausgeschüttete Gewinne neigen dazu, für den Aktionär einen Teil ihres wirksamen Werts zu verlieren.
+- Die Erfahrung bestätigt das Markturteil, dass ein Dollar Gewinn dem Aktionär mehr wert ist, wenn er als Dividende gezahlt wird, als wenn er dem Surplus zugeführt wird.
+- Durchschnittsgewinne von weniger als 5 Prozent auf den Marktpreis können diesen Preis nicht rechtfertigen und liefern nicht die Sicherheitsmarge, die mit der Stellung des Anlegers verbunden wird. Ein Kauf auf dieser Basis erwartet größere künftige Gewinne und ist spekulativ.
+- Käufe der Liste, wenn die Aktien mit erheblichem Abschlag vom Normalwert zu haben sind, etwa zu zwei Dritteln dieses Werts, oder auf einer Abwärtsskala ab etwa 80 Prozent des Normalwerts. Verkäufe, wenn der Preis wesentlich darüber liegt, etwa ein Drittel höher, oder auf einer Skala 20 bis 50 Prozent höher.
+- Einen Tausch von einem Wertpapier in ein anderes sollte der Analyst Besitzern zur Anlage nur nahelegen, wenn die statistische Überlegenheit recht eindrucksvoll ist. Als willkürliche Regel: es sollte guten Grund zur Annahme geben, dass der Anleger durch den Tausch mindestens 50 Prozent mehr für sein Geld bekommt. Spekulanten gegenüber sind Tauschvorschläge bei Stammaktien zu vermeiden, außer vielleicht mit nachdrücklichem Haftungsausschluss für die folgende Marktbewegung.
+- Eine niedrigere Dividendenrendite einer Stammaktie ist gewöhnlich kein starkes Gegenargument, weil die Dividende sich in der Regel innerhalb angemessener Zeit der Ertragskraft anpasst. Auch wo über längere Zeit überkonservativ ausgeschüttet wird, besteht eine klare Tendenz, dass der Kurs über kurz oder lang die Ertragskraft spiegelt.
 
 ## Risiken und Grenzen
 
+- Relative Beliebtheit und relative Marktaktivität hängen nicht mit dem inneren Wert zusammen und üben trotzdem eine starke und oft anhaltende Wirkung auf die Notierung aus. Der Analyst muss sie respektvoll beachten. Seine Arbeit würde entwertet, wenn er immer den aktiveren und den beliebteren Titel vorzöge.
+- Je weniger homogen die Gruppe, desto mehr Gewicht müssen die qualitativen Faktoren bekommen, und desto vergänglicher kann eine statistische Überlegenheit sein. Hochgradig homogen sind, mit Ausnahmen für Verkehr und Geografie, insbesondere die Pocahontas-Weichkohlebahnen, die Eisenbahnen, ebenso die größeren Licht-, Wärme- und Stromversorger und die Erzeuger von Rohstoffen und anderen standardisierten Produkten, bei denen der Markenname eine geringe Rolle spielt, darunter Zucker, Kohle, Metalle, Stahlerzeugnisse, Zement und bedruckte Baumwollstoffe. Größere Ölgesellschaften sind ziemlich homogen, kleinere nicht, weil Produktion, Reserven und erzielter Preis sich plötzlich stark ändern können. Heterogen sind Hersteller beworbener Markenwaren, weil eine Firma häufig auf Kosten der Wettbewerber gedeiht. Bei den Automobilherstellern wechselte die relative Stellung fortlaufend und ausgeprägt. Eine Zwischenstellung haben die größeren Reifen-, Tabak- und Schuhhersteller.
+- Die mathematische Genauigkeit der Vergleichstabellen macht die angezeigten Schlüsse nicht ebenso genau. Die Vergleichstechnik mindert manche Gefahren der Arbeit, nimmt aber weder die Wechselfälle der Zukunft noch die Sturheit des Aktienmarkts noch die Folgen eigener, oft unvermeidlicher Informationslücken weg. Der Analyst muss erwarten, oft falsch zu erscheinen und gelegentlich falsch zu liegen. Mit Intelligenz und Umsicht sollten seine Gesamtergebnisse besser sein als die Vermutungen oder oberflächlichen Urteile des typischen Aktienkäufers.
+- Wirkt ein Gewinn irreführend und lässt er sich nicht hinreichend berichtigen, darf er nicht als Vergleichsbasis dienen. Schlüsse aus unzuverlässigen Zahlen sind selbst unzuverlässig. Der Nettogewinn ist um bekannte Verzerrungen und Auslassungen zu berichtigen, einschließlich nicht ausgeschütteter Gewinne oder Verluste von Töchtern.
+- Der Verlust an Zinsen zwischen Verkauf und Rückkauf ist ein starker Abzugsposten, wenn Anleiheinvestoren versuchen, die Hochs und Tiefs der Anleihezyklen zu handeln. Der Nettovorteil reicht nach Ansicht von Graham und Dodd nicht, die psychologischen Gefahren auf sich zu nehmen, die entstehen, wenn der Anleger das Gewicht auf Marktbewegungen legt.
 
 ## Beispiele
 
@@ -123,6 +163,22 @@ aktualisiert: 2026-12-11
 - Bei Vollkostenaktivierung lauten die E/P-Verhältnisse minus 0,012, 0,029, 0,101 und 0,097; bei Successful Efforts minus 0,035, 0,018, 0,098 und 0,096.
 - Die Preise in diesen E/P- und Kurs-Buchwert-Verhältnissen sind innere Werte aus der Prognose der Cashflows der Simulation.
 - Die laufende Dividendenrendite von CEA am Ende von 2014 beträgt 5,35 geteilt durch 138 gleich 3,9 Prozent. Der Gewinn je Aktie ist 6,60 Dollar, die Dividende 5,35 Dollar, gerechnet als 6,60 minus 1,25.
+- Auf Basis der Durchschnittsgewinne 1934–1939 notierten die guten Aktien etwa zwei- bis dreimal so hoch wie die übrigen Titel.
+- Electric Power & Light hatte 1925 bis 1929 einen Fünfjahresdurchschnitt von 1,98 Dollar je Aktie und ein Hoch 1929 von 86 5/8; Bangor & Aroostook 7,71 Dollar und 90 3/8; Chicago Yellow Cab 4,94 Dollar und 35.
+- Der Markt hielt die Electric-Power-Aktie für mehr als doppelt so viel wert wie Chicago Yellow Cab, obwohl Cab 1929 je Aktie 50 Prozent mehr verdiente und der Durchschnittsgewinn um 150 Prozent höher lag.
+- Der Kurs von American Sugar Refining wurde 1907 bis 1913 durch den Satz von 7 Dollar beherrscht, obwohl die Gewinne je Aktie von 10,22 Dollar 1907 über 18,92 Dollar 1911 bis zu einem Fehlbetrag von 0,02 Dollar 1913 schwankten und die Jahresspanne eng blieb, von 138 bis 93 im Jahr 1907 bis 118 bis 100 im Jahr 1913.
+- Der Kurs von Atchison wurde 1916 bis 1925 durch den Satz von 6 Dollar beherrscht, obwohl die Ertragskraft gut gehalten wurde und stieg, von 14,74 Dollar 1916 auf 17,19 Dollar 1925, während die Spanne von 109 bis 100 auf 141 bis 116 ging.
+- Auf den Stammkurs von Dezember 1938 verdienten General Electric 1929 bis 1938 im Durchschnitt 2,9 Prozent, höchstens 5,1 und mindestens 0,9 Prozent, und 1934 bis 1938 ebenfalls 2,9 Prozent. Coca-Cola: 2,7, höchstens 4,5, mindestens 1,6 und für 1934 bis 1938 3,5 Prozent. Johns-Manville: 2,0, höchstens 7,7, im Minimum ein Fehlbetrag und für 1934 bis 1938 2,7 Prozent.
+- Gruppe B, spekulativ wegen des unregelmäßigen Ausweises: Goodyear verdiente auf den Stammkurs 1929 bis 1938 im Durchschnitt 3,1 Prozent, höchstens 27,2, im Minimum ein Fehlbetrag, 1934 bis 1938 3,6 Prozent. Simmons 2,5, 13,0, Fehlbetrag und 5,1 Prozent. Youngstown Sheet and Tube 1,3, 31,8, Fehlbetrag und 3,9 Prozent.
+- Gruppe C: Adams-Millis 15,7 Prozent Durchschnitt 1929 bis 1938 auf den Stammkurs, höchstens 23,0, mindestens 4,9, und 1934 bis 1938 14,1 Prozent. American Safety Razor 13,7, 18,2, 7,7 und 14,9 Prozent. J. J. Newberry 10,7, 17,5, 3,1 und 14,9 Prozent.
+- A. E. Staley verdiente 32,8 Prozent auf den Stammkurs vom Januar 1933, American Maize Products 9,4 Prozent. Die Durchschnittsgewinne 1927 bis 1932 von etwa 900.000 gegen 615.000 Dollar waren 14,6 gegen 10,3 Prozent der Kapitalisierung von 1933.
+- American Water Works verdiente auf den Höchstkurs, Basis 1921, 1921 56,6 Prozent, 1923 30,6, 1924 4,7 und 1929 2,04 Prozent. Das Verhältnis der Prozentzahlen 1929 zu 1921 beträgt 0,037 zu 1.
+- Union Pacific verdiente 1922 9,1 Prozent auf den durchschnittlichen Kurs von 140, bei 12,76 Dollar je Aktie. Rock Island verdiente 2,4 Prozent auf den Kurs von 40, bei 0,96 Dollar je Aktie. 1927 verdiente Union Pacific 9,0 Prozent auf den Kurs von 179 und Rock Island 13,1 Prozent auf den Kurs von 92. Weder der Schluss, Union Pacific sei 1922 billiger, noch der Schluss, Rock Island sei 1927 innerlich billiger, war zulässig, weil die Kapitalstrukturen die beiden Gesellschaften unvergleichbar machten.
+- Continental Steel verdiente auf den Stammkurs von 17 Dollar im Juli 1938 im Durchschnitt der fünf Jahre bis 30. Juni 1938 13,5 Prozent und im Jahr bis dahin 9,4 Prozent, bei 2,29 beziehungsweise 1,60 Dollar je Aktie. Granite City Steel verdiente 7,1 Prozent und wies im letzten Jahr einen Verlust von 0,89 Dollar je Aktie aus, bei demselben Kurs von 17. Die Dividende betrug 1,00 Dollar gegen keine, die Rendite 5,9 Prozent gegen keine.
+- Florence Stove notierte im Januar 1935 bei 35, bei 2 Dollar Dividende. Verdient wurden 1934 7,93 Dollar, 1933 7,98, 1932 3,33 und 1931 2,27 Dollar je Aktie. Der Kurs hatte die angezeigte Ertragskraft nicht angemessen gespiegelt.
+- Firestone Tire and Rubber notierte im November 1925 bei 120, bei 6 Dollar Dividende. Verdient wurden im Jahr bis Oktober 1925 32,57 Dollar je Aktie, vor Rückstellungen für Eventualitäten 40,95 Dollar, 1924 waren es 16,92, 1923 14,06 und 1922 17,08 Dollar. Auch hier hatte der Kurs die angezeigte Ertragskraft nicht angemessen gespiegelt.
+- Butte and Superior verdiente 1915 33,47 Dollar je Aktie und zahlte 18 Dollar, bei einer Spanne von nur 80 bis 36. 1916 waren es 30,58 Dollar Gewinn und 34 Dollar Dividende, Spanne 105 bis 42. Der Kurs missachtete den Ausweis, weil Interesse und ein Marktpatron fehlten.
+- Mullins verdiente 1924 bis 1926 1,91, 2,47 und 1,97 Dollar je Aktie, ohne Dividende, bei Spannen, die bis etwa 8 bis 10 hinabreichten. Anfang 1927 war ein Kurs von etwa 10 gegenüber den Gewinnen der drei Vorjahre spekulativ attraktiv. 1927 und 1928 stieg der Gewinn auf 5,13 und 6,53 Dollar, der Kurs von 10 auf 95, und 1929 fiel er bei 2,67 Dollar Gewinn zurück auf 10.
 
 ## Unterschiedliche Quellenpositionen
 

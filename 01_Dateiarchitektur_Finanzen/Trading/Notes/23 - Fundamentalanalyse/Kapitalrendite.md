@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Kapitalrendite
@@ -265,6 +265,49 @@ aktualisiert: 2026-12-11
 - Income Stocks können überdurchschnittlich riskante Papiere schrumpfender Firmen sein, die ihre profitabelsten Reinvestitionsgelegenheiten ausgeschöpft haben, etwa Feuer- und Unfallversicherer und undiversifizierte Tabakaktien.
 - Income Stocks können auch unterdurchschnittlich riskante Papiere von Firmen sein, deren Kapitalrendite der Staat reguliert; ihre Wachstumsraten sind durch die erlaubte Rendite auf Anlagen und Ausrüstung begrenzt, und die besten Beispiele sind amerikanische öffentliche Versorger.
 - Finanzunternehmen halten große Bestände liquider Assets und zeigen deshalb gelegentlich eine schlechte Gewinnbilanz; eine einfallsreiche Geschäftsleitung kann die Rendite auf die Investition erhöhen, indem sie Liquidität abbaut und etwa von Kasse in Hypotheken oder Konsumentenkredite wechselt.
+- Die beliebten Titel haben auf ihr eingesetztes Kapital eine viel höhere Rendite verdient; im Vermögenswert ist der Abstand zu den übrigen Titeln weit größer als die zwei- bis dreifache Bewertung auf der Gewinnbasis 1934–1939.
+- Die hohe Rendite auf das eingesetzte Kapital macht die typische große, prosperierende Firma angreifbar, wenn nicht durch Wettbewerb, dann durch Regulierung.
+- Der Zinsrückgang kann eng mit einem Rückgang der durchschnittlichen Rentabilität des eingesetzten Kapitals verbunden sein; dann war ein typischer Dollar Ertragskraft 1936–1938 nicht wirklich mehr wert als anderthalb Jahrzehnte zuvor.
+- Seit 1929 zeigen die führenden Firmen besseren Widerstand in der Depression und eine vollständigere Erholung der Ertragskraft als die Firmen zweiten Ranges.
+- Die Rendite auf die Investition in der Stahlindustrie, einschließlich der Anleiheschuld und der einbehaltenen Gewinne, betrug 1929 bis 1938 im Durchschnitt 2,40 Prozent.
+- In diesem beschreibenden Sinn wird Geld in ein Geschäft gelegt oder darin gehalten. Der Ausdruck fällt kein Urteil und lehnt das Risiko nicht ab. Die gewöhnliche Geschäftsinvestition geschieht auf Gefahr des Geschäfts.
+- Korrigierende Kräfte senken Gewinne, wo sie im Verhältnis zum Kapital übermäßig sind, und stellen sie wieder her, wo sie verschwunden sind.
+- Die erste der drei Annahmen säkularer Expansion setzt voraus, dass Volksvermögen und Ertragskraft zunehmen, dass sich das in den Mitteln und Gewinnen der wichtigen Gesellschaften spiegelt und dass dies hauptsächlich durch die Investition neuen Kapitals und die Reinvestition nicht ausgeschütteter Gewinne geschieht.
+- Der dritte Teil bedeutet einen breiten Kausalzusammenhang zwischen angesammeltem Surplus und künftiger Ertragskraft, sodass die Auswahl von einer Analyse der Vergangenheit im Verhältnis zu den laufenden Marktpreisen geleitet werden soll.
+- Die Ertragskraft der Gesellschaften wächst im Allgemeinen nicht proportional mit den Zuwächsen des angesammelten Surplus.
+- Zahlt ein Geschäft nur einen kleinen Teil der Gewinne aus, soll der Aktienwert über die Jahre steigen; keineswegs sicher ist, dass dieser Anstieg die einbehaltenen Dividenden ersetzt, besonders bei Zinseszins auf diese Beträge.
+- Ein Normalwert für eine Gruppe führender Industrieaktien lässt sich bestimmen, indem die Durchschnittsgewinne zu einem Satz kapitalisiert werden, der am laufenden langfristigen Zinssatz orientiert ist.
+- Wären die ausgewiesenen Gewinne tatsächlich ausschüttbar gewesen, stünden die Aktionäre in Dollar und Cent besser da, wenn sie praktisch den ganzen Betrag als Dividende zögen.
+- Im Standardfall von 10 Dollar Gewinn und 7 Dollar Dividende sollen die jährlichen 3 Dollar Surplus den Wert steigern, die Rate kann aber wesentlich unter 3 Dollar jährlich, zusammengesetzt, liegen.
+- Werden 7 Dollar dem Surplus zugeführt und nur 3 Dollar ausgeschüttet, dehnt sich der Wert aus, sehr wahrscheinlich aber nicht mit jährlich 7 Dollar, zusammengesetzt.
+- Weit häufiger scheitert der Nutzen des Einbehalts daran, dass die reinvestierten Profite die Ertragskraft nicht proportional erhöhen, oder daran, dass es keine echten Profite sind, sondern nur zum Schutz des Geschäfts notwendige Rücklagen.
+- Die Kritik gilt dem Einbehalt von etwa 70 Prozent, nicht der normalen Reinvestition von etwa 30 Prozent der Profite.
+- Greenberg verlangt im Allgemeinen wenigstens 15 Prozent erwartete Rendite auf die dauerhaften Free Cashflows und verkauft bei 10 Prozent im Modell; 1974 wäre die Hürde vielleicht 25 Prozent gewesen.
+- Die Frage, ob die Geldrendite eines Kapitalprojekts so gut ist wie der Aktienrückkauf, wird von Managern gewöhnlich nicht verstanden.
+- Calumet and Hecla wurde Anfang 1937 bei 20 Dollar je Aktie mit 40.000.000 Dollar bewertet, davon 30.000.000 Dollar für die Bergwerke und 10.000.000 Dollar für das Working Capital. Der größere Teil dieser Bewertung hätte von teureren Gruben getragen werden müssen, die 1936 nur einen kleinen Teil des Ergebnisses geliefert hatten. Aus Conglomerate und Aufbereitung waren künftig wahrscheinlich nicht mehr als insgesamt etwa 7 bis 8 Millionen Dollar Gewinn zu erwarten.
+- Gewinne auf Vermögenswerte, die deutlich über den Kapitalkosten der Firma liegen, sind nur unter besonderen Umständen nachhaltig.
+- Gewinnschätzungen werden realistischer und genauer, wenn passende Vermögenswerte sie stützen. Gewinne ohne diese Stützung sind voraussichtlich kurzlebig und weniger wert als Gewinne, die durch die nötige Rendite auf das vorhandene Vermögen geschützt sind.
+- Ein Geschäft notiert mit Aufschlag auf den Vermögenswert, weil es eine große Rendite auf sein Kapital verdient. Diese große Rendite zieht Wettbewerb an und hält sich im Allgemeinen nicht unbegrenzt.
+- Notiert ein Geschäft mit großem Abschlag wegen ungewöhnlich niedriger Gewinne, können das Ausbleiben neuer Konkurrenz, der Rückzug alter Konkurrenz und andere natürliche wirtschaftliche Kräfte die Lage schließlich verbessern und eine normale Gewinnrate auf die Investition wiederherstellen.
+- Je niedriger die Stückkosten, desto niedriger ist gewöhnlich die Produktion je Dollar Marktwert der Aktie, und umgekehrt. Die Niedrigkostenfirma notiert zu einem höheren Preis je Einheit Ausbringung.
+- Implizieren die projizierten Gewinne eine Rendite auf die Aktiva deutlich über den Kapitalkosten, werden Wettbewerber angezogen. Das drückt die Gewinne und mit ihnen den Firmenwert.
+- Ertragskraft, die nicht durch Vermögenswerte zu Wiederbeschaffungskosten gestützt ist, ist ohne besondere Umstände stets der Erosion durch Wettbewerb ausgesetzt.
+- Gewinne deutlich über den Kapitalkosten sind nur unter besonderen Umständen nachhaltig. Ein Geschäft mit Aufschlag auf den Vermögenswert verdient eine große Kapitalrendite; sie zieht Wettbewerb an und hält sich im Allgemeinen nicht unbegrenzt.
+- Bei einem großen Abschlag wegen ungewöhnlich niedriger Gewinne können fehlende neue Konkurrenz, der Rückzug alter Konkurrenz und andere Kräfte schließlich eine normale Gewinnrate auf die Investition wiederherstellen.
+- Sind Ertragskraft und Vermögenswert ungefähr gleich, entspricht das vernünftigem Management ohne besonderen Wettbewerbsschutz. Übersteigt die Ertragskraft den Vermögenswert, halten überlegene Gewinne nur, wenn wirtschaftliche Schutzfaktoren den Wettbewerb abhalten.
+- Anleger, die Gewinnprojektionen mit Wiederbeschaffungswerten stützen, haben einen Vorteil gegenüber weniger gründlichen Anlegern und sollen diese auf lange Sicht übertreffen.
+- Ein Geschäft notiert mit Aufschlag, weil es eine große Rendite auf sein Kapital verdient. Diese Rendite zieht Wettbewerb an und hält sich im Allgemeinen nicht unbegrenzt. Beim großen Abschlag wegen ungewöhnlich niedriger Gewinne können wirtschaftliche Kräfte eine normale Gewinnrate auf die Investition wiederherstellen.
+- Graham hält diese orthodoxe Theorie im weiten Sinn für gültig, bezweifelt aber, dass sie sicher und schnell genug wirkt, um als regierender Faktor der Aktienauswahl zu dienen.
+- Gewinne, die auf Goodwill oder einer hocheffizienten Organisation beruhen, können dem Wettbewerb sogar weniger ausgesetzt sein als Gewinne, die nur eine Kasseninvestition in Produktionsanlagen brauchen.
+- Bei günstigen Bedingungen zeigt die Firma mit verhältnismäßig kleinem Kapitaleinsatz voraussichtlich ein schnelleres Wachstum. Sie kann Umsatz und Gewinn mit geringem Aufwand steigern, rascher und für die Aktionäre einträglicher als ein Geschäft mit großer Werksinvestition je Dollar Umsatz.
+- Deshalb lassen sich keine Regeln über Buchwert und Marktpreis vernünftig aufstellen, außer dass der Käufer wissen muss, was er auf diesem Punkt tut, und selbst überzeugt sein muss, vernünftig zu handeln.
+- United States Steel verdiente auf das durchschnittliche Kapital 8,1 Prozent je Jahr 1903 bis 1912, 9,6 Prozent 1913 bis 1922, 5,2 Prozent 1923 bis 1932 und 7,4 Prozent über dreißig Jahre. Das durchschnittliche Kapital lag bei etwa 1.200, 1.750, 2.100 und 1.700 Millionen Dollar. Gezahlt an Zinsen und Dividenden wurden 5,8, 5,2, 4,0 und 5,2 Prozent je Jahr, die beiden letzten ohne Aktiendividende.
+- Acht Prozent gelten in dieser Untersuchung als befriedigender Jahresdurchschnitt auf das eingesetzte Kapital. Die dritte Dekade von US Steel blieb mit 5,2 Prozent darunter. Die Differenz beträgt nahezu 600 Millionen Dollar in zehn Jahren.
+- Auf das durchschnittliche Stammkapital, Stammaktien, Überschuss und Rücklagen, verdiente US Steel 17,7, 18,3 und 4,8 Prozent in den drei Dekaden und 9,0 Prozent über dreißig Jahre. Gezahlt wurden 5,9, 5,7, 2,9 und 3,7 Prozent, die letzten beiden ohne Aktiendividende. Das durchschnittliche Stammkapital betrug 237, 620, 1.389 und 816 Millionen Dollar.
+- Corn Products Refining verdiente auf die durchschnittliche Kapitalisierung 5,0 Prozent 1906 bis 1915, 11,8 Prozent 1916 bis 1925, 10,7 Prozent 1926 bis 1935 und 10,2 Prozent über 29 und fünf Sechstel Jahre. Gezahlt wurden 4,2, 5,6, 9,4 und 7,3 Prozent. Anpassungen von Überschuss und Rücklagen sind aus den Gewinnen ausgeschlossen.
+- Auf das durchschnittliche Stammkapital verdiente Corn Products 2,5, 16,4 und 11,9 Prozent in den drei Perioden und 12,2 Prozent über die ganze Spanne. Gezahlt wurden null, 5,6, 10,2 und 7,8 Prozent.
+- Trotz der Depressionsjahre stieg bei Corn Products die Ertragskraft 1926 bis 1935 nahezu mit der vergrößerten Kapitalanlage. Die Jahresgewinne vor und nach Abschreibung waren etwa viermal so hoch wie bis 1915. US Steel verdiente 1926 bis 1935 weniger als 1906 bis 1915. Die hohe Reinvestition bei US Steel ging mit Überkapazität einher: Kapazität verdreifacht, Jahresproduktion nur plus 27 Prozent, Gewinn vor Zinsen nur plus 12 Prozent gegenüber der ersten Dekade.
+- Die Verzinsung von US Steel ist nach Abschreibung gerechnet, aber ohne die Sinkfondsbelastungen der Mutter. Ein immaterieller Aufschlag von 508.000.000 Dollar auf das Anlagekonto ist aus den Bilanzen ausgeschieden.
 
 ## Funktionsweise
 
@@ -415,9 +458,23 @@ aktualisiert: 2026-12-11
 - Equatoroid verdient 25 Prozent auf ihre Asset-Investition.
 - Die Old Conservative National Bank verdiente 2014 im Schnitt 5 Prozent auf marktfähige Wertpapiere, 10 Prozent auf Kredite und 8 Prozent auf Investments, dazu 1 Million Dollar Portfoliogewinne und 3,5 Millionen Dollar aus Kundendiensten, bei Betriebskosten von 9,9 Millionen Dollar, einem durchschnittlichen Satz von 2,18 Prozent auf Sicht- und Termineinlagen und einem durchschnittlichen Steuersatz von 50 Prozent.
 - Bei Dynamic Sinculator betragen das EBIT 41.000.000 Dollar und die Aktiva 50.000.000 Dollar.
+- Ryanair hat über das vergangene Jahrzehnt im Schnitt 20 Prozent Nettomarge erzielt, die Rivalen niedrige einstellige Margen.
+- General Motors schüttete seit Ende 1932 etwa 80 Prozent der Gewinne aus, ohne bis 1939 stark abzuweichen.
+- Freeport wies für 1928 bis 1932 einen Durchschnittsgewinn von 2.952.500 Dollar aus, das 19,6-Fache der Vorzugsdividende. Dieser Ausweis trug die frühere, eigene Lagerstätte Bryanmound und sagte über die neue, mit hoher Förderabgabe belastete Lagerstätte nichts Direktes.
+- Im Juni 1933 bewertete der Markt das neue Freeport-Vorhaben, in das 3.000.000 Dollar investiert werden sollten, mit etwa 20.000.000 Dollar oder mehr, also mit mehr als dem Sechsfachen des eingesetzten Geldes. Dass das Unternehmen viel mehr wert sein konnte, war möglich; nach gewöhnlichem Geschäftsgang war die Prämie für erwartete Ergebnisse im höchsten Grad unklug.
+- Coty wurde 1929 beim Hoch von 82 mit etwa 120.000.000 Dollar bewertet, dem Dreißigfachen der maximalen Gewinne, bei einer Investition aus Kapital und Überschuss von etwa 14.000.000 Dollar.
+- Bei den Brauerei-Emissionen von 1933 war eine anhaltend hohe Rendite auf die tatsächliche Barinvestition kaum wahrscheinlich, weil die Kapitalflut Überkapazität und scharfen Wettbewerb erwarten ließ.
+- Bei Aluminiumverarbeitern implizierte die Marktbewertung einen Kapazitätswert deutlich über den Nachbaukosten von etwa 1.000 Dollar je Tonne und Jahr, obwohl vorhandene Kapazität die absehbare Nachfrage deckte. Der Bauwettlauf senkte danach die Gewinne.
+- Bloomberg, The Investment Value of Goodwill, Baltimore 1938, kommt zu dem Schluss, Goodwill sei im Ganzen einträglicher gewesen als materielle Vermögenswerte.
+- Ely & Walker hatte 1933 bis 1938 einen durchschnittlichen Gewinn von 1,82 Dollar je Aktie und eine durchschnittliche Dividende von 1,25 Dollar. Pacific Mills hatte im selben Fenster einen durchschnittlichen Verlust von 2,41 Dollar und eine durchschnittliche Dividende von 0,50 Dollar. Ohne besonderen Grund, eine Umkehr zu erwarten, wäre Ely & Walker der Vorzug zu geben.
+- Pepperell verdiente im Jahr nach dem großen Verlust zum 30. Juni 1932 über 9 Dollar je Aktie und nahm die Dividende wieder auf. Hamilton Woolen steigerte sich nach Verlusten von nahezu 20 und 12 Dollar je Aktie 1926 und 1927 auf einen Durchschnitt von etwa 5,50 Dollar in den folgenden vier Jahren, nach Änderungen von Management, Produkten und Vertrieb.
+- US Steel, Betriebsergebnis in Millionen: Nettogewinne nach Abschreibung ohne Sinkfonds der Mutter 979, 1.674 und 1.096 in den drei Dekaden, zusammen 3.749. Anleihezinsen 303, 301 und 184, zusammen 788. Vorzugsdividenden 257, 252 und 252, zusammen 761. Stammdividenden 140, 356 und 609, die letzte Größe einschließlich 204 Millionen in Aktien, zusammen 1.105. Saldo zu Überschuss und freiwilligen Rücklagen 279, 765 und 51, zusammen 1.095.
+- Fertigwarenproduktion US Steel: 93,4, 123,3 und 118,7 Millionen Tonnen in den drei Dekaden, zusammen 335,4. Bruttoumsatz ohne konzerninterne Posten 4.583, 9.200 und 9.185 Millionen Dollar, zusammen 22.968.
+- Corn Products, durchschnittliche Kapitalisierung, Tausender ausgelassen: 59.818, 87.116, 108.730 und über die ganze Spanne 81.432. Durchschnittliches Stammkapital 16.922, 49.413, 82.704 und 50.213. Saldo für die Stammaktie im Jahresmittel 429, 8.089 und 9.837.
 
 ## Unterschiedliche Quellenpositionen
 
+- Gerichte bewerten Immaterielle bei geschlossenen Gesellschaften noch so, als seien sie weniger wirklich als Sachwerte und brauchten relativ größere Gewinne, um gestützt zu werden. Der Aktienmarkt bewertet anders als Geschäftsleute und Gerichte bei privaten Unternehmen.
 
 ## Eigene Erkenntnisse
 

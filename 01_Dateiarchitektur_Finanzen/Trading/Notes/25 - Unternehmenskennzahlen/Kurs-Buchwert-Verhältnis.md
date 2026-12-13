@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Kurs-Buchwert-Verhältnis
@@ -324,6 +324,47 @@ aktualisiert: 2026-12-11
 - Nach Konsolidierung auf wenige große Bahnen und weitgehender Deregulierung wurden die Bahnen sehr profitabel; besonders Union Pacific und BNSF haben ausgezeichnete Renditen erzeugt, und Warren Buffetts Berkshire Hathaway kaufte die BNSF, weil ihre Assetwerte in erhebliche Ertragskraft umgewandelt worden waren.
 - Fertigungsunternehmen mit erheblichen Assets, die wenig Cashflow erzeugen, können diese Assets häufig nur zu Notpreisen liquidieren, sodass diese Assetwerte praktisch keine reale Bedeutung haben.
 - Die Marktwerte der Assets können wegen Preisniveauänderungen, abweichender Abschreibungsschätzungen und der Bewertung zum niedrigeren von Kosten oder Markt nichts mit den Buchwerten zu tun haben.
+- Im Fama-French-Dreifaktorenmodell ist das Book-to-Price-Verhältnis, Buchwert zu Kurs, eine der drei Faktor-Exposures neben Beta und Marktkapitalisierung.
+- Die Faktorrendite dieses Book-to-Price-Verhältnisses ist über viele Zeiträume gewöhnlich positiv. Value-Aktien schlagen also gewöhnlich Growth-Aktien.
+- Obwohl diese Value-Faktorrendite gewöhnlich positiv ist, bevorzugten Anleger Growth-Aktien in der Internetblase Ende der 1990er Jahre sowie im August und Dezember 2007.
+- The Economist 2007b nennt als einen Grund, dass die Preisprämie von Growth- gegenüber Value-Aktien 2007 deutlich geschrumpft war.
+- Ein weiterer Grund ist die abkühlende US-Wirtschaft: Anleger wählten Firmen, die noch steigende Gewinne erzeugten, statt solche, die unter der Rezession litten.
+- Hält man Marktkapitalisierung und Buchwert fest, ist die Portfoliorendite nach Fama-French proportional zum Beta.
+- In der Zusammenfassung postuliert das Fama-French-Dreifaktorenmodell, dass Aktienrenditen proportional zum Book-to-Price-Verhältnis sind, außerdem proportional zum Beta und negativ zur Marktkapitalisierung.
+- Beim Vergleich eines gehebelten Niedrig-Beta-Portfolios mit einem Hoch-Beta-Portfolio werden die Buchwerte im Mittel festgehalten, damit das Modell gleiche Durchschnittsrenditen bei angeglichenem Beta vorhersagt.
+- Tweedy, Browne veröffentlichte 1992 die Zusammenstellung von 44 Studien What Has Worked in Investing: nach dem Kurs-Buchwert billige Aktien schlagen teure verlässlich.
+- Es ist ein verbreiteter Mythos, Graham und Dodd hätten sich ausschließlich auf den Buchwert als sichere Schwelle gestützt; der Buchwert allein kann nicht entscheidend sein.
+- Der Buchwert ist die Summe des Investierten plus angesammelter Gewinne abzüglich Dividenden, gleich gesamtes Vermögen minus gesamte Verbindlichkeiten.
+- Für die Prognose des Kursverlaufs ist der Buchwert praktisch fast wertlos.
+- Gleicher Kapitaleinsatz kann gleiche Buchwerte und sehr verschiedene innere Werte ergeben, wie bei Toyota gegenüber General Motors.
+- Vor längerer Zeit galt der innere Wert einer Stammaktie als ungefähr dasselbe wie der Buchwert, also gleich den Nettovermögen des Geschäfts, fair bewertet. Diese Sicht war bestimmt, erwies sich praktisch aber als nahezu wertlos, weil weder die durchschnittlichen Gewinne noch der durchschnittliche Marktpreis eine Neigung zeigten, sich vom Buchwert leiten zu lassen.
+- Ein Privatgeschäft wurde stets vor allem nach dem Nettovermögen bewertet, wie es der Abschluss ausweist.
+- Wer eine Beteiligung an einem privaten Unternehmen kauft, beginnt mit dem Buchwert und prüft dann, ob Historie und Aussichten das Engagement attraktiv machen.
+- Eine Beteiligung kann über oder unter ihrem anteiligen Vermögenswert verkauft werden; der Buchwert bleibt der Ausgangspunkt, und das Geschäft wird als Aufschlag oder Abschlag vom Buchwert gefasst.
+- Bei einer marktfähigen Stammaktie war der erste Ausgangspunkt der Nennwert, vermutlich das ursprünglich eingebrachte Geld oder Vermögen; die zweite Grundzahl war der Buchwert, Nennwert plus anteiliger Zins am angesammelten Surplus.
+- Anleger fragten, ob der Titel zum Aufschlag über dem Buchwert oder zum Abschlag darunter, den der Marktpreis ausdrückt, ein wünschenswerter Kauf sei.
+- Die frühere Stammaktienanlage ruhte auf drei Begriffen: einer geeigneten und etablierten Dividendenrendite, einer stabilen und ausreichenden Gewinnhistorie und einer zufriedenstellenden Deckung durch materielle Aktiva.
+- Die New-Era-Folgerung lautete, weil zwischen Aktiva und Ertragskraft anscheinend kein Zusammenhang bestand, sei der Vermögenswert völlig ohne Bedeutung.
+- Nach Smith steigt der faire Wert mit dem Buchwert, weil einbehaltene Gewinne die Vermögenswerte aufbauen; im Musterfall um 3 Prozent jährlich, zusammengesetzt, bei 9 Prozent Verdienst, 6 Prozent Dividende und 3 Prozent Zuführung zum Surplus.
+- Für die Blue Chips der Gruppe A ist kennzeichnend, dass sie mit enormen Prämien über dem tatsächlich investierten Kapital verkauft werden. Für Gruppe C ist kennzeichnend, dass sie im Ganzen nicht mit einer riesigen Prämie über die tatsächlichen Mittel der Gesellschaft verkauft wird. Gleiche Vermögenswerte wie der gezahlte Preis werden für einen Anlagekauf nicht verlangt.
+- Bei Änderungen der Kapitalisierung sind auch Buchwerte und Umlaufvermögenswerte je Stammaktie entsprechend anzupassen. Ausstehende Warrants werden dabei berücksichtigt, wie im Ausweis der Baldwin Locomotive Works.
+- Gewinnschätzungen werden realistischer, wenn passende Vermögenswerte sie stützen. Gewinne ohne diese Stützung sind voraussichtlich von kurzer Dauer und weniger wert als Gewinne, die durch die nötige Rendite auf die vorhandenen Aktiva geschützt sind.
+- Es spricht eine Vermutung für Käufe weit unter dem Vermögenswert und gegen Käufe mit hohem Aufschlag darüber. Der Aufschlag entsteht, weil das Geschäft eine große Rendite auf das Kapital verdient; sie zieht Wettbewerb an und hält sich im Allgemeinen nicht unbegrenzt.
+- Bei einem großen Abschlag wegen ungewöhnlich niedriger Gewinne können fehlende neue Konkurrenz, der Rückzug alter Konkurrenz und andere wirtschaftliche Kräfte die Lage verbessern und eine normale Gewinnrate auf die Investition wiederherstellen.
+- Der Buchwert einer Aktie ist der Wert der darauf entfallenden Vermögenswerte laut Bilanz. Üblich ist die Beschränkung auf Sachwerte, also der Abzug von Goodwill, Handelsnamen, Patenten, Konzessionen und Pachtverträgen. Er heißt auch Asset Value oder Tangible-Asset Value, bei Stammaktien häufig Equity.
+- Buchwert je Stammaktie: alle materiellen Vermögenswerte addieren, alle Verbindlichkeiten und alle vor dem Stamm stehenden Aktien abziehen, durch die Aktienzahl teilen. Kurzform: Stammkapital plus Überschussposten minus Immaterielle, geteilt durch die ausstehenden Aktien.
+- Überschussposten umfassen nicht nur ausdrücklich als Surplus bezeichnete Posten, sondern auch Agio auf Kapitalaktien und Rücklagen, die wirklich Teil des Überschusses sind: Rücklagen für die Tilgung von Vorzugsaktien, für Werksverbesserung und für Eventualfälle, sofern nicht bekannt ist, dass sie tatsächlich gebraucht werden. Das sind freiwillige Rücklagen.
+- Vorzugsaktien werden bei der Stammberechnung gewöhnlich zum Nenn- oder ausgewiesenen Wert abgezogen. Zunehmend steht die Vorzugsaktie zu willkürlichen Werten weit unter der wirklichen Verpflichtung. Dann ist ein effektiver Nennwert anzusetzen, der zur Dividendenrate passt.
+- Ein einfacheres Verfahren für die meisten praktischen Zwecke: Vorzüge zum Nennwert zuzüglich Dividendenrückstände oder zum Markt bewerten, je nachdem, was höher ist. Der Nennwert ist bequemer und in den meisten Fällen hinreichend genau.
+- Es lässt sich stark dafür argumentieren, alle Vorzüge auf einer einheitlichen Dividendenbasis zu bewerten, etwa 5 Prozent, sofern sie nicht zu einem niedrigeren Betrag kündbar sind. Eine 5-Prozent-Ausgabe von 1.000.000 Dollar bleibt 1.000.000, eine 4-Prozent-Ausgabe erhält 800.000, eine nicht kündbare 7-Prozent-Ausgabe 1.400.000 Dollar effektiven Wert.
+- Der Buchwert einer Vorzugsaktie wird berechnet, indem man sie wie eine Stammaktie behandelt und die nachrangigen Ausgaben außer Acht lässt.
+- Im gewöhnlichen Fall hat der Buchwert wahrscheinlich keine praktische Bedeutung, weil Anlagebuchwerte oft weder den Kosten noch dem Verkaufserlös oder dem durch die Gewinne gerechtfertigten Wert entsprechen. Aufblähen und auf null Kürzen, um Abschreibungen zu vermeiden, nehmen ihm gleichermaßen die Bedeutung. In extremen Fällen verdient er trotzdem einen Blick, bevor man ihn verwirft.
+- Graham bezweifelt, dass die Theorie, Aufschlag auf den Buchwert ziehe Wettbewerb an und Abschlag stelle die normale Gewinnrate wieder her, sicher und schnell genug gilt, um die Auswahl zu regieren. Sie bleibt im weiten Sinn gültig.
+- Unter modernen Bedingungen sind Goodwill oder eine hocheffiziente Organisation in Dollar und Cent genauso wirklich wie Gebäude und Maschinen. Gewinne darauf können dem Wettbewerb weniger ausgesetzt sein als Gewinne aus reiner Kasseninvestition in Anlagen. Die Firma mit kleinem Kapitaleinsatz kann bei günstigen Bedingungen schneller wachsen.
+- Vernünftige Regeln, die den Kauf vom Verhältnis Buchwert zu Marktpreis abhängig machen, lassen sich deshalb nicht aufstellen. Der Käufer muss wissen, welchen Wert er dem Geschäft beimisst und was er an materiellen Mitteln erhält, und er muss selbst überzeugt sein, vernünftig zu handeln.
+- Der Umlaufvermögenswert ist eher eine wichtige Zahl als der Buchwert, der die Anlagen einschließt. Er ist im Allgemeinen ein grober Index des Liquidationswerts.
+- Notiert der Stamm beharrlich unter dem Liquidationswert, ist entweder der Preis zu niedrig oder die Firma sollte liquidiert werden. Ein Preis darunter ist auf beiden Prämissen ungerechtfertigt.
+- Die erste Liquidationsregel: Verbindlichkeiten zum vollen Betrag abziehen, Aktiva je nach Art nur mit einem Anteil des Buchwerts ansetzen.
 
 ## Funktionsweise
 
@@ -356,9 +397,16 @@ aktualisiert: 2026-12-11
 - Den ausgewiesenen Minderheitenanteil vom Firmenwert abzuziehen entfernt nicht den richtigen Anspruch, weil die Minderheiten den Buchwert und nicht den Marktwert zeigen.
 - Private Beteiligungen lassen sich mit dem Kurs-Buchwert-Verhältnis schätzen, zu dem börsennotierte Firmen desselben Geschäfts typischerweise handeln, angewendet auf den Buchwert der Beteiligung. Bei sehr vielen Beteiligungen kann ein Multiple auf den kumulierten Buchwert genügen.
 - Verkaufsregeln, die auf einem bestimmten Kurs-Buchwert-Verhältnis beruhen, ergeben keinen Sinn.
+- Der Käufer soll sagen können, welchen Wert er dem ganzen Geschäft beimisst und was er an materiellen Mitteln für sein Geld bekommt. Wall Street fragt nie, für wie viel das Geschäft verkauft wird. Fünf Prozent für 10.000 Dollar heißen 200.000 Dollar für das Ganze.
+- Es spricht eine Vermutung für Käufe weit unter dem Vermögenswert und gegen Käufe mit hohem Aufschlag, wobei die Buchzahlen im gewöhnlichen Fall grob die tatsächlich investierte Kasse anzeigen. Der Aufschlag hält sich im Allgemeinen nicht unbegrenzt, weil die große Kapitalrendite Wettbewerb anzieht. Beim großen Abschlag wegen ungewöhnlich niedriger Gewinne können wirtschaftliche Kräfte eine normale Gewinnrate wiederherstellen.
+- Anteile des Liquidationswerts am Buchwert, normale Spanne und grober Durchschnitt: Kassenwerte 100 und 100 Prozent, Forderungen abzüglich üblicher Rücklagen 75 bis 90 und 80, Vorräte 50 bis 75 und 66⅔, Anlagen und sonstige Werte 1 bis 50 und etwa 15. Teilzahlungsforderungen des Einzelhandels etwa 30 bis 60, Durchschnitt etwa 50.
+- Wer unter Liquidationswert kauft, neigt sich zu Papieren mit baldiger Aussicht auf Branchenbesserung, Politikwechsel, Verkauf, Fusion oder Liquidation, oder zu solchen mit befriedigenden laufenden Gewinnen und Dividenden oder hoher durchschnittlicher vergangener Ertragskraft. Er meidet Papiere, die Umlaufwerte rasch verlieren, ohne damit erkennbar aufzuhören.
+- Drei Bedingungen einer Schnäppchenklasse: Kurs unter dem liquiden Vermögenswert, offenbar keine Gefahr, dass diese Mittel verzehrt werden, und früher eine große Ertragskraft auf den Marktpreis. Zum niedrigen Preis ist das Risiko des Kapitalverlusts verhältnismäßig klein.
 
 ## Risiken und Grenzen
 
+- Weil die Kapitalrenditen heute viel höher sind als früher, notieren die meisten Aktien weit über dem Buchwert, und die Bilanz hilft weniger bei Aufwärts- und Abwärtspotenzial.
+- Anhaltende Inflation beschädigt Buchwerte zu historischen Kosten, sodass identische Vermögenswerte sehr verschiedene Buchwerte ergeben können.
 
 ## Beispiele
 
@@ -428,12 +476,44 @@ aktualisiert: 2026-12-11
 - Leafy hat einen Buchwert von 5 Dollar je Aktie und einen Kurs von 3 Dollar, dazu einen Netto-Kassewert von 1,50 Dollar je Aktie, definiert als Kasse minus alle Verbindlichkeiten.
 - Bei Aktiendividenden unter 20 bis 25 Prozent wird der Marktpreis und nicht der Buchwert für die Umgliederung verwendet. Eine Dividende von 10 Prozent bei 1 Million Aktien und einem Kurs von 150 Dollar überträgt 0,10 mal 150 Millionen gleich 15 Millionen Dollar aus den Gewinnrücklagen in das dauerhafte Kapital. Das Eigenkapital bleibt 100 Millionen Dollar.
 - Nach dieser Umbuchung stehen 1,1 Millionen Aktien zu 10 Dollar Nennwert, 11 Millionen Dollar Grundkapital, 34 Millionen Dollar über Nennwert und 55 Millionen Dollar Gewinnrücklagen. Ein Split 3 zu 1 senkt den Nennwert auf 3,33 Dollar und ein Drittel, macht 3 Millionen Aktien und lässt Grundkapital, Über-Nennwert-Konto und Gewinnrücklagen in der Summe unverändert bei 100 Millionen Dollar.
+- In den 1930ern notierten Aktien nicht selten unter der Kasse nach Abzug der Schulden; solche Titel sind heute seltener.
+- United Savings Bank of Tacoma notierte bei nur 35 Prozent des Buchwerts, war profitabel und gut kapitalisiert, und ein Anleger verfünffachte sein Geld binnen eines Jahres.
+- Shinyoung Securities notierte unter dem halben Buchwert.
+- Patterson-UTI besaß etwa 350 Bohrgeräte im Wert von rund 2,8 Milliarden Dollar, die Aktie handelte für 1 Milliarde; Ensco notierte unter 15 Dollar bei einem geschätzten Wiederbeschaffungswert der Rigs von 35 Dollar.
+- Wright Aeronautical hatte 1928 einen Nettosubstanzwert unter 50 Dollar bei einem Kurs von 280 Dollar und 1922 mehr als 8 Dollar Kasse je Aktie bei einem Kurs von 8 Dollar.
+- J. I. Case notierte Anfang 1933 bei 30 Dollar je Aktie bei einem Vermögenswert von 176 Dollar, ohne Dividende.
+- Wright Aeronautical notierte 1928 bei 280 Dollar bei einem Nettovermögenswert von weniger als 50 Dollar je Aktie. 1922 standen mehr als 8 Dollar Barvermögen je Aktie einem Kurs von 8 Dollar gegenüber.
+- Westinghouse Electric and Manufacturing notierte zwei Jahre nach 1929 weit unter dem Netto-Umlaufvermögen allein. Great Atlantic and Pacific Tea notierte 1938 unter dem Barvermögen der Stammaktie, nach einem Fall von 494 im Jahr 1929 auf 36. Die Vorzugsaktie war durch die übrigen Umlaufwerte reichlich gedeckt.
+- Coca-Cola wurde zum 22-Fachen der jüngsten Gewinne und zum 35-Fachen des Vermögenswerts vorgezogen, wegen einer nahezu ununterbrochenen Gewinnausdehnung über mehr als 15 Jahre.
+- Coty stand 1929 bei einem Hoch von 82 im Markt für etwa 120.000.000 Dollar, bei einer Investition aus Kapital und Überschuss von etwa 14.000.000 Dollar.
+- Intertype war im März bis Juli 1939 zu 8 Dollar je Aktie zu kaufen, während die Bilanz ein Nettoumlaufvermögen von nahe 20 Dollar je Aktie für die Aktie auswies.
+- Calumet and Hecla stand Anfang 1937 bei 20 Dollar, einer Bewertung von 40.000.000 Dollar, davon 30.000.000 Dollar für die Bergwerksanlagen und 10.000.000 Dollar für das Working Capital.
+- Freeport Texas wurde im Juni 1933 mit etwa 32.000.000 Dollar bewertet, bei 25.000 Vorzugsaktien zu 125 und 730.000 Stammaktien zu 40. Die künftigen Gewinne sollten großteils aus 3.000.000 Dollar für eine noch nicht ausgerüstete neue Lagerstätte kommen.
+- Am 31. Dezember 1938 standen bei General Electric 335.182.000 Dollar materielles Nettovermögen und 1.250.000.000 Dollar Stammkapitalisierung, 28.784.000 Aktien zu 43,5. Coca-Cola: materielles Nettovermögen 43.486.000 Dollar gegen 529.500.000 Dollar Stammaktien und 565.500.000 Dollar Gesamtkapitalisierung. Johns-Manville: 48.001.000 Dollar gegen 89.300.000 Dollar Stammaktien und 99.050.000 Dollar insgesamt.
+- Am 31. Dezember 1938 stand das materielle Nettovermögen gegen die gesamte Kapitalisierung: General Electric 335.182.000 gegen 1.250.000.000 Dollar, Coca-Cola 43.486.000 gegen 565.500.000, Johns-Manville 48.001.000 gegen 99.050.000. Goodyear 170.322.000 gegen 197.985.000, Simmons 28.446.000 gegen 47.050.000, Youngstown Sheet and Tube 224.678.000 gegen 190.065.000. Adams-Millis 3.320.000 gegen 3.280.000, American Safety Razor 6.484.000 gegen 7.800.000, J. J. Newberry 25.551.000 gegen 24.102.000.
+- Dodge Brothers hatte 1925 nur 80.000.000 Dollar materielle Nettoanlagen hinter 160.000.000 Dollar Anleihen und Vorzugsaktien und etwa 50.000.000 Dollar Marktwert der Stammaktie.
+- Im Januar 1933 standen die Nettoanlagen von A. E. Staley bei 15.000.000 Dollar gegen eine Kapitalisierung von 6.150.000 Dollar, bei American Maize Products 4.827.000 gegen 6.000.000 Dollar. Je Dollar Nettoanlagen verkaufte sich Staley nur zu einem Drittel so hoch.
+- Northern Pipe Line hielt fast 3.200.000 Dollar, 80 Dollar je Aktie, in Liberty Bonds und anderen erstklassigen marktgängigen Papieren. Der Kurs von 64 im Jahr 1926 lag erheblich unter dem aus den Vermögenswerten und den getrennten Einkommensquellen abgeleiteten Wert von etwa 100 Dollar.
+- Westmoreland Coal notierte 1939 bei 8, obwohl die Gesellschaft allein an liquiden Mitteln etwa 18 Dollar je Aktie hielt. Der Fall ähnelt im Groben Davis Coal and Coke.
+- Davis Coal and Coke notierte kurz vor der Ausschüttung von 50 Dollar je Aktie aus großen Beständen an Staatsanleihen 1937 bis 1938 bei 35.
+- U.S. Steel, 31. Dezember 1938: materielle Aktiva 1,711 Milliarden Dollar, Verbindlichkeiten vor dem Stamm 688 Millionen, Nettovermögen für den Stamm 1,023 Milliarden, Buchwert 117,59 Dollar auf 8.700.000 Aktien. Dieselbe Summe ergibt Stammkapital 653 Millionen plus Überschuss und freiwillige Rücklagen 370 Millionen.
+- Island Creek Coal: Vorzug mit 1 Dollar Nennwert, 6 Dollar Jahresdividende und 120 Dollar bei Auflösung, 1939 Kurs etwa 120. Beim Buchwert des Stamms ist nicht 1 Dollar abzuziehen, sondern 100 Dollar effektiver Nennwert oder 120.
+- Coca-Cola führte eine nennwertlose Class A mit 3 Dollar kumulierter Vorzugsdividende, rückzahlbar zu 55, zum stated value von 5 Dollar. Der wahre Nennwert ist 50 Dollar. 1929 standen 194.000 zurückgekaufte Class-A-Aktien als Aktivum zu 9.434.000 Dollar Kosten, während die ganze Ausgabe von 1.000.000 Aktien nur mit 5.000.000 Dollar passiviert war.
+- Tubize Chatillon, 31. Dezember 1932: Buchwert der First Preferred 387 Dollar je Aktie, der Second Preferred 52,75 Dollar. Für den Stamm die Second Preferred zum Nennwert von 1 Dollar abzuziehen wäre ein offenkundiger Fehler. Bei 7 Dollar Dividende liegt der effektive Nennwert nicht unter 100 Dollar. Für den Stamm bleibt nichts, der Buchwert ist null.
+- Otis, 29. Juni 1929, Kurs 35: Buchwert 191 Dollar, Umlaufvermögenswert 101 Dollar, Kassenwert 23,50 Dollar. General Electric 1930: Buchwert 13,75 Dollar gegen Kurs 95 und 2,74 Milliarden Dollar Marktwert bei 396 Millionen Buchwert des Stamms. Pepperell 1932: Buchwert 176 Dollar gegen Kurs 18. Commercial Solvents, Juli 1933: Buchwert 3,50 Dollar gegen Kurs 57. Pennsylvania Coal and Coke: Buchwert 50 Dollar gegen Kurs 3.
+- White Motor, Dezember 1931: Kurs 8 Dollar, Buchwert 55, geschätzter Liquidationswert etwa 31, Umlaufvermögenswert 34, Kassenwert 11. Marktwert der Firma 5,2 Millionen Dollar gegen etwa 20,3 Millionen geschätzten Liquidationswert.
+- Über 40 Prozent der NYSE-Industriefirmen notierten irgendwann 1932 unter dem Nettoumlaufvermögen, eine beträchtliche Zahl unter dem Kassenwert. Anfang 1938 waren es 20,5 Prozent, Ende 1938 noch 54 von 648 untersuchten Industriefirmen, obwohl das Kursniveau keineswegs ungewöhnlich niedrig war. 1921 war der Anteil klein.
+- 1932 und 1938 folgten unmittelbar aus der New-Era-Lehre, die alle Wertprüfungen auf die Gewinnrechnung verlagerte und die Bilanz ignorierte. Eine Firma ohne laufende Gewinne galt als nahezu wertlos und notierte zum bloßen Bruchteil der realisierbaren Mittel. Die meisten Verkäufer merkten nicht, dass sie weit unter dem Schrottwert verkauften.
+- Hupp verlor mehr als die Hälfte der Kasse und über 60 Prozent des Nettoumlaufvermögens. Manhattan Shirt verlor am Umlaufvermögenswert nur etwa 10 Prozent, von 17,50 auf 16 Dollar, und hob den Kassenwert je Aktie von null auf 7,50 Dollar. Anfang 1933 notierten beide unter dem Liquidationswert, gehören aber in verschiedene Kategorien.
+- Diese Käufe schneiden relativ am besten ab, wenn das Kursniveau weder extrem hoch noch extrem niedrig ist. 1929 und Anfang 1937 ging der Kauf billiger Aktien schlecht aus, weil der Rückgang sie fast ebenso hart traf wie die allgemeine Liste. 1932 sprach ebenso viel für unterbewertete führende Titel wie für noch niedrigere Nebenwerte.
 
 ## Unterschiedliche Quellenpositionen
 
 - Die Behavioral Finance schlägt prüfbare Hypothesen vor, die die Profitabilität von Strategien auf öffentlichen Fundamentaldaten aus kognitiven Verzerrungen und Illusionen der Anleger erklären.
 - Hohe Markt-zu-Buchwert-Portfolios scheinen ein höheres Marktrisiko zu haben als niedrige und schneiden in extremen Abwärtsmärkten und in Rezessionen besonders schlecht ab (Lakonishok et al. 1994).
 - Fama und French vermuten, niedrige Größe und niedriges Markt-zu-Buchwert-Verhältnis stünden stellvertretend für Distress-Risiko; wie diese Größen wichtiger als das Marktrisiko selbst geworden sein sollen, ist nicht ersichtlich, und direkte Evidenz für die Distress-Deutung fehlt.
+- Standard Statistics zieht die Vorzugsaktie zum Wert bei unfreiwilliger Liquidation ab, wenn der Buchwert des Stamms berechnet wird. Das ist kaum logisch, weil die Auflösung fast immer fern ist und unter anderen Bedingungen stattfände. Die Methode setzt die 5-Dollar-Second-Preferred von Procter & Gamble auf 115 Dollar und die 8-Dollar-First-Preferred nur auf 100. Der praktische Wert liegt näher bei 160 zu 100, einer 5-Prozent-Dividendenrendite für beide. Bei Investmenttrusts sind die Liquidationswerte der Vorzüge relevanter und sollten in der Regel benutzt werden.
+- Gerichte behandeln Immaterielle bei geschlossenen Gesellschaften als weniger wirklich und verlangen relativ größere Gewinne. Bloomberg 1938 findet Goodwill im Ganzen einträglicher als materielle Vermögenswerte. Die Bewertungsgrundlagen von Aktienmarkt, Geschäftsleuten und Gerichten gehen bei privaten Unternehmen auseinander.
 
 ## Eigene Erkenntnisse
 

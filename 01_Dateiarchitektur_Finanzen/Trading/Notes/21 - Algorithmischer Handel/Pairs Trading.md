@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Pairs Trading
@@ -86,6 +86,18 @@ aktualisiert: 2026-12-01
 - Ein Spread besteht aus gegenläufigen Positionen in verschiedenen, aber verwandten Instrumenten. Er ist nur dann profitabel angelegt, wenn sich die Werte unterschiedlich schnell ändern. Ändern sie sich gleich schnell, ändert sich der Spreadwert nicht.
 - Ein Intermarket-Spread kauft in einem Markt und verkauft in einem anderen, sobald der Preisspread eine erkennbare Beziehung verletzt.
 - Viele Spreads sind Arbitragebeziehungen, Kauf und Verkauf desselben oder eng verwandter Instrumente in verschiedenen Märkten. Cash-and-Carry an Rohstoffmärkten ist dieses Muster.
+- Für Pair-Trading-Strategien wie Beispiel 3.6 eignet sich der Spread Trader von REDIPlus, weil er Orders zu jeder Tageszeit aufgeben kann und nicht nur zum Schluss.
+- Vor der Eröffnung holt MATLAB die Daten, rechnet den Pair-Trading-Algorithmus und schreibt Limitpreise für alle Paare. Diese Limits gelten für den Spread, nicht für die einzelnen Aktien.
+- Lägen die Limits auf den Einzelaktien, genügten gewöhnliche Limit Orders, und der Spread Trader wäre überflüssig.
+- Der Spread Trader enthält die zuvor festgelegten Paare. Die Limitpreise werden aus dem MATLAB-Output nachgezogen. Derselbe Schritt lässt sich automatisieren, indem MATLAB die Spread-Orders in eine Excel-Datei schreibt und diese hochgeladen wird.
+- Ein weiterer Tastendruck startet die automatische Preisüberwachung und die Orderaufgabe über den Handelstag.
+- Der Spread Trader von Interactive Brokers ist auf Futures-Kalenderspreads beschränkt. Aktienspreads werden einzeln über Generic Combo angelegt. Die fortlaufende Prüfung der Einstiegsbedingung gilt für Futures und Aktien.
+- Long ein Wertpapier und short ein anderes aus derselben Branchengruppe in der richtigen Stückzahl macht den Spread manchmal stationär. Die Reihen heißen dann kointegriert, weil eine Linearkombination I(0) ist.
+- Gekauft wird das Paarportfolio bei niedrigem Spread und verkauft oder leerverkauft bei hohem Spread.
+- Dieselbe Branche genügt nicht. KO und PEP bestehen den Kointegrationstest mit unter 90 Prozent Wahrscheinlichkeit nicht.
+- Korrelation der Tagesrenditen ersetzt die Kointegration nicht. KO und PEP haben eine signifikante Tagesrendite-Korrelation von 0,4849 bei P-Wert 0 und kointegrieren trotzdem nicht.
+- Bleibt die Stationarität des Paares bestehen, ist die Mean-Reversion-Strategie garantiert profitabel. Viele kurzfristige Umkehrungen gibt es auch ohne stationäre Reihe.
+- Neben Aktienpaaren sind der CAD/AUD-Cross, Futures-Kalenderspreads und Anleihen desselben Emittenten mit verschiedenen Laufzeiten kointegrierende Paare.
 
 ## Funktionsweise
 
@@ -122,6 +134,7 @@ aktualisiert: 2026-12-01
 - Ein Portfolio long eine Aktie 1 und short γ Aktien 2 hat über das Intervall i die Rendite rp,t+i = wt+i − wt. Diese Rendite hängt nicht vom Mittelwert von wt ab.
 - Ein einfacher Weg zu prüfen, ob zwei Aktien für Pairs Trading taugen, ist die Kointegration ihrer Logpreise über die Regression p1t = β0 + β1 p2t + wt und die anschließende Stationaritätsprüfung der Residuen.
 - Paare sollen ähnliche Risikofaktoren haben. Die Auswahl soll sich von der Finanzierungstheorie leiten lassen.
+- Er schloss Gewinne, indem er eine Aktie verkaufte und gleichzeitig eine andere kaufte oder Aktien gegen die Wandelanleihen desselben Emittenten handelte.
 
 ## Voraussetzungen
 
@@ -161,6 +174,8 @@ aktualisiert: 2026-12-01
 - Gehandelt werden die Schwankungen des Spreads um μw. Die nötige Abweichung hängt von Handelskosten, Grenzzinssätzen und den Bid-Ask-Spreads ab. Ist η die Kostengröße und die Zielabweichung so groß, dass ihr Doppeltes η übersteigt, wird bei Spread gleich Mittel minus Zielabweichung eine Aktie 1 gekauft und γ Aktien 2 geshortet und bei Spread gleich Mittel plus Zielabweichung aufgelöst.
 - Der Einstieg ist identifizierbar, solange die Zielabweichung gegenüber der Standardabweichung von wt nicht zu groß ist. Der Ausstieg tritt wegen der Mean Reversion ein. Der Portfoliologreturn ist dann das Doppelte der Zielabweichung, der Nettogewinn dieses Doppelte minus η.
 - Eine Alternative löst auf, sobald der Spread auf μw zurück ist, sofern die Zielabweichung größer als η ist. Der Nettogewinn ist die Zielabweichung minus η, bei mehr Transaktionen, höheren Kosten und kürzerer Haltedauer. Ist die Zielabweichung negativ, wird Aktie 1 geshortet und γ Aktien 2 gekauft; der Nettogewinn ist minus das Doppelte der Zielabweichung minus η. η ist die Handelsschwelle.
+- Oft senkt die Optimierung der Schwellen auf dem Training die Performance auf dem Test. Dann wird ein Satz gewählt, der auf beiden Mengen gut abschneidet, nicht unbedingt der beste auf dem Training.
+- Die P&L eines Tages ist die Summe aus der Position des Vortags mal der Tagesrendite der beiden Beine.
 
 ## Risiken und Grenzen
 
@@ -246,6 +261,19 @@ aktualisiert: 2026-12-01
 - Gilt Ware B gleich 3 mal Ware A und stehen die Preise bei 120 und 390, also beim 3,25-Fachen, werden drei Kontrakte A gekauft und ein Kontrakt B verkauft. Der Gewinn von 30 ist unabhängig von den absoluten Preisen, solange das Verhältnis 3 zu 1 wieder gilt. Ungleiche Kontraktzahlen heißen Ratio-Strategie.
 - Gold gegen Silber, Mais gegen Sojabohnen und der S&P 500 gegen den Dow Jones Industrial Average sind solche Spreads. Ihre Beziehung ist beobachtet und weniger scharf bestimmt als Kasse gegen Future oder verschiedene Future-Monate und trägt deshalb größere Unsicherheit und größeres Risiko.
 - Ein Spread kann viele Beine haben, solange eine Preisbeziehung erkennbar ist. Der Crack Spread stellt Rohöl-Futures gegen Benzin und Heizöl. Der Crush Spread stellt Soja-Futures gegen Sojaöl und Sojaschrot.
+- GLD gegen GDX ist ein Paar, weil GLD den Gold-Spot abbildet und GDX ein Korb von Goldminenaktien ist. Ihre Preise sollten sich im Gleichschritt bewegen.
+- Die Hedge Ratio kommt aus der Regression von GLD auf GDX, nur auf den ersten 252 gemeinsamen Tagen. Der Spread ist GLD minus Hedge-Ratio mal GDX. Die Kointegration, nach der long GLD und short GDX mean-reverting sind, steht in Kapitel 7.
+- Der Z-Score nutzt Mittel und Standardabweichung des Spreads nur aus dem Trainingsset. Der Spread wird gekauft bei einem Z-Score von −2 oder darunter, geshortet bei +2 oder darüber und geschlossen, wenn der Betrag höchstens 1 ist.
+- Mit diesen Schwellen beträgt die Sharpe Ratio etwa 2,3 auf dem Trainingsset und etwa 1,5 auf dem Testset. Der Autor hält die Strategie damit für frei von Data-Snooping-Bias.
+- Einstieg bei 1 und Ausstieg bei 0,5 Standardabweichungen heben die Sharpe Ratio auf etwa 2,9 im Training und etwa 2,1 im Test.
+- Transaktionskosten sind nicht eingerechnet. Weil das Paar nicht sehr häufig handelt, verändern sie die Sharpe Ratio nicht stark.
+- Der Spread verhält sich stark mean-reverting, deshalb funktioniert wiederholtes Kaufen tief und Verkaufen hoch. Ein Look-ahead-Check mit Schnitt der letzten 60 Tage lässt die Positionsdateien identisch. Die Warnung auf Look-forward-Bias erscheint nicht.
+- Aktien-Pairs sind ein Beispiel bekannter Strategien, die noch etwas profitabel sind, deren Renditen aber schwinden, weil zu viele Händler die Arbitragemarge weghandeln. Kleine Varianten der Grundstrategie sind weniger bekannt und weniger ausgebeutet.
+- Long 1 GLD und short 1,6766 GDX sind stationär. Die Hedge Ratio 1,6766 stammt aus der OLS-Regression, GLD = 1,6766 mal GDX plus z. Die CADF-t-Statistik −3,35698533 liegt zwischen −3,819 und −3,343, also über 95 Prozent Wahrscheinlichkeit der Kointegration, bei einem Lag und AR(1) −0,060892.
+- Für KO gegen PEP ist die CADF-t-Statistik −2,14, der 10-Prozent-Kritikwert −3,038. Die Regression führt auf long 1 KO und short 1,01 PEP, und der Spread ist nicht stationär.
+- Ein künstliches Paar A und B ist kointegriert und unkorreliert. Der Preisspread kehrt auf etwa 1 Dollar zurück.
+- Graham kaufte in den frühen 1920ern DuPont und leerverkaufte die hedge-passende Zahl General-Motors-Aktien, weil der Markt DuPont allein nach der GM-Beteiligung bewertete und das übrige Chemiegeschäft implizit auf null setzte.
+- Bei Guggenheim Exploration ging er die Mutter long und die Gesellschaften short, an denen Guggenheim eine Minderheitsbeteiligung hielt; der Gewinn fiel genau wie berechnet an.
 
 ## Unterschiedliche Quellenpositionen
 

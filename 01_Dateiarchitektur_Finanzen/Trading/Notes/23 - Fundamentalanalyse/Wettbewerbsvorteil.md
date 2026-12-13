@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Wettbewerbsvorteil
@@ -247,6 +247,44 @@ aktualisiert: 2026-12-11
 - Hinter den starken Renditen von American Funeral Supplies steht der Hinweis, dass die Firma relativ wenige Wettbewerber haben kann und diese weniger effiziente Kostenstrukturen haben können. Sie kann recht hohe Preise auf einer relativ kleinen Vermögensbasis durchsetzen. Nicht viele Firmen sind so gestellt.
 - Anlagevermögen zu Gesamtaktiva beträgt bei AFS 2013 nur 0,02, aus 88 geteilt durch 4.136 Millionen Dollar. Die Reihe lautet 0,03, 0,02, 0,02 und 0,02. Sachanlagen sind vor allem Büroausstattung und Fahrzeuge, dazu wenig Fertigungsequipment für Grabzeichen.
 - Stahl, Autohersteller und derzeit Eisenbahnen erzielen hohe Margen nur auf einer sehr hohen Vermögensbasis. Einzelhändler und kleinere Hersteller haben niedrige Margen und verdienen, indem sie die Vermögensbasis mehrmals im Jahr umschlagen. Lebensmittelläden liegen oft unter 3 Prozent Marge und schlagen das Lager viele Male um.
+- Gute Geschäfte gelten allgemein als solche mit starken Eintrittsbarrieren, begrenztem Kapitalbedarf, verlässlichen Kunden, geringem Risiko technologischer Veraltung, reichlichen Wachstumsmöglichkeiten und deshalb bedeutendem und wachsendem Free Cashflow.
+- Die profitabelsten Geschäfte verkaufen ein festes Produkt millionenfach zu sehr niedrigen Grenzkosten.
+- Überlegene Ergebnisse 1923 bis 1929 kamen aus ungewöhnlichem Nachfragewachstum, aus dem Fehlen oder der Kontrolle des Wettbewerbs, so bei Versorgern und Dosenherstellern, oder aus der Fähigkeit, Geschäft von anderen Trägern zu gewinnen, so bei Filialisten.
+- Zurückbleibende Branchen litten unter konkurrierenden Produkten oder Diensten oder unter übermäßiger Produktion und zerrüttenden Handelspraktiken.
+- Besonders begünstigte Branchen können durch noch schnelleres Angebotswachstum zerrüttet werden. Das gilt für Radio, Luftfahrt, elektrische Kühlung, Busverkehr und Seidenstrümpfe.
+- Korrigierende Kräfte senken Gewinne, die im Verhältnis zum Kapital übermäßig sind, und stellen Gewinne wieder her, wo sie verschwunden sind. Unnormal gute oder schlechte Bedingungen dauern nicht ewig.
+- Patentschutz, geografische Vorteile oder günstige Arbeitsbedingungen müssen nicht von Dauer sein.
+- Relative Stabilität des Lebensmittel-Filialhandels folgt aus stabiler Nachfrage, gestreuten Standorten und raschem Lagerumschlag, sofern maßlose Expansion unterbleibt. Der einzelne Automobilhersteller hat diese Immunität nicht, trotz leidlicher Stabilität der Branche insgesamt.
+- Die relative Stellung der einzelnen Gesellschaft in der Branche, ihre physischen, geografischen und betrieblichen Merkmale und der Charakter des Managements gehören zu den qualitativen Faktoren.
+- Gutes Management wird häufig doppelt gezählt und erzeugt Überbewertung. Der überzeugendste Beweis fähigen Managements ist eine überlegene vergleichende Reihe über eine Zeitspanne, nicht der Ruf allein.
+- Chieftain beurteilt eine Anlage nach der Vorhersagbarkeit des Geschäfts und einer nüchternen Rechnung der erwarteten Rendite, liest alle öffentlichen Einreichungen, analysiert Branche und Wettbewerber, von denen es idealerweise nicht viele geben sollte, spricht mit Management und Branchenkennern und verdichtet das zu einer historischen Analyse der Leistung.
+- Die qualitative Prüfung fragt, ob die Zukunft des Geschäfts hinreichend vorhersagbar ist für eine langfristige Anlage, ob es so schnell wächst, dass es zahlreiche Wettbewerber anzieht, und ob neue Technologie, wechselnder Geschmack, Importe, Wal-Mart oder ein Internet-Geschäftsmodell es untergraben.
+- Weiter fragt sie, ob man sich auf Kultur und Führung verlassen kann, dass sie klug, rational und darauf aus sind, den Wert der Anlage zu maximieren, oder ob sie eine andere Agenda haben, und ob das Management selbst das Geld der Aktionäre nach Graham und Dodd anlegt.
+- Vertrauen in die Nachhaltigkeit ist nötig, um zu beurteilen, was niedrig und was hoch ist; ein gutes Geschäft kann eine raue Strecke treffen und wieder Tritt fassen.
+- Greenberg nahm sich nach 1973 bis 1974 und 1987 vor, nur Aktien zu halten, die er durch einen weiteren Crash dieser Art ruhig behalten würde.
+- Damit ein Geschäft als leidlich stabil gilt, genügt ein stabiler Vergangenheitsausweis nicht. Die Art des Unternehmens muss, getrennt von den Zahlen, eine innewohnende Dauer der Ertragskraft anzeigen. Studebaker illustriert das Gewicht dieses zusätzlichen Kriteriums.
+- Die größere Verlässlichkeit des Gewinnausweises von United States Steel gegenüber Studebaker entsteht aus der verankerten Stellung in der Industrie und aus den relativ engen Schwankungen von Jahresausstoß und Gewinn je Tonne.
+- Wettbewerb, Regulierung und das Gesetz abnehmender Erträge sind starke Gegner unbegrenzter Ausdehnung. Der Analyst nimmt die Fortdauer eines günstigen Trends nicht als gegeben, sondern wägt die konkrete Stärke der Stellung gegen diese Hindernisse.
+- Continental Baking und American Laundry Machinery besetzen je eine führende Stellung in einer dauerhaften und leidlich stabilen Industrie und sind finanziell gut gerüstet. Der schlechte Trend 1925 bis 1932 wird eher zufälligen oder nicht dauerhaften Bedingungen zugeschrieben als einem dauerhaften Abstieg.
+- Die beiden großen Dosengesellschaften durften den vollen Nutzen der steigenden Nachfrage behalten, ohne den zerrüttenden Wettbewerb, der die Gewinne noch schneller wachsender Industrien wie des Radios ruinierte. Das war nicht vorherzusagen.
+- Seit 1914 ist im Kupferbergbau eine erhebliche Zahl neuer Niedrigkostenproduzenten entstanden, und andere Gesellschaften haben die Gewinnungskosten durch metallurgische Verbesserungen gesenkt. Der Schwerpunkt der Produktionskosten der ganzen Industrie hat sich damit nach unten verschoben und spricht, alles andere gleich, für einen niedrigeren künftigen Verkaufspreis. Die Kautschukindustrie zeigt das noch deutlicher.
+- Gruben, die früher als Niedrigkostenproduzenten galten, also mit Kosten deutlich unter dem Durchschnitt, können diesen Vorteil verloren haben, wenn sie ihre Technik nicht ebenfalls stark verbessert haben. Der Analyst nimmt deshalb gegenüber den Vorkriegs- oder Vordepressionsdurchschnitten eine vorsichtige Sicht der künftigen Kupferpreise.
+- Übersteigt die Ertragskraft den Vermögenswert, braucht die Firma wirtschaftliche Faktoren, die sie vor Wettbewerb schützen. Heute heißen sie Burggräben, Franchises, Eintrittsbarrieren oder Wettbewerbsvorteile. Wie sie aussehen und wie man sie prüft, ist ein wesentlicher Teil der modernen Gewinnanalyse.
+- Selbst wo Vermögenswerte am wenigsten zählen, zeigen sie, welchen Wert die Firma behält, wenn diese Schutzfaktoren später erodieren.
+- Ohne solche besonderen Umstände sind Gewinne deutlich über den Kapitalkosten nicht nachhaltig. Eine Rendite auf die Aktiva weit über den Kapitalkosten zieht Wettbewerber an und drückt Gewinne und Firmenwert. Ertragskraft ohne Wiederbeschaffungswerte ist dann stets gefährdet.
+- Sind Ertragskraft und Vermögenswert ungefähr gleich, entspricht das vernünftigem Management ohne besonderen Schutz vor Wettbewerb.
+- Ein Geschäft mit Aufschlag auf den Vermögenswert verdient eine große Kapitalrendite, die Wettbewerb anzieht und sich im Allgemeinen nicht unbegrenzt hält. Beim großen Abschlag können ausbleibende neue und abziehende alte Konkurrenz die Gewinnrate normalisieren.
+- Gewinne, die auf Goodwill oder einer hocheffizienten Organisation beruhen, können dem Wettbewerb sogar weniger ausgesetzt sein als Gewinne, die nur eine Kasseninvestition in Produktionsanlagen brauchen.
+- Die orthodoxe Lehre sagt, eine große Kapitalrendite ziehe Wettbewerb an und halte sich im Allgemeinen nicht unbegrenzt, während bei ungewöhnlich niedrigen Gewinnen und großem Abschlag wirtschaftliche Kräfte eine normale Gewinnrate wiederherstellen. Graham hält das im weiten Sinn für gültig, aber nicht für sicher und schnell genug, um die Aktienauswahl zu regieren.
+- Bei günstigen Bedingungen wächst die Firma mit verhältnismäßig kleinem Kapitaleinsatz voraussichtlich schneller. Sie weitet Umsatz und Gewinn mit geringem Aufwand aus, rascher und für die Aktionäre einträglicher als eine Firma mit großer Werksinvestition je Dollar Umsatz.
+- Deshalb lassen sich keine festen Regeln aus dem Verhältnis von Buchwert und Marktpreis ableiten. Der Käufer muss wissen, was er tut.
+- Ein Verkauf oder eine Fusion kommt zustande, wenn ein anderes Unternehmen die Mittel besser nutzen und deshalb mindestens den Liquidationswert zahlen kann.
+- Gesucht werden Geschäfte zu vernünftigen Preisen mit überlegenen Marken, die einen echten Wettbewerbsvorteil besitzen, dazu eine konservative Kapitalstruktur und eine eigentümergeprägte Führung.
+- Einfache Geschäfte mit starker Franchise kann nach Buffett jeder Idiot führen. Ohne Erfolgsbilanz machen Sprache und Kultur es schwer, Überflieger von Mittelmaß zu unterscheiden. Der Ansatz gibt im Ausland einen zusätzlichen Schutz.
+- Lokale Unterschiede von Geschmack und Recht ändern nichts daran, dass die Ökonomik von Herstellung, Vermarktung und Verteilung der meisten Güter und Dienste über Landesgrenzen geht.
+- Bei Brauereien tragen das lokale Vertriebsnetz und der lokale Marktanteil die Rentabilität. Ein kleiner Anteil in einem fernen Markt ist wahrscheinlich kein bedeutender Wert.
+- Solche Franchisen sind selten. Buffett war Anfang der 1980er vom reinen Bilanzinvestor zu Franchisen mit ehrlicher, fähiger und aktionärsfreundlicher Führung geworden, und die Suche ist deshalb nicht auf die USA zu beschränken.
+- Weil so viele Anleger die USA nach Schnäppchen absuchen, bleiben manche ausländischen Märkte weniger effizient. Das begünstigt den Value-Anleger, der dort Franchisen sucht.
 
 ## Funktionsweise
 
@@ -284,6 +322,9 @@ aktualisiert: 2026-12-11
 - Übernahmen erhöhen manchmal die Verwundbarkeit, weil die Integration die Aufmerksamkeit des Managements abzieht und Wettbewerber in der organisatorischen Unsicherheit Personal abwerben können.
 - Werden in der Integration wichtige Ressourcen aus bestehenden Geschäften abgezogen, können Rückgänge in diesen Geschäften die Leistungsgewinne der gekauften Geschäfte leicht aufheben.
 - Viele Übernahmen scheitern, weil die Konditionen die Erwartungslatte zu hoch legen: auch ohne Prämie stecken in den Kursen oft schon Verbesserungen, das aktuelle Niveau ohne Fortschritt trägt nur etwa 60 Prozent des Kurses nichtfinanzieller S&P-500-Firmen, und 30 bis 40 Prozent Prämie verlangen noch einmal eine deutliche Verbesserung.
+- Der Wettbewerbsgraben der Zeitungen ist durch das Internet schneller erodiert, als fast erwartet wurde, obwohl das Geschäft ein Jahrzehnt zuvor als sehr gut galt.
+- Heutige gute Geschäfte müssen nicht die von morgen sein.
+- Eine günstig bewertete Firma kann eine Value Trap sein, wenn das Management die Assets unternutzen lässt.
 
 ## Beispiele
 
@@ -329,6 +370,23 @@ aktualisiert: 2026-12-11
 - Silk Greenhouse und TCBY, Anfang der 1980er kaum vorhanden, wurde Ende des Jahrzehnts beträchtlicher Franchisewert zugesprochen. Beide fielen aus der Gunst, und Franchisewert wird nur noch abfällig erwähnt.
 - Echte frühere Konsumentenfranchises gingen in den 1980ern verloren: Eastern, Pan Am, Continental und TWA; Crazy Eddie ging bankrott; E. F. Hutton wurde nicht mehr gehört; B. Altman stellte das Geschäft ein; die Bank of New England wurde von den Aufsehern übernommen. Eastman Kodak und American Express sahen Wettbewerber deutlich in ihre Franchises eindringen.
 - Home Shopping Network erreichte Anfang 1987 trotz großer operativer Verluste 4,2 Milliarden Dollar Börsenkapitalisierung, nur unter den optimistischsten Annahmen zu Wachstum, Profitabilität und Geschäftswert zu rechtfertigen. Die kurze Historie und die unbewiesene Profitabilität trugen das nicht. Ein Jahr später lag die Aktie mehr als 90 Prozent unter dem Hoch.
+- Ryanair hat die niedrigsten Tarife im europäischen Kurzstreckengeschäft, im letzten Jahr 44 Euro gegen 66 bei easyJet, 91 bei Aer Lingus und weit über 100 bei den Flaggen-Carriern, bei im Schnitt 20 Prozent Nettomarge über das Jahrzehnt gegen niedrige einstellige Margen der Rivalen.
+- In zehn Jahren hat Ryanair die Passagiere verzehnfacht und hält nur 7 Prozent des Marktes; in der Gegenwindphase werden andere Billigflieger voraussichtlich den Betrieb einstellen, Kreditgeber neue Eintritte vorsichtig finanzieren, und Kunden können auf die niedrigen Tarife herunterwechseln. Ein Kostenvorteil dieser Art muss über die Zeit Marktanteil gewinnen und attraktive Renditen verdienen.
+- LabCorp war sehr profitabel, mit geringem Kapitalbedarf; die Branche hatte sich von sieben nationalen Wettbewerbern auf zwei mit nur mäßiger regionaler Überlappung konsolidiert, LabCorp einer davon.
+- Der Eintritt ist schwer, weil ein Neuling unter dem System der Zahlung durch Dritte Mühe hätte, von den Krankenversicherern erstattet zu werden, die Geschäft nur an die Labore mit den niedrigsten Kosten schicken wollen.
+- LabCorp prosperierte weiter, zum Teil wegen der Alterung der Bevölkerung, und steht an der Schwelle, von Bluttests zur frühen Krebserkennung zu profitieren, etwa einem Test auf Eierstockkrebs.
+- Coca-Cola galt Ende 1993 wegen Preissetzungsmacht und grenzenloser internationaler Wachstumschancen als das feinste Geschäft der Welt und hatte von 1996 bis 2002 flache Gewinne.
+- Intertype war einer der Führer einer relativ kleinen Industrie, Zeilengießmaschinen für das Druckgewerbe. Die prominente Stellung und der starke Finanzaufbau sprachen dafür, dass die Gesellschaft im Geschäft bleibt und an guten wie schlechten Zeiten etwa wie bisher teilnimmt.
+- Bei J. W. Watson bedrohen Wettbewerb und Änderungen der Technik ständig die Stabilität der Ertragskraft eines einzelnen Autozubehörs. Bei Coty konnte der wechselnde Geschmack die Gewinne einer Kosmetikmarke ebenso leicht zerstören wie aufbauen.
+- Bei Calumet and Hecla war die Conglomerate-Grube, 70 Jahre lang die Hauptstütze, in 12 oder 14 Monaten erschöpft. Die Aufbereitung lieferte das billigste Metall und hatte noch 5 bis 7 Jahre. Als dauerhaftere Quelle blieb die Ahmeek-Grube, der teuerste Betrieb, stillgelegt von April 1932 bis durch 1935.
+- Freeport besaß Bryanmound und behielt dort 100 Prozent der Gewinne; die Lebensdauer war 1933 eindeutig begrenzt und die Reserven hielten wahrscheinlich nicht länger als etwa drei Jahre. Hoskins Mound war von der Texas Company gepachtet: nach 1,06 Dollar feste Abgabe je Tonne gingen mindestens 70 Prozent des restlichen Gewinns als Pacht an die Texas Company, zuvor 50 Prozent, bis Freeport seine Kapitalausgaben hereingeholt hatte. Die neue Lagerstätte Grande Ecaille verlangte Abgaben von etwa 40 Prozent des Nettogewinns.
+- Bei den Brauerei-Emissionen von 1933 musste die Kapitalflut am Ende Überkapazität und scharfen Wettbewerb erzeugen. Eine anhaltend hohe Rendite auf die Barinvestition war kaum wahrscheinlich.
+- WorldCom hatte weder wesentliche Patente noch entwickelte Prozesstechnik, dazu hohe Kundenabwanderung und scharfen Preiswettbewerb bei Telekommunikation und Datenübertragung. Große Eintrittsbarrieren, die einen Marktwert deutlich über dem Nachbauwert des Netzes getragen hätten, waren nicht zu sehen. Viele Neueinsteiger und die Expansion von AT&T prägten die Märkte. Soweit Größenvorteile zählten, lag WorldCom gegenüber dem größeren AT&T im Nachteil.
+- Aluminiumverarbeiter waren über den Nachbaukosten von etwa 1.000 Dollar je Tonne und Jahr bewertet, obwohl Kapazität für die absehbare Nachfrage vorhanden war. Ohne Schutz vor Neueintritt folgte ein Bauwettlauf mit fallenden Gewinnen und Kursen.
+- Bloomberg, The Investment Value of Goodwill, Baltimore 1938, findet Goodwill im Ganzen einträglicher als materielle Vermögenswerte.
+- Standard Oil of Indiana bot 17,50 Dollar je Aktie für Standard Oil of Nebraska, nachdem ein privates Angebot von 12 Dollar für zwei Drittel der Aktien gescheitert war. Der Raffinerielieferant wollte den Absatzweg über die zahlreichen Tankstellen und Großtanklager nicht verlieren. Der Kurs verdreifachte sich nahezu in vier Monaten, in denen der Gesamtmarkt fiel.
+- Gerichtliche Bewertungen bei geschlossenen Gesellschaften behandeln Immaterielle noch als weniger wirklich und verlangen relativ größere Gewinne, um sie zu stützen. Markt und Gerichte gehen damit auseinander.
+- Weetabix verband intensiv markentreue Kunden mit einem erheblichen Anteil am britischen Frühstücksflockenmarkt. Unter Sir Richard George, einem Erben der kontrollierenden Familie, wuchs der Umsatz in den fünf Jahren vor der Anlage um über 60 Prozent, während die operative Marge mit knapp unter 10 Prozent nach Branchenmaß noch Luft nach oben ließ.
 
 ## Unterschiedliche Quellenpositionen
 

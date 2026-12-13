@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Market Impact
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-11
 ## Kurzdefinition
 
 - Market Impact ist der positive Zusammenhang zwischen Preisänderung und Orderflow-Ungleichgewicht.
+- Market Impact ist die Wirkung der eigenen Order auf die Marktpreise und kann bei wenig liquiden Titeln einen großen Teil der gesamten Transaktionskosten ausmachen.
 
 ## Kernaussagen
 
@@ -102,6 +103,23 @@ aktualisiert: 2026-12-11
 - Ein Markt, in dem ein Handelsversuch einen großen Einfluss auf den Preis hat, wird illiquide genannt.
 - In illiquiden Märkten schließen Händler eine Position schrittweise über die Zeit, um den Preiseinfluss ihrer Transaktionen klein zu halten.
 - Der Zeittakt dieser Liquidation hängt davon ab, wie groß die zu schließende Position relativ zum Markt ist.
+- Ein großes Stück lässt sich nicht abschließen, ohne die Preise der Ausführung zu verschieben.
+- Schon das bloße Anzeigen eines Bids für eine große Aktienzahl kann die Preise heben, bevor auch nur eine Aktie gekauft wurde.
+- Die Schätzung aus halbem durchschnittlichem Bid-Ask-Spread plus Kommission gilt, solange die Ordergröße nicht viel größer ist als die durchschnittliche Größe von Best Bid und Best Offer.
+- Zur Begrenzung des Market Impact wird die Stückzahl der Order an die Liquidität gebunden. Als Faustregel überschreitet jede Order 1 Prozent des durchschnittlichen Tagesvolumens nicht.
+- Eine zweite Begrenzung skaliert die Ordergröße mit der Marktkapitalisierung. Linear zu skalieren ist ungeeignet, weil Marktkapitalisierungen über mehrere Größenordnungen reichen, von einigen zehn Millionen bis zu Hunderten von Milliarden.
+- Linear wäre das Kapitalgewicht der größten Large Cap etwa das 10.000-Fache der kleinsten Small Cap. Für den Diversifikationsnutzen soll das Verhältnis bei erfüllter Volumengrenze nicht über etwa 10 liegen. Ein Gewicht proportional zur vierten Wurzel der Marktkapitalisierung leistet das.
+- Institutionelle Händler zerlegen eine große Order in viele kleinere und führen sie über die Zeit aus. Das senkt den Market Impact und erzeugt Slippage, die Differenz zwischen dem Preis, der das Signal auslöst, und dem durchschnittlichen Ausführungspreis der ganzen Order. Weil die Ausführung dauert, kann diese Slippage groß sein.
+- Dieses Zerlegen taugt für Privathändler gewöhnlich nicht, weil ihre Ordergröße den Market Impact selten so groß macht, dass das Mittel nötig wäre.
+- Ändern sich die Gewinnerwartungen, kann Momentum entstehen, weil Anleger eine große Order schrittweise ausführen, um den Market Impact zu begrenzen. Zusammen mit dem allmählichen Bekanntwerden der Quartalszahlen führt das zum Post-Earnings-Announcement Drift.
+- Neben der langsamen Diffusion von Information erzeugt die schrittweise Ausführung einer großen Order Momentum, aus Liquiditätsbedarf oder aus privaten Anlageentscheidungen eines großen Investors.
+- Diese Ursache erklärt wahrscheinlich mehr Fälle von kurzfristigem Momentum als jede andere.
+- Mit den ausgefeilteren Ausführungsalgorithmen der großen Broker wird es zunehmend schwerer zu erkennen, ob hinter dem beobachteten Momentum eine große Order steht.
+- Mit Milliarden wird man selbst zum Nachfrager von Liquidität und muss für diese Liquidität zahlen.
+- Um diese Kosten zu minimieren, müssen die Positionen notwendig lange gehalten werden.
+- Diese langen Bestände sind makroökonomischen Regimewechseln ausgesetzt, die dem Portfolio großen Schaden zufügen können.
+- Manchmal erzeugen besondere und vorübergehende Ursachen, die nur die Nachfrage oder nur das Angebot treffen, die Preisabweichung.
+- Folgen immer mehr Leute demselben Chartsystem, erhalten sie das Kaufsignal etwa gleichzeitig, und die konkurrierenden Käufe treiben den von der Gruppe gezahlten Durchschnittspreis nach oben. Verkauft die größere Gruppe gleichzeitig, um einen Verlust zu kappen oder einen Gewinn zu schützen, sinkt der erzielte Durchschnittspreis.
 
 ## Funktionsweise
 
@@ -131,6 +149,9 @@ aktualisiert: 2026-12-11
 - Anleger nutzen die Preiswirkung von Blocktransaktionen nicht aus, weil sie dafür sehr oft handeln müssten und Transaktionskosten anfallen; ein Parkett-Specialist kann schnell, oft und zu keinen oder sehr niedrigen Kosten handeln.
 - Eine Strategie, die in sehr kleine Firmen investiert, kann auf dem Papier Überschussrenditen erzeugen, die in der Praxis nicht bestehen, weil der Preiseinfluss erheblich ist.
 - Bei dünnem Handel können schon kleine Orders den Kaufpreis heben oder den Verkaufspreis drücken.
+- Wird eine einzigartige, hochprofitable Strategie über ein Proprietary-Konto gehandelt, kann die Firma sie erkennen und mit viel eigenem Kapital nachhandeln. Die Strategie erleidet dann mit der Zeit höhere Market-Impact-Kosten.
+- Im Retail-Konto ist das Risiko, dass die Strategie bekannt wird, klein oder null, besonders wenn der Broker keine eigene Proprietary-Einheit hat. Bei der Proprietary-Firma können Manager profitable Strategien leicht nachhandeln.
+- Wer eine solche Strategie gefunden hat, bevorzugt deshalb oft ein Retail-Konto.
 
 ## Beispiele
 
@@ -142,6 +163,11 @@ aktualisiert: 2026-12-11
 - Die Broker waren angewiesen, so zu kaufen, dass der Durchschnittskaufpreis jeder Aktie unter dem Tagesschluss lag. Ein Broker mit dieser Auflage drängt spät am Tag in den Markt und macht den Schlusskurs leicht zum Tageshoch.
 - Am 19. Oktober 1987 trieb der Verkauf der Portfolio-Versicherer die Aktienindex-Futures bis zu 10 Prozent unter die Aktienkurse. Arbitrageure kauften die Futures und verkauften die Aktien, und dieser Verkauf trieb die Aktienkurse noch tiefer.
 - Aktien, die in den S&P 500 aufgenommen werden, schlugen den Markt nach Barron's in der ersten Woche nach der Aufnahme um fast 4 Prozent. Bei Blockbuster stieg die Marktkapitalisierung am Aufnahmetag um über 155 Millionen Dollar oder 9,1 Prozent, ohne fundamentale Änderung.
+- IRN im S&P 600 SmallCap hatte ein Dreimonats-Durchschnittsvolumen von etwa 51.000 und einen Schluss von 4,45 Dollar. 1 Prozent sind 510 Aktien im Wert von 2.269 Dollar.
+- Große Beträge der United States Liberty 4¼s waren im Krieg aus patriotischen Gründen gekauft und mit Bankkrediten finanziert worden. Der allgemeine Wunsch, diese Kredite 1921 bis 1922 abzulösen, löste starke Verkäufe aus und drückte den Kurs. Dieser besondere Verkaufsdruck etablierte für die Liberty Bonds eine niedrigere Preisbasis als für erstklassige Eisenbahnanleihen, die in der Sicherheit schwächer und steuerlich stärker benachteiligt waren.
+- Im September 1920 notierten die United States Liberty Fourth 4¼s, fällig 1938, bei 84½ mit 5,64 Prozent Rendite, ohne Anrechnung der Steuerbefreiung, und die Union Pacific First 4s, fällig 1947, bei 80 mit 5,42 Prozent. Die Lage bot einen Tausch aus den alten Eisenbahnanleihen in die Liberty Bonds.
+- Wenig später erschien eine weniger ausgeprägte Abweichung zwischen diesen Liberty Bonds und den United States Victory 4¾s, fällig 1923.
+- Beim unlogischen Preisverhältnis der Interborough-Rapid-Transit-5s und -7s im Jahr 1933 kaufte ein erheblicher Sinkfonds die 5s und nicht die 7s und trug so dazu bei, den Preis der 5s übermäßig anzuheben.
 
 ## Unterschiedliche Quellenpositionen
 

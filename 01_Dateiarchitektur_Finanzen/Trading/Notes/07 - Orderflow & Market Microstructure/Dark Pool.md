@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-13
 ---
 
 # Dark Pool
@@ -19,6 +19,8 @@ aktualisiert: 2026-11-01
 ## Kurzdefinition
 
 - Dark Pools sind eine Einrichtung, mit der große Institute große Transaktionen verbergen. Die Details werden erst nach dem Abschluss veröffentlicht.
+- Dark-Pool-Liquidität entsteht aus institutionellen Orders, die abseits der Börsen zusammengeführt werden, oder aus dem Kreuzen interner Kundenorders des Brokers.
+- Diese Orders werden nicht als Bid- und Ask-Quotierungen angezeigt.
 
 ## Kernaussagen
 
@@ -37,6 +39,9 @@ aktualisiert: 2026-11-01
 
 ## Anwendung im Trading
 
+- Ausführungsgeschwindigkeit und Zugang zu Dark-Pool-Liquidität gehen in die Transaktionskosten ein. Die Kommission ist manchmal nur ein kleiner Teil.
+- Ein besserer Ausführungskurs bei einem großen Broker, wegen eines modernen Ausführungssystems und schnellem Zugang zu tieferen Dark Pools, kann höhere Kommissionen mehr als ausgleichen. Der Vergleich gelingt kaum, ohne gleichzeitig bei mehreren Brokern zu handeln und die tatsächlichen Ausführungskosten zu vergleichen.
+- Zugang zu einem tiefen Liquiditätspool gehört zu den geforderten Eigenschaften des Handelskontos.
 
 ## Regeln und Kriterien
 
@@ -47,6 +52,8 @@ aktualisiert: 2026-11-01
 
 ## Beispiele
 
+- Alternative Handelssysteme mit Dark-Pool-Liquidität sind Liquidnet und Posit von ITG. Ein Broker kann einen oder mehrere solcher Anbieter nutzen, nur sein internes Crossing-Netz, oder gar kein alternatives Handelssystem.
+- Die Engine Sigma X der Plattform REDIPlus von Goldman Sachs leitet Orders ins interne Crossing-Netz und an externe Liquiditätsanbieter. Der Ausführungskurs verbessert sich damit oft um mehr als ein paar Cent je Aktie gegenüber Interactive Brokers, genug, um die höheren Kommissionen auszugleichen.
 
 ## Unterschiedliche Quellenpositionen
 

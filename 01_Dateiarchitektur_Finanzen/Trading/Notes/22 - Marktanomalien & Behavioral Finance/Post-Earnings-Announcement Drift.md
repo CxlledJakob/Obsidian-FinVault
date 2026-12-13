@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Post-Earnings-Announcement Drift
@@ -63,6 +63,12 @@ aktualisiert: 2026-11-29
 - Die Größe der Reaktion hängt davon ab, wie weit der berichtete Gewinn die Erwartungen übertrifft oder verfehlt.
 - Frühere Studien nahmen den Gewinn desselben Quartals im Vorjahr als erwarteten Gewinn; neuere Studien nutzen Analystenschätzungen als Proxy und vergleichen sie mit dem tatsächlichen Gewinn.
 - Es gibt, wenn auch schwache, Evidenz für einen Preisdrift in den Tagen nach der Gewinnmeldung: eine positive Meldung löst am Meldungstag eine positive Reaktion aus, und in den Folgetagen bleiben leicht positive Überschussrenditen; bei negativen Meldungen gilt das Entsprechende.
+- PEAD entsteht, wenn sich die Gewinnerwartungen durch die Quartalszahlen ändern. Anleger werden erst allmählich auf die Meldung aufmerksam oder setzen eine große Order schrittweise um, um den Market Impact zu begrenzen, und der Kurs läuft in dieselbe Richtung weiter.
+- Die Strategie kauft die Aktie, wenn der Gewinn die Erwartungen übertrifft, und leerverkauft sie, wenn der Gewinn die Erwartungen verfehlt.
+- Ein besonders nützlicher Artikel mit vielen Verweisen steht unter quantlogic.blogspot.com/2006/03/pocket-phdpost-earning-announcment.html.
+- Allgemeiner können viele Nachrichten die erwarteten künftigen Gewinne ändern und eine Trendphase auslösen. Welche Nachricht das tut und wie lange der Trend anhält, ist im Einzelfall zu klären.
+- Wettbewerb verkürzt den Horizont, über den der Trend nach der Nachricht weiterläuft. Je schneller die Verbreitung und je früher andere Händler einsteigen, desto früher ist der Gleichgewichtspreis erreicht. Ein Trade danach ist unprofitabel.
+- Die schrittweise Ausführung großer Orders aus Liquiditätsbedarf oder privaten Entscheidungen erklärt wahrscheinlich mehr kurzfristiges Momentum als andere Ursachen und ist von der gewinngetriebenen Drift zu unterscheiden. Ausführungsalgorithmen verschleiern, ob eine solche Order dahintersteht.
 
 ## Funktionsweise
 

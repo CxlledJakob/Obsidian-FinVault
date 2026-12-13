@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Faktor-Exposure
@@ -26,6 +26,7 @@ aktualisiert: 2026-12-11
 - Die statistische Faktorenanalyse sucht wenige Faktoren, die den größten Teil der Variation in der Kovarianz- oder Korrelationsmatrix der Daten erklären.
 - Faktor-Sensitivitätsmaße geben die Änderung des Portfoliowerts für eine vorgegebene Änderung eines zugrunde liegenden Risikofaktors an und haben typischerweise die Form einer Ableitung.
 - Ein d-dimensionaler Zufallsvektor X folgt einem linearen p-Faktormodell, wenn X = a + BF + ε, wobei F ein p-dimensionaler Vektor gemeinsamer Faktoren mit p < d und positiv definiter Kovarianz ist, ε ein Vektor unkorrelierter idiosynkratischer Fehler mit Mittelwert null, B eine konstante Ladungsmatrix, a ein konstanter Vektor und cov(F, ε) = 0 ist.
+- Faktormodelle, auch Arbitrage Pricing Theory, fassen gemeinsame Renditetreiber wie Gewinnwachstum, Zins oder Marktkapitalisierung. Diese Treiber heißen Faktoren.
 
 ## Kernaussagen
 
@@ -239,6 +240,26 @@ aktualisiert: 2026-12-11
 - Duffie und Gârleanu (2001) nutzen ein homogenes Ein-Faktor-Modell, in dem die Hazard Rate die Summe aus systematischem und idiosynkratischem Basic Affine Jump Diffusion ist; Mean-Reversion-Geschwindigkeit, Volatilität und mittlere Sprunghöhe sind für beide Prozesse gleich, und die Summe ist wieder ein solcher Prozess mit addierten Niveaus und addierten Sprungintensitäten.
 - Sprünge im Faktorprozess erhöhen die Ausfallwahrscheinlichkeit einer Firma und geben mehr Flexibilität für Ausfallkorrelationen bei bedingt unabhängigen Ausfällen.
 - Für t gegen unendlich geht der Erwartungswert eines Basic Affine Jump Diffusion gegen das Mean-Reversion-Niveau plus Sprungintensität mal mittlere Sprunghöhe, geteilt durch die Mean-Reversion-Geschwindigkeit.
+- Die Überschussrenditen R von N Aktien, also Rendite minus risikofreier Satz, sind R = Xb + u. X ist eine N-mal-N-Matrix der Faktor-Exposures, auch Factor Loadings, b ein N-Vektor der Faktorerträge und u ein N-Vektor der spezifischen Renditen. Alle Größen hängen von der Zeit ab. Diese Abhängigkeit ist in der Schreibweise unterdrückt.
+- Faktorerträge sind die gemeinsamen Treiber der Aktienrenditen und von der einzelnen Aktie unabhängig. Faktor-Exposures sind die Sensitivitäten gegenüber jedem dieser Treiber.
+- Der Teil der Aktienrendite, den die gemeinsamen Faktorerträge nicht erklären, ist die spezifische Rendite. Im APT-Rahmen gilt sie als zufälliges Rauschen der einzelnen Aktie. Die spezifischen Renditen verschiedener Aktien sind unkorreliert.
+- Das Fama-French-Dreifaktorenmodell von 1992 setzt die Überschussrendite linear auf genau drei Exposures: Beta gegenüber dem Marktindex, Marktkapitalisierung und Buchwert-Preis-Verhältnis. Die Exposures unterscheiden sich nach Aktie und Zeitraum.
+- Faktor-Exposures werden oft so normiert, dass ihr Durchschnitt in einem Universum null und ihre Standardabweichung 1 ist.
+- Faktorerträge und spezifische Renditen lassen sich nicht direkt berechnen. Sie werden aus einer multivariaten linearen Regression der Überschussrenditen auf die Faktor-Exposures erschlossen. Jede Aktie ist ein Datenpunkt.
+- Entweder läuft je Zeitraum eine eigene Regression, oder für einen Durchschnitt über viele Zeiträume werden alle Zeiträume zu einem Trainingsset zusammengefasst und in einer Regression geschätzt.
+- Über viele Zeiträume geschätzt ist der Faktorertrag der Marktkapitalisierung im Fama-French-Modell gewöhnlich negativ.
+- Im APT-Rahmen gilt R = Xb + u. X ist eine N-mal-N-Matrix der Faktor-Exposures, auch Faktorladungen, b ein N-Vektor der Faktorrenditen und u ein N-Vektor der spezifischen Renditen. Alle drei Größen sind zeitabhängig.
+- Der Anteil, den die gemeinsamen Faktorrenditen nicht erklären, ist die spezifische Rendite und gilt im APT-Rahmen als zufälliges Rauschen der einzelnen Aktie. Die spezifischen Renditen verschiedener Aktien werden als unkorreliert angenommen.
+- Das Fama-French-Dreifaktorenmodell von 1992 macht die Überschussrendite linear nur von drei Exposures abhängig: Beta gegenüber dem Marktindex, Marktkapitalisierung und Book-to-Price-Verhältnis.
+- Faktor-Exposures werden oft so normiert, dass ihr Mittel in einem Aktienuniversum null und ihre Standardabweichung 1 ist.
+- Über viele Zeiträume ist die Faktorrendite der Marktkapitalisierung gewöhnlich negativ, die des Book-to-Price-Verhältnisses gewöhnlich positiv, und die Beta-Faktorrendite ebenfalls positiv, weil die meisten Aktien positiv mit dem Marktindex korrelieren.
+- Das Fama-French-Modell hat kein Monopol auf die Faktoren. Möglich sind so viele Faktoren, wie Kreativität und Vernunft erlauben, etwa die Eigenkapitalrendite oder die Korrelation der Aktienrendite mit dem Prime Rate, außerdem beliebige weitere ökonomische, fundamentale oder technische Faktoren.
+- Ob die gewählten Exposures sinnvoll sind, entscheidet, ob das Modell die Überschussrenditen hinreichend erklärt. Schlecht gewählt, werden die spezifischen Renditen groß und das Bestimmtheitsmaß klein.
+- Nach Grinold und Kahn 1999 liegt das Bestimmtheitsmaß eines guten Faktormodells mit Monatsrenditen von 1.000 Aktien und 50 Faktoren typischerweise bei etwa 30 bis 40 Prozent.
+- Faktormodelle oder die Arbitrage Pricing Theory werden üblicherweise benutzt, um zu modellieren, wie fundamentale Faktoren Aktienrenditen linear beeinflussen.
+- Eines der bekanntesten ist das Fama-French-Dreifaktorenmodell. Es postuliert, dass Aktienrenditen proportional zu Beta und zum Book-to-Price-Verhältnis und negativ zur Marktkapitalisierung sind.
+- Faktormodelle haben typischerweise eine relativ lange Haltedauer und lange Drawdowns wegen Regimewechseln.
+- Spezifische Renditen verlieren an Bedeutung, wenn die Zahl der Aktien in den verglichenen Portfolios steigt, sofern Marktkapitalisierung und Buchwert im Mittel gleichgehalten werden.
 
 ## Funktionsweise
 
@@ -259,6 +280,10 @@ aktualisiert: 2026-12-11
 - Der zweite Weg regressiert die Aktienrendite auf die Länderanleihe. Die Anleiherendite bildet die Änderung des Länderrisikos ab: die Kurse steigen, wenn das Länderrisiko sinkt, und fallen, wenn es steigt. Die Steigung misst, wie sensibel der Aktienkurs auf diese Wahrnehmung reagiert.
 - Embraer gegen die dollardenominierte brasilianische Staatsanleihe 2006 bis 2008: Steigung 0,27. Die Aktienrendite bewegte sich um 0,27 Prozent je 1 Prozent Änderung der Anleiherendite. Mit diesem Lambda, Beta 0,88, Treasury 3,8 Prozent, reifer Prämie 4 Prozent und Länderprämie 3,66 Prozent folgen Dollar-Eigenkapitalkosten von 8,31 Prozent.
 - Van Breukelen nähert die lokale Anleiherendite durch den Zins der Währung minus modifizierte Duration mal Yield-Änderung. Der Zinssatz der Währung ist der aus Karnosky und Singer. Zwei Notionalsfonds trennen, ohne Währung, Gesamtduration, Marktallokation und Emissionsauswahl: den Gesamtdurationsfonds und den durationadjustierten semi-notionalen Fonds.
+- Faktorrenditen und spezifische Renditen lassen sich nicht direkt ausrechnen. Sie werden über eine multivariate lineare Regression der Überschussrenditen auf die Faktor-Exposures erschlossen.
+- Jede Aktie ist ein Datenpunkt. Entweder läuft je Zeitraum eine eigene Regression, oder alle Zeiträume werden für einen Durchschnittswert zu einem Trainingsset zusammengefasst und in einer Regression geschätzt.
+- Faktorrenditen sind oft stabiler als einzelne Aktienrenditen, sie haben also Momentum. Nimmt man an, dass der aus der Regression bekannte Wert in der nächsten Periode gleich bleibt, lassen sich die Überschussrenditen vorhersagen, sofern die Exposures gut gewählt sind und die zeitveränderlichen spezifischen Renditen nicht bedeutend sind.
+- Ein Faktormodell kann trotzdem Mean Reversion der Aktienrenditen abbilden. Eine solche Exposure ist das Negative der Vorperiodenrendite. Revertieren die Renditen tatsächlich, ist die zugehörige Faktorrendite positiv.
 
 ## Voraussetzungen
 
@@ -283,6 +308,12 @@ aktualisiert: 2026-12-11
 - Für ein gegebenes Portfolio lassen sich Sensitivitäten gegenüber verschiedenen Risikofaktoren nicht aggregieren; Delta und Vega eines Optionsportfolios zu addieren ist sinnlos.
 - Faktor-Sensitivitäten lassen sich nicht über Märkte hinweg zu einem Bild des Gesamtrisikos eines Instituts aggregieren und taugen deshalb wenig für Entscheidungen über die Kapitaladäquanz; zusammen mit anderen Maßen können sie für Positionslimits nützlich sein.
 - Bei Derivateportfolios kann der linearisierte Verlust eine ziemlich schlechte Näherung des wahren Verlusts sein, weil der Portfoliowert oft stark nichtlinear in den Risikofaktoren ist; deshalb gibt es Approximationen höherer Ordnung wie die Delta-Gamma-Approximation mit ersten und zweiten Ableitungen.
+- Faktormodelle, die von fundamentalen und makroökonomischen Faktoren dominiert werden, funktionieren nur, wenn Anleger dauerhaft dieselbe Kennzahl zur Unternehmensbewertung verwenden. Die Faktorrenditen müssen also Momentum haben.
+- Obwohl die Value-Faktorrendite des Book-to-Price-Verhältnisses gewöhnlich positiv ist, bevorzugten Anleger Growth-Aktien in der Internetblase Ende der 1990er Jahre sowie im August und Dezember 2007.
+- The Economist 2007b nennt als einen Grund für die Growth-Präferenz 2007, dass die Preisprämie von Growth- gegenüber Value-Aktien deutlich geschrumpft war.
+- Ein weiterer Grund: bei abkühlender US-Wirtschaft wählten Anleger zunehmend Unternehmen, die noch steigende Gewinne erzeugten, statt solche, die unter der rezessiven Wirtschaft litten.
+- Faktormodelle erleben nicht selten steile Drawdowns, wenn die Bewertungsmethode der Anleger wechselt, selbst wenn der Wechsel nur kurz dauert.
+- Historische Faktor-Exposures für ein großes Aktienportfolio sind für einen unabhängigen Händler gewöhnlich teuer und wenig praktikabel. Genannte Anbieter sind Capital IQ, Compustat, MSCI Barra, Northfield Information Services und Quantitative Services Group.
 
 ## Beispiele
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Robustheitstest
@@ -55,12 +55,19 @@ aktualisiert: 2026-11-29
 - Eine Faustregel verlangt mindestens 30 Trades pro Parameter der Strategie, bei vier Parametern also mindestens 120 Trades; Ehlers hält diese Zahl für eher zu niedrig.
 - Liefert die Optimierung keinen sanften Gipfel über einen Bereich von Parametereinstellungen, ist die Strategie garantiert nicht robust.
 - Bringt der Out-of-Sample-Test ohne Parameteränderung zufriedenstellende Ergebnisse, ist die Strategie robust.
+- Nach einer noch vernünftigen Testset-Performance werden die Parameter variiert und kleine qualitative Änderungen geprüft. Wird jeder Satz außer dem Optimum inakzeptabel, ist Data-Snooping-Bias wahrscheinlich.
+- Bedingungen werden einzeln gestrichen. Entscheidend ist, ob die Performance auf dem Testset mit sinkt, nicht nur, wann das Training inakzeptabel wird.
+- Gestrichen wird, solange das Testset nicht wesentlich leidet, auch wenn das Training schlechter wird. Hinzugefügt wird nichts, um das Testset zu verbessern.
+- Die Verfeinerung soll ökonomisch oder durch ein untersuchtes Marktphänomen begründet sein. Willkürliches Probieren lässt Data-Snooping-Bias drohen.
+- Eine Strategie mit starker Sharpe Ratio auf Trainings- und Testset zugleich gilt hier als frei von Data-Snooping-Bias.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- GLD gegen GDX hat bei Einstieg 2 und Ausstieg 1 Standardabweichung etwa 2,3 im Training und etwa 1,5 im Test, bei Einstieg 1 und Ausstieg 0,5 etwa 2,9 und etwa 2,1.
+- Die Ein-Tages-Umkehr ist auf Small Caps stark und auf dem S&P 500 schwach: etwa 0,25 ohne Kosten statt der berichteten 4,47, und etwa −3,19 mit 5 Basispunkten. Der Wechsel vom Schluss zur Eröffnung hebt die S&P-500-Fassung auf 4,43 vor Kosten und 0,78 nach Kosten.
 
 ## Unterschiedliche Quellenpositionen
 

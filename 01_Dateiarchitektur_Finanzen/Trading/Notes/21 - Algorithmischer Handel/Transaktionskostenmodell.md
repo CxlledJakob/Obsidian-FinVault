@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Transaktionskostenmodell
@@ -50,6 +50,16 @@ aktualisiert: 2026-12-11
 - Sollen Regeln als eigenständige Strategien verglichen werden, sind die Kosten anzusetzen, weil häufige Umkehrsignale höhere Kosten verursachen als seltene Signale.
 - Dient der Test nur der Suche nach prognosestarken Signalen, können Kosten den Wert einer häufig umkehrenden Regel verdecken.
 - In den Studien dieses Buches wurden keine Handelskosten angesetzt, weil das Ziel Regeln mit Prognosekraft waren und nicht Regeln für den eigenständigen Handel.
+- Je häufiger eine Strategie handelt, desto stärker drücken die Transaktionskosten die Profitabilität.
+- Zu den Kosten gehören die Brokerkommission, der Bid-Ask-Spread als Liquiditätskosten bei Marktpreisen, Opportunitätskosten nicht ausgeführter Limit Orders, Market Impact bei großem Volumen und Slippage aus der Verzögerung zwischen Senden und Ausführung.
+- Market Impact kann bei wenig liquiden Titeln einen großen Teil der Gesamtkosten ausmachen; schon das Anzeigen eines großen Bids kann die Preise heben, bevor eine Aktie gekauft ist.
+- Slippage aus der Ausführungsverzögerung ist im Schnitt Kosten; ist sie im Schnitt ein Gewinn, sollte die Order absichtlich um einige Sekunden später gesendet werden.
+- Die Kosten lassen sich schätzen als die Hälfte des durchschnittlichen Bid-Ask-Spreads plus Kommission, wenn die Order nicht viel größer ist als die durchschnittliche Größe von Best Bid und Best Offer.
+- Keine Backtest-Performance ist realistisch ohne Transaktionskosten. Eine Strategie mit hoher Sharpe Ratio vor Kosten kann nach Kosten sehr unprofitabel werden.
+- Die in Kapitel 2 behandelten Kostenarten sind Kommission, Liquiditätskosten, Opportunitätskosten, Market Impact und Slippage.
+- Viele Händler wählen den Broker oder die Proprietary-Firma nur nach der Kommission. Die Kommission ist wichtig, weil eine Strategie mit kleiner Rendite durch hohe Kommissionen unprofitabel werden kann. Sie ist aber nur ein Teil der gesamten Transaktionskosten und manchmal ein kleiner Teil.
+- Ausführungsgeschwindigkeit und Zugang zu Dark-Pool-Liquidität gehen ebenfalls in die Transaktionskosten ein.
+- Ein besserer Ausführungskurs kann höhere Kommissionen mehr als ausgleichen. Der Vergleich der tatsächlichen Ausführungskosten gelingt kaum ohne gleichzeitigen Handel bei mehreren Brokern.
 
 ## Funktionsweise
 
@@ -65,6 +75,8 @@ aktualisiert: 2026-12-11
 - Das Cashkonto am Jahresende ist β0 gleich α0 plus der Summe rc,i mal αi, multipliziert mit (1 minus tc). Der Bestand im i-ten Risikoasset vor der Revision ist βi gleich (1 plus rg,i) mal αi.
 - Die Budgetnebenbedingung lautet: die Summe der Bestände nach der Revision γi ist gleich der Summe der Bestände βi minus der Summe von δi mal bi plus ωi mal [si plus (1 plus rg,i) hoch minus 1 mal (rg,i minus si minus rg,i mal si) mal tg].
 - Die Zielfunktion maximiert die Summe (1 plus µi) mal γi minus λ mal der Doppelsumme γi mal γj mal Cij, bei nichtnegativen Beständen und ohne gleichzeitigen Kauf und Verkauf desselben Titels.
+- Im Beispiel betragen die Kosten 5 Basispunkte je Trade, als Satz 0,0005. Ein Trade ist ein Kauf oder ein Leerverkauf, kein Roundtrip.
+- Kosten fallen nur an, wenn sich die Gewichte ändern. Die tägliche P&L nach Kosten ist die P&L minus die Summe der absoluten Gewichtsänderungen mal den Einweg-Satz.
 
 ## Voraussetzungen
 
@@ -81,6 +93,18 @@ aktualisiert: 2026-12-11
 - Die Zahl dieser Transaktionen pro Jahr reicht von 0,33 bei REITs bis 1,08 bei High-Yield-Anleihen.
 - Ein Formationszeitraum von zwölf Monaten soll die Transaktionskosten und zugleich das Risiko von Data Snooping begrenzen.
 - Momentum auf Branchen oder Sektoren eng verwandter Branchen hat erheblich niedrigere Transaktionskosten als Einzelaktienmomentum und ist viel leichter umzusetzen, nach Moskowitz und Grinblatt (1999).
+- Nennen die Autoren keine Transaktionskosten im Backtest, ist anzunehmen, dass die Ergebnisse vor Kosten gelten, und die Gültigkeit selbst zu beurteilen.
+- Strategien aus Foren funktionieren oft nur, solange Transaktionskosten nicht eingerechnet werden.
+- Heutige Transaktionskosten über einen Backtest zu legen, in dem die Spreads früher viel weiter waren, macht die frühe Periode unrealistisch renditestark.
+- Gefordert werden relativ niedrige Kommissionen, eine breite Palette handelbarer Instrumente, Zugang zu einem tiefen Liquiditätspool und vor allem eine API für Echtzeitdaten und Orderübermittlung.
+- Viele Retail-Broker und Proprietary-Firmen lassen keine Futures und keine Devisen zu. Das begrenzt das Wachstum des Handelsgeschäfts ernsthaft.
+- Mehrere Konten, Retail und Proprietary, lassen sich parallel halten, wenn das den Proprietary-Firmen und der NASD als außerhalb liegende Geschäftstätigkeit offengelegt und vorher erlaubt wurde. Eine Remote-Mitgliedschaft erzwingt gewöhnlich kein Wettbewerbsverbot. So lassen sich Kostenstruktur, Ausführungsgeschwindigkeit und Liquiditätstiefe vergleichen, und verschiedene Strategien können auf dem passenden Konto laufen.
+- Neben einem Broker- oder Proprietary-Wechsel mit niedrigerer Provision lässt sich an der Ausführung selbst an den Transaktionskosten sparen.
+- Aktien unter 5 Dollar bleiben typischerweise außen vor, so der institutionelle Usus. Für festes Kapital sind mehr Stücke nötig, die Provision steigt, und der prozentuale Bid-Ask-Spread erhöht die Liquiditätskosten.
+- Gegen Market Impact bleibt jede Order bei höchstens 1 Prozent des durchschnittlichen Tagesvolumens, und die Kapitalgewichte folgen eher der vierten Wurzel der Marktkapitalisierung als einer linearen Skala.
+- Eine große Order über die Zeit zu zerlegen senkt den Market Impact und erhöht die Slippage, die Differenz zwischen Signalpreis und durchschnittlichem Ausführungspreis. Für die übliche Ordergröße eines Privathändlers ist das Mittel ungeeignet.
+- Langsame Brokersoftware, Prüfungen gegen Kaufkraft und Risikokriterien, eine langsame Börsenanbindung und fehlende Dark-Pool-Tiefe sind Ausführungskosten und gehören zur Brokerwahl.
+- Liegen die Ausführungskosten deutlich über der Erwartung, ist die Minimierung der Transaktionskosten erneut zu prüfen. Paper Trading schätzt diese Kosten realistischer als der Backtest allein.
 
 ## Risiken und Grenzen
 
@@ -100,9 +124,23 @@ aktualisiert: 2026-12-11
 - Ein mit Gewinn verkauftes Asset unterliegt der Steuer und senkt die reinvestierbaren Mittel. Eine leicht unterlegene Position zu halten kann wünschenswert sein, wenn die Kapitalertragsteuer jeden Vorteil aufzehrt.
 - Die Modelle enthalten Steuern und Transaktionskosten, aber keine Informationskosten. Ohne Informationskosten könnte fortlaufend revidiert werden. Wie oft eine Revision zu prüfen ist, bleibt offen.
 - Die Märkte für Wertpapiere sind hinsichtlich der Transaktionskosten verhältnismäßig effizient. Für alternative Anlagen gilt das nicht ebenso, und die individuelle Steuer- und Haltedauerstruktur erschwert die Renditeschätzung aus einem allgemeinen Index.
+- Bei Haltedauern von Minuten oder Sekunden sind Transaktionskosten im Test entscheidend. Ohne sie scheinen die einfachsten Strategien bei hoher Frequenz zu funktionieren.
+- Schlusskurse reichen nicht. Bid, Ask und Last werden gebraucht, um den Gewinn einer Ausführung am Bid gegen eine am Ask zu bestimmen. Manchmal braucht man historische Orderbuchdaten.
+- Hochfrequenzstrategien verdienen oft eine kleine Gebühr dafür, dass sie vorübergehenden Liquiditätsbedarf decken.
 
 ## Beispiele
 
+- Bei S&P-500-Aktien betragen die durchschnittlichen Transaktionskosten ohne Kommission etwa 5 Basispunkte; ein Roundtrip zählt als zwei Transaktionen und kostet etwa 10 Basispunkte.
+- Beim ES liegen die Transaktionskosten bei etwa 1 Basispunkt.
+- Die Bollinger-Mean-Reversion auf dem ES alle fünf Minuten hat eine Sharpe Ratio von etwa 3 ohne Kosten und von minus 3 nach Abzug von 1 Basispunkt.
+- Ein weiteres Beispiel zur Kostenwirkung steht in Beispiel 3.7.
+- Die Ein-Tages-Umkehr auf dem S&P 500 hat 2006 ohne Kosten eine Sharpe Ratio von etwa 0,25 und mit 5 Basispunkten eine von etwa −3,19.
+- Dieselbe Strategie mit Positionsupdate zur Eröffnung statt zum Schluss erreicht 4,43 vor Kosten und 0,78 nach Kosten.
+- Im GLD-GDX-Paar sind die Kosten nicht eingerechnet. Weil selten gehandelt wird, haben sie keinen großen Einfluss auf die Sharpe Ratio.
+- Über REDIPlus und Sigma X verbessert sich der Ausführungskurs gegenüber Interactive Brokers oft um mehr als ein paar Cent je Aktie, genug für die höheren Kommissionen.
+- Im Retail liegen die Kommissionen niedrig, vielleicht unter 0,5 Cent je Aktie, und die monatlichen Datengebühren sind gering. Proprietary-Firmen haben höhere Kommissionen und deutliche monatliche Gebühren.
+- Der Januar-Backtest auf den S&P 600 setzt 5 Basispunkte Einwegkosten an, onewaytcost gleich 0,0005. Von der halben Differenz der Dezil-Januarrenditen werden zweimal diese Einwegkosten abgezogen.
+- Die Jahr-für-Jahr-Rendite von mehr als 13 Prozent im Jahr vor 2002 bei Heston und Sadka ist vor Transaktionskosten angegeben. Der spätere Backtest des Autors weist minus 0,9167 im Jahr aus.
 
 ## Unterschiedliche Quellenpositionen
 

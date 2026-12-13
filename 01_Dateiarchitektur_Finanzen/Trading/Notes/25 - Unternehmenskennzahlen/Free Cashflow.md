@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Free Cashflow
@@ -37,6 +37,7 @@ aktualisiert: 2026-12-11
 - Private Käufer ganzer Firmen haben sie am Free Cashflow bewertet. Anleger in Publikumsgesellschaften haben sie historisch am ausgewiesenen Gewinn bewertet.
 - Vor der Junk-Bond-Ära bestand der betrachtete Cashflow aus dem Nachsteuergewinn plus Abschreibungen minus Investitionsausgaben.
 - Der wahre Cashflow aus dem laufenden Ertragsstrom ist der Nachsteuergewinn plus der Teil des EBIT, der zur Zahlung des Zinsaufwands geht.
+- Free Cashflow ist nach Klarman der jährlich aus dem Betrieb erzeugte Cash, nachdem alle Investitionsausgaben geleistet und die Änderungen des Working Capital berücksichtigt sind.
 
 ## Kernaussagen
 
@@ -277,6 +278,25 @@ aktualisiert: 2026-12-11
 - Beim Kauf eines abschreibbaren Vermögenswerts mit endlicher Lebensdauer wird die Abschreibung zum Jahresüberschuss addiert, um den Free Cashflow zu erhalten.
 - Bei einer Übernahme wird die Abschreibung ebenfalls addiert, die Investitionsausgaben, die das Geschäft am Laufen halten, werden aber abgezogen.
 - Im stationären Zustand ohne Wachstum heben sich Abschreibung und Investitionsausgaben auf, sodass der Free Cashflow dem Jahresüberschuss entspricht.
+- Value-Investoren sind auf den Free Cashflow umgestiegen, weil ausgewiesene Gewinne den erzeugten Cash maskieren oder eine positive Cash-Erzeugung andeuten können, wo keine ist.
+- Graham betrachtete Gewinne und Dividenden als Barometer der Gesundheit; dem Cash zu folgen gilt heute als das verlässlichste Beurteilungsmittel.
+- Der innere Wert muss auf dem Cashflow beruhen, der einem fortgesetzten Eigentümer langfristig zufließt, nicht auf dem Wiederverkaufswert.
+- Microsoft muss wenig reinvestieren und kann sein Cash frei einsetzen; eine Airline muss fortlaufend in neue Flugzeuge investieren.
+- Detaillierte Kapitalflussrechnungen sind heute unentbehrlich; in den 1930ern wurden sie praktisch nicht veröffentlicht.
+- Der freie Cashflow, von Graham und Dodd Earnings Power oder Owner Earnings genannt, ist die Kasse, die der Eigentümer einstecken kann, nachdem alle Aufwendungen bezahlt und die zum Erhalt des Geschäfts nötigen Investitionen getätigt sind. Aus ihm stammen Dividenden, Aktienrückkäufe und Investitionen, die künftige Rückflüsse erhöhen können.
+- Die Rechnung beginnt mit dem GAAP-Gewinn, addiert unbare Abschreibungen und Amortisationen und zieht eine Schätzung der Kosten ab, materielle und immaterielle Vermögenswerte zu erhalten. Richtig eingesetzt hält diese Investition die Gewinne im Gleichgewicht.
+- Intelligent investierte Gewinne erzeugen später höhere freie Cashflows. Schlecht investierte Gewinne zerstören Wert. Das Management muss entscheiden, wann Kasse an die Eigentümer zurückfließt und wann sie investiert wird.
+- Firmen mit freier Kasse und schlechten Investitionsaussichten sollen höher ausschütten. Manchen Managements, besonders in notleidenden Branchen, wäre den Anlegern mehr gedient, wenn sie Kapital zurückgäben, statt es zu niedrigen Renditen wieder anzulegen.
+- Wer nach gutem freiem Cashflow sucht, findet ihn oft in reifen Branchen. Der Kapitalbedarf für Wachstum ist begrenzt, der Finanzierungsbedarf bescheiden, die freie Kasse reichlich. Bei stark wachsenden Firmen ist das gewöhnlich nicht so, gelegentlich deckt eine genaue Analyse aber doch eine auf.
+- Heute sind Aktienrückkäufe zu einem Abschlag den Dividenden klar vorzuziehen. Die Bedingung ist der Preis. Kauft die Firma unterbewertete eigene Aktien, leiden die verkaufenden Aktionäre und die langfristigen gewinnen. Kauft sie zu überhöhten Kursen, gewinnen die Verkäufer und die langfristigen Inhaber verlieren. Value-Anleger mit langem Horizont suchen Firmen, die eigene Aktien in Zeiten der Unterbewertung stetig zurückkaufen.
+- Graham und Dodd setzten Barausschüttungen an die Aktionäre mit Dividenden gleich. Die Steuervorteile von Aktienrückkäufen wurden in der Kapitalallokation kaum bedacht und interessieren die institutionellen Anleger, die die heutigen Märkte beherrschen, wenig.
+- Greenberg stellt auf den Cashflow nach Investitionsausgaben ab, den Free Cashflow, statt auf den Gewinn.
+- Gewinne sind selten gleichbedeutend mit dem Geld, das den Aktionären zur Verfügung steht.
+- Die Renditerechnung berücksichtigt die Investitionen, die die Firma braucht, um ihr Wachstum fortzusetzen.
+- Ein privater Investor fragt zuerst, wie viel er einsetzen muss, wie viel Geld zurückkommt und wie schnell.
+- Graham und Dodd waren für den Free Cashflow aufmerksam, wie in der Erörterung der Eureka Pipe Line, Kapitel 36 auf der beigelegten CD.
+- Kleine Änderungen der langfristigen Wachstumsrate der Cashflows können die prospektiven Renditen dramatisch verändern.
+- Fragen Manager, ob die Geldrendite eines Kapitalprojekts so gut ist wie die Rendite aus dem Rückkauf eigener Aktien, schauen sie Greenberg zufolge gewöhnlich, als spräche man eine fremde Sprache.
 
 ## Funktionsweise
 
@@ -377,6 +397,7 @@ aktualisiert: 2026-12-11
 - Übersteigt die Dividende den Free Cashflow to Equity, ist der FCFE-Wert vorzuziehen, weil die Dividende nicht nachhaltig ist.
 - Für die Kasse gibt es im FCFE-Modell zwei Wege: den Ertrag aus Kasse in die Gewinnprognose einbauen oder ihn ignorieren und den Wert der Kasse am Ende zum Eigenkapitalwert addieren. Im Dividendenmodell steckt der Kassenertrag schon in Gewinn und Dividende, die Kasse wird nicht extra addiert.
 - Firmen mit sehr hoher oder sehr niedriger Verschuldung oder mitten in der Änderung ihrer Verschuldung werden besser über den FCFF bewertet. Der FCFE schwankt dort stark durch Tilgung und Neuemission, und der Eigenkapitalwert ist bei hoher Verschuldung nur eine dünne Scheibe des Firmenwerts und damit empfindlicher gegen Annahmen zu Wachstum und Risiko.
+- Eigentümergeprägte Führungen sollen den reichlichen Free Cashflow reinvestieren, den ihre Marken erzeugen.
 
 ## Risiken und Grenzen
 
@@ -509,6 +530,13 @@ aktualisiert: 2026-12-11
 - FFS hat etwa 600 Millionen Dollar Umsatz, 360 Millionen Herstellungskosten und 90 Millionen Verwaltungskosten, also 150 Millionen operativen Gewinn. Bei 44 Prozent Steuer bleiben 84 Millionen Dollar Jahresüberschuss, und das ist hier zugleich der jährliche Free Cashflow.
 - Synergien von 15 Millionen Dollar nach Steuern, aus Verwaltung, Gehältern, wegfallenden Kosten der Altgesellschafter, Einkauf und zusammengelegtem Vertrieb, heben den Free Cashflow auf 99 Millionen Dollar je Jahr.
 - Dieser Free Cashflow, diskontiert mit dem WACC von 9 Prozent, hat einen Barwert von 1,1 Milliarden Dollar. Der Zuschussgewinn der Übernahme wird im Text mit 88 Millionen Dollar angesetzt.
+- Daekyo notierte noch 2004 bei nur 20 Dollar je Aktie, obwohl jede Aktie 22,66 Dollar Kasse plus einen Anteil am laufenden Geschäft darstellte.
+- Mohawk zeigte 2006 einen GAAP-Gewinn von 6,70 Dollar je Aktie und nach der Analyse 9 Dollar freien Cashflow je Aktie, auch weil Größenvorteile aus Zukäufen die Investitionen und den Working-Capital-Bedarf senkten und Goodwill-Abschreibungen den Gewinn, aber nicht die Kasse belasteten.
+- Leucadias freier Cashflow ist stark schwankend und kaum vorhersehbar, vor allem weil das Management ständig Geschäfte kauft und verkauft. Auf Ebene der Töchter kann der Cashflow sehr gut sein, und dieser Wert kommt am Ende der Holding zugute. Das Nettovermögen ist fast drei Jahrzehnte lang mit nahe 25 Prozent im Jahr gewachsen.
+- Bei Berkshire Hathaway stört niemanden, dass keine Dividende gezahlt wird, weil Warren Buffett seit über 50 Jahren außergewöhnlich Kapital zugeteilt hat. Eine Anlage in Leucadia oder Berkshire setzt darauf, dass das Management Investitionen mit hohem freiem Cashflow erkennt.
+- LabCorp wurde im August 2002 zu 34 Dollar gekauft, dem Zwölffachen des Free Cashflow des nächsten Jahres; nach einem Quartalsgewinn 6 Prozent unter den Schätzungen der Street fiel die Aktie im Oktober 2002 bis auf 18 Dollar, weniger als das Siebenfache des erwarteten Free Cashflow.
+- LabCorp war sehr profitabel und hatte geringen Kapitalbedarf.
+- Das Überraschungsangebot von Comcast-Chef Brian Roberts 2004, Disney ganz in Aktien zu kaufen, wäre für den Free Cashflow stark verwässernd gewesen.
 
 ## Unterschiedliche Quellenpositionen
 

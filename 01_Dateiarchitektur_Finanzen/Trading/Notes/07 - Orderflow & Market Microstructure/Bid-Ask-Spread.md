@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Bid-Ask-Spread
@@ -152,6 +152,15 @@ aktualisiert: 2026-12-11
 - Geringere Einnahmen bei höheren Geschäftskosten haben weniger effiziente Brokerhäuser scheitern, fusionieren oder freiwillig liquidieren lassen. Mehrere große Investmentbanken brachen 2008 bis 2009 zusammen, darunter Lehman Brothers und Bear Stearns. Der stärkere Wettbewerb hat die Effizienz des Aktienmarkts erhöht.
 - Treasury Bills gelten wegen des großen Umlaufs, der engen Spanne zwischen Bid und Asked und des fehlenden Kreditrisikos als sehr begehrte Liquiditätsinstrumente.
 - Dem Kapitalmarkt fehlt im technischen Sinn meist die Breite und Tiefe des Geldmarkts: die Spanne zwischen Bid und Asked ist größer, und die Preisänderung von Geschäft zu Geschäft ist ebenfalls in der Regel größer.
+- Wer zu Marktpreisen kauft und verkauft, zahlt den Bid-Ask-Spread als Liquiditätskosten.
+- Die Transaktionskosten lassen sich schätzen als die Hälfte des durchschnittlichen Bid-Ask-Spreads plus Kommission, sofern die Ordergröße nicht viel größer ist als die durchschnittliche Größe von Best Bid und Best Offer.
+- Bei Aktien des S&P 500 liegen die durchschnittlichen Transaktionskosten ohne Kommissionen bei etwa 5 Basispunkten.
+- Ein Roundtrip aus Kauf und Verkauf zählt als zwei Transaktionen und kostet in diesem Beispiel etwa 10 Basispunkte.
+- Beim ES, dem E-mini S&P 500, liegen die Transaktionskosten bei etwa 1 Basispunkt.
+- Vor zehn Jahren waren die Bid-Ask-Spreads viel weiter; heutige Transaktionskosten über den ganzen Backtest zu legen macht die frühe Periode unrealistisch renditestark.
+- Aktien mit niedrigem Kurs haben prozentual einen weiteren Bid-Ask-Spread und erhöhen damit die Liquiditätskosten.
+- Institutionelle Händler lassen Aktien unter 5 Dollar typischerweise aus. Für ein festes Kapital sind mehr Stücke nötig, die Provisionen steigen, und der prozentuale Bid-Ask-Spread ist weiter.
+- Zu den mechanischen Nachteilen der Spekulation, die den Nutzen analytischer Studie aufwiegen können, gehören Provisionen, Zinslasten und der sogenannte Turn of the Market, also die Spanne zwischen Bid und Asked. Am wichtigsten ist die Neigung, dass der durchschnittliche Verlust den durchschnittlichen Gewinn übersteigt, sofern nicht eine bestimmte Handelstechnik befolgt wird, die dem analytischen Ansatz entgegensteht.
 
 ## Funktionsweise
 
@@ -203,6 +212,9 @@ aktualisiert: 2026-12-11
 - Rund zwei Drittel der Intraday-Transaktionen hatten keine Preisänderung, etwa 29 Prozent änderten sich um einen Tick, 2,6 Prozent um zwei Ticks und etwa 1,3 Prozent um drei oder mehr Ticks; positive und negative Änderungen sind näherungsweise symmetrisch.
 - Für Chez Pierre nennt der Text die Kasse mit 1 Prozent der Umsätze und setzt in der Rechnung 0,03 für Kasse zu Firmenwert ein, dazu Umsatz 1,2 Millionen, positiven Gewinn und Volumen null. Der Spread ist 0,145 minus 0,0022 mal ln(1,2) minus 0,015 minus 0,016 mal 0,03 gleich 0,1294, also 12,94 Prozent Illiquiditätsabschlag.
 - Abbildung 13-17 zeigt Schluss-Spannen und Volumen der S&P-500-Indexoptionen an der CBOE am 1. März 2010 bei einem Indexstand von 1115,71, nur als Teilliste. Im Allgemeinen sind die Volumen niedriger und die Spannen weiter bei späteren Fälligkeiten oder tief im Geld liegenden Optionen als bei der vorderen Fälligkeit oder bei Optionen am Geld und aus dem Geld. Die März-1150-Calls notierten 2,80 bis 3,00 bei Volumen 12350, die März-1200-Calls 0,20 bis 0,30 bei Volumen 22595, die März-600-Calls 513,40 bis 515,70 bei Volumen 0, die März-1100-Calls 24,00 bis 25,50 bei Volumen 21 und die Dezember-1100-Calls 50,60 bis 52,90 bei Volumen 3881.
+- Bei Weetabix waren die Spannen zwischen Bid und Offer enorm, und obendrauf waren die Transaktionskosten hoch.
+- Zwei Broker teilten den Handel in Weetabix-Anteilen unter sich, sodass sich kein besserer Preis einholen ließ.
+- Die stimmberechtigten Weetabix-Anteile wurden selten oder nie gehandelt. Die stimmrechtslosen Zertifikate liefen über OFEX, keine der Hauptbörsen, und wurden nur nach Vereinbarung gehandelt.
 
 ## Unterschiedliche Quellenpositionen
 

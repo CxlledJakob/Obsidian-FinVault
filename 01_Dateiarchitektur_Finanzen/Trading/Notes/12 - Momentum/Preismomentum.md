@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Preismomentum
@@ -243,6 +243,25 @@ aktualisiert: 2026-11-29
 - Jegadeesh und Titman (1993, 2001) finden Preismomentum über bis zu acht Monate: Wer in den letzten sechs Monaten gestiegen ist, steigt tendenziell weiter, wer gefallen ist, fällt tendenziell weiter.
 - Der Effekt ist in Europa ebenso stark und in Emerging Markets schwächer; eine Erklärung ist, dass Fonds vergangene Gewinner kaufen und vergangene Verlierer verkaufen.
 - Über Minuten oder Stunden ist Preisabhängigkeit eher Liquidität und Bid-Ask-Spread als Ineffizienz, und nur wenige Chartisten dieser kurzen Bewegungen werden beständig erfolgreich.
+- Trendende Kurse haben Momentum, und die Strategie heißt Momentum-Strategie.
+- Gilt der Trend und ist der Kurs derzeit niedrig, wird jetzt leerverkauft und später noch tiefer zurückgekauft. Ist der Kurs hoch, gilt das Umgekehrte: jetzt kaufen und später höher verkaufen.
+- Im Durchschnitt liegen Aktienkurse nach der akademischen Forschung sehr nah am Random Walk. Unter besonderen Bedingungen und auf einem bestimmten Horizont können sie trotzdem trenden, auch gleichzeitig mit Mean Reversion auf einem anderen Horizont.
+- Momentum entsteht durch langsame Informationsdiffusion, durch geänderte Gewinnerwartungen einschließlich PEAD, durch die schrittweise Ausführung großer Orders und durch Herdenverhalten.
+- Die schrittweise Ausführung einer großen Order aus Liquiditätsbedarf oder privaten Entscheidungen erklärt wahrscheinlich mehr kurzfristiges Momentum als jede andere Ursache.
+- Wettbewerb verkürzt die Dauer des Trends. Nach Erreichen des Gleichgewichtspreises sind neue Trades unprofitabel.
+- Herd- und Liquiditätsmomentum haben keine zuverlässig schätzbare Dauer und sind deshalb nicht profitabel handelbar.
+- Eine Quelle von Momentum ist die langsame Diffusion von Information. Dieser Prozess hat eine endliche Lebensdauer, deren Mittelwert die optimale Haltedauer bestimmt.
+- Diese Haltedauer wird typischerweise kürzer, weil Information schneller diffundiert und mehr Händler aufspringen. Eine Woche im Backtest kann aktuell nur noch ein Tag sein, und die Strategie kann innerhalb eines Jahres unprofitabel werden.
+- Bei Momentum aus Nachrichten oder Ereignissen bleibt nur der Backtest, um die Haltedauer zu bestimmen, trotz Data-Snooping-Risiko wegen weniger Trades.
+- Zielpreise im Momentum-Modell brauchen eine fundamentale Bewertung und sind schwerer zu rechtfertigen als bei Mean Reversion, weil diese Bewertung ungenau ist.
+- Ein jüngeres Einstiegssignal gegen die offene Momentum-Position heißt, dass die Momentumrichtung gedreht hat und ein Drawdown entstanden ist. Der Ausstieg liegt nahe an einem Stop, ist aber aus der Modelllogik begründet und nicht ein willkürlicher Extra-Parameter.
+- Faktorrenditen sind oft stabiler als einzelne Aktienrenditen und haben Momentum. Man kann annehmen, dass sie von der laufenden zur nächsten Periode unverändert bleiben.
+- Die Hauptkomponentenanalyse schließt Momentum-Faktoren aus, weil sie konstante Faktor-Exposures im Schätzfenster verlangt, Momentum-Exposures aber von der Vorperiodenrendite abhängen.
+- Trendregime werden gewöhnlich ausgelöst durch die Diffusion neuer Information, die Ausführung einer großen institutionellen Order oder durch Herdenverhalten.
+- Mean-Reversion-Regime sind häufiger als Trendregime.
+- Wettbewerb unter Händlern verkürzt tendenziell die optimale Haltedauer eines Momentum-Trades.
+- Die Schätzung dieser optimalen Haltedauer kann fehleranfällig sein, weil es nur wenige Signale gibt.
+- Ausstiegssignale sollen für Momentum anders gebildet werden als für Mean Reversion. Ein Stop-Loss kann zu Momentum passen, zu Reversal nicht.
 
 ## Funktionsweise
 
@@ -387,6 +406,10 @@ aktualisiert: 2026-11-29
 - Value Line Group 1: von 1965 bis 2012 im Schnitt 12,9 Prozent p.a. vor Dividenden gegen 6,1 Prozent beim S&P 500, Group 5 minus 9,8 Prozent jährlich.
 - Levy, zunächst fünf Jahre und 625 NYSE-Aktien: stärkste 10 Prozent plus 9,6 Prozent über 26 Wochen, schwächste 10 Prozent plus 2,9 Prozent.
 - Ricardo sagte 1838, Verluste abzuschneiden und Gewinne laufen zu lassen, und zog sich mit 42 zurück, mit einem Vermögen von 65 Millionen Dollar in heutiger Kaufkraft.
+- Der Aufruhr im Januar 2008 um die Société Générale und eine mögliche Fed-Notzinssenkung um 75 Basispunkte vor der Eröffnung hat viele Momentum-Strategien niedergemacht.
+- Die Jahr-für-Jahr-Saisonstrategie nach Heston und Sadka 2007 kauft jeden Monat Titel, die im selben Monat ein Jahr zuvor am besten liefen, und verkauft die damals schlechtesten leer. Vor 2002 lag die durchschnittliche Jahresrendite über 13 Prozent vor Kosten. Der Autor findet den Effekt danach verschwunden.
+- Sein Backtest auf dem S&P 500 vom 23. November 2007, mit Survivorship Bias, ergibt eine durchschnittliche Jahresrendite von minus 0,9167 und eine Sharpe Ratio von minus 0,1055. Die jüngsten fünf Jahre sind noch schlechter.
+- Manche Hochfrequenzstrategien sind trendfolgend, andere mean-reverting. Manche sind marktneutrale Paar-Händler, andere direktionale Long-only-Händler.
 
 ## Unterschiedliche Quellenpositionen
 

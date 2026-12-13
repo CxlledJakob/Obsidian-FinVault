@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/20 - Trading-Performance & Auswertung/20 - Trading-Performance & Auswertung|20 - Trading-Performance & Auswertung]]"
 weitere_hauptthemen: []
 unterthema: "Trade-Auswertung"
@@ -10,13 +10,11 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Drawdown-Kurve
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
@@ -26,6 +24,9 @@ aktualisiert: 2026-10-26
 
 ## Funktionsweise
 
+- Der Drawdown zum Tagesende ist (1 + High-Watermark) / (1 + aufgezinste kumulierte Rendite) − 1.
+- Die aufgezinste kumulierte Rendite bis zum Tag ist (1 + kumulierte Rendite des Vortags) mal (1 + Nettorendite des Tages) − 1. Die High-Watermark ist das laufende Maximum dieser kumulierten Rendite.
+- Die täglichen Drawdowns werden als Reihe geführt. Deren Maximum ist der maximale Drawdown.
 
 ## Voraussetzungen
 
@@ -41,6 +42,8 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Im Long-Short aus IGE und einem gleich großen Dollarbetrag SPY vom Schluss des 26. November 2001 bis zum Schluss des 14. November 2007 erreicht diese Reihe etwa 0,1053, also 10,53 Prozent. Die längste Dauer in der zugehörigen Dauerreihe beträgt 497 Handelstage.
+- Abbildung 3.1 trägt die kumulierten Renditen über die Handelstage auf und beschriftet daran den maximalen Drawdown von 10,53 Prozent und die maximale Drawdown-Dauer von 497 Tagen.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Size-Effekt
@@ -109,6 +109,18 @@ aktualisiert: 2026-11-29
 - Besser werden die Gründe der Prämie benannt und das Risiko direkter gemessen. Stammt das höhere Risiko der Small Caps aus höherem operativem Hebel gegenüber größeren Wettbewerbern, werden die Betas um den operativen Hebel angepasst, wie einige Seiten zuvor bei Vans Shoes, und diese höheren Betas verwendet.
 - Die aus historischen Daten geschätzte Small-Cap-Prämie von 4 Prozent hat einen Standardfehler von etwa 2 Prozent. Die wahre Prämie kann 8 Prozent oder 0 Prozent betragen.
 - Ist die Firma heute klein und verdient eine Small-Cap-Prämie, macht ein hoch unterstelltes Wachstum sie schließlich zur Large-Cap-Firma. Die Small-Cap-Prämie sollte über die Zeit verblassen.
+- Der Großteil der Rendite der Ein-Tages-Umkehr von Khandani und Lo stammt aus Small- und Microcap-Aktien.
+- Eine Strategie mit sehr guter Sharpe Ratio auf Small Caps kann auf Large Caps sehr unprofitabel werden.
+- In der Regression des Fama-French-Dreifaktorenmodells über viele Zeiträume ist die Faktorrendite der Marktkapitalisierung gewöhnlich negativ. Small-Caps schlagen also gewöhnlich Large-Caps.
+- Dieselbe Regression findet die Book-to-Price-Faktorrendite gewöhnlich positiv und die Beta-Faktorrendite positiv.
+- Die im Text getestete Januar-Variante nach Singal 2006 sortiert innerhalb der S&P-600-Small-Caps nach der Vorjahresrendite und stellt nicht kleine gegen große Titel.
+- Die Zusammenfassung des Fama-French-Dreifaktorenmodells postuliert, dass Aktienrenditen negativ zur Marktkapitalisierung sind, zugleich proportional zum Beta und proportional zum Book-to-Price-Verhältnis.
+- Im Vergleich von Niedrig-Beta- und Hoch-Beta-Portfolio werden die durchschnittlichen Marktkapitalisierungen festgehalten, damit gleiche Durchschnittsrenditen nach Angleichung des Betas dem Modell entsprechen.
+- Die Neigung, die größeren und stärkeren Firmen zu bevorzugen, ist 1940 vielleicht ausgeprägter denn je und stützt sich auf die Historie seit 1929: bessere Depressionsresistenz und vollständigere Erholung der Ertragskraft bei den Führenden.
+- Die typische große Firma stößt an zwei Grenzen: ihre Größe schließt spektakuläres weiteres Wachstum aus, und die hohe Kapitalrendite macht sie durch Wettbewerb oder Regulierung angreifbar.
+- Die kleineren Firmen und die weniger beliebten Branchen können als Klasse absolut und relativ zu den begünstigten Titeln klar unterbewertet sein; starke, wenn auch nicht zwingende Gründe sprechen dafür, dass dieser Punkt 1940 schon erreicht war.
+- Die Wall Street sagt offenbar den fortgesetzten Niedergang allen Geschäfts außer dem allergrößten voraus; eine solche Entwicklung erscheint weder ökonomisch wahrscheinlich noch politisch möglich.
+- Die kleineren börsennotierten Firmen stehen für Hunderttausende privater Unternehmen aller Größen.
 
 ## Funktionsweise
 
@@ -137,6 +149,14 @@ aktualisiert: 2026-11-29
 - Chan, Hamao und Lakonishok (1991) berichten für japanische Aktien zwischen 1971 und 1988 eine Small-Firm-Prämie von etwa 5 Prozent.
 - Abbildung 6.10 vergleicht ein hypothetisches CRSP-Small-Stocks-Portfolio mit dem DFA Small Stock Fund, der passiv in kleine Aktien investiert, und zeigt die Schwierigkeit, die Studienprämie in Echtzeit nachzubilden.
 - Pradhuman (2000): Small-Cap-Aktien haben Large-Cap-Aktien in den vergangenen 50 Jahren in ungefähr einem von vier Jahren untertroffen.
+- Auf dem S&P 500, dem Universum großer Marktkapitalisierung und der liquidesten üblichen Startmenge, beträgt die Sharpe Ratio 2006 nur etwa 0,25 statt der ohne Kosten genannten 4,47.
+- Mit 5 Basispunkten je Trade fällt diese Large-Cap-Fassung auf etwa −3,19. Die Umsetzung zur Eröffnung hebt sie auf 4,43 vor Kosten und 0,78 nach Kosten.
+- Als weitere Universen werden der S&P 400 Mid Cap und der S&P 600 Small Cap genannt. Die Zusammensetzung des S&P 500 wechselt ständig.
+- Diese Small-Cap-Januar-Strategie funktionierte 2006 bis 2007 nicht und im Januar 2008 sehr gut. Das Programm gibt als letzten Haltetag und Portfoliorendite aus: 20051230 minus 0,0244, 20061229 minus 0,0068 und 20071231 plus 0,0881.
+- Auf den Durchschnittsgewinnen 1934–1939 notieren die guten Aktien etwa zwei- bis dreimal so hoch wie die übrigen; in Vermögenswerten ist der Abstand weit größer.
+- Zahlreiche Titel notieren selbst in normalen Märkten unter dem Netto-Umlaufvermögen, ein Indiz, dass die Bevorzugung übertrieben ist.
+- Tausende Nebenwerte bieten unter fast allen Bedingungen mindestens eine mäßige Zahl echter Anlagegelegenheiten, außer vielleicht auf dem Höhepunkt eines Bullenmarkts.
+- Innerhalb bestimmter Branchen besteht die Vorliebe auch für kleinere Firmen; am prominentesten sind Chemie wegen des Wachstums durch Forschung und Luftfahrt wegen der Rüstungsaufträge.
 
 ## Unterschiedliche Quellenpositionen
 

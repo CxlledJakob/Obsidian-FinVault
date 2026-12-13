@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Overfitting
@@ -145,9 +145,19 @@ aktualisiert: 2026-11-29
 - Die In- und Out-of-Sample-Ergebnisse und die Einfachheit von GEM minimieren Data-Mining- und Overfitting-Bias. Beim Momentum gibt es nur einen Parameter. Die meisten Modelle tragen das Risiko von Overfitting und Überspezifikation.
 - Studien vergangener CAPE-Niveaus können die Daten überangepasst haben. Das normale Gewinnniveau kann sich über die Zeit geändert haben.
 - Wird ein Anlageschema aus Hunderten durch Sichtung der Daten einer Periode gewonnen und danach auf derselben Periode getestet, schneidet es vorhersehbar außerordentlich gut ab und erzielt immense Renditen.
+- Overfitting an das Rauschen historischer Kursdaten bleibt in der Finanzprognose verbreitet.
+- Dieselben Sicherungen gegen flüchtiges Rauschen tragen im Konsumentenmarketing und bei der Kreditkartenbetrugserkennung, weil diese Muster über die Zeit stabil sind; in Finanzmärkten wirken sie deutlich schwächer.
+- Sorgfältig gebaute Modelle auf Basis künstlicher Intelligenz, die im Backtest hervorragend aussahen, haben in der späteren Anwendung ausnahmslos schwach abgeschnitten.
+- Neuronale Netze, Entscheidungsbäume und genetische Algorithmen passen vergangene Punkte an Funktionen mit sehr vielen Parametern an und können kleine Muster treffen, die Zufallsrauschen sind und nie wiederkehren.
+- Tick-für-Tick-Daten sind seriell korreliert und weit von Unabhängigkeit entfernt, sodass viel weniger unabhängige Finanzdaten vorliegen, als die Menge vermuten lässt.
+- Ein Handelsmodell ohne freie Parameter senkt die Gefahr, das Modell an mehrere Eingabeparameter zu überanzupassen, den sogenannten Data-Snooping-Bias. Die Backtest-Performance sollte der späteren Performance dadurch viel näher kommen.
+- Die notwendige Schwäche aller mechanischen Prognosesysteme liegt im Zeitfaktor. Dass eine Phase hoher Zinsen zu einem scharfen Marktrückgang führt, ist leicht und sicher vorherzusagen. Wie bald, lässt sich wissenschaftlich nicht beantworten.
+- Die Prognose von Kursänderungen anhand mechanischer Indizes unterliegt denselben Einwänden wie das Chartlesen. Sie ist nicht wirklich wissenschaftlich, weil keine überzeugende Begründung sie trägt, und eine völlig verlässliche Prognose im wirtschaftlichen Feld ist logisch unmöglich.
 
 ## Funktionsweise
 
+- Parameterlos heißt nicht, dass Lookback oder Ein- und Ausstiegsschwellen fehlen. Der Autor hält das für unmöglich. Es heißt, dass diese Größen in einem gleitenden Lookback-Fenster dynamisch optimiert werden und keine festen Eingaben sind. Ein Gewinn-Cap ist dann kein Input, sondern eine Ausgabe des Modells.
+- Die Optimierung muss nicht den einen Parametersatz mit der besten Backtest-Performance wählen. Oft ist eine Handelsentscheidung aus einer Art Mittel über verschiedene Parametersätze besser.
 
 ## Voraussetzungen
 
@@ -183,6 +193,9 @@ aktualisiert: 2026-11-29
 - Einfache Modelle sind ein einfaches Heilmittel gegen Data-Snooping-Bias.
 - Strategien mit hoher Rendite und niedriger Sharpe Ratio, im Beispiel 30 Prozent bei 0,3 und zwei Jahren maximaler Drawdown-Dauer, lohnen den Backtest nicht, weil die hohe Rendite wahrscheinlich Data-Snooping ist.
 - Ein Anlageschema soll auf einem anderen Zeitraum getestet werden als dem, aus dem es gewonnen wurde, oder auf einem anderen Universum als dem, aus dem es abgeleitet wurde.
+- Was sich bewährt hat, ruht auf ökonometrischer oder rationaler Grundlage, hat wenige an die Vergangenheit anzupassende Parameter, nutzt nur lineare Regression, ist konzeptionell einfach und optimiert nur in einem Lookback-Fenster ohne künftige ungesehene Daten.
+- Die Wirkung dieser Optimierung muss fortlaufend an den ungesehenen künftigen Daten gezeigt werden; erst dann wird das knappe historische Material zum Test freigegeben.
+- Occams Rasiermesser gilt damit auch in der Finanzwelt.
 
 ## Risiken und Grenzen
 
@@ -227,6 +240,7 @@ aktualisiert: 2026-11-29
 - Die Auswahl eines ARMA(p, q) über AIC oder BIC für alle Ordnungen von 0 bis zu vorgegebenen Obergrenzen P und Q verlangt Maximum-Likelihood-Schätzungen vieler Modelle und kann in manchen Fällen auf Overfitting in der Schätzung stoßen.
 - Setups und Muster beruhen oft auf wenigen Beobachtungen und sind daher anekdotisch oder heuristisch; dass sie für statistische Signifikanz zu wenige Fälle haben, wird meist übersehen.
 - Optimierung auf modernen Plattformen ist alles andere als optimal und kann ein falsches Vertrauen in die Strategie erzeugen.
+- Wird das Testset durch zusätzliche Bedingungen oder nachjustierte Parameter verbessert, ist es faktisch zum Trainingsset geworden, und die Überanpassung kann zurückkehren.
 
 ## Beispiele
 
@@ -239,6 +253,9 @@ aktualisiert: 2026-11-29
 - Die Vier-Parameter-Regel verdiente in den Trainingsdaten 50 Prozent, die Zwei-Parameter-Vorgängerregel 30 Prozent.
 - Ein neuronales Netz mit etwa 100 Knoten passt mindestens etwa 100 Parameter an die In-Sample-Daten an, kann eine Backtest-Sharpe-Ratio von 6 erzeugen und hat danach wenig oder keine Prognosekraft.
 - Wer ein System auf einem Jahr Tagesdaten als Polynom 250. Ordnung schreibt, kann es theoretisch exakt an die Daten anpassen; auf ein anderes Jahr angewendet hätte es sehr wahrscheinlich katastrophale Ergebnisse.
+- Colonel Leonard P. Ayres von der Cleveland Trust Company: die Aktienkurse erreichen gewöhnlich einen Boden, wenn der Anteil der betriebenen Hochöfen durch 60 Prozent der Gesamtzahl fällt, und einen Hochpunkt, wenn er im Aufschwung die Marke von 60 Prozent durchläuft. Bulletin der Cleveland Trust Company vom 15. Juli 1924, zitiert bei David F. Jordan, Practical Business Forecasting, S. 203, Anmerkung, New York 1927.
+- Eine begleitende These von Ayres lautet, der Höchststand der Anleihekurse liege etwa 14 Monate nach dem Tief der Roheisenproduktion und der Höchststand der Aktienkurse etwa zwei Jahre nach diesem Tief. Pamphlet Business Recovery Following Depression, Cleveland Trust Company 1922, die Schlüsse sind auf S. 31 zusammengefasst.
+- Diese einfache Hochofen-Regel steht stellvertretend für alle mechanischen Prognosesysteme.
 
 ## Unterschiedliche Quellenpositionen
 

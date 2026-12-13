@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Volatilitätsrisiko
@@ -255,6 +255,7 @@ aktualisiert: 2026-12-11
 - Lognormale Vermögenswerte können die tatsächlichen Ausfallwahrscheinlichkeiten zu einfach beschreiben; die Werte können einer Verteilung mit schweren Rändern folgen.
 - Wegen der zu niedrigen kurzfristigen Spreads gibt es Erweiterungen mit stochastischer Volatilität des Firmenwertprozesses, Overbeck und Schmidt (2003), und mit Sprüngen im Firmenwert, Zhou (2001).
 - Für Philip Morris Ende April 2001 setzt KMV die Asset-Volatilität auf 0,21. Die Distance to Default von 3,5 ist (170 − 47)/(0,21 × 170) und wird praktisch als Zahl der Standardabweichungen bis zur Ausfallschwelle gelesen.
+- Eine volatile Aktie kann so tief unterbewertet werden, dass sie eine Anlage mit sehr niedrigem Risiko ist.
 
 ## Funktionsweise
 
@@ -346,6 +347,8 @@ aktualisiert: 2026-12-11
 
 ## Unterschiedliche Quellenpositionen
 
+- Beta als Maß der vergangenen Kursvolatilität gilt vielen Akademikern und Profis als Risiko: die historisch volatilere Aktie sei die riskantere.
+- Value-Investoren setzen Risiko mit der Wahrscheinlichkeit und dem Betrag des möglichen Verlusts an und halten diese Volatilitätsdefinition für absurd.
 
 ## Eigene Erkenntnisse
 

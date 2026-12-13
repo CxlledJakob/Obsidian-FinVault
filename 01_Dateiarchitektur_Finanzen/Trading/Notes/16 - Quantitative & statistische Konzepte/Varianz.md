@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Varianz
@@ -445,6 +445,11 @@ aktualisiert: 2026-12-11
 - Asymptotische Effizienz umfasst asymptotische Normalität und Konsistenz.
 - Für einen Parametervektor mit p > 1 gilt bei hinreichend großem n unter geeigneten Regularitätsbedingungen θ̂n ≈ Np(θ, n⁻¹ I(θ)⁻¹); die asymptotische Kovarianzmatrix ist n⁻¹ I(θ)⁻¹.
 - Die Momente von N ∼ NB(α, p) mit α > 0 und 0 < p < 1 sind E(N) = α(1 − p) / p und var(N) = α(1 − p) / p².
+- Sind die Strategien statistisch unabhängig, ist die Kovarianzmatrix diagonal, und auf der Diagonale stehen die Varianzen. Der Kelly-Hebel ist dann fi = mi / si hoch 2.
+- Die zusammengesetzte Wachstumsrate eines geometrischen Random Walk ist g = m − s hoch 2 / 2. Bei Mittel null senkt die Varianz die langfristige Rate auf einen negativen Wert.
+- Unter Gauß-Annahme ist g(f) = r + f m − s hoch 2 mal f hoch 2 / 2. Die Varianz straft den Hebel quadratisch. Das Maximum liegt dort, wo die Ableitung m − s hoch 2 mal f null ist.
+- Risiko senkt immer die langfristige Wachstumsrate, weil die Varianz in dieser Rate abgezogen wird.
+- Für mehrere Strategien geht die ganze Kovarianzmatrix in g(F*) = r + F* transponiert C F* / 2 ein, nicht nur die Varianzen.
 
 ## Funktionsweise
 
@@ -613,6 +618,8 @@ aktualisiert: 2026-12-11
 - Im Dynamo-Quebec-Beispiel ist die Varianz des Gewinns je Aktie 0,174 und die Semivarianz 0,099.
 - Aktie X hat bei den Zuständen 4.000 und −2.000 Dollar, je Wahrscheinlichkeit 0,5, den Erwartungswert 1.000 und die Varianz 9.000.000. Aktie Y hat bei 1.000 und 0 den Erwartungswert 500 und die Varianz 250.000.
 - Die Varianz der Summe ist 9.000.000 + 250.000 + 2 mal 1.500.000 = 12.250.000. Wird der Einsatz in X verdoppelt, werden die Ergebnisse zu 8.000 und −4.000 bei Erwartungswert 2.000, und die Varianz steigt auf 36.000.000.
+- Ein Random Walk mit je 50 Prozent auf plus oder minus 1 Prozent pro Minute hat Varianz 0,0001 und verliert deshalb 0,5 Basispunkte zusammengesetzter Rendite pro Minute.
+- Die annualisierten Varianzen von OIH, RKH und RTH in der Kelly-Rechnung sind 0,1109, 0,0372 und 0,0420.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Marktanteil
@@ -72,6 +72,7 @@ aktualisiert: 2026-12-11
 - Preisänderungen werden zu oft statisch geprüft, als bliebe der Wettbewerb stehen. Jede Preisaktion erzeugt Reaktionen, und die Nettowirkung ist nicht vorhersehbar.
 - Senkt eine Firma die Preise, um Marktanteil und Umsatz zu gewinnen, und der Wettbewerb zieht nicht nach, kann das gelingen. Ziehen die Wettbewerber nach, bleiben niedrigere Margen bei unveränderter Turnover Ratio, und der Firmenwert sinkt. In wettbewerbsintensiven Branchen ist dieser zweite Fall zu unterstellen.
 - Der Zusammenhang zwischen höherem Marktanteil und Marktwert ist dünn und über Marge und Umsatzmultiple zu prüfen. Steigt die Marge, weil Skaleneffekte die Kosten senken oder Marktmacht Wettbewerber verdrängt, steigt der Wert. Kommt der Marktanteil mit niedrigeren Preisen und Margen, kann der Nettowert negativ sein.
+- Die Rentabilität von Brauereien hängt entscheidend an den lokalen Vertriebsnetzen und am lokalen Marktanteil. Eine Brauerei-Tochter mit kleinem Anteil in einem fernen Markt stellt wahrscheinlich keinen bedeutenden Wert dar.
 
 ## Funktionsweise
 
@@ -114,6 +115,10 @@ aktualisiert: 2026-12-11
 - Seit Winstone vor 12 Jahren in das Bekleidungsgeschäft eingetreten ist, lag der Marktanteil im Schnitt bei 3,7 Prozent; von 2010 bis 2014 gab es einen deutlichen Aufwärtstrend, und der Analyst hält schließlich 10 Prozent des Marktes für erreichbar.
 - Aus den Umsatzprognosen von Branche und Firma ist der Marktanteil 2015 bis 2019 mit der Erwartung zu vergleichen, die Firma könne schließlich 10 Prozent erreichen.
 - Das Management plant eine fortgesetzte aggressive Kampagne zur Steigerung des Marktanteils, und das Budget der Verkaufsausgaben soll von 2015 bis 2019 jedes Jahr verdoppelt werden.
+- United States Steel lieferte 1923 bis 1932 im Durchschnitt 39,1 Prozent der Fertigstahlproduktion des Landes, bei 11.870.000 Tonnen im Jahresmittel. Der Anteil lag 1923 bei 44,2 Prozent und 14.721.000 Tonnen, 1929 bei 37,3 Prozent und 15.303.000 Tonnen, 1932 bei 34,4 Prozent und 3.591.000 Tonnen.
+- Die größere Verlässlichkeit des Zehnjahresdurchschnitts von etwa 8 Dollar je Aktie gegenüber Studebaker entsteht aus der verankerten Stellung von United States Steel in seiner Industrie und aus den relativ engen Schwankungen von Jahresausstoß und Gewinn je Tonne über den größten Teil des Zeitraums.
+- Continental Baking und American Laundry Machinery besetzen nach qualitativer Prüfung je eine führende Stellung in einer dauerhaften und leidlich stabilen Industrie und sind finanziell gut gerüstet. Der ungünstige Verlauf 1925 bis 1932 wird deshalb eher zufälligen oder nicht dauerhaften Bedingungen zugeschrieben.
+- Weetabix besaß einen erheblichen Anteil am britischen Markt für Frühstücksflocken.
 
 ## Unterschiedliche Quellenpositionen
 

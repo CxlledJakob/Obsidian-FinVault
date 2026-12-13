@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Look-Ahead Bias
@@ -59,9 +59,15 @@ aktualisiert: 2026-12-11
 - Für die Attribution relativer Rendite und relativen Risikos muss eine zur Strategie passende Benchmark verwendet werden. Sie soll im Voraus festgelegt sein und die Kriterien Investierbarkeit, Transparenz und Messbarkeit erfüllen.
 - Hat sich die Benchmark geändert, sind die alte Benchmark und das Datum der Änderung offenzulegen. Wird die Risikoattribution zusammen mit der Renditeattribution gezeigt, soll dieselbe Benchmark verwendet werden; bei einer anderen ist die Begründung offenzulegen.
 - Liegt der Attribution keine Benchmark zugrunde, ist die Begründung offenzulegen. Anlagen außerhalb von Umfang oder Profil der Benchmark verlangen die Offenlegung, wie ihre Wirkung behandelt wird.
+- Oft zeigt sich der Look-ahead Bias erst beim Start des Paper Tradings: ein entscheidendes Datum war vor der Order gar nicht zu beschaffen. Dann geht der Entwurf zurück an den Anfang.
+- Paper Trading deckt Look-ahead Bias auf, weil die Strategie mit Daten laufen muss, die im Entscheidungszeitpunkt wirklich vorliegen.
+- Theoretisch nutzt die Optimierung über alle Regeln und alle Parameter in einem rückwärts blickenden gleitenden Fenster für den Backtest keinerlei ungesehene künftige Daten.
+- In der gezeigten GS-Illustration mit Alphacet Discovery wurde die Optimierung so nicht umgesetzt. Der Anspruch, ohne künftige Daten auszukommen, gilt dort als Grundhaltung der Plattform und nicht als durchgeführter Schritt dieses Beispiels.
 
 ## Funktionsweise
 
+- Der Abschlusscheck speichert die Positionen eines Laufs auf allen historischen Daten als Datei A. Dann werden die jüngsten N Tage abgeschnitten, N von 10 bis 100. Endet das Original bei T, endet der Schnitt bei T−N. Ein zweiter Lauf speichert die Positionen als B. Die jüngsten N Zeilen von A werden abgeschnitten, sodass A und B gleich viele Zeilen haben und beide bei T−N enden. Sind A und B nicht identisch, steckt Look-ahead Bias im Programm: die Unterschiede zeigen, dass der abgeschnittene Teil nach T−N die Positionen in A mitbestimmt hat.
+- Im GLD-GDX-Programm wird dieser Check mit einem Schnitt von 60 Tagen ausgeführt. Die Meldung, das Programm habe Look-forward-Bias, erscheint nicht. Der Algorithmus besteht den Test.
 
 ## Voraussetzungen
 
@@ -70,6 +76,7 @@ aktualisiert: 2026-12-11
 
 - Die Fallstudie vermied Look-ahead Bias, indem sie Ein- und Ausstiege zum Eröffnungskurs des Tages nach einem Signal zur Positionsumkehr annahm.
 - Außerdem unterlag keine der verwendeten Datenreihen einem Meldeverzug oder Revisionen.
+- Paper Trading deckt häufig Look-ahead-Fehler im Programm auf.
 
 ## Regeln und Kriterien
 
@@ -93,6 +100,11 @@ aktualisiert: 2026-12-11
 - Sind Backtest und Live dasselbe Programm und unterscheidet sich nur die Datenquelle, historische gegen Live-Daten, kann im Programm kein Look-ahead Bias entstehen.
 - Eine Plattform, die dasselbe Programm für Backtest und Live nutzt, beseitigt Look-ahead Bias, weil sie historische Marktdaten Tick für Tick oder Bar für Bar einspeist, genau wie Live-Daten, sodass zukünftige Information nicht eingehen kann.
 - Dieselbe Programmquelle beseitigt auch Abweichungen beim Übertragen eines Backtests in eine Live-Strategie, die Programme in einer allgemeinen Sprache wie C++ oder MATLAB oft befallen.
+- Alle Optimierungen müssen in einem rückwärts gerichteten gleitenden Fenster liegen und dürfen keine künftigen ungesehenen Daten einbeziehen.
+- Die Wirkung dieser Optimierung muss fortlaufend an eben diesen künftigen, beim Optimieren ungesehenen Daten gezeigt werden.
+- Vermieden wird der Bias, indem jedes Signal aus gelaggten Daten kommt. Gleitende Durchschnitte, Hochs, Tiefs und auch das Volumen werden nur bis zum Schluss der vorigen Handelsperiode berechnet. Das Laggen entfällt, wenn die Strategie nur zum Ende der Periode einsteigt.
+- In Excel ist der Bias leichter zu vermeiden als in MATLAB, weil jede Formel nur Zeilen über der aktuellen Zeile benutzen soll. Ein Doppelklick auf die Formelzelle hebt die verwendeten Zellen hervor, sodass die Nutzung des laufenden Tages sichtbar wird.
+- In MATLAB ist auf die für Signale genutzten Reihen eine Lag-Funktion anzuwenden. Auch bei sorgfältigem Programm kann subtiler Look-ahead Bias zurückbleiben, besonders in MATLAB.
 
 ## Risiken und Grenzen
 
@@ -103,6 +115,7 @@ aktualisiert: 2026-12-11
 - Wegen dieses Look-ahead Bias, fehlender Transaktionskosten und unbegrenzten Kapitals empfiehlt der Autor das Beispiel nicht als praktische Handelsstrategie.
 - Der Fehler kann subtil sein und, unerkannt, die gemessene Performance von Regeltests ernsthaft überzeichnen.
 - Nutzt eine Regel den Schlusskurs oder eine andere Eingabe, die erst zum Handelsschluss bekannt wird, ist die Annahme unzulässig, Ein- oder Ausstieg seien zum Schlusskurs möglich gewesen.
+- Look-ahead Bias ist in Excel unwahrscheinlich, solange keine Makros verwendet werden, weil sich die Tage mit den Datenspalten und den Signalen auf dem Blatt ausrichten lassen. Makros heben auf, dass alles Sichtbare auch das Programm ist.
 
 ## Beispiele
 
@@ -113,6 +126,8 @@ aktualisiert: 2026-12-11
 - Der Lookback von 20 Handelstagen für die Hedge Ratio von GLD und USO ist mit dem Wissen im Nachhinein nahe am Optimum gesetzt.
 - δ gleich 0,0001 und Ve gleich 0,001 des Kalman-Filters sind mit demselben Wissen im Nachhinein gewählt, obwohl das optimale δ aus Trainingsdaten kommen soll.
 - Cash-Statistiken von Publikumsfonds, die mit zwei Wochen Verzögerung veröffentlicht werden, verlangen, dass die Signale um diese zwei Wochen verzögert werden.
+- Die Einstiegsregel, zu kaufen, wenn die Aktie innerhalb von 1 Prozent des Tagestiefs liegt, nutzt das Tagestief, das erst zum Schluss dieses Tages bekannt ist.
+- Regressionskoeffizienten aus der gesamten Historie zweier Preisreihen, die danach die täglichen Signale steuern, führen Look-ahead Bias ein.
 
 ## Unterschiedliche Quellenpositionen
 

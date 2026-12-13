@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Cash Quote
@@ -118,6 +118,8 @@ aktualisiert: 2026-12-11
 - Wird eine einzelne Assetklasse aus einem Portfolio mit mehreren Assetklassen herausgelöst und in einem Composite einer einzelnen Assetklasse gezeigt, muss das Cash den Carve-out-Renditen zeitnah und konsistent zugeteilt werden.
 - Ab dem 1. Januar 2010 dürfen Carve-out-Renditen in Composite-Renditen einer einzelnen Assetklasse nur eingehen, wenn der Carve-out tatsächlich separat mit eigenem Cash-Bestand geführt wird.
 - Nach der Empfehlung 3.B.1 sollen Carve-out-Renditen in Composite-Renditen einer einzelnen Assetklasse nur eingehen, wenn die Carve-outs tatsächlich separat mit eigenem Cash-Bestand geführt werden.
+- In Aufwärtszyklen, wenn Schnäppchen knapp und Anlagekapital reichlich ist, muss man das aushalten, so wie Abwärtszyklen, in denen billige Aktien noch billiger werden.
+- Warren Buffett erklärte, er habe mehr anzulegendes Cash als gute Anlagen, und wartet.
 
 ## Funktionsweise
 
@@ -154,6 +156,9 @@ aktualisiert: 2026-12-11
 - Ein Carve-out-Track-Record, der die Strategie des Composites repräsentiert, darf wie jedes andere Portfolio verwendet werden, wenn der Carve-out getrennt und mit eigenem Cash erfasst ist.
 - Stellt eine Firma Carve-outs ein, die vor dem 1. Januar 2010 mit Cash-Zuteilung gebildet wurden, muss der bisherige Performance-Record in denselben Composites unverändert bleiben, und die Präsentation muss die historische Einbeziehung sowie deren Zeitraum nennen.
 - Besteht ein Composite nur aus Carve-outs mit Cash-Zuteilung und wendet die Firma nach dem 1. Januar 2010 auf keinen davon eine Methode zur Erfassung der Cash-Position an, wird das Composite eingestellt, muss aber noch fünf Jahre nach der Einstellung auf der Composite-Liste der Firma stehen.
+- Fehlt eine zwingende Gelegenheit, ist es nach Klarman manchmal am vernünftigsten, wenigstens einen Teil des Portfolios in Cash-Äquivalenten wie US-Treasury-Bills auf den späteren Einsatz zu halten.
+- Value-Investoren sollen nur dann auf Cash ausweichen, wenn sie keine Schnäppchen finden, und den Markt nicht timen oder seine kurzfristige Richtung raten.
+- Sie brauchen nicht den ganzen Markt als Schnäppchen, sondern 20 oder 25 unverbundene Wertpapiere.
 
 ## Risiken und Grenzen
 

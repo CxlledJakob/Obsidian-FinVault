@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Trendfolge
@@ -199,6 +199,16 @@ aktualisiert: 2026-12-01
 - Ein Händler mit negativem Gamma passt immer mit dem Trend des Basiswerts an, einer mit positivem Gamma immer gegen den Trend.
 - Wer mit dem Trend handeln will, wählt positives Gamma mit seltener Anpassung oder negatives Gamma mit häufiger Anpassung. Wer gegen den Trend handeln will, wählt negatives Gamma mit seltener Anpassung oder positives Gamma mit häufiger Anpassung.
 - Für den rein theoretischen Händler gibt es keinen Trend, weil die Preismodelle die Bewegung des Basiswerts als zufällig annehmen. Für viele andere sind die Gewohnheiten, mit oder gegen den Trend zu handeln, schwer abzulegen.
+- Traditionell kauft der Anleger, wenn der entmutigte Spekulant verkauft; wartet er, bis der Markt ihn ermutigt, unterscheidet er sich nicht vom Spekulanten.
+- Das Jahrzehnt bis 1940 zeigte sehr weite Schwankungen ohne langfristigen Aufwärtstrend außer bei wenigen Titeln, sodass die Prognose großer Marktschwünge als Teil der Anlagekunst galt.
+- Zwischen 1924 und 1929 schien jeder Timingfehler durch die Erholung auf immer höhere Niveaus geheilt.
+- Innerhalb der vorrangigen Grenzen von Preis und Wert kann es Verfeinerungen der Technik geben, die das Timing verbessern; Graham lässt das offen.
+- Die erste Art der Marktanalyse schöpft ihre Prognosen ausschließlich aus dem vergangenen Aktienmarkt. Die Formel lautet, der Markt sei sein eigener bester Prognostiker. Studiert wird das mit Charts einzelner Aktien oder von Durchschnitten. Wer vor allem diese Kursbewegungen studiert, heißt Chartist, das Verfahren Chartlesen.
+- Chartlesen kann keine Wissenschaft sein. Wäre es eine, wären die Schlüsse in der Regel verlässlich, jeder könnte die Kursänderung von morgen oder der nächsten Woche vorhersagen und fortlaufend Geld verdienen. Das ist offensichtlich unmöglich.
+- Eine wissenschaftliche Prognose wirtschaftlicher Ereignisse, die unter menschlicher Kontrolle stehen, kann es nicht geben. Gerade die Verlässlichkeit einer solchen Prognose würde Handlungen auslösen, die sie entwerten.
+- Chartlesen hat sich in der Vergangenheit nicht als verlässliche Methode erwiesen, an der Börse Gewinne zu machen.
+- Die theoretische Grundlage des Chartlesens ruht auf fehlerhafter Logik oder auf bloßer Behauptung.
+- Die Prämisse, das Marktgeschehen spiegele Tun und Haltung der Interessierten, kann durchaus stimmen. Der Schluss, die Aufzeichnung sage deshalb, was als Nächstes geschieht, folgt nicht notwendig. Man kann aus dem Chart viel über die technische Lage eines Titels lernen und doch nicht genug, um ihn mit Gewinn zu handeln.
 
 ## Funktionsweise
 
@@ -212,6 +222,7 @@ aktualisiert: 2026-12-01
 - Ist er long, während beide Durchschnitte negativ sind, ist er ebenfalls counter-trend, weil von der eigenen Position aus gezählt wird.
 - Wer den Countertrend short ist, zählt als long den Trend. Die Vorzeichen der Zuordnung werden dafür umgedreht.
 - Eine Trendwende liegt vor, wenn der kurze Durchschnitt negativ zu drehen beginnt und der lange noch positiv ist. Wer dann den Trend long ist, verliert wahrscheinlich.
+- Die zweite Art der Marktanalyse betrachtet wirtschaftliche Faktoren, etwa die allgemeine und die besondere Geschäftslage, die Geldzinsen und die politischen Aussichten. Das Verhalten des Marktes ist dabei nur eines von vielen Elementen. Viel heutige Marktanalyse mischt beides: das Marktgeschehen überwiegt, die allgemeinen Wirtschaftszeichen bleiben nachgeordnet, aber bedeutsam. Beim Deuten der technischen Zeichen und beim Abgleich mit äußeren Faktoren bleibt erheblicher Raum für persönliches Urteil.
 
 ## Voraussetzungen
 
@@ -274,6 +285,9 @@ aktualisiert: 2026-12-01
 - Keine einzelne Technik taugt für sich, die künftige Trendrichtung zu erkennen; zusammen mit dem Plan können Trendlinie, Volatilitätskanal, Kreuzung gleitender Durchschnitte oder Momentum-Indikator nützlich sein.
 - Manche Trader sind starke Momentum-Trader und verlieren Geld, wenn der Markt hakelig ist und mean-revertet.
 - Wer dieses Regime bei sich erkennt, holt Rat bei einem Trader, der dort verdient hat, wo man selbst verloren hat.
+- Die Past Performances von Rennpferden geben erhebliche Auskunft über die relativen Meriten und treffen oft den Sieger, aber nicht oft genug, um Wetten profitabel zu machen. Ebenso kann das Studium vergangener Kurse viel zeigen und doch nicht oft genug das liefern, was für Gewinn nötig wäre.
+- Präzise und vertrauenswürdige Chartsignale scheinen nur in weiten Abständen aufzutreten.
+- Es gibt keine allgemein bekannte Methode des Chartlesens, die über eine lange Zeit ununterbrochen erfolgreich war.
 
 ## Beispiele
 
@@ -296,6 +310,11 @@ aktualisiert: 2026-12-01
 - Wäre diese Annahme wahr, enthielte der Preis keine prognostische Information: ein Muster, das bei 50 Dollar einen Gang auf 60 Dollar impliziert, wäre beim Auftreten des Musters schon im Preis enthalten und damit als Prognose entwertet.
 - Dieselbe Annahme, Preise bildeten alle verfügbare Information vollständig ab, trägt die EMH, die die Wirksamkeit der technischen Analyse bestreitet; die technische Analyse kann nicht auf derselben Prämisse stehen wie ihr Gegner.
 - Ehlers behauptet, es gebe keine prädiktiven Indikatoren für Trends; deshalb passt dieser Handelsstil nicht zu seinem bevorzugten Vorgehen. Prädiktive Indikatoren eignen sich eher für kurzfristige Prozesse wie Swing- oder Momentum-Handel.
+- In den Jahren vor 1940 wurde dem Kauf und Verkauf zum richtigen Zeitpunkt, unterschieden vom richtigen Preis, wachsende Bedeutung zugeschrieben; früher, als Anlagewerte gewöhnlich nicht weit schwankten, galt der Kaufzeitpunkt als wenig wichtig.
+- Grahams Urteil: Markt-Timing gelingt allgemein nicht, wenn der Kaufzeitpunkt nicht an ein analytisch attraktives Preisniveau gebunden ist.
+- Das Verkaufssignal kommt primär nicht aus technischen Marktsignalen, sondern aus einem Kursanstieg über den durch objektive Wertstandards gerechtfertigten Punkt.
+- Der verbreitetste Timinggrundsatz, erst nach einem eindeutig angekündigten Aufschwung zu kaufen, widerspricht dem Wesen der Anlage.
+- Die Dow-Theorie ist die bekannteste Methode der Marktanalyse und beschränkt sich im Wesentlichen auf das Verhalten des Marktes. Ihre Anhänger beanspruchen langjährigen ununterbrochenen Erfolg. Graham hält diese Behauptung für stark zweifelhaft, unter anderem wegen strittiger Deutungen, was die Theorie an entscheidenden Zeitpunkten angezeigt habe.
 
 ## Eigene Erkenntnisse
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Gap Risk
@@ -40,6 +40,9 @@ aktualisiert: 2026-12-01
 - Beispiel: drei Tage Restlaufzeit, Black-Scholes-Wert eines am Geld liegenden Calls 0,75, Marktpreis 0,65. Sind die Calls unterbewertet, sind die Puts desselben Strikes wegen der synthetischen Beziehung ebenfalls unterbewertet. Der Kauf des am Geld liegenden Straddles gewinnt, wenn der Markt nach oben oder nach unten gapt.
 - Nahe dem Verfall ist das Modell auch bei den Deltas unzuverlässig, sodass keine richtige Anpassung feststeht. Käufer von Expiration Straddles geben die Delta-Neutralität oft auf und halten die Position bis zum Verfall.
 - In der großen Mehrheit der Fälle tritt kein Gap ein, sodass ein einzelner Expiration Straddle eher verliert als gewinnt. Langfristig sollen die wenigen großen Gewinne die vielen kleinen Verluste überwiegen, analog zu einer Roulette-Zahl, die im Mittel nur 1 von 38 Mal trifft, aber unter ihrem theoretischen Wert von 95 Cent gekauft wird.
+- Bei einem Katastrophenereignis fallen die Kurse unstetig. Stop-Loss-Orders zum Schließen der Positionen werden zu Preisen gefüllt, die viel schlechter sind als die Kurse vor dem Ereignis.
+- Der Ausstieg realisiert damit den katastrophalen Verlust. Ein Stop-Loss bewahrt das Portfolio vor diesem Verlust nicht.
+- Der Stop-Loss hält den Verlust nur dann in der vorgesehenen Grenze, wenn innerhalb der erwarteten Haltedauer ein Momentumregime vorliegt und die Preise weiter in die Verlustseite laufen. In einem Mean-Reversion-Regime innerhalb dieser Haltedauer holt das Halten der Position den Verlust wieder auf.
 
 ## Funktionsweise
 

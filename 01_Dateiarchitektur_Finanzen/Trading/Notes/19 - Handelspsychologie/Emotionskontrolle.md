@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Emotionskontrolle
@@ -103,6 +103,27 @@ aktualisiert: 2026-12-01
 - Nähe zum Markt kann dazu führen, von jedem Auf- und Abwärtstick besessen zu werden und in kurzfristig orientierten Handel zu verfallen.
 - Es besteht die Neigung, sich von der jüngsten Marktbewegung mitreißen zu lassen und mit der Herde statt gegen sie zu gehen.
 - Wer solchen Impulsen nicht widerstehen kann, sollte nicht in engem Kontakt mit dem Markt bleiben und das anlegbare Vermögen einem Fachmann übergeben.
+- Der ideale unabhängige quantitative Trader hat etwas Vorerfahrung in Finanzen oder Programmierung, genug Ersparnisse für unvermeidliche Verluste und Phasen ohne Einkommen und ein Gleichgewicht der Emotion zwischen Angst und Gier.
+- Beim Einstieg in den unabhängigen Handel sind Angst vor Verlusten und Angst vor der Isolation vom Rest der Welt natürlich; es hilft, Risiken schon vorher einzuschätzen und Ersparnisse zu haben.
+- Strategien haben intrinsische Renditen, die sich nicht beschleunigen lassen; der Bedarf nach sofortigen Gewinnen für den Lebensunterhalt ist zu vermeiden.
+- Nervenkitzel, Gefahr und die feste Überzeugung, sofortiger Reichtum stehe bevor, sind gefährliche Emotionen für unabhängiges quantitatives Trading.
+- Sofortiger Reichtum ist nicht das Ziel des quantitativen Tradings.
+- Wenn Geld verloren geht, ist Rationalität oft das erste Opfer.
+- Vorgesetzte haben oft ein launisches Temperament, das sich mit quantitativem Anlagemanagement schlecht verträgt.
+- Ein unabhängiger Händler ist den institutionellen Eingriffen nur enthoben, wenn er emotional fähig ist, die Disziplin des quantitativen Handels zu halten. Dann kann seine Umgebung näher am Optimum liegen als die eines großen Fonds.
+- Auch dann gibt es von Zeit zu Zeit heftige Drawdowns. Der Autor ist mit der unabhängigen Arbeit trotzdem zufriedener als je zuvor im Beruf.
+- Wer fremdes Geld handelt, hat nach oben fast unbegrenztes Potenzial und nach unten nur die Entlassung und ist deshalb zu riskanteren Strategien getrieben.
+- Viele unabhängige Händler, die der Autor kennt, machen kleine, stetige und wachsende Gewinne und entsprechen nicht dem Bild des leichtsinnigen Daytraders. Manche haben in den Verlustphasen großer Fonds sogar floriert.
+- Greenberg erklärt die Seltenheit disziplinierter Graham-und-Dodd-Praxis aus drei menschlichen Zügen: Abneigung gegen Langeweile, der Neigung der Emotionen, die Vernunft zu überwältigen, und Gier.
+- Die zweite Herausforderung rationalen Investierens ist, logische Überzeugungen gegen übermäßiges Dunkel oder übermäßige Euphorie zu halten, wie sie sich in den Kursen spiegeln.
+- Ein steigender Kurs lässt einen sich klug fühlen, ein fallender dumm; wenige Eigentümer privater Firmen sind auf kurze Sicht mit dem Wert ihres Geschäfts beschäftigt.
+- Wenn eines der Geschäfte strauchelt und die Aktie gedroschen wird, beginnen Greenberg und seine Partner die begründete Basis des Einstiegs zu bezweifeln; Selbstzweifel und die Furcht vor dem Scheitern lassen sie die Katastrophe dort erblicken, wo sie zuvor die Gelegenheit sahen.
+- Graham und Dodd verdichtet: offensichtlich braucht es Charakterstärke, entgegengesetzt zur Menge zu denken und zu handeln, und auch Geduld, auf Gelegenheiten zu warten, die Jahre auseinanderliegen können.
+- Aus Emotionen zu handeln ist nahezu immer falsch, besonders für Anleger, die ihre Hausaufgaben sorgfältig gemacht haben.
+- Nach einem Zusammenbruch ist viel Vermögen verdampft und das Vertrauen kreist im Abfluss; wilde Gerüchte fliegen, und viele können gerade wahr sein. Ohne Vertrauen in die Beharrungskraft des Geschäfts ist die überwältigende Neigung, einfach der Menge zu folgen und zu verkaufen.
+- Viele, die verkaufen, sind so erschüttert, dass sie sich fürchten, wieder zu kaufen, bis eine Erholung längst eingesetzt hat.
+- Der Wert des Geschäfts wird 6,5 Stunden am Tag, 5 Tage die Woche, 52 Wochen im Jahr notiert, und die Marktliquidität verführt, von einer Aktie zur anderen zu wechseln.
+- Händler und Spekulanten, die Schulden nutzen, um die Rendite hochzutreiben, zahlen neben häufigen profitablen Trades nach Kosten und weit höheren Steuern einen hohen Preis an emotionaler Abnutzung.
 
 ## Funktionsweise
 
@@ -152,6 +173,9 @@ aktualisiert: 2026-12-01
 - Die Versuchung ist, höher zu verkaufen, als es zuvor möglich war, oder tiefer zu kaufen, als es zuvor möglich war.
 - Was sich nicht klar fassen lässt, wird oft verworfen, zugunsten gegenteiliger Indikatoren, die zur vorgefassten Meinung passen.
 - Gerade in Momenten der Unsicherheit erkennt der erfahrene Händler die Gelegenheit.
+- Je stärker man manuell in das System eingreift und seine Entscheidung übersteuert, desto schlechter kann die Performance werden.
+- Der Drang, manuell einzugreifen, ist stark, wenn zu viel freie Zeit bleibt; andere Tätigkeiten während des Handelstags sind dann wichtig.
+- In extremen Situationen können die großen Ausschläge der Intraday-P&L den Blick fesseln und dazu verleiten, Positionen manuell zu schließen.
 
 ## Risiken und Grenzen
 
@@ -175,6 +199,7 @@ aktualisiert: 2026-12-01
 - Loewenstein und Adler (1995): Wer den Verkaufspreis einer Tasse vorhersagte, bevor er sie besaß, unterschätzte den eigenen späteren Preis stark. Etwas nur wegen des Besitzes höher zu bewerten, wird hier als Form der Empathielücke gelesen.
 - Dunn, Wilson und Gilbert (2003): Studenten gewichteten bei der Glücksprognose für ein Wohnheim Schönheit und Lage zu stark gegenüber den Mitbewohnern; Monate später unterschieden sich die Glückswerte auf der Skala von 1 unglücklich bis 7 glücklich kaum zwischen unerwünschtem und erwünschtem Haus. Wilson et al. (2000): Die Leute erwarteten, nach einem Sieg am Spieltag und an den nächsten drei Tagen über ihrem Glücksbasiswert zu liegen; am Tag danach lag das Glück wieder auf dem Basiswert.
 - Gegen den Impact Bias helfen nach Dunn und Laham (2006) Bilder abfallender Linien, die Erinnerung an eine breite Spanne vergangener Gefühlsereignisse, das Bedenken von Hintergrundtätigkeiten statt der leicht verfügbaren Aspekte und der Blick auf Ähnlichkeiten statt auf Unterschiede. Ein einzelnes Erinnerungsereignis genügt nicht, weil die Verfügbarkeit ein extremes herausgreift. Nebeneinanderlegen von Optionen macht Merkmale salient, wie im Wohnheimversuch.
+- Wenige heute aktive Anleger haben wie Greenberg den Bärenmarkt 1973 bis 1974 oder den Crash 1987 erlebt, als der Markt in wenigen Tagen 30 Prozent seines Werts verlor; er nahm sich daraufhin vor, jede Aktie zu meiden, die er durch einen weiteren Crash dieser Art nicht ruhig halten würde.
 
 ## Unterschiedliche Quellenpositionen
 

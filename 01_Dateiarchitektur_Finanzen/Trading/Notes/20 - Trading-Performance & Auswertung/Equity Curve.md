@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Equity Curve
@@ -18,14 +18,19 @@ aktualisiert: 2026-11-05
 
 ## Kurzdefinition
 
+- Die Equity-Kurve ist die kumulierte Gewinn- und Verlustkurve, sofern keine Entnahme und keine Kapitaleinlage erfolgt.
+- Das Eigenkapital ist das Anfangskapital mal eins plus die kumulierte Rendite. High-Watermark und Drawdown aus der Kurve der kumulierten Rendite sind deshalb gleichwertig zur Equity-Kurve.
 
 ## Kernaussagen
 
 - Abbildung 6.7 zeigt den S&P DTI Index; zum Zeitpunkt des Schreibens beträgt der Drawdown seit dem 5. Dezember 2008 minus 25,9 Prozent.
 - Die kumulierten Renditen der querschnittlichen Futures-Strategie in Abbildung 6.5 erholen sich nach dem Einbruch 2008 bis 2009; die Aktienkurve in Abbildung 6.6 stabilisiert sich nach 2009, ohne das frühere Hoch wieder zu erreichen.
+- Jeder Peak-to-Trough dieser Kurve ist ein Drawdown; ob die Kurve sehr holprig ist, lässt sich mit dem Auge prüfen.
+- Abbildung 2.1 zeigt Drawdown, Maximum Drawdown und Maximum-Drawdown-Duration, mit der Equity in Dollar und einer Zeitachse von 2000 bis 2003.
 
 ## Funktionsweise
 
+- Die aufgezinste kumulierte Rendite ist das fortlaufende Produkt aus eins plus der täglichen Nettorendite, minus eins.
 
 ## Voraussetzungen
 
@@ -62,6 +67,7 @@ aktualisiert: 2026-11-05
 - Abbildung 26.10 zeigt die globalen Portfolios, niedriges KGV neben hohem prognostiziertem Gewinnwachstum, mit 15,4 Prozent CAGR gegen 10,2 Prozent CAGR.
 - Abbildung 26.1 zeigt die Rohrenditen der globalen Value-Strategie.
 - Die konventionelle Stochastic-Regel auf S&P-Futures vom 17.09.2003 bis 25.04.2013 ergibt eine nicht profitable Equity-Kurve (Abbildung 17.1), die Antizipationsregel eine allgemein profitable (Abbildung 17.2).
+- Abbildung 3.1 zeigt die Kurve der kumulierten Renditen für long IGE und short einen gleich großen Dollarbetrag SPY. An ihr liegen ein maximaler Drawdown von 10,53 Prozent und eine maximale Drawdown-Dauer von 497 Handelstagen.
 
 ## Unterschiedliche Quellenpositionen
 

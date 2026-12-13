@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Verlustaversion
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-11
 - Asymmetrische Verlustaversion heißt, große Risiken einzugehen, um einen Verlust zu vermeiden, und zugleich risikoavers zu sein, wenn Gewinne möglich sind; das Glossar verweist dazu auf den Dispositionseffekt.
 - Verlustaversion ist die Neigung, Verluste lieber zu vermeiden, als Gewinne zu erzielen; das Glossar verweist dazu auf Risikoaversion.
 - In der Prospect Theory von Kahneman und Tversky (1979) beurteilen Menschen riskante Wetten nach Gewinnen und Verlusten gegenüber einem Referenzpunkt, der von Situation zu Situation wechseln kann, und nicht nach dem Niveau des Endvermögens; die Verlustfunktion ist steiler als die Gewinnfunktion.
+- Ein risikoaverser Anleger ist nach Klarman einer, bei dem der wahrgenommene Nutzen jedes Gewinns vom wahrgenommenen Schaden eines gleich großen Verlusts überwogen wird.
 
 ## Kernaussagen
 
@@ -109,6 +110,17 @@ aktualisiert: 2026-12-11
 - Das Muster hoher Renditen mit einem großen Verlust am Ende hat einen verständlichen, aber unwirtschaftlichen Reiz, weil es in neun von zehn Jahren besser aussieht und psychisches Einkommen liefert. Das kann erklären, warum Verlustvermeidung nicht der primäre Fokus der meisten Institutionen ist.
 - Es gibt einen mathematischen Grund, Verlust zu vermeiden: Die Aufzinsung selbst moderater Renditen über viele Jahre ist zwingend, und ein einzelner großer Verlust kann diese Wirkung vieler Jahre auf einmal zerstören.
 - Watanabe verweist darauf, dass Menschen Verlust stärker empfinden als Gewinn, ein in der Prospect Theory von Kahneman und Tversky (1979) beschriebenes Phänomen, und bestraft Verluste in der Prospect Ratio.
+- Der erste in diesem Kapitel behandelte Verhaltensbias heißt je nach Fassung Endowment-Effekt, Status-quo-Bias oder Verlustaversion. Behavioral Finance dazu fasst Thaler 1994.
+- Der Endowment-Effekt lässt Händler für das Hergeben der Aktie viel mehr verlangen, als sie für ihren Erwerb zahlen würden. Der Status-quo-Bias gibt dem Status quo ein zu hohes Gewicht. Beides hält verlierende Positionen zu lange.
+- Eine verlierende Position zu halten ist rational, wenn Mean Reversion erwartet wird. Dieselben Biases halten Verlierer auch dann, wenn ein Trend erwartet wird und die Position weiter verlieren wird.
+- Verlustaversion schließt profitable Positionen zu früh, selbst wenn längeres Halten im Mittel einen größeren Gewinn brächte. Der Schmerz, einen Teil des schon erreichten Gewinns zu verlieren, wiegt schwerer als die Freude an einem höheren Gewinn.
+- Am deutlichsten nach einem irrtümlichen Einstieg durch Softwarefehler, Bedienfehler oder ein Datenproblem mit schon großem Verlust: rational ist der sofortige Ausstieg. Auf eine Mean Reversion zu warten, die den Verlust verkleinert, vergrößert ihn, wenn kein Mean-Reversion-Modell den Einstieg jetzt stützt.
+- Hat man ein gewisses Kapital angesammelt, wird der zusätzliche Nutzen weiteren Gewinns typischerweise vom Schmerz überstrahlt, weniger zu haben.
+- Einen Münzwurf, der das Vermögen entweder verdoppelt oder vernichtet, lehnen fast alle ab; diese Risikoaversion ist tief in der menschlichen Natur verankert.
+- Viele legen dieselbe Risikoaversion unbewusst ab, wenn die Sirenen der Marktspekulation rufen.
+- Value-Investoren setzen der Fixierung des Spekulanten auf schnellen Gewinn das Bemühen entgegen, Verlust zu vermeiden.
+- Eine volatile Aktie kann tief unterbewertet und dadurch eine Anlage mit sehr niedrigem Risiko werden.
+- Der Wunsch, von guten Ideen voll zu profitieren, wird von der Furcht gemildert, Pech zu haben oder falsch zu liegen.
 
 ## Funktionsweise
 
@@ -139,6 +151,8 @@ aktualisiert: 2026-12-11
 
 ## Unterschiedliche Quellenpositionen
 
+- Akademiker und viele professionelle Anleger setzen Risiko mit Beta gleich, dem Maß der vergangenen Kursvolatilität, und halten die historisch volatilere Aktie für riskanter.
+- Value-Investoren verstehen Risiko als Wahrscheinlichkeit und Höhe des möglichen Verlusts und finden die Beta-Gleichsetzung absurd.
 
 ## Eigene Erkenntnisse
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Annualisierte Rendite
@@ -138,6 +138,11 @@ aktualisiert: 2026-12-11
 - Bei stetiger Aufzinsung und konstanten Sätzen mit g kleiner als i ist der Kurs einer Wachstumsaktie P0 gleich D geteilt durch (i minus g), und die Rendite zerfällt in die Dividendenrendite D/P0 plus das Wachstum der erwarteten Dividenden.
 - Die einfachste Rendite i gleich D/P0 gilt nur, wenn die Dividende über sehr lange Zeit hinreichend konstant bleibt, was bei manchen Income-Aktien und bestimmten Versorgern nicht völlig unrealistisch ist.
 - Ein Käufer von CEA zum Kurs von 138 Dollar am Ende von 2014 erwartet eine zusammengesetzte Jahresrendite von 12 Prozent, wenn die Dividende 2014 schon gezahlt ist und die Dividenden 2015 bis 2019 sowie der Endkurs von 199,40 Dollar mit 12 Prozent auf 138,03 Dollar barwertig werden.
+- Die durchschnittliche annualisierte Rendite ist das von Anlegern am häufigsten genannte Maß. Dieses Kapitel zählt sie nicht zu den zwei wichtigsten Backtest-Maßen, weil dazu der Nenner der Rendite angegeben werden muss.
+- Bei einer Long-Short-Strategie ist anzugeben, ob nur eine Kapitalseite oder beide Seiten im Nenner stehen.
+- Anzugeben ist, ob die Rendite gehebelt ist, der Nenner also das Kontokapital, oder ungehebelt, der Nenner also der Marktwert des Portfolios.
+- Ändern sich Eigenkapital oder Marktwert täglich, ist anzugeben, ob der Nenner ein gleitender Durchschnitt ist oder der Wert am Ende jedes Tages oder jedes Monats.
+- Die meisten dieser Vergleichsprobleme lassen sich vermeiden, indem Sharpe Ratio und Drawdown als Standardmaße genannt werden.
 
 ## Funktionsweise
 
@@ -166,6 +171,7 @@ aktualisiert: 2026-12-11
 - In den meisten praktischen Anwendungen genügt eine Aufzinsung im Halbquartal, im Quartal oder monatlich. Stetige Aufzinsung dient vor allem der Näherung und der Mathematik und ist im Financial Engineering weit verbreitet.
 - Bei Festzinsanlagen sind 360 und 365 Kalendertage die gebräuchlichsten Jahreskonventionen; welche gilt, sagt der Zusammenhang oder der Branchenstandard. Handelstage sind etwa 252 im Jahr. Die tatsächliche Jahreslänge 365,25 wird fast nie verwendet.
 - Treasury Bills werden auf Diskontbasis quotiert. Bei 3 Prozent und 300 Tagen ist der Diskont 3 Prozent mal 300/360 = 2,5 Prozent, der Preis 975 Dollar je 1.000 Dollar Nennwert. Die genäherte wahre Rendite ist (25/975) mal (365/300) = 3,12 Prozent. Die Näherung unterstellt jährliche Aufzinsung. Die äquivalente Anleiherendite rechnet die Regierung aufwendiger mit halbjährlicher Aufzinsung.
+- Wer Monatsrenditen benutzt, erhält die durchschnittliche Jahresrendite als das Zwölffache der durchschnittlichen Monatsrendite.
 
 ## Voraussetzungen
 

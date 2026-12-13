@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Tradingplan
@@ -194,6 +194,10 @@ aktualisiert: 2026-11-05
 - Lässt sich der künftige emotionale Zustand nicht simulieren, sind vorab festgelegte und automatisch umgesetzte Handlungsabläufe die Alternative zu einer Wahl in der Hitze des Moments.
 - Eine einfache Handelsregel ändert das Ergebnis der Empathielücke: Verfehlt die Aktie die Gewinnzahl, wird sofort verkauft, statt zu erklären, im nächsten Quartal werde alles gut. Dieselbe Logik gilt für eine Hausregel, nach einer Gewinnwarnung zu verkaufen.
 - Eine formale Verkaufsdisziplin gehört in jeden erfolgreichen Anlageprozess. Der Prozess selbst verlangt, aus der täglichen Markthektik zurückzutreten und psychologische Befunde auf das eigene Verhalten anzuwenden.
+- Das von Roger Babson entwickelte Schema bestimmt einen angezeigten Normalwert, indem ein geeigneter Multiplikator auf Durchschnittsgewinne von gewöhnlich sieben bis zehn Jahren angewandt wird. Der Multiplikator kann die Gewinne zum etwa Zweifachen des aktuellen Zinses erstklassiger Industrieanleihen kapitalisieren. Gesamtkäufe der Liste erfolgen bei etwa zwei Dritteln dieses Werts oder auf einer Abwärtsskala ab etwa 80 Prozent. Verkauft wird etwa ein Drittel darüber oder auf einer Skala 20 bis 50 Prozent höher.
+- Vor 1925 lieferte dieses Schema recht zufriedenstellende Ergebnisse. Im Zyklus 1921 bis 1933 hätte es 1921 den Kauf, vermutlich 1926 den Verkauf, den Verzicht auf den Boom 1927 bis 1929 und 1931 den Rückkauf verlangt, gefolgt von einem schweren Wertrückgang. Das verlangt zu viel Standhaftigkeit. Seit 1933 ist die Bestimmung normaler Gewinne besonders schwierig. Hohe Genauigkeit beim Erfassen der Schwünge ist nicht zu erwarten. Der Nutzen liegt darin, im Durchschnitt auf innerlich attraktiven Niveaus zu kaufen.
+- Auf Margin und per Leerverkauf ist das Verfahren undurchführbar. Der Volleigentümer muss erwarten, zu früh zu kaufen und zu verkaufen und den Markt danach weiter gegen sich laufen zu sehen. Der Marginhändler braucht unmittelbare Ergebnisse und scheitert in der Regel daran, die Wende auf den Augenblick zu treffen.
+- Der Zeitfaktor ist untergeordnet. Den Einstieg zu genau zu terminieren, ist zu vermeiden. Ein Spielraum von mehreren Monaten und manchmal länger gehört dazu. Engagements sind zu vermeiden, wenn der Gesamtmarkt statistisch viel zu hoch ist.
 
 ## Risiken und Grenzen
 
@@ -209,6 +213,7 @@ aktualisiert: 2026-11-05
 - Bruce Babcock, Herausgeber des Commodity Traders Consumer Report, sagte: You can't buy success.
 - Wer Erfolg über ein Handelssystem oder ein automatisches Preis- oder Zeitsystem kaufen will, erlebt eine sehr teure Lektion.
 - Die Kosten der richtigen Werkzeuge sind im Verhältnis zum Handelsgeschäft gering; es gibt keine Ausrede, sie nicht zu haben.
+- Bei Anleihen fehlt ein dem Gewinnquoten-Test der Aktien entsprechender Maßstab für billig und teuer. Verkauf nahe dem Hoch und Rückkauf nahe dem Tief der Anleihezyklen ist im typischen Fall zweifelhaft, auch wegen des Zinsverlusts zwischen den Zeitpunkten und wegen der psychologischen Gefahren, die entstehen, wenn der Anleger Marktbewegungen betont.
 
 ## Beispiele
 

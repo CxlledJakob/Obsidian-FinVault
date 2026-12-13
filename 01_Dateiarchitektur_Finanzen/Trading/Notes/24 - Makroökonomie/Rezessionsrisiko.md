@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Rezessionsrisiko
@@ -41,6 +41,23 @@ aktualisiert: 2026-12-11
 - Der jährliche zufällige Effekt wird als Zustand der Wirtschaft in dieser Periode beschrieben, alternativ als systematisches Risiko.
 - Nickell, Perraudin und Varotto (2000) finden mit einem geordneten Probit-Modell ohne zufällige Effekte zeitliche Variation der Ausfallraten, die makroökonomischen Faktoren zuzuschreiben ist. Eine ähnliche Aussage steht bei Bangia et al. (2002).
 - Crowder, Davis und Giampieri (2005) nutzen eine verborgene Markov-Struktur mit zwei Zuständen, um Phasen hohen und niedrigen Ausfallrisikos abzubilden. Siehe auch Gagliardini und Gourieroux (2005).
+- Das Timing, das Graham und Dodd vor allem interessierte, betraf Depressionen und ihre Wirkung auf die Bonität. Sie nennen drei Depressionen, 1920 bis 1922, 1930 bis 1933 und 1937 bis 1938. Marks sagt, damit seien das gemeint, was heute Rezessionen heißt. In der heutigen Sprache gilt in diesem Jahrhundert nur die Great Depression als Depression.
+- Graham und Dodd waren nicht darauf aus, Zinsschwankungen vorherzusagen. Der Hauptgrund mag sein, dass die Zinsen damals wenig schwankten. In den 13 Jahren von 1926 bis 1938, mit einer berühmten Hausse zwischen zwei solchen Depressionen, bewegte sich die Rendite von 40 Versorgeranleihen nur zwischen 3,9 und 6,3 Prozent. Bei Erscheinen der Ausgabe von 1940 waren die Zinsen niedrig und ziemlich stetig.
+- Anleihen sind auf Depressionsbasis zu kaufen. Jede Anleihe kann sich gut entwickeln, wenn die Bedingungen günstig sind. Erst unter der Bewährungsprobe der Depression wird der Vorteil starker gegenüber schwachen Papieren sichtbar und entscheidend. Umsichtige Anleger haben deshalb immer die Verpflichtungen alteingeführter Unternehmen bevorzugt, die schlechte Zeiten ebenso wie gute überstanden haben.
+- Vertrauen, dass eine Anleihe eine Depression übersteht, kann auf zwei Gründen ruhen. Entweder gilt das Geschäft als immun gegen eine drastische Schrumpfung der Ertragskraft, oder die Sicherheitsmarge ist so groß, dass es eine solche Schrumpfung ohne Gefahr tragen kann. Anleihen der Licht- und Stromgesellschaften wurden vor allem aus dem ersten Grund bevorzugt, Anleihen von Tochtergesellschaften der United States Steel Corporation aus dem zweiten.
+- Die Erfahrungen von 1931 bis 1933 lassen sich als Labortest der Anlagestandards lesen, mit Belastungsgraden, die in den gewöhnlichen Wechselfällen der Zukunft nicht zu erwarten sind. Selbst wenn sich jene Bedingungen nicht wiederholen, wirft das Verhalten der Papiere Licht auf Anlagefragen.
+- Die weit verbreiteten Schwierigkeiten der Versorger 1931 bis 1933 lagen nicht an einer Schwäche des Licht- und Stromgeschäfts, sondern an der Rücksichtslosigkeit der Finanzierung. Unternehmen, die nach früheren Maßstäben vernünftig kapitalisiert waren, hatten wenig Mühe, die Anleihezinsen zu bedienen. Die Verluste der Anleger in Versorgeranleihen hätten großteils durch gewöhnliche Umsicht bei der Auswahl vermieden werden können. Die unsoliden Finanzierungsmethoden hätten auch im gewöhnlichen Konjunkturzyklus einzelne Zusammenbrüche erzeugen müssen. Die Theorie der Anlage in soliden Versorgeranleihen ist durch 1931 bis 1933 nicht erschüttert.
+- Eisenbahnanleihen auf Depressionsbasis auszuwählen heißt, in normalen Zeiten eine größere Sicherheitsmarge zu verlangen, als früher für nötig gehalten wurde. Nahezu alle Papiere, die Anfang 1937 einigermaßen strenge quantitative Tests erfüllten, kamen durch den Einbruch 1937 bis 1938 mit vergleichsweise kleinem Kursrückgang und ohne Beeinträchtigung ihrer inneren Stellung. Anleihen beider Gruppen mit unterdurchschnittlicher Gewinnabdeckung für 1936 erlitten meist einen wirklich schweren Verlust an Kurswert, der in manchen Fällen der Vorbote finanzieller Schwierigkeiten des Emittenten war.
+- Die Regel, Anleihen nach ihrer Fähigkeit zu kaufen, eine Depression zu überstehen, geriet in der Prosperität bis 1929 fast aus dem Blick, wurde im folgenden Zusammenbruch schmerzhaft deutlich und in der Rezession 1937 bis 1938 erneut bestätigt.
+- Bei den Industrieanleihen kann die Haltung davon abhängen, ob man sich gegen den schwereren Depressionsgrad von 1931 bis 1933 oder den leichteren von 1937 bis 1938 schützen will. 1931 bis 1933 verschwand in vielen Fällen plötzlich die Ertragskraft, und es entstand die Frage, ob das Geschäft überlebt.
+- Anleihen sollen auf Depressionsbasis gekauft werden, weil eine Anlage nicht solide sein kann, wenn sie echter Widrigkeit nicht standhält (S. 154).
+- Bei nur vernünftiger Vorsicht in der Auswahl soll eine mäßige Depression die festverzinslichen Anlagen am Markt nur milde und in ihrer inneren Lage noch weniger treffen. Verhältnisse wie 1930 bis 1933 brächten einen schweren Kursrückgang und erhebliche Unruhe über die Sicherheit. Eine durchdachte festverzinsliche Politik behandelt Störungen dieses Ausmaßes als nicht wiederkehrend und schirmt sie nicht eigens ab.
+- Werden 1921 bis 1922 und 1937 bis 1938 als typisch für die wiederkehrende schwere Depression genommen, soll eine sorgfältig ausgewählte Liste in einem solchen Zeitraum eine leidlich gute Rechenschaft geben. Der Anleger soll sich nicht dazu drängen lassen, Bestände mit starker Vergangenheit wegen eines gegenwärtigen Gewinnrückgangs zu verkaufen.
+- In der Depression achtet er wahrscheinlich mehr als sonst auf die Verbesserung der Qualität seiner Papiere, und in vielen Fällen soll ein sorgfältig erwogener Umtausch einen Nutzen bringen.
+- Sehr hohe Sicherheitsmargen wären besonders nützlich, wenn eine akute Depression und Marktverwirrung folgen. Als Standard für alle Anleger taugen sie nicht, weil es zu wenige so stark abgestützte Emissionen gibt und weil es der menschlichen Natur widerspricht, bei optimistischen Gegenwartsverhältnissen äußerste Vorkehrungen gegen einen Zusammenbruch zu treffen.
+- Eine sehr große Zinsdeckung ist für sich keine vollständige Garantie. Ein operativer Verlust beseitigt die Sicherheitsmarge, so hoch sie gewesen sein mag. Inhärente Stabilität ist eine wesentliche Anforderung.
+- In der Rezession 1937 bis 1938 kamen praktisch alle Seniorpapiere, die Ende 1936 den strengen Anforderungen genügt hätten, ohne ernsthaften Marktschaden durch. Anleihen, die trotz unzureichender Gesamtertragsdeckung hoch notiert hatten, besonders viele Eisenbahnemissionen, erlitten einen enormen Wertschwund.
+- Die Baltimore and Ohio Railroad First 4s, fällig 1948, notierten 1936 bei 109,5, obwohl die Marge über den gesamten Zinslasten längst viel zu klein gewesen war, und 1938 bei 34,25.
 
 ## Funktionsweise
 
@@ -53,9 +70,16 @@ aktualisiert: 2026-12-11
 
 ## Regeln und Kriterien
 
+- Besseren Schutz gewinnt der industrielle Anleihekäufer durch die zwei Anforderungen beherrschender Größe und einer erheblichen Marge der Gewinne über den Anleihezinsen. Schärfere Anforderungen an die Zinsdeckung in normalen Jahren allein vermeiden die Schwierigkeiten der Industrieanleihen nicht.
 
 ## Risiken und Grenzen
 
+- Anlageverluste verteilen sich nicht gleichmäßig über die Zeit, sondern ballen sich in Abständen, nämlich in Zeiten allgemeiner Depression. Das typische Anlagerisiko gleicht dem Brand- oder Seuchenrisiko, dem außergewöhnlichen und unberechenbaren Faktor in der Feuer- oder Lebensversicherung.
+- Bei den Eisenbahnen wurde die Stabilität der Transportbranche überschätzt. Die Anleger begnügten sich mit einer Schutzmarge, die sich als unzureichend erwies. Es ging nicht darum, alte Sicherheitsstandards unvorsichtig zu missachten, sondern darum, bei alten Standards zu bleiben, als die Lage schärfere Anforderungen verlangte.
+- Hätte der Anleger von Eisenbahnanleihen dieselben Tests verlangt wie von Industriepapieren, wäre die Auswahl auf vergleichsweise wenige stark gestellte Gesellschaften beschränkt gewesen. Nahezu alle diese haben den gewaltigen Verkehrsrückgang seit 1929 ohne Gefahr für ihre festen Belastungen überstanden.
+- Beschränkte man sich auf Bahnen, die im prosperierenden Jahr 1928 ihre festen Belastungen zweieinhalbmal oder besser deckten, blieben Atchison, Canadian Pacific, Chesapeake and Ohio, Chicago, Burlington and Quincy, Norfolk and Western, Pere Marquette, Reading und Union Pacific. Mit Ausnahme von Pere Marquette kamen deren Anleihen vergleichsweise gut durch die Depression. Dieser Test kann strenger sein als der später vorgeschlagene, dass die durchschnittlichen Gewinne die festen Belastungen zweifach decken.
+- Selbst eine hohe Sicherheitsmarge in guten Zeiten kann gegen eine Folge von Betriebsverlusten aus langer Widrigkeit wirkungslos sein. Frühere Verfinsterungen von Grundstoffbranchen wie kubanischem Zucker und Kohle hatten sich immer als vorübergehend erwiesen. Das Andauern über jede frühere Erfahrung hinaus zerstörte die Werte hinter den Anleihen.
+- In der Industrieliste hat sich selbst eine ausgezeichnete Vergangenheit oft als unzuverlässig erwiesen, besonders bei kleiner oder mittlerer Firmengröße. Anleihen vernünftig kapitalisierter Strom- und Gasgesellschaften haben sich in diesem Jahrzehnt zufriedenstellend gehalten, in geringerem Grad auch die wenigen Eisenbahnen mit großer Marge über den Zinsen vor 1930.
 
 ## Beispiele
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Realzins
@@ -79,6 +79,8 @@ aktualisiert: 2026-12-11
 
 ## Regeln und Kriterien
 
+- Klarman setzt eine Aktie mit 8 bis 10 Prozent oder höherer Free-Cashflow-Rendite ins Verhältnis zu risikofreien US-Staatsanleihen mit 4 bis 5 Prozent nominaler und 2 bis 3 Prozent realer Rendite.
+- Eine risikoarme Anleihe mit 10 Prozent oder mehr Rendite ist in demselben Vergleich ein Standard absoluten Werts.
 
 ## Risiken und Grenzen
 

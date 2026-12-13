@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Kointegration
@@ -115,6 +115,18 @@ aktualisiert: 2026-11-05
 - Die Linearkombination y2t gleich 0,5 mal x1t plus x2t hat keine Einheitswurzel. Der Kointegrationsvektor ist (0,5; 1)′.
 - Nach der Transformation mit L gleich [[1, minus 2], [0,5, 1]] sind y1t und y2t entkoppelt. y1t folgt einem ARIMA(0,1,1), y2t ist weißes Rauschen. Die gleichzeitige Korrelation von y1t und y2t ist die der transformierten Schocks.
 - Die Eigenwerte der AR-Koeffizientenmatrix in (8.31) sind 0 und 1; das Modell ist nicht schwach stationär. Die Kovarianzmatrix der Schocks ist positiv definit.
+- Eine Zeitreihe ist stationär, wenn sie sich nie immer weiter von ihrem Anfangswert entfernt. Technisch sind stationäre Reihen integriert von der Ordnung null, I(0), nach Alexander 2001.
+- Die meisten Aktienkursreihen sind nicht stationär. Sie folgen einem geometrischen Random Walk weg vom Ausgabekurs.
+- Oft gibt es ein Paar, bei dem long der eine und short der andere Titel den Marktwert des Paares stationär macht. Dann sind die beiden Reihen kointegriert, weil eine Linearkombination von ihnen die Ordnung I(0) hat.
+- Typischerweise stammen die beiden Titel eines kointegrierenden Paares aus derselben Branchengruppe. Dieselbe Branche genügt nicht.
+- Der Handel kauft das Paar, wenn der Spread der Kurse niedrig ist, und verkauft oder leerverkauft es, wenn der Spread hoch ist.
+- Korrelation der Renditen über einen Horizont, etwa einen Tag, ist etwas anderes als Kointegration. Positive Korrelation lässt die Kurse an den meisten Tagen gemeinsam laufen und lässt zu, dass sie langfristig immer weiter auseinanderlaufen. Bleiben zwei Reihen kointegriert, laufen die passend gewichteten Kurse unwahrscheinlich auseinander, und ihre Tages- oder Wochenrenditen können trotzdem nahezu unkorreliert sein.
+- Ist die Preisreihe einer Aktie, eines Paares oder eines Portfolios stationär und bleibt die Stationarität bestehen, ist eine Mean-Reversion-Strategie garantiert profitabel. Das Fortbestehen ist nicht garantiert. Umgekehrt genügt eine nichtstationäre Reihe für viele kurzfristige Umkehrgelegenheiten.
+- Stationarität kommt auch in manchen Wechselkursen vor. Der Cross CAD/AUD ist recht stationär, beide sind Rohstoffwährungen.
+- Zahlreiche Futures-Paare und Renteninstrumente kointegrieren. Die einfachsten Futures-Paare sind Kalenderspreads desselben Basiswerts mit verschiedenen Fälligkeiten. Bei Anleihen long und short desselben Emittenten mit verschiedenen Laufzeiten.
+- Kointegration und Korrelation sind verschiedene Dinge. Kointegration betrifft das langfristige Verhalten der Preise von zwei oder mehr Aktien, Korrelation das kurzfristige Verhalten ihrer Renditen.
+- Zwei oder mehr nichtstationäre Preisreihen lassen sich zu einer stationären kombinieren, wenn sie kointegrieren.
+- Kointegration gehört neben Stationarität zum Standardwerkzeug der Statistical Arbitrage, wie dieses Buch sie behandelt.
 
 ## Funktionsweise
 
@@ -241,6 +253,9 @@ aktualisiert: 2026-11-05
 - Die Maximum-Likelihood-Fehlerkorrektur hat den Kointegrationsvektor 1 und −0,7177 für VALE, Standardfehler 0,0112, t-Statistik −64,0913, sowie den Intercept −1,8144, Standardfehler 0,0169, t-Statistik −107,0430. Der Spread wt = p1t − 0,718 p2t ist stationär mit Mittel 1,81 und liegt nahe an der Kleinste-Quadrate-Schätzung. Der Pairs-Parameter ist γ̂ = 0,718.
 - Die Ladungen auf (wt−1 − 1,81) sind −0,067 für BHP und 0,026 für VALE, mit Standardfehlern 0,0145 und 0,0168 sowie t-Statistiken −4,6462 und 1,5659. α1 ist negativ und α2 positiv, wie für die Rückkehr zum Gleichgewicht erwartet. Die Standardfehler der Innovationen sind 0,019 und 0,022; die R² betragen 0,0370 und 0,0104.
 - In der urca-Normierung auf die erste Spalte lautet der Kointegrationsvektor für VALE −0,717704 und die Konstante −1,828460. Die Ladungen sind −0,06731196 für die BHP-Differenz und 0,02545606 für die VALE-Differenz.
+- Long 1 GLD und short 1,6766 GDX bilden eine stationäre Reihe. CADF-t-Statistik −3,35698533, ein Lag, AR(1)-Schätzung −0,060892, kritische Werte −3,819, −3,343 und −3,042. Der Wert liegt zwischen 1 und 5 Prozent und bedeutet über 95 Prozent Wahrscheinlichkeit der Kointegration. OLS: GLD = 1,6766 mal GDX plus z.
+- KO gegen PEP haben eine CADF-t-Statistik von −2,14, größer als der 10-Prozent-Kritikwert −3,038, also unter 90 Prozent Wahrscheinlichkeit der Kointegration. Die Korrelation der Tagesrenditen ist 0,4849 bei einem P-Wert von 0 und damit statistisch signifikant.
+- Im künstlichen Beispiel sind Aktie A und Aktie B kointegriert und nicht korreliert. An manchen Tagen laufen sie gleich, an anderen entgegengesetzt, an den meisten bewegt sich B gar nicht, und der Preisspread kehrt nach einer Weile auf etwa 1 Dollar zurück.
 
 ## Unterschiedliche Quellenpositionen
 

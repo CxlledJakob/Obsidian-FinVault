@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Sensitivitätsanalyse
@@ -70,6 +70,9 @@ aktualisiert: 2026-12-11
 - Bei festgehaltener Gauß-Copula und Ausfallwahrscheinlichkeit 0,50 Prozent verändert die Asset-Korrelation das 95-Prozent-Quantil von 98 über 109 auf 148 und das 99-Prozent-Quantil von 133 über 157 auf 250, wenn ρ die Werte 2,58, 3,80 und 9,21 Prozent durchläuft.
 - Der Effekt der Asset-Korrelation ist beträchtlich, aber weniger drastisch und weniger überraschend als der Effekt des Copula-Wechsels. Für das 99-Prozent-Quantil ist der Copula-Effekt in der besten Gruppe am stärksten.
 - Abbildung 8.3 zeigt, dass sich die Ränder von Beta, Probit-Normal, Logit-Normal und Clayton bei identischem π = 0,049 und π2 = 0,00313 erst um das 99-Prozent-Quantil deutlich trennen. Logit-Normal hat den schwersten Rand.
+- Der Ansatz ist nur so gut wie die Annahmen über die Zukunft; kleine Änderungen, etwa der langfristigen Wachstumsrate der Cashflows, können die prospektiven Renditen dramatisch verändern.
+- In die Hürde der verlangten Rendite geht viel Urteil ein; sie ist nach der Qualität des Geschäfts und nach den erwarteten Renditen der Alternativen zu verfeinern.
+- 1974 wäre die Hürde viel höher gewesen, vielleicht 25 Prozent statt später wenigstens 15 Prozent, weil es so viele unterbewertete Aktien gab und die Zinsen höher waren.
 
 ## Funktionsweise
 
@@ -81,6 +84,11 @@ aktualisiert: 2026-12-11
 - Die primäre Einstellung jedes Indikators ist die Lookback-Periode, also die Zahl der Bars, die in die Momentumberechnung eingehen.
 - Die Optimierung sollte eine Sensitivitätsanalyse enthalten: Jeder Parameter wird für sich variiert und die Performance über seinen gesamten Bereich betrachtet. Ohne sanften Gipfel, also ohne Wirksamkeit über einen Bereich von Einstellungen, ist die Strategie garantiert nicht robust.
 - In der Monte-Carlo-Tabelle lässt sich durch Ändern von Trefferquote und Profit Factor die Empfindlichkeit des Erfolgs gegenüber diesen Grundparametern beurteilen.
+- Sind Parameter und Merkmale optimiert und ist die Performance auf dem Testset noch vernünftig, werden diese Parameter variiert oder kleine qualitative Änderungen vorgenommen, und die Performance wird auf Trainings- und Testset neu gemessen.
+- Besonders wichtig sind Vereinfachungen. Ob fünf Bedingungen für einen Trade nötig sind, wird geprüft, indem die Bedingungen einzeln entfallen. Gefragt wird, ab wann das Training inakzeptabel wird, und vor allem, ob das Testset entsprechend sinkt.
+- Entfernt werden so viele Bedingungen, Nebenbedingungen und Parameter wie möglich, solange das Testset nicht wesentlich schlechter wird, auch wenn das Training schlechter wird.
+- Bedingungen und Parameter werden nicht hinzugefügt und Parameterwerte nicht so geändert, dass das Testset besser wird. Sonst ist das Testset als Trainingsset benutzt, und Data-Snooping-Bias kann zurückkehren.
+- Ist der Satz minimal und ändern kleine Variationen die Out-of-Sample-Performance nicht drastisch, wird das Kapital über die verschiedenen Parameterwerte und Bedingungssets verteilt. Das Mitteln soll die echte Performance nahe am Backtest halten.
 
 ## Voraussetzungen
 
@@ -95,6 +103,7 @@ aktualisiert: 2026-12-11
 
 ## Regeln und Kriterien
 
+- Fällt die Performance so stark, dass jeder Parametersatz außer dem optimalen inakzeptabel ist, leidet das Modell sehr wahrscheinlich unter Data-Snooping-Bias.
 
 ## Risiken und Grenzen
 
@@ -116,6 +125,11 @@ aktualisiert: 2026-12-11
 - Bei Second Philadelphia ergibt die Basisschätzung mit einem Umsatz je Aktie von 10 Dollar einen Kurs von 22,04 Dollar. Bei 11 Dollar Umsatz je Aktie wird der Kurs 23,38 Dollar, bei 9 Dollar wird er 20,70 Dollar.
 - Eine Abweichung des Umsatzes je Aktie um 10 Prozent kann den prognostizierten Kurs um 6 Prozent verändern, angesetzt als 1,34 geteilt durch 22,04.
 - Liegt der Prime Rate bei 0,05 statt 0,06, steigt der Kurs um 0,26 Dollar. Liegt er bei 0,07, sinkt der Kurs um 0,26 Dollar. Diese Variable erscheint wenig sensitiv.
+- Beim GLD-GDX-Spread hebt die Änderung von Einstieg 2 und Ausstieg 1 auf Einstieg 1 und Ausstieg 0,5 die Sharpe Ratio von etwa 2,3 auf etwa 2,9 im Training und von etwa 1,5 auf etwa 2,1 im Test.
+- Oft senkt die Optimierung auf dem Training das Testset. Dann zählt ein auf beiden Mengen gutes, nicht das auf dem Training beste Ergebnis.
+- Dieselbe Ein-Tages-Umkehr, nur mit Update zur Eröffnung statt zum Schluss, hebt die Sharpe Ratio 2006 auf dem S&P 500 von etwa 0,25 auf 4,43 vor Kosten und von etwa −3,19 auf 0,78 nach 5 Basispunkten je Trade.
+- Coca-Cola zum 18-Fachen war Ende 1993 nur ein Schnäppchen, wenn die Gewinne über längere Zeit jährlich über 15 Prozent wuchsen; diese Annahme traf nicht ein, die Gewinne waren 1996 bis 2002 flach.
+- Ryanair zum 16-Fachen der laufenden Gewinnschätzungen erschien durch Kostenvorteile und Wachstum gerechtfertigt; eine weitere Verdopplung des Ölpreises verdüsterte den Gewinnausblick, die Aktien fielen um 30 Prozent, und Greenberg hält den langfristigen Wert gleichwohl für ungeschmälert.
 
 ## Unterschiedliche Quellenpositionen
 

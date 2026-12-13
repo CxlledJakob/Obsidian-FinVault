@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Principal Component Analysis
@@ -69,6 +69,12 @@ aktualisiert: 2026-12-11
 - Die Hauptmotivation ist Dimensionsreduktion. Eine Teilmenge der Hauptkomponenten soll den Großteil der Variabilität sowohl der bedingten als auch der unbedingten Kovarianz erklären. Die ersten k Ladungsvektoren, gesammelt in Γ1, definieren Faktoren Ft = Γ1' Xt der Dimension k kleiner als d.
 - Diese Faktoren folgen selbst einem rein diagonalen Modell der Dimension k. Das PC-GARCH wird dann als Faktormodell Xt = Γ1 Ft + εt gelesen, wobei der Fehler praktisch meist ignoriert wird und Σt durch Γ1 Δ̃²_t Γ1' angenähert wird. Zu schätzen sind nur die GARCH-Modelle der ersten k Stichproben-Hauptkomponenten.
 - Zuerst beschrieben wurde das Modell von Ding (1994). Alexander (2001) untersuchte es unter dem Namen orthogonales GARCH als Dimensionsreduktion für die bedingten Kovarianzen einer größeren Zahl von Assetrenditen.
+- Die Hauptkomponentenanalyse ist ein Faktormodell, das nur historische Renditen braucht. Historische ökonomische oder fundamentale Faktor-Exposures für ein großes Portfolio zu kaufen ist für einen unabhängigen Händler gewöhnlich teuer und wenig praktikabel.
+- Werden Faktor-Exposures und Faktorrenditen per PCA gebildet, müssen die Exposures über den Schätzzeitraum konstant sein. Das schließt Mean-Reversion- und Momentum-Faktoren aus, weil deren Exposures von der Vorperiodenrendite abhängen.
+- Zusätzlich werden die Faktorrenditen als unkorreliert angenommen. Mit den Eigenvektoren der Kovarianzmatrix der Renditen als Spalten von X ist die Kovarianz der Faktorrenditen diagonal, und die Eigenwerte sind die Varianzen der Faktorrenditen.
+- Sinnlos ist die Faktorenanalyse, wenn es so viele Faktoren wie Aktien gibt. Gewöhnlich nimmt man die Eigenvektoren zu den größten Eigenwerten. Die Anzahl ist ein Parameter, mit dem das Handelsmodell optimiert wird.
+- Die Beispielstrategie unterstellt Momentum der Faktorrenditen: sie bleiben von der laufenden Periode zur nächsten konstant. Gekauft werden die höchsten erwarteten Renditen, leerverkauft die niedrigsten.
+- Die annualisierte Durchschnittsrendite dieser Strategie ist minus 1,8099, ein sehr schlechtes Ergebnis. Die Momentum-Annahme kann ziemlich ungenau sein, oder die spezifischen Renditen sind zu groß.
 
 ## Funktionsweise
 
@@ -150,6 +156,10 @@ aktualisiert: 2026-12-11
 - Der erste Ladungsvektor gewichtet alle zehn Titel positiv und beschreibt eine Art Indexportfolio; die Gewichte summieren sich nicht zu eins, lassen sich aber zu einem die Hauptkomponente nachbildenden Portfolio skalieren.
 - Der zweite Ladungsvektor gewichtet die Konsumtitel positiv und die Technologietitel negativ und entspricht als Portfolio einem Leerverkauf von Technologie gegen Käufe der Konsumtitel.
 - Diese zwei PCA-Faktoren erklären mehr Variation als der beobachtete Indexfaktor von Beispiel 3.36; Intel hat mit r² = 0,75 den höchsten Wert. Die Residuen bleiben unvollkommen und enthalten zusätzlich größere negative Korrelationen.
+- Das Beispiel nutzt S&P-600-Small-Caps aus der Datei IJR vom 14. Januar 2008, ein Schätzfenster von 252 Tagen, 5 Faktoren und je 50 Titel auf der Long- und der Short-Seite der erwarteten Rendite des nächsten Tages.
+- Titel mit einer nicht endlichen Rendite im Fenster fallen heraus. Vor der Kovarianz wird der Mittelwert abgezogen. smartcov ignoriert NaN und teilt durch N, nicht durch N minus 1.
+- Die Faktorrenditen b stammen aus der Regression der letzten Spalte der mittelwertbereinigten Renditematrix auf X. Die erwartete Rendite ist der Mittelwert plus X mal b.
+- Die Tagesrendite der Strategie multipliziert die um einen Tag verzögerten Positionen mit den Tagesrenditen. Die annualisierte Rendite ist der Mittelwert dieser Tagesrenditen mal 252.
 
 ## Unterschiedliche Quellenpositionen
 

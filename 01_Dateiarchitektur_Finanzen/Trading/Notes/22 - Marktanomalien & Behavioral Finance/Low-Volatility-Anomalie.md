@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Low-Volatility-Anomalie
@@ -39,6 +39,10 @@ aktualisiert: 2026-11-29
 - Derzeit liegen 62 Prozent in drei Sektoren und 76 Prozent in vier, und zeitweise lagen über zwei Drittel in nur zwei Sektoren.
 - Low-Volatility-Portfolios wurden beliebt, weil ihre vergangene Performance gegenüber den breiten Indizes einigermaßen günstig war, vor allem wegen niedrigerer Volatilität in Abwärtsmärkten.
 - Absolutes Momentum kann mehr Abwärtsschutz bieten als Low-Volatility-Portfolios und mehr Aufwärtspotenzial bewahren, ohne deren Tracking Error, Sektorkonzentration und hohen Umschlag.
+- Empirische Studien finden, dass ein Portfolio aus Niedrig-Beta-Aktien im Allgemeinen geringeres Risiko und damit eine höhere Sharpe Ratio hat.
+- Der Markt unterbewertet Hoch-Beta-Aktien nach dem Text chronisch. Deshalb ist das Niedrig-Beta-Portfolio vorzuziehen und so zu hebeln, dass die maximale zusammengesetzte Wachstumsrate erreicht wird.
+- Ein hoch gehebeltes Portfolio aus Niedrig-Beta-Aktien sollte langfristig höheres zusammengesetztes Wachstum erzeugen als ein ungehebeltes Portfolio aus Hoch-Beta-Aktien.
+- Bei gleicher Durchschnittsrendite nach Angleichung des Betas über den Hebel entscheidet das kleinere Risiko, weil das Kelly-Wachstum am Quadrat der Sharpe Ratio hängt und nicht an der Durchschnittsrendite.
 
 ## Funktionsweise
 
@@ -54,9 +58,12 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- All das setzt gaußsche Renditen voraus. Da die tatsächlichen Verteilungen dicke Ränder haben, soll man sehr vorsichtig sein, auf normalerweise niedrig-beta Aktien zu viel Hebel zu setzen.
 
 ## Beispiele
 
+- Edward Qian von PanAgora schreibt in dem nicht öffentlich verteilten Papier Risk Parity Portfolios, dass 60 zu 40 auf Aktien und Anleihen nicht optimal ist, weil es riskante Assets, die Aktien, übergewichtet.
+- Um eine höhere Sharpe Ratio bei demselben Risiko wie 60 zu 40 zu erreichen, empfiehlt er 23 zu 77 und einen Hebel von 1,8 auf das gesamte Portfolio.
 
 ## Unterschiedliche Quellenpositionen
 

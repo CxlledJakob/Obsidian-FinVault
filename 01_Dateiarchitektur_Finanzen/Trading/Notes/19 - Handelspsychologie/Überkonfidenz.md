@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Überkonfidenz
@@ -299,6 +299,44 @@ aktualisiert: 2026-12-01
 - Anleger sind in der Beurteilung der Zukunft oft übermäßig optimistisch. Abschreibungen werden enthusiastisch begrüßt, und die danach höhere Eigenkapitalrendite wird fortgeschrieben, als sei die Vergangenheit fehlerfrei und als werde kein profitables Geschäft je sauer.
 - Viele nutzen 10 Prozent als Diskontsatz unabhängig von der Anlage, weil die Zahl rund und leicht zu merken ist.
 - Sich auf das Urteil eines Unternehmerskäufers zu verlassen kann Anleger selbstzufrieden machen, sodass sie die eigene unabhängige Bewertung unterlassen. Klarman bewertet danach, was er selbst zahlen würde.
+- Die feste Überzeugung, sofortiger Reichtum stehe bevor, ist eine gefährliche Emotion für unabhängiges quantitatives Trading, ebenso die Lust an Nervenkitzel und Gefahr.
+- Sofortiger Reichtum ist nicht das Ziel des quantitativen Tradings.
+- Quantitativer Handel soll die Emotion aus der Order nehmen. Psychologisch unvorbereitete Händler übersteuern das automatische System trotzdem, besonders bei einer Position oder einem Tag mit abnormalem Gewinn oder Verlust.
+- In einem langen schweren Drawdown verdoppeln übertrieben selbstsichere Händler die Einsätze auf das verlierende Modell, um die Verluste bei einer Erholung zurückzuholen. Folgt die Allokation Kelly, ist das irrational. Die Allokation des verlierenden Modells wird allmählich gesenkt.
+- Das größte Risiko eines sehr großen Verlusts durch Überkonfidenz und Überhebelung trägt ein bisher hervorragend laufendes Modell. Ein Modell, das nie gut funktioniert hat, wird typischerweise nicht überhebelt.
+- In der Gewinnphase hebt Gier den Hebel schnell über die Kelly-Vorgabe und über die Vorsicht wegen Fat Tails.
+- Die Vorbereitung beginnt mit kleinem Portfolio. Mit der Fähigkeit, die täglichen P&L-Schwankungen auszuhalten und die Modelle nicht von Hand zu übersteuern, rückt die tatsächliche Performance an die theoretisch erwartete heran.
+- Die Haltung des Risikomanagements ist, weder der Verzweiflung noch der Gier nachzugeben.
+- Es ist leicht, Genie mit einem Bullenmarkt zu verwechseln.
+- Fed-Eingriffe können Value-Investoren in ein falsches Gefühl der Sicherheit locken.
+- Die bis zum Extrem getriebene Wachstumssicht hält keine Aktie für zu teuer und eine gute Aktie bei 200 für ebenso sicher wie bei 25.
+- Dass Aktien langfristig überlegen seien, ist als offenbarte Wahrheit in den Kanon eingegangen; in den 1930er Jahren sah das alles andere als offensichtlich aus, und Graham widersprach der unkritisch bullischen Anwendung von Smith.
+- Die bequeme Überzeugung von 1925, man bewege sich stetig zu mehr Stabilität und Wohlstand, war nach den folgenden Umbrüchen nicht mehr zu halten, und aus der seither größeren Instabilität auf noch mehr künftige Instabilität zu schließen wäre ebenso tollkühn.
+- Selbst der erfahrene Anleger legt die Warnung nach Lowenstein in den entlegenen Teil des Gedächtnisses und hält den Unfall für unwahrscheinlich, weil er auf das Geldverdienen schaut und nicht auf das Abwenden der möglichen Wracks.
+- Die Fehlvorstellung, ernstes Geld verlange ernstes Risiko, lässt Graham und Dodd unbeachtet.
+- Zwischen 1924 und 1929 entstand ein bequemes Vertrauen, das Wachstum solider Aktien sei unbegrenzt und jeder Timingfehler heile sich von selbst.
+- Die Begeisterung hat keine quantitativen Bremsen, und der Markt hat seinen Optimismus ausnahmslos zu weit getrieben.
+- Menschen schwanken weiter zwischen manischen Hochs und depressiven Tiefs, hungern nach sofortigem Gewinn und scheuen ernsthaftes Studium und unabhängiges Denken.
+- Anleger kauften 1929 Anleihen von Versorgersystemen auf die Theorie, die Gewinne würden mit Sicherheit weiter steigen, sodass die kleine Sicherheitsspanne kein Nachteil sei. Diese klare Vorhersage erwies sich als falsch, und es folgten schwere Verluste.
+- Weil die Fortschreibung des Trends Zahlen benutzt, halten die Leute sie irrtümlich für mathematisch solide. Es lässt sich keine Grenze festlegen, wie weit der Trend vorausprojiziert werden darf, und der Vorgang ist psychologisch und willkürlich.
+- Qualitative Faktoren werden, wenn sie erkannt werden, meist überbetont. Urteile, die vor allem auf dem Ausblick ruhen, unterliegen keinen mathematischen Kontrollen und werden fast unvermeidlich ins Extrem getrieben.
+- Der Managementfaktor wird doppelt gezählt, die bereits erzielten Gewinne plus ein eigener Aufschlag für gutes Management, und das erzeugt häufig Überbewertung.
+- Das Versäumnis, Anlage und Spekulation richtig zu unterscheiden, war in hohem Maß für die Marktexzesse von 1928 bis 1929 und die folgenden Kalamitäten verantwortlich, und ebenso für viel fortlaufende Verwirrung in den Vorstellungen angehender Anleger.
+- Es wird gewöhnlich angenommen, Anlage in diesem besonderen Sinn sei für jedermann und zu allen Zeiten gut. Spekulation kann gut oder schlecht sein, je nach den Bedingungen und der Person.
+- Der Analyst ist vor Überkonfidenz in den praktischen Nutzen seiner Befunde zu warnen. Die Wahrheit zu kennen ist immer gut, nach ihr zu handeln ist nicht immer klug, besonders an der Wall Street.
+- Was er aufdeckt, ist nicht die ganze und nicht die unveränderliche Wahrheit, sondern nur eine nahezu richtigere Fassung der Vergangenheit.
+- Auch die erschöpfendste Analyse kann den Anlageerfolg verfehlen. Einen sicheren Weg, Aktien auszuwählen, gibt es nicht, und die Wertpapieranalyse ist weder leicht noch eine Gewinngarantie.
+- Die Information kann ihre Relevanz verloren haben, bis der Analyst sie hat, und jedenfalls bis der Markt bereit ist, darauf zu reagieren.
+- Die große Illusion ist die unbegründete Sicherheit, jeder könne mit sehr wenig Aufwand an der Börse reich werden, weil viele andere reich geworden sind. Alle, die Abrams kennt und die dort Vermögen aufgebaut haben, haben sehr hart gearbeitet. Graham und Dodd verlangten harte und systematische Arbeit.
+- Wer die Mathematik der Instrumente nicht versteht, überschätzt, was er von der Gegenseite eines Geschäfts weiß, und kann selbst der Patsy sein. Abrams nahm sich danach vor, neue Lagen mit mehr Respekt vor der Gegenseite und mit mehr Demut über die Grenzen des eigenen Wissens zu betreten.
+- Viele Anleger formulieren weiter eine eigene Marktmeinung und hören Marktstrategen, obwohl in der Marktanalyse keine Sicherheitsmarge existiert: Man hat recht oder unrecht, und bei Unrecht verliert man Geld.
+- Professoren der University of Chicago sagten angehenden Analysten, der Markt sei zu effizient, die Mühe lohne nicht, man solle etwas anderes tun. Abrams hält den Markt für ineffizient genug, um oft genug große Gelegenheiten zu finden.
+- Anleger romantisieren Grahams Ära als leicht, mit Aktien zum Siebenfachen der Gewinne und unter dem Working Capital. Dieses Bild übersieht, dass auch später Lagen mit sehr günstigem Chance-Risiko-Verhältnis vorkamen.
+- Händler, die den Vorteil des Chartlesens gegenüber Markttipps bemerken, sind sicher, weitere Verfeinerung der Technik werde die Verlässlichkeit so steigern, dass dauerhafte Gewinne gesichert sind. In diesem Schluss steckt ein doppelter Fehlschluss.
+- Die gängige Ansicht hält Aktienhandel für wie jedes andere Geschäft: mit Intelligenz und Fleiß oder mit guter professioneller Führung seien Gewinne zu erzielen. Graham ist skeptisch. Unabhängig von Vorbereitung und Methode ist Erfolg im Handel entweder zufällig und unbeständig oder einem höchst ungewöhnlichen Talent geschuldet, und die große Mehrheit der Aktienhändler ist unausweichlich zum Scheitern verurteilt.
+- Für die Wall Street als Institution ist es ein Glück, dass eine kleine Minderheit erfolgreich handeln kann und dass viele andere glauben, sie könnten es. Graham erwartet nicht, dass der Schluss vom Scheitern der großen Mehrheit das Publikum erreicht.
+- Trotz aller Erfahrung redet sich der Spekulant ein, Gewinne ließen sich erzielen und behalten, und greift gierig und unkritisch nach jedem plausiblen Mittel. Der Reiz des Chartlesens gleicht dem eines Geheimmittels für einen unheilbaren Kranken.
+- Bescheidenheit verträgt sich mit Selbstvertrauen. Wer nicht qualifiziert ist, andere beruflich zu beraten, soll sich nicht ohne Hilfe selbst verordnen. Der nichtberufliche Anleger soll seine Ideen der Kritik eines Berufsanalysten vorlegen, etwa dem Statistiker einer Firma an der New York Stock Exchange.
 
 ## Funktionsweise
 
@@ -325,6 +363,11 @@ aktualisiert: 2026-12-01
 - Der Bruch, vielleicht aus einem erst im Nachhinein erkennbaren fundamentalen Grund, trifft oft nach einer ungebrochenen Erfolgsserie beim maximalen Leverage, und der seltene Verlust kann katastrophal sein.
 - Die erste Stichprobe, 13 graue und 7 weiße Perlen von 20, schließt mit Sicherheit aus, dass der Grauanteil der ganzen Schachtel 0 oder 1,0 ist, und lässt jeden genaueren Wert unsicher.
 - Der Markt hört nicht auf, gegen die Position zu laufen. Das Ende ist ein großer Verlust oder das Schließen durch den Broker, wenn das Kapital für die Margin aufgebraucht ist.
+- Realistisch sind stetig steigende Gewinne, höchstwahrscheinlich aber nicht 200 Prozent im Jahr.
+- Überhebeln auf der Jagd nach Reichtum über Nacht ist gefährlich.
+- Graham warnte 1940 vor luftiger Zuversicht bei einem Rekordhoch der Anleihen, zwei katastrophalen Einbrüchen in 20 Jahren und einem laufenden Krieg.
+- Börsenfernsehen erweckt den Eindruck, Investieren sei leicht und aufwärts die einzige vernünftige Marktrichtung.
+- Es nährt die Ansicht, man müsse zu allem am Finanzmarkt eine Meinung haben.
 
 ## Beispiele
 
@@ -348,6 +391,12 @@ aktualisiert: 2026-12-01
 - Das Reset wurde als fast eiserne Garantie akzeptiert, obwohl der gesamte Reset-Markt viel kleiner war als die RJR-Emission allein und die bisherigen Versuche erbärmlich verlaufen waren. Käufer von Zeros glaubten, eine attraktive Rendite bis zur Fälligkeit festzuschreiben.
 - Die Ratingagenturen legten Studien vor, die das Investment-Grade-Rating der CBO-Senior-Tranche als gerechtfertigt zeigen sollten, und vernachlässigten Rezession und Kreditklemme.
 - Solange die Einlagen bis 100.000 Dollar je Konto über die FSLIC versichert waren, mussten die meisten Einleger nicht auf die Bonität des Thrifts oder seiner Assets schauen. Der Markt konnte dem Anlageverhalten keine Disziplin auferlegen und tat es nicht.
+- Graham-Newman ging in den Bruch von 1929 mit der tief sitzenden Überzeugung, die gehaltenen Aktien seien billig genug, jeden denkbaren Schlag auszuhalten; Graham war an der Spitze besorgt und handelte trotzdem nicht nach seiner bärischen Ahnung.
+- Vor dem Crash sprach man unbekümmert von dauerhaften Anlagen; Lovett warnte im April 1937, finanzielle Sicherheit in Aktien und Anleihen gebe es nicht, weil Kapital verbraucht werde.
+- Dieselben Leute setzten General Electric bei optimistischer Stimmung auf 64 7/8 und bei pessimistischer auf 27 1/4.
+- Wer die Begeisterung für American Home Products 1927 erinnert, kann der Unterscheidung zu Abbott Laboratories 1939 kaum zu sicher sein.
+- Japanische Finanzinstitute schrieben in den späten 1980er Jahren mehrjährige Puts auf den Nikkei und nahmen die gesamte Prämie sofort als Ertrag, weil sie so überzeugt waren, ihr Markt falle nie. Manche Beobachter sahen darin eine neue Ära wirtschaftlicher Weltherrschaft Japans und nicht eine Blase.
+- Subprime-Anleihen galten bei Käufern und Ratingagenturen als sicher, weil die Annahmen über die Entwicklung der Hypotheken geteilt wurden. Die Sicherheiten waren viel riskanter und stärker nach unten ausgesetzt, als diese Käufer ursprünglich annahmen.
 
 ## Unterschiedliche Quellenpositionen
 

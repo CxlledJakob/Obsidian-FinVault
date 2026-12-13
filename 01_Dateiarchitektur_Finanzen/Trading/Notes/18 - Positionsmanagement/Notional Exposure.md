@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Notional Exposure
@@ -79,6 +79,7 @@ aktualisiert: 2026-12-11
 - Er unterscheidet nicht zwischen Long- und Short-Positionen und kennt kein Netting: eine durch ein gegenläufiges Devisentermingeschäft abgesicherte Fremdwährungsposition zählt als das Doppelte des Risikos der ungesicherten Position.
 - Er bildet keinen Diversifikationsnutzen ab; Kredite an m mehr oder weniger unabhängig ausfallende Gesellschaften erscheinen genauso riskant, als wäre der gesamte Betrag an eine Gesellschaft verliehen.
 - Bei Derivateportfolios versagt er, weil der Nominalbetrag des Underlyings und der ökonomische Wert der Derivateposition weit auseinanderliegen können.
+- Manche Futures-Kontrakte sind trotz hohen Hebels so groß im Nominalwert, dass ein kleines Konto sie nicht handeln kann.
 
 ## Beispiele
 
@@ -87,6 +88,10 @@ aktualisiert: 2026-12-11
 - Ein Volatilitäts-Cap von 40, Varianz 1.600, begrenzt Gewinn und Risiko in diesem Beispiel auf 250 mal (1.600 minus 400) gleich 300.000 Dollar.
 - Ein Devisentermingeschäft ist die Vereinbarung, einen vorab festgelegten Betrag ausländischer Währung zu einem künftigen Zeitpunkt zu einem vorab festgelegten Kurs zu kaufen oder zu verkaufen.
 - Der Nennwert einer ausfallfreien Nullkuponanleihe wird auf eins normiert.
+- Der Platin-Future an der NYMEX hat eine Margin von nur 8.100 Dollar und einen Nominalwert von derzeit etwa 100.000 Dollar.
+- Eine nicht seltene Tagesbewegung von 6 Prozent in diesem Kontrakt bedeutet einen P&L-Ausschlag von 6.000 Dollar.
+- Der E-mini S&P 500, ES, an der CME, die bald mit der NYMEX fusionieren sollte, hat einen Nominalwert von etwa 67.500 Dollar.
+- Eine Tagesbewegung von 6 Prozent oder mehr im ES kam in den letzten 15 Jahren nur zweimal vor; die Margin beträgt 4.500 Dollar, 55 Prozent der Platin-Margin.
 
 ## Unterschiedliche Quellenpositionen
 

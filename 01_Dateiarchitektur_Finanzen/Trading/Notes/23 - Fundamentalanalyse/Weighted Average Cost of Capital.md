@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Weighted Average Cost of Capital
@@ -182,6 +182,14 @@ aktualisiert: 2026-12-11
 - Vorausgesetzt wird, dass die geprüften Assets oder Übernahmen dasselbe Gesamtrisiko haben wie die Firma selbst.
 - Eigenkapitalkosten sind steuerlich nicht abzugsfähig. Die niedrigen Zinsen der letzten Jahre können die Sätze etwas gedrückt haben.
 - Bleiben die Kostensätze bei mehr Schulden gleich, sinkt der WACC. In der Regel steigen aber beide Sätze, bis der Vorteil billigeren Fremdkapitals aufgezehrt ist.
+- Gewinne auf Vermögenswerte deutlich über den Kapitalkosten der Firma sind nur unter besonderen Umständen nachhaltig.
+- Gewinnschätzungen sind genauer, wenn passende Vermögenswerte sie stützen. Ohne diese Stützung sind sie voraussichtlich kurzlebig und weniger wert als Gewinne, die durch die nötige Rendite auf das vorhandene Vermögen geschützt sind.
+- Feste und schwankende Einkommensquellen werden zu verschiedenen Sätzen kapitalisiert. Bei Northern Pipe Line lag der Satz für Zins und Mieten bei 5 Prozent, für den Pipeline-Gewinn bei 15 Prozent. Der Markt kapitalisierte das Zinseinkommen von Lackawanna mit etwa 10 Prozent.
+- Der Zins auf die Liberty Bonds von Northern Pipe Line betrug etwa 4 Prozent. Eine Zehnfache-Bewertung dieses Zinsstroms unterstellt den Wert der Anlagen, die ihn erzeugen.
+- Liegt die projizierte Rendite auf die Aktiva deutlich über den Kapitalkosten, treten Wettbewerber ein, und Gewinne wie Firmenwert fallen.
+- Ertragskraft ohne Stützung durch Wiederbeschaffungswerte ist ohne besondere Umstände stets durch diesen Wettbewerb gefährdet. Gewinne deutlich über den Kapitalkosten halten sich nur unter besonderen Umständen.
+- Der Wiederbeschaffungswert ist die niedrigsten Kosten, zu denen die am besten gestellten Wettbewerber die Nettoaktiva der Firma nachbilden können. An ihm wird gemessen, ob die implizierte Rendite über den Kapitalkosten liegt.
+- Anleger, die ihre Gewinnprojektionen so stützen, sollen auf lange Sicht weniger gründliche Anleger übertreffen. Sicherheit des Kapitals und eine zufriedenstellende Rendite verlangen diese Prüfung.
 
 ## Funktionsweise
 
@@ -372,6 +380,7 @@ aktualisiert: 2026-12-11
 - Gesamtkapital von AFS: 0,7 Milliarden Dollar Schulden plus 8,42 Milliarden Eigenkapital = 9,12 Milliarden. Die Gewichte sind 0,7/9,12 = 0,08 und 8,42/9,12 = 0,92.
 - Der WACC ist (0,08) mal 3,4 Prozent plus (0,92) mal 9,5 Prozent = 0,3 Prozent plus 8,7 Prozent = 9,0 Prozent.
 - Bei 50 Prozent Schulden und 50 Prozent Eigenkapital und unveränderten Kostensätzen wäre der WACC (0,5) mal 3,4 Prozent plus (0,5) mal 9,5 Prozent = 6,45 Prozent.
+- Zusätzliche Aluminiumkapazität kostete etwa 1.000 Dollar je Tonne und Jahr, und vorhandene Kapazität deckte die absehbare Nachfrage. Die Marktbewertung setzte die vorhandene Kapazität deutlich höher an. Der Bauwettlauf senkte danach Gewinne und Kurse.
 
 ## Unterschiedliche Quellenpositionen
 

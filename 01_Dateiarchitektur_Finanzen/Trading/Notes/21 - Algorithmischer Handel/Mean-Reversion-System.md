@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Mean-Reversion-System
@@ -56,6 +56,13 @@ aktualisiert: 2026-11-29
 - Die Gewinnobergrenze ist der Mean, zu dem die Preise zurückkehren; der Verlust einer einzelnen Position ist nicht ebenso gedeckelt und kann einen enormen Drawdown erzeugen.
 - Über Jahre gemessene Renditen sind negativ korreliert, die Märkte kehren sich also über sehr lange Perioden um.
 - Verliererportfolios aus den 35 stärksten Jahresverlierern schlagen Gewinnerportfolios aus den 35 stärksten Jahresgewinnern in den 60 Monaten nach der Bildung, im Einklang mit Überreaktion und Korrektur; gebildet wurde jedes Jahr von 1933 bis 1978.
+- Khandani und Lo 2007 beschreiben ein sehr einfaches kurzfristiges Mean-Reversal-Modell, das über viele Jahre vor Transaktionskosten profitabel ist. Nach Kosten muss die Mean Reversion stark und stetig genug sein. Diese Umstände sucht der Händler.
+- Fehlerhafte Quotes in historischen Datenbanken heben die Backtest-Performance: das System kauft ein fiktives Quote weit unter dem gleitenden Durchschnitt und verkauft das nächste korrekte Quote. Vor dem Vertrauen in den Test sind solche Quotes zu entfernen.
+- Survivorship Bias lässt das System im Test die Verlierer aus: es würde die später übernommenen Hochläufer shorten und die später konkursreifen Titel kaufen, verliert in beiden Fällen, und diese Titel fehlen in der verzerrten Datenbank. Tabelle 3.1 weist die betroffenen Datenbanken aus.
+- Wettbewerb löscht die Arbitragegelegenheiten allmählich. Gehen die Renditen gegen null, sind immer mehr Signale fundamentale Bewertungsänderungen und revertieren nicht.
+- Das klassische Paarsystem kauft bei niedrigem Spread und verkauft oder leerverkauft bei hohem Spread. Typisch ist dieselbe Branche, aber dieselbe Branche genügt nicht.
+- Ist das Portfolio stationär und bleibt es das, ist das System garantiert profitabel. Eine nichtstationäre Reihe kann trotzdem kurzfristige Umkehrungen handeln.
+- Der CAD/AUD-Cross ist recht stationär, beide sind Rohstoffwährungen, und eignet sich damit als Mean-Reversion-System. Kalenderspreads auf denselben Future und Anleihen desselben Emittenten mit verschiedener Laufzeit ebenso.
 
 ## Funktionsweise
 
@@ -81,6 +88,17 @@ aktualisiert: 2026-11-29
 - Das Trainingsset für diese Regression sind die ersten 500 Tage nach August 2008, und die Standardabweichung der Residuen beträgt 2.047 Dollar.
 - Das Pairs-System handelt die Oszillation des stationären Spreads wt um seinen Mittelwert μw: Einstieg bei einer hinreichend großen Abweichung, Auflösung, wenn das Gleichgewicht wiederhergestellt ist.
 - Die Parameter γ, μw, α1 und α2 der Fehlerkorrektur lassen sich per Maximum Likelihood oder kleinste Quadrate schätzen. Die Rendite des Portfolios aus einer Aktie long und γ Aktien short ist der Zuwachs des Spreads und unabhängig von μw.
+- Eine einfache Mean-Reversion auf dem ES geht short, wenn der Preis plus zwei gleitende Standardabweichungen seines gleitenden Durchschnitts überschreitet, und kauft, wenn er minus zwei unterschreitet.
+- Geschlossen wird, wenn der Preis wieder innerhalb einer gleitenden Standardabweichung um den gleitenden Durchschnitt liegt.
+- Das System von Amir Khandani und Andrew Lo kauft die Aktien mit der schlechtesten Rendite des Vortags und shortet die mit der besten. Das Papier liegt unter web.mit.edu/alo/www/Papers/august07.pdf.
+- Das Gewicht einer Aktie ist der negative Abstand ihrer Tagesrendite von der gleich gewichteten Marktindexrendite, geteilt durch die Zahl der Titel mit endlichem Schluss dieses Tages. Titel ohne gültigen Preis oder ohne gültige Tagesrendite erhalten Gewicht 0. Die tägliche P&L ist die Summe aus dem Gewicht des Vortags mal der Tagesrendite.
+- Ohne Transaktionskosten schneidet die Strategie seit 1995 stark ab. Die Autoren nennen für 2006 eine Sharpe Ratio von 4,47.
+- Die optimale Haltedauer einer Mean-Reversion-Position kann die Halbwertszeit des Ornstein-Uhlenbeck-Prozesses sein, ln(2)/θ, geschätzt aus der Regression der täglichen Spreadänderung auf den Spread.
+- Die Schätzung nutzt die gesamte Spreadreihe, nicht nur die Tage, an denen ein Trade ausgelöst wurde, und ist damit robuster als die Haltedauer direkt aus dem Handelsmodell.
+- Für den Spread aus GLD und GDX liefert das Programm eine Halbwertszeit von 10,0037 Tagen. Ungefähr so lange soll man diesen Spread halten, bis er profitabel wird.
+- Der Zielpreis ist µ, der historische Mittelwert. Ausgestiegen wird, wenn entweder der Zielpreis oder die Halbwertszeit erreicht ist.
+- Ein Reversal-Einstieg empfiehlt nie einen Stop. Sinnvoller ist der Ausstieg über Haltedauer oder Gewinnobergrenze. Eine Gewinnobergrenze kann gesetzt werden, wenn die Umkehr die gegenüberliegende Einstiegsschwelle trifft.
+- Die einzige genannte Ausnahme für einen Stop ist ein plötzlicher Wechsel in ein Momentum-Regime wegen jüngster Nachrichten.
 
 ## Voraussetzungen
 
@@ -191,6 +209,8 @@ aktualisiert: 2026-11-29
 - Datenfehler blähen die Backtests von Mean-Reversion-Strategien auf, die von Momentum-Strategien dagegen nicht.
 - Ob die Abweichung groß genug für einen Gewinn ist, hängt von Handelskosten, Grenzzinssätzen und den Bid-Ask-Spreads der beiden Aktien ab. Die Schwelle η hängt voraussichtlich von Gebühren und Bid-Ask-Spreads ab.
 - Eine realistischere Prüfung würde den Handel außerhalb der Schätzstichprobe ausführen. Das Beispiel zeigt innerhalb der Stichprobe nur, dass Pairs Trading durchführbar ist.
+- Weil auf teure Daten ohne Survivorship Bias verzichtet wurde, sind die Performanceschätzungen Obergrenzen der tatsächlichen Performance.
+- Die Zusammensetzung des S&P 500 wechselt ständig. Die hier verwendete Mitgliederliste ist die vom 21. November 2007. Eine heute geladene Liste weicht davon ab.
 
 ## Beispiele
 
@@ -207,6 +227,15 @@ aktualisiert: 2026-11-29
 - AUD.USD gegen CAD.USD: APR 11 Prozent und Sharpe Ratio 1,6 vom 18. Dezember 2009 bis 26. April 2012, ohne die ersten 250 Trainingstage.
 - AUD.CAD mit Rollover: APR 6,2 Prozent und Sharpe Ratio 0,54, deutlich schwächer als die Fassung mit Hedge Ratio ungleich eins; ohne Rollover wären es 6,7 Prozent und 0,58.
 - CL-12-Monats-Spread: ungehebelte APR 8,3 Prozent und Sharpe Ratio 1,3 vom 2. Januar 2008 bis 13. August 2012.
+- Bei Ein- und Ausstieg alle fünf Minuten liegt die Sharpe Ratio ohne Transaktionskosten bei etwa 3.
+- Nach Abzug von 1 Basispunkt Transaktionskosten fällt die Sharpe Ratio auf minus 3.
+- Auf dem S&P 500, dem liquidesten üblichen Startuniversum, beträgt die Sharpe Ratio 2006 nur etwa 0,25. Die Lücke zu 4,47 kommt daher, dass der Großteil der Rendite aus Small- und Microcaps stammt.
+- Bei 5 Basispunkten Kosten je Trade, definiert als Kauf oder Leerverkauf und nicht als Roundtrip, und nur wenn sich die Gewichte ändern, fällt die Sharpe Ratio auf etwa −3,19. Die Strategie ist dann sehr unprofitabel.
+- Werden die Positionen zur Markteröffnung statt zum Schluss aktualisiert, steigt die Sharpe Ratio vor Kosten auf 4,43 und nach Kosten auf 0,78.
+- Als Übung wird genannt, die Sharpe Ratio weiter zu prüfen, indem die Strategie auf dem S&P 400 Mid Cap und dem S&P 600 Small Cap getestet wird.
+- Long 1 GLD und short 1,6766 GDX sind stationär. Die CADF-t-Statistik −3,36 liegt zwischen den kritischen Werten −3,819 bei 1 Prozent und −3,343 bei 5 Prozent, Wahrscheinlichkeit der Kointegration über 95 Prozent. Ein Lag, AR(1) −0,060892.
+- KO gegen PEP bestehen denselben Test nicht. Die t-Statistik −2,14 liegt über dem 10-Prozent-Kritikwert −3,038, Wahrscheinlichkeit unter 90 Prozent. Long 1 KO und short 1,01 PEP ergeben keine stationäre Reihe.
+- Der Code setzt theta auf den Koeffizienten der Regression von dz auf die mittelwertbereinigte Vorperiode und die Halbwertszeit auf minus log(2) geteilt durch theta. Der im Code kommentierte Ansatz lautet dz = theta mal (z minus Mittel von z) mal dt plus Fehler.
 
 ## Unterschiedliche Quellenpositionen
 

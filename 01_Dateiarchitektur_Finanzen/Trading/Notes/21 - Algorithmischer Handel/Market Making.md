@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Market Making
@@ -96,6 +96,13 @@ aktualisiert: 2026-12-01
 - Ein Market Maker setzt die Preise nicht dauerhaft. Kurz zu Tagesbeginn bei wenig Information können Quotes den Preis bestimmen. Danach folgen sie der Aktivität, wie ein Thermometer die Temperatur anzeigt.
 - Ein Options-Market-Maker verdient typischerweise an höherem Optionshandelsvolumen, und höheres Volumen ist oft die Folge höherer Volatilität. Bei größerer Volatilität ist die Nachfrage nach Optionen größer. Er hat damit indirekt eine Long-Volatilitäts-Position, ohne sie absichtlich eingegangen zu sein.
 - Um diese indirekte Long-Position abzusichern, nehmen Market Maker manchmal eine Short-Volatilitäts-Position in Volatilitätskontrakten, am häufigsten im VIX. Abgesichert wird eigentlich das Handelsvolumen. Die VIX-Position darf nicht so groß sein, dass sie die Aufmerksamkeit von der eigentlichen Market-Making-Tätigkeit abzieht.
+- Statistical Arbitrageure handeln überwiegend als Market Maker und ziehen ihre Gewinne aus Reibungen und Ineffizienzen der Preisfindung. So Andrew Sterge, Columbia, Januar 2008, im Seminar Where Have All the Stat Arb Profits Gone?.
+- Die Dezimalisierung seit dem 9. April 2001 verringert diese Reibungen und trifft die Profitabilität der Statistical Arbitrage deshalb besonders.
+- Backtests von Statistical-Arbitrage-Strategien vor 2001 sind deshalb voraussichtlich weit besser als die heutige Performance.
+- Die meisten profitablen Strategien mit niedriger Kapazität handeln als Market Maker.
+- Sie stellen kurzfristig Liquidität bereit, wenn sie gebraucht wird, und nehmen schnelle Gewinne mit, sobald der Liquiditätsbedarf verschwindet.
+- Mit Milliarden zu verwalten kehrt die Rolle um: man wird selbst zur Partei, die Liquidität braucht, und muss dafür zahlen.
+- Viele einfache profitable Strategien dieses Typs wären für Hedgefonds völlig ungeeignet. Das ist die Nische unabhängiger Händler.
 
 ## Funktionsweise
 

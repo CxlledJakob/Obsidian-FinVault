@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Hidden Liquidity
@@ -18,6 +18,7 @@ aktualisiert: 2026-10-30
 
 ## Kurzdefinition
 
+- Dark-Pool-Orders werden nicht als Bid und Ask angezeigt. Sie entstehen aus institutionellen Orders abseits der Börsen oder aus dem internen Kreuzen von Kundenorders.
 
 ## Kernaussagen
 
@@ -43,6 +44,8 @@ aktualisiert: 2026-10-30
 
 ## Beispiele
 
+- Liquidnet und Posit von ITG stellen solche nicht angezeigte Liquidität bereit. Ein Broker kann sie nutzen, nur intern kreuzen oder auf alternative Handelssysteme verzichten.
+- Sigma X leitet an das interne Crossing-Netz und an externe Liquiditätsgeber. Der Ausführungskurs verbessert sich dabei gegenüber Interactive Brokers oft um mehr als ein paar Cent je Aktie.
 
 ## Unterschiedliche Quellenpositionen
 

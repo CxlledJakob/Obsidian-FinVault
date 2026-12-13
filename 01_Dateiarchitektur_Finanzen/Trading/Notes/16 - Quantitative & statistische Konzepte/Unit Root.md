@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Unit Root
@@ -90,6 +90,9 @@ aktualisiert: 2026-12-11
 - Beim AR(1) liegt die Wurzel z = 1/φ genau dann außerhalb des Einheitskreises, wenn |φ| < 1; das ist die Kausalitätsbedingung, und die eindeutige Lösung ist die MA(∞)-Reihe mit Koeffizienten φ hoch i.
 - Beim ARMA(1, 1) ist |φ| < 1 die Bedingung, dass die AR-Wurzel außerhalb des Einheitskreises liegt, sofern φ + θ ungleich 0 ist; |θ| < 1 hält die MA-Wurzel außerhalb des Einheitskreises.
 - Für d > 1 sind ARIMA-Prozesse nichtstationär; integrated meint einen nichtstationären Prozess, der durch Differenzieren stationär werden kann. Folgen die Logrenditen einem ARMA(p, q), folgt ln St einem ARIMA(p, 1, q).
+- Stationäre Zeitreihen sind integriert von der Ordnung null, I(0), nach Alexander 2001. Eine kointegrierende Linearkombination mehrerer Reihen ist ebenfalls I(0).
+- Die meisten Aktienkurse sind nicht I(0). Sie folgen einem geometrischen Random Walk weg vom Ausgabekurs.
+- Der Test auf Kointegration in diesem Kapitel ist der kointegrierende erweiterte Dickey-Fuller-Test, Funktion cadf, aus dem freien MATLAB-Paket unter www.spatial-econometrics.com.
 
 ## Funktionsweise
 
@@ -136,6 +139,8 @@ aktualisiert: 2026-12-11
 - Augmented-Dickey-Fuller-Tests verwerfen die Unit Root der wöchentlichen 3- und 6-Monats-Treasury-Bill-Zinsen nicht. Bei einem AR(3) sind die Teststatistiken −2,34 und −2,33, der p-Wert liegt etwa bei 0,16.
 - Auf den Residuen der Regression der BHP-Logpreise auf die VALE-Logpreise verwirft ein Augmented-Dickey-Fuller-Test mit AR(2) die Unit-Root-Hypothese: die Statistik ist −6,04, der p-Wert 0,01.
 - Dieselbe Residualreihe ist als stationäres AR(2) mit den Faktoren (1 − 0,935 B) und (1 − 0,130 B) darstellbar. Der Johansen-Test findet anschließend genau einen Kointegrationsvektor der beiden Logpreise.
+- Für GLD und GDX ist die CADF-t-Statistik −3,35698533 bei einem Lag und einer AR(1)-Schätzung von −0,060892. Kritische Werte: −3,819 bei 1 Prozent, −3,343 bei 5 Prozent, −3,042 bei 10 Prozent. Zwischen 1 und 5 Prozent liegt die Wahrscheinlichkeit der Kointegration über 95 Prozent.
+- Für KO und PEP ist die t-Statistik −2,14 und damit größer als der 10-Prozent-Kritikwert −3,038. Die Wahrscheinlichkeit, dass die beiden Reihen kointegriert sind, liegt unter 90 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

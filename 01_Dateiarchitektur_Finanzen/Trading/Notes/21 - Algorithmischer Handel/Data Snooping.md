@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Data Snooping
@@ -247,6 +247,31 @@ aktualisiert: 2026-11-29
 - Ein komplexeres Modell soll das CAPM nur ersetzen, wenn es künftige Prognosen deutlich genauer macht und nicht nur vergangene Renditen besser erklärt.
 - Eine Kardinalsünde beim Testen ist, eine Anlagestrategie auf denselben Daten und demselben Zeitraum zu prüfen, aus dem sie gewonnen wurde.
 - Dabei wird ein Schema aus Hunderten durch Sichtung der Daten einer bestimmten Periode herausgefiltert und dann auf derselben Periode getestet, mit dem vorhersehbaren Ergebnis, dass es außerordentlich gut abschneidet und immense Renditen erzielt.
+- Data-Snooping-Bias ist selbst bei nur einem oder zwei Parametern, etwa Ein- und Ausstiegsschwellen, sehr schwer zu vermeiden.
+- Je mehr Regeln und je mehr Parameter, desto wahrscheinlicher wird dieser Bias; einfache Modelle bestehen oft über die Zeit.
+- In der Prognose von Finanzmärkten bleibt die Anpassung an historisches Rauschen ein verbreitetes Problem.
+- Statistisch unabhängige Finanzdaten sind weit knapper als die Milliarden unabhängiger Konsumenten- und Kredittransaktionen, und Tick-für-Tick-Daten sind seriell korreliert und weit von Unabhängigkeit entfernt.
+- Data-Snooping-Bias ist in der Finanzwelt besonders ernst, weil wenig unabhängige Daten vorliegen. Er ist bei prädiktiven Modellen auf historischen Daten allgegenwärtig.
+- Hochfrequente Daten sind reichlich, taugen aber nur für hochfrequente Modelle. Aktienmarktdaten reichen bis ins frühe 20. Jahrhundert, doch für prädiktive Modelle eignen sich wirklich nur die letzten 10 Jahre. Regimewechsel können selbst wenige Jahre alte Daten für Backtests veralten lassen.
+- Je weniger unabhängige Daten vorliegen, desto weniger justierbare Parameter darf das Modell haben.
+- Läuft Paper Trading einen Monat oder länger, kann es Data-Snooping-Bias aufdecken, weil es ein echter Out-of-Sample-Test ist.
+- Mit der Zeit sinkt die Aufmerksamkeit für das Paper-System, weil echte Handelsprogramme drängen. Vernachlässigung und Bedienfehler verschlechtern die Paper-Performance, sodass der Bias gewöhnlich erst beim Handel mit wenig echtem Kapital sichtbar wird.
+- Ob Data-Snooping-Bias die schwache Live-Performance erklärt, prüft man, indem möglichst viele Regeln und Parameter gestrichen werden. Fällt der Backtest dann vollständig auseinander, ist der Bias wahrscheinlich und eine neue Strategie zu suchen. Bleibt er vernünftig, kann es Pech sein.
+- Schwache Live-Performance dem Pech zuzuschreiben, gegenüber Data-Snooping-Bias oder einem Regimewechsel, bleibt eine Überzeugung ohne Beweis.
+- Strategien aus Machine Learning oder künstlicher Intelligenz sind dem Data-Snooping-Bias ausgesetzt.
+- Die Grundhaltung von Alphacet Discovery ist, den Bias zu verhindern. Theoretisch läuft die Optimierung über alle Regeln und Parameter in einem rückwärts blickenden gleitenden Fenster und nutzt keinerlei ungesehene künftige Daten. In der gezeigten GS-Illustration wurde das so nicht umgesetzt.
+- Der Bias dringt trotzdem ein, wenn bei schwacher Performance eine ganze Modellklasse verworfen und so lange eine neue probiert wird, bis sich das Ergebnis bessert. Sobald Backtests gebaut werden, ist das unvermeidbar.
+- Im GS-Beispiel durfte die Suche nur die verschiedenen Haltedauern optimieren. Das senkt die Gefahr des Data-Snooping-Bias zusätzlich.
+- Turning-Points-Modelle folgen einem Data-Mining-Ansatz nach Chai 2007: alle denkbaren Variablen, die einen Wendepunkt oder Regimewechsel vorhersagen könnten, gehen als Input hinein.
+- Die optimale Haltedauer aus dem Backtest der Handelsstrategie abzuleiten ist mit Data-Snooping-Bias behaftet, weil die Zahl historischer Trades begrenzt sein kann.
+- Bei einer Momentum-Strategie, deren Trades durch Nachrichten oder Ereignisse ausgelöst werden, gibt es dazu keine andere Möglichkeit.
+- Bei einer Mean-Reversion-Strategie gibt es einen statistisch robusteren Weg zur optimalen Haltedauer, der nicht von der kleinen Zahl tatsächlicher Trades abhängt.
+- Ein willkürlicher Stop-Loss-Preis führt einen zusätzlichen justierbaren Parameter ein und lädt damit Data-Snooping-Bias ein.
+- Saisonale Rohstoff-Futures werden typischerweise nur einmal im Jahr gehandelt. Deshalb ist schwer zu sagen, ob die Backtest-Leistung auf Data-Snooping beruht.
+- Um den Wettbewerb zu schlagen, greifen Händler zu immer komplizierteren Modellen, und diese Komplexität lädt den Data-Snooping-Bias ein.
+- Trotz wachsender Komplexität kann die fundamentale Marktineffizienz, die ausgenutzt werden soll, dieselbe bleiben.
+- Mechanische Prognosesysteme klingen aus Vorüberlegungen nur vage plausibel und stützen ihre Überzeugungskraft darauf, dass sie in einer Reihe vergangener Jahre funktioniert haben.
+- Viele Prognosedienste setzen voraus, dass Zeitabstände oder Koinzidenzen, die mehrfach vorgekommen sind oder mühsam durch Versuch und Irrtum ermittelt wurden, künftig in ähnlicher Weise wieder eintreten. Graham nennt das eine Art Pseudowissenschaft.
 
 ## Funktionsweise
 
@@ -255,6 +280,12 @@ aktualisiert: 2026-11-29
 - Kahneman schreibt 2011 in Thinking, Fast and Slow, Formeln mit gleichem Gewicht für alle Prädiktoren seien oft überlegen, weil Zufälle der Stichprobe sie nicht treffen.
 - Die Prognose der absoluten Renditen kann ungenau sein. Die der relativen Renditen zwischen Aktien ist oft gut genug: Long die oberste Dezile, Short die unterste, und die durchschnittliche Portfoliorendite ist oft positiv.
 - Geht es nur um die Rangfolge, werden je Faktor die Ränge einer Aktie mit dem Vorzeichen der Korrelation zwischen Faktor und erwarteter Aktienrendite multipliziert und über die Faktoren summiert. Die Gleichungen 1.1 und 1.2 entfallen dann.
+- Künstliche Intelligenz lässt sich als Anpassung vergangener Punkte an eine Funktion mit sehr vielen Parametern fassen; dazu gehören neuronale Netze, Entscheidungsbäume und genetische Algorithmen.
+- Mit vielen Parametern lassen sich kleine Muster erfassen, die kein Mensch sieht; sie können Zufallsrauschen sein, das nie wiederkehrt.
+- Sicherungen gegen die Anpassung an flüchtiges Rauschen wirken im Konsumentenmarketing und bei der Kreditkartenbetrugserkennung, weil diese Muster über die Zeit recht stabil sind; in Finanzmärkten wirken sie deutlich schwächer.
+- Eine strengere und rechenintensivere Form ist die gleitende Optimierung. Die Parameter passen sich fortlaufend an die historischen Daten an, und der Data-Snooping-Bias bezüglich der Parameter entfällt.
+- Ein Modell ohne freie Parameter hat trotzdem Lookbacks oder Schwellen. Der Autor hält ein Modell ganz ohne sie für unmöglich. Parameterlos heißt, dass alle solchen Größen in einem gleitenden Lookback-Fenster dynamisch optimiert werden. Ein Gewinn-Cap ist dann kein Eingabeparameter, sondern kommt aus dem Modell.
+- Der Vorteil des parameterlosen Modells ist, dass die Gefahr sinkt, an mehrere Eingabeparameter überanzupassen. Die Backtest-Performance sollte der späteren Performance viel näher kommen. Oft ist eine Entscheidung aus einer Art Mittel über verschiedene Parametersätze besser als der eine beste Satz.
 
 ## Voraussetzungen
 
@@ -268,6 +299,8 @@ aktualisiert: 2026-11-29
 - Traf eine dieser Regeln zufällig eine früher entdeckte Regel, war die Aufnahme Zufall; so wurde die volle Zahl der bis zur besten Regel untersuchten Regeln berücksichtigt.
 - Das Ausbleiben statistisch signifikanter Renditen nach Bereinigung um den Data-Mining-Bias unterstreicht, wie wichtig Inferenzmethoden sind, die die verzerrende Wirkung des Data Mining einrechnen.
 - Der Walk-Forward kann als Paper-Trading laufen, besser aber mit echtem Geld bei minimalem Hebel; die meisten Trader sind zufrieden, wenn die Live-Sharpe-Ratio besser als die Hälfte des Backtests ist.
+- Der ultimative Out-of-Sample-Test ist Paper Trading auf wirklich ungesehenen Daten, der verlässlichste Test außer dem echten Handel. Er deckt oft auch Look-ahead-Fehler und operative Fragen auf.
+- Stammt die Strategie aus einer Veröffentlichung und dient der Backtest nur der Nachrechnung, ist die ganze Spanne zwischen Veröffentlichung und eigenem Test ein echtes Out-of-Sample, solange die Parameter des veröffentlichten Modells auf dieser Spanne nicht optimiert werden. Das ist so gut wie Paper Trading.
 
 ## Regeln und Kriterien
 
@@ -286,6 +319,21 @@ aktualisiert: 2026-11-29
 - Out-of-Sample-Tests, Cross-Validation und hohe Sharpe Ratios mindern den Bias, nichts davon ist aber so endgültig wie ein Walk-Forward-Test; einfache Modelle sind ein einfaches Heilmittel.
 - CEP-Vertreter entgegnen, sie schürften keine beliebigen Regeln, sondern setzten um, was erfahrene Trader schon als profitabel kennen; der Autor ist davon nicht völlig überzeugt.
 - Ein Anlageschema soll immer auf einem anderen Zeitraum als dem seiner Herleitung getestet werden oder auf einem anderen Universum als dem, aus dem es abgeleitet wurde.
+- Belastbare Verfahren haben eine ökonometrische oder rationale Grundlage, wenige an Vergangenheitsdaten anzupassende Parameter, nur lineare Regression, sind konzeptionell einfach, und jede Optimierung liegt in einem rückwärts gerichteten Fenster ohne künftige ungesehene Daten.
+- Die Wirkung dieser Optimierung muss fortlaufend an eben diesen künftigen ungesehenen Daten gezeigt werden.
+- Nur ein so eingeschränktes Modell wird auf den knappen historischen Daten getestet; Occams Rasiermesser gilt auch in der Finanzwelt.
+- Als Faustregel setzt der Autor höchstens fünf Parameter ein, einschließlich Einstiegs- und Ausstiegsschwellen, Haltedauer und Lookback gleitender Durchschnitte.
+- Auch qualitative Entscheidungen können den Bias aufnehmen, wenn sie durch wiederholtes Backtesten auf demselben Datensatz getroffen werden: Einstieg zum Open oder zum Close, Halten über Nacht, Large Caps oder Mid Caps. Sie können den Backtest verbessern und vorwärts trotzdem nicht optimal sein.
+- Die aus Erfahrung, nicht aus einer Literaturdurchsicht, angesetzte Zahl der Datenpunkte für die Parameteroptimierung ist 252 mal die Zahl der freien Parameter. Ein Tagesmodell mit drei Parametern braucht demnach mindestens drei Jahre täglicher Preise.
+- Ein Drei-Parameter-Modell, das die Position jede Minute aktualisiert, braucht nach derselben Faustregel mindestens 252/390 Jahr, etwa sieben Monate, einminütiger Backtestdaten.
+- Sieben Monate minutenweiser Daten helfen einem Tagesmodell nicht über die Zahl der Tage hinaus: effektiv bleiben etwa 7 mal 21 gleich 147 Punkte, weit zu wenig für ein Drei-Parameter-Modell.
+- Die Historie wird geteilt. Parameter und qualitative Entscheidungen werden auf dem älteren Trainingsset optimiert, das Modell auf dem jüngeren Testset geprüft. Die Teile sollen ungefähr gleich groß sein. Reichen die Trainingsdaten nicht, soll das Testset mindestens ein Drittel des Trainingssets umfassen. Die Mindestgröße des Trainingssets folgt aus der 252-Faustregel.
+- Der Parametersatz des ersten Abschnitts ist nur selten auch im zweiten optimal. Die Performance im zweiten Abschnitt soll wenigstens vernünftig sein. Sonst steckt der Bias im Modell, und ein Gegenmittel ist, das Modell zu vereinfachen und Parameter zu streichen.
+- Bedingungen, Nebenbedingungen und Parameter werden gestrichen, solange die Performance auf dem Testset nicht wesentlich sinkt, auch wenn das Training schlechter wird. Nichts darf hinzugefügt oder so justiert werden, dass das Testset besser wird: dann wäre das Testset zum Trainingsset geworden, und der Bias kann zurückkehren.
+- Ist der Satz auf das Minimum reduziert und ändern kleine Variationen die Out-of-Sample-Performance nicht drastisch, kann das Kapital über verschiedene Parameterwerte und Bedingungssets verteilt werden. Dieses Mitteln hält die echte Performance näher am Backtest.
+- Nach der Optimierung werden die Parameter und kleine qualitative Merkmale variiert. Fällt die Performance so stark, dass jeder Satz außer dem optimalen inakzeptabel ist, leidet das Modell sehr wahrscheinlich unter Data-Snooping-Bias.
+- Ein Weg, dieses Problem zu mildern, ist, etwas andere Ein- und Ausstiegsdaten zu prüfen und zu sehen, ob die Profitabilität hält.
+- Zusätzlich sollen nur Trades berücksichtigt werden, deren Saisonalität ökonomisch Sinn ergibt. Die Benzin- und Erdgas-Trades erfüllen das.
 
 ## Risiken und Grenzen
 
@@ -325,6 +373,8 @@ aktualisiert: 2026-11-29
 - Barras, Scaillet und Wermers (2010) untersuchten 2.076 US-Publikumsfonds von 1989 bis 2006 und fanden nach Bereinigung um den Data-Snooping-Bias, dass die Zahl der Fonds mit fähigen Managern, deren aktive Rendite die Kosten überstieg, statistisch von null nicht unterscheidbar war.
 - Der Anteil fähiger Manager fiel in dieser Studie von 14,40 Prozent im Jahr 1989 auf 0,60 Prozent im Jahr 2006.
 - Die Autoren führen die Verschiebung auf einen Zuwachs unfähiger Manager zurück, die dennoch hohe Gebühren in Fonds mit hohen Kostenquoten verlangten.
+- Im GLD-GDX-Paar mit Einstieg bei 2 und Ausstieg bei 1 Standardabweichung liegt die Sharpe Ratio im Training bei etwa 2,3 und im Test bei etwa 1,5. Der Autor hält die Strategie damit für frei von Data-Snooping-Bias. Einstieg bei 1 und Ausstieg bei 0,5 heben sie auf etwa 2,9 und etwa 2,1.
+- Oft senkt die Optimierung auf dem Training die Performance auf dem Test. Dann wird ein Satz gewählt, der auf beiden Mengen gut ist, nicht unbedingt der beste auf dem Training.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -335,6 +385,7 @@ aktualisiert: 2026-11-29
 - White verwendet in A Reality Check for Data Snooping den Begriff Data Snooping in der Bedeutung von Data-Mining-Bias, wie das Buch den Begriff benutzt.
 - Hsu und Kuan verwenden Data Snooping so, wie Aronson Data Mining verwendet, und justieren den Data-Mining-Bias mit einer Fassung von Whites Reality Check, ohne die von Wolf und Romano vorgeschlagenen Erweiterungen.
 - Hansen kommentiert Whites Reality Check und legt einen Test auf überlegene Prognosefähigkeit vor, A Test for Superior Predictive Ability, Journal of Business and Economic Statistics 23 (2005), Seiten 365–380.
+- Nach Kurzweil sollen Maschinen eines neuen Hedgefonds Milliarden Markttransaktionen auf Muster prüfen, die Menschen nie sehen würden, zitiert nach Duhigg 2006; der Autor bleibt bei Handel auf Basis künstlicher Intelligenz skeptisch.
 
 ## Eigene Erkenntnisse
 

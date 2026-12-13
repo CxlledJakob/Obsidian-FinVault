@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Rebalancing
@@ -82,6 +82,12 @@ aktualisiert: 2026-12-11
 - Erwartungen an Ertragskraft, Dividendenpotenzial, Risiko, Kovarianz mit anderen Papieren, der Kurs, das Zinsniveau oder die Nutzenfunktion und die vom Vermögen abhängige Risikoaversion können sich ändern. Jeder dieser Faktoren kann das Portfolio suboptimal machen und eine Revision nötig machen.
 - Ein mit Gewinn verkauftes Asset wird besteuert und senkt die reinvestierbaren Mittel. Eine leicht unterlegene Position zu halten kann besser sein, wenn die Kapitalertragsteuer jeden Vorteil aufzehrt.
 - Kauf oder Verkauf verursacht Transaktionskosten. In der Selektion ließ sich das ignorieren, weil die Kosten unabhängig von der Auswahl anfallen sollten. Bei der Revision nicht.
+- Die Kelly-Allokation bleibt nur optimal, wenn das Kapital fortlaufend an das jeweils neue Eigenkapital angepasst wird.
+- Praktisch erfolgt diese Anpassung mindestens einmal am Ende jedes Handelstags.
+- Zusätzlich wird F* selbst periodisch neu geschätzt, aus dem jüngsten nachlaufenden Mittel der Rendite und der nachlaufenden Standardabweichung.
+- Die Lookback-Länge richtet sich nach der mittleren Haltedauer. Bei Positionen von etwa einem Tag ist die Faustregel ein Lookback von sechs Monaten. Ein kurzes Lookback nimmt Strategien, deren Performance nachlässt, das Exposure allmählich.
+- F* täglich zu aktualisieren, ist keine Last, sobald ein Programm dafür vorliegt.
+- Das enge Folgen der Kelly-Formel erzwingt häufiges Rebalancing und das Realisieren von Verlusten. Die meisten Händler bevorzugen deshalb Half-Kelly. Der niedrigere Hebel verkleinert die Verkäufe des Risikomanagements.
 
 ## Funktionsweise
 
@@ -124,6 +130,10 @@ aktualisiert: 2026-12-11
 - Wer eine klare Meinung zur Richtung der Zinsen hat, soll die Mischung aus Aktien, Anleihen und Cash neu gewichten. Zinsprognosen für die Auswahl einzelner Aktien sind ein Verlustspiel.
 - Maßgeschneiderte Indizes werden oft mit festen Gewichten für Anlagekategorien definiert. Die Häufigkeit des Rebalancings dieser festen Gewichte muss in der Benchmarkdefinition stehen, weil die Kategorieperformance auseinanderläuft und die ursprüngliche strategische Allokation verschiebt.
 - Wegen Aufsicht oder Kundenwunsch enthalten maßgeschneiderte Indizes oft Höchstgrenzen für Titel, Länder oder Branchen. Diese Grenzen werden als feste Gewichte abgebildet, entweder an der Höchstgrenze oder auf einem festen Niveau darunter, damit der Manager ein Übergewicht halten kann.
+- Yale legt einen Teil seiner Mittel in Equities an, definiert als Stammaktien und nicht zahlende Senior-Titel. Der Anteil folgt einer festen Formel, ungefähr so, wie Laurence G. Tighe, Associate Treasurer der Yale University, sie am 14. Februar 1940 vor der Trust Division der American Bankers Association beschrieb. Der Titel des Vortrags lautet „Present Day Investment Problems of Endowed Institutions“, zusammengefasst im New York Sun vom 20. Februar 1940.
+- Der Anfangsanteil der Equities beträgt 30 Prozent des Gesamtvermögens.
+- Hebt ein Anstieg des Marktniveaus diesen Anteil auf 40 Prozent, wird ein Achtel jedes Aktienbestands in Anleihen getauscht.
+- Senkt ein Marktrückgang den Anteil auf 15 Prozent, werden Anleihen verkauft und von jeder Aktie ein zusätzliches Drittel gekauft.
 
 ## Risiken und Grenzen
 
@@ -145,6 +155,7 @@ aktualisiert: 2026-12-11
 - DRN selbst lieferte vom 12. Oktober 2011 bis 25. Oktober 2012 eine APR von 15 Prozent und eine Sharpe Ratio von 1,8.
 - Hsu, Kaleshik und Li (2012) nennen jährliche Umschlagraten von 6,7 Prozent für S&P-500-Indexing, 14 Prozent für Fundamentalindexierung, 22,9 Prozent für Equal Weight und 49,2 Prozent für Minimum Variance, Daten 1967 bis 2000.
 - In Tabelle 3.3 bleiben die festen Gewichte bei je 50 Prozent Aktien und Renten. Die Jahresrenditen der Kategorien sind 8,56 Prozent Aktien und 14,22 Prozent Renten, die Jahresrendite des festen Index 11,94 Prozent. Beim gleitenden Gewicht ist die Jahresrendite 11,39 Prozent. Die Aktiengewichte gleiten über die vier Quartale von 50 über 51,90 und 52,44 auf 47,83 Prozent, die Rentengewichte von 50 über 48,10 und 47,56 auf 52,17 Prozent.
+- Ein Kelly-SPY-Portfolio von 252.800 Dollar auf 100.000 Dollar Eigenkapital verliert 10 Prozent und ist noch 227.520 Dollar wert, das Eigenkapital 74.720 Dollar. Die sofortige Neugröße ist 2,528 mal 74.720 Dollar = 188.892 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Stop-Loss
@@ -104,6 +104,25 @@ aktualisiert: 2026-12-11
 - An den Gipfeln 1981, 1989, 2000 und 2007 stieg es nicht exakt aus, begrenzte aber den Rückschlag der aufgelaufenen Gewinne und verließ den Markt früh im jeweiligen Bärenmarkt.
 - Technische Analyse im Prozess hilft, Verzerrungen zu vermeiden und objektive Gewinnmitnahme-Niveaus und Stop-Losses zu setzen, die die eigenen Chance-Risiko-Ziele treffen.
 - Eine Stop-Loss-Order kann wenige Punkte unter dem aktuellen Marktpreis eingegeben werden, um das Abwärtsrisiko zu begrenzen. Wird dieser Preis erreicht, kommt die Order in die Reihe zur Ausführung.
+- Manche Händler setzen gutes Risikomanagement mit einem Stop-Loss auf jeden Trade gleich: bei einem bestimmten Prozentverlust wird die Position geschlossen.
+- Die Vorstellung, ein Stop-Loss bewahre das Portfolio vor katastrophalen Verlusten, ist ein verbreiteter Fehlschluss. Bei einem Katastrophenereignis springen die Kurse unstetig, und die Stop-Orders werden zu viel schlechteren Preisen gefüllt. Der Ausstieg realisiert den katastrophalen Verlust.
+- Ein Stop-Loss nützt nur, wenn innerhalb der erwarteten Haltedauer ein Momentum- oder Trendregime gilt und die Preise weiter gegen die Position laufen. Gilt in dieser Haltedauer Mean Reversion, holt das Halten den Verlust wieder auf, und der frühe Ausstieg schadet.
+- Welches der beiden Regime vorliegt, ist nicht leicht zu erkennen.
+- Geht die Bewegung auf Nachrichten oder Fundamentaldaten zurück, etwa sinkende Unternehmensumsätze, liegt wahrscheinlich ein Momentumregime vor, und der Stop-Loss ist angebracht. Eine fundamental ausgewiesene Überbewertung führt den Kurs voraussichtlich allmählich, mindestens relativ zum Index, auf ein neues niedrigeres Gleichgewicht, und diese Bewegung bleibt unumkehrbar, solange sich die Ökonomik der Firma nicht ändert.
+- Eine heftige Bewegung ohne erkennbare Nachricht ist wahrscheinlich ein kurzes Liquiditätsereignis, große Halter liquidieren aus eigenen Gründen oder Spekulanten decken Shorts, und die Rückkehr auf die vorherigen Niveaus ist wahrscheinlich. Dann schadet der Stop-Loss.
+- Die passenden Ausstiege für Mean-Reversion- und Momentum-Strategien werden in Kapitel 7 genauer behandelt.
+- Nach einem irrtümlichen Einstieg durch Softwarefehler, Bedienfehler oder ein Datenproblem mit schon großem Verlust ist der rationale Schritt der sofortige Ausstieg. Auf Mean Reversion zu warten, vergrößert den Verlust, wenn kein Mean-Reversion-Modell den Einstieg jetzt stützt.
+- Ein Stop-Preis ist eine der vier üblichen Grundlagen von Ausstiegssignalen, neben fester Haltedauer, Zielpreis oder Gewinnobergrenze und dem jüngsten Einstiegssignal.
+- Bei Momentum ist ein jüngeres Einstiegssignal gegen die offene Position fast ein Stop-Loss: die Momentumrichtung hat gedreht, und ein Drawdown ist entstanden.
+- Ein willkürlicher Stop-Preis wäre ein zusätzlicher justierbarer Parameter und lädt Data-Snooping ein. Der Ausstieg über das jüngste Einstiegssignal ist aus der Begründung des Momentum-Modells gerechtfertigt.
+- Ein Reversal-Modell für den Einstieg empfiehlt nie einen Stop-Loss. Nach einem Verlust hat das neue Signal dasselbe Vorzeichen.
+- Es kann stattdessen einen Zielpreis oder eine Gewinnobergrenze empfehlen, wenn die Umkehr die gegenüberliegende Einstiegsschwelle erreicht.
+- Bei einer Mean-Reversal-Position ist der Ausstieg über Haltedauer oder Gewinnobergrenze deutlich sinnvoller als ein Stop-Loss, weil der Stop oft den schlechtesten Zeitpunkt trifft.
+- Die Ausnahme ist der Glaube, wegen jüngster Nachrichten plötzlich in ein Momentum-Regime geraten zu sein.
+- Ein Stop-Loss kann zu Momentum-Strategien passen, zu Reversal-Strategien aber nicht.
+- Ausstiegssignale sollen für Mean Reversion und Momentum unterschiedlich gebildet werden.
+- Die zunehmende Nutzung von Stop-Loss-Orders, früher ein hilfreiches technisches Mittel des Händlers, hat ihren Wert als Schutz stark geschmälert, weil mehr Leute demselben System folgen und etwa gleichzeitig verkaufen, sodass die Gruppe einen niedrigeren Durchschnittspreis erzielt.
+- Die Plausibilität des Chartlesens stammt weitgehend von der Spielmaxime, Verluste kurz zu schneiden und Gewinne laufen zu lassen. Sie verhindert gewöhnlich plötzliche große Verluste und erlaubt manchmal einen großen Gewinn, besser als das planlose Folgen von Markttipps. In dem Schluss, weitere Verfeinerung sichere dauerhafte Gewinne, steckt ein doppelter Fehlschluss.
 
 ## Funktionsweise
 
@@ -228,6 +247,8 @@ aktualisiert: 2026-12-11
 - Für den Ausstieg aus Verlusttrades bei antizipierten Swing-Trades hält Ehlers einen Stop-Loss nicht für wirksam, weil er so eng gesetzt werden müsste, dass man aus Trades herausgeworfen wird, die am Ende profitabel geworden wären.
 - Stops sind dem Gap Risk ausgesetzt und können das Abwärtsrisiko trotzdem begrenzen.
 - Für größere Geldmanager und Hedgefonds können mentale Stops passender sein, damit Banken oder Händler nicht auf den Orders sitzen und in einer Weise handeln, die einem schadet.
+- Viele Roulettespieler begrenzen den Verlust einer Sitzung und realisieren manchmal einen erheblichen Gewinn. Am Ende übersteigen die kleinen Verluste die wenigen großen, weil die mathematischen Quoten über die Zeit unerbittlich sind. Beim Aktienhändler beschweren zusätzlich die Handelskosten die Würfel gegen ihn.
+- Mit wachsender Verbreitung der Chartmethoden werden die in unprofitablen Trades hingenommenen Verluste eher größer und die Gewinne eher kleiner.
 
 ## Beispiele
 

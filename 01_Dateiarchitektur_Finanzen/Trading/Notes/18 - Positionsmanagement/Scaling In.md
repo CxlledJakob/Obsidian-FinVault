@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Scaling In
@@ -64,6 +64,9 @@ aktualisiert: 2026-12-01
 - Wer schon vor dem Kauf merkt, dass er bei tieferen Kursen nicht nachkaufen will, sollte den Kauf wahrscheinlich unterlassen.
 - Über diese fehlende Bereitschaft lassen sich schlecht geführte, hoch gehebelte, in unattraktiven Geschäften tätige oder unverständliche Firmen erkennen und ablehnen.
 - Stop-Loss-Orders knapp unter dem Einstand nutzen den Kursrückgang nicht, um die Bestände zu erhöhen.
+- Gesamtkäufe einer diversifizierten Liste führender Stammaktien können erfolgen, wenn die Aktien mit erheblichem Abschlag vom angezeigten Normalwert zu haben sind, etwa zu zwei Dritteln dieses Werts. Oder die Käufe erfolgen auf einer Abwärtsskala, beginnend bei etwa 80 Prozent des Normalwerts.
+- Der Normalwert entsteht durch einen Multiplikator auf Durchschnittsgewinne von gewöhnlich sieben bis zehn Jahren. Der Multiplikator kann die Gewinne zum etwa Zweifachen des aktuellen Zinses erstklassiger Industrieanleihen kapitalisieren.
+- Der Volleigentümer muss erwarten, zu früh zu kaufen und den Markt nach dem Kauf weiter fallen zu sehen. Auf Margin ist das schrittweise Hineingehen in diese Schwünge undurchführbar, weil unmittelbare Ergebnisse verlangt werden.
 
 ## Risiken und Grenzen
 
@@ -76,6 +79,7 @@ aktualisiert: 2026-12-01
 
 ## Beispiele
 
+- LabCorp fiel nach dem Kauf zu 34 Dollar im Oktober 2002 bis auf 18 Dollar; Chieftain verdreifachte die Position zu diesen Preisen, nachdem die Research die günstigen Eigenschaften des Geschäfts bestätigt hatte.
 
 ## Unterschiedliche Quellenpositionen
 

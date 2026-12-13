@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Mean Reversion
@@ -303,6 +303,58 @@ aktualisiert: 2026-12-11
 - Eine globale Lösung ist nicht trivial, weil die Wurzelfunktion nicht Lipschitz-stetig ist und die Lösung für alle t im Zustandsraum [0, ∞) bleiben muss.
 - Im Duffie-Gârleanu-Modell sind Mean-Reversion-Geschwindigkeit, Volatilität und mittlere Sprunghöhe von systematischem und idiosynkratischem Faktor identisch.
 - Der Erwartungswert des Basic Affine Jump Diffusion geht für große t gegen θ̄ + Sprungintensität mal mittlere Sprunghöhe, geteilt durch κ; im abgebildeten Pfad startet der Prozess auf diesem Langfristniveau.
+- Innerhalb der erwarteten Haltedauer eines Trades schadet ein Stop-Loss, wenn der Markt mean-reverting ist. Wer die Position nicht zu früh schließt, holt den Verlust wieder auf.
+- Eine verlierende Position zu halten ist rational, wenn Mean Reversion erwartet wird.
+- Bewegen sich die Kurse heftig ohne erkennbare Nachricht, liegt wahrscheinlich ein Liquiditätsereignis kurzer Dauer vor, und die Rückkehr auf die vorherigen Niveaus ist wahrscheinlich. Anlässe sind große Halter, die aus eigenen Gründen liquidieren, oder Spekulanten, die Shorts decken.
+- Nach einem irrtümlichen Einstieg auf Mean Reversion zu warten, kann den Verlust vergrößern, sofern kein Mean-Reversion-Modell gerade diesen Einstieg stützt. Der rationale Schritt ist der sofortige Ausstieg.
+- Handelsstrategien sind nur profitabel, wenn die Kurse mean-reverting oder im Trend sind. Andernfalls folgen sie einem Random Walk, und Handel ist vergeblich.
+- Gilt Mean Reversion und liegt der Kurs relativ zu einem Referenzpreis niedrig, wird jetzt gekauft und später höher verkauft. Liegt er hoch, gilt das Umgekehrte.
+- Die akademische Forschung findet Aktienkurse im Durchschnitt sehr nah am Random Walk. Unter besonderen Bedingungen und je nach Zeithorizont können dieselben Kurse gleichzeitig mean-reverting und im Trend sein.
+- Eine Strategie zu bauen heißt zu bestimmen, ob die Kurse unter gegebenen Bedingungen und für einen gegebenen Horizont mean-reverting oder im Trend sein werden und welcher Referenzpreis jeweils gilt.
+- Solange sich die Gewinnerwartungen eines Unternehmens nicht geändert haben, ist die Arbeitsannahme, dass die Aktienkurse mean-reverting sind.
+- Khandani und Lo 2007 haben ein sehr einfaches kurzfristiges Mean-Reversal-Modell gebaut, das über viele Jahre vor Transaktionskosten profitabel ist. Ob die Mean Reversion nach Kosten stark und stetig genug ist, bleibt offen. Der Händler sucht die besonderen Umstände, unter denen sie es ist.
+- Fehlerhafte historische Quotes blähen Mean-Reversion-Backtests auf, weil ein fiktiv zu niedriges Quote gekauft und das nächste korrekte Quote verkauft wird. Die Quotes müssen vor dem Vertrauen in den Backtest gründlich bereinigt sein.
+- Survivorship Bias trifft diese Backtests überproportional: die Strategie leerverkauft Titel, die sehr hoch liefen und übernommen wurden, und kauft Titel, die auf null gingen. Beide Fälle verlieren, und beide fehlen in einer verzerrten Datenbank.
+- Mehr Wettbewerb beseitigt Arbitragegelegenheiten allmählich, und die Renditen gehen gegen null. Sind fast keine Gelegenheiten mehr übrig, ist ein steigender Anteil der Signale eine fundamentale Bewertungsänderung und kehrt nicht zum Mittel zurück.
+- Eine stationäre Preisreihe, I(0), die sich nie immer weiter vom Anfangswert entfernt, ist ein starker Kandidat. Die meisten Aktienkurse sind es nicht, sie folgen einem geometrischen Random Walk.
+- Long ein Titel und short ein anderer können gemeinsam stationär sein. Gekauft wird das Paar bei niedrigem Spread, leerverkauft bei hohem.
+- Bleibt die Stationarität bestehen, ist die Mean-Reversion-Strategie garantiert profitabel. Das Fortbestehen ist nicht garantiert. Eine nichtstationäre Reihe kann trotzdem viele kurzfristige Umkehrungen bieten.
+- Mean Reversion einer Zeitreihe wird mit der Ornstein-Uhlenbeck-Formel modelliert, im Text zitiert als Unlenbeck 1930: dz(t) = minus θ mal (z(t) minus µ) dt plus dW.
+- z(t) ist der mean-reverting Spread eines Aktienpaars, Marktwert long minus Marktwert short. µ ist der Mittelwert der Preise über die Zeit, dW gaußsches Rauschen.
+- Der mittlere Wert von z(t) fällt exponentiell auf µ zurück. Die Halbwertszeit ist ln(2)/θ, die erwartete Zeit, bis der Spread die Hälfte seiner anfänglichen Abweichung vom Mittel aufgeholt hat.
+- θ und µ werden durch eine lineare Regression der täglichen Spreadänderung auf den Spread geschätzt. Weil die ganze Reihe eingeht und nicht nur die Tage mit Trade, ist die Halbwertszeit deutlich robuster als eine Haltedauer direkt aus dem Handelsmodell.
+- Für den GLD-GDX-Spread ist die Halbwertszeit etwa 10 Tage, genau 10,0037. Ungefähr so lange soll man den Spread halten, bis er profitabel wird.
+- Glaubt man an Mean Reversion, ist der Zielpreis der historische Mittelwert µ. Ausgestiegen werden kann, wenn entweder dieser Zielpreis oder die Halbwertszeit erreicht ist.
+- Mean-Reversion-Regime sind häufiger als Trendregime.
+- Wettbewerb unter Händlern verringert tendenziell die Zahl der Mean-Reversion-Gelegenheiten.
+- Eine stationäre Preisreihe ist für einen Mean-Reversion-Trade ideal.
+- Die Schätzung der optimalen Haltedauer einer Mean-Reversion-Strategie kann wegen der Ornstein-Uhlenbeck-Formel recht robust sein.
+- Ausstiegssignale für Mean Reversion sollen anders gebildet werden als für Momentum. Ein Stop-Loss passt nicht zu Reversal-Strategien.
+- Ab und zu wird die herrschende Meinung umgeworfen, die Preise kehren zum Mittel zurück, und spekulatives Verhalten wird als solches sichtbar.
+- Anleger nehmen an, die Märkte von morgen sähen den heutigen sehr ähnlich, und meist stimmt das, aber nicht immer.
+- Papiere, die unter dem inneren Wert notieren, sollen früher oder später dorthin zurückkehren, sonst fehlte der Grund, in sie zu investieren.
+- Ein Schlagmann mit Schnitt 0,250, der eine Woche 0,300 trifft, muss nicht den Rest der Saison so schlagen, und selbst dann stehen die Chancen, dass er im nächsten Jahr zur Form zurückkehrt.
+- Markttrends können sich schnell umkehren; Graham und Dodd rieten deshalb, auf dem inneren Wert anzulegen und nicht auf der Fortsetzung des Trends.
+- Die analytische Arbeit an unterbewerteten und möglicherweise überbewerteten Papieren ruht auf zwei Annahmen: Der Marktpreis liegt häufig neben dem wahren Wert, und es besteht eine innewohnende Tendenz, dass sich diese Abstände selbst korrigieren.
+- Die zweite Annahme ist theoretisch ebenso wahr, ihre Erfüllung in der Praxis aber oft höchst unbefriedigend. Unterbewertungen aus Vernachlässigung oder Vorurteil und überhöhte Preise aus Übereifer oder künstlichen Anreizen können unangenehm lange bestehen.
+- Bis der Preis den gefundenen Wert endlich abbildet, können neue bestimmende Faktoren eingetreten sein, der Wert kann sich erheblich geändert haben, und die Tatsachen der ursprünglichen Entscheidung gelten nicht mehr.
+- Unnormal gute oder unnormal schlechte Bedingungen dauern nicht ewig, im allgemeinen Geschäft wie in einzelnen Branchen. Korrigierende Kräfte stellen Gewinne wieder her, wo sie verschwunden sind, oder senken sie, wo sie im Verhältnis zum Kapital übermäßig sind.
+- Dieselben Kräfte sprechen gegen das unbegrenzte Fortbestehen eines Aufwärts- oder Abwärtstrends der Gewinne. Bis der Trend klar erkennbar geworden ist, können die Bedingungen für eine Änderung reif sein.
+- Eine von sich entwickelnder Nachfrage besonders begünstigte Branche kann durch noch schnelleres Angebotswachstum zerrüttet werden, so Radio, Luftfahrt, elektrische Kühlung, Busverkehr und Seidenstrümpfe.
+- Graham und Dodd nahmen an, der Marktpreis liege häufig neben dem wahren Wert und diese Abweichungen hätten eine innewohnende Tendenz, sich von selbst zu korrigieren (S. 69–70).
+- Im Frühjahr 1951 hatte der Dow seit seiner Einführung 1896 in jedem vollen Jahr irgendwann unter 200 notiert, bei einem Stand von etwa 250. Graham erwartete den vorhersehbaren Rückgang unter 200. Nach dem Bruch kehrte der Dow in jenem Jahr und in keinem späteren Jahr auf 200 zurück. Buffett befolgte den Rat nicht, die Karriere bis dahin aufzuschieben.
+- 1958 fielen die Dividendenrenditen der Aktien erstmals unter die Anleiherenditen. Wer auf die Rückkehr dieses alten Verhältnisses wartete, wartet noch. Einmal umgekehrt, hat sich das Verhältnis immer weiter entfernt.
+- Die Wendung, diesmal sei es anders, war in den meisten Jahren falsch und hat das Geld der Gläubigen vernichtet. 1951 hatte Grahams Regel der 200 immerhin 55 Jahre gehalten und galt nach dem Bruch nie wieder. 1958 waren die vorsichtigen Profis falsch und die Optimisten richtig.
+- Beim High-Yield-Abstand entstehen die Gelegenheiten an den Extremen, und die Bewegung kehrt um: Weitet sich der Abstand, wird gekauft; verengt er sich, wird verkauft. Von unter 1.200 Basispunkten Ende 2002 ging er auf etwa 700 Ende 2003, unter 400 Anfang 2006 und unter 200 Anfang 2007 zurück.
+- Den nächsten Stand des Abstands vorherzusagen ist sehr schwer. Erkennbar sind die Abweichungen von der Norm: besonders weit bedeutet kaufen, besonders eng bedeutet sich zurückhalten.
+- Die meisten erfolgreichen Firmen der Vergangenheit folgten einem Lebenszyklus, der in eine Supermature übergeht: nachlassende Expansion und vielleicht tatsächlicher Verlust der Führung oder sogar der Profitabilität.
+- Eine sehr lange Phase steigender Gewinne kann eben deshalb der Vorbote des eigenen Sättigungspunkts sein.
+- Die Kurse seit 1900 sind wiederkehrend zu hoch und zu niedrig; ein grobes System zieht eine Gerade durch die ungefähren Mittelpunkte vergangener Schwünge und kauft darunter, verkauft darüber.
+- Ein wissenschaftlicherer Ansatz bestimmt einen Normalwert durch Kapitalisierung der Durchschnittsgewinne zu einem am langfristigen Zins orientierten Satz und kauft einen Prozentsatz darunter, verkauft darüber.
+- Das Schema kann scheitern, weil sich der Charakter des Marktverhaltens so ändert, dass ein früher brauchbares Verfahren undurchführbar wird.
+- Der Fehler des Marktes liegt in der Annahme, Änderungen der Geschäftslage gingen in jedem Fall weiter oder hielten wenigstens an. Die Erfahrung zeigt, dass solche Entwicklungen die Ausnahme sind und die Wahrscheinlichkeiten für einen Pendelschlag in die entgegengesetzte Richtung sprechen.
+- Die automatischen oder normalen wirtschaftlichen Kräfte arbeiten gegen die unbegrenzte Fortdauer eines gegebenen Trends. Wettbewerb, Regulierung und das Gesetz abnehmender Erträge sind starke Gegner unbegrenzter Ausdehnung, und in geringerem Maß können entgegengesetzte Elemente einen anhaltenden Rückgang bremsen.
+- Der Durchschnitt einer längeren Periode soll die verzerrenden Einflüsse des Geschäftszyklus aufnehmen und ausgleichen. Ein einzelner Boom- oder Schwachejahr ist deshalb nicht die Basis der Ertragskraft.
 
 ## Funktionsweise
 
@@ -345,6 +397,10 @@ aktualisiert: 2026-12-11
 - Ist λ1 kleiner als λ2, hält der Anleger das mean-reverting Regime für häufiger: die unbedingte Wahrscheinlichkeit von Zustand 1 ist λ2/(λ1+λ2). Die Ergebnisse hängen aber nicht davon ab, dass λ1 kleiner als λ2 ist.
 - q_t, die Wahrscheinlichkeit für Modell 1, steigt, wenn der Schock das Vorzeichen wechselt, und fällt, wenn er dasselbe Vorzeichen behält.
 - Im Zahlenbeispiel mit π_L = 1/3, π_H = 3/4, λ1 = 0,1 und λ2 = 0,3 und Start q_0 = 0,5 steigt q bei abwechselnden Schocks bis Periode 4 auf 0,94 und fällt bei fünf aufeinanderfolgenden positiven Schocks bis Periode 14 auf 0,36. Die Gewinne werden mit dem wahren Random Walk erzeugt. Quelle der Tabelle: Barberis et al. (1998).
+- Ein Faktormodell kann Mean Reversion abbilden, obwohl die Prognose Momentum der Faktorrenditen voraussetzt. Die Exposure ist das Negative der Vorperiodenrendite. Revertieren die Aktienrenditen, ist die zugehörige Faktorrendite positiv.
+- Die Hauptkomponentenanalyse muss die Faktor-Exposures über den Schätzzeitraum als konstant annehmen und schließt damit Faktoren aus, die Mean Reversion oder Momentum abbilden, weil deren Exposures von den Vorperiodenrenditen abhängen.
+- Ein Reversal-Modell für den Einstieg empfiehlt nie einen Stop-Loss: nach einem Verlust hat das neue Signal dasselbe Vorzeichen. Es kann eine Gewinnobergrenze empfehlen, wenn die gegenüberliegende Einstiegsschwelle erreicht wird.
+- Ein Stop-Loss bei Mean Reversal bedeutet oft den Ausstieg zum schlechtesten Zeitpunkt. Die Ausnahme ist der Glaube, wegen jüngster Nachrichten in ein Momentum-Regime gewechselt zu sein.
 
 ## Voraussetzungen
 
@@ -480,6 +536,8 @@ aktualisiert: 2026-12-11
 - Datenfehler können die Backtest-Ergebnisse von Mean-Reversion-Strategien aufblähen, die von Momentum-Strategien dagegen nicht.
 - Strategien auf Spreads sind gegen kleine Datenfehler besonders empfindlich, im Backtest wie im Live-Handel.
 - Scaling-in ist im Backtest oft nicht optimal, im Live-Handel aber häufig nützlich, weil Volatilitäten und Wahrscheinlichkeiten sich ändern.
+- Backtests von Mean-Reversion-Strategien haben tückische Datenprobleme. Ausreißer-Quotes und Survivorship Bias gehören dazu.
+- Im Baseball wie an den Wertpapiermärkten scheitern Entscheider daran zu unterscheiden, was zum Mittel zurückkehrt und was nicht.
 
 ## Beispiele
 
@@ -509,6 +567,13 @@ aktualisiert: 2026-12-11
 - General Electric: Eigenkapitalrendite von 29,9 Prozent im Jahr 2000 und Residualgewinne von 7.628 Millionen Dollar auf 9,9 Prozent Rendite und −2.463 Millionen Residualgewinn im Jahr 2010. Der Kurs fiel von 52 auf 14 Dollar. Der Umsatz wuchs nach 2000 weiter, das Residualgewinnwachstum nicht.
 - Gold stieg 2001 bis 2010 von unter 300 auf über 1400 Dollar je Unze und erreichte die Tiefs von 2001 nicht wieder.
 - Die Goldvolatilität schwankte in derselben Spanne zwischen 9 und über 40 Prozent und kehrte stets in den Bereich von 10 bis 20 Prozent zurück.
+- Der Spread long GLD und short GDX verhält sich stark mean-reverting. Die Kointegration auf dem Trainingsset steht in Kapitel 7 bei Abbildung 7.4. Wiederholtes Kaufen tief und Verkaufen hoch funktioniert hier deshalb.
+- Das einfache Mean-Reversion-Modell von Khandani und Lo kauft die Aktien mit der schlechtesten Ein-Tages-Rendite und shortet die mit der besten. Ohne Kosten ist die Performance seit 1995 stark. Die Autoren nennen für 2006 eine Sharpe Ratio von 4,47.
+- Auf dem S&P 500 fällt diese Sharpe Ratio 2006 auf etwa 0,25, weil der Großteil der Rendite aus Small- und Microcap-Aktien stammt. Mit 5 Basispunkten je Trade, Kauf oder Leerverkauf und nicht Roundtrip, fällt sie auf etwa −3,19.
+- Umsetzung zur Eröffnung statt zum Schluss hebt die Sharpe Ratio auf 4,43 vor Kosten und auf 0,78 nach Kosten.
+- Der Januar 2008 war ein spektakulärer Monat für Mean-Reversal-Strategien. Der Aufruhr um die Société Générale und eine mögliche Notzinssenkung der Fed um 75 Basispunkte vor der Eröffnung traf Momentum, Mean Reversion profitierte vom Einbruch und der anschließenden Rettung.
+- Microsoft verdiente 2002 nur 50 Cent je Aktie, praktisch gleich dem Schnitt von 48 Cent der Jahre 1995–2000, nachdem die Trendfortschreibung die Aktie über 50 Dollar getragen hatte; vom Tief stieg sie später um 50 Prozent.
+- Die Anleihen von Xcel stiegen binnen eines Jahres von 56 auf 105 Dollar, nachdem die Panik über Versorger-Holdings nachließ.
 
 ## Unterschiedliche Quellenpositionen
 

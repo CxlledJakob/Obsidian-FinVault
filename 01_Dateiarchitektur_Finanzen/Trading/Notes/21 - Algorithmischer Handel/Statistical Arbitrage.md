@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Statistical Arbitrage
@@ -19,6 +19,8 @@ aktualisiert: 2026-11-29
 ## Kurzdefinition
 
 - Handel auf relative Preisbewegungen unvollkommener Substitute heißt gewöhnlich Risk Arbitrage, weil er die statistische Wahrscheinlichkeit und nicht die Sicherheit der Konvergenz der relativen Preise nutzt.
+- Statistical Arbitrage handelt die einfachsten Finanzinstrumente: Aktien, Futures und manchmal Währungen.
+- Das Buch handelt vor allem von Statistical Arbitrage, wie die Investmentbranche diese Art quantitativen Handels nennt.
 
 ## Kernaussagen
 
@@ -48,6 +50,12 @@ aktualisiert: 2026-11-29
 - Die optimale Stückzahl bei Royal Dutch gegen Shell ist nicht offensichtlich eins zu eins; Rashes (1998b) berechnet die optimale Arbitragestrategie.
 - Die etwa 7 Prozent pro Jahr für das Tragen einer rund 30-prozentigen Abweichung über etwa vier Jahre sind eine ex-post-Rechnung; die Lücke hätte sich ausweiten können, und ex ante war der Trade im September 1980 vielleicht nicht besonders attraktiv.
 - Ross-Arbitrage (Ross 1976) vieler kleiner diversifizierter Arbitrageure beseitigt idiosynkratische Fehlbewertungen und funktioniert nicht, wenn das Sentiment korreliert ist oder die Märkte segmentiert sind.
+- Die Dezimalisierung trifft die Profitabilität der Statistical Arbitrage besonders, weil sie die Reibungen der Preisfindung senkt. Statistical Arbitrageure handeln überwiegend als Market Maker und leben von diesen Reibungen und Ineffizienzen.
+- Diese Erklärung stammt von Andrew Sterge, Seminar Where Have All the Stat Arb Profits Gone? an der Columbia University im Januar 2008. Andere Praktiker haben denselben Punkt bestätigt.
+- Backtests von Statistical-Arbitrage-Strategien vor 2001 sind deshalb voraussichtlich weit besser als ihre heutige Performance.
+- Trotz des Namens ist Statistical Arbitrage konzeptionell und mathematisch weit einfacher als der Handel mit Derivaten, zum Beispiel Optionen, oder mit Festzinsinstrumenten.
+- Zum beschriebenen Standardwerkzeug gehören Mean Reversion und Momentum, Regime Switching, Stationarität und Kointegration, die Arbitrage Pricing Theory oder ein Faktormodell, saisonale Handelsmodelle und Hochfrequenzhandel.
+- Die meisten Statistical-Arbitrage-Strategien sind eine Kombination dieser Effekte oder Modelle. Ob sie Gewinn bringen, ist stärker eine Frage, wo und wann man sie anwendet, als ob sie theoretisch korrekt sind.
 
 ## Funktionsweise
 
@@ -80,6 +88,9 @@ aktualisiert: 2026-11-29
 - Oft brauchen schon einfache Pairs-Trading-Strategien besondere Module.
 - Open-Source-IDEs haben diese Einschränkung nicht, und eigenständige Programme ebenso wenig.
 - Eine Punktbewegung in einem Währungspaar muss denselben Dollarwert haben wie eine Punktbewegung in einem anderen, sonst sind Kointegrationstest und Portfoliorendite sinnlos.
+- Ein fortgeschrittener Abschluss ist für Statistical Arbitrage nicht nötig; einige Kurse auf Highschool-Niveau in Mathematik, Statistik, Programmierung oder Ökonomie reichen für grundlegende Strategien.
+- Ein höherer Abschluss gibt in der Statistical Arbitrage keinen sicheren Vorsprung.
+- Ausbildung in Physik, Mathematik, Ingenieurwesen oder Informatik ist oft nötig, um komplexe Derivate zu analysieren oder zu handeln; Statistical Arbitrage ist davon nicht abhängig.
 
 ## Anwendung im Trading
 
@@ -104,6 +115,8 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Die Arbeitsregel lautet, alles so einfach wie möglich zu machen, aber nicht einfacher.
+- Komplizierte Instrumente sind keine Bedingung für Vermögen; mit komplexen Mortgage-backed Securities ließ sich in der Finanzkrise 2007 bis 2008 viel verlieren, wie auch der Untergang von Bear Stearns zeigt.
 
 ## Risiken und Grenzen
 
@@ -133,6 +146,11 @@ aktualisiert: 2026-11-29
 - Bei angenommenem p = 8, Verzögerung d aus {1, 2, 3, 4}, γ1 im Intervall von −0,15 bis −0,02 und γ2 im Intervall von 0,025 bis 0,145 wählt das AIC auf einem Gitter mit 300 Punkten je Intervall die Schwellenvariable zt−1 mit γ̂1 = −0,0226 und γ̂2 = 0,0377. Die drei Regime enthalten 2234, 2410 und 2408 Punkte.
 - Die t-Verhältnisse des Fehlerkorrekturterms im mittleren Regime sind auf dem 5-Prozent-Niveau insignifikant. Auf die Kasserendite ist zt−1 in Regime 1 mit Koeffizient 0,00097 und t-Verhältnis 10,47 sowie in Regime 3 mit 0,00086 und t-Verhältnis 9,75 signifikant, im mittleren Regime mit 0,00012 und t-Verhältnis 0,86 nicht. Für weitere Indexarbitrage wird Dwyer, Locke und Yu (1996) genannt.
 - Im BHP-VALE-Beispiel vom 1. Juli 2002 bis zum 31. März 2006 ist der Logreturn jedes Pairs-Geschäfts 0,09, wenn die Zielabweichung 0,045 beträgt und bis zur gegenüberliegenden Grenze gehalten wird. Der Spread kreuzt die Grenzen mehrfach.
+- Die Ein-Tages-Umkehr über viele Aktien wird als typisches Statistical-Arbitrage-Modell bezeichnet. MATLAB wird genutzt, weil ein Backtest mit sehr vielen Symbolen über mehrere Jahre in Excel oft zu umständlich ist.
+- Das Gewicht ist der negative Abstand der Tagesrendite vom gleich gewichteten Markt, geteilt durch die Zahl der Titel mit endlichem Schluss. Fehlende Preise oder Renditen setzen das Gewicht auf 0. Die P&L verwendet die Gewichte mit einem Tag Verzögerung.
+- Auf dem S&P 500 im Jahr 2006 liegt die Sharpe Ratio bei etwa 0,25 ohne Kosten und bei etwa −3,19 mit 5 Basispunkten je Trade. Die Schätzungen sind Obergrenzen, weil Survivorship Bias aus Kostengründen nicht beseitigt wurde.
+- Die von den Autoren ohne Kosten genannte Sharpe Ratio von 4,47 im Jahr 2006 entsteht überwiegend in Small- und Microcaps, nicht in diesem Large-Cap-Universum.
+- Die Umsetzung zur Markteröffnung statt zum Schluss hebt die Sharpe Ratio auf 4,43 vor Kosten und auf 0,78 danach.
 
 ## Unterschiedliche Quellenpositionen
 

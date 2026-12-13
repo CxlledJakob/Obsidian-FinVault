@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Entry-Logik
@@ -179,6 +179,10 @@ aktualisiert: 2026-11-29
 - Die Entscheidung wird jeden Monat wiederholt.
 - Bei breiten Marktindizes wird der jüngste Monat nicht ausgelassen.
 - Der Large-Cap-S&P 500 wird verwendet, damit die US-Seite zur Art der Aktien im Nicht-US-Teil des ACWI passt; mit Russell 3000 oder MSCI US Broad Market Index sind die Ergebnisse nahezu identisch.
+- Die Regel, zu kaufen, wenn die Aktie innerhalb von 1 Prozent des Tagestiefs liegt, enthält Look-ahead Bias, weil das Tagestief erst zum Handelsschluss dieses Tages bekannt sein kann.
+- Signale werden aus gelaggten Daten berechnet: gleitende Durchschnitte, Hoch, Tief und auch Volumen nur bis zum Schluss der vorigen Handelsperiode. Das Laggen entfällt, wenn der Einstieg nur zum Ende der Periode erfolgt.
+- Ob zum Open oder zum Close eingestiegen wird und ob über Nacht gehalten wird, sind qualitative Entscheidungen. Wiederholtes Testen auf demselben Datensatz kann sie auf die historische Performance trimmen, ohne dass sie vorwärts optimal bleiben.
+- Einstiegsschwellen zählen zu den freien Parametern. Die Faustregel erlaubt höchstens fünf Parameter insgesamt, zusammen mit Ausstiegsschwellen, Haltedauer und Lookback.
 
 ## Risiken und Grenzen
 
@@ -193,6 +197,9 @@ aktualisiert: 2026-11-29
 - Im GLD-USO-Vergleich arbeitet der adaptive Preisspread deutlich besser als die Ratio, obwohl das Paar nicht wirklich kointegriert ist und die Ratio dann eine dynamische Hedge Ratio ersparen kann.
 - Bei einem Monatszyklus wird die Stochastic-Länge auf 10 gesetzt, weil er etwa 10 Tage auf und 10 Tage ab hat. Die konventionelle Regel mit dem Zwei-Pol-Stochastic ergibt auf 10 Jahren S&P-Futures-Daten eine sehr schlechte Equity-Kurve, die Antizipationsregel eine allgemein profitable.
 - Die Antizipationsregel gilt für die meisten Oszillatoren, etwa den Bandpassfilter und den Zwei-Pol-RSI. Mit dem Zwei-Pol-Stochastic ist sie kein vollständiges System: Die 10-Bar-Periode dient nur der Demonstration, kann je Symbol optimiert werden, und Stop-Loss-Werte wurden nicht verwendet.
+- Im Spread GLD minus Hedge-Ratio mal GDX wird der Spread gekauft, wenn der Z-Score auf oder unter −2 fällt, und geshortet, wenn er auf oder über 2 steigt. Mittel und Standardabweichung des Z-Scores stammen nur aus dem Trainingsset. Die P&L verwendet die Position des Vortags.
+- Die Regel von Khandani und Lo kauft die Aktien mit der schlechtesten Rendite des vorigen Tages und shortet die mit der besten. Das Gewicht ist der negative Abstand der Aktienrendite von der gleich gewichteten Indexrendite, geteilt durch die Zahl der Titel mit endlichem Schluss dieses Tages. Titel ohne gültigen Preis oder ohne gültige Tagesrendite erhalten Gewicht 0.
+- Dieselbe Auswahl, aber mit Aktualisierung zur Markteröffnung statt zum Schluss, hebt im S&P 500 im Jahr 2006 die Sharpe Ratio vor Kosten von etwa 0,25 auf 4,43 und nach 5 Basispunkten je Trade von etwa −3,19 auf 0,78.
 
 ## Unterschiedliche Quellenpositionen
 

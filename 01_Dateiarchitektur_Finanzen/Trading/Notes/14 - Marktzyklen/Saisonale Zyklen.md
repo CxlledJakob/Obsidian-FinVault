@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Saisonale Zyklen
@@ -93,6 +93,19 @@ aktualisiert: 2026-12-11
 - Der Kauf von August-Magerschweinen am 12. Februar und der Verkauf am 1. Mai war über 15 Jahre in mehr als 80 Prozent der Fälle profitabel; viele saisonale Strategien haben in 100 Prozent der Fälle Gewinne gezeigt.
 - Rober Robens: Saisonale Preisbewegungen folgen normalen Marktbedingungen und Beziehungen, auf die Ökonomen und Analysten Empfehlungen stützen; verlässlich sind sie, wenn die treibenden Variablen feststehen, bei Rohstoffen oft Erzeugung und Ernte, freie Bestände und Lager, inländischer Verbrauch und Exportnachfrage.
 - Obwohl die Preise selbst schwer prognostizierbar sein können, gilt der Spread zwischen Kalenderkontrakten oder verwandten Rohstoffkontrakten als besser prognostizierbar.
+- Saisonale Handelsstrategien heißen auch Kalendereffekt. Sie kaufen oder verkaufen bestimmte Papiere jedes Jahr an einem festen Datum und schließen an einem anderen festen Datum. Genutzt wurden sie an Aktien- und an Rohstoff-Futures-Märkten.
+- Nach der Erfahrung des Autors hat sich ein Großteil der Aktien-Saisonalität in den letzten Jahren abgeschwächt oder ist verschwunden, möglicherweise wegen der weiten Kenntnis der Gelegenheit. Manche saisonalen Rohstoff-Futures-Trades sind weiter profitabel.
+- Das kann daran liegen, dass die saisonale Nachfrage nach manchen Rohstoffen aus realen ökonomischen Bedürfnissen kommt und nicht aus Spekulation.
+- Eine Januar-Version nach Singal 2006: Small-Caps mit den schlechtesten Vorjahresrenditen haben im Januar höhere Renditen als Small-Caps mit den besten. Grund ist steuerliches Verkaufen der Verlierer im Dezember. Sie funktionierte 2006 bis 2007 nicht und im Januar 2008 sehr gut.
+- Heston und Sadka 2007 kaufen jeden Monat die Titel, die im selben Monat ein Jahr zuvor am besten waren, und verkaufen die damals schlechtesten leer. Vor 2002 lag die durchschnittliche Jahresrendite über 13 Prozent vor Kosten. Der Autor findet den Effekt danach verschwunden.
+- Sein Backtest, Universum der S&P 500 am 23. November 2007 und damit mit Survivorship Bias, ergibt minus 0,9167 durchschnittliche Jahresrendite und eine Sharpe Ratio von minus 0,1055. Die jüngsten fünf Jahre sind noch schlechter.
+- Saisonale Rohstofftrades laufen typischerweise nur einmal im Jahr, deshalb ist Data-Snooping im Backtest schwer zu erkennen. Hilfreich ist, die Daten etwas zu variieren, und nur Trades zu nehmen, deren Saisonalität ökonomisch Sinn ergibt. Benzin und Erdgas erfüllen das.
+- Saisonale Handelsstrategien für Aktien, also der Kalendereffekt, sind in den letzten Jahren unprofitabel geworden.
+- Saisonale Handelsstrategien für Rohstoff-Futures sind weiterhin profitabel.
+- Saisonale Handelsmodelle gehören neben Mean Reversion, Momentum, Regimewechseln, Stationarität, Kointegration, Faktormodellen und Hochfrequenzhandel zum beschriebenen Werkzeug der Statistical Arbitrage.
+- Zuckergewinnung, Dünger und landwirtschaftliche Geräte gelten als von der Quartalsberichtspflicht ausgenommen oder nehmen sich selbst aus, weil ihre Ergebnisse saisonaler Natur sind.
+- Saisonale Schwankungen lassen sich verbergen, indem quartalsweise ein gleitender Gewinn über zwölf Monate veröffentlicht wird. Das tut die Continental Can Company.
+- Im März 1936 schlug die New Yorker Börse vor, alle notierten Gesellschaften sollten dieses Zwölfmonatsverfahren statt der üblichen Quartalsgewinne nutzen. Nach großem Widerstand wurde der Vorschlag im nächsten Monat zurückgezogen.
 
 ## Funktionsweise
 
@@ -122,11 +135,17 @@ aktualisiert: 2026-12-11
 
 ## Regeln und Kriterien
 
+- Benzin: den Future kaufen, der im Mai ausläuft, etwa Mitte April, und bis Ende April verkaufen. Der Trade war bis zum Schreiben im April 2008 in den letzten 11 Jahren profitabel und stützt sich auf die nahende Sommerfahrsaison in Nordamerika.
+- Die konkrete Regel kauft einen Kontrakt RB, unverbleites Benzin an der NYMEX, zum Schluss am 13. April oder am nächsten Handelstag bei Feiertag und verkauft zum Schluss am 25. April oder am vorherigen Handelstag bei Feiertag.
+- Erdgas: den Juni-Kontrakt gegen Ende Februar kaufen und bis Mitte April verkaufen. Die Nachfrage steigt zum Sommer, weil Kraftwerke Strom für Klimaanlagen brauchen. Der Fließtext nennt 13 aufeinanderfolgende profitable Jahre.
+- Die Sidebar geht eine Juni-NG-Position an der NYMEX zum Schluss am 25. Februar ein, oder am nächsten Handelstag bei Feiertag, und aus am 15. April, oder am vorherigen Handelstag bei Feiertag.
 
 ## Risiken und Grenzen
 
 - Zustandsraummodelle sind eine Alternative für saisonale Reihen, doch die geschätzten Komponenten sind nicht eindeutig und hängen von Spezifikation und Nebenbedingungen ab.
 - seasonalTrig in SsfPack liefert eine andere Zerlegung derselben Reihe; für die Prognose ist die Wahl unerheblich, sofern die Zerlegung gültig ist.
+- Der Mini-Benzin-Future QU hat die halbe Größe von RB und ist illiquide. Die Recherche ist von den monatlichen Saisontrades von Paul Kavanaugh bei PFGBest.com angeregt; weitere Muster stehen bei Fielden 2005 und Toepke 2004.
+- Erdgas-Futures sind notorisch volatil. Amaranth Advisors verlor 6 Milliarden Dollar, die Bank of Montreal 450 Millionen. Der Text rät zu geringerem Kapital über den Mini QG mit halber Größe des vollen NG.
 
 ## Beispiele
 
@@ -146,9 +165,13 @@ aktualisiert: 2026-12-11
 - Die US-Erdgasförderung sitzt an der nördlichen Küste des Golfs von Mexiko. Ein großer Hurrikan kann den Betrieb stören.
 - Oktober-Optionen verfallen gegen Ende September und erfassen die Volatilität auf dem Höhepunkt der Hurrikansaison. Deshalb handeln sie dauerhaft zu höherer impliziter Volatilität.
 - Der Kauf von Juli-Magerschweinen und der Verkauf von Juni-Magerschweinen am 9. März, gehalten bis zum 8. Mai, war von 1993 bis 2008 in 100 Prozent der Fälle erfolgreich, nach dem CME Group Commodity Products, 2008 Moore Research Report, Pork.
+- Benzin, Gewinn und maximaler Drawdown ab dem Einstieg in Dollar, 2007 und 2008 echte Trades als 2 mal QU: 1995 Gewinn 1037 Drawdown 0; 1996 Gewinn 1638 Drawdown minus 2226; 1997 Gewinn 227 Drawdown minus 664; 1998 Gewinn 118 Drawdown 0; 1999 Gewinn 197 Drawdown minus 588; 2000 Gewinn 735 Drawdown minus 315; 2001 Gewinn 1562 Drawdown 0; 2002 Gewinn 315 Drawdown 0; 2003 Gewinn 1449 Drawdown minus 38; 2004 Gewinn 361 Drawdown minus 907; 2005 Gewinn 6985 Drawdown minus 25; 2006 Gewinn 890 Drawdown 0; 2007 Gewinn 2286 Drawdown minus 9816; 2008 Gewinn 4741 Drawdown 0.
+- Erdgas, Gewinn und maximaler Drawdown in Dollar, 2008 echter Trade als 4 mal QG: 1995 Gewinn 1970 Drawdown 0; 1996 Gewinn 3090 Drawdown minus 630; 1997 Gewinn 450 Drawdown minus 430; 1998 Gewinn 2150 Drawdown minus 1420; 1999 Gewinn 4340 Drawdown minus 370; 2000 Gewinn 4360 Drawdown 0; 2001 Gewinn 2730 Drawdown minus 1650; 2002 Gewinn 9860 Drawdown 0; 2003 Gewinn 2000 Drawdown minus 5550; 2004 Gewinn 5430 Drawdown 0; 2005 Gewinn 2380 Drawdown minus 230; 2006 Gewinn 2250 Drawdown minus 1750; 2007 Gewinn 800 Drawdown minus 7470; 2008 Gewinn 10137 Drawdown minus 1604.
 
 ## Unterschiedliche Quellenpositionen
 
+- Zum Benzin sagt der Fließtext, der Trade sei in den letzten 11 Jahren bis April 2008 profitabel gewesen. Die Sidebar sagt, historisch sei seit 1995 jedes Jahr ein Gewinn entstanden.
+- Zum Erdgas nennt der Fließtext 13 aufeinanderfolgende profitable Jahre, die Sidebar 14 aufeinanderfolgende Jahre zum Zeitpunkt des Schreibens. Die Tabelle läuft von 1995 bis 2008.
 
 ## Eigene Erkenntnisse
 

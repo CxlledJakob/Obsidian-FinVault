@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Position Sizing
@@ -96,6 +96,11 @@ aktualisiert: 2026-12-01
 - Conversions und Reversals werden wegen ihres geringen Risikos oft in sehr großer Stückzahl gemacht. Wer beim Pin-Risiko falsch liegt, steht am Tag nach dem Verfall nicht mit einem oder zwei, sondern mit vielen ungedeckten Basiskontrakten long oder short.
 - Nähert sich der Verfall und liegt der Basiswert nahe 100, ist bei einer großen Zahl von Juni-100-Conversions oder Reversals der vernünftige Weg, das Pin-Risiko durch eine kleinere Position zu senken. Wer nicht verkleinert, gerät unter wachsenden Druck, viele riskante Kontrakte noch vor dem Verfall zu schließen.
 - Zwei Deltas long oder short beunruhigen unter normalen Umständen wenige Händler. 300 der Beispiel-Conversions haben ein Deltarisiko von 300 × +2 = +600, entsprechend sechs zusätzlichen Long-Futures. Das Risiko sind die Zinsen auf Gutschrift oder Belastung aus der Bewegung des Futures.
+- Eine der schwierigsten Fragen ist, wie viel Risiko man eingeht; dazu gehört, wie groß eine Position sein darf und was das für die Streuung bedeutet.
+- Value-Investoren sollen die Bestände in den besten Ideen konzentrieren.
+- Greenberg findet selten eine Aktie, die seinen Kriterien genügt; findet er eine, baut er eine große Position, nie weniger als 5 Prozent des Vermögens und oft bis zu 25 Prozent.
+- Sorgfältige Recherche ergibt selten einen klaren Fall, eine große Position zu kaufen.
+- Nach dem Fall von LabCorp von 34 auf bis zu 18 Dollar verdreifachte Chieftain die Position zu Preisen, die sich als Schnäppchen erwiesen.
 
 ## Funktionsweise
 
@@ -232,6 +237,23 @@ aktualisiert: 2026-12-01
 - Liegen alle Optionen nahe am Geld und verfallen gleichzeitig, ist das Spread-Delta umso größer, je weiter die Strikes auseinanderliegen. Bei sehr tief im Geld oder sehr weit aus dem Geld liegenden Spreads liegen beide Deltas nahe 100 oder 0, und der Strike-Abstand ändert das Gesamt-Delta kaum.
 - Sind die Deltas weit aus dem Geld oder tief im Geld sehr klein, entsteht die gewünschte Richtung erst durch viele Durchführungen. Der 115/120-Call-Spread bei Basispreis 100 ist deshalb billig und oft wiederholbar; über 120 erreicht er 5,00.
 - Die Stückzahl darf nicht allein den Theoretical Edge hochskalieren. Spread 2 von 10 mal 20 auf 50 mal 100 zu verfünffachen verfünffacht den Edge von 1,80 auf 9,00, ohne dass der Spread dadurch die bessere Strategie wäre.
+- Die Stückzahl einer Order wird an die Liquidität gebunden. Als Faustregel bleibt jede Order bei höchstens 1 Prozent des durchschnittlichen Tagesvolumens.
+- Zusätzlich wird die Größe mit der Marktkapitalisierung skaliert, nicht linear. Linear wäre das Gewicht der größten Large Cap etwa das 10.000-Fache der kleinsten Small Cap und nähme den Diversifikationsnutzen. Das Verhältnis soll bei erfüllter Volumengrenze nicht über etwa 10 liegen.
+- Ein Kapitalgewicht proportional zur vierten Wurzel der Marktkapitalisierung hält diese Grenze.
+- Institutionelle Händler handeln typischerweise keine Aktien unter 5 Dollar. Für festes Kapital sind mehr Stücke nötig, die Provision steigt, und der prozentuale Bid-Ask-Spread ist weiter.
+- Risikomanagement verlangt, die Positionsgröße bei jedem Verlust zu senken, auch wenn der Verlust damit realisiert wird. Optimaler Hebel verlangt zugleich, die Positionsgröße zu erhöhen, wenn die Strategie Gewinne erzeugt.
+- Bei SPY und Kelly-Hebel 2,528 werden aus 100.000 Dollar Cash 252.800 Dollar Position. Nach 10 Prozent Verlust, Eigenkapital 74.720 Dollar, ist die Position sofort auf 188.892 Dollar zu kürzen.
+- Half-Kelly verkleinert die Verkäufe, die das Risikomanagement bei Verlusten auslöst.
+- Wechselt die Zahl der Signale von Tag zu Tag, setzt Kelly die maximale Zahl der Positionen und das maximale Kapital. Darunter zu bleiben ist sicherer.
+- Der Hebel ist der kleinere aus Half-Kelly und der Grenze aus erträglichem Einperioden-Drawdown geteilt durch den größten historischen Einperiodenverlust. Am 19. Oktober 1987 verlor der S&P 500 etwa 20,47 Prozent an einem Tag. Bei 20 Prozent erträglichem Tages-Drawdown liegt die Grenze bei etwa 1, Half-Kelly bei 1,26.
+- Auf Retail-Konten deckelt der Gesamt-Hebel bei 2 über Nacht und bei 4 intraday die Summe der Positionshebel.
+- Psychologische Vorbereitung beginnt mit kleinem Portfolio und skaliert erst danach gemäß Kelly. Bis dahin bleiben Modell, Software, operative Abläufe sowie Geld- und Risikomanagement vollständig zu testen.
+- Die Portfoliogröße bleibt jederzeit unter Kontrolle. Gier schiebt nach ersten Erfolgen zu schnell Kapital nach, Verzweiflung schiebt frisches Kapital zur Verlustaufholung nach.
+- Wie viel man selbst von den attraktivsten Gelegenheiten bequem besitzt, wird von der Furcht begrenzt, Pech zu haben oder falsch zu liegen, obwohl man von guten Ideen voll profitieren will.
+- Wer gut von schlecht unterscheiden kann, kann auch großartig von gut unterscheiden.
+- Selbst wenn die Chancen stark günstig sind, ist es unklug, das ganze Geld auf einen einzigen Dreh zu setzen.
+- Bei einem Roulette von 19 zu 18 für den Kunden sind die Vorteile gering, wenn alles auf einer Zahl liegt.
+- Zum vollen errechneten Wert zu kaufen enthält eine spekulative Komponente, analog zum Überqueren einer Brücke mit Höchstlast.
 
 ## Risiken und Grenzen
 
@@ -250,6 +272,7 @@ aktualisiert: 2026-12-01
 - Die Rendite je investiertem Dollar sinkt, wenn das verwaltete Vermögen steigt, vor allem weil gute Anlageideen knapp sind.
 - Für große Verwalter fallen dadurch Tausende kleinere Firmen unabhängig vom einzelnen Wert aus der Anlageprüfung.
 - Anpassungen, die nur den Theoretical Edge erhöhen, vergrößern die Position. Aus 20 verkauften 95/105-Strangles werden im Beispiel 48 Puts mal 31 Calls. Ein neues Konto soll solche vergrößernden Anpassungen vermeiden. Irgendwann muss die Größe sinken, auch wenn dabei Edge aufgegeben wird, oder die Anpassung erfolgt im Basiswert.
+- Politische Instabilität sowie Währungs-, Zins- und Konjunkturrisiken begrenzen die Kapitalbindung in einzelnen Ländern, auch bei starker Unterbewertung.
 
 ## Beispiele
 
@@ -276,6 +299,7 @@ aktualisiert: 2026-12-01
 - Diagonale Spreads werden oft eins zu eins gehandelt, eine langfristige Option je kurzfristiger. Sie können mit ungleicher Zahl langer und kurzer Kontrakte im Verhältnis gestellt werden.
 - Bei einer Volatilitätsschätzung von 25 Prozent und einem 2-mal-1-Ratio-Spread mit impliziter Volatilität 23 Prozent, also nur zwei Prozentpunkten Fehlermarge, bleibt die Größe klein, etwa zehnmal, also 20 mal 10. Hat derselbe Spread eine implizite Volatilität von 18 Prozent, sieben Punkte Marge, und ist eine so niedrige Volatilität extrem selten, kann die Größe auf etwa 100 mal 50 steigen.
 - Der Butterfly braucht für einen vergleichbaren Edge die Größe 100 mal 200 mal 100. Tragen die Mai-46-, 48- und 50-Puts diese Größe nicht, ist das Gewinnziel so nicht erreichbar; mit der Größe werden die Preise ungünstiger, und beim Retail-Kunden steigen die Transaktionskosten.
+- LTCM riskierte weit mehr, als es sich leisten konnte zu verlieren, und wurde ausgelöscht.
 
 ## Unterschiedliche Quellenpositionen
 

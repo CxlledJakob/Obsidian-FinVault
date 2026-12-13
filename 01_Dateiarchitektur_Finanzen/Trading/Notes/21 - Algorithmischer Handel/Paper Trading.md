@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Paper Trading
@@ -26,6 +26,16 @@ aktualisiert: 2026-10-30
 - Paper Trading dauert so lange, bis genug Evidenz vorliegt, dass die Strategie wie erwartet arbeitet.
 - Die Stufe folgt auf das Embargo.
 - Erst die anschließende Graduation lässt die Strategie eine echte Position führen, allein oder als Teil eines Ensembles.
+- Paper Trading ist der ultimative Out-of-Sample-Test. Das Modell auf tatsächlich ungesehenen Daten laufen zu lassen, ist der verlässlichste Test außer dem echten Handel.
+- Es erlaubt einen ehrlichen Out-of-Sample-Test, deckt oft Look-ahead-Fehler im Programm auf und macht auf operative Fragen aufmerksam. Die Ausführung steht in Kapitel 5.
+- Nach dem Bau des automatischen Handelssystems ist es auf einem Paper-Trading-Konto zu testen, sofern der Broker eines bereitstellt.
+- Der Hauptnutzen ist, Softwarefehler des ATS zu finden, ohne viel echtes Geld zu verlieren. Praktisch ist das der einzige Weg dazu.
+- Oft tritt beim Paper Trading ein grober Look-ahead Bias zutage: ein entscheidendes Datum ließ sich vor der Order nicht beschaffen. Dann beginnt der Entwurf von vorn.
+- Paper Trades und P&L werden mit den theoretischen Trades und dem P&L des Backtests auf den jüngsten Daten verglichen. Liegt die Differenz nicht an Transaktionskosten einschließlich erwarteter Ausführungsverzögerung, hat die Software wahrscheinlich Fehler.
+- Paper Trading liefert Intuition über die P&L-Volatilität, das typisch gebundene Kapital, die Trades pro Tag und operative Schwierigkeiten einschließlich Datenproblemen. Ein Backtest zeigt die operativen Schwierigkeiten nicht.
+- Paper Trading über einen Monat oder länger kann Data-Snooping-Bias aufdecken, weil es ein echter Out-of-Sample-Test ist.
+- Die Beachtung des Paper-Systems lässt mit der Zeit nach. Vernachlässigung und Bedienfehler drücken die Performance, sodass Data-Snooping-Bias gewöhnlich erst mit wenig echtem Kapital erkannt wird.
+- Paper Trading schätzt die Transaktionskosten realistischer.
 
 ## Funktionsweise
 
@@ -33,6 +43,8 @@ aktualisiert: 2026-10-30
 ## Voraussetzungen
 
 - Die Beförderung aus dem Embargo setzt voraus, dass die Performance auf Daten nach dem Backtest-Ende mit den Backtest-Ergebnissen konsistent ist.
+- Ohne Paper-Trading-Konto des Brokers lässt sich eine API kaum testen, ohne echte Verluste zu riskieren.
+- Ohne API ist hochfrequenter quantitativer Handel unmöglich. Die API soll Live-Daten empfangen, Orders erzeugen und sie automatisch zur Ausführung ins Konto schicken.
 
 ## Anwendung im Trading
 
@@ -42,12 +54,17 @@ aktualisiert: 2026-10-30
 
 ## Regeln und Kriterien
 
+- Wird eine veröffentlichte Strategie nur nachgerechnet und werden ihre Parameter auf der Spanne zwischen Veröffentlichung und eigenem Test nicht optimiert, ist diese Spanne ein echtes Out-of-Sample und so gut wie Paper Trading.
+- Die Vorbereitung der Orders vor der Eröffnung ist eng bemessen. Im Beispiel dauerten Laden und Parsen aller historischen Daten etwa 20 Minuten und die Übermittlung aller Orders etwa 15 Minuten. Hängt die Strategie von Daten oder Nachrichten vor der Eröffnung ab, die höchstens 35 Minuten alt sein dürfen, braucht es eine andere Ausführungsumgebung oder eine geänderte Strategie. Diese Zeitgrenzen werden erst im Paper Trading sichtbar.
 
 ## Risiken und Grenzen
 
+- Selbst der sorgfältigste Backtest kann Probleme nicht zeigen, die nach einigen Monaten Paper Trading oder echtem Handel offensichtlich werden. Die Backtest-Fragen lassen sich nach dem Livegang erneut prüfen.
 
 ## Beispiele
 
+- Paper-Trading-Konten bieten nach Kenntnis des Autors Interactive Brokers, Genesis Securities, PFG Futures für Futures und Oanda für den Devisenhandel.
+- Ein Simulator-Konto, Beispiel das Demo-Konto von Interactive Brokers, spielt vergangene Quotierungen so ab, als wären sie Echtzeit. Ein automatisches Programm kann zu jeder Tageszeit gegen diese Quotierungen handeln, um das Programm zu prüfen.
 
 ## Unterschiedliche Quellenpositionen
 

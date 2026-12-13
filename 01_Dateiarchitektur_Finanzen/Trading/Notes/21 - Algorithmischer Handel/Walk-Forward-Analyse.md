@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Walk-Forward-Analyse
@@ -75,6 +75,9 @@ aktualisiert: 2026-11-05
 - Solange der Testsatz nur einmal benutzt wird, sind 15 Prozent annualisierte Rendite dort eine unverzerrte Schätzung; sobald weitere Komplexitätsstufen denselben Testsatz erneut besuchen, entsteht der Data-Mining-Bias, den erst der Validierungssatz korrigiert.
 - Im ungleichen Währungspaar wird die Hedge Ratio an jedem Tag neu aus den vorangehenden 250 Handelstagen mit dem Johansen-Test geschätzt. Mittel und Standardabweichung bleiben bei 20 Tagen, und die ersten 250 Tage zählen nicht zur ausgewiesenen Performance.
 - Dieses feste Fenster von 250 Tagen wurde gewählt, weil es im Nachhinein bessere Ergebnisse lieferte als ein Lookback von 20 Tagen für die Hedge Ratio.
+- Ein strengeres Out-of-Sample-Verfahren optimiert die Parameter gleitend. Sie passen sich fortlaufend an die sich ändernden historischen Daten an, und der Data-Snooping-Bias bezüglich der Parameter entfällt.
+- In einem parameterlosen Modell werden Lookback, Schwellen und ähnliche Größen in einem gleitenden Lookback-Fenster dynamisch optimiert und sind keine festen Eingaben.
+- Im Backtest ist eine mehrdimensionale Optimierung für jeden historischen Bar oft noch schwerer, als alle Parameter rechtzeitig vor der nächsten Order zu optimieren.
 
 ## Voraussetzungen
 
@@ -106,6 +109,7 @@ aktualisiert: 2026-11-05
 - Eine Aktienstrategie, die ab dem 1. Januar 2007 per Walk-Forward auf S&P-500-Daten getestet wird, wird bis zum 15. März 2009 durch die Mischung aus Rallyes und Verkäufen auf markneutral und niedrige Konfidenz trainiert; danach dominiert die lange Rallye, und am 1. Januar 2017 überwiegen die Kaufprognosen.
 - Dieselbe Information rückwärts, vom 1. Januar 2017 zum 1. Januar 2007, ergäbe eine ganz andere Leistung, weil dann eine lange Rallye von einem scharfen Ausverkauf gefolgt wäre.
 - Wer eine bestimmte Folge ausnutzt, kann mit einer per Walk-Forward ausgewählten Strategie auf eine Niederlage zusteuern.
+- Der Autor hat solche Modelle selten gehandelt. Das fast parameterlose Regime-Switching-Modell in Beispiel 7.1 wurde auf Alphacet Discovery in wenigen Minuten gebacktestet. Einige Parameter blieben aus Zeitmangel außerhalb der Optimierung, nicht weil es technisch nicht ging.
 
 ## Unterschiedliche Quellenpositionen
 

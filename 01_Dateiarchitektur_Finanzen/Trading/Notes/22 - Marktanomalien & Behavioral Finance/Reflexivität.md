@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Reflexivität
@@ -76,6 +76,8 @@ aktualisiert: 2026-12-01
 - Eine weitere Form liegt vor, wenn die Leitung die Kurse ihrer Papiere statt der Geschäftsgrundlagen als bestimmenden Bewertungsfaktor akzeptiert. Hält sie einen gedrückten Kurs für den zutreffenden Wert, kann sie in einer Zweitplatzierung oder Fusion so billig Aktien ausgeben, dass die bestehenden Anteile erheblich verwässert werden und der Markt recht behält.
 - Hängt ein Reorganisationsplan von Werten ab, die Gläubiger realisieren sollen, und sind die Märkte gedrückt, kann es unmöglich werden, vereinbarte Werte zu erzeugen, die von geschätzten Marktpreisen der neuen Schuld und des neuen Eigenkapitals abhängen. Im Kreis kann das die Kurse der insolventen Firma noch weiter drücken.
 - Reflexivität ist bei den meisten Papieren die meiste Zeit ein kleiner Faktor, gelegentlich aber wichtig. Sie ist ein Joker, bestimmt nicht durch die Geschäftsgrundlagen, sondern durch die Finanzmärkte selbst.
+- Kapital, das in eine Anlageklasse fließt, kann reflexiv die Fähigkeit beeinträchtigen, die historisch attraktiven Renditen dieser Klasse weiter zu erzeugen.
+- Renditen wohnen einer Anlageklasse nicht inne; sie entstehen aus den Fundamentaldaten der Geschäfte und dem Preis, den die Anleger zahlen.
 
 ## Funktionsweise
 

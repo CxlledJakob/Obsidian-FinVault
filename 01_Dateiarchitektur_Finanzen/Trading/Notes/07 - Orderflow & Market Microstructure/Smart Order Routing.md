@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/07 - Orderflow & Market Microstructure/07 - Orderflow & Market Microstructure|07 - Orderflow & Market Microstructure]]"
 weitere_hauptthemen: []
 unterthema: "Mikrostruktur"
@@ -10,13 +10,11 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Smart Order Routing
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
@@ -26,6 +24,8 @@ aktualisiert: 2026-10-26
 
 ## Funktionsweise
 
+- Die Execution-Engine Sigma X der Plattform REDIPlus von Goldman Sachs leitet Orders sowohl in das interne Crossing-Netz als auch an externe Liquiditätsanbieter.
+- Ein Broker kann einen oder mehrere Dark-Pool-Anbieter nutzen, nur sein internes Crossing-Netz, oder kein alternatives Handelssystem.
 
 ## Voraussetzungen
 
@@ -35,12 +35,15 @@ aktualisiert: 2026-10-26
 
 ## Regeln und Kriterien
 
+- Ob der bessere Kurs höhere Kommissionen trägt, lässt sich kaum sagen, ohne gleichzeitig bei mehreren Brokern zu handeln und die tatsächlichen Ausführungskosten zu vergleichen.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Genannte Dark-Pool-Anbieter sind Liquidnet und Posit von ITG. Deren Orders werden nicht als Bid und Ask angezeigt. Sie stammen aus institutionellen Orders abseits der Börsen oder aus dem Kreuzen interner Kundenorders.
+- Über dieses Routing lag der Ausführungskurs oft um mehr als ein paar Cent je Aktie besser als bei Interactive Brokers, genug, um die höheren Kommissionen auszugleichen.
 
 ## Unterschiedliche Quellenpositionen
 

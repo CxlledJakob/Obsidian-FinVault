@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Limits to Arbitrage
@@ -225,6 +225,16 @@ aktualisiert: 2026-12-01
 - Leih- und Anlagesatz sind für die meisten Händler nicht gleich. Die Differenz kennt das Modell nicht; je größer sie ist, desto unzuverlässiger werden die Modellwerte, auf denen die Arbitrage beruht.
 - Ohne die angenommene unbegrenzte Kreditlinie kann eine erhöhte Margin die Position vor Verfall zur Glattstellung zwingen. Alle Modelle, auch solche mit Frühausübung, nehmen an, der Händler könne bis zum Verfall halten. Dadurch werden die Arbitragewerte des Modells weniger verlässlich.
 - Ein Tageslimit kann den Future sperren, eine Circuit Breaker den Aktienhandel anhalten. Die gegenläufige Seite ist dann nicht frei ausführbar. Mögliche Umgehungen sind der Kassamarkt, ein Spread, dessen eine Seite nicht gesperrt ist, oder synthetische Futures über einen offenen Optionsmarkt.
+- Die Dezimalisierung verringert die Reibungen in der Preisfindung. Statistical Arbitrageure handeln überwiegend als Market Maker und ziehen ihre Gewinne aus diesen Reibungen und Ineffizienzen, nach Andrew Sterge im Columbia-Seminar Where Have All the Stat Arb Profits Gone? im Januar 2008.
+- Vor der Abschaffung im Juni 2007 verlangte die SEC für einen Leerverkauf einen Plus-Tick oder Zero-Plus-Tick. Ein im Backtest profitabler Short war dann nicht oder nur mit großem Slippage ausführbar.
+- Auch ohne Plus-Tick-Regel sind besonders Small Caps und Titel mit geringer Liquidität oft hard to borrow. Leiht niemand die Aktie, meist ein großer Publikumsfonds oder andere Brokerkunden, kommt der Short nicht zustande, und ein historisch profitabler Short kann unausführbar gewesen sein.
+- Graham und Dodd wiesen die Effizienzmarkthypothese zurück, bevor sie einen Namen hatte. Wäre der Markt effizient, wie es die akademische Theorie will, wäre der heutige Preis die beste Schätzung des wahren Werts eines Papiers. Sie sahen den Preis häufig neben dem wahren Wert und zugleich eine Tendenz, dass sich die Abweichungen korrigieren (S. 69–70).
+- Im Distressed Investing scheitert diese Korrektur häufiger. Gerät ein Unternehmen in Not, drängen viele erzwungene Verkäufer zu den engen Ausgängen, und es gibt nicht genug Käufer, um die Tür zu weiten und den richtigen Preis zu halten.
+- Hörte eine Aktie auf, Dividende zu zahlen, waren viele institutionelle Halter durch ihre Satzungen zum Verkauf gezwungen. Dasselbe gilt heute für Anleihen, wenn der Kupon ausbleibt. Auch Institute, die rechtlich nicht verkaufen müssen, tun es oft. Bei vielen ist die Workout-Abteilung das Telefon: abheben und verkaufen.
+- Gerade wenn der High-Yield-Abstand weit ist und große Gelegenheiten offenstehen, ist es äußerst schwer, Kapital aufzunehmen. Sobald der Abstand enger wird und die Gelegenheiten weniger werden, fließt das Geld. Leon Levy: Hat man die Ideen, bekommt man das Geld nicht; bekommt man das Geld, hat man die Ideen nicht.
+- Kurse und Renditen werden nicht durch eine genaue mathematische Berechnung des erwarteten Risikos bestimmt, sondern hängen von der Beliebtheit der Emission ab (S. 164). Die anscheinende Fehlbewertung ist damit kein Rechenergebnis, das sich mechanisch ausnutzen ließe.
+- Leon Levy riet Anfängern anzunehmen, dieselben Entscheidungen würden gleichzeitig in Hunderten von Büros im ganzen Land getroffen. Technische Fortschritte und die Demokratisierung der Finanzen machen den Markt wohl effizienter als 1940, als Kurse nicht sofort über Terminal oder Internet zu verfolgen waren und nicht Tausende von Fachleuten den ganzen Tag um Schnäppchen konkurrierten.
+- Graham sagte 1976, angesichts der enormen Forschung bezweifle er, dass ausführliche Studien unterbewerteter Papiere in den meisten Fällen noch genug überlegene Auswahl erzeugten, um ihre Kosten zu rechtfertigen. Er fürchtete, seine Arbeit habe sich selbst überflüssig gemacht. Kenneth Fisher merkt an, diese Hinwendung zum effizienten Markt sei gerade vor den Computer-Rücktests gekommen, die diese Theorie durchlöcherten.
 
 ## Funktionsweise
 

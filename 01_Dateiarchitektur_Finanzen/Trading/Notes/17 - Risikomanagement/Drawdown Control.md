@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Drawdown Control
@@ -50,6 +50,12 @@ aktualisiert: 2026-11-29
 - Das Parity-Portfolio mit absolutem Momentum hat über die gesamten Daten und je Dekade den niedrigsten Drawdown. Die Abschwächung des Abwärtsrisikos erlaubt Risk Parity, obwohl Festverzinsliche auf höchstens 40 Prozent begrenzt bleiben.
 - Abbildung B.13 zeigt den maximalen Drawdown über 1, 3, 6 und 12 Monate für MSCI US und die 60/40-Portfolios, mit und ohne zwölfmonatiges absolutes Momentum. Abbildung B.14 zeigt den rollierenden Fünfjahres-Maximum-Drawdown, 1979 bis 2012.
 - Jedes einzelne Asset hat über 1974 bis 2012 mit zwölfmonatigem absolutem Momentum einen niedrigeren maximalen Monats-Drawdown.
+- Jede Strategie hat Drawdowns. Sie dauern Minuten oder Jahre. Das Risiko ist so zu führen, dass die Drawdowns erträglich bleiben und der Hebel zugleich das langfristige Vermögenswachstum maximiert.
+- Für Verluste außerhalb der Gauß-Verteilung liefert der Backtest eine grobe Schätzung des größten historischen Einperiodenverlusts. Die Periode ist diejenige, an deren Ende nach Kelly rebalanciert wird, also Woche, Tag oder Stunde.
+- Der größte noch hingenommene Einperioden-Drawdown des Eigenkapitals, geteilt durch diesen historischen Maximalverlust, zeigt, ob selbst Half-Kelly zu groß ist. Genutzt wird stets der kleinere Wert aus Half-Kelly und dem Hebel aus dem schlimmsten historischen Verlust.
+- Der S&P 500 verlor am 19. Oktober 1987, Black Monday, an einem Tag etwa 20,47 Prozent. Wer nur 20 Prozent Tages-Drawdown auf das Eigenkapital hinnimmt, kommt auf einen Höchsthebel von etwa 1. Half-Kelly liegt bei 1,26 und hätte Black Monday nicht überstanden.
+- Das wirklich gefährliche Szenario ist eines, das historisch noch nicht vorgekommen ist. Darüber schweigen die theoretischen Modelle.
+- Ein Stop-Loss verhindert einen katastrophalen Portfolioverlust nicht. Bei einem Katastrophenereignis springen die Kurse unstetig, und die Stop-Orders werden zu viel schlechteren Preisen gefüllt. Der Ausstieg realisiert den Verlust.
 
 ## Funktionsweise
 

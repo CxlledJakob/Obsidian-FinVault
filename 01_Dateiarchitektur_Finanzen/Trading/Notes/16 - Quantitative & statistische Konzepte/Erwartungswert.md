@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Erwartungswert
@@ -677,6 +677,24 @@ aktualisiert: 2026-12-11
 - Die inverse Gamma-Verteilung Ig(α, β) hat den Mittelwert β/(α − 1), vorausgesetzt α > 1, und E(ln X) = ln(β) − ψ(α).
 - Für die verallgemeinerte inverse Gauß-Verteilung mit χ > 0 und ψ > 0 ist E(X hoch α) gleich (χ/ψ) hoch α/2 mal K von λ+α an der Stelle Quadratwurzel(χψ), geteilt durch K von λ an derselben Stelle, für jedes reelle α.
 - Durch den Zeitwechsel auf operationale Zeit hat der transformierte Zählprozess im Mittel einen Schaden je Zeiteinheit, der ursprüngliche Prozess im Mittel Λ(1) Schäden.
+- In der Kelly-Rechnung ist die Rendite jeder Strategie eine Überschussrendite nach allen Finanzierungskosten.
+- Die Mittel m sind einperiodige, einfache, nicht zusammengesetzte und ungehebelte Renditen. Long 1 Dollar Aktie A und short 1 Dollar Aktie B mit 0,10 Dollar Gewinn ergeben m = 0,05, unabhängig vom Eigenkapital des Kontos.
+- Die Optimierung unterstellt, die Renditeverteilung der Strategie i sei gaußsch mit festem Mittel mi und fester Standardabweichung si. Große Verluste treten real deutlich häufiger oder in deutlich größerer Höhe auf, als diese Näherung zulässt.
+- Bei einem geometrischen Random Walk ist die erwartete zusammengesetzte Rendite g = m − s hoch 2 / 2 und nicht die Einperiodenrendite m. Mit arithmetischem Mittel null ist das geometrische Mittel negativ, sofern die Renditen nicht alle identisch sind.
+- Der Erwartungswert der gehebelten zusammengesetzten Wachstumsrate unter Gauß-Annahme ist g(f) = r + f m − s hoch 2 mal f hoch 2 / 2.
+- Die Annahme, günstige und ungünstige Entwicklungen höben sich ungefähr auf, sodass der anfängliche Vorteil solider Analyse in einen schließlichen Durchschnittsgewinn durchschlage, ist trügerisch. Ihre zu bereitwillige Annahme hat Analysten stark in die Irre geführt.
+- Theoretisch sollten die aus der Analyse ausgelassenen unbekannten Faktoren gleiche Chancen haben, günstig oder ungünstig zu sein, und sich langfristig aufheben.
+- In spekulativen Lagen hebt der Vorteil der Insider diese Prämisse auf, weil nicht offengelegte, ihnen aber bekannte Faktoren den scheinbar attraktiven oder den scheinbar teuren Preis erklären können.
+- Selbst ein mathematischer Vorteil aus der Analyse sichert dem Spekulanten keinen Gewinn. Im Einzelfall kann ein Verlust eintreten, und nach Abschluss ist schwer zu sagen, ob der Beitrag des Analysten Nutzen oder Schaden war.
+- Am wichtigsten unter den mechanischen Nachteilen der Spekulation ist die Neigung, dass der durchschnittliche Verlust den durchschnittlichen Gewinn übersteigt, sofern nicht eine bestimmte Handelstechnik befolgt wird, die dem analytischen Ansatz entgegensteht.
+- In Monte Carlo gewinnt der Halter bei Chancen von 19 zu 18 im Durchschnitt einen Dollar von je 37 gesetzten Dollar.
+- Im typischen Fall einer niedrigpreisigen Anleihe, die mehrfach durch Netto-Umlaufvermögen gedeckt ist, übersteigt die Gewinnchance die Verlustchance, und der wahrscheinliche Gewinnbetrag übersteigt den wahrscheinlichen Verlustbetrag.
+- Eine 4-Prozent-Anleihe zu 35 hat eine maximale Kurssteigerung von etwa 70 Punkten oder 200 Prozent. Der durchschnittliche Stammaktienkauf zu 35 lässt sich ohne gefährliche Preisgabe an die Hausse-Psychologie nicht für einen größeren Gewinn halten. Der tatsächlich realisierte Stammaktiengewinn ist gewöhnlich nicht größer als der aus einem spekulativen Senior-Titel.
+- Die eigentlichen spekulativen Werte beginnen ungefähr bei 70, für Anleihen mit einem Kupon von 4 Prozent oder mehr, und bieten eine maximale Wertsteigerung von mindestens 50 Prozent der Kosten. Bei anderen Senior-Titeln können 70 Prozent des normalen Werts die Trennungslinie sein.
+- Angenommen, ein ziemlich großer Teil sorgfältig ausgewählter niedrigpreisiger Anleihen entgeht dem Ausfall, dann übertrifft das Einkommen der Gruppe über die Zeit den Dividendenertrag ähnlich bepreister Stammaktien zweifellos bei Weitem.
+- Beim Roulette übersteigt am Ende die Summe der kleinen Verluste die wenigen großen Gewinne, weil die mathematischen Quoten über die Zeit unerbittlich gegen den Spieler stehen.
+- Dieselbe Rechnung trifft den Aktienhändler: die Kosten des Handelns beschweren die Würfel stark gegen ihn.
+- Wer Aktien neuer oder fast neuer Unternehmungen kauft, hat die Quoten so stark gegen sich, dass er drei Viertel des Geldes ebenso gut aus dem Fenster werfen und den Rest auf der Bank lassen kann.
 
 ## Funktionsweise
 

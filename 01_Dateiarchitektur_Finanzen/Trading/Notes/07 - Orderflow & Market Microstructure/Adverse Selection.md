@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Adverse Selection
@@ -44,6 +44,11 @@ aktualisiert: 2026-12-01
 - Broker werden dafür bezahlt, was sie tun, nicht wie wirksam sie es tun. Kunden wären oft mit provisionsarmen US-Schatzwechseln oder provisionsfreien No-Load-Fonds besser bedient, Broker sind aber finanziell motiviert, hochprovisionshaltige Papiere zu verkaufen und auf diskretionären Konten übermäßig kurzfristig zu handeln, das sogenannte Churning.
 - Im Handel der Wall Street stehen Firma und Kunde oft auf entgegengesetzten Seiten eines Nullsummenspiels.
 - Junk-Bond-Fonds der 1980er lenkten die Augen fast nur auf die attraktive laufende Rendite, während das hohe Kapitalrisiko aus Ausfällen verborgen blieb.
+- In spekulativen Lagen ist durch vergleichende Analyse oft leicht zu sehen, dass eine Gesellschaft im Verhältnis zu den Gewinnen viel niedriger notiert als eine andere im selben Feld, obwohl beide scheinbar ähnliche Aussichten haben. Der niedrige Preis kann auf wichtigen ungünstigen Faktoren beruhen, die nicht offengelegt, den mit der Gesellschaft Verbundenen aber bekannt sind, und umgekehrt bei dem Papier, das über seinem relativen Wert zu notieren scheint.
+- Dieser Vorteil der Insider hebt die Prämisse auf, günstige und ungünstige unbekannte Änderungen glichen sich aus, und er belastet den Würfel gegen den Analysten, der mit einem Teil der ihm verborgenen Fakten arbeitet.
+- Jedes Geschäft hat zwei Seiten. Es hilft, den Gedankengang der Person auf der Gegenseite zu verstehen. Warren Buffett schrieb: Wer seit 30 Minuten am Pokertisch sitzt und nicht weiß, wer der Patsy ist, ist selbst der Patsy.
+- Wer die Mathematik der Instrumente nicht versteht und nicht sieht, wie das Geschäft für die Gegenseite aussieht, kann selbst die uninformierte Seite sein. Abrams hielt es für wahrscheinlich, dass die Gegenseite klüger war als er.
+- Nur weil ein Vermögenswert über- oder unterbewertet ist, ist es nicht notwendig klug, die Fehlbewertung auszunutzen. Versteht der Derivatemarkt die Fehlbewertung des Basiswerts vollständig, hat das Derivat keinen besonderen Vorteil.
 
 ## Funktionsweise
 
@@ -68,6 +73,8 @@ aktualisiert: 2026-12-01
 
 ## Beispiele
 
+- In den späten 1980er Jahren boten Verkäufer Puts auf den Nikkei zu einem bemerkenswert billigen Preis an, während der japanische Markt absurd überbewertet war. Japanische Finanzinstitute schrieben diese mehrjährigen Kontrakte und nahmen die gesamte Prämie sofort als Ertrag, weil sie überzeugt waren, ihr Markt falle nie. Nach dem Zusammenbruch verdienten US-Anleger, als die Puts im Wert stiegen. Die Broker nannten als Gegenseite europäische Institute, die übliche Antwort, wenn sie den wahren Vorgang nicht nennen wollen.
+- Eine Optionsbox aus Kauf der 35er Calls, Verkauf der 40er Calls, Kauf der 40er Puts und Verkauf der 35er Puts ist bei Verfall immer 5 Dollar wert. Wer das nicht durchrechnet, versteht nicht, dass jemand sie für 4,50 Dollar kaufen und die Gegenseite der Patsy sein kann.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Recency Bias
@@ -91,6 +91,40 @@ aktualisiert: 2026-12-01
 - Verschiedene Anlageansätze kommen in Mode und wieder aus der Mode, zeitgleich mit den jüngsten Schwankungen der Ergebnisse ihrer Anwender.
 - Renditen einer kurzen Periode sind vom Glück beeinflusst; fast jeder kann über einen gegebenen Messzeitraum phänomenalen Erfolg erreichen.
 - Aus einem langen mittelmäßigen Rekord lässt sich immer irgendeine günstige Teilperiode herausziehen.
+- Anleger nehmen an, die Märkte von morgen sähen den heutigen sehr ähnlich, und die meiste Zeit tun sie das.
+- Viele behandeln die Renditen einer Anlageklasse, als wären sie dauerhaft.
+- Graham hielt die Große Depression für eine große Anomalie und die Erfahrungen seiner Zeit für einzigartig und kannte die Torheit, die Gegenwart in die unvorhersehbare Zukunft fortzuschreiben.
+- Die Annahme, Stammaktien lieferten künftig, was sie in der Vergangenheit geliefert hatten, teilte er nicht.
+- Trotzdem riet er 1940 Institutionen, die mit dem niedrigen Einkommen hochwertiger festverzinslicher Titel auskommen, sich auf dieses Feld zu beschränken; die bessere Vergangenheit der Aktienindizes rechtfertige das Aktienprogramm für sich nicht.
+- Der Aktienmarkt von 1940 hat klar ausgeprägte Vorlieben, die vor allem auf der Erfahrung der jüngeren Vergangenheit und auf den eher offensichtlichen Aussichten der Zukunft ruhen.
+- Die Bevorzugung größerer Firmen stützt sich auf die Historie seit 1929, die besseren Depressionswiderstand und vollständigere Erholung der Ertragskraft der Führenden zeigt.
+- Soweit man die Zukunft nach der Vergangenheit beurteilt, ist der Ausblick 1940 gegenüber 1924 völlig verwandelt: 1924 galt ein säkularer Produktionsanstieg und ein stetig höheres Normalniveau als selbstverständlich.
+- Der Kursverlauf seit 1933 scheint Inflationsfurcht zu widerlegen, aber die Vergangenheit ist für die Zukunft nicht notwendig schlüssig.
+- Zwischen 1924 und 1929 entstand die Zuversicht, jeder Timingfehler werde durch die Erholung auf immer höhere Niveaus geheilt.
+- Anleger lassen sich vom Gewinntrend verführen; die jüngeren Zahlen wiegen schwerer als der Durchschnitt, und weit genug fortgeschriebene Trends liefern jedes gewünschte Ergebnis.
+- Ein Schlagmann mit Schnitt 0,250, der eine Woche 0,300 trifft, liefert keinen Grund, den höheren Schnitt für die Saison oder das nächste Jahr fortzuschreiben.
+- Die Jahre 1927–1933 sind so außergewöhnlich, dass sie kaum ein gültiger Maßstab für den Nutzen der Analyse sind.
+- Auf den Trend der Gewinne ist zunehmendes Gewicht gelegt worden. Die Finanztheorie schätzt künftige Gewinne, indem sie den vergangenen Trend in die Zukunft fortschreibt und die Fortschreibung zur Bewertung benutzt.
+- Bis der Trend klar erkennbar geworden ist, können die Bedingungen für eine Änderung reif sein. Die Kräfte, die unnormale Prosperität oder Depression nicht andauern lassen, sprechen ebenso gegen ein unbegrenztes Fortbestehen des Trends.
+- Ein Trend ist keine grobe Orientierung wie ein vergangener Durchschnitt, sondern eine bestimmte Vorhersage besserer oder schlechterer Ergebnisse und muss entweder richtig oder falsch sein.
+- Es liegt nahe, Branchen nach ihrem jüngeren Abschneiden, schlechter oder besser als der Durchschnitt, fortzuschreiben. Der Schluss ist oft falsch, weil unnormal gute oder schlechte Bedingungen nicht ewig dauern.
+- Das anlegende Publikum wandte sich von Dividenden, Vermögenswerten und Durchschnittsgewinnen fast ausschließlich dem Gewinntrend zu, also den für die Zukunft erwarteten Gewinnänderungen, weil die Vergangenheit ein unzuverlässiger Führer wurde und die Lockung der Zukunft unwiderstehlich.
+- Steigende Gewinne über nur fünf, vier oder sogar drei Jahre galten als Gewähr ununterbrochenen künftigen Wachstums und als Recht, die Gewinnkurve unbegrenzt nach oben fortzuschreiben.
+- Die akzeptierte Annahme lautete, weil die Gewinne sich einige Jahre in eine Richtung bewegt hatten, würden sie sich weiter in diese Richtung bewegen.
+- Die New-Era-Theorie ließ die vergangenen Unternehmensgewinne außer Acht, soweit sie nicht als Hinweis auf einen künftigen Trend galten.
+- Vor dem Krieg galt schon die Betonung des erwarteten Künftigen statt des vollbrachten Vergangenen als spekulative Haltung: die Zukunft war unsicher und damit spekulativ, die Vergangenheit bekannt und damit die Quelle der Sicherheit.
+- Der Titel Wachstumsfirma, wie er nach 1929 verstanden wurde, beruht in Wirklichkeit auf der Leistung während eines einzigen Zyklus, 1929 bis 1936 bis 1937, und der Anleger kann nicht sicher sein, dass die Unterscheidung über die längere Zukunft hält.
+- Wer jüngere Firmen mit kurzer Expansionshistorie wählt, läuft Gefahr, von einer vorübergehenden Prosperität getäuscht zu werden.
+- Das Gewicht der meisten Aktienanleger und praktisch aller Investmenttrusts liegt auf langfristigem Wachstum, den Aussichten für das nächste Jahr oder dem angezeigten Trend des Marktes selbst.
+- Vertreter des Wachstumsprinzips legen gegenwärtig großes Gewicht auf Industrieforschung und neigen dazu, den Besitz von Forschungseinrichtungen als unerlässliche Bedingung des Fortschritts zu nehmen; Graham verlangt Prüfung mit Skepsis statt schneller Annahme über eine bequeme Verallgemeinerung.
+- Graham und Dodd betonen den Blick auf Durchschnittsgewinne, damit ein jüngeres Jahr abnormaler Leistung nicht irreführt.
+- In Teil V wird davor gewarnt, das Gewicht zu stark auf die kurzfristigen Gewinne zu legen.
+- Die Menge konzentriert sich heute auf isolierte Datenpunkte, die jüngsten Zuckungen des Geschäftsausblicks oder die Meinung im jüngsten Researchbericht und neigt dazu, zu schnell zu handeln.
+- Bei so viel Information werden die Ansichten anderer an die Stelle der eigenen Schlüsse gesetzt.
+- Das Kursniveau der Stammaktien richtet sich mehr nach den laufenden Gewinnen als nach dem langfristigen Durchschnitt. Das erklärt einen guten Teil der weiten Kursschwankungen, die weitgehend den Änderungen zwischen guten und schlechten Jahren folgen.
+- Neben dem laufenden Ausweis legt der Aktienmarkt großes Gewicht auf den angezeigten Gewinntrend. Die Gefahr ist doppelt: der vermeintliche Trend kann sich als trügerisch erweisen, und Bewertungen nach dem Trend gehorchen keinen arithmetischen Regeln und lassen sich zu leicht übertreiben.
+- Der Anstieg von United States Steel auf 126 im März 1937, nach einem Durchschnitt von 45,5 im Jahr 1933, beruhte auf einem einzigen guten Jahr nach sechs schlechten oder mittelmäßigen. Binnen zwölf Monaten stand der Kurs bei 42.
+- Der Analyst darf den jüngsten Zahlen nur dann das Übergewicht gegenüber dem Durchschnitt geben, wenn überzeugende Hinweise vorliegen, dass diese laufenden Ergebnisse anhalten.
 
 ## Funktionsweise
 
@@ -117,6 +151,8 @@ aktualisiert: 2026-12-01
 ## Risiken und Grenzen
 
 - Nahe einem Bracket-Tief legt die jüngste Abwärtsbewegung nahe, der Markt werde das Bracket durchhandeln. Ein Short vor Akzeptanz und Folgeaktivität unter dem Bracket ist deshalb besonders gefährlich.
+- Graham und Dodd hielten die Überbetonung des Oberflächlichen und Vorübergehenden für die Täuschung und den Nemesis der Finanzwelt.
+- 25 Jahre historisch starker Aktienperformance hatten den Markt weit von Schnäppchenpreisen entfernt.
 
 ## Beispiele
 
@@ -124,6 +160,13 @@ aktualisiert: 2026-12-01
 - Japanische Finanzinstitute waren an große und wachsende jährliche Mittelzuflüsse gewöhnt und so überzeugt, der Markt steige weiter, dass sie Puts zu sehr niedrigen Preisen verkauften und einen vorübergehenden Rückgang aus den erwarteten Zuflüssen bezahlen wollten; bis Mitte 1990 fiel der Markt um 40 Prozent.
 - Wird ein zuvor vernachlässigtes Feld populär, wie die Anlage in angeschlagenen Papieren Anfang 1991, besteht die Gefahr, die jüngste Beliebtheit in zu hohe Kaufpreise fortzuschreiben.
 - Michael Milken extrapolierte die Gelegenheit in angeschlagenen und insolventen Papieren auf neu emittierte Junk Bonds, die er selbst platzierte.
+- 1940 rentierten hochwertige Unternehmensanleihen 2,75 Prozent und Blue-Chip-Aktien 5,1 Prozent, und Graham sagte dennoch, Anleihen seien für solche Institutionen die sicherere Wahl.
+- Microsofts Schnitt 1995–2000 lag bei 48 Cent, die jüngeren Jahre deutlich darüber; die Fortschreibung Anfang 2000 auf 1,10, 1,30 und 1,55 Dollar scheiterte, 2002 fiel der Gewinn auf 50 Cent zurück.
+- WaMu hatte die Gewinne neun Jahre in Folge gesteigert und den Kurs in zehn Jahren mehr als verdoppelt; der Vorsitzende lobte die Aufstellung für 2007, obwohl die Bank einräumte, die Wertsteigerungen der letzten fünf Jahre müssten nicht anhalten.
+- Anleger nahmen den Kursanstieg von Coca-Cola als zusätzlichen Beweis für Goizueta, obwohl Talent und Gewinne schon im Kurs steckten, und trieben das Vielfache auf 45.
+- Warenhäuser wurden 1922 wegen der ausgezeichneten Ergebnisse in der Depression 1920 bis 1921 günstig beurteilt und hielten diesen Vorteil danach nicht.
+- LabCorp meldete einen Quartalsgewinn 6 Prozent unter den Schätzungen der Street, und die zu 34 Dollar gekaufte Aktie fiel bis auf 18 Dollar, obwohl das Geschäftsfranchise nach Greenbergs Prüfung intakt blieb.
+- Ende 1993 galt ein anhaltendes Wachstum von über 15 Prozent jährlich bei Coca-Cola als selbstverständlich; von 1996 bis 2002 waren die Gewinne flach.
 
 ## Unterschiedliche Quellenpositionen
 

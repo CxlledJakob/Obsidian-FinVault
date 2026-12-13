@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Teilgewinnmitnahme
@@ -39,6 +39,11 @@ aktualisiert: 2026-10-30
 - Das große Geld liegt in den großen Trends; die Teilrealisierung lässt zu, im Trend zu bleiben, ohne den ganzen Gewinn am ersten Ziel abzugeben.
 - Nicht jedes Setup wird in mehreren Einheiten geführt.
 - Ein Handelsplan mit mehreren Einheiten soll den Nettogewinn über die Zeit erhöhen.
+- Nur bei Bezugsrechts-Warrants gibt es den vierten Weg: den Warrant gegen Kassegewinn veräußern und den ursprünglichen Senior-Titel ohne Warrant behalten. Der Warrant kann direkt verkauft werden, oder der Inhaber bezieht die Aktie und verkauft sie sofort zum ausgewiesenen Gewinn.
+- Dieser Weg erlaubt, den Gewinn aus der spekulativen Komponente zu vereinnahmen und die ursprüngliche Anlageposition zu behalten. Der typische Käufer eines privilegierten Senior-Titels soll vor allem eine solide Anlage suchen und das Privileg nur als zweite Chance auf Gewinn behandeln.
+- Bei einer Wandelanleihe gibt es diesen Weg nicht. Um den Gewinn zu sichern, muss das ganze Papier verkauft werden, und die Mittel brauchen eine neue Anlage. Bei einem Beteiligungstitel schützt nur der Verkauf des ganzen Titels den Hauptgewinn und schafft dasselbe Wiederanlageproblem.
+- Der Inhaber einer Wandelanleihe kann bei hohem Aktienkurs und hoher Stammdividende mit Gewinn verkaufen, halten und von der hohen Stammdividende nichts haben, oder wandeln und damit die Senior-Position opfern, um das höhere Einkommen zu bekommen.
+- Der Inhaber eines Beteiligungstitels kann mit Gewinn verkaufen oder halten und das Beteiligungseinkommen beziehen. Der Inhaber von Bezugsrechts-Warrants kann zusätzlich zeichnen, neues Kapital einsetzen oder den Titel ohne Warrant verkaufen, um die Aktien zu bezahlen; in beiden Fällen übernimmt er das Risiko eines Stammaktionärs, um die hohe Dividende zu erhalten.
 
 ## Funktionsweise
 
@@ -83,6 +88,7 @@ aktualisiert: 2026-10-30
 - Sojabohnen: am 4. Juni die Hälfte an der Medianlinie, der Stop der anderen Hälfte blieb bei 823; am 13. Juli der Rest an der Kanaloberseite, 4287,50 und 9100,50 Dollar je Kontrakt.
 - USD/CAD: die erste Einheit knapp nach der 100-Prozent-APP mit einem Stop 10 Pips über dem Markt, Ausstieg 1,0119 und 114 Pips; die zweite 245 Pips, zusammen 359.
 - Der ES-Tagesshort wurde als eine Position mit 10 Punkten oder 500 Dollar je Kontrakt geschlossen, ohne Teilausstiege.
+- Die Commercial Investment Trust 6,5-Prozent-Preferred von 1925 trug Warrants, die 1929 bis 69,50 Dollar je Vorzugsaktie notierten. Der Verkauf dieser spekulativen Komponente ließ die Vorzugsaktie zurück, die bis zur Kündigung zu 110 am 1. April 1933 Anlagecharakter behielt. Die Stammaktie stand damals umgerechnet bei etwa 50 Dollar je alte Aktie. Wandlung und Behalten der Stammaktie hätten statt eines großen Gewinns einen erheblichen Verlust bedeutet.
 
 ## Unterschiedliche Quellenpositionen
 

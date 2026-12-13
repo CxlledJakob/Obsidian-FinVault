@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Kreditzyklus
@@ -38,6 +38,16 @@ aktualisiert: 2026-12-01
 - In der zweiten Hälfte der 1980er finanzierten Käufer Übernahmen mit Nonrecourse-Junk-Bonds und fast ohne eigenes Geld. Die extreme Schiefe von eigenem Risiko und eigener Belohnung sowie enorme Vorabgebühren motivierten sie, zu viel zu zahlen. Diese Käufer begannen in die Insolvenz zu laufen, weil die Preise überhöht waren.
 - Als Nonrecourse-Finanzierung 1989 und 1990 weniger frei verfügbar wurde, fielen die Bewertungsmultiples auf historische Normen oder darunter. Anleger, die aufgeblähte Übernahmepreise für verlässlichen Private-Market-Value gehalten hatten, erlitten erhebliche Verluste.
 - Zinsschwankungen zeigen eine gewisse Zyklizität. Hohe Zinsen führen zu Wirtschaftsänderungen, die niedrigere Zinsen vorbereiten, und umgekehrt. Den Zyklus vorherzusehen ist fast unmöglich, bevor er Tatsache ist.
+- Ideen, Preise und Kategorien von Anlagewerten haben nach Graham ihre Saisons; die Wertpapieranalyse selbst ist zyklisch und kommt in Mode und aus der Mode.
+- Das Platzen des Hypothekengarantiegeschäfts Anfang der 1930er ist eine Miniatur des oft ruinösen Wettbewerbs, in den Finanzinstitute sich periodisch begeben.
+- In guten Zeiten erlaubt die Wall Street, Schulden aufzunehmen und damit Aktien einzuziehen, was zu einem Übernahmeboom führt. Die Euphorie der Schuldenerzeugungsmaschine führt zum Crash. Dann liefert der Insolvenzinvestor frisches Eigenkapital und zieht Schuld ein, häufig mit Abschlag.
+- Nach Templeton werden Bullenmärkte im Pessimismus geboren, wachsen auf Skepsis, reifen im Optimismus und sterben in der Euphorie. Der Insolvenzinvestor lebt von den Fehlallokationen dieser Bewegung.
+- Der Abstand des Merrill-Lynch-High-Yield-Index zum Fed-Funds-Satz weitete sich von 1989 bis 1991 stark, mit einer gewissen Schwäche der Wirtschaft. Er war im Aktienboom 1998 sehr eng, weitete sich zum Höhepunkt der Dotcom-Blase und explodierte nach deren Platzen. Ende 2002 lag er unter 1.200 Basispunkten, Ende 2003 bei etwa 700, Anfang 2006 unter 400 und Anfang 2007 unter 200.
+- Auf dem weitesten Stand, 1991 oder 2002, werden Anleger für Kreditrisiko reichlich bezahlt. Auf dem engsten, Anfang 2007, ist der Markt zu zuversichtlich, und es wird Zeit zu verkaufen. Bei weiten Abständen lässt sich kaum Kapital aufnehmen; wenn der Abstand eng wird, fließt das Geld, obwohl die Gelegenheiten dann weniger sind.
+- In den 1980ern bestand ein erheblicher Teil des High-Yield-Marktes aus Papieren, die nie direkt an Anleger verkauft, sondern verkaufenden Aktionären in Übernahmepaketen gegeben wurden. Drexel vervollkommnete Nullkuponanleihen und Pay-in-kind-Vorzüge. Zum Jahrzehntende brach der Ramschmarkt zusammen, mehrere Drexel-Geschäfte mit ihm, und Drexel beantragte 1990 selbst die Insolvenz. Die meisten dieser Papiere hatten danach gar keine Wiedergewinnung.
+- Gefallene Engel konnten als gewöhnlich vorrangige Papiere auch in der Insolvenz Anspruch auf Aktiva erheben. Ramsch aus der Erstemission hatte diese Deckung nicht. Es ist etwas anderes, einen gefallenen Engel zu kaufen, als einen Engel zu emittieren, der nie flog.
+- GPA bestellte 1990 700 neue Flugzeuge im Wert von 17 Milliarden Dollar und hatte dadurch etwa 10 Milliarden Dollar Schuld. Der Börsengang 1992 scheiterte im Abschwung der Fluggesellschaften nach dem Golfkrieg von 1991. Die Schuld fiel auf etwa die Hälfte des Nennwerts, den Punkt, an dem Distressed-Investoren einstiegen, zu Renditen von 700 bis 950 Basispunkten über Treasuries, gestützt auf die Flugzeugsicherheiten.
+- GE Commercial Aviation Services rettete GPA und konnte die Schuld mit dem AAA-Rating von General Electric refinanzieren. Die Anleihen wurden ungesicherte Schuld unten in der Bilanz von GE, handelten nahezu zu pari und hatten sich über Nacht nahezu verdoppelt. Ein förmlicher Insolvenzantrag wurde nie nötig.
 
 ## Funktionsweise
 
@@ -54,6 +64,7 @@ aktualisiert: 2026-12-01
 - Ein Fehlschluss der Zusammensetzung macht die einzelwirtschaftlich rationale Cashflow-Politik gesamtwirtschaftlich unmöglich. Die unterstellten 15 Prozent langfristigen Wachstums können nicht für alle Firmen zugleich gelten.
 - Revulsion folgt gewöhnlich auf eine degenerierte Panik, die bisher ausblieb. Die Aktiengewichte bleiben außerordentlich hoch. Ein Lender of Last Resort müsste etwas anderes und Glaubwürdiges tun, etwa Geldmengensteuerung oder Käufe von T-Bonds, und zuvor wird es viel schlimmer.
 - Das wirkt auf die Multiples, die Käufer für Firmen zu zahlen bereit sind. Käufer zahlen bereitwillig höhere Multiples, wenn sie niedrig verzinsliche Nonrecourse-Finanzierung erhalten, als in einer ungehebelten Transaktion.
+- Jüngere aggressive Immobilienanleihe-Organisationen zwangen ältere, Standards zu lockern, Hypotheken liberaler zu vergeben und fällige in höherer Summe zu verlängern; der Nennbetrag stieg auf ein so hohes Vielfaches des Garantiekapitals, dass die Garantie bei allgemeinem Wertverfall nur noch den dürftigsten Schutz bot.
 
 ## Voraussetzungen
 
@@ -85,6 +96,8 @@ aktualisiert: 2026-12-01
 - Japan brauchte fast ein Jahrzehnt, um Kapazität zu vernichten. Die USA bauen den nichtfinanziellen Kapitalstock bereits ab, und der Abbau der frühen 1990er war viel größer als der bisher gesehene. Die Abbildung weist einen Rückgang von 6 Prozent über sechs Quartale und einen von 2 Prozent über drei Quartale aus. Keynes: In der Deflation sind Firmen lang reale und kurz nominale Assets und müssen die Produktion stilllegen.
 - Fernsehsender, lange mit etwa dem Zehnfachen des Vorsteuer-Cashflows bewertet, kamen im Boom auf das Dreizehn- bis Fünfzehnfache.
 - Southland Corporation und Interco verfehlten 1990, nach Jahren hoher Verschuldung, eigene Prognosen um mehr als 50 Prozent.
+- Zwischen den relativ stabilen Referenzperioden 1911–1913, 1923–1925 und 1936–1938 lagen Kriegskollaps, hektischer Wohlstand, Nachkriegszögern, Inflation und tiefe Depression, dann der New-Era-Boom, der große Zusammenbruch und eine unregelmäßige Erholung.
+- Selbst innerhalb dieser drei Jahresfenster nahm die Instabilität zu; der Axe-Houghton-Geschäftsindex schwankte 1936–1938 zwischen 164,9 und 106,0 bei einem Schnitt von 137,0, nach 118,8 bis 94,6 und einem Schnitt von 107,9 in 1911–1913.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Dispositionseffekt
@@ -47,6 +47,9 @@ aktualisiert: 2026-11-29
 - Er gehört mit Anchoring und Herdenverhalten zu den häufigsten Erklärungen für Gewinne aus Momentum und aus Trendfolge. Frazzini (2006) wird dafür angeführt.
 - Gewinne früh mitzunehmen und Verlierer zu lange zu halten stammt aus der Prospect Theory und führt nach dem Text zu Verlusten, weil es das sprunghafte Verhalten der Marktprodukte nicht berücksichtigt.
 - Anleger geben Fehler ungern zu und verdoppeln deshalb in manchen Fällen ihre Einsätze, wenn die Aktien im Kurs fallen.
+- Die natürliche Abneigung des Inhabers, einen großen Verlust hinzunehmen, wird durch die vernünftige Überzeugung verstärkt, er verkaufe das Papier zu einem ungebührlich niedrigen Preis. So sieht er sich fast unvermeidlich gezwungen, gegenüber diesem Papier eine spekulative Stellung einzunehmen.
+- Diese Lage entsteht, seit die Notierungen eine Beeinträchtigung prompt und oft übermäßig abbilden. Der Umtausch in ein besseres Papier verlangt dagegen, einen mäßigen Verlust auf dem verkauften Bestand hinzunehmen und ihn dem gesamten Anlageeinkommen zu belasten.
+- In einer Depression soll der Anleger sich nicht dazu drängen lassen, Bestände mit einer starken Vergangenheit nur wegen eines gegenwärtigen Gewinnrückgangs zu verkaufen.
 
 ## Funktionsweise
 

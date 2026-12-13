@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Liquiditätsrisiko
@@ -240,6 +240,25 @@ aktualisiert: 2026-12-11
 - Der CDS-Markt gehört zu den liquidesten Märkten für kreditrisikobehaftete Papiere; Modelle, die CDS-Spreads als Input nutzen, sind in der Praxis häufig.
 - Kredite an mittlere oder kleine Unternehmen sind ein Musterfall, in dem verwandte Kreditinstrumente relativ illiquide sind und wenig oder keine Preisinformation vorliegt, sodass der versicherungsmathematische Ansatz passt.
 - Werden Kreditmärkte liquider, gewinnt das finanzmathematische Bewertungsparadigma an Gewicht; dieselbe Kreditposition kann dann in Kreditabteilung und Handelsdesk unterschiedlich bepreist werden, und ein solides Risikomanagement muss diese Inkonsistenzen klein halten.
+- Hard to borrow heißt, dass niemand die Aktie verleiht. Der Broker muss sie gewöhnlich von einem großen Publikumsfonds oder von anderen Brokerkunden leihen und dem Händler zum Verkauf weitergeben.
+- Besonders Small Caps und Titel mit geringer Liquidität sind hard to borrow. Ein im Backtest sehr profitabler Short kann daran gescheitert sein.
+- Slippage aus zu langsamer Ausführung liegt teils außerhalb der eigenen Kontrolle: die Software des Brokers arbeitet Orders zu langsam ab, die Order wird gegen Kaufkraft und Risikokriterien geprüft, bevor sie an die Börse geht, oder die Leitung zur Börse ist langsam.
+- Wie viel Kasse eine Gesellschaft halten soll, lässt sich hier nicht nützlich sagen. Der Anleger muss selbst beurteilen, was im Einzelfall nötig ist und wie ernst ein scheinbarer Kassenmangel zu nehmen ist.
+- Finanzielle Schwierigkeiten kündigen sich fast immer durch Bankkredite oder andere bald fällige Schulden an. Selten entsteht eine schwache Finanzlage allein durch gewöhnliche Lieferantenverbindlichkeiten.
+- Sind die Gewinne beträchtlich, wird eine Gesellschaft wegen Bankkrediten selten insolvent.
+- Ein vernünftiger Bankkredit, besonders für saisonalen Bedarf, ist zulässig und erwünscht. Notes oder Bills Payable verlangen aber eine genauere Prüfung als eine saubere Bilanz.
+- Die Rezession 1937 bis 1938 schuf keine mit den beiden vorigen Depressionen vergleichbaren Finanzprobleme der Gesellschaften, obwohl der Aktienkursrückgang in Dollar und in Prozent größer war als 1919 bis 1921. Stokely ist eine Ausnahme. Solche Fälle waren überraschend selten.
+- Verluste, die das Working Capital fast aufzehren, schaffen ein äußerst ernstes Hindernis für die Wiederherstellung der früheren Ertragskraft.
+- Große ausgewiesene Gewinne können mit einer Verschlechterung der Liquidität einhergehen, wenn Anlagen und Vorräte mit kurzfristiger Schuld finanziert werden. Gewinne auf überbewerteten, bankfinanzierten Vorräten sind gefährlich.
+- Bankkredit mittlerer Laufzeit ist ungefährlich, wenn die Umlaufvermögenslage die Darlehen als kurzfristige Verbindlichkeiten tragen könnte oder die Ertragskraft die Refinanzierung einfach macht. Fehlen beide Bedingungen, bedroht ein beträchtlicher Bestand die Dividenden oder die Zahlungsfähigkeit.
+- Kurzfristige Schuld gegenüber Mutter oder Verbundenen ist theoretisch so ernst wie jede andere kurzfristige Verbindlichkeit, wird in der Praxis aber selten zur peinlichen Zahlungsforderung. Zusätzliche Bankkredite neben dieser Schuld können die Dividende dennoch erzwingen auszusetzen.
+- Der niedrige Kurs einer Anleihe oder eines Vorzugs beruht in vielen Fällen auf einem schlechten Markt, der wiederum aus dem geringen Umfang der Emission folgt. Eben dieser geringe Umfang kann aber eine größere innere Sicherheit bewirken.
+- Investmenttrusts haben statistischen Gelegenheiten bei sekundären Gesellschaften wenig Aufmerksamkeit geschenkt, unter anderem weil diese Titel sich in den großen Stücken, die Trusts bevorzugen, schwer kaufen und verkaufen lassen.
+- Ein schwerer Rückgang des Gesamtmarkts trifft alle Aktienkurse, und die weniger umsatzstarken Titel können gegenüber Notverkäufen besonders verwundbar sein. Deshalb ist Zurückhaltung gegenüber wenig bekannten Stammaktien geboten, wenn der Gesamtmarkt gefährlich hoch erscheint.
+- Bei den vorrangigen Papieren in einem langen Insolvenzverfahren lässt das Publikuminteresse stetig nach, und der Kurs sinkt tendenziell mit der Dauer. Die tiefsten Stände werden oft kurz vor der Bekanntgabe eines Reorganisationsplans erreicht.
+- Noch in den 1980er Jahren waren ausländische Märkte nach US-Maß illiquide, und die Handelskosten waren hoch.
+- Auf den meisten ausländischen Märkten bleiben die Kommissionen hoch und fest, und viele dieser Märkte legen auf die Kommissionen noch Gebühren und Steuern. US-Verwahrer verlangen Extraentgelte für die Abwicklung ausländischer Geschäfte und verdienen zusätzlich an den Währungstransaktionen. Ausländische Dividenden kommen typischerweise verspätet und kosten hohe Provisionen bei der Umrechnung in Dollar.
+- Zu den praktischen Hindernissen gehören ungewöhnliche Handelszeiten, die Komplexität der Devisengeschäfte und die Verwahrung ausländischer Papiere. Die Hindernisse haben nachgelassen, seit sich die Märkte außerhalb der USA etwas stärker an globalen Anlegern ausrichten, sie bleiben aber bestehen.
 
 ## Funktionsweise
 
@@ -297,6 +316,18 @@ aktualisiert: 2026-12-11
 - Die Verwertungserlöse betragen in der Aufstellung in Tausend 575.000. Davon haben die erstrangigen Hypothekengläubiger Anspruch auf 200 Millionen Dollar aus dem Verkauf der Anlagen.
 - Bei lebenswichtigen öffentlichen Diensten, etwa Versorgern und Eisenbahnen, wird fast immer reorganisiert statt liquidiert. In der Großen Depression der 1930er Jahre standen viele Bahnen 20 Jahre unter Receivership, bevor eine Reorganisation gelang.
 - Bei der Peel Corp. steigen die Wahrscheinlichkeiten voller Zinszahlung, wenn 1 Million Dollar Kasse zur Verfügung steht, bei der vorrangigen Anleihe von 0,9812 auf 0,9982 und bei der nachrangigen von 0,9671 auf 0,9962.
+- Bei Archer-Daniels-Midland war das Working Capital ohne Vorräte am 30. Juni 1933 minus 2.604.000 Dollar gegen plus 4.731.000 ein Jahr zuvor. Die höheren Verbindlichkeiten waren die übliche saisonale Finanzierung von Getreide und Leinsaat. Die Bilanz von 1933 war nicht beunruhigend.
+- Bei Stokely entstand die große kurzfristige Schuld aus wachsenden Vorräten in einem unprofitablen Markt. Die Bilanz vom Mai 1937 war eine ernste Warnung. Im Oktober 1938 wurde die Vorzugsdividende ausgesetzt, und der Kurs des Titels fiel in jenem Jahr von 21 bei einem Nennwert von 25 auf 10.
+- H. R. Mallinson, 31. Dezember 1929 gegen 1932: Netto-Umlaufvermögen von 2.471.000 auf 357.000 Dollar, Kasse von 526.000 auf 20.000, Forderungen von 1.177.000 auf 170.000, Vorräte von 3.060.000 auf 621.000. Drei Jahre Verlust zusammen 2.218.000.
+- United States Rubber: Working Capital ohne Vorräte von plus 23.000.000 Dollar Ende 1918 auf minus 10.700.000 Ende 1920. Vorräte von 70.700.000 auf 123.500.000, kurzfristige Verbindlichkeiten von 26.500.000 auf 74.300.000. Das Working Capital einschließlich Vorräte stieg von 93.700.000 auf 112.800.000.
+- Plymouth Cordage stärkte die Liquidität 1929 bis 1932 trotz rückläufigem Überschuss: Kasse von 1.721.000 auf 3.784.000 Dollar, kurzfristige Verbindlichkeiten von 982.000 auf 309.000, Netto-Umlaufvermögen ohne Vorräte von 1.895.000 auf 4.143.000, Vorräte von 8.059.000 auf 3.150.000.
+- United Gas wies wegen 26.000.000 Dollar Schuld an die Mutter seit 1930 ständig mehr kurzfristige Verbindlichkeiten als Umlaufvermögen aus und zahlte 1936 bis 1939 dennoch Vorzugsdividenden. 1932 zwangen zusätzliche große Bankkredite zur Aussetzung der vorrangigen Dividende, obwohl die Gewinne etwas höher waren als 1939.
+- Die Electric Refrigeration Building Corporation 6s, fällig 1936, sind ein Beispiel für das Paradox, dass der kleine Umfang einer Emission den Markt schlecht und die innere Sicherheit zugleich größer macht.
+- Tung Sol Lamp Company 4-Prozent-Notes, fällig 1941, notierten 1938 bei 50. Der sehr kleine Umfang der Emission im Verhältnis zu den Mitteln und Gewinnen der Gesellschaft machte die Zahlung offenbar sicher. Sie wurden 1939 vor Fälligkeit gekündigt.
+- 1932 bis 1933 waren sekundäre Titel wie Plymouth Cordage, Pepperell und American Laundry Machinery gegenüber ihrer Statistik extrem billig. Die Trusts mieden solche Gelegenheiten auch wegen der Stückelung, die sie bevorzugen.
+- Die stimmberechtigten Weetabix-Anteile wurden selten oder nie gehandelt. Die stimmrechtslosen Zertifikate, die Russos Kunden hielten, liefen auf OFEX, keiner der Hauptbörsen, und wurden nur nach Vereinbarung gehandelt. Die Spannen zwischen Bid und Offer waren enorm, die Transaktionskosten hoch, und zwei Broker teilten den Handel unter sich.
+- Etwa ein Jahrzehnt lang hatte Russo große Schwierigkeiten, die Abwicklung der gekauften Weetabix-Anteile zu vollenden, und das Einziehen der Dividenden war quälend.
+- Als er mit dem Auslandsinvestment begann, hatten wenige ausländische Firmen ihre Aktien in den USA als American Depositary Receipts gelistet. Viele amerikanische Treuhänder konnten im Ausland praktisch nicht anlegen, weil sie inländische Verwahrung der Anteile brauchen. Manche seiner Kunden dürfen nur ADRs halten. Er selbst investiert sowohl in ADRs als auch in lokale Aktien.
 
 ## Unterschiedliche Quellenpositionen
 

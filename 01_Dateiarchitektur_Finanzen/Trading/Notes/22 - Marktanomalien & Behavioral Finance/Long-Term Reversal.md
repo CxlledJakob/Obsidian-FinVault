@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Long-Term Reversal
@@ -78,6 +78,7 @@ aktualisiert: 2026-11-29
 - DeBondt und Thaler bilden von 1933 bis 1978 jedes Jahr ein Gewinnerportfolio aus 35 Aktien mit dem stärksten Anstieg im Vorjahr und ein Verliererportfolio aus 35 Aktien mit dem stärksten Rückgang und prüfen die folgenden 60 Monate.
 - Die Verliererportfolios schlagen die Gewinnerportfolios in den 60 Monaten nach der Bildung klar; das passt zu Überreaktion und anschließender Korrektur auf langen Renditeintervallen.
 - Im Dezember gebildete Verliererportfolios erzielen deutlich höhere Renditen als im Juni gebildete.
+- Die 44 Studien bei Tweedy, Browne 1992 fanden, dass Aktien, die über drei und über fünf Jahre unterdurchschnittlich liefen, danach jene schlagen, die zuletzt gut gelaufen waren.
 
 ## Funktionsweise
 
@@ -106,6 +107,8 @@ aktualisiert: 2026-11-29
 - Verliererportfolios enthalten eher niedrigpreisige Aktien unter 5 Dollar, die höhere Transaktionskosten verursachen und stärker schiefe Renditen bieten.
 - Die Überschussrenditen kommen von wenigen Aktien mit außerordentlichen Renditen und nicht von beständiger Leistung.
 - Eine Studie schreibt den Großteil der Überschussrenditen der Verliererportfolios den niedrigpreisigen Aktien zu und findet die Ergebnisse empfindlich dagegen, wann die Portfolios gebildet werden.
+- Graham und Dodd warnten davor, das Oberflächliche und Vorübergehende zu überbetonen; das sei zugleich die Täuschung und der Nemesis der Finanzwelt.
+- Wenn das Heute dem Gestern nicht gleicht, sind die meisten Anleger gelähmt.
 
 ## Beispiele
 

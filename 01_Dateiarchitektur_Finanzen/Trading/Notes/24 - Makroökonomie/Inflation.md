@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Inflation
@@ -209,6 +209,13 @@ aktualisiert: 2026-12-11
 - Verdient eine Firma 1,00 Dollar je Aktie im Jahr 2014 und 1,05 Dollar im Jahr 2015, hat sie keine Verbesserung gezeigt, wenn das allgemeine Preisniveau ebenfalls um 5 Prozent gestiegen ist.
 - Änderungen des Preisniveaus sind ein Grund, warum die Marktwerte der Aktiva zu ihren Buchwerten in keiner Beziehung stehen müssen. Steigt die Rendite auf die Gesamtinvestition von 20 auf 21 Prozent, ist deshalb nicht klar, dass eine Verbesserung stattgefunden hat.
 - Ein Nettogewinn einer Periode ist einem identischen Nettogewinn einer anderen Periode nicht gleichwertig, wenn sich das aggregierte Preisniveau geändert hat: 1,00 Dollar je Aktie 2014 und 1,05 Dollar 2015 bedeuten keine Verbesserung, wenn das Preisniveau ebenfalls um 5 Prozent gestiegen ist.
+- Anhaltende Inflation hat die Genauigkeit von Vermögenswerten zu historischen Kosten beschädigt.
+- Zwei Unternehmen mit identischen Vermögenswerten können deshalb sehr verschiedene Buchwerte ausweisen.
+- Smith hielt 1924 selbst den goldgedeckten Dollar für inflationsanfällig und die Gläubiger dadurch strukturell benachteiligt, die Eigentümer von Stammaktien nicht.
+- Der Anleiheinvestor muss drei Probleme zugleich lösen: die Sicherheit von Zins und Kapital, die künftigen Anleiherenditen und -kurse und den künftigen Wert des Dollars.
+- Für den vermögenden Einzelanleger ist die mögliche Inflation ein schwereres Nebenproblem als für den Kleinanleger.
+- Seit 1932 spricht ein starkes Argument des gesunden Menschenverstands dafür, einige Stammaktien als Abwehr gegen Inflation zu halten.
+- Ein erheblicher Aktienbestand entspricht zudem der traditionellen Haltung und Praxis des vermögenden Einzelnen.
 
 ## Funktionsweise
 
@@ -242,6 +249,9 @@ aktualisiert: 2026-12-11
 - Wird der zugrunde liegende Wert kurzfristig direkt zugunsten der Aktionäre realisiert, werden die längerfristigen Kräfte, die den Wert mindern könnten, gegenstandslos.
 - Die Möglichkeit anhaltender Rückgänge des Unternehmenswerts ist ein Dolch ins Herz des Value Investing. Wenn der Wert erheblicher Erosion unterliegen kann, wie groß ist dann ein ausreichender Abschlag?
 - Hyperinflation mag die US-Wirtschaft nie ruinieren, und Depressionen oder Finanzpaniken mag es nur ein- oder zweimal im Jahrhundert geben. Der umsichtige Anleger führt das Portfolio in dem Wissen, dass finanzielle Katastrophen vorkommen können und vorkommen. Der Fluss tritt vielleicht nur ein- oder zweimal im Jahrhundert über die Ufer, und trotzdem kauft man jedes Jahr eine Hochwasserversicherung.
+- Ist der Anleger sicher, dass die Kaufkraft des Dollars erheblich sinkt, soll er Stammaktien oder Rohstoffe den Anleihen vorziehen.
+- Klugheit kann einen Kompromiss nahelegen, der eine Komponente aus Stammaktien oder Sachwerten als Schutz gegen einen ernsten Fall des Dollarwerts einschließt; eine solche Hybridpolitik hat eigene schwierige Probleme, und jeder Anleger muss selbst entscheiden, welches alternative Risiko er lieber trägt.
+- Grahams Schluss, eine Institution solle sich bei ausreichendem Einkommen auf erstklassige Festwerttitel beschränken, lässt sich ändern, wenn weitgehend Einigkeit besteht, dass Inflation abzuwehren ist. Dann darf ein Teil der Mittel außerhalb der Festwerttitel nach den Regeln und der Technik der Wertpapieranalyse verwaltet werden.
 
 ## Risiken und Grenzen
 
@@ -270,9 +280,14 @@ aktualisiert: 2026-12-11
 - Der in Real diskontierte Wert der operativen Assets von Gerdau, zum geltenden Kurs 2,252 Real je Dollar umgerechnet, beträgt 26.315 Millionen Dollar und liegt nahe an der direkten Dollar-Bewertung von 26.996 Millionen Dollar.
 - Im Zahlenbeispiel ist der konventionelle CFROI 11,71 Prozent bei realen Kapitalkosten von 8 Prozent. Die alternative Rechnung mit ökonomischer Abschreibung zum Satz von 8 Prozent ergibt 10,87 Prozent.
 - Healthy Foods in der Aufgabe: Buchwert der Assets 100 Millionen, fünf Jahre alt, über die Zeit 50 Millionen abgeschrieben, durchschnittliche Inflation 2 Prozent je Jahr. Nominale Kapitalkosten 10 Prozent, erwartete Inflation 2 Prozent. Der Vergleich der realen Rendite mit den realen Kapitalkosten entscheidet, ob die bestehenden Investitionen Wert schaffen.
+- Die Renditen von zehn hochwertigen Eisenbahnanleihen lagen im Schnitt 1911–1913 bei 4,09 Prozent, 1923–1925 bei 4,68 Prozent und 1936–1938 bei 3,65 Prozent.
+- 1940 rentierten hochwertige Unternehmensanleihen 2,75 Prozent und Blue-Chip-Aktien 5,1 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 
+- Soweit Inflation im üblichen Sinn möglich bleibt, wird die Politik des typischen Anleihekäufers verwirrender; die Argumente für und gegen eine letztliche Inflation sind beide ungewöhnlich gewichtig, und Graham und Dodd lehnen eine Wahl zwischen ihnen ab.
+- Der Preisverlauf seit 1933 scheint die Inflationsfurcht zu widerlegen, aber die Vergangenheit ist für die Zukunft nicht notwendig schlüssig.
+- Lowenstein vermerkt, die knappe Behandlung des Inflationsrisikos für Anleihegläubiger sei ein Zeichen der Entstehungszeit in der Großen Depression.
 
 ## Eigene Erkenntnisse
 

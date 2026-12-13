@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Beta-Exposure
@@ -29,6 +29,8 @@ aktualisiert: 2026-12-11
 - Beta-Risiko ist das Risikomaß, das passive Anleger vom Analysten verlangen. Quantitative Analysten liefern es mit dem Capital Asset Pricing Model und seinen Varianten. Diese Verfahren heißen Beta-Technologien.
 - Das Regressions-Beta ist die Steigung der Regressionsgeraden der Portfoliorenditen auf die Benchmarkrenditen: Summe von (ri minus r quer) mal (bi minus b quer), geteilt durch die Summe von (bi minus b quer) zum Quadrat.
 - Im CAPM lautet die Regression rp minus rF gleich Alpha plus Beta mal (b minus rF). Jensens Alpha ist der Achsenabschnitt und die um systematisches Risiko bereinigte Überschussrendite.
+- Beta misst das Verhältnis der erwarteten Rendite des Portfolios zur erwarteten Rendite eines Marktindex.
+- Ein marktneutrales Portfolio hat gegenüber einem Marktindex ein Beta nahe null.
 
 ## Kernaussagen
 
@@ -239,6 +241,25 @@ aktualisiert: 2026-12-11
 - Im Einfaktor-Äquikorrelationsmodell Zi = √ρ F + √(1 − ρ) εi ist ρ zugleich die Asset-Korrelation und das systematische Risiko jedes Schuldners der homogenen Gruppe.
 - In der IRB-Formel von Basel II liegt ρ im Intervall (0,12, 0,24) und wird als Asset-Korrelation gelesen. Das Risikokapital der Gegenpartei i ist für den Anpassungsfaktor c = 1 ihr asymptotischer Beitrag zum 99,9-Prozent-VaR in einem Einfaktor-Gauß-Schwellenmodell mit dieser Korrelation.
 - Basel II setzt ρ durch feste Regeln, unabhängig von den wahren Asset-Korrelationen und unabhängig von der Struktur des konkreten Portfolios.
+- Im Fama-French-Dreifaktorenmodell von 1992 hängt die Überschussrendite einer Aktie linear von genau drei Faktor-Exposures ab: dem Beta, also der Sensitivität gegenüber dem Marktindex, der Marktkapitalisierung und dem Verhältnis Buchwert zu Preis.
+- Diese Faktor-Exposures unterscheiden sich nach Aktie und nach Zeitraum.
+- Faktor-Exposures werden oft so normiert, dass ihr Mittel über ein Aktienuniversum null und ihre Standardabweichung 1 ist.
+- Das Beta ist die Sensitivität gegenüber einem gemeinsamen Renditetreiber und damit ein Faktor-Exposure im Sinne der Arbitrage Pricing Theory. Der zugehörige Faktorertrag ist von der einzelnen Aktie unabhängig.
+- Das Fama-French-Dreifaktorenmodell von 1992 setzt die Überschussrendite einer Aktie linear nur von drei Faktor-Exposures abhängig: vom Beta als Sensitivität gegenüber dem Marktindex, von der Marktkapitalisierung und vom Book-to-Price-Verhältnis.
+- Diese Faktor-Exposures unterscheiden sich je Aktie und je Zeitraum und werden oft so normiert, dass ihr Mittel im Universum null und ihre Standardabweichung 1 ist.
+- Die Beta-Faktorrendite ist positiv, weil die meisten Aktien positiv mit dem Marktindex korreliert sind.
+- Hält man Marktkapitalisierung und Buchwert fest, ist die Rendite eines Portfolios oder einer Aktie nach diesem Modell proportional zum Beta.
+- Die Rendite lässt sich steigern, indem man den Hebel erhöht oder indem man über die Auswahl hoch-beta Aktien das Beta erhöht.
+- Ein Niedrig-Beta-Portfolio lässt sich so hoch hebeln, dass sein Beta dem eines Hoch-Beta-Portfolios entspricht.
+- Haben beide Portfolios dieselben durchschnittlichen Marktkapitalisierungen und Buchwerte, sind nach Fama-French auch die durchschnittlichen Renditen gleich. Spezifische Renditen werden dabei ignoriert und verlieren an Gewicht, je mehr Aktien das Portfolio enthält.
+- Zwischen diesen beiden Portfolios soll man nicht indifferent sein. Die Antwort im Text lautet nein.
+- Hält man Marktkapitalisierung und Buchwert fest, ist die Rendite eines Portfolios oder einer Aktie nach dem Fama-French-Dreifaktorenmodell proportional zum Beta.
+- Ein Niedrig-Beta-Portfolio lässt sich höher hebeln, bis sein Beta dem eines Hoch-Beta-Portfolios entspricht. Bei gleichen durchschnittlichen Marktkapitalisierungen und Buchwerten sind die durchschnittlichen Renditen dann gleich. Spezifische Renditen verlieren an Gewicht, wenn die Zahl der Aktien steigt.
+- Bei Kelly-Hebel ist die langfristige zusammengesetzte Wachstumsrate proportional zum Quadrat der Sharpe Ratio und nicht zur Durchschnittsrendite. Bei gleicher Durchschnittsrendite ist deshalb das Portfolio mit dem kleineren Risiko vorzuziehen.
+- Empirische Studien finden, dass ein Portfolio aus Niedrig-Beta-Aktien im Allgemeinen geringeres Risiko und damit eine höhere Sharpe Ratio hat.
+- Der Markt unterbewertet Hoch-Beta-Aktien nach dem Text chronisch. Ein Niedrig-Beta-Portfolio ist vorzuziehen und anschließend so zu hebeln, dass die maximale zusammengesetzte Wachstumsrate erreicht wird.
+- Ein hoch gehebeltes Portfolio aus Niedrig-Beta-Aktien sollte langfristig höheres zusammengesetztes Wachstum erzeugen als ein ungehebeltes Portfolio aus Hoch-Beta-Aktien.
+- In der Zusammenfassung postuliert das Fama-French-Dreifaktorenmodell, dass Aktienrenditen proportional zu Beta und Book-to-Price-Verhältnis und negativ zur Marktkapitalisierung sind.
 
 ## Funktionsweise
 
@@ -294,6 +315,7 @@ aktualisiert: 2026-12-11
 - Value Line und Standard & Poor's nutzen fünf Jahre, Bloomberg zwei. Ein längeres Fenster liefert mehr Daten, die Firma kann ihr Risiko aber geändert haben. Boeing übernahm im Analysefenster Rockwell und McDonnell Douglas und veränderte Geschäftsmix und Risikoprofil.
 - Tages- oder Intraday-Renditen vermehren die Beobachtungen, erzeugen aber einen Nontrading-Bias: In Tagen ohne Handel ist die Rendite null, obwohl der Markt sich bewegt hat, Korrelation und Beta sinken. Kleine Firmen sind stärker betroffen, ihre Tagesbetas nach unten verzerrt. Wochen- oder Monatsrenditen mildern den Bias deutlich; statistisch auch Dimson (1979) sowie Scholes und Williams (1977). Boeing auf zwei Jahren: Wochenbeta 0,88, Monatsbeta 0,96.
 - Der übliche Index ist der Heimatmarkt: DAX, FTSE, Nikkei, NYSE Composite oder S&P 500. Das kann für einen inländischen Investor passen, für einen grenzüberschreitenden ist ein internationales Beta besser. Boeings Beta 1996 bis 2000 gegen den MSCI-Index aus mehreren Ländern beträgt 0,82. S&P 500 und NYSE Composite sind nur unvollkommene Stellvertreter des Marktportfolios, das alle Vermögenswerte enthalten soll.
+- Ein marktneutrales Portfolio braucht doppelt so viel Kapital oder Hebel wie ein reines Long- oder Short-Portfolio.
 
 ## Risiken und Grenzen
 
@@ -320,6 +342,7 @@ aktualisiert: 2026-12-11
 - Wer über dem Markt liegen will, muss fortlaufend unter- oder überbewertete Papiere finden, kaufen oder leerverkaufen und hoffen, dass der Markt bald zustimmt. Effizienzmarktvertreter bestreiten, dass jemand wiederholt Papiere abseits der Security Market Line finde, und werten selbst den Kapitalgewinn daraus nicht als Schlagen des Marktes, weil der Ausgleichsmechanismus ihn ermöglicht habe.
 - Der Analyst verdient die Windfall-Anpassung nur, wenn der Markt seine Einsicht irgendwann teilt. Lernt der Markt nie, λ gleich 0 in allen künftigen Perioden, bleibt ihm nur die höhere Rendite je Risiko gegenüber der Gleichgewichtswahrnehmung des Marktes. Erkennt der Markt gleichzeitig mit ihm, λ gleich 1, sind keine übernormalen Renditen zu erwarten.
 - Die Elastizität der Erwartungen über Gleichgewichtsrenditen bei gegebener Höhe systematischen Risikos ist εx gleich E von (R̃ der nächsten Periode minus Rt) geteilt durch (Rt minus Rt−1).
+- Das ganze Argument setzt gaußsche Renditeverteilungen voraus. Weil die tatsächlichen Verteilungen dicke Ränder haben, ist zu viel Hebel auf gewöhnlich niedrig-beta Aktien mit Vorsicht zu verwenden.
 
 ## Beispiele
 
@@ -392,6 +415,8 @@ aktualisiert: 2026-12-11
 - Im Beispiel 3.36, zehn Dow-Jones-30-Tagesrenditen von 1992 bis 1998 mit der Rendite des Dow-Jones-30-Index als Faktor, haben die vier Technologietitel die höchsten Betas: Hewlett-Packard 1,12, Intel 1,12, Microsoft 1,11 und IBM 1,07.
 - Die übrigen Betas in diesem Beispiel sind Disney 1,03, Wal-Mart 1,02, Coca-Cola 1,01, Philip Morris 0,87, McDonald’s 0,86 und Eastman Kodak 0,77.
 - Der höchste r² in Beispiel 3.36 ist der von Coca-Cola mit 33 Prozent; im Allgemeinen erklärt die Marktrendite etwa 20 Prozent der Variation der Einzelaktienrendite, der niedrigste ausgewiesene r² ist 0,14 bei Eastman Kodak.
+- Edward Qian von PanAgora argumentiert in dem nicht öffentlich verteilten Papier Risk Parity Portfolios, dass 60 zu 40 auf Aktien und Anleihen nicht optimal ist, weil riskante Assets, hier Aktien, übergewichtet sind.
+- Für eine höhere Sharpe Ratio beim selben Risiko wie 60 zu 40 empfiehlt Qian eine Aufteilung von 23 zu 77 und einen Hebel von 1,8 auf das gesamte Portfolio.
 
 ## Unterschiedliche Quellenpositionen
 

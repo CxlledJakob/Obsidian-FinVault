@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Vergleichsunternehmen
@@ -167,6 +167,26 @@ aktualisiert: 2026-12-11
 - War die Dritttransaktion nicht at arm’s length oder handelte der neue Investor überwiegend strategisch und nicht als reiner Finanzinvestor, soll die Bewertung ignoriert oder ein angemessener Abschlag angesetzt werden.
 - Für Firmen, deren Wert überwiegend aus den zugrunde liegenden Assets und nicht aus den Gewinnen stammt, kann die Net-Asset-Methode vorgezogen werden und ohne anwendbare Dritttransaktion die primäre Methode der Branche sein. Die Firma muss das begründen.
 - Im Sample 4 werden alle Beteiligungen des Buy-out-Composites entweder über die jüngste Transaktion oder über ein Gewinn-Multiple bewertet.
+- Durch vergleichende Analyse ist oft leicht festzustellen, dass eine Gesellschaft im Verhältnis zu den Gewinnen viel niedriger notiert als eine andere im selben Feld, obwohl beide scheinbar ähnliche Aussichten haben.
+- Der niedrige Preis des scheinbar attraktiven Papiers kann auf wichtigen ungünstigen, nicht offengelegten Faktoren beruhen, die den Insidern bekannt sind, und umgekehrt bei dem Papier, das über seinem relativen Wert zu notieren scheint.
+- Der überzeugendste Beweis fähigen Managements liegt in einer überlegenen vergleichenden Reihe über eine Zeitspanne, nicht im Ruf allein.
+- Dieselben Gewinnstatistiken sind bei einer Eisenbahn oder einer großen Filialkette einigermaßen tragfähig und bei einem kleineren Ölförderer eher irreführend als nützlich, weil Preis und Förderung künftig voraussichtlich radikal anders sind.
+- Der Analyst soll in jeder gründlichen Untersuchung die Originalberichte und anderen Dokumente heranziehen, wo das möglich ist, und sich nicht auf die Zusammenfassungen der statistischen Dienste verlassen. Poor's, Moody's, Standard and Poor's und Fitch geben nicht alle Daten der Originalquellen wieder.
+- Daten zu ganzen Branchen sind reichlich verfügbar. Der Survey of Current Business gibt monatliche Zahlen zu Produktion, Verbrauch, Beständen und unerledigten Aufträgen. Jahresdaten stehen im Statistical Abstract, im World Almanac und anderen Sammelwerken, detailliertere im zweijährlichen Census of Manufactures. Fachzeitschriften geben ein fortlaufendes Bild des Zustands der Branche.
+- Auf der positiven Seite suchte die Analyse Titel, die alle Anlageanforderungen erfüllten und zusätzlich die beste Chance künftiger Steigerung boten; das Verfahren war weitgehend der Vergleich ähnlicher Titel der Anlageklasse, zum Beispiel der dividendenpflichtigen Eisenbahnen des Nordwestens.
+- Das Hauptgewicht lag auf der relativen Darstellung der vergangenen Jahre, insbesondere dem Durchschnittsgewinn im Verhältnis zum Preis sowie Stabilität und Trend der Gewinne.
+- In geringerem Maß blickte der Analyst in die Zukunft und wählte Branchen oder einzelne Firmen, die das schnellste Wachstum erwarten ließen.
+- Jedes der drei Elemente, Dividende, Gewinnhistorie und materielle Deckung, ließ sich sorgfältig untersuchen, am Titel selbst und im Vergleich mit anderen seiner Klasse.
+- Zum Vergleich müssen die Abschlüsse auf gleicher oder möglichst gleicher Basis stehen. Die abweichende Behandlung der Vorratsverluste bei United States Rubber und Goodyear 1925–1927 machte den Gewinn je Aktie in den statistischen Handbüchern zu einem irreführenden Vergleich.
+- Poor's wies Dreijahresmittel von 8,91 Dollar je Aktie bei United States Rubber und 7,42 Dollar bei Goodyear aus. Dem Jahr der tatsächlichen Schrumpfung zugerechnet sind es 0,49 und 9,73 Dollar. Der Durchschnitt aus Hoch und Tief der Kurse lag bei 62 gegen 40.
+- Drei Vergleichswege stehen offen: die Vorratsverluste wie bei United States Rubber aus dem laufenden Gewinn lassen, wie bei Goodyear in den Hochpreisjahren eine Rückstellung bilden und sie später aufzehren, oder solche Rückstellungen als Glättung streichen und den Verlust dem Jahr der Entstehung belasten. Standard Statistics revidierte Goodyear nach dem dritten Weg.
+- Die Bilanzierung von United States Rubber verdeckte die unbefriedigenden Ergebnisse dieser Jahre wirksam, während der Kurs im Durchschnitt aus Hoch und Tief bei 62 lag und der von Goodyear bei 40.
+- Weicht die Abschreibungspolitik vom Standard ab, gibt der Vergleich mit einer einzelnen Gesellschaft desselben Feldes einen besonderen Anlass, die Zulänglichkeit der Abschreibung zu prüfen.
+- American Sugar Refining schrieb 1928–1932 im Mittel 1.050.000 Dollar oder 1,73 Prozent auf ein Nettoanlagenkonto von 60.665.000 Dollar ab, einschließlich der Rücklagenbelastungen 1.358.500 Dollar oder 2,24 Prozent. National Sugar Refining kam 1929–1932 auf 922.000 Dollar oder 4,79 Prozent von 19.250.000 Dollar. Absolut und im Vergleich erscheinen die Abschreibungen von American Sugar unzureichend.
+- American Car and Foundry lag im selben Fenster bei geschätzt 1.186.000 Dollar oder 1,65 Prozent von 72.000.000 Dollar Anlagen, American Steel Foundries bei 1.136.000 Dollar oder 3,66 Prozent von 31.000.000 Dollar. Die Schätzung für American Car and Foundry ist die Hälfte der Ausgaben für Erneuerung und Reparatur.
+- American Can zog 1922–1936 jährlich 2.000.000 Dollar Abschreibung ab. Continental Can belastete etwa denselben Betrag auf ein viel kleineres Anlagenkonto. Das legte nahe, die Ertragskraft von American Can sei überzeichnet. Die spätere Offenlegung zusätzlicher Ersatzbelastungen änderte den Schluss dahin, dass die Tatsachen nicht offengelegt worden waren.
+- Bei der geplanten Fusion 1924 von Chesapeake and Ohio, Hocking Valley, Pere Marquette, Nickel Plate und Erie überzeugten dissentierende Aktionäre die Interstate Commerce Commission, dass die Bedingungen für Chesapeake and Ohio höchst unfair waren, unter anderem weil ungewöhnlich schwere Abschreibungen und Ausmusterungen die Gewinne der drei Vorjahre zu niedrig ausgewiesen hatten.
+- Bethlehem Steel und Youngstown Sheet and Tube, deren Fusion 1929 scheiterte, zeigten 1928 Abschreibungen einschließlich Erschöpfung und Veraltung von 13.658.000 gegen 8.321.000 Dollar, 2,03 gegen 4,08 Prozent des Anlagenkontos und 4,63 gegen 5,90 Prozent des Umsatzes, bei Anlagen von 673.000.000 gegen 204.000.000 Dollar und Umsätzen von 295.000.000 gegen 141.000.000 Dollar.
 
 ## Funktionsweise
 
@@ -196,6 +216,10 @@ aktualisiert: 2026-12-11
 - Fehlen direkte Vergleichsfirmen, wie bei Eurotunnel, werden die Standardabweichungen aus der eigenen Aktien- und Anleihehistorie geschätzt.
 - In der finanziellen Not ist die durchschnittliche Varianz der Firmenwerte anderer Firmen der Branche oft zuverlässiger als die eigene, weil die eigenen Aktien- und Anleihepreise besonders volatil werden. Ein tief notleidendes Stahlunternehmen kann mit der durchschnittlichen Varianz aller gehandelten Stahlfirmen bewertet werden.
 - Werden die eigenen Anleihen nicht gehandelt, dienen die Varianz ähnlich gerateter Anleihen und deren Korrelation mit der Aktie der Firma als Inputs. Die Datendatei optvar.xls enthält Standardabweichungen von Eigenkapital und Firmenwert nach Branchen für US-Firmen.
+- Lokale Bilanzierung lässt sich im Kontext ähnlich gestellter Firmen in anderen Ländern lesen. Das hilft, mit nationalen Unterschieden von Rechnungslegung und Offenlegung umzugehen.
+- Weicht die implizite Rendite einer deutschen Brauerei von französischen, britischen und italienischen Brauern ab, besteht eine vernünftige Chance, dass die Nuancen der Abschlüsse missverstanden wurden und die Zahlen weiter zu prüfen sind. Die Abweichung kann auch vom lokalen Regulierungsumfeld oder von anderen Verbraucherpräferenzen kommen.
+- Sind die Ergebnisse einer wichtigen Tochter in der Gewinnrechnung nicht voll ausgewiesen, lassen sich die Zahlen besser verstehen, indem man ähnliche Geschäfte in anderen Ländern studiert.
+- Der Blick auf die zugrunde liegenden Geschäfte führt zu einem weltweiten Netz von Branchenkontakten, das Lücken in den Finanzberichten füllen kann.
 
 ## Voraussetzungen
 
@@ -226,6 +250,7 @@ aktualisiert: 2026-12-11
 - Vergleichsfirmen werden eng gefasst, wenn Unterschiede subjektiv kontrolliert werden: dasselbe Geschäft und zusätzlich ähnlich in Größe oder bedientem Markt. Sie werden weit gefasst, wenn die Unterschiede statistisch kontrolliert werden, etwa mit einer Regression. Die weite Definition liefert deutlich mehr Vergleichsfirmen.
 - Die sektorbezogene Frage lautet, ob die Firma angesichts der Bepreisung der anderen Firmen ihres Geschäfts unter- oder überbewertet ist. Die marktbezogene Frage ist eine andere. Eine Firma kann gegenüber der Branche unterbewertet und gegenüber dem Markt überbewertet sein, wenn die ganze Branche falsch bepreist ist.
 - Wer nur innerhalb der Branche urteilen will, bleibt bei der sektorbezogenen Relativbewertung. Wer unter- oder überbewertete Titel über den Markt sucht, nutzt den Marktvergleich, gegebenenfalls zusätzlich.
+- Beim Vergleich von Bergbaugesellschaften ist zu trennen, wer die Depletion vom Gewinn abzieht und wer nicht. Der Analyst muss beim Vergleich von Ölgesellschaften, die Bohrkosten sofort absetzen, und solchen, die sie aktivieren, die Unterzeichnung der Gewinne so gut wie möglich ausgleichen.
 
 ## Risiken und Grenzen
 
@@ -315,6 +340,19 @@ aktualisiert: 2026-12-11
 - Die Contingent-Value Rights auf Marion waren wegen ihrer ungewöhnlichen Ausgestaltung gegenüber anderen öffentlich gehandelten Optionen zeitweise unterbewertet.
 - Das abgetrennte Bahngeschäft von Burlington Northern zu etwa 19 Dollar je Aktie, bei erwarteten 3,50 Dollar Gewinn und 1,20 Dollar Dividende, erschien attraktiv sowohl gegen absolute Wertmaßstäbe als auch gegen die Kurse vergleichbarer Gesellschaften.
 - Der Buchwert eines Thrifts liegt gewöhnlich unter dem Private-Market-Wert, und die meisten Übernahmen erfolgen mit einem Aufschlag auf den Buchwert.
+- Die Interborough-First-and-Refunding-5s und die besicherten 7-Prozent-Notes notierten 1933 beide bei etwa 62. Jede Note über 1.000 Dollar war durch 1.736 Dollar Nennwert der 5er besichert, das Kapital der Notes war fällig, und der Jahreszins auf die Sicherheit betrug etwa 87 Dollar je Note und wurde ausgeschüttet. Die 7er waren innerlich erheblich mehr wert.
+- Paramount Pictures First Convertible Preferred notierte im Oktober 1936 bei 113, die Stammaktie zugleich bei 15 7/8. Die Vorzugsaktie war nach Wahl des Inhabers in siebenmal so viele Stammaktien wandelbar und führte aufgelaufene Dividenden von etwa 11 Dollar je Aktie. Sie war billiger als die Stammaktie, weil sehr erhebliche Dividenden an sie gehen mussten, bevor die Stammaktie etwas erhielt, und weil sie über das Wandelrecht voll an jedem Anstieg teilnahm.
+- Brooklyn Union Elevated First 5s, fällig 1950, rentierten 1932 bei einem Kurs von 60 mit 9,85 Prozent bis zur Fälligkeit, gegen 9 Prozent für die nachrangigen Brooklyn-Manhattan Transit 6s, fällig 1968, bei ihrem Tief von 68.
+- Anfang 1932 waren die Vorzugsaktien von Studebaker und First National Stores zu vergleichen, beide über Pari, beide mit durchgehend ausreichender Dividendendeckung, im Durchschnitt 26,2-mal gegen 6,3-mal. Der Vergleich des innewohnenden Charakters, einzelner Automobilhersteller gegen Lebensmittel-Filialhandel, wog schwerer als die eindrucksvollere Statistik von Studebaker.
+- 1941 fusionierten Poor's Publishing Company und Standard Statistics Company zu Standard and Poor's Corp. Die getrennten Poor's-Dienste wurden eingestellt. Grundüberblicke der Industriegruppen beschreiben die führenden Dienste im Handbook of Commercial and Financial Services der Special Libraries Association, New York 1939.
+- Der Vergleich von Electric Power & Light, Bangor & Aroostook und Chicago Yellow Cab an den Höchstkursen 1929 zeigt, dass der Markt die Aktie mit steigendem Trend mehr als doppelt so hoch bewertete wie die Aktie mit 1929 um 50 Prozent höherem Gewinn je Aktie und um 150 Prozent höherem Fünfjahresdurchschnitt.
+- Youngstown Sheet and Tube und Bethlehem Steel zum 31. Dezember 1927: Anlagen 673.000.000 gegen 204.000.000 Dollar, Umsatz 295.000.000 gegen 141.000.000, Abschreibung einschließlich Erschöpfung und Überalterung 13.658.000 gegen 8.321.000, Verhältnis zur Anlagenbasis 2,03 gegen 4,08 Prozent und zum Umsatz 4,63 gegen 5,90 Prozent.
+- Continental Oil und Ohio Oil sind im Aufbau grob ähnlich und förderten 1938 je etwa 20 Millionen Barrel. Continental verarbeitete etwa zwei Drittel, Ohio etwa ein Drittel, und nur Continental belastet die immateriellen Bohrkosten sofort dem Ergebnis. Trotzdem lag die gesamte Absetzung bei Ohio mit 21,5 Prozent des Umsatzes über Continental mit 17,6 Prozent.
+- S. H. Kress, Hudson Motors und J. I. Case zeigen drei Arten von Gewinndurchschnitten. Kress schwankt mäßig um etwa 4,50 Dollar, Hudsons 4,75 Dollar und der Ausweis von Case sind Abstraktionen aus weit auseinanderliegenden Jahren. Die sechs Folgejahre ab 1933 bestätigen diese Trennung.
+- Der Zehnjahresdurchschnitt von United States Steel von etwa 8 Dollar je Aktie hat als Zukunftshinweis weit mehr Gewicht als die angezeigte Ertragskraft von Studebaker von etwa 6,75 Dollar, obwohl die Stahlgewinne 1923 bis 1932 viel unstabiler waren als die von Studebaker 1920 bis 1929.
+- Continental Baking und American Laundry Machinery haben 1925 bis 1933 beide einen schlechten Trend, die eine fast ununterbrochen, die andere völlig. Qualitative Prüfung stellt beide in dauerhafte Branchen mit führender Stellung und soliden Finanzen und misst die Zukunft eher am Durchschnitt als am Trend.
+- Heineken wirkte Ende der 1980er weniger profitabel als die US-Wettbewerber. Der Abstand kam von überhöhten Abschreibungen der Wiederbeschaffungskostenrechnung und verschwand nach der Anpassung an GAAP.
+- Die operative Marge von Weetabix lag knapp unter 10 Prozent und war nach dem Maß der Branche noch bescheiden. Das ließ weiteres Potenzial vermuten.
 
 ## Unterschiedliche Quellenpositionen
 

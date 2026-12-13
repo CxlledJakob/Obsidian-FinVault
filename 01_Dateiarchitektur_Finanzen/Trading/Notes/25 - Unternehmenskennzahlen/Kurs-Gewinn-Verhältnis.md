@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Kurs-Gewinn-Verhältnis
@@ -25,6 +25,7 @@ aktualisiert: 2026-12-11
 - Das Forward enterprise Kurs-Gewinn-Verhältnis ist der Wert der Operationen geteilt durch den Forward operating income.
 - Das Kurs-Gewinn-Verhältnis ist der Marktpreis je Aktie geteilt durch den Gewinn je Aktie. Es ist das am weitesten verbreitete und am meisten missbrauchte Multiple. Seine Einfachheit macht es attraktiv, von der Bepreisung von Börsengängen bis zum Urteil über den relativen Wert, aber der Bezug zu den Fundamentaldaten wird oft ignoriert.
 - Der Gewinn je Aktie ist der Nachsteuergewinn einer Firma geteilt durch die Gesamtzahl der ausstehenden Aktien.
+- Eine Stammaktie gilt in der Wall Street allgemein als eine bestimmte Zahl mal ihre laufenden Gewinne wert. Dieser Multiplikator hängt teils von der herrschenden Psychologie und teils von Art und Ausweis des Unternehmens ab.
 
 ## Kernaussagen
 
@@ -401,6 +402,56 @@ aktualisiert: 2026-12-11
 - Das Multiple des Endjahres ist höchstwahrscheinlich von der Gewinn- und Dividendenentwicklung der früheren Jahre beeinflusst. Die Annahme, es sei vom prognostizierten Gewinn unabhängig, muss nicht gelten.
 - Wegen des steigenden Dividendenpotenzials bei lang anhaltendem Gewinnwachstum zahlen Aktionäre für Wachstumsaktien hohe Kurs-Gewinn-Verhältnisse; manche führenden Titel wurden zum 50-Fachen und sogar zum 100-Fachen der laufenden Gewinne verkauft.
 - Käufer dieser Vielfachen erwerben einen wachsenden erwarteten künftigen Dividendenstrom; die Kurssteigerung folgt aus der verbesserten Dividendenfähigkeit und entsteht auch, wenn jahrelang keine Dividende gezahlt wird und eine größere Dividende erst bei sinkender Wachstumsrate kommt.
+- Dieselbe Tweedy-Browne-Zusammenstellung von 44 Studien aus dem Jahr 1992 fand, dass auch nach dem Kurs-Gewinn-Verhältnis billige Aktien teure verlässlich schlagen.
+- Das Kurs-Gewinn-Verhältnis wird mal auf die Vergangenheit, mal auf die Gegenwart und mal auf die nahe Zukunft angewandt und ist kaum ein Standard, weil die Anlagepraxis es steuert; das richtige Verhältnis ist das, was der Markt sagt.
+- Von 1926 bis zum Schreibzeitpunkt gibt es keinen Beleg, dass Stammaktienanleger als Klasse wegen zu hoher Verhältnisse verkauft hätten.
+- Die großzügigere Gewinnbewertung 1936–1938 gegenüber 1923–1925 scheint durch den niedrigeren langfristigen Zins gerechtfertigt und muss es nicht sein, wenn die durchschnittliche Kapitalrentabilität gesunken ist.
+- Zu einem hohen Preis war Microsoft reine Spekulation, zu einem niedrigen eine solide Anlage; Preis und Wert bewegen sich fortlaufend umeinander.
+- Nach einer üblichen Bewertung nimmt man den zehnjährigen Durchschnittsgewinn je Stammaktie und multipliziert ihn mit zehn. Bei J. I. Case ergab der Durchschnitt von 9,50 Dollar einen inneren Wert von 95 Dollar.
+- Dieser Durchschnitt ist nur das arithmetische Ergebnis von zehn unzusammenhängenden Zahlen und weder typisch für die Vergangenheit noch für das, was künftig erwartet werden darf. Ein daraus abgeleiteter innerer Wert ist ebenso zufällig oder künstlich.
+- Die New-Era-Theorie der Anlage ließ den Preis aus der Rechnung, und diese Auslassung zeitigte die verhängnisvollsten Folgen.
+- Eine Analyse, die General Electric Stamm zu einem Preis des Vierzigfachen der höchsten je ausgewiesenen Gewinne nur wegen ausgezeichneter Aussichten als Anlage empfiehlt, ist bar jeder Gründlichkeit.
+- Der Ansatz von 1928 bis 1929 setzte den jeweils geltenden Preis, wie hoch auch immer, als einziges Wertmaß. Bis zum Extrem konnte kein Preis für eine gute Aktie zu hoch sein, und das Papier war bei 200 ebenso sicher wie bei 25.
+- Eine Anlage in eine Stammaktie kann auf der Ertragskraft beruhen, ohne auf die laufenden Dividendenzahlungen zu sehen. Motiv können die dem Aktionär gutgeschriebenen Gewinne sein und nicht die ausgeschütteten.
+- Der Vorkriegs-Maßstab war das Zehnfache der Durchschnittsgewinne; eine Versorgeraktie zum 35-Fachen ihrer höchsten ausgewiesenen Gewinne galt nicht als zu teuer, sondern nur als Zeichen, dass der Wertmaßstab angehoben worden war.
+- Diese Überlegung führte zum Kauf von Stammaktien zu 100 Dollar bei 2,50 Dollar Gewinn je Aktie und trüge ebenso den Kauf zu 200, zu 1.000 oder zu jedem denkbaren Preis.
+- Die New-Era-Vertreter zahlten das 20- bis 40-Fache der Gewinne und stützten das auf die vergangene Performance der Stammaktien.
+- 1929 zahlten Anleger 200 Dollar für eine Aktie, die 8 Dollar verdiente.
+- Die Preis-Gewinn-Beziehungen von 1929 zeigen, dass die vergangene Darstellung kein Maß der normalen Ertragskraft mehr war, sondern nur eine Wetterfahne, wohin die Gewinnwinde bliesen.
+- Es gibt keine Methode, Trend und Preis logisch zu verknüpfen; der einer befriedigenden Tendenz beigelegte Wert ist ganz willkürlich.
+- Die Beziehung von Preis und Gewinn war in der New-Era-Theorie, was der Markt daraus machen wollte.
+- Graham und Dodd betonen Durchschnittsgewinne, damit ein jüngeres Jahr abnormaler Leistung nicht irreführt, und ein konservatives Bewertungsvielfaches auf diese Gewinne.
+- Mit einem hohen Kurs-Gewinn-Verhältnis lässt sich Geld verdienen, doch die Anlage ist als spekulativ zu betrachten, nicht verschieden von einer Wette auf einen Warenterminkontrakt oder einem Würfelwurf; erfolgreiche Spekulation ist Glück, und wenige haben lange Glück.
+- Kurs-Gewinn-Vielfache können sich nach unkontrollierbaren Faktoren wie Zinssätzen, Anlegerstimmung oder Staatshandeln drastisch ändern.
+- Ausländisches Investieren kann besonders spekulativ sein: schnelleres Wachstum in Entwicklungsländern steht neben der Frage, ob Regeln den ausländischen Anleger behindern, ob das Geschäft verstaatlicht wird, ob ein Vertrag mit einer ausländischen Regierung gehalten wird, neben Währungsschwankungen, der Verlässlichkeit lokaler Rechnungslegung und Korruption im Management.
+- Die Wall-Street-Formel setzt den Kurs gleich dem laufenden Gewinn je Aktie mal einem Qualitätskoeffizienten und gibt dem Gewinn je Aktie damit in den meisten Fällen das Gewicht aller übrigen Faktoren zusammen.
+- Der Qualitätskoeffizient bildet Dividendenrate und Dividendenhistorie, Größe, Ruf, Finanzlage und Aussichten, die Geschäftsart und die Marktstimmung ab.
+- Ein Zigarettenhersteller verkauft zu einem höheren Gewinnvielfachen als eine Zigarrengesellschaft.
+- Die Multiplikatoren im Bullenmarkt sind größer als die im Bärenmarkt.
+- Der Qualitätskoeffizient wird großteils vom Gewinntrend bestimmt, genommen aus den ausgewiesenen Gewinnen über einen Zeitraum.
+- Der Kauf zu einem sehr hohen Kurs-Gewinn-Verhältnis ist eine Form der Spekulation, ebenso wie hoher Hebel.
+- Fehlen Gewinne oder liegen sie weit unter dem Normalen, weicht die Wall Street auf durchschnittliche Ertragskraft und Working Capital aus.
+- Für ein Private-Equity-Haus, das zu großzügiger Bewertung an die Börse geht und wenig permanentes Kapital hat, bleibt offen, welches Kurs-Gewinn-Verhältnis zu einem Geschäftsmodell passt, das zerstört werden kann, wenn die Limited Partner nicht nachlegen. Die Anlage erscheint als Inbegriff der Spekulation.
+- Das Kursniveau der Stammaktien richtet sich mehr nach den laufenden Gewinnen als nach dem langfristigen Durchschnitt. Der Markt ist irrational, soweit er die Bewertung proportional zu vorübergehenden Änderungen der ausgewiesenen Gewinne verändert.
+- United States Steel stieg auf 126 im März 1937 auf der Basis eines einzigen guten Jahres nach sechs schlechten oder mittelmäßigen und fiel binnen zwölf Monaten auf 42.
+- Unter den Bedingungen von 1940 soll der höchste Multiplikator für eine Bewertung innerhalb strenger Anlagegrenzen bei etwa 20 liegen. Company A mit 7 Dollar angesetzter Ertragskraft kann dann einen Anlagewert von bis zu 140 haben, sofern das laufende Jahr geschäftlich nicht ungewöhnlich gut ist.
+- Der Markt legt neben dem laufenden Ausweis großes Gewicht auf den angezeigten Gewinntrend. Bewertungen nach dem Trend gehorchen keinen arithmetischen Regeln und lassen sich deshalb zu leicht übertreiben. Der vermeintliche Trend kann sich als trügerisch erweisen.
+- Vor dem Bullenmarkt 1927 bis 1929 war das Zehnfache der Gewinne der anerkannte Maßstab. Ab etwa 1927 wurden Stammaktien allgemein großzügiger bewertet. Raskob hielt gute Aktien für das Fünfzehnfache wert und nannte für General Motors etwa 225 Dollar oder das Fünfzehnfache der Ertragskraft gegen einen Kurs von 180 Dollar, etwa das Zwölffache der laufenden Gewinne.
+- Versorger, Kettenläden und Blue Chips verkauften sich 1928 bis 1929 zum etwa 25- bis 40-Fachen der laufenden Gewinne, auf der angenommenen Fortdauer des Aufwärtstrends. Nach 1932 standen die Kurse im Verhältnis zu den Gewinnen höher, weil die langfristigen Zinsen stark gefallen waren.
+- Den Wert auf die laufenden Gewinne zu stützen ist in sich absurd, weil sie sich ständig ändern. Ob der Multiplikator zehn, fünfzehn oder dreißig sein soll, ist im Grund willkürlich. Der Markt hat für diese Bedenken keine Zeit.
+- Für Stammaktien hohen Ansehens hält die Wall Street einen Preis von erheblich mehr als dem Zwanzigfachen der Durchschnittsgewinne für gerechtfertigt und bezeichnet diese Titel unabhängig vom Kurs als Anlagetitel. Nach der hier vertretenen Sicht macht der hohe Preis den Kauf spekulativ, weil er künftiges Wachstum verlangt.
+- Ein Multiplikator über etwa 20, eine Gewinnbasis von weniger als 5 Prozent, trägt das Papier aus der Spanne der Anlagepreise. Darunter gilt: je eindrucksvoller Historie und Aussichten auf Stabilität und Wachstum, desto großzügiger die Bewertung der Gewinne je Aktie.
+- Die übliche Basis von zehnmal den Gewinnen wird zu einem unsinnigen Ergebnis, wenn ein großer Teil des Gewinns aus erstklassigen Anlagen statt aus dem operativen Geschäft stammt.
+- Der operative Gewinn und der Gewinn aus festen Anlagen sind mit verschiedenen Multiplikatoren zu bewerten. Bei Northern Pipe Line: Pipeline-Gewinn zum 6⅔-Fachen, Zins und Mieten zum 20-Fachen.
+- Die relativen Multiplikatoren der Branchen verschieben sich. Eisenbahnen waren vor dem Weltkrieg am großzügigsten bewertet, Versorger 1927 bis 1929 zum höchsten Verhältnis zu den Gewinnen, und 1933 bis 1939 verloren die Versorger durch Gesetzgebung und Furcht vor staatlicher Konkurrenz stark an relativer Beliebtheit.
+- Wegen dieser Verschiebungen soll die Analyse keine endgültigen Regeln festlegen, eine Geschäftsart gegen eine andere mit einem festen Vielfachen zu bewerten.
+- Greenwald: Das Kurs-Gewinn-Verhältnis wird heute noch vielfältiger angewandt als früher, auf Vergangenheit, Gegenwart oder nahe Zukunft, und schließt den Kurs zum EBIT und, schädlicher, den Kurs zum EBITDA ein. Bilanzen bleiben dabei fast völlig außen vor.
+- Bei den Zeitgenossen hatten durchschnittliche historische Gewinne wenig Bedeutung, sobald ein ausgeprägter Trend bestand.
+- Ein angezeigter Normalwert entsteht, indem ein geeigneter Multiplikator auf die Durchschnittsgewinne angewandt wird. Der Multiplikator kann der Kapitalisierung der Gewinne zum etwa Zweifachen des aktuellen Zinses erstklassiger Industrieanleihen entsprechen. Der Durchschnitt umfasst gewöhnlich sieben bis zehn Jahre. Außergewöhnliche Verhältnisse wie 1931 bis 1933 können nahelegen, den Durchschnitt ab 1934 zu bilden, wenn man 1939 oder später arbeitet.
+- Gekauft wird, wenn die Aktien mit erheblichem Abschlag von diesem Normalwert zu haben sind, etwa zu zwei Dritteln, oder auf einer Abwärtsskala ab etwa 80 Prozent. Verkauft wird etwa ein Drittel über dem Normalwert oder auf einer Skala 20 bis 50 Prozent darüber.
+- Gruppe A, Ende 1938 oder 1939: Stammaktien zu weniger als dem Siebenfachen des Gewinns des letzten Jahres und zugleich unter dem Netto-Umlaufwert je Aktie. Gruppe B: zu zwei Dritteln oder weniger des Netto-Umlaufwerts und zugleich zu weniger als dem Zwölffachen entweder des Gewinns des letzten Jahres oder des Durchschnittsgewinns. Das Industrieniveau erschien damals weder besonders hoch noch besonders tief.
+- Für erstklassige Anleihen fehlt ein dem Earnings-Ratio-Test der Stammaktien entsprechender Maßstab, wann Kurse billig oder teuer sind.
+- Standardwerte übertreiben am Markt regelmäßig die Gewinnschwankungen von Jahr zu Jahr. Es ist absurd, 20 Dollar auf den Kurs zu legen, nur weil die Dividende von 5 auf 6 Dollar steigt: der Käufer zahlt im Voraus alle zusätzlichen Dividenden der nächsten 20 Jahre.
 
 ## Funktionsweise
 
@@ -416,6 +467,7 @@ aktualisiert: 2026-12-11
 - Die Venture-Capital-Methode schätzt den Gewinn im erwarteten Börsengangjahr und multipliziert ihn mit dem Kurs-Gewinn-Verhältnis börsennotierter Firmen desselben Geschäfts. InfoSoft: 4 Millionen Dollar mal 25 gleich 100 Millionen Dollar Exitwert, abgezinst mit 30 Prozent über drei Jahre auf 45,52 Millionen Dollar.
 - Venture Capital bewertet junge Firmen oft über einen Exit-Wert, projizierter Gewinn mal ein Gewinnmultiple, und zinst diesen Exit-Wert mit einer Zielrendite ab.
 - Im Beispiel beträgt der Gewinn in fünf Jahren 10 Millionen Dollar, das KGV beim Börsengang 40 und der Firmenwert in fünf Jahren 400 Millionen Dollar. Bei 35 Prozent Zielrendite ist der heutige Wert 400 geteilt durch 1,35 hoch 5 gleich 89,20 Millionen Dollar.
+- Die meisten Manager, darunter Growth-, Momentum- und Indexanleger, achten wenig oder gar nicht auf Bewertungskriterien und konzentrieren sich fast nur auf die Gewinnwachstumsrate, das Kursmomentum oder die Indexzugehörigkeit.
 
 ## Voraussetzungen
 
@@ -447,6 +499,14 @@ aktualisiert: 2026-12-11
 - Verkaufsregeln, die auf einem bestimmten Kurs-Gewinn-Verhältnis beruhen, ergeben keinen Sinn.
 - Innerhalb eines Jahres kann das Multiple weit streuen. Bei einem Kurs zwischen 20 und 30 und 2 Dollar Gewinn läuft es von 10 bis 15. Der normalisierte Kurs ist das Mittel aus Hoch und Tief, hier 25, das Multiple 12 bis 13. Bei einem Wachstumsmuster können Jahresultimo oder Jahreshoch vertreten werden.
 - Eine historische Spanne von 12 bis 14 über zehn Jahre bleibt voraussichtlich bestehen, wenn die Zinsen nicht sehr stark schwanken und Risiko sowie Wachstum sich nicht radikal ändern. Das S&P-Rating wählt die Spanne, Zins und Wachstum die Lage darin.
+- Hohe, tiefe und durchschnittliche Kurse werden in Grahams Tabelle jeweils mit den durchschnittlichen Gewinnen und Dividenden der Periode verglichen, nicht mit dem Gewinn des Hoch- oder Tiefpunkts.
+- Das Zehnfache der Gewinne zu zahlen ist nach Graham etwas anderes, als das 20- bis 40-Fache zu zahlen.
+- Etwa das Zwanzigfache der Durchschnittsgewinne ist der höchste Preis eines Anlagekaufs. Für neutrale Aussichten können etwa das Zwölf- oder 12,5-Fache passen, und gewöhnlich soll deutlich weniger als das Maximum gezahlt werden. Das Verhältnis zum Durchschnittsgewinn ist notwendig, aber nicht hinreichend.
+- Durchschnittsgewinne von weniger als 5 Prozent auf den Marktpreis können den Preis nicht rechtfertigen. Wer gewohnheitsmäßig mehr als etwa das Zwanzigfache der Durchschnittsgewinne zahlt, verliert auf lange Sicht wahrscheinlich erheblich Geld.
+- Mehr als das Zwanzigfache der Durchschnittsgewinne zu zahlen ist nicht schon ein Fehler, macht den Kauf aber spekulativ. Er kann sich als höchst gewinnbringend erweisen und ist dann eine kluge oder glückliche Spekulation.
+- Der einzelne Gewinn des jüngsten Jahres darf als Maß gelten, wenn die allgemeine Geschäftslage nicht außergewöhnlich gut war, ein mehrjähriger Aufwärtstrend vorliegt und die Branchenprüfung Vertrauen in weiteres Wachstum gibt.
+- Die quantitativen Anlagetests verlangen unter anderem, dass die Durchschnittsgewinne in einem befriedigenden Verhältnis zum Marktpreis stehen. Dieses Verhältnis ist notwendig, aber nicht hinreichend. In der Kapitalstrukturrechnung werden die Stammaktien mit etwa dem Zwölffachen ihres Gewinns je Aktie angesetzt.
+- Die Durchschnittsgewinne der Gruppe C waren im Verhältnis zum Marktpreis fast zweieinhalbmal so groß wie die maximalen Gewinne der Gruppe A.
 
 ## Risiken und Grenzen
 
@@ -467,6 +527,8 @@ aktualisiert: 2026-12-11
 - Stützt sich das Exit-Multiple auf heutige Preise vergleichbarer Firmen und liegt der Markt falsch, wird der Wert grob falsch.
 - Die hohe Zielrendite von 35 Prozent steckt schon die Überlebenswahrscheinlichkeit ein. Dasselbe KGV-Exit im Entscheidungsbaum noch einmal mit 35 Prozent abzuzinsen, zählt das Risiko doppelt und drückt den Wert stark nach unten.
 - Weicht das konventionell genutzte Multiple von den Fundamentaldaten ab, weil die Branche im Übergang oder im Wandel ist, werden die Wertschätzungen irreführend.
+- Sobald ein Nebenwert wie Mullins in die Hände der Operateure geriet, hörte das Kurs-Gewinn-Verhältnis auf, ein analytisches Urteil zu tragen. Von etwa 10 im Jahr 1927, attraktiv gegenüber den Gewinnen der drei Vorjahre von 1,91, 2,47 und 1,97 Dollar, stieg der Kurs auf 95 im Jahr 1928 bei 6,53 Dollar Gewinn und fiel 1929 auf 10 bei 2,67 Dollar. Die Grenzen von Anstieg und Fall waren nicht abschätzbar.
+- Bei den Flugzeugtiteln 1939 konnte der Analyst nur auf die Gefahr hinweisen, eine Geschäftsquelle als dauerhafte Gewinnbasis zu behandeln, von der zu hoffen war, sie sei im Kern vorübergehend. Bei gefährlich hohem Gesamtmarkt sind auch scheinbare Schnäppchen unter wenig bekannten Titeln mit Zurückhaltung zu behandeln.
 
 ## Beispiele
 
@@ -561,6 +623,39 @@ aktualisiert: 2026-12-11
 - AFS wirkt bei etwa 84 Dollar mit einem KGV von 7,8 günstig. Über die letzten vier Jahre lag das Multiple im Schnitt bei 7,2 und damit deutlich unter den Marktmultiples.
 - Bei 100 Dollar wäre das KGV 9,3 und läge weiter unter den aktuellen Marktdurchschnitten. Beim Zehnfachen des für 2018 prognostizierten Gewinns von 18,32 Dollar ergäbe sich ein Kurs von 183,20 Dollar.
 - Ein Teil des niedrigen Multiples wird mit der flachen Sterberate in den USA erklärt. Sie soll deutlich anziehen, wenn die Babyboomer sterben. Die Wall Street hielt AFS zudem für zu konservativ, weil die Firma kaum Schulden hatte.
+- Das Kurs-Gewinn-Verhältnis des Dow Jones Industrial Average lag, hohe, tiefe und durchschnittliche Kurse gegen den Durchschnittsgewinn, 1911–1913 bei 11,6, 8,9 und 10,1, 1923–1925 bei 13,5, 7,3 und 9,5 und 1936–1938 bei 21,2, 10,6 und 16,3.
+- Der Dow-Jones-Gewinn je Einheit betrug im Schnitt 8,12 Dollar, 11,81 Dollar und 9,14 Dollar in diesen drei Perioden, der Kursdurchschnitt 82, 112 und 149.
+- U.S. Steel erreichte 1936–1938 ein Verhältnis von 53,4 im Hoch, 15,9 im Tief und 28,8 im Schnitt, bei einem Gewinn je Aktie von 11,22 Dollar im Hoch, einem Verlust von 5,30 Dollar im Tief und 3,33 Dollar im Schnitt; 1911–1913 hatte der Schnitt bei 8,6 gelegen.
+- General Electric stieg im selben Vergleich von einem Schnitt von 12,1 auf 13,8 und 28,2, American Can von 5,3 auf 6,2 und 18,8, AT&T von 14,8 auf 11,3 und 17,1, die Pennsylvania Railroad von 13,8 auf 9,2 und 15,5.
+- Auf den Durchschnittsgewinnen 1934–1939 notierten die guten Aktien etwa zwei- bis dreimal so hoch wie die übrigen.
+- General Electric, der vielleicht führende und am längsten etablierte Industrietitel, schwankte 1930–1939 im Kurs weiter als die Masse der Stammaktien, gemessen am Dow Jones und am Standard-Statistics-Index; 1937 stand die Firma bei 1,87 Milliarden Dollar, ein Jahr später bei 784 Millionen.
+- Der Standard-Statistics-Industrieindex ist ein Wochenindex mit Basis 1926 gleich 100, aus 350 Industrietiteln im Jahr 1939 und 347 Titeln in den früheren Jahren.
+- Anfang 2000 notierte Microsoft über 50 Dollar auf der Erwartung weiter steigender Gewinne; im Geschäftsjahr 2007 lag das Vielfache bei 15, unter dem, was die Franchise rechtfertigte, und die Aktie stieg vom Tief um 50 Prozent.
+- Xcel notierte 2002 bei 7 Dollar, weniger als dem Siebenfachen, während die profitablen Töchter 500 Millionen Dollar verdienten, mehr als 1 Dollar je Aktie.
+- Coca-Cola wurde auf das 45-Fache der Gewinne getrieben aus dem Glauben, das Management werde die Gewinne weiter steigern.
+- Wright Aeronautical verdiente 1922 über 2 Dollar bei einem Kurs von 8 Dollar und 1928 8 Dollar bei einem Kurs von 280 Dollar.
+- Die zehn Jahreszahlen je Case-Aktie, aus denen die 9,50 Dollar entstehen, sind 1932 minus 17,40, 1931 minus 2,90, 1930 plus 11,00, 1929 plus 20,40, 1928 plus 26,90, 1927 plus 26,00, 1926 plus 23,30, 1925 plus 15,30, 1924 minus 5,90 und 1923 minus 2,10 Dollar.
+- Wright Aeronautical verdiente 1922 seit einiger Zeit über 2 Dollar je Aktie und zahlte 1 Dollar Dividende bei einem Kurs von 8 Dollar. 1928 lief der Gewinn mit 8 Dollar gegen 3,77 Dollar im Jahr 1927, bei 2 Dollar Dividende und einem Kurs von 280 Dollar.
+- General Electric Stamm notierte 1939 im Durchschnitt bei 38 Dollar. Davon können etwa 25 Dollar strenger Anlagewert sein und etwa 13 Dollar die Bewertung der langfristigen Aussichten. Die Wall Street hielte 38 Dollar für reichlich gerechtfertigt. Die Grenze ist nur beispielhaft und lässt eine weite Meinungsdifferenz zu.
+- Radio Corporation of America Stamm hatte zwischen 1931 und 1935 weder Dividenden noch Gewinne noch materielle Vermögenswerte hinter sich und war gewiss eine Spekulation. 1929 galt dieselbe Aktie weithin als Anlage und war in den Portefeuilles führender Investmenttrusts enthalten.
+- Bankaktien vor dem Krieg rentierten mit einer kleineren Dividendenrendite als erstklassige Anleihen und wurden gekauft, weil stetiges Wachstum von Gewinn und Überschuss Sonderausschüttungen und einen höheren Kapitalwert erwarten ließ. Der Käufer von 1912 hielt die Preise im Licht der Erfahrung für konservativ. Der Käufer niedrig rentierender Industrieaktien von 1929 hat daraus nicht dasselbe Recht, den Kauf Anlage zu nennen.
+- 1929 stand Electric Power & Light bei einem Fünfjahresdurchschnitt von 1,98 Dollar im Hoch bei 86 5/8, Bangor & Aroostook bei 7,71 Dollar im Hoch bei 90 3/8 und Chicago Yellow Cab bei 4,94 Dollar im Hoch bei 35; der Markt bewertete die Trendaktie mit mehr als dem Doppelten der Aktie mit höheren laufenden und höheren durchschnittlichen Gewinnen.
+- Coca-Cola war Ende 1993 zum 18-Fachen der Gewinne ein Schnäppchen nur unter der Bedingung, dass die Gewinne über eine längere Zeit jährlich über 15 Prozent wachsen; von 1996 bis 2002 waren die Gewinne flach.
+- Für Ryanair zahlte Chieftain Anfang 2007 das 16-Fache der Gewinnschätzungen des laufenden Jahres; nach einer weiteren Verdopplung des Ölpreises fielen die Aktien um 30 Prozent.
+- Coty stand 1929 beim Hoch von 82 beim Dreißigfachen der maximalen Gewinne, Marktwert etwa 120.000.000 Dollar. J. W. Watson wurde im September 1927 zu 24,50 Dollar angeboten, dem 17,3-Fachen des Fünfjahresdurchschnitts der Vorgänger. Coca-Cola wurde zum 22-Fachen der jüngsten Gewinne vorgezogen.
+- Gruppe A, im Dezember 1938 wegen des hohen Preises spekulativ, verdiente auf den Stammkurs 1929 bis 1938 im Durchschnitt 2,9 Prozent bei General Electric, 2,7 Prozent bei Coca-Cola und 2,0 Prozent bei Johns-Manville.
+- Gruppe A verdiente 1929 bis 1938 auf den Stammkurs vom Dezember 1938 im Durchschnitt nur 2,9, 2,7 und 2,0 Prozent, und der beste Jahresgewinn des Jahrzehnts lag unter 8 Prozent dieses Preises. Gruppe C verdiente im Durchschnitt 15,7, 13,7 und 10,7 Prozent.
+- American Water Works wurde 1929 mit nahezu dem Fünfzigfachen seiner höchsten ausgewiesenen Gewinne je Aktie bezahlt. Auf der Basis von 1921 fiel der verdiente Prozentsatz auf den Höchstkurs von 56,6 Prozent 1921 auf 2,04 Prozent 1929.
+- A. E. Staley verdiente im Januar 1933 32,8 Prozent auf den Stammkurs, bei 14,76 Dollar Durchschnittsgewinn je Aktie und einem Kurs von 45. American Maize Products verdiente 9,4 Prozent auf einen Kurs von 20, bei 1,87 Dollar Durchschnittsgewinn je Aktie.
+- Northern Pipe Line notierte 1924 bis 1926 mit Tiefs von 72, 67½ und 64, insgesamt etwas unter dem Zehnfachen der berichteten Gewinne. Die Zerlegung zeigte, dass der größere Teil nicht aus dem Pipeline-Geschäft stammte, und die Zehnfache-Basis unterstellte den inneren Wert.
+- Lackawanna Securities zu 23 bei 2,15 Dollar Gewinn wirkte wie etwa das Zehnfache und nicht fehl am Platz. Weil der Gewinn aus hochwertigen Anleihen stammte, war das eine krasse Unterbewertung: auf etwa 10 Prozent kapitalisiert, waren die Anleihen nur 37 Cent je Dollar wert.
+- Tobacco Products notierte bei etwa dem Zehnfachen des Gewinns von 1931, der ganz aus einer 99-jährigen Miete von American Tobacco stammte. Dieser Pachtstrom war weit mehr als das Zehnfache wert; der amortisierte Pachtwert lag bei etwa 35.600.000 Dollar.
+- J. D. Adams Manufacturing, Ende 1938: Kurs 8, Gewinn des Jahres 1,15 Dollar, Durchschnitt 1934 bis 1938 oder 1934 bis 1939 1,20 Dollar, Netto-Umlaufwert 12,07, Netto-Sachwert 14,38 Dollar je Aktie. International Silver, Ende 1939: Kurs 26 3/4, Gewinn 4,98 Dollar, Durchschnitt ein Verlust von 0,10, Netto-Umlaufwert 39,67, Sachwert 97,50. Pacific Commercial, Ende 1938: Kurs 11 1/2, Gewinn 2,31, Durchschnitt 2,77, Netto-Umlaufwert 24,18, Sachwert 27,74.
+- Ely and Walker, Ende 1939: Kurs 18, Gewinn 2,30 Dollar, Durchschnitt 1,83, Netto-Umlaufwert 41,60, Sachwert 48,51. Butler Bros., Ende 1939: Kurs 7, Gewinn 0,83, Durchschnitt 0,27, Netto-Umlaufwert 12,75, Sachwert 19,59. Die Gruppe B verlangt höchstens zwei Drittel des Netto-Umlaufwerts und weniger als das Zwölffache des letzten oder des durchschnittlichen Gewinns.
+- A&P verdiente je Stammaktie, Geschäftsjahr zum folgenden 31. Januar, 1929 11,77 Dollar bei einer Spanne von 494 bis 162, 1932 10,02 bei 168 bis 103 1/2, 1937 3,50 bei 117 1/2 bis 45 1/4 und 1938 6,71 bei 72 bis 36. Die Dividende lag in diesen Jahren bei 4,50, 7,00, 6,25 und 4,00 Dollar.
+- Firestone notierte im November 1925 bei 120 und hatte im Jahr bis Oktober 1925 32,57 Dollar je Aktie verdient, vor Eventualrückstellungen 40,95 Dollar, bei 6 Dollar Dividende. Florence Stove notierte im Januar 1935 bei 35 und hatte 1934 7,93 Dollar verdient, bei 2 Dollar Dividende. In beiden Fällen hatte der Kurs die angezeigte Ertragskraft nicht angemessen gespiegelt.
+- Butte and Superior verdiente 1915 33,47 Dollar und zahlte 18 Dollar, Spanne 80 bis 36. 1916 waren es 30,58 Dollar Gewinn und 34 Dollar Dividende, Spanne 105 bis 42. Boeing hatte im Dezember 1938 bei einem Marktwert von 25.270.000 Dollar im Gesamtjahr 1938 einen Verlust von 555.000 Dollar. Der Markt kapitalisierte noch nicht realisierte Kriegsgewinne, als wären sie dauerhaft. Der Gegensatz der Kurs-Gewinn-Verhältnisse ist sehr scharf.
+- Die Weetabix-Anteile notierten zu einem Kurs-Gewinn-Verhältnis von 7, das Russo zusammen mit einer Free-Cashflow-Rendite von 14 Prozent für einen vernünftigen Preis hielt.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -568,6 +663,7 @@ aktualisiert: 2026-12-11
 - Formeln, die Fundamentalgrößen einbeziehen, darunter Kurs-Gewinn-Verhältnisse, Kurs-Buchwert-Verhältnisse, Umsatz- oder Gewinnwachstum, Dividendenrenditen und das Zinsniveau, haben sich nach Klarman trotz enormem Aufwand keine als funktionierend erwiesen.
 - Die Finanzmärkte sind zu komplex für eine Formel. Könnte eine erfolgreiche Formel ersonnen werden, würde sie ausgenutzt, bis der Wettbewerb die Überschussgewinne beseitigt, und die Suche begänne von vorn.
 - Anleger wären besser daran, die für Formeln aufgewendete Zeit in die Fundamentalanalyse konkreter Gelegenheiten umzulenken.
+- Cowles und Mitarbeiter untersuchten die Gewinn-Kurs-Verhältnisse verschiedener Industriegruppen jahrweise von 1871 bis 1937, Common Stock Indexes, 1871 bis 1937.
 
 ## Eigene Erkenntnisse
 

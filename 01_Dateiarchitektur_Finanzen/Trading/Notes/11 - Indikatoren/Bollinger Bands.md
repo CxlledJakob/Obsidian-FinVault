@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Bollinger Bands
@@ -58,6 +58,8 @@ aktualisiert: 2026-11-29
 - Beim Bollinger Band hängt die Lage der Bänder von der jüngeren Volatilität der Zeitreihe ab; Bänder können stattdessen auch ein fester Prozentsatz über und unter dem gleitenden Durchschnitt sein.
 - In der Bandregel setzt das Aufwärtsdurchstoßen des oberen Bandes die Ausgabe auf +1, und dieser Wert bleibt, bis das untere Band nach unten durchstoßen wird und die Ausgabe auf −1 wechselt.
 - Zu einem nichtlinearen Modell liefert die Taylor-Entwicklung meist eine einfachere lineare Näherung; eine Begründung ist nötig, warum sie nicht genügt, außer in den seltenen Fällen, in denen die Terme niedriger Ordnung verschwinden und die realistische Finanzzeitreihen selten beschreiben.
+- Eine einfache Mean-Reversion auf dem ES geht short, wenn der Preis plus zwei gleitende Standardabweichungen seines gleitenden Durchschnitts überschreitet, und kauft, wenn er minus zwei unterschreitet.
+- Geschlossen wird, wenn der Preis wieder innerhalb einer gleitenden Standardabweichung um den gleitenden Durchschnitt liegt.
 
 ## Voraussetzungen
 
@@ -90,6 +92,8 @@ aktualisiert: 2026-11-29
 ## Beispiele
 
 - Auf dem Preis-Spread von GLD und USO mit entryZscore gleich 1 und exitZscore gleich 0 erreicht die Bollinger-Strategie 17,8 Prozent APR und eine Sharpe Ratio von 0,96 und verbessert damit die lineare Variante.
+- Darf alle fünf Minuten ein- und ausgestiegen werden, liegt die Sharpe Ratio ohne Transaktionskosten bei etwa 3.
+- Nach Abzug von 1 Basispunkt Transaktionskosten fällt die Sharpe Ratio auf minus 3, und die Strategie wird sehr unprofitabel.
 
 ## Unterschiedliche Quellenpositionen
 

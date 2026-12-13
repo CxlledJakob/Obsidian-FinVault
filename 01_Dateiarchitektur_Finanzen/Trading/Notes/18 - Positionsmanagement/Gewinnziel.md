@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Gewinnziel
@@ -81,12 +81,32 @@ aktualisiert: 2026-12-01
 - Wer eine Aktie besitzt und ab einem bestimmten Kurs verkaufen will, verkauft einen Call mit diesem Ausübungspreis. Erreicht der Kurs den Strike, ist der Verkauf festgelegt. Erreicht er ihn nicht, behält der Investor die erhaltene Prämie.
 - Wer kaufen will, wenn der Kurs um einen festgelegten Betrag fällt, verkauft einen Put mit Ausübungspreis gleich dem Zielkaufpreis. Fällt der Kurs unter den Strike, wird er zugeteilt und kauft. Fällt er nicht darunter, behält er die Put-Prämie.
 - Unternehmen nutzen den Verkauf von Puts mit Ausübungspreis gleich dem gewünschten Rückkaufpreis für Aktienrückkäufe. Entweder kaufen sie die eigene Aktie zu diesem Preis zurück oder sie verdienen die Put-Prämie.
+- Ein Zielpreis oder eine Gewinnobergrenze ist eine der vier üblichen Grundlagen eines Ausstiegssignals, neben fester Haltedauer, dem jüngsten Einstiegssignal und einem Stop-Preis.
+- Ist das Papier mean-reverting, ist der fertige Zielpreis der Mittelwert der historischen Preise, µ in der Ornstein-Uhlenbeck-Formel.
+- Dieser Zielpreis kann zusammen mit der Halbwertszeit als Ausstieg dienen. Ausgestiegen wird, sobald eines der beiden Kriterien erfüllt ist.
+- Zielpreise lassen sich auch in Momentum-Modellen nutzen, wenn ein fundamentales Bewertungsmodell der Firma vorliegt. Weil diese Bewertung höchstens ungenau ist, sind sie dort schwerer zu rechtfertigen als bei Mean Reversion.
+- Wäre der Gewinn über fundamentale Zielpreise so einfach, genügte es, täglich die Berichte der Aktienanalysten zu lesen.
+- Ein Reversal-Modell kann einen Zielpreis oder eine Gewinnobergrenze empfehlen, wenn die Umkehr die gegenüberliegende Einstiegsschwelle erreicht.
+- Eine von einem Mean-Reversal-Modell empfohlene Position über Haltedauer oder Gewinnobergrenze zu schließen ist deutlich sinnvoller als über einen Stop-Loss.
+- Es ist schwer, eine Aktie über einen Gewinn von mehr als 200 Prozent zu halten, ohne sich gefährlich der Bullenmarkt-Psychologie zu ergeben (S. 324). Anders gesagt: Sei ein Anleger, kein Spekulant.
+- Obwohl es keine obere Grenze für den Preis einer Wandelanleihe gibt, gibt es eine sehr reale Grenze für den Gewinn, den der Inhaber erzielen kann, solange er eine Anlageposition behält. Um einen größeren Gewinn zu suchen, muss er den bereits in der Hand liegenden Gewinn riskieren.
+- Im Wandelbeispiel, Anleihe zu pari wandelbar in zwei Aktien zum Preis von 50, ist bei einer Aktie von 65 der Wandelwert 130. Der ursprüngliche Käufer steht dann vor dem Problem, dass der künftige Anleihepreis in weiten Grenzen ganz vom Kurs der Stammaktie abhängt.
+- Die meisten Distressed-Anleger hielten das Bradlees-Paket nicht über die ganze Fahrt. Im März 1999 lag es bei 62 Cent, am 8. Juli 1999 bei 1,55 Dollar. Bis August 1999 waren die Aktien allein weit mehr wert als die alten Anleihen. Bradlees beantragte im Dezember 2000 ein zweites Mal den Konkurs und wurde diesmal liquidiert.
+- Ist der High-Yield-Abstand auf dem engsten Stand, wie Anfang 2007 unter 200 Basispunkten, ist der Markt zu zuversichtlich über das Risiko, und es wird Zeit zu verkaufen. Ist er auf dem weitesten Stand, wie 1991 oder 2002, werden die Anleger für das Risiko reichlich bezahlt.
+- Der Inhaber von Bezugsrechts-Warrants kann den spekulativen Gewinn in Kasse verwandeln und den Senior-Titel behalten. Bei einer Wandelanleihe muss er das ganze Papier verkaufen, um den Gewinn zu sichern. Bei einem Beteiligungstitel schützt nur der Verkauf des ganzen Titels den Hauptgewinn.
+- Die Gewinnobergrenze einer niedrigpreisigen Anleihe gegenüber einer Stammaktie ist praktisch nur von geringer Bedeutung, weil der Stammaktienkäufer seinen Gewinn gewöhnlich nicht höher realisiert.
+- Eine 4-Prozent-Anleihe zu 35 kann höchstens um etwa 70 Punkte oder 200 Prozent steigen. Ein durchschnittlicher Stammaktienkauf zu 35 lässt sich ohne Preisgabe an die Hausse-Psychologie nicht für einen größeren Gewinn halten.
+- Ab ungefähr 70, bei Kupons von 4 Prozent oder mehr, beginnt das eigentliche spekulative Feld und bietet eine maximale Wertsteigerung von mindestens 50 Prozent der Kosten.
+- Eine zeitliche Erhöhung des Wandlungspreises kürzt nicht nur den möglichen Gewinn derer, die später wandeln, sondern kann zur Wandlung zum falschen Zeitpunkt verleiten und damit einen ernsten Verlust riskieren.
+- Bei einer Mengenstaffel soll der Senior-Titel in einer engen Spanne schwanken, während die Aktie steigt, weil früh und in großem Umfang gewandelt wird, sobald die Anleihe nur wenig über den ursprünglichen Kosten wert ist. Erst der letzte Block gibt den Titel frei, mit der Aktie unbegrenzt zu steigen.
 
 ## Funktionsweise
 
 - In der Fixed-Time-Horizon-Methode ist das Label 1, wenn die Rendite über den Horizont h größer als Tau ist, -1, wenn sie unter minus Tau liegt, und 0, wenn ihr Betrag höchstens Tau ist.
 - getDailyVol liefert die Tagesvolatilität, mit der die Vorgaben für Gewinnmitnahme und Stop-Loss gesetzt werden.
 - Beim Meta-Labeling ist die Seite bekannt, deshalb darf die obere Barriere eine andere Breite haben als die untere.
+- Verkaufen ist schwerer als der Kauf von Schnäppchen, weil die Papiere näher an der vollen Bewertung liegen und deshalb eine eigene Disziplin brauchen.
+- Ob man voll investiert ist, beeinflusst die Dringlichkeit, bei Annäherung an die volle Bewertung Cash zu heben; bessere Schnäppchen machen einen eifrigeren Verkäufer, und Privatanleger müssen die Steuerfolgen bedenken.
 
 ## Voraussetzungen
 
@@ -127,6 +147,20 @@ aktualisiert: 2026-12-01
 - Steuererwägungen können ein zusätzlicher Faktor der Verkaufsentscheidung sein.
 - Der Call-Verkauf zur Festlegung eines Verkaufspreises wird durch den Besitz der Aktie besichert. Der Put-Verkauf zur Festlegung eines Kaufpreises muss mit genug Barmitteln für den Kauf besichert werden. Ein cash-gesicherter Put verlangt eine Einlage in Höhe des Ausübungspreises.
 - Ist der Put europäisch und eine vorzeitige Ausübung ausgeschlossen, genügt als Einlage der Barwert des Ausübungspreises, X geteilt durch 1 plus r mal t.
+- Value-Investoren beginnen typischerweise zu verkaufen, wenn der Kurs noch 10 bis 20 Prozent unter ihrer Einschätzung des zugrunde liegenden Werts liegt.
+- Dieser Verkaufsbeginn hängt von der Liquidität, einem möglichen Katalysator, der Managementqualität, dem Risiko und dem Hebel des Geschäfts und dem Vertrauen in die Annahmen ab.
+- Ein Papier soll vollständig verlassen sein, wenn es den vollen Wert erreicht; überbewertete Papiere zu halten ist das Gebiet der Spekulanten.
+- Einmal gesetzte Verkaufsziele sind regelmäßig an alle aktuell verfügbare Information anzupassen.
+- Der konservative Käufer privilegierter Emissionen hält sie gewöhnlich nicht für einen Anstieg von mehr als 25 bis 35 Prozent.
+- Eine wirklich erfolgreiche Anlageoperation im Wandelfeld dauert nicht lange. Gekauft wird mit der Möglichkeit langen Haltens, aber in der Hoffnung, dass der mögliche Gewinn ziemlich bald anfällt.
+- Wird vor allem als sichere Anleihe gekauft, gilt die Grenze des Gewinns, auf den konservativ gewartet werden kann. Eine bei 100 gekaufte Anleihe würde etwa bei 125 verkauft und durch eine andere gute Wandelanleihe um den Nennwert ersetzt.
+- Wandelpapiere, die vor allem als Engagement in der Stammaktie gekauft wurden, dürfen für einen größeren Gewinn gehalten werden. Steigt die Anleihe von 100 auf 150, ist die große Prämie allein kein beherrschender Verkaufsgrund. Maßgebend ist, ob die Stammaktie weit genug gestiegen ist.
+- Im typischen Fall wandelt der Anleger nicht. Er hält oder verkauft. Der Umtausch gibt Vorrang und unbedingten Anspruch auf Kapital und Zinsen auf. Läuft es danach schlecht, können die Aktien weit unter die ursprünglichen Anleihekosten fallen, und verloren sind Gewinn und ein Teil des Kapitals.
+- Steigt die Anleihe stark, schrumpft die laufende Rendite auf ein unattraktives Maß, und der Umtausch in die Aktie brächte gewöhnlich einen erheblichen Einkommensgewinn. Trotzdem soll der Anleger in diesem Punkt verkaufen und nicht wandeln.
+- Hat der Kurs die Anlagespanne verlassen, wird verkauft. Steigt die Anleihe danach noch viel höher, gilt das Urteil dadurch nicht als widerlegt.
+- Käufe einer diversifizierten Liste führender Stammaktien unter ihrem Normalwert werden verkauft, wenn ein Preis wesentlich über dem Normalwert erreicht ist, etwa ein Drittel höher, oder auf einer Skala 20 bis 50 Prozent höher.
+- Der Normalwert wird gebildet, indem ein Multiplikator auf die Durchschnittsgewinne von gewöhnlich sieben bis zehn Jahren angewandt wird. Der Multiplikator kann der Kapitalisierung der Gewinne zum etwa Zweifachen des aktuellen Zinses erstklassiger Industrieanleihen entsprechen.
+- Der Volleigentümer muss erwarten, zu früh zu verkaufen und den Markt nach dem Verkauf weiter steigen zu sehen. Auf Margin ist das Verfahren undurchführbar, weil der Marginhändler unmittelbare Ergebnisse braucht.
 
 ## Risiken und Grenzen
 
@@ -158,6 +192,9 @@ aktualisiert: 2026-12-01
 - Sojabohnen: Hälfte am 4. Juni an der Medianlinie, Rest am 13. Juli an der Zwei-Standardabweichungs-Obergrenze; Einheit 1 brachte 4287,50 Dollar je Kontrakt, Einheit 2 9100,50 Dollar.
 - ES-Tagesshort: Ausstieg an der 100-Prozent-APP, 10 Punkte oder 500 Dollar je Kontrakt, ohne Teilausstiege.
 - USD/CAD: erste Einheit bei 1,0119 mit 114 Pips, kurz nach der 100-Prozent-APP bei 1,0145; zweite Einheit bei 0,9980 mit 245 Pips; zusammen 359 Pips.
+- Die Porto Rican-American Tobacco 6s fällig 1942 waren in verpfändete Congress-Cigar-Aktien wandelbar, zu 80 Dollar vor dem 2. Januar 1929, zu 85 in den nächsten drei Jahren und danach zu 90. Der Höchstkurs von Congress Cigar 1928 war 87,25, nur eine mäßige Prämie über dem Wandlungspreis. Eine Reihe von Inhabern wandelte noch vor Jahresende wegen der bevorstehenden Erhöhung. Die Aktie fiel 1929 auf 43, das Tief der Anleihen lag bei 89. Die Wandlungen waren sehr unratsam.
+- Die Hiram Walker-Goderham and Worts 4,25s, 8.000.000 Dollar fällig 1945, waren zu 40 Dollar je Aktie für den ersten Block von 2.000.000 Dollar wandelbar, zu 45 für den nächsten Block von 2.000.000 Dollar, der dritte Block zu 55 und der letzte zu 60. 1936 zu pari begeben, notierten sie 1936 bis 1939 zwischen 100 und 111,25, die Aktie zwischen 26,125 und 54. Wäre der anfängliche Wandlungspreis von 40 durchgehend gültig gewesen, hätten die Anleihen bei einem Aktienkurs von 54 mindestens 135 bringen müssen. Durch fortlaufende Wandlung, teils nach Teilkündigungen, wurde 1937 die Stufe von 55 erreicht, und die Anleihen stiegen nicht im Gleichschritt mit der Aktie.
+- Die Commercial Investment Trust 6,5-Prozent-Preferred von 1925 trug Warrants auf Stammaktien zu einem Anfangspreis von 80 Dollar. 1929 notierten die Warrants bis 69,50 Dollar je Vorzugsaktie. Der Inhaber konnte die spekulative Komponente teuer verkaufen und die Vorzugsaktie behalten. Sie blieb durch die Depression ein Anlagetitel und wurde am 1. April 1933 zu 110 gekündigt. Die Stammaktie notierte damals umgerechnet bei etwa 50 Dollar je alte Aktie. Wäre die Vorzugsaktie wandelbar gewesen, hätten viele Inhaber gewandelt und die Stammaktien behalten und statt eines großen Gewinns einen erheblichen Verlust getragen.
 
 ## Unterschiedliche Quellenpositionen
 

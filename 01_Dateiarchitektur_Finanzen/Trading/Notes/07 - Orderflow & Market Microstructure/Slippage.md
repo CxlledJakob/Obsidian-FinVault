@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Slippage
@@ -21,6 +21,9 @@ aktualisiert: 2026-12-01
 - Der durchschnittliche Slippage je Umschlag sind die Ausführungskosten eines Portfolioumschlags ohne Brokergebühren.
 - Der Slippage je Umschlag sind die Ausführungskosten ohne Brokergebühren.
 - Slippage entsteht durch den Bid-Ask-Spread und durch den Betrag, um den die Order des Anlegers den Preis schiebt, nach oben beim Kauf und nach unten beim Verkauf.
+- Slippage aus einer Verzögerung ist die Differenz zwischen dem Preis, der die Order auslöst, und dem Ausführungspreis.
+- Die Verzögerung liegt zwischen dem Senden der Order an den Broker und der Ausführung an der Börse und kommt von Internet- oder Softwareproblemen.
+- Slippage ist die Differenz zwischen dem Preis, der das Handelssignal auslöst, und dem durchschnittlichen Ausführungspreis der gesamten Order.
 
 ## Kernaussagen
 
@@ -34,6 +37,16 @@ aktualisiert: 2026-12-01
 - Die synthetischen Futurespreise bei geschlossenem Future streuen von 133,20 bis 133,30, möglicherweise weil die Notierungen den Bid-Ask-Spread nicht abbilden oder nicht zeitgleich sind. Wäre der Future noch offen, läge er wahrscheinlich in dieser Spanne, und ein synthetischer Kauf oder Verkauf ist innerhalb dieser Spanne zu erwarten.
 - Kann eine Firma kurzfristiges Geld nur über den Verkauf von Boxen aufnehmen, muss sie die Boxen wahrscheinlich unter dem theoretischen Wert verkaufen. Das erhöht die Kreditkosten. Margin und Transaktionskosten erhöhen sie weiter.
 - Eine fehlbewertete Conversion oder Reversal ist klein und sehr kurzlebig. Daraus profitiert wahrscheinlich nur ein Berufshändler mit niedrigen Transaktionskosten und sofortigem Marktzugang.
+- Das Vorzeichen dieser Slippage kann in beide Richtungen gehen; im Schnitt ist sie Kosten und kein Gewinn.
+- Ist die Slippage im Schnitt ein Gewinn, sollte das Programm die Order absichtlich um einige Sekunden später senden.
+- Jede Verzögerung bei der Übermittlung der Order an den Broker erzeugt Slippage und damit real entgangenen Gewinn.
+- In schnellen Märkten zählt jede Millisekunde. Eine schnellere Internetverbindung kann sich über vermiedene Slippage bald selbst tragen.
+- Wird eine große Order in viele kleinere zerlegt und über die Zeit ausgeführt, sinkt der Market Impact, und es entsteht Slippage. Weil die Ausführung dauert, kann diese Slippage groß sein.
+- Für Privathändler ist das Zerlegen gewöhnlich ungeeignet, weil ihre Orders selten groß genug sind, um den Market Impact auf diesem Weg senken zu müssen.
+- Slippage kann außerhalb der eigenen Kontrolle liegen: die Brokersoftware verarbeitet Orders zu langsam, die Order wird vor dem Routing gegen Kaufkraft und Risikokriterien geprüft, die Leitung zur Börse ist langsam, oder der Broker erreicht keine ausreichend tiefe Dark-Pool-Liquidität.
+- Diese Ausführungskosten gehen in die Wahl des Brokers ein.
+- Unter der Plus-Tick-Regel vor Juni 2007 konnte ein profitabler Short nur mit großer Slippage zustande kommen, selbst wenn er im Backtest sofort erscheint.
+- Beim Vergleich von Paper Trading und Backtest zählt eine erwartete Ausführungsverzögerung der Paper Trades zu den Transaktionskosten und erklärt einen Teil der Differenz.
 
 ## Funktionsweise
 
@@ -61,6 +74,9 @@ aktualisiert: 2026-12-01
 
 - Dazu gehört der Verlust, der entsteht, wenn ein Wertpapier zu einem Fill-Preis über dem Mittelpreis im Zeitpunkt der Weitergabe an den ausführenden Broker gekauft wird.
 - Ein Beispiel ist der Verlust aus einem Kauf zu einem Fill-Preis, der über dem Mittelpreis im Zeitpunkt der Order an den Broker liegt.
+- Eine T1-Leitung kostet zwischen 700 und 1.500 Dollar, Kabel oder DSL gewöhnlich unter 50 Dollar. Eine T1 überträgt mit 1,5 Megabit je Sekunde, etwa doppelt so schnell wie Kabel oder DSL.
+- Die Verbindung beim Hoster ist voraussichtlich schneller als zu Hause oder im Büro. Für ultra-hochfrequenten Handel ist es vorteilhaft, die Server nahe einem Internet-Backbone und so nah wie möglich an der Börse zu stellen, an der ausgeführt wird.
+- Der Ausführungskurs über Sigma X lag oft um mehr als ein paar Cent je Aktie besser als bei Interactive Brokers, genug, um höhere Kommissionen auszugleichen.
 
 ## Unterschiedliche Quellenpositionen
 

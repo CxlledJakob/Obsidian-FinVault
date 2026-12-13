@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Gewinnwachstum
@@ -22,6 +22,7 @@ aktualisiert: 2026-12-11
 - Eine Wachstumsfirma kann Residualgewinne steigern. Residualgewinn ist Gewinn minus der geforderten Rendite auf das Eigenkapital der Vorperiode. Übergewinnwachstum ist gleich der Änderung der Residualgewinne. Kein Residualgewinnwachstum bedeutet Übergewinnwachstum von null, also eine Firma ohne Wachstum.
 - Eine Wachstumsfirma kann ihre Residualgewinne steigern. Dazu gehören nachhaltig wachsender Umsatz, hohe oder steigende Core-Gewinnmargen und ein hoher oder sich verbessernder Asset Turnover. Wachstum aus finanziellem Hebel ist davon zu trennen.
 - Eine Aktie, die über längere Zeit deutlich überdurchschnittliche Zuwächse bei Umsatz und Gewinn zeigt, heißt Wachstumsaktie; diese Titel schlagen die Wirtschaft und die meisten anderen Aktien ihrer jeweiligen Branchen.
+- National Investors Corporation definiert im Bericht 1938 Wachstumsfirmen als Gesellschaften, deren Gewinne von Zyklus zu Zyklus voranschreiten und durch periodische Geschäftsdepressionen nur vorübergehend unterbrochen werden.
 
 ## Kernaussagen
 
@@ -422,6 +423,83 @@ aktualisiert: 2026-12-11
 - Die Fusion von Firmen in völlig verschiedenen Geschäftsfeldern ohne anschließende Wechselwirkung schafft kein reales Wachstum, auch wenn Wachstum zu entstehen scheint.
 - Die Wachstumsprojektionen von AFS ließen sich nur durch eine große Übernahme oder durch internes Wachstum über steigende Marktanteile tragen. Das Unternehmen wählte die Übernahme eines großen Wettbewerbers für 1 Milliarde Dollar.
 - AFS ist kein Wachstumsgeschäft, auch wenn die Sterberate steigen sollte, sobald die nach dem Zweiten Weltkrieg geborenen Babyboomer altern. Weitere Übernahmeziele können trotzdem bleiben.
+- Graham und Dodd gaben der Bestimmung der Zukunftsaussichten wenig Raum, weil sich dazu wenig von bestimmtem Wert sagen lässt.
+- Die Analyse befasst sich vor allem mit Werten, die von den Fakten getragen werden, und nicht mit solchen, die weitgehend von Erwartungen abhängen.
+- Sie sahen die Zukunft als Gefahr, der die Schlüsse des Analysten begegnen müssen, und nicht als Quelle seiner Rechtfertigung.
+- Für Wachstum zu viel zu zahlen oder sich darauf zu versteifen hat eine erhebliche Abwärtsseite.
+- Der New-Era-Ansatz nahm den Gewinntrend als einziges Wertkriterium und musste nach Graham in einem erschreckenden Debakel enden.
+- Die zunehmende Instabilität des typischen Geschäfts nach dem Ersten Weltkrieg untergrub den älteren Ansatz, der stabile Ertragskraft über prognostiziertes Gewinnwachstum stellte.
+- Der Anleger muss nach Graham nicht hellseherisch sein und sich nicht auf Firmen mit außergewöhnlichem Versprechen steigender Gewinne beschränken.
+- Die breite Anerkennung künftigen Wachstums setzte als Markteinfluss erst ein, als territoriale Erschließung und rascher Bevölkerungszuwachs nicht mehr wirkten und die Wirtschaft vor Instabilität aus eben dieser Wachstumsbremse stand.
+- Die Überbewertungen der New-Era-Jahre erfassten fast jeden Titel mit auch nur einer kurzen Phase steigender Gewinne, besonders Versorger und Kettenläden; noch 1931 zeigten die hohen Kurse kein Bewusstsein ihrer inneren Grenzen.
+- Die typische große, prosperierende Firma stößt an zwei Grenzen: ihre Größe schließt spektakuläres weiteres Wachstum aus, und die hohe Rendite auf das eingesetzte Kapital macht sie durch Wettbewerb oder Regulierung angreifbar.
+- Käufer erwarteten 1940 weiteres Gewinnwachstum großer Firmen auf Kosten kleinerer und begünstigter Branchen auf Kosten aller anderen; das ist die theoretische Basis der hohen Kurse der einen und der niedrigen Kurse der anderen Gruppe.
+- Aktien mit gutem vergangenem Trend und günstigen Aussichten sind mehr wert als andere; die Wall Street kann diese Bevorzugung trotzdem zu weit treiben.
+- Der Durchschnittsgewinn gibt einen groben Blick in die Zukunft, der Gewinntrend ist weit weniger verlässlich; weit genug fortgeschriebene Trends liefern jedes gewünschte Ergebnis.
+- Je volatiler die Gewinne, desto vorsichtiger die Schätzung und desto weiter der Blick zurück; Graham und Dodd schlugen zehn Jahre vor.
+- Stabile Gewinne sind leichter zu prognostizieren und vorzuziehen; für Geschäfte von Natur aus instabilen Charakters lehnten sie Gewinnschätzungen ab.
+- Wegen des schnellen technischen Wandels sind viele Hightech-Firmen von Natur aus instabil oder zumindest unvorhersehbar.
+- Ertragskraft setzt eine ziemlich zuversichtliche Erwartung bestimmter künftiger Ergebnisse voraus. Es genügt nicht, den Durchschnitt der vergangenen Gewinne zu kennen oder selbst eine bestimmte Linie des Wachstums oder des Rückgangs. Es braucht plausible Gründe, dass dieser Durchschnitt oder dieser Trend ein verlässlicher Wegweiser in die Zukunft ist.
+- Die Erfahrung hat nur zu nachdrücklich gezeigt, dass diese Annahme in vielen Fällen keineswegs zutrifft.
+- Es ist natürlich und richtig, ein großes, gut geführtes Geschäft mit guter Historie vorzuziehen, von dem steigende Gewinne erwartet werden. Diese Erwartungen, so gut sie begründet scheinen, bleiben oft aus. Viele führende Unternehmen von gestern stehen heute weit hinten.
+- Das eindrucksvollste Bild dafür ist der anhaltende Rückgang der relativen Anlagestellung der Eisenbahnen als Klasse während der vorangegangenen zwei Jahrzehnte.
+- Auf den Trend der Gewinne ist zunehmendes Gewicht gelegt worden. Eine Reihe steigender Gewinne ist ein günstiges Zeichen. Die Finanztheorie ist weiter gegangen, hat den vergangenen Trend in die Zukunft fortgeschrieben und diese Fortschreibung zur Bewertung des Geschäfts benutzt.
+- Ein vergangener Trend ist eine Tatsache, ein künftiger Trend nur eine Annahme. Die Faktoren, die gegen das Anhalten unnormaler Prosperität oder Depression sprechen, sprechen ebenso gegen das unbegrenzte Fortbestehen eines Aufwärts- oder Abwärtstrends. Bis der Trend klar erkennbar ist, können die Bedingungen für eine Änderung reif sein.
+- Es ist wohl ebenso logisch, die Fortsetzung eines vergangenen Trends zu erwarten wie die Wiederholung eines vergangenen Durchschnitts. Daraus folgt nicht, dass der Trend für die Analyse nützlicher ist. Die Analyse nimmt nicht an, ein Durchschnitt werde wiederholt, sondern nur, dass er einen groben Index dessen liefert, was erwartet werden darf. Ein Trend kann nicht als grober Index dienen. Er ist eine bestimmte Vorhersage besserer oder schlechterer Ergebnisse und muss entweder richtig oder falsch sein.
+- Überwiegendes Gewicht auf den Trend führt leicht zu Über- oder Unterbewertung, weil sich keine Grenze festlegen lässt, wie weit der Trend vorausprojiziert werden soll. Der Vorgang ist scheinbar mathematisch, in Wirklichkeit psychologisch und ganz willkürlich. Der Trend gilt deshalb als qualitativer Faktor, auch wenn er quantitativ ausgedrückt wird.
+- Die New-Era-Theorie lautet: Der Wert einer Stammaktie hängt ganz davon ab, was sie künftig verdienen wird.
+- Daraus folgte, dass vergangene Gewinne nur insoweit bedeutsam sind, als sie anzeigen, welche Gewinnänderungen künftig wahrscheinlich sind.
+- Die Aufmerksamkeit verlagerte sich auf den Gewinntrend: ein fortlaufender Anstieg bewies, dass die Firma auf dem Weg nach oben war und noch bessere Ergebnisse versprach; sanken die Gewinne oder blieben sie selbst in einer Prosperitätsphase stehen, galt die Zukunft als wenig versprechend und der Titel als zu meiden.
+- Die Anlagetheorie von 1927 bis 1929 bestand aus drei Sätzen: der Wert hängt von den künftigen Gewinnen ab; gute Stammaktien sind die mit steigendem Gewinntrend; gute Stammaktien werden sich als solide und profitable Anlagen erweisen.
+- Diese Sätze hoben den Unterschied zwischen Anlage und Spekulation auf und ignorierten den Preis bei der Frage, ob ein Kauf wünschenswert ist.
+- New-Era-Anlage war nach Graham schlicht Spekulation alten Stils, beschränkt auf Stammaktien mit einem zufriedenstellenden Gewinntrend.
+- Die Annahme, Gewinne setzten eine eingeschlagene Richtung fort, unterscheidet sich im Grund nicht von der verworfenen Annahme, ein vergangener Durchschnitt setze sich fort.
+- Selbst wenn der Trend ein verlässlicherer Hinweis wäre als der Durchschnitt, gibt es keine Methode, eine logische Beziehung zwischen Trend und Preis herzustellen; der einer günstigen Tendenz beigelegte Wert ist ganz willkürlich, damit spekulativ und der Übertreibung und dem späteren Zusammenbruch ausgesetzt.
+- Das Gesetz vom abnehmenden Ertrag und vom zunehmenden Wettbewerb muss eine steil steigende Wachstumskurve schließlich abflachen.
+- Aus dem Konjunkturzyklus entsteht die besondere Gefahr, dass die Gewinnkurve gerade am Vorabend eines schweren Rückschlags am eindrucksvollsten aussieht.
+- Steigende Gewinne über nur fünf, vier oder sogar drei Jahre galten als Gewähr ununterbrochenen künftigen Wachstums und als Recht, die Gewinnkurve unbegrenzt nach oben fortzuschreiben.
+- Der Gewinntrend ist als alleinige Auswahlgrundlage höchst gefährlich, kann aber ein nützlicher Hinweis auf Anlagequalität sein.
+- In einem repräsentativen Fall nach Smith verdient die Firma im Schnitt 9 Prozent, schüttet 6 Prozent aus und legt 3 Prozent dem Surplus zu; bei guter Führung und vernünftigem Glück steigt der faire Wert mit dem Buchwert um 3 Prozent jährlich, zusammengesetzt.
+- Dieselben Studien nennen die Stammaktien solcher Wachstumsfirmen das wirksamste Anlagemedium im Feld der Stammaktien, sei es nach Dividendenrendite oder nach längerfristiger Kapitalwertsteigerung, und halten den Schluss für statistisch belegbar sowie durch ökonomische Analyse und praktische Überlegung gestützt.
+- Wer solche Wachstumsfirmen erkennt, solange die Aktien zu vernünftigen Preisen zu haben sind, wird mit seinem Kapital nach Graham überragend abschneiden; es gab Anleger, die das mit hoher Treffsicherheit taten und gewaltig davon profitierten. Die eigentliche Frage ist, ob alle sorgfältigen und intelligenten Anleger dieser Politik mit einigem Erfolg folgen können.
+- Das Problem zerfällt in drei Teile: was eine Wachstumsfirma ist, ob der Anleger sie mit vernünftiger Genauigkeit erkennen kann, und wie weit der gezahlte Preis den Erfolg des Programms bestimmt.
+- Vor 1930 wuchs ein großer Teil aller börsennotierten amerikanischen Geschäfte von Zyklus zu Zyklus; das unterscheidende Merkmal der Wachstumsfirmen im späteren Sinn entstand erst zwischen 1929 und 1936 bis 1937.
+- In diesem einen Zyklus holten die meisten Firmen ihre vollen Depressionsverluste nicht auf; die Minderheit, der das gelang, hebt sich ab und erhält den Titel Wachstumsfirma. Weil die Unterscheidung auf der Leistung in einem einzigen Zyklus ruht, kann der Anleger nicht sicher sein, dass sie über die längere Zukunft hält.
+- Historisch durchlaufen die meisten erfolgreichen Firmen einen Lebenszyklus: erst eine Reihe von Kämpfen und Rückschlägen, dann eine glückliche Phase von Prosperität und anhaltendem Wachstum, schließlich eine Supermature mit nachlassender Expansion und vielleicht tatsächlichem Verlust der Führung oder sogar der Profitabilität.
+- Ein Geschäft, das sehr lange steigende Gewinne genossen hat, kann eben dadurch seinem Sättigungspunkt nahe sein.
+- Das Dilemma des Wachstumssuchers: wählt er jüngere Firmen mit kurzer Expansionshistorie, läuft er Gefahr, von einer vorübergehenden Prosperität getäuscht zu werden; wählt er Unternehmen, die mehrere Zyklen durchschritten haben, kann diese scheinbare Stärke der Vorbote kommender Schwäche sein.
+- Die Erkennung einer Wachstumsfirma gelingt nicht allein aus Statistik und Historie, sondern braucht ein erhebliches Maß an Sonderuntersuchung und geschäftlichem Urteil.
+- Selbst wenn man mit Sicherheit wüsste, was eine Firma über eine lange Reihe von Jahren verdienen wird, wäre es nach Graham immer noch unmöglich zu sagen, welcher Preis heute ein fairer Preis ist.
+- Sobald der Anleger für den Wachstumsfaktor einen erheblichen Betrag zahlt, übernimmt er Risiken: dass das Wachstum geringer ausfällt als erwartet, dass er auf lange Sicht zu viel für das Gezahlte bezahlt hat, und dass der Markt die Aktie eine beträchtliche Zeit weniger optimistisch bewertet als er.
+- Bekommt er eine gute Zukunft umsonst, bildet der Preis also nur die Vergangenheit ab, ist es eine solide Anlage; charakteristischerweise stehen Aktien mit guten Aussichten aber zu relativ hohen Preisen.
+- Der Anleger kann sich nicht sicher darauf verlassen, dass ein allgemeines Gewinnwachstum auf lange Sicht Sicherheit und Gewinn zugleich liefert.
+- Die Ertragskraft der Gesellschaften wächst im Allgemeinen nicht proportional mit dem angesammelten Surplus; wären die ausgewiesenen Gewinne wirklich ausschüttbar gewesen, stünden die Aktionäre in Dollar und Cent besser da, wenn sie praktisch alle diese Gewinne als Dividende zögen.
+- Im Standardfall verdient die Firma 10 Dollar je Aktie und zahlt 7 Dollar; die wiederholten jährlichen Zuführungen von 3 Dollar zum Surplus sollen den Wert über die Jahre steigern, die Steigerungsrate kann aber wesentlich unter 3 Dollar jährlich, zusammengesetzt, liegen.
+- Im umgekehrten Fall, 3 Dollar Dividende und 7 Dollar ins Surplus, dehnt die große Zuführung den Wert aus, sehr wahrscheinlich aber nicht mit 7 Dollar jährlich, zusammengesetzt.
+- Die Kritik richtet sich gegen den Einbehalt von 70 Prozent der Gewinne, nicht gegen die normale Reinvestition von etwa 30 Prozent der Profite.
+- Der Einbehalt bei schnell wachsenden Unternehmen, zum Beispiel Flugzeugherstellern, ist kaum zu beanstanden.
+- Es gibt keine magische Formel: die Zukunft kann der Vergangenheit ähneln oder auch nicht.
+- Die durchschnittliche künftige Ertragskraft zu schätzen ist nicht leicht; in den 1930er Jahren war die Gewinnvolatilität wegen des operativen Hebels in Fertigung und Rohstoffgeschäften enorm, heute sind globale Wettbewerber und disruptive neue Technologien die andere, nicht kleinere Schwierigkeit.
+- Technologiefirmen müssen sich ständig neu erfinden; selbst die stabilsten Geschäfte können überraschen.
+- Greenberg fragt in der qualitativen Prüfung, ob das Geschäft so schnell wächst, dass es zahlreiche Wettbewerber anzieht.
+- Kleine Änderungen der langfristigen Wachstumsrate der Cashflows können die prospektiven Renditen dramatisch verändern.
+- Von 1934 bis 1939 gab es eine klare Tendenz zu großzügigeren Dividenden, besonders bei Firmen ohne klar umrissene Gelegenheiten profitabler Expansion, und am Aktienmarkt die Tendenz, den Dividendfaktor den ausgewiesenen und den erwarteten Gewinnen unterzuordnen.
+- Die Betonung ist historisch vom Nettowert des Unternehmens auf die kapitalisierte Ertragskraft übergegangen und hat der Analyse viel von dem festen Boden entzogen, der früher darunter lag oder zu liegen schien.
+- Die angezeigte Ertragskraft ist, was die Gesellschaft Jahr für Jahr verdienen könnte, wenn die Geschäftsbedingungen der betrachteten Periode unverändert anhielten.
+- Außerordentliche Posten sind aus diesem Bild eines einzelnen Jahres herauszunehmen, gehören aber in die Ertragskraft, wie sie über mehrere vergangene Jahre tatsächlich ausgewiesen wurde.
+- Die Dauer der Ertragskraft lässt sich nur beurteilen, wenn das Wesen des Geschäfts verstanden ist.
+- Der Qualitätskoeffizient der Wall-Street-Formel wird großteils vom Gewinntrend bestimmt, der aus den ausgewiesenen Gewinnen über einen Zeitraum genommen wird.
+- Bei einem Investment Trust ist der Gewinn oder die Schrumpfung eines einzelnen Jahres kein Anzeichen wiederkehrender Ertragskraft. Ein Durchschnitt über mehrere Jahre hat für die Zukunft keine Bedeutung, solange die Ergebnisse nicht zuerst mit einem passenden Maß der allgemeinen Marktentwicklung verglichen werden.
+- Die Gesamtänderung des Kapitalwerts ist das einzige verfügbare Leistungsmaß eines Investment Trust und kein Index normaler Ertragskraft, analog zu den ausgewiesenen Gewinnen eines fest etablierten Industriebetriebs.
+- Bei Finanzinstituten führt die Neigung, die Gewinne guter Zeiten als Ertragskraft zu behandeln und die Aktien danach zu bewerten, zu absurder Überbewertung, danach zu Zusammenbruch und entsprechend übertriebener Abwertung.
+- Zwischen Durchschnitt und Trend eines Gewinnausweises besteht ein Grundkonflikt. Bei gleichem laufenden Gewinn von 7 Dollar je Aktie ist der Durchschnitt umso schlechter, je besser der Trend ist: Company A steigt von 1 auf 7 Dollar und mittelt 4, Company C fällt von 13 auf 7 Dollar und mittelt 10.
+- Ein günstiger Trend ist zu berücksichtigen, aber nicht durch automatische Fortschreibung in die ferne Zukunft. Wettbewerb, Regulierung und das Gesetz abnehmender Erträge arbeiten gegen unbegrenztes Wachstum, und in geringerem Maß können entgegengesetzte Kräfte einen anhaltenden Rückgang bremsen.
+- Der Markt nimmt die Fortdauer eines günstigen Trends als gegeben. Der Analyst sucht die Ursachen der überlegenen Entwicklung und wägt die konkrete Stärke gegen die allgemeinen Hindernisse weiteren Wachstums.
+- Anlagewerte lassen sich nur an nachgewiesene Leistung binden. Weder erwartete Steigerungen noch frühere Ergebnisse unter ungewöhnlicher Geschäftsaktivität dürfen die Basis sein. Bei günstigem Urteil setzt der Analyst die Ertragskraft nicht höher an, als die Gesellschaft in einer normalen Geschäftsperiode schon erreicht hat.
+- Große Gewinne sind häufig vorübergehend. Der Analyst hat oft Grund, die unbegrenzte Fortdauer vergangener Prosperität zu bezweifeln, statt sie fortzuschreiben.
+- Vom Analysten war nicht zu verlangen, den enormen Anstieg des Zigarettenverbrauchs seit 1915, den Rückgang des Zigarrengeschäfts oder die erstaunliche Stabilität der Schnupftabakindustrie vorherzusagen. Ebenso wenig konnte er vorhersehen, dass die beiden großen Dosengesellschaften den vollen Nutzen der steigenden Nachfrage behalten würden, ohne den zerrüttenden Wettbewerb, der die Gewinne noch schneller wachsender Industrien wie des Radios ruinierte.
+- Wall Street bezweifelt, dass bei unregelmäßigem Trend die Vermutung gilt, die Gesellschaft werde das Geschäft ungefähr wie bisher fortsetzen, und hält diesen Schluss für ebenso schwierig wie die Annahme, eine wachsende Gesellschaft werde weiter wachsen. Die Intertype-Art der Überlegung hat dagegen den Vorzug, eine großzügige Sicherheitsmarge für Irrtum zu lassen.
+- Die großzügigen Bewertungen von Versorgern, Kettenläden und Blue Chips 1928 bis 1929, etwa das 25- bis 40-Fache der laufenden Gewinne, ruhten auf der angenommenen Fortdauer des früheren Aufwärtstrends.
 
 ## Funktionsweise
 
@@ -460,6 +538,8 @@ aktualisiert: 2026-12-11
 - Bei Tesla wird vom vorgestellten Erfolgsumsatz rückwärts gerechnet, nicht von einer jedes Jahr frei gesetzten Rate. Zwei Prinzipien: Das frühe Wachstum knüpft an die jüngste Vergangenheit an, und die Rate soll sinken, wenn die Umsätze größer werden. Entscheidend sind Anfangs- und Endumsatz, nicht die Raten Jahr für Jahr. Die Bewertung reagiert stark auf Erstere und schwächer auf Letztere.
 - Die hergeleitete Wachstumsrate der Gewinne der verschuldeten Firma ist g gleich (1 minus t) mal b mal [L mal (r minus c) plus r]. Sie entsteht, wenn thesauriert wird und Anleihen verkauft werden, um ein optimales Verhältnis von Schulden zu Eigenkapital zu halten.
 - b ist 1 minus Dividende durch Gewinn. Aktienverkäufe werden in der Herleitung ignoriert. Das Wachstum der Aktiva hängt an der Thesaurierungsquote und an der Beziehung von Schulden zu Eigenkapital.
+- Eine Firma mit 1 Dollar je Aktie heute und 2 Dollar in fünf Jahren ist erheblich mehr wert als eine ohne Wachstum, besonders wenn das Wachstum wahrscheinlich weitergeht und nicht stark schwankt.
+- Wachstum kann aus höheren Preisen bei gleicher Stückzahl, aus mehr Stück bei gleichen oder niedrigeren Preisen, aus einer margenstärkeren Produktmischung oder aus einer neuen Produktlinie kommen, und diese Formen sind nicht gleich viel wert.
 
 ## Voraussetzungen
 
@@ -505,6 +585,13 @@ aktualisiert: 2026-12-11
 - Kompetenteres Management kann den Verlust des Vorteils verlangsamen, nicht aufhalten. Es sucht neue Märkte, in denen der bestehende Vorteil ausgenutzt wird, und versucht, neue Quellen eines Vorteils zu finden.
 - Je höher die Barrieren für den Eintritt in das Geschäft der Firma, durch Kapitalbedarf oder durch technische Faktoren, desto langsamer geht der Wettbewerbsvorteil verloren.
 - Werden Quotenwerte angenommen, soll der Analyst sicher sein, dass die Annahmen nicht intern widersprüchlich sind.
+- Solche Käufe dürfen Anlage heißen, wenn die zukunftsbestimmenden Elemente mit Sorgfalt und gesunder Skepsis statt über eine bequeme Verallgemeinerung geprüft werden und der Preis nicht wesentlich von dem abweicht, den ein umsichtiger Geschäftsmann für eine vergleichbare private Gelegenheit zahlen würde, über die er Kontrolle ausüben könnte.
+- Der Aufschlag für die Marktfähigkeit einer notierten Aktie gegenüber der Kontrolle eines Privatgeschäfts lässt sich nach Graham nicht gut über etwa 20 Prozent des sonst gerechtfertigten Werts legen, ohne ein eindeutig spekulatives Element einzuführen.
+- Bei klar fallendem Trend, wie Company C, erhält dieser Faktor großes Gewicht. Weder wird eine baldige Wende unterstellt noch der viel höhere Vergangenheitsdurchschnitt als normaler Index künftiger Gewinne genommen. Ebenso wenig folgt daraus, die Aussicht sei hoffnungslos, die Gewinne müssten verschwinden und die Aktie sei ohne Wert.
+- American Laundry Machinery zeigt 1925 bis 1933 einen ununterbrochenen Gewinnrückgang, Continental Baking einen fast ebenso schlechten. Im Prosperitätsgipfel 1929 lagen die Gewinne beider deutlich unter denen von vier Jahren zuvor. Ein qualitativer Befund dauerhafter Branchen, führender Stellung und solider Finanzen spricht dafür, die künftige Ertragskraft eher am erheblichen Durchschnitt als am scheinbar verheerenden Trend zu messen.
+- Einzelne Titel mit besonderen Wachstumsmöglichkeiten sind zu kaufen, wenn sie zu vernünftigen Preisen im Verhältnis zur tatsächlichen Leistung zu haben sind.
+- Wo Wachstum allgemein erwartet wird, ist der Preis selten vernünftig.
+- Beruht der Kauf auf Vertrauen in künftiges Wachstum, das die Öffentlichkeit nicht teilt, kann das Geschäft solide und profitabel oder unbegründet und kostspielig ausgehen.
 
 ## Risiken und Grenzen
 
@@ -521,6 +608,17 @@ aktualisiert: 2026-12-11
 - Eine Prognose des Ergebnisses braucht neben dem Umsatz Schätzungen künftiger Margen und Aufwandquoten, gegebenenfalls auch Eventualposten. Abbildung 5.5 zu den SCI-Margen 1980 bis 2010 zeigt, dass die naive Annahme ziemlich stabiler Margen als Basis eines einfachen Modells wenig hilfreich sein kann.
 - Über die stochastische Technik lässt sich eine recht anspruchsvolle Prognose von EBITDA oder Gewinn erstellen, die stärker an der Realität hängt als der naive Ansatz und ohne allzu viel zusätzlichen Aufwand erreichbar ist.
 - Wandelanleihen, Optionsscheine oder anderes Funny Money können die scheinbare Wachstumsrate noch spektakulärer machen. Rein finanzielle Transaktionen sind mit Misstrauen zu betrachten, sofern keine klaren realen ökonomischen Vorteile entstehen.
+- Bis zum logischen Extrem dieser Sicht ist kein Preis für eine gute Aktie zu hoch, und das Papier war nach dem Anstieg auf 200 ebenso sicher wie bei 25; genau das geschah bei den Nifty Fifty Anfang der 1970er und in der Dotcom-Blase 1999 bis 2000.
+- Bleibt das erwartete Wachstum aus, werden die enttäuschten Titel oft so abgestoßen, dass Value-Investoren, die für Wachstum stur wenig oder nichts zahlen, zu großen Haltern werden.
+- Die letzten fünfzehn Jahre liefern selbst keine Basis für einen langfristigen Anstieg von Menge und Gewinn; der Produktionsdurchschnitt 1923–1925, früher 100 im Index der Federal Reserve, ist noch so hoch ein Normalniveau, wie man prognostizieren darf, und mit einem erneuten säkularen Anstieg kann der Anleger nicht rechnen.
+- 1940 revidierte das Board den Index, nahm neue Komponenten auf und setzte den Schnitt 1935–1939 als Basis.
+- Der Markt begünstigt Branchen ohne quantitative Bremse der Begeisterung und hat dabei wiederholt Titel bevorzugt, die bald Gegenwind bekamen: Backwaren 1925, Radio und Kühlung 1927, Versorger und Kettenläden 1928–1929, Spirituosen 1933.
+- 1929 zeigten nahezu alle Versorgersysteme fortgesetztes Gewinnwachstum, aber die festen Lasten vieler verzehrten wegen pyramidenförmiger Kapitalstrukturen nahezu das ganze Nettoeinkommen. Anleger kauften die Anleihen auf die Vorhersage, die Gewinne würden mit Sicherheit weiter steigen. Als die Vorhersage sich als falsch erwies, waren schwere Verluste unvermeidlich.
+- Ohne allgemeine Geschäftsausweitung entstehen außergewöhnliche Gewinne eher bei Firmen, die neue Produkte oder Verfahren liefern, und diese eher aus Forschungslabors; Cellophan, Ethylbenzin, verschiedene Kunststoffe und Fortschritte bei Radio, Fotografie, Kühlung und Luftfahrt nährten die Neigung, Forschungseinrichtungen für die unerlässliche Bedingung industriellen Fortschritts zu halten.
+- Könnte der bloße Besitz eines Forschungslabors die Zukunft sichern, hätte jede Firma eines; der Anleger muss Art der Einrichtungen, Fähigkeit der Forscher und Potenzial des Feldes prüfen, und die Irrtumschance ist groß.
+- Nur in einem sehr außergewöhnlichen Fall darf der Anleger mit höheren Gewinnen rechnen als je in der Vergangenheit, etwa wegen eines Patents, neuer Erzfunde oder eines ähnlich konkreten und bedeutenden Ereignisses. In den meisten Fällen leitet er den Anlagewert aus dem Durchschnitt von fünf bis zehn Jahren ab.
+- Dieser populäre Ansatz ist von Natur aus gefährlich und umso gefährlicher, je populärer er wird.
+- Die Chancen individuellen Erfolgs sind hier deutlich besser als bei den anderen genannten Spekulationsformen, und es gibt ein besseres Feld für Voraussicht, Urteil und Maß.
 
 ## Beispiele
 
@@ -677,6 +775,26 @@ aktualisiert: 2026-12-11
 - Der Analyst erwartet 2014 ein Umsatzwachstum von 14 Prozent auf 7.846 Millionen Dollar und einen Anstieg des Gewinns je Aktie um etwa 25 Prozent von 8,57 auf 10,75 Dollar.
 - Die Fortschreibung setzt die Umsätze auf 8.945, 10.197, 11.625 und 13.253 Millionen Dollar für 2015 bis 2018. FFS selbst wird ohne Wachstum im stationären Zustand angesetzt.
 - Der Gewinnbeitrag der einen Übernahme hebt das EPS nur um knapp über 5 Prozent. Das prognostizierte EPS von 10,75 Dollar verlangte zusätzlich organisches Wachstum und weitere Übernahmen.
+- Bis 2002 handelten Hunderte nach dem Platzen der Blase im Frühjahr 2000 gefallener Technologieaktien unter der Kasse in der Bilanz.
+- Microsoft verdiente je Aktie 0,16, 0,23, 0,36, 0,46, 0,77 und 0,91 Dollar in den zum Juni endenden Jahren 1995 bis 2000, im Schnitt 48 Cent; die Fortschreibung auf 1,10, 1,30 und 1,55 Dollar trug die Aktie Anfang 2000 über 50 Dollar.
+- 2001 verdiente Microsoft 72 Cent und 2002 nur 50 Cent, praktisch den Schnitt der mittleren 1990er, und der Kurs fiel in die niedrigen 20er; über 20 Jahre war die Firma stets profitabel, abgesehen von diesem zyklischen Einbruch stiegen die Gewinne stetig.
+- Wright Aeronautical notierte 1922 bei 8 Dollar, zahlte 1 Dollar Dividende, verdiente über 2 Dollar und hielt über 8 Dollar Kasse je Aktie; 1928 stand sie bei 280 Dollar, verdiente 8 Dollar gegen 3,77 Dollar 1927, bei 2 Dollar Dividende und einem Nettovermögen unter 50 Dollar.
+- Der Kurs von 1928 war großteils die Kapitalisierung völlig vermuteter künftiger Aussichten.
+- Internet Capital Group hatte etwa 350 Millionen Dollar in 47 Start-ups investiert, ging im August 1999 zu 6 Dollar an die Börse und wurde zum Jahresende bei 170 Dollar mit genau 46 Milliarden Dollar bewertet, als erwarte der Markt im Schnitt mehr als das Hundertfache; binnen weniger Jahre stand die Aktie bei 25 Cent.
+- Wright Aeronautical verdiente 1928 mit einer Rate von 8 Dollar je Aktie, gegen 3,77 Dollar 1927, bei 2 Dollar Dividende, einem Nettovermögenswert unter 50 Dollar und einem Kurs von 280 Dollar. Der Marktpreis war zum größten Teil die Kapitalisierung völlig vermuteter künftiger Aussichten.
+- Zwischen 1933 und 1939 schwankte der Gewinn auf die Stammaktie von J. I. Case zwischen einem Fehlbetrag von 14,66 Dollar und einem Gewinn von 19,20 Dollar je Aktie und lag im Durchschnitt bei 3,18 Dollar.
+- Branchen, die eine sich entwickelnde Nachfrage besonders begünstigte, wurden durch noch schnelleres Angebotswachstum zerrüttet: Radio, Luftfahrt, elektrische Kühlung, Busverkehr und Seidenstrümpfe.
+- Warenhäuser wurden 1922 sehr günstig beurteilt, weil sie in der Depression 1920 bis 1921 ein ausgezeichnetes Bild gezeigt hatten, und hielten diesen Vorteil in den folgenden Jahren nicht. Die lange gedrückte Baumwollwarenindustrie zog 1933 schneller voran als die meisten anderen.
+- Schletter and Zander, später Signature Hosiery, ein Strumpfhersteller, wurde 1929 als Nachfolger einer 1922 gegründeten Firma organisiert und finanzierte sich durch 44.810 Stück wandelbare Vorzugsaktien zu 3,50 Dollar, ausgegeben zu 50 Dollar, und 261.349 Voting-Trust-Zertifikate der Stammaktie zu 26 Dollar.
+- Der Gewinn nach Bundessteuern dieser Bestandteile betrug 1925 172.058 Dollar, 1926 339.920, 1927 563.856 und 1928 1.021.308 Dollar, je Vorzugsaktie 3,84, 7,58, 12,58 und 22,79 Dollar und je Stammaktie 0,06, 0,70, 1,56 und 3,31 Dollar.
+- Danach fiel das Ergebnis 1929 auf 812.136 Dollar und 1930 auf einen Fehlbetrag von 179.875 Dollar; 1931 begann die Liquidation, bis Ende 1933 waren 17 Dollar je Vorzugsaktie an Liquidationsdividenden gezahlt, der Rest war unerheblich, und die Stammaktie war ausgelöscht.
+- Coca-Cola galt Ende 1993 allgemein als das feinste Geschäft der Welt wegen seiner Preissetzungsmacht und grenzenloser internationaler Wachstumschancen; zum 18-Fachen der Gewinne war es ein Schnäppchen, sofern die Gewinne über eine längere Zeit jährlich über 15 Prozent wachsen konnten. Niemand dachte daran, dass dieses Franchise von 1996 bis 2002 flache Gewinne haben würde.
+- Ryanair hat seine Passagiere in zehn Jahren verzehnfacht und hält dennoch nur 7 Prozent des Marktes; der durchschnittliche Tarif lag im letzten Jahr bei 44 Euro gegen 66 bei easyJet, 91 bei Aer Lingus und weit über 100 bei den Flaggen-Carriern, bei im Schnitt 20 Prozent Nettomarge über das Jahrzehnt gegen niedrige einstellige Margen der Rivalen.
+- Anfang 2007 zahlte Chieftain das 16-Fache der Gewinnschätzungen des laufenden Jahres; der Ölpreis verdoppelte sich noch einmal, die Aktien fielen um 30 Prozent, und der Gewinnausblick verdüsterte sich.
+- General Motors hat seit Ende 1932 etwa 80 Prozent der Gewinne an die Stammaktionäre ausgeschüttet, ohne in irgendeinem Jahr bis 1939 stark abzuweichen.
+- J. W. Watson stellte im Wesentlichen ein einziges Autozubehör her. Der Erfolg eines solchen Geräts ist normalerweise kurzlebig, Wettbewerb und technische Änderung bedrohen die Ertragskraft ständig. Der Marktpreis im üblichen Verhältnis zu laufenden und durchschnittlichen Gewinnen spiegelte ein ungerechtfertigtes Vertrauen in Gewinne, die ihrer Natur nach vorübergehend waren. Die Aktie wurde im September 1927 zu 24,50 Dollar angeboten, dem 17,3-Fachen des Fünfjahresdurchschnitts der Vorgänger.
+- Coty hatte 1928 einen ausgezeichneten Gewinnausweis aus einer markengeschützten Kosmetiklinie. Wechselnder Geschmack kann solche Gewinne ebenso leicht zerstören wie aufbauen. Die Folgerung, rasch steigende Gewinne bedeuteten noch viel größere künftige Gewinne, war hier besonders trügerisch, weil ein Popularitätsgipfel in nicht ferner Zeit wahrscheinlich war. Von 1.070.000 Dollar 1923 stieg der Nettogewinn auf 4.058.000 Dollar 1929 und fiel auf 521.000 Dollar 1932.
+- Die Brauerei-Emissionen von 1933 zeigten erhebliche laufende oder erwartete Gewinne auf der Basis voller Kapazität und des angezeigten Gewinns je Barrel. Ohne hellseherischen Anspruch ließ sich vorhersagen, dass die Kapitalflut in die neue Industrie am Ende Überkapazität und scharfen Wettbewerb bringen würde. Eine anhaltend hohe Rendite auf die tatsächliche Barinvestition war kaum wahrscheinlich, viele einzelne Gesellschaften würden finanziell scheitern, und die meisten anderen würden nicht genug verdienen, um die optimistischen Anfangskurse zu rechtfertigen.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -685,6 +803,11 @@ aktualisiert: 2026-12-11
 - O’Brien (1988) vergleicht den I/B/E/S-Konsens mit Zeitreihen: die Analysten sind ein und zwei Quartale voraus besser, drei Quartale gleichauf und vier Quartale schlechter. Der Vorteil aus firmenspezifischer Information verfällt mit dem Horizont.
 - Für drei oder fünf Jahre gibt es wenig Belege, dass Analysten überlegen sind. Cragg und Malkiel (1968) fanden die Langfristprognosen von fünf Investmenthäusern 1962 und 1963 gegenüber dem Wachstum der folgenden drei Jahre schwach. Vander Weide und Carleton (1988) halten die I/B/E/S-Konsensprognose des Fünfjahreswachstums historischen Maßen für überlegen. Der Vorsprung bei langen Horizonten ist überraschend klein, und vergangene Raten prägen die Analystenprognosen stark.
 - Givoly und Lakonishok (1984) zeigen die Überlegenheit der Schätzungen des Value Line Investment Survey gegenüber anspruchsvollen Zeitreihenmodellen.
+- Smith argumentierte 1924 in Common Stocks as Long Term Investments, einbehaltene Gewinne, die selbst wieder Gewinne erzeugen, ließen den Kapitalwert nach der Zinseszinslogik steigen, und stellte damit die alte Überlegenheit der Anleihen infrage.
+- Graham hält das Zehnfache der Gewinne für eine Aktienanlage für etwas anderes als das 20- bis 40-Fache und teilt die in Smith eingebaute Annahme nicht, Aktien lieferten künftig, was sie in der Vergangenheit geliefert hatten.
+- Smiths Analyse ließ die Frage aus, welche Vermögenswerte hinter den gehandelten Zertifikaten standen.
+- Wegen der Fixierung des Marktes auf ungewöhnlich gute Wachstumsaussichten werden alte, gut finanzierte, in ihrer Branche wichtige Unternehmen ohne spekulativen oder Wachstumsreiz benachteiligt, besonders in Jahren unterdurchschnittlicher Gewinne, und stehen erheblich unter dem Wert, den das Geschäft für einen privaten Eigentümer hätte.
+- Graham nennt den Kauf von Wachstumsaktien zu großzügigen Preisen Spekulation und widerspricht damit den meisten autoritativen Ansichten.
 
 ## Eigene Erkenntnisse
 

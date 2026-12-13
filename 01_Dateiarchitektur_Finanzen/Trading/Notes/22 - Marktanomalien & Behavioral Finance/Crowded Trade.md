@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Crowded Trade
@@ -83,6 +83,17 @@ aktualisiert: 2026-12-01
 - Die Vorstellung, Abwärtsrisiko lasse sich durch den Verkauf von Futures entkommen, war an diesem Tag innerhalb weniger Stunden widerlegt. Eine scheinbar konservative Strategie zur Verlustvermeidung spielte eine wichtige Rolle im schwersten Debakel der jüngeren Finanzgeschichte.
 - Indexierung wird selbstzerstörerisch, je mehr Anleger sie übernehmen. Je höher der Anteil der Indexierer, desto ineffizienter werden die Märkte, weil immer weniger Recherche und Fundamentalanalyse stattfinden.
 - Im Extrem, wenn alle indexieren, würden sich die Aktienkurse relativ zueinander nie mehr ändern, weil niemand mehr übrig wäre, der sie bewegt.
+- Im Sommer 2007 verloren enorme Hedgefonds angesehener Manager in wenigen Tagen Milliarden. Manche hatten sich bis zum Monatsende erholt.
+- Das erinnerte an Long-Term Capital Management und Amaranth Advisors, nur dass diesmal nicht ein Händler oder eine Firma betroffen war, sondern Verluste mehrerer Fonds in kurzer Zeit.
+- Der intensive Wettbewerb unter Hedgefonds macht die Strategien weniger profitabel, und die gesunkenen Renditen drängen den Manager zum Überhebeln.
+- Um den Wettbewerb zu schlagen, werden die Modelle immer komplizierter. Die ausgenutzte Marktineffizienz kann trotzdem dieselbe bleiben, und die Portfolios halten am Ende sehr ähnliche Positionen.
+- Ändert sich das Marktumfeld, kann und konnte ein Ansturm aus ähnlichen Verlustpositionen eine völlige Schmelze des Marktes auslösen.
+- Viele einfache profitable Strategien funktionieren nur bei niedriger Kapazität und wären für Hedgefonds ungeeignet. Das ist die Nische unabhängiger Händler.
+- Durchdachte Chartisten geben zu, dass dauerhafter Erfolg davon abhängt, die erfolgreiche Methode nur wenigen bekannt zu halten.
+- Gäbe es eine allgemein bekannte Chartmethode, die über lange Zeit erfolgreich wäre, würden zahllose Händler sie rasch übernehmen, und genau diese Gefolgschaft würde ihre Nützlichkeit beenden.
+- Die Mode des Chartlesens verdankt sich Vorteilen gegenüber planloser Spekulation, doch diese Vorteile schwinden, je mehr Chartschüler es gibt.
+- Mit der Verbreitung der Chartmethoden werden die Verluste unprofitabler Trades eher größer und die Gewinne eher kleiner, weil die Gruppe dasselbe Kaufsignal etwa gleichzeitig erhält und einen höheren Durchschnittspreis zahlt und beim gleichzeitigen Verkauf, ob zur Verlustbegrenzung oder zur Gewinnsicherung, einen niedrigeren Durchschnittspreis erzielt.
+- Die früher hilfreiche Stop-Loss-Order hat durch eben diese Verbreitung stark an Schutzwert verloren.
 
 ## Funktionsweise
 
@@ -111,6 +122,7 @@ aktualisiert: 2026-12-01
 - Risk Arbitrage ist keine plötzliche Mode wie Home-Shopping-Firmen oder geschlossene Länderfonds; langfristig bleibt das Feld attraktiv, weil die Komplexität der Analyse die Zahl fähiger Teilnehmer begrenzt und die Renditen, die im Allgemeinen unabhängig vom Gesamtmarkt anfallen, nicht zu den Zielen relativ-performance-orientierter Anleger passen.
 - Weil die große Mehrheit der Anleger Risk Arbitrage meidet, besteht eine erhebliche Wahrscheinlichkeit, dass die Handvoll, die fähig ist und durchhält, attraktive Renditen erzielt.
 - Außer in kurzen Phasen, in denen Thrifts bei Privatanlegern populär waren, wurde dieses Feld praktisch ignoriert; nur eine kleine Zahl professioneller Anleger blieb über Jahre dabei.
+- Den Kauf von Wachstumsaktien zu großzügigen Preisen hält Graham für von Natur aus gefährlich und für umso gefährlicher, je populärer er wird.
 
 ## Beispiele
 

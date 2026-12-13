@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Information Ratio
@@ -20,6 +20,9 @@ aktualisiert: 2026-12-11
 
 - Die Information Ratio ist das Gegenstück zur Sharpe Ratio für eine Performance gegenüber einer Benchmark.
 - Die Information Ratio ist die annualisierte Überschussrendite geteilt durch den annualisierten Tracking Error, die Standardabweichung der Überschussrendite. Ein anderer Name ist modifizierte Sharpe Ratio.
+- Die Information Ratio ist das Maß für eine Long-only-Strategie: Durchschnitt der Überschussrenditen geteilt durch die Standardabweichung der Überschussrenditen.
+- Die Überschussrendite ist die Portfoliorendite minus der Benchmarkrendite.
+- Die Sharpe Ratio ist ein Sonderfall der Information Ratio für eine dollarneutrale Strategie, sodass die Benchmark immer der risikofreie Satz ist.
 
 ## Kernaussagen
 
@@ -76,6 +79,10 @@ aktualisiert: 2026-12-11
 - Goodwin (1998) zitiert Grinold und Kahn: eine Information Ratio von 0,5 ist gut, 0,75 sehr gut und 1,0 außergewöhnlich. Das deckt sich mit Bacons Erfahrung, wenn sie über 3 bis 5 Jahre gehalten wird.
 - Eine positive Information Ratio zeigt Outperformance, eine negative Underperformance. Bei Underperformance gilt konsistente Underperformance mit niedrigem Tracking Error als schlechter als inkonsistente mit hohem Tracking Error.
 - Eine gute Information Ratio in einer einzelnen Periode ist leicht zu erreichen; die Entwicklung ist über die Zeit zu betrachten. Goodwin hält es für schwieriger, eine Information Ratio über 0,5 durchzuhalten, als Grinold und Kahn darstellen.
+- Die Benchmark ist gewöhnlich der Marktindex der gehandelten Titel: bei Small Caps der Small-Cap-Index von Standard & Poor’s oder der Russell 2000, bei Gold-Futures der Gold-Spotpreis.
+- Die meisten Trader nutzen auch bei direktionalen Strategien die Sharpe Ratio, weil über den risikofreien Satz Einigkeit besteht und sich Strategien so leichter vergleichen lassen als über jeweils eigene Information Ratios.
+- Als Performancemaß einer quantitativen Strategie gelten Information Ratio oder Sharpe Ratio nach Sharpe 1994, nicht die Rendite allein.
+- Ob und wie der risikofreie Satz abzuziehen ist und wie annualisiert wird, folgt im nächsten Kapitel, dort auch die Rechnung für eine dollarneutrale und eine Long-only-Strategie.
 
 ## Risiken und Grenzen
 
@@ -93,6 +100,8 @@ aktualisiert: 2026-12-11
 - Im Beispiel sind die annualisierte Portfoliorendite 10,37 Prozent und die Benchmarkrendite 11,80 Prozent. Der monatliche Tracking Error ist 0,95 Prozent, annualisiert 3,293 Prozent, die arithmetische Information Ratio (10,37 minus 11,80) geteilt durch 3,293 gleich minus 0,43.
 - Geometrisch ist der annualisierte Tracking Error 3,223 Prozent und die Information Ratio (1,1037 geteilt durch 1,1180 minus 1) geteilt durch 3,223 gleich minus 0,40.
 - Der annualisierte Tracking Error liegt im Beispiel nahe am spezifischen Risiko, weil die Korrelation 0,97 beträgt.
+- Zehn Prozent im Jahr sind bei einer reinen Long-Strategie wenig auffällig, weil ein Indexfonds im Schnitt ebenso viel oder mehr bringt.
+- Bei einer long-short dollarneutralen Strategie mit gleichem Kapital long und short sind 10 Prozent eine recht gute Rendite, weil die Benchmark die Rendite eines risikolosen Titels ist, etwa 4 Prozent für die dreimonatige US-Treasury Bill zum Zeitpunkt des Schreibens.
 
 ## Unterschiedliche Quellenpositionen
 
