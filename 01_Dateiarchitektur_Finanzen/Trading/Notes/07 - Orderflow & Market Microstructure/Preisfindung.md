@@ -79,6 +79,16 @@ aktualisiert: 2026-12-13
 - Vor Anfang 2001 wurden US-Aktienkurse in Vielfachen von einem Sechzehntel und einem Achtzehntel eines Penny notiert. Seit dem 9. April 2001 werden alle US-Aktien dezimal notiert.
 - Die Dezimalisierung verringert die Reibungen im Preisfindungsprozess.
 - Statistical Arbitrageure ziehen ihre Gewinne aus diesen Reibungen und Ineffizienzen, weil sie überwiegend als Market Maker auftreten. So Sterge, Columbia, Januar 2008.
+- Das neue Paradigma sucht nicht faire relative Preise aus menschlichen Urteilen über den Wert der Unternehmensaussichten, sondern ein faires Market Clearing, das die teilnehmenden Einheiten gegenseitig akzeptieren.
+- Das kann eine Rückkehr zu einem alten ökonomischen Paradigma sein, dem vollkommenen Wettbewerb.
+- Die Regeln definieren menschliche Modellierer, nicht die Gesetze der physikalischen Welt, und sie sind änderbar.
+- Der Prozess ist mechanistisch wie ein geologischer Vorgang, in dem Wasser das niedrigste Niveau sucht.
+- Penny-Bewegungen haben die Preisfriktion beseitigt und den historisch eingebauten anfänglichen Widerstand gegen wiederholte und damit kumulativ große Bewegungen entfernt.
+- Menschliche Specialists werden zunehmend aus der Preissetzung genommen, weil mehr Trades automatisch an elektronischen Börsen und in den Handelsprogrammen der Broker gekreuzt werden.
+- Was bei einer Tickgröße von einem Achtel eine gewisse Trägheit der Bewegung war, ist jetzt der Eifer, wiederholt um einen Cent zu unterbieten.
+- Dieses Pennying war anfangs außerordentlich lukrativ, als menschliche Händler den Orderflow noch beherrschten.
+- Geduld und Disziplin der Algorithmen, die die direkte Beteiligung der Händler ersetzt haben, haben die Dynamik der Wechselwirkung geändert, und das Ergebnis sind die beschriebenen Katastrophenbewegungen.
+- Algorithmen könnten über passive Marktteilnahme hinaus zur aktiven Marktbestimmung übergehen, andere Algorithmen auf Schwäche abtasten, Naivität unterlaufen oder in ein falsches Urteil locken.
 
 ## Funktionsweise
 

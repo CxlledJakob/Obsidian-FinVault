@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Serial Correlation
@@ -237,6 +237,13 @@ aktualisiert: 2026-12-11
 - McNeil und Wendin (2003) schätzen mit Markov-Chain-Monte-Carlo Modelle, in denen die zufälligen Effekte eine autoregressive Zeitreihenstruktur haben.
 - Lando und Skodeberg (2002) schätzen stetige Markov-Ketten aus S&P-Daten mit den exakten Transitionszeitpunkten und finden nicht-markovsches Verhalten sowie Ratings-Momentum: die frühere Ratinghistorie jenseits des aktuellen Ratings sagt das Herabstufungsrisiko voraus.
 - Ohne die Annahme unabhängiger zufälliger Effekte von Periode zu Periode ist die Likelihood ein n-dimensionales Integral, bei p Faktoren je Periode ein (n mal p)-dimensionales.
+- Langfristige serielle Korrelation lässt sich direkt durch eine Autoregression sehr hoher Ordnung erfassen, die Schätzung scheitert aber an der hohen Parameterzahl.
+- ARFIMA-Modelle umgehen dieses Zählproblem, indem sie nach fraktionaler Differenzenbildung ARMA-Modelle an die Reihe anpassen.
+- Der 75-Prozent-Satz lässt sich auf korrelierte Variable erweitern, indem die Unabhängigkeit durch symmetrische Konturen der gemeinsamen Verteilung ersetzt wird, im einfachsten Fall durch Korrelation null bei symmetrischer Dichte.
+- Mit r gleich Kovarianz geteilt durch Varianz von Pt−1 und a gleich (1 minus r zum Quadrat) hoch minus 1/2 gilt die Wahrscheinlichkeit 0,75 für die Ereignisse, in denen Pt auf der richtigen Seite von (a hoch minus 1 plus r) mal Pt−1 liegt, sofern die Linearkombination die Randverteilung behält.
+- Das gilt für normale und bivariate Student-t-Variablen, nicht allgemein; bei r gegen 1 bricht der Satz zusammen.
+- a hoch minus 1 plus r, gleich der Wurzel aus (1 minus r zum Quadrat) plus r, hat das Maximum Wurzel 2 bei r gleich der Wurzel aus 1/2.
+- Bei Volatilitätsschüben sind die Varianzen seriell korreliert statt täglich unabhängig; die 75-Prozent-Regel gilt trotzdem exakt.
 
 ## Funktionsweise
 
@@ -244,6 +251,8 @@ aktualisiert: 2026-12-11
 - Das erste MCMC-Anwendungsmodell ist eine Regression mit seriell korrelierten Fehlern: zt = φ zt−1 + at, at unabhängig und identisch normal mit Mittel null und Varianz σ².
 - Für die Zinsänderungen wird ein AR(2) der Fehler angesetzt: zt = φ1 zt−1 + φ2 zt−2 + at.
 - Die klassische Schätzung lautet zt = 0,183 zt−1 − 0,036 zt−2 + at mit σ̂a = 0,068.
+- Die Erweiterung des theoretischen Reversionsresultats auf serielle Korrelation steht in Abschnitt 4 von Kapitel 4.
+- Für seriell korrelierte Reihen wird erwartet, dass die erwartete Bewegung bedingt auf das 60. Perzentil nicht mehr kleiner ist als bedingt auf den Median.
 
 ## Voraussetzungen
 
@@ -268,6 +277,7 @@ aktualisiert: 2026-12-11
 
 - Prognosegleichungen dieser Art sind mit großer Vorsicht zu nutzen.
 - Bei den Cashflows einer Firma ist der abhängige Fall der wahrscheinlichere: auf ein schlechtes Jahr folgt dann ein weiteres, und ein für schlechte Jahre angesammelter Kassenbestand ist bald erschöpft.
+- Serielle Korrelation vereitelt es, aus einer Reihe mit vorhersehbar abweichenden Varianzen einfach die abweichenden Tage zu streichen und die Unabhängigkeitsresultate auf den Rest anzuwenden.
 
 ## Beispiele
 
@@ -301,6 +311,12 @@ aktualisiert: 2026-12-11
 - Die residuelle Autokorrelationsfunktion ist an den Lags 4 und 6 nur marginal signifikant.
 - Das AR(3) der 600 Dreijahresänderungen hat die Ljung-Box-Statistik Q(12) = 11,4, insignifikant auf dem 5-Prozent-Niveau.
 - Bei großem n = 2466 und einfachem Modell liegen die Posteriormittel nahe an der klassischen Schätzung.
+- Ein AR(1) mit r = 0,71 und 1.000 normalen Termen zeigt 62 Prozent reversive Ein-Tages-Bewegungen; die am lokalen Median mit Fensterlänge 10 adjustierte Reihe zeigt 65 Prozent.
+- Die Roh-Hoch-Tief-Spanne der US-30-Jahres-Bond-Futures hat über viele Lags Autokorrelationen von 0,15 bis 0,2; nach täglicher Anpassung an den Median der vorigen 20 Handelstage sind keine signifikanten Autokorrelationen mehr da.
+- Die lokal medianbereinigte Reihe von AA hat starke serielle Korrelation erster Ordnung und eine schwächere, aber deutliche zweiter Ordnung. Das ist wahrscheinlich weitgehend verantwortlich für die Lücke zwischen 75 Prozent theoretischer und 58 Prozent tatsächlicher reversionärer Bewegungen.
+- Ein AR(1) mit Parameter r gleich 0,71 und normalverteilten Störungen, 1.000 Terme, zeigt 62 Prozent reversionäre Bewegungen, eine offenbarte Reversion von 315 und eine reine von 601.
+- Ignoriert man die serielle Korrelation und nutzt nur die empirische Randverteilung, ist die theoretische offenbarte Reversion dieses AR(1) gleich 592, fast doppelt so hoch wie 315.
+- Nach lokaler Medianbereinigung mit Fensterlänge 10 sind es 65 statt 62 Prozent, die offenbarte Reversion 342 statt 315 und die reine 605 statt 601.
 
 ## Unterschiedliche Quellenpositionen
 

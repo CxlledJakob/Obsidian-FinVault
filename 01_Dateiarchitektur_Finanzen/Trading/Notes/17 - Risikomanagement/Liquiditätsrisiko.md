@@ -259,6 +259,16 @@ aktualisiert: 2026-12-13
 - Noch in den 1980er Jahren waren ausländische Märkte nach US-Maß illiquide, und die Handelskosten waren hoch.
 - Auf den meisten ausländischen Märkten bleiben die Kommissionen hoch und fest, und viele dieser Märkte legen auf die Kommissionen noch Gebühren und Steuern. US-Verwahrer verlangen Extraentgelte für die Abwicklung ausländischer Geschäfte und verdienen zusätzlich an den Währungstransaktionen. Ausländische Dividenden kommen typischerweise verspätet und kosten hohe Provisionen bei der Umrechnung in Dollar.
 - Zu den praktischen Hindernissen gehören ungewöhnliche Handelszeiten, die Komplexität der Devisengeschäfte und die Verwahrung ausländischer Papiere. Die Hindernisse haben nachgelassen, seit sich die Märkte außerhalb der USA etwas stärker an globalen Anlegern ausrichten, sie bleiben aber bestehen.
+- Anekdotische Evidenz besagt, dass sich die Liquidität innerhalb des Tages unmittelbar infolge der Dezimalisierung geändert hat.
+- Selbst eine Annäherung an das Szenario, viele Manager handelten dieselben Aktien zu denselben Preisen, wäre über Liquiditätsprobleme sichtbar, etwa unausgeführte Trades und höherer Slippage.
+- Belege für einen gleichzeitigen Anstieg des Market Impact wurden nicht geliefert.
+- Der Verkauf eines Long-only-Fonds erzeugt asymmetrischen Druck auf die Aktienkurse, alles in eine Richtung, nach unten.
+- Bei einem großen Bestand ist fast garantiert, dass der Verkauf lange genug andauert, damit der natürliche Handelszyklus der Spread-Strategie sich vollendet und neue Trades mit festgeschriebenen Verlusten aussteigen.
+- Der Fire-Sale sucht zuerst relativ starke Aktien, um den Erlös zu maximieren; das trifft eine Spread-Wette einseitig negativ, und der Kursrückgang ist bei schwachen Aktien größer, sodass das Nettoergebnis eines Reversionsbuchs negativ wird.
+- Im November 1994 beseitigte Kidder Peabody ein Pair-Trading-Portfolio von über 1 Milliarde Dollar; die Liquidation eines großen Statistical-Arbitrage-Portfolios erzeugt für andere solche Portfolios Verlustbedingungen, wenn sie über deren natürlichen Zyklus anhält.
+- Long-Term Capital Management liquidierte im August 1998 berichteterweise ein großes Pair-Trading-Portfolio.
+- Dezimalisierung und Wettbewerb sind für den einzelnen Trade im Mittel in Slippage-Rechnungen nicht sichtbar; konservativ gibt es eine Wirkung, deren Größe aber nicht ausreicht, eine Rendite von null zu verursachen.
+- Die verbreiteten Hypothesen, die Performance sei durch Änderungen am Punkt der Orderaufgabe verdrängt worden, erklären das beobachtete Muster von Handel und identifizierter Gelegenheitsmenge nicht verlässlich.
 
 ## Funktionsweise
 
@@ -328,6 +338,12 @@ aktualisiert: 2026-12-13
 - Die stimmberechtigten Weetabix-Anteile wurden selten oder nie gehandelt. Die stimmrechtslosen Zertifikate, die Russos Kunden hielten, liefen auf OFEX, keiner der Hauptbörsen, und wurden nur nach Vereinbarung gehandelt. Die Spannen zwischen Bid und Offer waren enorm, die Transaktionskosten hoch, und zwei Broker teilten den Handel unter sich.
 - Etwa ein Jahrzehnt lang hatte Russo große Schwierigkeiten, die Abwicklung der gekauften Weetabix-Anteile zu vollenden, und das Einziehen der Dividenden war quälend.
 - Als er mit dem Auslandsinvestment begann, hatten wenige ausländische Firmen ihre Aktien in den USA als American Depositary Receipts gelistet. Viele amerikanische Treuhänder konnten im Ausland praktisch nicht anlegen, weil sie inländische Verwahrung der Anteile brauchen. Manche seiner Kunden dürfen nur ADRs halten. Er selbst investiert sowohl in ADRs als auch in lokale Aktien.
+- Im September 2003 störte der Handel von Janus, der 4,4 Milliarden Dollar Rückgaben finanzierte, in der zweiten Monatshälfte die Preisbeziehungen; Anlass war die Offenlegung der Beteiligung an Market-Timing-Geschäften entgegen den Fondsunterlagen.
+- Das Detail der Rückgaben erschien in der Financial Times am Freitag, dem 10. Oktober; daraus folgt, dass für Oktober fast sicher weitere Störung zu erwarten war.
+- Morningstar riet in der Financial Times am Donnerstag, dem 9. Oktober, Bestände in Fonds von Alliance Capital und Bank of America zu reduzieren oder aufzulösen, weil auch deren Manager Timing-Geschäfte betrieben hatten.
+- Der Ereigniskalender nennt für Oktober 2002 die Panik der Publikumsfonds-Privatanleger, für Oktober 2003 den Market-Timing-Skandal und für Dezember 2003 die Flucht der Statistical-Arbitrage-Anleger.
+- Im letzten Quartal 2003 zogen Anleger nach den Enthüllungen des New Yorker Generalstaatsanwalts Spitzer über Illegalitäten von Publikumsfonds ruhig aus den beschämten Fonds ab und gaben das Geld umgehend an Wettbewerber; ein branchenweiter Run blieb aus.
+- Im ersten Quartal 2003 war die Handelsintensität niedrig, weil Anleger zögerten, Positionen einzugehen, während die Vereinigten Staaten in den Krieg zogen.
 
 ## Unterschiedliche Quellenpositionen
 

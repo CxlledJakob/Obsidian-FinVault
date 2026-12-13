@@ -45,6 +45,29 @@ aktualisiert: 2026-12-13
 - Die Unsicherheit über ξ, gemessen an einem symmetrischen 95-Prozent-Intervall aus dem Standardfehler, nimmt ab, wenn die Schwelle gesenkt oder die Zahl der Schwellenüberschreitungen erhöht wird.
 - Die Punktschätzungen des 99-Prozent-Value-at-Risk bleiben über diese Schwellen bemerkenswert konstant um etwa 12 %. Der 99-Prozent-Expected-Shortfall variiert mäßig und folgt im Wesentlichen der Variabilität von ξ.
 - Verschiedene Schwellen führen bei den AT&T-Wochenverlusten nicht zu drastisch verschiedenen Schlüssen über ξ, den 99-Prozent-Value-at-Risk und den Expected Shortfall.
+- Evolutionary Operation überwacht neben der gehandelten Kalibrierung weitere Frequenzen des Reversionsphänomens, um anhaltende Änderungen der Antwort von vorübergehendem Rauschen zu trennen.
+- Eine Frequenz dominiert benachbarte Frequenzen nie Monat für Monat; ohne Kenntnis des normalen Rauschens wird eine kurze Unterperformance gegenüber einem benachbarten Modell fälschlich als nötiger Modellwechsel gelesen.
+- Über mehrere Jahre heben sich Trends der Reversionsantwort von der lokalen Variation ab und sollen dann in die gehandelte Kalibrierung übernommen werden.
+- Die Antwortkurve ist jedes Jahr ähnlich, deshalb funktionieren Strategien öfter als nicht, aber verschieden; die ursprünglich gute Parameterspanne liefert weiter brauchbare Ergebnisse und wird über mehrere Jahre weniger attraktiv, während die anzustrebende Spanne wandert.
+- Vorübergehende Änderungen aktualisieren das Bild der normalen Systemvariation; anhaltende Änderungen der Systemantwort lassen sich anpassen und verbessern die langfristige Performance.
+- Jahre sind willkürliche Fenster: Änderung kann abrupt innerhalb eines Kalenderjahres eintreten, wie am 11. September 2001, oder langsam über ein oder mehrere Jahre.
+- Der Einfluss einer Parameteränderung hängt von den Einstellungen der anderen Parameter ab; die fortlaufende Bewertung alternativer Kalibrierungen muss diese Interaktionen ebenso zeigen wie die direkte Antwort auf einzelne Parameter.
+- Ein kürzerer Lookback projiziert einen höheren Mittelwert, eine größere Amplitude und eine längere Phase und steigt zu früh aus; ein längerer Lookback hält den Standardgewinn über eine längere Dauer.
+- Bessere Modelle kalibrieren eine anhaltende Volatilitätsänderung automatisch neu; ohne Anhalten des neuen Zustands scheitert die Anpassung, und Starrheit ist besser.
+- Die Kalibrierung, bei der das Modell starr bleiben soll, ist eine Kunst.
+- Häufige Anpassung hin und her, wiederholt in eine Richtung oder kumulativ zu stark, verlangt einen Eingriff.
+- Überschießen und elastisches Zurückprallen fügen weitere Volatilität und damit Unsicherheit hinzu.
+- Ab März 2003 zeigten die Modelle gleichzeitig positiven und negativen Bias, einzigartig in mehr als einem Jahrzehnt: die Struktur ist gemischt, ungefestigt und im Übergang.
+- Die Versuchung zu basteln ist groß, und die Wahrscheinlichkeit des Scheiterns durch Basteln ist hoch.
+- Die Tagesmuster des Handelsvolumens haben sich geändert: jüngere Kurven kumulieren früh am Tag und wieder spät am Tag schneller als die Muster von vor zehn Jahren.
+- Die erste Reaktion ist, nur jüngere Daten zu nutzen; als jüngere Zeit werden 60 Tage angesetzt.
+- Man kann ein rollierendes 60-Tage-Fenster wählen und die modellierten Beziehungen jeden Tag neu schätzen.
+- Man kann das jüngste Tagesmuster mit der Verteilung der Muster aus der jüngeren Zeit oder aus weiter zurückliegender Zeit vergleichen und beurteilen, ob der Tag ungewöhnlich ist.
+- Ist der Tag ungewöhnlich, kann ein Konservatismus-Filter auf die Prognosen gelegt werden.
+- Ein Maß der Änderungsrate lässt sich aus Kennzahlen einschließlich der Momente bis hin zu integrierten Informationsmaßen für den Vergleich von Verteilungen bauen und daraus ein Updateschema, das flexibler ist als das feste 60-Tage-Fenster.
+- Die Fragen nach Art der Änderung, Tempo der Evolution und Methoden der dynamischen Aktualisierung sind dieselben wie bei den Reversionsmodellen in Kapitel 2.
+- Der lokale geglättete Trend vor einer Katastrophe wird verunreinigt.
+- Im Cuscore-Beispiel ist die Steigungsänderung von 1,0 auf 1,3 mit dem Auge kaum zu sehen und mit Student-t-Rauschen auf fünf Freiheitsgraden praktisch unsichtbar, während die Statistik sie deutlich anzeigt.
 
 ## Funktionsweise
 
@@ -70,9 +93,15 @@ aktualisiert: 2026-12-13
 
 - CLA-Allokationen reagieren erratisch auf idiosynkratische und auf gemeinsame Schocks.
 - Das Inverse-Varianz-Portfolio senkt nach einem Schock die betroffene Anlage und verteilt das Exposure auf alle übrigen, sodass deren Gewichte unabhängig von der Korrelation wachsen.
+- Den renditemaximierenden Parameterwert aus einer als invariant behandelten Antwortkurve zu wählen ist riskant, weil die Kurve sich in manchen Jahren so verschiebt, dass die Performance von der Klippe fällt.
+- Risikomanagement in der Kalibrierung heißt, von dieser Klippe zurückzutreten und allgemein gute Jahre bei kleinem Katastrophenrisiko zu nehmen statt gelegentlich herausragender Jahre und gelegentlicher Desaster; große Desasterwahrscheinlichkeiten aus beherrschbaren Faktoren gelten als unsolide.
+- Modelle mit Hunderten oder Tausenden geschätzter Parameter haben oft keine handhabbare Deutung einzelner Parameter; die Frage, was eine Änderung von θ bedeutet, lässt sich dann nicht stellen, Gruppen von Parametern können aber gemeinsam und manchmal hierarchisch deutbar sein.
+- Überwachung von Mechanik bis Handlung setzt voraus, dass man versteht, warum das ausgebeutete Phänomen existiert, was die Gelegenheiten treibt und wie die Ausbeutung im Modell funktioniert.
 
 ## Beispiele
 
+- Im März 2000 wurde ein seit 1996 angedeuteter Trend zu niedrigerer Frequenz als Signal gewertet: 1996 lag er in der lokalen Variation, 1997 war die Bewegung gering, 1998 machten internationale Kreditausfälle und LTCM die Beobachtung unzuverlässig, im vierten Jahr überwog das Signal das erwartete Rauschen.
+- Die Strukturparameter des gehandelten Modells wurden damit zum ersten Mal in fünf Jahren neu gesetzt, mit erwarteten zwei bis drei zusätzlichen Renditepunkten über die folgenden Jahre; die Simulation 2000 bis 2002 übertraf das, weil höherfrequente Strategien gegenüber niederfrequenten nachließen.
 
 ## Unterschiedliche Quellenpositionen
 

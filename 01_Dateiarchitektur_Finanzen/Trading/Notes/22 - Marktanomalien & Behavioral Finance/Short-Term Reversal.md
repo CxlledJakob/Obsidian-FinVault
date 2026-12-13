@@ -40,6 +40,16 @@ aktualisiert: 2026-12-13
 - Eine negative und statistisch signifikante serielle Korrelation kann Preisumkehrungen belegen, weil auf negative Renditen eher positive folgen und umgekehrt.
 - Eine solche Korrelation würde eine Strategie nahelegen, nach negativen Renditeperioden zu kaufen und nach positiven zu verkaufen; sie muss groß genug sein, um die Transaktionskosten zu decken.
 - Reagiert der Kurs sofort auf eine Meldung und korrigiert sich in den folgenden Tagen, war die erste Bewegung eine Überreaktion; ein Leerverkauf nach der Meldung könnte aus der Korrektur Überschussrenditen ziehen.
+- Ein Großteil der Intraday- und der Tag-zu-Tag-Preisreversion wurde von den konsolidierten Floor-Specialists internalisiert, und die Hochfrequenz-Gelegenheit wurde aus dem öffentlichen Bereich entfernt.
+- Die durch Regulation FD schließlich verbotenen Aktivitäten hatten 1999 eine dramatisch negative Wirkung auf Statistical-Arbitrage-Portfolios; am leichtesten zu erkennen war die selektive Weitergabe von Gewinnen in den Tagen vor der offiziellen Mitteilung.
+- Begünstigte Analysten erhielten typischerweise einen Hinweis von einem CEO oder CFO und konnten mit begünstigten Kunden handeln, bevor die Information öffentlich wurde.
+- War die Nachricht gut, stieg der Kurs durch Käufe des inneren Kreises, die Modelle signalisierten relative Stärke gegen gematchte Aktien, und die Aktie wurde geshortet; Tage später bot die allgemeine Begeisterung den Kurs weiter nach oben und erzeugte Verluste auf diesen Shorts.
+- Long-Positionen, die bei enttäuschenden Nachrichten signalisiert wurden, litten ebenso, als die Kurse weiter fielen: eine Verlust-Verlust-Lage für kurzfristige statistische Strategien.
+- Das Muster wurde so verbreitet, dass viele Marktteilnehmer protestierten; die SEC hörte zu und handelte, und die bemerkbaren Wirkungen der Praxis verschwanden fast über Nacht.
+- Regulation Fair Disclosure wurde von der SEC am 20. Dezember 1999 vorgeschlagen und hatte fast sofort praktische Wirkung, zehn Monate bevor die Regel offiziell angenommen wurde.
+- Privilegierte Information an Analysten war 1999 nicht neu; neu war der breite Missbrauch des Privilegs, oder so scheint es aus den geschilderten Ereignissen.
+- Falls der Missbrauch früher bestand, wurde er nicht bemerkt.
+- Viele Analysten mit dem Ruf rechtzeitiger und genauer Prognosen der Unternehmensleistung wurden nach der Ankündigung von Regulation FD zu durchschnittlichen Prognostikern.
 
 ## Funktionsweise
 

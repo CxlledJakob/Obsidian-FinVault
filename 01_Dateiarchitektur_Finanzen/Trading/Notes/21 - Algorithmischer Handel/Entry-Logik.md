@@ -54,6 +54,15 @@ aktualisiert: 2026-12-13
 - Der Ratio Trade tritt dem Bid nur bei, wenn die ursprüngliche Bid-Size viel größer ist als die Ask-Size.
 - Beim Ticking liegt die Kauforder auf dem Best Bid plus einem Tick, sofern der Spread größer als zwei Ticks ist.
 - Stop Hunting legt große Verkaufsorders, wenn der Preis nah genug an einer Unterstützung ist, um den nächsten Tick nach unten zu treiben.
+- Innerhalb des Handelstags zeigen die Kursmuster Momentum und nicht Reversion; Reversion innerhalb des Tages tritt spasmodisch auf, ist schwer vorherzusagen, und Umkehr beschreibt die Dynamik treffender.
+- Die Ausbeutung der großen Intraday-Hochfrequenz-Gelegenheit braucht andere Modelle als den traditionellen Mean-Reversion-Typ.
+- Eine Wette wird erst eingegangen, wenn die vom Manager festgelegte Mindestrendite, die Hurdle, erfüllt ist, damit keine Ansammlung von Wetten entsteht, die in der Summe probabilistisch sichere Verlierer sind.
+- Bei wahrgenommenem erhöhtem allgemeinem Risiko, typischerweise durch gestiegene tatsächliche oder erwartete Volatilität, wird die Hurdle angehoben, um Reversionswetten nicht früh einzugehen, solange die Divergenz noch stark ist, und so Anfangsverluste zu vermeiden und die Rendite zu erhöhen.
+- Das Anheben der Hurdle ist eine breite Maßnahme, wenn die Sorge einer allgemeinen Zunahme der Variation gilt, die nicht auf bestimmte Marktsektoren oder Aktien fokussiert ist; sie lässt sich auf bestimmte Sektoren oder andere Aktiengruppen richten, wenn dazu Anlass besteht.
+- Wird beim Popcorn-Prozess höhere Volatilität erwartet, werden größere Pops erwartet, und das Warten auf größere Pops ist sinnvoll.
+- Bei Katastrophenbewegungen ist längeres Warten in einem lokalen Trend ein Dauerkriterium statt eines Kriteriums der erwarteten Rendite.
+- Länger auf einen größeren Aufbau zu warten bedeutet weniger Gelegenheiten, und die katastrophische Reaktion bleibt unverändert, weil sie auf ein altes, nicht wirklich relevantes Benchmark-Niveau zielt statt auf das Mittel.
+- Online müssen Handelsentscheidungen getroffen werden, bevor spätere Daten eine Katastrophenbewegung bestätigen können; in Vergangenheitsdaten darf diese Bestätigung der Klassifikation vorausgehen.
 
 ## Funktionsweise
 
@@ -69,6 +78,9 @@ aktualisiert: 2026-12-13
 - Die Sinuswelle kreuzt unter null, wenn die Kosinuswelle im Tal ist, und über null, wenn sie am Gipfel ist; deshalb lassen sich Kauf- und Verkaufssignale aus den Nulldurchgängen der Sinuswelle bilden.
 - Eine Triggerlinie, die der Kosinuswelle um einen oder zwei Bars nachläuft, ist etwas konservativer, gibt aber einen Teil des mühsam reduzierten Lags zurück.
 - Einige Whipsaw-Trades lassen sich vermeiden, wenn die Nulldurchgänge der Sinuswelle nur dann als Einstieg gelten, wenn die Kosinuswelle sie durch Kreuzen mit sich selbst, um einen Bar verzögert, bestätigt.
+- Anhaltende Kursrückgänge veranlassen das Spread-Modell, neue Positionen aufzunehmen, die anschließend verlieren, wenn die Spreads unter fortgesetztem Verkauf weiter auseinanderlaufen.
+- Nach Ende des Verkaufs erholen sich manche Aktien unter anhaltendem Kaufdruck; für sie werden neue Spread-Positionen eröffnet, sobald der Kurs verlorenes Terrain zurückholt, und die verlierende Spread-Wette wird in der Gegenrichtung erneut gesetzt.
+- Hochfrequente Reversionsstrategien setzen viele Wetten auf kleine relative Bewegungen.
 
 ## Voraussetzungen
 
@@ -183,6 +195,60 @@ aktualisiert: 2026-12-13
 - Signale werden aus gelaggten Daten berechnet: gleitende Durchschnitte, Hoch, Tief und auch Volumen nur bis zum Schluss der vorigen Handelsperiode. Das Laggen entfällt, wenn der Einstieg nur zum Ende der Periode erfolgt.
 - Ob zum Open oder zum Close eingestiegen wird und ob über Nacht gehalten wird, sind qualitative Entscheidungen. Wiederholtes Testen auf demselben Datensatz kann sie auf die historische Performance trimmen, ohne dass sie vorwärts optimal bleiben.
 - Einstiegsschwellen zählen zu den freien Parametern. Die Faustregel erlaubt höchstens fünf Parameter insgesamt, zusammen mit Ausstiegsschwellen, Haltedauer und Lookback.
+- Die Prämisse des Paarhandels lautet: ein Aktienpaar mit ähnlichem historischem Preisverhalten finden und bei Auseinanderlaufen der Preise auf die anschließende Konvergenz setzen.
+- Am Beispiel CAL und AMR, Tageskurse 2002 bis 2004, heißt das: die billigere Aktie kaufen und die teurere leerverkaufen, wenn der Spread weit ist, und die Positionen auflösen, wenn der Spread sich schließt.
+- Für einen Spread wie CAL gegen AMR, der von minus 2 bis 6 Dollar läuft, lautet die einfache Regel: die Spread-Wette eingehen, wenn der Spread 4 Dollar beträgt, und sie auflösen, wenn er 0 Dollar beträgt.
+- Die 4-Dollar-Regel erzeugt in den Kalenderjahren 2002 und 2003 genau einen Trade; das ist die Lage, die Tartaglia 1985 über Tausende von Aktienpaaren vorfand.
+- Regel 2, eine Variante des Turtle Trade, ersetzt das Auflösen bei 0 Dollar durch die Umkehr von Long und Short. Es wird stets eine Position gehalten, die darauf wartet, dass der Spread von einem tiefen Wert steigt oder von einem hohen fällt.
+- Regel 3 setzt einen zweiten Einstieg: eine weitere Wette auf die folgende Schrumpfung, wenn der Spread auf 6 Dollar steigt. Im ersten Quartal 2002 läuft der CAL-AMR-Spread über 6 Dollar, von 7 Dollar oben bis 1 Dollar unten.
+- Verdoppelte Wetten auf die Schrumpfung in den Jahren 2002 und 2003 steigern den Gewinn um 150 Prozent. Gegenüber Regel 2 ist der Zuwachs 2002 kleiner, weil die Umkehrwette unverändert bleibt; 2003 gab es keine Umkehrwette, die Position lief ins Jahr 2004.
+- 1985 variierten Spreads routinemäßig über eine noch weitere Spanne als in diesen Beispielen.
+- Sobald die Analyse über ein einziges Paar oder eine längere Historie eines Paares hinausgeht, stellt sich das Problem der Kalibrierung der Einstiegswerte.
+- Die Kalibrierung aus dem ersten CAL-AMR-Beispiel ist am Spread des Jahres 2000 unbrauchbar. Der Spread läuft über 20 Dollar, das Dreifache der Gelegenheit von Abbildung 2.1. Regel 3 würde zweimal eingehen, sobald der Spread im Januar 4 und 6 Dollar überschreitet, und bis Juli über 20 Dollar steigen; die Verluste stünden am Jahresende noch in den Büchern. Die Grundform der Regeln 1 bis 3 funktioniert, braucht aber eine andere Kalibrierung.
+- Automatisch werden Maximum und Minimum genommen. In Abbildung 2.1 sind das minus 2 und 7 Dollar. Mit einer Marge von 20 Prozent ergeben sich für Regel 1 Ein- und Ausstieg bei 5 und 0 Dollar, nicht genau die Augenwerte, aber operativ ähnliche und reichere Trades, und das Verfahren lässt sich auf beliebig viele Spreads wiederholen.
+- Für die Spanne von 3 bis 22 Dollar im zweiten Beispiel liefert die 20-Prozent-Marge Einstieg und Ausstieg bei 18 und 7 Dollar. Regel 1 mit dieser Kalibrierung ist im Jahr 2000 profitabel. Die Kalibrierung des ersten Beispiels, Einstieg bei 4 und 6 Dollar und Auflösung bei 0, erzeugt dort einen großen Mark-to-Market-Verlust.
+- Die Kalibrierung des CAL-AMR-Spreads von 2000 auf den Handel 2002 bis 2003 anzuwenden, ergibt keine Trades und versäumt damit wertvolle Gelegenheiten. In anderen Fällen würden mit einer auf veralteter Historie kalibrierten Regel sehr teure Wetten platziert.
+- Wie viel Preishistorie eine Regel braucht, ist fortlaufend entscheidend und nicht nur eine einmalige Entscheidung je Paar. Die Beispiele nutzen zwei Jahre und ein Jahr und sind nicht unrealistisch.
+- Praktischer Handel wendet stets die Vergangenheit auf die unbekannte Zukunft an, im Gegensatz zur einmaligen statischen Analyse, die die Regel auf dieselbe Historie anwendet, aus der sie abgeleitet wurde.
+- Über das Drei-Monats-Fenster ist die obere Grenze, den Spread shorten, das Maximum minus 20 Prozent der Spanne, und die untere Grenze, den Spread kaufen, das Minimum plus 20 Prozent der Spanne, also ein Fünftel der Spanne der letzten drei Monate.
+- Am Vierjahresspread 2000 bis 2003 von CAL-AMR mit diesem Drei-Monats-Rückblick sind die Grenzen zeitweise deutlich schlechter als die Augengrenzen, behalten aber gute Eigenschaften für die Trade-Erkennung. Sie sind Out-of-Sample-Projektionen, weil an jedem Tag nur öffentlich verfügbare Historie eingeht, und damit praktisch handelbar.
+- Die meisten Umsetzungen rechnen die Long- und Short-Grenzen als Abstände von der Mitte statt von den Extremen. Bollinger-Bänder sind das klassische Beispiel, weil die Mitte sich mit deutlich größerer Sicherheit projizieren lässt als die Extreme.
+- Regel 4: steigt der Spread weit genug über das Mittel, etwa k Standardabweichungen, wird der Spread verkauft; fällt er entsprechend, wird er gekauft. Aufgelöst wird, wenn der Spread zum Mittel zurückkehrt.
+- Früh wurden Aktien nach grober Branchenklasse gruppiert, und jedes Paar innerhalb der Gruppen war ein Kandidat.
+- Die Preise von AMR sind um die Sabre-Abspaltung am 16. März 2000 bereinigt. Ohne Bereinigung fiele der Schluss von 60 auf 30 Dollar über Nacht. Pole bereinigt rückwärts in der Zeit, sodass die jüngeren Preise erhalten bleiben; im Januar 2000 hätte man am tatsächlichen Vor-Abspaltungsniveau von etwa 60 Dollar gearbeitet. Die Richtung der Bereinigung ist Geschmack, muss aber konsistent sein.
+- Prognosen, deren Betrag unter den Handelskosten liegt, werden nicht gehandelt: es werden keine Wetten eingegangen, deren erwarteter Gewinn unter den Kosten des Spiels liegt.
+- Im Durchschnitt hat die so verworfene Menge eine erwartete Rendite unter den Handelskosten und die behaltene Menge eine erwartete Rendite darüber, auch wenn einzelne verworfene Trades sehr profitabel und einzelne behaltene Trades unter den Kosten enden können.
+- Liegt der Spread heute über dem erwarteten mittleren Spread, wird prognostiziert, dass er morgen kleiner ist als heute; liegt er darunter, wird prognostiziert, dass er morgen größer ist. Gewettet wird, sobald der heutige Spread zum Handelsschluss feststeht.
+- Regel 3 verdoppelt eine Spread-Wette, wenn der Spread hinreichend groß wird; die Regel stammt aus der Fehleranalyse der schon gesetzten Regeln 1 und 2.
+- Im Zwei-Aktien-Beispiel mit r1,t = mt plus ηt und r2,t = mt minus ηt wird Aktie 1 long und Aktie 2 short gesetzt, wenn η positiv ist, und umgekehrt, wenn η negativ ist, unabhängig vom Muster der Marktrendite.
+- Wetten, die von der Größe der prognostizierten defaktorisierten Rendite abhängen, und eine Risikooptimierung der gewählten Portfolios sollen das Verhältnis von Rendite zu Risiko verbessern.
+- Bricht die gemeinsame Struktur der Aktienrenditereihen zusammen, erfüllen die Aktien die Paarauswahlkriterien nicht mehr, und der Handel endet.
+- Bleibt die gemeinsame Struktur, wobei die Spreads um ein neues Niveau schwingen oder zum jüngeren historischen Niveau zurückkehren, werden die Aktien weiter ausgewählt und nach Ende der Störung wieder profitabel gehandelt.
+- Das Paarportfolio setzt Wetten auf Aktienpaare, die nach Branchenklasse, Kapitalisierung und Kurs-Gewinn-Verhältnis gematcht sind.
+- Für den Spread aus der Reihe des logarithmischen Kursverhältnisses wird ein Prognosemodell erster Ordnung als Dynamic Linear Model mit einem näherungsweise GARCH-artigen Varianzgesetz unterstellt.
+- Wetten werden gesetzt, wenn der Spread um 15 Prozent oder mehr, annualisiert, von seiner Prognose abweicht.
+- Alle signalisierten Wetten werden genommen.
+- Das Faktormodell zielt in der Optimierung zum Vergleich mit dem Paarmodell auf annualisierte 15 Prozent.
+- Die Positionen des Faktormodells werden täglich nach Prognosen und Faktorexposures neu gewichtet.
+- Statt eine Wette zu schließen, wenn das Modell 0 prognostiziert, wird ein Intervall um die 0 bestimmt und auf ein stark günstiges Ergebnis gewartet, das gemäß der Verteilung des Rauschens eintritt; das heißt stochastische Resonanz.
+- Eingestiegen wird bei a, ausgestiegen bei b und nicht bei c.
+- Gegenüber dem Modell, das nur das Signal ausbeutet, gibt es Gewinne und Verluste aus verpassten Trades und Opportunitätskosten; im Mittel gewinnt man bei guter Kalibrierung.
+- Der Tausch von Rauschgewinn gegen die Opportunitätskosten gebundenen Kapitals ist bei niedriger Volatilität viel ungünstiger, weil viel weniger Rauschgewinn möglich ist.
+- Ein kürzerer Lookback, also schnelleres Diskontieren, projiziert einen höheren Mittelwert, eine größere Amplitude und eine längere Phase und signalisiert den Ausstieg zu früh, was den Verlust festschreibt.
+- Ein längerer Lookback, also langsameres Diskontieren, erzeugt im Beispiel den Standardgewinn, aber über eine verlängerte Dauer und damit eine viel niedrigere Rendite.
+- Nirgendwo werden die Gewinne beschleunigt; ohne Eingriff muss die Rendite eindeutig sinken.
+- Eine Dauerregel signalisiert den Wetteinstieg k Perioden nach Beginn der Trendbildung; der Trendanfang wird erst mehrere Perioden nach dem Start der Bewegung bekannt.
+- Die statistische Analyse liefert eine Verteilung der Trenddauern vor einer katastrophischen Rücknahme, und der Einstieg wird an einem festen Punkt dieser Verteilung signalisiert.
+- Das achtzigste Perzentil ist eine gute Betriebsregel.
+- Die rechtzeitige Identifikation des Wechsels von Divergenz zu Reversion ist für die Ausbeutung entscheidend.
+- Im Timing des Einstiegs gibt es viel weniger statistische Vergebung als bei Popcorn-Bewegungen.
+- Wer vor der Klippenkante, Punkt C in Abbildung 11.5, nicht einsteigt, verpasst im Wesentlichen die ganze Gelegenheit.
+- Bei der Popcorn-Bewegung in Abbildung 11.3 senkt ein später Einstieg die Rendite der Wette nur marginal.
+- Idealerweise würde man den Beginn des Katastrophensprungs kurz vor dem Eintreten erkennen, mit genug Zeit für eine Wette ohne Market Impact, und das Ende kurz danach, um das Maximum zu erfassen.
+- Keine der beiden Identifikationsaufgaben hat sich bisher als leicht erwiesen; Näherungen auf Basis von Dauermaßen sind etabliert.
+- Langsame Volatilitätsanstiege fließen in die dynamische Neukalibrierung der Modelle; ein Anstieg von ausreichender Größe in einem kurzen Intervall außerhalb dieser automatischen Anpassung ist ein Risikoszenario.
+- Die Erwartung eines solchen Volatilitätssprungs ist dem Modell aus der Datenanalyse nicht zugänglich und kann vom Modellierer mitgeteilt werden.
+- Weil Katastrophenbewegungen fünf Zeitschritte nach Beginn identifiziert werden, wird der zugrunde liegende Trend geschätzt, indem mindestens die fünf jüngsten Beobachtungen ausgeschlossen werden.
 
 ## Risiken und Grenzen
 

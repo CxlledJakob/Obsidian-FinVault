@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Zyklusamplitude
@@ -26,6 +26,13 @@ aktualisiert: 2026-11-05
 - Die Amplitude des Marktdatenspektrums ist nicht flach (Spectral Dilation), und Trader müssen das beim Einsatz von Filtern berücksichtigen.
 - Jährliche Zyklusschwankungen sind größer als monatliche, monatliche größer als tägliche und tägliche größer als stündliche (Spectral Dilation). Die Schwankungsgröße ist ungefähr linear proportional zur Zyklusperiode.
 - Es ist unrealistisch zu erwarten, dass ein relativ kurzer 12-Balken-Marktzyklus über eine Stichprobe von 64 Balken in Amplitude und Frequenz konstant bleibt.
+- Abbildung 9.2 ist eine Sinuswelle mit Amplitude und Periode und dient als Archetyp des Spread-Signals.
+- Fehlende Energie im Signal wird zu einer kleineren Amplitude, der Spanne von Gipfel zu Tal.
+- Ein kürzerer Lookback projiziert eine größere Amplitude und eine längere Phase.
+- Abbildung 9.3 zeigt Spreads um eine zugrunde liegende Sinuswelle bei großem Rauschen, Abbildung 9.4 dieselben Spreads bei niedriger Volatilität.
+- Der mögliche Gewinn aus dem Rauschen ist in Abbildung 9.4 viel kleiner.
+- Abbildung 9.5 zeigt die Sinuswelle mit vorübergehender Störung: der Spread wird weit aus dem normalen Bereich gestoßen und kehrt danach in das normale Variationsmuster zurück.
+- Die Abbildung kennzeichnet zwischen t1 und t2 einen Verlustabschnitt und einen Rebound.
 
 ## Funktionsweise
 

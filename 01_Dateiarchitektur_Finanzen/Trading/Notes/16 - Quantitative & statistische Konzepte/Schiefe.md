@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Schiefe
@@ -154,6 +154,12 @@ aktualisiert: 2026-12-11
 - Für eine zusammengesetzte Poisson-Verteilung ist die Schiefe E((SN − E(SN)) hoch 3) geteilt durch (var(SN)) hoch 3/2 gleich E(X1 hoch 3) geteilt durch die Quadratwurzel aus λ mal (E(X1 hoch 2)) hoch 3, und dieser Wert ist positiv, weil die Schadenhöhe fast sicher nichtnegativ ist.
 - Eine Approximation durch eine Verteilung mit positiver Schiefe verbessert die Normalapproximation besonders im Rand. Die übersetzte Gamma-Approximation setzt SN gleich k plus einer Gamma-Zufallsvariable und gleicht Mittelwert, Varianz und Schiefe an.
 - Die Anpassungsgleichungen lauten k + α/β = λ E(X1), α/β zum Quadrat = λ E(X1 hoch 2) und 2 geteilt durch die Quadratwurzel aus α gleich der Schiefe der zusammengesetzten Poisson-Summe.
+- Ein ausgeprägter rechter Schwanz der Verteilung der Anleiherenditen ist für die Eigenschaft Mean Reversion unerheblich.
+- Eine reversionäre Reihe braucht keine symmetrische Randverteilung. Der Trockenfluss ist stark asymmetrisch und kehrt dennoch immer zu null zurück.
+- Oft nähert eine Gamma-Verteilung den Trockenfluss an, mit Spielraum für die Nullen. Eine quadrierte Gauß-Variable ist chi-quadrat-verteilt und damit ebenfalls gamma-verteilt.
+- Zwei Begriffe von Nähe zum Zentrum, der Betrag der Abweichung auf der Preisskala und der Abstand in Perzentilen, sind nur bei Verteilungen mit symmetrischer Dichte gleichwertig.
+- Die erwartete Abwärtsreversion von über dem Median und die erwartete Aufwärtsreversion von unter dem Median sind nur bei symmetrischer Verteilung gleich. Sonst sind sie im Allgemeinen verschieden.
+- Bei symmetrischer Dichte heben sich in der reinen Reversion die direkten Terme im heutigen Preis auf, und die beiden Summanden sind gleich. Für die Normalverteilung folgt das aus f(m minus ε) gleich f(m plus ε) und F(m minus ε) gleich 1 minus F(m plus ε).
 
 ## Funktionsweise
 
@@ -203,6 +209,7 @@ aktualisiert: 2026-12-11
 - Die Tages-Schiefe reicht von −1,93 bei EK bis 0,21 bei C, die Wochen-Schiefe von −1,13 bei EK bis 0,44 bei C. Alle zehn Reihen scheitern täglich und wöchentlich am univariaten Normalitätstest.
 - Für λ = 100 und standard-exponentiales X1 werden die Gleichungen zu k + α/β = 100, α/β zum Quadrat = 200 und 2 geteilt durch die Quadratwurzel aus α = 0,2121, mit Lösung α = 88,89, β = 0,67 und k = −32,72.
 - Das Histogramm von n = 100 000 Ziehungen dieser zusammengesetzten Poisson-Summe zeigt eine leichte Schiefe und zugleich einen deutlichen Effekt des zentralen Grenzwertsatzes.
+- Die Mischung aus der zweigipfligen Normalverteilung und 200 auf [10, 14] gleichverteilten Punkten hat einen schweren rechten Schwanz und bleibt als Zeitreihe reversionär, auch nach Zufallspermutation.
 
 ## Unterschiedliche Quellenpositionen
 

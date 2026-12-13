@@ -302,6 +302,21 @@ aktualisiert: 2026-12-13
 - Eine stationäre Preisreihe ist für einen Mean-Reversion-Trade ideal.
 - Zwei oder mehr nichtstationäre Preisreihen lassen sich zu einer stationären verbinden, wenn sie kointegrieren.
 - Stationarität und Kointegration gehören zum Standardwerkzeug der in diesem Buch behandelten Statistical Arbitrage.
+- Die klassischen Zeitreihenmodelle dieses Abschnitts brauchen ein erhebliches Maß an Stationarität: die Parameter werden über eine lange Historie geschätzt und sollen unverändert bleiben.
+- In der Finanzpraxis sind Beziehungen selten auch nur näherungsweise über längere Zeit unverändert; das universelle Gegenmittel ist das Neutrimmen auf gleitenden Fenstern, wie bei lokalem Mittel und lokaler Volatilität.
+- Im Kointegrationssinn heißt stationär hier, dass die Differenz nichtstationärer Reihen in gutem Maß durch eine Autoregression angenähert wird.
+- Das Dynamic Linear Model bildet die zeitliche Bewegung definierender Größen, etwa des lokalen Mittels, direkt ab, statt Stationarität der Parameter zu unterstellen.
+- Die leitende, bis zum Anwendungsteil unausgesprochene Annahme des 75-Prozent-Satzes ist Stationarität: zunächst unabhängig identisch verteilte Spreads, später mit serieller Korrelation gelockert, im Zeitreihenkontext implizit stationär.
+- Aktienpreisreihen sind nicht stationär, und Spreads sind es typischerweise auch nicht.
+- Dynamisch an lokale Schätzungen von Lage und Varianz angepasst, lässt sich eine brauchbare Näherung an Stationarität herstellen; die zugehörige Erweiterung der Kointegration heißt lokal kointegriert.
+- In dieser informierten dynamischen Näherung hat das theoretische Ergebnis leitende Gültigkeit.
+- Viele Aktienpreise und Spreads erfüllen die Bedingungen über kurze Zeiträume näherungsweise, und die Änderungsrate ist oft langsam genug, dass ein kalibriertes dynamisches Modell mit lokalem Mittel ähnliche Reversion zeigt wie die Theorie.
+- Der einfachste untersuchte Fall ist ein stationärer Zufallsprozess: die Preise entstehen jeden Tag unabhängig aus derselben stetigen Verteilung mit unveränderlichen Parametern.
+- Reale Spread-Reihen sind mit Nichtstationarität und verunreinigendem Rauschen belastet. Die stilisierten rauschfreien Modelle sind gefügiger.
+- Die Tagespreise von AA, 1987 bis 1990, sind nicht unabhängig und nicht aus derselben Verteilung. Lokale Lage- und Streuungsbereinigung mildert das etwas. Das 75-Prozent-Resultat wird trotzdem nicht erwartet, weil die serielle Korrelation unbearbeitet bleibt.
+- Der beobachtete Anteil reversionärer Bewegungen der lokal lagebereinigten AA-Reihe liegt zwischen 55 und 65 Prozent, bei 10 Börsentagen und Median bei 58 Prozent.
+- Die lokale Medianbereinigung ist ein pragmatisches Verfahren, das 75-Prozent-Resultat auf echte, nichtstationäre Reihen anzuwenden.
+- Nichtstationarität wird hier als inhomogene Varianz gefasst: dieselbe Verteilungsfamilie, die Mitglieder nur durch die Varianz unterschieden, die Ziehungen weiterhin unabhängig. Die realisierte Varianzfolge bestimmt, was sich über die Reihe sagen lässt.
 
 ## Funktionsweise
 
@@ -322,6 +337,9 @@ aktualisiert: 2026-12-13
 - Das Detrending für die Renditerechnung erzeugt eine neue Marktreihe, deren durchschnittliche tägliche Preisänderung null ist, indem diese durchschnittliche Änderung von jedem Tag abgezogen wird.
 - Ein Testtyp, mit dem festgestellt wird, dass eine Zeitreihe stationär ist, heißt Unit-Root-Test und wird bei Alexander, Market Models, auf den Seiten 324–328 und 353–361 beschrieben.
 - Der Operator YY normierte seine Werte mit dem Standardfehler der Regression und machte, anders als die Kointegrationsanalyse, keinen expliziten Test auf die Stationarität der Residuen.
+- Ein AR(1) yt = β mal yt−1 plus εt wird dynamisch zu yt = βt mal yt−1 plus εt und βt = βt−1 plus ωt; die Varianz von ωt steuert, wie schnell sich der Koeffizient ändern darf.
+- Ist ωt identisch null, fällt das dynamische Modell auf das statische zurück; bei großer Varianz von ωt wird die Historie sofort diskontiert, sodass βt = yt geteilt durch yt−1.
+- Das Dynamic Linear Model enthält ARIMA, EWMA und Regression als Sonderfälle; Monitoring und Intervention lassen sich je Komponente getrennt und kombiniert definieren.
 
 ## Voraussetzungen
 
@@ -351,6 +369,7 @@ aktualisiert: 2026-12-13
 - Die Fixed-Width-Reihe zum kleinsten d mit ADF-p-Wert unter 5 Prozent wird als prognostisches Feature empfohlen.
 - Die so gewählte Fixed-Width-Reihe soll als prognostisches Feature verwendet werden.
 - Walk-Forward-Tests sind besonders attraktiv für nichtstationäre Phänomene wie Finanzmärkte, weil das wandernde Datenfenster eine dynamische Anpassung hinzufügt und in jedem neuen Fenster eine neue Regel formuliert werden kann.
+- Lokal definierte Momente sollen an Aktiendaten die bedingte Stationarität nähern, wenn geprüft wird, ob das stationäre Chancenresultat handelbar ist.
 
 ## Regeln und Kriterien
 
@@ -377,6 +396,9 @@ aktualisiert: 2026-12-13
 - Komponentenweises Differenzieren eines kointegrierten Systems überdifferenziert und erzeugt Unit Roots im MA-Matrixpolynom.
 - Fourier-Transformationen setzen voraus, dass die Daten über die Stichprobe stationär sind, also unveränderliche Eigenschaften haben; flüchtige Marktzyklen, die kommen, gehen und ihre Periode ändern, verletzen diese Voraussetzung.
 - Eine längere Datenstichprobe verbessert die Auflösung der Fourier-Analyse, verschärft aber die Probleme mit der Stationarität.
+- Varianzcluster sind häufig. Nur bei sehr guter Prognose der morgigen Varianz lässt sich vorausschauend etwas sagen.
+- Der Sonderfall stets doppelter Freitagsvarianz erlaubt, die Freitage zu streichen, solange die Tage unabhängig sind. Serielle Korrelation schließt diese einfache Lösung aus.
+- Bedingt auf bekannte, aber verschiedene Tagesvarianzen ließe sich eine normierte Reihe bilden, auf die der stationäre Fall direkt zutrifft. Vorausschauend ergibt sich daraus nicht ohne Weiteres eine Handelsregel.
 
 ## Beispiele
 
@@ -401,6 +423,10 @@ aktualisiert: 2026-12-13
 - Der Text setzt die endliche unbedingte Varianz von rt gleich 0,546/(1 − 1,765 + 0,775) ≈ 49,64.
 - Long 1 GLD und short 1,6766 GDX bilden eine stationäre Reihe.
 - Der Spread long 1 KO und short 1,01 PEP aus der linearen Regression ist nicht stationär. Die CADF-t-Statistik −2,14 liegt über dem 10-Prozent-Kritikwert −3,038.
+- Beim Bond-Future wird der Median jeden Tag aus den vorangegangenen 20 Handelstagen geschätzt, um evolutionäre Änderung zu mindern; die Rohreihe, entsprechend einem konstanten Median, hat Autokorrelationen von 0,15 bis 0,2, die lokal adjustierte Reihe keine signifikanten.
+- In der AR(1)-Illustration mit r = 0,71 hebt ein lokales Medianfenster von 10 den Anteil reversiver Bewegungen von 62 auf 65 Prozent.
+- An einer tatsächlich stationären Normalstichprobe, Fenster der vorangehenden 10 Punkte, verschiebt die Medianbereinigung den Anteil von 74 auf 77 Prozent, die reine Reversion von 952 auf 900 und die offenbarte von 794 auf 753.
+- Im AR(1) mit r gleich 0,71 sinkt der Anteil reversionärer Bewegungen auf 62 Prozent. Die theoretische offenbarte Reversion aus der Randverteilung, 592, ist fast doppelt so hoch wie der tatsächliche Wert 315.
 
 ## Unterschiedliche Quellenpositionen
 

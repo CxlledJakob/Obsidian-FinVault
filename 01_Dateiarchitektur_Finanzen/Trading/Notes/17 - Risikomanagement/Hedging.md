@@ -416,6 +416,15 @@ aktualisiert: 2026-12-13
 - Manche amerikanischen Anleger sichern jedes Fremdwährungsengagement in US-Dollar ab. Russo hält die Interessen der Anleger besser gewahrt, wenn die Währungsbestände gestreut werden, weil Amerikaner bei den Gütern und Diensten, die sie kaufen, mehreren Währungen ausgesetzt sind.
 - Selbst wer hedgen will, tut sich überraschend schwer, den passenden Hedge zu bestimmen, weil die meisten Firmen in mehreren Ländern mit verschiedenen Währungen arbeiten.
 - Die zwingendsten Anlagegelegenheiten entstehen oft gerade dann, wenn die Währungen taumeln und ein Hedge deshalb teuer ist.
+- Nunzio Tartaglias Gruppe bei Morgan Stanley war beauftragt, einen Weg zu finden, die Risiken abzusichern, die das Haus laufend durch sein einträgliches Block-Trading einging.
+- Aus der mathematischen Ausbildung kam der Gedanke, eine Aktie leerzuverkaufen, die ein ähnliches Handelsverhalten zeigte wie die Aktie, die der Block-Desk gerade betreute.
+- Sobald dieser Hedge-Gedanke da war, wurde die allgemeinere Anwendung als Paarhandel daraus entwickelt und sehr bald ein neues Profitcenter.
+- Gefundene Faktorexposures wurden durch Geschäfte außerhalb des Paarportfolios ausgeglichen, mit Aktien oder S&P-Futures, um zum Beispiel das Beta-Exposure zu neutralisieren.
+- Bei Regelsätzen ohne explizite Prognosefunktion wird das Risiko gesteuert, indem die Exposures auf definierte Marktfaktoren getrennt von den Wetten abgesichert werden, die das Portfolio ausmachen.
+- Marktneutralität wird erreicht, indem die Aktienanteile so geändert werden, dass das Marktexposure p′l verschwindet; in der Zielfunktion steht dafür der Lagrange-Term minus λ p′l.
+- Dieselbe Absicherung gilt für Sektoren, etwa um ein Gesamt-Exposure zur Ölindustrie zu vermeiden, und zwar auch für Aktien außerhalb der Branche, weil potenziell jede Aktie ein Exposure auf diesen Faktor hat.
+- Ein nur langes Buch ist dem Markt ausgesetzt: stürzt der Markt, stürzt das Portfolio mit, unabhängig von der genauen Zusammensetzung. Ein Paarschema ist per Definition nicht so einseitig ausgerichtet.
+- Das Risikomanagement der frühen Paarportfolios mit Barra-Modellen war rudimentär. Verfeinerungen kamen, als mehr Kontrolle über die Renditeschwankung erwünscht war und die Erfahrung strukturelle Schwächen zeigte.
 
 ## Funktionsweise
 

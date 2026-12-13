@@ -398,6 +398,13 @@ aktualisiert: 2026-12-13
 - Spekulative Märkte neigen dazu, die Aufmerksamkeit auf die Stammaktien zu richten und die Senior-Titel zu vernachlässigen. Unlogische Preise zwischen einem wandelbaren Senior-Titel und der Aktie entstehen aus dieser Konzentration auf die aktiveren Junior-Anteile.
 - Die Wertpapieranalyse verlor ab etwa 1927 deutlich an Ansehen und hatte sich davon nicht ganz erholt. Das Chartlesen gewann selbst während der langen Depression und in den Jahren danach Anhänger.
 - Der Reiz des Chartlesens für den Börsenspekulanten gleicht dem eines Geheimmittels für einen unheilbaren Kranken. Er sucht nicht den Verzicht auf Spekulation, sondern Gewinn, und greift gierig und unkritisch nach jedem plausiblen Mittel.
+- Die große Zahl der Daytrader und aktiven Privatanleger, die der Bullenmarkt der 1990er und die Technik in den Markt gezogen hatte, war ein empfängliches Publikum für den verbreiteten Lärm und ein fruchtbarer Boden für Angst und Panik.
+- Es gab viel schlechte Entscheidungsfindung aus Augenblicksurteilen, als Analyse ausgegeben und von der Technik rasch umgesetzt.
+- Die Episode eignet sich zum Studium lemmingartigen Verhaltens.
+- Die Folgen der oberflächlichen Kredit-Aktien-Logik waren die einer sich selbst erfüllenden Prophezeiung.
+- Jedes wirtschaftliche, politische oder sonstige Geschehen, das Anleger allgemein ängstlich macht, pflanzt eine Verkaufsmentalität ein.
+- In Ereignisphasen, und Ereignis ist darin fast gleichbedeutend mit schlechter Nachricht, ist Abverkauf immer das Ergebnis: als schwach wahrgenommene Aktien werden zuerst und stärker verkauft als als stark oder zumindest nicht schwach wahrgenommene.
+- Dieses Muster ist die Umkehrung dessen, was von einem Fonds erwartet wird, der Rückgabeaufträge bedient.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Positionskorrelation
@@ -61,6 +61,10 @@ aktualisiert: 2026-12-11
 
 ## Funktionsweise
 
+- Bei zwei Positionen mit gleich großen Dollar-Einsätzen, eine long und eine short, entscheidet die Kovarianz der beiden Renditen, ob die Volatilität der gemeinsamen Spread-Wette unter, über oder auf der Volatilität einer Einzelposition liegt.
+- Sind die beiden Positionen dieselbe Aktie, ist die Korrelation vollkommen positiv, die Kovarianz gleich der Varianz und die Spread-Volatilität null.
+- Sind die Positionen unkorreliert, ist die Spread-Volatilität die Wurzel aus der Summe der Varianzen und größer als jede Einzelposition. Bei ähnlicher Volatilität beträgt der Aufschlag etwa 40 Prozent.
+- Bei perfekt negativer Korrelation der beiden Positionen ist die Spread-Volatilität doppelt so groß wie die der Einzelposition.
 
 ## Voraussetzungen
 
@@ -82,6 +86,8 @@ aktualisiert: 2026-12-11
 - Der Kauf der nachrangigen Anleihen der Bank of New England und der gleich große Leerverkauf der Aktie stellt die beiden Positionen gegeneinander: Bei Insolvenz wird die Aktie wertlos und gleicht den Anleiheverlust mindestens aus, bei einer überraschenden Erholung steigt die Anleihe prozentual voraussichtlich stärker, und bei einem Tausch in Aktien würde die Aktie durch die Verwässerung fallen, während die Anleihe von der Tauschprämie profitierte.
 - Bei den Aktien X und Y erzwingt die Rechnung mit nur zwei Marktzuständen je Position eine Korrelation von 1. Die gemeinsame Varianz ist 9.000.000 + 250.000 + 2 mal 1.500.000 = 12.250.000, der Kovarianzterm geht also voll ein.
 - Dieselbe Streuung auf beide Positionen senkt die Varianz gegenüber einem verdoppelten Einsatz nur in X, 36.000.000, und senkt zugleich den erwarteten Gewinn von 2.000 auf 1.500 Dollar.
+- ENL und RUK sind auf der kurzen Renditeskala negativ korreliert, deshalb liegt ihre Spread-Volatilität über beiden Einzelpositionen.
+- General Motors und Ford, erste sechs Monate 1999: durchschnittliche Korrelation 0,58, maximale 20-Tage-Korrelation 0,86, minimale minus 0,15. Für die Spread-Ausnutzung zählen die Wechsel der lokalen Korrelation der beiden Positionen.
 
 ## Unterschiedliche Quellenpositionen
 

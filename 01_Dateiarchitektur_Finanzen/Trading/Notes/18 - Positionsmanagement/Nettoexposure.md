@@ -30,6 +30,8 @@ aktualisiert: 2026-12-13
 - Ein 130/30-Fonds hält 130 Prozent Long gegen 30 Prozent Short und behält damit ein Netto-Marktexposure. Im Beispiel bleibt die Benchmark bei netto 100 Prozent UK-Aktien: 130 Prozent Long, 30 Prozent Short und 0 Prozent Cash.
 - Das für die Attribution maßgebliche ökonomische Exposure einer Option wird über das Delta bestimmt und ändert sich laufend. Im Long-Call-Beispiel ist das Delta 50 Prozent, der ökonomische Wert 5.000 und der Optionsmarktwert 1.000, sodass 4.000 notionelles Cash die Differenz schließen.
 - Bei einem Long Call liegt das Delta aus dem Geld unter 50 Prozent und geht tief aus dem Geld gegen null, am Geld bei etwa 50 Prozent und im Geld über 50 Prozent, tief im Geld gegen 100 Prozent, sodass die Option dann mit dem Underlying mitläuft.
+- Risikokontrolle über Ereigniskorrelationen baut das Portfolio dollar-für-dollar long und short aus dollar-gematchten Teilportfolios von Aktiengruppen mit ähnlichen Event Betas.
+- Täglich nachgeführte Liquiditätsschätzungen ändern die Größe der einzelnen Geschäfte und die Konzentration des Portfolios.
 
 ## Funktionsweise
 
@@ -54,6 +56,7 @@ aktualisiert: 2026-12-13
 ## Beispiele
 
 - Für EWA, EWC und IGE wird der Nettomarktwert mit dem ersten Johansen-Eigenvektor gebildet und hat eine Halbwertszeit von 23 Tagen.
+- Event-Beta-neutrale Large-Cap-Portfolios dieser Bauart zeigten nach den Anschlägen 2001 nur alltägliche Bewertungsschwankung trotz dramatischem Marktverfall.
 
 ## Unterschiedliche Quellenpositionen
 

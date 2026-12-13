@@ -695,6 +695,47 @@ aktualisiert: 2026-12-13
 - Beim Roulette übersteigt am Ende die Summe der kleinen Verluste die wenigen großen Gewinne, weil die mathematischen Quoten über die Zeit unerbittlich gegen den Spieler stehen.
 - Dieselbe Rechnung trifft den Aktienhändler: die Kosten des Handelns beschweren die Würfel stark gegen ihn.
 - Wer Aktien neuer oder fast neuer Unternehmungen kauft, hat die Quoten so stark gegen sich, dass er drei Viertel des Geldes ebenso gut aus dem Fenster werfen und den Rest auf der Bank lassen kann.
+- Das Ziel ist ein Aktienportfolio, das die Rendite auf das eingesetzte Kapital maximiert. Bei vollkommener Voraussicht besteht das optimale Portfolio aus den größtmöglichen Anlagen in den Aktien mit der höchsten Rendite, bis das Kapital erschöpft ist.
+- Vollkommene Voraussicht fehlt. An ihre Stelle tritt die beste vorhandene Prognose. Das Ziel bleibt die maximale tatsächliche Rendite, aber in der Welt der Prognose muss die Aufmerksamkeit auf die erwartete Rendite gehen.
+- Prognosen garantieren das Ergebnis nicht. Ein einzelner Paar-Spread, von dem die Rückkehr zum lokalen Mittel erwartet wird, kann weiter steigen, über den Punkt hinaus, an dem Stop-Loss-Grenzen den Ausstieg erzwingen.
+- Das Ziel wird dadurch zweifach: die erwartete Rendite maximieren und das Risiko, diese Rendite zu erreichen, unter einer Toleranz halten.
+- Der Schritt von der Voraussicht zur Prognose tauscht Sicherheit gegen Unsicherheit und garantierte Optimierung gegen beschränkte Optimierung einer besten Schätzung.
+- Nur ein einziges Ergebnis macht eine Prognose vollständig richtig. Unendlich vielen möglichen Ergebnissen stehen Chancen von unendlich zu eins gegenüber, dass die Prognose nicht zutrifft. Eine Prognose ist deshalb fast sicher falsch.
+- Statt einzelner Katastrophenszenarien wird die Spanne der Katastrophen von klein bis groß betrachtet. Diese Sicht steckt in der Prognosevarianz. Szenarioanalyse dient daneben dazu, unwahrscheinliche Extreme im Blick zu behalten, neben dem täglichen risikokontrollierten Bau; die Trennung von extremem und gewöhnlichem Risiko ist absichtlich vage.
+- Die Zielform wird: erwartete Rendite maximieren unter einer Grenze für die geglaubte Schwankung um diese erwartete Rendite. Die Varianzschranke engt die zulässigen Portfolios auf jene ein, deren erwartete Schwankung der erwarteten Rendite unter einer Schwelle liegt.
+- Prognoserenditen und ihre Varianzen sind selbst unsicher. Im Durchschnitt, nicht im einzelnen Fall, sollen die Prognosen bessere Schätzungen künftiger Ereignisse sein als Zufallsschätzungen, und die Spannweite der Ergebnisse um die Prognosen soll durch die Prognosevarianzen vernünftig quantifiziert sein, wieder im Durchschnitt.
+- Das Risiko eines Portfolios wird als dessen erwartete Varianz definiert, die Risikoaversion als ein konstantes Vielfaches dieser Varianz. Das Ziel lautet dann: erwartete Rendite maximieren unter einer Grenze für die erwartete Varianz der Rendite.
+- Mit n Aktien, fi als erwarteter Prognoserendite der Aktie i, Σ als erwarteter Varianz der Renditen V[f], pi als anzulegendem Betrag in Aktie i und k als Risikotoleranzfaktor heißt die Zielfunktion: maximiere p′f minus k p′Σp.
+- Als die Volatilität in manchen Branchen sank, Versorger nach Gatev und anderen, fiel bei rohen Standardabweichungsregeln die erwartete Rendite eines Trades unter die Transaktionskosten.
+- Der Punktforecast, also der Erwartungswert, ist für jede künftige Periode der aktuell geschätzte lokale Mittelwert des Spreads.
+- Es wird nicht angenommen, dass der Spread diesen Mittelwert in jeder Periode trifft; die beste Schätzung des gleitenden Durchschnitts ist, dass die künftigen Werte um den Mittelwert zentriert liegen, wobei unspezifiziert bleibt, wie nah diese Zukunft ist.
+- Trifft ein Modell die Richtung in (50 plus ε) Prozent der Fälle und sind Auf- und Ab-Prognosen gleich genau, beträgt der Nettogewinn 2ε Prozent der Wetten; bei 51 Prozent Treffern sind das im Schnitt 2 Gewinnwetten je 100 gesetzte Wetten.
+- Diese 2 Prozent müssen die Kosten aller 100 Wetten decken, nicht nur die Kosten der zwei Nettogewinner; der Durchschnitt ist nur in der Masse ein verlässlicher Leistungsindikator.
+- Das praktische Ergebnis ist die Summe der Gewinne minus die Summe der Verluste, nicht die symmetrische Trefferzahl: ein großer Gewinn bezahlt viele kleine Verluste.
+- Ein AR(1) für Wochenrenditen prognostiziert die Höhe der nächsten Wochenrendite ausdrücklich als Bruchteil der Rendite der letzten Woche; Prognosen unter den Handelskosten werden verworfen.
+- Im Durchschnitt liegt die erwartete Rendite der verworfenen Trades unter und die der behaltenen Trades über den Handelskosten, sodass die statistisch gesicherten Nettogewinnwetten eine erwartete Rendite über den Kosten haben.
+- Eine Stop-Loss-Rationierung erhöht den Durchschnittsgewinn der gesetzten Wetten und kann rohe Verlusttrades, deren mittlerer Gewinn unter den Transaktionskosten liegt, in Gewinntrades verwandeln.
+- Im Faktormodell werden die Mittel μj vor der Analyse abgezogen; hier wird angenommen, die Renditen haben Mittel null, also μj = 0. Die unbeobachteten Faktoren sind unabhängige normale Zufallsvariablen mit Mittel null und Varianz eins.
+- Die Anwendung des Popcorn-Prozessmodells auf die relative Preisentwicklung des Katastrophenprozesses ergibt eine Rendite von null.
+- Selbst unter idealen Bedingungen, wenn eine Popcorn-Bewegung bis zu sechs oder noch mehr Katastrophenbewegungen braucht, ist die Popcorn-Rendite um ein Vielfaches reduziert.
+- Über die verlängerte Dauer wird die Wette ein fundamental dominiertes Spiel; für den statistischen Popcorn-Prozess ohne Fundamentalanalyse verdampft die Prognosekraft und mit ihr die Rendite.
+- Die Größe einer Katastrophen-Reversion wird im Vergleich zu Prognosen des Popcorn-Prozesses nicht genau prognostiziert.
+- Die große Streuung der Ergebnisse, Popcorn auf Popcorn-Daten und Katastrophe auf Katastrophen-Daten, bedeutet, dass für eine große Menge von Wetten das Maß R² ähnlich ist.
+- Als Grenze wird genannt: vor 2002 der Popcorn-Prozess, nach Mitte 2004 der Katastrophenprozess, mit 18 Monaten dazwischen, die von den störenden Einflüssen des Wandels beherrscht sind.
+- Ähnliches R² bedeutet eine Gesamterwartung ähnlicher Renditen, wenn die Zahl der Wetten in einer vernünftigen Periode ähnlich ist und die Gesamtstreuung der beiden Wettenmengen ebenfalls ähnlich ist.
+- Ein Rückgang der Gesamtvarianz, von der die Modelle einen ähnlichen Bruchteil erfassen, ist auf den ersten Blick ein Rezept für einen Renditerückgang im Maß der Varianzschrumpfung.
+- Kürzere Bewegungen und größere Häufigkeit erhöhen die Zahl der Wetten und wirken dem niedrigeren Erlös je Wette nur teilweise entgegen; die Transaktionskosten der höheren Wettenzahl wirken dem wiederum entgegen.
+- Vor 2003, als der Popcorn-Prozess die Spread-Bewegungen gültig abbildete, war die Volatilität fast doppelt so hoch wie Ende 2004, als der Katastrophenprozess das genauere Modell war.
+- Die Analyse der öffentlichen Kurshistorie legt nahe, dass die Gelegenheit, aus Hochfrequenzhandel innerhalb des Tages übergroße Renditen zu ziehen, riesig ist.
+- Hedgefonds hatten jahrelang eigene Versuche, aus ihren viel ärmeren Daten als den Broker-Archiven zu prognostizieren, wie viel vom aktuellen Kurs aufzugeben ist; es ist unwahrscheinlich, dass ihre Leistung den Erfolg der Broker erreichte, und ein Edge wurde beseitigt.
+- Die Prognosefunktion eines Modells liefert eine explizite erwartete Rendite für jede erwogene Wette.
+- Beim Pop des Spreads im Popcorn-Prozess wird die erwartete Rendite als Bruchteil der Abweichung zwischen dem Spread und dem Prognosewert berechnet.
+- Die grundlegende Prognosefunktion des Popcorn-Prozesses ist eine Konstante, deren Wert zu jedem Zeitpunkt vernünftig als EWMA berechnet wird.
+- Anspruchsvollere Modellierer ergänzen lokale Trendkomponenten, abhängig von der Zeitskala, über die der Move ausgenutzt wird.
+- Wird ein Anstieg der Volatilität erwartet, wird erwartet, dass die Pops in der Größenordnung zunehmen.
+- Die erwartungsbasierte Information über einen plötzlichen Volatilitätsanstieg ist dem Modell aus der Datenanalyse nicht zugänglich, kann aber vom Modellierer mitgeteilt werden.
+- Der Cuscore ist die kumulative Summe der Abweichungen der Beobachtungsreihe yt vom Erwartungswert unter der angenommenen Steigung β.
+- Liegt keine Steigungsänderung vor, ist der Cuscore Q identisch null, weil jeder Punkt auf der Fortsetzung des Basistrends den Beitrag null liefert.
 
 ## Funktionsweise
 
@@ -772,6 +813,21 @@ aktualisiert: 2026-12-13
 - Ein verallgemeinertes Szenario ist das Maximum der Erwartungswerte des Verlustoperators über eine Menge von Wahrscheinlichkeitsmaßen auf dem Raum der Risikofaktoränderungen.
 - Der E-Schritt des EM-Algorithmus für die verallgemeinerte hyperbolische Verteilung ersetzt jede Funktion der latenten Mischvariablen durch ihren bedingten Erwartungswert gegeben die Beobachtung und die aktuellen Parameter. Gebraucht werden E(Wi | Xi), E(1/Wi | Xi) und E(ln Wi | Xi).
 - Die bedingte Verteilung ist eine GIG: Wi gegeben Xi folgt N^{−}(λ − d/2, (Xi − μ)′Σ̃^{−1}(Xi − μ) + χ, ψ + γ′Σ^{−1}γ). Der bedingte Erwartungswert von ln Wi verlangt Ableitungen einer Bessel-Funktion nach der Ordnung und wird numerisch genähert.
+- Liegt der Preis über dem Median, ist die Wahrscheinlichkeit eines kleineren Folgewerts größer als ein halb, und analog unter dem Median die eines größeren. Stetigkeit ist entscheidend und für Preise trotz diskreter Realität eine brauchbare Näherung.
+- Liegt Pt über dem 95. Perzentil, stehen die Chancen 95 zu 5, also 19 zu 1, dass Pt+1 kleiner ist. Näher am Zentrum ist nicht dasselbe wie kleiner. Abstand auf der Preisskala und in Perzentilen ist nur bei symmetrischer Dichte gleichwertig.
+- Liegt Pt über dem p-ten Perzentil, sind die Chancen für einen kleineren Folgewert p zu 100 minus p. Betrachtet werden nur Chancen besser als ausgeglichen.
+- Unter Unabhängigkeit ist für einen Preis pt über dem Median m die Wahrscheinlichkeit eines kleineren Folgewerts gleich dem Wert der Verteilungsfunktion an pt. Das Integral dieser Wahrscheinlichkeit gegen die Dichte von m bis unendlich ergibt 3/8. Mit der Seite unter dem Median tritt Reversion in 75 Prozent der Zeit ein.
+- Drei Größenmaße von einem Preis über dem Median: die erwartete Bewegung gegeben, dass Reversion eintritt; die durchschnittliche Bewegung gegeben nur, dass der Preis über dem Median liegt, einschließlich der 25 Prozent ohne Reversion; und das Produkt aus bedingter erwarteter Bewegung und ihrer Wahrscheinlichkeit.
+- Die reine Reversion zählt je zur Hälfte die erwartete Abwärtsbewegung von über dem Median und die erwartete Aufwärtsbewegung von unter dem Median, jeweils bedingt darauf, dass die Bewegung in diese Richtung geht. Die beiden Erwartungswerte sind im Allgemeinen verschieden und nur bei symmetrischer Verteilung gleich. Außer in entarteten Fällen ist die reine Reversion positiv.
+- Die offenbarte Reversion mittelt auch die Bewegungen weg vom Zentrum. Sie kann null oder negativ sein, während die reine positiv bleibt. Für stetige Verteilungen ist sie E[Pt gegeben Pt über m] minus µ, gleich µ minus E[Pt gegeben Pt unter m], und positiv außer in entarteten Fällen.
+- Die offenbarte Reversion ist eine untere Schranke der reinen, weil sie die Fälle einschließt, in denen die tatsächliche Bewegung negativ ist.
+- Für einen Preis pt über dem Median ist die bedingte erwartete Reversion pt minus dem mit 1 geteilt durch die Verteilungsfunktion neu skalierten Integral der Dichte bis pt. Eine geschlossene Form der gesamten reinen Reversion ist derzeit unbekannt. Konkrete Beispiele lassen sich direkt rechnen.
+- Die erwartete offenbarte Reversion ist lageinvariant: wird jeder Preis um 1 Dollar erhöht, ändern sich Mittel und Median um denselben Betrag, und der Reversionsbetrag in Preiseinheiten bleibt gleich. Für die reine Reversion zeigt dasselbe die Abbildung der Verteilung.
+- Ist log X normal mit Mittel µ und Varianz σ², ist die gesamte erwartete offenbarte Reversion exp(µ plus σ²/2) mal [1 minus Φ von minus σ]. Φ ist die Verteilungsfunktion der Standardnormalverteilung. Die Herleitung steht in Anhang 7.1, gestützt auf Johnson und Kotz, Band 1, Seite 129.
+- Der Erwartungswert einer bei X0 gestutzten Lognormalgröße ist µX mal (1 minus Φ(U0 minus σ)) geteilt durch (1 minus Φ(U0)), mit U0 gleich (log X0 minus µ) geteilt durch σ. Am Median ist U0 gleich 0, und der bedingte Erwartungswert ist 2µX mal [1 minus Φ von minus σ]. Die offenbarte Reversion ist dieser Wert minus µX.
+- Im Spezialfall µ gleich 0 und σ gleich 1 ist Φ von minus 1 gleich 0,15865, und der Mittelwert der am Median gestutzten Lognormalverteilung ist 2,774. Der ungestutzte Mittelwert ist die Wurzel aus e.
+- Für Normalverteilung und Student-t ist die erwartete Preisänderung von heute auf morgen kleiner, wenn nur auf das 60. Perzentil bedingt wird, als wenn auf den Median bedingt wird. Für seriell korrelierte Reihen wird erwartet, dass das nicht so bleibt.
+- Für AA sind weder die prognostizierte Abwärtsreversion über dem lokalen Median noch die Aufwärtsreversion darunter im Durchschnitt profitabel. Die Preisänderungen werden aus den Rohpreisen gerechnet, weil sie das Wettergebnis bestimmen.
 
 ## Voraussetzungen
 
@@ -786,6 +842,7 @@ aktualisiert: 2026-12-13
 - Ist die Wahrscheinlichkeit eines Übernahmeangebots erheblich, soll der Analyst versuchen, dessen Erwartungswert zu quantifizieren.
 - Im Marktrisiko ist der Unterschied zwischen gewöhnlichem VaR und Mean-VaR von geringer Bedeutung, weil der Horizont kurz und µ nahe null ist; im Kreditrisiko mit längerem Horizont wird der Mean-VaR in der Kreditbepreisung genutzt, um das ökonomische Kapital als Puffer gegen unerwartete Verluste eines Kreditportfolios zu bestimmen.
 - Die Erwartung der Gewinn-und-Verlust-Verteilung zu berücksichtigen ist auch im wachsenden Feld des Asset-Management-Risikos wichtig.
+- In einer Richtungswette steuert der erwartete Reversionsbetrag den Gesamtgewinn. Ist das Modell brauchbar, steigt der erwartete Gewinn mit der erwarteten Preisbewegung.
 
 ## Regeln und Kriterien
 
@@ -954,6 +1011,18 @@ aktualisiert: 2026-12-13
 - Bei zufälligem Recovery liegen die arbitragefreien Werte des Default-Puts, also die erwarteten abgezinsten Payoffs über die äquivalenten Martingalmaße, ungefähr zwischen 0,023 und 0,038.
 - Für α = r natürliche Zahl ist N + r die Wartezeit bis zum r-ten Erfolg in unabhängigen Bernoulli-Versuchen mit Erfolgswahrscheinlichkeit p. Für α = 1 hat N + 1 eine geometrische Verteilung.
 - Der Mittelwert der Exponentialverteilung Exp(λ) ist 1/λ. Der Mittelwert der Beta-Verteilung wird als α/(α + β) angegeben.
+- Bei normalverteilten Preisen ist die gesamte erwartete offenbarte Reversion 0,8 Standardabweichungen. Der Mittelwert der halbnormalen Verteilung ist 2σ geteilt durch die Wurzel aus 2π, nach Johnson und Kotz, Band 1, Seite 81. Größere Streuung vergrößert die erwartete offenbarte Reversion.
+- In einer Stichprobe von 1.000 standardnormalverteilten Werten ist der Stichprobenwert 0,8. Als Reihe, 999 Paare: 351 Abwärtsbewegungen über dem Median, 388 Aufwärtsbewegungen darunter, Anteil 74 Prozent. Die offenbarte Reversion ist 794/999 = 0,795, nahe 0,8. Die reine Reversion ist 957/999 = 0,95.
+- Für die Normalverteilung ist die erwartete reine Reversion das Doppelte des Integrals des invers quadrierten Mills-Verhältnisses über die halbe reelle Gerade. Das Mills-Verhältnis ist (1 minus F(x)) geteilt durch f(x).
+- Die Student-t mit 5 Freiheitsgraden und Einheitsskala hat in einem Monte-Carlo-Versuch die erwartete offenbarte Reversion 0,95, über den 0,8 der Standardnormalen, weil die Dichte in der Mitte enger und in den Schwänzen schwerer ist. Die Varianz ist Skala mal Freiheitsgrade geteilt durch Freiheitsgrade minus 2. Die Einheitsskala hat Varianz 5/3. Mit Skala 3/5 und Varianz 1 sinkt die offenbarte Reversion auf 0,95 mal die Wurzel aus 3/5, also 0,74, unter die Standardnormale.
+- Bei der Cauchy-Verteilung sind die Momente nicht definiert, also auch nicht die erwartete Reversion. Die gestutzte Cauchy wird besser als t-Verteilung mit einem Freiheitsgrad untersucht.
+- Für AA, 1987 bis 1990, ist die aus der Verteilung von Preis minus lokalem Median gerechnete gesamte offenbarte Reversion 597,79 Dollar geteilt durch 990, also 0,60 Dollar je Tag. Die Wette auf die Rohpreise verliert dagegen 31,95 Dollar auf 962 Trades.
+- Direkt an der medianbereinigten AA-Reihe beträgt die offenbarte Reversion 70,17 Dollar, weniger als ein Achtel der 597,79 Dollar aus der Verteilungsrechnung. Weniger als ein Achtel der offenbarten Reversion des unabhängig identisch verteilten Modells ist aus der lokal lagebereinigten Reihe rückholbar.
+- Die reine Reversion der tatsächlichen medianbereinigten AA-Zeitreihe ist 191,44 Dollar an 562 Tagen. Aus den Rohpreisen mit Signalen der bereinigten Reihe sind es 117,74 Dollar, 60 Prozent davon.
+- An der stationären Normalstichprobe, Median der vorangehenden 10 Punkte, fällt die offenbarte Reversion von 794 auf 753 und die reine von 952 auf 900, bei 77 statt 74 Prozent reversionärer Bewegungen. Signale aus der bereinigten Reihe und Beträge aus der Rohreihe: reine Reversion 906, noch unter 952, offenbarte Reversion 733.
+- Die Lognormalstichprobe von 1.000 Ziehungen mit µ gleich 0 und σ gleich 1, Median 1 abgezogen, hat die erwartete offenbarte Reversion 1,08 bei theoretisch 1,126. Als Zeitreihe ist die reine Reversion 1,346.
+- Im AR(1) mit r gleich 0,71 ist die gesamte offenbarte Reversion 315 und die reine 601. Aus der Randverteilung, unter Ignorieren der seriellen Korrelation, wäre die theoretische offenbarte Reversion 592, fast doppelt so hoch. Nach Medianbereinigung, Fenster 10: offenbarte Reversion 342, reine 605.
+- Im Normal-inverse-Gamma-Beispiel ist die tatsächliche offenbarte Reversion 206,81/999 = 0,21 je Tag und die reine 260,00/999 = 0,26 je Tag. Das Verhältnis 0,26/0,21 = 1,24 liegt über 0,94/0,8 = 1,18 im Normalbeispiel.
 
 ## Unterschiedliche Quellenpositionen
 

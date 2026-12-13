@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Exponential Moving Average
@@ -46,6 +46,22 @@ aktualisiert: 2026-12-11
 - Die multivariate EWMA-Fortschreibung der bedingten Kovarianzmatrix ist Σ̂_{t+1} = α Xt Xt' + (1−α) Σ̂_t, mit kleinem positiven α, typischerweise von der Größenordnung 0,04.
 - Diese Fortschreibung ist die Einschrittprognose der bedingten Kovarianz und eine einfache Alternative zur DVEC-Rekursion. Sie entspricht der Schätzung von Σt+1 durch eine gewichtete Summe vergangener Matrizen Xt−i Xt−i', deren Gewichte exponentiell abklingen: Σ̂_{t+1} = α mal der Summe von i = 0 bis n−1 von (1−α)^i Xt−i Xt−i'.
 - Die multivariate Form ist das Analogon der univariaten EWMA-Gleichung für die quadrierte Volatilität.
+- Der EWMA legt exponentiell abnehmende Gewichte auf die gesamte Datenhistorie: jüngere Daten beeinflussen die aktuelle Schätzung am stärksten, große Ereignisse in ferner Vergangenheit behalten aber Einfluss, anders als ein Fenster mit gleichen Gewichten.
+- Die Prognosefunktion für k = 1, 2, 3 und weitere Schritte ist wie beim Moving Average eine Gerade, der Wert weicht aber ab.
+- Berechnet wird der EWMA rekursiv als xt = λ mal xt−1 plus (1 minus λ) mal yt−1, wobei yt die Beobachtung zur Zeit t, xt die EWMA-Schätzung und λ der Diskontfaktor ist, mit 0 kleiner oder gleich λ kleiner oder gleich 1; λ bestimmt, wie schnell ältere Beobachtungen irrelevant werden.
+- Für die Fortschreibung muss nur die aktuelle Prognose xt behalten werden, um sie mit der nächsten Beobachtung zu verbinden.
+- Für gutartige Reihen entsprechen sich laut Tabelle MA(10) und EWMA(0,20), MA(30) und EWMA(0,09) sowie MA(60) und EWMA(0,04); EWMA(0,04) wurde per Auge an den 60-Tage-Durchschnitt des CAL–AMR-Spreads gelegt, ein formaler Minimal-mittlerer-Quadrat-Abstand wäre möglich gewesen.
+- Die beiden Prognosen weichen nur dann spürbar voneinander ab, wenn sich die Rohreihe dramatisch ändert.
+- Der EWMA ist als optimale Prognose eines integrierten Modells herleitbar und im Dynamic Linear Model als Sonderfall enthalten.
+- Zur Bestimmung des zugrunde liegenden Trends vor einer möglichen Katastrophe liegt als erster Gedanke nahe, einen lokalen Durchschnitt mit einem exponentiell gewichteten gleitenden Durchschnitt zu verwenden, wie in Kapitel 3 empfohlen.
+- Dabei wird ein Henne-Ei-Problem sichtbar: der lokale Durchschnitt, sei es dieser geglättete Durchschnitt oder eine andere Formulierung, wird verunreinigt.
+- Ein lokales Mittel als EWMA wird kontaminiert, sobald die Katastrophenbewegung beginnt, und liefert dann nicht mehr die alte Steigung getrennt von der neuen.
+- Eine brauchbare Steigung für die modifizierte Cuscore-Statistik ist die aus dem EWMA, der für die untersuchte Reihe gewöhnlich als sinnvoll gilt.
+- Der EWMA unterschätzt eine real anhaltend trendende Reihe beharrlich, weil gleitende Durchschnitte, gewichtet oder nicht, keinen persistenten Trend projizieren.
+- Nach der Steigungsänderung schrumpft die Cuscore-Abweichung von der Projektion des alten Trends, p minus q, auf die viel kleinere Abweichung zum EWMA, p minus r.
+- Das Aktualisieren des lokalen Mittels nach der Steigungsänderung senkt die Empfindlichkeit des Cuscore, diese Änderung zu erkennen.
+- Ein verzögertes lokales Mittel hebt den Beitrag nach der Änderung von p minus r auf p minus s, näher an p minus q, vergrößert aber auch die Beiträge vor der Änderung, sodass vorzeitige Signale häufig sein können.
+- Die lokale Steigung im Anhang ist der Mittelwert der EWMA-Änderung über die jüngsten vier Perioden: β̂t gleich 0,25 mal (EWMA zum Zeitpunkt t minus EWMA zum Zeitpunkt t minus 4).
 
 ## Funktionsweise
 
@@ -60,6 +76,17 @@ aktualisiert: 2026-12-11
 - Auf einen Impuls antwortet der EMA mit der Folge 1, (1 − α), (1 − α)², (1 − α)³ bis (1 − α)^N; die Amplitude fällt exponentiell ab, daher der Name.
 - Ein Teil jedes Inputs bleibt grundsätzlich in allen folgenden Berechnungen enthalten, auch wenn sein Beitrag verschwindend klein wird; deshalb gehört der EMA zu den Infinite-Impulse-Response-Filtern (IIR).
 - Springt der Preis nach langer Zeit bei null auf 1 und bleibt dort, hat der EMA am ersten Bar den Wert α, am zweiten α + α * (1 − α), am dritten α + α * (1 − α) + α * (1 − α)² und nähert sich allmählich 1.
+- Bei einem Stufensprung bringt der EWMA ohne Eingriff gegenüber dem Moving Average kaum einen Unterschied; der Vorteil entsteht erst durch Prognoseüberwachung und einen einmaligen Eingriff.
+- Wird der Diskontfaktor für genau eine Periode erhöht, erhalten die jüngsten Spreadwerte mehr Gewicht, und die Prognosen zentrieren sich deutlich früher um das neue Niveau.
+- Der Eingriffs-Diskontfaktor wird kalibriert, indem in einer Sammlung von Spreadhistorien die Stufensprünge isoliert und Diskontfaktoren so lange variiert werden, bis das Prognosemuster über alle Fälle hinreicht.
+- Eine schaltende Regel erhöht den Diskontfaktor, sobald der Spread mehrere Tage in Folge mehr als eine mit EWMA geglättete lokale Standardabweichung vom Basis-EWMA entfernt liegt.
+- Weil Katastrophenbewegungen fünf Zeitschritte nach Beginn identifiziert werden, schließt die Trendschätzung mindestens die fünf jüngsten Beobachtungen aus.
+- Den EWMA um mehr als fünf Beobachtungen zu verzögern erhöht die Wahrscheinlichkeit, eine Katastrophe im Rauschen zu erkennen, wenn der Aufbau sanft ist.
+- Ein Katalog identifizierter Katastrophenbewegungen in Preishistorien legt nahe, dass die meisten Bewegungen mit anschließend ökonomisch ausnutzbarer Rücknahme fünf Perioden nach Beginn identifizierbar sind.
+- Ohne Rauschen zeigt die Vier-Perioden-Steigung aus dem EWMA nicht die Trägheit des EWMA-basierten Cuscore; schon bescheidenes Rauschen verschlechtert sie als Diagnostik erheblich.
+- Die Empfindlichkeit dieser Steigungsschätzung ist größer bei längerem Fenster, wenn der zugrunde liegende Trend außer am betrachteten Punkt konstant ist.
+- Beim Popcorn-Prozess wird der Prognosewert vernünftig als EWMA berechnet; anspruchsvollere Modellierer setzen zusätzlich lokale Trendkomponenten, abhängig von der Zeitskala.
+- Qmm ist der Cuscore mit lokalem Mittel aus dem EWMA, Qmmlag der Cuscore mit verzögertem lokalem Mittel, Qb1 der Cuscore mit lokal geschätzter Steigung und Qb1lag der Cuscore mit der Steigung aus dem verzögerten lokalen Mittel.
 
 ## Voraussetzungen
 
@@ -72,6 +99,9 @@ aktualisiert: 2026-12-11
 - Nach Dever 2011 beträgt die Sharpe Ratio dieses Index von Januar 1988 bis Dezember 2010 1,3 bei einem maximalen Drawdown von minus 16,6 Prozent, gegenüber einer Sharpe Ratio von 0,61 und einem maximalen Drawdown von minus 50,96 Prozent des S&P 500 im selben Zeitraum.
 - Seit der Finanzkrise 2008 ist die Leistung schlecht, und zum Zeitpunkt des Textes beträgt der Drawdown seit dem 5. Dezember 2008 minus 25,9 Prozent.
 - Filter lassen sich hintereinanderschalten: Der Output eines Bandpassfilters kann zum Beispiel Input eines EMA mit einer anderen kritischen Periode sein, um die Daten weiter zu glätten.
+- Lokale Lage und lokale Standardabweichung der AA-Reihe werden als exponentiell gewichteter gleitender Durchschnitt der jüngeren Vergangenheit geschätzt und ahmen so ein fortlaufendes Online-Verfahren nach.
+- Im dargestellten AA-Beispiel beträgt das effektive Fenster 10 Börsentage, und die Lage ist der Median.
+- Für das Paar FRE und SAI wird ein exponentiell gewichteter Durchschnitt für einen angenommenen Popcorn-Prozess mit beschränkter Trendkomponente verwendet. Einstiege Ende Februar hielten bis Ende April, Einstiege Anfang Juni bis Anfang Juli, beide mit erheblichen Verlusten. Ende Juli gab es einen schnellen profitablen Turnaround.
 
 ## Regeln und Kriterien
 
@@ -87,9 +117,17 @@ aktualisiert: 2026-12-11
 - Die Lags eines SMA und seines EMA-Äquivalents sind nur bei der Frequenz null gleich.
 - Obwohl die statischen Lags übereinstimmen, liegt die kritische Periode des EMA nicht an derselben Stelle wie die des SMA; ein besserer Wert für α ergibt sich aus der Transferfunktion des EMA.
 - Ein Weighted Moving Average hat im Durchlassbereich mehr Lag als der entsprechende EMA.
+- Wie groß ein Spread sein muss, um einen Niveauwechsel anzuzeigen, darf nicht aus Normalverteilungs-Wahrscheinlichkeiten gelesen werden: drei Standardabweichungen träten normal bei 0,2 Prozent der Zeit auf, Spreads sind aber typischerweise nicht normalverteilt.
+- Stattdessen wird das Histogramm der Tagesspreads mit der Normaldichte verglichen, die an Stichprobenmittel und Stichprobenvarianz angepasst ist, und die Güte in den Rändern und in der Mitte geprüft.
+- Der nachlaufende Blick dieses Modells ist bei fallender Volatilität und sich änderndem lokalem Mittel von Vorteil. Passt sich die Volatilitätsprognose langsam an, entstehen Opportunitätskosten in Form entgangener Gewinne, auch wenn ein unverändertes lokales Mittel Volatilitätsänderungen sonst nicht zum Problem macht.
+- Wandert das lokale Mittel des Spreads anhaltend schneller, als das Modell folgen kann, ist der Ausstieg bei erwarteter Rendite null relativ zum Einstieg schlecht.
+- Bei verrauschten Kursdaten wird das Unterscheiden einer Änderung nach dem Übergang von rauschfreien Archetypen nahezu hoffnungslos.
+- Das Produkt der zwei trägen Schätzer, Q̂b, kommt bei rauschfreien Daten den theoretischen Benchmarks nahe, weil größere Abweichungen vom nachhängenden EWMA mit einer nach der Änderung größeren geschätzten Steigung multipliziert werden.
 
 ## Beispiele
 
+- Beim CAL–AMR-Sprung vom 7. September blieb eine Long-Wette unter einem Popcorn-Prozess bis zum 11. Oktober mit 11 Dollar Mark-to-Market-Verlust offen; nach Erhöhung des Diskontfaktors wurde sie am 21. September geschlossen, und neue Wetten vom 27. September bis 2. Oktober sowie vom 8. bis 10. Oktober brachten zusammen 3,64 Dollar.
+- Am BP–RD-Spread entspricht ein EWMA mit Diskontfaktor 0,09 einem Moving Average von etwa 25 Tagen, außer bei starken Änderungen, wo der Moving Average der Anpassung hinterherhinkt; der einfache EWMA folgt der Niveauänderung von 4 Dollar im ersten Quartal 2003 langsam, der schaltende EWMA schneller bei den Verschiebungen im Februar, April, Juni und Ende Juli 2003.
 
 ## Unterschiedliche Quellenpositionen
 

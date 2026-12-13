@@ -349,6 +349,24 @@ aktualisiert: 2026-12-13
 - si wird zusammen mit dem nachlaufenden Mittel periodisch neu geschätzt und in Kelly eingesetzt. Bei Haltedauern von etwa einem Tag ist die Faustregel ein Lookback von sechs Monaten.
 - Bei gleicher durchschnittlicher Rendite ist das Portfolio mit dem kleineren Risiko oder der kleineren Standardabweichung vorzuziehen, weil das Kelly-Wachstum proportional zum Quadrat der Sharpe Ratio ist und nicht zur Durchschnittsrendite.
 - Ein Portfolio aus Niedrig-Beta-Aktien hat nach empirischen Studien im Allgemeinen geringeres Risiko und damit eine höhere Sharpe Ratio.
+- Bollinger-Bänder, Mittel plus oder minus eine Standardabweichung, sind das klassische Beispiel für Handelsgrenzen, die als Abstand von der Mitte statt von den Extremen gerechnet werden.
+- Die Standardabweichung wird aus allen Daten berechnet, die Extreme eingeschlossen, und weil die Beobachtungen quadriert werden, erhalten die Extremwerte proportional mehr Gewicht.
+- Robuste Verfahren schließen die extremsten Werte aus oder gewichten sie in anspruchsvolleren Anwendungen herunter, bevor Mittel und Standardabweichung gerechnet werden.
+- Zwischen der Standardabweichung einer Verteilung und der Spannweite gibt es keine eindeutige Beziehung.
+- Viele nehmen bei Standardabweichungen eine Normalverteilung an, oft ohne es zu merken, und setzen Mittel plus oder minus eine Standardabweichung mit Zwei-Drittel-Wahrscheinlichkeit und plus oder minus zwei Standardabweichungen mit 95 Prozent gleich.
+- Für die üblicherweise angenommene Normalverteilung sind Mittel und Standardabweichung die definierenden Kennzahlen und deshalb wesentlich. Standardabweichungen sind analytisch allgemein viel leichter zu handhaben als Extremwerte und Funktionen davon.
+- Finanzdaten sind typischerweise nicht normal, mit mehr Beobachtungen mehrere Standardabweichungen vom Mittel, als die Normalverteilung erwarten lässt. Schwanzwahrscheinlichkeiten der Normalverteilung unterschätzen gewöhnlich das Risiko. Die empirische Verteilung vermeidet die meisten dieser Fehler.
+- Regel 4 nutzt als Abstand vom Mittel k Standardabweichungen: dort wird der Spread verkauft oder gekauft, und aufgelöst wird bei der Rückkehr zum Mittel.
+- Als die Volatilität in manchen Branchen sank, Versorger nach Gatev und anderen, wurden Regeln auf der rohen Standardabweichung unbrauchbar, weil die erwartete Rendite eines Trades unter die Transaktionskosten fiel. Eine Untergrenze der Mindestrendite behob das und wurde später ein Risikowerkzeug.
+- In den späten 1980er- und frühen 1990er-Jahren war der praktische Wert dieser Feinheiten um Mittel und Standardabweichung gering, weil die Reversion so breit war, dass gute Renditen nur durch absichtlich schlechte Praxis ausblieben. Das zwanzigste und das achtzigste Perzentil wären eine robuste Alternative und werden selten benutzt.
+- Handelsgrenzen eines Spreads werden neben der Spanne selbst aus der empirischen Standardabweichung der Spreadverteilung auf einem 60-Tage-Fenster gesetzt und täglich nachgeführt.
+- Drei Standardabweichungen vom Mittel treten unter einer Normalverteilung 0,2 Prozent der Zeit auf; diese Wahrscheinlichkeit darf für Spreads nicht verwendet werden, weil Spreads typischerweise nicht normalverteilt sind.
+- Die Prüfung ist ein Histogramm der Tagesspreads gegen die Normaldichte, die an Stichprobenmittel und Stichprobenvarianz angepasst wird, mit Blick auf Ränder und Mitte.
+- Die lokale Standardabweichung für die Schaltregel wird selbst mit EWMA-Glättung berechnet.
+- Bei normalverteilten Preisen ist die gesamte erwartete offenbarte Reversion 0,8 mal die Standardabweichung. Der Mittelwert der halbnormalen Verteilung ist 2σ geteilt durch die Wurzel aus 2π. Größere Streuung vergrößert die erwartete Reversion.
+- Die Varianz der t-Verteilung ist die Skala mal Freiheitsgrade geteilt durch Freiheitsgrade minus 2. Die Student-t mit 5 Freiheitsgraden hat auf der Einheitsskala die Varianz 5/3 und mit der Skala 3/5 die Varianz 1.
+- Bei robuster Verwendung des dynamischen linearen Modells für Aktienkurse dienen Standardabweichungen als Maß der Unsicherheit, und auf Normalität wird überhaupt nicht gezählt; das sind sogenannte Linear-Bayes-Methoden.
+- Die üblichen Verteilungsannahmen des dynamischen linearen Modells passen streng nicht zu Aktienkursdaten, vor allem wegen deutlicher Nichtnormalität der normalisierten Preis- und Renditeverteilungen; die Konzentration liegt auf den Mittelschätzungen.
 
 ## Funktionsweise
 
@@ -407,6 +425,18 @@ aktualisiert: 2026-12-13
 - Die Wald-Statistik teilt die Differenz θ̂j − θj durch diesen Standardfehler; für hinreichend großes n ist der Quotient näherungsweise N(0, 1).
 - Unter der Annahme seriell unkorrelierter Monatsrenditen, nach Sharpe 1994, ist die jährliche Standardabweichung der Renditen das Wurzel-12-Fache der monatlichen Standardabweichung.
 - Mit dieser jährlichen Standardabweichung wird die annualisierte Sharpe Ratio zum Wurzel-12-Fachen der monatlichen Sharpe Ratio.
+- Die maßgebliche Spread-Standardabweichung ist die Standardabweichung der Spread-Rendite, nicht die der Preisdifferenz. Eine um null pendelnde Preisdifferenz erzeugt leicht unendliche Renditen.
+- Die Standardabweichung der Spread-Rendite ist die Wurzel aus V[A] plus V[B] minus 2 V[A, B].
+- Bei ähnlicher Volatilität unkorrelierter Aktien ist die Spread-Standardabweichung etwa das 1,414-Fache der Einzelstandardabweichung, rund 40 Prozent mehr.
+- Bei perfekt negativer Korrelation ist die Spread-Standardabweichung doppelt so groß wie die Einzelstandardabweichung.
+- Für unkorrelierte Aktien liegt die Spread-Standardabweichung zwischen der Wurzel aus 2 mal der kleineren und der Wurzel aus 2 mal der größeren Einzelstandardabweichung.
+- In den Beispielen wird diese Standardabweichung in einem nachlaufenden 20-Tage-Fenster unter der Annahme lokal mittelwertfreier Renditen gerechnet.
+- Ein gleichgewichtetes 20-Punkte-Fenster der lokalen Volatilität spiegelt nur einen Teil der Variation einer langsameren Reihe. Ein 60-Punkte-Fenster erfasst fast einen vollen Zyklus und damit die Amplitude. Bei genau einem vollen Zyklus wäre die geschätzte Volatilität konstant.
+- Für die Reversionschance aus durchschnittlichen Volatilitätsniveaus ist die kürzere Sicht angezeigt. Alltägliche Schwankung der Schätzung über verschiedene Fenster kann weitgehend Artefakt sein.
+- Die AA-Reihe wird standardisiert, indem ein lokaler Lageschätzer abgezogen und durch einen ebenso lokalen Schätzer der Standardabweichung geteilt wird. Beide Schätzer sind exponentiell gewichtete Durchschnitte der jüngeren Vergangenheit.
+- Im dargestellten Beispiel beträgt das effektive Fenster 10 Börsentage, und die Lage ist der Median.
+- Der Anteil von 58 Prozent reversionärer Bewegungen bezieht sich auf die nur lagebereinigte Reihe, nicht auf die durch die Standardabweichung standardisierte.
+- Zur Initialisierung von lokalem Median und dessen Standardabweichung entfallen am Anfang 2 mal k gleich 20 Tage.
 
 ## Voraussetzungen
 
@@ -443,6 +473,8 @@ aktualisiert: 2026-12-13
 - Mittel und Standardabweichung des GLD-GDX-Spreads werden nur auf dem Trainingsset geschätzt. Der Z-Score ist der Spread minus dieses Mittel, geteilt durch diese Standardabweichung.
 - Gekauft wird bei einem Z-Score von −2 oder darunter, geshortet bei +2 oder darüber, geschlossen bei einem Betrag von höchstens 1. Die Alternative mit 1 und 0,5 Standardabweichungen hebt die Sharpe Ratio im Training von etwa 2,3 auf etwa 2,9 und im Test von etwa 1,5 auf etwa 2,1.
 - Die annualisierte Sharpe Ratio ist die Wurzel aus 252 mal das Mittel der Tages-P&L, geteilt durch die Standardabweichung der Tages-P&L.
+- Ist die prognostizierte lokale Volatilität größer als die tatsächliche, werden die aktuellen Einstiege konservativ: weniger Trades, und jeder mit höherer erwarteter Rendite. Läuft der Trend weiter gegen das Modell, mindert das die Verluste.
+- Bei unverändertem lokalem Mittel sind Änderungen der Volatilität kein Problem. Passt sich die Volatilitätsprognose langsam an, entstehen Opportunitätskosten in Form entgangener Gewinne.
 
 ## Regeln und Kriterien
 
@@ -463,6 +495,8 @@ aktualisiert: 2026-12-13
 - Sind die Risikofaktoränderungen iid Nd(0, Σ), ist der linearisierte h-Perioden-Verlust normal mit Varianz h b′t Σ bt. Die Standardabweichung skaliert mit der Wurzel aus h, und mit σ² = b′t Σ bt gilt ES^{(h)}_α = √h σ φ(Φ^{−1}(α)) / (1 − α).
 - Im Aktienbeispiel wird eine Jahresvolatilität von 20 Prozent in die Tagesstandardabweichung σ = 0,2/√250 übersetzt. Dieselbe Standardabweichung erhält die Vergleichs-t-Verteilung mit 4 Freiheitsgraden.
 - Bei der Datenprüfung gelten Tagesrenditen, die etwa 4 Standardabweichungen vom Mittel entfernt liegen, als auffällig. Sie sollen zu einer Nachricht oder einem ebenfalls extremen Indextag gehören. Sonst sind die Daten verdächtig.
+- Ob ein Niveauwechsel bei drei oder bei vier Standardabweichungen gemeldet wird, entscheidet die Zahl der Fehlalarme gegen die Zahl und die Kosten verpasster Sprünge.
+- Ausreißer-Abgewichtung und Glättung dämpfen unrealistische Sprünge solcher indirekt gemessenen Standardabweichungen.
 
 ## Risiken und Grenzen
 
@@ -627,6 +661,12 @@ aktualisiert: 2026-12-13
 - Im Zwei-Aktien-Beispiel sind die Standardabweichungen 3.000 und 500 Dollar, die Wurzeln aus den Varianzen 9.000.000 und 250.000.
 - SPY hat eine annualisierte Standardabweichung von 16,91 Prozent. Daraus und aus 7,231 Prozent Überschussrendite folgt der Kelly-Hebel 2,528.
 - In der annualisierten Kovarianz von OIH, RKH und RTH sind die Standardabweichungen die Wurzeln der Diagonale 0,1109, 0,0372 und 0,0420.
+- Die Tagesrenditen des CAL–AMR-Spreads von Dezember 2001 bis Mai 2002 werden als Histogramm mit überlagerter, an Mittel und Standardabweichung angepasster Normaldichte gezeigt.
+- Die zitierten Realzinsen haben in der Stichprobe den Mittelwert 2,65 und die Standardabweichung 2,44.
+- Die Spread-Standardabweichung von General Motors und Ford springt im April um 50 Prozent und fällt im Mai ähnlich stark, ein Artefakt des 20-Tage-Fensters und der großen negativen Ein-Tages-Spread-Rendite am 7. April.
+- Bei ENL und RUK liegt die 20-Tage-Standardabweichung des Spreads in den ersten sechs Monaten 1999 durchgehend über beiden Einzelstandardabweichungen.
+- Die dritte Archetypreihe, gleiche Amplitude wie die große und gleiche Frequenz wie die schnelle, hat im kurzen Fenster die doppelte durchschnittliche Volatilität der beiden ursprünglichen Reihen.
+- Im Lognormal-Spezialfall µ gleich 0 und σ gleich 1 ist die Varianz von X gleich e mal (e minus 1), und die Standardabweichung der logarithmierten Variable ist 1. Der Median von X ist 1.
 
 ## Unterschiedliche Quellenpositionen
 

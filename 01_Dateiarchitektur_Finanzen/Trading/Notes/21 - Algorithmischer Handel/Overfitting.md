@@ -153,6 +153,12 @@ aktualisiert: 2026-12-13
 - Ein Handelsmodell ohne freie Parameter senkt die Gefahr, das Modell an mehrere Eingabeparameter zu überanzupassen, den sogenannten Data-Snooping-Bias. Die Backtest-Performance sollte der späteren Performance dadurch viel näher kommen.
 - Die notwendige Schwäche aller mechanischen Prognosesysteme liegt im Zeitfaktor. Dass eine Phase hoher Zinsen zu einem scharfen Marktrückgang führt, ist leicht und sicher vorherzusagen. Wie bald, lässt sich wissenschaftlich nicht beantworten.
 - Die Prognose von Kursänderungen anhand mechanischer Indizes unterliegt denselben Einwänden wie das Chartlesen. Sie ist nicht wirklich wissenschaftlich, weil keine überzeugende Begründung sie trägt, und eine völlig verlässliche Prognose im wirtschaftlichen Feld ist logisch unmöglich.
+- Je mehr Modelle an denselben Daten getestet werden, desto größer ist die Wahrscheinlichkeit einer scheinbar guten Anpassung.
+- Überspezifität führt zu übergroßer Prognosevarianz, weil endliche Daten kein unendlich teilbares Informationsreservoir sind.
+- Je feiner die Daten zerschnitten werden, desto weniger Information bleibt je Gruppe; für den Zweck gleiche Gruppen werden gepoolt.
+- Ein gemeinsamer Volumenfußabdruck für alle Aktien, der Elefantenfuß aus einem generischen Säugetierfuß, leidet unter unnötig großer Fehlervarianz.
+- Die Sorge um alles kann zu fortwährendem Basteln an einem korrekt arbeitenden System führen, als Reaktion auf eingebildete Phantome in den Daten.
+- Getrennte Modelle für Auf- und Abwärtstage können Interaktionen zwischen Volumen, Tagesrichtung und Kauf oder Verkauf nicht schätzen; für das Verständnis ist das eine ernste Lücke.
 
 ## Funktionsweise
 
@@ -241,6 +247,9 @@ aktualisiert: 2026-12-13
 - Setups und Muster beruhen oft auf wenigen Beobachtungen und sind daher anekdotisch oder heuristisch; dass sie für statistische Signifikanz zu wenige Fälle haben, wird meist übersehen.
 - Optimierung auf modernen Plattformen ist alles andere als optimal und kann ein falsches Vertrauen in die Strategie erzeugen.
 - Wird das Testset durch zusätzliche Bedingungen oder nachjustierte Parameter verbessert, ist es faktisch zum Trainingsset geworden, und die Überanpassung kann zurückkehren.
+- Bei dynamischen Faktormodellen ist es leicht und verlockend, so viel Flexibilität zuzulassen, dass das Modell kaum mehr tut, als den Daten zu folgen; mehr als ein Manager hat sich so in die Optimierung verloren.
+- Neuronale Netze erkennen Muster gut und passen sich bei einem Strukturbruch schnell an neu stabile Muster an; die Gefahr derselben Flexibilität ist, dass die erkannten Muster flüchtig sind und keine nutzbare Prognose tragen.
+- Deuten lässt sich ein Netz nur im kleinen Fall, höchstens eine verborgene Schicht, eine Handvoll Knoten je Schicht und gutartige Transferfunktionen, und das ist nicht der gewöhnliche Fall.
 
 ## Beispiele
 

@@ -355,6 +355,116 @@ aktualisiert: 2026-12-13
 - Der Fehler des Marktes liegt in der Annahme, Änderungen der Geschäftslage gingen in jedem Fall weiter oder hielten wenigstens an. Die Erfahrung zeigt, dass solche Entwicklungen die Ausnahme sind und die Wahrscheinlichkeiten für einen Pendelschlag in die entgegengesetzte Richtung sprechen.
 - Die automatischen oder normalen wirtschaftlichen Kräfte arbeiten gegen die unbegrenzte Fortdauer eines gegebenen Trends. Wettbewerb, Regulierung und das Gesetz abnehmender Erträge sind starke Gegner unbegrenzter Ausdehnung, und in geringerem Maß können entgegengesetzte Elemente einen anhaltenden Rückgang bremsen.
 - Der Durchschnitt einer längeren Periode soll die verzerrenden Einflüsse des Geschäftszyklus aufnehmen und ausgleichen. Ein einzelner Boom- oder Schwachejahr ist deshalb nicht die Basis der Ertragskraft.
+- Für das von Paaren ausgenutzte Phänomen, die Reversion, werden zwei einfache theoretische Modelle vorgeschlagen und im ganzen Text benutzt, um zu prüfen, was möglich ist, wie es ausgenutzt werden könnte, welche Änderungen die Ausnutzung beeinträchtigen und welcher Art diese Wirkung ist.
+- Kapitel 4 stellt einen Wahrscheinlichkeitssatz vor, der erklärt, wie häufig Preisbewegungen vorkommen, die sich mit den einfachen Regeln ausbeuten lassen, die zuerst in den späten 1980er-Jahren angewandt wurden.
+- Viele Behauptungen eines hohen Anteils gewinnender Wetten eines Statistical-Arbitrageurs haben mehr mit struktureller Dynamik zu tun, die längst öffentlich bekannt und durch bloße sorgfältige Beobachtung sichtbar ist, als mit der Ausgefeiltheit der Spread-Modellierung oder des Risikomanagements.
+- Wenn Märkte gestört sind und die Bedingungen des theoretischen Ergebnisses grob verletzt werden, zeigt der Vergleich der Praktiker, wie gut sie den ausgebeuteten Prozess verstehen.
+- Die Kenntnis der theoretischen Ergebnisse zeigt sich oft deutlicher, wenn Annahmen verletzt sind, als wenn es gut läuft; dann erzielen Manager mit solidem Verständnis und solche, die intellektuell blind arbeiten, gleichermaßen positive Renditen.
+- Tony O’Hagan vermutete, der grundlegende Wahrscheinlichkeitssatz sei längst bekannt; Pole konnte ihn nicht nachweisen und hält ihn für eine mögliche Lehrbuchfolge der elementaren Verteilungstheorie, deren Bedeutung für die Statistical Arbitrage gleichwohl groß bleibt.
+- Kapitel 5 verwirft eine zentrale Rolle der Normalverteilung und zwei falsche Behauptungen: Eine Preisreihe müsse eine normale Randverteilung haben, damit Reversion auftritt, und eine Reihe mit normaler Randverteilung weise notwendig Reversion auf.
+- Reversion gibt es überall, wie Kapitel 4 zeigt.
+- Kapitel 6 beantwortet, wie viel Volatilität in einem Spread steckt, weil davon die Größe der ausnutzbaren Reversionsgelegenheiten abhängt.
+- Das ökonomische Potenzial von Reversionsschemata reicht vom sehr hochfrequenten Intraday-Handel bis zu einem Monat und mehr.
+- Die ersten Regeln waren wirksam. Ihr statistischer Gehalt beschränkte sich auf die Messung der Variationsspanne; Verteilungsuntersuchung, Modellbildung, Schätzung, Fehleranalyse und Prognose kamen erst, nachdem die Gewinne sich häuften.
+- Mit der erweiterten statistischen Untersuchung und der Handelserfahrung an historischen Daten kam Einsicht in Feinheiten der ausgenutzten Aktienkursbewegungen und in die Marktkräfte, die das wiederholte Auftreten der Gelegenheiten treiben.
+- Mean Reversion der Preise ist, wie in vielem menschlichen Tun, eine starke Grundkraft, die Systeme und Märkte in homöostatische Beziehungen treibt.
+- Ab den frühen 1980er-Jahren war Statistical Arbitrage ein formaler und erfolgreicher Versuch, dieses Verhalten auf Gewinn hin zu modellieren.
+- In der Verbreitung der Grundbegriffe ragt Mean Reversion und die Variante Reversion zum Mittel sehr groß heraus.
+- Die Übertragung auf Wertpapierpreise heißt, dass die Preise zu einem Durchschnittswert zurückkehren; die Körpergröße liefert dafür kein tragfähiges Bild, weil Höhenreversion zwischen Generationen liegt und Preisreversion die Dynamik desselben Gegenstandes ist.
+- Offen bleibt, von wo die Preise zurückkehren und zu welchem Durchschnitt. Für Wertpapierpreise fehlt die vertraute Beobachtungsbasis: die Skala ist willkürlich, Preise können sich vervielfachen und auf null fallen.
+- Die Undurchsichtigkeit hängt an den Fragen, woran man erkennt, dass ein Preis vom Mittel entfernt ist und um wie viel, und wie lange die Rückkehr dauert.
+- Kapitel 5 stellt den Zusammenhang klar zwischen der Reversion, die man Tag für Tag an den Preisen sieht, und statistischen Beschreibungen von Sammlungen solcher Tagespreise, die als Klumpen ohne den Tageszusammenhang betrachtet werden.
+- Das Buch beschreibt die Phänomene, die treibenden Kräfte, die Muster der dynamischen Entwicklung ausnutzbarer Gelegenheiten und Modelle für die Ausnutzung der grundlegenden Reversion zum Mittel.
+- Reversion in Preisen ist ein emergenter Prozess, nicht der ursächliche Mechanismus. Theorie, Modelle und Analyse betreffen nur das Ergebnis, und die Modellierung ist notwendig eine Stufe von Analysten, Beratern, Fondsmanagern und Händlern entfernt.
+- Die ersten Paarregeln drücken das sichtbare Bild des Spreads aus: bei einer Spanne von minus 2 bis 6 Dollar bei 4 Dollar eingehen und bei 0 Dollar auflösen, also auf die Rückkehr des auseinandergelaufenen Spreads setzen.
+- Neue Muster des Aktienpreisverhaltens treten auf mindestens zwei hochfrequenten Zeitskalen auf; die klassischen Reversionsspiele sollen abgelöst werden, die Umrisse stehen in Kapitel 11.
+- Die bisherigen Handelsregeln behaupten stark, ein Spread schwanke systematisch von deutlich über dem Mittel nach deutlich unter dem Mittel und so fort. Der Archetyp dieses zeitlichen Musters ist die Sinuswelle, und in den frühen Jahren des Paarhandels war sie das theoretische Modell der Spread-Analyse; viele Gelegenheiten wurden dabei verpasst.
+- Der alternative Archetyp, der Popcorn-Prozess, richtet den Blick enger auf die Rückkehr zum Mittel nach einer Störung. Die Zwangsbedingung der Wellenbewegung fällt weg: nach der Rückkehr zum lokalen Mittel kann eine weitere Exkursion zu einem fernen Gipfel folgen, und ein ferner Tiefpunkt kann auf einen früheren folgen, ohne dass dazwischen ein ferner Gipfel liegt.
+- Fern trennt wirtschaftlich bedeutsame Bewegungen von kleiner Variation um das Mittel. Zwei Täler sind definitionsgemäß durch einen Gipfel getrennt, aber dieser Gipfel ist nur dann von Handelsinteresse, wenn er weit genug vom Mittel liegt, dass die Rückkehr ökonomisch lohnt. Ein Gipfel zwischen Tälern kann nahe am Mittel liegen und muss nicht deutlich darüber liegen.
+- Die Sinusfunktion ist yt gleich sin(t). Die Popcorn-Funktion ist yt gleich It mal sin(t), wobei It die Werte 1 oder minus 1 annimmt und eine Gipfel- oder Talbewegung anzeigt. Die Formel ist nebensächlich; die Einsicht steckt in Beschreibung und Bild.
+- Den Popcorn-Prozess mit dem Turtle Trade auszubeuten ist nicht effizient. In Abbildung 2.5, Tafel b, liefert der Turtle Trade einen Trade mit 2 Dollar Gewinn, der Ausstieg bei der Rückkehr zum Mittel vier Trades mit zusammen 4 Dollar, einschließlich Zeiten ohne gebundenes Kapital.
+- Regel 4 verkauft den Spread, wenn er weit genug über das Mittel steigt, etwa k Standardabweichungen, und kauft ihn, wenn er entsprechend fällt; aufgelöst wird bei der Rückkehr zum Mittel. Nötig sind das lokale Mittel und die Spanne; geändert wird die Handelsregel.
+- Viele ausgearbeiteteren Modelle von Statistical Arbitrageuren, für Paar-Spreads oder kompliziertere Funktionen von Preishistorien, beruhen auf dem Popcorn-Prozess, also der Rückkehr zum Mittel, und nicht auf dem sinusförmigen Turtle-Prozess.
+- Stochastische Resonanz aus Kapitel 3 erlaubt eine wertvolle Änderung des Ausstiegs von Regel 4.
+- In den späten 1980er- und frühen 1990er-Jahren war Reversion in so großem Maßstab und über so viele Aktien sichtbar, dass gute Renditen nur durch absichtlich schlechte Praxis zu verfehlen waren. Dieses reiche Umfeld gibt es seit mehreren Jahren nicht mehr.
+- Ein Spread, von dem die Rückkehr zum lokalen Mittel erwartet wird, kann über den Stop-Loss-Ausstieg hinaus weiter steigen.
+- Die Mitte des Spreads lässt sich mit deutlich größerer Sicherheit projizieren als die Extreme; die meisten Umsetzungen setzen die Grenzen deshalb als Abstände von der Mitte.
+- Reversionswetten auf Paar-Spreads funktionieren am besten, wenn die beiden Aktienkurse sich fortlaufend voneinander entfernen und wieder zusammenfinden.
+- Die Handelsregeln auf Spreadspannen implizieren die Prognose, dass der Spread in naher Zukunft zum lokalen Mittel zurückkehrt; der Punktforecast jeder künftigen Periode ist der aktuell geschätzte Mittelwert.
+- Es wird nicht geglaubt, dass der Spread den Mittelwert trifft, sondern dass die Werte um ihn zentriert liegen; wie nah diese Zukunft ist, bleibt unspezifiziert.
+- Reversion von Aktienpreisspreads tritt auf vielen Frequenzen auf, im Sinn von Mandelbrots fraktaler Analyse; die Kalibrierung zielt auf eine davon, gewählt nach Robustheit gegen kleine Parameteränderungen, Vorliebe, Forschung und Glück.
+- Reversionswetten scheitern bei Stufensprüngen und bei Trends im Spread.
+- Die archetypischen Prozesse hinter Spread und Reversion sind der sinusförmige Verlauf und der Popcorn-Prozess.
+- Beziehungen in Finanzdaten sind selten über längere Zeit näherungsweise unverändert, deshalb werden Parameter universell nachgeführt, etwa über gleitende Fenster für lokales Mittel und lokale Volatilität.
+- Ein einfacher Wahrscheinlichkeitssatz sichert Reversion der Preise in einem effizienten Markt; das folgende Kapitel räumt die Verwechslung aus, Reversion sei bei schweren Rändern unmöglich, denn Reversion ist bei jeder Quellverteilung möglich.
+- Die Interaktien-Volatilität ist die Variation, die den Hauptstoff der Reversionswetten ausmacht, und ein späteres Kapitel leitet her, wie viel Reversion vom Handel eines Paars zu erwarten ist.
+- Die vier Theoriekapitel quantifizieren die Gelegenheit zur statistischen Arbitrage unter idealen, nicht idealisierten Marktbedingungen; Marktentwicklungen haben die Disziplin im öffentlichen Bereich praktisch beseitigt.
+- Für unabhängig identisch verteilte stetige Zufallsvariablen Pt mit Träger auf den nichtnegativen reellen Zahlen und Median m gilt die Wahrscheinlichkeit 0,75 dafür, dass der morgige Wert auf der zum Median hin liegenden Seite des heutigen Werts liegt.
+- Die Handelslesart: ist der Spread heute größer als der erwartete mittlere Spread, wird prognostiziert, dass er morgen kleiner ist als heute, und umgekehrt, wenn er heute darunter liegt.
+- Die Ereignisse sind Konjunktionen, nicht bedingte Wahrscheinlichkeiten der Wenn-dann-Regel; gesucht ist, wie oft die ausgeführten Prognosen richtig sind.
+- Bedingt ist die Wahrscheinlichkeit, dass der nächste Spread kleiner ist, gegeben der heutige liegt über dem Median, gleich 3/4, und ebenso in der anderen Richtung; weil der Median definitionsgemäß die Hälfte der Zeit unterschritten wird, sind über alle Wetten drei Viertel Gewinner.
+- Die Stetigkeitsannahme ist entscheidend; für diskrete Variablen ist der Satz falsch.
+- Stochastische Resonanz ist das zufällige Irren eines Spreads um das lokale Mittel, nachdem er dorthin zurückgekehrt ist; der Ausstieg kann deshalb von der Nullprognose ein wenig auf die andere Seite verschoben werden, kalibriert an der jüngeren Irr-Spanne.
+- Diese Selbstähnlichkeit, dass die Variation um das Mittel in ruhigen Phasen der Variation des Spreads insgesamt gleicht, ist der Gegenstand von Mandelbrots Fraktalen; Mandelbrot 2004 hält die fraktale Analyse für das bessere Preismodell, glaubt aber nicht, dass seine Werkzeuge schon zur Prognose von Finanzreihen reichen, und es ist unbekannt, ob damit erfolgreiche Handelsstrategien gebaut wurden.
+- Mean Reversion ist definitionsgemäß eine zeitliche Dynamik: die Reihenfolge, in der die Stichproben aus der Randverteilung auftreten, ist der entscheidende Faktor.
+- Zeitreihen mit Randverteilungen beliebiger Form können mean-reverting sein. Das 75-Prozent-Theorem in Kapitel 4 beweist das. Der Vorbehalt lautet können: die Randverteilung allein genügt nicht, um Mean Reversion festzustellen.
+- Eine Reihe kann so weit von Mean Reversion entfernt sein, wie das vorstellbar ist, und zugleich eine normale Randverteilung haben.
+- Eine normale Randverteilung prädisponiert nicht zu Mean Reversion. Ebenso möglich ist eine Reihe ohne jede Rückkehr.
+- Eine einzelne Mittelwertverschiebung zerstört Mean Reversion nur, wenn der Prozess zu einem globalen Mittel zurückkehren muss. Das wäre eine ungewöhnlich enge und für den sequentiellen Handel irreführende Deutung.
+- Ob die Randverteilung einhöckrig oder zweihöckrig ist, ist für Mean Reversion unerheblich. Entscheidend ist die zeitliche Struktur.
+- Ein ausgeprägter rechter Schwanz ist für die Eigenschaft Mean Reversion unerheblich.
+- Eine mean-reverting Reihe braucht keine symmetrische Randverteilung wie die Normalverteilung.
+- Im stationären Modell entstehen die Preise jeden Tag unabhängig aus derselben stetigen Verteilung mit unveränderlichen Parametern. Die Modelle sind stark stilisiert und keine erste Näherung an den unbekannten Preismechanismus.
+- Liegt der Preis im Schwanz, ist der nächste wahrscheinlich näher am Zentrum. Liegt er nahe am Zentrum, ist der nächste wahrscheinlich weiter entfernt. Der zweite Fall trägt wenig zur Reversionsstudie bei, markiert aber späteres Verlassen des Zentrums und damit künftige Reversionsgelegenheiten, wie der Popcorn-Prozess und die stochastische Resonanz.
+- Reversion zum Zentrum verlangt eine andere Chancenrechnung, etwa von 75 auf 50 Prozent und von 25 auf 50 Prozent. Reversion nur in Richtung des Zentrums lässt Überschießen zu: ein Preis über dem Median, der auf irgendeinen niedrigeren Preis fällt, auch unter den Median, gilt dann als Reversion, und analog von unten nach oben.
+- Unter Unabhängigkeit ergibt das Integral der Verteilungsfunktion gegen die Dichte von m bis unendlich 3/8. Mit der Seite unter dem Median tritt Reversion in 75 Prozent der Zeit ein. Das ist das in Kapitel 4 bewiesene Resultat.
+- Der Anteil reversionärer Bewegungen hängt nicht von der Verteilungsform ab. Niedrig- und hochvolatile Aktien und ausreißeranfällige wie ruhige bieten denselben Anteil. Unterschiede in echten Reihen zeigen eindeutig eine andere zeitliche Struktur als nur die Zufallskomponente.
+- Die reine Reversion zählt nur Bewegungen zum Zentrum und ist außer in entarteten Fällen positiv. Die offenbarte Reversion mittelt auch die Gegenbewegungen und kann null oder negativ sein. Sie ist eine untere Schranke der reinen und lageinvariant gegen eine Verschiebung aller Preise um 1 Dollar.
+- Die beiden Seiten, von über und von unter dem Median, haben im Allgemeinen verschiedene erwartete Reversionsbeträge und sind nur bei symmetrischer Verteilung gleich.
+- Ab Anfang 2000, nach fast zwei Jahrzehnten herausragender Profitabilität, brachen die Renditen vieler Statistical-Arbitrage-Manager auf null oder schlechter ein; die Spaltung im Jahr 2000 markiert einen Zustandswechsel in der Hochfrequenz-Reversionsdynamik.
+- Das gemeinsame Merkmal aller Spread-Reversionswetten zu einem Zeitpunkt ist, dass relativ schwach beurteilte Aktien long und relativ stark beurteilte short gehalten werden.
+- Ereignisbedingter Abverkauf befördert die jüngeren Trends relativer Stärke und Schwäche und wirkt damit der erwarteten Reversion entgegen; Mark-to-Market-Verluste sind unvermeidlich.
+- Nach Rückgaben erholen sich manche Aktien so, als wirke anhaltender Kaufdruck; der Text nennt als Grund die Reversion des relativen Werts.
+- Angst hat eine eindeutige negative Wirkung auf alle breit aufgestellten Spread-Portfolios, auf denen Mean Reversion betrieben wird.
+- Es gibt keine der Angst entsprechende vereinheitlichende Kraft für Dispersion mit anschließender Reversion; Überschwang erzeugt Reversionsgelegenheiten zufälliger und in größerem Maßstab.
+- Über die 18 Monate von Mitte 1998 bis Ende 1999 lieferte die Strategie fast keine Rendite, faktorbasierte Modelle besser als andere, und die folgenden zwei Jahre brachten Rekordrenditen.
+- Eine längere flache Performance beweist nicht, dass die Muster des Aktienkursverhaltens, die Quelle der Rendite aus systematischer Ausbeutung, aufgehört haben zu existieren.
+- Ab Anfang 2002 wurde der Rückgang der Marktvolatilität als die Erklärung für die fehlende Performance eingezogen; entscheidend ist die Volatilität zwischen den Aktien, die oft gegenläufig zur Marktvolatilität läuft.
+- Im dritten Quartal 2003 verhinderte das Rekordtief der Volatilität zwischen den Aktien zum ersten Mal in diesem Jahr eine durchgehende Profitabilität; im ersten Quartal lag diese Volatilität 20 Prozent höher, die Performance war aber ganz negativ.
+- Im September 2003 lag die Volatilität zwischen den Aktien auf einem Rekordtief, die Reversionsgelegenheiten waren dennoch reich, und die Strategien erzeugten in zwei Wochen 1 Prozent ungehebelte Rendite.
+- Die Janus-Rückgaben von 4,4 Milliarden Dollar störten die Preisbeziehungen in der zweiten Septemberhälfte 2003.
+- Rauschen ist darin nützlich: bei yt gleich µt plus εt, mit εt um null und Streuung σ, erzeugt eine große Rauschvarianz über das Verständnis des Signals eine größere Rendite als niedriges Rauschen; das heißt stochastische Resonanz.
+- Eingestiegen wird bei a und ausgestiegen bei b, nicht bei c und nicht beim Prognosewert 0.
+- Untätigkeit institutioneller Manager verlangsamt das Tempo der Reversion; dauert eine Bewegung doppelt so lange, ist die Rendite halbiert, praktisch um mehr als die Hälfte.
+- Die Reversion in den relativen Preisen ähnlicher Aktien ist nicht verschwunden; die Modelle identifizierten die Gelegenheiten systematisch, und der Handel nutzte sie routinemäßig.
+- Geändert hat sich die Umgebung, und damit die Art, wie die Reversion identifiziert wird.
+- Zustandswechsel sind für Statistical Arbitrage typischerweise unbelohnend, sogar negativ.
+- Nach dem Ende der Panik nimmt der Spread sein normales Variationsmuster wieder auf.
+- Ein kurzer Lookback schreibt in der gestörten Welle einen Verlust fest, ein langer liefert den Standardgewinn über längere Dauer und niedrigere Rendite; ohne Eingriff muss die Rendite sinken.
+- Die Korrelationen sind gesunken und haben die kurzfristigen Reversionsgelegenheiten vergrößert.
+- Höhere Zinsen erhöhen die Kurdiskriminierung und die Reichhaltigkeit der Reversionsgelegenheiten; die Federal Reserve hob die Sätze auf 5 Prozent, und ab 2006 gab es wieder anständige Renditen.
+- Seit Anfang 2004 zeigen Spread-Bewegungen einen asymmetrischen Prozess: die Divergenz ist langsam und stetig, die Konvergenz, die alte Reversion zum Mittel, ist im Vergleich schnell, sogar plötzlich.
+- Die Konvergenz geht nicht notwendig bis zum Mittel, aber in Richtung einer geeignet lokalen Sicht des Mittels.
+- Der Popcorn-Prozess zeigt das Gegenteil: ein schnelleres Verlassen der Norm und eine langsamere Rückkehr.
+- Im neuen Prozess ist das Ausmaß der Rücknahme viel variabler als beim Popcorn-Prozess.
+- Die Merkmale sind eine langsame, glatte Divergenz vom lokalen Gleichgewicht, eine schnelle Reversion auf dieses frühere Gleichgewicht zu, meist nur eine teilweise Reversion und wiederholte Bewegungen in rascher Folge, die einen lokalen Trend weg vom zugrunde liegenden Gleichgewicht zeichnen.
+- Dieser lokale Trend innerhalb eines Trends muss formal einbezogen werden, weil er Teil des Gelegenheitstreibers ist; er darf nicht als Rauschen auf einem Popcorn-Prozess ignoriert werden.
+- Das Popcorn-Modell, angewendet auf den Katastrophenprozess, ergibt eine Rendite von null.
+- Eine Popcorn-Bewegung kann bis zu sechs oder mehr Katastrophenbewegungen brauchen; die Popcorn-Rendite ist selbst dann um ein Vielfaches reduziert, und über die lange Frist verschiebt sich der lokale Mittelwert so stark, dass der grundlegende Popcorn-Prozess ungültig wird.
+- Innerhalb des Tages zeigen die Muster Momentum und nicht Reversion; Reversion innerhalb des Tages ist schwer vorherzusagen und tritt spasmodisch auf, Umkehr passt als Beschreibung besser.
+- Ein revertierender Prozess unterstellt ein zugrunde liegendes Gleichgewicht, zu dem der Preis nach einer Störung zurückkehrt, und die equilibrirenden Kräfte lassen sich identifizieren.
+- Der Prozess aus Trend und Umkehr unterstellt kein solches Gleichgewicht, sondern eine gedächtnislose Umschaltung: Bewegung über längere oder kürzere Zeit in eine Richtung, dann in die andere, ohne starke Kopplung von einem Lauf zum nächsten.
+- Dauer und Größe der Richtungsläufe müssen lang genug und groß genug sein, um sie trotz der nötigen Lags bei der Erkennung des Wendepunkts systematisch auszubeuten.
+- Die neuen Kräfte suchen nicht faire relative Preise, sondern ein faires Market Clearing, das die teilnehmenden Einheiten gegenseitig akzeptieren.
+- Die Volatilität wird von den Algorithmen verbraucht.
+- Ein Popcorn-Move endet, wenn die Spread-Reihe zum lokalen Mittel zurückkehrt, zuzüglich eines Stücks jenseits des Mittels durch stochastische Resonanz.
+- Eine Katastrophenbewegung ist ein langsamer Aufbau und danach ein plötzlicher Abfall; der Prozess heißt Katastrophe statt einer weiteren Popcorn-Variante, weil die Dynamik sich vom Popcorn-Prozess unterscheidet.
+- In der Katastrophenbewegung zielt die Reaktion auf ein altes, nicht wirklich relevantes Benchmark-Niveau statt auf das Mittel.
+- Seit Anfang 2004 beschreibt der Katastrophenprozess lokale Preis- und Spreadbewegungen besser, und das allgemeine Niveau der Markt- und Spreadvolatilität ist historisch niedrig.
+- Für einen Volatilitätsspike fehlt empirische Führung; möglich ist eine Umskalierung der lokalen Katastrophenbewegungen, ebenso dass die höhere Volatilität die Katastrophen überdeckt und der Popcorn-Prozess zurückkehrt.
+- Katastrophenbewegungen einzelner Aktien verbinden sich zu Katastrophenbewegungen in Spreads; Dynamik und Skalierung unterscheiden sich, die Grundbeschreibung ist dieselbe.
+- Kurzfristige katastrophische Rücknahmen sind gewöhnlich partiell, und der nächste Zyklus beginnt sehr wahrscheinlich von einem höheren Preis als der vorherige Move.
+- Handelsmodelle auf Popcorn- und Katastrophendynamik haben unbestreitbare Track Records; das belegt die Wirksamkeit der Modelle und stützt die Musterbeschreibung, beweist aber keine Theorie der Ursache.
 
 ## Funktionsweise
 
@@ -401,9 +511,41 @@ aktualisiert: 2026-12-13
 - Die Hauptkomponentenanalyse muss die Faktor-Exposures über den Schätzzeitraum als konstant annehmen und schließt damit Faktoren aus, die Mean Reversion oder Momentum abbilden, weil deren Exposures von den Vorperiodenrenditen abhängen.
 - Ein Reversal-Modell für den Einstieg empfiehlt nie einen Stop-Loss: nach einem Verlust hat das neue Signal dasselbe Vorzeichen. Es kann eine Gewinnobergrenze empfehlen, wenn die gegenüberliegende Einstiegsschwelle erreicht wird.
 - Ein Stop-Loss bei Mean Reversal bedeutet oft den Ausstieg zum schlechtesten Zeitpunkt. Die Ausnahme ist der Glaube, wegen jüngster Nachrichten in ein Momentum-Regime gewechselt zu sein.
+- Ein Popcorn-Prozess verlässt gelegentlich sein lokal normales Niveau und kehrt auf einer leidlich bestimmten Bahn zurück; das normale Niveau ist nicht konstant, und ohne einen Stoß wie einen Blocktrade irrt der Spread weitgehend zufällig um einen lokalen Durchschnitt.
+- Im geometrischen Beweis teilt der Median beide Achsen so, dass jeder der vier Quadranten 25 Prozent der gemeinsamen Verteilung trägt; die Symmetrie halbiert den linken unteren und den rechten oberen Quadranten radial, jede Hälfte hat 12,5 Prozent, und die zwei nicht zur Reversion gehörenden Regionen lassen genau 75 Prozent für die Vereinigung der reversiven Regionen.
+- Der linke obere und der rechte untere Quadrant werden nicht zerlegt; für den allgemeinen Fall gibt es dort kein eigenes Ergebnis.
+- Analytisch sind die beiden reversiven Ereignisse disjunkt, jeder Teil hat Wahrscheinlichkeit 3/8, die Summe ist 3/4; das Integral des Produkts aus Verteilungsfunktion und ihrem Differential von m bis unendlich ergibt 3/8.
+- Für eine diskrete Größe mit den zwei Werten a und b und Wahrscheinlichkeiten p und 1 minus p ist die entsprechende Wahrscheinlichkeit 2p mal (1 minus p) und höchstens 1/2, bei p = 1/2; ist p nicht 1/2, ist auch die Wahrscheinlichkeit, den Median zu überschreiten, nicht 1/2.
+- Der nichtnegative Träger ist entbehrlich. Bei symmetrischer Dichte, Träger die ganze Gerade oder ein endliches Intervall, ist der Drehpunkt der Erwartungswert, falls er existiert; die Cauchy-Verteilung, manchmal für tägliche Preisbewegungen passend, hat keinen Erwartungswert, aber einen Median, und der Satz gilt.
+- Korrelation null kann Unabhängigkeit ersetzen, solange die Konturen symmetrisch sind und eine Linearkombination die Randverteilung behält; bei perfekter Korrelation bricht der Satz zusammen.
+- Die Regel bleibt bei inhomogenen Varianzfolgen wahr, auch bei Volatilitätsschüben, und im Durchschnitt, wenn wechselnde stetige Verteilungen ihre Übergänge paarig in beide Richtungen vollziehen.
+- Darf jeder Tag einer k-Tage-Spanne einzeln betrachtet werden, gibt es mehrere unabhängige Chancen auf eine Reversion, und die Wahrscheinlichkeit mindestens eines Gewinns steigt. Zählt nur die Bewegung über die ganzen k Tage, bleibt die Lage wie im Eintagesfall.
+- Unter täglicher Unabhängigkeit ist die Zahl der Tage unter den nächsten k Tagen, die Reversion vom heutigen Preis zeigen, binomial mit Parametern k und 0,75. Die Wahrscheinlichkeit mindestens eines Erfolgs ist 1 minus 0,25 hoch k.
+- Die Wahrscheinlichkeit einer Bewegung von der aktuellen Lage in Richtung des Medians beträgt an einem Tag nach dem Theorem 0,75. Für k von 1 bis 20 folgen die übrigen Werte aus der Binomialverteilung. Zusätzlich betrachtet werden Gewinnwahrscheinlichkeiten von 0,25, 0,35 und 0,5.
+- In der Praxis liegt diese Wahrscheinlichkeit selbst unter den besten Umständen unter 0,75, weil Annahmen des Theorems verletzt sind.
+- Wird die Unabhängigkeit gelockert, gilt das Binomialergebnis nicht. Die Abweichung hängt von der zeitlichen Struktur ab. Bei einfachem Trend wird es umso ungenauer, je weiter man vorausblickt. Eine geschätzte Trendkomponente in der Prognosefunktion stellt die Genauigkeit wieder her.
+- Liegt Pt über dem 95. Perzentil, stehen die Chancen 19 zu 1, dass der nächste Preis kleiner ist. Allgemein sind die Chancen bei einem Preis über dem p-ten Perzentil p zu 100 minus p, interessant nur, wenn sie besser als ausgeglichen sind. Für Preise über oder unter dem Median sind die Chancen einer Bewegung zur anderen Seite größer als eins.
+- Näher am Zentrum auf der Preisskala und näher in Perzentilen ist nur bei symmetrischer Dichte dasselbe.
+- Für Normalverteilung und Student-t ist der Median der sinnvolle Brennpunkt. Bedingt auf das 60. Perzentil ist die erwartete Bewegung von heute auf morgen kleiner als bedingt auf den Median. Für seriell korrelierte Reihen wird erwartet, dass das nicht so bleibt. Transaktionskosten fehlen in dieser Analyse.
+- Bei inhomogener Varianz lassen sich reine und offenbarte Reversion verallgemeinern. Die Verallgemeinerung des 75-Prozent-Satzes steht in Kapitel 4. Vorausschauend ist eine Handelsregel unklar, außer die morgige Varianz ist sehr gut prognostizierbar. Varianzcluster sind in Finanzreihen häufig.
+- Sind nur die Freitagsvarianzen stets doppelt so hoch und die Tage unabhängig, gelten Regel und Erwartungswerte für die Reihe ohne Freitage. Serielle Korrelation vereitelt diese Streichung.
+- Im Normal-inverse-Gamma-Beispiel ist die offenbarte Reversion 0,21 je Tag und die reine 0,26. Das Verhältnis rein zu offenbart ist 1,24, größer als 1,18 im Normalbeispiel.
+- Ist log X normal mit Mittel µ und Varianz σ², ist die gesamte erwartete offenbarte Reversion der Lognormalverteilung exp(µ plus σ²/2) mal [1 minus Φ von minus σ]. In der Stichprobe mit µ gleich 0 und σ gleich 1 ist sie 1,08 gegen theoretisch 1,126, die reine Reversion als Reihe 1,346.
+- Bei niedrigem Splitting-Faktor erzeugt Variation des Normalfaktors eine glatte Änderung der Ergebnisfläche; bei hohem Splitting entstehen zwei getrennte Regionen mit einer Unstetigkeit, dem katastrophischen Sprung.
+- Die Unstetigkeit ist asymmetrisch: Sprünge nach oben und nach unten liegen bei unterschiedlichem Niveau des Normalfaktors und konstantem Splitting-Faktor; das heißt Hysterese und wird als Trägheit oder Widerstand gelesen.
+- In der Anwendung auf Aktienkurse ist Habgier der Normalfaktor und Furcht der Splitting-Faktor.
+- Bei niedriger Furcht entwickelt sich der Preis glatt mit steigender Habgier; übertrifft die Furcht schließlich die Habgier, folgt ein schneller Kursrücksetzer.
+- Diese Furcht ist, dass die Divergenz vom jüngeren lokalen Trend fundamental nicht gerechtfertigt ist, sondern durch den Versuch von Algorithmen entsteht, Käufer übermäßig auszunutzen.
+- Algorithmen haben keine Furcht; Lernen über Preisdynamik, das Wissen über Aufgabe oder Gewinn durch Zurückweichen und Warten sowie die aktuellen Marktbewegungen erzeugen eine berechnete Reaktion, die als Rücksetzer erscheint.
+- Die Habgierachse misst den maximalen Habgierzustand von Händlern und Specialists, und wer im Moment die gierigste Stimmung hat, dominiert Interaktion und Preis; die Furchtachse misst den maximalen Furchtzustand.
+- Lässt der Kaufdruck nach, schlägt die Habgier der Specialists in Furcht um, und der Preis fällt im Vergleich zum Anstieg steil, um Käuferinteresse neu zu wecken.
+- Ohne Zwischenaktivität beschleunigt das Abwärts-Pennying und wird in vielen Fällen als Mehr-Penny-Katastrophenfall beobachtet, weil die Reaktion auf Furcht sich vom Befriedigen der Habgier unterscheidet und die von Menschen kodierten Algorithmen auf einen deutlichen Rückgang warten.
 
 ## Voraussetzungen
 
+- Ist der Spread an acht von zehn Tagen genau der Median, prognostiziert das Schema nur in 20 Prozent der Zeit; das falsche Lesen der Konjunktion als Bedingung ergäbe ein Verhältnis von fünf zu eins zwischen erwarteter und tatsächlicher Rendite, richtig ist 3/4 mal 1/5 gleich 3/20.
+- Die leitende Annahme ist Stationarität, zunächst unabhängig identisch verteilte Spreads, später gelockert um serielle Korrelation; Aktienpreise sind nicht stationär, Spreads typischerweise auch nicht, lokale Lage- und Varianzanpassung und lokale Kointegration stellen die Näherung her, in der der Satz gilt.
+- Die Darstellung ist in Preisreihen gefasst, gilt aber für beliebige Zeitreihen, insbesondere Renditen, Spreads, Spread-Renditen und Faktoren, manchmal mit revidierter Schlussfolgerung.
 
 ## Anwendung im Trading
 
@@ -432,6 +574,14 @@ aktualisiert: 2026-12-13
 - Den erwarteten Preis eines Instruments aus dem letzten Trade, Preis und Größe, nachzuführen, leistet der Kalman-Filter.
 - Ehlers hält es für den besten Weg, einen Oszillator zu handeln, den Wendepunkt zu antizipieren und sich auf die statistische Rückkehr zum Mittel als prädiktiv zu verlassen; sein Aufsatz dazu erhielt 2008 den Runner-Up des Charles H. Dow Award der Market Technicians Association.
 - Ein Swing-Trade erwartet eine Rückkehr zum Mittel, die Preise schwanken also in einem Kanal. Bleibt die erwartete Umkehr aus, kommt es wahrscheinlich zu einem Kanalausbruch, der als preisbasierter Ausstieg dienen kann.
+- Viele Aktienpreise und Spreads erfüllen die Bedingungen über kurze Zeiträume nur näherungsweise, und die Änderung ist oft langsam genug, dass ein dynamisches Modell mit lokalem Mittel ähnliche Reversionsergebnisse zeigt wie die Theorie.
+- Ohne anhaltenden Trend, angenähert durch lokale Lageanpassung, steigt die Chance auf mindestens eine reversive Bewegung, wenn jeder der nächsten Tage einzeln betrachtet werden darf; ist nur die Bewegung über k Tage als Ganzes sichtbar, bleibt die Lage der Ein-Tages-Fall.
+- Die Wahrscheinlichkeit mindestens einer Bewegung zum Median innerhalb der nächsten n Tage, n von 1 bis 20, wird aus der Binomialverteilung gerechnet; an einem Tag ist sie 0,75, und die Abbildung zeigt zusätzlich die Kurven für 0,25, 0,35 und 0,5. In der Praxis liegt der Wert auch unter günstigen Umständen unter 0,75, weil die Annahmen verletzt sind.
+- Die Wahrscheinlichkeit einer reversiven Bewegung vom Preis des Tages t ist nach dem Satz 0,75 für Tag t plus 1 und ebenso für Tag t plus 2, bei unabhängigen Tagespreisen.
+- Die im Pairs Trading ausgenutzte Reversion ist die Rückkehr der Aktienpreise zueinander nach einem Auseinanderlaufen oder ein Auseinanderlaufen nach einer ungewöhnlichen Verengung, der Popcorn-Prozess aus Kapitel 2.
+- Für das Handelssystem zählen Anteil und erwarteter Betrag. Der erwartete Reversionsbetrag steuert den Gesamtgewinn, das Verhältnis von Gewinn- zu Verlustbewegungen einen Teil der Gewinnvolatilität. Stop-Loss und Einsatzgröße machen allgemeinere Absolutaussagen unklug.
+- Selbst wenn nur profitable Round-Trips gezählt werden, schwankt der Tagesgewinn typischerweise stark. Echte Daten mit einem Popcorn-Prozess zeigen einen Anteil der Gewinn-Tage bis hinunter auf 52 Prozent, bei 75 Prozent Gewinnwetten und einer Sharpe Ratio über 2.
+- Das Gewinn-Verlust-Verhältnis allein sagt nichts über die Stabilität außer sich selbst. Eine Strategie, die 80 Prozent der Zeit verliert, deren Einzelverluste nie über 0,1 Prozent liegen und deren Gewinne immer 1 Prozent betragen, ist stabil und profitabel. Stabilitätsurteile brauchen explizite Präferenzen, die oft unausgesprochen bleiben und sich leicht falsch mitteilen, weil sie von Person zu Person stark variieren.
 
 ## Regeln und Kriterien
 
@@ -538,6 +688,11 @@ aktualisiert: 2026-12-13
 - Scaling-in ist im Backtest oft nicht optimal, im Live-Handel aber häufig nützlich, weil Volatilitäten und Wahrscheinlichkeiten sich ändern.
 - Backtests von Mean-Reversion-Strategien haben tückische Datenprobleme. Ausreißer-Quotes und Survivorship Bias gehören dazu.
 - Im Baseball wie an den Wertpapiermärkten scheitern Entscheider daran zu unterscheiden, was zum Mittel zurückkehrt und was nicht.
+- Nicht die Größe des Spreads erzeugt Verlusttrades, sondern das anhaltende Weiterlaufen. Trades werden dann nach längerer Zeit glattgestellt, und das lokale Mittel liegt deutlich woanders als beim Einstieg.
+- Enger werdende Spreads garantieren keine Gewinne. Fallende Volatilität ist bei wanderndem lokalem Mittel für den nachlaufenden Modellblick vorteilhaft. Steigende und dabei unterschätzte Volatilität wirkt umgekehrt.
+- Es gibt negative Abwärtsbewegungen von über dem Median, was logisch unmöglich ist. Sie entstehen, weil die Signale aus der medianbereinigten Reihe und die Bewegungen aus der Rohreihe stammen. Wenige kleine negative Beiträge sind erwartet. In der Normalstichprobe steigen die positiven Rohbewegungen dennoch mehr als ausgleichend.
+- Die lehrbuchmäßige Reversion des Paares FRE und SAI endet mit der Übernahmeankündigung vom 20. August 1998. Bis zum 6. August hatte sich der Spread auf mehr als das Doppelte des jüngeren historischen Maximums geweitet.
+- Das neue Paradigma ist noch unausgeformt und mischt bei steigender Interstock-Volatilität eine fortgesetzte Variante des alten Reversionsparadigmas mit dem neuen Trend- und Umkehrparadigma.
 
 ## Beispiele
 
@@ -574,12 +729,36 @@ aktualisiert: 2026-12-13
 - Der Januar 2008 war ein spektakulärer Monat für Mean-Reversal-Strategien. Der Aufruhr um die Société Générale und eine mögliche Notzinssenkung der Fed um 75 Basispunkte vor der Eröffnung traf Momentum, Mean Reversion profitierte vom Einbruch und der anschließenden Rettung.
 - Microsoft verdiente 2002 nur 50 Cent je Aktie, praktisch gleich dem Schnitt von 48 Cent der Jahre 1995–2000, nachdem die Trendfortschreibung die Aktie über 50 Dollar getragen hatte; vom Tief stieg sie später um 50 Prozent.
 - Die Anleihen von Xcel stiegen binnen eines Jahres von 56 auf 105 Dollar, nachdem die Panik über Versorger-Holdings nachließ.
+- Der CAL–AMR-Spread änderte sich von 20 Dollar im Jahr 2000 auf 6 Dollar im Jahr 2002; ein solcher Bruch ist Anlass, das Reversionsmodell neu zu kalibrieren.
+- Der BP–RD-Spread zeigte über das Jahr 2003 eine sinusähnliche Schwankung um ein Mittel von 5 Dollar, daneben mehrere mehrtägige Niveauwanderungen, darunter eine Änderung von 4 Dollar im ersten Quartal.
+- In der Normal-invers-Gamma-Stichprobe von 1.000 Werten gehen 75,37 Prozent der Ein-Tages-Bewegungen zum Median; ein AR(1) mit r = 0,71 zeigt 62 Prozent reversive Bewegungen, nach lokalem Median mit Fenster 10 sind es 65 Prozent.
+- Am Frontkontrakt der US-30-Jahres-Treasury-Futures, tägliche Hoch-Tief-Spanne 1990 bis 1994, mit Median aus den vorangegangenen 20 Handelstagen, liegt die Gesamtquote bei 76 Prozent, nahe am Satz; ein Rollover 15 Handelstage vor Verfall zeigte keine Verzerrung.
+- Je 500 Ziehungen aus N[4,5; 1] und N[8,5; 1], motiviert durch die Hauptmoden der Anleiherenditen, aber dafür nicht entscheidend, ergeben als Zeitreihe viel Reversion: typischerweise nur ein oder zwei Punkte, bis ein Wert näher am Segmentmittel liegt, und die Reihe kreuzt den Durchschnitt fortlaufend. Das ist fast eine Definition von Reversion, ein angeregter Popcorn-Prozess.
+- Dieselbe Mischung plus 200 auf [10, 14] gleichverteilte Punkte bleibt reversionär, auch im gleichverteilten Endstück und auch nach einer Zufallspermutation der 1.200 Punkte.
+- Eine Stichprobe aus N[2,65; 2,44], den Stichprobenwerten der zitierten Realzinsen, nach der Größe geordnet, zeigt von Tag 1 an keine Reversion.
+- Ein Trockenfluss kehrt immer zu null zurück, wie weit er in der Regenzeit auch abweicht, und ist damit reversionär. Die typische Randverteilung ist stark asymmetrisch, oft näherungsweise eine Gamma-Verteilung, mit Spielraum für die Nullen. Eine quadrierte Gauß-Variable ist chi-quadrat-verteilt und damit ebenfalls gamma-verteilt.
+- Bei Normalverteilung ist die gesamte erwartete offenbarte Reversion 0,8 Standardabweichungen. In der Standardnormalstichprobe von 1.000 Werten als Reihe sind 74 Prozent der Bewegungen reversionär, die offenbarte Reversion 0,795 und die reine 0,95.
+- Die Student-t mit 5 Freiheitsgraden hat auf der Einheitsskala die erwartete offenbarte Reversion 0,95, wegen engerer Mitte und schwererer Schwänze. Bei Varianz 1 sinkt sie auf 0,74, unter die Standardnormale.
+- Bei der Cauchy-Verteilung sind die Reversionsmaße nicht definiert, weil die Momente nicht existieren.
+- Für die Aktie AA, adjustierte Tagesschlüsse 1987 bis 1990, wird das 75-Prozent-Resultat nicht erwartet, unter anderem weil die serielle Korrelation nicht adressiert ist. Die Aufteilung der Abweichung auf die einzelnen Annahmeverletzungen ist unerledigt.
+- Nur lagebereinigt, effektiv 10 Börsentage und Median, sind 58 Prozent der Bewegungen reversionär, deutlich unter 75 Prozent. Als Median der bereinigten Reihe dient 0. Konstruktionsbedingt liegt er nahe null, und die Wahl hält das Verfahren operativ.
+- Weitere Fenster bis 20 Börsentage und der lokale Mittelwert statt des Medians liefern Anteile zwischen 55 und 65 Prozent. Mindestens eine Annahme des Theorems ist für die lokal lagebereinigte Reihe verletzt.
+- Weder die prognostizierte Abwärtsreversion über dem lokalen Median noch die Aufwärtsreversion darunter ist bei AA im Durchschnitt profitabel. Die Summe ist minus 31,95 Dollar auf 962 Trades der Aktie im Bereich 15 bis 30 Dollar.
+- Die aus Preis minus lokalem Median gerechnete gesamte offenbarte Reversion ist 597,79 Dollar geteilt durch 990, also 0,60 Dollar je Tag. Auf der medianbereinigten Reihe selbst sind es 70,17 Dollar, weniger als ein Achtel des iid-Modells.
+- Die reine Reversion der medianbereinigten AA-Reihe ist 191,44 Dollar an 562 Tagen. Aus den Rohpreisen mit Signalen der bereinigten Reihe sind es 117,74 Dollar, 60 Prozent davon.
+- Die lokal bereinigte AA-Reihe hat starke Autokorrelation auf einem und auf zwei Tagen. Das erklärt vermutlich den größten Teil der Lücke zu den theoretischen 75 Prozent.
+- An der stationären Normalstichprobe verschiebt die Medianbereinigung über die vorangehenden 10 Punkte den Anteil von 74 auf 77 Prozent, die reine Reversion von 952 auf 900 und die offenbarte von 794 auf 753. Mit Rohpreisbeträgen steigt die reine Reversion auf 906, bleibt unter 952, und die offenbarte fällt auf 733.
+- Im AR(1) mit r gleich 0,71 sind 62 Prozent der Bewegungen reversionär, die offenbarte Reversion ist 315 gegen theoretisch 592 aus der Randverteilung, die reine 601. Nach Medianbereinigung, Fenster 10: 65 Prozent, offenbarte Reversion 342, reine 605.
 
 ## Unterschiedliche Quellenpositionen
 
 - Die Aussage, ein Stop-Loss senke immer die Performance von Mean-Reversion-Strategien, ist durch Survivorship Bias verzerrt.
 - Genauer senkt er die Performance, solange die Preise mean-reverting bleiben, und verbessert sie, wenn ein Regimewechsel zum Trend einsetzt.
 - Jede erfolgreich gebacktestete Mean-Reversion-Strategie trägt diesen Bias und zeigt bei aufgezwungenem Stop-Loss schlechtere Backtest-Performance.
+- Zwei Zitate einer großen, erfolgreichen Wall-Street-Firma sind logisch falsch: die Verteilung nominaler Zinsen zeige keine Mean Reversion und ähnele keiner Normalverteilung; reale Zinsen erschienen normalverteilt und hätten deshalb Mean Reversion. Eine explizite Definition fehlt, und Randverteilungen der Renditen definieren Mean Reversion nicht im üblichen Sinn.
+- Das Histogramm der zehnjährigen Anleiherenditen seit 1953, überschrieben „A Double Humped Distribution“, wurde so gelesen, als könne eine offensichtlich nichtnormale Randverteilung nicht reversionär sein. Das Histogramm hat mehrere Moden, und eine reversionäre Reihe kann extrem bimodal sein.
+- Das Katastrophenmodell ist eine plausible Darstellung des derzeit Bekannten, aber kein formales Modell, aus dem Vorhersagen folgen; Arnold zufolge sind Schlüsse zum Verhalten von Börsenteilnehmern nur heuristisch, und der Autor stuft das Modell ebenfalls als heuristisch ein.
+- Arnold zufolge senken Artikel zur Katastrophentheorie die Ansprüche an Strenge und Neuheit scharf, und in der Mehrzahl ernsthafter Anwendungen war das Ergebnis schon vor der Katastrophentheorie bekannt.
 
 ## Eigene Erkenntnisse
 

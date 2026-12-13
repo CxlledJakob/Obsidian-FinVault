@@ -127,6 +127,13 @@ aktualisiert: 2026-12-13
 - Kointegration und Korrelation sind verschiedene Dinge. Kointegration betrifft das langfristige Verhalten der Preise von zwei oder mehr Aktien, Korrelation das kurzfristige Verhalten ihrer Renditen.
 - Zwei oder mehr nichtstationäre Preisreihen lassen sich zu einer stationären kombinieren, wenn sie kointegrieren.
 - Kointegration gehört neben Stationarität zum Standardwerkzeug der Statistical Arbitrage, wie dieses Buch sie behandelt.
+- Kointegration heißt hier, dass zwei oder mehr Reihen einzeln nichtstationär sind, ihre Differenz, im Spread-Kontext der Spread, aber stationär ist, wobei stationär als in gutem Maß durch eine Autoregression angenähert verstanden wird.
+- Diese Differenz muss nicht die erste Differenz sein; sie wird gut durch eine Autoregression modelliert.
+- Die Struktur ist Spread-Modellierern vertraut und sitzt in multivariaten ARIMA-Formen, die auch gleichzeitige und verzögerte Rückkopplungen abbilden können.
+- Kointegrationsmodelle sollen auf defaktorisierten Renditen wenig wert sein, weil die gemeinsamen Faktoren in der Defaktorisierung entfernt worden sein sollen.
+- Aktienpreisreihen sind nicht stationär, und Spreads sind es typischerweise auch nicht; nach dynamischer Anpassung an lokale Schätzungen von Lage und Varianz lässt sich Stationarität näherungsweise herstellen.
+- Struktur ist in den einzelnen Preisreihen schwer zu finden, in der Differenz, dem Spread, leichter; die Erweiterung der Kointegration auf lokal definierte Reihen wird lokal kointegriert genannt.
+- In diesem Sinn einer informierten dynamischen Näherung hat der 75-Prozent-Satz leitende Gültigkeit für den modellbasierten Handel.
 
 ## Funktionsweise
 

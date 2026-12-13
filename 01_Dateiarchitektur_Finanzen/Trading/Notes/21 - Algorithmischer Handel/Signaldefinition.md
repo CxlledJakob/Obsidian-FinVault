@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Signaldefinition
@@ -38,6 +38,14 @@ aktualisiert: 2026-11-29
 - Das Signal der VX-Kalenderspread-Strategie ist das Verhältnis aus Back- und Front-Kontrakt.
 - Gleitender Durchschnitt und Standardabweichungen dieses Verhältnisses verwenden einen Lookback von 15 Tagen.
 - Das Signal der ES-VX-Strategie ist die Abweichung des Portfoliowerts um mindestens eine Standardabweichung der Residuen, die im Trainingsset bestimmt wurden.
+- Im Beispiel der verrauschten Reihe signalisiert der Cuscore bis Zeitpunkt 15 eine hohe Wahrscheinlichkeit einer Trendzunahme und eine oder zwei Perioden später praktische Sicherheit.
+- Die modifizierte Cuscore-Statistik lautet Q als Summe der Terme (yt minus β̂t mal t) mal t, wobei β̂t der geschätzte aktuelle Steigungskoeffizient ist.
+- In den Beispielen mit konstantem bekanntem Trend wurde der Koeffizient β im Cuscore auf 1,0 gesetzt; Finanzreihen liefern diese Änderungsrate nicht fertig mit.
+- Liegt keine Steigungsänderung vor, ist Q identisch null; der Wendepunkt im Cuscore zeigt das Eintreten der Änderung.
+- Wird statt der wahren Steigungen durchgehend 1,0 unterstellt, zeigt der Cuscore zusätzlich, dass die Reihe mit kleinerer Steigung als unterstellt beginnt und zu einer größeren wechselt.
+- Katastrophenbewegungen werden fünf Zeitschritte nach Beginn identifiziert, und die Trendschätzung schließt mindestens die fünf jüngsten Beobachtungen aus.
+- Der Cuscore für das Ende sucht einen Spike in der Gegenrichtung des Katastrophenaufbaus, und ein Spike darf eine oder zwei Perioden umfassen.
+- Die lokale Steigung β̂t gleich 0,25 mal (EWMA zum Zeitpunkt t minus EWMA zum Zeitpunkt t minus 4) zeigt die Änderung ohne die Trägheit des EWMA-Cuscore, verschlechtert sich bei bescheidenem Rauschen aber erheblich.
 
 ## Funktionsweise
 
@@ -115,6 +123,12 @@ aktualisiert: 2026-11-29
 - Dual Momentum Sector Rotation ist vollständig in Aktiensektoren, solange absolutes Momentum keinen Abwärtstrend des US-Aktienmarktes anzeigt, und wechselt dann das gesamte Vermögen in den Barclays Capital U.S. Aggregate Bond Index. Die Sektoren selbst werden nach relativer Stärke gleichgewichtet ausgewählt.
 - Global Balanced Momentum wählt auf der Festzinsseite das über die Lookback-Periode stärkste Instrument aus Long Treasuries, globalen Staatsanleihen, US-High-Yield und 90-Tage-Treasury-Bills. Dieselbe Regel kann bei schwachen Aktien auch den Aktienanteil dorthin legen.
 - Das Absolute-Momentum-Signal verlangt nur zu prüfen, ob die Renditen gegenüber Treasury Bills im vorangegangenen Jahr gestiegen oder gefallen sind.
+- Die ersten Regeln für Paare sind mathematische Ausdrücke des sichtbaren Spread-Bildes, ohne einen erklärenden Prozess.
+- Für einen Spread von minus 2 bis 6 Dollar, wie CAL gegen AMR, lautet das Signal: die Wette eingehen, wenn der Spread 4 Dollar ist, und sie auflösen, wenn er 0 Dollar ist.
+- Das Paarsignal lautet: die niedriger notierte Aktie kaufen und die höher notierte leerverkaufen, wenn der Spread weit ist, und die Positionen auflösen, wenn der Spread sich schließt.
+- Regel 2 ändert das Signal am engen Spread: nicht auflösen, sondern Long und Short umkehren, sodass immer eine Position offen ist.
+- Regel 3 definiert ein zweites Signal: eine weitere Wette auf die Schrumpfung, sobald der Spread auf 6 Dollar steigt.
+- Die Grundwette ist die Konvergenz, nachdem die Preise eines historisch ähnlichen Paares auseinandergelaufen sind.
 
 ## Risiken und Grenzen
 

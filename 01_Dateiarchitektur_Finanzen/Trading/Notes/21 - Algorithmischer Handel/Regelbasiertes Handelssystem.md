@@ -236,6 +236,34 @@ aktualisiert: 2026-12-13
 - Die zweite Art mechanischer Prognose baut Indizes wirtschaftlicher Faktoren, etwa Geldzinsen, Waggonladungen und Stahlproduktion, und leitet bevorstehende Marktänderungen aus einer jüngsten Änderung dieser Indizes ab. Werden die Indizes gezeichnet, nimmt die Prognose die Form des Chartlesens an.
 - Die Plausibilität des Chartlesens kommt nach Graham weitgehend von der Spielmaxime, Verluste kurz zu schneiden und Gewinne laufen zu lassen. Sie verhindert gewöhnlich plötzliche große Verluste und erlaubt manchmal einen großen Gewinn. Das Ergebnis ist eher besser als das planlose Folgen von Markttipps.
 - Die Kardinalregel, Verluste zu kürzen und Gewinne zu sichern, indem man bei einsetzendem Rückgang verkauft, führt zum regen Handel. Die Kosten von Kauf und Verkauf werden dadurch in der Summe stark nachteilig. Geschäfte aus der Wertpapieranalyse sind gewöhnlich vom Anlagetyp und brauchen diesen Handel nicht.
+- Die einfachen Regeln, die zuerst in den späten 1980er-Jahren angewandt wurden, waren wirksam; ihr statistischer Gehalt beschränkte sich auf die Messung der Variationsspanne, ohne Verteilungsuntersuchung, Modellformulierung, Schätzung, Fehleranalyse oder Prognose, bevor die Beobachtung ausgebeutet wurde.
+- Verteilung, Modell, Schätzung, Fehleranalyse und Prognose folgten, nachdem die Gewinne sich häuften; zusammen mit Handelserfahrung an historischen Daten ergaben sie Einsicht in die Feinheiten der ausgenutzten Kursbewegungen und in die Marktkräfte der wiederkehrenden Gelegenheiten.
+- Kapitel 3 erweitert die Modellierung von einfachen Beobachtungsregeln für Paare auf formale statistische Modelle für allgemeinere Portfolios.
+- Mehrere gängige Zeitreihenmodelle werden beschrieben; der Schwerpunkt liegt auf gewichteten gleitenden Durchschnitten am einen Ende der Komplexität und auf der Faktorenanalyse am anderen.
+- Volatilitätsmodellierung und stochastische Resonanz werden in Kapitel 3 und Kapitel 6 gesondert behandelt; sonst geht die Diskussion im Prozess der Mittelprognose auf.
+- Der Satz aus Kapitel 4 beleuchtet, wie häufig Preisbewegungen vorkommen, die sich mit diesen einfachen Regeln ausbeuten lassen, und dient der Prüfung, ob Ergebnisse aus der Brillanz des Modellierers stammen oder aus längst öffentlicher struktureller Dynamik.
+- Computerprogramme verwalten nach Kapitel 10 über 60 Prozent der US-Aktiengeschäfte untereinander, und zum großen Teil haben die Algorithmen die Marktvolatilität aufgezehrt.
+- Der Handel ist von der NYSE-Parkettfläche auf interne Börsen gewandert, in Gestalt von Computeralgorithmen großer Brokerhäuser und Investmentbanken; der Wandel ist langsam, massiv und nicht aufzuhalten.
+- Eine strukturelle Folge, gespeist auch vom technischen Fortschritt der Kreditmärkte und von ETFs, ist die Neubildung von Preisverhaltensmustern durch das Zusammenwirken von Computeralgorithmen als Agenten der Aktiengeschäfte; zugleich ändern sich SEC-Vorschriften und NYSE-Regeln.
+- Modelle können nützlich sein, auch wenn sie falsch sind; die Struktur der Fehler, also der Abweichungen zwischen Beobachtung und Modellprognose, zeigt die Art des Falschseins, und den Nutzen eines Modells zu erhalten ist ein Thema des Buches.
+- Pole spricht absichtlich von Regeln und nicht von einem Modell: es wird kein Prozess zur Erklärung des Verhaltens ausgearbeitet, sondern nur auffällige Muster beschrieben. Die frühen Regeln waren mehrere Jahre außerordentlich profitabel.
+- Regel 1 für den CAL-AMR-Spread von minus 2 bis 6 Dollar: bei 4 Dollar die Spread-Wette eingehen und bei 0 Dollar auflösen. Daraus entsteht in den Jahren 2002 und 2003 ein einziger Trade.
+- Regel 2 ersetzt das Auflösen durch die Umkehr der Positionen, nach Art des Turtle Trade. Eine Position wird immer gehalten, auf steigenden Spread aus der Tiefe oder fallenden Spread aus der Höhe, mit mehr Trades und mehr Gewinn ohne Mehrarbeit.
+- Regel 3 legt einen zweiten, gestuften Einstieg: eine weitere Wette, wenn der Spread 6 Dollar erreicht. Die doppelten Schrumpfungswetten steigern den Gewinn um 150 Prozent; die Umkehrwette von Regel 2 bleibt unverändert, und 2003 wurde die Position ins Jahr 2004 getragen.
+- Der Begriff Statistical Arbitrage wurde Anfang der 1990er-Jahre geprägt, als die eingesetzten Modelle technischer wurden und Paarhandel als Bezeichnung nicht mehr genügte.
+- Die Verfahren reichen vom einfachen Paarschema bis zu dynamischen nichtlinearen Modellen mit neuronalen Netzen, Wavelets und Fraktalen; viele Mustertechniken aus Statistik, Physik und Mathematik wurden erprobt und aufgegeben.
+- Algorithmen haben keine Emotionen. Der algorithmische Handel beschleunigt sich, Werkzeuge bieten inzwischen mehr als 20 Anbieter an. Beginnend mit Goldman Sachs Ende 2006 kamen mindestens zwei Angebote einer allgemeinen Hedgefonds-Nachbildung auf algorithmischem Weg an den Markt.
+- Elektronische Börsen haben die meisten von Menschen besetzten Handelsplätze der Welt bereits verdrängt.
+- Kapitel 11 beschreibt die Statistical Arbitrage als Phoenix aus dem Feuer der technischen Entwicklung des algorithmischen Handels. Neue, anhaltende Muster der Aktienpreisdynamik entstehen. Der in Kapitel 11 für 2005 entworfene Aufschwung ist eingetreten: seit mindestens Anfang 2006 steigt die Leistung der Praktiker, die die Änderungen 2003 bis 2005 durchgehalten haben, und neben neuen Mustern relativer Aktienpreise haben auch alte wieder Kraft.
+- Die Black Box von Morgan Stanley, 1985 unter Tartaglia gebaut, kaufte und verkaufte Aktien in Paaren. Die SEC sah darin früh ein Mittel, ungewöhnliche und möglicherweise illegale Preisbewegungen zu markieren, noch vor neuronalen Netzen.
+- Algorithmen sind formelhaft, stumpfsinnig konsistent und einfallslos, während die meisten Händler inkonsistent und ihren Modellen untreu sind.
+- Bei vielen algorithmischen Interaktionen können emergente Verhaltensweisen entstehen, die aus der Analyse der einzelnen Interaktion von Algorithmus zu Algorithmus nicht vorhersagbar sind.
+- Die Interaktion von Algorithmus zu Algorithmus und die wachsende Verwendung von Handelsalgorithmen anstelle direkten menschlichen Handelns sind beobachtete Tatsachen.
+- Die bislang beste Regel für das Ende einer Katastrophenwette kombiniert die Dauer und die Größe der katastrophischen Bewegung.
+- Eine Wette wird erst gemacht, wenn die prognostizierte Rendite eine festgelegte Mindestrendite, die Hurdle, erreicht.
+- Bei erhöhtem allgemeinem Risiko, gezeigt durch gestiegene Volatilität, wird diese Hurdle angehoben; die Regel gilt breit, wenn die Variation allgemein steigt und nicht auf bestimmte Sektoren oder Aktien fokussiert ist.
+- Länger in einem lokalen Trend zu warten ist ein Dauerkriterium statt eines Kriteriums der erwarteten Rendite.
+- Algorithmen werden von Menschen entworfen und kodiert, deshalb steckt die Regel, auf einen deutlichen Rückgang zu warten, in ihrem Verhalten, auch ohne dass sie Furcht haben.
 
 ## Funktionsweise
 
@@ -330,6 +358,20 @@ aktualisiert: 2026-12-13
 - Eine zweite Regel löst bereits bei wt = μw auf, wenn die Zielabweichung größer als η ist. Bei negativer Zielabweichung werden die Seiten getauscht: eine Aktie 1 short und γ Aktien 2 long. η hängt von Gebühren und Bid-Ask-Spreads ab.
 - Die Regel lautet, die stärksten 10 bis 30 Prozent der Aktien der letzten 6 bis 12 Monate zu kaufen, sie 1 bis 3 Monate zu halten und dann neu zu bewerten und zu rebalancieren.
 - Donchian veröffentlichte ab 1960 ein Trendfolgesystem aus 5- und 20-Tage-Durchschnitten und eine 4-Wochen-Kanalausbruchsmethode; Dennis lehrte den Turtles eine Version davon, Seykota entwickelte das erste großmaßstäbliche kommerzielle computergestützte Handelssystem.
+- Regeln 1 bis 3 behalten ihre Grundform, brauchen aber je Spread und je Epoche eine eigene Kalibrierung. Am 20-Dollar-Spread von CAL-AMR im Jahr 2000 sind die alten Schwellen 4 und 6 Dollar unbrauchbar.
+- Die automatische Kalibrierung nimmt Maximum und Minimum und eine Marge von 20 Prozent. Aus minus 2 und 7 Dollar werden Einstieg und Ausstieg 5 und 0 Dollar, aus 3 und 22 Dollar werden 18 und 7 Dollar.
+- Im Drei-Monats-Fenster ist die Short-Grenze das Maximum minus 20 Prozent der Spanne und die Long-Grenze das Minimum plus 20 Prozent der Spanne. Das ist ein Fünftel der Spanne und an jedem Tag nur aus öffentlicher Historie gerechnet.
+- Regel 2 auf diesen Grenzen über 2000 bis 2003, ohne das erste Quartal 2000, ergibt 19 Trades, 4 Verlierer und 15 Gewinner, mit Mark-to-Market-Verlusten auf beiden Seiten vor dem Gewinn am Ende des Trades.
+- Regel 4: bei einem Anstieg weit genug über das Mittel, etwa k Standardabweichungen, den Spread verkaufen, bei einem entsprechenden Rückgang kaufen, und auflösen, wenn der Spread zum Mittel zurückkehrt.
+- Der Popcorn-Prozess yt gleich It mal sin(t), It gleich 1 oder minus 1, ersetzt den Sinus yt gleich sin(t) als Archetyp. Der Turtle Trade macht im Bild einen Trade mit 2 Dollar, der Ausstieg am Mittel vier Trades mit 4 Dollar und Zeiten ohne Kapital. Viele spätere Modelle folgen dieser Rückkehr zum Mittel. Stochastische Resonanz ändert den Ausstieg von Regel 4.
+- Früh war jedes Paar innerhalb einer groben Branchengruppe ein Kandidat. Barra-Modelle maßen die Faktorexposures des gebauten Portfolios, der Ausgleich lag außerhalb des Paarbuchs.
+- Der frühe Korrelationsfilter rechnete zum Beispiel zwei Jahre Tagesdaten und behielt nur Paare über einem Minimum, unter der Annahme, vergangene Korrelation sage künftige voraus.
+- Der Wendepunktalgorithmus nutzt im General-Motors-Beispiel 20 Tage für die lokale Volatilität, den Annualisierungsfaktor 16 und 30 Prozent dieser Volatilität als Qualifikation. 25 und 20 Prozent lockern das Kriterium.
+- Credit Suisse First Boston sucht Fenster fester Breite und die Bollinger-Bandbreite mit dem höchsten simulierten Gewinn. Goldman Sachs, Reynders Gray und Lehman Brothers bieten Ähnliches. Allein auf diese flache Analyse zu setzen ist gefährlich. Werkzeuge für Wendepunkte und Korrelationen zwischen Ereignissen sind kommerziell nicht bekannt.
+- Regelsätze ohne explizite Prognosefunktion bauen zuerst das Portfolio und sichern danach die gemessenen Faktorexposures getrennt ab. Andere legen Exposure und Renditeprognose direkt in die Konstruktion, einschließlich des Defactor-Modells.
+- Die operative Zielfunktion maximiert p′f minus k p′Σp und zieht Markt- und Sektorneutralität sowie Market Impact der Umschichtung p minus c ab.
+- Als rohe Standardabweichungsregeln eine erwartete Traderendite unter den Transaktionskosten lieferten, bei sinkender Volatilität etwa der Versorger nach Gatev und anderen, behob eine Untergrenze der Mindestrendite das Problem und wurde später ein Risikowerkzeug.
+- In den späten 1980er- und frühen 1990er-Jahren war der praktische Wert der technischen Feinheiten gering, weil die Reversion so groß war, dass gute Renditen nur durch absichtlich schlechte Praxis ausblieben. Die Bereinigung der Preise um Unternehmenereignisse, einschließlich Dividenden und Splits, bleibt dagegen entscheidend für die Gewinnrechnung der Regeln.
 
 ## Risiken und Grenzen
 
@@ -354,6 +396,9 @@ aktualisiert: 2026-12-13
 - Evidence-based Technical Analysis hat als wichtigste Grenze, dass kontrollierte Experimente nicht möglich sind. Technische Analyse ist zwangsläufig eine Beobachtungswissenschaft, die neues Wissen in der Historie suchen muss.
 - Quant bleibt Randaktivität, weil Anwender glauben, dem Modell etwas hinzufügen zu können, weil das Modell eine bekannte Fehlerrate hat und die eigene unbekannt bleibt, weil 18 von 20 um ihren Platz fürchten, weil ein zwanzigjähriger Prozess kaum verschrottet wird und weil Black-Box-Vorwürfe den Verkauf erschweren.
 - Für das monatliche Rebalancing der Momentum-Portfolios und der Benchmark-Portfolios sind keine Transaktionskosten abgezogen.
+- Handelsmodelle auf Popcorn- und Katastrophendynamik haben unbestreitbare Track Records; das belegt die Wirksamkeit, nicht eine Theorie, warum die Muster so sind.
+- Für die Vorschrift der Handelsregel zum Ende einer Katastrophe bleibt viel Raum zur Verbesserung.
+- Das neue Paradigma ist noch unausgeformt und mischt eine fortgesetzte Variante des alten Reversionsparadigmas bei steigender Interstock-Volatilität mit dem neuen Trend- und Umkehrparadigma.
 
 ## Beispiele
 

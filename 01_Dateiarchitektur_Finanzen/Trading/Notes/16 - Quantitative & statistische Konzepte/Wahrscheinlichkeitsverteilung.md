@@ -682,6 +682,41 @@ aktualisiert: 2026-12-13
 - Der Repräsentativitätsbias, eingeführt bei Ritter 2003, legt auf die jüngste Erfahrung zu viel und auf den langfristigen Durchschnitt zu wenig Gewicht. Nach einem großen Verlust werden Parameter so geändert, dass das geänderte System diesen Verlust vermieden hätte. Das kann einen anderen großen Verlust einladen oder Gewinngelegenheiten streichen. Die geänderte Fassung ist über eine ausreichend lange Backtest-Periode zu prüfen, nicht nur über die letzten Wochen.
 - Die Abwägung von hohem Hebel und hohem Beta setzt gaußsche Renditeverteilungen voraus.
 - Die tatsächlichen Renditeverteilungen haben dicke Ränder. Unter dieser Abweichung von der Gauß-Annahme ist zu viel Hebel auf gewöhnlich niedrig-beta Aktien riskant.
+- Viele nehmen bei Standardabweichungen eine zugrunde liegende Normalverteilung an, oft ohne es zu merken, und setzen Mittel plus oder minus eine Standardabweichung mit Zwei-Drittel-Wahrscheinlichkeit und plus oder minus zwei Standardabweichungen mit 95 Prozent gleich.
+- Finanzdaten sind typischerweise nicht normal, mit Asymmetrie und deutlich mehr Beobachtungen mehrere Standardabweichungen vom Mittel. Diese schweren Ränder sind schwer nur gegenüber der Normalverteilung, nicht gegenüber dem, was in Finanzdaten typisch ist.
+- Schwanzflächen der Normalverteilung führen häufig zu Fehlrechnung und gewöhnlich zur Unterschätzung des Risikos.
+- Die meisten Fehler dieser Art lassen sich vermeiden, indem die empirische Verteilung, die Daten selbst, benutzt wird statt angenommener mathematischer Formen.
+- Die Passung einer Normalkurve an einen Datensatz lässt sich einfach prüfen, um die Genauigkeit der Wahrscheinlichkeiten für Intervalle im Schwanz oder in der Mitte zu beurteilen. Kapitel 5 zeigt das an der Reversion von Preisreihen.
+- Für die üblicherweise angenommene Normalverteilung sind Mittel und Standardabweichung die definierenden Kennzahlen.
+- Perzentile der Spread-Verteilung fortzuschreiben, etwa das zwanzigste und das achtzigste, ist ähnlich robust, wird aber selten gesehen. Operativ ist das in den einfachen Regeln ohne praktische Bedeutung; größere Bedeutung hat es, wo die Asymmetrie der Verteilung merkantile Folgen hat.
+- Nur ein Ergebnis macht eine Prognose vollständig richtig. Unendlich vielen möglichen Ergebnissen entsprechen Chancen von unendlich zu eins gegen die Richtigkeit. Die Prognosevarianz beschreibt das durchschnittliche Verhalten, nicht den einzelnen Fall.
+- Zwischen der Standardabweichung einer Verteilung und ihrer Spannweite gibt es keine eindeutige Beziehung.
+- Der 75-Prozent-Satz nimmt eine Folge unabhängig identisch verteilter stetiger Zufallsvariablen mit Träger auf den nichtnegativen reellen Zahlen und Median m an.
+- Die maßgebende Wahrscheinlichkeit ist die einer Konjunktion, nicht einer bedingten Wahrscheinlichkeit: wie oft Spread morgen und die Lage von heute zum Median zugleich die prognostizierte Richtung erfüllen.
+- Bedingt ist die Wahrscheinlichkeit, dass der nächste Wert kleiner ist gegeben der heutige liegt über dem Median, gleich 3/4; der Median teilt die Zeit in zwei Hälften, deshalb sind über alle Wetten drei Viertel richtig.
+- Die Stetigkeit ist entscheidend, der Satz gilt für diskrete Variablen nicht.
+- Bei Unabhängigkeit sind die Konturen der gemeinsamen Verteilung von Pt und Pt−1 symmetrisch um die Gerade Pt = Pt−1, unabhängig von der genauen Form der Randverteilung; eine symmetrische Dichte ist nicht nötig.
+- Der Fehler im GARCH wird als normal mit Mittel 0 und Varianz ht angenommen; TGARCH setzt stattdessen eine Student-t, damit große Abweichungen glatter wirken.
+- Die Faktoren des Faktormodells werden als unabhängige normale Zufallsvariablen mit Mittel null und Varianz eins angenommen.
+- Reversion bleibt bei jeder Quellverteilung möglich, auch bei schweren Rändern; das wird im folgenden Kapitel ausgeführt.
+- Bei Unabhängigkeit sind die Konturen der gemeinsamen Verteilung von Pt−1 und Pt symmetrisch um Pt = Pt−1, ohne dass die Dichte selbst symmetrisch sein muss; der Median teilt jede Achse so, dass jeder Quadrant 25 Prozent trägt.
+- Die Symmetrie halbiert den linken unteren und den rechten oberen Quadranten in je 12,5 Prozent; die zwei nicht reversiven Regionen haben zusammen 25 Prozent, die reversive Vereinigung exakt 75 Prozent.
+- Analytisch ergibt jeder disjunkte Teil 3/8, die Summe ist 3/4; die Dichte ist die Ableitung der Verteilungsfunktion, und die Unabhängigkeit faktorisiert die gemeinsame Dichte in das Produkt der identischen Ränder.
+- Für diskrete Variablen mit zwei Werten und Wahrscheinlichkeit p ungleich 1/2 ist schon die Wahrscheinlichkeit, den Median zu überschreiten, nicht 1/2, und die Satzwahrscheinlichkeit 2p mal (1 minus p) erreicht höchstens 1/2.
+- Der Träger muss nicht die nichtnegative Halbgerade sein. Bei symmetrischer Dichte ist der Drehpunkt der Mittelwert, falls er existiert; die Cauchy-Verteilung hat keinen Erwartungswert, wohl einen Median, und der Satz gilt. Sie wird manchmal für tägliche Preisbewegungen verwendet.
+- Korrelation null kann Unabhängigkeit ersetzen. Die Erweiterung auf echte Korrelation verlangt, dass eine Linearkombination die Randverteilung behält, was für Normalverteilung und bivariate Student-t gilt, nicht allgemein; perfekte Korrelation macht das Ergebnis ungültig.
+- Unabhängige zufällige Varianzen aus einer Invers-Gamma-Verteilung bei normaler bedingter Verteilung erzeugen eine Student-t als Randverteilung, und die 75-Prozent-Regel bleibt gültig; jede reguläre stetige Form genügt, eine geschlossene Formel ist nicht nötig.
+- Wechseln die erzeugenden Verteilungen von Tag zu Tag, gilt die Regel im Durchschnitt, wenn jeder paarweise Übergang gleich oft in beide Richtungen vorkommt; ein einzelner Übergang mit Regionswahrscheinlichkeit p größer als 1/8 liefert 100 mal (1 minus 2p) Prozent und damit weniger als 75 Prozent.
+- Für die nicht reversive Region 1 gilt bei zwei beliebigen stetigen unabhängigen Verteilungen eine Wahrscheinlichkeit echt zwischen 0 und 1/4.
+- Die Wahrscheinlichkeit mindestens einer Bewegung zum Median in den nächsten n Tagen, n von 1 bis 20, wird unter täglicher Unabhängigkeit aus der Binomialverteilung berechnet; die Ein-Tages-Wahrscheinlichkeit ist 0,75, gezeichnet werden zusätzlich 0,25, 0,35 und 0,5.
+- Die Form der Randverteilung allein sagt nicht, ob eine Reihe mean-reverting ist. Zeitreihen mit Randverteilungen beliebiger Form können reversionär sein, und jede Randverteilung kann von einer reversionären Reihe gezeigt werden.
+- Eine normale Randverteilung kann mit einer Reihe ohne jede Reversion einhergehen, etwa wenn die Stichprobe nach der Größe geordnet wird. Sie prädisponiert nicht zu Mean Reversion.
+- Ob die Randverteilung einhöckrig oder zweihöckrig ist und ob sie einen schweren rechten Schwanz hat, ist für Mean Reversion unerheblich. Entscheidend ist die zeitliche Struktur.
+- Eine reversionäre Reihe braucht keine symmetrische Verteilung wie die Normalverteilung.
+- Im stationären Modell wird der Preis jeden Tag unabhängig aus derselben stetigen Verteilung gezogen. Für einen Preis über dem Median ist die Wahrscheinlichkeit eines kleineren Folgewerts der Wert der Verteilungsfunktion an diesem Preis.
+- Das Integral der Verteilungsfunktion gegen die Dichte vom Median bis unendlich ergibt 3/8. Mit der Seite unter dem Median folgt, dass Reversion in 75 Prozent der Zeit auftritt, unabhängig von der Form der Verteilung.
+- Der Anteil reversionärer Bewegungen ist keine Funktion der Verteilung der zugrunde liegenden Zufälligkeit. Unterschiede in echten Reihen zeigen Unterschiede der zeitlichen Struktur jenseits der Zufallskomponente.
+- Nähe zum Zentrum auf der Preisskala und in Perzentilen ist nur bei symmetrischer Dichte dasselbe.
 
 ## Funktionsweise
 
@@ -749,6 +784,15 @@ aktualisiert: 2026-12-13
 - In effizienten Märkten ist der Anpassungskoeffizient λ gleich 1. Bei 0 kleiner λ kleiner 1 bleibt ein handelbarer Rest des Windfalls. λ kleiner 0 ist eine vollständige Fehldeutung und kann einen Windfall größer als ω eröffnen. λ größer 1 ist eine Überreaktion mit möglichem Windfall in der Gegenrichtung. Die Empirie legt λ nahe 1, geprüft an Gewinnmeldungen und Splits.
 - Die univariate Schwellensimulation erzeugt zuerst eine Trajektorie der Hazard Rate und dann eine davon unabhängige standard-exponentialverteilte Schwelle; in der Abbildung liegt die Schwelle bei etwa 0,44 und die zugehörige Ausfallzeit bei etwa 6,59.
 - Operative Zeit ist die kumulative Hazard: c Einheiten operativer Zeit entsprechen Γ hoch −1 von c Einheiten Kalenderzeit. Der Begriff spielt in der Versicherungsmathematik eine wichtige Rolle.
+- Unter täglicher Unabhängigkeit ist die Zahl der Reversionstage in den nächsten k Tagen binomial mit Erfolgswahrscheinlichkeit 0,75. Die Wahrscheinlichkeit mindestens eines Erfolgs ist 1 minus 0,25 hoch k.
+- Wird die Unabhängigkeit gelockert, gilt diese Binomialverteilung nicht. Die Abweichung hängt von der zeitlichen Struktur ab.
+- Ist X normal mit Mittel µ und Varianz σ², dann ist die bedingte Verteilung gegeben X kleiner als µ die Halbnormalverteilung. Deren Erwartungswert ist 2σ geteilt durch die Wurzel aus 2π, und die gesamte erwartete offenbarte Reversion ist 0,8σ.
+- Für die Normalverteilung ist die erwartete reine Reversion das Doppelte des Integrals des invers quadrierten Mills-Verhältnisses über die halbe reelle Gerade. Das Mills-Verhältnis ist (1 minus F(x)) geteilt durch f(x). Eine geschlossene Form fehlt.
+- Bei symmetrischer Dichte sind die erwarteten Reversionsbeträge von über und von unter dem Median gleich, und die direkten Terme im heutigen Preis heben sich auf.
+- Ist log X normal mit Mittel µ und Varianz σ², dann ist X lognormal mit Mittel exp(µ plus σ²/2), Varianz exp(2µ plus σ²) mal (exp(σ²) minus 1) und Median exp(µ).
+- Die gesamte erwartete offenbarte Reversion der Lognormalverteilung ist exp(µ plus σ²/2) mal [1 minus Φ von minus σ]. Φ ist die Verteilungsfunktion der Standardnormalverteilung.
+- Der Erwartungswert der bei X0 gestutzten Lognormalverteilung ist µX mal (1 minus Φ(U0 minus σ)) geteilt durch (1 minus Φ(U0)), mit U0 gleich (log X0 minus µ) geteilt durch σ. Für die Stutzung am Median ist U0 gleich 0, und der bedingte Erwartungswert ist 2µX mal [1 minus Φ von minus σ]. Die offenbarte Reversion ist dieser Wert minus µX.
+- Bei inhomogener Varianz ist die Familie der Verteilungen fest, und nur die Varianz des jeweils gezogenen Mitglieds ist unsicher.
 
 ## Voraussetzungen
 
@@ -792,6 +836,7 @@ aktualisiert: 2026-12-13
 - Samuelson (1971) zeigt, dass bei endlichem n Klassen von Nutzenfunktionen existieren, für die die Maximierung des geometrischen Mittels keine gute Näherung ist, und Klassen, für die keine uniforme Strategie optimal ist.
 - Jede Schätzung der Verlustverteilung beruht auf Vergangenheitsdaten und ist von begrenztem Nutzen, wenn sich die Gesetze der Märkte ändern; selbst in stationärer Umgebung ist die genaue Schätzung schwierig, besonders bei großen Portfolios, und viele Systeme nutzen grobe Modelle mit unhaltbaren Normalannahmen.
 - Der Fokus auf Verlustverteilungen erleichtert den Anschluss an die Statistik, die Tail-Schätzungen für den oberen Rand darstellt, und an die versicherungsmathematische Risikotheorie, die eine Theorie positiver Zufallsvariablen ist.
+- Die Tagespreise von AA sind nicht unabhängig und nicht aus derselben Verteilung. Selbst nach lokaler Bereinigung von Lage und Streuung bleibt serielle Korrelation, und der Anteil reversionärer Bewegungen liegt bei 55 bis 65 Prozent statt bei 75 Prozent.
 
 ## Beispiele
 
@@ -887,6 +932,22 @@ aktualisiert: 2026-12-13
 - Bei 34 Fonds zwischen 1954 und 1963 dominierte keiner den Dow Jones Industrial Index. Der Index zeigte Second-Degree Stochastic Dominance über sechs Fonds und Third-Degree Stochastic Dominance über neun.
 - In der gemeinsamen Tabelle ist P(X = 100 Dollar) = 0,40, P(X = 200) = 0,60 und P(Y = 10) = P(Y = 500) = 0,50. Gegeben X = X1 ist P(Y1) = 0,30/0,40 = 0,75 und P(Y2) = 0,10/0,40 = 0,25. P(X1|Y2) = 0,10/0,50 = 0,20. P(X1 und Y1) = 0,30.
 - Tritt Y1 in irgendeinem Fall auf, ist P(Y1) = P(Y1, X1) + P(Y1, X2) = 0,3 + 0,2 = 0,5.
+- Liegt der Spread an acht von zehn Tagen genau auf dem Median, greift die Prognose nur in 20 Prozent der Zeit, und der Anteil richtiger Ergebnisse an allen Tagen ist 3/20.
+- Die Hoch-Tief-Spanne des Front-Bond-Futures 1990 bis 1994 ist stark schief; trotz dieser Schiefe liegen die empirischen Quoten nahe bei 75 Prozent.
+- Die Normal-invers-Gamma-Simulation von 1.000 Werten trifft die Richtung des Medians in 75,37 Prozent der Ein-Tages-Schritte, passend zur überlagerten Student-t-Dichte.
+- Eine Mischung aus je 500 Ziehungen N[4,5; 1] und N[8,5; 1] kann als Zeitreihe stark reversionär sein und den Abschnittsmittelwert fortlaufend kreuzen.
+- Dieselbe Mischung plus 200 auf [10, 14] gleichverteilte Punkte bleibt reversionär, auch nach einer Zufallspermutation aller 1.200 Werte.
+- Eine nach der Größe geordnete Stichprobe aus N[2,65; 2,44] zeigt keine Reversion. Das sind die Stichprobenwerte der zitierten Realzinsen.
+- Der Trockenfluss ist reversionär und typischerweise stark asymmetrisch. Oft passt eine Gamma-Verteilung, mit Spielraum für die Nullen. Eine quadrierte Normalvariable ist chi-quadrat- und damit gamma-verteilt.
+- Das Histogramm der zehnjährigen Anleiherenditen seit 1953 ist mehrgipflig. Daraus folgt nicht, dass die Reihe nicht reversionär sein kann.
+- Die Student-t mit 5 Freiheitsgraden hat auf der Einheitsskala die Varianz 5/3, weil die Varianz Skala mal Freiheitsgrade durch Freiheitsgrade minus 2 ist. Schwerere Ränder und eine eingeschnürte Mitte heben die erwartete offenbarte Reversion auf 0,95, über die 0,8 der Standardnormalen. Bei Varianz 1, Skala 3/5, liegt sie bei 0,74.
+- Die Cauchy-Verteilung ist die t-Verteilung mit einem Freiheitsgrad. Ihre Momente existieren nicht, daher auch nicht die erwartete Reversion. Eine gestutzte Cauchy wird besser im Rahmen der t-Verteilung verfolgt.
+- In der Standardnormalstichprobe von 1.000 Werten als Reihe sind 74 Prozent der Paarbewegungen reversionär, die offenbarte Reversion 0,795 und die reine 0,95.
+- Im Spezialfall µ gleich 0 und σ gleich 1 ist der Mittelwert der ungestutzten Lognormalverteilung die Wurzel aus e, die Varianz e mal (e minus 1) und der Median 1. Φ von minus 1 ist 0,15865, der Mittelwert der am Median gestutzten Verteilung 2,774.
+- Eine Stichprobe von 1.000 Ziehungen aus dieser Lognormalverteilung, Median abgezogen, liefert 1,08 bei theoretisch 1,126. Als Zeitreihe ist die reine Reversion 1,346.
+- Für Normalverteilung und Student-t mit 3 Freiheitsgraden ist der Median der sinnvolle Konditionierungspunkt. Über dem 60. Perzentil, und symmetrisch unter dem 40., ist die erwartete Preisänderung kleiner als über dem Median. Für seriell korrelierte Reihen wird erwartet, dass das nicht so bleibt.
+- Das Normal-inverse-Gamma-Beispiel für sequenziell unstrukturierte Varianzen liefert 0,21 offenbarte und 0,26 reine Reversion je Tag.
+- Der AR(1) mit r gleich 0,71 hat normalverteilte Störungen. Die theoretische offenbarte Reversion aus der empirischen Randverteilung, 592, ignoriert die serielle Struktur und ist fast doppelt so hoch wie der tatsächliche Wert 315.
 
 ## Unterschiedliche Quellenpositionen
 

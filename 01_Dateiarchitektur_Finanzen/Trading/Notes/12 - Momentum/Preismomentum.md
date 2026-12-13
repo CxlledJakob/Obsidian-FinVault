@@ -262,6 +262,16 @@ aktualisiert: 2026-12-13
 - Wettbewerb unter Händlern verkürzt tendenziell die optimale Haltedauer eines Momentum-Trades.
 - Die Schätzung dieser optimalen Haltedauer kann fehleranfällig sein, weil es nur wenige Signale gibt.
 - Ausstiegssignale sollen für Momentum anders gebildet werden als für Mean Reversion. Ein Stop-Loss kann zu Momentum passen, zu Reversal nicht.
+- Muster der Aktienkursbewegungen innerhalb des Handelstags zeigen Momentum und nicht Reversion.
+- Reversionsmuster innerhalb des Tages scheinen schwer vorherzusagen, treten spasmodisch für breite Portfolios auf, und die Vorläufersignale sind nicht leicht zu identifizieren.
+- Die Bewegung Umkehr zu nennen, beschreibt die Dynamik treffender als Reversion.
+- Der Unterschied ist entscheidend: Reversion unterstellt ein Gleichgewicht, der Prozess aus Trend und Umkehr ist eine gedächtnislose Umschaltung ohne starke Kopplung von einem Lauf zum nächsten.
+- Dauer und Größe der Läufe müssen für eine systematische Ausbeutung reichen, trotz der Lags bei der Erkennung des Wendepunkts.
+- Die alte technische Analyse kann bei den neuen Intraday-Trendmustern etwas Wirksamkeit behalten; der größere Erfolg gehört Modellen, die die zugrunde liegenden Triebkräfte und die algorithmischen Handelstaktiken einbeziehen.
+- Penny-Bewegungen sind ein wichtiger Faktor, weil sie die Preisfriktion beseitigt haben.
+- Geduldige Algorithmen lassen nach, wenn sich die Kurse wiederholt bewegen, Cent für Cent; solche Bewegungen verfolgen Specialists nach der Dezimalisierung gern, und sie sind in manche Algorithmen einprogrammiert.
+- Seit Anfang 2004 gehören zur Beschreibung eine langsame stetige Divergenz, eine schnelle Konvergenz und wiederholte Bewegungen in dieselbe Richtung, die einen lokalen Trend zeichnen.
+- Dieser lokale Trend innerhalb der Periode, die klassisch als lokal konstant galt, ist Teil des Gelegenheitstreibers und darf nicht als Rauschen ignoriert werden.
 
 ## Funktionsweise
 

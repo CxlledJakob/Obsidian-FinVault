@@ -75,6 +75,10 @@ aktualisiert: 2026-12-13
 - Sinnlos ist die Faktorenanalyse, wenn es so viele Faktoren wie Aktien gibt. Gewöhnlich nimmt man die Eigenvektoren zu den größten Eigenwerten. Die Anzahl ist ein Parameter, mit dem das Handelsmodell optimiert wird.
 - Die Beispielstrategie unterstellt Momentum der Faktorrenditen: sie bleiben von der laufenden Periode zur nächsten konstant. Gekauft werden die höchsten erwarteten Renditen, leerverkauft die niedrigsten.
 - Die annualisierte Durchschnittsrendite dieser Strategie ist minus 1,8099, ein sehr schlechtes Ergebnis. Die Momentum-Annahme kann ziemlich ungenau sein, oder die spezifischen Renditen sind zu groß.
+- Die Hauptkomponentenanalyse ist nicht modellbasiert: sie sucht in den Daten die Richtungen im Beobachtungsraum, in denen die Variation am größten ist.
+- Die Faktorenanalyse ist modellbasiert und schätzt Gewichte von Linearkombinationen so, dass die Abweichung zwischen Beobachtungen und angepassten Werten minimal wird; die Unterscheidung zur PCA bleibt bewusst unscharf.
+- Die Wahl der Faktorzahl m ist hoch subjektiv und ähnelt der Wahl der Komponentenzahl; die PCA liefert oft die erste Schätzung von m, die danach durch Likelihood-Ratio-Tests und Residuenanalyse des m-Faktor-Modells verfeinert wird.
+- Varimax-Rotation und Principal Factors, verwandt mit der Hauptkomponentenanalyse, wählen aus den unendlich vielen äquivalenten Faktormengen ein eindeutiges Mitglied.
 
 ## Funktionsweise
 

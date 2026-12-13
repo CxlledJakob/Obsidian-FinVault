@@ -104,6 +104,16 @@ aktualisiert: 2026-12-13
 - Einzelne Aktien sind oft billig, wenn eine ganze Branche oder Gruppe unterschiedslos verkauft wird.
 - Viele riskante Anlagen können in einer Depressionsperiode gemeinsam zusammenbrechen. Der Anleger in hoch rentierenden Papieren erlebt dann eine Phase hoher Einnahmen, die er wahrscheinlich ausgibt, und unmittelbar danach eine Flut von Kapitalverlusten.
 - Anlageverluste verteilen sich nicht gleichmäßig über die Zeit, sondern ballen sich in allgemeinen Depressionen. Das typische Anlagerisiko gleicht dem Brand- oder Seuchenrisiko und nicht unabhängigen Einzelrisiken, wie sie die Lebens- oder Feuerversicherung zugrunde legt.
+- Angstbasiertes Verkaufen dreht die Performance aller breit aufgestellten Spread-Portfolios, auf denen Mean Reversion betrieben wird, ins Negative, und die direktionale Korrelation der Manager ist hoch.
+- Gemeinsame Perioden ungewöhnlicher Verluste sind zu erwarten; die Korrelation der tatsächlichen Renditen in den Verlustperioden kann positiv, negativ oder null sein.
+- Die Sichtbarkeit dieser Korrelation nach zwei außergewöhnlichen Jahren der Marktstörung ist verständlich.
+- Die Aufmerksamkeit wird eher belohnt, wenn sie sich von dem Zusammentreffen negativer Renditen löst und darauf sieht, wo Verluste am besten begrenzt wurden.
+- Im Beispiel der Fonds A und B beträgt die Gesamtkorrelation der Monatsrenditen 0,4, innerhalb der Verlustquadranten minus 0,19 und innerhalb der Gewinnquadranten minus 0,22.
+- Die Volatilität zwischen den Aktien bewegt sich oft entgegengesetzt zur Marktvolatilität; im dritten Quartal 2003 fiel sie auf ein Rekordtief, während die Marktvolatilität stieg, und der Rückgang lief durch 2004 weiter.
+- Hohe Korrelationen bei außerordentlich niedriger Volatilität sind eine große Schranke für Reversionsspiele.
+- Börsengehandelte Fonds halten die Korrelationen über den historischen Normen, weil die Anleger de facto indexieren.
+- Die Korrelationen sind gesunken, und die kurzfristigen Reversionsgelegenheiten sind gestiegen.
+- Im März 2003 bewegten sich die meisten Aktien eng im Gleichklang.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Swing High
@@ -43,6 +43,15 @@ aktualisiert: 2026-10-30
 - Der Einstieg der Swing-Strategie liegt über diesem Swing-Hoch.
 - Ein neues Hoch, dem eine scharfe Umkehr durch das davor liegende Swing-Tief folgt, nimmt dem Muster die bullische Qualität.
 - Der Stop wird nachgezogen, nachdem ein vorausliegendes Hoch genommen wurde, weil das zugehörige Tief dann als abgeschlossen gelten kann.
+- Ein lokales Maximum der Preisreihe ist ein Wendepunkt, wenn der Kurs danach so weit fällt, dass der Betrag der negativen Rendite größer ist als ein festgelegter Bruchteil der lokalen annualisierten Renditevolatilität.
+- Nach einem lokalen Minimum muss der nächste Wendepunkt ein lokales Preismaximum sein. Im Intervall von a bis t wird der lokale Höchstpreis p gesucht, und der Rückgang von p bis t muss größer sein als k Prozent der lokalen Volatilität bei t, rückwärts blickend.
+- Im General-Motors-Beispiel ist die Antwort bei p gleich m und t gleich t1 noch nein. Erst wenn b als lokales Maximum feststeht, t größer als t2, und dann erst bei t gleich t3, lautet die Antwort ja.
+- Die Spezifikation nutzt ein Fenster von 20 Tagen für die lokale Volatilität, einen Annualisierungsfaktor von 16 und einen qualifizierenden Bruchteil von 30 Prozent.
+- Ein Rückgang vom Gipfel um 25 Prozent der lokalen Volatilität erkennt vier zusätzliche lokale Extrema gegenüber 30 Prozent, ohne den Reihenendpunkt. Zwei lokale Gipfel Mitte 1997 bleiben unerkannt und liefern in wenigen Tagen etwa minus 4 Prozent.
+- Ein Rückgang um 20 Prozent der lokalen Volatilität erkennt acht zusätzliche lokale Extrema gegenüber dem 30-Prozent-Kriterium, die vier des 25-Prozent-Kriteriums und vier weitere.
+- In anderen Beispielen erfasst ein weniger strenges Kriterium bei geänderter Fensterlänge nicht immer die vollständige Menge der Wendepunkte eines strengeren Kriteriums. Die Analyse ist strikt statistisch; die Ereignisse spiegeln Sentiment, das von branchenfremden Nachrichten oder von keiner benennbaren Ursache getrieben sein kann.
+- Zur Risikominimierung werden Paare gesucht, deren Gipfel zeitnah liegen und zwischen den Ereignissen ähnlich große Bewegungen zeigen.
+- Im Popcorn-Prozess ist ein Gipfel nur dann von Handelsinteresse, wenn er weit genug vom Mittel entfernt ist, dass die Rückkehr zum Mittel ökonomisch lohnt. Ein Gipfel, der zwei Täler trennt, kann nahe am Mittel liegen.
 
 ## Funktionsweise
 

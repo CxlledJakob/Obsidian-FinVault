@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Handelsvolumen
@@ -151,6 +151,20 @@ aktualisiert: 2026-12-11
 - An der Börse wird jeder Abschluss festgehalten; der Anleger sieht den letzten Preis, die Eröffnung des Tages und die aktuelle Notiz. Im Freiverkehr kann die Information über die letzte Transaktion fehlen.
 - Eine nur selten gehandelte Aktie ist gewöhnlich kein Listing-Kandidat.
 - Unter festen Kommissionen je 100 Aktien brachten große Orders, etwa über 100.000 Aktien, den Brokern enorme Provisionen. Bei Discount-Brokern liegen die Kommissionen heute oft unter einem Penny je Aktie.
+- Für eine Beispielaktie XYZ liegt eine Historie des täglichen Transaktionsvolumens je einzelnem Trade über mehr als zehn Jahre vor, das sind 2.500 Tage.
+- Jede Aktie hat einen eigenen Charakter ihres Handelsmusters über den Tag, einen Fußabdruck.
+- Die kumulierte Transaktionsvolumen-Kurve hat über die Jahre eine ähnliche Form, aber jüngere Muster kumulieren früh am Tag und wieder spät am Tag schneller als frühere.
+- Die letzten drei Monate sind 60 Charts; ein Dreimonatssatz von vor zehn Jahren überlappt in den Grundformen stark, die Aktie handelt jetzt aber mit viel höherem Volumen.
+- Werden die Graphen auf den kumulierten Prozentanteil des Tagesgesamtvolumens skaliert, liegen alle auf derselben Skala von 0 bis 100, und die Muster des letzten Quartals variieren viel weniger.
+- Ob ein Tag relativ hohes oder relativ niedriges Volumen hat, es zeigt sich ein ähnliches Muster des Handels über den Tag.
+- Das Ziel der Kurve des kumulierten prozentualen Tagesvolumens ist, den Anteil des Tagesvolumens zu einer bestimmten Uhrzeit zu liefern, etwa den bis 14 Uhr umgesetzten Anteil.
+- Viele mathematische Funktionen haben die nötige S-Form; die Verteilungsfunktionen von Wahrscheinlichkeitsverteilungen sind eine natürliche Menge, und eine bequeme Form für den statistischen Modellbau ist die logistische Funktion.
+- Im Beispiel sind bis 11:30 Uhr typischerweise 30 Prozent des Tagesvolumens umgesetzt und bis 14 Uhr 40 Prozent.
+- An einem schweren Handelstag mit 4 Millionen Aktien bis 11:30 Uhr werden über die nächsten 90 Minuten 1,3 Millionen Aktien erwartet.
+- Wer an diesem Tag 100.000 Aktien handeln will, sollte dafür nicht viel zahlen müssen.
+- Orders bis zu einer als Sichtbarkeitsschwelle bezeichneten Größe haben an Tagen mit großem Volumen weniger Impact auf den Preis.
+- Aus den geschürften Daten wurden Muster des Transaktionsvolumens nach Aktie, Wochentag, Tageszeit und Volumen des laufenden Tages gebaut.
+- Allein die Fähigkeit, mit messbarer Wirksamkeit zu prognostizieren, wie viel vom aktuellen Kurs aufzugeben ist, um eine bestimmte Stückzahl in einer festen Frist zu kaufen oder zu verkaufen, war für Händler eine verblüffende Entwicklung.
 
 ## Funktionsweise
 

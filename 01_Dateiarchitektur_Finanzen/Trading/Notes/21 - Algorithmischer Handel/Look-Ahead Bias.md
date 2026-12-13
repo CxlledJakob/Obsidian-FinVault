@@ -63,6 +63,9 @@ aktualisiert: 2026-12-13
 - Paper Trading deckt Look-ahead Bias auf, weil die Strategie mit Daten laufen muss, die im Entscheidungszeitpunkt wirklich vorliegen.
 - Theoretisch nutzt die Optimierung über alle Regeln und alle Parameter in einem rückwärts blickenden gleitenden Fenster für den Backtest keinerlei ungesehene künftige Daten.
 - In der gezeigten GS-Illustration mit Alphacet Discovery wurde die Optimierung so nicht umgesetzt. Der Anspruch, ohne künftige Daten auszukommen, gilt dort als Grundhaltung der Plattform und nicht als durchgeführter Schritt dieses Beispiels.
+- Die Identifikation von Katastrophenbewegungen in Vergangenheitsdaten ist weit einfacher als online, weil jeder Kandidat durch spätere Daten bestätigt werden kann, bevor er klassifiziert und in der Untersuchung von Identifikations- und Charakterisierungsregeln verwendet wird.
+- Online müssen Entscheidungen getroffen und Handelsentscheidungen ausgeführt werden, bevor eine solche Bestätigung möglich ist; die Bestätigung folgt erst, nachdem bereits Gewinn oder Verlust entstanden ist.
+- Die theoretischen Benchmarks Qtheo und Qbtrue verwenden die bekannte Steigung vor und nach der Änderung, darunter den Wechsel bei t gleich 21 von β gleich 0,5 auf β gleich 1,5, also Information, die ein operativer Detektor nicht hat.
 
 ## Funktionsweise
 
@@ -105,6 +108,8 @@ aktualisiert: 2026-12-13
 - Vermieden wird der Bias, indem jedes Signal aus gelaggten Daten kommt. Gleitende Durchschnitte, Hochs, Tiefs und auch das Volumen werden nur bis zum Schluss der vorigen Handelsperiode berechnet. Das Laggen entfällt, wenn die Strategie nur zum Ende der Periode einsteigt.
 - In Excel ist der Bias leichter zu vermeiden als in MATLAB, weil jede Formel nur Zeilen über der aktuellen Zeile benutzen soll. Ein Doppelklick auf die Formelzelle hebt die verwendeten Zellen hervor, sodass die Nutzung des laufenden Tages sichtbar wird.
 - In MATLAB ist auf die für Signale genutzten Reihen eine Lag-Funktion anzuwenden. Auch bei sorgfältigem Programm kann subtiler Look-ahead Bias zurückbleiben, besonders in MATLAB.
+- Defaktorisierte Renditen müssen mit dem jüngsten vergangenen Satz von Ladungsschätzungen berechnet werden, nicht mit dem gleichzeitigen Satz, damit die Reihe immer out of sample defaktorisiert ist.
+- Das verschlechtert die Simulationsergebnisse und ist für die Umsetzung entscheidend; in einem verwickelten Schätzverfahren wird diese sonst anerkannte Regel leicht vergessen.
 
 ## Risiken und Grenzen
 

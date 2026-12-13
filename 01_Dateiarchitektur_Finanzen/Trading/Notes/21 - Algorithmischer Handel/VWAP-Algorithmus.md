@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/21 - Algorithmischer Handel/21 - Algorithmischer Handel|21 - Algorithmischer Handel]]"
 weitere_hauptthemen: []
 unterthema: "Strategien und Ausführung"
@@ -10,19 +10,28 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # VWAP-Algorithmus
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- VWAP steht für Volume Weighted Average Price.
 
 ## Kernaussagen
 
+- Der Satz, Fidelity sei seit mehreren Jahren ein VWAP-Shop, wird häufig als Kürzel für das Argument gehört, die Reversionsgelegenheiten aus großen Blocktrades seien verschwunden, weil die Händler dieser Blöcke klüger wurden.
+- Diese Änderungen geschahen nicht über Nacht; soweit sie zum Renditerückgang beitrugen, sind sie mit anderen Änderungen vermengt, und die Wirkung zu beziffern erscheint praktisch unüberwindlich.
+- Institutionelle Anleger sind Hauptnutzer der in Kapitel 10 beschriebenen Handelswerkzeuge, und eine substanzielle negative Wirkung auf die Statistical Arbitrage ist unzweifelhaft.
+- Drei Jahre Marktrückgang trieben viele Pensionsfonds und Publikumsfonds zu enormer Anstrengung, Kosten und damit Verluste zu senken, und Transaktionskosten waren vorrangige Ziele.
+- Der Aufstieg von VWAP, Participation und verwandtem Handel sowie die Werkzeuge aus Kapitel 10 legen nahe, dass eine Wette auf die Rückkehr der Volatilität zu historischen Niveaus töricht wäre.
+- Die Volatilität ist seit 2004 nicht gestiegen, sondern weiter auf Rekordtiefs gefallen.
+- Die verbreitete Nutzung ausgefeilter Handelswerkzeuge wird die Volatilität weiter beschränken.
+- Derselbe Ursachenfaktor trägt zur Wiederkehr der Statistical Arbitrage bei, indem er neue Arten systematischer Aktienkursmuster erzeugt, wie Kapitel 11 ausführt.
+- Ein signifikanter Teil der Transaktionen wird als VWAP oder TWAP vorweggenommen; das gehört zu den bedeutendsten Kräften, die menschliche Specialists aus der Preissetzung nehmen und Intraday-Trends erzeugen.
+- Die alte technische Analyse kann bei den neuen Intraday-Trendmustern etwas Wirksamkeit behalten; größerer Erfolg hängt an der Kenntnis der Triebkräfte und der algorithmischen Taktiken, darunter VWAP und TWAP.
 
 ## Funktionsweise
 

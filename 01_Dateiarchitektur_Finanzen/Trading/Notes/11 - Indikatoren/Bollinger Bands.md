@@ -45,6 +45,16 @@ aktualisiert: 2026-12-13
 - Trifft der Preis das obere Band, gilt das als überkauft; trifft er das untere Band, gilt das als überverkauft.
 - Auf Bloomberg erzeugt man die Bänder mit BOLL <GO>.
 - Abbildung 5.15 zeigt ein Bollinger-Band-Chart des S&P 500.
+- Die meisten Umsetzungen setzen die Grenzen für Short und Long als Abstände von der Mitte des Spreads statt als Abstände von den Extremen. Bollinger-Bänder, Mittel plus oder minus eine Standardabweichung, sind das klassische Beispiel.
+- Wie viel Stabilität dieser Wechsel wirklich bringt, ist bestreitbar: die Standardabweichung wird aus allen Daten gerechnet, die Extreme eingeschlossen, und weil die Beobachtungen quadriert werden, erhalten die Extremwerte proportional mehr Gewicht.
+- Robuste Verfahren schließen die extremsten Werte aus oder, in anspruchsvolleren Anwendungen, gewichten sie herunter, bevor Mittel und Standardabweichung berechnet werden.
+- Zwischen der Standardabweichung einer Verteilung und der Spannweite gibt es keine eindeutige Beziehung. Viele setzen, oft ohne es zu merken, eine Normalverteilung voraus und lesen Mittel plus oder minus eine Standardabweichung als Zwei-Drittel-Wahrscheinlichkeit und plus oder minus zwei Standardabweichungen als 95 Prozent.
+- Finanzdaten sind typischerweise nicht normal, mit Asymmetrie und deutlich mehr Beobachtungen mehrere Standardabweichungen vom Mittel, den sogenannten schweren Rändern. Schwer sind diese Ränder nur im Vergleich zur Normalverteilung, nicht im Vergleich zu dem, was in Finanzdaten typisch ist.
+- Schwanzwahrscheinlichkeiten der Normalverteilung sind eine häufige Ursache von Fehlrechnung und gewöhnlich einer Unterschätzung des Risikos.
+- Credit Suisse First Boston bietet ein Werkzeug, das ein Paarhandelsmodell vom Bollinger-Typ optimal an ein vorgegebenes Aktienpaar anpasst: es sucht über Fenster fester Breite, simuliert ein Modell aus Mittel plus oder minus Standardabweichung, vergleicht die Modelle nach simuliertem Gewinn über Fensterlänge und Bandbreite und nennt das gewinnhöchste Modell.
+- Ähnliche Werkzeuge bieten Goldman Sachs, Reynders Gray und Lehman Brothers. Sich allein auf eine so flache Datenanalyse zu verlassen, ist gefährlich.
+- Als die Volatilität in manchen Branchen sank, der Versorgersektor ist das Beispiel von Gatev und anderen, wurden rohe Standardabweichungsregeln unbrauchbar, weil die erwartete Rendite eines Trades unter die Transaktionskosten fiel.
+- In den späten 1980er- und frühen 1990er-Jahren war der praktische Wert dieser Feinheiten gering, weil die Reversion so breit und über so viele Aktien sichtbar war, dass gute Renditen nur durch absichtlich schlechte Praxis zu verfehlen waren. Dieses reiche Umfeld gibt es seit mehreren Jahren nicht mehr.
 
 ## Funktionsweise
 

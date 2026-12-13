@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Erwartungswert pro Trade
@@ -27,6 +27,17 @@ aktualisiert: 2026-12-01
 - Der Händler kann mehrere Verluste hintereinander sehen. Wenn die Bedingungen stimmen, sollen Gaps oder starke Volatilitätsanstiege langfristig oft genug auftreten, damit die Strategie profitabel wird.
 - Weil Verluste häufiger sind als Gewinne, wird nur ein Betrag eingesetzt, dessen Verlust verkraftbar ist. Die Überlegung setzt voraus, dass der Händler den Verlust tragen kann und im Geschäft bleibt.
 - Beispiel mit drei Tagen Restlaufzeit: Black-Scholes setzt einen am Geld liegenden Call auf 0,75. Handelt er bei 0,65, liegt er unter dem Modellwert und ist nach dem Text wahrscheinlich zusätzlich unter dem realen Wert, weil das Modell Gaps nicht kennt.
+- Wäre die Signalkomponente auf Rauschen reduziert, hätten die gesetzten Wetten im Mittel und damit im Aggregat einen erwarteten Ertrag von null.
+- Transaktionskosten geben diesem erwarteten Ertrag von null der rohen Trades eine negative Verzerrung, sodass systematische Strategien eine Performance von null bis negativ liefern würden.
+- Für die Mehrheit der Trades eines im Detail bekannten Fonds über drei Jahre ist die Korrelation zwischen prognostizierter und erzielter Rendite positiv und statistisch signifikant.
+- Viele Trades erzeugten eine positive Rendite, im Mittel aber eine niedrigere als in früheren Jahren.
+- Die Minderheit der verlierenden Trades machte größere Verluste.
+- Das Signal blieb vorhanden, allgemein mit hohem Anteil an Gewinnwetten; es war schwächer, mit niedrigerer Rendite auf abgeschlossene Roundtrips; die Haltedauern wurden variabel länger oder kürzer; die Varianz der Verlustwetten stieg.
+- Im September 2003 erzeugten Statistical-Arbitrage-Strategien in zwei Wochen eine ungehebelte Rendite von 1 Prozent, obwohl die Volatilität zwischen den Aktien auf einem Rekordtief lag und die Reversionsgelegenheiten reich waren.
+- Dauert eine Bewegung doppelt so lange, ist die Rendite aus dieser Bewegung halbiert; die praktische Wirkung ist größer als die Halbierung, weil weitere Faktoren hinzukommen.
+- Die genannten Ursachen zusammen machen nicht mehr als 30 Prozent der vor 2000 üblicherweise erzeugten Rendite aus.
+- Ein Drittel der historischen Performance kann durch Marktentwicklungen 2000 bis 2002 beseitigt worden sein, die nicht umgekehrt werden.
+- Unter den im Nachhinein für die Reversion ungünstigen Bedingungen sank die Performance auf wenig mehr als Geldmarktrenditen.
 
 ## Funktionsweise
 

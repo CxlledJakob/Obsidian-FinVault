@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Historische Volatilität
@@ -105,6 +105,28 @@ aktualisiert: 2026-12-01
 - Volatilität ist eine stetig verzinste Rendite; Exponential- und Logarithmusfunktion werden deshalb für gleichartige Rechnungen benutzt.
 - Die geschätzte Standardabweichung ist stets größer als die Populationsstandardabweichung.
 - Zwischen der Rechnung mit dem tatsächlichen Mittelwert und mit Mittelwert null besteht nur ein sehr kleiner Unterschied.
+- Die Volatilität des CAL-AMR-Spreads ist von 2000 bis 2003 erheblich gesunken.
+- Im Wendepunkt-Beispiel für General Motors wird die lokale Volatilität über ein Fenster von 20 Tagen definiert, mit einem Annualisierungsfaktor von 16.
+- Ein lokales Maximum ist ein Wendepunkt, wenn der Kurs danach so weit fällt, dass der Betrag der negativen Rendite größer ist als ein festgelegter Bruchteil dieser lokalen annualisierten Renditevolatilität. Ein lokales Minimum ist ein Wendepunkt, wenn der anschließende Anstieg eine Rendite über diesem Bruchteil ergibt.
+- Der voreingestellte Bruchteil ist 30 Prozent. Bei 25 Prozent der lokalen Volatilität kommen vier zusätzliche lokale Extrema gegenüber 30 Prozent hinzu, bei 20 Prozent acht zusätzliche gegenüber dem 30-Prozent-Kriterium, jeweils ohne den Reihenendpunkt.
+- Zwei lokale Gipfel und Täler Mitte 1997, die das 30-Prozent-Kriterium nicht erkennt, liefern in wenigen Tagen etwa minus 4 Prozent, eine sehr hohe annualisierte Rate.
+- Extreme des Spreads schwanken stark. Extreme zu projizieren ist deshalb mit großer Unsicherheit behaftet; daraus folgt der Bedarf an einer erheblichen Marge von 20 Prozent.
+- Als die Volatilität in manchen Branchen sank, Versorger nach Gatev und anderen, wurden Regeln auf der rohen Standardabweichung unbrauchbar, weil die erwartete Rendite eines Trades unter die Transaktionskosten sank.
+- Die Standardabweichung wird aus allen Daten gerechnet, und weil quadriert wird, erhalten die Extremwerte proportional mehr Gewicht als die übrigen Beobachtungen.
+- Die für die Spread-Reversion maßgebliche Volatilität ist die Interstock-Volatilität, also die Volatilität der relativen Preisbewegungen zwischen den Aktien.
+- Die Spread-Rendite ist die Rendite der gekauften Aktie minus die Rendite der verkauften Aktie, bei gleich großen Dollar-Einsätzen und Messung der Rendite nur auf die Long-Seite.
+- Die Spread-Volatilität ist die Wurzel aus V[A] plus V[B] minus 2 V[A, B], mit A und B als den beiden Aktienrenditen.
+- Die Kovarianz der beiden Aktienrenditen entscheidet, ob die Spread-Volatilität kleiner, größer oder gleich der Volatilität einer der beiden Aktien ist.
+- Sind die beiden Aktien identisch, ist die Kovarianz gleich der Varianz und die Spread-Volatilität null, weil der Spread selbst identisch null ist.
+- Sind die Aktien unkorreliert, Kovarianz null, ist die Spread-Volatilität die Wurzel aus V[A] plus V[B] und damit größer als jede der beiden Einzelvolatilitäten.
+- Haben zwei unkorrelierte Aktien ähnliche Volatilität, liegt der Aufschlag bei etwa 40 Prozent, weil die Wurzel aus 2 ungefähr 1,414 ist.
+- Für unkorrelierte Aktien liegt die Spread-Volatilität zwischen der Wurzel aus 2 mal der kleineren und der Wurzel aus 2 mal der größeren Einzelvolatilität.
+- Bei perfekt positiver Korrelation ist der Spread konstant und die Spread-Volatilität null.
+- Bei perfekt negativer Korrelation, A gleich minus B, ist die Spread-Varianz das Vierfache der Einzelvarianz und die Spread-Volatilität doppelt so groß wie die Einzelvolatilität; für Statistical Arbitrage ist das fast der Gral der Spread-Beziehungen.
+- Eine um null pendelnde Preisdifferenz darf nicht als Preis behandelt werden, weil sie leicht unendliche Renditen zeigt. Die Spread-Volatilität wird aus der Reihe der Spread-Renditen gerechnet.
+- Ohne aktienspezifische Ereignisse sollte höhere Interstock- oder Spread-Volatilität aus einem gut kalibrierten Modell höhere Renditen erzeugen.
+- Für die Reversionschance, die man aus dem durchschnittlichen Niveau der Spread-Volatilität abliest, spricht die kürzere, lokalere Sicht. Ein längeres Fenster spiegelt eher die Amplitude eines fast vollständigen Zyklus.
+- Ratsam ist, die lokale Volatilität über eine Spanne von Fenstern oder lokalen Gewichtungsschemata zu schätzen und sich auf kürzere Intervalle und das durchschnittliche Niveau zu konzentrieren. Alltägliche Schwankung der Schätzung kann weitgehend Artefakt sein.
 
 ## Funktionsweise
 
@@ -131,6 +153,7 @@ aktualisiert: 2026-12-01
 
 ## Voraussetzungen
 
+- In den Beispielen dieses Kapitels werden die Volatilitäten unter der üblichen Annahme lokal mittelwertfreier Renditen in einem nachlaufenden 20-Tage-Fenster gerechnet.
 
 ## Anwendung im Trading
 
@@ -138,6 +161,7 @@ aktualisiert: 2026-12-01
 - Überlappende Fenster bilden keine echte Zeitreihe: die 52-Wochen-Volatilität überdeckt 26, 12 und 6 Wochen. Die zugrunde liegenden Renditen sind eine echte Zeitreihe, auf die sich ein Zeitreihenmodell anwenden lässt.
 - Eine Preisspanne von n Standardabweichungen reicht von F mal e hoch (−nσ√t) bis F mal e hoch (nσ√t). F ist ein Forwardpreis nach der Zeit t, t die Zeit bis zum Verfall in Jahren und σ die jährliche Volatilität oder Standardabweichung.
 - Die Zahl der Standardabweichungen bis zum Ausübungspreis X ist ln(X/F) geteilt durch σ√t.
+- Die Spread-Betrachtung verallgemeinert sich vom Paar auf allgemeinere Statistical Arbitrages, einschließlich Aktienkörben.
 
 ## Regeln und Kriterien
 
@@ -151,6 +175,7 @@ aktualisiert: 2026-12-01
 - Ist ein Kontrakt von Tag zu Tag volatil, ist er ebenso von Woche zu Woche und von Monat zu Monat volatil. Tagesrenditen werden vor allem genutzt, weil mehr Punkte die Schätzung glätten und genauer machen.
 - Für die meisten Händler ändert die Methodenwahl wenig, weil die Ergebnisse sich kaum unterscheiden. Die Interpretation zählt mehr als die genaue Rechenart.
 - Ist der Basiswert eine Aktie, sollen die Renditen x_i theoretisch den Forwardpreis von p_{n−1} über die jeweilige Periode abbilden. Außer bei sehr hohen Zinsen oder einer Dividende ändert der tatsächliche Preis statt des Forwardpreises das Ergebnis kaum.
+- Ausreißer-Abgewichtung und Glättung sind typische Verfahren, um unrealistische Sprünge in indirekt gemessenen Größen wie der Volatilität zu dämpfen.
 
 ## Risiken und Grenzen
 
@@ -161,6 +186,9 @@ aktualisiert: 2026-12-01
 - Optionswerte aus der historischen Varianz können von den Marktpreisen abweichen; die Varianz ist der einzige Black-Scholes-Input, über den Anleger erheblich uneins sein können.
 - Sehr riskante, aber illiquide Schwellenmärkte können niedrige Standardabweichungen ausweisen; die darauf gestützte Prämie unterschätzt das Aktienrisiko. Zusätzlich verzerrt die Währung, solange die USA in Dollar und das andere Land in Landeswährung gemessen werden.
 - Jeremy Siegel, Stocks for the Very Long Run (McGraw-Hill, 2007), stellt fest, dass die Standardabweichungen der Aktienmärkte mit dem Zeithorizont tendenziell sinken.
+- Mit den Archetypen lässt sich die Größe reversionärer Bewegungen zeit-frequenz-analytisch quantifizieren. Reale Spread-Reihen sind weniger gefügig, belastet mit Nichtstationarität und verunreinigendem Rauschen.
+- Die Kennzahlen beschreiben, wie sich Variation und der mögliche Gewinn einfacher Reversionsspiele schätzen lassen. Die tatsächliche Strategie muss direkt analysiert werden, an rauschfreien Sinusreihen wie an echten Spread-Historien.
+- Kapitel 9 nimmt die Interstock-Volatilität im Zusammenhang mit dem Renditerückgang der Statistical Arbitrage seit 2002 wieder auf.
 
 ## Beispiele
 
@@ -183,6 +211,17 @@ aktualisiert: 2026-12-01
 - Für drei Monate, größtes Gewicht auf zwölf Wochen, ergeben 25, 35, 25 und 15 Prozent die Prognose 22,15 Prozent.
 - Für das Aktienoptionsbeispiel ergeben sich als annualisierte Volatilität: Populationsstandardabweichung mit tatsächlichem Mittelwert 37,62 Prozent, mit Mittelwert null 37,88 Prozent, geschätzte Standardabweichung mit tatsächlichem Mittelwert 39,65 Prozent und mit Mittelwert null 39,93 Prozent.
 - Die Beispielrechnung ist (0,027140/10) geteilt durch die Wurzel aus 7/365 = 0,052096/0,138485 = 0,3762, also 37,62 Prozent. Die Summe der quadrierten Abweichungen ist 0,027140 bei zehn Renditen.
+- Bei ENL und RUK, adjustierte Tagesschlüsse der ersten sechs Monate 1999, liegt die Spread-Volatilität im 20-Tage-Fenster durchgehend über beiden Einzelvolatilitäten.
+- ENL und RUK sind Elsevier-Aktien und im Wesentlichen dasselbe Unternehmen. Langfristig gelten die Preise als gleich, auf Tagesbasis laufen sie selten parallel, und kurzfristig sind die Renditen negativ korreliert. Die negative Kovarianz erklärt die höhere Spread-Volatilität.
+- Bei General Motors und Ford ist die Spread-Volatilität mal größer als beide Einzelvolatilitäten, mal kleiner als beide und mal dazwischen.
+- Die durchschnittliche Korrelation von General Motors und Ford in den ersten sechs Monaten 1999 beträgt 0,58, die maximale 20-Tage-Korrelation 0,86 und die minimale minus 0,15.
+- Ab Ende April lag die Spread-Volatilität von General Motors und Ford unter beiden Einzelvolatilitäten, ebenso in den meisten Märztagen. Im April, Mai und wieder im Juni war der Spread gegenüber den Zeiten außerhalb praktisch konstant.
+- Die Spread-Volatilität von General Motors und Ford springt im April um 50 Prozent und fällt im Mai ähnlich stark. Das ist ein Artefakt der ungewöhnlich großen negativen Ein-Tages-Spread-Rendite am 7. April und des 20-Tage-Fensters.
+- Die durchschnittliche lokale Volatilität paarweiser Spreads von S&P-500-Aktien, 20-Tage-Fenster, von 1995 bis 2003 war 2000 und 2001 auf Rekordhöhe. Beide Jahre waren herausragend für Statistical-Arbitrage-Renditen, 2000 höher in Spread-Volatilität und Rendite als 2001.
+- 1999 war bei ebenso hoher Spread-Volatilität das schlechteste Statistical-Arbitrage-Jahr eines Jahrzehnts. Viele aktienspezifische, vor allem gewinnbezogene Ereignisse wirkten einheitlich negativ, so auffällig, dass die SEC Regulation Fair Disclosure erließ.
+- Im gleichgewichteten 20-Punkte-Fenster ist das durchschnittliche Volatilitätsniveau zweier archetypischer Spreads ähnlich. Im 60-Punkte-Fenster zeigt der Spread mit größerer Amplitude die höhere Volatilität, weil das Fenster fast einen vollen Zyklus erfasst. Bei genau einem vollen Zyklus wäre die geschätzte Volatilität konstant.
+- Eine dritte Archetypreihe mit der Amplitude der hochamplitudigen und der Frequenz der hochfrequenten Reihe hat häufigere und werthaltigere Reversionsgelegenheiten. Ihre durchschnittliche Volatilität im kurzen Fenster ist doppelt so hoch wie die der beiden ursprünglichen Reihen.
+- Die in der Fortsetzung gezeigte Spread-Rendite von General Motors gegen Ford ist die Rendite von General Motors minus die Rendite von Ford.
 
 ## Unterschiedliche Quellenpositionen
 

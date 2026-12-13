@@ -61,6 +61,13 @@ aktualisiert: 2026-12-13
 - Für die US-Arbeitslosenquote beginnen Montgomery et al. (1998) bei T = 83, dem zweiten Quartal 1968, dem in der Literatur üblichen Ursprung zum Vergleich ökonometrischer Modelle.
 - Jeder Schritt schätzt das lineare Modell, das TAR und das Markov-Switching-Modell mit den Daten von 1948.I bis einschließlich des Ursprungs, bildet Prognosen über 1 bis 5 Quartale und rückt den Ursprung um ein Quartal vor, bis alle Daten verwendet sind.
 - Die Prognosen der nichtlinearen Modelle werden mit dem parametrischen Bootstrap berechnet; verglichen werden der MSE und der mittlere Prognosefehler, insgesamt und getrennt nach Kontraktion und Expansion am Ursprung.
+- Praktischer Handel wendet stets die Vergangenheit auf die unbekannte Zukunft an. Die einmalige Analyse, die eine Regel auf dieselbe Historie anwendet, aus der sie abgeleitet wurde, ist davon verschieden.
+- Die Handelsgrenzen werden mit einem Rückblickfenster von drei Monaten fortgeschrieben: obere Grenze gleich Maximum minus 20 Prozent der Spanne, untere Grenze gleich Minimum plus 20 Prozent der Spanne.
+- An jedem Tag geht in diese Rechnung nur öffentlich verfügbare Historie ein. Die Grenzen sind damit Out-of-Sample-Projektionen und praktisch handelbar.
+- Regel 2 auf diesen rollierenden Grenzen des CAL-AMR-Spreads 2000 bis 2003 ergibt 19 Trades, das erste Quartal 2000 ausgenommen, weil die Grenzen dort auf unzureichenden Daten beruhen: 4 Verlusttrades und 15 Gewinntrades.
+- Dieselbe Historie mit einer feststehenden Kalibrierung aus dem Jahr 2000 im Handel 2002 bis 2003 zu benutzen, setzt keine Trades und versäumt Gelegenheiten; eine veraltete Preishistorie kann in anderen Fällen sehr teure Wetten setzen.
+- Credit Suisse First Boston sucht über eine Spanne von Fenstern fester Breite und wählt die Fensterlänge und die Bollinger-Bandbreite mit dem höchsten simulierten Gewinn. Sich allein auf diese Analyse zu verlassen, ist gefährlich.
+- Die Frage, wie viel Preishistorie das Fenster umfassen soll, ist fortlaufend entscheidend und nicht nur einmal je Paar zu entscheiden. Die illustrativen Beispiele nutzen zwei Jahre und ein Jahr.
 
 ## Funktionsweise
 

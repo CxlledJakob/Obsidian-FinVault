@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Hypothesentest
@@ -369,6 +369,12 @@ aktualisiert: 2026-12-11
 - Ist θ′ = (θ1′, θ2′), hat θ1 die Dimension q und θ2 die Dimension p − q, so gilt für H0: θ1 = θ1,0 gegen H1: θ1 ≠ θ1,0 asymptotisch −2 ln λ(X) = −2 (ln L(θ1,0, θ̂2,0; X) − ln L(θ̂1, θ̂2; X)) ∼ χ² mit q Freiheitsgraden.
 - In dieser Zerlegung sind θ̂1 und θ̂2 die unrestringierten Maximum-Likelihood-Schätzer von θ1 und θ2, und θ̂2,0 ist der unter der Null restringierte Maximum-Likelihood-Schätzer von θ2.
 - H0 wird abgelehnt, wenn −2 ln λ(X) größer ist als c_{q, 1−α}, das (1 − α)-Quantil der χ²-Verteilung mit q Freiheitsgraden.
+- Die Hypothese lautet, Dezimalisierung, Wettbewerb oder andere Faktoren hätten die zeitliche Struktur der Aktienkurse so geändert, dass frühere Modelle ihre systematisch ausbeutbare Prognosekraft verloren und zu Rauschmodellen wurden.
+- Drei Jahre im Wesentlichen flache Rendite der Klasse bis durch 2005 passen auf den ersten Blick zur Hypothese; viele solcher Strategien verloren in einem oder mehreren dieser Jahre Geld.
+- Hat ein Modell keine Prognosekraft, sollten die prognostizierten Renditen mit den tatsächlichen Renditen einer Menge identifizierter Wetten unkorreliert sein.
+- Die im Detail bekannte Evidenz eines Fonds widerlegt die Hypothese eindeutig: für die Mehrheit der Trades über die drei Jahre ist die Korrelation zwischen Prognose- und erzielter Rendite positiv und statistisch signifikant.
+- Viele dieser Trades waren positiv, im Mittel niedriger als früher, und die Minderheit der Verlierer machte größere Verluste.
+- Das Signal blieb bei allgemein hohem Anteil an Gewinnwetten vorhanden, die Roundtrip-Rendite war niedriger, die Haltedauern variabel und das Umgebungsrauschen höher.
 
 ## Funktionsweise
 

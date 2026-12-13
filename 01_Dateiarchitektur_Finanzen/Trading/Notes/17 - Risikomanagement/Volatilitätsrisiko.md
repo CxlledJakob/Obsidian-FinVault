@@ -256,6 +256,14 @@ aktualisiert: 2026-12-13
 - Wegen der zu niedrigen kurzfristigen Spreads gibt es Erweiterungen mit stochastischer Volatilität des Firmenwertprozesses, Overbeck und Schmidt (2003), und mit Sprüngen im Firmenwert, Zhou (2001).
 - Für Philip Morris Ende April 2001 setzt KMV die Asset-Volatilität auf 0,21. Die Distance to Default von 3,5 ist (170 − 47)/(0,21 × 170) und wird praktisch als Zahl der Standardabweichungen bis zur Ausfallschwelle gelesen.
 - Eine volatile Aktie kann so tief unterbewertet werden, dass sie eine Anlage mit sehr niedrigem Risiko ist.
+- In Zeiten wahrgenommenen erhöhten allgemeinen Risikos, typischerweise bei gestiegener tatsächlicher oder erwarteter Volatilität, wird die Hurdle-Mindestrendite angehoben, um Reversionswetten nicht früh einzugehen, solange die Divergenz noch stark ist.
+- Diese Maßnahme soll Anfangsverluste vermeiden und die Rendite erhöhen; sie passt bei einer allgemeinen Zunahme der Variation und lässt sich auf bestimmte Sektoren oder Aktiengruppen richten, wenn dazu Anlass besteht.
+- Ein Volatilitätsanstieg von ausreichender Größe in kurzem Intervall liegt außerhalb der automatischen Neukalibrierung und ist ein Risikoszenario, keine gewöhnliche Entwicklung.
+- Die Information über einen solchen erwarteten Sprung ist dem Modell aus der Datenanalyse nicht zugänglich und kann vom Modellierer mitgeteilt werden.
+- Für Katastrophenbewegungen ist eine Umskalierung bei einem Volatilitätsspike auf den ersten Blick ebenso relevant wie für Popcorn-Modelle, weil auch sie eine Konvergenz nach einer Divergenz sind.
+- Seit Anfang 2004 bei historisch niedriger Volatilität fehlt empirische Führung für einen Spike; erhöhte Volatilität kann die Katastrophen überdecken und die Online-Ausnutzung unmöglich machen, sodass der Popcorn-Prozess zurückkehrt.
+- Länger zu warten kann ein Dauerkriterium sein statt eines Kriteriums der erwarteten Rendite, und längeres Warten auf einen größeren Aufbau bedeutet weniger Gelegenheiten.
+- Die katastrophische Reaktion ändert sich dabei nicht, weil sie auf ein altes, nicht wirklich relevantes Benchmark-Niveau zielt statt auf das Mittel.
 
 ## Funktionsweise
 
@@ -310,6 +318,10 @@ aktualisiert: 2026-12-13
 - Zins- und Dividendenrisiko von Volatilitätsspreads ist gewöhnlich klein gegen Gamma- und Vega-Risiko, bei großer Position und wesentlichem Änderungsrisiko aber relevant. Die Zinssensitivität ist die Punktänderung je Prozentpunkt Zins, die Dividendensensitivität die Punktänderung je Punkt Dividende. Verfallen alle Optionen gleichzeitig, bleibt das Risiko relativ klein, weil ein gemeinsamer Forwardpreis gilt. Calendar Spreads mit zwei Forwardpreisen können lang und kurz unterschiedlich reagieren.
 - Je nach Settlement können Zinsänderungen auch Futures-Optionen betreffen, der Effekt ist meist klein. Ändert der Zins den Preis des Futures, ist das ein Basispreisrisiko und kein Zinsrisiko der Option.
 - Die implizite Volatilität kann lange hoch oder niedrig bleiben. Deshalb sind überteuerte Optionen bei der Delta-Anpassung oft immer noch überteuert, und der Kauf weiterer Optionen senkt dann den Theoretical Edge, während er bei negativem Vega das Vega-Risiko nicht vergrößert. Weiteres Verkaufen vergrößert bei negativem Gamma oder Vega genau dieses Risiko.
+- Eine erhebliche Gefahr ist, zu lange auf das Ende einer Katastrophe zu warten und in eine folgende Katastrophe zu geraten, die die Gewinne der ersten aufhebt.
+- Zu den Detektorüberlegungen gehören die Kosten einer falschen Identifikation einer Katastrophe.
+- Was einen Volatilitätsspike auslöst, liegt hier weitgehend in der Spekulation; Algorithmen sind Werkzeuge, und am Ende treiben Menschen den Prozess.
+- Im robusten dynamischen linearen Modell dienen Standardabweichungen als Maß der Unsicherheit, ohne auf die Normalität der Preis- und Renditeverteilungen zu zählen.
 
 ## Beispiele
 

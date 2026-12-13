@@ -123,6 +123,12 @@ aktualisiert: 2026-12-13
 - Ausstiegssignale sollen für Mean Reversion und Momentum unterschiedlich gebildet werden.
 - Die zunehmende Nutzung von Stop-Loss-Orders, früher ein hilfreiches technisches Mittel des Händlers, hat ihren Wert als Schutz stark geschmälert, weil mehr Leute demselben System folgen und etwa gleichzeitig verkaufen, sodass die Gruppe einen niedrigeren Durchschnittspreis erzielt.
 - Die Plausibilität des Chartlesens stammt weitgehend von der Spielmaxime, Verluste kurz zu schneiden und Gewinne laufen zu lassen. Sie verhindert gewöhnlich plötzliche große Verluste und erlaubt manchmal einen großen Gewinn, besser als das planlose Folgen von Markttipps. In dem Schluss, weitere Verfeinerung sichere dauerhafte Gewinne, steckt ein doppelter Fehlschluss.
+- Die Varianz des Renditestroms bestimmt die Schwankung der Mark-to-Market-Gewinne und -Verluste, solange die Wette offen ist, und damit das Risikoprofil, an dem Stop-Loss-Regeln ansetzen.
+- Mark-to-Market-Verluste zeigen ein mögliches Problem an; das Muster der Prognose-Ergebnis-Abweichungen erlaubt reichere Reaktionen als ein pauschaler Stop in Form eines einfachen Prozentverlusts.
+- Der hier gemeinte Stop-Loss ist der frühe Ausstieg aus einer Wette, die nicht gemäß der Prognoseerwartung läuft, und soll Verluste kappen, ohne die Gewinne zu begrenzen.
+- Wo das möglich ist, lässt sich ein Modell mit nur lehrbuchmäßigem Chancenverhältnis innerhalb vorgegebener Risikotoleranzen profitabel handeln.
+- Technisch ändern solche Regeln die Nutzenfunktion, indem sie die Eigenschaften der Ergebnismenge verändern; das Prognosemodell ist nur eines von mehreren Elementen.
+- Eine solche Rationierung erhöht den Durchschnittsgewinn der gesetzten Wetten und kann Trades, deren mittlerer Gewinn unter den Transaktionskosten liegt, in Gewinntrades verwandeln.
 
 ## Funktionsweise
 
@@ -249,6 +255,7 @@ aktualisiert: 2026-12-13
 - Für größere Geldmanager und Hedgefonds können mentale Stops passender sein, damit Banken oder Händler nicht auf den Orders sitzen und in einer Weise handeln, die einem schadet.
 - Viele Roulettespieler begrenzen den Verlust einer Sitzung und realisieren manchmal einen erheblichen Gewinn. Am Ende übersteigen die kleinen Verluste die wenigen großen, weil die mathematischen Quoten über die Zeit unerbittlich sind. Beim Aktienhändler beschweren zusätzlich die Handelskosten die Würfel gegen ihn.
 - Mit wachsender Verbreitung der Chartmethoden werden die in unprofitablen Trades hingenommenen Verluste eher größer und die Gewinne eher kleiner.
+- Eine Darstellung aus typischen kleinen Verlusten und gelegentlichem sehr großem Gewinn kann den großen kumulierten Verlust aus den vielen kleinen Verlusten vor dem großen Gewinn auslassen; das Spiel bleibt unsicher.
 
 ## Beispiele
 

@@ -94,6 +94,16 @@ aktualisiert: 2026-12-13
 - Die Mode des Chartlesens verdankt sich Vorteilen gegenüber planloser Spekulation, doch diese Vorteile schwinden, je mehr Chartschüler es gibt.
 - Mit der Verbreitung der Chartmethoden werden die Verluste unprofitabler Trades eher größer und die Gewinne eher kleiner, weil die Gruppe dasselbe Kaufsignal etwa gleichzeitig erhält und einen höheren Durchschnittspreis zahlt und beim gleichzeitigen Verkauf, ob zur Verlustbegrenzung oder zur Gewinnsicherung, einen niedrigeren Durchschnittspreis erzielt.
 - Die früher hilfreiche Stop-Loss-Order hat durch eben diese Verbreitung stark an Schutzwert verloren.
+- Öffentliche Zahlen zum Kapital von Hedgefonds und Eigenhandelstischen in systematischen Aktienstrategien gibt es nicht; aus Äußerungen von Clearing-Brokern, Anlegern und Einträgen in Barron’s, Altvest und Ähnlichem lässt sich ableiten, dass Zahl der Fonds und eingesetztes Geld vor 2000 stark stiegen.
+- Der Anstieg von Vermögen und Managern läuft seit zwei Jahrzehnten, die Performance fiel aber nicht im Gleichschritt mit dieser Zunahme.
+- Die Wettbewerbshypothese wurde angeboten, um das zweijährige Aussetzen der Performance zu erklären, also einen abrupten Halt nach zuvor ausgezeichneter Historie.
+- Mit dem steilen Marktrückgang 2000 bis 2002 erhöhten zuvor hedgefondsscheue Anleger die Allokation in alternative Disziplinen; daraus wird ein Stufensprung der Anlage in Statistical Arbitrage im Jahr 2002 abgeleitet, der nicht vollständig zum Jahresbeginn 2002 stattfand.
+- Das einfachste Wettbewerbsszenario lautet, viele Manager konkurrierten darum, dieselben Aktien zu denselben Preisen zu handeln.
+- Selbst eine Annäherung an dieses Szenario wäre den Teilnehmern über Liquiditätsprobleme sichtbar geworden, etwa unausgeführte Trades und höherer Slippage auf ausgeführten Trades.
+- Belege für diese Erklärung wurden nicht breit beansprucht.
+- Trotz der Performanceprobleme gibt es keinen Beleg für einen gleichzeitigen Anstieg des Market Impact und damit keinen Beleg, dass größerer Wettbewerb die Hauptursache des Renditerückgangs ist.
+- Viele Wetten werden weiterhin mit einem substanziellen Konsumentenüberschuss identifiziert.
+- Der Rückgang der Zahl der Gelegenheiten hängt direkt mit der Volatilität zusammen, die zum Teil durch größeren Wettbewerb unter mehr Statistical-Arbitrage-Managern gesenkt worden sein kann.
 
 ## Funktionsweise
 
@@ -123,6 +133,9 @@ aktualisiert: 2026-12-13
 - Weil die große Mehrheit der Anleger Risk Arbitrage meidet, besteht eine erhebliche Wahrscheinlichkeit, dass die Handvoll, die fähig ist und durchhält, attraktive Renditen erzielt.
 - Außer in kurzen Phasen, in denen Thrifts bei Privatanlegern populär waren, wurde dieses Feld praktisch ignoriert; nur eine kleine Zahl professioneller Anleger blieb über Jahre dabei.
 - Den Kauf von Wachstumsaktien zu großzügigen Preisen hält Graham für von Natur aus gefährlich und für umso gefährlicher, je populärer er wird.
+- Ein großes Equity-Statistical-Arbitrage-Portfolio ist bei der Liquidation so gebaut, dass es für andere Statistical-Arbitrage-Portfolios Verlustbedingungen erzeugt, weil Verkauf der Longs und Rückkauf der Shorts über den natürlichen Zyklus der anderen Spieler anhalten müssen.
+- Hält die Liquidation nicht über diesen Zyklus an, werden anfängliche Verluste umgekehrt, bevor bestehende Trades abgewickelt sind; der Schaden bleibt dann weitgehend auf die Gewinn-und-Verlust-Volatilität beschränkt.
+- Die Zerstörung ist überladen, weil beide Seiten der Spread-Wetten gleichzeitig nachteilig getroffen werden.
 
 ## Beispiele
 
@@ -139,6 +152,8 @@ aktualisiert: 2026-12-13
 - Anfang der 1980er gab es nur ein paar Dutzend Risk-Arbitrageure mit jeweils kleinen Kapitalpools; ihre wiederholten Erfolge wurden publik, neue Boutiquen entstanden, und die Konkurrenz zerstörte die Renditen nicht sofort, weil das Angebot solcher Anlagen durch die gleichzeitige Beschleunigung der Übernahmen mitstieg.
 - Ende der 1980er waren viele neue Teilnehmer in der Risk Arbitrage, darunter relativ unkundige Privatanleger und Konzerne; sie verengten die Spreads, senkten die Renditen bei mehr Risiko, und die früheren Überschussrenditen verschwanden.
 - 1990 platzten mehrere große Übernahmen, die Fusionstätigkeit brach dramatisch ein, viele Arbitrageure erlitten erhebliche Verluste, Kapital wurde abgezogen, Arbitrage-Abteilungen großer Wall-Street-Firmen wurden geschlossen und zahlreiche Boutiquen gaben auf; das erhöht die Wahrscheinlichkeit höherer künftiger Renditen für die, die weitermachen.
+- Im November 1994 beseitigte Kidder Peabody nach der Übernahme berichteterweise ein Pair-Trading-Portfolio von über 1 Milliarde Dollar.
+- Long-Term Capital Management hatte berichteterweise neben den beworbenen, hoch gehebelten Wetten auf Zinsinstrumente ein großes Pair-Trading-Portfolio, das im August 1998 liquidiert wurde, als massive Verluste andernorts die Solvenz bedrohten.
 
 ## Unterschiedliche Quellenpositionen
 

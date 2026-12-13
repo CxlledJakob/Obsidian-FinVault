@@ -103,6 +103,10 @@ aktualisiert: 2026-12-13
 - Sie stellen kurzfristig Liquidität bereit, wenn sie gebraucht wird, und nehmen schnelle Gewinne mit, sobald der Liquiditätsbedarf verschwindet.
 - Mit Milliarden zu verwalten kehrt die Rolle um: man wird selbst zur Partei, die Liquidität braucht, und muss dafür zahlen.
 - Viele einfache profitable Strategien dieses Typs wären für Hedgefonds völlig ungeeignet. Das ist die Nische unabhängiger Händler.
+- Die Konsolidierung der Floor-Specialists auf die nun fünf großen Häuser plus zwei kleine Unabhängige führte dazu, dass ein Großteil der Intraday- und der Tag-zu-Tag-Preisreversion von diesen Specialists internalisiert wurde.
+- Diese Specialists hatten Forschungsbudgets, Rechner und Personal, die die meisten Statistical-Arbitrage-Fondsmanager überstiegen, und den unfairen Vorteil der Sicht auf den Orderflow.
+- Die Hochfrequenz-Gelegenheit wurde rasch aus dem öffentlichen Bereich entfernt und von wenigen Bevorzugten monopolisiert.
+- Die europäischen Märkte sind voll elektronisch und darin näher an der NASDAQ als an der NYSE.
 
 ## Funktionsweise
 

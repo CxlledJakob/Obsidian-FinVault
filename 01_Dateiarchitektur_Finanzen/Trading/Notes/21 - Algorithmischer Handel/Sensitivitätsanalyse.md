@@ -73,6 +73,28 @@ aktualisiert: 2026-12-13
 - Der Ansatz ist nur so gut wie die Annahmen über die Zukunft; kleine Änderungen, etwa der langfristigen Wachstumsrate der Cashflows, können die prospektiven Renditen dramatisch verändern.
 - In die Hürde der verlangten Rendite geht viel Urteil ein; sie ist nach der Qualität des Geschäfts und nach den erwarteten Renditen der Alternativen zu verfeinern.
 - 1974 wäre die Hürde viel höher gewesen, vielleicht 25 Prozent statt später wenigstens 15 Prozent, weil es so viele unterbewertete Aktien gab und die Zinsen höher waren.
+- Die Korrelationen der Renditen zwischen den Ereignissen sind robust, also nicht empfindlich, gegen die genaue Kalibrierung des Algorithmus, der die Ereignisse erkennt. Deshalb muss man sich nicht übermäßig darum sorgen, welchen Ereignissatz man als Filter für risikokontrollierte Kandidatenpaare nimmt.
+- Tabelle 2.1, Chrysler und General Motors: bei 30 Prozent 22 Ereignisse und Korrelation 0,75, bei 25 Prozent 26 Ereignisse und 0,73, bei 20 Prozent 33 Ereignisse und 0,77, gegen 0,53 auf 332 täglichen Beobachtungen. Die Unterschiede zwischen den Ereignisserien sind unbedeutend.
+- In anderen Beispielen erfasst ein weniger strenges Kriterium nicht immer die vollständige Menge der Wendepunkte, die ein strengeres Kriterium gefunden hat, wenn die Fensterlänge geändert wird.
+- Beim General-Motors-Chart kommen bei 25 Prozent der lokalen Volatilität vier zusätzliche lokale Extrema gegenüber 30 Prozent hinzu, bei 20 Prozent acht, jeweils ohne den Reihenendpunkt. Zwei Extremstellen Mitte 1997 fehlen bei 30 Prozent trotzdem und liefern in wenigen Tagen etwa minus 4 Prozent.
+- Extreme schwanken stark, ihre Projektion ist unsicher. Daraus folgt eine erhebliche Marge von 20 Prozent. Selbst wenn historisch die größten 10 Prozent der Spread-Auslenkungen genügten, wäre es unklug, sich im Handel auf diese Marge zu verlassen, weil künftige Extreme andere sind.
+- Eine ruhige Spread-Phase lässt das Geschäft arm aussehen, weil wenige Gelegenheiten erkannt werden, obwohl profitable Bewegungen da sein können. Eine volatile Phase erhöht die Schwankung der Mark-to-Market-Erlöse, nicht aber einen Rückgang von Geschäft oder Gesamtgewinn.
+- Dieselbe Paarhistorie mit der Kalibrierung eines anderen Zeitraums zu handeln, ist empfindlich: die Schwellen von 2000 auf 2002 bis 2003 setzen keine Trades und versäumen Gelegenheiten, die Schwellen eines engeren Abschnitts auf den 20-Dollar-Spread setzen teure offene Verluste.
+- Wie viel Stabilität der Wechsel von Extrem-Abständen zu Abständen von der Mitte wirklich bringt, ist bestreitbar, weil die Standardabweichung die Extreme durch das Quadrieren überproportional gewichtet.
+- Ein Werkzeug, das Fensterlänge und Bandbreite nach dem höchsten simulierten Gewinn wählt, ist eine flache Analyse, auf die man sich nicht allein verlassen sollte.
+- Die archetypische Antwortkurve eines Modellkoeffizienten zeigt über den möglichen Werten einen stetigen Renditeanstieg, dann ein Plateau und danach einen steilen Abbruch.
+- Jedes Jahr ist die Antwort ähnlich, aber verschieden; für die Wahl des Betriebswerts müssen Form der Kurve und natürliches Ausmaß der Variation zusammen gelesen werden.
+- Den Maximumpunkt der vergangenen Kurve zu nehmen ist riskant, weil die Kurve sich in manchen Jahren so verschiebt, dass die Performance von der Klippe fällt; die Kalibrierung soll von der Klippe zurücktreten.
+- Eine Spanne des Parameterraums liefert Jahr für Jahr gute Performance, wandert aber langsam; die alte Spanne bleibt eine Weile brauchbar und wird über mehrere Jahre unattraktiver.
+- Bei mehreren Parametern hängt die Wirkung einer Änderung eines Parameters von den Einstellungen der übrigen ab; die Überwachung muss diese Interaktionen ebenso aufdecken wie die direkte Antwort.
+- Das Aktualisieren des lokalen Mittels nach der Steigungsänderung senkt die Empfindlichkeit des Cuscore, diese Änderung zu erkennen.
+- Die Empfindlichkeit lässt sich zurückgewinnen, indem die Aktualisierung des lokalen Mittels verzögert wird.
+- Eine Verzögerung des EWMA um mehr als fünf Beobachtungen soll die Wahrscheinlichkeit erhöhen, eine Katastrophenbewegung im Rauschen zu erkennen, wenn der Aufbau sanft ist; das ist zugleich Modellierkunst und Leistungscharakteristik des Detektors.
+- Beim Übergang von rauschfreien Archetypen zu verrauschten Realdaten wird das Unterscheiden einer Änderung im Cuscore nahezu hoffnungslos.
+- Die Steigungsschätzung aus dem EWMA über die jüngsten vier Perioden verschlechtert sich bei schon bescheidenem Rauschen erheblich als empfindliche Diagnostik.
+- Die Empfindlichkeit dieser Steigungsschätzung ist größer bei längerem Fenster, wenn der zugrunde liegende Trend außer am betrachteten Punkt konstant ist.
+- Der Anfangsvorteil des Cuscore mit bekannten Steigungen vor und nach der Änderung gegenüber dem Standard-Cuscore wächst mit dem Größenverhältnis der beiden Steigungen und mit der Dauer vor der Änderung.
+- Welche operative Variante praktisch dominiert, der Cuscore mit lokalem Mittel oder der mit lokal geschätzter Steigung, hängt von der Dynamik der Katastrophen und der Vorperioden ab.
 
 ## Funktionsweise
 
@@ -92,6 +114,11 @@ aktualisiert: 2026-12-13
 
 ## Voraussetzungen
 
+- Für die Untersuchung zählt die Verteilung der Differenzen zwischen zugrunde liegendem Trend und dem Vorläufertrend der Katastrophe.
+- Für die Untersuchung zählt die Verteilung der Größe der katastrophischen Reversionen.
+- Für die Untersuchung zählt die Beziehung dieser Größe zur Dauer des Aufbaus und zur Größe der Differenz zwischen zugrunde liegendem Trend und Vorläufertrend.
+- Für die Untersuchung zählt, welche Menge von Katastrophen ökonomisch wünschenswert einzufangen ist.
+- Für die Untersuchung zählen die Kosten einer falschen Identifikation einer Katastrophe.
 
 ## Anwendung im Trading
 
@@ -104,6 +131,9 @@ aktualisiert: 2026-12-13
 ## Regeln und Kriterien
 
 - Fällt die Performance so stark, dass jeder Parametersatz außer dem optimalen inakzeptabel ist, leidet das Modell sehr wahrscheinlich unter Data-Snooping-Bias.
+- Der Eingriffs-Diskontfaktor wird bestimmt, indem historische Stufensprünge isoliert und Diskontfaktoren variiert werden, bis das Prognosemuster über die Fälle hinreicht.
+- Ob drei oder vier Standardabweichungen einen Niveauwechsel anzeigen, wird an den Daten geprüft: wie oft drei Standardabweichungen vorkommen, wie viele Fehlalarme entstehen, wie viele Sprünge bei vier Standardabweichungen fehlen und was das für die Spread-Wetten kostet.
+- Normalverteilungs-Wahrscheinlichkeiten taugen dafür nicht, weil drei Standardabweichungen dort 0,2 Prozent der Zeit ausmachen, Spreads aber typischerweise nicht normal sind; Histogramm gegen die an Mittel und Varianz angepasste Normaldichte, Ränder und Mitte, ist der Prüfweg.
 
 ## Risiken und Grenzen
 

@@ -531,6 +531,50 @@ aktualisiert: 2026-12-13
 - Bleiben zwei Aktien kointegriert, laufen die passend gewichteten Kurse unwahrscheinlich auseinander. Ihre Tages-, Wochen- oder sonstigen Renditen können dabei weitgehend unkorreliert sein.
 - Korrelation und Kointegration sind verschieden. Korrelation betrifft das kurzfristige Verhalten der Renditen von zwei oder mehr Aktien, Kointegration das langfristige Verhalten ihrer Preise.
 - Harry Markowitz trug in den 1950er Jahren die Auffassung bei, dass auf Grundlage eines Verständnisses der Korrelation die Hinzunahme eines risikoreichen Assets das Gesamtrisiko eines Portfolios senken kann, weil die Diversifikation zunimmt.
+- Ein früher Filter maximierte Korrelationen: die Korrelation jedes Kandidatenpaares wurde zum Beispiel aus zwei Jahren Tagesdaten gerechnet, und nur Paare über einem Minimum blieben. Unter der Annahme, vergangene Korrelation sage künftige voraus, fallen Paare mit geringer oder fehlender Beziehung heraus.
+- Die Begründung lautete, unkorrelierte Aktien seien verhaltensmäßig unverbunden und als Paar deshalb unprognostizierbar.
+- Reversionswetten auf Paar-Spreads funktionieren am besten, wenn die beiden Kurse sich fortlaufend voneinander entfernen und wieder zusammenkommen. Steigt A, während B fällt, und umgekehrt, entsteht eine sehr niedrige, sogar negative Korrelation.
+- Die frühen Filter auf hohe Korrelation waren aus Renditesicht nicht einfach falsch: kurzfristig kann der Ausschluss niedrig korrelierter Paare Gewinn kosten, langfristig verbessert sich die Risikolage deutlich.
+- Aktien, die sich typisch gegenläufig oder unverbunden bewegen, reagieren auf fundamentale Marktereignisse eher unterschiedlich als Aktien, die sich zusammen bewegen. Irgendwann erzeugen unverbundene Aktien sehr wahrscheinlich einen teuren Paartrade.
+- Zur Risikominimierung werden Paare mit ähnlicher Ereignishistorie gesucht: Gipfel und Täler zeitnah und zwischen diesen Ereignissen ähnlich große Bewegungen. Solche Paare reagieren nach einer Marktstörung, politisch oder industriell, weniger wahrscheinlich divergent, außer vielleicht unmittelbar danach.
+- Zur Gewinnmaximierung sollen die beiden Aktien zwischen den Ereignissen verschiedene Preispfade laufen und so viel negative Korrelation wie möglich zeigen, also auseinander und wieder zusammen. Kapitel 5 behandelt erwünschte und unerwünschte Paarkorrelationen formal.
+- Tabelle 2.1 für Chrysler vor der Übernahme durch Daimler und General Motors: tägliche Renditen, 332 Ereignisse, Korrelation 0,53; 30-Prozent-Bewegung, 22 Ereignisse, 0,75; 25 Prozent, 26 Ereignisse, 0,73; 20 Prozent, 33 Ereignisse, 0,77.
+- Der Anstieg der Korrelation der Renditen zwischen den Ereignissen ist auffällig, die Unterschiede zwischen den alternativen Ereignisserien sind unbedeutend. Korrelationen zwischen den Ereignissen sind robust gegen die genaue Kalibrierung des Ereignisalgorithmus, sodass die Wahl der Ereignismenge als Filter für risikokontrollierte Kandidatenpaare nicht übermäßig empfindlich ist.
+- Korrelationssuchen dieser Art wurden in den 1980er-Jahren von Hand programmiert; das ist für die einfachere Suche nicht mehr nötig. Werkzeuge, die Ereignis- oder Wendepunkte erkennen und Korrelationen zwischen den Ereignissen rechnen, sind nach dem Stand des Textes kommerziell nicht bekannt.
+- Ereigniskorrelationen identifizieren Aktiengruppen mit gemeinsamen Risikofaktoren: die Titel ändern den Preis wiederholt gleichzeitig, gleichgerichtet und in ähnlichem Ausmaß.
+- Innerhalb der Gruppe haben die Aktien eine ähnliche Elastizität auf Nachrichten, Event Betas genannt.
+- Ein daraus dollar-für-dollar long und short gebautes Portfolio hat eine geringe Wahrscheinlichkeit großer Verluste aus auseinanderlaufenden Reaktionen der Bestandteile auf einen Marktschock.
+- Die Unabhängigkeitsannahme des 75-Prozent-Satzes lässt sich durch Korrelation null ersetzen: geometrisch genügt, dass die Konturen der gemeinsamen Verteilung symmetrisch sind.
+- Bei symmetrischer Dichte sind die Konturen Kreise, wenn unkorreliert, und Ellipsen, wenn korreliert; teilt man entlang der Haupt- und Nebenachsen und halbiert radial vom gemeinsamen Median, entstehen wieder gleichwahrscheinliche Regionen.
+- Haben Pt und Pt−1 die Kovarianz c, wird Zt = a mal (Pt minus r mal Pt−1) gesetzt mit r gleich der Kovarianz geteilt durch die Varianz von Pt−1, damit Pt−1 und Zt unkorreliert sind, und mit a gleich (1 minus r zum Quadrat) hoch minus 1/2, damit die Varianz von Zt gleich der Varianz von Pt ist.
+- Der Satz gilt für Pt−1 und Zt, sofern Zt dieselbe Verteilung behält wie Pt−1, und wird zur Wahrscheinlichkeit 0,75 für die Ereignisse, in denen Pt auf der richtigen Seite von (a hoch minus 1 plus r) mal Pt−1 liegt, je nach Lage von Pt−1 zum Median.
+- Korrelation null, also r = 0 und a = 1, ist der Spezialfall; die Grenze teilt die Quadranten in Anteilen, die von der Korrelation abhängen, und halbiert sie nur im unkorrelierten Fall.
+- a hoch minus 1 plus r gleich der Wurzel aus (1 minus r zum Quadrat) plus r; das Maximum Wurzel 2 liegt bei r gleich der Wurzel aus 1/2.
+- Zusätzlich muss eine Linearkombination von Variablen mit der genannten Randverteilung diese Verteilungsform behalten; das gilt für normale Variablen und für bivariate Student-t, aber nicht allgemein.
+- Bei perfekter Korrelation, r gegen 1 und a gegen unendlich, bricht das Ergebnis zusammen: die zwei Freiheitsgrade kollabieren zu einem, die zwei Tage sind auf denselben Preis gezwungen, und die Reversionsaussage ist unmöglich.
+- ENL und RUK sind auf der kurzfristigen Renditeskala, die für die lokale Volatilität zählt, negativ korreliert: die eine steigt, wenn die andere fällt.
+- Negative Korrelation, also negative Kovarianz, hebt die Spread-Volatilität über beide Einzelvolatilitäten.
+- Bei perfekt positiver Korrelation ist der Spread konstant und ohne Volatilität.
+- Bei perfekt negativer Korrelation, A gleich minus B, ist die Spread-Volatilität doppelt so groß wie die Einzelvolatilität.
+- Statistisch unverbundene Aktien haben die Kovarianz null. Dann ist die Spread-Volatilität die Wurzel aus der Summe der beiden Varianzen und größer als jede Einzelvolatilität.
+- Aus den Verläufen von Aktien- und Spread-Volatilität lassen sich Phasen wechselnder lokaler Korrelation, von positiv nach negativ, ablesen. Die Korrelation lässt sich auch direkt rechnen.
+- Zwei verschiedene, breit aufgestellte Aktienportfolios, die mit einem Reversionsmodell gehandelt werden, zeigen sehr wahrscheinlich ein hohes Zusammentreffen der Verlustperioden.
+- Für alle Spread-Reversionswetten gilt zu einem Zeitpunkt gemeinsam, dass relativ schwach beurteilte Aktien long und relativ stark beurteilte Aktien short gehalten werden, unabhängig von der genauen Strategiedefinition, dem Universum und den einzelnen Wetten.
+- Mark-to-Market-Verluste sind dann unvermeidlich.
+- Die Höhe der Verluste, die Dauer der Verlustserie und die Zeit bis zur Erholung unterscheiden sich zwischen Managern und hängen stark von den einzelnen Reversionsmodellen und den Risikentscheidungen ab.
+- Die direktionale Korrelation der Manager ist bei angstgetriebenem Verkauf hoch.
+- Die numerische Korrelation muss nicht hoch sein, weil die Höhe der Renditen in negativen Perioden für verschiedene Portfolios recht unterschiedlich sein kann.
+- Nichts an der Logik angstgetriebenen Verkaufs legt nahe, dass er geordnet, gleichmäßig über Sektoren oder Kapitalisierungen oder sonst aufgeräumt verteilt wäre.
+- Die Korrelation der tatsächlichen Renditen in Verlustperioden, gemeinsam und getrennt von den Renditen in Gewinnperioden betrachtet, kann positiv, negativ oder null sein.
+- Verlustperioden werden definitionsgemäß immer von Gewinnperioden gefolgt.
+- Längere Marktstörungen, unterbrochen von Entlastung, erzeugen für Spread-Reversionsstrategien ähnliche Muster von Verlust- und Gewinnintervallen.
+- In allgemein positiven Perioden für den Spread-Handel ist weniger Übereinstimmung der Renditen verschiedener Strategien zu erwarten, weil die Renditen von den genauen dynamischen Bewegungen der einzelnen Modelle abhängen.
+- Bei einem im Detail bekannten Fonds sind prognostizierte und erzielte Rendite über drei Jahre für die Mehrheit der Trades positiv und statistisch signifikant korreliert.
+- Außerordentlich niedrige Volatilität zusammen mit hohen Korrelationen begrenzt stark, was aus Reversionsspielen zu machen ist.
+- Die Korrelationen sind inzwischen gesunken und haben die kurzfristigen Reversionsgelegenheiten vergrößert.
+- Der wachsende Einsatz börsengehandelter Fonds arbeitet daran, die Korrelationen höher als die historischen Normen zu halten.
+- Verlagern Anleger in diese Fonds, wird jeder de facto ein Indexierer.
+- Im März 2003 liefen die meisten Aktien eng im Gleichklang; die gedämpfte Volatilität kam von globalen Sicherheitsorgen.
 
 ## Funktionsweise
 
@@ -726,6 +770,16 @@ aktualisiert: 2026-12-13
 - In Abbildung 9.12, Clayton-Copula, Portfoliogröße m = 100, marginale Ausfallintensität γ = 0,02 und erster Ausfall nach vier Monaten, erzeugt eine Einjahres-Ausfallkorrelation von 2 Prozent einen stärkeren Ansteckungseffekt auf die Ausfallintensität als eine Korrelation von 0,5 Prozent.
 - Im künstlichen Beispiel sind A und B kointegriert und nicht korreliert. Der Spread der Kurse kehrt nach einer Weile auf etwa 1 Dollar zurück. An den meisten Tagen bewegt sich B nicht.
 - KO und PEP kointegrieren nicht: CADF-t-Statistik −2,14 gegen den 10-Prozent-Kritikwert −3,038, Wahrscheinlichkeit unter 90 Prozent. Die Korrelation ihrer Tagesrenditen ist 0,4849, der P-Wert ist 0, die Korrelation ist statistisch signifikant.
+- Nach den Anschlägen 2001 zeigten so gebaute Event-Beta-neutrale Large-Cap-Portfolios nur alltägliche Bewertungsschwankung trotz dramatischem Marktverfall und gestiegener Einzelvolatilität.
+- Die durchschnittliche Korrelation von General Motors und Ford in den ersten sechs Monaten 1999 beträgt 0,58. Die maximale 20-Tage-Korrelation ist 0,86, die minimale minus 0,15.
+- Für die Ausnutzung des Spreads zählen die dynamischen Änderungen dieser Korrelation und damit der Spread-Volatilität sowie deren Schwankungsbreite.
+- Fonds A und Fonds B zeigen insgesamt positiv korrelierte Monatsrenditen mit einer bescheidenen Korrelation von 0,4.
+- Diese Korrelation von 0,4 wird von den beiden Quadranten getrieben, in denen beide Fonds gewinnen oder beide verlieren und in denen die meisten Handelsergebnisse liegen.
+- Innerhalb dieser Quadranten ist die Korrelation negativ: minus 0,19 in den schlechten Zeiten und minus 0,22 in den guten Zeiten.
+- Positive Gesamtkorrelation bei negativer Korrelation in allen dominanten Teilperioden ist ein Beispiel für den Fehlschluss der Korrelation.
+- Die Stärke der Beziehung im negativen Quadranten ist mit 0,19 niedriger als im positiven Quadranten mit 0,22, entgegen der zuvor beschriebenen allgemeinen Erwartung.
+- Im negativen Quadranten liegen nur zehn Datenpunkte, kaum ein Viertel der Zahl im positiven Quadranten, sodass die Korrelation schlechter geschätzt ist.
+- Zehn ist eine kleine Zahl, um eine veränderliche Beziehung zu schätzen.
 
 ## Unterschiedliche Quellenpositionen
 

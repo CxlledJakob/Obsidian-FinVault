@@ -74,6 +74,13 @@ aktualisiert: 2026-12-13
 - Wäre der Gewinn über fundamentale Zielpreise so einfach, müssten Anleger nur täglich die Berichte der Aktienanalysten lesen.
 - Ausstiegssignale sollen für Mean-Reversion- und für Momentum-Strategien unterschiedlich gebildet werden.
 - Ein Stop-Loss kann zu Momentum-Strategien passen, zu Reversal-Strategien aber nicht.
+- Ein Popcorn-Move endet, wenn die Spread-Reihe zum lokalen Mittel zurückkehrt, zuzüglich eines Stücks jenseits des Mittels durch stochastische Resonanz.
+- Eine Katastrophenbewegung wird bislang am besten als beendet bestimmt durch eine feste Dauer nach der Entdeckung eines Spikes in der Gegenrichtung ihrer Entwicklung.
+- Entwickelte sich die Katastrophe als Anstieg über den zugrunde liegenden Trend, ist die beendende Änderung ein plötzlicher Rückgang.
+- Die bislang beste Ausstiegsregel für das Ende der Wette kombiniert die Dauer und die Größe der katastrophischen Bewegung.
+- Eine erhebliche Gefahr ist, zu lange zu warten und in eine folgende Katastrophe zu geraten, die die Gewinne der ersten aufhebt.
+- In der Katastrophenbewegung zielt die Reaktion auf ein altes, nicht wirklich relevantes Benchmark-Niveau statt auf das Mittel.
+- Kurzfristige katastrophische Rücknahmen sind gewöhnlich partiell.
 
 ## Funktionsweise
 
@@ -99,6 +106,9 @@ aktualisiert: 2026-12-13
 - Es kann dagegen einen Zielpreis oder eine Gewinnobergrenze empfehlen, wenn die Umkehr so weit gelaufen ist, dass die gegenüberliegende Einstiegsschwelle erreicht wird.
 - Eine Mean-Reversal-Position über Haltedauer oder Gewinnobergrenze zu schließen ist deutlich sinnvoller als über einen Stop-Loss, weil der Stop hier oft den Ausstieg zum schlechtesten Zeitpunkt bedeutet.
 - Die Ausnahme ist, wenn man glaubt, wegen jüngster Nachrichten plötzlich in ein Momentum-Regime geraten zu sein.
+- Ob die katastrophische Bewegung ein einzelner großer Move oder ein Trend über mehrere Perioden ist, der Beginn zeigt sich durch Cuscore-Überwachung.
+- Eine zweite modifizierte Cuscore-Statistik behandelt den Aufbau der Katastrophe selbst als Trend und schätzt ihn vom geschätzten Beginn bis eine oder zwei Perioden vor der jüngsten Beobachtung.
+- Dieser Cuscore sucht einen Spike entgegen der Aufbaurichtung; ein Spike darf eine oder zwei Perioden dauern, deshalb bleiben die jüngsten paar Beobachtungen aus der Trendschätzung ausgeschlossen.
 
 ## Voraussetzungen
 
@@ -153,6 +163,34 @@ aktualisiert: 2026-12-13
 - Ausstiegsschwellen und die Haltedauer zählen zu den freien Parametern der Faustregel von höchstens fünf Parametern.
 - Ob Positionen über Nacht gehalten werden, ist eine qualitative Entscheidung, die durch wiederholtes Testen auf demselben Datensatz Data-Snooping-Bias aufnehmen kann.
 - In einem Modell ohne freie Parameter ist ein fester Gewinn-Cap kein Eingabeparameter. Er wird bestimmt, indem solche Größen in einem gleitenden Lookback-Fenster dynamisch optimiert werden.
+- Regel 1 löst die Spread-Wette auf, wenn der Spread 0 Dollar erreicht; im CAL-AMR-Beispiel mit Spanne von minus 2 bis 6 Dollar ist der Einstieg bei 4 Dollar.
+- Regel 2 ersetzt diese Ausstiegsbedingung durch eine Umkehr der Long- und Short-Positionen, in einer Variante des Turtle Trade der Rohstoffhändler.
+- Unter Regel 2 wird immer eine Position gehalten: sie wartet darauf, dass der Spread von einem niedrigen Wert aus wächst oder von einem hohen Wert aus fällt.
+- Mit der Umkehr kamen mehr Trades und größere Gewinne, ohne zusätzliche Arbeit.
+- Regel 3 lässt die Umkehrwette von Regel 2 unverändert und fügt nur einen zweiten Einstieg bei 6 Dollar hinzu; 2003 gab es keine Umkehrwette, die Position wurde ins Jahr 2004 vorgetragen.
+- Am Bild von CAL und AMR wird die Position aufgelöst, wenn der Spread sich schließt, nachdem bei weitem Spread die billigere Aktie gekauft und die teurere leerverkauft wurde.
+- Die automatische 20-Prozent-Marge setzt im ersten Beispiel, Spanne minus 2 bis 7 Dollar, den Ausstieg von Regel 1 bei 0 Dollar und den Einstieg bei 5 Dollar. Im zweiten Beispiel, Spanne 3 bis 22 Dollar, liegen Ausstieg und Einstieg bei 7 und 18 Dollar.
+- Regel 2 auf den rollierenden Drei-Monats-Grenzen des CAL-AMR-Spreads 2000 bis 2003 ergibt 19 Trades, das erste Quartal 2000 ausgenommen, weil die Grenzen auf unzureichenden Daten beruhen: 4 Verlusttrades und 15 Gewinntrades.
+- Sowohl die gewinnenden als auch die verlierenden dieser Trades durchlaufen Phasen erheblicher Mark-to-Market-Verluste, bevor gegen Ende des Trades Gewinne anfallen.
+- Die obere Grenze bedeutet, den Spread zu shorten, die untere, den Spread zu kaufen.
+- Regel 4 löst die Positionen auf, wenn der Spread zum Mittel zurückkehrt, statt anzunehmen, er laufe über das Mittel hinaus bis zu einem Extrem auf der gegenüberliegenden Seite.
+- In Abbildung 2.5, Tafel b, erkennt die Turtle-Regel einen einzigen Trade mit 2 Dollar Gewinn. Die Popcorn-Regel, Ausstieg bei der Rückkehr zum Mittel, erkennt vier Trades mit zusammen 4 Dollar Gewinn und enthält Zeiten, in denen kein Kapital gebunden ist.
+- Den Popcorn-Prozess mit dem Turtle Trade auszunutzen ist nicht effizient. Viele ausgearbeiteteren Modelle, für Paar-Spreads oder kompliziertere Funktionen von Preishistorien, beruhen auf der Rückkehr zum Mittel und nicht auf dem sinusförmigen Turtle-Prozess.
+- Stochastische Resonanz, beschrieben in Kapitel 3, erlaubt eine wertvolle Änderung der Ausstiegsbedingung von Regel 4.
+- Ein Spread, von dem die Rückkehr zum lokalen Mittel erwartet wird, kann weiter steigen, über den Punkt hinaus, an dem Stop-Loss-Grenzen den Ausstieg erzwingen.
+- Die Reversions-Ausstiegsregel wird von Ausstieg bei Prognose null abgeändert zu einem Ausstieg ein wenig auf der anderen Seite der Nullprognose, von der aus die Wette eröffnet wurde.
+- Dieses Wenig wird aus der Schwankungsspanne des Spreads in den jüngeren Episoden kalibriert, in denen er um das lokale Mittel irrte, bevor er ausbrach; GARCH, stochastische Volatilität oder andere Volatilitätsprognosen können dafür nützlich sein.
+- Das Muster der Abweichungen zwischen Prognose und Ergebnis erlaubt reichere Reaktionen auf Verluste als ein pauschaler Stop in Form eines einfachen Prozentverlusts.
+- Ein Stop-Loss als früher Ausstieg aus einer Wette, die nicht gemäß der Prognose läuft, soll Verluste kappen, ohne Gewinne zu begrenzen, und ändert damit die Nutzenfunktion: das Prognosemodell ist nur eines von mehreren Elementen.
+- Drei archetypische Bahnen der kumulierten Rendite von Eröffnung bis Auflösung sind dauerhafter Gewinn, dauerhafter Verlust bis zur Streichung und die J-Kurve aus anfänglichem Verlust, Aufholung und Gewinn.
+- Alle signalisierten Wetten werden gehalten, bis das Modell ein Ausstiegssignal erzeugt; die Wetten werden nicht neu gewichtet, und es wird keine Stop-Loss-Regel angewendet.
+- Spreads, die sich verengen, führen zu Wettausstiegen, also zu Gewinnmitnahmen.
+- Dauert der Verkauf lange genug, und bei einem großen Bestand ist das fast garantiert, vollendet sich der natürliche Handelszyklus der Spread-Strategie, und die neuen Trades steigen aus und schreiben die Verluste fest.
+- Manche zuvor eröffneten Positionen enden auf ihrer natürlichen Dynamik, und das Modell wartet danach auf neue Einstiegsbedingungen.
+- Statt beim Prognosewert 0 auszusteigen, wird ein Intervall um 0 bestimmt und auf ein stark günstiges Ergebnis gemäß der Rauschverteilung gewartet; der Eingang liegt bei a, der Ausgang bei b und nicht bei c.
+- Ein kürzerer Lookback signalisiert den Ausstieg zu früh und schreibt den Verlust fest.
+- Ein längerer Lookback erzeugt den Standardgewinn über eine verlängerte Dauer und damit eine viel niedrigere Rendite.
+- Nirgendwo werden Gewinne beschleunigt; ohne Eingriff muss die Rendite sinken.
 
 ## Risiken und Grenzen
 
@@ -163,6 +201,9 @@ aktualisiert: 2026-12-13
 - Nicht jede stationäre Reihe trägt, wenn die Halbwertszeit beispielsweise zehn Jahre lang ist.
 - Ein Short-Einstiegssignal als Ausstieg bei Aktien ist nicht optimal, weil Aktienkurse sich nicht symmetrisch bewegen: Sie haben einen Aufwärtsdrall und steigen meist langsamer als sie fallen, sodass eine antizipierte Abwärtsbewegung oft zu einem frühen Ausstieg aus einem sonst sehr profitablen Trade führt.
 - Da Swing-Trades den Wendepunkt antizipieren, läuft der Preis zwangsläufig manchmal weiter und wird zu einer neuen Trendbewegung; dann steht man genau auf der falschen Seite.
+- Eine Geschichte aus vielen kleinen Verlusten und gelegentlichem sehr großem Gewinn kann den aufsummierten großen Verlust vor dem großen Gewinn verschweigen; das Spiel bleibt unsicher, nur die Regeln sind andere.
+- Die Frage, wann eine Katastrophenbewegung vorbei ist, ist nicht mit dem Erfolg beantwortet, den der Autor in anderen Bereichen der Statistical-Arbitrage-Modellierung erreicht hat.
+- Für Modellierung und Vorschrift der Handelsregel bleibt an dieser Stelle viel Raum zur Verbesserung.
 
 ## Beispiele
 

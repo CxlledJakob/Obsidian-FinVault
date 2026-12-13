@@ -272,6 +272,16 @@ aktualisiert: 2026-12-13
 - Trotz wachsender Komplexität kann die fundamentale Marktineffizienz, die ausgenutzt werden soll, dieselbe bleiben.
 - Mechanische Prognosesysteme klingen aus Vorüberlegungen nur vage plausibel und stützen ihre Überzeugungskraft darauf, dass sie in einer Reihe vergangener Jahre funktioniert haben.
 - Viele Prognosedienste setzen voraus, dass Zeitabstände oder Koinzidenzen, die mehrfach vorgekommen sind oder mühsam durch Versuch und Irrtum ermittelt wurden, künftig in ähnlicher Weise wieder eintreten. Graham nennt das eine Art Pseudowissenschaft.
+- Das CSFB-Werkzeug sucht systematisch viele alternative Spezifikationen durch, nämlich Fensterlänge und Zahl der Standardabweichungen für die Einstiegsgrenzen, und maximiert den simulierten Handelsgewinn statt Maximum Likelihood oder Kleinste Quadrate.
+- Diese Auswahl wird durch den alleinigen Fokus auf In-Sample-Rechnungen untergraben; gesucht ist die Gewinnmaximierung out of sample unter Beachtung von Drawdown-Grenzen, was das Werkzeug in Richtung eines Strategiesimulators schiebt.
+- Je mehr Modelle an denselben Daten getestet werden, desto größer ist die Wahrscheinlichkeit, eine scheinbar gute Anpassung zu finden.
+- Das sind bekannte und oft ignorierte Einzelheiten guter angewandter Statistik.
+- Überspezifität, wo sie unnötig ist, führt zu übergroßer Prognosevarianz, weil ein endlicher Datenbestand kein unendlich teilbares Informationsreservoir ergibt.
+- Je feiner die Daten in verschiedene Gruppen zerschnitten werden, desto weniger Information bleibt über jede Gruppe; sind zwei oder mehr Gruppen für den Untersuchungszweck im Wesentlichen identisch, werden die Daten am besten gepoolt.
+- Ein für alle Aktien gleicher Volumenfußabdruck kann funktionieren, leidet aber unter unnötig großen Ungenauigkeiten, also unter Rauschen oder Fehlervarianz.
+- Die Reversionsmuster des ursprünglichen Pairs-Geschäfts hielten mit ökonomisch ausbeutbarer Häufigkeit und Größe anderthalb Jahrzehnte, bevor Technik und Marktentwicklung eine dramatische Änderung verursachten.
+- Das Tagesmuster von vor zehn Jahren liegt dem heutigen wahrscheinlich nicht nahe; das einfach anzunehmen, wäre unratsam.
+- Box und Luceño werden dahin zitiert, die Sorge um alles sei kontraproduktiv, weil sie zu fortwährendem Basteln an einem korrekt arbeitenden System als Reaktion auf eingebildete Phantome in den Daten führen kann.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Heteroskedastizität
@@ -143,15 +143,36 @@ aktualisiert: 2026-12-11
 - Im DVEC, im CCC und im DCC wird die bedingte Varianz einer Komponentenreihe nur von großen verzögerten Werten derselben Reihe getrieben. Im BEKK kann ein großer verzögerter Wert einer anderen Komponente diese bedingte Varianz direkt beeinflussen.
 - Im PC-GARCH erhalten die Eigenwerte der bedingten Kovarianzmatrix, die Diagonalelemente von Δ²_t, jeweils eine univariate GARCH-Dynamik, während die Eigenvektoren zeitlich fest bleiben.
 - Im idealen Faktormodell mit GARCH-Fehlern ist die bedingte Kovarianz der idiosynkratischen Fehler diagonal. Große gemeinsame Bewegungen laufen dann über die Faktoren, nicht über eine sich ändernde Korrelation der Fehler.
+- Bedingte Heteroskedastizität wird im GARCH als nichtlineare Struktur der Fehlervarianz eines linearen Regressionsmodells gefasst: die Varianz ist eine lineare Funktion des Fehlerterms statt einer Konstanten oder einer im Voraus bekannten Funktion von Modell oder Zeit.
+- Bei inhomogenen Varianzen werden die Spreads jeden Tag unabhängig aus einer festen Verteilungsfamilie gezogen, das Mitglied des Tages ist unsicher und die Mitglieder unterscheiden sich nur durch die Varianz.
+- Sind die Tagesvarianzen unabhängig zufällig, sehen die Spreads aus, als kämen sie nicht aus einer Verteilung bei gegebenem σ, sondern aus der über die Varianz integrierten Verteilung, gemittelt über die relativen Häufigkeiten der möglichen Varianzen.
+- Sind die bedingten Verteilungen normal mit konstantem Mittel und die Varianzen invers-gamma, sehen die Spreads wie aus einer Student-t aus; das zufällige Element sorgt dafür, dass die Tagesübergänge so aussehen.
+- Die 75-Prozent-Regel gilt für Folgen mit inhomogener Varianz.
+- Bedingte Spreadverteilung und unbedingte Varianzverteilung brauchen keine bequeme geschlossene Form; jede reguläre, stetige Verteilung liefert das 75-Prozent-Ergebnis.
+- Die meisten Volatilitätsschübe sind erhöhte Volatilität aus einem gewöhnlichen Niveau, typischerweise bei schlechten Unternehmensnachrichten; Schübe niedriger Volatilität waren historisch seltener.
+- Seit Anfang 2003 sinkt die Volatilität von Aktien an den US-Börsen; die Spread-Volatilität erreichte 2003 und 2004 zuvor ungesehene Tiefs.
+- Bei Schüben sind die Varianzen seriell korreliert; die 75-Prozent-Regel gilt innerhalb eines Schubs wie bei konstanter Varianz und insgesamt exakt, weil die Übergangstage das Ergebnis nicht ändern.
+- Die streng stationäre iid-Annahme wird auf ein Analogon mit inhomogener Varianz gelockert. Die Preise entstehen täglich unabhängig aus einer festen Verteilungsfamilie, deren Mitglieder sich nur in der Varianz unterscheiden.
+- Die Eigenschaften der realisierten Varianzfolge bestimmen, was sich über die Preisreihe sagen lässt.
+- Bei bekannter, aber von Tag zu Tag verschiedener Varianz ließe sich eine normierte Reihe bilden, auf die die Resultate des identisch verteilten Falls direkt zutreffen. Rückblickend ist der Vergleich möglich. Vorausschauend ist unklar, ob sich eine Handelsregel bauen lässt.
+- Varianzcluster kennzeichnen Finanzreihen häufig. Ist die Varianz von morgen sehr gut prognostizierbar und kehren dieselben Verhältnisse oft genug wieder, sind eine angepasste 75-Prozent-Regel und die Rechnung von reiner und offenbarter Reversion möglich.
 
 ## Funktionsweise
 
 - Im PCD-Modell für die Richtung gilt ln(σi) = β |Di−1 + Di−2 + Di−3 + Di−4|; die Varianz der Preisrichtung steigt, wenn die vergangenen Richtungen einen lokalen Trend anzeigen.
 - Bei festem Mittelwert macht eine größere Varianz der Normalverteilung eine Ziehung mit gleicher Chance positiv oder negativ und erhöht so die Chance einer Folge gleichgerichteter Ziehungen, die einen lokalen Preistrend erzeugt.
 - Für IBM am 21. November 1990 lautet die Varianzgleichung ln(σi) = 0,244 |Di−1 + Di−2 + Di−3 + Di−4|, mit Standardfehler 0,182; der Parameter ist marginal signifikant.
+- Im GARCH erster Ordnung ist die bedingte Fehlervarianz ht eine lineare Funktion des quadrierten vergangenen Fehlers, und ein großer Prognosefehler erhöht die erwartete nächste Volatilität.
+- Dadurch erhalten bei Volatilitätsclustern die variabeleren Beobachtungen weniger Gewicht in der Schätzung des Strukturteils als die ruhigeren.
+- TGARCH ersetzt die Normalverteilung des Fehlers durch eine Student-t, um auf große Abweichungen glatter zu reagieren.
+- Im Gegensatz zu Verfahren, die eine bekannte Varianzfunktion voraussetzen, etwa Niveau hoch 1,5 aus einem zusammengesetzten Poisson-Prozess in Absatzdaten, schätzt GARCH das Variationsmuster mit und gibt nur die Regel vor, dass große Prognose-Ergebnis-Abweichungen große Volatilität anzeigen.
 
 ## Voraussetzungen
 
+- Wechseln die Verteilungen, etwa 100 Tage normal und 50 Tage uniform, gilt die 75-Prozent-Regel im Durchschnitt über die Reihe, wenn die Übergänge paarig in beide Richtungen auftreten.
+- Für die nicht reversive Region 1 gilt eine Wahrscheinlichkeit zwischen 0 und 1/4 bei zwei beliebigen stetigen unabhängigen Verteilungen; ist diese Wahrscheinlichkeit p größer als 1/8, etwa beim Übergang von normal zu uniform, ist das Einzelergebnis 100 mal (1 minus 2p) Prozent und damit unter 75 Prozent, der Rückübergang trägt die komplementäre Wahrscheinlichkeit 1/4 minus p.
+- Ist mindestens eine Dichte asymmetrisch, sodass die Wahrscheinlichkeiten der beiden nicht reversiven Regionen verschieden sind, müssen die Paare oft genug auftreten, damit gemischte Paare selten bleiben gegen Paare innerhalb derselben Region.
+- Für drei und, per Induktion, beliebig viele alternative Verteilungen müssen die verschiedenen paarweisen Übergänge gleich oft in beide Richtungen vorkommen.
 
 ## Anwendung im Trading
 
@@ -165,9 +186,14 @@ aktualisiert: 2026-12-11
 
 ## Risiken und Grenzen
 
+- Den Freitagshandel aufzugeben ist unnötig, wenn sich mit etwas Arbeit eine allgemeinere Lösung für die wechselnde Varianz ableiten lässt.
 
 ## Beispiele
 
+- In einer Stichprobe von 1.000 Werten mit Varianz aus einer Invers-Gamma-Verteilung, Parameter a und b beliebig nichtnegativ, und dem Spread normal mit Mittel 0 und dieser Varianz, überlagert von der Student-t-Dichte, gehen 75,37 Prozent der Ein-Tages-Bewegungen in Richtung des Medians.
+- Sonderfall: die Varianzen freitags sind stets doppelt so groß wie an den übrigen Tagen. Dann gelten 75-Prozent-Regel und Reversionserwartungen für die Reihe ohne Freitage, solange Unabhängigkeit die selektive Streichung erlaubt. Serielle Korrelation vereitelt das in der Praxis.
+- Im Normal-inverse-Gamma-Beispiel mit sequenziell unstrukturierten Varianzen ist die offenbarte Reversion 0,21 je Tag und die reine 0,26. Das Verhältnis 1,24 liegt über dem normalverteilten Beispiel mit 1,18.
+- Bei AA wird neben der Lage auch durch eine lokale Standardabweichung geteilt. Die berichtete Quote von 58 Prozent bezieht sich auf die nur lagebereinigte, nicht varianzstandardisierte Reihe.
 
 ## Unterschiedliche Quellenpositionen
 

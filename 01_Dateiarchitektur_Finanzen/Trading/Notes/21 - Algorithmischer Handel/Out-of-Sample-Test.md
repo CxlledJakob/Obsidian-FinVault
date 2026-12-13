@@ -180,6 +180,14 @@ aktualisiert: 2026-12-13
 - Dieses einfache Kriterium setzt voraus, dass Fehler vom Typ I und Typ II gleich teuer sind. Sind sie es nicht, werden die Fehler nach ihren Kosten gewichtet. Viele halten den Fehler vom Typ I für teurer.
 - Paper Trading ist ein echter Out-of-Sample-Test. Läuft es einen Monat oder länger, kann es Data-Snooping-Bias sichtbar machen.
 - Die Aufmerksamkeit für die Paper-Performance sinkt mit der Zeit, weil echte Programme Vorrang haben. Vernachlässigung und Bedienfehler verschlechtern das Ergebnis, sodass der Bias gewöhnlich erst beim Handel mit wenig echtem Kapital erkannt wird.
+- Die bisher beschriebene Analyse ist ein einmaliger statischer Test: die Regel wird auf dieselbe Preishistorie angewandt, aus der sie abgeleitet wurde. Praktischer Handel ist immer die Anwendung der Vergangenheit auf die unbekannte Zukunft.
+- Die Grenzen aus dem Drei-Monats-Rückblick sind Out-of-Sample-Projektionen. An jedem Tag geht nur öffentlich verfügbare Historie ein, deshalb sind die gerechneten Grenzen praktisch handelbar, im Gegensatz zu den früheren In-Sample-Rechnungen.
+- Die Kalibrierung des CAL-AMR-Spreads von 2000 auf 2002 bis 2003 anzuwenden, erzeugt in diesem Fall keine Trades und versäumt wertvolle Gelegenheiten. In anderen Fällen setzt eine auf veralteter Historie kalibrierte Regel sehr teure Wetten.
+- Die Frage, wie viel Preishistorie die Kalibrierung nutzen soll, ist fortlaufend entscheidend und nicht nur einmal je Paar zu beantworten.
+- Die Einstiege bei 4 und 6 Dollar, vom Auge aus einem anderen Abschnitt abgelesen, auf den Spread von 2000 übertragen, lassen den Spread bis über 20 Dollar laufen, und die Verluste stehen am Jahresende noch in den Büchern.
+- Ein Werkzeug von Credit Suisse First Boston simuliert den Handel über eine Spanne von Fenstern fester Breite und nimmt den simulierten Gewinn als Maß, um Fensterlänge und Bollinger-Bandbreite zu vergleichen. Die Gefahr, sich allein auf eine so flache Analyse zu verlassen, liegt auf der Hand. Ähnliche Werkzeuge gibt es bei Goldman Sachs, Reynders Gray und Lehman Brothers.
+- Das CSFB-Werkzeug maximiert den simulierten Handelsgewinn über Fensterlänge und Zahl der Standardabweichungen, wird aber durch den alleinigen In-Sample-Fokus entwertet.
+- Von Interesse ist die Gewinnmaximierung out of sample unter Beachtung von Drawdown-Grenzen, analog zur tatsächlichen Nutzung der Regeln; das führt das Werkzeug in Richtung eines Strategiesimulators.
 
 ## Funktionsweise
 

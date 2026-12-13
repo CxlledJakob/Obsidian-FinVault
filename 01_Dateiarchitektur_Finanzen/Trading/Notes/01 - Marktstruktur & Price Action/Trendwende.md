@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Trendwende
@@ -155,6 +155,23 @@ aktualisiert: 2026-11-29
 - Im März 1997 ist die Evidenz zwingend, dass der Anstieg von Dow und breiten Indizes endet und mit ihm wegen des großen Grades ein soziologisches Zeitalter.
 - Welle V kulminiert, nachdem sie die obere Linie des parallelen Trendkanals erreicht und die langfristigen Trendlinien im Throw-over übertroffen hat.
 - Die anschließende Prognose ist ein rekordsetzender Bärenmarkt; die Abwärtsbewegung ist voraussichtlich wichtiger vorauszusehen als der vorangegangene Anstieg.
+- Die rechtzeitige Identifikation des Bruchs von Divergenz zu Reversion ist entscheidend für die Ausbeutung der Katastrophenbewegungen.
+- Im Einstiegstiming gibt es viel weniger statistische Vergebung als bei Popcorn-Bewegungen, weil die relative Geschwindigkeit der Katastrophen-Reversion den Verlust aus später Erkennung viel größer macht.
+- Wer vor Punkt C, der Klippenkante in Abbildung 11.5, nicht einsteigt, verpasst im Wesentlichen die ganze Gelegenheit.
+- Bei der Popcorn-Bewegung senkt ein später Einstieg die Rendite nur marginal.
+- Der Cuscore deckt eine Steigungsänderung auf, die das Auge kaum sieht: von 1,0 auf 1,3, also 30 Prozent, mit einem Knick bei Zeitpunkt 10.
+- Mit Rauschen einer Student-t-Verteilung auf fünf Freiheitsgraden signalisiert der Cuscore die Trendzunahme bis Zeitpunkt 15 mit hoher Wahrscheinlichkeit und ein oder zwei Perioden später mit praktischer Sicherheit.
+- Der Trendanfang einer Katastrophe wird erst mehrere Perioden nach Bewegungsbeginn bekannt; der Einstieg liegt am achtzigsten Perzentil der Verteilung der Trenddauern.
+- Umkehr innerhalb des Tages ist von der Reversion zu einem Gleichgewicht zu unterscheiden: sie ist eine gedächtnislose Umschaltung ohne starke Kopplung der aufeinanderfolgenden Läufe.
+- Die Konvergenz im Katastrophenprozess ist schnell bis plötzlich, meist nur teilweise, und sie geht nicht notwendig bis zum Mittel, aber in Richtung einer lokalen Sicht des Mittels.
+- Im Beispiel der verrauschten Reihe signalisiert der Cuscore bis Zeitpunkt 15 eine hohe Wahrscheinlichkeit einer Trendzunahme und eine oder zwei Perioden später praktische Sicherheit, während die bloße Betrachtung der Reihe kaum etwas zeigt.
+- Finanzreihen liefern keine fertige Quantifizierung der Änderungsrate; in den vorherigen Beispielen war der Trend konstant und β im Cuscore auf den bekannten Wert 1,0 gesetzt.
+- Die Identifikation einer Katastrophenbewegung verlangt die Festlegung des Trends vor der möglichen Katastrophe, und ein EWMA-Mittel wird kontaminiert, sobald die Bewegung beginnt.
+- Zwei einfache Strategien haben eine gewisse Wirksamkeit: eine Periode von mehreren Vielfachen der Katastrophendauer aus der empirischen Verteilung handelbarer Spreads, oder die Steigung aus dem für die Reihe üblichen EWMA.
+- Die modifizierte Cuscore-Statistik lautet Q als Summe der Terme (yt minus β̂t mal t) mal t, wobei β̂t der geschätzte aktuelle Steigungskoeffizient ist.
+- Eine verzögerte lokale Trendschätzung schließt mindestens die fünf jüngsten Beobachtungen aus, weil Katastrophenbewegungen fünf Zeitschritte nach Beginn identifiziert werden.
+- Ohne Steigungsänderung ist der Cuscore identisch null; nach der Änderung machen die kumulierten Abweichungen vom Erwartungswert des Basismodells den Wechsel sichtbar.
+- Je länger die Dauer vor der Änderung, desto größer ist der Anfangsvorteil des Cuscore mit den wahren Steigungen vor und nach dem Wechsel gegenüber dem Standard-Cuscore und desto früher die wahrscheinliche Identifikation.
 
 ## Funktionsweise
 
@@ -188,6 +205,14 @@ aktualisiert: 2026-11-29
 - Vor der Berechnung steht ein Roofing-Filter gegen Spectral Dilation: Zweipol-Hochpass auf die längste Periode und SuperSmoother auf die kürzeste Periode, Standardwerte 40 und 80 Balken.
 - Die 40-Balken-Periode des SuperSmoothers wurde gewählt, um alle außer den großen Wendepunkten auszublenden; weil Marktdaten fraktal sind und längere Zyklen größere Schwünge haben, sollen falsche Anzeigen kleiner Wendepunkte vermieden werden.
 - Die kürzeste Periode kann gesenkt werden, um die Rechenverzögerung zu verringern, allerdings um den Preis zusätzlicher Darstellungsartefakte am unteren Rand der Anzeige.
+- Im rauschfreien Archetyp hat das Segment AB die Steigung 0,5 und das Segment BC die Steigung 1,5; BD setzt AB fort, und AE liegt parallel zu BC.
+- Wird stattdessen die Steigung 1,0 unterstellt, zeigt der Wendepunkt im Cuscore die Änderung, und der Verlauf zeigt eine anfangs kleinere und danach größere Steigung als unterstellt.
+- Der EWMA unterschätzt eine anhaltend trendende Reihe, und die Stärke des Cuscore-Schlusses baut sich langsamer auf als bei bekannter konstanter Steigung, weil nach der Änderung das lokale Mittel mitgezogen wird.
+- Ein um fünf Perioden verzögertes lokales Mittel vergrößert die Beiträge nach der Änderung und auch die davor, sodass vorzeitige Signale häufig sein können.
+- Die Steigung β̂t gleich 0,25 mal (EWMA zum Zeitpunkt t minus EWMA zum Zeitpunkt t minus 4) ist die durchschnittliche EWMA-Änderung über vier Perioden und zeigt ohne Rauschen keine solche Trägheit.
+- Qbtrue bleibt für t gleich 1 bis 20 bei null und setzt bei t gleich 21 von β gleich 0,5 auf β gleich 1,5; danach wächst Q linear, der Standard-Cuscore schneller als linear.
+- Q̂b, das Produkt der zwei trägen Schätzer, kommt bei rauschfreien Daten den Benchmarks Qtheo und Qbtrue nahe, weil größere Abweichungen vom nachhängenden Mittel mit einer nach der Änderung größeren geschätzten Steigung multipliziert werden.
+- Bei hohem Splitting-Faktor erzeugt die Cusp-Katastrophe einen unstetigen Sprung statt einer glatten Fortsetzung; Sprünge hinauf und hinunter liegen bei unterschiedlichem Niveau des Normalfaktors, das ist Hysterese.
 
 ## Voraussetzungen
 
@@ -273,6 +298,9 @@ aktualisiert: 2026-11-29
 - Die Strategie kennzeichnet enge und maximale Zeitziele, an denen eine Umkehr wahrscheinlich, aber nicht sicher ist. Nicht jedes Hoch und Tief entsteht am projizierten Ziel.
 - Ein neues Hoch jenseits des 100-Prozent-Zeitretracements macht die bis hier gelernte Strategie für dieses Hoch wenig brauchbar, wie im IBM, dessen endgültiges Korrekturhoch am 26. Dezember abseits der Faktoren lag.
 - Ein vorhergesagter Wendepunkt kann statt eines Swing-Wendepunkts der Beginn eines neuen Trends sein. Man kann den Trade in prognostizierter Richtung eingehen und schnell aussteigen, wenn der Even Better Sinewave Indicator nicht bestätigt.
+- Bei verrauschten Kursdaten verschlechtert sich die Vier-Perioden-Steigung erheblich, und das Unterscheiden der Änderung wird nahezu hoffnungslos.
+- Operativ arbeitet die Statistik gut, doch es kann überlegene Verfahren zur frühen Identifikation geben.
+- Die ersten drei referenzierten Katastrophenbewegungen verstärken einen starken positiven Trend, die folgenden einen unterschiedlich abnehmenden Trend; der Detektor muss die überlagerten Katastrophen von der längerfristigen Trendänderung trennen.
 
 ## Beispiele
 

@@ -120,6 +120,29 @@ aktualisiert: 2026-12-13
 - Diese langen Bestände sind makroökonomischen Regimewechseln ausgesetzt, die dem Portfolio großen Schaden zufügen können.
 - Manchmal erzeugen besondere und vorübergehende Ursachen, die nur die Nachfrage oder nur das Angebot treffen, die Preisabweichung.
 - Folgen immer mehr Leute demselben Chartsystem, erhalten sie das Kaufsignal etwa gleichzeitig, und die konkurrierenden Käufe treiben den von der Gruppe gezahlten Durchschnittspreis nach oben. Verkauft die größere Gruppe gleichzeitig, um einen Verlust zu kappen oder einen Gewinn zu schützen, sinkt der erzielte Durchschnittspreis.
+- Das Beispiel prognostiziert für IBM eine annualisierte Rendite von 10 Prozent über die nächste Woche und möchte für 10 Millionen Dollar kaufen. Eine Nachfrage dieser Größe wird gewöhnlich nicht zum aktuellen Briefkurs gefüllt; sehr wahrscheinlich steigt der Brief, während die Nachfrage gefüllt wird. Das ist Market Impact.
+- Market Impact entsteht bei den meisten Geschäften, unabhängig von der Größe, weil der Markt zwischen der Prognose zum zuletzt verfügbaren Preis und der späteren Platzierung und Füllung nicht stillsteht.
+- Ohne echte Handelshistorie lässt sich Market Impact nicht abschätzen. Auch mit Historie bleibt es eine Schätzung eines unsicheren Ereignisses. Kapitel 10 behandelt neuere Entwicklungen mit kritischen Folgen für die Statistical Arbitrage.
+- Eine gute Schätzung des wahrscheinlich erzielbaren Fill-Preises erlaubt dem Handelssystem, potenziell unprofitable Trades aus der Portfoliooptimierung zu filtern. Die Bedeutung ist groß.
+- In der Prognosefunktion steckt Market Impact nur oberflächlich. Stillschweigend wird angenommen, die Aktien ließen sich sofort zum aktuellen Preis handeln.
+- Dass sich Preise mit und gegen den gewünschten Trade im Mittel über viele Tage ausgleichen, gilt ebenfalls nur oberflächlich. Die eigene Teilnahme ist im Modellbau nicht enthalten: eine Kauforder erhöht die Nachfrage und zieht den Preis nach oben, eine Verkaufsorder das Gegenteil. Der eigene Handel führt eine Kraft gegen einen selbst ein.
+- Die Prognosen sind deshalb eigentlich nur gültig, solange nicht nach ihnen gehandelt und am Markt teilgenommen wird.
+- Die Information, dass die Prognosen gehandelt werden, in den Modellbau aufzunehmen, ist zu schwierig; gleichbedeutend fehlen die nötigen Daten. Kapitel 10 beschreibt, was derzeit für wenige schon routinemäßig möglich ist. Der pragmatische Weg ist eine Prognose, die gilt, wenn man passiver Beobachter bleibt, und danach eine Anpassung für die eigene Teilnahme.
+- Market Impact ist eine Funktion dessen, was gehandelt wird. Mit c als aktuellem Portfolio erweitert sich die Zielfunktion um den Term minus Market Impact von (p minus c).
+- Die funktionale Form von Market Impact ist für die meisten Teilnehmer ein ungelöstes Forschungsproblem, wegen unzureichender Daten, typischerweise nur die eigenen Orders und Fills, und in manchen Fällen wegen fehlender Motivation.
+- Market Impact ist in der Prognosefunktion nur oberflächlich enthalten: das Modell unterstellt, die Aktien ließen sich sofort zum aktuellen Preis handeln, und die eigene Marktteilnahme geht in den Modellbau nicht ein.
+- Eine eigene Kauforder erhöht die Nachfrage und zieht den Preis nach oben, eine Verkaufsorder wirkt entgegengesetzt; der eigene Handel führt damit eine Kraft gegen die eigene Prognose ein.
+- Die Prognosen gelten deshalb nur, solange man sie nicht handelt; dass sich günstige und ungünstige Preisbewegungen über viele Tage ausmitteln, ist ebenfalls nur oberflächlich richtig.
+- Die Information, dass die Prognosen gehandelt werden, in den Modellbau aufzunehmen, gilt als zu schwierig, auch weil die nötigen Daten fehlen; der Behelf ist eine Prognose für den passiven Beobachter und danach eine Anpassung für die aktive Teilnahme.
+- Market Impact ist eine Funktion dessen, was gehandelt werden soll: in der Zielfunktion steht er als Term in der Differenz aus neuem Portfolio p und aktuellem Portfolio c, neben den bisherigen Strafternen.
+- Die funktionale Form ist für die meisten Teilnehmer ein ungelöstes Forschungsproblem, weil die Daten typischerweise auf die eigenen Orders und Fills beschränkt sind und teils die Motivation fehlt.
+- Morgan Stanley und andere Broker bauten Handelswerkzeuge mit Modellen, die den Market Impact als Funktion von Ordergröße und Tageszeit prognostizieren, moderiert durch das aktienspezifische tägliche Handelsvolumen.
+- Institutionelle Manager begannen, Trades direkt zu arbeiten, statt sie einem Block-Desk zu übergeben, und senkten nach eigener Aussage Courtage und Slippage-Kosten dramatisch.
+- Soweit Blockhandel Dispersion zwischen den Aktien erzeugt, verkleinert die Verlagerung zu kleineren Trades mit größerer Slippage-Kontrolle die Menge der Reversionsgelegenheiten.
+- Der Pfizer-Glaxo-Spread bewegt sich bei einem Kapitalzufluss in Pharmaaktien um einen kleineren Betrag als unter dem Blocktrade-Ansatz.
+- Der Anfang der 2000er bei Morgan Stanley entstandene algorithmische Handel hat die Gelegenheiten des klassischen Pair Trading systematisch zerstört.
+- Die angebotenen Werkzeuge sollten nicht systematisch Slippage erzeugen.
+- Ein großer Teil des Orderflows von Institutionen und Hedgefonds wird elektronisch im Haus gegeneinander aufgerechnet.
 
 ## Funktionsweise
 
@@ -129,6 +152,22 @@ aktualisiert: 2026-12-13
 - Große institutionelle Orders, die früher als Block Trades liefen, werden in winzige Child Orders zerlegt, über Handelsplätze verteilt und über den Tag ausgeführt.
 - Wer ein großes Bid für Flipping hält, kann an die Flipper verkaufen und den Bid-Preis nach unten drücken.
 - Kauf oder Verkauf eines Wertpapiers verursacht Transaktionskosten, die den zu investierenden Betrag verringern. In der Portfolioselektion wurde das ignoriert, weil die Kosten unabhängig davon anfallen, was gekauft wird. Bei der Revision gilt das nicht.
+- Die Werkzeuge enthalten Modelle, die den Market Impact als Funktion von Ordergröße und Tageszeit prognostizieren, moderiert durch das aktienspezifische tägliche Handelsvolumen.
+- In 60 Handelstagen von XYZ reichen die einzelnen Kauf- und Verkaufstransaktionen von 100 bis 100.000 Aktien, und die Ausführungsinformation aller Orders ist aufgezeichnet.
+- Trägt man die Ordergröße gegen die Preisänderung vom Orderpreis oder vom Marktpreis zur Orderzeit bis zum durchschnittlichen Ausführungspreis ab, zeigt sich eine deutliche Beziehung und viel Variation.
+- Ein Teil der Variation verschwindet, wenn jeder Tag nach dem Gesamtvolumen der Aktie an diesem Tag skaliert wird.
+- Orders bis zur Sichtbarkeitsschwelle haben an Tagen mit großem Volumen weniger Impact.
+- Eine mathematische Kurve oder ein statistisches Modell auf den Daten von Ordergröße und Market Impact beantwortet, wie viel der Kauf von 10.000 Aktien XYZ kostet.
+- Kauf- und Verkaufsantworten können sich unterscheiden und davon abhängen, ob die Aktie an dem Tag steigt oder fällt.
+- Die Aufteilung der 60 Tage in Aufwärts- und Abwärtstage beleuchtet diesen Unterschied.
+- Formal könnte ein umschließendes Modell eine Indikatorvariable für Auf- oder Abwärtstag enthalten und die Signifikanz des geschätzten Koeffizienten testen.
+- Wegen zweifelhafter Unabhängigkeit und anderer Bedingungen für die Gültigkeit solcher Tests ist es besser, Prognosemodelle für die vereinten Daten und für Auf- und Abwärtstage getrennt zu bauen und die Prognosen zu vergleichen.
+- Ein Nachteil getrennter Modelle ist, dass Interaktionseffekte zwischen Volumen, Auf- oder Abwärtstag und Kauf oder Verkauf nicht geschätzt werden können.
+- Wer Verständnis sucht, lässt damit eine ernste Lücke, weil Interaktionen Feinheiten zeigen, die eine Analyse Faktor für Faktor oft nicht einmal andeutet; wer eine brauchbare Prognose sucht, wiegt die Lücke praktisch weniger schwer, je nach Art der Interaktionen.
+- Die Tageszeit ist für die Schätzung des Market Impact ebenfalls signifikant, weil sie dem Muster des kumulierten Handelsvolumens folgt.
+- Eine Order im langsamen, dünner gehandelten Teil des Tages verlangt mehr Geduld bei gegebenem Slippage-Limit oder die Bereitschaft, das Limit zu erhöhen.
+- Die Daten lassen sich in Körbe für langsame und nicht langsame Tagesabschnitte schneiden oder in Halbstundenstücke, und für jeden Korb wird ein eigenes Modell geschätzt.
+- Fruchtbare Verfeinerungen sind, die Parameter über die Zeitscheiben mit einer glatten Funktion zu modellieren, und Klassifikationsverfahren wie Regressionsbäume, um natürliche Gruppen zu finden.
 
 ## Voraussetzungen
 
@@ -168,6 +207,7 @@ aktualisiert: 2026-12-13
 - Im September 1920 notierten die United States Liberty Fourth 4¼s, fällig 1938, bei 84½ mit 5,64 Prozent Rendite, ohne Anrechnung der Steuerbefreiung, und die Union Pacific First 4s, fällig 1947, bei 80 mit 5,42 Prozent. Die Lage bot einen Tausch aus den alten Eisenbahnanleihen in die Liberty Bonds.
 - Wenig später erschien eine weniger ausgeprägte Abweichung zwischen diesen Liberty Bonds und den United States Victory 4¾s, fällig 1923.
 - Beim unlogischen Preisverhältnis der Interborough-Rapid-Transit-5s und -7s im Jahr 1933 kaufte ein erheblicher Sinkfonds die 5s und nicht die 7s und trug so dazu bei, den Preis der 5s übermäßig anzuheben.
+- Sind bis 11:30 Uhr 4 Millionen Aktien gehandelt und das typischerweise 30 Prozent des Tages, bis 14 Uhr aber 40 Prozent, werden in den nächsten 90 Minuten 1,3 Millionen Aktien erwartet; 100.000 Stück sollten dann nicht viel kosten.
 
 ## Unterschiedliche Quellenpositionen
 

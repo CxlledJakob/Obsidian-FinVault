@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Payoff Ratio
@@ -29,6 +29,11 @@ aktualisiert: 2026-10-30
 - Der Swing Entry sollte eine höhere Erfolgsquote haben als der Trailing-One-Bar-Entry, gewöhnlich bei größerem Kapitaleinsatz. Ein sehr früher Einstieg kann die niedrigere Quote mit kleinerem Einsatz tauschen.
 - Die Verluste auf Verlusttrades müssen relativ klein und die Gewinne auf Gewinntrades relativ groß sein. Einen anderen Weg zum Handelserfolg gibt es nicht.
 - Das folgt aus der Gewinnquote: Die besten professionellen Trader liegen selten über 50 Prozent, langfristig erfolgreiche Trader haben gewöhnlich mehr Verlierer als Gewinner, und wer gut wird, hat etwa 30 bis 40 Prozent Gewinntrades.
+- Das Verhältnis von Gewinn- zu Verlustwetten sagt für sich nichts über die Stabilität einer Strategie außer diesem Verhältnis. Entscheidend sind die Größen der Gewinne und der Verluste.
+- Eine Strategie, die 80 Prozent der Zeit verliert, deren einzelne Verluste nie über 0,1 Prozent liegen und deren Gewinne immer 1 Prozent betragen, ist stabil und profitabel.
+- In einer Richtungswette steuert der erwartete Reversionsbetrag den Gesamtgewinn. Ist das Modell brauchbar, steigt der erwartete Gewinn mit der erwarteten Preisbewegung.
+- Bei gleicher unbedingter Preisverteilung senkt ein höheres Verhältnis von Gewinnern zu Verlierern die Gewinnvarianz, weil der Gewinn über mehr Gewinnwetten und weniger Verlustwetten verteilt wird.
+- Stop-Loss-Regeln und die Einsatzgröße verändern die Ergebnisse erheblich, sodass allgemeinere Absolutaussagen unklug sind.
 
 ## Funktionsweise
 
@@ -44,6 +49,8 @@ aktualisiert: 2026-10-30
 
 ## Risiken und Grenzen
 
+- Anleger bevorzugen mehr Gewinn- als Verlustwetten und deuten das als stabilen Prozess. Ohne die Beträge von Gewinn und Verlust ist dieser Schluss unzureichend. Präferenzen bleiben oft unausgesprochen und werden leicht falsch weitergegeben, weil sie stark variieren.
+- Selbst bei ausschließlich profitablen Round-Trips schwankt der Tagesgewinn typischerweise stark. Der Anteil der Gewinn-Tage kann bei 52 Prozent liegen, während 75 Prozent der Wetten gewinnen.
 
 ## Beispiele
 

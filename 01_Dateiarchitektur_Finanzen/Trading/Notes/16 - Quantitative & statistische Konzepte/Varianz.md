@@ -450,6 +450,58 @@ aktualisiert: 2026-12-13
 - Unter Gauß-Annahme ist g(f) = r + f m − s hoch 2 mal f hoch 2 / 2. Die Varianz straft den Hebel quadratisch. Das Maximum liegt dort, wo die Ableitung m − s hoch 2 mal f null ist.
 - Risiko senkt immer die langfristige Wachstumsrate, weil die Varianz in dieser Rate abgezogen wird.
 - Für mehrere Strategien geht die ganze Kovarianzmatrix in g(F*) = r + F* transponiert C F* / 2 ein, nicht nur die Varianzen.
+- Das Risiko eines Portfolios wird als die erwartete Varianz dieses Portfolios definiert. Die Risikoaversion ist ein konstantes Vielfaches dieser Varianz.
+- Die Zielfunktion lautet: maximiere p′f minus k p′Σp. Dabei ist Σ die erwartete Varianz der Renditen V[f], k der Risikotoleranzfaktor, f der Vektor der erwarteten Prognoserenditen und p der Vektor der anzulegenden Beträge.
+- Die Varianzschranke engt die zulässigen Portfolios auf jene ein, bei denen die erwartete Schwankung der erwarteten Rendite unter einer Schwelle liegt.
+- Die Prognosevarianz fasst die Spanne der Katastrophen von klein bis groß. Sie charakterisiert das durchschnittliche Verhalten; in jedem einzelnen Fall ist alles möglich.
+- Die Prognosevarianz ist selbst eine Schätzung und keine bekannte Größe. Sie sagt, wie weit das Ergebnis vernünftigerweise vom besten Schätzwert abweichen kann, bleibt aber unsicher.
+- Im Durchschnitt, nicht im einzelnen Fall, ist die Spannweite der Ergebnisse um die Prognosen durch die Prognosevarianzen vernünftig quantifiziert, und die Prognosen sollen bessere Schätzungen sein als Zufallsschätzungen.
+- Mean-Varianz-Ansätze waren lange bevorzugt, solange die Gewinne liefen und das Risiko als unter Kontrolle galt. Die Torheit dieser Sicht wurde im Sommer 1998 demonstriert, ausgeführt in Kapitel 8.
+- Szenarioanalyse hält unwahrscheinliche Extreme im Blick, neben der täglichen Konstruktion unter der Varianzschranke. Die Trennung von extremem und gewöhnlichem Risiko ist absichtlich vage.
+- Weil die Varianz nur durchschnittliches Verhalten beschreibt, kann ein einzelner Paar-Spread, dessen Rückkehr erwartet wird, über den Stop-Loss hinaus weiterlaufen.
+- Die Varianz des Renditestroms eines Spreads bestimmt die Reichhaltigkeit möglicher Wetten, die Schwankung der Mark-to-Market-Ergebnisse während der offenen Wette und die Renditedehnung durch stochastische Resonanz.
+- Im GARCH ist ht die bedingte Varianz des Fehlers; ein großer Prognosefehler erhöht die nächste Prognosevarianz und senkt das Gewicht der nächsten Beobachtung in der Parameterschätzung.
+- Im Dynamic Linear Model steuert die Varianz des Systemfehlers ωt, wie schnell der Regressionskoeffizient βt sich ändern darf; ist sie null, bleibt das Modell statisch, ist sie groß, gilt βt gleich yt geteilt durch yt−1.
+- Im Faktormodell haben die gemeinsamen Faktoren Varianz eins, und jeder spezifische Fehler hat die Varianz σ²j, die Spezifität.
+- Die Varianz der Aktienrendite rj ist die Summe der quadrierten Faktorladungen plus diese Spezifität.
+- Bei inhomogenen Varianzen ist die Verteilungsfamilie fest, und die Mitglieder unterscheiden sich nur durch die Varianz; das Mitglied, aus dem der Spread eines Tages kommt, ist unsicher.
+- Sind die Tagesvarianzen unabhängig zufällig, ist der Spread nicht mehr aus einer Verteilung bei gegebenem σ gezogen, sondern aus der über die Varianz integrierten Verteilung, gemittelt mit den relativen Häufigkeiten der Varianzen.
+- Normalverteilung mit konstantem Mittel und invers-gamma verteilter Varianz ergibt als Randverteilung der Spreads eine Student-t.
+- Die 75-Prozent-Regel gilt für solche inhomogenen Varianzfolgen und für jede reguläre stetige Form der bedingten Spreadverteilung und der Varianzverteilung, auch ohne geschlossene Formel.
+- Bei Volatilitätsschüben sind die Varianzen seriell korreliert; die Regel gilt innerhalb eines Schubs wie bei konstanter Varianz und insgesamt exakt.
+- Im korrelierten Fall skaliert a gleich (1 minus r zum Quadrat) hoch minus 1/2 die Linearkombination so, dass ihre Varianz gleich der Varianz von Pt ist.
+- Markowitz, Journal of Finance, Band 7, Nummer 1, 1952: der Investor betrachtet die erwartete Rendite als erwünscht und die Varianz der Rendite als unerwünscht.
+- Die Varianz der Spread-Rendite S gleich A minus B ist V[A] plus V[B] minus 2 V[A, B].
+- Sind die Aktien identisch, ist die Spread-Varianz null.
+- Ist die Kovarianz null und sind die Varianzen ähnlich, ist die Spread-Varianz etwa 2 V[A]. Die Volatilität steigt dann um den Faktor Wurzel aus 2.
+- Bei A gleich minus B ist die Spread-Varianz 4 V[A].
+- Bei Normalverteilung wächst die erwartete offenbarte Reversion mit der Streuung: sie beträgt 0,8 mal die Standardabweichung. Der Mittelwert der zugehörigen Halbnormalverteilung ist 2σ geteilt durch die Wurzel aus 2π.
+- Die Varianz der t-Verteilung ist die Skala mal Freiheitsgrade geteilt durch Freiheitsgrade minus 2. Die Student-t mit 5 Freiheitsgraden hat auf der Einheitsskala die Varianz 5/3 und die erwartete offenbarte Reversion 0,95. Mit Skala 3/5 und Varianz 1 fällt sie auf 0,74, unter die 0,8 der Standardnormalen.
+- Die Cauchy-Verteilung hat keine definierten Momente, also keine Varianz und kein definiertes Maß der erwarteten Reversion.
+- Bei inhomogener Varianz bleibt die Verteilungsfamilie fest, und nur die Varianz des am jeweiligen Tag gezogenen Mitglieds ist unsicher. Die Folge der realisierten Varianzen bestimmt, was sich über die Preise sagen lässt.
+- Varianzcluster kennzeichnen Finanzreihen häufig. Ist die Varianz von morgen sehr gut prognostizierbar und kehren vergleichbare Verhältnisse oft genug wieder, lassen sich die 75-Prozent-Regel und die reine sowie die offenbarte Reversion anpassen.
+- Die Varianz der Lognormalverteilung ist exp(2µ plus σ²) mal (exp(σ²) minus 1), wenn der Logarithmus normal mit Mittel µ und Varianz σ² ist.
+- Das illustrative Rauschmodell lautet yt gleich µt plus εt, wobei εt um null streut mit Standardabweichung σ.
+- Eine große Rauschvarianz lässt über das Verständnis des Signals und der Variation um das Signal eine größere Rendite zu als niedriges Rauschen; das ist stochastische Resonanz.
+- Bei den niedrigvolatilen Spreads der Abbildung 9.4 ist der mögliche Rauschgewinn viel kleiner als bei den stark verrauschten Spreads der Abbildung 9.3.
+- Das Umgebungsrauschen nahm zu, sichtbar als höhere Varianz der verlierenden Wetten, als veränderter Anteil der Gewinnwetten und als veränderter Ort der konsistenten Reversion.
+- Nur ein kleiner Teil der gesamten Volatilität wird von Spread-Modellen systematisch ausgebeutet.
+- Große Änderungen der Volatilität zwischen den Aktien wirken nur klein auf die Höhe der Rendite, außer bei extrem niedrigen Niveaus wie 2004 und bei ausgefeilteren Modellen, und stärker auf die Schwankung der Rendite.
+- Im dritten Quartal 2003 verhinderte das Rekordtief zum ersten Mal im Jahr eine durchgehende Profitabilität; im ersten Quartal lag die Volatilität 20 Prozent höher, und die Performance war ganz negativ.
+- Im September 2003 lag ein Rekordtief vor, und die Strategien erzielten dennoch in zwei Wochen 1 Prozent ungehebelte Rendite.
+- Seit 2004 ist die Volatilität nicht gestiegen, sondern auf weitere Rekordtiefs gefallen.
+- Außerordentlich niedrige Volatilität zusammen mit hohen Korrelationen begrenzt Reversionsspiele stark.
+- Fehlende Signalenergie bedeutet eine kleinere Amplitude von Gipfel zu Tal.
+- Vor 2003 war die Spread-Volatilität fast doppelt so hoch wie die Ende 2004 vorherrschende.
+- Ein Rückgang der Gesamtvarianz, von der die Prognosen einen ähnlichen Bruchteil erfassen, ist ein Rezept für einen Renditerückgang im Maß der Varianzschrumpfung.
+- Kürzere Dauer und größere Häufigkeit der Bewegungen erhöhen die Zahl der Wetten und wirken dem niedrigeren Erlös je Wette nur teilweise entgegen; die Transaktionskosten der höheren Zahl wirken dem entgegen.
+- R² ist für eine große Wettenmenge ähnlich, trotz großer Variation der Einzelergebnisse von Popcorn auf Popcorn-Daten und von Katastrophe auf Katastrophen-Daten.
+- Über die verlängerte Dauer verteilen sich die Ergebnisse über eine Spanne, in der die uninteressanten Werte den interessanten stark abtragen, wie Abbildung 11.4 zeigt.
+- Im Plot von Ordergröße gegen Market Impact bleibt viel Variation; ein Teil verschwindet, wenn jeder Tag mit dem Tagesvolumen skaliert wird.
+- Überspezifität erzeugt übergroße Prognosevarianz, und ein für alle Aktien gleicher Volumenfußabdruck leidet unter unnötig großer Fehlervarianz.
+- Abbildung 10.1 zeigt die hohe Volatilität des alten Marktes, Abbildung 10.2 die beschränkte Volatilität des algorithmisch entleerten Marktes.
+- Die Algorithmen verbrauchen die Volatilität; mit dem Abzug eines großen Teils der Emotion um den Handel geht sie.
+- Das im Cuscore-Beispiel addierte Rauschen folgt einer Student-t-Verteilung auf fünf Freiheitsgraden, mit schwereren Rändern als die Normalverteilung.
 
 ## Funktionsweise
 
@@ -554,6 +606,7 @@ aktualisiert: 2026-12-13
 - Portfolios mit niedrigem µ und σ werden vom Effizienzkriterium gegenüber Portfolios mit viel höherem µ und nur wenig größerem σ nicht ausgeschieden, selbst wenn die Wahrscheinlichkeit sehr klein ist, dass das beste Ergebnis der ersten das schlechteste Ergebnis der zweiten jemals übertrifft. Deshalb lässt sich eine untere Konfidenzgrenze bei µ minus Kσ setzen.
 - Die fat-tailed stabilen Pareto-Verteilungen haben eine unendliche Varianz, sodass der übliche Portfolioansatz mit σ nicht verwendet werden kann, wenn Preise und Renditen so verteilt sind. Fama (1965) zeigt eine ähnliche Analyse mit einem anderen Streuungsparameter.
 - Die Bestimmung von σ und µ für alternative Anlagen ist erheblich schwierig, unter anderem weil Marktdaten selbst für Ex-post-Schätzungen von Risiko und Rendite fehlen.
+- Bedingt auf bekannte, aber von Tag zu Tag verschiedene Varianzen lässt sich eine normierte Reihe bilden, auf die die iid-Resultate direkt zutreffen. Vorausschauend bleibt unklar, ob sich daraus eine Handelsregel ergibt.
 
 ## Beispiele
 
@@ -620,6 +673,13 @@ aktualisiert: 2026-12-13
 - Die Varianz der Summe ist 9.000.000 + 250.000 + 2 mal 1.500.000 = 12.250.000. Wird der Einsatz in X verdoppelt, werden die Ergebnisse zu 8.000 und −4.000 bei Erwartungswert 2.000, und die Varianz steigt auf 36.000.000.
 - Ein Random Walk mit je 50 Prozent auf plus oder minus 1 Prozent pro Minute hat Varianz 0,0001 und verliert deshalb 0,5 Basispunkte zusammengesetzter Rendite pro Minute.
 - Die annualisierten Varianzen von OIH, RKH und RTH in der Kelly-Rechnung sind 0,1109, 0,0372 und 0,0420.
+- Mit der Varianz aus einer Invers-Gamma-Verteilung bei beliebigen nichtnegativen Parametern a und b und dem Spread normal mit Mittel 0 und dieser Varianz gehen in 1.000 Ziehungen 75,37 Prozent der Ein-Tages-Bewegungen zum Median.
+- Die negative Kovarianz von ENL und RUK macht ihre Spread-Varianz größer als jede der beiden Einzelvarianzen.
+- Die Stichprobe der zitierten Realzinsen hat den Mittelwert 2,65 und die Standardabweichung 2,44.
+- In der Standardnormalstichprobe von 1.000 Werten als Reihe ist die offenbarte Reversion 794/999 = 0,795, nahe dem theoretischen 0,8, und die reine Reversion 957/999 = 0,95.
+- Sind die Varianzen freitags stets doppelt so groß wie unter der Woche und sind die Tage unabhängig, gelten die Reversionsresultate für die Reihe ohne Freitage. Serielle Korrelation vereitelt das.
+- Im Normal-inverse-Gamma-Beispiel beträgt die offenbarte Reversion 206,81/999 = 0,21 je Tag und die reine 260,00/999 = 0,26 je Tag. Das Verhältnis 1,24 liegt über 0,94/0,8 = 1,18 im Normalbeispiel.
+- Im Spezialfall µ gleich 0 und σ gleich 1 ist die Lognormal-Varianz e mal (e minus 1).
 
 ## Unterschiedliche Quellenpositionen
 

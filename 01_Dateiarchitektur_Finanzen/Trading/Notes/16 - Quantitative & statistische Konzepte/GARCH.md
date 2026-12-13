@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # GARCH
@@ -208,6 +208,14 @@ aktualisiert: 2026-12-11
 - Die theoretischen Eigenschaften des Hill-Schätzers für abhängige Daten, darunter lineare Prozesse mit heavy-tailed Innovationen sowie ARCH- und GARCH-Prozesse, haben Resnick und Stărică (1995, 1996) untersucht.
 - Weil GARCH-Prozesse einen Extremalindex kleiner als 1 haben, ist das Standard-Peaks-over-Threshold-Modell auf die zugehörigen Renditen nicht direkt anwendbar. Die Extremalcluster sollen selbst einem homogenen Poisson-Prozess folgen, die einzelnen Überschreitungen einem Poisson-Cluster-Prozess.
 - Selbstanregende Punktprozesse für Schwellenüberschreitungen sind eine Alternative zum bedingten Extremwertansatz mit GARCH und kommen ohne vorherige GARCH-Filterung der Daten aus.
+- GARCH-Modelle sind lineare Regressionsmodelle mit einer nichtlinearen Strukturspezifikation der Fehlervarianz: die Varianz, sonst als Konstante oder bekannte Funktion von Modell oder Zeit angenommen, ist eine lineare Funktion des Fehlerterms der Grundregression.
+- Ein AR(1) mit GARCH-Komponente erster Ordnung lautet yt = β mal yt−1 plus εt, wobei εt normalverteilt mit Mittel 0 und Varianz ht ist und ht = α0 plus α1 mal dem Quadrat von ε zur Zeit t−1.
+- In der Derivate-Literatur reichen die Varianten von AGARCH über EGARCH, GJR-GARCH, IGARCH und SGARCH bis TGARCH.
+- Der Einsatz in der statistischen Arbitrage ist weniger direkt als in der Derivatebewertung, aber hilfreich: die Varianz des Renditestroms eines Spreads bestimmt die Reichhaltigkeit möglicher Wetten, die Schwankung der Mark-to-Market-Ergebnisse, die Stop-Loss-Regeln und die Renditedehnung durch stochastische Resonanz.
+- ARCH-Modelle wurden von Engle 1982 eingeführt, um die beobachtete Clusterung von Varianzen in makroökonomischen Daten zu erfassen; ARCH und GARCH werden in Ökonometrie und Finanzwirtschaft stark genutzt, weil Volatilität in Schüben auftritt.
+- Bei Volatilitätsschüben sind die Tagesvarianzen nicht unabhängig, sondern seriell korreliert.
+- Die 75-Prozent-Regel bleibt dabei gültig: innerhalb eines Schubs gilt der Satz wie bei näherungsweise konstanter Varianz, und die Übergänge ändern das Ergebnis exakt nicht, nicht nur näherungsweise wegen ihrer geringen Zahl.
+- Für nichtkonstante Varianz haben Modellierer Ansätze von GARCH und seinen Varianten bis zu Mandelbrots Fraktalen versucht.
 
 ## Funktionsweise
 
@@ -240,6 +248,14 @@ aktualisiert: 2026-12-11
 - Ein hochdimensionales Volatilitätsmodell lässt sich über die Cholesky-Reihenfolge aufbauen: zuerst ein univariates Modell für einen Index oder eine zentrale Reihe, dann je ein weiteres Asset, dessen Schock nur gegen die schon transformierten Schocks orthogonalisiert wird. Die vorherigen Schätzungen dienen als Startwerte. Jeder Schritt wird auf Angemessenheit geprüft. Das verkürzt die Rechenzeit deutlich.
 - In der GARCH-Familie ist die Varianz der bedingten Verteilung der nächsten Risikofaktoränderung eine Funktion vergangener Risikofaktoränderungen und möglicherweise ihrer eigenen verzögerten Werte.
 - Deshalb ist in diesen Modellen die bedingte Verteilung der nächsten Risikofaktoränderung gegeben die aktuelle Information nicht gleich der stationären Verteilung, während bei einer unabhängig und identisch verteilten Reihe beide Verteilungen übereinstimmen.
+- Die Notation εt normalverteilt mit Mittel 0 und Varianz ht bedeutet, dass der Fehlerterm zufällig aus dieser Normalverteilung gezogen wird.
+- TGARCH setzt an die Stelle der Normalverteilung eine Student-t, damit die Reaktion auf große Abweichungen glatter ist.
+- Die Differenz zwischen Prognose und Ergebnis geht direkt in die nächste Prognosevarianz ein: ein großer Prognosefehler zwingt das Modell, hohe kommende Volatilität zu erwarten, und die nächste Beobachtung erhält dadurch weniger Gewicht in der Parameterschätzung.
+- Wird das Modell an Daten mit Volatilitätsclustern angepasst, ist das Gewicht der variabeleren Beobachtungen bei der Schätzung des Strukturteils kleiner als das Gewicht der ruhigeren Beobachtungen.
+- Anders als gewichtete Schätzungen, die eine bekannte Form der Varianzvariation voraussetzen, schätzt GARCH das wechselnde Variationsmuster zusammen mit dem Strukturteil; vorgegeben ist nur die Erkennungsregel, dass große Prognose-Ergebnis-Abweichungen große Volatilität bedeuten.
+- Höhere Lag-Strukturen mit weiteren vergangenen Fehlerquadraten sind möglich, schwer zu deuten, und erfolgreiche Anwendungen bleiben weitgehend bei niedrigen Lags.
+- Die Literatur beginnt mit Engles Aufsatz von 1982 und hat Anwendungen in Makroökonomie und Finanzwirtschaft.
+- GARCH und stochastische Volatilität können das Wenig kalibrieren, um das der Reversionsausstieg über die Nullprognose hinaus auf die andere Seite verschoben wird.
 
 ## Voraussetzungen
 

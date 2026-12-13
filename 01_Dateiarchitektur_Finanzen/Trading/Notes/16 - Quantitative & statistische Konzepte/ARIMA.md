@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # ARIMA
@@ -106,6 +106,12 @@ aktualisiert: 2026-12-11
 - Die Box-Jenkins-Prognose verwendet angepasste ARMA- oder ARIMA-Modelle.
 - Exponentielles Glätten ist, obwohl oft als modellfrei angesehen, die natürliche Prognose über den bedingten Erwartungswert für ein nichtstationäres ARIMA(0, 1, 1).
 - Beim IGARCH(1, 1) erfüllt die quadrierte Reihe ∇X²t = α0 − (1 − α1) Vt−1 + Vt und erinnert an ein ARIMA(0, 1, 1); Vt ist aber weder weißes Rauschen noch eine Martingaldifferenz im Sinn der Definition, weil E(σ²t) unendlich und damit E|Vt| nicht definiert ist.
+- Der Moving-Average-Teil eines ARIMA ist hier keine gleichgewichtete Fenster-Mittelung, sondern eine mathematische Kurzform für einen sehr langen Durchschnitt vergangener Werte, geschrieben als Durchschnitt weniger imaginärer Terme.
+- Integrated bedeutet eine Differenzenbildung, bevor die autoregressive Struktur untersucht wird: zeigen die Tagesdifferenzen zt = pt minus pt−1 Autoregression, heißt das Modell der Rohpreisreihe integrierte Autoregression.
+- Die EWMA-Prognosefunktion ist als optimale Prognose eines integrierten Modells herleitbar.
+- Multivariate ARIMA-Formen können sehr verwickelte Strukturen abbilden, einschließlich gleichzeitiger und verzögerter Rückkopplung zwischen den Reihen.
+- ARFIMA-Modelle erfassen langfristige serielle Abhängigkeit, indem sie nach fraktionaler Differenzenbildung ARMA-Modelle anpassen, und umgehen so die Parameterzahl einer Autoregression sehr hoher Ordnung.
+- Das Dynamic Linear Model enthält ARIMA-Modelle als Sonderfälle.
 
 ## Funktionsweise
 

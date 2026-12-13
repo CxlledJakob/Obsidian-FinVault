@@ -231,6 +231,15 @@ aktualisiert: 2026-12-13
 - Nimmt man die Eigenvektoren der Kovarianzmatrix der Renditen als Spalten von X in R = Xb + u, ist diese Kovarianz der Faktorrenditen diagonal, und die Eigenwerte der Renditekovarianz sind die Varianzen der Faktorrenditen b.
 - Im Beispiel wird vor der Kovarianz der Mittelwert der Tagesrenditen über das Fenster abgezogen.
 - Die Funktion smartcov schätzt die Kovarianz aus Tagesrenditevektoren vieler Aktien, ignoriert Tage ohne Rendite, also NaN, und normiert mit N statt mit N minus 1. Die eingebaute MATLAB-Funktion cov tut das nicht.
+- Unter den Annahmen des Faktormodells, unabhängige Faktoren mit Varianz eins und von ihnen und untereinander unabhängige Fehler mit Spezifität σ²j, ist die Kovarianz von rj und rk für j ungleich k die Summe der Produkte der zugehörigen Faktorladungen.
+- Die Varianz von rj ist die Summe der quadrierten Ladungen plus σ²j.
+- In Matrixform ist die Kovarianz Γ = LL′ plus Ψ, wobei Ψ die Diagonalmatrix der Spezifitäten σ²1 bis σ²p ist.
+- Die generalisierte Kleinste-Quadrate-Schätzung der Faktorscores gewichtet mit der Inversen dieser Spezifitätsmatrix.
+- Der alternative Schätzer von Press lässt die Fehlerkovarianzen weg und setzt die Faktorscores als Linearkombination der gleichzeitigen Aktienrenditen.
+- Für korrelierte aufeinanderfolgende Spreads mit Kovarianz c wird die Korrelation r als Kovarianz geteilt durch die Varianz von Pt−1 benutzt, um eine Linearkombination Zt zu bilden, die mit Pt−1 unkorreliert ist.
+- Der Skalenfaktor a gleich (1 minus r zum Quadrat) hoch minus 1/2 setzt die Varianz von Zt gleich der Varianz von Pt.
+- Die Grenze der gleichwahrscheinlichen Regionen ist dann Pt gleich (Wurzel aus (1 minus r zum Quadrat) plus r) mal Pt−1; ihr Maximum Wurzel 2 liegt bei r gleich der Wurzel aus 1/2.
+- Geht die Korrelation gegen 1, wird die Kovarianzstruktur singulär, die zwei Beobachtungen kollabieren zu einem Freiheitsgrad, und der 75-Prozent-Satz gilt nicht mehr.
 
 ## Funktionsweise
 
@@ -282,6 +291,11 @@ aktualisiert: 2026-12-13
 - Die bedingte Fassung setzt Xt+1 gegeben Ft als Nd(μ_{t+1}, Σ_{t+1}) und ersetzt diese Momente durch Prognosen, etwa aus einem multivariaten GARCH oder aus EWMA.
 - Dieselbe geschlossene Rechnung trägt auf andere multivariate Familien, die unter linearen Operationen abgeschlossen sind, darunter multivariate t-Verteilungen und multivariate verallgemeinerte hyperbolische Verteilungen.
 - Für Xt+1 ~ td(ν, μ, Σ) ist der linearisierte Verlust t-verteilt mit demselben ν, Lage −ct − b′t μ und Dispersion b′t Σ̃ bt. VaR und Expected Shortfall folgen dann aus den t-Formeln.
+- Die Varianz der Spread-Rendite S gleich A minus B ist V[A] plus V[B] minus 2 V[A, B]. Die Kovarianz V[A, B] entscheidet, ob die Spread-Volatilität unter, über oder auf der Volatilität einer der beiden Aktien liegt.
+- Sind A und B dieselbe Aktie, ist die Kovarianz gleich der Varianz und die Spread-Varianz null.
+- Bei unverbundenen Aktien ist die Kovarianz null, und die Spread-Varianz reduziert sich auf V[A] plus V[B].
+- Negative Kovarianz vergrößert die Spread-Varianz über beide Einzelvarianzen hinaus.
+- Bei A gleich minus B wird aus minus 2 V[A, minus A] ein Zuschlag von 2 V[A, A], sodass die Spread-Varianz 4 V[A] ist.
 
 ## Voraussetzungen
 
@@ -339,6 +353,7 @@ aktualisiert: 2026-12-13
 - Für die Aktien X und Y ist E(XY) = (4.000)(1.000)(0,5) + (−2.000)(0)(0,5) = 2.000.000, das Produkt der Mittel (1.000)(500) = 500.000 und die Kovarianz 1.500.000.
 - Die Portfoliovarianz ist 9.000.000 + 250.000 + 2 mal 1.500.000 = 12.250.000.
 - Für die Tagesüberschussrenditen von OIH, RKH und RTH, abzüglich 0,04/252, ist die annualisierte Kovarianz 252 mal die Stichprobenkovarianz. Die Matrix lautet zeilenweise 0,1109, 0,0200, 0,0183; 0,0200, 0,0372, 0,0269; 0,0183, 0,0269, 0,0420.
+- Die negative kurzfristige Kovarianz der Elsevier-Aktien ENL und RUK erklärt, warum ihre Spread-Volatilität in den ersten sechs Monaten 1999 über beiden Einzelvolatilitäten liegt.
 
 ## Unterschiedliche Quellenpositionen
 

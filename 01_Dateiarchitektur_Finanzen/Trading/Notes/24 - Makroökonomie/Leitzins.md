@@ -69,6 +69,12 @@ aktualisiert: 2026-12-13
 - Geldpolitik und Staatsfinanzierung treffen den Satz der Treasuries, besonders den der Bills, unter den ersten. Geldmarktinstrumente sind untereinander stark substituierbar, deshalb schlägt eine Änderung der Bill-Sätze schnell auf die Sätze der anderen Instrumente durch.
 - In schwerer Turbulenz senkt die Fed häufig die Zinsen, um die Kurse zu stützen und das Vertrauen wiederherzustellen; die Absicht ist ein geordneter Kapitalmarkt.
 - Aggressive Fed-Taktik, der Greenspan-Put und später der Bernanke-Put, erzeugt einen Moral Hazard, der Spekulation ermutigt und Überbewertung verlängert.
+- Bei sehr niedrigen Zinsen ist der Wert eines Dollars in einem Jahr, in fünf Jahren oder in zehn Jahren im Wesentlichen derselbe wie der Wert eines Dollars heute.
+- Die Bewertungsvorstellungen für Wachstum unterscheiden sich dann dramatisch von Zeiten höherer Zinsen, in denen Zeit einen Dollarwert hat.
+- Bei solcher Angleichung der Bewertungen und bei entkräfteten diskriminierenden Faktoren sinkt die Volatilität zwischen ähnlichen Aktien.
+- Höhere Zinsen sind ein Faktor, der die Kurdiskriminierung erhöht und Häufigkeit sowie Reichhaltigkeit der Reversionsgelegenheiten steigert.
+- Der Prozess steigender Zinsen begann Ende 2004.
+- Die Federal Reserve hob die Sätze in einer langen, ungebrochenen Folge kleiner Schritte auf 5 Prozent, und Statistical Arbitrage erzeugte ab 2006 wieder anständige Renditen.
 
 ## Funktionsweise
 

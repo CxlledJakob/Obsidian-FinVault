@@ -27,6 +27,7 @@ aktualisiert: 2026-12-13
 - Faktor-Sensitivitätsmaße geben die Änderung des Portfoliowerts für eine vorgegebene Änderung eines zugrunde liegenden Risikofaktors an und haben typischerweise die Form einer Ableitung.
 - Ein d-dimensionaler Zufallsvektor X folgt einem linearen p-Faktormodell, wenn X = a + BF + ε, wobei F ein p-dimensionaler Vektor gemeinsamer Faktoren mit p < d und positiv definiter Kovarianz ist, ε ein Vektor unkorrelierter idiosynkratischer Fehler mit Mittelwert null, B eine konstante Ladungsmatrix, a ein konstanter Vektor und cov(F, ε) = 0 ist.
 - Faktormodelle, auch Arbitrage Pricing Theory, fassen gemeinsame Renditetreiber wie Gewinnwachstum, Zins oder Marktkapitalisierung. Diese Treiber heißen Faktoren.
+- Ein Faktormodell zerlegt die Aktienrendite in Rendite gemeinsamer Marktfaktoren plus einen idiosynkratischen Teil. Frühe Modelle nahmen als Faktoren die S&P-Branchen plus einen Markt und regressierten Tages-, Wochen- oder Monatsrenditen auf Index-Proxys; im statistischen Faktormodell werden die Faktoren nur aus der Renditehistorie geschätzt, ohne Firmenfundamentaldaten, und eine Aktie kann an mehreren Faktoren hängen.
 
 ## Kernaussagen
 
@@ -260,6 +261,29 @@ aktualisiert: 2026-12-13
 - Eines der bekanntesten ist das Fama-French-Dreifaktorenmodell. Es postuliert, dass Aktienrenditen proportional zu Beta und zum Book-to-Price-Verhältnis und negativ zur Marktkapitalisierung sind.
 - Faktormodelle haben typischerweise eine relativ lange Haltedauer und lange Drawdowns wegen Regimewechseln.
 - Spezifische Renditen verlieren an Bedeutung, wenn die Zahl der Aktien in den verglichenen Portfolios steigt, sofern Marktkapitalisierung und Buchwert im Mittel gleichgehalten werden.
+- Manche Modellierer bauen Risiko-Exposure-Rechnungen zusammen mit Renditeprognosen direkt in die Portfoliokonstruktion, siehe Abschnitt 2.4 und das Defactor-Modell in Kapitel 3.
+- Andere, besonders wenn das Modell ein Regelsatz ohne explizite Prognosefunktion ist, bauen zuerst ein Portfolio, rechnen dann das Exposure auf definierte Marktfaktoren und steuern das Risiko, indem sie diese Exposures getrennt von den Wetten des Portfolios absichern.
+- Früh dienten Barra-Modelle auf den gebauten Portfolios; gefundene Faktorexposures wurden durch Geschäfte außerhalb des Paarportfolios ausgeglichen.
+- Ein nur langes Portfolio ist dem Markt ausgesetzt. Ein Paarschema ist per Definition nicht einseitig; allgemeinere Modelle erzeugen ohne Nebenbedingung leicht einen Long- oder Short-Bias.
+- Konventionell ist der S&P 500 der Markt. Das Exposure der Aktie i ist li, das des Portfolios p′l. Neutralität entsteht durch Änderung der Anteile. Die Zielfunktion lautet p′f minus k p′Σp minus λ p′l.
+- Dieselbe Konstruktion gilt für Sektoren. Für die Ölindustrie hat potenziell jede Aktie ein Exposure, nicht nur Ölaktien auf einen Ölindex. Mit l1 als diesem Exposurevektor kommt der Term minus λ1 p′l1 hinzu.
+- Für q Marktfaktoren wird die Zielfunktion um minus λ p′l bis minus λq p′lq erweitert. Das Maximum bestimmt die Lagrange-Methode.
+- Markteinwirkung hängt davon ab, was gehandelt wird. Mit c als aktuellem Portfolio wird die Zielfunktion allgemein zu p′f minus Markteinwirkung von (p minus c) minus k p′Σp minus den Lagrange-Termen der Faktoren.
+- Ereigniskorrelationen dienen als Grundlage, Gruppen von Aktien zu finden, die existenziell gemeinsame Risikofaktoren teilen.
+- Mean-Varianz-Ansätze waren lange bevorzugt, solange die Gewinne liefen und das Risiko als unter Kontrolle galt. Die Torheit dieser Sicht wurde im Sommer 1998 demonstriert, ausgeführt in Kapitel 8.
+- Event Betas bezeichnen die ähnliche Elastizität von Aktien einer Gruppe auf Nachrichten: die Titel zeigen wiederholt gleichzeitig, gleichgerichtet und in ähnlichem Ausmaß Preisänderungen und teilen damit gemeinsame Risikofaktoren.
+- Ein Portfolio, das aus solchen Gruppen dollar-gematchte Teilportfolios bildet und diese dollar-für-dollar long und short zusammensetzt, trägt automatisch erhebliche Risikokontrolle, weil die wiederholte Gleichbewegung das gemeinsame Exposure ausmacht.
+- Die Wiederholung ist das Kriterium: einmal ist Zufall, zweimal Koinzidenz, beim dritten Mal gemeinsames Risikoexposure.
+- Nach den Anschlägen in den USA 2001 zeigten Event-Beta-neutrale Portfolios aus Large Caps nur alltägliche Bewertungsschwankung, trotz dramatischem Marktverfall und Volatilitätssprung der Einzelaktien.
+- Jedes Portfolio, das den neuen Faktor nicht beachtet, war im Sommer 1998 wahrscheinlich direkt dem Bewertungsverlust ausgesetzt, weil die Kurse niedriger gerateter Aktien überproportional fielen.
+- Wird die Faktorzerlegung mit der Renditehistorie der betroffenen Periode neu gerechnet, bauen Faktormodelle das Schuldenrating von selbst ein.
+- Die vorderste Anforderung während der Episode ist, das Exposure gegenüber dem vermuteten Faktor aus dem Portfolio zu entfernen; die genaue Umsetzung scheitert daran, dass die Exposures unbekannt sind.
+- In der Eile, die Verluste zu stillen, spielte Glück eine Rolle.
+- Es gibt Hinweise, dass das Kreditrating mit einer Kombination der geschätzten Strukturfaktoren korrelierte; soweit das zutrifft, gibt das der Performance Robustheit gegen den neuen Risikofaktor.
+- Das Rohuniversum, auf das die Faktoranalyse angewendet wird, also die Handelskandidaten, beeinflusst die Ergebnisse, ebenso wie bei der Pair-Strategie.
+- Beim gematchten Aktienuniversum zeigte das Faktormodell gegenüber dem Paarmodell eine erwünschte Robustheit der Performance.
+- Die Positionen werden täglich nach Prognosen und Faktorexposures neu gewichtet.
+- Bei Modellen, die keine Faktormodelle sind, ist zuerst zu klären, wie das Faktorisiko in der Strategie gesteuert wird, und dieser Ansatz dann auf den Schuldenrating-Faktor auszudehnen.
 
 ## Funktionsweise
 
@@ -284,17 +308,34 @@ aktualisiert: 2026-12-13
 - Jede Aktie ist ein Datenpunkt. Entweder läuft je Zeitraum eine eigene Regression, oder alle Zeiträume werden für einen Durchschnittswert zu einem Trainingsset zusammengefasst und in einer Regression geschätzt.
 - Faktorrenditen sind oft stabiler als einzelne Aktienrenditen, sie haben also Momentum. Nimmt man an, dass der aus der Regression bekannte Wert in der nächsten Periode gleich bleibt, lassen sich die Überschussrenditen vorhersagen, sofern die Exposures gut gewählt sind und die zeitveränderlichen spezifischen Renditen nicht bedeutend sind.
 - Ein Faktormodell kann trotzdem Mean Reversion der Aktienrenditen abbilden. Eine solche Exposure ist das Negative der Vorperiodenrendite. Revertieren die Renditen tatsächlich, ist die zugehörige Faktorrendite positiv.
+- Die Faktorenanalyse erklärt die Daten durch Regression auf m Faktoren, jeder Faktor eine Linearkombination der Observablen; anders als die Hauptkomponentenanalyse ist sie modellbasiert und schätzt Gewichte, die die Abweichung zwischen Beobachtung und angepasstem Wert minimieren.
+- Für ein Universum von p Aktien, orientierend die Mitglieder des S&P 500 an einem festen Datum, liefert die Analyse m Faktoren mit Ladungen: Faktor 1 hat die Gewichte l1,1 bis l1,500, und aus der Ladungsmatrix L werden die Faktorscores berechnet.
+- Die Regression der Aktienrenditen auf die Faktoren liefert je Aktie einen Koeffizienten je Faktor, das Exposure der Aktie; für das gewählte Kriterium, meist Maximum Likelihood, gibt es keine bessere Menge von m Linearkombinationen, aber unendlich viele äquivalente Mengen, aus denen Varimax-Rotation oder Principal Factors ein Mitglied auswählen.
+- In der p-mal-m-Ladungsmatrix L ist das Element li,j zugleich die Ladung des j-ten Faktors auf die i-te Aktie und das Exposure der i-ten Aktie auf den j-ten Faktor.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Defaktorisierte Renditen sind die Residuen der Regression der Aktien auf die geschätzten Faktoren; die Idee ist, unprognostizierbare Markt- und Sektorbewegungen zu entfernen, wenn die relative Einschätzung der Einzeltitel über mehrere Tage stabil ist.
+- Für ein markt- und branchenneutrales Portfolio bleibt die aktienspezifische Komponente im Residuum, und sie kann kurzfristig prognostizierbarer sein als die Faktoren.
+- Im Zwei-Aktien-Beispiel ist r1,t = mt plus ηt und r2,t = mt minus ηt; der Markt ist im Wesentlichen der Durchschnitt, die spezifischen Renditen sind gleich groß und entgegengesetzt gesetzt, und ein Portfolio long die eine und short die andere Aktie gewinnt im Schnitt, sobald η besser als zufällig prognostiziert wird, unabhängig vom Markt.
+- Bei vielen Wetten und etwas Prognosekraft im Modell der defaktorisierten Renditen, etwa EWMA oder Autoregression, soll die Strategie gewinnen; Wetten nach der Größe der Prognose und Risikooptimierung sollen das Verhältnis verbessern.
+- Eine Prognose der Faktorreihen ersetzt die Prognose der defaktorisierten Komponente nicht; sind die Marktfaktoren erratischer als diese Komponente, sind Faktorprognosen für die Renditeausbeutung nachrangig, aber nützlich, um Strukturbrüche des Marktes zu überwachen.
 
 ## Regeln und Kriterien
 
 - Lambda lohnt sich in zwei Fällen. Erstens Schwellenländerfirmen mit überproportionalen Erlösen in entwickelten Märkten, etwa Tata Consulting Services und Embraer mit weniger als 10 Prozent Inlandserlös; ihre Lambdas gegen den Heimatmarkt sollen niedrig sein. Zweitens Firmen entwickelter Märkte mit großen Erlösen aus riskanten Schwellenmärkten, etwa Nestlé und Coca-Cola in Asien und Lateinamerika. Nicht Auslandserlös an sich ist das Problem, sondern Erlös aus Märkten mit erheblichem politischem und wirtschaftlichem Risiko.
 - Liegt die Erlösverteilung nahe an der der anderen Firmen im Markt, kann das Beta als Risikomaß genügen. Der Nutzen eines Lambda wird oft vom Schätzfehler überdeckt, weil Produktionsorte und Absicherung über Derivate oder klassische Versicherung meist fehlen oder unvollständig sind.
+- Ladungen und Exposures müssen periodisch neu geschätzt werden, weil die Struktur in den Preishistorien dynamisch ist; veraltete Daten liefern voraussichtlich schwache Prognosen, und viertel- oder halbjährliche Revisionszyklen werden oft genutzt.
+- Defaktorisierte Renditen werden mit dem jüngsten vergangenen Ladungssatz berechnet, nicht mit dem gleichzeitigen, damit die Reihe immer out of sample defaktorisiert ist; das verschlechtert Simulationsergebnisse und ist für die Umsetzung entscheidend.
+- Nach Kendall, Stuart und Ord ist rj die Summe über k von ljk fk plus μj plus εj, mit m kleiner als p; die Mittel werden vor der Analyse abgezogen, hier μj = 0.
+- Die Faktoren werden als unabhängige normale Zufallsvariablen mit Mittel null und Varianz eins angenommen, jedes εj unabhängig von den anderen Fehlern und von allen Faktoren mit Varianz, der Spezifität, σ²j.
+- Daraus folgt für j ungleich k die Kovarianz von rj und rk als Summe der Produkte der Ladungen, und die Varianz von rj als Summe der quadrierten Ladungen plus σ²j, in Matrixform Γ = LL′ plus Ψ mit Ψ der Diagonalmatrix der Spezifitäten.
+- Die Zahl m ist hoch subjektiv, ähnlich der Komponentenzahl einer Hauptkomponentenanalyse; die PCA liefert oft den Startwert, verfeinert durch Likelihood-Ratio-Tests und Residuenanalyse.
+- Die generalisierten Kleinste-Quadrate-Faktorscores bei bekanntem L und Ψ und Mittel null sind der mit J inverse gewichtete Vektor L′ Ψ inverse r,t, wobei J = L′ Ψ inverse L; in der Praxis werden die Maximum-Likelihood-Schätzer eingesetzt. Press gibt alternativ die Scores als L̂′ mal (n RR′) inverse mal r,t und lässt die Fehlerkovarianzen weg.
+- Die defaktorisierte Rendite ist die Differenz aus beobachteten Renditen und den mit den Faktorladungen gewichteten Faktorscores. In der Autoregression wird die k-Tage-Summe der defaktorisierten Rendite bis Tag t auf die q unmittelbar davor liegenden Tageswerte regressiert, mit über die Aktien gemeinsamen Koeffizienten; die Prognose der k-Tage-Summe ab Ende von Tag t nutzt dieselben Koeffizienten auf den q jüngsten Tageswerten.
 
 ## Risiken und Grenzen
 
@@ -314,6 +355,7 @@ aktualisiert: 2026-12-13
 - Ein weiterer Grund: bei abkühlender US-Wirtschaft wählten Anleger zunehmend Unternehmen, die noch steigende Gewinne erzeugten, statt solche, die unter der rezessiven Wirtschaft litten.
 - Faktormodelle erleben nicht selten steile Drawdowns, wenn die Bewertungsmethode der Anleger wechselt, selbst wenn der Wechsel nur kurz dauert.
 - Historische Faktor-Exposures für ein großes Aktienportfolio sind für einen unabhängigen Händler gewöhnlich teuer und wenig praktikabel. Genannte Anbieter sind Capital IQ, Compustat, MSCI Barra, Northfield Information Services und Quantitative Services Group.
+- Bei dynamischen Faktormodellen ist es leicht, so viel Flexibilität zuzulassen, dass das Modell den Daten nur noch folgt; mehr als ein Manager hat sich so in die Optimierung verloren.
 
 ## Beispiele
 

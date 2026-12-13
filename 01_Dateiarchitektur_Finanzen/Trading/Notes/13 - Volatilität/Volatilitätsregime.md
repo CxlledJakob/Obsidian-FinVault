@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Volatilitätsregime
@@ -53,6 +53,41 @@ aktualisiert: 2026-12-11
 - Die Zweipunkt-Normalmischung kann zwei Volatilitätsregime definieren: ein gewöhnliches Regime, das die meiste Zeit gilt, und ein Stressregime mit kleiner Wahrscheinlichkeit 1 − p, indem k2 groß gegen k1 und p groß gewählt wird.
 - Bedingt auf die Mischvariable W = w ist die Kovarianzmatrix wΣ. Ein großer Wert von W hebt also die Varianzen aller Komponenten gemeinsam.
 - W lässt sich als Schock aus neuer Information lesen, der die Volatilitäten aller Aktien trifft. Die Idee trägt von zwei auf k Punkte.
+- Ein häufig bemerkter Zug der Entwicklung ist der Rückgang der Marktvolatilität. Zum großen Teil haben die Algorithmen sie aufgezehrt.
+- Computerprogramme verwalten über 60 Prozent der US-Aktiengeschäfte untereinander.
+- In der Rede über niedrige Volatilität stehen zwei Themen: die Klage über fehlende animal spirits im Sinne von Keynes, während asiatische Riesen sich regen, und die Furcht, Anleger hätten die Risiken von Anlageentscheidungen vergessen und träfen unratsame Entscheidungen mit negativen Folgen in naher Zukunft.
+- Der Widerspruch der beiden Bilder lässt sich auflösen: allein an der NYSE wechseln täglich anderthalb Milliarden Aktien den Besitzer, der Geist ist also rege, nur mit weniger äußerem Lärm, weil Algorithmen keine Emotionen haben.
+- Es gibt reichlich innovatives Risiko, aber die nach historischen Maßstäben niedrige, von Handelstechnologien erzeugte Volatilität ist von vielen Marktteilnehmern noch nicht richtig verinnerlicht.
+- Wer die gegenwärtigen Volatilitätsniveaus so liest, wie die historische Erfahrung es gewohnt war, wird unausweichlich zu übermäßigem Risiko genommen.
+- Niedrige Volatilität hatte, wie Dezimalisierung und Wettbewerb, ihren Moment, hat aber weder einzeln noch in der Kombination den Schlag geführt, der die Preisdynamik grundlegend so verändert hätte, dass das Potenzial der Reversion von Intraday bis zu einem Monat und mehr drastisch schwindet.
+- Ab Anfang 2002 wurde der Rückgang der Marktvolatilität als die Erklärung für die fehlende Statistical-Arbitrage-Performance eingezogen und rasch zur einzigen großen Idee.
+- Das Kapitel stellt dieser einen großen Idee viele kleine Ideen entgegen.
+- Gefragt wurde, ob eine angezogene Marktvolatilität nicht gut für Statistical Arbitrage sein solle.
+- Entscheidend für Spread-Wetten ist die Volatilität zwischen den Aktien; sie ist durch die Marktvolatilität beschränkt, aber keine einfache Funktion von ihr und bewegt sich oft entgegengesetzt.
+- Im dritten Quartal 2003 fiel die Volatilität zwischen den Aktien auf ein Rekordtief, während die Marktvolatilität stieg; der Rückgang setzte sich durch 2004 fort.
+- Abbildung 9.1 zeigt die durchschnittliche lokale paarweise Volatilität innerhalb der Branchen des S&P 500.
+- Das Niveau hängt nicht einfach mit der Profitabilität zusammen; nur ein kleiner Teil der gesamten Volatilität wird systematisch ausgebeutet.
+- Große Niveauänderungen wirken nur klein auf die Höhe der Rendite, außer bei extrem niedrigen Niveaus wie 2004 und außer bei ausgefeilteren Modellen, die mehr der rohen Volatilität einfangen; stärker wirken sie auf die Schwankung der Rendite.
+- Beide Beziehungen zeigen die gegensätzlichen Bedingungen und die Strategieperformance im ersten und dritten Quartal 2003.
+- Manche greifen nach Volatilität als bequemem Anker für den Treiber der Statistical-Arbitrage-Gelegenheiten, und teilweise mag das zutreffen.
+- Im dritten Quartal 2003 fiel die Volatilität zwischen den Aktien auf ein Rekordtief und verhinderte zum ersten Mal in diesem Jahr eine durchgehende Profitabilität.
+- Im ersten Quartal 2003 lag diese Volatilität 20 Prozent höher, und die Performance war ganz negativ.
+- Im September 2003 lag sie auf einem Rekordtief, die Reversionsgelegenheiten waren reich, und die Strategien machten in zwei Wochen 1 Prozent ungehebelte Rendite.
+- Seit 2004 ist die Volatilität nicht gestiegen, sondern weiter auf Rekordtiefs gefallen.
+- Auf eine Rückkehr zu historischen Volatilitätsniveaus zu wetten, wäre töricht wegen VWAP, Participation und der Handelswerkzeuge aus Kapitel 10.
+- Bei sehr niedrigen Zinsen sinkt die Volatilität zwischen ähnlichen Aktien, weil die Bewertungen angeglichen und diskriminierende Faktoren entkräftet werden.
+- Der März 2003 war eine Phase, in der die meisten Aktien eng im Gleichklang liefen, ausgelöst durch globale Sicherheitsorgen.
+- Die Sommerflaute der Volatilität zwischen den Aktien 2003 war niedriger als zuvor gesehen, teils wegen des niedrigen Niveaus vor dem Sommer und teils weil die Menschen eine Pause brauchten.
+- Außerordentlich niedrige Volatilität mit hohen Korrelationen begrenzt die Reversion, und die Volatilität bleibt durch ausgefeilte Handelswerkzeuge beschränkt.
+- Nur ein kleiner Teil der gesamten Volatilität wird systematisch ausgebeutet; große Niveauänderungen wirken klein auf die Renditehöhe, außer bei Extremtiefs wie 2004, und größer auf die Schwankung der Rendite.
+- Seit Anfang 2004, als der Katastrophenprozess der bessere Beschreiber lokaler Preis- und Spreadbewegungen wurde, ist das allgemeine Niveau der Markt- und Spreadvolatilität historisch niedrig.
+- Langsame Volatilitätsanstiege werden automatisch verarbeitet und fließen in die dynamische Neukalibrierung der Modelle; das ist gewöhnliche Entwicklungsdynamik.
+- Ein Anstieg der Volatilität von ausreichender Größe in einem kurzen Intervall liegt außerhalb der Kapazität der automatischen Modellanpassung und ist ein Risikoszenario.
+- Für einen Volatilitätsspike fehlt jede empirische Führung; eine Umskalierung der lokalen Katastrophenbewegungen ist möglich, ebenso ein anderes Ergebnis.
+- Ein Argument besagt, dass erhöhte Volatilität die Katastrophen überdeckt, die Online-Identifikation und -Ausnutzung versenkt und den Popcorn-Prozess zurückbringt.
+- Wird höhere Volatilität erwartet, werden die Pops des Popcorn-Prozesses in der Größe größer erwartet.
+- Bei wahrgenommenem erhöhtem allgemeinem Risiko, gezeigt durch gestiegene tatsächliche oder erwartete Volatilität, wird die Hurdle-Mindestrendite angehoben.
+- Was einen Volatilitätsspike verursachen würde, sind am Ende Menschen; Algorithmen sind Werkzeuge, und die Überlegung liegt weitgehend im Bereich der Spekulation.
 
 ## Funktionsweise
 

@@ -396,6 +396,43 @@ aktualisiert: 2026-12-13
 - Kapitel 46 über Stock-option Warrants ist der veralteteste Teil. Die Beispiele treffen gute Punkte, die Analyse ist für die heutige Welt nicht anspruchsvoll genug und gibt kein Werkzeug, Warrants richtig zu bewerten. Eine Fehlbewertung wie bei Barnsdall, wo der Warrant nur zum inneren Wert notierte, hielte heute nicht lange.
 - Die GAAP-Methoden zur Bewertung von Aktienoptionen, die die Gesellschaft selbst ausgibt, sind dieselben wie für Derivate mit Dritten. Das geht fehl, weil nur die gesellschaftseigenen Optionen die Zahl der künftigen Aktien erhöhen und die heutigen Aktionäre verwässern.
 - Ohne Verständnis der Optionspreismodelle und ihrer Grenzen ist der heutige Analyst im Nachteil. Viele Gesellschaften und Anlagevehikel nutzen Derivate umsichtig und rücksichtslos.
+- Es gibt Szenarien, die für Statistical-Arbitrage-Spiele negative Ergebnisse erzeugen. Trotz Risikofiltern und Stop-Loss sind Überraschungen mit einiger Häufigkeit zu erwarten.
+- Ein Paar kann lehrbuchmäßig revertieren, bis eine fundamentale Entwicklung, hier eine Übernahmeankündigung, einen Bruchpunkt setzt.
+- Nicht die Größe des Spreads erzeugt die Verlusttrades, sondern das anhaltende Ausweiten: die Glattstellung erfolgt nach längerer Zeit, und das lokale Mittel liegt deutlich anders als beim Einstieg.
+- Autopilot ohne Eingriff scheitert, wenn sich der Spread anders entwickelt als die Prognose beim Einstieg. Der Ausstieg bei erwarteter Rendite null ist dann relativ zum Einstieg schlecht.
+- Ein nachlaufendes Volatilitätsmodell ist bei fallender Volatilität und wanderndem Mittel im Vorteil und bei steigender, unterschätzter Volatilität im Nachteil. Bei unverändertem Mittel sind Volatilitätsänderungen kein Problem. Langsame Prognosen kosten entgangene Gewinne.
+- Die Kreditkrise 1998 führte einen im historischen Spread-Modell nicht enthaltenen Risikofaktor ein, die vorübergehende Preisdiskriminierung nach dem Kreditrating, und machte aus einem bis Mai profitablen Jahr ein bis August negatives.
+- Performanceprobleme entstehen durch Änderungen der Marktstruktur, die die zeitliche Dynamik ändern und die Muster stören, auf deren Prognose die Modelle gebaut sind.
+- Die Mischung aus Modell und Manager lässt sich bei anhaltenden Verlusten nicht identifizieren.
+- Wer die Treiber seiner Strategie und die Feinheiten der Umsetzung versteht, übersteht Schocks durch Disziplin und Kontrolle; wer sie als Spiel betreibt, spielt Roulette und hat bei Fehlschlägen keine Substanz, auf die er zurückfallen kann.
+- Simulationen vieler Modelle auf täglichen Schlusskursen zeigten über 2003 bis 2004 schlechte Renditen.
+- Entweder führten die strukturellen Änderungen der Intraday-Preisbewegungen durch Dezimalquotierung und Cent-Schritte zu einer Änderung der Struktur der Tagesendkurse über die Zeit, oder andere Faktoren als die Dezimalisierung erklären das Simulationsergebnis.
+- Die vorliegende Evidenz stützt die Hypothese weder, Tageshandel zeige positive Rendite und Intraday-Handel keine und Preisreaktionen auf Trades beseitigten die Gelegenheit, noch widerspricht sie ihr.
+- Es ist viel wahrscheinlicher, dass die Dezimalisierung nur eine Nebenrolle spielte.
+- Wer neue Modellrestriktionen einbaut, muss wissen, welche Wirkung sie auf die vergangene Performance gehabt hätten.
+- Auf die Frage, ob man während der Episode nur auf ein neues Datenfenster zur Schätzung der Aktienexposures warten soll, lautet die Antwort Nein; sinnvolle Vorschriften sind anspruchsvoller zu formulieren.
+- Drei Jahre flache Rendite passen zur Hypothese, das Signal sei zu Rauschen geworden; die Evidenz eines Fonds widerlegt sie, weil Prognose und Ergebnis positiv und statistisch signifikant korrelieren.
+- Transaktionskosten verzerren einen erwarteten Ertrag von null ins Negative.
+- Das Signal blieb vorhanden und war schwächer, die Dynamik wurde erratisch, und das Umgebungsrauschen stieg.
+- Adaptive Modelle scheitern, wenn der neue Zustand nicht anhält; dann ist Starrheit die bessere Wette.
+- Basteln bei schlechter Performance hat eine hohe Wahrscheinlichkeit des Scheiterns.
+- Ab März 2003 zeigten die Indikatoren gleichzeitig eine Verschiebung zu positivem Bias und fortgesetzten negativen Bias, einzigartig in mehr als einem Jahrzehnt.
+- Während Strukturwechseln funktionieren Modelle, die ein identifiziertes Muster ausbeuten, oft nicht.
+- Ein Drittel der historischen Performance kann durch Entwicklungen 2000 bis 2002 dauerhaft weg sein, die nicht umgekehrt werden.
+- Der Verlust des Großteils der historischen Rendite 2002 bis 2003 kam von einer Serie massiver Störungen der US-Wirtschaft; die Folgen für die Statistical Arbitrage waren höchstwahrscheinlich früh im Jahr 2004 vollständig gespürt.
+- Die Häufigkeit der Störungen ist stark gesunken; Marktfolgen der Strukturänderungen laufen weiter, die Wirkung auf Statistical Arbitrage ist nicht mehr signifikant.
+- Einzeltitelereignisse gehen weiter: 2004 die Rücknahme des Medikaments Vioxx durch Merck und die Untersuchung von Marsh McLennan durch den damaligen New Yorker Generalstaatsanwalt Eliot Spitzer.
+- Statistical Arbitrage erzeugte drei Jahre lang aus mehreren Gründen keine Rendite, unterschiedlich je Strategie und je Zeitpunkt; was 2005 geschah, ist nicht dasselbe wie zwei Jahre zuvor.
+- Für Verzerrungen der relativen Aktienpreise gibt es keine zugrunde liegende Theorie, die den Modellbau leitet.
+- Das Popcorn-Modell auf dem Katastrophenprozess ergibt eine Rendite von null; über die verlängerte Dauer verdampft die Prognosekraft, weil die Wette fundamental dominiert wird.
+- Die Größe der Katastrophen-Reversion wird im Vergleich zum Popcorn-Prozess nicht genau prognostiziert.
+- Vor 2003 bildete der Popcorn-Prozess die Spreads gültig ab, Ende 2004 der Katastrophenprozess genauer, und die Volatilität war zuvor fast doppelt so hoch; beides wird von der zunehmenden Marktdurchdringung der Handelsalgorithmen getrieben.
+- Finanzreihen liefern keine bequeme Änderungsrate mit, und der geglättete lokale Trend vor einer Katastrophe wird verunreinigt.
+- Box und Luceño zufolge ist fortwährendes Basteln an einem korrekt arbeitenden System wegen eingebildeter Phantome in den Daten kontraproduktiv.
+- Die Logik der Einzeiler lautet, diese Änderung beseitige einen Teil der Rendite, die Änderung sei dauerhaft, also sei die Gelegenheitsmenge weg; die Behauptungen sind einschlägig, aber unzureichend, um die Bilanz zu erklären.
+- Die komplexere Wirklichkeit ist nicht weniger verheerend, trägt aber eine Verurteilung der Disziplin nicht; die dauerhaften Elemente sind nicht völlig zerstörerisch.
+- Manche weitreichenden Marktstrukturänderungen aus Kapitel 10 erzeugen notwendig die Bedingungen für ein neues Statistical-Arbitrage-Paradigma.
+- Je mehr Modelle an den Daten getestet werden, desto größer ist die Chance einer scheinbar guten Anpassung, und Überspezifität erhöht die Prognosevarianz.
 
 ## Funktionsweise
 
@@ -561,6 +598,10 @@ aktualisiert: 2026-12-13
 - Wer das Handelsmoment in seine Anlageoperationen einführt, verlagert sein Interesse zwangsläufig in spekulative Richtung, auch wenn er gern genau zum richtigen Zeitpunkt kaufen und verkaufen würde, bevor die Kurse fallen.
 - Anlageverluste ballen sich in Depressionen, statt sich gleichmäßig über die Zeit zu verteilen. Deshalb gleicht das typische Anlagerisiko dem Brand- oder Seuchenrisiko, dem außergewöhnlichen und unberechenbaren Faktor, und nicht dem gewöhnlichen Risiko, das Feuer- oder Lebensversicherung kalkulieren.
 - Das Beispielmodell, reiner Zins 2 Prozent, eine 3-Prozent-Anlage mit einer Verlustchance von 1 zu 100 und eine 7-Prozent-Anlage mit dem Fünffachen oder 1 zu 20, unterstellt eine Präzision, die der Anleihemarkt nicht hat. Ein Jahr wie 1921, in dem fest verankerte Anleihen wegen hoher Geldsätze 7 Prozent trugen, zeigt, dass der Kupon das Ausfallrisiko nicht mechanisch abbildet.
+- Große Rücknahmen aus Hedge-, Publikums- und Pensionsfonds erzeugen vorübergehende Störungen der Aktienkursdynamik mit schädlicher Wirkung auf die Statistical-Arbitrage-Performance.
+- Den Wechsel einer Spread-Beziehung zu erkennen, gelingt typischerweise erst kurz nach dem Ereignis, ihn zu charakterisieren kurz darauf. Verlusttrades im Moment der Änderung abzuschneiden bleibt schwierig.
+- Enger werdende Spreads garantieren keine profitablen Szenarien.
+- Die Punkte zu solchen Strukturverschiebungen gelten über den Paarhandel hinaus. Ein Faktormodell für Gruppen von Einzelaktien ist ähnlich verwundbar, die Mechanik ist verwickelter.
 
 ## Beispiele
 
@@ -578,6 +619,9 @@ aktualisiert: 2026-12-13
 - Eine Box aus den 35er und 40er Calls und Puts ist bei Verfall immer 5 Dollar wert. Wer nur den einfachen Hebel sieht und das nicht durchrechnet, versteht das Geschäft der Gegenseite nicht.
 - Japanische Institute nahmen die gesamte Prämie mehrjähriger Nikkei-Puts sofort als Ertrag, in der Annahme, der Markt falle nie. Diese Annahme zerbrach mit dem Einbruch.
 - Subprime-Anleihen galten bei Investoren und Ratingagenturen als sicher, also als investment grade, wegen der Annahmen darüber, wie diese Hypotheken sich entwickeln würden. Manche Anleger erkannten, dass die Sicherheiten viel riskanter und stärker nach unten ausgesetzt waren, als die Käufer beim Erwerb der Credit Default Swaps ursprünglich annahmen. 2007 stiegen manche dieser Papiere auf mehr als das 50- oder 60-Fache des riskierten Betrags.
+- Die historisch enge Kopplung von FRE und SAI kann zerbrechen. Gilt der Bruch für die gemeinsame Renditestruktur, erfüllen die Aktien die Paarkriterien nicht mehr. Bleibt die Struktur und verschiebt sich nur das Niveau, wird nach der Störung wieder profitabel gehandelt.
+- Am Donnerstag, dem 20. August 1998, wurde die Übernahme von SAI durch AIG bekannt gegeben. SAI schloss am Mittwoch bei 64 3/8 Dollar. Der reine Aktientausch bewertete SAI mit 25 Prozent Aufschlag vor Börsenöffnung. Der Kursvorlauf wirft die Frage nach dem Kaufdruck vor der Ankündigung auf.
+- Der Untergang von Long-Term Capital Management und die von der Federal Reserve erzwungene Rettung durch widerstrebende Investmentbanken verschärften die Angst vor einem Systemversagen. Die Deutung, die Fed habe nur normale Panik verstärkt, ist wahr, aber für sich nicht hinreichend.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Simple Moving Average
@@ -79,6 +79,12 @@ aktualisiert: 2026-12-11
 - Weit verbreitete Prognosetechniken glätten die Datenreihe. Glätten nimmt die scheinbar zufälligen Schwankungen heraus, macht zugrunde liegende Trends besser quantifizierbar und erlaubt Prognosen über n Perioden.
 - Eindimensionale Glätter sind typischerweise einfache oder exponentielle gleitende Durchschnitte.
 - Eindimensionale Glätter sind typischerweise einfache oder exponentielle gleitende Durchschnitte. Glätten nimmt die scheinbar zufälligen Schwankungen heraus, macht Trends quantifizierbar und erlaubt Prognosen über n Perioden.
+- Der Moving Average mittelt ein festes Fenster mit gleichen Gewichten; seine Prognosefunktion für künftige Schritte ist eine Gerade, deren Wert der aktuell geschätzte lokale Mittelwert ist.
+- Dieser Mittelwert ist der Punktforecast für jede künftige Periode, nicht die Behauptung, der Spread treffe den Mittelwert; die Werte sollen um ihn zentriert liegen, und wie nah diese Zukunft ist, bleibt offen.
+- Auch der Moving Average lässt sich rekursiv schreiben und braucht dafür nur zwei gespeicherte Größen, nicht das ganze Fenster.
+- Für gutartige Reihen liegen MA(10), MA(30) und MA(60) nahe bei EWMA mit Diskontfaktor 0,20, 0,09 und 0,04; die beiden Prognosen trennen sich spürbar nur, wenn die Rohreihe dramatisch springt.
+- Bei starken Änderungen hinkt der Moving Average der EWMA-Anpassung hinterher: ein EWMA mit Diskontfaktor 0,09 entspricht sonst einem Durchschnitt von etwa 25 Tagen.
+- Prognoseüberwachung und Anpassung sind auch mit dem Moving Average möglich, praktisch aber umständlicher als der einmalige Eingriffs-Diskontfaktor des EWMA.
 
 ## Funktionsweise
 
@@ -213,6 +219,8 @@ aktualisiert: 2026-12-11
 - Die SMA(3)-Prognose bleibt 2011 und 2012 bei 2,133 Milliarden Dollar. Gegen die Ist-Umsätze von 2,316 und 2,410 Milliarden Dollar ergeben sich MAE 230, RMSE 235 und MAPE 0,097.
 - Über 2011 bis 2014 bleibt die SMA(3)-Prognose bei 2,133 Milliarden Dollar. MAE ist 435, RMSE 507 und MAPE 0,161.
 - Über diesen Vierjahreszeitraum lagen die naiven und die SMA-Prognosen bei etwa 16 Prozent Prognosefehler, die stochastischen Fehler bei etwa 6 bis 7 Prozent.
+- Die Bänder des CAL–AMR-Tagesspreads sind Mittel plus oder minus eine Standardabweichung über 60 Tage; die frühere Regel nutzte über dasselbe Fenster die Grenzen Maximum minus 20 Prozent und Minimum plus 20 Prozent der Spanne.
+- Beim Stufensprung ist der Unterschied von MA und EWMA ohne Eingriff vernachlässigbar: die Long-Wette vom 7. September schloss am 11. Oktober mit 11 Dollar Verlust.
 
 ## Unterschiedliche Quellenpositionen
 

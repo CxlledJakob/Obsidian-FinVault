@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Trefferquote
@@ -88,6 +88,30 @@ aktualisiert: 2026-12-01
 - Bei sorgfältig gewählten Expiration Straddles tritt in der großen Mehrheit der Fälle kein Gap ein. Im einzelnen Fall ist ein Verlust wahrscheinlicher als ein Gewinn.
 - Eine Roulette-Zahl trifft im Mittel nur 1 von 38 Mal, also 37 Verluste auf einen Gewinn. Liegt der Einsatz unter dem theoretischen Wert von 95 Cent, selbst bei 50 Cent, bleibt das Spiel langfristig vorteilhaft, weil der eine Gewinn die kleinen Verluste überwiegt. Dieselbe Häufigkeitsstruktur trägt der Text auf billige Expiration Straddles über.
 - Weil Verluste häufiger sind als Gewinne, wird nur ein Betrag eingesetzt, dessen Verlust verkraftbar ist. Die Rechnung setzt voraus, dass der Händler im Geschäft bleibt.
+- Der Satz garantiert 75 Prozent richtige Prognosen darüber, ob der morgige Spread größer oder kleiner ist als der heutige, für unabhängig identisch verteilte stetige Größen mit Median m.
+- Bedingt ist die Trefferquote, dass der nächste Spread kleiner ist gegeben der heutige liegt über dem Median, gleich 3/4, und ebenso für die Wetten auf einen Anstieg; über alle Wetten sind drei Viertel Gewinner, weil jede Medianseite die Hälfte der Zeit eintritt.
+- Stimmt die Richtung nur in (50 plus ε) Prozent der Fälle, ist der Nettogewinn 2ε Prozent der Wetten; bei 51 Prozent Treffern stehen 51 Gewinner und 49 Verlierer je 100 Wetten, also netto 2 Gewinnwetten, die die Kosten aller 100 Wetten decken müssen.
+- Auf- und Ab-Prognosen werden dabei als gleich genau angenommen, und der Durchschnitt ist nur bei genügend vielen Wetten ein verlässlicher Leistungsindikator.
+- Liegt der Spread an acht von zehn Tagen genau auf dem Median, wird nur in 20 Prozent der Zeit prognostiziert; falsch gelesen entstünde ein Verhältnis von fünf zu eins zwischen erwarteter und tatsächlicher Rendite, richtig ist 3/4 mal 1/5 gleich 3/20.
+- Symmetrie von Gewinn und Verlust vereinfacht nur; ein großer Gewinn bezahlt viele kleine Verluste, und ein Stop, der Verluste kürzt ohne Gewinne zu kappen, kann die ausbeutbare Trefferlage verbessern.
+- Analytisch hat jeder der beiden disjunkten Teile der 75-Prozent-Aussage die Wahrscheinlichkeit 3/8, die Summe ist 3/4.
+- Für eine diskrete Zwei-Punkt-Verteilung mit Wahrscheinlichkeit p ist die entsprechende Trefferwahrscheinlichkeit 2p mal (1 minus p) und höchstens 1/2, erreicht bei p = 1/2.
+- In einer Normal-invers-Gamma-Stichprobe von 1.000 Werten gehen 75,37 Prozent der Ein-Tages-Bewegungen zum Median.
+- Ein AR(1) mit r = 0,71 zeigt 62 Prozent reversive Bewegungen, nach lokalem Median mit Fenster 10 sind es 65 Prozent, also deutlich unter 75 Prozent, sobald serielle Korrelation vorliegt.
+- Am US-30-Jahres-Bond-Future, etwa 250 Handelstage je Jahr, sind die bedingten Quoten für einen Anstieg gegeben der Vortag liegt unter dem Median, für einen Rückgang gegeben der Vortag liegt über dem Median, und die Gesamtquote: 1990 70, 75 und 73 Prozent, 1991 77, 72 und 74 Prozent, 1992 78, 76 und 77 Prozent, 1993 78, 76 und 77 Prozent, 1994 78, 76 und 77 Prozent, über alle Jahre 77, 75 und 76 Prozent.
+- In der Praxis wird auch unter den günstigsten Umständen weniger als 0,75 beobachtet, weil die Annahmen des Satzes verletzt sind.
+- Darf jeder Tag im Fenster einzeln gelten und sind die Tage unabhängig, steigt die Wahrscheinlichkeit mindestens einer reversiven Bewegung; sie wird für n von 1 bis 20 aus der Binomialverteilung gerechnet, mit Ein-Tages-Wahrscheinlichkeit 0,75 und zusätzlich gezeichnet für 0,25, 0,35 und 0,5. Ist nur die k-Tage-Bewegung als Ganzes sichtbar, bleibt die Trefferlage die des einen Tages.
+- Die Wahrscheinlichkeit einer reversiven Bewegung vom Preis an Tag t ist 0,75 an Tag t plus 1 und ebenso an Tag t plus 2.
+- Unter dem stationären Modell unabhängiger, identisch verteilter Preise treten Reversionsbewegungen in 75 Prozent der Zeit auf. Der Anteil hängt nicht von der Verteilungsform ab, also auch nicht davon, ob die Aktie niedrig- oder hochvolatil oder ausreißeranfällig ist.
+- Der Anteil der Richtungsbewegungen ist verteilungsfrei. Der erwartete Betrag der Bewegung ist es nicht.
+- Bei gleicher unbedingter Preisverteilung senkt ein höheres Verhältnis von Gewinnern zu Verlierern die Varianz der Gewinne.
+- Das Verhältnis von Gewinn- zu Verlustwetten allein sagt nichts über die Stabilität außer sich selbst. Nötig sind die Beträge der Gewinne und Verluste.
+- Das Signal blieb vorhanden, allgemein mit einem hohen Prozentsatz an Gewinnwetten.
+- Die Minderheit der verlierenden Trades machte größere Verluste.
+- Viele Trades erzeugten eine positive Rendite, im Mittel eine niedrigere als in früheren Jahren.
+- Die Rendite auf abgeschlossene Roundtrip-Wetten war niedriger als zuvor.
+- Wäre das Signal Rauschen, wäre der erwartete Ertrag der Wetten im Mittel null.
+- Für die Mehrheit der Trades über drei Jahre ist die Korrelation von prognostizierter und erzielter Rendite positiv und statistisch signifikant.
 
 ## Funktionsweise
 
@@ -113,6 +137,7 @@ aktualisiert: 2026-12-01
 
 - Der häufigste Induktionsfehlschluss ist die voreilige Verallgemeinerung aus zu wenigen oder qualitativ schlechten Belegen; Regelstudien mit nur wenigen erfolgreichen Signalen gehören vermutlich dazu.
 - Es wird viele Setups geben, die gar nicht ausgeführt werden, und viele Verluste, bei denen der Markt sofort dreht und den Trade ausstoppt. Die Verluste sollen dann relativ klein bleiben.
+- Anleger bevorzugen mehr Gewinn- als Verlustwetten und lesen das als stabilen Prozess. Dieser Schluss ist ohne die Beträge unzureichend.
 
 ## Beispiele
 
@@ -132,6 +157,10 @@ aktualisiert: 2026-12-01
 - Der Anteil richtiger Calls beträgt 0,67 im Momentum-Länderkorb.
 - Die erneut ausgewiesene Dividendenrendite trifft in 59 Prozent der Calls.
 - In der Monte-Carlo-Tabelle wird ein Trade als Gewinner gewertet, wenn eine gleichverteilte Zufallszahl unter der Trefferquote liegt; 55 Prozent Gewinntrades gelten mit einem Profit Factor von 1,5 als repräsentativ für ein gutes System.
+- In der Standardnormalstichprobe von 1.000 Werten als Reihe sind 351 Abwärtsbewegungen über dem Median und 388 Aufwärtsbewegungen darunter, zusammen 74 Prozent von 999 Paaren.
+- Experimente mit echten Daten und einem Popcorn-Prozess zeigen einen Anteil der Gewinn-Tage bis auf 52 Prozent, obwohl 75 Prozent der Wetten gewinnen und die Sharpe Ratio über 2 liegt.
+- Eine Strategie mit 80 Prozent Verlustfällen, Einzelverlusten nie über 0,1 Prozent und Gewinnen immer von 1 Prozent ist stabil und profitabel.
+- Liegt der Preis über dem 95. Perzentil, stehen die Chancen 19 zu 1, dass der nächste Preis kleiner ist.
 
 ## Unterschiedliche Quellenpositionen
 

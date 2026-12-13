@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Volatility Clustering
@@ -103,6 +103,14 @@ aktualisiert: 2026-12-11
 - Die Log-Likelihood dieses selbstanregenden Modells ist −648,2, die eines homogenen Poisson-Modells −668,2. Der Poisson-Spezialfall wird verworfen. Die geschätzte Intensität bildet das Muster der Überschreitungen ab.
 - Eine Verfeinerung lässt sowohl extrem negative als auch extrem positive Renditen zur bedingten Intensität beitragen, mit einer oberen und einer unteren Schwelle.
 - Bei den wöchentlichen AT&T-Verlusten von 1991 bis 2000 sehen die Zeiten zwischen den 102 Überschreitungen von 2,75 % grob exponential aus. Die Überschreitungen werden über die Zeit häufiger, was gegen einen homogenen Poisson-Prozess und gegen eine stationäre Reihe spricht.
+- Volatilitätscluster werden hier als Schübe höher als normaler Volatilität gefasst.
+- Passt man ein GARCH-Modell an solche Daten an, erhalten die variabeleren Beobachtungen bei der Schätzung des Strukturteils weniger Gewicht als die ruhigeren, weil ein großer Prognosefehler das Modell auf hohe kommende Volatilität stellt.
+- ARCH-Modelle von Engle 1982 wurden eingeführt, um die Clusterung von Varianzen in makroökonomischen Daten zu erfassen; in Ökonometrie und Finanzwirtschaft dienen ARCH und GARCH den oft bemerkten Volatilitätsschüben.
+- Die meisten Schübe sind erhöhte Volatilität aus einem gewöhnlichen Niveau und typischerweise mit schlechten Unternehmensnachrichten verbunden; Schübe niedriger Volatilität waren historisch seltener.
+- Seit Anfang 2003 fällt die Volatilität von Aktien an den US-Börsen, und die Spread-Volatilität erreichte 2003 und 2004 zuvor ungesehene Tiefs.
+- In einem Schub werden die Varianzen nicht jeden Tag unabhängig gezogen, sondern sind seriell korreliert.
+- Die 75-Prozent-Regel gilt innerhalb eines Schubs wie bei näherungsweise konstanter Varianz und insgesamt exakt, weil die Übergangstage das Ergebnis nicht ändern.
+- Modellierer haben für diese nichtkonstante Varianz Ansätze von GARCH und seinen Varianten bis zu Mandelbrots Fraktalen verwendet.
 
 ## Funktionsweise
 

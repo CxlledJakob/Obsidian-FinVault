@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Swing Low
@@ -42,6 +42,13 @@ aktualisiert: 2026-10-30
 - Nach einem idealen Fünf-Wellen-Rückgang auf ein neues Tief wird das nächste wöchentliche Swing-Tief wahrscheinlich von einer Rallye gefolgt, die in Zeit und Preis größer ist als jede Rallye seit Beginn des Bärentrends.
 - Momentum, Preis und Zeitposition helfen, das nächste Swing-Tief und ein mögliches Tief der Welle 5 zu identifizieren.
 - Nimmt der Markt das Extrem der Welle 4 aus, im Beispiel ein Tief, ist das das Mustersignal eines abgeschlossenen Fünf-Wellen-Trends; dieses Tief kann weit vom Hoch der Welle 5 entfernt sein.
+- Ein lokales Preisminimum ist ein Wendepunkt, wenn der Kurs danach so weit steigt, dass die Rendite größer ist als ein festgelegter Bruchteil der lokalen annualisierten Renditevolatilität.
+- Punkt a im General-Motors-Chart ist klar ein lokales Minimum; der nächste Wendepunkt muss deshalb ein lokales Preismaximum sein.
+- Die Beispielspezifikation nutzt 20 Tage für die lokale Volatilität, den Annualisierungsfaktor 16 und 30 Prozent als qualifizierenden Bruchteil. Bei 25 Prozent kommen vier, bei 20 Prozent acht zusätzliche lokale Extrema gegenüber 30 Prozent hinzu, ohne den Reihenendpunkt.
+- Zwei lokale Täler Mitte 1997 werden vom 30-Prozent-Kriterium nicht erkannt und liefern in wenigen Tagen etwa minus 4 Prozent.
+- Ein lockereres Kriterium erfasst bei anderer Fensterlänge nicht immer jedes Tal, das ein strengeres Kriterium markiert hat. Die Ereignisse sind statistisch und können Sentiment ohne benennbare Ursache spiegeln.
+- Zur Risikominimierung sollen die Täler der beiden Aktien zeitnah liegen und die Bewegungen zwischen den Ereignissen ähnlich groß sein. Solche Paare reagieren nach einer Marktstörung weniger wahrscheinlich divergent, außer vielleicht unmittelbar danach.
+- Im Popcorn-Prozess kann auf einen fernen Tiefpunkt ein weiterer ferner Tiefpunkt folgen, ohne dass dazwischen ein ferner Gipfel liegt. Zwei Täler sind durch einen Gipfel getrennt, aber dieser Gipfel muss nicht deutlich über dem Mittel liegen.
 
 ## Funktionsweise
 

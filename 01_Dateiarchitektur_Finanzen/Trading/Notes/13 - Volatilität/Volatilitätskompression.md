@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Volatilitätskompression
@@ -26,6 +26,13 @@ aktualisiert: 2026-12-01
 - Fällt die Volatilität, leidet ein am Geld liegender Straddle überproportional, weil nahe dem Verfall hohes Gamma und hohes Theta zusammenfallen und der Verfall ohne Bewegung beschleunigt ist. Der 100-Straddle fällt in der Hedge-Simulation auf 5,94 gegen 10,46 nach Black-Scholes, Call und Put je 2,97 statt 5,23.
 - Aus dem Geld liegende Optionen sind im fallenden Szenario mehr wert als nach Black-Scholes, weil ihr Gamma früh am größten ist. Der 80-Put steigt von 0,21 auf 0,44, der 120-Call von 0,54 auf 0,89.
 - Strikes unter 90 oder über 110 sind bei einem Basiswert, der meist zwischen 95 und 105 liegt, im fallenden Szenario mehr wert als nach Black-Scholes, die Strikes 95, 100 und 105 weniger.
+- Abbildung 10.2 zeigt einen entleerten Markt mit niedriger Volatilität: Algorithmen kreuzen intern einen substanziellen Teil der Orders und bedienen den Rest zurückhaltend, sodass die Volatilität beschränkt ist.
+- Abbildung 10.1 zeigt den früheren Markt mit hoher Volatilität durch viele einzelne Erreger und viele Einigungspunkte.
+- Die Volatilität wird von den Algorithmen verbraucht; an die Stelle des Austauschs von Mensch zu Mensch tritt der Austausch von Algorithmus zu Algorithmus, und mit einem großen Teil der Emotion geht die Volatilität.
+- Die allgemeinen Niveaus der Spread-Volatilität sind gesunken, während der Katastrophenprozess die Spread-Bewegungen genauer beschreibt als der Popcorn-Prozess.
+- Vor 2003 war die Volatilität fast doppelt so hoch wie Ende 2004.
+- Der Prozesswechsel und der Volatilitätsrückgang sind nicht zufällig; beide treibt die zunehmende Marktdurchdringung der Handelsalgorithmen.
+- Penny-Bewegungen beseitigen die Preisfriktion und den Widerstand gegen wiederholte kleine Bewegungen; die Geduld der Algorithmen hat die Wechselwirkung so geändert, dass die beschriebenen Katastrophenbewegungen entstehen.
 
 ## Funktionsweise
 

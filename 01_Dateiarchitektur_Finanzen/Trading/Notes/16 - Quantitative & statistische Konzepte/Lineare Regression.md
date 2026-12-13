@@ -231,6 +231,13 @@ aktualisiert: 2026-12-13
 - Faktorerträge und spezifische Renditen eines Faktormodells werden nicht direkt berechnet, sondern aus einer multivariaten linearen Regression der Überschussrenditen auf die Faktor-Exposures erschlossen. Jede Aktie ist ein Datenpunkt.
 - Je Zeitraum läuft eine eigene Regression, oder alle Zeiträume werden für einen Durchschnitt zu einem Trainingsset zusammengefasst und in einer Regression geschätzt.
 - Über viele Zeiträume ist der Faktorertrag der Marktkapitalisierung im Fama-French-Dreifaktorenmodell gewöhnlich negativ.
+- Frühe Faktormodelle regressieren Tages-, Wochen- oder Monatsrenditen auf Index-Proxys für Branchen und den Markt und bauen Prognosen aus Indexprognosen und diesen Regressionen.
+- Die Faktorenanalyse erklärt die Daten durch Regression auf m Faktoren; die Exposure-Koeffizienten sind die Regressionskoeffizienten der Aktienrenditen auf die Faktoren, meist per Maximum Likelihood, und keine andere Menge von m Linearkombinationen regressiert für dieses Kriterium besser.
+- Die Residuen dieser Regression sind die defaktorisierten Renditen.
+- Die traditionelle Lehre, ein Regressionsmodell sei wenig nützlich, wenn das R-Quadrat unter 70 Prozent liegt, passt hier nicht: Wochenrendite-Regressionen mit angepasstem R-Quadrat von 10 Prozent oder weniger lassen sich ausbeuten, wenn die Richtung etwas öfter als in 50 Prozent der Fälle stimmt.
+- Stimmt die Richtung in (50 plus ε) Prozent der Fälle, ist der Nettogewinn 2ε Prozent der Wetten; bei 51 Prozent sind das 2 Nettogewinner je 100 Wetten, und diese müssen die Kosten aller 100 Wetten decken, nicht die durchschnittlichen Kosten einer Wette.
+- Ein AR(1) für Wochenrenditen prognostiziert die Höhe der nächsten Woche ausdrücklich als Bruchteil der letzten Woche; Prognosen kleiner als die Handelskosten werden verworfen, und im Durchschnitt liegt die erwartete Rendite der behaltenen Menge über den Kosten.
+- Im Modell der defaktorisierten Renditen wird die k-Tage-Summe bis Tag t auf die q unmittelbar vor dem Summenfenster liegenden Tageswerte regressiert, mit Koeffizienten, die über alle Aktien gemeinsam sind.
 
 ## Funktionsweise
 

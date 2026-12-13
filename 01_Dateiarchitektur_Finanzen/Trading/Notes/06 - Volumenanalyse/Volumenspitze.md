@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Volumenspitze
@@ -30,6 +30,11 @@ aktualisiert: 2026-11-29
 - Am Endpunkt eines Bullenmarktes oberhalb des Primary-Grades läuft das Volumen tendenziell auf einem Allzeithoch.
 - Ist in einer steigenden fünften Welle unter Primary das Volumen gleich dem der dritten oder größer, ist eine Extension der fünften in Kraft.
 - Dritte Wellen erzeugen gewöhnlich die größte Volumenbewegung. Die dritte Welle einer dritten ist der Punkt der Volumenausweitung.
+- Ereignisse in Handelsvolumenreihen liefern Information, die die Wendepunktanalyse der Preisreihe manchmal nicht erkennt.
+- Volumenmuster wirken nicht direkt auf Preisspreads, aber Volumenschübe warnen nützlich, dass eine Aktie ungewöhnlichem Handel unterliegen kann und die Preisentwicklung dann nicht mehr der Charakterisierung statistischer Modelle entspricht, die auf der durchschnittlichen jüngeren Preishistorie geschätzt wurden.
+- In der historischen Analyse sind Fahnen ungewöhnlicher Aktivität äußerst wichtig für die Beurteilung von Simulationsergebnissen.
+- Volumengipfel in historischen Daten zu erkennen, unterscheidet sich kaum von der gezeigten Gipfelerkennung in Preishistorien.
+- Im Live-Handel ist die vorausschauende Überwachung steigenden Handelsvolumens ein wichtiges Risikowerkzeug und subtil anders: der Volumenanstieg muss während des Aufbaus markiert werden, bevor ein Gipfel erkennbar ist, weil die Erkennung danach gewöhnlich zu spät kommt, um die Wirkung auf ein Portfolio zu mildern.
 
 ## Funktionsweise
 

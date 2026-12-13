@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # TWAP-Algorithmus
@@ -31,6 +31,9 @@ aktualisiert: 2026-10-30
 - Ein erheblicher Teil der Handelsaktivität fällt in die erste Sekunde jeder Minute und gilt als typisches Zeichen von Handel, der durch TWAP-Algorithmen ausgelöst wird.
 - Die bei einmal pro Minute sehr präzise liegende Aktivität werten die Autoren als starke Evidenz, dass TWAP-Algorithmen in diesem Markt eine signifikante Präsenz haben.
 - Diese einmal-pro-Minute-Aktivität ist mehr als zehnmal so stark wie die benachbarten Frequenzen.
+- Zu den bedeutendsten neuen Kräften gehören die intelligenten Handelsmaschinen und der signifikante Anteil der Transaktionen, der als VWAP oder TWAP vorweggenommen wird.
+- Diese Vorwegnahme gehört zu den Kräften, die menschliche Specialists aus der Preissetzung nehmen, weil mehr Trades automatisch gekreuzt werden.
+- Der größere Erfolg bei den neuen Intraday-Trendmustern gehört Modellen, die die zugrunde liegenden Triebkräfte und die algorithmischen Handelstaktiken einbeziehen; die alte technische Analyse kann dabei etwas Wirksamkeit behalten.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Kurtosis
@@ -143,6 +143,20 @@ aktualisiert: 2026-12-11
 - Die asymptotische Normalität der Quasi-Maximum-Likelihood-Schätzer eines GARCH verlangt ein endliches viertes Moment der wahren Innovationenverteilung.
 - Das simulierte ARCH(1) mit α0 = α1 = 0,5 und gaußschen Innovationen hat Kurtosis 9; das simulierte GARCH(1, 1) mit α0 = 0,5, α1 = 0,1 und β = 0,85 hat Kurtosis 3,77.
 - Für die Microsoft-Logrenditen 1997 bis 2000 ist die geschätzte Freiheitsgradzahl der skalierten t-Innovationen im Hebel-GARCH 6,30 bei Standardfehler 1,07.
+- Finanzdaten sind typischerweise nicht normal: sie zeigen Asymmetrie und deutlich mehr Beobachtungen mehrere Standardabweichungen vom Mittel, die sogenannten schweren Ränder.
+- Diese Ränder sind schwer nur im Vergleich zur Normalverteilung, nicht im Vergleich zu dem, was in Finanzdaten typisch ist.
+- Schwanzwahrscheinlichkeiten aus der Normalverteilung sind eine häufige Ursache von Fehlrechnung und gewöhnlich einer Unterschätzung des Risikos.
+- Die meisten Fehler dieser Art lassen sich vermeiden, indem die empirische Verteilung, also die Daten selbst, benutzt wird statt angenommener mathematischer Formen.
+- Es ist einfach, die Passung einer Normalkurve an einen Datensatz zu prüfen und die Genauigkeit der Wahrscheinlichkeitsrechnung für Intervalle im Schwanz oder in der Mitte zu beurteilen. Kapitel 5 zeigt das an der Reversion von Preisreihen.
+- Viele setzen bei Standardabweichungen eine Normalverteilung voraus, oft ohne es zu merken, und lesen Mittel plus oder minus eine Standardabweichung als Zwei-Drittel-Wahrscheinlichkeit und plus oder minus zwei Standardabweichungen als 95 Prozent.
+- Für die üblicherweise angenommene Normalverteilung sind Mittel und Standardabweichung die definierenden Kennzahlen und deshalb wesentlich.
+- Perzentile der Spread-Verteilung, etwa das zwanzigste und das achtzigste, sind ähnlich robust wie ein Verfahren, das Extreme heruntergewichtet, werden aber selten benutzt. Größere Bedeutung haben sie, wo Modelle anspruchsvoller sind und die Asymmetrie der Verteilung merkantile Folgen hat.
+- Finanzzeitreihen zeigen häufig nichtnormale Verteilungen, und Renditen sind oft durch Leptokurtosis gekennzeichnet, neben nichtkonstanter Varianz und serieller Abhängigkeit.
+- Die Bedingungen des 75-Prozent-Satzes lassen sich so lockern, dass nichtnormale Verteilungen, nichtkonstante Varianz und serielle Abhängigkeit zugleich zugelassen sind.
+- Sind die varianzbedingten Verteilungen normal mit konstantem Mittel und die Varianzen invers-gamma verteilt, ist die Randverteilung der Spreads eine Student-t, also leptokurtisch, und die 75-Prozent-Regel bleibt gültig.
+- Gegenüber der Normalverteilung ist die Dichte der Student-t mit 5 Freiheitsgraden in der Mitte eingeschnürt und in den Schwänzen gestreckt. Die schwereren Ränder legen mehr Masse weit vom Zentrum.
+- Diese schwereren Ränder heben auf der Einheitsskala die erwartete offenbarte Reversion auf 0,95, über die 0,8 der Standardnormalen. Bei gleicher Varianz 1, Skala 3/5, liegt sie bei 0,74 und damit darunter.
+- Die Cauchy-Verteilung, die t-Verteilung mit einem Freiheitsgrad, hat keine definierten Momente. Damit ist auch ein Erwartungswert der Reversion nicht definiert.
 
 ## Funktionsweise
 
@@ -198,6 +212,7 @@ aktualisiert: 2026-12-11
 - Bei zehn Dow-Jones-Titeln, 1993 bis 2000, scheitern alle Tagesreihen (n = 2020) und Wochenreihen (n = 416) am Jarque-Bera-Test. Die Tageskurtosis von EK ist 31,20, von BA 10,89, von DIS 9,39 und von AXP 5,09. Wöchentlich erreicht EK 14,40.
 - Mardias k10 beträgt 242,45 täglich, 177,04 wöchentlich, 142,65 monatlich und 120,83 vierteljährlich, mit p-Werten 0, 0, 0 und 0,44. Der multivariate Kurtosistest verwirft die Normalität der Quartalsrenditen nicht.
 - Gegenüber der multivariaten Normalen steigen die Konturen gleicher Dichte einer multivariaten t im Zentrum schneller an und fallen an den unteren Hängen langsamer ab. Die Ränder der Randverteilungen sind schwerer.
+- Abbildung 7.5 stellt die Normalverteilung und die Student-t mit 5 Freiheitsgraden einmal bei Einheitsvarianz und einmal bei Einheitsskala der t gegenüber.
 
 ## Unterschiedliche Quellenpositionen
 

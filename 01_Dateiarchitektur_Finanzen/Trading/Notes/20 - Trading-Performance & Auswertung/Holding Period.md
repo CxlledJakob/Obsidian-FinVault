@@ -158,6 +158,22 @@ aktualisiert: 2026-12-13
 - Die Schätzung der optimalen Haltedauer einer Momentum-Strategie kann wegen der kleinen Zahl von Signalen fehleranfällig sein.
 - Wettbewerb unter Händlern verkürzt tendenziell die optimale Haltedauer eines Momentum-Trades.
 - Faktormodelle haben typischerweise eine relativ lange Haltedauer und lange Drawdowns wegen Regimewechseln.
+- Strategien mit einer Haltedauer über Wochen oder Monate statt Tagen waren von der Umstellung auf die Dezimalisierung weitgehend unberührt.
+- Dieses dynamische Merkmal der Modelle erklärte wesentlich die Performance-Spaltung über 2000 bis 2002.
+- Bei einer Haltedauer von zwei Monaten wird von einer Reversionswette im Mittel 2 Prozent oder 80 Cent erwartet, bei einem Jahresziel von 12 Prozent oder 1 Prozent im Monat und einer Aktie von 40 Dollar.
+- Hochfrequente Reversionsstrategien setzen viele Wetten auf kleine relative Bewegungen.
+- Rückgaben von Long-only-Fonds erzeugen Kursbewegungen von kumulativ viel größerem Ausmaß als diese kleinen relativen Bewegungen.
+- Der Verkauf der Longs und der Rückkauf der Shorts muss über den natürlichen Zyklus der anderen Spieler anhalten; tut er das nicht, werden anfängliche Verluste umgekehrt, bevor bestehende Trades abgewickelt sind.
+- Ab Mitte 2000 erzielten Praktiker der Hochfrequenz-Statistical-Arbitrage allgemein eine schlechte Rendite, in vielen Fällen über weite Teile von 2000 und 2001 eine negative.
+- Die Spaltung in Misserfolge und Erfolge im Jahr 2000 markiert einen Zustandswechsel in der Dynamik der Hochfrequenz-Reversion.
+- Manche Manager lieferten noch zwei weitere Jahre ausgezeichnete Renditen und stellten die Performance Anfang 2002 ebenfalls ein.
+- Die Dynamik wurde erratisch, mit variabel längeren oder kürzeren Haltedauern.
+- Dauert eine Bewegung doppelt so lange, ist die Rendite aus dieser Bewegung halbiert, und die praktische Wirkung ist größer als die Halbierung.
+- Untätigkeit institutioneller Manager verlangsamt vordergründig das Tempo der Reversion und verlängert die Schwingungsperiode.
+- Zöge man nur die Enden der Welle auseinander und änderte sich sonst nichts, würde allein diese Dynamikverschiebung die Strategierendite dramatisch senken.
+- Die Evidenz zeigt, dass das Tempo der Reversion 2002 bis 2004 langsamer wurde, nicht schneller.
+- Schnellere Reversion erhöht die Rendite, wenn genug Gelegenheiten das Kapital voll beschäftigen.
+- Ein längerer Lookback liefert den Gewinn über eine verlängerte Dauer und damit eine viel niedrigere Rendite.
 
 ## Funktionsweise
 

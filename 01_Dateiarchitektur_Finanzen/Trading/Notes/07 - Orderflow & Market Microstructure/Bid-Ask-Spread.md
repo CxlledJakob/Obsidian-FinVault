@@ -161,6 +161,15 @@ aktualisiert: 2026-12-13
 - Aktien mit niedrigem Kurs haben prozentual einen weiteren Bid-Ask-Spread und erhöhen damit die Liquiditätskosten.
 - Institutionelle Händler lassen Aktien unter 5 Dollar typischerweise aus. Für ein festes Kapital sind mehr Stücke nötig, die Provisionen steigen, und der prozentuale Bid-Ask-Spread ist weiter.
 - Zu den mechanischen Nachteilen der Spekulation, die den Nutzen analytischer Studie aufwiegen können, gehören Provisionen, Zinslasten und der sogenannte Turn of the Market, also die Spanne zwischen Bid und Asked. Am wichtigsten ist die Neigung, dass der durchschnittliche Verlust den durchschnittlichen Gewinn übersteigt, sofern nicht eine bestimmte Handelstechnik befolgt wird, die dem analytischen Ansatz entgegensteht.
+- Ab Mitte 2000 hatten Hochfrequenz-Statistical-Arbitrageure allgemein eine schlechte Rendite, in vielen Fällen über weite Teile von 2000 und 2001 eine negative; der sinkende Bid-Ask-Spread von Achteln über Sechzehntel zu Cents hatte darauf eine enorme negative Wirkung.
+- Bei einer Aktie von durchschnittlich 40 Dollar, einem Ziel von 12 Prozent im Jahr oder 1 Prozent im Monat und einer Haltedauer von zwei Monaten wird von einer Reversionswette im Mittel 2 Prozent oder 80 Cent erwartet.
+- Der Wegfall des lange üblichen Spreads von einem Viertel, der nach der Dezimalisierung auf ein paar Cent schrumpfte, kann höchstens ein Drittel des erwarteten Gewinns einer solchen Wette beseitigt haben.
+- Im Worst Case sinkt die Jahresrendite dadurch von 12 Prozent auf 8 Prozent; Timing über mehrere Tage, das höherfrequenten Strategien nicht offensteht, mildert die Wirkung, und für die längerfristige Strategie bleibt der Effekt der Dezimalisierung eher marginal.
+- Der Beitrag längerfristiger Wetten aus Bid-Ask-Spreads zum Gewinn war nur ein Bruchteil; schlechtere Ausführung konnte die Performance verschlechtern, sie aber nicht beseitigen.
+- Die europäischen Märkte sind seit Jahrzehnten dezimalisiert, und die Hochfrequenz-Statistical-Arbitrage hat sich dort im selben Zeitraum erfolgreich entwickelt; die Dezimalisierung selbst ist damit keine Schranke für die Gewinnchance.
+- Der Konsumentenüberschuss aus dem Sprung über die Handelsschwelle plus Preisverbesserung ist der Bid-Ask-Spread aus dem Sprung plus die Preisverbesserung.
+- War die Preisverbesserung kein Hauptbestandteil der Strategierendite, fällt das Argument auf das Spread-Argument zurück.
+- Der Text hält es für viel wahrscheinlicher, dass die Dezimalisierung in der Erklärung des Renditerückgangs der Statistical Arbitrage nur eine Nebenrolle spielte.
 
 ## Funktionsweise
 
@@ -218,6 +227,7 @@ aktualisiert: 2026-12-13
 
 ## Unterschiedliche Quellenpositionen
 
+- Der Einzeiler, der Bid-Ask-Spread von einem Viertel auf zwei Cent habe den Statistical-Arbitrage-Vorteil beseitigt, wird zurückgewiesen: der Vorteil wurde nicht beseitigt, die Hochfrequenz-Gelegenheit aber rasch aus dem öffentlichen Bereich entfernt und von wenigen Bevorzugten monopolisiert.
 
 ## Eigene Erkenntnisse
 

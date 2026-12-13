@@ -47,6 +47,17 @@ aktualisiert: 2026-12-13
 - Diese Ausführungskosten gehen in die Wahl des Brokers ein.
 - Unter der Plus-Tick-Regel vor Juni 2007 konnte ein profitabler Short nur mit großer Slippage zustande kommen, selbst wenn er im Backtest sofort erscheint.
 - Beim Vergleich von Paper Trading und Backtest zählt eine erwartete Ausführungsverzögerung der Paper Trades zu den Transaktionskosten und erklärt einen Teil der Differenz.
+- Dezimalisierung und Wettbewerb sind für den einzelnen Trade im Mittel in Slippage-Rechnungen nicht sichtbar.
+- Konservativ gibt es eine Wirkung, aber ihre Größe reicht nicht für das Ergebnis einer Rendite von null.
+- Manager, die Trades direkt arbeiten, haben Courtage- und Slippage-Kosten nach eigener Aussage dramatisch gesenkt.
+- Größere Slippage-Kontrolle bei kleineren Trades statt bei Blocktrades verkleinert, soweit Blockhandel Dispersion erzeugt, die Menge der Reversionsgelegenheiten.
+- Die Broker boten automatische Handelstechnik an, die nicht systematisch Slippage erzeugt.
+- Die angebotene automatische Handelstechnik erzeugte nicht systematisch Slippage.
+- Die Kunden suchten niedrigere Transaktionskosten oder marginale Verbesserungen des Ausführungspreises.
+- Eine Order im langsamen Tagesabschnitt verlangt mehr Geduld bei gegebenem Slippage-Limit oder ein höheres Limit.
+- Die Tageszeit wurde in der zuvor skizzierten Analyse von Ordergröße und Market Impact nicht behandelt.
+- Anhaltender Druck auf Courtage und Technikgebühren ist die unvermeidliche Folge der höheren Zahl von Wetten.
+- Idealerweise erfolgt die Wette auf den Katastrophensprung ohne Market Impact.
 
 ## Funktionsweise
 

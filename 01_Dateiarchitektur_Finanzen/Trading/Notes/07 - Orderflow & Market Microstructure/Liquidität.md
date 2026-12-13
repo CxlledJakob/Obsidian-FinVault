@@ -253,6 +253,12 @@ aktualisiert: 2026-12-13
 - Dieselbe Anomalie zeigt sich bei eng gehaltenen stimmberechtigten Stammaktien gegenüber der aktiveren stimmrechtslosen Emission derselben Gesellschaft. American Tobacco B und Liggett and Myers Tobacco B, beide ohne Stimmrecht, notierten jahrelang höher als die stimmberechtigte Aktie. Ähnliches galt früher für die beiden Stammaktien von Bethlehem Steel, Pan American Petroleum und anderen.
 - Die New York Stock Exchange notiert stimmrechtslose Stammaktien nicht mehr. In Sanierungen nach Chapter X des Bankruptcy Act von 1938 dürfen sie nicht ausgegeben werden.
 - Die richtige Unternehmenspolitik wäre, dem Inhaber der innerlich wertvolleren Emission das Recht zu geben, sie gegen die aktivere, aber innerlich unterlegene zu tauschen. Die Vorzugsaktionäre können einen Fehler machen, wenn sie tauschen, können das Angebot aber nicht beanstanden. Die Stammaktionäre können durch die Annahme gewinnen und nicht verlieren.
+- Abbildung 10.1 zeigt den früheren Markt: viele Käufer und Verkäufer, viele einzelne Erreger, viele Einigungspunkte und substanzielle, hohe Volatilität.
+- Abbildung 10.2 zeigt den ankommenden Markt: eine Handvoll Computeralgorithmen kreuzt intern einen substanziellen Teil der Orders und bedient den Rest durch zurückhaltenden Austausch im zentralen Markt.
+- Auch dort gibt es viele Käufer, viele Verkäufer und viele Einigungspunkte, aber weniger ungemilderte Aufregung als im traditionellen Basar, und die Volatilität ist beschränkt.
+- Ein großer und wachsender Teil des Orderflows von Institutionen und Hedgefonds wird elektronisch im Haus gegeneinander aufgerechnet.
+- Menschliche Händler nehmen weiterhin einen beträchtlichen Teil der Marktaktivität direkt vorweg und stoßen alle Transaktionen an; das Rauschen bleibt allgegenwärtig.
+- Die Algorithmen verbrauchen die Volatilität: an die Stelle des Austauschs von Mensch zu Mensch tritt der Austausch von Algorithmus zu Algorithmus, und mit einem großen Teil der Emotion geht Volatilität.
 
 ## Funktionsweise
 

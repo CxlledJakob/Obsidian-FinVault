@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Zykluslänge
@@ -69,6 +69,14 @@ aktualisiert: 2026-11-29
 - Die Stöße des Fortschritts sind nicht an eine zeitliche Periodizität gebunden, sondern an wiederholte Form.
 - Rohstoffpreistrends gehen ähnliche Aktienpreistrends im Allgemeinen um etwa ein Jahrzehnt voraus.
 - Ein Grand Supercycle von etwa 200 Jahren, nahezu vollendet, würde von drei Supercycle-Wellen über ein oder zwei Jahrhunderte korrigiert.
+- Untätigkeit institutioneller Manager verlangsamt die Reversion und verlängert die Schwingungsperiode der Welle in Abbildung 9.2.
+- Zieht man die Enden der Welle auseinander, bewegen sich die Dinge langsamer.
+- Dauert eine Bewegung doppelt so lange, ist die Rendite aus dieser Bewegung halbiert.
+- Ein kürzerer Lookback projiziert eine längere Phase.
+- Ein längerer Lookback erzeugt den Gewinn über eine verlängerte Dauer und damit eine viel niedrigere Rendite.
+- Von 2002 bis 2004 verlangsamte sich das Tempo der Reversion, es beschleunigte sich nicht.
+- Die Dynamik wurde erratisch, mit variabel längeren oder kürzeren Haltedauern.
+- Die Erkennung einer Dynamikänderung dauert, weil sich die Evidenz im Rauschen ansammeln muss, und die Verzögerung senkt die Rendite.
 
 ## Funktionsweise
 

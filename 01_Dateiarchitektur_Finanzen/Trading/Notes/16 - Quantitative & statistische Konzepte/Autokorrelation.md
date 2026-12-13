@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Autokorrelation
@@ -255,6 +255,11 @@ aktualisiert: 2026-12-11
 - Im Kreuzkorrelogramm ist die i-te Diagonalabbildung das Korrelogramm der i-ten Komponentenreihe, die Punkte (h, ρ̂ii(h)) für h = 0, 1, 2, ….
 - Für kausale Prozesse, die von multivariatem striktem weißem Rauschen getrieben werden, sind die Komponenten der Stichproben-Korrelationsmatrixfunktion konsistente Schätzer der theoretischen Größen.
 - Die asymptotische Verteilung von Kreuzkorrelationsschätzern ist im Allgemeinen komplizierter als das univariate Resultat für Autokorrelationsschätzer in Theorem 4.13; einschlägig sind Kapitel 11 von Brockwell und Davis (1991) und Kapitel 7 von Brockwell und Davis (2002).
+- Langfristige Korrelation einer Reihe mit ihrer eigenen Vergangenheit lässt sich direkt durch eine Autoregression sehr hoher Ordnung abbilden, die Schätzung scheitert aber an der hohen Parameterzahl.
+- ARFIMA-Modelle lösen dieses Zählproblem, indem sie nach fraktionaler Differenzenbildung ARMA-Modelle an die Reihe anpassen.
+- Die Rohreihe der täglichen Hoch-Tief-Spanne des Frontkontrakts auf US-30-Jahres-Treasuries zeigt über viele Lags Autokorrelationen im Bereich 0,15 bis 0,2.
+- Dieselbe Reihe, jeden Tag am Median der vorangegangenen 20 Handelstage ausgerichtet, zeigt keine signifikanten Autokorrelationen; die lokale Mediananpassung senkt also die serielle Abhängigkeit.
+- In einer AR(1)-Stichprobe von 1.000 Termen mit seriellem Korrelationsparameter r = 0,71 und normalen Fehlern sind 62 Prozent der Ein-Tages-Bewegungen reversiv; nach lokaler Mediananpassung mit Fenster 10 sind es 65 Prozent.
 
 ## Funktionsweise
 
@@ -295,6 +300,9 @@ aktualisiert: 2026-12-11
 - Der Bid-Ask-Spread verzerrt in die andere Richtung: Transaktionspreise enden mit gleicher Chance am Bid oder am Ask, der Bounce von Bid zu Ask zu Bid erzeugt negative serielle Korrelationen.
 - Roll (1984) verknüpft den Bid-Ask-Spread mit der seriellen Kovarianz der Renditen, also der Kovarianz der Renditeänderungen aufeinanderfolgender Perioden.
 - Bei sehr kurzen Renditeintervallen kann diese Bid-Ask-Verzerrung dominieren und den irrigen Eindruck erzeugen, aufeinanderfolgende Preisänderungen seien negativ korreliert.
+- Ein AR(1) mit Autokorrelationsparameter r gleich 0,71 und normalverteilten Störungen, 1.000 Terme, zeigt 62 Prozent reversionäre Bewegungen. Ignoriert man die serielle Struktur und rechnet nur mit der empirischen Randverteilung, ist die theoretische offenbarte Reversion 592, fast doppelt so hoch wie der tatsächliche Wert 315.
+- Nach lokaler Medianbereinigung mit einem Fenster von 10 steigt der Anteil in diesem AR(1) leicht auf 65 Prozent. Die offenbarte Reversion ist 342 statt 315, die reine 605 statt 601.
+- Die theoretische Ausdehnung des Reversionsresultats auf serielle Korrelation steht in Abschnitt 4 von Kapitel 4.
 
 ## Voraussetzungen
 
@@ -325,6 +333,8 @@ aktualisiert: 2026-12-11
 
 ## Risiken und Grenzen
 
+- Bei perfekter Korrelation, r gegen 1, bricht der 75-Prozent-Satz zusammen, weil zwei Tage zu einem Freiheitsgrad kollabieren und die Reversionsaussage unmöglich wird.
+- Serielle Korrelation vereitelt es in der Praxis, Tage mit abweichender Varianz, etwa Freitage mit stets doppelter Varianz, einfach aus der Reihe zu streichen und die iid-Resultate auf den Rest anzuwenden.
 
 ## Beispiele
 
@@ -364,6 +374,9 @@ aktualisiert: 2026-12-11
 - Ein kleiner positiver erster Lag kann eine Tendenz andeuten, dass das Vorzeichen einer Rendite in der nächsten Periode erhalten bleibt; in den DAX-Daten ist das nicht zu sehen.
 - Das simulierte ARCH(1) mit α0 = α1 = 0,5 und gaußschen Innovationen ist kovarianzstationär mit Varianz eins und endlichem viertem Moment, weil α1 < 1/√3, und die Quadrate folgen einem AR(1).
 - Das simulierte GARCH(1, 1) mit α0 = 0,5, α1 = 0,1 und β = 0,85 hat endliches viertes Moment, und die Quadrate folgen einem ARMA(1, 1).
+- Die lokal medianbereinigte Schlusskursreihe von AA zeigt starke Autokorrelation auf einem Tag und auf zwei Tagen, sichtbar in der Autokorrelation und in der partiellen Autokorrelation.
+- Diese Autokorrelation erklärt zweifellos einen Teil, vermutlich den größten Teil, der Abweichung der tatsächlichen offenbarten Reversion vom theoretischen Wert unter Unabhängigkeit.
+- Dieselbe Reihe hat starke Autokorrelation erster Ordnung und eine schwächere, aber deutliche zweiter Ordnung. Das ist wahrscheinlich weitgehend verantwortlich für die Lücke zwischen theoretischen 75 Prozent und tatsächlichen 58 Prozent reversionärer Bewegungen.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Logistische Regression
@@ -47,6 +47,13 @@ aktualisiert: 2026-12-11
 - Weil sich Ni bei 0 häuft, wird die bedingte Wahrscheinlichkeit p(Ni = 0 | Δti, Fi−1) als Logit-Modell logit[α0 + α1 ln(Δti)] angesetzt, mit logit(x) = exp(x)/[1 + exp(x)].
 - Für Ni > 0 gilt Ni ∼ 1 + g(λi), wobei g(λ) eine geometrische Verteilung mit Parameter λ in (0, 1) ist und λi = exp[γ0 + γ1 ln(Δti)] / (1 + exp[γ0 + γ1 ln(Δti)]).
 - McCulloch und Tsay (2000) verwenden verallgemeinerte lineare Modelle für die diskreten Variablen und ein Zeitreihenmodell für die stetige Variable ln(Δti).
+- Logistische Modelle, angepasst an Orderflow- und Ausführungsdaten, erzeugten rasch die erste Generation der Prognosemodelle.
+- Eine bequeme Form für die Kurve des kumulierten prozentualen Tagesvolumens ist die logistische Funktion, weil Verteilungsfunktionen die nötige S-Form liefern.
+- Die erste Generation beantwortet, wie viel zu zahlen ist, um x Tausend Aktien XYZ in der nächsten halben Stunde zu kaufen.
+- Sie beantwortet auch, wie viel zu zahlen ist, wenn der Rest des Handelstags abgewartet wird.
+- Sie beantwortet, wie viel von XYZ sich in einer Stunde verkaufen lässt, wenn der Impact auf k Cent begrenzt bleibt.
+- Die Fähigkeit, mit messbarer Wirksamkeit zu prognostizieren, wie viel vom aktuellen Kurs aufzugeben ist, um eine bestimmte Stückzahl in fester Frist zu kaufen oder zu verkaufen, war für Händler verblüffend.
+- Eigene Versuche der Hedgefonds mit ärmeren Daten als den Broker-Archiven erreichten diesen Erfolg wahrscheinlich nicht, und ein Edge wurde beseitigt.
 
 ## Voraussetzungen
 

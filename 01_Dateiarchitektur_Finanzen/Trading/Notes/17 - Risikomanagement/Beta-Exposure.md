@@ -260,6 +260,17 @@ aktualisiert: 2026-12-13
 - Der Markt unterbewertet Hoch-Beta-Aktien nach dem Text chronisch. Ein Niedrig-Beta-Portfolio ist vorzuziehen und anschließend so zu hebeln, dass die maximale zusammengesetzte Wachstumsrate erreicht wird.
 - Ein hoch gehebeltes Portfolio aus Niedrig-Beta-Aktien sollte langfristig höheres zusammengesetztes Wachstum erzeugen als ein ungehebeltes Portfolio aus Hoch-Beta-Aktien.
 - In der Zusammenfassung postuliert das Fama-French-Dreifaktorenmodell, dass Aktienrenditen proportional zu Beta und Book-to-Price-Verhältnis und negativ zur Marktkapitalisierung sind.
+- Manager von Statistical-Arbitrage-Fonds wollen typischerweise kein nur langes Portfolio, weil es dem Markt ausgesetzt ist: stürzt der Markt, stürzt der Portfoliowert mit, unabhängig von der genauen Zusammensetzung.
+- Ein Paarschema ist per Definition nicht einseitig ausgerichtet. Allgemeinere Statistical-Arbitrage-Modelle erzeugen leicht Prognosen, die ohne Nebenbedingung ein Portfolio mit Long- oder Short-Bias ergeben.
+- Bei gewünschter Marktneutralität werden die Aktienkursbewegungen nach Abzug der Gesamtmarktbewegung herausgegriffen. Konventionell dient der S&P 500 als Stellvertreter des Marktes.
+- Jede Aktie wird statistisch auf ihr Exposure zum S&P-Index untersucht. Diese Größen bestimmen das Marktexposure des Portfolios, und Neutralität entsteht, indem die Aktienanteile geändert werden.
+- Ist li das Marktexposure der Aktie i, ist das Marktexposure des Portfolios p gleich p′l.
+- Die Zielfunktion wird zu p′f minus k p′Σp minus λ p′l, wobei λ ein Lagrange-Multiplikator ist und nur für die Optimierung zählt.
+- Der Wunsch nach Neutralität wird vom Gesamtmarkt auf Marktsektoren ausgedehnt, zum Beispiel ohne Gesamt-Exposure zur Ölindustrie, auf demselben Weg.
+- Das ist allgemeiner als ein Ölindex und die Exposures der Ölaktien darauf: potenziell hat jede Aktie, ob aus der Ölindustrie oder nicht, ein Exposure auf den Marktfaktor Öl.
+- Für q Marktfaktoren lautet die Zielfunktion p′f minus k p′Σp minus λ p′l minus λ1 p′l1 bis minus λq p′lq. Das Maximum ist eine direkte Anwendung der Lagrange-Multiplikatoren.
+- Früh wurden Barra-Modelle auf gebaute Portfolios gelegt und gefundene Faktorexposures durch Geschäfte außerhalb des Paarportfolios ausgeglichen, etwa mit Aktien oder S&P-Futures, um das Beta-Exposure zu neutralisieren.
+- Das Risikomanagement war in diesem frühen Stadium rudimentär.
 
 ## Funktionsweise
 

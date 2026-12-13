@@ -34,6 +34,11 @@ aktualisiert: 2026-12-13
 - Ist die Volatilität nicht konstant, ist auch p nicht konstant. Dann kann Scaling-in eine bessere realisierte Sharpe Ratio liefern, auch ohne den höchsten Gewinn, und out of sample das in-sample optimale all-in schlagen.
 - Schrittweises Aussteigen muss nicht auf die volle Rückkehr warten. Selbst wenn die Reihe nicht stationär ist und den Mittelwert nie erreicht, lassen sich fortlaufend kleine Gewinne realisieren. Bei großen Größen sinkt zusätzlich der Market Impact.
 - Im Zahlenbeispiel von Schoenberg und Corwin wird trotz average-in erst bei F alles geschlossen, und die Kaufkraft deckt genau zwei Kontrakte.
+- Regel 3 ist ein Verdopplungsschema: eine Spread-Wette wird verdoppelt, wenn der Spread hinreichend groß wird.
+- Die Regel entstand aus der Fehleranalyse schon formulierter Regeln 1 oder 2, also aus beobachteten Spreadmustern, nicht aus der bloßen Festlegung von Ein- und Ausstieg.
+- Die typische Bahn der kumulierten Rendite der Ursprungswette ist eine J-Kurve: zuerst Verluste, dann Aufholung, und in der Verdopplungsphase Gewinne.
+- Die Dynamik der Wette, nicht die Identifikation von Eröffnungs- und Auflösungsbedingungen, zeigt die Gelegenheit zur Verdopplung; dieselbe Musteranalyse ist bei Modellen beliebiger Komplexität möglich, an echten oder simulierten Trades.
+- Drei archetypische Bahnen sind Gewinn von der Eröffnung bis zur Auflösung, Verlust von der Eröffnung bis zur Streichung und die J-Kurve.
 
 ## Funktionsweise
 

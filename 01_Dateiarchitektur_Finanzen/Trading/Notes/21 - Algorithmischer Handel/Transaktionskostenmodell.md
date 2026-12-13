@@ -60,6 +60,14 @@ aktualisiert: 2026-12-13
 - Viele Händler wählen den Broker oder die Proprietary-Firma nur nach der Kommission. Die Kommission ist wichtig, weil eine Strategie mit kleiner Rendite durch hohe Kommissionen unprofitabel werden kann. Sie ist aber nur ein Teil der gesamten Transaktionskosten und manchmal ein kleiner Teil.
 - Ausführungsgeschwindigkeit und Zugang zu Dark-Pool-Liquidität gehen ebenfalls in die Transaktionskosten ein.
 - Ein besserer Ausführungskurs kann höhere Kommissionen mehr als ausgleichen. Der Vergleich der tatsächlichen Ausführungskosten gelingt kaum ohne gleichzeitigen Handel bei mehreren Brokern.
+- Als die Volatilität in manchen Branchen sank, der Versorgersektor nach Gatev und anderen, wurden Regeln auf der rohen Standardabweichung unbrauchbar, weil die erwartete Rendite eines Trades unter die Transaktionskosten fiel.
+- Eine Untergrenze für die Mindestrendite der Trades behob das und lieferte in späteren Jahren ein wertvolles Werkzeug des Risikomanagements.
+- Eine gute Schätzung des wahrscheinlich erzielbaren Fill-Preises erlaubt es, potenziell unprofitable Trades aus der Portfoliooptimierung zu filtern.
+- Market Impact entsteht bei den meisten Geschäften unabhängig von der Größe, weil der Markt zwischen Prognose und Füllung nicht stillsteht, und ist eine Funktion der Umschichtung vom aktuellen Portfolio c zum Zielportfolio p.
+- Die Zielfunktion zieht diesen Kostenblock ab: p′f minus Market Impact von (p minus c) minus k p′Σp minus die Lagrange-Terme der Faktorexposures.
+- Die funktionale Form von Market Impact ist für die meisten Teilnehmer ungelöst, weil die Daten typischerweise auf die eigenen Orders und Fills beschränkt sind und die Motivation manchmal fehlt.
+- Im Beispiel steigt der Brief von IBM sehr wahrscheinlich, während eine Kaufnachfrage von 10 Millionen Dollar gefüllt wird, obwohl die Prognose 10 Prozent annualisiert über die nächste Woche lautet. Ohne Handelshistorie ist die Einwirkung nicht zu messen, mit Historie bleibt sie eine Schätzung.
+- Die eigene Order ist in der passiven Prognose nicht enthalten: ein Kauf erhöht die Nachfrage und zieht den Preis gegen den Käufer. Die Prognose wird deshalb für einen passiven Beobachter gebaut und danach um die eigene Teilnahme korrigiert.
 
 ## Funktionsweise
 
