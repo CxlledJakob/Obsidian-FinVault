@@ -147,6 +147,13 @@ aktualisiert: 2026-12-13
 - Ein säkularer Preistrend dauert über mehrere Konjunkturzyklen und ist wichtiger als der Primärtrend, weil er länger dauert. Er dauert nicht ein bis zwei Jahre.
 - Kehrt der säkulare Trend der Relative-Stärke-Linie um und der absolute Aufwärtstrend nicht, ist bei positivem Markt der Wechsel in eine nicht überdehnte Aktie mit positivem absolutem und relativem Trend besser als das bloße Halten.
 - Die Verletzung einer Abwärtstrendlinie durch den kurzfristigen KST und ein Bruch des Preises über eine einjährige Abwärtstrendlinie sollen einen fein ausbalancierten langfristigen KST umkehren.
+- Viele Kurzfristhändler geraten in Probleme, wenn sie so auf die Muster der letzten Minuten starren, dass sie das größere Bild dessen verpassen, was der Markt von Stunde zu Stunde und von Tag zu Tag tut.
+- Muster in größeren Kontexten zu lesen erhöht die Chance, sich mit den Trends der längeren Zeitrahmen auszurichten.
+- Steenbarger nennt Brians Arbeit kontextuelles Denken: beobachtete Muster in größere Kontexte stellen, um ihre Bedeutung und ihr Gewicht zu beurteilen.
+- Brian Shannon bündelt die Prinzipien seiner täglichen Videos auf www.alphatrends.blogspot.com in dem Buch Technical Analysis Using Multiple Timeframes.
+- Er sichtet Hunderte von Aktien über mehrere Zeitrahmen, um die Trades mit dem niedrigsten Risiko und dem höchsten Potenzial nach seinen Ein- und Ausstiegsparametern zu finden.
+- Nach so viel Wiederholung hat er gelernt, wie eine gute Aktie aussieht, und setzt das Kapital möglichst effizient ein.
+- Corey Rosenbloom zählt zur begriffenen Schicht des Preisverhaltens die breitere Trendstruktur, Momentum, die Preisspanne aus Ausweitung und Kontraktion sowie die Teilnahme der Zeitrahmen, neben Trend Day und Bracketing.
 
 ## Funktionsweise
 

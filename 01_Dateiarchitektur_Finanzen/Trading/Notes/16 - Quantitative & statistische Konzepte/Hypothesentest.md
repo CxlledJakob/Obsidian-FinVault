@@ -375,6 +375,38 @@ aktualisiert: 2026-12-13
 - Die im Detail bekannte Evidenz eines Fonds widerlegt die Hypothese eindeutig: für die Mehrheit der Trades über die drei Jahre ist die Korrelation zwischen Prognose- und erzielter Rendite positiv und statistisch signifikant.
 - Viele dieser Trades waren positiv, im Mittel niedriger als früher, und die Minderheit der Verlierer machte größere Verluste.
 - Das Signal blieb bei allgemein hohem Anteil an Gewinnwetten vorhanden, die Roundtrip-Rendite war niedriger, die Haltedauern variabel und das Umgebungsrauschen höher.
+- Jeder Trade ist eine Hypothese: die Überzeugung über die richtige Bepreisung des Assets ist die Hypothese, der Trade ist ihr Test.
+- Die Idee hat die Form, hier zu diesem Preis zu handeln und zu vermuten, dort zu jenem Preis zu handeln.
+- Während der Markt sich bewegt, liefert er stückweise Unterstützung oder Widerlegung, und das Vertrauen in die Hypothese steigt oder fällt.
+- Eine Hypothese ist nur sinnvoll, wenn sie objektiv geprüft und falsifiziert werden kann. Das Ergebnis, das die Trade-Hypothese falsifiziert, wird als Stop-Loss-Niveau gesetzt.
+- Wird man aus einer scheinbar guten Idee ausgestoppt, lässt sich neu fassen, was im Markt geschieht; Wissenschaftler lernen aus Hypothesen, die nicht bestätigt werden, ebenso wie aus denen, die bestätigt werden.
+- Themen sind die Theorien des Traders über den Finanzmarkt, und die Trades sind Tests dieser Theorien.
+- Erfolgreich ist, wer Themen erzeugt und handelt, die wirklich erfassen, was geschieht und warum.
+- Der Autor versteht die Untersuchung historischer Muster als hypothesenerzeugende qualitative Forschung, nicht als Hypothesentest; die Muster sind Quellen von Handelsideen, keine festen Schlüsse.
+- Die Grundhypothese lautet, dass die nächste Handelsperiode sich nicht signifikant von den jüngsten unterscheidet; sie ist gestützt und testbar, aber keine blind zu handelnde Wahrheit.
+- Inferenzstatistik betont er dabei nicht; ob Wissen und nicht Zufall gehandelt wird, zeigt sich daran, ob die eigenen Renditen den Zufall signifikant übertreffen.
+- Zeigen mehrere unabhängige Muster in dieselbe Richtung, liegt noch kein sicherer Schluss vor, aber eine feste Hypothese.
+- Wer genug Hypothesen erzeugt, sieht manche allein durch Zufall vielversprechend; eine gute Hypothese muss sachlich begründbar sein.
+- Muster mit mindestens 20 Vorkommen im Lookback verdienen die größte Aufmerksamkeit; mehr Bedingungen verkleinern die Stichprobe und erschweren die Verallgemeinerung.
+- Kleines N nutzt er gelegentlich nur, um zu sehen, ob der aktuelle Markt sich historisch ungewöhnlich verhält.
+- Die einfachsten Muster sind tendenziell die robustesten.
+- David Aronson: Von mehr als 6.000 technischen Indikatoren erwies sich keiner als signifikanter Prädiktor künftiger Marktrenditen.
+- Mit 415 Minuten je Handelstag bei Aktienindex-Futures hat man in 20 Tagen 8.300 Ein-Minuten-Beobachtungen; dieselbe Beobachtungszahl auf Tagesbasis deckt mehr als 30 Jahre und macht Hochfrequenz-Datenbanken schnell unhandlich.
+- Die Sortierung trennt die unabhängige Variable in hohe und niedrige Werte, damit sichtbar wird, wie die abhängige Variable darauf reagiert; gesucht werden Unterschiede, die ins Auge springen, und kein statistisch signifikantes mechanisches System.
+- Der Kandidat-Prädiktor heißt so, weil nicht feststeht, ob er mit der Zielgröße zusammenhängt, und weil keine Signifikanztests laufen, die ihn conclusiv als signifikanten Prädiktor ausweisen würden.
+- Inferenzstatistische Tests verlangen unabhängige Beobachtungen; überlappende Fenster dürfen deshalb nicht in die Signifikanzrechnung eingehen.
+- Zur Hypothesenbildung toleriert er ein Maß an Überlappung und untersucht auf Tagesdaten Beziehungen bis etwa 20 Tage, besonders wenn die Überlappung klein relativ zur Stichprobe ist; die nächsten 200 Tage auf 1.000 Handelstagen würde er so nicht untersuchen.
+- Am saubersten ist, die Wirkung der Vorperiode auf die nächste Periode zu untersuchen, weil die Beobachtungen dann unabhängig sind und nicht überlappen.
+- Durchschnitte können von wenigen Extremwerten verzerrt werden; eine Dummy-Codierung, 1 bei positivem Folgetag und 0 bei null oder negativ, prüft die Häufigkeit der Aufwärtstage neben der Größe der Änderung.
+- Er will in der Regel klare Unterschiede in beiden Kriterien, also eine höhere durchschnittliche Folgerendite und eine höhere Quote von Aufwärtagen.
+- Sind nur die Durchschnitte verschieden und die Zahl der Gewinnstage ähnlich, kann die Quote unverändert und nur die Größe des Tages betroffen sein.
+- Unter 20 Anlässen, die alle Kontextbedingungen erfüllen, sind die Kriterien zu lockern oder zu reduzieren, weil die Verallgemeinerung sonst schwer wird.
+- Ein Befund wie minus 0,04 gegen minus 0,18 Prozent nach einem Aufwärtstag über beziehungsweise unter dem 20-Tage-Durchschnitt rechtfertigt weitere Untersuchung, aber für sich keine Handelshypothese.
+- Die Untersuchungen bleiben qualitativ und sollen Hypothesen erzeugen, nicht beweisen.
+- Weichen die letzten etwa fünf Fälle eines Musters über viele Variablen und Zeiträume vom historischen Verhalten ab, erwägt er eine Verschiebung der Marktmuster.
+- Historische Analysen zeigen nur historische Tendenzen; folgt der Markt dem Skript nicht, weist das auf besondere situative Kräfte hin.
+- Befunde sind am robustesten, wenn der Lookback steigende, fallende, seitwärts laufende sowie hoch- und niedrigvolatile Bedingungen enthält.
+- Ergebnisse sind nur so gültig wie die eingegebenen Daten und die Transformationen, die man ihnen auferlegt.
 
 ## Funktionsweise
 
@@ -436,6 +468,12 @@ aktualisiert: 2026-12-13
 - Ist die t-Statistik signifikant, beeinflusst das Ereignis die Renditen; das Vorzeichen der Überschussrendite zeigt, ob der Effekt positiv oder negativ ist.
 - Ein Portfolio-Test bildet am Periodenanfang Portfolios nach einem beobachtbaren Merkmal, schätzt Beta oder Betas, berechnet Überschussrenditen und ihren Standardfehler und vergleicht am Ende die Extremportfolios.
 - Ein parametrischer F-Test prüft die Gleichheit der Mittelwerte über die Gruppen, mit gleicher oder unterschiedlicher Varianz; ein nichtparametrischer Rangsummentest rangiert die Renditen der ganzen Stichprobe und summiert die Ränge je Gruppe.
+- Die Begründung kann fundamental sein, etwa prognostizierte Zinsen und Gewinnwachstum, zu denen der Index bei Preis X statt bei Y stehen sollte.
+- Sie kann statistisch sein, etwa ein historisch hoher Spread zwischen den März- und den Januar-Optionskontrakten auf den Index mit erwarteter Rückkehr zum Normalmaß.
+- Sie kann technisch sein, etwa das Scheitern über der langfristigen Range und das erwartete Abtasten von Value-Niveaus am unteren Ende.
+- Ein Setup, eine bestimmte Konfiguration von Preisen oder Oszillatoren, kann die Ausführung einer Idee stützen, ist aber keine Erklärung, warum der Markt das Erwartete tun soll.
+- Je klarer die Logik des Trades, desto klarer ist, wann der Trade dafür und wann er dagegen läuft.
+- Thematisches Denken verdichtet einen Bereich von Daten zu einem kohärenten Bild. Wer nur den eigenen Markt im eigenen Zeitrahmen sieht, handelt Breakouts in trendenden und in langsamen, hackigen Märkten gleich und ist ratlos, wenn das Konto von grün auf rot dreht.
 
 ## Voraussetzungen
 
@@ -705,6 +743,7 @@ aktualisiert: 2026-12-13
 - Wöchentlich betragen die p-Werte gegen das allgemeine asymmetrische GH 0,23 für NIG, 0,22 für die schiefe t, 0,02 für hyperbolisch und 0,00 für Varianz-Gamma. Die symmetrische t hat p = 0,33, das Gauß-Modell p = 0,00 bei Log-Likelihood 7433,77 gegen 7639,32 des allgemeinen Modells.
 - Bei vier Wechselkursen, Pfund, Euro, Yen und Franken gegen den Dollar, Januar 2000 bis Ende März 2004, 1067 Tages- und 222 Wochenrenditen, wird täglich nur das Varianz-Gamma-Modell zum 5-Prozent-Niveau verworfen, p = 0,00, die schiefe t zum 10-Prozent-Niveau, p = 0,09. NIG hat p = 0,85.
 - Wöchentlich wird keiner der Spezialfälle zum 5-Prozent-Niveau verworfen. Varianz-Gamma wird zum 10-Prozent-Niveau verworfen, p = 0,07 asymmetrisch und 0,09 symmetrisch. Die Gauß-Verteilung hat p = 0,00. Die symmetrische t hat p = 0,28.
+- Ein Market-Profile-Bild der letzten Woche mit breiter Range und dem Großteil des Volumens in der Mitte, leichtem Volumen am oberen Rand, vielen Sektoren ohne Ausbruch und etwa gleich viel Volumen am Bid wie am Offer trägt die Hypothese, die Nachfrage reiche nicht, die Value Area höher zu schieben; der Trade ist der Verkauf in Erwartung der Rückkehr in die Mitte der Range.
 
 ## Unterschiedliche Quellenpositionen
 

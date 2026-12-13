@@ -39,6 +39,7 @@ aktualisiert: 2026-12-13
 - Dafür entstehen Opportunitätskosten, weil die Limit Order unausgeführt bleiben und der mögliche Gewinn des Trades entgehen kann.
 - Im Spread Trader sind die Limitpreise Grenzen auf den Spread, nicht auf die einzelnen Aktien. Lägen die Limits auf den Einzelaktien, genügten gewöhnliche Limit Orders, und der Spread Trader wäre überflüssig.
 - Der Spread Trader von Interactive Brokers gilt nur für Futures-Kalenderspreads. Aktienspreads werden paarweise über Generic Combo vorgegeben. Die fortlaufende Überwachung der Einstiegsbedingung funktioniert für Futures und Aktien.
+- Dave Mabe: Schon der Schritt, mit Limit Orders statt zum Markt zu handeln, kann die Performance über die Zeit spürbar verändern, weil Ein- und Ausstieg auf günstigen Niveaus erfolgen, statt den Markt zu jagen und zu den schlechtesten Zeitpunkten ein- und auszusteigen.
 
 ## Funktionsweise
 

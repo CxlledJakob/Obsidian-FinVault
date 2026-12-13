@@ -157,6 +157,12 @@ aktualisiert: 2026-12-13
 - Gegenüber der Normalverteilung ist die Dichte der Student-t mit 5 Freiheitsgraden in der Mitte eingeschnürt und in den Schwänzen gestreckt. Die schwereren Ränder legen mehr Masse weit vom Zentrum.
 - Diese schwereren Ränder heben auf der Einheitsskala die erwartete offenbarte Reversion auf 0,95, über die 0,8 der Standardnormalen. Bei gleicher Varianz 1, Skala 3/5, liegt sie bei 0,74 und damit darunter.
 - Die Cauchy-Verteilung, die t-Verteilung mit einem Freiheitsgrad, hat keine definierten Momente. Damit ist auch ein Erwartungswert der Reversion nicht definiert.
+- Marktrenditen sind nicht normalverteilt, und extreme Ereignisse sind häufiger, als ein Münzwurf erwarten ließe.
+- Das gilt über alle Zeitebenen.
+- Die Verteilung ist leptokurtisch: um den Median deutlich stärker gegipfelt als eine Normalverteilung.
+- Diese Gipfelung bedeutet, dass Bewegungen häufiger zum Mittel zurückkehren, als der Zufall einer Normalverteilung erwarten ließe.
+- Gerade wenn ein Markt zu trenden scheint, kehrt er um und schließt kaum verändert.
+- Dieselbe Verteilung erzeugt also zugleich mehr Extreme und häufigere Rückkehr zum Mittel als eine Normalverteilung.
 
 ## Funktionsweise
 
@@ -191,6 +197,8 @@ aktualisiert: 2026-12-13
 - Negative Schiefe, also negative Renditen von größerem Betrag als positive, kann in Verbindung mit Hebel besonders schädlich sein.
 - Die Lognormalverteilung der Preise im Black-Scholes-Modell kann die Wahrscheinlichkeit riskanter Ereignisse um den Faktor 10 unterschätzen.
 - Mandelbrot zeigte eine Verteilung mit instabiler Varianz und dickeren Rändern, in der katastrophale Einbrüche häufiger sind als unter der Normalverteilung; Risk-Parity-Anleger tauschen aktienbasiertes Risiko womöglich nur gegen solche anderen Risiken.
+- Die Chancen einer Bewegung von mehreren Standardabweichungen sind hoch genug, dass häufiges und langes Im-Markt-Sein sicher auf Phasen führt, in denen Märkte länger irrational bleiben, als man solvent bleiben kann.
+- Die dicken Ränder der Renditen drohen ebenso dicke Ränder der psychischen Reaktion und stören Wahrnehmung und Entscheidung.
 
 ## Beispiele
 

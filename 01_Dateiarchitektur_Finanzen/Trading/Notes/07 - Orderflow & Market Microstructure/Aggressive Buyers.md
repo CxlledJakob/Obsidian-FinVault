@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Aggressive Buyers
@@ -48,12 +48,17 @@ aktualisiert: 2026-11-05
 
 - Die Tick Rule setzt bt auf 1, wenn die Preisänderung positiv ist, auf −1, wenn sie negativ ist, und auf bt−1, wenn der Preis unverändert bleibt.
 - Der Startwert b0 wird willkürlich auf 1 gesetzt.
+- Steenbarger verkauft den Markt erst, wenn die Käufer an der Reihe waren: der NYSE TICK muss positiv gewesen sein, und die jüngsten X Preisbalken müssen aufwärts gezeigt haben.
+- Der Einstieg nach diesem Käuferzug, also nachdem Short-Eindeckungen und Programmtrades den Markt nach oben gestoßen haben, senkt die Hitze auf dem Trade.
+- Gelegentlich wird dadurch ein Trade verpasst; die zusätzlichen Ticks auf den Trades, die zustande kommen, wiegen das mehr als auf.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Oben an einer breiten Wochenrange, bei leichtem Volumen, ohne Ausbruch vieler Sektoren und bei etwa gleich viel Volumen am Bid wie am Offer, schließt der kurzfristige Trader, dass die Nachfrage nicht reicht, die Value Area höher zu schieben, und verkauft in Erwartung der Rückkehr in die Mitte der Range.
+- Market Delta, das Volumen der ES-Futures zum Offer minus dem Volumen zum Bid, zeigt zusammen mit dem NYSE TICK, ob die Käufer am Offer in der eigenen Richtung aggressiver sind.
 
 ## Unterschiedliche Quellenpositionen
 

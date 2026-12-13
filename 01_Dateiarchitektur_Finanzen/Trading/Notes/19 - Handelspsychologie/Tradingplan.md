@@ -122,6 +122,59 @@ aktualisiert: 2026-12-13
 - Jeder erfolgreiche Trader hat einen Tradingplan.
 - Kapitel 9 behandelt die vier Schlüsselelemente eines Tradingplans; der Index verweist sie auf die Seiten 240–241.
 - Ein wichtiger Teil eines Tradingplans ist, das mögliche Ende einer Korrektur zu erkennen, um einen Trade in Richtung des Trends zu platzieren.
+- Jeder Trader braucht einen Plan fürs Verlieren.
+- Vorbereitung der Ideen für den Tag oder die Woche erzeugt mentale Meisterschaft, besonders wenn sie Was-wäre-wenn-Szenarien enthält, die die Entscheidung unter verschiedenen Marktmöglichkeiten leiten.
+- Die mentale Probe der Handelspläne unter diesen Eventualitäten erzeugt eine Form von Erfahrung. Erfolgreiche Erfahrung ist eine starke Quelle von Meisterschaft.
+- Veränderung ist eine Funktion von Vorbereitung und Training. Die richtigen Reaktionen werden gedrillt, bis sie zweite Natur sind, wenn ein Marktdesaster droht.
+- Positionsgrößengrenzen, Tradingpläne und Stop-Loss-Niveaus sind wie Winterreifen: sie tun scheinbar wenig, solange es gut läuft, und helfen bei widrigen Bedingungen.
+- Bedeutsame Lebensziele neben dem Handel sind psychologische Diversifikation. Liegen alle psychologischen Eier im Handels-Korb, ist Energie und Begeisterung schwer zu halten, wenn Gewinne knapp sind.
+- Für den aktiven Trader ist alles vorher geplant: wo Gelegenheit gesucht wird, wo man zurücklehnt, wo Gewinn genommen und wo Verlust begrenzt wird. Guter Handel ist reine Intentionalität.
+- Körperliche Bewegung ist eine der am meisten vernachlässigten Seiten eines Tradingplans. Stunden vor dem Schirm fördern keine aerobe Fitness, und über die Zeit verliert die Energiereserve ihre Ladung.
+- Trades werden vorbereitet, man selbst oft nicht. Ohne persönliche Disziplin bei Schlaf, Essen, Geist, Körper und Pausen halten disziplinierte Handelsentscheidungen nicht.
+- Ohne Intentionalität fehlt die Fähigkeit, dem Tradingplan zu folgen. Erschöpfung lässt Regeln roboterhaft werden, ohne den breiteren Kontext.
+- Mentale Vorbereitung gehört zur Tagesvorbereitung wie das Studium der jüngsten Marktaktion, das Sichten der Charts und das Markieren von Gelegenheitszonen. Ein Teil jedes Morgens gilt dem ruhigen Geist.
+- Kürzere und längere Ziele erlauben, beim nahen Ziel zufrieden zu sein und auf die größeren hungrig zu bleiben.
+- Der Handel ist eine von mehreren erfüllenden Tätigkeiten. Alle psychologischen Eier in diesen einen Korb zu legen führt zu Burnout und aus der Zone.
+- Den Tradingplänen zu folgen bleibt der Weg, Vertrauen ins eigene Urteil und Integrität aufzubauen, auch wenn die Pläne nicht perfekt sind und zeitweise schlecht funktionieren.
+- Je klarer die Marktsicht und je genauer Handlungen unter verschiedenen Szenarien samt Trade-Begründungen kartiert sind, desto leichter wird nach dem Urteil gehandelt.
+- Die Strategie wird der jeweiligen Lage angepasst. Ein einziges Verfahren für alle Märkte entspricht nicht einem durchdachten Plan.
+- Vor Handelsbeginn wird eingeübt, wie man mit sich spricht, wenn ein Trade nach Buchgewinn auf null gedreht werden muss: nichts gewagt, nichts gewonnen, ein kleinerer Anteil darf auf null gehen, wenn ein größerer laufen darf. Adverse Excursions werden vorbereitet, damit sie an Bedrohung verlieren.
+- Ohne vordefiniertes Ziel, abgeleitet etwa aus Volatilität, Unterstützung und Widerstand und dem Zeitrahmen des Musters, ist es leicht, tickweise aus Angst und Gier zu handeln, die mit der ursprünglichen Idee nichts zu tun haben.
+- Setups, die ohne eigenen Test übernommen werden, weder per Paper Trading noch per historischer Analyse, tragen kein tiefes inneres Vertrauen. Normale Rücksetzer auf dem Weg zum Ziel werden dann zur Bedrohung der Buchgewinne statt zur Gelegenheit, günstig aufzustocken.
+- Viele Trades stützen sich auf historische Wahrscheinlichkeiten, bestimmte Niveaus zu erreichen, etwa Hoch oder Tief des Vortags und Pivots aus Hoch, Tief und Schluss des Vortags. Diese Niveaus sind die Ziele.
+- Eine Coping-Checkliste im täglichen Journal hält fest, welche Bewältigungsweisen zum guten und welche zum schlechten Handel gehören, und wird zum Skript für schwierige Lagen.
+- Die häufigsten und teuersten Abweichungen vom Tradingplan, mit den Gefühlen und Situationen, die sie begleiteten, sind der Einstieg, um die Muster zu kristallisieren, die künftiges Trading stören.
+- Das neue Ich steuert das Trading durch die Planung und lässt den Markt tun, was er tut. Das alte Ich wurde wütend und frustriert, wenn es seinen Willen nicht durchsetzen konnte, weil Kontrollverlust verhasst war.
+- Die Frage, ob ein Gedanke oder eine Handlung zu der Art gehört, wie man Geld verdient oder wie man Geld verliert, unterbricht das automatische Abspielen alter Muster.
+- Aus Angst vor Verlust wird dem Tradingplan vorgegriffen und früh ausgestiegen, statt bis zum logischen Stop oder zum Gewinnziel zu halten.
+- Ist das Muster Flucht, werden sichere Wege gesucht, gemäß den Plänen im Trade zu bleiben.
+- Die Angst wird so gelenkt, dass sie den Tradingplan nicht entgleist. Die Abwehr zu verweigern und im Trade zu bleiben ist die neue Endung.
+- Geplantes und regelgeleitetes Trading erzeugt Erfahrungen von Kontrolle. Ausgeführt wird nur bei günstigem Chance-Risiko, und die Setups bleiben auf klare, geprüfte Muster beschränkt.
+- Die gefürchteten Folgen des Regelgehorsams können sich in diesem Experiment als beherrschbar erweisen.
+- Die Regeln unterscheiden sich nach Markt und Stil; entscheidend ist zu wissen, was man tut, wenn man am erfolgreichsten ist.
+- Ist der Umgang mit dem schlimmsten Fall klar, verliert die Sorge ihren Wert als Ablenkung.
+- Sorgen über einen einzelnen Trade sind unnötig, wenn Größe und Stop schon so stehen, dass das Ergebnis verkraftbar ist.
+- Als eigener Trading-Coach ist man auch Manager und Unternehmer des Handelsgeschäfts und braucht einen tragfähigen Plan für den Erfolg; nicht zu planen kommt dem Planen des Scheiterns gleich.
+- Der Plan soll sagen, wie Märkte gelernt und Handelskompetenzen erworben werden, und wie das Geschäft so kapitalisiert wird, dass aus realistischen, soliden risikoadjustierten Renditen ein gutes Einkommen wird.
+- Der erste Planungsschritt ist zu wissen, warum gehandelt wird.
+- Für einen Anfänger heißt das Ziel, die Seile zu lernen, Marktmuster zu verinnerlichen und Ausführung sowie Risikomanagement zu üben, mit wenig oder keinem riskierten Kapital, über einen Lernplan und eine Simulationsplattform.
+- Der Plan des Nebenberufs unterscheidet sich vom Plan des Vollerwerbs: im Nebenberuf soll nach Kosten mehr als der risikolose Satz verdient werden, etwa von einem Sparbrief oder Bankzertifikat, und es wird nur ein Teil der Ersparnisse eingesetzt.
+- Im Vollerwerb sind die Fragen: was gehandelt wird und wie, gestützt auf welche simulierte und welche Live-Erfahrung; wie hoch der Overhead aus Software, Hardware, Kommissionen, Daten, elektronischen Verbindungen und Lernmaterial ist; wie viel pro Trade, Monat und Jahr zu erwarten ist, wie variabel das Einkommen wahrscheinlich ist und ob das handhabbar ist. Nötig sind harte Daten aus Erfahrung.
+- Michael Seneadza ging in einer rauen Stelle auf die Grundlagen zurück, vor allem einen detaillierten Geschäftsplan zu erstellen und ein Journal zu führen.
+- Solange er an diesem Geschäfts- und Tradingplan blieb und gute Setups weiter nahm, sollte über die Zeit Geld entstehen.
+- Chris Czirnich handelt sein eigenes System. Es gibt keinen Guru, der sagt, was zu tun ist; ob ein anderer das mitgeteilte Wissen nutzen kann, hängt von diesem allein ab.
+- Das Bedürfnis nach einem Guru gesteht ein, dass die Selbstführung fehlt.
+- Der Notfallplan sagt, wie und wann Größe und Risiko gekürzt werden, wenn schlecht gehandelt wird, und wie man mit den besten Handelsideen aus dem Drawdown wieder aufsteht.
+- Den Plan zu entwickeln und zu befolgen heißt, die Verantwortung für den Handel zu übernehmen.
+- Für jede Lage braucht es einen Plan. In einer plötzlich ungewollten Position ist Chris draußen, wenn ihm der Chart nicht gefällt, sonst führt er den Trade; Panik übernimmt nie.
+- Erfahrene Trader haben einen Plan je Trade für den Umgang mit Verlust und einen Gesamtplan für Drawdown-Phasen.
+- Jeff Miller: Ohne ein System, dem man vertraut, verkauft man Gewinner zu früh und hält Verlierer zu lang; richtige Entscheidungen sind nicht immer die gewinnenden.
+- Ray Barros prüft, ob ein Verlust aus der Unvereinbarkeit von Plan und aktuellen Marktbedingungen oder aus einem Disziplinbruch kommt; im ersten Fall kürzt er die Größe oder pausiert.
+- Rob Hanna trug zu jedem Trade einen Grund ein; stand dort nur Hunch, zeigte die Datenbank die Kosten, und er stellte den Handel aus reinem Bauchgefühl ein.
+- Fehlt ein solider Grund, ist der Trade kein Teil des Plans.
+- Mike Bellafiores Listen, wann zu halten, wieder einzusteigen und auszusteigen ist, wurden zu seinem System.
+- Chris Perruna handelt konsistenter und profitabler als mittel- und langfristiger Trendtrader denn als Daytrader, besonders auf der Long-Seite; man sucht die Märkte und Stile, die zu einem passen, statt sich jedem Stil anzupassen, und bleibt bei dem, was man am besten kann.
+- John Forman: Der Platz des Tradings im Leben bestimmt, wie es angegangen wird, und dieser Platz kann sich ändern; periodisch ist die Sicht aus 30.000 Fuß neu zu nehmen.
 
 ## Funktionsweise
 
@@ -137,6 +190,13 @@ aktualisiert: 2026-12-13
 - Die CD ist keine Wiederholung des Buchstoffs, sondern zeigt weitere Beispiele dafür, wie die Strategien in vielen Märkten und Zeitrahmen Balken für Balken angewendet werden.
 - Man weiß nie, was auf der rechten Seite des Charts geschieht; Entscheidungen gelten für die Seite ohne Balken und nur mit der Information bis zum letzten Balken.
 - Die konkreten Strategien eines späteren Kapitels halten gewöhnlich aus dem Trade, wenn Momentum und Preis divergieren, und begrenzen zumindest Verluste; Verluste zu minimieren ist wesentlich.
+- Trader, die rigoros vorbereiten, fühlen, dass sie verdienen zu gewinnen. Wer nur Zeitungen, Charts oder Webseiten überfliegt und dann Orders platziert, hat dieses Gefühl nicht.
+- Gewinne folgen über die Zeit, sofern die Regeln tragfähig sind. Das Vertrauen kommt aus der Selbstmeisterschaft, nicht daraus, die Ergebnisrechnung zu kontrollieren.
+- Vor dem Lebensunterhalt müssen vier Dinge aus einer Erfahrung bekannt sein, die verschiedene Marktzyklen und Bedingungen umfasst: die durchschnittliche Größe des Gewinntrades, das durchschnittliche Verhältnis der Zahl der Gewinn- zu den Verlusttrades, der durchschnittliche Prozentsatz der Gewinn- versus Verlusttrades und die durchschnittliche Variabilität der Renditen pro Tag, Woche und Monat.
+- Daraus folgt, ob der Verdienst aus einer höheren Trefferzahl, aus größeren Gewinnern oder aus beidem kommt, wie viel Variation von Gewinnquote und Größenverhältnis normal ist, und welche Handelsgröße samt Kapital akzeptable Renditen ohne drastische Schwankungen trägt.
+- Reicht die Erfahrung nicht über verschiedene Zyklen und Bedingungen, ist das Geschäft schlecht vorbereitet auf Verschiebungen von Volatilität und Trend.
+- Kann das Kapital für einen Lebensunterhalt aus realistisch guten Renditen nicht aufgebracht werden, gehört zum Plan, für Handelsfirmen attraktiv zu werden, die Kapital vorstrecken.
+- Der Startplan wird für den Fall gestresst, dass die Renditen in den ersten paar Jahren bescheiden sind, und erfahrenen Tradern vorgelegt, die vom Markt leben.
 
 ## Anwendung im Trading
 
@@ -155,6 +215,19 @@ aktualisiert: 2026-12-13
 - Nach den Bedingungen für einen Trade folgt die Ausführung: konkreter Einstiegspreis und erster schützender Stop, danach Ausstieg und Trade-Management, bis der Plan von Einstieg bis Ausstieg vollständig ist.
 - Dieses Kapitel ist der Einstieg mit konkretem Preis und erstem Stop. Nachziehen des Stops und Ausstieg folgen in Kapitel 7.
 - Märkte laufen aufwärts und abwärts. Beide möglichen Trends sollen genutzt werden.
+- Zum Plan gehört eine Pipeline neuer Märkte, Strategien oder Zeitrahmen: aktuelle Ansätze auf neue Märkte zu übertragen oder neue Strategien für vertraute Märkte zu kultivieren.
+- Frische Quellen von Edge erhalten das Geschäft; ein einzelner Edge genügt nicht auf Dauer.
+- Wer sich kurz vor der Eröffnung hinsetzt, den Tag durchhandelt und nach Hause geht, verhält sich wie der Angestellte des Geschäfts, nicht wie der Eigentümer.
+- Wer als sich entwickelnder Trader erwartet, erfahrene Geldverwalter Jahr für Jahr zu schlagen, ersetzt Fantasien durch Geschäftspläne.
+- Ein Star bei den Firmen, mit denen Steenbarger arbeitet, hält etwa 30 Prozent im Jahr ohne unangemessenes Risiko; 15 Prozent konsistent bei bescheidenem Risiko genügen bei den meisten Firmen.
+- Für Lebensunterhalt plus wachsendes Konto, wenn 30 Prozent nach Kosten stellar sind, ist ein Startkapital weit im sechsstelligen Bereich das Minimum.
+- Charles Kirks BOO-Buch enthält jede Strategie und jeden Screen mit der Performance über verschiedene Zeiträume und die neuen Strategieideen, die er integrieren will.
+- Der evidenzbasierte Umgang ließ ihn früh erkennen, wann bestimmte Strategien unter bestimmten Marktbedingungen aufhörten zu arbeiten, damit er den Handel anpassen und überleiten konnte.
+- Henry Carstens teilt auf www.verticalsolutions.com einen Rahmen zum Testen von Handelsideen.
+- Die Aufgabe der Lektion ist ein Ziel und ein Plan, nur ein Stück kreativer zu werden, indem genau eine zusätzliche Ideenquelle fest in die Erzeugung der Handelsideen eingebaut wird.
+- Brian Shannon verlässt sich auf das eigene Urteil aus Jahren des Lernens und filtert Meinungen, bleibt aber offen für Information aus den Märkten.
+- Die Kante im Handel ist so klein und oft so flüchtig, dass er Marktdynamik und Marktstruktur und den Ort seiner persönlichen Kante verstehen muss.
+- Lieber ein Fehler aus dem eigenen Urteil, aus dem gelernt wird, als ein glücklicher Trade auf fremde Tipps.
 
 ## Regeln und Kriterien
 
@@ -198,6 +271,35 @@ aktualisiert: 2026-12-13
 - Vor 1925 lieferte dieses Schema recht zufriedenstellende Ergebnisse. Im Zyklus 1921 bis 1933 hätte es 1921 den Kauf, vermutlich 1926 den Verkauf, den Verzicht auf den Boom 1927 bis 1929 und 1931 den Rückkauf verlangt, gefolgt von einem schweren Wertrückgang. Das verlangt zu viel Standhaftigkeit. Seit 1933 ist die Bestimmung normaler Gewinne besonders schwierig. Hohe Genauigkeit beim Erfassen der Schwünge ist nicht zu erwarten. Der Nutzen liegt darin, im Durchschnitt auf innerlich attraktiven Niveaus zu kaufen.
 - Auf Margin und per Leerverkauf ist das Verfahren undurchführbar. Der Volleigentümer muss erwarten, zu früh zu kaufen und zu verkaufen und den Markt danach weiter gegen sich laufen zu sehen. Der Marginhändler braucht unmittelbare Ergebnisse und scheitert in der Regel daran, die Wende auf den Augenblick zu treffen.
 - Der Zeitfaktor ist untergeordnet. Den Einstieg zu genau zu terminieren, ist zu vermeiden. Ein Spielraum von mehreren Monaten und manchmal länger gehört dazu. Engagements sind zu vermeiden, wenn der Gesamtmarkt statistisch viel zu hoch ist.
+- Der Stop-Loss ist der Plan für einen verlierenden Trade.
+- Nach einer Serie verlustreicher Tage die Größe kürzen und die Anstrengung auf die Trades mit der höchsten Wahrscheinlichkeit konzentrieren. Das ist der Plan für eine Drawdown-Periode.
+- Immer wissen und mental proben, was einen aus Trades und aus Märkten holt, für einen erheblichen Verlusttrade, einen Verlusttag, eine Verlustwoche und einen Verlustmonat.
+- Gemeinden zeichnen für Hurrikane und Tornados nicht nur Katastrophenpläne. Sie halten Übungen ab, die die Pläne in die Praxis setzen.
+- Von mehreren gewünschten Änderungen nur eine intensiv und täglich verfolgen, bis sie hält, dann die nächste. Jedes Ziel bekommt konkrete tägliche Tätigkeiten.
+- Der Tag beginnt mit Positionsgrößen-Leitlinien, Verlustgrenzen je Trade, Kurszielen je Trade und Tagesverlustgrenzen, mit denen man leben kann.
+- Einstiegsregeln, Positionsgrößenregeln, Ausstiegsregeln und die Grundlogik des Trades werden aufgeschrieben oder laut gesprochen und sind der Plan, unter Kontrolle zu handeln statt zu pressen.
+- Für jede Störung liegt ein geprobter Plan B bereit, mit Redundanz bei Broker, Verbindung, Rechner und Daten.
+- Immer Erfolg erwarten, und Erfolg immer so definieren, dass er herausfordernd, aber erreichbar ist.
+- Steenbargers Leistungsziel ist bescheiden und erreichbar: nach Kosten mehr als der risikolose Satz, bei Risiko von weniger als diesem Kapitalanteil. Ein Prozent im Monat bei deutlich geringerem Risiko wäre ein sehr gutes Ergebnis. Die konkreten Zahlen müssen nicht die eigenen sein; entscheidend ist, dass die Ziele realistisch und erreichbar sind.
+- Jeder Tag und jede Woche beginnt mit realistischen, erreichbaren Zielen. Wie ein Trainer in einem Slump Würfe mit hoher Trefferquote aufsetzt, setzt man sich psychologischen Erfolg auf, der einen und den Handel voranbringt.
+- Nur ein kleiner Teil des Kontos je Trade hält den Plan im Fokus, weil diese eine Position nicht tragen muss.
+- Neue Märkte, Stile oder Zeitrahmen werden parallel auf dem Papier geführt, mit denselben Zielen, Stops und Größenentscheidungen wie echte Trades, bevor sie die Nische erweitern.
+- Korrigierende emotionale Erfahrungen gehören in den täglichen Tradingplan und sollen an jedem einzelnen Tag entstehen.
+- Für einen Tag so zu handeln, wie ein geachteter Mentor es tun würde, erzeugt eine abweichende Erfahrung und unterläuft die eigenen negativen Muster.
+- In einem den ganzen Tag choppy Markt nimmt der Plan Gewinne schneller mit.
+- Einem davonlaufenden Markt wird nicht hinterhergejagt; der erste Rücksetzer geht Richtung null im NYSE-TICK, und der Einstieg liegt auf dem nächsten Bounce nur, wenn das Niveau hält.
+- Long wird nicht bei hohem NYSE-TICK eingegangen, und short wird nicht bei niedrigem NYSE-TICK eingegangen.
+- Der Einstiegspreis wird so gesetzt, dass das Chance-Risiko günstig ist, und der Markt muss zum Trader kommen.
+- Ein Stop innerhalb der geplanten Grenzen wird als gültiger Trade akzeptiert.
+- Jede Regel wird als Experiment geführt: bei striktem Befolgen werden Ergebnisse, Stimmung und Entscheidungen beobachtet.
+- Was-wäre-wenn-Szenarien des Tages werden lebendig geprobt, jedes mit einer konkreten Antwort, die gutes Handeln verkörpert.
+- Geprobt wird der Handel ebenso wie die einzelnen Trades.
+- Zu den geprobten Regeln gehören Themen über Sektoren oder Assetklassen und das Warten auf Rücksetzer im Trend.
+- Das Ziel steht zu Beginn so, dass das Gewinnpotenzial den akzeptierten Verlust übersteigt.
+- Je Idee wird ein fester, kleiner Prozentsatz des Portfolios riskiert.
+- Profitable längerfristige Trades werden auf Rücksetzern aufgestockt, und ausgestiegen wird am Stop oder am Ziel.
+- Läuft der Markt in die eigene Richtung, wird der ursprüngliche Plan bekräftigt.
+- Für den schlimmsten Fall einer großen Kapitalkürzung wird ein Plan gemacht, der sich auf die erfolgreichsten Trades konzentriert und zur früheren Portfoliogröße zurückführen soll.
 
 ## Risiken und Grenzen
 

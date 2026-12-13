@@ -192,6 +192,14 @@ aktualisiert: 2026-12-13
 - Der Demand Index bewegt sich, anders als die Volume Rate of Change und der Volumenoszillator, immer in dieselbe Richtung wie der Preis.
 - Spricht nur die Chance für eine Ausweitung des Volumens, ist die Richtung der kommenden Preisbewegung daraus nicht gegeben.
 - In Bullenmärkten steigt das Volumen tendenziell, weil Händler und Anleger Gewinne leichter realisieren als Verluste.
+- Das Volumen der laufenden ersten Halbstunde, verglichen mit dem Durchschnitt derselben Halbstunde über 20 Tage, misst die Marktaktivität und korreliert positiv mit der Preisvolatilität.
+- Es gibt ein relatives Maß dafür, ob große institutionelle Teilnehmer im Markt sind, etwa wenn in den ersten 30 Minuten eine Range bricht.
+- Nimmt das Volumen mit der Marktrichtung zu oder ab, lässt sich die institutionelle Teilnahme in Echtzeit lesen.
+- Sehr hohes oder sehr niedriges Volumen gehört zu den Extremen, an denen die größten Richtungs-Edges zu suchen sind, neben starken oder schwachen Put/Call-Verhältnissen und großen Eröffnungslücken.
+- Bei Intraday-Daten kann die Spalte nach Datum, Uhrzeit, Open, High, Low und Close das Volumen der Periode sein, von einer Minute über fünf Minuten bis zur Stunde.
+- Tage mit steigendem Volumen lassen sich mit 1 und Tage mit fallendem Volumen mit 0 codieren, um die Folgerendite danach zu trennen, ob Anstieg oder Rückgang auf steigendem oder fallendem Volumen lag.
+- Schwache gegen starke Tage lassen sich auch am Verhältnis von Up-Volumen zu Down-Volumen festmachen.
+- Excel stößt bei langfristigen Untersuchungen hochfrequenter Daten an Grenzen der Tabellengröße und der Handhabung; dafür empfiehlt er eine saubere Datenbank wie Tick Data und stärkere Werkzeuge als Excel.
 
 ## Funktionsweise
 
@@ -304,6 +312,10 @@ aktualisiert: 2026-12-13
 - Bei einer Flagge fällt das Volumen idealerweise deutlich und schrumpft fast auf null. Das gilt als feines Gleichgewicht zwischen Käufern und Verkäufern.
 - Beim Abwärtsbruch eines Keils im Bärenmarkt ist mehr Volumen nicht zwingend. Kommt es, zeigt es Verkaufsdruck und nicht nur ein Fehlen von Käufern und verstärkt den Bruch.
 - Die Volumenmuster eines Rounded Top und eines Untertassenbodens sind weitgehend gleich. Völlig verschieden ist die Preisaktion.
+- Eine kurze Checkliste prüft, ob das Volumen in Richtung des Trades expandiert, ob mehr Volumen am Markt-Bid oder am Offer umgesetzt wird, und ob eine wachsende Zahl von Aktien an ihrem Bid oder an ihrem Offer handelt.
+- Auch ein sehr kurzfristiger Trader kann diese Kriterien schnell prüfen, wie ein Jagdpilot in gefährlicher Lage Anzeigen und Radar prüft. Die Furcht ist das Signal, die eigenen Anzeigen zu prüfen.
+- Bewegungen setzen sich kurzfristig kaum fort, wenn sie den breiten Markt nicht bei steigender Abwärtsbeteiligung, Volumen und TICK, mitnehmen.
+- Das durchschnittliche Volumen zu jedem Zeitpunkt des Tages zeigt, ob der Tag langsam und niedrigvolatil oder geschäftig und höhervolatil verläuft, und ob ein Ausbruch aus einer Spanne von großen Teilnehmern getragen wird, die den Wert neu bewerten. Verlangsamt sich dieser Prozess, wird der Handel zurückgenommen.
 
 ## Risiken und Grenzen
 
@@ -333,6 +345,7 @@ aktualisiert: 2026-12-13
 - Im Labormarkt handelten die Diplom-Ökonomen zum richtigen Preis, aber die Umsätze lagen viel höher, als die Theorie erwarten ließe.
 - Bei den Undergraduates und bei den Geschäftsführern entstanden Blasen in demselben einfachen Markt. Die Executives trieben den Preis im Hoch auf 570 Prozent des Fundamentalwerts, die Undergraduates auf eine Lücke von 270 Prozent.
 - Bei Chez Pierre ergibt Volumen null, zusammen mit Umsatz 1,2 Millionen, positivem Gewinn und der eingesetzten Kassenquote, einen Spread von 12,94 Prozent.
+- Am SPY-Unterstützungstest ging der NYSE TICK scharf auf minus 500, lag aber deutlich über den vorherigen Tiefs des TICK in dieser Bewegung, und das Volumen nahm ab. Das waren Zeichen, dass der Verkauf austrocknete.
 
 ## Unterschiedliche Quellenpositionen
 

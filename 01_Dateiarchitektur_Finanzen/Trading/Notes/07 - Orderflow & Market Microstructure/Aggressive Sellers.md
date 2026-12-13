@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Aggressive Sellers
@@ -46,12 +46,16 @@ aktualisiert: 2026-11-05
 ## Regeln und Kriterien
 
 - Die Tick Rule setzt bt auf −1, wenn die Preisänderung negativ ist, und übernimmt bei unverändertem Preis das Zeichen des vorherigen Trades.
+- Steenbarger kauft den Markt erst, wenn die Verkäufer an der Reihe waren: der NYSE TICK muss negativ gewesen sein, und die letzten X Preisbalken müssen abwärts gezeigt haben.
+- Der Einstieg nach diesem Verkäuferzug, nachdem Programmtrades den Markt nach unten gestoßen haben, senkt die Hitze.
+- Gelegentlich wird ein Trade verpasst; die zusätzlichen Ticks auf den genommenen Trades wiegen das mehr als auf.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Etwa gleich viel Volumen am Markt-Bid wie am Offer, bei leichtem Gesamtvolumen am oberen Rand einer breiten Range und ohne Ausbruch vieler Sektoren, spricht gegen ausreichende Nachfrage, die Value Area höher zu schieben.
 
 ## Unterschiedliche Quellenpositionen
 

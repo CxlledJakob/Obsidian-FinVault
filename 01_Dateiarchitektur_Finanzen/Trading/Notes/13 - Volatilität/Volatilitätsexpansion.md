@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Volatilitätsexpansion
@@ -25,6 +25,9 @@ aktualisiert: 2026-12-01
 - Steigt die Volatilität und fällt die hohe Schwankung in die Phase des größten Gammas, hebt das einen langen am Geld liegenden Straddle über den Black-Scholes-Wert. Nahe dem Verfall ist das Gamma am Geld am höchsten; im steigenden Szenario bei 28 Prozent über 80 Tage wird der 100-Straddle in der Hedge-Simulation 12,82 wert gegen 10,46 nach Black-Scholes.
 - Bei aus dem Geld liegenden Optionen liegt das größte Gamma früh in der Laufzeit. Steigende Volatilität macht den 80-Put 0,05 und den 120-Call 0,14 wert, weniger als die Black-Scholes-Werte 0,21 und 0,54.
 - Liegt der Basiswert überwiegend zwischen 95 und 105, sind die Strikes 95, 100 und 105 im Szenario steigender Volatilität mehr wert als nach Black-Scholes. Strikes unter 90 oder über 110 sind dann weniger wert.
+- Steigt die Volatilität, blasen relativ enge Stops durch, auch wenn der Trade am Ende richtig gewesen wäre. Die Folge ist Frustration und ein möglicher Bruch der Disziplin.
+- Der Wechsel von niedriger zu hoher Volatilität wird für risikoaverse Trader bedrohlich, weil sich Risiko und Belohnung jedes Trades bedeutsam ändern.
+- Bei Expansion über die letzten 20 Tage werden die Stops weiter, die Gewinnziele höher und die Größe angepasst, und die Trades dürfen mehr atmen. Oft werden mehrere Kursziele gesetzt, mit Teilgewinn am ersten und dem Rest am weiteren zweiten Ziel.
 
 ## Funktionsweise
 
@@ -52,6 +55,8 @@ aktualisiert: 2026-12-01
 ## Beispiele
 
 - An einem viel beachteten gleitenden Durchschnitt steigt die Volatilität.
+- Die mediane 30-Minuten-Hoch-Tief-Spanne im S&P-E-Mini lag im Januar 2008 bei hohem VIX bei 0,60 Prozent und im Mai bei niedrigerem VIX bei 0,28 Prozent. Die Gegenrichtung dieser Halbierung ist die Expansion, auf die enge Stops nicht vorbereitet sind.
+- Eine 12-Punkte-Bewegung des S&P-E-Mini am Morgen lag am äußersten oberen Ende der jüngsten Erwartungen.
 
 ## Unterschiedliche Quellenpositionen
 

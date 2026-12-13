@@ -112,6 +112,35 @@ aktualisiert: 2026-12-13
 - Die Rendite auf abgeschlossene Roundtrip-Wetten war niedriger als zuvor.
 - Wäre das Signal Rauschen, wäre der erwartete Ertrag der Wetten im Mittel null.
 - Für die Mehrheit der Trades über drei Jahre ist die Korrelation von prognostizierter und erzielter Rendite positiv und statistisch signifikant.
+- Die Zahl der Gewinn- versus Verlusttrades ist eine Grundkennzahl dafür, wie gut Märkte gelesen werden; der Maßstab ist der Vergleich mit den eigenen historischen Normen, nicht das Treffen einer bestimmten Zahl.
+- Vor dem Handel zum Lebensunterhalt muss der durchschnittliche Prozentsatz der Gewinn- versus Verlusttrades bekannt sein, und ebenso, wie viel Variation dieser Quote für einen selbst normal ist.
+- Ob der Verdienst daraus kommt, öfter richtig als falsch zu liegen, aus größeren Gewinntrades als Verlusttrades, oder aus einer Kombination, ist eine eigene Frage neben der Quote.
+- Wer einen Dollar riskiert, um zwei oder mehr zu machen, kann in weniger als der Hälfte der Fälle richtig liegen und trotzdem in der Plusspalte enden.
+- An einzelnen Tagen hat der Trader mit negativer Kante Gewinntage und der mit positiver Kante Verluste; über die Serie von 100 Tagen zeigt sich die Quote.
+- Nichts unter den Indikatoren gibt 100 Prozent Gewinntrades; die Suche danach ist vergeblich, und die Anstrengung für den Erfolg gehört woandershin.
+- Michael Seneadza wusste, dass er über die Zeit Geld machen kann, auch wenn er mehr Verlusttrades als Gewinntrades hat, solange er am Geschäfts- und Tradingplan bleibt und gute Setups weiter nimmt.
+- Den Ausgang eines einzelnen Trades muss er dafür nicht kennen.
+- Ein System mit einer 50:50-Chance, etwa per Münzwurf, ist ohne eine Kante über die Quote nur erfolgreich handelbar, wenn ein Profi die Disziplin für die nötigen Money-Management-Regeln aufbringt.
+- Die Charts der besten Trader sind nach Chris nackte Preisbalken oder sie fehlen ganz.
+- Diese Trader sind keine Magier, und auch sie haben keinen Indikator, der immer gewinnt. Divergenz von Preis, ein nahes Hoch oder Tief und eine Gelegenheit lesen sie aus dem langen Folgen des Preises.
+- Dave Mabe: Eine hohe Trefferquote korreliert schlecht mit Geldverdienen, und die Trefferquote ist überschätzt.
+- Eine seiner profitabelsten Strategien hatte eine Gewinnquote unter 30 Prozent.
+- Die meisten guten Trader, mit denen der Autor gearbeitet hat, liegen nicht weit von einer Trefferquote von 50 Prozent.
+- Ihr Erfolg kommt daher, im Recht den vollen Vorteil zu nehmen und im Unrecht die Verluste zu begrenzen.
+- Anfänger konzentrieren sich darauf, recht zu haben und Unrecht zu vermeiden; erfahrene Trader rechnen damit, in einem erheblichen Teil der Trades falsch zu liegen, und akzeptieren das.
+- Mike Bellafiore muss seine Win Rate kennen, neben den besten Plays, den profitabel gehandelten Aktien und den Liquiditätsstatistiken.
+- Ray Barros verfolgt die Gewinn- und Verlustrate zusammen mit den durchschnittlichen Gewinn- und Verlustgrößen.
+- Rob Hanna will vor dem Einstieg eine Vorstellung von seiner Erfolgsquote haben und backtestet dafür.
+- Eine historische Trefferquote ist erst eine Edge, wenn sie gegen die Anytime-Odds derselben Frist gehalten wird: 25 von 30 Fällen, also 83 Prozent höhere S&P-Schlüsse nach zehn Handelstagen, standen 57 Prozent Anytime-Odds gegenüber.
+- Die Anytime-Odds sind der Anteil aller Tage im Sample, an denen der Schluss zehn Handelstage später höher lag, nicht die Quote des ausgewählten Musters.
+- David Adler zählt die Zahl der Gewinner und Verlierer, nach Tageszeit und je Markt, sowie die Zahl aufeinanderfolgender Gewinn- und Verlusttrades je Markt.
+- Die Stundenanalyse nennt außerdem die Zahl der Gewinner und Verlierer nach der Tageszeit des Trades.
+- Die Dummy-Variable ist 1, wenn die Preisänderung des Folgetages positiv ist, und 0 bei null oder negativ; die Summe der Einsen in jeder Hälfte zählt die Aufwärtstage.
+- Bei einer Halbierung der Stichprobe sollten die Summen ungefähr gleich sein, wenn der laufende Tag die Folgerichtung nicht stark beeinflusst; deutlich weniger Aufwärtstage nach starken Tagen als nach schwachen Tagen stützen eine Hypothese.
+- Er will klare Unterschiede sowohl in der durchschnittlichen Größe als auch in der Quote der Aufwärtstage, bevor er die Beobachtung zur Markthypothese macht.
+- Sind nur die Durchschnitte verschieden und die Zahl der Gewinnstage ähnlich, kann die Trefferquote unverändert und nur die Tagesgröße betroffen sein.
+- Dieselbe 0-und-1-Codierung lässt sich auf die unabhängige Variable legen, um zu prüfen, ob auf einen Aufwärtstag eher ein Aufwärts- oder ein Abwärtstag folgt.
+- Wochentage lassen sich kategorisch codieren und die Folgerendite danach sortieren, ob bestimmte Wochentage günstigere oder ungünstigere Folgetage haben.
 
 ## Funktionsweise
 
@@ -122,6 +151,8 @@ aktualisiert: 2026-12-13
 ## Anwendung im Trading
 
 - Bei einem Gewinnziel von 0,1 und einer Ziel-Sharpe-Ratio von 1,5 steigt die nötige Trefferwahrscheinlichkeit, wenn die Verlustauszahlung negativer wird oder die jährliche Wettzahl sinkt.
+- Carstens' zweites Tool nimmt das Verhältnis von Gewinn- zu Verlusttrades; sinkt es, etwa weil Märkte fehlegelesen werden, ändern sich die simulierten Renditepfade.
+- Die Quote soll je Segment getrennt werden: die durchschnittliche Zahl der Gewinner versus Verlierer kann insgesamt in Ordnung sein und in einem bestimmten Markt hinterherhinken.
 
 ## Regeln und Kriterien
 
@@ -161,6 +192,12 @@ aktualisiert: 2026-12-13
 - Experimente mit echten Daten und einem Popcorn-Prozess zeigen einen Anteil der Gewinn-Tage bis auf 52 Prozent, obwohl 75 Prozent der Wetten gewinnen und die Sharpe Ratio über 2 liegt.
 - Eine Strategie mit 80 Prozent Verlustfällen, Einzelverlusten nie über 0,1 Prozent und Gewinnen immer von 1 Prozent ist stabil und profitabel.
 - Liegt der Preis über dem 95. Perzentil, stehen die Chancen 19 zu 1, dass der nächste Preis kleiner ist.
+- Ein Trendfolger, der auf nur 40 Prozent der Trades Geld macht und diese Gewinner für relativ große Gewinne gegenüber den Verlierern reitet, soll diagnostizieren, wenn die Quote plötzlich auf 25 Prozent fällt: ob der Markt hackig und richtungslos geworden ist oder ob Einstieg oder Management verändert wurden.
+- Je untypischer ein Fall auf 25 Prozent für den eigenen historischen Handel ist, desto eher wird in den Diagnosemodus gegangen.
+- Gab es frühere Phasen mit 25 Prozent Gewinnern allein wegen langsamer, richtungsloser Märkte, kann ohne große Änderung ausgeritten und auf Märkte oder Tageszeiten mit größerer Gelegenheit fokussiert werden.
+- Trader A gewinnt auf 48 Prozent der Trades, Trader B auf 52 Prozent, bei einem Größenverhältnis der Gewinner zu den Verlierern von 0,90 beziehungsweise 1,10 und 100 Dollar durchschnittlicher Größe der Gewinntage auf 20.000 Dollar.
+- Über 100 Tage und zehn Läufe verliert A im Schnitt rund 3 Prozent und ist nie profitabel, B gewinnt rund 3 Prozent und verliert nie.
+- Der Schritt von 52 auf 48 Prozent Gewinner ist nicht groß und kann, zusammen mit der Größe der Gewinne, aus Marktbewegung, Ausführung oder Konzentration eine Gewinnkante in einen konsistenten Verlierer drehen.
 
 ## Unterschiedliche Quellenpositionen
 

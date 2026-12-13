@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Szenarioanalyse
@@ -111,6 +111,10 @@ aktualisiert: 2026-12-11
 - Kohärente Risikomaße auf endlichen Zustandsräumen sind genau die Maße aus verallgemeinerten Szenarien: zu einer Menge P von Wahrscheinlichkeitsmaßen ist das Maß von L das Supremum der Erwartungswerte von L unter den Maßen in P. Der Definitionsbereich sind die Verluste, deren Betrag unter jedem Maß in P endlichen Erwartungswert hat.
 - Ist der Zustandsraum endlich, gibt es zu jedem kohärenten Risikomaß auf allen reellwertigen Verlusten eine solche Menge P. Die Kennzeichnung auf unendlichen Räumen ist technischer; Delbaen (2000, 2002) behandelt sie. Artzner und Koautoren (1999) kennzeichnen die kohärenten Maße über verallgemeinerte Szenarien.
 - Szenariobasierte Risikomaße werden in der Praxis an der Chicago Mercantile Exchange verwendet. Die Axiomatik der Risikomaße berührt die älteren Axiomensysteme für Prämienprinzipien in der Versicherungsmathematik, etwa Goovaerts und Koautoren (2003).
+- Eine Übung erweitert die Routine um das lebhafte Visualisieren der Worst-Case-Szenarien der gesetzten Trades.
+- Ist das Stop-Niveau gesetzt, wird durchgespielt, wie man sich in diesem Worst Case fühlen und reagieren würde.
+- Am wichtigsten ist, den nächsten Handlungsschritt festzulegen, einschließlich eines möglichen nächsten Trades. Resilientes Verhalten wird mental geprobt, bis die Rolle mehr zum Eigenen wird.
+- Je klarer die Marktsicht ist und je genauer die Handlungen unter verschiedenen Szenarien samt den Begründungen der Trades kartiert sind, desto leichter fällt das Handeln nach dem eigenen Urteil und das Sehen des eigenen Fortschritts.
 
 ## Funktionsweise
 
@@ -146,6 +150,9 @@ aktualisiert: 2026-12-11
 - Formal ist bei einer Menge von Risikofaktoränderungen und Gewichten zwischen 0 und 1 einschließlich das Risiko das Maximum der Produkte aus Gewicht und Verlustoperator, angewandt auf das jeweilige Szenario.
 - Ist der Verlust bei unveränderten Risikofaktoren null, lässt sich jedes solche Produkt als Erwartungswert unter einem Maß lesen, das dem Szenario die Masse des Gewichts und dem Ursprung die Masse eins minus Gewicht zuordnet.
 - Ersetzt man diese Menge von Maßen durch eine beliebige Teilmenge aller Wahrscheinlichkeitsmaße auf dem Raum der Risikofaktoränderungen, heißt das Maximum der zugehörigen Erwartungswerte ein verallgemeinertes Szenario; verallgemeinerte Szenarien sind wichtig in der Theorie kohärenter Risikomaße.
+- Henry Carstens' erstes Prognosetool auf www.verticalsolutions.com/tools.html zeigt mit den eigenen Handelsdaten, wie der Renditepfad sich ändert, wenn die Volatilität sich ändert, sei es durch den Markt oder durch mehr Risiko in jedem Trade, und wie viel Drawdown zu einem Volatilitätsniveau gehört.
+- Das zweite Tool nimmt die durchschnittliche Größe des Gewinntrades, das Verhältnis der Zahl der Gewinn- zu den Verlusttrades und das Verhältnis der Größe der durchschnittlichen Gewinner zu den Verlierern; viele Läufe zeigen eine Vielfalt plausibler Renditesätze, die erwartbaren Läufe nach oben und unten und die erwartbaren Renditen über 100 Trades.
+- Die Parameter zu verändern simuliert schrumpfende durchschnittliche Gewinntrades, etwa in langsamen Märkten, eine sinkende Quote von Gewinn- zu Verlusttrades, etwa wegen fehgelesener Märkte, und ein schlechteres Größenverhältnis, wenn Verlierer zu lange gehalten oder Gewinner zu kurz abgeschnitten werden.
 
 ## Voraussetzungen
 
@@ -158,6 +165,8 @@ aktualisiert: 2026-12-11
 - Die Spanne zwischen bestem und schlechtestem Wert, skaliert mit der Größe, misst das Risiko. Riskantere Anlagen haben die größere Spanne. Anleger, die Ausstrahlung auf das Portfolio fürchten, lesen die Folgen am schlechtesten Fall ab.
 - Die wertvollste Information ist die Spanne der Werte über die Szenarien. Riskantere Assets schwanken darüber stärker, sicherere bleiben stabiler. Zusätzlich zeigt die Analyse, welche Inputs den Wert am stärksten bewegen. Liegt der Wert in manchen Szenarien deutlich niedriger, lässt sich nach Absicherungen dagegen suchen.
 - Schon das Durchdenken der Szenarien prüft, wie der Wettbewerb unter verschiedenen makroökonomischen Umfeldern reagiert und was das Abwärtsrisiko am Wert mindert und das Aufwärtspotenzial vergrößert.
+- Diese Was-wäre-wenn-Szenarien geben ein Gefühl dafür, was vom eigenen Handel zu erwarten ist; mit geschäftlicher Widrigkeit umzugehen ist leichter, wenn sie im Voraus geplant wurde.
+- Der Startplan des Handelsgeschäfts wird gestresst, indem durchgerechnet wird, wie man durchkommt, wenn die Renditen in den ersten paar Jahren bescheiden sind.
 
 ## Regeln und Kriterien
 

@@ -31,6 +31,16 @@ aktualisiert: 2026-12-13
 - Auch die besten Systeme versagen über lange Phasen.
 - Wer nicht genug Kapital hat, um die schlimmste Verlustserie der Testperiode zu überleben, kann mit einem bewährten System das ganze Kapital verlieren.
 - Die Größe des Drawdowns bleibt wichtig, auch wenn das System wirklich profitabel ist.
+- Ein Trader fing die Richtung meist richtig, und die durchschnittliche Gewinngröße überstieg den durchschnittlichen Verlierer, aber er hatte viel mehr verlierende Trades als Gewinner. Das stetige Trommeln der Verlusttrades höhlte das Selbstvertrauen aus.
+- Nach einer Serie verlustreicher Tage die Größe kürzen und die Anstrengung auf die Trades mit der höchsten Wahrscheinlichkeit konzentrieren. Das ist der Plan für eine Drawdown-Periode.
+- Der Plan fürs Verlieren umfasst, wie ein erheblicher Verlusttag, eine Verlustwoche und ein Verlustmonat gehandhabt werden, damit man auf die Stärken zurückgreifen, aus den Verlusten zurückkommen und die Widerstandskraft aufbauen kann.
+- Jeder Drawdown, aus dem man sich zurückkämpft, ist eine Erfahrung von Meisterschaft. Wer aus Verlusten zurückkommt, verstärkt die emotionale Widerstandskraft.
+- Verlusttrades und Verlustperioden sind die Feuerprobe, die Widerstandskraft und Vertrauen aufbaut. Rekruten, die die Ranger School unter den härtesten Bedingungen abschließen, haben die Überzeugung, jede Kampfbedingung handhaben zu können.
+- Über die Karriere kommen Serien von Verlusttagen; die Drawdowns sind größer, wenn diese Läufe je 2 Prozent betragen, als wenn sie je 0,5 Prozent betragen.
+- Die historisch typischen Verlustperioden des eigenen Handels kalibrieren, welche tägliche Variabilität toleriert werden soll.
+- Carstens' zweites Prognosetool gibt ein Gefühl für die erwartbaren Läufe nach oben und nach unten im eigenen Handel.
+- Normale Drawdowns von problematischen Einbrüchen zu trennen verlangt Wissen über die durchschnittliche Performance und über die erwartbare Abweichung von diesem Durchschnitt.
+- In Steenbargers frühem Handel beeinträchtigten wenige große Verlierer die Gesamtperformance; ein Meilenstein war, Verlusttrades konsistent kleiner zu halten als Gewinner.
 
 ## Funktionsweise
 
@@ -46,6 +56,8 @@ aktualisiert: 2026-12-13
 
 ## Risiken und Grenzen
 
+- Ein Trader mit erschütternden Verlusten über zwei Jahre konnte danach den Optimismus nicht halten, der nötig ist, um normale Verluste durchzustehen. Selbsttraumatisierung erzeugt Hilflosigkeit und verbindet Trading mit Verlust statt mit Selbstwirksamkeit.
+- Die Serie entstand, weil er mit voller Größe einstieg, nachdem der Markt die erwartete Richtung schon aufgenommen hatte. Kurze scharfe Gegentrendbewegungen stoppten ihn zu den schlechtesten Zeiten aus und ließen der Idee keine Ausdauer.
 
 ## Beispiele
 

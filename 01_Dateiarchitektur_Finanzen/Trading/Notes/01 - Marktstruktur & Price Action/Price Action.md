@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Price Action
@@ -44,11 +44,21 @@ aktualisiert: 2026-10-30
 - Ein Handel über das Swing-Hoch kann jedes logische Bärenmuster aufheben und ist dann ein Pattern-Reversal-Signal für einen Long.
 - Überlappende Abschnitte kennzeichnen ein korrektives Muster.
 - Daten außerhalb der Pit-Stunden werden nicht berücksichtigt, weil das Volumen so niedrig ist.
+- Die Charts der besten Trader zeigen nach Chris Czirnich nur Preisbalken, oder diese Trader handeln ganz ohne Charts, wie viele Devisenhändler.
+- Sie folgen dem Preis so lange, dass sie Indikatoren oder Charts nicht mehr brauchen, und können trotzdem Divergenz, ein nahes Hoch oder Tief und eine Kauf- oder Verkaufsgelegenheit benennen.
+- Sie haben die üblichen und die weniger üblichen Indikatoren, Oszillatoren und die Volumenanalyse benutzt und sie nach einer Weile entfernt, bis der nackte Chart blieb, nun mit dem Wissen, dass unter diesen Indikatoren kein heiliger Gral ist.
+- Nichts liefert 100 Prozent Gewinntrades.
+- Corey Rosenblooms größte Verschiebung der Performance kam, als er Märkte und Preisverhalten begrifflich las, statt von Indikatoren oder Nachrichtenberichten getrieben zu sein.
+- Vorher hielt er mehrere Indikatoren für das Geheimnis; zu viel widersprüchliche Information war frustrierend und unprofitabel. Auch mit weniger Indikatoren waren die Ergebnisse oft nicht besser als Zufallseinstiege.
+- Märkte handeln klar nicht isoliert. Er begann, sie als ein großes Schachspiel zu sehen.
 
 ## Funktionsweise
 
 - Die Preisaktion innerhalb einer Kerze lässt sich als Sinuswelle denken, in der Käufer und Verkäufer kämpfen; entscheidend ist die fertige Kerze, nicht der eine mögliche Weg dorthin.
 - Pit-Trader lasen Angst, Gier und Orderfluss im Parkett; die meisten schafften den Wechsel zum Bildschirm nicht, weil dieser Fluss dort fehlte.
+- Die begriffliche Schicht kam langsam und zum Teil aus Market-Profile-Information: Trend Day, Bracketing-Märkte, Auktionsdynamik, Teilnahme der Zeitrahmen.
+- Weitere Begriffe stammen von den frühen Begründern der technischen Analyse: Momentum, Preisspanne aus Ausweitung und Kontraktion, breitere Trendstruktur, Dynamik des Preisverhaltens und Preismuster mit ihren Gründen, Akkumulation oder Distribution, Umkehr oder Fortsetzung.
+- Zur weiteren Konzeptualisierung forschte er zur Intermarket-Analyse, dem Vergleich der Märkte miteinander, und zur Sektorrotation, der Performance der Aktiensektoren und den Erwartungen dazu.
 
 ## Voraussetzungen
 

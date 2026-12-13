@@ -465,6 +465,12 @@ aktualisiert: 2026-12-13
 - Katastrophenbewegungen einzelner Aktien verbinden sich zu Katastrophenbewegungen in Spreads; Dynamik und Skalierung unterscheiden sich, die Grundbeschreibung ist dieselbe.
 - Kurzfristige katastrophische Rücknahmen sind gewöhnlich partiell, und der nächste Zyklus beginnt sehr wahrscheinlich von einem höheren Preis als der vorherige Move.
 - Handelsmodelle auf Popcorn- und Katastrophendynamik haben unbestreitbare Track Records; das belegt die Wirksamkeit der Modelle und stützt die Musterbeschreibung, beweist aber keine Theorie der Ursache.
+- Eine einfache Regel, nur zu kaufen, wenn der Markt über eine Spanne X gefallen ist, funktioniert im breiten Aktienmarkt im Durchschnitt überraschend gut.
+- Wer nach Zeiträumen kaufte, die auf einen Monat, eine Woche und einen Tag gestiegen waren, hätte deutlich schlechter abgeschnitten als die Marktdurchschnitte. Wer nach Zeiträumen verkaufte, die über alle drei gefallen waren, hätte erheblich Geld verloren. Die offensichtliche Trendstrategie scheitert, weil sie offensichtlich ist: ist der Trend leicht erkennbar, sind Momentum- und Trendfolger an Bord und drängen beim Umschwung hinaus.
+- Die leptokurtische Verteilung der Marktrenditen, stärker um den Median gegipfelt als eine Normalverteilung, bedeutet häufigere Rückkehr zum Mittel, als der Zufall erwarten ließe.
+- Gerade wenn ein Markt in eine Richtung zu trenden scheint, kehrt er um und schließt kaum verändert.
+- Diese häufige Rückkehr erzeugt viele falsche Trends.
+- Große Bewegungen sind zugleich häufiger als bei einer Normalverteilung und nähren die Suche nach Trends, während die Rückkehr zum Mittel diese Trends oft scheitern lässt.
 
 ## Funktionsweise
 
@@ -693,6 +699,7 @@ aktualisiert: 2026-12-13
 - Es gibt negative Abwärtsbewegungen von über dem Median, was logisch unmöglich ist. Sie entstehen, weil die Signale aus der medianbereinigten Reihe und die Bewegungen aus der Rohreihe stammen. Wenige kleine negative Beiträge sind erwartet. In der Normalstichprobe steigen die positiven Rohbewegungen dennoch mehr als ausgleichend.
 - Die lehrbuchmäßige Reversion des Paares FRE und SAI endet mit der Übernahmeankündigung vom 20. August 1998. Bis zum 6. August hatte sich der Spread auf mehr als das Doppelte des jüngeren historischen Maximums geweitet.
 - Das neue Paradigma ist noch unausgeformt und mischt bei steigender Interstock-Volatilität eine fortgesetzte Variante des alten Reversionsparadigmas mit dem neuen Trend- und Umkehrparadigma.
+- Eine Kontertrend-Strategie läuft Gefahr, von einer Bewegung mehrerer Standardabweichungen ausgeblasen zu werden.
 
 ## Beispiele
 

@@ -498,6 +498,47 @@ aktualisiert: 2026-12-13
 - Zufallsereignisse können ein schlecht konzipiertes System gefährden, und auch die besten Systeme versagen über lange Phasen.
 - Mechanische Systeme ersetzen Urteil und Denken nicht.
 - Zu wenige Regeln machen Stichprobe und Echtzeitanwendung nicht unprofitabel. Die Größe des Drawdowns bleibt wichtig, auch wenn das System profitabel ist. Ein großer Gewinn am Beginn der Echtzeit sichert das System nicht.
+- Rob Hanna hat seine Handelsideen in einer dritten Forschungsphase formal mit Excel und TradeStation gebacktestet; daraus entstanden umsetzbare Trades, bei denen Erfolgsquote und Profitabilitätserwartung schon vor dem Einstieg bekannt sind.
+- Der Test von Preis, Marktbreite, Volumen, Sentiment und weiteren Indikatoren soll trennen, welche Indikatoren und Setups eine quantifizierbare Edge liefern und was nur konventionelle Marktweisheit oder Hype ist.
+- Jeff Miller: Richtig testen heißt nicht, eine Methode über einen kurzen Zeitraum zu backfitten, sondern sie in einer Epoche zu entwickeln und an Out-of-Sample-Daten über verschiedene Märkte zu prüfen; erst dann ist Vertrauen begründet.
+- Auch nach diesem Test bleiben regelmäßige Performance-Reviews nötig, weil sich in der Welt etwas geändert haben kann; zu unterscheiden ist eine vorhersehbare Schwächephase von wirklich anderen Umständen.
+- Selbst die besten Ideen haben eine begrenzte Haltbarkeit; Analyse und Review sollen eine Edge erzeugen und zugleich überwachen, ob diese Edge sich über die Zeit verändert.
+- Ray Barros gibt den Test einer neuen Handelsidee nach außen, um festzustellen, ob sie wirklich eine Edge besitzt.
+- Viel konventionelle Handelsweisheit hält der objektiven Prüfung nicht stand.
+- Seit 1980 betrug der durchschnittliche Gewinn der nächsten 200 Tage im S&P 500 8,68 Prozent, wenn über dem 200-Tage-Durchschnitt gehandelt wurde, und 7,32 Prozent, wenn darunter gehandelt wurde.
+- David Aronson testete für Evidence-Based Technical Analysis mehr als 6.000 technische Indikatoren, und keiner erwies sich als signifikanter Prädiktor künftiger Marktrenditen.
+- Die Blog-Recherche des Autors fand nach Gewinn-Tagen, -Wochen und -Monaten konsistent schlechtere Folgerenditen als nach Verlustperioden.
+- Wer historische Muster mechanisch handelt, ist nach seiner Beobachtung überdurchschnittlich oft hochgegangen, weil die Muster an die untersuchte Periode gebunden sind.
+- Muster aus den letzten Jahren eines Bullenmarkts können im Bärenmarkt vollständig verschwinden; ein Lookback über viele Bullen- und Bärenmärkte reicht so weit zurück, dass sich radikal unterscheidet, wer und was die Märkte bewegt.
+- Algorithmische Strategien haben Marktmuster besonders auf kurzen Fristen umgebaut; ein Lookback, der die Vor-Computer-Ära einschließt, verfehlt diesen Einfluss.
+- Wie lang der Lookback sein muss, lang genug für verschiedene Märkte und nicht so lang, dass die Daten irrelevant werden, ist ebenso Kunst wie Wissenschaft.
+- Der Autor behandelt historische Muster als qualitative, hypothesenerzeugende Forschung, nicht als feste Schlüsse; die Grundhypothese ist, dass die nächste Periode sich nicht signifikant von den jüngsten unterscheidet.
+- Inferenzstatistik betont er dabei nicht; der Test ist das Handelsergebnis, also ob die Renditen den Zufall signifikant übertreffen.
+- Muster mit mindestens 20 Vorkommen im Lookback verdienen die größte Aufmerksamkeit; jede zusätzliche Bedingung verkleinert die Stichprobe, und die einfachsten Muster sind tendenziell die robustesten.
+- Gelegentlich sieht er sich Muster mit kleinem N an, nur um zu prüfen, ob der aktuelle Markt sich historisch ungewöhnlich verhält.
+- Gute Hypothesen brauchen einen sachlichen Grund; genug durchsuchte Kombinationen erzeugen allein durch Zufall verlockende Muster.
+- Mit 415 Minuten je Handelstag bei Aktienindex-Futures entstehen in 20 Tagen 8.300 Beobachtungen von Ein-Minuten-Mustern; dieselbe Zahl an Tagesbeobachtungen deckt mehr als 30 Jahre.
+- Die einfachen Untersuchungen laufen in einer flachen Excel-Datei; wer viele Variablen über viele Zeiträume testet, braucht eine relationale Datenbank oder eine Plattform wie TradeStation.
+- Das Kapitel gilt diskretionären Tradern, die bei der Musterauswahl systematischer werden wollen, nicht formalen Systementwicklern.
+- Rennie Yang: In den letzten 30 Beispielen lag der S&P zehn Handelstage später in 25 Fällen höher, also 83 Prozent, wenn er drei Tage nach einem NYSE-Breitentag über 3:1 höher schloss; die Anytime-Odds für einen höheren Schluss nach zehn Handelstagen betrugen 57 Prozent.
+- Eine Musterquote über X Tage ist erst eine Edge, wenn sie gegen die allgemeine Tendenz des Marktes über dieselben X Tage gehalten wird.
+- Anfänger sollen mit Tagesdaten beginnen; vielversprechende historische Muster liegen oft über mehrere Tage bis mehrere Wochen.
+- Die Sortierung legt die unabhängige Variable absteigend, vom größten Tagesgewinn bis zum größten Tagesverlust, und der Vergleich der mittleren Folgerendite der starken Hälfte mit der der schwachen Hälfte zeigt, ob ein Unterschied ins Auge springt.
+- Dieselben Folgerenditen lassen sich ungefähr nach Quartilen mitteln, also den stärksten 250 Tagen, den nächsten 250, den folgenden 250 und dem Rest.
+- Was die Daten zeigen: die Renditen des nächsten Tages im S&P 500 sind nach schwachen Tagen am positivsten und nach starken Tagen am gebremstesten.
+- Ein Unterschied der mittleren Folgerendite von 0,01 Prozent gegen 0,03 Prozent ist für ihn kein Anlass; negativ nach starken Tagen und positiv nach schwachen Tagen ist interessanter.
+- Er nutzt diese Sortierung nicht, um ein statistisch signifikantes mechanisches Handelssystem aufzustellen.
+- Kein sichtbarer Unterschied ist ebenfalls ein Befund: auf dieser Frist und in dieser Periode gibt es dann keine Evidenz für Trend- oder Gegentrend-Effekte.
+- Von 1.000 geladenen Tagen sind 998 verwendbar, weil der erste Tag keine Vortagsänderung und der letzte keine Folgerendite hat; für glatte 1.000 Punkte sind 1.002 Werte zu laden.
+- Überlappende Fenster, etwa eine Fünf-Tage-Änderung auf Tagesdaten, sind für Signifikanztests ungeeignet, weil die Beobachtungen nicht unabhängig sind; zur Hypothesenbildung toleriert er Überlappung bis etwa 20 Tage, besonders wenn sie klein relativ zur Stichprobe ist, nicht aber die nächsten 200 Tage auf 1.000 Handelstagen.
+- Befunde sind am robustesten, wenn der Lookback steigende, fallende, seitwärts laufende sowie hoch- und niedrigvolatile Bedingungen enthält.
+- Nach einem Aufwärtstag im Cash-S&P 500 betrug die durchschnittliche Änderung des nächsten Tages minus 0,04 Prozent, wenn der Markt über seinem 20-Tage-Durchschnitt lag, und minus 0,18 Prozent, wenn er darunter lag.
+- Die größten Richtungs-Edges findet er oft an den Extremen: sehr hohes oder sehr niedriges Volumen, starke oder schwache Put/Call-Verhältnisse, große Eröffnungslücken, ungewöhnlich starke oder schwache Sektoren, deutliche Lage zu einem gleitenden Durchschnitt.
+- Die letzten etwa fünf Fälle eines Musters werden isoliert; verhalten sie sich deutlich anders als historisch, und das über viele Variablen und Zeiträume, erwägt er eine Verschiebung der Marktmuster.
+- Die Fälle, die nicht ins Muster passen, zeigen, welche Drawdowns ein mechanischer Handel des Musters erwarten ließe; oft sind gerade die Ausnahmen die großen Bewegungen.
+- Mit Übung lassen sich etliche Muster in der ein bis zwei Stunden nach dem Close oder vor der Eröffnung untersuchen.
+- Analysen informieren nur über historische Tendenzen; folgt der Markt dem Skript nicht, sind besondere situative Kräfte am Werk, und daraus können gute Trades entstehen.
+- Die Beziehungen, die man geprüft hat, und das, was sie ergaben, werden festgehalten, damit spätere Suchen sich nicht wiederholen.
 
 ## Funktionsweise
 

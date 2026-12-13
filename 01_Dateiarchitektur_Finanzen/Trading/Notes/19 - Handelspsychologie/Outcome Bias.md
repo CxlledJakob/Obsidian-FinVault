@@ -39,6 +39,38 @@ aktualisiert: 2026-12-13
 - Value Pretenders erzielten in den steigenden Märkten der zweiten Hälfte der 1980er trotz Unvorsicht gute und sogar spektakuläre Ergebnisse. Als die Unternehmensbewertungen 1990 auf historische Niveaus zurückkehrten, erlitten die meisten erhebliche Verluste.
 - Die konservativsten echten Value-Investoren wurden Ende der 1980er für übertriebene Vorsicht kritisiert. Diese Vorsicht erwies sich 1990 als begründet.
 - Hat der Kurs der Wandelanleihe die Anlagespanne verlassen, muss der Anleger verkaufen. Sein Urteil gilt nicht als widerlegt, wenn die Anleihe danach noch viel höher steigt. Sobald die Emission in der spekulativen Spanne ist, geht ihr Marktverhalten ihn nicht mehr an als die Kursschwankungen einer spekulativen Aktie, von der er nichts weiß.
+- Den Tag als Gelegenheit zum Lernen und zur Selbstentwicklung nutzen, unabhängig von der Profitabilität des Tages.
+- Das Ziel im Journal ist ein Handelsprozess, den man kontrolliert und verbessern will, nicht ein Gewinnziel, das man letztlich nicht kontrolliert.
+- Die Tagesnote bewertet allein, wie gut die selbst gesetzten Ziele erreicht wurden.
+- Begrenzt man die Verluste, verfolgt die Stärken und geht konkrete Schritte zur Meisterschaft, kann jeder einzelne Handelstag eine positive Erfahrung sein, auch wenn man kein Geld verdient.
+- Verlusttage lassen sich nicht beseitigen. Es sollte aber keine Tage geben, die das Gefühl hinterlassen, ein Verlierer zu sein.
+- Man kontrolliert, wie man handelt. Der Markt kontrolliert, wie und wann man bezahlt wird.
+- Die Kontoergebnisrechnung lässt sich nicht kontrollieren, wohl aber, ob man die Handelsregeln einhält.
+- Der Fokus wird, gut zu handeln, nicht Geld zu machen. Jede befolgte Regel und jeder gut gehandelte Markt ist eine Erfolgserfahrung im Prozesssinn.
+- Über die Zeit folgen Gewinne, sofern die Regeln tragfähig sind. Das Vertrauen kommt aus der Selbstmeisterschaft.
+- Der Schlüssel, in einer solchen Lage das Selbstvertrauen zurückzugewinnen, ist, den Fokus vom Geldverdienen oder Geldverlieren auf den eigentlichen Prozess des Tradings zu drehen.
+- Man kontrolliert nicht, ob man einen bestimmten Trade gewinnt oder verliert, aber wie viel man verliert und wie man es verliert.
+- Ein guter Tag ist einer, an dem solide Handelspraktiken befolgt werden, von gekonnter Ausführung bis zu umsichtigem Risikomanagement. Manche gute Tage bringen Gewinn, andere nicht.
+- Man kann schlecht handeln und in einen Gewinn stolpern. Ein Trade mit zwei Dritteln Erfolgswahrscheinlichkeit verliert so oft Geld, wie ein Baseball-All-Star einen Hit schlägt.
+- Einen guten Tag mit einem Gewinntag gleichzusetzen lässt die emotionale Erfahrung mit dem Gewinn und Verlust steigen und fallen und setzt bei der normalen Unsicherheit der Märkte Enttäuschung an.
+- Jeden Tag Gewinn zu erwarten, ist eine Formel für emotionalen Rückschlag.
+- Der Fokus auf risikoadjustierte Renditen statt nur auf absolute Profitabilität verbindet Prozess- und Ergebnisziele.
+- Gewinnstage als guten Handel und Verlusttage als schlechten Handel zu lesen macht es schwer, gutes Handeln zu sehen, wenn kein Geld verdient wird.
+- Gut handeln kann heißen, Setups mit nachgewiesenem Edge zu nehmen, Positionen passend zu bemessen und das Risiko zu führen, auch wenn die Trades dagegenlaufen.
+- Selbst ein Edge von 60 zu 40 je Trade erzeugt über die Zeit Serien aufeinanderfolgender Verlusttrades oder Verlusttage.
+- Werden gut und schlecht über den Prozess definiert und nicht nur über das Ergebnis, bleiben Stärken in Performance-Flauten sichtbar und Fehler auch dann erkennbar, wenn Geld verdient wird.
+- Guter Handel wird nicht nur an profitablen Trades festgemacht; auch normale Verluste zählen, wenn der Prozess stimmte.
+- Ein Trade mit sehr günstigem Chance-Risiko, der am vorgegebenen Stop ausgestoppt und später mit Gewinn neu eingegangen wird, gilt als sehr positive Episode.
+- Das Journal isoliert dabei die Gedankenprozesse, die die Verluste klein und den Handel flexibel hielten.
+- Ein Stop-out wurde als Bezahlung für nützliche Marktinformation gelesen und nicht als Versagen.
+- Diese Lesart führte im Beispiel zum nächsten Trade.
+- Eine perfektionistische Bewertung hält selbst Geldtrades für nicht gut genug, weil Hochs und Tiefs verfehlt wurden.
+- Diese Bewertung entmutigt und führt zu schlechten Trades, die die exakten Extreme fangen sollen.
+- Nach einem Gewinn kann sich der Tag verdorben anfühlen, wenn der Ausstieg als zu früh gilt, obwohl Geld verdient wurde.
+- Chris Czirnich rechnet sich zwei oder drei glückliche Trades im Monat zu.
+- Man soll wissen, dass man mit Glück davongekommen ist, und nicht im Ruhm eines wunderbaren Trades baden, wenn die Regeln verletzt, auf einen schlechten Einstieg aufgestockt und ein Spike gegen den herrschenden Trend bis zur Spitze geritten wurde.
+- Es gibt Raum für Glück im Handel: rückblickend waren Trades nur Glück, um auf Break-even herauszukommen oder einen großen Zufallsgewinn zu machen.
+- Besser ein Fehler aus dem eigenen Urteil, aus dem man lernt, als ein glücklicher Trade, der auf den Tipps anderer beruht.
 
 ## Funktionsweise
 
@@ -51,9 +83,17 @@ aktualisiert: 2026-12-13
 
 ## Regeln und Kriterien
 
+- Die Noten messen die Verbesserung gegenüber dem eigenen Vortag, nicht einen abstrakten oder perfektionistischen Erfolgsmaßstab. Wer seine Trades heute besser führt als gestern, verdient eine gute Note.
+- Relative, nicht absolute Ziele führen zum gewünschten Endpunkt und halten den Weg erträglich und stärkend.
+- Beispiele für Prozessziele sind, die Handelsgröße schrittweise zu erhöhen, eine Strategie umzusetzen, mit der Trades in Stufen verlassen werden, oder Trades auf Setups zu begrenzen, die zum größeren Markttrend passen.
+- Ein starker Tagebucheintrag lautet: Was würde den Handelstag heute zu einem Erfolg machen, auch wenn kein Geld verdient wird? Die Frage führt zu Prozesszielen, den Dingen, die man am besten kontrolliert.
+- Das psychologische Journal verfolgt Situationen, in denen die Haltung aus der richtigen Ausführung oder dem Management der Idee führte, also die Handelsregeln nicht befolgt wurden, und nicht Situationen, in denen die Regeln befolgt wurden und die Idee trotzdem falsch war.
+- Am Tagesende erhält jede Regel eine Note von A bis F für Vorbereitung, Einstiege, Risikomanagement und Ausstieg. Alles unter B wird zum ausdrücklichen Ziel für den Handel des nächsten Tages.
+- Eine fünfte Journalspalte benotet die Handelsqualität neben der Tagesprofitabilität, damit der Fortschritt im Prozess sichtbar wird und nicht nur das Ergebnis.
 
 ## Risiken und Grenzen
 
+- Der Satz, man repariere nicht, was nicht kaputt ist, ist die Haltung derer, die am Trading erst arbeiten, wenn sie pleite sind.
 
 ## Beispiele
 

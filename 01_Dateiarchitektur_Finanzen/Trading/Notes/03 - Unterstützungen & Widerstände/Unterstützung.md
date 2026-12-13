@@ -182,6 +182,9 @@ aktualisiert: 2026-12-13
 - Wyckoffs Ursache und Wirkung verbindet die Dauer dieser Unterstützung mit der Wucht der späteren Bewegung.
 - Liegt eine Korrektur an einem Preisziel mit Momentumumkehr, aber noch vor dem 38-Prozent-Zeitretracement, ist am ehesten nur vorübergehende Unterstützung zu erwarten, kein Abschluss der Korrektur.
 - Erreicht die Korrektur Preis- oder Momentum-Unterstützung und liegt sie in der typischen Zeitretracement-Zone, ist das Setup für ein korrektives Hoch oder Tief vollständig.
+- Jahre Intraday-Erfahrung: Bewegungen setzen sich kurzfristig kaum fort, wenn sie den breiten Markt nicht bei steigender Abwärtsbeteiligung, also Volumen und TICK, mitnehmen.
+- Konkrete Gefahrenquellen an diesem Unterstützungstest waren das etablierte Unterstützungsniveau, das Austrocknen von Volumen und TICK und die Nichtbestätigungen von Russell 2000 und NASDAQ 100.
+- Kurzfristige Bewegungen setzen sich kaum fort, wenn sie den breiten Markt nicht bei steigender Abwärtsbeteiligung, Volumen und TICK, mitnehmen.
 
 ## Risiken und Grenzen
 
@@ -203,6 +206,7 @@ aktualisiert: 2026-12-13
 - Die ES-Zone 1404,50–1405,50 vereinte je ein Ziel aus den drei Sätzen für ein mögliches Tief der Welle 5.
 - Beim XAU auf Tagesschlussdaten war die eingekreiste Zone die wahrscheinliche Stelle eines Tiefs der Welle C, falls eine ABC-Korrektur vorlag.
 - Das XAU-Tief entstand dort, wo das 50-Prozent-Preisretracement und die 62-Prozent-Alternate-Price-Projection zusammenfielen, bei oversoldem Tagesmomentum.
+- An einem früheren Unterstützungsniveau des SPY ging der NYSE TICK scharf auf minus 500, und der SPY machte ein marginales neues Tief der Bewegung. NASDAQ und Russell machten keine frischen Tiefs, und der TICK von minus 500 lag deutlich über den vorherigen Tiefs des TICK in dieser Bewegung. Das Volumen nahm ab. Die Deckung erfolgte, weil die Chancen, dass die Unterstützung hält, zu groß waren, um den Gewinn des Trades zu riskieren. In der folgenden halben Stunde lief der Markt deutlich höher.
 
 ## Unterschiedliche Quellenpositionen
 

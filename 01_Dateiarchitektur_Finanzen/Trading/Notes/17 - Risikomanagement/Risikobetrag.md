@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Risikobetrag
@@ -36,6 +36,8 @@ aktualisiert: 2026-10-30
 - Die Konfluenz aus Retracement und APP ist ein Setup mit geringem Risiko, wenn die Chancen deutlich steigen, dass die enge Zone die Korrektur abschließt.
 - Wer bei jedem Retracement-Niveau eine Umkehr handelt, kann pleitegehen.
 - Oft entsteht diese enge Zone nicht; dann wird nicht gehandelt, nur weil ein einzelnes Niveau erreicht ist.
+- Jeder Trade beginnt als Verlierer durch den Bid-Offer-Spread beim Handel zum Markt und durch die Transaktionsgebühr. Ein Tick Ausführungsschaden je Trade plus eine erhebliche Retail-Kommission reicht, damit Daytrader, die sonst breakeven handeln, leicht Tausende Dollar verlieren.
+- Der erfahrene Trader weiß, dass Verluste immer begrenzt werden können. Der panische fühlt sich dazu unfähig.
 
 ## Funktionsweise
 
@@ -53,6 +55,9 @@ aktualisiert: 2026-10-30
 
 ## Regeln und Kriterien
 
+- Der Geldbetrag, den man an einem Tag zu verlieren bereit ist, soll ein Bruchteil des Geldes sein, das man an den besten Tagen verdient.
+- Kein einzelner Tagesverlust darf so groß sein, dass man auf die Woche nicht mehr profitabel sein kann.
+- Geplante Verlustniveaus, gründlich durchgesehen, werden vertraut und halten den Stress bei Widrigkeit auf normalem Niveau.
 
 ## Risiken und Grenzen
 

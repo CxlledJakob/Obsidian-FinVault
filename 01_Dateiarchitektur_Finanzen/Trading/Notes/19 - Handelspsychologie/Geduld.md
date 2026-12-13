@@ -177,9 +177,36 @@ aktualisiert: 2026-12-13
 - Der Volleigentümer kann es sich leisten, zu früh zu kaufen und zu früh zu verkaufen. Er muss sogar erwarten, beides zu tun und zu sehen, dass der Markt nach dem Kauf weiter fällt und nach dem Verkauf weiter steigt.
 - Ein wesentliches Merkmal der Wertpapieranalyse, wie Graham und Dodd sie verstehen, ist, dass der Zeitfaktor eine untergeordnete Erwägung ist. Vor dem Versuch, den richtigen Kaufzeitpunkt zu genau zu treffen, ist zu warnen. Das Wort ungefähr soll einen Spielraum von mehreren Monaten und manchmal noch länger lassen, wenn der rechte Zeitpunkt des Einstiegs beurteilt wird.
 - Der Marginhändler ist auf unmittelbare Ergebnisse angewiesen, schwimmt mit der Flut und hofft, den Wendepunkt genau zu treffen und den Schlag im Augenblick davor umzukehren. Darin hat er selten Erfolg. Seine typische Erfahrung ist vorübergehender Erfolg, der in völligem Desaster endet.
+- Steenbarger war jahrelang ungeduldig mit sich, mit anderen, mit dem Trading und mit dem Tempo der Veränderung bei Menschen, die er in der Therapie traf.
+- Die neue Rolle als Elternteil erlaubte keine Ungeduld, wenn er ein guter Elternteil sein wollte. Beide Kinder hatten Persönlichkeiten, die sich stark von seiner unterschieden, sodass er Wege finden musste, auf ihren Bedingungen zu kommunizieren.
+- Das abweichende Erfahrungsset der geduldigen Elternrolle machte ihn danach in vielen Situationen geduldiger, am Steuer eines Autos und in der Beratung eines Klienten, der feststeckte.
+- Durch jahrelanges günstiges Spiegeln in der Elternrolle erlebt er sich als relativ ruhige, geduldige Person. Das ist ein integraler Teil der Identität geworden.
+- Selektiver Handel lässt den Markt zu sich kommen und wartet auf die Gelegenheit. Pressing will, dass etwas geschieht, und will es jetzt.
+- Im Tanz mit den Märkten soll der Markt führen. Wer führt, indem er vorwegnimmt, was geschehen könnte, statt zu erkennen, was geschieht, ist beim nächsten Kursverlauf am ehesten aus dem Tritt.
+- Einen nachhaltigen Lebensunterhalt aus dem Handel innerhalb der ersten Jahre der Marktberührung zu erwarten, ist völlig unrealistisch. Kein sich entwickelnder Profi lebt in den frühen Jahren des Expertiseaufbaus von seinen Aufführungen. Golfer und Tennisspieler verbringen Jahre im College und als Amateure, Schauspieler Jahre in Unterricht und Regionaltheatern, Chirurgen vier Jahre Medizinstudium, vier Jahre Assistenzzeit und weitere Jahre in der Subspezialisierung.
+- Es gibt keinen Weg zur Expertise, der nicht zuerst Zeit verlangt, um bloße Kompetenz zu entwickeln. Erwartet man, deutlich schneller vom Handel zu leben als Menschen in anderen Feldern von ihrem Beruf, setzt man sich Frustration und Scheitern aus.
+- Ist etwas die eigene Berufung, zeigt sich in den ersten ein oder zwei Jahren eine deutliche Lernkurve. Fehlt sie, ist es wahrscheinlich nicht die Berufung.
+- Der Schlüssel zur Langlebigkeit ist, die Fehler früh in der Entwicklung zu machen, bevor zu viel auf dem Spiel steht. Fehler am Simulator können zu solider Echtzeitleistung führen. Fehler zu machen, wenn das Risiko am niedrigsten ist, ist ein großer Teil des Erfolgs.
+- Die Nische definiert die Sweet Spots. Man bleibt in ihr, schlägt die Pitches in den Sweet Spots und lässt die aus, die nur marginale Ergebnisse bringen. Dazu gehört zu wissen, wann man keine Trades platziert und an Märkten nicht teilnimmt.
+- Ted Williams teilte die Schlagfläche in viele Zonen und berechnete den Schlagdurchschnitt je Zone. Tief und außen lag am niedrigsten, hoch und direkt über der Platte waren die Sweet Spots. Seine Größe kam nach eigener Darstellung daher, die Platte gut zu sehen und auf seine Pitches zu warten.
+- Ein Thema der erfahrenen Trader in Kapitel 9 ist, dass sie wissen, welche Pitches sie treffen, und den Wert des Wartens gelernt haben.
+- Ebenso wichtig wie das Draußenbleiben ist, den Vorteil zu erkennen, wenn er da ist, und die Gelegenheit auszuschöpfen. Ein häufiges Muster aktiver Trader ist, außerhalb des Rahmens zu viel zu handeln, Geld zu verlieren und dann die Kühnheit zu vermissen, den Vorteil zu pressen, wenn echte Sweet Spots vorliegen. Weniger sichtbar als das Aufblasen sind die Fehlschläge aus der Unfähigkeit, echte Gelegenheit zu nutzen.
+- Gewöhnlich braucht es mehr Vertrauen, in einem Gewinntrade sitzen zu bleiben, als ihn einzugehen, weil mit dem Verlauf mehr Buchgewinn auf dem Spiel steht.
+- Einen Trade bis zu seinem Ziel durchzusehen verlangt ungewöhnliche Sicherheit und die Fähigkeit, Unsicherheit zu tolerieren, auch wenn das Chance-Risiko-Bild günstig bleibt.
+- Ohne vordefiniertes Ziel ist es leicht, sich in den Tick-für-Tick-Bewegungen zu verfangen und aus Angst und Gier zu handeln, die mit der ursprünglichen Trade-Idee nichts zu tun haben.
+- Nach Verlusten wartet der resiliente Weg auf eine klare Gelegenheit, statt sofort weiterzuhandeln. Der Perfektionist dagegen lässt eine große Idee aus, weil der Markt nie den gewünschten Einstieg erreicht.
+- Beim erfolgreichen Handel wird geduldiger eingestiegen, es werden weniger Trades genommen, jeder mit kleinerer Größe. Weniger erfolgreich wird häufiger und mit maximaler Größe gehandelt.
+- Beim guten Handel wird auf eine klar definierte Gelegenheit gewartet. Beim schlechten wird gehandelt, während man verwirrt oder frustriert ist.
+- Positionen zu früh am Morgen oder später am Nachmittag liefen schlechter als solche, die gelegt wurden, nachdem der Markt sich in den ersten Handelsminuten sortiert hatte.
+- Mit der Möglichkeit einverstanden zu sein, einen Trade zu verpassen, hielt den Trader flexibel.
+- Gute Ausführung ist psychologisch Geduld: um einen guten Preis zu bekommen, werden Trade-Ideen ausgelassen, die am Ende profitabel gewesen wären.
+- Wie ein Pokerspieler viele Blätter passt, wird gesetzt, wenn die Chancen klar günstig sind.
+- Ein gut geführtes Handelsgeschäft nimmt nicht jede denkbare Gelegenheit, sondern wartet auf die Gelegenheiten mit der höchsten Wahrscheinlichkeit.
+- Je klarer Chance und Risiko sind, desto leichter bleibt man bei Trades mit günstigen erwarteten Renditen.
 
 ## Funktionsweise
 
+- Muster werden erst nach längerer Zeit auf Charts erkannt und erst danach im Echtzeitverlauf gesehen. Erst nach einer längeren Phase der Echtzeitbeobachtung reicht das Vertrauen, auf diesen Mustern tatsächlich zu handeln.
 
 ## Voraussetzungen
 
@@ -200,6 +227,8 @@ aktualisiert: 2026-12-13
 - Das Ziel sind Bedingungen mit hoher Wahrscheinlichkeit und akzeptablem Kapitaleinsatz, nicht einen bestimmten Markt die ganze Zeit zu handeln.
 - Oft fallen APP und Retracement nicht zu einer engen Zielzone zusammen; nur wenn sie es tun, steigen die Chancen deutlich.
 - Wer sich auf nur eine oder zwei Arten von Setups sehr hoher Wahrscheinlichkeit spezialisiert, hat weniger Setups, aber wie Spezialisten in anderen Geschäften eine gute Chance auf größeren Erfolg.
+- Wer geduldiger und fokussierter werden will, nimmt ein Meditationstraining auf oder arbeitet mit jungen Kindern, die ihm etwas bedeuten.
+- Veränderung beginnt mit neuer Erfahrung und wird durch Wiederholung gehalten. Eine Rolle, die das gewünschte Verhalten routinemäßig verlangt, macht diese Person zur eigenen.
 
 ## Regeln und Kriterien
 
@@ -245,6 +274,15 @@ aktualisiert: 2026-12-13
 - Die klassische Formel, den Aktienmarkt zu schlagen, verlangt Charakterstärke, entgegengesetzt zur Menge zu denken und zu handeln, und Geduld, auf Gelegenheiten zu warten, die Jahre auseinanderliegen können.
 - Der Kauf repräsentativer Stammaktien, wenn das Marktniveau nach objektiven langfristigen Maßstäben klar niedrig ist, verlangt Geduld und Mut und ist nicht frei von der Möglichkeit einer groben Fehlrechnung. Über eine lange Frist sollte diese Politik gute Ergebnisse zeigen.
 - Wirklich ausreichende Sicherheit zusammen mit einem aussichtsreichen Wandelrecht oder einem ähnlichen Recht ist selten, aber keineswegs unbekannt. Sorgfältige Auswahl in diesem Feld sollte gute Ergebnisse bringen, sofern der Anleger die Geduld und die Ausdauer hat, die Gelegenheiten zu finden.
+- Einem davonlaufenden Markt wird nicht sofort hinterhergestiegen.
+- Gewartet wird auf den ersten Rücksetzer Richtung null im NYSE-TICK, und der Einstieg erfolgt auf dem nächsten Bounce nur, wenn das Niveau hält.
+- Ein guter Preis ist wichtiger als die Beteiligung an jeder Bewegung.
+- Gehandelt wird nur, wenn die Marktaktion zu den eigenen Parametern passt.
+- Ein Trader wartete mit dem Ausstieg, bis hochvolumiges Weglaufen der überdehnten Gegenseite sichtbar war.
+- Steenbargers Ausführungsregel: verkaufen erst, wenn die Käufer an der Reihe waren, und kaufen erst, wenn die Verkäufer an der Reihe waren.
+- Kauf nur, wenn der NYSE TICK negativ war und die letzten X Preisbalken abwärts zeigen; Verkauf nur, wenn der TICK positiv war und die jüngsten X Balken aufwärts zeigen.
+- Gelegentlich wird dadurch ein Trade verpasst; die zusätzlichen Ticks auf den Trades, die genommen werden, wiegen das mehr als auf.
+- Beim Aufstocken wird auf normale Rücksetzer gegen die Position gewartet, um auf günstigen Niveaus zuzukaufen, statt einem Markt hinterherzulaufen, der gerade in die eigene Richtung läuft.
 
 ## Risiken und Grenzen
 
@@ -258,6 +296,7 @@ aktualisiert: 2026-12-13
 - Die Soundbite-Kultur verstärkt den Eindruck, Investieren sei leicht statt streng und mühsam.
 - Tägliche Kommentatoren frohlocken bei Rallyes und Rekorden und beklagen Rücksetzer, sodass aufwärts als die einzige vernünftige Richtung und Verkaufen oder Abseitsstehen als fast unpatriotisch erscheint.
 - Im langen Marktzyklus 1921 bis 1933 hätte ein Anleger Ende 1925 verkaufen, 1926 bis 1930 draußen bleiben und 1931 wieder kaufen können. Der erste Schritt erschien später als Fehlurteil, der letzte hatte höchst beunruhigende Folgen. Der richtige Zeitpunkt bleibt auch in kleineren Zyklen zweifelhaft.
+- Ein Daytrader, der überzeugt war, mit mehrtägigem Halten deutlich Geld zu machen, wurde in Echtzeit von Gegentrendbewegungen herausgeschüttelt, weil er auf den Tag geeicht war. Schlimmer mischte er die Zeitebenen und versuchte, verlierende Daytrades in längere Holds umzuwandeln, und handelte außerhalb der Nische mit Anfängergebnissen.
 
 ## Beispiele
 
@@ -266,6 +305,11 @@ aktualisiert: 2026-12-13
 - Käufer der Trust-Anteile zum Startpreis von etwa 3 Dollar im September 1985 erhielten bis 1991 Ausschüttungen von zusammen etwa 9 Dollar je Anteil, also das Dreifache, einen Großteil davon in den frühen Jahren.
 - Die Participation Certificates der Missouri-Kansas-Texas Railroad von 1958 handelten jahrelang im illiquiden Pink-Sheet-Markt zu sehr niedrigen Preisen, teils aus Vernachlässigung; nach der Fusion in die Missouri Pacific 1985 zielte ein Übernahmeangebot auf ein Mehrfaches des zuvor in jenem Jahr geltenden Marktpreises.
 - Graham brauchte zwanzig Jahre, einen vollen Zyklus vom Bullenmarkt der 1920er durch die frühen 1930er, um seine Anlagephilosophie zu einer Disziplin von der Strenge euklidischer Sätze zu schärfen.
+- Trevor Harnett war oft zu früh in vielen Trades, weil ihm die Geduld fehlte, den Trade sich entwickeln zu lassen. Die Disziplin, sich aus dem Trade herauszuarbeiten und es erneut zu versuchen, hielt ihn im Spiel.
+- Die Fähigkeit, sich aus schwierigen Lagen herauszuarbeiten, gibt das Vertrauen, das meiste zu verkraften, was der Markt entgegenwerfen kann.
+- Henry Carstens schreibt die Sensibilität für Muster und ihre Nuancen den Schachlektionen bei Großmeister Nigel Davies zu: die Macht der Nuance, kaskadierende Einsichten aus Erfahrung und dem ununterbrochenen Verfolgen eines einzigen Ziels.
+- Er sucht fortlaufend die nächste Einsicht, die noch eine Weile ein kleines Stück Kante bedeutet.
+- Chris Czirnich: das Unterbewusstsein so zu lehren, dass es seine Arbeit tut, braucht viel Bildschirmzeit und die Exposition gegenüber möglichst vielen Situationen, bis das Vertrauen da ist, für sich das Richtige zu tun.
 
 ## Unterschiedliche Quellenpositionen
 

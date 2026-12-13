@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Risk-on
@@ -42,6 +42,7 @@ aktualisiert: 2026-11-29
 - Er bewegt sich oft im Gleichlauf mit den Aktienkursen und kann als Barometer der gesamten Aktienperformance dienen. Deshalb ist die implizite Volatilität des australischen Dollars zu beobachten.
 - Die implizite Drei-Monats-Volatilität von AUD/USD gibt fast dieselbe Anzeige wie der VIX, weil beide hoch korreliert und invers zum S&P 500 sind, Abbildung 8.18. In Stress springt ihre Änderungsrate plötzlich und aggressiv. Der VIX ist der wirksamere Einzelfaktor, beide zusammen auf absoluter Basis glätten Fehler.
 - Bei niedrigem VIX haben Anleger mehr Risikoappetit und sehen Ausfallrisiken niedriger. Das gehört zur hohen Korrelation des CDX High Yield Five-Year mit dem VIX.
+- Nehmen Bond-Trader Risiko an, lässt sich daraus Kauf von Aktien antizipieren.
 
 ## Funktionsweise
 
@@ -53,6 +54,7 @@ aktualisiert: 2026-11-29
 
 - Steigt GBP/USD, ist das typischerweise ein Risk-on-Tag, und der S&P 500 sollte ebenfalls steigen.
 - Die großen Paare EUR/USD, GBP/USD und USD/JPY sowie die Stärke des US-Dollars allein sind der Ausgangspunkt für Währungen, weil sie nach Volumen am meisten gehandelt werden. Mit ihnen lassen sich Risk-on und der Rentenmarkt einschätzen.
+- Sector-ETFs im Tagesverlauf zeigen, ob Aktien sich in eine gemeinsame Richtung bewegen, also trendieren, oder innerhalb einer Spanne verschiedene Wege nehmen.
 
 ## Regeln und Kriterien
 

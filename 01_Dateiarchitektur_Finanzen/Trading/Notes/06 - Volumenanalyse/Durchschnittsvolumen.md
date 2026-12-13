@@ -44,6 +44,11 @@ aktualisiert: 2026-12-13
 - Das durchschnittliche Tagesvolumen ist ein übliches Liquiditätsmaß. Die Lookback-Periode für den Durchschnitt wählt der Händler.
 - Als Faustregel soll jede Order 1 Prozent des durchschnittlichen Tagesvolumens nicht überschreiten, damit der Market Impact begrenzt bleibt.
 - Bei Large Caps aus dem S&P 500 erreicht ein unabhängiger Händler diese Schwelle von 1 Prozent selten.
+- Das Durchschnittsvolumen einer Halbstunde ist der Mittelwert des Handelsvolumens dieser Tageszeit über die vorangegangenen 20 Tage.
+- Der Vergleich des aktuellen Halbstundenvolumens mit diesem Durchschnitt gibt ein grobes Maß der Marktaktivität, die positiv mit der Preisvolatilität korreliert.
+- Gegen den Durchschnitt derselben Tageszeit lässt sich in Echtzeit beurteilen, ob die institutionelle Teilnahme mit der Marktrichtung zu- oder abnimmt.
+- Dieselbe Filterung liefert den Durchschnitt jeder anderen Halbstunde, nicht nur der ersten.
+- Für 20 Werte ist der Durchschnitt das Mittel dieser 20 Volumenzahlen der gefilterten Tageszeit.
 
 ## Funktionsweise
 
@@ -53,6 +58,10 @@ aktualisiert: 2026-12-13
 
 ## Anwendung im Trading
 
+- Kennt man das durchschnittliche Handelsvolumen der Aktie oder des Futures zu jedem Zeitpunkt des Handelstags, lässt sich schnell sehen, ob der Tag als langsamer, niedrigvolatiler oder als geschäftiger, höhervolatiler Tag verläuft.
+- Der Vergleich des aktuellen Volumens mit diesen Durchschnittsniveaus zeigt, wann Märkte wirklich aus einer Spanne ausbrechen und große Teilnehmer bei der Neubewertung des Werts einsteigen.
+- Verlangsamt sich der Markt in diesem Verlauf, kann man vorbereitet sein und den Handel entsprechend zurücknehmen.
+- Die Excel-Fertigkeiten aus Kapitel 10 helfen, durchschnittliches Volumen und durchschnittliche Volatilität über vergangene Marktperioden zu verfolgen.
 
 ## Regeln und Kriterien
 
@@ -83,6 +92,7 @@ aktualisiert: 2026-12-13
 - Beim Hanging Man sprang das Volumen deutlich über den Durchschnitt.
 - Der Dow kletterte nach der Akkumulation auf durchschnittlichem Volumen ohne besondere Extreme.
 - IRN aus dem S&P 600 SmallCap hatte zum Zeitpunkt des Textes ein Dreimonats-Durchschnittsvolumen von etwa 51.000 Stück und schloss bei 4,45 Dollar. 1 Prozent davon sind 510 Aktien im Wert von nur 2.269 Dollar.
+- Am Unterstützungstest des SPY nahm das Volumen ab, während der Kurs nur noch tickweise hin und her lief. Das nachlassende Volumen gehörte mit dem TICK, der nicht zu neuen Tiefs der Bewegung kam, zu den Zeichen, dass der Verkauf austrocknete.
 
 ## Unterschiedliche Quellenpositionen
 

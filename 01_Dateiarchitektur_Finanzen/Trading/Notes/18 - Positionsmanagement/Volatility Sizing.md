@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Volatility Sizing
@@ -22,6 +22,12 @@ aktualisiert: 2026-11-29
 
 ## Kernaussagen
 
+- Stops, Gewinnziele und Positionsgrößen werden an die Volatilität angepasst: kleinere Gewinne und Verluste in niedriger Volatilität, größere, wenn die Volatilität expandiert.
+- Jede unveränderliche Regelmenge für Stops, Ziele und Größe ohne diese Anpassung erzeugt bei Volatilitätswechseln stark unterschiedliche Ergebnisse und emotionale Volatilität.
+- Risiko und Belohnung sind proportional. Innerhalb der eigenen Risikotoleranz zu handeln soll verhindern, dass die Schwankungen die Sicht und die Entscheidungen ändern. Der Risikoappetit zeigt sich in der Positionsgröße und in der Wahl der Märkte.
+- Die Positionsgröße zu verdoppeln hat auf den Pfad der Renditen dieselbe Wirkung, wie die Handelsgröße konstant zu halten, wenn sich die Marktvolatilität verdoppelt.
+- Das ist ein Dilemma für Trader, die Positionen über viele Tage und Wochen halten, und eine Herausforderung für Daytrader, die in verschiedenen Teilen des Handelstags verschiedene Volatilitätsmuster erleben.
+- Das Risiko an die Volatilität des Marktes anzupassen ist ein Weg, die Einsatzgröße so zu steuern, dass wenige Verluste nicht die Gewinne vieler Tage und Wochen auslöschen.
 
 ## Funktionsweise
 
@@ -52,9 +58,17 @@ aktualisiert: 2026-11-29
 - Bei 2N sind es rund 2 Prozent, 2,3 von 100 Tagen oder einmal alle 43,5 Tage. So ist das Risiko je Unit bekannt, ohne so eng zu stoppen, dass richtige Trades zu oft ausgestoppt werden.
 - Aus dem 2N-Abstand und dem Dollarverlust je Unit wird die Kontraktzahl oder das Nominal zurückgerechnet. Eine Unit sind 25 Basispunkte, im Beispiel 250.000 Dollar auf 100 Millionen Dollar.
 - Bei Ausgleichspositionen mit umgekehrter Korrelation wird zusätzlich die gemeinsame N der kombinierten Positionen gerechnet.
+- Bei expandierender Volatilität über die letzten 20 Tage wird die Größe angepasst, die Stops werden weiter und die Ziele höher, und die Trades dürfen mehr atmen.
+- Bei bescheidener Volatilität über die letzten 20 Tage liegen Ausführung, nähere Stops und enge Ziele im Vordergrund, und Gewinne werden aggressiver mitgenommen.
+- Beim Wechsel zwischen Märkten oder Titeln mit verschiedenem Volatilitätsmuster werden Stops, Ziele und Positionsgrößen ebenfalls angepasst, sonst wird zu schnell ausgestoppt, das Ziel verfehlt, oder es entstehen überproportionale Gewinne und Verluste.
 
 ## Risiken und Grenzen
 
+- 1.000 Aktien einer Small-Cap-Tech-Firma und 1.000 Aktien eines Dow-Titels zum selben Preis sind nicht dasselbe. Das höhere Beta lässt Gewinne und Verluste des Tech-Trades die des Large-Cap-Trades überragen.
+- Ein sehr großer Einzelgewinn ist oft schlecht gemanagtes Risiko, weil eine volatile Position zu aggressiv bemessen wurde.
+- In gesunkener Volatilität Positionen zu verdoppeln, während die Gelegenheit austrocknet, hat allein erhebliche Verluste erzeugt.
+- Üblich ist, Volatilität mit Gelegenheit gleichzusetzen und die Handelsgröße und das Risiko zu erhöhen, wenn die Märkte volatiler werden. Das verstärkt die Schwankungen des Kontos stark und spielt mit den Emotionen.
+- Im Zahlenbild entspricht ein ES-Kontrakt auf 20.000 Dollar etwa 50 Basispunkten Tagesvariation, drei Kontrakte 1,5 Prozent und zehn Kontrakte 5 Prozent.
 
 ## Beispiele
 

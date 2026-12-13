@@ -52,6 +52,14 @@ aktualisiert: 2026-12-13
 - Überhebeln kann das Eigenkapital auslöschen. Bei Amaranth Advisors 2006 löschte ein Verlust von 6 Milliarden Dollar auf einem einzigen Natural-Gas-Kalenderspread das Eigenkapital des Fonds.
 - Eine Anlage verlangt das Versprechen der Kapitalsicherheit; ein hoher Grad an Gewissheit ist vorausgesetzt, auch wenn manche Anlagen Geld verlieren.
 - Selbst bei stark günstigen Chancen ist es unklug, alles auf einen einzigen Dreh zu setzen; die kleinen Vorteile zählen wenig, wenn das ganze Geld auf einer Zahl liegt.
+- Zu viel Risiko, um Aufmerksamkeit und Interesse zu erzwingen, setzt übergroßen Verlusten und potenziellem Ruin aus.
+- Nach der Gewöhnung an ein Risikoniveau braucht es ein höheres, um Aufmerksamkeit zu greifen, wie Süchtige größere Dosen brauchen, um ein Hoch zu erreichen. Der Trader, der die Aufregung des Risikos braucht, um das Interesse am Handel zu halten, muss irgendwann hochgehen. Das ist Sucht, nicht Leidenschaft für die Märkte.
+- Aggressiver zu handeln, um verlorenes Geld am selben Tag zurückzuholen, kann aus demselben Verlust ein Bündel an zusätzlichem Tagesverlust machen.
+- Bei häufigem und langem Im-Markt-Sein trifft man sicher auf Phasen, in denen Märkte länger irrational bleiben, als man solvent bleiben kann, weil Bewegungen von mehreren Standardabweichungen hinreichend wahrscheinlich sind.
+- In einer Serie von Verlusten arbeitet ein hoher Hebel gegen den Trader, bis er sich aufbläst.
+- Unterkapitalisierte Trader, die vom Handel leben wollen, nehmen Risiko, bei dem Gewinne und Verluste einen großen Teil des Kontowerts ausmachen.
+- Viele Trader verloren Stelle und Karriere durch fehlerhaftes Risikomanagement und fehlende Anpassung an Marktverschiebungen.
+- Ein einzelner Trade, den ein junger Trader nach einer zu schnellen Größenerhöhung davonlaufen ließ, blies ihn auf; er erholte sich nie und musste woanders neu anfangen.
 
 ## Funktionsweise
 
@@ -67,6 +75,9 @@ aktualisiert: 2026-12-13
 - Ein Stop-Loss über dem maximalen Intraday-Drawdown des Backtests kann ein künftiges Black-Swan-Ereignis am Weg in den Ruin hindern.
 - Ohne diesen Schutz kann ein Wechsel von Mean Reversion zu einem anhaltenden Trend einen Verlust von 100 Prozent erzeugen.
 - Bei CPPI wird die Strategie aufgegeben, wenn das Handels-Subkonto vollständig verloren ist; der Drawdown des Gesamtkontos ist dann auf minus D begrenzt.
+- Stetige Gewinne sind psychisch besser als wilde Schwankungen, auch bei gleichem Endertrag.
+- Die Rendite je Risikoeinheit hält eher in der Leistungszone als extreme Renditemuster.
+- Mit umsichtiger Positionsgröße können die eigenen Renditen stabil bleiben, auch wenn die Märkte dicke Ränder haben.
 
 ## Risiken und Grenzen
 

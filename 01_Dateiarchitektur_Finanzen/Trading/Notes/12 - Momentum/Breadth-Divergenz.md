@@ -29,6 +29,11 @@ aktualisiert: 2026-12-13
 - Positive und negative Divergenzen zwischen dem Broker-ETF IAI oder dem Amex Brokers Index und einem Gesamtmarktmaß wie dem S&P Composite helfen, latente Stärken oder Schwächen zu erkennen.
 - Zwischen der Größe einer solchen Divergenz und dem Ausmaß der folgenden Preisbewegung besteht kein konsistenter Zusammenhang.
 - Kehrt ein Diffusionsindikator von einem Extrem um, kehrt der überwachte Index gewöhnlich mit um. Folgt der Index nicht und korrigiert der Diffusionsindikator weiter, korrigieren viele der Titel, aus denen er gebaut ist. Eine Umkehr des Index ist nicht garantiert.
+- Beim Chart eines Indikators gegen einen Marktdurchschnitt können Divergenzen auffallen, die Richtungsänderungen vorausgehen; treten sie häufig auf, können sie historische Prüfungen begründen.
+- Charts des S&P 500, gehandelt als SPY, gegen die großen Sektor-ETFs zeigen führende und nachlaufende Sektoren sowie Divergenzen an Markthochs und -tiefs.
+- Die von ihm am engsten verfolgten Sektoren sind XLB für Materialien, XLI für Industrie, XLY für zyklischen Konsum, XLP für Basiskonsum, XLE für Energie, XLF für Finanzen, XLV für Gesundheit und XLK für Technologie.
+- Mehr Gewicht bekommt eine Bodenhypothese, wenn tiefere Preistiefs mit weniger beteiligten Aktien und Sektoren einhergehen.
+- Machen die frischen Daten danach mehr Aktien und Sektoren neue Tiefs statt weniger, spielt sich das historische Muster nicht ab, und das ist ebenfalls eine nutzbare Information.
 
 ## Funktionsweise
 

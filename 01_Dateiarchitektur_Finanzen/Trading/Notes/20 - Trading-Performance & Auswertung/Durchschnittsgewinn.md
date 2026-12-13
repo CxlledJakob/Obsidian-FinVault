@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Durchschnittsgewinn
@@ -27,6 +27,14 @@ aktualisiert: 2026-10-30
 - Der Erwartungswert einer künstlichen Handelsregel ist die Wahrscheinlichkeit eines profitablen Monats mal dem durchschnittlichen Gewinn minus die Wahrscheinlichkeit eines Verlustmonats mal dem durchschnittlichen Verlust.
 - Durchschnittsgewinn und Durchschnittsverlust sind bekannt, weil die Regeln auf die absoluten monatlichen prozentualen Änderungen des S&P 500 von August 1928 bis April 2003 angewendet wurden; absolut heißt, das Vorzeichen der tatsächlichen Monatsänderung wurde ignoriert.
 - Über fast 900 Monatsbeobachtungen betrug die durchschnittliche absolute Monatsrendite des S&P 500 3,97 Prozent, und dieser Wert geht als durchschnittlicher Gewinn in die Formel der erwarteten Rendite ein.
+- Vor dem Handel zum Lebensunterhalt muss aus ausreichender Erfahrung die durchschnittliche Größe des Gewinntrades bekannt sein; sie gehört zu den vier Größen, die den wahrscheinlichen Renditepfad bestimmen.
+- Die durchschnittliche Größe der Gewinner zeigt, ob der Einstieg Punkte liefert, an denen die Rendite günstig ist relativ zur Hitze, die der Trade aushält.
+- 60 Prozent Gewinntrades helfen nicht, wenn die durchschnittliche Größe der Verlierer doppelt so groß ist wie die der Gewinner.
+- Wachsen die Gewinner im Schnitt und schrumpfen die Verlierer, wird gut gehandelt; was dabei richtig läuft, soll festgehalten werden, damit es konsistent bleibt.
+- Expandieren oder schrumpfen durchschnittliche Gewinn- und Verlustgröße gleichzeitig, kann das höhere oder niedrigere Marktvolatilität oder größere beziehungsweise kleinere Positionsgrößen sein; entscheidend sind die relativen Verschiebungen.
+- David Adler gruppiert alle Gewinner und alle Verlierer und wendet auf beide Gruppen die durchschnittliche Gewinngröße und die durchschnittliche Verlustgröße an, neben der Zahl der Gewinner und Verlierer.
+- Dieselbe Trennung je Markt nennt den durchschnittlichen Gewinn und den durchschnittlichen Verlust für jeden Markt.
+- Die Stundenanalyse misst unter anderem die Größe der Gewinner und der Verlierer nach der Tageszeit, zu der der Trade stattfand.
 
 ## Funktionsweise
 
@@ -38,6 +46,9 @@ aktualisiert: 2026-10-30
 
 ## Anwendung im Trading
 
+- Henry Carstens' zweites Prognosetool nimmt die durchschnittliche Größe des Gewinntrades, das Verhältnis der Zahl der Gewinn- zu den Verlusttrades und das Größenverhältnis von Gewinnern zu Verlierern und zeigt bei vielen Läufen plausible Renditepfade sowie erwartbare Läufe und Renditen über eine Folge von 100 Trades.
+- Schrumpft der durchschnittliche Gewinntrade, etwa in langsamen Märkten, ändern sich diese simulierten Renditepfade.
+- Ein Meilenstein in Steenbargers Entwicklung war, Verlusttrades konsistent kleiner als Gewinner zu halten; in der frühen Phase beeinträchtigten wenige große Verlierer die Gesamtperformance.
 
 ## Regeln und Kriterien
 

@@ -84,6 +84,9 @@ aktualisiert: 2026-12-13
 
 - Viele beschreiben Klimaxe aus der Sicht des Publikums. Hier ist der Buying Climax ausdrücklich der Kauf der Insider am Tief, nicht der Kaufansturm der Masse am Hoch.
 - Ein Buying Climax liegt hier vor, weil beide Oszillatoren überkauft sind.
+- Rennie Yang: Stark einseitige Breitentage, an denen die Advancer die Decliner an der NYSE um mehr als 3:1 übertreffen, können Buying Climaxes markieren, in denen die Kaufkraft erschöpft ist und der Markt kurzfristig tiefer handelt.
+- Bleibt der Markt in den Tagen nach einer solchen einseitigen positiven Breadth-Session auf festem Boden und schließt der S&P drei Tage später über dem Schluss von vor drei Tagen, erwartet er statt der Erschöpfung, dass der S&P über die nächsten zwei Wochen weiter steigt.
+- In den letzten 30 solchen Beispielen war der S&P zehn Handelstage später in 25 Fällen höher, 83 Prozent, gegenüber 57 Prozent Anytime-Odds für einen höheren Schluss nach zehn Handelstagen.
 
 ## Eigene Erkenntnisse
 

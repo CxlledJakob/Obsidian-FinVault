@@ -83,6 +83,9 @@ aktualisiert: 2026-12-13
 - Bricht die RS-Linie des UK FTSE nach oben gegen den World Stock Index aus und die des schwedischen Marktes nicht, ist bei ignorierten Währungsschwankungen allein aus dieser Beziehung der FTSE der bessere Kauf.
 - Der Bruch einer starken Aufwärtstrendlinie im NASDAQ/S&P-Verhältnis zusammen mit einem vollendeten Schulter-Kopf-Schulter-Top zeigt, dass der S&P den NASDAQ nun übertrifft; der NASDAQ wird geshortet und der S&P gekauft, ohne dass eine der Komponenten den eigenen Trend umgekehrt haben muss.
 - Ein Schluss, der den Preis über den gleitenden Durchschnitt und über die Abwärtstrendlinie hebt, gibt eine vernünftige Chance, dass der Preis steigt. Im Beispiel lag die Schwelle bei 19,50 Dollar.
+- In choppy Bedingungen waren die erfolgreichen Trades selektiver, geringer an der Zahl, nahe den Rändern der Trading-Ranges platziert und kürzer gehalten.
+- Sie nutzten Ausbrüche, Fehlausbrüche oder die Rückkehr in die Range.
+- Verlusttrades in denselben Phasen lagen eher in der Mitte der Range, wurden länger gehalten und drehten, bevor ferne Kursziele erreicht waren.
 
 ## Funktionsweise
 
@@ -237,6 +240,8 @@ aktualisiert: 2026-12-13
 - Zur Gültigkeit eines Ausbruchs gehören die Volatilität des Titels und die Frage, ob der Ausbruch länger als zwei Sitzungen hält. Der Chart-Zeitrahmen ändert die Gültigkeit nicht, nur die Bedeutung: ein Tageschart-Ausbruch ist weniger wichtig als ein Monatschart-Ausbruch.
 - Das Volumen eines Aufwärtsausbruchs ist wichtig. Nimmt es beim Ausbruch ab, ist der Ausbruch verdächtig. Steigt es deutlich, gibt das erweiterte Volumen dem Ausbruch Glaubwürdigkeit.
 - Der vorherrschende Trend gilt so lange als intakt, bis das Gewicht der Evidenz das Gegenteil zeigt. Der wahrscheinliche Ausbruch liegt in Richtung dieses Trends.
+- Nahe der Mitte der Range wird ruhige Vorsicht geprobt, Einstiege liegen nahe den Extremen, und die Kursziele bleiben bescheiden.
+- Im Trend wird auf einen Rücksetzer gewartet, bevor eine Position eröffnet wird.
 
 ## Risiken und Grenzen
 

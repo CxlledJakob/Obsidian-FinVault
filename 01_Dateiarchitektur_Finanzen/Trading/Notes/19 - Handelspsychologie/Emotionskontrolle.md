@@ -18,6 +18,7 @@ aktualisiert: 2026-12-13
 
 ## Kurzdefinition
 
+- Resilienz ist die Fähigkeit, auch unter erheblichem Stress ein hohes Funktionsniveau zu halten.
 
 ## Kernaussagen
 
@@ -124,6 +125,205 @@ aktualisiert: 2026-12-13
 - Viele, die verkaufen, sind so erschüttert, dass sie sich fürchten, wieder zu kaufen, bis eine Erholung längst eingesetzt hat.
 - Der Wert des Geschäfts wird 6,5 Stunden am Tag, 5 Tage die Woche, 52 Wochen im Jahr notiert, und die Marktliquidität verführt, von einer Aktie zur anderen zu wechseln.
 - Händler und Spekulanten, die Schulden nutzen, um die Rendite hochzutreiben, zahlen neben häufigen profitablen Trades nach Kosten und weit höheren Steuern einen hohen Preis an emotionaler Abnutzung.
+- Forschung zu erfolgreicher versus erfolgloser Therapie findet, dass emotionale Erfahrung, nicht das Reden, Veränderung antreibt.
+- Der Feind der Veränderung ist der Rückfall in alte, unproduktive Denk- und Verhaltensweisen. Ohne den Schwung der Emotion ist der Rückfall die Norm.
+- Man wird kein besserer Trader, weil man es will. Selbstverbesserung trägt nur, wenn sie zum organisierenden Prinzip und zu einem brennenden Muss wird.
+- Veränderung hält am ehesten, wenn man sich als wirksam erlebt, also als fähig, sie zu machen. Am ehesten erlebt man sich als Erfolg, wenn man sich als erfolgreich sieht und die Freude des Erfolgs fühlt.
+- Gefühle enthalten Information über die eigenen Einschätzungen von sich, anderen und der Welt. Forschung der kognitiven Neurowissenschaft findet, dass Emotion ein wesentlicher Bestandteil rationaler Entscheidung ist. Kann ein geschädigtes Gehirn nicht emotional verarbeiten, ist das Verhalten tief verzerrt.
+- Das Coaching-Ziel ist nicht, die Gefühle schwierigen Tradings zu verbannen oder blind nach ihnen zu handeln, sondern sie voll anzuerkennen und ihre Information zu ziehen.
+- Gefühle sind dem Willen erstaunlich unzugänglich. Sich besser oder anders fühlen zu wollen und sich das einzureden, funktioniert selten.
+- Neurotizismus, die Neigung zu negativen Emotionen, ist eines der Big-Five-Persönlichkeitsmerkmale und hat eine starke erbliche Komponente. Persönlichkeit lässt sich großteils nicht ändern, wohl aber, wie sie ausgedrückt wird.
+- Ungebremster Gefühlsausdruck stört Konzentration und Leistung. Blindes Ausagieren und blindes Ausblenden verhindern beide, aus der Information in den Gefühlen zu lernen.
+- Ein Gefühl wird durch ein anderes Gefühl ersetzt, nicht durch einen Gedanken. In hoher Frustration oder Entmutigung den ruhigen, fokussierten Zustand hervorrufen und halten, den er den Yoda-Zustand nennt. Wut, Angst und Stress lassen sich praktisch nicht halten, solange man ruhig und fokussiert bleibt.
+- Kann man etwas an sich beobachten, entsteht sofort psychologische Distanz. Selbst die negativsten Gedanken und Gefühle können unerwünschte Verhaltensweisen nicht auslösen, wenn man sich nicht mit ihnen identifiziert.
+- Tägliche Meditation ist eine starke Strategie, den eigenen inneren Beobachter aufzubauen und einen Veränderungsprozess zu halten.
+- Selbstvertrauen ist nicht, das Beste zu erwarten, und es ist nicht positives Denken. Es ist das tiefe Wissen, das Schlimmste handhaben zu können, das ruhige Wissen, man sei schon hier gewesen und könne das handhaben.
+- Selbstvertrauen ist weder Übermut noch eine rosarote Sicht der Welt.
+- Selbstvertrauen kommt nicht davon, immer recht zu haben. Es kommt vom Überstehen der vielen Gelegenheiten, falsch zu liegen.
+- Nichts ist für den Aufbau von Selbstvertrauen so wichtig wie erfolgreiche Erfahrung angesichts von Widrigkeit.
+- Psychologische Forschung nennt als eine wichtige Basis von Selbstvertrauen die Selbstwirksamkeit, also die Wahrnehmung, Ergebnisse kontrollieren zu können, die einem wichtig sind. Trader können nicht kontrollieren, ob sie von Tag zu Tag Geld verdienen.
+- Psychologischer Stress ist im Handel sicher, weil man täglich Risiko und Unsicherheit begegnet; wer minimales Stressniveau anstrebt, sollte den Handel nicht zum Beruf oder zur Nebenbeschäftigung machen.
+- Nicht jeder psychologische Stress ist Distress, und nicht jeder psychologische Stress ist schädlich. Stress ist ein erhöhter körperlicher und kognitiver Zustand, der auf Herausforderungen vorbereitet, die Fight-or-Flight-Reaktion mit Muskelspannung, Wachheit und Adrenalin.
+- Stress ist eine Mobilisierung von Geist und Körper und kann die Leistung fördern. Er wird adaptiv, wenn er aus Langeweile oder Autopilot in gerichtete Aufmerksamkeit holt.
+- Wahrnehmung und Erfahrung entscheiden, ob Stress zu Distress wird. Distress entsteht, wenn die Lage als akute Bedrohung gilt und man sich nicht fähig fühlt, sie zu meistern.
+- Unsere Deutungen von Situationen machen aus normalem Stress Distress.
+- Im Experiment von Aderman und Steenbarger an der Duke University hielten zwei Gruppen eine Rede und bekamen negatives Feedback. Der Gruppe, der gesagt wurde, Sprechfähigkeit hänge an der Persönlichkeit und sei nicht veränderbar, berichtete deutlich mehr Distress als der Gruppe, der gesagt wurde, die Fertigkeit lasse sich relativ leicht verbessern. Nicht das negative Feedback erzeugte den Distress, sondern die Wahrnehmung, die negative Lage nicht ändern zu können.
+- Sieht man Verluste als natürlichen Teil des Handels, ist man von Verlusten zurückgekommen und hat Mittel, Verluste zu begrenzen, wird Stress kaum zu Distress. Der Verlusttrade bleibt eine Ärgernis.
+- Akzeptiert man Verluste nicht als normal, und fehlen besonders Positionsgrößengrenzen und Stop-Loss-Niveaus, wird der Stress eines gegenläufigen Trades eher zu Distress und beeinträchtigt Fokus und schnelle Kurskorrekturen.
+- Vorbereitung und Vertrautheit halten Stress davon ab, zu Distress zu werden, weil sie das Gefühl der Kontrolle stärken.
+- Risikomanagement ist eine der besten psychologischen Brandmauern zwischen Stress und Distress.
+- Emotionen sind Barometer dafür, wie weit man Erwartungen trifft oder verfehlt. Sind die Erwartungen verzerrt, werden auch die Emotionen schief.
+- Entmutigte, geschlagene und ängstliche Lernende lernen nicht wirksam. Absorption in die Märkte und Distress schließen einander aus.
+- Furcht ist eine normale Antwort auf Gefahr und macht auf Flucht oder Kampf bereit. Wird normales Geschehen als Bedrohung gelesen, wird Furcht zu Angst: die volle Reaktion, ohne dass es etwas zu fliehen oder zu bekämpfen gibt. Die Gefahr liegt in der Wahrnehmung, nicht in der Umgebung.
+- Furcht ist der Freund des Handels, wenn sie auf echte Gefahrenquellen zeigt. Ein gefühltes Unbehagen im Trade geht oft der bewussten Erkenntnis voraus, dass sich die Marktbedingungen geändert haben.
+- Das Ziel ist nicht, Emotion zu beseitigen oder zu minimieren, sondern die Information herauszuziehen, die unter den Emotionen liegen kann. Blindes Handeln aus Emotion ist ein Rezept für ein Desaster, besonders wenn das Gefühl Angst und keine realitätsbezogene Furcht ist. Gefühle zu ignorieren ist ebenso gefährlich, weil ohne Gefühl kein Gefühl für die Märkte entsteht.
+- Ein nervöses Gefühl ist eine Warnleuchte: sie zeigt, dass etwas nicht stimmt, und dient dazu herauszufinden, was falsch ist und was zu tun ist, statt sie zu ignorieren oder abzudecken.
+- Furcht ist eine Warnleuchte, kein automatischer Handlungsbefehl. Sie sagt, dass etwas nicht richtig aussieht.
+- Bei Nervosität zuerst anerkennen, dass man mit dem Trade gerade nicht wohl ist. Danach fragen, warum, und ob sich im Trade etwas Wichtiges geändert hat. Das trennt realistische Furcht von normaler Angst in einer ungewohnten oder unsicheren Lage.
+- Konfidenz kommt nicht aus der Abwesenheit von Furcht, sondern daraus, zu wissen, dass man unter Stress und Unsicherheit seine beste Leistung bringen kann.
+- Auch negative Emotionen können Handelswerkzeuge werden, wenn Furcht dazu dient, den Trade tiefer zu prüfen und die Konfidenz in die Idee nach oben oder unten anzupassen.
+- Angst zeigt oft auf das größte Wachstum, weil sie entsteht, wenn man das Bekannte und Vertraute verlässt. Ein neuer Markt, ein neues Setup, eine höhere Größe oder das Halten bis zum Ziel können solche Marker für Gelegenheit sein. Furcht vor dem Unbekannten als Nebenprodukt einer Änderung heißt nach Mike Bellafiore nicht, den Trade auszulassen.
+- Leistungsangst entsteht, wann immer das Denken über eine Leistung den Vollzug stört. Die Aufmerksamkeit auf das Ergebnis nimmt den Fokus vom Prozess. Sie ist wahrscheinlich das häufigste Problem, das Steenbarger in Proprietary-Trading-Firmen und Hedgefonds sieht.
+- Leistungsangst tritt auf, wenn ein Trader gut läuft und nun mehr Risiko durch größere Positionen nimmt, wenn er in einem Slump so besorgt ums Verlieren ist, dass er gute Trades auslässt, oder wenn der Druck, Gewinn zu machen, Gewinntrades abschneidet.
+- Katastrophendenken behandelt Verluste nicht als normalen, erwartbaren Teil des Handelns unter Unsicherheit, sondern als Bedrohung der Selbstwahrnehmung oder des Lebensunterhalts. Nach Gewinnen fühlt man sich hell über die Zukunft, nach einer Serie verlierender Tage wird man vom Verlust verzehrt und handelt, um nicht zu verlieren, statt für Gewinne.
+- Negative Gedanken durch positive Affirmationen zu ersetzen hält den Fokus auf dem Ergebnis. Der Experte denkt während der Ausführung weder positiv noch negativ über das Ergebnis, sondern ist ganz im Vollzug absorbiert.
+- Was Experten die Konfidenz gibt, absorbiert zu bleiben, ist nicht positives Denken, sondern das Wissen, Rückschläge handhaben zu können. Die Katastrophe aus negativen Ausgängen zu nehmen verhindert lähmende Leistungsangst.
+- Leistungsangst schmilzt, sobald es in Ordnung ist, etwas zu vermasseln. Jeder Rückschlag hat den Zweck, lernen zu lassen und stärker zu machen.
+- Schlechte Handelspraxis, also schlechte Ausführung, schlechtes Risikomanagement und schlechtes Trade-Management, ist für einen großen Teil emotionaler Belastung verantwortlich. Der Handel wirkt auf die Psychologie so sehr wie die Psychologie auf den Handel.
+- Wechsel der Marktvolatilität können emotionale Volatilität erzeugen, weil man auf Märkte reagiert, statt sich anzupassen. Die Risiken und Belohnungen jedes Trades ändern sich bedeutsam.
+- Die eigene Stimmung über die Zeit zu beobachten und bei dunkler, frustrierter Stimmung zu prüfen, ob Volatilitätsänderungen sie erklären, ist eine Praxis, die Handel und Stimmung stützt. Regeln für verschiedene Volatilitätsumgebungen gehören dazu.
+- Negative Emotionen sind nützlich, wenn sie auf eine Fehlpassung zwischen dem, wer man ist, und dem, was man tut, hinweisen. Viel Distress entsteht außerhalb der eigenen Handelsnische.
+- Es reicht nicht, Stress zu bewältigen und Distress zu minimieren. Maximale Leistung verlangt, Konzentration, Motivation und Energie auszuschöpfen. Wie der Handel geführt wird, hängt zum Teil davon ab, wie der Rest des Lebens geführt wird.
+- Leidenschaft für den Handel oder die Märkte ist eine der überschätztesten Größen. Selbstberichtete Leidenschaft korreliert nur schwach damit, wie hart Trader tatsächlich an ihrem Handwerk arbeiten. Verzweiflung nach Gewinn, suchtartiges Verhalten und Märkte rund um die Uhr können sich Leidenschaft nennen und müssen gutes Handeln und eine positive Lernkurve nicht stützen. Wunsch und Motivation sind nötig, aber nicht hinreichend.
+- Psychologisches Wohlbefinden ist die positive Seite der emotionalen Erfahrung: häufig positive Stimmung, günstige Erwartungen, ein positiver körperlicher Zustand, eine positive Einschätzung von sich und dem Leben, und günstige Beziehungen zu anderen. Niemand fühlt das ständig. Ein Teil der Unterschiede liegt an angeborenen Persönlichkeitszügen, ein Teil an der Umgebung, besonders daran, ob sie Bedürfnisse erfüllt und Werte bestätigt.
+- Viel Wohlbefinden ist eine Funktion der Passung zwischen der Person und ihrer sozialen und Arbeitsumgebung.
+- Emotionale Gesundheit treibt kognitive Effizienz. Man denkt am besten, wenn man sich gut fühlt.
+- Energie und Optimismus aus Glück und Erfüllung tragen die Lernkurve, nähren die Konzentration und die Extra-Mühe, mit der Muster tiefer verinnerlicht werden. Hohes Wohlbefinden macht eher mutig bei guten Trades und zurückhaltend bei marginalen, weniger impulsiv aus Frustration und widerstandsfähiger in Verlustphasen.
+- Die Idee, ohne Emotion zu handeln, ist Unsinn. Solange die Leistung wichtig ist, sind Gefühle im Spiel, wenn Kapital riskiert und Ziele verfolgt werden. Dieses Engagement arbeitet für einen, wenn das Selbstcoaching einen positiven emotionalen Zustand hält.
+- Nicht nach jedem einzelnen Handelstag großartig zu fühlen ist unrealistisch. Wichtig ist die Balance von positiver und negativer Erfahrung über die Zeit. Öfter schlecht als gut am Tagesende heißt, dass man nicht gut handelt, weil die Märkte sich verschoben haben und man sich nicht angepasst hat, oder dass die Lernkurve nicht mit klaren, erreichbaren Zielen vorangebracht wird.
+- Die Zone ist kein emotionaler Zustand, obwohl sie Wohlbefinden bringt und von negativen Zuständen gestört werden kann. Sie ist ein Zustand erhöhter Aufmerksamkeit aus völliger Vertiefung. Die Leistung wirkt mühelos und ist nicht roboterhaft, weil mentale Mühe an einer Aufgabe liegt, die die ganze Aufmerksamkeit schluckt.
+- Der sicherste Weg aus dem Flow oder ein Hindernis, dass er entsteht, ist Aufmerksamkeit auf sich selbst statt auf die Ausführung. Wer während des Trades auf den Gewinn und Verlust schaut, ist in diesem Maß nicht mehr auf den Markt fokussiert. Leistungsangst, über die Leistung nachzudenken, während man sie vollzieht, ist ein Rezept gegen die Zone.
+- Flow braucht ein Grundmaß an Kontrolle über das, was man tut. Wird die Profitabilität zur Identität und zum Selbstwert, kontrollieren die Marktbewegungen das Gefühl.
+- Resilienz ist die Fähigkeit, auch unter erheblichem Stress hoch zu funktionieren. Vielen fehlt sie, weil sie negative Ereignisse persönlich nehmen und einen Teil des Selbstwerts an die eigenen Lebensergebnisse binden. Die Überlebenden haben eine Vision und einen Zweck, die größer sind als sie selbst. Der größere Teil der Beharrlichkeit ist, einen Grund zum Durchhalten zu nähren.
+- Dieselbe Verlustserie kann entmutigt zum Aufgeben für den Tag führen, aus Frustration zu aggressiverem Handeln mit einem großen zusätzlichen Tagesverlust, oder zum Zurückziehen, Neubewerten der Strategie und Warten auf eine klare Gelegenheit, die den Tag ausgleicht.
+- Fehlende Resilienz kommt oft daher, dass negative Ereignisse persönlich genommen werden und ein Teil des Selbstwerts an die eigenen Ausgänge gekoppelt ist. Statt die Hindernisse direkt und konstruktiv zu behandeln, wird auf die dadurch ausgelösten Emotionen reagiert.
+- Die Überlebenden sind jene mit einer Vision und einem Zweck, die größer sind als sie selbst. Die eigentliche Quelle emotionaler Resilienz ist ein Stolz und eine Selbstachtung, die so tief sind, dass man sich bei Rückschlägen und Enttäuschungen nicht kompromittiert.
+- Resilienz heißt nicht, nach Verlusttrades sofort in die nächsten Trades zu springen. Der resiliente Trader hält das Wohlbefinden auch nach normalen, erwartbaren Verlusttrades und bleibt proaktiv. Fehlt sie, wird auf den letzten Trade reagiert statt auf die nächste Marktentwicklung.
+- Echte Resilienz ist das Befolgen grundlegender, erprobter Pläne und Strategien, nicht das impulsive Hin- oder Weglaufen vom Risiko. Nach einem Verlust kann der resiliente Trader aufhören oder weitermachen.
+- Stress muss nicht zu Distress werden, wenn er mit reichlich Wohlbefinden ausgeglichen ist. Hohe Herausforderung, Druck und Unsicherheit sind aushaltbar, wenn die Arbeit bedeutsam ist und Belohnungen an die Anstrengung gekoppelt sind.
+- Es gibt keine einzelne wirksamste Coping-Strategie. Menschen mit verschiedenen Persönlichkeiten und Bedürfnissen nutzen verschiedene Muster. Im größten Stress wird oft auf alte, überlernte Muster zurückgegriffen, die früher einmal passten und zur aktuellen Lage nicht passen.
+- Was von selbst kommt, ist nicht notwendig das beste Mittel gegen Stress. Stark konfrontierendes Coping kann außerhalb der Märkte tragen und nach einer Verlustserie zu mehr und größeren Trades führen. Maximales Risiko bei geringster Klarheit über den Markt ist eine Formel für katastrophale Drawdowns.
+- Häufige Muster sind impulsive frustrierte Trades nach Verlusten, Risikoaversion mit dem Auslassen guter Trades nach einer Verlustphase, Überkonfidenz in einer Gewinnphase mit mehr marginalen oder ungeplanten Trades, das Kürzen von Gewinnern aus Leistungsangst, das Überdimensionieren um Verluste auszugleichen, das Ignorieren von Stop-Losses um Verluste zu vermeiden, sich nach Verlusten zu zerfleischen und die Motivation zu verlieren, aus Aufregung und Aktivität zu handeln statt um Geld zu verdienen, und Trades aus Angst zu nehmen, eine Bewegung zu verpassen, statt wegen eines günstigen Chance-Risiko-Profils.
+- Beim schlechten Handel wird gehandelt, während man verwirrt oder frustriert ist, ohne auf eine klar definierte Gelegenheit zu warten. Beim guten Handel ist die Haltung problembezogen.
+- Ein wiederkehrender Gefühlszustand wie Angst, Frustration oder Selbstniederlage stört gute Entscheidungen und kann viele scheinbar verschiedene Fehler aus einem Kern erzeugen.
+- Angst, die über selbstschädigendes Selbstgespräch läuft, kann gute Trades verpassen lassen, Stop-Losses inkonsequent machen, Positionen zu konservativ bemessen und Gewinner zu schnell kappen. Ist sie gemeistert, werden diese Folgen zusammen besser.
+- Der Blick auf den laufenden P/L kann bei einer kleinen Position übernormal große Verluste tolerieren, weil es nicht wehtut, und bei einer großen Position Gewinne zu schnell sichern. Beginnt das Zählen der Gewinne, ist die Aufmerksamkeit vom Trade abzuziehen.
+- Das Ziel ist nicht zu handeln, sondern Geld zu verdienen. Über die lange Frist wird manchmal am meisten verdient, indem das Geld gehalten wird, solange die falschen Muster feuern.
+- Abstrakte Affirmationen wie „Ich werde ein erfolgreicher Trader“ sind bestenfalls leer und schlimmstenfalls selbsttäuschend, weil sie nicht mit dem täglichen Handeln verbunden sind. Wirksam ist, die besten emotionalen Momente an die konkreten Praktiken zu koppeln und den Schmerz der schlechtesten Trades an den Vorsatz, dort nicht wieder hinzugehen.
+- Es kann Wert haben, sich so schlecht zu fühlen, dass ein Fehler nie wiederholt wird. Änderungsversuche brechen ab, wenn Ausnahmen die alten Muster akzeptabel lassen. Erst wenn sie völlig inakzeptabel sind, hält die Änderung.
+- Beim eigenen schlechtesten Handel bestand zu Tagesbeginn eine starke Sicht, die im Tagesverlauf nicht angepasst wurde, und es wurde weiter gegen den Trend gehandelt.
+- Stress-Inokulation nach Donald Meichenbaum ruft stressende Marktszenarien mental hervor und stellt im Detail vor, wie man reagieren will. Das Coping wird geprimt, bevor die Lage eintritt, von psychologisch schweren Lagen bis zu neuen Handelsmethoden.
+- Wirksame Bilder sind lebhaft und rufen reales Gefühl hervor. Anders als das bloße verbale Wiederholen eines Ziels holen sie die Emotionen der Lage. Bilder können die echte Erfahrung selten voll duplizieren.
+- Ein Trade, der mental durch das Stop-Niveau läuft, bevor der Ausstieg ausgeführt werden kann, ruft eine milde Form der Angst oder Frustration unerwarteten Verlusts. In dieser milden Form werden die besten Praktiken geprobt. Die milde Belastung ist stark genug, um adaptive Antworten zu wecken, und nicht so stark, dass sie eine große Bedrohung ist.
+- Der häufigste Fehler der Bildarbeit ist, sie abzukürzen. Längere, ausgearbeitete Expositionen wirken besser. Zu kurze können unbeabsichtigt das Fliehen vor Stress verstärken. Die Lage wird von Anfang bis Ende im Detail vorgestellt und wiederholt, bis sie keine Emotion mehr auslöst.
+- Flooding ist die verlängerte Exposition gegen vorgestellte, hoch stressende Lagen. Trader lernen, auch in einer Flut solcher Bilder die Kontrolle zu behalten.
+- Ist ein Szenario bis zur Meisterung wiederholt, werden Varianten gebildet, etwa Frustration in einem schnellen Markt, dann in einem langsamen oder beim Nicht-gefüllt-Werden. So generalisiert das Lernen.
+- Eine einzelne Bildsitzung wirkt nicht über Tage und Wochen. Die tägliche Wiederholung hält die neuen Muster oben im Bewusstsein. Viele ziehen nach dem ersten Nutzen zum Geschäft wie immer zurück.
+- In den Szenarien werden Angst, Gier, Frustration und Langeweile gefühlt und die Versuchung, mit den üblichen negativen Mustern zu antworten. Dann wird gesehen, wie diese Muster in Schach gehalten und die besten Praktiken ausgeführt werden, etwa die Versuchung zu prüfen, aufzustocken, wenn die Position durch das Stop-Niveau läuft, und stattdessen den Stop auszuführen.
+- Die Vorstellung ist das Übungsfeld des Traders. Man ist in der Bildarbeit der Trader, der man sein kann, lange bevor das im täglichen Handel konsistent geschieht.
+- Der schlimmste psychologische Fehler ist, sich selbst zu traumatisieren. Große Drawdowns aus unvorbereiteten Änderungen schaden der Performance und dem Selbstcoaching. Der Änderungsprozess soll häufige Erfolge und keine emotional schädigenden Verluste liefern.
+- Viele sind zu erpicht auf den echten Handel, suchen Aufregung und Gewinne und tun sich schwer mit Beobachten, Simulation und reduziertem Risiko. Nach Verlusten während der Änderung werden sie selbstzweifelnd, ziehen sich zurück und lernen, Veränderung zu fürchten.
+- Nach Verlusten will man sofort zurück in den Markt, um das Kapital zurückzuholen. Das Ziel ist, die richtigen Verhaltensweisen einzuprägen, nicht das Geld auf einmal zurückzuverdienen.
+- Der häufigste Grund, warum fähige Trader sich nicht auf ein höheres Niveau coachen, ist, dass sie Änderungen anstoßen und sie nicht durchhalten. Sobald es besser wird, lassen sie nach und fallen in die alten Wege zurück. Eine positive Erfahrung soll die nächste motivieren, nicht Selbstzufriedenheit auslösen.
+- Der größte Feind des Coachings ist der Rückfall. Änderung anzustoßen ist leichter, als sie zu halten. Alte Muster sind überlernt. Wird die Änderung nicht gehalten, füllen sie die Lücke. In der Zwischenphase ist Rückfall die Norm und nicht notwendig ein Zeichen des Scheiterns.
+- Die schlimmsten Trades entstehen, wenn Gefühle statt Positionen gemanagt werden. Die Entscheidung dient dann dem Distress aus Kernkonflikten, nicht dem Kapital.
+- Viele Trading-Probleme entstehen daraus, persönliche Dramen in den Märkten auszuagieren. Kein Feintuning der Methoden löst das, solange der Konflikt im Kern ungelöst bleibt.
+- Risiko und Unsicherheit des Tradings, Gewinne und Verluste, Siege und Niederlagen, lösen auf eine unheimliche Weise Gefühle aus der Vergangenheit aus.
+- Wer überreagiert, reagiert mit hoher Wahrscheinlichkeit auf Themen aus der Vergangenheit und auf die aktuelle Situation, die diese Themen auslöst.
+- Abwehren laufen automatisch und außerhalb des Bewusstseins. Ohne die wiederkehrenden Muster bewusst zu machen, lassen sie sich nicht ändern. Ein Ziel psychodynamischer Arbeit ist, das Unbewusste bewusst zu machen, damit alte Konflikte neue Enden finden.
+- Das erste Ziel psychodynamischer Arbeit ist Einsicht: die eigenen Muster erkennen, verstehen und ihre Grenzen sehen. Die Schlüsseleinsicht lautet, dafür gab es früher einen Grund, jetzt muss man es nicht mehr tun.
+- Veränderung im psychodynamischen Modus heißt, das zu tun, was nicht natürlich kommt: die alten Bewältigungsweisen zu unterlassen, die unangenehme Gefühle fernhalten.
+- Bevor man das Richtige tut, hört man auf, das Falsche zu tun. Das baut Meisterschaft und Selbstkontrolle auf, sodass die Muster einen nicht mehr kontrollieren.
+- Nicht jedes Trading-Problem hat einen emotionalen Ursprung. Es kann wechselnde Märkte, fehlende Fertigkeit und Erfahrung oder gegenwärtige Ablenkung spiegeln. Dann ist der psychodynamische Ansatz weniger relevant, und es braucht strukturiertes Lernen oder einen gegenwartsbezogenen Rahmen.
+- Die meisten Trader brauchen keine Langzeittherapie. Wer deutlich gestört ist, hält eine Trading-Karriere nicht durch. Sie funktionieren, fallen aber periodisch in alte Muster zurück, die die Wirksamkeit stören.
+- Reden allein erzeugt keine dauerhafte Veränderung. Verändert wird durch neue, starke emotionale Erfahrungen, die die schlimmsten Befürchtungen unterlaufen und zeigen, dass sich die früher überwältigenden Konflikte und Gefühle meistern lassen.
+- Die heilende Kraft psychodynamischer Arbeit ist, die Beziehung zu nutzen, um neue, positive, starke emotionale Erfahrungen zu schaffen.
+- Alexander und French nennen das die korrigierende emotionale Erfahrung. Was die Problemmuster überwindet, sind emotionale Erfahrungen, die das Lernen aus früheren Konfliktzeiten korrigieren. Es genügt nicht, ein Problem zu sehen und darüber nachzudenken.
+- Zu sehen, dass man seine emotionalen Worst-Case-Szenarien durchlebt und ohne dauerhaften Schaden herauskommt, ist diese korrigierende emotionale Erfahrung.
+- Nicht eine einzelne korrigierende Erfahrung, sondern viele solche Erfahrungen ermöglichen, ein neues Selbstgefühl zu verinnerlichen. Erfolgreiches Selbstcoaching baut mehrere korrigierende emotionale Erfahrungen auf.
+- Gut zu traden ist eine starke Quelle neuer, positiver emotionaler Erfahrungen.
+- Unter impulsivem Trading, ängstlicher Risikovermeidung, Ausbrüchen und falschem Risikomanagement liegen sehr oft Versuche, vor einer schmerzhaften emotionalen Erfahrung zu schützen. Wer dieses Gefühl findet und berührt, findet nichts, wovor er laufen müsste. Verlust, Versagensangst und Enttäuschung lassen sich tragen.
+- Kognitives Coaching ist am ehesten relevant, wenn negative Denkmuster Motivation, Konzentration und Entscheidungsfindung stören. Häufige Muster, die Trader ändern wollen, sind Perfektionismus, sich nach Verlusten selbst zu schlagen, Sorge, adverse Marktereignisse persönlich zu nehmen und Überkonfidenz.
+- Die Sicht ändern, und das Tun ändert sich. Der kognitive Rahmen ist gegenwartsorientiert und weniger historisch als der psychodynamische.
+- Wie man fühlt, ist eine Funktion der Wahrnehmung. Extreme Interpretationen erzeugen am ehesten extreme Gefühle. Die Verlegenheit im Rückblick, etwas völlig aus dem Verhältnis gebracht zu haben, zeigt Zeiten, in denen automatische Gedanken aus verzerrten Karten die Kontrolle hatten.
+- Je größer die Verzerrung im Denken, desto größer die Verzerrung in den Gefühlen.
+- Wird ein Wunsch zu einer Forderung, wird der Körper mobilisiert und man antwortet mit Stress. Man reagiert dann auf das innere Sollen und Müssen, nicht auf die objektiven Anforderungen der Lage.
+- Märkte können einen nicht ängstlich, niedergeschlagen oder wütend machen. Die Bedrohung liegt darin, wie die Marktergebnisse gesehen werden.
+- Bei Plänen auf gezeigten Edges und ordentlicher Risikokontrolle hat Trading seine Belastungen, soll aber nicht von Distress erfüllt sein. Ist das Risiko ordentlich gemanagt, ist an einem einzelnen Trade oder einem einzelnen Tag nichts übermäßig bedrohlich. Hohe Bedrohung zeigt, dass das Problem die Deutung der Ergebnisse ist, nicht die Märkte und nicht einmal das Trading selbst.
+- Oft stört der Ton des Selbstgesprächs den Handel, nicht nur sein Inhalt.
+- Man ist der eigene Trading-Coach, und die Frage ist nur, ob dieses Coaching bewusst und konstruktiv oder automatisch und zerstörerisch läuft.
+- Geführte Imagination steht für tatsächliche Erfahrung und hat ungewöhnliche Kraft, emotionale Reaktionen zu erreichen.
+- Tag für Tag geübt, besonders nachdem negative Gedanken unterbrochen wurden, lehrt die Imagination, positiver mit sich zu sprechen.
+- Eine Variante besteht darin, so mit sich zu reden, wie man einen Menschen unterstützen würde, der einem wichtig ist.
+- Auch sehr volatile und wütende Trader finden dabei fürsorgliche Botschaften.
+- Ein Muster ändert sich weniger wahrscheinlich, wenn man es innerlich mitträgt und nicht wenigstens mäßig unter seinen Folgen leidet.
+- Umrahmen kann ein negatives Muster nicht beschönigen, sondern das Unbehagen verschärfen, um die Motivation zur Änderung zu wecken.
+- Ein zu änderndes Muster zu personalisieren erhöht die Motivation und hilft, sie zu halten.
+- Stellt man sich vor, die am wenigsten gemochte Person sage das schlimmste eigene Selbstgespräch, wird das Zurückdrängen leichter.
+- Nicht jede wirksame Imagination ist visuell; eine Denkweise mit einem Körperzustand zu verbinden lässt den Körper den Geist beeinflussen.
+- Positives Denken ist hier konstruktives Denken und nicht notwendig optimistisches Denken.
+- Sich zu sagen, man sei der beste Trader und werde so viel Geld machen, ist Wahn, verstärkt unrealistische Erwartungen und bereitet Enttäuschung vor.
+- Automatische Gedanken werden mit emotionaler Kraft beantwortet, weil das emotionale Erleben des Widerspruchs die neuen Muster festigt.
+- Emotionales Material wird tiefer verarbeitet als gewöhnliche Gedanken, und ein nur ruhiger rationaler Widerspruch trägt diese Kraft nicht.
+- Deutlicher Fortschritt setzt voraus, dass die Zeit im Selbstcoaching die Zeit im negativen automatischen Denken übersteigt.
+- Ein verbreiteter Mythos ist, man müsse hart zu sich sein, um die Motivation zu halten.
+- Ein einwöchiges Experiment, jeden Tag bewusst konstruktiv zu bleiben, kann Konzentration und Handelsprozess verbessern, wenn das negative Muster aufgegeben wird.
+- Es ist schwer, sich von Märkten gestresst zu fühlen, wenn das eigene Risiko unter Kontrolle ist.
+- Die Frage, was ein Mentor oder ein guter Coach jetzt sagen würde, ist ein Einstieg ins konstruktive Umrahmen, weil diese Stimmen oft verinnerlicht werden.
+- Behaviorale Methoden bauen Fertigkeiten im Hier und Jetzt auf und erkunden nicht vergangene Konflikte.
+- Sie sind besonders stark bei Angst, Ärger und Frustration und helfen bei Leistungsdruck und impulsivem Verhalten.
+- Häufiges Üben und Anwenden auf neue Situationen ist entscheidend, damit die behaviorale Arbeit haften bleibt.
+- Exposure-Methoden hält der Autor für die nützlichsten im Coaching-Arsenal.
+- Positive Verstärkung verknüpft etwas Günstiges mit einer Reizlage, bis die Reaktion Gewohnheit ist.
+- Negative Verstärkung stärkt die Bindung durch das Entfernen einer negativen Folge, nicht durch das Eintreten von etwas Positivem.
+- Viele zerstörerische Handelsverhalten entstehen aus Schmerzvermeidung, und diese formt Handlungsmuster ebenso wirksam wie Lust.
+- Kontingenzen zwischen Situation und Reaktion werden schneller und tiefer gelernt, wenn starke Emotion sie begleitet, und eine einzige traumatische Episode kann lähmen.
+- Die schlimmsten Handelsentscheidungen sind oft der Versuch, die schmerzhaftesten Emotionen loszuwerden, etwa Verlustschmerz, Langeweile oder die Hilflosigkeit der Unsicherheit.
+- Es ist unmöglich, emotional stabil zu bleiben, wenn die Schwankungen von Gewinn und Verlust stark vergrößert werden.
+- Je größer die finanziellen Schwankungen im Schnitt, desto größer die emotionalen und desto größer das Potenzial für konditionierte Reaktionen, die den späteren Handel stören.
+- Psychologisch sind überzogene Gewinne ebenso problematisch wie überzogene Verluste.
+- Bestrafung scheitert, weil sie das richtige Verhalten nicht vormacht; wer das Falsche bestraft, lernt Angst und nicht notwendig etwas Positives.
+- Viele halten die Arbeit am Handel nicht durch, weil sie darin wenig positive Verstärkung finden.
+- Vorweggenommene Verstärkung stellt sich die positiven Folgen des richtigen Handelns vor; das Verweilen bei gefürchteten Szenarien ist vorweggenommene Bestrafung und untergräbt die Selbstwirksamkeit.
+- Was exzellente von durchschnittlichen Tradern trennt, sind oft nicht die Ideen, sondern was sie mit denselben Ideen tun.
+- Viel Lernen ist zustandsabhängig, und unter Zeitdruck entsteht Tunnelblick mit impulsiven Trades auf die jüngste Preisaktion.
+- Tiefes, rhythmisches Atmen dämpft extreme Emotion von Überkonfidenz bis Angst, weil man schwer zugleich beschleunigt und erregt sein kann.
+- Wenn hoch emotionale Ereignisse die ausdrückliche Verarbeitung umgehen, ist man für Konditionierung am verwundbarsten.
+- Fühlt sich der Markt chaotisch an, wird die Größe vorübergehend gesenkt; mit wenig auf dem Spiel ist Panik schwer, und wer das Risiko kontrolliert, kontrolliert die emotionalen Reaktionen.
+- Vorweggenommene Verstärkung visualisiert vor der Eröffnung Setup, Ausführung und die Zufriedenheit einer guten Entscheidung und erleichtert so, das Gelernte in Echtzeit zu tun.
+- Das Verweilen bei gefürchteten Szenarien ist vorweggenommene Bestrafung, untergräbt die Selbstwirksamkeit und lässt Gelegenheiten aus.
+- Eine Reiz-Reaktions-Verbindung erlischt, wenn sie nicht verstärkt wird; negative Muster lassen sich verlernen, indem ihre Verstärkung entzogen wird.
+- Konfrontation mit dem Auslöser ist für den Autor die behaviorale Methode von größtem Wert für Trader, weil sie fehlerhafte Auslöser umprogrammiert.
+- Die Vermeidung der negativen Erfahrung wird selbst zum Verstärker, und eine Angst ist nicht zu überwinden, wenn man ihr nachgibt.
+- Die Übung beginnt in der Regel mit realistischer Vorstellung und geht zur realen Konfrontation über, gekoppelt an einen Zustand, der mit dem schlechten Handel unvereinbar ist.
+- Die Bewältigungsfertigkeit wird zuerst gelernt, etwa eine Woche täglich tiefes Atmen und Muskelentspannung, bis wenige Atemzüge genügen; anfangs dauert das etwa 20 Minuten, später 15, dann 10.
+- Ein Szenario wird so oft vorgestellt, bis es keine Angst mehr auslöst, erst dann kommen stressreichere Varianten, und nicht aufgehört wird vor den schlimmsten Ängsten.
+- Bei Anspannung wird die Vorstellung eingefroren, bis die Ruhe zurück ist, und dieselbe Szene wird wiederholt, bis sie ohne Einfrieren durchläuft.
+- Reale Konfrontation beginnt mit kleiner Handelsgröße und steigert bei Erfolg bis zur vollen Größe; wiederholte Erfahrungen von Sicherheit sind nötig.
+- Aufregung über Buchgewinne ist der erste Schritt zur Panik, wenn diese Gewinne bedroht sind.
+- Sorge untergräbt Vertrauen, stört die Konzentration, führt zu impulsiven Entscheidungen und ist selten produktive Problemlösung.
+- Sorgen über kleine Dinge maskieren meist größere; was besorgt wird, ist gewöhnlich nicht das Erschreckendste, sondern eine Ablenkung davon.
+- Den schlimmsten Fall zu visualisieren und den Umgang damit zu proben ist konstruktiv; Sorge selbst verstärkt Hilflosigkeit.
+- Abstraktes Denken über einen Verlust erzeugt selten starke Emotion; lebendige Imagination wirkt als Stellvertreter der Wirklichkeit.
+- Biofeedback der Herzratenvariabilität verlangt, die Mehrheit der Werte mindestens fünf Minuten ununterbrochen in der höchsten Klasse zu halten.
+- Biofeedback im laufenden Handel erkennt das Verlassen der Leistungszone oft, bevor es bewusst wird.
+- Mit wenig auf dem Spiel ist Panik schwer, und wer das Risiko kontrolliert, kontrolliert die emotionalen Reaktionen.
+- Am Bildschirm zu kleben und einen längerfristigen Trade Tick für Tick zu verfolgen ist ein Signal tieferer Zweifel, etwa dass die Grundidee falsch ist.
+- Junge Trader erleben oft mehr Stress nach Heirat, Kindern oder einem Hauskauf, weil die finanziellen Verpflichtungen Sorgen mitbringen.
+- Die Variabilität der Renditen ist tendenziell mit der Variabilität der Emotionen korreliert.
+- Die Führung des Pfads der Gewinn- und Verlustkurve ist entscheidend für das emotionale Selbstmanagement.
+- Das Niveau des Portfoliorisikos soll zum Niveau der persönlichen Risikotoleranz passen.
+- Wer weiß, was das Handelsgeschäft wahrscheinlich verdient und verliert, kommt mit mageren Zeiten besser zurecht und wird nicht übermütig, wenn es gut läuft.
+- Chris Czirnichs externer Beobachter, ein Begriff aus Steenbargers erstem Buch, erlaubt, sich selbst beim Handeln zu sehen und aus der Perspektive eines Lehrers einzugreifen.
+- Dieser Beobachter ist von Emotionen nicht berührt, führt auch in einem schnellen Markt und ist die klare Stimme, an die man sich immer wenden kann; man kann ihn überstimmen.
+- Wer sich selbst oder den eigenen Methoden nicht vertraut, findet nicht die emotionale Widerstandskraft, um Verlustphasen zu überstehen.
+- Panik lässt die Instinkte übernehmen, und diese Instinkte verursachen mit Sicherheit den größtmöglichen Schaden am Konto.
+- Das Unterbewusstsein eines diskretionären Traders gibt keine klaren Anweisungen, sondern spricht über Gefühle.
+- Wer die Kraft des Unterbewusstseins nutzen will, muss lernen, den Gefühlen zuzuhören; dafür braucht es viel Bildschirmzeit und die Exposition gegenüber möglichst vielen Situationen.
+- Jason Goepfert: Erfolgreiche Trader werden zeitweise emotional, lassen das aber nie in die Risikokontrolle sickern; kein einzelner Trade darf sie oder ihre Karriere versenken.
+- Emotional zu sein ist zulässig; unzulässig ist, dass Emotionen das Risikomanagement verändern.
+- Die Aufzeichnung der Gefühle vor früheren Trades zeigte ihm, dass er auch vor Gewinntrades ängstlich war; die aktuelle Angst ist damit kein verlässlicher Hinweis, den Trade auszulassen.
+- Der erste Schritt gegen emotionale und kognitive Erregung ist die Kontrolle der körperlichen Erregung; wer voller Stress und Sorgen ist, trägt sie in den Markt, ein ruhiger Geist lässt den Markt zu sich kommen.
+- Mike Bellafiore: Den Geist zu beruhigen ist eine erlernte Fertigkeit und nicht nur ein Vorsatz, sich besser zu konzentrieren; 15 bis 30 Minuten tiefes Atmen am Tag bauen die Fertigkeit auf und erhalten sie.
+- Steve Spencer lehrt diese Atmung den neuen Händlern am Proprietary-Desk.
+- Wer einen offenen Trade feiert oder betrauert, interpretiert die angebotenen Marktdaten nicht mehr, sondern feuert die eigenen Positionen an; unter den erfahrenen Händlern gibt es intraday kein Feiern.
+- Larry Fisher nutzt das Journal, um mit seinen Emotionen im Einklang zu bleiben, sowohl wenn der Handel gut läuft als auch wenn er schlecht läuft.
+- Ein ruhiger Geist braucht jeden Tag eigene Zeit und wird mit der Erfahrung leichter: der Raum ist ohne Ablenkung und Lärm, der Körper ganz still, die Aufmerksamkeit auf einen neutralen Reiz gerichtet, die Atmung sehr tief und langsam.
+- So lassen sich Angst, Gier, Anxiety und Überkonfidenz ausblenden, während die Konzentration hoch bleibt.
+- Die besten Praktiken und Umgebungen nützen nichts, wenn man nicht in einem Zustand ist, sie zu gebrauchen.
+- Der Autor startet den Tag mit körperlicher Bewegung und Biofeedback, um ruhige Konzentration als Weg zu Energie und Fokus zu halten.
+- Wer den Tag erschöpft und abgelenkt beginnt, wird im Handelsverlauf voraussichtlich noch müder und zerstreuter.
+- Vorbereitung ist zum einen das Studium des Marktes und zum anderen, sich selbst in einen körperlichen und kognitiven Zustand zu bringen, der die Leistung maximiert.
 
 ## Funktionsweise
 
@@ -133,12 +333,87 @@ aktualisiert: 2026-12-13
 - Fällt der Kurs nach dem ersten Kauf, sorgen sich die meisten, Mr. Market wisse mehr als sie oder die ursprüngliche Einschätzung sei falsch. Es ist leicht, in Panik genau zur falschen Zeit zu verkaufen. War das Papier beim Kauf ein Schnäppchen, wäre der rationale Weg, mehr zu kaufen.
 - Gier zeigt sich als unangebrachter Optimismus oder als Selbstzufriedenheit angesichts schlechter Nachrichten und verschiebt den Fokus von langfristigen Zielen auf kurzfristige Spekulation.
 - Hohe Gier lässt New-Era-Denken aufkommen, das erklärt, warum dieses Mal anders sei. Konservative Annahmen werden revidiert, um immer höhere Preise zu rechtfertigen, und eine Manie kann entstehen. Kurzfristig ist Widerstand psychologisch und finanziell schwer, weil auf dem Papier viel verdient wird. Dann dreht die Manie in eine Verkaufspanik, Gier weicht der Angst, und die Verluste können enorm sein.
+- Pennebaker und Kollegen fanden, dass eine halbe Stunde am Tag Tagebuchschreiben oder lautes Sprechen Menschen half, mit belastenden emotionalen Umständen einschließlich Traumata und Krisen umzugehen. Implizite Gefühle explizit zu machen, zeigt sie aus anderen Winkeln und setzt sie in einen anderen Kontext.
+- Angst ist die adaptive Körperantwort auf wahrgenommene Gefahr. Gefahr kann von der Wahrnehmung abhängen und muss keine objektive Marktlage sein.
+- Negative Gedanken sind unvermeidlich. Die Frage ist, ob man sie kauft. Nicht die Leistungsgedanken selbst nehmen den Fokus, sondern die Identifikation mit ihnen.
+- Wer sich traumatisiert, erzeugt negative Erfahrung, ein Gefühl von Hilflosigkeit statt Meisterschaft und eine tiefe emotionale Verbindung zwischen Trading und Verlust statt zwischen Trading und Selbstwirksamkeit, und untergräbt so das Selbstvertrauen.
+- Ein Trader mit erschütternden Marktverlusten über zwei Jahre konnte danach den Optimismus nicht halten, der nötig ist, um normale Verluste durchzustehen. Das Versagen lag nicht als Trader, sondern als eigener Trading-Coach.
+- Eine Dimension des Copings ist Handlung gegen Reflexion: die einen profitieren vom sofortigen Anpacken, die anderen treten zurück, fassen sich, gewinnen Perspektive, denken Pläne durch oder befragen andere.
+- Die andere Dimension ist problembezogenes gegen emotionsbezogenes Coping. Die einen legen Gefühle beiseite, analysieren und lösen aktiv. Die anderen lassen zuerst Dampf ab, suchen Unterstützung und dämpfen negative Emotionen.
+- Der analytische Trader wird verletzt, wenn er ohne vorherige Reflexion und Planung Emotionen ablässt und Probleme frontal angeht. Wer von sozialer Unterstützung und Rückmeldung lebt, copet schlecht, wenn Entmutigung ihn von geschätzten Peers isoliert.
+- Gutes und schlechtes Coping sind Folgen von Handlungen. Ein gutes Beispiel ist, sich erst zu beruhigen und zu fokussieren, dann konkret Probleme zu lösen, Verluste zu Ende zu analysieren und positive Lernlektionen zu ziehen.
+- Schlechtes Coping beruhigt nicht, gibt sich selbst die Schuld, hängt einen zweiten schlechten Trade an, um den Verlust auszugleichen, analysiert die Verlierer nicht und wendet sich anderen Märkten, Instrumenten oder Setups zu. So wird aus dem Verlust nichts gelernt, und der Fehler kehrt wieder.
+- Der Zustandswechsel beim Zählen der Gewinne: kurz vom Schirm weg, den Blick auf etwas Nahes richten, ein paar tiefe Atemzüge. Danach fällt es leichter, vom P/L losgelöst den geplanten Verlauf zuzulassen.
+- Ein weiterer Zustandswechsel ist, vorübergehend wegzugehen und etwas Handelsfremdes zu tun, etwa dehnen, mit einem anderen Trader sprechen oder etwas essen oder trinken. Nach Verlusten hilft ein kurzer Gang ins Freie, mit frischer Perspektive zurückzukehren.
+- Wer den körperlichen Zustand ändert, ändert, wie er die Welt erlebt und Information verarbeitet.
+- Laut sprechen oder aufschreiben, was gerade gedacht und gefühlt wird, verschiebt vom Eintauchen zum Beobachten der eigenen Erfahrung. Wer sich über etwas anderes als das Management des aktuellen Trades sprechen hört, wird angestoßen, zum Markt zurückzukehren. Laut sprechen geht, während der Schirm weiter beobachtet wird.
+- Ein frustrierter Ton oder eine frustrierte Geste beim Einstieg, beim Führen oder beim Ausstieg ist das Signal, das Muster zu unterbrechen: die Atmung stark verlangsamen und darauf fokussieren, sobald praktikabel eine kurze Pause vom Schirm, und keine neuen Positionen, bis klar ist, warum die Frustration besteht, was sie über einen selbst oder den Markt sagt, und wie das in den Handel eingeht.
+- Der psychodynamische Kernsatz lautet, aktuelle Probleme seien Wiederaufführungen von Konflikten und Mustern aus vergangenen Beziehungen. Das Selbst ist das Ergebnis jahrelanger Verinnerlichung von Beziehungserfahrungen.
+- Positive, bestätigende Beziehungen werden als positives Selbstbild verinnerlicht. Negative, konflikthafte Beziehungen werden als negatives und zerrissenes Selbstgefühl verinnerlicht. Beziehungen dienen als Spiegel, und wir sind die Summe unserer bedeutenden Beziehungserfahrungen.
+- Bewältigungsstrategien, die Angst aus Beziehungskonflikten abwehren, können das Unbehagen fernhalten und in späteren Beziehungen und Lebenslagen dennoch veraltet sein. Werden die alten Gefühle ausgelöst, führen die veralteten Abwehren zu unerwünschten Ergebnissen.
+- Lester Luborsky nennt diese wiederkehrenden Themen core conflictual relationship themes: Gefühle aus der Vergangenheit, die defensive Reaktion und die negativen Folgen. Sie wiederholen sich über Situationen hinweg.
+- Körperliche Anspannung kann selbst eine Abwehr sein. Sie schneidet andere bedrohliche körperliche und emotionale Erfahrungen ab. Oft hält der Körper Gefühle außer Sicht und außer Acht.
+- Perfektionismus ist oft eine feindselige, ablehnende Selbstkommunikation, die sich als Drang nach Leistung tarnt.
+- Verdrängung hält Gedanken, Gefühle und Erinnerungen außerhalb des bewussten Gewahrseins, damit sie nicht beunruhigen. Ein verdrängter Konflikt bleibt ungelöst. Was unbewusst bleibt, lässt sich nicht überwinden.
+- Viele Trader nutzen den Körper, um den Geist zu verdrängen. Körperliche Anspannung bindet sie und beschränkt den körperlichen und emotionalen Ausdruck. Anspannung kann die Bewältigung sein: immer für Gefahr mobilisiert und eng unter Kontrolle. Dabei fehlt oft jede Einsicht in Grad und Art der emotionalen Belastung.
+- Es ist schwer, die subtilen Hinweise von Trading-Ahnungen wahrzunehmen, das implizite Wissen aus Jahren der Mustererkennung, wenn der Körper vor Anspannung und sogar Schmerz schreit.
+- Abwehren zu begegnen heißt, die Abwehr aufzuhalten, die Muskeln bewusst zu lockern, den Fokus nach innen zu wenden, vor dem Bildschirm zu bleiben und die bedrohlichen Gefühle einfach zu erleben. Der Kontakt mit verdrängten Gedanken, Gefühlen und Impulsen bringt ein frisches emotionales Gewahrsein. Wer neu fühlt, sieht oft auch neu.
+- Übertragung heißt, Konflikte aus der Vergangenheit in den gegenwärtigen Tag zu verschieben. Trader vermenschlichen Märkte als gefährlich, hinter ihnen her, gezinkt, als Schatztruhen, Spielplätze oder komplexe Rätsel. Auf die Märkte werden die Eigenschaften projiziert, mit denen man am meisten ringt.
+- Was an den Märkten am meisten frustriert, ist am ehesten etwas, das schon in der Vergangenheit und wahrscheinlich in Beziehungen frustriert hat. Man hat eine Beziehung zu den gehandelten Märkten und stattet sie mit denselben Eigenschaften aus, die die persönlichen Beziehungen plagen.
+- Die Veränderung lässt sich als Folge fassen: wiederkehrende Problemmuster erkennen, sich mit ihren Kosten und Folgen verbinden, erkennen, wogegen die Muster sich wehren, Erfahrungen besonders in Beziehungen schaffen, um dem Ausgewichenen zu begegnen, und diese Erfahrungen über verschiedene Beziehungen wiederholen, damit neue Bewältigung verinnerlicht wird.
+- Working-through heißt, nach den ersten Veränderungen den Prozess über viele Situationen zu wiederholen. Wiederholung wirkt gegen Rückfall und zementiert reife Wege, mit Kernkonflikten umzugehen.
+- Schemas sind nicht nur Gedankensammlungen, sondern Komplexe aus Gedanken, Gefühlen und Handlungstendenzen.
+- Automatische Gedanken sind die gewohnheitsmäßigen Denkweisen, die aus den Schemas folgen. Ein Schema verletzlichen Selbstwerts kann auf einen Marktverlust mit Niedergeschlagenheit und Depression und mit dem Gedanken antworten, man werde nie Erfolg haben. Das sind keine objektiven Einschätzungen, sondern automatische gelernte Reaktionen.
+- Die stärksten Gefühle spiegeln die am tiefsten sitzenden Denkmuster und die Kernschemas: Gerechtigkeit, es sei gearbeitet worden und deshalb sei Geld zu verdienen, Katastrophe, es wäre schrecklich, wenn der Trade nicht aufginge, Sicherheit, man könne nicht handeln, der Markt sei zu gefährlich, Selbstwert, man sei ein völliger Fehlschlag, und Zurückweisung, man sehe aus wie ein Narr, wenn man daran scheitere.
+- Negative Denkmuster sind gelernte Gewohnheiten. Die kognitive Arbeit besteht darin, sie zu verlernen und durch konstruktivere Verarbeitung zu ersetzen.
+- Automatische Gedanken treten nicht nur in den Geist ein, sie übernehmen ihn. Veränderung braucht die anhaltende Motivation, die Kontrolle über den eigenen Geist zu behalten. Es genügt nicht, sie zu beobachten. Man muss das Entsetzen spüren, Geist und Verhalten buchstäblich nicht mehr zu kontrollieren.
+- Thought-Stopping ist die bewusste Anstrengung, einen Gedankenzug zu stoppen, während er läuft. Der Befehl Stopp unterbricht das Automatische und gibt Zeit, sich zu beruhigen und den Fokus zu wechseln. Je kräftiger das Stoppen, desto erfolgreicher die Unterbrechung.
+- Anfangs ist Thought-Stopping an einem Handelstag viele Male nötig. Später genügt die Erinnerung, da geht es schon wieder, und die Unterbrechung selbst wird zur positiven Gewohnheit.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Zwei Thermometer nebeneinander, eines für die Frustrationstemperatur und eines für die Konfidenz, liegen an der Trade-Station und werden in jeder Session markiert. Bei höchster Frustration und zugleich höchster Überkonfidenz fallen die schlechtesten Entscheidungen, und die Handelsprinzipien werden verletzt.
+- Ist die Frustrationstemperatur erhöht, ein paar Minuten vom Bildschirm weg, die Atmung besonders tief und langsam, die Aufmerksamkeit auf Musik, eine Vorstellung oder ein Bild geheftet. Mit Übung geht das in wenigen Minuten und unterbricht störende Muster, bevor sie zu schlechten Entscheidungen führen.
+- Biofeedback mit computerbasierten Anwendungen gibt Echtzeit-Rückmeldung darüber, ob der veränderte Zustand gehalten wird.
+- Vor Handelsbeginn 15 Minuten bequem sitzen, langsam und rhythmisch aus dem Zwerchfell atmen und die Aufmerksamkeit auf leise Instrumentalmusik über Kopfhörer halten. Wandert der Geist, zurück zur Musik. Danach bei gleicher Atmung je eine Leistungsorge aufrufen und wieder zur Musik zurücklegen, optional als Bild, negativen Gedanken als Müll in einen Eimer zu werfen.
+- Wer sich während des Tradings beim Denken an den P/L ertappt, wie viel er verdient oder verliert, nimmt eine kurze Auszeit: ein paar tiefe rhythmische Atemzüge und aussprechen, was er gerade am Markt sieht. Das Ziel ist Marktfokus, nicht Selbstfokus. Das wiederholte Koppeln von Ruhe mit intensivem Marktfokus macht ein Gewohnheitsmuster, in dem der Körper den Geist in Schach hält.
+- Trigger sind Leistungsgedanken und Sorgen, die typischerweise während des Tradings eindringen, etwa Sorgen um die Profitabilität oder Aufregung über erwartete Gewinne. Alles, was einen während des Tuns darüber nachdenken lässt, wie gut oder schlecht man abschneidet, kann aus der Zone drängen.
+- Der selbstbewusste Trader kann einem Stop-Loss-Niveau ins Auge sehen und weiß, dass er in Ordnung ist, wenn es ausgelöst wird. Er weiß, dass Verlust Teil des Spiels ist und dass manche der besten Marktinformation aus guten Trade-Ideen kommt, die nicht aufgehen.
+- Selbstvertrauen lässt sich aufbauen, indem man darauf achtet, wie man handelt, wenn man im Loch ist: einen Verlusttrade nicht vorzeitig verlassen und ihn nicht so weit gegen sich laufen lassen, dass ein Trauma entsteht.
+- Jeder geplante Verlust ist eine Erfahrung von Kontrolle. Jeder Drawdown, aus dem man sich zurückkämpft, ist eine Erfahrung von Meisterschaft und verstärkt die emotionale Widerstandskraft.
+- Verlusttrades und Verlustperioden sind die eigene Feuerprobe. In der Ranger School setzt die Army Rekruten den härtesten körperlichen Bedingungen aus. Wer das Training abschließt, hat die tiefe Überzeugung, jede Kampfbedingung handhaben zu können.
+- Vor dem Handel 15 Minuten mit langsamer Zwerchfellatmung und leiser Instrumentalmusik einen Punkt der Konzentration halten, dann absichtlich die größten Leistungsorgen aufrufen und wieder ablegen. Ein paar Minuten täglich trainieren die Kontrolle über negative Gedankenmuster und die Rolle des Beobachters.
+- Wer sich während des Tradings beim Denken an den P/L ertappt, nimmt eine kurze Auszeit mit tiefen rhythmischen Atemzügen und spricht aus, was er gerade am Markt sieht. Das Ziel ist Marktfokus, nicht Selbstfokus.
+- Eine der wirksamsten Maßnahmen gegen Leistungsangst ist, die schlimmsten Handelstage genau zu verfolgen und bewusst in Lernerfahrungen zu verwandeln. Verlieren wird dann Gelegenheit zum Selbstcoaching, nicht nur ein Fehlschlag.
+- Während des Tages, oder der Woche, wenn Positionen typischerweise über Nacht gehalten werden, mindestens eine sehr solide Idee oder ein Setup benennen, das kein Geld gebracht hat. Kurze Pause, die Botschaft des Marktes oder des eigenen Handels herausfinden, den folgenden Handel anpassen.
+- Kennt man Dauer und Tiefe der typischen Slumps und akzeptiert man sie als normalen Teil, können sie keine Leistungsangst erzeugen. Einen sich entfaltenden Slump zu erkennen, den Handel zu kürzen und die Vorbereitung zu erhöhen, minimiert den Drawdown.
+- Ist das Stop-Niveau gesetzt, wird das Worst-Case-Szenario lebhaft visualisiert: wie man sich fühlen und reagieren würde und was der nächste Schritt einschließlich eines möglichen nächsten Trades ist. Resilientes Verhalten wird mental geprobt, bis diese Rolle mehr zum Eigenen wird.
+- Die Positionsgröße kann die eigene Resilienz vorgeben. Die Frage, wie es sich anfühlt, ausgestoppt zu werden, bestimmt die Größe, sodass der Zustand unabhängig vom Ausgang günstig bleibt. Zu wenig Risiko bis zum ungesund risikoaversen Extrem kann die möglichen Erträge stark mindern. Maßgeblich sind die Grenzen der eigenen Resilienz.
+- Eine Coping-Checkliste als Teil des täglichen Journals macht auf Verhaltensmuster aufmerksam, die sich für die nächste Marktaufgabe ausbauen lassen. Wer festhält, wie er copet, wenn er gut handelt, baut ein mentales Modell, das in schwierigen Zeiten als Skript dient.
+- Erfahrene Trader denken Renditen in Prozent, nicht in absoluten Dollar. Beispiele sind, das Risiko zu kürzen, wenn das Jahr 5 Prozent im Minus ist, und das Risiko eines Trades auf 25 Basispunkte, also 0,25 Prozent des Portfoliowerts, zu begrenzen. In Prozent fühlt sich ein Verlust von 20.000 Dollar auf 2.000.000 Dollar nicht wesentlich anders an als 500 Dollar auf 50.000 Dollar.
+- Das Selbstgespräch ist das Selbstcoaching. Die Dynamik dieser Beziehung dient als Spiegel, und man verinnerlicht, was zurückgeworfen wird.
+- Das Schlimmste als eigener Coach ist, die Stimme einer früheren Figur zu wiederholen, die zu den zerstörerischen zyklischen Konflikten gehörte. Wie man sich selbst behandelt, kann Teil genau des Musters sein, das geändert werden soll.
+- Ist die Stimme des Selbstcoachings von Frustration geprägt, entsteht eine Beziehung zu sich selbst, die mit der Zeit Motivation und Zuversicht raubt. Viele glauben, sich zum Erfolg zu schieben, und spielen nur kritische, feindselige Stimmen aus früheren Beziehungen nach.
+- Sich vor dem Handelstag selbst anzusprechen, Pläne und Ziele der Sitzung zu betonen, die Ansprache aufzunehmen und mittags anzuhören, macht den Rückfall in Negativität schwerer, weil das Selbstgespräch ausdrücklich wird und aus der Sicht eines Zuhörers geprüft wird.
+- Die Fragen lauten, welche Gefühle man abhält, während die Muskeln spannen, und was man vermeiden will, indem man andere beschuldigt oder vom Bildschirm weggeht.
+- Wer hasste Eigenschaften auf die Märkte projiziert, spaltet sich. Ein Teil bekämpft den Handelsprozess, ein Teil versucht, darin zu bleiben. Abgelenkt und geteilt nimmt man Muster und Wechsel der Märkte schlechter wahr.
+- Bei Trading-Schwierigkeiten Größe und Risiko zu senken, gibt einen sicheren Rahmen, Marktprobleme direkt und konstruktiv anzugehen statt mit Abwehr. Geplantes und regelgeleitetes Trading erzeugt Erfahrungen von Kontrolle. Weniger Risiko erzeugt Erfahrungen von Sicherheit.
+- Die Angst so zu lenken, dass sie den Plan nicht entgleist, kann heißen, mit einem Kollegen zu sprechen, sich zu beruhigen oder im Journal Beobachter der Angst zu bleiben statt der, der in ihr versinkt.
+- Wer die alte Abwehr verweigert, sichert sich ein psychologisch hilfreiches Ergebnis. Entweder wird das Ziel erreicht, oder der Stop liegt am vorbestimmten Niveau, und der Verlust war nicht so schlimm.
+- Die Frage lautet, ob man auf die Lage reagiert, wie sie wirklich ist, oder auf das, was man sich über die Lage sagt.
+- Aufzuschreiben, was man einem anderen Trader sagen müsste, damit er so reagiert wie man selbst gerade reagiert hat, kommt dem Output der kognitiven Schemas nahe. Die Wahrscheinlichkeit ist hoch, dass genau das zu sich selbst gesagt wird, etwa man sei nichts wert, es sei alles die eigene Schuld, man werde das Geld verlieren oder man könne nicht gewinnen.
+- Gedanken, in denen ich oder mir vorkommt, werden unterbrochen. Beim Blick auf die Märkte soll die Aufmerksamkeit nicht auf dem Selbst liegen, weder übermäßig positiv noch übermäßig negativ. Sobald ich oder mir erscheint, werden die Augen geschlossen, tief geatmet, die Muskeln gelockert und die Aufmerksamkeit auf die Märkte gewendet. Die Erinnerung lautet, es gehe nicht um mich.
+- Reframing setzt ein Problemmuster in einen anderen Kontext, damit es neu gesehen und neu beantwortet werden kann. Oft liegt unter einer Schwäche eine Stärke. Neuheit ist ein zentrales Element jeder Veränderung.
+- Der Ton des Selbstgesprächs, nicht nur sein Inhalt, stört das Trading oft. Was sich von innen wie Sorge anfühlt, klingt als Gespräch eines anderen wie Feindseligkeit. Kein wirklicher Freund würde so sprechen. Stellt man sich vor, dieselben Sätze einem Freund zu sagen, trägt das Skript nicht mehr.
+- Will man den eigenen Coach nicht, der einen heruntermacht, jeden Fehler belauert und mit düsteren Folgen droht, sondern einen, der das Beste herausholt, wird das Selbstgespräch so geführt, wie man mit einem geschätzten Kollegen in derselben Lage sprechen würde.
+- Brian Shannon geht vor der Eröffnung eine mentale Liste durch, wie er sich fühlt, etwa müde, ängstlich oder aufgeregt, um Schwäche zu erkennen, bevor Geld eingesetzt wird, und er visualisiert die Reaktion auf Bedingungen, die er als normal oder als anormal ansieht.
+- Michael Seneadza beschreibt, dass Trading in the Zone von Mark Douglas die Lücke schloss zwischen dem Wissen, Handel sei ein Spiel von Wahrscheinlichkeiten, und dem, was er im Trade tatsächlich tat.
+- Er hört die CD Trader Affirmation von www.DayTradingCourse.com/cd/, etwa 30 Minuten vorgelesene Affirmationen, mindestens zweimal pro Woche, meist unter der morgendlichen Dusche, damit die Psychologielektionen sitzen bleiben.
+- Steenbarger war kein Anhänger von positivem Denken, findet aber schlüssig, dass die Lektionen wiederholt werden müssen, statt nur gelesen und abgelegt zu werden.
+- Trevor Harnett: handelt man eigenes Geld ohne einen Risikomanager im Nacken, braucht es Disziplin, sonst ist es eine Frage der Zeit, bis das Konto hochgeht und keine Erholung mehr möglich ist.
 
 ## Regeln und Kriterien
 
@@ -176,6 +451,8 @@ aktualisiert: 2026-12-13
 - Je stärker man manuell in das System eingreift und seine Entscheidung übersteuert, desto schlechter kann die Performance werden.
 - Der Drang, manuell einzugreifen, ist stark, wenn zu viel freie Zeit bleibt; andere Tätigkeiten während des Handelstags sind dann wichtig.
 - In extremen Situationen können die großen Ausschläge der Intraday-P&L den Blick fesseln und dazu verleiten, Positionen manuell zu schließen.
+- Der kurze Distress-Fragebogen bewertet auf einer Skala von 1, selten oder nie, bis 5, die meiste Zeit, wie oft Nervosität oder Angst, gedrückte Stimmung, Frustration oder Ärger, Schuld oder Selbstvorwurf, Alkohol oder andere Substanzen, Streit, Erschöpfung, Schlafprobleme, Kopf-, Magen- oder Muskelspannung sowie Sorgen oder negatives Denken Arbeit oder Beziehungen stören. Schon ein einzelner Wert von 4 oder höher verdient Aufmerksamkeit und gegebenenfalls fachliche Beratung, besonders wenn das Problem länger als ein Jahr besteht; mehrere Werte von 3 oder höher ebenfalls. Die Kapitel 4 bis 6 skizzieren kurze Therapietechniken vor allem für situative, nicht chronische Probleme.
+- Wirksame Bilder sind spezifisch, also ein bestimmter Markt, eine bestimmte Lage, bestimmte Preise und eine bestimmte Marktaktion, und dynamisch wie ein detaillierter Film, keine statische Momentaufnahme. Flache Bilder wecken das Coping nicht.
 
 ## Risiken und Grenzen
 
@@ -189,6 +466,20 @@ aktualisiert: 2026-12-13
 - Kleine Gewinne werden mitgenommen und die größeren Gelegenheiten gefadet, was zu Nettoverlusten führt.
 - Beginnt ein Trade zu stocken, entsteht starker psychologischer Zweifel.
 - Je länger der Trade nicht in die eigene Richtung vorankommt, desto länger sitzt man da und malt sich aus, was schieflaufen könnte.
+- Burnout entsteht, wenn die Anforderungen die Mittel übersteigen, mit ihnen umzugehen. Bei Tradern zeigt er oft fehlende Lebensbalance: so tief in den Handelsstress eingetaucht, dass Erholung, Soziales, Kreatives und Spirituelles verloren gehen. Kurze Phasen solcher Vertiefung sind möglich und manchmal nötig, auf Dauer beeinträchtigen sie.
+- Jack Brehm beschreibt Depression als motivationales Unterdrücken. Liegen bedeutsame Ziele in Reichweite, entstehen Optimismus und Energie. Liegen geschätzte Ziele außer Reichweite, unterdrückt die Natur die Motivation, weil verdoppelte Mühe bei unerreichbaren Zielen sinnlos wäre. Entmutigung bis zu milder Depression ist unangenehm, aber in dieser Funktion adaptiv.
+- Chronisch fehlende positive Emotionen können auf eine emotionale Störung wie Dysthymie oder auf Angststörungen deuten, die Freude und Lebenszufriedenheit verhindern. Dann ist Hilfe durch eine erfahrene, zugelassene Fachperson wichtig, oft sehr praktische Therapie, manchmal mit Medikation. Man muss nicht aktiv weinend, bettlägerig oder suizidal sein, um zu profitieren, wenn positive Emotionen chronisch fehlen.
+- Trader riskieren Kapital nach Schlafmangel, Burnout oder Ablenkung. Ein Olympionike käme nie in weniger als Bestform zum Wettkampf.
+- Um große Lebensübergänge herum Wohlbefinden besonders verfolgen: Geburt, Hauskauf, Umzug, Trennung, Todesfall, schwere Krankheit. Auch scheinbar glückliche Ereignisse können Leistungsdruck erhöhen und den Schlaf mindern. Adverse Änderungen der finanziellen Lage sind besonders schwer. Das Handelsrisiko wird reduziert, bis die Lage eingeordnet und angegangen ist.
+- Ein übermäßig großer Trade auf eine vielversprechende Idee kann die Resilienz überfordern. Schon eine normale, erwartbare Adverse Excursion erzeugt dann Stress über die verlorenen Dollar und verhindert, den Trade wirksam zu führen.
+- Wer sich in absoluten Dollar kalibriert, tut sich schwer, die Handelsgröße zu erhöhen, wenn das Portfolio wächst, und lässt beim Verkleinern Verluste laufen, weil sie absolut klein wirken.
+- Wie anders der P/L wäre, wenn die 5 Prozent der größten Verlusttrades aus schlechtem Handel wegfielen, nicht bloß aus einer falschen Idee, macht oft schon für sich einen großen Unterschied der Profitabilität.
+- Fehlen im Journal reichlich konstruktiv ausgedrückte Emotionswörter, fasst es Änderungen zusammen und motiviert sie nicht.
+- Am Handel wird gearbeitet, wenn Geld verloren wird, aber nicht, wenn Geld verdient wird. Gerade die guten Phasen sind die Zeit, die Stärken maximal bewusst zu nutzen.
+- Im aggressiven Szenario von Trader B, zehn ES-Kontrakte auf 20.000 Dollar, steigt die Variabilität der Tagesrenditen auf 5 Prozent.
+- Durchschnittliche Tagesschwankungen dieser Größe, besonders in einem Einbruch, beeinflussen die Psyche; ist der Trader erschüttert, kann aus der kleinen positiven Kante eine kleine negative werden.
+- Durch Hebel verstärkt kann dieses Konto leicht vollständig verloren gehen, obwohl die Handelsmethoden tragfähig sind.
+- Volatilität mit Gelegenheit gleichzusetzen und die Handelsgröße gerade dann zu erhöhen, wenn die Märkte volatiler werden, verstärkt die Schwankungen des Kontos stark und spielt mit den Emotionen der Trader.
 
 ## Beispiele
 
@@ -203,6 +494,8 @@ aktualisiert: 2026-12-13
 
 ## Unterschiedliche Quellenpositionen
 
+- Entgegen der Lehre der Vertreter des positiven Denkens hat Angst einen Nutzen. Sie erhält Veränderung aufrecht, so wie viele Alkoholiker die Nüchternheit aus Angst vor dem Schmerz der Folgen des Trinkens halten.
+- Viele Trader verwechseln Selbstvertrauen mit positivem Denken.
 
 ## Eigene Erkenntnisse
 

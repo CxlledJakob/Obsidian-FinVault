@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Risiko pro Trade
@@ -41,6 +41,23 @@ aktualisiert: 2026-11-29
 - Das maximale Kapitalrisiko jedes einzelnen Trades muss relativ klein sein. Drei Prozent auf einen Trade sind der akzeptierte Standard. Bei 20.000 Dollar verfügbarem Eigenkapital sind das 600 Dollar.
 - Jeder Trade ist als möglicher Verlierer anzunehmen. Nie mehr als ein kleiner Kapitalbetrag auf einen einzelnen Trade riskieren.
 - Ganns Grenze von 10 Prozent des Kontokapitals auf eine Position ist viel zu viel. Professionelle Trader riskieren nur einen sehr kleinen Betrag auf einen einzelnen Trade.
+- Man kontrolliert nicht, ob ein bestimmter Trade gewinnt oder verliert, aber wie viel man verliert und wie man es verliert.
+- Volle Größe, nachdem der Markt die Kurzfristbewegung schon gemacht hat, macht scharfe kurze Gegentrendbewegungen unerträglich und nimmt der Idee die Ausdauer.
+- Erfahrene Trader begrenzen das Risiko eines einzelnen Trades auf 25 Basispunkte, also 0,25 Prozent des Portfoliowerts.
+- Sie erwägen, das Risiko zu kürzen, wenn sie auf das Jahr 5 Prozent im Minus sind.
+- Feste Stops liegen näher am Einstieg als die Kursziele und sollen so ein günstiges Chance-Risiko-Profil jedes Trades sichern.
+- Die Frage, wie es sich anfühlt, ausgestoppt zu werden, kann die Größe und damit das Risiko des Trades vorgeben, sodass der Zustand unabhängig vom Ausgang günstig bleibt.
+- Zu wenig Risiko bis zum ungesund risikoaversen Extrem mindert die möglichen Erträge stark.
+- Bei einer relativ ungetesteten Idee wird kleiner gehandelt, weil ein größerer Trade die Wochenperformance einbeulen kann. Wer in Dollar statt in Prozent kalibriert, lässt beim Verkleinern Verluste laufen, weil sie absolut klein wirken.
+- Ist das Risiko ordentlich gemanagt, ist an einem einzelnen Trade oder einem einzelnen Handelstag nichts übermäßig bedrohlich. Hohe Bedrohung zeigt ein Deutungsproblem, nicht ein Problem des Marktes oder des Tradings selbst.
+- Bei Plänen, die auf gezeigten Edges gebaut sind, und bei ordentlicher Risikokontrolle hat Trading Belastungen, soll aber nicht von Distress erfüllt sein.
+- Dieselbe monetäre Risiko lässt sich mit weiteren Stops nehmen. Das durchbricht den Zyklus aus Angst vor Verlust, zu engen Stops, mehr Verlust in choppiger Bewegung und noch mehr Angst.
+- Ein Sicherheitsschema, das für die Bemessung und die Verlustbegrenzung nützlich sein kann, verzerrt, sobald Gefahr als jeder Rückgang von einem Equity-Hoch gilt und nicht als echter Kapitalverlust.
+- Jason Goepfert: Die strikte Regel lautet, dass kein einzelner Trade den Trader oder seine Karriere versenken darf, und Emotionen dürfen dieses Risikomanagement nicht ändern.
+- Ray Barros kürzt die Größe oder pausiert, wenn die Marktbedingungen nicht zum Plan passen, und senkt das Risiko, wenn die Ausführung im Ebb ist.
+- Der größte Teil des Risikos soll auf die Trades gelegt werden, die man am besten kann; außerhalb dieses Kerns wird das Risiko reduziert.
+- Einen falschen Trade schnell zu erkennen soll die durchschnittliche Größe der Verlusttrades unter der der Gewinner halten.
+- Chris Perruna zählt das Begrenzen von Verlusten und das Diversifizieren von Positionen zur Handelspraxis, ohne die es die weiteren Regeln nicht gäbe.
 
 ## Funktionsweise
 
@@ -68,9 +85,33 @@ aktualisiert: 2026-11-29
 - Ist jede Position volatilitätsangepasst, ist das Risiko je Unit genau bekannt. Der empfohlene Abstand dafür ist 2N.
 - Zu 25 Basispunkten Risiko gehören vor dem Trade mindestens 75 Basispunkte erwarteter Ertrag.
 - Der Stop setzt vor dem Trade eine festgelegte Verlustgrenze für den einzelnen Trade, damit kein Bias hineinkommt.
+- Die Unit-Sizing-Regel startet mit einer Einheit bei einem Maximum von drei. Ein definierter Stop-Loss sichert dann einen kleinen Verlust, weil die Größe ein Drittel des Maximums ist. Erst nach einem Lauf in die eigene Richtung und einem normalen Rücksetzer kommt eine zweite Einheit hinzu.
+- Nach einer Serie verlustreicher Tage die Größe kürzen und die Anstrengung auf die Trades mit der höchsten Wahrscheinlichkeit konzentrieren.
+- Der Stop-Loss ist der Plan für den einzelnen verlierenden Trade.
+- Das Risiko, das man je Trade zu tragen bereit ist, soll deutlich kleiner sein als das Belohnungspotenzial in den Gewinnzielen.
+- Der Tag beginnt mit Verlustgrenzen je Trade, mit denen man leben kann.
+- Bei häufigem Handel darf kein einzelner Verlust auf einem Trade verhindern, am Tag Geld zu verdienen.
+- Positionsgrößenregeln begrenzen das Risiko je Position und gehören zu den ersten Regeln, die zu verinnerlichen sind.
+- Steenbarger riskiert deutlich weniger als den Kapitalanteil, der seiner Zielrendite von im Schnitt einem Prozent im Monat entspricht, und will dabei nach Kosten über dem risikolosen Satz liegen.
+- Nur ein kleiner Teil des Kontos je Trade nimmt den akuten Bedarf, dass diese Position aufgeht, und die akute Bedrohung, wenn sie scheitert, und erhält so den Fokus auf dem Gesamtplan.
+- Um große Lebensübergänge herum wird das Handelsrisiko reduziert, bis die Lage eingeordnet und angegangen ist. Adverse Änderungen der finanziellen Lage sind besonders schwer.
+- Neue Ideen werden mit sehr kleinen Beträgen getestet, auf einem separaten kleinen Konto oder im parallelen Paper Trading, mit ausdrücklichen Stops und Entscheidungen über Aufstocken oder Reduzieren.
+- Höchstens ein Viertel des Kapitals geht zum normalen Hebel in eine einzelne Idee.
+- Mehrere Namen derselben Idee teilen sich dieses eine Viertel der normalen Kaufkraft.
+- Der Einstieg wird so gelegt, dass das Chance-Risiko günstig ist, und der Stop steht vorher fest.
+- Ein Trade mit hoher Wahrscheinlichkeit, dessen Verluste in den geplanten Grenzen bleiben, soll genommen werden, auch wenn eine unerwartete Nachricht den Stop auslöst.
 
 ## Risiken und Grenzen
 
+- Ohne Positionsgrößengrenzen wird der Stress eines gegenläufigen Trades eher zu Distress und beeinträchtigt Fokus und schnelle Korrekturen.
+- Pressing heißt unter anderem, zu groß zu handeln.
+- Große Wetten, um Interesse zu erzwingen, setzen übergroßen Verlusten und potenziellem Ruin aus. Das nötige Risiko steigt nach jeder Gewöhnung.
+- Langeweile lässt Positionen zu gewagt bemessen, um Aufregung zu halten.
+- Übergroße Verluste senken die Jahresrendite und können die Liebe zum Handel ruinieren.
+- Braucht der einzelne Trade Essen und Obdach, übernimmt Angst, sobald der Gewinn bedroht ist.
+- Vollständig in eine Idee zu gehen riskierte einen großen Kapitalbetrag auf ein einziges Setup.
+- Wer das Risiko unter Kontrolle hat, fühlt sich von den Märkten schwerer gestresst.
+- Weniger Hitze je Trade entstand, indem der Markt zum Trader kommen musste.
 
 ## Beispiele
 
@@ -83,6 +124,9 @@ aktualisiert: 2026-11-29
 - Die 15-Minuten-Ausführung senkt das Risiko auf 11,25 Punkte je Kontrakt gegen 24,25 Punkte auf 60 Minuten.
 - OIH: 4,93 Punkte Verlust auf beiden Units, Einstieg 136,93, Stop 132,00, der anfängliche Schutzstop wurde nicht angepasst.
 - EUR/USD: 18 Pips Kapitalrisiko beim zweiten Einstieg, 21 Pips Verlust beim ersten. Ein Pip hat je nach Losgröße einen anderen Wert. Gezählt wird deshalb in Pips.
+- Drei gleichzeitig in voller Größe gehandelte, hoch korrelierte Positionen verloren viel mehr, als der Trader sollte und als sein Plan vorsah. Er wurde ausgeblasen.
+- Die Prüfung der Größe je Trade-Idee statt je Position zeigte, dass er kleinere Einsätze nicht wirklich wollte und über die falsche Idee aufgebracht war, nicht über den Bruch der Risikodisziplin.
+- Die Positionsgröße zu verdoppeln, um einen verpassten Trade wettzumachen, endete im Beispiel nach einem Wirtschaftsbericht in einem panischen Verkauf mit einem Verlust von mehreren tausend Dollar und drehte einen guten Monatsanfang ins Minus.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -51,6 +51,13 @@ aktualisiert: 2026-12-13
 - Wer in dieselbe Richtung long geht wie der kürzere Durchschnitt, soll vorsichtig vorgehen.
 - Ein einzelner Fehlausbruch kann die Bedeutung einer Trendlinie erhöhen: am Gipfel 1987, markiert durch den Rechtspfeil, konnte der Preis nicht über der Linie halten und zeigte damit ihre Bedeutung als Widerstandsbereich.
 - Zu viele Brüche dieser Art würden die Bedeutung der Linie senken.
+- Märkte kehren häufiger zum Mittel zurück, als eine Normalverteilung erwarten ließe, und erzeugen dadurch viele falsche Trends.
+- Gerade wenn ein Markt zu trenden scheint, kehrt er um und schließt kaum verändert.
+- Wer Trends aufspringt, wird in diesen falschen Ausbrüchen zerhackt.
+- Dieselbe Struktur erzeugt große Bewegungen häufiger als bei Normalverteilung und nährt damit die Suche nach Trends.
+- Erfolgreiche Trades in choppy Phasen nutzen unter anderem Fehlausbrüche, liegen nahe den Rändern der Range und werden kürzer gehalten.
+- Dieselben Phasen nutzen auch echte Ausbrüche und die Rückkehr in die Range.
+- Verlusttrades liegen in der Mitte der Range, werden länger gehalten und drehen, bevor ferne Ziele erreicht sind.
 
 ## Funktionsweise
 
@@ -92,6 +99,7 @@ aktualisiert: 2026-12-13
 - Fehlt starkes und steigendes Volumen auf den nächsten Bars, ist es eine Falle nach oben oder es gibt kein Interesse, den Markt jetzt höher zu nehmen.
 - Der spätere Test einer schon gültig gebrochenen Decke auf niedrigem Volumen ist kein False Breakout, sondern der normale Rücktest eines echten Bruchs.
 - Es gibt keine feste Tickzahl für den klaren Abstand. Sie hängt von Urteil, Erfahrung und dem Preisverhalten des Instruments ab.
+- Die mentale Probe umfasst Fehlausbrüche ebenso wie Ausbrüche, mit bescheidenen Kurszielen und mit ruhiger Vorsicht nahe der Mitte der Range.
 
 ## Risiken und Grenzen
 
@@ -99,6 +107,7 @@ aktualisiert: 2026-12-13
 - Nennt man einen Trendindikator und ein Beispiel, wie er den Trend für einen beliebigen Markt oder Zeitrahmen definiert, zeigt der Autor zwei Beispiele, in denen er schnell versagte.
 - Auf jedes nachträglich gut gewählte Beispiel findet er schnell mindestens zwei, in denen der Trendindikator eine Trendumkehr nicht rechtzeitig erkannte.
 - Keine einzelne Technik, ob Trendlinie, Volatilitätskanal, Kreuzung gleitender Durchschnitte oder Momentum-Indikator, taugt für sich, die wahrscheinliche Trendrichtung einer künftigen Periode zu erkennen, auch wenn sie Teil eines umfassenden Plans sein kann.
+- Eine Kontertrend-Strategie läuft umgekehrt Gefahr, von einer Bewegung mehrerer Standardabweichungen ausgeblasen zu werden.
 
 ## Beispiele
 

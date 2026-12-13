@@ -213,6 +213,31 @@ aktualisiert: 2026-12-13
 - Kurzfristige Bewegungen gegen den Primärtrend sind oft schwach und erzeugen zahlreiche Whipsaws; auch der kurzfristige Händler braucht deshalb eine Meinung zum Primärtrend.
 - Anleger brauchen die Richtung des langfristigen Trends, um sich für die lange Frist richtig zu positionieren.
 - Perfektion ist an Finanzmärkten, deren Preise von der Psychologie bestimmt werden, nie erreichbar.
+- Zeiträume, die auf einen Monat, eine Woche und einen Tag gestiegen waren, wirken als klarer Aufwärtstrend, Zeiträume, die über alle drei gefallen waren, als klarer Abwärtstrend. Wer nach den Anstiegen kaufte, hätte deutlich schlechter abgeschnitten als die Marktdurchschnitte. Wer nach den Rückgängen verkaufte, hätte erheblich Geld verloren.
+- Die offensichtliche Trendstrategie scheitert, weil sie offensichtlich ist. Ist der Trend leicht erkennbar, sind die Momentum- und Trendfolger bereits an Bord. Sie drängen hinaus, wenn die Richtung dreht, und lassen jene mit Verlusten zurück, die auf das Offensichtliche gehandelt haben.
+- Große Bewegungen sind häufiger als bei einer Normalverteilung und nähren die Suche nach großen Trends.
+- Dieselbe leptokurtische Struktur erzeugt viele falsche Trends: der Markt scheint zu trenden, kehrt um und schließt kaum verändert.
+- Wer Trends aufspringt, wird in diesen falschen Ausbrüchen zerhackt.
+- Gewinntrades bis zum Ziel laufen zu lassen hatte ein junger Trader gelernt, bevor eine zu schnelle Größenerhöhung die Disziplin brach.
+- Dieselbe Idee trennt oft exzellente von durchschnittlichen Tradern: der eine nimmt nach einem Rücksetzer den kleinen Gewinn, der andere stockt auf.
+- Viele werden aus guten Trendtrades geschüttelt, wenn sie nicht verlieren wollen, statt Gewinne zu maximieren.
+- Aufregung über den laufenden Gewinn ist der erste Schritt zur Panik, wenn dieser Gewinn bedroht wird.
+- Steenbargers Intraday-Swing-Trades mit geplanter Haltedauer über einer Stunde sind trendfolgend und beruhen auf historischer Forschung zu den Chancen, Preisniveaus zu nehmen, die aus den Pivotpunkten des Vortags abgeleitet sind.
+- Seine Overnight-Trades sind ebenfalls trendfolgend und beruhen auf längerfristiger historischer Forschung, die einen Richtungskanten der Märkte zeigt.
+- Im Beispiel macht ein Trendfolger auf nur 40 Prozent der Trades Geld und reitet diese Gewinner für relativ große Gewinne im Vergleich zu den Verlierern.
+- Fällt diese Quote plötzlich auf 25 Prozent, kann ein hackiger, richtungsloser Markt die Ursache sein; gab es solche Phasen historisch schon, wird die Methode nicht zwingend gewechselt, sondern auf Märkte oder Tageszeiten mit größerer Gelegenheit fokussiert.
+- Die Rede, der Trend sei der Freund, hielt der Blog-Recherche nicht stand: nach Gewinn-Tagen, -Wochen und -Monaten folgten konsistent schlechtere Renditen als nach Verlustperioden.
+- Gleitende-Durchschnitts-Strategien sind nicht robust: seit 1980 betrug der Gewinn der nächsten 200 Tage im S&P 500 8,68 Prozent über dem 200-Tage-Durchschnitt und 7,32 Prozent darunter.
+- Muster, die in einem Bullenmarkt wie Trendfolge aussehen, können in einem Bärenmarkt vollständig verschwinden; wer sie mechanisch handelt, ist überdurchschnittlich oft hochgegangen.
+- Eine bedingte Fortsetzung beschreibt Rennie Yang: nach einem NYSE-Breitentag über 3:1, dem drei feste Tage folgen, lag der S&P in 25 von 30 Fällen zehn Handelstage später höher, 83 gegen 57 Prozent.
+- Ohne diese Bestätigung können dieselben einseitigen Breitentage Buying Climaxes sein und der Markt kurzfristig tiefer handeln.
+- Ist auf dieser Frist kein Unterschied zwischen starken und schwachen Tagen sichtbar, wird weder angenommen, dass Trends Freunde sind, noch werden Bewegungen automatisch gefadet.
+- Der Autor ist durch die Ergebnisse ein weniger naiver Trendfolger: steigende Märkte steigen nicht automatisch weiter durch, fallende stürzen nicht automatisch weiter ab.
+- Werkzeuge dafür, wann trendende Märkte Kraft gewinnen oder verlieren, halfen, Umkehren vorwegzunehmen.
+- Für manche Märkte setzen sehr starke Märkte die Stärke in der nahen Frist fort; schwächer steigende Märkte drehen eher.
+- Oft zeigt die Mehrheit der Fälle eine Gegentrend-Tendenz, und nur eine relative Handvoll sehr großer Bewegungen trendet.
+- Nach schwachen Tagen im S&P 500 waren die Folgerenditen am positivsten und nach starken Tagen am gebremstesten, also eher Gegentrend als Fortsetzung.
+- Die bedingte Fortsetzung sehr starker Märkte und die Umkehr schwächer steigender Märkte unterscheiden sich oft noch einmal von den Mustern der fallenden Tage.
 
 ## Funktionsweise
 
@@ -271,6 +296,10 @@ aktualisiert: 2026-12-13
 - Negatives Gamma wird immer mit dem Trend des Basiswerts angepasst, positives Gamma immer gegen den Trend. Mit dem Trend passen positives Gamma und seltene Anpassung oder negatives Gamma und häufige Anpassung. Gegen den Trend passen negatives Gamma und seltene Anpassung oder positives Gamma und häufige Anpassung.
 - Der rein theoretische Händler muss diese Wahl nicht treffen, weil es für ihn keinen Trend gibt. Für viele andere sind die Gewohnheiten, mit oder gegen den Trend zu handeln, schwer abzulegen.
 - Der vorherrschende Trend gilt als intakt, bis das Gewicht der Evidenz das Gegenteil beweist. Der wahrscheinliche Ausbruch wird in Richtung dieses Trends erwartet.
+- Im Trend wird auf einen Rücksetzer gewartet, bevor eingestiegen wird.
+- Längerfristige Trades werden auf Rücksetzern aufgestockt, solange sie in die richtige Richtung gelaufen sind und profitabel bleiben.
+- Das Ziel steht am Anfang und liegt so, dass das Gewinnpotenzial den akzeptierten Verlust übersteigt.
+- Ausgestiegen wird am Ziel oder am Stop und nicht beim ersten Rücksetzer aus Angst um den Buchgewinn.
 
 ## Risiken und Grenzen
 
@@ -294,6 +323,11 @@ aktualisiert: 2026-12-13
 - Die Past Performances von Rennpferden geben erhebliche Auskunft über die relativen Meriten und treffen oft den Sieger, aber nicht oft genug, um Wetten profitabel zu machen. Ebenso kann das Studium vergangener Kurse viel zeigen und doch nicht oft genug das liefern, was für Gewinn nötig wäre.
 - Präzise und vertrauenswürdige Chartsignale scheinen nur in weiten Abständen aufzutreten.
 - Es gibt keine allgemein bekannte Methode des Chartlesens, die über eine lange Zeit ununterbrochen erfolgreich war.
+- Regeln bremsen diese normale menschliche Tendenz. Eine einfache Gegenregel, nur zu kaufen, wenn der Markt über eine Spanne X gefallen ist, funktioniert im breiten Aktienmarkt im Durchschnitt überraschend gut.
+- Eine Gegenbewegung zur Trendrichtung riskiert, von einer Bewegung mehrerer Standardabweichungen ausgeblasen zu werden.
+- Trends ändern sich, zusammen mit den Teilnehmern, den Themen und den Niveaus von Volatilität und Risiko; Edges verschwinden.
+- Momentum-Handel von Technologieaktien in den späten 1990ern war erfolgreich, bis die Strategie nicht mehr zu den Marktbedingungen passte.
+- Ein Händler, dessen Strategien sämtlich den Aufwärtstrend eines Bullenmarkts brauchten, verdiente nichts mehr, als der Markt erst in eine seitwärts begrenzte Phase und dann in eine anhaltende Abwärtsbewegung ging.
 
 ## Beispiele
 

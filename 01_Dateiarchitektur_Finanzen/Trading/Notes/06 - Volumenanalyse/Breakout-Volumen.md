@@ -35,6 +35,10 @@ aktualisiert: 2026-12-13
 - Eine Aufwärtslücke verlangt Volumen deutlich über dem Durchschnitt, bei dramatischer Bewegung ultrahohes Volumen.
 - Eine weite Aufwärtskerze auf niedrigem bis durchschnittlichem Volumen, deren Spanne einer früheren Kerze mit deutlich höherem Volumen gleicht, ist keine echte Bruchbewegung.
 - Eine Power-Box im Equivolume-Chart ist hohes Volumen und weiter Preis und entspricht am Ausbruch aus der Stauung überdurchschnittlichem Volumen mit weiter Kerze.
+- Bricht der S&P-500-Future in den ersten 30 Minuten aus einer Range, hilft der Vergleich des Volumens dieser Halbstunde mit dem Durchschnitt derselben Halbstunde über die letzten 20 Tage zu sehen, ob die großen, marktbewegenden Teilnehmer dabei sind.
+- Das Volumen dieser Halbstunde korreliert positiv mit der Preisvolatilität und gibt ein relatives Maß für die Teilnahme großer institutioneller Händler.
+- Ob dieses Volumen mit der Marktrichtung zunimmt oder abnimmt, zeigt die institutionelle Teilnahme in Echtzeit.
+- Die Vergleichsreihe ist das Halbstunden-Volumen des E-mini S&P 500, gefiltert auf den Start der jeweiligen Halbstunde.
 
 ## Funktionsweise
 

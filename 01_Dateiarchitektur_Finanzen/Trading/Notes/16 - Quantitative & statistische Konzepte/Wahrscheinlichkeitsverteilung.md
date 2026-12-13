@@ -717,6 +717,12 @@ aktualisiert: 2026-12-13
 - Das Integral der Verteilungsfunktion gegen die Dichte vom Median bis unendlich ergibt 3/8. Mit der Seite unter dem Median folgt, dass Reversion in 75 Prozent der Zeit auftritt, unabhängig von der Form der Verteilung.
 - Der Anteil reversionärer Bewegungen ist keine Funktion der Verteilung der zugrunde liegenden Zufälligkeit. Unterschiede in echten Reihen zeigen Unterschiede der zeitlichen Struktur jenseits der Zufallskomponente.
 - Nähe zum Zentrum auf der Preisskala und in Perzentilen ist nur bei symmetrischer Dichte dasselbe.
+- Marktrenditen sind nicht normalverteilt, und extreme Ereignisse sind häufiger, als ein Münzwurf erwarten ließe.
+- Das gilt über alle Zeitebenen.
+- Die Verteilung ist leptokurtisch: um den Median deutlich stärker gegipfelt als eine Normalverteilung.
+- Diese Gipfelung bedeutet häufigere Rückkehr zum Mittel, als der Zufall einer Normalverteilung erwarten ließe.
+- Dieselbe Verteilung erzeugt zugleich mehr Extreme und viele falsche Trends.
+- Gerade wenn ein Markt zu trenden scheint, kehrt er um und schließt kaum verändert.
 
 ## Funktionsweise
 
@@ -837,6 +843,8 @@ aktualisiert: 2026-12-13
 - Jede Schätzung der Verlustverteilung beruht auf Vergangenheitsdaten und ist von begrenztem Nutzen, wenn sich die Gesetze der Märkte ändern; selbst in stationärer Umgebung ist die genaue Schätzung schwierig, besonders bei großen Portfolios, und viele Systeme nutzen grobe Modelle mit unhaltbaren Normalannahmen.
 - Der Fokus auf Verlustverteilungen erleichtert den Anschluss an die Statistik, die Tail-Schätzungen für den oberen Rand darstellt, und an die versicherungsmathematische Risikotheorie, die eine Theorie positiver Zufallsvariablen ist.
 - Die Tagespreise von AA sind nicht unabhängig und nicht aus derselben Verteilung. Selbst nach lokaler Bereinigung von Lage und Streuung bleibt serielle Korrelation, und der Anteil reversionärer Bewegungen liegt bei 55 bis 65 Prozent statt bei 75 Prozent.
+- Die Wahrscheinlichkeit einer Bewegung von mehreren Standardabweichungen ist hoch genug, dass langes und häufiges Im-Markt-Sein sicher Phasen bringt, in denen Märkte länger irrational bleiben, als man solvent bleiben kann.
+- Eine Kontertrend-Strategie riskiert, von einem solchen Extrem ausgeblasen zu werden, und wer Trends aufspringt, wird in den falschen Ausbrüchen zerhackt.
 
 ## Beispiele
 

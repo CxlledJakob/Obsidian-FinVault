@@ -18,6 +18,7 @@ aktualisiert: 2026-12-13
 
 ## Kurzdefinition
 
+- Das Hoffnungsschema heißt, Verlusttrades lösen automatische Gedanken der Hoffnung auf eine Rückkehr zum Breakeven aus.
 
 ## Kernaussagen
 
@@ -33,6 +34,17 @@ aktualisiert: 2026-12-13
 - Von Internet Capital Group hätte niemand gesagt, sie verspreche Sicherheit.
 - Überhöhte Kurse aus Übereifer oder künstlichen Anreizen können unangenehm lange bestehen, ebenso Unterbewertungen aus Vernachlässigung oder Vorurteil.
 - Der Kurs von Wright Aeronautical bei 280 Dollar je Aktie 1928 stellte zum größten Teil die Kapitalisierung völlig vermuteter künftiger Aussichten dar. Der innere Wert lag weit unter der Notierung. Der Gewinn lief mit 8 Dollar gegen 3,77 Dollar im Jahr 1927, die Dividende betrug 2 Dollar, der Nettovermögenswert lag unter 50 Dollar.
+- Diese Hoffnungs-Gedanken führen oft zur Verletzung der Stop-Loss-Regeln und lösen danach Schemas von Bedauern und Selbstbeschuldigung aus.
+- Intuition hat im Trading einen Platz. In Situationen des Wishin ist es gewöhnlich ein ausgezeichneter Punkt, glatt zu werden und die Perspektive zurückzugewinnen.
+- Als eigener Beobachter können die negativen Gedanken selbst zu verlässlichen Trading-Indikatoren werden.
+- Manche hoffen oder beten bei einem Verlusttrade auf die Wende und feilschen, ähnlich der Dynamik bei Kübler-Ross angesichts des Todes: die Disziplin nie wieder zu verletzen, wenn dieser Trade nur noch glatt herauskäme.
+- Dass die Hoffnung das kognitive Bild beherrscht, spricht für mehr als ein wenig Verzweiflung. Auf irgendeiner Ebene ist bewusst, dass dies keine gute Position ist. Das Schema darunter sagt, Geld zu verlieren sei nicht in Ordnung und Verlust sei gleich Versagen. Selbst normale Marktverluste werden dadurch übermäßig belastend.
+- Das maladaptive Coping besteht darin, Positionen aus Hoffnung über den Stop-Loss hinaus zu halten und bei Verlusttrades nachzulegen.
+- Wird das Muster im Augenblick erkannt, kann das Auftreten der Hoffnung selbst dazu dienen, innezuhalten und die automatischen Gedanken und Handlungen zu unterbrechen.
+- Hoffnung, eine Gewinnserie sei intakt, kann stärker ziehen als der ursprüngliche Stop.
+- Solange die Position offen bleibt, bleibt diese Hoffnung, und Aussteigen ist mit dem Ende der Serie verknüpft.
+- Zu Ende gedacht kann das Festhalten des einen schlechten Trades aus dieser Hoffnung jeden Gewinn der Serie zurückgeben.
+- Die emotionale Bindung ans Gewinnen war in diesem Fall stärker als der Zug, einfach gut zu handeln.
 
 ## Funktionsweise
 
@@ -42,6 +54,8 @@ aktualisiert: 2026-12-13
 
 ## Anwendung im Trading
 
+- Hoffnung in einem Verlusttrade ist ein Marktindikator, das Hope-Meter. Tritt Hoffnung während eines Trades auf, ist das ein Zeichen, dass man tief innen weiß, der Trade sei schlecht beraten. Wer dem Hope-Meter folgt, nutzt das automatische Denkmuster für gutes Trading, statt sich von ihm stören zu lassen.
+- Eine Kardinalregel lautet, Trades, die sich um einen Schwellenbetrag zugunsten bewegt haben, nicht zu Verlusttrades werden zu lassen. Die Hoffnung, ein Trade kehre vom Minus zum Breakeven zurück, während der Orderflow zeigt, dass große Händler die Bids treffen, ist der Moment auszusteigen und einen kleinen statt eines viel größeren Verlusts zu nehmen.
 
 ## Regeln und Kriterien
 

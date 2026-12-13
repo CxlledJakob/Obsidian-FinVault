@@ -125,6 +125,16 @@ aktualisiert: 2026-12-13
 - Neben dem laufenden Ausweis legt der Aktienmarkt großes Gewicht auf den angezeigten Gewinntrend. Die Gefahr ist doppelt: der vermeintliche Trend kann sich als trügerisch erweisen, und Bewertungen nach dem Trend gehorchen keinen arithmetischen Regeln und lassen sich zu leicht übertreiben.
 - Der Anstieg von United States Steel auf 126 im März 1937, nach einem Durchschnitt von 45,5 im Jahr 1933, beruhte auf einem einzigen guten Jahr nach sechs schlechten oder mittelmäßigen. Binnen zwölf Monaten stand der Kurs bei 42.
 - Der Analyst darf den jüngsten Zahlen nur dann das Übergewicht gegenüber dem Durchschnitt geben, wenn überzeugende Hinweise vorliegen, dass diese laufenden Ergebnisse anhalten.
+- Die Gültigkeit einer Trade-Idee und eines Plans hat nichts damit zu tun, wie man die vergangenen Tage gehandelt hat.
+- Wandert der Fokus vom gegenwärtigen Markt auf das in der laufenden Woche bisher verlorene Geld, entsteht ein Gefühl von Gefahr und Bedrohung, und man reagiert auf die eigenen Sorgen um die Profitabilität statt auf den Markt.
+- Unter Zeitdruck oder Ärger entsteht Tunnelblick, und impulsive Trades antworten auf die jüngste Preisaktion statt auf die breite Marktdynamik.
+- Diese Trades haben oft schlechtes Chance-Risiko und sind eher Verlierer als Gewinner.
+- Nach Konditionierung auf einen Reiz dehnt sich die Reaktion auf eine Klasse ähnlicher Reize aus, nicht nur auf den ursprünglichen Reiz.
+- Ein Trader, der beim Shorten in einem Aufwärtstrend mehrfach groß verlor, fühlte danach Angst beim Shorten, auch wenn die neuen Trades klein waren.
+- Die Gefühle des zurückliegenden Verlusts kamen als konditionierte Reaktion zurück.
+- Während des Handelns entsteht eine Wahrnehmung, wie gut eine Aktie gehandelt wird, und diese Wahrnehmung kann falsch sein.
+- Ein einzelner jüngster Verlust kann dabei überbewertet werden; die Statistik kann zeigen, dass dieselbe Aktie außer diesem einen Tag gut gehandelt wurde.
+- Umgekehrt kann die Statistik zeigen, dass Aktien, die man zu dominieren glaubt, es nicht tun.
 
 ## Funktionsweise
 
@@ -153,6 +163,7 @@ aktualisiert: 2026-12-13
 - Nahe einem Bracket-Tief legt die jüngste Abwärtsbewegung nahe, der Markt werde das Bracket durchhandeln. Ein Short vor Akzeptanz und Folgeaktivität unter dem Bracket ist deshalb besonders gefährlich.
 - Graham und Dodd hielten die Überbetonung des Oberflächlichen und Vorübergehenden für die Täuschung und den Nemesis der Finanzwelt.
 - 25 Jahre historisch starker Aktienperformance hatten den Markt weit von Schnäppchenpreisen entfernt.
+- Sorgen um die Profitabilität und Aufregung über erwartete Gewinne sind Trigger. Alles, was einen während des Tuns darüber nachdenken lässt, wie gut oder schlecht man gerade abschneidet, kann aus der Zone drängen.
 
 ## Beispiele
 
@@ -167,6 +178,9 @@ aktualisiert: 2026-12-13
 - Warenhäuser wurden 1922 wegen der ausgezeichneten Ergebnisse in der Depression 1920 bis 1921 günstig beurteilt und hielten diesen Vorteil danach nicht.
 - LabCorp meldete einen Quartalsgewinn 6 Prozent unter den Schätzungen der Street, und die zu 34 Dollar gekaufte Aktie fiel bis auf 18 Dollar, obwohl das Geschäftsfranchise nach Greenbergs Prüfung intakt blieb.
 - Ende 1993 galt ein anhaltendes Wachstum von über 15 Prozent jährlich bei Coca-Cola als selbstverständlich; von 1996 bis 2002 waren die Gewinne flach.
+- Im ES-Beispiel hielten die Futures in den ersten Handelsminuten die Overnight-Hochs trotz kurzer Kaufschübe nicht. Große Händler trafen Bids. Die Hypothese war, die Stärke halte nicht, der Markt kehre in die Preisspanne des Vortags zurück und treffe dort den durchschnittlichen Handelspreis. Der Einstieg war ein Verkauf, als ein Aufwärtsprall im NYSE TICK kein frisches Preishoch machte.
+- Während der Position in die gewünschte Richtung lief, drang der Gedanke ein, schnelle Gewinne mitzunehmen, weil die Woche bisher verloren war. Ein Buy-Programm hob den Markt, ein Teil des Buchgewinns schmolz, und es wurde ein kleiner Gewinn realisiert. Danach schwächte sich der Markt deutlich und erreichte das ursprüngliche Kursziel.
+- Der kurze Anstieg durch das Buy-Programm hatte die Idee nicht widerlegt. Er war die Gelegenheit, eine zweite Einheit hinzuzufügen.
 
 ## Unterschiedliche Quellenpositionen
 

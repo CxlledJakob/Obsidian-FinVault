@@ -69,6 +69,12 @@ aktualisiert: 2026-12-13
 - Abbildung 5.14 kennzeichnet am Nikkei von Anfang 1980 bis Anfang 1997 solche Abschnitte als No Trend.
 - Beim Einordnen hilft der Zeithorizont, ob stündlich, täglich, wöchentlich oder monatlich.
 - Im säkularen Bullenmarkt wird aus einem normalerweise konjunkturgebundenen Bärenmarkt des Vierjahreszyklus gelegentlich ein Trading-Range-Markt.
+- Choppy, richtungsloser Handel löst Frustration aus und damit Trades, die mit dem Markt quitt werden sollen.
+- Erfolgreiche Trades in den choppy Bedingungen eines zurückliegenden Monats waren selektiver, geringer an der Zahl und nahe den Rändern der Trading-Ranges.
+- Sie wurden kürzer gehalten, um Ausbrüche, Fehlausbrüche oder Bewegungen zurück in die Range zu nutzen.
+- Verlusttrades lagen in der Mitte der Range, wurden länger gehalten und drehten, bevor ferne Kursziele erreicht waren.
+- Mit Wiederholung wird die Range von einer Bedrohung zu einer Gelegenheit.
+- Corey Rosenbloom zählt Bracketing-Märkte, neben dem Trend Day und der Auktionsdynamik, zu den Market-Profile-Begriffen, über die er begann, Preisverhalten begrifflich zu lesen statt über Indikatoren.
 
 ## Funktionsweise
 
@@ -130,6 +136,8 @@ aktualisiert: 2026-12-13
 - Eine zweite Seitwärtsphase mitten im Trend entsteht, wenn ein Pivot-Hoch nicht mehr höher liegt und das folgende Pivot-Tief auf ähnlichem Niveau bleibt.
 - Der Bruch dieser zweiten Phase nach oben ist eine Fortsetzung, der Bruch nach unten eine Umkehr.
 - Dauer und Enge sind relativ. Dieselben Regeln gelten von Minuten bis zu Monaten, weil Ursache und Wirkung zusammengehören.
+- Geht man mit einer Trading-Range in den Tag, wird ruhige Vorsicht nahe der Mitte geprobt und werden Einstiege nahe den Extremen mit bescheidenen Zielen geprobt.
+- Zuerst werden die Marktbedingungen gefunden, die am schwierigsten sind, und dann wird identifiziert, wie man sie am besten handelt.
 
 ## Risiken und Grenzen
 
@@ -155,6 +163,9 @@ aktualisiert: 2026-12-13
 ## Unterschiedliche Quellenpositionen
 
 - Märkte verbringen etwa 70 Prozent der Zeit in einer Trading Range oder einem Bracket.
+- Jedes Handelsbuch sagt nach Chris Czirnich, das Aufstocken einer Verlustposition sei falsch und führe in die Katastrophe. Auf einem Range-Tag ist es für ihn die Art zu handeln, weil man sonst den Tod von tausend Stops stirbt.
+- Die Grenze auf diesem Range-Tag bleibt die Regel zweimal falsch, dann draußen: wirkt der Zusatz nicht, wird die Position geschlossen.
+- Zwei Signale in Folge gegen die Idee heißen, zurückzutreten und zu prüfen, warum die Signale nicht arbeiten.
 
 ## Eigene Erkenntnisse
 

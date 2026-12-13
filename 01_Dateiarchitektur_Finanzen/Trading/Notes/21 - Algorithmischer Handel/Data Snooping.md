@@ -282,6 +282,13 @@ aktualisiert: 2026-12-13
 - Die Reversionsmuster des ursprünglichen Pairs-Geschäfts hielten mit ökonomisch ausbeutbarer Häufigkeit und Größe anderthalb Jahrzehnte, bevor Technik und Marktentwicklung eine dramatische Änderung verursachten.
 - Das Tagesmuster von vor zehn Jahren liegt dem heutigen wahrscheinlich nicht nahe; das einfach anzunehmen, wäre unratsam.
 - Box und Luceño werden dahin zitiert, die Sorge um alles sei kontraproduktiv, weil sie zu fortwährendem Basteln an einem korrekt arbeitenden System als Reaktion auf eingebildete Phantome in den Daten führen kann.
+- Wer genug Hypothesen erzeugt, findet allein durch Zufall vielversprechende Muster; alle Kombinationen aus Dow-Aktien, Wochentag und Woche des Jahres liefern mit hoher Wahrscheinlichkeit irgendein verlockendes Muster, etwa dass eine Aktie am ersten Mittwoch der Sommermonate steigt.
+- Eine gute Hypothese braucht einen sachlichen Grund; ein Kauf an jedem zweiten Donnerstag in Monaten, die mit M beginnen, bleibt unsinnig, ganz gleich was die historischen Daten sagen.
+- Kaufen nach einer Schwächephase ist dagegen begründbar, weil Short-Covering und neues Geld von der Seitenlinie den Trade stützen können.
+- David Aronson fand unter mehr als 6.000 getesteten technischen Indikatoren keinen einzigen signifikanten Prädiktor künftiger Marktrenditen.
+- Jede zusätzliche Bedingung verkleinert die Stichprobe; eine Frage mit Monat, Gold und Anleihen zugleich kann über viele Jahre nur etwa drei Treffer liefern und lässt sich kaum verallgemeinern.
+- Muster mit mindestens 20 Vorkommen im Lookback verdienen die größte Aufmerksamkeit; kleines N sieht er sich gelegentlich nur an, um zu prüfen, ob der aktuelle Markt historisch ungewöhnlich ist.
+- Die einfachsten Muster sind tendenziell die robustesten.
 
 ## Funktionsweise
 

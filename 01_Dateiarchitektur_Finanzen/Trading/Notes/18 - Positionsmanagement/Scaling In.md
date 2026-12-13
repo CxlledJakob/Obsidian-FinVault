@@ -22,6 +22,7 @@ aktualisiert: 2026-12-13
 - Scaling-in, auch averaging-in, vergrößert das investierte Kapital, je weiter der Preis eines Assets, eines Spreads oder eines Portfolios vom Mittel abweicht, weil der mögliche Gewinn aus der späteren Umkehr mitwächst.
 - Genau das tut die lineare Mean-Reversion-Strategie.
 - Average-down heißt, mehr von einem Wertpapier unter den früheren Kaufpreisen zu kaufen, sodass die durchschnittlichen Kosten sinken.
+- Scaling-in ist hier, mit relativ kleiner Anfangsgröße einzusteigen und zuzukaufen, sobald frische Information die Trade-Idee bestätigt.
 
 ## Kernaussagen
 
@@ -39,6 +40,15 @@ aktualisiert: 2026-12-13
 - Die typische Bahn der kumulierten Rendite der Ursprungswette ist eine J-Kurve: zuerst Verluste, dann Aufholung, und in der Verdopplungsphase Gewinne.
 - Die Dynamik der Wette, nicht die Identifikation von Eröffnungs- und Auflösungsbedingungen, zeigt die Gelegenheit zur Verdopplung; dieselbe Musteranalyse ist bei Modellen beliebiger Komplexität möglich, an echten oder simulierten Trades.
 - Drei archetypische Bahnen sind Gewinn von der Eröffnung bis zur Auflösung, Verlust von der Eröffnung bis zur Streichung und die J-Kurve.
+- Die Unit-Sizing-Regel startet mit einer Einheit bei einem Maximum von drei. Läuft die Position in die eigene Richtung und erfährt dann einen normalen Rücksetzer, wird eine zweite Einheit hinzugefügt.
+- Läuft die Position nicht in die eigene Richtung, bleibt es bei der einen Einheit und einem definierten Stop-Loss, sodass der Verlust klein bleibt, weil die Größe ein Drittel des Maximums ist.
+- Der Trader, der Belohnung erwartet, stockt auf dem Rücksetzer auf; der andere nimmt aus Angst um den Buchgewinn den kleinen Gewinn.
+- Das Gegenteil von geplantem Aufstocken war, an der Hochwassermarke reduzieren zu wollen und dann auf dem ersten Rebound ganz auszusteigen.
+- Mike Bellafiore hat aus den Trading-Tapes Stellen identifiziert, an denen das Aufstocken ein günstiges Chance-Risiko bot, und daraus die Liste When to Add Size gemacht.
+- Sieht er einen Trade von dieser Liste, stockt er auf; an diesen Stellen keine Größe hinzuzufügen hält er für unverantwortlich.
+- Aufstocken war neben dem vorzeitigen Schließen von Gewinnern eine seiner zwei größten Schwächen, bis die Tapes ihm die Regeln und das Vertrauen dafür gaben.
+- Bei mittelfristigen Swing-Positionen ist der Autor eher geneigt, eine Long-Position nach einem täglichen Marktrückgang aufzustocken als nach einem starken Tagesanstieg.
+- Das folgt aus dem Befund, dass die Folgerenditen nach schwachen Tagen im S&P 500 positiver und nach starken Tagen gebremster waren.
 
 ## Funktionsweise
 
@@ -50,12 +60,20 @@ aktualisiert: 2026-12-13
 - Dieselben Strategien skalieren auch schrittweise aus und müssen den Gewinn nicht bis zur vollen Rückkehr zum Mittel aufschieben.
 - In der Modellrechnung gibt es zwei Kontrakte Kaufkraft und drei Verfahren: beide bei L1, beide bei L2, oder einer bei L1 und einer bei L2.
 - Die erwarteten Gewinne, bei Ausstieg erst in F, sind 2 mal (F minus L1), 2 mal p mal (F minus L2) und (F minus L1) plus p mal (F minus L2).
+- Steenbarger teilt das Kapital je Idee in sechs Einheiten, steigt mit einer oder zwei ein und nimmt eine dritte oder vierte nur, wenn die Idee Unterstützung findet.
+- Sind die Trades falsch, dann meist früh in ihrer Lebensdauer; die minimale Einstiegsgröße hält den Drawdown im Irrtumsfall klein, und das Zukaufen bei Unterstützung maximiert die Gewinne der guten Trades.
+- Diese Führung ist für die Performance vieler Trader ebenso wichtig wie die Qualität der ersten Ideen.
+- Jedes zugekaufte Stück braucht eine eigene Bewertung von Chance und Risiko.
+- Zugekauft wird nach normalen Rücksetzern auf günstigen Niveaus. Bei Longs im Aufwärtstrend liegen diese Rücksetzer auf sukzessive höheren Preisen.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Die Fähigkeit lässt sich in der Simulation und mit kleinen Zusätzen zu Trades üben.
+- Während des Trades wird die Zeit so strukturiert, dass die für die jeweilige Idee relevante Information hervorgehoben bleibt.
+- Eine Übung ist, nach dem Echtgeld-Einstieg jede Position mindestens einmal auf dem Papier aufzustocken und Ausführung, Profitabilität und Hitze dieses Stücks zu verfolgen.
 
 ## Regeln und Kriterien
 
@@ -72,6 +90,9 @@ aktualisiert: 2026-12-13
 - Gesamtkäufe einer diversifizierten Liste führender Stammaktien können erfolgen, wenn die Aktien mit erheblichem Abschlag vom angezeigten Normalwert zu haben sind, etwa zu zwei Dritteln dieses Werts. Oder die Käufe erfolgen auf einer Abwärtsskala, beginnend bei etwa 80 Prozent des Normalwerts.
 - Der Normalwert entsteht durch einen Multiplikator auf Durchschnittsgewinne von gewöhnlich sieben bis zehn Jahren. Der Multiplikator kann die Gewinne zum etwa Zweifachen des aktuellen Zinses erstklassiger Industrieanleihen kapitalisieren.
 - Der Volleigentümer muss erwarten, zu früh zu kaufen und den Markt nach dem Kauf weiter fallen zu sehen. Auf Margin ist das schrittweise Hineingehen in diese Schwünge undurchführbar, weil unmittelbare Ergebnisse verlangt werden.
+- Längerfristige Trades werden auf Rücksetzern aufgestockt, nachdem sie in die richtige Richtung gelaufen sind und profitabel bleiben.
+- Diese Regel wird mental geprobt und später im kleinen Live-Handel.
+- Das Aufstocken erfolgt, weil der Trade bereits profitabel in die richtige Richtung gelaufen ist, und nicht, um einen Verlust zu verbilligen.
 
 ## Risiken und Grenzen
 
@@ -85,6 +106,8 @@ aktualisiert: 2026-12-13
 ## Beispiele
 
 - LabCorp fiel nach dem Kauf zu 34 Dollar im Oktober 2002 bis auf 18 Dollar; Chieftain verdreifachte die Position zu diesen Preisen, nachdem die Research die günstigen Eigenschaften des Geschäfts bestätigt hatte.
+- Vor der Regel wartete der Trader, bis der Markt sich in die erwartete Richtung bewegte, und stieg dann mit voller Größe ein. Bis er ein Angebot hob oder ein Bid traf, war die Kurzfristbewegung schon gelaufen und reif für Gewinnmitnahmen der Scalper. Die volle Größe machte die Gegentrendbewegung unerträglich und nahm der Idee die Ausdauer.
+- Die Marktbewegung ließ sich nicht kontrollieren, die Positionsgröße schon. Der Prozessfokus stellte das Gefühl der Selbstwirksamkeit wieder her.
 
 ## Unterschiedliche Quellenpositionen
 

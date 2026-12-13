@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Relative Volume
@@ -32,6 +32,10 @@ aktualisiert: 2026-10-30
 - Ein Shooting Star mit unterdurchschnittlichem Volumen nennt nur eine mögliche Pause. Durchschnittliches Volumen auf weiteren gleichen Kerzen bestätigt die Schwäche.
 - Ist das Volumen des zweiten ähnlichen Shooting Stars höher als das des ersten, hat die Schwäche zugenommen, weil mehr Verkauf den Kurs in der Session drückt.
 - Drei gleiche Kerzen am selben Hoch mit steigendem Volumen zeigen, dass der Markt auf diesem Preis kämpft.
+- Relatives Volumen heißt hier, das Volumen der laufenden Halbstunde mit dem durchschnittlichen Volumen derselben Halbstunde über die letzten 20 Handelstage zu vergleichen, nicht mit einer absoluten Transaktionszahl.
+- Liegt das aktuelle Volumen über oder unter diesem zeitgleichen Durchschnitt, und ob es mit der Marktrichtung zunimmt oder abnimmt, zeigt die institutionelle Teilnahme in Echtzeit.
+- Dieselbe zeitbezogene Norm lässt sich für jede Halbstunde bilden, nicht nur für die erste.
+- Das so gemessene Volumen korreliert positiv mit der Preisvolatilität und gibt ein relatives Maß dafür, ob große institutionelle Teilnehmer im Markt sind.
 
 ## Funktionsweise
 

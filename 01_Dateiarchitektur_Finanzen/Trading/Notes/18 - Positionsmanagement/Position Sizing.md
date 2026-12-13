@@ -101,6 +101,51 @@ aktualisiert: 2026-12-13
 - Greenberg findet selten eine Aktie, die seinen Kriterien genügt; findet er eine, baut er eine große Position, nie weniger als 5 Prozent des Vermögens und oft bis zu 25 Prozent.
 - Sorgfältige Recherche ergibt selten einen klaren Fall, eine große Position zu kaufen.
 - Nach dem Fall von LabCorp von 34 auf bis zu 18 Dollar verdreifachte Chieftain die Position zu Preisen, die sich als Schnäppchen erwiesen.
+- Der Trader konnte die Bewegung des Marktes nicht kontrollieren, wohl aber seine Positionsgröße. Dieser Prozessfokus förderte die Selbstwirksamkeit und war wesentlich, um das Vertrauen zurückzugewinnen.
+- Die Positionsgröße kann die psychologische Resilienz vorgeben. Die Frage, wie es sich anfühlt, ausgestoppt zu werden, bestimmt die Größe, sodass der Zustand unabhängig vom Ausgang des Trades günstig bleibt.
+- Zu wenig Risiko bis zum ungesund risikoaversen Extrem kann die möglichen Erträge stark mindern. Maßgeblich sind die Grenzen der eigenen Resilienz.
+- Ein übermäßig großer Trade kann die Resilienz überfordern. Schon eine normale, erwartbare Gegenbewegung erzeugt dann Stress über die Dollarverluste und verhindert wirksames Trade-Management.
+- Erfahrene Trader begrenzen das Risiko eines Trades auf 25 Basispunkte, also 0,25 Prozent des Portfoliowerts, und kürzen das Risiko, wenn das Jahr 5 Prozent im Minus ist.
+- Kalibrierung in absoluten Dollar macht es schwer, die Handelsgröße mit wachsendem Portfolio zu erhöhen. In Prozent fühlt sich ein Verlust von 20.000 Dollar auf 2.000.000 Dollar nicht wesentlich anders an als 500 Dollar auf 50.000 Dollar.
+- Bei einer starken Idee, etwa einem Ausbruch in einen Trendmodus, wird wenigstens ein kleines Stück der maximalen Positionsgröße genommen. Läuft der Trend, kann später auf Gegenbewegungen aufgestockt werden; läuft er nicht, bleibt der Ausstieg ein bescheidener Verlust.
+- Wird der Großteil vor dem geplanten Ziel geschlossen, bleibt ein kleines Reststück bis zum Ziel oder bis zum Nullausstieg. Mit der Zeit kann dieses Stück größer werden.
+- Bei einer relativ ungetesteten Idee kann die kleinere Größe gewählt werden, weil ein größerer Trade die Wochenperformance einbeulen und frustrieren kann, während der kleine Trade die Folge für das Portfolio unerheblich macht.
+- Bei kleinen Trades entstanden größere Punktverluste als bei großen, weil die Stops dort weniger wachsam gesetzt und gehalten wurden. Der Dollarverlust je Trade war nicht riesig, summierte sich aber. Die Abhilfe war, das Chance-Risiko-Verhältnis jedes Trades vor der Order ausdrücklich aufzuschreiben.
+- Beim erfolgreichen Handel weniger Trades mit jeweils kleinerer Größe; weniger erfolgreich häufiger und mit maximaler Größe.
+- Im eigenen Mustervergleich liefen Anfangspositionen am besten, die weder zu groß noch zu klein waren.
+- Ein häufiges Muster ist, Trades überzudimensionieren, um frühere Verluste auszugleichen.
+- Angst kann Positionen zu konservativ bemessen. Ist sie gemeistert und läuft nicht mehr über selbstschädigendes Selbstgespräch, wird passendes Risiko genommen.
+- Der Blick auf den laufenden P/L kann bei einer kleinen Position übernormal große Verluste tolerieren, weil es nicht wehtut, und bei einer großen Position Gewinne zu schnell sichern.
+- Wenn negative Muster auftreten, wird das Risiko gekürzt. Das ist auch dann Fortschritt, wenn vorerst nicht mehr möglich ist.
+- Lösungsmärkte sind bestimmte Märkte und Marktbedingungen, die den erfolgreichsten Handel erleichtern. Sie zu kennen hilft, Risiko auf die Trade-Ideen zu verteilen, aus bestimmten Trades herauszubleiben und andere zu betonen.
+- Wer Bindung und Verlust meidet, handelt Märkte unter: Signale werden ignoriert, die Größe ist fast lächerlich klein, Chat und Webseiten lenken ab und werden als Vorbereitung gerechtfertigt, ernsthaft gehandelt wird nicht. Das Potenzial bleibt unerreicht.
+- Positions- und Verlustlimits zu überschreiten kann den Gewinn einer ganzen Woche durch den Verlust eines einzigen Tages auslöschen.
+- Eine Serie von Gewinntagen verlangt keine große Positionsgröße.
+- Wer sich über Tage, Wochen und Monate sagt, das eigene Trading sei nicht gut genug, untergräbt die Zuversicht, mit großer Größe zu handeln, und scheitert an der Stelle, das Risiko zu erhöhen und größere Gewinne zu verfolgen.
+- Bei Trading-Schwierigkeiten die Positionsgröße und das Risiko zu senken, gibt einen sicheren Rahmen, neue Ideen zu testen und Methoden anzupassen, statt mit Abwehr zu reagieren.
+- Die psychologisch hilfreiche Abweichung vom alten Muster setzt voraus, dass die Position richtig bemessen ist und Stops und Ziele ein angemessenes Chance-Risiko haben. Dann ist weder das Erreichen des Ziels noch der vorbestimmte Stop katastrophal.
+- Wer seinen Wert über die Gewinn- und Verlustrechnung sieht, wird überkonfident und ausgreifend, wenn er Geld verdient, und risikoavers und selbstzweifelnd in einer Flaute. Solange die Ergebnisse durch dieses Schema gefiltert werden, wird über die eigene Profitabilität verzerrt gedacht und auf sie verzerrt reagiert.
+- Der Zyklus zu enger Stops lässt sich als Positionsgröße neu rahmen. Dasselbe Geldrisiko mit weiteren Stops nimmt den Verlustzyklus in choppigen Märkten auseinander.
+- Die Positionsgröße zu verdoppeln, um einen verpassten Trade wettzumachen, folgt dem Gedanken, dieser Trade könne den Tag machen. Ein Wirtschaftsbericht, an den man sich nicht erinnerte, drehte den Markt dagegen. Der panische Verkauf kostete mehrere tausend Dollar und drehte einen guten Monatsanfang ins Minus.
+- Nachlegen bei Verlusttrades ist maladaptives Coping aus dem Schema, Geld zu verlieren sei gleich Versagen.
+- An neuen Equity-Gipfeln und neuen Tages-P/L-Hochs kürzte ein profitabler Trader die Größe und handelte seltener.
+- Nach einem Verlust durch eine überraschende Zinserhöhung nahm er in den nächsten Trades zu wenig Risiko, obwohl die Ideen Überzeugung trugen.
+- Vollständig in eine Sektoridee zu gehen setzte einen großen Kapitalanteil auf ein einziges Setup.
+- Die Wirkung der Positionsgröße auf die Renditen wird bewusst verfolgt, und jeder Trade wird auf Risiko und Ertrag kalibriert.
+- Eine sprunghafte Erhöhung auf volle Größe machte Gewinn und Verlust eines jungen Traders wild.
+- Ein einzelner Trade, den er davonlaufen ließ, blies ihn auf, und die Risikoerhöhung hätte abgestufter sein müssen.
+- Unterkapitalisierung zusammen mit dem Ziel, vom Handel zu leben, treibt die Größe so hoch, dass die Schwankungen einen großen Teil des Kontos ausmachen.
+- Je größer diese finanziellen Schwankungen im Schnitt, desto größer die emotionalen.
+- Mit umsichtigem Sizing können die eigenen Renditen stabil bleiben, obwohl die Märkte dicke Ränder haben.
+- Mit wenig auf dem Spiel ist Panik schwer, und die emotionalen Reaktionen bleiben beherrschbar.
+- Der durchschnittliche Gewinn je Trade variiert mit der Positionsgröße und mit der Marktvolatilität.
+- Wachsen durchschnittliche Gewinn- und Verlustgröße gleichzeitig, kann das größere Positionsgrößen bedeuten und nicht nur höhere Volatilität.
+- Steenbarger begann Ende 1977 mit 2.500 Dollar und 100-Aktien-Losen, klein genug, dass ein Totalverlust den Lebensstil der Familie nicht getroffen hätte.
+- Mike Bellafiore hat aus den Trading-Tapes eine Liste When to Add Size gebaut; an diesen Stellen bot das Aufstocken günstiges Chance-Risiko, und Größe nicht aufzustocken hält er dort für unverantwortlich.
+- Aufstocken war neben dem vorzeitigen Schließen von Gewinnern eine seiner zwei größten Schwächen, bis die Tapes ihm Regeln und das Vertrauen gaben, bei einer gelisteten Chance-Risiko-Gelegenheit Größe hinzuzufügen.
+- Ray Barros erhöht die Größe, wenn übernormale Gewinne daher kommen, dass die Marktbedingungen zu seinem Plan passen, und sichert vorher die Disziplin vor dem nächsten Trade.
+- Passen die Bedingungen nicht zum Plan, kürzt er die Größe oder pausiert; ist die Ausführung im Ebb, senkt er das Risiko, im Flow handelt er aggressiver.
+- Der größte Teil des Risikos soll auf das gelegt werden, was man am besten handelt; Trades außerhalb dieses Kerns bekommen weniger Risiko.
 
 ## Funktionsweise
 
@@ -171,6 +216,7 @@ aktualisiert: 2026-12-13
 
 ## Voraussetzungen
 
+- Das Beispiel, vor dem Stop aus Angst auszusteigen, setzt eine verantwortungsvoll bemessene Position und ein vernünftiges Stop-Loss-Niveau voraus. Fehlt beides, lösen schlechtes Trading und nicht Probleme aus der Vergangenheit die Angst und den Ausstiegswunsch vernünftigerweise aus.
 
 ## Anwendung im Trading
 
@@ -182,6 +228,7 @@ aktualisiert: 2026-12-13
 - Thematische Trades sollen gegenüber kürzerfristigen Trades kleiner dimensioniert werden, weil sie oft große Bewegungen einpreisen.
 - Auch bei einem thematischen Trade braucht es eine Vorstellung vom Downside und vom maximalen Schmerz, bevor die Position geschnitten wird. Solche Trades geraten leicht in Bias-Fallen.
 - Je mehr vordefinierte Regeln die Positionsgröße auf Portfolioebene anpassen, desto erfolgreicher der Trade. Bei umgekehrt korrelierten Ausgleichspositionen können die Größen größer sein, und die gemeinsame N soll zusätzlich laufen.
+- Ein Nachkauf bleibt so klein, dass er Profitabilität und Risiko der Position nicht dramatisch verändert, kalibriert am Chance-Risiko des Zusatzes und der Gesamtposition zum neuen Durchschnittspreis. Der Schritt kann psychologisch eine wahrgenommene Bedrohung in eine Gelegenheit drehen.
 
 ## Regeln und Kriterien
 
@@ -254,6 +301,59 @@ aktualisiert: 2026-12-13
 - Selbst wenn die Chancen stark günstig sind, ist es unklug, das ganze Geld auf einen einzigen Dreh zu setzen.
 - Bei einem Roulette von 19 zu 18 für den Kunden sind die Vorteile gering, wenn alles auf einer Zahl liegt.
 - Zum vollen errechneten Wert zu kaufen enthält eine spekulative Komponente, analog zum Überqueren einer Brücke mit Höchstlast.
+- Die Unit-Sizing-Regel erlaubt den Einstieg nur mit einer Einheit bei einem Maximum von drei Einheiten. Läuft die Position in die eigene Richtung und setzt dann normal zurück, wird eine zweite Einheit hinzugefügt. Läuft sie nicht, hält ein definierter Stop-Loss den Verlust klein, weil die Größe ein Drittel des Maximums ist.
+- Nach einer Serie verlustreicher Tage die Größe kürzen und sich auf die Trades mit der höchsten Wahrscheinlichkeit konzentrieren.
+- Der Tag beginnt mit Positionsgrößen-Leitlinien, mit denen man leben kann.
+- Positionsgrößengrenzen gehören mit dem Tradingplan und den Stop-Loss-Niveaus zu den Mitteln, mit widrigen Bedingungen umzugehen. Ohne sie wird der Stress eines gegenläufigen Trades eher zu Distress.
+- Positionsgrößenregeln, die das Risiko je Position begrenzen, gehören zu den ersten Regeln, die zu verinnerlichen sind, zusammen mit Einstiegsregeln für gute Preise und Ausstiegsregeln für klare Gewinnziele und Stop-Loss-Niveaus.
+- Nicht zu viele Regeln auf einmal verinnerlichen. Der Anfang sind die Regeln, die einen im Spiel halten.
+- Stops, Ziele und Positionsgrößen werden an die Volatilität angepasst: kleinere Gewinne und Verluste in niedriger Volatilität, größere, wenn die Volatilität expandiert. Ohne diese Anpassung werden Trades zu schnell ausgestoppt, verfehlen die Ziele oder erzeugen überproportionale Gewinne und Verluste.
+- Bei expandierender Volatilität über die letzten 20 Tage wird die Größe angepasst, zusammen mit weiteren Stops und höheren Zielen.
+- A-Trades, klar im Sweet Spot, werden am größten verfolgt, C-Trades außerhalb des Bereichs mit dem geringsten Risiko. Die relative Positionsgröße wird mitverfolgt, um das zu prüfen.
+- In Slumps, und besonders wenn die A-Trades nicht laufen, wird die Größe gekürzt.
+- Persönlichkeitsforschung legt nahe, dass die finanzielle Risikotoleranz je nach Eigenschaften verschieden ist. Der Risikoappetit zeigt sich in der Positionsgröße und in den Märkten, die man handelt.
+- Nur ein kleiner Teil des Kontos auf einen Trade erhält den Fokus auf dem Gesamtplan, weil diese Position weder aufgehen muss noch ihr Scheitern eine akute Bedrohung ist.
+- Paralleles Paper Trading und ein separates kleines Konto für neue Ideen arbeiten mit sehr kleinen Beträgen im Risiko und mit ausdrücklichen Entscheidungen, aufzustocken oder zu reduzieren.
+- Zu den Regeln, die den besten Handel fassen und als tägliches oder wöchentliches Zeugnis getrackt werden, gehören Regeln der Positionsgröße, des Aufstockens bestehender Positionen, wann der Handel stoppt oder Größe und Risiko begrenzt werden, und wann Größe und Risiko je Trade und je Tag erhöht werden.
+- Beim Ändern der Gewinnzielkriterien, um bestimmte Trades länger zu halten, wurde die Handelsgröße halbiert, weil die längere Haltedauer unbequem war. Die Fehler liefen bei kleinerer Exposition. Mit dem Komfort wurde schrittweise zum vorherigen Risiko zurückgekehrt.
+- Ein großer Fehler ist, eine Änderung ein- oder zweimal zu machen und sofort in größeres Risiko zu springen. Die Entscheidungsfindung wird nicht bei vollem Risiko grundlegend geändert.
+- Kleinere Musterverschiebungen können im Live-Handel mit reduzierter Risikoexposition laufen. Große Wechsel riskieren erst Kapital nach ausgedehnter Chartprüfung und Simulation.
+- In den schlimmsten Drawdowns werden Handel und Risikoexposition minimiert.
+- Das Kapital wird in vier gleiche Segmente geteilt, und höchstens ein Segment geht zum normalen Hebel in eine Idee.
+- Mehrere Namen derselben Idee teilen sich dieses eine Viertel der normalen Kaufkraft.
+- Im Beispiel teilten sich fünf Goldminen dieses Viertel.
+- Ohne vier unabhängige Ideen bleibt Kaufkraft ungenutzt.
+- Solange Longs oder Shorts überdehnt sind und das hochvolumige Weglaufen noch nicht da ist, kann die Position auf Rücksetzern aufgestockt werden.
+- Weniger Hitze je Trade entstand, indem long nicht bei hohem NYSE-TICK und short nicht bei niedrigem NYSE-TICK eingestiegen wurde.
+- Mehr Variabilität der Renditen ist erwünscht, wenn viele solide Ideen da sind und man gut handelt.
+- Größe und Variabilität werden gekürzt, wenn Ideen knapp sind und der Markt schlecht gelesen wird.
+- Fühlt sich der Handel chaotisch an, wird die Größe vorübergehend gesenkt, bis das Gefühl für den Markt zurück ist.
+- Im positiven Journal ist Sizing eine eigene Kategorie: Ein- und Aussteigen nach geplanten Kriterien.
+- Zur Qualität der Einstiege gehört wenig Hitze je Trade.
+- Der Trade wird so bemessen, dass ein fester, kleiner Prozentsatz des Portfoliowerts auf die Idee riskiert wird.
+- Das Kursziel steht zu Beginn und liegt so, dass das Gewinnpotenzial diesen akzeptierten Verlust übersteigt.
+- Längerfristige Trades werden auf Rücksetzern aufgestockt, nachdem sie in die richtige Richtung gelaufen sind und profitabel bleiben.
+- Bei chaotischem Marktgefühl wird die Größe vorübergehend gesenkt, bis das Gefühl zurück ist.
+- Nach einem Trauma beginnt der Live-Handel klein und steigt erst bei Erfolg stufenweise zur normalen Risikogröße.
+- Erhöhungen von Handelsgröße und Risiko muss man sich verdienen, indem man mit kleinerer Größe und kleinerem Risiko gut und konsistent handelt, so wie ein Geschäft Erfolg mit einem Laden halten soll, bevor weitere Filialen öffnen.
+- Die Folge ist konsistenter Erfolg im Übungshandel, dann 100 Aktien oder ein Futures-Los, dann größere Größe.
+- Zur Planung gehört, wie groß der Handel für akzeptable Renditen sein müsste und wie viel Kapital diesen Handel trägt, ohne drastische Schwankungen.
+- Zeigt die Equity-Kurve überdimensionierte Verluste gegenüber der eigenen Historie, wird die Größe der Trades reduziert.
+- Wird sehr profitabel bei relativ geringer Schwankung der Portfoliogröße von Tag zu Tag gehandelt, kann das Risiko allmählich steigen, indem die Trade-Größe wächst.
+- Liegen die Verluste jenseits der eigenen Normen, wird die tägliche Variation gesenkt und das Risiko gekürzt.
+- Werden die Strategieergebnisse wegen Verschiebungen der Märkte korrelierter, wird die Größe jedes Trades reduziert, damit das konzentrierte Risiko kleiner wird.
+- Die Positionsgröße zu verdoppeln wirkt auf den Renditepfad wie eine Verdopplung der Marktvolatilität bei konstanter Größe.
+- Die Größe nicht erhöhen, nur weil höhere Volatilität als Gelegenheit gelesen wird.
+- Das Risiko an die Volatilität des Marktes anzupassen hält die Einsatzgröße so, dass wenige Verluste nicht die Gewinne vieler Tage und Wochen auslöschen.
+- Steenbarger teilt das Handelskapital je Trade-Idee in sechs Einheiten. Typisch steigt er mit einer oder zwei Einheiten ein; eine dritte oder vierte kommt nur, wenn die Idee Unterstützung findet.
+- Gehen Trades schief, dann meist früh, und die minimale Größe hält diese Drawdowns klein.
+- Zuzukaufen, während die Position Unterstützung findet, maximiert die Gewinne der guten Trades.
+- Jedes zugekaufte Stück braucht eine eigene Bewertung von Chance und Risiko. Im Aufwärtstrend wird nach dem Rücksetzer auf einem sukzessive höheren Preisniveau zugekauft.
+- Wenige Trader verstehen wirklich, was ihre Handelsgröße bei ihrem Grad an Kante bedeutet.
+- Chris Czirnich akzeptierte den Satz und folgt ihm bis heute: wenn man einen Futures-Kontrakt nicht erfolgreich handeln kann, warum sollte man glauben, zehn Kontrakte erfolgreich handeln zu können.
+- Der Notfallplan legt fest, wie und wann die Handelsgröße und das Risiko gekürzt werden, wenn schlecht gehandelt wird.
+- Die besten Trader ziehen die Hörner schnell ein, wenn sie nicht gut handeln, geben den Handel aber nicht schnell auf.
+- Zuerst und vor allem sind gute Trader gute Risikomanager.
 
 ## Risiken und Grenzen
 
@@ -273,6 +373,15 @@ aktualisiert: 2026-12-13
 - Für große Verwalter fallen dadurch Tausende kleinere Firmen unabhängig vom einzelnen Wert aus der Anlageprüfung.
 - Anpassungen, die nur den Theoretical Edge erhöhen, vergrößern die Position. Aus 20 verkauften 95/105-Strangles werden im Beispiel 48 Puts mal 31 Calls. Ein neues Konto soll solche vergrößernden Anpassungen vermeiden. Irgendwann muss die Größe sinken, auch wenn dabei Edge aufgegeben wird, oder die Anpassung erfolgt im Basiswert.
 - Politische Instabilität sowie Währungs-, Zins- und Konjunkturrisiken begrenzen die Kapitalbindung in einzelnen Ländern, auch bei starker Unterbewertung.
+- Pressing nimmt manchmal die Form an, zu groß zu handeln, manchmal zu oft.
+- Jede unveränderliche Positionsgrößenregel, die Volatilitätswechsel nicht berücksichtigt, erzeugt stark unterschiedliche Ergebnisse.
+- 1.000 Aktien einer Small-Cap-Tech-Firma und 1.000 Aktien eines Dow-Titels können denselben Preis haben und sich trotzdem stark unterscheiden. Das höhere Beta lässt Gewinne und Verluste des Tech-Trades die des Large-Cap-Trades überragen und macht die Ergebnisse und die Stimmung volatil.
+- Ein sehr großer Einzelgewinn ist oft die Folge, eine volatile Position zu aggressiv bemessen zu haben, und steht für schlecht gemanagtes Risiko.
+- Leistungsangst tritt auf, wenn jemand gut läuft und nun mehr Risiko nimmt, indem er größere Positionen handelt.
+- Der Wechsel von hoher zu niedriger Volatilität frustriert den aggressiven Trader. Der Wechsel von niedriger zu hoher Volatilität bedroht den risikoaversen.
+- Die Aversion gegen Langeweile lässt Positionen zu gewagt bemessen, um Aufregung und Interesse zu halten.
+- Eine gefälschte Zone durch große Wetten auf Ideen setzt übergroßen Verlusten aus. Nach der Gewöhnung an ein Risikoniveau braucht es ein höheres, um Aufmerksamkeit zu greifen, wie eine höhere Dosis. Wer die Aufregung des Risikos braucht, muss irgendwann hochgehen.
+- Bei Erschöpfung wird Risiko nicht mehr kalibriert, und man jagt Hochs oder Tiefs oder wendet Regeln an, ohne den breiteren Kontext zu prüfen.
 
 ## Beispiele
 
@@ -300,6 +409,20 @@ aktualisiert: 2026-12-13
 - Bei einer Volatilitätsschätzung von 25 Prozent und einem 2-mal-1-Ratio-Spread mit impliziter Volatilität 23 Prozent, also nur zwei Prozentpunkten Fehlermarge, bleibt die Größe klein, etwa zehnmal, also 20 mal 10. Hat derselbe Spread eine implizite Volatilität von 18 Prozent, sieben Punkte Marge, und ist eine so niedrige Volatilität extrem selten, kann die Größe auf etwa 100 mal 50 steigen.
 - Der Butterfly braucht für einen vergleichbaren Edge die Größe 100 mal 200 mal 100. Tragen die Mai-46-, 48- und 50-Puts diese Größe nicht, ist das Gewinnziel so nicht erreichbar; mit der Größe werden die Preise ungünstiger, und beim Retail-Kunden steigen die Transaktionskosten.
 - LTCM riskierte weit mehr, als es sich leisten konnte zu verlieren, und wurde ausgelöscht.
+- Ein Trader fing die Richtung meist richtig, und seine durchschnittliche Gewinngröße überstieg den durchschnittlichen Verlierer, aber er hatte viel mehr Verlusttrades als Gewinner. Er wartete, bis der Markt sich in die erwartete Richtung bewegte, und stieg dann mit voller Größe ein.
+- Bis er ein Angebot hob oder ein Bid traf, hatte der Markt die Kurzfristbewegung schon gemacht und war reif für Gewinnmitnahmen der Scalper. Die volle Größe machte die kurzen Gegentrendbewegungen unerträglich, und die Risikoregeln ließen der Idee keine Ausdauer.
+- Ein anderer Trader verlor mehr, als er sollte und als sein Plan vorsah, weil er drei hoch korrelierte Positionen gleichzeitig mit voller Größe handelte. Die Prüfung der Unit-Größe je Trade-Idee statt nur je Position zeigte, dass er sich nicht sicher war, kleinere Einsätze machen zu wollen.
+- Ein Prop-Trader handelte auf relativ kleiner Größe sehr gut. Sharpe Ratio und Handelsergebnisse legten nahe, dass er deutlich mehr verdienen könnte, indem er mehr Risiko im Portfolio fährt und bei seinen Brot-und-Butter-Setups und -Märkten bleibt.
+- Nach einer Erhöhung der durchschnittlichen Handelsgröße je Position kam zunächst Nervosität, obwohl die Trades wie erwartet liefen. Die Ursache war Angst vor dem höheren Risiko je Trade, nicht ein Marktproblem. Das Erinnern an die Stop-Niveaus und den Gesamtplan machte es möglich, die Angst auszuhalten und vom höheren Risiko zu profitieren.
+- Eine einzelne Anlage unter 10 Prozent der Ersparnisse musste nicht tragen, weil der Rest diversifiziert weiterarbeitete.
+- Auf einem Konto von 20.000 Dollar entspricht ein ES-Kontrakt bei 100 Dollar durchschnittlichem Gewinntag und einem Trade pro Tag grob zwei S&P-500-E-Mini-Punkten Risiko und Gewinn und etwa 50 Basispunkten Tagesvariation.
+- Drei Kontrakte statt einem, ohne das Handelsverhalten zu ändern, heben die durchschnittliche Gewinngröße auf 300 Dollar, die Tagesvariation auf 1,5 Prozent und die Jahresrendite auf über 20 Prozent, die Drawdowns auf 12 Prozent.
+- Zehn Kontrakte ergeben eine mögliche Jahresrendite von 75 Prozent, Drawdowns von mehr als 40 Prozent und 5 Prozent Tagesvariation.
+- Chris gab sich ein Konto von 3.000 Dollar und handelte meist echt, weil er die Probleme seines Handels im Demo-Modus nie antraf.
+- Mindestens fünfmal fiel er unter 2.000 Dollar, die Grenze, um weiterzuhandeln.
+- Über sieben Jahre schoss er etwa 20.000 Dollar nach und holte alles innerhalb von drei Monaten zurück, als es stimmte. Inzwischen entnimmt er Geld für den Lebensunterhalt.
+- Trevor Harnetts Persönlichkeit lag daran, häufig zu handeln und die Verluste unter Kontrolle zu halten; selten entglitt ihm ein Tag.
+- Er blieb in dieser risikoscheuen Komfortzone. Als Introvertierter, der am Computer stark war, fand er den Pit-Handel nicht passend, zu dem man ihm 1998 nach dem College-Abschluss riet, und ging auf die entstehende elektronische Globex-Plattform.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -50,6 +50,22 @@ aktualisiert: 2026-12-13
 - Diffusionsindizes lassen sich mit dem World Index verwenden. Die Behauptung, dafür gebe es nicht genug Daten, ist unzutreffend. Der MSCI World Index ist nicht der einzige brauchbare Index.
 - Nicht alle Märkte bewegen sich ständig in dieselbe Richtung.
 - Der MSCI World Stock Index, ETF-Symbol ACWI, ist nach Marktkapitalisierung gewichtet.
+- Rennie Yang: Übertreffen die Advancer die Decliner an der NYSE um mehr als 3:1 und liegt der S&P drei Tage später höher, prüft er die Entwicklung über die nächsten zwei Wochen.
+- Solche einseitigen Breitentage können Buying Climaxes sein, in denen die Kaufkraft erschöpft ist und der Markt kurzfristig tiefer handelt; bleibt der Markt danach fest, erwartet er weitere Stärke über zwei Wochen.
+- In den letzten 30 Beispielen war der S&P nach zehn Handelstagen in 25 Fällen höher, 83 Prozent, gegen 57 Prozent Anytime-Odds für einen höheren Schluss nach zehn Handelstagen.
+- Die Prüfformel zeigt die S&P-Veränderung über die nächsten zehn Handelstage, wenn das Advance/Decline-Verhältnis von vor drei Tagen über 3,0 lag und der S&P über dem Schluss von vor drei Tagen schließt.
+- Die Anytime-Odds entstehen, indem jeder Tag mit 1 gezählt wird, an dem der Schluss zehn Handelstage später höher liegt, und diese Summe durch die Zahl der Tage im Sample geteilt wird.
+- Seine Master-Tabelle enthält Tagesdaten zurück bis 1980 und Wochendaten bis 1950 für die großen Durchschnitte und die Market Internals, darunter Breite, Volumen und neue Hochs und Tiefs.
+- Statt traditioneller Indikatoren, die meist nur die Preisaktion umformen, soll unter die Oberfläche der großen Durchschnitte geschaut werden: Breite, Up/Down-Volumen, neue Hochs und Tiefs und NYSE TICK.
+- Als testbare Breitenfragen nennt er, ob eine Welle neuer 52-Wochen-Tiefs einen mittelfristigen Boden ankündigt, ob ein Tag mit 90 Prozent Up-Volumen bullisch ist und ob eine Häufung von Tagen mit 80 Prozent Up-Volumen in kurzer Zeit bullisch ist; die Antworten kommen aus dem eigenen Test, nicht aus der Konvention.
+- Der NYSE TICK zeigt auf einen Blick, wie viele Titel zuletzt auf einem Uptick gegen einen Downtick gehandelt haben; ein Stand von +500 heißt, dass in diesem Moment 500 Titel mehr zuletzt auf einem Uptick gehandelt haben.
+- Der kumulative TICK addiert den Schluss jeder Ein-Minuten-Kerze über die letzten 390 Minuten, also einen vollen Handelstag, und eine Nulllinie macht den Kauf- und Verkaufsdruck sichtbar, der im Rauschen des TICK verborgen ist.
+- In der Mehrzahl der Setups, die bei ihm dem historischen Test standhielten, steckten solche Internals und nicht die üblichen preisabgeleiteten Indikatoren.
+- Weniger Aktien und Sektoren, die an neuen Preistiefs teilnehmen, können einer Bodenhypothese zusätzliches Gewicht geben.
+- Machen danach mehr Aktien und Sektoren neue Tiefs, schwächt der Markt weiter, und das historische Muster spielt sich nicht ab.
+- Schwache gegen starke Aufwärtstage lassen sich unter anderem am täglichen Advance/Decline-Verhältnis festmachen, bevor die steigenden Tage nach Marktstärke sortiert werden.
+- Eine zweite Kontextvariable ist, ob neue 52-Wochen-Hochs die neuen 52-Wochen-Tiefs übertreffen oder umgekehrt; danach lässt sich sortieren, wie der Markt sich in den beiden Lagen verhält.
+- Zu viele solcher Breitenbedingungen zugleich erzeugen eine sehr kleine Stichprobe; unter 20 passenden Anlässen wird die Verallgemeinerung schwer.
 
 ## Funktionsweise
 

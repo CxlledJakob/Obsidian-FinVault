@@ -575,6 +575,17 @@ aktualisiert: 2026-12-13
 - Der wachsende Einsatz börsengehandelter Fonds arbeitet daran, die Korrelationen höher als die historischen Normen zu halten.
 - Verlagern Anleger in diese Fonds, wird jeder de facto ein Indexierer.
 - Im März 2003 liefen die meisten Aktien eng im Gleichklang; die gedämpfte Volatilität kam von globalen Sicherheitsorgen.
+- Wirkliche Diversifikation wird nur gesichert, indem die Korrelationen der Renditen der verschiedenen Strategien verfolgt werden.
+- Berechnet wird der tägliche Gewinn oder Verlust jeder Strategie über eine Periode, dann die Korrelation der beiden Zahlenreihen; wirklich unabhängige Strategien sollen nicht hoch korreliert sein.
+- Bei einer Korrelation von 0,20 ist die geteilte Ergebnisvarianz das Quadrat, 0,04 oder 4 Prozent: eine Strategie erklärt nur 4 Prozent der Variation der anderen.
+- Springt die Korrelation im letzten Monat auf 0,70, liegt die Überlappung nahe 50 Prozent, und die Strategien sind kaum unabhängig.
+- Korrelationen zwischen Strategien und Trades ändern sich über die Zeit, weil die Märkte sich ändern und wegen eigener verborgener Verzerrungen.
+- Im Übungsbeispiel bewegt sich die Mining-Aktie nicht im Gleichlauf mit dem Marktindex: bei großen Anstiegen oder Rückgängen des Index tendiert sie in die Gegenrichtung.
+- Über ein so kurzes Fenster ist das allein keine belastbare Beziehung, aber es wirft die Fragen auf, ob die Aktie mit Gold läuft, ob Gold gegen den Index läuft und ob die Stärke des US-Dollars beide gemeinsam beeinflusst.
+- Solche Charts sollen Intermarket- und Intramarket-Beziehungen sichtbar machen; die Frage nach dem Warum erzeugt Hypothesen, keine festen Schlüsse.
+- Das Volumen der betrachteten Halbstunde korreliert positiv mit der Preisvolatilität.
+- Charts von SPY gegen die Sektor-ETFs XLB, XLI, XLY, XLP, XLE, XLF, XLV und XLK zeigen, welche Sektoren führen oder nachlaufen und wo an Hochs und Tiefs Divergenzen entstehen.
+- Zwei Reihen mit sehr verschiedener Preisskala auf einer gemeinsamen Achse verdecken die Bewegung der kleineren Reihe; eine zweite Y-Achse macht die relativen Ausprägungen sichtbar.
 
 ## Funktionsweise
 
@@ -625,6 +636,9 @@ aktualisiert: 2026-12-13
 - Spearmans Stichprobenkoeffizient ist 12/(n(n² − 1)) mal der Summe der Produkte der um (n + 1)/2 zentrierten Ränge. Die Matrix RS dieser paarweisen Koeffizienten ist die Stichprobenkorrelationsmatrix der Rangvektoren und damit positiv semidefinit.
 - Kendalls Stichprobenkoeffizient ist der Kehrwert von (n über 2) mal der Summe der Vorzeichen von (Xt,i − Xs,i)(Xt,j − Xs,j) über alle Paare t < s. Für großes n ist die Auswertung zeitaufwendig, weil jedes Paar betrachtet wird. Die Matrix Rτ ist positiv semidefinit, weil sie eine normierte Summe von äußeren Produkten der Vorzeichenvektoren ist.
 - Die Momentenmethode für Copulas setzt die empirische Rangkorrelation in die theoretische Beziehung zwischen Rangkorrelation und Copula-Parameter ein. Ränder müssen dafür nicht geschätzt werden; die Aussage über die Copula ist in diesem Sinn randfrei.
+- Ein Sprung der Korrelation kann entstehen, wenn in einem starken Trend alle Breakouts in dieselbe Richtung laufen wie die Gewinnüberraschungen, oder wenn eine Gesamtmeinung zum Markt die Trade-Auswahl färbt.
+- Ein langsamer Markt kann wenig Breakout-Trades liefern und trotzdem Gewinne aus ausgewählten Aktien mit Gewinnüberraschungen; ein Tag mit wenig Gewinnmeldungen kann viele Breakouts wegen Wirtschaftsberichten liefern.
+- Werden die Handelsergebnisse korrelierter, ist zu fragen, ob die Ursache in Verzerrungen der Trade-Auswahl oder in Verschiebungen der Märkte liegt: im ersten Fall werden unkorrelierte Ideen gesucht, im zweiten wird die Größe jedes Trades gesenkt.
 
 ## Voraussetzungen
 
@@ -780,6 +794,8 @@ aktualisiert: 2026-12-13
 - Die Stärke der Beziehung im negativen Quadranten ist mit 0,19 niedriger als im positiven Quadranten mit 0,22, entgegen der zuvor beschriebenen allgemeinen Erwartung.
 - Im negativen Quadranten liegen nur zehn Datenpunkte, kaum ein Viertel der Zahl im positiven Quadranten, sodass die Korrelation schlechter geschätzt ist.
 - Zehn ist eine kleine Zahl, um eine veränderliche Beziehung zu schätzen.
+- In Phasen hoher Risikoaversion handeln Aktien, Festzins und Gold hoch korreliert.
+- Hochfrequente Daytrader halten die Korrelation niedrig durch eine relativ ausgeglichene Mischung aus Long- und Short-Trades, durch verschiedene Zeitrahmen oder durch verschiedene Trades in verschiedenen Aktien.
 
 ## Unterschiedliche Quellenpositionen
 

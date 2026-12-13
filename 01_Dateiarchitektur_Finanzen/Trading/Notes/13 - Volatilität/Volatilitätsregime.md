@@ -88,6 +88,17 @@ aktualisiert: 2026-12-13
 - Wird höhere Volatilität erwartet, werden die Pops des Popcorn-Prozesses in der Größe größer erwartet.
 - Bei wahrgenommenem erhöhtem allgemeinem Risiko, gezeigt durch gestiegene tatsächliche oder erwartete Volatilität, wird die Hurdle-Mindestrendite angehoben.
 - Was einen Volatilitätsspike verursachen würde, sind am Ende Menschen; Algorithmen sind Werkzeuge, und die Überlegung liegt weitgehend im Bereich der Spekulation.
+- Die Kurzfristvolatilität kann sich innerhalb weniger Monate halbieren. Im S&P-E-Mini fiel die mediane 30-Minuten-Spanne von 0,60 Prozent im Januar 2008 bei hohem VIX auf 0,28 Prozent im Mai bei niedrigerem VIX.
+- Jede unveränderliche Regelmenge für Stops, Ziele und Positionsgröße erzeugt beim Wechsel des Volatilitätsregimes stark unterschiedliche Ergebnisse. Die Änderungen der Marktvolatilität erzeugen emotionale Volatilität, weil Risiko und Belohnung jedes Trades sich bedeutsam ändern.
+- Hohe zu niedriger Volatilität frustriert aggressive Trader. Niedrige zu hoher Volatilität bedroht risikoaverse Trader.
+- Dieselbe Verschiebung entsteht beim Wechsel des Marktes, etwa vom S&P 500 zum Öl, oder von Aktie zu Aktie mit anderem Volatilitätsmuster.
+- Reicht die Handelserfahrung nicht über eine Vielfalt von Marktzyklen und Bedingungen, ist das Handelsgeschäft schlecht vorbereitet, Verschiebungen von Volatilität und Trend zu überstehen.
+- Die Niveaus von Volatilität und Risiko in den Märkten ändern sich, und Edges verschwinden; eine dokumentierte Methode, die in allen Märkten erfolgreich ist, hat Steenbarger nicht gesehen.
+- Nach einem eigenen Schnitt war Steenbarger am profitabelsten in Märkten mittlerer Volatilität, gekennzeichnet durch den VIX zum Zeitpunkt des Einstiegs.
+- Bei relativ niedriger oder sehr hoher Volatilität waren seine Renditen deutlich reduziert.
+- Dieses Muster sagte ihm, wann und wo Risiko zu nehmen ist.
+- Trader performen häufig in manchen Marktumfeldern besser als in anderen.
+- Steenbarger taggte jeden Trade danach, ob er in einem aufwärts trendenden, einem abwärts trendenden oder einem nicht trendenden Markt platziert wurde, bei seinem kurzfristigen Handel einfach danach, wie die laufende Session relativ zur vorherigen handelte.
 
 ## Funktionsweise
 
@@ -97,11 +108,15 @@ aktualisiert: 2026-12-13
 
 ## Anwendung im Trading
 
+- Carstens' erstes Prognosetool zeigt, wie der Renditepfad mit Änderungen der Volatilität variiert und wie viel Drawdown zu einem Volatilitätsniveau gehört; die Verschiebung kann vom Markt kommen oder davon, dass in jedem Trade mehr Risiko genommen wird.
 
 ## Regeln und Kriterien
 
 - Lineare Regression und Johansen-Test dürfen nicht auf der Mischung beider Regime geschätzt werden.
 - Die Regression wird nur auf den ersten 500 Tagen nach August 2008 geschätzt.
+- Die letzten 20 Tage liefern Median und Streuung der Hoch-Tief-Spannen über die eigenen Halteperioden und damit das aktuelle Regime, gegen das der laufende Tag verglichen wird.
+- Regeln werden ausdrücklich für verschiedene Volatilitätsumgebungen aufgestellt. Wird die Stimmung dunkel und frustriert, wird geprüft, ob ein Volatilitätswechsel die emotionale Verschiebung erklärt.
+- Das durchschnittliche Volumen zu jedem Tageszeitpunkt unterscheidet langsame, niedrigvolatile Tage von geschäftigen, höhervolatilen, und ein Anstieg über den Durchschnitt markiert Ausbrüche, bei denen große Teilnehmer den Wert neu bewerten.
 
 ## Risiken und Grenzen
 

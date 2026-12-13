@@ -192,6 +192,9 @@ aktualisiert: 2026-12-13
 - Ein Popcorn-Move der Spread-Reihe endet bei der Rückkehr zum lokalen Mittel, zuzüglich eines Stücks jenseits des Mittels durch stochastische Resonanz.
 - Beim Pop des Spreads ist die erwartete Rendite ein Bruchteil der Abweichung zwischen dem Spread und dem Prognosewert.
 - Seit Anfang 2004 beschreibt der Katastrophenprozess lokale Preis- und Spreadbewegungen besser, bei historisch niedrigem allgemeinem Niveau der Markt- und Spreadvolatilität.
+- Direktionalen Handel mit Relative-Value-Handel zu mischen, also long in einem Instrument und short in einem verwandten, ist einer der Wege, auf denen Trader nach Steenbargers Erfahrung am häufigsten solide Diversifikation erreichen.
+- Spread- und Paar-Trades können unabhängig von der Richtung des zugrunde liegenden Marktes funktionieren und liefern damit Diversifikation.
+- Die Handelshorizonte weiten sich erheblich, wenn nicht nur gefragt wird, ob ein Markt steigt oder fällt, sondern was gegenüber anderen Dingen steigt oder fällt.
 
 ## Funktionsweise
 
@@ -231,6 +234,9 @@ aktualisiert: 2026-12-13
 - Er schloss Gewinne, indem er eine Aktie verkaufte und gleichzeitig eine andere kaufte oder Aktien gegen die Wandelanleihen desselben Emittenten handelte.
 - Die Eigenschaften der Spread-Volatilität sind für die einfachsten Paare und für allgemeinere Fälle, einschließlich Aktienkörben, wichtig.
 - Der Spread wird nicht als Preis behandelt. Die Wett-Rendite ist die Rendite des Kaufs minus die Rendite des Verkaufs, bei gleichen Dollar-Einsätzen, nur auf die Long-Seite gemessen.
+- Gute Richtungsideen lassen sich in gute Paar-Trades drehen: ist bestimmt, dass ein Index, ein Sektor, ein Rohstoff oder eine Aktie steigen oder fallen wird, wird gefragt, welche verwandten Indizes, Sektoren, Rohstoffe oder Aktien diese Bewegung am ehesten maximieren.
+- Gekauft wird das Instrument, das die Bewegung am ehesten maximiert, verkauft das verwandte, das voraussichtlich hinterherhinkt.
+- In Beziehungen zu denken und zu handeln vergrößert das Arsenal der Ideen.
 
 ## Voraussetzungen
 
@@ -397,6 +403,10 @@ aktualisiert: 2026-12-13
 - Bis zum 6. August 1998 weitete sich der Spread auf mehr als das Doppelte des jüngeren historischen Maximums. Nicht die Größe, sondern das anhaltende Weiterlaufen erzeugt die Verluste.
 - Mit exponentiell gewichtetem Durchschnitt, Popcorn-Prozess und beschränktem Trend hielten Einstiege von Ende Februar bis Ende April und von Anfang Juni bis Anfang Juli, beide mit erheblichen Verlusten. Ende Juli gab es einen schnellen profitablen Trade.
 - Am Donnerstag, dem 20. August 1998, wurde die Übernahme von SAI durch AIG bekannt gegeben. Der Schluss am Mittwoch lag bei 64 3/8 Dollar, der reine Aktientausch setzte einen Aufschlag von 25 Prozent vor der Eröffnung.
+- Eine Paar-Idee ist, das vordere Ende der Zinskurve zu verkaufen und das lange Ende zu kaufen, in Erwartung einer Abflachung vor einer Straffung der Fed.
+- Eine weitere ist, Value-Aktien zu shorten und Growth-Titel zu kaufen, weil ein historisch weiter Performance-Spread zwischen beiden zu seinem Normalmaß zurückkehren soll.
+- Soll der S&P 500 höher laufen und ist der NYSE TICK ($TICK) relativ zum Dow TICK ($TICKI) stark, wird der Russell 2000 der Small Caps gekauft und der Dow Jones Industrial in gleichen Dollarbeträgen verkauft.
+- Diese Idee kann profitabel sein, auch wenn die ursprüngliche Richtung des S&P 500 nicht aufgeht: solange im breiten Markt relativ mehr gekauft wird als unter den Large Caps, wird Geld verdient.
 
 ## Unterschiedliche Quellenpositionen
 

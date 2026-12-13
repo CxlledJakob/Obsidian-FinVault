@@ -181,6 +181,18 @@ aktualisiert: 2026-12-13
 - Weil bei der Fortschreibung des Gewinnetrends Zahlen verwendet werden, glauben die Leute irrtümlich, das Verfahren sei mathematisch solide. Ein vergangener Trend ist eine Tatsache, ein künftiger Trend nur eine Annahme.
 - Es besteht eine starke Neigung, den Managementfaktor doppelt zu zählen. Der Kurs spiegelt die großen Gewinne, die gutes Management hervorgebracht hat, plus einen erheblichen Aufschlag für gutes Management als eigenen Posten. Das zählt denselben Trick zweimal und ist eine häufige Ursache der Überbewertung.
 - Qualitative Faktoren werden, wenn sie überhaupt erkannt werden, in den meisten Fällen überbetont. Werden Werte vor allem durch den Ausblick bestimmt, unterliegen die Urteile keinen mathematischen Kontrollen und werden fast unvermeidlich ins Extrem getrieben.
+- Steenbarger blieb bis ins letzte Quartal 2007 relativ bullisch für das längerfristige Aktienmarktbild. Erst das erzwungene Lesen informierter Ansichten, die mit der eigenen kollidierten, und das Heranziehen von Daten, die nicht ins eigene Rahmenwerk passten, änderten die Perspektive und vermieden erhebliche Verluste.
+- Was aus einer Sicht offensichtlich erscheint, kann aus einer anderen Zeitebene offensichtlich falsch sein.
+- Marktansichten, die man am meisten verachtet, muss man oft am ernstesten nehmen, weil man sie auf einer Ebene als bedrohlich empfindet.
+- Wer eine Marktansicht schnell abtut, sollte ihr einen zweiten Blick geben. Die Abwehr wäre unnötig, sähe man darin nichts Plausibles und Gefährliches.
+- Eine subtile Abwehr beginnt, sobald eine Position gegen einen läuft, mit einer hektischen Suche nach Information, die die eigene Idee stützt. Sie wehrt das Gefühl ab, falsch zu liegen, und sucht Gründe, im Trade zu bleiben und den Verlust ungeschehen zu machen. Diese Reaktion macht die Lage meist deutlich schlimmer.
+- Verhält man sich in einem Trade hektisch, gibt es gewöhnlich einen guten Grund für die Gefühle, und man muss ihnen zuhören.
+- Wer vergangene Muster an den aktuellen Märkten ausagiert, reagiert nicht mehr auf objektives Angebot und objektive Nachfrage. In den eigenen Mustern verloren, wird man blind für die Muster der Märkte.
+- Schemas sind mentale Landkarten. Ereignisse werden durch sie interpretiert, neue Ereignisse werden ihnen wenn möglich einverleibt, und das Verständnis wird nur angepasst, wenn es nötig ist. Die Welt wird nie direkt erlebt. Verzerren die Karten, sind die Wahrnehmungen verzerrt.
+- Verzerrte Schemas werden selbstverstärkend. Eine feindselige oder misstrauische Reaktion lässt andere die Annäherung einstellen, und das bestätigt die ursprüngliche Sicht. Dann werden die mentalen Karten nicht mehr überarbeitet, und man bleibt in negativen Weisen eingeschlossen, die Welt wahrzunehmen und auf sie zu antworten.
+- Automatische Gedanken sind keine objektive Einschätzung der Märkte oder des eigenen Tradings. Sie sind gelernte Reaktionen, die zur Gewohnheit geworden sind, sobald ein Schema ausgelöst ist.
+- Ein ausgelöstes Schema kann eine Lawine von Gedanken und Gefühlen absetzen, die mit der vorliegenden Situation nichts zu tun haben muss.
+- Die schlimmsten Trades kommen daher, auf die automatischen Gedanken zu reagieren statt auf die Märkte selbst.
 
 ## Funktionsweise
 
@@ -212,6 +224,11 @@ aktualisiert: 2026-12-13
 - Verdient man auf den meisten Trades mit Überzeugung 5 bis 6 und verliert auf den Trades mit 8 bis 10, kann das ein Bestätigungsfehler sein.
 - Verliert man dagegen stetig auf Trades mit niedriger Überzeugung, soll man sich strikt an Ideen mit hoher Überzeugung halten.
 - Das Feld Überzeugung im Blotter dient dazu, die Performance zu überwachen und einen solchen Bias zu erkennen.
+- Gespräche mit Tradern anderer Zeitebenen, Märkte oder Stile und Lektüre aus frischen Perspektiven zementieren die eigene Sicht oder stellen die Annahmen infrage.
+- Der Blick über einzelne Aktien, Sektoren, Währungskreuze und Assetklassen und auf das gesamte finanzielle Spielfeld hält davon ab, in eine Denkweise eingeschlossen zu bleiben und an vorgefassten Ideen zu kleben.
+- Kommentar von denen suchen, denen man am meisten widerspricht, und fragen, was man am Markt sähe, wenn dieser Kommentar sich als richtig erweist.
+- Ein Gerechtigkeitsschema sagt, Märkte sollten fair sein, Gelegenheit bieten oder sich verhalten wie in der Vergangenheit. Wer sich darin einschließt, öffnet sich für Frustration und Enttäuschung und verarbeitet die tatsächliche Marktaktivität nicht mehr objektiv.
+- Trader werden unruhig und schäumen über Märkte, die sich nicht bewegen, springen auf jedes neue Hoch oder Tief in der Hoffnung auf den Ausbruch und finden den Markt zurück in der langsamen Range.
 
 ## Regeln und Kriterien
 
@@ -229,6 +246,8 @@ aktualisiert: 2026-12-13
 - Die Gründe des Trades werden ins Journal geschrieben und die einzelnen Punkte mit Plus und Minus markiert, um zu sehen, ob die Fakten zur bestehenden Überzeugung verbogen werden.
 - Eine Checkliste von Fragen, die oft wieder aufgerufen wird, mildert Bias in der Entscheidung.
 - Weitere Gegenmittel sind das Journal mit Begründung und Ergebnis, Devil’s Advocate, gründliche Recherche der Gegensicht und ausgewogene Fragen.
+- Den Markt zu sich kommen zu lassen heißt, mit offenem Sinn an die Märkte heranzugehen und Muster zu verarbeiten, während sie sich entfalten, frei von Projektionen und frei von Konflikten, die auf das Trading übertragen werden.
+- Wer verfolgt, wie er mit Märkten und über sie spricht, kann von diesen wiederkehrenden Themen zurücktreten.
 
 ## Risiken und Grenzen
 

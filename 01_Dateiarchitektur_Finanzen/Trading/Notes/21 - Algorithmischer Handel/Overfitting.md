@@ -163,6 +163,21 @@ aktualisiert: 2026-12-13
 - Backtesting simuliert nicht notwendig, was tatsächlich geschehen wäre.
 - Ein großer Gewinn am Start in Echtzeit bedeutet nicht, dass das System gesichert ist.
 - Die Behauptung, zu wenige Regeln machten die Stichprobendaten und die Echtzeitanwendung unprofitabel, trifft nicht zu.
+- Jeff Miller grenzt richtiges Testen ausdrücklich vom Backfitting über einen kurzen Zeitraum ab: die Methode wird in einer Epoche entwickelt und danach an Daten anderer Märkte außerhalb dieser Epoche geprüft.
+- Rob Hanna nutzt den Test, um zu sehen, welche Indikatoren und Setups eine quantifizierbare Edge haben und welche nur Marktweisheit oder Hype sind.
+- Wer historische Muster mechanisch als feste Systeme handelt, ist nach Beobachtung des Autors überdurchschnittlich oft hochgegangen, weil die Muster an die untersuchte Periode gebunden sind.
+- Muster aus wenigen Jahren eines Bullenmarkts können im Bärenmarkt vollständig verschwinden; ein zu langer Lookback mischt Marktregime, die sich radikal unterscheiden.
+- Genug durchsuchte Kombinationen erzeugen per Zufall verlockende Muster; ohne sachlichen Grund bleibt so ein Muster wertlos, ganz gleich was die Daten sagen.
+- Jede zusätzliche Bedingung verkleinert die Stichprobe; die einfachsten Muster sind tendenziell die robustesten, und unter 20 Vorkommen im Lookback verdient ein Muster nicht die größte Aufmerksamkeit.
+- David Aronson fand unter mehr als 6.000 Indikatoren keinen signifikanten Prädiktor künftiger Marktrenditen; gängige Trading-Weisheit ist ungewöhnlich oft falsch.
+- Algorithmische Strategien haben besonders die kurzfristigen Muster umgebaut; wer ältere Daten so behandelt, als gälten dieselben Beziehungen noch, verfehlt diesen Bruch.
+- Zu viele Kontextbedingungen erzeugen eine sehr kleine Stichprobe, und unter 20 passenden Anlässen wird die Verallgemeinerung schwer; dann sind Kriterien zu lockern oder zu streichen.
+- Ein suggestiver, aber nicht schlagender Unterschied, minus 0,04 gegen minus 0,18 Prozent nach einem Aufwärtstag über beziehungsweise unter dem 20-Tage-Durchschnitt, rechtfertigt für sich keine Handelshypothese.
+- Durchschnitte können durch wenige Ausreißer viel größer wirken, als der Unterschied ist; die Dummy-Codierung der Richtung prüft, ob nur die Größe oder auch die Häufigkeit betroffen ist.
+- Die Auswertung soll Hypothesen erzeugen und nicht beweisen und kein statistisch signifikantes mechanisches System begründen.
+- Überlappende Fenster auf einer feineren Datenfrequenz als der untersuchten Frist verletzen die Unabhängigkeit und gehören nicht in einen Signifikanztest.
+- Die Fälle, die nicht ins Muster passen, zeigen die Drawdowns eines mechanischen Handels; oft sind gerade die Ausnahmen die großen Trendbewegungen.
+- Verhalten sich die letzten etwa fünf Fälle anders als die Historie, kann das alte Muster sich verschoben haben und nicht mehr gelten.
 
 ## Funktionsweise
 

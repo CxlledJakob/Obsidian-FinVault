@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Break-even Stop
@@ -21,6 +21,13 @@ aktualisiert: 2026-10-30
 
 ## Kernaussagen
 
+- Wird der Stop-Loss nach einem günstigen Verlauf umsichtig auf Breakeven angehoben, kann eine plötzliche, ungewöhnliche Adverse Excursion das Konto nicht mehr treffen.
+- Einen Buchgewinn zu verlieren ist dann enttäuschend, für sich genommen aber kaum eine Bedrohung des Kontos.
+- Die eigentliche Bedrohung liegt oft darin, wie ein solcher Rücksetzer verarbeitet wird, nicht im Dollarverlust des Buchgewinns.
+- Hoffnung auf die Rückkehr zum Breakeven, während eine Position verliert, führt oft dazu, Stop-Loss-Regeln zu verletzen.
+- Manche versprechen, die Disziplin nie wieder zu verletzen, wenn sie bei diesem einen Trade nur noch glatt herauskämen. Dass die Hoffnung das kognitive Bild beherrscht, spricht für mehr als ein wenig Verzweiflung. Auf irgendeiner Ebene ist bewusst, dass die Position nicht gut ist.
+- Das Schema darunter sagt, Geld zu verlieren sei nicht in Ordnung und Verlust sei gleich Versagen. Das macht selbst normale Marktverluste übermäßig belastend und löst das Halten über den Stop hinaus aus Hoffnung und das Nachlegen bei Verlusten aus.
+- Das Auftreten der Hoffnung selbst kann der Punkt sein, an dem man innehält und die automatischen Gedanken und Handlungen unterbricht.
 
 ## Funktionsweise
 
@@ -39,6 +46,8 @@ aktualisiert: 2026-10-30
 - Nach einem Swing-Tief und einer folgenden Aufwärtslücke wird der Stop auf Break-even gezogen; ein Gap-down bleibt davon ausgenommen.
 - Erreicht der Kurs die 100-Prozent-APP, das typische Welle-C-Ziel, wird der Schutzstop der zweiten Einheit auf Break-even gesetzt.
 - Steigt der Markt danach scharf um, bleibt durch die bereits geschlossene erste Einheit und den Break-even-Stop der zweiten mindestens ein kleiner Gewinn gesichert.
+- Eine Kardinalregel des Autors lautet, Trades, die sich um einen Schwellenbetrag zugunsten bewegt haben, nicht zu Verlusttrades werden zu lassen.
+- Ein Gewinntrade, der zum Breakeven zurückgekehrt und dann ins Minus gedreht war, wurde verlassen, obwohl die Hoffnung lief, er kehre zum Breakeven zurück. Der Orderflow zeigte, dass große Händler die Bids trafen und den Markt nach unten trieben. Der Ausstieg machte aus einem großen einen kleinen Verlust.
 
 ## Risiken und Grenzen
 
@@ -49,6 +58,9 @@ aktualisiert: 2026-10-30
 
 - Bei den Sojabohnen entstand am 8. Mai ein Swing-Tief bei 765, drei Tage später eine Aufwärtslücke; der Stop wurde auf Break-even gesetzt.
 - Im USD/CAD wurde der Kaufstop der zweiten Einheit auf Break-even gesetzt, als die 100-Prozent-APP bei 1,0145 erreicht war und die erste Einheit herausgenommen wurde.
+- Michael Seneadza entdeckte im detaillierten Handelsjournal die Angewohnheit, die anfänglichen Stop-Losses zu früh nachzuziehen.
+- Das stoppte ihn oft aus Gewinntrades auf Breakeven aus.
+- Genau diese eine Korrektur hat nach seiner Aussage erheblich zu seinem Ergebnis beigetragen.
 
 ## Unterschiedliche Quellenpositionen
 

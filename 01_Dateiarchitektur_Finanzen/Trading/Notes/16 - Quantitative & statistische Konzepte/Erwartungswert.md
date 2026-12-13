@@ -736,6 +736,20 @@ aktualisiert: 2026-12-13
 - Die erwartungsbasierte Information über einen plötzlichen Volatilitätsanstieg ist dem Modell aus der Datenanalyse nicht zugänglich, kann aber vom Modellierer mitgeteilt werden.
 - Der Cuscore ist die kumulative Summe der Abweichungen der Beobachtungsreihe yt vom Erwartungswert unter der angenommenen Steigung β.
 - Liegt keine Steigungsänderung vor, ist der Cuscore Q identisch null, weil jeder Punkt auf der Fortsetzung des Basistrends den Beitrag null liefert.
+- Die Wahl zwischen einem sicheren Gewinn von 1.000 Dollar und einer 75-Prozent-Chance auf 1.500 Dollar bei einer 25-Prozent-Chance auf 500 Dollar bringt über die Zeit mehr Geld, wenn die Chance genommen wird.
+- Das Testen der eigenen Trading-Setups erlaubt, die historischen Odds zu schätzen, dass der Markt zugunsten des Trades läuft.
+- Eine Edge ist eine positive Erwartung bezüglich der Renditen der eigenen Trades.
+- Historische Untersuchung soll Muster finden, die in der Vergangenheit mit einer Richtungs-Edge verbunden waren, und daraus die Hypothese bilden, dass ähnliche Tendenzen in der nahen Zukunft wieder auftreten.
+- Geschichte wiederholt sich an den Märkten nicht genau; sie ist trotzdem der beste verfügbare Leitfaden, und Märkte sind nie vollkommen vorhersagbar.
+- Rennie Yang setzt eine Musterquote erst gegen die Anytime-Odds derselben Frist: 83 Prozent höhere S&P-Schlüsse nach zehn Handelstagen standen 57 Prozent allgemeiner Tendenz gegenüber und bestätigten damit eine bullische Edge.
+- Die abhängige Variable ist in der Regel die künftige Preisänderung, weil das der Gegenstand des Handels ist.
+- Für Daytrading-Ideen dient die Rendite des nächsten Tages, für Swing-Hypothesen die der nächsten Woche, für das größere Bild die der nächsten 20 Handelstage; der Rahmen von einem bis 20 Tagen war für ihn am nützlichsten.
+- Nach schwachen Tagen im S&P 500 waren die Renditen des nächsten Tages am positivsten, nach starken Tagen am gebremstesten.
+- Ob der Unterschied handelt, ist qualitativ: 0,01 gegen 0,03 Prozent ist uninteressant, negative Durchschnitte nach starken Tagen und positive nach schwachen Tagen sind interessanter.
+- Nach einem Aufwärtstag lag der Durchschnitt des nächsten Tages bei minus 0,04 Prozent über dem 20-Tage-Durchschnitt und bei minus 0,18 Prozent darunter.
+- Kein sichtbarer Unterschied ist ebenfalls ein Befund: dann wird die Erwartung nach starken und schwachen Tagen gedämpft, weil auf dieser Frist weder Trend- noch Gegentrend-Effekt erkennbar ist.
+- Die Eröffnungslücke als unabhängige Variable ist die heutige Eröffnung minus den gestrigen Schluss, geteilt durch den gestrigen Schluss, mal 100; die Tagesänderung ab der Eröffnung ist der Schluss minus die Eröffnung, geteilt durch die Eröffnung, mal 100.
+- Für eine brauchbare Eröffnung braucht es Aktienindex-Futures oder einen ETF; der Cash-Index spiegelt die Eröffnung nicht korrekt, weil nicht alle Aktien in der ersten Minute handeln.
 
 ## Funktionsweise
 

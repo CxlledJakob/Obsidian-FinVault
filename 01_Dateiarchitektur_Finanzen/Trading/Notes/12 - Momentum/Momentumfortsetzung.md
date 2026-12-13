@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Momentumfortsetzung
@@ -58,6 +58,12 @@ aktualisiert: 2026-11-29
 - Trendbestimmung durch Absolute Momentum kann die Persistenz von Regimes ausnutzen.
 - Jegadeesh und Titman (1993) zeigen, dass Bewegungen einzelner Aktienkurse über sechs bis zwölf Monate künftige Bewegungen in derselben Richtung vorhersagen; anders als die langfristigen Trends von De Bondt und Thaler, die sich umkehren, setzen diese kürzeren Trends sich fort.
 - Fama (1991) räumt ein, dass Aktienrenditen aus vergangenen Renditen vorhersagbar sind und das von den Schlüssen der früheren Studien abweicht, sodass auch die schwache Effizienzmarkthypothese empirisch angefochten ist.
+- Für manche Märkte setzen sehr starke Märkte ihre Stärke in der nahen Frist fort, während schwächer steigende Märkte eher drehen.
+- Die Muster der steigenden Tage unterscheiden sich oft von denen der fallenden Tage.
+- Die meisten Anlässe können eine Gegentrend-Tendenz zeigen und nur eine relative Handvoll sehr großer Trendbewegungen enthalten.
+- Der Autor hat Werkzeuge dafür entwickelt, wann trendende Märkte Kraft gewinnen oder verlieren; sie halfen, Umkehren vorwegzunehmen, statt anzunehmen, dass steigende Märkte weiter steigen und fallende weiter fallen.
+- Folgt ein Markt seiner historischen Tendenz nicht, können besondere Kräfte am Werk sein, und daraus können gute Trades entstehen.
+- Ist auf der untersuchten Frist kein Unterschied zwischen starken und schwachen Tagen sichtbar, wird nicht angenommen, dass Trends Freunde sind.
 
 ## Funktionsweise
 

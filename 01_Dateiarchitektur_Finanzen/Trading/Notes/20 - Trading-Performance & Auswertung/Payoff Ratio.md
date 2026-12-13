@@ -34,6 +34,18 @@ aktualisiert: 2026-12-13
 - In einer Richtungswette steuert der erwartete Reversionsbetrag den Gesamtgewinn. Ist das Modell brauchbar, steigt der erwartete Gewinn mit der erwarteten Preisbewegung.
 - Bei gleicher unbedingter Preisverteilung senkt ein höheres Verhältnis von Gewinnern zu Verlierern die Gewinnvarianz, weil der Gewinn über mehr Gewinnwetten und weniger Verlustwetten verteilt wird.
 - Stop-Loss-Regeln und die Einsatzgröße verändern die Ergebnisse erheblich, sodass allgemeinere Absolutaussagen unklug sind.
+- Das Verhältnis der Größe des durchschnittlichen Gewinners zur Größe des durchschnittlichen Verlierers gehört zu den Eingaben, die den wahrscheinlichen Renditepfad bestimmen, neben der durchschnittlichen Größe des Gewinntrades, dem Verhältnis der Zahl der Gewinn- zu den Verlusttrades und der Variabilität der Renditen.
+- Ob Geld entsteht, weil man öfter richtig als falsch liegt, weil die Gewinntrades größer sind als die Verlierer, oder durch eine Kombination, wissen überraschend wenige Trader.
+- Wie viel Variation in diesem Größenverhältnis für einen selbst normal ist, muss bekannt sein.
+- 60 Prozent Gewinntrades helfen nicht, wenn die durchschnittliche Größe der Verlierer doppelt so groß ist wie die der Gewinner.
+- Wer einen Dollar riskiert, um zwei oder mehr zu machen, kann in weniger als der Hälfte der Fälle richtig liegen und im Plus enden.
+- Wer zwei Dollar riskiert, um einen zu machen, tut sich auf Dauer schwer.
+- Die Aufgabe ist, Carstens' Forecaster mit der eigenen Kante und der durchschnittlichen Gewinngröße zu füttern und die Gewinngröße zu variieren, bis Risiko, Ertrag und Drawdown finanziell lohnen, ohne zu überwältigen.
+- Dave Mabe: Eine seiner profitabelsten Strategien hatte eine Gewinnquote unter 30 Prozent.
+- Eine hohe Trefferquote korreliert bei ihm schlecht damit, Geld zu verdienen, und die Trefferquote ist überschätzt.
+- Der Erfolg der guten Trader, mit denen der Autor gearbeitet hat, kommt daher, im Recht den vollen Vorteil zu nehmen und im Unrecht die Verluste zu begrenzen.
+- Trades, die breakeven sind oder nur wenig gewinnen oder verlieren, können gute Disziplin beim Schneiden von Verlierern anzeigen, aber auch das Problem, Gewinner viel zu früh zu verlassen.
+- Einen falschen Trade schnell zu erkennen soll die durchschnittliche Größe der Verlusttrades unter der durchschnittlichen Größe der Gewinner halten; das gilt als wesentliche Zutat des Handelserfolgs.
 
 ## Funktionsweise
 
@@ -43,6 +55,9 @@ aktualisiert: 2026-12-13
 
 ## Anwendung im Trading
 
+- Carstens' zweites Prognosetool nimmt das Verhältnis der Größe durchschnittlicher Gewinner zu Verlierern und zeigt über viele Läufe die Renditepfade einer Folge von 100 Trades.
+- Das Verhältnis zu verschlechtern, indem Verlierer zu lange gehalten oder Gewinner zu kurz abgeschnitten werden, simuliert ein schlechtes Chance-Risiko je Trade und die Folgen für die Renditen.
+- Ein Meilenstein in Steenbargers Entwicklung war, Verlusttrades konsistent kleiner zu halten als die Gewinner; wenige große Verlierer hatten die frühe Gesamtperformance beeinträchtigt.
 
 ## Regeln und Kriterien
 
@@ -54,6 +69,11 @@ aktualisiert: 2026-12-13
 
 ## Beispiele
 
+- Trader A hat ein Verhältnis der Größe der Gewinner zur Größe der Verlierer von 0,90 bei 48 Prozent Gewinntrades, eine kleine negative Kante. Trader B hat 1,10 bei 52 Prozent, eine kleine positive Kante.
+- Über 100 Tage verliert A im Schnitt rund 3 Prozent, B gewinnt rund 3 Prozent.
+- Ob die Gewinngröße 10 Prozent kleiner oder 10 Prozent größer ist als die durchschnittliche Verlustgröße, ist kein großer Abstand und kann zusammen mit dem Schritt von 52 auf 48 Prozent Gewinnern aus einer bescheidenen Gewinnkante einen konsistenten Verlierer machen.
+- Beim Kauf zu 49 Dollar, Stop bei 48 Dollar und Ziel 51 Dollar steht ein Punkt Risiko zwei Punkten Zielgewinn gegenüber.
+- Beim Kauf zu 50 Dollar stehen zwei Punkte Risiko einem Punkt Ziel gegenüber.
 
 ## Unterschiedliche Quellenpositionen
 

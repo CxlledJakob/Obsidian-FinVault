@@ -31,6 +31,9 @@ aktualisiert: 2026-12-13
 - Ein hoher Wert im Volumen-Rate-of-Change zeigt lediglich ein hohes Volumenniveau an.
 - Dieser hohe Wert kann während einer Rally oder eines Rückgangs entstehen und bedeutet nicht schon einen overbought oder oversold Markt.
 - Anders als der Demand Index, der immer mit dem Preis läuft, ist ein hoher Volumen-Rate-of-Change keine Richtungsaussage über den Preis.
+- In der Untersuchungstabelle ist die Rate of Change eine eigene Spalte neben Datum, Open, High, Low, Close, Volumen und weiteren Indikatoren.
+- Die prozentuale Änderung von einer Periode zur nächsten ist die Differenz der beiden Werte, geteilt durch den Ausgangswert, mal 100.
+- Untersucht werden meist nicht die Rohstände, sondern diese Änderungen von Periode zu Periode.
 
 ## Funktionsweise
 

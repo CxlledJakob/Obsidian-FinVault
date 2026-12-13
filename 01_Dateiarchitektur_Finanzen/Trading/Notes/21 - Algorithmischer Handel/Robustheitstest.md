@@ -45,6 +45,13 @@ aktualisiert: 2026-12-13
 - Auch die besten Systeme versagen über lange Zeiträume.
 - Zufallsereignisse können ein schlecht konzipiertes System gefährden.
 - Ein großer Gewinn zu Beginn der Echtzeit sichert das System nicht.
+- Befunde sind am robustesten, wenn der Lookback steigende, fallende, seitwärts laufende sowie hoch- und niedrigvolatile Marktbedingungen enthält.
+- Zu viele Bedingungen auf einmal machen die Stichprobe klein; unter 20 Anlässen sind die Kriterien zu lockern oder zu reduzieren.
+- Ein einzelner Kontextvergleich, der nur suggestiv ist, trägt eine Hypothese nicht allein; weitere Untersuchungen sollen folgen.
+- Weichen die letzten etwa fünf Fälle vom historischen Muster ab, und das über viele Variablen und Zeiträume, kann sich das Muster verschoben haben und der alte Befund nicht mehr halten.
+- Die Ausnahmen des Musters sind mitzuprüfen, weil sie die Drawdowns eines mechanischen Einsatzes und oft die großen Bewegungen enthalten.
+- Am saubersten bleiben die Beobachtungen unabhängig, wenn die Vorperiode auf die unmittelbar nächste Periode wirkt und die Fenster nicht überlappen.
+- Ergebnisse sind nur so gültig wie die Daten und die Transformationen, die man ihnen auferlegt.
 
 ## Funktionsweise
 

@@ -121,6 +121,54 @@ aktualisiert: 2026-12-13
 - Value-Investoren setzen der Fixierung des Spekulanten auf schnellen Gewinn das Bemühen entgegen, Verlust zu vermeiden.
 - Eine volatile Aktie kann tief unterbewertet und dadurch eine Anlage mit sehr niedrigem Risiko werden.
 - Der Wunsch, von guten Ideen voll zu profitieren, wird von der Furcht gemildert, Pech zu haben oder falsch zu liegen.
+- Trader katastrophieren, indem sie den Verlust nicht als normalen, erwartbaren Teil des Handelns unter Unsicherheit sehen, sondern als Bedrohung ihrer Selbstwahrnehmung oder ihres Lebensunterhalts.
+- Wenn sie Geld verdienen, fühlen sie sich hell über die Zukunft und gut über sich. Nach einer Serie verlierender Tage werden sie vom Verlust verzehrt. Statt für Gewinne zu handeln, handeln sie, um kein Geld zu verlieren, und können ihre Fertigkeiten nicht mehr natürlich und automatisch ausführen.
+- Der Druck, einen Gewinn zu machen, schneidet Gewinntrades ab, sodass Ideen ihr Potenzial nicht erreichen.
+- Verluste als Gelegenheit zum Lernen zu behandeln nimmt einen guten Teil der Bedrohung aus dem Verlieren. Leistungsangst schmilzt, sobald es in Ordnung ist, etwas zu vermasseln.
+- Dauer und Tiefe der eigenen typischen Slumps zu kennen und sie als normalen Teil zu akzeptieren nimmt ihnen den Bedrohungswert.
+- Risikoaversion kann Gewinne vorzeitig stoppen. Über die Zeit bringt die 75-Prozent-Chance auf 1.500 Dollar bei 25 Prozent Chance auf 500 Dollar mehr als der sichere Gewinn von 1.000 Dollar. Im Einzelfall erscheint es töricht, den sicheren Gewinn liegen zu lassen.
+- In dieser Lage wird die Entscheidung ebenso für den Seelenfrieden getroffen wie für die Gesamtrentabilität. Stop-Profit-Marken werden gesetzt, um Gewissheit zu erreichen, nicht um die Rendite zu maximieren.
+- Einen Trade bis zum Ziel durchzusehen verlangt ungewöhnliche Sicherheit und die Toleranz von Unsicherheit. Je weiter der Trade läuft, desto mehr Buchgewinn ist künftigem Risiko ausgesetzt, auch wenn das Chance-Risiko-Bild günstig bleibt.
+- Gewöhnlich braucht es mehr Vertrauen, in einem Gewinntrade sitzen zu bleiben, als ihn einzugehen, weil mehr Buchgewinn auf dem Spiel steht.
+- Wer Stop-Losses strikt befolgt, kann trotzdem Mühe haben, Gewinne laufen zu lassen, und verkleinert so den Belohnungsteil. Über die Zeit sind die Gewinner nicht viel größer als die Verlierer, manchmal kleiner.
+- Der Verlust eines Buchgewinns wird oft nicht als glattgestellter Trade ohne Verlust gelesen, sondern als Anlass für Selbstbeschuldigung. Bis zum ungesund risikoaversen Extrem genommen, kann so wenig Risiko eingegangen werden, dass die möglichen Erträge stark sinken.
+- Nach einer Verlustphase werden Trader risikoavers und lassen gute Trades aus.
+- Leistungsangst kürzt Gewinntrades. Stop-Loss-Niveaus werden ignoriert, um Verluste nicht zu realisieren.
+- Der Blick auf den laufenden P/L toleriert bei einer kleinen Position übernormal große Verluste, weil es nicht wehtut, und nimmt bei einer großen Position Gewinne zu schnell mit, um einen sicheren Gewinn zu verbuchen.
+- Auf verlorene Trades nachzulegen, um Geld zurückzuholen, ist ein bekanntes Fehlmuster. Oft ist bekannt, dass das falsch ist, und unbekannt, wie nach einem Stop mit guter Recherche wieder eingestiegen wird.
+- Das natürliche Muster ist, Trades erst zu verlassen, wenn der Schmerz des Verlusts zu groß ist. Dagegen wird ein regelbasiertes Stop-Loss-Niveau gesetzt, begleitet von der Wichtigkeit der Regel, den Verlusten aus dem Bruch und dem Nutzen des Einhaltens.
+- Nach einem Verlust oder einer Verlustserie verletzt Risikoaversion die Setup-Regeln.
+- Die Versuchung, aufzustocken, wenn die Position durch das Stop-Loss-Niveau läuft, wird in der Bildarbeit geprüft und durch das Ausführen des Stops ersetzt.
+- Der Trader verweigert in diesem Moment, was er tun möchte, und folgt der Stop-Regel, statt dem Schmerz des Verlusts nachzugeben.
+- Die Sorge, einen Gewinn zu schützen oder einen Verlust zu verkleinern, führt dazu, dem Plan vorzugreifen und vor dem logischen Stop-Loss oder dem Gewinnziel auszusteigen.
+- Der Preis ist, nie voll an der Oberseite der eigenen Ideen teilzunehmen und im Gewinn- und Verlustverlauf herumzuhacken.
+- Solange dieses Schutzmuster läuft, bleibt die Angst vor Verlust unberührt und wird nicht gemeistert. Die Wiederholung verstärkt sie.
+- Die neue Endung ist, die Abwehr zu verweigern und mit der Angst im Trade sitzen zu bleiben, statt den Gewinn vorzeitig festzuhalten oder den Verlust vor dem geplanten Stop zu kappen.
+- Bei richtiger Größe und angemessenem Chance-Risiko ist der vorbestimmte Verlust nicht katastrophal. Ihn zu erleben und zu sehen, dass er nicht so schlimm war, nimmt dem Drang die Grundlage, Gewinne zu früh zu schützen und Verluste zu früh zu verkleinern.
+- Definiert ein Sicherheitsschema Gefahr als jeden Rücksetzer von einem Equity-Hoch und nicht als echten Kapitalverlust, werden Gewinner zu früh realisiert. Schon relativ kleine Rücksetzer lösen Gewinnmitnahme aus, und die kurzfristige Sicht verpasst die längerfristige Bewegung.
+- Gewinne zu kurz abzuschneiden ist dabei die gleiche Gefahr wie der vermiedene Buchverlust. Eine realistischere Definition von Gefahr umfasst auch die verlorene Gelegenheit.
+- Das Hoffnungsschema hält Verlierer. Automatische Hoffnung auf die Rückkehr zum Breakeven führt dazu, Stop-Loss-Regeln zu verletzen und bei Verlusten nachzulegen. Danach folgen Bedauern und Selbstbeschuldigung.
+- Eine Position über das Gewinnziel hinaus zu halten, um den Tag zurückzugewinnen, kann nach der Umkehr nur einen kleinen Gewinn lassen. Ein günstiger Trade wird ausgelassen, weil kein weiteres Geld verloren werden soll.
+- Angst, Geld zu verlieren, setzt die Stops zu eng. Der zusätzliche Verlust in choppiger Bewegung steigert dieselbe Angst. Dasselbe Geldrisiko mit weiteren Stops durchbricht den Zyklus.
+- An neuen P/L-Hochs wurde ein profitabler Trader risikoavers, kürzte die Größe und handelte seltener, um Gewinne festzuhalten.
+- Er verhielt sich dabei wie nach einem drastischen Drawdown.
+- Der Leitsatz lautete, man gehe nie pleite, wenn man einen Gewinn mitnehme.
+- Er verpasste dadurch Gelegenheit und beruhigte sich mit der positiven Equity-Kurve.
+- Die Sicherheit, nichts zu verlieren, wurde als mangelndes Vertrauen gelesen, Geld zu verdienen und Drawdowns aufzuholen.
+- Nach einem Stop nahm er in den nächsten Ideen zu wenig Risiko, obwohl sie Überzeugung trugen.
+- Ein Gewinntrade wurde zu früh geschlossen, und der Markt lief fünf Punkte weiter.
+- Das Selbstgespräch verlangte, Gewinner zu halten, während der Plan in choppy Märkten schnellere Gewinnmitnahme vorsah.
+- Aus einem Trade im schlimmsten Moment auszusteigen, wenn alle verkaufen, fühlt sich wie Erleichterung an, weil der Schmerz aufhört, obwohl der Zeitpunkt im Schnitt ungünstig ist.
+- Diese negative Verstärkung hält das Muster aufrecht.
+- Eine Position über den Stop zu halten, um eine Gewinnserie nicht als beendet zu realisieren, bindet stärker ans Gewinnen als an gutes Handeln.
+- Dieser eine Trade hätte zu Ende gedacht jeden Gewinn der Serie zurückgeben können.
+- Nach einem Lauf in die richtige Richtung und einem kleinen Rücksetzer nimmt der eine Trader aus Angst, den Gewinn zu verlieren, einen schnellen kleinen Gewinn.
+- Im ermüdeten Zustand wird man nach Verlusten entmutigter und risikoaverser.
+- Viele werden aus guten Trades geschüttelt, weil sie nicht verlieren wollen, statt Gewinne zu maximieren.
+- Ein Trader wartete nach einem Rücksetzer auf die Hochwassermarke, um einen verpassten besseren Ausstieg nachzuholen, und kürzte damit die Idee.
+- Oft nahm er den Gewinn auf dem ersten Rebound, und die folgende Schuld trieb ihn zu weiteren großen Treffern mit demselben Fehler.
+- Aufregung über Gewinne und die mentale Buchführung der Buchgewinne sind der erste Schritt zur Panik, wenn die Gewinne bedroht sind.
+- Sorge kann eine kleinere Sorge an die Stelle einer größeren setzen und wirkt dann als negative Verstärkung.
 
 ## Funktionsweise
 
@@ -132,9 +180,14 @@ aktualisiert: 2026-12-13
 ## Anwendung im Trading
 
 - Mit dieser Präferenz wird die allgemeine Abneigung verbunden, Aktien zu halten, bekannt als Equity-Premium-Puzzle (Mehra und Prescott 1985, Benartzi und Thaler 1995).
+- Die Unwilligkeit, am vorgesehenen Stop einen Verlust zu nehmen, endet in einem viel größeren Verlust.
+- Angst lässt einen guten Trade verlassen, bevor er das Kursziel erreichen kann.
+- Der Wunsch, nach einer längeren flachen Phase die Woche profitabel zu beenden, kann die mögliche Umkehr eines Gewinntrades zur Bedrohung machen, obwohl der Trade nach Plan läuft.
+- Trader hassen Verlieren so sehr, dass sie alles tun, um zu gewinnen, einschließlich schlecht zu handeln. Das ist der Boden des Pressings bei den Wettbewerbsorientierten.
 
 ## Regeln und Kriterien
 
+- Die Probe löscht zuerst die Reaktion auf den Anfangsgewinn und dann auf den Rücksetzer, der einen Teil des Gewinns auffrisst, bis weder Aufregung noch Furcht kommt und der Plan in Kraft bleibt.
 
 ## Risiken und Grenzen
 

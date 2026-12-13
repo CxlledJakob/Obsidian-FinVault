@@ -101,6 +101,11 @@ aktualisiert: 2026-12-13
 - Finanzreihen liefern die Änderungsrate nicht mit, und der geglättete lokale Trend vor der Katastrophe wird verunreinigt.
 - Penny-Ticks haben die Trägheit des Achtel-Ticks beseitigt und die Dynamik zu den beschriebenen Katastrophenbewegungen geändert.
 - Weitreichende Strukturänderungen aus Kapitel 10 erzeugen die Bedingungen eines neuen Paradigmas.
+- Verhält sich der Markt in den letzten etwa fünf Fällen eines Musters deutlich anders als historisch, erwägt der Autor eine Verschiebung der Marktmuster.
+- Verhalten sich die letzten Fälle über viele verschiedene Variablen und Zeiträume abnormal, verstärkt das den Eindruck eines Marktshifts.
+- Das wiederholte Durchrechnen historischer Ergebnisse schärft das Gespür dafür, wann Muster sich ändern und historische Präzedenzfälle nicht mehr gelten.
+- Weicht der Markt von seiner historischen Tendenz ab, können besondere situative Kräfte am Werk sein, und daraus können gute Trades entstehen.
+- Analysen informieren nur über historische Tendenzen; ein Markt, der sich nicht konsistent mit seiner Geschichte verhält, weist auf diese Kräfte hin.
 
 ## Funktionsweise
 

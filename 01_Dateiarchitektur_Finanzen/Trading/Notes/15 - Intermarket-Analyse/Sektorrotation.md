@@ -80,6 +80,10 @@ aktualisiert: 2026-12-13
 - Ein Verhältnis wie Aluminium zu Banken zeigt den Wechsel des Zyklus in ein inflationäres Stadium. Spätzykliker dürfen gekauft werden, wenn ihre technische Verfassung solide ist. Im Allgemeinen bleibt man bei ihnen, weil die Wahrscheinlichkeiten für sie sprechen. Andere Gruppen können unter besonderen Umständen den Markt schlagen und bei solider Technik gekauft werden.
 - Top-down wählt die Aktie, wenn der Markt stimmt, die Branchengruppe positiv aussieht und die Aktie besonders gegen die Gruppe attraktiv ist.
 - Wachstumsaktien eignen sich besser für Buy-and-Hold als Zykliker und als Aktien mit hohem Beta.
+- Intermarket-Beziehungen sind besonders fruchtbarer Boden für Handelsthemen. Steenbarger aktualisiert im TraderFeed-Blog regelmäßig, wie Sektoren des Aktienmarkts relativ zueinander handeln; das zeigt Themen von wirtschaftlichem Wachstum und von Schwäche sowie Lead-Lag-Beziehungen.
+- Diese Sektorenthemen wechseln periodisch. Finanzwerte, die Marktführer gewesen waren, wurden zuletzt zu starken Nachzüglern, bleiben über die mittlere Frist aber oft dauerhaft genug, um für aktive Trader lohnende Ideen aufzusetzen.
+- Steigen und Fallen der Korrelationen unter Sektoren und Märkten sind ein Weg, entstehende Themen und Themen, die sich verschieben, zu erkennen.
+- Ein Thema kann anhalten, auch wenn der breite Markt in der Range bleibt; solche Themen früh zu fangen ist der Kern des Mitreitens von Trends.
 
 ## Funktionsweise
 
@@ -92,6 +96,9 @@ aktualisiert: 2026-12-13
 
 ## Anwendung im Trading
 
+- Kurzfristige Trader lesen Themen daran, wie Europa und Asien vor der US-Eröffnung handeln, ob Zinsen, Rohstoffe und der Dollar steigen oder fallen, ob die Overnight-Trader risikoavers sind oder riskantere Assets kaufen und sicherere verkaufen, und ob asiatische oder europäische Märkte auf Wirtschaftsdaten oder Zentralbankentscheidungen neue Value-Niveaus ausbrechen.
+- Diese Overnight-Ereignisse färben oft den Morgenhandel in den USA und setzen Ideen dazu auf, ob ein Markt relativ zum Vortag neue Hochs oder Tiefs anläuft.
+- Wer Aktien und Sektoren verfolgt, die häufig neue Hochs und neue Tiefs machen, und wer führende und nachlaufende Sektoren bei aktuellen Nachrichten beobachtet, hebt die gerade aktiven Themen hervor.
 
 ## Regeln und Kriterien
 
@@ -101,6 +108,11 @@ aktualisiert: 2026-12-13
 
 ## Beispiele
 
+- Ein Portfoliomanager kann aus hohen Benzinpreisen und schwächeren Wohnimmobilienwerten schließen, dass fehlendes verfügbares Einkommen die zyklischen Konsumwerte trifft, den Sektor Consumer Discretionary shorten und Basiskonsumgüter kaufen, die rezessionsfester sind.
+- Sind die Ölpreise stark, können die Aktien von Unternehmen der alternativen Energie neue Hochs machen; das ist ein Thema zum Verfolgen.
+- Nach einer Kreditklemme können Bankaktien neue Tiefs machen.
+- Ist ein Konjunkturbericht stärker als erwartet und folgt anhaltendes Kaufen, werden die Sektoren und Aktien verfolgt, die die Bewegung früh anführen, und für einen Trend gehandelt, besonders wenn sie Marktrücksetzer gut halten. Viele solcher Themen laufen mehrere Tage und setzen Swing-Bewegungen auf.
+- Schwächt die Wirtschaft und muss die Federal Reserve die Zinsen senken, hat das Folgen für Anleihen und den US-Dollar; niedrigere Zinsen und ein schwächerer Dollar können Unternehmen stützen, die im Ausland Geschäfte machen, weil ihre Güter für Verbraucher in anderen Ländern billiger werden.
 
 ## Unterschiedliche Quellenpositionen
 

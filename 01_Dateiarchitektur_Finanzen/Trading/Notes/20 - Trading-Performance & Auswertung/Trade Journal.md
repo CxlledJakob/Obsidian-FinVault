@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Trade Journal
@@ -30,6 +30,64 @@ aktualisiert: 2026-11-29
 - Schnell und einfach heißt, dass es getan wird und die relevante Information steht; ausführlich und kompliziert heißt, dass es wahrscheinlich nicht regelmäßig getan wird.
 - Gute Aufzeichnungen sichern den Erfolg nicht, ihr Fehlen sichert nach Überzeugung des Autors das Scheitern.
 - Aufzeichnen, prüfen und auswerten ist der Unterschied, über den man keine Wahl hat.
+- Wer kein Journal führt, dessen innerer Coach ist stumm.
+- Ein Trading-Tagebuch bringt einen dem schlechtesten Trading von Angesicht zu Angesicht und macht es zur Gelegenheit.
+- Viele Trader beschränken das Journal auf das Aufzählen alles Falschen. Selbstcoaching wird dann wenig mehr als Selbstkritik, und gespiegelt werden Inkompetenz und Scheitern.
+- Das Journal ist selbst keine Änderungstechnik, führt aber oft zu Änderung, sobald die eigenen Muster samt kostspieligen Folgen kristallklar sind. Manchmal macht es auf Muster aufmerksam, die unbekannt waren.
+- Der beste Vorhersagewert für das Scheitern im Handelsberuf ist, die Selbstbeobachtung nicht durchzuhalten. Ziele ohne sie bleiben gute Vorsätze.
+- Viele geben es auf, weil sie vom Handeln und Geldverdienen motiviert sind, nicht davon, sich und die Märkte zu verstehen. Bei den besten Tradern ist Selbstmeisterung die Kernmotivation.
+- Es gibt kein Format für alle. Das Format wird dem eigenen Bedarf und Stil angepasst. Die Arbeit beginnt, wenn genug Einträge da sind, um die Faktoren der besten und schlechtesten Trades und Tage zu sehen.
+- Der Wert des Journals ist, die Selbstwahrnehmung zu strukturieren und regelmäßig und automatisch zu machen. Ein Teil steht neben Entscheidung und Ausführung, beobachtet und übt Kontrolle aus.
+- Das Journal wird nicht beendet, bevor eine emotionale Verbindung zu den Kosten der negativsten Muster und zum Nutzen der besten besteht. Abstrakte Affirmationen motivieren diese Änderung nicht.
+- Fehlen reichlich konstruktiv ausgedrückte Emotionswörter, fasst das Journal Änderungen zusammen und motiviert sie nicht.
+- Geht lautes Selbstbeobachten nicht, etwa weil andere im Raum handeln, leistet ein psychologisches Journal dieselbe Funktion. Im Detail stehen dort Gedanken und Gefühle, die Versuchung, sie verschwinden zu lassen, und wie dieser Weg in der Vergangenheit geschadet hat.
+- Lautes Sprechen und Schreiben im Journal beseitigen überlernte Verhaltensmuster für sich allein nicht, geben aber Optionen.
+- Das Journal dient dazu, Beobachter der Angst zu bleiben, statt in ihr zu versinken, wenn die alte Abwehr verweigert wird.
+- Im Journal wird das Selbstgespräch darauf geprüft, wo Märkte und Trading vermenschlicht werden.
+- Die Person, der man für die eigene Entwicklung Rechenschaft gibt, sollte P/L, Trading-Journale und die Verfolgung persönlicher Ziele anvertraut bekommen.
+- Die richtigen Beziehungen geben dem Selbstcoaching eine Wirklichkeit, die über bloße Einträge im Trading-Journal hinausgeht.
+- Journale, die nur Fehler und Besserungsbedarf listen, verknüpfen den Handel mit Bestrafung und werden schwer durchgehalten.
+- Ein positives Journal über einige Wochen hält fest, was in festen Kategorien richtig war.
+- Zuerst werden auch sehr kleine richtige Dinge notiert und später nur größere, sodass auch an Verlusttagen etwas zu schreiben bleibt.
+- Der Fokus auf dem Aufbau statt auf dem Niederreißen macht den Fortschritt leichter durchzuhalten.
+- Der Tausch der wöchentlichen positiven Berichte mit Peers verstärkt das Journal.
+- Wiederholung eines übergroßen Gewinns oder Verlusts im Journal macht das Ereignis vertraut und nimmt ihm die starke Emotion.
+- Equity-Kurve, Zahl der Gewinn- versus Verlusttrades, durchschnittliche Größe der Gewinner und der Verlierer, durchschnittlicher Gewinn oder Verlust je Trade und die Variabilität der Tagesrenditen sind nach Steenbargers Einschätzung ein wesentlicher Teil der Journale jedes ernsthaften Traders.
+- Detaillierte Kennzahlen zum Handel zu führen ist der wichtigste einzelne Schritt, um die Performance voranzubringen; sie zeigen, was richtig und was falsch gemacht wird.
+- Die Auswertung soll festhalten, was nach dem Einstieg und nach dem Ausstieg geschieht: die durchschnittliche Hitze auf Gewinntrades, die durchschnittliche günstige Bewegung nach dem Ausstieg und das Geld, das durch einen ungeduldigen Einstieg oder einen überstürzten Ausstieg liegen bleibt.
+- Diese Daten stehen oft nicht in der reinen Gewinn- und Verlustübersicht.
+- Weitere Perspektiven auf Trader-Kennzahlen stehen in David Adlers Lektion in Kapitel 9.
+- Der Wert des Journals liegt in der Durchsicht Monate und Jahre später, nicht nur im ersten Schreiben.
+- Jeder Eintrag soll eine Lektion für die Zukunft enthalten, damit das Lernen von heute das Morgen bereichern kann.
+- Fehltritte zeigen sich im Konto und müssen dokumentiert werden, sonst wiederholen sie sich unbemerkt.
+- Auch mit Journal wiederholen sich Fehler, dann aber als erkannte Wiederholung.
+- Über Gedanken im Trade, die Marktsicht und das, was ein Setup ausmacht, zu schreiben, strukturiert den Ansatz.
+- Über die Dämonen und Hindernisse des Handels zu schreiben ist der erste Schritt, sie zu lösen.
+- Solange das System nicht mechanisch und automatisiert ist, bleibt man Mensch und macht Fehler, und der erste Schritt ist, sie offenzulegen.
+- Steenbarger lernte aus den Aufzeichnungen des eigenen Handels Dinge über die Performance, die er früher nicht erkannt hatte; oft machen wenige Änderungen den Unterschied zwischen Break-even und Gewinn.
+- Eine Datenbank macht aus dem Journal ein aktives Forschungswerkzeug: Charles Kirks BOO-Buch speichert jeden Trade, Marktbeobachtungen, Gelerntes sowie zu jeder Strategie und jedem Screen die Performance über verschiedene Zeiträume und macht sie mit wenigen Eingaben abrufbar.
+- Journale werden mit der Zeit unhandlich, und aus alten Einträgen lässt sich schwer etwas ziehen; die Datenbank hält die Vergangenheit als Lernquelle für die Gegenwart verfügbar.
+- Die größte Lücke seiner Karriere war, dieses Buch nicht früher zu beginnen; der wissenschaftliche, evidenzbasierte Umgang damit dient dazu, Fertigkeiten und Strategien zu prüfen und früh zu erkennen, wenn eine Strategie unter bestimmten Marktbedingungen aufhört zu funktionieren.
+- Das Buch dient auch dazu, neue Strategieideen festzuhalten, die er in den eigenen Handel übernehmen will.
+- Dave Mabe: Das Journal ist mächtiger als jeder Indikator oder jede Plattform und die Grundlage seines Handels; der Verstand kann täuschen, die Ausführungsdaten nicht, und die Ergebnisse werden aggregiert an den Zielen gemessen.
+- Ziele setzt er als Spanne von konservativ bis radikal, nicht als einen einzelnen Dollarbetrag über eine Frist; ein einzelnes hohes Ziel bereitet die Enttäuschung vor, wenn es verfehlt wird.
+- Jason Goepfert führt neben den öffentlichen Kommentaren ein persönliches Journal zu Befinden, anekdotischer Evidenz und Schlagzeilen und sieht es periodisch durch; es hält ihn ehrlich und prüft die Angst vor einem Trade.
+- Die Durchsicht zeigte, dass er auch vor früheren Gewinntrades ängstlich war; die aktuelle Angst ist damit kein Signal, den Trade auszulassen.
+- Die Aufgabe ist ein Index: Trades nach Strategie oder Setup, Markt, Ergebnis und nach Markt- und Selbstbeobachtung kategorisieren, sodass sich die Ergebnisse für eine gegebene Marktlage abrufen lassen, geordnet nach Markt, Marktbedingung, Setup, Tageszeit und Größe.
+- Ein Teil des Journals gilt nur der Research, also dem Entwickeln und Verfolgen neuer Trade-Ideen, und es wird über die Märkte selbst geschrieben, nicht nur über die eigenen Trades.
+- Rob Hanna notierte jeden möglichen Trade mit dem Trigger-Preis des Folgetags und in der Buchhaltung ein Feld Reason mit dem Namen des Setups; stand dort nur Hunch, zeigten die Zahlen bald die Kosten, und er strich den Handel aus reinem Bauchgefühl.
+- Die Zuordnung jedes Trades zu einem Setup machte sichtbar, welche Setups weiterzuverfolgen und welche zu verwerfen waren.
+- Notizen direkt auf dem Chart zeigen, ob ein Titel in den letzten Wochen schon geprüft und aus einem Grund abgelehnt wurde, sodass dasselbe Symbol nicht immer wieder neu recherchiert wird.
+- Ray Barros trennt das Tagesjournal in einen Handels- und einen persönlichen Teil; im Handel bewertet er Ein- und Ausstieg und erfasst die Excursion, im persönlichen Teil Ereignis, Gefühl und Verhalten je Trade.
+- Im Handelsjournal verfolgt er durchschnittliche Gewinn- und Verlustgrößen, Gewinn- und Verlustrate, die Standardabweichungen von Gewinnen und Verlusten, Serien, durchschnittliche Haltedauern von Gewinnern und Verlierern, die Expectancy Ratio, Drawdowns und die Erholungsdauer.
+- Larry Fisher: Das Journal zahlt sich besonders aus, wenn der Handel gut läuft und wenn er schlecht läuft; es erdet, kürzt die Dauer von Schwächephasen und verlängert starke Phasen.
+- StockTickr erlaubt, Ideen und Performance online zu verfolgen und mit ausgewählten Gruppen zu teilen; geteilt wird nur, was und mit wem man will, und ein Echtzeit-Journal kann mit einem Coach geteilt werden.
+- Die fünf größten Verlusttage des letzten Jahres werden im Journal markiert, samt dem, was falsch lief, was sich wiederholte und was anders zu tun gewesen wäre.
+- Für Hochfrequenzhändler ist es unmöglich, Trades von Hand in ein Log zur Analyse einzutragen; TraderDNA erfasst die Futures-Trades und erzeugt Kennzahlen zu Stärken und Schwächen.
+- Die Orderdaten werden aus der Front-End-Software importiert; ausgewertet werden Leistungstrends, die Herkunft der Verluste, Merkmale der Trades und die Unterschiede zwischen Gewinnern und Verlierern.
+- Die Stunden- und die Marktaufschlüsselung zeigen, wann und in welchem Markt die Ergebnisse herkommen, einschließlich durchschnittlichem P/L, Risiko, Gewinnchance und Größe von Gewinnern und Verlierern.
+- Die Auswertung soll höchstens einmal pro Woche stattfinden, ideal alle zwei Wochen oder einmal im Monat.
+- Ergebnisse werden nicht nur zusammengefasst, sondern auch gechartet.
 
 ## Funktionsweise
 
@@ -45,6 +103,14 @@ aktualisiert: 2026-11-29
 - Die vier Produktgruppen sind Devisen, Festzins, Aktien und Rohstoffe. Strategien können Relative Value, direktional oder taktisch sein oder ein Thema tragen wie Hedge oder Tail Trade.
 - Die Dauer ist die beabsichtigte Haltedauer: 0 bis 2 Monate, 2 bis 6 Monate oder 6 Monate und mehr, kurz, mittel und lang.
 - Die Überzeugung läuft von 0, keine, bis 10, die höchste.
+- Steenbargers frühes Journal bestand aus vielen kommentierten Charts. Er suchte jede größere Wendung und die Indikator- sowie Preis-Volumen-Muster, die sie hätten anzeigen können. Wiederkehrend wurden Bestätigungs- und Nichtbestätigungsmuster unter der Zahl der Aktien mit neuen Hochs gegen neuen Tiefs, dem NYSE TICK und den Sektoren. Später kam Market Delta hinzu. Das Journal war ein Werkzeug der Mustererkennung.
+- Das psychologische Journal erkennt die eigenen Muster: Verhalten, Emotion und Kognition. Es teilt ein Blatt in drei Spalten, Lage, Reaktion und Folgen, und die dritte Spalte beziffert die Kosten für Glück und Handelserfolg.
+- Es wird 30 aufeinanderfolgende Tage geführt. Das Ziel am Anfang ist das Erkennen der Muster, nicht ihre sofortige Änderung.
+- Der Start sind die Trades, in denen die Haltung die Ausführung verließ. Man spielt sie nach oder filmt den Handel: Auslöser, was durch den Kopf ging, Wirkung auf den Handel, und wie viel Geld der Auslöser kostete.
+- Drei Spalten: die erste beschreibt den gelegten Trade samt Größe und Tageszeit. Skalieren in eine Position gilt als ein Eintrag, mehrere Positionen zu einer Idee ebenso. Festgehalten werden, was je Idee getan wurde, wie viel riskiert wurde, wann, zu welchen Preisen und wie, auf einmal oder skaliert, Market oder Limit.
+- Die zweite Spalte fasst die Ergebnisse: Ausstiegspreise und -zeiten, den P/L der Trade-Idee und wie ausgestiegen wurde, auf einmal oder skaliert, am Markt oder mit arbeitenden Orders.
+- Die dritte Spalte hält das Verhalten fest: Denken, Fühlen, Vorbereitung, Vertrauen in den Trade, körperlicher Zustand, und wie gut Einstieg, Führung und Ausstieg waren. Was auffällt, gut oder schlecht, gehört hinein.
+- Die Einträge werden in den erfolgreichsten und den schlechtesten Handel geteilt. Lösungsmuster und Problemmuster werden verglichen. Gesucht wird, was sich Tag für Tag wiederholt, nicht der Einzelfall.
 
 ## Voraussetzungen
 
@@ -54,6 +120,17 @@ aktualisiert: 2026-11-29
 - Das Journal wird zur Referenz für künftige Trades und schult Objektivität, weil Muster über profitable und verlierende Trades sichtbar werden.
 - Gegen den Availability Bias wird das Journal mit der ursprünglichen These konsultiert, der Ausgang früherer Trades verfolgt und gefragt, ob die These noch trägt oder wesentliche Information übersehen wird.
 - Journal, Devil’s Advocate, Recherche der Gegenseite und ausgewogene Fragen sind die genannten Mittel gegen Confirmation Bias, Availability Bias und Anchoring Bias.
+- Ein Gegengift gegen giftige Annahmen ist, die Erwartungen als Teil des Handelsjournals aufzuschreiben: die Ziele, an diesem Tag gut zu handeln, und die Erwartungen an die Entwicklung über die Zeit.
+- Ein starker täglicher Eintrag lautet: Was würde den Handelstag zu einem Erfolg machen, auch wenn kein Geld verdient wird? Das führt zu Prozesszielen.
+- Die Erwartungen für Tag, Woche, Monat und Jahr werden aufgeschrieben und darauf geprüft, ob sie machbar sind.
+- Ein eigenes Journal für Denken und Wahrnehmen macht den Zweitakt zur Gewohnheit, die wahrgenommene Bedrohung zu benennen und sie in eine Gelegenheit zu drehen, auch in Echtzeit.
+- Geschrieben wird so bald wie möglich nach dem Muster, nicht aus dem Gedächtnis. Aktive Intraday-Trader schreiben in der Mittagspause und am Ende des Tages, andere am Ende jedes Tages, an dem Handelsentscheidungen fallen.
+- Das Journal muss machbar bleiben. Viele Versuche scheitern, weil sie lästig werden. Wer Dutzende Trades am Tag macht und nicht automatisieren kann, fasst Morgen und Nachmittag je in einem Eintrag, oder nur die herausragend besten und schlechtesten, wobei beide vorkommen müssen, oder bei komplexem Fluss den ganzen Tag in einem Eintrag.
+- Hochfrequenz kann die Trade-Überwachung mit StockTickr oder Trader DNA automatisieren.
+- Charles Kirk trägt die Beobachtungen in ein Datenbankprogramm ein, damit sich Journal-Einträge zu einzelnen Themen wiederfinden lassen.
+- Eine Übung prüft das Verhältnis von Problemeinträgen zu Lösungseinträgen. Ist es schief zugunsten der Probleme, wird das Schreiben gezwungen, zu beantworten, was konkret am besten läuft, wie alte Fehler beim guten Handel vermieden werden, und wie dabei wie der ideale Trader gehandelt wird.
+- Eine Übung prüft den emotionalen Ton der Journaleinträge. Klingen sie nach positivem Coaching oder nach Negativität, Frustration und Beschuldigung, und liegt das Gewicht gleichermaßen auf Fortschritt und Erreichtem oder nur auf dem, was nicht richtig war.
+- Absichtliches Coaching-Sprechen, das wiederholt formuliert und in den Pausen des Tages wieder angehört wird, wird mit der Zeit zum verinnerlichten Selbstgespräch. Nach langer Zeit, das Richtige zu sagen, beginnt man es zu fühlen und sich automatisch zu wiederholen.
 
 ## Regeln und Kriterien
 
@@ -69,6 +146,28 @@ aktualisiert: 2026-11-29
 - An jedem Handelstag wird jeder Trade so objektiv wie möglich bewertet.
 - Wer viel Volumen handelt, nimmt mehr Felder auf. Man will wissen, woher der Ertrag kommt, wo Geld verloren wird und wie man besser wird.
 - Verdient man auf Überzeugung 5 bis 6 und verliert auf 8 bis 10, kann das ein Bestätigungsfehler sein. Verliert man stetig auf niedriger Überzeugung, bleibt man bei Ideen mit hoher Überzeugung.
+- Ein zweiter Schritt der Zielsetzung ist, das Ziel aufzuschreiben oder laut in ein Aufnahmegerät zu sprechen.
+- Die Einträge der letzten Woche durchgehen und positive, ermutigende Formulierungen gegen negative, kritische zählen. Liegt das Verhältnis unter eins, wird keine gesunde Beziehung zum inneren Coach gehalten.
+- Am Ende des Handelstags eine Tabelle mit drei Spalten: Beschreibung des gemachten Verlusttrades, was man daraus lernen kann, und wie man das Trading am nächsten Tag auf dieser Grundlage verbessert.
+- James Pennebaker legt nahe, stressigen Ereignissen mindestens eine halbe Stunde am Tag im Journal oder laut Stimme zu geben. Das stellt die Ereignisse in Perspektive und hilft, über sie hinauszugehen.
+- Nach einem entsetzlichen Handelstag den Tag durchsprechen und die Lektionen einbrennen.
+- Jeden Tag dieser Woche enthält das Journal ein konkretes Ziel für diese Session, die konkreten Handlungen zum Erreichen und am Ende eine Selbsteinschätzung, wie gut das Ziel erreicht wurde. Das Ziel ist ein Prozess, den man kontrolliert, kein Gewinnziel.
+- Die Tagesnoten können neben dem Monitor liegen, um Leistung und Fortschritt zu verstärken. Eine schlechte Note macht die Verbesserung dieser Tätigkeit zum Ziel des nächsten Tages. Eine gute Note erzeugt frische Ziele für die nächste Session.
+- Die Note misst die Verbesserung gegenüber gestern, nicht einen abstrakten oder perfektionistischen Standard.
+- Eine einfache Checkliste im Handelsjournal hält täglich fest: Energieniveau hoch oder niedrig, Handelsmodus aktiv und geplant oder passiv und ungeplant, und damit die Korrelationen zwischen Körperzustand, Konzentration, Intentionalität und Handelsergebnis.
+- Am Ende jedes Handelstags eine Adjektiv-Checkliste mit acht Gegensatzpaaren von glücklich bis wachsend, gewertet plus 1, 0 und minus 1, mit Aufmerksamkeit ab plus 4 und ab minus 4.
+- In der kommenden Woche werden die Stunden außerhalb der offiziellen Marktzeiten und das Gefühl in diesen Stunden protokolliert.
+- Paralleles Paper Trading dokumentiert echte Trade-Ideen und die Echtzeit-Verfolgung des Gewinns und Verlusts, geführt mit Zielen, Stops und Größenentscheidungen.
+- Beim Auswerten werden emotionale, verhaltensbezogene, kognitive, körperliche und Handelsmuster von bestem und schlechtestem Handel getrennt, und es wird geprüft, ob sie als Kaskade zusammenhängen.
+- Die Kategorien sind Recherche und Vorbereitung, Qualität der Ideen mit Überzeugung, Zahl unkorrelierter Ideen, Qualität der Einstiege, Sizing und Ausführung der Ausstiege.
+- Qualität der Einstiege meint günstiges Chance-Risiko und wenig Hitze je Trade.
+- Sizing meint Ein- und Aussteigen nach Plan, und die Ausstiege folgen Gewinnzielen und Stops.
+- Die beste Leistung jeder Kategorie wird konkret aufgeschrieben und vor dem Handel der nächsten Woche gelesen.
+- Sind die Auslöser unklar, katalogisiert das Journal über längere Zeit körperliche, situative, emotionale, Beziehungs- und Handelsfaktoren.
+- Tägliches körperliches Befinden wird gegen die Tagesergebnisse gestellt.
+- Die Variabilität der Renditen wird so intensiv verfolgt wie die Profitabilität.
+- Nach übergroßen Gewinnen oder Verlusten wird die Journalarbeit verdoppelt, und das gilt für beide Seiten.
+- Die schmerzhaftesten Emotionen werden benannt, und ihr Auftreten wird verfolgt.
 
 ## Risiken und Grenzen
 
@@ -78,6 +177,16 @@ aktualisiert: 2026-11-29
 - Tabelle 2.2 ist ein Muster, den Gewinn und Verlust nach Assetklasse, Haltedauer und Sharpe Ratio zu zerlegen.
 - Der Text vergleicht das mit dem 3-mal-3-Feld eines Schlagmanns in den Baseball-Playoffs: Die schwachen und starken Zonen werden studiert, nicht geraten.
 - Sun Tzu wird zitiert, jede Schlacht werde gewonnen, bevor sie geschlagen wird. Die eigenen Stärken und Schwächen zu kennen ist der Unterschied zwischen Geld verdienen und Geld verlieren.
+- Chris Czirnichs Journal reicht mehr als vier Jahre zurück und enthält etwa 5.500 Trades.
+- Es zeigt, welcher Ansatz an den Märkten funktioniert und welcher ein großer Fehlschlag war, und wie er bestimmte Markttypen handhabt.
+- In rauen Phasen vergleicht er mit ähnlichen früheren Erfahrungen und mit dem, was damals gelang.
+- Vor großen Fehltritten kamen bei ihm Tage mit immer kleineren Gewinnen und das Gefühl, unsicher zu sein, während sich der Markt änderte und er sich nicht mitänderte; danach oft ein oder zwei Tage Aufholung, ein zweiter tiefroter Tag, dann kleinere Gewinne und eine Konsolidierung vor der nächsten Trendbewegung.
+- Seinen Blog Globetrader zu schreiben machte ihn rechenschaftspflichtig; manche Kommentare älterer Trader wurden Teil seines Systems. Einen öffentlichen Blog muss niemand führen.
+- Michael Seneadza verließ sich auf sein Gedächtnis. Wenige Wochen eines detaillierten Journals zeigten, dass er anfängliche Stop-Losses zu früh nachzog und Gewinntrades auf Breakeven ausstoppte.
+- Seine Notizen dazu stehen in den Beiträgen vom August 2005 auf tradermike.net zu Journals und zum Nachziehen von Stops.
+- Charles Kirks BOO-Buch auf www.thekirkreport.com ist die detaillierte Bilanz jedes Trades, der Marktbeobachtungen und des Gelernten, plus jede Strategie und jeder Screen mit der Performance über verschiedene Zeiträume, organisiert in do-Organizer unter www.gemx.com.
+- Eine Datenbank macht das Journal zum Forschungswerkzeug. Der größte Fehler seiner Karriere war, es nicht früher begonnen zu haben.
+- Corey Rosenbloom führt neben der einfachen Performance-Tabelle ein idealized trade notebook mit dem Intraday-Chart, meist dem Fünf-Minuten-Chart, handschriftlich markierten idealen Trades und den eigenen Fills darüber, um zu sehen, wie nah er der gesamten möglichen Bewegung kam.
 
 ## Unterschiedliche Quellenpositionen
 

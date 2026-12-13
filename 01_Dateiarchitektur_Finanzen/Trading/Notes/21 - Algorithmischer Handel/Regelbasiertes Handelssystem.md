@@ -274,6 +274,18 @@ aktualisiert: 2026-12-13
 - Die schlimmste Verlustkette von einem Open-Equity-Hoch ist der größte Drawdown.
 - Eine konsistent steigende Equity-Kurve ist einer zu volatilen und einer verlierenden vorzuziehen.
 - Zu wenige Regeln machen Stichprobe und Echtzeit nicht unprofitabel, die Drawdown-Größe bleibt bei einem profitablen System wichtig, und ein großer Gewinn am Anfang der Echtzeit sichert das System nicht.
+- Jeff Miller: Ohne ein System oder eine Methode, der man vertraut, ist man treibend und hinterfragt sich bei jeder Gelegenheit; man muss wissen, dass die Grundmethode funktioniert.
+- Die Konzentration gilt dann den richtigen Entscheidungen, und die richtigen Entscheidungen sind nicht immer die gewinnenden.
+- Dave Mabe entfernt so viel Diskretion wie möglich; von manuellen Systemen bis zu vollständig automatisierten Systemen brachte mehr Automatisierung bessere Ergebnisse, mehr Konsistenz und weniger Fehler.
+- Auch diskretionärer Handel kann in der Ausführung automatisiert werden, damit die Entscheidungen strikt regelgebunden bleiben.
+- Mike Bellafiores Regeln aus den Trading-Tapes, wann eine Position zu halten, wieder einzugehen und zu verlassen ist, wurden zu Listen und damit zu seinem System.
+- Rob Hanna baut die Ideen nachts; die Handelszeit dient der Ausführung, ob Daytrading, mittelfristiges Momentum oder quantitatives Swing-Trading.
+- Research gilt nicht nur für mechanische Systeme: Rob hat Setups getestet und gehandelt und sich selbst und seinen Handel als Gegenstand der Untersuchung behandelt.
+- Wer historische Marktmuster mechanisch handelt, ist nach Beobachtung des Autors überdurchschnittlich oft hochgegangen.
+- Die Muster sind Hypothesen und keine festen Wahrheiten, die blind zu handeln wären.
+- Die hier beschriebenen Untersuchungen gelten diskretionären Tradern, die ihre Musterauswahl systematischer machen wollen, nicht formalen Systementwicklern.
+- Wer viele Variablen über viele Zeiträume testen will, braucht eine relationale Datenbank oder eine eigene Testplattform wie TradeStation; für wenige Variablen über einen überschaubaren Zeitraum genügt eine flache Excel-Datei.
+- Automatisierte algorithmische Strategien haben Marktmuster besonders auf kurzen Fristen vollständig umgebaut.
 
 ## Funktionsweise
 

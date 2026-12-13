@@ -184,6 +184,42 @@ aktualisiert: 2026-12-13
 - Es soll eine Dividendenrate angestrebt werden, die wenigstens dem Liquidationswert entspricht, damit die Aktionäre durch das Am-Leben-Erhalten des Geschäfts keinen Einkommensverlust erleiden. Das ist auch bei unzureichendem laufendem Gewinn zulässig, sofern angesammelte Gewinne vorhanden sind und die Kasse stark genug ist.
 - Die Pflicht des Managements ist, jeden Aktionär vor einer ungerechtfertigten Entwertung seiner Anlage zu schützen, insbesondere vor dem unnötigen Opfer eines großen Teils des wahren Werts seiner Aktien.
 - Der Markt diskontiert den Wert der Kasse grausam, wenn die Gesellschaft sie hält und nicht die Aktionäre selbst. Für die Kontrolle ist die auf ihre Aktien entfallende Kasse verfügbar, weil sie eine Ausschüttung herbeiführen kann. Für die Masse der Aktionäre gilt das nicht.
+- Trader sind Unternehmer: Sie eröffnen ihr Geschäft, konkurrieren am Markt, identifizieren und verfolgen Gelegenheit und bewahren dabei ihr Kapital.
+- Sie verfeinern und erweitern ihr Handwerk und gehen kalkulierte Risiken ein.
+- Eine Karriere an den Märkten hängt entscheidend an den persönlichen und den monetären Assets des Traders.
+- Zum Schreibzeitpunkt lag die Preisvolatilität auf einem seit dem Zweiten Weltkrieg ungesehenen Niveau; sie bringt potenzielle Gelegenheit und zugleich Risiko.
+- Trader, die nicht zurücktreten, sich entfaltende Entwicklungen erkennen und Anpassungen machen konnten, haben erhebliches Geld verloren.
+- Wer die Krise nutzte, aus dem Trading herauszutreten, das Risiko zu begrenzen und frische Gelegenheit zu finden, steht so, dass er die Karrieredividenden ernten kann.
+- Trader riskieren Kapital, nachdem sie zu wenig geschlafen haben, ausgebrannt oder abgelenkt sind. Ein Olympionike käme nie in weniger als Bestform.
+- Übergroße Verluste senken nicht nur die Jahresrendite, sondern können die Liebe und das Interesse am Handel ruinieren. Das ist ein Grund, Verluste auf den Trades zu begrenzen.
+- Große Wetten, um Interesse an den Märkten zu erzwingen, setzen übergroßen Verlusten und potenziellem Ruin aus. Nach der Gewöhnung braucht es ein höheres Risiko, um Aufmerksamkeit zu greifen. Wer die Aufregung des Risikos braucht, um das Interesse zu halten, muss irgendwann hochgehen. Das ist Sucht, nicht Leidenschaft.
+- Eine Handelslaufbahn ist ein Marathon, kein Sprint. Die Gewinner teilen sich das Tempo ein. Man darf sich nicht so hart schinden, dass man nicht mehr arbeiten kann.
+- Nur einen kleinen Teil des Kontos auf einen Trade zu riskieren nimmt die akute Bedrohung, wenn die Position scheitert, und erhält den Fokus auf dem Plan.
+- Vor allem keinen Schaden anzurichten heißt hier, die falschen Muster zu unterbrechen. Das hält zahlungsfähig, bis Lösungen da sind. Aufhören, das zu tun, was nicht funktioniert, erzeugt allein noch nichts Gutes, stoppt aber das Ausbluten der Verluste.
+- Wie anders der P/L wäre, wenn die 5 Prozent der größten Verlusttrades aus schlechtem Handel wegfielen, macht oft schon für sich einen großen Unterschied der Profitabilität.
+- Das Ziel ist nicht zu handeln, sondern Geld zu verdienen. Über die lange Frist ist der beste Weg manchmal, das Geld zu behalten, solange die falschen Muster feuern, und keine weiteren Trades zu legen, bis das emotionale Gleichgewicht zurück ist.
+- Auch wenn vorerst nur das Risiko gekürzt wird, sobald negative Muster auftreten, ist das Fortschritt.
+- Bescheiden zu verdienen, gerade wenn man gut handelt und den Markt klar sieht, ist ein Weg, schlechte Renditen zu sichern, sobald man den Markt schlechter sieht. Bei vielen tragen die relativ wenigen großen Gewinne aus den besten Phasen am meisten zur Gesamtprofitabilität bei.
+- In den schlimmsten Drawdowns werden Handel und Risiko minimiert und die Arbeit an den Märkten maximiert.
+- Der Änderungsprozess wird so gebaut, dass häufige Erfolge entstehen und keine emotional schädigenden Verluste. Große Drawdowns aus unvorbereiteten Änderungen schaden Performance und Selbstcoaching. Der schlimmste psychologische Fehler ist, sich selbst zu traumatisieren.
+- Radikale Strategiewechsel riskieren erst Kapital, nachdem Chartprüfung und Simulation ausgedehnt gelaufen sind. Kleinere Anpassungen können mit reduzierter Größe im echten Handel laufen.
+- Das Ziel ist, die richtigen Verhaltensweisen einzuprägen, nicht verlorenes Kapital auf einmal zurückzuverdienen. Sind die richtigen Muster verinnerlicht, folgen die Ergebnisse.
+- Dieselben Trader, die aus Verlegenheit über jüngste Verluste den Kontakt meiden, vernachlässigen oft, Verluste zu begrenzen, und vernachlässigen ihre Vorbereitung.
+- Risiko zu senken erzeugt Erfahrungen von Sicherheit und einen Rahmen, Marktprobleme direkt statt mit Abwehr anzugehen.
+- Bei passender Positionsgröße und angemessenem Chance-Risiko ist der Ausstieg am vorbestimmten Stop nicht katastrophal. Am eigenen Erleben zu sehen, dass der Verlust nicht so schlimm war, erzeugt Vertrauen und Meisterschaft.
+- Zu sehen, dass man emotionale Worst-Case-Szenarien durchlebt und ohne dauerhaften Schaden herauskommt, ist die korrigierende emotionale Erfahrung.
+- Ein Sicherheitsschema ist verzerrt, wenn Gefahr als jeder Rückgang von einem Equity-Hoch definiert wird und nicht als echter Kapitalverlust. Realistischer umfasst Gefahr auch die verlorene Gelegenheit.
+- Ist das Risiko ordentlich gemanagt, ist an einem einzelnen Trade oder einem einzelnen Handelstag nichts übermäßig bedrohlich.
+- Bei Plänen auf gezeigten Edges und ordentlicher Risikokontrolle hat Trading Belastungen, soll aber nicht von Distress erfüllt sein.
+- Dieselbe monetäre Risiko kann mit weiteren Stops genommen werden. Das durchbricht den Zyklus, in dem zu enge Stops in choppiger Bewegung noch mehr Verlust und noch mehr Angst erzeugen.
+- Eine Kardinalregel lautet, Trades, die sich um einen Schwellenbetrag zugunsten bewegt haben, nicht zu Verlusttrades werden zu lassen. Ein kleiner Verlust ist dann der größere, der entsteht, wenn der Gewinntrade durch den Breakeven ins Minus läuft.
+- Wer konsistent break-even handelt, verliert am Ende das ganze Kapital, weil Kommissionen und Gebühren für Daten, Software und Computerunterstützung im Handel stecken.
+- Viele Geschäfte scheitern an unzureichendem Startkapital und weil sie die Gemeinkosten nicht eng kontrollieren: sie unterschätzen, wie lange ein großer treuer Kundenstamm braucht, und verbrennen das Geld, bevor Break-even trägt.
+- Werden dann wesentliche Posten wie Marketing gekürzt, entsteht eine Todesspirale aus weniger Kunden, niedrigerem Einkommen und weiterer Einsparung.
+- Ausreichendes Startkapital erlaubt Anfängerfehler und das Schließen von Lücken im Plan, bevor das Geschäft endet.
+- Viel Stress neuer Trader kommt von einer unzureichenden Kapitalbasis: sie versuchen zu viel mit zu wenig.
+- Mit bescheidenem Kapital überleben Trader die Lernkurve nicht, wenn Märkte sich ändern und Einbrüche kommen; sie kürzen dann nötige Daten und redundante Systeme.
+- Wer nur dieselben Charts hat wie alle anderen, sichert praktisch, dass kein unterscheidbarer Edge bleibt.
 
 ## Funktionsweise
 
@@ -194,6 +230,7 @@ aktualisiert: 2026-12-13
 ## Anwendung im Trading
 
 - Weil die Assets der Banken die Gelder der Einleger sind und die Anlagen der Lebensversicherer die Reserven der Versicherungsnehmer, galt, dass wenig Risiko eingegangen werden darf; die Portfolioregulierung spiegelt das. Fonds stehen näher am Geschäftsrisiko und sind beim Risiko der haltbaren Assets weniger streng reguliert.
+- Für jede Störung wird ein Plan geprobt: Broker nicht erreichbar, Online-Verbindung weg, Geräteausfall, Datenanbieter unten. Redundanz aus mehreren Brokern, Verbindungen, Rechnern und Datenströmen lässt die Störung Stress bleiben und nicht zu Distress werden, solange eine Position offen ist.
 
 ## Regeln und Kriterien
 
@@ -257,6 +294,19 @@ aktualisiert: 2026-12-13
 - Eine Institution, die mit dem niedrigen Einkommen erstklassiger Festwerttitel auskommt, soll ihre Bestände nach Graham auf dieses Feld beschränken.
 - Die bessere Wertentwicklung von Aktienindizes über vergangene Perioden rechtfertigt für sich nicht die schwere Verantwortung und die wiederkehrende Unsicherheit, die von einem Aktienprogramm untrennbar sind.
 - Dieser Schluss lässt sich ändern, wenn weitgehend Einigkeit besteht, dass Inflation abzuwehren ist, oder wenn das Einkommen nicht reicht und eine höhere Rendite gesucht werden muss. Dann darf die Leitung einen Teil der Mittel außerhalb der Festwerttitel nach den Regeln und der Technik der Wertpapieranalyse verwalten.
+- Der Tag beginnt mit Verlustgrenzen je Trade und Tagesverlustgrenzen, mit denen man leben kann.
+- Der Geldbetrag, den man je Tag zu verlieren bereit ist, soll ein Bruchteil dessen sein, was man an den besten Tagen verdient.
+- Bei häufigem Handel darf kein einzelner Tradeverlust verhindern, am Tag Geld zu verdienen, und kein einzelner Tagesverlust darf so groß sein, dass die Woche nicht mehr profitabel werden kann.
+- Steenbarger will nach Kosten mehr als den risikolosen Satz verdienen und dabei weniger als diesen Kapitalanteil riskieren. Ein Prozent Portfoliorendite im Monat bei deutlich geringerem Risiko wäre für ihn ein sehr gutes Ergebnis.
+- Verfehlt man die Erwartungen, zieht man die Risikoexposition zurück und korrigiert.
+- Um große Lebensübergänge herum wird das Handelsrisiko reduziert, bis die Lage eingeordnet und angegangen ist, auch bei scheinbar glücklichen Ereignissen wie einer Geburt, wegen Leistungsdruck und weniger Schlaf. Adverse Änderungen der finanziellen Lage sind besonders schwer.
+- Alkohol und Drogen fordern über die Zeit einen furchtbaren Tribut, wenn das Feiern am Vorabend die Leistung am nächsten Tag mindert.
+- Ein separates kleines Konto für längerfristige Spielideen testet Research mit sehr kleinen Beträgen im Risiko. Die Mehrheit der Ideen kann scheitern; eine vielversprechende öffnet neue Türen.
+- Die Selbstcoaching-Regel lautet: erst konsistent Geld im Übungshandel verdienen, dann bescheidenes Risiko mit 100 Aktien oder einem Futures-Los, und diese kleine Größe muss Erfolg tragen, bevor größer gehandelt wird.
+- Erhöhungen von Größe und Risiko werden durch gutes und konsistentes Handeln mit kleinerer Größe verdient.
+- Lange bevor vom Handel gelebt werden soll, gilt die Arbeit an Kompetenz: gerade Break-even nach Kosten.
+- Kann das Kapital für einen Lebensunterhalt aus realistisch guten Renditen nicht aufgebracht werden, besteht die Aufgabe darin, für Handelsfirmen attraktiv zu werden, die ausreichend Handelskapital vorstrecken.
+- Der Startplan wird gestresst, indem durchgerechnet wird, wie man durchkommt, wenn die Renditen in den ersten paar Jahren bescheiden sind, und er wird erfahrenen Tradern vorgelegt, die vom Markt leben.
 
 ## Risiken und Grenzen
 
@@ -294,6 +344,13 @@ aktualisiert: 2026-12-13
 - Sparpläne und ähnliche Papiere, die Verkäufer anbieten, sind voller Fallstricke. Wer sich von der versprochenen hohen Ausschüttung dazu bringen lässt, sie den United States Savings Bonds vorzuziehen, wird die Wahl sehr wahrscheinlich bereuen.
 - Der Kauf von Aktien neuer oder fast neuer Unternehmungen ist ohne Zögern zu verurteilen. Die Quoten sind so stark dagegen, dass man drei Viertel des Geldes ebenso gut aus dem Fenster werfen und den Rest auf der Bank lassen kann.
 - Die große Mehrheit der Aktienhändler ist unausweichlich zum Scheitern verurteilt. Erfolg im Handel ist, unabhängig von Vorbereitung und Methode, entweder zufällig und unbeständig oder einem höchst ungewöhnlichen Talent geschuldet.
+- Jeder Trade beginnt als Verlierer: beim Kauf und Verkauf zum Markt geht der Bid-Offer-Spread verloren, dazu eine Transaktionsgebühr. Ein Tick Verlust je Trade durch die Ausführung plus eine erhebliche Retail-Kommission sichert Daytradern, die sonst breakeven liegen, leicht Verluste von Tausenden Dollar.
+- Ist ein gezählter Edge nicht mehr da oder haben sich Marktmuster so geändert, dass das zuvor Funktionierende nicht mehr dasselbe Potenzial hat, ist das Gefühl aufhören zu wollen die Information, vorübergehend zurückzutreten und herauszufinden, was noch funktioniert. Das Risiko wird gesenkt, während man prüft, welche Muster, Märkte und Ideen weiterlaufen, auch solche, die trotz der Verschiebung weiter funktioniert haben. Risiko senken und neu bewerten erhält das Kapital.
+- Zu den automatischen Gedanken unter Risiko und Unsicherheit gehören, man müsse mehr Geld machen, man könne es sich nicht leisten, Geld zu verlieren, und man müsse das Geld zurückholen.
+- Die Positionsgröße zu verdoppeln, um einen verpassten Trade wettzumachen, kann nach einem Wirtschaftsbericht in Panik und einem Verlust von mehreren tausend Dollar enden und einen guten Monatsanfang ins Minus drehen.
+- Kapital zu riskieren, bevor die Fähigkeiten kultiviert sind, maximiert den Stress und senkt die Erfolgschancen.
+- Viele starten mit viel weniger Kapital und handeln aggressiv, um einen Haushalt zu tragen; eine Weile kann das gehen, am Ende folgen schwere Verluste, die nicht aufzuholen sind.
+- Wer nicht hauptberuflich handelt und nach Kosten mehr als den risikolosen Satz anstrebt, etwa von einem Sparbrief oder einem Bankzertifikat, setzt nur einen Teil der Ersparnisse ein und bleibt besonders empfindlich für risikoadjustierte Renditen.
 
 ## Beispiele
 
@@ -326,6 +383,11 @@ aktualisiert: 2026-12-13
 - Weitere teilweise Kapitalrückzahlungen bei fortgeführtem Geschäft: Cuban Atlantic Sugar Company 1938 bis 1939, Great Southern Lumber Company 1927 bis 1937, Keystone Watch Case Corporation 1932 bis 1933, dazu Davis Coal and Coke Company und mehrere Pipeline-Gesellschaften von Standard Oil.
 - Hamilton Woolen verkaufte 1929 pro rata 13.000 Aktien zu 50 Dollar an die Aktionäre und kaufte pro rata 6.500 Aktien 1932 zu 65 Dollar und 1.200 Aktien 1933 zu 50 Dollar zurück. Die mit der Depression geschrumpfte Geschäftstätigkeit machte das zusätzliche Kapital entbehrlich, und es war folgerichtig, den größeren Teil den Aktionären zurückzugeben.
 - White Motor nahm 1926 von den Eigentümern 10.000.000 Dollar neues Kapital auf, 200.000 Aktien zum Nennwert von 50 Dollar, und setzte einen Teil dieses nicht für den Umsatz benötigten Kapitals später ein, um viele eben dieser Aktien zu einem Fünftel des Bezugspreises zurückzukaufen. Von der Gründung 1916 bis 1926 wurde praktisch 4 Dollar oder 8 Prozent je Aktie gezahlt, auch 1921 bei einem Verlust von nahezu 5.000.000 Dollar aus angesammeltem Überschuss, wodurch der Kurs nicht unter 29 fiel. 1931 genügte ein Betriebsverlust von etwa 2.500.000 Dollar in zwölf Monaten, trotz überschüssiger Kasse und beträchtlicher unverteilter Gewinne, um die Dividende auszusetzen. Der Kurs brach auf 7,50 Dollar ein.
+- Steenbarger begann Ende 1977 mit einem Aktienkonto von 2.500 Dollar bei einem Regionalbroker in Kansas City, handelte 100-Aktien-Lose und testete Ideen ohne unangemessenes Risiko.
+- Bei den Geldverwaltungsfirmen, mit denen er arbeitet, ist ein Portfoliomanager ein Star, der Jahr für Jahr 30 Prozent ohne unangemessenes Risiko hält und dann mehr Kapital bekommt.
+- Eine konsistente Jahresrendite von 15 Prozent bei bescheidenem Risiko hält einen Portfoliomanager bei den meisten dieser Firmen gut beschäftigt.
+- Sind konsistente 30 Prozent nach Kosten stellar, braucht ein Lebensunterhalt bei gleichzeitig wachsendem Konto mindestens ein Startkapital weit im sechsstelligen Bereich.
+- Steenbarger hielt das frühe Konto so klein, dass der Verlust jedes Cents den Lebensstil der Familie nicht traf; Margie nannte es Spielgeld und plante weder mit dem Konto noch mit dem Einkommen daraus.
 
 ## Unterschiedliche Quellenpositionen
 

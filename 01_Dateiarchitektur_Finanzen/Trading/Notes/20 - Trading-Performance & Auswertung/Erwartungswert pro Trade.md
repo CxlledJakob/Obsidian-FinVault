@@ -38,6 +38,28 @@ aktualisiert: 2026-12-13
 - Die genannten Ursachen zusammen machen nicht mehr als 30 Prozent der vor 2000 üblicherweise erzeugten Rendite aus.
 - Ein Drittel der historischen Performance kann durch Marktentwicklungen 2000 bis 2002 beseitigt worden sein, die nicht umgekehrt werden.
 - Unter den im Nachhinein für die Reversion ungünstigen Bedingungen sank die Performance auf wenig mehr als Geldmarktrenditen.
+- Vor dem Handel zum Lebensunterhalt muss aus Erfahrung bekannt sein, wie viel pro Trade, pro Monat und pro Jahr zu erwarten ist und wie variabel das Einkommen wahrscheinlich ist; Vermutungen und Hoffnungen genügen nicht.
+- Dieselbe Monatssumme bedeutet nicht gleich gutes Handeln: 50 Trades im ersten Monat und 100 im zweiten bei gleichem Gesamtgewinn heißen, dass der durchschnittliche Gewinn je Trade gesunken ist und ein Teil des Handels keine guten Renditen liefert.
+- Der durchschnittliche Gewinn oder Verlust je Trade variiert mit der Positionsgröße und mit der Marktvolatilität.
+- Steigt die Marktvolatilität, während der durchschnittliche Gewinn je Trade sinkt, wird unter den wechselnden Bedingungen möglicherweise schlechter gehandelt.
+- Oft wird gleich viel oder mehr verdient, wenn die besten Ideen im Fokus bleiben und die Gesamtzahl der Trades sinkt; diese Selektivität zeigt sich als stark steigender durchschnittlicher Gewinn je Trade.
+- Wer häufiger handelt, soll sicherstellen, dass die zusätzlichen Trades ökonomischen Wert hinzufügen.
+- Eine kleine Kante summiert sich über die Zeit: Trader A mit 48 Prozent Gewinnern und einem Größenverhältnis von 0,90 verliert über 100 Tage im Schnitt rund 3 Prozent und ist in zehn Läufen nie profitabel; Trader B mit 52 Prozent und 1,10 gewinnt rund 3 Prozent und verliert in keinem Lauf.
+- Die Kante je Trade kann, über die lange Frist gehalten, einen verlässlichen Gewinnstrom erzeugen, so wie die Kante je Wette dem Kasino über die Zeit verlässliche Einnahmen bringt, auch wenn einzelne Tage bei A gewinnen und bei B verlieren.
+- Für ein erfolgreiches Handelsgeschäft braucht es keine große Kante, aber eine konsistente.
+- Die größte Aufgabe des eigenen Coachings, sobald die Kante da ist, ist die Konsistenz, sie an jedem Tag und in jedem Trade zu nutzen.
+- Eine relativ kleine Änderung der Marktbewegung, der Ausführung oder der Konzentration kann aus einer bescheidenen Gewinnkante einen konsistenten Verlierer machen: der Schritt von 52 auf 48 Prozent Gewinner und von einer Gewinngröße, die 10 Prozent über dem durchschnittlichen Verlust liegt, zu einer, die 10 Prozent darunter liegt.
+- Ohne Kante ist man verloren. Eine Kante heißt nach Chris Czirnich, sich selbst statistisch beweisen zu können, dass das System funktioniert, die Kommissionen und die Kosten der Geschäftstätigkeit getragen und auf lange Sicht Gewinne gemacht hätte.
+- Ob mechanisch, fundamental, über Price Action, über einen entlegenen Indikator oder über eine Kombination gehandelt wird: ohne diesen Beweis und ohne Verständnis der Mechanik vertraut man dem System nicht und kann es nicht handeln.
+- Das beste System erzeugt Verluste in den Händen eines Traders, der nicht glaubt, dass es funktioniert.
+- Ein System mit 50:50-Chance, etwa per Münzwurf, kann nur ein Profi erfolgreich handeln, weil nur er die Disziplin hat, die nötigen Regeln des Money Managements durchzuhalten.
+- Michael Seneadza wusste vor Trading in the Zone von Mark Douglas logisch vom Erwartungswert und davon, dass mehr Verlusttrades als Gewinntrades trotzdem Geld bringen können. Die Lücke lag zwischen diesem Wissen und seinen Handlungen im Trade.
+- Das Buch machte klar, dass er nicht wissen muss, wie ein einzelner Trade ausgeht, solange er am Geschäfts- und Tradingplan bleibt und weiter gute Setups nimmt; über die Zeit kommt dann das Geld.
+- Nichts unter den Indikatoren liefert 100 Prozent Gewinntrades; die Suche danach ist vergeblich.
+- Rob Hanna nimmt die gebacktesteten Trades gern, weil er vor dem Einstieg eine Vorstellung von Erfolgsquote und Profitabilitätserwartung hat.
+- Ray Barros verfolgt die Expectancy Ratio zusammen mit den durchschnittlichen Gewinn- und Verlustgrößen und der Gewinn- und Verlustrate.
+- Jeff Miller: Man muss wissen, dass die Grundmethode arbeitet, und sich auf die richtigen Entscheidungen konzentrieren; die richtigen Entscheidungen sind nicht immer die gewinnenden.
+- Dave Mabe: Recht zu haben, also eine hohe Trefferquote, korreliert schlecht mit Geldverdienen; eine seiner profitabelsten Strategien hatte eine Gewinnquote unter 30 Prozent.
 
 ## Funktionsweise
 
@@ -57,6 +79,7 @@ aktualisiert: 2026-12-13
 ## Anwendung im Trading
 
 - Gewinn- und Verlustmittel können statt als einfache Mittel auch aus einer Mischung zweier Gaußverteilungen mit dem EF3M-Algorithmus geschätzt werden.
+- Carstens' zweites Prognosetool nimmt die durchschnittliche Größe des Gewinntrades, das Verhältnis von Gewinn- zu Verlusttrades und das Größenverhältnis von Gewinnern zu Verlierern und zeigt bei vielen Läufen mit den eigenen Daten erwartbare Läufe nach oben und unten sowie erwartbare Renditen über eine Folge von 100 Trades.
 
 ## Regeln und Kriterien
 
@@ -68,6 +91,10 @@ aktualisiert: 2026-12-13
 
 - Liegt man in 40 Prozent der Trades richtig und gewinnt 75 Basispunkte und liegt in 60 Prozent falsch und verliert 25 Basispunkte, ist der Erwartungswert plus 15 Basispunkte.
 - Die Rechnung im Text lautet 40 Prozent mal 75 Basispunkte plus 60 Prozent mal minus 25 Basispunkte gleich 15 Basispunkte.
+- Bei einem ES-Kontrakt auf 20.000 Dollar und etwa 50 Basispunkten Tagesvariation, grob zwei S&P-500-E-Mini-Punkte je Trade bei einem Trade pro Tag und 100 Dollar durchschnittlichem Gewinntag, werden aus rund 3 Prozent in 100 Tagen etwa 7,5 Prozent pro Jahr vor Kommissionen und sonstigen Kosten, gerechnet auf 250 Handelstage.
+- Die konsistente kleine Kante erzeugt keine große Rendite, wenn wenig riskiert wird.
+- Wer einen Dollar riskiert, um zwei oder mehr zu verdienen, kann in weniger als der Hälfte der Fälle richtig liegen und im Plus enden.
+- Wer durchgehend zwei Dollar riskiert, um einen zu machen, tut sich auf Dauer schwer, Geld zu verdienen.
 
 ## Unterschiedliche Quellenpositionen
 

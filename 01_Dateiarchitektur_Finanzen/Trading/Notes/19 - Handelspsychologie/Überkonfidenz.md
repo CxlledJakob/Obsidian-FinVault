@@ -337,6 +337,40 @@ aktualisiert: 2026-12-13
 - Für die Wall Street als Institution ist es ein Glück, dass eine kleine Minderheit erfolgreich handeln kann und dass viele andere glauben, sie könnten es. Graham erwartet nicht, dass der Schluss vom Scheitern der großen Mehrheit das Publikum erreicht.
 - Trotz aller Erfahrung redet sich der Spekulant ein, Gewinne ließen sich erzielen und behalten, und greift gierig und unkritisch nach jedem plausiblen Mittel. Der Reiz des Chartlesens gleicht dem eines Geheimmittels für einen unheilbaren Kranken.
 - Bescheidenheit verträgt sich mit Selbstvertrauen. Wer nicht qualifiziert ist, andere beruflich zu beraten, soll sich nicht ohne Hilfe selbst verordnen. Der nichtberufliche Anleger soll seine Ideen der Kritik eines Berufsanalysten vorlegen, etwa dem Statistiker einer Firma an der New York Stock Exchange.
+- Bei der höchsten Frustration und zugleich der höchsten Überkonfidenz fallen die schlechtesten Entscheidungen, und die Handelsprinzipien werden verletzt.
+- Die Motivation vielen positiven Denkens ist die Verleugnung von Schwäche. Schwächen werden als Fehler, Pech oder Ausnahmen abgetan, ein Teilbild wird aufrechterhalten, und die Gebrechen bleiben aus dem bewussten Gewahrsein, sodass sie das Lernen nicht leiten.
+- Die Fiktion des positiven Denkens hält diese Selbstspaltung aufrecht. Der mentale Ballast wird unter den Teppich gekehrt, bis der Raum unbewohnbar wird.
+- Slumps beginnen oft mit Überkonfidenz und dem Verlassen der eigenen Nische.
+- Ein häufiges Muster ist, außerhalb des Rahmens zu viel zu handeln, Geld zu verlieren und dann die Kühnheit zu vermissen, den Vorteil zu nutzen, wenn echte Sweet Spots da sind.
+- Mit einem sehr großen Gewinn auf einem einzelnen Trade zu prahlen verdeckt oft, dass eine volatile Position zu aggressiv bemessen wurde und das Risiko schlecht gemanagt war.
+- Ein häufiges Muster ist, in einer Gewinnphase überkonfident zu werden und mehr marginale oder ungeplante Trades zu nehmen.
+- Am Handel wird gearbeitet, wenn Geld verloren wird, aber nicht, wenn Geld verdient wird. Gerade die guten Phasen sind die Zeit, die Stärken maximal bewusst zu nutzen und den Vorteil voll zu pressen.
+- Abstraktes positives Denken wie die Affirmation „Ich werde ein erfolgreicher Trader“ ist bestenfalls leer und schlimmstenfalls selbsttäuschend, weil es nicht mit dem täglichen Handeln verbunden ist.
+- Beim Gewinnen behelligt man sich selbst, verdoppelt die Disziplin und bleibt wach für Überkonfidenz, die alte Gewohnheiten wieder in den Trade lässt. Die Formel lautet, die Bedrängten zu trösten und die Bequemen zu behelligen.
+- Wer nur die Verlusttrades, die zu früh geschlossenen und die zu spät beendeten Trades betont und die Botschaft pflegt, nichts sei gut genug, glaubt, sich zum Erfolg zu coachen, verletzt aber das Selbstwertgefühl.
+- Über Tage, Wochen und Monate zu sagen, das Trading sei nicht gut genug, untergräbt die Fähigkeit, mit großer Größe zuversichtlich zu handeln. An der Stelle, das Risiko zu erhöhen und größere Gewinne zu verfolgen, steht dann eine Wand.
+- Überkonfidenz gehört zu den häufigsten kognitiven Mustern, die Trader zur Veränderung vornehmen, neben Perfektionismus, sich nach Verlusten selbst zu schlagen, Sorge und dem Persönlichnehmen adverser Marktereignisse.
+- Wer seinen Wert über die Gewinn- und Verlustrechnung sieht, wird überkonfident und ausgreifend, wenn er Geld verdient, und risikoavers und selbstzweifelnd in einer Flaute. Solange die Handelsergebnisse durch dieses Schema gefiltert sind, wird über die Profitabilität verzerrt gedacht und auf sie verzerrt reagiert.
+- Zu den automatischen Gedanken gehört: ich habe diesen Markt im Griff.
+- Die Gefühle können von überkonfident und großspurig zu Verzweiflung und Wertlosigkeit schwingen. Die stärksten Gefühle spiegeln die am tiefsten sitzenden Denkmuster.
+- Bei den schlechtesten Trades kann ein Selbstwertschema sagen, wie großartig es wäre, wenn dieser Trade ein Home Run würde. Die Gefühle während dieser Trades, die Angst und die Überkonfidenz, sind Hinweise auf die automatischen Gedanken, die damals erzeugt wurden.
+- Im ausführlichen Journal löst dasselbe Selbstwertschema erst überkonfidente Gedanken aus, dann frustrierte, dann solche von Niederlage und Versagen. Die verdoppelte Größe folgt dem Gedanken, dieser Trade könne den Tag machen und der verpasste Trade sei vielleicht ein Glück gewesen.
+- Sich zu sagen, man sei der beste Trader und werde so viel Geld machen, ist kein positives Denken, sondern Wahn.
+- Dieses Selbstgespräch verstärkt unrealistische Erwartungen und legt Enttäuschung an.
+- Positives Denken im Sinne dieses Kapitels ist konstruktives Denken und nicht optimistische Selbstüberschätzung.
+- Die Einschätzung, man handle gerade nicht gut und könne es besser, kann zutreffen und ist dann ein Anstoß.
+- Der Gedanke, eine Idee sei großartig und müsse vollständig eingesetzt werden, ließ einen großen Kapitalanteil auf eine Sektoridee laufen.
+- Viele Namen galten dabei fälschlich als Diversifikation.
+- Ein Trade galt nur als Erfolg, wenn er ein großer Treffer war, und auf jeden solchen Treffer kam ein erschütternder Verlust.
+- Das Muster, vollständig einzusteigen, um das verlorene Geld zurückzuholen, zehrte emotional und finanziell.
+- Ray Barros ist in einer starken Gewinnserie wachsamer als im Drawdown; diese Wachsamkeit soll Überkonfidenz und Disziplinbrüche verhindern.
+- Bevor er in so einer Phase die Größe erhöht, sichert er die Disziplin vor dem nächsten Trade.
+- Jason Goepferts Journal hält ihn ehrlich: nicht zu weit vorzupreschen, wenn der Handel gut läuft, und nicht zu tief zu fallen, wenn er schlecht läuft.
+- Die Wahrnehmung, eine Aktie zu dominieren, kann falsch sein; die Statistik zeigte Mike Bellafiore Aktien, die er zu schlagen glaubte und nicht schlug.
+- John Forman: Nach einem erreichten Erfolgsniveau wird Selbstzufriedenheit leicht; der Maßstab eines Traders ist, wie hart er in Gewinnphasen am Handel arbeitet.
+- Die besten Trader und Portfoliomanager in den Firmen des Autors suchen Coaching, wenn sie gut laufen, nicht nur wenn sie verlieren.
+- Zielsetzung und Review dürfen Zuversicht und Motivation nicht beschädigen; vage oder ferne Ziele geben zu wenig Rückmeldung, zu schwere Ziele erzeugen Frustration, und ein Blick, der nur die Lücken betont, macht das Coaching bestrafend.
+- Niemand hält einen Prozess durch, der einen über die Zeit schlechter über sich selbst denken lässt.
 
 ## Funktionsweise
 
@@ -353,9 +387,13 @@ aktualisiert: 2026-12-13
 - Je konfidenter ein Vortragender wirkt, desto eher glaubt das Publikum die Botschaft, auch wenn sie logisch fehlerhaft ist.
 - Fünf Hürden stehen davor, Unternehmensgespräche als Kernstück des Anlageprozesses zu behandeln: Leitungen teilen dieselben Verzerrungen, Informationsüberladung, Bestätigungsfehler mit Biased Assimilation und Predecisional Distortion, Gehorsam gegenüber Autorität, und die Unfähigkeit, Täuschung von Wahrheit zu trennen. Die Verzerrungen lassen sich schwer ausgleichen, deshalb sind solche Gespräche vielleicht am besten zu meiden.
 - Weil Menschen Täuschung so schlecht von Wahrheit trennen, sollte man der eigenen Fähigkeit, das Management im Gespräch zu beurteilen, kein großes Vertrauen schenken. Einer der besten europäischen Fondsmanager, den Montier kennt, trifft Unternehmen überhaupt nicht.
+- Ein Thermometer neben der Trade-Station erfasst neben der Frustration die Konfidenztemperatur, damit der Zustand in der Session sichtbar wird, bevor er die Leistung stört.
 
 ## Regeln und Kriterien
 
+- Wenn die A-Trades, die klar in der Nische liegen, nicht mehr laufen, ist das der Punkt, an dem die Größe gekürzt und Märkte sowie Trends neu bewertet werden, statt aus Überkonfidenz außerhalb der Nische weiterzuhandeln.
+- Stay Humble ist ein Schild, das ein Trader schrieb, nachdem er ein Muster überkonfidenten, arroganten Denkens erkannt hatte. Solche Schilder helfen, über das eigene Denken nachzudenken und aus den Mustern herauszutreten, die negative Gefühle und schlechte Entscheidungen auslösen.
+- Ich mache das großartig, das ist die Zeit, aggressiv zu sein, ist selbstbezogene Aufmerksamkeit, die unterbrochen wird. Beim Blick auf die Märkte soll man weder übermäßig positiv noch übermäßig negativ über sich und die eigene Leistung denken.
 
 ## Risiken und Grenzen
 
@@ -368,6 +406,7 @@ aktualisiert: 2026-12-13
 - Graham warnte 1940 vor luftiger Zuversicht bei einem Rekordhoch der Anleihen, zwei katastrophalen Einbrüchen in 20 Jahren und einem laufenden Krieg.
 - Börsenfernsehen erweckt den Eindruck, Investieren sei leicht und aufwärts die einzige vernünftige Marktrichtung.
 - Es nährt die Ansicht, man müsse zu allem am Finanzmarkt eine Meinung haben.
+- Ein Coaching-Ton, der Nachlässigkeit und die ruinierte Woche betont und das Schlimmste ausmalt, untergräbt Sicherheit und Zuversicht und führt zu weiterem schlechtem Trading. Ein Ton, der an eine Serie von Gewinntagen ohne große Positionsgröße erinnert, coacht die Rückkehr zum guten Handel.
 
 ## Beispiele
 

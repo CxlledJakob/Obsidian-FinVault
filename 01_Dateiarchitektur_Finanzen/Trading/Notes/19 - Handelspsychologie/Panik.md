@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Panik
@@ -48,6 +48,18 @@ aktualisiert: 2026-12-01
 - Angst ist die Neigung, bei fallenden Kursen in Panik zu geraten; Anleger müssen lernen, ihr zu widerstehen.
 - Der einzelne entscheidende Faktor im Handel ist die passende Reaktion auf Kursschwankungen, und dazu gehört, diese Panik zu unterlassen.
 - Wer dem Impuls nicht widerstehen kann, sollte nicht in engem Kontakt mit dem Markt bleiben.
+- Mit wenig auf dem Spiel ist Panik schwer.
+- Wer das Risiko kontrolliert, kontrolliert die emotionalen Reaktionen auf den Markt.
+- Die Märkte scheinen langsamer, und das Gefühl für sie kehrt zurück, wenn Emotionen aus Risiko und Unsicherheit nicht ablenken.
+- Aufregung über Gewinne im Trade ist der erste Schritt dazu, in Panik zu geraten, wenn diese Gewinne bedroht sind.
+- Große Verluste können Stimmung und Vertrauen überwältigen.
+- Chris Czirnich: wenn man panikt, übernehmen die Instinkte, und diese Instinkte verursachen mit Sicherheit den größtmöglichen Schaden am Konto.
+- Fällt der Markt plötzlich stark und man ist long, nicht erstarren, sondern glauben, was man sieht, und handeln, oder bewusst nicht handeln und den Notfallplan ausführen.
+- Für jede Lage braucht es einen Plan. Was eine Lektion des Marktes kostet, bestimmt man selbst.
+- Ist er plötzlich in einer ungewollten Position, schaut er auf den Chart, ob er die Position mag. Wenn nicht, ist er draußen. Sonst führt er den Trade.
+- Panik darf nie die Führung übernehmen.
+- Die Worte Don't Panic stehen auf dem Cover von The Hitchhiker's Guide to the Galaxy von Douglas Adams und gelten nach Chris im Handel.
+- Steenbarger: ein Notfallplan vermeidet die schlechten Entscheidungen, die aus Panik und aus fehlender Vorbereitung kommen. Unsicherheit lässt sich nicht aufheben.
 
 ## Funktionsweise
 
@@ -65,6 +77,9 @@ aktualisiert: 2026-12-01
 
 ## Regeln und Kriterien
 
+- Bei einem chaotischen Gefühl wird die Handelsgröße vorübergehend gesenkt, bis das Gefühl für den Markt zurück ist.
+- Die Probe geht vom Anfangsgewinn ohne Aufregung zum Rücksetzer, der einen Teil des Gewinns auffrisst, und wird wiederholt, bis auch dieser keine Furcht mehr auslöst.
+- Dieselben Marktbedingungen eines großen Verlusts werden erst vorgestellt und dann bei anfangs kleiner, steigender Größe real gestellt.
 
 ## Risiken und Grenzen
 

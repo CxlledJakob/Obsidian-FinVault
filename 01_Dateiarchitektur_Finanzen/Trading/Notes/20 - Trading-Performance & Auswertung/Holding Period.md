@@ -174,6 +174,14 @@ aktualisiert: 2026-12-13
 - Die Evidenz zeigt, dass das Tempo der Reversion 2002 bis 2004 langsamer wurde, nicht schneller.
 - Schnellere Reversion erhöht die Rendite, wenn genug Gelegenheiten das Kapital voll beschäftigen.
 - Ein längerer Lookback liefert den Gewinn über eine verlängerte Dauer und damit eine viel niedrigere Rendite.
+- Erfolgreiche Trades in choppy Bedingungen werden kürzer gehalten, um Ausbrüche, Fehlausbrüche oder die Rückkehr in die Range zu nutzen.
+- Verlusttrades in denselben Bedingungen werden länger gehalten und drehen, bevor ferne Kursziele erreicht sind.
+- Längerfristige Trades werden auf Rücksetzern aufgestockt, nachdem sie in die richtige Richtung gelaufen sind und profitabel bleiben.
+- Ein Trader kürzte die vorgesehene Haltedauer, indem er auf dem ersten Rebound ausstieg, statt die Idee bis zum Anfangsziel zu halten.
+- Einen längerfristigen Trade Tick für Tick zu verfolgen zeigt Unbehagen mit der Position und ist kein Argument für eine kürzere Haltedauer.
+- David Adler misst die durchschnittliche Zeit bis zum Punkt maximaler Hitze, getrennt für Gewinn- und Verlusttrades; der Vergleich soll Regeln liefern, wie lange Positionen zu halten sind.
+- Je Markt erfasst er die durchschnittliche Zeit, die in Verlusttrades verbracht wird.
+- Die Kennzahlen zur Haltedauer gehören zu denen, die auf die Gruppe der Gewinner und die Gruppe der Verlierer getrennt angewendet werden.
 
 ## Funktionsweise
 

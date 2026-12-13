@@ -29,10 +29,21 @@ aktualisiert: 2026-12-13
 - Abbildung 2.1 zeigt Drawdown, Maximum Drawdown und Maximum-Drawdown-Duration, mit der Equity in Dollar und einer Zeitachse von 2000 bis 2003.
 - Unter Equity-Kurven bietet die mit einem konsistent steigenden Trend die besten Ergebnisse. Eine zu volatile Kurve ist schlechter, eine verlierende Kurve ebenfalls.
 - Die schlimmste Verlustkette von einem bestimmten Open-Equity-Hoch heißt größter Drawdown.
+- Die Equity-Kurve, die Änderungen des Portfoliowerts über die Zeit verfolgt, gehört zu den unverzichtbaren Kennzahlen des Handelsgeschäfts.
+- Interessant sind die Steigung der Renditen und Änderungen dieser Steigung.
+- Ein großer Teil der Richtungswechsel im Portfolio geht auf Zufall zurück; auf jede Zacke der Equity-Kurve zu überreagieren heißt, hart erarbeitete Erfahrung aufzugeben.
+- Der Maßstab ist die Variation, die für den eigenen vergangenen Handel typisch ist.
+- Wer das Handeln richtig gelernt hat, hat eine historische Kurve aus Simulationshandel und Handel in kleiner Größe, bevor der Handel zum Einkommensgeschäft wird.
+- Weicht die aktuelle Kurve bedeutsam in eine profitable Richtung von der historischen Performance ab, wird isoliert, was funktioniert; erzeugt die Abweichung überdimensionierte Verluste, wird die Trade-Größe reduziert und diagnostiziert.
+- Die Größe der Kante und die Variabilität der Tagesrenditen, die eine Funktion der Positionsgröße ist, bestimmen den Pfad der Gewinn- und Verlustkurve.
+- Die Aufgabe ist, den Forecaster mit der eigenen historischen Kante und der durchschnittlichen Gewinngröße zu füttern und die Gewinngröße so zu variieren, dass Risiko, Ertrag und Drawdown den Handel finanziell lohnen, ohne durch die Schwankungen des Portfolios zu überwältigen.
 
 ## Funktionsweise
 
 - Die aufgezinste kumulierte Rendite ist das fortlaufende Produkt aus eins plus der täglichen Nettorendite, minus eins.
+- Werden die täglichen Gewinne und Verluste in Absolutwerte verwandelt, entsteht die Verteilung der Tagesbewegungen: wie stark die Equity-Kurve im Schnitt pro Tag schwankt und welche Spanne von Tagesschwankungen typisch ist.
+- Diese Variation der Tagesrenditen formt am Ende die Größe der Drawdowns.
+- Kapital auf verschiedene Ideen und Strategien zu verteilen glättet die Equity-Kurve, so wie viele Abteilungen den Kundenstrom eines Kaufhauses glätten.
 
 ## Voraussetzungen
 
@@ -41,6 +52,8 @@ aktualisiert: 2026-12-13
 
 - Wer per Zufallszahl und Trefferquote über Gewinn oder Verlust jedes Trades entscheidet, die Auszahlung zuweist und die Trades summiert, erhält realistische Erwartungen an das Equity-Wachstum des Systems.
 - In der Tabellenkalkulation werden Spalte C (kumulierter Gewinn) und Spalte E (kumulierter Durchschnittsgewinn) als Linien geplottet; jedes Drücken von F9 erzeugt eine neue zufällige Equity-Kurve über 500 Trades.
+- Equity-Kurve, Anteil der Gewinn- und Verlusttrades, durchschnittliche Größe der Gewinner und Verlierer, Gewinn oder Verlust je Trade und Variabilität der Renditen sollen für jeden Teil des Handelsgeschäfts getrennt geführt werden.
+- Steenbargers Handel umfasst drei Arten mit getrennten Begründungen: Intraday-Trades mit geplanter Haltedauer unter einer Stunde auf kurzfristigen Mustern von Preis, Volumen und Sentiment; Intraday-Swings über einer Stunde, trendfolgend anhand historischer Chancen, Preisniveaus aus den Pivots des Vortags zu nehmen; Overnight-Trades, trendfolgend anhand längerfristiger historischer Forschung mit einem Richtungskanten. Am selben Tag kann er intraday long und overnight short sein.
 
 ## Regeln und Kriterien
 
@@ -70,6 +83,12 @@ aktualisiert: 2026-12-13
 - Abbildung 26.1 zeigt die Rohrenditen der globalen Value-Strategie.
 - Die konventionelle Stochastic-Regel auf S&P-Futures vom 17.09.2003 bis 25.04.2013 ergibt eine nicht profitable Equity-Kurve (Abbildung 17.1), die Antizipationsregel eine allgemein profitable (Abbildung 17.2).
 - Abbildung 3.1 zeigt die Kurve der kumulierten Renditen für long IGE und short einen gleich großen Dollarbetrag SPY. An ihr liegen ein maximaler Drawdown von 10,53 Prozent und eine maximale Drawdown-Dauer von 497 Handelstagen.
+- Steenbarger simulierte mit Henry Carstens' P/L Forecaster auf www.verticalsolutions.com/tools.html mögliche Equity-Kurven über 100 Tage, je zehn Läufe, bei 20.000 Dollar Startkapital und 100 Dollar durchschnittlicher Größe der Gewinntage.
+- Trader A, 48 Prozent Gewinntrades und Größenverhältnis der Gewinner zu den Verlierern von 0,90, endete in den zehn Läufen bei minus 904,2, minus 727,4, minus 718,5, minus 763,5, minus 786,1, minus 551,0, minus 518,9, minus 610,5, minus 760,5 und minus 812,6 Dollar.
+- Trader A verlor im Schnitt rund 3 Prozent des Portfolios über 100 Tage, und kein Lauf war profitabel.
+- Trader B, 52 Prozent und Verhältnis 1,10, endete bei 769,9, 667,5, 614,7, 783,8, 528,7, 830,4, 933,0, 500,7, 791,5 und 884,2 Dollar.
+- Trader B gewann im Schnitt rund 3 Prozent über 100 Tage, und kein Lauf verlor Geld.
+- Bei Trader B waren Peak-to-Trough-Drawdowns von 700 bis 800 Dollar sichtbar. Mit drei Kontrakten werden daraus Drawdowns von 12 Prozent, mit zehn Kontrakten Drawdowns von mehr als 40 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

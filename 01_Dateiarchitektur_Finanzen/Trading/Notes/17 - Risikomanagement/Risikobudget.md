@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-13
 ---
 
 # Risikobudget
@@ -31,6 +31,12 @@ aktualisiert: 2026-12-11
 - Ist das Maß subadditiv, lässt sich ein Kapitalbudget M auf Handelstische verteilen: Schranken mit Summe ≤ M sichern, dass der Gesamtverlust die Vorgabe einhält, sobald jeder Tisch seine Schranke einhält.
 - Die Leistung eines Handelstisches wird oft als Verhältnis von Gewinn zu Risikokapital gemessen. Wird dieses Kapital als VaR bestimmt, haben die Händler ähnliche Anreize wie unter der direkten Maximierung von erwartetem Gewinn minus β mal VaR. Solche Optimierungen sind in der Praxis häufig.
 - Risikobereinigte Performancemaße werden in der Industrie für Kapitalbudgetierung und Performancemessung genutzt. Einen Überblick der Praxis gibt Kapitel 14 von Crouhy, Galai und Mark (2001); die ökonomische Analyse von Risikomanagement und Kapitalbudgetierung von Instituten geben Froot und Stein (1998).
+- Diese Verteilung senkte die Volatilität der Tagesrenditen, weil große Verlierer wegfielen.
+- In der Versuchswoche stieg der Ertrag gegenüber jeder Woche der vorangegangenen Monate, weil die Mehrheit der Trades Gewinner war.
+- Die Kalibrierung der durchschnittlichen Tagesschwankung des Portfolios setzt zugleich das Gesamtrisiko und den Ertrag.
+- Ein Drawdown-Ziel unter 10 Prozent verträgt keine durchschnittlichen Tagesschwankungen von 2 Prozent und auch nicht die Erwartung, 50 Prozent oder mehr pro Jahr zu machen.
+- Sehr gutes Handeln bei niedriger Variation der Portfoliogröße von Tag zu Tag erlaubt, das Risiko allmählich anzuheben; Verluste jenseits der eigenen Norm sind ein Grund, die tägliche Variation zu senken.
+- Steenbarger war in einem eigenen Schnitt am profitabelsten bei mittlerer Volatilität, gemessen am VIX zum Zeitpunkt des Einstiegs; bei relativ niedriger oder sehr hoher Volatilität waren die Renditen deutlich geringer, und das sagte ihm, wann und wo Risiko zu nehmen ist.
 
 ## Funktionsweise
 
@@ -53,6 +59,9 @@ aktualisiert: 2026-12-11
 - Als Steuerungsinstrument begrenzen Risikomaße, wie viel Risiko eine Einheit eingehen darf; Händler einer Bank unterliegen oft der Regel, dass der tägliche 95-Prozent-Value-at-Risk ihrer Position eine vorgegebene Schranke nicht überschreiten darf.
 - In der Kreditbepreisung dient der Mean-VaR dazu, das ökonomische Kapital als Puffer gegen unerwartete Verluste eines Kreditportfolios zu bestimmen.
 - Versicherungsprämien entschädigen den Versicherer dafür, das Risiko der versicherten Schäden zu tragen, und die Höhe dieser Entschädigung lässt sich als Maß für das Risiko dieser Schäden auffassen.
+- Carstens' erstes Prognosetool zeigt den Renditepfad als Funktion von Volatilitätsänderungen, die von Marktänderungen oder davon kommen können, dass in jedem Trade mehr Risiko genommen wird.
+- Werden die Ergebnisse wegen Verschiebungen der Märkte korrelierter, wird die Größe jedes Trades gesenkt, damit weniger konzentriertes Risiko getragen wird.
+- Als eigenes Business-Coaching wird gefragt, ob zur richtigen Zeit das richtige Maß an Risiko genommen wird und ob der Großteil der Anstrengung auf die Tätigkeiten geht, die die besten Renditen bringen.
 
 ## Regeln und Kriterien
 
@@ -70,6 +79,9 @@ aktualisiert: 2026-12-11
 - In modernen Kreditpreissystemen entsteht die Risikoprämie, indem ein vom Management gesetzter Ziel- oder Hurdle-Zins auf das ökonomische Kapital angewendet wird, das als Puffer gegen Verluste aus dem Geschäft nötig ist; der Hurdle-Zins spiegelt die angestrebte Eigenkapitalrendite.
 - Das ökonomische Kapital des gesamten Kreditportfolios wird bestimmt, indem Value at Risk oder Expected Shortfall auf den Unexpected Loss angewendet wird; der erwartete Verlust wird dem Schuldner direkt belastet. Danach wird das gesamte Kapital auf die einzelnen Kredite verteilt.
 - In der Praxis wird diese Spread-Formel nicht durchgängig strikt angewendet; Wettbewerbsdruck anderer Kreditgeber und eine lange Geschäftsbeziehung zwischen Schuldner und Gläubiger bestimmen den Yield Spread mit.
+- Das Kapital wird in vier gleiche Segmente geteilt, und jede Idee darf nur ein Segment beanspruchen.
+- Ohne vier unabhängige Ideen bleibt Budget ungenutzt.
+- Namen derselben Idee teilen sich das Segment dieser Idee.
 
 ## Risiken und Grenzen
 

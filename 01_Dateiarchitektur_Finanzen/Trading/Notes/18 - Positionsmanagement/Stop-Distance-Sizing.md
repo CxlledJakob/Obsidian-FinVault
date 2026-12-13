@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Stop-Distance-Sizing
@@ -22,6 +22,9 @@ aktualisiert: 2026-11-29
 
 ## Kernaussagen
 
+- Viele Probleme sind zyklisch. Angst vor Geldverlust führt zu zu engen Stops, die in choppiger Bewegung noch mehr Verlust erzeugen und die Angst vor Verlust weiter steigern.
+- Wird das Problem als Positionsgröße neu gerahmt, lässt sich dasselbe Geldrisiko mit weiteren Stops nehmen. Das durchbricht den Verlustzyklus in choppigen Märkten.
+- Wie die eigenen Muster gesehen werden, bestimmt, wie auf sie geantwortet wird.
 
 ## Funktionsweise
 
@@ -47,6 +50,7 @@ aktualisiert: 2026-11-29
 
 ## Risiken und Grenzen
 
+- Ein Sicherheitsschema, das Gefahr als jeden Rückgang von einem Equity-Hoch definiert, macht schon relativ kleine Rücksetzer zum Anlass der Gewinnmitnahme und erschwert, in Gewinntrades zu bleiben.
 
 ## Beispiele
 

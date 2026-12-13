@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Exposure-Limit
@@ -26,6 +26,10 @@ aktualisiert: 2026-12-01
 - Nettohebel ist der Saldo aus Long- und Short-Marktwerten geteilt durch das Eigenkapital.
 - Ein erlaubter maximaler Drawdown kleiner als 1 ist eine zusätzliche Nebenbedingung der Hebeloptimierung.
 - Bei CPPI ist nur der Anteil D des Kapitals dem Handel ausgesetzt, 1 minus D bleibt Cash.
+- Bei Trading-Schwierigkeiten die Handelsgröße und das Risiko zu senken, schafft einen sicheren Rahmen, neue Ideen zu prüfen und Methoden anzupassen, sodass Marktprobleme direkt und konstruktiv angegangen werden statt mit Abwehr.
+- Risiko zu senken erzeugt Erfahrungen von Sicherheit. Geplantes und regelgeleitetes Trading erzeugt Erfahrungen von Kontrolle.
+- Das Kappen der großen Verlierer über diese Grenze senkte die Volatilität der Tagesrenditen.
+- In der Versuchswoche verdiente der Trader mehr als in jeder Woche der vorangegangenen Monate.
 
 ## Funktionsweise
 
@@ -53,6 +57,18 @@ aktualisiert: 2026-12-01
 - Ein Clearinghaus kann Kapital für eine Bewegung des Basiswerts um 20 Prozent in beide Richtungen verlangen oder für eine Verdopplung der impliziten Volatilität.
 - Reicht das Kapital nicht, muss er nachschießen oder die Position so verkleinern, dass sie in die Vorgabe passt.
 - Wird das Risiko zu groß, kann eine adverse Bewegung ihn handlungsunfähig machen oder aus dem Geschäft drängen, weil er die Quotierungspflicht nicht mehr erfüllt.
+- Zu den Regeln für den täglichen oder wöchentlichen Selbstcheck gehören Verlustgrenzen je Trade, je Tag und je Woche, Regeln, wann der Handel gestoppt oder Größe und Risiko begrenzt werden, und Regeln, wann Größe und Risiko je Trade und je Tag erhöht werden.
+- In den schlimmsten Drawdowns werden Handel und Risikoexposition minimiert, die Arbeit an den Märkten aber maximiert.
+- Beim Üben einer Änderung der Gewinnzielkriterien, um bestimmte Trades länger zu halten, wurde die Handelsgröße halbiert, weil die längeren Haltezeiten für sich unbequem waren. Erst mit Komfort auf der kleineren Größe und mit den Fehlern bei kleinerer Exposition wurde schrittweise zum vorherigen Risiko zurückgekehrt.
+- Lernen beginnt in sehr sicheren Umgebungen und erst später in riskanteren. Wird die Sicherheit verletzt, entstehen Ablenkungen, die das Lernen stören.
+- Radikale Wechsel, etwa von Aktienindizes zu Agrarrohstoffen, brauchen eine ausgedehnte Phase aus Chartprüfung und Simulation, bevor irgendein Kapital riskiert wird. Große Änderungen erhalten mehr Absicherung; kleinere Musterverschiebungen können im Live-Handel mit reduzierter Exposition laufen.
+- Ein häufiger Fehler ist, eine Änderung ein- oder zweimal zu machen und sofort in größeres Risiko zu springen. Die Entscheidungsfindung soll nicht bei vollem Risiko grundlegend verändert werden.
+- Handelserfahrungen außerhalb des Übertragungsskripts entstehen, indem die Risikoexposition kontrolliert wird, nur bei günstigem Chance-Risiko ausgeführt wird und die Setups auf klare, geprüfte Muster beschränkt bleiben.
+- Im Experiment durfte höchstens eines von vier gleichen Kapitalsegmenten in eine einzelne Trade-Idee.
+- Dieses Segment wurde zum normalen Hebel eingesetzt.
+- Mehrere Namen derselben Idee teilten sich dieses eine Viertel der normalen Kaufkraft; im Beispiel waren es fünf Goldminen.
+- Ohne vier wirklich unabhängige Ideen blieb Kaufkraft ungenutzt.
+- Vollständig in eine einzige Idee zu gehen setzte einen großen Kapitalanteil auf ein Setup, auch wenn viele Namen im Buch standen.
 
 ## Risiken und Grenzen
 

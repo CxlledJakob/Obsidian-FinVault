@@ -188,6 +188,9 @@ aktualisiert: 2026-12-13
 - Ein Werkzeug von Credit Suisse First Boston simuliert den Handel über eine Spanne von Fenstern fester Breite und nimmt den simulierten Gewinn als Maß, um Fensterlänge und Bollinger-Bandbreite zu vergleichen. Die Gefahr, sich allein auf eine so flache Analyse zu verlassen, liegt auf der Hand. Ähnliche Werkzeuge gibt es bei Goldman Sachs, Reynders Gray und Lehman Brothers.
 - Das CSFB-Werkzeug maximiert den simulierten Handelsgewinn über Fensterlänge und Zahl der Standardabweichungen, wird aber durch den alleinigen In-Sample-Fokus entwertet.
 - Von Interesse ist die Gewinnmaximierung out of sample unter Beachtung von Drawdown-Grenzen, analog zur tatsächlichen Nutzung der Regeln; das führt das Werkzeug in Richtung eines Strategiesimulators.
+- Jeff Miller: Vertrauen entsteht erst, wenn die Methode in einer Epoche entwickelt und an Out-of-Sample-Daten über verschiedene Märkte getestet wurde; Backfitting über einen kurzen Zeitraum genügt nicht.
+- Auch nach diesem Out-of-Sample-Test sind regelmäßige Performance-Reviews nötig, um zu prüfen, ob eine Schwächephase vorhersehbar ist oder die Umstände wirklich anders geworden sind.
+- Selbst die besten Ideen haben eine begrenzte Haltbarkeit; der Review soll erkennen, ob die Edge sich über die Zeit verändert.
 
 ## Funktionsweise
 

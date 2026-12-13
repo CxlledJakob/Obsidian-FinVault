@@ -48,6 +48,54 @@ aktualisiert: 2026-12-13
 - Wer ein bewährtes, gut entworfenes System handelt und das Kapital verliert, hat wahrscheinlich nicht jedes Signal ohne Frage befolgt.
 - Dazu kommt oft zu wenig Kapital, um die schlimmste Verlustserie der Testperiode zu überleben, oder fehlende Diversifikation über mehrere Systeme zugleich.
 - Mechanische Systeme ersetzen Urteil und Denken nicht.
+- Man kann die Ergebnisrechnung nicht kontrollieren, wohl aber, ob man die Handelsregeln einhält. Jede befolgte Regel ist eine Erfolgserfahrung im Prozesssinn.
+- Aus Frustration werden Handelsregeln gebrochen und Stop-Loss-Punkte ignoriert, und es folgen ernste Verluste.
+- Wer unter Beobachtung eines Schülers oder Trainee handelt, ist auf dem besten Verhalten und greift auf Muster zu, die er allein nie ausführen würde. Eine Peer-Mentorschaft nutzt die soziale Motivation, vor den Trading-Freunden das Beste zu leben.
+- Kontrolle im Handel kommt daher, zu wissen, wann Märkte Gelegenheit bieten und wann nicht. Einer der besten Wege, diese Kontrolle einzupflanzen, ist das Handeln nach Regeln zu Positionsgröße, Stop-Loss, Einstieg, Draußenbleiben und Handel mit dem Trend.
+- Werden Regeln über die Zeit wiederholt und befolgt, werden sie verinnerlicht und zu Mechanismen der Selbstkontrolle.
+- Beim Pressing überwältigt das Bedürfnis, Trades aufzusetzen, die Regelsteuerung.
+- Ohne Energie fehlt der Fokus, ohne Fokus die Intentionalität, und ohne Intentionalität die Fähigkeit, Handelsplänen zu folgen.
+- Bei Erschöpfung werden Regeln roboterhaft ausgeführt, etwa schwache Aktien in einem starken Markt zu faden, ohne die Zeit und Mühe, den breiteren Kontext zu prüfen, etwa einen aufwärts trendenden Tag.
+- Persönliche Disziplin bei Schlaf, Essen, Geist, Körper und Pausen ist die Voraussetzung, disziplinierte Handelsentscheidungen durchzuhalten. Inkonsistenz in der persönlichen Disziplin untergräbt die Handelsdisziplin.
+- Trader außerhalb der Nische aus Talent, Interesse und Fertigkeit fragen sich, warum sie Handelspläne nicht einhalten oder sich mit impulsiven Trades sabotieren. Ohne Flow fehlt der Antrieb, die Mühe durchzuhalten, die Intentionalität kultiviert.
+- Den Plänen zu folgen, auch wenn sie nicht perfekt sind und zeitweise schlecht laufen, ist der Weg, Vertrauen ins eigene Urteil aufzubauen und integer zu handeln. Überzeugungen aufzugeben widerspricht den eigenen Wahrnehmungen und baut kein Vertrauen auf.
+- Integrität heißt, der eigenen Sicht treu zu bleiben, auch wenn sie unkonventionell ist und auf Skepsis stößt, und die eigene Überzeugung zu handeln statt der Menge zu folgen.
+- Ein großer Trader hat eine eigene Sicht darauf, wie und warum Märkte sich bewegen, nicht eine von Tradition oder aktuellen Moden übernommene.
+- Je klarer die Marktsicht und die vorausgeplanten Handlungen unter verschiedenen Szenarien samt den Trade-Begründungen sind, desto leichter wird das eigene Urteil umgesetzt.
+- Beim Verlusttrade des Profis ist der Ausstieg automatisch und kein Anlass zur Bestürzung. Verlust gilt als akzeptierter Teil des Spiels.
+- Ein häufiges Muster ist, Stop-Loss-Niveaus zu ignorieren, um Verluste nicht zu realisieren.
+- Ist die Angst gemeistert, die über negatives Selbstgespräch läuft, wird das Einhalten der Stop-Loss-Niveaus konsistenter.
+- Fehler werden manchmal vermieden, indem eine bestimmte Regel oder Praxis befolgt wird. Was hilft, weniger Falsches zu tun, kann die Grundlage von Lösungen sein.
+- Die Routine bei kleinen Trades schreibt das Chance-Risiko-Verhältnis jedes Trades ausdrücklich auf, bevor die Order gelegt wird, und hält so die Stops auch bei kleinem Dollarverlust wachsam.
+- Regelsteuerung heißt, nicht zu tun, was man im Moment möchte, sondern der Regel zu folgen. Regeln prüfen die Impulse und sichern das Richtige, auch wenn man nicht geneigt ist, im eigenen oder im fremden Interesse zu handeln.
+- Handelsregeln sollen so internalisiert werden wie soziale Regeln, die befolgt werden, ohne dass man an sie denkt, weil das richtige Verhalten oft genug wiederholt wurde.
+- Setup-Kriterien, die nicht als feste Regeln gefasst und mental so geprobt sind, werden verletzt, aus Angst, eine Gewinngelegenheit zu verpassen, oder aus Risikoaversion nach einem Verlust oder einer Serie. Als Regeln wird der Handel konsistenter. Der inkonsistente Trader hat meist die lockersten Regeln.
+- Eine Regel verliert ihre Kraft, wenn man denkt, den Bruch durchzubringen. Sie ist dann nur leere Worte und gute Vorsätze. Was die Regel trägt, ist das unmittelbare Gefühl, was beim Bruch geschähe.
+- Die besten Regeln fühlen sich an wie ein Muss, nicht wie ein Sollen. Sie sind Überzeugung und spiegeln die besten Praktiken. Beim Aufschreiben oder Proben wird der eigene Regelbruch wiedererlebt und die erfolgreichen Episoden des Einhaltens.
+- Eine Bestandsaufnahme zeigt bei den meisten viele lockere Leitlinien und wenige feste Regeln. Eine nie formulierte Disziplin lässt sich nicht befolgen. Je klarer und je stärker gefühlt, desto stärker bremsen die Regeln die Impulse.
+- Regeln sind keine Zwangsjacken. Sie machen frei, das Beste zu sein. Piloten beim Landen, Chirurgen beim Schnitt und Rennfahrer im Feld sind regelgesteuert, weil sie die Gefahr kennen, die Regeln ihres Berufs zu ignorieren. In der Internalisierung wird makellose Ausführung zur Norm.
+- Die normale menschliche Reaktion macht selten Geld. Regeln setzen ihr eine Bremse.
+- Rebellion gegen Regeln und Disziplin gehört zu den Themen, auf die man achtet, wenn die Gipfel und Täler von Leben und Trading verglichen werden.
+- Positions- und Verlustlimits zu überschreiten kann den Gewinn einer ganzen Woche durch den Verlust eines einzigen Tages auslöschen.
+- Geplantes und regelgeleitetes Trading erzeugt Erfahrungen von Kontrolle.
+- Setups auf klare, geprüfte Muster zu beschränken und nur bei günstigem Chance-Risiko auszuführen, schafft Handelserfahrungen, die dem Übertragungsskript nicht folgen.
+- Ist das Muster Flucht, besteht die Aufgabe darin, sichere Wege zu finden, gemäß dem Plan im Trade zu bleiben.
+- Eine Kardinalregel lautet, Trades, die sich um einen Schwellenbetrag zugunsten bewegt haben, nicht zu Verlusttrades werden zu lassen.
+- Das Hoffnungsschema führt oft dazu, Stop-Loss-Regeln zu verletzen. Das Coping hält Positionen aus Hoffnung über den Stop hinaus und legt bei Verlusten nach.
+- Manche versprechen, die Disziplin nie wieder zu verletzen, wenn sie bei diesem Trade nur noch glatt herauskämen. Die Hoffnung zeigt dabei, dass auf irgendeiner Ebene bewusst ist, die Position sei nicht gut.
+- Liegt der Fokus stärker auf den inneren Forderungen als auf den Trading-Regeln, ist der Verlust am wahrscheinlichsten. Starre Absolute führen dazu, Bewegungen hinterherzulaufen, kleine Verluste abzulehnen und Grundsätze guten Tradings zu verletzen.
+- Chris Czirnich muss bestimmten Regeln folgen, sonst entsteht viel Schaden am Konto.
+- Seine Regel beim Aufstocken einer Verlustposition: zweimal falsch, dann draußen. Wirkt der Zusatz nicht, wird die Position geschlossen.
+- Zwei Signale in Folge gegen die Idee verlangen einen Schritt zurück und die Prüfung, warum die Signale nicht arbeiten.
+- Im Ruhm eines Trades zu baden, der nur entstand, weil die Regeln verletzt, auf einen schlechten Einstieg aufgestockt und ein Spike gegen den herrschenden Trend geritten wurde, verkennt, dass es Glück war.
+- Ein 50:50-System handelt nach Chris nur erfolgreich, wer als Profi die Disziplin hat, die nötigen Money-Management-Regeln durchzuhalten.
+- Michael Seneadza zog die anfänglichen Stops zu früh nach und stoppte sich damit aus Gewinntrades auf Breakeven aus. Die Korrektur dieser einen Abweichung hat erheblich zu seinem Ergebnis beigetragen.
+- Ray Barros vergibt drei Punkte, wenn Ein- und Ausstieg nach Plan erfolgten, einen Punkt, wenn nur Einstieg oder nur Ausstieg die Disziplin brach, und null Punkte, wenn beides brach.
+- Die Schwelle ist 90 Prozent der möglichen Punkte.
+- Fällt er unter 90 Prozent, aber bleibt er über 85 Prozent, sucht er Ursachen und leitet Gegenmaßnahmen ein; fällt er unter 85 Prozent, setzt er den Handel aus.
+- Bei einem Disziplinbruch identifiziert er den Kontext, handelt dagegen, prüft danach, ob die Maßnahme den gewünschten Effekt hatte, und ändert sie, wenn nicht.
+- Die Handelsregeln schreibt er auf und führt sie konsistent aus.
+- Kommt ein Verlust daher, dass der Plan nicht zu den aktuellen Marktbedingungen passt, ist das von einem Disziplinbruch zu trennen; nur im zweiten Fall ist die Konformität das Problem.
 
 ## Funktionsweise
 
@@ -65,14 +113,25 @@ aktualisiert: 2026-12-13
 - Eine nicht verhandelbare Hausregel, eine Aktie zu verkaufen, sobald sie eine Gewinnwarnung hat, entfernt die Wahl und damit den Konflikt der Empathielücke.
 - Eine Regel, nach verfehlter Gewinnzahl sofort zu verkaufen, verhindert das Räsonieren, im nächsten Quartal werde alles in Ordnung sein.
 - Eine formale Verkaufsdisziplin ist von erstrangiger Bedeutung, weil jeder sich für weniger verlustavers hält als alle anderen, tatsächlich aber alle der Verlustangst unterliegen.
+- Nach einem großen Fehler ein detailliertes Memo schreiben: was schiefging, warum es schiefging und was man tun wird, um das Problem künftig zu vermeiden. Das Memo einem geschätzten Trading-Freund schicken, der nachfasst und einen verantwortlich hält.
+- In der Mittagspause wird jede Regel mit ja oder nein darauf geprüft, ob sie am Morgen befolgt wurde. Eine verletzte Regel wird an den Monitor geklebt und ist der ausdrückliche Fokus des Nachmittags.
+- Am Tagesende erhält jede Regel eine Note von A bis F. Alles unter B wird zum ausdrücklichen Ziel des nächsten Handelstags.
+- Das Journal setzt bei den Lagen an, in denen die Handelsregeln nicht befolgt wurden, und rechnet aus, wie viel Geld die Auslösesituation gekostet hat.
+- Nie einsteigen, ohne Stop-Loss und Gewinnziel gemessen zu haben und ein Verhältnis von Belohnung zu Risiko von 2:1 oder besser. Das bremst den späten Einstieg in eine laufende Bewegung.
+- Nur kaufen, wenn der Markt über eine Spanne X gefallen ist, funktioniert im breiten Aktienmarkt im Durchschnitt überraschend gut.
+- Checklisten-Zeugnisse der Regeltreue können Positionsgröße, Verlustgrenzen je Trade, Tag und Woche, Aufstocken, das Stoppen oder Begrenzen von Größe und Risiko, das Erhöhen von Größe und Risiko, Ein- und Ausstieg, die Vorbereitung von Tag und Woche und die Diversifikation tracken. Nicht alle gelten für jeden. Die Regeln des besten eigenen Handels werden die Zeugnisse für die tägliche oder wöchentliche Selbsteinschätzung.
 
 ## Risiken und Grenzen
 
 - Extreme Ausschläge der Intraday-P&L verleiten dazu, Positionen manuell zu schließen.
 - Der Drang zum manuellen Eingriff ist besonders stark, wenn zu viel freie Zeit bleibt; andere Tätigkeiten während des Handelstags halten davon ab.
+- Gewöhnlich werden die schlechtesten Episoden mit der bloßen Versicherung hinter sich gelassen, das nächste Mal werde mit besserer Disziplin und Vorbereitung gehandelt. Die psychologische Autopsie gräbt stattdessen den fehlerhaften Entscheidungsprozess im Detail wieder aus.
 
 ## Beispiele
 
+- Ein Trader brach die Risikomanagementregeln seiner Firma und die Beziehungsregel der Monogamie und erlebte einen Fehlschlag nach dem anderen. Das Skript stammte aus der Rebellion gegen ein überbehütendes, kontrollierendes Elternhaus, in der jeder Zwang als lästig empfunden wurde.
+- Ein Trader handelte drei hoch korrelierte Positionen gleichzeitig in voller Größe und verlor mehr, als der Plan vorsah. Er war aufgebracht, weil die Idee falsch war, nicht weil er die Risikomanagement-Disziplin verletzt hatte. Die Aufgabe war, ihn bereiter für die nötige Änderung zu machen.
+- Ein Trader brach einige seiner Regeln und verlor die Gewinne der Vorwoche. Er schrieb sich ein Memo, damit er aus der Erfahrung lerne, schickte es und bestand darauf, in ein paar Tagen nachzufassen, damit das Thema nicht losgelassen wird, bevor die Fehler berichtigt sind.
 
 ## Unterschiedliche Quellenpositionen
 

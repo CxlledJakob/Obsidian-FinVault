@@ -50,6 +50,21 @@ aktualisiert: 2026-12-13
 - Privilegierte Information an Analysten war 1999 nicht neu; neu war der breite Missbrauch des Privilegs, oder so scheint es aus den geschilderten Ereignissen.
 - Falls der Missbrauch früher bestand, wurde er nicht bemerkt.
 - Viele Analysten mit dem Ruf rechtzeitiger und genauer Prognosen der Unternehmensleistung wurden nach der Ankündigung von Regulation FD zu durchschnittlichen Prognostikern.
+- Die Blog-Recherche des Autors dokumentiert konsistent schlechtere Folgerenditen nach Gewinn-Tagen, -Wochen und -Monaten als nach Verlustperioden.
+- Kaufen nach einer Schwächephase ist plausibel, weil Short-Covering und Geld von der Seitenlinie den Trade stützen können.
+- Eine einfache Hypothese ist, was in der Woche nach einer sehr starken Abwärtswoche typischerweise geschieht; zusätzliche Bedingungen wie ein bestimmter Monat, steigendes Gold und fallende Anleihen verkleinern die Stichprobe zu stark.
+- Prüfwürdig sind unter anderem ein Bounce nach einem Down-Open, das auf einen Down-Tag folgt, die Rendite nach einem Down-Tag mit der höchsten Range der letzten 20 Tage und die Rendite nach drei aufeinanderfolgenden Auf- oder Abwärtstagen.
+- Zu vergleichen ist auch ein Down-Tag in einer Down-Woche mit einem Down-Tag in einer Up-Woche.
+- Einseitige NYSE-Breitentage über 3:1 können kurzfristig tiefere Kurse bringen, wenn sie Buying Climaxes sind; bleibt der Markt danach fest und der S&P drei Tage später höher, erwartet Rennie Yang das Gegenteil, weitere Stärke über zwei Wochen, in 25 von 30 Fällen einen höheren Schluss nach zehn Handelstagen.
+- Die Renditen des nächsten Tages im S&P 500 waren nach schwachen Tagen am positivsten und nach starken Tagen am gebremstesten.
+- Daraus kann die Hypothese folgen, am Morgen nach einem starken Tagesanstieg eine Range zu erwarten, und am Tag nach einem großen Rückgang eine Intraday-Umkehr.
+- Bei Swing-Positionen stockt er Longs eher nach einem Tagesrückgang auf als nach einem starken Anstieg und nimmt Teilgewinne im Short eher gegen Ende eines schwachen Tages als gegen Ende eines Aufwärtstages.
+- Nach einem Aufwärtstag folgte im Cash-S&P 500 im Schnitt ein nächster Tag von minus 0,04 Prozent über dem 20-Tage-Durchschnitt und von minus 0,18 Prozent darunter.
+- Für manche Märkte drehen schwächer steigende Märkte eher, während sehr starke Märkte ihre Stärke in der nahen Frist fortsetzen; die Muster steigender und fallender Tage unterscheiden sich oft.
+- Ist kein Unterschied sichtbar, wird weder Trendfolge noch automatisches Faden angenommen.
+- Oft zeigt sich eine Gegentrend-Tendenz der meisten Fälle, mit einer relativen Handvoll sehr großer Trendbewegungen als Ausnahmen.
+- Werkzeuge dafür, wann trendende Märkte Kraft verlieren, halfen ihm, Umkehren vorwegzunehmen.
+- Schwache gegen starke Aufwärtstage lassen sich am Advance/Decline-Verhältnis oder am Verhältnis von Up-Volumen zu Down-Volumen trennen, bevor man prüft, ob sehr starke Märkte fortsetzen und schwächere drehen.
 
 ## Funktionsweise
 

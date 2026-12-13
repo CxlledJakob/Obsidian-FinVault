@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Initial Stop
@@ -76,6 +76,10 @@ aktualisiert: 2026-10-30
 - Der ES-Short hatte den Stop bei 1294,50, ein Tick über dem jüngsten Hoch; das spätere Swing-Hoch 1294,25 erreichte ihn nicht.
 - Im USD/CAD lag der Kaufstop bei 1,0328, Pip-Spread plus fünf Pips über dem Hoch von Welle 2 oder B vom 23. Januar; der Einstieg war am 24. Januar bei 1,0233.
 - Trotz großer anfänglicher Kapitalbindung wurde der ES-Stop noch am Einstiegstag so nachgezogen, dass ein Ausstoppen mindestens einen kleinen Gewinn ließ.
+- Michael Seneadza zog die anfänglichen Stop-Losses zu früh nach. Das führte oft dazu, dass er aus Gewinntrades auf Breakeven ausgestoppt wurde.
+- Diese Angewohnheit war ihm nie aufgefallen, bis wenige Wochen eines detaillierten Journals sie sichtbar machten.
+- Die Korrektur dieser einen Sache hat erheblich zu seinem Ergebnis beigetragen.
+- Seine Gedanken zum Nachziehen von Stops stehen in den Beiträgen vom August 2005 auf tradermike.net.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -187,6 +187,8 @@ aktualisiert: 2026-12-13
 - Je stärker die vorangegangene Intermediate-Rally im Bullenmarkt, desto schwächer tendenziell das Retracement.
 - Erwarten die Kommentare am Ende einer sekundären Reaktion im Bullenmarkt breit eine viel tiefere Korrektur nach nur einem Bruchteil Retracement, ist die Korrektur wahrscheinlich vorbei und ein neues Aufwärtsbein beginnt.
 - Intermediate-Trends werden von der Haltung der Teilnehmer zu den entstehenden Fundamentaldaten bestimmt; Zinsen und andere Fundamentaldaten zählen, entscheidend bleibt diese Haltung, die frühere Anlässe auch ignorieren kann.
+- Setzt eine Position etwas zurück, nimmt der eine Trader den kleinen Gewinn aus Angst, der andere stockt auf dem Rücksetzer auf.
+- Ein Trader behandelte den Rücksetzer eines Teils der Gewinne als Fehler und stieg auf dem ersten Rebound aus, um einen verpassten besseren Verkauf nachzuholen.
 
 ## Funktionsweise
 
@@ -241,6 +243,10 @@ aktualisiert: 2026-12-13
 - Die Strategie kann das Fenster manchmal auf nur zwei oder drei Bars verengen und wird auf allen aktiv gehandelten Märkten und allen Zeitebenen benutzt.
 - Überlappende Abschnitte warnen, dass ein Anstieg wahrscheinlich eine komplexe Korrektur und kein neuer Bullentrend ist.
 - Handelt der Markt zurück in die Spanne des letzten Abschnitts, warnt die Overlap-Leitlinie, dass eine Korrektur und kein neuer Trend entstehen sollte.
+- Im Trend wird auf einen Rücksetzer gewartet, bevor eingestiegen wird.
+- Längerfristige Trades werden auf Rücksetzern aufgestockt, nachdem sie in die richtige Richtung gelaufen sind und profitabel bleiben.
+- Die Probe imaginiert den Rücksetzer, der einen Teil des Gewinns auffrisst, so lange, bis er keine Furcht mehr auslöst, und hält dabei die Ausstiege des Plans.
+- In einer Range ist die Rückkehr in die Spanne eines der Ziele erfolgreicher kurzer Trades, neben Ausbruch und Fehlausbruch.
 
 ## Risiken und Grenzen
 

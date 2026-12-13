@@ -44,6 +44,13 @@ aktualisiert: 2026-12-13
 - Bei einer Wandelanleihe gibt es diesen Weg nicht. Um den Gewinn zu sichern, muss das ganze Papier verkauft werden, und die Mittel brauchen eine neue Anlage. Bei einem Beteiligungstitel schützt nur der Verkauf des ganzen Titels den Hauptgewinn und schafft dasselbe Wiederanlageproblem.
 - Der Inhaber einer Wandelanleihe kann bei hohem Aktienkurs und hoher Stammdividende mit Gewinn verkaufen, halten und von der hohen Stammdividende nichts haben, oder wandeln und damit die Senior-Position opfern, um das höhere Einkommen zu bekommen.
 - Der Inhaber eines Beteiligungstitels kann mit Gewinn verkaufen oder halten und das Beteiligungseinkommen beziehen. Der Inhaber von Bezugsrechts-Warrants kann zusätzlich zeichnen, neues Kapital einsetzen oder den Titel ohne Warrant verkaufen, um die Aktien zu bezahlen; in beiden Fällen übernimmt er das Risiko eines Stammaktionärs, um die hohe Dividende zu erhalten.
+- Auch wenn ein Großteil der Position vor dem geplanten Ziel herausgenommen wird, bleibt ein kleines Reststück stehen, das entweder das Ziel erreicht oder auf null ausgeht. Das sichert Gewinne, mildert die Risikoaversion und gibt die Erfahrung, die Idee bis zum Schluss zu sehen. Mit der Zeit kann das Reststück größer werden.
+- Es ist in Ordnung, einen kleineren Anteil der Trades auf null zu drehen, wenn das erlaubt, einen größeren Anteil laufen zu lassen. Diese Haltung wird vor Handelsbeginn geprobt, statt sich nach verlorenem Buchgewinn selbst zu beschuldigen.
+- Bei einer starken Idee wird wenigstens ein kleines Stück der maximalen Positionsgröße genommen. Läuft ein guter Trend, kann später auf Gegenbewegungen aufgestockt werden; läuft er nicht, bleibt der Ausstieg ein bescheidener Verlust.
+- Wer Gewinne vorzeitig stoppt, verkleinert den Belohnungsteil des Chance-Risiko-Profils. Über die Zeit sind die Gewinner dann nicht viel größer als die Verlierer, manchmal kleiner.
+- Bei mittelfristigen Swing-Shorts nimmt der Autor Teilgewinne eher gegen Ende eines schwachen Markttages mit als gegen Ende eines Aufwärtstages.
+- Das stützt sich darauf, dass auf schwache Tage im S&P 500 positivere Folgerenditen folgen als auf starke Tage, ein Short nach einem schwachen Tag also eher gegen eine Erholung läuft.
+- Dieselbe Logik macht es wahrscheinlicher, eine Long-Position nach einem Tagesrückgang aufzustocken als nach einem starken Tagesanstieg.
 
 ## Funktionsweise
 
@@ -69,9 +76,13 @@ aktualisiert: 2026-12-13
 - Jeder Trade soll mit mindestens zwei Einheiten eingegangen werden, und die Ausstiegsstrategie ist für jede Einheit verschieden.
 - Eine Einheit gilt als kurzfristig und wird geschlossen, wenn der Markt ein kleineres Korrekturziel erreicht.
 - Die zweite Einheit gilt als langfristig und wird an einem Trendziel geschlossen.
+- In einer über die letzten 20 Tage expandierenden Volatilität lassen sich oft mehrere Kursziele setzen: Teilgewinn, wenn das erste Ziel erreicht ist, der Rest der Position läuft zum weiteren zweiten Ziel.
+- Bei bescheidener Volatilität über die letzten 20 Tage werden Gewinne aggressiver und opportunistischer mitgenommen, mit engen Zielen.
+- Liegt eine Bewegung am oberen Ende der jüngsten Spannen, wird Gewinn mitgenommen statt der Bewegung hinterherzulaufen. Eine 12-Punkte-Bewegung des S&P-E-Mini am Morgen war ein solcher Fall und führte zur Gewinnmitnahme auf einer Short-Position.
 
 ## Risiken und Grenzen
 
+- Leistungsangst schneidet Gewinntrades ab, bevor die Idee ihr volles Potenzial erreicht. Das ist kein geplanter Teilausstieg an einem ersten Ziel.
 
 ## Beispiele
 

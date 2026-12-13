@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Tilt
@@ -18,6 +18,7 @@ aktualisiert: 2026-11-05
 
 ## Kurzdefinition
 
+- Trader nennen es Pressing: Trades erzwingen, um Geld zu machen, zu groß oder zu oft. Das Kennzeichen ist, Dinge geschehen machen zu wollen, statt selektiv zu handeln, wenn die Odds mit einem sind.
 
 ## Kernaussagen
 
@@ -28,6 +29,18 @@ aktualisiert: 2026-11-05
 - Entscheidungen zehren dieselbe Ressource. Nach einer Reihe wichtiger Entscheidungen können die folgenden kostspielig oder töricht sein.
 - Nach zwischenmenschlicher Zurückweisung, die das Bedürfnis nach Zugehörigkeit vereitelt, werden irrationale und selbstschädigende Handlungen häufiger (Baumeister, 2003).
 - Jede Anstrengung der Selbstkontrolle verringert den Vorrat für die nächste. Wer den Impulsen zu Kurzfristigkeit und Herde widersteht, hat danach weniger Selbstkontrolle.
+- Pressing tritt auf, wenn man mit der Leistung frustriert ist, nach Verlusten, verpassten Gelegenheiten oder einer flachen Equity-Kurve, und dann Gelegenheiten erzeugt statt auf die des Marktes zu antworten.
+- Oft verfallen gerade die erfolgreichsten, wettbewerbsorientierten Trader dem Pressing, weil sie Verlieren so hassen, dass sie alles tun, um zu gewinnen, einschließlich schlecht zu handeln.
+- Beim Pressing überwältigt das Bedürfnis, Trades aufzusetzen, die Regelsteuerung, und der Versuch, den Markt zu führen, kann normale Verluste und flache Phasen in Slumps verwandeln.
+- Die Vorgabe, jeden Tag mindestens mehrere tausend Dollar verdienen zu müssen, macht einen langsamen Markt zur Bedrohung und löst Distress und Überhandeln aus.
+- Nicht alle Trader antworten auf einen langsamen Markt mit Langeweile und Überhandeln, und nicht alle werden bei einer Umkehr gegen die Position frustriert und impulsiv.
+- Automatische Gedanken treten nicht nur in den Geist ein, sie übernehmen ihn. Es genügt nicht, das zu beobachten. Man muss das Entsetzen spüren, Geist und Verhalten buchstäblich nicht mehr zu kontrollieren.
+- Die problematischsten automatischen Gedanken kommen oft bei Müdigkeit oder Überforderung.
+- Sich nach Verlusten selbst zu schlagen gehört zu den kognitiven Mustern, die Trader zur Veränderung vornehmen. Wütendes perfektionistisches Selbstgespräch kann zu Rachetrades führen, die noch mehr Geld verlieren.
+- Die Größe zu verdoppeln, um einen verpassten Trade wettzumachen, kann in Panik und einen Verkauf mit mehreren tausend Dollar Verlust kippen.
+- Ich muss mein Geld zurückholen und ich werde mein Geld zurückmachen sind Gedanken, bei denen die Selbstbezogenheit unterbrochen wird, bevor sie den Handel übernimmt.
+- Ein körperlicher Ruck, ein Klaps oder kaltes Wasser ins Gesicht und eine Pause vom Bildschirm, erleichtert den kognitiven Wechsel, wenn man schon aufgebracht ist. Ist das Thought-Stopping dramatisch, kann die Verschiebung des Geistes ebenso radikal sein.
+- Mitten im Trade das P/L nachzusehen, um zu fragen, wie gut man liegt und wie viel Wochengewinn man hergeben will, hat mit dem Verdienst des Trades nichts zu tun und zieht die Entscheidung aus der Marktlage.
 
 ## Funktionsweise
 

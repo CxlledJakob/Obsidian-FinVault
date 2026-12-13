@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Delta
@@ -19,6 +19,7 @@ aktualisiert: 2026-10-30
 ## Kurzdefinition
 
 - Delta Volume ist die Differenz zwischen den Kontrakten, die zum Ask gehandelt werden, und denen, die zum Bid gehandelt werden. Angezeigt wird die Nettodifferenz.
+- Market Delta, www.marketdelta.com, ist in Steenbargers Gebrauch das Volumen der ES-Futures, das zum Offer gehandelt wird, minus dem Volumen, das zum Bid gehandelt wird.
 
 ## Kernaussagen
 
@@ -27,6 +28,10 @@ aktualisiert: 2026-10-30
 - Der Ansatz passt zu Märkten mit offener Börse, etwa Futures und Aktien.
 - Delta und Cumulative Delta sind relativ neu und in der Regel nicht kostenlos als Standardindikator verfügbar.
 - Die Autorin hält eine zunehmende Nutzung für wahrscheinlich, besonders für E-Mini-Indexhändler.
+- Das Herz der Market-Delta-Software von Trevor Harnett, www.marketdelta.com, trennt das Volumen, das zum Offer-Preis des Marktes gehandelt wird, vom Volumen, das zum Bid gehandelt wird.
+- Diese Trennung gibt den Tradern unmittelbare Lesarten der kurzfristigen Stimmung.
+- Das ist für Intraday-Trader sehr wertvoll und liefert ein nützliches Ausführungswerkzeug für Trader auf längeren Zeitrahmen.
+- Steenbarger hat über diese Software nicht nur die eigene Lernkurve beobachtet, sondern auch die Kurven der Trader, die das Werkzeug nutzen.
 
 ## Funktionsweise
 
@@ -37,6 +42,8 @@ aktualisiert: 2026-10-30
 
 ## Anwendung im Trading
 
+- Zusammen mit dem NYSE TICK, der Zahl der Aktien auf Upticks minus der Zahl auf Downticks, liest er in einem kurzfristigen Trade, ob das Gleichgewicht der Stimmung in seiner Richtung liegt.
+- Dreht diese Stimmung gegen die Position, kann er nach Ermessen vor dem Stop-Loss aussteigen.
 
 ## Regeln und Kriterien
 

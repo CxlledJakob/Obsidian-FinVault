@@ -24,6 +24,7 @@ aktualisiert: 2026-12-13
 - Der Stop-Loss dieses Kapitels ist der erste schützende Stop. Er steht immer genau an dem Preis, der das Setup ungültig macht.
 - Ein Stop-Loss ist ein vorab festgelegter Preis, zu dem ein Long verkauft oder ein Short mit Verlust zurückgekauft wird.
 - Sein Zweck ist eine festgelegte Verlustgrenze für den einzelnen Trade.
+- Ein Stop-Loss ist idealerweise der Punkt, der anzeigt, dass die ursprüngliche Trade-Idee falsch war.
 
 ## Kernaussagen
 
@@ -129,6 +130,62 @@ aktualisiert: 2026-12-13
 - Wo das möglich ist, lässt sich ein Modell mit nur lehrbuchmäßigem Chancenverhältnis innerhalb vorgegebener Risikotoleranzen profitabel handeln.
 - Technisch ändern solche Regeln die Nutzenfunktion, indem sie die Eigenschaften der Ergebnismenge verändern; das Prognosemodell ist nur eines von mehreren Elementen.
 - Eine solche Rationierung erhöht den Durchschnittsgewinn der gesetzten Wetten und kann Trades, deren mittlerer Gewinn unter den Transaktionskosten liegt, in Gewinntrades verwandeln.
+- Der Stop-Loss ist der Plan für einen verlierenden Trade.
+- Der selbstbewusste Trader kann einem Stop-Loss-Niveau ins Auge sehen und weiß, dass er in Ordnung ist, wenn es ausgelöst wird.
+- Verlust ist Teil des Spiels. Manche der besten Marktinformation kommt aus guten Trade-Ideen, die nicht aufgehen.
+- Jeder geplante Verlust ist eine Erfahrung von Kontrolle.
+- Positionsgrößengrenzen, Tradingpläne und Stop-Loss-Niveaus helfen, mit widrigen Bedingungen umzugehen. Ohne sie wird der Stress eines gegenläufigen Trades eher zu Distress.
+- Der erfahrene Trader weiß, dass Verluste immer begrenzt werden können.
+- Die Unwilligkeit, am vorgesehenen Stop einen Verlust zu nehmen, endet in einem viel größeren Verlust.
+- Feste Stops liegen näher am Einstieg als die Kursziele und sollen ein günstiges Chance-Risiko-Profil jedes Trades sichern.
+- Den Profi erkennt man daran, wie er einen Verlusttrade schließt: der Ausstieg ist automatisch und kein Anlass zur Bestürzung. Verlust ist akzeptierter Teil des Spiels.
+- Gute Trader lernen aus diesen Verlusten, revidieren die Marktsicht, und ein Verlusttrade kann den nächsten Gewinner vorbereiten.
+- Wer Stop-Losses strikt einhält, kann dennoch Mühe haben, Gewinne laufen zu lassen, und stoppt Gewinne vorzeitig. Das verkleinert den Belohnungsteil, sodass die Gewinner über die Zeit nicht viel größer als die Verlierer sind, manchmal kleiner.
+- Wird der Stop nach einem günstigen Verlauf umsichtig auf Breakeven angehoben, trifft eine plötzliche, ungewöhnliche Adverse Excursion das Konto nicht.
+- Bei kleinen Trades wurden größere Punktverluste zugelassen als bei großen, weil die Stop-Losses weniger wachsam gesetzt und gehalten wurden. Der einzelne Dollarverlust war nicht riesig, summierte sich aber über die Zeit.
+- Die neue Routine schreibt das Chance-Risiko-Verhältnis jedes Trades ausdrücklich auf, bevor die Order gelegt wird, und hält dadurch das Setzen und Halten der Stops auch bei kleinen Trades bewusst.
+- Ein häufiges Muster ist, Stop-Loss-Niveaus zu ignorieren, um die Verluste nicht zu realisieren.
+- Fehlt die Meisterung der Angst, die über negatives Selbstgespräch läuft, wird das Einhalten der Stops inkonsequent. Ist diese Angst gemeistert, wird das Einhalten konsistenter, und die Trades laufen eher bis zu den vorgesehenen Zielen.
+- Statt auszusteigen, wenn der Schmerz des Verlusts zu groß ist, ein Muster, das allzu natürlich kommt, wird ein regelbasiertes Stop-Loss-Niveau gesetzt. Die Regel wird von Gedanken begleitet, die ihre Wichtigkeit, die Verluste aus dem Nichtbefolgen und den Nutzen des Einhaltens betonen.
+- Der Trader verweigert in diesem Moment, was er tun möchte, und will regelgesteuert sein.
+- Eine Einstiegsregel misst zuerst das Stop-Loss-Niveau als Risiko und das Gewinnziel als Belohnung und verlangt ein Verhältnis von Belohnung zu Risiko von 2:1 oder besser.
+- Zu den getrackten Regeln gehören Verlustgrenzen je Trade, je Tag und je Woche.
+- Wer vor dem Stop-out-Level Geld verliert, Angst spürt und vorzeitig aussteigen will, benennt die Angst laut. Der Verlust dieser einzelnen Position ist nicht das eigentliche Thema. Man reagiert auf Verluste aus dem letzten Jahr oder auf den Verlust einer Beziehung, und die Handelsidee aufzugeben nimmt diese alten Verluste nicht weg.
+- Aus Angst vor Verlust wird es unmöglich, Trades bis zum logischen Stop-Loss oder bis zum Gewinnziel zu halten. Die Sorge, einen Gewinn zu schützen oder einen Verlust zu verkleinern, lässt dem Plan vorgreifen und führt zum frühen Ausstieg.
+- Das Muster ist eine Abwehr. Es soll das Unbehagen des Verlusts fernhalten, indem man vorzeitig aus dem Markt geht.
+- Der Preis ist, nie voll an der Oberseite der eigenen Ideen teilzunehmen.
+- Solange das Muster läuft, bleibt man nicht in Kontakt mit der Verlustangst und kann sie nicht meistern. Die Wiederholung verstärkt es.
+- Die neue Endung ist, die Abwehr zu verweigern und absichtlich im Trade sitzen zu bleiben, während die Angst bleiben darf.
+- Ist die Position richtig bemessen und das Chance-Risiko in der Platzierung von Stops und Zielen angemessen, wird entweder das Ziel erreicht oder am vorbestimmten Niveau ausgestoppt. Keines von beiden ist katastrophal.
+- Hoffnung auf die Rückkehr zum Breakeven führt oft zur Verletzung der Stop-Loss-Regeln.
+- Das maladaptive Coping hält Positionen aus Hoffnung über die Stop-Loss-Punkte hinaus und legt bei Verlusttrades nach.
+- Das Schema darunter sagt, Geld zu verlieren sei nicht in Ordnung und Verlust sei gleich Versagen. Selbst normale Marktverluste werden dadurch übermäßig belastend.
+- Eine Kardinalregel lautet, Trades, die sich um einen Schwellenbetrag zugunsten bewegt haben, nicht zu Verlusttrades werden zu lassen. Der Ausstieg, sobald der Gewinntrade den Breakeven durchläuft und rot wird, nimmt einen kleinen statt eines viel größeren Verlusts.
+- Starre Forderungen, man müsse an Bewegungen teilnehmen oder Geld machen, führen dazu, kleine Verluste abzulehnen.
+- Angst vor Geldverlust setzt die Stops zu eng. In choppiger Bewegung entstehen dadurch mehr Verluste und noch mehr Angst. Dasselbe Geldrisiko mit weiteren Stops durchbricht diesen Zyklus.
+- Ein Stop nach einer unerwarteten Zinserhöhung bleibt ein Trade, den man nimmt, wenn die Idee hohe Wahrscheinlichkeit hatte und die Verluste in den geplanten Grenzen blieben.
+- Ein Stop innerhalb weniger Minuten durch starken Verkauf kann als Bezahlung für Information gelesen werden, dass wichtige Niveaus in allen Indizes gebrochen sind.
+- Bei anhaltendem Verkauf testet der Markt dann die Overnight-Tiefs.
+- Diese Lesart führte im Beispiel dazu, den ersten Bounce zu verkaufen und den Trade bis zu den Overnight-Tiefs zu führen.
+- Ein Ausstoppen am vorab gesetzten Niveau bei sehr günstigem Chance-Risiko und ein späterer Wiedereinstieg mit Gewinn ist eine positive Episode.
+- Der Autor hielt eine Position weit über den ursprünglichen Stop, weil er eine Gewinnserie nicht beenden wollte.
+- Aussteigen war mit dem Bruch der Serie verknüpft, und zu Ende gedacht hätte dieser eine Trade jeden Gewinn der Serie zurückgeben können.
+- Wer aus Angst in einem volatilen Markt vorzeitig aussteigt, verwaltet Emotionen und nicht Kapital.
+- Die Erleichterung, draußen zu sein, wiegt dann Chance und Risiko auf.
+- Nach großen Verlusten kann der Ausstieg sofortige Erleichterung bringen, und spätere Angst löst denselben Ausstieg aus, auch wenn Halten finanziell besser wäre.
+- Diese Verknüpfung kann die vorherige Planung überwältigen.
+- Nach einem emotional zerrüttenden Verlust können auch zufällige situative Faktoren des Trades mit dem Schmerz verknüpft werden und später den Ausstiegsimpuls auslösen.
+- Sind Größe und Stop so gelegt, dass die Sorge um den einzelnen Trade unnötig ist, maskiert die Sorge eine größere Angst.
+- Ein Trader hielt nicht den geplanten Ausstieg, sondern wartete auf die Hochwassermarke der Buchgewinne und kürzte damit die Idee.
+- Der Stop-Loss ist das Ergebnis, das die Trade-Hypothese falsifiziert, das Gegenstück zum Gewinnziel: er fasst die adverse Bewegung, die hingenommen wird, bevor der Trade verlassen und die Hypothese für falsch erklärt wird.
+- Viele Trader machen den Fehler, Stops auf einen bestimmten Dollarverlust zu setzen.
+- Der Stop soll auf einem Niveau liegen, das klar sagt, dass die Trade-Idee falsch ist.
+- Einen Stop zu unterlaufen und nach Ermessen vor dem Niveau auszusteigen ist riskant, weil es impulsives Verhalten einlädt, sobald der Markt gegen die Position tickt.
+- Erfahrene Trader haben für jeden Trade einen Plan für den Umgang mit dem Verlust; ihr Self-Coaching soll Verluste antizipieren und steuern, nicht vermeiden.
+- Chris Perruna hat gelernt, Verluste zu schneiden; ohne diese Regel gäbe es die weiteren Regeln nicht, und sie gilt bei ihm auch außerhalb des Handels.
+- Einen falschen Trade schnell zu erkennen soll die durchschnittliche Größe der Verlusttrades unter der der Gewinner halten.
+- Ausstiege sind an das Volatilitätsniveau des Marktes anzupassen: zu frühes Verlassen lässt möglichen Gewinn liegen, zu langes Bleiben gibt ihn wieder her.
+- Beim Rückblick auf die eigenen Ausstiege ist zu prüfen, worauf man hätte sehen können, um länger zu bleiben oder früher zu gehen.
 
 ## Funktionsweise
 
@@ -151,6 +208,7 @@ aktualisiert: 2026-12-13
 
 ## Voraussetzungen
 
+- Dieses Beispiel setzt voraus, dass die Position verantwortungsvoll bemessen und der Stop-Loss vernünftig gesetzt ist. Fehlt das, können schlechtes Trading und nicht Probleme aus der Vergangenheit die Angst und den Wunsch auszusteigen ganz vernünftig auslösen.
 
 ## Anwendung im Trading
 
@@ -161,6 +219,11 @@ aktualisiert: 2026-12-13
 - Stop-Losses mildern zusammen mit der Erfahrung aus schwarzen Schwänen und mit Constant Proportion Portfolio Insurance die Anwendung der Kelly-Formel im Risikomanagement.
 - Ehlers entwickelt die Strategie ohne Stop-Loss, untersucht danach die Maximum Adverse Excursions und fügt eine Stop-Regel ein, die nur die maximalen Verluste begrenzt, ohne die Gewinntrades stark zu stören.
 - Techniker schätzen Stops, weil sie signalisieren, wann ein- und wann ausgestiegen wird.
+- Im Gewinnverlauf kann der Stop auf Breakeven nachgezogen werden. Die anschließende Unruhe ist darauf zu prüfen, ob der Trade vom Plan abweicht oder ob der Wunsch, einen Gewinn zu schützen, eine normale Konsolidierung zur Bedrohung macht.
+- Ist das Stop-Niveau gesetzt, wird visualisiert, wie man sich im Worst Case fühlen und reagieren würde und was der nächste Schritt einschließlich eines möglichen nächsten Trades wäre.
+- In der Bildarbeit wird ein Trade vorgestellt, der durch das mentale Stop-Niveau läuft, bevor der Ausstieg ausgeführt werden kann. Das ruft eine milde Form der Angst oder Frustration unerwarteten Verlusts hervor, in der die geplanten Reaktionen geprobt werden.
+- Ein Szenario ist die Versuchung, aufzustocken, wenn die Position durch das Stop-Loss-Niveau läuft. Geprobt wird, diese Versuchung zu prüfen und stattdessen den Stop auszuführen.
+- Die Trades, die vor dem Erreichen des Stops verlassen werden, sollen verfolgt werden, um zu sehen, ob dieses ermessensbasierte Management Geld spart oder Geld kostet.
 
 ## Regeln und Kriterien
 
@@ -231,6 +294,25 @@ aktualisiert: 2026-12-13
 - Einen Stop zu setzen ist selbst eine Form von Anchoring Bias. Passende Positionsgröße und historische Volatilität mildern das und machen den Stop quantifizierbar.
 - Als Abstand empfiehlt der Text 2N statt 1N, damit man etwa einmal alle 43,5 Tage statt einmal alle 6,25 Tage ausgestoppt wird.
 - Viele erfolgreiche diskretionäre Macro-Trader nutzen Stop-Orders, weil Menschen, anders als ein systematischer Fonds, die Disziplin brauchen, Verluste zu nehmen.
+- Mit einer Einheit bei einem Maximum von drei hält ein definierter Stop-Loss den Verlust klein, weil die Größe ein Drittel des Maximums ist.
+- Einen Verlusttrade nicht vorzeitig verlassen, ihn aber auch nicht so weit gegen sich laufen lassen, dass ein Trauma entsteht.
+- Neben dem Stop für den einzelnen Trade braucht es einen Plan für eine Serie verlustreicher Tage: die Größe kürzen und sich auf die Trades höchster Wahrscheinlichkeit konzentrieren.
+- Ausstiegsregeln setzen klare Stop-Loss-Niveaus neben klaren Gewinnzielen. Sie gehören mit Einstieg und Positionsgröße zu den ersten Regeln, die zu verinnerlichen sind.
+- Regeln zu Stop-Loss-Niveaus gehören zu den Regeln, die Kontrolle einpflanzen, neben Positionsgröße, Einstieg, Draußenbleiben und Handel mit dem Trend.
+- Bei bescheidener Volatilität über die letzten 20 Tage liegen die Stops näher an den Einstiegspunkten.
+- Bei expandierender Volatilität über die letzten 20 Tage werden die Stops weiter gesetzt, damit die Trades mehr atmen können.
+- Unveränderliche Stop-Regeln, die Volatilitätswechsel nicht berücksichtigen, erzeugen stark unterschiedliche Ergebnisse.
+- Ist die Nervosität Angst vor einem höheren Risiko je Trade und nicht ein Marktproblem, reicht das Erinnern an die Stop-Niveaus und den Gesamtplan, um die Angst auszuhalten, statt den Trade zu verlassen.
+- Für den aktiven Trader ist vorher geplant, wo Verluste begrenzt werden.
+- Simulierte Trades im parallelen Paper Trading werden mit Stop-Losses geführt wie echte, samt Entscheidungen, aufzustocken oder zu reduzieren.
+- Ein separates kleines Konto für neue Ideen arbeitet mit sehr kleinen Beträgen und denselben Stop-Entscheidungen.
+- Trader fürchten oft die Folgen, beim Stop zu bleiben; ein Experiment, die Regel strikt zu befolgen, soll zeigen, dass diese Folgen beherrschbar sind.
+- Im positiven Journal ist das Befolgen von Gewinnzielen und Stops eine eigene Kategorie der Ausstiegsausführung.
+- Der junge Trader hatte gelernt, Verlusttrades zu schneiden, und gab diese Disziplin auf, als die Größe sprang.
+- Ausgestiegen wird an den geplanten Stop-Punkten oder am bezeichneten Gewinnziel, und diese Regel wird in der Konfrontationsübung geprobt.
+- Das Ziel steht zu Beginn, sodass das Gewinnpotenzial den Verlust übersteigt, den man zu nehmen bereit ist.
+- Im Live-Üben wird der Plan einschließlich des Stops bei kleiner Größe durch die störenden Rücksetzer gehalten, und die Größe steigt erst nach Erfolg.
+- Wer sich sorgt, ob ein bestimmter Trade aufgeht, prüft, ob Größe und Stop schon so gelegt sind, dass diese Sorge unnötig ist.
 
 ## Risiken und Grenzen
 
@@ -256,6 +338,12 @@ aktualisiert: 2026-12-13
 - Viele Roulettespieler begrenzen den Verlust einer Sitzung und realisieren manchmal einen erheblichen Gewinn. Am Ende übersteigen die kleinen Verluste die wenigen großen, weil die mathematischen Quoten über die Zeit unerbittlich sind. Beim Aktienhändler beschweren zusätzlich die Handelskosten die Würfel gegen ihn.
 - Mit wachsender Verbreitung der Chartmethoden werden die in unprofitablen Trades hingenommenen Verluste eher größer und die Gewinne eher kleiner.
 - Eine Darstellung aus typischen kleinen Verlusten und gelegentlichem sehr großem Gewinn kann den großen kumulierten Verlust aus den vielen kleinen Verlusten vor dem großen Gewinn auslassen; das Spiel bleibt unsicher.
+- Im wiederkehrenden Skript werden aus Frustration die Stop-Loss-Punkte ignoriert, und es folgen ernste Verluste.
+- Volle Größe machte kurze, scharfe Gegentrendbewegungen unerträglich. Die Risikomanagementregeln sorgten dafür, dass die Idee keine Ausdauer hatte, und der Trader wurde zu den schlechtesten Zeiten ausgestoppt.
+- Wer auf niedrige Volatilität geeicht ist und die Stops relativ nah am Einstieg setzt, wird ausgestoppt, wenn die Märkte volatiler werden, auch wenn der Trade am Ende richtig gewesen wäre. Die wahrscheinliche Folge ist Frustration und ein Bruch der Disziplin.
+- Trifft die Nervosität, kann die richtige Antwort sein, ganz aus dem Markt zu gehen, weil das Risiko zu groß ist, um weiterzumachen. Das entspricht der Warnleuchte, bei der man das Fahren einstellt.
+- Bei Erschöpfung wird nicht mehr kalibriert, wo Verluste zu begrenzen sind. Man fällt auf einfache Heuristiken zurück.
+- Dieselben Trader, die Kontakt aus Verlegenheit über Verluste meiden, vernachlässigen, Verluste zu begrenzen.
 
 ## Beispiele
 
@@ -307,6 +395,11 @@ aktualisiert: 2026-12-13
 - Der ES-Short-Stop lag bei 1294,50; der Ausstiegs-Kaufstop ein Tick über dem Ein-Bar-Hoch bei 1281,75 griff auf der nächsten Bar.
 - Im USD/CAD lag der erste Stop bei 1,0328; an der 100-Prozent-APP wurde eine Einheit mit einem Stop 10 Pips über dem Markt geführt und die zweite auf Break-even gesetzt.
 - Nachdem das Welle-3-Tief vom 24. Januar genommen war, lag der Stop wenige Pips über dem Welle-4-Hoch vom 28. Januar; am möglichen Welle-5-von-5-Tief wenige Pips über 0,9972, Ausstieg bei 0,9980.
+- Ein zuverlässiges Setup sagt eine höhere Aktie. Sie läuft zunächst in die Richtung und dreht dann unter den Einstieg, auf signifikantem Volumen. Der Verlust wird genommen. Danach wird geprüft, ob Sektor oder Gesamtmarkt verkaufen, ob Nachricht kam, ob das Setup in einem verpassten größeren Abwärtstrend lag, oder ob zu spät der Stärke hinterhergekauft wurde.
+- Beharrlichkeit nach Stops: eine starke Idee wurde ausgestoppt, auf einem frischen Signal neu eingegangen, wieder ausgestoppt, ein drittes Mal eingegangen, und dann lief ein Trend zu einem sehr großen Gewinner. Die Resilienz kam aus der Fähigkeit, den Zweck durch Ermüdung und Entmutigung zu halten, nicht daraus, den Stop zu ignorieren.
+- Im Beispiel liegt der Stop bei 48 Dollar, ein Punkt unter dem Kauf bei 49 Dollar, weil frühere Verkäufe das Tief des Vortags von 47,50 Dollar nicht genommen haben; das Ziel liegt bei 51 Dollar.
+- Steenbarger steigt aus einem Long in den ES-Futures vor dem Stop aus, wenn der Russell 2000, ER2, einbricht oder ein paar Schlüsselsektoren neue Tiefs machen, weil die Chancen gering sind, dass höher getrendet wird.
+- Der vorzeitige Ausstieg spart in diesem Fall Geld und öffnet den nächsten Trade.
 
 ## Unterschiedliche Quellenpositionen
 

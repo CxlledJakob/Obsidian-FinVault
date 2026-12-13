@@ -142,6 +142,127 @@ aktualisiert: 2026-12-13
 - Graham und Dodd wollten Grundsätze, die die Probe der stets rätselhaften Zukunft bestehen.
 - Weil sich nicht sicher sagen lässt, was der Markt tut, ist einer Value-Philosophie jederzeit zu folgen, auch wenn sie in einem steigenden Markt unnötig scheint.
 - Neue Unsicherheiten können den Gegenstand der Analyse verkomplizieren, sollen aber nach Graham und Dodd ihre Grundlagen und Methoden nicht ändern.
+- Der leichte Teil ist, einen Veränderungsprozess anzustoßen. Die eigentliche Herausforderung ist, die Veränderung aufrechtzuerhalten.
+- Der Fehler der meisten populären Schriften und Praktiken in Psychologie und Coaching ist, dass sie auf den Start der Veränderung angelegt sind und andere Anstrengungen für das Durchhalten nicht vorbereiten.
+- Der Schlüssel erfolgreichen Coachings ist, Veränderung zur Routine zu machen, sodass neue Verhaltensweisen zur zweiten Natur werden.
+- Ist das Ziel nur ein Wunsch, verfolgt man es, bis das Begehren nachlässt. Ist es ein brennendes Muss, wird es zum organisierenden Prinzip und zum Lebensfokus.
+- Es genügt nicht, Ziele zu setzen. Man muss sie fühlen, um sie zu leben.
+- Ohne einen klaren Weg von der Person, die man ist, zu der, die man werden will, kann man als Agent der eigenen Veränderung nicht erfolgreich sein.
+- Trading verlangt einen Geist, der frei ist, Daten zu verarbeiten und die passende Handlung zu wählen. Mechanisch alte Skripte wiederzuerleben heißt, keinen freien Willen mehr zu haben.
+- Menschen ändern sich am ehesten, wenn sie bereit sind, und sie sind bereit, wenn sie erkennen, dass sie sich ändern müssen. Prochaska und DiClemente zeigen, dass die Wahrscheinlichkeit der Änderung an dieser Bereitschaft hängt.
+- Emotionale Verbindung zu den Folgen des eigenen Verhaltens kultiviert das Bedürfnis, sich zu ändern.
+- Veränderung tritt nach der psychologischen Forschung am ehesten ein, wenn man sie aktiv verfolgt, also neue Muster tut, nicht nur über Veränderung redet oder nachdenkt.
+- Man ändert das Verhalten nicht, indem man den Geist ändert. Man beginnt anders zu denken, sobald man neue Verhaltensmuster ausführt.
+- Veränderung beginnt mit neuer Erfahrung und wird durch Wiederholung gehalten.
+- Erfolgreiches Coaching heißt, am Halten der Veränderung so hart zu arbeiten wie am Anstoßen. Der Feind der Veränderung ist der Rückfall.
+- Die richtigen Handelsverhalten beginnen als Regeln und werden zu Gewohnheiten.
+- Automatische Verhalten brauchen keine Anstrengung und keine Bindung mentaler Mittel. Muss man sich die Regel bei jeder Lage erst abringen, ist man belastet, und die volle Aufmerksamkeit liegt nicht auf der Lage.
+- Eine große Stärke des Geistes ist, Regeln zu automatisieren, damit mentale und körperliche Mittel ganz der Herausforderung gelten und man ihr unter Selbstkontrolle, also unter Regelsteuerung, begegnet.
+- Regeln werden durch Wiederholung zur Gewohnheit, wie das Zähneputzen, das keine Erinnerung und keine besondere Motivation mehr braucht. Dieselbe Automatik wird im Handel angestrebt: die Regeln brauchen keine besondere Aufmerksamkeit und keine besondere Mühe.
+- Einmal überlernte Verhaltensmuster bleiben unabhängig vom emotionalen Zustand. Das ist echte Selbstkontrolle.
+- Gutes Selbstcoaching korrigiert Handelsprobleme. Großes Selbstcoaching entwickelt Routinen, die Probleme gar nicht erst entstehen lassen. Das zeigt sich in der Stimmung und im starken Rückgang großer Verlusttrades, -tage und -wochen.
+- Schlechte Ausführung, schlechtes Risikomanagement und schlechtes Trade-Management sind für einen großen Teil emotionaler Belastung verantwortlich. Der Handel wirkt auf die Psychologie so sehr wie die Psychologie auf den Handel.
+- Jede unveränderliche Regelmenge für Stops, Ziele und Positionsgröße ohne Anpassung an die Volatilität erzeugt bei Volatilitätswechseln stark unterschiedliche Ergebnisse und damit emotionale Volatilität.
+- Positiv oder negativ über das Ergebnis einer laufenden Leistung zu denken stört den Vollzug. Der Experte ist ganz in der Ausführung absorbiert. Die Ergebnisse kümmern sich um sich selbst, wenn der Fokus auf dem Tun liegt.
+- Affirmationen, man werde Geld verdienen, und das Hineinreden in positive Erwartungen lassen den Fokus auf dem Ergebnis und stören die Ausführung weiter.
+- Was die Absorption trägt, ist das Wissen, Rückschläge handhaben zu können, nicht positives Denken.
+- Guter Handel ist reine Intentionalität, ein gerichteter Willensakt. Für den aktiven Trader ist vorher geplant, wo Gelegenheit gesucht, wo zurückgelehnt, wo Gewinn genommen und wo Verlust begrenzt wird.
+- Intentionalität ist die Fähigkeit, zweckhafte Tätigkeit über die Zeit aufrechtzuerhalten: Aufmerksamkeit und Konzentration zu halten, eine Folge von Tätigkeiten auf ein gewähltes Ende zu koordinieren und beharrlich verschiedene Ansätze zu versuchen, bis eine Lösung da ist.
+- Fehlt Energie, fehlt Fokus. Fehlt Fokus, fehlt Intentionalität. Fehlt Intentionalität, fehlt die Fähigkeit, Handelsplänen zu folgen.
+- Bei Erschöpfung wird man passiv, antwortet auf Ereignisse statt sie zu machen, vernachlässigt die Recherche, kalibriert Risiko und Belohnung nicht und fällt auf einfache Heuristiken zurück.
+- Passives Handeln ist der Mausklick ohne anstrengendes, gerichtetes Denken. Dabei werden die mentalen Muskeln nicht benutzt. Wer auf Autopilot lebt, lässt sie verkümmern.
+- Nach Elkonon Goldberg in The Executive Brain sind Aufmerksamkeit, Planung und Schlussfolgern Funktionen des frontalen Kortex. Das Gehirn ist plastisch: Nutzung übt diese Regionen und stärkt sie, wie das Gym Muskel und Ausdauer baut. Zu einem Zeitpunkt ist die Menge an Intentionalität relativ fest, man ermüdet und muss ruhen. Über die Zeit baut anstrengende, gerichtete Mühe die Kapazität für Absicht.
+- Eine Form von Intentionalität zu kultivieren hebt die Selbststeuerung in anderen nicht notwendig. Hochfrequente Daytrader halten erstaunliche Aufmerksamkeit für Bids, Offers, Upticks und Downticks und sind oft unfähig, die Mühe aufzubringen, sich über die Zeit zu beobachten oder Märkte systematisch auf Trends und Themen zu prüfen.
+- Talente führen zu Interessen, zu Vertiefung im Fertigkeitsaufbau, zu Kompetenz, zu weiterem Flow und schließlich zu Elite-Leistung. Ohne Flow haben Talente keinen Ort. Außerhalb der Nische aus Talent, Interesse und Fertigkeit gibt es selten Flow, wenig Wohlbefinden und keinen Antrieb, die Mühe durchzuhalten. Dann fehlt die Intentionalität, und man fragt sich, warum Pläne nicht gehalten werden oder impulsive Trades einen sabotieren.
+- Die Lernkurven der Elite kultivieren Intentionalität, während sie Fertigkeiten bauen. Über die Zeit können Elite-Performer mit ihren Fertigkeiten mehr tun als andere.
+- Csikszentmihalyi fand, dass Flow aus völliger Absorption kommt und bei kreativen Menschen selbst zur psychologischen Belohnung wird. Dean Keith Simonton fand, dass große Personen über Disziplinen hinweg ungewöhnlich produktiv sind, weil sie das Arbeiten in der Zone so beherrschen, dass anhaltende Mühe selbst zum gewünschten Ende wird. Die Produktivität ist das Nebenprodukt einer positiven Sucht nach dem Hoch der Zone.
+- Echte Resilienz ist das Befolgen grundlegender, erprobter Pläne und Strategien, nicht das impulsive Hin- oder Weglaufen vom Risiko.
+- Den eigenen Tradingplänen zu folgen bleibt nötig, auch wenn sie nicht perfekt sind und zeitweise schlecht funktionieren. Vertrauen in das eigene Urteil entsteht nicht, indem Überzeugungen aufgegeben und die eigenen Wahrnehmungen widersprochen werden.
+- Je klarer die Marktsicht ist und je genauer die Handlungen unter verschiedenen Szenarien samt den Begründungen der Trades kartiert sind, desto leichter wird nach dem eigenen Urteil gehandelt und der eigene Fortschritt in der Erfahrung sichtbar.
+- Wer nach Heiligen Gralen greift, statt sich auf eigene Planung und eigenes Urteil zu stützen, tauscht den Wunsch nach einem schnellen, leichten Treffer gegen den schwierigeren Aufbau von Können im Lesen und Umsetzen von Marktmustern.
+- Jeder große Trader, den der Autor kannte, hat eine Sicht und ein Bündel von Methoden, die unverwechselbar seine eigenen sind. Die Strategie wird der jeweiligen Lage angepasst, nicht ein einziges Verfahren in allen Märkten wiederholt.
+- Wirtschaftlicher Erfolg ist Wirkung, nicht Ursache. Erfahrene Trader bauen die Laufbahn darauf, die Märkte selbst zu durchdringen und ihren Ideen und der Evidenz ihrer Sinne treu zu bleiben. Mit nur geliehenen Ideen fehlt die Zuversicht, Widrigkeiten durchzustehen.
+- Wer eine Trade-Idee nicht bis zum geplanten Schluss umsetzt, untergräbt das Vertrauen, weil das Vertrauen in diese Idee nie entstehen kann.
+- Den Profi erkennt man am Schließen eines Verlusttrades: der Ausstieg ist automatisch und kein Anlass zur Bestürzung. Verlust ist akzeptierter Teil des Spiels. Gute Trader lernen daraus, revidieren die Marktsicht, und ein Verlusttrade kann den nächsten Gewinner vorbereiten.
+- Positionen sollen die Überzeugungen ausdrücken. Eine starke Idee wird wenigstens mit einem kleinen Stück der maximalen Größe genommen, statt auf den perfekten Einstieg zu warten.
+- Im schlechten Coping wird der erste Verlust nicht analysiert, sondern durch einen zweiten schlechten Trade ausgeglichen.
+- Selbstbeobachtung ist die Grundlage der anderen Selbstcoaching-Techniken, weil sie zeigt, was zu ändern ist. Ein Muster, das nicht bewusst ist, lässt sich nicht ändern. Ziele ohne Selbstbeobachtung bleiben gute Vorsätze.
+- Der beste Vorhersagewert für das Scheitern im Handelsberuf ist die Unfähigkeit, die Selbstbeobachtung durchzuhalten.
+- Keine Form von Coaching baut die Persönlichkeit um. Änderbar ist, wie sie ausgedrückt wird: Schwächen umgehen und Stärken ausbauen, sodass die Grundpersönlichkeit und die Fertigkeiten so konstruktiv wie möglich zum Zug kommen.
+- Alle großen Beratungsansätze scheinen wirksamer als gar keine Beratung, aber keiner ist über Personen und Probleme hinweg durchgehend besser. Sie scheinen aus vielen derselben Gründe zu wirken.
+- Gesucht werden Muster, nicht Einzelfälle. Je gutem Tag werden ein paar richtige Dinge notiert und geprüft, was sich wiederholt; bei schlechten Tagen die Fehler, die über die Zeit wiederkehren. Bearbeitet wird, was ins Auge springt, nicht die Spitzfindigkeit.
+- Vage Vorsätze wie disziplinierter werden scheitern. Gebraucht werden konkrete Verhaltensweisen.
+- Im eigenen Vergleich liefen Anfangspositionen am besten, die weder zu groß noch zu klein waren. Zu frühe Morgen- und spätere Nachmittagstrades liefen schlechter als solche nach den ersten Minuten, in denen der Markt sich sortiert. Besser waren kürzere Halte mit klaren Zielen und Stops, und ein klares längerfristiges Bild für die kurzfristigen Einstiege.
+- Der absolut schlechteste eigene Handel war, zu Tagesbeginn eine starke Sicht zu haben, sie im Verlauf nicht anzupassen und weiter gegen den Trend zu handeln.
+- Wirksame Ziele sind Prozessziele, nicht absolute Ergebnisse wie eine Million Dollar oder vom Handel leben zu können. Diese können motivieren, sagen aber nicht, was heute und morgen zu tun ist. Kontrollierbar ist der Prozess, nicht das Ergebnis, wenn der Markt anomal läuft.
+- Die besten Tagesziele betonen, gut zu handeln. Ziele dürfen nicht so eng sein, dass sie nur eine seltene Lage treffen, etwa Käufer zu sein, wenn Put/Call-Ratios 100-Tage-Hochs erreichen, und nicht so vage, dass sie keine Handlung leiten, etwa seltener zu handeln.
+- Ein Ziel, das nicht Tag für Tag über mindestens mehrere Wochen bearbeitet wird, wird kaum zur Gewohnheit. Höchstens etwa drei Ziele auf einmal mit gleichbleibender Intensität, oft weniger. Priorität haben die ein oder zwei Unterschiede, die den größten Unterschied machen.
+- Der Lösungsfokus fragt, was heute richtig gelaufen ist und was diese Woche besser war als die letzte, und tut mehr von dem, was wirkt. Fehler, die man nicht macht, sind die Ausnahmen, die zeigen, wie das Problemmuster konsistenter vermieden wird.
+- Nur Schwächen zu verbessern bringt sie höchstens auf Durchschnitt. Stärken auszureizen und Schwächen zu umgehen erzeugt die beste Performance. Paper- oder Simulationshandel und das Ausprobieren verschiedener Stile und Märkte machen die eigenen Stärken sichtbar.
+- Gut und schlecht werden am Prozess gemessen: Setups mit nachgewiesenem Edge, passende Größe, geführtes Risiko, auch wenn der Trade dagegenläuft. Ein Edge von 60 zu 40 lässt trotzdem Serien von Verlusttrades oder Verlusttagen zu.
+- Änderung beginnt, wenn man aufhört, das zu tun, was nicht wirkt. Fehlt die richtige Handlung, sind zwei Schritte nötig: das Problemmuster unterbrechen und Regeln für ein Lösungsmuster bauen. Vor allem keinen Schaden anzurichten hält zahlungsfähig, bis die Lösung da ist.
+- Die Frage nach dem gemeinsamen Nenner hinter den verschiedenen Fehlern sucht das Muster der Muster. Oft ist es ein Gefühlszustand. Sind die Auslöser bekannt, lassen sich Interventionen dafür bauen.
+- Das Maß des Selbstcoachings ist, wie hart am Handel gearbeitet wird, während Geld verdient wird. Die Haltung, nicht zu reparieren, was nicht kaputt ist, sorgt dafür, dass die Reparatur fehlt, wenn es bricht.
+- Motivation hält, wenn die Kosten der negativsten Muster und der Nutzen der besten aufgeschrieben und visualisiert werden, bis eine emotionale Verbindung da ist. Abstrakte Affirmationen wirken nicht. Ausnahmen, die alte Muster akzeptabel lassen, brechen die Änderung ab.
+- Lernen braucht viele Versuche und unmittelbares Feedback über eine konzentrierte Zeit. Wer jeden Tag das Ziel wechselt, betritt keine Lernkurve, weil sich nichts anhäuft.
+- Lösungsmärkte und die Bedingungen, die den besten Handel erleichtern, helfen, Risiko den Ideen zuzuordnen, bestimmte Trades zu meiden und andere zu betonen.
+- Eine Disziplin, die nie formuliert wurde, lässt sich nicht befolgen. Die meisten Trader haben viele lockere Leitlinien und wenige feste Regeln, weil die Muster hinter bestem und schlechtestem Handel nicht bis zum Rückgrat der Regeln heruntergebrochen sind.
+- Gute Regeln tragen die Folgen des Bruchs und den Nutzen des Einhaltens. Wer denkt, damit durchzukommen, entleert sie. Die besten fühlen sich an wie ein Muss. Beim Formulieren wird der eigene Bruch wiedererlebt und die Episoden, in denen die Regel galt.
+- Regeln sind die Brücke zu Gewohnheiten. Positive Verhaltensweisen sollen automatisch werden, damit die Konzentration auf feine Verschiebungen von Angebot und Nachfrage gehen kann, statt auf das Erzwingen des richtigen Tuns.
+- Der Änderungsprozess hat fünf Phasen: alte Muster laufen automatisch, und die Folgen werden möglichst vermieden; die Folgen häufen sich, das Änderungsbedürfnis wird bewusst, das Wie kann fehlen, die Gefühle sind ambivalent; die negativen Folgen sind nicht mehr akzeptabel, und es wird anders gedacht und gehandelt; bei nachlassendem Schwung wird periodisch zurückgeglitten; die neuen Muster werden oft genug automatisch, und der Rückfall geht stark zurück.
+- Rückfall in der Zwischenphase ist die Norm, weil das Neue noch bewusste Anstrengung braucht. Überwunden wird er durch Wiederholung in vielen Kontexten. Ein oder zwei Änderungen über Wochen und Monate schlagen viele Änderungen in kurzer Zeit.
+- Ziele werden so gefasst, dass an ihnen an jedem Handelstag gearbeitet werden muss. Viele Journale stoßen Änderung nur an und zementieren sie nicht durch wiederholte Erfahrung.
+- Übung verdichtet die Erfahrung, besonders wenn auf längerer Zeitebene Wochen oder Monate vergehen, bevor genug neue Erfahrung da ist. Die Probe schafft eine sichere Umgebung, in der ein Fehler das Spiel nicht ruiniert.
+- Lernen startet in sehr sicheren Umgebungen und erst später in riskanteren. Bei bedeutsamen Änderungen werden die Ergebnisse oft erst schlechter, bevor sie besser werden. Nicht nach ein oder zwei Versuchen in volles Risiko springen.
+- Der schlimmste psychologische Fehler ist, sich selbst zu traumatisieren, indem unvorbereitete Änderungen große Drawdowns erzeugen. Der Prozess soll häufige Erfolge und keine emotional schädigenden Verluste liefern.
+- Das Ziel ist, die richtigen Verhaltensweisen einzuprägen, nicht verlorenes Kapital auf einmal zurückzuholen. Nach Verlusten zurück in den Markt zu springen ist menschliche Natur und kappt die Wiederholungen.
+- In den schlimmsten Drawdowns wird der Handel minimiert und die Marktarbeit maximiert. Elite-Leister sind keine Stempeluhr-Arbeiter. Sie vervielfachen Erfahrung, weil sie in der Sache versunken sind.
+- Bildarbeit ruft konkrete stressende Szenarien hervor und probt die gewünschte Reaktion. Wirksam wird sie durch Spezifität, filmische Dynamik, Ausarbeitung von Anfang bis Ende bis keine Emotion mehr kommt, Varianten des gemeisterten Szenarios und tägliche Wiederholung. Zu kurze Bilder können das Fliehen vor Stress verstärken.
+- Die häufigsten und teuersten Abweichungen vom Tradingplan, samt den Gefühlen und Situationen dabei, zeigen die Muster, die künftiges Trading am ehesten stören. Dieselben Gefühle in anderen Lebensbereichen kristallisieren das Muster.
+- Bevor man das Richtige tut, hört man auf, das Falsche zu tun, etwa den Rachetrade oder den überaggressiven Trade. Das baut Meisterschaft und Selbstkontrolle auf.
+- Lautes Benennen und das Journal beseitigen überlernte Muster allein nicht, geben aber Optionen. Schon ein anderes Verhalten in kleinem Maß, etwa deutlich kleinere Rachetrades, schafft ein Stück Kontrolle.
+- Die Leitfrage lautet, ob man gerade so denkt und handelt, wie man es tut, wenn man Geld verdient, oder so, wie man es tut, wenn man Geld verliert.
+- Geplantes und regelgeleitetes Trading erzeugt Erfahrungen von Kontrolle. Gesenktes Risiko erzeugt Erfahrungen von Sicherheit.
+- Ist das Muster Flucht, besteht die Aufgabe darin, sichere Wege zu finden, gemäß den Plänen im Trade zu bleiben.
+- Die neue Endung ist, die Abwehr zu verweigern und absichtlich im Trade sitzen zu bleiben, während die Angst bleiben darf. Die Angst wird so gelenkt, dass sie den Tradingplan nicht entgleist.
+- Wer die alte Abwehr nicht ausführt, sichert sich ein psychologisch hilfreiches Ergebnis, sofern Größe und Chance-Risiko von Stops und Zielen stimmen.
+- Liegt der Fokus stärker auf den inneren Forderungen, man müsse, solle und habe teilzunehmen oder Geld zu machen, als auf den Trading-Regeln, ist der Verlust am wahrscheinlichsten.
+- Werden diese Forderungen zu starren Absoluten, läuft man Bewegungen hinterher, verweigert kleine Verluste und verletzt sonst Grundsätze guten Tradings. Den Unterschied zeigt das innere Gefühl von Druck gegenüber dem Handeln aus Gelegenheit.
+- Eine Kardinalregel lautet, Trades, die sich um einen Schwellenbetrag zugunsten bewegt haben, nicht zu Verlusttrades werden zu lassen.
+- Das Auftreten von Hoffnung bei einem Verlusttrade ist der Punkt, die automatischen Gedanken zu stoppen, statt die Position über den Stop hinaus zu halten oder nachzulegen.
+- Wer sich davon abhält, das Falsche zu tun, räumt das Feld für solide Handelspraktiken.
+- Trader fürchten oft negative Folgen des Regelgehorsams; das Experiment zeigt aus erster Hand, dass diese Folgen beherrschbar sind.
+- Als das negative Muster aufgegeben wurde, verbesserten sich Konzentration und Handelsprozess.
+- Deutlicher Fortschritt tritt erst ein, wenn die Zeit im Selbstcoaching die Zeit im negativen automatischen Denken übersteigt.
+- Negative Denkmuster sind gelernt, und neue Sichtweisen auf den Handel und auf sich selbst lassen sich erwerben.
+- Der junge Trader hatte gelernt, klein zu starten, auf gute Einstiege zu warten, Verlierer zu schneiden und Gewinner bis zum Ziel laufen zu lassen; mit der neuen vollen Größe gab er an einem Tag jede Disziplin auf.
+- Negative Verstärkung erzeugt hastiges, ungeplantes Verhalten, das im Rückblick sinnlos wirkt.
+- Bestrafung scheitert, weil sie das richtige Verhalten nicht vormacht und nicht verstärkt.
+- Shaping belohnt aufeinanderfolgende Annäherungen an das Zielverhalten, statt den Endpunkt sofort zu verlangen.
+- Das eigene Coaching bleibt beharrlich positiv und baut die erwünschten Handelsverhalten auf.
+- Viele halten die Arbeit am Handel nicht durch, weil sie wenig positive Verstärkung darin finden.
+- Häufiges Üben und Anwenden auf neue Situationen ist entscheidend, damit behaviorale Arbeit haften bleibt.
+- Behaviorales Coaching verstärkt die richtigen Verhaltensweisen und entzieht den falschen die Verstärkung.
+- Die Regeln unterscheiden sich nach Markt und Stil; entscheidend ist zu wissen, was man tut, wenn man am erfolgreichsten ist.
+- Das Richtige muss in dem Zustand geprobt werden, der sonst das Falsche auslöst; Üben außerhalb realistischer Situationen ist schwächer.
+- Stolz auf das Durchhalten der Idee verstärkte bei einem Trader die Disziplin und war das Gegenteil der Schuld.
+- Ein Szenario wird wiederholt, bis es keine Angst mehr auslöst, bevor das nächste drankommt.
+- Regeln fördern Disziplin. Disziplin ist flüchtig und schwer zu halten, und ohne sie gelingt der Handel nicht.
+- Disziplin heißt nicht, keine Fehler zu machen, sondern Fehler auf die richtige Art zu machen.
+- Sich aus einem Trade herauszuarbeiten und es erneut zu versuchen gehört dazu, besonders solange Kompetenz und Zuversicht aufgebaut werden.
+- Trevor Harnett: Disziplin macht Trader oder bricht sie. Ohne einen Risikomanager, der auf das eigene Geld schaut, ist es ohne Disziplin eine Frage der Zeit bis zum Blow-up, von dem keine Erholung möglich ist.
+- Diese Disziplin macht die Lernkurve erst möglich.
+- Das beste Handelssystem erzeugt Verluste in den Händen eines Traders, der nicht glaubt, dass es funktioniert.
+- Michael Seneadza: solange er am Geschäfts- und Tradingplan blieb und weiter gute Setups nahm, sollte über die Zeit Geld entstehen. Die Lücke lag zwischen dem, was er wusste, und dem, was er im Trade tat.
+- Henry Carstens: es geht nicht darum, ein perfektes System zu finden und es wie einen Geldautomaten zu leeren. Die Kante kam aus der Bereitschaft, alte Maschinen beiseitezulegen und neue zu bauen, und aus der Integrität anzuerkennen, wenn Ideen nicht mehr arbeiten.
+- Ray Barros: Disziplin heißt, die Handelsregeln aufzuschreiben und konsistent auszuführen, psychologische und Equity-Journals zu führen und Erfolge zu feiern sowie Zeit vom Markt zu nehmen, um aufzuladen.
+- Nach Linda Bradford Raschke ist Coaching nur wertvoll, wenn die Erkenntnisse in den drei R umgesetzt werden: Routinen, Research und Reviews.
+- Jeff Miller: Schlechte Disziplin kommt oft aus flacher Überzeugung; wer die eigene Edge nicht wirklich kennt, glaubt den Regeln nicht tief genug, um sie zu befolgen.
+- Dave Mabe hat seine Karriere darauf verwendet, so viel Diskretion wie möglich zu entfernen; viele Teile manueller Systeme lassen sich automatisieren, bis hin zu Systemen, die zu 100 Prozent automatisiert laufen.
+- Je mehr Automatisierung er in den Systemen hatte, desto besser waren die Ergebnisse: mehr Konsistenz, weniger Fleißarbeit, weniger Fehler.
+- Auch im diskretionären Handel kann die Ausführung automatisiert werden, damit die Entscheidungen strikt regelgebunden bleiben.
+- Jason Goepfert: Die Risikokontroll-Disziplin der erfolgreichen Trader weicht nicht ab; kein einzelner Trade darf sie oder ihre Karriere versenken.
+- Chris Perruna: Man kann nicht auf eine Weise leben und auf eine andere handeln; Verluste zu begrenzen gilt bei ihm auch außerhalb des Handels.
 
 ## Funktionsweise
 
@@ -151,6 +272,9 @@ aktualisiert: 2026-12-13
 - Ein System wichtiger Indikatoren kann die Disziplin geben, beim Prozess zu bleiben. Hundert Trader würden auf die Frage, wie sie Indikatoren bauen, vielleicht hundert Antworten geben. Das Bauen ist kein wissenschaftlicher Prozess.
 - Notleidende und insolvente Papiere, Rekapitalisierungen und Umtauschangebote gehören zu den Asset Conversions, bei denen bestehende Bestände in ein oder mehrere neue Papiere getauscht werden. Information kommt aus der Finanzpresse, Spezialdiensten, Abschlüssen und bei Insolvenzen aus Gerichtsakten. Kurse oft nur vom Händler. SEC-Filings geben zu Rekapitalisierungen und Umtauschen umfangreiches Detail.
 - Unterbewertete Papiere außerhalb dieser Nischen findet man durch alte Arbeit. Die Listen der größten prozentualen Verlierer und der neuen Tiefs im Wall Street Journal bringen gelegentlich eine ungeliebte Idee. Die Streichung einer Dividende drückt die Aktie oft übermäßig. 10-K und 10-Q gibt es bei der SEC und oft bei der Firma.
+- Regeln zu Gewohnheit zu machen läuft in vier Schritten: die wichtigsten Regeln ausdrücklich listen, sie vor dem Handel mental proben, in der Mittagspause als Checkliste prüfen und am Tagesende als Zeugnis von A bis F benoten.
+- Wer sich beim Abweichen von den Regeln ertappt, unterbindet, dass Frustration in immer größere Verstöße eskaliert. Durch Wiederholung zementierte Regeln verhindern, dass Frustration den Handel überhaupt trifft.
+- Das Journal beginnt bei den einzelnen Trades, in denen die Haltung aus der richtigen Ausführung oder dem Management führte, also die Regeln nicht befolgt wurden, und nicht bei Ideen, die trotz befolgter Regeln falsch waren.
 
 ## Voraussetzungen
 
@@ -159,6 +283,10 @@ aktualisiert: 2026-12-13
 
 - In einer Workshop-Übung wendet der Autor alles Gelehrte auf ein beliebiges Symbol an, Aktien, ETFs, Futures oder Forex, und kommt in weniger als drei Minuten zu der wahrscheinlichen Marktposition und den konkreten Handelsstrategien.
 - Die CD darf nicht angesehen werden, bevor das Buch von vorne bis hinten gelesen ist; ohne die Terminologie, Strategien und Beispiele des Buches geht man bei den Aufzeichnungen verloren, und die CD wiederholt den Buchstoff nicht.
+- Die Chartprüfung geht Balken für Balken und spricht Entscheidungen laut. Die Simulation handelt echte Daten in Echtzeit ohne Kapitaleinsatz und kann viele Tage in einem üben, konzentriert auf die schwierigsten Lagen. Die reduzierte Größe, im Beispiel die Hälfte bei längeren Halten durch neue Gewinnzielkriterien, fängt die Anpassung ab, bis der Komfort da ist und das vorherige Risiko schrittweise zurückkehrt.
+- Ein gutes Ziel ist, jeden Tag zwei Tageswerte Lernerfahrung zu erzeugen, indem neue Muster auch außerhalb der Handelszeit geprobt werden, per Video-Replay oder Simulations-Replay. Nach dem Close, an Wochenenden und Feiertagen wird sonst weniger Marktinformation gesammelt.
+- Ein tägliches Zeugnis benotet die Umsetzung. Die erste Tätigkeit des Tages ist ein zielorientiertes Muster. Körperliches Training hat Tradern geholfen, Handelsziele zu halten, weil der Tag zielorientiert begann.
+- Eine Bestandsaufnahme fragt, wie viele Regeln wirklich existieren, wie explizit sie sind, und ob sie passiv erinnert oder mit Überzeugung geprobt werden. Checklisten tracken Positionsgröße, Verlustgrenzen je Trade, Tag und Woche, Aufstocken, Begrenzen und Erhöhen von Größe und Risiko, Ein- und Ausstieg, Vorbereitung und Diversifikation.
 
 ## Regeln und Kriterien
 
@@ -293,6 +421,61 @@ aktualisiert: 2026-12-13
 - Befolgten Anleger den empfohlenen Weg allgemein, käme die Wandlung nur dadurch zustande, dass jemand die Anleihe eigens kauft, weil er sich unabhängig entschieden hat, die Aktien zur Spekulation oder zur vermeintlichen Anlage zu erwerben.
 - In der Praxis entstehen Wandlungen oft auch aus Arbitrage: Kauf der Anleihe und gleichzeitiger Verkauf der Aktie leicht über der Wandlungsparität.
 - Der Käufer braucht eine klare Vorstellung vom Zweck des Engagements und vom Risiko. Genau der Kompromiss aus vermeintlich sicherer Anleihe und attraktiven Wandlungsbedingungen ist abzulehnen.
+- Ein zweiter Schritt ist, das Ziel aufzuschreiben oder laut in ein Aufnahmegerät zu sprechen. Das zementiert die gewünschte Veränderung.
+- Vor dem Handel ein Ziel als lebhaften Film sehen, in dem man die konkreten Handlungen ausführt, und den Stolz spüren, einem Ideal zu entsprechen. Sich Unmengen Geld vorzustellen, ist als Tagesziel nicht realistisch.
+- Zu jedem Ziel ein Andernfalls-Szenario setzen: die Folgen des Nicht-Durchhaltens lebhaft vorstellen und konkrete Fehlschläge aus dem zu ändernden Verhalten im Detail wiedererleben.
+- Tradingziele sollen Tradingstärken spiegeln. Das Ziel des kommenden Tages positiv aus dem setzen, was man gestern am besten tat und heute fortsetzen will. Nur durch Wiederholung werden positive Verhaltensweisen zur Gewohnheit.
+- Zu viele Ziele sind negativ, man werde etwas nicht tun oder weniger davon tun.
+- Nie handeln, ohne bewusst an irgendeinem Aspekt des Tradings zu arbeiten. Jeden Tag ein Prozessziel, die konkreten Handlungen dazu und am Ende eine Selbsteinschätzung.
+- Es genügt nicht, Ziele zu setzen. Man braucht Wege, den Fortschritt zu diesen Zielen zu verfolgen und diese Information in die nächsten Ziele einzuspeisen.
+- Viele Trader setzen solche Ziele nur, wenn sie schlecht handeln oder Geld verlieren. Selbstcoaching und Selbstverbesserung sollen ein fortlaufender Teil der Handelskarriere sein.
+- Von einer Liste von fünf Änderungen die eine wählen, zu der man am meisten bereit und zur Handlung verpflichtet ist. Diese eine täglich und intensiv bearbeiten, bis erheblicher Fortschritt hält, dann die nächste. Der Schwung des ersten Erfolgs trägt die weiteren.
+- Ein Ziel, an dem man arbeiten sollte, dem man aber nicht voll verpflichtet ist, lässt die ganze Coaching-Anstrengung stocken. Die Arbeit machbar halten und stetig halten.
+- Wenn die gewünschte Änderung zuerst eintritt, nicht nachlassen, sondern verdoppeln und das Ziel auf das Durchhalten legen.
+- Jede verfolgenswerte Veränderung ist wert, 30-mal in 30 Tagen wiederholt zu werden. In den Anonymen Alkoholikern sind es 90 Meetings in 90 Tagen.
+- Jedes Ziel bekommt konkrete tägliche Tätigkeiten. Besseres Risikomanagement heißt, das Risiko jedes einzelnen Trades zu führen. Ein besseres Mindset heißt tägliche Übungen für Ruhe und Fokus.
+- Vorbereitung der Ideen für den Tag oder die Woche, einschließlich Was-wäre-wenn-Szenarien für verschiedene Marktmöglichkeiten, erzeugt ein Gefühl mentaler Meisterschaft. Die mentale Probe der Pläne unter diesen Eventualitäten ist eine Form von Erfahrung.
+- Der Auftrag ist, Pläne fürs Verlieren zu entwickeln und immer zu wissen und mental zu proben, was einen aus Trades und aus Märkten holt.
+- Die eine Veränderung, die man außerhalb des Tradings am meisten will, bekommt einen täglichen Handlungsplan, der die Trading-Anstrengung stärkt. An Finanzen, Beziehungen, körperlicher Kondition oder dem Schachspiel zu arbeiten, baut den Coach in einem auf.
+- Nicht zu viele Regeln auf einmal verinnerlichen. Zuerst die Regeln, die im Spiel halten: Einstieg zu guten Preisen, Positionsgröße als Risiko je Position, Ausstieg mit klarem Gewinnziel und Stop-Loss, plus die Grundlogik des Trades, aufgeschrieben oder laut als Trade-Plan.
+- Ein Verlust wird zum Auslöser einer Marktprüfung, nicht zum Anlass, das Pech zu beklagen, den Markt zu verfluchen und sich zu drängen, den Verlust im nächsten Trade auszugleichen. Diese Handlungen erzeugen Leistungsdruck und helfen dem Handel nicht.
+- Die Prüfung klärt, ob andere Aktien des Sektors verkaufen, ob der breite Markt fällt, ob Nachricht zu Aktie, Sektor oder Markt kam, ob das Setup in einem größeren Abwärtstrend lag, den man verpasst hat, und ob es zu spät ausgeführt und der Stärke hinterhergejagt wurde.
+- Während des Tages oder der Woche mindestens eine sehr solide Idee benennen, die kein Geld brachte, kurz pausieren, die Botschaft klären und den folgenden Handel anpassen.
+- Regeln aufstellen, die verschiedene Volatilitätsumgebungen ausdrücklich anpassen. Das ist eine Praxis, die Handel und Stimmung zugleich stützt.
+- Das größte Problem des Überhandelns ist, dass es aus der Nische und damit aus der Leistungszone führt.
+- Wird die Vorbereitung wie ein körperliches Trainingsprogramm strukturiert, wächst jeden Tag ein wenig die Kapazität, Absicht zu halten. Tägliche Vorbereitung konditioniert Extra-Mühe in Ermüdung und Entmutigung, zu einem Zeitpunkt, an dem die meisten eine Idee aufgeben würden.
+- Disziplinierte Handelsentscheidungen setzen persönliche Disziplin voraus. Schlaf, Essen, Geist, Körper und Pausen als tägliche Checkliste zeigen, wie schlecht viele abschneiden, die ihre Trades vorbereiten und sich selbst nicht.
+- Aufschieben tritt auf, wenn Veränderung nötig ist, aber kein anhaltendes Dringlichkeitsgefühl aufkommt. Das Aufschieben selbst wird dann zum Muster und raubt die Kraft zur Veränderung. Oft ist es eine Abwehr gegen die Ängste der erwarteten Veränderung.
+- Große Ziele und radikale Änderungen treffen oft auf Aufschieben. Kleine, nicht bedrohliche Änderungen an jedem einzelnen Tag bekämpfen es und bauen Kontrolle auf. Zwischenziele, die regelmäßig verfolgt werden, nehmen der Veränderung den Bedrohungswert.
+- Alle Trader coachen sich unvermeidlich selbst, sprechen über die Leistung, handeln, um sie zu verbessern, und verfolgen die Ergebnisse. Die Frage ist nur, wie absichtlich, geführt und konstruktiv dieses Selbstcoaching ist.
+- Eine Verpflichtung zur Veränderung gegenüber anderen fügt eine Motivationsschicht hinzu. Wer die andere Person schätzt und sie nicht enttäuschen will, hält sich eher an Vorbereitung, Disziplin und Ziele.
+- Trades nur ausführen, wenn das Chance-Risiko günstig ist, und die Setups auf klare, geprüfte Muster beschränken. So entstehen Erfahrungen, die dem Übertragungsskript nicht folgen.
+- Die korrigierenden Erfahrungen gehören in den täglichen Tradingplan, sodass sie an jedem einzelnen Tag entstehen.
+- Für einen Tag so zu handeln, wie man es von einem geachteten Mentor erwartet, zwingt dazu, die eigenen negativen Muster auszulassen, und unterläuft die alten Wiederholungen.
+- Wenigstens eine Person soll der Entwicklung als Trader Rechenschaft geben können und dafür P/L, Journale und die Verfolgung der persönlichen Ziele anvertraut bekommen. Rechenschaft lässt keinen Ort zum Verstecken und bekämpft die Abwehr.
+- Thought-Stopping unterbricht den Gedankenzug mit dem Befehl Stopp, beruhigt und wechselt den Fokus, bevor das Muster den Handel kontrolliert.
+- Gedanken mit ich oder mir werden unterbrochen. Die Erinnerung im Handel lautet, es gehe nicht um mich, sondern um die Märkte.
+- Wishin ist gewöhnlich ein ausgezeichneter Punkt, glatt zu werden und die Perspektive zurückzugewinnen.
+- Schilder am Bildschirm, etwa Stay Humble nach einem Muster überkonfidenten, arroganten Denkens, erinnern daran, das eigene Denken zu beobachten und aus den Mustern herauszutreten, die negative Gefühle und schlechte Entscheidungen auslösen.
+- Jede Handelsregel lässt sich in ein kognitives Experiment verwandeln: die Regel wird strikt befolgt, und beobachtet werden Handelsergebnisse, Stimmung und Entscheidungen.
+- In einem den ganzen Tag choppy Markt nimmt der Plan Gewinne schneller mit, auch gegen den Impuls, Gewinner unbedingt laufen zu lassen.
+- Bei den Ausführungsregeln zu bleiben, auch wenn ein Trade verpasst werden kann, hielt den Trader flexibel.
+- Der Autor handelt am schlechtesten, wenn die Vorbereitung ausbleibt.
+- Dehnen und Sport am frühen Morgen erzeugen einen energetischen Zustand, der mit dem Erledigen dieser Vorbereitung verknüpft wurde.
+- In einem Raum mit anderen Tradern wurde ein Trader vorsichtiger beim Risiko und emotional weniger volatil, weil ihm peinlich war, in Verhaltensweisen zu verfallen, die er allein zugelassen hätte.
+- Die besten Praktiken werden als konkrete Regeln formuliert und in der Konfrontationsübung detailliert geprobt.
+- Eine Regel ist, Themen zu handeln, die über Sektoren oder Assetklassen hinweg gelten.
+- Eine Regel ist, im Trend auf einen Rücksetzer zu warten, bevor eingestiegen wird.
+- Eine Regel ist, das Ziel zu Beginn so zu setzen, dass das Gewinnpotenzial den akzeptierten Verlust übersteigt.
+- Eine Regel ist, einen festen, kleinen Prozentsatz des Portfoliowerts je Idee zu riskieren.
+- Eine Regel ist, längerfristige Trades auf Rücksetzern aufzustocken, solange sie profitabel bleiben.
+- Eine Regel ist, am geplanten Stop oder am Gewinnziel auszusteigen.
+- Für jedes Was-wäre-wenn-Ergebnis des Tages wird eine konkrete Antwort geprobt, die gutes Handeln verkörpert.
+- Läuft der Markt in die richtige Richtung, lautet die Probe, nichts habe sich geändert und der Plan gelte weiter.
+- Chris Czirnich ist nicht durchgehend diszipliniert, hat aber gelernt, bestimmten Regeln zu folgen, sonst beschädigt er das Konto stark.
+- Sein größter Verlust kam vom Aufstocken einer Verlustposition. Die Regel seither: zweimal falsch, dann draußen. Wirkt der Zusatz nicht, ist er draußen.
+- Zwei Signale in Folge, die gegen ihn laufen, heißen zurückzutreten und zu prüfen, warum die Signale nicht richtig arbeiten.
+- Charles Kirk: Markt und Strategie wissenschaftlich und evidenzbasiert zu behandeln hielt ihn fokussiert, diszipliniert und auf der richtigen Spur und ließ ihn früh erkennen, wenn Strategien unter bestimmten Bedingungen aufhörten zu arbeiten.
 
 ## Risiken und Grenzen
 
@@ -314,6 +497,11 @@ aktualisiert: 2026-12-13
 - Wer fremdes Geld handelt, hat fast unbegrenztes Upside und als Downside nur die Entlassung und ist deshalb getrieben, riskantere Strategien am Risikomanager vorbeizuschleusen.
 - Jérôme Kerviel zeigte, dass das nicht schwierig ist. Die Affäre kostete die Société Générale 7,1 Milliarden Dollar und hat möglicherweise indirekt zu einer Notzinssenkung der Fed geführt.
 - Die Kontrollen der Bank entdeckten die unerlaubten Trades drei Jahre lang nicht, weil Kerviel im Backoffice gearbeitet und die Verfahren gekannt hatte, nach Clark 2008.
+- In vertrauten Umgebungen und Routinen läuft man auf Autopilot und ist nicht mehr voll bewusst, was man tut und warum. Der Autopilot, Handeln ohne Denken und ohne volles Gewahrsein der Lage, ist eine der größten Bedrohungen des eigenen Trading-Coachings.
+- Ist die Umgebung bequem, ist sie der Veränderung wahrscheinlich nicht zuträglich.
+- Diskrepanz ist die Mutter aller Veränderung. In denselben Umgebungen greift man zu denselben routinierten Denk- und Verhaltensweisen. Dieselben Muster wiederholen sich, im Guten wie im Schlechten, weil sie Anpassungen an die aktuellen Settings sind.
+- Die Falle eifriger Trader beim Start des Coachings ist, viele Änderungen auf einmal zu wollen. Zu viele Ziele verwässern den Fokus, und keines wird ausreichend zu Ende geführt.
+- Trader, die rigoros vorbereiten, fühlen, dass sie verdienen zu gewinnen. Dieses Gefühl fehlt bei denen, die beiläufig Zeitungen, Charts oder Webseiten überfliegen und sich dann an die Station setzen, um Orders zu platzieren.
 
 ## Beispiele
 
@@ -325,11 +513,14 @@ aktualisiert: 2026-12-13
 - Analysten stehen unter Druck, häufig statt klug zu empfehlen, und Branchenanalysten können ihre Aktien kaum gegen konkurrierende Anlagen bewerten: der Pharma-Analyst von Merrill Lynch kann alles über Merck und Pfizer wissen und praktisch nichts über General Motors, Treasury-Renditen und die erstrangigen Hypothekenanleihen von Jones & Laughlin Steel.
 - Graham war an der Spitze von 1929 besorgt und handelte nicht nach seiner bärischen Ahnung; er gab sich weniger die unterlassene Absicherung zur Last als den Abrutsch in einen aufwendigen Lebensstil.
 - Vor dem 1. Januar 1934 liefen 150.000 Aktien 6-prozentige kumulative Vorzugsaktien der United Aircraft and Transport. Je zwei Vorzugsaktien trugen einen nicht abtrennbaren Warrant auf eine Stammaktie zu 30 Dollar, laufend bis zum 1. November 1938. Wurde die Vorzugsaktie vorher gekündigt, war ein abgetrennter Warrant mit demselben Recht vorgesehen. Ein Teil wurde zum 1. Januar 1933 gekündigt und entsprechende Warrants ausgegeben; ein Jahr später folgte der Rest.
+- Ein Trader aus einem überbehütenden und kontrollierenden Elternhaus rebellierte als Teenager und empfand danach jeden Zwang als lästig. Der Bruch der Beziehungsregel der Monogamie und der Risikomanagementregeln der Firma führte zu einem Fehlschlag nach dem anderen. Er lebte ein Skript, das nur unglückliche Enden liefern konnte.
+- Ein Trader mit einer starken Idee wurde ausgestoppt, stieg auf einem frischen Signal wieder ein, wurde wieder ausgestoppt, stieg ein drittes Mal ein und ritt dann einen Trend zu einem sehr großen Gewinner. Die Resilienz war Beharrlichkeit, Zweck über die Zeit zu halten.
 
 ## Unterschiedliche Quellenpositionen
 
 - Manche Schulungen lehren getrennte Momentumregeln für weit schwingende Phasen mit mäßiger bullischer Neigung und für einen stärkeren Aufwärtstrend; das wird verworfen, weil die Trendart auf der rechten Chartseite unbekannt bleibt.
 - Der Kapiteltext sagt, die internen Kontrollen hätten Kerviels Trades drei Jahre lang nicht entdeckt. Der zitierte New-York-Times-Artikel von Nicola Clark vom 21. Februar 2008 trägt den Titel, die Kontrollen der französischen Bank seien zwei Jahre lang gescheitert.
+- Jedes Handelsbuch, so Chris, sagt, das Aufstocken einer Verlustposition sei falsch und führe in die Katastrophe. Auf einem Range-Tag ist es für ihn trotzdem die Art zu handeln, sonst stirbt man den Tod von tausend Stops; gebunden bleibt es an die Regel, nach zwei Fehlversuchen draußen zu sein.
 
 ## Eigene Erkenntnisse
 

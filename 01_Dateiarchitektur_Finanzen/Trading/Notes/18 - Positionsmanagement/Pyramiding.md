@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/18 - Positionsmanagement/18 - Positionsmanagement|18 - Positionsmanagement]]"
 weitere_hauptthemen: []
 unterthema: "Trade Management"
@@ -10,19 +10,27 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Pyramiding
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Pyramiding ist hier das Zukaufen zu einer Position, wenn frische Information die Idee bestätigt und der Trader weiß, dass er richtig liegt.
 
 ## Kernaussagen
 
+- Der Trader, der Belohnung erwartet, stockt auf dem Rücksetzer auf und erntet große Gewinne.
+- Der andere nimmt nach demselben Rücksetzer den kleinen Gewinn.
+- Dieselbe Idee führt so zu verschiedenen Ergebnissen.
+- Sehr erfolgreiche Trader drücken ihren Vorteil, wenn sie wissen, dass sie richtig liegen, und sie sind gut darin zu erkennen, wann sie richtig liegen.
+- Trader werfen viele Ideen an die Wand und legen nur bei denen Kapital nach, die haften bleiben.
+- Die Führung der Trades macht für viele Renditen den ganzen Unterschied, ebenso wichtig wie die Qualität der ersten Idee.
+- Das Zukaufen ist ein eigener Ausführungsprozess und etwas anderes, als einem Markt hinterherzulaufen, der zufällig in die eigene Richtung läuft: es wird auf normale Rücksetzer gegen die Position gewartet und auf günstigen Niveaus zugekauft.
+- Im Aufwärtstrend erfolgen die Rücksetzer auf sukzessive höheren Preisniveaus. Nach dem Rücksetzer zuzukaufen gibt Gewinnpotenzial, wenn der Markt zum vorherigen Hoch zurückkehrt, und ein günstiges Chance-Risiko für das neue Stück.
+- Jedes hinzugefügte Stück braucht eine eigene Bewertung von Chance und Risiko.
 
 ## Funktionsweise
 
@@ -32,9 +40,15 @@ aktualisiert: 2026-10-26
 
 ## Anwendung im Trading
 
+- Eine Übung ist, jede echte Position mindestens einmal auf dem Papier aufzustocken und dann Ausführung, Profitabilität und Hitze des Zusatzstücks zu verfolgen, so wie beim Handel eines neuen Marktes mit eigener Lernkurve.
+- Viele Trader erreichen ihr Potenzial nie, weil sie aus ihren Gewinnideen nicht das meiste machen.
+- Richtig zu liegen ist wichtig, zu wissen, wann man richtig liegt, ist noch wertvoller.
 
 ## Regeln und Kriterien
 
+- Längerfristige Trades werden auf Rücksetzern aufgestockt, nachdem sie in die richtige Richtung gelaufen sind und profitabel bleiben.
+- Das Aufstocken ist an diese Bedingung gebunden und holt keinen verpassten besseren Ausstieg nach.
+- Dieselbe Regel wird mental und später im kleinen Live-Handel geprobt.
 
 ## Risiken und Grenzen
 

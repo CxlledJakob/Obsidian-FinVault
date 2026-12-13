@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Sunk-Cost-Fallacy
@@ -30,6 +30,12 @@ aktualisiert: 2026-12-01
 - Enorme Summen gingen verloren, weil Anleger Papiere weiterhielten, nachdem der Grund des Besitzes nicht mehr galt.
 - Beim Investieren ist es nie falsch, die Meinung zu ändern. Falsch ist nur, die Meinung zu ändern und nichts daraus zu machen.
 - Gilt der ursprüngliche Grund nicht mehr, weil der innere Wert sich geändert hat, das Management sich als unfähig oder korrupt zeigt oder der Kurs den Unternehmenswert voller abbildet, kann ein disziplinierter Anleger neu bewerten und gegebenenfalls verkaufen.
+- Zu den automatischen Gedanken unter Risiko und Unsicherheit gehört, man müsse das eigene Geld zurückholen.
+- Ich werde mein Geld zurückmachen ist ein selbstbezogener Gedanke, der die Aufmerksamkeit vom Verdienst des Trades abzieht.
+- Die Positionsgröße zu verdoppeln, um einen schon verpassten Trade wettzumachen, hängt die neue Entscheidung an den vorigen Verlust. Der Gedanke lautet, dieser Trade könne den Tag machen und der verpasste sei vielleicht ein Glücksfall gewesen.
+- Eine Gewinnposition über das Gewinnziel hinaus zu halten, um den Tag wieder hereinzuholen, folgt dem Gedanken, man könne sich keinen weiteren Verlusttag leisten und dieser Trade müsse einen auf den Tag glatt stellen.
+- Nachlegen bei Verlusttrades und das Halten über den Stop hinaus aus Hoffnung auf Breakeven sind das Coping, wenn Verlust mit Versagen gleichgesetzt wird.
+- Das Feilschen, die Disziplin nie wieder zu verletzen, wenn dieser eine Trade nur noch glatt herauskäme, bindet die Entscheidung an den schon laufenden Verlust.
 
 ## Funktionsweise
 

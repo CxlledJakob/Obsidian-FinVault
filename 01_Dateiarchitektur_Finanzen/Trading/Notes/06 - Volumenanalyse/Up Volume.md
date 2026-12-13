@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Up Volume
@@ -33,6 +33,10 @@ aktualisiert: 2026-10-30
 - Das Cumulative Net Volume Ratio ist die kumulative Summe dieser Tagesratios.
 - Gleitende Durchschnitte des Net Volume Ratio wurden für 10 und 30 Tage gebildet; im Text heißen sie NVR10 und NVR30, in Tabelle 8.2 UDR10 und UDR30.
 - Die Fallstudie nutzte die täglich von der New York Stock Exchange veröffentlichten Volumenstatistiken.
+- Das Verhältnis von Up-Volumen zu Down-Volumen ist neben dem Advance/Decline-Verhältnis ein Maß, um schwache von starken Aufwärtagen zu trennen.
+- Sortiert man nur die steigenden Tage nach dieser Marktstärke, setzen in manchen Märkten sehr starke Märkte die Stärke in der nahen Frist fort, während schwächer steigende eher drehen.
+- Dieselbe Trennung lässt sich auf die fallenden Tage anwenden, sehr schwach gegen weniger schwach; die Muster unterscheiden sich oft von denen der steigenden Tage.
+- Tage mit steigendem Volumen lassen sich mit 1 und Tage mit fallendem Volumen mit 0 codieren, um die Folgerendite danach zu trennen, ob der Anstieg oder der Rückgang auf steigendem oder fallendem Volumen lag.
 
 ## Funktionsweise
 

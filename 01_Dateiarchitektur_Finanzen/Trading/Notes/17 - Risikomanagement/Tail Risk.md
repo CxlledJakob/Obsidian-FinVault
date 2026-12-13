@@ -301,6 +301,12 @@ aktualisiert: 2026-12-13
 - Anlageverluste verteilen sich nicht gleichmäßig über die Zeit, sondern ballen sich in Abständen während allgemeiner Depressionen. Das typische Anlagerisiko gleicht dem Brand- oder Seuchenrisiko, dem außergewöhnlichen und unberechenbaren Faktor in der Feuer- oder Lebensversicherung, und nicht einem glatt verteilten Einzelrisiko.
 - Viele riskante Anlagen können in einer Depression gemeinsam zusammenbrechen. Auf eine Phase hohen Einkommens, das der Anleger wahrscheinlich ausgibt, folgt dann plötzlich eine Flut von Kapitalverlusten.
 - Selbst eine hohe Sicherheitsmarge in guten Zeiten kann gegen eine Folge von Betriebsverlusten aus langer Widrigkeit wirkungslos sein. Bei vielen Industrieanleihen verschwand 1931 bis 1933 die Ertragskraft plötzlich.
+- Marktrenditen zeigen einen höheren Anteil extremer Ereignisse, als ein Münzwurf erwarten ließe, und das gilt über alle Zeitebenen.
+- Die Chancen einer Bewegung von mehreren Standardabweichungen sind hoch genug, dass häufiges und langes Im-Markt-Sein sicher auf Phasen führt, in denen Märkte länger irrational bleiben, als man solvent bleiben kann.
+- Eine Kontertrend-Strategie riskiert, von einer solchen Bewegung ausgeblasen zu werden.
+- Dicke Ränder der Renditen drohen dicke Ränder der psychischen Reaktion und stören Wahrnehmung und Entscheidung.
+- Psychologisch sind überzogene Gewinne ebenso problematisch wie überzogene Verluste.
+- Dieselbe Verteilung ist um den Median stärker gegipfelt als eine Normalverteilung, sodass die Rückkehr zum Mittel häufiger ist.
 
 ## Funktionsweise
 
@@ -316,6 +322,9 @@ aktualisiert: 2026-12-13
 
 ## Regeln und Kriterien
 
+- Ausreißer der eigenen Gewinn- und Verlustschwankungen gegenüber der historischen Norm warnen, dass das Risiko große emotionale Schwankungen erzeugen kann.
+- Mit umsichtiger Positionsgröße können die eigenen Renditen stabil bleiben, auch wenn die Märkte dicke Ränder haben.
+- Nach übergroßen Gewinnen wird das Ereignis ebenso ausdrücklich verarbeitet wie nach übergroßen Verlusten, weil beide konditionieren, wenn sie die bewusste Verarbeitung umgehen.
 
 ## Risiken und Grenzen
 

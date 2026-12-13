@@ -137,6 +137,8 @@ aktualisiert: 2026-12-13
 - Bei einem VIX des Vortags über 35 fallen diese Werte auf 2,6 Prozent und eine Sharpe Ratio von 0,16; der VIX sagt hier, am Folgetag nicht zu handeln.
 - Die im Kapitel genannte weltweite Finanzkrise ging mit einem starken Anstieg der Marktvolatilität einher, unter anderem des Volatilitätsindex VIX der Chicago Board Options Exchange, und mit starken Rückgängen der Marktindizes.
 - Das Rechenbeispiel setzt einen Indexpreis von 863,40 voraus, eingeklammert von den Ausübungspreisen 860 und 870. Der nächste Kontrakt, Monat 1, hat noch 14 Tage bis zum Verfall, der zweite Kontrakt hat noch 42 Tage.
+- Zwischen Januar und Mai 2008 war die Gesamtmarktvolatilität, gemessen am VIX, deutlich gesunken. Die Frage war, ob diese Volatilität von Tag zu Tag sich auch in niedrigere Volatilität für sehr kurze Zeitebenen übersetzt.
+- Im S&P-E-Mini betrug die mediane Hoch-Tief-Spanne der Halbstundenperioden im Januar bei hohem VIX 0,60 Prozent und im Mai bei niedrigerem VIX 0,28 Prozent. Für den aktiven Daytrader liefen die Märkte im Mai nur halb so weit.
 
 ## Unterschiedliche Quellenpositionen
 

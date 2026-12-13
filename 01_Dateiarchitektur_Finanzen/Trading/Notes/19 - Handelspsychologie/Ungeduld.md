@@ -71,6 +71,26 @@ aktualisiert: 2026-12-13
 - Marktanalyse scheint leichter als Wertpapieranalyse, und ihr Lohn lässt sich viel schneller realisieren. Gerade deshalb enttäuscht sie auf lange Sicht eher.
 - Es gibt keine verlässlichen Wege, leicht und schnell Geld zu verdienen, weder in der Wall Street noch anderswo.
 - Der Aktienspekulant leidet an einem nahezu unheilbaren Leiden. Die Heilung, die er sucht, ist nicht der Verzicht auf Spekulation, sondern Gewinn. Trotz aller Erfahrung redet er sich ein, Gewinne ließen sich erzielen und behalten.
+- Steenbarger war jahrelang ungeduldig mit sich selbst, mit anderen, mit dem Trading und mit dem Tempo der Veränderung bei Menschen in der Therapie.
+- Die Elternrolle ließ Ungeduld nicht zu, wenn er ein guter Elternteil sein wollte. Beide Kinder hatten Persönlichkeiten, die sich sehr von seiner unterschieden.
+- Die neue Rolle erzeugte ein abweichendes Erfahrungsset. Danach war er geduldiger am Steuer und in der Beratung eines Klienten, der feststeckte.
+- Über Jahre des Elternseins mit günstigem Spiegeln wurde die relative Ruhe und Geduld ein integraler Teil seiner Identität.
+- Die Annahme, härter am Handel zu arbeiten heiße öfter zu handeln, führt zu Überhandeln und gibt Gewinne über die Zeit an Market Maker und Broker ab.
+- Zu erwarten, in den ersten Jahren einen nachhaltigen Lebensunterhalt aus dem Handel zu ziehen, ist völlig unrealistisch und setzt Frustration und Scheitern an. Andere Berufe brauchen Jahre bis zur Kompetenz, und ohne den Umweg über bloße Kompetenz gibt es keine Expertise.
+- Jeden Tag Gewinn zu erwarten, ist eine Formel für emotionalen Rückschlag, weil ein guter Tag an solider Praxis hängt und nicht an einem Gewinn.
+- Pressing will, dass etwas jetzt geschieht, statt zu warten, bis der Markt die Gelegenheit bringt.
+- Die Angst, einen Trade zu verpassen, führt zum Einstieg zum schlechtestmöglichen Zeitpunkt.
+- Viele Trader sind zu erpicht zu handeln. Sie suchen Aufregung und Gewinne und tun sich schwer, im Beobachten, in der Simulation und mit reduziertem Risiko zu arbeiten. Das kappt die Wiederholungen, die neue Muster festigen.
+- Nach Verlusten ist es menschliche Natur, sofort zurück in die Märkte zu springen, um das verlorene Kapital zurückzuholen, statt zuerst die richtigen Verhaltensweisen einzuprägen.
+- Ein großer Fehler ist, eine Änderung ein- oder zweimal zu machen und sofort in größeres Risiko zu springen, berauscht von den Aussichten neuer Renditen.
+- Setup-Regeln werden aus Angst verletzt, eine Gewinngelegenheit zu verpassen. Die Regel, erst Stop und Ziel zu messen und nur bei einem Verhältnis von Belohnung zu Risiko von 2:1 oder besser einzusteigen, bremst den, der spät in einer Bewegung aufspringen will.
+- Sobald Verbesserungen da sind, lassen viele die Anstrengung nach und fallen in die alten Wege zurück. Eine positive Erfahrung wird dann zum Signal der Selbstzufriedenheit statt zum Antrieb weiterer Übung.
+- Ist der Trend leicht erkennbar, sind Momentum- und Trendfolger schon an Bord. Wer dann auf das Offensichtliche handelt, ist zu spät und bleibt mit Verlusten zurück, wenn diese beim Umschwung hinausdrängen.
+- Trader werden unruhig und schäumen über Märkte, die sich nicht bewegen. Sie werden ungeduldig und springen auf jedes neue Hoch oder Tief in der Hoffnung, das sei der Ausbruch, nur um die Rückkehr in die langsame Range zu finden.
+- Das Gerechtigkeitsschema sagt, Märkte sollten sich verhalten wie in der Vergangenheit, fair sein oder Gelegenheit bieten. Wer sich darin einschließt, verarbeitet die tatsächliche Aktivität nicht mehr objektiv.
+- Hinter dem Drängen steht oft der Gedanke, das müsse jetzt erledigt werden. Häufig ist die Lage nicht Leben oder Tod. Das Schema sagt, würde es nicht jetzt geschehen, wäre das eine Katastrophe. Geantwortet wird auf das innere Sollen und Müssen, nicht auf die objektiven Anforderungen.
+- Wird ein Wunsch zu einer Forderung, wird der Körper mobilisiert und man antwortet mit Stress.
+- Die Forderungen, man müsse an Marktbewegungen teilnehmen oder Geld machen, werden zu starren Absoluten und führen dazu, Bewegungen hinterherzulaufen. Man erkennt sie am inneren Druck. Aus Gelegenheit zu handeln fühlt sich anders an als aus Druck.
 
 ## Funktionsweise
 
@@ -80,6 +100,8 @@ aktualisiert: 2026-12-13
 
 ## Anwendung im Trading
 
+- Wer geduldiger und fokussierter werden will, nimmt Meditationstraining auf oder arbeitet mit jungen Kindern, die ihm etwas bedeuten, und übt so routinemäßig die gewünschte Person.
+- Die Falle eifriger Trader ist, beim Start des Coachings viele Änderungen auf einmal zu wollen, den Fokus zu verwässern und keiner ausreichend nachzugehen.
 
 ## Regeln und Kriterien
 

@@ -99,6 +99,26 @@ aktualisiert: 2026-12-13
 - Ab ungefähr 70, bei Kupons von 4 Prozent oder mehr, beginnt das eigentliche spekulative Feld und bietet eine maximale Wertsteigerung von mindestens 50 Prozent der Kosten.
 - Eine zeitliche Erhöhung des Wandlungspreises kürzt nicht nur den möglichen Gewinn derer, die später wandeln, sondern kann zur Wandlung zum falschen Zeitpunkt verleiten und damit einen ernsten Verlust riskieren.
 - Bei einer Mengenstaffel soll der Senior-Titel in einer engen Spanne schwanken, während die Aktie steigt, weil früh und in großem Umfang gewandelt wird, sobald die Anleihe nur wenig über den ursprünglichen Kosten wert ist. Erst der letzte Block gibt den Titel frei, mit der Aktie unbegrenzt zu steigen.
+- Gewinnziele können auf der Gesamtvolatilität des Marktes, auf klaren Unterstützungs- und Widerstandsniveaus und auf dem Zeitrahmen des gehandelten Musters beruhen.
+- Viele Trades stützen sich auf historische Analysen der Wahrscheinlichkeit, bestimmte Preisniveaus zu erreichen: das Hoch oder Tief des Vortags und Pivot-Punkte aus Hoch, Tief und Schluss des Vortags. Diese Niveaus dienen als Ziele der Setups.
+- Mit einem festen Ziel vor Augen ist es leichter, beim Trade zu bleiben. Ohne vordefiniertes Ziel gerät man leicht in die Tick-Bewegungen und handelt aus Angst und Gier, die mit der ursprünglichen Idee nichts zu tun haben.
+- Im eigenen Mustervergleich lag die bessere Performance bei kürzer gehaltenen Trades mit klaren Zielen und Stops.
+- Ein häufiges Muster ist, aus Leistungsangst Gewinntrades vorzeitig zu kappen.
+- Der Blick auf den P/L einer großen Position kann dazu führen, Gewinne zu schnell mitzunehmen, um einen sicheren Gewinn zu verbuchen.
+- Ist die Angst gemeistert, die über selbstschädigendes Selbstgespräch läuft, laufen die Trades eher bis zu den vorgesehenen Zielen.
+- Aus Angst vor Verlust wird es unmöglich, Trades bis zum logischen Stop-Loss oder bis zum Gewinnziel zu halten. Die Sorge, einen Gewinn zu schützen oder einen Verlust zu verkleinern, lässt dem Plan vorgreifen und führt zum frühen Ausstieg.
+- Der Preis dieses Musters ist, nie voll an der Oberseite der eigenen Ideen teilzunehmen und im Gewinn- und Verlustverlauf herumzuhacken.
+- Solange das Muster ausgeführt wird, bleibt man nicht in Kontakt mit der Verlustangst und kann sie nicht meistern. Die Wiederholung verstärkt das Muster.
+- Ist die Position richtig bemessen und das Chance-Risiko in Stops und Zielen angemessen, wird entweder das Ziel erreicht und das Geld verdient, oder der Ausstieg erfolgt am vorbestimmten Stop. Keines von beiden ist katastrophal.
+- Verlusttrades in choppy Phasen drehten, bevor die fernen Ziele erreicht waren.
+- Ein Trader gab das ursprüngliche Ziel auf, wartete auf die Hochwassermarke und nahm den Gewinn oft auf dem ersten Rebound.
+- Die Position lief danach ohne ihn zum Anfangsziel.
+- Viele zielen darauf, nicht zu verlieren, statt die Gewinne zu maximieren, und werden dadurch aus guten Trades geschüttelt.
+- Eine vollständig geformte Trade-Idee enthält nicht nur ein Einstiegs-Setup, sondern auch ein Gewinnziel; zu oft bleibt das Ziel unausgesprochen, obwohl es im Kern jeder Idee liegt.
+- Ein Trade ergibt nur Sinn, wenn erwartet wird, dass die Preise sich in der angenommenen Weise so weit bewegen, dass das relativ zum eingegangenen Risiko bedeutsam ist.
+- Wie Geschäfte Zielrenditen auf ihre Investitionen setzen, setzen Trader Zielrenditen auf ihre Trade-Ideen.
+- Das Ziel definiert die mögliche Bewegung zugunsten; der Stop-Loss-Punkt fasst die adverse Bewegung, die vor dem Ausstieg hingenommen wird.
+- Wer ohne klar definierte Ziele und Stop-Losses handelt, gleicht einem Wissenschaftler ohne klare Hypothese: man kann handeln, um zu sehen, was geschieht, aber das wird auf lange Sicht kaum profitabel sein.
 
 ## Funktionsweise
 
@@ -118,6 +138,7 @@ aktualisiert: 2026-12-13
 - Dieselbe Logik gilt abwärts: der alte Boden wird zur Decke und damit zum Ziel, an dem ein Short-Rücksetzer Widerstand findet.
 - Das nahe bei null liegende Ergebnis symmetrischer Schwellen bei Prognose null soll bei der Beschriftung von Beobachtungen mit der Triple-Barrier-Methode beachtet werden.
 - Ein positives langfristiges Gleichgewicht entspricht dem Geschäft eines Positionshalters wie eines Hedgefonds oder eines Asset Managers.
+- Auch wenn ein Großteil der Position vor dem geplanten Ziel herausgenommen wird, kann ein kleines Reststück stehen bleiben, das entweder das Ziel erreicht oder auf null ausgeht. Mit der Zeit kann dieses Stück größer werden.
 
 ## Regeln und Kriterien
 
@@ -161,9 +182,29 @@ aktualisiert: 2026-12-13
 - Käufe einer diversifizierten Liste führender Stammaktien unter ihrem Normalwert werden verkauft, wenn ein Preis wesentlich über dem Normalwert erreicht ist, etwa ein Drittel höher, oder auf einer Skala 20 bis 50 Prozent höher.
 - Der Normalwert wird gebildet, indem ein Multiplikator auf die Durchschnittsgewinne von gewöhnlich sieben bis zehn Jahren angewandt wird. Der Multiplikator kann der Kapitalisierung der Gewinne zum etwa Zweifachen des aktuellen Zinses erstklassiger Industrieanleihen entsprechen.
 - Der Volleigentümer muss erwarten, zu früh zu verkaufen und den Markt nach dem Verkauf weiter steigen zu sehen. Auf Margin ist das Verfahren undurchführbar, weil der Marginhändler unmittelbare Ergebnisse braucht.
+- Der Tag beginnt mit Kurszielen je Trade, mit denen man leben kann, neben Positionsgrößen-Leitlinien, Verlustgrenzen je Trade und Tagesverlustgrenzen.
+- Das Risiko je Trade soll deutlich kleiner sein als das Belohnungspotenzial in den Gewinnzielen.
+- Ausstiegsregeln umfassen klare Gewinnziele und Stop-Loss-Niveaus. Zusammen mit Einstiegsregeln, Positionsgrößenregeln und der Grundlogik des Trades werden sie aufgeschrieben oder laut gesprochen und sind der Plan für kontrolliertes Handeln statt Pressing.
+- Bei bescheidener Volatilität über die letzten 20 Tage bleiben die Gewinnziele eng, und Gewinne werden aggressiver und opportunistischer mitgenommen. Das senkt die Frustration, wenn Bewegungen drehen.
+- Bei expandierender Volatilität über die letzten 20 Tage werden die Gewinnziele angehoben. Oft gibt es mehrere Kursziele: Teilgewinn, wenn das erste Ziel erreicht ist, der Rest läuft zum weiteren zweiten Ziel.
+- Die letzten 20 Tage liefern die mediane Hoch-Tief-Spanne über Halteperioden wie 30 und 60 Minuten. Liegt die heutige Spanne am oberen Ende dieser Erwartungen, wird einer ausgedehnten Bewegung nicht hinterhergelaufen, sondern Gewinn mitgenommen.
+- Für den aktiven Trader ist vorher geplant, wo Gewinne mitgenommen werden. Nichts davon bleibt dem Zufall.
+- Paralleles Paper Trading führt die simulierten Trades wie echte, einschließlich Gewinnzielen, Stop-Losses und Entscheidungen, aufzustocken oder zu reduzieren.
+- Bei Erschöpfung werden Risiko und Belohnung nicht mehr kalibriert, und Einstiege stützen sich auf einfache Muster ohne echten Edge.
+- Eine Regel lautet, nie einzusteigen, ohne zuerst das Risiko am Stop-Loss und die Belohnung am Gewinnziel zu messen und ein Verhältnis von Belohnung zu Risiko von 2:1 oder besser zu haben.
+- Eine Änderung der Kriterien für die Gewinnziele erlaubte, bestimmte Trades etwas länger zu halten. Die Handelsgröße wurde dabei halbiert, weil die längeren Haltezeiten für sich unbequem waren. Mit dem Komfort auf der halben Größe wurde schrittweise zum vorherigen Risiko zurückgekehrt.
+- Das Kursziel wird zu Beginn des Trades festgelegt, sodass das Gewinnpotenzial den Verlust übersteigt, den man zu akzeptieren bereit ist.
+- Ausgestiegen wird am bezeichneten Gewinnziel oder am geplanten Stop.
+- In choppy Märkten bleiben die Kursziele bescheiden, und erfolgreiche Trades wurden kürzer gehalten, statt auf ferne Ziele zu warten.
+- Läuft der Markt in die richtige Richtung, wird der ursprüngliche Plan samt Ziel bekräftigt.
+- Die Buchgewinne werden dabei nicht mental verbucht.
 
 ## Risiken und Grenzen
 
+- Angst lässt einen guten Trade verlassen, bevor er die Gelegenheit hatte, sein Kursziel zu erreichen.
+- Wer auf hohe Volatilität geeicht bleibt, legt die Gewinnziele relativ weit. In der niedrigeren Volatilität erreicht der Markt sie im gehandelten Zeitrahmen nicht. Trades, die zunächst in die Richtung laufen, drehen und bleiben weit hinter den Erwartungen. Im Vergleich Januar zu Mai 2008 halbierte sich die mediane 30-Minuten-Spanne im S&P-E-Mini von 0,60 Prozent auf 0,28 Prozent.
+- Leistungsangst schneidet Gewinntrades ab, bevor Ideen ihr volles Potenzial erreichen.
+- Eine 12-Punkte-Bewegung des S&P-E-Mini am Morgen lag am äußersten oberen Ende der jüngsten Erwartungen und war ein Grund, Gewinne auf einer Short-Position mitzunehmen statt die Bewegung zu jagen.
 
 ## Beispiele
 
@@ -195,6 +236,8 @@ aktualisiert: 2026-12-13
 - Die Porto Rican-American Tobacco 6s fällig 1942 waren in verpfändete Congress-Cigar-Aktien wandelbar, zu 80 Dollar vor dem 2. Januar 1929, zu 85 in den nächsten drei Jahren und danach zu 90. Der Höchstkurs von Congress Cigar 1928 war 87,25, nur eine mäßige Prämie über dem Wandlungspreis. Eine Reihe von Inhabern wandelte noch vor Jahresende wegen der bevorstehenden Erhöhung. Die Aktie fiel 1929 auf 43, das Tief der Anleihen lag bei 89. Die Wandlungen waren sehr unratsam.
 - Die Hiram Walker-Goderham and Worts 4,25s, 8.000.000 Dollar fällig 1945, waren zu 40 Dollar je Aktie für den ersten Block von 2.000.000 Dollar wandelbar, zu 45 für den nächsten Block von 2.000.000 Dollar, der dritte Block zu 55 und der letzte zu 60. 1936 zu pari begeben, notierten sie 1936 bis 1939 zwischen 100 und 111,25, die Aktie zwischen 26,125 und 54. Wäre der anfängliche Wandlungspreis von 40 durchgehend gültig gewesen, hätten die Anleihen bei einem Aktienkurs von 54 mindestens 135 bringen müssen. Durch fortlaufende Wandlung, teils nach Teilkündigungen, wurde 1937 die Stufe von 55 erreicht, und die Anleihen stiegen nicht im Gleichschritt mit der Aktie.
 - Die Commercial Investment Trust 6,5-Prozent-Preferred von 1925 trug Warrants auf Stammaktien zu einem Anfangspreis von 80 Dollar. 1929 notierten die Warrants bis 69,50 Dollar je Vorzugsaktie. Der Inhaber konnte die spekulative Komponente teuer verkaufen und die Vorzugsaktie behalten. Sie blieb durch die Depression ein Anlagetitel und wurde am 1. April 1933 zu 110 gekündigt. Die Stammaktie notierte damals umgerechnet bei etwa 50 Dollar je alte Aktie. Wäre die Vorzugsaktie wandelbar gewesen, hätten viele Inhaber gewandelt und die Stammaktien behalten und statt eines großen Gewinns einen erheblichen Verlust getragen.
+- Im Beispiel ist das unmittelbare Ziel 51 Dollar je Aktie, der Kauf liegt bei 49 Dollar und der Stop bei 48 Dollar, also zwei Punkte Ziel gegen einen Punkt Risiko.
+- Liegt der Kurs bei derselben Nachricht schon bei 50 Dollar, bleibt ein Punkt Ziel gegen zwei Punkte mögliches Risiko.
 
 ## Unterschiedliche Quellenpositionen
 

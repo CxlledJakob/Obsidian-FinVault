@@ -50,6 +50,51 @@ aktualisiert: 2026-12-13
 - Die natürliche Abneigung des Inhabers, einen großen Verlust hinzunehmen, wird durch die vernünftige Überzeugung verstärkt, er verkaufe das Papier zu einem ungebührlich niedrigen Preis. So sieht er sich fast unvermeidlich gezwungen, gegenüber diesem Papier eine spekulative Stellung einzunehmen.
 - Diese Lage entsteht, seit die Notierungen eine Beeinträchtigung prompt und oft übermäßig abbilden. Der Umtausch in ein besseres Papier verlangt dagegen, einen mäßigen Verlust auf dem verkauften Bestand hinzunehmen und ihn dem gesamten Anlageeinkommen zu belasten.
 - In einer Depression soll der Anleger sich nicht dazu drängen lassen, Bestände mit einer starken Vergangenheit nur wegen eines gegenwärtigen Gewinnrückgangs zu verkaufen.
+- Der Wunsch, die Woche auf einem Hoch der Equity-Kurve zu beenden, kann die normale Konsolidierung eines Gewinntrades als Bedrohung erscheinen lassen, obwohl der Trade nach Plan läuft.
+- Ein Stop, der im Gewinnverlauf auf Breakeven nachgezogen wird, ändert nichts daran, dass die anschließende Unruhe aus dem Wunsch kommen kann, den Wochengewinn zu schützen, und nicht aus einer Verschlechterung des Trades.
+- Trades zu halten, bis sie ein Ziel erreichen, gehört zu den Veränderungen, die nervös machen und gerade deshalb Wachstum markieren können, neben einem neuen Markt, einem neuen Setup und einer höheren Handelsgröße.
+- Trader, die Stop-Losses strikt einhalten, können trotzdem Mühe haben, Gewinne laufen zu lassen, und stoppen diese vorzeitig.
+- Stop-Profit-Marken werden gesetzt, um ein Gefühl von Gewissheit zu erreichen, nicht um die Rendite zu maximieren.
+- Die Haltung, mit der Gewinnmitnahme liege man nie falsch, spricht mehr die psychologische Realität an als die logische Notwendigkeit, Gewinner größer als Verlierer zu nehmen.
+- Der Verlust eines Buchgewinns wird oft nicht als glattgestellter Trade ohne Verlust gelesen, sondern als Anlass für Selbstbeschuldigung und Frustration. Vermieden wird dieses Unbehagen, nicht der Dollarverlust selbst.
+- Bei kleinen Trades wurden größere Punktverluste zugelassen als bei großen, weil die Stop-Losses dort weniger wachsam gesetzt und gehalten wurden. Der Dollarverlust je kleinem Trade war nicht riesig, summierte sich aber.
+- Ein häufiges Muster ist, nach einer Verlustphase risikoavers zu werden und gute Trades auszulassen, und zugleich aus Leistungsangst Gewinntrades zu kürzen.
+- Stop-Loss-Niveaus werden ignoriert, um Verluste nicht zu realisieren.
+- Der Blick auf den laufenden P/L kann bei einer kleinen Position übernormal große Verluste tolerieren, weil es nicht wehtut, und bei einer großen Position Gewinne zu schnell mitnehmen, um einen sicheren Gewinn zu verbuchen.
+- Ein Sicherheitsschema, das Gefahr als jeden Rückgang von einem Equity-Hoch definiert und nicht als echten Kapitalverlust, macht es besonders schwer, in Gewinntrades zu bleiben. Schon relativ kleine Rücksetzer lösen den Wunsch nach Gewinnmitnahme aus.
+- Einige der schlechtesten Trades kamen aus der kurzfristigen Sicht und verpassten die längerfristige Bewegung. Das Bedürfnis, Gefahr zu vermeiden, setzte der gleichen Gefahr aus, Gewinne zu kurz abzuschneiden.
+- Eine realistischere Definition von Gefahr umfasst nicht nur verlorene Buchgewinne, sondern auch verlorene Gelegenheit.
+- Das Hoffnungsschema löst bei Verlusttrades automatische Gedanken einer Rückkehr zum Breakeven aus. Diese Gedanken führen oft zur Verletzung der Stop-Loss-Regeln, und danach folgen Schemas von Bedauern und Selbstbeschuldigung.
+- Eine Position über das Gewinnziel hinaus zu halten, um den Tag zurückzugewinnen, kann in der Umkehr nur einen kleinen Gewinn lassen. Umgekehrt wird ein günstiger Trade ausgelassen, weil kein weiteres Geld verloren werden soll, und der Ausbruch wird von außen beobachtet.
+- Ein über Jahre profitabler Trader wurde an neuen Kontogipfeln und neuen Tages-P/L-Hochs ungewöhnlich risikoavers.
+- Er kürzte die Größe, handelte seltener und verhielt sich wie nach einem drastischen Drawdown.
+- Sein Selbstgespräch lautete, er habe einen guten Tag gehabt, solle die Gewinne festhalten, und morgen gebe es wieder Gelegenheit.
+- Dazu gehörte der Satz, man gehe nie pleite, wenn man einen Gewinn mitnehme.
+- Durch diese Vorsicht verpasste er Gelegenheit, fühlte sich vage schuldig und beruhigte sich damit, dass die Equity-Kurve positiv sei.
+- Umgedeutet wollte er die Hochs nicht verspielen, weil er nicht sicher war, über diese Gipfel hinauszukommen.
+- Er zweifelte, Drawdowns wieder aufholen zu können, und gab sich mit einer stetigen, aber bescheidenen Equity-Kurve zufrieden.
+- Im Journalbeispiel wurde ein Gewinntrade zu früh geschlossen, und der Markt lief danach fünf Punkte weiter in dieselbe Richtung.
+- Das Selbstgespräch verlangte, Gewinner zu halten, weil nur so Geld zu verdienen sei.
+- Aus einem schmerzhaften Trade im schlimmsten Moment auszusteigen, wenn alle anderen verkaufen, kann sich wie Erleichterung anfühlen, obwohl das im Schnitt ein ungünstiger Zeitpunkt ist, sich der Menge anzuschließen.
+- Der Autor hielt eine Position weit über den ursprünglichen Stop, weil er eine Gewinnserie nicht beenden wollte.
+- Solange er im Trade blieb, blieb die Hoffnung, die Serie sei intakt, und Aussteigen war mit dem Bruch der Serie verknüpft.
+- Zu Ende gedacht hätte das Festhalten dieses einen schlechten Trades jeden Gewinn der Serie zurückgeben können.
+- Die Bindung ans Gewinnen war stärker als der Zug, einfach gut zu handeln.
+- Geht eine Position in die richtige Richtung und setzt etwas zurück, nimmt der eine Trader aus Angst, den Gewinn zu verlieren, einen schnellen kleinen Gewinn.
+- Der andere erwartet Belohnung, stockt auf dem Rücksetzer auf und erntet große Gewinne; dieselbe Idee führt so zu verschiedenen Ergebnissen.
+- Viele Trader verweilen bei negativen Ausgängen, und diese vorweggenommene Bestrafung lässt sie Gelegenheiten verpassen oder nicht handeln.
+- Der andere stockt auf und erntet große Gewinne.
+- Ein Trader bereute, an günstigeren Niveaus nicht reduziert zu haben, sobald ein Teil der Gewinne zurückgegeben wurde.
+- Er wartete dann, bis die Gewinne wieder die Hochwassermarke erreichten, um einen Ausstieg nahe dem verpassten zu haben.
+- Das kürzte die ursprüngliche Trade-Idee.
+- Oft nahm er den Gewinn auf dem ersten Rebound vom Rücksetzer, und die Position lief danach ohne ihn zum Anfangsziel.
+- Die folgende Reue und Schuld trieb ihn zu zusätzlichen großen Treffern, auf denen er denselben Fehler wiederholte.
+- Viele Trader werden aus guten Trades geschüttelt, wenn sie darauf zielen, nicht zu verlieren, statt die Gewinne zu maximieren.
+- Aufregung über Gewinne im Trade und die mentale Buchführung der Buchgewinne sind der erste Schritt dazu, in Panik zu geraten, wenn diese Gewinne bedroht sind.
+- Jeff Miller: Ohne ein System, dem man vertraut, zweifelt man bei jeder Gelegenheit an sich und verkauft Gewinner zu früh, während Verlierer zu lange gehalten werden.
+- Dave Mabe: Das Bedürfnis, recht zu haben, macht es zu leicht, Gewinne früh mitzunehmen und in Verlusttrades stur zu bleiben.
+- Mike Bellafiore nennt als eine seiner zwei größten Schwächen, eine Gewinnposition vorzeitig zu schließen; aus den Trading-Tapes entstanden Regeln, wann eine Position zu halten, wieder einzugehen oder zu verlassen ist.
+- Beim Prüfen der Ausstiege ist zu trennen, ob zu früh verlassen wird und Gewinn liegen bleibt oder ob zu lange geblieben wird und der mögliche Gewinn wieder abgegeben wird.
 
 ## Funktionsweise
 
@@ -63,10 +108,18 @@ aktualisiert: 2026-12-13
 
 ## Anwendung im Trading
 
+- Angst lässt einen guten Trade verlassen, bevor er das Kursziel erreichen kann.
+- Die Unwilligkeit, am vorgesehenen Stop einen Verlust zu nehmen, endet in einem viel größeren Verlust.
+- Die Angst, einen Trade zu verpassen, führt zum Einstieg zum schlechtestmöglichen Zeitpunkt.
+- Leistungsangst kann Gewinntrades abschneiden, sodass Ideen nie ihr volles Potenzial erreichen. Der Druck, einen Gewinn zu machen, hat dieselbe Wirkung.
+- In einem Slump werden Trader so besorgt ums Verlieren, dass sie gute Trades auslassen.
+- Wer auf die hohe Volatilität eines früheren Monats geeicht bleibt, sieht Trades, die zunächst in seine Richtung laufen, drehen und weit hinter den Zielen bleiben. Aus der Frustration werden Positionen verdoppelt, während die Gelegenheit austrocknet.
 
 ## Regeln und Kriterien
 
 - Verliert ein Trade, wird er geschnitten. Läuft er, lässt man ihn laufen. Der Trader muss das Gegenteil dessen tun, wozu Instinkt und Psyche drängen.
+- Im selben Journalbeispiel gehört zum Plan, in einem den ganzen Tag choppy Markt Gewinne schneller mitzunehmen.
+- In der Visualisierung wird der Anfangsgewinn so lange wiederholt, bis er keine Aufregung und keine Buchführung der Buchgewinne mehr auslöst, und stattdessen wird der Plan bekräftigt.
 
 ## Risiken und Grenzen
 
@@ -74,6 +127,7 @@ aktualisiert: 2026-12-13
 ## Beispiele
 
 - Odean fand 1998 in den Handelsaufzeichnungen von 10.000 Privatanlegern der 1980er, dass Anleger Aktien mit Gewinn 50 Prozent häufiger verkaufen als Aktien mit Verlust, und dass der Dispositionseffekt im Schnitt 4,4 Prozent Jahresrendite kostet.
+- Zwischen einem sicheren Gewinn von 1.000 Dollar und einer 75-Prozent-Chance auf 1.500 Dollar bei 25 Prozent Chance auf 500 Dollar bringt über die Zeit die Chance mehr. Im Einzelfall kann es töricht erscheinen, den sicheren 1.000-Dollar-Gewinn liegen zu lassen.
 
 ## Unterschiedliche Quellenpositionen
 

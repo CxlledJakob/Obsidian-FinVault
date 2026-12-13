@@ -150,6 +150,15 @@ aktualisiert: 2026-12-13
 - Mehrere bullische Titelseiten bei einem über die vorangegangenen zwei Jahre deutlich gestiegenen Preis sind kein sicheres Kaufsignal. Die Menge kann das Extrem weit über jede Erwartung treiben. Besser ist die Bestätigung durch ein technisches Signal.
 - Wachstumsaktien eignen sich am besten für Buy-and-Hold, nicht Zykliker und nicht Aktien mit hohem Beta.
 - Entwickelt sich der Vierjahreszyklus in einem säkularen Bullenmarkt, wird aus dem, was normalerweise ein dem Konjunkturzyklus zugeordneter Bärenmarkt wäre, gelegentlich ein Trading-Range-Markt.
+- Signifikante Muster aus den letzten Jahren eines Bullenmarkts können in einem Bärenmarkt vollständig verschwinden.
+- Ein Datensatz über viele Bullen- und Bärenmärkte untersucht Perioden, die sich darin, wer und was die Märkte bewegt, radikal vom heutigen Markt unterscheiden.
+- Seit 1980 lag der Gewinn der nächsten 200 Tage im S&P 500 bei 8,68 Prozent nach Handel über dem 200-Tage-Durchschnitt und bei 7,32 Prozent nach Handel darunter; der Unterschied allein ist kein Grund, von einem Bullenmarkt auf bärisch umzuschwenken.
+- Rennie Yang: Bleibt der Markt nach einer NYSE-Breite von mehr als 3:1 in den Folgetagen fest und liegt der S&P drei Tage später höher, erwartet er über die nächsten zwei Wochen weitere Stärke.
+- In den letzten 30 solchen Beispielen war der S&P nach zehn Handelstagen in 25 Fällen höher, 83 Prozent, gegen 57 Prozent Anytime-Odds.
+- Ein kurzfristiges Preismuster hat in einem größeren Bullenmarkt einen anderen Erwartungssatz als unter Bärenbedingungen; die Erwartungen sind an den Kontext gebunden und nicht universal.
+- Der Autor wird durch die historischen Ergebnisse ein weniger naiver Trendfolger und nimmt nicht automatisch an, dass steigende Märkte weiter durch die Decke gehen.
+- Nach einem Aufwärtstag über dem 20-Tage-Durchschnitt des Cash-S&P 500 betrug die durchschnittliche Änderung des nächsten Tages minus 0,04 Prozent.
+- Dieser Unterschied zu minus 0,18 Prozent nach einem Aufwärtstag unter dem Durchschnitt ist suggestiv, aber für sich nicht stark genug, um eine Handelshypothese zu tragen.
 
 ## Funktionsweise
 

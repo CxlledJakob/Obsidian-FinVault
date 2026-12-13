@@ -66,6 +66,8 @@ aktualisiert: 2026-12-13
 - Ein System, das ein Kaufsignal gibt und kein gegenläufiges Verkaufssystem hat, ist nicht präzise entworfen.
 - Gut entworfene mechanische Systeme lassen den Händler an jeder lohnenden Bewegung teilnehmen.
 - Jedes Signal eines bewährten Systems ist ohne Frage zu befolgen.
+- Ein Verlusttrade kann als bezahlte Information gelesen werden, dass der Markt bei anhaltendem Verkauf die Overnight-Tiefs testet, und diese Lesart führte im Beispiel zum nächsten Trade.
+- Bauchhinweise aus jahrelangem implizitem Lernen, etwa zu Volumen und Intraday-Stimmung, beruhen nicht auf Hoffnung oder Angst, und die Performance leidet, wenn sie übergangen werden.
 
 ## Funktionsweise
 
@@ -252,6 +254,25 @@ aktualisiert: 2026-12-13
 - Langsame Volatilitätsanstiege fließen in die dynamische Neukalibrierung der Modelle; ein Anstieg von ausreichender Größe in einem kurzen Intervall außerhalb dieser automatischen Anpassung ist ein Risikoszenario.
 - Die Erwartung eines solchen Volatilitätssprungs ist dem Modell aus der Datenanalyse nicht zugänglich und kann vom Modellierer mitgeteilt werden.
 - Weil Katastrophenbewegungen fünf Zeitschritte nach Beginn identifiziert werden, wird der zugrunde liegende Trend geschätzt, indem mindestens die fünf jüngsten Beobachtungen ausgeschlossen werden.
+- Einem davonlaufenden Markt wird nicht hinterhergejagt.
+- Gewartet wird auf den ersten Rücksetzer Richtung null im NYSE-TICK.
+- Eingestiegen wird auf dem nächsten Bounce nur, wenn dieses Niveau hält.
+- Ein guter Preis ist wichtiger als die Beteiligung an jeder Bewegung.
+- Long wird nicht bei hohem NYSE-TICK eingegangen.
+- Der Markt wird nicht bei niedrigen NYSE-TICK-Werten verkauft.
+- Der Einstiegspreis wird so gelegt, dass das Chance-Risiko günstig ist, und gehandelt wird nur, wenn die Marktaktion zu den Parametern passt.
+- Nach einem Stop innerhalb weniger Minuten durch starken Verkauf und Bruch wichtiger Niveaus in allen Indizes wurde der erste Bounce verkauft, sofern der Verkaufsdruck anhielt.
+- Dieser Verkauf wurde bis zu den Overnight-Tiefs geführt.
+- Zog der Rücksetzer schärfer als erwartet und der Bounce blieb schwach, weil das Kaufen nicht anhielt, wurde dieser Bounce für einen Scalp verkauft.
+- Im Trend wird auf einen Rücksetzer gewartet, bevor eine Position eröffnet wird.
+- In einer Trading-Range liegen die Einstiege nahe den Extremen und nicht in der Mitte, und die Ziele bleiben bescheiden.
+- Erfolgreiche Trades in choppy Märkten waren selektiver, nahe den Rändern und kürzer gehalten.
+- Sie nutzten Ausbruch, Fehlausbruch oder die Rückkehr in die Range.
+- Handelsideen entstehen, indem Themen identifiziert werden, die über Sektoren oder Assetklassen hinweg gelten.
+- Das Kursziel steht zu Beginn, damit das Gewinnpotenzial den akzeptierten Verlust übersteigt.
+- Die Größe riskiert einen festen, kleinen Prozentsatz des Portfoliowerts auf die Idee.
+- Längerfristige Trades werden auf Rücksetzern aufgestockt, nachdem sie in die richtige Richtung gelaufen sind und profitabel bleiben.
+- Vor der Eröffnung wird ein recherchiertes Setup und seine Ausführung visualisiert.
 
 ## Risiken und Grenzen
 

@@ -37,6 +37,10 @@ aktualisiert: 2026-12-13
 - Die deutsche Zweijährige notierte zeitweise mit negativer Rendite. Der Text liest das so, dass die Leute ihren Banken nicht mehr vertrauten, aber damit rechneten, Deutschland werde das Geld im Fall eines Euro-Zusammenbruchs decken und notfalls D-Mark ausgeben.
 - Verbessert sich die relative Stärke der Basiskonsumgüter, verlieren die Anleger Vertrauen, weil diese defensiven Aktien den Markt schlagen.
 - Besorgte Anleger gehen in Nahrungsmittel und Basiskonsumgüter, weil geringe Zyklizität, bessere Dividenden, beständiges Gewinn- und Dividendenwachstum und solide Bilanzen die Erträge verlässlicher machen als bei zyklischen Minenaktien.
+- Sehen Bond-Trader die Flucht in die Sicherheit, lässt sich daraus Verkauf von Aktien antizipieren.
+- In Phasen hoher Risikoaversion meiden Trader oft Aktien und suchen die wahrgenommene Sicherheit von Anleihen und Gold.
+- Aktien, Festzins und Gold handeln in diesen Phasen hoch korreliert miteinander.
+- Statt über drei Märkte gestreut zu sein, ist das Kapital dann faktisch in einem Markt konzentriert.
 
 ## Funktionsweise
 
@@ -46,6 +50,7 @@ aktualisiert: 2026-12-13
 
 ## Anwendung im Trading
 
+- Die verwandte Sicht prüft, ob ein breites Fixed-Income-Rally läuft oder ob sich die Zinskurve versteilt oder abflacht, damit man nicht in einer einzigen Denkweise eingeschlossen bleibt.
 
 ## Regeln und Kriterien
 

@@ -261,6 +261,49 @@ aktualisiert: 2026-12-13
 - Nur weil ein Vermögenswert über- oder unterbewertet ist, ist es nicht notwendig klug, die Fehlbewertung auszunutzen. Versteht der Derivatemarkt die Fehlbewertung des Basiswerts vollständig, hat das Derivat keinen besonderen Vorteil.
 - Unterbewertet der Markt die Derivate auf ein bereits fehlbewertetes Papier oder eine Gruppe von Papieren, sind die Chancen für den Derivateanleger sehr günstig. Er nutzt die doppelte Hebelwirkung zweier Fehlbewertungen. Solche Lagen entstehen nicht oft, können aber besonders profitabel sein und zu außerordentlichen Gewinnen führen.
 - Graham und Dodd: Die Analyse führt nur im Ausnahmefall zu einem positiven Schluss. Deshalb müssen viele Titel geprüft werden, bevor einer echte Möglichkeiten bietet. Der praktische Weg ist vor allem harte und systematische Arbeit.
+- Als eigener Trading-Coach versucht man zu ändern, wie man Muster von Risiko und Belohnung sowie von Angebot und Nachfrage erkennt und danach handelt.
+- Kleine Verlusttrades zu halten und die wenigen Home Runs zu treffen, erzeugt über die lange Frist oft die Profitabilität.
+- Viele Probleme von Tradern zeigen sich darin, wie sie Gelegenheit handhaben, nicht darin, wie sie Verlust handhaben.
+- Steenbarger zielt auf eine positive risikoadjustierte Rendite: nach Handelskosten mehr als den risikolosen Satz verdienen und dabei weniger als diesen Kapitalanteil riskieren.
+- Er wäre sehr zufrieden, im Schnitt ein Prozent Portfoliorendite im Monat zu erzielen und dabei deutlich weniger als diesen Anteil zu riskieren.
+- Der Fokus auf risikoadjustierte Renditen statt nur auf absolute Profitabilität verbindet Prozess- und Ergebnisziele.
+- Beim Nachkauf wird das Chance-Risiko des Zusatzstücks und der Gesamtposition zum neuen durchschnittlichen Kaufpreis kalibriert; der Zusatz bleibt so klein, dass er Profitabilität und Risiko nicht dramatisch verändert.
+- Risiko und Belohnung sind proportional. Große Gewinne anzustreben bringt unausweichlich große Drawdowns. Der Schlüssel ist, innerhalb der eigenen Risikotoleranz zu handeln, damit die Schwankungen nicht ändern, wie man Märkte sieht und Entscheidungen trifft.
+- Jede unveränderliche Menge von Regeln für Stops, Ziele und Positionsgröße, die die Marktvolatilität nicht berücksichtigt und nicht anpasst, erzeugt bei Volatilitätswechseln stark unterschiedliche Ergebnisse.
+- Für den aktiven Trader bleibt nichts dem Zufall: wo Gelegenheit gesucht, wo zurückgelehnt, wo Gewinn genommen und wo Verlust begrenzt wird, ist vorher geplant. Bei Erschöpfung werden Risiko und Belohnung nicht mehr kalibriert.
+- Erschöpft fällt man auf einfache Heuristiken zurück und steigt anhand von Chartmustern oder Kursniveaus ein, denen ein echter Chance-Risiko-Edge fehlen kann.
+- Ein Trader, der nur einen kleinen Teil des Kontos auf einen Trade riskiert, kann beim Gesamtplan bleiben, weil weder ein akuter Bedarf besteht, dass diese Position aufgeht, noch eine akute Bedrohung, wenn sie scheitert.
+- Feste Stops, die näher am Einstieg liegen als die Kursziele, sollen ein günstiges Chance-Risiko-Profil jedes Trades sichern.
+- Wer Gewinne vorzeitig stoppt, verkleinert den Belohnungsteil des Chance-Risiko-Profils. Über die Zeit werden die Gewinner dann nicht viel größer als die Verlierer, manchmal kleiner, und der Erfolg bleibt aus.
+- Auch wenn das Chance-Risiko-Bild günstig bleibt, setzt ein Trade, der weiter gelaufen ist, mehr Buchgewinn künftigem Risiko aus.
+- Eine neue Routine schreibt das Chance-Risiko-Verhältnis jedes Trades ausdrücklich auf, bevor die Order gelegt wird. Anlass war, dass bei kleinen Trades größere Punktverluste hingenommen wurden als bei großen, weil die Stop-Losses dort weniger wachsam gesetzt und gehalten wurden.
+- Trades aus Angst, eine Bewegung zu verpassen, ersetzen ein günstiges Chance-Risiko-Profil der Idee.
+- Selbst ein Edge von 60 zu 40 je Trade erzeugt über die Zeit Serien aufeinanderfolgender Verlusttrades oder Verlusttage.
+- Gut handeln heißt, Setups mit nachgewiesenem Edge zu nehmen, Positionen passend zu bemessen und das Risiko der Trades zu führen, auch wenn die Trades dagegenlaufen.
+- Handelserfahrungen, die dem Übertragungsskript nicht folgen, entstehen, indem das Risiko begrenzt wird, Trades nur bei günstigem Chance-Risiko-Verhältnis ausgeführt werden und die Setups auf klare, geprüfte Muster beschränkt bleiben.
+- Ist die Position richtig bemessen und das Chance-Risiko in der Platzierung von Stops und Zielen angemessen, tritt eines von zwei Dingen ein: das Ziel wird erreicht und das Geld verdient, oder der Ausstieg erfolgt am vorbestimmten Niveau. Keines von beiden ist katastrophal.
+- Abweichend vom alten Muster entsteht damit eine Lage, in der man entweder Geld verdient oder am eigenen Erleben sieht, dass der Verlust nicht so schlimm und nichts zu fürchten war. Diese zweite Erfahrung ist in mancher Hinsicht die hilfreichere, weil sie Vertrauen und Meisterschaft erzeugt.
+- Ein Trade mit sehr günstigem Chance-Risiko, der am vorab gesetzten Stop ausgestoppt und später mit Gewinn wieder aufgenommen wird, gilt als sehr positive Handelsphase.
+- Das Journal isoliert dabei die Gedanken, die Verluste klein und den Handel flexibel hielten.
+- Es ist schwer, sich von Märkten gestresst zu fühlen, wenn das eigene Risiko unter Kontrolle ist.
+- Ein guter Preis ist wichtiger als die Beteiligung an jeder Bewegung.
+- Wer aus Angst vor einem schnellen Markt vorzeitig aussteigt, verwaltet Emotionen und nicht Kapital.
+- Die Erleichterung, draußen zu sein, wiegt dann objektive Überlegungen zu Chance und Risiko auf.
+- Unter Zeitdruck oder Ärger entstehen eher impulsive Trades auf die jüngste Preisaktion, oft mit schlechtem Chance-Risiko, und sie sind eher Verlierer als Gewinner.
+- Es zählt nicht, wie viel verdient wird, sondern wie viel je übernommener Risikoeinheit.
+- Gute risikoadjustierte Renditen halten eher in der Leistungszone als extreme Renditemuster, auch bei gleichem Endertrag.
+- Seit der Autor ab 2004 jeden Trade auf Risiko und Ertrag kalibrierte, hatte er größere Profitabilität bei kleineren Drawdowns.
+- Dieselbe Idee endet bei dem einen Trader in einem schnellen kleinen Gewinn aus Angst um den Buchgewinn und bei dem anderen in großen Gewinnen, weil er auf dem Rücksetzer aufstockt.
+- Wer das Risiko kontrolliert, kontrolliert die emotionalen Reaktionen, und mit wenig auf dem Spiel ist Panik schwer.
+- Gute Ausführung verlangt einen Einstieg, bei dem der Geldbetrag, der bei einem falschen Trade bis zum Stop verloren würde, kleiner ist als der Betrag, der bei Erreichen des Ziels gewonnen würde.
+- Wer durchgehend zwei Dollar riskiert, um einen zu machen, tut sich auf lange Sicht schwer, Geld zu verdienen.
+- Wer einen Dollar riskiert, um zwei oder mehr zu machen, kann in weniger als der Hälfte der Fälle richtig liegen und trotzdem im Plus enden.
+- Gute Ausführung kalibriert das Risiko als Funktion der erwarteten Belohnung und hält das Risiko bekannt und niedriger als die mögliche Belohnung.
+- Hitze ist die adverse Preisbewegung, während man im Trade ist. Viel Hitze für einen kleinen Geldbetrag sucht das Unglück; bei guter Ausführung ist die Hitze relativ klein im Vergleich zur Größe der Gewinne.
+- Rob Hanna baute eigene Scans und konzentrierte sich auf Trades mit dem besten Chance-Risiko; jeden möglichen Trade notierte er mit dem Trigger-Preis für den nächsten Handelstag.
+- Mike Bellafiore hat aus den Aufzeichnungen seiner Trades Stellen isoliert, an denen das Aufstocken ein günstiges Chance-Risiko bot, und daraus eine Liste When to Add Size gemacht; dort keine Größe aufzustocken hält er für unverantwortlich.
+- Sein Vertrauen, an genau diesen gelisteten Stellen Größe aufzustocken, kam aus den Trading-Tapes, nicht aus dem Gefühl im laufenden Trade.
+- Verhalten sich Märkte historisch abnormal, können die üblichen Methoden ihre üblichen Ergebnisse verfehlen; solche Lagen bringen außergewöhnliche Risiken und außergewöhnliche Chancen, und der Handel ist dann abzuschalten.
 
 ## Funktionsweise
 
@@ -385,6 +428,31 @@ aktualisiert: 2026-12-13
 - Es ist solider, spekulative vorrangige Titel wie Stammaktien mit begrenzten Ansprüchen zu behandeln als wie eine minderwertige Art von Senior-Papier.
 - Zu einem Preis kann jedes Wertpapier eine geeignete Anlage sein, aber keines ist allein kraft seiner Form sicher.
 - Für den ungeschulten Käufer gilt, auf keinen Bedingungen Geld in ein Unternehmen geringer Güte zu legen. Für den Analysten gilt, dass nahezu jedes Papier in einer Preisspanne billig und in einer anderen teuer sein kann.
+- Das Risiko je Trade soll deutlich kleiner sein als das Belohnungspotenzial, das in den Gewinnzielen angelegt ist.
+- Der Betrag, den man an einem Tag zu verlieren bereit ist, soll ein Bruchteil des Geldes sein, das man an den besten Tagen verdient.
+- Bei häufigem Handel darf ein einzelner Tradeverlust nicht verhindern, am Tag Geld zu verdienen, und ein einzelner Tagesverlust darf nicht so groß sein, dass die Woche nicht mehr profitabel werden kann.
+- Vor dem Einstieg bei Unbehagen wird geprüft, ob die Idee mit dem Markttrend läuft, sich mit günstigem Verhältnis von Belohnung zu Risiko ausführen lässt, ein früher erfolgreich gehandeltes Muster ist und in einer Umgebung mit genug Volumen und Volatilität auftritt.
+- Bei bescheidener Volatilität über die letzten 20 Tage liegen die Stops näher am Einstieg und die Gewinnziele eng, und Gewinne werden aggressiver und opportunistischer mitgenommen.
+- Bei expandierender Volatilität über die letzten 20 Tage werden die Stops weiter, die Gewinnziele höher und die Größe angepasst, und die Trades dürfen mehr atmen. Oft gibt es mehrere Kursziele: Teilgewinn am ersten Ziel, der Rest zum weiteren zweiten Ziel.
+- A-Trades liegen klar im Sweet Spot, B-Trades sind gute, beständige Gewinner, C-Trades sind randständig und spekulativ außerhalb des eigenen Bereichs. Die relative Größe sucht die größte Belohnung in den Sweet Spots und das geringste Risiko beim Außenpitch.
+- In Slumps wird auf A-Trades zurückgeschnitten. Laufen die A-Trades nicht, wird die Größe gekürzt und Märkte sowie Trends werden neu bewertet.
+- Eine Regel lautet, nie einen Trade einzugehen, ohne zuerst das Risiko am Stop-Loss-Niveau und die Belohnung am Gewinnziel zu messen und ein Verhältnis von Belohnung zu Risiko von 2:1 oder besser zu haben. Das bremst den Trader, der spät in einer Bewegung aufspringen will.
+- Regeln für den Selbstcheck betreffen auch die Positionsgröße, die Verlustgrenzen je Trade, Tag und Woche, das Aufstocken, wann der Handel stoppt oder Größe und Risiko begrenzt oder erhöht werden, Ein- und Ausstieg, die Vorbereitung von Tag und Woche und die Diversifikation. Nicht alle gelten für jeden Trader.
+- Der Einstiegspreis wird so gesetzt, dass das Chance-Risiko günstig ist.
+- Gehandelt wird nur, wenn die Marktaktion zu den eigenen Parametern passt: der Markt muss zum Trader kommen.
+- Gewartet wird auf den ersten Rücksetzer Richtung null im NYSE-TICK, und eingestiegen wird auf dem nächsten Bounce nur, wenn dieses Niveau hält.
+- Long wird nicht bei hohem NYSE-TICK eingegangen, und der Markt wird nicht bei niedrigen NYSE-TICK-Werten verkauft.
+- Indem der Markt zum Trader kommen musste, nahm der Autor weniger Hitze auf die Trades und maximierte die Gewinne.
+- Im positiven Journal ist die Qualität der Einstiege eine eigene Kategorie: günstiges Chance-Risiko und wenig Hitze je Trade.
+- Der junge Trader hatte gelernt, auf gute Einstiegspunkte zu warten, Verlusttrades zu schneiden und Gewinntrades bis zum Ziel laufen zu lassen, bevor die Größe sprunghaft erhöht wurde.
+- Das Kursziel wird zu Beginn des Trades gesetzt, sodass das Gewinnpotenzial den Verlust übersteigt, den man zu nehmen bereit ist.
+- Die Größe wird so gewählt, dass ein fester, kleiner Prozentsatz des Portfoliowerts auf die Idee riskiert wird.
+- Längerfristige Trades werden auf Rücksetzern aufgestockt, nachdem sie in die richtige Richtung gelaufen sind und profitabel bleiben.
+- Ausgestiegen wird am geplanten Stop oder am bezeichneten Gewinnziel.
+- Diese Regeln werden in der Konfrontationsübung konkret und wiederholt geprobt, auch unter vorgestellten Stresslagen.
+- Jedes Stück, das einem Trade hinzugefügt wird, braucht eine eigene Bewertung von Chance und Risiko.
+- Im Aufwärtstrend liegen die Rücksetzer auf sukzessive höheren Preisen; nach dem Rücksetzer zuzukaufen gibt Gewinnpotenzial bis zum vorherigen Hoch und ein günstiges Verhältnis für das neue Stück.
+- Psychologisch heißt gute Ausführung Geduld: Ideen, die am Ende profitabel gewesen wären, werden ausgelassen, und nur Gelegenheiten mit klar günstigen Chancen und günstigen erwarteten Renditen werden genommen.
 
 ## Risiken und Grenzen
 
@@ -417,6 +485,10 @@ aktualisiert: 2026-12-13
 - Ein bullisch verzerrter Ratio-Spread, bei Basis 101, zehn Wochen, Volatilität 30 Prozent und zur Vereinheitlichung Zins 0, kauft 2 Juni-100-Calls mit Delta 56 und verkauft 3 Juni-110-Calls mit Delta 28, Gesamtdelta plus 28. Steigt der Markt auf 130 oder 140, gehen beide Calls tief ins Geld, die Deltas gegen 100, und das Delta der Position wird minus 100. Die Volatilitätseigenschaft überwiegt dann die bullische Richtung.
 - Der bullische Backspread kauft 3 Juni-110-Calls mit Delta 28 und verkauft 1 Juni-100-Call mit Delta 56, anfangs Delta plus 28. Vergeht Zeit ohne Bewegung, laufen die Deltas von 50 weg. Steigt das Delta des 100-Calls auf 70 und fällt das des 110-Calls auf 15, wird das Positionsdelta minus 25. Zu hoch geschätzte Volatilität und zu langsame Bewegung drehen das anfangs positive Delta ins Negative.
 - Den Theoretical Edge allein zu vergrößern reicht nicht. Spread 2 von der Originalgröße 10 mal 20 auf 50 mal 100 zu verfünffachen hebt den Edge von 1,80 auf 9,00 und wäre danach scheinbar besser als Spread 1 mit 6,65 und Spread 3 mit 0,60.
+- Ein sehr großer Gewinn auf einem einzelnen Trade ist oft die Folge, eine volatile Position zu aggressiv bemessen zu haben, und steht dann für schlecht gemanagtes Risiko.
+- 1.000 Aktien einer Small-Cap-Tech-Firma können sich stark von 1.000 Aktien eines Dow-Titels unterscheiden, auch bei gleichem Preis. Das höhere Beta lässt Gewinne und Verluste des Tech-Trades die des Large-Cap-Trades überragen.
+- Eine gefälschte Zone entsteht, wenn große Wetten auf Ideen gesetzt werden, um Interesse zu erzwingen. Das setzt übergroßen Verlusten und potenziellem Ruin aus. Nach der Gewöhnung an ein Risikoniveau braucht es ein höheres, um Aufmerksamkeit zu greifen, wie bei einer Sucht eine höhere Dosis.
+- Wer den heutigen Trade braucht, um morgen Essen und Obdach zu zahlen, hat keine Zone. Angst übernimmt, sobald Gewinne bedroht sind.
 
 ## Beispiele
 
@@ -483,6 +555,16 @@ aktualisiert: 2026-12-13
 - Die AES 10,25-Prozent Senior Subordinated Notes handelten Mitte 2002 bis auf 15 Cent je Dollar. Die laufende Rendite lag nahe 66 Prozent. Die Anleihen verpassten keine Zahlung und wurden innerhalb eines Jahres nach dem Tief zum Nennwert gekündigt.
 - Management Assistance Liquidating Trust notierte bei 2 Dollar und war 4 Dollar wert, und die Gesellschaft war verpflichtet, die Erlöse aus dem Verkauf der Vermögenswerte an die Aktionäre auszuschütten. Gentiva-Stammaktien, eine Abspaltung aus einer Fusion, notierten bei etwa einem Drittel ihres Working Capitals. Executive Life Muni GICs notierten bei 25 Cent je Dollar, nachdem ein erstinstanzliches Urteil in der Berufung als ohne Grundlage in Recht oder Vernunft bezeichnet worden war. Public Service of New Hampshire 18-Prozent-Zweithypothekenanleihen notierten zum Nennwert.
 - Eine Box aus Kauf der 35er Calls, Verkauf der 40er Calls, Kauf der 40er Puts und Verkauf der 35er Puts ist bei Verfall immer 5 Dollar wert. Kann man sie für 4,50 Dollar kaufen, sind das garantierte 11 Prozent in weniger als sechs Monaten, weil die liquidesten Kontrakte nahe Verfälle haben. Manchmal ist dieser Kaufpreis erreichbar.
+- Im ES-Beispiel widerlegte der Markt die Idee nicht. Der kurze Anstieg durch ein Buy-Programm war die Gelegenheit, eine zweite Einheit hinzuzufügen und einen Home Run bis zum ursprünglichen Kursziel zu treffen, statt einen kleinen Gewinn mitzunehmen.
+- Steuerfreie Anleihen wurden als Anlage gehalten, nicht als Kurzfristtrade, weil ihre Renditen über die entsprechenden Renditen steuerbarer Treasuries und Einlagenzertifikate gestiegen waren und über die Zeit attraktive laufende Erträge plus mögliche Kursgewinne erwartet wurden, wenn die steuerfreien Renditen sich anglichen. Die Position war weniger als 10 Prozent der Ersparnisse, der Rest lag diversifiziert in anderen Anlagen.
+- Die Wahl zwischen einem sicheren Gewinn von 1.000 Dollar und einer 75-Prozent-Chance auf 1.500 Dollar bei einer 25-Prozent-Chance auf 500 Dollar bringt über die Zeit mehr Geld, wenn die Chance genommen wird. Im Einzelfall wird oft der sichere Gewinn vorgezogen, für den Seelenfrieden ebenso wie für die Gesamtrentabilität.
+- Kauf bei 49 Dollar, Stop bei 48 Dollar und Ziel 51 Dollar, also ein Punkt Risiko für zwei Punkte Ziel, nachdem zwei Verkaufswellen die Aktie auf 48 Dollar gedrückt haben, über dem Tief des Vortags von 47,50 Dollar, und eine für den Sektor günstige Nachricht kommt.
+- Liegt der Kurs bei derselben Nachricht schon bei 50 Dollar, stehen zwei Punkte möglicher Verlust einem Punkt Zielgewinn gegenüber; die Idee ist dieselbe, die Ausführung nicht.
+- Trader A gewinnt auf 48 Prozent der Trades bei einem Größenverhältnis von Gewinnern zu Verlierern von 0,90, Trader B auf 52 Prozent bei 1,10. Die durchschnittliche Größe der Gewinntage ist 100 Dollar auf einem Portfolio von 20.000 Dollar, etwa 50 Basispunkte Tagesvariation.
+- Über 100 Tage und je zehn Läufe von Carstens' P/L Forecaster verliert A im Schnitt rund 3 Prozent und ist in keinem Lauf profitabel, B gewinnt rund 3 Prozent und verliert in keinem Lauf.
+- Mit einem ES-Kontrakt werden aus den rund 3 Prozent in 100 Tagen etwa 7,5 Prozent pro Jahr vor Kommissionen und sonstigen Kosten, auf 250 Handelstage gerechnet.
+- Drei Kontrakte heben die Tagesvariation auf 1,5 Prozent, die durchschnittliche Gewinngröße auf 300 Dollar und die Jahresrendite auf über 20 Prozent, die sichtbaren Peak-to-Trough-Drawdowns von 700 bis 800 Dollar mal drei aber auf 12 Prozent.
+- Zehn Kontrakte versprechen etwa 75 Prozent im Jahr und Drawdowns von mehr als 40 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

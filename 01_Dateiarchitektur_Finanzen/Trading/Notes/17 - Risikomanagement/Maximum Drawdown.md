@@ -134,6 +134,20 @@ aktualisiert: 2026-12-13
 - Die schlimmste Kette von Verlusten von einem bestimmten Open-Equity-Hoch heißt größter Drawdown.
 - Die Größe des Drawdowns bleibt wichtig, auch wenn das System wirklich profitabel ist.
 - Wer nicht genug Kapital vorhält, um die schlimmste Verlustserie der Testperiode zu überleben, kann mit einem bewährten System das ganze Kapital verlieren.
+- Wer die Ergebnisse eng verfolgt, kennt die typischen Slumps und Drawdowns, ihre Dauer und ihre Tiefe. Dieses Wissen und die Akzeptanz, dass sie ab und zu entstehen, nehmen ihnen den Bedrohungswert.
+- Große Gewinne anzustreben bringt unausweichlich große Drawdowns.
+- Einen Slump im Entstehen zu erkennen, den Handel zurückzufahren und die Vorbereitung zu erhöhen, minimiert Drawdowns.
+- Erhebliche Verluste entstehen allein daraus, in gesunkener Kurzfristvolatilität die weiten Ziele der hohen Volatilität zu behalten und aus Frustration die Position zu verdoppeln, während die Gelegenheit austrocknet. Im Mai 2008 war die mediane 30-Minuten-Spanne mit 0,28 Prozent nur halb so groß wie die 0,60 Prozent im Januar.
+- Wiederholte normale Drawdowns, auf die später neue Equity-Hochs folgen, sind von katastrophalen Drawdowns zu unterscheiden. Wer Erstere durchlebt hat, hat bei normalen Performance-Rücksetzern nichts zu fürchten.
+- Katastrophale Drawdowns entstehen, wenn nach einer Verlustserie aus Frustration mehr und größer gehandelt wird, also maximales Risiko bei der geringsten Klarheit über den Markt.
+- Erfahrene Trader fassen einen Rückstand von 5 Prozent auf das Jahr als Anlass, das Risiko zu kürzen.
+- Bei gleichen Serien von Verlusttagen werden die Drawdowns größer, wenn diese Läufe je 2 Prozent betragen, als wenn sie je 0,5 Prozent betragen.
+- Ein Ziel, die Gesamtdrawdowns des Portfolios unter 10 Prozent zu halten, schließt durchschnittliche tägliche Schwankungen von 2 Prozent aus.
+- Dieselbe Grenze unter 10 Prozent schließt die Erwartung aus, 50 Prozent oder mehr pro Jahr zu machen, weil Risiko und Ertrag proportional bleiben.
+- Die durchschnittlichen Größen und Dauern der Drawdowns und die Streuung um diese Mittel machen Abweichungen von der Norm erkennbar, bevor Underperformance große Drawdowns erzeugt.
+- Die historisch typischen Verlustperioden des eigenen Handels kalibrieren die tägliche Variabilität, die toleriert werden soll.
+- Die kleine konsistente Kante erzeugt große Verluste, wenn das Risiko extrem hochgefahren wird.
+- Der P/L Forecaster soll mit den eigenen Daten so benutzt werden, dass das Niveau von Risiko, Ertrag und Drawdown den Handel finanziell lohnt, ohne einen mit den Schwankungen zu überwältigen.
 
 ## Funktionsweise
 
@@ -209,6 +223,9 @@ aktualisiert: 2026-12-13
 - Im marktneutralen Beispiel, Kauf von IGE und Leerverkauf eines gleich großen Dollarbetrags SPY vom Schluss des 26. November 2001 bis zum Schluss des 14. November 2007, beträgt der Maximum Drawdown etwa 0,1053, also 10,53 Prozent.
 - Abbildung 3.1 zeigt diesen Maximum Drawdown von 10,53 Prozent an der Kurve der kumulierten Renditen, zusammen mit einer maximalen Drawdown-Dauer von 497 Handelstagen.
 - Der größte historische Tagesverlust des S&P 500 liegt bei etwa 20,47 Prozent am 19. Oktober 1987. Bei höchstens 20 Prozent erträglichem Tages-Drawdown auf das Eigenkapital ist der Hebel etwa 1. Half-Kelly von 1,26 hätte diesen Tag nicht überstanden.
+- In den Szenarien für Trader B mit einem ES-Kontrakt auf 20.000 Dollar, 52 Prozent Gewinntrades und einem Größenverhältnis von 1,10 waren Peak-to-Trough-Drawdowns von 700 bis 800 Dollar sichtbar.
+- Werden diese Drawdowns mit dem Faktor drei multipliziert, weil drei Kontrakte gehandelt werden, entstehen Drawdowns von 12 Prozent des Kontos.
+- Mit zehn Kontrakten wirken mögliche Drawdowns von mehr als 40 Prozent drückend, obwohl die mögliche Jahresrendite von 75 Prozent fantastisch aussieht.
 
 ## Unterschiedliche Quellenpositionen
 

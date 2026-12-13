@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Konsistenz
@@ -29,6 +29,41 @@ aktualisiert: 2026-12-01
 - Beharrlichkeit bei selbst relativ bescheidenen Renditen ist für das Aufzinsen des Nettovermögens von größter Bedeutung. Ein einzelner großer Verlust kann viele Jahre Erfolg auf einmal zerstören.
 - Alles, was ein Anleger tun kann, ist einem durchgehend disziplinierten und strengen Ansatz zu folgen. Über die Zeit kommen die Renditen. Renditen sind keine direkte Funktion von Arbeitsdauer oder Wunsch.
 - Langfristig funktioniert der Value-Ansatz so erfolgreich, dass wenige, wenn überhaupt welche, seiner Vertreter ihn je aufgeben, auch wenn die Performance über lange Überbewertung schlecht oder entsetzlich sein kann. Die größte Herausforderung ist, die nötige Disziplin zu halten.
+- Der Feind der Veränderung ist der Rückfall. Neue Muster so oft wiederholen, dass sie natürlich werden. Wird die Veränderung konsistent genug ausgeführt, wird sie die eigene.
+- Jede Veränderung, die es wert ist verfolgt zu werden, ist wert, 30-mal in 30 Tagen wiederholt zu werden.
+- In den Anonymen Alkoholikern besucht ein verpflichtetes neues Mitglied 90 Meetings in 90 Tagen. Der Slogan lautet, den Körper hineinbringen, der Geist werde folgen.
+- Erfolgreiches Coaching heißt, am Aufrechterhalten von Veränderungen so hart zu arbeiten wie am Anstoßen.
+- Nach der ersten gewünschten Änderung nicht nachlassen, sondern die Anstrengung verdoppeln. Fortschritt soll die Motivation verdoppeln, nicht die schlechten Gewohnheiten vom Haken lassen.
+- Die besten Trader haben Selbstverbesserung zur Lebensweise gemacht, im Arbeitsleben, in der körperlichen Fitness und in der Freizeit. Wird Veränderung zum Lebensstil, wird Selbstcoaching zur Lebensphilosophie und zum organisierenden Prinzip, nicht nur zu einer einzelnen Tätigkeit am Tag oder in der Woche.
+- Wirksame Tagesziele betonen, gut zu handeln, nicht Unmengen Geld zu machen. Trader auf kurzer Zeitebene kontrollieren das Ergebnis nicht vollständig: gute Entscheidungen mit den Odds auf ihrer Seite können verlieren, wenn der Markt anomal läuft. Kontrollierbar ist der Prozess des Entscheidens und Umsetzens.
+- Wird ein Ziel nicht Tag für Tag über mindestens mehrere Wochen bearbeitet, werden die neuen Muster kaum zu positiven Gewohnheiten. Höchstens etwa drei Ziele gleichzeitig mit gleichbleibender Intensität, oft weniger.
+- Wer von Tag zu Tag das Ziel wechselt, etwa Positionsgröße, dann Emotionskontrolle, dann schnellere Verlustrealisierung, sammelt nichts an. Lernen braucht viele Versuche und unmittelbares Feedback über eine konzentrierte Zeit.
+- Gute und schlechte Tage werden über den Prozess definiert, nicht nur über Gewinn und Verlust. Auch mit einem Edge von 60 zu 40 je Trade gibt es Serien von Verlusttrades oder Verlusttagen. In einer Flaute bleiben Stärken sichtbar, und im Gewinn bleiben Fehler erkennbar.
+- Der Maßstab des Selbstcoachings ist, wie hart am Handel gearbeitet wird, während Geld verdient wird. Gerade dann sollen die Stärken maximal bewusst sein. Bescheiden zu verdienen, wenn man den Markt klar sieht, sichert schlechte Renditen, sobald man ihn schlechter sieht.
+- Bei vielen Tradern tragen die relativ wenigen großen Gewinne aus den besten Handelsphasen am meisten zur Gesamtprofitabilität bei.
+- Die besten Trader, mit denen der Autor gearbeitet hat, waren stetige Hochverdiener mit sehr verschiedenen Stilen. Gemeinsam war der intensive Wettbewerb gegen Peers, gegen den Markt und vor allem gegen sich selbst. Der Stolz kommt aus dem Besserwerden, nicht nur aus dem Geld, und hält sie im Spiel, lange nachdem sie hätten aufhören können.
+- Weniger erfolgreiche Trader handeln, um nicht zu verlieren und den Job zu behalten. Sie wollen gut abschneiden, nicht ihr Bestes sein. Der Drang zur Selbstverbesserung ist vom Wunsch, Geld zu machen, verschieden und weit seltener.
+- Ein Hauptziel des Selbstcoachings ist, positive Handelsweisen zu Gewohnheiten zu machen, sodass das Richtige automatisch geschieht. Die Kraft, die auf das Erzwingen des Tuns geht, fehlt sonst den Märkten. Automatisch kann die Konzentration auf feine Verschiebungen von Angebot und Nachfrage gehen.
+- Regeln sind die Brücke von neuen Verhaltensmustern zu erworbenen Gewohnheiten. Sie werden explizit gemacht und mental geprobt, halten alte Muster in Schach und ermöglichen die neuen Handlungen.
+- Soziale Regeln werden befolgt, ohne an sie zu denken, weil das richtige Verhalten so oft wiederholt und die Regeln so gründlich internalisiert wurden. Das ist das Ziel bei Handelsregeln.
+- Handel ist besonders schwer, weil die normale menschliche Reaktion selten die ist, die Geld verdient. Die offensichtliche Strategie scheitert, weil sie offensichtlich ist.
+- Zeiträume, die auf einen Monat, eine Woche und einen Tag gestiegen waren, wirken als Aufwärtstrend, Zeiträume, die über alle drei gefallen waren, als Abwärtstrend. Wer nach den Anstiegen kaufte, hätte deutlich schlechter abgeschnitten als die Marktdurchschnitte. Wer nach den Rückgängen verkaufte, hätte erheblich Geld verloren. Ist der Trend leicht erkennbar, sind Momentum- und Trendfolger schon an Bord und drängen beim Umschwung hinaus.
+- Setup-Kriterien, die nicht als feste und mental geprobte Regeln stehen, werden verletzt, aus Angst eine Gewinnchance zu verpassen oder aus Risikoaversion nach Verlusten. Als Regeln ist der Handel nicht notwendig mechanisch, aber viel konsistenter. Der inkonsistente Trader ist meist der mit den lockersten Regeln.
+- Eine gute Regel trägt die Folgen des Bruchs und den Nutzen des Einhaltens. Wer denkt, damit durchzukommen, entleert sie zu Worten und guten Vorsätzen. Die besten Regeln fühlen sich an wie ein Muss, nicht wie ein Sollen, und spiegeln die besten Praktiken.
+- Die meisten Trader haben viele lockere Leitlinien und wenige feste Regeln. Eine nie formulierte Disziplin lässt sich nicht befolgen. Regeln sind keine Zwangsjacken; sie machen frei, das Beste zu sein.
+- Der größte Feind des Coachings ist der Rückfall. Alte Muster sind überlernt und füllen die Lücke, wenn die Änderung nicht gehalten wird. In der Zwischenphase bestehen alte und neue Muster nebeneinander, und Rückfall ist die Norm, nicht notwendig ein Scheitern.
+- Nur wenn neue Verhaltensweisen viele Male in vielen Kontexten wiederholt wurden, werden sie automatisch. Besser ein oder zwei Änderungen über Wochen und Monate als viele Änderungen in kurzer Zeit. Dann braucht es keine Motivation mehr; die Ziele sind Gewohnheiten.
+- Der häufigste Grund, warum fähige Trader sich nicht höher coachen, ist, dass sie Änderungen anstoßen und nicht durchhalten. Sobald es besser wird, lassen sie nach. Eine positive Erfahrung soll weitere motivieren, nicht Selbstzufriedenheit auslösen.
+- Working-through heißt, die ersten Veränderungen über viele Situationen zu wiederholen. Wiederholung wirkt gegen Rückfall und zementiert neue, reife Umgangsweisen mit den Kernkonflikten.
+- Nicht eine einzelne korrigierende emotionale Erfahrung, sondern viele solche Erfahrungen ermöglichen, ein neues Selbstgefühl zu verinnerlichen.
+- Der größte Erfolg entsteht, wenn alte Muster täglich unterbrochen und neue täglich gelebt werden, mit dem aktiven Feedback der Menschen, mit denen man arbeitet.
+- Die Arbeit gehört in den täglichen Tradingplan, sodass an jedem einzelnen Tag korrigierende emotionale Erfahrungen entstehen.
+- Die Schritte, die Fertigkeiten aufbauen, sind dieselben, die Identität konstruieren. Vom Anfänger über den kompetenten zum erfahrenen Trader ist eine Verwandlung des Selbst durch wiederholte positive Erfahrung.
+- Für ein erfolgreiches Handelsgeschäft braucht es keine große Kante, aber eine konsistente Kante.
+- Die größte Coaching-Aufgabe, sobald die Kante existiert, ist, sie konsistent auszunutzen, an jedem Tag und in jedem Trade.
+- Über eine Serie von 100 Tagen zeigt sich die Kante deutlich: in zehn simulierten Läufen ist der Trader mit kleiner negativer Kante nie profitabel und der mit kleiner positiver Kante nie im Verlust, obwohl einzelne Tage anders ausfallen können.
+- Eine relativ kleine Änderung von Marktbewegung, Ausführung oder Konzentration dreht eine bescheidene Gewinnkante in einen konsistenten Verlierer.
+- Die konsistente kleine Kante erzeugt bei bescheidenem Risiko keine große Rendite: aus rund 3 Prozent in 100 Tagen werden etwa 7,5 Prozent pro Jahr vor Kosten, bei einem ES-Kontrakt auf 20.000 Dollar.
 
 ## Funktionsweise
 
@@ -38,10 +73,20 @@ aktualisiert: 2026-12-01
 
 ## Anwendung im Trading
 
+- Ein tägliches Zeugnis benotet, wie die zu kultivierenden Verhaltensweisen umgesetzt wurden. Das Ziel sind gute Noten an jedem Tag, nicht nur gelegentlich die Zielmarke. Darüber zu schreiben, die Änderungen zu besprechen und sie an jedem Handelstag auszuführen, ist selbst die Wiederholung.
+- Ein zielorientiertes Muster als erste Tätigkeit des Tages baut Schwung. Trader hielten ihre Handelsziele besser, nachdem körperliches Training den Tag zielorientiert eröffnet hatte.
+- Checklisten-Zeugnisse der Regeltreue erden den Tag in den besten Praktiken. Getrackt werden können Positionsgröße, Verlustgrenzen je Trade, Tag und Woche, Aufstocken, Stoppen oder Begrenzen von Größe und Risiko, Erhöhen von Größe und Risiko, Ein- und Ausstieg, Vorbereitung von Tag und Woche und Diversifikation. Nicht alle gelten für jeden.
 
 ## Regeln und Kriterien
 
 - Ein fähiger Trader erzeugt praktisch an jedem Tag Einnahmen.
+- Wer gut handelt, ist das eine der besten Zeiten für Selbstcoaching. Das Ziel ist nicht, das Funktionierende zu ändern, sondern in der Anstrengung noch konsistenter zu werden.
+- Mehr von dem zu tun, was funktioniert, ist ein wertvolles Ziel. Es hilft, den Vorteil zu pressen, wenn man gut handelt. Sich auf den Lorbeeren auszuruhen, bringt Bequemlichkeit, aber nicht elitären Erfolg.
+- Die beste Zeit für Coaching ist, wenn man wirklich gut handelt und wenn man wirklich schlecht handelt.
+- Jedes Ziel braucht konkrete tägliche Tätigkeiten. Besseres Risikomanagement heißt, das Risiko jedes Trades zu führen. Ein besseres Mindset heißt, jeden Tag konkrete Übungen zu machen, um ruhig und fokussiert zu bleiben.
+- Einmal die Woche zum Coaching zu gehen, um sich tugendhaft zu fühlen, und es die nächsten sechs Tage zu vergessen, verändert das Verhalten nicht.
+- Eine einfache Regel, nur zu kaufen, wenn der Markt über eine Spanne X gefallen ist, funktioniert im breiten Aktienmarkt im Durchschnitt überraschend gut.
+- Eine andere Regel lautet, nie einzusteigen, ohne zuerst Stop-Loss und Gewinnziel gemessen zu haben und ein Verhältnis von Belohnung zu Risiko von 2:1 oder besser.
 
 ## Risiken und Grenzen
 

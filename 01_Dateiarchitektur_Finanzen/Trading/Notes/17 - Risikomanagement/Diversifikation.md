@@ -492,6 +492,34 @@ aktualisiert: 2026-12-13
 - Manche amerikanischen Anleger sichern jedes Fremdwährungsengagement in US-Dollar ab. Russo hält die Streuung der Währungsbestände für besser, weil Amerikaner bei den Gütern und Diensten, die sie kaufen, mehreren Währungen ausgesetzt sind.
 - Der Verlust des gesamten Kapitals bei einem bewährten, gut entworfenen System wird unter anderem dem Fehlen einer Diversifikation über mehrere Systeme zugleich zugeschrieben, neben dem Nichtbefolgen jedes Signals und zu wenig Kapital für die schlimmste Verlustserie der Testperiode.
 - Nicht alle Märkte bewegen sich ständig in dieselbe Richtung.
+- Diversifikation, im Leben und an den Märkten, senkt den Leistungsdruck und erlaubt, in das einzutauchen, was man tut.
+- Um eine einzelne Leistung am besten zu fokussieren, hilft es, über mehrere Leistungen diversifiziert zu sein. Wer als Vater, Partner und in einem Beruf eine gelingende Erfahrung hat, braucht nicht, dass Bücher sich verkaufen oder Trades Geld bringen. Diese emotionale Diversifikation erhält den Fokus auf Schreiben und Handel.
+- Alle psychologischen Eier in den Handels-Korb zu legen ist ein sicherer Weg, auszubrennen und aus der Leistungszone zu bleiben. Der Handel ist am besten eine von vielen erfüllenden Tätigkeiten, neben spirituellen, künstlerischen, sportlichen, sozialen und intellektuellen Interessen, Familie, Gemeinde und Hobbys.
+- Wenn das Leben in diesen Bereichen voll ist, lassen sich Hochs und Tiefs der Handelsleistung besser aushalten. Man braucht nicht, dass der Handel zu einem bestimmten Zeitpunkt funktioniert, und kann sich auf den Prozess konzentrieren.
+- Ein Trader hielt Diversifikation für unwichtig und wollte nur mit seinen Trades richtig liegen.
+- Sah er eine gute Idee in einem Sektor, kaufte er jeden Namen der Gruppe.
+- Die Aktien liefen korreliert.
+- Er wäre ähnlich gut gefahren, hätte er den Sektor-ETF gekauft und Kommissionen gespart.
+- Das Muster, eine großartige Idee müsse vollständig eingesetzt werden, ließ ihn einen großen Kapitalanteil auf eine einzige Idee riskieren.
+- Er redete sich ein, diversifiziert zu sein, weil er viele Namen hielt.
+- Ein Trade galt nur als Erfolg, wenn er ein großer Treffer war.
+- Auf jeden solchen Treffer kam ein erschütternder Verlust.
+- Das Muster, vollständig einsteigen zu müssen, um das Geld zurückzuholen, kostete emotional und finanziell.
+- Diversifikation erzeugt mehrere Gewinnquellen und schützt, wenn Märkte eine einzelne Idee oder ein einzelnes Muster in den Drawdown schieben.
+- Echte Diversifikation liegt nur vor, wenn die Renditen der Strategien nicht hoch korreliert sind; verschiedene Setups oder Märkte allein ergeben kein diversifiziertes Portfolio.
+- Ein Dow-Trade zusätzlich zu einem S&P-500-Trade fügt keinen eigenen Wert hinzu, analog zu Tee neben Kaffee, das das Angebot eines Cafés nicht wirklich streut.
+- Die Streuung soll einen unabhängigen und verlässlichen Einkommensstrom liefern: zieht eine Strategie, können unkorrelierte andere den Gewinnfluss tragen.
+- Diversifikation bleibt im eigenen Kompetenzbereich; Strategien, die nicht gut getestet und nicht als erfolgreich bekannt sind, erhöhen die Profitabilität nicht.
+- Fehlt die Unabhängigkeit, konzentriert sich das Kapital auf weniger Ideen, und das Risiko steigt, weil es effektiv in einer einzigen Strategie liegt.
+- Jeder Trader mit langer erfolgreicher Karriere, den Steenbarger gekannt hat, hat sich über die Zeit weiterentwickelt, weil Edges verschwinden und sich Trends, Teilnehmer, Themen, Volatilität und Risiko ändern.
+- Promoter behaupten Methoden, die in allen Märkten erfolgreich seien; Dokumentation solcher Erfolge hat Steenbarger nicht gesehen.
+- Diversifikation verlangt nicht, viele Märkte zu handeln; sie geht über den Zeitrahmen, länger und kürzer, über die Richtung, long und short, und über das Setup-Muster, Trend und Umkehr.
+- Das Risiko des Daytraders ist, sich in festen Meinungen über den Markt zu verfangen und die Trades in eine einzige Richtung zu verzerren.
+- Ist der Daytrader diversifiziert, sollen die Korrelationen der Renditen seiner verschiedenen Setups und die seriellen Korrelationen der Renditen unter den Trades sowie über die Tageszeiten über die Zeit relativ bescheiden sein.
+- Jeder Trade oder jede Art von Trade ist für den Daytrader im Sinn ein eigenes Produkt im Geschäftsmix.
+- Verschiedene Trades des Daytraders können in verschiedenen Aktien und Sektoren liegen.
+- Die besten Systementwickler entwickeln und handeln nicht nur ein einziges System, sondern testen und handeln fortlaufend neue Systeme als Teil eines diversifizierten Mix.
+- Das Geschäft auf einen einzigen Handelstyp, einen begrenzten Satz von Ideen oder Mustern, zu stützen, ist eine verwundbare Lage.
 
 ## Funktionsweise
 
@@ -506,6 +534,8 @@ aktualisiert: 2026-12-13
 - Ein Mehrfachindexmodell hat zwei Formen. Erstens werden die Renditen jeder Assetklasse auf ihren passenden Index bezogen und die Indizes dann mit einem Markowitz-Kovarianzansatz verknüpft. Zweitens werden Indexrenditen auf einen weiteren Index, oft das Bruttoinlandsprodukt, bezogen.
 - Die zweite Form ist leichter, weil das Sharpe-Modell zweimal läuft, zuerst auf den Assets und dann auf den Indizes. Die Schwierigkeit ist das Rauschen dieser zweistufigen Schätzung.
 - Wertpapierrenditen lassen sich über die Fiktion einer jährlichen Haltedauer berechnen und gegen Indexrenditen regressieren. Wegen der angenommenen Unabhängigkeit dient der Erwartungswert dieser historischen Beziehungen als künftige Schätzung. Für alternative Anlagen geht das nicht auf dieselbe Weise.
+- Die Prüfung besteht darin, die Trades nach Strategie zu teilen, das Ergebnis jeder Strategie täglich zu verfolgen, die Zahlen in Excel einzutragen und die Korrelationen über verschiedene Zeitperioden zu berechnen.
+- Wer nicht an jedem Tag handelt und die meisten Positionen über Tage hält, rechnet die Rendite jeder Strategie so, als wären alle Positionen am Ende jedes Handelstags verkauft worden; das zeigt, ob die Trades sich gemeinsam oder unabhängig bewegen.
 
 ## Voraussetzungen
 
@@ -528,6 +558,13 @@ aktualisiert: 2026-12-13
 - Beim Übergang auf n Titel nimmt der Investor alle Gelegenheiten, kombiniert sie in verschiedenen Anteilen zu vielen hypothetischen Portfolios, berechnet für jedes µ und σ, wählt für jedes µ das Portfolio mit dem kleinsten σ, erzeugt so die Effizienzgrenze und legt seine Indifferenzkurven an. Neben µ und σ je Titel sind die Kovarianzen jedes Titels mit jedem anderen zu schätzen, (n zum Quadrat minus n) geteilt durch 2, bei n gleich 1000 also 499.500. Selbst wenn Positionen nur in Vielfachen von 1 Prozent erlaubt sind, ist die Zahl der Portfolios im Fall von 1000 Titeln so groß, dass die Aufgabe selbst mit modernen Rechnern unmöglich ist.
 - Weil nur die Portfolios auf der Effizienzgrenze interessieren, wird eine Funktion der Art σ zum Quadrat minus θ mal µ minimiert. Der Start bei θ gleich unendlich liefert den Titel mit der höchsten Rendite; Diversifikation kann die Rendite nicht erhöhen, das Portfolio mit der höchsten Rendite besteht ganz aus diesem Titel. Lässt man θ bis 0 sinken, erhält man das Minimum-Varianz-Portfolio. Die Iteration bestimmt nur Eckportfolios, an denen ein Titel in das effiziente Portfolio eintritt oder es verlässt; zwischen zwei Eckportfolios ist die Grenze eine Linearkombination der Eckportfolios. Übliche Nebenbedingungen verlangen nichtnegative Gewichte und/oder eine Gewichtssumme von eins.
 - Im Drei-Titel-Fall mit voller Anlage ist der Anteil des dritten Titels eins minus die beiden anderen, und mit nichtnegativen Gewichten ist das Dreieck der drei Ein-Titel-Portfolios die erreichbare Menge. Linien gleicher Rendite sind parallel; auf einer Linie ist die Rendite gleich, und sie steigt von Linie zu Linie in Richtung des Titels mit dem größten Erwartungswert. Kurven gleicher Varianz sind konzentrische Ellipsen um das Minimum-Varianz-Portfolio. Die Critical Line durch die Berührpunkte von Rendite- und Varianzlinien ist eine Gerade durch dieses Zentrum und der Ort der optimalen Portfolios. Die effiziente Menge folgt ihr vom Minimum-Varianz-Portfolio bis zum Rand der erreichbaren Menge und dann am Rand entlang. Die Wahl ist der Berührpunkt dieser Grenze mit der höchsten Indifferenzkurve.
+- Ein Intraday-Trader streut, indem er long und short handelt und Trades auf verschiedene Aktiennamen oder Sektoren verteilt; Overnight-Positionen schaffen zusätzlich Streuung nach Zeitrahmen.
+- Wer über einen längeren Zeitrahmen handelt, kann verschiedene Märkte oder Strategien mit unterschiedlichen Haltedauern handeln.
+- Solide Diversifikation entsteht nach Steenbargers Coaching-Erfahrung am häufigsten so: Intraday mit Swing mischen oder längerfristiges Trading oder Investieren mit kürzerem Swing; direktionalen Handel mit Relative Value mischen, also long in einem Instrument und short in einem verwandten; eine Strategie wie den Handel um Gewinnmeldungen mit einer anderen wie Opening-Range-Breakouts mischen; einen Markt oder eine Assetklasse wie ein Währungspaar mit einer anderen wie US-Small-Caps mischen.
+- Spread- und Paar-Trades können unabhängig von der Richtung des zugrunde liegenden Marktes funktionieren und liefern damit ein Maß an Diversifikation.
+- Hochfrequente Daytrader erreichen Diversifikation und niedrige Korrelation durch eine relativ ausgeglichene Mischung aus Long- und Short-Trades über die Zeit, durch Führung über verschiedene Zeitrahmen oder durch verschiedene Trades in verschiedenen Aktien.
+- Kurzfristige Intraday-Trader können größere Tagesthemen, Intermarket-Beziehungen und Korrelationen unter Aktienssektoren nutzen, um Trends beim Entstehen zu fangen; längerfristige Trader, Portfoliomanager und Investoren können vom Timing der Kurzfristhändler für die Ausführung und für das Aufstocken zu guten Preisen profitieren.
+- Viele Drawdowns lassen sich vermeiden, wenn jedes Segment des Handelsgeschäfts einzeln verfolgt wird.
 
 ## Regeln und Kriterien
 
@@ -549,6 +586,14 @@ aktualisiert: 2026-12-13
 - Die acht Geschäftsfelder des Standardansatzes sind Corporate Finance, Trading & Sales, Retail Banking, Commercial Banking, Payment & Settlement, Agency Services, Asset Management und Retail Brokerage.
 - Value-Investoren sollen die Bestände in den besten Ideen konzentrieren; wer eine gute von einer schlechten Anlage unterscheiden kann, kann auch eine großartige von einer guten unterscheiden.
 - Selbst bei einem Roulette, dessen Chancen auf 19 zu 18 zugunsten des Kunden umgekehrt sind, sind die kleinen Vorteile gering, wenn das ganze Geld auf einer einzigen Zahl liegt; alles auf einen einzigen Dreh zu setzen bleibt unklug, auch wenn die Chancen stark günstig sind.
+- Man gibt sich Noten dafür, wie viel Interesse und Zufriedenheit die Lebensbereiche außerhalb des Handels bringen, und wählt einen Bereich zur Pflege, um die emotionale Diversifikation zu verbessern. Das legt den inneren Boden aus Sicherheit und Erfüllung für die Leistungszone.
+- Im Experiment wurde das Kapital in vier gleiche Segmente geteilt.
+- Höchstens ein Segment durfte zum normalen Hebel in eine einzelne Trade-Idee.
+- Galt Gold als steigend, durfte bis zu einem Viertel der normalen Kaufkraft in den Gold-ETF, in Goldminen oder in beide fließen.
+- Fünf Minennamen teilten sich dieses eine Viertel.
+- Die übrigen Viertel verlangten andere Ideen, etwa einen Short in einer Einzelaktie oder einem Sektor nach ungünstigen Nachrichten.
+- Ohne vier wirklich unabhängige, unkorrelierte Ideen blieb Kaufkraft ungenutzt.
+- Eingesetzt wurde das Kapital gleichmäßig über die Setups verteilt, darunter kurzfristige Scalps und längere Zeitebenen sowie Long und Short.
 
 ## Risiken und Grenzen
 
@@ -609,6 +654,10 @@ aktualisiert: 2026-12-13
 - Bei den unabhängigen Kautionsgesellschaften erwiesen sich die Garantien immerhin als von erheblichem, wenn auch nur teilweisem Wert. Die Konkursmasse der National Surety Company erbrachte eine große Barzahlung an die Inhaber von Anleihen mit ihrer Garantie. Einige der anderen Gesellschaften blieben zahlungsfähig, indem sie eine Art Vergleich mit den Anleihegläubigern trafen: neue Anleihen mit einer Garantie der Zinsen zu eher niedrigen Sätzen, aber nicht des Kapitals. Beispiele sind Metropolitan Casualty Company, Maryland Casualty Company und United States Fidelity and Guaranty Company.
 - Der Hauptnachteil einer typischen kleineren Gesellschaft ist ihre Verwundbarkeit gegenüber einem plötzlichen und vielleicht dauerhaften Verlust der Ertragskraft. Solche ungünstigen Entwicklungen treffen in dieser Gruppe zweifellos einen größeren Teil der Fälle als bei den größeren Unternehmen. Als Ausgleich kann die erfolgreiche kleine Gesellschaft ihren Wert weit eindrucksvoller vervielfachen als Unternehmen, die schon enorme Größe haben.
 - Ein schwerer Rückgang des Gesamtmarkts trifft alle Aktien, und die weniger umsatzstarken Titel können gegenüber Notverkäufen besonders verwundbar sein. Scheinbar unterbewertete Nebenwerte sind zu meiden, wenn der Gesamtmarkt gefährlich hoch erscheint oder statistisch viel zu hoch ist.
+- Weil er mehr Gewinn- als Verlusttrades hatte, senkte das Streichen der großen Verlierer durch diese Streuung die Volatilität der Tagesrenditen, und er verdiente mehr.
+- Er führte das Experiment eine Woche und verdiente mehr als in jeder Woche der vorangegangenen Monate.
+- Das Ergebnis überzeugte ihn, weiterzumachen, und er war dabei zufriedener.
+- Alle Handels- und Anlageeier in einem einzigen Paket können eine Weile feine Renditen erzeugen und lassen das Geschäft verwundbar, wenn die Marktbedingungen sich ändern.
 
 ## Beispiele
 
@@ -648,6 +697,12 @@ aktualisiert: 2026-12-13
 - Weil das Farmkreditsystem neu und unerprobt war, hätten sich die Anleger des größtmöglichen Schutzes versichern sollen. Wer auf die gemeinsame Garantie verzichtete, um die zusätzliche Rendite von 1/2 Prozentpunkt zu erhalten, beging einen offenkundigen Urteilfehler. Eine Anzahl der Joint-Stock-Emissionen fiel 1930–1932 aus, ein großer Teil notierte zu Zwangsverwaltungskursen, und alle sanken auf ein spekulatives Kursniveau. Bei den Federal-Land-Bank-Anleihen gab es keine Ausfälle, ihre Kurse gaben verhältnismäßig mäßig nach und blieben durchgehend auf Investmentniveau. Das lag zu einem guten Teil an zusätzlichem Kapital, das die Regierung der Vereinigten Staaten diesen Banken zeichnete, und an der engeren Aufsicht, aber die gemeinsame und gesamtschuldnerische Garantie erwies sich zweifellos als erheblicher Vorteil.
 - Joint-Stock-Land-Bank-Anleihen waren in vielen Staaten mündelsichere Anlagen und blieben es nach 1932 trotz unzweifelhaft unzureichender Sicherheit. Seit Mai 1933 ist den Joint Stock Land Banks neues Geschäft verboten, und eine geordnete Abwicklung ist im Gang.
 - Philip Morris wuchs im Marktwert von 5 Millionen Dollar 1934 auf 90 Millionen 1939, bei einer Zunahme des Nettogewinns um 1.200 Prozent. Das wäre bei American Tobacco ganz unvorstellbar gewesen. Ebenso hat Pepsi-Cola Coca-Cola prozentual weit überholt, und General Shoe International Shoe. 1932 bis 1933 notierten unter anderem Plymouth Cordage, Pepperell Manufacturing und American Laundry Machinery unglaublich niedrig gegenüber Vergangenheit und laufendem Finanzausweis.
+- Eine Anleiheposition von weniger als 10 Prozent der Ersparnisse, bei diversifiziertem Rest, konnte als Anlage gehalten werden, auch wenn sie kurzfristig gegen einen lief, weil keine einzelne Position großartig laufen musste, damit der Gesamtplan im Fokus blieb.
+- Ein Händler mit phänomenaler Bilanz, vielen Titeln und effektivem Optionseinsatz für Hedging und Richtung verdiente plötzlich nichts mehr, weil alle Strategien vom Aufwärtstrend abhingen; Range und anhaltende Bärenbewegung beendeten die Gewinne, analog zu einem Autohaus, das viele Arten von Trucks, Vans und SUVs verkauft und verwundbar wird, sobald große Fahrzeuge aus der Mode kommen.
+- Vier Ideen als Mix: long hoch rentierende Aktien; Verkauf des vorderen Endes der Zinskurve und Kauf des langen Endes in Erwartung einer Abflachung vor einer Fed-Straffung; short Value und long Growth, weil ein historisch weiter Performance-Spread zum Normalmaß zurückkehren soll; kurzfristig long Small Caps.
+- Momentum-Handel von Technologieaktien in den späten 1990ern passte irgendwann nicht mehr zu den Marktbedingungen; das Scalpen von Ticks im S&P 500 durch Lesen und Ausspielen des Orderflows verlor den Edge, als es überfüllt wurde.
+- Ausbrüche aus der Opening Range waren eine Zeit lang profitable Trades; in den Jahren vor diesem Text neigten diese Ausbrüche dazu, sich umzukehren.
+- ETFs sind ein ausgezeichnetes Werkzeug, um Diversifikation zu erreichen; genannt werden David H. Fry, Create Your Own ETF Hedge Fund (Wiley, 2008), und Richard A. Ferri, The ETF Book (Wiley, 2008).
 
 ## Unterschiedliche Quellenpositionen
 

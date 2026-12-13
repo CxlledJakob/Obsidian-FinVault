@@ -103,6 +103,17 @@ aktualisiert: 2026-12-13
 - Die Mittel wurden weitgehend konzentriert, zuerst in zwei verbundenen Gesellschaften, der Prairie Pipe Line Company und der Prairie Oil and Gas Company, und dann in einem einzigen Nachfolgeunternehmen, der Consolidated Oil Corporation. Die Gesellschaft nahm so den Charakter einer Holding an, und die Ausübung von Managementkönnen erscheint auf ein Minimum reduziert, sobald die ursprünglichen Erwerbe erfolgt sind.
 - Die Größe seiner Anlageneinheit drängt den Großanleger eher dazu, sich auf die beliebten und aktiven Titel zu konzentrieren. Das behindert ihn bei der Technik der unterbewerteten Papiere. Ein schwereres Hindernis vermutet Graham in den Vorlieben und Vorurteilen dieses Anlegers.
 - Buffett sagt, man habe Glück mit 20 großen Ideen im Anlageleben. Eine enge Suche kann eine weniger als optimale Diversifikation ergeben, und die dünne Gelegenheitsmenge ist durch eine breite Suche auszugleichen.
+- Alle psychologischen Eier in den Handels-Korb zu legen führt zu Burnout und hält aus der Leistungszone. Der Handel soll eine von vielen Quellen des Wohlbefindens sein.
+- Große Wetten auf einzelne Ideen, um Aufmerksamkeit zu erzwingen, konzentrieren das Risiko, setzen übergroßen Verlusten und Ruinrisiko aus, und das nötige Risiko steigt nach jeder Gewöhnung.
+- Braucht der heutige Trade Essen und Obdach von morgen, gibt es keine Zone, weil jede Bedrohung des Gewinns Angst auslöst.
+- Wird Selbstwert und Identität an die Handelsergebnisse gebunden, kontrollieren die Marktbewegungen das Gefühl. Flow braucht ein Grundmaß an Kontrolle, das eine einzelne Position nicht tragen darf.
+- Viele Namen derselben Sektoridee sind keine Streuung, wenn sie korreliert laufen; das Risiko bleibt das einer einzigen Idee.
+- Ein Sektor-ETF hätte in diesem Fall bei geringeren Kommissionen ähnlich gelegen wie der Kauf jedes Namens der Gruppe.
+- Vollständig in diese eine Idee zu gehen setzte einen großen Kapitalanteil auf ein einziges Setup.
+- Sind die Strategien nicht unabhängig, ist das Kapital auf weniger Ideen konzentriert, und das Risiko ist höher, weil es effektiv in einer einzigen Strategie liegt statt in zwei oder mehr unabhängigen.
+- Alle Handels- und Anlageeier in einem Paket können eine Weile feine Renditen bringen und lassen das Geschäft verwundbar, wenn die Marktbedingungen sich ändern.
+- In Phasen hoher Risikoaversion meiden Trader oft Aktien und suchen die wahrgenommene Sicherheit von Anleihen und Gold; Aktien, Festzins und Gold handeln dann hoch korreliert, und das Kapital über drei Märkte ist faktisch in einem konzentriert.
+- Steigt die Korrelation der Strategien von 0,20 auf 0,70, steigt der gemeinsame Varianzanteil vom Quadrat der Korrelation, 0,04 oder 4 Prozent, auf nahe 50 Prozent; die Strategien sind dann kaum unabhängig.
 
 ## Funktionsweise
 
@@ -115,6 +126,12 @@ aktualisiert: 2026-12-13
 
 ## Regeln und Kriterien
 
+- Nur ein kleiner Teil des Kontos je Trade erhält den Fokus auf dem Gesamtplan, weil das Scheitern dieser einen Position keine akute Bedrohung ist.
+- Höchstens ein Viertel des Kapitals geht zum normalen Hebel in eine einzelne Idee.
+- Mehrere Namen derselben Idee teilen sich dieses Viertel.
+- Die übrigen drei Viertel verlangen andere, unkorrelierte Ideen.
+- Ohne vier unabhängige Ideen bleibt Kaufkraft ungenutzt.
+- Kommt die höhere Korrelation von Verschiebungen unter den Märkten, kann die Größe jedes Trades reduziert werden, damit das konzentrierte Risiko kleiner wird.
 
 ## Risiken und Grenzen
 
@@ -132,6 +149,8 @@ aktualisiert: 2026-12-13
 - Im Aktienbuch steckt das meiste negative Theta im April, vor allem in einer großen Long-Position der April-70-Calls. Nahe am Geld beschleunigt deren Theta, wenn der Kurs bei etwa 70 bleibt.
 - Die Aufwärts-Kontraktposition, Summe aller Calls plus Aktien, ist minus 76. Über einem Aktienkurs von 85 wird das Delta negativ, weiterer Anstieg verliert Geld.
 - Russo wurde ein sehr großer Käufer von Weetabix. Seine Kunden hielten nahezu 16 Prozent der ausstehenden Anteile.
+- Eine einzelne Anleiheposition unter 10 Prozent der Ersparnisse, bei diversifiziertem Rest, musste nicht großartig laufen, damit der Anlageplan halten konnte, auch wenn sie kurzfristig gegen einen lief.
+- Ein Händler mit vielen Titeln und effektivem Optionseinsatz wirkte gestreut, stützte aber alle Strategien auf den Aufwärtstrend; Range und Bärenmarkt beendeten die Gewinne, analog zu einem Autohaus, das nur große Fahrzeuge führt und verwundbar wird, wenn diese aus der Mode kommen.
 
 ## Unterschiedliche Quellenpositionen
 

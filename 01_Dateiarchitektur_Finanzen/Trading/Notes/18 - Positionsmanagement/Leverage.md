@@ -272,6 +272,19 @@ aktualisiert: 2026-12-13
 - Der Marginhändler ist notwendig auf unmittelbare Ergebnisse angewiesen. Er schwimmt mit der Flut, hofft, den genauen Augenblick der Wende zu treffen, und den Schlag im Augenblick davor umzukehren. Darin hat er selten Erfolg. Seine typische Erfahrung ist vorübergehender Erfolg, der in völligem Desaster endet.
 - Der Volleigentümer kann es sich leisten, zu früh zu kaufen und zu früh zu verkaufen. Er muss sogar erwarten, beides zu tun und den Markt nach dem Kauf weiter fallen und nach dem Verkauf weiter steigen zu sehen.
 - Hebel bei mechanischen Systemen hängt von der zeitlichen Reihenfolge der Gewinne und Verluste ab und übertreibt die Ergebnisse nach oben und nach unten. Größere Gewinne sind bei profitabel getesteten Systemen nicht garantiert. Ein Totalverlust des Kontos ist nicht auszuschließen.
+- Zu viel Risiko erzeugt Gewinne und Verluste, die relativ zur Portfoliogröße sehr groß sind.
+- Manche Trader finden diese Schwünge anregend, bis sie zur eigenen Verstärkung werden, und handeln dann für den Kick statt für Gewinne.
+- In einer Serie von Verlusten arbeitet der hohe Hebel gegen sie, und sie blasen sich auf.
+- Das geschieht, weil die Verknüpfung von Risikoübernahme und Erregung gelernt wurde, nicht weil die Suche nach dem Kick an sich selbstzerstörerisch wäre.
+- Es ist unmöglich, emotional stabil zu bleiben, wenn die Schwankungen von Gewinn und Verlust stark vergrößert werden.
+- Unterkapitalisierte Trader, die vom Handel leben wollen, werden zu hohem Risiko getrieben, und Gewinne wie Verluste sind dann ein großer Teil des Kontowerts.
+- Je größer die finanziellen Schwankungen im Schnitt, desto größer die emotionalen.
+- Trader B handelt in der Basis einen ES-Kontrakt auf 20.000 Dollar, etwa 50 Basispunkte durchschnittliche Tagesvariation und rund 3 Prozent Gewinn über 100 Tage, etwa 7,5 Prozent pro Jahr vor Kosten.
+- Drei Kontrakte heben die Tagesvariation auf 1,5 Prozent und die Jahresrendite auf über 20 Prozent, die Drawdowns aber auf 12 Prozent.
+- Zehn Kontrakte versprechen etwa 75 Prozent im Jahr und Drawdowns von mehr als 40 Prozent; die kleine Kante erzeugt dann große Verluste.
+- Durch Hebel verstärkt kann eine ins Negative gedrehte kleine Kante das Konto leicht vollständig zerstören, obwohl die Methoden tragfähig sind.
+- Die Positionsgröße zu verdoppeln wirkt auf den Pfad der Renditen genauso, wie die Handelsgröße konstant zu halten, wenn sich die Marktvolatilität verdoppelt.
+- Mehr Risiko zu nehmen, wenn eine konsistente Kante vorliegt, ist sinnvoll, analog dazu, im Kasino mehr zu setzen, wenn die Chancen günstig sind; dafür braucht es tiefe genug Taschen, um Verlustserien zu überstehen, die auch mit Kante erwartbar sind.
 
 ## Funktionsweise
 
@@ -411,6 +424,13 @@ aktualisiert: 2026-12-13
 - Aktien von Firmen vor der Zwangsverwaltung sind oft lebhafter als solche, die nur wegen schwacher laufender Gewinne niedrig notieren. Insider wollen verkaufen, bevor die Zwangsverwaltung sie auslöscht. Wo ein niedrigpreisiges Papier die Bedingungen spekulativer Attraktivität erfüllt, fehlt meist der Verkaufsdruck und der Aufwand, Käufe zu erzeugen. Das Papier bleibt untätig, und das Publikum übersieht es.
 - Ein ursprüngliches Pyramiding-Element bei United States Steel verschwand in späteren Jahren. Die Finanzstruktur der American Telephone and Telegraph, die überwiegend eine Holding ist, war nie ernsthaft zu kritisieren. Ein Holdingausweis ist nach seinen eigenen Eigenschaften zu beurteilen. American Light and Traction wurde für legitime Zwecke gegründet. Ihr Kontrollerwerb durch United Light and Railways ist als Pyramiding anzusehen.
 - Es liegt im Wesen des Spekulanten, zu kaufen, weil er steigende Kurse erwartet, und nicht, weil die Aktien billig sind, und umgekehrt beim Verkauf. Dieser grundsätzliche Gegensatz der Sicht zum Wertpapieranalysten behindert eine dauerhaft zufriedenstellende Verbindung stark.
+- Ein junger Trader handelte nach einer deutlichen Größenerhöhung volle Größe, wurde impulsiv und blies sich in einem einzigen Trade auf.
+- Er erholte sich von diesem Verlust nie und musste bei einer anderen Firma neu anfangen.
+- Die Risikoerhöhung hätte abgestufter sein müssen.
+- Mit umsichtiger Positionsgröße können die eigenen Renditen stabil bleiben, auch wenn die Märkte dicke Ränder haben.
+- Es ist üblich, Volatilität mit Gelegenheit zu verwechseln und Größe und Risiko zu erhöhen, wenn die Märkte volatiler werden; das verstärkt die Kontoschwankungen stark.
+- Im Zehn-Kontrakt-Szenario liegt die Variabilität der Tagesrenditen bei 5 Prozent.
+- Peak-to-Trough-Drawdowns von 700 bis 800 Dollar bei einem Kontrakt werden mit dem Faktor drei multipliziert, wenn drei Kontrakte gehandelt werden.
 
 ## Beispiele
 

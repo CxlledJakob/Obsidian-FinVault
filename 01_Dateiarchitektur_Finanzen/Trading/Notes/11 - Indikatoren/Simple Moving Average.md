@@ -88,6 +88,17 @@ aktualisiert: 2026-12-13
 - Prognoseüberwachung und Anpassung sind auch mit dem Moving Average möglich, praktisch aber umständlicher als der einmalige Eingriffs-Diskontfaktor des EWMA.
 - Liegen absolute Preisreihe und Relative-Stärke-Reihe unter ihren langfristigen gleitenden Durchschnitten, spricht das im Beispiel gegen den Kauf des Länder-ETF, zusammen mit einem bärischen langfristigen KST des absoluten Preises und fallender relativer Aktion.
 - Ein Schluss, der den Preis über seinen gleitenden Durchschnitt und über die Abwärtstrendlinie hebt, gibt eine vernünftige Chance auf steigende Preise. Im Beispiel lag die Marke bei 19,50 Dollar.
+- Gleitende-Durchschnitts-Strategien, wie sie die Handelspresse oft anpreist, sind nicht besonders robust.
+- Seit 1980 lag der durchschnittliche Gewinn der nächsten 200 Tage im S&P 500 bei 8,68 Prozent, wenn über dem 200-Tage-Durchschnitt gehandelt wurde, und bei 7,32 Prozent darunter.
+- Das ist kein großer Unterschied und kaum ein Grund, allein wegen eines Bruchs unter den 200-Tage-Durchschnitt die Strategie auf bärisch zu drehen.
+- Rennie Yang blendet den NYSE TICK aus und plottet nur seinen 20-Perioden-Durchschnitt; hält dieser Durchschnitt über null, überwiegt allgemein die Kaufkraft, unter null der Verkaufsdruck, und das sollte jeder Daytrader kennen.
+- Ein einfacher Mittelwert über die ersten zehn Perioden lässt sich zur gleitenden Form machen, indem die Formel zeilenweise nach unten kopiert wird und sich mit jedem neuen Wert aktualisiert.
+- Die Kontextvariable ist 1, wenn der aktuelle Schluss über dem einfachen 20-Tage-Durchschnitt liegt, und 0 sonst; die angegebene Formel prüft, ob E22 größer ist als der Mittelwert von E3 bis E21.
+- Ein gleitender Durchschnitt als interessierende Variable verkürzt die Stichprobe, weil die ersten Werte keinen Durchschnitt haben; das ist bei der gewünschten Stichprobengröße einzurechnen, im Beispiel entfallen die Zeilen, für die der 20-Tage-Durchschnitt noch nicht existiert.
+- Nach einem Aufwärtstag über diesem 20-Tage-Durchschnitt betrug die durchschnittliche Änderung des nächsten Tages im Cash-S&P 500 minus 0,04 Prozent, darunter minus 0,18 Prozent.
+- Der Unterschied ist suggestiv und kein alleiniger Grund für eine Handelshypothese, etwa Stärke in einem breiteren Abwärtstrend zu shorten.
+- Ob der Markt deutlich über oder unter einem gleitenden Durchschnitt liegt, gehört zu den Merkmalen, die den aktuellen Markt besonders machen und an denen nach einer Edge gesucht wird.
+- Eine weitere Codierung markiert mit 1, ob der aktuelle Tag der höchste Preis der letzten 20 Perioden ist, und mit 0 sonst, um die Folgerenditen in diesem Kontext zu prüfen.
 
 ## Funktionsweise
 

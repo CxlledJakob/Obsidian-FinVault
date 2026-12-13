@@ -56,6 +56,37 @@ aktualisiert: 2026-12-13
 - Der S&P 500 verlor am 19. Oktober 1987, Black Monday, an einem Tag etwa 20,47 Prozent. Wer nur 20 Prozent Tages-Drawdown auf das Eigenkapital hinnimmt, kommt auf einen Höchsthebel von etwa 1. Half-Kelly liegt bei 1,26 und hätte Black Monday nicht überstanden.
 - Das wirklich gefährliche Szenario ist eines, das historisch noch nicht vorgekommen ist. Darüber schweigen die theoretischen Modelle.
 - Ein Stop-Loss verhindert einen katastrophalen Portfolioverlust nicht. Bei einem Katastrophenereignis springen die Kurse unstetig, und die Stop-Orders werden zu viel schlechteren Preisen gefüllt. Der Ausstieg realisiert den Verlust.
+- Jeder Trader braucht einen Plan fürs Verlieren.
+- Jeder geplante Verlust ist eine Erfahrung von Kontrolle.
+- Jeder Drawdown, aus dem man sich zurückkämpft, ist eine Erfahrung von Meisterschaft. Wer aus Verlusten zurückkommt, verstärkt seine emotionale Widerstandskraft.
+- Man kontrolliert nicht, ob man einen bestimmten Trade gewinnt oder verliert, aber wie viel man verliert und wie man es verliert.
+- Einen Slump als normalen Teil des Handels zu akzeptieren verhindert, dass er Leistungsangst erzeugt. Oft sind es die Slumps, die dazu drängen, neue Gelegenheit zu finden und sich an wechselnde Marktbedingungen anzupassen.
+- Große Gewinne anzustreben bringt unausweichlich große Drawdowns. Innerhalb der eigenen Risikotoleranz zu handeln soll verhindern, dass die Schwankungen die Sicht auf die Märkte und die Entscheidungen ändern.
+- Trader verlieren erhebliche Summen allein dadurch, dass sie in gesunkener Volatilität die Gewinnziele der hohen Volatilität beibehalten und aus der Frustration Positionen verdoppeln, während die Gelegenheit austrocknet.
+- Frustration nach einer Serie von Verlusttrades mit mehr und größeren Trades zu beantworten setzt maximales Risiko genau dann, wenn der Markt am wenigsten klar gesehen wird, und ist eine Formel für katastrophale Drawdowns.
+- Erfahrene Trader denken Renditen in Prozent und erwägen, das Risiko zu kürzen, wenn sie auf das Jahr 5 Prozent im Minus sind.
+- Wer in Prozent kalibriert, standardisiert beim Verkleinern der Handelsgröße das Risikomanagement. Wer in absoluten Dollar kalibriert, lässt Verluste laufen, weil sie klein wirken.
+- Große Drawdowns, weil Änderungen unvorbereitet mit vollem Risiko gelaufen sind, schaden der Handelsperformance und dem Selbstcoaching. Der schlimmste psychologische Fehler ist, sich selbst zu traumatisieren.
+- Der Änderungsprozess soll häufige Erfolge und keine emotional schädigenden Verluste vorsehen. Das erhält Vertrauen und Selbstwirksamkeit, auch während Fehler gemacht werden.
+- In den schlimmsten Drawdowns wird der Handel und das Risiko minimiert, die Arbeit an den Märkten aber maximiert. Viele ziehen sich bei Problemen vom Schirm zurück und verringern so ihre Erfahrung.
+- Nachdem der Autor Positionsgröße und risikoadjustierte Renditen zu verfolgen begann, hatte er größere Profitabilität bei kleineren Drawdowns.
+- Stetige Gewinne sind für die psychische Leistung besser als wilde Auf- und Abschwünge, auch wenn der Endertrag derselbe ist.
+- Viele Trader verloren Stelle und Karriere durch fehlerhaftes Risikomanagement und die Unfähigkeit, sich an Marktverschiebungen anzupassen.
+- Ein junger Trader blies sich an einem einzigen Trade auf, den er davonlaufen ließ, erholte sich von diesem Verlust nie und musste bei einer anderen Firma neu anfangen.
+- Die Erhöhung seines Risikos hätte abgestufter sein müssen.
+- Unterkapitalisierte Trader, die vom Handel leben wollen, nehmen hohes Risiko, sodass Gewinne und Verluste einen großen Teil des Kontowerts ausmachen.
+- Underperformance soll so früh wie möglich erkannt werden, bevor sie große Drawdowns erzeugt; dazu muss man die durchschnittlichen Größen und Dauern der Drawdowns und die Streuung um diese Mittel kennen.
+- Wer den Durchschnitt der eigenen Performance und die erwartbare Abweichung nicht kennt, kann normale Drawdowns nicht von problematischen Einbrüchen unterscheiden.
+- Die Variabilität der Tagesrenditen formt die Größe der Drawdowns: bei Serien von Verlusttagen sind die Drawdowns größer, wenn die Läufe je 2 Prozent statt je 0,5 Prozent betragen.
+- Wer die Gesamtdrawdowns des Portfolios unter 10 Prozent halten will, kann keine durchschnittlichen täglichen Schwankungen von 2 Prozent riskieren.
+- Wer Drawdowns unter 10 Prozent hält, kann nicht erwarten, 50 Prozent oder mehr pro Jahr zu machen, weil Risiko und Ertrag proportional bleiben.
+- Erfahrene Trader haben neben dem Verlustplan je Trade einen Gesamtplan für Drawdown-Phasen; das Self-Coaching soll Verluste antizipieren und steuern, nicht vermeiden.
+- Ray Barros ist in einer starken Gewinnserie wachsamer als im Drawdown, weil gerade der gute Lauf zu Disziplinbrüchen verleitet.
+- Passen die aktuellen Marktbedingungen nicht zum Plan, kürzt er die Größe oder legt eine Pause ein; ist die Ausführung im Ebb, senkt er das Risiko, im Flow handelt er aggressiver.
+- Fällt seine Disziplinbewertung unter 85 Prozent der möglichen Punkte, setzt er den Handel aus.
+- Er verfolgt Drawdowns und die Erholungsdauer nach Drawdowns zusammen mit Gewinn- und Verlustgrößen, Raten, Standardabweichungen, Serien, Haltedauern und der Expectancy Ratio.
+- Verhalten sich Märkte historisch abnormal, können die üblichen Methoden ihre üblichen Ergebnisse verfehlen; dann ist der Handel abzuschalten.
+- Außergewöhnliche Gelegenheiten können auch für längere Zeithorizonte nur einen Tag oder eine Woche dauern.
 
 ## Funktionsweise
 
@@ -67,6 +98,10 @@ aktualisiert: 2026-12-13
 - Absolutes Momentum verlässt Aktien früh im Bärenmarkt und parkt das Kapital im Barclays US Aggregate Bond Index, der sich seit 1976 in jedem Aktienbärenmarkt gehalten hat.
 - In Bullenmärkten bleibt die Regel ruhend wie ein Stop und steigt wieder ein, sobald der Trend positiv wird, statt auf kurze Korrekturen wie im Oktober 1987 zu reagieren.
 - Vor den Ausstiegen 1981, 1989, 2000 und 2007 wurde relativ wenig der aufgelaufenen Gewinne zurückgegeben.
+- Der wirksamste Aufbau emotionaler Resilienz ist, wiederholte normale Drawdowns zu durchleben und aus eigener Erfahrung zu sehen, dass man sie überwindet und danach neue Equity-Hochs erreicht. Dann ist bei normalen Performance-Rücksetzern nichts zu fürchten.
+- Ein Verlust von 20.000 Dollar auf einem Portfolio von 2.000.000 Dollar fühlt sich bei Prozentkalibrierung nicht wesentlich anders an als ein Verlust von 500 Dollar auf 50.000 Dollar.
+- Henry Carstens' erstes Prognosetool auf www.verticalsolutions.com/tools.html zeigt, wie der Renditepfad mit der Volatilität variiert und wie viel Drawdown zu einem gegebenen Volatilitätsniveau gehört; das hilft, die eigene Toleranz einzuschätzen.
+- Weicht die aktuelle Equity-Kurve in Richtung überdimensionierter Verluste von der historischen Performance ab, kann das Risiko gekürzt werden, indem die Trade-Größe sinkt und die Probleme diagnostiziert werden.
 
 ## Voraussetzungen
 
@@ -79,6 +114,23 @@ aktualisiert: 2026-12-13
 - Für diskretionäre Trader kann ein festes Drawdown-Limit zum Prozess gehören. Im Beispiel schließen sie bei 5 Prozent Drawdown alle Positionen und nehmen eine Auszeit.
 - Im Backtest einer erfolgreichen Strategie soll der maximale Drawdown bekannt sein, damit der maximal mögliche Verlust feststeht.
 - Bei CTAs, die mit Trendfolge über die Zeit verdienen, aber großen Drawdowns ausgesetzt sind, ist es nützlich, mögliche Drawdowns aus Vergangenheitsdaten zu projizieren.
+- Der Stop-Loss ist der Plan für einen verlierenden Trade.
+- Nach einer Serie verlustreicher Tage die Größe kürzen und die Anstrengung auf die Trades mit der höchsten Wahrscheinlichkeit konzentrieren. Das ist der Plan für eine Drawdown-Periode.
+- Im Voraus festlegen und mental proben, wie ein erheblicher Verlusttrade, ein erheblicher Verlusttag, eine Verlustwoche und ein Verlustmonat gehandhabt werden, damit die Stärken verfügbar bleiben.
+- Veränderung ist eine Funktion von Vorbereitung und Training. Die richtigen Reaktionen so drillen, dass sie zweite Natur sind, wenn ein Marktdesaster droht. Gemeinden zeichnen für Hurrikane und Tornados nicht nur Katastrophenpläne, sie halten auch Übungen ab.
+- Wer die Ergebnisse eng über die Zeit verfolgt, kennt die typischen Slumps und Drawdowns, wie lange sie dauern und wie tief sie werden. Zu wissen, wie ein Slump aussieht, und zu akzeptieren, dass sie ab und zu entstehen, nimmt ihnen den Bedrohungswert.
+- Oft erkennt man einen Slump, während er sich entfaltet, und kann den Handel rasch zurückfahren und die Vorbereitung erhöhen. Das minimiert Drawdowns.
+- Wenn Märkte sich nicht wie erwartet verhalten und der Edge verloren geht, wird der Handel auf A-Trades zurückgeschnitten. Laufen die A-Trades nicht, wird die Größe gekürzt und Märkte sowie Trends werden neu bewertet.
+- Slumps beginnen oft mit Überkonfidenz und dem Verlassen der eigenen Nische.
+- Zu den Regeln für den Selbstcheck gehören Verlustgrenzen je Trade, je Tag und je Woche sowie Regeln, wann der Handel gestoppt oder Größe und Risiko begrenzt werden, und wann Größe und Risiko je Trade und je Tag erhöht werden.
+- Die Variabilität der Renditen wird so intensiv verfolgt wie die Gesamtprofitabilität und ist der Absolutbetrag der täglichen oder wöchentlichen Änderung des Portfoliowerts.
+- Mehr Variabilität ist erwünscht, wenn man gut handelt und viele solide Ideen hat.
+- Risiko und damit die Variabilität werden gekürzt, wenn man die Märkte nicht gut sieht und gute Ideen knapp sind.
+- Ausreißer der Gewinn- und Verlustschwankungen gegenüber der eigenen historischen Norm sind ein Alarm, dass das Risiko große emotionale Schwankungen erzeugen kann.
+- Märkte dürfen Fat Tails haben; mit umsichtiger Positionsgröße können die eigenen Renditen stabil bleiben.
+- Die Aufgabe ist ein Notfallplan, der erklärt, wie und wann Handelsgröße und Risiko gekürzt werden, wenn schlecht gehandelt wird, und wie man wieder aufsteht und mit den besten Ideen aus dem Drawdown heraus arbeitet.
+- Die besten Trader ziehen die Hörner schnell ein, wenn sie nicht gut handeln, geben den Handel aber nicht schnell auf.
+- Unsicherheit lässt sich nicht aufheben; ein befolgter Notfallplan vermeidet die schlechten Entscheidungen, die aus Panik und fehlender Vorbereitung kommen.
 
 ## Risiken und Grenzen
 
@@ -87,6 +139,8 @@ aktualisiert: 2026-12-13
 - CPPI ist nicht dasselbe wie der Hebel f mal D auf dem Gesamtkonto; selbst ein Stop bei minus D erzeugt nicht dieselbe zusammengesetzte Rendite, außer jede Periode ist positiv.
 - CPPI gilt nur für ein Konto mit einer Strategie; bei mehreren können profitable Strategien unprofitable so subventionieren, dass der Drawdown das Bündel nie abschaltet.
 - CPPI und Stop-Loss verhindern einen großen Drawdown über das Overnight-Gap oder bei ausgesetztem Handel nicht; Out-of-the-Money-Optionen vor einem erwarteten Schluss können einen Teil dieses Risikos beseitigen.
+- Zu viele Trader springen bei jedem Drawdown von einem versprochenen Heiligen Gral zum nächsten; ein großer Teil der Richtungswechsel im Portfolio geht auf Zufall zurück, und hart erarbeitete Erfahrung soll deshalb nicht aufgegeben werden.
+- Nach einem Verlust von 50 Prozent des Kapitals muss das verbleibende Geld verdoppelt werden, nur um zum Ausgangspunkt zurückzukehren; ein unterkapitalisierter Trader übersteht nicht viele adverse Ereignisse, besonders bei großen und häufigen Risiken.
 
 ## Beispiele
 
@@ -94,6 +148,11 @@ aktualisiert: 2026-12-13
 - Erst eine Senkung um den Faktor 7 auf etwa 2,7 drückt den Betrag auf etwa 0,5; die Zahlen hängen von der simulierten Reihe ab und sind nicht exakt reproduzierbar.
 - An historischen Strategierenditen reichte der Faktor 1,5, also Hebel 13, für einen maximalen Drawdown unter minus 0,49.
 - Nach 100.000 Tagen bleibt der CPPI-Drawdown bei D gleich 0,5 betragsmäßig unter 0,5, während die Alternative ohne Stop-Loss selbst mit halbem Optimalhebel auf 0,9 kommt.
+- Ein Trader verlor viel mehr, als er sollte und als sein Plan vorsah, weil er gleichzeitig drei Positionen in voller Größe handelte, die hoch korreliert waren. Er lag falsch und wurde ausgeblasen.
+- Chris Czirnich startete mit einem Futures-Konto von 3.000 Dollar und fiel mindestens fünfmal unter 2.000 Dollar, die Grenze, um weiterhandeln zu dürfen.
+- Über sieben Jahre schoss er etwa 20.000 Dollar nach und holte alles innerhalb von drei Monaten zurück, als es endlich stimmte.
+- Er entnimmt inzwischen Geld für den Lebensunterhalt und hat weiter Tage, an denen er sich wieder aufbauen muss.
+- Sein Erfolg kam aus der Widerstandskraft: er verlor viele Male kleine Beträge, bevor er gut handelte und größer handelte.
 
 ## Unterschiedliche Quellenpositionen
 

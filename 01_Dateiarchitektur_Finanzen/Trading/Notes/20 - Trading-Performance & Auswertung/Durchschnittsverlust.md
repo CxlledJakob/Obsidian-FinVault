@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Durchschnittsverlust
@@ -26,6 +26,14 @@ aktualisiert: 2026-10-30
 - Der Durchschnittsverlust gehört zu den Performance-Kennzahlen, die Dollarbeträge und Renditen ohne Risikoanpassung ausweisen.
 - In der Formel der erwarteten Rendite wird derselbe Betrag von 3,97 Prozent, die mittlere absolute Monatsrendite des S&P 500, als durchschnittlicher Verlust abgezogen: ER gleich ppm mal 3,97 minus (1 minus ppm) mal 3,97.
 - Bei einer Gewinnwahrscheinlichkeit von null beträgt die erwartete Rendite −3,97 Prozent pro Monat oder −47,6 Prozent pro Jahr.
+- Zu den unverzichtbaren Kennzahlen gehört die durchschnittliche Größe der Verlierer, neben der durchschnittlichen Größe der Gewinner.
+- Die durchschnittliche Verlustgröße zeigt, wie gut die Risikodisziplin eingehalten wird, besonders die Stop-Losses.
+- Wachsen die Verlierer im Schnitt und die Gewinner nicht, soll geklärt werden, ob die Märkte falsch gelesen werden, ob Ausführung und Führung schlecht sind, oder beides.
+- 60 Prozent Gewinntrades nützen nichts, wenn der durchschnittliche Verlierer doppelt so groß ist wie der Gewinner.
+- Gleichzeitiges Wachsen oder Schrumpfen von durchschnittlichem Gewinn und durchschnittlichem Verlust kann Volatilität oder Positionsgröße spiegeln; die relativen Verschiebungen sind für die Führung des Geschäfts am wichtigsten.
+- David Adler setzt die durchschnittliche Verlustgröße neben die durchschnittliche Gewinngröße, einmal für die Gruppe aller Verlierer und einmal je gehandeltem Markt.
+- Die Stundenanalyse schlüsselt die Größe der Verlierer nach der Tageszeit des Trades auf.
+- Je Markt erfasst er außerdem den größten Verlusttrade.
 
 ## Funktionsweise
 
@@ -38,6 +46,8 @@ aktualisiert: 2026-10-30
 
 ## Anwendung im Trading
 
+- Wer die Disziplin verliert und Verlierer zu lange hält, verschlechtert das Verhältnis der Größe durchschnittlicher Gewinner zu Verlierern; Carstens' zweites Tool simuliert, was dann mit den Renditen geschieht.
+- In Steenbargers frühem Handel waren es wenige große Verlierer, die die Gesamtperformance beeinträchtigten, bis die Verlusttrades konsistent kleiner blieben als die Gewinner.
 
 ## Regeln und Kriterien
 

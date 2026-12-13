@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Kontrollillusion
@@ -70,6 +70,11 @@ aktualisiert: 2026-12-01
 - Niemand weiß, ob die Wirtschaft schrumpft oder wächst, wie hoch die Inflation sein wird und ob Zinsen und Kurse steigen oder fallen. Die Zukunft ist unvorhersehbar und kann sich stark von Gegenwart oder jüngerer Vergangenheit unterscheiden.
 - Selbst wenn alles über eine Anlage bekannt sein könnte, sind Unternehmenswerte nicht konstant. Wer des Werts nicht sicher sein kann, kann nicht sicher sein, mit einem Abschlag zu kaufen. Man kann es nicht.
 - Anleger können nicht vorhersagen, wann Unternehmenswerte steigen oder fallen. Die Bewertung soll deshalb immer konservativ erfolgen.
+- Nie ein Ziel setzen, dessen Erreichen nicht vollständig in der eigenen Kontrolle liegt. Ein Gewinntag ist kein solches Ziel, weil die normale Unsicherheit der Märkte einen ins Minus bringen kann.
+- Vorbereitung und Vertrautheit halten Stress davon ab, zu Distress zu werden, weil sie das Gefühl der Kontrolle stärken. Geplante und gründlich durchgesehene Verlustniveaus werden vertraut, und man ist vorbereitet.
+- Der panische Trader fühlt sich unfähig, Verluste zu kontrollieren. Der erfahrene Trader weiß, dass Verluste immer begrenzt werden können.
+- Entmutigung zeigt an, dass man in diesem Moment keine Kontrolle über die eigene Zukunft und über das Erreichen wichtiger Ziele mehr wahrnimmt. Die reale Person ist immer von den Idealen entfernt; die Frage ist, ob man sich für kompetent hält, die Lücke zu schließen.
+- Im Duke-Experiment erzeugte nicht das negative Feedback den Distress, sondern die Wahrnehmung, die Lage nicht ändern zu können, weil die Fähigkeit als unveränderlich dargestellt wurde.
 
 ## Funktionsweise
 

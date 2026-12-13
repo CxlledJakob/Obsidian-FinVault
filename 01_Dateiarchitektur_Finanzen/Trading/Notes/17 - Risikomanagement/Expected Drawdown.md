@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/17 - Risikomanagement/17 - Risikomanagement|17 - Risikomanagement]]"
 weitere_hauptthemen: []
 unterthema: "Portfoliorisiko"
@@ -10,19 +10,20 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-13
 ---
 
 # Expected Drawdown
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Die Renditen der Fälle, die nicht ins historische Muster passten, zeigen, welche Drawdowns zu erwarten wären, wenn das Muster mechanisch gehandelt würde.
+- Oft werden gerade die Ausnahmen zu großen Bewegungen; ein typisches Bild ist eine Gegentrend-Tendenz der meisten Fälle neben einer relativen Handvoll sehr großer Trendbewegungen.
+- Kennt man diese Ausnahmen, lassen sie sich suchen, untersuchen und unter Umständen selbst handeln.
 
 ## Funktionsweise
 

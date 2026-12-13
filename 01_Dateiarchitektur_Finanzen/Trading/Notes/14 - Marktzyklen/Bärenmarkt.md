@@ -130,6 +130,14 @@ aktualisiert: 2026-12-13
 - Im säkularen Bullenmarkt wird ein normalerweise konjunkturzyklusgebundener Bärenmarkt des Vierjahreszyklus gelegentlich zu einem Trading-Range-Markt.
 - Der Crash 1987 war eine weltweite Angelegenheit und hat wahrscheinlich die engere Korrelation der Aktienmärkte einzelner Länder begünstigt. Er war nicht auf die Vereinigten Staaten beschränkt.
 - Eine sehr starke relative Linie während fallender Preise deutete im Beispiel auf einen Primärbärenmarkt des World Index, der 2002 tatsächlich bestand.
+- Muster, die in den letzten Jahren eines Bullenmarkts signifikant wirken, können in einem Bärenmarkt vollständig verschwinden.
+- Schließt der Lookback viele Bullen- und Bärenmärkte ein, werden Perioden untersucht, die sich darin, wer und was die Märkte bewegt, radikal von der aktuellen Periode unterscheiden.
+- Seit 1980 betrug die Rendite der nächsten 200 Tage im S&P 500 nach Handel unter dem 200-Tage-Durchschnitt 7,32 Prozent gegen 8,68 Prozent nach Handel darüber; das allein rechtfertigt es nicht, bärisch zu werden.
+- Dasselbe kurzfristige Preismuster hat unter Bärenbedingungen andere Erwartungen als in einem größeren Bullenmarkt.
+- Nach einem Aufwärtstag unter dem 20-Tage-Durchschnitt des Cash-S&P 500 betrug die durchschnittliche Änderung des nächsten Tages minus 0,18 Prozent, gegen minus 0,04 Prozent nach einem Aufwärtstag über dem Durchschnitt.
+- Der Unterschied ist suggestiv, aber nicht stark genug, um allein die Hypothese zu begründen, Stärke in einem breiteren Abwärtstrend zu shorten; dafür braucht es weitere Untersuchungen dessen, was nach steigenden Tagen in fallenden Märkten geschieht.
+- Er nimmt nicht automatisch an, dass fallende Märkte weiter abstürzen.
+- Die Muster unter den steigenden Tagen unterscheiden sich oft von denen unter den fallenden Tagen.
 
 ## Funktionsweise
 

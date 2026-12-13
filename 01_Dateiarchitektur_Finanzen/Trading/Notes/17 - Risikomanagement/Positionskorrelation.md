@@ -58,6 +58,18 @@ aktualisiert: 2026-12-13
 - Im homogenen Duffie-Gârleanu-Modell ohne idiosynkratischen Faktor ist dieser Vektor ein austauschbares Bernoulli-Mischmodell; die Mischvariable ist 1 minus exp des negativen Integrals des systematischen Faktors.
 - Sind die Ausfallzahlungen eines First-to-Default-Swaps für alle Firmen gleich, lässt er sich wie ein Single-Name-CDS bewerten, dessen Hazard Rate die Summe der einzelnen Hazard Rates ist.
 - Preisformeln für Single-Name-Produkte aus einem Einzelfirmenmodell bleiben im Portfolio gültig, solange die Ausfälle bedingt unabhängig sind, und verlieren diese Gültigkeit, sobald man bedingte Unabhängigkeit verlässt.
+- Drei gleichzeitig mit voller Größe gehandelte Positionen, die hoch korreliert sind, bündeln das Risiko auf eine Idee, auch wenn es wie drei getrennte Positionen aussieht.
+- Aktien derselben Sektorgruppe liefen korreliert, und jeden Namen zu kaufen war keine Diversifikation.
+- Der Sektor-ETF hätte ähnlich gelegen und Kommissionen gespart.
+- Unabhängige Ideen heißen hier unkorrelierte Ideen.
+- Viele Trader glauben sich diversifiziert und handeln dieselbe Strategie oder Idee über mehrere verwandte Instrumente; sie nehmen damit mehr Risiko, als sie merken.
+- Ein Dow-Trade zusätzlich zu einem S&P-500-Trade fügt keine eigene Streuung der Positionen hinzu.
+- In Phasen hoher Risikoaversion bewegen sich Positionen in Aktien, Anleihen und Gold hoch korreliert, sodass das Kapital über die drei Klassen faktisch eine Wette ist.
+- Bei einer Korrelation der Strategierenditen von 0,20 teilen die Ergebnisse 4 Prozent Varianz; springt sie auf 0,70, liegt die Überlappung nahe 50 Prozent, und die Positionen laufen kaum noch unabhängig.
+- Für einen diversifizierten Daytrader sollen die Korrelationen der Renditen aus verschiedenen Setups und die seriellen Korrelationen der Renditen unter den Trades und über die Tageszeiten über die Zeit relativ bescheiden sein.
+- Feste Meinungen, die alle Trades in eine Richtung verzerren, sind das Risiko des Daytraders.
+- Ob das Geschäft ausreichend diversifiziert ist und ob die Diversifikation sich ausweitet oder verengt, sieht man, indem die Trades nach Strategie geteilt, die Tagesergebnisse in Excel eingetragen und die Korrelationen über verschiedene Perioden berechnet werden.
+- Bei Positionen, die über Tage gehalten werden, wird die Rendite jeder Strategie so gerechnet, als wäre am Ende jedes Handelstags alles verkauft worden; das zeigt, ob die Positionen sich im Gleichschritt oder unabhängig bewegen.
 
 ## Funktionsweise
 
@@ -74,6 +86,9 @@ aktualisiert: 2026-12-13
 
 ## Regeln und Kriterien
 
+- Long Gold und gleichzeitig ein Short in einer anderen Aktie oder einem anderen Sektor nach schlechten Nachrichten zählen als verschiedene Ideen.
+- Ohne vier unkorrelierte Ideen wird nicht die ganze Kaufkraft eingesetzt.
+- Liegen vier unkorrelierte Ideen vor, wird das Kapital gleichmäßig über die Setups verteilt, darunter kurze Scalps und längere Zeitebenen sowie Long und Short.
 
 ## Risiken und Grenzen
 
@@ -88,6 +103,11 @@ aktualisiert: 2026-12-13
 - Dieselbe Streuung auf beide Positionen senkt die Varianz gegenüber einem verdoppelten Einsatz nur in X, 36.000.000, und senkt zugleich den erwarteten Gewinn von 2.000 auf 1.500 Dollar.
 - ENL und RUK sind auf der kurzen Renditeskala negativ korreliert, deshalb liegt ihre Spread-Volatilität über beiden Einzelpositionen.
 - General Motors und Ford, erste sechs Monate 1999: durchschnittliche Korrelation 0,58, maximale 20-Tage-Korrelation 0,86, minimale minus 0,15. Für die Spread-Ausnutzung zählen die Wechsel der lokalen Korrelation der beiden Positionen.
+- Ein Trader verlor viel mehr, als er sollte und als sein Plan vorsah, weil er gleichzeitig drei hoch korrelierte Positionen in voller Größe handelte. Er lag falsch und wurde ausgeblasen.
+- Prüft man die Unit-Größe nach Trade-Idee statt nur nach Position, war klar, dass er sich nicht sicher war, kleinere Einsätze zu wollen. Er war aufgebracht, weil er mit der Idee falsch lag, nicht weil er die Risikomanagement-Disziplin verletzt hatte.
+- Ein Händler mit vielen Titeln und Optionen für Hedging und Richtung war oberflächlich breit aufgestellt, aber alle Positionen hingen vom Aufwärtstrend ab; in der Range und im Bärenmarkt endeten die Gewinne.
+- Hochfrequente Daytrader senken die Gleichläufigkeit durch eine relativ ausgeglichene Mischung aus Long- und Short-Positionen, durch verschiedene Zeitrahmen oder durch verschiedene Aktien.
+- Im Paarbeispiel stehen der Russell 2000 und der Dow Jones Industrial in gleichen Dollarbeträgen gegeneinander, ausgelöst durch relative Stärke des NYSE TICK gegenüber dem Dow TICK, sodass die beiden Seiten nicht dieselbe Wette auf die Richtung des S&P 500 sind.
 
 ## Unterschiedliche Quellenpositionen
 

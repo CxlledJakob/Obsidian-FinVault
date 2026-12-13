@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-13
 ---
 
 # Intraday-Volatilität
@@ -51,6 +51,9 @@ aktualisiert: 2026-12-01
 ## Funktionsweise
 
 - Die Bekanntgabe läuft in sehr kurzer Zeit über die erste Zahl, oft eine Revision früherer Perioden und danach die Komponenten.
+- Die letzten 20 Handelstage liefern die mediane Hoch-Tief-Spanne über verschiedene Halteperioden, 30 Minuten, 60 Minuten und so weiter, sowie die Streuung um diesen Median, also die Spanne der langsamsten und der geschäftigsten Märkte.
+- Im Tagesverlauf wird geprüft, ob die heutigen Spannen vom 20-Tage-Durchschnitt abweichen. Das gibt ein Gefühl für die entstehende Volatilität des gehandelten Tages und passt die Erwartungen an, während man handelt.
+- Dieselbe Verschiebung entsteht beim Wechsel von einem Markt zum anderen, etwa vom S&P 500 zum Öl, oder von einer Aktie zur anderen. Daytrader von Einzeltiteln springen oft von Sektor zu Sektor und handeln Titel mit verschiedenen Volatilitätsmustern.
 
 ## Voraussetzungen
 
@@ -60,6 +63,7 @@ aktualisiert: 2026-12-01
 
 ## Regeln und Kriterien
 
+- In niedriger Volatilität werden kleinere Gewinne und Verluste genommen, bei Expansion größere. Schnelle Märkte werden nicht identisch zu langsamen gehandelt.
 
 ## Risiken und Grenzen
 
@@ -71,6 +75,8 @@ aktualisiert: 2026-12-01
 
 ## Beispiele
 
+- Im S&P-E-Mini waren Januar und Mai 2008 die Vergleichsmonate. Der VIX war deutlich gesunken. Die mediane Hoch-Tief-Spanne der Halbstundenperioden betrug im Januar 0,60 Prozent und im Mai 0,28 Prozent. Für den aktiven Daytrader liefen die Märkte im Mai nur halb so weit wie im Januar.
+- Eine 12-Punkte-Bewegung des S&P-E-Mini am Morgen lag am äußersten oberen Ende der jüngsten Erwartungen.
 
 ## Unterschiedliche Quellenpositionen
 

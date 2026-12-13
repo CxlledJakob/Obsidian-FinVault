@@ -57,6 +57,12 @@ aktualisiert: 2026-12-13
 - Wandelanleihen nach Wahl der Gesellschaft in Vorzugs- oder Class-A-Aktien sind nichts anderes als eine Vorzugsaktie im Gewand einer Anleihe. Wer das weiß und die Vorzugsaktie will, hat keinen Grund zur Klage. Ein solches Konstrukt lädt aber zu Verschleierung und möglicher Falschdarstellung ein.
 - Wandelanleihen mit einem Einführungskurs weit über pari schaffen unter dem Anschein einer attraktiven Anlage ein im Kern spekulatives Papier und sind deshalb abzulehnen. Die Zeichnung zu pari durch Aktionäre ändert daran nichts: Die wesentliche Natur des Engagements bestimmt der anfängliche Marktwert des Papiers, auf das gezeichnet wird.
 - Eine gleitende Skala nach Blöcken täuscht den Inhaber über die wirkliche Natur und den Wert dessen, was er besitzt. Komplizierte Wandlung in Vorzugsaktien, Stammaktien oder eine Mischung soll vermieden werden, weil sie Verwirrung schafft.
+- Dieselbe Vorsicht, Gewinne nicht abzugeben, wurde von der Rahmung, kein Geld zu verlieren, zur Rahmung umgestellt, man glaube nicht, Geld verdienen zu können.
+- Botschaften der Sicherheit wurden damit zu Botschaften geringen Selbstvertrauens.
+- Dieses Umrahmen sollte das Muster nicht beschönigen, sondern das Unbehagen verschärfen und die Bereitschaft zur Änderung erhöhen.
+- Gedanken als Dialoge zu fassen gibt die Chance, die mentalen Karten umzurahmen, die Denken, Fühlen und Handeln leiten.
+- Dieselbe Verlustsituation nach einer unerwarteten Zinserhöhung wurde von Selbstbeschimpfung zur Rahmung umgestellt, die Idee habe hohe Wahrscheinlichkeit gehabt und die Verluste seien in den geplanten Grenzen geblieben.
+- Derselbe frühe Gewinnausstieg wurde von Selbstvorwurf zur Rahmung umgestellt, der Markt sei den Tag über choppy gewesen und der Plan sehe dort schnellere Gewinnmitnahme vor.
 
 ## Funktionsweise
 
@@ -72,6 +78,7 @@ aktualisiert: 2026-12-13
 
 ## Risiken und Grenzen
 
+- Die Selbstbeschreibung, der beste Trader zu sein und sicher viel Geld zu machen, ist kein konstruktives Umrahmen; sie verstärkt unrealistische Erwartungen und legt Enttäuschung an.
 
 ## Beispiele
 

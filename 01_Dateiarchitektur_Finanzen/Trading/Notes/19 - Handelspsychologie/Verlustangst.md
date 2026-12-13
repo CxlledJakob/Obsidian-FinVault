@@ -59,6 +59,81 @@ aktualisiert: 2026-12-13
 - Wer der Angst nicht widerstehen kann, sollte nicht in engem Marktkontakt bleiben und das anlegbare Vermögen einem Fachmann übergeben.
 - Geldverlust kann nach Graham auch psychisch verstörend sein.
 - Angst aus dem finanziellen Schaden eines eben erlittenen Verlusts oder die Furcht vor weiterem Verlust kann die Fähigkeit erheblich behindern, die nächste Gelegenheit zu nutzen.
+- Viele Trader kommen erst nach erschütternden Verlusten zum Selbstcoaching. Die lebhafte Angst, das nie wieder zu erleben, trägt danach das gute Handeln, nicht das Sich-zur-Disziplin-Reden.
+- Angst hat einen Nutzen. Sie erhält Veränderung aufrecht, so wie die Angst vor den Folgen des Trinkens bei vielen Alkoholikern die Nüchternheit trägt.
+- Angst ist die adaptive Antwort des Körpers auf wahrgenommene Gefahr. Gefahr kann eine Funktion der Wahrnehmung sein und muss nicht die objektive Realität sein.
+- Furcht ist eine normale emotionale Antwort auf Gefahr und macht auf Flucht oder Kampf bereit. Wird normales Geschehen als Bedrohung gelesen, wird Furcht zu Angst: dieselbe Reaktion, ohne dass etwas zu fliehen oder zu bekämpfen ist. Die Gefahr liegt in der Wahrnehmung.
+- Bei Nervosität in einem Trade oder vor dem Aufsetzen ist zu unterscheiden, ob echte Gefahr im Markt liegt oder die Gefahr im Kopf.
+- Furcht ist der Freund des Handels, wenn sie auf echte Gefahrenquellen zeigt. Ein gefühltes Unbehagen geht oft der bewussten Erkenntnis einer Änderung der Marktbedingungen voraus.
+- Furcht als negative Emotion wegzudrücken oder zu ignorieren kann einen wichtigen diskretionären Hinweis kosten.
+- Das Ziel ist nicht, Emotion zu beseitigen oder zu minimieren, sondern die darunter liegende Information zu ziehen und der Erfahrung zeitweise zu trauen.
+- Blindes Handeln aus Emotion ist ein Desaster, besonders wenn das Gefühl Angst und keine realitätsbezogene Furcht ist. Gefühle zu ignorieren nimmt das Gefühl für die Märkte.
+- Nervosität ist eine Warnleuchte. Man ignoriert sie nicht und deckt sie nicht ab, sondern fragt, was falsch ist und was zu tun ist.
+- Furcht ist eine Warnleuchte und kein automatischer Handlungsbefehl. Sie sagt, dass etwas nicht richtig aussieht.
+- Zuerst anerkennen, dass man mit dem Trade nicht wohl ist. Dann fragen, warum, und ob sich etwas Wichtiges geändert hat. Das trennt realistische Furcht von normaler Angst in ungewohnter oder unsicherer Lage.
+- Konfidenz kommt nicht aus der Abwesenheit von Furcht, sondern daraus, unter Stress und Unsicherheit die beste Leistung bringen zu können.
+- Viele Male ist Furcht einfach Furcht vor dem Unbekannten, das Nebenprodukt einer Änderung. Das heißt nicht, den Trade auszulassen.
+- Angst zeigt oft auf das größte Wachstum, weil sie beim Verlassen des Bekannten entsteht. Ein neuer Markt oder ein neues Setup, eine höhere Größe und das Halten bis zum Ziel sind solche Lagen. Furcht kann dann ein Marker für Gelegenheit sein.
+- Leistungsangst ist das Denken über die Leistung, das den Vollzug stört, und wahrscheinlich das häufigste Problem in Proprietary-Firmen und Hedgefonds. Sie lässt gute Trades im Slump aus und schneidet Gewinner ab, und sie tritt auch auf, wenn nach guter Phase größere Positionen genommen werden.
+- Katastrophendenken behandelt den Verlust als Bedrohung von Selbstbild oder Lebensunterhalt statt als normalen Teil unter Unsicherheit. Danach wird gehandelt, um nicht zu verlieren.
+- Die Katastrophe aus dem negativen Ausgang zu nehmen, indem man weiß, Rückschläge handhaben zu können, verhindert lähmende Leistungsangst. Sie schmilzt, sobald es in Ordnung ist, etwas zu vermasseln.
+- Die Frage, wie es sich anfühlt, ausgestoppt zu werden, kann die Positionsgröße bestimmen. Ein zu großer Trade erzeugt schon bei einer normalen, erwartbaren Gegenbewegung Stress über die verlorenen Dollar und verhindert wirksames Management.
+- Ohne vordefiniertes Ziel ist es leicht, sich in den Tick-Bewegungen zu verfangen und aus Angst und Gier zu handeln, die mit der ursprünglichen Trade-Idee nichts zu tun haben.
+- Normale Rücksetzer auf dem Weg zum Gewinnziel werden als Bedrohung der Buchgewinne erlebt, wenn das Vertrauen in die Idee fehlt, statt als Gelegenheit, zu guten Preisen aufzustocken.
+- Liegt der Stop auf Breakeven, trifft eine plötzliche ungewöhnliche Gegenbewegung das Konto nicht. Bedrohlich ist dann, wie der Rücksetzer verarbeitet wird: Selbstkritik, verpasste Gelegenheit, Frustration. Vermieden wird dieses Unbehagen, nicht der Dollarverlust.
+- Wer vorzeitig aussteigt, glaubt oft, den Trade zu managen, und managt in Wahrheit die eigenen Gedanken und Gefühle zu diesem Trade.
+- Adverse Excursions im Voraus durchzuspielen nimmt ihnen einen Großteil ihres Bedrohungswerts.
+- Ein Trade, der in der Vorstellung durch das mentale Stop-Niveau läuft, bevor der Ausstieg ausgeführt werden kann, ruft eine milde Form der Angst oder Frustration hervor, die normalerweise zu unerwartetem Verlust gehört. In dieser milden Form werden geplante, disziplinierte Reaktionen geprobt.
+- Die Bildarbeit soll Angst, Gier, Frustration und Langeweile fühlbar machen und die Versuchung, mit den üblichen negativen Mustern zu antworten. Geprobt wird, diese Muster in Schach zu halten.
+- Ein konkretes Szenario ist die Versuchung, aufzustocken, wenn die Position durch das Stop-Niveau läuft, statt den Stop auszuführen.
+- Setup-Kriterien werden nach einem Verlust oder einer Verlustserie aus Risikoaversion verletzt.
+- Emotional schädigende Verluste und große Drawdowns aus unvorbereiteten Änderungen können dazu führen, Veränderung zu fürchten. Der schlimmste psychologische Fehler ist, sich selbst zu traumatisieren.
+- Stress-Inokulation ruft die stressenden Lagen vorher hervor, damit das Coping mobilisiert ist, wenn sie im Handel wirklich eintreten. Die Exposition bleibt stark genug für adaptive Antworten und nicht so stark, dass sie eine große Bedrohung ist.
+- Risiko und Unsicherheit des Tradings, Gewinne und Verluste, Siege und Niederlagen lösen Gefühle aus der Vergangenheit aus.
+- Unkluge Risiken, um zu beweisen, dass man erfolgreich ist, füllen die emotionale Lücke nicht. Die Risiken werden immer größer, bis das Konto explodiert und die schlimmste Befürchtung bestätigt wird. Ohne Lösung des Kernkonflikts hilft kein Feintuning der Methoden.
+- Die Abwehr beim Verlust besteht, weil tief innen der Glaube fehlt, Schmerz oder Trauer des Verlusts auszuhalten. Einmal kann dieser Schmerz unerträglich gewesen sein. Als reifer Erwachsener lassen sich normale Verluste in Geschäft, Markt oder Liebe tragen. Es fühlt sich nicht so an, und die alten kindlichen Wege bleiben.
+- Das alte Ich fürchtete das Scheitern und setzte Zurückbleiben mit dem Verlust von Liebe und Anerkennung anderer gleich. Das neue Ich erkennt, dass das Ergebnis eines einzelnen Trades einen nicht zu einem besseren oder schlechteren Menschen macht.
+- Die alte Geschichte kann eine Angst vor Verlust sein, nach traumatisierenden Verlusten als Trader oder schon vor der Trading-Laufbahn. Aus dieser Angst wird es unmöglich, Trades bis zum logischen Stop-Loss oder Gewinnziel zu halten. Man greift dem Plan vor und steigt früh aus, um einen Gewinn zu schützen oder einen Verlust zu verkleinern.
+- Das Muster wehrt das Unbehagen des Verlusts ab, indem man vorzeitig aus dem Markt geht. Solange man es ausführt, bleibt man nicht in Kontakt mit der Angst und kann sie nicht meistern. Die Wiederholung verstärkt es.
+- Die neue Endung ist, die Abwehr zu verweigern und absichtlich im Trade zu sitzen, während die Angst bleiben darf. Früher war diese Angst zu bedrohlich, um bei ihr zu sitzen. In einem späteren Lebensabschnitt, mit mehr Ressourcen, lässt sie sich aushalten, und man muss sich nicht weiter gegen sie wehren.
+- Mit dem Grundkonflikt und den Gefühlen in Kontakt zu kommen, gegen die man sich am meisten gewehrt hat, ist für die psychodynamische Veränderung entscheidend.
+- Die Probleme sind Weisen, sich vor furchtsamen Erinnerungen, Gefühlen oder Wünschen zu schützen. Sind die Ängste erlebt und anerkannt, werden sie so gelenkt, dass sie den Tradingplan nicht entgleisen.
+- Zu den automatischen Gedanken unter Risiko und Unsicherheit gehört: ich kann es mir nicht leisten, Geld zu verlieren.
+- Ein Katastrophenschema sagt, es wäre schrecklich, wenn der Trade nicht aufginge. Ein Sicherheitsschema sagt, man könne nicht handeln, der Markt sei zu gefährlich.
+- Adverse Marktereignisse persönlich zu nehmen und sich zu sorgen gehören zu den häufigen kognitiven Mustern, die Trader zur Veränderung vornehmen.
+- Märkte können einen nicht ängstlich machen. Die Bedrohung liegt darin, wie die Marktergebnisse gesehen werden. Ist das Risiko ordentlich gemanagt, ist ein einzelner Trade oder ein einzelner Tag nicht übermäßig bedrohlich. Hohe Bedrohung ist ein Deutungsproblem.
+- Bei Plänen auf gezeigten Edges und ordentlicher Risikokontrolle hat Trading Belastungen, soll aber nicht von Distress erfüllt sein.
+- Das Schema Gefahr vermeiden kann nützlich sein, um Positionen zu bemessen und Verluste zu begrenzen. Verzerrt wird es, wenn Gefahr als jeder Rückgang von einem Equity-Hoch gilt und nicht als echter Kapitalverlust. Dann wird es besonders schwer, in Gewinntrades zu bleiben, und die kurzfristige Sicherung verpasst die längerfristige Bewegung. Gewinne zu kurz abzuschneiden ist die gleiche Gefahr.
+- Angst vor Geldverlust setzt die Stops zu eng, choppige Bewegung erzeugt mehr Verluste, und die Angst steigt weiter. Der Zyklus ist in sich geschlossen.
+- Das Schema, Verlust sei gleich Versagen, macht selbst normale Marktverluste übermäßig belastend und löst Hoffnung, das Halten über den Stop und das Nachlegen aus.
+- Leistungsangst, die einen handlungsunfähig vor klaren Signalen lässt, lässt sich neu rahmen als Umsicht beim Risiko und als Erfolg darin, große Verluste zu vermeiden. Dieselbe Urteilskraft kann Gelegenheit so nutzen, dass man abgesichert bleibt.
+- An neuen Konto- und Tages-P/L-Hochs wurde ein profitabler Trader ungewöhnlich risikoavers, kürzte die Größe und handelte seltener, weil er diese Hochs nicht verspielen wollte.
+- Das Selbstgespräch, die Gewinne festzuhalten und nie pleitezugehen, wenn man einen Gewinn mitnehme, wurde als Zweifel gelesen, die Gipfel zu überschreiten.
+- Derselbe Zweifel betraf die Fähigkeit, Drawdowns aufzuholen.
+- Er gab sich deshalb mit einer stetigen, aber bescheidenen Equity-Kurve zufrieden.
+- Die Rede, kein Geld zu verlieren, wurde als geringes Selbstvertrauen gelesen, Geld verdienen zu können.
+- Die übervorsichtige Haltung hielt seine Emotionen in Schach, und genau diese Erleichterung machte das Muster schwerer zu ändern.
+- Die Angst, einen Move zu verpassen, wurde benannt und nicht in ein Hinterherjagen umgesetzt.
+- Angst in einem volatilen Markt führt zum vorzeitigen Ausstieg, und die Erleichterung, draußen zu sein, wiegt Chance und Risiko auf.
+- Verwaltet werden dann Emotionen, nicht Kapital.
+- Nach großen Verlusten kann der Ausstieg sofortige Erleichterung bringen, und spätere Angst löst denselben Ausstieg aus, auch wenn Halten finanziell besser wäre.
+- Diese Verknüpfung kann die vorherige Planung überwältigen.
+- Ein Trader, der beim Shorten in einem Aufwärtstrend mehrfach groß verlor, fühlte danach Angst beim Shorten, auch bei kleiner Größe.
+- Die Verlustgefühle kamen als konditionierte Reaktion zurück und hemmten den Handel.
+- Reize, die mit der ursprünglichen Verletzung verbunden sind, lösen Erinnerung und Gefühl aus, analog zu Flashbacks.
+- Viele extreme Reaktionen auf Marktereignisse sind frühere Konditionierung und nicht eine frische Einschätzung der Lage.
+- Das Verweilen bei gefürchteten Szenarien untergräbt die Selbstwirksamkeit und lässt Gelegenheiten verpassen.
+- Schmerzvermeidung ist eine mächtige Verstärkung, und viele zerstörerische Handelsverhalten sind ihr Ergebnis.
+- Für manche ist der Schmerz des Verlierens die schmerzhafteste Emotion, für andere Langeweile oder die Hilflosigkeit der Unsicherheit.
+- Der eine von zwei Tradern fürchtet, den laufenden Gewinn zu verlieren, und nimmt nach einem kleinen Rücksetzer den kleinen Gewinn.
+- Eine Angst ist nicht zu überwinden, wenn man ihr nachgibt, weil die Vermeidung selbst zur Belohnung wird.
+- Sorge ist die Antizipation eines ungünstigen Ausgangs und seiner Folgen, etwa eine Gelegenheit zu verpassen, falsch zu liegen oder die Karriere zu gefährden.
+- Sie untergräbt Vertrauen, stört die Konzentration und führt zu impulsiven Entscheidungen.
+- Junge Trader erleben oft mehr Stress nach Heirat, Kindern oder einem Hauskauf, weil die finanziellen Verpflichtungen Sorgen mitbringen.
+- Sorgen über kleine Dinge maskieren meist größere.
+- Einen längerfristigen Trade Tick für Tick zu verfolgen signalisiert eine tiefere Angst, etwa dass die Grundidee falsch ist.
+- Mit wenig im Risiko ist Panik schwer.
+- Große Verluste, die Stimmung und Vertrauen überwältigen, werden umprogrammiert, indem dieselben Marktbedingungen bei anfangs kleiner Größe wieder gestellt werden, während Selbstkontrolle geprobt wird.
 
 ## Funktionsweise
 
@@ -67,16 +142,40 @@ aktualisiert: 2026-12-13
 - Diese Gruppe handelt ohnehin aus Emotion und ist deshalb mit emotionalen Preisschwüngen leicht zu bewegen.
 - Die Käufer an den Böden haben einen anderen Druck: sie sehen einen möglichen Gewinn verrinnen, nicht einen Verlust, den sie erst aufholen müssen. Angst treibt sie noch nicht.
 - Beim Long-Legged Doji mit niedrigem Volumen werden Stops herausgeschlagen. Wer aus Angst auf diesem Ruck reagiert, sitzt in der Falle und bleibt besser draußen.
+- Wer sich nicht gut genug fühlt, kann mit Überleistung dagegenhalten und sich bis zur Erschöpfung und Hoffnungslosigkeit treiben, weil keine Leistung ersetzt, was fehlt. Im Trading wird bis auf die Knochen gearbeitet und bricht zusammen, wenn die Überleistung keine Ergebnisse bringt.
+- Ein überwältigendes Bedürfnis nach Sicherheit wehrt den Schmerz des Verlusts ab, die Verletzlichkeit, sich zu investieren und diese Investition zu verlieren. Die Abwehr hält Bindungen fern. Im Markt zeigt sich das als Dabbeln am Rand, ohne je nahe an das Potenzial zu kommen, und zurück bleibt Leere.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Zu jedem Ziel ein Andernfalls-Szenario setzen: die Folgen des Nicht-Durchhaltens lebhaft vorstellen und konkrete Fehlschläge aus dem fehlerhaften Verhalten im Detail wiedererleben. Das Gehirn ist zuerst auf Gefahr verdrahtet. Wer emotional mit der Gefahr der falschen Verhaltensweisen verbunden ist, gravitiert nicht zu ihnen.
+- Der Fokus auf das in der Woche bisher verlorene Geld erzeugt ein Gefühl von Gefahr, obwohl der Markt die Idee nicht widerlegt hat. Die Ausstiegsentscheidung reagiert dann auf die Sorge um die Profitabilität statt auf den Markt.
+- Pausen nach Verlusttrades helfen, über die Verluste und das daraus Lernbare nachzudenken.
+- Angst lässt einen guten Trade verlassen, bevor er das Kursziel erreichen kann. Die Angst, einen Trade zu verpassen, führt zum Einstieg zum schlechtestmöglichen Zeitpunkt.
+- Akzeptiert man Verlieren nicht als normal und fehlen Größengrenzen und Stops, wird der Stress eines gegenläufigen Trades eher zu Distress, und Fokus sowie schnelle Korrekturen leiden.
+- An einer Unterstützung, an der Volumen und TICK austrocknen und die breiten Indizes das neue Tief nicht bestätigen, kann die Furcht adaptiv sein und zur Deckung führen, bevor der bewusste Schluss die Gefahr vollständig benennt.
+- Wer vor dem Stop Angst bekommt und die Idee vorzeitig aufgibt, reagiert oft nicht auf diese Position, sondern auf ältere Verluste, etwa aus dem Vorjahr oder aus einer Beziehung. Die Idee aufzugeben nimmt diese alten Verluste nicht weg.
+- Das gilt, wenn Größe und Stop verantwortungsvoll sind. Fehlt das, ist die Angst eine vernünftige Reaktion auf schlechtes Trading und nicht auf die Vergangenheit.
+- Bei richtiger Größe und angemessenem Chance-Risiko in Stops und Zielen entsteht eine Lage ohne Katastrophe. Entweder macht man Geld, oder man erfährt am eigenen Erleben, dass der Verlust nicht so schlimm und nichts zu fürchten war. Dem eigenen Worst Case zu begegnen und zu sehen, dass man ihn tragen kann, erzeugt ein starkes Gefühl von Vertrauen und Meisterschaft.
+- Zu sehen, dass man emotionale Worst-Case-Szenarien durchlebt und ohne dauerhaften Schaden herauskommt, ist die korrigierende emotionale Erfahrung.
+- Den eigenen Ängsten zu begegnen ist der beste Weg, über sie hinauszukommen.
+- Verlust, Versagensangst und Enttäuschung lassen sich tragen. Der Coach muss einem das nur beweisen.
+- Bei Schwierigkeiten Größe und Risiko zu senken, schafft einen sicheren Rahmen, den Ängsten direkt zu begegnen statt mit Abwehr. Weniger Risiko erzeugt Erfahrungen von Sicherheit.
 
 ## Regeln und Kriterien
 
 - Maximum-Trades gehen oft mit Angst einher. Bei geringerem Kapital kann ein Option-Spread diese Angst senken.
+- Bei Furcht vor dem Einstieg prüfen, ob wirklich ein Edge vorliegt: mit dem Trend, günstiges Belohnung-zu-Risiko, früher erfolgreich gehandeltes Muster, genug Volumen und Volatilität.
+- Die Furcht ist das Signal, die eigenen Kriterien zu prüfen, darunter Volumen in Handelsrichtung, Volumen am Bid gegen Offer, und wie viele Aktien am Bid oder am Offer handeln.
+- Im Coaching wird laut gesprochen, um zu trennen, ob die Nervosität berechtigt ist, weil die Erwartungen nicht günstig sind, oder ob die Idee gut ist und die Unsicherheit aus einem Slump kommt.
+- Trader fürchten oft negative Folgen des Festhaltens an den Regeln; ein Regelexperiment kann zeigen, dass diese Folgen beherrschbar sind.
+- Die Auslöser werden erst in der Vorstellung und dann live gestellt, von kleiner zu voller Größe, bis die Verbindung von Situation und Angst erlischt.
+- Leichtere Szenarien werden wiederholt, bis sie keine Angst mehr auslösen, danach die stressreicheren, bis zum schlimmsten Fall.
+- Den schlimmsten Fall zu visualisieren und den Umgang damit zu proben macht das Szenario zur Routine ohne starke Emotion.
+- Wer sich sorgt, fragt, was die wirkliche Angst ist; oft sind Größe und Stop schon so gelegt, dass die Sorge um den einzelnen Trade unnötig ist.
+- Bei Chaos wird die Größe vorübergehend gesenkt.
 
 ## Risiken und Grenzen
 
@@ -86,9 +185,12 @@ aktualisiert: 2026-12-13
 
 ## Beispiele
 
+- Am SPY war die Furcht adaptiv, weil konkrete Gefahren benennbar waren: Unterstützung, austrocknendes Volumen und TICK, fehlende Bestätigung von Russell 2000 und NASDAQ 100. Die Deckung kam, bevor der Markt in der nächsten halben Stunde deutlich höher lief. Dieselbe Furcht als negative Emotion wegzudrücken hätte den diskretionären Hinweis gekostet.
+- Nach einer Erhöhung der durchschnittlichen Positionsgröße war die Nervosität Angst vor dem höheren Risiko je Trade, nicht ein Fehler im Trade. Stop-Niveaus und Plan erlaubten, sie auszuhalten und vom höheren Risiko zu profitieren.
 
 ## Unterschiedliche Quellenpositionen
 
+- Entgegen der Lehre der Vertreter des positiven Denkens ist Angst ein Werkzeug, das Veränderung trägt, nicht nur ein Zustand, den man beseitigen müsste.
 
 ## Eigene Erkenntnisse
 

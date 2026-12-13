@@ -82,6 +82,12 @@ aktualisiert: 2026-12-13
 - In der Katastrophenbewegung zielt die Reaktion auf ein altes, nicht wirklich relevantes Benchmark-Niveau statt auf das Mittel.
 - Kurzfristige katastrophische Rücknahmen sind gewöhnlich partiell.
 - Fehlt zu einem Kaufsignal ein gegenläufiges Verkaufssystem, ist das System nicht präzise entworfen.
+- Der Leitsatz, die überdehnte Seite zahlen zu lassen, hielt den Wettbewerbsinstinkt wach und den Trader in Gewinntrades.
+- Im Journalbeispiel lief der Markt nach einem zu frühen Gewinnausstieg fünf Punkte weiter.
+- Verlusttrades in choppy Phasen wurden länger gehalten und drehten, bevor die fernen Ziele erreicht waren.
+- Ein Trader nahm den Gewinn oft auf dem ersten Rebound zur Hochwassermarke und kürzte damit die ursprüngliche Idee.
+- Die Position lief danach ohne ihn zum Anfangsziel.
+- Viele werden aus guten Trades geschüttelt, wenn das Ziel ist, nicht zu verlieren, statt Gewinne zu maximieren.
 
 ## Funktionsweise
 
@@ -192,6 +198,15 @@ aktualisiert: 2026-12-13
 - Ein kürzerer Lookback signalisiert den Ausstieg zu früh und schreibt den Verlust fest.
 - Ein längerer Lookback erzeugt den Standardgewinn über eine verlängerte Dauer und damit eine viel niedrigere Rendite.
 - Nirgendwo werden Gewinne beschleunigt; ohne Eingriff muss die Rendite sinken.
+- In einem den ganzen Tag choppy Markt gehört zum Plan, Gewinne schneller mitzunehmen.
+- Ein Trader stieg nicht aus, bevor hochvolumiges Weglaufen der überdehnten Long- oder Short-Seite sichtbar war.
+- Derselbe Trader stockte auf Rücksetzern auf, solange diese Seite überdehnt blieb.
+- Ein Ausstoppen am vorab gesetzten Niveau bei sehr günstigem Chance-Risiko und ein späterer Wiedereinstieg mit Gewinn gilt als positive Episode.
+- Ausgestiegen wird am geplanten Stop oder am bezeichneten Gewinnziel.
+- Das Ziel wird zu Beginn festgelegt.
+- In choppy Märkten werden erfolgreiche Trades kürzer gehalten, um den Move zurück in die Range oder den Ausbruch zu nutzen, statt auf ferne Ziele zu warten.
+- Läuft der Markt in die richtige Richtung, wird der ursprüngliche Plan bekräftigt: nichts hat sich geändert.
+- Die Buchgewinne werden dabei nicht verbucht, und der erste Rücksetzer wird nicht genutzt, um einen verpassten besseren Ausstieg nachzuholen.
 
 ## Risiken und Grenzen
 

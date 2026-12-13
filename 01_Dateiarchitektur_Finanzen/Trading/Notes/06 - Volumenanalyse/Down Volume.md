@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Down Volume
@@ -32,6 +32,10 @@ aktualisiert: 2026-10-30
 - Das tägliche Net Volume Ratio ist die Differenz aus Upside- und Downside-Volumen, geteilt durch die Summe aus Upside-, Downside- und unverändertem Volumen, und kann positiv oder negativ sein.
 - Das Cumulative Net Volume Ratio ist die kumulative Summe dieser Tagesratios; gleitende Durchschnitte wurden für 10 und 30 Tage als NVR10 und NVR30 gebildet.
 - Tabelle 8.2 nennt dieselben Größen Cum. Up Down Volume Ratio mit dem Kürzel CUDR sowie UDR10 und UDR30.
+- Schwache gegen starke Tage lassen sich am täglichen Advance/Decline-Verhältnis oder am Verhältnis von Up-Volumen zu Down-Volumen festmachen.
+- Beschränkt man die Sortierung auf die fallenden Tage und trennt sehr schwache von weniger schwachen Märkten, unterscheiden sich die Muster oft von denen der steigenden Tage.
+- Tage mit fallendem Volumen lassen sich mit 0 codieren und Tage mit steigendem Volumen mit 1.
+- Die Folgerendite lässt sich dann danach trennen, ob der heutige Anstieg oder der heutige Rückgang auf steigendem oder auf fallendem Volumen lag.
 
 ## Funktionsweise
 

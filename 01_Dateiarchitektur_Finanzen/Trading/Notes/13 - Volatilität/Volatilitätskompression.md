@@ -45,13 +45,18 @@ aktualisiert: 2026-12-13
 
 ## Regeln und Kriterien
 
+- Ist die Volatilität über die letzten 20 Tage bescheiden, liegen die Stops näher am Einstieg, die Gewinnziele bleiben eng, und Gewinne werden aggressiver und opportunistischer mitgenommen.
 
 ## Risiken und Grenzen
 
+- Wer in der hohen Volatilität verankert bleibt, setzt die Gewinnziele zu weit. In der komprimierten Volatilität erreicht der Markt sie im gehandelten Zeitrahmen nicht. Trades drehen und bleiben weit hinter den Erwartungen. Tag für Tag und Woche für Woche baut das Frustration auf.
+- Aus dieser Frustration werden Positionen verdoppelt, während die Gelegenheit austrocknet. Erhebliche Verluste entstehen allein durch diese Dynamik.
+- Der Wechsel von hoher zu niedriger Volatilität frustriert den aggressiven Trader.
 
 ## Beispiele
 
 - Im Beispiel hielt diese Phase etwa vier Monate in einer Spanne von ungefähr fünf Dollar.
+- Im Mai 2008, bei deutlich niedrigerem VIX als im Januar, schrumpfte die mediane 30-Minuten-Hoch-Tief-Spanne im S&P-E-Mini von 0,60 Prozent auf 0,28 Prozent. Die Märkte liefen für den aktiven Daytrader nur halb so weit.
 
 ## Unterschiedliche Quellenpositionen
 

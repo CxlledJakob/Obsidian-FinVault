@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-13
 ---
 
 # Entscheidungsjournal
@@ -18,20 +18,73 @@ aktualisiert: 2026-11-05
 
 ## Kurzdefinition
 
+- Ein kognitives Journal hilft, die Denkprozesse umzustrukturieren. Das Format ist eine Seite je Handelstag oder je Woche, je nach Handelsfrequenz, und jede Seite ist eine Tabelle.
 
 ## Kernaussagen
 
 - Glück und Können trennt nur eine Matrix aus Entscheidung, Grund und Ergebnis. Richtiger Grund und gutes Ergebnis ist Können, wobei es auch Glück sein kann. Richtiger Grund und schlechtes Ergebnis ist Pech. Falscher Grund und gutes Ergebnis ist Glück. Falscher Grund und schlechtes Ergebnis ist ein Fehler.
 - Die Matrix setzt eine schriftliche Aufzeichnung der Entscheidungen und der Gründe voraus. Sonst bleibt unsichtbar, ob man aus dem richtigen Grund oder aus einem Scheingrund richtig lag.
+- Das kognitive Journal trennt die Situation automatischer Gedanken, das Selbstgespräch und die Folgen für Stimmung, Verhalten und Handel.
+- Die vierte Spalte ersetzt automatische negative Gedanken durch realistischere, konstruktive Alternativen.
+- Die vierte Spalte ist die Stimme des inneren Coachs, nahe dem, was man einem anderen in derselben Lage sagen würde.
+- Diese Spalte muss detailliert sein; der kurze Satz, man solle nicht so hart zu sich sein, wirkt schwächer als eine ausgeführte Gegenrede.
+- Wirksam ist, in der vierten Spalte auch zu benennen, dass das automatische Denken den Handel gestört und Geld gekostet hat.
+- Eine fünfte Spalte erfasst die Tagesprofitabilität oder benotet die Handelsqualität, damit der Fortschritt im Selbstgespräch neben dem Handelsergebnis sichtbar wird.
+- Ein Audio-Journal spricht die Einträge in Echtzeit laut, strukturiert das Denken in den Pausen um und liefert eine Review am Tagesende.
+- Zuerst fühlt sich das Journal künstlich an; mit wiederholten Einträgen wird die Coach-Stimme verinnerlicht, und negatives Denken wird angefochten, sobald es auftaucht.
+- Händler scheitern am Journal oft, weil sie es logisch statt psychologisch führen.
+- Das Journal soll dem Handel helfen und nicht zur Last werden; wie es in die Routine passt, wird ausprobiert.
+- Deutlicher Fortschritt setzt voraus, dass die Zeit im Selbstcoaching die Zeit im negativen automatischen Denken übersteigt.
+- Das Journal für positives Denken beschreibt die Marktlage beim vorbildlichen Handel, das Selbstgespräch davor und dabei und den Beitrag dieses Selbstgesprächs zur guten Praxis.
+- Es beschränkt sich nicht auf profitable Trades; auch normales Verlieren bei gutem Prozess zählt.
+- Ein Trade mit sehr günstigem Chance-Risiko, am vorgegebenen Stop ausgestoppt und später mit Gewinn neu aufgenommen, ist dort eine sehr positive Episode.
+- Besonders nützlich sind Einträge, in denen die üblichen Fehler ausbleiben und alte Muster durchbrochen werden.
+- Das Wiederholen der festgehaltenen Denkweisen macht sie zu positiven Gewohnheiten.
+- Erwartungen werden wie Hypothesen behandelt, und Beobachtungen, die ein negatives Denkmuster widerlegen, verändern es.
+- Ein Blick auf jüngere Ergebnisse kann den Satz widerlegen, alles im Markt sei falsch, wenn in derselben Woche ausgezeichnete Trades lagen.
+- Die Beobachterfragen lauten, ob der Gedanke wirklich wahr ist, ob man ihn jemand anderem in der eigenen Lage sagen würde und ob man wollen würde, dass er einem jetzt gesagt wird.
+- Das Journal dient auch erfahrenen Tradern dazu, die eigenen besten Praktiken zu finden.
+- Sind die Auslöser der schlimmsten Trades unklar, katalogisiert das Journal über längere Zeit körperliche, situative, emotionale, beziehungbezogene und handelsbezogene Faktoren.
+- Die dabei gefundenen Muster weichen oft von denen ab, die man bisher erwogen hat.
+- Tägliches körperliches Befinden, also Wachheit, Energie und Gesundheitsgefühl, wird gegen die Tagesergebnisse gehalten.
+- Ein positives Journal über einige Wochen notiert, was richtig war, nicht was falsch war.
+- Die Kategorien sind Recherche und Vorbereitung, Qualität der Ideen mit Überzeugung, Zahl unkorrelierter Ideen, Qualität der Einstiege, Sizing und Ausführung der Ausstiege.
+- Qualität der Einstiege heißt günstiges Chance-Risiko und wenig Hitze je Trade, Sizing heißt Ein- und Aussteigen nach Plan, und die Ausstiege folgen Gewinnzielen und Stops.
+- Die beste Leistung jeder Kategorie wird konkret aufgeschrieben und vor dem Handel der nächsten Woche gelesen.
+- Zuerst werden auch sehr kleine richtige Dinge notiert, später nur größere, sodass auch an Verlusttagen etwas zu schreiben bleibt.
+- Journale, die nur Fehler listen, sind psychische Bestrafung und werden schwer durchgehalten.
+- Der Tausch der wöchentlichen positiven Berichte mit Peers verstärkt das Journal.
+- Die Variabilität der Renditen wird so intensiv verfolgt wie die Profitabilität.
+- Nach übergroßen Gewinnen oder Verlusten wird die Journalarbeit verdoppelt, um zu verarbeiten, was geschah und warum.
+- Das gilt für große Gewinne ebenso wie für große Verluste, weil Wiederholung das Ereignis vertraut macht und ihm die starke Emotion nimmt.
+- Die schmerzhaftesten Emotionen werden benannt, und ihr Auftreten im Handel wird verfolgt.
+- Der Wert eines Journals liegt in der späteren Durchsicht, nicht nur im ersten Schreiben. Enthält jeder Eintrag eine Lektion für die Zukunft, kann das Lernen von heute das Morgen bereichern.
+- Völlige Ehrlichkeit ist nötig: ein Fehltritt zeigt sich im Konto und muss dokumentiert werden, sonst wiederholen sich dieselben Fehler.
+- Auch mit Journal wiederholen sich Fehler, aber dann ist bekannt, dass es derselbe Fehler wieder ist.
+- Über die Gedanken in einem Trade, die Sicht auf die Märkte oder das, was ein Setup ausmacht, zu schreiben, strukturiert den Ansatz.
+- Über Probleme zu schreiben ist der erste Schritt, sie zu lösen.
 
 ## Funktionsweise
 
+- Die linke Spalte beschreibt die Ereignisse zur Zeit des Trading-Problems: was im Markt geschah, was geplant war und wie ein- oder nicht eingestiegen wurde.
+- Die zweite Spalte hält fest, wie man mit sich über das Problem spricht. Für das Selbstcoaching ist es am hilfreichsten, die Gedanken möglichst wortgetreu zu transkribieren und Denken und Fühlen einzufangen, nicht nur die Überzeugungen über die Ereignisse zu beschreiben.
+- Schlüsselformulierungen des transkribierten Selbstgesprächs zeigen das aktivierte Schema. Das Wort sollte ist oft ein Zeichen für ein perfektionistisches Selbstwertschema und führt zu wütendem Selbstgespräch und einem entmutigten Rahmen. Sobald Müssen und Sollen ausgelöst sind, wandert die Aufmerksamkeit von den Märkten zum Selbstwert. Dieses Selbstgespräch ist kritisch und strafend, nicht konstruktiv.
+- Die automatischen Gedanken der zweiten Spalte sind wie ein Tonband im Gehirn, das in bestimmten Situationen der ersten Spalte anspringt. Dieselben Formulierungen und Botschaften kehren von Situation zu Situation wieder. In der Durchsicht wird sichtbar, wie negativ und wie automatisch und roboterhaft das Selbstgespräch ist.
+- Emotionalen Wörtern und Formulierungen, die im Selbstgespräch wiederkehren, gilt besondere Aufmerksamkeit. Sie sind von den Kernschemas geformt.
+- Die dritte Spalte beschreibt, was aus dem Selbstgespräch folgt: die Gefühle und die Handlungen, persönlich und in Geld. Wütende perfektionistische Gedanken können dazu führen, für den Tag aufzuhören und zu schmollen, und damit Gelegenheit und das Lernen über den aktuellen Markt zu verpassen, oder zu Rachetrades, die noch mehr Geld verlieren.
+- Die häufigste Schwäche solcher Journale ist, dass die Einträge nicht konkret genug sind und entscheidende Details und damit das Verständnis fehlen.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Über die Zeit zementiert die dritte Spalte den vollen Preis der Verzerrungen. Zu sehen, dass das Denken wie ein Tonband mechanisch und in den Folgen sabotierend ist, brennt ein, dass Veränderung nicht optional ist. Tag für Tag dieselben Gedanken, dieselben Verhaltensweisen und dieselben Verluste und verpassten Gelegenheiten fokussieren den Geist und die Motivation.
+- Zwischen den Einträgen zu lesen, nicht nur in jedem einzelnen, zeigt die Verknüpfung der Gedanken. Ereignisse lösen Verzerrungen aus, die weitere Ereignisse und weitere Verzerrungen bringen. Erst wenn sichtbar ist, wie die mentalen Dominosteine fallen, lässt sich der Prozess unterbrechen, indem der Geist in eine andere Richtung gelenkt wird.
+- Das Journal um die Gedanken bei den besten Trades zu erweitern, macht die kognitive Arbeit lösungsorientiert.
+- Im Journal wird auf das Hoffnungsschema geachtet. Verlusttrades lösen dann automatische Hoffnung auf die Rückkehr zum Breakeven aus, Stop-Loss-Regeln werden verletzt, und danach folgen Bedauern und Selbstbeschuldigung.
+- Intuition hat im Trading einen Platz. Wishin dagegen ist gewöhnlich ein ausgezeichneter Punkt, glatt zu werden und die Perspektive zurückzugewinnen. Als eigener Beobachter können die negativen Gedanken selbst zu verlässlichen Trading-Indikatoren werden.
+- Die ausführlichen Einträge machen sichtbar, wie ein Selbstwertschema erst überkonfidente, dann frustrierte, dann niederlagehafte Gedanken auslöst und wie das Bedürfnis, sich vor dem Partner zu beweisen, die Handelsentscheidungen mitprägt.
 
 ## Regeln und Kriterien
 
@@ -53,6 +106,16 @@ aktualisiert: 2026-11-05
 
 ## Beispiele
 
+- Chris Czirnichs heutiges Handelsjournal reicht mehr als vier Jahre zurück und umfasst etwa 5.500 Trades.
+- Das Journal sagt ihm, ob eine Kante da ist, welcher Ansatz funktioniert und welcher ein großer Fehlschlag war, und wie er bestimmte Markttypen handhabt.
+- In einer rauen Phase schaut er, ob es eine ähnliche Erfahrung gab und ob die damalige Lösung trug.
+- Vor einem großen Fehltritt kommen bei ihm meist ein paar Tage mit immer kleineren Gewinnen. Rückblickend war er unsicher, etwas am Markt änderte sich, und er änderte sich nicht mit.
+- Am nächsten Tag oder an den nächsten zwei holt er es oft zurück, bevor ein zweiter tiefroter Tag kommt; danach kleinere Gewinne, Konsolidierung, dann die nächste Trendbewegung.
+- Sein Blog Globetrader, www.globetrader.blogspot.com, machte ihn rechenschaftspflichtig. Manche Kommentare älterer Trader wurden ein fester Teil seines Systems. Einen öffentlichen Blog muss man nicht führen.
+- Michael Seneadza hielt detaillierte Notizen für unnötig, weil er sich auf sein Gedächtnis verließ. Nach einer rauen Stelle und wenigen Wochen eines detaillierten Journals sprangen selbstschädigende Muster hervor, darunter das zu frühe Nachziehen der anfänglichen Stops.
+- Charles Kirks BOO-Buch, Book of Observations, enthält die detaillierte Bilanz jedes Trades, Marktbeobachtungen und Gelerntes sowie jede Strategie und jeden Screen mit der Performance über verschiedene Zeiträume, abgelegt in der Datenbank do-Organizer unter www.gemx.com.
+- Eine Datenbank macht aus dem Journal ein aktives Forschungswerkzeug. Kirks größter Fehler war, das Buch nicht früher begonnen zu haben.
+- Corey Rosenbloom führt neben der Performance-Tabelle ein idealized trade notebook: er druckt den Intraday-Chart, am häufigsten den Fünf-Minuten-Chart, zeichnet die idealen Trades von Hand ein, legt die Fills darüber und sieht, wie nah er der gesamten möglichen Bewegung kam.
 
 ## Unterschiedliche Quellenpositionen
 

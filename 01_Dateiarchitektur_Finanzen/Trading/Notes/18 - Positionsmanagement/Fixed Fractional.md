@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-13
 ---
 
 # Fixed Fractional
@@ -25,6 +25,9 @@ aktualisiert: 2026-11-29
 - Es gibt viele komplizierte Verfahren, die Positionsgröße zu bestimmen, aber das einfachste ist das beste.
 - Als der Autor Mitte der 1980er-Jahre zu handeln begann, war W. D. Gann sein Hauptleitfaden. Eine oft wiederholte Gann-Regel lautete, nie mehr als 10 Prozent des Kontokapitals auf eine Position zu riskieren.
 - Teure Lektionen zeigten, dass 10 Prozent auf einen einzelnen Trade viel zu viel sind. Professionelle Trader riskieren nur einen sehr kleinen Betrag auf einen Trade und einen kleinen Höchstbetrag auf alle offenen Trades.
+- Erfahrene Trader denken ihr Risiko in Prozent des Portfolios, nicht in absoluten Dollar, und erwägen, es zu kürzen, wenn sie auf das Jahr 5 Prozent im Minus sind.
+- Wer sich in Dollar kalibriert, tut sich schwer, die Handelsgröße mit wachsendem Portfolio zu erhöhen.
+- Wird die Handelsgröße verkleinert, standardisiert die Prozentkalibrierung das Risikomanagement. In Dollar werden Verluste laufen gelassen, weil sie absolut klein wirken. Ein Verlust von 20.000 Dollar auf 2.000.000 Dollar entspricht gefühlt 500 Dollar auf 50.000 Dollar, wenn in Prozent gedacht wird.
 
 ## Funktionsweise
 
@@ -44,6 +47,11 @@ aktualisiert: 2026-11-29
 - Eine Unit heißt, dass der Trade 25 Basispunkte verlieren darf, bevor er ausgestoppt wird. Das begrenzt das Downside.
 - Bei stärkerer Überzeugung können 75 Basispunkte riskiert werden, eine Unit Size von 3.
 - Die Turtles haben eine eigene Methode der Unit Size. Das Buch wählt der Einfachheit halber einen leicht anderen Weg.
+- Eine der geprobten Regeln bemisst den Trade so, dass ein fester, kleiner Prozentsatz des Portfoliowerts auf die einzelne Idee riskiert wird.
+- Diese Regel wird zusammen mit Ziel und Stop in der Konfrontationsübung wiederholt.
+- Der Wiederaufbau nach einem Trauma steigert die Größe erst nach Erfolg von klein auf das normale Risikoniveau.
+- Auf jeder neuen Größenstufe wird dieselbe Selbstkontrollübung mitgeführt.
+- Bei chaotischem Marktgefühl wird die Größe vorübergehend gesenkt; das Engagement bleibt, und der Druck fällt.
 
 ## Risiken und Grenzen
 

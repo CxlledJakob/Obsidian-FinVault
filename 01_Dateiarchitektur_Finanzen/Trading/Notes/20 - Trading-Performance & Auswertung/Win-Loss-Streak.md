@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-13
 ---
 
 # Win-Loss-Streak
@@ -31,6 +31,12 @@ aktualisiert: 2026-10-30
 - Das Konzentrationsmaß ist 0 genau dann, wenn alle Gewichte gleich sind.
 - Das Konzentrationsmaß ist 1 genau dann, wenn nur eine Rendite von null verschieden ist.
 - Dieselbe Konstruktion misst, wie stark die Wetten auf einzelne Monate gebündelt sind.
+- Eine Gewinnserie nicht beenden zu wollen kann den ursprünglichen Stop außer Kraft setzen.
+- Solange die Position offen bleibt, bleibt die Hoffnung, die Serie sei intakt, und Aussteigen ist mit dem Bruch der Serie verknüpft.
+- Zu Ende gedacht hätte dieser eine schlechte Trade jeden Gewinn der Serie zurückgeben können.
+- Die emotionale Bindung an die Serie war stärker als der Zug, gut zu handeln.
+- Eine Serie von Verlusttrades, Verlusttagen oder Verlustwochen lässt einen hohen Hebel gegen den Trader arbeiten, bis er sich aufbläst.
+- Das Gesetz der Durchschnitte holt Trader ein, die für die Erregung der großen Schwünge handeln statt für Gewinne.
 
 ## Funktionsweise
 

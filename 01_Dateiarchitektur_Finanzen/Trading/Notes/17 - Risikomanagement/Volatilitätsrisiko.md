@@ -264,6 +264,14 @@ aktualisiert: 2026-12-13
 - Seit Anfang 2004 bei historisch niedriger Volatilität fehlt empirische Führung für einen Spike; erhöhte Volatilität kann die Katastrophen überdecken und die Online-Ausnutzung unmöglich machen, sodass der Popcorn-Prozess zurückkehrt.
 - Länger zu warten kann ein Dauerkriterium sein statt eines Kriteriums der erwarteten Rendite, und längeres Warten auf einen größeren Aufbau bedeutet weniger Gelegenheiten.
 - Die katastrophische Reaktion ändert sich dabei nicht, weil sie auf ein altes, nicht wirklich relevantes Benchmark-Niveau zielt statt auf das Mittel.
+- Die Variabilität der eigenen Renditen wirkt auf die Handelspsychologie ebenso wie Gewinnen und Verlieren.
+- Gemeint ist der Absolutbetrag der täglichen oder wöchentlichen Änderung des Portfoliowerts.
+- Ändern Märkte ihre Volatilität oder wechselt die eigene Überzeugung, ändert sich diese Variabilität.
+- Trader lieben Volatilität, wenn sie verdienen, und hassen sie, wenn sie verlieren.
+- Je größer die finanziellen Schwankungen im Schnitt, desto größer die emotionalen.
+- Es ist unmöglich, emotional stabil zu bleiben, wenn die Schwankungen von Gewinn und Verlust stark vergrößert werden.
+- Hohes Risiko macht Gewinne und Verluste sehr groß relativ zur Portfoliogröße, und in einer Verlustserie arbeitet es gegen den Trader.
+- Gute Rendite je Risikoeinheit ist für die Psyche besser als extreme Renditemuster, auch bei gleichem Endertrag.
 
 ## Funktionsweise
 
@@ -293,6 +301,10 @@ aktualisiert: 2026-12-13
 - Sind alle Optionen gegenüber der Eingabe von 18 Prozent überteuert, kommen Spreads mit negativem Vega in Frage: Short Straddles und Strangles, Call- oder Put-Ratio-Spreads mit mehr Verkauf als Kauf, Long Butterflies und Short Calendar Spreads.
 - Bei Ratio Spread, Butterfly und Calendar Spread bleibt die Volatilität die primäre Sorge und die Richtung nur die sekundäre. Man kann die Richtung richtig haben und trotzdem scheitern, wenn die Volatilität falsch ist, weil der Spread die beabsichtigte Richtungscharakteristik dann nicht behält.
 - Einfache Vertical Spreads aus je einer Option derselben Art und derselben Fälligkeit bleiben unter allen Marktbedingungen bullisch oder bärisch. Zwei sonst gleiche Optionen mit verschiedenen Strikes können nie dasselbe Delta haben: der Juni-100-Call hat immer ein höheres Delta als der Juni-105-Call, auch tief im Geld nahe 100 oder weit aus dem Geld nahe 0, und der Dezember-105-Put immer ein stärker negatives Delta als der Dezember-95-Put.
+- Mehr Variabilität ist erwünscht, wenn man gut handelt und viele solide Ideen hat.
+- Die Variabilität wird gekürzt, wenn man die Märkte schlecht sieht und gute Ideen knapp sind.
+- Ausreißer gegenüber der eigenen historischen Norm warnen vor emotionalen Schwankungen.
+- Die Volatilität der eigenen Renditen soll in Grenzen bleiben; umsichtiges Sizing hält sie stabil, auch wenn die Märkte dicke Ränder haben.
 
 ## Risiken und Grenzen
 

@@ -43,6 +43,19 @@ aktualisiert: 2026-12-13
 - Es ist nicht leicht, an der Seitenlinie zu bleiben, während andere damit beschäftigt sind, reich zu werden.
 - In der Generation Merkins war das vielleicht letzte Beispiel der Spekulation um der Spekulation willen der Dotcom-Boom. Umsicht und Vorsicht weichen dann der Aufregung, und Sätze, die sonst lächerlich klängen, werden merkwürdig einleuchtend.
 - Anfang 2000, nahe dem Markthoch, nannte Arthur J. Samberg von Pequot Capital Management im Barron’s Roundtable vier Favoriten: Critical Path, DoubleClick, Kana Communications und Message Media. Er gab keine Zahlen und keine Preise und hielt das Gerede von einer Blase für lächerlich.
+- Ein häufiges Muster ist, Trades zu nehmen, weil man fürchtet, eine Marktbewegung zu verpassen, und nicht wegen eines günstigen Chance-Risiko-Profils der Idee.
+- Setup-Kriterien werden oft verletzt aus Angst, eine Gewinngelegenheit zu verpassen, oder aus Risikoaversion nach einem Verlust oder einer Verlustserie. Sind die Setups als feste Regeln gefasst und mental so geprobt, wird der Handel konsistenter, auch wenn er nicht mechanisch ist.
+- Viele Trader sind zu erpicht zu handeln. Sie suchen Aufregung und Gewinne und tun sich schwer, im Beobachten, in der Simulation und mit reduziertem Risiko zu bleiben.
+- Nach Verlustphasen ist es menschliche Natur, sofort in die Märkte zurückzuspringen, um das verlorene Kapital zurückzuholen. Das Ziel der Änderung ist, die richtigen Verhaltensweisen einzuprägen, nicht das Geld auf einmal zurückzuverdienen.
+- Die Regel, erst Stop-Loss und Gewinnziel zu messen und nur bei einem Verhältnis von Belohnung zu Risiko von 2:1 oder besser einzusteigen, bremst den, der spät in einer Bewegung aufspringen will.
+- Die schlimmsten Handelsentscheidungen müssen nicht die größten Verlusttrades sein. Es können Augenblicke sein, in denen eine goldene Gelegenheit einfach verpasst wurde. Die Reaktion, wie man das habe tun können, zeigt, dass man nicht im richtigen Mindset war und der Geist entführt worden war.
+- Die Forderungen, man müsse, solle und habe an Marktbewegungen teilzunehmen oder Geld zu machen, werden zu starren Absoluten und führen dazu, Bewegungen hinterherzulaufen, kleine Verluste nicht zu nehmen und Grundsätze guten Tradings zu verletzen.
+- Diese Forderungen erkennt man am inneren Gefühl von Druck. Aus Gelegenheit zu handeln fühlt sich anders an als aus Druck. Liegt der Fokus stärker auf den inneren Forderungen als auf den Trading-Regeln, ist der Verlust am wahrscheinlichsten.
+- Trader werden unruhig, wenn der Markt sich nicht bewegt, und springen auf jedes neue Hoch oder Tief in der Hoffnung, das sei der Ausbruch, nur um die Rückkehr in die langsame Range zu erleben.
+- Die Angst, einen laufenden Move zu verpassen, wurde ausdrücklich benannt und dann nicht in ein Hinterherjagen umgesetzt.
+- Mit der Möglichkeit einverstanden zu sein, einen Trade zu verpassen, hielt den Trader flexibel.
+- Bei den Ausführungsregeln zu bleiben brachte im Beispiel Geld, obwohl ein Trade ausgelassen werden konnte.
+- Ein guter Preis ist wichtiger als die Beteiligung an jeder Bewegung.
 
 ## Funktionsweise
 
@@ -63,6 +76,9 @@ aktualisiert: 2026-12-13
 - Ein verpasster großer Move wird zu spät nachgekauft, mit schlechter Trade-Location und überhöhtem Risiko.
 - Ein letzter Aufwärts-Spike zieht die verbliebenen Käufer hinein; gewöhnlich ist die Auktion erst danach vorbei.
 - Zur Eröffnung sind die meisten zu begierig, aus Angst eine Gelegenheit zu verpassen.
+- Statt der Gelegenheit hinterherzulaufen wird auf den ersten Rücksetzer Richtung null im NYSE-TICK gewartet.
+- Eingestiegen wird nur, wenn das Niveau auf dem nächsten Bounce hält.
+- Gespielt wird nur, wenn die Marktaktion zu den eigenen Parametern passt; der Markt muss zum Trader kommen.
 
 ## Risiken und Grenzen
 
