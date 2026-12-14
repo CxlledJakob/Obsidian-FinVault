@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-14
 ---
 
 # Lottery Preference
@@ -29,6 +29,20 @@ aktualisiert: 2026-11-29
 - Privatanleger halten tendenziell hochvolatile Aktien im Lotteriestil und unterdiversifizierte Portfolios.
 - Studien zur Risikoaversion kommen zu zwei Schlüssen: Menschen gewichten den Schmerz eines Verlusts stärker als die Freude eines gleich großen Gewinns, und sie bewerten sehr große positive Auszahlungen, Longshots, weit höher, als es deren Wahrscheinlichkeit rechtfertigt.
 - Ein volleres Renditemaß soll deshalb nicht nur die Höhe der erwarteten Rendite enthalten, sondern auch die Wahrscheinlichkeit sehr großer positiver Renditen. Gemeint ist nur der nicht diversifizierbare Teil dieser Schiefe, die Co-Schiefe.
+- Auf der Rennbahn meidet das Publikum die Wetten mit hoher Wahrscheinlichkeit und kleiner Auszahlung auf niedrig quotierte Pferde für Place und Show. Zusammen mit der schweren Bewertbarkeit dieser Wetten entstehen dadurch Edges.
+- Beim Lotto kümmert das Publikum die erwartete Rückzahlung von nur 40 bis 50 Cent je Dollar wenig, weil die Preise sehr groß sind. Typischerweise geht die Hälfte des Geldes in die Preise, ein Sechstel in Kosten und ein Drittel in Gewinn der Veranstalter.
+- Die Jahresumsätze der Lotterien in den USA und Kanada liegen zum Zeitpunkt des Textes über 30 Milliarden Dollar, die Nettogewinne der öffentlichen Hände über 10 Milliarden Dollar.
+- Im pari-mutuelen Lotto sind Zahlen mit Endziffer 0 oder 9 und hohe Zahlen unbeliebt. Sammlungen unbeliebter Zahlen haben eine leichte Edge, ein gesetzter Dollar ist im Mittel mehr als einen Dollar wert, und bei großem Carryover kann die Edge 100 Prozent oder mehr erreichen.
+- Der größte Teil dieses Erwartungswerts ist eine Chance von weniger als eins zu einer Million auf Jackpot oder Bonus. Im mittleren Fall stecken 77,2 Cent der 1,181 Dollar Erwartungswert darin, im extremen Fall 1,23 Dollar der 1,827 Dollar.
+- Die US-Auszahlung über zwanzig Jahre und die Besteuerung liefern erwartete Preise von etwa einem Drittel der kanadischen Bar- und steuerfreien Auszahlung.
+- Im Sieg-Markt sind Favoriten seit weit über 50 Jahren unterwettet und Longshots überwettet; Rabatte für Großwetter und Head-to-Head-Wetten an Wettbörsen haben diese Form teilweise verändert.
+- Bei Place und Show läuft die Verzerrung umgekehrt: Favoriten sind überwettet und Longshots unterwettet, sodass sich die Verzerrungen in der HZR-Analyse tendenziell aufheben.
+- Eine mit dem Erwartungsnutzen verträgliche Erklärung ist, dass die Wetter insgesamt risikofreudig handeln und sich verhalten, als wären die Gelegenheiten auf ein einziges Rennen beschränkt.
+- Alis Nutzen u(x) gleich 1,91 mal W hoch 1,1784 hat steigende absolute Risikoaversion, sodass bei sinkendem Vermögen mehr Risiko genommen wird; Verlierer setzen deshalb zunehmend auf längere Quoten.
+- Für großes Vermögen ist diese Nutzenfunktion nahezu linear, die Wetter sind dann nahezu risikoneutral.
+- Eine zweite Erklärung lautet, dass Spieler Kombinationen aus niedriger Wahrscheinlichkeit und hohem Preis den Kombinationen aus hoher Wahrscheinlichkeit und niedrigem Preis vorziehen; Glück und Unterhaltung fehlen beim Setzen auf Favoriten weitgehend.
+- Rosett baut über Parlays und andere Kombinationen Wetten mit niedriger Wahrscheinlichkeit und hohem Preis, um die Longshot-Schwanzverzerrung zu umgehen und die Favoritenverzerrung zu nutzen; Daily Double, Exacta und Quinella liefern danach dennoch keine positiven Nettorenditen.
+- Das Publikum nutzt Daily Double, Quinella und Exacta, um Einsätze mit niedriger Wahrscheinlichkeit und hoher Auszahlung zu konstruieren.
 
 ## Funktionsweise
 

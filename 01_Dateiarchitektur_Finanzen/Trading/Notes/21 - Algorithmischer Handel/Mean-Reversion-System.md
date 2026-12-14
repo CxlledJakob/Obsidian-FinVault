@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Mean-Reversion-System
@@ -72,6 +72,11 @@ aktualisiert: 2026-12-13
 - Die bislang beste Ausstiegsregel kombiniert die Dauer und die Größe der katastrophischen Bewegung.
 - Vor einer Wette muss die Hurdle-Mindestrendite erfüllt sein, damit keine Sammlung von Wetten entsteht, die in der Summe probabilistisch sichere Verlierer sind.
 - Beim Pop des Spreads ist die erwartete Rendite ein Bruchteil der Abweichung zwischen Spread und Prognosewert, und die Basisprognose des Popcorn-Prozesses ist eine als EWMA berechnete Konstante.
+- Für n korrelierte Ornstein-Uhlenbeck-Assets ist die optimale Log-Nutzen-Strategie selbstfinanzierend, und der Anteilsvektor ist die inverse Rendite-Kovarianz mal den Überschussdriften.
+- Bei einem Titel ist der Anteil (a minus b mal Logpreis plus ein halb Sigma zum Quadrat minus Zins) durch Sigma zum Quadrat.
+- Der Markt wird auf einem endlichen Intervall als vollständig und friktionslos angenommen; Lemma 2 bestätigt die Vollständigkeit des Mean-Reversion-Marktes.
+- Kargin behandelt die entsprechende Mean-Reversion-Strategie unter Liquiditäts- und Kreditgrenzen.
+- Transaktionskosten, Bid-Offer-Spreads und Liquiditätsgrenzen beschränken die Anpassungshäufigkeit; Korrekturterme zur Kürzung der Anteile stehen in Lv, Meister und Peters (2008).
 
 ## Funktionsweise
 
@@ -382,6 +387,7 @@ aktualisiert: 2026-12-13
 - Die europäischen Märkte sind seit Jahrzehnten dezimalisiert und die Hochfrequenz-Statistical-Arbitrage entwickelte sich dort erfolgreich, doch 2003 bis 2004 blieb die Rendite an NYSE, NASDAQ und in Europa aus.
 - Die öffentliche Kurshistorie legt nahe, dass die Gelegenheit übergroßer Renditen aus Intraday-Hochfrequenz riesig ist und andere Modelle braucht als die traditionelle Mean Reversion.
 - Einige Praktiker mit langer herausragender Historie lieferten weiter vernünftige bis gute Renditen, während die meisten scheiterten; das stützt sowohl eine unvollständige Zerstörung der traditionellen Gelegenheiten als auch die Entstehung neuer, und nur proprietäre Information könnte den Anteil jeder der beiden Behauptungen zeigen.
+- Abbildung 1 zeigt Preis, optimalen Anteil und Vermögen für a = 0,5, b = 0,2, Sigma = 0,1, Zins 0,03, Startpreis 10 und Startvermögen 10.
 
 ## Unterschiedliche Quellenpositionen
 

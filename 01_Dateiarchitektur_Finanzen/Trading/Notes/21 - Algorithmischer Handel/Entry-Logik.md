@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Entry-Logik
@@ -68,6 +68,31 @@ aktualisiert: 2026-12-13
 - Jedes Signal eines bewährten Systems ist ohne Frage zu befolgen.
 - Ein Verlusttrade kann als bezahlte Information gelesen werden, dass der Markt bei anhaltendem Verkauf die Overnight-Tiefs testet, und diese Lesart führte im Beispiel zum nächsten Trade.
 - Bauchhinweise aus jahrelangem implizitem Lernen, etwa zu Volumen und Intraday-Stimmung, beruhen nicht auf Hoffnung oder Angst, und die Performance leidet, wenn sie übergangen werden.
+- Eine Sieg-Wette zahlt nur bei Platz 1, eine Place-Wette bei Platz 1 oder 2 und eine Show-Wette bei Platz 1, 2 oder 3; alle Wetten haben begrenzte Haftung.
+- Technische Systeme nutzen nur die aktuellen Wettbeträge und setzen auf Overlays mit positivem Erwartungswert; fundamentale Systeme nutzen Vergangenheitsdaten aus Racing Forms und setzen, wenn die Gewinnwahrscheinlichkeit die Quote weit genug übersteigt, um den Track Take zu decken.
+- Die operative Näherung setzt nur auf das Pferd i*, das (Wi/W) geteilt durch (Pi/P) maximiert, zum Place, und auf j*, das (Wj/W) geteilt durch (Sj/S) maximiert, zum Show; oft ist i* gleich j*, und beides ist an der Totalisatortafel ablesbar.
+- Die Einsätze gehen gewöhnlich auf Favoriten und fast immer auf die Pferde mit dem höchsten Verhältnis aus theoretischer Gewinnwahrscheinlichkeit und take-unbereinigter Place- oder Show-Quote.
+- Die meisten Einsätze gehen auf Show, und es wird etwa einmal am Tag gesetzt.
+- Nebenrechnungen reduzieren die möglichen Wetten eines Rennens gewöhnlich auf drei oder weniger.
+- In Exhibition Park wurden nur Pferde mit erwarteter Rendite mindestens 1,20 erwogen, in Santa Anita ab 1,16, weil die größeren Pools die Gewinnwahrscheinlichkeiten genauer schätzen.
+- Ein Pferd lässt sich shorten, indem Tickets auf alle anderen Pferde des Rennens gekauft werden; das Ergebnis ist vollkommen negativ korreliert zur normalen Wette auf dieses Pferd.
+- Das ideale Vorgehen prüft für jedes Pferd den erwarteten Place- und Show-Ertrag und setzt im nichtlinearen Programm alle unerwünschten Einsätze auf null.
+- Die Verhältnisse (Wi/W) geteilt durch (Pi/P) und (Wj/W) geteilt durch (Sj/S) messen einfach die Ineffizienz der Place- beziehungsweise Show-Wette.
+- Ritter setzt auf i*, wenn (Pi*/P) geteilt durch (Wi*/W) höchstens 0,7 ist, und auf j* bei derselben Schwelle für Show; die Gleichungen (7) und (9) entsprechen den engeren Schwellen 0,6373 und 0,5912 und liefern etwa ein Drittel so viele Wetten.
+- Eine Coupled Entry gewinnt, platziert oder zeigt, sobald eines ihrer Pferde dies tut; kommen zwei Pferde der Entry als Erste und Zweite ins Ziel, geht der gesamte Place-Pool an ihre Place-Scheine, und sind zwei der drei Geldplätze die Entry, gehen typischerweise zwei Drittel des Show-Pools an sie.
+- Die Entry wird als ein Pferd mit Gewinnwahrscheinlichkeit W1/W behandelt; die Aufteilung in zwei Pferde ändert die geschätzte Place-Wahrscheinlichkeit nicht, erhöht aber den Erwartungswert, weil ein Einlauf der beiden Entry-Pferde den gesamten Place-Pool netto an diese Scheine zahlt.
+- Für die Korrektur wird angenommen, dass die beiden Pferde ungleiche Fähigkeit haben, mit zwei Dritteln und einem Drittel der Entry-Gewinnwahrscheinlichkeit.
+- Die Kopplungskorrektur ist gegen andere Gewichte ziemlich robust; im Extrem, wenn ein Pferd fast die ganze Wahrscheinlichkeit trägt, ist die Behandlung als einzelnes Pferd besser.
+- Der zusätzliche Nutzen von drei oder mehr Pferden in einer Entry über die Zweipferdekorrektur hinaus ist klein, und die Überschätzung des Erwartungswerts eines Einzelpferdes gegen eine Entry ist meist klein; beides bleibt unkorrigiert.
+- Das System in Ziemba und Hausch verlangt keinerlei Handicapping.
+- An schnellen Bahntagen ist der Sieg-Markt effizienter als bei langsamem, schlammigem, schwerem, nassem oder rutschigem Boden.
+- In England gibt es Win- und Place-Wetten; Place bedeutet im Geld, und die Zahl der platzierten Pferde hängt von den Startern ab: bei höchstens vier Startern nur der Sieger, bei fünf bis sieben Sieger und Zweiter, bei acht bis fünfzehn die ersten drei, bei sechzehn und mehr die ersten vier.
+- Die Place-Pools stehen nicht auf der Totalisatortafel; die aktuellen Place-Auszahlungen werden auf dem Bildschirm gezeigt, während Buchmacher einen Bruchteil der Sieg-Quote zahlen.
+- Die britische Place-Auszahlung hängt davon ab, wie viel auf dieses Pferd gesetzt ist, und nicht davon, wie viel auf die anderen Geldpferde gesetzt ist.
+- Die Mindestauszahlung ist 1 Pfund je 1 Pfund Einsatz; sie ist erreicht, sobald der Anteil eines Pferdes am Place-Pool gleich Qp geteilt durch m ist, mit m als Zahl der Geldplätze.
+- Bei acht bis fünfzehn Startern, Qp etwa 0,735 und m gleich 3 liegt dieser Punkt bei 24,5 Prozent des Place-Pools, weil 0,735 geteilt durch 3 gleich 0,245 ist; danach lohnt weiteres Setzen auf dieses Pferd nicht.
+- Bei zwei, drei oder vier Startern platziert nur der Sieger; eine Systemwette entsteht dort, wenn die Place-Quote geteilt durch die Sieg-Quote mindestens 1,44 ist, bei einer Sieg-Rückzahlung von 0,794 und einer Erwartungswertschwelle von 1,14, denn 1,14 geteilt durch 0,794 ist 1,44.
+- Der optimale Kelly-Einsatz ist (Wahrscheinlichkeit zu platzieren mal Place-Quote minus 1) geteilt durch (Place-Quote minus 1), als Anteil des Wettvermögens, unter der Annahme kleiner Einsätze.
 
 ## Funktionsweise
 
@@ -290,6 +315,7 @@ aktualisiert: 2026-12-13
 - Im Spread GLD minus Hedge-Ratio mal GDX wird der Spread gekauft, wenn der Z-Score auf oder unter −2 fällt, und geshortet, wenn er auf oder über 2 steigt. Mittel und Standardabweichung des Z-Scores stammen nur aus dem Trainingsset. Die P&L verwendet die Position des Vortags.
 - Die Regel von Khandani und Lo kauft die Aktien mit der schlechtesten Rendite des vorigen Tages und shortet die mit der besten. Das Gewicht ist der negative Abstand der Aktienrendite von der gleich gewichteten Indexrendite, geteilt durch die Zahl der Titel mit endlichem Schluss dieses Tages. Titel ohne gültigen Preis oder ohne gültige Tagesrendite erhalten Gewicht 0.
 - Dieselbe Auswahl, aber mit Aktualisierung zur Markteröffnung statt zum Schluss, hebt im S&P 500 im Jahr 2006 die Sharpe Ratio vor Kosten von etwa 0,25 auf 4,43 und nach 5 Basispunkten je Trade von etwa −3,19 auf 0,78.
+- Von 87 Wetttagen an Exhibition Park waren 57 schnelle Bahntage; die Regression setzt dort 32.501 Dollar und erhält 38.364 Dollar zurück, Gewinn 5.863 Dollar, an den übrigen Tagen 17.180 Dollar Einsatz und 16.515 Dollar Rückfluss, Verlust 665 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

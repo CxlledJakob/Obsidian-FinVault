@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Parameterstabilität
@@ -68,6 +68,26 @@ aktualisiert: 2026-12-13
 - Die Fragen nach Art der Änderung, Tempo der Evolution und Methoden der dynamischen Aktualisierung sind dieselben wie bei den Reversionsmodellen in Kapitel 2.
 - Der lokale geglättete Trend vor einer Katastrophe wird verunreinigt.
 - Im Cuscore-Beispiel ist die Steigungsänderung von 1,0 auf 1,3 mit dem Auge kaum zu sehen und mit Student-t-Rauschen auf fünf Freiheitsgraden praktisch unsichtbar, während die Statistik sie deutlich anzeigt.
+- Die Rendite eines Wandel-Hedges ist vergleichsweise unempfindlich gegen Änderungen der geschätzten Parameter für Trend und Varianz des zugrunde liegenden lognormalen Preises.
+- Bei Kaufman and Broad bleiben die hohe Rendite und das niedrige Risiko des Hedges unter weiten Änderungen von m und a erhalten.
+- Die Ergebnisse des Beispiels bleiben im Wesentlichen unverändert, wenn statt der Lognormalverteilung irgendeine Verteilung verwendet wird, die die Beobachtung ungefähr trifft.
+- Hohe Rendite und niedriges Risiko des Warrant-Hedges bleiben unter breiten Variationen der Wahl von m und σ erhalten.
+- Der optimale Mix riskanter Anlagen ist invariant gegenüber Vermögen, Nichtkapitaleinkommen, Alter und Konsumgeduld. Er hängt nur von den Renditeverteilungen, dem Zinssatz und der Einperioden-Nutzenfunktion ab.
+- Weichen Kredit- und Anlagezins voneinander ab, ist das Vorzeichen der Ableitung des optimalen Mix nach dem Zins nicht ohne Weiteres bestimmbar.
+- In den Modellen I und II ist das Vorzeichen der Ableitung der Konsumneigung nach der relativen Risikoaversion unbestimmt. Eine Änderung der relativen Risikoaversion kann den Gegenwartskonsum senken oder erhöhen. In Modell IV steigt der optimale Konsum mit der absoluten Risikoaversion.
+- Die MV-Optimierung ist sehr empfindlich gegen Fehler in den geschätzten Eingaben. Kleine Änderungen der Inputparameter können große Änderungen der Zusammensetzung des optimalen Portfolios erzeugen (Chopra 1993). Best und Grauer (1991) geben empirische und theoretische Resultate zur Sensitivität gegenüber Änderungen der Mittelwerte.
+- Bei Risikotoleranz 50 ist der Cash-Equivalent-Verlust durch Fehler in den Mittelwerten etwa elfmal so groß wie durch Fehler in den Varianzen und über zwanzigmal so groß wie durch Fehler in den Kovarianzen.
+- Im Mittel über die Fehlergrößen ist das Verhältnis der Verluste von Mittelwertfehlern zu Varianzfehlern 3,22 bei Risikotoleranz 25 und 21,42 bei Risikotoleranz 75. Das Verhältnis zu den Kovarianzfehlern ist 5,38, 22,50 und 56,84 bei den Toleranzen 25, 50 und 75.
+- Bei höherer Risikotoleranz werden Mittelwertfehler relativ zu Varianz- und Kovarianzfehlern noch wichtiger. Bei niedrigerer Toleranz rücken die drei Fehlerarten näher zusammen. Unabhängig von der Toleranz bleiben Mittelwertfehler am wichtigsten, dann Varianzfehler, dann Kovarianzfehler.
+- Die Risikotoleranz ist die inverse Steigung der Indifferenzkurve in der Mittelwert-Varianz-Ebene. Je größer sie ist, desto mehr Risiko nimmt der Anleger für etwas zusätzliche Rendite auf sich.
+- Eine Risikotoleranz von 50, entsprechend dem Parameter a = 0,04, beschreibt unter recht allgemeinen Annahmen die typischen Allokationen großer US-Pensionsfonds und anderer institutioneller Anleger. 25 ist extrem konservativ, 75 extrem aggressiv.
+- Die meisten großen institutionellen Anleger liegen bei einer Risikotoleranz zwischen 40 und 60. In diesem Bereich bleibt der Abstand der drei Fehlerarten erheblich.
+- Die Regressionen müssen auf eine gegebene Bahn und ein gegebenes Startvermögen kalibriert werden.
+- Die Koeffizienten der Erwartungswertregression ändern sich, wenn der erfasste Bereich von über 1,16 auf den Bereich ab 1,10 erweitert wird, damit hochwertige Bahnen und Pferde mitspielen.
+- Für die ersetzte Gewinnwahrscheinlichkeit einer Coupled Entry ist das Vermögen ein hoch signifikanter Regressor und die Poolgröße statistisch insignifikant.
+- Die Kopplungskorrektur ist gegen andere Gewichte als ein Drittel und zwei Drittel ziemlich robust; jedes Rennen genau zu gewichten, verlangte Handicapping, das das System nicht verwendet.
+- Die Ableitungen des optimalen Einsatzes nach Q sind im Intervall 0,809 bis 0,859 vom Niveau von Q unabhängig.
+- An schnellen Bahnen ist der Sieg-Markt effizienter als an langsamen, schlammigen, schweren, nassen oder rutschigen Bahnen, und das Weglassen der letzteren hebt die Nettorendite.
 
 ## Funktionsweise
 
@@ -97,6 +117,7 @@ aktualisiert: 2026-12-13
 - Risikomanagement in der Kalibrierung heißt, von dieser Klippe zurückzutreten und allgemein gute Jahre bei kleinem Katastrophenrisiko zu nehmen statt gelegentlich herausragender Jahre und gelegentlicher Desaster; große Desasterwahrscheinlichkeiten aus beherrschbaren Faktoren gelten als unsolide.
 - Modelle mit Hunderten oder Tausenden geschätzter Parameter haben oft keine handhabbare Deutung einzelner Parameter; die Frage, was eine Änderung von θ bedeutet, lässt sich dann nicht stellen, Gruppen von Parametern können aber gemeinsam und manchmal hierarchisch deutbar sein.
 - Überwachung von Mechanik bis Handlung setzt voraus, dass man versteht, warum das ausgebeutete Phänomen existiert, was die Gelegenheiten treibt und wie die Ausbeutung im Modell funktioniert.
+- In Modell I bricht die Lösung ab, sobald k hoch γ den Wert 1 geteilt durch α erreicht oder überschreitet. Gleichheit liefert einen Kandidaten, der die Funktionalgleichung nicht erfüllt.
 
 ## Beispiele
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-14
 ---
 
 # Bruttoexposure
@@ -22,6 +22,8 @@ aktualisiert: 2026-10-30
 
 ## Kernaussagen
 
+- Positive Korrelation verringert die Zahl der unabhängigen Assets und zwingt dazu, den Hebel zu senken: die Summe der Absolutbeträge der Investitionsanteile wird kleiner.
+- Im mehrdimensionalen Ornstein-Uhlenbeck-Fall haben die optimalen Anteile oft beide Vorzeichen.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Pairs Trading
@@ -195,6 +195,9 @@ aktualisiert: 2026-12-13
 - Direktionalen Handel mit Relative-Value-Handel zu mischen, also long in einem Instrument und short in einem verwandten, ist einer der Wege, auf denen Trader nach Steenbargers Erfahrung am häufigsten solide Diversifikation erreichen.
 - Spread- und Paar-Trades können unabhängig von der Richtung des zugrunde liegenden Marktes funktionieren und liefern damit Diversifikation.
 - Die Handelshorizonte weiten sich erheblich, wenn nicht nur gefragt wird, ob ein Markt steigt oder fällt, sondern was gegenüber anderen Dingen steigt oder fällt.
+- Der Turn-of-the-Year-Trade ist ein Spread: long der Value-Line-Index, der kleine Aktien betont, und short der S&P 500 aus großen Aktien. Jeder Punkt Änderung des Index-Spreads ist 500 Dollar wert.
+- Gehalten wird über den Jahreswechsel. Bis zum 15. Januar sind die größten Gewinne vorbei, danach steigen die Risiken. Im Mittel fällt der Spread in diesem späteren Abschnitt um 0,92 Punkte.
+- Der projizierte Gewinn eines erfolgreichen Trades beträgt 0 bis 5 Punkte und im Mittel 2,85 Punkte, entsprechend 1.342,50 Dollar je Spread nach Kommission von 1,5 mal 55 Dollar. Die mittlere Standardabweichung des Spreads liegt bei etwa 3,0.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Market Impact
@@ -143,6 +143,25 @@ aktualisiert: 2026-12-13
 - Der Anfang der 2000er bei Morgan Stanley entstandene algorithmische Handel hat die Gelegenheiten des klassischen Pair Trading systematisch zerstört.
 - Die angebotenen Werkzeuge sollten nicht systematisch Slippage erzeugen.
 - Ein großer Teil des Orderflows von Institutionen und Hedgefonds wird elektronisch im Haus gegeneinander aufgerechnet.
+- Liegt der Warrantpreis plus Ausübungspreis unter dem Aktienpreis, hebt der Kauf der Warrants den Warrantpreis und der Leerverkauf der Aktie senkt den Aktienpreis, bis Warrantpreis plus Ausübungspreis wieder über dem Aktienpreis liegt.
+- Das Modell berücksichtigt, dass die eigene Einsatzgröße die Quoten verändert; Isaacs 1953 ist das erste Modell mit diesem Merkmal, beschränkt auf Sieg-Wetten, mit linearem Nutzen und geschlossener Lösung.
+- Der Einfluss auf die Quoten ist in Exhibition Park viel größer als in Santa Anita, deshalb sind die Einsätze dort viel kleiner; selbst dort übersteigen etwa 10 Prozent der Einsätze 1.000 Dollar.
+- Wer mehr auf ein Pferd setzt, erhöht dessen zustandsabhängigen Preis und senkt die Auszahlung je Dollar gegenüber den anderen Pferden.
+- Thrall zeigt im Isaacs-Modell: Gibt es positive Gewinne und kennt jeder neue Investor alle früheren Einsätze, werden die Gewinne geteilt und gehen im Grenzwert gegen null; für das Place-und-Show-Modell ist ein ähnliches Ergebnis wahrscheinlich.
+- Im britischen Place-Pool kann die Auszahlung einer 1-Pfund-Wette bei großem Einsatz auf ein Pferd bis auf 1 Pfund fallen.
+- Die größeren Pools in Santa Anita machen positive Gewinne schon bei niedrigeren Schwellen der erwarteten Rendite möglich.
+- Der Erwartungswert je Dollar ist am ersten Dollar gemessen und fällt mit großen eigenen Einsätzen, weil diese die Quote bewegen.
+- Größere Pools verkleinern diesen Einfluss, höheres Vermögen vergrößert den gesetzten Betrag.
+- In Santa Anita liegt der durchschnittliche Systemeinsatz bei etwa 7 Prozent des Pools, und die Quote reagiert wenig.
+- Bei einer Coupled Entry geht im Fall eines Doppelerfolgs der beiden Pferde der gesamte Place-Pool nach Take und Breakage an diese Place-Scheine, deshalb ist die Auszahlung dann hoch.
+- Die Änderung des optimalen Einsatzes mit Q wurde am exakten nichtlinearen Programm über Q von 0,809 bis 0,859 geschätzt und ist in diesem Bereich unabhängig vom Niveau von Q.
+- Die britische Kelly-Formel unterstellt kleine Einsätze, die die Quote kaum verändern, und maximiert dann den erwarteten Logarithmus des Vermögens in geschlossener Form.
+- Grauer und Hakansson nehmen an, dass der Investor die Preise nicht beeinflusst.
+- Sobald in England der Place-Anteil eines Pferdes die Mindestauszahlung auslöst, verändert zusätzliches Geld auf diesem Pferd die Auszahlung nicht mehr über 1 Pfund je Pfund hinaus, und weiteres Setzen zahlt sich nicht aus.
+- Am Kentucky Derby bestimmt der bereits liegende Show-Einsatz auf Sunny's Halo, wie viel Systemkapital den Erwartungswert je Dollar noch auf 1,10, 1,06 oder 1,02 senken kann: 19.323, 41.175 und 68.409 Dollar.
+- Beeinflusst die Größe der eigenen Wetten die Quoten, also die Preise, sind die optimalen Einsätze abhängig und müssen diese Preiswirkung berücksichtigen.
+- Beeinflussen die Einsätze die Quoten nicht und sind zwei Wetten unabhängig, lässt sich der optimale Einsatz analytisch angeben.
+- Ab drei Wetten, deren Größe die Quoten beeinflusst, ist ein nichtkonvexes nichtlineares Programm zu lösen.
 
 ## Funktionsweise
 
@@ -208,6 +227,9 @@ aktualisiert: 2026-12-13
 - Wenig später erschien eine weniger ausgeprägte Abweichung zwischen diesen Liberty Bonds und den United States Victory 4¾s, fällig 1923.
 - Beim unlogischen Preisverhältnis der Interborough-Rapid-Transit-5s und -7s im Jahr 1933 kaufte ein erheblicher Sinkfonds die 5s und nicht die 7s und trug so dazu bei, den Preis der 5s übermäßig anzuheben.
 - Sind bis 11:30 Uhr 4 Millionen Aktien gehandelt und das typischerweise 30 Prozent des Tages, bis 14 Uhr aber 40 Prozent, werden in den nächsten 90 Minuten 1,3 Millionen Aktien erwartet; 100.000 Stück sollten dann nicht viel kosten.
+- Bei Log-Nutzen und 10.000 Dollar Startvermögen entfallen in Santa Anita 14 Place-Wetten auf 11.932 Dollar und 77 Show-Wetten auf 104.142 Dollar, zusammen 116.074 Dollar; bei Show liegen 57,1 Prozent der Wetten und 85,3 Prozent der Dollar über 1.001 Dollar.
+- In Exhibition Park sind es 17 Place-Wetten über 4.954 Dollar und 94 Show-Wetten über 33.507 Dollar, zusammen 38.461 Dollar; bei Show liegen 9,7 Prozent der Wetten und 39,5 Prozent der Dollar über 1.001 Dollar.
+- Die Show-Wette auf Sunny's Halo von 52 Dollar bei 1.000 Dollar Vermögen ist die um Q korrigierte Optima; ohne Korrektur wären es 48 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

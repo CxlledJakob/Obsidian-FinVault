@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Gap Risk
@@ -43,6 +43,10 @@ aktualisiert: 2026-12-13
 - Bei einem Katastrophenereignis fallen die Kurse unstetig. Stop-Loss-Orders zum Schließen der Positionen werden zu Preisen gefüllt, die viel schlechter sind als die Kurse vor dem Ereignis.
 - Der Ausstieg realisiert damit den katastrophalen Verlust. Ein Stop-Loss bewahrt das Portfolio vor diesem Verlust nicht.
 - Der Stop-Loss hält den Verlust nur dann in der vorgesehenen Grenze, wenn innerhalb der erwarteten Haltedauer ein Momentumregime vorliegt und die Preise weiter in die Verlustseite laufen. In einem Mean-Reversion-Regime innerhalb dieser Haltedauer holt das Halten der Position den Verlust wieder auf.
+- Das stetige Modell setzt voraus, dass sich Preise stetig und ohne Sprünge ändern und dass das Portfolio stetig angepasst werden kann.
+- Wertpapierkurse können sich plötzlich und unstetig ändern; deshalb ist ein Hebel von 6,22 auf Berkshire in der realen Welt unratsam.
+- Im Crash vom Oktober 1987 fiel der S&P 500 an einem Tag um 23 Prozent. Bei einem Hebel von 2,0 springt der Hebel vor dem Verkauf auf 77/27 = 2,85.
+- Weil in der realen Welt nicht stetig angepasst werden kann, wachsen die Gefahren mit dem Hebel schnell; das gilt besonders für den steuerlich hochgerechneten Bruch.
 
 ## Funktionsweise
 

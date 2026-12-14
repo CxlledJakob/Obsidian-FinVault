@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Risiko pro Trade
@@ -58,6 +58,13 @@ aktualisiert: 2026-12-13
 - Der größte Teil des Risikos soll auf die Trades gelegt werden, die man am besten kann; außerhalb dieses Kerns wird das Risiko reduziert.
 - Einen falschen Trade schnell zu erkennen soll die durchschnittliche Größe der Verlusttrades unter der der Gewinner halten.
 - Chris Perruna zählt das Begrenzen von Verlusten und das Diversifizieren von Positionen zur Handelspraxis, ohne die es die weiteren Regeln nicht gäbe.
+- Bernoulli bestimmt den Einsatz, über den hinaus jemand mit Rücksicht auf seine Vermögenslage nicht hinausgehen soll, so, dass in einem fairen Spiel der Nutzenverlust des Verlierens dem Nutzgewinn des Gewinnens gleicht.
+- Bei zwei gleich wahrscheinlichen Ausgängen ist dieser Einsatz das Produkt aus bisherigem Vermögen und möglichem Gewinn, geteilt durch ihre Summe, und stets kleiner als der Gewinn. Das ganze Vermögen zu setzen bleibt unklug, wie groß der mögliche Gewinn auch sei.
+- Kelly bemisst den wiederholten Einsatz als festen Kapitalanteil. Bei Fehlerwahrscheinlichkeit p und Wahrscheinlichkeit q der korrekten Übertragung ist der wachstumsmaximale Anteil durch (1+f) = 2q und (1−f) = 2p gegeben. Nur bei sicherem Ausgang setzt er alles.
+- Bei Even-Money und Bruch f streng zwischen 0 und 1 kann ein einzelner Versuch nicht die ganze Bankroll vernichten; gesetzt wird nur der Bruch f des laufenden Kapitals.
+- Bei Termingeschäften und Leerverkäufen kann der Verlust den Einsatz übersteigen und im Leerverkauf unbegrenzt sein.
+- Wartwetten auf ungünstige Lagen bleiben klein, die Einsätze auf günstige Lagen sind groß; ein fester Spread koppelt beide an dieselbe Bankroll.
+- Im Sporttest lagen die einzelnen Einsätze zwischen wenigen Hundert und mehreren Tausend Dollar, bei einer typischen Erwartung von etwa 6 Prozent je Wette.
 
 ## Funktionsweise
 
@@ -100,6 +107,7 @@ aktualisiert: 2026-12-13
 - Mehrere Namen derselben Idee teilen sich dieses eine Viertel der normalen Kaufkraft.
 - Der Einstieg wird so gelegt, dass das Chance-Risiko günstig ist, und der Stop steht vorher fest.
 - Ein Trade mit hoher Wahrscheinlichkeit, dessen Verluste in den geplanten Grenzen bleiben, soll genommen werden, auch wenn eine unerwartete Nachricht den Stop auslöst.
+- Je größer der dem Zufall ausgesetzte Teil des Vermögens, desto größer die Unklugheit.
 
 ## Risiken und Grenzen
 
@@ -127,6 +135,8 @@ aktualisiert: 2026-12-13
 - Drei gleichzeitig in voller Größe gehandelte, hoch korrelierte Positionen verloren viel mehr, als der Trader sollte und als sein Plan vorsah. Er wurde ausgeblasen.
 - Die Prüfung der Größe je Trade-Idee statt je Position zeigte, dass er kleinere Einsätze nicht wirklich wollte und über die falsche Idee aufgebracht war, nicht über den Bruch der Risikodisziplin.
 - Die Positionsgröße zu verdoppeln, um einen verpassten Trade wettzumachen, endete im Beispiel nach einem Wirtschaftsbericht in einem panischen Verkauf mit einem Verlust von mehreren tausend Dollar und drehte einen guten Monatsanfang ins Minus.
+- Zwei Spieler mit je 100 Dukaten setzen je 50 in einem gleichen Spiel und erleiden je einen erwarteten Verlust von mehr als 13 Dukaten. Wer 200 Dukaten besitzt und 50 setzt, verliert erwartet wenig mehr als 6 Dukaten.
+- Die Versicherungsprämie je Ladung, die noch sinnvoll sein kann, hängt vom Vermögen ab. Bei 800 Rubel auf Ware von 10.000 Rubel und fünf verlorenen Schiffen von hundert liegt die Grenze des Warenbesitzers bei 5.043 Rubel übrigen Vermögens. Niemand versichert einzeln richtig unter 500 Rubel Prämie, wie reich er auch sei.
 
 ## Unterschiedliche Quellenpositionen
 

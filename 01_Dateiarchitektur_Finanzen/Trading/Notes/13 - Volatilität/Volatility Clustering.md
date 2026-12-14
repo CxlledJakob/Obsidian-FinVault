@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Volatility Clustering
@@ -111,6 +111,8 @@ aktualisiert: 2026-12-13
 - In einem Schub werden die Varianzen nicht jeden Tag unabhängig gezogen, sondern sind seriell korreliert.
 - Die 75-Prozent-Regel gilt innerhalb eines Schubs wie bei näherungsweise konstanter Varianz und insgesamt exakt, weil die Übergangstage das Ergebnis nicht ändern.
 - Modellierer haben für diese nichtkonstante Varianz Ansätze von GARCH und seinen Varianten bis zu Mandelbrots Fraktalen verwendet.
+- Die DEO-Strategie unterstellt, dass auf einen schlechten Tag ein Bündel weiterer schlechter Tage folgt, und nutzt die eigene jüngere Performance als Signal.
+- Risikoprämie, Volatilität und Korrelation treten in Schüben hoher Turbulenz auf, wie 2008 und in früheren Episoden, statt einem stationären Prozess zu folgen.
 
 ## Funktionsweise
 

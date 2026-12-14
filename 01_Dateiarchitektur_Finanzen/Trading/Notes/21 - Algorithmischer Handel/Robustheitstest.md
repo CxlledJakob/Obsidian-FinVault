@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Robustheitstest
@@ -52,6 +52,22 @@ aktualisiert: 2026-12-13
 - Die Ausnahmen des Musters sind mitzuprüfen, weil sie die Drawdowns eines mechanischen Einsatzes und oft die großen Bewegungen enthalten.
 - Am saubersten bleiben die Beobachtungen unabhängig, wenn die Vorperiode auf die unmittelbar nächste Periode wirkt und die Fenster nicht überlappen.
 - Ergebnisse sind nur so gültig wie die Daten und die Transformationen, die man ihnen auferlegt.
+- Die Größenverteilung der Einsätze aus exakter Lösung und Regressionsnäherung ist bemerkenswert ähnlich.
+- Die an Exhibition Park geschätzten Koeffizienten werden ohne Neutsschätzung auf Santa Anita angewendet und bleiben profitabel.
+- Das Entfernen der Tage ohne schnelle Bahn in Exhibition Park 1978 senkt den Einsatz von 49.991 auf 32.811 Dollar und hebt den Gewinn von 5.198 auf 5.863 Dollar, die Rendite von 10,4 auf 17,9 Prozent.
+- Dieselbe Bereinigung hebt die Rendite über alle untersuchten Bahnen von 11,4 auf 13,2 Prozent.
+- Der zusätzliche Nutzen einer Entry mit drei oder mehr Pferden über die Zweipferdekorrektur hinaus ist klein.
+- Die Ergebnisse stammen aus Bahnen und Saisons mit Takes von 15 bis 18,1 Prozent und mit Schwellen von 1,10 bis 1,20.
+- Die Ergebnisse werden für 1936 bis 1947, 1948 bis 1965, 1966 bis 1983 und die Gesamtperiode berichtet, jeweils mit und ohne Small Stocks und mit und ohne Hebel.
+- Ohne Hebel heben Small Stocks 1936 bis 1947 bei allen 16 Strategien geometrisches Mittel und Standardabweichung, schwach bei den Potenzen minus 75 bis minus 10 und stark ab Potenz minus 1; 1966 bis 1983 ist das Muster ähnlich und schwächer.
+- 1948 bis 1965 heben Small Stocks ohne Hebel die Standardabweichungen und senken die geometrischen Mittel, bei kleinen Differenzen.
+- Über die volle Periode ohne Hebel steigen Standardabweichungen und geometrische Mittel.
+- Mit Hebel ist der Effekt 1934 bis 1947 auf die meisten geometrischen Mittel sehr groß und auf die Standardabweichungen klein, 1948 bis 1965 minimal und über die ganzen 50 Jahre erheblich.
+- Zum Vergleich dienen zehn Fixed-Weight-Portfolios mit festen Anteilen in Aktien, Staatsanleihen, Unternehmensanleihen, Small Stocks und dem risikolosen Asset.
+- Für 1936 bis 1947 hat das reine Small-Stock-Investment ein geometrisches Mittel von 14,65 Prozent bei einer Standardabweichung von ln(1 plus r) von 41,68, gewöhnliche Aktien 6,71 bei 22,28 und das risikolose Asset 0,24 bei 0,18.
+- Jährliche statt vierteljährliche Revision mit Schätzperioden von 8 und 10 Jahren ändert Renditen und Zusammensetzungen nur gering, ebenso Schätzfenster von 24 und 40 statt 32 Quartalen.
+- Dieselben Power-Strategien werden mit und ohne Small Stocks und in den Teilzeiträumen 1934 bis 1947, 1948 bis 1965 und 1966 bis 1983 sowie über 1934 bis 1983 gerechnet.
+- Der Renditebeitrag der Small Stocks ist 1934 bis 1947 für die mittleren Powers von −15 bis 0,25 besonders signifikant und über den vollen Zeitraum 1934 bis 1983 statistisch schwächer.
 
 ## Funktionsweise
 

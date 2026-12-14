@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Random Walk
@@ -274,6 +274,27 @@ aktualisiert: 2026-12-13
 - Die akademische Forschung findet Aktienkurse im Durchschnitt sehr nah am Random Walk. Das schließt Mean Reversion oder Trend unter besonderen Bedingungen und auf einem bestimmten Zeithorizont nicht aus.
 - Die meisten Aktienkursreihen sind nicht stationär. Sie zeigen einen geometrischen Random Walk, der sie immer weiter von ihrem Ausgabekurs entfernt.
 - Eine stationäre Reihe entfernt sich nie immer weiter von ihrem Anfangswert und ist I(0). Ein geometrischer Random Walk der Kurse ist das Gegenstück dazu.
+- Thorp 1969: In akademischen Kreisen ist die Auffassung verbreitet, Aktienkurse seien in erster Ordnung ein Random Walk und Kursänderungen lognormal mit einem bestimmten Mittel und einer bestimmten Standardabweichung.
+- Praktiker bestreiten diese Auffassung. Ein Teil des Streits kommt von Ansprüchen, die nicht wissenschaftlich geprüft werden, ein Teil vom Erfolg weniger Praktiker, die viel mehr Information als nur die vergangene Preishistorie nutzen.
+- Eine damals neue Studie legt nahe, dass relative Stärke einer Preisreihe anhält und vergangene Preise damit einen gewissen Wert für die Prognose künftiger Preise haben.
+- Thorp 1971: Es scheint keine etablierte Methode zu geben, die Wertpapierpreise allgemein mit einer Kante von auch nur wenigen Prozent prognostiziert. Der Random Walk ist das beste heutige Modell der Wertpapierpreise.
+- Diese Prognoselücke und der Umfang der nötigen Inputs sind Schwierigkeiten jeder Portfolioauswahl, auch der von Kelly und der von Markowitz.
+- Unter einer festen Strategie ist der Logarithmus des Vermögens ein Random Walk. Der Zuwachs je Periode ist der Logarithmus der mit den Anteilen gewichteten Bruttorendite und ein stationärer Sprungprozess.
+- Alternativ lässt sich der diskrete Vermögensprozess durch eine geometrische Brownsche Bewegung annähern, wie bei Ethier (1987).
+- Wahrscheinlichkeit und erwartete Zeit der Erstpassage werden über diesen additiven Random Walk berechnet. Eine Lösung der Trefferwahrscheinlichkeit hat die Form einer Linearkombination von Exponentialtermen, deren Basen die Gleichung E[θ hoch Sprung] = 1 erfüllen, im Anschluss an Feller (1962).
+- Die Logpreise bilden einen arithmetischen Random Walk mit normalen Inkrementen, den Logarithmen der Bruttorenditen. Das diskrete Modell ist das Analogon der geometrischen Brownschen Bewegung.
+- Der Vorwärtsprozess der Preise ist ein Random Walk mit intertemporal unabhängigen Inkrementen. Die Randverteilung der Logpreise zur Zeit t ist normal mit Mittel μ t und Kovarianz t Σ plus t² Γ.
+- Der Logarithmus des angesammelten Vermögens ist unter der Portfoliopolitik ebenfalls ein arithmetischer Random Walk. Deshalb lässt sich die periodenweise Drawdown-Wahrscheinlichkeit auf die einperiodige Portfoliorendite zurückführen.
+- Brownsche Bewegung und ein Random Walk sind nicht stationär. Das typische Beispiel eines stationären ergodischen Prozesses ist eine Folge unabhängiger identisch verteilter Zufallsvariablen.
+- Oft wird angenommen, die Renditen seien unabhängig, sodass der Preis einen geometrischen Random Walk bildet. Dieses Postulat ist stärker als die bloße Stationarität der Renditen und steht im Zentrum der klassischen Preistheorie von Black, Scholes und Merton.
+- Folgt der Preis einem geometrischen Random Walk, ist die Menge seiner Werte im Allgemeinen unbeschränkt, und zu jedem Wert gibt es einen kleineren und einen größeren. Bei iid-Renditen haben hoch und tief keine Bedeutung.
+- Ein stationärer Prozess wird als ein zum Martingal entgegengesetzter Begriff beschrieben. Über einen endlichen Horizont gibt es genau dann keine Arbitrage, wenn ein äquivalentes Martingalmaß existiert.
+- Die Stationarität der Renditen ist ein Merkmal des Binomialmodells von Cox, Ross und Rubinstein. Sie lässt erwartetes exponentielles Wachstum, Mean Reversion, Volatilitätscluster und lange Erinnerung zu.
+- Bei iid-Münzwurfrenditen ändert sich das Auf- und Abwärtspotenzial eines Assets über die Zeit nicht. Das Asset ist zu keinem Zeitpunkt billig oder teuer.
+- Im Binomialbeispiel folgt der riskante Preis einem geometrischen Random Walk: Er springt mit gleicher Wahrscheinlichkeit um den Faktor u > 1 nach oben oder um 1/u nach unten. Beide Titel haben die Wachstumsrate null; die Volatilität des riskanten Titels ist ln u.
+- Im stetigen Beispiel genügen die Preise unabhängigen geometrischen Brownschen Bewegungen dS/S = μ dt + σ dW mit Startwert 1. Die explizite Lösung ist S = exp[μt − (σ²/2)t + σ W].
+- Das Gesetz der großen Zahlen hebt wiederholte unabhängige Risiken nicht auf. Viele gleichartige Risiken zu stapeln verstärkt das Risiko wie die Wurzel aus n.
+- Bei iid-Renditen eines geometrischen Random Walk haben hoch und tief keine Bedeutung, weil die Wertemenge unbeschränkt ist und zu jedem Preis ein kleinerer und ein größerer Wert existiert.
 
 ## Funktionsweise
 

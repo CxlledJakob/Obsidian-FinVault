@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Schiefe
@@ -160,6 +160,40 @@ aktualisiert: 2026-12-13
 - Zwei Begriffe von Nähe zum Zentrum, der Betrag der Abweichung auf der Preisskala und der Abstand in Perzentilen, sind nur bei Verteilungen mit symmetrischer Dichte gleichwertig.
 - Die erwartete Abwärtsreversion von über dem Median und die erwartete Aufwärtsreversion von unter dem Median sind nur bei symmetrischer Verteilung gleich. Sonst sind sie im Allgemeinen verschieden.
 - Bei symmetrischer Dichte heben sich in der reinen Reversion die direkten Terme im heutigen Preis auf, und die beiden Summanden sind gleich. Für die Normalverteilung folgt das aus f(m minus ε) gleich f(m plus ε) und F(m minus ε) gleich 1 minus F(m plus ε).
+- Roll (1973): In den meisten Fällen teilt das Wachstumsoptimum die Aussage, dass die erwartete Rendite genau dann über dem risikofreien Satz liegt, wenn die Kovarianz mit der Marktrendite positiv ist, und dass sie bei Kovarianz null gleich dem risikofreien Satz ist. Bei manchen stark schiefen Verteilungen folgt diese Aussage für das Wachstumsoptimum nicht.
+- Dass eine positive Kovarianz mit dem Markt eine erwartete Rendite über dem risikofreien Satz erzwingt, folgt im Growth-Optimum-Modell bei stark schiefen Verteilungen nicht. Gegenbeispiele lassen sich für solche Verteilungen angeben.
+- Für logarithmische Normalverteilungen, einen speziellen asymmetrischen Fall, stimmt das Growth-Optimum-Modell vollständig mit Sharpe-Lintner überein: die erwartete Rendite ist linear im systematischen Risiko.
+- Die Approximationen des geometrischen Mittels durch Mittel und Varianz bei Young und Trent verlangen einen geringen Betrag an Schiefe. Sie entsprechen der nach zwei Gliedern abgebrochenen Taylor-Reihe von log(1 plus R).
+- Assets mit viel stärker schiefen Renditen als gewöhnliche Aktien, genannt werden Warrants, könnten einen Test erlauben, der Growth-Optimum und Sharpe-Lintner empirisch trennt. Auf den wenig schiefen Wochen- und auch auf den Vier- und Sechsundzwanzigwochenrenditen der Aktien bleiben die Modelle deckungsgleich.
+- Samuelsons fundamentaler Approximationssatz von 1970 zeigt die enge Übereinstimmung von Mean-Variance mit jeder korrekten Portfoliotheorie, wenn die gemeinsame Verteilung kleine Streuung hat, und er ist in Mittel, Varianzen und höheren Momenten formuliert.
+- Das Endvermögen ist nicht normalverteilt. Mit steigendem Kelly-Anteil wird der rechte Schwanz länger, zugleich steigt das Abwärtsrisiko.
+- Bei 700 Entscheidungspunkten beträgt die Schiefe des Endvermögens 35 bei vollem Kelly, 11 bei 3/4-Kelly, 13 bei halbem Kelly, 2 bei 1/4-Kelly und 1 bei 1/8-Kelly. Halbes Kelly ist in dieser Stichprobe schiefer als 3/4-Kelly.
+- Bei T = 40 steigt die Schiefe mit dem Anteil von 0,49 bei 0,25-Kelly über 1,12, 1,61, 1,94, 3,49 und 4,72 auf 6,42 bei 1,75-Kelly.
+- In Bicksler-Thorp Fall I steigt die Schiefe von 1,90 bei 0,14-Kelly auf 15,63 bei 0,84-Kelly. In Fall II steigt sie von 1,54 bei 0,26-Kelly auf 45,45 bei 1,57-Kelly.
+- Die Normalplots des Log-Vermögens sind im Ziemba-Hausch-Lauf und in Fall I nahezu linear, was für annähernde Lognormalität spricht. In Fall II ist die Oberseite nahezu lognormal, die Unterseite außer bei 0,52-Kelly viel extremer.
+- Bei der wachstumsoptimalen Lösung zählen alle Momente der Renditeverteilung, und positive Schiefe wird besonders begünstigt.
+- Sind die Renditen der riskanten Assets normalverteilt und damit ohne Schiefe, legt die Strategie 100 Prozent in das risikofreie Asset, wie günstig Mittelwerte und Varianzen auch sind.
+- Für einen positiven Potenzexponenten hebt der längere, sehr dünne obere Schwanz den Erwartungsnutzen über den der Kelly-Verteilung, obwohl die Vermögensverteilung fast ganz links von der Kelly-Verteilung liegt.
+- Für einen negativen Potenzexponenten ist der untere Schwanz der risikoscheueren Politik kürzer und dünner als der begrenzte linke Schwanz der wachstumsoptimalen Verteilung. Sehr kleine Verschlechterungen dort überwiegen den Wert der fast sicher höheren zusammengesetzten Rendite.
+- Bei ziemlich symmetrischen Renditen liegt das wachstumsoptimale Portfolio im Allgemeinen nahe der Mittelwert-Varianz-Grenze. Die optimalen Langfristpolitiken der Potenzfamilie sind nicht mittelwert-varianz-effizient, kommen bei halbwegs symmetrischen Verteilungen aber nahe heran.
+- Das Modell kann Assets mit schiefen Renditen wie Optionen und andere Derivate abbilden (Mulvey und Vladimirou 1992).
+- Weil die endogene relative Risikoaversion größer als 1 ist, ist die dritte Ableitung des Potenznutzens positiv, und das Decay-Rate-Kriterium hat eine endogene Präferenz für positive Schiefe.
+- In der Kumulantenentwicklung steigt die Decay Rate in den Kumulanten ungerader Ordnung, also auch in der dritten, und fällt in den Kumulanten gerader Ordnung, weil θmax(p) negativ ist.
+- Bei normalverteilten Logrenditen sind alle Kumulanten ab Ordnung 3 null; bei nichtnormalen Renditen erhöht zusätzliche Schiefe die Decay Rate über die dritte Kumulante.
+- In der Branchenanwendung 1927 bis 2000 hat das Sharpe-Portfolio fast keine Schiefe, etwa minus 0,02; die Decay-Rate-Portfolios und das erwartete-Log-Portfolio haben eine Schiefe von etwa 1, in der Tabelle 1,05, 1,07, 1,06 und 1,05.
+- Die beiden Branchen mit der positivsten Schiefe sind Dauerhafte Konsumgüter und Chemie; das Decay-Rate-Portfolio zum Ziel 10 Prozent hält darin zusätzlich zu den Sharpe-Schwergewichten erhebliche Long-Positionen.
+- Kraus und Litzenberger (1976) argumentieren, dass die Präferenz für positiv schiefes Vermögen die Koschief mit dem Markt zu einem weiteren Faktor macht, der negativ mit der erwarteten Rendite zusammenhängen soll, und erweitern damit das CAPM.
+- Harvey und Siddique (2000) ergänzen die bedingte Koschiefe und schließen, dass ein Modell mit Koschiefe die Querschnittsstreuung der Renditen miterklärt.
+- Bekaert, Erb, Harvey und Viskanta (1998, S. 113) erzeugen bei einem Potenznutzen-Agenten mit Risikoaversion nahe 10 nur einen Unterschied von zwei Prozentpunkten in einem Gewicht, wenn sie die Schiefe der Rendite von minus 1 bis 2,0 variieren.
+- Daraus schließt der Text, dass Wachstumsziel und Log-Bruttorenditen statt der höheren Momente den größten Teil der Gewichtungsunterschiede zwischen Decay-Rate- und Sharpe-Portfolios erklären.
+- Die relative Gewichtung von Mittelwert, Varianz und Schiefe in der Kumulantenentwicklung hängt von deren Größe, von den höheren Kumulanten, vom Ziel log r und vom zugehörigen negativen θmax(p) ab.
+- Die Sharpe Ratio beruht auf der Mean-Variance-Theorie und gilt im Wesentlichen nur bei quadratischen Präferenzen oder bei Normalverteilung; schiefe Anlagerenditen können deshalb zu irreführenden Schlüssen führen.
+- Das gilt besonders für überlegene Anleger mit vielen hohen Renditen.
+- Ziembas einfache Änderung der Sharpe Ratio unterstellt, dass die Upside-Abweichung gleich dem Downside-Risiko ist, und liefert damit realistischere Ergebnisse.
+- Die Sharpe Ratio beruht auf Mean-Variance und gilt im Wesentlichen nur bei quadratischer Präferenz oder Normalverteilung; schiefe Renditen können zu irreführenden Schlüssen führen.
+- Das gilt besonders für überlegene Investoren mit vielen hohen Renditen, die Capital-Growth-Ideen nutzen und dadurch höheres Wachstum bei höherer Vermögensschwankung haben.
+- Die symmetrische Downside-Sharpe setzt die Aufwärtsabweichung gleich dem Abwärtsrisiko und verwendet die tatsächlichen Gewinne nicht, damit hohe positive Ausreißer die Kennzahl nicht verschlechtern.
+- Berkshire Hathaway zeigt in den Monatsrenditen fette Ränder auf der Gewinnseite und auf der Verlustseite.
 
 ## Funktionsweise
 
@@ -210,6 +244,9 @@ aktualisiert: 2026-12-13
 - Für λ = 100 und standard-exponentiales X1 werden die Gleichungen zu k + α/β = 100, α/β zum Quadrat = 200 und 2 geteilt durch die Quadratwurzel aus α = 0,2121, mit Lösung α = 88,89, β = 0,67 und k = −32,72.
 - Das Histogramm von n = 100 000 Ziehungen dieser zusammengesetzten Poisson-Summe zeigt eine leichte Schiefe und zugleich einen deutlichen Effekt des zentralen Grenzwertsatzes.
 - Die Mischung aus der zweigipfligen Normalverteilung und 200 auf [10, 14] gleichverteilten Punkten hat einen schweren rechten Schwanz und bleibt als Zeitreihe reversionär, auch nach Zufallspermutation.
+- Die zu starke Stützung durch Hotellings Test wurde auf die dicken Ränder der Aktienrenditen geprüft, auf die Fama 1965 und Blume 1970 hingewiesen haben. Friedmans verteilungsfreier Mehrstichprobentest an derselben Stichprobe stützt das Growth-Optimum-Modell ebenfalls zu stark.
+- Im Beispiel mit minus 60 oder plus 100 Prozent bei gleichen Chancen entsteht ein langer dünner oberer Schwanz, der den Erwartungswert auf eine Rendite von 20 Prozent hebt, während der typische Pfad mit minus 10,55 Prozent je Periode schrumpft.
+- Lotto und exotische Pferdewetten sind Anwendungen mit stark schiefen Auszahlungen. In einem Rennen mit zehn Pferden gibt es 120 mögliche Show-Ausgänge.
 
 ## Unterschiedliche Quellenpositionen
 

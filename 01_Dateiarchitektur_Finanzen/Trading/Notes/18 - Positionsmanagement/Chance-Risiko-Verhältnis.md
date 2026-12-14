@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Chance-Risiko-Verhältnis
@@ -304,6 +304,14 @@ aktualisiert: 2026-12-13
 - Mike Bellafiore hat aus den Aufzeichnungen seiner Trades Stellen isoliert, an denen das Aufstocken ein günstiges Chance-Risiko bot, und daraus eine Liste When to Add Size gemacht; dort keine Größe aufzustocken hält er für unverantwortlich.
 - Sein Vertrauen, an genau diesen gelisteten Stellen Größe aufzustocken, kam aus den Trading-Tapes, nicht aus dem Gefühl im laufenden Trade.
 - Verhalten sich Märkte historisch abnormal, können die üblichen Methoden ihre üblichen Ergebnisse verfehlen; solche Lagen bringen außergewöhnliche Risiken und außergewöhnliche Chancen, und der Handel ist dann abzuschalten.
+- Edge ist ein Mittelwertkonzept und Odds ein Risikokonzept: bei höherem Mittel wird mehr gesetzt, bei höherem Risiko weniger.
+- Bei einer Quote von O zu 1 ist der optimale Bruch des Vermögens der Edge geteilt durch die Odds.
+- In stetiger Zeit ist der optimale Wachstumseinsatz (μ − r) geteilt durch σ², also Edge geteilt durch Risiko.
+- Die gewöhnliche Sharpe Ratio bestimmt die optimale Wachstumsrate; sie hat die Form risikofreier Satz plus ein halb mal das Quadrat der Sharpe Ratio.
+- Gewinnt der Spieler b Einheiten je gesetzter Einheit und ist pb − q > 0, dann ist der optimale Bruch f* = (bp − q)/b, also Vorteil geteilt durch die Quote.
+- Gewinnt ein Einsatz b mit Wahrscheinlichkeit p und verliert a mit Wahrscheinlichkeit q, und ist m = bp − aq > 0, dann ist f* = m/(a b).
+- Beim Hedging können sich Erwartungen addieren und Risiken aufheben; der optimale Einsatzbruch kann dann sehr groß werden.
+- Bei zwei identisch verteilten Wetten steigt der optimale Bruch je Wette, wenn ihre Korrelation fällt: von m/2 bei Korrelation 1 bis auf 1/2 bei Korrelation −(1 − m)/(1 + m).
 
 ## Funktionsweise
 

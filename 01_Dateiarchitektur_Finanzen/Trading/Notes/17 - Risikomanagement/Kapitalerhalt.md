@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Kapitalerhalt
@@ -220,6 +220,93 @@ aktualisiert: 2026-12-13
 - Viel Stress neuer Trader kommt von einer unzureichenden Kapitalbasis: sie versuchen zu viel mit zu wenig.
 - Mit bescheidenem Kapital überleben Trader die Lernkurve nicht, wenn Märkte sich ändern und Einbrüche kommen; sie kürzen dann nötige Daten und redundante Systeme.
 - Wer nur dieselben Charts hat wie alle anderen, sichert praktisch, dass kein unterscheidbarer Edge bleibt.
+- MacLean, Ziemba und Blazenko (1992): Aus Sicht von Wachstum gegen Sicherheit ist das Kelly-Portfolio die aggressivste noch nutzbare Nutzenfunktion. Mehr zu setzen führt zu niedrigerem langfristigem Wachstum und zu weniger Sicherheit.
+- Wird der Schätzfehler berücksichtigt, ist der logarithmische Nutzen noch riskanter.
+- Thorp (1969) nennt ein Spiel günstig, wenn eine Strategie existiert, bei der die Wahrscheinlichkeit eins beträgt, dass das Kapital langfristig positiv bleibt.
+- Selbst ein absolut faires Spiel lässt nach Bernoulli beide Spieler einen erwarteten Verlust erwarten, weil der Nutzen konkav im Vermögen ist. Er sieht darin eine Mahnung, das Würfelspiel zu meiden.
+- Die Unklugheit ist umso größer, je größer der Teil des Vermögens ist, der dem Zufall ausgesetzt wird. Das ganze Vermögen zu riskieren bleibt das Verhalten eines Einfaltspinsels, wie groß der mögliche Gewinn auch sei.
+- Ob eine zweifelhafte Unternehmung vernünftig ist, hängt von der Vermögenslage ab. Dieselbe Unternehmung kann für den einen sinnvoll und für den anderen unvernünftig sein.
+- Wer auf einem verrauschten Kanal jedes Mal sein ganzes Kapital setzt, maximiert nur den Erwartungswert und ist bei unbegrenzter Fortsetzung mit Wahrscheinlichkeit eins ruiniert.
+- Die Maximierung des erwarteten Gewinns durch Einsatz des ganzen Kapitals führt mit gegen 1 gehender Wahrscheinlichkeit in den Ruin. Die Minimierung des Ruins durch den Mindesteinsatz minimiert zugleich den erwarteten Gewinn. Das Kelly-Kriterium liegt zwischen beiden.
+- Für einen festen Bruchteil unter fc übersteigt das Vermögen schließlich jede feste Schranke mit Wahrscheinlichkeit eins. Bei fc schwankt es fast sicher wild zwischen 0 und unendlich. Oberhalb fc ist der Ruin fast sicher.
+- Für f kleiner als 1 tritt der klassische Ruin, Kapital exakt null, nie ein.
+- Thorp hält es für plausibel, das Vermögen Xn erst beim Tod auf null zu setzen, weil auch ohne Barguthaben künftiges Einkommen einen Barwert hat. Den Tod selbst mit null zu bewerten, macht E log Xn immer minus unendlich, weil der Tod in jedem Intervall eine kleine positive Wahrscheinlichkeit hat; der Tod sollte ein großes, aber endliches negatives Ergebnis sein.
+- Fast sicher mehr Vermögen zu haben als bei einer wesentlich anderen Strategie ist für Thorp das gewünschte Ziel der meisten institutionellen Verwalter und vermögender Familien, deren Konsum nur ein kleiner Teil des Vermögens ist.
+- Die Maximierung des logarithmischen Nutzens schließt Portfolios aus, die eine positive Wahrscheinlichkeit des Totalverlusts der Assets haben.
+- Ist der Nutzen nach unten unbeschränkt, erfüllen die optimalen Anteile sogar die strengere Bedingung, dass der Portfoliowachstumsfaktor mit Wahrscheinlichkeit 1 strikt positiv ist.
+- Bei nach unten unbeschränktem Nutzen muss dem Tod ein endlicher, wenn auch großer negativer Nutzen zugeordnet werden, die Todeskonstante. Ein unendlich negativer Nutzen des Todes würde alle erwarteten Nutzen negativ unendlich machen.
+- Bewertet man die Person als Kapitalgut, ist der Verlust aller Barmittel kein Totalverlust. Das versöhnt das Verbot einer positiven Totalverlustwahrscheinlichkeit mit dem beobachteten Verhalten, in manchen Lagen alles Bargeld zu riskieren.
+- Notwendige und hinreichende Bedingungen für langfristiges Kapitalwachstum werden hergeleitet. Bei logarithmischem Konsum-Nutzen wird das nach dem Konsum verbleibende Kapital so angelegt, dass die erwartete Wachstumsrate von Kapital plus Barwert des Nichtkapitaleinkommens maximiert wird.
+- Kapitalwachstum wird als asymptotische Eigenschaft definiert: die Wahrscheinlichkeit, dass das spätere Kapital über dem Anfangskapital liegt, geht gegen 1. Die schwächere Forderung des bloßen erwarteten Anstiegs wird verworfen, weil das Kapital dabei mit gegen 1 gehender Wahrscheinlichkeit unter den Startwert laufen kann.
+- Notwendig und hinreichend für dieses Wachstum ist in den Modellen I bis III, dass E log W positiv ist. Die mittlere Wachstumsrate ist der Exponentialwert dieses Erwartungswerts.
+- In Modell IV ist Nichtrückgang des Kapitals immer gesichert, und α mal r größer als 1 ist notwendig und hinreichend für asymptotisches Wachstum.
+- x gleich minus Y ist ein Fangzustand mit Konsum null, ohne produktive Anlage, mit Kredit in Höhe des Barwerts Y und mit dem gesamten Nichtkapitaleinkommen als Zinsdienst. In den Modellen II und III wird er bei Start über minus Y in endlicher Zeit nicht erreicht, und das erweiterte Kapital s bleibt strikt positiv.
+- Bei endlichem Horizont wird am letzten Entscheidungspunkt alles konsumiert und nichts mehr investiert: die Konsumquote B tief n ist 1 und jede produktive Position ist null. Eine Lösung existiert dann auch in Modell I.
+- Sicherheit ist hier die Kontrolle des Abwärtsrisikos; Wachstum, die minimierte erwartete Zeit bis zum oberen Ziel, wird gegen diese Sicherheit getauscht.
+- Das Abwärtsrisiko ist die Wahrscheinlichkeit, dass die erste Passage zur unteren Vermögensgrenze vor der zur oberen liegt; Sicherheit ist eins minus dieser Wahrscheinlichkeit.
+- Zulässige Strategien müssen dieses Risiko unter einem vorgegebenen Niveau 1−γ halten, mit γ zwischen null und eins.
+- Das Maß erfüllt Nichtnegativität, Normierung, Abwärtsfokus und Monotonie (Breitmeyer et al. 1999), wenn die Akzeptanzmenge die Pfade sind, die das obere Ziel erreichen, bevor sie die untere Grenze berühren.
+- Unter der Wachstumsbedingung erreicht jeder zulässige Pfad schließlich das obere Ziel; die Akzeptanzmenge ist damit wohldefiniert im Sinne von Artzner et al. (1999).
+- Rebalancing genau beim Erreichen der Kontrollgrenzen gibt mehr Kontrolle über Abwärtsrisiko und Aufwärtswachstum als feste Kalenderintervalle.
+- Die Kelly-Gewichte günstiger Anlagen sind so groß, dass ein erheblicher Vermögensverlust sehr wahrscheinlich ist, besonders bei fehlerhaften Wahrscheinlichkeitsschätzungen; die erste Passage zum Subsistenzvermögen liegt dann oft vor den Vermögenszielen (Hausch und Ziemba 1985; Clark und Ziemba 1987).
+- Oberhalb von c/r, dem Kapitalwert der ewigen Entnahme, kann der Anleger den Ruin vermeiden: alles in der Anleihe lässt die Ruinwahrscheinlichkeit bei null und das Vermögen deterministisch wachsen.
+- In der Gefahrenzone a < x < c/r ist die Ruinwahrscheinlichkeit positiv, weil die feste Entnahme c > 0 die Drift nicht vollständig steuerbar macht, obwohl die Varianz vollständig steuerbar ist.
+- Eine Politik, die die Wahrscheinlichkeit maximiert, c/r vor dem Bankrott zu erreichen, existiert nicht als volles Optimum; für jedes ε > 0 gibt es eine ε-optimale Politik.
+- Für das Erreichen eines tieferen Zwischenziels b existiert ein Optimum. Es investiert 2(c minus r x) geteilt durch (μ minus r), einen konstanten Anteil des Abstands zu c/r, und wird zum Ziel hin vorsichtiger. Der Höchstbetrag am Punkt a ist 2(c minus r a) geteilt durch (μ minus r).
+- Die Politik der Überlebenswahrscheinlichkeit und die Politik der abgezinsten Ruinstrafe investieren beide einen festen Bruchteil des positiven Abstands zu einem Ziel, mit unterschiedlichem Proportionalitätsfaktor.
+- Black und Perold (1992) und Dybvig (1995) analysieren nur die Region über dem Floor, in der Ruin bei ihrer Politik nicht eintreten muss. Dybvig verlangt nichtfallenden Konsum und betrachtet nur Startvermögen über c_0/r.
+- Die drei Sicherheitsmaße von MacLean, Ziemba und Blazenko sind die Wahrscheinlichkeit eines Zielvermögens zur festen Zeit, die Wahrscheinlichkeit über einem Pfad und die Wahrscheinlichkeit, das obere Ziel vor dem unteren zu erreichen.
+- MacLean, Sanegre, Zhao und Ziemba sichern entweder den Pfad mit hoher Wahrscheinlichkeit oder eine jährliche Entnahme mit exogener Höhe und exogenem Sicherheitsniveau. Die Drawdown-Fassung begrenzt jede Periode, VaR nur den Horizont. Bei schwacher Kontrolle bleibt volles Kelly optimal; schärfere Kontrolle wird vor allem nahe am Horizont konservativer.
+- Der Betrag c/r ist der Barwert einer ewigen Entnahme zum konstanten Satz c beim Zins r. Liegt er im sicheren Asset, ist diese Entnahme für immer finanziert, und in der Region x ≥ c/r gibt es keine Ruinmöglichkeit.
+- Die wachstumsoptimale Politik lässt diesen Boden von oben unerreichbar und spielt das Wachstumsspiel nur mit dem Überschuss.
+- Für die Sicherheit eines Pfads kann verlangt werden, zu keinem Zeitpunkt mehr als 10 Prozent des aktuellen Vermögens zu verlieren.
+- Sicherheitspolitisch ist es oft optimal, praktisch das gesamte Vermögen im risikolosen Asset zu halten. Die extreme Sicherheitsstrategie hält alles in Cash.
+- Die Sorge beim Vermögenspfad ist, in einer Periode zu weit zurückzufallen. Schutz dagegen ist die Wahrscheinlichkeit, nie mehr als einen vorgegebenen Bruch, im Beispiel 10 Prozent, des jeweils aktuellen Vermögens zu verlieren.
+- Die optimale Sicherheitspolitik hält oft praktisch das gesamte Vermögen im risikolosen Asset. Die extreme Strategie hält alles in Cash.
+- Millionäre können ihr langfristiges Lotto-Vermögen mit unbeliebten Zahlen nur mehren, wenn die Einsätze klein genug sind und nur bei hinreichend großem Carryover gesetzt wird.
+- Wegen der Volatilität der Finanzmärkte ist eine Kontrolle des Abwärtsrisikos klug und häufig rechtlich geboten, wenn über die Anlagestrategie entschieden wird.
+- Die Sicherheitsnebenbedingung hält eine vorgegebene Vermögensuntergrenze am Horizont mit vorgegebener Wahrscheinlichkeit, oder sie begrenzt den Bruchteil, der von Periode zu Periode verloren werden darf.
+- Werden diese Anforderungen verschärft, steigt der Anteil in den sichereren Anleihen und in Cash, und die Mischung wird zum Planungshorizont hin konservativer.
+- Wird im risikobeschränkten Problem die Erfolgswahrscheinlichkeit p gleich 1 verlangt, wird b gleich minus l, und die untere Vermögensschranke ist unerreichbar, wie in vielen Portfolio-Insurance-Modellen (Browne 1997).
+- Für die untere Schranke l gleich 0 ist unter der wachstumsoptimalen Politik die Wahrscheinlichkeit, das obere Ziel zu erreichen, bevor das Vermögensverhältnis auf 0 fällt, gleich 1. Die erwartete Zeit, diese untere Schranke zu treffen, ist unendlich, weil der Drift positiv ist.
+- Ist das Kapital unendlich teilbar und wird nicht mit geliehenem Geld über das eigene Vermögen hinaus gesetzt, kann proportionales Kelly nicht vollständig bankrottgehen, weil nie alles gesetzt wird, sofern ein Verlust überhaupt möglich ist.
+- Bei diskretem Kapital wird abgerundet. Der schlechteste Fall ist eine verbleibende Einheit, dann stoppt das Wetten. Mit geliehenem Geld kann mehr als das Anfangsvermögen verloren gehen.
+- Eine Folge schlechter Ergebnisse kann den größten Teil des Anfangskapitals vernichten, unabhängig davon, wie günstig die Gelegenheiten und wie lang der endliche Horizont sind.
+- Bei großer Unsicherheit aus Volatilität oder Schätzfehlern wird Sicherheit gewonnen, indem der Kelly-Anteil gesenkt wird. Hebeln jenseits des vollen Kelly erhöht die Bankrottwahrscheinlichkeit.
+- Langfristig vermeidet die Kelly-Strategie den Bankrott und übertrifft jede wesentlich andere Strategie (MacLean, Thorp und Ziemba 2009). Der automatische Einsatz ohne Anpassung an die Umgebung ist dennoch riskant.
+- Der E-log-Wetter riskiert nie den Ruin (Hakansson und Miller 1975). Der Hauptnachteil ist, dass die empfohlenen Einsätze sehr groß sein können und Kelly kurzfristig sehr riskant ist.
+- Wer Kapital vor allem schützen will, senkt das Risiko scharf, wenn der Drawdown steigt. Wegen der Empfindlichkeit gegen falsche Mittelwerte ist die Einsatzgröße zur Sicherheit zu reduzieren.
+- Auch bei vielen unabhängigen Gelegenheiten und kleiner Verlustchance je Punkt kann eine lange Folge schlechter Ausgänge erhebliches Vermögen vernichten. Für eine endliche Folge ist keine Strategie ein sicherer Gewinnweg.
+- Viele risikoscheue Investoren mit monoton steigendem Nutzen konvergieren auf Politiken, die langfristig fast sicher den Ruin riskieren, und ignorieren erreichbare Politiken, die fast sicher Kapitalwachstum bringen.
+- Die Solvenzbedingung verlangt, dass das Vermögen in jeder Periode mit Wahrscheinlichkeit 1 nicht negativ ist. Ist die erwartete Wachstumsrate durch eine negative Schranke nach oben begrenzt, geht das Vermögen gegen null.
+- Für langfristige Aufzinser überwiegen die guten Eigenschaften des Kelly-Kriteriums die schlechten. Die schlechten können naive Anwender abschrecken. Die Strategien sind nützlich, wenn Daten und Risikokontrolle stimmen.
+- Die Einsatzrechnung soll nach Thorp auf dem gesamten liquiden Vermögen beruhen, nicht nur auf dem Vermögen an der Bahn.
+- Wilcox rechnet auf dem Überschussvermögen, nachdem die Verbindlichkeiten abgezogen sind.
+- Der Log-Nutzen geht bei Vermögen null gegen minus unendlich, deshalb werden Wetten mit nennenswerter Wahrscheinlichkeit eines Endvermögens nahe null vermieden.
+- Die absolute Risikoaversion des Log-Nutzens ist 1 geteilt durch w und bei Vermögen um 10.000 Dollar praktisch null.
+- Lebensversicherer und Pensionsfonds verteilen Teile des Überschusses gewöhnlich einmal jährlich; die Strategieoptimierung ist die Maximierung des erwarteten Lebenszeitnutzens dieses Überschusses.
+- Je höher das Funding Ratio, desto größer die Fähigkeit, Risiko zu tragen.
+- Das Kelly-Kriterium verhindert nach Breiman 1961 den Bankrott.
+- Die isoelastische Familie reicht von Risikoneutralität bei γ gleich 1 bis zu unendlicher Risikoaversion bei γ gegen minus unendlich.
+- Leerverkäufe sind ausgeschlossen, und Kreditaufnahme ist durch die Initial-Margin-Requirement begrenzt.
+- Die induzierten Nutzenfunktionen einer breiten Klasse von Endnutzen konvergieren gegen eine isoelastische Funktion, meist zusammen mit der Politik, sodass diese Ziele für mittlere bis lange Horizonte robust sind.
+- Grauer und Hakansson lassen Maintenance Margins aus; sie würden nur bei den risikotoleranteren Strategien und nur gelegentlich greifen, mit relativ neutralem Nettoeffekt.
+- Capital Growth verlangt, das Kapital in positiven Märkten zu vermehren und es in turbulenten Phasen zu schützen.
+- Der Hauptschaden des Crashs 2008 entstand in kurzer Zeit, in den drei Monaten September bis November, dazu kamen frühere Verluste im Februar.
+- Viele Anleger verloren 25 bis 30 Prozent oder mehr; die übliche Asset Allocation mit langen Abständen zwischen den Policy-Revisionen hat ihnen schlecht gedient.
+- Ist der Horizont lang genug, gewinnt der Kelly-Wetter am Ende; Breiman zeigt, dass sein Vermögen das eines wesentlich anders setzenden Wetters fast sicher um ein unendliches Vielfaches übertrifft.
+- Die erwartete Zeit bis zu einem vorgegebenen Ziel ist mit der Strategie des erwarteten Logarithmus asymptotisch am kürzesten.
+- Kurzfristig kann die Log-Nutzenfunktion extrem riskant sein, weil die optimalen Einsätze so groß werden, dass das Vermögen weit ausschlägt.
+- Die gemeinsamen Merkmale der erfolgreichen Wetter sind positive Mittel aus Anomaliesystemen, automatisierte Einsatzsysteme, fortlaufend aktualisierte Forschung und eine Risikokontrolle, die das Nichtverlieren vor das Gewinnen stellt.
+- Volles Setzen zur Maximierung des erwarteten Gewinns macht den Ruin fast sicher; der Mindesteinsatz zur Minimierung des Ruins minimiert zugleich den erwarteten Gewinn.
+- Für einen Bruch streng zwischen 0 und 1 ist exakter Nullruin unmöglich, aber oberhalb des kritischen Bruchs fc, bei dem der Wachstumskoeffizient null ist, fällt das Vermögen fast sicher gegen null.
+- Die Wahrscheinlichkeit, jemals auf den Bruch x der Startbankroll zu fallen, ist in stetiger Näherung x hoch (2m/s²) und im Kelly-Grenzfall gleich x. Die meisten vorsichtigen Nutzer finden diese Häufigkeit großer Rücksetzer zu hoch und setzen weniger als f*.
+- Die Wachstumseinbuße bei mäßigem Untersetzen ist nicht schwer und lässt eine Marge, falls die Lage ungünstiger ist als geglaubt.
+- Langfristige Aufzinser sollen das Kelly-Kriterium erwägen, um die erwartete zusammengesetzte Wachstumsrate asymptotisch zu maximieren; wer zwischendurch weniger Risiko verträgt, nimmt einen kleineren Bruch.
+- Ein größerer Bruch als Kelly ist zu vermeiden. Soweit die künftigen Wahrscheinlichkeiten unsicher sind, ist der Bruch weiter so zu begrenzen, dass ein erhebliches Überwetten-Risiko ausbleibt.
+- Wird das Wachstum null, oszilliert das Kapital immer wilder um den Start; in einem großen Abschwung hören Wetter erfahrungsgemäß auf oder scheiden an der Mindesteinsatzgrenze aus.
+- Half-Kelly senkt die Chance, jemals die Hälfte des Startkapitals zu verlieren, von 1/2 auf 1/8, bei drei Vierteln der Wachstumsrate.
+- Die Maintenance Margin von 30 Prozent zwingt zum Verkauf, sobald das Netto unter 30 Prozent des Wertpapierwerts fällt, und stellt damit eine harte Untergrenze wieder her.
 
 ## Funktionsweise
 
@@ -307,6 +394,17 @@ aktualisiert: 2026-12-13
 - Lange bevor vom Handel gelebt werden soll, gilt die Arbeit an Kompetenz: gerade Break-even nach Kosten.
 - Kann das Kapital für einen Lebensunterhalt aus realistisch guten Renditen nicht aufgebracht werden, besteht die Aufgabe darin, für Handelsfirmen attraktiv zu werden, die ausreichend Handelskapital vorstrecken.
 - Der Startplan wird gestresst, indem durchgerechnet wird, wie man durchkommt, wenn die Renditen in den ersten paar Jahren bescheiden sind, und er wird erfahrenen Tradern vorgelegt, die vom Markt leben.
+- Bell und Cover (1980): Das St.-Petersburg-Spiel bleibt bei jedem Preis attraktiv, der eingesetzte Vermögensanteil fällt aber mit steigendem Preis und bleibt nur ein Teil des Vermögens. Der Rest liegt bar.
+- Solvenz an jedem Entscheidungspunkt ist bindend: die Nettoschuld darf den mit dem Kreditzins berechneten Barwert des Nichtkapitaleinkommens nicht übersteigen.
+- In Modell IV muss Bedingung (63) gelten, damit das Kapital mit Wahrscheinlichkeit 1 nicht fällt. α mal r mindestens 1 ist notwendig, aber nicht hinreichend.
+- Kelly vermeidet immer eine positive Wahrscheinlichkeit des Totalverlusts. Deshalb liegt der Kelly-Bruch unter 1. Bei zwei gleichen unabhängigen Anlagen liegt jeder Einzelbruch unter 1/2, weil die Summe 1 bereits eine positive Wahrscheinlichkeit des Totalverlusts hätte.
+- Ist das Kapital unendlich teilbar, sind beliebig kleine Einsätze erlaubt und wird nur in günstigen Lagen gewettet, wird der Kelly-Wetter nie absolut ruiniert, Kapital gleich null, und nie asymptotisch ruiniert, Kapital gegen null mit positiver Wahrscheinlichkeit.
+- Bei einer einzigen Wette auf eine faire Münze setzt Kelly nie mehr als die Hälfte des Kapitals, wie hoch die angebotene Quote auch ist.
+- Erste Priorität der Dynamic Portfolio Tactics ist der Schutz des Anlegerkapitals oder des Zielkapitals: große Verluste sind unter allen Umständen zu verhindern.
+- Einsätze über der log-optimalen Lösung sind zu vermeiden, damit die langfristige Folge der Entscheidungen optimiert wird.
+- Sinkt das Vermögen, muss die Risikoschwelle gesenkt werden, indem gebundenes Kapital reduziert wird.
+- Das Risiko dieser erheblichen Verluste lässt sich senken, indem der Kelly-Einsatz mit Kasse gemischt wird.
+- Diese Mischung mit Kasse kostet ein geringeres erwartetes Endvermögen.
 
 ## Risiken und Grenzen
 
@@ -351,6 +449,17 @@ aktualisiert: 2026-12-13
 - Kapital zu riskieren, bevor die Fähigkeiten kultiviert sind, maximiert den Stress und senkt die Erfolgschancen.
 - Viele starten mit viel weniger Kapital und handeln aggressiv, um einen Haushalt zu tragen; eine Weile kann das gehen, am Ende folgen schwere Verluste, die nicht aufzuholen sind.
 - Wer nicht hauptberuflich handelt und nach Kosten mehr als den risikolosen Satz anstrebt, etwa von einem Sparbrief oder einem Bankzertifikat, setzt nur einen Teil der Ersparnisse ein und bleibt besonders empfindlich für risikoadjustierte Renditen.
+- Viele Anleger wollen erhebliche Shortfalls vermeiden. Die wachstumsoptimale Politik erreicht ein vorgegebenes Ziel in minimaler erwarteter Zeit und lässt zugleich einen Shortfall der Größe l mit der Gegenwahrscheinlichkeit zu.
+- Proebsting: Eine Folge günstiger Wetten kann den Kelly-Wetter trotzdem asymptotisch ruinieren. Bietet man immer bessere Quoten auf dasselbe Ereignis, lässt sich der summierte Kelly-Einsatz beliebig nahe an das ganze Kapital treiben.
+- Bei aufeinanderfolgenden Quoten 2 hoch n zu 1 ist der Kelly-Einsatz im Schritt n gleich 3 hoch (n minus 1) durch 4 hoch n, und die Summe dieser Einsätze über alle n ist 1.
+- Fractional Kelly mit einem Multiplikator c zwischen 0 und 1 umgeht diese Verführung voraussichtlich.
+- Die Herleitung, dass Kelly und jeder feste Bruch unter 1 exponentiell wachsen, setzt unabhängige Wetten oder begrenzte Abhängigkeit voraus. Die Quotenverkettung auf ein und dasselbe Ereignis fällt nicht darunter und widerlegt die Wachstumseigenschaft nicht.
+- Liegt das wahre Szenario unter der verwendeten konservativen Untergrenze, ist der Einsatz höher als der Kelly-Bruch und bringt mehr Risiko bei weniger Rendite.
+- Privatanleger erhöhen das Risiko an Markthochs und senken es umgekehrt, und sie kennen ihre Asset Allocation oder ihr Überschusskapital oft nur bei gelegentlichen Besuchen beim Planer.
+- Trotz 700 unabhängiger Wetten mit je 14 Prozent Vorteil kann mehr als 98 Prozent des Startkapitals verloren gehen.
+- Keynes verlor in den Depressionsjahren um 1929 mehr als die Hälfte seines Vermögens, bevor die spätere Outperformance einsetzte.
+- Die Kelly-Strategie kann in einem kleinen Prozentsatz der Zeit zu erheblichen Verlusten führen.
+- Die meiste Zeit hat der Kelly-Spieler deutlich mehr Vermögen als Spieler mit wesentlich anderen Strategien.
 
 ## Beispiele
 
@@ -388,6 +497,17 @@ aktualisiert: 2026-12-13
 - Eine konsistente Jahresrendite von 15 Prozent bei bescheidenem Risiko hält einen Portfoliomanager bei den meisten dieser Firmen gut beschäftigt.
 - Sind konsistente 30 Prozent nach Kosten stellar, braucht ein Lebensunterhalt bei gleichzeitig wachsendem Konto mindestens ein Startkapital weit im sechsstelligen Bereich.
 - Steenbarger hielt das frühe Konto so klein, dass der Verlust jedes Cents den Lebensstil der Familie nicht traf; Margie nannte es Spielgeld und plante weder mit dem Konto noch mit dem Einkommen daraus.
+- Zwei Spieler mit je 100 Dukaten setzen in einem gleichen Spiel je 50. Jeder erleidet einen erwarteten Verlust von mehr als 13 Dukaten, weil der Wert unter 87 Dukaten liegt. Wer vor dem Einsatz von 50 schon 200 Dukaten besaß, verliert erwartet wenig mehr als 6 Dukaten.
+- Von 100 Schiffen gehen fünf verloren, die Ware ist in Petersburg 10.000 Rubel wert. Bei 800 Rubel Prämie ist Nichtversichern richtig, wenn das übrige Vermögen 5.043 Rubel übersteigt; darunter soll versichert werden. Der Versicherer braucht mindestens etwa 14.243 Rubel, sonst ist die Bürgschaft töricht.
+- Bei 600 Rubel Prämie lehnt der Warenbesitzer unklug ab, wenn er weniger als 20.478 Rubel hat, und er versichert zu vorsichtig, wenn sein Vermögen darüber liegt. Der Anbieter handelt unter 29.878 Rubel unüberlegt und darüber ratsam. Unter 500 Rubel Prämie versichert niemand einzeln richtig, wie reich er auch sei.
+- 8.000 Dukaten Ware, bei einem untergehenden Schiff von zehn, sind auf einem einzigen Schiff erwartet 6.751 Dukaten wert und auf zwei gleichen Schiffen 7.033. Feineres Teilen hebt den Wert, aber nie über 7.200 Dukaten. Dieselbe Teilung empfiehlt Bernoulli für ausländische Wechsel und andere gefährliche Unternehmungen.
+- Von 200 abgeschlossenen Wandel-Hedges der beschriebenen Institution waren nur 4 Verlierer, mit Verlusten von 1 bis 15 Prozent der jeweiligen Long-Seite.
+- Im Stewart-Beispiel ist der Kelly-Bruch 0,975 bei 1 Prozent Wahrscheinlichkeit eines Verlusts von 100 Prozent des Einsatzes. Im Verlustfall bleibt nur ein kleiner Rest des Kapitals.
+- Nach 700 Wetten mit je 14 Prozent Vorteil fallen 1/8-Kelly und 1/4-Kelly im Minimum nur auf 587 beziehungsweise 513 Dollar und verlieren damit nie mehr als die Hälfte. Volles Kelly kann auf 4 Dollar fallen, ohne bei Teilbarkeit und ohne Hebel ganz auf null zu gehen.
+- Im schlechtesten Pfad von Bicksler-Thorp Fall II verschwindet das Vermögen bei den aggressiven Anteilen schnell. Das Minimum bei 1,57-Kelly liegt bei −102513723,8 Dollar aus 1000 Dollar Startkapital, sofern Leerverkäufe bis zum Horizont zulässig bleiben.
+- Im Beispiel von 700 Wetten mit 14 Prozent Vorteil können aus 1000 Dollar 18 Dollar werden. Überwetten führte bei Long Term Capital in die Katastrophe.
+- Bei p = 0,53 liegt fc bei etwa 12 Prozent. Wer dauerhaft mehr setzt, verliert das Kapital fast sicher, auch nach zwischenzeitlich schnelleren Gewinnen.
+- Bei p = 0,51 und f* = 0,02 ist der Exponent 2m/s² etwa 1,0002, die Wahrscheinlichkeit, jemals auf den Bruch x zu fallen, also praktisch x.
 
 ## Unterschiedliche Quellenpositionen
 

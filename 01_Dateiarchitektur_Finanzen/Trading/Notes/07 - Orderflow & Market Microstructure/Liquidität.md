@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Liquidität
@@ -259,6 +259,15 @@ aktualisiert: 2026-12-13
 - Ein großer und wachsender Teil des Orderflows von Institutionen und Hedgefonds wird elektronisch im Haus gegeneinander aufgerechnet.
 - Menschliche Händler nehmen weiterhin einen beträchtlichen Teil der Marktaktivität direkt vorweg und stoßen alle Transaktionen an; das Rauschen bleibt allgegenwärtig.
 - Die Algorithmen verbrauchen die Volatilität: an die Stelle des Austauschs von Mensch zu Mensch tritt der Austausch von Algorithmus zu Algorithmus, und mit einem großen Teil der Emotion geht Volatilität.
+- Die Einsatzrechnung soll auf dem gesamten liquiden Vermögen beruhen, nicht nur auf dem Vermögen an der Bahn.
+- Durch Cross-Track-Wetten ist etwa die Hälfte des Wettpools noch nicht eingetroffen, wenn die Pferde zu laufen beginnen.
+- Santa Anita hat größere Wettpools und damit genauere Schätzungen der Gewinnwahrscheinlichkeiten als Exhibition Park.
+- In Exhibition Park bewegen die eigenen Einsätze die Quoten stärker, deshalb fallen die Einsätze dort kleiner aus.
+- Mulvey, Bilgili und Vural behandeln die in Crashs steigende Korrelation von Aktien über ein Portfolio niedrig korrelierter Strategien; Fixed-Mix-Portfolios mit ETFs liefern volatilitätsinduziertes Vermögenswachstum.
+- Die Kalibrierung gilt für eine Bahn mit dem Tageshandle von Exhibition Park, etwa 1,2 Millionen Dollar.
+- Je größer die Pools, desto weniger bewegt der eigene Einsatz die Quote.
+- An einer Bahn mit großen Pools wie Santa Anita beträgt der durchschnittliche Systemeinsatz etwa 7 Prozent des Wettpools, und die eigenen Wetten verändern die Quote wenig.
+- Kleinere und größere Bahnen wurden für die Einsatzregressionen simuliert, indem die Pools von Exhibition Park mit Konstanten skaliert wurden.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Januar-Effekt
@@ -53,6 +53,14 @@ aktualisiert: 2026-12-13
 - Diese Strategie funktionierte 2006 bis 2007 nicht, im Januar 2008 aber sehr gut. Dieser Januar war ein spektakulärer Monat für Mean-Reversal-Strategien.
 - Im Januar 2008 gab es einen großen Handelsskandal bei der Société Générale, der indirekt dazu beigetragen haben kann, dass die Fed vor der Eröffnung eine Notzinssenkung um 75 Basispunkte vornahm. Der Aufruhr traf viele Momentum-Strategien, Mean Reversion profitierte vom ersten scharfen Einbruch und der anschließenden Rettung durch die Fed.
 - Nach der Erfahrung des Autors hat sich ein Großteil der Saisonalität an Aktienmärkten in den letzten Jahren abgeschwächt oder ist verschwunden, möglicherweise weil die Gelegenheit weit bekannt ist.
+- Der Turn-of-the-Year-Effekt wird mit einem Long im Small-Stock-Index und einem Short in Large-Stock-Indizes umgesetzt, weil die Transaktionskosten weniger als ein Zehntel des Handels des entsprechenden Wertpapierkorbs betragen. Herangezogen werden Roll (1983) und Ritter (1988).
+- Der März-Value-Line-Index ist ein geometrisches Mittel von etwa 1.700 Papieren und betont kleine Aktien. Der S&P 500 ist ein wertgewichteter Index von 500 großen Aktien. Der VL/S&P-Spread ist zum Jahresende long kleine und short große Aktien. Jeder Punkt des Spreads ist 500 Dollar wert.
+- Bis zum 15. Januar sind die größten Gewinne vorbei, und die Risiken steigen. Im Mittel fällt der Spread in diesem Abschnitt um 0,92 Punkte, bei hoher Varianz.
+- Der erwartete Gewinn eines erfolgreichen Trades liegt zwischen 0 und 5 Punkten und im Mittel bei 2,85 Punkten, das sind 1.342,50 Dollar je Spread nach Kommission von 1,5 mal 55 Dollar.
+- Vom 15. Dezember bis zum Tag minus 1 gewinnt der Spread im Mittel 0,57 Punkte. 1985 waren es 1,05 und 1986 waren es 3,15 Punkte. Der dünne Handel im Value-Line-Index erlaubt es wenigen Teilnehmern, die Basis im Vorgriff auf die Januarbewegung hochzubieten.
+- Die mittlere Standardabweichung des VL/S&P-Spreads liegt bei etwa 3,0. Zusammen mit dem Mittel 2,85 folgt aus der angenäherten Gewinnverteilung ein optimaler Kelly-Einsatz von 74 Prozent des Vermögens.
+- Bei Fractional Kelly von 25 Prozent oder weniger übersteigt die Wahrscheinlichkeit, das Vermögen zu verzehnfachen bevor es halbiert wird, 90 Prozent, bei mehr als der Hälfte der maximalen Wachstumsrate. Quarter Kelly hat eine Chance von über 99 Prozent, 10 Millionen Dollar vor dem Ruin zu erreichen.
+- Nach Ibbotson, 1926 bis 1985, haben Small Stocks die gewöhnlichen Aktien im kumulierten Vermögen um mehr als 4 zu 1 geschlagen. Der Vorsprung liegt vollständig in den letzten zwei Jahrzehnten, und die meisten Gewinne liegen im Bullenmarkt ab 1974. Die Zahlen sind vor Steuern.
 
 ## Funktionsweise
 
@@ -62,6 +70,9 @@ aktualisiert: 2026-12-13
 
 ## Anwendung im Trading
 
+- Der Turn-of-the-Year-Effekt kleiner US-Aktien im Januar lässt sich über eine Long-Position in einem Small-Stock-Index und Short-Positionen in Indizes großer Aktien ausnutzen, weil Kommissionen plus Markteinfluss weniger als ein Zehntel der Kosten eines Korbs der entsprechenden Titel betragen.
+- Mit Daten von 1976 bis Januar 1987 berechnen Clark und Ziemba (1987), dass die wachstumsoptimale Strategie 74 Prozent des Kapitals in diese Gelegenheit investiert. Deshalb werden anteilige Kelly-Strategien empfohlen. Siehe auch Ziemba (1994).
+- Wiederholte Warengeschäfte, einschließlich dieses Januar-Geschäfts mit Aktienindex-Futures, lassen sich als Kapitalwachstumsproblem modellieren, wenn Margin-Anforderungen, das tägliche Mark-to-Market und andere praktische Einzelheiten angepasst werden.
 
 ## Regeln und Kriterien
 
@@ -84,6 +95,7 @@ aktualisiert: 2026-12-13
 - Der Backtest auf den S&P 600 kauft das unterste Dezil der Vorjahresrenditen und verkauft das oberste leer. Die Portfoliorendite ist die halbe Differenz der mittleren Januar-Renditen minus zweimal 0,0005 Einwegkosten, also zweimal 5 Basispunkte.
 - Das Programm gibt als letzten Haltetag und Portfoliorendite aus: 20051230 minus 0,0244, 20061229 minus 0,0068 und 20071231 plus 0,0881.
 - lastdayofDec beginnt 2004, deshalb wird 2004 aus lastdayofJan entfernt, damit jedes Januar-Ende nach dem zugehörigen Dezember-Ende liegt.
+- Fünf VL/S&P-Spreads auf einem spekulativen Konto von 100.000 Dollar entsprachen etwas weniger als 25 Prozent Fractional Kelly. Gekauft wurde am 17. Dezember 1986 bei einem Spread von −22,18, nahe dem Tief um den 15. Dezember, und bei −16,47 geschlossen, mit einem Gewinn von 5,55 Punkten je Kontrakt oder 14.278,50 Dollar nach Transaktionskosten.
 
 ## Unterschiedliche Quellenpositionen
 

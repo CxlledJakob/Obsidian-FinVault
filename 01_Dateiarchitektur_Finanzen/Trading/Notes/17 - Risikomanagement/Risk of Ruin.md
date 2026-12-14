@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Risk of Ruin
@@ -60,6 +60,121 @@ aktualisiert: 2026-12-13
 - Unterkapitalisierte Trader, die vom Handel leben wollen, nehmen Risiko, bei dem Gewinne und Verluste einen großen Teil des Kontowerts ausmachen.
 - Viele Trader verloren Stelle und Karriere durch fehlerhaftes Risikomanagement und fehlende Anpassung an Marktverschiebungen.
 - Ein einzelner Trade, den ein junger Trader nach einer zu schnellen Größenerhöhung davonlaufen ließ, blies ihn auf; er erholte sich nie und musste woanders neu anfangen.
+- Thorp (1969): Ein günstiges Spiel besitzt eine Strategie, für die die Wahrscheinlichkeit eins beträgt, dass das Kapital WN bei N gegen unendlich positiv bleibt.
+- MacLean, Ziemba und Blazenko (1992): Mehr zu setzen als das Kelly-Portfolio senkt die Sicherheit und das langfristige Wachstum. Das Kelly-Portfolio ist bereits die aggressivste noch nutzbare Nutzenfunktion. Mit Schätzfehler ist der Log-Nutzen noch riskanter.
+- Wer auf dem verrauschten Binärkanal jedes Mal sein ganzes Kapital setzt, maximiert den Erwartungswert des Kapitals, ist bei großem N aber wahrscheinlich pleite und bei unbegrenzter Fortsetzung mit Wahrscheinlichkeit eins ruiniert.
+- Der Anteil, der die exponentielle Wachstumsrate maximiert, liegt in einem nicht endenden Spiel mit Wahrscheinlichkeit eins schließlich dauerhaft vor jedem anderen Anteil.
+- Endet das Spiel nach endlich vielen Wetten, ist nicht mehr die Wahrscheinlichkeit eins die Entscheidungsregel. Ob dann alles gesetzt werden soll, hängt davon ab, wie der Spieler Pleite gegen ein Vermögen bewertet.
+- Beim Münzwurf mit p größer als 1/2 führt der Einsatz des ganzen Vermögens bei jedem Wurf fast sicher in den Bankrott.
+- Nach Dubins und Savage führt ein fester Bruchteil oberhalb des kritischen Werts fast sicher zu Vermögen 0 und ein Bruchteil darunter fast sicher zu unendlichem Vermögen.
+- Wird das geometrische Mittel G maximiert und stimmen die Wahrscheinlichkeitsüberzeugungen des Vermögenden, besteht keine Ruinchance.
+- Dass ein oft genug wiederholtes Risiko des ganzen Vermögens fast sicher ruiniert, leitet eine einmalige Entscheidung dieser Art nicht.
+- Wer mit 1 Dollar verzweifelt 10 Dollar braucht, kann ein Spiel nehmen, das den Maximum-Chance-Test nicht besteht, soll das aber nicht oft tun, wenn er sein Vermögen aufbauen will.
+- Der Mindesteinsatz im Blackjack gibt jedem Spieler, der unbegrenzt weiter setzt, eine positive Wahrscheinlichkeit des schließlichen Ruins. Der Höchsteinsatz verhindert, dass ein Martingal das Kasino schlägt.
+- Ohne Höchsteinsatz kann ein Spieler mit unendlichen Mitteln ein endliches Kasino fast sicher ruinieren, indem jeder Einsatz so groß ist, dass ein Verlust des Kasinos es vernichtet.
+- Die klassischen Gesetze der großen Zahlen sichern beim Roulette mit negativer Erwartung, dass der Spieler mit Wahrscheinlichkeit eins zurückfällt und zurückbleibt und auf lange Sicht nahe an der Erwartung seiner Wetten verliert.
+- Baccarat ist trotz der Ähnlichkeit zum Blackjack und trotz perfekten Kartenzählens im Allgemeinen kein günstiges Spiel.
+- Wer bei p größer als 1/2 den erwarteten Gewinn durch Einsatz des ganzen Kapitals maximiert, ist nach einem einzigen Verlust ruiniert, und die Wahrscheinlichkeit dafür ist 1 minus p hoch n und geht gegen 1.
+- Für einen festen Bruchteil über fc geht das Vermögen fast sicher gegen 0. Bei fc sind Limes superior unendlich und Limes inferior 0 fast sicher. Unterhalb fc wird jede feste Schranke schließlich dauerhaft überschritten, mit Wahrscheinlichkeit eins.
+- Gibt es ein Ergebnis mit positiver Wahrscheinlichkeit, bei dem das gewichtete Vermögen nicht positiv ist, tritt der Ruin mit Wahrscheinlichkeit 1 ein.
+- Wer wiederholt ein effizientes Portfolio auf der Strecke von (1/3, 1/3) nach (1, 0) im Beispiel mit den beiden Zwei-Punkt-Anlagen wählt, wird mit Wahrscheinlichkeit eins ruiniert. Einige effiziente Markowitz-Strategien haben negative Wachstumsrate und führen nach wiederholten Versuchen in den Ruin, während die Kelly-Strategie eine positive Wachstumsrate hat.
+- Die den Ruin minimierende schüchterne Strategie minimiert zugleich den erwarteten Gewinn.
+- Logarithmischer Nutzen schließt jedes Portfolio aus, das eine positive Wahrscheinlichkeit des Totalverlusts der Assets hat.
+- Ist der Nutzen nach unten unbeschränkt, ist beim optimalen Mix die Wahrscheinlichkeit eins, dass der Wachstumsfaktor strikt positiv bleibt.
+- Die Solvenzbedingung verlangt Wahrscheinlichkeit eins dafür, dass das Kapital am nächsten Entscheidungspunkt mindestens minus Y beträgt, also die Schulden den Barwert des Nichtkapitaleinkommens nicht übersteigen.
+- Für nach unten unbeschränkte Nutzen muss der Tod einen endlichen negativen Nutzen erhalten. Sonst wäre jeder erwartete Nutzen negativ unendlich, weil ein wenn auch kleines Todesrisiko immer vorhanden ist.
+- Zählt man die Person als Kapitalgut, ist der Verlust des gesamten Bargelds kein Totalverlust. Ein Anhänger von E log X kann dadurch in manchen Lagen alles Bargeld riskieren, ohne die Ausschlussregel für den Totalverlust zu verletzen.
+- Unter der Definition Wachstum gleich erwarteter Kapitalanstieg kann das Kapital mit einer gegen 1 gehenden Wahrscheinlichkeit unter den Startwert fallen. Die verwendete Definition verlangt deshalb, dass die Wahrscheinlichkeit, später darüber zu liegen, gegen 1 geht.
+- Bei zeitlich unabhängigen Renditen können mean-variance-effiziente Portfolios nach einer unendlichen Folge von Wiederanlagen vollständig ruinieren. Solche Folgen können erwartungsnutzenoptimal bleiben, wenn der Horizont endlich ist und je Periode konsumiert wird.
+- x gleich minus Y ist ein absorbierender Fangzustand: nichts wird konsumiert, nichts produktiv angelegt, der Kredit beträgt Y, und das gesamte Nichtkapitaleinkommen dient dem Zins. In den Modellen II und III ist er bei Start darüber in endlicher Zeit unerreichbar, weil der Wachstumsfaktor mit Wahrscheinlichkeit 1 positiv ist.
+- Im Kreditbeispiel ist das Endvermögen mit Wahrscheinlichkeit 1/2 negativ, sobald Kredit aufgenommen wird. Bei dem Ausgang, der den Aufzinsungsfaktor auf null setzt, verliert der Gläubiger das gesamte Darlehen.
+- Growth-Optimum-Portfolios maximieren die Wahrscheinlichkeit, ein gegebenes Vermögen in fester Zeit zu überschreiten. In Modell IV ist asymptotisches Wachstum an α mal r größer als 1 gebunden; ohne diese Bedingung ist Nichtrückgang gesichert, Wachstum aber nicht.
+- Beim Münzwurf mit Gewinnwahrscheinlichkeit p > 1/2 führt der volle Einsatz y = 1 mit Wahrscheinlichkeit 1 − p hoch n in n oder weniger Versuchen zum Ruin, und diese Wahrscheinlichkeit geht mit n gegen 1.
+- Breiman nennt ein Spiel günstig, wenn eine Strategie das Vermögen fast sicher gegen unendlich wachsen lässt. Er zeigt, dass das gleichwertig dazu ist, dass der maximale erwartete Log-Zuwachs φ(γ*) positiv ist.
+- Eine feste stetige Entnahme c > 0 erzeugt eine Gefahrenzone mit positiver Ruinwahrscheinlichkeit und eine sichere Zone ohne Konkurschance. Die sichere Zone ist vor dem Bankrott nicht mit Wahrscheinlichkeit eins erreichbar, aber für jedes ε > 0 ε-optimal.
+- Eine voll optimale Politik für das Erreichen der sicheren Zone vor dem Bankrott existiert nicht. Grund ist, dass die Varianz des Vermögens bis auf null steuerbar ist; genau diese Eigenschaft verletzt die Existenzbedingungen verwandter Modelle.
+- Für jedes Zwischenziel b strikt unter c/r existiert dagegen eine optimale Politik, die die Wahrscheinlichkeit maximiert, b vor dem Bankrottpunkt a zu treffen, und die einen festen Anteil des Abstands zu c/r investiert.
+- Die minimierte erwartete abgezinste Strafe bei Bankrott, gleichwertig mit der minimierten erwarteten abgezinsten Zeit bis zum Bankrott, hat eine explizite optimale Politik. Auch sie investiert einen festen Anteil des Abstands zur sicheren Region, mit anderem Proportionalitätsfaktor.
+- Majumdar und Radner (1991) haben keine risikofreie Anlage und keine sichere Region; ihre Bedingungen scheitern hier, weil die Varianz bis null steuerbar ist. Browne (1995) hat stochastische Entnahmen ohne sichere Region. Roy (1995) ist diskret, ohne Kredit und mit beschränktem Träger der riskanten Rendite.
+- Die Drift kann wegen c > 0 bei niedrigem Vermögen negativ sein und ist nicht vollständig steuerbar; die Varianz ist es.
+- Solange das Ziel b streng unter dem sicheren Punkt c/r liegt, existiert eine optimale Politik, die die Wahrscheinlichkeit maximiert, b vor dem Ruinpunkt a zu treffen. Für das Ziel c/r selbst existiert keine optimale Politik, die die sichere Region vor dem Bankrott in endlicher Zeit erreicht.
+- Unter der ruinminimierenden Politik ist c/r eine anziehende Schranke, die in endlicher erwarteter Zeit unerreichbar bleibt. Der Investor wird in eine Asymptote gezogen, die auf c/r zutreibt, überschreitet sie aber nicht.
+- Mit r gleich 0 ist die einzige Überlebensmöglichkeit, stets in die riskante Aktie zu investieren, und die Ruinwahrscheinlichkeit bleibt für jedes endliche Vermögen positiv.
+- Die Kelly-Strategie von MacLean, Ziemba und Blazenko schneidet auf den Sicherheitsmaßen ungünstig ab und lässt im Allgemeinen ein erhebliches Risiko, einen wesentlichen Teil des Vermögens zu verlieren.
+- Ein Sicherheitsmaß ist die Wahrscheinlichkeit, ein höheres Ziel U zu erreichen, bevor das Vermögen auf ein tieferes Niveau L fällt. Für U gleich dem Doppelten und L gleich der Hälfte des Startvermögens ist das die Wahrscheinlichkeit, zu verdoppeln, bevor man halbiert.
+- Mehr als den Kelly-Einsatz zu wetten ist im Wachstum-Sicherheit-Sinn dominiert. Beim Blackjack fallen oberhalb des optimalen Anteils 0,02 Wachstumsrate und die Chance, zu verdoppeln bevor man halbiert, gemeinsam.
+- Trotz positiver Edge können Lotto-Spieler mit unpopulären Zahlen verlieren, aus den Gründen, die Chernoff nennt: Rückkehr zum Mittel und Gambler's Ruin.
+- Für eine einzige 1-Dollar-Karte im mittleren Carryover-Fall braucht die Kelly-Rechnung eine Bankroll von 1 Million Dollar, im extremen Fall über 150.000 Dollar. Darunter ist der wissenschaftlich bemessene Einsatz nicht zu rechtfertigen.
+- Nicht bereits Reiche können das Lotto auf diesem Weg außer in gepoolten Syndikaten nicht mit Zutrauen schlagen. Die mittleren Zeiten bis zum Ziel liegen bei Millionen bis Hunderten von Millionen Jahren.
+- Beim Pferdebeispiel hat die 10-Prozent-Strategie, die über dem Kelly-Bruch liegt, zugleich weniger Wachstum und weniger Sicherheit als die Kelly-Strategie.
+- Bei erheblicher Renditeunsicherheit ist unter der Capital-Growth-Strategie die Wahrscheinlichkeit hoch, dass das Vermögen irgendwann vernachlässigbar klein wird.
+- In der Simulation mit Startvermögen 1.000 Dollar und 700 unabhängigen Wetten zum Erwartungswert 1,14 Dollar je Dollar liegt das minimale Endvermögen des Kelly-Spielers bei 18 Dollar, während in 166 von 1.000 Wiederholungen mindestens 1.000.000 Dollar erreicht werden.
+- Die Kontrolle dieses Abwärtsrisikos wird neben der Varianz und dem VaR über eine periodenweise Drawdown-Schranke geführt, weil ein großer Zwischenverlust den Investor praktisch aus dem Spiel werfen kann.
+- Unter der wachstumsoptimalen Politik ist die Wahrscheinlichkeit, ein oberes Ziel zu erreichen, bevor das Vermögensverhältnis auf 0 fällt, gleich 1. Die erwartete Zeit, die Schranke 0 zu treffen, ist unendlich, weil der Drift des Verhältnisses positiv ist.
+- Für die verlangte Erfolgswahrscheinlichkeit p gleich 1 wird b gleich minus l, und die untere Schranke ist unerreichbar, entsprechend Portfolio-Insurance-Modellen (Browne 1997).
+- Bei 14 Prozent Vorteil auf jedes Spiel kann ein Anleger, der den erwarteten Logarithmus maximiert, 98 Prozent des Anfangsvermögens verlieren. Mit ziemlich hoher Wahrscheinlichkeit ist zugleich das Zehn- oder Hundertfache möglich.
+- Günstige Renditen Periode für Periode schützen nicht davor, fast das gesamte Vermögen zu verlieren. In der reinen Theorie tritt das auf; Hedgefonds und andere Anleger können Verluste mit Financial Engineering begrenzen.
+- Wie günstig die Gelegenheiten und wie lang der endliche Horizont auch sind, eine Folge schlechter Szenarien kann den größten Teil des Anfangskapitals vernichten.
+- Voller Kelly dominiert Fractional Kelly nicht stochastisch. Der Arrow-Pratt-Index nahe null erzeugt wilde Schwünge des Vermögens. Um das Risiko zu senken, muss der Kelly-Bruchteil gesenkt werden; Half Kelly kann immer noch große Verluste bringen.
+- Proebstings Paradox: Eine Serie günstiger Wetten kann asymptotisch ruinieren, wenn die Wetten zu verschiedenen Zeitpunkten korreliert sind. Unabhängige oder schwach abhängige Wetten bei vollem Kelly oder einem festen Bruchteil darunter erzeugen weiterhin exponentielles Wachstum.
+- Selbst eine lange Folge sehr guter Wetten kann einen großen Verlust erzeugen; die meiste Zeit ist der Gewinn groß. Es kann lange dauern, bis Kelly eine wesentlich andere Strategie mit hoher Wahrscheinlichkeit überholt.
+- Werden schwarze Schwäne als Extremszenario mit angegebenen Folgen in die Optimierung aufgenommen, sinkt der Kelly-Einsatz.
+- Die Solvenzbedingung verlangt, dass Anfangskapital plus kapitalisiertes künftiges Einkommen in jeder Periode mit Wahrscheinlichkeit eins nicht negativ ist. Der Investor bleibt damit mit Sicherheit solvent.
+- No-easy-money schließt eine riskante Mischung aus, die mit Wahrscheinlichkeit eins den risikofreien Satz schlägt, und eine Long-Short-Mischung, die einen Verlust über den risikofreien Leihsatz hinaus ausschließt.
+- Ist (1+r*)^γ größer als 1+ρ, divergiert das Problem der ewigen Lebenszeit: Die Wertfunktion geht gegen unendlich und ist nicht wohldefiniert. Für γ ≤ 0 und positive Zeitpräferenz kann das nicht auftreten.
+- Für nach oben unbeschränkten Potenznutzen ist eine Schranke an Nutzenparameter, riskante Renditen und Diskontfaktor nötig, damit die Wertfunktion im unendlichen Horizont endlich bleibt.
+- Eine sonst risikofreie Anleihe kann plötzlich wertlos werden. Die optimale Aktienquote steigt mit dieser Ausfallwahrscheinlichkeit. Der Tod wird als stationärer Poisson-Prozess modelliert.
+- Bei unsicherer Lebenszeit und ohne Vermächtnis ist das Konsum-Investitions-Problem identisch mit einem Modell unendlicher Lebenszeit, dessen subjektive Zeitpräferenz der Kehrwert der Lebenserwartung ist.
+- Die erwartete Zeit bis zu einem vorgegebenen Vermögensziel ist unter der Expected-Log-Strategie asymptotisch am kürzesten. Gegenüber einer wesentlich anderen Strategie wird das Vermögensverhältnis mit Wahrscheinlichkeit eins unendlich.
+- Maximales E log verfehlt bei nichtlogarithmischem Nutzen selbst für beliebig große Horizonte den erwarteten Nutzen des Endvermögens. Bei beschränktem Nutzen gilt das nur eingeschränkt, im Sinn der Einschränkung von Markowitz (1976).
+- Kelly vermeidet eine positive Wahrscheinlichkeit des Totalverlusts. Ein Bruch von 1 wäre bei einem Totalverlust der Anlage der Ruin, deshalb liegt der Kelly-Bruch unter 1. Bei zwei gleichen unabhängigen Anlagen liegt jeder Einzelbruch unter 1/2.
+- Ist das Kapital unendlich teilbar, sind beliebig kleine Einsätze erlaubt und wird nur günstig gewettet, tritt weder absoluter Ruin ein, Kapital gleich null, noch asymptotischer Ruin, Kapital gegen null mit positiver Wahrscheinlichkeit.
+- Ohne Hebel und bei unendlich teilbarem Kapital erreicht proportionales Kelly nie den vollständigen Ruin, weil nie das gesamte Vermögen gesetzt wird, sofern ein Verlust möglich ist. Bei diskretem Kapital bleibt mindestens eine Einheit, dann wird nicht mehr gesetzt.
+- Mit geliehenem Geld über das eigene Vermögen hinaus kann mehr als das Anfangskapital verloren gehen. Hebeln über volles Kelly hinaus wird durch eine wachsende Bankrottwahrscheinlichkeit aufgezehrt.
+- Langfristig vermeidet Kelly den Bankrott. Eine endliche Folge schlechter Ergebnisse kann dennoch den größten Teil des Anfangskapitals vernichten.
+- Der E-log-Wetter riskiert nie den Ruin (Hakansson und Miller 1975). Für eine endliche Folge kann dennoch jede Strategie, auch Kelly, erheblich verlieren.
+- Überwetten führte bei Long Term Capital in die Katastrophe. Jenseits des Kelly-Einsatzes fällt das langfristige Wachstum, und beim weiteren Überschreiten des doppelten Kelly wird es negativ.
+- Viele risikoscheue Investoren mit monoton steigendem Nutzen laufen auf Politiken zu, die langfristig fast sicher den Ruin riskieren, obwohl Politiken erreichbar sind, die fast sicher wachsen.
+- Die Solvenzbedingung ist, dass das Vermögen in jeder Periode mit Wahrscheinlichkeit 1 nicht negativ ist. Ist die erwartete logarithmische Wachstumsrate durch eine negative Zahl nach oben begrenzt, geht das Vermögen gegen null.
+- Beim Münzwurf liegt jede feste Bruchteilstrategie zurück, wenn Gewinne und Verluste gleich häufig sind.
+- Kelly und anteiliges Kelly sind für endliche Folgen nie ein sicherer Gewinn. Die Zeit bis zur Dominanz einer wesentlich anderen Strategie kann 157 Jahre oder zwei Millionen Versuche betragen, sodass mittelfristig ein starkes Zurückbleiben möglich ist.
+- Die wachstumsoptimale Strategie riskiert nie den Ruin: die Wahrscheinlichkeit, dass die Periodenbruttorendite des optimalen Portfolios null ist, ist null.
+- Das schließt nicht aus, dass die Solvenzbedingung bindet. Der erwartete Logarithmus kann existieren, obwohl die Rendite die null berührt, wenn der untere Schwanz sehr dünn ist.
+- Ist der erwartete Logarithmus der Bruttorendite negativ, geht das Vermögen bei stationärer Politik gegen null. Für einen positiven Potenzexponenten kann die langfristige Wachstumsrate negativ sein, sodass das Kapital fast sicher verschwindet, während der Erwartungsnutzen wächst.
+- Risikoaversion und ein günstiges Spiel genügen nicht, um Kapitalwachstum zu sichern.
+- Die Solvenz im Grundmodell verlangt, dass das Vermögen in jeder Periode mit Wahrscheinlichkeit 1 nicht negativ ist. Im Konsummodell mit Arbeitseinkommen darf es mit Wahrscheinlichkeit 1 nicht unter den negativen Barwert des künftigen Arbeitseinkommens fallen.
+- MacLean, Ziemba und Blazenko (1992, S. 1564): Die Kelly-Strategie riskiert nie den Ruin, birgt aber im Allgemeinen ein beträchtliches Risiko, einen erheblichen Teil des Vermögens zu verlieren.
+- Dieses Verlustrisiko motiviert Kriterien auf Basis von Shortfall-Wahrscheinlichkeiten, darunter die Arbeiten von Browne (1995, 1999a, 1999b) und von Bielecki, Pliska und Sherris (2000).
+- Die Wahrscheinlichkeit, das Wachstumsziel zu verfehlen, fällt für T gegen unendlich nur dann gegen null, wenn die erwartete Logrendite des Portfolios über log r liegt.
+- Ist das Ziel höchstens der konstante risikolose Satz, lässt sich die Unterperformance ausschließen, indem das gesamte Vermögen in dieses Papier gelegt wird.
+- Abbildung 1 zeigt selbst für das am schnellsten abklingende Portfolio noch fast 20 Prozent Wahrscheinlichkeit, nach 50 Jahren unter dem Ziel von 8 Prozent zu liegen, obwohl der risikolose Satz 7 Prozent und die instantane erwartete Aktienrendite 15 Prozent beträgt.
+- Investoren mit höherem Wachstumsziel tragen eine höhere Wahrscheinlichkeit, dieses Ziel zu verfehlen, weil sie aggressivere Portfolios brauchen, damit die Unterperformance asymptotisch überhaupt gegen null geht.
+- Bodie (1995, S. 19) hält die Shortfall-Wahrscheinlichkeit für ein mangelhaftes Risikomaß, weil sie die Größe des möglichen Fehlbetrags vollständig ignoriert.
+- Basak und Shapiro (2001) führen die Schwächen eines VaR-beschränkten Agenten darauf zurück, dass er die Wahrscheinlichkeit eines Verlusts steuert und nicht dessen Höhe; die Zielwachstumsrate übernimmt im horizontfreien Decay-Rate-Kriterium eine vergleichbare Funktion.
+- Im Blackjack-Beispiel kann nicht mehr als das Anfangsvermögen verloren werden.
+- Aucamp (1993) hält es für praktisch möglich, dass die asymptotische Outperformance erst nach Hunderten von Jahren mit hoher Wahrscheinlichkeit eintritt.
+- Die Wahrscheinlichkeit, einen konstanten Wachstumspfad von 1 Prozent je Wette zu verfehlen, geht für die Einsätze 8, 14,1 und 20 Prozent gegen null, aber langsam; am schnellsten beim Einsatz 14,1 Prozent.
+- MacLean, Ziemba und Blazenko definieren Sicherheit entweder zu einem festen T oder zugleich für alle kleinen und großen T; der Aufsatz betont dagegen die Sicherheit nach hinreichend großem T und stellt fest, dass der dafür beste Einsatz in den untersuchten Problemen meist auch bei kleinerem T vergleichsweise sicher ist.
+- Browne (1995) behandelt optimale Anlage bei einem zufälligen Risikoprozess mit Exponentialnutzen und Minimierung der Ruinwahrscheinlichkeit.
+- Ferguson (1965): Geht die Ruinwahrscheinlichkeit exponentiell gegen null, wenn das Vermögen gegen unendlich geht, dann ist die Maximierung des erwarteten Exponentialnutzens für einen passenden Koeffizienten bei großem Vermögen näherungsweise gültig.
+- Die Unterperformance-Wahrscheinlichkeiten selbst fallen exponentiell gegen null, sobald die erwartete Logrendite über der Benchmark-Wachstumsrate liegt.
+- Full Kelly ist kurzfristig sehr riskant: bei einem Edge von 1 Prozent kann ein Blackjack-Spieler nach wenigen Stunden im Minus sein.
+- Der Log-Nutzen schließt Wetten mit nennenswerter Wahrscheinlichkeit eines Endvermögens nahe null aus, weil der Nutzen dort minus unendlich wird.
+- Linearer Nutzen führt zu sehr großen Einsätzen und ist sehr riskant.
+- Ein fehlerhaft zu hoch geschätzter Mittelwert macht Überwetten leicht.
+- Die Einsatzgröße hängt weitgehend von der Verlustwahrscheinlichkeit ab, und Überwetten ist zu vermeiden.
+- Nach Breiman 1961 verhindert das Kelly-Kriterium den Bankrott.
+- Dieselbe Theorie minimiert die erwartete Zeit bis zu einem vorgegebenen Vermögensziel, wenn dieses Ziel wächst.
+- Die Familie der Potenznutzen reicht bis zu unendlicher Risikoaversion bei γ gegen minus unendlich.
+- Leerverkäufe sind ausgeschlossen, und die Kreditaufnahme ist durch Initial Margins nach oben begrenzt.
+- Maximieren des erwarteten Vermögens durch Vollsetzen hat die Ruinwahrscheinlichkeit 1 − p^n, und die geht gegen 1.
+- Bei festem Bruch streng zwischen 0 und 1 ist die Wahrscheinlichkeit, exakt null zu erreichen, null.
+- Ist der Wachstumskoeffizient negativ, geht das Vermögen trotzdem fast sicher gegen null; ist er null, oszilliert das Vermögen fast sicher zwischen null und unendlich.
+- Der kritische Bruch fc liegt über f* und unter 1. Im Beispiel p = 0,53 ist f* = 0,06 und fc etwa 0,12; dauerhaft mehr als etwa 12 Prozent führt fast sicher in den Ruin.
+- Mit einem Mindesteinsatz ist Ruin im üblichen Sinn immer möglich. Ist dieser Einsatz klein gegenüber dem Startkapital, ist diese Wahrscheinlichkeit vernachlässigbar.
+- Bei einem fairen Münzwurf, wobei fair ohne Drift bedeutet, ist die erwartete Zeit bis zum Ruin für einen Spieler mit endlichem Kapital unendlich.
+- Feller gibt die Spieldauer D = z(a − z) an, wobei z das Anfangskapital ist, der Ruin bei 0 liegt und a das Ziel ist.
+- Der Grenzwert dieser Spieldauer D(a) ist unendlich, wenn das Ziel a gegen unendlich geht.
 
 ## Funktionsweise
 
@@ -78,9 +193,18 @@ aktualisiert: 2026-12-13
 - Stetige Gewinne sind psychisch besser als wilde Schwankungen, auch bei gleichem Endertrag.
 - Die Rendite je Risikoeinheit hält eher in der Leistungszone als extreme Renditemuster.
 - Mit umsichtiger Positionsgröße können die eigenen Renditen stabil bleiben, auch wenn die Märkte dicke Ränder haben.
+- In Modell IV ist die geschlossene Lösung an die Bedingung geknüpft, dass das Kapital mit Wahrscheinlichkeit 1 von Periode zu Periode nicht fällt. α mal r mindestens 1 ist notwendig, aber nicht hinreichend.
 
 ## Risiken und Grenzen
 
+- Bernoulli: Das gesamte Vermögen in einem Glücksspiel zu riskieren ist das Verhalten eines Einfaltspinsels, wie groß der mögliche Gewinn auch sei. Schon ein absolut faires Spiel erzeugt wegen der konkaven Nutzenkurve einen erwarteten Verlust, und die Unklugheit steigt mit dem ausgesetzten Anteil.
+- Im Beispiel mit zwei Spielern zu je 100 Dukaten und einem Einsatz von je 50 beträgt der erwartete Verlust mehr als 13 Dukaten.
+- Die wachstumsoptimale Politik minimiert die erwartete Zeit bis zum Ziel und trägt zugleich eine Wahrscheinlichkeit, vorher eine positive Shortfall-Schranke l zu treffen. Diese Wahrscheinlichkeit ist vom Benchmark und von den übrigen Modellparametern unabhängig.
+- Proebsting zeigt eine Ausnahme bei verketteten Quoten auf dasselbe Ereignis: eine Folge günstiger Wetten kann asymptotischen Ruin erzeugen, weil die Summe der Kelly-Einsätze beliebig nahe an das ganze Kapital rückt. Bei Quoten 2 hoch n zu 1 ist diese Summe genau 1.
+- Bei einer einzelnen Wette auf eine faire Münze setzt Kelly nie mehr als die Hälfte, wie hoch die Quote auch ist.
+- Fractional Kelly mit c zwischen 0 und 1 umgeht diese Verführung voraussichtlich.
+- Dass Kelly und jeder feste Bruch unter 1 exponentiell wachsen und damit vom Ruin wegführen, wird unter unabhängigen Wetten oder begrenzter Abhängigkeit hergeleitet. Die Verkettung auf ein Ereignis widerlegt diese Wachstumseigenschaft nicht.
+- Ein zu günstig angesetztes Szenario führt zu einem Einsatz über dem Kelly-Bruch und damit zu mehr Risiko und weniger Rendite.
 
 ## Beispiele
 
@@ -95,6 +219,12 @@ aktualisiert: 2026-12-13
 - WaMu setzte auf einen steigenden Immobilienmarkt, gab das Subprime-Geschäft Ende 2007 auf, entließ Tausende, wies im vierten Quartal fast 2 Milliarden Dollar Verlust aus, und die Aktie verlor über das Jahr rund 70 Prozent.
 - Internet Capital Group fiel von einer Bewertung von 46 Milliarden Dollar auf 25 Cent je Aktie.
 - Federated meldete Insolvenz an, und die Anleihen stürzten.
+- Nach 700 unabhängigen Wetten mit je 14 Prozent Vorteil enden bei vollem Kelly 12,4 Prozent der 2000 Szenarien nicht über dem Startkapital von 1000 Dollar, im Minimum bei 4 Dollar. Bei 1/8-Kelly sind es 1,1 Prozent, und das Minimum liegt bei 587 Dollar.
+- In Bicksler-Thorp Fall II gehen die aggressiven Strategien im schlechtesten Pfad schnell bankrott. Das Minimum bei 1,57-Kelly beträgt −102513723,8 Dollar aus 1000 Dollar, wenn Leerverkäufe bis zum Horizont zulässig bleiben. Ab dem Anteil 0,78 sind die Minima negativ.
+- In Fall I bleiben alle Anteile unter vollem Kelly, und das Minimum bleibt über null: 728,45 Dollar bei 0,14-Kelly, 425,57 bei 0,28, 197,43 bei 0,42, 70,97 bei 0,56, 18,91 bei 0,70 und 3,46 bei 0,84-Kelly.
+- Bei 700 Wetten mit je 14 Prozent Vorteil können aus 1000 Dollar 18 Dollar werden. Halbes Kelly kann auf 145 Dollar fallen (Ziemba und Hausch 1996).
+- Im Wurzel-Beispiel ist der optimale Anteil 1,5792, und die Wachstumsrate geht gegen minus 0,00756. Das Kapital verschwindet fast sicher.
+- Im Beispiel mit 5 Prozent risikolos und minus 60 oder plus 100 Prozent mit gleichen Chancen fällt die Wachstumsrate bei vollem Einsatz im riskanten Asset auf minus 10,55 Prozent, obwohl die erwartete Rendite 20 Prozent beträgt. Median und Modus gehen gegen null, die Wahrscheinlichkeit, unter 1 Dollar zu liegen, geht gegen 1, und der Erwartungswert geht gegen unendlich.
 
 ## Unterschiedliche Quellenpositionen
 

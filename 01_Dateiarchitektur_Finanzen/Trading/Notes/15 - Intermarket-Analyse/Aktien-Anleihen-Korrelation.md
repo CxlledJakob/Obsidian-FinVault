@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Aktien-Anleihen-Korrelation
@@ -53,6 +53,10 @@ aktualisiert: 2026-12-13
 - Die drei Hauptsektoren des US-Anleihemarkts sind Tax Exempt, Corporate und Government.
 - Richtungswechsel des Diskontsatzes geben verlässliche Signale für Primärtrendwenden der kurzfristigen Zinsen, weil sie die Politik der Zentralbank spiegeln und die Zentralbank das Kurzfristzinsniveau im Wesentlichen steuert.
 - Nach der Regel Three Step and Stumble lassen drei Anhebungen des Diskontsatzes die Uhr für den Aktien-Bullenmarkt ticken. Der Markt wird verwundbar. Die Vorläufe seit Gründung der Federal Reserve schwanken von Zyklus zu Zyklus erheblich. Das Hoch ist damit nicht gesehen, und die Kurse stolpern nicht sofort.
+- Die rollierende Korrelation zwischen den Renditen großer US-Aktien, dem S&P 500, und den Renditen langlaufender US-Staatsanleihen wird in vielen Portfoliomodellen als konstant unterstellt.
+- In scharfen Abschwüngen wird diese Korrelation in der Regel negativ, vor allem wegen der Flucht in Qualität während einer Rezession.
+- Der Szenariogenerator muss diese wechselnden Regime abbilden.
+- Ende 2008 war die Korrelation über Aktien, Unternehmensanleihen aller Art, Rohstoffe und Mortgage-backed Securities sehr hoch.
 
 ## Funktionsweise
 

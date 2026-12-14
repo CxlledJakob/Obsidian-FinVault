@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Korrelation
@@ -586,6 +586,57 @@ aktualisiert: 2026-12-13
 - Das Volumen der betrachteten Halbstunde korreliert positiv mit der Preisvolatilität.
 - Charts von SPY gegen die Sektor-ETFs XLB, XLI, XLY, XLP, XLE, XLF, XLV und XLK zeigen, welche Sektoren führen oder nachlaufen und wo an Hochs und Tiefs Divergenzen entstehen.
 - Zwei Reihen mit sehr verschiedener Preisskala auf einer gemeinsamen Achse verdecken die Bewegung der kleineren Reihe; eine zweite Y-Achse macht die relativen Ausprägungen sichtbar.
+- Latané: Aktienrenditen neigen dazu, sich über die Zeit gemeinsam zu bewegen, deshalb beseitigt die Streuung über riskante Anlagen das Risiko nicht so weit, wie es sonst möglich wäre.
+- Für Kaufman and Broad auf Sicht eines Jahres sind die Korrelation von Aktie und Warrant 0,99 und die Standardabweichungen 0,52 und 0,921. Die Standardabweichung des Hedges zur besten linearen Anpassung liegt damit ungefähr bei der Wurzel aus 1 minus 0,99, also bei 0,1.
+- Im Gegenbeispiel sind zwei Anlagen auf [1, 3] und [10, 100] gleichverteilt und vollkommen korreliert, Korrelation 1. Beide sind effizient, Markowitz wählt nicht zwischen ihnen, obwohl das schlechteste Ergebnis der zweiten weit besser ist als das beste der ersten.
+- Im Growth-Optimum-Modell spielt die Korrelation dieselbe untergeordnete Rolle wie bei Sharpe-Lintner: die erwarteten Steigungen der Strahlen vom Ursprung können für zwei Aktien gleich sein, ganz gleich welche Korrelation ihre Rendite mit der Marktrendite hat.
+- In Rolls Beispiel sind beide Aktienrenditen funktional vollkommen an die Marktrendite gebunden und erfüllen die Growth-Optimum-Bedingung, ihre Regressionssteigungen auf den Markt sind aber sehr verschieden.
+- Die Kovariation zweier Einzelrenditen kann durch die Division mit 1 plus Marktrendite im Renditeverhältnis sinken, eine vollständige Beseitigung wäre eine zu kühne Behauptung. King hat 1966 eine beträchtliche gemeinsame Bewegung der Aktienrenditen direkt berechnet, und viele Studien belegen positive Kovariation von Aktien- und Indexrenditen.
+- Es gibt keinen Grund a priori, dass die Varianzen der Renditeverhältnisse zweier Aktien gleich sind. Die Null des Growth-Optimum-Modells verlangt diese Gleichheit nicht.
+- Volatile, unkorrelierte Aktien führen zu großen Gewinnen des besten konstant rebalancierten Portfolios S* und des universellen Portfolios S_n gegenüber der besten Buy-and-hold-Strategie.
+- Träge Aktienpaare wie IBM und Coca-Cola zeigen unter demselben Vergleich nur bescheidene Verbesserungen.
+- Die Sensitivitätsmatrix misst die gemeinsame Bewegung der Preisverhältnisse: J_ij(b) = ∫ (X_i − X_m)(X_j − X_m) / (b′x)^2 dF(x) für i, j = 1, …, m − 1. Am Optimum ist sie nichtnegativ definit und positiv definit, wenn alle Aktien strikt aktiv sind.
+- Im Münzbeispiel sind X1 und X2 vollständig korreliert, weil beide von derselben fairen Münze bestimmt werden, und ihre Payoffs haben entgegengesetztes Vorzeichen.
+- Die wiederholten Ergebnisse einer Situation sind unabhängig und identisch verteilt. Für Anwendungen ist wesentlich, dass die Situationen X1 bis XN untereinander abhängig sein dürfen.
+- Die zufälligen Renditeraten sind korreliert; ihre Kovarianz ist das Produkt der beiden Faktorladungen mit der Korrelation der zugrunde liegenden Gauß-Variablen.
+- Die Korrelation der Assetpreise entsteht aus gemeinsamen Faktoren der Renditeraten, latent in diesem Modell oder als beobachtbare Zustandsvariablen (Xia 2001).
+- Viele Assets erleichtern die Schätzung, weil diese Korrelation zur inneren Struktur des Preismodells gehört.
+- Im Einfaktor-Simulationsmodell ist die Kovarianz der riskanten Logpreise λλ′ plus eine Diagonalmatrix idiosynkratischer Varianzen; Ladungen und Restvarianzen folgen aus der Korrelation und den Einzelvarianzen.
+- Die Matrix R gleich Inverse von Sigma Sigma-transponiert ist symmetrisch und wird Korrelationsmatrix der Renditen genannt; die Korrelation zweier Assets ist eine deterministische Funktion ihrer Volatilitätszeilen.
+- Positive Korrelation senkt die Zahl unabhängiger Assets und die Summe der Absolutbeträge der optimalen Anteile.
+- Bei rein lokaler Nachbar-Korrelation ist der langfristige erwartete Gesamtanteil für ungerades n gleich (n+1)/4 und gleich dem Wert für das nächste gerade n.
+- Bei der untersuchten globalen Korrelation gleicht der gesamte optimale Anteil dem Anteil eines Marktes, der nur das erste Asset enthält, teils weil Long- und Short-Anteile sich mischen.
+- Fehlt die gewöhnliche Inverse der Volatilitätsmatrix, liefert die Moore-Penrose-Inverse die optimalen Anteile in Märkten ohne Arbitrage.
+- Im Jahresbeispiel 1980 bis 1990, Renditen relativ zu Cash, beträgt die Korrelation von Aktien und Anleihen 0,32. Die Standardabweichung der Aktien liegt bei 12,36, die der Anleihen bei 5,97. Die Standardabweichung von Cash wird auf 0 gesetzt.
+- Im Strukturmodell erzeugen p gemeinsame latente Standardnormalfaktoren die gemeinsame Bewegung der Logpreise. Die Kovarianz der systematischen Komponente ist das Produkt der Ladungsmatrix mit ihrer Transponierten.
+- Cash wird ohne Beschränkung der Allgemeinheit auf die Bruttorendite eins normiert, und die mittleren Renditen der anderen Assets werden um diese Verschiebung bereinigt.
+- Die Preise der k riskanten Aktien sind korrelierte geometrische Brownsche Bewegungen, erzeugt von k unabhängigen Standard-Brownschen Bewegungen, mit konstanten Drifts μ tief i und konstanten Diffusionskoeffizienten σ tief ij.
+- Im unvollständigen Markt von Browne (1999a) ist der Benchmark nur teilweise mit den Anlagemöglichkeiten des aktiven Investors korreliert. Die zustandsabhängige Lösung der vorliegenden Arbeit gilt im vollständigen Markt, in dem der Investor alle einzelnen Bestandteile des Benchmarks handeln kann.
+- Trotz dieser Korrelationen ist die Wahrscheinlichkeit, unter der wachstumsoptimalen Politik das Ziel vor dem Shortfall zu erreichen, von sämtlichen Assetparametern und vom Benchmark unabhängig.
+- Die Variabilität von Alpha wird als unkorreliert mit Faktoren und Assets modelliert. Dazu wird das letzte Element von ξ auf 0 gesetzt und die ersten n plus m Elemente des Vektors w auf 0, wie es die Theorie des aktiven Assetmanagements nahelegt.
+- Ohne Bewertungsfaktoren ist ΣA' gleich 0. Der Korrekturfonds C liegt dann vollständig im risikofreien Asset, und die Kombewegung von Assets und Faktoren fällt aus der Allokation heraus.
+- Proebstings Paradox braucht eine Folge korrelierter Wetten zu verschiedenen Zeitpunkten, um asymptotischen Ruin trotz günstiger Wetten zu zeigen. Bei unabhängigen oder nur schwach abhängigen Wetten bleibt das exponentielle Wachstum von vollem Kelly und jedem festen Bruchteil darunter erhalten.
+- Im Gegenbeispiel, in dem eine Mischung volatiler ist als ihre Bestandteile, sind die beiden Renditen abhängig. Ob die logarithmische Varianz bei allgemeinen unabhängigen Renditen unter den Einzelvarianzen liegt, bleibt offen.
+- Ist eine von zwei unabhängigen Variablen konstant, liegt die logarithmische Varianz der Mischung nicht über dem Maximum der beiden Einzelvarianzen. Satz 4 setzt unabhängige und durch strikt positive Konstanten beschränkte Zufallsvariablen voraus.
+- Im stetigen Beispiel von Luenberger sind die Wiener-Prozesse der Assets unabhängig. Im Lebenszyklusmodell von Samuelson werden die Renditen über die Zeit gewöhnlich als unabhängig angenommen, sodass die gemeinsame Verteilung das Produkt der Einperiodenverteilungen ist.
+- In der Szenariooptimierung ändern sich die Korrelationen, wenn die Szenarien von normalen Verhältnissen über volatile Verhältnisse zu Crash-Szenarien mit schwarzen Schwänen übergehen. Auf Kelly-Wetten angewendet senkt das den Einsatz.
+- Die Stichproben-Kreuzkorrelationen der Bruttorenditen der zehn inländischen Fama-French-Branchen liegen zwischen 0,32 und 0,86.
+- Browne (1999a) vergleicht seine Formel für optimale Gewichte bei korrelierten geometrischen Brownschen Bewegungen mit der Maximierung des erwarteten Potenznutzens zu einem festen Endzeitpunkt und findet eine Parameterabbildung, die beide Formeln gleich macht.
+- Unterscheiden sich die Opportunitätsmengen, etwa weil Hedgefonds stärker leerverkaufen dürfen oder weil die Anleger die Parameter der gemeinsamen Logrenditeprozesse verschieden einschätzen, dann unterscheiden sich auch die Decay-Rate-Portfolios und die Risikoaversionen bei demselben Wachstumsziel.
+- Die einfache Wahrscheinlichkeitsschätzung gibt jeder der n jüngsten gemeinsamen Realisationen die Wahrscheinlichkeit 1/n und verwendet die gemeinsame Verteilung roh, sodass alle Momente und jede Korrelation implizit erhalten bleiben.
+- Diese empirische Verteilung ist optimal, wenn der Investor Form und Parameter der wahren Verteilung nicht kennt und glaubt, dass sie vor n Perioden in Kraft trat.
+- In der britischen Place-Teilung hängt die Auszahlung eines Pferdes vom eigenen Place-Einsatz ab und nicht von den Place-Einsätzen der anderen Geldpferde; in Nordamerika hängt sie von den Einsätzen auf die mitplatzierenden Pferde ab.
+- Spielen zwei feste Brüche dieselben Versuche, ist die Varianz der Wachstumsdifferenz (pq/n) mal (a − b)²; sind die Versuchsserien unabhängig und identisch verteilt, ist sie (pq/n) mal (a² + b²) und damit größer. Dieselbe Dominanz braucht im unabhängigen Fall R-mal so lange, mit R = (a² + b²)/(a − b)².
+- Vergleiche, die aus praktischen Gründen den unabhängigen Fall statt derselben Sequenz nutzen, verdecken die Dominanz von f* zusätzlich.
+- Blackjack am selben Tisch liegt wegen positiver Korrelation der Hände zwischen dem gemeinsamen und dem unabhängigen Fall; die paarweise Korrelation wird mit etwa 0,5 geschätzt.
+- Wertpapierkorrelationen reichen von nahezu −1 bis nahezu +1.
+- Im Zwillingsbeispiel ist die Korrelation [4c − (1 − m)²]/(1 − m²). Sie fällt von 1 auf −(1 − m)/(1 + m), wenn c von (1 − m)/2 auf 0 fällt, und f* je Wette steigt dabei von m/2 auf 1/2.
+- Für eine exakte Lösung gleichzeitiger Wetten reicht die Korrelation nicht; gebraucht wird die gesamte gemeinsame Verteilung.
+- Im symmetrischen Paar steigt die Korrelation von −1 auf +1, wenn der gemeinsame Wahrscheinlichkeitsparameter von 0 auf 1/2 steigt. Bei Korrelation −1 ist unbegrenzt viel zu setzen.
+- Berkshire und BioTime sind in den Monatsdaten März 1992 bis Juni 1997 negativ korreliert, mit Korrelation −0,1581; Berkshire zum S&P 500 hat 0,2954, BioTime zum S&P 500 hat −0,0237.
+- Die negative Korrelation legt nahe, etwas BioTime zu Berkshire zu legen, obwohl Berkshire allein höheres Mittel und niedrigere Standardabweichung hat.
+- Die Partnership lief näherungsweise mit Korrelation null zum Markt.
+- BRKA und BRKB gelten als wirtschaftlich fast gleich: eine A-Aktie ist jederzeit in 30 B-Aktien tauschbar, nicht umgekehrt, und A handelt durchweg bei etwa dem 30-Fachen von B. Bei exakt festem Verhältnis 30 zu 1 wären die Korrelationen mit allen anderen Titeln identisch.
 
 ## Funktionsweise
 
@@ -639,10 +690,16 @@ aktualisiert: 2026-12-13
 - Ein Sprung der Korrelation kann entstehen, wenn in einem starken Trend alle Breakouts in dieselbe Richtung laufen wie die Gewinnüberraschungen, oder wenn eine Gesamtmeinung zum Markt die Trade-Auswahl färbt.
 - Ein langsamer Markt kann wenig Breakout-Trades liefern und trotzdem Gewinne aus ausgewählten Aktien mit Gewinnüberraschungen; ein Tag mit wenig Gewinnmeldungen kann viele Breakouts wegen Wirtschaftsberichten liefern.
 - Werden die Handelsergebnisse korrelierter, ist zu fragen, ob die Ursache in Verzerrungen der Trade-Auswahl oder in Verschiebungen der Märkte liegt: im ersten Fall werden unkorrelierte Ideen gesucht, im zweiten wird die Größe jedes Trades gesenkt.
+- Die Wiener-Prozesse der Assets, der Liabilities und der Zustandsvariable sind korreliert: dZ_A dZ_Y gleich ρ_AY dt, dZ_L dZ_Y gleich ρ_LY dt, und ρ_AL ist die momentane Korrelation von Assets und Liabilities.
+- Die Kovarianzen sind σ_AL gleich ρ_AL mal σ_A mal σ_L, σ_AY gleich ρ_AY mal σ_A mal σ_Y und σ_LY gleich ρ_LY mal σ_L mal σ_Y.
+- Zwischen den riskanten Assets gilt σ_ij gleich σ_i mal σ_j mal ρ_ij.
+- Das Hedge-Portfolio der Zustandsvariable maximiert die Korrelation zwischen Asset-Portfolio und Zustandsvariable.
+- Das Hedge-Portfolio gegen die Zustandsvariable liefert die maximale Korrelation mit dieser Variable und damit den bestmöglichen Hedge gegen ihre Varianz.
 
 ## Voraussetzungen
 
 - Sind X und Y beide normalverteilt, gilt ρx,y = 0 genau dann, wenn X und Y unabhängig sind.
+- Cover setzt keine statistische Beziehung zwischen Zukunft und Vergangenheit voraus. Die Kursfolge darf beliebig sein, und künftige Kurse dürfen die aus der Vergangenheit gebildeten Gewichte gezielt ausnutzen.
 
 ## Anwendung im Trading
 
@@ -796,6 +853,9 @@ aktualisiert: 2026-12-13
 - Zehn ist eine kleine Zahl, um eine veränderliche Beziehung zu schätzen.
 - In Phasen hoher Risikoaversion handeln Aktien, Festzins und Gold hoch korreliert.
 - Hochfrequente Daytrader halten die Korrelation niedrig durch eine relativ ausgeglichene Mischung aus Long- und Short-Trades, durch verschiedene Zeitrahmen oder durch verschiedene Trades in verschiedenen Aktien.
+- Der Hedge, der der besten linearen Anpassung des Warrantpreises W an den Aktienkurs S entspricht, hat eine Standardabweichung von ungefähr (1 minus 0,99) hoch 1/2 gleich 0,1. Die Standardabweichung des optimalen abgesicherten Portfolios liegt deshalb wahrscheinlich nahe 0,1, und das bleibt unter breiten Variationen von m und σ erhalten.
+- Im Seed aus Tagesrenditen 1980 bis 1990 ist die Kovarianz von Aktien und Anleihen 0,00014.
+- Im Fallbeispiel mit Log-Nutzen liegen die Portfolio-Betas gegen GBP, JPY, EUR, CAD und CHF bei allen betrachteten Funding Ratios nahe null.
 
 ## Unterschiedliche Quellenpositionen
 

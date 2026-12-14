@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Cash Quote
@@ -120,6 +120,60 @@ aktualisiert: 2026-12-13
 - Nach der Empfehlung 3.B.1 sollen Carve-out-Renditen in Composite-Renditen einer einzelnen Assetklasse nur eingehen, wenn die Carve-outs tatsächlich separat mit eigenem Cash-Bestand geführt werden.
 - In Aufwärtszyklen, wenn Schnäppchen knapp und Anlagekapital reichlich ist, muss man das aushalten, so wie Abwärtszyklen, in denen billige Aktien noch billiger werden.
 - Warren Buffett erklärte, er habe mehr anzulegendes Cash als gute Anlagen, und wartet.
+- Latané beschreibt die Wahl unter Portfolios als Aufteilung des Vermögens auf Aktien, Anleihen und Cash über eine Folge von Entscheidungen.
+- Hält der Spieler sein ganzes Vermögen in Cash und setzt nichts, ist die erwartete Portfoliorendite 1 und die Standardabweichung der Renditen 0.
+- Bei einem Track Take ist br der nicht gesetzte Bruchteil, wenn das empfangene Symbol das r-te ist: br gleich 1 minus der Summe der bedingten Einsätze a(s|r).
+- In Thorps Darstellung von Markowitz ist eine der Anlagen Cash, deren Gewinn fast sicher 0 ist. Alles in Cash ist effizient, weil es das einzige Portfolio mit Erwartung null ist.
+- Einen Teil des Vermögens in Reserve zu halten, entspricht bei der verallgemeinerten Roulette-Darstellung der Wette auf den ganzen Ergebnisraum mit Quote 1.
+- Bei zwei Anlagen Cash und einer riskanten Anlage mit positiver Erwartung und positiver Varianz sind alle Mischungen im Sinn von Markowitz effizient, und die Theorie sagt nicht, welche zu wählen ist.
+- Der für den Konsum bestimmte Betrag wird sofort ausgegeben oder, wenn er über die Periode verteilt ausgegeben wird, auf einem nicht verzinsten Konto zurückgelegt.
+- In den Modellen I bis III ist die optimale Kreditvergabe linear im Vermögen. Am unteren Ende der Vermögensskala wird stets Kredit aufgenommen; bei Kapital x gleich minus Y ist der optimale Betrag im risikofreien Titel minus Y und damit negativ.
+- Der Faktor 1 minus B ist immer positiv, sodass die optimale Kreditvergabe genau dann im Kapital steigt, wenn 1 minus v-Stern positiv ist. Die Modelle verlangen deshalb bei Armut immer Kreditaufnahme und, wenn 1 minus v-Stern positiv ist, bei hinreichendem Reichtum immer Kreditvergabe.
+- In Modell IV steigt die Kreditvergabe immer mit dem Kapital. Ein hinreichend vermögender Investor wird immer Kreditgeber. Am unteren Rand der Lösungsmenge ist er in der Regel Kreditnehmer, der ausgewertete Betrag kann aber auch positiv sein.
+- Liegt der Kreditzins über dem Anlagezins, ist das Vorzeichen der Ableitung des optimalen Mix nach dem Zins nicht ohne Weiteres bestimmbar.
+- Ist das Nichtkapitaleinkommen null und das Kapital über dem Fangzustand minus Y, dann leiht das Individuum in den Modellen I bis III entweder in jeder Periode, verleiht in jeder Periode oder tut keines von beiden, je nachdem ob 1 minus v-Stern negativ, positiv oder null ist.
+- Liegt der Kreditzins über dem Anlagezins und ist y gleich null, wird k als das größere der beiden Maxima k tief B und k tief L gesetzt, und Satz 1 bleibt gültig. k tief L benutzt den Anlagezins und die Schranke, dass die Summe aller Anteile höchstens 1 ist; k tief B benutzt den Kreditzins und die Schranke, dass die Summe der riskanten Anteile höchstens 1 ist.
+- Ist y positiv, und ebenso in Modell IV, gibt es keine einfache Lösung mehr, sobald der Kreditzins über dem Anlagezins liegt.
+- x gleich minus Y ist ein Fangzustand. Einmal erreicht, wird er nicht verlassen: der optimale Plan ist Konsum null, keine produktive Anlage, Kreditaufnahme in Höhe Y, und das Nichtkapitaleinkommen y wird als Zins auf diese Schuld gezahlt.
+- In den Modellen II und III wird dieser Fangzustand in endlicher Zeit nie erreicht, wenn das Anfangskapital über minus Y liegt.
+- MacLean, Ziemba und Li (2005) mischen die log-optimale Kelly-Strategie mit Cash: bei oberen und unteren Vermögensgrenzen ist die optimale Strategie Fractional Kelly.
+- Im St.-Petersburg-Paradox wird der Betrag b S0 investiert, 0 < b ≤ 1, und der Rest (1 − b) S0 in Cash gehalten. Die Auszahlung ist S = S0 ((1 − b) + (b/c) X), der Anlagevektor ist (1, X/c).
+- Unter gemeinsamer Lognormalverteilung ist die Fractional-Kelly-Strategie eine Mischung aus dem log-optimalen Portfolio und Cash und entspricht einer negativen Potenznutzenfunktion.
+- Die wachstums- und sicherheitseffiziente Strategie ist eine Mischung aus der risikofreien Cash-Strategie und der optimalen Wachstumsstrategie.
+- Der Cash-Anteil wird durch Verleihen oder Leihen so gesetzt, dass alle Anteile sich zu eins summieren; die Anteile der riskanten Assets bleiben dadurch unbeschränkt.
+- Liegt das Vermögen über c/r, setzt die sichere Politik den gesamten Betrag in die Anleihe und null in die riskante Aktie; die Ruinwahrscheinlichkeit ist dann null.
+- c/r ist der Betrag, der in der ewigen Anleihe liegen muss, um die erzwungene Entnahme c für immer zu decken, weil c/r gleich c mal dem Integral von e hoch minus r t ist.
+- In dieser sicheren Region folgt das Vermögen bei reiner Anleihe der deterministischen Gleichung dX gleich (rX minus c) dt und wächst exponentiell.
+- Der Anteil p0 liegt in risikolosen, cashartigen Instrumenten. Die Rendite dieses risikofreien Assets ist im Modell von MacLean, Ziemba und Blazenko gleich null.
+- Die extreme Sicherheitsstrategie hält das gesamte Vermögen in Cash. Sicherheitspolitisch ist es oft optimal, praktisch alles im risikolosen Asset zu halten.
+- In der sicheren Region der stetigen Politik bleibt der Betrag c/r dauerhaft im sicheren Asset. Nur der Überschuss wird riskant angelegt.
+- λ gleich 0 in der Fractional-Kelly-Mischung ist die reine Cash-Strategie und der Punkt maximaler Sicherheit. λ gleich 1 ist die volle Kelly-Strategie und der Punkt maximalen Wachstums.
+- Im Pferdebeispiel bleiben unter der Kelly-Strategie 85,29 Prozent des Vermögens ungesetzt.
+- Ist im Modell von Browne jeder Benchmark-Anteil an den riskanten Aktien null, ist der Benchmark einfach Cash; das ist in einer Reihe von Situationen der maßgebliche Benchmark (Litterman und Winkelman 1996). Ist der Anteil einer einzigen Aktie 1 und sind alle anderen Anteile 0, ist der Benchmark diese Aktie.
+- Ein zusammengesetzter Benchmark kann zum Beispiel aus 5 Prozent Cash, 35 Prozent Citigroup World Government Bond Index, 25 Prozent S&P 500 und 35 Prozent MSCI EAFE bestehen. Dieselbe Form umfasst auch den zusammengesetzten Benchmark plus Alpha.
+- Ohne Bewertungsfaktoren liegt der Korrekturfonds C vollständig im risikofreien Asset. Damit gilt Mertons Mutual-Fund-Theorem für m riskante Assets und ein risikofreies Asset, Theorem 15.1, Seite 489 in Merton (1992).
+- Ist der Benchmark ein Constant-Proportion-Portfolio aus gehandelten Assets und dem Geldmarkt, ist L(t) die Logrendite dieser Mischung, und der Rest 1 minus 1'v liegt im Geldmarkt. Besteht der Benchmark nur aus gehandelten Assets, gilt 1'v gleich 1, und der Geldmarktanteil des Indexfonds ist 0.
+- Ein Geldmarkt-plus-Alpha-Benchmark, den viele Hedgefonds verwenden, hat kein direktes Risiko. Für einen rationalen risikosensitiven Investor ohne Anlagebeschränkungen entsteht dieselbe Strategie wie ohne jeden Benchmark, und ein höheres Alpha macht die Allokation nicht riskanter.
+- Neben dem sicheren Asset, das aus einem Dollar nach einer Periode 1 + r macht, liegt der Anteil 1 − w*; w* ist der optimale Anteil im riskanten Asset.
+- Im Zahlenbeispiel ist die sichere Rendite r = 0,04. Das riskante Asset mit Auf- und Ab-Faktor 1,4 und 1/1,4, je Wahrscheinlichkeit 1/2, hat die mittlere Rendite 0,057.
+- Bei isoelastischem Grenznutzen ist w* konstant und unabhängig vom Vermögen und von den Konsum-Spar-Entscheidungen. Der Rest des Vermögens liegt im sicheren Titel.
+- Bei Hakansson wird der nicht in die riskanten Assets gelegte Rest von Anfangsvermögen plus kapitalisiertem künftigem Einkommen in das risikofreie Asset investiert. Die Anteile sind unabhängig von Zeit, Anfangsvermögen, kapitalisiertem Einkommen und Ungeduld.
+- Die optimale Lösung ist so beschaffen, dass die Person leiht, wenn sie arm ist, und in der Regel verleiht, also den risikofreien Titel hält, wenn sie reich ist.
+- Bei logarithmischem Nutzen hängt die Konsumquote nur vom Ungeduldsfaktor ab und nicht von den Assetrenditen. Die Aufteilung zwischen sicherem und riskantem Titel ist davon getrennt und maximiert den erwarteten Logarithmus der Bruttorendite.
+- Anteiliges Kelly ist eine Mischung aus dem Kelly-Portfolio und Cash. Bei einem stationären lognormalen Prozess wird der Anteil Alpha in das Kelly-Portfolio und 1 minus Alpha in Cash investiert.
+- Für die negative Potenznutzenfunktion mit Parameter Delta kleiner als null gilt Alpha gleich 1 geteilt durch (1 minus Delta), und Alpha liegt zwischen 0 und 1. Halbes Kelly entspricht Delta gleich −1, Viertel-Kelly Delta gleich −3.
+- Die Formel gilt für lognormale Anlagen exakt und für anders verteilte Assets näherungsweise (MacLean, Ziemba und Li 2005). Sie gilt nicht allgemein. Beim Münzwurf ist der optimale Anteil der Potenznutzenfunktion nicht gleich Alpha mal dem Kelly-Einsatz.
+- Buffett handelt nach dieser Einordnung ähnlich einem vollen Kelly-Wetter unter der Nebenbedingung, nicht zu leihen. Keynes entspricht etwa einem 80-Prozent-Kelly-Wetter.
+- Die konservative Power-−15-Strategie ist ab dem dritten Quartal 1962 ein starker und wiederholter Halter des risikofreien Titels; vor dem zweiten Quartal 1951 wird dieser Titel praktisch ignoriert.
+- Von Anfang 1940 bis zum dritten Quartal 1946 setzt Power −15 durchgängig Leverage ein und hält Government Bonds on Margin.
+- Beim logarithmischen Investor weicht von Ende der 1970er Jahre bis zum dritten Quartal 1982 vor allem der risikofreie Titel den Small Stocks; danach werden erneut Common Stocks verdrängt.
+- Der nicht im Wertpapier gebundene Kapitalteil verdient den risikofreien Satz r, im Beispiel T-Bills.
+- Ist m < r + s², hält der Kelly-Investor einen Teil in T-Bills und einen Teil im Marktportfolio; f < 0 ist der Leerverkauf des Wertpapiers.
+- f* = 1 gilt genau dann, wenn m = r + s²; dann wird das Marktportfolio ohne Kredit und ohne zusätzliche T-Bills gehalten.
+- Short-T-Bills dienen als Näherung für Marginschulden.
+- Das einfache CAPM legt nahe, nur das Marktportfolio plus Kreditaufnahme oder Kreditvergabe zu halten; der S&P 500 steht hier ersatzweise für den Markt, mit den bekannten Vorbehalten.
+- Strategien lassen sich gegen eine Anlage vergleichen, die stetig zum risikofreien Satz r aufzinst, etwa Nullkupon-Treasuries.
+- Steigt r bei festem Kelly-Bruch f* gegen m, fällt die Wahrscheinlichkeit, jemals auf den Bruch x des Startvermögens zu geraten, und geht gegen null.
 
 ## Funktionsweise
 
@@ -133,6 +187,11 @@ aktualisiert: 2026-12-13
 - Bei der strategischen Asset-Allokation richtet sich die Zuteilung nach der Zielallokation und den tatsächlich investierten Beträgen, im Beispiel der Guidance 40 Prozent Aktien und 60 Prozent Anleihen.
 - Liegt die Zielquote bei 40 Prozent Aktien, hält das Portfolio zu Periodenbeginn aber nur 35 Prozent Aktien, bildet die Cash-Rendite die Differenz von 5 Prozent.
 - Eigene Cash-Positionen lassen sich führen, indem Cash und Wertpapiere beim Verwahrer in ein separates Portfolio gelegt werden, indem jedes Segment ein eigenes Cash-Konto erhält oder indem jedes Segment als Sub-Portfolio wie ein eigenes Portfolio gebucht wird.
+- Der N-te Titel F ist risikofrei und erhält den Rest, nachdem die Beträge in alle riskanten Titel festgelegt sind. Der Portfoliowachstumsfaktor ist die Summe der X tief j mal (1 plus R tief j) plus (1 plus R tief F) mal (1 minus der Summe der riskanten Anteile).
+- Negative Anteile sind Leerverkäufe, die annahmegemäß ohne Strafe möglich sind. Transaktionskosten werden vernachlässigt. Die Anteile summieren sich auf 1.
+- Der S&P Composite ist im Wesentlichen ein Buy-and-Hold-Portfolio, dessen Gewichte sich mit den relativen Preisen ändern. Evans sowie Cheng und Deets zeigen, dass ein solcher Index sich deutlich von einem Index mit festen Investitionsanteilen unterscheidet. Roll wiederholte die Tests mit einem rebalancierten Index aus den Aktien des Bandes und fand keinen Unterschied.
+- Bei Nutzen minus e hoch minus bX liegt der nicht riskant angelegte Rest in sicherem Cash. Mit Haftungsgrenze, die negatives Vermögen verbietet, geht in jedem Stand X nur der Betrag min(X, Z*) ins riskante Papier.
+- Kann die niedrigste riskante Rendite r sein, darf der riskante Betrag X geteilt durch (1 minus r) nicht übersteigen. Der darüber hinausgehende Teil bleibt Cash.
 
 ## Voraussetzungen
 
@@ -159,6 +218,14 @@ aktualisiert: 2026-12-13
 - Fehlt eine zwingende Gelegenheit, ist es nach Klarman manchmal am vernünftigsten, wenigstens einen Teil des Portfolios in Cash-Äquivalenten wie US-Treasury-Bills auf den späteren Einsatz zu halten.
 - Value-Investoren sollen nur dann auf Cash ausweichen, wenn sie keine Schnäppchen finden, und den Markt nicht timen oder seine kurzfristige Richtung raten.
 - Sie brauchen nicht den ganzen Markt als Schnäppchen, sondern 20 oder 25 unverbundene Wertpapiere.
+- Ist p(s) mal as für jedes s kleiner als 1, werden keine Wetten platziert.
+- Der log-optimale Cash-Rest hängt von der Einsatzgebühr c ab und nicht vom Anfangskapital S0: b* ist von S0 unabhängig.
+- Für Einsatzgebühren 0 ≤ c ≤ 3 ist b* = 1, das gesamte Kapital wird investiert und nichts bleibt in Cash.
+- Für c > 3 fällt b* monoton gegen null, wenn c gegen unendlich geht. b* und das Maximum von E ln S bleiben dabei stets strikt positiv.
+- Alle Einsatzgebühren c gelten als fair, der in Cash gehaltene Anteil 1 − b* ändert sich aber mit c.
+- Wirft eine Anlage je Dollar 2,70 oder 0,30 je mit Wahrscheinlichkeit 1/2, ist das geometrische Mittel 0,9 und damit kleiner als 1. Die Maximierung des geometrischen Mittels bleibt dann vollständig in sicherem Cash.
+- Wer in demselben Beispiel den erwarteten Geldbetrag maximiert, hält kein Cash und legt das ganze Vermögen in die riskante Anlage.
+- Beim Paar 2,4 und 0,6 je mit Wahrscheinlichkeit 1/2 ist das geometrische Mittel 1,2 und damit größer als 1, also ist ein Cash-Anteil von null besser als alles in Cash. Das harmonische Mittel ist 0,96 und damit kleiner als 1, also zieht Nutzen proportional zu x hoch −1 für jedes noch so große T einen Cash-Anteil von eins vor.
 
 ## Risiken und Grenzen
 
@@ -167,9 +234,13 @@ aktualisiert: 2026-12-13
 - Manche Institutionen setzen als selbst auferlegte Grenze Obergrenzen für den Cash-Anteil des Portfolios. Weitere Ausschlüsse betreffen Aktien unter fünf Dollar, nicht börsennotierte Papiere, Titel von Firmen in finanzieller Not oder Insolvenz und Aktien ohne laufende Dividende.
 - Portfolio Insurance ermutigte 1987 institutionelle Anleger, Aktien zu kaufen und voll investiert zu bleiben, obwohl die Marktbewertung im Herbst 1987 historisch hoch war.
 - Indexierer wollen jederzeit voll in den Papieren des Index investiert sein, um dessen Performance zu treffen.
+- Wer Kapital vor allem schützen will, senkt das Risiko scharf, wenn der Drawdown zunimmt.
 
 ## Beispiele
 
+- Im Vergleich von Aktien, Anleihen und Cash stammt der Seed aus S&P 500, Solomon-Brothers-Anleiheindex und US-T-Bills 1980 bis 1990; die zugehörige Tagesrendite von Cash hat den Mittelwert 0,00019.
+- Im XYZ-Portfolio ohne Kreditaufnahme ist der T-Bill-Anteil 0; bei 50 Prozent Margin beträgt er −1,00, bei unbeschränktem Kredit −19,04.
+- Der kurzfristige T-Bill-Gesamtertrag als Näherung für r bei Verleihen, also f < 1, lag 1975 bis 1997 zwischen 2,90 Prozent 1993 und 14,71 Prozent 1981.
 
 ## Unterschiedliche Quellenpositionen
 

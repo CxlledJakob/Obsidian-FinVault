@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Regime Switching
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-13
 - Ein Regimewechsel ist der Übergang von einem Marktregime in ein anderes, etwa von einem Mean-Reversion-Muster zu einem Momentum-Muster.
 - Ersetzt man die konstante Intensität eines Poisson-Prozesses durch eine Markov-Kette mit endlichem Zustandsraum, entsteht ein Regime-Switching-Modell: in jedem Zustand hat die Intensität ein anderes konstantes Niveau, und der Prozess verweilt dort eine exponentialverteilte Zeit, bevor er in einen anderen Zustand springt.
 - Ein Regimewechsel liegt vor, wenn sich die Struktur des Finanzmarkts oder das makroökonomische Umfeld so stark ändert, dass zuvor profitable Strategien ihre Profitabilität verlieren.
+- Renditen und Zins gehorchen einem Markov-Prozess mit N tief j Zuständen der Ökonomie. Zahl der Anlagen, Leerverkaufsmenge, Zins und Aufzinsungsfaktoren hängen vom Zustand m am Entscheidungspunkt und vom Folgezustand n ab. P tief i m n ist die Übergangswahrscheinlichkeit von m nach n.
 
 ## Kernaussagen
 
@@ -136,6 +137,10 @@ aktualisiert: 2026-12-13
 - Umbrüche und große Regimewechsel können etwa einmal im Jahrzehnt auftreten und trotzdem einzelne Strategien plötzlich töten.
 - Solange die Finanzmärkte sofortige Liquidität verlangen, bleibt eine profitable Nische für den quantitativen Handel.
 - Strategien verlieren mit der Zeit ihre Kraft, wenn mehr Händler sie aufgreifen. Es braucht fortlaufende Forschung, die neue Strategien nachliefert.
+- Die optimale Anlage- und Kreditpolitik ist zustandsabhängig. Der Anteil v tief i j m ist der Teil des Kapitals, der im Zustand m in Chance i investiert wird.
+- Ist die Zahl der Zustände in jeder Periode 1, sind die Renditen statistisch unabhängig, und für den Endnutzen x hoch 1/2 ist die Politik myopisch. Gibt es mehr als einen Zustand, hängen die optimalen Anteile schon eine Periode vor dem Horizont von den verschiedenen zustandsbedingten Maxima der nächsten Periode ab.
+- Nur der logarithmische Endnutzen induziert bei dieser Zustandsabhängigkeit myopische Kurzfristnutzen: der Nutzen im Zustand m ist log x plus einer zustands- und periodenabhängigen Konstanten.
+- Die modifizierte No-easy-money-Bedingung muss in jedem Zustand gelten: keine riskante Kombination, kein Leerverkauf und keine mischfinanzierte Kombination darf den zustandsabhängigen Zins mit Wahrscheinlichkeit 1 erreichen oder einen Verlust dagegen ausschließen. Sie ist eine Gleichgewichtsbedingung an alle Assetpreise.
 
 ## Funktionsweise
 
@@ -170,6 +175,11 @@ aktualisiert: 2026-12-13
 - Eine hinreichende Bedingung für Überreaktion ist f an der unteren Grenze < 0, umgeschrieben P1 > P2 (untere Grenze + Δ(untere Grenze)/2). Für eine hinreichend lange Serie nähert sich die bedingte erwartete Preisänderung derjenigen bei q gleich der unteren Grenze.
 - Eine hinreichende Bedingung für Unterreaktion ist P1 < P2 k, wobei k eine obere Schranke des um die Glaubensänderungen korrigierten unbedingten Mittelwerts von q ist. Das setzt P2 ≥ 0 voraus. Für die zulässigen Parameterbereiche ist P2 praktisch immer positiv; einen Beweis geben die Autoren nicht.
 - Beide Änderungsfunktionen sind konkav, ihre Summe ebenfalls, und die Erwartung von q wird über Geraden begrenzt, die parallel zur Sekante durch die Intervallenden liegen; die Steigung dieser Sekante ist kleiner als 1.
+- Der Prozess wird nicht als stationär unterstellt; Risikoprämie, Volatilität und Korrelation durchlaufen Schübe hoher Turbulenz, wie 2008 und in früheren Episoden.
+- Die Prognose beruht auf mehreren Regimes und einer eingebetteten Markov-Übergangsmatrix, nach Guidolin und Timmermann (2007), Hamilton (1989), Kim (1994) sowie Mulvey und Bilgili (2009).
+- In jeder Periode wird das aktuelle Regime, zum Beispiel normal, Blase oder Crash, aus Bedingungen wie Volatilität und Korrelation der letzten 5 bis 10 Tage geschätzt.
+- Zu drei Aktienregimes gehören drei in sich stimmige Szenariomengen mit Wahrscheinlichkeiten π1, π2 und π3; die Zahl der Szenarien je Menge bildet die relativen Wahrscheinlichkeiten ab, die Übergänge die Markov-Matrix.
+- Die Renditen der nächsten fünf Tage hängen von der jüngeren Volatilität, den jüngeren Momentum-Renditen und der aktuellen Risikoprämie ab.
 
 ## Voraussetzungen
 
@@ -210,6 +220,10 @@ aktualisiert: 2026-12-13
 - Abbildung 10.10 zeigt einen Pfad, der zufällig zwischen λ = 10 und λ = 100 wechselt.
 - Unabhängige Variable sind die Ein-Tages-Renditen von GS, abhängige die künftigen Renditen über 1, 5, 10, 20, 40 und 60 Tage. Kauf- und Verkaufsschwellen sind −1 Prozent, −3 Prozent, 1 Prozent und 3 Prozent. Die Kursreihe beginnt um Dezember 2006 auf Tagesfrequenz.
 - Das beste Ergebnis nutzt ein Fenster von 50 Tagen: 37,93 Prozent Brutto-Gesamtrendite über sechs Monate, 89 Roundtrips, gegen Buy-and-hold 15,77 Prozent mit 14 Prozent Drawdown. Die einzelne 10-Tage-Haltedauer auf der 1-Prozent-Regel kam auf 18,55 Prozent brutto. Der Backtest ist kurz, und die Fenstrelänge selbst wurde nicht optimiert.
+- Für US-Aktien vom 1. Januar 1983 bis 1. Januar 2009 entsprechen die Abschwungphasen überwiegend dem dritten Regime.
+- Regime eins und drei sind am stabilsten, mit 60 bis 65 Prozent Wahrscheinlichkeit, im selben Regime zu bleiben; Regime zwei ist mit 35 Prozent am wenigsten stabil.
+- Tabelle 1 zählt 101 Perioden in Regime 1, 81 in Regime 2 und 158 in Regime 3.
+- Die Korrelation von Aktien und langlaufenden Staatsanleihen wechselt das Regime und wird in scharfen Abschwüngen in der Regel negativ; der Szenariogenerator muss das aufnehmen.
 
 ## Unterschiedliche Quellenpositionen
 

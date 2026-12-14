@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Tail Risk
@@ -307,6 +307,41 @@ aktualisiert: 2026-12-13
 - Dicke Ränder der Renditen drohen dicke Ränder der psychischen Reaktion und stören Wahrnehmung und Entscheidung.
 - Psychologisch sind überzogene Gewinne ebenso problematisch wie überzogene Verluste.
 - Dieselbe Verteilung ist um den Median stärker gegipfelt als eine Normalverteilung, sodass die Rückkehr zum Mittel häufiger ist.
+- Der Leerverkauf überteuerter Warrants hat eine hohe Erwartung, erzeugt aber gelegentlich große Verluste, die nach dem späteren Wachstumskriterium trotz der hohen Gesamterwartung äußerst unerwünscht sind.
+- Der Warrant-Hedge, Leerverkauf der Warrants gegen Kauf der Aktie, senkt diese Varianz stark und behält eine hohe Erwartung. Ein Gewinn bei Verfall gilt für eine weite Spanne des Aktienpreises.
+- Ist die Hedge-Mischung größer als 1, ist das fast sichere Infimum der Auszahlung minus unendlich und das Supremum endlich. Jeder positive Bruchteil hat dann eine positive Wahrscheinlichkeit, mindestens die ganze eingesetzte Einheit zu verlieren.
+- Wie alle nicht fast sicher beschränkten Nutzenmaße lässt E log Xn das Petersburg-Paradox zu. In jeder realen Anwendung bleibt jede Zufallsvariable beschränkt, deshalb entsteht das Paradox dort nicht. Den Tod als minus unendlich zu bewerten, wäre aus demselben Grund unpassend; er sollte ein großes endliches negatives Ergebnis sein.
+- Von 200 abgeschlossenen Hedges waren 4 Verlierer, mit Verlusten zwischen 1 und 15 Prozent der Long-Seite der jeweiligen Anlage.
+- Für Anhänger von E log X ist Versicherung gegen große Verluste in der Regel optimal und Versicherung gegen kleine Verluste nicht, obwohl die Versicherung für den Versicherten negativen Erwartungswert hat.
+- Der logarithmische Nutzen schließt Portfolios mit positiver Wahrscheinlichkeit des Totalverlusts aus. Für nach unten unbeschränkten Nutzen bleibt der optimale Wachstumsfaktor mit Wahrscheinlichkeit 1 strikt positiv.
+- Dem Tod wird bei nach unten unbeschränktem Nutzen ein endlicher, großer negativer Wert zugeordnet. Ein unendlich negativer Wert würde die Nutzentheorie leer machen, weil ein Todesrisiko stets vorhanden ist.
+- Der schwerste Mangel des VaR ist die Unempfindlichkeit gegen sehr große Verluste mit kleiner Wahrscheinlichkeit; die Arbeit nennt das das Wesen des Risikos.
+- Untere partielle Momente wie CVaR und konvexe Maße auf Zielverletzungen sollen genau diese großen, seltenen Verluste erfassen.
+- Ist die Unsicherheit der Anlagerendite erheblich, ist unter der reinen Capital-Growth-Strategie die Wahrscheinlichkeit hoch, dass das Vermögen irgendwann vernachlässigbar klein wird.
+- In der Simulation von Ziemba und Hausch (1986) startet ein Investor mit 1.000 Dollar und setzt 700 unabhängige Wetten, jede mit Erwartungswert 1,14 Dollar je gesetztem Dollar. In 166 von 1.000 Wiederholungen endet der Kelly-Spieler bei mindestens 1.000.000 Dollar. Das kleinste Endvermögen beträgt nur 18 Dollar.
+- VaR und periodenweiser Drawdown reagieren nicht auf große Verluste, die nur mit kleiner Wahrscheinlichkeit eintreten. Dafür braucht es den unteren partiellen Mittelwert oder ein konvexes Risikomaß, das größere Verletzungen immer stärker bestraft.
+- Ein häufiger Anwendungsfehler von Kelly ist, die Wirkung schlechter Szenarien, also schwarzer Schwäne, zu vergessen. Die meisten überlegenen Eigenschaften gelten für die sehr lange Frist.
+- Schwarze Schwäne können als Extremszenario mit angegebenen Folgen, aber ohne benannte Ereignisart, in die stochastische Optimierung eingehen. Das senkt den Kelly-Einsatz. Die Korrelationen wechseln von normal über volatil bis zum Crash.
+- In einem kleinen Prozentsatz der Zeit entstehen trotz vieler Perioden sehr günstiger Anlagen riesige Verluste. Bei 14 Prozent Vorteil je Spiel sind 98 Prozent Verlust des Anfangsvermögens möglich.
+- Proebstings Paradox zeigt asymptotischen Ruin durch eine Folge günstiger Wetten, die zu verschiedenen Zeitpunkten korreliert sind.
+- Kurzfristig sind voller Kelly und hohe Fractional-Kelly-Strategien sehr riskant. Die Varianz steigt mit dem Kelly-Bruchteil, und der Arrow-Pratt-Index nahe null erzeugt wilde Schwünge des Vermögens.
+- Voller Kelly dominiert die Fractional-Kelly-Strategien nicht stochastisch. Die meiste Zeit sind die Gewinne sehr groß, in einem kleinen Teil der Zeit die Verluste.
+- Merton modelliert große, seltene Ereignisse in stetiger Zeit über Poisson-Differentialgleichungen: Eine sonst risikofreie Anleihe kann plötzlich wertlos werden, oder der Investor stirbt.
+- Bei konstanter relativer Risikoaversion steigt die optimale Investition in die Aktie mit der Wahrscheinlichkeit des Anleiheausfalls. Der optimale Konsum bleibt linear im Vermögen.
+- Der Tod als stationärer Poisson-Prozess macht das Problem ohne Vermächtnis zu einem unendlichen Leben, abdiskontiert mit dem Kehrwert der Lebenserwartung.
+- Jede Zunahme der Riskanz der Rendite bei unverändertem Mittelwert senkt die optimale riskante Quote. Dieselbe Zunahme senkt oder erhöht den Konsum, je nachdem, ob die Elastizität des Grenznutzens größer oder kleiner als eins ist.
+- Der Bernoulli-Fall γ = 0 ist eine Wasserscheide zwischen Fällen, in denen Riskanz die Sparsamkeit erhöht, und Fällen, in denen sie sie senkt.
+- Das geometrische Mittel ist für negatives γ zu gewagt und für positives γ zu konservativ, um den Erwartungsnutzen zu maximieren.
+- Für Nutzen mit konstanter absoluter Risikoaversion werden drei nichtstationäre Modelle gelöst, darunter eines, in dem die Parameter eines stationären lognormalen Prozesses aus dem vergangenen Verhalten geschätzt werden müssen.
+- Menschen unterschätzen seltene unerwartete Ereignisse mit großer Wirkung. Fehlen diese schwarzen Schwäne, berücksichtigen die Szenarien die Wahrscheinlichkeiten großer Verluste nicht ausreichend, und diese Wahrscheinlichkeiten können den Kelly-Bruch erheblich verringern.
+- Voller Kelly und Kelly-Brüche über 1/2 gehen mit großen Drawdowns einher.
+- Mit steigendem Kelly-Anteil werden der rechte Schwanz und das Abwärtsrisiko zugleich größer. Eine Folge schlechter Ergebnisse kann den größten Teil des Anfangskapitals vernichten.
+- Über vollem Kelly wächst die Bankrottwahrscheinlichkeit. Negative Endvermögen werden in den Verteilungsplots als vorzeichenbehafteter Logarithmus dargestellt.
+- Der Hauptnachteil von Kelly ist, dass die Einsätze sehr groß sein können und das Kriterium kurzfristig sehr riskant ist. Die Vermögenpfade von Keynes und Buffett waren holprig.
+- Überwetten kann das langfristige Wachstum negativ machen. Long Term Capital ist dafür ein Beispiel.
+- Ist die Tail-Präferenz eine einfache Nutzenfunktion, muss sie der erwartete Logarithmus sein. Das passt zur langfristigen Vermögensmaximierung. Eine zusammengesetzte Tail-Präferenz hängt vom erwarteten Logarithmus und von der Varianz des Logarithmus ab.
+- Beim super St. Petersburg ist der erwartete Logarithmus unendlich. Der Kelly-Anteil bleibt über die relative Wachstumsrate definiert und übertrifft andere Anteile asymptotisch exponentiell, obwohl alle superexponentiell wachsen.
+- Stutzer modelliert das Risiko, eine Zielwachstumsrate zu verfehlen, und weist auf ein erhebliches Risiko sehr niedriger Renditen über endliche Horizonte hin. Die Markov-Schranke begrenzt die Wahrscheinlichkeit, um den Faktor t geschlagen zu werden, durch 1 geteilt durch t.
 
 ## Funktionsweise
 
@@ -334,6 +369,7 @@ aktualisiert: 2026-12-13
 - Für nicht-repetitive Verluste mit niedriger Wahrscheinlichkeit und hoher Schwere ist vor der statistischen Analyse besondere Vorsicht nötig. Eine typische Erfassungsschwelle liegt bei etwa 10 000 Euro.
 - Die Präferenz für gehebelte Niedrig-Beta-Aktien beruht auf der Annahme gaußscher Renditeverteilungen.
 - Die tatsächlichen Renditeverteilungen haben dicke Ränder. Deshalb ist zu viel Hebel auf gewöhnlich niedrig-beta Aktien mit Vorsicht zu verwenden.
+- Eine Kette immer besserer Quoten auf dasselbe Ereignis kann den eingesetzten Kelly-Anteil beliebig nahe an das ganze Kapital schieben. Fractional Kelly mit einem Faktor c unter 1 umgeht das voraussichtlich.
 
 ## Beispiele
 
@@ -369,6 +405,13 @@ aktualisiert: 2026-12-13
 - Die Zugehörigkeit zu einer Liste zulässiger Anlagen begrenzt das Extremrisiko nicht. Anleihen, die vor einigen Jahrzehnten AAA waren, und hypothekenbesicherte Papiere, die 2007 von AAA auf Junk fielen, sind der Beleg, den Marks anführt.
 - Von den an der New York Stock Exchange notierten Industrieanleihen behielten 1932 bis 1933 nur 18 von etwa 200 Gesellschaften einen Kurs, der vernünftiges Vertrauen in die Sicherheit ausdrückte.
 - Gulf States Steel verdiente die Zinslasten von 1929 von 1922 bis 1929 jedes Jahr mindestens dreieinhalbmal und sah 1930 und 1931 die Zahlungsfähigkeit durch Betriebsverluste bedroht.
+- Im Zahlenbeispiel zu Modell IV beträgt der maximale Verlust je Periode aus der riskanten Anlage 3.180 Dollar, bei einem auf den tabellierten Stufen konstanten riskanten Einsatz von 79.502 Dollar.
+- Im Stewart-Szenario liegt im linken Rand ein Totalverlust des Einsatzes mit Wahrscheinlichkeit 0,01. Beim Bruch 0,975 ist das ein Verlust von 97,5 Prozent des Kapitals.
+- Ethiers Beispiel setzt einen dicken rechten Rand: X gleich 100 mit Wahrscheinlichkeit 0,01, daneben minus 1 mit Wahrscheinlichkeit 0,5 und 0 mit Wahrscheinlichkeit 0,49.
+- Volles Kelly erzeugt nach 700 Punkten einen sehr langen rechten Schwanz: Das Maximum ist 318854673 Dollar gegen 6330 Dollar bei 1/8-Kelly. 111 von 2000 Szenarien überschreiten 1 Million Dollar, gegen 17 bei 3/4-Kelly, eines bei halbem Kelly und keines bei 1/4- oder 1/8-Kelly.
+- Derselbe Lauf hat einen schweren linken Schwanz. Das Minimum bei vollem Kelly ist 4 Dollar, und nur 1981 von 2000 Szenarien enden über 50 Dollar. Die berichtete Kurtosis ist 1299 und die Schiefe 35.
+- In Fall II ist die Unterseite außer bei 0,52-Kelly viel extremer als eine Lognormalverteilung. Das Minimum bei 1,57-Kelly ist −102513723,8 Dollar. Die Kurtosis erreicht 2303,38 und die Schiefe 45,45.
+- Bei 700 Wetten mit 14 Prozent Vorteil können aus 1000 Dollar 18 Dollar werden, während in 16,6 Prozent der Fälle mindestens 100000 Dollar entstehen. Bei halbem Kelly liegt das schlechte Ende bei 145 Dollar, und 100000 Dollar werden nur in 0,1 Prozent der Fälle erreicht.
 
 ## Unterschiedliche Quellenpositionen
 

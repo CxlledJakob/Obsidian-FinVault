@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Faktor-Exposure
@@ -284,6 +284,17 @@ aktualisiert: 2026-12-13
 - Beim gematchten Aktienuniversum zeigte das Faktormodell gegenüber dem Paarmodell eine erwünschte Robustheit der Performance.
 - Die Positionen werden täglich nach Prognosen und Faktorexposures neu gewichtet.
 - Bei Modellen, die keine Faktormodelle sind, ist zuerst zu klären, wie das Faktorisiko in der Strategie gesteuert wird, und dieser Ansatz dann auf den Schuldenrating-Faktor auszudehnen.
+- Das Strukturmodell zerlegt die Logpreise in einen Drift, eine Ladung auf p unabhängige standardnormale latente Faktoren und eine spezifische Komponente. Die Faktoren sind die standardisierten Logpreise von p Investmentfonds.
+- Das Intermediationstheorem besagt: gibt es m riskante Papiere und ein risikofreies Asset, die die Markt- und Strukturannahmen erfüllen, dann existieren ein risikofreier und p riskante Fonds mit p kleiner als m, sodass Wachstum-mit-Sicherheit-Investoren indifferent sind zwischen den Originalpapieren und diesen Fonds.
+- Die Fondsquoten entstehen als Transformation der Originalgewichte mit der Ladungsmatrix. Die Periodenrendite ist für Fonds und Originalpapiere dieselbe, deshalb gilt die Indifferenz.
+- Zur Aktualisierung wird die Kovarianz der Logrendite-Inkremente faktoranalytisch in Ladungen und spezifische Varianzen zerlegt. Daraus werden die Hyperparameter des nächsten Zyklus bestimmt.
+- Im Faktormodell von Bielecki und Pliska (1999) hängen die Drifts der m riskanten Assets von n Bewertungsfaktoren ab. Die Faktoren sind affine stochastische Prozesse mit konstanter Diffusion und können makroökonomische, mikroökonomische oder abstrakte statistische Variablen sein.
+- Der Logarithmus des Anlegervermögens hängt nur von den Bewertungsfaktoren ab und ist von den Assetpreisen unabhängig. Die effektive Dimension des Steuerungsproblems ist daher n, die Zahl der Faktoren, und nicht m, die Zahl der riskanten Assets.
+- Für praktische Anwendungen genügen oft wenige Faktoren, möglicherweise 3 bis 5, um eine große Gruppe von Assets und Assetklassen, möglicherweise mehrere Dutzend, zu parametrisieren. Das risikosensitive Modell ist deshalb rechnerisch effizient.
+- Geht θ gegen unendlich, liegt das Vermögen im Korrekturfonds C: eine große Position im Kurzfristzins plus Positionen auf die Kombewegung von Assets und Bewertungsfaktoren. In der Finanzökonomie heißt C der intertemporale Hedging-Term.
+- Ohne Bewertungsfaktoren, n gleich 0, folgen die riskanten Titel einer geometrischen Brownschen Bewegung mit Driftvektor μ, der Geldmarkt ist das risikofreie Asset mit a tief 0 gleich r und A tief 0 gleich 0, und ΣA' ist 0. Fonds C liegt dann vollständig im risikofreien Asset.
+- Sobald θ ungleich 0 ist, liefert die klassische Aufteilung zwischen Kelly-Portfolio und Kurzfristzins im faktorbasierten risikosensitiven Modell keine optimalen oder nahezu optimalen Allokationen.
+- Beim Alpha-Omega-Benchmark bleibt die Variabilität von Alpha unkorreliert mit den Faktoren und den Assets: das letzte Element von ξ ist 0 und die ersten n plus m Elemente von w sind 0.
 
 ## Funktionsweise
 
@@ -315,6 +326,8 @@ aktualisiert: 2026-12-13
 
 ## Voraussetzungen
 
+- Um Redundanz zu vermeiden, wird ΣΣ transponiert positiv definit vorausgesetzt, geschrieben als ΣΣ' größer als 0. Der Geldmarkt folgt dS tief 0 geteilt durch S tief 0 gleich (a tief 0 plus A tief 0 mal X(t)) dt.
+- Sind Wertpapier- und Faktorrisiko unkorreliert, also AΣ' gleich 0, ist die Zustandsdynamik von der Steuerung unabhängig, und die optimale Steuerung entsteht durch punktweise Maximierung. Sie ist dann eine Position von 1 geteilt durch (θ plus 1) im Kelly-Portfolio.
 
 ## Anwendung im Trading
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Nettoexposure
@@ -32,6 +32,11 @@ aktualisiert: 2026-12-13
 - Bei einem Long Call liegt das Delta aus dem Geld unter 50 Prozent und geht tief aus dem Geld gegen null, am Geld bei etwa 50 Prozent und im Geld über 50 Prozent, tief im Geld gegen 100 Prozent, sodass die Option dann mit dem Underlying mitläuft.
 - Risikokontrolle über Ereigniskorrelationen baut das Portfolio dollar-für-dollar long und short aus dollar-gematchten Teilportfolios von Aktiengruppen mit ähnlichen Event Betas.
 - Täglich nachgeführte Liquiditätsschätzungen ändern die Größe der einzelnen Geschäfte und die Konzentration des Portfolios.
+- Der Long-Short-Hedgefonds H hat Nettogewicht null: die Summe aller Long-Positionen wird genau durch die Summe der Short-Positionen ausgeglichen, und H erfüllt die Budgetgleichung. Er ist ein makroorientiertes Overlay.
+- Besteht der Benchmark nur aus gehandelten Assets, gilt 1'v gleich 1, und der Geldmarktanteil des Indexfonds ist 0. Enthält der Benchmark den Geldmarkt, gilt 1'v gleich 1 minus dem Geldmarktanteil des Benchmarks, und der Geldmarktanteil von H ist 0.
+- Bei θ gleich 0 liegt das Gewicht auf dem Kelly-Fonds, ohne Nachbildung des Benchmarks. Bei extrem hohem θ ist der Investor passiv und bildet den Index nach. Der Anteil θ geteilt durch (θ plus 1) ist das Gewicht der Benchmark-Nachbildung.
+- Ein Geldmarkt-plus-Alpha-Benchmark hat kein direktes Risiko und damit keine Kombewegung mit den Assets. Die Allokation entsteht ohne Rücksicht auf diesen Benchmark.
+- Der Vektor u gleich (ΣΣ') hoch minus 1 mal Σξ ist das systematische Exposure, die Betas, der Assets gegenüber dem Benchmark.
 
 ## Funktionsweise
 

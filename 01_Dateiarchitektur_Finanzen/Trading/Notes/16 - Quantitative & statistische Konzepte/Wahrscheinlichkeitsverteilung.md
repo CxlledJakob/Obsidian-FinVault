@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Wahrscheinlichkeitsverteilung
@@ -723,6 +723,108 @@ aktualisiert: 2026-12-13
 - Diese Gipfelung bedeutet häufigere Rückkehr zum Mittel, als der Zufall einer Normalverteilung erwarten ließe.
 - Dieselbe Verteilung erzeugt zugleich mehr Extreme und viele falsche Trends.
 - Gerade wenn ein Markt zu trenden scheint, kehrt er um und schließt kaum verändert.
+- Eine subjektive Verteilung über eine unvollkommen bekannte zugrunde liegende Wahrscheinlichkeit lässt sich auf eine subjektive Wahrscheinlichkeit des Ereignisses selbst reduzieren: Wer der Münze je Wahrscheinlichkeit 0,5 gibt, immer Zahl zu zeigen oder fair zu sein, hat subjektiv 0,25 für Kopf und 0,75 für Zahl, solange diese Überzeugung bleibt.
+- Auch unsichere Auszahlungshöhen lassen sich als Einzelwerte mit subjektiven Wahrscheinlichkeiten in die Matrix schreiben. Große Matrizen lassen sich oft ohne großen Informationsverlust auf zweiwertige Auszahlungsverteilungen reduzieren.
+- Der Endwert nach n Wiederanlagen konvergiert in Wahrscheinlichkeit gegen die n-te Potenz des geometrischen Mittels der Jahresrenditen.
+- Bei üblichen Spielen mit rationalen Quoten und Wahrscheinlichkeiten ist der Logarithmus des Einsatzmultiplikators gewöhnlich nicht gitterförmig. Im Münzwurf besteht die abzählbare Menge der Erfolgswahrscheinlichkeiten, für die er gitterförmig ist, nur aus irrationalen Werten.
+- Zu einem Zählverfahren im Blackjack gibt es eine Verteilung Fc der Erwartung der nächsten Hand, nachdem c Karten gezählt wurden. Mit wachsendem c spreizt sich Fc. Die bedingten Erwartungen aufeinanderfolgender Fc sind nicht fallend, und ein Deck, das gut wird, bleibt tendenziell gut.
+- In erster Näherung ist Blackjack ein Münzwurf, dessen Erfolgswahrscheinlichkeit vor jedem Versuch unabhängig aus einer bekannten Verteilung F gezogen und angesagt wird; F ist ein geeignet gewichtetes Mittel der Fc. Genauer sind die Wahrscheinlichkeiten in kurzen Folgen aus demselben Deck abhängig.
+- Poincaré nimmt an, die Unsicherheit der Anfangsbedingungen am Roulette erzeuge eine stetige Dichte der Endlage. Hat diese Dichte genügend Streuung, sind die endlich vielen Endpositionen in sehr guter Näherung gleich wahrscheinlich.
+- Pearsons hochsignifikante Muster in veröffentlichten Roulette-Daten stammten nicht vom Rad: Journalisten hatten die Zahlen erfunden, und Pearson hatte ihre persönliche Verzerrung gemessen.
+- Für den Aktienpreis bei Warrant-Verfall verwendet Thorp eine Lognormaldichte. Die Familie der Preispaare aus Aktie und Warrant ähnelt qualitativ W gleich (S hoch z plus E hoch z) hoch 1/z minus E.
+- Unter den Annahmen von Breiman haben die Anlagen je Periode nur endlich viele verschiedene Werte, die Familien verschiedener Perioden sind unabhängig, und die gemeinsamen Verteilungen sind identisch. Dann maximiert eine feste Quotenstrategie E log Xn.
+- Die Theorie lässt sich erweitern, sodass Zahl und Verteilung der Anlagen mit der Periode variieren, die Zufallsvariablen nicht endlich oder nicht diskret sein müssen und eine gewisse Abhängigkeit zwischen den Perioden zugelassen ist, sofern milde Regularität gilt, etwa gleichmäßige fast sichere Beschränktheit und dass die Anlagen nicht gleichmäßig gegen 0 gehen.
+- Markowitz-Inputs reichen mit den ersten beiden Momenten nicht aus, um Verteilungen zu trennen, die dasselbe Mittel und dieselbe Varianz haben. E log X benutzt die höhere Struktur der Verteilung.
+- Stochastische Dominanz: X dominiert Y, wenn P(X mindestens Y) gleich 1 und P(X größer Y) positiv ist. Ein Portfolio, das E log X maximiert, wird nie stochastisch dominiert.
+- Sind zwei Nutzenfunktionen auf den positiven Zahlen differenzierbar, mit positiver und streng fallender Ableitung, und nicht äquivalent, dann gibt es eine einperiodige Anlagelage mit verschiedenen optimalen Strategien. Äquivalent heißt, die eine ist eine positive Steigung mal der anderen plus eine Konstante.
+- Die Ordnung nach der größeren Wahrscheinlichkeit eines höheren Ergebnisses ist nicht transitiv. Die Würfel mit gleichwahrscheinlichen Flächen X gleich lauter Dreien, Y gleich vier Vieren und zwei Einsen und Z gleich zwei Fünfen und vier Zweien erfüllen P(Z größer Y) gleich 5/9, P(Y größer X) gleich 2/3 und P(X größer Z) gleich 2/3. Die fast sichere Ordnung ist dagegen transitiv.
+- Bis zum Korrelationsabschnitt sind die Periodenrenditen stochastisch unabhängig, die gemeinsamen Verteilungen bekannt, und jeder Aufzinsungsfaktor ist fast sicher nichtnegativ und endlich.
+- Die Summe der log W ist asymptotisch normal, ihr Mittel ist (j minus 1) mal E log W, und der Durchschnitt konvergiert nach dem Gesetz der großen Zahlen gegen E log W.
+- Im Markov-Modell ist die serielle Abhängigkeit vollständig durch die Übergangswahrscheinlichkeiten zwischen den Zuständen der Ökonomie beschrieben. Die zustandsbedingten gemeinsamen Verteilungen sind über die Perioden unabhängig, und für jeden Zustand mit positiver Übergangswahrscheinlichkeit gilt eine No-easy-money-Bedingung.
+- Ist die Zahl der Zustände überall 1, sind die Renditen statistisch unabhängig. Mehr als ein Zustand macht die zustandsabhängigen Maxima im Allgemeinen verschieden und damit die Potenz-Politik nicht myopisch.
+- Die maximale erwartete Logrendite w*(Q) auf dem Simplex ist konvex, liegt zwischen 0 und max_i(−log β_i) und ist gleichmäßig stetig, wenn der Raum der Wahrscheinlichkeitsmaße die schwache Topologie trägt.
+- Die Menge der log-optimalen Portfolios zu einer Verteilung Q ist nichtleer, kompakt und konvex. Es gibt eine messbare Auswahl b*(Q). Eine für alle Q stetige Auswahl ist unmöglich; ist die Menge einelementig, ist jede Auswahl an dieser Stelle stetig.
+- Der Graph der log-optimalen Portfolios ist in der schwachen Topologie abgeschlossen. Konvergiert Q_n gegen Q_∞ und ist b_n log-optimal für Q_n, liegt jeder Häufungspunkt von b_n in der log-optimalen Menge von Q_∞.
+- Ist der Träger von P auf eine abgeschlossene Menge eingeschränkt, die von 0 wegbeschränkt und beschränkt ist, dann ist w*(P) beschränkt und gleichmäßig stetig. Liegt X selbst auf dem Simplex, fällt w* mit w* der skalierten Verteilung zusammen und ist beschränkt und stetig.
+- In der Choquet-Ordnung ist Q weniger riskant als Q′, wenn Q′ durch eine Dilatation aus Q entsteht. Dann ist die maximale erwartete Logrendite von Q mindestens so hoch wie die von Q′. Bei festem Schwerpunkt ist die Punktmasse das minimale und das Maß auf den Extremalpunkten das maximale Element.
+- Auf einem perfekten Wahrscheinlichkeitsraum konvergieren die regulären bedingten Verteilungen von X gegeben eine aufsteigende Folge von σ-Algebren schwach fast sicher gegen die bedingte Verteilung gegeben die Grenz-σ-Algebra.
+- Die Likelihood-Quote der ersten n Ausgänge unter einer Alternativdichte gegenüber der wahren Dichte ist ein nichtnegatives Supermartingal, konvergiert fast sicher gegen ein Y mit Erwartungswert höchstens 1, und (1/n) log dieser Quote hat fast sicher einen lim sup von höchstens 0.
+- F_n ist die empirische Verteilung, die jedem der n Kursvektoren die Masse 1/n gibt. Das Zielvermögen erfüllt S* = exp(n W*(F_n)), mit W*(F_n) = max_b ∫ ln(b′x) dF_n(x).
+- Für unabhängige Ziehungen aus einem bekannten F bestimmt allein die erwartete Logrendite ∫ ln(b′x) dF die Wachstumsrate erster Ordnung. Das universelle Portfolio erreicht das Maximum W*(F), ohne F zu kennen, sofern b*(F) eindeutig im Inneren liegt.
+- Die Konstante √(2π) in der Unterschranke für S_n/S* entsteht aus dem Integral der Standardnormalverteilung. Für die Verteilungsfunktion Φ gelten die klassischen Schranken der Normaldichte-Restterme.
+- Die Laplacesche Methode liefert für ein dreimal differenzierbares, strikt konkaves g mit beschränkter dritter Ableitung und Maximum im offenen Intervall die Asymptotik ∫ e^{n g(u)} du ∼ e^{n g(u*)} √(2π / (n |g''(u*)|)).
+- Die Renditen werden als lognormal angenommen. Bedingt auf die zufälligen erwarteten Renditen und die idiosyncratische Kovarianz sind die Logpreise zur Zeit t normal mit Mittel gleich diesem Vektor mal t.
+- Die Randverteilung der Logpreise ist normal mit Mittel μ t. Die Kovarianz wächst mit t über die idiosyncratische Komponente und mit t² über die Unsicherheit der erwarteten Renditen.
+- Die Lognormalverteilung von Aktien und Anleihen wird durch vier gleich wahrscheinliche Szenarien angenähert, jedes mit Wahrscheinlichkeit 0,25: Aktien und Anleihen bei (95,00 und 101,50), (106,50 und 110,00), (108,50 und 96,50) sowie (125,00 und 107,00), Cash jeweils 100.
+- Auf einem Gitter mit gleicher Wahrscheinlichkeitsmasse je Rechteck wird je Rechteck ein Punkt gezogen. Bei drei Perioden und vier Quadranten entstehen 64 Trajektorien mit Wahrscheinlichkeit 1/64.
+- Die Real-World-Preisformel verwendet die bedingte Erwartung unter dem realen Wahrscheinlichkeitsmaß. Es wird kein Maßwechsel vorgenommen und kein äquivalentes risikoneutrales Maß verlangt. Nötig sind nur das Numeraire-Portfolio und die endliche Erwartung E tief 0 von H tief T geteilt durch den Benchmark zur Fälligkeit.
+- Ein äquivalentes risikoneutrales Maß Q mit Radon-Nikodym-Dichte gleich dem normierten benchmarked Sparkonto zur Fälligkeit existiert nur, wenn dieses Sparkonto fair ist, sein benchmarked Wert also ein Martingal. Nur dann gilt die klassische risikoneutrale Preisformel. Der faire Derivatepreis ist nie teurer als eine formale risikoneutrale Bewertung.
+- Starke Arbitrage ist ein nichtnegatives Portfolio mit Startkapital 0, das zu einem späteren Zeitpunkt mit strikt positiver Wahrscheinlichkeit strikt positives Vermögen erzeugt. Theorem 6.2: ein solches Portfolio existiert nicht. Aus der Supermartingaleigenschaft folgt, dass diese Wahrscheinlichkeit 0 ist und das Vermögen für alle Zeiten 0 bleibt.
+- Systematisches Übertreffen liegt vor, wenn beide Portfolios gleich starten, das eine später fast sicher mindestens so viel wert ist und mit strikt positiver Wahrscheinlichkeit strikt mehr wert ist. Kein nichtnegatives Portfolio übertrifft das Numeraire-Portfolio in diesem Sinn.
+- Schwächere Formen können eine positive Wahrscheinlichkeit behalten, ohne die Tragfähigkeit zu gefährden: Free Snacks und Cheap Thrills (Loewenstein und Willard 2000) sowie Free Lunches with Vanishing Risk (Delbaen und Schachermayer 1998). Praktisch lassen sie sich nicht ohne ausreichende Sicherheiten ausnutzen.
+- Das Endvermögen ist nicht normalverteilt. Geometrisches Wachstum legt eine Lognormalverteilung nahe. Ein Normalplot des Log-Vermögens ist linear, wenn das Endvermögen lognormal ist.
+- Im Ziemba-Hausch-Lauf mit T = 40 liegt das Endvermögen nahe an der Lognormalverteilung. Die Steigung des Normalplots steigt mit dem Kelly-Anteil und zeigt einen längeren rechten Schwanz sowie mehr Abwärtsrisiko.
+- Die inverse Verteilungsfunktion des Log-Vermögens vergleicht das angesammelte Vermögen am Horizont. Schneiden sich die Kurven, gibt es keine stochastische Dominanz erster Ordnung (Hanoch und Levy 1969). In Experiment 1 schneiden sich alle Kurven, also gibt es keine Dominanz.
+- Das volle Kelly-Vermögen dominiert das Vermögen anteiliger Strategien nicht. Sicherheit ist die Chance, ein bestimmtes positives Ziel zu erreichen, bevor ein negatives Wachstumsniveau erreicht wird.
+- Die gemeinsame Verteilungsfunktion der Renditen darf nichtstationär sein und wird als periodenweise unabhängig oder als Markov-Prozess angenommen. Zusammen mit den Ertragsgrenzen und der Solvenz sichert die No-Easy-Money-Bedingung die Existenz einer Lösung.
+- Bei normalverteilten riskanten Renditen ist die wachstumsoptimale Verteilung die sichere risikofreie Anlage zu 100 Prozent. Bei Diffusionen sind die Auszahlungen über ein festes Intervall durch Aufzinsung meist lognormal. Über sehr kurze Intervalle dominieren die ersten beiden Momente, sodass die Separierung in zwei Fonds gilt.
+- Die optimale Auszahlungsverteilung ist eindeutig. Die Politik ist nur eindeutig, wenn kein anderes Portfolio die Rendite eines Titels nachbilden kann.
+- Für negative Potenzen liegt die Vermögensverteilung fast ganz links von der Kelly-Verteilung, hat aber einen kürzeren und dünneren unteren Schwanz. Für positive Potenzen erzeugt der längere dünne obere Schwanz den höheren Erwartungsnutzen.
+- Es gibt Verteilungen, bei denen Erwartungswert, Median, Modus und die Wahrscheinlichkeit, unter 1 Dollar zu fallen, auseinanderlaufen: der Erwartungswert geht gegen unendlich, die drei anderen Größen gegen das schlechte Ende.
+- Luenberger erweitert eine Präferenz, die nur den Schwanz einer deterministischen Vermögensfolge betrifft, durch fast sichere Gleichheit auf stochastische Folgen, ohne die von-Neumann-Morgenstern-Axiome. Einfache Tail-Nutzen hängen vom erwarteten Logarithmus ab, zusammengesetzte von dessen Erwartungswert und Varianz.
+- Die Summe der Logarithmen von n unabhängigen und identisch verteilten Renditen konvergiert nach Abzug des Mittelwerts und Division durch n hoch 1/2 gegen eine Normalverteilung.
+- Eine Normalverteilung ist durch Mittelwert und Varianz vollständig bestimmt; ohne die Normierung ist der Schluss, die Summe selbst sei für großes n normal und das Kriterium dürfe nur diese zwei Parameter nutzen, kein gültiges Grenzargument (Merton und Samuelson 1974).
+- Die stochastische Präferenz ist ein Fast-sicher-Kriterium: Der Prozess W ist genau dann mindestens so gut wie V, wenn die deterministische Präferenz mit Wahrscheinlichkeit 1 gilt.
+- Das Null-Eins-Gesetz von Hewitt-Savage schließt aus, dass diese Wahrscheinlichkeit streng zwischen 0 und 1 liegt, sofern Vollständigkeit, Reflexivität, Transitivität, die Tail-Eigenschaft und Messbarkeit gelten.
+- Eine endliche Tail-Nutzenfunktion eines zulässigen Vermögensprozesses ist fast sicher konstant; diese Konstante ist der Nutzen des Prozesses.
+- Das starke Gesetz der großen Zahlen liefert, dass (1/n) mal die Summe der log Xk fast sicher gegen m = E log X1 konvergiert.
+- Die Renditevektoren sind nichtnegativ und nach oben beschränkt, die Politik ist konstant und lässt keine Leerverkäufe zu, und log Xk hat endliche erste und zweite Momente.
+- Im einfachen Fall sind die Logrenditen des Portfolios IID normal, weil der Aktienkurs lognormal ist und einem geometrischen Brownschen Prozess folgt.
+- Aktienrenditen sind häufig schief und leptokurtotisch, und Optionsrenditen sind von vornherein nicht normal; Portfolios sollen deshalb auch dann nach ihrer Unterperformance-Wahrscheinlichkeit geordnet werden können.
+- Die Decay Rate ist die Legendre-Fenchel-Transformierte der zeitgemittelten logarithmierten Momentenerzeugenden der Logrenditen; im IID-Fall ist das log E[Rp hoch θ] und folgt aus Cramérs Satz, allgemein aus dem Satz von Gartner-Ellis.
+- Dafür muss diese logarithmierte Momentenerzeugende in einer Umgebung von θmax existieren.
+- Für große T entspricht die Rangfolge nach der Decay Rate näherungsweise dem erwarteten Potenznutzen des Verhältnisses aus angelegtem Vermögen und einem Benchmark-Vermögen, das mit der konstanten Zielrate r wächst.
+- Der Exponent θmax(p) ist negativ und wird mitmaximiert; die relative Risikoaversion γ = 1 minus θmax(p) ist deshalb größer als 1, der Nutzen ist streng konkav, und die dritte Ableitung ist positiv.
+- Anders als im Standardmodell ist diese Risikoaversion nicht unabhängig von der Opportunitätsmenge: Dieselbe Zielrate kann bei verschiedenen Leerverkäufsmöglichkeiten oder verschiedenen Parametermeinungen verschiedene Risikoaversionen erzeugen.
+- Die Decay Rate ist nichtnegativ, streng konvex in log r und hat ihr Minimum null bei log r = E[log Rp]; ihre erste Ableitung nach log r ist θmax und damit negativ, die zweite Ableitung ist positiv.
+- Im IID-Fall wird der Erwartungswert durch das historische Zeitmittel ersetzt, nach Kroll, Levy und Markowitz (1984); funktionaler Typ und Parameter der Verteilung müssen dafür nicht bekannt sein.
+- Die Esscher-Transformierte der Logrenditeverteilung ist die Dichte mit der kleinsten relativen Entropie unter der Nebenbedingung, dass die transformierte erwartete Logrendite gleich log r ist, und dieser Minimalwert ist die Decay Rate.
+- Die Kumulantenentwicklung zeigt, dass die Decay Rate in ungeraden Kumulanten steigt und in geraden fällt; bei der Normalverteilung verschwindet die unendliche Summe ab der dritten Kumulante.
+- Prozesse mit unendlicher Varianz, konkret stabile Lévy-Prozesse mit charakteristischem Exponenten kleiner als 2, erfüllen die Voraussetzungen nicht.
+- Im Wettbeispiel ist die Bruttorendite je Runde Bernoulli-verteilt: 1 plus p mit Wahrscheinlichkeit π und 1 minus p mit Wahrscheinlichkeit 1 minus π; das Vermögen nach T Runden ist binomial über die Zahl der Gewinne bestimmt.
+- Die Wahrscheinlichkeit, einen konstanten Zielpfad zu verfehlen, ist eine kumulierte Binomialwahrscheinlichkeit und fällt für zulässige Einsätze exponentiell gegen null; die Decay Rate liefert der Satz von Gartner-Ellis.
+- Für einen festen Einsatz ist die innere Maximierung über γ > 0 der allgemeinste Ausdruck für diese asymptotische Decay Rate, gültig bei IID und nicht IID sowie bei konstantem oder stochastischem Benchmark.
+- Im IID-Fall mit konstantem Ziel entspricht das der gemeinsamen Maximierung von E[minus (Rp/r) hoch minus γ]; das Argument ist das Verhältnis der Wetterendite zur Benchmark-Rendite und nicht die Wetterendite allein.
+- γ wird nicht als exogene relative Risikoaversion angepasst, sondern für jeden Einsatz durch die innere Maximierung bestimmt und unterscheidet sich deshalb von Einsatz zu Einsatz.
+- Die vom Agenten gezeigte relative Risikoaversion ist 1 plus γ am optimalen Einsatz und hängt von der Opportunitätsmenge und vom Ziel ab; beim Ziel 1 Prozent ist sie 1,43, bei γ(14,1 Prozent) = 0,43.
+- Tabelle 1 zum Ziel 1 Prozent: Der Einsatz 8 Prozent wird mit Risikoaversion 1,45 bewertet, 14,1 Prozent mit 1,43, 20 Prozent mit 1,25; an den Rändern 5,9 und 33,6 Prozent liegt die Risikoaversion bei etwa 1 und die Decay Rate bei etwa 0.
+- Zum Ziel 0,1 Prozent je Wette beträgt die endogene relative Risikoaversion am Optimum 4,53, beim Einsatz 1 Prozent sogar 10,73 und beim Einsatz 20 Prozent 1,48; derselbe Einsatz erhält also je nach Ziel einen anderen Koeffizienten.
+- Beim wachstumsoptimalen Ziel 2,01 Prozent ist die relative Risikoaversion 1; sie liegt für jedes niedrigere Ziel in Tabelle 3 darüber: 1,43, 2,02 und 4,53.
+- Die große-T-Näherung des ersten Aufsatzes ist die Maximierung eines erwarteten Potenznutzens des Verhältnisses aus Vermögen und Benchmark-Vermögen, das mit der Zielrate wächst; der Risikoaversionsparameter wird mitmaximiert und war in den Anwendungen nicht ungewöhnlich groß.
+- Unter der Esscher-Transformation gleicht die transformierte erwartete Wachstumsrate dem Ziel, während das Portfolio selbst eine höhere erwartete Wachstumsrate hat.
+- Rabin (2000) zeigt, dass analoge Paradoxien für jeden erwarteten konkaven Nutzen des Vermögens entstehen, nicht nur für den CRRA-Potenznutzen: Ein Agent mit relativer Risikoaversion über 3,76 lehnt einen Einsatz ab, der das Vermögen nach 10 000 Runden mit Beinahe-Sicherheit um mindestens etwa 10 hoch 26 vervielfacht.
+- Samuelsons Einwände von 1974 und 1979 gegen asymptotische Outperformance-Argumente für den Log-Nutzen treffen nach Stutzer (2004) auf dieses Kriterium nicht zu.
+- Ein stochastischer Benchmark lässt sich einbauen und würde Wahrscheinlichkeiten vergleichbar machen, mit denen ähnlich gestylte Fonds ihren gemeinsamen Stilbenchmark schlagen.
+- Eine Erweiterung auf gleichzeitige Konsum- und Portfolioentscheidung könnte ein konsumgestütztes Bewertungsmodell liefern, in dem die Risikoaversion des repräsentativen Agenten von der Opportunitätsmenge abhängt; dieser Effekt ist im Equity-Premium-Puzzle bisher nicht berücksichtigt.
+- Die Bedingungen des Satzes von Gartner-Ellis verlangen, dass der Grenzwert der zeitgemittelten logarithmierten Momentenerzeugenden für alle θ existiert und überall endlich differenzierbar ist; das gilt für viele unabhängige und abhängige Prozesse, einschließlich des Bernoulli-Beispiels.
+- Die einfache Schätzung gibt jeder der n jüngsten gemeinsamen Realisationen die Wahrscheinlichkeit 1/n für die kommende Periode und passt die empirische Verteilung in keiner Weise an.
+- Diese Verteilung ist optimal, wenn der Investor Form und Parameter der wahren Verteilung nicht kennt und glaubt, sie sei vor n Perioden in Kraft getreten.
+- Das diskrete Mehrperiodenmodell verarbeitet Renditeverteilungen jeder Form und kommt mit nichtstationären Renditen sowie mit Verteilungen zurecht, die über die nächste Periode hinaus unbekannt sind.
+- Es werden keine engen stationären Theorieverteilungen unterstellt und die Inputs nicht parametrisiert.
+- Weil die ganze gemeinsame Verteilung verwendet wird, gehen alle Rand- und bedingten Momente ein.
+- Für γ gleich 0 reduziert sich der Periodennutzen auf den Logarithmus von 1 plus der Portfoliorendite; allgemein ist er (1 geteilt durch γ) mal (1 plus r) hoch γ für γ kleiner als 1.
+- Die Strategien verwenden die empirische Verteilung der Vergangenheit als Wahrscheinlichkeitsbewertung und prognostizieren damit die Zukunft naiv.
+- Dieser einfache Ansatz ist in Verbindung mit der Mehrperioden-Investitionstheorie offenbar nicht ohne Wert.
+- Aus den berichteten überschüssigen risikoadjustierten Renditen der Small Stocks würde folgen, dass die empirische Verteilung sie durchgängig attraktiv findet; das trifft in der Mitte und am Ende der 1950er und in Intervallen Mitte der 1970er auch für die risikotoleranteren Strategien nicht zu.
+- Eine Wette auf ein Wertpapier hat viele Ausgänge statt weniger; deshalb treten stetige Verteilungen an die Stelle diskreter.
+- Die Zielfunktion ist g(f) = E ln(1 + f X), das Integral von ln(1 + f x) gegen das Wahrscheinlichkeitsmaß P.
+- Der Grenzwert des diskreten Einsatzschemas ist eine lognormale Diffusion: ln(V(f)/V_0) ist normal mit Mittel g∞(f) t und Varianz gleich der Varianz der Wachstumsrate mal t.
+- Jede beschränkte Verteilung mit demselben Mittel und derselben Varianz führt auf denselben stetigen Grenzwert.
+- Für das exakte simultane Problem ist die gesamte gemeinsame Verteilung nötig, nicht nur ihre zweiten Momente.
+- Die Wahrscheinlichkeit, eine obere Schranke vor einer unteren zu treffen, ist die bekannte Lösung des Wiener-Prozesses mit zwei absorbierenden Barrieren und entsteht als Grenzwert der klassischen Gambler’s-Ruin-Formel, wenn die Schrittweite gegen null geht.
+- Voller Kelly auf den Zweierpotenzen des Vermögens ist ein Random Walk mit Aufwärtswahrscheinlichkeit 2/3 und Abwärtswahrscheinlichkeit 1/3.
+- Die Preise folgen einem nichtstationären Prozess, in dem Mittel und Varianz über die Zeit etwas unvorhersagbar schwanken.
+- Unter der Normalnäherung entsprechen eine und zwei Standardabweichungen Wahrscheinlichkeiten von etwa 84 und 98 Prozent.
 
 ## Funktionsweise
 
@@ -809,6 +911,10 @@ aktualisiert: 2026-12-13
 - Die Baseler Akkorde verlangen formal, dass Bankberechnungen unter unveränderter Portfoliozusammensetzung über die Haltedauer erfolgen, beim Marktrisiko über 10 Tage.
 - Die lineare Näherung ist am besten, wenn die Risikofaktoränderungen voraussichtlich klein sind, also bei kurzem Horizont, und wenn der Portfoliowert nahezu linear in den Risikofaktoren ist, also wenn die zweiten Ableitungen der Bewertungsfunktion klein sind.
 - Bei kurzem Horizont ist der reine Zeitterm in der linearisierten Verlustformel sehr klein und wird in der Praxis oft weggelassen.
+- Die gemeinsamen Verteilungen der Aufzinsungsfaktoren P tief i sind bekannt und bezüglich der Zeit unabhängig. P tief 1 ist gleich dem Zinsfaktor r, und für die riskanten Chancen gilt 0 kleiner oder gleich P tief i kleiner als unendlich.
+- Die No-easy-money-Bedingung fordert, dass für jede endliche, nicht identisch verschwindende Position, die nicht leerverkaufbare Titel nicht negativ hält, die Wahrscheinlichkeit eines Ergebnisses unter dem Zins strikt positiv ist.
+- Assets sind nach Morgenstern Zufallsvariablen, keine Zahlen. Vergleiche laufen über den erwarteten Nutzen dieser Zufallsvariablen.
+- Für abzählbar viele oder einen separablen metrisierbaren Raum von Anlagemöglichkeiten bleibt w*(Q) nichtnegativ und unterhalbstetig, sobald ein Referenzportfolio existiert, das auf jeder nicht identisch verschwindenden Renditefunktion strikt positiv ist. Sind der Raum kompakt und die Renditefunktionen stetig und gleichmäßig beschränkt, gelten zusätzlich Beschränktheit, Stetigkeit, messbare Auswahl und ein abgeschlossener Graph.
 
 ## Anwendung im Trading
 
@@ -956,6 +1062,15 @@ aktualisiert: 2026-12-13
 - Für Normalverteilung und Student-t mit 3 Freiheitsgraden ist der Median der sinnvolle Konditionierungspunkt. Über dem 60. Perzentil, und symmetrisch unter dem 40., ist die erwartete Preisänderung kleiner als über dem Median. Für seriell korrelierte Reihen wird erwartet, dass das nicht so bleibt.
 - Das Normal-inverse-Gamma-Beispiel für sequenziell unstrukturierte Varianzen liefert 0,21 offenbarte und 0,26 reine Reversion je Tag.
 - Der AR(1) mit r gleich 0,71 hat normalverteilte Störungen. Die theoretische offenbarte Reversion aus der empirischen Randverteilung, 592, ignoriert die serielle Struktur und ist fast doppelt so hoch wie der tatsächliche Wert 315.
+- Im Zahlenbeispiel nimmt der riskante Aufzinsungsfaktor die Werte 0,96 und 1,17 jeweils mit Wahrscheinlichkeit 0,5 an, bei r gleich 1,06.
+- Die geschlossene Lösung von Phelps setzt eine Gleichheit voraus, die nur bei degenerierter Verteilung des Aufzinsungsfaktors oder bei Nichtkapitaleinkommen null gilt. Ist die Verteilung nicht degeneriert und das Einkommen positiv, scheint keine analytische Lösung zu existieren.
+- Im Gegenbeispiel ist der Aufzinsungsfaktor der einzigen riskanten Chance 0 oder 13, jeweils mit Wahrscheinlichkeit 1/2, der Zinsfaktor ist 1, und der Endnutzen ist (x plus d) hoch 1/2 mit d größer als null.
+- Unter Kreditaufnahme in diesem Beispiel ist das Endvermögen mit Wahrscheinlichkeit 1/2 gleich ein Halb mal (Kapital minus d) und mit Wahrscheinlichkeit 1/2 gleich 2 mal Kapital plus d. Der erste Ausgang ist genau dann negativ, wenn Kredit aufgenommen wurde.
+- In Fall I spricht die Linearität der Normalplots für Lognormalität. Die Strategie mit etwa 0,84-Kelly schneidet die anderen sehr früh und vergrößert ihren Vorteil. Die Verlustchance ist klein.
+- In Fall II sind die Normalplots auf der Oberseite nahezu linear, die Unterseite ist außer bei 0,52-Kelly viel extremer als lognormal. Für die gehebelten Strategien gilt die Lognormalität nicht. Negative Werte werden mit dem vorzeichenbehafteten Logarithmus dargestellt.
+- Die fünf Wetten sind unabhängig, mit den angegebenen Gewinn- und Auswahlwahrscheinlichkeiten. Fall I zieht die Auszahlung gleichverteilt aus dem Intervall von 0,75 bis 1,50. Fall II nutzt die Gauß-Annahme mit den Parametern von Siegel für Aktien und eine T-Bill-Rendite ohne Streuung.
+- Die empirische gemeinsame Verteilung der letzten n Perioden dient als Schätzung und kann mit Stein-Schätzern (Jorion 1985, 1986, 1991; Grauer und Hakansson 1995) oder einem Inflationsadapter (Hakansson 1989) verändert werden.
+- Blackjack wird als Bernoulli-Versuch mit Erfolgswahrscheinlichkeit 0,51 angenähert. Lotto hat typische erwartete Auszahlungen von 40 bis 50 Prozent. Ein Rennen mit zehn Pferden hat 120 mögliche Show-Ausgänge.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Serial Correlation
@@ -244,6 +244,24 @@ aktualisiert: 2026-12-13
 - Das gilt für normale und bivariate Student-t-Variablen, nicht allgemein; bei r gegen 1 bricht der Satz zusammen.
 - a hoch minus 1 plus r, gleich der Wurzel aus (1 minus r zum Quadrat) plus r, hat das Maximum Wurzel 2 bei r gleich der Wurzel aus 1/2.
 - Bei Volatilitätsschüben sind die Varianzen seriell korreliert statt täglich unabhängig; die 75-Prozent-Regel gilt trotzdem exakt.
+- Hakansson (1971), On Optimal Myopic Portfolio Policies, with and without Serial Correlation of Yields: Logarithmischer Nutzen erzeugt Myopie für allgemeine Renditeverteilungen. Für Potenznutzenfunktionen braucht Myopie die Unabhängigkeit der Renditen von Periode zu Periode.
+- Bei seriell korrelierten Renditen ist die optimale Investitionspolitik myopisch nur für den logarithmischen Nutzen des Endvermögens. Potenznutzen, negativ-exponentieller Nutzen und log(x plus μ) mit μ ungleich null sind es nicht, wenn die Zinsen positiv und zustandsabhängig sind.
+- Das Modell fasst die serielle Abhängigkeit als Markov-Prozess von Zuständen der Ökonomie. Zins, Anlagemenge und Aufzinsungsfaktoren sind zustandsabhängig, die Übergangswahrscheinlichkeiten bilden je Periode eine Verteilung, und die gemeinsamen Verteilungen der Ausgänge sind über die Perioden unabhängig.
+- Für den Endnutzen x hoch 1/2 bestätigt sich Mossins Myopie-Resultat nur, wenn jede Periode genau einen Zustand hat, die Renditen also statistisch unabhängig sind. Bei mehreren Zuständen verletzt schon die induzierte Nutzenfunktion eine Periode vor dem Horizont die Bedingung einer positiven linearen Transformation, weil die Maxima der Folgezustände sich unterscheiden.
+- Die Maximierung des erwarteten Logarithmus des Periodenendkapitals maximiert die erwartete Kapitalwachstumsrate auch bei serieller Korrelation. Hakansson und Liu leiten dazu ein Separationstheorem her: die optimale Investitionsfolge hängt nicht von der Folge der Vermögensniveaus ab, und die Myopie bleibt bei zeitlicher Abhängigkeit erhalten.
+- Die scheinbare serielle Korrelation der Renditen und die Schwierigkeit, künftige Renditen zu schätzen, machen diese Myopie des Logarithmus praktisch gewichtig.
+- Algoet und Cover verallgemeinern 1988 Breimans Resultate von unabhängigen identisch verteilten Renditen auf beliebige abhängige Renditeverteilungen. Den bedingten erwarteten Logarithmus in jeder Periode t gegeben die Information bis t zu maximieren, maximiert die asymptotische Wachstumsrate für beliebige Assetrenditen.
+- Der zeitliche Mittelwert des Logvermögens konvergiert in jedem ergodischen Markt mit Wahrscheinlichkeit 1 gegen eine Konstante. Das ist der Rahmen, in dem die bedingte Log-Strategie asymptotisch optimal ist.
+- Hakansson und Liu zeigen, dass die optimale Investitionsfolge auch bei stochastisch über die Zeit abhängigen Renditen unabhängig von der Folge der Vermögensniveaus ist und dass die Myopie bei dieser zeitlichen Abhängigkeit erhalten bleibt.
+- Finkelstein und Whitley übertragen 1981 Breimans Sätze auf beliebige unabhängige identisch verteilte Zufallsvariablen mit endlichem Erwartungswert, nicht nur auf diskrete. Für nicht unabhängige Assets verweisen die Herausgeber auf Algoet und Cover 1988 und Thorp 2006.
+- Das universelle Portfolio benutzt nur die vergangenen Renditen bis zur laufenden Periode und setzt keine Annahme über die Abhängigkeit der künftigen Renditen voraus.
+- Für die Logrenditen vieler Aktienportfolios gibt es wenig Evidenz serieller Korrelation, und die vorhandene Evidenz findet niedrige serielle Korrelation.
+- Deshalb bringt ein effizienter Schätzer der kovarianzstationären gaußschen Rate Function wenig, zum Beispiel ein Newey-West-Schätzer ihres Nenners.
+- Die beiden Grenzwertbedingungen des Satzes von Gartner-Ellis gelten für eine breite Klasse unabhängiger und auch abhängiger Prozesse, mit denen die Partialsumme der Logrenditedifferenz zum Benchmark modelliert wird, einschließlich des IID-Bernoulli-Beispiels.
+- Ergodische Prozesse, die nicht IID sind, haben begrenzende unendliche Zeitmittel, die anders zu bezeichnen wären als E[log Rp].
+- Lo zeigt 2002, dass Sharpe-Ratios bei nicht unabhängig und identisch verteilten Renditen vorsichtig zu schätzen sind; für abhängige, aber stationäre Renditen leitet er eine Korrektur her, die künstlich hohe Werte mit der seriellen Korrelation der Renditen nach unten berichtigt.
+- Das geometrische Mittel mildert autokorrelierte und zeitvariable Mittel und weitere statistische Eigenschaften von Renditen, die nicht unabhängig und identisch verteilt sind.
+- Durch die Glättung übersteigen die Sharpe Ratios aus Jahresdaten gewöhnlich die aus Quartalsdaten und diese die aus Monatsdaten.
 
 ## Funktionsweise
 
@@ -320,6 +338,7 @@ aktualisiert: 2026-12-13
 
 ## Unterschiedliche Quellenpositionen
 
+- Mossin schließt, Logarithmus und Potenzfunktionen induzierten vollständig myopische Nutzen, lineare Risikotoleranz tue das bei Zins null vollständig und bei positivem Zins teilweise, und all das gelte mit und ohne serielle Korrelation. Hakansson zeigt, dass die Aussagen zur linearen Risikotoleranz selbst bei serieller Unabhängigkeit nur stark eingeschränkt gelten, und dass bei Abhängigkeit nur der Logarithmus myopisch ist. Leland kommt außer bei der letzten Behauptung zu denselben Schlüssen wie Mossin.
 
 ## Eigene Erkenntnisse
 

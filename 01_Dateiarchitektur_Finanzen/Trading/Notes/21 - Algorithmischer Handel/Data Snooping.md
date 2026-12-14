@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Data Snooping
@@ -289,6 +289,10 @@ aktualisiert: 2026-12-13
 - Jede zusätzliche Bedingung verkleinert die Stichprobe; eine Frage mit Monat, Gold und Anleihen zugleich kann über viele Jahre nur etwa drei Treffer liefern und lässt sich kaum verallgemeinern.
 - Muster mit mindestens 20 Vorkommen im Lookback verdienen die größte Aufmerksamkeit; kleines N sieht er sich gelegentlich nur an, um zu prüfen, ob der aktuelle Markt historisch ungewöhnlich ist.
 - Die einfachsten Muster sind tendenziell die robustesten.
+- Systeme, die funktioniert haben, können ganz oder teilweise auf Data Mining beruhen, sodass der wahre Drift wesentlich unter dem geschätzten liegt.
+- Systeme, die tragen, ziehen Kapital an, und das drückt außergewöhnliche Drifts in Richtung der Durchschnittswerte; die Drift nach unten macht einen geschätzten Drift über dem wahren wahrscheinlich.
+- Die Tabelle der XYZ-Schätzer stammt aus einem Abschnitt des größten Bullenmarkts 1982 bis 1997; die Mittel dürften die nahe Zukunft überschätzen, weil Renditen zum Mittel zurückkehren.
+- Die Stichprobe ist notwendigerweise kurz, weil sie durch die verfügbare BioTime-Historie begrenzt ist, und das erhöht die Unsicherheit der Punktschätzer.
 
 ## Funktionsweise
 

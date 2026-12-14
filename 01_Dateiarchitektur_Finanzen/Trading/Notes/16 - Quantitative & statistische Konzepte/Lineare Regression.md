@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Lineare Regression
@@ -238,6 +238,31 @@ aktualisiert: 2026-12-13
 - Stimmt die Richtung in (50 plus ε) Prozent der Fälle, ist der Nettogewinn 2ε Prozent der Wetten; bei 51 Prozent sind das 2 Nettogewinner je 100 Wetten, und diese müssen die Kosten aller 100 Wetten decken, nicht die durchschnittlichen Kosten einer Wette.
 - Ein AR(1) für Wochenrenditen prognostiziert die Höhe der nächsten Woche ausdrücklich als Bruchteil der letzten Woche; Prognosen kleiner als die Handelskosten werden verworfen, und im Durchschnitt liegt die erwartete Rendite der behaltenen Menge über den Kosten.
 - Im Modell der defaktorisierten Renditen wird die k-Tage-Summe bis Tag t auf die q unmittelbar vor dem Summenfenster liegenden Tageswerte regressiert, mit Koeffizienten, die über alle Aktien gemeinsam sind.
+- Die Steigungen der Regression der Aktienrendite auf die Marktrendite können sich stark unterscheiden, obwohl beide Aktien die Growth-Optimum-Bedingung gleicher erwarteter Strahlsteigungen erfüllen und jede Rendite funktional vollkommen am Markt hängt.
+- Die vergleichenden Tests regressieren die mittlere Rendite im Querschnitt auf die Growth-Optimum-Risikoprämie und getrennt auf die Sharpe-Lintner-Prämie. Theoretisch sind Achsenabschnitt gleich risikofreiem Satz und Steigung gleich 1.
+- Fehler in den erklärenden Risikoprämien verzerren die Steigung gegen null. Die Aktien werden deshalb nach dem Risiko des Vorjahres in Portfolios gelegt, und Rendite wie Risiko des Portfolios kommen aus dem Folgejahr.
+- log(1 plus Portfoliorendite) ist ungefähr gleich der Rendite minus der Hälfte ihres Quadrats, solange die Portfoliorendite je Periode unter 100 Prozent und über minus 100 Prozent bleibt. Unter dieser Näherung sind Growth-Optimum und Sharpe-Lintner identisch.
+- Young und Trent zeigen 1969, dass das geometrische Mittel der Portfoliorenditen eng durch Funktionen von arithmetischem Mittel und Varianz approximiert wird. Diese Approximationen brauchen geringe Schiefe und entsprechen der Taylor-Reihe von log(1 plus R), abgebrochen nach zwei Gliedern.
+- Die operative Näherung wurde an Exhibition Park für ein Startvermögen von 2.500 Dollar kalibriert und muss für jede Bahn und jedes Startvermögen neu kalibriert werden.
+- Die erwartete Rendite einer 1-Dollar-Place-Wette auf i* ist näherungsweise 0,39445 plus 0,51338 mal (Wi*/W) geteilt durch (Pi*/P), mit R² gleich 0,776.
+- Liegt diese erwartete Rendite bei mindestens 1,20, nähert eine weitere Regression mit R² gleich 0,954 den optimalen Place-Einsatz an.
+- Die erwartete Rendite einer 1-Dollar-Show-Wette auf j* ist näherungsweise 0,64514 plus 0,32806 mal (Wj*/W) geteilt durch (Sj*/S), mit R² gleich 0,650.
+- Die Näherung nutzt acht Eingaben: das Vermögen, Wi*, Pi*, Wj*, Sj*, W, P und S, und sie unterstellt, dass nur i* zum Place und j* zum Show gesetzt wird.
+- Das exakte Eintippen aller Daten dauert mehr als eine Minute; brauchbar sind deshalb Näherungen mit wenigen Eingaben, etwa die Tabellenregeln von King oder diese Regressionen.
+- Alle Koeffizienten der Gleichungen (7) bis (10) sind auf einem Niveau von höchstens 0,05 signifikant.
+- Liegt die erwartete Show-Rendite bei mindestens 1,20, ist der näherungsweise optimale Show-Einsatz minus 660,97 minus 867,69 mal qj* plus 0,25933 mal qj* mal S plus 3715,2 mal qj* zum Quadrat minus 0,19572 mal Sj* plus 77,014 mal dem Logarithmus des Vermögens, mit R² gleich 0,970.
+- Eingabe und Ausführung dieser Gleichungen auf einem programmierbaren Taschenrechner dauern etwa 35 Sekunden.
+- Von 17 Place-Wetten mit wahrer erwarteter Rendite mindestens 1,20 übersieht die Regression 2; sie wählt zusätzlich 14 Pferde mit wahrer Rendite unter 1,20, meist nahe 1,20 und Favoriten.
+- Von 94 Show-Wetten mit wahrer erwarteter Rendite mindestens 1,20 übersieht die Regression 8 und wählt zusätzlich 59 Pferde darunter.
+- Die Place-Erwartungswertregression für Q gleich 0,829 lautet 0,319 plus 0,559 mal dem Verhältnis (Wi/W) zu (Pi/P) und wurde für den Bereich ab 1,10 neu geschätzt.
+- Die Ableitung der Place-Erwartung nach Q, regressiert auf qi, ist 2,22 minus 1,29 qi mit R² 0,86 und Standardfehler 0,055; für Show ist sie 3,60 minus 2,13 qi mit R² 0,565 und Standardfehler 0,198.
+- Die Einsatzanpassung an Q regressiert die Änderung je 0,01 von Q auf den kalibrierten Einsatz und das Vermögen; Pi und P beziehungsweise Si und S sind insignifikant, der Einsatz und das Vermögen sind hoch signifikant.
+- Die Place-Korrektur einer Coupled Entry ist 0,867 mal WI/W minus 0,857 mal PI/P mit R² 0,996 und Standardfehler 0,00267, geschätzt auf Fällen mit erwarteter Rendite mindestens 1,16.
+- Neunzehn getrennte Einsatzregressionen decken Vermögens- und Poolstufen ab; Zwischenwerte entstehen als konvexe Kombinationen.
+- Die Platzierungswahrscheinlichkeit bei 5 bis 7 Pferden ist 0,0667 plus 2,37 q minus 1,61 q zum Quadrat minus 0,0097 n, R² gleich 0,991.
+- Bei 8 bis 15 Pferden ist sie 0,0665 plus 3,44 q minus 3,47 q zum Quadrat minus 0,0049 n, R² gleich 0,993.
+- Bei 16 oder mehr Pferden ist sie 0,0371 plus 4,47 q minus 6,29 q zum Quadrat minus 0,00164 n, R² gleich 0,998.
+- Die drei Gleichungen wurden an den Aqueduct-Daten 1981/82 geschätzt und gelten für q bis 0,6, bis 0,45 beziehungsweise bis 0,3.
 
 ## Funktionsweise
 
@@ -371,6 +396,11 @@ aktualisiert: 2026-12-13
 - Der Code regressiert dz auf die Abweichung des vorigen Spreads von dessen Mittel und setzt die Halbwertszeit auf minus log(2) geteilt durch den Regressionskoeffizienten. Für GLD gegen GDX ergibt das 10,0037.
 - In der Hauptkomponenten-Strategie kommen die Faktorrenditen b aus einer Regression der letzten Spalte der mittelwertbereinigten Renditen auf die Exposure-Matrix X.
 - Die erwartete Rendite der nächsten Periode, wenn die Faktorrenditen konstant bleiben, ist die durchschnittliche Rendite plus X mal b.
+- Das Regressionsmodell setzt die Asset-Rendite als lineare Funktion der Währungsrendite an: R_A gleich β(R_A, R_Y) mal R_Y.
+- Daraus folgt, dass das negative Beta die Minimum-Varianz-Hedge-Ratio der Fremdwährungsposition ist, wenn die Zustandsvariable ein Wechselkurs ist.
+- Das Portfolio-Beta ist die gewichtete Summe der Einzelbetas: β(R_A, R_Yi) gleich Summe w_i mal β(R_i, R_Yi).
+- Die Anteile des Hedge-Portfolios entstehen, indem die Anteile des Asset-Portfolios mit dem Regressionskoeffizienten β_AY multipliziert werden.
+- Gleichung (16) lässt sich nicht analytisch nach w auflösen, weil die rechte Seite selbst von der Allokation w abhängt; es werden numerische Lösungen verwendet.
 
 ## Voraussetzungen
 
@@ -425,6 +455,8 @@ aktualisiert: 2026-12-13
 - Betas kleiner Portfolios und einzelner Wertpapiere über kurze Zeiträume können hoch instabil sein. Für Betas großer Portfolios über lange Haltedauern gibt es Hinweise auf angemessene Stabilität.
 - Eine der wenigen gültigen Anwendungen dieses Regressionskoeffizienten ist ein Risiko-Rendite-Maß für große Portfolios. Beta ist bestenfalls ein Surrogat des Risikomaßes und kein Indikator künftiger Renditen.
 - Werden die Koeffizienten einer linearen Regression zweier Preisreihen aus dem gesamten Datensatz genommen und damit die täglichen Handelssignale bestimmt, ist Look-ahead Bias eingeführt.
+- Kassoufs Regression normaler Preiskurven für Warrants hat große systematische Fehler, weil die Regressionstechnik stark verzerrt ist, und der mittlere quadratische Fehler der Anpassung ist groß. Als Prediktor von Warrantpreisen ist das Modell in der Praxis nicht sicher.
+- In der ökonomischen Fassung von 1969 ist die Varianz der Residuen 0,248, also eine Standardabweichung von etwa 0,50 im normalisierten Warrantpreis y, bei einem Standardfehler von etwa 0,34. Die Mitte von y reicht nur von 0 bis 0,5.
 
 ## Beispiele
 
@@ -518,6 +550,8 @@ aktualisiert: 2026-12-13
 - Im GLD-GDX-Beispiel wird die Regression nur auf dem Trainingsset gerechnet, den ersten 252 gemeinsamen Handelstagen. Das Beta ist die Hedge Ratio. Der Spread ist GLD minus dieses Beta mal GDX.
 - Mittel und Standardabweichung des Spreads für den Z-Score stammen ebenfalls nur aus dem Trainingsset.
 - Die Regression nutzt die Funktion ols aus einem freien Paket von spatialeconometrics.com.
+- Die beste lineare Anpassung von W an S liefert einen Hedge, dessen Standardabweichung ungefähr (1 minus 0,99) hoch 1/2 gleich 0,1 beträgt. Der tatsächlich gewählte Mix maximiert dagegen E log(1 plus f tief S mal S plus f tief W mal W) und wird nicht aus dieser linearen Anpassung allein abgelesen.
+- Die R-Quadrat der Querschnitte mit Einzelaktien liegen bei etwa 0,05. In den 20 Portfolios des Jahres 1965/66 steigen sie auf 0,940 und 0,951, die Steigungen auf 1,85 und 1,83. Über sechs Jahre bleiben die beiden Regressionen praktisch deckungsgleich: die Steigungen unterscheiden sich höchstens um 0,02.
 
 ## Unterschiedliche Quellenpositionen
 

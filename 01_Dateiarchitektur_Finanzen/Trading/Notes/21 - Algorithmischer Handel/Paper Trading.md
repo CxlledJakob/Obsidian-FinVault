@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Paper Trading
@@ -51,6 +51,10 @@ aktualisiert: 2026-12-13
 - Die Simulation erlaubt dem Anfänger, sich auf die Mechanik des Handels und das Erkennen von Mustern zu konzentrieren, ohne das Startkapital zu gefährden.
 - Wer im simulierten Handel nicht erfolgreich sein kann, wird es nicht sein, wenn diese psychologischen Drücke dazukommen.
 - Mit Simulationsplattformen, wie in Enhancing Trader Performance besprochen, lassen sich Strategien realistisch testen und ein Gefühl für Märkte gewinnen, ohne Geld zu riskieren.
+- Im Sommer 1980 an Exhibition Park wurde nicht wirklich gesetzt; die Einsätze wurden zwei Minuten vor Schluss berechnet, und die Rendite wurde auf den Enddaten bewertet.
+- Bei angenommenen 2.500 Dollar Startvermögen ergeben 22 solcher Wetten ein Endvermögen von 3.716 Dollar und 1.216 Dollar Gewinn.
+- Die zwei Minuten Vorlauf lassen 1,5 Minuten zum Platzieren und damit mehr Zeit als die reine Rechen- und Platzierdauer.
+- Viele Wetten, die zwei Minuten vor Schluss Systemwetten waren, waren es am Ende nicht mehr.
 
 ## Funktionsweise
 

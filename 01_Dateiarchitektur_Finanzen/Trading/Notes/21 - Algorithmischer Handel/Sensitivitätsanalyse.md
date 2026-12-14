@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Sensitivitätsanalyse
@@ -95,6 +95,66 @@ aktualisiert: 2026-12-13
 - Die Empfindlichkeit dieser Steigungsschätzung ist größer bei längerem Fenster, wenn der zugrunde liegende Trend außer am betrachteten Punkt konstant ist.
 - Der Anfangsvorteil des Cuscore mit bekannten Steigungen vor und nach der Änderung gegenüber dem Standard-Cuscore wächst mit dem Größenverhältnis der beiden Steigungen und mit der Dauer vor der Änderung.
 - Welche operative Variante praktisch dominiert, der Cuscore mit lokalem Mittel oder der mit lokal geschätzter Steigung, hängt von der Dynamik der Katastrophen und der Vorperioden ab.
+- Die Sensitivitätsmatrix J(b) eines Marktes ist die (m − 1) × (m − 1)-Matrix mit Einträgen ∫ (X_i − X_m)(X_j − X_m) / (b′x)^2 dF(x). J* = J(b*) am log-optimalen Portfolio, und diese Einträge sind die negativen zweiten Ableitungen von W nach den ersten m − 1 Gewichten, wobei das letzte Gewicht 1 minus deren Summe ist.
+- J* ist nichtnegativ definit und positiv definit, sobald alle Aktien strikt aktiv sind.
+- Für zwei Aktien ist J_n = (1/n) Σ_i (x_{i1} − x_{i2})^2 / (b*_n x_{i1} + (1 − b*_n) x_{i2})^2 gleich −W_n''(b*_n). Das ist die Krümmung von ln S_n(b) am Maximum. Sie ist höchstens 0 und strikt negativ, wenn das Maximum im offenen Intervall liegt und die beiden Aktien an mindestens einem Tag verschiedene Preisverhältnisse haben.
+- Die relative Spannweite ist T_n = 2^{1/3} (max |x_ij| / min |x_ij| − 1), wobei Minimum und Maximum über alle Tage und beide Aktien laufen.
+- Satz 5.1 besagt grob S_n/S* ≳ √(2π/(n J_n)). Das universelle Vermögen liegt damit innerhalb eines Faktors C n^{−1/2} des Zielvermögens. Die Schranke gilt für jedes n und jede Kursfolge. Jede zusätzliche Aktie kostet einen weiteren Faktor der Ordnung n^{−1/2}.
+- Satz 5.2: Gelten entlang einer Teilfolge δ ≤ b*_n ≤ 1 − δ, T_n ≤ T < ∞ und J_n ≥ J > 0, dann bleibt √(n) S_n/S* von der Ordnung mindestens √(2π/J). Im Beweis wird die Schlupfgröße ε_n = n^{−1/4} gesetzt.
+- Satz 5.3 zeigt die Schärfe dieser Ordnung. Konvergiert W_n gegen ein strikt konkaves W mit beschränkter dritter Ableitung und Maximum im offenen Intervall, liefert die Laplacesche Integrationsmethode entlang der Teilfolge die asymptotische Gleichheit mit √(2π/(n J_n)).
+- Satz 6.1 überträgt das auf m Assets: unter Kursen in [a, c]^m, strikter Konkavität, beschränkten dritten partiellen Ableitungen, innerem Maximum, aktiven Aktien und vollem Rang gilt S_n/S* ∼ (2π/n)^{(m−1)/2} (m − 1)! / |J*|^{1/2}.
+- Voller Rang bedeutet, dass die Kursvektoren x_1, …, x_n den R^m aufspannen. Das trifft bei beobachteten Märkten meist zu, sobald n etwas größer als m ist. Dass alle Aktien aktiv sind, scheitert dagegen oft, wenn einzelne Aktien dominiert werden.
+- Die Wirkung von Eingabefehlern wird am prozentualen Cash-Equivalent-Verlust gemessen: CEL = (CE des optimalen Portfolios minus CE des suboptimalen Portfolios) geteilt durch CE des optimalen Portfolios. Der Cash Equivalent ist der sichere Geldbetrag mit demselben Nutzen wie das riskante Portfolio.
+- Die Daten sind Monatsbeobachtungen von Januar 1980 bis Dezember 1989 für zehn zufällig gewählte DJIA-Titel aus CRSP. Allied-Signal wurde wegen fehlender Daten vor 1985 gestrichen. Jeder der übrigen 29 Titel hatte dieselbe Auswahlwahrscheinlichkeit.
+- Historische Mittel, Varianzen und Kovarianzen werden als wahre Parameter behandelt. Das Basisportfolio wird bei Risikotoleranz 50 berechnet, entsprechend a = 0,04. Die Resultate gelten für historische Eingaben und für Eingaben aus einem Prognosemodell, solange die Eingaben Fehler haben.
+- Mittelwertfehler ersetzen den wahren Mittelwert μ_i durch μ_i mal (1 + k z_i), wobei z_i standardnormal ist. k läuft von 0,05 bis 0,20 in Schritten von 0,05. Varianzen und Kovarianzen bleiben unverändert. Je k werden 100 Ziehungen neuer z-Werte gerechnet.
+- Varianzfehler ersetzen σ_ii durch σ_ii mal (1 + k z_i) und lassen Mittel und Kovarianzen unverändert. Kovarianzfehler ersetzen σ_ij für i ungleich j durch σ_ij + k z_ij und lassen Mittel und Varianzen unverändert. Dieselbe Prozedur wird für die Risikotoleranzen 25 und 75 wiederholt.
+- Bei Risikotoleranz 50 betragen die mittleren prozentualen Cash-Equivalent-Verluste durch Mittelwertfehler 0,66, 2,45, 5,12 und 10,16 für k gleich 0,05, 0,10, 0,15 und 0,20.
+- Die mittleren prozentualen Verluste durch Varianzfehler sind bei derselben Toleranz 0,05, 0,22, 0,55 und 0,90, die durch Kovarianzfehler 0,02, 0,11, 0,27 und 0,47, jeweils für k gleich 0,05, 0,10, 0,15 und 0,20.
+- Für k = 0,10 und Risikotoleranz 50 liegt der Verlust durch Mittelwertfehler im Mittel bei 2,45 Prozent, mindestens bei 0,01 und höchstens bei 15,61. Durch Varianzfehler liegt er im Mittel bei 0,22 und höchstens bei 1,39, durch Kovarianzfehler im Mittel bei 0,11 und höchstens bei 0,66.
+- Die Bedeutung von Schätzfehlern in Mittelwerten, Varianzen und Kovarianzen verhält sich beim Cash-Equivalent des Endvermögens etwa wie 20 zu 2 zu 1 (Chopra und Ziemba 1993, aufbauend auf Kallberg und Ziemba 1981 und 1984).
+- Bei Risikotoleranz 25 betragen die Verhältnisse der Certainty-Equivalent-Verluste 5,38 für Mittelwert- gegen Kovarianzfehler, 3,22 für Mittelwert- gegen Varianzfehler und 1,67 für Varianz- gegen Kovarianzfehler. Bei Toleranz 50 sind es 22,50, 10,98 und 2,05, bei Toleranz 75 sind es 56,84, 21,42 und 2,68.
+- Die Risikotoleranz ist der Kehrwert der Arrow-Pratt-Risikoaversion. Je niedriger die Risikoaversion, desto größer die relativen Verluste aus falschen Mittelwerten. Beim Logarithmus ist die Risikoaversion 1 durch w, nahe null, daher sind die Einsätze besonders empfindlich und zur Sicherheit zu verkleinern.
+- Der mittlere prozentuale Cash-Equivalent-Verlust steigt mit der Fehlergröße deutlich stärker für falsche Mittelwerte als für falsche Varianzen und Kovarianzen. Die dargestellte Fehlergröße reicht von 0 bis 0,20.
+- Der durchschnittliche monatliche Portfolioumschlag reagiert stärker auf prozentuale Änderungen der Mittelwerte als auf Änderungen der Varianzen und Kovarianzen. Der Abstand ist viel kleiner als bei der Wertentwicklung (Chopra 1993). Die dargestellten Änderungen reichen bis 50 Prozent.
+- Die Zeit bis zur Dominanz ist hoch empfindlich gegen die Volatilität. Dieselbe Mitteldifferenz von 10 Prozentpunkten führt bei gleichen Volatilitäten von 10 Prozent in fünf Jahren zu 95 Prozent Konfidenz und bei 20 gegen 10 Prozent Volatilität erst in 157 Jahren.
+- Die Zuordnung zwischen Potenznutzen und Kelly-Anteil ist nur für lognormale Anlagen exakt. Bei Stutzer ist der Risikoaversionsparameter ein Ergebnis des Chancenprofils und nicht vorgegeben.
+- Hausch und Ziemba untersuchen die Wirkung von Track Take und Breakage, dem Abrunden zum Beispiel von 2,25 und 2,18 auf 2,20 oder 2,10, also auf den nächsten Zehn-Cent-Schritt je 2-Dollar- oder 1-Dollar-Wette.
+- Die Gleichungen von 1985 geben die optimalen Einsätze für variierendes Startvermögen und variierende Poolgröße an.
+- Positive Gewinne setzen in Santa Anita schon bei einer erwarteten Rendite von 1,16 an, in Exhibition Park erst ab 1,20.
+- Die Zehn-Cent-Rundung aus der Zielfunktion wegzulassen, erhält die Differenzierbarkeit und kostet wenig Genauigkeit; sie einzubauen verkompliziert die Lösung stark.
+- Eine Korrektur der Schwanzverzerrung verschiebt die Schwelle 1,16 beispielhaft auf 1,14.
+- Grauer und Hakansson variieren den Nutzenparameter über positive Potenzen und negative Potenzen bis minus 75 und vergleichen gehebelte und ungehebelte Fälle mit und ohne Small Stocks bei vierteljährlicher und jährlicher Revision.
+- Berechnet wird auch, wie viele Spieler das System gleichzeitig nutzen können, bevor der Markt effizient wird.
+- In Aqueduct 1981/82, 43 Tage vom 27. Dezember 1981 bis 27. März 1982, 3.470 Pferde in 380 Rennen, und bei 2.500 Dollar Startvermögen sowie Schwelle 1,14 endet das Vermögen bei Takes von 14, 15 und 17 Prozent bei 7.090, 6.292 und 5.058 Dollar.
+- Der Anstieg des Takes von 14 auf 15 Prozent senkt den Gewinn um 798 Dollar oder 17,4 Prozent, der Anstieg von 15 auf 17 Prozent um 1.234 Dollar oder 32,5 Prozent; der tatsächliche Take dieser Saison war 15 Prozent, davor 14 und danach 17.
+- Ohne Breakage endet Exhibition Park 1978 bei 2.500 Dollar Start mit 8.319 Dollar, mit 5-Cent-Breakage bei 7.521 Dollar und mit 10-Cent-Breakage bei 6.918 Dollar.
+- 5-Cent-Breakage macht im Mittel 13,7 Prozent der Gewinne aus und 10-Cent-Breakage 24,1 Prozent.
+- Wetter verlieren auf den Systemwetten im Mittel etwa 1,79 Prozent der Auszahlung an 5-Cent-Breakage und 3,14 Prozent an 10-Cent-Breakage.
+- Als Anteil der Auszahlung steigt die Breakage gewöhnlich, wenn die Auszahlung kleiner wird, außer nahe am Rundungspunkt.
+- Die Strategien variieren die Potenz γ von 1 über 0,75, 0,50, 0,25 und 0 bis zu minus 1, minus 2, minus 3, minus 5, minus 7, minus 10, minus 15, minus 20, minus 30, minus 50 und minus 75.
+- Der Fall ohne Hebel nutzt ein Schätzfenster von 40 Quartalen, der Fall mit Hebel eines von 32 Quartalen.
+- Für 1936 bis 1947 ohne Hebel hebt die Aufnahme von Small Stocks das geometrische Mittel der Potenz minus 75 nur von 1,74 auf 2,07 Prozent, das der Potenz 0 von 7,72 auf 15,48 Prozent und das der Potenz 1 von 4,78 auf 14,65 Prozent.
+- Für 1948 bis 1965 ohne Hebel liegen die Potenzen 1 bis 0,25 ohne Small Stocks alle bei 15,67 Prozent geometrischem Mittel und Standardabweichung 14,54; mit Small Stocks liegen sie zwischen 14,03 und 14,83 Prozent bei Standardabweichungen um 17.
+- Der Zinsabstand zwischen Kredit und Anlage reicht von 1,4 Prozent 1935 bis 5,0 Prozent 1981 und verändert damit die Kosten des Hebels über die Zeit.
+- Im Leverage-Fall mit Small Stocks beträgt das geometrische Mittel 1934 bis 1983 bei Power 0 19,13 Prozent, bei Power 1 16,32 Prozent und bei Power −75 4,63 Prozent; die Standardabweichung von ln(1+r) beträgt dabei 28,44, 52,70 und 3,16.
+- Das Hinzufügen von Small Stocks hebt das geometrische Mittel der logarithmischen Strategie 1934 bis 1983 von 14,99 auf 19,13 Prozent und die Standardabweichung von ln(1+r) von 23,59 auf 28,44.
+- Power 1 reagiert 1934 bis 1947 extrem auf das Universum: ohne Small Stocks beträgt das geometrische Mittel −5,86 Prozent, mit Small Stocks 11,57 Prozent.
+- Fehler in Mittel, Varianz und Kovarianz schlagen auf die Portfolioleistung ungefähr im Verhältnis 20 zu 2 zu 1 durch; bei logarithmischer Nutzenfunktion kann der Mittelfehler den Kovarianzfehler um das 100-Fache übersteigen.
+- Die Benchmark null für das Abwärtsrisiko ist bequem und gut interpretierbar; andere Benchmarks sind möglich und in anderen Anwendungen nützlich.
+- Wegen Datenglättung liegen jährliche Sharpe Ratios gewöhnlich über den vierteljährlichen und diese über den monatlichen; die Rangfolge der Fonds bleibt dabei im Wesentlichen erhalten.
+- Der Wechsel von der gewöhnlichen zur symmetrischen Downside-Sharpe hebt nur Berkshire, von 0,773 auf 0,917 bei monatlichen arithmetischen Daten, während Ford, Tiger, S&P 500, Quantum und Windsor fallen.
+- Die erwartete Zeit bis zum Ziel C verlängert sich, sobald f von f* abweicht, weil n(C, f) = (ln C)/g(f) nur bei f* minimal ist.
+- Bei p = 0,51 hat f* = 0,02 nach 10.000 Versuchen gegenüber f = 0,01 und gegenüber f = 0,03 nur einen Vorsprung von etwa 0,5 Standardabweichungen; der Vorsprung skaliert mit der Wurzel aus n und erreicht 1, 2 und 5 Standardabweichungen bei 40.000, 160.000 und 1.000.000 Versuchen.
+- Der Faktor, um den die Dominanz im unabhängigen Vergleich langsamer ist als auf derselben Sequenz, liegt in diesem Nachbarvergleich bei etwa 2,24 beziehungsweise 3,61.
+- Ein Vorteil von 1,1 Prozent gegen 1,0 Prozent braucht bei Einheitswetten etwa zwei Millionen Versuche, bis die Differenz der erwarteten Gewinne eine Standardabweichung erreicht, also etwa 84 Prozent Chance, dass das bessere Spiel vorn liegt.
+- Die Zielwahrscheinlichkeit reagiert auf den Bruch: bei p = 0,51, n = 10.000 und Verdopplung ist die Endwahrscheinlichkeit 0,7947 beim Bruch 0,0117 und 0,7433 beim Kelly-Bruch 0,02.
+- Die Wachstumseinbuße hängt davon ab, welcher Bruch gewählt wird und ob der wahre Drift unter, bei oder über dem Schätzwert liegt. Der Bereich von halbem bis knapp vollem geschätztem Kelly-Bruch hält die Einbuße wahrscheinlich bei höchstens 25 Prozent und das Wachstum positiv.
+- Ein Kreditsatz von 2 Prozentpunkten über r senkt im S&P-Beispiel f* von 2,22 auf 1,33 und das Wachstum von 0,115 auf 0,100.
+- Ein Steuersatz T hebt den Bruch um 1/(1 − T); bei 45 Prozent ist der Faktor 1,82, die Wachstumsrate fällt um r T, die Standardabweichung des Wachstums bleibt unverändert, und die Zeit bis zur Signifikanzschwelle steigt leicht.
+- Mit schwankendem r ist zu erwarten, dass m gegenläufig schwankt; f* und die Wachstumsrate schwanken mit, und der S&P-Anleger muss beide periodisch neu schätzen.
+- Quaifes konservativer Sensitivitätstest mit Preisverwandten Berkshire (1,15, 0,20), BioTime (1,15, 1,0) und S&P 1926 bis 1995 (1,125, 0,204) ergibt die Gewichte 1,65, 0,17, 0,18 und −1,00, Wachstum 0,19 und Standardabweichung 0,30.
+- Für Berkshire 1980 bis 1997 wird eine Standardabweichung von 0,24 berichtet, statt der im Hauptbeispiel angenommenen 0,15.
 
 ## Funktionsweise
 
@@ -139,6 +199,7 @@ aktualisiert: 2026-12-13
 
 - Selbst ergänzt um die Sensitivitätsanalyse lässt das direkte Kursprognoseverfahren der Second Philadelphia zu wünschen übrig. R², die Koeffizienten der partiellen Bestimmung und F-Tests werden nicht mitgegeben.
 - Prognosegleichungen dieser Art sind mit großer Vorsicht zu nutzen. Angemessener, wenn auch schwieriger, ist es, Aktienwerte statt Preise über fundamentale Beziehungen zu projizieren.
+- Gegen Änderungen der Revisionsfrequenz und der Länge des Schätzfensters sind Renditen und Zusammensetzungen nur schwach empfindlich.
 
 ## Beispiele
 

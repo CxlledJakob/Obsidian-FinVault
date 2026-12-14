@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-14
 ---
 
 # Monte-Carlo-Simulation
@@ -190,6 +190,10 @@ aktualisiert: 2026-12-11
 - Bei gegebenem λ und gegebener Schadenverteilung lässt sich die Verteilung der zusammengesetzten Summe simulieren; viele Wiederholungen liefern eine empirische Schätzung nahe der wahren Verteilungsfunktion.
 - Ein Weg für den oberen Rand ist, aggregierte Verluste per Monte Carlo zu simulieren und an den Rand der simulierten Summe eine verallgemeinerte Pareto-Verteilung nach Abschnitt 7.2.2 anzupassen.
 - Genügen die Daten der zusammengesetzten Poisson-Annahme, ist diese GPD-Anpassung bei hohen Quantilen der Normal- und der übersetzten Gamma-Approximation überlegen.
+- Die Schlussfolgerungen der erweiterten Experimente werden mit den Originalergebnissen verglichen. Die Hauptpunkte von Bicksler und Thorp sowie von Ziemba und Hausch werden bestätigt.
+- Ziemba und Hausch simulieren 1.000 Endvermögensprofile aus 700 unabhängigen Wetten, Startkapital 1.000 Dollar, Gewinnwahrscheinlichkeiten 0,19 bis 0,57, durchweg Erwartungswert 1,14 Dollar je gesetztem Dollar, Quoten 1 zu 1 bis 5 zu 1.
+- Der Log-Wetter erreicht in 16,6 Prozent der Läufe mehr als das 100-Fache und in 30,2 Prozent mehr als das 50-Fache des Starts; Half-Kelly hat solche Ausgänge fast nicht.
+- Das simulierte Minimum ist 18 Dollar bei Full-Kelly und 145 Dollar bei Half-Kelly; die Mittel sind 48.135 und 13.069 Dollar, die Mediane 17.269 und 8.043 Dollar.
 
 ## Funktionsweise
 
@@ -320,6 +324,12 @@ aktualisiert: 2026-12-11
 - Gegeben N(t) = k haben die Eintrittszeiten dieselbe Verteilung wie die geordnete Stichprobe von k unabhängigen, auf [0, t] gleichverteilten Zufallsvariablen. Die bedingte gemeinsame Dichte ist k! geteilt durch t hoch k auf 0 < t1 < … < tk < t.
 - Einen gemischten Poisson-Pfad simuliert man, indem zuerst eine Realisierung der zufälligen Intensität gezogen und danach ein homogener Poisson-Pfad mit dieser Rate erzeugt. Eine einzelne Realisierung ist statistisch nicht von einem homogenen Poisson-Pfad zu unterscheiden; erst viele Wiederholungen zeigen die andere Streuung.
 - Ein inhomogener Poisson-Prozess mit beschränkter Intensität λ(s) ≤ c entsteht durch Ausdünnen eines homogenen Poisson-Prozesses der Rate c: jeder Punkt wird unabhängig von den anderen mit Wahrscheinlichkeit 1 − λ(Ti)/c gelöscht.
+- Drei einfache Anlagesituationen simulieren Kelly und anteiliges Kelly über mittlere Horizonte mit vielen Szenarien und erweitern Bicksler und Thorp (1973) sowie Ziemba und Hausch (1986) auf mehr Szenarien und Entscheidungsperioden.
+- Der Ziemba-Hausch-Vergleich nutzt 700 Entscheidungspunkte und 2000 Szenarien bei 1000 Dollar Startvermögen und die Anteile voll, 3/4, 1/2, 1/4 und 1/8. Berichtet werden Maximum, Mittelwert, Minimum, Standardabweichung, Schiefe, Exzess-Kurtosis und die Zahl der Szenarien über den Schwellen 50, 100, 500, 1000, 10000, 100000 und 1 Million Dollar.
+- Ein zweiter Ziemba-Hausch-Lauf verwendet 3000 Szenarien und T = 40 mit Anteilen von 0,25-Kelly bis 1,75-Kelly. Bicksler und Thorp nutzten 10 und 20 Jahresperioden und 50 Szenarien. Hier sind es 40 Jahresperioden und 3000 Szenarien in beiden Fällen.
+- Jede der fünf unabhängigen Wetten setzt 1 Dollar und verliert ihn mit Wahrscheinlichkeit 1 minus p oder gewinnt das Quote-plus-eins-Fache mit Wahrscheinlichkeit p. Alle haben den Erwartungswert 1,14. Die Auswahlwahrscheinlichkeiten in der Simulation sind 0,1, 0,3, 0,3, 0,2 und 0,1.
+- Die inverse Verteilungsfunktion des Log-Vermögens ist die Vergleichsgrundlage am Horizont. Schneiden sich die Kurven, existiert keine stochastische Dominanz erster Ordnung (Hanoch und Levy 1969). Der Wert ln(1000) = 6,91 markiert die Verlustchance.
+- Ein Normalplot ist linear, wenn das Endvermögen lognormal ist. Die Steigung beschreibt die Form der Log-Vermögensverteilung. In Fall II werden negative Vermögen als Wachstum gleich Vorzeichen von W_T mal dem Logarithmus des Betrags von W_T dargestellt.
 
 ## Voraussetzungen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-14
 ---
 
 # Sortino Ratio
@@ -31,6 +31,11 @@ aktualisiert: 2026-12-11
 - Theoretisch lässt sich M² für jede Risikostatistik berechnen, nicht nur für Gesamtrisiko und Downside-Risiko.
 - Bei Downside-Maßen soll die Mindestakzeptanz- oder Zielrendite zu den Anlagezielen und zur Strategie des Managers passen. Ein Fächer von Zielrenditen hat wenig Wert, wenn der Manager relative Rendite anstrebt.
 - Im Kappa ist der Fall l gleich 2 die Sortino Ratio und der Fall l gleich 1 die Sharpe-Omega-Ratio.
+- Die symmetrische Downside-Sharpe ist eng mit der Sortino Ratio verwandt, nach Sortino und van der Meer 1991 sowie Sortino und Price 1994.
+- Die Sortino Ratio betrachtet nur das Abwärtsrisiko, hat nicht die zweiseitige Lesart der symmetrischen Kennzahl, und der Faktor Wurzel 2 tritt in ihr nicht auf.
+- Das hier verwendete Abwärtsrisiko ist die Varianz der Verluste, gemessen von null und nicht vom Mittel.
+- Die Benchmark null ist bequem; andere Bezugspunkte sind möglich.
+- Ziemba nutzte das Maß zuerst mit Schwartz 1991 für überlegene Anlagen in japanischen Small Caps der späten 1980er-Jahre und schon in den 1970er-Jahren in Asset-Liability-Modellen als Verfehlen von Renditezielen.
 
 ## Funktionsweise
 

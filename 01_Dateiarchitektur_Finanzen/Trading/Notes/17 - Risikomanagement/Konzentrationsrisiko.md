@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Konzentrationsrisiko
@@ -114,6 +114,18 @@ aktualisiert: 2026-12-13
 - Alle Handels- und Anlageeier in einem Paket können eine Weile feine Renditen bringen und lassen das Geschäft verwundbar, wenn die Marktbedingungen sich ändern.
 - In Phasen hoher Risikoaversion meiden Trader oft Aktien und suchen die wahrgenommene Sicherheit von Anleihen und Gold; Aktien, Festzins und Gold handeln dann hoch korreliert, und das Kapital über drei Märkte ist faktisch in einem konzentriert.
 - Steigt die Korrelation der Strategien von 0,20 auf 0,70, steigt der gemeinsame Varianzanteil vom Quadrat der Korrelation, 0,04 oder 4 Prozent, auf nahe 50 Prozent; die Strategien sind dann kaum unabhängig.
+- Bernoulli: Die Unklugheit eines Spielers ist umso größer, je größer der Teil seines Vermögens ist, den er einem Glücksspiel aussetzt. Das ganze Vermögen zu riskieren ist das Verhalten eines Einfaltspinsels, wie groß der mögliche Gewinn auch sei.
+- Güter in Gefahr sollen auf mehrere Portionen verteilt werden statt gemeinsam riskiert zu werden. Je kleiner der Anteil je Schiff, desto günstiger die Erwartung, aber nie über der genannten Obergrenze.
+- Sinkt das Risiko und steigt die Erwartung, kann der optimale Kelly-Anteil an einer einzelnen Lage groß werden. Die beschriebene Institution setzte mehrmals bis zu 30 Prozent des Vermögens in einen einzelnen Hedge und einmal 150 Prozent in eine einzelne Arbitrage. Dieses Verhalten ist nicht das der meisten Portfolioverwalter.
+- Beim Kaufman-and-Broad-Hedge lagen anfangs etwa 14 Prozent des Vermögens auf der Long-Seite und etwa 20 Prozent auf der Short-Seite.
+- Für Portfolios mit vielen Papieren wird der Umfang der Inputs hinderlich: bei 100 Papieren braucht Markowitz 100 Erwartungen und 4950 Kovarianzen, und die Log-Theorie braucht noch etwas mehr. Verdichtete Inputs sind untersucht, dieser Teil der Portfoliotheorie bleibt unbefriedigend.
+- Einsatzkonzentration, also begrenzte Diversifikation, gehört zu den Kelly-Themen: Experten mit guten Anlagen können stark in wenige Assets gehen, so wie Warren Buffett.
+- Buffett argumentiert, Amateure seien besser beraten, in Indexfonds zu streuen. Diese schlagen etwa 75 Prozent der professionellen Manager in der Nettorendite, im Wesentlichen ohne Arbeitsaufwand.
+- Thorp warnt davor, beim Kelly-Einsatz nicht alle Anlagen zu berücksichtigen und wegen Datenfehlern überzuwetten.
+- Das Vergessen schwarzer Schwäne und der kurzfristigen Aggressivität ist ein typischer Anwendungsfehler, weil die meisten überlegenen Kelly-Eigenschaften für die sehr lange Frist gelten.
+- Ist die Wette günstig und das Verlustrisiko sehr klein, kann der Kelly-Einsatz ein großer Bruchteil des aktuellen Vermögens sein. Genannt werden ein optimaler Einsatz von 64 Prozent auf einen einzelnen 3-zu-5-Favoriten und ein Einsatz von 74 Prozent auf den Januar-Effekt.
+- Weil die Arrow-Pratt-Risikoaversion des Logarithmus 1 durch w ist und bei großem Vermögen nahe null liegt, können die Einsätze bei günstigen Wetten außerordentlich groß und riskant werden.
+- Über das Kelly-Maß hinaus zu konzentrieren erhöht das Risiko und senkt das langfristige Wachstum, bis die Wachstumsrate negativ wird.
 
 ## Funktionsweise
 
@@ -141,6 +153,7 @@ aktualisiert: 2026-12-13
 - Werden Rebalancing-Kosten berücksichtigt, wäre die CLA-Performance sehr negativ gewesen.
 - Ein stark konzentrierter Index kann für den Kunden erhebliches spezifisches Risiko einführen.
 - Solide Versicherungspraxis verlangt eine sehr breite Risikoverteilung, damit der Zufall möglichst wenig wirkt und das Wahrscheinlichkeitsgesetz möglichst viel. Der Anleger kann das durch Streuung anstreben, erreicht aber praktisch nicht die Risikoteilung einer Versicherungsgesellschaft.
+- Auf dem rauschfreien Kanal ist es rational, das ganze Kapital auf den bekannten Ausgang zu setzen, weil der Gewinn sicher ist. Ist die Fehlerwahrscheinlichkeit positiv und setzt der Spieler weiter jedes Mal alles, ist er bei unbegrenzter Fortsetzung mit Wahrscheinlichkeit eins ruiniert.
 
 ## Beispiele
 
@@ -151,6 +164,8 @@ aktualisiert: 2026-12-13
 - Russo wurde ein sehr großer Käufer von Weetabix. Seine Kunden hielten nahezu 16 Prozent der ausstehenden Anteile.
 - Eine einzelne Anleiheposition unter 10 Prozent der Ersparnisse, bei diversifiziertem Rest, musste nicht großartig laufen, damit der Anlageplan halten konnte, auch wenn sie kurzfristig gegen einen lief.
 - Ein Händler mit vielen Titeln und effektivem Optionseinsatz wirkte gestreut, stützte aber alle Strategien auf den Aufwärtstrend; Range und Bärenmarkt beendeten die Gewinne, analog zu einem Autohaus, das nur große Fahrzeuge führt und verwundbar wird, wenn diese aus der Mode kommen.
+- Sempronius hat 4.000 Dukaten zu Hause und 8.000 Dukaten Ware, die über See muss. Von zehn Schiffen geht eines unter. Alles auf einem Schiff ist erwartet 6.751 Dukaten wert, zwei gleiche Ladungen sind 7.033 wert, und der Wert steigt nie über 7.200 Dukaten. Dasselbe gilt für ausländische Wechsel und andere gefährliche Unternehmungen.
+- Fehler in den Mittelwerten erzeugen einen höheren Portfolioumschlag als Fehler in Varianzen und Kovarianzen (Chopra 1993). Der Größenunterschied beim Umschlag ist viel kleiner als der Unterschied in der Wertentwicklung.
 
 ## Unterschiedliche Quellenpositionen
 

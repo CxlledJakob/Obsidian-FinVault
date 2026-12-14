@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Positionskorrelation
@@ -70,6 +70,17 @@ aktualisiert: 2026-12-13
 - Feste Meinungen, die alle Trades in eine Richtung verzerren, sind das Risiko des Daytraders.
 - Ob das Geschäft ausreichend diversifiziert ist und ob die Diversifikation sich ausweitet oder verengt, sieht man, indem die Trades nach Strategie geteilt, die Tagesergebnisse in Excel eingetragen und die Korrelationen über verschiedene Perioden berechnet werden.
 - Bei Positionen, die über Tage gehalten werden, wird die Rendite jeder Strategie so gerechnet, als wäre am Ende jedes Handelstags alles verkauft worden; das zeigt, ob die Positionen sich im Gleichschritt oder unabhängig bewegen.
+- X1 und X2 sind vollständig korreliert und haben Payoffs mit entgegengesetztem Vorzeichen. Das wachstumsoptimale Verhältnis auf der Kante Summe 1 ist etwa 0,54 zu 0,46.
+- Dieser Mix senkt den Erwartungswert von 49,5 für die stärkere Variable allein auf etwa 24,7 und glättet die Rate des Kapitalwachstums.
+- Die Situationen dürfen abhängig sein. Die zeitlichen Wiederholungen einer einzelnen Situation bleiben unabhängig und identisch verteilt.
+- Gleichzeitige Blackjack-Hände am selben Tisch haben eine geschätzte paarweise Korrelation von etwa 0,5 und sollen den Kelly-Bruch je Hand deutlich senken; an verschiedenen Tischen sind sie unabhängig.
+- Positive Korrelation der Auszahlungen am selben Tisch liegt zwischen dem Fall derselben Sequenz und dem Fall unabhängiger Sequenzen.
+- Bei zwei gleichen Wetten steigt der optimale Bruch je Position, wenn die Korrelation sinkt: m/2 bei Korrelation 1, m/(1 + m²) bei Korrelation 0, 1/2 bei Korrelation −(1 − m)/(1 + m).
+- Wertpapierpositionen können nahezu perfekt gleich- oder gegenläufig sein; die gegenläufige Kombination kann einen sehr großen optimalen Bruch tragen.
+- Die negative Korrelation von Berkshire und BioTime, −0,1581 in den Monatsdaten, macht eine Beimischung von BioTime besser als Berkshire allein, obwohl Berkshire höheres Mittel und niedrigere Standardabweichung hat.
+- Korrelation oder Kovarianz reichen für das exakte simultane Optimum nicht; gebraucht wird die gemeinsame Verteilung.
+- Bei Korrelation −1 wird so viel wie möglich gesetzt, weil die Kombination risikolos ist.
+- Zwei Titel mit fest gekoppeltem Preis, BRKA und BRKB im Verhältnis 30, hätten identische Kovarianzen zu allen übrigen Titeln und machten die Kovarianzmatrix singulär.
 
 ## Funktionsweise
 

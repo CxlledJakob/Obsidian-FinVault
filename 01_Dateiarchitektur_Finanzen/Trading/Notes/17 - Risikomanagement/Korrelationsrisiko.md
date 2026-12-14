@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Korrelationsrisiko
@@ -114,6 +114,11 @@ aktualisiert: 2026-12-13
 - Börsengehandelte Fonds halten die Korrelationen über den historischen Normen, weil die Anleger de facto indexieren.
 - Die Korrelationen sind gesunken, und die kurzfristigen Reversionsgelegenheiten sind gestiegen.
 - Im März 2003 bewegten sich die meisten Aktien eng im Gleichklang.
+- Die durchschnittliche Korrelation von sechs Segmenten nach Marktkapitalisierung, groß, mittel und klein, und nach Value gegen Growth ist über 15 Jahre gestiegen und 2008 fast eins; die Ansteckung nahm weiter zu.
+- Die Korrelation der klassischen Segmente Value/Growth und Large/Mid/Small liegt nahe bei eins; ST6-A ist die Segmentierung mit sechs, ST9-A die mit neun Kategorien, und beide liegen nahe an einer Zufallsklassifikation.
+- Ende 2008 war die Korrelation über Aktien, Unternehmensanleihen aller Art, Rohstoffe und Mortgage-backed Securities sehr hoch, bei gleichzeitig stark gestiegener Risikoprämie und Volatilität.
+- In scharfen Abschwüngen wird die Korrelation von S&P 500 und langlaufenden US-Staatsanleihen in der Regel negativ, vor allem durch Flucht in Qualität in einer Rezession; Modelle mit konstanter Korrelation verfehlen das.
+- Scharfe Marktkorrekturen fallen mit steigender Volatilität und Korrelation zusammen, sodass Diversifikation zwischen Wertpapieren dann ausfällt.
 
 ## Funktionsweise
 
@@ -145,6 +150,8 @@ aktualisiert: 2026-12-13
 - Nach Enron wurden Versorger-Holdings als Klasse gemieden, obwohl Xcel für die Schulden der schwachen Tochter nicht haftete.
 - Sparkassen waren Anfang der 1980er als Gruppe gedrückt, Energietitel 2001 ebenfalls.
 - WaMu hatte auf steigende Hauspreise gesetzt; bei 60 Prozent der Hypotheken im Gesamtportfolio sollte der Zins binnen eines Jahres angepasst werden.
+- Auch viele Alternative-Investoren verloren 2008 20 bis 30 bis 40 Prozent.
+- Körbe wie der GSCI von Goldman oder der Rohstoffindex der Deutschen Bank werden in großem Volumen gehandelt und verändern damit die Diversifikationsbeziehungen der Titel untereinander.
 
 ## Unterschiedliche Quellenpositionen
 

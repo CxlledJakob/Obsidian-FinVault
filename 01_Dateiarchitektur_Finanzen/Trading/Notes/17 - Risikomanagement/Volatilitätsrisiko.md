@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Volatilitätsrisiko
@@ -272,6 +272,25 @@ aktualisiert: 2026-12-13
 - Es ist unmöglich, emotional stabil zu bleiben, wenn die Schwankungen von Gewinn und Verlust stark vergrößert werden.
 - Hohes Risiko macht Gewinne und Verluste sehr groß relativ zur Portfoliogröße, und in einer Verlustserie arbeitet es gegen den Trader.
 - Gute Rendite je Risikoeinheit ist für die Psyche besser als extreme Renditemuster, auch bei gleichem Endertrag.
+- Volatilitätsinduziertes Wachstum bedeutet bei stationären Preisen, dass Wachstum aus Preisen mit Wachstumsrate null entsteht. Bei stationären Renditen beschleunigt die Volatilität das Wachstum, statt es aus Preisen ohne Wachstum erst zu erzeugen.
+- Das Wachstum ist exponentiell schnell, unbegrenztes Vermögen wird mit Wahrscheinlichkeit eins erreicht, und der Effekt wird für konkrete Constant-Proportions-Strategien gezeigt. Keine dieser Eigenschaften folgt unmittelbar aus asymptotischer Arbitrage über einen unendlichen Horizont.
+- Hier dient die Volatilität als endogene Quelle der Wachstumsbeschleunigung. Das steht gegen die übliche Finanzierungstheorie, die die Volatilität der Assetpreise als Hindernis für finanzielles Wachstum ansieht.
+- Die Nichtentartung ist eine schwache Volatilitätsannahme: Mit strikt positiver Wahrscheinlichkeit sind die relativen Preise über die Zeit nicht konstant. Gleichwertig gilt, dass mit positiver Wahrscheinlichkeit nicht alle Assetrenditen übereinstimmen. Sonst sind alle relativen Preise fast sicher konstant.
+- Sind Preise oder Renditen konstant, erzeugen Fixed-Mix-Strategien in den untersuchten Modellen kein Wachstum über Buy-and-hold hinaus.
+- Die Jensen-Ungleichung ist das zentrale Beweiswerkzeug, weil der Logarithmus strikt konkav ist. Eine Erklärung, die nicht auf dieser Tatsache beruht, wäre fehlerhaft.
+- Der Begriff Volatility Pumping wurde anscheinend zuerst von Luenberger (1998) verwendet: Constant Proportions reduziert Assets, die seit dem letzten Rebalancing gestiegen sind, und stockt gefallene auf.
+- Im stetigen Beispiel mit identischen geometrischen Brownschen Bewegungen steigen Wachstum und sinkt Volatilität zugleich, wenn gemischt wird. Daraus zu schließen, die Volatilitätssenkung verursache das Mehrwachstum und Volatilität wandle sich wie Energie in Wachstum um, ist allgemein falsch.
+- Ein Fixed-Mix-Portfolio kann volatiler sein als jedes einzelne Asset, aus dem es besteht. Die Vermutung, Mischen senke stets die Volatilität, ist damit widerlegt.
+- Die Behauptung, höhere Volatilität erzeuge stets eine höhere induzierte Wachstumsrate, ist falsch: Bei positivem Kostensatz und kleiner Volatilität schneidet Constant Proportions schlechter ab als jedes Einzelasset.
+- Im Beispiel wird diese Behauptung erst gültig, wenn die Volatilität groß genug ist. Die Wachstumsrate fällt bis u*(ε) = (1−ε)^{−1/2}(1+ε)^{1/2} und steigt danach; sie geht gegen unendlich, wenn u gegen unendlich geht. Die Volatilität des riskanten Titels ist ln u.
+- Ohne Volatilität, also bei konstanten Preisen oder Renditen, erzeugt Fixed-Mix kein Wachstum über Buy-and-hold hinaus. Ist etwas Volatilität vorhanden, liegen die Portfoliowachstumsraten über den Einzelraten, und bei mittlerer Einzelwachstumsrate null strebt das Vermögen mit Wahrscheinlichkeit eins gegen unendlich.
+- Kleines unabhängiges Rauschen kann die Volatilität senken. Das wird mit bekannter rauschinduzierter Stabilität in Verbindung gebracht, unter anderem Abbott (2001) und Mielke (2000).
+- Mehr Assets bei unabhängigen identischen geometrischen Brownschen Bewegungen heben die Wachstumsrate der gleichgewichteten Mischung und senken zugleich die Volatilität der Rendite.
+- Kelly kann kurzfristig sehr riskant sein, weil die Einsätze groß sind. Die Vermögenpfade von Keynes und Buffett waren trotz guter Langfristergebnisse holprig.
+- Die Zeit, bis eine Strategie mit 20 Prozent Mittelwert eine mit 10 Prozent Mittelwert mit 95 Prozent Konfidenz überholt, steigt von fünf Jahren auf 157 Jahre, wenn die Volatilität der besseren Strategie von 10 auf 20 Prozent steigt und die andere bei 10 Prozent bleibt.
+- In der Wachstumsgleichung wird die halbe Varianz abgezogen. Höhere Volatilität senkt den optimalen Einsatz über die Varianz im Nenner und senkt die optimale Wachstumsrate.
+- Anteiliges Kelly tauscht Wachstum gegen Sicherheit. Praktiker, die Kapital schützen wollen, senken das Risiko scharf, wenn der Drawdown zunimmt.
+- Über das volle Kelly hinaus steigt das Risiko, und das langfristige Wachstum kann negativ werden.
 
 ## Funktionsweise
 

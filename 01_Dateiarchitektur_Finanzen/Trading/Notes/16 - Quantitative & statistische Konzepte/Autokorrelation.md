@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Autokorrelation
@@ -260,6 +260,18 @@ aktualisiert: 2026-12-13
 - Die Rohreihe der täglichen Hoch-Tief-Spanne des Frontkontrakts auf US-30-Jahres-Treasuries zeigt über viele Lags Autokorrelationen im Bereich 0,15 bis 0,2.
 - Dieselbe Reihe, jeden Tag am Median der vorangegangenen 20 Handelstage ausgerichtet, zeigt keine signifikanten Autokorrelationen; die lokale Mediananpassung senkt also die serielle Abhängigkeit.
 - In einer AR(1)-Stichprobe von 1.000 Termen mit seriellem Korrelationsparameter r = 0,71 und normalen Fehlern sind 62 Prozent der Ein-Tages-Bewegungen reversiv; nach lokaler Mediananpassung mit Fenster 10 sind es 65 Prozent.
+- Sind die Anlagerenditen über die Perioden statistisch abhängig, induziert nur der logarithmische Nutzen des Endvermögens myopische Nutzenfunktionen des kurzfristigen Vermögens. Potenzfunktionen und die negativ-exponentielle Funktion tun das nicht, auch log(x plus μ) nicht, sobald μ von null verschieden ist und die Zinsen positiv und zustandsabhängig sind.
+- Renditen und Zins folgen in diesem Modell einem Markov-Prozess. Das Risiko aus der Gesamtwirtschaft, den Zuständen der Ökonomie, wird vom Risiko der einzelnen Anlagen und Perioden getrennt. Die gemeinsamen Verteilungen der zustandsbedingten Ausgänge sind bezüglich der Periode unabhängig, die serielle Abhängigkeit läuft über den Zustand.
+- Wegen der Schwierigkeit, künftige Renditen zu schätzen, und wegen ihrer offenkundigen seriellen Korrelation ist die Myopie des logarithmischen Nutzens von großem Gewicht.
+- Die Maximierung des erwarteten Logarithmus des Kapitalendstands unter den Leerverkaufs- und Solvenzschranken maximiert zugleich die erwartete Wachstumsrate des Kapitals, ob die Renditen seriell korreliert sind oder nicht.
+- Für einen kovarianzstationären normalen Logrenditeprozess mit absolut summierbaren Autokovarianzen ist die Decay Rate der Unterperformance (1/2) mal (E[log Rp] minus log r) zum Quadrat, geteilt durch die Summe aller Autokovarianzen von minus unendlich bis unendlich.
+- Der Nenner ist die asymptotische Varianz, gleich dem Grenzwert von Var[log(WT/W0)] geteilt durch T.
+- Die Partialsumme der Logrenditen ist normal mit Mittelwert T mal E[log Rp] und Varianz T mal Cov0 plus der Summe von r = 1 bis T minus 1 von (T minus r) mal (Cov r plus Cov minus r).
+- Im IID-Fall ist nur die Autokovarianz zum Lag 0 von null verschieden und gleich Var[log Rp]; die Decay Rate reduziert sich dann auf (1/2) mal (E[log Rp] minus log r) zum Quadrat geteilt durch diese Varianz.
+- Die maximierende Transformierte ist θmax = (log r minus E[log Rp]) geteilt durch die Summe aller Autokovarianzen und ist negativ, wenn die erwartete Logrendite über dem Ziel liegt.
+- Für die gaußsche Rate Function eines kovarianzstationären Prozesses bringt ein effizienter Schätzer des Nenners, etwa Newey-West, wenig, wenn die seriellen Korrelationen der Logrenditen klein sind.
+- Der Satz von Gartner-Ellis gilt unter zwei Bedingungen auch für viele abhängige Prozesse: Der Grenzwert der zeitgemittelten logarithmierten Momentenerzeugenden existiert für alle θ, wobei unendlich als Grenzwert erlaubt ist, und diese Grenzfunktion ist überall dort differenzierbar, wo sie endlich ist.
+- Ergodische Prozesse, die nicht IID sind, besitzen weiterhin begrenzende unendliche Zeitmittel; diese Mittel wären anders zu bezeichnen als E[log Rp].
 
 ## Funktionsweise
 
@@ -381,6 +393,7 @@ aktualisiert: 2026-12-13
 ## Unterschiedliche Quellenpositionen
 
 - Cootner (1964, S. 232): Außer der Wertsteigerung durch einbehaltene Gewinne ist die bedingte Erwartung des morgigen Preises, gegeben den heutigen Preis, der heutige Preis. Weil kein Grund besteht, dass neue Information nichtzufällig auftritt, sollten die Preisänderungen von Periode zu Periode zufällige, voneinander statistisch unabhängige Bewegungen sein.
+- Mossin behauptet, seine Myopie-Resultate gälten unabhängig davon, ob die Renditen seriell korreliert sind. Hakansson zeigt für alle nichtlogarithmischen Endnutzen das Gegenteil: schon eine Periode vor dem Horizont hängt das optimale Portfolio bei einer Potenzfunktion von den zustandsabhängigen Kennzahlen der nächsten Periode ab, sobald es mehr als einen Zustand gibt.
 
 ## Eigene Erkenntnisse
 

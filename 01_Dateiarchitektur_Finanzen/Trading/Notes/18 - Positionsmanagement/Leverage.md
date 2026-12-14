@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Leverage
@@ -285,6 +285,100 @@ aktualisiert: 2026-12-13
 - Durch Hebel verstärkt kann eine ins Negative gedrehte kleine Kante das Konto leicht vollständig zerstören, obwohl die Methoden tragfähig sind.
 - Die Positionsgröße zu verdoppeln wirkt auf den Pfad der Renditen genauso, wie die Handelsgröße konstant zu halten, wenn sich die Marktvolatilität verdoppelt.
 - Mehr Risiko zu nehmen, wenn eine konsistente Kante vorliegt, ist sinnvoll, analog dazu, im Kasino mehr zu setzen, wenn die Chancen günstig sind; dafür braucht es tiefe genug Taschen, um Verlustserien zu überstehen, die auch mit Kante erwartbar sind.
+- Ein Einsatz über dem aktuellen Kapital ist eine Kreditaufnahme. Das ist in Kasinos, an der Börse über Margin und bei Immobilien über Hypotheken üblich. Die Herleitung nimmt vorerst an, dass der Einsatz zwischen 0 und dem Kapital liegt.
+- Im Beispiel mit heutigem Kurs 20 und künftigem Preis gleichverteilt auf 15 bis 35 soll ohne Marge das ganze Kapital gesetzt werden, weil f* etwa 3,60 über 1 liegt. Mit Margin und der Möglichkeit späterer Deckung ist der Einsatz bis zum 3,6-Fachen des aktuellen Kapitals gemeint.
+- Die Erwartung ist 0,25 mal das Anfangsvermögen ohne Marge und 0,90 mal das Anfangsvermögen bei f* gleich 3,60. G bei einem Bruchteil, der sich 3 von unten nähert, ist 0,55: Das Kriterium wählt den Margenkauf, wenn die Margin-Anforderung unter einem Drittel liegt, und Calls, wenn sie darüber liegt.
+- Ein negativer Einsatz bedeutet, die Gegenseite zu spielen: Was der eine über Xj minus X0 gewinnt, verliert der andere, und die Erfolgswahrscheinlichkeit der Gegenseite ist q.
+- In den Modellen I bis III wird am unteren Ende der Vermögensskala stets Kredit aufgenommen. Bei x gleich minus Y beträgt die optimale risikofreie Position minus Y. Steigt sie im Kapital, was genau bei positivem 1 minus v-Stern der Fall ist, wird bei hinreichendem Reichtum stets verliehen.
+- In Modell IV ist der riskante Betrag auf allen Vermögensstufen konstant, die Kreditvergabe steigt immer mit dem Kapital. Ein hinreichend Reicher wird immer Kreditgeber; am unteren Rand ist er in der Regel, aber nicht zwingend, Kreditnehmer.
+- Jede Schuld muss voll besichert sein. Die Nettoschuld kann den Barwert des Nichtkapitaleinkommens zum Kreditzins nicht übersteigen.
+- Bei y gleich null leiht, verleiht oder finanziert sich das Individuum außerhalb des Fangzustands in jeder Periode auf dieselbe Weise, je nach dem Vorzeichen von 1 minus v-Stern. Getrennte Optima zum Kredit- und zum Anlagezins werden über das größere k zusammengeführt, und der Satz bleibt gültig.
+- Eine Margin von 100 geteilt durch m Prozent und eine absolute Kreditobergrenze m sind mit der Annahme sicherer Kreditvergabe unverträglich, sobald der Schuldner mit positiver Wahrscheinlichkeit nicht zurückzahlen kann. Im Beispiel ist das Endvermögen genau im Kreditfall mit Wahrscheinlichkeit 1/2 negativ, und der Gläubiger verliert bei β gleich 0 das ganze Darlehen.
+- Die mit sicherer Kreditvergabe verträgliche Regel erlaubt Kredit und Leerverkauf nur so weit, dass die Solvenz, Kapital der nächsten Periode mindestens null, Wahrscheinlichkeit 1 hat.
+- Im Fangzustand minus Y wird genau der Barwert Y des Nichtkapitaleinkommens geliehen und nichts produktiv angelegt; das Einkommen deckt den Zins. Bei positivem Einkommen und unterschiedlichem Kredit- und Anlagezins gibt es keine einfache Lösung.
+- Ein Beispiel modelliert Kauf auf 50 Prozent Margin mit vier täglichen Wahlmöglichkeiten: Commercial Metals, Kin Ark und dieselben beiden Aktien auf 50 Prozent Margin. Margin-Kredite werden täglich zu 6 Prozent Jahreszins abgerechnet, r = 0,000233 je Tag.
+- Der gehebelte Preisrelativ ist 2x minus 1 minus r. Voll auf Margin in Commercial Metals ergibt den Faktor 19,7335, voll auf Margin in Kin Ark den Faktor 0,0000 auf vier geltende Stellen.
+- So gut diese Aktien auch sind, sie überstehen die Abwärtsfaktoren nicht, die der Hebel erzeugt.
+- Das beste rebalancierte Portfolio b* = (0,2, 0,5, 0,1, 0,2) erzielt den Faktor 262,4021. Das universelle Portfolio erzielt 98,4240.
+- 98,4 liegt über dem Faktor 78,47 ohne Margin, und beide liegen über 52,02 der besten Aktie. b* ist in jeder Komponente positiv und verlangt damit im nachträglichen Optimum einen Einsatz von Hebel.
+- Für 0 < β < 1 investiert die CRRA-Lösung mehr als das Kelly-Benchmark; der Mehrbetrag wird durch Kredit aufgenommen.
+- Die Endvermögensverteilung dieser gehebelten Strategien wird vom Kelly-Benchmark stochastisch erster Ordnung dominiert.
+- Nimmt man eine VaR-Nebenbedingung in das CRRA-Modell auf, fallen die gehebelten Strategien heraus (Basak und Shapiro 2001).
+- Die riskanten Anteile sind unbeschränkt, weil der Cash-Anteil durch Leihen oder Verleihen die Summe eins herstellt.
+- In Tabelle 4 sind die Fälle 1−β < 1 die gehebelten Strategien; sie haben hohes Risiko und werden stochastisch dominiert, obwohl sie im Vergleich mitgeführt werden.
+- Positive Korrelation zwingt zur Senkung des Hebels; die Summe der Absolutbeträge der Investitionsanteile wird kleiner.
+- Der optimale Anteil eines Ornstein-Uhlenbeck-Titels ist (zustandsabhängige Drift minus Zins) durch die Varianz; ein niedrigeres Sigma erhöht diesen Hebel.
+- Bei Nachbar-Korrelation strebt der erwartete Gesamtanteil für ungerades n gegen (n+1)/4.
+- Bei der globalen Struktur gleicht der Gesamtanteil dem Ein-Asset-Anteil des ersten Titels, weil die Einzelanteile beide Vorzeichen haben können.
+- Bei Zinssatz null entspricht ein Prozent Überschätzung der Volatilität ungefähr zwei Prozent Unterschätzung der Drift in der Wirkung auf den optimalen Anteil.
+- Korrekturterme, die die Anteile unter Friktionen kürzen, sind in Lv, Meister und Peters (2008) explizit berechnet.
+- Shortverkauf, negativer Aktienbetrag, und Kreditaufnahme, Aktienbetrag über dem Vermögen, sind zulässig; keine der optimalen Politiken von Browne verkauft jedoch leer.
+- Die Überlebenspolitik leiht nur, solange x kleiner als 2c geteilt durch (μ plus r) ist. Darüber bis c/r bleibt der Aktienbetrag unter dem Vermögen.
+- Der Anteil des Abstands zu c/r ist größer als eins, wenn μ/r kleiner als 3 ist, und kleiner als eins, wenn μ/r größer als 3 ist.
+- Im Ein-Titel-Fall hängt dieser Anteil nicht von Sigma zum Quadrat ab; bei mehreren riskanten Aktien hängt er davon ab.
+- Bei Davis und Lleo ist ein Long-Short-Hedgefonds einer der drei Fonds, aus denen sich jede benchmarkbezogene Mischung zusammensetzt.
+- Fixed Mix kann durch Volatilität Vermögen erzeugen, auch wenn die Mittel nicht strikt positiv sind. Die Vermutung, mehr Volatilität erzeuge immer mehr induziertes Wachstum, gilt nicht allgemein (Dempster, Evstigneev und Schenk-Hoppe 2009).
+- In der Gefahrenzone leiht der Investor für die Aktie nur, wenn das Vermögen x unter 2c/(μ + r) liegt. Darüber und noch unter c/r ist die optimale Aktienposition kleiner als das Vermögen, Kredit ist dann nicht optimal. Vorausgesetzt ist μ > r.
+- Ist r gleich 0 und Kredit erlaubt, investiert die ruinminimierende Politik den festen Betrag 2c/μ, der das aktuelle Vermögen übersteigen kann.
+- Ist Kredit verboten, lautet die Kontrolle max{x, 2c/μ}: unterhalb von 2c/μ wird das gesamte Vermögen in die riskante Aktie gelegt.
+- Ist die Wette günstig und die Quote niedrig, wird der optimale Kelly-Bruch sehr groß. Auf einen 3-zu-5-Favoriten in einem Rennen mit 3 Millionen Dollar Pool entfallen 64 Prozent des Vermögens, auf den Turn-of-the-Year-Spread 74 Prozent.
+- Beim Blackjack mit 2 Prozent Edge und ausgeglichener Quote bleibt der optimale Bruch bei 2 Prozent des Vermögens. Doppeltes Kelly, der zweifache optimale Bruch, hat dort die relative Wachstumsrate null.
+- Mehr als den Kelly-Bruch zu setzen ist im Wachstum-Sicherheit-Sinn dominiert.
+- Eine hohe künftige Gehaltssumme rechtfertigt gehebelte Anlagen, finanziert durch Kredit gegen künftiges Arbeitseinkommen. Ist das Risiko auf die größere Vermögensbasis bezogen, steigt die relative Risikoübernahme dadurch nicht. Sind Kredite schwierig oder teuer, können volatile gehebelte Titel ein rationaler Ersatz sein.
+- Viele Schiffe zu versichern erhöht das Risiko, allerdings nur wie die Wurzel aus n. Das Risiko je Person sinkt im Verhältnis 1 durch Wurzel aus n nur, wenn die Risiken zusätzlich auf mehr Personen verteilt werden.
+- Über viele Perioden zu investieren erzeugt im Lebenszyklusmodell selbst keine zusätzliche Risikotoleranz, weder früh im Leben noch in irgendeinem anderen Abschnitt.
+- Im stetigen Zwei-Asset-Beispiel mit identischen Volatilitäten σ senkt die Mischung mit Gewicht B die Volatilität auf σ mal der Wurzel aus B² + (1−B)² und hebt gleichzeitig die Wachstumsrate.
+- Ein kleinerer Kelly-Bruchteil legt mehr in die risikolose Kasse und tauscht Wachstum gegen Sicherheit.
+- Für λ = 1,4 hat das riskante Asset eine mittlere Rendite von 0,057 gegenüber einer sicheren Rendite von 0,04. Die Teilnahmebedingung für risikoaverse Investoren ist λ > 1 + r + √(2r + r²).
+- Kredit gegen künftiges Arbeitseinkommen rechtfertigt einen höheren Aktienanteil relativ zum heutigen greifbaren Vermögen. Auf die größere Vermögensbasis bezogen steigt die relative Risikoübernahme nicht. Sind Kredite teuer oder schwer zu bekommen, können volatile gehebelte Titel ein rationaler Ersatz sein.
+- Steigt die Elastizität des Grenznutzens empirisch mit dem Vermögen und ist der Kapitalmarkt für Kredit gegen künftiges Einkommen unvollkommen, kann ein Arzt im Alter von 35 bis 50 dann den höchsten Konsum und die größte Risikotoleranz haben. Im reibungslosen isoelastischen Modell gilt das nicht.
+- Im reibungslosen isoelastischen Modell ist die relative Risikotoleranz auf der Höhe des Lebens dieselbe wie gegen Ende des Lebens. Die Chance, Verluste später auszugleichen, und das Gesetz der großen Zahlen begründen dort kein höheres Geschäftsrisiko.
+- Hakansson erlaubt Kreditaufnahme und Verleih zum bekannten zeitunabhängigen Zins sowie Leerverkäufe einer Teilmenge der riskanten Assets, begrenzt durch Solvenz und No-easy-money. Die Person leiht, wenn sie arm ist, und verleiht in der Regel, wenn sie reich ist.
+- Im stetigen Modell mit risikofreiem Asset ist jedes optimale Portfolio eine Mischung aus diesem Asset und einem einzigen riskanten Fonds, derselbe Fonds für alle Investoren. Diese Reduktion gilt nur in stetiger Zeit.
+- Die optimale Investition in die Aktie steigt mit der Wahrscheinlichkeit, dass eine sonst risikofreie Anleihe plötzlich wertlos wird. Der optimale Konsum bleibt linear im Vermögen.
+- Bei hyperbolischer absoluter Risikoaversion, definiert dadurch, dass der Kehrwert des Arrow-Pratt-Index der absoluten Risikoaversion linear im Vermögen ist, sind optimaler Konsum und optimale Investition linear im Vermögen. Mit sicherem Arbeitseinkommen gilt das für heutiges Vermögen plus zum risikofreien Satz kapitalisiertes künftiges Einkommen.
+- Man erwartet eine höhere riskante Quote und eine höhere Risikotoleranz, wenn γ algebraisch groß ist. Jede Zunahme der Riskanz von Z bei gleichem Mittelwert senkt die optimale riskante Quote.
+- In Fall I reicht der investierte Anteil von 0,4 bis 2,4. Der Wert 2,4 bedeutet, dass je Dollar Vermögen 1,40 Dollar geliehen werden. Der risikofreie Satz ist null, der Kelly-optimale Anteil am riskanten Asset ist 2,8655, und die simulierten Bruchteile bleiben unter 1, der höchste bei etwa 0,84-Kelly.
+- In Fall II investiert Kelly den Anteil 1,5288 in Aktien und verkauft T-Bills im Umfang −0,5228 leer. Zu den Aktienanteilen 0,4, 0,8, 1,2, 1,6, 2,0 und 2,4 gehören die Kelly-Bruchteile 0,26, 0,52, 0,78, 1,05, 1,31 und 1,57.
+- Hebeln über das volle Kelly hinaus ist nicht gerechtfertigt. In Fall II wächst der Mittelwert der gehebelten Strategien weit weniger als die Standardabweichung, und die Lognormalität des Endvermögens gilt nicht.
+- In Fall I, wo der Hebel unter dem vollen Kelly bleibt, ist der Vorteil der gehebelten Anlage deutlich: Mittelwert und Maximum steigen stark, und das Minimum bleibt über null. Der Tausch von Mittelwert und Standardabweichung begünstigt den höchsten Anteil, obwohl er stark gehebelt ist.
+- Volles Kelly selbst kann hoch gehebelt sein. Kreditaufnahme kann große Renditen erzeugen. Zusätzliche Hebelung darüber hinaus wird durch eine wachsende Bankrottwahrscheinlichkeit aufgezehrt.
+- Bei Wetten mit geliehenem Geld über das eigene Vermögen hinaus kann mehr als das Anfangsvermögen verloren gehen. Ohne Hebel und bei teilbarem Kapital geht proportionales Kelly nicht vollständig bankrott.
+- In stetiger Zeit erzeugt genau das Doppelte des Kelly-Einsatzes nur die risikofreie Wachstumsrate. Weiteres Überhebeln macht das langfristige Wachstum immer negativer.
+- Es lohnt nie, mehr als Kelly zu hebeln. Die Sicherheit fällt und das Wachstum fällt, und Kelly dominiert diese Strategien im geometrischen Rendite-Risiko-Raum.
+- Buffett entspricht einem vollen Kelly-Wetter unter der Nebenbedingung, nicht zu leihen. Positive Potenznutzen, die mehr als Kelly setzen, tragen mehr Risiko und weniger Wachstum.
+- Weil die Risikoaversion des Logarithmus 1 durch w nahe null liegt, können die empfohlenen Einsätze sehr groß sein. Zur Sicherheit wird die Einsatzgröße wegen fehlerhafter Mittelwerte gesenkt.
+- Im Kapitalmarktmodell bezeichnet ein negativer Betrag in der risikofreien Anlage Kreditaufnahme. Der Markt wird vollkommen angenommen: keine Transaktionskosten und Steuern, kein Preiseinfluss, beliebige reelle Beträge und volle Verwendung der Leerverkaufserlöse.
+- In den Grauer-Hakansson-Studien ist Kreditaufnahme im ersten Aufsatz ausgeschlossen und in den folgenden als Margin erlaubt. Mit Kreditaufnahme und dem Fenster von 32 Quartalen liegt die jährliche zusammengesetzte Rendite der wachstumsoptimalen Strategie von 1934 bis 1992 nahe 15 Prozent.
+- Mit erlaubtem Hebel und vierteljährlicher Neugewichtung erzielt die Strategie des geometrischen Mittels im globalen Universum von 1970 bis 1986 eine jährliche zusammengesetzte Rendite von 27 Prozent.
+- In stetiger Zeit ist einer der beiden separierenden Fonds die risikofreie Anlage. Kreditaufnahme entspricht einem negativen Gewicht darin (Merton 1971). Über ein festes Intervall sind die Auszahlungen meist lognormal.
+- Die Solvenzbedingung im Konsummodell lautet, dass das Vermögen mit Wahrscheinlichkeit 1 nicht unter den negativen Barwert des künftigen Arbeitseinkommens fällt.
+- Kredit wird zum Call-Money-Satz plus 1 Prozent aufgenommen und durch die geltenden Initial Margins begrenzt.
+- Die Initial Margin ist für Staatsanleihen auf 10 Prozent und für Unternehmensanleihen auf 35 Prozent gesetzt, bewusst konservativ, weil Maintenance Margins nicht abgebildet werden; die Aktien-Margins stammen aus dem Federal Reserve Bulletin.
+- Der Abstand zwischen Kredit- und Anlagerate beträgt mindestens 1,4 Prozent im Jahr 1935 und höchstens 5,0 Prozent im Jahr 1981; 1974 und 1980 liegt er bei 4,5 Prozent, in den meisten Jahren der 1950er-, 1960er- und 1970er-Jahre sowie 1983 zwischen 2 und 3 Prozent.
+- Für die Entscheidung gilt der Satz zu Periodenbeginn über die ganze Periode als risikolos; die realisierte Kreditrate kann davon abweichen und wird als Monatsdurchschnitt gerechnet.
+- Der Hebel-Fall nutzt vierteljährliche Revision und ein Schätzfenster von 32 Quartalen.
+- Mit Hebel heben Small Stocks im Teilzeitraum 1934 bis 1947 das geometrische Mittel der Potenz 0,5 von 9,09 auf 25,95 Prozent und senken die Streuung.
+- Im Hebel-Fall erhöhen Small Stocks geometrische Mittel und Standardabweichungen einheitlich im Teilzeitraum 1966 bis 1983 und über die ganzen Jahre 1934 bis 1983.
+- Ausnahmen: 1934 bis 1947 erreichen die Potenzen 0, 0,25 und 0,50 mit Small Stocks niedrigere Standardabweichungen, und 1948 bis 1965 erreichen die Potenzen minus 3 bis 1 ohne Small Stocks höhere geometrische Mittel.
+- Von Mitte der 1930er- bis Mitte der 1960er-Jahre nutzen die risikotoleranteren Strategien Margin in erheblichem Umfang und ziehen daraus Gewinne.
+- Die Budgetnebenbedingung verlangt, dass riskante Gewichte, risikolose Anlage und Kredit zusammen eins ergeben, und die Margin-Nebenbedingung begrenzt die Summe der Gewichte geteilt durch ihre Margin-Sätze auf höchstens eins.
+- Tabelle 3 ist der Leverage-Fall bei vierteljährlicher Portfoliorevision und einem Schätzfenster von 32 Quartalen, 1934 bis 1983, mit und ohne Small Stocks.
+- Der Hebeleinsatz des logarithmischen Investors ist mit und ohne Small Stocks bemerkenswert ähnlich; Small Stocks erhöhen den Hebel 1982 und 1983 deutlich, senken ihn 1946 und 1947 aber scharf.
+- Power −15 hält von Anfang 1940 bis zum dritten Quartal 1946 durchgängig gehebelte Government Bonds.
+- Bei Grauer und Hakansson verändert die Aufnahme von Small Stocks den Hebeleinsatz nur wenig, und die Richtung ist nicht immer positiv; zusätzliche Margin-Käufe wären möglich gewesen, Small Stocks ersetzten aber trotzdem vor allem andere Anlagen.
+- Nutzen und Einsatz von Margin-Käufen entfielen, wie schon in Grauer und Hakansson (1982), vor allem auf die risikotoleranteren Strategien von Mitte der 1930er bis Mitte der 1960er Jahre.
+- An den Finanzmärkten kann auf Kredit gekauft und mehr als der Einsatz verloren werden, etwa bei Warenterminkontrakten oder bei Leerverkäufen mit potenziell unbegrenztem Verlust.
+- Für eine binäre Auszahlung, die b gewinnt und a verliert, ist der optimale Bruch m/(a b) mit m = bp − aq, sobald m > 0 ist; a kann größer als 1 sein.
+- Bei stark negativer Korrelation kann der optimale Bruch sehr groß werden, weil sich die Risiken der kombinierten Position aufheben.
+- Im stetigen Modell darf f größer als 1 sein, das ist Kredit, und kleiner als 0, das ist Leerverkauf. Ist m > r + s², hebelt der Kelly-Investor; ist m < r + s², hält er einen Teil in T-Bills.
+- Ein gut angebundener Investor kann etwa zu Broker’s Call plus 1 Prozent leihen, genähert T-Bills plus 1 Prozent. Für andere liegen die Sätze höher: der Prime Rate lief 1975 bis 1997 von 6 Prozent 1993 bis 19 Prozent 1981.
+- Ersetzt man im S&P-Beispiel den Finanzierungssatz r = 0,06 durch 0,08, fällt f* von 2,22 auf 1,33, das Wachstum von 0,115 auf 0,100 und die Standardabweichung des Wachstums von 0,33 auf 0,20.
+- Der höchste den Kunden erlaubte Anfangs-Hebel ist 2,0. Berkshires rechnerisches f* = 6,22 ist wegen Kurssprüngen unratsam; beim konservativen f = 2,0 ist das Wachstum 0,295 gegen 0,189 ohne Hebel und 0,495 bei 6,22.
+- Die Mediane nach 30 Jahren unterscheiden sich um Größenordnungen: etwa 288-fach ohne Hebel, 6.974-fach bei Hebel 2 und 2,86 Millionen fach bei 6,22.
+- Ein Tagesverlust von 23 Prozent wie am S&P 500 im Oktober 1987 hebt einen Hebel von 2,0 vor der Anpassung auf 2,85.
+- Bei 50 Prozent Initial Margin lauten die XYZ-Gewichte 1,50 Berkshire, 0,50 BioTime, 0 S&P 500 und −1,00 T-Bills, Wachstumsrate 0,62 gegen 0,36 ohne Kredit. Unbeschränkter Kredit ergäbe 6,26, 1,18, 12,61 und −19,04 bei Wachstumsrate 2,10 und wäre unvernünftig.
+- Steuern mit Satz T hebeln den Bruch um 1/(1 − T). Bei 45 Prozent ist der Faktor 1,82; der höhere Hebel ist oft nicht erlaubt und wegen unstetiger Kurse gefährlich.
 
 ## Funktionsweise
 
@@ -308,6 +402,9 @@ aktualisiert: 2026-12-13
 - Mehrperiodenmodelle nutzen dynamische Programmierung, optimieren zuerst die letzte Periode und arbeiten rückwärts. Praktische Anwendungen scheiterten außer bei sehr kleinen Portfolios über wenige Perioden.
 - Umsichtiger Hebel gehört mit Aktienrückkäufen und bewertungsbasierten Übernahmen zu den Hebeln, mit denen Manager die Aktionärsrendite beeinflussen können.
 - Seit 1985 wendet das Analystenteam von Marks eine von Sheldon Stone entwickelte Bonitätsanalyse mit acht Faktoren an: Branche, Stellung der Firma, Management, Zinsdeckung, Kapitalstruktur, alternative Liquiditätsquellen, Liquidationswert und Covenants. Die meisten Elemente entsprechen Überlegungen von Graham und Dodd.
+- Das erweiterte Wachstumsmodell lässt eine Kreditvariable Xb mit Obergrenze Ub zu; die Kreditkosten Tb,s sind unsicher, weil sich die Zinsen in der Planperiode ändern können und weil der Hebel der Strategien innerhalb der Periode schwanken kann.
+- Overlays brauchen keine implizite Kreditaufnahme und kein eigenes Kapital; die Kernanlagen stellen die Margin.
+- 130/20 ist mit 110 Prozent leicht gehebelt und zahlt Kreditkosten auf die zusätzlichen 10 Prozent.
 
 ## Voraussetzungen
 
@@ -317,6 +414,7 @@ aktualisiert: 2026-12-13
 - Hochfrequente historische Aktiendaten kosten mehr als tägliche Daten, sodass eine Hochfrequenz-Aktienstrategie bei kleinen Ausgaben oft nicht machbar ist.
 - Mitglied einer Proprietary-Firma, genannt werden Bright Trading, ECHOtrade und Genesis Securities, wird, wer die NASD-Series-7-Prüfung besteht und als registrierter Vertreter einer Brokerage gilt, eigenes Kapital einzahlt und die weiteren NASD-Auflagen erfüllt.
 - Die Wahl zwischen Retail und Proprietary hängt vom Kapitalbedarf, vom Stil der Strategie und vom Können ab.
+- Im üblichen Fall liegt der Kreditzins r tief B über dem Anlagezins r tief L. Das Vorzeichen der Ableitung des optimalen Mix nach dem Zins ist dann nicht ohne Weiteres bestimmbar. Bei drei getrennten No-easy-money-Bedingungen für Long, Short und gemischte Finanzierung reduziert sich die Lage auf die eine Gleichgewichtsforderung, sobald beide Zinsen gleich sind.
 
 ## Anwendung im Trading
 
@@ -431,6 +529,8 @@ aktualisiert: 2026-12-13
 - Es ist üblich, Volatilität mit Gelegenheit zu verwechseln und Größe und Risiko zu erhöhen, wenn die Märkte volatiler werden; das verstärkt die Kontoschwankungen stark.
 - Im Zehn-Kontrakt-Szenario liegt die Variabilität der Tagesrenditen bei 5 Prozent.
 - Peak-to-Trough-Drawdowns von 700 bis 800 Dollar bei einem Kontrakt werden mit dem Faktor drei multipliziert, wenn drei Kontrakte gehandelt werden.
+- Ein hoher Power-Parameter im Leverage-Fall kann das geometrische Mittel unter null drücken, wie Power 1 ohne Small Stocks 1934 bis 1947 mit −5,86 Prozent zeigt.
+- Wann immer Leverage eingesetzt wurde, wurden Maintenance Margins ignoriert; Transaktionskosten und Steuern wurden ebenfalls ignoriert, wie schon in den zugrunde liegenden Renditereihen.
 
 ## Beispiele
 
@@ -497,11 +597,25 @@ aktualisiert: 2026-12-13
 - Die Van Sweringens kauften 1916 die Kontrolle der Nickel Plate der New York Central für 8.500.000 Dollar ab, finanziert mit einem Schuldschein über 6.500.000 Dollar an den Verkäufer und mit 2.000.000 Dollar, die bei einer Bank in Cleveland geliehen waren. Später wurden die Mittel einer schon kontrollierten Bahn benutzt, um weitere Kontrolle zu kaufen: die Nickel Plate erwarb 1923 bis 1925 große Beträge an Aktien der Chesapeake and Ohio und der Pere Marquette.
 - Bei den von den Van Sweringens kontrollierten Bahnen lag der Kapitalanteil weit unter dem Stimmrechtsanteil, unter anderem Nickel Plate 0,7 gegen 49,6 Prozent, Chesapeake and Ohio 1,0 gegen 54,4, Hocking Valley 0,2 gegen 81,0, Erie 0,6 gegen 30,8. Bei Alleghany standen 8,6 Prozent Equity gegen 41,8 Prozent Kontrolle, bei der Chesapeake Corporation 4,1 gegen 71,0, bei der Pere Marquette Corporation 0,7 gegen 100.
 - Die Rock Island Company erwarb ab 1902 über eine Zwischentochter nahezu die gesamte Stammaktie der Betriebsgesellschaft und etwa 60 Prozent der St. Louis and San Francisco und gab dagegen große Beträge an Collateral-Trust-Anleihen, Vorzugs- und Stammaktien aus. 1915 gingen Holding und Zwischentochter in Konkurs. Die Aktie der Betriebsgesellschaft fiel an die Collateral-Trust-Gläubiger, die Holdingaktien wurden vollständig entwertet. Etwa zehn Jahre später kehrten dieselben Praktiken in größerem Maßstab und mit schwereren Verlusten zurück.
+- Im Warrant-Beispiel mit einer Aktie zu 0,5 E und einem leerverkauften Warrant zu 0,2 E liegt der prozentuale Gewinn bei 100 Prozent Marge über 28 Prozent, bei 100 Prozent Marge auf den Warrant und 70 Prozent auf die Aktie über 36 Prozent und bei 70 Prozent Marge auf beide über 40 Prozent.
+- Im lognormalen Rechenfall mit erwartetem Gewinn 0,31 E beträgt der Gewinn bei 70 Prozent Marge auf Warrant und Aktie 0,31 geteilt durch 0,49, also 63,3 Prozent, und die Jahresrate 31,6 Prozent, wenn der Horizont zwei Jahre ist.
+- Die Institution setzte einmal 150 Prozent ihres Vermögens in eine einzelne Arbitrage.
+- Im Zahlenbeispiel werden am unteren Rand von minus 22.986 Dollar Kapital 102.488 Dollar geliehen und 79.502 Dollar riskant angelegt. Bei 1.000.000 Dollar Kapital werden 862.597 Dollar verliehen und weiterhin 79.502 Dollar riskant gehalten. Der maximale Periodenverlust der riskanten Anlage ist 3.180 Dollar.
+- Im Warrant-Hedge betrug der Anfangsmarktwert der Long-Seite etwa 14 Prozent der Assets und der der Short-Seite etwa 20 Prozent.
+- Bei 1−β = 1,1 liegen die Aktiengewichte der Erwartungsnutzenstrategie auf der Beispielbahn etwa zwischen 0,47 und 1,01; die Anleihegewichte sind ab dem zweiten Rebalancing negativ.
+- Mit Leerverkauf und Hebel besteht in Fall II die Chance erheblicher Verluste. Bei 1,57-Kelly kann das Endvermögen aus 1000 Dollar auf −102513723,8 Dollar fallen, wenn der Leerverkauf bis zum Horizont zulässig bleibt. Ab 0,78-Kelly sind die Minima negativ: −4969,78 Dollar bei 0,78-Kelly, −133456,35 bei 1,05-Kelly und −6862762,81 bei 1,31-Kelly.
+- Long Term Capital ist ein reales Beispiel, in dem Überwetten in die Katastrophe führte (Ziemba und Ziemba 2007).
+- Bei der Wurzel-Nutzenfunktion und der Wette mit minus 8,2 Prozent bei Wahrscheinlichkeit 0,9 oder plus 206 Prozent bei Wahrscheinlichkeit 0,1 wird der Anteil 1,5792 investiert, indem 0,5792 des aktuellen Vermögens geliehen werden. Die zusammengesetzte Wachstumsrate geht gegen minus 0,75 Prozent, und das Kapital verschwindet fast sicher.
+- Beim Januar-Futures-Geschäft sind 74 Prozent des Kapitals der wachstumsoptimale Einsatz. Anteiliges Kelly wird empfohlen, weil der Einsatz groß ist.
+- Im Leverage-Fall 1934 bis 1947 hat Power 1 ohne Small Stocks ein geometrisches Mittel von −5,86 Prozent bei einer Standardabweichung von ln(1+r) von 56,91; mit Small Stocks sind es 11,57 Prozent und 88,59.
+- Tabelle 4 weist neben den Anlageanteilen die Borrowing-Quote und die Quartalsrendite für Power 0 und Power −15 aus, jeweils mit und ohne Small Stocks.
 
 ## Unterschiedliche Quellenpositionen
 
 - Kelly je Strategie enthebelt Underperformer schnell und ist nach seiner Erfahrung praktischer als die Allokation über alle Strategien.
 - Die Mathematik weist die Allokation über alle Strategien als optimal aus, solange erwartete Renditen und Volatilitäten unverändert bleiben.
+- Kurzfristig kann Überinvestition, also ein Hebel über dem Log-Optimum, eine höhere Gewinnwahrscheinlichkeit haben als die Log-Maximierung, bei niedrigerem Nutzen.
+- Ein Rückgang der Volatilität erhöht den Kelly-Hebel. Short-Volatilität kann diesen Rückgang verstärken, bis Hebelreibung den Prozess umkehrt und der Hebel mit steigender Volatilität fällt.
 
 ## Eigene Erkenntnisse
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Equity Curve
@@ -37,6 +37,13 @@ aktualisiert: 2026-12-13
 - Weicht die aktuelle Kurve bedeutsam in eine profitable Richtung von der historischen Performance ab, wird isoliert, was funktioniert; erzeugt die Abweichung überdimensionierte Verluste, wird die Trade-Größe reduziert und diagnostiziert.
 - Die Größe der Kante und die Variabilität der Tagesrenditen, die eine Funktion der Positionsgröße ist, bestimmen den Pfad der Gewinn- und Verlustkurve.
 - Die Aufgabe ist, den Forecaster mit der eigenen historischen Kante und der durchschnittlichen Gewinngröße zu füttern und die Gewinngröße so zu variieren, dass Risiko, Ertrag und Drawdown den Handel finanziell lohnen, ohne durch die Schwankungen des Portfolios zu überwältigen.
+- In der Ziemba-Hausch-Simulation über 700 Entscheidungspunkte liegt der größte Teil des Gewinns auf den Pfaden mit dem höchsten Endvermögen in den letzten 100 Punkten, und die Volatilität des Endvermögens ist bei höherem Kelly-Anteil in der Regel größer.
+- Selbst auf dem Pfad mit dem höchsten Endvermögen verliert 3/4-Kelly ungefähr zwischen Entscheidungspunkt 610 und 670.
+- Im Ziemba-Hausch-Lauf mit T = 40 ist das schlechteste Szenario für alle Kelly-Anteile dasselbe, sodass der Vermögensverfall bei höherem Anteil größer ist. Die Log-Vermögenspfade der Minima sind nahezu ein Spiegel der Maxima.
+- Im schlechtesten Szenario von Bicksler-Thorp Fall II wird der Pfad beim Verschwinden des Vermögens abgebrochen. Bei den aggressiven Strategien tritt der Bankrott schnell ein.
+- Beim höchsten Anteil in Bicksler-Thorp Fall I ist zugleich die Wachstumsrate und der Vermögensrückfall am größten.
+- Kelly-Wetter haben holprige Vermögenspfade und häufen am Ende meist mehr Vermögen an als andere Investoren.
+- Der Log-Wetter kann lange brauchen, bis er einem anderen Wetter voraus ist; der hohe Wachstumspfad ist zugleich der riskantere.
 
 ## Funktionsweise
 
@@ -89,6 +96,12 @@ aktualisiert: 2026-12-13
 - Trader B, 52 Prozent und Verhältnis 1,10, endete bei 769,9, 667,5, 614,7, 783,8, 528,7, 830,4, 933,0, 500,7, 791,5 und 884,2 Dollar.
 - Trader B gewann im Schnitt rund 3 Prozent über 100 Tage, und kein Lauf verlor Geld.
 - Bei Trader B waren Peak-to-Trough-Drawdowns von 700 bis 800 Dollar sichtbar. Mit drei Kontrakten werden daraus Drawdowns von 12 Prozent, mit zehn Kontrakten Drawdowns von mehr als 40 Prozent.
+- In der Ziemba-Hausch-Simulation mit 700 unabhängigen Wetten, je 14 Prozent Vorteil, und Startkapital 1.000 Dollar fiel ein Kelly-Pfad auf 18 Dollar, also einen Verlust von mehr als 98 Prozent; das Half-Kelly-Minimum lag bei 145 Dollar, einem Verlust von 85,5 Prozent.
+- Nach 700 Wetten lag Half-Kelly in 95,4 Prozent der 1.000 Läufe über dem Start, Full-Kelly in 87,0 Prozent; mehr als das 100-Fache erreichte Full-Kelly in 16,6 Prozent der Läufe und Half-Kelly in 0,1 Prozent.
+- Beim DrZ-System auf dem Kentucky Derby 1934 bis 1994 wuchs ein Start von 2.500 Dollar mit Full-Kelly auf 16.861 Dollar und mit Half-Kelly auf 6.945 Dollar; Wetten auf den Favoriten endeten bei 480 Dollar.
+- Keynes verlor um den Crash 1929 mehr als 50 Prozent seines Vermögens und lag danach über viele Jahre absolut und relativ vorn.
+- Princeton-Newport von November 1968 bis Dezember 1988 zeigt einen glatten kumulierten Pfad: keine Verlustquartale, nur drei Verlustmonate, jährliche Standardabweichung 4 Prozent.
+- Der Medallion Fund startet in der Vermögensgrafik mit 100 Dollar am 31. Dezember 1992; von Januar 1993 bis April 2005 gab es 17 Verlustmonate in 148 Monaten, 3 Verlustquartale in 46 und kein Verlustjahr.
 
 ## Unterschiedliche Quellenpositionen
 

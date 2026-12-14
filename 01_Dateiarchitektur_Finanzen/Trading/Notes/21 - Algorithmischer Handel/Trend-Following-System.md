@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Trend-Following-System
@@ -78,6 +78,8 @@ aktualisiert: 2026-12-13
 - Die feste Haltedauer ist der Standardausstieg auch für ein Momentum-Modell. Sie wird typischerweise kürzer, wenn mehr Händler die Gelegenheit aufgreifen.
 - Ein Ausstieg, sobald ein jüngeres Einstiegssignal gegen die Position steht, ist bei Momentum aus der Modelllogik begründet und ersetzt einen willkürlichen Stop-Preis.
 - Die Jahr-für-Jahr-Strategie nach Heston und Sadka 2007 ist eine saisonale Trendstrategie: jeden Monat die Titel kaufen, die im selben Monat des Vorjahres am besten waren, und die damals schlechtesten leerverkaufen.
+- Hedger zahlen über lange Zeiträume und im Mittel erwartete Kosten, und die Gegenseite der Spekulanten hat einen positiven Erwartungswert; der Index nimmt deshalb Positionen mit positivem Erwartungswert.
+- Als bekanntes Beispiel einer erfolgreichen Overlay-Strategie auf Trendfolge verweisen die Autoren auf Mulvey, Kaul und Simsek (2004); weitere Belege nennen Bodie und Rosansky (1980), Chan, Jegadeesh und Lakonishok (1996), Erb und Harvey (2006) sowie Rouwenhorst (1998).
 
 ## Funktionsweise
 
@@ -91,6 +93,10 @@ aktualisiert: 2026-12-13
 - Sie setzt seriell korrelierte Preisänderungen und Preismomentum voraus: was stark gestiegen ist, steigt eher weiter, als dass es fällt.
 - Kleinere Schwellen erzeugen mehr Transaktionen je Periode und höhere Transaktionskosten.
 - Die Relative Stärke ist eine Variante: sie setzt jüngere Preise ins Verhältnis zum Durchschnitt über eine festgelegte Periode, etwa sechs Monate, oder zum Preis am Periodenanfang; hohe Werte gelten als gute Anlagen.
+- Der Princeton University Index wendet Momentum- und Terminkurvenfaktoren auf Futures-Märkte an und erweitert die klassischen Trendfolgeregeln von Frank Vannerson bei Commodity Corp und später bei Mt. Lucas.
+- Als zweiter Faktor wird das Rendite-Momentum jedes Rohstoffs über die vergangenen sechs bis zwölf Monate gemessen; ist es positiv, wird das Exposure in diesem Rohstoff erhöht, und das Portfolio wird zweimal im Monat rebalanciert.
+- Dynamisches DEO nutzt die Trendeigenschaft der Zinsen und das Volatilitätsniveau der Aktienrenditen.
+- Die erwartete Rendite von Rohstoff-Futures hängt davon ab, wie stark Produzenten oder Konsumenten hedgen, ablesbar an der Form der Terminkurve; scharfes Contango spricht für Konsumenten als Haupthedger, Backwardation für Produzenten.
 
 ## Voraussetzungen
 
@@ -137,6 +143,7 @@ aktualisiert: 2026-12-13
 - Die längeren Filter derselben Tabelle: 12 Prozent ergibt 5,3 gegen 9,4 Prozent, 289 Trades, nach Kosten 2,3 Prozent; 14 Prozent ergibt 3,9 gegen 10,3, 224, 1,4; 16 Prozent ergibt 4,2 gegen 10,3, 172, 2,3; 18 Prozent ergibt 3,6 gegen 10,0, 139, 2,0; 20 Prozent ergibt 4,3 gegen 9,8, 110, 3,0.
 - Vor 2002 lag ihre durchschnittliche Jahresrendite über 13 Prozent vor Transaktionskosten. Der Autor findet den Effekt danach verschwunden.
 - Sein Backtest auf dem S&P-500-Bestand vom 23. November 2007, mit Survivorship Bias, ergibt minus 0,9167 durchschnittliche Jahresrendite und eine Sharpe Ratio von minus 0,1055. Die jüngsten fünf Jahre sind noch schlechter.
+- Auf 100 Prozent, Juli 1999 bis Juni 2009, hat PUI eine annualisierte geometrische Rendite von 7,32 Prozent, ein Verhältnis Rendite zu Volatilität von 0,95, ein Verhältnis Rendite zu maximalem Drawdown von 0,90, einen schlechtesten Monat von −6,37 Prozent und einen besten Monat von 5,56 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

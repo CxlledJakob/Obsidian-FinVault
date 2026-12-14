@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Regelbasiertes Handelssystem
@@ -286,6 +286,41 @@ aktualisiert: 2026-12-13
 - Die hier beschriebenen Untersuchungen gelten diskretionären Tradern, die ihre Musterauswahl systematischer machen wollen, nicht formalen Systementwicklern.
 - Wer viele Variablen über viele Zeiträume testen will, braucht eine relationale Datenbank oder eine eigene Testplattform wie TradeStation; für wenige Variablen über einen überschaubaren Zeitraum genügt eine flache Excel-Datei.
 - Automatisierte algorithmische Strategien haben Marktmuster besonders auf kurzen Fristen vollständig umgebaut.
+- Das universelle Portfolio ist eine explizite nicht antizipierende Regel. Das Anfangsportfolio ist gleichgewichtet. Danach ist b_k der leistungsgewichtete Mittelwert aller Portfolios im Simplex B = {b ≥ 0, Summe der Gewichte = 1}, mit Gewichten proportional zum bisher erzielten Vermögen S_{k−1}(b).
+- Die Regel hängt nur von den vergangenen Kursvektoren x_1, …, x_{k−1} ab. Für jede beschränkte Folge erreicht sie dieselbe exponentielle Wachstumsrate wie das beste konstant rebalancierte Portfolio bei Kenntnis der ganzen Folge.
+- Cover und Gluss (1986) hatten ein entsprechendes Ziel für diskretwertige Märkte teilweise mit sequentiellen Bayes-Regeln nach Robbins (1951) und Hannan und Robbins (1955) sowie mit Blackwells Approachability-Excludability (1956) erreicht.
+- Die Handelsregel bildet b_k als leistungsgewichtetes Mittel aller Portfolios mit nichtnegativen Gewichten der Summe 1: Zähler und Nenner sind die Integrale von b S_{k−1}(b) und von S_{k−1}(b).
+- Zur Berechnung auf Kursdaten wird das Integral durch die Summe über die 21 Punkte b = i/20 ersetzt. Das Teleskop des Vermögensprodukts bleibt gültig, und das Ergebnis ist das arithmetische Mittel der konstanten Rebalancing-Vermögen.
+- Die Regel schätzt keine Verteilung F. Sie gewichtet nur die bis zum Vortag aufgelaufene Leistung jedes konstanten Mixes.
+- Die Strategie, die das Maximum in Theorem 1 erreicht, hängt vom Horizont n ab. Das Dirichlet-gewichtete universelle Portfolio ist eine einzelne Strategie mit unendlichem Horizont und liegt für jedes m im schlechtesten Fall innerhalb eines von n unabhängigen konstanten Faktors von V_n.
+- Cover und Gluss (1986) beschränken die Tagesrenditen auf eine endliche Menge und geben, gestützt auf Blackwells Approachability-Excludability-Satz, einen Algorithmus an, der für zwei Aktien ein Vermögensverhältnis von mindestens e hoch minus c mal Wurzel aus n erreicht, mit einer positiven Konstante c.
+- Cover (1991) zeigt für μ-gewichtete universelle Portfolios bei beschränktem Verhältnis von höchster zu niedrigster Tagesrendite eine untere Schranke der Ordnung n hoch minus (m minus 1)/2. Der Vorfaktor hängt von der Determinante einer Sensitivitätsmatrix ab, die die empirische Volatilität der Preisfolge misst.
+- Merhav und Feder (1993) beweisen unter denselben Schranken an die Tagesrenditen polynomielle Schranken für das Vermögensverhältnis.
+- Cover und Ordentlich (1996) erweitern die Einzel-Folgen-Analyse des universellen Portfolios auf die Anlage mit Side Information, mit analogen Resultaten.
+- Die Einzel-Folgen-Analyse ist verteilungsfrei und setzt keine Zufälligkeit der Preise voraus. Preise dürfen beliebig steigen, fallen oder auf null gehen.
+- Eine Fixed-Mix-Strategie ist eine vollständig festgelegte selbstfinanzierende Regel: die Anteile des Vermögens in den Assets werden durch Umschichten konstant gehalten.
+- Die Regel verkauft Assets, deren Portfoliowert über der Gewichtsvorgabe liegt, und finanziert damit den Kauf der Assets, deren Gewicht zu niedrig ist.
+- Untersucht werden beliebige solche Regeln, nicht nur die wachstumsoptimale Kelly-Mischung. Optimalität und erwarteter Nutzen werden nicht verwendet; verglichen wird mit Buy-and-hold.
+- Unter einer Stationarität der relativen Preise oder der Renditen haben diese Regeln die Eigenschaft, dass Vermögen aus Volatilität wachsen kann.
+- Das System vergleicht die geschätzten Wahrscheinlichkeiten aller Zieleinläufe mit den gesetzten Beträgen und bestimmt die Einsätze über ein nichtlineares Programm, weil der Log-Nutzen das langfristige Wachstum maximiert und die Einsatzgröße die Quoten verändert.
+- Getestet wurde mit der exakten Lösung und mit Näherungen, die das System bei knapper Zeit an der Bahn ausführbar machen; beide erzeugten substanzielle positive Gewinne.
+- An der Bahn genügt ein Blick auf Wi, W und auf Pi und P oder Si und S.
+- Bahnen haben typischerweise weder öffentliche Telefone noch Strom, deshalb bleiben höchstens batteriebetriebene Rechner, und das Eintippen der exakten Daten dauert mehr als eine Minute.
+- Nebenrechnungen lassen je Rennen gewöhnlich höchstens drei Wetten übrig, sodass die eigentliche Optimierung einfach wird.
+- Für das britische Place-System liefern die Erwartungswert- und Kelly-Gleichungen einfache Grafiken.
+- Das Papier von 1985 erweitert das System auf nahezu beliebige Bahnen und Vermögensstände, auf Coupled Entries, auf mehrere Wetten, auf Take und Breakage und auf die Frage, wie viel gesetzt werden kann, bevor der Markt effizient wird.
+- Die Regression mit acht Eingaben, Vermögen, Wi*, Pi*, Wj*, Sj*, W, P und S, läuft auf einem Taschenrechner in etwa 35 Sekunden.
+- Die Näherung unterstellt, dass nur das Pferd mit dem höchsten Place-Ineffizienzverhältnis und das Pferd mit dem höchsten Show-Ineffizienzverhältnis gesetzt werden.
+- Kalibriert wurde für Vermögen von 2.500 bis 7.500 Dollar, Q gleich 0,829 und einen Tageshandle von etwa 1,2 Millionen Dollar.
+- An der Bahn wurden die Schwellen der erwarteten Rendite nach der Qualität der Pferde gesetzt: 1,14 in Aqueduct und Santa Anita, 1,20 in Exhibition Park und 1,10 an den Kentucky-Derby-Tagen.
+- Das Dr.-Z-System ist die Place-und-Show-Strategie aus Hausch, Ziemba und Rubinstein 1981 sowie Hausch und Ziemba 1985, ausgeführt in Ziemba und Hausch 1984 und 1987.
+- Dieselbe Strategie mit kleinen Änderungen gilt für britische Place-Wetten und für Länder mit ähnlichen Regeln, darunter Singapur.
+- In Großbritannien ist das System leicht anzuwenden; wegen der deutlich höheren Takes gibt es möglicherweise nur wenige solcher Wetten.
+- An nordamerikanischen Bahnen dominiert der Totalisator; feste Quoten der Sportwettenanbieter gibt es dort nicht, in England und anderen Commonwealth-Ländern dominieren Buchmacher.
+- Der Tote-Take ist größer als die durchschnittliche Marge der Buchmacher, und die Takes vor Ort sind viel kleiner als die Takes außerhalb der Bahn.
+- Das System verlangt für die britische Umsetzung die Sieg-Quote, die Place-Quote, die Zahl der Starter und die daraus berechnete Platzierungswahrscheinlichkeit.
+- Die aktiven Strategien sind Power-Strategien von Power 1 bis Power −75, die das Portfolio aus der empirischen Vergangenheitsverteilung wählen; Power 0 ist der logarithmische Investor.
+- Ihnen gegenüber stehen zehn Fixed-Weight-Portfolios A bis J, deren geometrische Mittel und Standardabweichungen von ln(1+r) in denselben Tabellen ausgewiesen werden.
 
 ## Funktionsweise
 
@@ -460,6 +495,7 @@ aktualisiert: 2026-12-13
 - Ein frühes und sehr einfaches Verfahren dieser Art stammt von Colonel Leonard P. Ayres, Cleveland Trust Company: Kurse erreichen gewöhnlich einen Boden, wenn der Anteil der betriebenen Hochöfen durch 60 Prozent fällt, und einen Hochpunkt, wenn er im Aufschwung durch 60 Prozent steigt. Der Höchststand der Anleihekurse liegt danach etwa 14 Monate und der Höchststand der Aktienkurse etwa zwei Jahre nach dem Tief der Roheisenproduktion.
 - Die A-, B- und C-Linien des Harvard Economic Service erschienen in wöchentlichen Briefen vom 3. Januar 1922 bis zum 26. Dezember 1931 und danach bis 1939 in größeren Abständen in The Review of Economic Statistics.
 - Der Independence Fund of North America, Inc. bot 1939 einen Investment Timing Service mit einer einzigen zusammengesetzten Indexlinie an.
+- Eine der Strategien ist ohne Unterbrechung in Small Stocks von Anfang 1942 bis zum ersten Quartal 1952, vom vierten Quartal 1963 bis zum zweiten Quartal 1974 und erneut ab dem dritten Quartal 1980.
 
 ## Unterschiedliche Quellenpositionen
 

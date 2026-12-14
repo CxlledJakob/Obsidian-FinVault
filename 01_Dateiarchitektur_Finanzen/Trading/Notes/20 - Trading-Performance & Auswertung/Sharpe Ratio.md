@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Sharpe Ratio
@@ -191,6 +191,36 @@ aktualisiert: 2026-12-13
 - Jeder institutionelle Zwang senkt tendenziell die Rendite einer Strategie, wenn nicht auch ihre Sharpe Ratio.
 - Strategien mit längerer Haltedauer haben typischerweise niedrigere Sharpe Ratios, vergrößern die Kapazität aber enorm.
 - Viele unabhängige Händler, die der Autor kennt, machen kleine, stetige, wachsende Gewinne und haben die Phasen, in denen große Fonds Milliarden verloren, nicht nur überlebt, sondern darin floriert.
+- Das Sharpe-Ratio-Portfolio maximiert (E[Rp] minus i) geteilt durch die Wurzel aus Var[Rp] und verwendet damit Nettorenditen und den risikolosen Satz, während die Decay-Rate-Regel Log-Bruttorenditen und die Zielwachstumsrate log r verwendet.
+- Das Tangentialportfolio wird geschätzt, indem die Inverse der Stichproben-Kovarianzmatrix mit dem Vektor der mittleren Überschussrenditen multipliziert und das Ergebnis normiert wird.
+- Für 1927 bis 2000 wird ein konstanter risikoloser Satz von null angesetzt, weil Geldspeichern ohne positiven konstanten Nominalzins unterstellt wird; Treasury Bills sind kein solcher konstanter Satz, und ein fester Vermögensanteil darin ist eine riskante Anlage wie jede andere.
+- Das Sharpe-Portfolio der zehn Branchen hat den Mittelwert 0,148, die Standardabweichung 0,153 und die Schiefe minus 0,02 und ist stark long in Nichtdauerhaften Konsumgütern, Öl und Telekommunikation sowie stark short in Other.
+- Die Decay-Rate-Portfolios haben dagegen eine Schiefe von etwa 1; die Gewichtungsunterschiede stammen aus dem Wachstumsziel, aus Log-Bruttorenditen statt arithmetischen Nettorenditen und aus höheren Momenten.
+- Bekaert und andere (1998) finden bei Risikoaversion nahe 10 nur etwa zwei Prozentpunkte Gewichtungsunterschied, wenn die Schiefe von minus 1 bis 2 läuft; Zielrate und Logrenditen erklären deshalb den größeren Teil der Abweichung vom Sharpe-Portfolio.
+- Die mittlere-Standardabweichungs-Grenze minimiert die Standardabweichung zu einer vorgegebenen mittleren Rendite; die alternative Grenze maximiert die Decay Rate der Unterperformance zu einer vorgegebenen Zielwachstumsrate und ist in dem Beispiel konvex.
+- Ein Bewertungsmodell mit Decay-Rate-Investoren könnte das CAPM übertreffen, das Sharpe-Ratio-maximierende Investoren enthält; diese Frage bleibt offen.
+- Zum Ziel von 10 Prozent hat das Decay-Rate-Portfolio der zehn Branchen für jede Horizontlänge T eine niedrigere geschätzte Unterperformance-Wahrscheinlichkeit als das Sharpe-Ratio-maximierende Portfolio.
+- Die Beziehung zwischen möglichen Zielwachstumsraten und den zugehörigen maximalen Decay Rates bildet eine Effizienzgrenze, die an die Stelle der vertrauten Mean-Variance-Grenze tritt.
+- Diese Schätzung der Unterperformance vergleicht die drei konstant rebalancierten Portfolios, indem ihre Logrenditen je Horizont 5000-mal neu gezogen werden.
+- Ziemba 2005 ersetzt in der Downside Symmetric Sharpe Ratio die Gewinne durch das Spiegelbild der Verluste, sodass nur Verluste in die Streuung eingehen und Gewinne sie nicht erhöhen.
+- Die gewöhnliche Sharpe Ratio erhöht die Portfoliostandardabweichung auch durch Gewinne und bestraft damit Anleger, die überwiegend gewinnen und selten verlieren.
+- Mit der gewöhnlichen Sharpe Ratio liegt die Ford Foundation vor Berkshire Hathaway, obwohl das geometrische Mittel der Rendite von Berkshire deutlich höher ist.
+- Nur Berkshire verbessert sich beim Wechsel auf die DSSR; Ford Foundation und die Harvard-Stiftung bleiben leicht besser, weil Berkshire die meisten großen Gewinne und zugleich mehr große monatliche und vierteljährliche Verluste hat als die anderen untersuchten Fonds.
+- Die untersuchten Fonds haben DSSRs um 1,0.
+- Princeton-Newport hat über 1969 bis 1988 eine DSSR von 13,8, einen sehr glatten Vermögenspfad, nur drei Verlustmonate und keine Verlustquartale oder Verlustjahre.
+- Renaissance Medallion hat von Januar 1993 bis April 2005 eine DSSR von 26,4, sehr wenige Verlustmonate oder Verlustquartale, keine Verlustjahre und sehr hohe Mittelrenditen.
+- Berkshire ist auf Full-Kelly-Langfristwachstum ausgerichtet; Monats-, Quartals- und Jahresrenditen sind dort nicht das Ziel.
+- Die Sharpe Ratio des kombinierten Systems verbessert sich, weil die Strategien ihre besten Renditen zu verschiedenen Zeitpunkten liefern.
+- Die Sharpe Ratio gilt im Wesentlichen nur bei quadratischer Präferenz oder Normalverteilung und kann bei schiefen Renditen irreführen, besonders wenn hohe Einzelrenditen mit Capital-Growth-Einsätzen und hoher Vermögensschwankung zusammengehen.
+- Sie wird typischerweise mit arithmetischen Renditen gerechnet, weil Mean-Variance und CAPM statische Einperiodentheorien sind; über die Zeit ist das geometrische Mittel genauer, weil das arithmetische nach oben verzerrt ist.
+- Sharpe Ratios sind mit geometrischen Mitteln fast immer niedriger als mit arithmetischen; die Differenz ist eine Funktion der Renditevolatilität, die Rangfolge der hier verglichenen Fonds bleibt dieselbe.
+- Die symmetrische Downside-Sharpe misst die Downside-Varianz der Verlustmonate von der Benchmark null, nicht vom Mittel, und setzt als Gesamtvarianz das Doppelte dieser Downside-Varianz, sodass die Aufwärtsseite symmetrisch zur Abwärtsseite eingeht und nicht mit den tatsächlichen Gewinnen.
+- Das Maß ist ad hoc, wie alle Performancemaße, und passt zu einem Investor, dessen Nutzen auf dem Negativen der Unnutzen der Verluste beruht; es vermeidet, überlegene Gewinnmonate zu bestrafen.
+- Die gewöhnliche Sharpe Ratio bestimmt die optimale Wachstumsrate im Capital-Growth-Fall.
+- Hodges’ verallgemeinerte Sharpe-Kennzahl nutzt exponentielle Nutzenfunktion mit konstanter absoluter Risikoaversion und allgemeine Renditeverteilungen und fällt bei Normalverteilung mit der gewöhnlichen Sharpe Ratio zusammen; als bessere Nutzenfunktion gilt negative Power mit konstanter relativer Risikoaversion.
+- Goetzmann und andere sowie Spurgin zeigen, dass Manager die Sharpe Ratio erhöhen können, indem sie Calls verkaufen und aus dem Erlös Puts kaufen und so die Portfoliovarianz kappen; das kann bei höherer Sharpe Ratio zu schlechterem Endvermögen führen.
+- Im CAPM liegt das Marktportfolio auf dem effizienten Rand in einem im Allgemeinen eindeutigen Punkt, und die Gerade von diesem Punkt zum Punkt Varianz null und Rendite r ist Tangente. Ihre Steigung ist die Sharpe Ratio (m_0 − r)/s_0.
+- Die maximale stetige Kelly-Wachstumsrate ist bei festem r nur eine Funktion dieser Sharpe Ratio: g∞(f*) = S²/2 + r.
 
 ## Funktionsweise
 
@@ -233,6 +263,7 @@ aktualisiert: 2026-12-13
 - Über die Portfolios J und K lässt sich a priori nichts sagen, bevor die Borrowing-Lending-Linien ergänzt sind. Danach dominiert eine Kombination aus dem Portfolio J mit größerer Rendite je Variabilität und risikolosen Anlagen jede Kombination aus K und Anlagen.
 - Die Ratio wird regelmäßig benutzt, um Portfoliorenditen um das Risiko zu bereinigen und diese risikobereinigten Renditen mit Marktdurchschnitten wie S&P 500 und DJIA zu vergleichen.
 - Sharpe- und Treynor-Ratio messen beide die Überschussrendite je Risikoeinheit. Die Sharpe Ratio liefert sie je Einheit Gesamtrisiko, gemessen als Standardabweichung, die Treynor Ratio je Einheit systematischen Risikos.
+- Die einfache Modifikation nimmt an, dass die Upside-Abweichung identisch mit dem Downside-Risiko ist, und liefert damit realistischere Ergebnisse.
 
 ## Voraussetzungen
 
@@ -328,6 +359,9 @@ aktualisiert: 2026-12-13
 - Hochfrequenzstrategien sind sehr schwer zu backtesten und in der Ausführung stark technikabhängig.
 - Professionelle Firmen schreiben die Strategien in C und stellen die Server neben die Börse oder an ein großes Internet-Rückgrat, um Mikrosekunden Verzögerung zu vermeiden.
 - Die Sharpe Ratio ist verlockend und die Renditen extrem, wirklich hochfrequenter Handel ist für einen unabhängigen Händler am Anfang aber keineswegs leicht.
+- Die Sharpe Ratio ist ein sehr nützliches Performancemaß, hat aber den Nachteil, dass sie auf der Mean-Variance-Theorie beruht und damit im Wesentlichen nur bei quadratischen Präferenzen oder Normalverteilungen gilt.
+- Schiefe Renditen können irreführende Schlüsse erzeugen, besonders bei überlegenen Anlegern mit vielen hohen Renditen.
+- Viele dieser Anleger setzen Capital-Growth-Wetten um; das erzeugt höhere Wachstumsraten und zugleich eine höhere Schwankung des Vermögens.
 
 ## Beispiele
 
@@ -411,6 +445,23 @@ aktualisiert: 2026-12-13
 - Dieselbe Strategie mit Positionsupdate zur Eröffnung statt zum Schluss erreicht 4,43 vor Kosten und 0,78 nach Kosten.
 - SPY hat bei 7,231 Prozent mittlerer Jahresüberschussrendite und 16,91 Prozent annualisierter Standardabweichung eine Sharpe Ratio von 0,4275. Mit Kelly-Hebel 2,528 beträgt das gehebelte zusammengesetzte Wachstum 13,14 Prozent.
 - Das Kelly-Portfolio aus OIH, RKH und RTH hat die Sharpe Ratio 0,4751 und eine maximale zusammengesetzte Wachstumsrate von 15,29 Prozent.
+- Über 14,42 Jahre Emerging Markets beträgt die Sharpe Ratio 0,10 für den kapitalisierungsgewichteten EEM, 0,31 für das gleich gewichtete rebalancierte Portfolio und 0,35 für 130/20.
+- Über 4,42 Jahre ab 2005 betragen die Sharpe Ratios 0,18, 0,27 und 0,27.
+- Juli 1999 bis Juni 2009 liegt das Verhältnis Rendite zu Volatilität bei 0,53 für DEO und bei 0,95 für PUI.
+- Für das kombinierte Portfolio 1. Juli 1999 bis 30. Juni 2009 beträgt das Verhältnis Rendite zu Volatilität 1,69, gegen −0,14 für den S&P 500, 0,10 für EAFE, 0,51 für die 30-jährige Anleihe, 0,23 für den AIG-Rohstoffindex und 0,43 für den GS-Rohstoffindex.
+- Die jährlichen Standardabweichungen desselben Vergleichs sind 14,94 Prozent für die kombinierten Strategien, 15,92 Prozent für den S&P 500, 18,08 Prozent für EAFE, 13,59 Prozent für die 30-jährige Anleihe, 17,46 Prozent für den AIG-Index und 25,05 Prozent für den GS-Index.
+- Exhibit 1 zeichnet mit Monatsdaten von Dezember 1985 bis März 2000 die Vermögensstände des Windsor Fund von George Neff, der Ford Foundation, des Tiger Fund von Julian Robertson, des Quantum Fund von George Soros, von Berkshire Hathaway unter Warren Buffett, des S&P-500-Total-Return-Index, der US-Treasuries und der T-Bills; Jahresdaten stehen in Exhibit 2.
+- Exhibit 3 zeigt Mittel, Standardabweichungen und die Sharpe-Ratios nach Sharpe (1966, 1994) dieser sechs Fonds auf Monats-, Quartals- und Jahresbasis, jeweils für arithmetische und geometrische Nettogesamtrenditen, dazu das Harvard-Endowment auf Quartalsbasis, US-Treasuries, T-Bills, die US-Inflation und die Zahl negativer Monate und Quartale.
+- Dezember 1985 bis April 2000, gewöhnliche Sharpe Ratio: Harvard und Ford vorn, dann Tiger, S&P 500 Total Return, Berkshire, Quantum, Windsor und US-Treasuries; Ford und Harvard hatten weniger Wachstum und deutlich weniger Schwankung.
+- Bei Monatsdaten und arithmetischem Mittel ändern sich die Werte von gewöhnlicher zu symmetrischer Downside-Sharpe so: Ford 0,970 auf 0,920, Tiger 0,879 auf 0,865, S&P 500 0,797 auf 0,696, Berkshire 0,773 auf 0,917, Quantum 0,622 auf 0,458, Windsor 0,543 auf 0,495; nur Berkshire steigt.
+- Berkshire verlor in Verlustmonaten im Mittel 5,36 Prozent bei einem Gesamtmittel von +2,15 Prozent; Ford verlor 2,44 Prozent bei einem Gesamtmittel von +1,19 Prozent. Annualisiert liegen Berkshires Monatsverluste über 64 Prozent, die der Ford Foundation unter 27 Prozent.
+- Die Ford Foundation hatte nur ein Verlustjahr, mit −1,96 Prozent; Berkshire hatte zwei, mit −23,1 und −19,9 Prozent. Für eine Downside-Sharpe auf Jahresbasis reichen die Daten nicht.
+- Auf Quartalsbasis schlägt Harvard die Ford Foundation in der gewöhnlichen Sharpe Ratio, Ford ist in der symmetrischen Downside-Kennzahl besser; beide Stiftungen liegen vor Berkshire.
+- Clifford, Kroner und Siegel, Juli 1977 bis März 2000: Sharpe Ratio Berkshire 0,850, Ford 0,765, S&P 500 0,676.
+- Keynes’ Sharpe-Index für den King’s College Chest Fund 1927 bis 1945 beträgt 0,385.
+- Medallion, Januar 1993 bis April 2005, arithmetische Mittel: Sharpe Ratio jährlich 1,68, vierteljährlich 1,09, monatlich 0,76; symmetrische Downside-Sharpe 26,4, 11,6 und 2,20. Die jährliche 26,4 ist die höchste gesehene und liegt über Princeton-Newports 13,8 der Jahre 1969 bis 1988.
+- Die Quartals-Standardabweichung der DSSR ist die Monats-Standardabweichung mal der Wurzel aus 3, die jährliche mal der Wurzel aus 12; geometrische Mittel ändern die Schlussfolgerungen im Wesentlichen nicht.
+- Über 1985 bis 2002 hatten die auf den S&P 500 verkauften Calls und die gekauften Puts im Durchschnitt beide negative Erwartungswerte.
 
 ## Unterschiedliche Quellenpositionen
 

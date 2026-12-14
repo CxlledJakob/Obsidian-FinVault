@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Gewinnziel
@@ -119,6 +119,26 @@ aktualisiert: 2026-12-13
 - Wie Geschäfte Zielrenditen auf ihre Investitionen setzen, setzen Trader Zielrenditen auf ihre Trade-Ideen.
 - Das Ziel definiert die mögliche Bewegung zugunsten; der Stop-Loss-Punkt fasst die adverse Bewegung, die vor dem Ausstieg hingenommen wird.
 - Wer ohne klar definierte Ziele und Stop-Losses handelt, gleicht einem Wissenschaftler ohne klare Hypothese: man kann handeln, um zu sehen, was geschieht, aber das wird auf lange Sicht kaum profitabel sein.
+- Browne definiert Wachstum als das möglichst schnelle Erreichen eines hohen Vermögensziels und löst zwei Varianten: minimale erwartete Zeit bis zum Ziel und maximale erwartete abgezinste Belohnung bei Erreichen des Ziels.
+- Die optimalen Wachstumspolitiken investieren einen proportionalen Betrag des Abstands zur Gefahrenzone und ähneln damit den CPPI-Politiken von Black und Perold (1992).
+- Ein Wachstumsmaß von MacLean, Ziemba und Blazenko ist die mittlere erste Durchgangszeit bis zu Vermögen mindestens U; ein Sicherheitsmaß ist die Wahrscheinlichkeit, U über dem Start zu erreichen, bevor L darunter erreicht wird.
+- Die Überlebensaufgabe maximiert die Wahrscheinlichkeit, die sichere Region c/r vor dem Bankrottpunkt a zu erreichen. Für ein Zwischenziel b strikt unter c/r existiert eine optimale Politik.
+- Diese Politik investiert einen konstanten Anteil des Abstands zum sicheren Punkt c/r, unabhängig vom konkreten Ziel b und vom Bankrottpunkt a, und wird mit Annäherung an b vorsichtiger.
+- Browne (2000) misst die Rendite als erwartete Zeit bis zu Anlagezielen relativ zu einer Benchmark und maximiert sie unter einer Shortfall-Nebenbedingung.
+- Die Graphen der Wachstum-Sicherheit-Analyse vergleichen die Wachstumsrate mit der Wahrscheinlichkeit, das höhere Ziel vor dem tieferen Niveau zu erreichen.
+- In der sicheren Region minimiert die Kelly-Anlage des Überschusses über c/r die erwartete Zeit bis zu einem höheren Zielvermögen b, und eine verwandte konstante Überschussquote maximiert die erwartete diskontierte Belohnung für das Erreichen dieses Ziels.
+- Die minimale erwartete Zeit beträgt (1/(r + γ)) ln((r b − c)/(r x − c)) und hängt nicht davon ab, dass die Anlagequote selbst vom Ziel b abhinge. Die Quote ist vom Ziel unabhängig.
+- Ein Sicherheitsmaß ist die Wahrscheinlichkeit, ein Ziel U oberhalb des Startvermögens zu erreichen, bevor ein tieferes Niveau L erreicht wird. Verdoppeln vor Halbieren ist der Fall U = 2 y0 und L = y0/2.
+- Ein weiteres Sicherheitsmaß ist die Wahrscheinlichkeit, ein vorgegebenes Vermögen bt bis zu einem festen Zeitpunkt zu erreichen.
+- Die erwartete Erstpassagenzeit misst, wie lange es im Mittel dauert, ein bestimmtes Vermögensniveau zu erreichen, im Beispiel den Stand eines Millionärs.
+- Die Wahrscheinlichkeit, ein festes Zielvermögen in einer festen Frist zu erreichen, wird am Beispiel von 200.000 Dollar in hundert Tagen illustriert.
+- Für Blackjack, Lotto und den Jahresspread wird die Wahrscheinlichkeit berichtet, zu verdoppeln, zu vervierfachen, zu verdreifachen oder zu verzehnfachen, bevor das Vermögen halbiert wird.
+- Im Lotto-Fall A dauert das Ziel 10 Millionen Dollar vor einem Fall auf 1 Million Dollar bei vollem Kelly im Mittel 22 Millionen Jahre, bei Half Kelly 384 Millionen Jahre und bei Quarter Kelly 915 Millionen Jahre, gerechnet mit 100 Ziehungen im Jahr. Im Fall B sind es 2,5, 19,3 und 482 Millionen Jahre.
+- Ein mögliches Ziel ist, die Wahrscheinlichkeit des Totalverlusts innerhalb von N Versuchen zu minimieren; ein anderes, die Wahrscheinlichkeit zu maximieren, ein festes Ziel an oder vor dem N-ten Versuch zu erreichen.
+- Die Wahrscheinlichkeit, das Ziel C irgendwann bis zum Versuch n zu berühren, wird über die Brownsche-Bewegungs-Formel für das Supremum genähert; die Näherung ist nur für großes n gut.
+- Die Wahrscheinlichkeit, am Ende von n Versuchen über dem Ziel zu liegen, ist ein einfacheres Problem als das Berühren irgendwann bis n. Der nach diesem Kriterium optimale feste Bruch ist nicht der Kelly-Bruch.
+- Die Strategie, die die Wahrscheinlichkeit maximiert, C bis zur Zeit n zu erreichen, setzt im Allgemeinen veränderliche Brüche, abhängig von Restzeit und Abstand zum Ziel.
+- Die erwartete Zahl der Versuche bis zum Ziel C ist in stetiger Näherung (ln C)/g(f) und hat das eindeutige Minimum bei f*. Asymptotisch minimiert Kelly die erwartete Zeit: das Verhältnis der Kelly-Zeit zur größten unteren Schranke über alle Strategien geht mit wachsendem C gegen 1.
 
 ## Funktionsweise
 
@@ -238,6 +258,10 @@ aktualisiert: 2026-12-13
 - Die Commercial Investment Trust 6,5-Prozent-Preferred von 1925 trug Warrants auf Stammaktien zu einem Anfangspreis von 80 Dollar. 1929 notierten die Warrants bis 69,50 Dollar je Vorzugsaktie. Der Inhaber konnte die spekulative Komponente teuer verkaufen und die Vorzugsaktie behalten. Sie blieb durch die Depression ein Anlagetitel und wurde am 1. April 1933 zu 110 gekündigt. Die Stammaktie notierte damals umgerechnet bei etwa 50 Dollar je alte Aktie. Wäre die Vorzugsaktie wandelbar gewesen, hätten viele Inhaber gewandelt und die Stammaktien behalten und statt eines großen Gewinns einen erheblichen Verlust getragen.
 - Im Beispiel ist das unmittelbare Ziel 51 Dollar je Aktie, der Kauf liegt bei 49 Dollar und der Stop bei 48 Dollar, also zwei Punkte Ziel gegen einen Punkt Risiko.
 - Liegt der Kurs bei derselben Nachricht schon bei 50 Dollar, bleibt ein Punkt Ziel gegen zwei Punkte mögliches Risiko.
+- Bei p = 0,51, Ziel Verdopplung, n = 10.000 ist die genäherte Wahrscheinlichkeit, das Ziel irgendwann zu berühren, 0,9142 beim Bruch 0,0117 und 0,9214 beim Kelly-Bruch 0,02.
+- Die Wahrscheinlichkeit, nach n Versuchen über dem Ziel zu liegen, beträgt in demselben Beispiel 0,7947 für den Hecht-Bruch 0,0117 und 0,7433 für den Kelly-Bruch 0,02.
+- Extremfall n = 1 und Ziel 2: liegt das Startkapital unter 1, ist die Erfolgswahrscheinlichkeit 0; liegt es zwischen 1 und 2, muss mindestens der Bruch (2 − X_0)/X_0 gesetzt werden, und die Erfolgswahrscheinlichkeit ist p.
+- Extremfall n = 10, Ziel 1.024, Start 1: nur der Bruch 1 in jedem Versuch kann Erfolg haben, mit Wahrscheinlichkeit p hoch 10; für Kelly und jeden anderen Bruch ist sie 0, sofern p < 1.
 
 ## Unterschiedliche Quellenpositionen
 

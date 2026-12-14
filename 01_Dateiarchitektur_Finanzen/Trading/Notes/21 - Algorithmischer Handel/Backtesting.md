@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Backtesting
@@ -539,6 +539,22 @@ aktualisiert: 2026-12-13
 - Mit Übung lassen sich etliche Muster in der ein bis zwei Stunden nach dem Close oder vor der Eröffnung untersuchen.
 - Analysen informieren nur über historische Tendenzen; folgt der Markt dem Skript nicht, sind besondere situative Kräfte am Werk, und daraus können gute Trades entstehen.
 - Die Beziehungen, die man geprüft hat, und das, was sie ergaben, werden festgehalten, damit spätere Suchen sich nicht wiederholen.
+- Das Place-und-Show-System wurde an zwei Datensätzen geprüft: Santa Anita 1973/74 mit 627 Rennen über 75 Tage und 5895 Pferden sowie Exhibition Park 1978 mit 1065 Rennen über 110 Tage und 9037 Pferden, und es erzeugte substanzielle positive Gewinne.
+- Die Auswertung setzt in jedem Rennen die optimalen Place- und Show-Einsätze beim aktuellen Vermögen, rechnet die Auszahlung aus Crowd-Einsätzen plus eigenen Einsätzen unter Track Take und Breakage und schreibt Gewinn oder Verlust fort.
+- Ein begleitendes Modell soll zeigen, dass die Gewinne aus der Identifikation von Marktineffizienzen stammen und nicht aus Zufall.
+- Die exakte Log-Rechnung an Exhibition Park mit Startvermögen 2.500 Dollar und Schwelle 1,20 endet bei 5.197 Dollar; die Regressionsnäherung endet bei 7.698 Dollar und setzt 174 statt 111 Wetten, also 63 Wetten mehr, die netto positiv sind.
+- Dieselbe Näherung, ohne neu geschätzte Koeffizienten, hebt in Santa Anita ein Startvermögen von 2.500 Dollar auf 8.104 Dollar.
+- Im Sommer 1980 wurden an Exhibition Park an 9 Tagen und 90 Rennen die Daten zwei Minuten vor Schluss erfasst; 22 berechnete Wetten heben 2.500 Dollar auf 3.716 Dollar, ein Gewinn von 1.216 Dollar.
+- Die größengewichtete Gewinnwahrscheinlichkeit dieser 22 Wetten ist 0,771; bei inhaltsleerer Theorie und etwa 83 Prozent Rückzahlung wäre (1 plus w) mal π gleich 0,83.
+- Die 22 Wetten setzen zusammen 5.304 Dollar und erzielen 1.216 Dollar Gewinn, also 22,9 Prozent; die Normalapproximation setzt die Wahrscheinlichkeit, diese Rendite durch Zufallswetten zu erreichen, auf 3 mal 10 hoch minus 5.
+- Gilt π gleich 0,771 und (1 plus w) mal π gleich 1,229 als typisch, ist die Wahrscheinlichkeit einer nicht positiven Nettorendite bei 22 Wetten 0,054, bei 50 Wetten 0,008 und bei 100 Wetten 0,0003, angenähert durch die Standardnormalverteilung an der Stelle minus 0,342 mal Wurzel aus n.
+- Grauer und Hakansson lösen in jeder Periode das Portfolio neu, setzen die Gewichte auf die dann realisierten Renditen und wiederholen den Zyklus; berichtet werden Bruttorenditen ohne Transaktionskosten und Steuern, und der Investor beeinflusst die Preise nicht.
+- Die Wahrscheinlichkeitsinputs und die realisierten Renditen stammen aus den Gesamtrenditen von Aktien, langfristigen Staatsanleihen, langfristigen Unternehmensanleihen und Small Stocks 1926 bis 1983 im Ibbotson-Sinquefield-CRSP-File, einschließlich Dividenden und Kursgewinn.
+- Ohne Hebel, bei vierteljährlicher Revision und 40-Quartals-Schätzfenster sind die höchsten geometrischen Jahresmittel ohne Small Stocks 7,75 Prozent für 1936 bis 1947, 15,69 Prozent für 1948 bis 1965, 7,38 Prozent für 1966 bis 1983 und 10,11 Prozent für 1936 bis 1983.
+- Mit Small Stocks werden diese höchsten geometrischen Mittel gleichmäßiger: 15,79, 15,27, 14,97 und 14,54 Prozent in denselben vier Zeiträumen.
+- Die Strategie für britische Place-Pools hat positive Erwartungswerte; bei dem höheren Track Take ist offen, wie oft profitable Wetten auftreten und wie die langfristige Performance ausfällt.
+- Das nordamerikanische Place-und-Show-System hatte erheblichen Erfolg; dasselbe Vorgehen mit Anpassungen wird auf britische Place-Wetten und auf Bahnen mit ähnlichen Regeln wie in Singapur übertragen.
+- Der einfache Wahrscheinlichkeitsansatz, der nur die Vergangenheit nutzt, um die Zukunft naiv zu prognostizieren, ist in Verbindung mit der Mehrperioden-Investitionstheorie offenbar nicht ohne Wert.
 
 ## Funktionsweise
 
@@ -612,6 +628,9 @@ aktualisiert: 2026-12-13
 - MATLAB ist in großen Häusern eine der üblichsten Plattformen und eignet sich für große Aktienportfolios, etwa 1.500 Symbole. Statistikmodule, darunter die Hauptkomponentenanalyse für Faktormodelle der Statistical Arbitrage, und freie Pakete wie ein Kointegrationspaket sind eingebaut oder nachladbar. Eine Lizenz kostet über 1.000 Dollar. Klone sind O-Matrix, Octave und Scilab, für einige hundert Dollar oder gratis. Teurere Klone sind MATLAB-kompatibler. Als Ausführungsplattform ist MATLAB unhandlich, deshalb entsteht oft ein separates Ausführungssystem in einer anderen Sprache.
 - TradeStation verbindet als Broker Backtest und Ausführung mit den eigenen Servern. Die historischen Daten liegen bereit, und nach dem Backtest kann dasselbe Programm Orders erzeugen und an den Broker senden. Die Strategie bindet an TradeStation als Broker. Die proprietäre Sprache ist weniger flexibel als MATLAB und enthält nicht alle fortgeschrittenen statistischen Funktionen.
 - Die Zusammenfassung nennt als Stellschrauben eines realistischen Backtests die Split- und Dividendenanpassung, das Rauschen in Tageshoch und -tief, Survivorship Bias, die annualisierte Sharpe Ratio, den Maximum Drawdown, Look-ahead Bias, Data-Snooping-Bias samt Stichprobengröße, Out-of-Sample-Test und Sensitivitätsanalyse, die Transaktionskosten und kleine Strategievarianten.
+- Grauer und Hakansson rechnen den Leverage-Fall mit vierteljährlicher Portfoliorevision und einem Schätzfenster von 32 Quartalen über 1934 bis 1983, jeweils mit und ohne Small Stocks.
+- Werden die Portfolios nur einmal jährlich statt vierteljährlich revidiert, mit Schätzperioden von 8 und 10 Jahren, bleiben die Unterschiede in Renditen und Portfoliozusammensetzungen gering.
+- Schätzfenster von 24 und von 40 Quartalen führen ebenfalls nur zu geringen Unterschieden gegenüber dem 32-Quartals-Fenster.
 
 ## Regeln und Kriterien
 
@@ -730,6 +749,8 @@ aktualisiert: 2026-12-13
 - Änderungen, die das Trainingsset verbessern, müssen auch das Testset verbessern. Die Verfeinerung soll in der Fundamentalökonomie oder einem gut untersuchten Marktphänomen gründen, nicht in einer willkürlichen Probierregel. Sonst droht Data-Snooping-Bias.
 - Bekannte einfache Strategien, etwa Aktien-Pairs, bleiben teils profitabel, doch die Renditen schwinden, weil zu viele Händler die Marge weghandeln. Weniger bekannte Varianten sind weniger ausgebeutet: Pharmaaktien wegen des Nachrichteneinflusses ausnehmen, Titel mit anstehender Fusion oder Übernahme ausnehmen, Ein- und Ausstiegszeit oder -frequenz ändern, oder das Aktienuniversum wechseln.
 - Was auf Small Caps eine sehr gute Sharpe Ratio hat, kann auf Large Caps sehr unprofitabel werden.
+- Satz 5.1 ist eine Unterschranke von S_n gegen S* für jedes endliche n und jede Kursfolge mit den dortigen Schranken für Lage des Maximums und Krümmung, nicht nur eine asymptotische Aussage.
+- Weil S_n unter Vertauschung der Kursreihenfolge unverändert bleibt, hat der Crash von 1929 für dieses Vermögen keine schlimmeren Folgen, als wären die schlechten Tage unter die guten gemischt.
 
 ## Risiken und Grenzen
 
@@ -949,6 +970,17 @@ aktualisiert: 2026-12-13
 - Die Januar-Strategie auf den S&P 600 kauft das unterste Dezil der Vorjahresrenditen und verkauft das oberste Dezil leer. Die Portfoliorendite ist die halbe Differenz der mittleren Januar-Renditen abzüglich zweimal 5 Basispunkten Einwegkosten.
 - Das Programm gibt als letzten Haltetag und Portfoliorendite aus: 20051230 minus 0,0244, 20061229 minus 0,0068 und 20071231 plus 0,0881.
 - Beim Benzin-Future sind die Ergebnisse 2007 und 2008 echte Trades, ausgedrückt als 2 mal QU, die früheren Jahre der Tabelle Backtests. Beim Erdgas ist 2008 ein echter Trade, ausgedrückt als 4 mal QG.
+- Cover prüft das universelle Portfolio an New-Yorker Kursen ohne statistische Annahme. Iroquois Brands und Kin Ark steigen über die 22 Jahre bis 1985, dividendenadjustiert, um die Faktoren 8,9151 und 4,1276.
+- Auf dem Gitter der Anteile i/20 ist das beste konstante Rebalancing b* = 0,55 und erzielt den Faktor 73,619. Das universelle Portfolio erzielt 38,6727 und liegt über beiden Einzelaktien.
+- Dieselbe Historie liefert für den konstanten Mix 0,80/0,20 den Faktor 37,5429, für 0,50/0,50 den Faktor 72,5766, für 100 Prozent Iroquois 8,9151 und für 100 Prozent Kin Ark 4,1276. Das quantisierte Zielvermögen ist das Maximum dieser 21 Werte.
+- Die Integrale werden durch Summen über b = i/20, i = 0, …, 20, ersetzt. Das Produkt teleskopiert weiter, und das universelle Vermögen ist das arithmetische Mittel der Vermögen dieser konstanten Rebalancing-Portfolios.
+- Bei erwartetem Log-Wetten mit Startvermögen 10.000 Dollar und erwarteter Rendite mindestens 1,16 nennt die Santa-Anita-Abbildung Vermögensstände von 17.263 und 17.242 Dollar.
+- Zufälliges Wetten desselben Einsatzes von 116.074 Dollar bei 82,5 Prozent Rückzahlung endet in Santa Anita rechnerisch bei 10.000 minus 0,175 mal 116.074, also bei minus 10.313 Dollar, ohne Breakage.
+- In Exhibition Park setzt die Log-Strategie mit Schwelle 1,20 und Startvermögen 10.000 Dollar insgesamt 38.461 Dollar; zufälliges Wetten desselben Betrags bei 81,9 Prozent Rückzahlung endet bei 3.035 Dollar, ebenfalls ohne Breakage.
+- Über Aqueduct 1981/82, Santa Anita 1973/74, Exhibition Park 1978 und 1980 sowie die Kentucky-Derby-Tage 1981 bis 1983, jeweils mit 2.500 Dollar Startvermögen, stehen 531 Systemwetten, 162.477 Dollar Einsatz, 26.035 Dollar Track Take und 18.505 Dollar Gewinn, also 11,4 Prozent auf den Einsatz.
+- Aqueduct 1981/82: 43 Tage, 380 Rennen, Take 15 Prozent, Schwelle 1,14, 124 Wetten, 68 gewonnen, 55 Prozent und größengewichtet 65 Prozent, Einsatz 42.686 Dollar, Gewinn 3.792 Dollar, 3,33 Dollar je 2-Dollar-Wette, Rendite 8,9 Prozent.
+- Santa Anita 1973/74: 75 Tage, 627 Rennen, Take 15 Prozent, Schwelle 1,14, 192 Wetten, 114 gewonnen, 59 Prozent und größengewichtet 69 Prozent, Einsatz 51.631 Dollar, Gewinn 2.837 Dollar, 3,16 Dollar je 2 Dollar, Rendite 5,5 Prozent.
+- Exhibition Park 1978: 110 Tage, 1.065 Rennen, Take 18,1 Prozent, Schwelle 1,20, 174 Wetten, 97 gewonnen, 56 Prozent und größengewichtet 72 Prozent, Einsatz 49.991 Dollar, Gewinn 5.198 Dollar, 3,08 Dollar je 2 Dollar, Rendite 10,4 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

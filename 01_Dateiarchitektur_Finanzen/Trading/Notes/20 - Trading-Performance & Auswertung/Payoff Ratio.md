@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Payoff Ratio
@@ -46,6 +46,11 @@ aktualisiert: 2026-12-13
 - Der Erfolg der guten Trader, mit denen der Autor gearbeitet hat, kommt daher, im Recht den vollen Vorteil zu nehmen und im Unrecht die Verluste zu begrenzen.
 - Trades, die breakeven sind oder nur wenig gewinnen oder verlieren, können gute Disziplin beim Schneiden von Verlierern anzeigen, aber auch das Problem, Gewinner viel zu früh zu verlassen.
 - Einen falschen Trade schnell zu erkennen soll die durchschnittliche Größe der Verlusttrades unter der durchschnittlichen Größe der Gewinner halten; das gilt als wesentliche Zutat des Handelserfolgs.
+- Bei Gewinn-oder-Verlust-Situationen mit zwei Ausgängen, in denen die Einsatzhöhe die Quote nicht verändert, ist der optimale feste Anteil die Edge geteilt durch die Quote.
+- Beim Blackjack mit ausgeglichener Quote und 2 Prozent Edge ist der optimale Anteil deshalb 0,02. Dieselbe Edge von 2 Prozent auf eine 10-zu-1-Quote ergibt einen optimalen Einsatz von 0,2 Prozent des Vermögens.
+- Die Strategie, die den Dealer nachahmt, verliert etwa 8 Prozent, weil der Spieler zuerst ziehen muss und in etwa 28 Prozent der Fälle bustet. 0,28 zum Quadrat liegt bei 0,08. Der Hausvorteil gegen typische Spieler beträgt 2 bis 10 Prozent.
+- Nach einem Gewinn und einem Verlust desselben festen Anteils f liegt das Vermögen um den Faktor 1 − f² unter dem Start. Die Reihenfolge ist gleichgültig.
+- Im Pferdebeispiel hat jedes der fünf Pferde einen erwarteten Rückfluss von 1,14 Dollar je gesetztem Dollar, bei Quoten von 1 zu 1 bis 5 zu 1. Im Lotto beträgt die erwartete Rückzahlung je Dollar nur 40 bis 50 Cent.
 
 ## Funktionsweise
 

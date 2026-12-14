@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/21 - Algorithmischer Handel/21 - Algorithmischer Handel|21 - Algorithmischer Handel]]"
 weitere_hauptthemen: []
 unterthema: "Strategien und Ausführung"
@@ -10,19 +10,21 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-14
 ---
 
 # Genetic Programming
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Lensberg und Schenk-Hoppe (2007) koppeln das evolutionäre Marktmodell an Händler, deren Entscheidungen genetische Programme treffen.
+- Strategien und Vermögensanteile koevolvieren durch Marktinteraktion und Turnierselektion, in der schwache Strategien durch neue Regeln ersetzt werden.
+- Numerisch evolviert die Kelly-Regel langfristig; die Preise erreichen die Kelly-Vorschrift viel früher als die einzelnen Strategien.
+- Erfolgreiche Programme investieren fractional Kelly statt rein Kelly, weil die geringere Renditevolatilität die Löschung im Turnier vermeidet.
 
 ## Funktionsweise
 

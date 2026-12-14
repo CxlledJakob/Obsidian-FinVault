@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Beta-Exposure
@@ -271,6 +271,16 @@ aktualisiert: 2026-12-13
 - Für q Marktfaktoren lautet die Zielfunktion p′f minus k p′Σp minus λ p′l minus λ1 p′l1 bis minus λq p′lq. Das Maximum ist eine direkte Anwendung der Lagrange-Multiplikatoren.
 - Früh wurden Barra-Modelle auf gebaute Portfolios gelegt und gefundene Faktorexposures durch Geschäfte außerhalb des Paarportfolios ausgeglichen, etwa mit Aktien oder S&P-Futures, um das Beta-Exposure zu neutralisieren.
 - Das Risikomanagement war in diesem frühen Stadium rudimentär.
+- Das Growth-Optimum-Modell legt keinen konstanten Beta-Koeffizienten fest. In Rolls Beispiel mit vier gleich wahrscheinlichen Marktrenditen erfüllen zwei Aktien die Bedingung gleicher erwarteter Renditeverhältnisse und haben trotzdem sehr verschiedene Steigungen der Regression der Aktienrendite auf die Marktrendite.
+- Aktie A hat dort niedriges Beta und niedriges Portfoliorisiko, Aktie B reagiert viel stärker auf den Markt und hat höheres Risiko. Beide Renditen sind funktional vollkommen an die Marktrendite gebunden.
+- Beide Modelle implizieren, dass ein Papier mit Kovarianz null zur Durchschnittsrendite aller Anlagen eine erwartete Rendite gleich dem risikofreien Zins hat.
+- Umgestellt lautet die Growth-Optimum-Bedingung: die erwartete Überschussrendite von j ist das Verhältnis der Kovarianz von R tief j mit 1 geteilt durch (1 plus R tief m) zur entsprechenden Kovarianz der Marktrendite, mal der erwarteten Marktrisikoprämie. Die Kovarianz der Marktrendite mit 1 geteilt durch (1 plus R tief m) ist negativ.
+- Für die meisten Fälle teilt das Growth-Optimum-Modell die Sharpe-Lintner-Implikation, dass die erwartete Rendite genau dann über dem risikofreien Satz liegt, wenn die Kovarianz mit dem Markt positiv ist. Bei stark schiefen Verteilungen folgt das nicht. Für logarithmische Normalverteilungen stimmen beide Modelle darin überein, dass die erwartete Rendite linear im systematischen Risiko β tief j ist.
+- Im benchmarked Mutual-Fund-Theorem ist u gleich (ΣΣ') hoch minus 1 mal Σξ ein unverzerrter Schätzer der linearen Beziehung zwischen den Assetrisiken und dem Benchmarkrisiko ξ. u ist der Vektor der systematischen Exposures, der Betas, gegenüber dem Benchmark.
+- Bei hoher Risikosensitivität θ fließt das meiste Vermögen in den Korrekturfonds, der von diesem Beta-Term dominiert wird und den Index nachbilden soll. Bei niedrigem θ nimmt der Investor mehr aktives Risiko und legt größere Beträge in das Kelly-Portfolio. θ gleich 0 ist ein Kelly-Investor, extrem hohes θ ein passiver Investor.
+- Im reinen Asset-Fall misst θ die Sensitivität gegenüber dem Gesamtrisiko, im Benchmark-Fall die Sensitivität gegenüber dem aktiven Risiko. Das Benchmarkrisiko gilt als gegeben; θ quantifiziert das zusätzliche Risiko, das der Investor tragen will, um den Benchmark zu schlagen.
+- Ist der Benchmark selbst ein Portfolio gehandelter Assets, verschwindet der Schätzer u und wird durch die tatsächliche Allokation v ersetzt, weil das Benchmarkrisiko durch eine direkte Anlage repliziert wird und keine Schätzung braucht.
+- Beim Alpha-Omega-Benchmark tritt zusätzlich ũ gleich (ΣΣ') hoch minus 1 mal Σw auf, ein unverzerrter Schätzer der linearen Beziehung zwischen den Assetrisiken und dem Alpharisiko w. Hohes θ bildet damit auch das durch w vorgegebene aktive Risiko nach.
 
 ## Funktionsweise
 
@@ -308,6 +318,12 @@ aktualisiert: 2026-12-13
 - λ ist der einperiodige Preisanpassungskoeffizient. In effizienten Märkten ist λ gleich 1, die Anpassung ist sofort, und ab der zweiten Periode wird nur noch die neue Gleichgewichtsrendite R* erwartet.
 - Bei 0 kleiner λ kleiner 1 ist der gesamte Windfall nicht verteilt, bevor profitabel gehandelt werden kann. Bei λ kleiner 0, einer vollständigen Fehldeutung, kann der Windfall größer als ω werden, wenn der Markt die Information später richtig deutet. Bei λ größer 1 überreagiert der Markt, und ein Windfall in der Gegenrichtung ist möglich.
 - Konvergenz ist die Bewegung der Kurse von den erwarteten Niveaus zu denen, die der Analyst für gerechtfertigt hält. Auf der Security Market Line bieten Nachfrager ein unterbewertetes Papier A hoch, bis es die Linie bei A' erreicht und die Rendite von µA auf das niedrigere µ'A fällt. Ein überbewertetes B wird heruntergeboten, bis die erwartete Rendite von B auf µ'B an der Linie steigt.
+- Bei einer Zustandsvariable erweitert das Vier-Fonds-Theorem Mertons Drei-Fonds-Satz um das Liability-Hedge-Portfolio: Marktportfolio, Hedge der Zustandsvariable, Liability-Hedge und risikoloser Titel.
+- Das Gewicht des Marktportfolios hängt von der Funding Ratio und von der Risikoaversion ab: je höher die Funding Ratio, desto höher der Marktanteil; bei Funding Ratios unter 1 senkt ein höheres α den Marktanteil, bei Funding Ratio über 1 besteht ein positiver Zusammenhang zwischen α und der Funding Ratio.
+- Geht α gegen 0, der Log-Nutzen-Fall, wird der Koeffizient des Marktportfolios 1 minus 1/F plus der Konstanten η/(A K); die Risikoaversion spielt dann keine Rolle, nur die Funding Ratio bestimmt die Marktanlage.
+- Bei einer Funding Ratio von 100 Prozent wird nichts in das riskante Marktportfolio investiert; die Funding Ratio bestimmt damit sowohl die Fähigkeit als auch die Bereitschaft, Risiko zu tragen.
+- Unter HARA hängt nur die Marktportfolio-Anlage von der Risikoaversion ab; die übrigen Fonds hängen nur von der Funding Ratio und vom Exposure des Asset-Portfolios gegenüber der Zustandsvariable ab.
+- Ist die Zustandsvariable ein Wechselkurs, ist das negative Beta der Minimum-Varianz-Hedge-Ratio der Fremdwährungsposition; je höher das Wechselkursrisiko im Portfolio, desto höher die Währungsabsicherung.
 
 ## Voraussetzungen
 
@@ -428,6 +444,11 @@ aktualisiert: 2026-12-13
 - Der höchste r² in Beispiel 3.36 ist der von Coca-Cola mit 33 Prozent; im Allgemeinen erklärt die Marktrendite etwa 20 Prozent der Variation der Einzelaktienrendite, der niedrigste ausgewiesene r² ist 0,14 bei Eastman Kodak.
 - Edward Qian von PanAgora argumentiert in dem nicht öffentlich verteilten Papier Risk Parity Portfolios, dass 60 zu 40 auf Aktien und Anleihen nicht optimal ist, weil riskante Assets, hier Aktien, übergewichtet sind.
 - Für eine höhere Sharpe Ratio beim selben Risiko wie 60 zu 40 empfiehlt Qian eine Aufteilung von 23 zu 77 und einen Hebel von 1,8 auf das gesamte Portfolio.
+- Im Beta der Sharpe-Lintner-Gleichung ist β tief j gleich der Kovarianz von R tief j und R tief m geteilt durch die Varianz von R tief m. Die Querschnittsregressionen prüfen, ob Achsenabschnitt gleich dem durchschnittlichen risikofreien Zins und Steigung gleich 1 sind, einmal mit der Growth-Optimum-Risikoprämie und einmal mit der Sharpe-Lintner-Prämie.
+- Unter Log-Nutzen ist das Marktportfolio bei Funding Ratio 1 mit 0 Prozent gewichtet; bei Funding Ratio 0,9 beträgt es −11,5 Prozent und der risikolose Anteil 94,9 Prozent, bei Funding Ratio 1,5 sind es 24,6 Prozent Markt und 65,6 Prozent risikolos.
+- Das Liability-Hedge-Gewicht fällt dabei von 14,8 Prozent bei Funding Ratio 0,9 über 13,3 Prozent bei Funding Ratio 1 auf 8,9 Prozent bei Funding Ratio 1,5; die Portfolio-Betas gegen GBP, JPY, EUR, CAD und CHF liegen für alle diese Funding Ratios nahe null.
+- Januar 1987 bis Juli 2000, monatlich, in US-Dollar, betragen die Währungs-Betas der UK-Anleihen gegen GBP −0,92, der japanischen Aktien gegen JPY −1,11, der japanischen Anleihen gegen JPY −1,04, der EMU-Anleihen gegen EUR −0,93, der kanadischen Anleihen gegen CAD −1,14 und der Schweizer Anleihen gegen CHF −0,99.
+- Löhne und Gehälter in den USA haben Währungs-Betas nahe null und hängen damit offensichtlich nicht von Wechselkursbewegungen ab.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -443,6 +464,7 @@ aktualisiert: 2026-12-13
 - Bacon bevorzugt für Beta den Begriff Volatilität statt systematisches Risiko und für die Standardabweichung den Begriff Variabilität.
 - Portfolio-Manager meinen mit Alpha meist die Überschussrendite über der Benchmark, selten das Regressions-Alpha oder Jensens Alpha. Akademiker nennen Überschussrendite oft die Rendite über dem risikofreien Satz.
 - Finanzmedien und Portfolio-Manager verwenden Beta oft für Marktrenditen, obwohl es das systematische Risiko relativ zum Markt ist.
+- Merton (1993) modelliert die Aktivitätskosten einer Universität als Zustandsvariablen und erhält drei Fonds, deren Hedge gegen diese Kosten von den Präferenzen abhängt; hier ist der Liability-Hedge ausschließlich von der Funding Ratio abhängig.
 
 ## Eigene Erkenntnisse
 

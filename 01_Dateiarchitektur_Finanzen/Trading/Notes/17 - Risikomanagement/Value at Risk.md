@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-14
 ---
 
 # Value at Risk
@@ -27,6 +27,8 @@ aktualisiert: 2026-12-11
 - Der VaR des Portfolios auf dem Konfidenzniveau α zwischen 0 und 1 ist die kleinste Zahl l, sodass die Wahrscheinlichkeit, dass der Verlust L dieses l überschreitet, nicht größer als 1 minus α ist; formal das Infimum aller l mit FL(l) mindestens α.
 - In wahrscheinlichkeitstheoretischer Sprache ist der VaR damit ein Quantil der Verlustverteilung.
 - Im engsten Sinn ist Value at Risk ein Quantil der Verlustverteilung. Ein VaR-Verfahren wie Delta-Normal-VaR ist dagegen ein statistischer Ansatz, ein Modell der Verlustverteilung zu schätzen, und der VaR-Ansatz im Risikomanagement meint den Einsatz der Zahlen zur Steuerung. Das Buch benutzt VaR nur im ersten Sinn.
+- Der Value at Risk ist die Untergrenze, unter die das Vermögen in einem vorgegebenen Zeitintervall nur mit einer vorgegebenen kleinen Wahrscheinlichkeit fallen darf.
+- Das im Text verwendete VaR-Maß zum Horizont T und zur Vermögensschwelle w ist die Wahrscheinlichkeit, dass das Endvermögen diese Schwelle nicht übersteigt.
 
 ## Kernaussagen
 
@@ -170,6 +172,30 @@ aktualisiert: 2026-12-11
 - Die Summe der Value-at-Risk-Werte über die acht Geschäftsfelder entspricht dem komonotonen Szenario, Proposition 6.15. Für ein kohärentes Risikomaß ist dieselbe Summe eine obere Schranke des Gesamtrisikos; Abschnitt 6.2 liefert Schranken unter anderen Abhängigkeitsszenarien.
 - Erwartete und unerwartete Verluste sind einzubeziehen. Die Schätzung des Risikomaßes darf nicht um einen erwarteten Verlustbetrag gekürzt werden.
 - Liegt eine zusammengesetzte Poisson-Annahme vor, passt die verallgemeinerte Pareto-Verteilung hohe Quantile besser als die Normal- und die übersetzte Gamma-Approximation.
+- VaR ist das gebräuchlichste Abwärtsrisikomaß (Jorion 1997) und breit untersucht (Artzner et al. 1999; Gaivoronski und Pflug 2005); Basak und Shapiro (2001) setzen es in ein CRRA-Modell.
+- Als Industriestandard steuert VaR das Risiko schlecht, weil es gegen sehr große Verluste mit kleiner Wahrscheinlichkeit unempfindlich ist.
+- Den erwarteten Logarithmus des Vermögens unter einer VaR-Nebenbedingung zu maximieren ist mit stochastischer Dominanz vereinbar (Ogryczak und Ruszczynski 2002).
+- Eine VaR-Nebenbedingung im CRRA-Modell schließt gehebelte Strategien aus (Basak und Shapiro 2001).
+- Quantilmaße wie der VaR sind gegen Schätzfehler der Renditeverteilung deutlich unempfindlicher als Erwartungswertmaße wie Mittelwert und CVaR.
+- MacLean, Sanegre, Zhao und Ziemba (2004) maximieren den erwarteten Logarithmus unter der Nebenbedingung, mit hoher Wahrscheinlichkeit über einem vorgegebenen Vermögenspfad zu bleiben. Das ist eine VaR-Nebenbedingung und liefert an den diskreten Planungspunkten eine modifizierte Kelly-Strategie, die nicht notwendig Fractional Kelly ist.
+- Bei geometrischer Brownscher Bewegung in stetiger Zeit ist Fractional Kelly optimal für diese VaR-Nebenbedingung und für CVaR mit linearer Bestrafung der Randrenditen.
+- VaR begrenzt den Verlust nur am Horizont, nicht an den Zwischenentscheidungen. Die Drawdown-Nebenbedingung begrenzt den Verlust in jeder Periode.
+- Bei schwacher Risikokontrolle ist volles Kelly optimal. Schärfere VaR-Vorgaben machen die Strategie konservativer, besonders nahe am Horizont.
+- Die Wahrscheinlichkeitsnebenbedingung wird disjunktiv gelöst: außen die Wahl der Szenarienmenge, innen die optimalen Entscheidungen je Szenario, mehrperiodig als Folge bedingter Einperiodenprobleme. Das Beispiel ist die Allokation in Aktien, Anleihen und Cash.
+- MacLean, Zhao und Ziemba (2009) hängen an die Pfadverletzung eine konvexe Strafe.
+- Äquivalent wird verlangt, dass ein vorgegebenes Minimum w mit Wahrscheinlichkeit α im VaR-Sinn gehalten wird: die Wahrscheinlichkeit, dass das Vermögen am Horizont über w liegt, ist mindestens 1 − α.
+- Das Wachstum-mit-Sicherheit-Problem maximiert die erwartete logarithmische Wachstumsrate unter dieser VaR-Nebenbedingung. Mit w* = w/W0 lautet sie, dass die Wahrscheinlichkeit eines logarithmierten Vermögenszuwachses von mindestens ln w* mindestens 1 − α beträgt.
+- VaR ist weit verbreitet, hat aber unerwünschte Eigenschaften. Verwiesen wird auf Artzner et al. (1999) und Basak und Shapiro (2001).
+- Die VaR-Bedingung kontrolliert den Verlust nur am Horizont. Zwischendurch kann der Verlust so groß werden, dass der Investor praktisch nicht weitermachen kann.
+- VaR und die periodenweise Drawdown-Schranke sind unempfindlich gegen große Verluste, die nur mit kleiner Wahrscheinlichkeit eintreten. Deren Kontrolle braucht den unteren partiellen Mittelwert oder ein konvexes Risikomaß, das größere Verletzungen immer stärker bestraft.
+- Mit b(w) = (w/W0) hoch 1/T liegt die inakzeptable Menge des VaR in der inakzeptablen Menge des periodenweisen Drawdowns. Drawdown und das incomplete mean sind damit strengere Maße als das VaR.
+- Ein stetiges Modell mit VaR-Nebenbedingung untersuchen Basak und Shapiro (2001) und stellen die Strategien der VaR-Risikomanager der Portfolio Insurance gegenüber.
+- Im Allokationsbeispiel mit Horizont von drei Perioden und 64 gleich wahrscheinlichen Szenarien ist bei niedrigen Sicherheitsanforderungen die Kelly-Strategie, alles in Aktien, optimal, mit Wachstumsrate 23,7 Prozent. Steigen die Anforderungen, wandert Kapital in Anleihen und schließlich in Cash, und die Entscheidungen werden zum Horizont hin konservativer.
+- Bodie (1995, S. 19) nennt die Wahrscheinlichkeit eines Shortfalls ein mangelhaftes Risikomaß, weil sie vollständig ignoriert, wie groß der mögliche Fehlbetrag ist.
+- Das kann eine zutreffende Kritik an der Maximierung des erwarteten Potenznutzens des Vermögens zu einem festen Horizont T unter einer Value-at-Risk-Nebenbedingung sein, die nur eine kleine Wahrscheinlichkeit dafür festlegt, dass das Endvermögen unter eine feste Untergrenze fällt.
+- Basak und Shapiro (2001, S. 385) führen die Schwächen darauf zurück, dass der VaR-Agent die Wahrscheinlichkeit eines Verlusts steuert und nicht dessen Höhe.
+- Sie ersetzen die VaR-Nebenbedingung durch eine ad hoc gesetzte Nebenbedingung an den erwarteten Verlust und erhalten damit weniger dieser Schwächen.
+- Im horizontfreien Decay-Rate-Kriterium ohne Nebenbedingung übernimmt die vom Investor gewählte Zielwachstumsrate eine vergleichbare Funktion: Sie legt fest, welches Wachstum als Verfehlen gilt.
 
 ## Funktionsweise
 

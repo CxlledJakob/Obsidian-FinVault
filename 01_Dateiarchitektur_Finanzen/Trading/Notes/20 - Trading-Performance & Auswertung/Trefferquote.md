@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Trefferquote
@@ -141,6 +141,17 @@ aktualisiert: 2026-12-13
 - Sind nur die Durchschnitte verschieden und die Zahl der Gewinnstage ähnlich, kann die Trefferquote unverändert und nur die Tagesgröße betroffen sein.
 - Dieselbe 0-und-1-Codierung lässt sich auf die unabhängige Variable legen, um zu prüfen, ob auf einen Aufwärtstag eher ein Aufwärts- oder ein Abwärtstag folgt.
 - Wochentage lassen sich kategorisch codieren und die Folgerendite danach sortieren, ob bestimmte Wochentage günstigere oder ungünstigere Folgetage haben.
+- Für das langfristige Blackjack-Vermögen wird ein Bernoulli-Spiel mit Trefferwahrscheinlichkeit 0,51 und Verlustwahrscheinlichkeit 0,49 angesetzt, passend zu einer mittleren Edge von etwa 2 Prozent.
+- Die Edge eines erfolgreichen Kartenzählers schwankt je nach Günstigkeit des Decks von etwa minus 10 bis plus 10 Prozent. Wer in günstigen Lagen mehr und in ungünstigen wenig oder nichts setzt, erreicht eine einsatzgewichtete mittlere Edge von etwa 2 Prozent.
+- Im Lotto 6/49 betragen die Gewinnwahrscheinlichkeiten 1 zu 13.983.816 für den Jackpot, 1 zu 2.330.636 für den Bonus, 1 zu 55.492 für fünf von sechs, 1 zu 1.032 für vier von sechs und 1 zu 57 für drei von sechs.
+- Im Pferdebeispiel liegen die Wahrscheinlichkeiten, die Wette einzulösen, bei 0,570, 0,380, 0,285, 0,228 und 0,190, zu den Quoten 1 zu 1 bis 5 zu 1. Jede Kombination hat denselben erwarteten Rückfluss von 1,14 Dollar je Dollar.
+- Die Wette gewinnt mit Wahrscheinlichkeit π größer als 1/2 den Bruchteil p des Vermögens und verliert ihn sonst; im Rechenbeispiel ist π = 0,60, der Vorteil also 60 minus 40 = 20 Prozentpunkte.
+- Unterperformance zum Ziel 1 Prozent tritt ein, wenn die Zahl der Gewinne x die Ungleichung [x log(1 plus p) plus (T minus x) log(1 minus p)] geteilt durch T höchstens 0,01 erfüllt.
+- Die Wahrscheinlichkeit dieses Ereignisses ist der Wert der kumulierten Binomialverteilung mit Gewinnwahrscheinlichkeit 0,60 an der größten ganzen Zahl x, die diese Ungleichung erfüllt.
+- Die Effizienzgrenze aus Zielwachstum und Decay Rate verschiebt sich nach außen, wenn die Gewinnwahrscheinlichkeit von 60 auf 70 Prozent steigt.
+- MacLean, Ziemba und Blazenko (1992) nehmen an, dass Kartenzählen eine Gewinnwahrscheinlichkeit von 51 Prozent erreichbar machen könnte.
+- Die häufigste Systemwette ist Show auf einen Favoriten, und der Anteil gewonnener Wetten liegt bei etwa 59 Prozent, größengewichtet bei 71 Prozent, weil kürzere Quoten häufiger im Geld landen.
+- Show- und Place-Wetten machen etwa 85 beziehungsweise 15 Prozent der Systemwetten aus.
 
 ## Funktionsweise
 
@@ -198,6 +209,10 @@ aktualisiert: 2026-12-13
 - Trader A gewinnt auf 48 Prozent der Trades, Trader B auf 52 Prozent, bei einem Größenverhältnis der Gewinner zu den Verlierern von 0,90 beziehungsweise 1,10 und 100 Dollar durchschnittlicher Größe der Gewinntage auf 20.000 Dollar.
 - Über 100 Tage und zehn Läufe verliert A im Schnitt rund 3 Prozent und ist nie profitabel, B gewinnt rund 3 Prozent und verliert nie.
 - Der Schritt von 52 auf 48 Prozent Gewinner ist nicht groß und kann, zusammen mit der Größe der Gewinne, aus Marktbewegung, Ausführung oder Konzentration eine Gewinnkante in einen konsistenten Verlierer drehen.
+- Von 17 Place-Wetten mit erwarteter Rendite mindestens 1,20 landeten 7 im Geld, also 41 Prozent; von 14 zusätzlich gewählten Pferden mit wahrer Erwartung unter 1,20 landeten 4 im Geld, also 29 Prozent.
+- Von 94 Show-Wetten mit erwarteter Rendite mindestens 1,20 landeten 52 im Geld, also 55 Prozent; von 59 zusätzlich gewählten lagen 39 im Geld, also 66 Prozent.
+- Über alle ausgewerteten Bahnen wurden 312 von 531 Wetten gewonnen, 59 Prozent, größengewichtet 71 Prozent.
+- In Aqueduct lagen 55 Prozent der Wetten und größengewichtet 65 Prozent im Geld, in Santa Anita 59 und 69 Prozent, in Exhibition Park 1978 56 und 72 Prozent, 1980 73 und 77 Prozent, an den Derby-Tagen 89 und 96 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

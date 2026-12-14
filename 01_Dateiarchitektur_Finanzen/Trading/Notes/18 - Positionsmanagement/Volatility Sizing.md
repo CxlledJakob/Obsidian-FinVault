@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Volatility Sizing
@@ -28,6 +28,12 @@ aktualisiert: 2026-12-13
 - Die Positionsgröße zu verdoppeln hat auf den Pfad der Renditen dieselbe Wirkung, wie die Handelsgröße konstant zu halten, wenn sich die Marktvolatilität verdoppelt.
 - Das ist ein Dilemma für Trader, die Positionen über viele Tage und Wochen halten, und eine Herausforderung für Daytrader, die in verschiedenen Teilen des Handelstags verschiedene Volatilitätsmuster erleben.
 - Das Risiko an die Volatilität des Marktes anzupassen ist ein Weg, die Einsatzgröße so zu steuern, dass wenige Verluste nicht die Gewinne vieler Tage und Wochen auslöschen.
+- Der optimale Kelly-Anteil eines Ornstein-Uhlenbeck-Titels ist die Überschussdrift geteilt durch die Varianz, also umgekehrt proportional zur Varianz.
+- Ein Rückgang der Volatilität erhöht diesen Anteil und damit den Hebel.
+- Bei Zinssatz null entspricht eine Überschätzung der Volatilität um ein Prozent ungefähr einer Unterschätzung der Drift um zwei Prozent.
+- Positive Korrelation reduziert die Summe der Absolutbeträge der Anteile, also den Bruttohebel über die Assets.
+- Der zeitstetige Kelly-Anteil, der in der sicheren Region nur auf den Überschuss über c/r angewendet wird, ist (μ − r)/σ² und damit umgekehrt proportional zur Varianz der riskanten Aktie.
+- Die überlebensoptimale Quote in der Gefahrenzone ist bei einer Aktie dagegen unabhängig von σ². Erst bei mehreren Aktien gehen Varianzen und Kovarianzen in diese Quote ein.
 
 ## Funktionsweise
 
@@ -75,6 +81,7 @@ aktualisiert: 2026-12-13
 
 ## Unterschiedliche Quellenpositionen
 
+- Short-Volatilität kann die implizite Volatilität senken und darüber den optimalen Kelly-Anteil weiter erhöhen, bis die Hebelreibung den Prozess umkehrt.
 
 ## Eigene Erkenntnisse
 

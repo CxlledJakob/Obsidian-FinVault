@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Mental Accounting
@@ -33,6 +33,8 @@ aktualisiert: 2026-12-13
 - Stattdessen bekräftigte er den Plan, nichts habe sich geändert und der Trade laufe wie erwartet.
 - Aufregung über die verbuchten Buchgewinne ist der erste Schritt dazu, in Panik zu geraten, wenn diese Gewinne bedroht sind.
 - Die Hochwassermarke der Buchgewinne wurde wie ein geschuldeter Ausstieg behandelt, und der Trader kürzte damit die ursprüngliche Idee.
+- Latané beschreibt Vermögende, die jedes Risiko als einmaliges Ereignis behandeln oder seine Wirkungen vollständig von anderen Risiken trennen, etwa wer jährlich einen kleinen Betrag für Rennwetten im Urlaub abstellt, den Gewinn verlebt und den Verlust als Erfahrung abschreibt.
+- Für diese Gruppe ist die Maximum-Chance-Analyse gegenstandslos; die Wahl zwischen Gewinn und Sicherheit bleibt subjektiver Nutzen.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Standardabweichung
@@ -367,6 +367,70 @@ aktualisiert: 2026-12-13
 - Die Varianz der t-Verteilung ist die Skala mal Freiheitsgrade geteilt durch Freiheitsgrade minus 2. Die Student-t mit 5 Freiheitsgraden hat auf der Einheitsskala die Varianz 5/3 und mit der Skala 3/5 die Varianz 1.
 - Bei robuster Verwendung des dynamischen linearen Modells für Aktienkurse dienen Standardabweichungen als Maß der Unsicherheit, und auf Normalität wird überhaupt nicht gezählt; das sind sogenannte Linear-Bayes-Methoden.
 - Die üblichen Verteilungsannahmen des dynamischen linearen Modells passen streng nicht zu Aktienkursdaten, vor allem wegen deutlicher Nichtnormalität der normalisierten Preis- und Renditeverteilungen; die Konzentration liegt auf den Mittelschätzungen.
+- Setzt der Spieler nichts, ist die erwartete Portfoliorendite 1 und die Standardabweichung 0. Setzt er sein ganzes Vermögen, ist die erwartete Rendite R und die Standardabweichung s.
+- Solange R größer als 1 und R minus s kleiner als 1 ist, ist jede Mischung aus Cash und der Wette effizient: maximale erwartete Rendite zu einer gegebenen Standardabweichung und minimale Standardabweichung zu einer gegebenen erwarteten Rendite.
+- Die in akademischen Kreisen verbreitete Näherung setzt die Änderungen der Aktienkurse als lognormal mit einem bestimmten Mittel und einer bestimmten Standardabweichung an.
+- Im lognormalen Warrant-Modell ist der erwartete normierte Aktienpreis exp(μ plus σ zum Quadrat durch 2), und σ zum Quadrat wächst proportional zur Restlaufzeit in Monaten.
+- Ein Portfolio ist bei Markowitz besser als ein anderes, wenn die Erwartung mindestens so groß und die Standardabweichung nicht größer ist und mindestens eine Ungleichung streng ist. Die Menge der effizienten Portfolios ist in der Ebene aus Erwartung und Standardabweichung eine konvexe, nicht fallende Kurve einschließlich ihrer Endpunkte.
+- Kurven konstanter Wachstumsrate erfüllen näherungsweise G gleich log(1 plus E) minus σ zum Quadrat durch 2 mal (1 plus E) zum Quadrat. Wegen der Konvexität der Effizienzgrenze und der Konkavität der G-Kurven ist der Berührpunkt eindeutig.
+- Für Kaufman and Broad auf ein Jahr sind die Standardabweichungen von Aktie und Warrant 0,52 und 0,921 bei Korrelation 0,99. Die Standardabweichung des zugehörigen linearen Hedges liegt nahe bei 0,1.
+- Die Wahrscheinlichkeit, ein logarithmiertes Zielvermögen bis zur Zeit t zu erreichen, wird mit einer Normalapproximation berechnet: eins minus der Verteilungsfunktion der Standardnormalen an (Ziel minus Erwartungswert) geteilt durch die Standardabweichung des logarithmierten Vermögens.
+- Weil das Vermögen näherungsweise lognormal und damit schief ist, wird im Pferdebeispiel der Median und nicht der Mittelwert des Endvermögens ausgewiesen.
+- Die mittlere Standardabweichung des VL/S&P-Spreads beträgt etwa 3,0 Punkte, bei einem Mittel von 2,85 Punkten.
+- Im stetigen Modell mit zwei identischen Assets der Volatilität σ ist die Volatilität der Constant-Proportions-Mischung σ mal der Wurzel aus B² + (1−B)². Die Wachstumsrate ist der gemeinsame Drift minus der halben Varianzrate des Portfolios.
+- Die Volatilität des riskanten Binomial-Assets, definiert als Standardabweichung seiner logarithmischen Rendite, ist ln u.
+- Die Volatilität eines Fixed-Mix wird als Wurzel der logarithmischen Varianz definiert. Weil die Wurzel streng monoton ist, haben die Fragen zur Varianz und zur so definierten Volatilität dieselben Antworten.
+- Ein Fixed-Mix kann eine größere logarithmische Volatilität haben als jedes seiner Assets. Für den Faktor a = 10^4 liegt ein Beispiel vor, in dem die gleichgewichtete Mischung volatiler ist als jede Komponente.
+- Satz 4: Kleines unabhängiges Rauschen senkt die logarithmische Varianz, wenn das Gewicht auf der nicht konstanten, strikt positiv beschränkten Größe hinreichend nahe bei eins liegt.
+- Die Varianz des simulierten Endvermögens steigt mit dem Kelly-Bruchteil; voller Kelly ist sehr volatil. Samuelson hält E log und die Varianz von log für das Paar asymptotisch hinreichender Parameter.
+- Viele Schiffe zu versichern erhöht das Risiko nur wie die Wurzel aus n. Je Person fällt es wie 1 durch Wurzel aus n, wenn die Risiken zusätzlich auf mehr Personen aufgeteilt werden.
+- Die Standardabweichung des Endvermögens wächst in allen drei Experimenten mit dem Kelly-Anteil.
+- Die Standardabweichung des Log-Vermögens steigt monoton mit dem Kelly-Anteil, während der Mittelwert des Log-Vermögens beim vollen Kelly gipfelt. Darüber ist die Strategie ineffizient, weil die Wachstumsrate fällt und die Streuung steigt.
+- In Fall II wächst der Mittelwert der gehebelten Strategien weit weniger als die Standardabweichung. Sobald der Anteil volles Kelly überschreitet, steigt die Standardabweichung scharf, während die Wachstumsrate scharf fällt.
+- In stetiger Zeit ist die erwartete Log-Rendite der Erwartungswert minus die halbe Varianz. Die Portfoliovarianz ist das Quadrat der Standardabweichung mal dem quadrierten Gewicht, und der Kelly-Anteil ist der Überschussertrag geteilt durch die Varianz.
+- Die optimale Wachstumsrate ist der risikofreie Satz plus die Hälfte des quadrierten Überschussertrags geteilt durch die Varianz. Doppeltes Kelly hebt den Wachstumsvorteil genau auf, die Wachstumsrate fällt auf den risikofreien Satz.
+- Fehler in den Varianzen sind in der Cash-Equivalent-Metrik von Chopra und Ziemba etwa im Verhältnis 2 zu 20 weniger wichtig als Fehler in den Mittelwerten und etwa doppelt so wichtig wie Kovarianzfehler.
+- Eine zusammengesetzte Nutzenfunktion tauscht den Erwartungswert des Logarithmus gegen die Varianz des Logarithmus (Williams 1936).
+- Hakansson (1971a, b): Ignoriert man die Normierung durch n hoch 1/2, liegt die Summe der Logrenditen für großes n nahe an einer Normalverteilung und wäre durch Mittelwert und Varianz bestimmt; das Verhältnis der Standardabweichung zum Mittelwert geht aber gegen null, und die Effizienzgrenze entartet zu einem Punkt.
+- Bei Erwartungswert null von log X1 besagt das Gesetz vom iterierten Logarithmus, dass log Wn geteilt durch die Wurzel aus 2 σ² n log log n fast sicher gegen 1 konvergiert.
+- Für die Funktion φ(z, n) gleich z geteilt durch die Wurzel aus 2 n log log n liefert dieses Gesetz den Nutzen U(W) = σ fast sicher.
+- Proposition 1: Ist m = E log X1 = 0 und σ² = var(log X1) > 0, dann ist eine zusammengesetzte Nutzenfunktion der Limes-Form eine nichtfallende Funktion h(σ) allein der Standardabweichung.
+- Proposition 2: Die Form mit Limes inferior ergibt eine nichtsteigende Funktion g(σ); dieser Investor will die tiefsten Abweichungen anheben und bewertet kleine Standardabweichungen höher als große.
+- Höhere Varianz vergrößert die Ausschläge nach oben, und der Investor mit Limes-Nutzen bewertet diese Spitzen.
+- Ist φ(z, n) = z/q(n), muss q(n) schneller gegen unendlich gehen als die Wurzel aus n, damit der zugehörige Nutzen endlich bleibt; für z geteilt durch die Wurzel aus n ist die Schranke unendlich.
+- Sind die Logrenditen IID normal, dann ist ihr zeitlicher Mittelwert normalverteilt mit Varianz Var[log Rp] geteilt durch T.
+- Der von T unabhängige Aktienanteil maximiert (E[log Rp] minus log r) geteilt durch die Standardabweichung der Logrendite, sofern die erwartete Logrendite über dem Ziel liegt.
+- Dieselbe Regel maximiert (1/2) mal das Quadrat dieses standardisierten Abstands.
+- Die Aktie folgt dS/S = m dt plus v dW, das risikolose Papier dB/B = i dt; der wachstumsoptimale Anteil ist (m minus i) geteilt durch v².
+- Mit m = 15 Prozent, v = 30 Prozent und i = 7 Prozent hat das Kelly-Portfolio die Volatilität 26,7 Prozent, das Portfolio mit 5 Prozent Aktienanteil 1,5 Prozent und das 47-Prozent-Portfolio zum Ziel 8 Prozent 14,1 Prozent.
+- Die Volatilität des Portfolios ist in der Tabelle das Produkt aus Aktienanteil und instantaner Aktienvolatilität.
+- Wegen E[log Rp] = μ minus σ²/2 wächst der Abstand zwischen mittlerer Nettorendite und erwarteter Wachstumsrate mit der Standardabweichung.
+- Die Decay-Rate-Funktion eines kovarianzstationären Gauß-Prozesses ist nichtnegativ und streng konvex in log r und erreicht ihr globales Minimum null bei log r = E[log Rp].
+- Im allgemeinen Fall belohnt die Maximierung der Decay Rate eine niedrige asymptotische Varianz, also eine kleine Summe aller Autokovarianzen.
+- Neben dem geometrischen Mittel wird die Standardabweichung von ln(1 plus rt) berichtet, nicht die Standardabweichung der einfachen Rendite.
+- 1936 bis 1947 ohne Hebel steigen mit Small Stocks sowohl die geometrischen Mittel als auch diese Standardabweichungen bei allen 16 Strategien.
+- Potenz 0 steigt dabei von einer Standardabweichung von 12,92 auf 26,11, Potenz 0,25 von 14,92 auf 30,19 und Potenz 1 von 23,74 auf 41,68.
+- 1948 bis 1965 ohne Hebel steigen die Standardabweichungen mit Small Stocks ebenfalls durchgängig, während die geometrischen Mittel sinken.
+- Im Hebel-Fall 1934 bis 1947 erreichen die Potenzen 0, 0,25 und 0,50 mit Small Stocks niedrigere Standardabweichungen, und die Potenz 0,5 verbindet den Anstieg des geometrischen Mittels von 9,09 auf 25,95 Prozent mit geringerer Streuung.
+- Small Stocks selbst haben 1936 bis 1947 eine Standardabweichung von 41,68 bei 14,65 Prozent geometrischem Mittel und 1948 bis 1965 eine von 19,36 bei 15,61 Prozent; gewöhnliche Aktien liegen bei 22,28 beziehungsweise 14,54.
+- Das risikolose Asset hat 1936 bis 1947 eine Standardabweichung von 0,18 bei 0,24 Prozent Mittel und 1948 bis 1965 eine von 0,94 bei 2,29 Prozent.
+- Die in den Tabellen ausgewiesene Standardabweichung ist die Standardabweichung von ln(1+r), nicht die der einfachen Rendite.
+- Abbildung 1 und 2 tragen das geometrische Mittel der Jahresrenditen senkrecht und die Standardabweichung von ln(1+rt) waagerecht ab, für 1934 bis 1947 und für 1934 bis 1983.
+- Im gepaarten t-Test ist σ(d) die Standardabweichung der Differenzen zwischen den beiden Reihen ln(1+r).
+- Die Standardabweichung der Ford Foundation war etwa ein Drittel der von Berkshire Hathaway; zusammen mit dem geringeren Wachstum erklärt das die höhere gewöhnliche Sharpe Ratio der Stiftung.
+- Der Abstand zwischen arithmetischer und geometrischer Sharpe Ratio ist eine Funktion der Renditevolatilität.
+- Für die symmetrische Downside-Sharpe wird die Quartals-Standardabweichung als Monats-Standardabweichung mal Wurzel aus 3 und die Jahres-Standardabweichung mal Wurzel aus 12 angesetzt.
+- Princeton-Newport hatte 1968 bis 1988 eine jährliche Standardabweichung von 4 Prozent bei 15,1 Prozent Nettomittelrendite.
+- Die Varianz von ln(1 + Y f) bei einem Even-Money-Versuch ist pq mal dem Quadrat von ln((1 + f)/(1 − f)); Drift über n Versuche ist m n, Varianz s² n.
+- Der realisierte Wachstumskoeffizient G(f) ist näherungsweise normal mit Mittel g(f) und Varianz (pq/n) mal dem Quadrat von ln((1 + f)/(1 − f)).
+- Bei p = 0,51 und 10.000 Versuchen beträgt die Standardabweichung von G etwa 0,0001 bei f = 0,01, 0,0002 bei f = 0,02 und 0,0003 bei f = 0,03.
+- Der Vorsprung von f* gegenüber den Nachbarbrüchen 0,01 und 0,03 beträgt nach 10.000 Versuchen eine halbe Standardabweichung von G.
+- Die Standardabweichung der stetigen Wachstumsrate ist s mal f. Das relative Risiko von c mal Kelly gegenüber vollem Kelly ist genau c.
+- Im S&P-Beispiel ist s = 0,15; bei f* = 2,22 ist die Standardabweichung des Wachstums 0,33, beim ungehebelten f = 1 ist sie 0,15, und beim höheren Kreditsatz mit f* = 1,33 ist sie 0,20.
+- Für Berkshire mit angenommenem s = 0,15 ist die Standardabweichung bei f* = 6,22 gleich 0,93 und ungehebelt 0,15. Für 1980 bis 1997 wird s = 0,24 berichtet.
+- k = 1 und k = 2 bezeichnen die Schwellen von einer und zwei Standardabweichungen und werden mit Wahrscheinlichkeiten von 84 und 98 Prozent gleichgesetzt, dass das Vermögen über dem Start liegt.
+- ln(V(f)/V_0) ist normalverteilt mit Varianz s² f² t.
+- Thorps Partnership hatte über 28,5 Jahre eine Standardabweichung von etwa 6 Prozent bei etwa 20 Prozent Jahresrendite.
 
 ## Funktionsweise
 
@@ -437,6 +501,10 @@ aktualisiert: 2026-12-13
 - Im dargestellten Beispiel beträgt das effektive Fenster 10 Börsentage, und die Lage ist der Median.
 - Der Anteil von 58 Prozent reversionärer Bewegungen bezieht sich auf die nur lagebereinigte Reihe, nicht auf die durch die Standardabweichung standardisierte.
 - Zur Initialisierung von lokalem Median und dessen Standardabweichung entfallen am Anfang 2 mal k gleich 20 Tage.
+- Die mittelwert-varianz-effiziente Grenze im Sinn von Markowitz bezieht sich auf Mittelwert und Varianz der einperiodigen arithmetischen Rendite. Die zugehörige Ebene ist die aus Standardabweichung und Rendite.
+- Für mehrperiodiges Wachstum fragt Thorp nach Portfolios, bei denen kein anderes zugleich eine höhere erwartete Wachstumsrate und eine niedrigere Varianz der Wachstumsrate hat. Er bildet die zulässigen Portfolios in die Ebene aus Standardabweichung der Wachstumsrate und erwarteter Wachstumsrate ab.
+- Für die Fractional-Kelly-Schar steigt mit dem Faktor c von 0 bis 1 sowohl die erwartete Wachstumsrate als auch die Streuung der Wachstumsrate. Darüber fällt die erwartete Rate und die Streuung steigt weiter.
+- Die schließlich enorme Streuung der Vermögensstände ist die Vergrößerung kleiner Unterschiede der Wachstumsrate durch den Zinseszins. Im Fall zweier Ausgänge ist diese Streuung bei den Fractional-Kelly-Strategien mit c von 0 bis 1 am kleinsten.
 
 ## Voraussetzungen
 
@@ -667,6 +735,21 @@ aktualisiert: 2026-12-13
 - Bei ENL und RUK liegt die 20-Tage-Standardabweichung des Spreads in den ersten sechs Monaten 1999 durchgehend über beiden Einzelstandardabweichungen.
 - Die dritte Archetypreihe, gleiche Amplitude wie die große und gleiche Frequenz wie die schnelle, hat im kurzen Fenster die doppelte durchschnittliche Volatilität der beiden ursprünglichen Reihen.
 - Im Lognormal-Spezialfall µ gleich 0 und σ gleich 1 ist die Varianz von X gleich e mal (e minus 1), und die Standardabweichung der logarithmierten Variable ist 1. Der Median von X ist 1.
+- Die Standardabweichung des Hedges zur besten linearen Anpassung von W an S beträgt ungefähr (1 minus 0,99) hoch 1/2 gleich 0,1. Die Standardabweichung des optimalen Hedge-Portfolios liegt wahrscheinlich nahe 0,1.
+- Im Kassouf-Modell von 1969 ist die Varianz der Residuen 0,248, die Standardabweichung des normalisierten Warrantpreises y etwa 0,50 und der Standardfehler etwa 0,34.
+- Hohe Rendite und niedriges Risiko des Hedges bleiben unter breiten Variationen der Streuung σ und des Parameters m erhalten.
+- Für eine zweiwertige Größe mit P(X gleich a) gleich p, P(X gleich minus 1) gleich q und a größer als 0 ist die Varianz von ln(1 plus fX) gleich p mal q mal dem Quadrat von ln von (1 plus a f) durch (1 minus f). Die zweite Ableitung nach f ist für f zwischen 0 und 1 streng positiv.
+- Bei einer lognormalen Diffusion ist die Varianz der Wachstumsrate einer festen Quote f über eine Einheitsperiode gleich s hoch 2 mal f hoch 2.
+- Bei 700 Punkten und 2000 Szenarien beträgt die Standardabweichung des Endvermögens 650 Dollar bei 1/8-Kelly, 2951 bei 1/4-Kelly, 41289 bei halbem Kelly, 242313 bei 3/4-Kelly und 8033178 bei vollem Kelly.
+- Bei T = 40 steigt die Standardabweichung des Endvermögens von 160,76 bei 0,25-Kelly auf 849,73 bei vollem Kelly und 2360,73 bei 1,75-Kelly.
+- In Fall I steigt die Standardabweichung von 4016 bei 0,14-Kelly auf etwa 272 Millionen bei 0,84-Kelly. In Fall II steigt sie von 6147 bei 0,26-Kelly auf etwa 15,0 Millionen bei 1,57-Kelly.
+- Nach Siegel (2002) beträgt die jährliche Standardabweichung der US-Aktienrendite von 1926 bis 2001 20,3 Prozent, die der kurzfristigen T-Bills ist null. Die Gleichverteilung in Fall I liegt zwischen 0,75 und 1,50 je Dollar.
+- Bei Mitteln von 20 und 10 Prozent und gemeinsamen Standardabweichungen von 10 Prozent liegt die bessere Strategie nach fünf Jahren mit 95 Prozent Konfidenz vorn. Ist die Standardabweichung der besseren Strategie 20 Prozent und die der anderen 10 Prozent, dauert es 157 Jahre (Thorp 2006).
+- 1934 bis 1983 betragen die Standardabweichungen von ln(1+r) 28,22 für Small Stocks, 17,84 für Common Stocks, 7,14 für Corporate Bonds, 6,88 für Government Bonds und 3,40 für den risikofreien Titel.
+- Mit Small Stocks und Leverage liegt diese Standardabweichung 1934 bis 1983 bei Power 1 bei 52,70, bei Power 0 bei 28,44 und bei Power −75 bei 3,16; 1934 bis 1947 erreicht Power 1 mit Small Stocks 88,59.
+- Die aktiven Strategien verbessern die geometrischen Mittel gegenüber Bonds und Bills, ohne die Variabilität zu erhöhen.
+- Logarithmierte monatliche Vermögensverhältnisse, März 1992 bis Juni 1997: Standardabweichung im Monat 0,0582 für Berkshire, 0,2237 für BioTime, 0,0268 für den S&P 500 und 0,0008 für T-Bills; aufs Jahr 0,2016, 0,7748, 0,0929 und 0,0028.
+- Berkshire hat in dieser Stichprobe höheres Mittel und niedrigere Standardabweichung als BioTime.
 
 ## Unterschiedliche Quellenpositionen
 

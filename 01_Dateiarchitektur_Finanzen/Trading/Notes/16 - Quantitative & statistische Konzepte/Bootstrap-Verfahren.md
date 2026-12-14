@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-14
 ---
 
 # Bootstrap-Verfahren
@@ -81,6 +81,8 @@ aktualisiert: 2026-12-11
 - Der nichtparametrische Ansatz gilt als die vorherrschende Methode des Modellbaus, wenn kein parametrisches Modell unmittelbar passt, wenn Daten fehlen, oder beides.
 - Im Beispiel ist der stochastische Ansatz, das Resampling eingeschlossen, dem naiven Ansatz unter MAE, RMSE und MAPE überlegen, und die Medianprognose ist der Mittelwertprognose vorzuziehen.
 - Beim Backtesting des Expected Shortfall prüft ein Bootstrap-Test das Mittel-null-Verhalten der von null verschiedenen Verletzungsresiduen und macht dabei keine Annahme über deren Verteilung; die Beschreibung steht bei Efron und Tibshirani (1994, S. 224).
+- Die Unterperformance-Wahrscheinlichkeiten der Portfolios aus Tabelle 2 werden geschätzt, indem die Logrenditen für jede Horizontlänge T 5000-mal neu gezogen und die empirischen Häufigkeiten der Unterperformance ausgezählt werden.
+- Zum Ziel log r = 10 Prozent hat das geschätzte Decay-Rate-Portfolio aus Tabelle 2 in Abbildung 4 für jede Horizontlänge T eine niedrigere Unterperformance-Wahrscheinlichkeit als das Sharpe-Ratio-Portfolio und das erwartete-Log-Portfolio.
 
 ## Funktionsweise
 

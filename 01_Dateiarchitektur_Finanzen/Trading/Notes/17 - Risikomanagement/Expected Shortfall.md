@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-14
 ---
 
 # Expected Shortfall
@@ -101,6 +101,13 @@ aktualisiert: 2026-12-11
 - Im fortgeschrittenen Messansatz für operationelles Risiko sind erwartete und unerwartete Verluste zu berücksichtigen; die Schätzung des Risikomaßes darf nicht durch Abzug eines erwarteten Verlustbetrags verringert werden.
 - Das Regulierungskapital ist das Risikomaß des Jahresverlusts Lt zum Niveau α. Als Risikomaß werden Value at Risk oder Expected Shortfall genannt; α liegt typischerweise im von der lokalen Aufsicht vorgegebenen Bereich 0,99 bis 0,999.
 - Für jedes kohärente Risikomaß ist die Summe der Risikomaße über die acht Geschäftsfelder eine obere Schranke für das Gesamtrisiko des Jahresverlusts.
+- Maße auf unteren partiellen Momenten wie CVaR (Rockafellar und Uryasev 2000) und konvexe Risikomaße auf Zielverletzungen (Carino und Ziemba 1998; Rockafellar und Ziemba 2000) sollen die Unempfindlichkeit des VaR gegen sehr große Verluste mit kleiner Wahrscheinlichkeit beheben.
+- Die Sensitivität von Erwartungswertmaßen, darunter der Mittelwert und CVaR, gegenüber Fehlern in der geschätzten Renditeverteilung ist viel größer als die von Quantilmaßen wie Median und VaR.
+- Bei geometrischer Brownscher Bewegung in stetiger Zeit ist Fractional Kelly optimal für Conditional Value at Risk, wenn die Renditen in den VaR-Rändern linear bestraft werden, ebenso wie für VaR.
+- MacLean, Zhao und Ziemba (2009) ergänzen die Pfadnebenbedingung um eine konvexe Strafe für die Unterschreitung.
+- Das incomplete mean zum Horizont T und zum Perzentil α ist der partielle Erwartungswert im unteren α-Perzentil der Vermögensverteilung, wobei die Wahrscheinlichkeit, dass das Endvermögen unter der zugehörigen Schwelle liegt, gleich α ist.
+- Es hat dieselbe inakzeptable Menge wie das VaR und misst den erwarteten Verlust auf dieser Menge. Damit ist es ein strengeres Risikomaß als das VaR.
+- VaR und periodenweiser Drawdown sind unempfindlich gegen große Verluste kleiner Wahrscheinlichkeit. Deren Kontrolle verlangt die Bedingung der Verletzungen des unteren partiellen Mittels oder ein konvexes Risikomaß, das größere Verletzungen progressiv bestraft.
 
 ## Funktionsweise
 

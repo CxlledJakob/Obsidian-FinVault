@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Walk-Forward-Analyse
@@ -68,6 +68,13 @@ aktualisiert: 2026-12-13
 - Dieselbe Historie mit einer feststehenden Kalibrierung aus dem Jahr 2000 im Handel 2002 bis 2003 zu benutzen, setzt keine Trades und versäumt Gelegenheiten; eine veraltete Preishistorie kann in anderen Fällen sehr teure Wetten setzen.
 - Credit Suisse First Boston sucht über eine Spanne von Fenstern fester Breite und wählt die Fensterlänge und die Bollinger-Bandbreite mit dem höchsten simulierten Gewinn. Sich allein auf diese Analyse zu verlassen, ist gefährlich.
 - Die Frage, wie viel Preishistorie das Fenster umfassen soll, ist fortlaufend entscheidend und nicht nur einmal je Paar zu entscheiden. Die illustrativen Beispiele nutzen zwei Jahre und ein Jahr.
+- Die Renditeverteilung der nächsten Periode wird gleitend aus den letzten n realisierten Perioden geschätzt und roh weiterverwendet.
+- Bei vierteljährlicher Revision verwendet Quartal t ausschließlich die davor beobachteten n Quartale, jede gemeinsame Realisation mit Wahrscheinlichkeit 1/n, plus den dann bekannten risikolosen Satz und den Call-Money-Satz plus 1 Prozent.
+- Bei einem Fenster von 32 Quartalen beginnt die erste Portfolioauswahl im ersten Quartal 1934, weil 1926 bis 1933 das Schätzfenster füllen.
+- Ohne Hebel beträgt das Schätzfenster 40 Quartale, mit Hebel 32 Quartale.
+- Am Ende der Periode werden die realisierten Renditen mit den zu Beginn gewählten Gewichten verbucht, danach rückt das Fenster weiter.
+- Die optimale isoelastische Politik ist myopisch und benutzt nur die Verteilung der laufenden Periode, nicht die Verteilung späterer Perioden.
+- Die jährliche Variante nimmt zu Jahresbeginn die Rendite der Staatsobligation, deren Fälligkeit dem Jahresende am nächsten liegt.
 
 ## Funktionsweise
 

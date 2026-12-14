@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Slippage
@@ -58,6 +58,17 @@ aktualisiert: 2026-12-13
 - Die Tageszeit wurde in der zuvor skizzierten Analyse von Ordergröße und Market Impact nicht behandelt.
 - Anhaltender Druck auf Courtage und Technikgebühren ist die unvermeidliche Folge der höheren Zahl von Wetten.
 - Idealerweise erfolgt die Wette auf den Katastrophensprung ohne Market Impact.
+- Die Slippage in diesen Kelly-Anwendungen ist die Veränderung der Quote durch die eigene Wette, und das Optimierungsmodell nimmt sie in die Transaktionskosten auf.
+- Viele Darstellungen des Kelly-Kriteriums lassen Slippage und andere Portfolioungleichheiten aus.
+- Breakage rundet die Auszahlung ab, im Beispiel von 2,25 und 2,18 auf 2,20 oder 2,10 je 2-Dollar- oder 1-Dollar-Wette.
+- Im britischen Place-Pool kann ein großer Einsatz auf ein Pferd die Auszahlung einer 1-Pfund-Wette auf 1 Pfund drücken.
+- Die Auszahlung im Backtest wird so gerechnet, als wären die eigenen Einsätze im Pool gewesen, also einschließlich ihrer Wirkung auf Quote, Take und Breakage.
+- Breakage ist eine zusätzliche Kommission, weil Auszahlungen auf eine 2-Dollar-Wette auf die nächsten 10 oder 20 Cent abgerundet werden.
+- Abrunden auf die nächsten 10 Cent je 2 Dollar heißt 5-Cent-Breakage, also 5 Cent je Dollar; Abrunden auf die nächsten 20 Cent heißt 10-Cent-Breakage.
+- 10-Cent-Breakage ist nie kleiner als 5-Cent-Breakage und gewöhnlich deutlich größer.
+- Im Minus-Pool müssen auf ein Gewinn-Ticket 2,10 Dollar gezahlt werden, in Kentucky 2,20 Dollar, selbst wenn die Auszahlung vor Breakage nur 2,08 oder 1,73 Dollar beträgt.
+- Aus 15 Prozent Take werden in Churchill Downs mit 10-Cent-Breakage etwa 18,1 Prozent Gesamtabgabe, aus 15,8 Prozent Take in Exhibition Park mit 5-Cent-Breakage etwa 17,6 Prozent.
+- Die eigene Wette verschlechtert die Quote, deshalb liegt die realisierte Rendite unter dem Erwartungswert des ersten Dollars.
 
 ## Funktionsweise
 

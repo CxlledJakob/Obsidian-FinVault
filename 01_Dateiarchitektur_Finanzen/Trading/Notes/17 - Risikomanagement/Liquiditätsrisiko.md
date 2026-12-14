@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Liquiditätsrisiko
@@ -282,6 +282,10 @@ aktualisiert: 2026-12-13
 
 ## Anwendung im Trading
 
+- Dynamic Portfolio Tactics nutzen hochliquide Instrumente, Futures und ETFs mit hohem Volumen; die Transaktionskosten sind für die meisten Anleger niedrig, ausgenommen die größten Institutionen wie CalPERS und das kanadische Pensionssystem.
+- Für Anleger mit illiquiden Assets wird eine Variante auf Basis von Replikationsstrategien für die taktische Asset Allocation vorgeschlagen.
+- EEM, SPY und EFA gehören zu den meistgehandelten Instrumenten der Welt, Mitte 2009 mit über 500 Millionen Dollar Umsatz pro Tag.
+- Rebalancing-Gewinne lassen sich wegen der Liquidität von ETFs und Futures unmittelbar umsetzen.
 
 ## Regeln und Kriterien
 
@@ -310,6 +314,9 @@ aktualisiert: 2026-12-13
 - Kauf oder Verkauf senkt über Transaktionskosten den anzulegenden Betrag. Bei der erstmaligen Selektion ließ sich das ignorieren, weil die Kosten unabhängig von der Auswahl anfallen sollten. Bei der Revision nicht.
 - Die Revisionsmodelle enthalten Steuern und Transaktionskosten, aber keine Informationskosten. Ohne letztere könnte fortlaufend revidiert werden. Weil Information und Rechnung Zeit und Geld kosten, ist offen, wie oft eine Revision zu prüfen ist.
 - Für alternative Anlagen fehlen Marktdaten selbst für Ex-post-Schätzungen von Risiko und Rendite, die Assetrenditen sind nicht unabhängig, und die Geschäfte sind nicht replizierbar.
+- Private Märkte werden selten gehandelt, lassen sich schlecht verfolgen, haben wenige detaillierte Daten, und Hebel ist für Außenstehende nicht immer erkennbar; eine Asset-Allocation-Studie mit einem Übergewicht alternativer Anlagen ist deshalb heikel.
+- Ein Portfolio privater Anlagen lässt sich bei verändertem Umfeld wegen der Illiquidität nur schwer anpassen.
+- Die Spanne zwischen dem obersten Dezil und dem durchschnittlichen Manager ist in diesen Segmenten groß, sodass ein passiver Index schwer zu bilden ist.
 
 ## Beispiele
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Size-Effekt
@@ -121,6 +121,26 @@ aktualisiert: 2026-12-13
 - Die kleineren Firmen und die weniger beliebten Branchen können als Klasse absolut und relativ zu den begünstigten Titeln klar unterbewertet sein; starke, wenn auch nicht zwingende Gründe sprechen dafür, dass dieser Punkt 1940 schon erreicht war.
 - Die Wall Street sagt offenbar den fortgesetzten Niedergang allen Geschäfts außer dem allergrößten voraus; eine solche Entwicklung erscheint weder ökonomisch wahrscheinlich noch politisch möglich.
 - Die kleineren börsennotierten Firmen stehen für Hunderttausende privater Unternehmen aller Größen.
+- Nach Ibbotson für 1926 bis 1985 haben Small Stocks gewöhnliche Aktien im kumulierten Vermögen um mehr als 4 zu 1 übertroffen. Der gesamte Vorsprung liegt in den letzten zwei Jahrzehnten dieses Fensters, und die meisten Gewinne liegen im Bullenmarkt ab 1974. Die Renditen sind vor Steuern.
+- Umgesetzt wird der Vorsprung als Long im Value-Line-Index, einem geometrischen Mittel von etwa 1.700 und damit kleineren Papieren, gegen einen Short im wertgewichteten S&P 500 aus 500 großen Aktien. Die Futures-Kosten liegen unter einem Zehntel des Korbs.
+- Small Stocks gehen zeitweise in kein Portfolio ein und stehen dennoch die meiste Zeit selbst in den risikoaversesten Portfolios.
+- Wenn sie gewählt werden, ersetzen sie meist gewöhnliche Aktien, außer in den 1970er- und frühen 1980er-Jahren, in denen sie vor allem das risikolose Asset ersetzen.
+- Sie heben die geometrischen Mittel der realisierten Renditen, besonders von Mitte der 1930er- bis Anfang der 1950er-Jahre und bei Margin-Käufen.
+- Mit Hebel steigt im Teilzeitraum 1934 bis 1947 das geometrische Mittel der Potenz 0,5 durch Small Stocks von 9,09 auf 25,95 Prozent, bei zugleich niedrigerer Streuung.
+- Ohne Kreditaufnahme meiden alle aktiven Strategien Small Stocks vom dritten Quartal 1955 bis zum ersten Quartal 1962, im dritten Quartal 1963 und im ersten Quartal 1979.
+- Ohne Hebel sind die Renditen mit Small Stocks über die drei Teilperioden viel gleichmäßiger als ohne sie: die höchsten geometrischen Mittel liegen bei 15,79, 15,27 und 14,97 Prozent statt bei 7,75, 15,69 und 7,38 Prozent.
+- 1948 bis 1965 senken Small Stocks ohne Hebel die geometrischen Mittel bei durchgängig höheren Standardabweichungen; der Effekt ist klein.
+- 1936 bis 1947 hat Small Stocks selbst ein geometrisches Mittel von 14,65 Prozent bei einer Standardabweichung von ln(1 plus r) von 41,68, 1948 bis 1965 eines von 15,61 Prozent bei 19,36.
+- Banz (1981) und Reinganum (1981) stellen fest, dass Small Stocks über lange Zeiträume überschüssige risikoadjustierte Renditen erzeugt haben.
+- Über 1934 bis 1983 liegt das geometrische Mittel der Small Stocks bei 16,17 Prozent und das der Common Stocks bei 10,73 Prozent; die Standardabweichung von ln(1+r) beträgt 28,22 gegen 17,84.
+- 1948 bis 1965 liegt das geometrische Mittel der Small Stocks mit 15,61 Prozent unter dem der Common Stocks mit 15,67 Prozent, bei höherer Standardabweichung von ln(1+r) von 19,36 gegen 14,54.
+- 1966 bis 1983 betragen die geometrischen Mittel 16,11 Prozent für Small Stocks und 7,62 Prozent für Common Stocks, 1934 bis 1947 sind es 16,98 gegen 8,59 Prozent.
+- Trotz der langfristigen Prämie ignorieren selbst die risikotoleranteren Strategien Small Stocks Mitte und Ende der 1950er und in Intervallen Mitte der 1970er vollständig.
+- Small Stocks gingen bei Grauer und Hakansson die meiste Zeit sogar in die risikoaversesten Portfolios; zeitweise ignorierten sie alle Strategien, vor allem Mitte und Ende der 1950er und Mitte der 1970er.
+- Wurden Small Stocks gewählt, ersetzten sie tendenziell Common Stocks, außer in den 1970er und frühen 1980er Jahren, als sie vor allem anstelle des risikofreien Titels gehalten wurden, selbst wenn zusätzliche Margin-Käufe möglich gewesen wären.
+- Small Stocks hoben die Renditen nicht nur der risikotoleranten, sondern auch der konservativen Anleger; der Effekt ist von Mitte der 1930er bis Anfang der 1950er bei Margin-Käufen besonders signifikant.
+- Über den vollen Zeitraum sind die statistischen Verbesserungen durch Small Stocks weniger eindrucksvoll als im frühen Teilzeitraum.
+- Die Korrelation der Größensegmente Large, Mid und Small mit der Value/Growth-Trennung stieg bis 2008 fast auf eins, sodass die klassische Größensegmentierung kaum besser streut als eine Zufallsklassifikation.
 
 ## Funktionsweise
 
@@ -157,6 +177,9 @@ aktualisiert: 2026-12-13
 - Zahlreiche Titel notieren selbst in normalen Märkten unter dem Netto-Umlaufvermögen, ein Indiz, dass die Bevorzugung übertrieben ist.
 - Tausende Nebenwerte bieten unter fast allen Bedingungen mindestens eine mäßige Zahl echter Anlagegelegenheiten, außer vielleicht auf dem Höhepunkt eines Bullenmarkts.
 - Innerhalb bestimmter Branchen besteht die Vorliebe auch für kleinere Firmen; am prominentesten sind Chemie wegen des Wachstums durch Forschung und Luftfahrt wegen der Rüstungsaufträge.
+- Der logarithmische Investor meidet Small Stocks im ersten Quartal 1934, von Anfang 1953 bis Mitte 1960, im zweiten Quartal 1961 und von Anfang 1974 bis Mitte 1977 mit Ausnahme von drei Quartalen; in diesen Phasen bleiben Bestände und Renditen vom Small-Stock-Universum unberührt.
+- Der gepaarte Test zeigt den Renditebeitrag der Small Stocks 1934 bis 1947 vor allem für die mittleren Powers von −15 bis 0,25; über 1934 bis 1983 ist er statistisch weniger eindrucksvoll.
+- Power 0 mit Small Stocks gegen Power 0,75 ohne Small Stocks erreicht im gepaarten Test über 200 Quartale t = 1,52 bei d = 0,0116 und σ(d) = 0,1073 und ist nicht auf dem 1-Prozent-Niveau markiert.
 
 ## Unterschiedliche Quellenpositionen
 

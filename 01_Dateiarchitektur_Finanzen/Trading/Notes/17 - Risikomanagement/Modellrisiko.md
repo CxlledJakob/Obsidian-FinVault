@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Modellrisiko
@@ -433,6 +433,102 @@ aktualisiert: 2026-12-13
 - Die komplexere Wirklichkeit ist nicht weniger verheerend, trägt aber eine Verurteilung der Disziplin nicht; die dauerhaften Elemente sind nicht völlig zerstörerisch.
 - Manche weitreichenden Marktstrukturänderungen aus Kapitel 10 erzeugen notwendig die Bedingungen für ein neues Statistical-Arbitrage-Paradigma.
 - Je mehr Modelle an den Daten getestet werden, desto größer ist die Chance einer scheinbar guten Anpassung, und Überspezifität erhöht die Prognosevarianz.
+- Wird der Schätzfehler berücksichtigt, ist der logarithmische Nutzen noch riskanter als die schon aggressivste Kelly-Nutzenfunktion (MacLean, Ziemba und Blazenko 1992).
+- Chopra und Ziemba (1993): Bei nahezu verschwindender Arrow-Pratt-Absolutrisikoaversion wiegen Fehler der Mittelwerte im Sicherheitsäquivalent etwa hundertmal so schwer wie Fehler der Varianzen und Kovarianzen. Genaue Mittelwertschätzungen sind deshalb für erfolgreiches Investieren entscheidend.
+- Einwände gegen E log Xn, unbeschränkte Verluste, der Tod als Ereignis mit Nutzen minus unendlich und das Petersburg-Paradox, entstehen erst, wenn man den Fall endlich vieler Ergebnisse verlässt. Thorp nennt das künstliche technische Schwierigkeiten, die sich in den praktisch wichtigen Fällen beseitigen lassen.
+- Die Bilanzzahl des Nettovermögens ist kein genaues Xn mehr, wenn das Kapital auf kleine positive Beträge fällt, weil künftiges Einkommen und Zufallsfunde einen Barwert haben und auch bei einem Schuldner einzurechnen sind, der mehr verliert, als er besitzt.
+- Das Lognormalmodell für Aktienpreise ist nicht als das richtige gesichert. Die Schlussfolgerungen des Hedge-Beispiels ändern sich im Wesentlichen nicht, wenn eine andere Verteilung genommen wird, die die Beobachtung ungefähr trifft.
+- Breimans Schlüsse gelten für wiederholte unabhängige Versuche mit endlich vielen Ergebnissen. Stetige oder unbeschränkte Auszahlungen, ein sich änderndes Anlagemenü, Abhängigkeit zwischen den Perioden und eine fortlaufende Umschichtung sind davon nicht allgemein gedeckt; Transaktionskosten machen die Umschichtung in der Praxis diskret. Thorp erwartet, dass die möglichen Verallgemeinerungen für die Portfolioauswahl ausreichen, verschiebt den Beweis aber.
+- Die Taylor-Näherung des erwarteten Logarithmus durch Erwartung und Varianz bricht in manchen praktischen Lagen stark zusammen, darunter in der Anwendung auf den Wandel-Hedge.
+- Hakanssons Arbeit enthält nach Thorp zahlreiche mathematisch falsche Aussagen und einige falsche Schlüsse, vor allem weil die Bedingung wesentlich anders übersehen wird.
+- Zwei Schwierigkeiten teilen alle Auswahltheorien, auch Kelly und Markowitz: Es gibt keine etablierte Prognosemethode mit auch nur wenigen Prozent Kante, und der Random Walk ist das beste Modell der Wertpapierpreise. Dazu kommt der prohibitive Umfang der Inputs bei vielen Papieren.
+- Die von Phelps angegebene geschlossene Lösung ist falsch, sobald das Nichtkapitaleinkommen positiv und die Verteilung des Wachstumsfaktors nicht degeneriert ist. Die benutzte Vertauschung von Erwartungswert und Transformation gilt dann nicht; die rechte Seite ist höchstens eine Näherung erster Ordnung bei kleiner Varianz und hebt die Unsicherheit damit auf. Eine analytische Lösung des Phelps-Problems scheint in diesem Fall nicht zu existieren.
+- Erst die Verallgemeinerung um die Wahl zwischen riskanten Anlagen und um Kreditaufnahme und Kreditvergabe liefert eine geschlossene Lösung. Die Möglichkeit zu borgen und zu verleihen ist der Schritt, der die geschlossene Form sichert.
+- Kassoufs Regressionsmodell für Warrantpreise ist wegen stark verzerrter Regression und großem mittlerem quadratischem Fehler als praktischer Prediktor nicht sicher. Die Residuenvarianz 0,248 entspricht einer Standardabweichung von etwa 0,50 bei einem y, dessen Mitte nie über 0,5 liegt.
+- Growth-Optimum und Sharpe-Lintner sind auf den untersuchten Aktienrenditen empirisch nicht unterscheidbar. In jeder Teilperiode liegen die geschätzten Achsenabschnitte und Steigungen beider Modelle viel näher beieinander als an ihren theoretischen Werten.
+- Die starke Stützung des Growth-Optimum-Modells könnte ein Artefakt kurzer Intervalle sein, weil der Logarithmus nahe null eine Quadratik approximiert und quadratischer Nutzen mit homogenen Erwartungen die Sharpe-Lintner-Gleichung liefert. Tests über vier und über sechsundzwanzig Wochen, mit vielen großen und kleinen Renditen, ergeben dieselben Schlüsse.
+- Der Hotelling-Test stützt die Null zu stark. Geprüft wurden dicke Ränder mit Friedmans Test, ein mangelhafter Marktindex, weil der S&P wenige Titel hoch gewichtet und ein Buy-and-Hold-Portfolio ist, und ein unrepräsentativer Abschnitt innerhalb der sieben Jahre. Keine dieser Prüfungen ändert die starke Stützung.
+- Z ist nur näherungsweise beobachtbar, weil kein umfassender wertgewichteter Index aller Anlagen existiert. Die Aggregation setzt entweder identische Wahrscheinlichkeitsvorstellungen oder einen repräsentativen Investor voraus, dessen Anteile den relativen Bestandswerten gleichen.
+- Mittelwertfehler dominieren die Sensitivität der Optimierung. Für logarithmische Risikoaversion liegt das Verhältnis der Bedeutung von Mittelwert-, Varianz- und Kovarianzfehlern bei etwa 100 zu 3 zu 1. Kelly-Wetter müssen besonders die Mittelwerte genau schätzen, damit keine Overbet-Lage entsteht.
+- Thorp zeigt 1971, dass Kelly-Strategien nicht notwendig mean-variance-effizient sind. Markowitz argumentiert 1976, Kelly sei das Grenz-Mean-Variance-Portfolio. Roll findet 1973 in seinem Datensatz beide Portfolios ähnlich. Das universelle Portfolio von Cover setzt Transaktionskosten von null voraus.
+- Die Mean-Variance-Analyse setzt voraus, dass alle Mittelwerte, Varianzen und Kovarianzen konstant und bekannt sind. In der Praxis werden sie geschätzt.
+- Chopra und Ziemba (1993) messen den Schaden falscher Inputs im Certainty Equivalent. Das Gewichtsverhältnis Mittelwert : Varianz : Kovarianz liegt etwa bei 20 : 2 : 1, bei niedriger Risikoaversion bei etwa 60 : 3 : 1 und beim Log-Nutzen bei etwa 100 : 3 : 1. Je geringer die Risikoaversion, desto schwerer wiegen die Mittelwertfehler.
+- Kelly-Wettende müssen besonders die Mittelwerte genau schätzen, um eine Overbet-Situation zu vermeiden.
+- Nutzt man das für G optimale Portfolio, obwohl die wahre Verteilung F ist, bleibt der Verlust der Verdopplungsrate zwischen 0 und der relativen Entropie D(F∥G).
+- Das universelle Portfolio macht keine statistische Annahme über den Markt und lässt Crashes wie 1929 und 1987 zu. Gesucht wird ein Verfahren, das für beliebige reale Kursfolgen robust bleibt.
+- Auch wenn die Zukunft keine Beziehung zur Vergangenheit hat und künftige Kurse die bisherigen Portfoliogewichte ausnutzen, bleibt (1/n) ln(S*/S_n) für beschränkte Folgen bei 0. Dieselbe exponentielle Rate wie das beste konstant rebalancierte Portfolio mit Vorauswissen wird erreicht.
+- Für einen asymptotisch mittelstationären Markt gilt die Gleichverteilungseigenschaft nur, wenn der Anleger bis zum asymptotischen Regime nicht vollständig ruiniert ist und aus vorübergehenden Verlusten noch aufholen kann.
+- Der Algorithmus legt keine Masse auf eine angenommene Marktverteilung F. Gerade diese Wahl lässt sich nicht zufriedenstellend treffen. Gewichtet wird stattdessen die beobachtete Leistung aller konstanten Rebalancing-Portfolios.
+- Die Sätze für m Assets verlangen aktive Aktien, vollen Rang und ein Maximum im Inneren. Dominierte Aktien sind oft inaktiv und senken zusammen mit fehlendem vollem Rang die wirksame Dimension. Ohne Grenzwert von b*(F_n) wird das Verhalten entlang konvergenter Teilfolgen beschrieben.
+- Die i.i.d.-Aussage, dass das universelle Portfolio die Rate bei bekanntem F erreicht, setzt ein eindeutiges b*(F) im Inneren des Simplex voraus.
+- Die Unterschranke von Satz 5.1 gilt für jede einzelne Kursfolge mit der jeweiligen Lage a_n des Maximums und der Krümmung J_n, nicht nur im Mittel über eine Verteilung.
+- Kallberg und Ziemba (1984) untersuchen drei Fehlspezifikationen: die Nutzenfunktion, den Mittelwertvektor und die Kovarianzmatrix der Renditen. Fehler in den Parametern der Renditeverteilung ändern das optimale Portfolio erheblich. Fehler in den Mittelwerten sind mindestens zehnmal so wichtig wie Fehler in Varianzen und Kovarianzen zusammen.
+- Nutzenfunktionen mit ähnlicher Arrow-Pratt-Risikoaversion erzeugen ähnliche optimale Portfolios, unabhängig von der funktionalen Form. Quadratische, negativ exponentielle, logarithmische und Potenznutzen führen bei ähnlicher Risikoaversion zu ähnlichen Allokationen. Die Fehlspezifikation des Nutzens ist damit kein Hauptproblem.
+- Die Arrow-Pratt-absolute Risikoaversion ist minus U zweimal abgeleitet von W, geteilt durch U einmal abgeleitet von W. Friend und Blume (1975) zeigen, dass das Anlegerverhalten zu abnehmender absoluter Risikoaversion passt: mit steigendem Vermögen sinkt die Abneigung gegen ein gegebenes Risiko.
+- Die Untersuchung behandelt die Renditeverteilung über die Stichprobe als stationär. Ist sie zeitvariabel oder nichtstationär, sind die geschätzten Parameter fehlerhaft.
+- Alle erwarteten Renditen auf null oder auf eine von null verschiedene Konstante zu setzen kann die Allokation verbessern, wenn gute Mittelwertprognosen schwer zu bekommen sind. Prognosen, die die relativen erwarteten Renditen nicht treffen, können die MV-Leistung erheblich verschlechtern.
+- Alle Prognosen gleichzusetzen liegt im Geist der Stein-Schätzung und passt zu Assets derselben Klasse, etwa Aktienindizes verschiedener Länder oder Aktien eines Landes. Für Instrumente mit sehr verschiedenen Eigenschaften, etwa Aktien und T-Bills, passt es nicht.
+- Wer den Mittelwerten wirklich überlegene Schätzungen zutraut, soll sie verwenden. Historische Werte für Varianzen und Kovarianzen können dann genügen.
+- Für Anleger mit mittlerer bis hoher Risikotoleranz ist der Cash-Equivalent-Verlust durch Mittelwertfehler eine Größenordnung größer als durch Varianz- oder Kovarianzfehler. Diese Anleger müssen auf bessere Schätzungen von Varianzen und Kovarianzen keine erheblichen Mittel verwenden.
+- MacLean, Ziemba und Li steuern das Risiko aus Fehlern der geschätzten Renditen: die Preise folgen einer geometrischen Brownschen Bewegung mit zufälligen Renditen, die Filtration ist bayesianisch, und ein empirischer Bayes-Schätzer der aktuellen Preisdynamik wird aus der Preishistorie gebildet.
+- Fehler eines falschen Preismodells können sich mit dem Schätzfehler vermischen; in der Anwendung kann die Wahl des richtigen Modells deshalb wesentlich sein.
+- Risiko- und Renditemaße in der Praxis sind Schätzungen, und ihr Fehler ist sehr empfindlich gegen Fehler in der geschätzten Renditeverteilung.
+- Erwartungswertmaße wie Mittelwert und CVaR sind gegen diese Schätzfehler viel empfindlicher als Quantilmaße wie Median und VaR.
+- Fehler in der Schätzung des Mittels haben bei weitem den größten Einfluss auf die Portfolioentscheidung (Chopra und Ziemba 1993).
+- Ist die Zahl der latenten Faktoren unbekannt, kommt ein Schätzfehler hinzu, der nach ähnlichen Modellen klein bleibt (MacLean und Weldon 1996).
+- Die Allokation wird in festen Abständen mit empirischem Bayes neu geschätzt, weil sie gegen Schätz- und Modellfehler empfindlich ist.
+- Liegen die Schätzungen stark daneben, weicht die Vermögensbahn von der Prognose ab; Vermögensgrenzen halten sie trotzdem unter Kontrolle, weil genau dann neu entschieden wird.
+- Bei Zinssatz null hat ein prozentualer Fehler in der Volatilität etwa die halbe Wirkung eines prozentualen Fehlers in der Drift auf den optimalen Anteil, mit umgekehrtem Vorzeichen.
+- Existiert die Inverse der Volatilitätsmatrix nicht, wird die Moore-Penrose-Inverse verwendet, vorausgesetzt der Markt ist arbitragefrei.
+- Die für den Beweis nötige deterministische Funktion y_t wirkt gekünstelt; beim Log-Nutzen existiert sie und ist konstant eins.
+- Realistische Märkte sind diskret. Transaktionskosten, Spreads und Liquiditätsgrenzen sind nicht durchweg klein; die stetige, friktionslose Rechnung braucht deshalb Korrekturterme für die Anteile.
+- Sind die Problemdaten unsicher, wird über den optimalen Kelly-Einsatz hinaus gewettet. Liegen Wahrscheinlichkeiten, Edges und Quoten falsch, ist der ausgewiesene Einsatz zu groß. Mehr als Kelly zu setzen ist im Wachstum-Sicherheit-Sinn dominiert. Das motiviert Fractional Kelly.
+- Beim Turn-of-the-Year-Spread legen die Unsicherheit der Schätzungen, die Volatilität und die Margin-Anforderungen der Börsen einen weit kleineren Einsatz nahe als die rechnerischen 74 Prozent des Vermögens.
+- Die Schranken für erwartete Erstpassagenzeit und Trefferwahrscheinlichkeit sind eng, wenn die Sprünge klein gegenüber dem logarithmierten Startvermögen sind.
+- Fehler in den geschätzten Mittelwerten wirken stark auf die optimale Mischung. Die Kapitalwachstumsrechnungen von Grauer und Hakansson (1997) und das stetige Merton-Modell von Brennan und Schwartz (1998), dessen instantane Mittel von Fundamentalfaktoren abhängen, haben ein Hair-Trigger-Verhalten: sie reagieren sehr empfindlich auf kleine Änderungen der Mittelwerte. Verwiesen wird auf Chopra und Ziemba (1993).
+- Das lognormale Preismodell ist speziell. Die zufälligen erwarteten Renditen geben ihm die Beweglichkeit, theoretische Preise an Beobachtungen anzupassen.
+- VaR ist das Standardmaß der Industrie, hat aber unerwünschte Eigenschaften. Es ignoriert große Verluste kleiner Wahrscheinlichkeit und beschränkt den Verlust nur am Horizont.
+- Die Saatparameter werden am Ende eines kurzen Horizonts mit den neuen Preisen revidiert, weil die Schätzung der Mittelwerte für die Entscheidung wesentlich ist.
+- Die fast sichere langfristige Überlegenheit der geometrischen Mittelmaximierung impliziert nicht einen höheren Erwartungsnutzen für andere Nutzenfunktionen. Dieser Folgesatz wird zurückgewiesen.
+- Thorp (1969) gibt eine Assetverteilung, bei der das log-optimale Kelly-Portfolio nicht auf der Mittelwert-Varianz-Effizienzgrenze liegt. Die Näherung, diese Grenze gehe durch das Maximum von E log, ist nicht exakt.
+- Nutzen, die sich um mehr als eine positive lineare Transformation unterscheiden, haben andere optimale Strategien. Selbst nahe beieinander liegende Nutzen können sehr verschiedene Optima haben. Unter Normalität haben Nutzen mit derselben Rubinstein-Risikoaversion dieselben Lösungsmengen.
+- E log ist extrem empfindlich gegen Fehler im Mittelwert. Datenfehler führen zum Überwetten und zu großen Portfolioverlusten. Die überlegenen Kelly-Eigenschaften gelten vor allem für die sehr lange Frist.
+- Proebstings Paradox zeigt, dass eine Folge günstiger Wetten asymptotisch ruinieren kann, wenn die Wetten zu verschiedenen Zeitpunkten korreliert sind. Das Modell unabhängiger Wetten bildet diesen Fall nicht ab.
+- Der Schluss, das Gesetz der großen Zahlen hebe wiederholtes Risiko auf, ist ein Fehlschluss. Viele Schiffe zu versichern erhöht das Risiko wie die Wurzel aus n. Über viele Perioden anzulegen erzeugt keine zusätzliche Risikotoleranz.
+- Wie viel Stationarität reale Märkte haben und ob die Transaktionskosten klein genug sind, bleibt offen. Die Wachstumsresultate gelten unter hinreichend kleinen proportionalen Kosten und sind für die Kostenhöhe nur empirisch zu klären.
+- Schwarze Schwäne und ein endlicher Anlagehorizont begrenzen die praktische Übertragung. Samuelson (1979) betont den endlichen Horizont; wie scharf dieser Einwand ist, wird unter Verweis auf MacLean, Zhao und Ziemba (2006) offengehalten.
+- Der automatische Einsatz der Kelly-Strategie ist riskant. Sie verlangt Anpassung an Renditen, Volatilitäten, die Korrelation alternativer Assets, Schätzfehler, die Risikoaversion und den Planungshorizont.
+- Bei großer Unsicherheit aus der inneren Volatilität oder aus Schätzfehlern wird Sicherheit gewonnen, indem der Kelly-Anteil reduziert wird.
+- Langfristige Eigenschaften können kurz- bis mittelfristig scheitern, weil die Risikoaversion des Log-Nutzens niedrig ist.
+- Die drei Experimente haben ähnliche Mittelrenditen von 14, 12,5 und 10,2 Prozent, aber ungleiche Streuung. Daraus folgen stark verschiedene Kelly-Strategien und Vermögenspfade.
+- Im Ziemba-Hausch-Lauf mit T = 40 ist das Endvermögen nahezu lognormal. In Bicksler-Thorp Fall II gilt die Lognormalität für gehebelte Strategien nicht. Die Unterseite ist außer bei 0,52-Kelly viel extremer als lognormal, und selbst volles Kelly ist in diesem Fall riskant.
+- Die Theorie ist einfach, wenn die Wahrscheinlichkeitsverteilungen ziemlich genau bekannt sind. Bei Anlagen ist das meist nicht so. Realisierte künftige Aktienrenditen können stark von Schätzungen aus historischen Renditen abweichen.
+- Rechnungen mit dem erwarteten Logarithmus sind extrem empfindlich gegen Fehler in den Mittelwerten. Die Schätzungen müssen genau sein, und die Einsätze sind zur Sicherheit zu verkleinern. Beim Logarithmus ist die Risikoaversion 1 durch w nahe null, daher wiegen Mittelwertfehler besonders schwer, etwa im Verhältnis 20 zu 2 zu 1 gegenüber Varianz- und Kovarianzfehlern.
+- Die Gleichsetzung von anteiligem Kelly und negativer Potenz gilt exakt für lognormale Anlagen und nur näherungsweise sonst. Beim Münzwurf ist der Potenzanteil nicht das Alpha-Fache des Kelly-Einsatzes.
+- Das Kelly-Portfolio liegt nicht notwendig auf der Mittelwert-Varianz-Effizienzgrenze (Thorp 1971). Der Grenzwert des erwarteten Endnutzens ist kein Erwartungsnutzen, und der Log-Mittelwert-Varianz-Ansatz ist nicht mit der Erwartungsnutzentheorie konsistent (Merton und Samuelson 1974).
+- Fast sichere asymptotische Überlegenheit impliziert nicht höheren Erwartungsnutzen. Samuelson (1971) und Thorp zeigen das Gegenbeispiel mit der Wurzel-Nutzenfunktion.
+- Bei Stutzer hängt der Risikoaversionsparameter vom Chancenprofil ab, entgegen der üblichen Annahme, und der Potenzkoeffizient ist ein Output. Zielfunktionen mit nicht direkt beobachtbaren Parametern senken die statistische Prüfbarkeit, also die Möglichkeit, sie leichter zu falsifizieren.
+- Die No-Easy-Money-Bedingung ist gleichbedeutend mit der No-Arbitrage-Bedingung und in der Regel notwendig, damit das Portfolioproblem eine Lösung hat.
+- Die Harville-Formeln sind verzerrt; in der Anwendung von Hausch, Ziemba und Rubinstein hebt sich diese Verzerrung auf.
+- Die Formeln überschätzen bei Pferden, die meist entweder gewinnen oder aus dem Geld laufen, die Wahrscheinlichkeit für Platz 2 oder 3 stark; das ist das Silky-Sullivan-Problem.
+- Die Formeln folgen nicht aus den Laufzeiten der Pferde; Unabhängigkeit der Laufzeiten ist dafür weder notwendig noch hinreichend.
+- Die Annahme, der Sieg-Pool sei effizient und qi gleich Wi/W, ist in den Schwänzen verdächtig.
+- Eine Anpassung der qi um die Schwanzverzerrung könnte die Einsatzschwelle beispielhaft von 1,16 auf 1,14 ändern.
+- Positive Gewinne sind angesichts der Ungenauigkeit der Wahrscheinlichkeitsannahmen erst zu erwarten, wenn die theoretische erwartete Rendite deutlich über 1 liegt.
+- Das gegenläufige Verhalten bei hohem α im Place-Pool wird als Kleinstichprobenphänomen vermutet.
+- Kelly-Einsätze reagieren sehr empfindlich auf Fehler in den Mittelwerten, und Überwetten ist dann leicht.
+- Viele sekundäre Darstellungen erfassen die multivariate Rechnung und die Slippage aus der eigenen Wette unvollständig.
+- 2010 fehlt beim Start wegen Cross-Track-Wetten etwa die Hälfte des Pools; die Quote bewegt sich noch, nachdem gesetzt werden muss, und ein Wetter kann diese Bewegung schätzen.
+- Die Wahrscheinlichkeitsbewertung prognostiziert die Zukunft naiv allein aus der empirischen Verteilung der Vergangenheit.
+- Etwas weniger als f* zu setzen, lässt eine Sicherheitsmarge, falls die Wettsituationen ungünstiger sind als angenommen.
+- Ein zu hoch angesetztes f* wird viel härter bestraft als ein zu niedriges; Erwartungsschätzungen werden deshalb bewusst konservativ gewählt.
+- Die Brownsche Näherung für Zielwahrscheinlichkeiten ist nur für große n gut, und für kleine n kann ein anderer Bruch Kelly in mehr als der Hälfte der Fälle schlagen.
+- Die Annahmen sind nur Näherungen von unterschiedlicher Gültigkeit: Kurse ändern sich nicht stetig, Portfolios lassen sich nicht stetig anpassen, Transaktionen sind nicht kostenlos, der Kreditsatz liegt über dem T-Bill-Satz, gegebenenfalls ist die Nachsteuerrendite zu verwenden, der erzeugende Prozess ist nicht stationär, und die Punktschätzer sind unsicher.
+- Weil Überwetten viel schädlicher ist als Unterwetten, ist Fractional Kelly vernünftig in dem Maß, in dem die Kelly-Rechnung diese Unsicherheiten enthält.
+- Data Mining, Regeländerungen bei Kommissionen, Steuern, Margin und Insiderrecht sowie Kapitalzuflüsse in funktionierende Systeme können den wahren Drift deutlich unter den geschätzten drücken.
+- Selbst im Blackjack, wo die Wahrscheinlichkeiten im Prinzip beliebig genau berechnet oder simuliert werden können, liegt der wahre Vorteil eher etwas unter dem geschätzten: Ermüdung, Rechen- und Anwendungsfehler, fester Mischpunkt, nichtzufälliges oder bevorzugendes Mischen, Betrug.
+- Das einfache CAPM würde nur Marktportfolio und Kredit brauchen; S&P 500 als Marktersatz hat die bekannten Vorbehalte, und Berkshire wurde als überlegene Alternative behandelt.
+- In einer früheren Fassung des Kapitels war der Exponent der Ruin-Formeln um den Faktor 2 zu klein.
 
 ## Funktionsweise
 
@@ -446,6 +542,9 @@ aktualisiert: 2026-12-13
 
 - Ein reibungsfreier Markt unterstellt frei handelbaren Basiswert, beliebige Kreditaufnahme und Geldanlage zu einem einzigen konstanten Zins, Transaktionskosten von null und keine Steuerfolgen. Diese Annahme ist vielen Finanzmodellen gemeinsam und an den Optionsmärkten jeweils in irgendeinem Grad verletzt.
 - Leerverkäufe können durch Börsen- oder Aufsichtsregeln erschwert sein und werfen typischerweise nicht den vollen Zins auf den Erlös ab. Tageslimits können einen Futures-Markt verriegeln, bis der Kurs vom Limit zurückkommt. Kredit- und Habenzins klaffen auseinander, und Privat- und Institutionensätze unterscheiden sich.
+- Hakansson setzt bekannte und stationäre gemeinsame Verteilungen sowie stochastisch konstante Skalenerträge voraus. Die Stationaritätsannahme lässt sich verallgemeinern, und dieselben Ergebnisse bleiben erhalten.
+- Die Bedingung no easy money verlangt, dass keine riskante Kombination mit Wahrscheinlichkeit eins den konstanten Zins übertrifft, dass keine Leerverkaufskombination mit Wahrscheinlichkeit null einen Verlust über dem Kreditzins erleidet, und dass keine Leerverkaufskombination einen Verlust ausschließt.
+- Myopie bei linearer Risikotoleranz gilt bei Zinssatz null. Bei von null verschiedenem Zins muss der künftige Zins bekannt sein. Zusätzlich werden volle Liquidität und Teilbarkeit vorausgesetzt und keine Transaktionskosten, Entnahmen, Kapitaleinlagen, Steuern oder Leerverkäufe.
 
 ## Anwendung im Trading
 
@@ -602,6 +701,27 @@ aktualisiert: 2026-12-13
 - Den Wechsel einer Spread-Beziehung zu erkennen, gelingt typischerweise erst kurz nach dem Ereignis, ihn zu charakterisieren kurz darauf. Verlusttrades im Moment der Änderung abzuschneiden bleibt schwierig.
 - Enger werdende Spreads garantieren keine profitablen Szenarien.
 - Die Punkte zu solchen Strukturverschiebungen gelten über den Paarhandel hinaus. Ein Faktormodell für Gruppen von Einzelaktien ist ähnlich verwundbar, die Mechanik ist verwickelter.
+- Roll (1973): Auf langen Horizonten greift die Normalität der Renditen, auf kurzen Intervallen macht eine quadratische Näherung Wachstumsoptimum und CAPM im Wesentlichen gleich. Die Aggregation zum Markt setzt identische Wahrscheinlichkeitsannahmen oder einen repräsentativen Investor voraus. Der Text sagt, solche Annahmen widersprächen der üblichen Kelly-Praxis, die die besten Aktien auswählt.
+- Thorp schlägt den logarithmischen Nutzen ausdrücklich nicht als Beschreibung und nicht als Prognose tatsächlichen Verhaltens vor.
+- In Modell I existiert keine Lösung, wenn k hoch γ mindestens 1 geteilt durch α ist. In Modell IV hängt die geschlossene Form an einer restriktiven Bedingung, die das Kapital mit Wahrscheinlichkeit 1 nicht fallen lässt; α mal r mindestens 1 ist notwendig, aber nicht hinreichend.
+- Die Herleitung unterstellt bekannte, über die Zeit unabhängige Verteilungen, stochastisch konstante Skalenerträge und das Fehlen von Transaktionskosten und Steuern. Die von Neumann-Morgenstern-Postulate werden so abgeändert, dass unbeschränkte Nutzenfunktionen zulässig sind.
+- Eine Änderung der relativen Risikoaversion kann den Gegenwartskonsum in den Modellen I und II senken oder erhöhen; das Vorzeichen ist unbestimmt. Nur in Modell IV konsumiert ein risikoaverseres Individuum eindeutig mehr.
+- Assets mit viel stärker schiefen Renditen, zum Beispiel Warrants, könnten einen Test erlauben, der die beiden Modelle trennt. Der Vergleich ignoriert zudem die Frage des Anlagehorizonts, die die Form des Sharpe-Lintner-Marktmodells erheblich verändern kann.
+- Geyer und Ziemba finden in einem Fünfjahresmodell, dass die Parametersensitivität in der ersten Periode riesig ist, in der zweiten niedrig und in der fünften im Wesentlichen verschwunden.
+- Geyer und Ziemba (2008) zeigen in einem Fünfjahres-Asset-Liability-Modell, dass diese Sensitivität in Periode 1 riesig, in Periode 2 niedrig und in Periode 5 im Wesentlichen verschwunden ist.
+- Seiteninformation kann für die Anlage wertlos sein. Dominiert eine Aktie die andere, bleibt der Zuwachs der Verdopplungsrate 0, obwohl die Mutual Information 1 Bit beträgt: X ist (1, 1/2) oder (1, 3/4) je mit Wahrscheinlichkeit 1/2 und Y = X, das optimale Portfolio ist stets (1, 0).
+- Eine Folge von Schätzern mit gegen 0 gehendem Cesàro-Mittel von E D(P∥P_i) liefert asymptotisch dieselbe Wachstumsrate wie das log-optimale Portfolio bei bekannter Verteilung.
+- Ist die relative Verbesserung w*(Q) nur nichtnegativ und unterhalbstetig, etwa bei unendlich vielen Anlagen, bleibt die fast sichere Konvergenz der bedingten Wachstumsraten erhalten, solange E log(β′X) > −∞ oder das Supremum der erwarteten relativen Verbesserungen endlich ist.
+- Ist das wahre Szenario schlechter als die angeblich konservative Untergrenze, liegt der berechnete Einsatz über dem Kelly-Bruch und liefert mehr Risiko und weniger Rendite.
+- Wer seltene Ereignisse mit großer Wirkung auslässt, berücksichtigt die Wahrscheinlichkeiten großer Verluste nicht ausreichend. Diese Wahrscheinlichkeiten können den Kelly-Bruch erheblich senken.
+- Die Formel Einsatz gleich Edge durch Quote gilt nur für zweiwertige Auszahlungen. Morningstar und Motley Fool empfehlen das Kelly-Kriterium mit dieser Formel.
+- Den Kelly-Bruch ohne die übrigen Anlagen, die Kandidaten und ihre gemeinsamen Eigenschaften zu rechnen, überschätzt ihn gewöhnlich.
+- Die Zuordnung c gleich 1 durch (1 minus α) von Fractional Kelly zum Potenznutzen gilt für lognormale Assets. Außerhalb dieser Annahme kann sie eine schlechte Näherung sein.
+- Die Varianz von ln(1 plus f mal X) ist nicht in jedem Modell konvex. Im Drei-Punkt-Beispiel von Ethier ist sie auf einem Teilintervall streng konkav. Der Satz, die Wachstumseffizienzgrenze sei genau Fractional Kelly, braucht die Konvexität und das Steigen dieser Varianz in f.
+- Myopische Strategien setzen den Bruch nur aus der Auszahlung der laufenden Periode, etwa durch Maximieren des einperiodigen Erwartungsnutzens. Glücksspielsysteme machen den Bruch von den bisherigen Ausgängen abhängig. Thorps Diskussion wesentlich verschiedener Strategien gilt für den Fall konstanter Brüche.
+- Die überlegenen Eigenschaften des Kelly-Kriteriums sind asymptotisch. Wer nicht genug Wetten machen kann, erreicht diesen langen Lauf nicht. Die Korrelationen in einem Szenariomodell ändern sich zudem von normalen Lagen über volatile bis zum Crash.
+- Banz (1981) und Reinganum (1981) berichten für Small Stocks über lange Zeiträume überschüssige risikoadjustierte Renditen, sodass die empirische Verteilung sie durchgängig attraktiv finden sollte; selbst die risikotoleranteren Strategien ignorieren sie aber Mitte und Ende der 1950er Jahre und in Intervallen Mitte der 1970er völlig.
+- Der Wechsel von vierteljährlicher auf jährliche Revision und von 32 auf 24 oder 40 Quartale Schätzfenster ändert Renditen und Zusammensetzungen nur gering, die Ergebnisse hängen also an dieser Spezifikation nur schwach.
 
 ## Beispiele
 
@@ -622,6 +742,9 @@ aktualisiert: 2026-12-13
 - Die historisch enge Kopplung von FRE und SAI kann zerbrechen. Gilt der Bruch für die gemeinsame Renditestruktur, erfüllen die Aktien die Paarkriterien nicht mehr. Bleibt die Struktur und verschiebt sich nur das Niveau, wird nach der Störung wieder profitabel gehandelt.
 - Am Donnerstag, dem 20. August 1998, wurde die Übernahme von SAI durch AIG bekannt gegeben. SAI schloss am Mittwoch bei 64 3/8 Dollar. Der reine Aktientausch bewertete SAI mit 25 Prozent Aufschlag vor Börsenöffnung. Der Kursvorlauf wirft die Frage nach dem Kaufdruck vor der Ankündigung auf.
 - Der Untergang von Long-Term Capital Management und die von der Federal Reserve erzwungene Rettung durch widerstrebende Investmentbanken verschärften die Angst vor einem Systemversagen. Die Deutung, die Fed habe nur normale Panik verstärkt, ist wahr, aber für sich nicht hinreichend.
+- Die Erweiterung von 50 auf 3000 Szenarien und von 10 oder 20 auf 40 Jahresperioden bestätigt die Hauptpunkte von Bicksler und Thorp (1973). Die Erweiterung des Ziemba-Hausch-Versuchs von 1000 auf 2000 Szenarien bestätigt dessen Hauptpunkte ebenfalls.
+- Der Sensitivitätstest ersetzt die Stichprobenmittel durch konservative Preisverwandte, nicht deren Logarithmen: Berkshire (1,15, 0,20), BioTime (1,15, 1,0), S&P 500 1926 bis 1995 (1,125, 0,204), Korrelationen aus der kurzen Stichprobe. Die Gewichte werden 1,65, 0,17, 0,18 und −1,00, mittlere Wachstumsrate 0,19, Standardabweichung 0,30.
+- Quaife nennt für Berkshire 1980 bis 1997 eine Standardabweichung von 0,24 statt der im Beispiel angenommenen 0,15.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -639,6 +762,7 @@ aktualisiert: 2026-12-13
 - Die verbreitete Haltung, als Marks 1978 begann, High-Yield-Anleihen zu analysieren, hielt die Anlage in Anleihen und die Beurteilung der Zukunft für grundsätzlich unvereinbar. Umsichtiges Anleiheinvestieren sollte auf festen Schlüssen aus Vergangenheitsdaten beruhen, nicht auf Spekulation über künftige Ereignisse.
 - Marks hält Kreditrisiko für zukunftsgerichtet. Erhebliches Kreditrisiko lasse sich nur auf der Grundlage geschickter Urteile über die Zukunft intelligent tragen. Diese Lektion war 1940 noch zu lernen. Er übertrug den zukunftsorientierten Prozess der Aktienanalyse auf Anleihen unter Triple-B und eröffnete damit 1978 das High-Yield-Portfolio der First National City Bank.
 - Umfassende Abschlussanalyse ist nach Marks bei weitem nicht so wichtig wie einige wenige geschickte Urteile über die Aussichten der Firma.
+- Die fast sichere Dominanz des Log-Maximierers gilt im Modell nur im langfristigen Limes. Bei häufigen Paradigmenwechseln und vielen Agenten kann eine überinvestierte Strategie kurzfristig die höhere Gewinnwahrscheinlichkeit haben.
 
 ## Eigene Erkenntnisse
 

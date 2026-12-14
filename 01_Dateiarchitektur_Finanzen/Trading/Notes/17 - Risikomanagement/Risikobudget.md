@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Risikobudget
@@ -37,6 +37,14 @@ aktualisiert: 2026-12-13
 - Ein Drawdown-Ziel unter 10 Prozent verträgt keine durchschnittlichen Tagesschwankungen von 2 Prozent und auch nicht die Erwartung, 50 Prozent oder mehr pro Jahr zu machen.
 - Sehr gutes Handeln bei niedriger Variation der Portfoliogröße von Tag zu Tag erlaubt, das Risiko allmählich anzuheben; Verluste jenseits der eigenen Norm sind ein Grund, die tägliche Variation zu senken.
 - Steenbarger war in einem eigenen Schnitt am profitabelsten bei mittlerer Volatilität, gemessen am VIX zum Zeitpunkt des Einstiegs; bei relativ niedriger oder sehr hoher Volatilität waren die Renditen deutlich geringer, und das sagte ihm, wann und wo Risiko zu nehmen ist.
+- Im Benchmark-Fall misst die Risikosensitivität θ, wie viel zusätzliches Risiko der Investor eingehen will, um den Benchmark zu schlagen. Das Benchmarkrisiko selbst gilt als gegeben. θ ist damit das Maß des aktiven Risikos.
+- Beim Alpha-Omega-Ziel bildet hohes θ das durch w vorgegebene aktive Risiko nach. Niedriges θ hält die durch w gesetzte Schranke des aktiven Risikos nicht ein und legt mehr in das Kelly-Portfolio.
+- Bestimmt der Investor die Allokation selbst, ist der Benchmark ein Maß des akzeptablen Risikos und kein Mindestrenditeziel. Zur gegebenen Risikosensitivität wählt die Optimierung die Allokation mit maximaler relativer Rendite gegenüber dem Benchmark. Ein Alpha-Ziel ist dabei irrelevant.
+- Beauftragt der Investor einen Manager, kann das Alpha-Gebot eine Kontrolle sein, die den Manager zu einer optimalen oder nahezu optimalen Allokation zwingt. Eine Strafe für das Verfehlen der Benchmarkrendite träfe die Gebühr des Managers und nicht das Endvermögen des Investors. Das ist ein anderes Steuerungsproblem.
+- Die Funding Ratio ist ein objektives Maß für die Fähigkeit und die Bereitschaft, Risiko zu tragen; Risikoaversionskoeffizienten sind dagegen schwer zu bestimmen.
+- Je höher die Funding Ratio, desto höher die Anlage im Marktportfolio und desto niedriger die Anlagen in Liability-Hedge, Zustandshidges und risikolosem Titel.
+- Je niedriger die Funding Ratio, desto höher muss der Liability-Hedge sein, damit der erwartete Lebenszeitnutzen des Surplus maximiert wird.
+- Aufsichtsbehörden können die Hedge-Politik leicht prüfen, weil im Optimum nur die Funding Ratio über den Liability-Hedge entscheidet und nicht die Nutzenfunktion, die sich gesetzlich kaum festlegen lässt.
 
 ## Funktionsweise
 
@@ -86,9 +94,13 @@ aktualisiert: 2026-12-13
 ## Risiken und Grenzen
 
 - Ein Economist-Artikel hob hervor, dass die VaR der Investmentbanken stiegen, während sie den schwindenden Renditen der Assetmärkte nachjagten, verstärkt durch eine LEX-Kolumne der FT. Das ist umso beunruhigender, weil die VaR bei fallender Volatilität hätten sinken sollen.
+- Heutige Pensionsfondsgesetze enthalten keine Regeln für stochastisches Lohnwachstum.
+- Eine deterministische Mindestrendite, im Beispiel 4 Prozent im Jahr, deckt die Liabilities nicht, wenn die Löhne stärker wachsen.
+- Für den Fall konvexer Strafen bei Unterdeckung verweisen die Autoren auf Carino und Ziemba (1998).
 
 ## Beispiele
 
+- Bei Log-Nutzen steigt der Marktanteil von −11,5 Prozent bei Funding Ratio 0,9 auf 0 bei Funding Ratio 1 und auf 24,6 Prozent bei Funding Ratio 1,5, während der risikolose Anteil von 94,9 auf 65,6 Prozent fällt.
 
 ## Unterschiedliche Quellenpositionen
 

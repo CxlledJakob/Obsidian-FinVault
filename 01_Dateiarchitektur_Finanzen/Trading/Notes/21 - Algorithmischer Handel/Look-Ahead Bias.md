@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Look-Ahead Bias
@@ -66,6 +66,22 @@ aktualisiert: 2026-12-13
 - Die Identifikation von Katastrophenbewegungen in Vergangenheitsdaten ist weit einfacher als online, weil jeder Kandidat durch spätere Daten bestätigt werden kann, bevor er klassifiziert und in der Untersuchung von Identifikations- und Charakterisierungsregeln verwendet wird.
 - Online müssen Entscheidungen getroffen und Handelsentscheidungen ausgeführt werden, bevor eine solche Bestätigung möglich ist; die Bestätigung folgt erst, nachdem bereits Gewinn oder Verlust entstanden ist.
 - Die theoretischen Benchmarks Qtheo und Qbtrue verwenden die bekannte Steigung vor und nach der Änderung, darunter den Wechsel bei t gleich 21 von β gleich 0,5 auf β gleich 1,5, also Information, die ein operativer Detektor nicht hat.
+- Das Zielvermögen S* ist das beste konstant rebalancierte Portfolio, gewählt nachdem die gesamte Kursfolge bekannt ist. Es übertrifft auch die beste Buy-and-hold-Strategie eines Anlegers, der eine Zeitung n Tage im Voraus sieht.
+- Das universelle Portfolio b_k darf nur x_1, …, x_{k−1} verwenden. Obwohl S* mit diesem Vorauswissen gebildet wird, gilt für beschränkte Folgen (1/n) ln(S*/S_n) → 0.
+- Eine feindliche Kursfolge darf künftige Vektoren gegen die aus der Vergangenheit gebildeten Gewichte richten. Die exponentielle Rate von S* bleibt für das nicht antizipierende Portfolio trotzdem erreichbar.
+- S* hängt nicht von der Reihenfolge der Kursvektoren ab. Das realisierte universelle Vermögen S_n ebenfalls nicht, obwohl die Gewichte b_k selbst von der Reihenfolge abhängen.
+- Die abgebildeten Vermögenspfade unterstellen, dass der Investor setzen kann, nachdem alle anderen gesetzt haben; in der Praxis kann er nur versuchen, einer der letzten Wetter zu sein.
+- Zu frühes Setzen erhöht die Ungenauigkeit, zu spätes Eintreffen am Schalter verpasst die Wette.
+- Kurz vor dem Start fallen viele Wetten an, darunter Smart-Money-Wetten ganz nah am Start, deren Wirkung auf die übrigen Wetter klein gehalten werden soll.
+- In Santa Anita endet das Wetten exakt zur Postzeit, wenn die elektrischen Totalisatoren abgeschaltet werden; in Exhibition Park endet es, wenn die Pferde in die Startbox gehen, und das können zwei oder drei Minuten nach der Postzeit sein.
+- Sobald alle Wetten liegen, hängt die Auszahlung nur noch vom Rennausgang ab; ein Test, der die Endpools als bekannt voraussetzt, verwendet Beträge, die zum Entscheidungszeitpunkt noch nicht feststehen.
+- Das Modell rechnet mit den Wettständen am Ende der Wettperiode; selbst mit den Näherungen braucht das Berechnen und Platzieren etwa 1 bis 1,5 Minuten, sodass nur der Stand von etwa 1,5 Minuten vor Schluss verfügbar ist.
+- Ein bei T optimaler Einsatz kann bei t weniger profitabel sein.
+- Ritter findet Hinweise, dass die Quote des späteren Favoriten von T bis t oft fällt, sodass eine bei T optimale Wette bei t eine schlechte Wette sein kann.
+- Ein Vorteil von 15 Prozent schrumpft auf minus 1 Prozent, wenn die Show-Wette von T mit einem Zufallsschock bis t bewertet wird, an 95 Rennen in Hawthorne mit Schwelle 0,65.
+- Ritters Versuch nutzt einen Zufallsschock statt einer Schätzung der üblichen Bewegung von T nach t, nur 2-Dollar-Wetten und eine kleine Stichprobe.
+- Im Sommer 1980 wurden die Daten bei t minus 2 Minuten aufgenommen und bis zum Wettende nachgeführt; viele Systemwetten von t minus 2 Minuten waren bei t keine Systemwetten mehr, hatten aber alle noch eine Regressionserwartung über eins.
+- In Santa Anita endet das Wetten exakt zur Postzeit mit dem Abschalten der Totalisatoren; in Exhibition Park endet es beim Einlaufen in die Startbox, zwei oder drei Minuten nach der Postzeit.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Mean Reversion
@@ -471,6 +471,25 @@ aktualisiert: 2026-12-13
 - Gerade wenn ein Markt in eine Richtung zu trenden scheint, kehrt er um und schließt kaum verändert.
 - Diese häufige Rückkehr erzeugt viele falsche Trends.
 - Große Bewegungen sind zugleich häufiger als bei einer Normalverteilung und nähren die Suche nach Trends, während die Rückkehr zum Mittel diese Trends oft scheitern lässt.
+- Kargin (2004) wendet das Kelly-Kriterium auf einen mean-reverting Assetprozess unter Liquiditäts- und Kreditbeschränkungen an.
+- Jeder Logpreis folgt dx_i gleich (a_i minus b_i mal x_i) dt plus der i-ten Zeile von Sigma mal dW, mit b_i positiv und determinantenungleicher Volatilitätsmatrix; der Preis ist die Exponentialfunktion dieses Logpreises.
+- Die Drift des Preises enthält deshalb minus b_i mal den Logpreis, zuzüglich a_i und der halben quadrierten Zeilennorm von Sigma.
+- Dieser Mean-Reversion-Markt ist vollständig (Lemma 2).
+- Der optimale Log-Nutzen-Anteil eines einzelnen Titels ist diese zustandsabhängige Überschussdrift geteilt durch die Varianz und damit eine Funktion des aktuellen Preises.
+- Sind die Preise stationär, gibt es eine Rückkehr zum Median, und dasselbe gilt für Preisverhältnisse. Rebalancing-Strategien kaufen im Durchschnitt tief und verkaufen hoch.
+- Bei stationären Preisen ist ein Asset billig, wenn der aktuelle Preis unter dem Erwartungswert liegt: Der morgige Preis hat dann eine überdurchschnittliche Chance, über dem heutigen zu liegen.
+- Bei stationären Renditen statt stationären Preisen ist diese Billig-teuer-Deutung ein Fehlschluss des Spielers. Folgt der Preis einem geometrischen Random Walk, ist die Wertemenge unbeschränkt, und zu jedem Wert gibt es einen kleineren und einen größeren.
+- Die vom Ergodensatz nahegelegte Rückkehr zum langfristigen Trend erklärt das Wachstum bei iid-Renditen nicht. Zu glauben, nach einer langen Serie schwarzer Zahlen steige die Chance roter Zahlen, ist der Fehlschluss des Spielers.
+- Beim Münzwurf ändern sich Auf- und Abwärtspotenzial über die Zeit nicht. Ein solches Asset ist zu keinem Zeitpunkt billig oder teuer. Die Erklärung, Constant Proportions zwinge zum Kauf tief und Verkauf hoch, gilt für stationäre Preise und gilt für den geometrischen Random Walk nicht.
+- Die angenommene Stationarität der Renditen lässt erwartetes exponentielles Preiswachstum, Mean Reversion, Volatilitätscluster und sehr allgemeine zeitliche Abhängigkeit einschließlich langer Erinnerung zu.
+- Das Kapitel weist die Vorstellung zurück, die Beschleunigung des Portfoliowachstums sei einfach ein Kauf tief und ein Verkauf hoch oder folge aus einer Verbindung von Volatilität und Energie.
+- Das Resultat hängt entscheidend vom Rebalancing auf eine beliebige feste Mischung ab. Die Rückkehr zum langfristigen Trend, wie sie der Ergodensatz nahelegt, erklärt bei iid-Renditen die nächste Realisation nicht und wäre der Fehlschluss des Spielers.
+- Schätzungen der Überschussrendite liegen eher zu hoch als zu niedrig; die Tendenz ist die Regression zum Mittel.
+- Wertpapierpreise folgen einem nichtstationären Prozess, in dem m und s etwas unvorhersagbar schwanken.
+- Kapital, das in funktionierende Systeme fließt, drückt außergewöhnliche wahre Drifts zum Durchschnitt; deshalb ist der geschätzte Drift wahrscheinlich größer als der wahre.
+- Die Mittel aus dem Bullenmarkt 1982 bis 1997 dürften die nahe Zukunft überschätzen, weil künftige Renditen zum Mittel zurückkehren sollen.
+- Für Berkshire sprechen Größe, Alter des Managements und die Regression zum Mittel für einen künftig kleineren Drift. Dagegen war die Aufzinsungsrate in späteren Jahren ebenso hoch wie früher; der Abstand zum S&P 500 ist aber enger geworden, und kehrt der Index zum historischen Mittel zurück, soll Berkshire noch stärker zurückkehren.
+- Wenn der risikofreie Satz schwankt, tendiert m dazu, gegenläufig zu schwanken, weil hohe Zinsen die Aktienkurse drücken.
 
 ## Funktionsweise
 
@@ -756,6 +775,7 @@ aktualisiert: 2026-12-13
 - Die lokal bereinigte AA-Reihe hat starke Autokorrelation auf einem und auf zwei Tagen. Das erklärt vermutlich den größten Teil der Lücke zu den theoretischen 75 Prozent.
 - An der stationären Normalstichprobe verschiebt die Medianbereinigung über die vorangehenden 10 Punkte den Anteil von 74 auf 77 Prozent, die reine Reversion von 952 auf 900 und die offenbarte von 794 auf 753. Mit Rohpreisbeträgen steigt die reine Reversion auf 906, bleibt unter 952, und die offenbarte fällt auf 733.
 - Im AR(1) mit r gleich 0,71 sind 62 Prozent der Bewegungen reversionär, die offenbarte Reversion ist 315 gegen theoretisch 592 aus der Randverteilung, die reine 601. Nach Medianbereinigung, Fenster 10: 65 Prozent, offenbarte Reversion 342, reine 605.
+- Die Beispielpfade nutzen a = 0,5, b = 0,2, Sigma = 0,1, Zins 0,03, Startpreis 10 und Startvermögen 10.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Hypothesentest
@@ -407,6 +407,22 @@ aktualisiert: 2026-12-13
 - Historische Analysen zeigen nur historische Tendenzen; folgt der Markt dem Skript nicht, weist das auf besondere situative Kräfte hin.
 - Befunde sind am robustesten, wenn der Lookback steigende, fallende, seitwärts laufende sowie hoch- und niedrigvolatile Bedingungen enthält.
 - Ergebnisse sind nur so gültig wie die eingegebenen Daten und die Transformationen, die man ihnen auferlegt.
+- Schwach effizient heißt hier, dass niemand mit Handelsregeln auf historischen Preisinformationen positive Gewinne erzielt; bei Baumol sind dann alle Gelegenheiten zu Gewinn durch systematisches Wetten beseitigt.
+- Bei Snyder ist der Sieg-Markt schwach effizient, wenn die Rendite jeder Quotengruppe gleich Q ist, wobei 1 minus Q der prozentuale Track Take ist.
+- Die kombinierte Evidenz über mehr als 30.000 Rennen zeigt starke und stabile Verzerrungen, die für positive Gewinne bei Sieg-Wetten zu klein sind.
+- Figlewski findet in 189 Rennen in Belmont 1977, dass die Prognosen professioneller Handicapper erhebliche Information enthalten und die Bahnquoten sie fast vollständig einpreisen.
+- Snyder prüft starke Effizienz an 846 Rennen in Arlington Park: Prognosen dreier Zeitungen, der Daily Racing Form und des offiziellen Handicappers schlagen das Publikum nicht.
+- Ali zeigt an Daily Doubles und den entsprechenden Parlays über 1089 Rennen, dass unabhängig abgeleitete Wetten mit gleicher Gewinnwahrscheinlichkeit statistisch dieselben Quoten haben.
+- In Tabelle 2 sind Kategorien markiert, in denen theoretische Wahrscheinlichkeit und tatsächliche Häufigkeit auf dem 5-Prozent-Niveau auseinanderliegen; der geschätzte Standardfehler ist die Wurzel aus S² geteilt durch N.
+- Die üblichen Schwanzverzerrungen der Sieg-Wahrscheinlichkeiten in Exhibition Park 1978 sind auf dem 5-Prozent-Niveau nicht signifikant; bei den Wahrscheinlichkeiten für Platz 2 und 3 laufen die Schwanzverzerrungen umgekehrt und heben sich bei der Aggregation zu Place und Show tendenziell auf.
+- Die Zuverlässigkeit wird mit einem einfachen Modell geprüft: einmal die Wahrscheinlichkeit, dass die Theorie leer ist und die Beobachtungen nur eine günstige Stichprobe aus einer Zufallswett-Population sind, und einmal die Wahrscheinlichkeit, keinen positiven Gewinn zu machen.
+- Die Versuche werden als unabhängig angenommen, und die binomialen Auszahlungen werden normal approximiert.
+- Die größengewichtete beobachtete Gewinnwahrscheinlichkeit der 22 Wetten von 1980 ist 0,771; unter Zufallswetten mit etwa 83 Prozent Rückzahlung wäre der Erwartungswert je Dollar 0,83.
+- Die Wahrscheinlichkeit, mit 22 Zufallswetten 22,9 Prozent auf 5.304 Dollar Einsatz zu erzielen, liegt bei 3 mal 10 hoch minus 5.
+- Unter dem geschätzten Systemverhalten ist die Wahrscheinlichkeit einer nicht positiven Nettorendite 0,054 bei 22 Wetten, 0,008 bei 50 und 0,0003 bei 100.
+- Daraus wird geschlossen, dass die Ergebnisse von Exhibition Park 1980, Exhibition Park 1978 und Santa Anita 1973/74 eine Marktineffizienz ausnutzen.
+- Bei Snyder ist der Markt schwach effizient, wenn jede Quotenstufe im Mittel Q erwirtschaftet; Q liegt in Nordamerika zwischen 0,852 in Ontario und 0,779 in Saskatchewan.
+- Ritters Stichprobe umfasst 229 Trabrennen in Sportsman's Park und Hawthorne Park; ein Vorteil von 15 Prozent schrumpft auf minus 1 Prozent, wenn die Wette von T mit einem Zufallsschock bis t fortgeschrieben wird, an 95 Show-Rennen in Hawthorne mit Schwelle 0,65.
 
 ## Funktionsweise
 
@@ -474,6 +490,10 @@ aktualisiert: 2026-12-13
 - Ein Setup, eine bestimmte Konfiguration von Preisen oder Oszillatoren, kann die Ausführung einer Idee stützen, ist aber keine Erklärung, warum der Markt das Erwartete tun soll.
 - Je klarer die Logik des Trades, desto klarer ist, wann der Trade dafür und wann er dagegen läuft.
 - Thematisches Denken verdichtet einen Bereich von Daten zu einem kohärenten Bild. Wer nur den eigenen Markt im eigenen Zeitrahmen sieht, handelt Breakouts in trendenden und in langsamen, hackigen Märkten gleich und ist ratlos, wenn das Konto von grün auf rot dreht.
+- Weil Renditen multiplikativ kompoundieren, wird der gepaarte t-Test nicht auf die Renditen selbst, sondern auf die additiven Quartalsvariablen ln(1+rt) angewandt.
+- Die Null lautet E[ln(1+r)] = E[ln(1+r′)], die Alternative E[ln(1+r)] > E[ln(1+r′)]; t ist d geteilt durch σ(d)/√n.
+- Ein Stern markiert Signifikanz auf dem 10-Prozent-Niveau, zwei Sterne auf dem 5-Prozent-Niveau.
+- Der Teilzeitraum 1934 bis 1947 umfasst 56 Quartale, der Gesamtzeitraum 1934 bis 1983 umfasst 200 Quartale; Tabelle 5 enthält die ausgewählten Paare des Teilzeitraums, Tabelle 6 die des Gesamtzeitraums.
 
 ## Voraussetzungen
 
@@ -581,6 +601,11 @@ aktualisiert: 2026-12-13
 - QQplot-Verfahren von Li, Fang und Zhu (1997) prüfen nach Standardisierung mit den Schätzern von μ und Σ die sphärische Symmetrie und sind besonders für große d nützlich. Eine Statistik T mit T(aY) = T(Y) für jedes a > 0 hat für jeden sphärischen Vektor ohne Punktmasse im Ursprung dieselbe Verteilung.
 - In der Finanzanwendung wird nicht unterstellt, dass die Beobachtungen iid sind, sondern nur, dass sie identisch verteilt sind. Selbst bei unabhängigen Daten erzeugt die Schätzung von μ und Σ aus der gesamten Stichprobe Abhängigkeit in den Prüfgrößen.
 - Der Likelihood-Ratio-Test vergleicht geschachtelte Modelle: ein Modell entsteht als Spezialfall eines allgemeineren, indem bestimmte Parameterwerte festgehalten werden.
+- Die Null des Growth-Optimum-Modells lautet, dass E von (1 plus R tief j,t) geteilt durch (1 plus R tief m,t) für alle Papiere und alle Zeitpunkte gleich ist. Getestet wird die Gleichheit der zeitlichen Mittel dieser Verhältnisse.
+- Eine einfache Varianzanalyse würde unkorrelierte Querschnitte und gleiche Varianzen verlangen. Beides ist zu stark und von der Null nicht gefordert; außerdem ist die positive Kovariation von Aktien- und Marktrenditen aus früheren Studien bekannt. Hotellings T-Quadrat kommt ohne Unabhängigkeit und ohne gleiche Varianzen aus.
+- T-Quadrat ist die quadratische Form aus dem Stichprobenvektor der Differenzen benachbarter Renditeverhältnisse und der Stichproben-Kovarianzmatrix dieser Differenzen. Es ist wie F verteilt mit k minus 1 und N minus k plus 1 Freiheitsgraden. Die F-Statistik ist T-Quadrat mal (N minus 30) geteilt durch ((N minus 1) mal 30).
+- Die Gruppe hat 31 Aktien, damit k minus 1 gleich 30 ist und der zweite Freiheitsgrad groß bleibt. Eine Aktie wird verworfen, wenn ihr Verbleib N minus k plus 1 unter 30 drücken würde; nachrückt die nächste alphabetische Aktie. Übrig bleiben 68 Gruppen, die alle Titel des Bandes mit genug gemeinsamen Beobachtungen umfassen.
+- In den Querschnittsregressionen der mittleren Rendite auf die geschätzte Risikoprämie soll, je nach wahrer Theorie, der Achsenabschnitt gleich dem durchschnittlichen risikofreien Zins und die Steigung gleich 1 sein.
 
 ## Risiken und Grenzen
 
@@ -607,6 +632,9 @@ aktualisiert: 2026-12-13
 - Eine nicht zufällige kleine Stichprobe, insbesondere nur Aktien, die gut gelaufen sind, kann Ergebnisse erzeugen, die im größeren Universum nicht stimmen.
 - Ohne Kontrolle von Marktperformance und Risiko werden Hochrisikostategien in guten Märkten zu leicht angenommen und Niedrigrisikostrategien zu leicht verworfen.
 - Die Standardnormalverteilung der Wald-Statistik und die χ²-Verteilung der Likelihood-Ratio-Statistik sind Grenzaussagen für n → ∞ unter den Regularitätsbedingungen.
+- Fehler in den erklärenden Risikoprämien ziehen die Steigungsschätzer gegen null. Deshalb werden die Aktien nach dem Risiko des Jahres t in 20 Portfolios zu je etwa 5 Prozent der Rangliste sortiert, und mittlere Rendite wie Risikoprämie des Portfolios werden aus dem Jahr t plus 1 berechnet.
+- Die größte Differenz der beiden Steigungen ist 0,02, etwa 2,3 Prozent ihres Mittelwerts, die der Achsenabschnitte etwa 6 Prozent. Die Modelle sind auf diesen Aktien empirisch nicht unterscheidbar. Stärker schiefe Assets, etwa Warrants, könnten einen trennschärferen Test erlauben.
+- Z tief j,t ist nur näherungsweise beobachtbar, weil es keinen umfassenden wertgewichteten Asset-Index gibt. Der S&P ist zudem auf wenige Titel stark gewichtet.
 
 ## Beispiele
 
@@ -744,6 +772,15 @@ aktualisiert: 2026-12-13
 - Bei vier Wechselkursen, Pfund, Euro, Yen und Franken gegen den Dollar, Januar 2000 bis Ende März 2004, 1067 Tages- und 222 Wochenrenditen, wird täglich nur das Varianz-Gamma-Modell zum 5-Prozent-Niveau verworfen, p = 0,00, die schiefe t zum 10-Prozent-Niveau, p = 0,09. NIG hat p = 0,85.
 - Wöchentlich wird keiner der Spezialfälle zum 5-Prozent-Niveau verworfen. Varianz-Gamma wird zum 10-Prozent-Niveau verworfen, p = 0,07 asymmetrisch und 0,09 symmetrisch. Die Gauß-Verteilung hat p = 0,00. Die symmetrische t hat p = 0,28.
 - Ein Market-Profile-Bild der letzten Woche mit breiter Range und dem Großteil des Volumens in der Mitte, leichtem Volumen am oberen Rand, vielen Sektoren ohne Ausbruch und etwa gleich viel Volumen am Bid wie am Offer trägt die Hypothese, die Nachfrage reiche nicht, die Value Area höher zu schieben; der Trade ist der Verkauf in Erwartung der Rückkehr in die Mitte der Range.
+- Die Daten sind tägliche Preisänderungen aller an NYSE und AMEX gelisteten Aktien vom 2. Juni 1962 bis 11. Juli 1969 vom Wells-Fargo-Band von Scholes, verdichtet aus den ISL-Bändern, ausgewertet in Wochenabständen. Die Marktrendite ist der S&P Composite, später zusätzlich ein rebalancierter Index.
+- Die Verteilung der 68 F-Statistiken liegt stochastisch unter der Nullverteilung. Ein Chi-Quadrat-Anpassungstest mit 17 Klassen ergibt etwa 70 und liegt weit über dem kritischen Wert zum Niveau 0,005. Da nur hohe F-Werte die Null verwerfen, wird das Growth-Optimum stark, sogar zu stark, gestützt.
+- Friedmans nichtparametrischer Mehrstichprobentest, angesetzt wegen der dicken Ränder der Aktienrenditen, liefert dasselbe Ergebnis. Jahres-Teilperioden und ein rebalancierter statt des Buy-and-Hold-Index ändern nichts: in jedem Fall starke Stützung. Vier- und sechsundzwanzigwöchige Intervalle führen zu denselben Schlüssen wie die Wochenintervalle.
+- Im Einzelaktientest 1962/63, 1.192 Titel mit mindestens 30 Wochennotierungen, sind die Achsenabschnitte 20,1 und 20,3 Prozent gegen einen risikofreien Satz von 3,27 Prozent. Die R-Quadrat der Einzelaktien-Querschnitte liegen in der Größenordnung 0,05. Über sieben Jahre sind die Steigungen beider Modelle hoch korreliert, praktisch identisch und weiter von der Theorie entfernt als voneinander.
+- Über die sechs Portfoliojahre 1963/64 bis 1968/69 sind die mittleren Steigungen 0,881 und 0,873, die mittleren Achsenabschnitte 8,43 und 8,50 Prozent je Jahr, der mittlere risikofreie Satz 4,50 Prozent. Im besten Fit 1965/66 ist die Growth-Optimum-Steigung 1,85, fast acht Standardfehler über 1, bei einem R-Quadrat von 0,940 gegen 0,951 im Sharpe-Lintner-Modell.
+- Mit Leverage ist der Renditevorteil durch Small Stocks 1934 bis 1947 für die mittleren Strategien von Power −15 bis Power 0,25 besonders deutlich; für den vollen Zeitraum 1934 bis 1983 sind die Verbesserungen statistisch weniger eindrucksvoll.
+- Power −15 mit gegen ohne Small Stocks erreicht t = 2,06, Power −1 t = 2,03 und Power −2 t = 1,99, jeweils signifikant auf 5 Prozent; d und σ(d) betragen bei Power −15 0,0020 und 0,0073, bei Power −1 0,0160 und 0,0591, bei Power −2 0,0103 und 0,0389.
+- Power 0 mit gegen ohne Small Stocks hat t = 1,79, Power 0,25 t = 1,72 und Power −5 t = 1,85, markiert auf 10 Prozent; Power 0,5 mit gegen ohne Small Stocks erreicht nur t = 1,48 und ist nicht markiert.
+- Power 0 gegen das Fixed-Weight-Portfolio I hat t = 1,97, signifikant auf 10 Prozent, mit d = 0,0378 und σ(d) = 0,1438; Power −1 gegen Common Stocks hat t = 1,16 bei d = 0,0196 und σ(d) = 0,1267 und ist nicht markiert.
 
 ## Unterschiedliche Quellenpositionen
 

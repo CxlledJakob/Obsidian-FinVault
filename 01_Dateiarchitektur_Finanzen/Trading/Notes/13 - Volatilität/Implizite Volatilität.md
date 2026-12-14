@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-14
 ---
 
 # Implizite Volatilität
@@ -195,6 +195,7 @@ aktualisiert: 2026-12-11
 - Für einen europäischen Call auf eine dividendenlose Aktie werden deshalb als Risikofaktoren der logarithmische Aktienkurs, der stetig verzinste risikofreie Zins und die Volatilität gewählt.
 - Die partielle Ableitung der Black-Scholes-Preisformel nach der Volatilität heißt, in leichter Abweichung von der griechischen Sprache, Vega.
 - Vorausschauende Information, die die Erwartungen der Marktteilnehmer spiegelt, etwa implizite Volatilitäten, soll zusammen mit statistischen Schätzungen aus Vergangenheitsdaten in die Kalibrierung von Modellen der Verlustverteilung eingehen.
+- Weil der optimale Kelly-Anteil (Drift minus Zins) durch die Varianz ist, erhöht ein Rückgang der Volatilität den von den Anlegern wahrgenommenen optimalen Hebel.
 
 ## Funktionsweise
 
@@ -294,6 +295,11 @@ aktualisiert: 2026-12-11
 
 ## Unterschiedliche Quellenpositionen
 
+- Als skizzierte Blasenmechanik verkaufen Strategien implizite Volatilität; das Angebot kann die implizite Volatilität senken, den optimalen Hebel erhöhen und zugleich Mark-to-Market-Gewinne der Short-Volatilität erzeugen.
+- Sinkende Volatilität vergrößert die optimale Positionsgröße und drückt die implizite Volatilität weiter, bis die Reibung bei zusätzlichem Hebel den Prozess stoppt.
+- Dieser Punkt ist instabil: steigt die implizite Volatilität, sinkt der Hebel, und der Kreis läuft umgekehrt.
+- Realisierte und implizite Volatilität werden dabei nicht getrennt, weil sie positiv korreliert sind; für die qualitative Beschreibung genügt ein dämpfender Prozess bei einer von beiden.
+- Die Skizze soll sich darauf erweitern lassen, dass viele Kredit- und Aktienblasen von Änderungen dieser Kelly-Hebelquote getrieben werden.
 
 ## Eigene Erkenntnisse
 

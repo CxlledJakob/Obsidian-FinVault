@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Crowded Trade
@@ -104,6 +104,11 @@ aktualisiert: 2026-12-13
 - Trotz der Performanceprobleme gibt es keinen Beleg für einen gleichzeitigen Anstieg des Market Impact und damit keinen Beleg, dass größerer Wettbewerb die Hauptursache des Renditerückgangs ist.
 - Viele Wetten werden weiterhin mit einem substanziellen Konsumentenüberschuss identifiziert.
 - Der Rückgang der Zahl der Gelegenheiten hängt direkt mit der Volatilität zusammen, die zum Teil durch größeren Wettbewerb unter mehr Statistical-Arbitrage-Managern gesenkt worden sein kann.
+- Je mehr Personen das Place-und-Show-System nutzen, desto eher werden diese Märkte effizient.
+- Die zwei Fragen sind, wie viele Spieler eine Rendite von 10 bis 20 Prozent noch erhalten und wie viele Spieler nötig sind, bis der erwartete Gewinn null wird.
+- Wie viel zusätzlich auf ein Pferd gesetzt werden kann, bis der Erwartungswert je Dollar auf die vorgeschlagene Schwelle fällt, hängt vom Track Take ab: bei niedrigerem Take ist mehr möglich, bei höherem weniger.
+- Für eine Show-Schwelle von 1,14 und einen Take von 17,1 Prozent gibt die Abbildung den zusätzlichen Systemeinsatz relativ zur Show-Wette der Crowd an, der den Erwartungswert von Z auf 1,14 senkt.
+- α gleich 1,02 ist eine Breakeven-Schwelle, und α gleich 1,06 liefert eine Rendite von etwa 5 bis 6 Prozent.
 
 ## Funktionsweise
 
@@ -154,6 +159,9 @@ aktualisiert: 2026-12-13
 - 1990 platzten mehrere große Übernahmen, die Fusionstätigkeit brach dramatisch ein, viele Arbitrageure erlitten erhebliche Verluste, Kapital wurde abgezogen, Arbitrage-Abteilungen großer Wall-Street-Firmen wurden geschlossen und zahlreiche Boutiquen gaben auf; das erhöht die Wahrscheinlichkeit höherer künftiger Renditen für die, die weitermachen.
 - Im November 1994 beseitigte Kidder Peabody nach der Übernahme berichteterweise ein Pair-Trading-Portfolio von über 1 Milliarde Dollar.
 - Long-Term Capital Management hatte berichteterweise neben den beworbenen, hoch gehebelten Wetten auf Zinsinstrumente ein großes Pair-Trading-Portfolio, das im August 1998 liquidiert wurde, als massive Verluste andernorts die Solvenz bedrohten.
+- Bei Sunny's Halo kann vor dem Kentucky Derby insgesamt noch 19.323 Dollar gesetzt werden, bis der Erwartungswert je Dollar auf 1,10 fällt, 41.175 Dollar bis 1,06 und 68.409 Dollar bis 1,02.
+- Die optimalen Systemeinsätze eine Minute vor der Postzeit betragen bei Wettvermögen 200, 500, 1.000 und 2.000 Dollar jeweils 11, 31, 52 und 96 Dollar.
+- Um den Erwartungswert je Dollar auf 1,10 zu drücken, braucht es bei diesen vier Vermögensständen 1.757, 623, 372 und 201 Systemwetter; für 1,06 sind es 3.743, 1.328, 792 und 429, für 1,02 sind es 6.219, 2.207, 1.316 und 713.
 
 ## Unterschiedliche Quellenpositionen
 

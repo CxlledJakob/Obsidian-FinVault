@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-14
 ---
 
 # Zeitreihenmomentum
@@ -120,6 +120,9 @@ aktualisiert: 2026-11-29
 
 ## Regeln und Kriterien
 
+- Der Princeton University Index misst das Rendite-Momentum jedes Rohstoffs über die vergangenen sechs bis zwölf Monate und erhöht das Exposure, wenn dieses Momentum positiv ist.
+- Die Szenarien der nächsten fünf Tage hängen unter anderem von den jüngeren Momentum-Renditen ab.
+- Dynamisches DEO nutzt die Trendeigenschaft der Zinssätze.
 
 ## Risiken und Grenzen
 

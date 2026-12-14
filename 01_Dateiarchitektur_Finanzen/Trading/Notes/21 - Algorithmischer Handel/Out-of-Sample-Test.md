@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Out-of-Sample-Test
@@ -191,6 +191,10 @@ aktualisiert: 2026-12-13
 - Jeff Miller: Vertrauen entsteht erst, wenn die Methode in einer Epoche entwickelt und an Out-of-Sample-Daten über verschiedene Märkte getestet wurde; Backfitting über einen kurzen Zeitraum genügt nicht.
 - Auch nach diesem Out-of-Sample-Test sind regelmäßige Performance-Reviews nötig, um zu prüfen, ob eine Schwächephase vorhersehbar ist oder die Umstände wirklich anders geworden sind.
 - Selbst die besten Ideen haben eine begrenzte Haltbarkeit; der Review soll erkennen, ob die Edge sich über die Zeit verändert.
+- Die an Exhibition Park kalibrierte Regression wird auf Santa Anita angewendet, ohne die Koeffizienten neu zu schätzen, und hebt 2.500 Dollar auf 8.104 Dollar.
+- Die Daten von Aqueduct, Santa Anita und Exhibition Park 1978 wurden nach Saisonschluss gesammelt; Exhibition Park 1980 und die Kentucky-Derby-Tage wurden Rennen für Rennen an der Bahn erfasst.
+- Ritter prüft verwandte Schwellen an 229 Trabrennen in Chicago, außerhalb der Kalibrierungsbahnen, und findet mit 2-Dollar-Wetten Gewinne von 24 und 16 Prozent.
+- Dieselbe 15-Prozent-Kante fällt auf minus 1 Prozent, sobald zwischen Entscheidungszeitpunkt und Wettende ein Zufallsschock liegt.
 
 ## Funktionsweise
 

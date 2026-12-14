@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Diversifikation
@@ -520,6 +520,108 @@ aktualisiert: 2026-12-13
 - Verschiedene Trades des Daytraders können in verschiedenen Aktien und Sektoren liegen.
 - Die besten Systementwickler entwickeln und handeln nicht nur ein einziges System, sondern testen und handeln fortlaufend neue Systeme als Teil eines diversifizierten Mix.
 - Das Geschäft auf einen einzigen Handelstyp, einen begrenzten Satz von Ideen oder Mustern, zu stützen, ist eine verwundbare Lage.
+- Bernoulli hält es für ratsam, Güter, die einer Gefahr ausgesetzt sind, in mehrere Portionen zu teilen, statt sie gemeinsam aufs Spiel zu setzen.
+- Der Wert der Aussicht wird umso günstiger, je kleiner der Anteil ist, der jedem einzelnen Schiff anvertraut wird. Über 7.200 Dukaten steigt die Erwartung der Waren von 8.000 Dukaten aber nie.
+- Breimans Strategie A* ist im Allgemeinen eine Streuung über viele Wettmengen Aj und nicht nur ein Einsatz auf die Menge mit der höchsten erwarteten Rendite.
+- Sind die Wettmengen disjunkt, ist der optimale Anteil auf Aj gleich der Wahrscheinlichkeit dieses Ereignisses, unabhängig von den Quoten.
+- Bernoulli zeigt an Zahlenbeispielen Vorteile der Streuung unter gleich riskanten Vorhaben und zwischen riskanten und sicheren Anlagen.
+- Weil viele ökonomische Größen, einschließlich der Aktienrenditen, sich gemeinsam bewegen, beseitigt die Streuung über riskante Anlagen das Risiko nicht so weit, wie es bei unabhängigen Risiken möglich wäre.
+- Die Endwahl unter effizienten Portfolios, ob eine riskante Anlage oder mehrere, maximiert das geometrische Mittel G, weil das die Wahrscheinlichkeit P′ maximiert.
+- Bei einem Track Take können Einsätze mit negativem Erwartungswert, also p(s)as kleiner als 1, trotzdem gesetzt werden, wenn das größte p(s)as größer als 1 ist; der klassische Spieler setzt auf ein solches Ereignis nie.
+- Die optimalen Growth-Optimum-Anteile implizieren im Allgemeinen ein diversifiziertes Portfolio. Ihre genauen Werte lassen sich ohne die gemeinsame Verteilung der Renditen nicht bestimmen.
+- Das Modell liefert dasselbe Marktdiversifikationsergebnis wie Sharpe-Lintner: ein Wertpapier, dessen Portfoliorisiko null ist, wird zu einer erwarteten Rendite gleich dem risikolosen Satz gehandelt.
+- Zwei Wertpapiere können die Growth-Optimum-Bedingung gleichzeitig erfüllen und dennoch sehr verschiedenes Markt-Beta haben. Die Korrelation mit dem Markt spielt dabei dieselbe untergeordnete Rolle wie im Sharpe-Lintner-Rahmen: die erwarteten Strahlsteigungen können gleich sein, gleichgültig welche Korrelation vorliegt.
+- Für die Aggregation genügt eine von zwei Annahmen: alle Investoren haben dieselben Wahrscheinlichkeitsvorstellungen, oder ein repräsentativer Investor hält die Anteile gleich den relativen Werten der vorhandenen Bestände. Der Nenner der Optimalbedingung ist dann 1 plus die wertgewichtete Marktrendite.
+- Ein Portfolio im Sinne von Markowitz (1952, 1959) heißt effizient, wenn das Paar aus Erwartungswert und Varianz von b′X unübertroffen ist.
+- Die Kritik an diesem Effizienzbegriff lautet: es gehen nur die ersten zwei Momente ein, es gibt keine Optimalität gegenüber anderen Anlagezielen, und es fehlt ein Auswahlverfahren unter den effizienten Portfolios.
+- Ein Mean-Variance-Portfolio ist nicht notwendig zulässig. Es kann von einer anderen Mischung stochastisch dominiert werden, wie Hakansson (1971, S. 529) und Thorp (1971, S. 20) festhalten.
+- Für die Maximierung der erwarteten Logrendite genügt die Richtung des Renditevektors. Mit einem strikt positiven Referenzportfolio β zerfällt sie in ein unbeeinflussbares Referenzniveau r(P) = E log(β′X) und eine relative Verbesserung, die nur von der Verteilung des skalierten Vektors U = X/(β′X) abhängt.
+- Unter allen Verteilungen auf dem Simplex mit demselben Schwerpunkt ist die Punktmasse für die erwartete Logrendite am besten und das ganz auf die Ecken verschobene Maß am schlechtesten. Konzentration schlägt maximale Streuung auf die Extremalpunkte.
+- Das riskanteste Spiel dieser Bauart ist das Pferderennen, in dem genau eine von m Aktien eine Rendite ungleich null liefert. Am wenigsten riskant ist ein Markt, dessen Renditevektor eine feste Richtung hat, sodass die Aktie mit der höchsten Rendite mit Sicherheit bekannt ist.
+- Volatile, unkorrelierte Aktien führen zu großen Gewinnen des besten konstant rebalancierten Portfolios und des universellen Portfolios gegenüber Buy-and-hold. Träge Aktien wie IBM und Coca-Cola bringen nur bescheidene Verbesserungen.
+- Das Zielvermögen des besten konstant rebalancierten Portfolios übertrifft die beste Einzelaktie, den Dow-Jones-Durchschnitt und den Value-Line-Index, meist um einen exponentiellen Faktor.
+- Das Zielvermögen S* des besten konstant rebalancierten Portfolios ist mindestens so groß wie die beste Einzelaktie, weil das Maximum über den Simplex das Maximum über die Ecken umfasst.
+- S* ist mindestens das geometrische Mittel der Buy-and-hold-Vermögen der m Einzelaktien und damit mindestens der Value-Line-Index.
+- Für jede Konvexkombination mit Gewichten α_j ≥ 0 und Summe 1 ist S* mindestens Σ α_j S_n(e_j). S* übertrifft damit das arithmetische Mittel, das geometrische Mittel und das Maximum der Einzelaktien, insbesondere einen Dow-Jones-artigen Index.
+- Das universelle Portfolio selbst übertrifft den Value-Line-Index für jede Kursfolge und jedes n: S_n ≥ (Π_j S_n(e_j))^{1/m}. Der Beweis wendet die Jensen-Ungleichung zweimal an.
+- Das beste konstant rebalancierte Portfolio übertrifft mindestens die beste Einzelanlage, weil das gesamte Vermögen in ein einzelnes Asset zu legen und zu halten ein Spezialfall ist.
+- Sind im besten rebalancierten Portfolio mindestens zwei Aktien strikt aktiv, liegt die Zielwachstumsrate strikt über der Wachstumsrate jeder einzelnen Aktie, und das universelle Portfolio lässt die Einzelaktien exponentiell hinter sich.
+- Selbst wenn die Einzelkurse langfristig stagnieren, können kurzfristige Schwankungen zusammen mit konstantem Rebalancing erhebliche Gewinne erzeugen. Das im Nachhinein beste konstant rebalancierte Portfolio übertrifft dann in aller Regel jedes feste konstant rebalancierte Portfolio einschließlich des Buy-and-hold der besten Aktie exponentiell.
+- Im fairen Münzbeispiel sind X1 und X2 vollständig korreliert und haben Payoffs mit entgegengesetztem Vorzeichen. Das Kriterium mischt beide, um die Rate des Kapitalwachstums zu glätten, statt nur die erwartungswertstärkere Variable zu nehmen.
+- Das Maximum von E(log(1 + γ1 X1 + γ2 X2)) liegt auf der Kante γ1 + γ2 = 1 bei γ1 etwa 0,54 und γ2 etwa 0,46. Der Erwartungswert des Mix ist etwa 24,7, der von X1 allein 49,5.
+- Für eine einzelne auf dem Intervall von −1 bis b uniforme Variable setzt der Spieler nie sein ganzes Vermögen, wie groß b auch ist. Auf zwei unabhängige Kopien derselben Variable setzt er das ganze Vermögen, sobald b groß genug ist.
+- In der Rechnung längs der Diagonalen (γ, γ) mit 0 ≤ γ ≤ 1/2 tritt die Schwelle log(16) − 1 ≈ 1,77 auf.
+- Weil X1 und X2 vollständig korreliert sind und entgegengesetzte Vorzeichen haben, mischt das Kriterium beide im Verhältnis etwa 0,54 zu 0,46. Der Mix hat Erwartungswert etwa 24,7 gegen 49,5 für X1 allein.
+- Positive Korrelation verringert die Zahl unabhängiger Assets und senkt den einsetzbaren Hebel, gemessen an der Summe der Absolutbeträge der Anteile.
+- Der Zielkonflikt von Risiko und Rendite ändert sich, wenn Diversifikationsmöglichkeiten hinzukommen, die Korrelationsstruktur wechselt oder andere Nebenbedingungen geändert werden.
+- Bei Korrelation nur mit den Nachbar-Assets strebt der erwartete Gesamtanteil für ungerades n gegen (n+1)/4, derselbe Grenzwert wie für die nächste gerade Zahl.
+- Bei einer globalen Korrelationsstruktur gleicht der gesamte optimale Anteil dem optimalen Anteil eines Marktes, der nur das erste Asset enthält, teils weil die Anteile beide Vorzeichen haben.
+- Im evolutionären Markt mit linear unabhängigen relativen Dividendenfunktionen gibt es keine redundanten Assets.
+- Bei einer einzigen Aktie ist der konstante Anteil, der die Wahrscheinlichkeit maximiert, ein Ziel in der Gefahrenzone vor dem Ruin zu treffen, unabhängig von σ². Bei mehreren riskanten Aktien hängt dieselbe Politik von den Varianzen und Kovarianzen ab.
+- Im vollständigen Markt mit n Aktien und n unabhängigen Brownschen Bewegungen existiert die Inverse der Kovarianzmatrix A, und die optimalen Anlagen sind Vielfache von A⁻¹(μ − r·1).
+- Die Fractional-Kelly-Strategie ist mehrdimensional und legt die Anteile in allen Gelegenheiten zugleich fest. Der eine Index λ steuert den Tausch von Wachstum gegen Sicherheit für das ganze Bündel.
+- Im Pferdebeispiel mit fünf gleichzeitigen Rennen ist der insgesamt gesetzte Bruch bedeutsamer als die Verteilung dieses Bruchs über die Pferde.
+- Im Benchmark-Ansatz von Platen wird das Kelly-Portfolio in einem großen regulären Finanzmarkt durch gut diversifizierte Portfolios angenähert.
+- Das Diversifikationstheorem 7.1 besagt: in einem regulären stetigen Finanzmarkt ist jede Folge diversifizierter Portfolios eine Folge approximativer Kelly-Portfolios. Mit wachsender Zahl der Bestandteile nähern diversifizierte Portfolios das Kelly-Portfolio asymptotisch an und können als Proxy dienen.
+- Das benchmarked Kelly-Portfolio ist die Konstante 1, und seine Diffusionskoeffizienten verschwinden. Eine Folge approximativer Kelly-Portfolios besteht aus strikt positiven Portfolios, für die die Wahrscheinlichkeit, dass die Summe der quadrierten Diffusionskoeffizienten eine beliebige Schranke c größer als 0 überschreitet, gegen 0 geht.
+- Eine Folge heißt diversifiziert, wenn es von d unabhängige Konstanten K1 und K2 in (0, unendlich) und eine ganze Zahl K3 gibt, sodass für alle d mindestens K3 jeder Anteil fast sicher in einer von diesen Konstanten bestimmten Schranke liegt.
+- Ein stetiger Markt heißt regulär, wenn sich ein benchmarked Portfolio mit verschwindender Volatilität bilden lässt. Hätten die meisten benchmarked Primärsicherheiten denselben treibenden Wiener-Prozess, wäre das schwierig; Regularität schließt das durch eine fast sichere Schranke über einen endlichen adaptierten Prozess aus.
+- Vollständig gemischt heißt, dass jedes Gewicht λk strikt positiv ist und die Gewichte sich zu eins summieren. Pathologische Randfälle werden damit ausgeschlossen.
+- Haben alle Assets denselben Drift, wächst jede vollständig gemischte Constant-Proportions-Strategie fast sicher strikt schneller als jedes einzelne Asset. Die Quelle ist allein die Volatilität der Preise.
+- Bei unterschiedlichen Drifts wächst eine vollständig diversifizierte Buy-and-hold-Strategie mit der Rate des maximalen Drifts. Diese Rate wird von der gewichteten Summe der Drifts nicht strikt dominiert, und Constant Proportions schlägt dann nicht allgemein jede solche Buy-and-hold-Strategie.
+- Die wachstumsoptimale Constant-Proportions-Strategie wächst in diesem Modell stets mindestens so schnell wie jede Buy-and-hold-Strategie.
+- Eine Linearkombination von Assets kann die Merkmale des Portfolios nichtlinear machen; diese Eigenschaft treibt die Mean-Variance-Wahl. Das Rebalancing auf konstante Gewichte erzeugt den strikt positiven Vorsprung E ln(Σ λk R^k) minus Σ λk E ln R^k.
+- Im Münzwurfbeispiel schlägt jede Mischung beider Assets jede Einzelanlage. Die Hinzunahme eines langsamer wachsenden Assets kann die Wachstumsrate einer Constant-Proportions-Strategie über die jeder Buy-and-hold-Strategie heben; bei zwei negativen Drifts ist das Wachstum der 50:50-Mischung positiv.
+- Folgen K Preise unabhängigen identischen geometrischen Brownschen Bewegungen, hat die gleichgewichtete Constant-Proportions-Strategie eine höhere Wachstumsrate als jeder Einzelpreis. Eine größere Assetzahl hebt die Wachstumsrate und senkt zugleich die Volatilität der Rendite. Fixed-Mix stellt den klassischen Rendite-Volatilitäts-Tradeoff auf den Kopf.
+- Im Zwei-Asset-Fall mit gleichem Drift und gleicher Volatilität σ ist die Portfoliovolatilität σ mal der Wurzel aus B² + (1−B)² und damit kleiner als σ, während die Wachstumsrate steigt.
+- Im diskreten Fall kann ein Fixed-Mix-Portfolio eine größere logarithmische Volatilität haben als jedes der Assets, aus denen es gebaut wurde. Die Deutung, Volatilität werde wie Energie in Wachstum umgewandelt und deshalb kleiner, ist allgemein ungültig.
+- Sind die beiden Renditen unabhängig und eine davon konstant, liegt die logarithmische Varianz der Mischung nicht über dem Maximum der beiden Einzelvarianzen. Die Funktion der Mischung muss dabei nicht konvex sein.
+- Satz 4: Sind U und V unabhängig und durch strikt positive Konstanten nach oben und unten beschränkt und ist U nicht konstant, dann liegt Var ln[yU + (1−y)V] für alle Gewichte y hinreichend nahe bei 1 strikt unter Var ln U. Kleines unabhängiges Rauschen kann die Volatilität senken.
+- Einsatzkonzentration: Experten mit guten Anlagen können stark in wenige Assets gehen, wie Buffett. Amateure fahren nach der dargestellten Auffassung besser mit Indexfonds; diese schlagen etwa 75 Prozent der professionellen Manager in der Nettorendite, im Wesentlichen ohne Arbeitsaufwand.
+- Markowitz sieht das angenäherte Maximum von E log als Obergrenze für eine konservative Wahl auf der Mittelwert-Varianz-Grenze, weil ein höherer arithmetischer Mittelwert mehr kurzfristige Schwankung und weniger langfristige Rendite bringt.
+- Viele gleichartige Risiken zu wiederholen tilgt das Risiko nicht. Viele Schiffe zu versichern erhöht das Risiko wie die Wurzel aus n; je Person sinkt es wie 1 durch Wurzel aus n nur, wenn die Risiken zusätzlich auf mehr Personen verteilt werden. Über viele Perioden anzulegen erzeugt in keinem Lebensabschnitt zusätzliche Risikotoleranz.
+- Im stetigen Modell von Merton gilt die Mutual-Fund-Trennung: Alle Investoren wählen eine Linearkombination zweier zusammengesetzter Assets, unabhängig von den individuellen Präferenzen. Gibt es ein risikofreies Asset, ist jedes Portfolio eine Mischung aus diesem und einem einzigen riskanten Fonds, der für alle Investoren derselbe ist.
+- Diese Trennung gilt nur in stetiger Zeit. In diskreter Zeit ist eine nichtnegative Linearkombination lognormaler Renditen nicht lognormal, sodass die Reduktion auf zwei Fonds scheitert.
+- In den additiven Modellen mit konstanter relativer Risikoaversion werden in Jugend und Alter dieselben riskanten Portfolios gewählt. Die Einstellung zum Risiko ändert sich mit dem Lebensalter nicht, das Konsum-Spar-Verhalten schon.
+- Im multiplikativen Nutzenmodell nach Pye steigt oder fällt die Risikoaversion der Portfolioauswahl mit dem Alter, je nachdem, ob die Risikotoleranz kleiner oder größer ist als beim logarithmischen Nutzen. Der Logarithmus gehört zur additiven und zur multiplikativen Familie. In der multiplikativen Familie hängt die Risikoaversion zusätzlich von der Ungeduld und vom Alter ab.
+- Hakanssons No-easy-money-Bedingung schließt Mischungen riskanter Assets aus, die mit Wahrscheinlichkeit eins mehr als den risikofreien Satz erbringen, und Long-Short-Mischungen, die einen Verlust über den risikofreien Leihsatz hinaus ausschließen.
+- Für das optimale Portfolio müssen vergangene oder künftige realisierte Zufallsergebnisse nicht bekannt sein. Vergangene Ergebnisse wirken auf den Konsum nur über das verfügbare Vermögen.
+- Die Gewinne aus der Aufnahme von bis zu 14 nichtamerikanischen Aktien- und Anleiheklassen neben den vier wichtigsten US-Kategorien waren bemerkenswert groß und in manchen Fällen statistisch signifikant, besonders für die stark risikoscheuen Strategien (Grauer und Hakansson 1987).
+- Im Inland bestehen die Portfolios aus US-Aktien, Unternehmensanleihen, Staatsanleihen und einem risikofreien Asset. Eine Studie nimmt kleine Aktien als eigenes Vehikel hinzu. Ein weiterer Lauf prüft drei getrennte Immobilienkategorien.
+- Grauer, Hakansson und Shen (1990) zerlegen das US-Aktienuniversum in zwölf gleich- und wertgewichtete Branchenkomponenten.
+- In stetiger Zeit mit Diffusionen investieren alle Investoren mit denselben Wahrscheinlichkeitseinschätzungen, unabhängig von der Risikoeinstellung, in nur zwei Fonds, von denen einer risikofrei ist (Merton 1971).
+- Die gemeinsame Verteilung der nächsten Periode kann als empirische Verteilung der letzten n Perioden geschätzt werden. Alle Momente und Komomente gehen ein. Die Verteilung kann mit Stein-Schätzern oder einem Inflationsadapter verändert werden.
+- Die Stichproben-Kreuzkorrelationen der Bruttorenditen der zehn Fama-French-Branchen liegen zwischen 0,32 und 0,86; diversifizierte Portfolios daraus sollen dem Investor deshalb einen deutlichen Nutzen bringen.
+- Das Sharpe-Ratio-Portfolio ist stark long in nur drei Branchen, Nichtdauerhafte Konsumgüter, Öl und Telekommunikation, und stark short in der Branche Other.
+- Das Decay-Rate-Portfolio zum Ziel log r = 0,10 ist in denselben drei Branchen stark investiert, zusätzlich deutlich long in den beiden am positivsten schiefen Branchen Dauerhafte Konsumgüter und Chemie, und stark short in Other, Shops und Versorgern.
+- Die Portfolios werden mit konstanten Gewichten fortlaufend rebalanciert; die Gewichte summieren sich zu 1.
+- Die Tabellen für den optimalen Einsatz sind unter der Annahme genau einer Place- oder einer Show-Wette je Rennen kalibriert; die Beträge einzeln zu addieren, überwettet oft und unterwettet in anderen Fällen aus Diversifikationsgründen.
+- Für die häufigste Mehrfachwette, Place und Show auf dasselbe Pferd, wurden 98 Fälle über weite Bereiche von Handle, Gewinnwahrscheinlichkeit und Vermögen mit dem Optimierungsmodell gelöst.
+- Der gemeinsame Place-Einsatz ist 1,59 mal den Einzel-Place-Einsatz minus 0,639 mal den Einzel-Show-Einsatz, mit R² gleich 0,967 und Standardfehler 73,7.
+- Frühere Arbeiten derselben Autoren finden erhebliche Gewinne aus aktiver Diversifikation über die großen Assetklassen, besonders bei den stark risikoaversen Strategien, und erheblichen Einsatz sowie Gewinne aus Margin bei den risikotoleranteren Strategien von Mitte der 1930er- bis Mitte der 1960er-Jahre.
+- Small Stocks werden, wenn sie gewählt werden, meist anstelle von gewöhnlichen Aktien gehalten, außer in den 1970er- und frühen 1980er-Jahren, in denen sie vor allem anstelle des risikolosen Assets gehalten werden.
+- Ohne Kreditaufnahme ignorieren alle aktiven Strategien einschließlich der risikoneutralen Small Stocks vom dritten Quartal 1955 bis zum ersten Quartal 1962, im dritten Quartal 1963 und wieder im ersten Quartal 1979; in der übrigen Zeit sind Small Stocks ein wichtiges Anlagefeld.
+- Selbst die sehr konservative Potenz minus 75 hält Small Stocks die meiste Zeit.
+- Das Schätzverfahren benutzt die gesamte gemeinsame Verteilung der letzten n Perioden, sodass jede Korrelation implizit eingeht und kein Moment verloren geht.
+- Die erreichten Renditen zeigen den Nutzen der Diversifikation über bis zu fünf Anlagekategorien: risikofreier Titel, Government Bonds, Corporate Bonds, Common Stocks und Small Stocks.
+- Die vom Modell gewählten Portfolios verschieben die Anleger im Diagramm aus geometrischem Mittel und Standardabweichung von ln(1+rt) deutlich nach Nordwesten und bestätigen damit die früheren Studien.
+- Gegenüber Bonds und Bills erzielen die aktiven Strategien durch Diversifikation hoch signifikante Verbesserungen der geometrischen Mittel, ohne die Variabilität zu erhöhen.
+- Gegenüber den zehn Fixed-Weight-Portfolios schneiden die aktiven Strategien überraschend gut ab.
+- Die Korrelation der klassischen Stilsegmente nach Größe und Value/Growth ist über 15 Jahre gestiegen und 2008 fast bei eins; die Ansteckung nahm weiter zu, die große Mehrheit der Aktien lief schlecht, und Diversifikation versagte in vielen Fällen.
+- Industriesegmente nach dem Industry Classification Benchmark und ein optimales Klassifikationsschema diversifizieren besser; die traditionellen Segmentierungen mit sechs und mit neun Kategorien liegen nahe an einer zufälligen Klassifikation.
+- Weil scharfe Korrekturen bei steigender Volatilität und Korrelation auftreten, lässt sich in Turbulenz nicht auf Diversifikation zwischen Einzeltiteln bauen; stattdessen wird ein Portfolio von Strategien gebaut, deren Ergebnisse untereinander relativ unkorreliert sind.
+- Die starken Diversifikationsgewinne über die großen Anlagekategorien aus den früheren Grauer-Hakansson-Arbeiten werden durch die Aufnahme von Small Stocks eher noch verstärkt.
+- Die Sharpe Ratio des kombinierten Systems steigt, weil die Strategien ihre besten Renditen zu verschiedenen Zeitpunkten liefern; die Einzelstrategien sind auf breite Streuung ausgelegt, und das Ergebnis ist gegenüber den Modellparametern robust.
+- Gleichzeitige unabhängige Wetten bekommen jede fast ihren vollen Einzelbruch, wenn die Vorteile klein sind; in der Summe liegt der eingesetzte Bruch damit nahe bei der Summe der Einzelbrüche.
+- Bei vollständiger positiver Korrelation zweier gleicher Wetten ist der optimale Bruch je Wette nur m/2, in der Summe also der Einzel-Kelly-Bruch m.
+- Fällt die Korrelation bis −(1 − m)/(1 + m), steigt der Bruch je Wette auf 1/2.
+- Eine extreme Korrelation lässt sich durch Hedging ausnutzen: Erwartungen addieren sich, Risiken heben sich tendenziell auf, und der optimale Bruch kann sehr groß werden.
+- Zwei Spieler mit gemeinsamer Bankroll oder mehrere Hände aus derselben Bankroll sind dasselbe simultane Einsatzproblem.
+- Sind die Wertpapiere unkorreliert, ist die Kovarianzmatrix diagonal und jedes f_i* = (m_i − r)/s_i² einzeln, wie im Ein-Wertpapier-Fall.
+- Berkshire hat in der Stichprobe höheres Mittel und niedrigere Standardabweichung als BioTime; die negative Korrelation macht etwas BioTime zusätzlich zu Berkshire trotzdem besser als gar keines.
+- Bei Korrelation −1 ist das Paar eine sichere Sache, und die Wachstumsrate steigt mit dem Einsatz ohne Grenze; das ist die vereinfachte Form der klassischen Arbitrage gleichwertiger Titel zu verschiedenen Preisen.
+- Berkshire wird als großes, breit gestreutes Portfolio behandelt; ein Hebelfaktor 6,22 bleibt dort wegen möglicher Kurssprünge trotzdem unratsam.
+- Sind zwei Titel ökonomisch dasselbe, wie BRKA und BRKB bei festem Preisverhältnis 30 zu 1, werden ihre Kovarianzen mit allen anderen Titeln gleich und die Kovarianzmatrix singulär.
 
 ## Funktionsweise
 
@@ -536,11 +638,16 @@ aktualisiert: 2026-12-13
 - Wertpapierrenditen lassen sich über die Fiktion einer jährlichen Haltedauer berechnen und gegen Indexrenditen regressieren. Wegen der angenommenen Unabhängigkeit dient der Erwartungswert dieser historischen Beziehungen als künftige Schätzung. Für alternative Anlagen geht das nicht auf dieselbe Weise.
 - Die Prüfung besteht darin, die Trades nach Strategie zu teilen, das Ergebnis jeder Strategie täglich zu verfolgen, die Zahlen in Excel einzutragen und die Korrelationen über verschiedene Zeitperioden zu berechnen.
 - Wer nicht an jedem Tag handelt und die meisten Positionen über Tage hält, rechnet die Rendite jeder Strategie so, als wären alle Positionen am Ende jedes Handelstags verkauft worden; das zeigt, ob die Trades sich gemeinsam oder unabhängig bewegen.
+- Liegt im Portfolio schon eine von der neuen Anlage statistisch unabhängige Position mit denselben Auszahlungen, ist gleiche Gewichtung optimal, und die Summe der beiden Kelly-Brüche muss unter 1 bleiben, weil eine Summe von 1 eine positive Wahrscheinlichkeit des Totalverlusts hat. Kelly vermeidet das immer, also liegt jeder Einzelbruch unter 0,50. Bei n solchen Anlagen liegt jeder Bruch unter 1/n.
+- Den Kelly-Bruch einer neuen Anlage ohne die bestehenden Anlagen, die Kandidaten und ihre gemeinsamen Eigenschaften zu rechnen, überschätzt den Bruch gewöhnlich. Formal wird der erwartete Logarithmus des Endvermögens unter den Nebenbedingungen an die Gewichte maximiert.
+- Pabrai liest Buffetts konzentrierte Einsätze von 25 bis 40 Prozent des Nettovermögens als Kelly-Verhalten. Weil der Kelly-Bruch unter 1 liegen muss, um Totalverlust zu vermeiden, sind diese Einsätze mehr als 0,25 bis 0,40 des jeweiligen Kelly-Bruchs. Die Opportunitätskosten legen einen noch höheren Kelly-Bruch nahe.
 
 ## Voraussetzungen
 
 - Die Formel für den gemeinsamen VaR setzt voraus, dass die Logrenditen der beteiligten Anlagen gemeinsam multivariat normalverteilt sind mit Mittelwert null und Kovarianzmatrix Σ t+1.
 - Bei internationalen Anlagen gehören Fremdwährungsrisiko und ein möglicher Hedge, politische Instabilität, abweichende oder fehlende Wertpapiergesetze und Anlegerschutz, unterschiedliche Rechnungslegung und begrenzte Information zu den Risiken.
+- Algoet und Cover lassen keine Kreditaufnahme zu: die Portfoliogewichte sind nichtnegativ und summieren sich zu 1. Eine Einheit Kapital wird auf die einzelnen Anlagen verteilt.
+- Der stetige Fall ist eine Vereinfachung. Jump-Diffusion-Märkte sind in Platen (2005) behandelt, und angekündigte Folgearbeit soll dieselben Aussagen ohne die besonderen Annahmen der Diffusionsdarstellung tragen. Reibungen und Liquiditätseffekte werden vernachlässigt.
 
 ## Anwendung im Trading
 
@@ -565,6 +672,9 @@ aktualisiert: 2026-12-13
 - Hochfrequente Daytrader erreichen Diversifikation und niedrige Korrelation durch eine relativ ausgeglichene Mischung aus Long- und Short-Trades über die Zeit, durch Führung über verschiedene Zeitrahmen oder durch verschiedene Trades in verschiedenen Aktien.
 - Kurzfristige Intraday-Trader können größere Tagesthemen, Intermarket-Beziehungen und Korrelationen unter Aktienssektoren nutzen, um Trends beim Entstehen zu fangen; längerfristige Trader, Portfoliomanager und Investoren können vom Timing der Kurzfristhändler für die Ausführung und für das Aufstocken zu guten Preisen profitieren.
 - Viele Drawdowns lassen sich vermeiden, wenn jedes Segment des Handelsgeschäfts einzeln verfolgt wird.
+- Derselbe Rat, das Risiko zu teilen, gilt für Vermögen in ausländischen Wechseln und in anderen gefährlichen Unternehmungen.
+- Bei Kelly ist der optimale Anteil auf einen Ausgang nach einem empfangenen Symbol die bedingte Wahrscheinlichkeit dieses Ausgangs. Der Einsatz wird dadurch über die möglichen Ausgänge verteilt.
+- In der Praxis verschwinden benchmarked Hedgefehler im großen Buch einer gut diversifizierten Bank oder Versicherung asymptotisch nach dem Gesetz der großen Zahlen, und der Markt wird aus dieser Sicht asymptotisch vollständig. Systematisch teurere Preise machen das Institut weniger wettbewerbsfähig, niedrigere Preise machen es nicht tragfähig.
 
 ## Regeln und Kriterien
 
@@ -658,6 +768,12 @@ aktualisiert: 2026-12-13
 - Er führte das Experiment eine Woche und verdiente mehr als in jeder Woche der vorangegangenen Monate.
 - Das Ergebnis überzeugte ihn, weiterzumachen, und er war dabei zufriedener.
 - Alle Handels- und Anlageeier in einem einzigen Paket können eine Weile feine Renditen erzeugen und lassen das Geschäft verwundbar, wenn die Marktbedingungen sich ändern.
+- Chopra und Ziemba (1993), aufbauend auf Kallberg und Ziemba (1981, 1984), messen den Schaden von Schätzfehlern im Certainty Equivalent. Fehler in den Mittelwerten sind etwa zehnmal so wichtig wie Varianzfehler, Varianzfehler etwa doppelt so wichtig wie Kovarianzfehler, Verhältnis etwa 20 : 2 : 1.
+- Die relative Bedeutung der Mittelwertfehler steigt, wenn die Risikoaversion sinkt: bei niedriger Risikoaversion etwa 60 : 3 : 1, bei extrem niedriger Risikoaversion wie dem Log-Nutzen etwa 100 : 3 : 1.
+- Kelly-Wettende müssen die Parameter, besonders die Mittelwerte, genau schätzen, sonst geraten sie in eine Overbet-Situation.
+- Geyer und Ziemba (2008) finden in einem Fünfjahres-Asset-Liability-Modell die Sensitivität in Periode 1 riesig, in Periode 2 niedrig und in Periode 5 im Wesentlichen verschwunden.
+- Alle Aktien heißen aktiv, wenn irgendein maximierendes Portfolio überall positive Gewichte hat, und strikt aktiv, wenn das für jedes solche Portfolio gilt. Dominierte Aktien sind oft inaktiv. Fehlender voller Rang der Kursvektoren senkt die wirksame Dimension von m auf eine kleinere Zahl.
+- Private Märkte lassen sich wegen ihrer Illiquidität nur schwer an veränderte Bedingungen anpassen, und die Spanne zwischen dem obersten Dezil und dem durchschnittlichen Manager ist dort groß.
 
 ## Beispiele
 
@@ -703,6 +819,17 @@ aktualisiert: 2026-12-13
 - Momentum-Handel von Technologieaktien in den späten 1990ern passte irgendwann nicht mehr zu den Marktbedingungen; das Scalpen von Ticks im S&P 500 durch Lesen und Ausspielen des Orderflows verlor den Edge, als es überfüllt wurde.
 - Ausbrüche aus der Opening Range waren eine Zeit lang profitable Trades; in den Jahren vor diesem Text neigten diese Ausbrüche dazu, sich umzukehren.
 - ETFs sind ein ausgezeichnetes Werkzeug, um Diversifikation zu erreichen; genannt werden David H. Fry, Create Your Own ETF Hedge Fund (Wiley, 2008), und Richard A. Ferri, The ETF Book (Wiley, 2008).
+- Sempronius besitzt zu Hause Güter für 4.000 Dukaten und im Ausland Waren für 8.000 Dukaten, die nur zur See transportiert werden können. Von zehn Schiffen geht eines unter. Liegen alle 8.000 auf einem Schiff, ist die Erwartung der Waren 6.751 Dukaten wert. Zwei gleiche Teile auf zwei Schiffen sind 7.033 Dukaten wert.
+- Bei Iroquois Brands und Kin Ark, 22 Jahre bis 1985, hebt konstantes tägliches Rebalancing den Faktor von 8,9151 der besseren Aktie auf 73,619 im besten Mix 0,55/0,45. Das universelle Portfolio erreicht 38,6727.
+- Commercial Metals stieg um den Faktor 52,0203 und Kin Ark um 4,1276. Das beste konstant rebalancierte Portfolio ist (0,65, 0,35) mit Zielvermögen 144,0035. Das universelle Portfolio erzielt 78,4742 und schlägt damit jede der beiden Aktien.
+- Gegen Mei Corp mit Faktor 22,9160 ist das beste rebalancierte Gewicht auf Commercial Metals 0,60, das Zielvermögen 102,9589 und das universelle Vermögen 72,6289, bei bester Einzelaktie 52,0203.
+- IBM und Coca-Cola laufen im Gleichschritt, und das universelle Portfolio übertrifft sie dort nur knapp.
+- Bei Kopf ist X1 = 100 und X2 = −10, bei Zahl ist X1 = −1 und X2 = 1. Die Münze ist fair.
+- Buffett und Munger arbeiteten meist mit 5 Positionen. Bei 50, 100 oder 200 Millionen lägen 80 Prozent in 5 Positionen, davon 25 Prozent in der größten. 1964 war er bereit, nach dem Salad-Oil-Skandal bis 40 Prozent in American Express zu gehen und sagte den Anlegern, sie könnten Geld abziehen. Keiner tat es. 1951 steckte er den Großteil seines Nettovermögens in GEICO. Beim Spread zwischen on-the-run und off-the-run der 30-jährigen Treasuries wäre er bereit gewesen, 75 Prozent des Portfolios hineinzulegen, zu verschiedenen Zeiten bis 75 Prozent, auch in den Jahren vor 2008.
+- Beim Pferderennen entstehen ausnutzbare Vorteile unter anderem, weil das Publikum hochwahrscheinliche Wetten mit kleiner Auszahlung meidet und Place-, Show- und Exotic-Wetten nicht richtig bewertet. In einem Rennen mit zehn Pferden gibt es 120 mögliche Show-Reihenfolgen.
+- Mulvey (1993) nimmt Transaktionskosten einschließlich Preiseinfluss in ein Mehrperiodenmodell auf. Gegenüber myopischen Modellen entstehen mit den Daten von 1979 bis 1988 Effizienzgewinne, wenn Transaktionskosten vorliegen und die Netz- oder Linearstruktur genutzt wird.
+- Im gepaarten Test über 200 Quartale 1934 bis 1983 mit Leverage erreicht Power −50 gegen den risikofreien Titel t = 4,94, Power −15 gegen Government Bonds t = 3,08 und gegen Corporate Bonds t = 2,67, Power −20 gegen Portfolio A t = 2,82, jeweils signifikant auf 1 Prozent.
+- Ende 2008 verloren auch viele Alternative-Investoren 20 bis 30 bis 40 Prozent, bei gleichzeitig stark gestiegener Risikoprämie, Volatilität und Korrelation.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -714,6 +841,9 @@ aktualisiert: 2026-12-13
 - Manche argumentieren, Länderrisiko sei diversifizierbar und eine Länderprämie entfalle. Damodaran hält die Märkte für teilweise segmentiert: ein Teil des Länderrisikos ist durch die gestiegene Korrelation nicht mehr diversifizierbar.
 - Sharpe bevorzugte die Treynor Ratio, weil er jeden Mehrwert aus unvollständiger Diversifikation für vorübergehend hielt. Der Performance-Analyst kann spezifisches Risiko bei der Beurteilung historischer Renditen nicht ausblenden.
 - Anleger schneiden im Durchschnitt gleich gut oder besser ab, wenn sie Wertpapiere zufällig auswählen, als mit dem durchschnittlichen Investmentfonds.
+- Buffett, von Thorp aus einer Fragerunde mit Studenten wiedergegeben: Bei Diversifikation gebe es zwei Ansichten. Profis mit Vertrauen sollten stark konzentrieren. Für alle anderen, wenn es nicht ihr Spiel sei, volle Diversifikation. Die Wiedergabe setzt hinzu, Profis nutzten Kelly, Amateure seien mit Indexfonds nach dem Capital Asset Pricing Model besser bedient.
+- Wenn es das eigene Spiel sei, mache Diversifikation keinen Sinn. Es sei verrückt, Geld in die zwanzigste Wahl statt in die erste zu legen. Wer LeBron James im Team habe, nehme ihn nicht heraus, um jemand anderem Platz zu machen.
+- Markowitz hält einen Portfolioanalytiker für berechtigt, vor mittelwert-varianz-effizienten Portfolios mit höherem Mittelwert und höherer Varianz, aber kleinerem E log(1 plus R) zu warnen und den Kurventeil oberhalb des näherungsweisen Maximums von E log gar nicht zu zeigen. Diese Kombinationen haben mehr kurzfristige Variabilität und weniger Rendite auf lange Sicht.
 
 ## Eigene Erkenntnisse
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Erwartungswert pro Trade
@@ -60,6 +60,31 @@ aktualisiert: 2026-12-13
 - Ray Barros verfolgt die Expectancy Ratio zusammen mit den durchschnittlichen Gewinn- und Verlustgrößen und der Gewinn- und Verlustrate.
 - Jeff Miller: Man muss wissen, dass die Grundmethode arbeitet, und sich auf die richtigen Entscheidungen konzentrieren; die richtigen Entscheidungen sind nicht immer die gewinnenden.
 - Dave Mabe: Recht zu haben, also eine hohe Trefferquote, korreliert schlecht mit Geldverdienen; eine seiner profitabelsten Strategien hatte eine Gewinnquote unter 30 Prozent.
+- Bei Gewinn +1 mit Wahrscheinlichkeit p und Verlust −1 mit Wahrscheinlichkeit q = 1 − p ist der optimale Anteil f* = p − q der erwartete Gewinn je Versuch, der Edge, sofern p ≥ q > 0. Ohne Edge ist der Einsatz null.
+- Ist die Auszahlung bei Gewinn +B und bei Verlust −1, dann ist der Edge je Versuch Bp − q, die Quote ist B, und der optimale Anteil ist f* = (Bp − q)/B, also Edge geteilt durch die Quote.
+- Die langfristige Wachstumsrate G = p log(1+f) + q log(1−f) ist der Erwartungswert des Logarithmus des Vermögens je Periode. G zu maximieren ist dieselbe Aufgabe.
+- Beim Blackjack mit Trefferwahrscheinlichkeit π und festem Anteil p ist der erwartete Logarithmus je Spiel π ln(1 + p) + (1 − π) ln(1 − p).
+- Im vereinfachten Pferdebeispiel hat jedes Pferd einen erwarteten Rückfluss von 1,14 Dollar je gesetztem Dollar.
+- Im Lotto steckt der größte Teil des Erwartungswerts je Dollar in einer Chance unter eins zu einer Million: 77,2 Cent von 1,181 Dollar im mittleren Fall und 1,23 Dollar von 1,827 Dollar im extremen Fall.
+- Der mittlere Gewinn des VL/S&P-Spreads beträgt 2,85 Punkte oder 1.342,50 Dollar je Spread nach Kommission. Vom 15. Dezember bis Tag minus 1 sind es im Mittel 0,57 Punkte.
+- Die Näherung mit Schwelle 1,20 lässt Gewinne liegen: ein niedrigerer Cutoff würde den Gewinn erhöhen, weil die zusätzlichen Wetten der Näherung netto positiv sind.
+- Weil die ausgewählten Wetten einen hohen Erwartungswert auf den ersten Dollar haben, läge die Rendite nahe 16 bis 20 Prozent; sie fällt, sobald große Einsätze die Quote bewegen.
+- Die höheren Renditen entstanden an Tagen mit Anwesenheit an der Bahn, an denen Regentage ausgelassen und einzelne Pferde mit sehr einfachen Handicapping-Regeln verworfen wurden; die niedrigeren Renditen entstanden dort, wo nur die Mutual-Pools vorlagen.
+- Parken, Benzin, Programm, Racing Form, Eintritt und Essen kosten 3 bis 10 Dollar oder mehr je Tag; bei 10 Dollar je Tag werden aus 3.792 Dollar Gewinn in Aqueduct über 43 Tage 3.362 Dollar.
+- Die durchschnittliche Auszahlung je 2-Dollar-Wette liegt je Bahn zwischen 2,97 und 3,33 Dollar und im Mittel bei 3,12 Dollar.
+- Der Erwartungswert je Pfund ist das Produkt aus Platzierungswahrscheinlichkeit und Place-Quote.
+- Bei zwei bis vier Startern entsteht eine Wette, wenn das Verhältnis von Place-Quote zu Sieg-Quote mindestens 1,44 ist, passend zu einer Erwartungswertschwelle von 1,14 und einer Sieg-Rückzahlung von 0,794.
+- Bei dem höheren britischen Track Take bleibt offen, wie oft solche Wetten mit positivem Erwartungswert auftreten und welche langfristige Rendite sie haben.
+- α gleich 1,02 ist eine Breakeven-Schwelle und α gleich 1,06 eine Rendite von etwa 5 bis 6 Prozent, gerechnet am Beispiel Sunny's Halo.
+- In der Ziemba-Hausch-Simulation haben alle Wetten einen Erwartungswert von 1,14 Dollar je gesetztem Dollar, bei Gewinnwahrscheinlichkeiten von 0,19 bis 0,57 und Quoten von 1 zu 1 bis 5 zu 1.
+- Edge geteilt durch Odds liefert für diese Quoten optimale Brüche zwischen 0,14 und 0,028.
+- Princeton-Newport erzielte 1968 bis 1988 eine Nettomittelrendite von 15,1 Prozent, der S&P 500 10,2 Prozent und T-Bills 8,1 Prozent; die Zinsen waren in diesem Zeitraum sehr hoch.
+- Über 1985 bis 2002 hatten die auf den S&P 500 verkauften Calls und die gekauften Puts im Mittel beide negative Erwartungswerte.
+- Beim Even-Money-Münzwurf mit p > 1/2 ist die positive Erwartung p − q, und der Kelly-Bruch ist genau diese Erwartung.
+- Im Beispiel p = 0,53 ist f* = 0,06 und g(f*) = 0,001801; die erwartete Zahl der Versuche bis zur Verdopplung liegt bei etwa 385.
+- Zahlt jede Blackjack-Wette sogar Geld, hat positive Erwartung und ist unabhängig, dann ist der Kelly-Einsatz bei einer Hand je Runde der Bruch des laufenden Kapitals in Höhe der Erwartung.
+- In der Praxis wird dieser Bruch in der Regel gesenkt: wegen negativer Erwartung der Wartwetten, wegen höherer Varianz bei Auszahlungen über 1 zu 1 und wenn mehr als eine Hand gleichzeitig gespielt wird.
+- Sind Wartwetten der feste Bruch a der günstigen Wette, ist die Gesamterwartung je erwartetem Einsatz 0,02(1 − a)/(1 + a) im Zahlenbeispiel; bei a = 1 ist das Spiel fair und f* = 0.
 
 ## Funktionsweise
 
@@ -83,6 +108,7 @@ aktualisiert: 2026-12-13
 
 ## Regeln und Kriterien
 
+- Thorp (1969): Günstige Spiele sind solche mit einer Strategie, für die die Wahrscheinlichkeit eins beträgt, dass das Kapital nach N Versuchen für N gegen unendlich positiv bleibt. Liegt ein Edge mit positivem Erwartungswert vor, skizziert er die Theorie des optimalen Einsatzes, auch für fehlbewertete Warrants und deren Absicherung.
 
 ## Risiken und Grenzen
 
@@ -95,6 +121,18 @@ aktualisiert: 2026-12-13
 - Die konsistente kleine Kante erzeugt keine große Rendite, wenn wenig riskiert wird.
 - Wer einen Dollar riskiert, um zwei oder mehr zu verdienen, kann in weniger als der Hälfte der Fälle richtig liegen und im Plus enden.
 - Wer durchgehend zwei Dollar riskiert, um einen zu machen, tut sich auf Dauer schwer, Geld zu verdienen.
+- In Exhibition Park steigt die Nettorendite von 1-Dollar-Show-Wetten mit der Schwelle α: 5,4 Prozent bei α gleich 1,04 über 612 Wetten und 33,20 Dollar Gewinn, 18,4 Prozent bei α gleich 1,16 über 143 Wetten und 26,30 Dollar, 40,0 Prozent bei α gleich 1,30 über 27 Wetten und 10,80 Dollar, und 200 Prozent bei α gleich 1,50 über 3 Wetten und 6 Dollar.
+- Im Place-Pool von Exhibition Park liegen bei α gleich 1,20 noch 18 Wetten mit 5,30 Dollar Gewinn und 29,4 Prozent, bei α gleich 1,25 elf Wetten mit minus 2,70 Dollar und minus 24,5 Prozent und bei α gleich 1,30 drei Wetten mit minus 100 Prozent.
+- In Santa Anita liefern 1-Dollar-Place-Wetten bei α gleich 1,12 über 22 Wetten 41,8 Prozent, bei α gleich 1,16 über 7 Wetten 2,30 Dollar und 32,9 Prozent und bei α gleich 1,20 über 3 Wetten minus 1,30 Dollar und minus 43,3 Prozent.
+- Das gegenläufige Verhalten der Place-Rendite bei hohem α wird als Kleinstichprobenphänomen vermutet.
+- Bei linearem Nutzen und Startvermögen 10.000 Dollar endet das Vermögen in Exhibition Park bei α mindestens 1,20 bei 14.818 Dollar und in Santa Anita bei α mindestens 1,16 bei 10.910 Dollar.
+- Werden aus Exhibition Park 1978 die Tage ohne schnelle Bahn entfernt, fällt der Einsatz von 49.991 auf 32.811 Dollar und der Gewinn steigt von 5.198 auf 5.863 Dollar, die Rendite von 10,4 auf 17,9 Prozent; über alle Bahnen steigt die Rendite dadurch von 11,4 auf 13,2 Prozent.
+- Über 2.192 Rennen und 531 Systemwetten bei 2.500 Dollar Startvermögen beträgt der Gewinn 18.505 Dollar auf 162.477 Dollar Einsatz, also 11,4 Prozent.
+- In Aqueduct 1981/82 senkt ein Take von 14 auf 15 Prozent den Gewinn um 798 Dollar oder 17,4 Prozent, ein Take von 15 auf 17 Prozent um 1.234 Dollar oder 32,5 Prozent; die Endvermögen bei 2.500 Dollar Start sind 7.090, 6.292 und 5.058 Dollar.
+- Ein für 90 liquide Futures-Märkte gebautes Kelly-System fügte einem bereits tragfähigen Wahrscheinlichkeitssystem etwa 9 Millionen Dollar zusätzlichen Gewinn pro Jahr hinzu.
+- Im Sporttest über 101 Tage war der erwartete Gewinn etwa 62.000 Dollar bei Typ 1 und etwa 27.000 Dollar bei Typ 2; erzielt wurden etwa 68.000 und 55.000 Dollar, zusammen 123.000 Dollar auf 50.000 Dollar Startkapital.
+- Die Erwartungsschätzungen wurden bewusst vorsichtig gewählt, weil ein zu großes f* härter bestraft wird als ein zu kleines.
+- Bei etwa 6 Prozent typischer Erwartung betrug das gesamte Einsatzvolumen etwa 2.000.000 Dollar, rund 20.000 Dollar je Tag, bei fünf bis fünfzehn Wetten am Tag.
 
 ## Unterschiedliche Quellenpositionen
 

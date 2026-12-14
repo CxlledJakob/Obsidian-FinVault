@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Kovarianz
@@ -240,6 +240,68 @@ aktualisiert: 2026-12-13
 - Der Skalenfaktor a gleich (1 minus r zum Quadrat) hoch minus 1/2 setzt die Varianz von Zt gleich der Varianz von Pt.
 - Die Grenze der gleichwahrscheinlichen Regionen ist dann Pt gleich (Wurzel aus (1 minus r zum Quadrat) plus r) mal Pt−1; ihr Maximum Wurzel 2 liegt bei r gleich der Wurzel aus 1/2.
 - Geht die Korrelation gegen 1, wird die Kovarianzstruktur singulär, die zwei Beobachtungen kollabieren zu einem Freiheitsgrad, und der 75-Prozent-Satz gilt nicht mehr.
+- Chopra und Ziemba (1993): Bei nahezu null liegender Arrow-Pratt-Absolutrisikoaversion wiegen Fehler in den Mittelwerten im Sicherheitsäquivalent etwa hundertmal so schwer wie Fehler in den Varianzen und Kovarianzen.
+- Roll (1973): Wachstumsoptimum und CAPM setzen die erwartete Rendite gleich dem risikofreien Satz, wenn die Kovarianz der Anlagenrendite mit der Marktrendite null ist. In den meisten Fällen liegt die erwartete Rendite im Wachstumsoptimum genau dann darüber, wenn diese Kovarianz positiv ist. Bei manchen stark schiefen Verteilungen gilt das für das Wachstumsoptimum nicht.
+- Unter identischen Erwartungen aller Investoren oder bei einem repräsentativen Investor hat (1 plus Rendite des Titels) geteilt durch (1 plus Marktrendite) für alle Titel denselben Mittelwert. Die Marktrendite ist nur näherungsweise beobachtbar, weil es keine umfassenden wertgewichteten Indizes aller Anlagen gibt.
+- Markowitz braucht als Inputs Erwartungen, Standardabweichungen und Kovarianzen. Für 100 Papiere sind das 100 Erwartungen und 4950 Kovarianzen. Die Kovarianz wird gebraucht, um die Portfoliovarianz aus den Varianzen der Bestandteile zu rechnen.
+- Sind die Anlagen unabhängig, ist im Beispiel mit Gleichverteilung auf [1, 3] und [10, 100] die Varianz der Mischung f1 zum Quadrat durch 3 plus 675 mal f2 zum Quadrat.
+- Thorp verlangt gemeinsame Verteilungen statt nur der ersten beiden Momente und der Kovarianzen. In der Praxis scheint diese schärfere Forderung nicht viel schwerer, weil sich aus denselben Quellen, Historie, Analysteneinschätzungen und Regressionsmodellen, genug zusätzliche Information für E log des einperiodigen Vermögensverhältnisses ziehen lässt.
+- Die umgestellte Growth-Optimum-Bedingung bewertet das Papier mit der Kovarianz seiner Rendite gegen 1 geteilt durch (1 plus Marktrendite), ins Verhältnis gesetzt zur Kovarianz der Marktrendite gegen denselben Kehrwert. Diese Marktkovarianz ist negativ.
+- Aus einer positiven Kovarianz der Aktienrendite mit der Marktrendite folgt im Allgemeinen nicht eine negative Kovarianz der Aktienrendite mit 1 geteilt durch (1 plus Marktrendite). Gegenbeispiele gibt es bei stark schiefen Verteilungen. Im logarithmisch normalen Fall stimmt das Growth-Optimum-Modell doch mit der Linearität im Beta überein.
+- Ist die Kovarianz der Aktienrendite mit der Durchschnittsrendite aller Anlagen null, verlangen sowohl Growth-Optimum als auch Sharpe-Lintner eine erwartete Rendite gleich dem risikofreien Satz.
+- Hotellings Statistik benutzt die Stichproben-Kovarianzmatrix der Differenzen benachbarter Renditeverhältnisse, gerade weil die Beobachtungen nicht unabhängig sind und die Varianzen nicht gleich sein müssen.
+- Nach Kallberg und Ziemba sind Kovarianzfehler etwa halb so wichtig wie Varianzfehler und etwa ein Zehntel so wichtig wie Mittelwertfehler. Chopra und Ziemba finden für logarithmische Risikoaversion ein Verhältnis von etwa 100 zu 3 zu 1 für Mittelwert-, Varianz- und Kovarianzfehler.
+- Chopra und Ziemba trennen Fehler in Varianzen und Kovarianzen. Bei Risikotoleranz 50 sind Varianzfehler etwa doppelt so wichtig wie Kovarianzfehler, und Kovarianzfehler sind damit nur halb so wichtig, wie die gemeinsame Behandlung bei Kallberg und Ziemba nahelegte.
+- Das Resultat für Kovarianzen gilt ebenso für Korrelationskoeffizienten, weil sich Korrelationen von Kovarianzen nur um den Skalenfaktor aus dem Produkt der beiden Standardabweichungen unterscheiden.
+- Im Mittel über die Fehlergrößen k ist das Verhältnis der Cash-Equivalent-Verluste von Mittelwertfehlern zu Kovarianzfehlern 5,38 bei Risikotoleranz 25, 22,50 bei Risikotoleranz 50 und 56,84 bei Risikotoleranz 75.
+- Die Verhältnisse der Varianzfehler zu den Kovarianzfehlern betragen im Mittel 1,67, 2,05 und 2,68 bei den Risikotoleranzen 25, 50 und 75.
+- Schätzaufwand soll zuerst auf die erwarteten Renditen, dann auf die Varianzen gehen. Kovarianzen haben den geringsten Einfluss auf das optimale Portfolio.
+- Im MV-Problem geht die Kovarianz E[σ_ij] in den Strafterm ein: (1/t) mal die Doppelsumme von x_i x_j E[σ_ij], mit Risikotoleranz t, nichtnegativen Gewichten und Gewichtssumme 1.
+- Die marginale Kovarianz der Logpreise zur Zeit t ist t zum Quadrat mal Prior-Kovarianz plus t mal idiosynkratische Varianzmatrix.
+- Die Kovarianz der Logpreis-Inkremente zerfällt in einen gemeinsamen Teil vom Rang der latenten Faktoren und eine spezifische Diagonalmatrix.
+- Ist dieser Rang l kleiner als die Zahl der Assets, liefert eine Maximum-Likelihood-Faktoranalyse der Stichprobenkovarianz einen effizienten Schätzer beider Teile; das Produkt der Ladungsmatrix mit ihrer Transponierten schätzt die gemeinsame Kovarianz.
+- Beim j-ten Rebalancing wird die ausgewertete Kovarianz mit wachsender Zeit stärker auf die beobachtete Stichprobenkovarianz gewichtet, um die Schätzung zu stabilisieren.
+- Fehler in Varianzen und Kovarianzen verändern die optimale Mischung, doch Fehler im Mittelwert wirken bei weitem am stärksten (Chopra und Ziemba 1993).
+- Im Mehr-Aktien-Fall bleiben die Wertfunktionen der Ein-Aktien-Probleme erhalten. Geändert wird nur die Auswertung des Parameters γ über die Kovarianzstruktur, und die optimale Kontrolle wird zum Vektor K = A⁻¹(μ − r·1) mit A = σσ′.
+- Vollständigkeit des Marktes bedeutet, dass A invertierbar ist. Damit übertragen sich die Ein-Aktien-Resultate auf n riskante Aktien.
+- Γ ist die Kovarianzmatrix der zufälligen erwarteten Renditen der Wertpapiere, Σ die Kovarianz der idiosyncratischen Logrendite-Inkremente. Die Randkovarianz der Logpreise zur Zeit t ist t Σ plus t² Γ.
+- Die Korrelation der Preise wird an ein Faktormodell gebunden. Mit p kleiner als der Zahl der Papiere wird auf der Kovarianz der Inkremente eine Faktorenanalyse gerechnet. Ladungsmatrix und spezifische Varianzmatrix schätzen die Bausteine von Σ für den nächsten Planzyklus.
+- Die Jahresmittel relativ zu Cash gleich 100 betragen 108,75 für Aktien und 103,75 für Anleihen, bei Standardabweichungen 12,36 und 5,97 und Korrelation 0,32.
+- Die wachstumsoptimale Strategie ist π* gleich Σ hoch minus 1 mal (μ minus r mal Einsvektor). Σ gleich σσ' ist die Kovarianzmatrix der korrelierten geometrischen Brownschen Bewegungen, und σ hat vollen Rang, sodass die Inverse existiert.
+- Der Parameter γ, über den die erwartete Zeit bis zum Schlagen des Benchmarks vom Benchmark abhängt, ist (π* minus η) transponiert mal Σ mal (π* minus η), geteilt durch 2.
+- Im risikosensitiven Modell gehen die optimalen riskanten Gewichte mit der Inversen (ΣΣ') hoch minus 1 in die Allokation ein. Im unkorrelierten Spezialfall ist h* gleich 1 geteilt durch (θ plus 1) mal dieser Inversen mal (a plus A X).
+- Im Merton-Modell ist Σ die Diffusionsmatrix mit Einträgen σ tief ij, P gleich μ minus r mal Einsvektor, und die optimale Allokation h* gleich 1 geteilt durch (1 minus γ) mal (ΣΣ') hoch minus 1 mal P.
+- Dieselbe Inverse (ΣΣ') hoch minus 1 bildet im risikosensitiven Modell den Kelly-Fonds und den Korrekturfonds. Im Benchmark-Fall enthält der Korrekturfonds den Term (ΣΣ') hoch minus 1 mal Σξ, den Vektor der Betas gegenüber dem Benchmark.
+- Fehler in Mittelwerten, Varianzen und Kovarianzen haben beim Cash-Equivalent des Endvermögens eine Bedeutung von etwa 20 zu 2 zu 1 (Chopra und Ziemba 1993). Der Mittelwert dominiert Varianzen und Kovarianzen.
+- Die durchschnittlichen Verhältnisse des Certainty-Equivalent-Verlusts betragen bei Risikotoleranz 25 für Mittelwert gegen Kovarianz 5,38, für Mittelwert gegen Varianz 3,22 und für Varianz gegen Kovarianz 1,67. Bei Toleranz 50 sind es 22,50, 10,98 und 2,05, bei Toleranz 75 sind es 56,84, 21,42 und 2,68.
+- Je niedriger die Arrow-Pratt-Risikoaversion, desto höher das relative Gewicht von Mittelwertfehlern gegenüber Varianz- und Kovarianzfehlern. Beim Logarithmus ist diese Risikoaversion 1 durch w.
+- Der Portfolioumschlag ist bei Mittelwertfehlern größer als bei Varianz- und Kovarianzfehlern, der Abstand ist aber viel kleiner als bei der Wertentwicklung (Chopra 1993).
+- In stetiger Zeit geht die Varianz als Sigma hoch 2 mal Gewicht hoch 2 in die Wachstumsgleichung ein: erwartete Log-Rendite gleich Erwartungswert minus halbe Varianz.
+- Eine zusammengesetzte Tail-Nutzenfunktion ist eine Funktion des erwarteten Logarithmus und der Varianz des Logarithmus und erzeugt eine Grenze der Art von Markowitz, die Williams (1936) vorgeschlagen hat. Das Kelly-Portfolio liegt nicht notwendig auf der gewöhnlichen Mittelwert-Varianz-Grenze (Thorp 1971).
+- Für die Umsetzung müssen alle Momente und Komomente der gemeinsamen Renditeverteilung der nächsten Periode geschätzt werden. Ein Weg ist die gemeinsame empirische Verteilung der letzten n Perioden.
+- Das Mittelwert-Varianz-Problem maximiert die Risikotoleranz mal (1 plus erwartete Rendite) minus die halbe Portfoliovarianz. Die Näherung an die Potenzfunktionen setzt die Risikotoleranz gleich 1 geteilt durch (1 minus den Potenzexponenten). Unter bestimmten Bedingungen gilt das in stetiger Zeit exakt (Merton 1973 und 1980).
+- Bei vierteljährlicher Revision nähert das Mittelwert-Varianz-Modell das exakte Potenzmodell sehr gut an (Grauer und Hakansson 1993). Bei jährlicher Revision haben Zusammensetzung und Rendite der risikoscheueren Potenzstrategien wenig Ähnlichkeit mit den Mittelwert-Varianz-Näherungen. Quadratische Näherungen sind noch schlechter.
+- Kallberg und Ziemba (1983) erhalten im quadratischen Fall bei kleineren Varianzen gute Näherungen für Horizonte bis zu einem Jahr.
+- In stetiger Zeit mit Diffusionen sind die optimalen Portfolios momentan mittelwert-varianz-effizient, weil bei kürzerem Handelsintervall die ersten beiden Momente dominieren (Samuelson 1970). Über ein festes Intervall sind die Auszahlungen durch die Aufzinsung meist lognormal.
+- Bei normalverteilten riskanten Renditen hält die wachstumsoptimale Lösung 100 Prozent risikofrei, die Kovarianzstruktur zieht sie also nicht in das riskante Asset. Bei ziemlich symmetrischen Renditen liegt das Portfolio dennoch meist nahe der Mittelwert-Varianz-Grenze.
+- Für einen kovarianzstationären normalen Logrenditeprozess ist die logarithmierte Momentenerzeugende im Grenzwert E[log Rp] mal θ plus (Summe aller Autokovarianzen) mal θ²/2.
+- Die Decay Rate ist dann (1/2) mal (E[log Rp] minus log r) zum Quadrat, geteilt durch die Summe der Autokovarianzen von Lag minus unendlich bis unendlich.
+- Diese Summe gleicht dem Grenzwert von Var[log(WT/W0)] geteilt durch T und heißt im Text die asymptotische Varianz.
+- Die Varianz der Partialsumme der Logrenditen ist T mal Cov0 plus die Summe (T minus r) mal (Cov r plus Cov minus r) über die Lags r = 1 bis T minus 1.
+- Im IID-Fall überlebt nur Cov0 = Var[log Rp], und die allgemeine Formel fällt auf (1/2) mal (E[log Rp] minus log r) zum Quadrat geteilt durch Var[log Rp] zurück.
+- Die Maximierung dieser Decay Rate belohnt eine hohe erwartete Wachstumsrate und eine niedrige asymptotische Varianz; das unterscheidet sie von Bielecki, Pliska und Sherris (2000), deren Kriterium näherungsweise die asymptotische erwartete Wachstumsrate abzüglich eines Vielfachen der asymptotischen Varianz ist.
+- Die Stichproben-Kovarianzmatrix der zehn Branchen ist invertierbar; das Tangentialportfolio der Sharpe Ratio entsteht, indem diese Inverse mit dem Vektor der mittleren Überschussrenditen multipliziert und das Ergebnis normiert wird.
+- Nach Chopra und Ziemba 1993 beeinflussen Fehler in Mittel, Varianz und Kovarianz die Anlageleistung ungefähr im Verhältnis 20 zu 2 zu 1.
+- Bei niedriger Risikoaversion, wie beim Logarithmus, wiegen Mittelfehler noch schwerer und können die Wirkung von Kovarianzfehlern um den Faktor 100 übersteigen.
+- Die Kovarianz verändert den optimalen Einsatzbruch wesentlich: bei zwei gleichen günstigen Münzen ist f* = m/(2(2c + m)), und die gemeinsame Verteilung legt c fest.
+- Die Varianz jeder der beiden Münzen ist 1 − m².
+- Bei Korrelation 1 beträgt f* je Münze m/2, bei Korrelation 0 beträgt es m/(1 + m²), bei der unteren Korrelation −(1 − m)/(1 + m) beträgt es 1/2.
+- Die Portfoliovarianz ist die quadratische Form aus Gewichtsvektor und Kovarianzmatrix der riskanten Titel.
+- Die optimalen Gewichte sind die Inverse der Kovarianzmatrix mal (M − R), und dafür muss die Determinante der Kovarianzmatrix ungleich null sein.
+- Ist die Kovarianzmatrix diagonal, also sind die Titel unkorreliert, gilt f_i* = (m_i − r)/s_i².
+- Für die genaue simultane Lösung genügt die Kovarianz nicht; g wird aus der gesamten gemeinsamen Verteilung gebaut.
+- Hätten BRKA und BRKB immer exakt das Preisverhältnis 30 zu 1, hätten sie dieselben Kovarianzen mit jedem anderen Titel, die Determinante wäre null und die Inverse existierte nicht.
+- In den Log-Monatsrenditen März 1992 bis Juni 1997 ist die Kovarianz Berkshire gegen BioTime negativ; die monatlichen Standardabweichungen sind 0,0582 und 0,2237.
 
 ## Funktionsweise
 
@@ -296,6 +358,11 @@ aktualisiert: 2026-12-13
 - Bei unverbundenen Aktien ist die Kovarianz null, und die Spread-Varianz reduziert sich auf V[A] plus V[B].
 - Negative Kovarianz vergrößert die Spread-Varianz über beide Einzelvarianzen hinaus.
 - Bei A gleich minus B wird aus minus 2 V[A, minus A] ein Zuschlag von 2 V[A, A], sodass die Spread-Varianz 4 V[A] ist.
+- V ist die n-mal-n-Kovarianzmatrix der riskanten Assets, V_AL der Vektor der Kovarianzen der n Assets mit den Liabilities und V_AY der Vektor der Kovarianzen mit der Zustandsvariable.
+- Es gilt σ_A² gleich w′ V w, σ_AL gleich w′ V_AL und σ_AY gleich w′ V_AY.
+- Die erwartete Asset-Rendite ist μ_A gleich w′(m_A minus r e) plus r, und die Asset-Varianz folgt aus den momentanen Korrelationen über σ_ij gleich σ_i σ_j ρ_ij.
+- Der Zustandshidge maximiert w′ V_AY unter der Nebenbedingung w′ V w gleich σ_A²; die zweite Ableitung ist genau dann negativ, wenn V positiv definit ist.
+- Multipliziert man die Anteile des Asset-Portfolios mit dem Regressionskoeffizienten β_AY, erhält man die Anteile des Hedge-Portfolios.
 
 ## Voraussetzungen
 

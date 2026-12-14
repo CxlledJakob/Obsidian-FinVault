@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Stationarität
@@ -44,6 +44,8 @@ aktualisiert: 2026-12-13
 - Bilden die Risikofaktoränderungen eine stationäre Zeitreihe mit stationärer Verteilung, ist die Verteilung der Reihe gegenüber Zeitverschiebungen invariant.
 - Strenge Stationarität bedeutet, dass (Xt1, …, Xtn) für alle Zeitpunkte, alle Verschiebungen k und alle n dieselbe Verteilung hat wie die um k verschobene Auswahl; Kovarianzstationarität, auch schwache oder Stationarität zweiter Ordnung, bedeutet konstante erste und zweite Momente, also konstantes µ und eine nur vom Lag abhängende Autokovarianz.
 - Eine Zeitreihe ist stationär, wenn sie sich nie immer weiter von ihrem Anfangswert entfernt. Technisch ist sie integriert von der Ordnung null, I(0), nach Alexander 2001.
+- Ein Prozess ist stationär, wenn für jedes m und jede messbare Funktion die Verteilung der aus m+1 aufeinanderfolgenden Werten gebildeten Größe nicht von der Zeit abhängt. Alle wahrscheinlichkeitstheoretischen Eigenschaften sind dann zeitlich invariant.
+- Ein Markt heißt stationär, wenn der Zustandsprozess stationär ist und die Preise nicht explizit von der Zeit abhängen, also Pt = p(st). Zusätzlich werden Ergodizität und ein endlicher Erwartungswert von |ln pk| für jedes Asset vorausgesetzt.
 
 ## Kernaussagen
 
@@ -317,6 +319,61 @@ aktualisiert: 2026-12-13
 - Der beobachtete Anteil reversionärer Bewegungen der lokal lagebereinigten AA-Reihe liegt zwischen 55 und 65 Prozent, bei 10 Börsentagen und Median bei 58 Prozent.
 - Die lokale Medianbereinigung ist ein pragmatisches Verfahren, das 75-Prozent-Resultat auf echte, nichtstationäre Reihen anzuwenden.
 - Nichtstationarität wird hier als inhomogene Varianz gefasst: dieselbe Verteilungsfamilie, die Mitglieder nur durch die Varianz unterschieden, die Ziehungen weiterhin unabhängig. Die realisierte Varianzfolge bestimmt, was sich über die Reihe sagen lässt.
+- Im stationären Modell sind Zins, Renditeverteilungen, Geduld, Anlagemenge und Nichtkapitaleinkommen über die Perioden dieselben, und die Renditen sind zeitlich unabhängig. Die Lösung der Funktionalgleichung ist dann zeitlos.
+- Im nichtstationären Modell dürfen Geduldfaktor, Zahl der Anlagen, Leerverkaufsmenge, Renditen, Zins und Nichtkapitaleinkommen von Periode zu Periode wechseln. Die Lösung bleibt qualitativ dieselbe wie im stationären Fall.
+- Bei endlichem Horizont muss auch im stationären Modell jeder Wert zeitindiziert werden, weil der Endnutzen am Horizont null gesetzt wird. Qualitativ bleibt die Lösung gleich, außer dass die Konsumquote mit der Zeit steigt, am Ende 1 ist und dann nichts mehr investiert wird. Eine Lösung existiert auch für Modell I.
+- Bis zum Abschnitt über serielle Korrelation werden die Periodenrenditen als stochastisch unabhängig behandelt, bei stochastisch konstanten Skalenerträgen, vollständiger Liquidität und Teilbarkeit, ohne Transaktionskosten, Entnahmen, Kapitaleinlagen und Steuern.
+- Serielle Abhängigkeit wird als Markov-Kette von Wirtschaftszuständen gefasst, deren zustandsbedingte Verteilungen über die Perioden unabhängig sind. Ein einziger Zustand je Periode ist gleichbedeutend mit statistischer Unabhängigkeit der Renditen.
+- Ist der Markt stationär ergodisch, ist die maximale Kapitalwachstumsrate fast sicher eine Konstante und gleich der maximalen erwarteten Logrendite bedingt auf die unendliche Vergangenheit.
+- Log-optimale Politiken, die zur Zeit n nur die n-Vergangenheit verwenden, liegen in der asymptotischen Wachstumsrate zwischen Politiken mit fester k-Vergangenheit und Politiken mit unendlicher Vergangenheit. Die Lücke schließt sich, wenn k gegen unendlich geht.
+- Die Informationsfelder der Vergangenheit wachsen auf die σ-Algebra der unendlichen Vergangenheit. Jeder Häufungspunkt der zur t-Vergangenheit log-optimalen Portfolios ist log-optimal gegeben diese Grenz-σ-Algebra, und die maximale erwartete Logrendite steigt monoton gegen den zugehörigen Grenzwert.
+- Die asymptotische Gleichverteilung besagt, dass (1/n) ln des log-optimalen Vermögens gegen das maximale erwartete Logvermögen bedingt auf die unendliche Vergangenheit konvergiert.
+- Ein stationärer Markt ist eine Mischung stationär ergodischer Moden. Keine endliche Zahl von Beobachtungen identifiziert den zufälligen Modus exakt. Die unendliche Vergangenheit legt ihn eindeutig fest, und das dazugehörige log-optimale Portfolio ist genau auf diesen Modus zugeschnitten.
+- Für einen stationären, nicht notwendig ergodischen Markt konvergiert (1/n) log S_n* fast sicher gegen E{log(b_∞*′X_0) | J}, J die invariante σ-Algebra. Die Rate ist dieselbe, als wäre der Modus von Anfang an bekannt.
+- Asymptotisch mittelstationär heißt ein dynamisches System, wenn die Cesàro-Mittel n^{−1} Σ P(T^t F) für jedes Ereignis F konvergieren. Der Limes definiert eine stationäre Verteilung, die mit der Ausgangsverteilung auf der invarianten σ-Algebra übereinstimmt.
+- Für einen asymptotisch mittelstationären Markt gilt dieselbe fast sichere Wachstumsrate, wenn das Portfolio zur unendlichen Vergangenheit unter dem stationären Mittel log-optimal ist und n^{−1} log S_{k_n}* fast sicher gegen 0 geht für eine Folge k_n → ∞ mit k_n/n → 0. Der Anleger darf vor dem asymptotischen Regime nicht ruiniert sein.
+- Ist der Markt stationär ergodisch von endlicher Markov-Ordnung, folgt die Gleichverteilungseigenschaft direkt aus dem Ergodensatz. Der allgemeine Fall wird durch ein Sandwichargument auf den Ergodensatz zurückgeführt: k-Vergangenheit, tatsächliche Vergangenheit und unendliche Vergangenheit schließen sich für k → ∞.
+- Dempster, Evstigneev und Schenk-Hoppe (2009) setzen voraus, dass die periodenweisen Renditen der Assets stationär sind.
+- Unter dieser Annahme erzeugt Fixed-Mix-Rebalancing Vermögenswachstum aus der Volatilität, auch wenn die Mittel nicht strikt positiv sind; Wachstum bei Mittelwert null wird als Beispiel diskutiert.
+- Das Wachstum bleibt bei hinreichend kleinen Transaktionskosten erhalten. Höhere Volatilität erzeugt jedoch nicht allgemein eine höhere induzierte Wachstumsrate.
+- Die allgemeinen Resultate über Fixed-Mix-Strategien setzen voraus, dass die Märkte ein gewisses Maß an Stationarität entweder der relativen Preise oder der Renditen aufweisen.
+- Diese Stationaritätsannahme ist in der Finanztheorie weit akzeptiert und die Grundlage praktischer Anlageempfehlungen.
+- Sie lässt erwartetes exponentielles Preiswachstum und Mean-Reversion zu, außerdem Volatilitätscluster und sehr allgemeine zeitliche Abhängigkeit, einschließlich langer Gedächtniseffekte der Renditen.
+- Die Stationarität der Renditen ist ein hervorstechendes Merkmal des binomialen Assetpreis-Modells von Cox, Ross und Rubinstein.
+- Ist der Prozess stationär und der Erwartungswert des Betrags von φ endlich, konvergieren die zeitlichen Mittel fast sicher nach dem Ergodensatz von Birkhoff. Ist jeder solche Grenzwert nichtzufällig, heißt der Prozess ergodisch, und der Grenzwert ist fast sicher der zeitunabhängige Erwartungswert.
+- Die Stationarität der Renditen ist in der Finanzierungstheorie weithin akzeptiert. Sie erlaubt erwartetes exponentielles Preiswachstum, Mean Reversion, Volatilitätscluster und sehr allgemeine zeitliche Abhängigkeit einschließlich langer Erinnerung und ist ein Merkmal des Binomialmodells von Cox, Ross und Rubinstein.
+- Bei stationären Preisen ist die Wachstumsrate jedes Preises null. Oft realistischer ist nur die Stationarität der relativen Preise: Ein Preisindex ξt mal einem stationären normierten Preis trennt den Trend von den trendbereinigten Preisen.
+- Der Renditeprozess wird als stationär und ergodisch mit endlichem E|ln R^k| angenommen. Brownsche Bewegung und Random Walk sind nicht stationär. Unabhängige Renditen, also ein geometrischer Random Walk, sind eine stärkere Annahme als Stationarität und tragen die Theorie von Black, Scholes und Merton.
+- Ein stationärer Prozess wird als Gegensatz zu einem Martingal beschrieben. Bei stationären Preisen gibt es eine Rückkehr zum Median; bei stationären Renditen wäre die entsprechende Deutung billig oder teuer der Fehlschluss des Spielers.
+- Nimmt der Preisvektor der riskanten Assets nur endlich viele Werte an, existiert in dem reibungsfreien stationären Markt mit einem risikolosen Asset zum konstanten Preis 1 und ohne Portfoliobeschränkungen über einen endlichen Horizont eine Arbitrage. Ist die Verteilung stetig, gibt es keine Arbitrage.
+- Die Wachstumsresultate für Fixed-Mix gelten in Märkten, in denen Preise oder Renditen stationär und ergodisch sind, sofern etwas Volatilität vorhanden ist. Wie viel Stationarität reale Märkte aufweisen, bleibt offen.
+- Für isoelastische Periodennutzen gibt es eine stationäre optimale Politik: In jeder Periode wird ein fester Anteil des aktuellen Vermögens investiert, unabhängig vom Vermögensstand und von den Konsum-Spar-Entscheidungen.
+- Bei logarithmischem Nutzen sind Sparen und Portfolioauswahl getrennt. Die Portfolioentscheidung hängt nicht vom Sparproblem ab.
+- Im Samuelson-Modell werden die Renditen zu verschiedenen Zeitpunkten gewöhnlich als unabhängig angenommen, sodass die gemeinsame Verteilung das Produkt der Einperiodenverteilungen ist.
+- Bei stationären Renditen und stationären Politiken geht das Vermögen gegen null, wenn der erwartete Logarithmus der Bruttorendite negativ ist, und gegen unendlich, wenn er positiv ist. Dieselbe Vorzeichenregel für die durchschnittliche Log-Rendite gilt unter milden Bedingungen auch über das Gesetz der großen Zahlen.
+- Die Renditeverteilungen dürfen nichtstationär sein. Sie werden als von Periode zu Periode unabhängig oder als Markov-Prozess angenommen. Algoet und Cover (1988) zeigen, dass die Grundeigenschaften der wachstumsoptimalen Strategie unter beliebigen Renditeprozessen erhalten bleiben.
+- Myopie gilt nicht nur bei nichtstationären unabhängigen Renditen, sondern auch wenn die Renditen einem Markov-Prozess folgen. Künftige Renditestrukturen beeinflussen die aktuelle Entscheidung dann nicht.
+- Die Konvergenz der induzierten Nutzenfunktion auf die Potenzfamilie wird für unabhängige, aber nichtstationäre Renditen gezeigt und unter zusätzlicher Stationarität verschärft (Hakansson 1974).
+- Luenberger setzt für die Präferenzbegründung unabhängige, nichtnegative, identisch verteilte Renditen voraus und betrachtet unendliche Vermögensfolgen nach einer einmaligen Anfangsausstattung ohne weitere Ein- oder Auszahlungen.
+- Die Anlageumgebung gilt als stationär, wenn in jeder Periode dieselbe feste Menge von Anlagemöglichkeiten verfügbar ist und die Renditen über die Perioden unabhängig und identisch verteilt sind; Abhängigkeit zwischen den verschiedenen Anlagen innerhalb einer Periode ist zugelassen.
+- Die Renditevektoren Zk sind unabhängig, identisch verteilt, nichtnegativ und nach oben beschränkt; die daraus erzeugten Einperiodenrenditen Xk sind ebenfalls unabhängig, identisch verteilt und nichtnegativ.
+- Die Tail-Eigenschaft verlangt, dass die Präferenz nur vom Schwanz der Vermögensfolge abhängt: Zwei Folgen, die sich nur in endlich vielen Gliedern unterscheiden, werden gleich eingeordnet, weil nur das langfristige Verhalten zählt.
+- Nach dem Null-Eins-Gesetz von Hewitt-Savage hat jedes messbare Schwanzereignis auf dem unabhängigen Prozess der Renditepaare die Wahrscheinlichkeit 0 oder 1.
+- Deshalb lässt sich die Präferenz auf stochastische Vermögensprozesse durch fast sichere Gleichheit fortsetzen, und die Beziehung bleibt vollständig, reflexiv und transitiv.
+- log Xk hat unter den Annahmen endliche erste und zweite Momente.
+- Die exakte Decay Rate für normale Logrenditen wird für einen kovarianzstationären Prozess mit absolut summierbaren Autokovarianzen hergeleitet.
+- Ist der Logrenditeprozess im Mittel ergodisch, konvergiert der zeitliche Mittelwert der Log-Bruttorendite gegen E[log Rp].
+- Der nichtparametrische Schätzer in Abschnitt 3 setzt zusätzlich identisch und unabhängig verteilte Logrenditen mit unbekannter Verteilung voraus.
+- Der Satz von Gartner-Ellis wird unter der Annahme angewendet, dass der Grenzwert der zeitgemittelten logarithmierten Momentenerzeugenden für jedes θ existiert, gegebenenfalls als plus unendlich, und an jeder Stelle mit endlichem Grenzwert differenzierbar ist.
+- Diese Annahmen schließen stabile Lévy-Prozesse mit charakteristischem Exponenten kleiner als 2 und unendlicher Varianz aus.
+- Bei IID-Renditen und Samuelsons CRRA-Potenznutzen des Konsums hängen die optimalen Gewichte nicht von der Länge des Horizonts ab.
+- Die empirischen Schätzungen der Decay Rate setzen identisch und unabhängig verteilte Renditen voraus.
+- Serielle Korrelation der Logrenditen von Aktienportfolios ist der vorhandenen Evidenz nach niedrig, sodass der IID-Schätzer daran wenig verliert.
+- GARCH-Effekte bedeuten dagegen, dass die bedingte Varianz nicht konstant ist, und motivieren Schätzer der Decay Rate unter anderen Prozessannahmen als IID.
+- Für den Satz von Gartner-Ellis muss der Grenzwert der zeitgemittelten logarithmierten Momentenerzeugenden für jedes θ existieren, unendlich eingeschlossen, und an allen endlichen Stellen differenzierbar sein; das gilt für viele abhängige Prozesse.
+- Gesetze der großen Zahlen für den Binomialprozess und für realistischere Prozesse liefern die Konvergenz des mittleren Logarithmus gegen seinen Erwartungswert; nicht-IID-ergodische Prozesse haben ebenfalls solche Zeitmittel.
+- Das Prognosemodell unterstellt keinen stationären Prozess; Risikoprämie sowie Volatilität und Korrelation durchlaufen Schübe hoher Turbulenz, wie 2008 und in früheren Episoden.
+- Viele Portfoliomodelle halten die Korrelation von Aktien und langlaufenden Staatsanleihen konstant, obwohl sie in scharfen Abschwüngen das Vorzeichen wechselt.
 
 ## Funktionsweise
 
@@ -362,6 +419,9 @@ aktualisiert: 2026-12-13
 - Für Assetrenditen wird der gemeinsame Faktor ft als m-dimensionaler stationärer Prozess angesetzt, mit Erwartungswert μf und Kovarianzmatrix Σf.
 - Die Stichprobenkovarianz und die Stichprobenkorrelation des Renditevektors sind unter Regularitätsbedingungen konsistent, wenn die Renditen schwach stationär sind und die Daten aus rt für t = 1 bis T bestehen.
 - Das statistische Faktormodell setzt voraus, dass die Renditereihe rt schwach stationär ist, mit Mittelwert µ und Kovarianzmatrix Σr.
+- Die Informationsfelder müssen monoton wachsen. Information über die Vergangenheit darf nicht gelöscht werden, und nach Verschiebung auf eine gemeinsame Referenzperiode müssen spätere Anleger einen Informationsvorteil haben. Die Geschichte der skalierten Renditen muss in dem jeweiligen Informationsfeld enthalten sein.
+- Die empirische Verteilung der letzten n Perioden erzeugt nichtstationäre Szenarien der möglichen Ausgänge und kann mit Stein-Schätzern oder einem Inflationsadapter verändert werden.
+- Im Konsummodell mit geschlossener Lösung werden Zinsen und Arbeitseinkommen als deterministisch angenommen. Sind Einkommensströme, Zahlungsverpflichtungen und Zinsen stochastisch, gibt es in der Regel keine geschlossene Lösung.
 
 ## Anwendung im Trading
 

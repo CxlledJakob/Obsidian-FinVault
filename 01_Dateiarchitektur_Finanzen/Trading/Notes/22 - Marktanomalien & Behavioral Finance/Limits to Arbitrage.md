@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Limits to Arbitrage
@@ -235,6 +235,22 @@ aktualisiert: 2026-12-13
 - Kurse und Renditen werden nicht durch eine genaue mathematische Berechnung des erwarteten Risikos bestimmt, sondern hängen von der Beliebtheit der Emission ab (S. 164). Die anscheinende Fehlbewertung ist damit kein Rechenergebnis, das sich mechanisch ausnutzen ließe.
 - Leon Levy riet Anfängern anzunehmen, dieselben Entscheidungen würden gleichzeitig in Hunderten von Büros im ganzen Land getroffen. Technische Fortschritte und die Demokratisierung der Finanzen machen den Markt wohl effizienter als 1940, als Kurse nicht sofort über Terminal oder Internet zu verfolgen waren und nicht Tausende von Fachleuten den ganzen Tag um Schnäppchen konkurrierten.
 - Graham sagte 1976, angesichts der enormen Forschung bezweifle er, dass ausführliche Studien unterbewerteter Papiere in den meisten Fällen noch genug überlegene Auswahl erzeugten, um ihre Kosten zu rechtfertigen. Er fürchtete, seine Arbeit habe sich selbst überflüssig gemacht. Kenneth Fisher merkt an, diese Hinwendung zum effizienten Markt sei gerade vor den Computer-Rücktests gekommen, die diese Theorie durchlöcherten.
+- Hausch et al. (1981) weisen Anomalien im Place- und Show-Markt nach. An einem durchschnittlichen Tag gibt es auf Thoroughbred-Bahnen etwa zwei bis vier profitable Wetten mit einer Edge von 10 Prozent oder mehr.
+- Die profitablen Place- und Show-Wetten entstehen, weil das Publikum hochwahrscheinliche kleine Auszahlungen meidet und den Wert der Wetten nicht richtig bewertet. In einem Rennen mit zehn Pferden gibt es 72 mögliche Show-Zielankünfte, jede mit eigener Auszahlung und Chance.
+- Beim Lotto bleibt trotz Edge aus unbeliebten Zahlen und großem Carryover das Ausnutzen begrenzt: Rückkehr zum Mittel und Gambler's Ruin, sehr kleine Kelly-Einsätze und mittlere Zielzeiten von Millionen Jahren.
+- Beim Turn-of-the-Year-Spread liegen die Futures-Kosten unter einem Zehntel des Korbs. Die Basis kann dennoch hochgeboten werden, wenn wenige Teilnehmer den Handel lernen: der Gewinn vom 15. Dezember bis Tag minus 1 lag 1985 bei 1,05 und 1986 bei 3,15 Punkten gegen ein Mittel von 0,57.
+- Es kann sein, dass die Ineffizienz der Place- und Show-Pools nicht für zusätzliche Nutzer desselben Systems reicht.
+- Thrall zeigt für Sieg-Wetten mit linearem Nutzen: Kennt jeder neue Investor alle früheren Einsätze, werden positive Gewinne geteilt und gehen im Grenzwert gegen null; für das vorliegende Modell ist ein ähnliches Ergebnis wahrscheinlich.
+- Mit wachsender Nutzerzahl tendieren die Place- und Show-Märkte zur Effizienz.
+- α gleich 1,02 ist die Schwelle, bei der die erwartete Rendite die Gewinnschwelle erreicht, und α gleich 1,06 liefert etwa 5 bis 6 Prozent.
+- Bei niedrigerem Track Take kann mehr Kapital gesetzt werden, bevor der Erwartungswert je Dollar auf die Schwelle fällt, bei höherem Take weniger.
+- In England ist die Mindest-Place-Auszahlung 1 Pfund je 1 Pfund Einsatz; sobald der Place-Anteil eines Pferdes Qp geteilt durch die Zahl der Geldplätze erreicht, lohnt weiteres Setzen auf dieses Pferd nicht mehr.
+- Bei acht bis fünfzehn Startern und Qp etwa 0,735 liegt diese Grenze bei 24,5 Prozent des Place-Pools.
+- Diese Teilungsregel begünstigt länger bepreiste Pferde auf Kosten der Favoriten.
+- Der Place-Take liegt 5 Prozentpunkte über dem Sieg-Take, und die Takes sind deutlich höher als in Nordamerika; offen bleibt, wie oft bei diesem Take noch profitable Dr.-Z-Wetten existieren.
+- Hausch, Lo und Ziemba 1994 finden in England höhere Renditen in den niedrigeren Quotenbereichen und niedrigere Renditen in den höheren, also eine Favorite-Longshot-Verzerrung.
+- Am Beispiel Sunny's Halo ist α gleich 1,02 die Breakeven-Schwelle und α gleich 1,06 eine Rendite von etwa 5 bis 6 Prozent.
+- Bis der Erwartungswert je Dollar auf 1,10, 1,06 und 1,02 fällt, können auf diese Show-Wette noch 19.323, 41.175 und 68.409 Dollar gesetzt werden.
 
 ## Funktionsweise
 
@@ -339,6 +355,8 @@ aktualisiert: 2026-12-13
 - Wer 900 Aktien leiht und zu 68 Dollar leerverkauft, nimmt 61.200 Dollar ein und liefert die geliehenen Stücke. Der Käufer wird Eigentümer, gleich ob long oder short verkauft wurde. Die Brokerfirma behält die 61.200 Dollar als Sicherheit für die Rückgabe, zahlt dem Leerverkäufer Zinsen darauf, weil ihm der Erlös theoretisch gehört, und der Leerverkäufer muss die während der Leerverkaufszeit anfallenden Dividenden an die Firma zahlen.
 - Bei Aktie 67,00 Dollar, acht Monaten, erwarteter Dividende 0,66 und vollem Zins von 6 Prozent ist der Forward 69,02. Notiert er bei 68,75 und besitzt der Händler die Aktie, bringt Kauf des Forwards und Verkauf der Aktie 69,02 minus 68,75, also 0,27 Gewinn.
 - Muss derselbe Händler leerverkaufen und behält der Verleiher 2 Prozent Leihekosten ein, erhält er nur den Short-Satz von 4 Prozent. Der Forward wird 67,00 mal (1 plus 0,04 mal 8/12) minus 0,66, also 68,13. Der Leerverkauf verliert 68,13 minus 68,75, also 0,62. Wer die Aktie nicht besitzt, verdient nur, wenn der Forward unter 68,13 oder über 69,02 liegt. Dazwischen ist keine Arbitrage möglich.
+- Bei Sunny's Halo sind 1.757 Systemwetter mit je 200 Dollar Vermögen nötig, um den Erwartungswert je Dollar auf 1,10 zu senken, 623 mit je 500 Dollar, 372 mit je 1.000 Dollar und 201 mit je 2.000 Dollar.
+- Für die Schwelle 1,02 lauten dieselben Anzahlen 6.219, 2.207, 1.316 und 713, und die zugehörigen Gesamtbeträge, die noch gesetzt werden können, sind 19.323 Dollar bis 1,10, 41.175 Dollar bis 1,06 und 68.409 Dollar bis 1,02.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Szenarioanalyse
@@ -115,6 +115,20 @@ aktualisiert: 2026-12-13
 - Ist das Stop-Niveau gesetzt, wird durchgespielt, wie man sich in diesem Worst Case fühlen und reagieren würde.
 - Am wichtigsten ist, den nächsten Handlungsschritt festzulegen, einschließlich eines möglichen nächsten Trades. Resilientes Verhalten wird mental geprobt, bis die Rolle mehr zum Eigenen wird.
 - Je klarer die Marktsicht ist und je genauer die Handlungen unter verschiedenen Szenarien samt den Begründungen der Trades kartiert sind, desto leichter fällt das Handeln nach dem eigenen Urteil und das Sehen des eigenen Fortschritts.
+- Wachstum und Sicherheit hängen von Startvermögen, Renditeverteilung und Anspruchsniveau ab. Diese Inputs werden variiert, um die Entscheidungsregel unter verschiedenen Szenarien zu sehen. Sind die Inputs weich, braucht es viele unterschiedliche Szenarien.
+- Eine feste Strategie wird nicht als für immer bindend verstanden. Bleiben die Inputs konstant, lassen sich die Ergebnisse vorhersagen. Da die Inputs sich ändern, werden Strategie und Maße mit neuen Daten fortlaufend neu berechnet.
+- Für das Lotto werden zwei realistische Fälle gerechnet. Fall A ist ein mittlerer Carryover mit recht unbeliebten Zahlen, etwa jede fünfte bis zehnte Ziehung. Fall B ist ein sehr großer Carryover mit den unbeliebtesten Zahlen, etwa jede zwanzigste Ziehung oder seltener.
+- Die probabilistische Nebenbedingung wird disjunktiv geschrieben. Das äußere Problem wählt eine optimale Menge von Szenarien, das innere Problem sucht zu dieser Menge die optimalen Anlagen. Das mehrperiodige innere Problem zerfällt in eine Folge bedingter Einperiodenprobleme.
+- Mit der VaR-Schranke werden Ausgänge in kritische und nichtkritische geteilt. Zulässige Strategien halten den Anteil der kritischen Ausgänge klein.
+- Die Verteilungen werden durch ein Gitter mit gleicher Masse je Rechteck diskretisiert. Im Beispiel entstehen bei drei Perioden 64 Szenarien mit Wahrscheinlichkeit 1/64.
+- Die optimale Szenarienmenge wird durch Rückwärtselimination bestimmt. Ist k die größte ganze Zahl mit k geteilt durch die Zahl der Szenarien höchstens α, werden höchstens k Szenarienrestriktionen gestrichen.
+- Die Heuristik streicht in jeder Stufe die aktive Restriktion, deren Wegfall den höchsten erwarteten Logarithmus liefert. Sie löst höchstens eine lineare Zahl von Problemen statt des vollen Baums und ist exakt, wenn je Stufe höchstens eine Restriktion aktiv ist. Im Beispiel war das der Fall, die Lösung ist daher optimal.
+- Für eine feste Szenarienmenge konvergiert die Lösung des diskreten inneren Problems gegen die des stetigen, mit Fehlergrenzen in n nach Pflug (1999).
+- Schwarze Schwäne lassen sich mit einem szenariobasierten stochastischen Programm abbilden: Ein Extremereignis wird über seine Folgen aufgenommen, ohne die Art des Ereignisses zu benennen. Die Anwendung auf den Siemens-Austria-Pensionsfonds steht bei Geyer und Ziemba (2008).
+- Die Korrelationen ändern sich, wenn die Szenarienmengen von normalen Verhältnissen über volatile Verhältnisse zu Crash-Szenarien übergehen, die die schwarzen Schwäne enthalten. Auf Kelly-Wetten angewendet senkt das den Einsatz.
+- Die Kelly-Simulationen von MacLean, Thorp, Zhao und Ziemba (2010) zeigen die Verteilung des Endvermögens einschließlich sehr großer Gewinne und sehr großer Verluste und den Zeitanteil, in dem sie auftreten. Die Horizonte der drei Experimente liegen bei 40 bis 700 Perioden.
+- Eine Folge schlechter Szenarien kann das Endvermögen weitgehend vernichten, unabhängig davon, wie günstig die Anlagen sind und wie lang der endliche Horizont ist.
+- Die Rechnungen zeigen Mittelwert-Varianz-Tradeoffs gegen den Kelly-Bruchteil sowie Minimum und Maximum des Vermögens gegen den Kelly-Bruchteil.
 
 ## Funktionsweise
 
@@ -153,9 +167,17 @@ aktualisiert: 2026-12-13
 - Henry Carstens' erstes Prognosetool auf www.verticalsolutions.com/tools.html zeigt mit den eigenen Handelsdaten, wie der Renditepfad sich ändert, wenn die Volatilität sich ändert, sei es durch den Markt oder durch mehr Risiko in jedem Trade, und wie viel Drawdown zu einem Volatilitätsniveau gehört.
 - Das zweite Tool nimmt die durchschnittliche Größe des Gewinntrades, das Verhältnis der Zahl der Gewinn- zu den Verlusttrades und das Verhältnis der Größe der durchschnittlichen Gewinner zu den Verlierern; viele Läufe zeigen eine Vielfalt plausibler Renditesätze, die erwartbaren Läufe nach oben und unten und die erwartbaren Renditen über 100 Trades.
 - Die Parameter zu verändern simuliert schrumpfende durchschnittliche Gewinntrades, etwa in langsamen Märkten, eine sinkende Quote von Gewinn- zu Verlusttrades, etwa wegen fehgelesener Märkte, und ein schlechteres Größenverhältnis, wenn Verlierer zu lange gehalten oder Gewinner zu kurz abgeschnitten werden.
+- Schwarze Schwäne lassen sich in einem szenariobasierten stochastischen Programm abbilden: Man nimmt die Möglichkeit eines Ereignisses an, gibt seine Folgen an und nicht, welches Ereignis es ist, und nimmt diese Extremszenarien in die nichtlineare Optimierung der Kelly-Gewichte auf. Die negativen Ereignisse senken den Kelly-Bruch.
+- Geyer und Ziemba 2008 wenden das auf den Pensionsfonds Siemens Österreich an. Die Korrelationen ändern sich, wenn die Szenarienmenge von normalen Bedingungen über volatile Lagen zum Crash geht, und der Crash enthält die schwarzen Schwäne. Weitere Anwendungen stehen bei Ziemba 2003.
+- Liegt das wahre Szenario unter der verwendeten Untergrenze, ist der aus den Szenarien berechnete Bruch zu hoch und bringt mehr Risiko bei weniger Rendite.
+- Zum Zeitpunkt t werden die Unsicherheiten durch eine Menge stochastischer Szenarien beschrieben; die Renditen der nächsten fünf Tage hängen von der jüngeren Volatilität, den jüngeren Momentum-Renditen und der aktuellen Risikoprämie ab.
+- Nach der Regime-Schätzung wird je Regime eine Teilmenge in sich stimmiger Szenarien gebildet; bei drei Regimes sind das S1, S2 und S3 mit Wahrscheinlichkeiten π1, π2 und π3, und die Anzahl der Szenarien bildet die relativen Wahrscheinlichkeiten ab.
+- Das Wachstumsmodell maximiert den erwarteten Nutzen des Endvermögens über diese Szenarien.
+- Im zeitdiskreten Modell wird unterstellt, dass der Horizont kurz genug ist, damit Zwischenänderungen der Renditen das Vermögen nicht stark verschieben.
 
 ## Voraussetzungen
 
+- Das Ausgangsmodell ignoriert Transaktionskosten, ist ein statisches Einperiodenmodell, lässt Cashflows aus, betrachtet nur Assets ohne Liabilities oder Ziele und ist long-only.
 
 ## Anwendung im Trading
 
@@ -196,6 +218,7 @@ aktualisiert: 2026-12-13
 - Szenariomaße sind sehr nützlich für Portfolios mit einer relativ kleinen Menge von Risikofaktoren und ergänzen Maße, die auf Statistiken der Verlustverteilung beruhen.
 - Das Hauptproblem ist, eine geeignete Menge von Szenarien und Gewichten zu bestimmen; der Vergleich von Portfolios, die von verschiedenen Risikofaktoren betroffen sind, ist schwierig.
 - Risikomaße auf der Verlustverteilung sollen durch Information aus hypothetischen Szenarien ergänzt werden.
+- Bei Grauer und Hakansson beruhen die gemeinsamen Wahrscheinlichkeitsschätzungen nur auf den jüngsten 5 bis 10 Jahren.
 
 ## Beispiele
 
@@ -281,6 +304,7 @@ aktualisiert: 2026-12-13
 - Die Chicago Mercantile Exchange bestimmt die Initial Margin eines einfachen Portfolios aus einem Future sowie Call- und Put-Optionen darauf über sechzehn Szenarien.
 - Die ersten vierzehn Szenarien bestehen aus einer Auf- oder Abwärtsbewegung der Volatilität, kombiniert mit keiner Bewegung oder einer Auf- oder Abwärtsbewegung des Futures-Preises um ein Drittel, zwei Drittel oder drei Drittel einer vorgegebenen Spanne; ihre Gewichte sind eins.
 - Zwei zusätzliche extreme Szenarien haben die Gewichte 0,35; die von der Börse als Margin verlangte Kapitalmenge wird als das Maximum der gewichteten Szenarioverluste berechnet.
+- Pabrai listet Worst-Case-Szenarien und Auszahlungen über 24 Monate für Stewart Enterprises: Wahrscheinlichkeit 0,80 mit Rendite über 100 Prozent, 0,19 mit Rendite über 0, 0,01 mit Rendite minus 100 Prozent. Einsetzen der Untergrenzen in die erwartete Log-Wachstumsrate ergibt den konservativen Kelly-Bruch 0,975.
 
 ## Unterschiedliche Quellenpositionen
 

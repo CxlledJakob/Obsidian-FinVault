@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Position Sizing
@@ -146,6 +146,183 @@ aktualisiert: 2026-12-13
 - Ray Barros erhöht die Größe, wenn übernormale Gewinne daher kommen, dass die Marktbedingungen zu seinem Plan passen, und sichert vorher die Disziplin vor dem nächsten Trade.
 - Passen die Bedingungen nicht zum Plan, kürzt er die Größe oder pausiert; ist die Ausführung im Ebb, senkt er das Risiko, im Flow handelt er aggressiver.
 - Der größte Teil des Risikos soll auf das gelegt werden, was man am besten handelt; Trades außerhalb dieses Kerns bekommen weniger Risiko.
+- Thorp nutzte den Kelly-Ansatz, um Einsätze in günstigen Situationen zu bemessen. Das stellte er im Januar 1961 der American Mathematical Society vor, zusammen mit seiner Entdeckung der Blackjack-Kartenzählung; der Ausdruck stand in einem Abstract von 1960, aus dem später Fortune's Formula wurde.
+- Fractional Kelly und full Kelly werden über den Gegensatz von Risiko und Ertrag unterschieden. Hinzu kommt Kelly unter der Nebenbedingung, die Unterperformance gegenüber einem Benchmark oder einem gewünschten Vermögenspfad zu minimieren.
+- Bei Bernoulli-Versuchen ist die Positionsgröße der feste Vermögensanteil f. Nach M Gewinnen und N − M Verlusten beträgt das Vermögen (1+f) hoch M mal (1−f) hoch (N−M) mal das Anfangsvermögen.
+- Der optimale Anteil ist f* = p − q, sofern die Gewinnwahrscheinlichkeit p mindestens so groß ist wie die Verlustwahrscheinlichkeit q und q positiv ist. Ohne Edge ist die Position null.
+- Bei Gewinnauszahlung +B und Verlust 1 ist der optimale Anteil (Bp − q)/B, der Edge geteilt durch die Quote.
+- Breiman (1961): Die feste Anteilsstrategie, die den Erwartungswert von log des Vermögens maximiert, hängt bei festem Chancenraum nicht von der Periodenzahl ab.
+- Auf dem rauschfreien Kanal setzt der Spieler sein ganzes Kapital, weil er sicher gewinnt. Mit Fehlerwahrscheinlichkeit p und Trefferwahrscheinlichkeit q setzt er den Anteil f mit (1+f) = 2q und (1−f) = 2p.
+- Der optimale Anteil a(s|r) auf Ausgang s nach Empfang von r ist die bedingte Wahrscheinlichkeit q(s|r). Ohne Track Take behält er diese Anteile auch bei unfairen Quoten bei und ignoriert die ausgehängten Quoten.
+- Dieser wachstumsmaximale Anteil liegt im nicht endenden Spiel mit Wahrscheinlichkeit eins schließlich dauerhaft vor jedem anderen Anteil. Alles zu setzen maximiert den Erwartungswert und führt bei Dauer des verrauschten Spiels mit Wahrscheinlichkeit eins zum Ruin.
+- Im Münzwurf mit p größer als 1/2 setzt die wachstumsmaximale Strategie bei jedem Spiel den Bruchteil p minus q des aktuellen Vermögens auf Kopf.
+- Eine allgemeine Strategie legt nach jedem Spiel Bruchteile des dann verfügbaren Vermögens auf die Alternativen fest, und diese Bruchteile dürfen von der Geschichte der bisherigen Ergebnisse abhängen. A* verwendet in jedem Spiel denselben Bruchteilvektor.
+- Beim Track Take ist der optimale Einsatz a(s) das Maximum aus p(s) minus b/as und null, wobei b der kleinste positive Reservequotient (1 minus pt) geteilt durch (1 minus σt) ist.
+- Ohne Wiederanlage und mit nur einem Dollar je Woche wird der ganze Dollar auf das Ereignis mit der höchsten mathematischen Erwartung gesetzt.
+- Im Blackjack wird die Spreizung der bedingten Erwartung ausgenutzt, indem bei positiver Erwartung groß und bei negativer Erwartung klein gesetzt wird.
+- Beim Baccarat stieg der Einsatz mit der Erwartung; die beschriebenen Methoden verdoppelten das Anfangskapital in zwanzig Stunden. Fällt die Erwartung der Nebenwette unter einen bestimmten Wert, ist eine Wartewette auf eine der Hauptwetten vorzuziehen.
+- Am Roulette wurde auf eine von acht Fünfer-Nachbarschaften gesetzt, je 0,2 Einheiten auf fünf Zahlen. Die Auszahlung dieses Pakets ist minus 1 oder plus 6,2, bei Erfolgswahrscheinlichkeit 0,2 und Erwartung +44 Prozent.
+- Am Glücksrad wurde stets auf diejenige der beiden 40 gesetzt, die nach der Zeitmessung nicht ausgeschlossen war.
+- Im Warrant-Hedge werden je gekaufter Aktie im Allgemeinen ein bis drei Warrants leerverkauft. Das Verhältnis heißt Mischung m und ist der Kehrwert der Steigung der Nullgewinnlinie.
+- Bei Bernoulli-Versuchen mit p größer als 1/2 ist der eindeutige wachstumsmaximale Einsatz der feste Bruchteil f* gleich p minus q des aktuellen Vermögens. Bei p kleiner oder gleich 1/2 wird nichts gesetzt, wenn der erwartete Gewinn maximiert werden soll, und bei p gleich 1/2 ist der Einsatz für den Erwartungswert beliebig.
+- Ohne Kredit summieren sich die Anteile f1 bis fk zu höchstens 1 und sind nicht negativ. Der Margenfall wird analog behandelt.
+- Im Aktienbeispiel mit Gleichverteilung des künftigen Preises auf 15 bis 35 ist der optimale Bruchteil etwa 3,60, also mehr als das eigene Kapital, sofern Marge möglich ist; ist der zulässige Bruchteil höchstens 1, wird das ganze Kapital gesetzt. Für die Calls zu 2 Punkten ist der optimale Bruchteil 0,57.
+- Macht ein Ergebnisknoten 1 plus die Summe der Produkte aus Anteil und Auszahlung kleiner oder gleich 0, ist die Wahrscheinlichkeit, dass das Vermögen nicht positiv ist, ein ε größer als 0, und der Ruin tritt mit Wahrscheinlichkeit 1 ein.
+- In den Modellen I bis III ist die optimale Position in Titel i gleich (1 minus B) mal v tief i Stern mal (x plus Y), und die risikofreie Position ist (1 minus B) mal (1 minus v-Stern) mal (x plus Y) minus Y.
+- Bei logarithmischem Nutzen ist die Konsumquote 1 minus α und der in die riskanten Titel investierte Anteil von x plus Y gleich α, aufgeteilt nach v-Stern.
+- In Modell IV ist der riskante Betrag, Mix und Höhe, auf allen Vermögensstufen derselbe und unabhängig von Einkommen und Ungeduld. Die Kreditvergabe trägt die Anpassung an das Vermögen.
+- Der Mix selbst ist unabhängig vom Vermögen. Die Größe des gesamten Investitionsbetrags je Periode ist in den Modellen I bis III proportional zu x plus Y.
+- Im Beispiel ohne Kredit existiert für negatives Kapital keine innere Lösung. Zwischen null und d wird weniger als der myopische Anteil investiert, und erst ab d ist die Position proportional zu Kapital plus d. Die Schwelle, ab der das gilt, ist bei zehn Perioden Horizont 1,023 Millionen Dollar, wenn d gleich 1.000 ist, und eine Periode später noch 511.000 Dollar.
+- Mit einer Kreditgrenze von mindestens d geteilt durch 2 ist die riskante Position ein Halb mal (Kapital plus d) und die risikofreie ein Halb mal (Kapital minus d). Kredit fließt nur, wenn das Kapital unter d liegt.
+- Im Markov-Modell werden die Beträge als Anteile v des jeweils vorhandenen Kapitals gewählt, zustandsabhängig, und der verliehene Rest ist 1 minus der Summe der riskanten Anteile.
+- Am letzten Entscheidungspunkt eines endlichen Konsum-Investitions-Horizonts ist jede Investitionsposition null und die Konsumquote 1.
+- Die Growth-Optimum-Anteile maximieren den erwarteten Logarithmus des Portfoliowerts von einer Periode zur nächsten unter der Summe eins. Negative Anteile sind Leerverkäufe ohne Strafe, der risikofreie Titel nimmt den Rest auf, Transaktionskosten fehlen.
+- Die genauen Anteile liegen erst fest, wenn die gemeinsame Verteilung der Renditen festgelegt ist. Die Bedingungen erster Ordnung bestimmen sie als diejenigen X-Stern, für die der erwartete Quotient aus Überschussrendite und Portfoliowachstumsfaktor für jedes riskante Papier null ist.
+- Die optimale Einperiodenstrategie von Bell und Cover ist eine randomisierte Fassung des Kelly-Portfolios. Für jedes andere Portfolio ist die Wahrscheinlichkeit, nach einer Periode mindestens so viel Vermögen zu haben, höchstens ein Halb.
+- Das universelle Portfolio startet gleichgewichtet über alle Aktien. In Periode t ist es das erfolgsgewichtete Mittel aller konstant rebalancierten Portfolios, berechnet aus den Renditen bis t minus 1, und kommt asymptotisch an das beste dieser Portfolios heran, das die realisierte Folge im Voraus gekannt hätte.
+- MacLean, Ziemba und Li betrachten 2005 ein dynamisches Problem mit oberer und unterer Vermögensschranke. Umschichtet wird, wenn eine der Schranken erreicht wird, statt an festen oder variablen Zeitpunkten.
+- Ein Portfolio ist ein Vektor b mit nichtnegativen Gewichten der Summe 1. Die Komponente b_i ist der Kapitalanteil in Aktie i, die Periodenrendite je eingesetzter Einheit ist b′X.
+- Im Pferderennen ist der log-optimale Einsatz proportional zur Gewinnwahrscheinlichkeit, b*_i = p_i, unabhängig von den Quoten. Mit Seiteninformation ist er proportional zur bedingten Gewinnwahrscheinlichkeit.
+- Lv und Meister geben bei multivariaten Ornstein-Uhlenbeck-Renditen im vollständigen Markt die explizite optimale Investitionsquote des laufenden Vermögens an.
+- Im Pferderennen ist der eindeutige log-optimale Einsatzvektor gleich dem Vektor der Gewinnwahrscheinlichkeiten. Die Quoten werden ignoriert.
+- Unter allen Verteilungen mit demselben Schwerpunkt setzt die Punktmasse alles auf die Aktie mit dem kleinsten Informationsverlust −log q_j. Das maximal auf die Ecken verdünnte Maß erzwingt proportionale Einsätze und einen durchschnittlichen Verlust in Höhe der Shannon-Entropie.
+- Das universelle Portfolio startet gleichgewichtet über die Aktien. Danach ist jede Komponente von b_k das Integral von b_j S_{k−1}(b) über den Simplex, geteilt durch das Integral von S_{k−1}(b). Jedes konstante Rebalancing-Portfolio erhält anfangs dasselbe infinitesimale Gewicht.
+- Die Folgeposition des universellen Portfolios ist b_k = ∫ b S_{k−1}(b) db / ∫ S_{k−1}(b) db, integriert über alle nichtnegativen Gewichtsvektoren der Summe 1.
+- Für zwei Aktien wird b = (b, 1 − b) mit 0 ≤ b ≤ 1 gesetzt, und b_k ist das entsprechende Verhältnis der Integrale von 0 bis 1.
+- Auf dem Rechengitter der Iroquois-Kin-Ark-Historie ersetzt die Summe über b = i/20, i = 0, …, 20, das Integral. Das beste konstante Gewicht liegt bei 0,55 zu 0,45 und erzielt den Faktor 73,619; das universelle Portfolio erzielt 38,6727.
+- Ein Portfoliovektor b hat nichtnegative Einträge mit Summe 1. Die Komponente b_j ist der Anteil des Vermögens in Asset j, und eine Anlage nach b_i am Tag i multipliziert das Vermögen mit dem Skalarprodukt b_i · x_i.
+- Eine nichtantizipierende Strategie ist eine Folge von Abbildungen, die aus den bisherigen Marktausgängen das am Tag i verwendete Portfolio bestimmen.
+- Die Max-Min-Strategie für zwei Assets zerlegt das Anfangsvermögen in 2 hoch n Stapel, einen je Binärfolge, mit Anteil w(j^n). Jeder Stapel wird an Tag i vollständig in das Asset gelegt, das die Folge an dieser Stelle nennt.
+- Nach Typen gruppiert ist die Berechnung des Max-Min-Portfolios linear in der Zeit für zwei Assets und wächst für m Assets wie die Zeit hoch m minus 1. Für mäßiges m ist das Portfolio damit berechenbar.
+- In jeder Periode werden nichtnegative Brüche des unendlich teilbaren Kapitals auf endlich viele Situationen gesetzt, und die Summe der Brüche ist höchstens 1.
+- Die Brüche dürfen von Runde zu Runde wechseln und von der Vergangenheit abhängen. Eine Fixed-Fraction-Strategie hält sie konstant.
+- Im fairen Münzbeispiel gehen etwa 0,54 auf die Variable mit den Werten 100 und −1 und etwa 0,46 auf die Variable mit den Werten −10 und 1.
+- Auf die verschobene Exponentialvariable wird nur gesetzt, wenn ihre Erwartung positiv ist, und der optimale Bruch liegt dann strikt unter 1.
+- Für Risikotoleranz 50 legt das MV-Optimum auf den zehn DJIA-Titeln von Januar 1980 bis Dezember 1989 die Gewichte 0,0350 auf Alcoa, 0,0082 auf American Express, 0 auf Boeing, 0,1626 auf Chevron, 0,7940 auf Coca-Cola und 0 auf Du Pont, MMM, Procter & Gamble, Sears und United Technologies.
+- Die Monatsmittel in Prozent betragen 1,5617 für Alcoa, 1,9477 für American Express, 1,907 für Boeing, 1,5801 für Chevron, 2,1643 für Coca-Cola, 1,6010 für Du Pont, 1,4892 für MMM, 1,6248 für Procter & Gamble, 1,4075 für Sears und 1,1537 für United Technologies.
+- Die monatlichen Standardabweichungen in Prozent betragen 8,8308 für Alcoa, 8,4585 für American Express, 10,040 für Boeing, 8,6215 für Chevron, 5,988 für Coca-Cola, 6,8767 für Du Pont, 5,8162 für MMM, 5,6385 für Procter & Gamble, 8,0047 für Sears und 8,212 für United Technologies.
+- Der Großteil der Schätzressourcen soll auf die erwarteten Renditen der betrachteten Assetklassen gehen, danach auf die Varianzen. Kovarianzen beeinflussen das optimale Portfolio am wenigsten.
+- Wer auf dieselben Variablen setzt wie γ*, aber in beliebigen Anteilen, und wer voll investiert bleibt, falls γ* voll investiert ist, hat E(F_n/F*) = 1. Die Anteile bleiben trotzdem wesentlich, weil das Verhältnis für einen festen Bruch ungleich p − q fast sicher gegen 0 geht.
+- Eine Strategie ist der Prozess der Vermögensanteile im risikofreien Asset und in m riskanten Assets; die Summe ist eins, die riskanten Anteile sind über Leihen und Verleihen unbeschränkt.
+- Die bedingte CRRA-Lösung skaliert das Kelly-Portfolio mit 1/(1−β) und ignoriert aktuelles Vermögen und Horizont.
+- Die Growth-Security-Lösung skaliert dasselbe Kelly-Portfolio mit einem Bruch, der von Vermögen, Zielen und Sicherheitsniveau abhängt.
+- Zwischen zwei Rebalancing-Punkten bleibt die Mischung ein Fixed Mix.
+- Die evolutionäre Kelly-Regel setzt die Gewichte auf die Anteile der bedingten erwarteten abdiskontierten relativen Dividenden; bei iid Zuständen sind es die erwarteten relativen Dividenden, konstant und alle strikt positiv.
+- Im Ornstein-Uhlenbeck-Markt ist der optimale Anteilsvektor die inverse Kovarianz der Renditen mal den Vektor der Überschussdriften.
+- Ein einzelner Titel erhält den Anteil (zustandsabhängige Drift minus Zins) durch die Varianz.
+- Im genetischen Turnier wählen erfolgreiche Händler einen Fractional-Kelly-Anteil statt des reinen Kelly-Anteils, um die Renditevolatilität zu senken und nicht gelöscht zu werden.
+- Positive Korrelation verkleinert die Summe der Absolutbeträge der Anteile.
+- Bei der globalen Korrelationsstruktur können Anteile positiv und negativ sein; der vorzeichenbehaftete Gesamtanteil gleicht dem Ein-Asset-Anteil des ersten Titels.
+- Alle Händler investieren denselben festen Bruch des Budgets zwischen null und eins; der Rest wird als Steuer oder Konsum entnommen. Ohne gemeinsamen Bruch wäre der Langfristvergleich der Strategien nicht sinnvoll.
+- Die Überlebenspolitik investiert 2(c minus r x) geteilt durch (μ minus r). Das ist ein konstanter Anteil des Abstands zum sicheren Punkt c/r, unabhängig von Zwischenziel und Bankrottpunkt.
+- Die Wachstumspolitik investiert einen proportionalen Betrag des Abstands zur Gefahrenzone, analog zu CPPI.
+- Allgemein ist der optimale Aktienbetrag minus (μ minus r) durch Sigma zum Quadrat mal dem Quotienten der ersten und zweiten Ableitung der Wertfunktion.
+- Bei lognormalen Assets ist der Fractional-Kelly-Bruch die effiziente Größe zu einem gegebenen Sicherheitsniveau. Unter der diskreten VaR-Nebenbedingung an einen Vermögenspfad ist die Lösung nicht notwendig ein fester Bruch des vollen Kelly.
+- Gegen eine Benchmark mischen Davis und Lleo das volle Kelly-Portfolio mit einem Korrekturportfolio; die Gewichte hängen von der Risikoempfindlichkeit ab. Bei null wird nur Kelly gehalten, bei unendlich nur die Benchmark.
+- Eine Anlageentscheidung ist der Vektor der Vermögensanteile. Die Anteile summieren sich in jeder Periode auf eins. Die riskanten Anteile sind unbeschränkt, weil der risikofreie Anteil den Budgetausgleich durch Leihen oder Verleihen herstellt.
+- Der Anteil zur Zeit t darf von der bisherigen Datenhistorie abhängen, nicht von noch unbekannten künftigen Renditen. Er ist bezüglich der Informationsfiltration vorhersehbar.
+- Die optimale Wachstum-mit-Sicherheit-Strategie ist pfadunabhängig: der Anteil zur Zeit t hängt vom erreichten Vermögen ab, nicht vom Pfad, auf dem dieses Vermögen erreicht wurde.
+- Die Marktannahmen sind: keine Transaktionskosten, keine Steuern, unendliche Teilbarkeit, beschränkte Haftung der Assets, Leihen und Verleihen zum selben Satz, Leerverkäufe erlaubt.
+- Bei niedriger Risikokontrolle ist die reine Kelly-Aktienquote optimal. Werden die Anforderungen verschärft, wird die Mischung konservativer, besonders nahe am Planungshorizont, mit steigenden Anleihen- und Cash-Quoten.
+- Eine Anlagepolitik ist der Vektor der Vermögensanteile in den k riskanten Aktien; der Rest liegt in der risikolosen Anleihe. Die Summe der Anteile darf mindestens 1 sein, und einzelne Anteile dürfen negativ sein. Vorausgesetzt wird μ tief i größer als r für alle i, mit r mindestens 0.
+- Für das Ziel aus Shortfall-Wahrscheinlichkeit und erwarteter Zeit ist die optimale Politik f(z) gleich π* plus (π* minus η) mal (b geteilt durch z). Die riskanten Anteile werden also umgekehrt proportional zum Verhältnis aus eigenem Vermögen und Benchmark moduliert.
+- Die optimale Steuerung zerfällt in eine Nachbildungskomponente, den Benchmark η, und eine aktive Komponente. Weil die Wertfunktion steigt und konkav ist, ist die aktive Komponente von Asset i positiv, wenn π*(i) größer als η(i) ist, und negativ, wenn der Benchmark in i gegenüber π* überinvestiert ist.
+- Ist b positiv, investiert der aktive Manager stärker in die i-te Aktie als die wachstumsoptimale Mischung π*, solange der Benchmark in dieser Aktie gegenüber π* unterinvestiert ist.
+- Gesucht wird der m-dimensionale Vektor h(t), dessen Komponente h tief i(t) der Anteil des Portfolios in der riskanten Sicherheit i ist. Der Markt besteht in der Merton-Vergleichsrechnung aus m riskanten Assets, und es gibt keine Bewertungsfaktoren, also n gleich 0.
+- Der Kelly-Bruch f ist der Anteil des Vermögens im Kelly-Portfolio und gleich 1 geteilt durch (θ plus 1). Der ergänzende Anteil θ geteilt durch (θ plus 1) liegt im Korrekturfonds.
+- Derselbe Bruch f ist im Merton-Modell optimal bei der Risikoaversion γ gleich 1 minus 1 geteilt durch f und im risikosensitiven Modell bei θ gleich 1 geteilt durch f minus 1.
+- Die Höhe eines Alpha-Ziels ändert die Positionsgrößen nicht. Erst die Variabilität von Alpha geht in die Steuerung ein, über den Zusatz θ mal Σ mal (ξ plus w) in der optimalen Allokation.
+- Bei einem Constant-Proportion-Benchmark zerfällt die zweite Komponente in einen Indexfonds mit der riskanten Allokation v des Benchmarks und einen Long-Short-Hedgefonds mit Nettogewicht null. Die Gewichte von Kelly-Fonds und Korrekturfonds bleiben 1 geteilt durch (θ plus 1) und θ geteilt durch (θ plus 1).
+- Wer langfristig das höchstmögliche Vermögen anstrebt, muss das gesamte handelbare Vermögen in das Kelly-Portfolio investieren.
+- In einer Folge diversifizierter Portfolios ist jeder Anteil fast sicher beschränkt, mit Konstanten, die nicht von der Zahl der Bestandteile d abhängen, sobald d groß genug ist. Die Anteile müssen mit wachsendem d klein genug bleiben, damit die quadrierten Diffusionskoeffizienten in Wahrscheinlichkeit gegen null gehen.
+- Eine Fixed-Mix-Strategie ist selbstfinanzierend und hält die Anteile des Vermögens in den verschiedenen Assets konstant, indem sie übergewichtige Assets verkauft und untergewichtige kauft.
+- Bei Constant Proportions wird in jeder Periode der feste Vermögensanteil λk in Asset k angelegt. Die Strategie ist durch λ und das Anfangsportfolio eindeutig bestimmt.
+- Die Konstanz der Anteile ist wesentlich. Eine Regel, die jedes gestiegene Asset vollständig verkauft und das gesamte Vermögen nur in die gefallenen Assets legt, erzeugt daraus kein höheres Wachstum.
+- Im Beispiel ist der erste Preis immer 1, der zweite ein geometrischer Random Walk mit Bruttorendite 2 oder 1/2, je mit Wahrscheinlichkeit 1/2. Die Anteilsvektoren dieser Regel sind iid mit den Werten (0, 1) und (1, 0), und der Vorperiodenanteil ist unabhängig von der aktuellen Rendite.
+- Die Wachstumsrate dieser Regel ist ein Viertel der Summe aus ln 2, ln(1/2), ln 1 und ln 1, also null. Sie ist gleich der Wachstumsrate jedes der beiden Assets und strikt niedriger als die jeder vollständig gemischten Constant-Proportions-Strategie.
+- Leerverkäufe sind im Modell ausgeschlossen. Das Anfangsportfolio ändert die exponentielle Wachstumsgeschwindigkeit einer Constant-Proportions-Strategie mit gegebenem λ nicht.
+- Für isoelastische Periodennutzen ist die optimale Anlage ein fester Anteil des jeweiligen Vermögens, unabhängig vom Vermögensstand und von allen Konsum-Spar-Entscheidungen.
+- Logarithmischer Nutzen trennt die Sparentscheidung von der Portfolioentscheidung. Beide Teile sind unabhängig.
+- Die Einsatzgröße bestimmt den Tradeoff von Wachstum und Sicherheit. Der Mittelwert des Endvermögens ist bei vollem Kelly am höchsten und sinkt, wenn der Kelly-Bruchteil kleiner oder größer wird. Die Varianz steigt mit dem Bruchteil.
+- Um das Risiko zu senken, wird der Kelly-Bruchteil gesenkt. Voller Kelly dominiert Fractional Kelly nicht stochastisch. Half Kelly kann trotzdem große Verluste erzeugen.
+- Im Transaktionskostenbeispiel werden 50 Prozent des Vermögens im sicheren und 50 Prozent im riskanten Titel gehalten und jede Periode zurückgesetzt.
+- Experten können die Positionsgröße stark auf wenige Assets konzentrieren. Für Amateure wird die Streuung in Indexfonds nahegelegt, die etwa 75 Prozent der professionellen Manager in der Nettorendite schlagen.
+- Für λ = 1,4 und sichere Rendite 0,04 hält ein konkaver Nutzen das riskante Asset nur, wenn dessen Erwartungswert den sicheren übersteigt. Die Schwelle ist λ > 1 + r + √(2r + r²).
+- Die optimale Quote w* im riskanten Asset ist bei isoelastischem Grenznutzen U′(C) = C^{γ−1}, γ < 1, in jeder Stufe konstant und unabhängig vom Vermögen und vom Konsum. Der Rest liegt im sicheren Asset.
+- Dieses Portfolio ist identisch mit der Aufteilung eines Dollars, die den erwarteten Nutzen der Bruttorendite maximiert, wobei der momentane Konsumnutzen als Nutzen des Vermögens dient.
+- Der optimale Konsum ist ein bekannter Bruchteil des Periodenvermögens. Der Bruchteil hängt vom subjektiven Diskontfaktor, vom risikofreien Satz, von der Verteilung der riskanten Rendite und vom Index der relativen Risikoaversion ab.
+- Beim Logarithmus hängt die Konsumquote nur vom subjektiven Diskontfaktor ab. Im Abschnitt vor dem Ende ist sie (1+ρ)/(2+ρ), und die riskante Quote hängt nicht vom Vermögen ab.
+- Bei Hakansson wird ein fester Bruchteil von Anfangsvermögen plus kapitalisiertem künftigem Einkommen konsumiert, und feste Anteile dieser Basis werden in die riskanten Assets gelegt, unabhängig von Zeit, Vermögen, Einkommen und Ungeduld.
+- Ist (1+r*)^γ gleich 1+ρ, wird das laufende Vermögen gleichmäßig auf die Restlebensdauer verteilt. In jungen Jahren wird im Schnitt gespart, später entspart.
+- Ist (1+r*)^γ größer als 1+ρ, geht der Konsumanteil am Anfang eines sehr langen Lebens gegen null, und es entsteht Höckersparen. Für unendliche Lebenszeit divergiert das Problem. Für γ ≤ 0 und ρ > 0 tritt dieser Fall nicht ein.
+- Ist (1+r*)^γ kleiner als 1+ρ, fällt der Konsum in sehr jungen Jahren nur auf einen positiven Grenzanteil und nicht auf null. Ob anfangs im Schnitt Höckersparen entsteht, hängt von der Größe von r* ab.
+- Mehr Riskanz von Z bei gleichem Mittelwert senkt w*. Dieselbe Zunahme senkt oder hebt den Konsum, je nachdem, ob die Elastizität des Grenznutzens größer oder kleiner als eins ist.
+- Bei unabhängigen, aber nicht identisch verteilten Renditen bleiben die Assetanteile unabhängig von Vermögen und Konsum und hängen nur vom Kapitalmarkt der jeweiligen Periode ab. Die Konsumquote verlangt die Lösung aller künftigen Probleme.
+- Im multiplikativen Modell ist die Konsumneigung bei gegebener Ungeduld und Restlebensdauer für die ganze Familie gleich und unabhängig von den Anlagegelegenheiten. Im unendlichen Horizont bleibt der Konsumbruchteil konstant, die Portfolioquote muss in jeder Periode neu berechnet werden.
+- Bei mehreren riskanten Assets wird die Rendite ein Vektor und die Quote ein Vektor; die Optimalitätsbedingung ist dann ein Gleichungssystem mit einer Gleichung je Asset. Mehrere Konsumgüter werden analog als Vektor behandelt.
+- Das Kelly-Kriterium setzt in jeder Periode einen festen Bruchteil des aktuellen Vermögens so, dass der erwartete Logarithmus maximiert wird. Bei iid-Renditen ist die zugehörige Politik stationär.
+- Der Manager verteilt das Vermögen W hoch k minus 1 auf S Wertpapiere mit einem Gewichtsvektor, dessen Komponenten sich zu 1 summieren, und legt in Titel i den Betrag W hoch k minus 1 mal α hoch i k an.
+- Unter den Grundannahmen muss die Politik konstant sein, also αk = α für alle k, und α darf nur nichtnegative Werte annehmen, also keine Leerverkäufe.
+- Jedes α ist messbar und beschränkt; es gibt eine Konstante C > 0, sodass α(Zk) höchstens C ist.
+- Nichtlineare Abbildungen der Wertpapierrendite können Optionen abbilden, ohne zusätzliche Wertpapiere einzuführen.
+- Eine Entnahme des Bruchteils βk des Vermögens in Periode k wird erfasst, indem die Einperiodenrendite auf (1 minus βk) mal αk(Zk) gesetzt wird.
+- Das Anfangsvermögen W0 = 1 ist nur eine Normierung; nach der Anfangsausstattung werden im Grundmodell weder Mittel zugeführt noch entnommen.
+- Die Einperiodenrenditen Xk sind nach oben durch dieselbe Konstante C beschränkt, und das Vermögen folgt Wk = W hoch k minus 1 mal Xk.
+- Der Aktienanteil, der die Wahrscheinlichkeit maximiert, ein Wachstumsziel zu schlagen, ist von der konkreten Horizontlänge T unabhängig und maximiert (E[log Rp] minus log r) geteilt durch die Standardabweichung der Logrendite.
+- Bei m = 15 Prozent, v = 30 Prozent und i = 7 Prozent beträgt dieser Anteil 47 Prozent für das Ziel 8 Prozent, 5 Prozent für das Ziel 7,01 Prozent und 89 Prozent für das Ziel 10,6 Prozent; der wachstumsoptimale Anteil (m minus i) durch v² ist 89 Prozent.
+- In Tabelle 1 steigt der Decay-Rate-Aktienanteil mit dem Ziel: 5, 33, 47, 58, 67, 75, 82 und 89 Prozent bei den Zielen 7,01 bis 10,6 Prozent, während Kelly durchgängig 89 Prozent hält.
+- Bei Samuelsons intertemporalem CRRA-Potenznutzen und IID-Renditen sind die Portfoliogewichte von der Horizontlänge unabhängig, sodass ein längerer Horizont für sich genommen keinen höheren Aktienanteil begründet.
+- Die empirischen Portfolios auf den zehn Branchen werden mit konstanten, sich zu 1 summierenden Gewichten fortlaufend rebalanciert; die Gewichte und die endogene Risikoaversion werden gemeinsam durch Maximierung des geschätzten erwarteten Potenznutzens bestimmt.
+- Dieselbe Zielwachstumsrate kann zu verschiedenen Gewichten und verschiedenen Risikoaversionen führen, wenn sich die Opportunitätsmengen unterscheiden, etwa durch Leerverkäufe oder durch verschiedene Einschätzungen der Logrenditeparameter.
+- Zum Ziel 10 Prozent ist das Decay-Rate-Portfolio neben Nichtdauerhaften Konsumgütern, Öl und Telekommunikation zusätzlich deutlich in den positiv schiefen Branchen Dauerhafte Konsumgüter und Chemie long und in Other, Shops und Versorgern stark short.
+- Gegen das Ziel von 1 Prozent je Wette ist der Einsatz von 14,1 Prozent des Vermögens sicherer als der wachstumsoptimale Einsatz von 20 Prozent und sicherer als der zu kleine Einsatz von 8 Prozent.
+- Zulässig sind dabei nur Einsätze, deren erwartete Logrendite das Ziel übersteigt: näherungsweise 5,9 bis 33,6 Prozent beim Ziel 1 Prozent und 0,507 bis 38,5 Prozent beim Ziel 0,1 Prozent.
+- Ein niedrigeres Ziel verkleinert den optimalen Einsatz: 14,1 Prozent bei 1 Prozent Ziel, 10 Prozent bei 0,5 Prozent Ziel und 4,5 Prozent bei 0,1 Prozent Ziel, gegenüber 20 Prozent beim wachstumsoptimalen Ziel 2,01 Prozent.
+- Dieselbe Wette wird je nach Ziel mit einem anderen, vom Einsatz abhängigen Risikoaversionskoeffizienten bewertet; der Agent variiert Bruchteil und Krümmung gemeinsam.
+- Beim üblichen erwarteten CRRA-Potenznutzen hängt der optimale Bruchteil nicht von der Anzahl T der Wetten ab.
+- Rabin (2000), illustriert am Blackjack-Problem: Ein Agent mit exogener relativer Risikoaversion über 3,76 lehnt den Einsatz von 10,8 Prozent ab, egal wie groß T und das Anfangsvermögen sind, obwohl nach 10 000 Wetten das Verfehlen von 0,6 Prozent je Wette nahezu ausgeschlossen ist und das Vermögen um mindestens etwa 10 hoch 26 wächst.
+- Etwa zwei Drittel der von Barsky, Juster, Kimball und Shapiro (1997) Befragten hatten eine relative Risikoaversion über 3,76 und würden diesen Einsatz nach ihrer unterstellten Nutzenfunktion also selbst bei zehn Millionen Wiederholungen ablehnen.
+- Ein Anleger mit demselben Ziel von 0,6 Prozent nach dem Decay-Rate-Kriterium ist bereit, 10,8 Prozent zu setzen.
+- Die Politik darf ein beliebiger adaptierter Prozess sein, bei mehreren Anlagen also ein zeitveränderlicher Gewichtsvektor, und ist nicht auf einen konstanten Bruchteil des Kelly-Einsatzes beschränkt.
+- Die optimalen Place- und Show-Einsätze hängen vom Startvermögen und von der Poolgröße ab.
+- Die absolute Risikoaversion des Log-Nutzens ist 1 geteilt durch das Vermögen und bei etwa 10.000 Dollar praktisch null.
+- Linearer Nutzen setzt auf die höchste erwartete Rendite, bis der eigene Preiseinfluss sie unter die nächste Wette drückt, und nutzt das Wettvermögen so weit wie möglich; das erzeugt sehr große Einsätze.
+- Die Einsatzregression der operativen Näherung enthält den Logarithmus des Vermögens.
+- Die Kelly-Einsatzgröße hängt weitgehend von der Verlustwahrscheinlichkeit ab.
+- Beim Kartenzählen wird bei günstigerem Count höher gesetzt; Blackjack-Teams nutzen Brüche von 0,2 bis 0,8 des vollen Kelly-Einsatzes.
+- Die Näherung erzeugt 63 Wetten mehr als die exakte Log-Rechnung, 174 gegen 111, und die Größenverteilung der Einsätze bleibt bemerkenswert ähnlich.
+- Für Zwischenstufen von Vermögen und Poolgröße wird der Einsatz als konvexe Kombination der benachbarten Tabellenregressionen bestimmt.
+- Der an Q angepasste Einsatz addiert (Q minus 0,829) mal (3,16 mal dem kalibrierten Einsatz plus 0,0351 mal dem Vermögen).
+- Liegen Place und Show auf dasselbe Pferd zugleich an, ist der Place-Einsatz 1,59 mal dem Einzel-Place-Einsatz minus 0,639 mal dem Einzel-Show-Einsatz, und der Show-Einsatz ist 0,907 mal dem Einzel-Show-Einsatz minus 0,134 mal dem Einzel-Place-Einsatz.
+- Diese Mehrfachformeln ersetzen das getrennte Ablesen, das oft überwettet.
+- Breakage senkt das Vermögen und darüber die späteren Einsatzgrößen und die künftigen Gewinne.
+- Die Kosten der Breakage sind bei kurzen Quoten am höchsten.
+- Der optimale Kelly-Anteil des Wettvermögens ist (Platzierungswahrscheinlichkeit mal Place-Quote minus 1) geteilt durch (Place-Quote minus 1).
+- Für isoelastischen Nutzen ist der optimale Anlagebetrag proportional zum Vermögen, und die Gewichte hängen nur von der laufenden Renditestruktur ab.
+- Die Politik ist damit vollständig myopisch.
+- Eine Minute vor der Postzeit betragen die optimalen Systemeinsätze auf Sunny's Halo bei Wettvermögen von 200, 500, 1.000 und 2.000 Dollar jeweils 11, 31, 52 und 96 Dollar.
+- Kreditaufnahme und risikolose Anlage sind Anteile des eigenen Kapitals, und riskante Gewichte sind ebenfalls Bruchteile des eigenen Kapitals.
+- Beim logarithmischen Investor verdrängen Small Stocks in den 1930er Jahren vor allem Government Bonds und in geringerem Maß Common Stocks, in den 1940er und frühen 1950er sowie erneut in den 1960er und frühen 1970er Jahren vor allem Common Stocks.
+- In jeder Periode wird derselbe Bruch des dann aktuellen Vermögens gesetzt; der Bruch steigt mit dem Mittel und fällt mit dem Risiko.
+- Bei 98 Prozent Edge beträgt der optimale Einsatz 98 Prozent des Vermögens; längere Quoten senken den Bruch.
+- Fractional Kelly hält einen Teil des Vermögens in Cash, im Keynes-Beispiel 20 Prozent neben 80 Prozent Kelly.
+- Wirken die eigenen Einsätze auf die Quoten, ist die Einsatzhöhe gemeinsam über die abhängigen Wetten zu bestimmen und nicht je Wette isoliert.
+- Nachdem die positive Erwartung gefunden ist, besteht das Problem darin, welchen Teil des Kapitals man setzt.
+- Die Einsatzhöhe steigt und fällt proportional mit der Bankroll.
+- Auf ungünstigen Lagen werden kleine Wartwetten gesetzt, auf günstigen große; sind beide über einen festen Faktor gekoppelt, sinkt der optimale Bruch der günstigen Lage.
+- Mehrere gleichzeitige Wetten werden gemeinsam gelöst; die Standardverfahren liefern die Brüche.
+- Im Sporttest reichten die einzelnen Einsätze von wenigen Hundert bis zu mehreren Tausend Dollar und wuchsen mit der Bankroll, bei fünf bis fünfzehn Wetten am Tag.
+- Bei n Titeln sind x und f Vektoren, und der Zuwachs ist ihr Skalarprodukt; gesucht wird das f, das E ln(1 + f·x) maximiert.
+- Nebenbedingungen begrenzen einzelne Gewichte, verbieten Leerverkäufe oder deckeln die Summe der Beträge.
+- Reicht das verfügbare Investment nicht für f*, wird untersetzt; Wachstum und Risiko sinken etwas.
+- Der Bestand zur Politik f ist im stetigen Modell in winzigen Schritten nachzuführen, sobald sich V ein wenig ändert.
+- Ohne Kredit lautet die XYZ-Lösung 63 Prozent Berkshire und 37 Prozent BioTime. Bei 50 Prozent Margin sind es 150 Prozent Berkshire, 50 Prozent BioTime und −100 Prozent T-Bills.
+- Die Kelly-Fraction, der gesetzte Kapitalbruchteil, ist f* = p − q.
+- Bei f* hat die erwartete Anzahl der Versuche n(A, f) ein eindeutiges Minimum.
+- f* erreicht im stetigen Fall ein festes Ziel in der kürzesten erwarteten Zeit.
+- Im diskreten Fall liegt die erwartete Zeit bei dieser Fraction asymptotisch nahe an der kürzesten erwarteten Zeit.
+- Die Näherung des diskreten Falls wird im Sinne des zentralen Grenzwertsatzes und der Normalapproximation der Binomialverteilung zunehmend besser.
+- Die Versuche sind asymmetrisch: die positive und die negative Schrittweite sind ungleich.
 
 ## Funktionsweise
 
@@ -213,10 +390,35 @@ aktualisiert: 2026-12-13
 - Die einfachere Variante gibt jeder Assetklasse dasselbe Gewicht: MSCI US, lange Treasuries, REITs, Credit Bonds und Gold. Gold stellt wegen der höchsten Volatilität nur 20 Prozent des Portfolios, Anleihen 40 Prozent, weil sie zweimal enthalten sind.
 - Credit Bonds erhöhen die Festzinsquote und liefern eine Kreditrisikoprämie bei geringerem Durationsrisiko als lange Treasuries. REITs verbinden reale Assets mit etwas Aktienrisiko. Gold ist ein reales Asset, verschieden von Immobilien.
 - Absolutes Momentum wird auf dieses Portfolio gelegt und senkt sowie egalisiert die Risikoexposition, sodass Risk Parity bei höchstens 40 Prozent Festzins erreicht wird, ohne die Positionsgrößen aus einer Volatilitätsschätzung abzuleiten.
+- Hakanssons optimale Anlageanteile sind unabhängig von Vermögen, Nichtkapitaleinkommen, Alter und Konsumgeduld. Sie hängen nur von der Renditeverteilung, dem Zinssatz und der Einperioden-Nutzenfunktion des Konsums ab.
+- Wegen der Myopie des Log-Nutzens genügt es, jede Periode allein aus dem aktuellen Kapital heraus zu maximieren.
+- In der Gefahrenzone ist die überlebensoptimale Anlage ein fester Anteil des Abstands zum sicheren Punkt c/r. Sie wird kleiner, je näher das Vermögen an einem Ziel unterhalb von c/r liegt, und sie ist unabhängig von diesem Ziel.
+- In der sicheren Region ist die wachstumsoptimale Anlage der Kelly-Anteil (μ − r)/σ² des Überschusses über c/r. Auch sie hängt nicht vom Zielvermögen ab.
+- Bei mehreren Aktien ist der Anlagevektor ein Vielfaches von A⁻¹(μ − r·1) mal dem Abstand zur oder dem Überschuss über die Grenze c/r.
+- Ohne Kreditaufnahme und bei r gleich 0 wird unterhalb des kritischen Vermögens 2c/μ das gesamte Kapital in die riskante Aktie gelegt und darüber der feste Betrag 2c/μ.
+- Im risikobeschränkten Problem, die erwartete Zeit zu minimieren bei Erfolgswahrscheinlichkeit mindestens p, hat die Politik dieselbe Form. b wird aus der Nebenbedingung am Start bestimmt: b gleich [p mal Z hoch 0 mal (u minus l) minus u mal (Z hoch 0 minus l)] geteilt durch [(Z hoch 0 minus l) minus p mal (u minus l)].
+- Bei den fünf Zielen von Browne (1999a) im unvollständigen Markt, darunter die maximale Wahrscheinlichkeit, das Ziel vor dem Shortfall zu erreichen, und die minimale erwartete Zeit bis zum Ziel, war die optimale Politik jeweils eine konstante Proportion, unabhängig vom Vermögensstand.
+- In jeder Periode werden die Einsätze als Anteile am Periodenanfangsvermögen gewählt. Das nächste Vermögen ist das aktuelle mal der Summe aus Anteil mal Rendite je Dollar, und die Summe der Anteile ist 1.
+- Eine vollständige Entscheidung legt für jede Periode t von 1 bis T den ganzen Anteilsvektor fest. Bei Ausschluss von Leerverkäufen und Bankrott sind die Anteile nichtnegativ.
+- Dieselbe Aufteilung in jeder Periode ist genau für Potenznutzen x hoch γ durch γ und für log x optimal, und sie ist die Lösung des Einperiodenproblems. Für alle anderen Nutzen ist in jeder Zwischenperiode ein anderer Anteilsvektor nötig.
+- Myopische Größe hängt nur von der Auszahlungsverteilung der laufenden Periode ab. In Glücksspielsystemen hängt der Bruch der Runde n von den bisherigen Ausgängen ab.
+- Eine Strategie ist die Aufteilung des Anfangskapitals auf die Papiere. Der Anteil jedes Papiers ist nichtnegativ, die Summe der Anteile ist 1, und das Vermögen ist unendlich teilbar. Die Auszahlung je eingesetzter Einheit hängt nicht von der Höhe des Einsatzes ab.
+- Für die zweiwertige Anlage mit den Ausgängen 1 plus a und 1 minus b, b zwischen 0 und 1, hat jeder Nutzen mit streng fallender positiver Ableitung einen eindeutigen optimalen Anteil zwischen 0 und 1.
+- Ist der Erwartungswert der riskanten Anlage kleiner oder gleich 0, ist der optimale Anteil 0 für jeden streng konkaven Nutzen.
+- Bei nur konkaven, nicht notwendig differenzierbaren Nutzen ist die Menge der optimalen Anteile ein abgeschlossenes Intervall in [0, 1]. Strenge Konkavität macht daraus einen einzelnen Punkt.
+- Im Beweis wird das Anfangskapital auf 1 gesetzt. Für beliebiges Anfangskapital größer als 0 übertragen sich die Sätze, indem der Nutzen am mit dem Anfangskapital vervielfachten Argument ausgewertet wird.
+- Tabelle 4 zerlegt Power 0 und Power −15 quartalsweise in die Anteile von Common Stocks, Government Bonds, Corporate Bonds, Small Stocks und risikofreiem Titel, dazu die Borrowing-Quote und die Quartalsrendite.
+- Die erwartete Anzahl der Versuche bis zum normalisierten Ziel A = C/X₀ ist n(A, f) = (ln A) / g(f).
+- g(f*) = p ln(2p) + q ln(2q) ist das eindeutige Maximum von g.
+- Die Einsatzgröße wird periodenweise so gewählt, dass der erwartete Nutzen des Vermögens bei logarithmischer Nutzenfunktion maximal ist.
+- Diese periodenweise Log-Nutzen-Wahl maximiert das langfristige Vermögen.
+- Fractional Kelly mischt den von Kelly vorgeschlagenen Einsatz mit Kasse.
 
 ## Voraussetzungen
 
 - Das Beispiel, vor dem Stop aus Angst auszusteigen, setzt eine verantwortungsvoll bemessene Position und ein vernünftiges Stop-Loss-Niveau voraus. Fehlt beides, lösen schlechtes Trading und nicht Probleme aus der Vergangenheit die Angst und den Ausstiegswunsch vernünftigerweise aus.
+- Um Unterdeckung in einzelnen Perioden zu vermeiden, wird ein Steady State unterstellt, in dem der Dollarwert neu eintretender Arbeitnehmer oder Policen dem der ausscheidenden entspricht.
+- HARA umfasst den negativen Exponentialnutzen, wenn α gegen minus unendlich geht, η gleich 1 und p gleich 0 ist, den isoelastischen Power-Nutzen S hoch α durch α bei η gleich 0 und p gleich 0, und den Logarithmus als Grenzfall α gegen 0, weil (S hoch α minus 1) durch α nach der Regel von l'Hôpital gegen ln S geht.
 
 ## Anwendung im Trading
 
@@ -229,6 +431,7 @@ aktualisiert: 2026-12-13
 - Auch bei einem thematischen Trade braucht es eine Vorstellung vom Downside und vom maximalen Schmerz, bevor die Position geschnitten wird. Solche Trades geraten leicht in Bias-Fallen.
 - Je mehr vordefinierte Regeln die Positionsgröße auf Portfolioebene anpassen, desto erfolgreicher der Trade. Bei umgekehrt korrelierten Ausgleichspositionen können die Größen größer sein, und die gemeinsame N soll zusätzlich laufen.
 - Ein Nachkauf bleibt so klein, dass er Profitabilität und Risiko der Position nicht dramatisch verändert, kalibriert am Chance-Risiko des Zusatzes und der Gesamtposition zum neuen Durchschnittspreis. Der Schritt kann psychologisch eine wahrgenommene Bedrohung in eine Gelegenheit drehen.
+- Die Einsatztheorie wurde auf die Verwaltung von Anlageportfolios ausgedehnt, auf breite Verteilungsannahmen und auf die gleichzeitige Steuerung von Aktiva und Passiva.
 
 ## Regeln und Kriterien
 
@@ -354,6 +557,55 @@ aktualisiert: 2026-12-13
 - Der Notfallplan legt fest, wie und wann die Handelsgröße und das Risiko gekürzt werden, wenn schlecht gehandelt wird.
 - Die besten Trader ziehen die Hörner schnell ein, wenn sie nicht gut handeln, geben den Handel aber nicht schnell auf.
 - Zuerst und vor allem sind gute Trader gute Risikomanager.
+- Mehr zu setzen als die Kelly-Strategie ist nicht geometrisch mittelwert-varianz-effizient. Nach MacLean, Ziemba und Blazenko (1992) sinken dadurch langfristiges Wachstum und Sicherheit.
+- Bell und Cover (1980): Der Anteil am St.-Petersburg-Spiel ist bei jedem Preis positiv, wird mit steigendem Preis aber kleiner. Der Rest des Vermögens bleibt bar.
+- Thorp (1969) bestimmt den optimalen Betrag für die Absicherung fehlbewerteter Warrants mit dem Kelly-Ansatz, sobald der Erwartungswert positiv ist.
+- Ohne Track Take lässt sich nicht gesetztes Kapital durch sich aufhebende Wetten abbilden, und die Summe der Anteile darf als 1 gelten. Mit Track Take ist der zurückbehaltene Anteil br = 1 minus die Summe der gesetzten Anteile, und aufhebende Wetten sind kostspielig.
+- Bei Bernoulli ist der noch verlustfreie Einsatz bei zwei gleich wahrscheinlichen Ausgängen das Produkt aus Vermögen und möglichem Gewinn, geteilt durch ihre Summe, und stets kleiner als der Gewinn. Das ganze Vermögen einzusetzen bleibt unklug.
+- Im St.-Petersburg-Spiel ist der investierte Anteil für Einsatzgebühren 0 ≤ c ≤ 3 gleich 1 und fällt für größere c monoton gegen 0. Er hängt nicht vom Anfangskapital S0 ab.
+- Die kompetitiv optimale Politik tauscht zuerst die Kapitaleinheit in die faire Zufallsgröße U auf [0, 2] und verteilt U dann nach dem log-optimalen Portfolio. Bell und Cover raten in der Praxis von dieser zusätzlichen Zufallsmischung ab, weil sie das Kapital nicht erhöht.
+- Gegen einen Gegner, der jedes faire Spiel mit Erwartungswert 1 und nichtnegativem Ausgang wählen darf, muss das Einheitskapital randomisiert werden. Eine Konstruktion zerlegt es in Stapel der Größe 2^{−j} und setzt den j-ten Stapel auf den j-ten fairen Münzwurf; die Binärentwicklung ist gleichverteilt auf [0, 2].
+- Geborgt wird in der Gefahrenzone nur, solange das Vermögen unter 2c/(μ + r) liegt.
+- Bei zwei Ausgängen, deren Quote der Einsatz nicht verändert, ist der optimale feste Anteil die Edge geteilt durch die Quote. Der absolute Einsatz steigt monoton mit dem Vermögen.
+- Beim Blackjack ist der optimale Anteil 0,02. Professionelle Teams setzen typischerweise das 0,2- bis 0,8-Fache davon.
+- Im Pferdebeispiel ist der insgesamt gesetzte Bruch wichtiger als die Verteilung der Einsätze über die Pferde. Die Kelly-Anteile auf die fünf Pferde betragen 1,40, 2,10, 1,41, 7,00 und 2,80 Prozent, auf das erste Pferd ausdrücklich 1,4 Prozent des Vermögens, bei 85,29 Prozent ungesetzt.
+- Im Lotto 6/49 sind die optimalen Kelly-Einsätze winzig: 11 Ein-Dollar-Lose je Ziehung bei 10 Millionen Dollar Bankroll im mittleren Fall und 65 Lose im extremen Fall.
+- Für den Turn-of-the-Year-Spread wird trotz rechnerischer 74 Prozent ein deutlich kleinerer Bruch empfohlen. Bei höchstens 25 Prozent des vollen Kelly liegt die Verzehnfachungswahrscheinlichkeit vor dem Halbieren über 90 Prozent.
+- Bei nach oben beschränktem Nutzen, der bei Vermögen null endlich ist, ist das Optimum nichtuniform: bei niedrigem Vermögen riskanter und bei hohem Vermögen weniger riskant als der Maximierer des geometrischen Mittels.
+- Bei exponentiellem Nutzen ist der optimale riskante Betrag ein konstantes Z* und kein fester Anteil. Mit Haftungsgrenze wird in jedem Stand nur min(Vermögen, Z*) riskant angelegt.
+- Markowitz behandelt auf der Mittelwert-Varianz-Grenze den Kelly-Latané-Punkt, das näherungsweise Maximum von E log(1 plus r), als Obergrenze der konservativen Wahl der Portfoliogröße.
+- Nach jeder Wette wird der Bruch des Kapitals so gewählt, dass die erwartete Wachstumsrate maximal wird, gleichbedeutend mit maximalem Erwartungswert des Logarithmus des Vermögens. Die Regel Edge durch Quote gilt nur bei zweiwertiger Auszahlung.
+- Bei n gleichen unabhängigen günstigen Anlagen liegt jeder Einzelbruch unter 1/n. Bei zwei solchen Anlagen liegt jeder Bruch unter 0,50.
+- Voller Kelly ist vielen zu groß. Stattdessen ein Bruch c mal Kelly mit c zwischen 0 und 1. Brüche über 1/2 gehen mit großen Drawdowns einher.
+- Dieselbe feste Quote schlägt im erwarteten Wachstum jede schwankende Quote mit demselben Durchschnitt. Die effizienten Größen des Zinseszinswachstums sind im Zwei-Ausgänge-Fall und bei lognormaler Diffusion genau die konstanten Vielfachen c des Kelly-Bruchs für c von 0 bis 1. Ein c über 1 ist zu groß.
+- Eine einzelne Wette auf eine faire Münze bleibt bei höchstens der Hälfte des Kapitals, unabhängig von der Quote. Eine Kette von Quoten 2 hoch n zu 1 summiert sich mit den Einsätzen 3 hoch (n minus 1) durch 4 hoch n auf das ganze Kapital.
+- Der optimale Anteil für log x und der für den Potenznutzen x hoch γ durch γ können verschieden sein.
+- Nutzen, die ab einem Schwellenwert d kleiner oder gleich 1 flach null sind, sind genau bei den Aufteilungen optimal, die das Ergebnis mit Wahrscheinlichkeit 1 mindestens d halten.
+- Kleine Abweichungen vom optimalen Anteil ändern die Nutzenerwartung nur wenig, wenn der Nutzen stetig ist und die erreichbaren Nutzenwerte beschränkt sind. Unteilbarkeit und menschliche Fehler machen den exakten Anteil ohnehin unerreichbar.
+- Die Kelly-Einsätze der fünf Wetten sind 14,0, 7,0, 4,7, 3,5 und 2,8 Prozent des Anfangsvermögens und danach des jeweils aktuellen Vermögens, gleich dem Vorteil von 14 Prozent geteilt durch die Quote.
+- Bei diskretem Kapital werden die Einsätze abgerundet, damit nicht über das Kelly-Maß hinaus gesetzt wird. An jedem Entscheidungspunkt wird der Anteil des dann aktuellen Vermögens neu gesetzt.
+- Im Ein-Asset-Fall mit zwei Ausgängen ist der optimale Kelly-Einsatz der Edge geteilt durch die Quote.
+- Anteiliges Kelly investiert den Anteil Alpha in das Kelly-Portfolio und den Rest in Cash. Halbes Kelly gehört zu Delta gleich −1, Viertel-Kelly zu Delta gleich −3, mit Alpha gleich 1 geteilt durch (1 minus Delta) bei lognormalen Renditen.
+- Beim Münzwurf ist der Kelly-Einsatz p minus q. Der zur Potenznutzenfunktion gehörige Anteil ist nicht dieses Alpha mal dem Kelly-Einsatz, sondern der Quotient aus der Differenz und der Summe von p und q, jeweils hoch 1 minus Delta.
+- Der absolute gesetzte Betrag steigt monoton mit dem Vermögen. Bei identisch verteilten myopischen Log- oder negativen Potenzpolitiken ist der Einsatz ein fester Vermögensbruchteil.
+- Wegen fehlerhafter Mittelwertschätzungen ist die Einsatzgröße zu senken. Mehr als der Kelly-Einsatz zu setzen senkt das Wachstum. Beim doppelten Einsatz in stetiger Zeit bleibt nur der risikofreie Satz.
+- Beim super St. Petersburg sinkt der zu investierende Vermögensanteil, wenn die Kosten der Wette steigen. Der Kelly-Anteil maximiert den Erwartungswert des Logarithmus von 1 minus f plus f mal X geteilt durch die Kosten.
+- Die wachstumsoptimale Politik ist proportional zum Periodenanfangsvermögen. Bei isoelastischem Nutzen und unabhängigen Renditen ist der Betrag in jedem Titel eine konstante Quote mal dem Vermögen.
+- Bei Potenz-Konsumnutzen sind Konsum und Anlage proportional zum permanenten Einkommen, also zum Vermögen plus dem Barwert des Arbeitseinkommens. Beim logarithmischen Fall wird das investierte Kapital wachstumsoptimal angelegt.
+- Im HARA-Fall mit Verschiebung ist die optimale Anlage proportional zum Vermögen plus dem aufgezinsten Verschiebungsbetrag, global wenn dieser Betrag nicht positiv ist und lokal wenn er positiv ist.
+- Die Asset-Allocation-Umsetzung löst in jeder Periode die Maximierung des erwarteten Logarithmus unter den jeweils geltenden Kredit- und Leerverkaufsschranken.
+- Im empirischen Teil wird alle fünf Handelstage entschieden, also etwa fünfzig Asset-Allocation-Entscheidungen im Jahr und 500 im Jahrzehnt, um schnelle Änderungen des Vermögens zu erfassen.
+- Sinkt das Vermögen und steigt der Drawdown, wird das eingesetzte Kapital komplementär reduziert, an den Schwellen 12 und 16 Prozent.
+- Overlays erhalten rund 10 bis 15 Prozent der traditionellen Assets; die Risikoanteile sind 100 Prozent für PUI und 50 Prozent für DEO und werden monatlich auf das Fixed-Mix zurückgeführt.
+- Das Long-Portfolio der Schwellenländer setzt zehn Länder-ETFs mit je 10 Prozent an und rebalanciert alle fünf Tage auf das Gleichgewicht.
+- Ist das Momentum eines Rohstoffs über die vergangenen sechs bis zwölf Monate positiv, wird das Exposure in diesem Rohstoff erhöht; das Rohstoffportfolio wird zweimal im Monat rebalanciert.
+- Steigt die Aktienmarktvolatilität, erhöht dynamisches DEO seine Kapitalbindung.
+- Nur der Asset-Mix ist entscheidbar; Assets und Liabilities folgen Itô-Prozessen in Abhängigkeit von der Zustandsvariable.
+- Der Surplus ist S(t) gleich A(t) minus L(t), die Funding Ratio F(t) gleich A(t) geteilt durch L(t).
+- Bei Funding Ratio 100 Prozent entfällt die Anlage im riskanten Marktportfolio.
+- Unter Log-Nutzen bestimmt allein die Funding Ratio die Marktportfolio-Anlage, mit Koeffizient 1 minus 1/F plus η/(A K).
+- Die Summe aus riskanten und risikolosen Anlagen ist 1; der risikolose Anteil ist 1 minus der Summe der w_i, und w_i ist X_i(t) mal A_i(t) geteilt durch A(t).
+- Je höher die Funding Ratio, desto höher das Marktportfolio und desto niedriger Liability-Hedge, Zustandshidges und risikoloser Anteil.
 
 ## Risiken und Grenzen
 
@@ -382,6 +634,16 @@ aktualisiert: 2026-12-13
 - Die Aversion gegen Langeweile lässt Positionen zu gewagt bemessen, um Aufregung und Interesse zu halten.
 - Eine gefälschte Zone durch große Wetten auf Ideen setzt übergroßen Verlusten aus. Nach der Gewöhnung an ein Risikoniveau braucht es ein höheres, um Aufmerksamkeit zu greifen, wie eine höhere Dosis. Wer die Aufregung des Risikos braucht, muss irgendwann hochgehen.
 - Bei Erschöpfung wird Risiko nicht mehr kalibriert, und man jagt Hochs oder Tiefs oder wendet Regeln an, ohne den breiteren Kontext zu prüfen.
+- Kelly-Portfolios wie bei Anlegern vom Typ Warren Buffett können größere Positionen, weniger Diversifikation und mehr monatliche Verluste bedeuten (Ziemba 2005).
+- Ob eine feste Kreditgrenze den myopischen Anteil überhaupt zulässt, hängt von den Verteilungen bis zum Horizont ab. Die Entscheidung heute braucht deshalb die künftigen Verteilungen, nicht nur die laufende.
+- Ein aufgeteiltes Buy-and-hold mit je der Hälfte in zwei Assets wird bei den Preisrelativen (0, 2) und danach (2, 0) nach zwei Tagen zahlungsunfähig. Das beste konstant rebalancierte Portfolio ist dort (1/2, 1/2) und erzielt den Vermögensfaktor 1.
+- Tägliches Rebalancing auf (1/2, 1/2) erzielt auf der Folge lauter Preisrelative (2, 0) den Faktor 1, während das beste konstant rebalancierte Portfolio (1, 0) den Faktor 2 hoch n erzielt. Das Verhältnis fällt exponentiell, V_n nur polynomiell. Die Max-Min-Strategie erzielt auf dieser Folge mindestens 2 hoch n geteilt durch (2 mal Wurzel aus n plus 1).
+- Wer mit (1/2, 1/2) beginnt und danach das beste konstant rebalancierte Portfolio der beobachteten Vergangenheit nimmt, setzt nach dem Preisrelativ (1, 0) am nächsten Tag (1, 0) und wird bei (0, 1) zahlungsunfähig. Auch eine zeitlich veränderliche Mischung aus (1/2, 1/2) und diesem Vergangenheitsportfolio erreicht V_n nicht.
+- Konstante Proportionen schreiben auf jedem Vermögensniveau dieselbe Mischung vor. Manche professionellen Investoren lehnen das ab, weil ihre Einschätzung vom Vermögensstand abhängt.
+- Über kurze und mittlere Horizonte kann fast jedes strikt positive Portfolio höhere Renditen erzielen als das Kelly-Portfolio. Die Regel, das gesamte handelbare Vermögen in das Kelly-Portfolio zu legen, sichert das langfristige Maximum und den Ausschluss systematischen Unterliegens, nicht jeden kurzen Abschnitt.
+- Mit nur zwei von 1 verschiedenen Ausgängen gibt es ungleichwertige Nutzen, die für jede Wahl der Wahrscheinlichkeiten denselben optimalen Anteil haben. Mit mindestens drei von 1 verschiedenen Ausgängen trennen die Wahrscheinlichkeiten ungleichwertige streng steigende streng konkave Nutzen auf dem Intervall der möglichen Endvermögen.
+- Der volle Kelly-Einsatz kann in einem kleinen Prozentsatz der Fälle zu erheblichen Verlusten führen.
+- Die Mischung des Kelly-Einsatzes mit Kasse senkt dieses Verlustrisiko auf Kosten eines geringeren erwarteten Endvermögens.
 
 ## Beispiele
 
@@ -423,6 +685,37 @@ aktualisiert: 2026-12-13
 - Über sieben Jahre schoss er etwa 20.000 Dollar nach und holte alles innerhalb von drei Monaten zurück, als es stimmte. Inzwischen entnimmt er Geld für den Lebensunterhalt.
 - Trevor Harnetts Persönlichkeit lag daran, häufig zu handeln und die Verluste unter Kontrolle zu halten; selten entglitt ihm ein Tag.
 - Er blieb in dieser risikoscheuen Komfortzone. Als Introvertierter, der am Computer stark war, fand er den Pit-Handel nicht passend, zu dem man ihm 1998 nach dem College-Abschluss riet, und ging auf die entstehende elektronische Globex-Plattform.
+- Zwei Spieler mit je 100 Dukaten, die je die Hälfte setzen, erleiden je einen erwarteten Verlust von mehr als 13 Dukaten. Derselbe Einsatz von 50 Dukaten bei 200 Dukaten Ausgangsvermögen kostet erwartet wenig mehr als 6 Dukaten. Die Unklugheit wächst mit dem ausgesetzten Anteil.
+- Die Institution setzte bis zu 30 Prozent in einen einzelnen Hedge und einmal 150 Prozent in eine einzelne Arbitrage. Bei Kaufman and Broad wurden Stammaktien leerverkauft und Warrants im Verhältnis drei Aktien zu vier Warrants gekauft, Long-Marktwert etwa 14 Prozent und Short-Marktwert etwa 20 Prozent des Vermögens; die Abbildung nennt 15.000 Warrants long und 11.200 Aktien short.
+- Im Warrant-Geschäft wurden Common und Warrants im Verhältnis von drei Aktien zu vier Warrants gegeneinander gestellt, die Long-Seite mit etwa 14 Prozent und die Short-Seite mit etwa 20 Prozent der Assets. Ein früherer 3:2-Hedge hielt 15.000 Warrants long gegen 11.200 Common short.
+- Im Zahlenbeispiel zu Modell IV bleibt die riskante Position bei 79.502 Dollar, von einem Kapital von minus 22.986 Dollar bis 1.000.000 Dollar. Der maximale Periodenverlust daraus ist 3.180 Dollar.
+- Mit 1−β = 1,1 betont die Erwartungsnutzenstrategie auf der Beispielbahn die Aktien und rendiert über das Jahr 24 Prozent; die Prozesskontrolle auf denselben Preisen rendiert 42 Prozent.
+- Stewart Enterprises: Wahrscheinlichkeiten 0,80, 0,19 und 0,01, Renditen über 100 Prozent, über 0 und minus 100 Prozent in 24 Monaten. Die konservative Rechnung ergibt den Kelly-Bruch 0,975. Pabrai setzte 10 Prozent des Fonds.
+- Buffett: meist 5 Positionen. Bei 50 bis 200 Millionen 80 Prozent in fünf Positionen und 25 Prozent in der größten. American Express bis 40 Prozent, GEICO der Großteil des Nettovermögens, der Treasury-Spread bis 75 Prozent des Portfolios. Weil der Kelly-Bruch unter 1 liegt, sind 25 bis 40 Prozent des Nettovermögens mehr als 0,25 bis 0,40 des Kelly-Bruchs.
+- Proebsting: zuerst 25 Prozent bei Quote 2 zu 1, dann zusätzlich 0,225 bei Quote 5 zu 1, zusammen 0,475, mehr als die 0,40, die 5 zu 1 allein verlangen. Nach einem ersten Vermögenrelativ 1 plus u oder 1 minus d ist der Zusatzbruch bei 5 zu 1 gleich (4 minus u minus 5d) durch 10.
+- Bill Gross setzte die Blackjack-Einsätze proportional zum Vorteil nach Kelly und brachte 200 Dollar auf 10.000 Dollar. Bei PIMCO gelte dieselbe Bemessung für 200 Dollar wie für fast 1 Billion Dollar.
+- Der optimale Anteil kann bei winzigem Abstand der Nutzen fast um das ganze Kapital springen. Im Beispiel ist der eine Anteil 1 durch (a mal n) und der andere 1, sobald a mal p größer ist als q mal ε mal (2n minus 1) mal (n minus 1) durch (n plus 1). Der erwartete Nutzen jeder Aufteilung unterscheidet sich dabei nur um den Abstand der beiden Nutzen.
+- Für die Gelegenheit mit vollem Kelly-Einsatz 0,140 lauten die Vermögensanteile von 1,75-Kelly bis 0,25-Kelly: 0,245, 0,210, 0,175, 0,140, 0,105, 0,070 und 0,035. Für die Gelegenheit mit vollem Einsatz 0,070 sind es 0,1225, 0,105, 0,0875, 0,070, 0,0525, 0,035 und 0,0175.
+- Die übrigen vollen Kelly-Anteile sind 0,047, 0,035 und 0,028. Die simulierten Anteile sind die entsprechenden Bruchteile oder Vielfachen. Weil die Einsätze klein sind, ist der investierte Anteil des aktuellen Vermögens bei keinem Bruchteil hoch.
+- In Fall I ist der Anteil des Kapitals im riskanten Asset zwischen 0,4 und 2,4 gewählt. Der Kelly-optimale Anteil ist 2,8655, sodass ein Anteil von 2,4 etwa 0,84-Kelly entspricht. In Fall II ist der Kelly-Anteil an Aktien 1,5288.
+- Bei Blackjack mit 2 Prozent Vorteil, Erfolgswahrscheinlichkeit 0,51 und Verlustwahrscheinlichkeit 0,49, zeigt die Abbildung die Wahrscheinlichkeit von Verdoppeln und Vervierfachen vor dem Halbieren gegen den gesetzten Anteil.
+- Der optimale Einsatz kann sehr groß sein: 64 Prozent auf den 3-zu-5-Favoriten im Breeders Cup Classic 1984 und 74 Prozent auf den Januar-Effekt. Thorp und Ziemba verwendeten beim Rennen einen niedrigen anteiligen Einsatz.
+- Blackjack hat einen gewichteten Vorteil von etwa 2 Prozent und wird als Bernoulli-Versuch mit Erfolgswahrscheinlichkeit 0,51 angenähert. Der optimale Einsatz ist 2 Prozent des Vermögens. Professionelle Teams wählen den Bruchteil oft zwischen 0,2 und 0,8.
+- An einem durchschnittlichen Vollblut-Renntag finden sich etwa zwei bis vier profitable Wetten mit einem Vorteil von 10 Prozent oder mehr. Die optimale Einsatzgröße reicht über die vier Anwendungen von über der Hälfte bis zu weniger als einem Millionstel des Vermögens.
+- Bei Lotto liegen die erwarteten Auszahlungen typischerweise bei 40 bis 50 Prozent. Selbst wenn die Quoten durch Wetten auf unbeliebte Zahlen günstig werden, sind die Kelly-Einsätze extrem klein. Oft ist ein siebenstelliges Vermögen nötig, um ein einzelnes 1-Dollar-Ticket zu rechtfertigen.
+- Clark und Ziemba (1987) erhalten für den Januar-Trade, long kleine Aktien und short große Aktien über Index-Futures, einen wachstumsoptimalen Einsatz von 74 Prozent des Kapitals.
+- Bei Log-Nutzen und 10.000 Dollar sind die Summen in Santa Anita 11.932 Dollar auf 14 Place-Wetten und 104.142 Dollar auf 77 Show-Wetten, in Exhibition Park 4.954 Dollar auf 17 Place-Wetten und 33.507 Dollar auf 94 Show-Wetten.
+- In Santa Anita liegen bei Show 57,1 Prozent der Wetten und 85,3 Prozent des Betrags über 1.001 Dollar; in Exhibition Park sind es 9,7 Prozent der Show-Wetten und 39,5 Prozent des Show-Betrags.
+- Linearer Nutzen mit demselben Startvermögen endet bei 14.818 Dollar in Exhibition Park und bei 10.910 Dollar in Santa Anita.
+- Die Q-Korrektur hebt die Show-Wette auf Sunny's Halo bei 1.000 Dollar Vermögen von 48 auf 52 Dollar.
+- In Aqueduct 1981/82, Santa Anita, Exhibition Park und an den Derby-Tagen ist die häufigste Systemwette Show auf einen Favoriten; Show macht etwa 85 Prozent der Wetten aus und Place etwa 15 Prozent.
+- Bei Power −15 kommen Small Stocks erstmals im letzten Quartal 1939 ins Portfolio, steigen bis zum ersten Quartal 1950 auf 19 Prozent und verschwinden bis Mitte 1951, 47 Quartale später, vor allem zulasten der Common Stocks.
+- Nach einer fast vollständigen Pause im Rest der 1950er liegen Small Stocks bei Power −15 ab dem zweiten Quartal 1960 für 55 Quartale in Folge im Portfolio, mit einem Höchstanteil von 30 Prozent im zweiten Quartal 1962, wiederum im Wesentlichen zulasten der Common Stocks.
+- In der zweiten Hälfte 1973 ersetzen die Small Stocks bei Power −15 den risikofreien Titel; ab Anfang 1978 verdrängen sie zuerst vor allem den risikofreien Titel und ab dem letzten Quartal 1982 die Common Stocks.
+- 130/20 setzt den gleich gewichteten Index auf 130 Prozent long und den kapitalisierungsgewichteten Index auf 20 Prozent short.
+- Unter Log-Nutzen und 2 Prozent risikolosem Zins wiegt das Marktportfolio bei Funding Ratio 0,9 minus 11,5 Prozent, bei 1 genau 0 und bei 1,5 genau 24,6 Prozent; der risikolose Anteil fällt von 94,9 über 85,1 auf 65,6 Prozent, der Liability-Hedge von 14,8 über 13,3 auf 8,9 Prozent.
+- Im Tangency-Portfolio sind die großen Long-Positionen US-Aktien mit 83,9 Prozent und EMU-Anleihen mit 138,5 Prozent; substanzielle Shorts liegen in kanadischen Aktien mit −39,2 Prozent und Schweizer Anleihen mit −77,7 Prozent.
+- Mehr als 126 Prozent des Liability-Hedge liegen in US-Anleihen.
 
 ## Unterschiedliche Quellenpositionen
 

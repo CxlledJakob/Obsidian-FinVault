@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Hedging
@@ -425,6 +425,64 @@ aktualisiert: 2026-12-13
 - Dieselbe Absicherung gilt für Sektoren, etwa um ein Gesamt-Exposure zur Ölindustrie zu vermeiden, und zwar auch für Aktien außerhalb der Branche, weil potenziell jede Aktie ein Exposure auf diesen Faktor hat.
 - Ein nur langes Buch ist dem Markt ausgesetzt: stürzt der Markt, stürzt das Portfolio mit, unabhängig von der genauen Zusammensetzung. Ein Paarschema ist per Definition nicht so einseitig ausgerichtet.
 - Das Risikomanagement der frühen Paarportfolios mit Barra-Modellen war rudimentär. Verfeinerungen kamen, als mehr Kontrolle über die Renditeschwankung erwünscht war und die Erfahrung strukturelle Schwächen zeigte.
+- Ein Warrant ist das Recht, bis zu einem Verfallstag eine bestimmte Zahl Stammaktien zu einem bestimmten Preis zu kaufen; Warrants ohne Verfall heißen unbefristet. Thorp normiert auf einen Warrant plus Ausübungspreis E für eine Aktie.
+- Normal gilt W größer als S minus E, sonst ließen sich Warrants kaufen und Aktien leerverkaufen, die Warrants in Aktien wandeln und gegen die Leerposition liefern, mit Gewinn S minus W minus E ohne Kommissionen. Wegen Dividenden oder Stimmrechten gilt normal auch W kleiner als S.
+- Die Punkte aus Warrantpreis und Aktienpreis liegen nahe Kurven, die qualitativ der Familie W gleich (S hoch z plus E hoch z) hoch 1/z minus E gleichen, mit z gleich 1,3 plus 5,3 geteilt durch die Restlaufzeit in Monaten.
+- Der Warrant-Hedge verkauft überteuerte Warrants leer und kauft gleichzeitig Aktien in festem Verhältnis, im Allgemeinen ein bis drei Warrants je gekaufter Aktie, und hält die Position bis kurz vor Verfall, wenn der Warrant zu einem korrekten Preis gehandelt wird.
+- Der Hedge mischt eine Leerverkaufsseite mit etwa 34,5 Prozent Jahreserwartung und eine Aktienseite mit etwa 10 Prozent; die Gesamterwartung liegt dazwischen. Die Risiken heben sich tendenziell auf: die Aktie gewinnt bei steigendem Kurs, der Leerverkauf des Warrants bei fallendem, und verliert nur, wenn die Aktie stark steigt.
+- Die statische Strategie, den Hedge unverändert bis zum Verfall zu halten, ist nicht optimal. Zwischenschritte im Sinn der dynamischen Programmierung führen zu deutlich besseren dynamischen Strategien.
+- Ist die Mischung des Warrant-Hedges größer als 1, ist das Infimum der Auszahlung minus unendlich. Dann hat jeder positive Bruchteil eine positive Wahrscheinlichkeit, mindestens die ganze Einheit zu verlieren, und E log weist jede Wette zurück. Das ist unrealistisch, weil der Broker vor dem Verlust des Eigenkapitals liquidiert und die Strategie die Position schließt, wenn die Aktie deutlich über dem Ausübungspreis liegt.
+- Ein Wandel-Hedge kauft das relativ zu billige Papier und verkauft eine passende Menge des relativ zu teuren leer. Typisch wird in einem einzelnen Hedge 50 bis 125 Prozent so viel Aktie in Aktienäquivalenten leerverkauft, wie long gehalten wird; die Menge wird so gewählt, dass das Risiko minimal wird.
+- Das Risiko eines geeigneten Wandel-Hedges, also die Vermögensänderung bei Marktbewegungen, soll viel kleiner sein als bei gewöhnlichen Long-Positionen in Aktien. Die Rendite des Hedges ist vergleichsweise unempfindlich gegen Änderungen der geschätzten Trend- und Varianzparameter.
+- Beteiligte Papiere sind Stammaktien, Wandelanleihen, Wandelvorzüge und Bezugsrechtsoptionsscheine. Puts, Calls und Straddles können das Wandelpapier ersetzen und können geschrieben oder gekauft werden.
+- Thorp und Kassouf wiesen eine annualisierte Rendite in der Größenordnung von 25 Prozent je Jahr aus. Dem werden 20 bis 25 Prozent je Jahr gegenübergestellt, bei einer langfristigen Rate von etwa 8 Prozent für gelistete Stammaktien und deutlich geringerem Risiko.
+- Der optimale Mix von Warrants long gegen Common short maximiert G(f) gleich E log(1 plus f tief S mal S plus f tief W mal W). Die Rechenverfahren dafür sind zu lang, um in dem Aufsatz ausgeführt zu werden.
+- Der Hedge zur besten linearen Anpassung von W an S hat eine Standardabweichung von ungefähr (1 minus 0,99) hoch 1/2 gleich 0,1. Daraus folgt, dass die Standardabweichung des optimalen Hedge-Portfolios wahrscheinlich nahe 0,1 liegt.
+- Hohe Rendite und niedriges Risiko dieses Hedges bleiben unter breiten Variationen der Parameter m und σ erhalten.
+- Die Hindsight-Allocation-Option zahlt in n das Vermögen, das ein Dollar nach dem besten konstant rebalancierten Portfolio auf die beobachtete Aktien- und Anleiheentwicklung erzielt.
+- Wer unsicher ist, wie das Vermögen zwischen Aktien und Anleihen aufzuteilen ist, erreicht mit dem Kauf dieser Option die Performance der besten konstanten Vermögensallokation bei voller Kenntnis der tatsächlichen Marktperformance.
+- Im vollständigen Markt aus einer Aktie und einer Anleihe lässt sich das im Nachhinein beste konstant rebalancierte Portfolio bei einem eindeutigen Anfangsvermögen perfekt hedgen. Dieses Anfangsvermögen ist der No-Arbitrage-Preis der Hindsight-Allocation-Option.
+- Ist die Natur durch das Binomialmodell oder das geometrische Wiener-Modell eingeschränkt, ist das Max-Min-Verhältnis der Vermögen von Investor und Natur der Kehrwert dieses eindeutigen Anfangsvermögens.
+- Gleichung (1) legt nahe, dass das Vermögen S_n der nichtantizipierenden Strategie eine Arbitragemöglichkeit ist, wenn der Optionspreis über 1/V_n liegt.
+- Im Zwei-Fonds-Satz von Davis und Lleo ist das Korrekturportfolio C ein intertemporales Hedgeportfolio; unter bestimmten Annahmen ist C das risikofreie Asset.
+- Jedes Portfolio ist eine Linearkombination aus einem Fonds, einem Indexfonds und einem Long-Short-Hedgefonds mit riskanten und risikofreien Allokationen; die Gewichte hängen von der Risikoempfindlichkeit ab.
+- Rudolf und Ziemba (2004) geben einen Vier-Fonds-Satz mit Verbindlichkeiten.
+- Portfolio Insurance im weiten Sinn ist jede Strategie, die den Portfoliowert nicht unter eine Grenze fallen lässt; neben CPPI beschreiben Luskin (1988) Absicherungen mit Optionen.
+- Browne zeigt, dass die Wachstumspolitiken bei erzwungener Entnahme einen proportionalen Abstand zum Floor investieren, analog zu den CPPI-Politiken, und diese damit unabhängig von einer einzelnen Nutzenfunktion rechtfertigen. Black und Perold (1992) hatten CPPI für einen speziellen Konsum-Nutzen oberhalb des Floors hergeleitet.
+- Die wachstumsoptimale Politik in der sicheren Region ist eine CPPI-Form im Sinn von Black und Perold (1992): c/r bleibt im sicheren Asset, und nur ein konstanter Anteil des Überschusses liegt in der riskanten Aktie.
+- Diese Absicherung macht die untere Grenze von oben unerreichbar. Der Investor verlässt die sichere Region fast sicher nie wieder.
+- Portfolio C heißt in der Finanzökonomie intertemporaler Hedging-Term: eine große Position im Kurzfristzins plus Positionen, die die Kombewegung von Assets und Bewertungsfaktoren handeln.
+- Im Benchmark-Fall enthält C neben dem Geldmarkt und der Asset-Faktor-Strategie eine Allokation, die das Risikoprofil des Benchmarks nachbildet.
+- Der Long-Short-Hedgefonds H hat als einzigen Zweck, die Kombewegung von Assets und Faktoren zu handeln. Er hat Nettogewicht null und ist ein makroorientiertes Overlay innerhalb der Assetallokation.
+- Besteht der Benchmark nur aus gehandelten Assets, entfällt der lineare Schätzer u. Das Benchmarkrisiko wird durch die direkte Allokation v repliziert.
+- Das Gesetz des minimalen Preises ersetzt das Gesetz des einheitlichen Preises: bildet ein faires Portfolio eine gegebene nichtnegative Auszahlung zu einem Fälligkeitstermin nach, ist es unter allen nichtnegativen Portfolios, die diese Auszahlung nachbilden, das minimale.
+- Mehrere selbstfinanzierende Portfolios können dieselbe Auszahlung perfekt replizieren. Das ist mit dem klassischen Law of One Price unvereinbar. Das minimale Replikationsportfolio kennzeichnet auch in einem unvollständigen Markt den ökonomisch richtigen Preisprozess.
+- Das faire Replikationsportfolio ist der billigste Hedge und in einem wettbewerblichen Markt der ökonomisch richtige Preis. Bewertung allein über Hedging oder klassische Arbitragefreiheit, wie in der Arbitrage Pricing Theory (Ross 1976), kann deutlich teurere Preise liefern als faire Preisprozesse (Platen 2009).
+- Bei nicht absicherbaren Ansprüchen wird der absicherbare Teil über das minimale Hedgeportfolio repliziert, und der benchmarked nicht absicherbare Teil bleibt unberührt. Die Real-World-Preisformel ist die Kleinste-Quadrate-Projektion des benchmarked Anspruchs auf die Menge der aktuellen benchmarked Preise.
+- Der benchmarked Hedgefehler hat den Erwartungswert null, und seine Varianz wird minimiert. Das verallgemeinert die lokale Risikominimierung (Föllmer und Schweizer 1991, Hofmann, Platen und Schweizer 1992, Schweizer 1995).
+- Utility-Indifference-Pricing im Sinne von Davis (1997) führt in unvollständigen Jump-Diffusion-Märkten wieder auf die Real-World-Preisformel (Platen und Heath 2006).
+- Rudolf und Ziemba maximieren den intertemporalen erwarteten Nutzen des Überschusses der Assets über die Verbindlichkeiten; Asset- und Liability-Rendite folgen Itô-Prozessen in Abhängigkeit von einer riskanten Zustandsvariable.
+- Das Optimum hält vier Fonds: das Marktportfolio, das Hedgeportfolio der Zustandsvariable, das Hedgeportfolio der Verbindlichkeiten und das risikolose Asset.
+- Das ist ein Vier-Fonds-CAPM; Merton hat ein Drei-Fonds-CAPM, das Sharpe-Lintner-Mossin-CAPM zwei Fonds.
+- Das Hedgeportfolio der Zustandsvariable maximiert die Korrelation zu dieser Variable und ist damit der beste Hedge gegen ihre Varianz.
+- Der Liability-Hedge ist unabhängig von den Präferenzen und hängt nur vom Funding Ratio ab.
+- Bei hyperbolischer Risikoaversion, die negativen Exponentialnutzen, Potenznutzen und Log-Nutzen umfasst, sind die Anlagen im Hedgeportfolio der Zustandsvariable ebenfalls präferenzunabhängig.
+- Bei Kelly-Log-Nutzen hängt die Anlage im Marktportfolio nur vom aktuellen Funding Ratio ab.
+- Der Bestand im Liability-Hedge-Portfolio hängt nur von der aktuellen Funding Ratio ab und ist unabhängig von der Nutzenfunktion; je niedriger die Funding Ratio, desto höher der Anteil.
+- Das Niveau des Liability-Hedge ist c geteilt durch F(t), das des Zustandshidge minus b mal Y(t) J_SY geteilt durch A(t) J_SS, das des Marktportfolios minus a mal J_S geteilt durch A(t) J_SS.
+- Der risikolose Anteil ist 1 plus a mal J_S/(A J_SS) plus b mal Y J_SY/(A J_SS) minus c/F.
+- Für die Liabilities gibt es am Markt kein direktes Hedge-Instrument gegen Lohnanstiege oder Inflation; Gleichung (9) konstruiert den Liability-Hedge und löst das bei Ezra (1991) und Black (1989) angesprochene Problem intertemporal.
+- Enthält das Universum Forward-Kontrakte auf die Zustandsvariable, besteht der Zustandshidge aus diesem einen Forward und ist ein perfekter Hedge; sonst ist er das Portfolio maximaler Korrelation mit der Zustandsvariable.
+- Unter HARA ist das Gewicht des Zustandshidge präferenzunabhängig und gleich dem negativen Beta gegenüber der Zustandsvariable.
+- Korrelationen von Wertpapierrenditen reichen von nahezu −1 bis nahezu +1; eine extreme Korrelation lässt sich durch Hedging ausnutzen.
+- Ein risikoaverser Investor kann Kombinationen erwerben, bei denen sich die Erwartungen addieren und die Risiken tendenziell aufheben; der optimale Einsatzbruch kann sehr groß werden.
+- Fällt im Zwillingsbeispiel die Korrelation von 1 auf −(1 − m)/(1 + m), steigt der optimale Bruch je Seite von m/2 auf 1/2.
+- Bei Korrelation −1 zweier symmetrischer günstiger Wetten ist g(f) = ln(1 + 2 m f) und steigt mit f unbegrenzt; es ist so viel wie möglich zu setzen. Das ist die sichere Sache.
+- Die klassische Arbitrage kauft das relativ zu billige und verkauft das relativ zu teure von zwei gleichen oder gleichwertigen Titeln leer, erzeugt Korrelation −1 und schließt einen risikolosen Gewinn ein.
+- 1983 kaufte die Partnership für 330 Millionen Dollar alte AT&T und verkaufte für 332,5 Millionen Dollar die when-issued neue AT&T plus die sieben regionalen Telefongesellschaften leer; ein großer Teil lief als einzelner Trade und war damals der größte Blocktrade nach Dollarvolumen an der New York Stock Exchange, am 1. Dezember 1983.
+- Thorps ab November 1969 nach Kelly geführte Partnership war auf Convertible Hedging spezialisiert, marktneutral mit näherungsweise null Korrelation zum Markt, und verzinst etwa 20 Prozent jährlich bei etwa 6 Prozent Standardabweichung über 28,5 Jahre bis Mai 1998.
+- In den ersten 20 Monaten betrug der Gewinn 39,9 Prozent gegen +4,2 Prozent des Dow Jones Industrial Average.
+- Der Erlös aus Leerverkäufen verzinst sich zum Satz r minus einem Abschlag, und dieser Abschlag ändert den Drift des Portfolios.
 
 ## Funktionsweise
 
@@ -512,6 +570,12 @@ aktualisiert: 2026-12-13
 - Die Hedge Ratio zwischen GLD und GDX wird nur auf dem Trainingsset durch lineare Regression der adjustierten Schlüsse von GLD auf GDX geschätzt. Die Hedge Ratio ist das Beta.
 - Der Spread ist der adjustierte Schluss von GLD minus Hedge-Ratio mal den adjustierten Schluss von GDX.
 - Graham arbitragierte, indem er eine Aktie verkaufte und gleichzeitig eine andere kaufte oder Aktien gegen die Wandelanleihen desselben Emittenten handelte und so einen Gewinn einschloss, der so nahe an einer Garantie lag, wie die Wechselfälle der Finanzmärkte es zuließen.
+- Duration Enhancing Overlay verlängert die Duration, indem ein Swap oder ein Long-Future auf langlaufende Staatsanleihen eingegangen wird: long der langfristigen Anleihe und short des T-Bills.
+- Für einen Defined-Benefit-Plan hilft DEO, die Duration von Assets und Liabilities anzugleichen.
+- Dynamisches DEO nutzt Signale aus Zinsen, Aktienmarktrenditen und der eigenen jüngeren Performance, folgt der Tendenz der Zinsen und dem Volatilitätsniveau der Aktienrenditen und erhöht die Kapitalbindung, wenn die Aktienvolatilität steigt.
+- DEO unterstellt, dass auf einen schlechten Tag ein Bündel weiterer schlechter Tage folgt.
+- Der Princeton University Index liest die Terminkurve: scharfes Contango heißt, dass vor allem Konsumenten hedgen, Backwardation, dass vor allem Produzenten hedgen; Hedger zahlen im langfristigen Mittel erwartete Kosten, und die Positionen werden auf positive Erwartungswerte ausgerichtet.
+- Die Overlay-Variablen brauchen keine eigene Kreditaufnahme und kein eigenes Kapital; die Kernanlagen dienen als Margin für die Overlay-Strategien.
 
 ## Voraussetzungen
 
@@ -552,6 +616,8 @@ aktualisiert: 2026-12-13
 - Der Verkauf eines im Geld liegenden Calls schützt stark und nimmt den größten Teil des Aufwärtspotenzials. Der Verkauf eines aus dem Geld liegenden Calls schützt weniger und lässt weiteres Aufwärtspotenzial. Viele Covered Writes verkaufen am Geld liegende Optionen, weil dort der Zeitwert am größten ist. Bleibt der Markt nahe am aktuellen Kurs, steigt eine so abgesicherte Position am stärksten.
 - Aktie bei 100: Der Verkauf eines 95-Calls zu 6,50 hält den Investor bis zu einem Fall auf 93,50 mindestens ausgeglichen. Steigt die Aktie, wird sie beim Strike 95 abgerufen. Der behaltene Zeitwert ist 1,50. Der Verkauf eines 105-Calls zu 2,00 schützt nur bis 98 und lässt die Teilnahme bis 105 zu. Darüber wird die Aktie abgerufen.
 - Bei einem Basis von 100 kann der Long-Hedger einen 95-Put kaufen und einen 105-Call verkaufen. Unter 95 übt er den Put aus, nach oben nimmt er bis 105 teil.
+- Lassen sich benchmarked Hedgefehler im großen Buch einer gut diversifizierten Bank oder Versicherung streuen, verschwindet der gesamte benchmarked Hedgefehler asymptotisch nach dem Gesetz der großen Zahlen, und der Markt wird aus dieser Sicht asymptotisch vollständig. Systematisch teurere Preise machen das Institut weniger wettbewerbsfähig, niedrigere Preise machen es nicht tragfähig.
+- Das Modell schlägt ein Produkt für Investmentbanken vor: Pensions- und Lebensversicherungsfonds brauchen Schutz gegen unerwartete Änderungen der Lohn- und Gehaltswachstumsraten, und die Bank kann diese Positionen mit dem Liability-Hedge-Portfolio aus Gleichung (9) absichern.
 
 ## Regeln und Kriterien
 
@@ -592,6 +658,9 @@ aktualisiert: 2026-12-13
 - Bei internationalen Anlagen ist das Fremdwährungsrisiko zu bedenken und ein Hedge zu erwägen.
 - Vergleiche eines nicht wandelbaren Vorzugs mit der Stammaktie derselben Firma sind nur verlässlich, wenn der Vorzug kumulative Dividenden trägt.
 - Bei außergewöhnlicher Prosperität kann die Stammaktie am Ende deutlich mehr wert sein als der Vorzug. Dazwischen liegt eine Phase, in der die Vorzugsdividende wieder einsetzt und die Rückstände getilgt werden. Das begünstigt den Vorzug direkt und setzt seinen Marktwert eine Zeit lang wahrscheinlich weit über den der Stammaktie. Bei spürbarer Besserung sollte der auf niedrigem Niveau gekaufte Vorzug besser abschneiden als die Stammaktie.
+- Ein gesetzlicher Schwellenwert von beispielsweise 4 Prozent im Jahr ist ungeeignet, wenn die Löhne stärker wachsen, weil die Liabilities dann nicht durch die Assets gedeckt werden; stattdessen soll ein Portfolio die durch Lohnvolatilität verursachten Schwankungen der Surplus-Rendite glätten.
+- Weil der Liability-Hedge nur von der Funding Ratio abhängt, müssen die Präferenzen der Versicherten für die Aufsicht nicht spezifiziert werden.
+- Bei k Zustandsvariablen, hier k Fremdwährungen, folgt ein (k+3)-Fonds-Theorem; fünf Währungen bedeuten acht Fonds, und Gleichung (16) ist nur numerisch lösbar, weil die rechte Seite von w abhängt.
 
 ## Risiken und Grenzen
 
@@ -635,6 +704,10 @@ aktualisiert: 2026-12-13
 - Illiquidität, fehlende Transparenz, riesige Größe, eingebetteter Hebel und hohe Gebühren mancher Hedgefonds wären Warnzeichen; value-orientierte Auswahl würden sie wahrscheinlich billigen.
 - Die übliche Gebühr ist 1 bis 2 Prozent des verwalteten Vermögens jährlich plus 20 Prozent der Gewinne, manchmal mehr; das verwaltete Vermögen lag nahe 2 Billionen Dollar.
 - Anfang der 1990er war ein Hedge der norwegischen Aktien, deren Kurse nach einer vom Golfkrieg ausgelösten Schifffahrtskrise eingebrochen waren, untragbar teuer, weil er weitere Rückgänge der skandinavischen Währungen einpreiste. Die Währung war zusammen mit den Aktien unterbewertet, und das Ende des Golfkriegs wäre für beide bullish gewesen.
+- Der Leerverkauf der Warrants hat trotz hoher Gesamterwartung gelegentlich große Verluste, die nach dem Kriterium des zweiten Teils äußerst unerwünscht sind. Der Hedge senkt diese Varianz stark und behält eine hohe Erwartung.
+- Kommissionen werden in der ganzen Herleitung vernachlässigt. Die Annahme, eine Aktie steige um mindestens t mit mindestens so großer Wahrscheinlichkeit, wie sie um mindestens t fällt, ist schwach und impliziert bereits, dass der erwartete künftige Preis über dem heutigen liegt.
+- Kassoufs Regressionsanpassung normaler Preiskurven für Warrants hat große systematische Fehler aus stark verzerrten Regressionstechniken und einen großen mittleren quadratischen Fehler. Als praktischer Prediktor von Warrantpreisen ist das Modell nicht sicher; als erste qualitative Beschreibung des Warrantverhaltens bleibt es brauchbar.
+- In der Fassung von 1969 beträgt die Varianz der Residuen 0,248, die Standardabweichung des normalisierten Warrantpreises y etwa 0,50 und der Standardfehler etwa 0,34. Die Mitte von y liegt zwischen 0 und 0,5 und nie darüber.
 
 ## Beispiele
 
@@ -725,11 +798,31 @@ aktualisiert: 2026-12-13
 - Im Februar 1927 stand die Stammaktie der Chicago Great Western Railroad bei 21½ und der 4-Prozent-Vorzug bei 32½, auf dem 44 Dollar Dividende je Aktie aufgelaufen waren.
 - Vor der Ankunft des Euro im Jahr 1992, so Russo, verlangte europäisches Anlegen die Umrechnung in eine Vielzahl von Währungen. Mehrere Währungspositionen zu führen ist umständlich und manchmal mit hohen Transaktionskosten verbunden.
 - Russo gab Figaro auf, die slowakische Süßwarentochter von Philip Morris, weil das Halten des slowakischen Währungsengagements zu teuer war.
+- Bei heutigem Aktienpreis 0,5 E und Warrantpreis 0,2 E sichert die Mischung m gleich 2 einen Endgewinn, wenn der Aktienpreis bei Verfall zwischen 0,1 E und 1,9 E liegt.
+- Der Endgewinn als Funktion des Aktienpreises bei Verfall ist ein umgekehrtes V mit der Spitze über dem Ausübungspreis.
+- Im lognormalen Rechenbeispiel mit 24 Monaten Restlaufzeit, a gleich 0,05 und 10 Prozent mittlerem Jahresanstieg ist der erwartete Gewinn 0,31 E, bei 70 Prozent Marge auf beide Seiten 63,3 Prozent oder 31,6 Prozent je Jahr.
+- Ab dem 3. November 1969 legte eine private Institution ihr ganzes Vermögen in Wandel-Hedges an und verteilte es nach dem Kelly-Kriterium. 1970 betrug der Gewinn +16,3 Prozent, besser als alle etwa 400 Mutual Funds im S&P-Stock-Guide, in einem Markt mit einem der schärfsten Einbrüche und einem der schärfsten Anstiege, plus 50 Prozent in 11 Monaten, seit dem Zweiten Weltkrieg.
+- Von 200 abgeschlossenen Hedges waren 190 Gewinner, 6 unverändert und 4 Verlierer. Die Verluste lagen zwischen 1 und 15 Prozent der Long-Seite der jeweiligen Anlage.
+- Kaufman and Broad: Als Näherung gilt Warrantpreis gleich 0,5 mal Aktienpreis für Aktienpreise bis 44 und gleich Aktienpreis minus 22 darüber. Ein Warrant plus 21,67 Dollar kaufte eine Aktie bis zum 1. März 1974. Der Hedge war 15.000 Warrants long und 11.200 Aktien short, Long-Seite etwa 14 Prozent und Short-Seite etwa 20 Prozent des Vermögens, und wurde in Stufen von der Gegend (38, 17) bis etwa (58, 36) geschlossen. Der Nettogewinn auf den anfänglichen Long-Marktwert betrug etwa 20 Prozent in sechs Monaten, bei einem Aktienanstieg von etwa 40 auf fast 60.
+- Auf ein Jahr gerechnet waren die Rendite der Aktie +10,5 Prozent, die des Warrants +34,8 Prozent, die Standardabweichungen 0,52 und 0,921 und die Korrelation 0,99. Der Hedge long Warrant und short Aktie hat damit eine deutlich positive Erwartung, und die Standardabweichung des besten linearen Hedges liegt nahe 0,1.
+- Nahe dem Punkt (38, 17) wurde ein 3:2-Hedge eröffnet, 15.000 Warrants long und 11.200 Common short. Die Position wurde in Stufen geschlossen, die letzte Liquidation lag etwa bei (58, 36).
+- Der institutionelle Investor leerverkaufte Common und kaufte Warrants im Verhältnis von drei Aktien zu vier Warrants. Der Anfangsmarktwert der Long-Seite war etwa 14 Prozent der Assets, der der Short-Seite etwa 20 Prozent.
+- Der Nettogewinn, gemessen am anfänglichen Marktwert der Long-Seite, betrug in sechs Monaten etwa 20 Prozent. Das Common stieg in dieser Zeit von etwa 40 auf fast 60.
+- Die Warrantbedingungen: ein Warrant plus 21,67 Dollar entspricht einer Aktie bis zum 1. März 1974, mit vollem Verwässerungsschutz. Die Gesellschaft darf den Ausübungspreis vorübergehend senken. Umlaufend sind 750.000 Warrants und 5.940.000 Aktien; die Dividende beträgt 0,05 Dollar ex 26. Oktober 1970.
+- Die Fallstudie legt einen US-Investor in die Aktien- und Anleihenmärkte der USA, Großbritanniens, Japans, der EWU, Kanadas und der Schweiz, mit Exposure in Euro, Pfund, Yen, kanadischem Dollar und Franken und mit acht Fonds, davon fünf Hedgeportfolios der Währungsrenditen.
+- Bei Funding Ratio eins gibt es keine Anlage im Marktportfolio und nur abnehmende Anlagen in den Währungs-Hedgeportfolios; die Portfolio-Betas gegen die fünf Währungen liegen bei allen Funding Ratios nahe null.
+- Je höher das Funding Ratio, desto höher die Anlage im Marktportfolio und desto niedriger die Anlagen im Liability-Hedge, im Zustandsvariablen-Hedge und im risikolosen Fonds.
+- Negative Währungs-Hedgeportfolios erhöhen die Währungsexposition.
+- Das Funding Ratio misst die Fähigkeit, Risiko zu tragen, und ersetzt damit Risikoaversionskoeffizienten als objektives Maß.
+- Mehr als 126 Prozent des Liability-Hedge-Portfolios liegen in US-Anleihen; sie sind der wesentliche Teil des besten Hedges gegen Schwankungen der Löhne und Gehälter, bei einem unterstellten risikolosen Zins von 2 Prozent im Jahr.
+- Die Anleihemärkte der jeweiligen Währung dominieren die Währungs-Hedge-Portfolios.
+- Negative Währungs-Hedge-Portfolios erhöhen das Währungs-Exposure, statt es abzusichern.
 
 ## Unterschiedliche Quellenpositionen
 
 - Nach Keynes und Hicks shorten die Besitzer der physischen Ware, die Hedger, Futures und erwarten, auf dem Hedge zu verlieren. Die Spekulanten sind netto long und kaufen nur Futures mit positiver Rollrendite, also mit einem Preis unter dem erwarteten künftigen Spot. Das ist die normale Backwardation.
 - Die Eselsbrücke lautet, Backwardation gehöre zu normal, und normal heiße, der Future liege immer unter dem Spot. Das ist nicht vollständig richtig: Rohöl, eine normale Ware, liegt über verschiedene Zeiträume in Contango.
+- Unter dem Benchmark-Ansatz können schwächere Arbitrageformen existieren, die der klassische No-Arbitrage-Ansatz ausschließt, darunter Free Snacks und Cheap Thrills (Loewenstein und Willard 2000) sowie Free Lunches with Vanishing Risk (Delbaen und Schachermayer 1998). Sie gefährden die ökonomische Tragfähigkeit nicht, lassen sich praktisch aber nicht ohne ausreichende Sicherheiten ausnutzen (Platen und Heath 2006). Starke Arbitrage, positives Vermögen aus Startkapital null, ist ausgeschlossen.
 
 ## Eigene Erkenntnisse
 

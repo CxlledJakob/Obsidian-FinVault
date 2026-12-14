@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Verlustserie
@@ -41,6 +41,8 @@ aktualisiert: 2026-12-13
 - Carstens' zweites Prognosetool gibt ein Gefühl für die erwartbaren Läufe nach oben und nach unten im eigenen Handel.
 - Normale Drawdowns von problematischen Einbrüchen zu trennen verlangt Wissen über die durchschnittliche Performance und über die erwartbare Abweichung von diesem Durchschnitt.
 - In Steenbargers frühem Handel beeinträchtigten wenige große Verlierer die Gesamtperformance; ein Meilenstein war, Verlusttrades konsistent kleiner zu halten als Gewinner.
+- Eine Folge sehr schlechter Ausgänge kann auch bei durchweg positivem Vorteil den größten Teil des Kapitals vernichten: in der Simulation fielen nach 700 Wetten mit je 14 Prozent Vorteil aus 1.000 Dollar noch 18 Dollar übrig.
+- Selbst Half-Kelly verlor in der schlechtesten Folge 85,5 Prozent, von 1.000 auf 145 Dollar.
 
 ## Funktionsweise
 
@@ -61,6 +63,11 @@ aktualisiert: 2026-12-13
 
 ## Beispiele
 
+- Von 172 Monaten waren negativ: Windsor 61, Berkshire 58, Quantum 53, Tiger 56, Ford 44.
+- Die Ford Foundation hatte ein Verlustjahr mit −1,96 Prozent, Berkshire zwei mit −23,1 und −19,9 Prozent.
+- Keynes verlor um 1929 mehr als 50 Prozent, bevor die Folgejahre die Verluste überkompensierten.
+- Medallion hatte von Januar 1993 bis April 2005 nur 17 Verlustmonate in 148 Monaten, 3 Verlustquartale in 46 und kein Verlustjahr.
+- Princeton-Newport hatte keine Verlustquartale und nur drei Verlustmonate.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Maximum Drawdown
@@ -28,6 +28,7 @@ aktualisiert: 2026-12-13
 - Dieses globale Maximum heißt High Watermark.
 - Der Maximum Drawdown ist die Differenz zwischen dem globalen Maximum der Equity-Kurve und dem globalen Minimum danach; das Minimum muss zeitlich später liegen.
 - In Prozent ist der Nenner die Equity an der High Watermark und der Zähler der Equity-Verlust seit diesem Stand.
+- Der Drawdown zur Zeit t ist der Abstand zwischen dem High-Water-Mark des Vermögenspfads, dem Maximum von Beginn bis t−1, und dem aktuellen Vermögen.
 
 ## Kernaussagen
 
@@ -148,6 +149,13 @@ aktualisiert: 2026-12-13
 - Die historisch typischen Verlustperioden des eigenen Handels kalibrieren die tägliche Variabilität, die toleriert werden soll.
 - Die kleine konsistente Kante erzeugt große Verluste, wenn das Risiko extrem hochgefahren wird.
 - Der P/L Forecaster soll mit den eigenen Daten so benutzt werden, dass das Niveau von Risiko, Ertrag und Drawdown den Handel finanziell lohnt, ohne einen mit den Schwankungen zu überwältigen.
+- Der im Wachstumsmodell verwendete Drawdown ist der periodenweise Abschlag: die Wahrscheinlichkeit, dass das Vermögen von einer Periode zur nächsten unter das b-fache fällt, mit b zwischen 0 und 1.
+- Diese periodenweise Schranke ist strenger als eine Vermögensuntergrenze nur am Planungshorizont. Sie zwingt früher und stärker in Anleihen und Cash.
+- Im Drei-Perioden-Beispiel mit Aktien, Anleihen und Cash wird die Strategie mit steigendem gesichertem Drawdown und steigendem Sicherheitsniveau konservativer, besonders nahe am Horizont.
+- Sachgemäßer kurz- und mittelfristiger Einsatz des Kelly-Kriteriums kann Vermögensziele erreichen und zugleich gegen Drawdowns schützen.
+- Auf dem Pfad des höchsten Endvermögens im Lauf über 700 Punkte treten bei 3/4-Kelly dennoch Verluste etwa von Entscheidungspunkt 610 bis 670 auf. Der größte Teil des Gewinns liegt in den letzten 100 Punkten, und die Volatilität ist bei höheren Kelly-Anteilen in der Regel größer.
+- Im Lauf mit T = 40 von Ziemba und Hausch ist das schlechteste Szenario für alle Anteile dasselbe, sodass der Vermögensverfall mit dem Kelly-Anteil zunimmt.
+- In Bicksler-Thorp Fall I hat der höchste Anteil den größten Vermögensrückfall. In Fall II wird der schlechteste Pfad beim Verschwinden des Vermögens abgebrochen, und aggressive Strategien gehen schnell bankrott.
 
 ## Funktionsweise
 
@@ -181,6 +189,7 @@ aktualisiert: 2026-12-13
 - Als Faustregel macht ein Drawdown von mehr als 10 Prozent eine hohe Sharpe Ratio unwahrscheinlich.
 - Auch ohne genaue Zahlen der Autoren lässt sich der Drawdown an der Equity-Kurve schätzen.
 - Welche Tiefe und Dauer man aushält, ohne zu liquidieren und die Strategie abzuschalten, etwa 20 Prozent und drei Monate oder 10 Prozent und ein Monat, ist mit dem Backtest zu vergleichen.
+- Zwei Schwellen von 12 und 16 Prozent, mit stückweiser Näherung, haben sich empirisch als robust erwiesen; oberhalb dieser Schwellen wird die isoelastische Nutzenfunktion mit Strafen belegt.
 
 ## Risiken und Grenzen
 
@@ -195,6 +204,9 @@ aktualisiert: 2026-12-13
 - Bei endlicher Stichprobe unterliegen der maximale Drawdown und die Durchschnittsrendite dem Zufall; die Strategie kann in einer kleinen Stichprobe nur Glück gehabt haben.
 - Relative Strength Momentum kann die Rendite steigern, senkt Volatilität und Maximum Drawdown aber kaum; diese Risiken können gegenüber vergleichbaren Buy-and-Hold-Portfolios sogar steigen.
 - Absolutes Momentum kann im Gegensatz dazu das extreme Abwärtsrisiko des Long-only-Investierens senken.
+- Voller Kelly ist durch Drawdowns gekennzeichnet, die für viele Anleger zu groß sind.
+- Bei Kelly-Brüchen über 1/2 treten große Drawdowns auf. Niedrigere Brüche können angebracht sein.
+- Ist das Szenario günstiger angesetzt als die Wirklichkeit, liegt der Einsatz über dem Kelly-Bruch und das Risiko steigt bei gleichzeitig geringerer Rendite.
 
 ## Beispiele
 
@@ -226,6 +238,12 @@ aktualisiert: 2026-12-13
 - In den Szenarien für Trader B mit einem ES-Kontrakt auf 20.000 Dollar, 52 Prozent Gewinntrades und einem Größenverhältnis von 1,10 waren Peak-to-Trough-Drawdowns von 700 bis 800 Dollar sichtbar.
 - Werden diese Drawdowns mit dem Faktor drei multipliziert, weil drei Kontrakte gehandelt werden, entstehen Drawdowns von 12 Prozent des Kontos.
 - Mit zehn Kontrakten wirken mögliche Drawdowns von mehr als 40 Prozent drückend, obwohl die mögliche Jahresrendite von 75 Prozent fantastisch aussieht.
+- Im Stewart-Szenario ist ein Totalverlust des Einsatzes mit Wahrscheinlichkeit 0,01 enthalten. Beim Kelly-Bruch 0,975 vernichtet dieses eine Szenario 97,5 Prozent des Kapitals.
+- Die Minima nach 700 Wetten betragen aus 1000 Dollar Startkapital 4 Dollar bei vollem Kelly, 56 bei 3/4-Kelly, 111 bei halbem Kelly, 513 bei 1/4-Kelly und 587 bei 1/8-Kelly. Bei den beiden kleinsten Anteilen wird nie mehr als die Hälfte verloren.
+- Vom 1. Juli 1999 bis 30. Juni 2009 liegt der maximale Drawdown der kombinierten Strategien bei 12,99 Prozent, gegen 50,80 Prozent beim S&P 500, 54,24 Prozent bei EAFE, 23,77 Prozent bei der 30-jährigen Anleihe, 54,50 Prozent beim AIG-Rohstoffindex und 61,03 Prozent beim GS-Rohstoffindex.
+- Das Verhältnis Rendite zu maximalem Drawdown ist für das integrierte System dem der Einzelbenchmarks überlegen.
+- Für DEO und PUI, jeweils 100 Prozent, Juli 1999 bis Juni 2009, betragen die Verhältnisse Rendite zu maximalem Drawdown 0,61 und 0,90; der schlechteste Monat ist −8,58 Prozent beziehungsweise −6,37 Prozent, der beste Monat 35,59 Prozent beziehungsweise 5,56 Prozent.
+- Die besten Abschnitte des kapitalisierungsgewichteten Index sind viel größer als die von DPT, die schlechtesten Abwärtsabschnitte sind bei DPT deutlich milder.
 
 ## Unterschiedliche Quellenpositionen
 

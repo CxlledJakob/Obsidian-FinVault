@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Fixed Fractional
@@ -19,6 +19,9 @@ aktualisiert: 2026-12-13
 ## Kurzdefinition
 
 - Das maximale Kapitalrisiko wird als Prozentsatz des verfügbaren Kontokapitals festgesetzt: 3 Prozent auf einen einzelnen Trade und 6 Prozent auf alle offenen Trades sind der akzeptierte Standard.
+- Proportionales oder Fixed-Fraction-Setzen heißt, je Versuch den festen Bruchteil f des aktuellen Kapitals zu setzen, mit f zwischen 0 und 1.
+- Eine Constant-Proportions-Strategie ist ein Vektor λ mit strikt positiven Komponenten, die sich zu eins summieren. In jeder Periode wird der konstante Anteil λk des aktuellen Vermögens in das k-te Asset investiert.
+- Fixed Fraction heißt, in jedem Versuch den festen Bruch f des dann aktuellen Kapitals zu setzen: B_i = f X_{i−1} mit 0 ≤ f ≤ 1.
 
 ## Kernaussagen
 
@@ -28,15 +31,143 @@ aktualisiert: 2026-12-13
 - Erfahrene Trader denken ihr Risiko in Prozent des Portfolios, nicht in absoluten Dollar, und erwägen, es zu kürzen, wenn sie auf das Jahr 5 Prozent im Minus sind.
 - Wer sich in Dollar kalibriert, tut sich schwer, die Handelsgröße mit wachsendem Portfolio zu erhöhen.
 - Wird die Handelsgröße verkleinert, standardisiert die Prozentkalibrierung das Risikomanagement. In Dollar werden Verluste laufen gelassen, weil sie absolut klein wirken. Ein Verlust von 20.000 Dollar auf 2.000.000 Dollar entspricht gefühlt 500 Dollar auf 50.000 Dollar, wenn in Prozent gedacht wird.
+- Bei den N Bernoulli-Versuchen wird jedes Mal derselbe Vermögensanteil f gesetzt. Nach M Gewinnen und N − M Verlusten ist das Vermögen (1+f) hoch M mal (1−f) hoch (N−M) mal das Anfangsvermögen.
+- Der optimale feste Anteil ist f* = p − q, der erwartete Gewinn je Versuch, sofern p ≥ q > 0. Ohne Edge ist der Anteil null.
+- Bei Auszahlung +B im Gewinn und −1 im Verlust ist der optimale feste Anteil f* = (Bp − q)/B, also der Edge geteilt durch die Quote B.
+- Kelly lässt jedes Mal einen festen Kapitalanteil f setzen. Ist p die Fehlerwahrscheinlichkeit und q die Wahrscheinlichkeit der korrekten Übertragung, dann maximiert der Anteil mit (1+f) = 2q und (1−f) = 2p die exponentielle Wachstumsrate, also f = q − p.
+- Im nicht endenden Spiel liegt dieser Anteil mit Wahrscheinlichkeit eins schließlich dauerhaft vor jedem anderen festen Anteil. Den ganzen Einsatz zu wählen, f = 1, maximiert nur den Erwartungswert des Kapitals und führt mit Wahrscheinlichkeit eins zum Ruin, wenn das verrauschte Spiel unbegrenzt weitergeht.
+- Im allgemeinen Fall ist der Anteil a(s|r) auf den s-ten Ausgang nach dem r-ten empfangenen Symbol gleich der bedingten Wahrscheinlichkeit q(s|r). Ohne Track Take gilt das auch dann, wenn die Quoten nicht fair sind: die ausgehängten Quoten werden bei der Aufteilung ignoriert.
+- Breimans optimale Strategie A* setzt feste Bruchteile des jeweils verfügbaren Vermögens; Geld wird als unendlich teilbar angenommen.
+- Beim Münzwurf mit p größer als 1/2 führt der Einsatz des ganzen Vermögens fast sicher in den Bankrott, während ein kleiner fester Bruchteil bei jedem Wurf das Vermögen nach dem Gesetz der großen Zahlen fast sicher gegen unendlich wachsen lässt.
+- Dubins und Savage untersuchen Fractionalizing-Strategien, die bei jedem Spiel einen festen Bruchteil setzen, und beschreiben den kritischen Bruchteil, unterhalb dessen das Vermögen fast sicher gegen unendlich und oberhalb dessen es fast sicher gegen 0 geht.
+- Kelly verlangt, dass der Spieler bei jedem Empfang eines bestimmten Symbols denselben Anteil setzt. Die gezeigte Überlegenheit gilt gegenüber anderen festen, von Zeit und Vergangenheit unabhängigen Aufteilungen; Strategien mit veränderlichem Anteil bleiben offen.
+- Asymptotisch ist das Vermögen unter A* mindestens so groß wie unter jeder anderen Strategie, und ist die Strategie auf lange Sicht nicht nahe an A*, ist A* unendlich viel größer. Das gilt, ob das Spiel günstig ist oder nicht.
+- Für eine nicht abbrechende Strategie, bei der kein Einsatzmultiplikator null wird, geht das Verhältnis des eigenen Vermögens zu dem unter A* genau dann fast sicher gegen 0, wenn die Summe der bedingten Wachstumsdefizite gegen unendlich divergiert.
+- Bei festem n und Ziel, die Wahrscheinlichkeit zu maximieren, nach n Münzwürfen eine Schranke zu erreichen, ist die beschriebene optimale Strategie unabhängig von p, solange p größer als 1/2 ist. A* setzt dagegen bei jedem Wurf den festen Bruchteil p minus q.
+- Satz 4: Der Unterschied zwischen der optimalen Wahrscheinlichkeit, das Ziel in n Würfen zu erreichen, und der Wahrscheinlichkeit unter A* geht mit n gleichmäßig über die Ausgangsquote gegen 0.
+- Breiman vermutet für die minimale erwartete Zeit bis zu einem festen endlichen Ziel eine Schwelle: unterhalb davon A*, ab dort ein Einsatz, der bei Gewinn das Vermögen genau auf das Ziel hebt.
+- Für f kleiner als 1 wird das Kapital bei Bernoulli-Versuchen nie exakt null. Ruin wird neu gedeutet: für jedes s größer als 0 geht die Wahrscheinlichkeit, dass Xn größer als s bleibt, gegen 0. Kapital wird als unendlich teilbar angenommen; das ist in praktischen Anwendungen keine ernste Einschränkung.
+- Bellman und Kalaba zeigen, dass f* gleich p minus q den Erwartungswert von log Xn nicht nur unter festen Bruchteilen maximiert, sondern in der Klasse aller Strategien.
+- Satz 7: Hängt die Auszahlung Qi nur vom i-ten Versuch ab und gibt es ein fi zwischen 0 und 1 mit positivem E log(1 plus fi Qi), dann gibt es ein fast sicher eindeutiges fi*, das E log(1 plus Fi Qi) maximiert. Für Bernoulli-Versuche mit pi größer als 1/2 ist fi* gleich pi minus qi.
+- Breiman: Unter beliebigen Strategien gibt es eine Fixed-Fraction-Strategie, die E log Xn maximiert. Eine feste Quote heißt, dass der Anteil an der Anlage Xn,j nicht von der Periode n abhängt.
+- Der Definitionsbereich von G ist der Schnitt des Simplex der Anteile, die sich zu höchstens 1 summieren und nicht negativ sind, mit den Halbräumen, in denen das Vermögen bei jedem Ergebnis positiv bleibt. Gibt es keine positive Wahrscheinlichkeit des Totalverlusts auf einer Anlage, ist der ganze Simplex zulässig.
+- Mossin: Die optimalen Strategien für log x und für x hoch γ durch γ, γ ungleich 0, sind feste Bruchteile, und nur für diese Nutzenfunktionen.
+- In den Modellen I bis III ist der optimale Betrag in jeder riskanten Chance proportional zu x plus Y, dem Kapital plus dem Barwert des Nichtkapitaleinkommens: z tief i Stern von x gleich (1 minus B) mal v tief i Stern mal (x plus Y).
+- Der optimale Mix der riskanten Anlagen ist unabhängig von Vermögen, Nichtkapitaleinkommen, Alter und Ungeduld zu konsumieren. Er hängt nur von den Renditeverteilungen, dem Zinssatz und der Einperioden-Nutzenfunktion des Konsums ab.
+- Bei logarithmischem Nutzen ist B gleich 1 minus α, der investierte Anteil von x plus Y also gleich dem Geduldfaktor α, und die Aufteilung dieses Anteils auf die riskanten Titel ist v-Stern. Die Konsumquote ist in jeder Hinsicht unabhängig von den Investitionsmöglichkeiten.
+- Ist das Nichtkapitaleinkommen null, ist in jedem der vier Modelle das Verhältnis des riskanten Portfolios zum Gesamtportfolio unabhängig vom Vermögen.
+- In Modell IV, negativ-exponentieller Nutzen, ist das Portfolio der produktiven Anlagen auf allen Vermögensstufen nach Mix und Betrag konstant und unabhängig vom Nichtkapitaleinkommen und von der Ungeduld.
+- Ohne Kredit und Leerverkauf ist der optimale Betrag in der riskanten Chance nur oberhalb einer positiven Schwelle b tief j proportional zu Kapital plus d. Diese Schwelle hängt von den Verteilungen aller künftigen Perioden ab und wächst mit dem Abstand zum Horizont nach b tief j gleich d plus 2 mal b tief j plus 1, mit b am Horizont gleich null.
+- Bei J gleich 11 und d gleich 1.000 ist b tief 1 gleich 1,023 Millionen. Liegt der Horizont zehn Perioden entfernt, ist der optimale Betrag in der riskanten Chance nur dann proportional zu Kapital plus d, wenn das Anfangsvermögen 1 Million Dollar deutlich übersteigt. Darunter, etwa x tief 2 unter 511.000 Dollar, ist die induzierte Nutzenfunktion keine positive lineare Transformation des Endnutzens.
+- Ist die absolute Kreditgrenze mindestens d geteilt durch 2, wird die Hälfte von (Kapital minus d) risikofrei gehalten, negativ also Kredit, und die Hälfte von (Kapital plus d) riskant angelegt. Diese Brüche sehen vermögensunabhängig aus, die Zulässigkeit der Grenze hängt aber von den künftigen Verteilungen ab.
+- Bei μ gleich null ist vollständige Myopie, und damit ein von künftigen Verteilungen freier fester Anteil, in den Fällen mit Margin-Schranke und mit Solvenzschranke optimal, bei einer absoluten Kreditobergrenze dagegen nicht.
+- Ein konstant rebalanciertes Portfolio stellt das Vermögen an jedem Handelstag auf dieselben Anteile der verfügbaren Assets zurück. Alles in ein einzelnes Asset zu legen und zu halten ist ein Spezialfall.
+- Sind die Marktrenditen von Tag zu Tag unabhängig und identisch verteilt, maximiert ein konstant rebalanciertes Portfolio den erwarteten Nutzen für eine weite Klasse von Nutzenfunktionen, einschließlich der Log-Nutzenfunktion.
+- Die Turnpike-Theorie findet eine noch breitere Klasse von Nutzenfunktionen, für die konstantes Rebalancing optimal wird, wenn der Anlagehorizont gegen unendlich geht, wegen ihres Verhaltens bei großem Vermögen (Huberman und Ross 1983, Cox und Huang 1992).
+- Das optimale konstant rebalancierte Portfolio hängt von der zugrunde liegenden Verteilung ab, die in der Praxis unbekannt ist. Das für die tatsächliche Marktfolge im Nachhinein berechnete beste konstant rebalancierte Portfolio ist ein Weg, mit diesem Mangel an Information umzugehen.
+- Eine Fixed-Fraction-Strategie setzt in jeder Runde denselben Bruch γ_k des Kapitals auf Situation k. Die Strategie γ* ist diejenige, die E(log F_m) maximiert.
+- Zulässig sind nichtnegative Brüche mit Summe höchstens 1. Anders als bei Breiman wird kein sicherer Einsatz mitgeführt, der die Summe der Brüche auf 1 zwingt.
+- Der Verlust übersteigt den Einsatz nicht, also X_k ≥ −1, und E des Betrags von X_k ist endlich. Das ist die einzige Einschränkung an die Zufallsvariablen und umfasst eine deutlich größere Klasse als Breimans diskrete Variablen.
+- Short-Verkäufe und Warenterminkontrakte lassen sich einbeziehen, weil die Haftung real durch das Gesamtvermögen begrenzt ist und der Ausdruck Betrag des Einsatzes entsprechend weit gelesen wird.
+- Der Spieler kann wiederholt reinvestieren und die Anteile ändern. Der Vektor der Brüche in Runde m darf Borel-messbar von allen bisherigen Ausgängen abhängen.
+- Die wiederholten Einheitswetten auf dieselbe Situation sind unabhängig und jeweils verteilt wie X_k.
+- φ ist konkav. Liegt die Summe der Brüche unter 1, existiert die partielle Ableitung nach γ_i und ist gleich E(X_i / (1 + γ · X)).
+- Die Kelly-Breiman-Strategie wiederholt in jeder Periode denselben Bruchvektor γ*, der E(log F_m) maximiert.
+- φ ist dort stetig, wo es endlich ist, und nimmt auf der zulässigen Menge ein Maximum an. Eine auf endlich viele Dezimalen gerundete Näherung von γ* liegt deshalb nahe an der optimalen Leistung.
+- Es gibt stets ein optimales γ*. Ein Spiel, bei dem jeder etwas größere Einsatz besser wäre und der Volleinsatz zugleich am schlechtesten, tritt nicht auf.
+- Auf eine einzelne uniforme Variable auf dem Intervall von −1 bis b wird für kein b das ganze Vermögen gesetzt. Auf zwei unabhängige Kopien wird das ganze Vermögen gesetzt, sobald b groß genug ist.
+- Ist die Summe der optimalen Brüche gleich 1, bleibt F_n/F* nur dann ein Martingal mit Erwartung 1, wenn auch die Vergleichsstrategie in jeder Periode voll investiert ist.
+- Ist die Rendite das Produkt aus einem zeitlichen Mittelpfad αi(t) und einem unabhängigen Fehler, ist die log-optimale Strategie proportional. Ist αi zeitlich konstant, ist sie ein fester, zeitunabhängiger Anteil und heißt Kelly-Strategie.
+- Variiert der Mittelpfad mit der Zeit, wird der feste log-optimale Anteil durch den Kehrwert von αi(t) skaliert und bei 1 gekappt.
+- Wie jede Regel mit festem Anteil erreicht die Kelly-Strategie das Vermögen null nicht.
+- Die extreme Sicherheitsstrategie, alles in Cash, ist ebenfalls eine feste Anteilsstrategie.
+- Kelly-Strategie und Cash-Strategie sind feste Anteilsstrategien. Ihre Konvexkombination, Fractional Kelly, ist ebenfalls festanteilig.
+- Strategien auf der Effizienzgrenze abseits dieser beiden Punkte sind typischerweise nicht festanteilig, sondern hängen vom aktuellen Vermögen oder von der Zeit ab.
+- Im Pferdevergleich werden neben Kelly und Half Kelly feste Brüche von 1, 5 und 10 Prozent gesetzt, verteilt im Verhältnis 0,1, 0,3, 0,3, 0,2 und 0,1. Diese festen Brüche sind keine Fractional-Kelly-Strategien.
+- Bei Startvermögen 1.000 und 700 Perioden betragen die Medianvermögen 17.497 Dollar für Kelly, 8.670 für Half Kelly, 2.394 für 1 Prozent, 10.464 für 5 Prozent und 1.176 für 10 Prozent. Der Median wird verwendet, weil das Vermögen näherungsweise lognormal ist.
+- Constant-Proportions-Strategien sind selbstfinanzierend, weil der Portfoliowert nach dem Rebalancing gleich dem Wert des alten Portfolios zu den neuen Preisen ist.
+- Leerverkäufe sind ausgeschlossen: Alle Stückzahlen im Portfolio sind nichtnegativ.
+- Die Wachstumsrate hängt nicht vom Anfangsportfolio ab, solange es positiv ist und dasselbe λ verwendet wird. Zwei solche Strategien wachsen exponentiell gleich schnell.
+- Fixed-Mix verallgemeinert Constant Proportions. Eine Matrix mit strikt positiven Einträgen und Spaltensumme eins verschiebt in jeder Periode den festen Anteil Akj der j-ten Position in die k-te. Constant Proportions ist der Spezialfall, in dem der Anteil nicht von der Herkunftsposition abhängt.
+- Jede Fixed-Mix-Strategie ist selbstfinanzierend. Im deterministischen Fall konvergiert das zugehörige Portfolio stets gegen einen stationären Zustand; das folgt aus Resultaten über positive Matrizen.
+- Im Münzwurfbeispiel erzeugt jede feste Mischung beider Assets eine höhere Wachstumsrate als das Halten nur eines Assets. Anteile nahe 100:0 oder 0:100 bleiben negativ, liegen aber über der Rate der Einzelassets.
+- Für isoelastischen Periodennutzen ist die optimale Portfolioentscheidung unabhängig vom aktuellen Vermögen und von allen Konsum-Spar-Entscheidungen: In jeder Periode wird ein fester Anteil des aktuellen Vermögens angelegt.
+- Bei logarithmischem Nutzen zerfällt die Entscheidung in zwei unabhängige Teile. Das Ramsey-Sparproblem ist von der Portfolioauswahl über die Lebenszeit getrennt.
+- Im Binomialbeispiel hält die Strategie 50 Prozent des Vermögens in jedem der beiden Titel und setzt dieses Verhältnis jede Periode zurück. Kosten fallen nur auf dem riskanten Titel an.
+- Das Wachstumsresultat hängt entscheidend davon ab, dass auf eine beliebige feste Mischung rebalanciert wird. Jede solche Mischung legt fest, welche relativen Größen der Einzelrenditen aus der Volatilität realisiert werden.
+- Wird der Kelly-Bruchteil gesenkt, fließt ein größerer Teil in die risikolose Kasse. Wachstum wird gegen mehr Sicherheit getauscht.
+- Bei isoelastischem Grenznutzen U′(C) = C^{γ−1} mit γ < 1, einschließlich des Logarithmus als Grenzfall γ gegen null, ist die optimale Portfolioquote w* in jeder Stufe unabhängig vom Vermögen und von allen Konsum-Spar-Entscheidungen.
+- Der optimale Konsum im Modell ohne Vermächtnis ist ein Bruchteil des Periodenanfangsvermögens. Der Bruchteil hängt vom subjektiven Diskontfaktor, vom risikofreien Satz, von der Verteilung der riskanten Rendite und vom Index der relativen Risikoaversion ab.
+- Beim Logarithmus hängt die Konsumquote nur vom subjektiven Diskontfaktor ab. Im Abschnitt vor dem Ende gilt C* = (1+ρ)/(2+ρ) mal dem Vermögen, und die riskante Quote ist unabhängig vom Vermögen.
+- Bei Hakansson wird ein fester Bruchteil von Anfangsvermögen plus kapitalisiertem künftigem Einkommen konsumiert, und feste Anteile derselben Größe werden in die riskanten Assets gelegt. Diese Assetanteile sind unabhängig von Zeit, Vermögen, Einkommen und Ungeduld. Beim Logarithmus hängt die Konsumquote allein vom Ungeduldsfaktor ab.
+- Für Potenz- und Log-Nutzen zerlegt sich der erwartete Nutzen des Endvermögens, weil Endvermögen gleich Anfangsvermögen mal Rendite ist. Bei exponentiellem Nutzen mit konstanter absoluter Risikoaversion gibt es diese Zerlegung nicht.
+- Sind die Renditen unabhängig, aber nicht identisch verteilt, bleibt der Konsum bei konstanter relativer Risikoaversion proportional zum Vermögen. Die Assetanteile zur Zeit t hängen nur vom Kapitalmarkt zur Zeit t ab. Die Konsumquote zur Zeit t verlangt die Lösung aller künftigen Konsum- und Portfolioprobleme.
+- Im multiplikativen Modell ist die Konsumneigung bei gegebener Ungeduld und gegebener Restlebensdauer für alle Mitglieder der Familie gleich und unabhängig von den Anlagegelegenheiten. Im unendlichen Horizont wird jede Periode ein konstanter Vermögensbruchteil konsumiert, während sich die Portfolioauswahl über die Zeit ändert.
+- Das optimale Portfolio braucht weder vergangene noch künftige realisierte Ergebnisse. Vergangene Ergebnisse beeinflussen den heutigen Konsum nur, indem sie das verfügbare Vermögen festlegen.
+- Das Kelly-Kriterium für ein günstiges Doppel-oder-nichts-Spiel mit festem Vermögensbruchteil je Periode ist gleich der Maximierung des erwarteten Logarithmus des Vermögens.
+- Dieselbe feste Quote in jeder Runde hat eine streng höhere erwartete Wachstumsrate als eine von Runde zu Runde wechselnde Quote mit demselben Durchschnitt. Das folgt aus der strengen Konkavität des Logarithmus. Gleichheit gilt nur, wenn alle Quoten gleich dem Durchschnitt sind.
+- Jeder solche Durchschnittsbruch lässt sich als ein Vielfaches c des Kelly-Bruchs schreiben.
+- Bei einem identisch verteilten Prozess und einer myopischen Politik aus logarithmischem oder negativem Potenznutzen ist das Ergebnis eine feste Bruchteilstrategie. Anteiliges Kelly umfasst alle diese Politiken.
+- Der absolute Einsatzbetrag des E-log-Wetters steigt monoton mit dem Vermögen.
+- Anteiliges Kelly mischt den Kelly-Einsatz mit Cash. Halbes Kelly und Viertel-Kelly sind bei lognormalen Renditen die festen Bruchteile zu Delta gleich −1 und Delta gleich −3.
+- Die wachstumsoptimale Strategie ist linear und proportional zum Periodenanfangsvermögen. Beide Eigenschaften teilt nur eine kleine Familie von Modellen.
+- Bei isoelastischem Endnutzen und unabhängigen Renditen ist die optimale Politik myopisch und proportional: der Betrag in jeder Anlage ist eine Konstante mal dem aktuellen Vermögen (Mossin 1968).
+- Anteiliges Kelly ist eine stationäre Mischung aus Cash und dem wachstumsoptimalen Portfolio. In einer stationären Umgebung fällt das Wachstum und steigt die Sicherheit, wenn der riskante Anteil sinkt. Diese Tausche sind leicht berechenbar, maximieren die Sicherheit bei vorgegebenem Mindestwachstum aber im Allgemeinen nicht.
+- Bei Potenz-Konsumnutzen sind optimaler Konsum und optimale Anlage proportional zum Vermögen plus dem Barwert des Arbeitseinkommens, nicht zum Vermögen allein. Diese Summe heißt permanentes Einkommen. Bei logarithmischem Konsum wird das investierte Geld wachstumsoptimal angelegt.
+- Im Normalfall wird ein konstanter Anteil p des Vermögens in eine einzelne lognormal verteilte Aktie gelegt und der Rest in ein risikoloses Papier mit stetig verzinstem konstantem Satz i.
+- Der Aktienanteil, der die Wahrscheinlichkeit maximiert, die Zielwachstumsrate zu übertreffen, maximiert (E[log Rp] minus log r) geteilt durch die Wurzel aus Var[log Rp] und hängt nicht von T ab.
+- Äquivalent wird für Portfolios mit E[log Rp] > log r die Größe (1/2) mal (E[log Rp] minus log r) zum Quadrat geteilt durch Var[log Rp] maximiert.
+- Für die geometrische Brownsche Bewegung mit m = 15 Prozent, v = 30 Prozent und i = 7 Prozent ist der wachstumsoptimale Anteil (m minus i) geteilt durch v² gleich 89 Prozent; der Decay-Rate-Anteil zum Ziel 8 Prozent ist 47 Prozent.
+- Zum Ziel 7,01 Prozent, einen Basispunkt über dem risikolosen Satz, beträgt der Decay-Rate-Anteil nur 5 Prozent; zum Ziel 10,6 Prozent fällt er mit dem Kelly-Anteil von 89 Prozent zusammen.
+- Die empirische Schätzung verwendet fortlaufend rebalancierte konstante Gewichte: Die Portfoliorendite ist die gewichtete Summe der Einzelrenditen, und die Gewichte summieren sich zu 1.
+- Ein fester Prozentsatz des Vermögens in Treasury Bills ist wie jede andere riskante Anlage, weil Treasury Bills kein Papier mit konstantem risikolosem Satz sind.
+- Im wiederholten Wetten wird in jeder Runde ein fester Bruchteil p des angesammelten Vermögens gesetzt: Die Bruttorendite ist 1 plus p mit Wahrscheinlichkeit π größer als 1/2 und 1 minus p mit Wahrscheinlichkeit 1 minus π.
+- Bei 500 Dollar Anfangsvermögen und p = 5 Prozent werden in der ersten Runde 25 Dollar gewonnen oder verloren; nach einem Gewinn steht die nächste Runde über 26,25 Dollar, nach einem Verlust über 23,75 Dollar.
+- Dasselbe Schema entspricht einem binomialen Aktienportfolio im Wert von anfangs 500 Dollar, das in jeder Periode plus oder minus 5 Prozent rendiert.
+- Das Vermögen nach T Runden ist das Produkt der Bruttorenditen mal dem Anfangsvermögen; mehr als das Anfangsvermögen kann nicht verloren werden.
+- Bei der illustrativen Gewinnwahrscheinlichkeit 0,60, also einem Vorteil von 20 Prozentpunkten, ist der wachstumsoptimale Bruchteil 20 Prozent des Vermögens.
+- Gegen ein Ziel von 1 Prozent je Wette ist der Bruchteil 14,1 Prozent sicherer als 20 Prozent und auch sicherer als 8 Prozent; zulässig, damit die Fehlwahrscheinlichkeit asymptotisch gegen null fällt, sind näherungsweise 5,9 bis 33,6 Prozent.
+- Gegen das niedrigere Ziel 0,1 Prozent je Wette sinkt der optimale Bruchteil auf 4,5 Prozent, bei einem zulässigen Bereich von näherungsweise 0,507 bis 38,5 Prozent.
+- Tabelle 3: Zum Ziel 2,01 Prozent ist der Einsatz 20 Prozent, zum Ziel 1 Prozent 14,1 Prozent, zum Ziel 0,5 Prozent 10 Prozent und zum Ziel 0,1 Prozent 4,5 Prozent.
+- Ein konstantes Wachstum von 1 Prozent je Wette verdoppelt das Geld etwa alle 70 Wetten, weil log 2 geteilt durch 0,01 näherungsweise 70 ist; bei 0,1 Prozent dauert die Verdoppelung etwa 700 Wetten.
+- Beim üblichen CRRA-Potenznutzen mit exogenem γ hängt der optimale Bruchteil nicht von der Zahl der Wetten T ab.
+- Ein Agent mit exogener relativer Risikoaversion über 3,76 würde den Bruchteil 10,8 Prozent ablehnen, unabhängig von T und vom Anfangsvermögen.
+- Mit dem Ziel 0,6 Prozent je Wette nimmt das endogene Kriterium den Bruchteil 10,8 Prozent an; nach 10 000 solcher Wetten ist das Vermögen mit Beinahe-Sicherheit mindestens um den Faktor e hoch (0,006 mal 10 000) vervielfacht, etwa 10 hoch 26.
+- Der optimale Bruch des jeweils aktuellen Vermögens ist bei Even-Money-Bernoulli-Versuchen f* = p − q.
+- Bei einem Edge von 0, 2, 20, 60, 80 und 98 Prozent betragen die optimalen Einsätze 0, 2, 20, 60, 80 und 98 Prozent des Vermögens.
+- Bei einem Edge von 98 Prozent wird 98 Prozent des Vermögens gesetzt; bei längeren Quoten sind die Einsätze niedriger.
+- Fractional-Kelly-Strategien mischen den Log-Bruch des Vermögens mit Cash.
+- Nach n Versuchen mit S Gewinnen und F Verlusten ist das Kapital X_0 (1 + f)^S (1 − f)^F.
+- Für 0 < f < 1 ist die Wahrscheinlichkeit, exakt bei null anzukommen, gleich null; der Ruin im technischen Sinn des Gambler’s-Ruin-Problems tritt nicht ein.
+- Ruin wird danach neu gefasst: für jedes noch so kleine positive ε geht die Wahrscheinlichkeit, dass das Kapital unter ε liegt, gegen 1. In diesem Sinn ist Ruin möglich.
+- g(f) hat auf [0, 1) ein eindeutiges Maximum bei f* = p − q, mit g(f*) = p log p + q log q + log 2 > 0.
+- Es gibt genau ein fc mit 0 < f* < fc < 1 und g(fc) = 0. Für 0 < f < fc wächst das Kapital fast sicher ins Unendliche, für f > fc fällt es fast sicher gegen null, und bei f = fc schwankt es fast sicher zwischen null und unendlich.
+- Die Aussage, das Kapital kehre bei f = fc zum Start zurück, wird von diesem Oszillationssatz widerlegt.
+- Ein kleinerer Bruch als f* wächst ebenfalls fast sicher ins Unendliche, nur langsamer; dasselbe gilt zwischen f* und fc.
+- Ändern sich die Erfolgswahrscheinlichkeiten von Versuch zu Versuch, maximiert auf jedem Versuch der Bruch p_i − q_i den erwarteten Logarithmus.
+- Kapital wird als unendlich teilbar angenommen. Mit einem Mindesteinsatz ist Ruin im üblichen Sinn immer möglich, bei kleinem Mindesteinsatz relativ zum Startkapital aber vernachlässigbar.
+- Im stetigen Grenzfall ist g∞(f) exakt parabolisch, g∞(f) = r + f(m − r) − s² f²/2, und f muss nicht mehr zwischen 0 und 1 liegen.
+- Der Vergleich fester Brüche läuft über c mit f = c f*. Bei r = 0 ist das relative Wachstum c(2 − c), das relative Risiko c und die relative Zeit bis zum selben erwarteten Gesamtzuwachs 1/(c(2 − c)) für 0 < c < 2.
+- Die relative Spannweite um einen gegebenen erwarteten Zuwachs ist 1/(2 − c). Selbst ein sehr kleines c kann diese Spannweite nicht unter die Hälfte drücken.
+- Wer der Politik f folgt, muss den Bestand im Ideal stetig nachführen und in der Praxis in winzigen Schritten bei jeder kleinen Änderung von V; dieselbe Idealisierung steht in der Optionstheorie und verhindert die praktische Anwendung nicht.
+- Jede beschränkte Zufallsvariable mit demselben Mittel m und derselben Varianz s² führt auf dieselbe stetige Wachstumsfunktion.
 
 ## Funktionsweise
 
 - Zuerst werden 3 Prozent des verfügbaren Kontosaldos als maximales Kapitalrisiko des Trades berechnet, dann das Kapitalrisiko je Einheit aus objektivem Einstiegspreis und anfänglichem Schutzstop.
 - Die maximale Positionsgröße ist dieses maximale Kontorisiko geteilt durch das Kapitalrisiko je Einheit. Die Formel lautet: verfügbares Kapital mal 3 Prozent, geteilt durch das Kapitalrisiko je Einheit.
 - Bei 20.000 Dollar verfügbarem Eigenkapital sind 3 Prozent 600 Dollar je Trade und 6 Prozent 1.200 Dollar auf alle offenen Trades.
+- Breiman (1961): Bei festem Chancenraum gibt es eine feste Anteilsstrategie, die E log des Vermögens maximiert und nicht von der Zahl der Perioden N abhängt. Das verallgemeinert die Bernoulli-Versuche auf intertemporal unabhängige und stationäre Renditen.
+- Der logarithmische Nutzen ist myopisch: die periodenweise Maximierung allein auf Basis des aktuellen Kapitals ist optimal.
+- Hakansson: Die optimalen Anlageanteile sind unabhängig von Vermögen, Nichtkapitaleinkommen, Alter und Ungeduld zu konsumieren. Die Mischung hängt nur von der Verteilung der Renditen, dem Zinssatz und der Einperioden-Nutzenfunktion des Konsums ab.
+- In jeder Periode werden die Einsätze als Anteile am Vermögen zu Beginn der Periode festgesetzt. Die Summe der Anteile ist 1, und das Vermögen der nächsten Periode ist das aktuelle Vermögen mal der anteiligen Summe der Renditen je Dollar.
+- Dieselbe Strategie in allen Perioden bedeutet konstante Anteile. Das Vermögen ist dann das Produkt unabhängiger, identisch verteilter Wachstumsfaktoren.
+- Dieselbe wiederholte Aufteilung ist genau für eine Nutzenfamilie optimal, nämlich x hoch γ durch γ mit γ ungleich 0 und log x mit γ gleich 0. Für alle anderen Nutzenfunktionen ist in jeder Zwischenperiode ein anderer Anteilsvektor nötig.
+- Die untersuchten Strategien entstehen, indem der Anteil des Anlagekapitals variiert wird, der dem Kelly-Portfolio zugeteilt wird. Gesetzt wird dieser Anteil des Anfangsvermögens und danach des jeweils aktuellen Vermögens an jedem Entscheidungspunkt.
 
 ## Voraussetzungen
 
+- Die Unabhängigkeit der Anteile vom Vermögen steht unter stochastisch konstanten Skalenerträgen: der doppelte Einsatz bringt die doppelte Rendite. Die gemeinsamen Verteilungen sind bekannt und stationär; die Stationarität lässt sich verallgemeinern, und dieselben Ergebnisse bleiben erhalten.
 
 ## Anwendung im Trading
 
@@ -52,14 +183,30 @@ aktualisiert: 2026-12-13
 - Der Wiederaufbau nach einem Trauma steigert die Größe erst nach Erfolg von klein auf das normale Risikoniveau.
 - Auf jeder neuen Größenstufe wird dieselbe Selbstkontrollübung mitgeführt.
 - Bei chaotischem Marktgefühl wird die Größe vorübergehend gesenkt; das Engagement bleibt, und der Druck fällt.
+- Ohne Track Take darf die Summe der Anteile als 1 angesetzt werden, weil sich Kapital durch sich aufhebende Wetten zurückhalten lässt. Mit Track Take ist das nicht mehr zulässig. Der nicht gesetzte Anteil beim r-ten Symbol ist br = 1 minus die Summe der a(s|r).
+- Bei Bernoulli ist der Einsatz, der in einem Spiel mit zwei gleich wahrscheinlichen Ausgängen keinen erwarteten Verlust erzeugt, das Produkt aus Vermögen und möglichem Gewinn geteilt durch ihre Summe, und stets kleiner als der Gewinn. Die Unklugheit wächst mit dem ausgesetzten Vermögensteil.
+- Bei wiederholten unabhängigen Versuchen einer zweiwertigen Zufallsvariablen und ebenso bei einer lognormalen Diffusion wird jede zulässige Strategie von einer konstanten Fractional-Kelly-Quote dominiert, deren c zwischen 0 und 1 liegt: die Wachstumsrate ist nicht niedriger, die Varianz der Wachstumsrate nicht höher.
+- Eine einperiodige Nutzenfunktion wählt eine konstante Quote c mal Kelly. Liegt c über 1, liegt diese Quote nicht auf der effizienten Grenze des Zinseszinswachstums.
 
 ## Risiken und Grenzen
 
 - Wer diese Grenzen überschreitet, stellt die Erfolgschancen gegen sich und führt das Tradinggeschäft nicht verantwortungsvoll.
 - Begrenztes Kapitalrisiko auf einen einzelnen Trade garantiert keinen Erfolg, gibt aber die Möglichkeit zum Erfolg.
+- Die Minimax-Regel der Spieltheorie trifft unter festen Bruchteilen keine wünschenswerte Unterscheidung: für unendlich viele Versuche behandelt sie alle f oberhalb fc als gleich und alle f unterhalb fc als gleich und wählt die zweite Klasse; bei festem n bevorzugt sie kleinere f.
+- Ist der Nutzen nach oben beschränkt und bei Vermögen null endlich, kann keine uniforme, also in der Quote feste Strategie optimal sein. Das Optimum ist nichtuniform, gewöhnlich riskanter als die Strategie des geometrischen Mittels bei niedrigem Vermögen und weniger riskant bei hohem Vermögen.
+- Bei Nutzen minus e hoch minus bX ist der optimale riskante Betrag ein festes Z* in Dollar und kein fester Anteil des Vermögens. Der Anteil fällt deshalb, wenn das Vermögen steigt.
+- Unendlich viele Mischungen aus der geometrischen Strategie und einer schlechteren uniformen Strategie, mit hinreichend kleinem positivem Gewicht auf der geometrischen Strategie, sind für großes T nahezu gleich gut, wenn der Nutzen auf den nichtnegativen Zahlen beschränkt ist.
+- Ist das Kapital unendlich teilbar und wird nicht gehebelt, kann der Kelly-Wetter nicht bankrottgehen, weil nie das gesamte Vermögen gesetzt wird, außer die Wahrscheinlichkeit irgendeines Verlusts ist null und die Gewinnwahrscheinlichkeit ist positiv.
+- Ist das Kapital diskret, werden die Kelly-Einsätze abgerundet, um Überwetten zu vermeiden. Mindestens eine Einheit bleibt ungesetzt. Im schlechtesten Fall bleibt eine Einheit, dann endet das Wetten. Weil anteiliges Kelly weniger setzt, gilt dasselbe für alle solchen Strategien.
+- Bei gehebelten Wetten, also bei Einsätzen über das eigene Vermögen hinaus mit geliehenem Geld, kann der Investor mehr als das Anfangsvermögen verlieren und bankrottgehen.
+- Beim Münzwurf liegt der Wetter bei jeder festen Bruchteilstrategie zurück, sobald die Zahl der Gewinne gleich der Zahl der Verluste ist.
 
 ## Beispiele
 
+- Im Zahlenbeispiel bleibt der optimale riskante Betrag auf allen tabellierten Kapitalstufen bei 79.502 Dollar, während die Kreditvergabe von minus 102.488 Dollar am unteren Rand bis 862.597 Dollar bei einem Kapital von 1.000.000 Dollar steigt.
+- Beim Blackjack mit etwa 2 Prozent gewichtetem Vorteil ist der optimale Einsatz ebenfalls 2 Prozent des Vermögens. Professionelle Teams nutzen oft einen Kelly-Bruchteil zwischen 0,2 und 0,8.
+- Die Größe des optimalen Einsatzes reicht über die Anwendungen von über der Hälfte bis zu weniger als einem Millionstel des Vermögens. Bei günstigen Lottozahlen ist der Kelly-Einsatz extrem klein. Oft braucht es ein siebenstelliges Anfangsvermögen, um den Kauf eines einzelnen 1-Dollar-Tickets zu rechtfertigen.
+- Bei p = 0,53 ist f* = 0,06 und fc etwa 0,1197. Oberhalb von etwa 12 Prozent treiben die Schwankungen das Kapital unausweichlich gegen null, auch wenn der Pfad zwischendurch schneller gewinnt. g(0,06) = 0,001801, die erwartete Verdopplungszeit liegt bei etwa 385 Versuchen.
 
 ## Unterschiedliche Quellenpositionen
 

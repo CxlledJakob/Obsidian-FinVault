@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Drawdown Control
@@ -18,6 +18,7 @@ aktualisiert: 2026-12-13
 
 ## Kurzdefinition
 
+- Das Drawdown-Maß für einen Abschlagsfaktor b zwischen 0 und 1 ist die Wahrscheinlichkeit, dass das Vermögen in jeder Periode auf höchstens das b-fache des Vermögens der Vorperiode fällt.
 
 ## Kernaussagen
 
@@ -87,6 +88,41 @@ aktualisiert: 2026-12-13
 - Er verfolgt Drawdowns und die Erholungsdauer nach Drawdowns zusammen mit Gewinn- und Verlustgrößen, Raten, Standardabweichungen, Serien, Haltedauern und der Expectancy Ratio.
 - Verhalten sich Märkte historisch abnormal, können die üblichen Methoden ihre üblichen Ergebnisse verfehlen; dann ist der Handel abzuschalten.
 - Außergewöhnliche Gelegenheiten können auch für längere Zeithorizonte nur einen Tag oder eine Woche dauern.
+- Browne (1997) trennt bei stetiger Entnahme mit fester Rate eine Gefahrenzone mit positiver Ruinwahrscheinlichkeit von einer sicheren Zone ohne Konkurschance. Die sichere Zone ist vor dem Bankrott nicht mit Wahrscheinlichkeit eins erreichbar, aber ε-optimal für jedes ε > 0.
+- Die optimale Wachstumspolitik in der sicheren Zone ist eine den Logarithmus maximierende Kelly-Politik, die einen konstanten Anteil des Vermögens über einem stochastischen Floor investiert, eine Form von Constant Proportion Portfolio Insurance.
+- MacLean, Sanegre, Zhao und Ziemba (2004) maximieren den erwarteten Logarithmus unter der Nebenbedingung, mit hoher Wahrscheinlichkeit über einem vorgegebenen Vermögenspfad zu bleiben. Das ist eine VaR-Nebenbedingung; die Lösung ist nicht notwendig Fractional Kelly.
+- Bei geometrischer Brownscher Bewegung in stetiger Zeit ist Fractional Kelly optimal für VaR und für CVaR, wenn Renditen in den VaR-Rändern linear bestraft werden.
+- Das VaR-Modell begrenzt den Verlust nur am Horizont. Die strengere Drawdown-Nebenbedingung begrenzt den Verlust in jeder Periode, mit exogen vorgegebener jährlicher Entnahme und exogenem Sicherheitsniveau.
+- Bei schwacher Risikokontrolle ist die volle Kelly-Strategie optimal. Schärfere Vorgaben machen sie konservativer, besonders nahe am Planungshorizont.
+- MacLean, Zhao und Ziemba (2009) bestrafen Unterschreitungen des exogenen Pfads konvex; eine Anwendung entlang dieser Linie geben Mulvey, Bilgili und Vural (2010).
+- Browne (2000) maximiert die erwartete Zeit bis zu Zielen relativ zu einer Benchmark unter einer Nebenbedingung an die Shortfall-Wahrscheinlichkeit, im stetigen Rahmen von Merton (1971).
+- Black und Perold (1992) erhalten CPPI für maximalen Konsum-Nutzen bei Konsum mindestens c_min; ihre Analyse gilt nur über dem Floor, wo diese Politik keinen Bankrott zulässt. Unter dem Floor ist Ruin möglich, und das behandeln sie nicht.
+- In der Gefahrenzone a < x < c/r gibt es keine voll optimale Politik für die Wahrscheinlichkeit, c/r vor a zu erreichen; für jedes ε > 0 gibt es eine explizite ε-optimale Politik.
+- Für ein Zwischenziel b mit a < b < c/r existiert eine optimale Politik: sie investiert an jedem Vermögen x den Betrag 2(c minus r x) geteilt durch (μ minus r), also einen konstanten Anteil des Abstands zum sicheren Punkt c/r, unabhängig von b und von a.
+- Dieser Anteil des Abstands ist im Ein-Titel-Fall unabhängig von Sigma zum Quadrat. Er ist größer als eins, wenn μ/r kleiner als 3 ist, und kleiner als eins, wenn μ/r größer als 3 ist. Am Bankrottpunkt a wird höchstens 2(c minus r a) geteilt durch (μ minus r) investiert.
+- Die wachstumsoptimale Politik in der sicheren Region lässt die untere Grenze c/r von oben unerreichbar. Der Investor bleibt damit fast sicher dauerhaft oberhalb dieses Bodens.
+- Diese Politik legt c/r dauerhaft in das sichere Asset und investiert nur den Kelly-Anteil des Überschusses. Sie entspricht der CPPI-Vorschrift von Black und Perold (1992) und ist optimal für die minimale erwartete Zeit bis zu einem Vermögensziel.
+- Das Sicherheitsmaß für den Pfad ist die Wahrscheinlichkeit, dass das Vermögen durchgehend über einer vorgegebenen Bahn bleibt. Ein Anleger kann sich damit davor schützen, zu irgendeinem Zeitpunkt mehr als 10 Prozent des jeweils aktuellen Vermögens zu verlieren.
+- Ein Sicherheitsmaß des Pfads ist die Wahrscheinlichkeit, dass das Vermögen in jeder Periode über einer vorgegebenen Bahn bleibt. Damit lässt sich begrenzen, zu irgendeinem Zeitpunkt mehr als 10 Prozent des aktuellen Vermögens zu verlieren.
+- Auf dem Fractional-Kelly-Pfad fällt dieses Pfadsicherheitsmaß, wenn der Kelly-Anteil λ steigt, und das Wachstumsmaß steigt.
+- Weil der Logarithmus des Vermögens ein arithmetischer Random Walk ist, ist diese Wahrscheinlichkeit gleich der Wahrscheinlichkeit, dass der Logarithmus der Portfoliorendite in jeder Periode höchstens ln b beträgt.
+- Die VaR-Bedingung beschränkt den Verlust nur am Horizont. Der Drawdown beschränkt den Bruchteil, der in jeder einzelnen Periode verloren werden darf, und ist die strengere Kontrolle.
+- Mit b(w) = (w/W0) hoch 1/T ist die inakzeptable VaR-Menge in der inakzeptablen Drawdown-Menge enthalten, sodass das Drawdown-Maß mindestens so groß ist wie das VaR-Maß.
+- Im Vergleich ähnlicher Anforderungen, gesicherte jährliche Wachstumsrate 0,97 bei Sicherheitsniveau 0,85 gegen Drawdown-Faktor 0,97 bei Sicherheitsniveau 0,75, bleibt unter der VaR-Schranke die reine Aktien-Kelly-Strategie optimal, während der Drawdown in der zweiten und dritten Periode eine erhebliche Anleihenquote verlangt.
+- Steigen Drawdown-Faktor oder Sicherheitsniveau, steigen die Quoten in Anleihen und Cash, und die Strategie wird zum Horizont hin konservativer. Die Drawdown-Kontrolle verlangt die sicheren Assets früher und schwerer als das VaR.
+- Aktives Portfoliomanagement betrifft hier das Übertreffen eines Benchmarks. Risiko ist die Wahrscheinlichkeit eines Shortfalls gegenüber dem Benchmark, Rendite die erwartete Zeit bis zum Anlageziel gegenüber dem Benchmark. Die optimale Politik ist zustandsabhängig.
+- Das Performanceziel u ist erreicht, wenn das Vermögen gleich u mal dem Benchmarkvermögen ist, der Shortfall der Höhe l, wenn es gleich l mal dem Benchmarkvermögen ist. Das Startvermögen liegt strikt zwischen l mal Benchmark und u mal Benchmark.
+- Die gewöhnliche wachstumsoptimale Politik minimiert die erwartete Zeit, bis der Benchmark um einen beliebigen vorgegebenen Prozentsatz geschlagen wird, und zwar für jeden Benchmark. Die Wahrscheinlichkeit, das Ziel vor dem Shortfall zu erreichen, hängt weder vom Benchmark noch von anderen Assetparametern ab.
+- Für die untere Schranke l gleich 0 ist diese Erfolgswahrscheinlichkeit 1, und die erwartete Austrittszeit fällt auf die optimale erwartete Erstpassagezeit zur oberen Schranke. Für l größer als 0 ist die erwartete Zeit, die untere Schranke zu treffen, unendlich, weil der Drift des Vermögensverhältnisses positiv ist.
+- Unter der wachstumsoptimalen Politik ist die Erfolgswahrscheinlichkeit, vom Verhältnis z aus u vor l zu treffen, gleich u mal (z minus l) geteilt durch z mal (u minus l). Für das Verdoppeln vor dem Halbieren, u gleich 2z und l gleich 0,5z, ist sie daher 2/3 und frei von allen Modellparametern.
+- Praktiker, die Kapitalerhalt über alles stellen, senken das Risiko scharf, sobald ihr Drawdown zunimmt.
+- MacLean, Sanegre, Zhao und Ziemba (2004) zeigen, wie der Nutzenkoeffizient zu wählen ist, damit das Vermögen an diskreten Zeitpunkten mit vorgegebener Wahrscheinlichkeit über einem Wachstumspfad bleibt oder ein gegebener Drawdown mit einem Konfidenzlimit eingehalten wird.
+- MacLean, Zhao und Ziemba (2009) bestrafen Pfadverletzungen mit einer konvexen Kostenfunktion. Stutzer (2009) gibt ein verwandtes, aber anderes Modell solcher Sicherheit.
+- Wachstum wird gegen Sicherheit getauscht, wenn anteiliges Kelly oder eine negative Potenznutzenfunktion benutzt wird. Der Logarithmus maximiert die langfristige Wachstumsrate. Wer mehr als Kelly setzt, hat mehr Risiko und weniger Wachstum.
+- Stutzer (2010) erhöht die Sicherheit gegen Underperformance über endliche Horizonte gegenüber einem exogenen Benchmark, weil es lange dauert, bis Kelly-Strategien verlässlich dominieren, und weil Kelly ein erhebliches Risiko hat, das Ziel zu verfehlen oder sehr niedrige Renditen zu liefern.
+- Die Zielfunktion ist zwischen Aufwärts- und Abwärtsseite asymmetrisch: ein erheblicher Teil der besten Perioden wird aufgegeben, wenn dafür das Kapital in Drawdown-Phasen geschützt wird.
+- Das ist der Alternative entgegengesetzt, den Risikoaversionsparameter γ über den ganzen Horizont einfach anzuheben.
+- Im Herbst 2008 wurde der Drawdown sehr groß, und der Risikoschutz war zu diesem Zeitpunkt wichtig.
 
 ## Funktionsweise
 
@@ -102,6 +138,12 @@ aktualisiert: 2026-12-13
 - Ein Verlust von 20.000 Dollar auf einem Portfolio von 2.000.000 Dollar fühlt sich bei Prozentkalibrierung nicht wesentlich anders an als ein Verlust von 500 Dollar auf 50.000 Dollar.
 - Henry Carstens' erstes Prognosetool auf www.verticalsolutions.com/tools.html zeigt, wie der Renditepfad mit der Volatilität variiert und wie viel Drawdown zu einem gegebenen Volatilitätsniveau gehört; das hilft, die eigene Toleranz einzuschätzen.
 - Weicht die aktuelle Equity-Kurve in Richtung überdimensionierter Verluste von der historischen Performance ab, kann das Risiko gekürzt werden, indem die Trade-Größe sinkt und die Probleme diagnostiziert werden.
+- Das Ziel ist das Supremum aus α mal der Wahrscheinlichkeit, u zu treffen, minus β mal der erwarteten Zeit bis zum Verlassen des Intervalls (l, u), mit nichtnegativen Konstanten α und β. Die optimale Politik ist dann zustandsabhängig und moduliert die riskanten Anteile hyperbolisch mit dem Verhältnis aus Vermögen und Benchmark.
+- Die optimale Politik lautet f(z) gleich π* plus (π* minus η) mal (b geteilt durch z). Das Vorzeichen von b ist das Vorzeichen von C*(l) minus α/β, wobei C*(l) die minimale erwartete Zeit von der Shortfall-Schranke l zum Ziel u ist. b ist positiv, wenn α/β kleiner als diese Zeit ist, und negativ, wenn α/β größer ist. Stets gilt b mindestens minus l.
+- Unter dieser Politik ist die Wahrscheinlichkeit, u vor l zu erreichen, (z minus l) mal (u plus b) geteilt durch (z plus b) mal (u minus l). Sie liegt über der Erfolgswahrscheinlichkeit der wachstumsoptimalen Strategie, wenn b negativ ist, und darunter, wenn b positiv ist.
+- Ist die Shortfall-Wahrscheinlichkeit auf höchstens 1 minus p beschränkt, mit p zwischen 0 und 1, wird die erwartete Zeit bis zum Schlagen des Benchmarks unter der Nebenbedingung minimiert, dass die Erfolgswahrscheinlichkeit mindestens p ist. Die Nebenbedingung wird mit Gleichheit erfüllt. Das Problem ist mit dem Wettmodell von Gottlieb (1985) verwandt.
+- Zulässig ist diese risikobeschränkte Aufgabe nur für ein Start-p größer als (Z hoch 0 minus l) geteilt durch (u minus l). Das zugehörige b ist [p mal Z hoch 0 mal (u minus l) minus u mal (Z hoch 0 minus l)] geteilt durch [(Z hoch 0 minus l) minus p mal (u minus l)].
+- Für p gleich 1 wird b gleich minus l, und die untere Schranke ist unerreichbar, wie in vielen Portfolio-Insurance-Modellen (Browne 1997). Liegt die verlangte Erfolgswahrscheinlichkeit über derjenigen der wachstumsoptimalen Strategie, ist b negativ: der Manager nimmt weniger Risiko und investiert weniger.
 
 ## Voraussetzungen
 
@@ -131,6 +173,12 @@ aktualisiert: 2026-12-13
 - Die Aufgabe ist ein Notfallplan, der erklärt, wie und wann Handelsgröße und Risiko gekürzt werden, wenn schlecht gehandelt wird, und wie man wieder aufsteht und mit den besten Ideen aus dem Drawdown heraus arbeitet.
 - Die besten Trader ziehen die Hörner schnell ein, wenn sie nicht gut handeln, geben den Handel aber nicht schnell auf.
 - Unsicherheit lässt sich nicht aufheben; ein befolgter Notfallplan vermeidet die schlechten Entscheidungen, die aus Panik und fehlender Vorbereitung kommen.
+- Geliehen wird nur für x kleiner als 2c geteilt durch (μ plus r). Darüber bis c/r ist der investierte Betrag kleiner als das Vermögen. Das folgt aus μ > r.
+- Näher am Ziel b wird weniger investiert. Näher am Bankrott wird der Einsatz nicht panisch erhöht, sondern der genannte Höchstbetrag eingehalten.
+- Dynamic Portfolio Tactics stellen den Schutz des Kapitals oder des Zielkapitals an die erste Stelle und sollen große Verluste unter allen Umständen verhindern.
+- Der Drawdown dt ist die Differenz zwischen dem High-Water-Mark, dem Maximum des Vermögens von Beginn bis t−1, und dem aktuellen Vermögen.
+- Zwei Schwellen, D1 gleich 12 Prozent und D2 gleich 16 Prozent, zusammen mit einer stückweisen Näherung, haben sich in den empirischen Tests als robust erwiesen; wird der Drawdown überschritten, kommt über Strafterme zusätzliche Risikoaversion auf die isoelastische Nutzenfunktion.
+- Nimmt der Drawdown zu, muss das Risiko gesenkt werden, sonst sind die Einsätze in den meisten Fällen zu groß; die Straffunktion ist bei Anlagen mit positiver Risikoprämie, etwa Aktien oder Unternehmensanleihen, in turbulenter Zeit besonders wichtig.
 
 ## Risiken und Grenzen
 
@@ -141,6 +189,7 @@ aktualisiert: 2026-12-13
 - CPPI und Stop-Loss verhindern einen großen Drawdown über das Overnight-Gap oder bei ausgesetztem Handel nicht; Out-of-the-Money-Optionen vor einem erwarteten Schluss können einen Teil dieses Risikos beseitigen.
 - Zu viele Trader springen bei jedem Drawdown von einem versprochenen Heiligen Gral zum nächsten; ein großer Teil der Richtungswechsel im Portfolio geht auf Zufall zurück, und hart erarbeitete Erfahrung soll deshalb nicht aufgegeben werden.
 - Nach einem Verlust von 50 Prozent des Kapitals muss das verbleibende Geld verdoppelt werden, nur um zum Ausgangspunkt zurückzukehren; ein unterkapitalisierter Trader übersteht nicht viele adverse Ereignisse, besonders bei großen und häufigen Risiken.
+- Die wachstumsoptimale Politik erreicht jedes vorgegebene Ziel in minimaler erwarteter Zeit und maximiert damit in diesem Sinn die erwartete Rendite, lässt aber einen Shortfall der Größe l mit der Gegenwahrscheinlichkeit 1 minus der Erfolgswahrscheinlichkeit zu. Weil diese Wahrscheinlichkeit vom Benchmark unabhängig ist, gibt sie dem aktiven Manager keinen Anhalt für die Wahl des Benchmarks.
 
 ## Beispiele
 
@@ -153,9 +202,15 @@ aktualisiert: 2026-12-13
 - Über sieben Jahre schoss er etwa 20.000 Dollar nach und holte alles innerhalb von drei Monaten zurück, als es endlich stimmte.
 - Er entnimmt inzwischen Geld für den Lebensunterhalt und hat weiter Tage, an denen er sich wieder aufbauen muss.
 - Sein Erfolg kam aus der Widerstandskraft: er verlor viele Male kleine Beträge, bevor er gut handelte und größer handelte.
+- Als Benchmarks dienen vielen Fonds der S&P 500, Rohstofffonds der Goldman Sachs Commodity Index und Rentenfonds der Lehman Brothers Bond Index. Gewöhnliche Anleger versuchen, Inflation, Wechselkurse oder andere Indizes zu schlagen; bei Pensionsfonds kann die Verbindlichkeit der Benchmark sein (Litterman und Winkelman 1996). Passive Verwaltung bildet einen Benchmark nur nach (Sharpe, Alexander und Bailey 1995).
+- Die Vermögenpfade von Keynes und Buffett waren holprig bei guten Langfristergebnissen. Keynes entspricht etwa einem 80-Prozent-Kelly-Wetter mit der Nutzenfunktion minus W hoch −0,25 (Ziemba 2003 und 2005).
+- Vom 1. Juli 1999 bis 30. Juni 2009 beträgt der maximale Drawdown der kombinierten DPT-Strategien 12,99 Prozent, gegen 50,80 Prozent beim S&P 500, 54,24 Prozent bei EAFE, 23,77 Prozent bei der 30-jährigen Anleihe, 54,50 Prozent beim AIG-Rohstoffindex und 61,03 Prozent beim GS-Rohstoffindex.
+- Beim kapitalisierungsgewichteten Index sind die besten Zeitabschnitte viel größer als bei DPT, die schlechtesten Abwärtsabschnitte dagegen bei DPT deutlich besser.
+- Das Verhältnis Rendite zu maximalem Drawdown liegt Juli 1999 bis Juni 2009 bei 0,61 für DEO und bei 0,90 für PUI.
 
 ## Unterschiedliche Quellenpositionen
 
+- Manche argumentieren, ein Anleger müsse voll investiert bleiben, um die langfristige Performance zu verbessern; Mulvey, Bilgili und Vural halten wegen der veränderten Marktstruktur eine konservativere Strategie als die klassischen Capital-Growth-Modelle für nötig.
 
 ## Eigene Erkenntnisse
 

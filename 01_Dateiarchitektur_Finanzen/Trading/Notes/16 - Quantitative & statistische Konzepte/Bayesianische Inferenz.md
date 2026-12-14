@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-14
 ---
 
 # Bayesianische Inferenz
@@ -94,6 +94,29 @@ aktualisiert: 2026-12-11
 - A-priori-Verteilungen drücken Meinungen über die Parameter vor der Datenanalyse aus. Mit den Daten und dem Satz von Bayes entsteht die Posterior-Verteilung. So lässt sich Parameterinformation aus nichtstatistischen Industriemodellen mit der Evidenz historischer Daten verbinden.
 - McNeil und Wendin (2003) passen das Ausfallmodell bayesianisch mit Markov-Chain-Monte-Carlo an und können Modelle schätzen, in denen die zufälligen Effekte eine autoregressive Zeitreihenstruktur haben.
 - Wendin und McNeil (2004) zeigen, wie zufällige Effekte in geordnete Probit-Modelle für Rating-Migrationen eingehen, und diskutieren die bayesianische Inferenz dafür.
+- Das Dirichlet-gewichtete universelle Portfolio verwendet auf dem Portfolio-Simplex die Vorverteilung Dirichlet(1/2, …, 1/2). Das bis zur Zeit n erreichte Vermögen ist das Integral von S_n(b, x^n) nach diesem Maß.
+- Larson (1986) beschränkt die Tagesrenditen auf eine endliche Menge und erreicht mit einem Compound-Bayes-Ansatz für jedes noch so kleine δ > 0 ein Vermögensverhältnis zum besten konstant rebalancierten Portfolio von mindestens e hoch minus δ n.
+- Die Informationsfiltration beruht auf einem bayesianischen Modell der Assetpreise; ein empirischer Bayes-Schätzer der aktuellen Preisdynamik wird aus der Preishistorie gebildet.
+- Der Bayes-Schätzer der Renditerate α(t) ist die bedingte Erwartung gegeben die Preise bis t und damit die Prognose mit minimalem mittlerem quadratischem Fehler.
+- Die Posteriorverteilung ist normal: der Posterior-Mittelwert zieht den Prior-Mittelwert um einen Term nach, der die Abweichung der durchschnittlichen Logpreisänderung vom Prior mit der Matrix I minus idiosynkratische Varianz mal inverser Gesamtkovarianz gewichtet.
+- Beim nächsten Rebalancing wird dieser Posterior zum nächsten Prior und mit den neuen Preisen Y(t+τ) per Bayes aktualisiert.
+- Im empirischen Bayes gelten die Priorparameter nur für den letzten Rebalancing-Zyklus und werden nur aus den Daten dieses Intervalls geschätzt; Kontrollgrenzen machen die jüngsten Daten informativ für einen Wechsel der Dynamik.
+- Proposition 1: Der empirische Bayes-Schätzer aus den Inkrementen der Logpreise konvergiert mit feiner werdender Zeitpartition gegen den Bayes-Schätzer.
+- Ist das Preismodell korrekt, hat der empirische Bayes-Schätzer einen kleineren mittleren quadratischen Fehler als der Maximum-Likelihood- und der James-Stein-Schätzer.
+- Ist das Modell korrekt, die Zahl der latenten Faktoren aber unbekannt, bleibt der zusätzliche Schätzfehler nach vergleichbaren Modellen klein (MacLean und Weldon 1996).
+- Die Logrendite-Inkremente haben einen Bayesschen Rahmen. Der zufällige erwartete Renditevektor ist normal mit Mittel μ und Kovarianz Γ, die idiosyncratischen Inkremente sind normal und unabhängig davon. Die Assetpreise hängen von diesen Hyperparametern ab.
+- Aus dem Satz von Bayes ist die Posteriorverteilung des erwarteten Renditevektors gegeben die Logpreise am Horizont wieder normal. Der Posterior-Mittelwert ist eine Schrumpfung der Beobachtung zum großen Mittel.
+- Über aufeinanderfolgende Planfenster kann der Mittelwert statt mit dem großen Mittel mit dem vorherigen Posterior-Mittel gemischt werden. Das glättet die Schätzung über die volle Historie.
+- Die Entscheidung im einzelnen Planzyklus ist bei gegebener Verteilung pfadunabhängig. Die Historie wirkt nur dadurch, dass sie am Start des nächsten Zyklus die Verteilung aktualisiert.
+- Eine bayesianische Fassung von Ockhams Rasiermesser nach Jefferys und Berger (1992) soll zeigen, dass zusätzliche justierbare und nicht direkt beobachtbare Parameter die wissenschaftliche Prüfbarkeit eines Entscheidungskriteriums verschlechtern.
+- Wer einfacheren Hypothesen eine höhere A-priori-Wahrscheinlichkeit gibt, kann das Urteil ausdrücken, dass die einfachere Hypothese eher richtig ist; eine Hypothese mit weniger justierbaren Parametern erhält zudem automatisch eine höhere A-posteriori-Wahrscheinlichkeit, weil ihre Prognosen scharf sind.
+- Die Posterior-Odds von H0 gegen HA sind der Bayes-Faktor mal den Prior-Odds; der Bayes-Faktor ist das Verhältnis der Likelihoods der tatsächlich beobachteten Entscheidung.
+- Hat H0 weniger justierbare Parameter, kann die Likelihood einer großen Menge möglicher Beobachtungen unter H0 kleiner sein als unter HA; auf der komplementären Menge ist sie dann höher, und liegt die beobachtete Entscheidung dort, begünstigt der Bayes-Faktor H0.
+- Ohne einen Grund, der stärker parametrisierten Alternative eine höhere Prior-Wahrscheinlichkeit zu geben, begünstigen die Posterior-Odds deshalb die schärfere Hypothese.
+- Das Decay-Rate-Kriterium macht eine schärfere Prognose als der übliche CRRA-Potenznutzen ohne Benchmark, wenn sich der Benchmark des Agenten genauer bestimmen lässt als der unterstellte exogene Krümmungsparameter; der Fragebogen von Barsky und anderen (1997) gilt dafür als problematisch.
+- Bei Fondsmanagern und ihren Anlegern ist der Benchmark ein beobachtbares Portfolio, im Beispiel der S&P 500; eine Anzeige von Standard and Poor's nennt unabhängig erhobene 3,5 Billionen Dollar, die professionell mit dem Ziel angelegt sind, diesen Index zu schlagen.
+- In diesem Fall hat das Kriterium keinen justierbaren Parameter und macht die schärfsten überhaupt möglichen Prognosen.
+- Die Likelihoods müssen berechnet werden, bevor die Entscheidung beobachtet wird: Parameter nachträglich so zu setzen, dass sie die Beobachtung exakt erklären, und die Likelihood dann auf 1 zu setzen, macht eine hinreichend flexible Hypothese nach Popper (1977) unwiderlegbar und damit unwissenschaftlich.
 
 ## Funktionsweise
 
@@ -109,6 +132,10 @@ aktualisiert: 2026-12-11
 
 ## Voraussetzungen
 
+- Prior der Renditeraten ist multivariat normal, die Logpreise sind bedingt und marginal normal; die marginale Kovarianz ist t zum Quadrat mal Prior-Kovarianz plus t mal idiosynkratische Varianz.
+- Die Prior-Kovarianz zerlegt sich in latente Faktoren, deren Zahl strikt kleiner ist als die Zahl der riskanten Assets; eine Maximum-Likelihood-Faktoranalyse trennt dann Ladungen und diagonale spezifische Varianz (Lawley und Maxwell 1971).
+- Ein gemeinsamer Prior-Mittelwert aller Titel entspricht einer langfristigen Rendite; alternativ kann jede Titelklasse einen eigenen Mittelwert haben.
+- Die Verteilung der zufälligen Raten gilt nur bis zum nächsten Rebalancing und kann sich dort ändern; dazwischen ist sie eine Näherung.
 
 ## Anwendung im Trading
 
@@ -121,6 +148,9 @@ aktualisiert: 2026-12-11
 - Weil Intuition nach Ähnlichkeit zum Stereotyp urteilt und nicht nach dem Bayes-Gesetz, unterläuft der Basisratenfehlschluss, also das Übergehen der Basisraten der Lage.
 - Terroristen sind sehr selten und haben damit eine sehr niedrige Basisrate; unter allen Personen mit denselben auffälligen Merkmalen wie die Attentäter des 11. September 2001 ist der Anteil tatsächlicher Terroristen extrem klein, vielleicht nur eine Person von einer Million.
 - Diese Basisrate ist für die Wahrscheinlichkeit entscheidend und wird vernachlässigt, weil die intuitive Beurteilung an den aufmerksamkeitsstarken Merkmalen hängt.
+- Fehler bei der Schätzung des Mittelwerts haben bei weitem den größten Einfluss auf die Portfolioentscheidung (Chopra und Ziemba 1993); die Volatilitäten sind in diesem Modell nicht stochastisch, die mittleren Raten schon.
+- Fehler aus einem falschen Modell können sich mit dem Schätzfehler vermischen.
+- Das Modell verallgemeinert die Zufallskoeffizienten von Browne und Whitt (1996) auf mehrere Assets; beobachtbare Zustandsvariablen wären eine Alternative (Xia 2001, Brennan 1998).
 
 ## Beispiele
 

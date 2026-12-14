@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # GARCH
@@ -216,6 +216,9 @@ aktualisiert: 2026-12-13
 - Bei Volatilitätsschüben sind die Tagesvarianzen nicht unabhängig, sondern seriell korreliert.
 - Die 75-Prozent-Regel bleibt dabei gültig: innerhalb eines Schubs gilt der Satz wie bei näherungsweise konstanter Varianz, und die Übergänge ändern das Ergebnis exakt nicht, nicht nur näherungsweise wegen ihrer geringen Zahl.
 - Für nichtkonstante Varianz haben Modellierer Ansätze von GARCH und seinen Varianten bis zu Mandelbrots Fraktalen versucht.
+- Deutliche GARCH-Effekte in Logrenditen, möglicherweise mit mehreren Komponenten, wie bei Bollerslev (1986) und beschrieben bei Tauchen (2001, S. 58), begründen weiteren Forschungsbedarf für eine effiziente Schätzung der normierten logarithmierten Momentenerzeugenden und der Decay Rate unter konkreten Prozessannahmen.
+- Ein genanntes Folgeproblem ist, die theoretische Decay-Rate-Funktion mit einem multivariaten GARCH-Modell der Anlagenrenditen zu berechnen und die entstehende Funktion dann zu schätzen.
+- Alternativ könnte ein effizienter nichtparametrischer Schätzer die Glättung aus Kitamura und Stutzer (1997, 2002) nutzen, um den Erwartungswert in der logarithmierten Momentenerzeugenden zu schätzen.
 
 ## Funktionsweise
 

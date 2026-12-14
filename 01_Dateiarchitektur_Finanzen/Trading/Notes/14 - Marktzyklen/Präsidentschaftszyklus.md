@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/14 - Marktzyklen/14 - Marktzyklen|14 - Marktzyklen]]"
 weitere_hauptthemen: []
 unterthema: "Zeitzyklen"
@@ -10,19 +10,19 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-14
 ---
 
 # Präsidentschaftszyklus
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Hensel und Ziemba berechnen für 1942 bis 1997: Wer unter republikanischen Regierungen nur Large Caps und unter demokratischen Regierungen nur Small Caps zu 100 Prozent long hielt, hatte das 24,5-Fache des Vermögens eines Investors mit 60 Prozent Large Caps und 40 Prozent Anleihen.
+- Das Beispiel steht dafür, die Vermögensschwankungen in die richtige Richtung zu legen.
 
 ## Funktionsweise
 

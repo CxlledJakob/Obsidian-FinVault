@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Transaktionskostenmodell
@@ -68,6 +68,44 @@ aktualisiert: 2026-12-13
 - Die funktionale Form von Market Impact ist für die meisten Teilnehmer ungelöst, weil die Daten typischerweise auf die eigenen Orders und Fills beschränkt sind und die Motivation manchmal fehlt.
 - Im Beispiel steigt der Brief von IBM sehr wahrscheinlich, während eine Kaufnachfrage von 10 Millionen Dollar gefüllt wird, obwohl die Prognose 10 Prozent annualisiert über die nächste Woche lautet. Ohne Handelshistorie ist die Einwirkung nicht zu messen, mit Historie bleibt sie eine Schätzung.
 - Die eigene Order ist in der passiven Prognose nicht enthalten: ein Kauf erhöht die Nachfrage und zieht den Preis gegen den Käufer. Die Prognose wird deshalb für einen passiven Beobachter gebaut und danach um die eigene Teilnahme korrigiert.
+- Die Beispiele zum universellen Portfolio ignorieren Handelskosten.
+- In der Praxis würde nicht täglich gehandelt, sondern nur, wenn der Zuwachs von W größer ist als der Logarithmus der normierten Transaktionskosten.
+- Im Margin-Beispiel werden die Kredite täglich zu 6 Prozent Jahreszins verrechnet, mit r = 0,000233 je Tag. Der gehebelte Preisrelativ ist 2x minus 1 minus r.
+- Dempster, Evstigneev und Schenk-Hoppe untersuchen, wie Transaktionskosten das volatilitätsinduzierte Wachstum von Fixed-Mix-Strategien verändern.
+- Wachstum bleibt erhalten, wenn die Transaktionskosten hinreichend klein sind. Der Vergleich mit Buy and Hold braucht keine Nutzenannahme; die Renditen werden als stationär vorausgesetzt.
+- Im Binomialbeispiel ist der risikolose Titel kostenfrei. Kauf und Verkauf des riskanten Titels kosten einen proportionalen Satz ε von 0 einschließlich bis unter 1.
+- Nach einem Anstieg wird riskantes Volumen im aktuellen Wert A verkauft, mit v + (1−ε)A = vu − A, also A = v(u−1)/(2−ε). Der Erlös, der der Kasse zufließt, ist (1−ε)A.
+- Nach einem Rückgang wird Volumen gekauft, wofür die Kasse (1+ε)B benötigt. Aus v − (1+ε)B = v/u + B folgt −B = v(1/u − 1)/(2+ε).
+- Der Portfoliowert wird jede Periode mit einer Zufallsgröße multipliziert, die die Werte g′ = 1 + (1+ε)/(2+ε)·(1/u − 1) und g″ = 1 + (1−ε)/(2−ε)·(u − 1) jeweils mit Wahrscheinlichkeit 1/2 annimmt.
+- Die asymptotische Wachstumsrate ist (1/2) ln φ(ε, u), wobei φ das Produkt dieser beiden Faktoren ist. Sie ist positiv genau dann, wenn 0 ≤ ε < (u−1)/(u+1). Diese Schwelle heißt ε*(u).
+- Die Volatilität des riskanten Titels ist ln u. Bei festem positivem ε und kleiner Volatilität schneidet die Strategie schlechter ab als jedes Einzelasset. Die Wachstumsrate ist minimal bei u*(ε) = (1−ε)^{−1/2}(1+ε)^{1/2} und strebt für u gegen unendlich gegen unendlich.
+- Die theoretischen Wachstumsbefunde bleiben unter hinreichend kleinen proportionalen Transaktionskosten gültig. Ob die Kosten in realen Märkten klein genug sind, ist nur empirisch zu entscheiden.
+- Wird jede Periode rebalanciert, tritt volatilitätsinduziertes Wachstum in diesem Beispiel genau für Kostensätze unterhalb von ε*(u) auf.
+- Q ist der Rückzahlungsanteil und 1 minus Q der Track Take; die Sieg-Auszahlung je Dollar auf Pferd i ist W mal Q geteilt durch Wi, wenn i gewinnt, und sonst null.
+- Der Track Take liegt im Mittel bei etwa 18 Prozent; Santa Anita zahlt in der Zufallswett-Rechnung 82,5 Prozent zurück, Exhibition Park 81,9 Prozent.
+- Auszahlungen auf 2-Dollar-Wetten werden auf die nächsten 0,10 Dollar abgerundet.
+- Die Place-Auszahlung je Dollar ist 1 plus (P mal Q minus Pi minus Pj) geteilt durch (2 mal Pj), wenn i und j die ersten beiden sind, und sonst null; nach Rückzahlung der Einsätze wird der verbleibende Place-Pool gleichmäßig auf die Place-Wetter dieser beiden Pferde verteilt.
+- Die Show-Auszahlung ist analog 1 plus (S mal Q minus Si minus Sj minus Sk) geteilt durch (3 mal Sk), wenn das Pferd unter den ersten drei ist.
+- In Nordamerika hängt die Place- und Show-Auszahlung von der Zahl der Gewinnscheine auf jedem Qualifikanten ab, weil der Nettogewinn nach Rückzahlung der Einsätze gleichmäßig geteilt wird.
+- In Großbritannien wird der gesamte Pool nach dem Take in einen, zwei, drei oder vier gleiche Teile geteilt, je nachdem ob höchstens vier, fünf bis sieben, acht bis fünfzehn oder sechzehn und mehr Pferde starten; es gibt dort Place und keine Show-Wette, und Buchmacher bieten feste Quoten neben dem Totalisator.
+- Bei der Mindestauszahlung sind Arbitragen möglich, für die USA nach Hausch und Ziemba 1990 und für Großbritannien und andere Orte nach Jackson und Waldron 2003.
+- Im Minus-Pool liegt der Take unter 1 minus Q, weil eine gewinnende 2-Dollar-Wette mindestens 2,10 Dollar zahlen muss.
+- Die Place-Auszahlung eines Pferdes hängt davon ab, welches andere Pferd mit ihm ins Ziel kommt, und sie ist unabhängig davon, ob es selbst Erster oder Zweiter wird; der Wetter hofft, dass ein Longshot und kein Favorit mit ihm platziert ist.
+- Der Track Take ist eine Kommission von 14 bis 22 Prozent auf jeden gesetzten Dollar.
+- Q, der Rückzahlungsanteil, liegt nach Snyder zwischen 0,852 in Ontario und 0,779 in Saskatchewan.
+- Die Einsatzregressionen sind auf Q gleich 0,829 und einen Take von 17,1 Prozent an Exhibition Park kalibriert.
+- Breakage kommt zum Take hinzu: im Mittel 1,79 Prozent der Auszahlung bei 5-Cent-Rundung und 3,14 Prozent bei 10-Cent-Rundung.
+- In Churchill Downs wird aus 15 Prozent Take mit 10-Cent-Breakage etwa 18,1 Prozent, in Exhibition Park aus 15,8 Prozent Take mit 5-Cent-Breakage etwa 17,6 Prozent.
+- Die Place-Auszahlung ist 1 plus (P mal Q minus Pi minus Pj) geteilt durch (2 mal Pj), wenn die beiden Pferde die ersten beiden sind; die Gleichungen ohne Breakage sind deshalb nicht ganz korrekt.
+- Die Show-Auszahlung ist 1 plus (S mal Q minus Si minus Sj minus Sk) geteilt durch (3 mal Sk).
+- INT, der größte ganze Teil, zusammen mit der Multiplikation und Division durch 20, bildet in der Erwartungswertformel die Rundung einer 2-Dollar-Auszahlung auf die nächsten 10 Cent ab.
+- Neben dem Take fallen bei tatsächlicher Anwesenheit 3 bis 10 Dollar oder mehr je Tag für Parken, Fahrt, Programm, Form, Eintritt und Essen an.
+- Der britische Sieg-Take liegt bei etwa 20,6 Prozent und der Place-Take bei 26,5 Prozent, die Breakage ist vom Typ 10 Pence; der Place-Take liegt 5 Prozentpunkte über dem Sieg-Take.
+- Qw wird auf 0,794 und Qp auf 0,735 gesetzt; die Herleitung über die durchschnittliche Breakage von 4,5 Pence, weil die Rundung 0 bis 9 Pence sein kann, liefert für Place etwa 0,745.
+- Die Auszahlung, wenn Pferd i gewinnt, ist Qw mal W geteilt durch Wi, und abzüglich der durchschnittlichen Breakage gleich der Quote, weil britische Quoten die Gesamtrendite meinen.
+- Der Tote-Take ist größer als die durchschnittliche Buchmachermarge, und Takes vor Ort sind viel kleiner als Takes außerhalb der Bahn.
+- Grauer und Hakansson berichten alle Renditen brutto, ohne Transaktionskosten und ohne Steuern, auch weil die Ibbotson-Sinquefield-Reihen Kosten und Steuern auslassen und viele Investoren steuerbefreit sind; die Behandlung der Kosten bleibt einer späteren Studie vorbehalten.
+- Kontinuierliche Portfoliotheorie ist bei nichttrivialen Transaktionskosten schwer handhabbar; das ist einer der Gründe für das diskrete Mehrperiodenmodell.
 
 ## Funktionsweise
 
@@ -149,6 +187,8 @@ aktualisiert: 2026-12-13
 - Im Retail liegen die Kommissionen niedrig, vielleicht unter 0,5 Cent je Aktie, und die monatlichen Datengebühren sind gering. Proprietary-Firmen haben höhere Kommissionen und deutliche monatliche Gebühren.
 - Der Januar-Backtest auf den S&P 600 setzt 5 Basispunkte Einwegkosten an, onewaytcost gleich 0,0005. Von der halben Differenz der Dezil-Januarrenditen werden zweimal diese Einwegkosten abgezogen.
 - Die Jahr-für-Jahr-Rendite von mehr als 13 Prozent im Jahr vor 2002 bei Heston und Sadka ist vor Transaktionskosten angegeben. Der spätere Backtest des Autors weist minus 0,9167 im Jahr aus.
+- Ein Take von 14, 15 und 17 Prozent lässt in Aqueduct aus 2.500 Dollar Startvermögen 7.090, 6.292 und 5.058 Dollar werden.
+- Ohne Breakage, mit 5-Cent-Breakage und mit 10-Cent-Breakage lauten die Endvermögen in Exhibition Park 1978 bei 2.500 Dollar Start 8.319, 7.521 und 6.918 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

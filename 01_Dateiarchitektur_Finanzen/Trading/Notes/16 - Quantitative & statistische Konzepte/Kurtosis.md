@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Kurtosis
@@ -163,6 +163,16 @@ aktualisiert: 2026-12-13
 - Diese Gipfelung bedeutet, dass Bewegungen häufiger zum Mittel zurückkehren, als der Zufall einer Normalverteilung erwarten ließe.
 - Gerade wenn ein Markt zu trenden scheint, kehrt er um und schließt kaum verändert.
 - Dieselbe Verteilung erzeugt also zugleich mehr Extreme und häufigere Rückkehr zum Mittel als eine Normalverteilung.
+- Die Simulationen berechnen Schiefe und Exzess-Kurtosis des Endvermögens. Schiefe und Kurtosis zeigen, dass das Endvermögen nicht normalverteilt ist. Das geometrische Wachstum legt eine Lognormalverteilung nahe.
+- Im Ziemba-Hausch-Lauf mit 700 Punkten und 2000 Szenarien beträgt die berichtete Kurtosis 1299 bei vollem Kelly, 155 bei 3/4-Kelly, 278 bei halbem Kelly, 9 bei 1/4-Kelly und 2 bei 1/8-Kelly.
+- Bei T = 40 und 3000 Szenarien steigt die Kurtosis mit dem Anteil: 0,47 bei 0,25-Kelly, 2,17 bei halbem Kelly, 6,66 bei vollem Kelly, 27,94 bei 1,25-Kelly, 38,22 bei 1,5-Kelly und 85,30 bei 1,75-Kelly.
+- In Bicksler-Thorp Fall I steigt die Kurtosis von 6,00 bei 0,14-Kelly über 31,54, 83,19, 150,51 und 223,70 auf 301,38 bei 0,84-Kelly.
+- In Fall II steigt die Kurtosis von 4,90 bei 0,26-Kelly über 51,85, 305,66, 950,96 und 1755,18 auf 2303,38 bei 1,57-Kelly. Jenseits des vollen Kelly werden die Ränder extrem schwer.
+- Aktienrenditen sind häufig schief und leptokurtotisch; die schiefen Renditen von Derivaten wie Aktienoptionen sind von vornherein nicht normalverteilt.
+- In der Kumulantenentwicklung der Decay Rate senken Kumulanten gerader Ordnung, also auch die vierte, die Rate, weil θmax(p) negativ ist.
+- Bei normalverteilten Logrenditen sind alle Kumulanten ab der dritten Ordnung null, sodass Kurtosis die Decay Rate dann nicht beeinflusst.
+- Das Kriterium ist gegen sämtliche Momente gerader Ordnung eingestellt und bevorzugt sämtliche Momente ungerader Ordnung.
+- Die Annahmen des Satzes von Gartner-Ellis schließen stabile Lévy-Prozesse mit charakteristischem Exponenten kleiner als 2 und unendlicher Varianz aus.
 
 ## Funktionsweise
 

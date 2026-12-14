@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Varianz
@@ -502,6 +502,124 @@ aktualisiert: 2026-12-13
 - Abbildung 10.1 zeigt die hohe Volatilität des alten Marktes, Abbildung 10.2 die beschränkte Volatilität des algorithmisch entleerten Marktes.
 - Die Algorithmen verbrauchen die Volatilität; mit dem Abzug eines großen Teils der Emotion um den Handel geht sie.
 - Das im Cuscore-Beispiel addierte Rauschen folgt einer Student-t-Verteilung auf fünf Freiheitsgraden, mit schwereren Rändern als die Normalverteilung.
+- Für Mehrperiodenrenditen interessieren geometrische oder aufgezinsste Renditen und die zugehörige Varianz. Arithmetisch mittelwert-varianz-effiziente Portfolios sind im Allgemeinen nicht geometrisch effizient und umgekehrt.
+- Die Kelly-Strategie ist stets geometrisch mittelwert-varianz-effizient und hat unter diesen Strategien die höchste Wachstumsrate. Jede Strategie, die mehr setzt, ist nicht geometrisch mittelwert-varianz-effizient.
+- Thorp (1971): Die Kelly-Strategie ist nicht notwendig arithmetisch mittelwert-varianz-effizient. Markowitz (1976): Das log-optimale Portfolio ist ein Grenzfall eines Mittelwert-Varianz-Portfolios.
+- Chopra und Ziemba (1993): Fehler in Varianzen und Kovarianzen wiegen im Sicherheitsäquivalent bei nahezu null liegender absoluter Arrow-Pratt-Risikoaversion nur etwa ein Hundertstel der Fehler in den Mittelwerten.
+- Markowitz 1952: Es gibt eine Rate, zu der der Anleger erwartete Rendite durch zusätzliche Varianz gewinnen oder Varianz durch Verzicht auf erwartete Rendite senken kann. Effizient ist ein Portfolio mit minimaler Varianz bei gegebener oder höherer erwarteter Rendite und maximaler erwarteter Rendite bei gegebener oder kleinerer Varianz.
+- Die Wahl unter den effizienten Portfolios lässt Markowitz der individuellen Sicherheitspräferenz. Makower und Marschak behandeln Sicherheitspräferenzen als Geschmack, der als gegeben hingenommen werden muss.
+- Freunds Konstante a ist ein Risikoaversionsindikator: ein großer Wert legt großes Gewicht auf die Varianz. Die falsche Wahl von a macht die Modellergebnisse ungültig.
+- Das geometrische Mittel G hängt sowohl von der mathematischen Erwartung als auch von der Varianz der Renditeverteilung ab.
+- Friedman und Savage behalten Bernoullis ersten Schritt bei und ersetzen die inverse Proportionalität durch eine doppelt gekrümmte Kurve von Nutzen gegen Einkommen.
+- Der Warrant-Leerverkauf allein behält eine hohe Erwartung nur zusammen mit gelegentlich großen Verlusten. Der Hedge gegen die Aktie senkt diese Varianz stark, ohne die Erwartung aufzugeben.
+- Im Monatsmodell ist die Varianz des Logpreises a zum Quadrat mal die Restlaufzeit. Mit a gleich 0,05 und 24 Monaten ist die Varianz 0,06 und die Standardabweichung etwa 0,245.
+- Markowitz kann zwei Portfolios nicht ordnen, wenn das eine die kleinere Erwartung und zugleich die kleinere Varianz hat, selbst wenn die zweite Verteilung die erste stochastisch dominiert. Sein Beispiel: X1 gleichverteilt auf [1, 3], X2 gleichverteilt auf [10, 100], X3 gleich 0 das Cash, alle unabhängig. Alles Cash und alles in X2 sind beide effizient, und die Theorie sagt nicht, dass alles in X2 vorzuziehen ist.
+- Zwei Zwei-Punkt-Verteilungen mit Mittel 1 und Varianz 1 sind für Markowitz ununterscheidbar. Kelly trennt sie: Massen 1/5 und 4/5 bei minus 1 und 3/2 haben eine höhere Wachstumsrate als Massen 1/10 und 9/10 bei minus 2 und 4/3.
+- Die Näherung des erwarteten Logarithmus vernachlässigt die Glieder höherer Ordnung der Taylor-Reihe von log(1 plus R) um 1 plus die Erwartung. Sie benutzt damit nur Erwartung und Varianz und bricht in manchen praktischen Lagen stark zusammen.
+- Bei Unabhängigkeit ist die Varianz der Mischung aus der Gleichverteilung auf [1, 3] und der auf [10, 100] gleich f1 zum Quadrat durch 3 plus 675 mal f2 zum Quadrat. Die effizienten Portfolios liegen auf den beiden Strecken, die (1/3, 1/3) mit (0, 0) und mit (1, 0) verbinden, und keines von ihnen maximiert G.
+- Im Sharpe-Lintner-Beta steht die Varianz der Marktrendite im Nenner. Die Growth-Optimum-Bedingung benutzt stattdessen Kovarianzen gegen den Kehrwert von 1 plus Marktrendite.
+- Die Näherung log(1 plus R) gleich R minus ein Halb R zum Quadrat macht Growth-Optimum und quadratischen Nutzen, und damit Sharpe-Lintner, identisch, solange die Portfoliorendite je Periode zwischen minus 100 und plus 100 Prozent liegt. Young und Trent approximieren das geometrische Mittel eng durch Funktionen von arithmetischem Mittel und Varianz, bei geringer Schiefe.
+- Varianzfehler sind nach Kallberg und Ziemba etwa doppelt so wichtig wie Kovarianzfehler und etwa ein Zehntel so wichtig wie Mittelwertfehler. Für logarithmische Risikoaversion wird das Verhältnis nach Chopra und Ziemba etwa 100 zu 3 zu 1.
+- Eine einfache Varianzanalyse der Renditeverhältnisse würde gleiche Varianzen verlangen. Dafür gibt es keinen Grund a priori, und Hotellings T-Quadrat kommt ohne diese Annahme aus. Die Querschnitte der Einzelaktien haben R-Quadrat in der Größenordnung 0,05.
+- In Rolls Datensatz sind Kapitalwachstums- und Mean-Variance-Portfolios ähnlich. Thorp zeigt, dass Kelly-Strategien nicht notwendig mean-variance-effizient sind; Markowitz sieht Kelly als das Grenz-Mean-Variance-Portfolio. Samuelsons Approximationssatz bindet die Nähe von Mean-Variance an kleine Streuung der gemeinsamen Verteilung.
+- Die Mean-Variance-Analyse von Markowitz erklärt ein Portfolio für effizient, wenn das Paar aus Erwartungswert und Varianz der Portfoliorendite unübertroffen ist. Verwendet werden nur die ersten zwei Momente, und unter den effizienten Portfolios wird kein einziges Optimum ausgezeichnet.
+- Chopra und Ziemba (1993) beziffern die relative Wichtigkeit von Schätzfehlern, gemessen im Certainty Equivalent, etwa mit 20 : 2 : 1 für Mittelwert, Varianz und Kovarianz. Varianzfehler wiegen damit etwa doppelt so schwer wie Kovarianzfehler und etwa ein Zehntel so schwer wie Mittelwertfehler.
+- Bei niedriger Risikoaversion verschiebt sich das Verhältnis auf etwa 60 : 3 : 1, beim Log-Nutzen auf etwa 100 : 3 : 1. Die Mean-Variance-Analyse selbst setzt voraus, dass Mittel, Varianzen und Kovarianzen konstant und bekannt sind.
+- Bei Risikotoleranz 50 sind Fehler in den Varianzen etwa elfmal weniger folgenreich als Fehler in den Mittelwerten und etwa doppelt so folgenreich wie Fehler in den Kovarianzen, gemessen am mittleren Cash-Equivalent-Verlust.
+- Für k = 0,10 beträgt dieser mittlere Verlust 0,22 Prozent bei Varianzfehlern, 2,45 Prozent bei Mittelwertfehlern und 0,11 Prozent bei Kovarianzfehlern.
+- Bei Risikotoleranz 25 ist der mittlere Verlust durch Mittelwertfehler etwa dreimal so groß wie durch Varianzfehler, bei Risikotoleranz 75 über einundzwanzigmal. Der Abstand wird mit sinkender Risikotoleranz kleiner, die Varianzfehler bleiben aber hinter den Mittelwertfehlern.
+- Das MV-Problem maximiert die Summe E[r_i] x_i minus (1/t) mal die Doppelsumme x_i x_j E[σ_ij], mit Risikotoleranz t, nichtnegativen Gewichten und Gewichtssumme 1. Es entsteht aus negativ exponentiellem Nutzen U(W) = minus exp(minus a W) bei gemeinsam normalverteilten Renditen.
+- Unter Normalität ist das MV-Gerüst mit der Maximierung des erwarteten Nutzens für jede konkave Nutzenfunktion verträglich.
+- Einem Anleger mit niedriger Risikotoleranz ist die Minimierung der Portfoliovarianz wichtiger als die Erhöhung der erwarteten Rendite. Für ihn sind Mittelwertfehler etwas weniger dominant gegenüber Varianz- und Kovarianzfehlern.
+- Werden alle erwarteten Renditen gleich gesetzt, optimiert MV nur bezüglich Varianzen und Kovarianzen. Dann kommt es auf gute Schätzungen dieser beiden Größen an.
+- Bei Risikotoleranz 50 lauten die mittleren prozentualen Cash-Equivalent-Verluste durch Varianzfehler 0,05, 0,22, 0,55 und 0,90 für k gleich 0,05, 0,10, 0,15 und 0,20.
+- Ein Standardrisikomaß ist die Volatilität, definiert als Varianz des Vermögens zu einem Zeitpunkt oder als Varianz der Durchgangszeit bis zu einem Vermögensziel (Markowitz 1952, 1987).
+- Im Zeitbereich liefert Mean-Variance andere Strategien als in der Vermögensdimension; Logvermögen und erste Durchgangszeit haben aber konsistente Mean-Variance-Eigenschaften (Burkhardt 1998).
+- Abwärtsrisikomaße sind eine Alternative zur Varianz (Breitmeyer et al. 1999); MacLean et al. (1992) verwenden Quantile von Vermögen, Logvermögen und Durchgangszeit.
+- Fehler in der Varianz wirken auf die optimale Mischung, doch Fehler im Mittelwert haben bei weitem den größeren Einfluss (Chopra und Ziemba 1993).
+- Bei einer Aktie ist der Anteil, der die Trefferwahrscheinlichkeit eines Ziels in der Gefahrenzone maximiert, unabhängig vom Diffusionsparameter σ². Der Kelly-Wachstumsanteil des Überschusses, (μ − r)/σ², hängt von der Varianz ab.
+- Die ruinminimierende Politik lässt nahe c/r die Varianz des Vermögens gegen null gehen. Ohne positive Varianz kann die Schranke aus der Gefahrenzone nicht überschritten werden.
+- Bei r gleich 0 hat der optimale Vermögensprozess den Diffusionskoeffizienten 2cσ/μ.
+- Die Taylor-Entwicklung des risikosensitiven Kriteriums um θ gleich 0 lautet J gleich E[F] minus (θ geteilt durch 2) mal Var[F] plus Terme der Ordnung θ hoch 2. Mit F gleich ln V ist der Strafterm (θ geteilt durch 2) mal der Varianz von ln V.
+- Unter der wachstumsoptimalen Politik ist das Verhältnis zum Benchmark verteilungsgleich zu einer geometrischen Brownschen Bewegung mit Driftkoeffizient 2γ und Diffusionskoeffizienten Wurzel aus 2γ. Für die allgemeine Bewegung dX gleich m X dt plus Wurzel aus 2s mal X dW ist der Exponent der Trefferwahrscheinlichkeit v gleich 1 minus m geteilt durch s; hier ist m gleich 2γ und s gleich γ, also v gleich minus 1.
+- Omega bezeichnet die Variabilität von Alpha. Ein Alpha-Omega-Ziel trägt der Tatsache Rechnung, dass die Erzeugung von Alpha nicht nur unsicher, sondern auch riskant ist (Grinold und Kahn 1999).
+- Beim Alpha-Omega-Benchmark wird die Benchmarkdynamik um α dt plus w' dW erweitert, sodass die Diffusion (ξ plus w)' dW lautet. Dieser Variabilitätsterm ändert die optimale Allokation; ein Alpha ohne ihn ändert sie nicht.
+- Im Vergleich der Modelle wird die Merton-Risikoaversion γ durch minus θ ersetzt. Für risikoaverse Investoren liegt θ im offenen Intervall oberhalb von 0 und γ im offenen Intervall unterhalb von 0.
+- Bei nicht perfekt absicherbaren Ansprüchen hat der benchmarked Hedgefehler den Erwartungswert null, und seine Varianz wird minimiert. Das verallgemeinert die lokale Risikominimierung.
+- Die Diffusionskoeffizienten des benchmarked Kelly-Portfolios verschwinden; der benchmarked Kelly-Wert ist die Konstante 1. Approximative Kelly-Portfolios sind strikt positive Portfolios, deren Summe quadrierter Diffusionskoeffizienten in Wahrscheinlichkeit gegen null geht.
+- Hätten die meisten benchmarked Primärsicherheiten denselben Wiener-Prozess, wäre ein Portfolio mit verschwindender Volatilität schwer zu bilden. Ein regulärer Markt schließt das aus.
+- Das Hauptergebnis zu Fixed-Mix-Strategien lautet, dass Vermögen aus Volatilität wachsen kann.
+- Die logarithmische Varianz einer Mischung ist ohne Zusatzannahmen nicht quasi-konvex. Weder liegt sie bei gleichen Einzelvarianzen allgemein darunter, noch ist sie allgemein höchstens das Maximum der beiden Einzelvarianzen.
+- Für zweiwertige iid-Faktoren mit Werten 1 und a > 0, je mit Wahrscheinlichkeit 1/2, hat f(y) = Var ln[yU + (1−y)V] bei y = 1/2 ein Minimum, wenn a zwischen den Grenzen 2e^4 − 1 ± der Wurzel aus (2e^4 − 1)² − 1 liegt, etwa 0,0046 und 216,388. Außerhalb dieses Intervalls hat f dort ein lokales Maximum. Innerhalb ist f konvex.
+- Für a = 10^4 lassen sich abhängige Renditen so bauen, dass die logarithmische Varianz der gleichgewichteten Mischung strikt größer ist als die gemeinsame Varianz der beiden Komponenten.
+- Ist eine Variable konstant, liegt die logarithmische Varianz der Mischung nicht über dem Maximum der beiden Varianzen. Die Funktion muss nicht konvex sein und kann in (0, 1) einen Wendepunkt haben.
+- Satz 4: Sind U und V unabhängig, durch strikt positive Konstanten beschränkt und ist U nicht konstant, dann gilt Var ln[yU + (1−y)V] < Var ln U für alle y hinreichend nahe bei 1.
+- Im geometrischen Brownschen Beispiel ist die Varianzrate des Portfolios (Bσ1)² + ((1−B)σ2)². Bei gleichen Volatilitäten ist sie σ²[B² + (1−B)²] und damit kleiner als σ², und die Wachstumsrate liegt über der des Einzelassets. Diese Varianzsenkung ist nicht allgemein die Ursache des Mehrwachstums, weil eine Mischung auch varianzreicher sein kann.
+- Young und Trent bewiesen E log(X) ≈ log E − V/(2E²). Samuelson behandelt E log und die Varianz von log als das Paar asymptotisch hinreichender Parameter; nur den ersten zu verwenden lässt den Varianzparameter weg.
+- In den Kelly-Simulationen steigt die Varianz des Endvermögens mit dem Kelly-Bruchteil. Voller Kelly ist sehr volatil.
+- Bei einem stationären lognormalen Prozess ist das Endvermögen über ein infinitesimales Intervall nahezu deterministisch, und die Erwartungsnutzenmaximierung hängt nur von Mitteln und Varianzen ab. Die Portfolioauswahl wird damit exakt durch eine Mittelwert-Varianz-Analyse gelöst.
+- Daraus folgt die Mutual-Fund-Trennung in zwei von den Präferenzen unabhängige Fonds. Mit risikofreiem Asset genügt ein einziger riskanter Fonds. Das gilt nur in stetiger Zeit, weil eine nichtnegative Linearkombination lognormaler Renditen in diskreter Zeit nicht lognormal ist.
+- Samuelson nennt E log und die Varianz von log das Paar asymptotisch hinreichender Parameter. Nur das geometrische Mittel zu maximieren lässt den Varianzparameter weg.
+- Eine stationäre Politik ist in einem Mehrperioden-Mittelwert-Varianz-Modell selbst unter starken Unabhängigkeitsannahmen nicht optimal.
+- Der Beweis der Kelly-Eigenschaften über die Tschebyscheff-Ungleichung setzt voraus, dass die Varianz des relativen Einperiodengewinns in jeder Periode endlich ist.
+- Bei Potenz- und Log-Nutzen faktorisiert der erwartete Nutzen des Endvermögens in einen Faktor des Anfangsvermögens und den erwarteten Nutzen der Rendite auf einen Dollar. Bei exponentiellem Nutzen mit konstanter absoluter Risikoaversion gibt es diese Faktorisierung nicht.
+- Die Klasse der hyperbolischen absoluten Risikoaversion ist dadurch definiert, dass der Kehrwert des Arrow-Pratt-Index der absoluten Risikoaversion linear im Vermögen ist. Konstante absolute und konstante relative Risikoaversion sind Spezialfälle.
+- Mehr Riskanz bei gleichem Mittelwert senkt die optimale riskante Quote. Ob der Konsum steigt oder fällt, hängt davon ab, ob die Elastizität des Grenznutzens über oder unter eins liegt.
+- Samuelson nennt das Paar aus E log x und Varianz von log x die asymptotisch hinreichenden Parameter. Das Kriterium des erwarteten durchschnittlichen Zinseszinses behält nur den ersten und schließt damit die übrigen Potenznutzen aus.
+- Hakansson untersucht die Effizienz des Paares aus Erwartungswert und Varianz der durchschnittlichen Zinseszinsrendite. Diese beiden Größen sind asymptotische Stellvertreter der beiden hinreichenden Parameter.
+- Die schwachen und starken Gesetze in Markowitz' Herleitung setzen voraus, dass log(1 plus r) neben dem endlichen Mittel auch eine endliche Varianz hat.
+- Die erwartete Log-Rendite ist der Erwartungswert minus die halbe Varianz. Die Varianz geht also mit dem halben Gewicht als Abschlag in das Wachstum ein. Beim optimalen Kelly-Gewicht ist der verbleibende Wachstumsvorteil die Hälfte des quadrierten Überschussertrags geteilt durch die Varianz.
+- Setzt man das doppelte Kelly-Gewicht, heben der lineare Ertragsterm und der Varianzabschlag einander auf, und die Wachstumsrate fällt auf den risikofreien Satz.
+- In der Metrik von Chopra und Ziemba sind Varianzfehler etwa im Verhältnis 2 zu 20 weniger wichtig als Mittelwertfehler und etwa doppelt so wichtig wie Kovarianzfehler. Die Verhältnisse von Varianz- zu Kovarianzfehlern betragen 1,67, 2,05 und 2,68 bei Risikotoleranz 25, 50 und 75.
+- Der Umschlag infolge von Varianzfehlern ist kleiner als der infolge von Mittelwertfehlern (Chopra 1993).
+- Die von Williams (1936) vorgeschlagene Grenze tauscht den erwarteten Logarithmus des Vermögens gegen die Varianz des Logarithmus. Das Kelly-Portfolio liegt nicht notwendig auf der gewöhnlichen Mittelwert-Varianz-Grenze (Thorp 1971).
+- Luenberger zeigt, dass zusammengesetzte Tail-Nutzenfunktionen unter geeigneten Bedingungen Funktionen des Erwartungswerts und der Varianz des Logarithmus der Einperiodenrendite sind, unabhängig von der konkreten Form der zugrunde liegenden Funktion. Die unendliche Wiederholung drückt Nutzenfunktionen in eine Log-Mittelwert-Varianz-Form.
+- Eine einfache Tail-Nutzenfunktion, die nur vom Schwanz abhängt, muss dagegen eine Funktion des erwarteten Logarithmus allein sein. Eine von-Neumann-Morgenstern-Nutzenfunktion ist für die Erweiterung auf zufällige Folgen nicht erforderlich. Fast sichere Gleichheit genügt.
+- Die Mittelwert-Varianz-Näherung der Potenzfunktionen verwendet die Risikotoleranz 1 geteilt durch (1 minus den Potenzexponenten) und maximiert diese Toleranz mal (1 plus die erwartete Portfoliorendite) minus die halbe Varianz. In stetiger Zeit gilt das unter bestimmten Bedingungen exakt (Merton 1973 und 1980).
+- Bei kürzerem Handelsintervall dominieren die ersten beiden Momente. Deshalb sind die optimalen Diffusionsportfolios momentan varianzminimal für eine gegebene augenblickliche erwartete Rendite (Samuelson 1970).
+- Bei jährlicher Revision bilden die Varianznäherungen die risikoscheueren Potenzstrategien schlecht ab. Bei vierteljährlicher Revision ist die Näherung sehr gut. Kleinere Varianzen verbessern die quadratische Näherung bis zu Horizonten von einem Jahr (Kallberg und Ziemba 1983).
+- Bei normalverteilten Renditen genügen Mittelwert und Varianz nicht, um die wachstumsoptimale Strategie in das riskante Asset zu ziehen. Sie hält dann 100 Prozent risikofrei. Sonst zählen alle höheren Momente, und positive Schiefe wird besonders begünstigt.
+- Log-Mean-Variance-Kriterien sind Kriterien, die nur von Mittelwert und Varianz des Logarithmus der Rendite abhängen.
+- Zusammengesetzte Tail-Nutzenfunktionen sind unter geeigneten Bedingungen Funktionen von Erwartungswert und Varianz des Logarithmus der Einperiodenrendite, unabhängig von der Form der Ausgangsfunktion.
+- Ist die mittlere Logrendite m = 0, hängt der zusammengesetzte Nutzen nur noch von σ² = var(log X1) ab.
+- Die Rolle der Varianz folgt aus dem Gesetz vom iterierten Logarithmus und nicht aus dem zentralen Grenzwertsatz.
+- Williams (1936) definiert die Effizienzgrenze so, dass var(log Wn) unter E log Wn mindestens m minimiert wird.
+- Einperioden-Mean-Variance-Theorie ist mit der Maximierung des Erwartungsnutzens nur in besonderen Fällen vereinbar (Borch 1963).
+- Samuelson (1970) zeigt, dass Log-Mean-Variance den Terminalnutzen annähert, wenn die Unsicherheit klein ist.
+- Theorem 3: Es gibt eine Funktion f(m, σ), die in der mittleren Logrendite m steigt und in der Standardabweichung σ je nach Limes- oder Limes-inferior-Form steigt oder fällt, mit U(W) = f(m, σ).
+- Für die Limes-Form liegt die gewählte Politik auf der rechten Grenze des erreichbaren (m, σ)-Bereichs, also beim größten σ zu gegebenem m; für die Limes-inferior-Form auf der linken Grenze.
+- Annahme (A.2) verlangt, dass log Xk endliche erste und zweite Momente hat und dass Xk durch eine Konstante C nach oben beschränkt ist.
+- Im IID-Normalfall ist die Decay Rate (1/2) mal (E[log Rp] minus log r) zum Quadrat geteilt durch Var[log Rp].
+- Bei einem kovarianzstationären Gauß-Prozess tritt an die Stelle dieser Varianz die Summe aller Autokovarianzen, gleich dem Grenzwert von Var[log(WT/W0)] durch T.
+- Die Maximierung belohnt eine kleine asymptotische Varianz im Nenner und eine große erwartete Wachstumsrate im Zähler; Bielecki, Pliska und Sherris (2000) ziehen stattdessen ein Vielfaches der asymptotischen Varianz von der asymptotischen erwarteten Wachstumsrate ab.
+- Bei Lognormalität senkt die Varianz das erwartete Wachstum gemäß E[log Rp] = μ minus σ²/2, und der arithmetische Mittelwert überzeichnet das Wachstum mit steigender Varianz immer stärker.
+- Im Beispiel erklärt die Volatilität von 26,7 Prozent gegen 1,5 Prozent, warum das Kelly-Portfolio das niedrige Ziel 7,01 Prozent mit höherer Wahrscheinlichkeit verfehlt als das Portfolio mit 5 Prozent Aktienanteil, obwohl sein erwartetes Wachstum 10,6 statt 7,4 Prozent beträgt.
+- Kumulanten gerader Ordnung, beginnend mit der Varianz, senken die Decay Rate, wenn θmax negativ ist; bei normalen Logrenditen sind nur die ersten beiden Kumulanten von null verschieden.
+- Stabile Lévy-Prozesse mit charakteristischem Exponenten kleiner als 2 haben unendliche Varianz und werden von den Annahmen des Satzes von Gartner-Ellis ausgeschlossen.
+- Das Kriterium ist gegen alle Momente gerader Ordnung eingestellt.
+- Bei niedriger serieller Korrelation der Logrenditen bringt ein Newey-West-Schätzer der langfristigen Varianz im Nenner der kovarianzstationären gaußschen Rate Function wenig zusätzlichen Nutzen.
+- Signifikante GARCH-Effekte, möglicherweise mit mehreren Komponenten, lassen die bedingte Varianz der Logrenditen über die Zeit variieren und motivieren Schätzer jenseits der IID-Annahme (Bollerslev 1986; Tauchen 2001, S. 58).
+- Der IID-Schätzer ersetzt den Erwartungswertoperator durch ein historisches Zeitmittel und braucht dafür keine geschlossene Varianzformel.
+- Die Sicherheitsgrenze des zweiten Aufsatzes ersetzt die vertraute Grenze aus Mittelwert und Varianz durch die Grenze aus Zielwachstumsrate und maximaler Decay Rate der Unterperformance.
+- Die Sharpe Ratio bestraft über die Varianz hohe Gewinne und hohe Verluste gleichermaßen.
+- Die symmetrische Downside-Sharpe verwendet als Gesamtvarianz das Doppelte der Downside-Varianz der Verlustbeobachtungen, gemessen von null, und unterstellt damit eine Aufwärtsabweichung gleich dem Abwärtsrisiko.
+- Im Fehlervergleich von Chopra und Ziemba hat die Varianz das relative Gewicht 2, der Mittelwert 20 und die Kovarianz 1.
+- Im Blackjack ist die Varianz in der Regel größer als 1, und der Kelly-Bruch liegt deshalb unter dem eines Münzwurfs mit derselben Erwartung.
+- Höhere Varianz durch Auszahlungen über 1 zu 1 ist ein Grund, den rechnerischen Bruch in der Praxis zu senken.
+- Die Varianz des Log-Zuwachses eines Versuchs ist pq mal dem Quadrat von ln((1 + f)/(1 − f)).
+- Im korrelierten Zwillingsbeispiel ist die Varianz jeder Münze 1 − m².
+- Spielen zwei Brüche unabhängige Serien, ist die Varianz der Wachstumsdifferenz die Summe der Einzelvarianzen; auf derselben Serie ist sie kleiner.
+- Die Varianz der stetigen Wachstumsrate ist s² f².
+- Die stetige Näherung hält Drift und Gesamtvarianz fest und zerlegt das Intervall in n unabhängige Schritte mit Varianz s²/n je Schritt.
+- Jede beschränkte Zufallsvariable mit Mittel m und Varianz s² liefert denselben stetigen Grenzwert; die konkrete Form von X fällt heraus.
+- g∞(f) = r + f(m − r) − s² f²/2 ist exakt eine nach unten geöffnete Parabel.
+- Die Portfoliovarianz ist die quadratische Form aus Gewichtsvektor und Kovarianzmatrix.
+- Im (s, m)-Diagramm haben alle Portfolios mit m − s²/2 gleich einer Konstanten dieselbe Wachstumsrate.
+- Die erwartete Zeit bis zum Ziel, E∞, wird in Varianz-Einheiten gemessen.
+- s² Varianz-Einheiten entsprechen einem Versuch.
+- Die erwartete Anzahl der Versuche ist n(A, f) = E∞/s² = (ln A) / g(f).
+- A = C/X₀ ist in dieser Zeitformel das normalisierte Ziel.
+- Für m > 0 gilt E∞ = (ln A) · s² / g(f).
 
 ## Funktionsweise
 
@@ -564,6 +682,20 @@ aktualisiert: 2026-12-13
 - Die geschätzte asymptotische Varianz von θ̂j ist das j-te Diagonalelement von n⁻¹ I(θ̂)⁻¹ oder von n⁻¹ Ī(θ̂)⁻¹.
 - Die beobachtete Informationsmatrix Ī(θ) = −(1/n) Σ von i = 1 bis n der zweiten Ableitung ∂² ln L(θ; Xi) / (∂θ ∂θ′) konvergiert nach dem Gesetz der großen Zahlen gegen die erwartete Fisher-Information.
 - Efron und Hinkley (1978) vermuten, dass die beobachtete Fisher-Information in manchen Situationen zu genauerer Inferenz führt.
+- Markowitz vermutet und Young und Trent bestätigen für eine weite Klasse tatsächlicher Jahresverteilungen von Portfoliorenditen die Näherung E log(1 plus r) ungefähr log(1 plus E) minus ein halb mal V geteilt durch (1 plus E) zum Quadrat.
+- Portfolios auf der Mittelwert-Varianz-Grenze oberhalb des Kelly-Latané-Punktes haben höhere kurzfristige Variabilität und geringere Rendite auf lange Sicht.
+- Die Vermögensverteilungen uniformer Strategien gehen asymptotisch gegen Lognormalverteilungen. Bei exponentiellem Nutzen geht das Endvermögen gegen eine Normalverteilung, das Nutzenniveau selbst gegen eine Lognormalverteilung.
+- Für P(X gleich a) gleich p, P(X gleich minus 1) gleich q und a größer als 0 ist die Varianz von ln(1 plus fX) gleich p mal q mal dem Quadrat des Logarithmus von (1 plus a f) durch (1 minus f). Die zweite Ableitung nach f ist zwischen 0 und 1 streng positiv, die Varianz also dort streng konvex.
+- Deshalb ist die Varianz der durchschnittlichen Wachstumsrate mindestens so groß wie die Varianz beim konstanten Durchschnittsbruch, mit Gleichheit genau dann, wenn alle Periodenbrüche gleich sind.
+- Bei einer lognormalen Diffusion mit Varianzrate s hoch 2 ist die Varianz der Wachstumsrate zum festen Bruch f über eine Einheitsperiode gleich s hoch 2 mal f hoch 2. Über mehrere Perioden folgt aus der strengen Konvexität von x hoch 2, dass die Varianz bei gegebenem Durchschnittsbruch am kleinsten ist, wenn jede Periode denselben Bruch setzt.
+- Die Ableitung der Varianz von ln(1 plus fX) nach f ist 2 mal die Kovarianz von ln(1 plus fX) und X geteilt durch (1 plus fX) und damit immer nichtnegativ, weil beide Funktionen in X steigen. Die zweite Ableitung ist 2 mal die Varianz von X geteilt durch (1 plus fX) minus 2 mal einen Kovarianzterm mit X hoch 2 durch (1 plus fX) hoch 2, und der Kovarianzterm kann den Varianzterm übersteigen.
+- Im Anhang zu Markowitz sind die Zuwächse der kumulierten Log-Rate orthogonale, vollständig faire Zufallsgrößen mit bedingtem Erwartungswert null. Konvergiert die Summe ihrer Varianzen geteilt durch n hoch 2, insbesondere wenn die Varianzen beschränkt sind, geht der Durchschnitt dieser Zuwächse fast sicher gegen 0.
+- Der logarithmische Kurs folgt dP/P gleich α dt plus σ dZ, mit Brownscher Bewegung Z vom Mittel 0 und Varianz t; die integrierte Lösung ist P_t gleich P_0 mal e hoch ((α minus σ²/2)t plus σ Z_t).
+- Die Varianz des Fixed-Mix mit Aktiengewicht η ist η² mal σ², und die Wachstumsrate ist die Portfoliorendite minus die halbe Portfoliovarianz.
+- Der Rebalancing-Überschuss (η minus η²) mal σ²/2 wächst mit der Varianz der Aktie.
+- Zustandsvariable, Assets und Liabilities folgen geometrischen Brownschen Bewegungen; μ_Y und σ_Y sind konstante Drift und Volatilität der Zustandsvariable, Drift und Volatilität von Assets und Liabilities dürfen von der Zeit und von der Zustandsvariable abhängen.
+- Die Varianz der Assets ist σ_A² gleich w′ V w, mit V der Kovarianzmatrix der riskanten Assets.
+- Das Maximum des Zustandshidge verlangt, dass V positiv definit ist.
 
 ## Voraussetzungen
 
@@ -586,6 +718,7 @@ aktualisiert: 2026-12-13
 - Bei der sphärischen multivariaten t ist R²/d F-verteilt mit d und ν Freiheitsgraden, weil ν/W chi-quadrat-verteilt mit ν Freiheitsgraden ist und das Verhältnis unabhängiger, durch ihre Freiheitsgrade geteilter Chi-Quadrat-Größen F-verteilt ist.
 - Der Mittelwert einer F(d, ν)-Verteilung ist ν/(ν − 2). Deshalb ist cov(X) = E(R²) Id / d = (ν/(ν − 2)) Id für die sphärische t, sofern ν > 2.
 - Der M-Schätzer der Dispersionsmatrix setzt Σ auf das Mittel der gewichteten äußeren Produkte w2(D²_i) (Xi − μ̂^{[k]})(Xi − μ̂^{[k]})′, geteilt durch n. Dieses Σ ist im Allgemeinen verzerrt für die wahre Kovarianz.
+- Für die Fractional-Kelly-Schar steigt die Varianz der Wachstumsrate mit dem Faktor c, auch über c gleich 1 hinaus. Zwischen 0 und 1 steigt zugleich der Mittelwert. Oberhalb von 1 fällt der Mittelwert, während die Varianz weiter steigt.
 
 ## Risiken und Grenzen
 
@@ -680,9 +813,21 @@ aktualisiert: 2026-12-13
 - Sind die Varianzen freitags stets doppelt so groß wie unter der Woche und sind die Tage unabhängig, gelten die Reversionsresultate für die Reihe ohne Freitage. Serielle Korrelation vereitelt das.
 - Im Normal-inverse-Gamma-Beispiel beträgt die offenbarte Reversion 206,81/999 = 0,21 je Tag und die reine 260,00/999 = 0,26 je Tag. Das Verhältnis 1,24 liegt über 0,94/0,8 = 1,18 im Normalbeispiel.
 - Im Spezialfall µ gleich 0 und σ gleich 1 ist die Lognormal-Varianz e mal (e minus 1).
+- Über sechs Portfoliojahre liegen die mittleren Steigungen der beiden Risikomaße bei 0,881 und 0,873 und die mittleren Achsenabschnitte bei 8,43 und 8,50 Prozent gegen einen mittleren risikofreien Satz von 4,50 Prozent. Die Abweichung von der Theorie wird wenigstens zum Teil Messfehlern der Risikoprämien zugeschrieben.
+- Im Tages-Seed betragen die Varianzen 0,00062 für Aktien und 0,00035 für Anleihen; die Mittelwerte sind 0,00050 und 0,00031, die Kovarianz 0,00014, der Cash-Mittelwert 0,00019.
+- Ethier: Nimmt X die Werte minus 1, 0 und 100 mit den Wahrscheinlichkeiten 0,5, 0,49 und 0,01 an, ist die zweite Ableitung der Varianz auf ungefähr dem Intervall von 0,019 bis 0,180 negativ, die Varianz dort also streng konkav. Sie bleibt dennoch in f steigend.
+- Über 14,42 Jahre Emerging Markets betragen die annualisierten Standardabweichungen 25,86 Prozent für EEM, 25,11 Prozent für das rebalancierte Gleichgewicht und 27,71 Prozent für 130/20.
+- Über 4,42 Jahre liegen sie bei 36,90, 33,30 und 36,10 Prozent.
+- Vom 1. Juli 1999 bis 30. Juni 2009 beträgt die annualisierte Standardabweichung der kombinierten Strategien 14,94 Prozent, gegen 25,05 Prozent beim GS-Rohstoffindex und 15,92 Prozent beim S&P 500.
+- US-Löhne und Gehälter wuchsen von Januar 1987 bis Juli 2000 im Mittel um 5,71 Prozent im Jahr bei einer annualisierten Volatilität von 4,0 Prozent; die Quartalsreihe von Thomson Financial Datastream wurde linear auf Monate interpoliert.
+- Alle Fremdwährungen außer CAD, also GBP, JPY, EUR und CHF, haben eine Volatilität von etwa 12 Prozent im Jahr; CAD hat 4,73 Prozent, GBP 11,13, JPY 12,54, EUR 10,08 und CHF 11,57 Prozent, EUR vor Januar 1999 als ECU.
+- Die Aktienvolatilitäten in US-Dollar betragen 14,74 Prozent für die USA, 17,96 für Großbritannien, 25,99 für Japan, 15,80 für die EMU-Länder, 18,07 für Kanada und 18,17 für die Schweiz; die mittleren Renditen sind 13,47, 9,97, 3,42, 10,48, 5,52 und 11,56 Prozent im Jahr.
+- Capital-Growth-Wetten erzeugen höhere Wachstumsraten und zugleich eine höhere Variabilität des Vermögens, weshalb die gewöhnliche Sharpe Ratio bei diesen Anlegern in die Irre führen kann.
 
 ## Unterschiedliche Quellenpositionen
 
+- Hakansson argumentiert, das Mean-Variance-Modell, als Sonderfall der Zwei-Parameter-Modelle von Markowitz, Tobin, Sharpe und Lintner, sei durch das Kapitalwachstumsmodell in mehreren gewichtigen Hinsichten stark beschädigt. Bei zeitlich unabhängigen Renditen können mean-variance-effiziente Portfolios nach unendlicher Wiederanlage vollständig ruinieren.
+- Roll prüft das Growth-Optimum-Modell empirisch an Aktienrenditen, weil die Zwei-Parameter-Modelle in vielen empirischen Zusammenhängen erfolgreich waren. Das Growth-Optimum-Modell erhält gemischte Stützung und schneidet gegen das Mean-Variance-Modell gut ab, die Tests sind aber durch die enge operative Ähnlichkeit beider Modelle getrübt.
 
 ## Eigene Erkenntnisse
 
