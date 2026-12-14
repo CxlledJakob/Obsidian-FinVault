@@ -109,6 +109,10 @@ aktualisiert: 2026-12-14
 - Wie viel zusätzlich auf ein Pferd gesetzt werden kann, bis der Erwartungswert je Dollar auf die vorgeschlagene Schwelle fällt, hängt vom Track Take ab: bei niedrigerem Take ist mehr möglich, bei höherem weniger.
 - Für eine Show-Schwelle von 1,14 und einen Take von 17,1 Prozent gibt die Abbildung den zusätzlichen Systemeinsatz relativ zur Show-Wette der Crowd an, der den Erwartungswert von Z auf 1,14 senkt.
 - α gleich 1,02 ist eine Breakeven-Schwelle, und α gleich 1,06 liefert eine Rendite von etwa 5 bis 6 Prozent.
+- Sind Short Percent of Float und Days to Cover hoch, ist die bärische Seite überfüllt. Eine Rally kann diese Bären in panische Deckung scheuchen und die Aktie scharf höher schicken. Das ist gut für Bullen und schlecht für Bären.
+- Hohe Short-Zahlen markieren jede Aktie als gefährlichen Short. Legen die Indikatoren einen Kauf nahe, wird das hohe Short Interest ein zusätzlicher positiver Faktor, weil mehr Treibstoff für eine Rally da ist.
+- Short Percent of Float läuft tendenziell bei etwa ein oder zwei Prozent. Days to Cover schwankt normalerweise zwischen einem und zwei Tagen. Die üblichen Werte sagen wenig, die Abweichungen von der Norm oft etwas Nützliches.
+- Angst ist eine stärkere Emotion als Gier. Bullen suchen Schnäppchen, versuchen aber nicht zu viel zu zahlen. Ausgequetschte Bären mit unbegrenzten Verlusten zahlen jeden Preis, um zu decken. Deshalb sind Short-Eindeckungsrallys besonders scharf.
 
 ## Funktionsweise
 
@@ -117,6 +121,8 @@ aktualisiert: 2026-12-14
 - Der Zufluss erzeugt starke Ergebnisse für die frühesten Anleger, die daraus folgenden höheren Preise senken aber die künftigen Renditen.
 - Die gute Performance, weitgehend von denen erzeugt, die vor der Popularität dabei waren, endet, und es folgt eine Phase mittelmäßiger oder schlechter Ergebnisse; die Hineingestürmten werden ernüchtert, und Kunden ziehen Gelder so schnell ab, wie sie sie wenige Jahre zuvor eingezahlt haben.
 - Die Rückgaben zwingen die Manager, Positionen zu verkaufen; der Verkaufsdruck drückt die Preise und verschärft die schlechte Performance, bis viel des heißen Geldes das Feld verlässt und die kleinere verbleibende Zahl die bestehenden Gelegenheiten und die neuen Schnäppchen aus dem Zwangsverkauf nutzen kann.
+- Short Percent of Float setzt die leerverkauften Aktien ins Verhältnis zum Float, der Zahl öffentlich gehaltener und handelbarer Aktien.
+- Days to Cover fragt, wie viele Tage es brauchte, das Short Interest auf null zu bringen, wenn alle Shorts decken, alle anderen Käufer beiseite stehen und das Tagesvolumen unverändert bleibt.
 
 ## Voraussetzungen
 
@@ -126,6 +132,8 @@ aktualisiert: 2026-12-14
 
 ## Regeln und Kriterien
 
+- Vor einem Kauf oder Short einer Aktie sind Short Percent of Float und Days to Cover zu prüfen. Swingtrader sollen die Short-Daten einbeziehen, wenn sie aus mehreren Aktien auswählen. Elder prüft diese Zahlen immer, wenn er einen möglichen Trade ausarbeitet.
+- Die CFTC setzt die Höchstzahl der Kontrakte, die ein Spekulant in einem Markt halten darf. Diese Position Limits sollen verhindern, dass sehr große Spekulanten Positionen aufbauen, die groß genug sind, die Märkte zu drangsalieren.
 
 ## Risiken und Grenzen
 
@@ -162,6 +170,8 @@ aktualisiert: 2026-12-14
 - Bei Sunny's Halo kann vor dem Kentucky Derby insgesamt noch 19.323 Dollar gesetzt werden, bis der Erwartungswert je Dollar auf 1,10 fällt, 41.175 Dollar bis 1,06 und 68.409 Dollar bis 1,02.
 - Die optimalen Systemeinsätze eine Minute vor der Postzeit betragen bei Wettvermögen 200, 500, 1.000 und 2.000 Dollar jeweils 11, 31, 52 und 96 Dollar.
 - Um den Erwartungswert je Dollar auf 1,10 zu drücken, braucht es bei diesen vier Vermögensständen 1.757, 623, 372 und 201 Systemwetter; für 1,06 sind es 3.743, 1.328, 792 und 429, für 1,02 sind es 6.219, 2.207, 1.316 und 713.
+- Am Tag der Bearbeitung des Kapitels lag Short Percent of Float bei Apple bei 1,86 Prozent und Days to Cover bei 0,9. Bei Green Mountain Coffee Roasters lag der Short-Anteil bei fast 26 Prozent und Days to Cover bei über 15.
+- Diese Zahlen spiegeln ein viel aggressiveres Shorten von GMCR. Rallyt die Aktie auch nur wenig, laufen viele Bären in die Deckung, und die Aktie kann davonfliegen, was immer ihre langfristigen Aussichten sind.
 
 ## Unterschiedliche Quellenpositionen
 

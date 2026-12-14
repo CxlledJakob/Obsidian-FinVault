@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-14
 ---
 
 # Tick Volume
@@ -22,6 +22,7 @@ aktualisiert: 2026-10-30
 - Ein Tick-Chart baut jede Kerze aus einer festen Zahl von Ticks statt aus einer festen Uhrzeit. Ein Tick ist ein Auftrag, der einen oder hundert Kontrakte umfassen kann.
 - Tick-Daten sind schlicht Änderungen des Preises.
 - Volumen ist Aktivität und kann sich in diesem Sinn im Preis zeigen.
+- Tick Volume ist die Zahl der Preisänderungen in einer gewählten Zeitspanne, etwa 10 Minuten oder einer Stunde. Es heißt so, weil die meisten Änderungen einen Tick betragen.
 
 ## Kernaussagen
 
@@ -41,6 +42,9 @@ aktualisiert: 2026-10-30
 - Ein Qualitäts-FX-Broker liefert normalerweise einen Qualitäts-Feed.
 - Im Spot-Forex gibt es immer Marktmanipulation. Coulling hält ihn in vielerlei Hinsicht für den am stärksten manipulierten Markt und nennt die Währungskriege als Beleg.
 - Coulling garantiert, dass man mit Tick Volume erheblich erfolgreicher ist als ohne.
+- Manche Börsen melden kein Intraday-Volumen; Daytrader nutzen dann Tick Volume als Ersatz für das echte Volumen.
+- Die Zahl der Geschäfte ist eine andere, weniger objektive Volumenmessung, weil sie ein Geschäft über 100 Stück nicht von einem über 5000 Stück unterscheidet. Tick Volume zählt Preisänderungen, nicht diese Geschäftszahl und nicht die Stückzahl.
+- Im dezentralen Devisenmarkt ohne Volumenmeldung dient ersatzweise das Volumen der Währungs-Futures gegen den US-Dollar, gehandelt in Chicago und an den elektronischen Börsen, weil beide Märkte auf dieselben Kräfte reagieren.
 
 ## Funktionsweise
 

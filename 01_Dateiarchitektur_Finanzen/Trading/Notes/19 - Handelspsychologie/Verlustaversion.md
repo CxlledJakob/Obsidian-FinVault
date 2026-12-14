@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Verlustaversion
@@ -169,6 +169,16 @@ aktualisiert: 2026-12-13
 - Oft nahm er den Gewinn auf dem ersten Rebound, und die folgende Schuld trieb ihn zu weiteren großen Treffern mit demselben Fehler.
 - Aufregung über Gewinne und die mentale Buchführung der Buchgewinne sind der erste Schritt zur Panik, wenn die Gewinne bedroht sind.
 - Sorge kann eine kleinere Sorge an die Stelle einer größeren setzen und wirkt dann als negative Verstärkung.
+- Angst ist eine stärkere Emotion als Gier. Bullen suchen Schnäppchen und versuchen nicht zu viel zu zahlen. Ausgequetschte Bären, die unbegrenzten Verlusten gegenüberstehen, zahlen jeden Preis, um zu decken.
+- Deshalb sind Rallys aus Short-Eindeckung besonders scharf.
+- Böden werden von Angst geformt, einer intensiveren und kürzer lebenden Emotion. Tops werden von Gier geformt, einer fröhlicheren und länger anhaltenden Emotion.
+- Briefschreiber folgen Trends aus Angst, Abonnenten zu verlieren, wenn sie große Bewegungen verpassen.
+- Kahneman: Der sichere Verlust ist stark aversiv und treibt dazu, das Risiko zu nehmen. Erhebliche Verlustaversion besteht selbst dann, wenn der Betrag im Verhältnis zum Vermögen winzig ist. Verluste ragen größer auf als entsprechende Gewinne.
+- Tiere einschließlich Menschen kämpfen härter darum, Verluste zu verhindern, als darum, Gewinne zu erreichen.
+- Wer sehr schlechten Optionen gegenübersteht, nimmt verzweifelte Wetten an: hohe Wahrscheinlichkeit, die Lage zu verschlimmern, gegen eine kleine Hoffnung, einen großen Verlust zu vermeiden. Solches Risikoverhalten macht aus beherrschbaren Fehlern oft Katastrophen.
+- Shapiro-Test Gewinnrahmen: 75 Prozent Chance auf 1.000 Dollar gegen 25 Prozent auf null, Erwartungswert 750 Dollar, oder sichere 700 Dollar. Vier von fünf nehmen die sicheren 700 Dollar.
+- Shapiro-Test Verlustrahmen: sicherer Verlust von 700 Dollar, oder 75 Prozent Chance auf einen Verlust von 1.000 Dollar und 25 Prozent auf null. Drei von vier nehmen das Risiko und verlieren über die Zeit 50 Dollar mehr, als sie müssten.
+- Emotionale Trader wollen sichere Gewinne und lehnen unsichere, aber profitable Wetten ab. Verluste schieben sie durch riskante Wetten auf. Gewinne werden schnell, Verluste langsam genommen. Unter Druck wird das stärker, sichtbar an mehr Außenseiterwetten in den letzten beiden Rennen.
 
 ## Funktionsweise
 

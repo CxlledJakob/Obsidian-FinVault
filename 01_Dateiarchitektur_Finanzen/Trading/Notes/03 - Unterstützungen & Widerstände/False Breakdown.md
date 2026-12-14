@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-14
 ---
 
 # False Breakdown
@@ -20,6 +20,7 @@ aktualisiert: 2026-10-30
 
 - Ein False Breakdown ist ein initiative Abwärtsbruch unter ein bekanntes Tief oder aus der Balance, der kein neues Geschäft und keine sofortige Fortsetzung anzieht.
 - Ein False Breakdown ist der Versuch, unter das untere Extrem der Trading Range zu brechen, und die darauf folgende Ablehnung.
+- Ein Fehlausbruch nach unten taucht unter die Unterstützung und kehrt dann in die Unterstützungszone zurück. Die Bären haben ihre Chance verloren.
 
 ## Kernaussagen
 
@@ -27,6 +28,16 @@ aktualisiert: 2026-10-30
 - Ein Bruch durch den Boden der Stauzone auf niedrigem Volumen ist eine Falle. Die Insider wollen Trader auf der falschen Seite fangen.
 - Ein paar Ticks unter der Linie sind noch kein Breakdown. Die Linie ist elastisch, und es braucht einen sauberen, klar ausgebildeten Schluss darunter.
 - Fehlt auf den nächsten Bars deutlich überdurchschnittliches und steigendes Volumen, ist der Bruch nach unten nicht gültig.
+- Ein neues Kurstief, das die MACD-Linien nicht bestätigen, weil sie kein neues Tief machen, sondern einen Doppelboden zeichnen, ist ein falscher Abwärtsausbruch und ein bullisches Zeichen.
+- Ein zweites, etwas tieferes Kurstief bei flacherem zugehörigem Boden des MACD-Histogramms ist ein falscher Abwärtsausbruch und warnt, dass die Bären schwächer sind als zuvor und eine Aufwärtsumkehr wahrscheinlich ist.
+- Profis kaufen, wenn ein Abwärtsausbruch beginnt, in die Range zurückzukehren. Die meisten Ausbrüche sind Erschöpfungsbewegungen, die bald abgebrochen werden.
+- Die meisten Ausbrüche scheitern und werden von Umkehren gefolgt. Kanallinien markieren deshalb Zonen, gegen den Ausbruch einzusteigen, mit dem Gewinnziel in der Wertzone.
+- Bei den ATR-Kanälen ist Fläche E der Kauf: Ein falscher Abwärtsausbruch erreicht minus 3 ATRs und verwirft dieses Tief.
+- Im Spotmarkt für Erdgas half ein falscher Abwärtsausbruch nahe 2 Dollar im Jahr 2012, eine Kaufgelegenheit zu erkennen. Der Futures-Chart sieht dem Spotchart sehr ähnlich.
+- Ein falscher Abwärtsbruch zusammen mit einer Divergenz ist Elders Bild eines A-Trades, abgekürzt 01 FB + BD.
+- Bei SLB brach der Kurs auf ein neues Tief, das MACD-Histogramm machte aber ein deutlich flacheres Tief. Die Signalbar schloss über dem Bruchniveau zurück und markierte die vorherigen Bars als falschen Abwärtsbruch. Gekauft wurde während dieser Bar, 2.000 Stück zu 60,80 Dollar, Stop 59,12 Dollar.
+- Bei ADSK gehörte ein falscher Abwärtsbruch, im Chart mit rotem Pfeil, und ein erfolgreicher Retest, mit grünem Pfeil, zu einem tieferen als durchschnittlichen Rücksetzer. Die Strategie hieß Rücksetzer zur Value Zone.
+- Das Wochen-Impulse-System darf bei diesem Kauf nicht rot sein, weil Rot den Kauf verbietet.
 
 ## Funktionsweise
 
@@ -45,12 +56,20 @@ aktualisiert: 2026-10-30
 - Ein Rücklauf nach oben zum Test des Bodens auf niedrigem Volumen gehört zu einem gültigen Breakdown und ist selbst kein Fehlbruch.
 - Fallende Märkte müssen auf dem echten Weg nach unten steigendes Volumen zeigen. Bleibt es aus, war der Aufwand nicht da.
 - Nur das sichtbare Volumen unterscheidet den Fehlbruch vom echten Wegbruch. Die Preisaktion allein tut es nicht.
+- Ein Bar, der nach diesem Fehlausbruch innerhalb der Stauzone schließt, ist eine Kaufgelegenheit. Der Schutzstop liegt nahe dem Boden des Fehlausbruchs.
+- Preise, die Unterstützung oder Widerstand kreuzen, ein oder zwei Tage jenseits der Linie bleiben und dann zurückkehren, markieren eine gescheiterte Bewegung. Danach tendiert der Preis in die Gegenrichtung.
+- Profis warten, bis der Abwärtsausbruch keine neuen Tiefs mehr macht, faden ihn und legen den Stop nahe dem letzten Extrem.
+- Falsche Ausbrüche haben tendenziell leichtes Volumen und oft Divergenzen zwischen Preis und Indikator.
 
 ## Risiken und Grenzen
 
+- Ein tieferer Stop unter dem offensichtlichen Bruch kann manche Fehlausbrüche überstehen. Wird er getroffen, ist der Verlust größer als bei einem engeren Stop.
 
 ## Beispiele
 
+- Eldorado Gold öffnete im Dezember 2013 scharf unter der Unterstützung, mit einer Lücke vom Schluss des Vortags, und von dort begann die Rallye. Ein Rücksetzer an die Unterstützung eine Woche später, wenn er kommt, ist ein Einstieg in den neuen Trend. Solche Rücksetzer gibt es nicht immer.
+- Bei EGO markierte ein falscher Abwärtsbruch am Vortag, dass die Aktie nicht fallen wollte und eine Rallye vorbereiten konnte. Gekauft wurde, als auf dem 25-Minuten-Chart der Durchschnitt nach oben drehte und das Impulse-System grün wurde.
+- KO: falscher Abwärtsbruch mit bullischer Divergenz. Tief C bei 36,89 Dollar unterschritt Tief A bei 37,10 Dollar um 21 Cent. Das Impulse-System wechselte von Rot auf Blau und erlaubte den Kauf.
 
 ## Unterschiedliche Quellenpositionen
 

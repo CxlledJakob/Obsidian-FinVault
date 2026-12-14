@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Trendfolge
@@ -238,6 +238,33 @@ aktualisiert: 2026-12-13
 - Oft zeigt die Mehrheit der Fälle eine Gegentrend-Tendenz, und nur eine relative Handvoll sehr großer Bewegungen trendet.
 - Nach schwachen Tagen im S&P 500 waren die Folgerenditen am positivsten und nach starken Tagen am gebremstesten, also eher Gegentrend als Fortsetzung.
 - Die bedingte Fortsetzung sehr starker Märkte und die Umkehr schwächer steigender Märkte unterscheiden sich oft noch einmal von den Mustern der fallenden Tage.
+- Mengen sind stark genug, Trends zu erzeugen; nie gegen einen Trend angehen.
+- Ist der Trend aufwärts, nur kaufen oder beiseite stehen; nie shorten, nur weil die Preise zu hoch scheinen.
+- Man muss nicht mit der Menge laufen, soll aber nicht gegen sie laufen.
+- Ein Bulle ist ein Käufer, der auf einen Anstieg setzt und von steigenden Preisen profitiert; ein Bär ist ein Verkäufer, der auf einen Rückgang setzt und von fallenden Preisen profitiert.
+- Sind die Bullen viel stärker, kaufen und halten; sind die Bären viel stärker, verkaufen und shorten; sind beide etwa gleich stark, beiseite stehen, bis einigermaßen klar ist, wer gewinnt.
+- Manche bleiben nach der Trendumkehr in der Position und warten weiter auf Gewinne; diese Schweine werden geschlachtet.
+- Ein gewiefter Trader steigt in ruhigen Zeiten ein, in denen die Preise in kleinen Schritten laufen, und nimmt Gewinne mit, wenn die Menge emotional wird und die Preise springen.
+- Amateure tun das Gegenteil: sie springen hinein, wenn die Preise laufen, und verlieren das Interesse, wenn der Markt schläfrig ist.
+- Märkte ändern sich; man braucht verschiedene Werkzeuge für Bullenmärkte, Bärenmärkte und Übergangsphasen sowie eine Methode, den Unterschied zu erkennen.
+- Schafe folgen Trends, Tipps und Gurus passiv und ängstlich.
+- Trendfolgeindikatoren umfassen gleitende Durchschnitte, MACD-Linien, das Directional System, On-Balance Volume und Accumulation/Distribution. Sie sind koinzident oder nachlaufend und drehen nach der Trendumkehr.
+- Oszillatoren umfassen MACD-Histogramm, Force Index, Stochastic, Rate of Change, Momentum, Relative Strength Index, Elder-ray und Williams %R. Sie sind führend oder koinzident und fangen Wendepunkte, geben im beginnenden Trend aber verfrühte Signale.
+- Die wichtigste Botschaft eines gleitenden Durchschnitts ist die Steigung. Sie zeigt die Trägheit des Marktes. Steigt der EMA, wird long gehandelt, fällt er, wird short gehandelt.
+- Profis prognostizieren nicht. Sie messen die relative Kraft von Bullen und Bären, verfolgen den Trend und führen die Position.
+- Das Directional System von J. Welles Wilder, Jr. aus der Mitte der 1970er Jahre ist eine Trendfolgemethode: sie erkennt Trends, zeigt, wann ein Trend schnell genug ist, um ihm zu folgen, und nimmt Stücke aus der Mitte wichtiger Trends.
+- Trendfolgemethoden werden nur eingesetzt, wenn der ADX steigt.
+- Fällt der ADX oder zeigt er nach unten, wird keine Trendfolgemethode verwendet, weil viele Whipsaws wahrscheinlich sind und der Markt weniger direktional wird.
+- Liegt der ADX unter beiden Directional Lines, ist der Markt flach und schläfrig: kein Trendfolgesystem, aber bereit bleiben, weil große Trends aus der Flaute entstehen.
+- Gleitende Durchschnitte identifizieren und folgen Trends, führen in Trading Ranges aber zu Whipsaws.
+- Gehandelt wird mit der oberen Directional Line: long nur, wenn die positive über der negativen liegt, short nur im umgekehrten Fall.
+- Handeln in Richtung einer MACD-Kreuzung heißt, mit dem Strom des Marktes zu gehen, und erzeugt weniger Whipsaws als ein einzelner gleitender Durchschnitt.
+- Das Triple Screen verbindet trendfolgende Indikatoren auf langfristigen Charts mit Gegentrend-Oszillatoren auf den Zwischencharts.
+- Trendfolgende Indikatoren steigen in Aufwärtstrends und geben Kaufsignale. In Abwärtstrends drehen sie nach unten und geben Short-Signale.
+- Sie sind profitabel, wenn die Märkte sich bewegen, führen in Trading Ranges aber zu Whipsaws.
+- Oszillatoren werden in Aufwärtstrends überkauft und geben Verkaufssignale, in Abwärtstrends überverkauft und geben Kaufsignale. In Ranges sind sie profitabel, bei beginnenden Trends vorzeitig und gefährlich.
+- Trader sagen, der Trend sei der Freund und Gewinne solle man laufen lassen, und zugleich, tief kaufen und hoch verkaufen. Warum verkaufen, wenn der Trend aufwärts läuft, und wie hoch ist hoch.
+- Die Stimmen von Trendfolgern und Oszillatoren zu mitteln ist leicht zu frisieren, je nachdem welche Gruppe man stärker gewichtet. Das Triple Screen filtert die Nachteile beider und behält die Stärken.
 
 ## Funktionsweise
 
@@ -300,6 +327,27 @@ aktualisiert: 2026-12-13
 - Längerfristige Trades werden auf Rücksetzern aufgestockt, solange sie in die richtige Richtung gelaufen sind und profitabel bleiben.
 - Das Ziel steht am Anfang und liegt so, dass das Gewinnpotenzial den akzeptierten Verlust übersteigt.
 - Ausgestiegen wird am Ziel oder am Stop und nicht beim ersten Rücksetzer aus Angst um den Buchgewinn.
+- Im Aufwärtstrend wird gekauft, im Abwärtstrend geshortet, jeweils mit weiterem Stop, damit der Trend nicht vorschnell aufgegeben wird.
+- Kombiniert werden das Muster der Hochs und Tiefs, ein EMA von 20 bis 30 Bars, dessen Steigung den Trend zeigt, ein Oszillator wie das MACD-Histogramm und das Directional System.
+- Ein neues Gipfelhoch des MACD-Histogramms zeigt einen kraftvollen Trend und legt nahe, dass das letzte Hoch erneut getestet oder übertroffen wird.
+- Das Directional System fängt frühe Stadien neuer Trends besonders gut.
+- Bestätigen sich die Werkzeuge, ist die Botschaft deutlich wahrscheinlicher richtig. Widersprechen sie sich, wird der Trade ausgelassen. Eine einzelne Methode erkennt nicht alle Trends zuverlässig.
+- Ein Tages-Aufwärtsausbruch wird gekauft, wenn der Wochenchart einen neuen Aufwärtstrend nahelegt.
+- Steigt der EMA, wird bei Rücksetzern nahe dem Durchschnitt gekauft, der Stop unter das letzte kleine Tief gelegt und auf Breakeven gezogen, sobald höher geschlossen wird. Fällt er, wird bei Rallyes zum EMA geshortet, mit Stop über dem letzten kleinen Hoch.
+- Liegt der EMA flach, wird keine Trendfolgemethode benutzt.
+- Die Länge liegt für die meisten Trader zwischen 10 und 30 Tagen und nicht unter 8. Für längere Trends wird ein längerer Durchschnitt genommen, für Haupttrends ein 200-Tage-Durchschnitt. Dieselben Parameter gelten für alle Titel desselben Zeitrahmens, sobald es mehr als eine Handvoll sind.
+- Parameter werden nicht während der Suche nach Trades verbogen. Gehandelt wird nur, wenn das Signal eindeutig ist. Muss man die Augen zusammenkneifen, wird der Titel ausgelassen.
+- Mehrere Indikatoren aus verschiedenen Gruppen werden kombiniert, damit sich ihre Schwächen aufheben. Eine Entscheidung steht nie auf einem einzelnen Indikator.
+- Im Trend sind die Positionen kleiner und die Stops weiter. Der Abstand zum Stop mal die Größe bleibt unter 2 Prozent des Kontos.
+- Die erste Leinwand nutzt einen trendfolgenden Indikator auf dem Wochenchart und handelt nur in dieser Richtung. Mit der Gezeit schwimmen oder aus dem Wasser bleiben.
+- Ursprünglich war das die Neigung des wöchentlichen MACD-Histogramms, später die Neigung eines wöchentlichen EMA, danach das Impulse-System.
+- Die meisten trendfolgenden Indikatoren taugen als erste Leinwand, solange der Wochentrend zuerst gelesen wird und Tagestrades nur in dieser Richtung gesucht werden. Steve Notis nutzte dafür das Directional System.
+- Elders zweite Strategie ist der Rücksetzer zum Wert während eines kraftvollen Trends.
+- Triple Screen handelt in Richtung der Marktströmung: Die strategische Entscheidung Bulle oder Bär fällt auf dem längeren Chart, Einstieg und Stop auf dem mittleren.
+- Ist der Lieblingschart täglich, wird zuerst der Wochenchart analysiert und dort die strategische Richtung festgelegt.
+- Ein kurzfristiger Momentum-Trader kauft, sobald beide Zeitebenen grün werden.
+- Beim Daytrading definiert der 30-Minuten-Chart oder der 39-Minuten-Chart die langfristige Richtung, der kürzere Chart die Ausführung.
+- Verlierenden Trades wird wenig Raum gegeben, weil mit der Strömung gegangen oder ausgestiegen wird.
 
 ## Risiken und Grenzen
 
@@ -328,6 +376,12 @@ aktualisiert: 2026-12-13
 - Trends ändern sich, zusammen mit den Teilnehmern, den Themen und den Niveaus von Volatilität und Risiko; Edges verschwinden.
 - Momentum-Handel von Technologieaktien in den späten 1990ern war erfolgreich, bis die Strategie nicht mehr zu den Marktbedingungen passte.
 - Ein Händler, dessen Strategien sämtlich den Aufwärtstrend eines Bullenmarkts brauchten, verdiente nichts mehr, als der Markt erst in eine seitwärts begrenzte Phase und dann in eine anhaltende Abwärtsbewegung ging.
+- Sofortkauf im klaren Aufwärtstrend legt die Stops weiter weg und erhöht das Risiko. Warten auf den Rücksetzer verkleinert das Risiko, trifft aber vier konkurrierende Gruppen, und ein tiefer Rücksetzer kann die Umkehr sein.
+- Fehlausbrüche saugen Trendfolger ein, kurz bevor der Preis in die Range zurückkehrt. Profis geben der Range den Vorteil des Zweifels.
+- Trendfolgeindikatoren verlieren in flachen Märkten scharf an Qualität. Gleitende Durchschnitte koppeln sich an Trends, erzeugen in Ranges aber Whipsaws.
+- Mechanische Filter gegen Whipsaws, etwa ein zweiter Schluss jenseits des Durchschnitts oder ein Mindestdurchstoß, kürzen Verluste und Gewinne und nehmen die frühe Trendankopplung.
+- Donchians Kreuze der Durchschnitte von 4, 9 und 18 Tagen, ein Signal erst wenn alle drei in dieselbe Richtung drehen, funktionierten nur in stark trendenden Märkten.
+- Viele Indikatoren auf derselben Basis aus Eröffnung, Hoch, Tief, Schluss und Volumen vertiefen die Analyse nicht. Eine Abstimmung vieler Indikatoren wird von der Auswahl der Indikatoren verzerrt.
 
 ## Beispiele
 

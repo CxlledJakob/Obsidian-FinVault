@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Momentumfortsetzung
@@ -64,6 +64,10 @@ aktualisiert: 2026-12-13
 - Der Autor hat Werkzeuge dafür entwickelt, wann trendende Märkte Kraft gewinnen oder verlieren; sie halfen, Umkehren vorwegzunehmen, statt anzunehmen, dass steigende Märkte weiter steigen und fallende weiter fallen.
 - Folgt ein Markt seiner historischen Tendenz nicht, können besondere Kräfte am Werk sein, und daraus können gute Trades entstehen.
 - Ist auf der untersuchten Frist kein Unterschied zwischen starken und schwachen Tagen sichtbar, wird nicht angenommen, dass Trends Freunde sind.
+- Ein kurzfristiger Momentum-Trader kann kaufen, sobald beide Zeitebenen grün werden, und Gewinne nehmen, sobald eine davon nach Blau verblasst.
+- An einem grünen Balken beschleunigt der Aufwärtstrend, an einem roten ist der Abwärtstrend voll in Gang.
+- Schneller EMA und MACD-Histogramm bleiben oft nur wenige Balken gleichgerichtet, und genau dann läuft der Markt schnell.
+- Im AMZN-Beispiel markiert ein 2-Bar-Force-Index unter null auf dem 5-Minuten-Chart bei steigendem 30-Minuten-Trend eine Welle gegen den Strom und eine Gelegenheit, tiefer zu kaufen.
 
 ## Funktionsweise
 

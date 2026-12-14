@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Preismomentum
@@ -36,6 +36,7 @@ aktualisiert: 2026-12-13
 - Momentum ist Persistenz der Performance: Assets, die in der jüngeren Vergangenheit höher oder tiefer tendiert haben, tendieren dazu, in naher Zukunft in derselben Richtung weiterzutrendieren.
 - Momentum ist ein allgemeiner Begriff. Die zwei großen Deutungsgruppen sind Momentum-Eigenschaften und Momentum-Trendumkehren.
 - Ein aus dem Preis gebauter Oszillator heißt Preismomentum. Ein aus einem Korb von Werten gebauter Oszillator heißt Breadth-Momentum. Die Deutung beider ist weitgehend gleich.
+- Das Impulse-System beschreibt jede Marktbewegung in jeder Zeitebene mit genau zwei Kriterien: Trägheit und Kraft.
 
 ## Kernaussagen
 
@@ -281,6 +282,26 @@ aktualisiert: 2026-12-13
 - Fehlen Sentimentindikatoren, lässt sich ein Momentumindikator ersetzen, weil beide Reihen Stimmungsänderungen von Händlern und Anlegern spiegeln.
 - Beim saisonalen Momentum signalisiert ein hohes und dann umkehrendes Niveau im Winter oft große Kaufgelegenheiten.
 - Große Rückgänge werden unter dem saisonalen Momentum manchmal vermieden, wenn der Herbst in den Sommer übergeht statt in den Winter.
+- Das MACD-Histogramm zeigt nicht nur, ob Bullen oder Bären kontrollieren, sondern ob diese Seite stärker oder schwächer wird.
+- Die Neigung des MACD-Histogramms ist wichtiger als die Lage über oder unter der Mittellinie; gehandelt wird in Richtung der Neigung.
+- Die besten Kaufsignale entstehen, wenn das Histogramm unter der Mittellinie liegt und die Neigung nach oben dreht, weil die Bären erschöpft sind; die besten Verkaufssignale entstehen über der Mittellinie, wenn die Neigung nach unten dreht, weil die Bullen erschöpft sind.
+- Läuft die Neigung mit den Preisen, ist der Trend sicher; läuft sie dagegen, verliert die dominante Menge die Begeisterung, und der Trend ist schwächer, als er aussieht.
+- Ein Dreimonatshoch des täglichen MACD-Histogramms zeigt sehr starke Bullen und wahrscheinlich höhere Preise; ein Dreimonatstief zeigt sehr starke Bären und wahrscheinlich tiefere Preise.
+- Ein neues Histogrammhoch in einer Rally bedeutet einen gesunden Aufwärtstrend, sodass die nächste Rally das alte Hoch erneut testet oder übertrifft; ein neues Tief im Abwärtstrend bedeutet, dass das letzte Tief erneut getestet oder unterschritten wird.
+- Nimmt der Abstand zwischen schneller MACD-Linie und langsamer Signallinie zu, wird das Histogramm höher oder tiefer; nähern sich die Linien, wird es kürzer. Die Neigung folgt aus zwei Nachbarbalken: der letzte höher bedeutet aufwärts, der letzte tiefer abwärts.
+- Das Histogramm gibt eine häufige Signalart an jedem Balken und eine seltene, extrem starke, die auf einem Tageschart nur wenige Male im Jahr vorkommt, auf Wochencharts seltener und auf Intraday-Charts häufiger.
+- Auf Tagescharts ist es unpraktisch, jede Drehung der Histogramm-Neigung zu handeln; auf Wochencharts sind die Neigungswechsel viel bedeutsamer.
+- Kreuzungen von MACD- und Signallinie erzeugen weniger Trades und Whipsaws als mechanische Systeme auf einem einzelnen gleitenden Durchschnitt.
+- Trendfolgeindikatoren wie MACD-Linien oder das Directional System erkennen Trends; Oszillatoren helfen, Wendepunkte zu fangen.
+- Oszillatoren messen die Geschwindigkeit eines Schubs und zeigen, wann das Momentum zu brechen beginnt. Sie identifizieren emotionale Extreme der Menge, nicht tragbare Optimismus- und Pessimismusgrade. Profis faden diese Extreme: sie wetten gegen die Abweichung und auf die Rückkehr zur Normalität.
+- Überkauft heißt, der Markt steht zu hoch und ist bereit zu fallen. Ein Oszillator wird überkauft, wenn er ein hohes Niveau erreicht, das in der Vergangenheit mit Gipfeln verbunden war. Überverkauft heißt zu tief und bereit zu steigen, ein tiefes Niveau, das mit Böden verbunden war.
+- Das sind keine absoluten Niveaus. Ein Oszillator kann zu Beginn eines starken Aufwärtstrends wochenlang überkauft bleiben und verfrühte Verkaufssignale geben, und in einem steilen Abwärtstrend wochenlang überverkauft bleiben und verfrühte Kaufsignale geben.
+- Überkauft und überverkauft werden mit waagerechten Referenzlinien markiert, die nur die höchsten Gipfel und tiefsten Täler der letzten sechs Monate schneiden. Der Oszillator soll nur etwa 5 Prozent seiner Zeit jenseits jeder Linie verbringen. Die Linien werden alle drei Monate neu gesetzt.
+- Steigt oder fällt ein Oszillator über seine Referenzlinie, kennzeichnet das ein nicht tragbares Extrem, dem wahrscheinlich ein Hoch oder Tief vorausgeht.
+- Oszillatoren arbeiten in Trading Ranges hervorragend und geben verfrühte, gefährliche Signale, wenn ein neuer Trend aus der Range ausbricht.
+- Der RSI ist ein führender oder gleichlaufender Indikator, nie ein nachlaufender.
+- Zeigen beide Stochastic-Linien in dieselbe Richtung, bestätigen sie den kurzfristigen Trend. Steigen Preise und beide Linien, läuft der Aufwärtstrend wahrscheinlich weiter; fallen Preise und beide Linien, läuft der kurzfristige Abwärtstrend wahrscheinlich weiter.
+- Der Stochastic gibt drei Signalarten, in der Reihenfolge ihrer Bedeutung: Divergenzen, das Niveau der Linien und ihre Richtung.
 
 ## Funktionsweise
 
@@ -322,6 +343,11 @@ aktualisiert: 2026-12-13
 - Levy prägte relative strength für den systematischen quantitativen Stil; Akademiker benannten ihn später momentum, ein allgemeinerer Begriff, den Praktiker auch für den Kauf starker Aktien nutzen.
 - Die Look-back-Periode ist die Zahl der vorangegangenen Monate zur Bewertung der vergleichenden vergangenen Performance und zur Bestimmung der Momentum-Signale; Formation Period verweist darauf.
 - Relative Stärke misst, wie stark die Performance eines Assets im Verhältnis zu etwas anderem war.
+- Trägheit ist die Steigung des schnellen EMA, Kraft ist die Steigung des MACD-Histogramms.
+- Bullische Trägheit zusammen mit bullischer Kraft wird long gehandelt, bärische Trägheit zusammen mit bärischer Kraft wird geshortet.
+- Die Idee entstand Mitte der 1990er Jahre. Ein Backtest verwarf den automatischen Einsatz, weil das System in Trading-Ranges zwischen Grün und Rot zersägt wurde, obwohl es jeden Trend fing. Seitdem dient es als Zensur dessen, was nicht getan werden darf.
+- Elder nutzt es für alle seine Trades. Öffentlich vorgestellt wurde es 2002 in Come into My Trading Room.
+- Es schärft jede Methode der Tradesuche, ob technisch oder fundamental, und zwingt zu warten, bis es den geplanten Einstieg nicht mehr verbietet.
 
 ## Voraussetzungen
 

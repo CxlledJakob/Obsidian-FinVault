@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Trendfortsetzung
@@ -81,6 +81,23 @@ aktualisiert: 2026-12-13
 - Normal läuft das Volumen mit dem Trend, führt den Preis und zieht sich zusammen, wenn die Preise fallen.
 - Fallen das Volumen und steigt der Preis, ist der Trend verdächtig und mündet gewöhnlich in einen Rückgang, ohne dass das garantiert wäre.
 - Wird eine Trendlinie verletzt und ungefähr gleichzeitig ein Umkehr-Preis-Muster abgeschlossen, ist eine Umkehr wahrscheinlich; der Abschluss des Musters zeigt die wahrscheinliche Umkehr.
+- Läuft die Neigung des MACD-Histogramms mit den Preisen, ist der Trend sicher.
+- Ein neues Hoch des MACD-Histogramms in einer Rally bedeutet einen gesunden Aufwärtstrend; die nächste Rally testet das alte Hoch wahrscheinlich erneut oder übertrifft es.
+- Ein neues Tief des MACD-Histogramms im Abwärtstrend zeigt starke Bären, und die Preise testen das letzte Tief wahrscheinlich erneut oder unterschreiten es.
+- In einem anhaltenden Trend wächst der Abstand der geglätteten Directional Lines, der ADX steigt, die Führer werden stärker, die Verlierer schwächer, und der Trend läuft wahrscheinlich weiter.
+- Zwei steigende EMAs bestätigen den bullischen Trend; ein neues Hoch der MACD-Linien im Aufwärtsmove zeigt Stärke.
+- Signale des Wochen-MACD-Histogramms führen zu größeren Preisänderungen als die des Tages- oder Intraday-MACD; das Prinzip gilt für alle technischen Indikatoren.
+- Ist das heutige Volumen höher als das gestrige, läuft der heutige Trend wahrscheinlich weiter. Das gilt in allen Zeitebenen.
+- Ein Trend auf stetigem Volumen hält wahrscheinlich an, weil neue Verlierer die ausgespülten ersetzen.
+- Hohes Volumen bestätigt Trends. Ein neuer Gipfel mit neuem Volumenhoch wird wahrscheinlich erneut getestet oder übertroffen.
+- Eine steigende 5-Tage-EMA des Volumens bestätigt den laufenden Preistrend.
+- Rallyes und Rückgänge auf hohem Volumen haben mehr Trägheit und laufen eher weiter. Ein neues Hoch des Force Index zeigt hohe Kraft der Bullen und einen wahrscheinlich weiterlaufenden Aufwärtstrend; ein neues Tief zeigt intensive Bärenkraft und einen wahrscheinlich anhaltenden Abwärtstrend.
+- Ein neuer Gipfel der 13-Tage-EMA des Force Index bestätigt den Aufwärtstrend; ein neues Tief bestätigt den Rückgang.
+- Steigendes Open Interest gibt dem bestehenden Trend grünes Licht. Im Anstieg bestätigt es den Aufwärtstrend und erlaubt, Longs aufzustocken, weil spätere Short-Deckung die Rally weiter treibt. Im Rückgang zeigt es aggressive Shorts und Bodenpicker, deren späterer Ausstieg die Preise noch tiefer drückt.
+- Trocknet das Volumen in der Reaktion gegen den Aufwärtstrend aus, ist die Reaktion am Ende, und der Aufwärtstrend setzt wieder ein.
+- Nach einer Volumenspitze im Aufwärtstrend kommt höchstens eine kurze Pause, danach setzt der Trend ziemlich wahrscheinlich wieder ein.
+- Ein neues Hoch des OBV zeigt, dass die Preise wahrscheinlich weiter steigen. Steigt A/D, weil tief eröffnet und hoch geschlossen wurde, läuft die Aufwärtsbewegung wahrscheinlich weiter.
+- Ein neues Tief der 2-Tage-EMA des Force Index im Monatsvergleich zeigt starke Bären und wahrscheinlich noch tiefere Preise; ein neues Monats-Hoch zeigt starke Bullen und wahrscheinlich noch höhere Preise.
 
 ## Funktionsweise
 
@@ -177,6 +194,19 @@ aktualisiert: 2026-12-13
 - Läuft der Preis über die Zone aus 50%-Retracement und 100%-APP hinaus, läuft er wahrscheinlich bis nahe an das 78,6%-Retracement weiter und überspringt das 61,8%-Retracement.
 - Korrekturabschnitte überschreiten das 162%-APP selten.
 - Nach einem Korrekturtief in der engen Zone der 100%-APPs früherer Korrekturen setzte der EUR/USD den Trend zu einem neuen Hoch fort.
+- Steigt das Open Interest während einer Rally, bestätigt das den Aufwärtstrend und gibt grünes Licht, Long-Positionen aufzustocken, weil weitere Short-Seller hereinkommen und ihre Deckung die Rally wahrscheinlich höher treibt.
+- Steigt das Open Interest im Aufwärtstrend, kaufen die Longs, während Bären shorten, weil sie den Markt für überbewertet halten. Presst der Aufwärtstrend sie, treibt ihre Flucht in die Deckung die Preise höher.
+- Steigt das Open Interest, während die Preise fallen, gibt das grünes Licht zum Shorten: Bodenfischer sind aktiv und drücken die Preise wahrscheinlich weiter, wenn sie aufgeben.
+- Steigt das Open Interest im Abwärtstrend, verkaufen Shorts aggressiv, während Bodenfischer kaufen. Verletzen fallende Preise diese Käufer, drückt ihr Ausstieg die Preise noch tiefer.
+- Rallyt der Markt auf ein neues Hoch und steigt der NH-NL auf einen neuen Gipfel, wächst die bullische Führung und der Aufwärtstrend setzt sich wahrscheinlich fort.
+- Rallyt der Markt und steigt der NH-NL, bestätigt das Aufwärtstrends. Fällt der NH-NL mit dem Markt, bestätigt das Abwärtstrends.
+- Ein Anstieg des NH-NL zeigt, dass es sicher ist, Longs zu halten und aufzustocken. Liegt er unter null, ist es sicher, Shorts zu halten und aufzustocken.
+- Wird der jüngste Marktgipfel von einem neuen Hoch des NH-NL bestätigt, setzt sich die Rally wahrscheinlich fort, auch wenn ein Rückgang sie unterbricht.
+- Begleitet ein neues Markttief ein neues Tief im NH-NL, sind die Bären gut geführt und der Abwärtstrend hält wahrscheinlich an.
+- Ein neues Hoch des Marktes zusammen mit einem neuen Hoch der Advance-Decline-Linie zeigt, dass die Rally breite Unterstützung hat und wahrscheinlich weiterläuft. Breit getragene Rallys und Rückgänge haben größere Ausdauer.
+- Ein Rückgang vertieft sich wahrscheinlich, wenn die A/D-Linie im Gleichschritt mit dem Dow auf ein neues Tief fällt.
+- Liegt der wöchentliche NH-NL über plus 2.500, bestätigt das den Bullenmarkt und ruft höhere Preise, auch wenn eine Korrektur sie unterbricht. Während Bärenmarkt-Rallys erreicht er dieses Niveau nie.
+- Trendet der Markt höher, wächst der Anteil der Aktien über ihren gleitenden Durchschnitten weiter. Im breiten Abwärtstrend schrumpft er weiter.
 
 ## Risiken und Grenzen
 

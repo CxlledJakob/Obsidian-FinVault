@@ -490,6 +490,22 @@ aktualisiert: 2026-12-14
 - Die Mittel aus dem Bullenmarkt 1982 bis 1997 dürften die nahe Zukunft überschätzen, weil künftige Renditen zum Mittel zurückkehren sollen.
 - Für Berkshire sprechen Größe, Alter des Managements und die Regression zum Mittel für einen künftig kleineren Drift. Dagegen war die Aufzinsungsrate in späteren Jahren ebenso hoch wie früher; der Abstand zum S&P 500 ist aber enger geworden, und kehrt der Index zum historischen Mittel zurück, soll Berkshire noch stärker zurückkehren.
 - Wenn der risikofreie Satz schwankt, tendiert m dazu, gegenläufig zu schwanken, weil hohe Zinsen die Aktienkurse drücken.
+- Benoit Mandelbrot, von der ägyptischen Regierung mit einem mathematischen Modell der Baumwollpreise beauftragt, fand: Preise oszillieren über und unter dem Wert.
+- Lassen sich Wert und eine durchschnittliche Oszillation bestimmen, entsteht ein Handelssystem: unter dem Wert kaufen und am Wert Gewinne nehmen, oder über dem Wert shorten und am Wert decken.
+- Wert ist die Zone zwischen einem kurzen und einem langen gleitenden Durchschnitt.
+- Es ist normal, dass Preise in einem gut gezeichneten Kanal bleiben. Nur ungewöhnliche Ereignisse drücken sie hinaus. Unter der unteren Linie ist der Markt unterbewertet, über der oberen überbewertet.
+- Nach einem Stoß über die obere Kanallinie ist die Rückkehr zum gleitenden Durchschnitt normal. Ein Bruch unter die untere Linie macht einen Rücklauf zum Durchschnitt wahrscheinlich.
+- Profis handeln gegen Abweichungen und für die Rückkehr zur Normalität. Die meisten Ausbrüche sind Erschöpfungsbewegungen, die bald abgebrochen werden.
+- Ein Kanal markiert die normalen Grenzen von Massenoptimismus und Massenpessimismus. Am Boden einer Depression steht die Stimmung vor einer Besserung, auf der Höhe der Manie vor einer Beruhigung.
+- Warren Buffett nennt den Markt einen manisch-depressiven Mr. Market. Die meisten stecken sich an und wollen kaufen, wenn er manisch ist, und verkaufen, wenn er depressiv ist. Der Kanal diagnostiziert Manie und Depression, damit man sich nicht ansteckt.
+- Spread-Trader wetten gegen Abweichungen und auf die Rückkehr zur Normalität. Steigt Mais, ein wichtiges Futtermittel, schneller als Weizen, stellen Rancher irgendwann auf Weizen um, kaufen weniger Mais und mehr Weizen und drücken den Spread zurück zur Norm.
+- In dieser Lage shortet der Spreader Mais und kauft Weizen, statt in einem der beiden Märkte direktional zu handeln.
+- Normal sind nahe Liefermonate billiger als ferne, ein Contango aus Finanzierung, Lagerung und Versicherung. Profis warten nicht auf Inversionen, sie beobachten, ob die Prämien zwischen den Monaten enger oder weiter werden.
+- Ein gewiefter Trader kennt die normalen Spreads zwischen den Liefermonaten auswendig. Ein Floor-Trader nennt die letzten Prämien, ein guter Spekulant die letzten Preise.
+- Zins-Futures sind die Ausnahme: Sie sind immer invertiert, weil Kasse Zinsen einbringt statt Tragkosten zu verursachen.
+- Unter dem Produktionskosten-Boden hören genug Anbieter auf, das Angebot schrumpft, und die Preise müssen steigen, um neue Anbieter zu ziehen. Über der Substitutionsdecke wechseln industrielle Verbraucher die Ware.
+- Auf einem 20-Jahres-Chart der meisten Rohstoffe haben dieselben Preiszonen Jahr für Jahr als Boden gedient. Boden und Decke sind nicht in Stein gemeißelt und können kurz verletzt werden.
+- Spread-Handel ist sicherer als direktionaler Handel und hat niedrigere Margin-Anforderungen. Amateure verstehen Spreads wenig. Es gibt kein einziges Spread-Buch, das Elder empfehlen kann.
 
 ## Funktionsweise
 

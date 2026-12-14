@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-14
 ---
 
 # Informationskaskade
@@ -54,6 +54,10 @@ aktualisiert: 2026-12-01
 - Blasen funktionieren wie ein Kettenbrief. Ein Schreiber weist mehrere Personen an, den Brief mit derselben Anweisung weiterzuschicken. Die Briefe vermehren sich, und das Schema bricht zuletzt zusammen. Geht es um Geld, heißt das Schema Ponzi- oder Pyramidenschema. Wenige, die früh in der Kette stehen, verdienen erheblich, die meisten Teilnehmer bleiben mit nichts zurück.
 - In einer Blase verhalten sich Anleger, als träten sie einem Kettenbrief bei. Sie übernehmen spekulative Überzeugungen und geben sie weiter, in jüngerer Zeit begünstigt durch Medien, Blogger, Analysten und schlechte Finanzberichterstattung. Jeder glaubt, von weiteren Beitritten zu profitieren, weil deren Käufe den Kurs nach oben treiben. Die Blase platzt, wenn die spekulativen Überzeugungen nicht eintreten.
 - Momentum-Investing hat Züge eines Kettenbriefs. Seine Vertreter raten, Aktien zu kaufen, die gestiegen sind, weil sie Schwung hätten, weiter zu steigen. Was steigt, müsse weiter steigen. Das geschieht, wenn die Spekulation sich selbst nährt, während der Kettenbrief weitergereicht wird.
+- Im Verlagswesen gefährdet eine Meinung, die zu scharf von der Gruppe abweicht, den Job. Alleinstehen fühlt sich beängstigend an, und die meisten drängen sich zusammen. Das nennt Elder monkey see, monkey do.
+- Bis die Mehrheit bullisch wird, gibt es nicht mehr genug neue Käufer, um einen Bullenmarkt zu tragen. Preise werden von der Menge gesetzt. Das ist Neills Grund, warum die Mehrheit an den Wendepunkten falsch liegen muss.
+- Briefschreiber folgen Trends aus Angst, Abonnenten zu verlieren. Je länger der Trend läuft, desto lauter verkünden sie ihn, am lautesten an den Extremen.
+- Nur ein schon fest etablierter Aufwärtstrend bringt mehrere Brokerhäuser dazu, dieselbe Gelegenheit zu bewerben. Bis die Anzeigen stehen, ist der Trend sehr alt.
 
 ## Funktionsweise
 

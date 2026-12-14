@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Breakdown
@@ -34,6 +34,10 @@ aktualisiert: 2026-12-13
 
 ## Anwendung im Trading
 
+- In der ursprünglichen Fassung des Triple Screen war der Short-Einstieg ein Breakdown unter das Tief des Vortags, als Gegenstück zum Kauf eines Ausbruchs über das Hoch des Vortags.
+- Der Nachteil war, dass die Stops ziemlich weit lagen. Nach einem Tag mit weiter Range legt ein Stop über dem Hoch dieses Tages entweder viel Geld ins Risiko oder verkleinert die Position.
+- War der Tag vor dem Bruch sehr eng, legt ein Stop direkt über seinem Hoch den Trade dem Risiko aus, vom Marktrauschen ausgestoppt zu werden.
+- Die Breakout-Technik bleibt gültig, Elder nutzt sie aber selten.
 
 ## Regeln und Kriterien
 
@@ -49,6 +53,11 @@ aktualisiert: 2026-12-13
 - Zur Gültigkeit eines Ausbruchs gehören die Volatilität des Titels und die Frage, ob der Ausbruch länger als zwei Sitzungen hält.
 - Der Zeitrahmen des Charts berührt die Gültigkeit eines Ausbruchs nicht, nur seine Bedeutung. Ein Ausbruch auf dem Tageschart ist weniger wichtig als einer auf dem Monatschart.
 - Beim Kopf-Schulter-Top ist das Volumen des Abwärtsausbruchs nicht das kennzeichnende Merkmal. Kennzeichnend ist das relativ leichte Volumen bei der Bildung der rechten Schulter.
+- Die Regeln der durchschnittlichen EMA-Durchdringung sind für Shorts im Abwärtstrend umzukehren. Abwärtstrends bewegen sich tendenziell doppelt so schnell wie Aufwärtstrends.
+- Die nachgezogene Sell-Stop-Technik soll einen Intraday-Abwärtsausbruch aus einem Tagesaufwärtstrend in Richtung eines Wochenabwärtstrends fangen.
+- Die Short-Order liegt einen Tick unter dem Tief des letzten Balkens. Sobald der Markt nach unten dreht, wird man auf der Short-Seite eingestoppt.
+- Läuft die Rally weiter, wird diese Verkaufsorder täglich angehoben.
+- Die abgebildete Short-Signallage lautet EMA-Durchdringung oder Abwärtsausbruch.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Kontrollillusion
@@ -75,6 +75,18 @@ aktualisiert: 2026-12-13
 - Der panische Trader fühlt sich unfähig, Verluste zu kontrollieren. Der erfahrene Trader weiß, dass Verluste immer begrenzt werden können.
 - Entmutigung zeigt an, dass man in diesem Moment keine Kontrolle über die eigene Zukunft und über das Erreichen wichtiger Ziele mehr wahrnimmt. Die reale Person ist immer von den Idealen entfernt; die Frage ist, ob man sich für kompetent hält, die Lücke zu schließen.
 - Im Duke-Experiment erzeugte nicht das negative Feedback den Distress, sondern die Wahrnehmung, die Lage nicht ändern zu können, weil die Fähigkeit als unveränderlich dargestellt wurde.
+- Der Autopilot-Mythos ist der Glaube, die Jagd nach Reichtum lasse sich automatisieren und ein mechanisches System könne die Verantwortung für den Erfolg übernehmen.
+- Komplexe menschliche Tätigkeiten verlangen Urteil; Maschinen und Systeme können helfen, aber Menschen nicht ersetzen.
+- Das eigene Geld auf ein automatisches System zu setzen, gleicht der Wette, das Leben einem Autopiloten anzuvertrauen; das erste unerwartete Ereignis lässt das Konto abstürzen.
+- Fluggesellschaften zahlen Piloten trotz Autopilot hohe Gehälter, weil nur Menschen unvorhergesehene Lagen bewältigen, etwa ein abgerissenes Dach über dem Pazifik oder den Ausfall beider Triebwerke durch Gänse über Manhattan.
+- Es gibt gute Handelssysteme, aber sie müssen beobachtet und mit eigenem Urteil angepasst werden; man kann die Verantwortung nicht abgeben.
+- Ein Verlierer verleugnet, die Kontrolle über sein Handelsleben verloren zu haben, und wechselt die Taktik, wie ein Alkoholiker von Schnaps zu Bier wechselt, solange er glaubt, das Unbeherrschbare steuern zu können.
+- Die Fantasie, ein Guru könne einen reich machen, nimmt das eigene Denken ab; Trader in Not suchen dann starke Führung statt eigener Entscheidungen.
+- Die Märkte lassen sich nicht steuern. Nur die Positionsgröße und die Entscheidung, ob und wann ein- oder ausgestiegen wird, liegen beim Trader.
+- Die Angst schwillt, weil die Preise nicht steuerbar sind. Diese Unsicherheit lässt die meisten nach einem Führer suchen, der ihnen sagt, was zu tun ist.
+- Wer auf den Preis starrt, merkt nicht, dass er sich den Führer selbst erschafft. Vom Preis gebannte Trader bauen sich ihre eigenen Idole.
+- Newsletter verkaufen den meisten Lesern die Illusion, Insider zu sein.
+- Bauchgefühl ist Glücksspiel auf Ahnungen. Die Alternativen sind Fundamentalanalyse und technische Analyse.
 
 ## Funktionsweise
 

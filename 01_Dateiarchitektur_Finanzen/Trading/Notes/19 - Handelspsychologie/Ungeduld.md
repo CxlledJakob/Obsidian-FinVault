@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Ungeduld
@@ -91,6 +91,8 @@ aktualisiert: 2026-12-13
 - Hinter dem Drängen steht oft der Gedanke, das müsse jetzt erledigt werden. Häufig ist die Lage nicht Leben oder Tod. Das Schema sagt, würde es nicht jetzt geschehen, wäre das eine Katastrophe. Geantwortet wird auf das innere Sollen und Müssen, nicht auf die objektiven Anforderungen.
 - Wird ein Wunsch zu einer Forderung, wird der Körper mobilisiert und man antwortet mit Stress.
 - Die Forderungen, man müsse an Marktbewegungen teilnehmen oder Geld machen, werden zu starren Absoluten und führen dazu, Bewegungen hinterherzulaufen. Man erkennt sie am inneren Druck. Aus Gelegenheit zu handeln fühlt sich anders an als aus Druck.
+- Viele Trader sagen, sie wollten erfolgreich sein, machen aber weiter impulsive Trades und jagen dem kurzfristigen Nervenkitzel des Glücksspiels nach.
+- Wer aus Eifer sofort ein- oder aussteigen will und eine Market Order legt, bekommt sie oft zu einem schlechteren Preis, als beim Absenden auf dem Bildschirm stand.
 
 ## Funktionsweise
 

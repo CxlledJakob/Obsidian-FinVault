@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Volumendivergenz
@@ -64,6 +64,16 @@ aktualisiert: 2026-12-13
 - Das OBV ist kein Oszillator und hat keine Overbought-Oversold-Zustände.
 - Der Demand Index wird mit Divergenzanalyse, mit Overbought-Oversold-Niveaus und mit Trendlinienbrüchen interpretiert.
 - Ein Gipfel des Volumenoszillators, der zu drehen beginnt, zeigt eine wahrscheinliche Erschöpfung des Volumens, der oft eine Trendumkehr oder eine Trading Range folgt.
+- Schrumpfendes Volumen bei Rally-Versuchen warnt die Bullen, auch wenn die Preise noch steigen; dazu gehören falsche Aufwärtsausbrüche.
+- Steigendes Volumen während der Rally bestätigt den Aufwärtstrend und ruft höhere Preise.
+- Bewegt sich der Preis ohne das dazu passende Volumenverhalten, fehlt die Bestätigung, auf die Profis achten, während andere sagen, der Preis enthalte schon alles und bezahlt werde man auf dem Preis, nicht auf dem Volumen.
+- Ein neues Hoch auf niedrigerem Volumen als das vorherige Hoch ist Anlass, Long-Gewinne zu nehmen oder eine Short-Gelegenheit zu suchen. Schrumpfendes Volumen bei laufendem Trend macht den Trend umkehrreif.
+- Diese Volumenmethode funktioniert in Abwärtstrends schlechter, weil ein Rückgang bei niedrigem Volumen anhalten kann. Zum Steigen brauche es Käufe, fallen können Preise aus eigenem Gewicht.
+- Schrumpfendes Volumen in einer Rally zeigt weniger erpichte Bullen und Bären, die nicht mehr zur Deckung laufen; dem Aufwärtstrend wird der Treibstoff entzogen.
+- Bestätigt das Volumen die Preisänderung nicht, flacht der Force Index ab und warnt vor der Umkehr. Hohes Volumen bei nur kleiner Preisbewegung flacht ihn ebenfalls ab.
+- Rally, Abverkauf und neues Kurshoch bei niedrigerem OBV-Hoch sind eine bärische Divergenz und ein Verkaufssignal. Neues Kurstief bei flacherem OBV-Boden ist eine bullische Divergenz und ein Kaufsignal. Wochenlange Divergenzen sind stärker als mehrtägige.
+- Neues Kurshoch bei niedrigerem A/D-Gipfel ist das Short-Signal: Profis verkaufen in die Rally. Neues Kurstief bei höherem A/D-Tief ist die bullische Divergenz: Profis kaufen den Rückgang.
+- Handelt der Kurs nahe den jüngsten Tiefs und das OBV nahe den Hochs, fehlt die Bestätigung der Schwäche, und das spricht für Kauf statt Verkauf.
 
 ## Funktionsweise
 

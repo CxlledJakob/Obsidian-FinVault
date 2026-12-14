@@ -379,6 +379,24 @@ aktualisiert: 2026-12-14
 - Ein Tagesverlust von 23 Prozent wie am S&P 500 im Oktober 1987 hebt einen Hebel von 2,0 vor der Anpassung auf 2,85.
 - Bei 50 Prozent Initial Margin lauten die XYZ-Gewichte 1,50 Berkshire, 0,50 BioTime, 0 S&P 500 und −1,00 T-Bills, Wachstumsrate 0,62 gegen 0,36 ohne Kredit. Unbeschränkter Kredit ergäbe 6,26, 1,18, 12,61 und −19,04 bei Wachstumsrate 2,10 und wäre unvernünftig.
 - Steuern mit Satz T hebeln den Bruch um 1/(1 − T). Bei 45 Prozent ist der Faktor 1,82; der höhere Hebel ist oft nicht erlaubt und wegen unstetiger Kurse gefährlich.
+- Die Brokerwerbung sagt, Optionen böten Hebel, die Kontrolle großer Positionen mit kleinem Geldeinsatz, und das gesamte Risiko sei auf den gezahlten Preis begrenzt. Um mit dem Kauf einer Option zu verdienen, muss man aber in drei Dingen recht haben: Aktie, Ausmaß der Bewegung und Tempo. Schon ein Fehler davon verliert Geld.
+- Aktie, Index oder Future können steigen, fallen oder seitwärts laufen. Ein Call verdient nur, wenn der Markt schnell genug steigt, ein Put nur, wenn er schnell genug fällt. Der Käufer hat eine von drei Chancen, der Schreiber zwei von drei.
+- Gold steht im Februar bei 1.500 Dollar je Unze, das Ziel liegt bei 1.575 Dollar. 150.000 Dollar kaufen 100 Unzen und bringen bei Erfolg 7.500 Dollar, 5 Prozent vor Kommissionen. Ein April-Future auf 100 Unzen im Wert von 150.000 Dollar verlangt nur 7.500 Dollar Margin und macht aus derselben Bewegung ungefähr 100 Prozent Rendite auf die Einlage.
+- Mit 150.000 Dollar auf dem Konto reicht die Margin für 20 solcher Goldkontrakte.
+- Margins von nur 3 bis 5 Prozent sind an den Futures-Märkten üblich. Mit 40.000 Dollar lässt sich Ware im Wert von etwa einer Million Dollar kontrollieren, Schweinebäuche oder Aktienindex-Futures.
+- Beim Aktienkauf in den USA ist mindestens die Hälfte des Kassawerts zu hinterlegen. 40.000 Dollar erlauben 80.000 Dollar Aktien und nicht mehr. Vor 1929 genügten 10 Prozent Margin.
+- Für eine Aktie werden Zinsen auf die geliehene Margin gezahlt. Bei Futures kann auf die Margin-Gelder Zins vereinnahmt werden, weil das Geld als Sicherheit beim Clearinghouse liegt.
+- Ein Future reagiert auf Volatilität viel glatter als eine Option und ist dadurch leichter zu handeln, ist aber strenger, weil beide Seiten gebunden sind.
+- CFDs wurden ab Ende der 1990er Jahre an Retail-Trader mit Hebel und Befreiung von britischen Steuern vermarktet. Die Mindestgrößen sind winzig, es gibt kein Verfallsdatum und damit keinen Zeitverfall. Finanzierung wird auf Longs berechnet und auf Shorts ausgezahlt. Gehandelt wird auf Margin, Gewinne, Verluste und Finanzierung werden täglich gebucht.
+- Ein Rücksetzer von 50 Dollar je Unze, von 1.500 auf 1.450 Dollar, vernichtet einen Future-Trader mit vielen Kontrakten auf je 7.500 Dollar Margin, obwohl das Ziel 1.575 Dollar später erreicht werden kann.
+- In den USA müssen beim Aktienkauf mindestens die Hälfte des Kurswerts hinterlegt werden. Mit 40.000 Dollar darf man für 80.000 Dollar Aktien kaufen. Die Grenze kam nach dem Crash von 1929. Davor reichten 10 Prozent Margin, was in Baisse-Märkten Zwangsliquidationen und weitere Kursrutsche erzeugte.
+- Bei Futures sind Margins von nur 3 bis 5 Prozent üblich. Mit 40.000 Dollar lässt sich Ware im Wert von etwa einer Million Dollar kontrollieren. Große Positionen lassen sich auf 5 Prozent Margin handeln.
+- Gold bei 1.500 Dollar je Unze: ein 100-Unzen-Kontrakt auf 7.500 Dollar Margin. Eine Bewegung von 75 Dollar bringt 100 Prozent Gewinn. Ein Rücksetzer von 50 Dollar kann vorher einen Margin Call auslösen und das kleine Konto sprengen, obwohl die Richtung stimmt.
+- Forex-Häuser boten Hebel von 100:1 und sogar 400:1. Aus 1.000 Dollar Einsatz wird eine Position von 100.000 Dollar. Die kleinste Gegenbewegung löscht das Eigenkapital. Die CFTC schlug im Januar 2010 vor, den Hebel auf 10:1 zu begrenzen.
+- Leichte Margins ziehen Leute an, die schnell ausbrennen. Futures sind handelbar, aber nur mit strenger Geldverwaltung und ohne den leichten Hebel auszureizen.
+- Profis starten mit kleinen Anfangspositionen und stocken auf, wenn der Trade läuft. Sie fügen Kontrakte hinzu und schieben die Stops über den Einstand.
+- Der Hebel der Futures arbeitet nur für den, der Kontrakte meidet, die das Konto töten können. Sinnvolle Risikokontrolle läuft über die 2-Prozent-Regel.
+- Ein Gold-Minikontrakt umfasst 20 Unzen statt 100. Minis handeln zu denselben Zeiten und folgen den großen Kontrakten. Die Kommission ist ähnlich und frisst anteilig mehr. Der Slippage ist wegen geringerer Umsätze meist größer. Ausnahme sind Aktienindex-Futures: Dort haben die Minis höhere Umsätze als die großen Kontrakte.
 
 ## Funktionsweise
 
@@ -531,6 +549,10 @@ aktualisiert: 2026-12-14
 - Peak-to-Trough-Drawdowns von 700 bis 800 Dollar bei einem Kontrakt werden mit dem Faktor drei multipliziert, wenn drei Kontrakte gehandelt werden.
 - Ein hoher Power-Parameter im Leverage-Fall kann das geometrische Mittel unter null drücken, wie Power 1 ohne Small Stocks 1934 bis 1947 mit −5,86 Prozent zeigt.
 - Wann immer Leverage eingesetzt wurde, wurden Maintenance Margins ignoriert; Transaktionskosten und Steuern wurden ebenfalls ignoriert, wie schon in den zugrunde liegenden Renditereihen.
+- Manche Aktienbroker außerhalb der USA bieten eine Shoulder von 10:1 und erlauben, für je 1.000 Dollar Einlage Aktien im Wert von 10.000 Dollar zu kaufen. Skrupellose Broker fördern zu große Positionen, weil sie Kommissionen erzeugen.
+- Forex-Häuser bieten eine tödliche Shoulder von 100:1 und sogar 400:1.
+- Höheres Risiko senkt die Leistungsfähigkeit. Anfänger verdienen auf kleiner Größe, hebeln sie hoch und verlieren, weil sie steif und weniger beweglich werden.
+- Institutionelle Limits sind in Dollar hoch und in Prozent winzig, weil die Firmen von großen Kapitalbasen aus arbeiten. Ein Trader, der sein Risikolimit verletzt, wird entlassen.
 
 ## Beispiele
 

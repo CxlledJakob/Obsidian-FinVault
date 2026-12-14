@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Stochastic Oscillator
@@ -23,6 +23,9 @@ aktualisiert: 2026-12-13
 - Er hat Overbought- und Oversold-Zonen sowie eine schnelle und eine langsame Linie; beide Eigenschaften sind für diese Momentumstrategien hilfreich.
 - Die langsame Linie ist gewöhnlich nur ein gleitender Durchschnitt der schnellen Linie und reagiert langsamer auf Momentumänderungen.
 - Der Stochastic ist ein glatter, gleichmäßiger Indikator und zwischen 0 und 100 begrenzt. Der Rate of Change ist dagegen gezackt und hat keine endliche obere Grenze.
+- Der Stochastic, bekannt gemacht von George Lane, verfolgt die Lage jedes Schlusses in der jüngsten Hoch-Tief-Spanne und besteht aus der schnellen Linie %K und der langsamen Linie %D.
+- %K = (Ctod − Ln) ÷ (Hn − Ln) · 100. Ctod ist der heutige Schluss, Ln das tiefste Tief und Hn das höchste Hoch der vom Trader gewählten Tageszahl n.
+- Die Standardbreite des Zeitfensters ist 5 Tage, manche Trader nehmen höhere Werte. Ein enges Fenster fängt mehr Wendepunkte, ein breiteres identifiziert wichtigere Wendepunkte.
 
 ## Kernaussagen
 
@@ -75,6 +78,12 @@ aktualisiert: 2026-12-13
 - Der SwamiCharts Stochastic wird für jeden Lookback mit einem 10-Bar-SuperSmoother geglättet, auf 0 bis 1 begrenzt und als Heatmap in Ampelfarben dargestellt.
 - Die Berechnung des Stochastic nimmt an, dass der Schluss am Ende eines Aufwärtstrends nahe dem Tief der Handelsspanne liegt und am Ende eines Abwärtstrends nahe dem Hoch.
 - %K ist der schnellere und volatilere der beiden Stochastic-Indikatoren. %D ist es nicht.
+- %D glättet %K, gewöhnlich über drei Tage: %D = [3-Tage-Summe von (Ctod − Ln) ÷ 3-Tage-Summe von (Hn − Ln)] · 100.
+- Fast Stochastic zeichnet %K und %D gemeinsam. Er ist sehr empfindlich und erzeugt viele Whipsaws. Beim Slow Stochastic wird %D des Fast Stochastic zum %K und durch Wiederholen der Glättung zum %D des Slow. Slow Stochastic filtert Marktrauschen besser und erzeugt weniger Whipsaws.
+- Der Stochastic schwankt zwischen 0 und 100. Referenzlinien werden gewöhnlich bei 20 Prozent und 80 Prozent gezogen und markieren überkaufte und überverkaufte Zonen.
+- Jeder Preis ist der Wertkonsens im Moment des Geschäfts; Tagesschlüsse sind wichtig, weil die Abrechnung davon abhängt. Das Hoch einer Periode ist die maximale Kraft der Bullen, das Tief die maximale Kraft der Bären.
+- Der Stochastic misst, ob Bullen oder Bären den Markt nahe dem oberen oder unteren Rand der jüngsten Spanne schließen können. In Rallyes schließen Märkte tendenziell nahe dem Hoch. Heben Bullen die Preise am Tag, schließen sie aber nicht nahe oben, dreht der Stochastic nach unten: die Bullen sind schwächer, als sie wirken, und das ist ein Verkaufssignal.
+- In Abwärtstrends liegen die Schlüsse tendenziell nahe den Tiefs. Schließt ein Balken nahe seinem Hoch, konnten die Bären die Preise nicht unten halten. Die Aufwärtsdrehung des Stochastic zeigt schwächere Bären und gibt ein Kaufsignal.
 
 ## Voraussetzungen
 
@@ -88,6 +97,11 @@ aktualisiert: 2026-12-13
 - Die bärische Stochastic-Umkehr der höheren Zeitebene eröffnet das Setup. Ausgeführt wird erst, wenn die kleinere Zeitebene ebenfalls bärisch dreht und der Preis das verlangte Bar- oder Swing-Tief nimmt.
 - Für die inverse Fisher-Transformation des adaptiven Stochastic wird Value1 = 2 · (AdaptiveStochastic − 0,5) mit dem Faktor 3 verstärkt. Die Triggerlinie ist der um einen Bar verzögerte, auf 90 Prozent gedämpfte Wert.
 - Kreuzt die inverse Fisher-Linie des adaptiven Stochastic über die Triggerlinie, wird gekauft; kreuzt sie darunter, wird short gegangen oder die Long-Position geschlossen. Die Kreuzungen liefern klare Kauf- und Verkaufspunkte.
+- Stochastic, RSI und Elder-ray arbeiten gut als zweite Leinwand des Triple Screen, neben dem Force Index, den Elder bevorzugt.
+- Stochastic und RSI geben Handelssignale, wenn sie in ihre Kauf- oder Verkaufszonen laufen.
+- Steigt das wöchentliche MACD-Histogramm und fällt der tägliche Stochastic unter 30, kennzeichnet das einen überverkauften Bereich und eine Kaufgelegenheit.
+- Fällt das wöchentliche MACD-Histogramm und steigt der tägliche Stochastic über 70, kennzeichnet das einen überkauften Bereich und eine Short-Gelegenheit.
+- Ist der Wochentrend aufwärts, werden nur die Kaufsignale des Tagesoszillators genommen und seine Verkaufssignale nicht geshortet.
 
 ## Regeln und Kriterien
 
@@ -97,6 +111,14 @@ aktualisiert: 2026-12-13
 - Der adaptive Stochastic hat Referenzlinien bei 30 und 70 Prozent; sie lassen sich leicht auf 20/80 Prozent oder andere passende Werte ändern.
 - Die konventionelle Stochastic-Regel wartet auf Bestätigung: long, wenn der Oszillator über 20 Prozent kreuzt, Umkehr in short, wenn er unter 80 Prozent kreuzt.
 - Die Antizipationsregel lautet: long, wenn der Oszillator unter 20 Prozent kreuzt, Umkehr in short, wenn er über 80 Prozent kreuzt.
+- Drei Signalarten, in der Rangfolge: Divergenzen, das Niveau der Stochastic-Linien und ihre Richtung.
+- Kaufsignale entstehen, wenn der Stochastic über seine untere Referenzlinie steigt; Verkaufssignale, wenn er unter seine obere Referenzlinie sinkt. Breite, abwärts geneigte Stochastic-Gipfel verstärken die Signale.
+- Nicht kaufen, wenn der Stochastic überkauft ist, und nicht shorten, wenn er überverkauft ist. Diese Regel filtert die meisten schlechten Trades.
+- Zeigen beide Linien in dieselbe Richtung, bestätigen sie den kurzfristigen Trend.
+- Die Form des Bodens zeigt, ob eine Rally stark oder schwach wird: eng und flach heißt schwache Bären und wahrscheinlich starke Rally; tief und breit heißt starke Bären und wahrscheinlich schwache Rally. Nur starke Kaufsignale werden genommen.
+- Die Form des Gipfels zeigt, ob ein Rückgang steil oder träge wird: ein enger Gipfel heißt schwache Bullen und einen wahrscheinlich scharfen Rückgang; ein hoher, breiter Gipfel heißt starke Bullen, und das Verkaufssignal lässt man besser aus.
+- Im Wochen-Aufwärtstrend wird eine Kauforder über dem Hoch des letzten Balkens gelegt, sobald der Tages-Stochastic unter die untere Referenzlinie fällt, ohne die Kreuzung abzuwarten. Der Stop liegt unter dem tieferen der Tiefs von Handelstag und Vortag.
+- Im Wochen-Abwärtstrend wird eine Short-Order unter das Tief des letzten Balkens gelegt, sobald der Tages-Stochastic über die obere Referenzlinie steigt, ohne die Kreuzung abzuwarten. Der Stop liegt über dem höheren der Hochs von Handelstag und Vortag.
 
 ## Risiken und Grenzen
 
@@ -105,6 +127,9 @@ aktualisiert: 2026-12-13
 - Im Aufwärtstrend liegt der aktuelle Kurs tendenziell im oberen Bereich der Spanne aus Höchst- und Tiefstwert der Rückschau.
 - Da der Stochastic die relative Position in einem Kanal misst, liegt er in Trends nahe der oberen oder unteren Grenze, hat kurzfristig keinen Nullmittelwert und eignet sich daher nicht für die Fisher-Transformation.
 - Ein Stochastic mit passenden Parametern kann den KST ersetzen. Der KST führt an großen Wendepunkten typischerweise den Stochastic und leidet dadurch nicht übermäßig unter Whipsaws.
+- In der Trading Range trifft der Stochastic kurzfristige Hochs und Tiefs; bricht ein Trend aus der Range, versagt er. Ein scharfer Abwärtstrend kann ein Stochastic-Kaufsignal überstimmen.
+- Im Aufwärtstrend wird der Stochastic schnell überkauft und gibt weiter Verkaufssignale, während der Markt steigt; im Abwärtstrend wird er schnell überverkauft und gibt verfrühte Kaufsignale. Deshalb wird er mit einem langfristigen Trendfolgeindikator kombiniert.
+- Der letzte Trade in einer Range erzeugt immer einen Verlust, wenn der Trend beginnt; deshalb gehören Schutzstops dazu.
 
 ## Beispiele
 

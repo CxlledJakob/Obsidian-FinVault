@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Primärtrend
@@ -69,6 +69,7 @@ aktualisiert: 2026-12-13
 - Eine sehr starke Relative-Stärke-Linie während fallender Preise deutet auf einen Primärbärenmarkt des World Index. Bleibt die relative Aktion positiv, wenn der Primärtrend nach oben dreht, outperformt der Länder-ETF den Rest der Welt.
 - Im Beispiel von 2002 war der World Index tatsächlich in einem Primärbärenmarkt.
 - Liegen Preis und relative Reihe unter ihren langfristigen Durchschnitten und ist der langfristige KST des absoluten Preises bärisch, während die relative Aktion fällt, ist der ETF nicht zu kaufen.
+- Die Märkte sind volatiler geworden als zu Dows Zeit. Es braucht eine flexiblere Definition der Zeitrahmen als die von mehreren Jahren und mehreren Monaten.
 
 ## Funktionsweise
 
@@ -78,6 +79,8 @@ aktualisiert: 2026-12-13
 
 ## Anwendung im Trading
 
+- Im Triple Screen ist der langfristige Zeitrahmen eine Größenordnung länger als der Lieblingszeitrahmen. Für einen Trade über mehrere Tage oder Wochen sind die Wochencharts diese Gezeit, und gehandelt wird nur in Richtung des Wochentrends.
+- Die erste Leinwand identifiziert den Wochentrend mit einem trendfolgenden Indikator und erlaubt nur Trades in seiner Richtung. Mit den Wochencharts zu beginnen gibt eine fünfmal größere Perspektive als den Konkurrenten, die nur ein paar Monate Tagesdaten sehen.
 
 ## Regeln und Kriterien
 
@@ -94,6 +97,8 @@ aktualisiert: 2026-12-13
 
 ## Unterschiedliche Quellenpositionen
 
+- Charles Dow stellte fest, der langfristige Trend habe mehrere Jahre gedauert, der mittlere mehrere Monate, und alles Kürzere sei ein kleiner Trend gewesen.
+- Robert Rhea verglich den langfristigen Trend mit der Gezeit und empfahl, in ihrer Richtung zu handeln, die Wellen zu nutzen und die Kräuselungen zu ignorieren.
 
 ## Eigene Erkenntnisse
 

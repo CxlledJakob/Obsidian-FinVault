@@ -19,6 +19,7 @@ aktualisiert: 2026-12-14
 ## Kurzdefinition
 
 - Paper Trading ist die Lebenszyklus-Stufe, in der die Strategie auf einem Live-Feed in Echtzeit läuft.
+- Paper Trading heißt, Kauf- und Verkaufsentscheidungen aufzuzeichnen und wie echte Trades zu verfolgen, aber ohne riskiertes Geld.
 
 ## Kernaussagen
 
@@ -55,6 +56,7 @@ aktualisiert: 2026-12-14
 - Bei angenommenen 2.500 Dollar Startvermögen ergeben 22 solcher Wetten ein Endvermögen von 3.716 Dollar und 1.216 Dollar Gewinn.
 - Die zwei Minuten Vorlauf lassen 1,5 Minuten zum Platzieren und damit mehr Zeit als die reine Rechen- und Platzierdauer.
 - Viele Wetten, die zwei Minuten vor Schluss Systemwetten waren, waren es am Ende nicht mehr.
+- Anfänger dürfen damit starten, die meisten wenden sich ihm aber zu, nachdem der Markt sie geschlagen hat.
 
 ## Funktionsweise
 
@@ -81,16 +83,28 @@ aktualisiert: 2026-12-14
 - Die Regel lautet, konsistent Geld im Übungshandel zu verdienen, bevor bescheidenes Risiko mit 100 Aktien oder einem Futures-Los übernommen wird.
 - Ein Anfänger, dessen Ziel Lernen, Muster und Übungen zu Ausführung und Risikomanagement sind, braucht einen Lernplan und eine Plattform, von der aus Märkte beobachtet und im Simulationsmodus gehandelt werden.
 - Die historische Equity-Kurve aus Simulationshandel und Kleinhandel ist der Vergleichsmaßstab, bevor der Handel zum Einkommensgeschäft wird.
+- Der einzige gute Grund für Paper Trading ist, die eigene Disziplin und das System zu testen.
+- Wer am Tagesende die Daten lädt, die Hausaufgaben macht, die Orders für den nächsten Tag aufschreibt, die Eröffnung beobachtet, die Einstiege festhält, den Markt jeden Tag verfolgt und Ziele und Stops anpasst, und das mehrere Monate hintereinander ohne einen Tag auszulassen, hat die Disziplin für echtes Geld.
+- Ein impulsiver Mensch, der zur Unterhaltung handelt, kann so nicht auf dem Papier handeln, weil es echte Arbeit verlangt.
+- Man kann ein Konto bei einer der Websites für Paper Trading öffnen, die Orders eingeben, prüfen, ob sie ausgelöst wurden, die Fills notieren und alle Paper-Trades ins Spreadsheet und ins Trading-Tagebuch eintragen. Wer das mehrere Monate täglich durchhält, hat die Disziplin für erfolgreiches echtes Trading.
 
 ## Risiken und Grenzen
 
 - Selbst der sorgfältigste Backtest kann Probleme nicht zeigen, die nach einigen Monaten Paper Trading oder echtem Handel offensichtlich werden. Die Backtest-Fragen lassen sich nach dem Livegang erneut prüfen.
+- Manche wechseln zwischen echten und Paper-Trades und verstehen nicht, warum sie auf dem Papier verdienen und mit echtem Geld verlieren.
+- Erstens ist man bei Paper-Trades weniger emotional, und gute Entscheidungen fallen ohne Risiko leichter.
+- Zweitens bekommt man auf dem Papier immer perfekte Fills, anders als im echten Handel.
+- Drittens und am wichtigsten sehen gute Trades oft trüb aus. Die leicht aussehenden führen eher zu Problemen. Ein nervöser Anfänger springt in die offensichtlichen Trades und verliert, die schwierigeren handelt er nur auf dem Papier.
+- Zwischen echten und Paper-Trades zu springen ist Unsinn. Man tut das eine oder das andere.
+- Psychologie entscheidet stark über das Ergebnis, und dort versagt Paper Trading. Handeln ohne Risiko ist wie Segeln auf einem Teich und bereitet kaum auf stürmische See vor.
+- Es gibt keinen Ersatz für echtes Geld, weil schon kleine Beträge die Emotionen stärker anheizen. Aus kleinen echten Trades lernt man mehr als aus Monaten Paper Trading.
 
 ## Beispiele
 
 - Paper-Trading-Konten bieten nach Kenntnis des Autors Interactive Brokers, Genesis Securities, PFG Futures für Futures und Oanda für den Devisenhandel.
 - Ein Simulator-Konto, Beispiel das Demo-Konto von Interactive Brokers, spielt vergangene Quotierungen so ab, als wären sie Echtzeit. Ein automatisches Programm kann zu jeder Tageszeit gegen diese Quotierungen handeln, um das Programm zu prüfen.
 - Ein separates kleines Handelskonto für längerfristige Ideen testet Research und mögliche Edges mit sehr kleinen Beträgen im Risiko. Die Mehrheit der Ideen in diesem Skizzenkonto kann ohne Frucht bleiben; eine vielversprechende öffnet neue Türen. Es hält den Kontakt zum größeren Bild, während die kürzeren Brot-und-Butter-Trades laufen, und zeigt, welche Ideen Interesse und Vorstellungskraft wirklich fangen.
+- Bei SpikeTrade.com werden die Gebühren für Mitglieder gesenkt, die Picks beisteuern, als Anreiz für die Hausaufgaben. Der wöchentliche Trade-Plan mit Einstieg, Ziel und Stop gewöhnt an Ordnung und Fokus. Wer in der Competition gut ist und im privaten Handel hinterherhinkt, sieht die Fähigkeiten einige Monate später in den echten Handel wandern, und der private Handel wird dann oft besser, weil echtes Geld mehr Aufmerksamkeit bekommt.
 
 ## Unterschiedliche Quellenpositionen
 

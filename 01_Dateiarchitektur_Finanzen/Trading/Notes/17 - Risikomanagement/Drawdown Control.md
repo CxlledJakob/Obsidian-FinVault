@@ -123,6 +123,8 @@ aktualisiert: 2026-12-14
 - Die Zielfunktion ist zwischen Aufwärts- und Abwärtsseite asymmetrisch: ein erheblicher Teil der besten Perioden wird aufgegeben, wenn dafür das Kapital in Drawdown-Phasen geschützt wird.
 - Das ist der Alternative entgegengesetzt, den Risikoaversionsparameter γ über den ganzen Horizont einfach anzuheben.
 - Im Herbst 2008 wurde der Drawdown sehr groß, und der Risikoschutz war zu diesem Zeitpunkt wichtig.
+- Ein Profi mit einem mechanischen System kennt den Unterschied zwischen einem normalen Drawdown und einer Phase, in der das System aus dem Tritt gerät und aufs Regal muss.
+- Kein Marktsignal arbeitet in 100 Prozent der Fälle. Risikomanagement ist deshalb für Überleben und Erfolg wesentlich. Das Spike-Signal versagte im Oktober und November 2008.
 
 ## Funktionsweise
 
@@ -150,6 +152,9 @@ aktualisiert: 2026-12-14
 
 ## Anwendung im Trading
 
+- Ein Umgang mit diesem Drawdown ist, die fundamentale Idee technisch umzusetzen: beim Kauf auf ein relatives Schnäppchen achten, in überbewerteten Zonen Gewinne mitnehmen und in den unvermeidlichen Rücksetzern zurückkaufen.
+- Dieser Plan verlangt hohe Aufmerksamkeit, Fokus und Ausdauer, und in einem großen Aufwärtstrend ist mehr als einmal zu kaufen und zu verkaufen.
+- Swing-Trades erzeugen keine zermürbenden Drawdowns von Positionstrades.
 
 ## Regeln und Kriterien
 
@@ -179,6 +184,13 @@ aktualisiert: 2026-12-14
 - Der Drawdown dt ist die Differenz zwischen dem High-Water-Mark, dem Maximum des Vermögens von Beginn bis t−1, und dem aktuellen Vermögen.
 - Zwei Schwellen, D1 gleich 12 Prozent und D2 gleich 16 Prozent, zusammen mit einer stückweisen Näherung, haben sich in den empirischen Tests als robust erwiesen; wird der Drawdown überschritten, kommt über Strafterme zusätzliche Risikoaversion auf die isoelastische Nutzenfunktion.
 - Nimmt der Drawdown zu, muss das Risiko gesenkt werden, sonst sind die Einsätze in den meisten Fällen zu groß; die Straffunktion ist bei Anlagen mit positiver Risikoprämie, etwa Aktien oder Unternehmensanleihen, in turbulenter Zeit besonders wichtig.
+- Die 6-Prozent-Regel begrenzt den monatlichen Drawdown. Erreichen die realisierten Verluste des Monats plus die Risiken der offenen Trades 6 Prozent des Kapitals vom Monatsanfang, werden bis zum Monatsende keine neuen Trades eröffnet, außer die offenen Trades laufen so, dass die Stops angehoben werden können.
+- In einer Gewinnserie dürfen die Stops auf Einstand und die Größe darf steigen, weil verfügbares Risiko frei wird. In einer Verlustserie wird früh aufgehört, damit der Großteil des Kontos für den nächsten Monat bleibt.
+- Nach einem Drawdown wird die Größe in Schritten zurückgeholt. Zwei profitable Zeiteinheiten berechtigen zu einer Stufe mehr, eine verlierende Einheit setzt eine Stufe zurück. Die Einheit ist je nach Handelsfrequenz eine Woche oder ein Monat. So bleibt die Rückkehr ohne Angstschub.
+- Der Tagestrader mit 13 Verlusttagen in Folge durfte bis 700 Stück handeln und hatte freiwillig auf 500 reduziert. Er musste auf 100 Stück zurück, bis eine Woche mehr Gewinn- als Verlusttage hatte und insgesamt profitabel war. Nach zwei solchen Wochen in Folge 200 Stück, nach weiteren zwei profitablen Wochen 300. Eine einzige Verlustwoche setzt auf die vorige Stufe zurück. Klein starten, langsam erhöhen, im Trouble schnell senken.
+- Steigt das Risiko, sinkt die Leistungsfähigkeit. Dieselbe Balanceaufgabe ist auf dem Tisch für 10 Dollar machbar und zwischen zwei Dächern für 1.000 Dollar nicht, weil der Sturz dann tödlich wäre. Anfänger verdienen auf kleiner Größe, erhöhen sie und verlieren, weil sie steif und weniger beweglich werden.
+- Ein institutioneller Manager setzt je Trader einen maximalen Monats-Drawdown. Wird er erreicht, ruht die Handelserlaubnis für den Rest des Monats. Das bricht die Verlustserie von außen. Private Trader müssen sich diese Pause selbst auferlegen. Die meisten können eine Verlustserie nicht beenden, bevor es zu spät ist.
+- Nahe am 6-Prozent-Limit kann ein offener Trade mit Gewinn geschlossen oder ein Stop enger gezogen werden, um Risiko freizumachen. Der Stop darf dabei nicht zu eng werden.
 
 ## Risiken und Grenzen
 
@@ -190,6 +202,8 @@ aktualisiert: 2026-12-14
 - Zu viele Trader springen bei jedem Drawdown von einem versprochenen Heiligen Gral zum nächsten; ein großer Teil der Richtungswechsel im Portfolio geht auf Zufall zurück, und hart erarbeitete Erfahrung soll deshalb nicht aufgegeben werden.
 - Nach einem Verlust von 50 Prozent des Kapitals muss das verbleibende Geld verdoppelt werden, nur um zum Ausgangspunkt zurückzukehren; ein unterkapitalisierter Trader übersteht nicht viele adverse Ereignisse, besonders bei großen und häufigen Risiken.
 - Die wachstumsoptimale Politik erreicht jedes vorgegebene Ziel in minimaler erwarteter Zeit und maximiert damit in diesem Sinn die erwartete Rendite, lässt aber einen Shortfall der Größe l mit der Gegenwahrscheinlichkeit 1 minus der Erfolgswahrscheinlichkeit zu. Weil diese Wahrscheinlichkeit vom Benchmark unabhängig ist, gibt sie dem aktiven Manager keinen Anhalt für die Wahl des Benchmarks.
+- Der Nachteil langfristigen Tradings oder Investierens ist, dass Drawdowns unerträglich schwer werden können.
+- Große Trends sehen auf langfristigen Charts klar aus, wirken in Echtzeit aber unsicher, besonders wenn die Aktie in einen Drawdown läuft.
 
 ## Beispiele
 

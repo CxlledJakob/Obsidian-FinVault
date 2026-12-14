@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Break-even Stop
@@ -40,6 +40,7 @@ aktualisiert: 2026-12-13
 
 ## Anwendung im Trading
 
+- Auf dem Long-Tradebill wird nach dem Einstieg das Preisniveau eingetragen, an dem der Stop auf Breakeven nachgezogen wird.
 
 ## Regeln und Kriterien
 
@@ -48,6 +49,18 @@ aktualisiert: 2026-12-13
 - Steigt der Markt danach scharf um, bleibt durch die bereits geschlossene erste Einheit und den Break-even-Stop der zweiten mindestens ein kleiner Gewinn gesichert.
 - Eine Kardinalregel des Autors lautet, Trades, die sich um einen Schwellenbetrag zugunsten bewegt haben, nicht zu Verlusttrades werden zu lassen.
 - Ein Gewinntrade, der zum Breakeven zurückgekehrt und dann ins Minus gedreht war, wurde verlassen, obwohl die Hoffnung lief, er kehre zum Breakeven zurück. Der Orderflow zeigte, dass große Händler die Bids trafen und den Markt nach unten trieben. Der Ausstieg machte aus einem großen einen kleinen Verlust.
+- Steigt der EMA und ist man nach einem Rücksetzer an den Durchschnitt long, liegt der Schutzstop zuerst unter dem letzten kleinen Tief und wird auf Breakeven gezogen, sobald die Preise höher schließen.
+- Fällt der EMA und ist man short, nachdem der Preis zum Durchschnitt hin rallyte, liegt der Stop zuerst über dem letzten kleinen Hoch und wird auf Breakeven nachgezogen, sobald die Preise fallen.
+- Ist ein Short über die positive 2-Tage-EMA des Force Index im Abwärtstrend eröffnet, liegt der Schutzstop über dem letzten kleineren Gipfel und wird so früh wie möglich auf Break-even nachgezogen.
+- Profis eröffnen in Futures kleine Anfangspositionen und pyramidisieren, wenn der Trade in ihre Richtung läuft. Sie fügen neue Kontrakte hinzu und ziehen die Stops dabei über den Breakeven hinaus.
+- Steigt der offene Gewinn auf das vorher festgelegte Schutzniveau, wird der Stop auf Einstand gezogen. Elder nennt das Cuffing. Beispiel: Bei einem Ziel von etwa 1.000 Dollar wird ab 300 Dollar offenem Gewinn der Stop auf Einstand gesetzt.
+- Liegt der Stop auf oder über dem Einstand, ist das offene Risiko dieser Position null. Unter der 6-Prozent-Regel wird dadurch wieder Risiko für neue Trades frei.
+- Im Beispiel von 50.000 Dollar macht die Rallye von Aktie A den Stop über dem Einstand. Das Konto riskiert dann nur noch 4 Prozent in B und C, und Aktie D darf mit weiteren 2 Prozent genommen werden.
+- Aufstocken ist erst zulässig, wenn der Stop der bestehenden Position über den Einstand gehoben wurde. Der Zusatz wird als eigener Trade geführt.
+- In einer Gewinnserie geben auf Einstand gezogene Stops mehr verfügbares Risiko für neue Trades. Die Niveaus sind nicht in Stein gemeißelt und hängen von Vertrauen und Risikotoleranz ab.
+- Zeigt ein offener Trade einen anständigen Buchgewinn, darf er nicht in einen Verlust umschlagen. Der Stop hätte früher auf Einstand gezogen werden müssen. Elder nennt diesen Zug Cuffing.
+- Wurde der Stop nicht rechtzeitig auf Einstand gezogen und der Trade rutscht ins Minus, werden die Optionen enger: kleiner Verlust sofort und später neu positionieren, oder weiter halten. Den Stop zu senken, um mehr Raum zu geben, ist keine zulässige dritte Wahl.
+- Die Schutzprozente sind nicht in Stein gemeißelt. Sie hängen vom Vertrauen in den Trade und von der Risikotoleranz ab. Im Beispiel wird bei einem Ziel von etwa 1.000 Dollar ab 300 Dollar Buchgewinn der Stop auf Einstand gesetzt, und danach ein Drittel des offenen Gewinns geschützt, bei 600 Dollar also 200 Dollar.
 
 ## Risiken und Grenzen
 

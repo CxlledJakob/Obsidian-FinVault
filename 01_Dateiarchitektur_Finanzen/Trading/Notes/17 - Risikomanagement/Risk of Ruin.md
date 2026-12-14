@@ -175,6 +175,12 @@ aktualisiert: 2026-12-14
 - Bei einem fairen Münzwurf, wobei fair ohne Drift bedeutet, ist die erwartete Zeit bis zum Ruin für einen Spieler mit endlichem Kapital unendlich.
 - Feller gibt die Spieldauer D = z(a − z) an, wobei z das Anfangskapital ist, der Ruin bei 0 liegt und a das Ziel ist.
 - Der Grenzwert dieser Spieldauer D(a) ist unendlich, wenn das Ziel a gegen unendlich geht.
+- Konten werden entweder durch eine Verlustserie oder durch einen einzigen abgrundtief schlechten Trade zerstört.
+- Eine Serie schlechter Trades wirft einen sicher aus dem Geschäft, wenn die Risiken für die Kontogröße zu groß sind, unabhängig von der Güte des Systems.
+- Ein Verlierer kann ein großes Konto fast so schnell zerstören wie ein kleines.
+- Die meisten Trader ertragen den Schmerz schwerer Verluste nicht, sterben als Trader nach dem Tiefpunkt und werden aus den Märkten gespült; die wenigen Überlebenden erkennen, dass das Hauptproblem nicht ihre Methode ist, sondern ihr Denken.
+- Das erste unerwartete Ereignis lässt ein Konto abstürzen, das einem automatischen System ohne menschliches Urteil überlassen wurde.
+- Keine Verlustserie darf einen aus dem Spiel werfen.
 
 ## Funktionsweise
 
@@ -205,6 +211,16 @@ aktualisiert: 2026-12-14
 - Fractional Kelly mit c zwischen 0 und 1 umgeht diese Verführung voraussichtlich.
 - Dass Kelly und jeder feste Bruch unter 1 exponentiell wachsen und damit vom Ruin wegführen, wird unter unabhängigen Wetten oder begrenzter Abhängigkeit hergeleitet. Die Verkettung auf ein Ereignis widerlegt diese Wachstumseigenschaft nicht.
 - Ein zu günstig angesetztes Szenario führt zu einem Einsatz über dem Kelly-Bruch und damit zu mehr Risiko und weniger Rendite.
+- Steigt eine Aktie über den Ausübungspreis eines nackten Calls, ist der Schreiber dem Ruinrisiko ausgesetzt.
+- Der nackte Schreiber hat unbegrenztes Risiko, wenn die Position gegen ihn läuft, bei begrenzter Belohnung. Eine weit aus dem Geld liegende Option mit kurzer Restlaufzeit verfällt sehr wahrscheinlich wertlos, sodass das Chance-Risiko-Verhältnis besser ist, als es aussieht. Es gibt Techniken, die Wirkung einer seltenen adversen Bewegung zu mindern.
+- Ein Übernahmeziel, das am nächsten Morgen 50 Dollar höher eröffnet, muss der Verkäufer nackter Calls trotzdem beliefern. Ein Put kann am nächsten Tag in einen Crash laufen.
+- Schreiber werden ausgeblasen, wenn sie keine Reserve gegen eine große adverse Bewegung haben. Je länger gehandelt wird, desto größer das Risiko eines katastrophalen Ereignisses.
+- Neun von zehn neuen Future-Händlern sollen in den ersten Monaten ausbrennen. Ein Rücksetzer von 50 Dollar je Unze löscht mehrere Goldkontrakte auf je 7.500 Dollar Margin aus, obwohl der Anstieg von 1.500 auf 1.575 Dollar danach kommen kann.
+- Leichte Margins ziehen Adrenalin-Junkies an, die schnell verpuffen. Vor 1929 zwang eine Aktien-Margin von 10 Prozent bei fallenden Kursen zur Liquidation.
+- Der mentale Stop auf der Option schneidet den Verlust, bevor er ins Unbegrenzte läuft: Verkauf zu 1,50 Dollar, Rückkauf bei 3 Dollar. Zusätzlich wird ausgestiegen, bevor die nackte Option ins Geld läuft, im Beispiel eines April-80-Calls bei einem Aktienkurs von 70 an einem mentalen Stop von 75.
+- Zehn Prozent jedes Schreibgewinns gehen auf ein Versicherungskonto, das einen katastrophalen Verlust decken kann.
+- Die australische Aufsicht ASIC hält CFDs für riskanter als Wetten auf Pferde oder in Kasinos. In den USA sind sie verboten, auch wegen der Bucket Shops der Jahrhundertwende.
+- Auf einen sehr billigen, weit aus dem Geld liegenden Put lässt sich kein Stop setzen. Liegt man falsch, verpufft die gesamte Prämie. Er verfällt wahrscheinlich wertlos. Der Einsatz zielt auf einen zehnfachen Gewinn oder besser, damit eine große Umkehr mehrere Verluste ausgleicht.
 
 ## Beispiele
 
@@ -225,6 +241,8 @@ aktualisiert: 2026-12-14
 - Bei 700 Wetten mit je 14 Prozent Vorteil können aus 1000 Dollar 18 Dollar werden. Halbes Kelly kann auf 145 Dollar fallen (Ziemba und Hausch 1996).
 - Im Wurzel-Beispiel ist der optimale Anteil 1,5792, und die Wachstumsrate geht gegen minus 0,00756. Das Kapital verschwindet fast sicher.
 - Im Beispiel mit 5 Prozent risikolos und minus 60 oder plus 100 Prozent mit gleichen Chancen fällt die Wachstumsrate bei vollem Einsatz im riskanten Asset auf minus 10,55 Prozent, obwohl die erwartete Rendite 20 Prozent beträgt. Median und Modus gehen gegen null, die Wahrscheinlichkeit, unter 1 Dollar zu liegen, geht gegen 1, und der Erwartungswert geht gegen unendlich.
+- Ein Bekannter verlor an einem Tag über 200 Millionen Dollar.
+- Ein Plan, von 6.000 Dollar Handelskapital zu leben, ist nach Elder selbstmörderisch, weil die nötigen großen Positionen von der kleinsten Bewegung ausgelöscht werden.
 
 ## Unterschiedliche Quellenpositionen
 

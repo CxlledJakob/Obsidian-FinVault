@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Multi-Timeframe-Trend
@@ -22,6 +22,9 @@ aktualisiert: 2026-12-13
 - Die Multiple-Time-Frame-Momentum-Strategie dieses Kapitels ist ein objektiver Filter, um Trade-Setups mit hoher Wahrscheinlichkeit zu identifizieren.
 - Die Multiple-Time-Frame-Momentum-Strategie eröffnet Trades nur, wenn mindestens zwei Zeitebenen des Momentums in dieselbe Richtung zeigen, etwa Woche und Tag oder Tag und 60 Minuten.
 - Gehandelt wird in Richtung der größeren Zeitebene, ausgeführt nach einer Momentumumkehr der kleineren Zeitebene in dieselbe Richtung; es können mehr als zwei Zeitebenen genutzt werden.
+- Elder entwickelte das Triple Screen, stellte es im April 1986 in Futures magazine erstmals öffentlich vor und nutzt es seit 1985. Er justiert Nebenmerkmale, der Grundsatz bleibt: Entscheidungen in einer Folge von Zeitrahmen und Indikatoren.
+- Das Triple Screen legt drei Tests oder Leinwände an jeden Trade. Viele auf den ersten Blick attraktive Trades scheitern an einer Leinwand. Trades, die bestehen, haben eine deutlich höhere Erfolgschance.
+- Es verbindet trendfolgende Indikatoren auf langfristigen Charts mit Gegentrend-Oszillatoren auf den Zwischencharts, dazu besondere Einstiegstechniken und enge Geldmanagement-Regeln. Es ist mehr als ein System, es ist eine Methode und ein Handelsstil.
 
 ## Kernaussagen
 
@@ -154,6 +157,46 @@ aktualisiert: 2026-12-13
 - Er sichtet Hunderte von Aktien über mehrere Zeitrahmen, um die Trades mit dem niedrigsten Risiko und dem höchsten Potenzial nach seinen Ein- und Ausstiegsparametern zu finden.
 - Nach so viel Wiederholung hat er gelernt, wie eine gute Aktie aussieht, und setzt das Kapital möglichst effizient ein.
 - Corey Rosenbloom zählt zur begriffenen Schicht des Preisverhaltens die breitere Trendstruktur, Momentum, die Preisspanne aus Ausweitung und Kontraktion sowie die Teilnahme der Zeitrahmen, neben Trend Day und Bracketing.
+- Marktstrukturen sind fraktal. Ohne Zeitmarken ist nicht zu erkennen, ob ein Chart monatlich, wöchentlich, täglich oder ein 5-Minuten-Chart ist. Die Regeln für Wochen-, Tages- und Intraday-Charts sind bemerkenswert ähnlich.
+- Kauf- oder Verkaufssignale von zwei Zeitrahmen müssen sich bestätigen. Tun sie das nicht, ist der Markt zu chaotisch, und man bleibt draußen.
+- Unterstützung und Widerstand sind auf langfristigen Charts wichtiger als auf kurzfristigen. Wochencharts wiegen schwerer als Tagescharts.
+- Ist der Wochentrend stark, ist es weniger alarmierend, dass der Tagstrend auf Widerstand trifft. Nähert sich der Wochentrend einer großen Unterstützung oder einem großen Widerstand, ist der Ausstieg eher angezeigt.
+- Ein Aufwärtsausbruch auf dem Tageschart wird am besten gekauft, wenn die Wochenanalyse einen neuen Aufwärtstrend nahelegt.
+- Märkte laufen gleichzeitig auf mehreren Zeitrahmen und manchmal in entgegengesetzte Richtungen auf 10-Minuten-, Stunden-, Tages-, Wochen- und Monatscharts.
+- Sogar die Indikatorsignale verschiedener Zeitrahmen derselben Aktie können sich widersprechen.
+- Was auf dem Tageschart wie ein Trend aussieht, kann auf einem flachen Wochenchart nur ein Fleck sein. Was auf dem Tageschart wie eine flache Range aussieht, zeigt auf dem Stundenchart ausgeprägte Auf- und Abwärtstrends.
+- Die meisten Trader wählen einen Zeitrahmen, etwa Tag oder Stunde, und übersehen, dass Trends der anderen Zeitrahmen ihre Pläne zerschlagen.
+- Mit einem einzelnen Indikator oder einem EMA-Paar allein lässt sich nicht erfolgreich handeln; Märkte werden in mehr als einer Zeitebene analysiert.
+- Dieselben EMA-Werte, etwa 26/13 oder 22/11, lassen sich auf Woche, Tag und Intraday verwenden.
+- Das MACD-Histogramm arbeitet auf Wochen-, Tages- und Intraday-Charts. Signale längerer Zeitebenen führen zu größeren Preisbewegungen: das Wochen-Histogramm bewegt mehr als das Tages- oder Intraday-Histogramm. Das gilt für alle technischen Indikatoren.
+- Neigungswechsel des MACD-Histogramms sind auf Wochencharts viel bedeutsamer als auf Tagescharts; deshalb gehört das Histogramm zum Triple Screen in Kapitel 39.
+- Ein EMA zusammen mit dem MACD-Histogramm bildet das Impulse-System in Kapitel 40.
+- Wöchentliche Studien werden jeden Tag ausgeführt, nicht erst am Freitag. Ein Trend kann mitten in der Woche drehen; der Markt schaut nicht auf den Kalender.
+- Der Wochenchart läuft von Montag bis Freitag, der jüngste Wochenbar bildet aber die laufende Woche ab: nach Montagsschluss ist er identisch mit dem Tagesbar, am Dienstag umfasst er zwei Handelstage.
+- Der neue Wochenbar wird montags stark abgewertet und ab Donnerstag deutlich mehr vertraut.
+- 20 Balken einer Divergenz sind 20 Wochen auf dem Wochenchart und 20 Tage auf dem Tageschart.
+- Zu wissen, wann Oszillatoren und wann Trendfolgeindikatoren zu nutzen sind, zeichnet einen reifen Analysten aus.
+- Der Stochastic wird mit einem langfristigen Trendfolgeindikator kombiniert. Das Triple Screen nimmt Kaufsignale des täglichen Stochastic nur bei Aufwärtstrend der Woche und nur Verkaufssignale des täglichen Stochastic bei Abwärtstrend der Woche.
+- Ist auf dem Wochenchart ein Aufwärtstrend erkannt, wird gewartet, bis die täglichen Stochastic-Linien unter ihre untere Referenzlinie fallen. Ohne auf Kreuzung oder Aufwärtsdrehung zu warten, liegt eine Kauforder über dem Hoch des letzten Preisbalkens. Der Schutzstop liegt unter dem Tief des Handelstags oder des Vortags, je nachdem welches tiefer ist.
+- Ist auf dem Wochenchart ein Abwärtstrend erkannt, wird gewartet, bis die täglichen Stochastic-Linien über ihre obere Referenzlinie steigen. Ohne auf Kreuzung oder Abwärtsdrehung zu warten, liegt eine Short-Order unter dem Tief des letzten Preisbalkens. Bis die Linien kreuzen, ist der Markt oft im freien Fall. Der Schutzstop liegt über dem Hoch des Handelstags oder des Vortags, je nachdem welches höher ist.
+- Kaufsignale des täglichen RSI werden nur genommen, wenn der Wochentrend aufwärts ist; Short-Signale des täglichen RSI nur, wenn der Wochentrend abwärts ist.
+- Der Stochastic lässt sich auf jeder Zeitebene nutzen, Woche, Tag oder Intraday. Der Wochentrend-Stochastic dreht gewöhnlich eine Woche vor dem wöchentlichen MACD-Histogramm.
+- Als alleinstehender Oszillator ist ein längerer Stochastic vorzuziehen, weil längerfristige Oszillatoren nur an wichtigen Hochs und Tiefs drehen. Im System zusammen mit Trendfolgeindikatoren ist ein kürzerer Stochastic vorzuziehen, weil kürzere empfindlicher sind.
+- Besser ist eine kleine Zahl von Indikatoren mit strenger Hierarchie einschließlich mehrerer Zeitebenen. Der Anfängerfehler ist, Indikatoren zu shoppen: trotz fallender Durchschnitte von Dow und S&P überverkaufte Stochastic- oder RSI-Werte, die im Abwärtstrend normal sind, als Kauf zu nehmen.
+- Märkte leben gleichzeitig in verschiedenen Zeitebenen. Der sorgfältig gelesene Tageschart kann von einer Bewegung aus einer anderen Zeitebene umgeworfen werden.
+- ATR-Kanäle auf den Wochencharts des Force Index helfen, extreme Indikatorstände zu finden.
+- Der Markt lebt gleichzeitig in mehreren Zeitrahmen, auf Monats-, Wochen-, Tages- und Intraday-Charts, oft in entgegengesetzte Richtungen.
+- Der Trend kann auf den Tagescharts aufwärts und auf den Wochencharts abwärts laufen, und umgekehrt. Intraday-Charts können sowohl den Wochen- als auch den Tagescharts widersprechen.
+- Die meisten Trader ignorieren alle Zeitrahmen außer ihrem eigenen, bis eine plötzliche Bewegung von außerhalb ihres Zeitrahmens das Konto trifft.
+- Benachbarte Zeitrahmen hängen ungefähr mit dem Faktor fünf zusammen.
+- Märkte bewegen sich gleichzeitig in verschiedenen Zeitrahmen. Elders ursprüngliche NH-NL-Arbeit galt den Tagescharts mit einem Rückblick von einem Jahr, dem 52-Wochen-Fenster.
+- Der wöchentliche NH-NL hilft, große Aktienmarkttrends zu bestätigen und große Umkehren zu erkennen.
+- Der 20-Tage- und der 65-Tage-NH-NL sind empfindlicher als der Jahres-NH-NL und nützlich für das kurzfristige Timing. Der 20-Tage-Blick ist der Vormonat, der 65-Tage-Blick das Vorquartal.
+- Bevor eine Aktie ein neues Jahreshoch erreicht, muss sie zuerst ein Monatshoch und dann ein Quartalshoch machen.
+- Der Trend eines Vehikels kann je nach Chart gleichzeitig aufwärts und abwärts sein. Ein Tageschart kann einen Aufwärtstrend zeigen, während der Wochenchart einen Abwärtstrend zeigt, und umgekehrt.
+- Jeder Zeitrahmen verhält sich zum längeren und zum kürzeren ungefähr um den Faktor fünf.
+- Welcher Zeitrahmen der Lieblingszeitrahmen ist, den nennt das Triple Screen den Zwischenzeitrahmen. Der langfristige ist eine Größenordnung länger, der kurzfristige eine Größenordnung kürzer.
+- Den Zwischenchart darf man nicht ansehen, bevor der längere Zeitrahmen geprüft und dort die strategische Entscheidung gefallen ist.
 
 ## Funktionsweise
 
@@ -180,6 +223,19 @@ aktualisiert: 2026-12-13
 - In den langfristigen KST gehen vier Rates of Change ein. Die längste Zeitspanne wird mit einem längeren gleitenden Durchschnitt geglättet als die anderen drei, damit der zugrunde liegende Trend besser zum Ausdruck kommt.
 - Kürzere Zeitspannen drehen den KST an Hochs und Tiefs schneller. Das bleibt sinnvoll, solange die Whipsaws gering bleiben, auch wenn bereits ein 9-Monats-Durchschnitt eines 24-Monats-ROC den langfristigen Trend ziemlich beständig abbildet.
 - Der tägliche KST auf der Tagesvorlage des Special K zeigt, wann der kurzfristige Trend in einer Richtung überdehnt ist. Der Special K zeigt, ob dieser kurzfristige Trend aufwärts oder abwärts weist.
+- Vom Monats- zum Wochenchart liegen 4,5 Wochen in einem Monat. Vom Wochen- zum Tageschart liegen 5 Handelstage in einer Woche.
+- Ein Stundenchart hat ungefähr 5 bis 6 Stunden je Handelstag. Daytrader können vom 10-Minuten-Chart zum 2-Minuten-Chart weitergehen. Jeder ist mit seinen Nachbarzeitrahmen ungefähr um den Faktor fünf verbunden.
+- Jeder Markt ist auf mindestens zwei benachbarten Zeitrahmen zu prüfen. Immer zuerst der längere Zeitrahmen für die strategische Sicht, dann der kürzere für das taktische Timing.
+- Wer Tagescharts nutzt, muss zuerst die Wochencharts prüfen. Wer auf 10-Minuten-Charts daytraden will, muss zuerst die Stundencharts analysieren. Das ist ein Grundsatz des Triple Screen.
+- Wer einen Trade mehrere Tage oder Wochen halten will, hat als Zwischenzeitrahmen wahrscheinlich die Tagescharts, als langfristigen die Wochencharts und als kurzfristigen die Stundencharts.
+- Daytrader, die weniger als eine Stunde halten, können einen 5-Minuten-Chart als Zwischenzeitrahmen, einen 25-Minuten-Chart als langfristigen und einen 2-Minuten-Chart als kurzfristigen nehmen.
+- Zuerst der langfristige Chart. Gehandelt wird nur in Richtung der Gezeit. Die Wellen gegen die Gezeit dienen dem Einstieg. Wöchentlich aufwärts und täglich abwärts ist eine Kaufgelegenheit. Wöchentlich abwärts und täglich aufwärts ist eine Short-Gelegenheit.
+- Die meisten Trader sehen nur die Tagescharts und dieselben wenigen Monate. Wer mit den Wochencharts beginnt, hat eine fünfmal größere Perspektive als die Konkurrenz.
+- Die erste Leinwand bestimmt den Wochentrend mit einem trendfolgenden Indikator und erlaubt nur Trades in seiner Richtung. In großen Aufwärtstrends nur kaufen oder abseits stehen, in großen Abwärtstrends nur shorten oder abseits stehen.
+- Die zweite Leinwand legt einen Oszillator an den Tageschart und nimmt nur die Signale, die zum Wochentrend passen. Elder mag den Force Index. RSI, Elder-ray und der Stochastic arbeiten ebenfalls gut.
+- Die dritte Leinwand ist die Einstiegstechnik und lässt Spielraum. Mit Live-Daten kann man in einen noch kürzeren Zeitrahmen gehen, sonst im selben Zwischenzeitrahmen bleiben.
+- Das Impulse-System färbt jeden Balken grün, wenn es bullisch ist, rot, wenn es bärisch ist, und blau, wenn es neutral ist. Es sagt nicht, was zu tun ist. Es ist eine Zensur dessen, was verboten ist.
+- Ist das Impulse-System rot, verbietet es den Kauf. Ist es grün, verbietet es das Shorten. Blau erlaubt beide Richtungen. Wer kaufen will, wartet, bis der Wochenchart nicht mehr rot ist. Wer shorten will, stellt sicher, dass er nicht grün ist.
 
 ## Voraussetzungen
 
@@ -210,6 +266,7 @@ aktualisiert: 2026-12-13
 - Währungs-ETFs dienen bei Wochen- und Tages-Setups mit minimalem bis keinem Hebel für mögliche langfristige Positionen.
 - Zur Deutung des KST dienen Kreuze gleitender Durchschnitte, Trendlinienanalyse und Divergenzen. Komplexe Crossover gibt es als Technik in diesem Text nicht.
 - Unter sonst gleichen Bedingungen folgt die größte Trendumkehr auf ein preisbestätigtes langfristiges KST-Kaufsignal aus einem Stand unter null. Das ist ein klassisches primäres Bullentrend-Signal.
+- Den Indikator Aktien über dem 50-Tage-MA sieht Elder auf dem Wochenchart, wo er Zwischenwenden fängt, deren Trends von mehreren Wochen bis mehreren Monaten dauern. Täglich muss man ihn nicht ansehen, er kann zur Wochenend-Hausaufgabe gehören.
 
 ## Regeln und Kriterien
 
@@ -301,6 +358,35 @@ aktualisiert: 2026-12-13
 - Dual-Timeframe-Momentum-Setups sind der beste objektive Filter, den der Autor in über 20 Jahren gefunden hat; sie sind logisch, objektiv und funktionieren.
 - Dieselbe Routine gilt für Daytrading auf 15- und 5-Minuten-Bars und für Positionstrading auf Wochen- und Tagesbars.
 - Ein Overbalance nach W. D. Gann liegt vor, wenn Zeit oder Preis einer Korrektur größer ist als bei den vorangehenden Korrekturen, und warnt, dass der Trend der größeren Zeitebene drehen kann, in eine höhere Korrektur oder in einen neuen Gegentrend.
+- Bevor der Trend auf dem bevorzugten Chart geprüft wird, wird ein Zeitrahmen untersucht, der eine Größenordnung darüber liegt. Das ist ein Grundsatz des Triple Screen.
+- Im Zweifel sehen Profis das große Bild. Amateure bleiben an den kurzfristigen Charts. Die längere Sicht arbeitet besser und zerrt weniger an den Nerven.
+- Die Regel lautet, den bevorzugten mittleren Chart mit einem langfristigen Chart zu paaren, der fünfmal länger ist.
+- Ist der Lieblingschart der Tageschart, wird zuerst der Wochenchart gelesen und dort die strategische Entscheidung Bulle oder Bär getroffen. Das Impulse-System entscheidet danach, wann Long oder Short erlaubt ist.
+- Zu viele Zeitebenen werden nicht vermischt. Beim Swing-Trading timt ein Intraday-Chart den Einstieg nur kurz, danach gilt wieder der Tageschart, weil weiteres Zuschauen vorzeitig aus dem Trade schüttelt.
+- Beim Daytrading ist der Wochenchart nicht wirklich relevant; ein kurzer Blick auf den Tageschart genügt.
+- Für das Daytrading ist der 5-Minuten-Chart die mittlere Zeitebene. Zuerst wird der 25- oder 30-Minuten-Chart als langfristige Zeitebene gelesen, dort die Richtung entschieden und erst dann auf 5 Minuten nach Einstieg und Stop gesucht.
+- Ein Satz für Aktien-Daytrading sind 39- und 8-Minuten-Charts. Der US-Aktienmarkt ist von 9:30 bis 16:00 Uhr geöffnet, sechseinhalb Stunden oder 390 Minuten, sodass der 39-Minuten-Chart den Tag in zehn Bars teilt. Der 8-Minuten-Chart ist fünfmal schneller und liefert die taktischen Ein- und Ausstiege.
+- Gewinnziele stehen auf dem langfristigen Chart, Stops auf der mittleren Zeitebene.
+- Ist Woche oder Tag rot, ist kein Kauf erlaubt. Ist Woche oder Tag grün, ist kein Shorten erlaubt.
+- Ein kurzfristiger Momentum-Trader kauft, sobald beide Zeitebenen grün sind, und nimmt Gewinne, sobald eine nach Blau verblasst.
+- Zeigt bei einem erwarteten Boden auch nur eine der Zeitebenen Woche oder Tag weiter Rot, ist Kaufen nicht erlaubt.
+- Je kürzer die Zeitebene, desto empfindlicher ihre Signale. Der Impuls des Tagescharts wechselt die Farbe fast immer vor dem Wochenchart. Im Daytrading wechselt der 5-Minuten-Chart vor dem 25-Minuten-Chart.
+- Bei einem Boden wird gewartet, bis der Tageschart aufhört rot zu sein und blau oder grün wird, und der noch rote Wochenchart von Rot nach Blau wechselt. Erst dann ist der Kauf erlaubt. Das verhindert zu frühe Käufe im noch fallenden Markt.
+- Bei einem Top wird der Wochenchart eng beobachtet, sobald der Tagesimpuls Grün verliert und blau oder rot wird. Sobald die Woche Grün verliert, ist der Short erlaubt.
+- Auf beiden Zeitebenen muss die Farbe verschwinden, die dem Plan entgegensteht. Das handelt mit dem Markt und nicht gegen ihn.
+- Käufe werden auf dem Tageschart gesucht, wenn die Woche steigt. Shorts werden auf dem Tageschart gesucht, wenn die Woche sinkt.
+- Ein kurzfristiger Momentum-Trader schließt, sobald die Farbe die Richtung auch nur auf einer Zeitebene nicht mehr stützt. Gewöhnlich dreht das tägliche MACD-Histogramm vor dem wöchentlichen.
+- Ein Swing-Trader darf bleiben, wenn eine Zeitebene blau wird, aber nie gegen die Farbe: Rot beendet einen Long, Grün beendet einen Short.
+- Die Lieblingszeitebene heißt mittlere Zeitebene und wird mit fünf multipliziert, um die langfristige Zeitebene zu definieren. Beim Tageschart wird zuerst der Wochenchart gelesen.
+- Wer einen starken Trend nicht hinterherlaufen will, geht eine Zeitebene tiefer. Ist der Wochenchart aufwärts, zeigt der Tageschart etwa alle paar Wochen einen Rücksetzer unter die Value Zone.
+- Die durchschnittliche Tiefe der jüngeren Durchstiche unter den langsamen EMA des tieferen Charts setzt die Kauforder für den nächsten Tag. Sie wird täglich nachgezogen.
+- Beim Swing aus Wochen- und Tageschart werden Kauf-, Verkaufs- und Tradenote auf dem Tageschart gelesen.
+- Das Impulse-System der höheren Zeitebene kann den Trade verbieten. Bei SLB durfte der Wochenchart nicht rot sein, weil Rot den Kauf untersagt. Es war rot gewesen und wurde blau, bevor der Tageschart den Einstieg gab.
+- Der halbautomatische Divergenz-Scan läuft über die Wochen- und die Tagescharts aller 500 S&P-Werte.
+- Elder analysiert Märkte immer in zwei Zeitebenen. Für einen Einstieg muss mindestens eine ein perfektes Muster der Strategie zeigen. Sehr selten sind beide perfekt; eine perfekt und die andere nur gut genügt. Sieht keine Zeitebene perfekt aus, ist es kein A-Trade.
+- Die Perfection-Zeile des Trade Apgar gibt null Punkte, wenn keine Zeitebene perfekt aussieht, einen Punkt, wenn nur eine, und zwei Punkte, wenn beide perfekt aussehen.
+- Strategische Entscheidungen fallen auf den Wochencharts, taktische auf den Tagescharts. Die Tagescharts sind auf fünf bis sechs Monate Daten formatiert.
+- Weekly Impulse und Daily Impulse werden getrennt bewertet, jeder mit null für Rot, eins für Grün und zwei für Blau. Beim Long verbietet Rot den Kauf, Grün ist in Ordnung und kann zu spät sein, Blau nach Rot zeigt, dass die Bären Kraft verlieren und eine gute Kaufzeit ist.
 
 ## Risiken und Grenzen
 
@@ -308,6 +394,7 @@ aktualisiert: 2026-12-13
 - Eine perfekte Übergangsregel lässt sich nicht festlegen. Der Übergang vom Bracket zum Trend ist ein Produkt des eigenen Timeframes.
 - Ein sehr langes Timeframe kann einen jahrelangen Trend als Teil eines größeren Brackets lesen.
 - Der neue Trend, kurzer Durchschnitt positiv und langer noch negativ, kann der Start eines neuen Trends oder ein False Breakout sein. Long in Richtung des kürzeren Durchschnitts nur mit Vorsicht.
+- Die meisten Anfänger wählen beiläufig einen Zeitrahmen, der ihnen gefällt, und ignorieren die anderen.
 
 ## Beispiele
 
@@ -341,6 +428,8 @@ aktualisiert: 2026-12-13
 - Der Index nennt Weekly-Daily-Setups für einen Positionstrade auf den Seiten 169–178 sowie Weekly-Daily-60-Minuten-Setups für einen Long-Trade auf den Seiten 178–185 und für einen kurzfristigen Positionstrade auf den Seiten 187–197.
 - Im Jahresbeispiel entstand der Gewinn vor allem, wenn beide Durchschnitte gemeinsam den Trend zeigten: 162 von 252 Tagen, 64 Prozent, plus 9,8 Prozent.
 - Die Phase, in der der kurze gegen den noch positiven langen Durchschnitt drehte, die Trendwende, brachte in der Tabelle minus 2,2 Prozent an 39 Tagen, 15 Prozent der Tage. Der Fließtext nennt minus 2,4 Prozent.
+- Steve Notis zeigte in einem Artikel in Futures magazine, wie er das Directional System als erste Leinwand des Triple Screen nutzte. Der Grundsatz ist derselbe: die meisten Trendfolger taugen, solange der Wochentrend zuerst gelesen wird und Tagestrades nur in dieser Richtung gesucht werden.
+- Steigt der 30-Minuten-Trend von AMZN, markiert ein Fall des 2-Bar-Force-Index unter null auf dem 5-Minuten-Chart eine Welle gegen den Strom und eine Gelegenheit, zu einem tieferen Preis zu kaufen.
 
 ## Unterschiedliche Quellenpositionen
 

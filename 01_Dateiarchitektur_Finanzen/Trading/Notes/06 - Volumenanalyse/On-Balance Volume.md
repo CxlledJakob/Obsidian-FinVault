@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # On-Balance Volume
@@ -20,6 +20,8 @@ aktualisiert: 2026-12-13
 
 - Der kumulative On-Balance-Volume-Indikator gilt als vielleicht die erste Preis-Volumen-Funktion und wird Joseph Granville sowie Woods und Vignolia zugeschrieben.
 - Er ist die kumulative Summe des mit Vorzeichen versehenen gesamten Marktvolumens; das Vorzeichen folgt dem Vorzeichen der Änderung eines Marktindex im gewählten Zeitintervall.
+- Joseph Granville beschrieb das On-Balance Volume in New Strategy of Daily Stock Market Timing. Er nutzte es als führenden Indikator des Aktienmarkts; andere Analysten wandten es auf Futures an.
+- OBV steigt oder fällt oft vor den Preisen und wirkt als führender Indikator.
 
 ## Kernaussagen
 
@@ -34,6 +36,10 @@ aktualisiert: 2026-12-13
 - Das Tages-On-Balance-Volume ist der Faktor ft mal dem NYSE-Volumen, und der kumulative Stand ist der Vortagesstand plus dieses Produkt.
 - Zusätzlich wurden gleitende Durchschnitte über 10 und 30 Tage gebildet: OBV10 gleich MA(OBV, 10) und OBV30 gleich MA(OBV, 30).
 - Tabelle 8.2 führt Cumulative On-Balance Volume sowie OBV10 und OBV30 als Eingabereihen 9 bis 11.
+- Preise sind der Wertkonsens, Volumen sind die Emotionen der Teilnehmer. OBV hilft, die Intensität der Bindung und den Schmerz der Verlierer zu verfolgen.
+- Ein neues Hoch des OBV zeigt kraftvolle Bullen, leidende Bären und wahrscheinlich steigende Preise. Ein neues Tief zeigt kraftvolle Bären, leidende Bullen und wahrscheinlich fallende Preise.
+- Weicht das OBV-Muster vom Preismuster ab, sind die Massengefühle nicht im Takt mit dem Mengenkonsens. Eine Menge folgt eher dem Bauch als dem Kopf, deshalb gehen Volumenänderungen den Preisänderungen oft voraus.
+- Die Muster der OBV-Gipfel und -Böden sind viel wichtiger als die absoluten Stände, die vom Startdatum der Rechnung abhängen.
 
 ## Voraussetzungen
 
@@ -48,6 +54,11 @@ aktualisiert: 2026-12-13
 
 ## Regeln und Kriterien
 
+- Sicherer ist es, in Richtung eines Trends zu handeln, den das OBV bestätigt.
+- Ein neues Hoch des OBV bestätigt die Bullen, wahrscheinlich weiter steigende Preise und ein Kaufsignal. Fällt OBV unter sein vorheriges Tief, bestätigt es die Bären, tiefere Preise und ein Short-Signal.
+- Die stärksten Signale sind Divergenzen. Rally, Abverkauf, neues Kurshoch, aber niedrigeres OBV-Hoch: bärische Divergenz und Verkaufssignal. Rückgang, Erholung, neues Kurstief, aber flacherer OBV-Boden: bullische Divergenz und Kaufsignal.
+- Langfristige Divergenzen sind wichtiger als kurzfristige. Divergenzen über mehrere Wochen sind stärker als solche über wenige Tage.
+- Liegen die Preise in einer Trading Range und bricht OBV auf ein neues Hoch aus, ist das ein Kaufsignal; bricht es auf ein neues Tief, ist das ein Short-Signal.
 
 ## Risiken und Grenzen
 
@@ -77,3 +88,6 @@ aktualisiert: 2026-12-13
 - Granville stellt On-Balance Volume in Granville's New Strategy of Daily Stock Market Timing for Maximum Profit (1976) dar.
 - Die Zuschreibung an Woods und Vignolia findet sich im Abschnitt Body of Knowledge auf der Website der Market Technicians Association.
 - Die im Text verwendete Formulierung des On-Balance Volume ist die aus dem Technical Indicators Reference Manual für AIQ Trading Export Pro von AIQ Systems.
+- Granville verband OBV mit dem Net Field Trend und dem Climax-Indikator. Für jede Dow-Aktie bewertete er das OBV-Muster als steigend, fallend oder neutral, den Net Field Trend als +1, −1 oder 0. Der Climax-Indikator ist die Summe der Net Field Trends aller 30 Dow-Aktien.
+- Rallyt der Markt und der Climax-Indikator macht ein neues Hoch, bestätigt das die Stärke und gibt ein Kaufsignal. Rallyt der Markt und der Climax-Indikator macht einen niedrigeren Gipfel, gibt das ein Verkaufssignal.
+- Granville rechnete von Hand. OBV, Net Field Trend und Climax-Indikator lassen sich programmieren und lohnen die Anwendung auf alle Aktien des S&P 500; die Methode kann Signale für S&P-500-Futures und -Optionen liefern.

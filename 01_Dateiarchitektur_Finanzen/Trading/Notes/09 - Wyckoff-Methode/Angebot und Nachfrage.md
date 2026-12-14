@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-14
 ---
 
 # Angebot und Nachfrage
@@ -157,6 +157,18 @@ aktualisiert: 2026-12-11
 - In die Rinderpreise gehen diese Faktoren und weitere ein, dazu die aktuellen weltweiten Trends beim Essen.
 - Rober Robens: Saisonale Preisbewegungen sind eine Funktion normaler Marktbedingungen, und verlässlich werden sie erst, wenn die treibenden Variablen identifiziert sind; bei Rohstoffen sind das oft Erzeugung und Ernte, freie Bestände und Lager, der inländische Verbrauch und die Exportnachfrage.
 - Kommerzielle Nutzer wollen das Angebot oder einen künftigen Verkaufspreis festschreiben; die Nachfrage der Spekulanten hält die Ineffizienzen des Marktes gefüllt.
+- Große Bullen- und Bärenmärkte bei Futures werden von Angebot oder Nachfrage getrieben. Angebotsgetriebene Märkte sind schnell und heftig, nachfragegetriebene ruhig und langsam.
+- Nachfrage ändert sich langsam wegen der Beharrlichkeit der menschlichen Natur. Ein angebotsseitiger Schock, etwa ein Hurrikan oder Frost, der das Kaffeeangebot gerüchteweise um 10 Prozent kürzt, schießt die Preise hoch und schneidet marginale Verbraucher ab.
+- Wird das Angebot einer Ware reduziert oder auch nur gerüchteweise reduziert, steigt der Preis und teilt das knappe Angebot jenen zu, die es am ehesten bezahlen können. Beispiele sind eine OPEC-Politik, die Rohöl scharf kürzt, oder ein Generalstreik in einem führenden Kupferland.
+- Getreidepreise spitzen oft im Frühjahr und Sommer während Aussaat und Wachstum, wenn Trockenheit, Fluten und Schädlinge das Angebot bedrohen. Händler sagen, ein Farmer verliere seine Ernte dreimal, bevor er sie einbringe.
+- Sobald die Ernte eingebracht und das Angebot bekannt ist, wird die Nachfrage zur treibenden Kraft. Nachfragegetriebene Märkte haben engere Kanäle, kleinere Gewinnziele und niedrigere Risiken.
+- Trendfolger in Futures suchen angebotsgetriebene Märkte. Swing-Trader kommen in nachfragegetriebenen Märkten ebenso zurecht.
+- Ein Future-Händler muss die zentralen Angebots- und Nachfragefaktoren seines Marktes kennen und in Agrarwaren während der kritischen Wachstums- und Erntemonate das Wetter im Blick behalten.
+- Der Preisboden hängt von den Produktionskosten ab. Fallen Gold oder Zucker darunter, hören Minen auf zu graben und Farmer auf zu pflanzen. Schließen genug Produzenten, schrumpft das Angebot, und die Preise müssen steigen, um neue Anbieter zu ziehen.
+- Manche Regierungen der Dritten Welt subventionieren die Produktion, zahlen Einheimische in wertloser Landeswährung und werfen die Ware auf den Weltmarkt.
+- Die Preisdecke hängt von den Substitutionskosten ab. Wird Sojaschrot als Futtermittel zu teuer, wechselt die Nachfrage zu Fischmehl. Wird Zucker zu teuer, wechselt sie zu Maissüßstoffen.
+- Bei Futures ist der Umfang der Long- und Short-Positionen immer gleich, weil jemand den Kontrakt auf künftige Lieferung verkaufen muss, den ein anderer kauft.
+- Normalerweise sind die nahen Liefermonate billiger als die fernen, ein Contango, wegen der Cost of Carry aus Finanzierung, Lagerung und Versicherung. Wird das Angebot knapp oder die Nachfrage stärker, schrumpft die Prämie der fernen Monate, bis der Markt invertiert und die Frontmonate teurer sind.
 
 ## Funktionsweise
 

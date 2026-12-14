@@ -323,6 +323,15 @@ aktualisiert: 2026-12-14
 - Im diskreten Fall liegt die erwartete Zeit bei dieser Fraction asymptotisch nahe an der kürzesten erwarteten Zeit.
 - Die Näherung des diskreten Falls wird im Sinne des zentralen Grenzwertsatzes und der Normalapproximation der Binomialverteilung zunehmend besser.
 - Die Versuche sind asymmetrisch: die positive und die negative Schrittweite sind ungleich.
+- Verlierer nehmen Risiken, die für ihre Kontogröße zu groß sind, gleich ob das Konto klein oder groß ist; eine Serie schlechter Trades wirft sie dann aus dem Geschäft.
+- Auf jeden einzelnen Trade darf nur ein winziger Bruchteil des Eigenkapitals riskiert werden.
+- Wer von einem Konto von 6.000 Dollar leben will, muss so große Positionen nehmen, dass die kleinste Marktbewegung ihn aus dem Geschäft wirft.
+- Schweine nehmen Positionen, die für ihr Konto zu groß sind, und werden von einer kleinen Gegenbewegung geschlachtet.
+- Das absolute Maximum je Trade sind zwei Prozent des Eigenkapitals, also höchstens 600 Dollar bei 30.000 Dollar Konto und höchstens 200 Dollar bei 10.000 Dollar.
+- Wäre bei einem verlockenden Trade der logische Stop so weit, dass mehr als zwei Prozent im Risiko lägen, wird der Trade ausgelassen oder die Stückzahl über weniger Aktien, billigere Futures oder Minikontrakte gesenkt.
+- Das erste Mittel nach einer Phase, in der der Markt einen gebeutelt hat, ist, die Größe der Trades zu reduzieren; klein handeln, solange man lernt oder unter Stress steht.
+- Ein kühler Berufsspieler am Rennplatz setzt nicht den Großteil seines Geldes auf ein einzelnes Rennen und nicht einmal an einem einzigen Tag.
+- Verlierer steigern die Größe immer weiter und überschreiten die Linie zwischen einem Geschäftsrisiko, das mehrere Fehler nacheinander übersteht, und einem Glücksspiel.
 
 ## Funktionsweise
 
@@ -413,6 +422,10 @@ aktualisiert: 2026-12-14
 - Die Einsatzgröße wird periodenweise so gewählt, dass der erwartete Nutzen des Vermögens bei logarithmischer Nutzenfunktion maximal ist.
 - Diese periodenweise Log-Nutzen-Wahl maximiert das langfristige Vermögen.
 - Fractional Kelly mischt den von Kelly vorgeschlagenen Einsatz mit Kasse.
+- Die Positionsgröße folgt dem Eisernen Dreieck, nicht einem Bauchgefühl und nicht einer runden Stückzahl wie 1.000 oder 200 Aktien, die nach dem letzten Gewinn oder Verlust willkürlich geändert wird.
+- Seite A ist das maximale Dollarrisiko des Trades, nie mehr als 2 Prozent des Kontos. Seite B ist der Dollarabstand vom geplanten Einstieg zum Stop, also das maximale Risiko je Stück. Geteilt ergibt das die maximale Stückzahl. Weniger ist erlaubt, mehr nicht.
+- Ist das Ergebnis kleiner als eins, ist kein Trade erlaubt, weil nicht einmal ein Kontrakt ins Risiko passt.
+- Bei einem kleinen Konto wird oft die maximale Stückzahl gehandelt. Wächst das Konto, kann ein Drittel des Maximums für normale Trades, zwei Drittel für sehr starke und das volle Maximum für außergewöhnliche Trades genommen werden.
 
 ## Voraussetzungen
 
@@ -606,6 +619,36 @@ aktualisiert: 2026-12-14
 - Unter Log-Nutzen bestimmt allein die Funding Ratio die Marktportfolio-Anlage, mit Koeffizient 1 minus 1/F plus η/(A K).
 - Die Summe aus riskanten und risikolosen Anlagen ist 1; der risikolose Anteil ist 1 minus der Summe der w_i, und w_i ist X_i(t) mal A_i(t) geteilt durch A(t).
 - Je höher die Funding Ratio, desto höher das Marktportfolio und desto niedriger Liability-Hedge, Zustandshidges und risikoloser Anteil.
+- Positionsgröße mal Abstand vom Einstieg zum Schutzstop darf nie mehr als 2 Prozent des Kontokapitals sein. Darüber wird der Trade ausgelassen, auch wenn er attraktiv wirkt.
+- Im Trend werden kleinere Positionen mit weiteren Stops genommen, damit Gegenschwünge nicht herausschütteln und das Risiko begrenzt bleibt.
+- In der Trading Range dürfen die Positionen größer sein, aber nur mit engeren Stops.
+- Sofortkauf im Trend vergrößert den Stop-Abstand und damit bei gleicher Positionsgröße das Risiko. Warten auf den Rücksetzer verkleinert diesen Abstand.
+- Nicht gierig zu sein und eine kleinere Positionsgröße zu handeln macht es leichter, die Position zu halten, während eine Umkehr Zeit braucht.
+- Wie viel Risiko man akzeptiert und wie groß der mögliche Gewinn ist, lässt sich über die Zahl der gehandelten Aktien kalibrieren. Das Iron Triangle der Risikokontrolle steht in Kapitel 50.
+- Vorher entscheiden, wie viele Dollar man auf diesen Trade zu riskieren bereit ist. Diesen Betrag durch das Risiko je Aktie teilen, den Abstand vom Einstieg zum Stop. Das ergibt die Zahl der Aktien, die man handeln darf.
+- Die Tage sind vorbei, in denen man an die Decke sah und sagte, man handle 500 Aktien oder tausend Aktien oder irgendeine andere willkürliche Zahl.
+- Später im Buch steht eine einfache Formel für die Trade-Größe, aus Konto und Risikotoleranz.
+- Zeigt das manuelle Testen positive Ergebnisse, mit kleinen echten Positionen beginnen. Bleiben die Ergebnisse positiv, die Größe in Schritten bis zur normalen Trade-Größe erhöhen.
+- Kommissionen von nur 1 Dollar für 100 Aktien erlauben, Systeme zu testen und dabei winzige Beträge zu riskieren.
+- Ein weiter Stop nach einem Tag mit weiter Range legt entweder viel Geld ins Risiko oder verkleinert die Positionsgröße.
+- Größe und Zahl nackter Optionspositionen werden strikt von den Money-Management-Regeln bestimmt.
+- Optionsschreiber scheitern, wenn sie überhandeln und Positionen aufbauen, die für ihre Konten zu groß sind. Zu viel Risiko macht nervös und unfähig, Positionen durch kleine Bewegungen zu halten.
+- Profis eröffnen in Futures kleine Anfangspositionen. Läuft der Trade in ihre Richtung, pyramidisieren sie und ziehen die Stops über den Breakeven.
+- Unerfahrene kaufen zu viele Kontrakte und werden vom ersten Wackler hinausgeworfen. Die Analyse kann stimmen, und Gold kann das Ziel erreichen, aber wer zu viel Eigenkapital bindet und kaum Reserven hat, ist verloren.
+- Mit 150.000 Dollar reicht die Margin für 20 Goldkontrakte zu je 7.500 Dollar auf je 100 Unzen im Wert von 150.000 Dollar. Ein Rücksetzer von 50 Dollar je Unze löscht diese vielfache Position aus, während 100 Unzen Kasse nur 5.000 Dollar Buchverlust zeigen.
+- Mit 40.000 Dollar lassen sich an den Futures-Märkten bei Margins von 3 bis 5 Prozent etwa eine Million Dollar Ware kontrollieren. In US-Aktien erlauben dieselben 40.000 Dollar höchstens 80.000 Dollar Aktien.
+- Schreiben von Optionen braucht mindestens Hunderttausende Dollar, die meisten erfolgreichen Schreiber arbeiten mit Millionen. Zu kleine Konten warten.
+- Vom Gewinn jedes geschlossenen profitablen nackten Writes werden 10 Prozent nicht wieder eingesetzt, sondern auf das Versicherungskonto gelegt.
+- Wer mehr als drei Positionen gleichzeitig will, setzt das Risiko je Trade unter 2 Prozent. Bei 1 Prozent des Kapitals sind bis zu sechs Positionen möglich, bevor die 6 Prozent voll sind.
+- In einem großen Konto gilt weiter die 6-Prozent-Regel, aber die 2-Prozent-Regel wird auf deutlich unter 1 Prozent je Trade angezogen.
+- Ein weiterer Stop verlangt über das Eiserne Dreieck eine kleinere Stückzahl. Bei IGOI ist der Boden nahe 2 Dollar und der Kurs knapp über 3 Dollar. Das Risiko je Aktie ist hoch, die Stückzahl muss sinken.
+- Jede Aufstockung ist ein eigener Trade. Sie ist nur zulässig, wenn der Stop der bestehenden Position über dem Einstand liegt, das Risiko der neuen Position höchstens 2 Prozent beträgt und das Gesamtrisiko des Kontos unter 6 Prozent bleibt.
+- Nach einer Verlustphase steigt die Größe langsam und fällt schnell. Der Trader mit Erlaubnis bis 700 Stück, der bei 500 verlor, ging auf 100 zurück. Nach zwei profitablen Wochen mit mehr Gewinn- als Verlusttagen 200 Stück, nach weiteren zwei profitablen Wochen 300. Eine Verlustwoche setzt eine Stufe zurück. Der Schritt beträgt 100 Stück.
+- Die Stückzahl an Aktien oder Futures-Kontrakten folgt aus dem erlaubten Dollarrisiko und dem Abstand vom Einstieg zum Stop. Das ist das Iron Triangle of risk control in Kapitel 50.
+- Das Dollarrisiko eines Trades darf nie zwei Prozent des Eigenkapitals des Kontos übersteigen. Elder hält es gewöhnlich deutlich unter dieser Schwelle.
+- Ist der Trade-Apgar 7 oder höher und keine Zeile null, werden mit Einstieg, Ziel und Stop auch die Größe entschieden.
+- Beim Lernen werden kleine Größen gehandelt. Neue Trader kaufen dagegen so viele Aktien, wie sie sich leisten können, und verdoppeln auf Margin.
+- Das Ausfüllen der Risikomanagement-Zahlen gibt einen Griff auf die Trade-Größe.
 
 ## Risiken und Grenzen
 
@@ -716,6 +759,13 @@ aktualisiert: 2026-12-14
 - Unter Log-Nutzen und 2 Prozent risikolosem Zins wiegt das Marktportfolio bei Funding Ratio 0,9 minus 11,5 Prozent, bei 1 genau 0 und bei 1,5 genau 24,6 Prozent; der risikolose Anteil fällt von 94,9 über 85,1 auf 65,6 Prozent, der Liability-Hedge von 14,8 über 13,3 auf 8,9 Prozent.
 - Im Tangency-Portfolio sind die großen Long-Positionen US-Aktien mit 83,9 Prozent und EMU-Anleihen mit 138,5 Prozent; substanzielle Shorts liegen in kanadischen Aktien mit −39,2 Prozent und Schweizer Anleihen mit −77,7 Prozent.
 - Mehr als 126 Prozent des Liability-Hedge liegen in US-Anleihen.
+- Ein Konto von über 200 Millionen Dollar wurde an einem Tag ausgelöscht; die Größe allein hat den Inhaber nicht gerettet, der danach immer noch ein größeres Konto vermisste.
+- Ein durch und durch mechanischer Freund nutzt in seinem Hedgefonds drei Systeme und schichtet das ihnen zugeteilte Kapital immer wieder um. Er verschiebt Millionen Dollar von System A nach B oder C und zurück.
+- 50.000 Dollar Konto, 2 Prozent gleich 1.000 Dollar. Kauf bei 40 Dollar, Stop bei 38 Dollar, Risiko 2 Dollar je Aktie, also höchstens 500 Stück.
+- E-Mini, konservativ 500 Dollar Risiko: Short 1810, Stop 1816, 6 Punkte mal 50 Dollar gleich 300 Dollar je Kontrakt. Bei 500 Dollar Maximum ein Kontrakt, bei 1.000 Dollar drei.
+- Silber: 0,815 Dollar je Unze mal 5.000 Unzen gleich 4.075 Dollar Risiko, über dem Limit von 1.000 Dollar, voller Kontrakt verboten. Der Mini über 1.000 Unzen riskiert 815 Dollar und ist zulässig. Weizen: 10 Cent mal 5.000 Bushel gleich 500 Dollar, ein Kontrakt, bei starker Überzeugung zwei.
+- Schulbeispiel: maximal 400 Dollar Risiko, Nokia 16 Dollar, Stop 14,50 Dollar, 1,50 Dollar je Aktie, also 250 Stück, mit etwas Spielraum für Kommissionen.
+- Am ersten Monatstag wird das Kapital neu gemessen, damit die erlaubte Stückzahl mit der Leistung steigt oder fällt.
 
 ## Unterschiedliche Quellenpositionen
 

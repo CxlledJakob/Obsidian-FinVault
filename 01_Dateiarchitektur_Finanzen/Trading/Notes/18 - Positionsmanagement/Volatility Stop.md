@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/18 - Positionsmanagement/18 - Positionsmanagement|18 - Positionsmanagement]]"
 weitere_hauptthemen: []
 unterthema: "Portfolioführung"
@@ -10,16 +10,15 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-14
 ---
 
 # Volatility Stop
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Ein Volatility Stop im ATR-Kanal liegt mindestens eine Average True Range vom Einstieg entfernt.
 
 ## Kernaussagen
 
@@ -35,6 +34,10 @@ aktualisiert: 2026-10-26
 
 ## Regeln und Kriterien
 
+- Alles, was näher als eine ATR am Einstieg liegt, steht im normalen Marktrauschen und wird leicht von einer zufälligen kurzfristigen Bewegung getroffen.
+- Liegt der Stop weiter als eine ATR weg, wird er eher nur von einer echten Umkehr getroffen.
+- Die Linien bei einer, zwei und drei ATRs um den EMA dienen dem Setzen der Stops ebenso wie Einstiegen und Gewinnzielen.
+- Normale Rückläufe enden nahe minus einer ATR; ein Stop innerhalb dieser Zone sitzt im gewöhnlichen Rauschen.
 
 ## Risiken und Grenzen
 

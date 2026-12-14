@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Verlustangst
@@ -134,6 +134,30 @@ aktualisiert: 2026-12-13
 - Einen längerfristigen Trade Tick für Tick zu verfolgen signalisiert eine tiefere Angst, etwa dass die Grundidee falsch ist.
 - Mit wenig im Risiko ist Panik schwer.
 - Große Verluste, die Stimmung und Vertrauen überwältigen, werden umprogrammiert, indem dieselben Marktbedingungen bei anfangs kleiner Größe wieder gestellt werden, während Selbstkontrolle geprobt wird.
+- Märkte lösen noch größere Wellen der Angst aus, das Erlangte zu verlieren, als sie Gier auslösen; diese Gefühle trüben die Wahrnehmung der Marktwirklichkeit.
+- Nach ein paar Treffern und Margin Calls schwingen Amateure von überheblich zu ängstlich, entwickeln seltsame Ideen und kaufen, verkaufen oder meiden Trades deswegen.
+- Wer Angst, Gier oder ein Spielerhoch bemerkt, soll die Trades schließen.
+- Fühlt man sich verängstigt, arrogant oder aufgebracht, leidet das Konto sicher, auch wenn das Handelssystem brillant ist.
+- Die meisten Trader ertragen den Schmerz schwerer Verluste nicht, sterben als Trader nach dem Tiefpunkt und werden ausgespült; die wenigen Überlebenden erkennen, dass das Hauptproblem ihr Denken ist und nicht ihre Methode.
+- Nach mehreren Verlusten nacheinander ist ein Amateur oft so demoralisiert, dass er keine Order legt, selbst wenn sein System ein Kauf- oder Verkaufssignal gibt.
+- Wenn Angst einen packt, verpasst man profitable Trades; wenn Freude einen fortträgt, macht man irrationale Trades und verliert.
+- Short zu sein, während der Markt steigt und das Eigenkapital mit jedem Uptick schmilzt, kann sich wie eine Überschwemmung mit Angst anfühlen; diese Gefühle existieren nur im Inneren und haben mit dem Markt nichts zu tun.
+- Der Markt kennt einen nicht, will einem nichts Böses und lässt sich nicht beeinflussen; steuerbar ist nur das eigene Verhalten.
+- Manche treffen den Tiefpunkt nach wenigen Wochen, andere schieben ihn hinaus, indem sie Geld nachschießen; manche kehren danach furchtsam zurück, und die Furcht beeinträchtigt den Handel weiter.
+- Der Schmerz des Tiefpunkts durchstößt die Verleugnung; ohne ihn beginnen die meisten nicht, das eigene Denken zu ändern.
+- Wer sich über Gewinne freut und über Verluste deprimiert ist, ist den Bewegungen ausgeliefert und kann kein Eigenkapital ansammeln.
+- Angst ist eine viel stärkere Emotion als Gier.
+- Im Aufwärtstrend verkaufen ängstliche Bären nur teurer. Im Abwärtstrend kaufen ängstliche Bullen nur mit Abschlag.
+- Shortseller fühlen sich in steigenden Märkten gefangen, weil Gewinne zu Verlusten werden. Ihre Eile beim Decken macht die Rallye scharf und kurz.
+- Die Angst schwillt, weil die Preise nicht steuerbar sind.
+- Läuft der Preis gegen einen unerfahrenen Trader, wird er wütend, niedergeschlagen und ängstlich und wartet, was der Markt ihm antut. Unter Stress oder Bedrohung wird er zum Gruppenmitglied und ahmt vor allem den Führer nach.
+- Ein gegenläufiger Trend fühlt sich wie ein strafender Elternteil an. Dabei wird der rationale Ausstieg aus dem verlierenden Trade vermieden.
+- Verlierer fühlen sich bestraft, wenn der Preis gegen sie läuft. Gewinner fühlen sich belohnt, wenn er für sie läuft.
+- Schmelzen Gewinne der Bullen zu Verlusten, verkaufen sie in Panik zu fast jedem Preis.
+- Angst ist neben Gier das stärkste Gefühl, das Trading auslöst. Dreht ein Trade gegen neue Trader, schlägt die Emotion von Gier in Angst um; sie erstarren, während der Markt das Konto herunterschleift.
+- Ein benannter negativer Ausstieg im Journal heißt „couldn’t stand the pain“. Die Equity-Kurve genau dieser Ausstiege soll dazu führen, nie wieder ohne Stop zu handeln.
+- Eine der Regeln, die den Stress des Tradings senken, lautet, während eines offenen Trades kein Geld zu zählen.
+- Furcht ist dreimal stärker als Gier, nach einer Forschung, die Daniel Kahneman zitiert, ein mit dem Nobelpreis ausgezeichneter Verhaltensökonom.
 
 ## Funktionsweise
 

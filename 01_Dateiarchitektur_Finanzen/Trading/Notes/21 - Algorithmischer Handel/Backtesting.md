@@ -601,6 +601,15 @@ aktualisiert: 2026-12-14
 - Damit nicht die Eigenheiten einer Periode das Bild färben, wird die Portfolioanalyse über mehrere Perioden wiederholt.
 - Die Klassen müssen genug Firmen enthalten, um ein Maß an Diversifikation zu liefern; die Portfoliorendite kann gleich- oder wertgewichtet sein.
 - Das Beta eines Portfolios wird als Durchschnitt der Einzelbetas oder durch Regression der Portfoliorenditen auf die Marktrenditen einer Vorperiode geschätzt; Marktkapitalisierung oder Kurs-Buchwert können zusätzlich in die erwartete Rendite eingehen.
+- Ein mechanischer Trader entwickelt einen Satz Regeln, testet sie an historischen Daten und stellt das System dann auf Autopilot. Die Software blinkt Orders für Einstieg, Ziel und Stops, und er soll sie genau so platzieren.
+- Bevor mit einem System echtes Geld gehandelt wird, ist es zu testen, ob man es selbst entwickelt oder von einem Anbieter gekauft hat.
+- Ein Weg ist das Backtesting: die Regeln des Systems auf einen Abschnitt historischer Daten anwenden, gewöhnlich auf mehrere Jahre.
+- Der andere Weg ist das Forward-Testing: kleine Positionen mit echtem Geld handeln.
+- Ernsthafte Trader beginnen mit dem Backtesting. Sehen die Ergebnisse gut aus, wechseln sie zum Forward-Testing. Arbeitet auch das gut, erhöhen sie die Positionsgröße schrittweise.
+- Nur eine Art des Backtestings bereitet auf das Handeln vor: das manuelle Testen. Es ist langsam, zeitraubend und lässt sich nicht automatisieren, kommt der echten Entscheidung aber am nächsten.
+- Manuelles Testen heißt, die Historie einen Tag nach dem anderen durchzugehen, die Signale für den nächsten Tag gewissenhaft aufzuschreiben, dann einen Balken vorzuklicken und die neuen Signale und Trades festzuhalten.
+- Zuerst Tagespreise und Volumen für mindestens zwei Jahre laden. Bei Futures dürfen fortlaufende Kontrakte genutzt werden. Den Chart ohne Hinsehen an den Anfang springen, die Systemregeln oben ins Spreadsheet schreiben und Spalten für Daten, Preise und Signale anlegen.
+- Zwei Fenster öffnen, eines für den Wochenchart mit Indikatoren und eines für den Tageschart. Die zwei wichtigsten Tasten sind Alt und Tab, weil sie zwischen Fenstern und Programmen wechseln.
 
 ## Voraussetzungen
 
@@ -751,6 +760,9 @@ aktualisiert: 2026-12-14
 - Was auf Small Caps eine sehr gute Sharpe Ratio hat, kann auf Large Caps sehr unprofitabel werden.
 - Satz 5.1 ist eine Unterschranke von S_n gegen S* für jedes endliche n und jede Kursfolge mit den dortigen Schranken für Lage des Maximums und Krümmung, nicht nur eine asymptotische Aussage.
 - Weil S_n unter Vertauschung der Kursreihenfolge unverändert bleibt, hat der Crash von 1929 für dieses Vermögen keine schlimmeren Folgen, als wären die schlechten Tage unter die guten gemischt.
+- Beim Vorwärtsklicken ist zu klären, wie man mit Gap-Eröffnungen umgeht, wenn der Markt über das Kaufniveau springt oder beim Opening unter den Stop fällt, und was mit Limit Moves in Futures geschieht.
+- Zeigt das Ein-Balken-Testen positive Ergebnisse, beginnt man mit kleinen echten Positionen. Kommissionen von nur 1 Dollar für Kauf oder Verkauf von 100 Aktien erlauben, Indikatoren und Systeme mit winzigen Beträgen zu testen.
+- Gute Aufzeichnungen führen. Bleiben die Ergebnisse mit echtem Geld positiv, die Größe in Schritten bis zur normalen Trade-Größe erhöhen.
 
 ## Risiken und Grenzen
 
@@ -900,6 +912,14 @@ aktualisiert: 2026-12-14
 - Schlusskurse allein genügen nicht. Gebraucht werden Bid, Ask und Last, um den Gewinn einer Ausführung am Bid gegen eine Ausführung am Ask zu messen. Manchmal braucht der Backtest historische Orderbuchdaten.
 - Oft ist der einzige echte Test, die Strategie in Echtzeit laufen zu lassen, sofern man keinen äußerst ausgefeilten Simulator hat.
 - Backtesting ist im Hochfrequenzhandel nur ein kleiner Teil. Die schnelle Ausführung kann einen großen Teil der tatsächlichen Gewinne oder Verluste ausmachen.
+- Die Marktbedingungen ändern sich weiter, und mechanische Systeme kommen irgendwann aus dem Tritt und fangen an, Geld zu verlieren.
+- Der Markt ist kein mechanisches Gebilde, das den Gesetzen der Physik folgt. Er ist eine große Menge von Menschen, die nach den unvollkommenen Gesetzen der Massenpsychologie handelt.
+- Mechanische Methoden können helfen, Handelsentscheidungen müssen die Psychologie aber berücksichtigen.
+- Ein Profi mit mechanischem System überwacht die Leistung wie ein Habicht und kennt den Unterschied zwischen einem normalen Drawdown und einer Phase, in der das System aus dem Tritt ist und aufs Regal muss.
+- Ausdrucke historischer Ergebnisse sind ein Anfang, gute Zahlen dürfen aber kein falsches Sicherheitsgefühl erzeugen. Profit-Loss-Ratio, längste Gewinn- und Verlustserien, Maximum Drawdown und andere Parameter wirken objektiv, garantieren aber nicht, dass das System in der realen Welt hält.
+- Ein hübsches Testergebnis bereitet nicht darauf vor, dass das System mit echtem Geld fünf Verluste in Folge liefern kann. Das passiert ständig. Danach sieht ein eindrucksvoller Ausdruck wie ein sehr dünnes Rohr aus, an das man die Zukunft des Kontos hängt.
+- Es gibt eine Heimindustrie von Programmierern, die Systeme gegen Gebühr backtesten. Manche Trader verbringen Monate damit, Testsoftware zu lernen, weil sie ihre vermeintlich sicheren Methoden nicht offenlegen wollen.
+- Ein sauberer Ausdruck eines Systemtests hält einen nie an der rohen rechten Kante des Marktes. Das manuelle Tag-für-Tag-Testen tut das.
 
 ## Beispiele
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Selling Climax
@@ -93,6 +93,10 @@ aktualisiert: 2026-12-13
 
 - Viele bezeichnen Klimaxe aus der Sicht der eigenen Orders umgekehrt. Hier bildet der Selling Climax den Verkauf der Insider am Hoch ab, der Buying Climax ihren Kauf am Tief.
 - Ein milder Selling Climax liegt vor, wenn der Preisoszillator mäßig überverkauft und die Volumenreihe überkauft ist.
+- Elder nennt einen Boden mit sehr hohem Volumen einen Climax-Boden. Er wird fast immer bei niedrigem Volumen erneut getestet und bietet dann eine ausgezeichnete Kaufgelegenheit.
+- Ein Stoß extrem hohen Volumens zeigt, dass Massen von Verlierern aussteigen und der Trend sich seinem Ende nähert.
+- Volumenspitzen im Abwärtstrend, getrieben von Furcht, signalisieren die Umkehr eher als Volumenspitzen im Aufwärtstrend, die von Gier getrieben sind und nach einer kurzen Pause oft weiterlaufen.
+- Der Climax-Indikator von Granville ist etwas anderes: die Summe der Net-Field-Trends aller 30 Dow-Aktien, nicht der Volumen-Climax am Kurstief.
 
 ## Eigene Erkenntnisse
 

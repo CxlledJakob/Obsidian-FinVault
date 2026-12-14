@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Signaldefinition
@@ -46,6 +46,12 @@ aktualisiert: 2026-12-13
 - Katastrophenbewegungen werden fünf Zeitschritte nach Beginn identifiziert, und die Trendschätzung schließt mindestens die fünf jüngsten Beobachtungen aus.
 - Der Cuscore für das Ende sucht einen Spike in der Gegenrichtung des Katastrophenaufbaus, und ein Spike darf eine oder zwei Perioden umfassen.
 - Die lokale Steigung β̂t gleich 0,25 mal (EWMA zum Zeitpunkt t minus EWMA zum Zeitpunkt t minus 4) zeigt die Änderung ohne die Trägheit des EWMA-Cuscore, verschlechtert sich bei bescheidenem Rauschen aber erheblich.
+- Eine Analysemethode hat die Form: Wenn A geschieht, dann ist B wahrscheinlich.
+- Märkte haben viele Dimensionen; mehrere Analysemethoden sollen einen Trade bestätigen.
+- Alles zuerst an historischen Daten und danach im Markt mit echtem Geld testen.
+- Märkte ändern sich; man braucht verschiedene Werkzeuge für Bullenmärkte, Bärenmärkte und Übergangsphasen sowie eine Methode, diese Lagen zu unterscheiden.
+- Der ernsthafte technische Analyst sucht das Kräfteverhältnis von Bullen und Bären und setzt auf die stärkere Gruppe; sind beide etwa gleich stark, bleibt er draußen, bis einigermaßen klar ist, welche Seite gewinnt.
+- Jeder Preis ist ein momentaner Wertkonsens, und Preise sowie Volumen samt ihren Indikatoren spiegeln das Mengenverhalten.
 
 ## Funktionsweise
 
@@ -129,6 +135,21 @@ aktualisiert: 2026-12-13
 - Regel 2 ändert das Signal am engen Spread: nicht auflösen, sondern Long und Short umkehren, sodass immer eine Position offen ist.
 - Regel 3 definiert ein zweites Signal: eine weitere Wette auf die Schrumpfung, sobald der Spread auf 6 Dollar steigt.
 - Die Grundwette ist die Konvergenz, nachdem die Preise eines historisch ähnlichen Paares auseinandergelaufen sind.
+- Ein A-Trade ist ein selbst definiertes Setup mit hoher Wahrscheinlichkeit eines exzellenten Trades. Kerry Lovvorn 2012: Wer seinen A-Trade nicht kennt, hat im Markt nichts zu suchen. Perfekt garantiert keinen Gewinn, meint aber einen starken positiven Erwartungswert und ein Muster, das man schon gehandelt hat und das sich vertraut anfühlt.
+- Elders A-Trades sind eine Divergenz zusammen mit einem falschen Bruch, oder ein Rücksetzer zur Value Zone. Sieht er keinen A-Trade, griff er früher zu B-Trades und an sehr ruhigen Tagen zu C-Trades. Die Frage, ob dies ein A-Trade ist, steht seitdem auf dem Bildschirm. Die Zahl der Nicht-A-Trades sank, und die Equity-Kurve stieg steiler.
+- Die Kaufnote lautet (Hoch minus Kaufkurs) geteilt durch (Hoch minus Tief). Beispiel: Hoch 20 Dollar, Tief 19 Dollar, Kauf 19,25 Dollar, Note 75 Prozent. Über 50 Prozent ist sehr gut. 100 Prozent ist der tiefste Tick des Tages und nicht einzuplanen. 0 Prozent ist der höchste Tick und die Mahnung, keine ausreißenden Kurse zu jagen.
+- Die Verkaufsnote lautet (Verkaufskurs minus Tief) geteilt durch (Hoch minus Tief). Beispiel: Hoch 20 Dollar, Tief 19 Dollar, Verkauf 19,70 Dollar, Note 70 Prozent. Über 50 Prozent ist sehr gut, also die obere Hälfte der Bar. 0 Prozent ist der Verkauf am tiefsten Tick und die Mahnung, früher zu verkaufen statt zu paniken.
+- Die Tradenote lautet (Verkauf minus Kauf) geteilt durch (Kanalhoch minus Kanaltief) am Einstiegstag. Ein Kanal, der 90 bis 95 Prozent der Preise der letzten 100 Bars enthält, begrenzt die normale Bewegung. Zulässig sind Kanäle parallel zum EMA, Autoenvelope, Keltner oder ATR, solange die Wahl gleich bleibt. 30 Prozent oder mehr der Kanalhöhe sind ein A-Trade. Auf das Maximum zu schießen, ist sehr gefährlich.
+- ADSK am 10. Februar 2014: Hoch 52,49 Dollar, Tief 51,75 Dollar, oberer Kanal 53,87 Dollar, unterer 47,61 Dollar, Kauf 51,77 Dollar, Kaufnote 97 Prozent. Verkauf am Donnerstag bei Hoch 54,49 Dollar und Tief 53,39 Dollar zu 53,78 Dollar, Verkaufsnote 35 Prozent, Tradenote 32 Prozent. Unter 400 Dollar Gewinn auf 200 Stück, aber 32 Prozent des Kanals sind ein A.
+- Die bullische Divergenz ist vollständig, wenn das MACD-Histogramm nach roten Bars auf der ersten blauen Bar nach oben tickt und der Schluss über dem Bruchniveau liegt. Ein Histogrammgebiet, das null nicht nach oben kreuzt, ist ein einziger Boden.
+- System und Strategie werden gleichbedeutend benutzt. Beide meinen einen Trade-Plan. Im September 2013 waren drei Systeme aktiv, nummeriert 1, 4 und 7. Die fehlenden Nummern sind aufgegebene Strategien. Eine Idee außerhalb der drei Systeme ist kein Signal.
+- Der Scanner definiert kein Einstiegssignal. Er markiert nur, dass Teil C einer möglichen Divergenz beginnt. Einstieg, Ziel und Stop schreibt der Händler selbst, nachdem er das Vollständigkeitsniveau bestimmt hat.
+- Ein handelbares Signal der Strategie „false breakout with a divergence“ ist ein Trade-Apgar von 7 oder höher ohne eine Zeile mit null. Darunter wird die Aktie verworfen.
+- Weekly Impulse: null bei Rot, eins bei Grün, zwei bei Blau auf dem Wochenchart. Rot verbietet den Kauf, Grün ist in Ordnung und kann zu spät sein, Blau nach Rot bedeutet, die Bären Kraft verlieren, und ist eine gute Kaufzeit. Der Daily Impulse nutzt dieselben Schwellen.
+- Der Tagespreis erhält null über dem Wert, eins in der Value-Zone und zwei unter dem Wert.
+- Der False Breakout erhält null, wenn keiner vorliegt, eins, wenn er schon geschehen ist, und zwei, wenn er kurz bevorsteht.
+- Perfection erhält null, wenn keine der zwei Zeitebenen perfekt aussieht, eins, wenn nur eine, und zwei, wenn beide. Für den Einstieg muss mindestens eine Zeitebene ein perfektes Muster der Strategie zeigen.
+- Diese fünf Fragen gelten für dieses eine System. Andere Systeme brauchen einen anderen Test. Eine rote Antwort kann um den Preis ergänzt werden, ab dem sie auf Gelb oder Grün springt; erst dieses Niveau hebt den Score.
 
 ## Risiken und Grenzen
 

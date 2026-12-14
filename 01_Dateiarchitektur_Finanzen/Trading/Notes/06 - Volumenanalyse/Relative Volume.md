@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Relative Volume
@@ -36,6 +36,10 @@ aktualisiert: 2026-12-13
 - Liegt das aktuelle Volumen über oder unter diesem zeitgleichen Durchschnitt, und ob es mit der Marktrichtung zunimmt oder abnimmt, zeigt die institutionelle Teilnahme in Echtzeit.
 - Dieselbe zeitbezogene Norm lässt sich für jede Halbstunde bilden, nicht nur für die erste.
 - Das so gemessene Volumen korreliert positiv mit der Preisvolatilität und gibt ein relatives Maß dafür, ob große institutionelle Teilnehmer im Markt sind.
+- Hohes und niedriges Volumen sind relativ. Was für Amazon niedrig ist, kann für eine weniger beachtete Aktie sehr hoch sein, und was für Gold niedrig ist, ist für Platin hoch.
+- Volumina verschiedener Werte werden nur verglichen, um höher volumige Vehikel auszuwählen. Meistens wird das laufende Volumen mit dem eigenen Durchschnitt verglichen.
+- Hohes Volumen ist mindestens 25 Prozent über dem Durchschnitt der letzten zwei Wochen, niedriges Volumen mindestens 25 Prozent darunter.
+- Ist das heutige Volumen höher als das gestrige, läuft der heutige Trend wahrscheinlich weiter.
 
 ## Funktionsweise
 

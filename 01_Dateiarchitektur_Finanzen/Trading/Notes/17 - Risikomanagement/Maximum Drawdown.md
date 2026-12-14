@@ -156,6 +156,8 @@ aktualisiert: 2026-12-14
 - Auf dem Pfad des höchsten Endvermögens im Lauf über 700 Punkte treten bei 3/4-Kelly dennoch Verluste etwa von Entscheidungspunkt 610 bis 670 auf. Der größte Teil des Gewinns liegt in den letzten 100 Punkten, und die Volatilität ist bei höheren Kelly-Anteilen in der Regel größer.
 - Im Lauf mit T = 40 von Ziemba und Hausch ist das schlechteste Szenario für alle Anteile dasselbe, sodass der Vermögensverfall mit dem Kelly-Anteil zunimmt.
 - In Bicksler-Thorp Fall I hat der höchste Anteil den größten Vermögensrückfall. In Fall II wird der schlechteste Pfad beim Verschwinden des Vermögens abgebrochen, und aggressive Strategien gehen schnell bankrott.
+- Bei langfristigen Positionen ist ein Rückgang um 50 Prozent oder mehr, der den Großteil der Buchgewinne auslöscht, eine häufige Entwicklung, und wenige haben genug Überzeugung, weiterzuhalten.
+- Solche Drawdowns markieren oft das Ende von Aufwärtstrends.
 
 ## Funktionsweise
 
@@ -190,6 +192,11 @@ aktualisiert: 2026-12-14
 - Auch ohne genaue Zahlen der Autoren lässt sich der Drawdown an der Equity-Kurve schätzen.
 - Welche Tiefe und Dauer man aushält, ohne zu liquidieren und die Strategie abzuschalten, etwa 20 Prozent und drei Monate oder 10 Prozent und ein Monat, ist mit dem Backtest zu vergleichen.
 - Zwei Schwellen von 12 und 16 Prozent, mit stückweiser Näherung, haben sich empirisch als robust erwiesen; oberhalb dieser Schwellen wird die isoelastische Nutzenfunktion mit Strafen belegt.
+- Die 6-Prozent-Regel setzt die Obergrenze des monatlichen Drawdowns: die Summe aus den realisierten Verlusten des laufenden Monats und den Dollar-Risiken der offenen Trades, gemessen am Kontokapital zu Monatsbeginn.
+- Bei 50.000 Dollar am Monatsende ohne offene Positionen sind 6 Prozent 3.000 Dollar für den kommenden Monat insgesamt und 2 Prozent 1.000 Dollar je Trade.
+- Ist die Summe bei 6 Prozent, sind neue Trades bis zum Monatsende verboten, außer offene Trades laufen so günstig, dass die Stops angehoben und das offene Risiko gesenkt werden kann.
+- Ein bereits realisierter Verlust verbraucht einen Teil der 6 Prozent, auch wenn jeder einzelne offene Trade noch innerhalb der 2 Prozent liegt. Nach 2 Prozent realisiertem Verlust und 4 Prozent offenem Risiko ist ein weiterer Trade verboten.
+- Institutionelle Manager setzen je Trader einen maximal zulässigen monatlichen Drawdown. Wird er erreicht, ruht die Handelserlaubnis für den Rest des Monats.
 
 ## Risiken und Grenzen
 
@@ -244,6 +251,11 @@ aktualisiert: 2026-12-14
 - Das Verhältnis Rendite zu maximalem Drawdown ist für das integrierte System dem der Einzelbenchmarks überlegen.
 - Für DEO und PUI, jeweils 100 Prozent, Juli 1999 bis Juni 2009, betragen die Verhältnisse Rendite zu maximalem Drawdown 0,61 und 0,90; der schlechteste Monat ist −8,58 Prozent beziehungsweise −6,37 Prozent, der beste Monat 35,59 Prozent beziehungsweise 5,56 Prozent.
 - Die besten Abschnitte des kapitalisierungsgewichteten Index sind viel größer als die von DPT, die schlechtesten Abwärtsabschnitte sind bei DPT deutlich milder.
+- Apple brach 2003 unter 10 Dollar ein, und das Überleben des Unternehmens stand in Frage.
+- 2006 rallyte Apple auf 86 Dollar und fiel dann auf 51 Dollar.
+- 2008 rallyte Apple auf 202 Dollar und fiel auf 115 Dollar. Bei tausend Aktien ist das ein Drawdown von 87.000 Dollar.
+- 2009 erholte sich Apple auf 192 Dollar und fiel auf 78 Dollar, unter das vorherige Tief. Der Drawdown liegt über 50 Prozent.
+- Der Aufwärtstrend von Apple sieht im Rückblick großartig aus, führte aber durch mehrere Drawdowns, von denen einige 50 Prozent überstiegen, bevor die Aktie 2012 von ihrem Hoch als damals höchstkapitalisiertes börsennotiertes Unternehmen der Welt einbrach.
 
 ## Unterschiedliche Quellenpositionen
 

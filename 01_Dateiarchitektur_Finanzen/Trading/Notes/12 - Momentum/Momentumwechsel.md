@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Momentumwechsel
@@ -92,6 +92,10 @@ aktualisiert: 2026-12-13
 - Nach einer Momentum-Umkehr auf der kleineren Zeitebene in Richtung des Momentums der größeren Zeitebene wird der Einstiegspreis einen Tick über oder unter dem letzten abgeschlossenen Balken nachgezogen.
 - Der Einstiegspreis wird mit jedem neuen Balken angepasst, solange der Trade nicht ausgeführt ist und das Momentum der kleineren Zeitebene keine weitere Umkehr in die Gegenrichtung gemacht hat.
 - Der Trade wird nur eingegangen, wenn der Markt ein Balkhoch oder Balkentief in Handelsrichtung nimmt.
+- Jede Marktbewegung in jeder Zeitebene lässt sich mit zwei Kriterien beschreiben: Trägheit als Steigung des schnellen EMA und Kraft als Steigung des MACD-Histogramms.
+- Steigt der letzte Histogramm-Balken gegenüber dem vorigen oder ist er weniger tief, drückt die Kraft nach oben. Liegt er tiefer, drückt die Kraft nach unten. Die Lage über oder unter null ist dafür unerheblich.
+- Steigen beide Indikatoren, ist der Balken grün und bullisch. Fallen beide, ist er rot und bärisch. Laufen sie gegeneinander, ist er blau und neutral, und nichts ist verboten.
+- Besonders bedeutsam ist ein steigendes Histogramm unter null für Grün und ein fallendes Histogramm über null für Rot.
 
 ## Voraussetzungen
 
@@ -145,6 +149,10 @@ aktualisiert: 2026-12-13
 - Nulllinien-Kreuze von Oszillatoren erzeugen die meiste Zeit zu viele Whipsaws für einen praktischen Nutzen. Ausnahmen gibt es vor allem bei langfristigen Zeitrahmen. Die langfristige Historie muss zeigen, dass der Ansatz für den gewählten Titel und Zeitrahmen trägt.
 - Durchstoßen Preis und Momentum gleichzeitig ihre Trendlinien, ist das Signal gewöhnlich viel stärker.
 - Eine negative Divergenz wird zum Verkauf, wenn ein Trendbruch im Preis sie bestätigt. Eine weitere Divergenz kann sich noch bilden.
+- Ein automatisches System, das Grün kauft und Rot shortet, fing im Backtest jeden Trend, wurde in Trading-Ranges aber zersägt, weil es zwischen Grün und Rot umsprang. Das Impulse-System ist deshalb ein Zensursystem.
+- Ist der Wochen- oder der Tagesbalken rot, ist kein Kauf erlaubt. Ist einer von beiden grün, ist kein Shorten erlaubt.
+- Die besten Signale für Wendepunkte kommen vom Verschwinden von Grün oder Rot. Die beste Kaufzeit ist unmittelbar nachdem Rot verschwindet.
+- Zeigt bei einem erwarteten Boden auch nur Woche oder Tag weiter Rot, ist der Abwärtstrend in Kraft und Kaufen nicht erlaubt.
 
 ## Risiken und Grenzen
 

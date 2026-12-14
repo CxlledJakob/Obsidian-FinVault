@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-14
 ---
 
 # Ablehnung
@@ -31,6 +31,11 @@ aktualisiert: 2026-10-30
 - Ein Angebotstest mit hohem Volumen nach der Akkumulation zeigt, dass Verkäufer in großer Zahl zurückkehren und der alte Verkauf nicht absorbiert ist.
 - Der Markt ist dann nicht reif für den weiteren Anstieg, und ein neuer Versuch nach oben kann stocken oder scheitern.
 - Ein Shooting Star ist die Ablehnung höherer Preise: der Kurs wird hinaufgedrückt, findet keine Nachfrage und fällt zum Schluss nahe an den Eröffnungskurs zurück.
+- Ein Kangaroo Tail, auch Finger genannt, ist ein einzelner sehr hoher Bar zwischen zwei normalen Bars, der aus einem engen Preisgeflecht herausragt. Er zeigt, dass der Markt diesen Preis abgelehnt hat.
+- Ein nach oben zeigender Tail ist ein gescheiterter Versuch der Bullen, den Markt zu heben. Ein nach unten zeigender Tail ist ein gescheiterter Bärenangriff: die tiefen Preise zogen kein Volumen an, und die Bären zogen sich in die Range zurück.
+- Märkte suchen das Niveau mit dem höchsten Handelsvolumen. Zieht eine Rallye keine Orders an, dreht der Markt und sucht Orders tiefer. Trocknet das Volumen im Rückgang aus, sucht er Orders höher und rallyt wahrscheinlich.
+- Die Ablehnung führt gewöhnlich zu einem Swing in die Gegenrichtung. Sobald der Tail erkannt ist, wird gegen ihn gehandelt.
+- Im Zweifel, ob ein Tail vorliegt, ist anzunehmen, dass keiner vorliegt. Echte Tails sind unverkennbar.
 
 ## Funktionsweise
 
@@ -110,6 +115,7 @@ aktualisiert: 2026-10-30
 - Drei aufeinanderfolgende Shooting Stars, deren Hoch am selben Preis scheitert, zeigen Ablehnung auf diesem Niveau.
 - Steigendes Volumen auf diesen gleichen Kerzen verstärkt die Ablehnung.
 - Die letzten beiden von drei solchen Kerzen können Teil des Selling Climax sein.
+- Auf Tagescharts verpuffen diese Signale nach wenigen Tagen. In einer langfristigen bullischen Kampagne legt ein Tail nach oben Gewinnmitnahme nahe, ein Tail nach unten einen Platz zum Aufstocken der Longs.
 
 ## Risiken und Grenzen
 

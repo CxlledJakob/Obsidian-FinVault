@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Sekundärtrend
@@ -61,6 +61,8 @@ aktualisiert: 2026-12-13
 
 ## Anwendung im Trading
 
+- Das Triple Screen nennt den Lieblingszeitrahmen den Zwischenzeitrahmen. Für Trades über mehrere Tage oder Wochen sind das die Tagescharts.
+- Die zweite Leinwand sucht auf dem Tageschart die Welle gegen die wöchentliche Gezeit. Tägliche Rückgänge im Wochenaufwärtstrend sind Käufe, tägliche Rallys im Wochenabwärtstrend sind Shorts.
 
 ## Regeln und Kriterien
 
@@ -73,6 +75,8 @@ aktualisiert: 2026-12-13
 
 ## Unterschiedliche Quellenpositionen
 
+- Bei Dow dauerte der mittlere Trend mehrere Monate. Alles Kürzere war ein kleiner Trend. Der langfristige dauerte mehrere Jahre.
+- Rhea verglich den mittleren Trend mit der Welle. In Richtung der Gezeit handeln, die Wellen nutzen und die Kräuselungen ignorieren.
 
 ## Eigene Erkenntnisse
 

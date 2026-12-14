@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Geduld
@@ -203,6 +203,21 @@ aktualisiert: 2026-12-13
 - Wie ein Pokerspieler viele Blätter passt, wird gesetzt, wenn die Chancen klar günstig sind.
 - Ein gut geführtes Handelsgeschäft nimmt nicht jede denkbare Gelegenheit, sondern wartet auf die Gelegenheiten mit der höchsten Wahrscheinlichkeit.
 - Je klarer Chance und Risiko sind, desto leichter bleibt man bei Trades mit günstigen erwarteten Renditen.
+- Nicht gierig werden und nicht in den Handel stürzen; die Zeit zum Lernen nehmen, die Märkte bleiben und bieten in den Monaten und Jahren danach weitere gute Gelegenheiten.
+- Wer auf lange Sicht dabei sein will, entscheidet, auch in 20 Jahren noch Trader sein zu wollen.
+- Mehrere Verluste nacheinander sind für einen erfolgreichen Trader das Signal zur Pause und zu einem frischen Blick auf den Markt, nicht zum Weiterhandeln.
+- Sind Bullen und Bären etwa gleich stark, steht ein kluger Trader beiseite und steigt erst ein, wenn er einigermaßen sicher ist, welche Seite gewinnt.
+- Ein gewiefter Trader steigt in ruhigen Zeiten ein und nimmt Gewinne in wilden Zeiten mit; Amateure tun das Gegenteil und springen hinein, sobald die Preise laufen.
+- Klein handeln, solange man lernt oder unter Stress steht.
+- Der Vorteil des Privattraders gegen Institute ist, dass er handeln oder draußen bleiben darf, während Institute fast zu jedem Preis im Markt sein müssen.
+- Die meisten Privattrader verspielen diesen Vorteil durch Overtrading. Wer gegen die Großen bestehen will, entwickelt Geduld und legt die Gier ab.
+- Das Ziel ist, gut zu handeln, nicht oft.
+- Lernen zu handeln kostet Zeit, Geld und Arbeit. Wenige erreichen das Niveau von Profis, die davon leben können.
+- Die Marktzeit läuft viel langsamer als die eigene. Chartmuster können vorhersagend sein, die erwarteten Wenden kommen aber meist deutlich später als gedacht.
+- Die relative Langsamkeit der Menge trifft auch erfahrene Trader: sie erkennen Umkehren von weitem und steigen zu früh ein.
+- Erfahrene kaufen oft, bevor der Markt den Boden fertig gezeichnet hat, oder gehen short, lange bevor das Top vollendet ist, und verlieren Geld in Trends, die zu langsam drehen.
+- Anfänger kommen typischerweise zu spät. Bis sie einen Trend oder eine Umkehr erkennen, läuft die Bewegung schon so lange, dass sie das meiste oder alles verpassen, und sie jagen alten Trends hinterher.
+- Investieren verlangt feste Überzeugung und einen großen Vorrat an Geduld, um die unvermeidlichen Rücksetzer und seitlichen Phasen auszuhalten. Diese Anforderungen machen erfolgreiches Investieren extrem schwer.
 
 ## Funktionsweise
 
@@ -283,6 +298,9 @@ aktualisiert: 2026-12-13
 - Kauf nur, wenn der NYSE TICK negativ war und die letzten X Preisbalken abwärts zeigen; Verkauf nur, wenn der TICK positiv war und die jüngsten X Balken aufwärts zeigen.
 - Gelegentlich wird dadurch ein Trade verpasst; die zusätzlichen Ticks auf den Trades, die genommen werden, wiegen das mehr als auf.
 - Beim Aufstocken wird auf normale Rücksetzer gegen die Position gewartet, um auf günstigen Niveaus zuzukaufen, statt einem Markt hinterherzulaufen, der gerade in die eigene Richtung läuft.
+- Beim ersten frühen Umkehrsignal noch nicht einsteigen. Ein besseres Signal kommt oft später, besonders an Markttops, die länger brauchen als Böden.
+- Eine kleinere Position ist leichter zu halten, während die Umkehr sich Zeit lässt.
+- Mehrere Zeitrahmen zu nutzen ist der Kern des Triple Screen.
 
 ## Risiken und Grenzen
 

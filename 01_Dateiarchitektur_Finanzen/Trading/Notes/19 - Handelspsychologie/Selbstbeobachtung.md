@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Selbstbeobachtung
@@ -156,6 +156,23 @@ aktualisiert: 2026-12-13
 - Auch intuitiver, diskretionärer Handel profitiert von dieser Analytik; Intuition ist das Ergebnis impliziten Lernens nach langem Beobachten von Mustern.
 - Man ist das eigene Handelssystem; die Aufgabe ist, zu wissen, wie es arbeitet, seine Schwächen zu meiden und seine Stärken zu maximieren.
 - Für Hochfrequenzhändler ist es unmöglich, die Trades von Hand in ein Log einzutragen; die Software erfasst Futures-Trades und erzeugt die Kennzahlen.
+- Ein erfolgreicher Trader ist Realist: er kennt seine Fähigkeiten und Grenzen, sieht, was am Markt geschieht, analysiert ohne Abkürzungen, beobachtet sich selbst und macht realistische Pläne.
+- Ein professioneller Trader kann sich keine Illusionen leisten.
+- Man muss die eigenen Gefühle beim Handeln prüfen, damit die Entscheidungen tragfähig bleiben.
+- In der frühen Karriere kann die Selbstanalyse ebenso viel Energie verlangen wie die Marktanalyse.
+- Ein Tagebuch mit den Gründen für jeden Ein- und Ausstieg macht wiederkehrende Muster von Erfolg und Misserfolg sichtbar.
+- Verluste nicht auf Pech oder auf andere schieben; die Ursache des Scheiterns in sich selbst zu suchen, schmerzt, ist aber nötig, um die Verantwortung für die Ergebnisse zu übernehmen.
+- Die meisten Menschen machen jahrzehntelang dieselben Fehler; wer die eigene Neigung zur Selbstsabotage nicht kennt, klammert sich an selbstschädigende Muster.
+- Wer nicht aus der Vergangenheit lernt, ist verurteilt, sie zu wiederholen.
+- Universelle Fantasien verzerren die Wirklichkeit und stehen dem Erfolg im Weg; sie müssen erkannt und abgelegt werden.
+- Die Wahrheit über Selbsttäuschung steht in den Handelstagebüchern und Equity-Kurven.
+- Elder wurde überzeugt, dass die meisten Lebensniederlagen Selbstsabotage sind, getragen von einem unbewussten Wunsch zu scheitern, und dass Scheitern heilbar ist.
+- Die meisten Trader kennen ihre irrationalen Motive nicht. Rational ist der Wunsch nach hoher Kapitalrendite, irrational sind Glücksspiel und die Suche nach Aufregung.
+- Man muss die Veränderung des eigenen mentalen Zustands im Trade bemerken.
+- Die Unabhängigkeit ist verloren, wenn Preise starr verfolgt werden, Hochgefühl oder Niedergeschlagenheit der Kursrichtung folgen, verlierende Positionen impulsiv aufgestockt oder gedreht werden, oder Gurus mehr gelten als der eigene Plan.
+- Tagebucheinträge dienen als extra-craniales Gedächtnis, als Werkzeug, um die Struktur des Erfolgs aufzubauen. Das Gedächtnis ist der Grundstein, aus Erfolgen und noch mehr aus Fehlschlägen zu lernen.
+- Die meisten vergessen vergangene Trades schnell. Das Journal zwingt zur Rückkehr, wenn die Entscheidungen von der rechten Chartkante in die Mitte des Charts gewandert sind.
+- Kurz nach dem Beginn der Nachschauen zwei Monate später wurden zwei eigene Probleme sichtbar: die Stops waren etwas zu eng, und ein leicht höherer Risikobetrag verringerte die Whipsaws deutlich; kurzfristige Swings waren oft gut, größere Trends daraus wurden oft verpasst. Dieses Wissen wurde genutzt, um die Methoden anzupassen.
 
 ## Funktionsweise
 
@@ -175,6 +192,17 @@ aktualisiert: 2026-12-13
 - Die schlimmsten Handelsentscheidungen erkennt man an der Reaktion, wie man das habe tun können. Dieses Erstaunen ist ein Zeichen, dass man nicht im richtigen Mindset war und der Geist entführt worden war. Sie müssen nicht die größten Verlusttrades sein. Es können verpasste goldene Gelegenheiten sein.
 - Die psychologische Autopsie stellt die Gedanken und Gefühle wieder her, die zur fehlerhaften Entscheidung führten: was man damals dachte, fühlte und mit der Entscheidung vermeiden oder erreichen wollte. Die gemeinsamen Gedanken und Gefühle dieser Episoden zeigen die damals aktivierten Schemas. Angst und Überkonfidenz während der Trades sind Hinweise auf die automatischen Gedanken.
 - Automatische Gedanken übernehmen den Geist. Die Motivation, fehlerhafte Schemas zu ändern, kommt aus dem Gewahrsein des Schmerzes, den sie in allen Lebensbereichen zufügen, und aus dem Entsetzen, die Kontrolle über Geist und Verhalten zu verlieren.
+- Jeden Morgen nach den Hausaufgaben bewertet Elder in etwa 30 Sekunden seine Handelsbereitschaft. Die fünf Fragen betreffen den Körper, das Ergebnis von gestern, ob der Plan gemacht wurde, die Stimmung und wie voll der Tag ist. Jede Antwort ist nur ja, nein oder mittel.
+- Stimmung, Gesundheit und Zeitdruck verändern die Fähigkeit zu handeln. Mit Zahnschmerzen gehört der Anruf dem Zahnarzt, nicht dem Broker. Geist, Stimmung und Persönlichkeit sind wesentliche Bestandteile des Tradings.
+- Vier Punkte oder weniger bedeuten, heute nicht zu handeln. Fünf oder sechs bedeuten große Vorsicht. Sieben oder acht geben grünes Licht. Neun oder zehn warnen wieder, weil bei so viel Perfektion jede Änderung zum Schlechteren geht und jüngerer Erfolg nicht in den Kopf steigen darf.
+- Eine einzelne Null warnt ebenfalls. Fehlende Planung oder ein sehr voller Kalender sind ein Grund, beiseite zu stehen oder nur Ausstiege zu legen.
+- Die Erwartungszeile prüft die eigene Marktmeinung: Vorher wird aufgeschrieben, ob der S&P über oder unter der Eröffnung schließen soll. Am nächsten Tag färbt sich das Feld grün oder rot, je nach Treffer.
+- Nach jedem abgeschlossenen Trade gibt der Markt drei Noten: Einstieg, Ausstieg und den Trade insgesamt. Benotung zeigt Stärken und Schwächen, damit das Gute verstärkt und das Schwache korrigiert wird. Der Geldbetrag allein ist ein schlechtes Maß für den einzelnen Trade.
+- Wer seine Aufzeichnungen immer wieder liest und über vergangene Fehler nachdenkt, wiederholt sie wahrscheinlich nicht. Die Aufzeichnung macht einen zum eigenen Lehrer.
+- Ein Selbsttest muss kurz und spezifisch sein. Elder hat Erins Test an seine Persönlichkeit angepasst. Wer den Test übernimmt, ändert die Fragen auf das, was für ihn am wichtigsten ist.
+- Jeden Trade ein oder zwei Monate nach dem Ausstieg wieder anzusehen, gehört zu den besten Lernerfahrungen. Was an der rechten Kante vage war, wird in der Chartmitte glasklar; ein Nachtrags-Chart zwingt, die eigenen Entscheidungen neu zu bewerten.
+- Strategische Entscheidungen fallen auf den Wochencharts, taktische auf den Tagescharts. Die Tagescharts zeigen fünf bis sechs Monate. Einmal im Monat werden ein paar Stunden auf die Trades verwendet, die zwei Monate zuvor geschlossen wurden: Ende März oder Anfang April zum Beispiel alle Schließungen aus dem Januar, mit aktuellen Charts, Pfeilen an Einstieg und Ausstieg und einem Kommentar zu jedem Trade.
+- Zwei Monate nach dem Ausstieg wird ein Follow-up-Chart angelegt, Einstieg und Ausstieg werden mit Pfeilen markiert, und ein Kommentar hält fest, wie der Trade im Rückblick aussieht. Das ist der beste Weg zu lernen, was richtig oder falsch war.
 
 ## Voraussetzungen
 
@@ -250,6 +278,9 @@ aktualisiert: 2026-12-13
 - Kommen die schlimmsten Trades scheinbar aus dem Nichts, werden über längere Zeit körperliche, situative, emotionale, Beziehungs- und Handelsfaktoren katalogisiert.
 - Tägliches Befinden, Wachheit, Energie und Gesundheitsgefühl werden gegen die Tagesergebnisse gehalten.
 - Nach vorn gelehnt zu sitzen und Spannung in der Stirn sind für den Autor Zeichen, dass Handel oder Markt nicht im Reinen sind.
+- Wer das bemerkt, soll zur eigenen Fassung zurückkehren. Gelingt das nicht, werden die Trades geschlossen.
+- Wer Geld verdienen will, beobachtet, wie der eigene Kopf arbeitet, und vermeidet das Abgleiten in Gier oder Angst.
+- Der Bias-Test stellt den Chart auf den Kopf. Sieht die Kaufidee danach immer noch nach Kauf aus, ist der bullische Bias zu bearbeiten. Sehen beide Orientierungen nach Verkauf aus, ist der bärische Bias zu entfernen.
 
 ## Risiken und Grenzen
 
@@ -262,6 +293,9 @@ aktualisiert: 2026-12-13
 - Brian Shannon prüft vor dem Kapitaleinsatz, wie er sich fühlt, um Schwäche zu erkennen, bevor sie sich in größeren als den üblichen Verlusten zeigt.
 - Corey Rosenbloom sieht am Tagesende ohne den Druck des Echtzeithandels Muster, die er verpasst hat, und vergleicht seine Fills mit der gesamten möglichen Bewegung.
 - Steenbarger: wenn die Arbeit gelingt, drückt sie aus, wer man ist. Die jüngeren Zeiten identifizieren, in denen man im Markt am glücklichsten und erfülltesten war, und fragen, was sie besonders machte und wie diese Elemente regelmäßiger in den Handel kommen.
+- Bei Ariely sagte die Gruppe, die mit Spickzettel besser abgeschnitten hatte, höhere Ergebnisse für den nächsten Test ohne Hilfe voraus und wollte glauben, sie sei sehr klug, obwohl diese falsche Vorhersage Geld kostete.
+- Die bestätigte Nachschau eines Shorts mit der Strategie „fading an extreme“ und der Ausstiegstaktik „started turning“ lieferte die Lehre, beim nächsten gleichen Muster einzusteigen.
+- Die Nachschau eines Kaufs mit der Strategie „pullback to value“, der am Folgetag mit kleinem Gewinn geschlossen wurde, lieferte die Lehre, geschlossene Trades noch etwa eine Woche zu beobachten und bereit zu sein, wieder einzusteigen oder umzukehren.
 
 ## Unterschiedliche Quellenpositionen
 

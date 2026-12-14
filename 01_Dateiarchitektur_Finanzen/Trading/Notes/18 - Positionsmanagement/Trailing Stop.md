@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-14
 ---
 
 # Trailing Stop
@@ -60,6 +60,22 @@ aktualisiert: 2026-10-30
 - Nach der bärischen Umkehr der niedrigeren Zeitebene, die auf die überkaufte höhere Zeitebene folgt, liegt der Trailing Stop einen Tick unter dem Ein-Bar-Tief und sehr nah am Markt, weil diese Lage oft mit einem Hoch der höheren Zeitebene zusammenfällt.
 - Die zweite Unit kann vorher auf Breakeven stehen und erst nach der nötigen Abschnittsstruktur enger nachgezogen werden.
 - Eine vollständig objektive Ausstiegsstrategie zieht den Stop nach einer Momentum-Umkehr am One-Bar-High oder One-Bar-Low nach.
+- Solange der Buy-Stop nicht ausgelöst wird, wird er jeden Tag auf einen Tick über den letzten Kursbalken gesenkt, bis der Einstieg erfolgt oder der Wochenindikator das Kaufsignal aufhebt.
+- Solange die Rally bei einem geplanten Short weiterläuft, wird die Verkaufsorder täglich angehoben.
+- Die nachgezogene Sell-Stop-Technik soll einen Intraday-Abwärtsausbruch aus einem Tagesaufwärtstrend in Richtung eines Wochenabwärtstrends fangen.
+- Ein ATR-Stop kann bei jedem neuen Bar als Trailing Stop nachgezogen werden und bleibt außerhalb des Marktrauschens. Zwei ATR sind sicherer als eine.
+- Der 2-ATR-Trail unter den Hochs des S&P 500 nach einem Spike Bounce ist ein Close-only-Stop. Intraday-Kreuzungen lösen ihn nicht aus. Der Markt muss darunter schließen.
+- Ein Vorteil nachgezogener Stops ist, dass sie den gefährdeten Geldbetrag allmählich senken. Läuft der Trade, wird unter der Regel des verfügbaren Risikos Platz für neue Trades frei.
+- Bevor der Trade eröffnet wird, steht fest, ab welchem Buchgewinn der Stop nachgezogen wird. Bei einem Ziel von etwa 1.000 Dollar kann ab 300 Dollar der Stop auf Einstand gehen. Danach kann ein Drittel des offenen Gewinns geschützt werden: Bei 600 Dollar Buchgewinn sichert der Stop 200 Dollar.
+- Diese Prozentsätze sind nicht fest. Sie hängen vom Vertrauen in den Trade und von der Risikotoleranz ab.
+- Läuft der Trade, schrumpft der verbleibende mögliche Gewinn, und der Abstand zum Stop wächst. Das Chance-Risiko-Verhältnis verschlechtert sich. Einen Teil des Buchgewinns zu schützen hält das Verhältnis gleichmäßiger.
+- Ein offener Trade mit einem anständigen Buchgewinn darf nicht in einen Verlust umschlagen.
+- Der Stop wird nur in Richtung des eigenen Trades verschoben. Einen Stop zu senken, um einem stockenden oder ins Minus rutschenden Trade mehr Raum zu geben, ist verboten.
+- Bevor der Trade liegt, wird geplant, ab welchem Buchgewinn der Schutz beginnt. Bei einem Ziel von etwa 1.000 Dollar kann ab 300 Dollar der Stop auf Einstand gehen. Danach kann ein Drittel des offenen Gewinns geschützt werden: Bei 600 Dollar Buchgewinn wird der Stop so weit nachgezogen, dass 200 Dollar gesichert sind.
+- Die Prozentsätze sind nicht fest und hängen von Vertrauen und Risikotoleranz ab. Läuft der Trade, schrumpft der verbleibende mögliche Gewinn, und der Abstand zum Stop wächst. Den Buchgewinn teilweise zu schützen, hält das Chance-Risiko-Verhältnis gleichmäßiger.
+- Ein anständiger Buchgewinn darf nicht in einen Verlust umschlagen. Wurde der Stop nicht rechtzeitig angehoben, ist die zulässige Antwort ein kleiner Verlust sofort oder weiteres Halten, nicht ein tieferer Stop.
+- Nach dem kleinen Ausstieg wird die Aktie weiter beobachtet. Profis setzen oft mehrere kurze Stiche, bevor der Trade in ihre Richtung läuft. Kommissionen sind billig, Hartnäckigkeit zahlt sich aus.
+- Der katastrophale Hard Stop bleibt liegen, auch wenn der engere Soft Stop im Kopf nachgezogen wird. Er ist die letzte Grenze, die nicht erwartet wird, und steht GTC.
 
 ## Risiken und Grenzen
 

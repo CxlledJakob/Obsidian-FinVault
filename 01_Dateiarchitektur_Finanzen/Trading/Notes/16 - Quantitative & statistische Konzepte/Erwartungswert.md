@@ -1002,6 +1002,13 @@ aktualisiert: 2026-12-14
 - Bei Auszahlung b je Einheit ist g(f) = p log(1 + b f) + q log(1 − f).
 - Daniel Bernoulli löste das St.-Petersburg-Paradox mit log x; jede nach oben unbeschränkte Nutzenfunktion, auch der Logarithmus, hat eine abgewandelte Form des Paradoxons.
 - Im Sporttest lag die typische Erwartung bei etwa 6 Prozent.
+- Jeder Trade hat entweder einen positiven Erwartungswert, den Vorteil des Spielers, oder einen negativen, den Vorteil der Bank, je nachdem, wer die besseren Chancen hat.
+- Beim Münzwurf zwischen zwei Personen hat niemand einen Vorteil, jeder hat 50 Prozent Chance. Nimmt ein Kasino 5 Prozent aus jedem Topf, gewinnt man nur 95 Cent je verlorenem Dollar. Dieser Hausvorteil erzeugt einen negativen mathematischen Erwartungswert.
+- Kein Geldmanagement schlägt einen negativen Erwartungswert über die Zeit. Gewinnen lässt sich nur mit positivem Erwartungswert aus einem vernünftigen System. Geldmanagement nutzt ein gutes System aus und rettet kein schlechtes.
+- Der Vorteil im Trading kommt aus Systemen, die über eine Zeitspanne nach Slippage und Kommissionen mehr Gewinn als Verlust liefern. Handeln nach Bauchgefühl führt zu Verlusten.
+- Marktanalyse beruht weitgehend auf Wahrscheinlichkeiten und kennt kaum eiserne Gewissheiten. Die Logik, aus den Signalen A und B folge sicher das Ergebnis C, hält in den Märkten nicht.
+- Ralph Vince: Solange die Münze in der Luft ist, lässt sich Kopf oder Zahl nicht sicher sagen. Über viele Würfe ist der Ausgang dennoch vernünftig vorhersagbar.
+- Unfähigkeit, die Grundbegriffe der Wahrscheinlichkeit zu zählen, ist für Trader eine tödliche Schwäche. Wer aus 50 Prozent Regen am Samstag und 50 Prozent am Sonntag auf ein sicher verregnetes Wochenende schließt, versteht die Wahrscheinlichkeit nicht.
 
 ## Funktionsweise
 

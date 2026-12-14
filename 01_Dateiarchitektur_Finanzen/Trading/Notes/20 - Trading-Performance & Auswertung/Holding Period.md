@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Holding Period
@@ -182,6 +182,13 @@ aktualisiert: 2026-12-13
 - David Adler misst die durchschnittliche Zeit bis zum Punkt maximaler Hitze, getrennt für Gewinn- und Verlusttrades; der Vergleich soll Regeln liefern, wie lange Positionen zu halten sind.
 - Je Markt erfasst er die durchschnittliche Zeit, die in Verlusttrades verbracht wird.
 - Die Kennzahlen zur Haltedauer gehören zu denen, die auf die Gruppe der Gewinner und die Gruppe der Verlierer getrennt angewendet werden.
+- Ein ernsthafter Trader plant die erwartete Dauer jedes Trades. Verschiedene Zeitrahmen bieten verschiedene Chancen und tragen verschiedene Risiken.
+- Langfristiges Trading oder Investieren misst die erwartete Haltedauer in Monaten, manchmal in Jahren.
+- Der Vorteil der langen Haltedauer ist wenig tägliche Aufmerksamkeit und die Möglichkeit spektakulärer Gewinne. Der Nachteil ist, dass Drawdowns unerträglich schwer werden können.
+- Swing-Trading misst die erwartete Dauer in Tagen, manchmal in Wochen.
+- Die Vorteile des Swing-Tradings sind ein Reichtum an Gelegenheiten und eine ziemlich enge Risikokontrolle. Der Nachteil ist, dass große Trends verpasst werden.
+- Daytrading misst die erwartete Dauer in Minuten, selten in Stunden.
+- Die Vorteile des Daytradings sind sehr viele Gelegenheiten und kein Übernachtrisiko. Die Nachteile sind, dass es sofortige Reflexe verlangt und Transaktionskosten ein Faktor werden.
 
 ## Funktionsweise
 
@@ -221,6 +228,7 @@ aktualisiert: 2026-12-13
 - Auch bei durchschnittlich einem Monat Haltedauer schwankt der Monatsgewinn stark, außer das Portfolio hält Hunderte verschiedene Aktien, was aus dieser Staffelung folgen kann; monatliches Einkommen ist dann nicht verlässlich.
 - Handelt eine Strategie nur wenige Male im Jahr, wird ihre Sharpe Ratio kaum hoch sein. Sie kann Teil eines Mehrstrategien-Geschäfts sein und scheidet als Hauptgewinnzentrum aus.
 - Eine Mean-Reversal-Position über die Haltedauer oder eine Gewinnobergrenze zu schließen ist deutlich sinnvoller als über einen Stop-Loss, weil der Stop oft den schlechtesten Zeitpunkt trifft. Ausnahme ist ein plötzlicher Wechsel in ein Momentum-Regime wegen jüngster Nachrichten.
+- Wer in mehr als einem Zeitrahmen arbeitet, sollte diese Trades in verschiedenen Konten führen, um die Leistung je Zeitrahmen zu bewerten.
 
 ## Risiken und Grenzen
 
@@ -250,6 +258,8 @@ aktualisiert: 2026-12-13
 - Bei Wachstumsaktien sind die Dividenden in der nahen Haltedauer oft vernachlässigbar oder null. Die Rendite entsteht aus der Kurssteigerung bis zum Endkurs, und dieser Endkurs hängt am Dividendenstrom nach dem Horizont.
 - Der CEA-Käufer vom Ende 2014 bis 2019 erwartet bei Kauf zu 138 Dollar und Endkurs 199,40 Dollar eine zusammengesetzte Jahresrendite von 12 Prozent.
 - Die beste Equity-Kurve nutzt ein Optimierungsfenster von 50 Tagen: 37,93 Prozent Brutto-Gesamtrendite über sechs Monate bei 89 Roundtrips, gegen 15,77 Prozent Buy-and-hold auf GS mit 14 Prozent Drawdown. Die beste einzelne Routine, Haltedauer 10 Tage auf der 1-Prozent-Regel, kam auf 18,55 Prozent brutto. Die Länge des Fensters selbst wäre optimierbar gewesen und wurde ausgelassen.
+- Bei SpikeTrade.com dauern die meisten Trades wenige Tage. Manche Mitglieder halten Wochen und sogar Monate, andere springen innerhalb von Stunden hinein und heraus.
+- Daytrading heißt, Trades innerhalb einer einzigen Marktsession zu eröffnen und zu schließen.
 
 ## Unterschiedliche Quellenpositionen
 

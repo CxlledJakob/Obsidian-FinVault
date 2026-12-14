@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-01
+aktualisiert: 2026-12-14
 ---
 
 # Stop Hunt
@@ -38,6 +38,12 @@ aktualisiert: 2026-11-01
 - High-Frequency-Händler können großen Verkaufsdruck künstlich erzeugen, indem sie große Verkaufsorders legen, sobald der Preis nah genug an der Unterstützung ist, um den nächsten Tick nach unten zu treiben.
 - Sobald die Stops ausgelöst sind und Abwärtsmomentum läuft, decken sie die Short-Position mit schnellem Gewinn.
 - Beim Opening Gap können Stop-Orders auf verschiedenen Preisen bei der Eröffnung zugleich ausgelöst werden, und eine Kaskade trifft auch weiter vom Open entfernte Stops.
+- Ein auffälliges jüngeres Tief zieht Stops knapp darunter an. Die meisten legen sie dorthin und erzeugen ein zielreiches Feld für das Abholen der Stops.
+- Der Markt sinkt auffällig oft schnell zu diesen offensichtlichen Tiefs zurück, löst die Stops aus und startet danach eine neue Rallye. Für dieses Abholen der Stops wird keine bestimmte Schuld zugewiesen.
+- Stops gehören auf nicht offensichtliche Niveaus, entweder näher am Markt oder tiefer unter dem auffälligen Tief. Näher senkt das Dollar-Risiko und erhöht das Whipsaw-Risiko. Tiefer übersteht manche Fehlausbrüche und kostet mehr, wenn er getroffen wird.
+- Nic's Stop, nach Nic Grove, liegt nicht am tiefsten Tief, sondern am zweittiefsten. Rutscht der Markt zum zweittiefsten Tief, läuft er mit hoher Sicherheit weiter zum Haupttief, an dem sich die Masse der Stops sammelt. Der Ausstieg erfolgt mit kleinerem Verlust und geringerem Slippage.
+- Dieselbe Logik gilt für Shorts: nicht einen Tick über dem höchsten Hoch, sondern auf dem zweithöchsten Hoch.
+- Runde Zahlen ziehen die Menge an. Kauf bei 80 Dollar, Stop nicht bei 78, sondern bei 77,94 Dollar. Daytrade-Einstieg bei 25,60 Dollar, Stop nicht bei 25,25 Dollar, sondern bei 25,22 Dollar oder noch etwas weiter weg. Die Menge soll den ersten Treffer nehmen.
 
 ## Funktionsweise
 
@@ -70,6 +76,8 @@ aktualisiert: 2026-11-01
 
 ## Beispiele
 
+- KO-Tiefs: A 37,10 Dollar, B 37,05 Dollar, C 36,89 Dollar, D 37,14 Dollar. Die Menge legt Stops unter 36,89 Dollar. Nic's Stop geht auf 37,04 Dollar, einen Cent unter das zweittiefste Tief von Bar B.
+- ISRG-Hochs: A 447,50 Dollar, B 444,99 Dollar, C 447,75 Dollar, D 442,03 Dollar. Die Menge liegt über 447,75 Dollar. Nic's Stop geht auf 445,05 Dollar, wenige Cent über das zweithöchste Hoch von Bar B.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Marktbreite
@@ -20,6 +20,9 @@ aktualisiert: 2026-12-13
 
 - Marktbreite ist die Spanne oder Differenz zwischen der Zahl steigender und der Zahl fallender Aktien an einem Tag, einer Woche oder einem anderen festgelegten Intervall.
 - Breite ist auf vielerlei Weise gemessen worden; eine wissenschaftliche Übersicht gibt Harlow.
+- Der New-High-New-Low-Index verfolgt die Marktführer, indem er die Zahl der New Lows von der Zahl der New Highs abzieht: NH-NL gleich New Highs minus New Lows.
+- Aktien, die an einem Tag das höchste Niveau des Jahres erreichen, führen in der Stärke. Aktien, die am selben Tag auf den tiefsten Stand des Jahres fallen, führen in der Schwäche.
+- Nach Elders Erfahrung ist der NH-NL der beste führende Indikator des Aktienmarkts.
 
 ## Kernaussagen
 
@@ -66,6 +69,13 @@ aktualisiert: 2026-12-13
 - Schwache gegen starke Aufwärtstage lassen sich unter anderem am täglichen Advance/Decline-Verhältnis festmachen, bevor die steigenden Tage nach Marktstärke sortiert werden.
 - Eine zweite Kontextvariable ist, ob neue 52-Wochen-Hochs die neuen 52-Wochen-Tiefs übertreffen oder umgekehrt; danach lässt sich sortieren, wie der Markt sich in den beiden Lagen verhält.
 - Zu viele solcher Breitenbedingungen zugleich erzeugen eine sehr kleine Stichprobe; unter 20 passenden Anlässen wird die Verallgemeinerung schwer.
+- Allgemeine Marktindikatoren analysieren den ganzen Markt und nicht eine einzelne Aktie. Allgemeine Markttrends sind für bis zur Hälfte der Bewegung einzelner Aktien verantwortlich.
+- Vertrauen verdienen nur Indikatoren, die man an den eigenen Marktdaten getestet hat.
+- Steigt der NH-NL über seine Mittellinie, dominiert die bullische Führung. Fällt er darunter, hat die bärische Führung das Sagen.
+- Rallyt der Markt auf ein neues Hoch und steigt der NH-NL auf einen neuen Gipfel, wächst die bullische Führung und der Aufwärtstrend setzt sich wahrscheinlich fort.
+- Bärische Verschlechterungsmuster des NH-NL warnen vor kommenden Rückgängen, weil die Führung sich nach hinten verlagert, bevor die Breite zurückweicht.
+- Rückgänge enden und Rallys beginnen, wenn der NH-NL aus dem negativen in das positive Gebiet dreht. Diese Signale arbeiten besonders gut, wenn der S&P überverkauft ist, also nahe seiner unteren Kanallinie.
+- Handelsbotschaften sind besonders stark, wenn unabhängige Signale einander bestätigen.
 
 ## Funktionsweise
 
@@ -75,6 +85,16 @@ aktualisiert: 2026-12-13
 - Eine zweite Breite ist das Net Volume Ratio aus Upside- und Downside-Volumen; die getrennte Betrachtung wird Lyman M. Lowry 1938 zugeschrieben.
 - Eine dritte, längerfristige Breite ist das Cumulative New Highs-Lows Ratio: neue 52-Wochen-Hochs minus neue 52-Wochen-Tiefs, geteilt durch die Zahl der an dem Tag gehandelten Titel, algebraisch kumuliert.
 - An einem Rückblick von 52 Wochen ist nichts besonders Bedeutsames; es ist nur die am weitesten verfügbare Statistik für neue Hochs und neue Tiefs.
+- Liegen mehr New Highs als New Lows vor, ist der NH-NL positiv und wird über der Mittellinie gezeichnet. Liegen mehr New Lows vor, ist er negativ und liegt unter der Mittellinie. Sind beide Zahlen gleich, ist er null.
+- Gezeichnet wird er gewöhnlich als Linie mit einer waagerechten Referenz bei null, unter dem Tageschart des S&P 500.
+- Der NH-NL reicht weiter als der S&P 500: er umfasst NYSE, AMEX und NASDAQ und schließt nur ETFs, Unit Investment Trusts, Closed-End-Fonds, Warrant-Aktien und Vorzugsrechte aus. Der S&P-Chart dient nur dem Vergleich.
+- Außerhalb der USA, wo diese Zahlen nicht gemeldet werden, ist täglich die Datenbank aller Aktien des Landes nach dem höchsten Hoch und dem tiefsten Tief des Jahres zu scannen und dieselbe Formel anzuwenden.
+- Elder nimmt die Daten von www.barchart.com. Manche Dienste sind zu eng und zählen nur NYSE-Aktien, andere zu weit und zählen alles einschließlich Zins-ETFs.
+- Die Advance-Decline-Linie addiert jeden Tag die Zahl der Aktien, die höher schlossen, und zieht die Zahl der Aktien ab, die tiefer schlossen. Unveränderte Aktien werden ignoriert. Jeder Tageswert wird zur bisherigen Summe addiert.
+- Beispiel: von 4.000 gehandelten Aktien steigen 2.600, fallen 900 und bleiben 500 unverändert. Advance/Decline ist plus 1.700.
+- Zu beobachten sind neue Gipfel und Täler der A/D-Linie, nicht ihre absoluten Stände, die vom Startdatum abhängen.
+- Kaum jemand nutzt heute noch den TRIN, der im ursprünglichen Trading for a Living ein eigenes Kapitel hatte, und nur sehr wenige verfolgen den TICK.
+- Der Most Active Stocks Indicator ist eine Advance-Decline-Linie der 15 aktivsten Aktien der New York Stock Exchange und war ein Big-Money-Indikator. Heute nutzt ihn kaum noch jemand.
 
 ## Voraussetzungen
 
@@ -86,9 +106,24 @@ aktualisiert: 2026-12-13
 - Ein Diffusionsindikator aus Divergenzregeln wäre der Nettoanteil der Divergenzregeln, die long oder short sind.
 - In einem Voting-Schema würde eine Long-Position gehalten, wenn mehr als 50 Prozent der Divergenzindikatoren im Zustand +1 sind, andernfalls eine Short-Position.
 - Bei einem Fractional-Position-Schema würde eine anteilige Long- oder Short-Position gehalten und angepasst, sobald sich der Nettoanteil von long zu short ändert.
+- Weil einzelne Aktien weitgehend von breiten Markttrends abhängen, kann der NH-NL entscheiden, wann die eigenen Aktien zu kaufen oder zu verkaufen sind. Außerdem lassen sich damit Vehikel handeln, die den breiten Markt abbilden, etwa die S&P-E-Mini-Futures.
 
 ## Regeln und Kriterien
 
+- Trader müssen drei Aspekte des NH-NL beachten: seine Lage über oder unter der Mittellinie, seinen Trend und Divergenzen zwischen seinen Mustern und den Preisen.
+- Über der Mittellinie sind mehr Führer bullisch als bärisch, und es ist besser, von der Long-Seite zu handeln. Darunter ist die bärische Führung stärker, und es ist besser, von der Short-Seite zu handeln. In Bullenmärkten kann er monatelang darüber, in Bärenmärkten monatelang darunter bleiben.
+- Bleibt er mehrere Monate negativ und rallyt dann über die Mittellinie, beginnt wahrscheinlich eine bullische Bewegung. Bleibt er mehrere Monate positiv und fällt dann darunter, beginnt wahrscheinlich eine bärische Bewegung. Das genaue Timing liefern Oszillatoren.
+- Ein Anstieg des NH-NL zeigt, dass es sicher ist, Longs zu halten und aufzustocken. Fällt er, während der breite Markt flach bleibt oder rallyt, ist es Zeit, Gewinne auf Longs mitzunehmen.
+- Unter null ist die bärische Führung stark, und es ist sicher, Shorts zu halten und aufzustocken. Fällt der Markt weiter, steigt der NH-NL aber, ist der Abwärtstrend schlecht geführt, und es ist Zeit, Shorts zu decken.
+- Steigt der NH-NL an einem flachen Tag, gibt das ein Kaufsignal. Fällt er an einem flachen Tag, gibt das ein Signal, short zu gehen.
+- Rallyt der Markt auf ein neues Hoch und schrumpft der NH-NL, wird die Führung schwach und der Aufwärtstrend ist in Gefahr.
+- Der wöchentliche NH-NL ist eine Fünf-Tage-Summe der Tagesdaten von barchart.com, gezeichnet unter dem Wochenchart des S&P 500. Ein Stand von plus 1.500 heißt, dass an jedem der letzten fünf Tage im Schnitt 300 mehr New Highs als New Lows vorlagen.
+- Fällt der wöchentliche NH-NL unter minus 4.000 und rallyt dann darüber, liefert das große Kaufsignale, von Elder Spike genannt. Dafür braucht es im Schnitt 800 mehr tägliche New Lows als New Highs an fünf Tagen hintereinander. Solche Panik hält nicht an.
+- Der Spike arbeitet in Bullen- und Bärenmärkten so stark, dass die Gruppe SpikeTrade danach benannt ist. Er versagte nur einmal in mehreren Jahrzehnten, im Oktober und November 2008.
+- Steigt der wöchentliche NH-NL über plus 2.500, bestätigt das Bullenmärkte. Während Bärenmarkt-Rallys steigt er nie so hoch. Divergenzen seiner Tops oder Böden zu den Preisen signalisieren wichtige Umkehren.
+- Der 20-Tage-NH-NL vergleicht nur mit dem Vormonat, der 65-Tage-NH-NL mit dem Vorquartal. Der gewöhnliche Tages-NH-NL nutzt das 52-Wochen-Fenster. Die kürzeren Fenster sind empfindlicher und dienen dem kurzfristigen Timing.
+- Bevor eine Aktie ein Jahreshoch erreicht, muss sie zuerst ein Monatshoch und dann ein Quartalshoch machen. Nach einem Abwärtstrend kann das Jahreshoch lange dauern, Monats- und Quartalshochs kommen früher.
+- Ein sehr scharfes kurzfristiges Kaufsignal entsteht, wenn der 20-Tage-NH-NL unter minus 500 fällt und dann darüber rallyt. Der Markt hat ein kurzfristiges bärisches Extrem berührt und verworfen. Danach startet gewöhnlich eine kurzfristige Rally. Das heißt Spike Bounce.
 
 ## Risiken und Grenzen
 

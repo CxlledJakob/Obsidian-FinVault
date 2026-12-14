@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Tradingplan
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-13
 - Eine Handelsstrategie ist eine konkrete Handlung einschließlich des konkreten Kauf- und Verkaufspreises; etwas um ein Niveau, ein Volatilitätsband oder einen Indikator herum zu tun, ist keine Handelsstrategie.
 - Es gibt keine konservativen oder aggressiven Trader, sondern nur Trader, die einem Tradingplan folgen oder nicht.
 - Ein Tradingplan legt fest, wie das Trading-Geschäft geführt wird, einschließlich der Einstiegsbedingungen, der Strategien vom Einstieg bis zum Ausstieg, der maximalen Kapitalbindung und des Trade-Managements.
+- Ein System ist ein Satz Regeln, um Trades zu finden, einzusteigen und auszusteigen. Jeder ernsthafte Trader hat eines oder mehrere.
 
 ## Kernaussagen
 
@@ -175,6 +176,32 @@ aktualisiert: 2026-12-13
 - Mike Bellafiores Listen, wann zu halten, wieder einzusteigen und auszusteigen ist, wurden zu seinem System.
 - Chris Perruna handelt konsistenter und profitabler als mittel- und langfristiger Trendtrader denn als Daytrader, besonders auf der Long-Seite; man sucht die Märkte und Stile, die zu einem passen, statt sich jedem Stil anzupassen, und bleibt bei dem, was man am besten kann.
 - John Forman: Der Platz des Tradings im Leben bestimmt, wie es angegangen wird, und dieser Platz kann sich ändern; periodisch ist die Sicht aus 30.000 Fuß neu zu nehmen.
+- Zum Gewinnen braucht es drei Stücke: solide Psychologie, ein logisches Handelssystem und einen wirksamen Risikomanagementplan; fehlt eines, fällt das Ganze wie ein Schemel ohne Bein.
+- Ein typischer Anfängerfehler ist, sich ausschließlich auf Indikatoren und Handelssysteme zu konzentrieren.
+- Die Trades müssen auf klar definierten Regeln beruhen, und das Money Management muss so gebaut sein, dass keine Verlustserie einen aus dem Spiel wirft.
+- Ein Rat verlangt, einen Trade zu planen und den Plan zu handeln und während der Handelszeit keine Entscheidungen zu treffen; ein anderer verlangt, ohne vorgefasste Meinung einzutreten und die Pläne zu ändern, wenn der Markt sich ändert.
+- Gute Systeme müssen mit eigenem Urteil überwacht und angepasst werden; die Verantwortung lässt sich nicht an ein mechanisches System abgeben.
+- Verlierer, die sich unterkapitalisiert nennen, fehlt ein realistischer Money-Management-Plan und die Disziplin, ihn zu befolgen.
+- Ein Profi analysiert die Märkte ohne Abkürzungen, beobachtet sich selbst und macht realistische Pläne; Illusionen kann er sich nicht leisten.
+- Die Ziele stehen in dieser Reihenfolge: langfristiges Überleben, stetiges Kapitalwachstum, hohe Gewinne; die meisten stellen die hohen Gewinne nach vorn und kennen die ersten beiden Ziele nicht.
+- Die Analysemethode hat die Form: Wenn A geschieht, dann ist B wahrscheinlich, und mehrere Methoden bestätigen den Trade.
+- Alles an historischen Daten testen und danach mit echtem Geld; für Bullenmärkte, Bärenmärkte und Übergangsphasen braucht es verschiedene Werkzeuge und eine Methode, die Lagen zu unterscheiden.
+- Der Money-Management-Plan begrenzt das Risiko je Trade auf höchstens zwei Prozent des Kontoguthabens.
+- Der Trader ist das schwächste Glied; Impulstrades brauchen eine eigene Schranke oder die Lektion eines Meetings der Anonymen Alkoholiker.
+- Entscheiden, auch in 20 Jahren noch Trader sein zu wollen, so viel wie möglich lernen und Experten nicht beim Wort nehmen, und nicht gierig in den Handel stürzen.
+- Zum Erfolg braucht man Antrieb, Wissen und Disziplin; Geld ist wichtig, aber weniger als jede dieser drei Eigenschaften.
+- Profis nehmen das, was sie tun, extrem ernst und befriedigen irrationale Ziele außerhalb der Märkte; Amateure agieren sie im Markt aus, und wenige erreichen den Stand, vom Handel leben zu können.
+- Ein brauchbarer Plan ist schriftlich und nennt genau, unter welchen Bedingungen ein- und ausgestiegen wird.
+- System und Geldmanagementregeln sind die rationalen Einzelentscheidungen, die vor dem Einstieg getroffen wurden.
+- Bei offener Position darf der Plan nicht geändert werden.
+- Trader scheitern, wenn sie ohne Plan handeln oder vom Plan abweichen. Der schwächste Teil jedes Handelssystems ist der Trader selbst.
+- Ein schriftlicher Analyseplan legt vorher fest, welche Indikatoren beobachtet, wie sie gedeutet und wie sie in Handlungen umgesetzt werden.
+- Erfolgreiches Trading steht auf drei Säulen: die Machtbalance von Bullen und Bären, gutes Geldmanagement, und die Disziplin, dem Plan zu folgen, ohne im Markt hoch oder deprimiert zu werden.
+- Ein System wird entworfen, wenn die Märkte geschlossen sind und man ruhig ist, und es wird aufgeschrieben, weil Stress wesentliche Schritte löscht.
+- Ein gutes diskretionäres System lässt Freiheit und enthält unverletzliche Regeln, besonders im Risikomanagement.
+- Der vor dem Einstieg geschriebene Plan ist die Insel der Vernunft und Stabilität, wenn das Eigenkapital schwankt und Stress Aufgaben vergessen lässt.
+- Ein guter Plan enthält eine Qualitätsskala. Die Bewertung dauert unter einer Minute und soll dazu führen, Randpläne zu verwerfen und grenzwertigen Ideen nicht hinterherzulaufen.
+- Passt ein Trade in kein System, gibt es keinen Trade. Je System gibt es zwei Tradebills, eines für Käufe und eines für Shorts. Erst kommt der Score; nur bei genug hohem Score wird der Plan zu Ende geschrieben, sonst wandert das Blatt in den Papierkorb.
 
 ## Funktionsweise
 
@@ -183,6 +210,13 @@ aktualisiert: 2026-12-13
 - Praktisches Market Timing, also konkrete Zeitzielzonen für eine Trendänderung, sollte ein wichtiger Teil jedes Trader-Plans sein.
 - Kapitel 6 lehrt, die maximale Positionsgröße für jeden Trade schnell zu bestimmen; die richtige Positionsgröße für jedes Setup auf jedem Zeitrahmen ist einer der wichtigsten Schlüssel zum langfristigen Erfolg.
 - Kapitel 7 ist nach Ansicht des Autors das Herz des Buches, weil dort das Führen eines Trades vom Einstieg bis zum Ausstieg und sichere, logische Entscheidungen im gesamten Prozess gelernt werden.
+- Das Tradebill begleitet den Trade von der Planung bis zum Schlusstag. Teil 1 ist die Identifikation: Kennzeichnung als Long, Miniaturbild der Strategie, Ticker, nächstes Earnings-Datum, Dividendentermin und Datum des Plans.
+- Teil 2 ist das Trade Apgar und die schriftliche Frage, ob es ein A-Trade ist. Liegt die Summe unter 7, wird die Aktie verworfen.
+- Teil 3 ist Markt, Einstieg, Ziel, Stop und Risikokontrolle. Er fragt, ob das Spike-Bounce-Signal in Kraft ist, ob der Indikator der Aktien über ihren gleitenden Durchschnitten bullisch oder bärisch ist, wie hoch das Short Interest ist und wie viele Tage bis zum Cover bleiben, plus eine kurze Zusammenfassung.
+- Im Kern von Teil 3 stehen die drei Zahlen Einstieg, Ziel und Stop. Das Dollarrisiko darf nie zwei Prozent des Eigenkapitals des Kontos übersteigen und wird gewöhnlich deutlich darunter gehalten. Die Größe in Aktien oder Futures folgt aus diesem Dollarrisiko und dem Abstand vom Einstieg zum Stop.
+- Teil 4 gilt nach dem Einstieg. Das A-Ziel des Long-Plans ist 30 Prozent der Höhe des Tageskanals, addiert zum Einstiegspreis. Der Soft-Stop bleibt im Kopf, der harte oder katastrophale Stop ist die echte Order und darf nicht tiefer liegen als der Stop aus Teil 3. Eingetragen wird das Preisniveau, an dem der Stop auf Breakeven geht. Abgehakt werden Stop, Tagebucheintrag und Gewinnmitnahme-Order.
+- Teil 5 ist die Zeile, wann das Tradebill aktualisiert wurde. Die aktuelle Fassung kann an info@elder.com erbeten werden.
+- Das nächste Earnings-Datum wird bei Briefing.com, earnings.com oder Finviz.com nachgesehen, weil die meisten Trader Zahlen unmittelbar vor der Veröffentlichung meiden. Der Dividendentermin steht bei finance.yahoo.com; Longs haben Steuerfolgen, Shorts müssen die Dividende zahlen und wollen den Tag meiden.
 
 ## Voraussetzungen
 
@@ -197,6 +231,7 @@ aktualisiert: 2026-12-13
 - Reicht die Erfahrung nicht über verschiedene Zyklen und Bedingungen, ist das Geschäft schlecht vorbereitet auf Verschiebungen von Volatilität und Trend.
 - Kann das Kapital für einen Lebensunterhalt aus realistisch guten Renditen nicht aufgebracht werden, gehört zum Plan, für Handelsfirmen attraktiv zu werden, die Kapital vorstrecken.
 - Der Startplan wird für den Fall gestresst, dass die Renditen in den ersten paar Jahren bescheiden sind, und erfahrenen Tradern vorgelegt, die vom Markt leben.
+- Wer Trading lernt, ist mit Schlusskurs-Charts viel besser bedient. Daytrading erst erkunden, wenn man ein durchgehend profitabler Swingtrader ist. Ein Neuling, der ins Daytrading stolpert, ist ein Geschenk an die Profis.
 
 ## Anwendung im Trading
 
@@ -300,6 +335,41 @@ aktualisiert: 2026-12-13
 - Profitable längerfristige Trades werden auf Rücksetzern aufgestockt, und ausgestiegen wird am Stop oder am Ziel.
 - Läuft der Markt in die eigene Richtung, wird der ursprüngliche Plan bekräftigt.
 - Für den schlimmsten Fall einer großen Kapitalkürzung wird ein Plan gemacht, der sich auf die erfolgreichsten Trades konzentriert und zur früheren Portfoliogröße zurückführen soll.
+- Im Augenblick wird nicht entschieden, weil man dann von der Menge eingesogen werden kann.
+- Gründe für den Einstieg und Ausstiegsregeln werden aufgeschrieben, bevor die Position offen ist.
+- Ein ernsthafter Trader plant die erwartete Dauer jedes Trades.
+- Für das Daytrading ist aufzuschreiben, was zum Ein- oder Ausstieg und was zum Halten oder Abschneiden veranlasst. Es verschlingt lange Stunden vor mehreren Bildschirmen.
+- Fundamentale Analyse kann eine Aktie finden, die einen Kauf wert sein kann. Die technische Analyse timt die Ein- und Ausstiege.
+- Beim Kauf technische Signale prüfen, damit man ein relatives Schnäppchen bekommt und nicht den vollen Preis zahlt. Läuft die Anlage, überbewertete Zonen technisch erkennen, dort Gewinne mitnehmen und für den Rückkauf in den Rücksetzern bereit sein.
+- In einem großen Aufwärtstrend ist damit zu rechnen, mehr als einmal zu kaufen und zu verkaufen.
+- Wer in mehr als einem Zeitrahmen arbeitet, sollte getrennte Konten führen, um die Leistung je Zeitrahmen getrennt zu bewerten.
+- Man entwirft es, wenn die Märkte geschlossen sind und man ruhig ist. Es ist der Anker rationalen Verhaltens in der Turbulenz.
+- Ein richtiges System ist aufgeschrieben, weil unter Stress wesentliche Schritte leicht vergessen werden. Gawandes The Checklist Manifesto begründet Checklisten für anspruchsvolle Tätigkeiten bis hin zum Trading.
+- Ein gutes diskretionäres System lässt Freiheit und enthält mehrere unverletzliche Regeln, besonders im Risikomanagement.
+- Ein mechanisches System ist ein Handlungsplan, doch selbst die besten Pläne verlangen ein Maß an Urteil.
+- Jeder geplante Trade verlangt drei Winkel. Die Disziplin dieser drei Forderungen ist für jeden wesentlich, der Trading ernst meint.
+- Den Einstieg, das Ziel und den Stop aufschreiben. Vorher entscheiden, wie viel man zahlt, wie viel man riskiert und wie viel Gewinn man erwartet.
+- Das Verhältnis von möglicher Belohnung zu Risiko soll normalerweise besser als zwei zu eins sein. Abweichen ist nur erlaubt, wenn die technischen Signale besonders stark sind.
+- Das Ziel nicht zurechtbiegen, um einen Grenzfall akzeptabel zu machen. Das Ziel muss realistisch sein.
+- Vorher festlegen, wie viele Dollar man riskiert, und durch den Abstand vom Einstieg zum Stop teilen. Das ergibt die Stückzahl.
+- Jeder Trade muss auf einem bestimmten System oder einer bestimmten Strategie beruhen. Es sieht gut aus ist kein System. Aktientipps und davonlaufenden Trends hinterherjagen ist vorbei.
+- Alle relevanten Zahlen vor dem Einstieg aufschreiben, weil man vorher objektiver ist.
+- Elder nimmt nur Trades, die zu einer von drei Strategien passen: falscher Ausbruch mit Divergenz, Rücksetzer zum Wert in einem kraftvollen Trend, und gelegentlich die Wette auf die Umkehr eines überdehnten Trends.
+- Strenge Regeln, die er nicht verletzt: nicht über der oberen Kanallinie kaufen, nicht unter der unteren Kanallinie shorten, keine Trades gegen das Impulse-System.
+- Ein Plan für jeden Trade nennt die Strategie, prüft die Termine von Zahlen, Dividenden oder Kontrakt-Rolls, und legt Einstieg, Ziel, Stop und Größe fest. Die Termine sollen verhindern, dass vorhersehbare Nachrichten blind treffen.
+- Den Plan aufzuschreiben macht ihn real. Schwankt das Kapital, wird unter Stress leicht eine Aufgabe vergessen. Der vorher geschriebene Plan ist dann die Insel der Nüchternheit und Stabilität.
+- Ein guter Plan enthält eine Skala für seine Qualität. Die Benotung dauert weniger als eine Minute, lässt Randpläne fallen und verhindert, Grenzideen hinterherzulaufen. Eine zu niedrige Note wandert in den Papierkorb, bevor der Plan zu Ende geschrieben wird.
+- System und Strategie werden gleichbedeutend benutzt. Beide meinen einen Trade-Plan. Im September 2013 waren drei Pläne aktiv: falscher Bruch mit Divergenz als Hauptplan, gelegentlich Rücksetzer zur Value Zone, selten Handel gegen das Extrem. Die Nummern waren 1, 4 und 7. Was in keinen Plan passt, wird nicht gehandelt, auch wenn Tipp oder Idee groß sind.
+- Ideen kommen und gehen. Strategien bleiben und werden mit dem Alter besser, weil man lernt, wie sie unter verschiedenen Marktbedingungen arbeiten. Neue Strategien können dazukommen, andere entfallen.
+- Eine Strategie wird definiert, getestet, und ein Chart, der sie vollkommen darstellt, wird neben den Schreibtisch gehängt. Gesucht werden Trades, die an ihrem Einstiegstag so aussahen. Die Handelsweise ist so persönlich wie eine Handschrift.
+- Die Frage, ob dies ein A-Trade ist, steht auf dem Tradebill. Nur bei Ja folgen Risiko, Größe und Einstieg.
+- Tradebills sind vorgedruckte Formulare, analog zu Frachtbriefen, und begleiten den Trade von der Planung bis zum Schlusstag. Für jedes System gibt es zwei, eines für den Kauf und eines für den Short. Offene Tradebills werden mitgeführt, am Schreibtisch neben der Tastatur und unterwegs zwischen Tastatur und Bildschirm.
+- Die Morgenroutine endet mit dem Satz, wie heute gehandelt wird: aktiv, konservativ, defensiv nur schließend, als Daytrade oder gar nicht. Danach werden Stops und Ziele der offenen Trades angepasst und die Kandidaten mit ihren geplanten Einstiegen, Zielen und Stops durchgesehen.
+- Es gibt keinen Plan, der für alle passt. Die Grundsätze stehen im Buch, die Umsetzung kann die eigene sein. Die Vorlagen für Hausaufgaben, Long- und Short-Pläne und das Journal dürfen verändert werden.
+- Ab einem Score von 7 ohne eine Zeile mit null werden Einstieg, Ziel und Stop festgelegt und die Größe entschieden.
+- Wer eigene Tradebills baut, kann die Abschnitte 1, 3 und 4 übernehmen und Abschnitt 2 für das eigene System neu bauen. Das Short-Formular ist gleich außer einem anderen Apgar.
+- Die Pläne werden aufgeschrieben, besonders die drei Zahlen Einstieg, Stop und Ziel. Offene Tradebills werden mitgeführt, neben der Tastatur oder zwischen Tastatur und Bildschirm.
+- Die Aufzeichnungen sind elektronisch, die Tradepläne auf Papier, auf vorgedruckten Tradebills, analog zu Waybills. Elder entwirft sie in PowerPoint, zwei je Seite, und druckt nicht zu viele vor, weil er die Formulare weiter anpasst.
 
 ## Risiken und Grenzen
 
@@ -324,6 +394,9 @@ aktualisiert: 2026-12-13
 - Ende der 1990er Jahre erschien Dynamic Trader Version 1 mit vielen Routinen, die es in anderer Handelssoftware nicht gab.
 - Wer nur wenige Märkte handelt, kann die Preisstrategien mit Handcharts und Taschenrechner machen; der Autor tat das jahrelang.
 - Der EUR/USD-Ausstieg war nach dem Plan richtig, obwohl weitere sechs Wochen Anstieg den Gewinn hätten mehr als verdoppeln können und die zweiwöchige Oktober-Korrektur im Nachhinein wie eine Kaufgelegenheit aussah. Der erste Filter, die Momentum-Lage auf zwei Zeitebenen, erlaubte das Halten nicht.
+- Ford 2007: nach dem neuen CEO, der zuvor Boeing mitgerettet hatte, sah Elder einen falschen Abwärtsausbruch mit bullischer Divergenz, kaufte und hielt durch den Bärenmarkt, mit dem Ziel des alten 30-Dollar-Hochs.
+- 2011 nahm er Gewinne mit, als Ford über den damaligen engeren Monatskanal ausschlug, einen Kangaroo Tail zeichnete und das monatliche MACD schwächer wurde, und kaufte zurück, als die Monatspreise sich in der Value Zone stabilisierten.
+- Abbildung 38.1 ist ein Trade-Plan, den Elder mehrere Tage vor dem Schreiben des Kapitels zeichnete. Die Umsetzung steht in Kapitel 55. Bei SpikeTrade gehört in den wöchentlichen Plan Einstieg, Ziel und Stop.
 
 ## Unterschiedliche Quellenpositionen
 

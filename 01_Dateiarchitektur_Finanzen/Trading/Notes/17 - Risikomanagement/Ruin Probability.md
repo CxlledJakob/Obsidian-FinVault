@@ -127,6 +127,12 @@ aktualisiert: 2026-12-14
 - Die Wahrscheinlichkeit, jemals auf den Bruch x zu fallen, ist bei Half-Kelly x³. Die Chance, jemals die Hälfte zu verlieren, fällt von 1/2 auf 1/8.
 - Auf den Log-Stufen der Zweierpotenzen des Startkapitals ist volles Kelly ein Random Walk mit Aufwärtswahrscheinlichkeit 2/3 und Abwärtswahrscheinlichkeit 1/3.
 - Ist der geschätzte Kelly-Bruch um 50 Prozent zu hoch und der wahre Drift nur die Hälfte des Schätzwerts, wird die Wachstumsrate negativ und der Ruin folgt. Wachstum null erzeugt immer wildere Schwankungen, und eine Mindesteinsatzregel kann den Wetter im Abschwung eliminieren.
+- Gambler's Ruin: Selbst in einem fairen Spiel hat der Teilnehmer mit dem kleineren Kapital auf lange Sicht die höhere Wahrscheinlichkeit, pleitezugehen. Retail-Devisenhändler sind fast immer unterkapitalisiert und diesem Problem ausgesetzt.
+- Kein Geldmanagement schlägt über die Zeit einen negativen Erwartungswert.
+- Ein einzelner Verlust, der ein Viertel des Kapitals nimmt, verlangt 33 Prozent auf den Rest, nur um auf Einstand zu kommen. Die Chance ist verschwindend klein. Zusätzlich sinken Zuversicht und die Fähigkeit, den nächsten Trade auszulösen.
+- Ein einzelner verheerender Verlust kann einen Trader aus dem Spiel nehmen. Eine Serie kleinerer Verluste kann das Konto ebenso abtragen. Die 2-Prozent-Regel soll den ersten Fall begrenzen, die 6-Prozent-Regel den zweiten.
+- Bei Gold-Futures kann ein Rücksetzer von 50 Dollar das kleine Konto über den Margin Call sprengen, noch bevor die erwartete Bewegung von 75 Dollar kommt.
+- Bei Forex-Hebeln von 100:1 oder 400:1 löscht schon die kleinste Gegenbewegung das Eigenkapital. Leichte Margins ziehen Teilnehmer an, die schnell ausbrennen.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Teilgewinnmitnahme
@@ -79,6 +79,10 @@ aktualisiert: 2026-12-13
 - In einer über die letzten 20 Tage expandierenden Volatilität lassen sich oft mehrere Kursziele setzen: Teilgewinn, wenn das erste Ziel erreicht ist, der Rest der Position läuft zum weiteren zweiten Ziel.
 - Bei bescheidener Volatilität über die letzten 20 Tage werden Gewinne aggressiver und opportunistischer mitgenommen, mit engen Zielen.
 - Liegt eine Bewegung am oberen Ende der jüngsten Spannen, wird Gewinn mitgenommen statt der Bewegung hinterherzulaufen. Eine 12-Punkte-Bewegung des S&P-E-Mini am Morgen war ein solcher Fall und führte zur Gewinnmitnahme auf einer Short-Position.
+- Dreht der ADX von oberhalb beider Directional Lines nach unten, werden Gewinne des direktionalen Trades mitgenommen; bei großen Positionen auf jeden Fall Teilgewinne.
+- Sobald der ADX nach unten dreht, werden Gewinne mitgenommen und Positionen verkleinert.
+- Gewinnpositionen lassen sich in Schritten schließen: ein Drittel bei 1 ATR, ein weiteres Drittel bei 2 ATR und der Rest bei 3 ATR über dem EMA.
+- Dreht der wöchentliche Stochastic, warnt das, dass das MACD-Histogramm in der nächsten Woche wahrscheinlich dreht: Stops enger ziehen oder mit der Gewinnmitnahme beginnen.
 
 ## Risiken und Grenzen
 
@@ -100,6 +104,8 @@ aktualisiert: 2026-12-13
 - USD/CAD: die erste Einheit knapp nach der 100-Prozent-APP mit einem Stop 10 Pips über dem Markt, Ausstieg 1,0119 und 114 Pips; die zweite 245 Pips, zusammen 359.
 - Der ES-Tagesshort wurde als eine Position mit 10 Punkten oder 500 Dollar je Kontrakt geschlossen, ohne Teilausstiege.
 - Die Commercial Investment Trust 6,5-Prozent-Preferred von 1925 trug Warrants, die 1929 bis 69,50 Dollar je Vorzugsaktie notierten. Der Verkauf dieser spekulativen Komponente ließ die Vorzugsaktie zurück, die bis zur Kündigung zu 110 am 1. April 1933 Anlagecharakter behielt. Die Stammaktie stand damals umgerechnet bei etwa 50 Dollar je alte Aktie. Wandlung und Behalten der Stammaktie hätten statt eines großen Gewinns einen erheblichen Verlust bedeutet.
+- Bei SLB begann die Gewinnmitnahme, als der Kurs sich der oberen Kanallinie und dem vorherigen Top näherte. Von 2.000 Stück wurden 1.000 zu 66,55 Dollar verkauft und der Rest am folgenden Tag zu 67 Dollar. Der Einstieg lag bei 60,80 Dollar. Das waren nahezu 6 Dollar je Aktie und 11.950 Dollar vor Kommissionen in fünf Handelstagen.
+- Der erste Teilverkauf und der Rest am nächsten Tag sind zwei getrennte Ausführungspunkte, nicht ein einziger Schluss der ganzen Position.
 
 ## Unterschiedliche Quellenpositionen
 

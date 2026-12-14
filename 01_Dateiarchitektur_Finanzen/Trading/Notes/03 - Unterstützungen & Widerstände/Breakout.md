@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Breakout
@@ -86,6 +86,16 @@ aktualisiert: 2026-12-13
 - In choppy Bedingungen waren die erfolgreichen Trades selektiver, geringer an der Zahl, nahe den Rändern der Trading-Ranges platziert und kürzer gehalten.
 - Sie nutzten Ausbrüche, Fehlausbrüche oder die Rückkehr in die Range.
 - Verlusttrades in denselben Phasen lagen eher in der Mitte der Range, wurden länger gehalten und drehten, bevor ferne Kursziele erreicht waren.
+- Nach einem entschiedenen Ausbruch nach oben wird der frühere Widerstand zur Unterstützung. Die Barriere wird mit jedem Berühren und Abprallen stärker.
+- Amateure folgen Ausbrüchen. Profis faden sie, handeln also dagegen.
+- Märkte verbringen mehr Zeit in Trading Ranges als in Trends. Die meisten Ausbrüche aus diesen Ranges sind Fehlausbrüche und saugen Trendfolger ein, kurz bevor der Preis zurückläuft.
+- Ein echter Ausbruch nach oben soll nicht von einem Rücklauf in die Range gefolgt werden.
+- Echte Ausbrüche werden von schwerem Volumen bestätigt und davon, dass Indikatoren neue Extreme in Richtung des neuen Trends erreichen. Falsche Ausbrüche haben tendenziell leichtes Volumen und oft Divergenzen zwischen Preis und Indikator.
+- Ein Ausbruch ist oft von einem dramatischen Volumenanstieg begleitet, weil Verlierer zu den Ausgängen laufen.
+- Ein Ausbruch auf niedrigem Volumen zeigt wenig emotionales Engagement für den neuen Trend und deutet an, dass die Preise in ihre Trading Range zurückkehren.
+- Schrumpfendes Volumen bei Rally-Versuchen begleitet falsche Aufwärtsausbrüche.
+- Liegen die Preise in einer Trading Range und bricht das On-Balance Volume auf ein neues Hoch aus, ist das ein Kaufsignal; bricht es auf ein neues Tief nach unten, ist das ein Short-Signal.
+- Ein Ausbruch des Accumulation/Distribution auf ein neues Hoch kann dem Kurs-Gap vorausgehen und zeigt Käufe, bevor der Preis folgt.
 
 ## Funktionsweise
 
@@ -130,6 +140,11 @@ aktualisiert: 2026-12-13
 - Volumen kann die Nachricht bestätigen. Reagiert der Markt mit hohem Volumen, haben die Market Maker die Meldung als gute Nachricht bestätigt.
 - Die fünf getesteten Trendfolge-Systeme waren Channel-Breakout, das Kreuz zweier gleitender Durchschnitte, zwei Fassungen von Momentum und MACD gegen seine Signallinie.
 - Der Ausbruch des britischen Pfunds auf ein neues Tief nach einem monatelangen Bärentrend ist für Swingtrader typischerweise ein sehr bärisches Signal, kann aber bei erfüllten Wellen 1 bis 4 gerade dann nahe am Ende des Bärentrends liegen, wenn viele Trader extrem bärisch sind.
+- Im ursprünglichen Trading for a Living empfahl Elder, Longs über dem Hoch des Vortags ausbrechen zu kaufen und Shorts unter dem Tief des Vortags zusammenbrechen zu lassen, also eine Kräuselung in Richtung der Gezeit.
+- Der Nachteil waren weite Stops. Ein Kauf über dem Hoch des Vortags mit Stop unter dem Tief dieses Tages kann nach einem Tag mit weiter Range einen weiten Stop bedeuten, also viel Geld im Risiko oder eine kleinere Position.
+- War der Tag vor dem Ausbruch sehr eng, setzt ein Stop direkt unter seinem Tief den Trade dem Risiko aus, vom Marktrauschen ausgestoppt zu werden.
+- Die Technik bleibt gültig, Elder nutzt sie aber selten. Mit leicht verfügbaren Intraday-Daten wechselt er auf 25-Minuten- und 5-Minuten-Charts und nutzt Daytrading-Techniken für den Einstieg in Swing-Trades.
+- Wer keine Live-Daten hat und die Order morgens legen muss, bevor er für den Tag geht, soll statt einer Prämie für den Ausbruchskauf die durchschnittliche EMA-Durchdringung nutzen und im Rücksetzer unter dem Wert kaufen.
 
 ## Regeln und Kriterien
 
@@ -242,6 +257,17 @@ aktualisiert: 2026-12-13
 - Der vorherrschende Trend gilt so lange als intakt, bis das Gewicht der Evidenz das Gegenteil zeigt. Der wahrscheinliche Ausbruch liegt in Richtung dieses Trends.
 - Nahe der Mitte der Range wird ruhige Vorsicht geprobt, Einstiege liegen nahe den Extremen, und die Kursziele bleiben bescheiden.
 - Im Trend wird auf einen Rücksetzer gewartet, bevor eine Position eröffnet wird.
+- Die beste Zeit, einen Aufwärtsausbruch auf dem Tageschart zu kaufen, ist, wenn die Wochenanalyse einen neuen Aufwärtstrend nahelegt.
+- Profis warten, bis ein Aufwärtsausbruch keine neuen Hochs mehr macht oder ein Abwärtsausbruch keine neuen Tiefs, dann faden sie ihn mit Schutzstop nahe dem letzten Extrem. Das Risiko ist klein, das Potenzial ist die Rückkehr zur Mitte der Stauzone, und die Hälfte der Fälle darf falsch sein.
+- Umkehren an einem Niveau geschehen gewöhnlich beim ersten, zweiten oder dritten Treffer. Der vierte Treffer zeigt, dass der Markt wirklich dorthin will.
+- Wer einen Ausbruch aus einer Trading Range erwartet, entscheidet, ob er im Vorgriff, während des Ausbruchs oder auf dem Rücksetzer nach einem gültigen Ausbruch kauft.
+- Bei Unsicherheit wird die geplante Position in drei Schritten aufgebaut: ein Drittel im Vorgriff, ein Drittel beim Ausbruch und ein Drittel auf dem Rücksetzer.
+- Der Abstand vom Einstieg zum Schutzstop mal der Positionsgröße darf nie mehr als 2 Prozent des Kontokapitals sein. Ist das für den Ausbruch nicht einzuhalten, wird der Trade ausgelassen.
+- Elders Lieblingsstrategie ist ein falscher Ausbruch mit einer Divergenz. Er nimmt nur Trades, die zu einer seiner Strategien passen.
+- Elder verbietet sich, über der oberen Kanallinie zu kaufen und unter der unteren Kanallinie zu shorten.
+- Die abgebildete Long-Signallage lautet EMA-Durchdringung oder Aufwärtsausbruch.
+- Eine Kauforder einen Tick über dem Hoch des Vortags wird zum Long, sobald die Rally dieses Hoch ausnimmt.
+- Wird der Buy-Stop nicht berührt, wird er am nächsten Tag auf einen Tick über den letzten Kursbalken gesenkt und täglich weiter nachgezogen, bis der Einstieg erfolgt oder der Wochenindikator das Kaufsignal aufhebt.
 
 ## Risiken und Grenzen
 
@@ -253,6 +279,7 @@ aktualisiert: 2026-12-13
 - Sieht man den Aufwand in den nächsten Bars nicht, ist es entweder eine Falle nach oben oder mangelndes Interesse, den Markt jetzt höher zu nehmen.
 - Eine Aufwärtslücke auf niedrigem Volumen vor einem früheren Widerstand, an dem der Kurs schon gescheitert ist, ist doppelt verdächtig und kann eine Falle der Insider sein.
 - Ein profitabler Backtest eines solchen Aufwärtsdurchbruchs beweist die Hypothese nicht; ein unprofitabler Backtest falsifiziert sie.
+- Ein Trend verzeiht einen unsauberen Einstieg, solange die Richtung stimmt. In der Range ist ein präziser Einstieg nötig, weil das Gewinnpotenzial begrenzt ist.
 
 ## Beispiele
 
@@ -284,6 +311,7 @@ aktualisiert: 2026-12-13
 - Vier Sessions nach diesem Ausbruch erreichten die Bohnen am 13. Juli die Oberseite des Regressionskanals.
 - Im ES wurde der Short ausgeführt, als das Ein-Bar-Tief 1291,75 genommen wurde, mit Stop bei 1294,50; der alternative Einstieg lag zwei Ticks unter dem nachgezogenen Ein-Bar-Tief von 1291,50.
 - Im Costco-Chart wird der Ausbruch nach oben erwartet, weil der vorherrschende Trend als weiter in Kraft angenommen wird, bis er widerlegt ist.
+- Gold traf 1.000 Dollar je Unze viermal und fiel jedes Mal zurück. Erst der fünfte Versuch brach darüber, und das Niveau wurde danach zur massiven Unterstützung.
 
 ## Unterschiedliche Quellenpositionen
 

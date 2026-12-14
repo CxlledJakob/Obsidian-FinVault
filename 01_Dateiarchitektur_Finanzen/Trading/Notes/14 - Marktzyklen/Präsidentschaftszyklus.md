@@ -23,6 +23,8 @@ aktualisiert: 2026-12-14
 
 - Hensel und Ziemba berechnen für 1942 bis 1997: Wer unter republikanischen Regierungen nur Large Caps und unter demokratischen Regierungen nur Small Caps zu 100 Prozent long hielt, hatte das 24,5-Fache des Vermögens eines Investors mit 60 Prozent Large Caps und 40 Prozent Anleihen.
 - Das Beispiel steht dafür, die Vermögensschwankungen in die richtige Richtung zu legen.
+- Der US-Aktienmarkt läuft tendenziell in Zyklen von ungefähr vier Jahren, weil die regierende Partei die Wirtschaft vor der Präsidentschaftswahl alle vier Jahre aufbläht.
+- Die siegreiche Partei drosselt die Wirtschaft, wenn die Wähler sich an der Urne nicht rächen können. Das Fluten mit Liquidität hebt den Aktienmarkt, das Abziehen drückt ihn.
 
 ## Funktionsweise
 

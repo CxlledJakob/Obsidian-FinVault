@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Entscheidungsjournal
@@ -63,6 +63,11 @@ aktualisiert: 2026-12-13
 - Auch mit Journal wiederholen sich Fehler, aber dann ist bekannt, dass es derselbe Fehler wieder ist.
 - Über die Gedanken in einem Trade, die Sicht auf die Märkte oder das, was ein Setup ausmacht, zu schreiben, strukturiert den Ansatz.
 - Über Probleme zu schreiben ist der erste Schritt, sie zu lösen.
+- Ein Handelstagebuch hält die Gründe für jeden Ein- und Ausstieg fest, damit wiederkehrende Muster von Erfolg und Misserfolg sichtbar werden.
+- Zusätzlich gehört eine Tabelle aller Trades hinein, einschließlich Kommissionen und Slippage, sowie Charts vor und nach jedem Trade.
+- Die Wahrheit über Wunschdenken steht in den Handelstagebüchern und in den Equity-Kurven; an den Märkten gibt es keine Spickzettel.
+- Das Tagebuch ist neben den Prinzipien der Anonymen Alkoholiker und strengen Money-Management-Regeln Teil des psychologischen Sicherheitsnetzes und dient dem Lernen aus Fehlern und aus Erfolgen.
+- In der frühen Handelskarriere kann die Analyse der eigenen Person ebenso viel Energie verlangen wie die Analyse der Märkte.
 
 ## Funktionsweise
 
@@ -100,6 +105,9 @@ aktualisiert: 2026-12-13
 - Gegen Hindsight wirkt die bloße Warnung wenig. Wirksamer ist, ausdrücklich die Gegenfälle zu durchdenken: was nicht eingetreten ist und was zu einem anderen Ausgang hätte führen können (Slovic und Fischhoff, 1977). Auch dann bleibt Hindsight, aber deutlich schwächer.
 - Ein Teil der Hürden beim Lernen lässt sich durch schriftliche Aufzeichnungen der Entscheidungen und der Logik dahinter eindämmen. Das verlangt Disziplin und die Bereitschaft, frühere Entscheidungen wieder zu prüfen.
 - Es braucht weit mehr Information über Fehler, als nötig sein sollte, bevor die Meinung sich ändert. Nach Ward Edwards (1968) sind zwei bis fünf Beobachtungen nötig, um die Arbeit einer einzigen Beobachtung zu leisten.
+- Vor dem Einstieg werden die Gründe für den Trade und die Ausstiegsregeln einschließlich der Geldmanagementregeln aufgeschrieben.
+- Ein schriftlicher Analyseplan legt im Voraus fest, welche Indikatoren beobachtet werden, wie sie interpretiert werden und welche Handlung folgt.
+- Bei offener Position darf dieser Plan nicht geändert werden.
 
 ## Risiken und Grenzen
 

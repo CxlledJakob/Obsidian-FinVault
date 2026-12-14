@@ -44,6 +44,8 @@ aktualisiert: 2026-12-14
 - Beim höchsten Anteil in Bicksler-Thorp Fall I ist zugleich die Wachstumsrate und der Vermögensrückfall am größten.
 - Kelly-Wetter haben holprige Vermögenspfade und häufen am Ende meist mehr Vermögen an als andere Investoren.
 - Der Log-Wetter kann lange brauchen, bis er einem anderen Wetter voraus ist; der hohe Wachstumspfad ist zugleich der riskantere.
+- Nur eine steigende Equity-Kurve weist einen erfolgreichen Trader aus. Liegt sie im Abwärtstrend, kann das System schuld sein, das Risikomanagement oder die fehlende Disziplin; die Ursache muss gefunden und behoben werden.
+- Eine gemeinsame Equity-Kurve über alle Trades und Konten ist ein grobes Werkzeug. Das Trade Journal erlaubt getrennte Kurven für einzelne Märkte, Strategien und Ausstiegstaktiken, für Longs und Shorts und für die Quellen der Trade-Ideen.
 
 ## Funktionsweise
 
@@ -61,6 +63,8 @@ aktualisiert: 2026-12-14
 - In der Tabellenkalkulation werden Spalte C (kumulierter Gewinn) und Spalte E (kumulierter Durchschnittsgewinn) als Linien geplottet; jedes Drücken von F9 erzeugt eine neue zufällige Equity-Kurve über 500 Trades.
 - Equity-Kurve, Anteil der Gewinn- und Verlusttrades, durchschnittliche Größe der Gewinner und Verlierer, Gewinn oder Verlust je Trade und Variabilität der Renditen sollen für jeden Teil des Handelsgeschäfts getrennt geführt werden.
 - Steenbargers Handel umfasst drei Arten mit getrennten Begründungen: Intraday-Trades mit geplanter Haltedauer unter einer Stunde auf kurzfristigen Mustern von Preis, Volumen und Sentiment; Intraday-Swings über einer Stunde, trendfolgend anhand historischer Chancen, Preisniveaus aus den Pivots des Vortags zu nehmen; Overnight-Trades, trendfolgend anhand längerfristiger historischer Forschung mit einem Richtungskanten. Am selben Tag kann er intraday long und overnight short sein.
+- Eine Equity-Kurve nur für Ausstiege mit der Markierung „Couldn’t stand the pain“ soll dazu führen, nie wieder ohne Stops zu handeln.
+- Der dritte Nutzen des Journals, nachdem Dutzende Aufzeichnungen vorliegen, ist, sie auf mehreren Wegen auszuwerten und aus den Equity-Kurven zu lernen.
 
 ## Regeln und Kriterien
 

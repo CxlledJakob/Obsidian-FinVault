@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Dow-Theorie
@@ -83,6 +83,7 @@ aktualisiert: 2026-12-13
 - Die Theorie lässt den Analysten oft im Zweifel, weil Intermediate-Preisbewegungen manchmal schwer zu identifizieren sind.
 - Ein Verkaufssignal der Industrials, dem die Transports mit einer weiterlaufenden Line-Formation nicht folgen, wird zum bestätigten Bärenmarkt, sobald der Preis unter das untere Niveau dieser Line bricht.
 - Kein Grundsatz ist, dass der Dow Jones Industrial Average vor einem Top unter 3 Prozent rentieren muss, dass Lines erst nach einer solchen Rendite Tops bilden, oder dass das Volumen bei Rückgängen expandieren muss.
+- Die Zeiten haben sich geändert, und die Märkte sind volatiler geworden. Billige oder kostenlose Computer und Live-Daten haben bessere Chancen geschaffen, schnellere Bewegungen zu nutzen. Es braucht eine flexiblere Definition der Zeitrahmen als Dows Jahre und Monate.
 
 ## Funktionsweise
 
@@ -112,6 +113,9 @@ aktualisiert: 2026-12-13
 
 ## Unterschiedliche Quellenpositionen
 
+- Charles Dow stellte an der Wende zum zwanzigsten Jahrhundert fest, der Aktienmarkt habe drei Trends. Der langfristige dauerte mehrere Jahre, der mittlere mehrere Monate, und alles Kürzere war ein kleiner Trend.
+- Robert Rhea, der große Markttechniker der 1930er, verglich diese drei Trends mit einer Gezeit, einer Welle und einer Kräuselung.
+- Rhea empfahl, in Richtung der Gezeit zu handeln, die Wellen zu nutzen und die Kräuselungen zu ignorieren.
 
 ## Eigene Erkenntnisse
 

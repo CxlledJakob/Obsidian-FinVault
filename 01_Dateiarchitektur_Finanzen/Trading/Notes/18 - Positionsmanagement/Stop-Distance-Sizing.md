@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Stop-Distance-Sizing
@@ -25,6 +25,10 @@ aktualisiert: 2026-12-13
 - Viele Probleme sind zyklisch. Angst vor Geldverlust führt zu zu engen Stops, die in choppiger Bewegung noch mehr Verlust erzeugen und die Angst vor Verlust weiter steigern.
 - Wird das Problem als Positionsgröße neu gerahmt, lässt sich dasselbe Geldrisiko mit weiteren Stops nehmen. Das durchbricht den Verlustzyklus in choppigen Märkten.
 - Wie die eigenen Muster gesehen werden, bestimmt, wie auf sie geantwortet wird.
+- Liegt der logische Stop so weit weg, dass mehr als zwei Prozent des Eigenkapitals im Risiko wären, wird der Trade ausgelassen.
+- Bei kleinem Konto die Stückzahl senken oder billigere Futures und Minikontrakte wählen, damit derselbe Stop-Abstand innerhalb der zwei Prozent bleibt.
+- Bei 30.000 Dollar Konto dürfen am Stop höchstens 600 Dollar riskiert sein, bei 10.000 Dollar höchstens 200 Dollar.
+- Auch nur ein Dollar mehr Verlust als dieses Geschäftsrisiko, Slippage und Kommissionen eingeschlossen, gilt als Bruch.
 
 ## Funktionsweise
 
@@ -35,6 +39,15 @@ aktualisiert: 2026-12-13
 - Der Stop-Abstand wird über N gelegt. N ist der 20-Tage-Durchschnitt der True Range und die Volatilität einer Standardabweichung.
 - Der empfohlene Abstand ist 2N, also zwei Standardabweichungen, nicht 1N.
 - Bei 1N wird man etwa einmal alle 6,25 Tage ausgestoppt, bei etwa 16 Prozent Wahrscheinlichkeit an einem Tag, nur die linke Seite gezählt. Bei 2N sind es 2,3 von 100 Tagen oder einmal alle 43,5 Tage, rund 2 Prozent.
+- Die Stückzahl entsteht, indem der Dollar-Betrag, den man auf den Trade zu riskieren bereit ist, durch das Risiko je Aktie geteilt wird. Das Risiko je Aktie ist der Abstand vom Einstieg zum Stop.
+- Die maximale Stückzahl ist das erlaubte Dollarrisiko geteilt durch den Dollarabstand vom Einstieg zum Stop. Der Abstand ist das Risiko je Aktie oder je Kontrakt.
+- Ist der Quotient kleiner als eins, ist kein Kontrakt erlaubt.
+- Dieselbe Chartstruktur und dasselbe Verhältnis 2:1 erzeugen sehr verschiedene Dollarabstände. Silber riskiert 0,815 Dollar je Unze mal 5.000 Unzen, also 4.075 Dollar. Weizen riskiert 10 Cent mal 5.000 Bushel, also 500 Dollar. Bei 1.000 Dollar Limit ist Silber verboten und Weizen mit einem oder zwei Kontrakten erlaubt.
+- Gold bewegt sich im Schnitt etwa 30 Dollar am Tag, das sind 3.000 Dollar je Kontrakt. In ein Limit von 1.000 Dollar passt kein sinnvoller Stop. Mais bewegt sich etwa 10 Cent am Tag, das sind 500 Dollar je Kontrakt, und lässt einen Stop innerhalb des Limits zu.
+- E-Mini: 6 Punkte Abstand mal 50 Dollar gleich 300 Dollar je Kontrakt. Bei 500 Dollar erlaubtem Risiko ein Kontrakt, bei 1.000 Dollar drei.
+- Aktie: 1.000 Dollar erlaubtes Risiko geteilt durch 2 Dollar Abstand von 40 auf 38 Dollar ergibt höchstens 500 Stück.
+- Die Stückzahl an Aktien oder Futures-Kontrakten folgt aus dem erlaubten Dollarrisiko und dem Abstand vom Einstieg zum Stop. Das ist das Iron Triangle of risk control in Kapitel 50.
+- Das Dollarrisiko darf nie zwei Prozent des Eigenkapitals des Kontos übersteigen und wird gewöhnlich deutlich darunter gehalten.
 
 ## Voraussetzungen
 
@@ -47,10 +60,22 @@ aktualisiert: 2026-12-13
 - Ist das 2N eines Trades berechnet, wird der Dollarverlust zurückgerechnet, den man zu verlieren bereit ist. Daraus folgen Kontraktzahl oder Nominal.
 - Eine Unit von 25 Basispunkten, im Beispiel 250.000 Dollar auf 100 Millionen Dollar, ist das Kapital im Risiko.
 - Positionsgröße und historische Volatilität quantifizieren den Stop und mildern den Ankereffekt, der in einem Stop selbst liegt.
+- Der Abstand vom Einstieg zum Schutzstop mal der Positionsgröße darf nie mehr als 2 Prozent des Kontokapitals sein. Ist das nicht einzuhalten, wird der Trade ausgelassen.
+- Im Trend wird der weitere Stop mit einer kleineren Position ausgeglichen. In der Trading Range erlaubt der engere Stop eine größere Position, bei demselben Deckel von 2 Prozent.
+- Ein Stop an der Spitze eines Kangaroo Tails ist zu weit und riskiert zu viel Kapital. Auf halber Höhe des Tails bleibt der Abstand handelbar.
+- Der Stopabstand wird aus dem Rauschen bestimmt, nicht aus Wunschdenken. Zu nah holt eine bedeutungslose Intraday-Schwankung den Stop, zu weit lässt nur dünnen Schutz und erzwingt über das Eiserne Dreieck eine kleinere Stückzahl.
+- SafeZone im Aufwärtstrend multipliziert die durchschnittliche Abwärtsdurchdringung des 22-Tage-EMA über 10 bis 20 Tage mit einem Faktor von mindestens zwei. Ein näherer Stop ist selbstzerstörerisch.
+- Im Abwärtstrend startet der Koeffizient bei 3 und wird zur durchschnittlichen Aufwärtsdurchdringung der vorherigen Hochs multipliziert. Shorts nahe den Hochs brauchen einen weiteren Stop als Käufe nahe ruhigen Böden.
+- Für kurzfristige Swings sind engere Stops in der Regel besser, für langfristige Positionen weitere. Enger senkt den Dollarbetrag und erhöht Whipsaws. Tiefer unter einem offensichtlichen Tief übersteht manche Fehlausbrüche und verliert mehr, wenn er fällt.
+- Ein ATR-Stop liegt mindestens eine Average True Range vom Extrem des Einstiegsbars, zwei ATR sind sicherer. Als Trailing Stop wird er bei jedem Bar nachgezogen.
+- Nic's Stop verkürzt den Abstand: Er liegt am zweittiefsten statt am tiefsten Tief und am zweithöchsten statt am höchsten Hoch, damit der Ausstieg vor dem Klumpen der offensichtlichen Stops erfolgt.
+- Die Nachschau zeigte etwas zu enge Stops. Ein leicht höherer Risikobetrag verringerte die Whipsaws deutlich und brachte unterm Strich mehr.
 
 ## Risiken und Grenzen
 
 - Ein Sicherheitsschema, das Gefahr als jeden Rückgang von einem Equity-Hoch definiert, macht schon relativ kleine Rücksetzer zum Anlass der Gewinnmitnahme und erschwert, in Gewinntrades zu bleiben.
+- Ein Kauf über dem Hoch des Vortags mit Stop unter dem Tief dieses Tages kann nach einem Tag mit weiter Range einen weiten Stop bedeuten. Das legt entweder viel Geld ins Risiko oder verkleinert die Position.
+- War der Tag vor dem Ausbruch sehr eng, setzt ein Stop direkt unter seinem Tief den Trade dem Risiko aus, vom Marktrauschen ausgestoppt zu werden.
 
 ## Beispiele
 

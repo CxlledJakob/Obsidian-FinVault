@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Bollinger Bands
@@ -71,6 +71,9 @@ aktualisiert: 2026-12-13
 - Eine einfache Mean-Reversion auf dem ES geht short, wenn der Preis plus zwei gleitende Standardabweichungen seines gleitenden Durchschnitts überschreitet, und kauft, wenn er minus zwei unterschreitet.
 - Geschlossen wird, wenn der Preis wieder innerhalb einer gleitenden Standardabweichung um den gleitenden Durchschnitt liegt.
 - Bollinger-Bänder weiten sich, wenn die Preise volatiler werden.
+- Ein Standardabweichungskanal, manchmal Bollinger-Bänder genannt, verändert seine Breite mit der Volatilität. Ein symmetrischer Kanal um einen gleitenden Durchschnitt ist für Aktien und Futures nützlich, der Standardabweichungskanal für Optionshändler.
+- Bollingers Schritte lauten: einen 21-Tage-EMA berechnen, von jedem Schlusskurs diesen EMA abziehen, jede Abweichung quadrieren und summieren, die Summe durch die EMA-Länge teilen und aus der mittleren quadrierten Abweichung die Quadratwurzel als Standardabweichung ziehen.
+- Das Band wird breiter, wenn die Volatilität steigt, und enger, wenn sie fällt. Ein enges Band kennzeichnet einen schläfrigen, ruhigen Markt.
 
 ## Voraussetzungen
 
@@ -80,6 +83,10 @@ aktualisiert: 2026-12-13
 - Auf dem Testset vom 29. Juli 2010 bis zum 8. Mai 2012 beträgt die annualisierte Rendite dieser Strategie 12,3 Prozent bei einer Sharpe Ratio von 1,4.
 - Besonders profitabel war sie um die Herabstufung der US-Bonität durch Standard & Poor's.
 - Die Standardabweichung der Residuen aus dem Trainingsset beträgt 2.047 Dollar; das Trainingsset sind die ersten 500 Tage nach August 2008.
+- Große Marktbewegungen brechen tendenziell aus flachen Basen aus. Bollinger-Bänder helfen, den Übergang von ruhigen zu aktiven Märkten zu erkennen.
+- Enge Bollinger-Bänder helfen, Optionen zu kaufen, wenn die Volatilität niedrig und die Optionen relativ billig sind. Weite Bänder helfen, Optionen zu schreiben, wenn die Volatilität hoch und die Optionen teuer sind.
+- Der Kauf von Optionen ist ein Verliererspiel, Profis schreiben Optionen. Weite Bollinger-Bänder können anzeigen, wann das Schreiben aktiver sein soll.
+- Wer Aktien oder Futures statt Optionen handelt, nimmt besser gewöhnliche Kanäle als Gewinnziele, weil ein Bollinger-Band ein bewegliches Ziel ist.
 
 ## Regeln und Kriterien
 

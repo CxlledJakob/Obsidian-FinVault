@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Limit Order
@@ -40,6 +40,8 @@ aktualisiert: 2026-12-13
 - Im Spread Trader sind die Limitpreise Grenzen auf den Spread, nicht auf die einzelnen Aktien. Lägen die Limits auf den Einzelaktien, genügten gewöhnliche Limit Orders, und der Spread Trader wäre überflüssig.
 - Der Spread Trader von Interactive Brokers gilt nur für Futures-Kalenderspreads. Aktienspreads werden paarweise über Generic Combo vorgegeben. Die fortlaufende Überwachung der Einstiegsbedingung funktioniert für Futures und Aktien.
 - Dave Mabe: Schon der Schritt, mit Limit Orders statt zum Markt zu handeln, kann die Performance über die Zeit spürbar verändern, weil Ein- und Ausstieg auf günstigen Niveaus erfolgen, statt den Markt zu jagen und zu den schlechtesten Zeitpunkten ein- und auszusteigen.
+- Eine Limit Order garantiert den Preis, aber nicht die Ausführung: sie wird zum genannten Preis oder besser gefüllt oder gar nicht.
+- Elder verwendet fast immer Limit Orders und greift auf Market Orders nur beim Setzen von Stops zurück.
 
 ## Funktionsweise
 
@@ -59,6 +61,9 @@ aktualisiert: 2026-12-13
 
 ## Regeln und Kriterien
 
+- Käufe zum Markt sind zu meiden, auch wenn der Trade verlockend ist; verpasst man einen Trade wegen einer Limit Order, bleiben Tausende Aktien und Dutzende Futures-Kontrakte als weitere Gelegenheiten.
+- Um Slippage zu senken, in ruhigen Marktphasen mit Limit Orders zu festgelegten Preisen long oder short gehen.
+- Limit Orders fast ausschließlich verwenden, außer beim Setzen von Stops, damit man nicht die Profis füttert, die von der Füllung von Market Orders leben.
 
 ## Risiken und Grenzen
 

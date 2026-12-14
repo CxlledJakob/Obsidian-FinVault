@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Panik
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-13
 - Panikverkauf ist extremes Volumen weit über dem Durchschnitt, bei dem einzelne Kaufkerzen den Markt nicht bremsen.
 - Der Indikator x2t für Panikverkäufe ist genau dann 1, wenn die mittelwertbereinigte IBM-Logrendite des Vortags höchstens minus 2,5 Prozent beträgt; er soll mögliches Panikverkaufen nach einem Tagesverlust von 2,5 Prozent oder mehr erfassen.
 - Kapitulation, das Aufgeben des letzten Bullen, heißt im Kindleberger/Minsky-Modell degenerierte Panik. Revulsion ist nicht genau dasselbe und tritt häufig erst nach der Kapitulation ein: Die Menschen sind so gezeichnet, dass sie überhaupt nicht mehr teilnehmen.
+- Ein Fall des wöchentlichen NH-NL unter minus 4.000 spiegelt eine unhaltbare Marktpanik. Dafür muss der Markt an fünf Tagen hintereinander im Schnitt 800 mehr tägliche New Lows als New Highs liefern.
 
 ## Kernaussagen
 
@@ -60,6 +61,18 @@ aktualisiert: 2026-12-13
 - Panik darf nie die Führung übernehmen.
 - Die Worte Don't Panic stehen auf dem Cover von The Hitchhiker's Guide to the Galaxy von Douglas Adams und gelten nach Chris im Handel.
 - Steenbarger: ein Notfallplan vermeidet die schlechten Entscheidungen, die aus Panik und aus fehlender Vorbereitung kommen. Unsicherheit lässt sich nicht aufheben.
+- Mengen schwingen von Panik zu Euphorie.
+- Schmelzen die Gewinne der Bullen zu Verlusten, verkaufen sie in Panik zu fast jedem Preis und treffen die Bids unter dem Markt. Panikverkauf lässt Märkte schnell fallen.
+- Dieselbe Angst lässt die Menge gleichzeitig alles abstoßen. Ist dieser Verkaufsanfall vorbei, bleibt dem Markt nur der Weg nach oben.
+- Die Tulpenmanie endete in Wellen von Panikverkäufen. Nach Mackay werden Menschen in der Menge verrückt und kommen langsam und einzeln wieder zu Verstand.
+- Eine plötzliche Preisänderung lässt Trader vor Schmerz aus Verlustpositionen springen. Wachsen die Verluste allmählich, können Verlierer sehr geduldig bleiben.
+- Scharfe Bewegungen lassen verlierende Trader ihre Verluste in Panik schneiden. Sind die schwachen Hände herausgeschüttelt und bleibt eine Volumenspitze, ist der Markt umkehrbereit.
+- Volumenspitzen im Abwärtstrend sind Explosionen der Furcht. Furcht ist stark, aber kurzlebig: die Leute laufen schnell, werfen Anteile ab, und der Trend kehrt dann wahrscheinlich um.
+- Die meisten halten einen Verlierer länger als sie sollten und steigen aus, wenn der Schmerz unerträglich wird; danach kehrt der Trend oft um. Das wiederholt sich, weil die meisten Menschen auf Stress ähnlich reagieren und ungefähr gleichzeitig aussteigen. Profis halten nicht aus, während der Markt sie schlägt.
+- Fällt die 2-Tage-EMA des Force Index auf das Fünffache oder mehr ihrer gewöhnlichen Tiefe und schnellt von diesem Tief zurück, wird in den kommenden Tagen eine Rally erwartet. Abwärts-Spikes spiegeln intensive Furcht, die nicht lange anhält.
+- Aufwärts-Spikes spiegeln übertriebenen Enthusiasmus und Gier, die lange anhalten können; das Zurückschnellen wird bei Abwärts-Spikes erwartet, nicht bei Aufwärts-Spikes.
+- Böden werden von Angst geformt, einer intensiveren und kürzer lebenden Emotion als der Gier, die die breiteren Tops formt.
+- Sind Short Percent of Float und Days to Cover hoch, kann eine Rally die Bären in panische Deckung scheuchen. Ausgequetschte Bären zahlen jeden Preis, um zu decken, und Short-Eindeckungsrallys sind deshalb besonders scharf.
 
 ## Funktionsweise
 
@@ -80,6 +93,8 @@ aktualisiert: 2026-12-13
 - Bei einem chaotischen Gefühl wird die Handelsgröße vorübergehend gesenkt, bis das Gefühl für den Markt zurück ist.
 - Die Probe geht vom Anfangsgewinn ohne Aufregung zum Rücksetzer, der einen Teil des Gewinns auffrisst, und wird wiederholt, bis auch dieser keine Furcht mehr auslöst.
 - Dieselben Marktbedingungen eines großen Verlusts werden erst vorgestellt und dann bei anfangs kleiner, steigender Größe real gestellt.
+- Solche massive Panik hält nicht an. Steigt der wöchentliche NH-NL wieder über minus 4.000, blinkt ein Kaufsignal, das Elder Spike nennt.
+- Der Spike versagte nur einmal in mehreren Jahrzehnten, im Oktober und November 2008, im schlimmsten Bärenmarkt eines Jahrhunderts.
 
 ## Risiken und Grenzen
 

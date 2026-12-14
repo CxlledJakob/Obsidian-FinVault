@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Kontrahentenrisiko
@@ -149,6 +149,24 @@ aktualisiert: 2026-12-13
 - Steht das garantierte Papier gegen ein getrennt betriebenes Vermögen, kann seine Stellung entweder von seinen eigenen Ergebnissen oder von denen des Garanten abhängen. Die Emission muss nur eine von drei Prüfungen bestehen: die Gewinne der emittierenden Gesellschaft, unabhängig von der Garantie; oder die verbundenen Gewinne und Lasten der emittierenden und der garantierenden Gesellschaft; oder die Gewinne der garantierenden Gesellschaft, angesetzt auf ihre eigenen Lasten plus ihre Garantien. Im typischen Fall gehört das in die Garantie einbezogene Vermögen zum Gesamtunternehmen, sodass die Gewinne daraus und die garantierten Zahlungen in einem einzigen Gewinnausweis stehen.
 - Anleihen einer Tochter einer starken Gesellschaft gelten allgemein als gut geschützt, nach der Theorie, die Mutter werde für alle Pflichten ihrer Glieder sorgen. Die übliche konsolidierte Erfolgsrechnung bestärkt diese Sicht, weil alle Töchterzinsen als Last auf die verbundenen Gewinne erscheinen, vorrangig vor Vorzugs- und Stammaktien der Mutter. Ist die Mutter nicht durch Garantie, Pacht oder direkte Übernahme vertraglich verantwortlich, kann diese Darstellung irreführen. Die Mutter kann bereit sein, ihre Investition in einem unrentablen Teil aufzugeben und ihn den Anleihegläubigern der Tochter zu überlassen.
 - Aus der Sicht der festverzinslichen Anlage darf nichts Wichtiges als gegeben hingenommen werden. Eine Töchteranleihe soll nicht aufgrund des Ausweises der Mutter gekauft werden, es sei denn, die Mutter hat für die betreffende Anleihe direkte Verantwortung übernommen. In den anderen Fällen kann nur der Ausweis der Tochter selbst die Grundlage für die Annahme ihrer Anleihen sein. Dass die Mutter die Anleihen der Tochter aus finanziellem Interesse auch ohne Pflicht schützen mag, ist nur bei einem Kauf auf spekulativer Basis ein gültiger Gesichtspunkt, also mit Chance auf Kapitalgewinn, und rechtfertigt nicht den Kauf der Anleihe zu einem vollen Investmentpreis.
+- Ein CFD ist ein Vertrag zwischen dem einzelnen Trader und einem Anbieter, und die Anbieter können unterschiedliche Konditionen stellen. Jeder CFD entsteht, indem ein Trade mit einem Anbieter auf einen Basiswert eröffnet wird.
+- Die Emittenten kontrollieren Bid-Ask-Spreads und die Preise der Kontrakte. Diese Preise können von den Kursen der Basiswerte abweichen. Der Retail-Kunde spielt gegen ein professionelles Team, das während des Spiels die Torpfosten versetzen kann.
+- Ein Kunde aus Neuseeland schrieb, bei CFDs müsse man nicht nur den Markt schlagen, sondern auch das Kasino. Der Anbieter kann für sein Instrument setzen, welche Preise er will. Dass es manchmal den Aktienmarkt nachbildet, macht es nicht zum Handel an der Börse.
+- CFDs sind in den USA verboten, wegen der Beschränkungen der Securities and Exchange Commission. Zum Zeitpunkt des Textes sind sie unter anderem in Australien, Kanada, Frankreich, Deutschland, Hongkong, Irland, Italien, Japan, den Niederlanden, Neuseeland, Norwegen, Polen, Portugal, Singapur, Südafrika, Spanien, Schweden, der Schweiz und dem Vereinigten Königreich verfügbar.
+- Der nackte Optionsschreiber hinterlegt seine Writes mit Cash auf dem Konto. Sein Risiko ist unbegrenzt, wenn die Position gegen ihn läuft. Der Covered Writer kann liefern, der nackte Schreiber muss zahlen, auch wenn die Aktie am nächsten Morgen 50 Dollar höher eröffnet.
+- Bei Futures bleibt das Margin-Geld beim Clearinghouse als Sicherheit, damit die Lieferung angenommen wird, wenn der Kontrakt fällig wird. Früher hieß diese Margin honest money.
+- Futures binden Käufer und Verkäufer. Anders als bei einer Option kann man nicht einfach weggehen. Läuft der Markt dagegen, muss der Trade mit Verlust geschlossen oder die Margin erhöht werden.
+- Ohne Reserven verkauft der Broker den Future-Trader beim Margin Call mit Verlust aus.
+- Bei Aktien, Futures und Optionen ist der Broker der Beauftragte: Er führt aus, verdient eine Gebühr und ist am Gewinn oder Verlust des Kunden nicht beteiligt. In den meisten Forex- und CFD-Häusern nimmt der Broker die Gegenseite jedes Trades ein. Verliert der Kunde, gewinnt das Haus.
+- Die meisten Forex-Häuser bucketen Kundenorders: Sie nehmen sie an, ohne einen Trade auszuführen, und verlangen Spread, Kommission und Zinsen für nicht vorhandene Geschäfte.
+- Das Haus geht nur dann in den echten Markt, wenn sich Kundenorders auf derselben Seite eines Paares auf mehr als eine Million Dollar ballen. Dann sichert es die eigene Exposition ab.
+- Über Nacht werden Zinsen auf Phantompositionen berechnet, obwohl das Haus nur die Gegenseite hält. Zusätzlich kann eine tägliche Resettlement-Gebühr in Höhe des vollen Spreads anfallen.
+- Elder handelt Devisen über elektronische Währungs-Futures, nicht über Forex-Häuser. Futures-Broker arbeiten für den Kunden. Es gibt Kontrakte für die großen Paare und Minikontrakte für Euro/Dollar und Yen/Dollar.
+- Sein Test großer, ungewöhnlich dimensionierter Nachtorders zeigte nur zwei Häuser, deren Orders im Tape erschienen. Der Rest hatte die Orders offenbar gebucketet.
+- Der echte Devisenmarkt ist ein Nullsummenspiel gut kapitalisierter Profis, viele bei Banken, gegen unterkapitalisierte Retail-Trader mit Informationsnachteil.
+- Die CFTC richtete im August 2008 eine Taskforce gegen Devisenbetrug ein. Im Januar 2010 nannte sie unter anderem Solicitation Fraud, fehlende Transparenz bei Preis und Ausführung, Ignorieren von Beschwerden und das Ansprechen unerfahrener, älterer und vermögensarmer Personen.
+- Das Wall Street Journal nennt nach CFTC-Unterlagen einen durchschnittlichen Verlust des einzelnen Devisenopfers von etwa 15.000 Dollar. Genannte Betrugsformen sind Churning, nutzlose Software, schlecht geführte Managed Accounts, falsche Werbung und Schneeballsysteme.
+- Häuser bezahlen Mitarbeiter mit einem Anteil der eingeworbenen Kundeneinlagen, weil sie das Geld der Kunden als praktisch schon ihres behandeln.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-14
 ---
 
 # Ask
@@ -60,6 +60,10 @@ aktualisiert: 2026-12-11
 - Im Freiverkehr kann die letzte Transaktion unbekannt sein; der Broker beschafft dann nur Bid- und Ask-Preise.
 - Bei der alten Notierung „10 1/2 bid, 10 5/8 asked“ verlangten die Verkäufer 10,625 Dollar je Aktie.
 - Heute wird in Pennies gehandelt, zum Beispiel 10,50 Dollar Bid und 10,51 Dollar Asked.
+- Eine Market Order kauft zum Ask, also auf der hohen Seite des Bid-Ask-Spreads, und viele professionelle Trader leben gut davon, solche Orders zu füllen.
+- Der Ask ist das, was ein Verkäufer für seine Ware verlangt; Käufer wollen so wenig wie möglich zahlen und können warten, bis die Preise fallen, oder das Verlangte zahlen.
+- Ein Trade entsteht, wenn ein eifriger Bulle die Bedingungen des Verkäufers akzeptiert und aufzahlt.
+- Die Menge der noch unentschiedenen Trader setzt den Käufer unter Druck: denkt er zu lange, kann ein anderer ihm zuvorkommen, deshalb ist er eher bereit, den Ask zu akzeptieren.
 
 ## Funktionsweise
 

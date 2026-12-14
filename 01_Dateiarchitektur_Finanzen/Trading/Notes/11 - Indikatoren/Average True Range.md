@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-14
 ---
 
 # Average True Range
@@ -19,6 +19,7 @@ aktualisiert: 2026-11-29
 ## Kurzdefinition
 
 - Bei den Turtle Tradern ist N der 20-Tage-exponentielle gleitende Durchschnitt der True Range und steht für die durchschnittliche Preisbewegung des Assets über 20 Tage, also seine Volatilität.
+- Die Average True Range mittelt die True Ranges über eine gewählte Periode, zum Beispiel 13 Tage, und macht die Volatilität sichtbar.
 
 ## Kernaussagen
 
@@ -35,6 +36,10 @@ aktualisiert: 2026-11-29
 - Die True Range ist das Maximum aus Tageshoch minus Tagestief, Tageshoch minus Schluss des Vortags und Schluss des Vortags minus Tagestief.
 - N wird fortgeschrieben als 19 mal N des Vortags plus die heutige True Range, das Ganze geteilt durch 20.
 - N gilt als die Volatilität einer Bewegung von einer Standardabweichung.
+- Die Mitte einer hohen Wide-Range-Bar dient tendenziell als kurzfristige Unterstützung.
+- Weil Volatilität ein Schlüsselfaktor ist, werden ATR-Linien über und unter einem gleitenden Durchschnitt gezeichnet, um die aktuelle Volatilität für Entscheidungen sichtbar zu machen.
+- Kerry Lovvorn legt nicht einen, sondern drei Kanäle um einen gleitenden Durchschnitt. Ihre Breite kommt von der Average True Range, gesetzt auf eine, zwei und drei ATRs Abstand.
+- Normale Bewegungen bleiben tendenziell im 1-ATR-Kanal. Nur extreme Bewegungen gehen über drei ATRs hinaus, und das zeigt eine nahe Umkehr an.
 
 ## Voraussetzungen
 
@@ -43,15 +48,31 @@ aktualisiert: 2026-11-29
 
 - Ein Stop bei 1N hat an einem Tag etwa 16 Prozent Wahrscheinlichkeit auszulösen, nur die linke Seite der Verteilung als Verluste gezählt, ungefähr einmal alle 6,25 Tage.
 - Ein Stop bei 2N, zwei Standardabweichungen, hat nur rund 2 Prozent Chance, 2,3 von 100 Tagen oder einmal alle 43,5 Tage.
+- Kerry Lovvorn zeichnet drei Linienpaare um einen gleitenden Durchschnitt: bei einer, zwei und drei ATRs über und unter einem EMA. Sie dienen Einstiegen, Stops und Gewinnzielen.
+- Normale Rückläufe laufen nahe der Marke minus eine ATR unter dem EMA aus; gekauft wird unter dem Wert, also unter dem EMA, und die Frage ist, wie weit darunter.
+- Der Stop soll mindestens eine ATR vom Einstieg entfernt liegen. Alles Nähere steht im normalen Marktrauschen und wird leicht von einer zufälligen Kurzbewegung getroffen. Weiter weg wird er eher nur von einer echten Umkehr getroffen.
+- Nach dem Kauf werden, je nach bullischer Einschätzung, Gewinnorders bei +1, +2 oder sogar +3 ATR gelegt. Kerry steigt in Schritten aus: ein Drittel bei 1 ATR, ein weiteres Drittel bei 2 ATR, der Rest bei 3 ATR.
+- Es ist sehr ungewöhnlich, dass ein Markt längere Zeit außerhalb von drei ATRs handelt; das sind Extrembewegungen. Außerhalb der drei ATRs, aufwärts oder abwärts, ist ein Rücksetzer zu erwarten.
+- ATR-Kanäle umschließen nicht nur Preise, sondern auch technische Indikatoren, um Extremniveaus zu finden, an denen Trends wahrscheinlich umkehren. Elder nutzt ATR-Kanäle auf den Wochencharts des Force Index.
 
 ## Regeln und Kriterien
 
+- Ein Stich über plus 3 ATRs ist eine Warnung: Der Aufwärtstrend hat ein Extrem erreicht. Danach ist zu beobachten, ob plus 2 ATRs halten.
+- Können die Preise nicht über plus 2 ATRs halten, werden Long-Positionen mit Gewinn geschlossen.
+- Ein Rückgang, der bei minus 2 ATRs stoppt, ist ein Zeichen der Bodenbildung. Halten die Preise danach über minus 2 ATRs, wird der Boden aufgebaut.
+- Ein falscher Abwärtsausbruch, der minus 3 ATRs erreicht und dieses Tief verwirft, ist ein Kauf.
+- Kerry Lovvorn setzt ATR-Stops: Wird während eines Preisbars eingestiegen, liegt der Stop mindestens eine Average True Range vom Extrem dieses Bars entfernt. Ein Stop bei zwei ATR ist noch sicherer.
+- Derselbe ATR-Abstand kann als Trailing Stop bei jedem neuen Bar nachgezogen werden. Das Prinzip ist, den Stop außerhalb des Marktrauschens zu legen.
+- Der gezeigte 2-ATR-Stop am S&P 500 ist ein Close-only-Stop. Intraday-Kreuzungen zählen nicht. Der Markt muss unter dem Stop schließen, damit er greift.
+- Ein Spike Bounce liegt vor, wenn der 20-Tage-New-High-New-Low-Index unter minus 500 fällt und danach wieder über dieses Niveau steigt. Die rote Linie läuft zwei ATR unter den Hochs der S&P-Bars, solange das Signal gilt.
+- Die Spike-Bounce-Signale A, B und C waren sehr ergiebig, E war zur Zeit der Niederschrift noch aktiv, D endete mit Verlust. Es gibt keine universell profitablen Signale.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Abbildung 41.2 zeigt RSOL im Tageschart mit 21-Tage-EMA, Kanälen bei 1, 2 und 3 ATR, MACD-Histogramm 12-26-9 und dem Impulse-System. Die Flächen A bis I setzen Warnung, Verkauf, Bodenalarm und den Kauf am falschen Abwärtsausbruch genau auf diese ATR-Abstände.
 
 ## Unterschiedliche Quellenpositionen
 

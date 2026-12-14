@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Exit-Logik
@@ -207,6 +207,31 @@ aktualisiert: 2026-12-13
 - In choppy Märkten werden erfolgreiche Trades kürzer gehalten, um den Move zurück in die Range oder den Ausbruch zu nutzen, statt auf ferne Ziele zu warten.
 - Läuft der Markt in die richtige Richtung, wird der ursprüngliche Plan bekräftigt: nichts hat sich geändert.
 - Die Buchgewinne werden dabei nicht verbucht, und der erste Rücksetzer wird nicht genutzt, um einen verpassten besseren Ausstieg nachzuholen.
+- Läuft der Trade gegen einen, werden die Verluste geschnitten. Mit der Menge wird nicht gestritten; das Urteil entscheidet nur, wann man geht.
+- Der rationale Schritt ist, die Realität anzunehmen und den verlierenden Trade zu schließen, statt zu feilschen oder auf Vergebung zu hoffen.
+- Lässt sich die Fassung nicht zurückgewinnen, werden alle Trades geschlossen und das Konto flach gestellt.
+- Die Ausstiegsbedingungen stehen schriftlich fest, bevor die Position eröffnet wird. Bei offener Position darf der Plan nicht geändert werden.
+- Ein disziplinierter Trader nimmt Gewinne an den Zielen und schneidet Verluste kurz ab. Vor dem Trade stehen Einstieg, Ziel und Stop fest.
+- Triple Screen setzt Gewinnziele auf den langfristigen Charts und Stops auf der mittleren Zeitebene: Ziele auf der Woche und Stops auf dem Tag, beim Paar 25 und 5 Minuten das Ziel auf 25 Minuten und den Stop auf 5 Minuten.
+- Beim Kauf eines Rücksetzers auf dem Tageschart ist die Wertzone des Wochencharts ein gutes Ziel.
+- Triple Screen verlangt ziemlich enge Stops, weil in Richtung der Marktströmung gehandelt wird und verlierenden Trades wenig Raum bleibt: mit der Strömung gehen oder aussteigen.
+- Ein kurzfristiger Momentum-Trader nimmt Gewinne, sobald eine der beiden Zeitebenen nach Blau verblasst.
+- Schräge rote Pfeile zeigen blaue Balken nach einer Serie grüner Balken weit weg vom Wert. Die Bullen würgen ab; das ist die Zeit, Kasse zu machen und auf die nächste Kaufgelegenheit zu warten.
+- Das Impulse-System hilft zu erkennen, wann ein Trend zu schwächeln beginnt, und legt einen Ausstieg nahe.
+- Ein kurzfristiger Momentum-Trader schließt, sobald die Impulsfarbe die Traderichtung auch nur auf einer der beiden Zeitebenen nicht mehr stützt. Gewinne werden genommen, wenn das Kaufsignal verschwindet, ohne auf ein Verkaufssignal zu warten.
+- Gewöhnlich dreht das tägliche MACD-Histogramm vor dem wöchentlichen. Tickt es in einem Aufwärtstrend nach unten, schwächt das Aufwärtsmomentum.
+- Shorts werden gedeckt, sobald das Impulse-System auch nur auf einer Zeitebene aufhört, rot zu sein. Der dynamischste Teil des Rückgangs ist vorbei.
+- Das System legt vorsichtige Einstiege und schnelle Ausstiege nahe. Anfänger springen hinein und brauchen sehr lange für den Ausstieg, in der Hoffnung, der Markt drehe zu ihren Gunsten.
+- Ein Swing-Trader darf im Trade bleiben, wenn eine Zeitebene blau wird. Long und eine Zeitebene wird rot: verkaufen und an die Seitenlinie. Short und das System wird grün: die Short-Position decken.
+- Eingestiegen wird, wenn ein Trendmuster entsteht, ausgestiegen, wenn es wieder im Chaos versinkt.
+- Gewinnmitnahme liegt am Wert oder an der Kanallinie: bei steigendem Kanal an der oberen Linie, bei fallendem Kanal an der unteren Linie.
+- Nach einem Stoß über die obere Linie und der Rückkehr zum Durchschnitt wird die Long-Position verkauft, wenn der Markt wieder die Oberseite des Kanals erreicht. Nach einem Bruch unter die untere Linie werden Shorts gedeckt, wenn die Preise zur unteren Kanallinie zurückkehren.
+- Bei den ATR-Kanälen werden Long-Gewinne genommen, wenn die Preise nicht über plus 2 ATRs halten.
+- Die Liste der Ausstiegstaktiken ist länger als die der Strategien. Ausgestiegen wird, weil das Ziel oder der Stop getroffen wurde, weil der Kurs die Value-Zone oder das Envelope erreicht, weil der Trade nirgendwohin läuft oder zu drehen beginnt. Zwei negative Ausstiege heißen, den Schmerz nicht auszuhalten oder einen Junk-Trade erst nach dem Einstieg zu erkennen.
+- Auf dem Long-Tradebill ist das A-Ziel 30 Prozent der Höhe des Tageskanals, addiert zum Einstiegspreis.
+- Der Soft-Stop bleibt im Kopf. Der harte oder katastrophale Stop ist die echte Order und darf auf dem Long-Tradebill nicht tiefer liegen als der Stop aus Abschnitt 3.
+- Nach dem Einstieg werden drei Schritte abgehakt: den Stop legen, einen Tagebucheintrag anlegen und eine Gewinnmitnahme-Order platzieren.
+- Die Nachschau geschlossener Trades zeigte zwei Ausstiegsprobleme. Die Stops waren etwas zu eng, und ein leicht höherer Risikobetrag verringerte die Whipsaws deutlich und brachte unterm Strich mehr. Kurzfristige Swing-Trades waren oft gut, größere Trends, die aus diesen Bewegungen entstanden, wurden oft verpasst; die Methoden wurden danach angepasst.
 
 ## Risiken und Grenzen
 
@@ -226,6 +251,8 @@ aktualisiert: 2026-12-13
 - Im GLD-GDX-Spread wird jede Position geschlossen, wenn der Betrag des Z-Scores höchstens 1 ist, der Spread also innerhalb einer Standardabweichung um sein Trainingsmittel liegt.
 - Mit Einstieg bei 1 und Ausstieg bei 0,5 Standardabweichungen steigt die Sharpe Ratio im Training von etwa 2,3 auf 2,9 und im Test von etwa 1,5 auf 2,1. Dieser Satz ist damit besser.
 - Oft verschlechtert eine auf dem Training optimierte Schwelle das Testset. Dann zählt ein auf beiden Mengen gutes Paar, nicht unbedingt das auf dem Training beste.
+- Beim Short in Discovery Communications (DISCA) hieß die Strategie „fading an extreme“ und die Ausstiegstaktik „started turning“. Die Nachschau zwei Monate später bestätigte beide Entscheidungen. Die Lehre: beim nächsten gleichen Muster einsteigen.
+- Beim Kauf von Molycorp (MCP) hieß die Strategie „pullback to value“. Am Folgetag wurde mit kleinem Gewinn verkauft. Die Nachschau zeigte, dass die Wiederaufnahme des Bärentrends verpasst wurde; der kleine Gewinn war richtig, ein großer Trade wurde übersehen. Die Lehre: geschlossene Trades noch etwa eine Woche beobachten und bereit sein, wieder einzusteigen oder umzukehren.
 
 ## Unterschiedliche Quellenpositionen
 

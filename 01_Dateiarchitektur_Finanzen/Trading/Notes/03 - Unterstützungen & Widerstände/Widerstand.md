@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Widerstand
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-13
 ## Kurzdefinition
 
 - Auf einem Chart ist die Widerstandslinie die obere Grenze, über die die Preise kaum vorstoßen. Üblicherweise wird sie aus vergangenen Preisen geschätzt.
+- Widerstand ist ein Preisniveau, an dem Verkauf stark genug ist, einen Aufwärtstrend zu unterbrechen oder umzukehren. Er liegt wie eine Decke über dem Preis.
 
 ## Kernaussagen
 
@@ -104,6 +105,21 @@ aktualisiert: 2026-12-13
 - Point-and-Figure-Charts bilden Unterstützung und Widerstand gut ab.
 - Die künftige Ichimoku-Wolke zeigt mögliche Unterstützungs- und Widerstandsbereiche.
 - Die Prinzipien der Proportion, darunter die 50-Prozent-Regel als bekanntestes, gehören auf Ratio-Charts und werden zusammen mit anderen Indikatoren genutzt.
+- Der Markt erinnert Preisniveaus. Horizontaler Widerstand ist deshalb sinnvoll, diagonale Trendlinien sind subjektiv und offen für Selbsttäuschung.
+- Profis beobachten, ob die Menge jüngste Widerstandsniveaus durchbricht.
+- Widerstandszonen aus horizontalen Preisniveaus gehören zu den wenigen klassischen Mustern, die objektiv genug sind.
+- Widerstand ist dort, wo Verkäufer mit größerer Intensität verkaufen, als Käufer kaufen.
+- Rallys scheinen oft an einer unsichtbaren Decke zu stoppen. Die obere Kanallinie zeigt, wo den Bullen die Kraft ausgeht und der Markt überbewertet ist.
+- Verkäufe aus Gewinnmitnahmen und neuen Shorts deckeln den Anstieg, sobald die Preise über den Wert steigen.
+- Bei relativ flachem Kanal ist die Nähe zur Oberseite fast immer ein guter Verkauf.
+- Eine Rally, die die obere Kanallinie nicht erreicht, ist bärisch.
+- An der oberen Linie ist die Massen-Bullishness übertrieben.
+- Ein Stich über plus 3 ATRs warnt vor einem Extrem des Aufwärtstrends. Halten plus 2 ATRs nicht, werden Longs geschlossen.
+- Rohstoffe handeln selten über bestimmten Preisdecken. Die Decke hängt von den Substitutionskosten ab.
+- Wird Sojaschrot, ein wichtiges Futtermittel, zu teuer, wechselt die Nachfrage zu Fischmehl. Wird Zucker zu teuer, wechselt die Nachfrage zu Maissüßstoffen.
+- Weder Boden noch Decke sind in Stein gemeißelt. Märkte können sie kurz verletzen.
+- Die meisten Spekulanten haben nicht den Mut, einen Markt zu shorten, der nahe Rekordhochs kocht. Die menschliche Natur arbeitet gegen den Verkauf an der Decke und den Kauf am Boden.
+- Hedger dominieren tendenziell die Short-Seite der Märkte, während die meisten Spekulanten dauerhafte Bullen sind.
 
 ## Funktionsweise
 
@@ -117,6 +133,10 @@ aktualisiert: 2026-12-13
 - Gelingt der Bruch einer lange gehaltenen Decke, ist der überwundene Widerstand bedeutender, und danach liegt eine starke Plattform.
 - Die Wertspanne aus einem Bewertungsmodell kann die Niveaus bestimmen: Der maximale Wert wird zur Widerstandslinie und der minimale Wert zur Unterstützungslinie.
 - Bewertung spielt im Charting kaum eine Rolle. Ein Weg, sie zu nutzen, ist, Widerstand und Unterstützung daraus zu bestimmen.
+- Gezeichnet wird horizontal durch zwei oder mehr Hochs, besser am Rand der Stauzone als an den Extrempreisen, die nur die Panik der schwächsten Trader zeigen.
+- Kleiner Widerstand lässt pausieren, großer lässt drehen. Verkäufe an der Decke machen die Wirkung zur sich selbst erfüllenden Erwartung.
+- Nach einem Bruch nach unten wird der Ausbruchspunkt zum Widerstand, weil Bullen dort glatt werden wollen und Bären die verpasste Short-Chance nutzen.
+- Nach einem entschiedenen Bruch nach oben wird der alte Widerstand zur Unterstützung.
 
 ## Voraussetzungen
 
@@ -125,6 +145,12 @@ aktualisiert: 2026-12-13
 
 - Der Stop sitzt auf der anderen Seite der Stauzone.
 - An einem mehrfach gescheiterten Hoch wird short gegangen, wenn Volume Price Analysis und die Zeitebenen bestätigen, oder das Niveau wird nach einem Bruch als starkes Fundament behandelt.
+- Gewinnziele von Positionstrades liegen gewöhnlich an früheren Widerständen und Unterstützungen. Zusammen mit gleitenden Durchschnitten und Hüllen zeigen diese Niveaus, was genug ist.
+- VRSN schloss über dem gestrichelten Widerstand und öffnete am nächsten Tag wieder darunter. Der gescheiterte Widerstand wurde zum Short, die Deckung erfolgte in der Value Zone und nicht erst an einem fernen Ziel.
+- Die obere Kanallinie dient als Ziel. Bei EGO lag sie auf dem 25-Minuten-Chart nahe 9,75 Dollar. Weizen zielte nahe 680 Cent an der oberen Kanallinie.
+- IGOI handelte knapp über 3 Dollar. Das alte Hoch lag über 60 Dollar, markiert durch einen Känguru-Schwanz. Zwei Zwischenrallyes scheiterten nahe 22 Dollar und nahe 15 Dollar. Das erste Ziel liegt nahe 15 Dollar, das nächste nahe 22 Dollar. Jede der früheren Rallyes holte etwa die Hälfte des vorigen Bärenmarkts zurück.
+- Im Abwärtstrend ist Rauschen der Teil der Tagesrange, der über das Hoch des Vortags ragt. Short-Stops gehören außerhalb dieses Rauschens und nicht einen Tick über das auffällige Hoch, an dem sich die Stops sammeln.
+- Fallen Angels sind Aktien, die mehr als 90 Prozent von ihrem Hoch verloren haben, den Fall gestoppt haben, einen Boden gebildet haben und langsam steigen. Eine Aktie, die 90 Prozent verloren hat, hätte sterben dürfen. Entscheidet sie sich zu leben, ist eine Rallye wahrscheinlich. Die beste Suche ist, wenn ein Bärenmarkt Bodenbildungszeichen zeigt.
 
 ## Regeln und Kriterien
 
@@ -166,6 +192,9 @@ aktualisiert: 2026-12-13
 - Ohne deutlich überdurchschnittliches Volumen ist der scheinbar gebrochene Widerstand eine Falle.
 - Die Opening-Gap-Long-Bedingung ist erfüllt, wenn das Open über dem Vortageshoch mal (1 plus 0,1 mal der verschobenen 90-Tage-Standardabweichung der Close-to-Close-Rendite) liegt.
 - Vor dem 38-Prozent-Zeitretracement ist an einem Preisziel mit Momentumumkehr eher nur vorübergehender Widerstand zu erwarten, kein Abschluss der Korrektur.
+- Ein Schluss zurück in der Stauzone nach einem falschen Ausbruch nach oben ist ein Short-Signal, mit Stop nahe dem Hoch des Fehlausbruchs.
+- Nähert sich der gerittene Trend dem Widerstand, wird der Schutzstop enger gezogen. Auf dem Wochenchart wiegt Widerstand schwerer als auf dem Tageschart.
+- Die Höhe staffelt sich mit einem, drei und sieben oder mehr Prozent des Marktwerts von klein über mittel bis groß genug, einen Haupttrend aufzuhalten. Die Dauer staffelt sich mit zwei Wochen, zwei Monaten und zwei Jahren. Sehr alte Decken werden schwächer.
 
 ## Risiken und Grenzen
 
@@ -189,6 +218,7 @@ aktualisiert: 2026-12-13
 - Der ES hatte am Morgen des 10. März 2008 eine größere Widerstandszone erreicht, mit drei kleineren 100-Prozent-APPs, dem 127-Prozent-Ext-Ret von Welle B, dem 50-Prozent-Retracement vom Hoch des 7. März und dem 78,6-Prozent-Retracement vom frühen Hoch desselben Morgens.
 - Die Sojabohnen wurden am 13. Juli geschlossen, als die Zwei-Standardabweichungs-Decke des Regressionskanals berührt wurde.
 - Beim Goldman-Sachs-Software-ETF dient die obere Hülle in etwa 19 Monaten Daten nur einmal als Widerstand. Sie ist zu weit konstruiert, um regelmäßig praktisch nützlich zu sein.
+- Der Dow-Bereich 950 bis 1050 beendete von 1966 bis 1982 die großen Rallyes und wurde nach dem Durchbruch zur Unterstützung. Gold scheiterte viermal an 1.000 Dollar je Unze und machte das Niveau nach dem fünften Bruch zur Unterstützung.
 
 ## Unterschiedliche Quellenpositionen
 

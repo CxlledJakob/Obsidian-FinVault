@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-14
 ---
 
 # Attention Effect
@@ -39,6 +39,12 @@ aktualisiert: 2026-11-05
 - Simons und Chabris (1999): Wer die Pässe des weißen Basketballteams zählte und Ungewöhnliches melden sollte, übersah zu 46 Prozent, dass ein Gorilla ins Bild lief, in die Kamera sah und sich auf die Brust schlug.
 - Anleger suchen den großen Auslöser und verpassen dabei die kumulative Wirkung kleiner Nachrichtenstücke. Die Presse nährt den Mythos, jede noch so kleine Marktbewegung habe eine rationale Erklärung.
 - Eher abgerufen wird lebhafte, stark publizierte oder jüngere Information. Das Gedächtnis ist ein mentaler Prozess, in den die Wahrheit nur einer von mehreren Inputs ist und nicht der hauptsächliche.
+- Die Titelseiten großer Wirtschaftsmagazine dienen als Kontraindikatoren. Steht ein Bulle auf dem Cover, ist das gewöhnlich ein guter Zeitpunkt, Gewinne auf Longs mitzunehmen. Ziert ein Bär das Cover, kann ein Boden nicht weit sein.
+- Drei oder mehr Anzeigen, die in einer großen Zeitung oder Zeitschrift dieselbe Gelegenheit anpreisen, warnen vor einem unmittelbar bevorstehenden Top.
+- Nur ein fest etablierter Aufwärtstrend durchbricht die Trägheit mehrerer Brokerhäuser. Bis alle den Trend erkennen, Empfehlungen formulieren, Anzeigen produzieren und schalten, ist der Trend sehr alt.
+- Die Anzeigen auf der Rohstoffseite des Wall Street Journal sprechen den bullischen Appetit der am wenigsten informierten Trader an und empfehlen fast nie den Verkauf, weil Amateure sich für Shorts schwer begeistern lassen.
+- Eine Anzeige für eine Anlage erscheint nie, wenn ihr Preis niedrig ist. Preisen an einem Tag drei oder mehr Anzeigen Gold oder Silber an, ist es Zeit, technische Indikatoren auf Short-Signale zu prüfen.
+- Pump-and-Dump-Betreiber warten auf einen Aufwärtstrend, um ihre Opfer zu ködern. Taucht eine überdurchschnittliche Zahl von Werbebotschaften im Spam-Filter auf, ist das Top nicht weit.
 
 ## Funktionsweise
 
@@ -57,6 +63,7 @@ aktualisiert: 2026-11-05
 
 ## Beispiele
 
+- Geld fließt in Penny Stocks, wenn der Markt steigt, und trocknet aus, wenn er fällt. Nach neuen Hochs und guten Nachrichten springt das Volumen dieser Lotterielose oft nach oben. Rutscht der Aktienmarkt ab, trocknet ihr Volumen aus.
 
 ## Unterschiedliche Quellenpositionen
 

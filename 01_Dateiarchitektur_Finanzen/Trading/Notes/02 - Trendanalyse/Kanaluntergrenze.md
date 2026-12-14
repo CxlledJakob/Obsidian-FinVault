@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-14
 ---
 
 # Kanaluntergrenze
@@ -39,6 +39,9 @@ aktualisiert: 2026-11-29
 - Im Abwärtstrend wird die entsprechende untere Begrenzung zuerst vom ersten Pivot-Tief gesetzt und danach von den folgenden tieferen Tiefs.
 - Die Untergrenze entsteht während der Bewegung. Eine erst hinterher gezogene Linie zeigt dasselbe Endergebnis, lässt den Einstieg aber am Ende des Trends statt am Anfang.
 - Fehlen diese Tiefs, während der Preis nur mit durchschnittlichem oder schwächerem Volumen steigt, entwickelt sich der Kanal nicht.
+- Die untere Kanallinie ist EMA minus Kanalkoeffizient mal EMA.
+- Unter der unteren Kanallinie ist der Markt unterbewertet. Die Linie zeigt, wo die Bären erschöpft sind.
+- An der unteren Linie stehen die Bullen mit dem Rücken zur Wand und wehren die Bären ab.
 
 ## Voraussetzungen
 
@@ -50,6 +53,12 @@ aktualisiert: 2026-11-29
 ## Regeln und Kriterien
 
 - Soll der Preis im Bracket bleiben, ist am unteren Extrem, unter dem Mittel, responsive Kauf zu erwarten.
+- Eine strenge Regel verbietet Shorts unter der unteren Kanallinie.
+- Ist der Kanal relativ flach, ist der Markt nahe dem Boden fast immer ein guter Kauf.
+- Ein Bruch unter die untere Linie in einem scharfen Abwärtstrend zeigt, dass ein Rücklauf zum gleitenden Durchschnitt wahrscheinlich ist und eine weitere Short-Gelegenheit bietet. Die Rückkehr zur unteren Linie ist der Zeitpunkt, Shorts zu decken.
+- Kaufsignal: Preise an der unteren Linie und eine bullische Divergenz.
+- Fällt der Kanal, werden Shorts an der unteren Kanallinie gedeckt.
+- Fallen die Preise nahe an die untere Linie und werden alle bärisch, ist es Zeit, über Käufe nachzudenken.
 
 ## Risiken und Grenzen
 
@@ -57,6 +66,8 @@ aktualisiert: 2026-11-29
 
 ## Beispiele
 
+- Im Euro-Future markiert ein Fall unter die untere Linie eine depressive Episode, Buchstabe D.
+- Im SIX-Chart liegen die Flächen A und D an der unteren Kanallinie. A warnt mit einem neuen MACD-Rekordtief vor einem erneuten Test, D ist der Kauf zusammen mit der bullischen Divergenz zwischen A und D.
 
 ## Unterschiedliche Quellenpositionen
 

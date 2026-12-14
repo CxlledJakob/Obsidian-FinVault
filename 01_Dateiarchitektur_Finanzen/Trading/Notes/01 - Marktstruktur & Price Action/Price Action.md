@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Price Action
@@ -51,6 +51,19 @@ aktualisiert: 2026-12-13
 - Corey Rosenblooms größte Verschiebung der Performance kam, als er Märkte und Preisverhalten begrifflich las, statt von Indikatoren oder Nachrichtenberichten getrieben zu sein.
 - Vorher hielt er mehrere Indikatoren für das Geheimnis; zu viel widersprüchliche Information war frustrierend und unprofitabel. Auch mit weniger Indikatoren waren die Ergebnisse oft nicht besser als Zufallseinstiege.
 - Märkte handeln klar nicht isoliert. Er begann, sie als ein großes Schachspiel zu sehen.
+- Jeder Preis ist ein momentaner Wertekonsens aller Marktteilnehmer, ausgedrückt in Handlung.
+- Die Eröffnung eines Tagesbars setzen vor allem Amateure, deren Orders über Nacht auflaufen. Den Schluss setzen weitgehend Profis, die den Tag über handeln und die letzte Stunde dominieren.
+- Eröffnungen liegen am häufigsten nahe dem Hoch oder dem Tief des Tagesbars. Der frühe Handel der Amateure erzeugt ein emotionales Extrem, von dem die Preise später zurückprallen.
+- Amateure sind besonders früh am Tag und früh in der Woche aktiv. Viele Profis nehmen in der letzten Stunde Gewinne mit, um nichts über Nacht zu halten.
+- Profis handeln als Gruppe gegen die Amateure: sie kaufen tiefere Eröffnungen, shorten höhere Eröffnungen und bauen die Positionen im Tagesverlauf ab.
+- Schluss über Eröffnung spricht für bullischere Profis als Amateure. Schluss darunter spricht für bärischere Profis. Gehandelt wird mit den Profis und gegen die Amateure.
+- Das Hoch ist die maximale Kraft der Bullen in diesem Bar, das Tief die maximale Kraft der Bären. Der Schluss nahe dem Hoch bedeutet, dass die Bullen den Bar gewonnen haben, der Schluss nahe dem Tief, dass die Bären gewonnen haben.
+- Bei Futures ist der Tageschluss besonders wichtig, weil das Kontokapital jede Nacht marked to market wird.
+- Der Abstand von Hoch zu Tief misst die Konfliktintensität. Halbe Durchschnittshöhe ist ein schläfriger Markt, doppelte Höhe ein kochender.
+- Der Kerzenkörper ist der Abstand von Eröffnung zu Schluss: höherer Schluss weiß, tieferer Schluss schwarz. Nach Nison halten japanische Trader Hoch und Tief für relativ unwichtig und achten auf Eröffnung, Schluss und Muster aus mehreren Kerzen.
+- Point-and-Figure verfolgt nur Preisänderungen und ignoriert Zeit, Volumen und Open Interest.
+- Die Effiziente-Markt-Theorie setzt Wissen mit Handlung gleich. Der Fehler ist, dass der emotionale Sog der Menge zu irrationalem Handel führt und wiederkehrende Muster auf dem Chart ausnutzbar bleiben.
+- Märkte sind die meiste Zeit chaotisch. Ein Vorteil besteht nur in den geordneten Phasen, die aus dem Chaos auftauchen und wieder verschwinden. In chaotischen Phasen verdienen der Broker und der professionelle Daytrader, der einen scalp.
 
 ## Funktionsweise
 
@@ -81,6 +94,8 @@ aktualisiert: 2026-12-13
 
 - Die Analyse ist eine Kunst und keine Wissenschaft. Software kann sie nicht übernehmen, weil Kerze, Muster, Volumen und Preis über mehrere Zeitebenen subjektiv gelesen werden.
 - Mit dem Rückblick sind Hochs und Tiefs leicht zu sehen. Große Wendepunkte in Echtzeit zu bestimmen ist wesentlich schwerer.
+- Klassisches Charting lädt zu Wunschdenken ein. Trader sehen bullische oder bärische Muster je nach eigener Kauf- oder Verkaufslaune.
+- Seit Edwards und Magee hat sich der Markt geändert. In den 1940er-Jahren lag das Tagesvolumen einer aktiven NYSE-Aktie bei einigen hundert Stücken, heute bei Millionen. Die Machtbalance hat sich zugunsten der Bullen verschoben.
 
 ## Beispiele
 
@@ -91,6 +106,9 @@ aktualisiert: 2026-12-13
 ## Unterschiedliche Quellenpositionen
 
 - Klassische Chartisten und Swing-Trader warten auf den Ausbruch über das Hoch der Trading-Range. Das verlangt einen sehr weiten Stop. Momentum zweier Zeitebenen plus Trailing-One-Bar-High steigt mit kleinerem Einsatz ein.
+- Elder bleibt bei Open-High-Low-Close-Balken plus Indikatoren, weil das mehr Information liefert. Viele Kerzenchartisten vernachlässigen Volumen und technische Indikatoren. Die Wahl von Balken oder Kerze ist Geschmackssache, und die Konzepte des Buches gelten für beide.
+- Wyckoff und Schabacker lasen Charts als Aufzeichnung von Angebot und Nachfrage. Elliott und Gann suchten eine vollkommene Ordnung im Markt, ein nach diesem Text letztlich vergebliches Unterfangen.
+- Dows Satz lautete, die Durchschnitte diskontieren alles: Industrial- und Rail-Durchschnitt spiegeln das Wissen über die Wirtschaft.
 
 ## Eigene Erkenntnisse
 

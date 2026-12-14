@@ -28,6 +28,7 @@ aktualisiert: 2026-12-14
 - Systematisches Trading nutzt vordefinierte Regeln und Modelle, um ein gewünschtes Portfolio zu erzeugen, und findet Handelsgelegenheiten mit regelbasierten Modellen.
 - Quantitatives Trading, auch algorithmisches Trading, handelt Wertpapiere strikt nach den Kauf- und Verkaufsentscheidungen von Computeralgorithmen.
 - Die Algorithmen entwerfen und gegebenenfalls programmieren die Trader selbst, anhand der historischen Performance der kodierten Strategie, geprüft an historischen Finanzdaten.
+- Mechanische Trader nutzen streng definierte Systeme mit sehr wenig Raum für persönliches Urteil. Diskretionäre Trader nutzen Systeme mit viel Raum für persönliche Entscheidungen.
 
 ## Kernaussagen
 
@@ -321,6 +322,27 @@ aktualisiert: 2026-12-14
 - Das System verlangt für die britische Umsetzung die Sieg-Quote, die Place-Quote, die Zahl der Starter und die daraus berechnete Platzierungswahrscheinlichkeit.
 - Die aktiven Strategien sind Power-Strategien von Power 1 bis Power −75, die das Portfolio aus der empirischen Vergangenheitsverteilung wählen; Power 0 ist der logarithmische Investor.
 - Ihnen gegenüber stehen zehn Fixed-Weight-Portfolios A bis J, deren geometrische Mittel und Standardabweichungen von ln(1+r) in denselben Tabellen ausgewiesen werden.
+- Märkte ändern sich ständig und besiegen automatische Handelssysteme; starre Regeln von gestern funktionieren heute schlechter und hören morgen wahrscheinlich auf zu funktionieren.
+- Ein fähiger Trader passt seine Methoden an, sobald er Schwierigkeiten erkennt; ein automatisches System ist weniger anpassungsfähig und zerstört sich selbst.
+- Es gibt gute Handelssysteme, aber sie müssen mit eigenem Urteil überwacht und angepasst werden; die Verantwortung lässt sich nicht an die Mechanik abgeben.
+- Bisher haben an Handelssystemen nur deren Verkäufer Geld verdient; funktionierten die Systeme, würden sie sie selbst nutzen, statt sie zu verkaufen.
+- Manche Systeme sind primitiv, andere aufwendig, mit eingebauter Optimierung und sogar Money-Management-Regeln; das ersetzt das menschliche Urteil nicht.
+- Komplexe Tätigkeiten lassen sich nicht automatisieren; die meisten verlangen Urteil, und Maschinen können helfen, aber nicht ersetzen.
+- Ein brillantes System genügt nicht: viele Trader mit guten Systemen werden ausgespült, weil sie psychologisch nicht aufs Gewinnen vorbereitet sind.
+- Die drei nötigen Stücke sind solide Psychologie, ein logisches Handelssystem und ein wirksamer Risikomanagementplan; fehlt eines, fällt das Ganze, und ein typischer Anfängerfehler ist, nur auf Indikatoren und Systeme zu schauen.
+- Der Edge einer neuen Methode, etwa Speedlines, Zyklen oder Market Profile, schwindet, sobald genug Leute sie kennen und testen; was gestern funktionierte, ist in einem Jahr höchst unwahrscheinlich.
+- Mechanische Trader liefern nach Elders Erfahrung stetigere Ergebnisse, die erfolgreichsten Trader nutzen diskretionäre Methoden.
+- Am oberen Leistungsende nähern sich die Ansätze an. Fortgeschrittene verbinden mechanische und diskretionäre Methoden.
+- Ein mechanisches System ist ein Handlungsplan, aber ein Maß an Urteil ist immer nötig. Ein Profi kann es sich leisten, gerade weil er diskretionär handeln kann.
+- Ein Freund, der ein durch und durch mechanischer Trader ist, nutzt drei Systeme in seinem Hedgefonds und schichtet Millionen Dollar zwischen ihnen um. Seine diskretionären Entscheidungen ergänzen sein systematisches Trading.
+- Das Triple Screen steht seit 1985, wurde im April 1986 in Futures magazine vorgestellt und ist eine Methode aus drei Leinwänden, nicht nur ein System.
+- Ein gutes System liefert über eine Zeitspanne mehr Gewinne als Verluste. Auch das sorgfältigste System garantiert nicht jeden Trade und nicht das Ausbleiben einer Verlustserie.
+- Der Vorteil ist ein System, das nach Slippage und Kommissionen über die Zeit mehr Gewinn als Verlust erzeugt. Handeln nach Bauchgefühl führt zu Verlusten.
+- Die besten Systeme sind einfach und robust und haben sehr wenige Bauteile. Je mehr Bauteile, desto höher das Risiko, dass eines bricht.
+- Systeme werden nicht an die Vergangenheit angepasst. Parameter, die den letzten Monat getroffen hätten, treffen den nächsten wahrscheinlich nicht. De-optimieren: Ein robustes System schlägt im echten Handel ein stark optimiertes.
+- Geldmanagement kann ein gutes System ausnutzen und ein schlechtes nicht retten. Voraussetzung ist ein positiver mathematischer Erwartungswert.
+- Sobald das System arbeitet, wird es nicht mehr verändert. Wer weiter basteln will, baut ein zweites System.
+- Ein frühes System des späteren Fondsmanagers verlangte mindestens 200.000 Dollar und war deshalb erst handelbar, als andere das Kapital gaben.
 
 ## Funktionsweise
 
@@ -370,10 +392,14 @@ aktualisiert: 2026-12-14
 - Bei mittlerer Automatisierung dauern vor der Eröffnung Datendownload, Nachrichten auf dem Alert-Schirm, Ordererzeugung, das Starten der Orderkörbe, das Tagesprogramm und die Aufzeichnung der Vortages-P&L etwa zwei Stunden.
 - Nahe dem Schluss braucht es etwa eine halbe Stunde, um Positionen schließen zu lassen, die Exit-Orders zu prüfen und die Programme herunterzufahren.
 - Zwischen Eröffnung und Schluss soll der Betrieb auf Autopilot laufen.
+- Ein mechanischer Trader entwickelt Regeln, testet sie historisch und stellt das System auf Autopilot. Die Software zeigt Einstiege, Ziele und Stops, und er soll sie genau so platzieren. Ob er beim Plan bleibt oder die Signale verbiegt, ist eine andere Geschichte.
+- Ein diskretionärer Trader geht jeden Tag frisch an den Markt, prüft mehr Faktoren als ein mechanischer Trader, gewichtet sie zu verschiedenen Zeiten verschieden und ist näher an Änderungen des aktuellen Verhaltens.
+- Ein gutes diskretionäres System enthält bei aller Freiheit mehrere unverletzliche Regeln, besonders im Risikomanagement.
 
 ## Voraussetzungen
 
 - Benötigt werden Schätzwerte für Sigma und phi sowie der Einstiegspreis und die Prognose der Gelegenheit.
+- Ein richtiges System ist aufgeschrieben. Richard Weissmans Mechanical Trading Systems erörtert, den Persönlichkeitstyp zum Handelsstil zu passen.
 
 ## Anwendung im Trading
 
@@ -385,6 +411,7 @@ aktualisiert: 2026-12-14
 - Forschung und Backtests neuer Strategien sind nötig, damit Wettbewerb die laufenden Gewinne nicht auffrisst, und lassen sich zu selbst gewählten Zeiten erledigen.
 - Mit mehr Ertrag lässt sich der Betrieb so weit automatisieren, dass Programme sich selbst starten, Daten laden, Nachrichten deuten, handeln und nach Börsenschluss enden.
 - Der Tagesbetrieb kann dann auch im Urlaub weiterlaufen, solange bei Störungen das Handy oder ein technischer Support alarmiert wird.
+- Vieles in diesem Buch behandelt diskretionäres Trading, die Werkzeuge lassen sich aber auch mechanisch nutzen. Elder hat das Buch für beide Typen geschrieben.
 
 ## Regeln und Kriterien
 
@@ -429,6 +456,18 @@ aktualisiert: 2026-12-14
 - Die operative Zielfunktion maximiert p′f minus k p′Σp und zieht Markt- und Sektorneutralität sowie Market Impact der Umschichtung p minus c ab.
 - Als rohe Standardabweichungsregeln eine erwartete Traderendite unter den Transaktionskosten lieferten, bei sinkender Volatilität etwa der Versorger nach Gatev und anderen, behob eine Untergrenze der Mindestrendite das Problem und wurde später ein Risikowerkzeug.
 - In den späten 1980er- und frühen 1990er-Jahren war der praktische Wert der technischen Feinheiten gering, weil die Reversion so groß war, dass gute Renditen nur durch absichtlich schlechte Praxis ausblieben. Die Bereinigung der Preise um Unternehmenereignisse, einschließlich Dividenden und Splits, bleibt dagegen entscheidend für die Gewinnrechnung der Regeln.
+- Trades müssen auf klar definierten Regeln beruhen, und das Money Management muss so gebaut sein, dass keine Verlustserie einen aus dem Spiel wirft.
+- Jeder geplante Trade hat drei Forderungen. Erstens Einstieg, Ziel und Stop aufschreiben. Die mögliche Belohnung zum Risiko soll normalerweise besser als zwei zu eins sein, Abweichung nur bei besonders starken Signalen, und das Ziel nicht zurechtbiegen.
+- Zweitens vorher entscheiden, wie viele Dollar man riskiert, und diesen Betrag durch das Risiko je Aktie teilen. Das ergibt die Stückzahl.
+- Drittens muss jeder einzelne Trade auf einem bestimmten System oder einer bestimmten Strategie beruhen. Es sieht gut aus ist kein System.
+- Elder handelt nur Trades, die zu einer von drei Strategien passen. Die Lieblingsstrategie ist ein falscher Ausbruch mit Divergenz. Die zweite ist ein Rücksetzer zum Wert in einem kraftvollen Trend. Gelegentlich setzt er auf die Umkehr eines überdehnten Trends, fade an extreme.
+- Elder ist diskretionär, folgt aber mehreren strengen Regeln: nicht über der oberen Kanallinie kaufen, nicht unter der unteren Kanallinie shorten und keine Trades gegen das Impulse-System. Diese mechanischen Regeln verringern die Zahl schlechter diskretionärer Trades.
+- Ein gutes diskretionäres System lässt Freiheit und enthält unverletzliche Regeln, besonders im Risikomanagement. Ein mechanisches System ist ein Handlungsplan, verlangt aber immer ein Maß an Urteil.
+- Passt ein scheinbar attraktiver Trade in kein Handelssystem, gibt es keinen Trade.
+- Je Handelssystem gibt es zwei getrennte Tradebills, eines zum Kaufen und eines zum Shorten.
+- Das Trade Apgar ist für ein System gebaut, „false breakout with a divergence“, zum Shorten „divergence with a false breakout“. Jedes andere System braucht einen anderen Test.
+- Weitere genannte Strategien sind „fading an extreme“ und „pullback to value“. Die Liste der Ausstiegstaktiken ist länger als die der Handelsstrategien.
+- Liegt die Equity-Kurve im Abwärtstrend, kann das System schuld sein oder das Risikomanagement oder die Disziplin; die Ursache ist zu finden und zu beheben.
 
 ## Risiken und Grenzen
 
@@ -456,6 +495,9 @@ aktualisiert: 2026-12-14
 - Handelsmodelle auf Popcorn- und Katastrophendynamik haben unbestreitbare Track Records; das belegt die Wirksamkeit, nicht eine Theorie, warum die Muster so sind.
 - Für die Vorschrift der Handelsregel zum Ende einer Katastrophe bleibt viel Raum zur Verbesserung.
 - Das neue Paradigma ist noch unausgeformt und mischt eine fortgesetzte Variante des alten Reversionsparadigmas bei steigender Interstock-Volatilität mit dem neuen Trend- und Umkehrparadigma.
+- Marktbedingungen ändern sich, und mechanische Systeme kommen aus dem Tritt und verlieren Geld. Der Markt ist eine Menschenmenge und kein physikalisches Gebilde.
+- Mechanische Methoden können helfen, Handelsentscheidungen müssen die Psychologie berücksichtigen.
+- Bevor echtes Geld eingesetzt wird, ist das System zu testen, eigenes oder gekauftes. Nur das manuelle Ein-Balken-Testen kommt der echten Entscheidung nahe. Ein schöner Ausdruck bereitet nicht auf fünf Verluste in Folge vor.
 
 ## Beispiele
 

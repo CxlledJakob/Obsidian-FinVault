@@ -461,6 +461,22 @@ aktualisiert: 2026-12-14
 - Jedes Stück, das einem Trade hinzugefügt wird, braucht eine eigene Bewertung von Chance und Risiko.
 - Im Aufwärtstrend liegen die Rücksetzer auf sukzessive höheren Preisen; nach dem Rücksetzer zuzukaufen gibt Gewinnpotenzial bis zum vorherigen Hoch und ein günstiges Verhältnis für das neue Stück.
 - Psychologisch heißt gute Ausführung Geduld: Ideen, die am Ende profitabel gewesen wären, werden ausgelassen, und nur Gelegenheiten mit klar günstigen Chancen und günstigen erwarteten Renditen werden genommen.
+- Im Frühling des MACD-Histogramms, unter der Mittellinie und steigend, ist das Gewinnpotenzial am höchsten und das Risiko relativ klein, weil der Schutzstop knapp unter dem Markt liegen kann.
+- Im Sommer, über der Mittellinie und steigend, ist das Gewinnpotenzial niedriger als im Frühling, und das Risiko ist höher, weil die Stops wegen der höheren Volatilität weiter vom Markt entfernt liegen müssen.
+- Im Winter verschiebt sich das Chance-Risiko-Verhältnis schnell gegen die Bären: die möglichen Belohnungen werden kleiner, und die Risiken steigen, weil die Stops relativ weit vom Preis entfernt liegen müssen.
+- Vor dem Einstieg ist zu entscheiden, wie viel man zahlt, wie viel man riskiert und wie viel man zu gewinnen erwartet.
+- Das Verhältnis von möglicher Belohnung zu Risiko soll normalerweise besser als zwei zu eins sein.
+- Von dieser Regel abzuweichen ist nur erlaubt, wenn die technischen Signale besonders stark sind.
+- Das Ziel nicht zurechtbiegen, um aus einem Grenzfall einen akzeptablen Trade zu machen. Das Ziel muss realistisch sein.
+- Ein Trade ohne die drei Zahlen Einstieg, Ziel und Stop ist keine Position, sondern ein Glücksspiel, weil Chance und Risiko dann nicht vergleichbar sind.
+- Ein Chance-Risiko-Verhältnis von 2:1 gilt in den Beispielen als akzeptabel.
+- Ähnliche Chartbilder reichen nicht. Silber und Weizen zeigen beide ein Doppelboden-Setup mit 2:1, aber das Geldmanagement entscheidet, welcher Trade zulässig ist.
+- Vor jedem geplanten Trade werden Einstieg, Gewinnziel und Stop aufgeschrieben, um Risiko und Chance zu vergleichen. Die mögliche Belohnung soll mindestens doppelt so groß sein wie das Risiko.
+- Einen Dollar zu riskieren, um einen Dollar zu verdienen, lohnt selten. Das entspricht einer Wette auf die Farbe am Roulettetisch. Ein realistisches Ziel und ein fester Stop ergeben die Ja-oder-Nein-Entscheidung.
+- Läuft ein Gewinntrade, schrumpft der verbleibende mögliche Gewinn, während der Abstand zum Stop wächst. Das Chance-Risiko-Verhältnis verschlechtert sich. Ein Teil des Buchgewinns wird geschützt, damit das Verhältnis gleichmäßiger bleibt.
+- Die Wochenliste der Kandidaten wird auf fünf oder sechs Werte gekürzt, die die attraktivsten Muster und die besten Chance-Risiko-Verhältnisse zeigen.
+- Die Kanalhöhe am Einstiegstag ist das realistische Maximum für einen Swingtrader, nicht das Pflichtziel. Auf das ganze Maximum zu schießen, ist ein sehr gefährliches Spiel. Ein Trade, der 30 Prozent oder mehr der Kanalhöhe gewinnt, gilt als A-Trade.
+- Der Plan muss Einstieg, Ziel und Stop enthalten, bevor das Verhältnis berechnet werden kann. Passt die Idee in keines der Systeme, gibt es keinen Trade.
 
 ## Risiken und Grenzen
 
@@ -497,6 +513,7 @@ aktualisiert: 2026-12-14
 - 1.000 Aktien einer Small-Cap-Tech-Firma können sich stark von 1.000 Aktien eines Dow-Titels unterscheiden, auch bei gleichem Preis. Das höhere Beta lässt Gewinne und Verluste des Tech-Trades die des Large-Cap-Trades überragen.
 - Eine gefälschte Zone entsteht, wenn große Wetten auf Ideen gesetzt werden, um Interesse zu erzwingen. Das setzt übergroßen Verlusten und potenziellem Ruin aus. Nach der Gewöhnung an ein Risikoniveau braucht es ein höheres, um Aufmerksamkeit zu greifen, wie bei einer Sucht eine höhere Dosis.
 - Wer den heutigen Trade braucht, um morgen Essen und Obdach zu zahlen, hat keine Zone. Angst übernimmt, sobald Gewinne bedroht sind.
+- Ein weiter Stop nach einem Tag mit weiter Range legt entweder viel Geld ins Risiko oder verkleinert die Positionsgröße.
 
 ## Beispiele
 
@@ -573,6 +590,10 @@ aktualisiert: 2026-12-14
 - Mit einem ES-Kontrakt werden aus den rund 3 Prozent in 100 Tagen etwa 7,5 Prozent pro Jahr vor Kommissionen und sonstigen Kosten, auf 250 Handelstage gerechnet.
 - Drei Kontrakte heben die Tagesvariation auf 1,5 Prozent, die durchschnittliche Gewinngröße auf 300 Dollar und die Jahresrendite auf über 20 Prozent, die sichtbaren Peak-to-Trough-Drawdowns von 700 bis 800 Dollar mal drei aber auf 12 Prozent.
 - Zehn Kontrakte versprechen etwa 75 Prozent im Jahr und Drawdowns von mehr als 40 Prozent.
+- Silber: Risiko 0,815 Dollar je Unze, um etwa 1,585 Dollar je Unze zu verdienen, also 2:1. Weizen: Risiko 10 Cent je Bushel, um etwa 22 Cent zu verdienen, ebenfalls 2:1.
+- E-Mini-Short bei 1810, Gewinnziel 1790, Stop 1816, Risiko 6 Punkte. Ein Punkt ist 50 Dollar, das Risiko je Kontrakt also 300 Dollar plus Kommission und möglicher Slippage.
+- EGO-Daytrade: Long bei 9,51 Dollar, erstes Ziel 9,75 Dollar nahe der oberen Kanallinie des 25-Minuten-Charts, Stop bei 9,37 Dollar, nahezu 2:1.
+- Bei einem Ziel von etwa 1.000 Dollar kann ab 300 Dollar Buchgewinn der Stop auf Einstand gehen. Steigt der Buchgewinn auf 600 Dollar und soll ein Drittel geschützt werden, sichert der Stop 200 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

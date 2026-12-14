@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Durchschnittsvolumen
@@ -75,6 +75,10 @@ aktualisiert: 2026-12-13
 - Eine weite Kerze wird durch überdurchschnittliches Volumen bestätigt. Unterdurchschnittliches oder niedriges Volumen ist die Warnung.
 - Auch der Abwärtsbruch soll deutlich überdurchschnittliches Volumen zeigen. Der Test des Bodens danach bleibt auf niedrigem Volumen.
 - Durchschnitt oder weniger auf einem steigenden Markt heißt, dass Käufer und Verkäufer nicht mitmachen und der Trend sich nicht entwickelt.
+- Hoch und niedrig beim Volumen sind relativ. Was für Amazon niedrig ist, kann für eine weniger beachtete Aktie sehr hoch sein; was für Gold niedrig ist, ist für Platin hoch.
+- Volumina verschiedener Aktien, Futures oder Optionen werden nur verglichen, wenn höher volumige Vehikel ausgewählt werden. Sonst wird das laufende Volumen eines Marktes mit seinem eigenen Durchschnitt verglichen.
+- Als Faustregel ist hohes Volumen mindestens 25 Prozent über dem Durchschnitt der letzten zwei Wochen, niedriges Volumen mindestens 25 Prozent darunter.
+- Eine 5-Tage-EMA des Volumens erkennt die Trends des Volumens. Eine steigende EMA bestätigt den laufenden Preistrend, eine fallende zeigt seine Schwäche.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Trend-Exhaustion
@@ -39,6 +39,12 @@ aktualisiert: 2026-12-13
 - Lücken werden gewöhnlich, aber nicht immer, geschlossen.
 - Führt eines von mehreren eng verwandten Papieren die Gruppe und signalisiert dieser Führer kein neues Hoch, oder im fallenden Trend kein neues Tief, ist das gewöhnlich ein Zeichen der Erschöpfung und nach Bestätigung gewöhnlich von einer Trendumkehr gefolgt.
 - Dass dann automatisch neue Führung übernimmt oder die führende Gruppe sich schnell fängt und durch Short Covering zu neuen Hochs explodiert beziehungsweise durch Margin-Liquidation zu neuen Tiefs fällt, ist nicht die beschriebene Folge.
+- Steigt der ADX über beide Directional Lines, ist der Markt überhitzt.
+- Dreht der ADX von oberhalb beider Directional Lines nach unten, ist der große Trend ins Stolpern geraten, und es ist Zeit, Gewinne mitzunehmen. Die Drehung ist ein weiches Signal: nicht mehr aufstocken, Positionen verkleinern und den Ausstieg suchen.
+- Außerhalb von drei Average True Ranges längere Zeit zu handeln ist sehr ungewöhnlich; das sind Extrembewegungen, nach denen ein Rücksetzer zu erwarten ist.
+- Ein Oszillator jenseits seiner Referenzlinie kennzeichnet ein nicht tragbares Extrem, dem wahrscheinlich ein Hoch oder ein Tief vorausgeht.
+- Ein Oszillator kann zu Beginn eines neuen starken Aufwärtstrends wochenlang überkauft bleiben; Überkauft ist dann noch keine Erschöpfung, sondern ein verfrühtes Verkaufssignal.
+- Sind die schwachen Hände herausgeschüttelt und bleibt eine Volumenspitze, ist der Markt umkehrbereit. Trends halten lange bei moderatem Volumen und können nach einem Volumenstoß erlöschen.
 
 ## Funktionsweise
 

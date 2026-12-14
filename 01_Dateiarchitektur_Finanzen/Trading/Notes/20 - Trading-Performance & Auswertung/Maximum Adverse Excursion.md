@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Maximum Adverse Excursion
@@ -35,6 +35,8 @@ aktualisiert: 2026-12-13
 - Dazu kommt die durchschnittliche Zeit bis zum Punkt maximaler Hitze.
 - Kennt man die Hitze auf Gewinnern gegen Verlierern und die Zeit bis zu diesem Punkt, lassen sich Regeln ableiten, wann und wo Verlierer zu schneiden sind und wie lange Positionen zu halten sind.
 - Dieselbe Hitze-Kennzahl wird neben Zahl, durchschnittlicher Größe und der Häufigkeit angewendet, mit der zu Gewinn- und zu Verlustpositionen aufgestockt wurde.
+- Die Handelsaufzeichnungen müssen den maximalen Buchverlust nach einem getroffenen Stop ausweisen, damit der Trade später vollständig nachvollzogen werden kann.
+- Schon ein Dollar Verlust mehr als das festgelegte Geschäftsrisiko, Kommissionen und Slippage eingeschlossen, gilt als Bruch dieser Grenze und nicht mehr als normales Geschäft.
 
 ## Funktionsweise
 

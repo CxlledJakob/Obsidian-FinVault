@@ -298,11 +298,57 @@ aktualisiert: 2026-12-14
 - Die Größe riskiert einen festen, kleinen Prozentsatz des Portfoliowerts auf die Idee.
 - Längerfristige Trades werden auf Rücksetzern aufgestockt, nachdem sie in die richtige Richtung gelaufen sind und profitabel bleiben.
 - Vor der Eröffnung wird ein recherchiertes Setup und seine Ausführung visualisiert.
+- Der Privattrader darf auf die beste Gelegenheit warten. Banken müssen im Anleihemarkt und Getreideproduzenten im Getreidemarkt fast zu jedem Preis aktiv sein.
+- Ein brauchbarer Plan ist schriftlich und nennt genau, unter welchen Bedingungen eingestiegen wird. Im Augenblick wird nicht entschieden, weil man dann von der Menge eingesogen wird.
+- Die Gründe für den Einstieg werden vor dem Trade aufgeschrieben. Bei offener Position darf der Plan nicht geändert werden.
+- Bauchgefühl ist keine Methode. Die zwei Alternativen sind Fundamentalanalyse und technische Analyse.
+- Gekauft wird nicht, weil eine Prognose dramatisch klingt. Aus dem Markt ist zu lesen, ob Bullen oder Bären die Kontrolle haben und wie wahrscheinlich der Trend weiterläuft.
+- Vor dem Einstieg werden drei Zahlen aufgeschrieben: Einstieg, Ziel und Stop. Ein Trade ohne diese drei Zahlen ist Glücksspiel.
+- Bei Aufwärtstrend der Woche und fallendem Tagesoszillator liegt der Kauf unter dem schnellen Tages-EMA auf dem Niveau einer durchschnittlichen Abwärtsdurchdringung oder einen Tick über dem Hoch des Vortags.
+- Der Buy-Stop wird täglich auf einen Tick über den letzten Balken gesenkt, bis der Einstieg kommt oder der Wochenindikator umkehrt und das Kaufsignal aufhebt.
+- Bei Abwärtstrend der Woche wird eine Rally des Tagesoszillators abgewartet; der Short liegt über dem schnellen Tages-EMA auf dem Niveau einer durchschnittlichen Aufwärtsdurchdringung oder einen Tick unter dem Tief des letzten Balkens und wird bei fortgesetzter Rally täglich angehoben.
+- Das Impulse-System ist ein Zensursystem: Es sagt, was zu unterlassen ist. Ist Woche oder Tag rot, ist kein Kauf erlaubt. Ist Woche oder Tag grün, ist kein Shorten erlaubt.
+- Ein kurzfristiger Momentum-Trader darf kaufen, sobald beide Zeitebenen grün werden.
+- Beim Versuch, Wendepunkte zu fangen, kommen die besten Signale vom Verlust der Farben Grün oder Rot, nicht von Grün oder Rot selbst.
+- Die beste Kaufzeit ist unmittelbar nach dem Verschwinden von Rot.
+- Fällt die Aktie und zeigt auch nur Woche oder Tag weiter Rot, ist Kaufen nicht erlaubt.
+- Beim Daytrading wird zuerst der 25- oder 30-Minuten-Chart als langfristige Zeitebene gelesen und dort die strategische Entscheidung Bulle oder Bär getroffen; Einstieg und Stop kommen danach vom 5-Minuten-Chart.
+- Für Aktien-Daytrading teilt ein 39-Minuten-Chart den Handelstag von 9:30 bis 16:00 Uhr, 390 Minuten, in zehn Bars für die strategische Entscheidung; der fünfmal schnellere 8-Minuten-Chart dient den taktischen Ein- und Ausstiegen.
+- Beim Swing-Trading darf ein Intraday-Chart den Einstieg kurz timen, danach wird zum Tageschart zurückgekehrt. Wer den Intraday-Chart weiter beobachtet, wird voraussichtlich vorzeitig aus dem Trade geschüttelt.
+- Hören Wochen- und Tagesimpuls auf, rot zu sein, ist der Kauf erlaubt. Verschwindet Grün auf beiden Zeitebenen, darf geshortet werden.
+- Der Tagesimpuls wechselt fast immer vor dem Wochenimpuls die Farbe. Für einen Boden wird der Kauf erst erlaubt, wenn der Tag nicht mehr rot ist und der Woche von Rot nach Blau wechselt. Für ein Top wird der Short erst erlaubt, wenn der Tag Grün verloren hat und die Woche ebenfalls Grün verliert.
+- Gegen den Zensor wird nicht gehandelt. Das Impulse-System sagt, was nicht erlaubt ist.
+- Wert liegt in der Zone zwischen einem kurzen und einem langen gleitenden Durchschnitt. Gekauft wird unter dem Wert mit Gewinnmitnahme am Wert, oder über dem Wert geshortet und am Wert gedeckt.
+- Eine strenge Regel verbietet Käufe über der oberen Kanallinie und Shorts unter der unteren Kanallinie.
+- Profis faden Ausbrüche: Sie shorten, sobald ein Aufwärtsausbruch stockt, und kaufen, wenn ein Abwärtsausbruch in die Range zurückkehrt. Die meisten Ausbrüche sind Erschöpfungsbewegungen, die bald abgebrochen werden.
+- Kanallinien markieren Zonen für Einstiege gegen Ausbrüche, mit Gewinnzielen in der Wertzone.
+- Gerald Appel: Ist der Kanal relativ flach, ist der Markt fast immer ein guter Kauf nahe dem Boden seines Handelskanals und ein guter Verkauf nahe der Oberseite.
+- Steigt der Kanal scharf, ist die Rückkehr zum gleitenden Durchschnitt nach einem Stoß über die obere Linie eine ausgezeichnete Kaufgelegenheit. In einem scharfen Abwärtstrend ist der Rücklauf zum Durchschnitt nach einem Bruch unter die untere Linie eine weitere Short-Gelegenheit.
+- Steigt der Kanal, wird nur long in der Wertzone zwischen schnellem und langsamem Durchschnitt gekauft. Fällt er, wird in der Wertzone geshortet.
+- Kauf an der unteren Kanallinie plus bullische Divergenz. Verkauf an der oberen Kanallinie plus bärische Divergenz.
+- Käufe auf dem Tag, wenn die Woche steigt. Shorts auf dem Tag, wenn die Woche sinkt.
+- Bei Lovvorns ATR-Kanälen ist der Kauf der falsche Abwärtsausbruch, der minus 3 ATRs erreicht und dieses Tief verwirft.
+- Wer einen starken Trend nicht hinterherlaufen will, geht eine Zeitebene tiefer. Die Tiefen mehrerer jüngerer Durchstiche unter den langsamen EMA werden zur durchschnittlichen Penetration gemittelt. Die Kauforder für den nächsten Tag liegt in diesem Abstand unter dem EMA und wird täglich nachgezogen. Das Rauschen liefert den Einstieg in den Trendfolge-Trade.
+- Bei SLB wurde während der Signalbar gekauft, ohne den Schluss abzuwarten: 2.000 Stück zu 60,80 Dollar, Stop bei 59,12 Dollar. Die Bar hatte über das Bruchniveau zurückgeschlossen, und das Histogramm war nach oben getickt.
+- Die Kaufnote ist (Hoch minus Kaufkurs) geteilt durch (Hoch minus Tief) der Tagesbar. Über 50 Prozent ist sehr gut, also die untere Hälfte der Bar. 100 Prozent wäre der tiefste Tick, 0 Prozent der höchste Tick und die Erinnerung, ausreißende Kurse nicht zu jagen.
+- Lautet die Antwort auf die Frage, ob dies ein A-Trade ist, nein, wird weitergesucht. Lautet sie ja, beginnen Risikorechnung, Positionsgröße und Einstiegsplan.
+- Gehandelt werden nur drei Systeme: falscher Bruch mit Divergenz, Rücksetzer zur Value Zone, also Käufe von Rücksetzern im Aufwärtstrend und Shorts von Rallyes im Abwärtstrend, und selten das Extrem, also stark geschlagene Aktien oder ins Stocken geratene wilde Rallyes. Eine Idee oder ein Tipp außerhalb dieser Systeme wird nicht gehandelt.
+- Der Plan nennt die Strategie, prüft die Termine von Zahlen, Dividenden oder Kontrakt-Rolls und legt Einstieg, Ziel, Stop und Größe fest. Ein privater Trader darf auf exzellente Setups warten. Die meisten verschenken diesen Vorteil aus Handelsdrang.
+- Die Art zu handeln ist so persönlich wie eine Handschrift. Eine Strategie wird definiert, getestet, und ein Chart, der sie vollkommen zeigt, wird neben den Schreibtisch gehängt. Gesucht werden Charts, die am Einstiegstag so aussahen.
+- Passt ein scheinbar attraktiver Trade in kein Handelssystem, gibt es keinen Trade. Zuerst wird das System gewählt, dann werden Datum und Ticker notiert und der Trade bewertet; nur bei genug hohem Score wird der Plan fertiggestellt, sonst wandert das Blatt in den Papierkorb.
+- Elder handelt nur Ideen mit einem Trade-Apgar von 7 oder höher und ohne eine einzige Zeile mit null. Erst dann legt er Einstieg, Ziel und Stop fest und entscheidet die Größe.
+- Die drei Kästen im Kern des Tradebills verlangen für jeden Trade drei Zahlen: den Einstieg, das Ziel und den Stop.
+- Beim Long-Apgar der Strategie „false breakout with a divergence“ verbietet ein roter Weekly Impulse den Kauf, Grün ist in Ordnung und kann zu spät sein, Blau nach Rot zeigt, dass die Bären Kraft verlieren, und ist eine gute Kaufzeit. Der Daily Impulse wird mit denselben Fragen und derselben Skala von null, eins und zwei bewertet.
+- Der Tagespreis auf dem Tageschart erhält null, wenn der letzte Preis über dem Wert liegt, eins in der Value-Zone und zwei unter dem Wert. Über dem Wert kann der Kauf zu spät sein, in der Zone ist er in Ordnung, unter dem Wert kann es ein Schnäppchen sein.
+- Der False Breakout erhält null, wenn keiner vorliegt, einen Punkt, wenn er schon geschehen ist, und zwei Punkte, wenn er kurz davor ist.
+- Elder analysiert immer zwei Zeitebenen, und für den Einstieg muss mindestens eine ein perfektes Muster der Strategie zeigen. Sehr selten sind beide perfekt; eine perfekt und die andere nur gut genügt. Sieht keine perfekt aus, ist es kein A-Trade, und die Aktie wird fallengelassen.
+- Wird die rote Spalte angekreuzt, kann daneben der Preis notiert werden, ab dem die Antwort auf Gelb oder Grün wechselt. Das hebt den Score und erlaubt den Einstieg auf diesem Niveau.
 
 ## Risiken und Grenzen
 
 - Unter der Annahme, dass die Wahrscheinlichkeit p eines weiteren Abtauchens konstant ist und erst bei einem festen Endpreis F alles geschlossen wird, ist average-in nie die profitabelste der drei Einstiegsarten.
 - Scaling-in muss im Backtest nicht optimal sein, ist im Live-Handel aber oft nützlich, weil Volatilitäten und Wahrscheinlichkeiten sich ändern.
+- Die meisten Privattrader verspielen den Vorteil des Wartens durch Overtrading.
 
 ## Beispiele
 

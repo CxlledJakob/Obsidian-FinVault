@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Stop-Loss
@@ -186,6 +186,12 @@ aktualisiert: 2026-12-13
 - Einen falschen Trade schnell zu erkennen soll die durchschnittliche Größe der Verlusttrades unter der der Gewinner halten.
 - Ausstiege sind an das Volatilitätsniveau des Marktes anzupassen: zu frühes Verlassen lässt möglichen Gewinn liegen, zu langes Bleiben gibt ihn wieder her.
 - Beim Rückblick auf die eigenen Ausstiege ist zu prüfen, worauf man hätte sehen können, um länger zu bleiben oder früher zu gehen.
+- Einen Verlust größer als das vorher festgelegte Geschäftsrisiko darf man nie nehmen; auch die besten Trader verlieren auf manchen Trades, aber nicht über dieser Linie.
+- Das absolute Maximum dieser Linie sind zwei Prozent des Kontoguthabens je Trade.
+- Ein logischer Stop, der mehr als zwei Prozent riskieren würde, heißt, den Trade auszulassen.
+- Innerhalb des Geschäftsrisikos aussteigen, ohne zu feilschen, ohne auf den nächsten Tick zu warten und ohne auf eine Wende zu hoffen.
+- Ein Dollar mehr als diese Grenze, Kommissionen und Slippage eingeschlossen, heißt, dass man ein Verlierer ist.
+- Verluste nach einer objektiven äußeren Regel kappen, sobald der Markt gegen die Position läuft, nicht nach einem inneren Gefühl.
 
 ## Funktionsweise
 
@@ -205,6 +211,7 @@ aktualisiert: 2026-12-13
 - Für denselben Schutz des Maximal-Drawdowns wird deshalb CPPI vorgezogen.
 - Er hält das Verlustlimit nur ein, wenn der Markt während der Position offen ist, etwa ohne Overnight-Positionen oder in Währungen und manchen Futures, die außer an Wochenenden und Feiertagen elektronisch offen sind.
 - Eine objektive Ausstiegsform zieht den Stop nach einer Momentum-Umkehr am One-Bar-High oder One-Bar-Low nach.
+- Das Impulse-System auf dem Wochenchart verbietet Käufe, solange es rot ist, und Shorts, solange es grün ist. Blau erlaubt beide Richtungen. Es sagt nicht, was zu tun ist, sondern was verboten ist.
 
 ## Voraussetzungen
 
@@ -224,6 +231,7 @@ aktualisiert: 2026-12-13
 - In der Bildarbeit wird ein Trade vorgestellt, der durch das mentale Stop-Niveau läuft, bevor der Ausstieg ausgeführt werden kann. Das ruft eine milde Form der Angst oder Frustration unerwarteten Verlusts hervor, in der die geplanten Reaktionen geprobt werden.
 - Ein Szenario ist die Versuchung, aufzustocken, wenn die Position durch das Stop-Loss-Niveau läuft. Geprobt wird, diese Versuchung zu prüfen und stattdessen den Stop auszuführen.
 - Die Trades, die vor dem Erreichen des Stops verlassen werden, sollen verfolgt werden, um zu sehen, ob dieses ermessensbasierte Management Geld spart oder Geld kostet.
+- Weicht der Markt von der Analyse ab, steigen Profis ohne Aufheben aus. An einem verlierenden Trade festhalten, um recht zu behalten, ist unerschwinglich.
 
 ## Regeln und Kriterien
 
@@ -313,6 +321,80 @@ aktualisiert: 2026-12-13
 - Das Ziel steht zu Beginn, sodass das Gewinnpotenzial den Verlust übersteigt, den man zu nehmen bereit ist.
 - Im Live-Üben wird der Plan einschließlich des Stops bei kleiner Größe durch die störenden Rücksetzer gehalten, und die Größe steigt erst nach Erfolg.
 - Wer sich sorgt, ob ein bestimmter Trade aufgeht, prüft, ob Größe und Stop schon so gelegt sind, dass diese Sorge unnötig ist.
+- Nähert sich der gerittene Trend Unterstützung oder Widerstand, wird der Schutzstop enger gezogen. Ein Schutzstop verkauft unter dem Markt, wenn man long ist, und deckt Shorts über dem Markt, wenn man short ist.
+- Durchstößt der Trend die Zone, wird der enge Stop nicht ausgelöst. Prallt er ab, rettet der Stop ein Stück des Gewinns und zeigt die Schwäche des Trends.
+- Nach einem falschen Abwärtsausbruch liegt der Kauf-Stop nahe dem Boden dieses Fehlausbruchs. Nach einem falschen Aufwärtsausbruch liegt der Short-Stop nahe dessen Hoch.
+- Wer einen Fehlausbruch gegenträdig handelt, legt den Stop nahe dem letzten Extrempunkt. Der Stop ist eng, das Geldrisiko klein.
+- Im Trend sind die Stops weiter, damit Gegenschwünge nicht herausschütteln. In der Trading Range sind sie eng.
+- Runde Zahlen werden gemieden, weil sich dort Stop-Cluster sammeln. Ein Schutz um 51 bei einem Kauf nahe 52 liegt ein paar Cent unter 51. Ein Daytrade-Long bei 33,70 mit Schutz um 33,50 legt den Stop ein paar Cent unter 33,50, am fernen Ende des Clusters.
+- Stops sind für Überleben und Erfolg nötig.
+- Beim Long an einem steigenden EMA liegt der Schutzstop unter dem letzten kleinen Tief und wandert auf Breakeven, sobald die Preise höher schließen.
+- Beim Short an einem fallenden EMA liegt der Schutzstop über dem letzten kleinen Hoch und wird auf Breakeven nachgezogen, sobald die Preise fallen.
+- Gegen einen Kangaroo Tail liegt der Stop etwa auf halber Höhe des Tails. Ein Stop an der Spitze ist zu weit.
+- Kaut der Markt an seinem Tail, wird ausgestiegen.
+- Abstand des Stops zum Einstieg mal Positionsgröße bleibt bei höchstens 2 Prozent des Kontokapitals. Im Trend sind die Stops weiter und die Positionen kleiner, in der Range die Stops enger und die Positionen größer.
+- Beim Kaufsignal der MACD-Linien, wenn die schnelle Linie über die langsame kreuzt, liegt der Schutzstop unter dem letzten kleineren Tief.
+- Tickt das MACD-Histogramm aus dem Fall nach oben, liegt der Schutzstop des Long unter dem letzten kleineren Tief.
+- Tickt das MACD-Histogramm aus dem Anstieg nach unten, liegt der Schutzstop des Short über dem letzten kleineren Hoch.
+- Der Stop liegt mindestens eine ATR vom Einstieg entfernt. Näher drin steht er im normalen Marktrauschen und wird leicht von einer zufälligen Kurzbewegung getroffen. Weiter weg trifft ihn eher nur eine echte Umkehr.
+- Bei einer bullischen Stochastic-Divergenz liegt der Schutzstop unter dem letzten Tief; bei einer bärischen über dem letzten Kursgipfel.
+- Im Wochen-Aufwärtstrend liegt der Schutzstop des Tages-Stochastic-Long unter dem Tief des Handelstags oder des Vortags, je nachdem welches tiefer ist.
+- Im Wochen-Abwärtstrend liegt der Schutzstop des Tages-Stochastic-Short über dem Hoch des Handelstags oder des Vortags, je nachdem welches höher ist.
+- Bei einer bullischen RSI-Divergenz liegt der Schutzstop unter dem letzten kleineren Kurstief; bei einer bärischen über dem letzten kleineren Hoch.
+- Stochastic und RSI in der Trading Range brauchen Schutzstops, weil der letzte Trade einer Range einen Verlust erzeugt, sobald ein neuer Trend beginnt.
+- Nach dem Kauf, wenn die 2-Tage-EMA des Force Index im Aufwärtstrend negativ wurde und die Kauforder über dem Hoch ausgeführt ist, liegt der Schutzstop unter dem letzten kleineren Tief. In einem starken Aufwärtstrend wird dieser enge Stop selten getroffen; bei schwachem Trend wirft er früh hinaus.
+- Nach dem Short, wenn die 2-Tage-EMA des Force Index im Abwärtstrend positiv wurde, liegt der Schutzstop über dem letzten kleineren Gipfel und wird so früh wie möglich auf Break-even nachgezogen.
+- Trades aus einer Divergenz von Accumulation/Distribution und Preis werden mit Stops geschützt, weil auch Profis irren können, nach der Hound-of-the-Baskervilles-Regel.
+- Fallendes Open Interest warnt, einen laufenden Trend nicht zu überziehen: Verlierer steigen aus und Gewinner kassieren.
+- Geht das Open Interest in einer Rally flach, altert der Aufwärtstrend und die besten Gewinne sind bereits gemacht. Das ist das Signal, die Stops auf Longs zu straffen und neue Käufe zu vermeiden.
+- Geht das Open Interest in einem Abverkauf flach, ist der Abwärtstrend reif, und die Stops auf Shorts sind zu straffen.
+- Im Frühling des MACD-Histogramms kann der Schutzstop knapp unter dem Markt liegen, weil das Risiko relativ klein ist.
+- Im Sommer müssen die Stops wegen der höheren Volatilität weiter vom Markt entfernt liegen.
+- Im Winter müssen die Stops der Bären relativ weit von den Preisen entfernt liegen, und das Risiko ist deshalb höher.
+- In jeden Trade-Plan gehört ein Stop neben Einstieg und Ziel. Das Risiko je Aktie ist der Abstand vom Einstieg zu diesem Stop.
+- In der ursprünglichen Breakout-Technik lag der Stop der Long-Position unter dem Tief des Vortags und der Stop der Short-Position über dem Hoch des Vortags.
+- Nach einem Tag mit weiter Range wird dieser Stop weit. Nach einem sehr engen Tag liegt er so nah, dass Marktrauschen ihn auslöst.
+- Elder nutzt diese Breakout-Stops selten. Mit Intraday-Daten steigt er über 25- und 5-Minuten-Charts in Swing-Trades ein.
+- Alle relevanten Zahlen, auch den Stop, vor dem Einstieg aufschreiben. Im Trade ist man versucht, ihm mehr Raum zu geben.
+- Der Stop wird vor dem Einstieg zusammen mit Einstieg und Ziel festgeschrieben.
+- Triple Screen legt ziemlich enge Stops auf die mittlere Zeitebene: Tagesstops bei Woche und Tag, 5-Minuten-Stops bei einem 25- und 5-Minuten-Paar.
+- Weil in Richtung der Marktströmung gehandelt wird, bekommen verlierende Trades wenig Raum: mit der Strömung gehen oder aussteigen.
+- Das Setzen dieser Stops wird in Kapitel 54, How to Set Stops, wieder aufgenommen.
+- Auf eine verkaufte Option wird ein mentaler Stop-Loss gesetzt. Mentale Stops sind besser, weil viele Profis bei dünn gehandelten Optionen nach Stops angeln. Sie verlangen eiserne Disziplin.
+- Mentale Stops stehen auf dem Basiswert und auf der Option. Beispiel: nackter April-80-Call, Aktie bei 70, mentaler Stop bei 75. Ausgestiegen wird, bevor die Position ins Geld läuft.
+- Verdoppelt sich der Preis der verkauften Option, wird sie zurückgekauft. Verkauf zu 1,50 Dollar, Rückkauf bei 3 Dollar. Das schmerzt, liegt aber weit weg vom unbegrenzten Verlust.
+- Der nackte Verkäufer legt vorher fest, auf welchem Niveau er mit einem relativ kleinen Verlust abschneidet. Er bleibt nicht sitzen und hofft, wenn die Aktie gegen ihn läuft.
+- Profis, die Futures aufstocken, ziehen die Stops über den Breakeven hinaus, während sie neue Kontrakte hinzufügen.
+- Läuft ein Future gegen die Position, wird der Trade mit Verlust geschlossen oder die Margin erhöht.
+- Geht die Volatilität an der Wende eines langfristigen Aufwärtstrends durch die Decke, haben selbst gut ausgestattete Trader Mühe, Stops auf Shorts zu setzen. Puts umgehen dieses Problem.
+- Auf einen sehr billigen, weit aus dem Geld liegenden Put lässt sich kein Stop setzen. Liegt man falsch, verpufft die gesamte Prämie.
+- Ohne Stops ist der Verlust unbegrenzt. Die Regeln der Risikokontrolle wirken nur, wenn Stops benutzt werden. Wer das maximale Risiko nicht kennt, fliegt blind.
+- Stops sollen weder zu weit noch zu nah stehen. Die technische Analyse legt den Preis fest, der den Verlust je Stück deckelt.
+- Weil der einzelne Trade nahe an einem Münzwurf liegt, verhindern Stops, dass ein negativer Trade das Konto beschädigt.
+- Profis bleiben durch Stops davor, in einem offenen Trade weit ins Minus zu geraten. Beim Aufstocken wird der Stop über den Einstand geschoben.
+- Ein Trade ohne Einstieg, Ziel und Stop ist ein Glücksspiel.
+- Ein Trade ohne Stop ist ein Glücksspiel. Stops sind für das Überleben nötig. Der Markt erzieht zum Weglassen, weil ein getroffener Stop oft von der ursprünglich erwarteten Bewegung gefolgt wird. Ohne Stops zu handeln endet damit, dass ein großer Verlierer das Konto gefährdet.
+- Stops sind das kleinere Übel gegenüber dem Handel ohne sie. Der Ärger wird akzeptiert, und die Platzierung wird logischer gemacht.
+- Alle Marktbewegungen haben Signal und Rauschen. Das Signal ist der Trend. Im Aufwärtstrend ist Rauschen der Teil der Tagesrange unter dem Tief des Vortags, im Abwärtstrend der Teil über dem Hoch des Vortags. Der Stop liegt außerhalb dieses Rauschens.
+- SafeZone misst das Rauschen. Aufwärtstrend über die Steigung des 22-Tage-EMA, durchschnittliche Abwärtsdurchdringung des EMA über 10 bis 20 Tage, Faktor zwei oder größer. Abwärtstrend über durchschnittliche Aufwärtsdurchstiche der vorherigen Hochs, Koeffizient ab 3, addiert zum Hoch. Shorts an Hochs brauchen weitere Stops als Käufe an ruhigen Böden.
+- Rückblick und Koeffizient werden selbst gesetzt. Auch ohne die Formel gilt: durchschnittliche Gegenpenetration messen und den Stop deutlich außerhalb legen.
+- Stops nicht auf offensichtliche Tiefs, offensichtliche Hochs oder runde Zahlen legen. Für Swings eher enger, für Positionstrades eher weiter. Ein weiterer Stop erzwingt eine kleinere Größe.
+- Nic's Stop liegt am zweitextremsten statt am extremsten Hoch oder Tief. Ein ATR-Stop liegt mindestens eine, besser zwei ATR vom Extrem des Einstiegsbars.
+- Der 2-ATR-Stop im Spike-Bounce-Beispiel gilt nur zum Schluss. Ein Intraday-Kreuz zählt nicht.
+- Angstgetriebene Stops, die so nah am aktuellen Preis liegen, dass die kleinste bedeutungslose Schwankung sie trifft, sind zu vermeiden.
+- Der Stop wird nur in Richtung des eigenen Trades verschoben. Einem Verlierer mehr Raum zu geben, ist Wunschdenken. Es gleicht der nicht eingelösten Drohung, die Autoschlüssel einzuziehen, und lehrt, dass Regeln nicht gelten.
+- Wurde der Stop nicht rechtzeitig angehoben, bleiben zwei geplante Möglichkeiten: sofort einen kleinen Verlust nehmen und später neu positionieren, oder weiter halten. Den Stop zu senken, ist die ungeplante dritte Wahl und verboten.
+- Der logische Schritt bei einem schlecht laufenden Trade ist der kleine Verlust. Die Aktie wird weiter beobachtet und neu gekauft, wenn sie einen Boden bildet. Hartnäckigkeit zahlt sich aus, Kommissionen sind billig, und Profis setzen oft mehrere kurze Stiche, bevor der Trade läuft.
+- Hard Stop ist die Broker-Order, Soft Stop der Stop im Kopf. Anfänger und Fortgeschrittene brauchen Hard Stops. Ein Profi am Live-Screen darf einen Soft Stop nutzen, wenn er beim Systemsignal wirklich aussteigt.
+- Für jeden Trade gibt es mindestens einen katastrophalen Hard Stop, GTC, auf einer Linie, von der man absolut nicht erwartet, dass der Kurs sie erreicht. Damit bleibt der Soft Stop ein Spielraum und nicht die letzte Sicherung.
+- Ein Soft Stop bei 2.000 Dollar wurde in der Praxis zu 40.000 Dollar Verlust, dem schlimmsten Trade der Laufbahn des betroffenen Profis. Der katastrophale Hard Stop hätte den Schaden auf einen vergleichsweise kleinen Verlust begrenzt.
+- Nach einer Eröffnungslücke tief unter dem Stop nehmen neue und fortgeschrittene Trader den Verlust. Den Stop zu ziehen und sich als Daytrade hinauszuarbeiten, ist nur für kalt disziplinierte Profis und kann den Verlust vergrößern. Vor dem Schluss muss die Position draußen sein.
+- Auf dem Long-Tradebill bleibt der Soft-Stop im Kopf. Der harte oder katastrophale Stop ist die echte Order und darf nicht tiefer liegen als der Stop aus Abschnitt 3.
+- Nach dem Einstieg wird das Platzieren des Stops abgehakt. Ein Ausstiegsgrund ist, dass der Trade seinen Stop erreicht.
+- Eine Equity-Kurve nur der Ausstiege „Couldn’t stand the pain“ soll dazu führen, nie ohne Stops zu handeln.
+- Einstieg, Ziel und Stop vorher aufzuschreiben, macht es unwahrscheinlicher, einen Verlust ohne Stop zum Schneeball werden zu lassen.
+- Die Nachschau zeigte etwas zu enge Stops. Ein leicht höherer Risikobetrag verringerte die Whipsaws deutlich und brachte unterm Strich mehr.
+- Zwei negative Journal-Ausstiege heißen, den Schmerz nicht auszuhalten oder einen Junk-Trade erst nach dem Einstieg zu erkennen.
 
 ## Risiken und Grenzen
 
@@ -400,6 +482,7 @@ aktualisiert: 2026-12-13
 - Im Beispiel liegt der Stop bei 48 Dollar, ein Punkt unter dem Kauf bei 49 Dollar, weil frühere Verkäufe das Tief des Vortags von 47,50 Dollar nicht genommen haben; das Ziel liegt bei 51 Dollar.
 - Steenbarger steigt aus einem Long in den ES-Futures vor dem Stop aus, wenn der Russell 2000, ER2, einbricht oder ein paar Schlüsselsektoren neue Tiefs machen, weil die Chancen gering sind, dass höher getrendet wird.
 - Der vorzeitige Ausstieg spart in diesem Fall Geld und öffnet den nächsten Trade.
+- Ein Mann wollte einen Verlust von 200 Dollar nicht realisieren, bis daraus 98.000 Dollar Verlust geworden waren.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -317,6 +317,11 @@ aktualisiert: 2026-12-14
 - Private Märkte werden selten gehandelt, lassen sich schlecht verfolgen, haben wenige detaillierte Daten, und Hebel ist für Außenstehende nicht immer erkennbar; eine Asset-Allocation-Studie mit einem Übergewicht alternativer Anlagen ist deshalb heikel.
 - Ein Portfolio privater Anlagen lässt sich bei verändertem Umfeld wegen der Illiquidität nur schwer anpassen.
 - Die Spanne zwischen dem obersten Dezil und dem durchschnittlichen Manager ist in diesen Segmenten groß, sodass ein passiver Index schwer zu bilden ist.
+- Eine Folge von Limit-Tagen bei Futures lässt einen verlierenden Trader feststecken. Er kommt nicht heraus, während sein Konto zerrieben wird. Die Limits sollen hysterische Bewegungen unterbrechen.
+- Die Globalisierung hat Notausgänge geschaffen, über die eine Future-Position anderswo glattgestellt werden kann. Diese Ausgänge werden identifiziert, bevor sie gebraucht werden.
+- Bei dünn gehandelten Optionen angeln viele Profis nach Stops. Deshalb sind mentale Stops besser als sichtbare Stop-Orders. Mentale Stops verlangen eiserne Disziplin.
+- Bei CFDs sind die Kommissionen im Verhältnis zur Kontraktgröße tendenziell hoch. Die Emittenten kontrollieren die Bid-Ask-Spreads und können Kontraktpreise setzen, die vom Basiswert abweichen.
+- ASIC hält den Handel mit CFDs für riskanter als Wetten auf Pferde oder in Kasinos. In den USA sind CFDs verboten. Die Regulierer haben die Bucket Shops der Jahrhundertwende nicht vergessen.
 
 ## Beispiele
 

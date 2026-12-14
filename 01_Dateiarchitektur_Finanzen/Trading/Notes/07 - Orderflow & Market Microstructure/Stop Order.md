@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-14
 ---
 
 # Stop Order
@@ -51,6 +51,12 @@ aktualisiert: 2026-12-11
 
 - Die Swing-Einstiegsstrategie kauft oder verkauft nie zu einem Zielpreis. Ausgeführt wird erst, wenn der Markt sich in die erwartete Trendrichtung bewegt.
 - Ob die Stop-Order ausgeführt wird, ist offen. Einstiegspreis und Schutzstop stehen fest, falls sie ausgeführt wird.
+- Elder setzt Market Orders fast nur beim Platzieren von Stops und verwendet sonst fast ausschließlich Limit Orders.
+- Wird ein Stop-Niveau getroffen, wird daraus eine Market Order; läuft der Trade aus dem Ruder, ist Sparen fehl am Platz, langsam hinein und schnell heraus.
+- Die alternative Kauforder ist ein Buy-Stop einen Tick über dem Hoch des Vortags. Nimmt die Rally dieses Hoch aus, erfolgt der Long-Einstieg automatisch.
+- Fällt der Markt weiter, wird der Buy-Stop am nächsten Tag auf einen Tick über den letzten Kursbalken gesenkt und jeden Tag weiter gesenkt, bis er ausgelöst wird oder der Wochenindikator das Kaufsignal aufhebt.
+- Die alternative Short-Order ist ein Sell-Stop einen Tick unter dem Tief des letzten Balkens. Die Drehung nach unten stoppt auf der Short-Seite ein.
+- Läuft die Rally weiter, wird die Verkaufsorder täglich angehoben. Diese nachgezogene Sell-Stop-Technik soll den Intraday-Abwärtsausbruch in Richtung des Wochentrends fangen.
 
 ## Risiken und Grenzen
 

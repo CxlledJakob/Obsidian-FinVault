@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Exponential Moving Average
@@ -62,6 +62,15 @@ aktualisiert: 2026-12-13
 - Das Aktualisieren des lokalen Mittels nach der Steigungsänderung senkt die Empfindlichkeit des Cuscore, diese Änderung zu erkennen.
 - Ein verzögertes lokales Mittel hebt den Beitrag nach der Änderung von p minus r auf p minus s, näher an p minus q, vergrößert aber auch die Beiträge vor der Änderung, sodass vorzeitige Signale häufig sein können.
 - Die lokale Steigung im Anhang ist der Mittelwert der EWMA-Änderung über die jüngsten vier Perioden: β̂t gleich 0,25 mal (EWMA zum Zeitpunkt t minus EWMA zum Zeitpunkt t minus 4).
+- Gleitende Durchschnitte helfen, Trends zu erkennen und zu folgen, führen in Trading Ranges aber zu Whipsaws.
+- Mechanische Filter gegen Whipsaws sind selbstzerstörerisch: sie mindern Gewinne ebenso wie Verluste. Ein Beispiel verlangt zwei Schlüsse auf der anderen Seite des Durchschnitts oder ein Durchstoßen um einen festen Abstand. Filter verkleinern Verluste, nehmen dem Durchschnitt aber seine beste Eigenschaft, einen Trend früh zu erfassen.
+- Ein steigender MA dient tendenziell als Boden unter den Preisen, ein fallender als Decke darüber; gekauft wird nahe einem steigenden MA, geshortet nahe einem fallenden.
+- Elder nutzt zwei EMAs. Der längere zeigt den längerfristigen Wertkonsens, der kürzere den kürzerfristigen. Das Verhältnis hält er bei ungefähr zwei zu eins, zum Beispiel 26- und 13-Wochen-EMA auf dem Wochenchart oder 22- und 11-Tage-EMA auf dem Tageschart. Es gibt kein magisches Zahlenpaar; der Unterschied bleibt nahe 2:1.
+- Dieselben Werte, etwa 26/13 oder 22/11, lassen sich in allen Zeitebenen verwenden: Woche, Tag und Intraday.
+- Der Wert lebt in der Zone zwischen den zwei EMAs; diese Zone heißt Value Zone. Der schnelle EMA schmiegt sich enger an die Preise, der langsame bewegt sich langsamer und hilft, den Trend zu erkennen, während der schnelle die Grenze der Value Zone setzt.
+- Gekauft wird in der Value Zone und nicht über dem Wert; geshortet wird erst nach einer Rally in die Value Zone und nicht im Preiseinbruch.
+- Mit einem einzelnen Indikator oder auch nur einem Paar gleitender Durchschnitte lässt sich nicht erfolgreich handeln; Märkte sind dafür zu komplex. Nötig sind mehrere Indikatoren und mehr als eine Zeitebene.
+- Wer den Wert definieren kann, zielt darauf, auf oder unter dem Wert zu kaufen und über dem Wert zu verkaufen.
 
 ## Funktionsweise
 
@@ -87,6 +96,32 @@ aktualisiert: 2026-12-13
 - Die Empfindlichkeit dieser Steigungsschätzung ist größer bei längerem Fenster, wenn der zugrunde liegende Trend außer am betrachteten Punkt konstant ist.
 - Beim Popcorn-Prozess wird der Prognosewert vernünftig als EWMA berechnet; anspruchsvollere Modellierer setzen zusätzlich lokale Trendkomponenten, abhängig von der Zeitskala.
 - Qmm ist der Cuscore mit lokalem Mittel aus dem EWMA, Qmmlag der Cuscore mit verzögertem lokalem Mittel, Qb1 der Cuscore mit lokal geschätzter Steigung und Qb1lag der Cuscore mit der Steigung aus dem verzögerten lokalen Mittel.
+- EMA ist heutiger Preis mal K plus gestriger EMA mal (1 minus K), mit K gleich 2 geteilt durch (N plus 1). N ist die vom Trader gewählte Zahl der Tage.
+- Der EMA gewichtet die letzten Daten stärker und reagiert schneller als ein einfacher Durchschnitt. Alte Daten fallen nicht abrupt weg, sondern verklingen.
+- Bei einem 10-Tage-EMA trägt der letzte Schluss 18 Prozent des Werts. Beim einfachen Durchschnitt sind alle Tage gleich.
+- Ein enges Fenster reagiert früher auf neue Trends und erzeugt mehr Whipsaws. Ein Whipsaw ist die schnelle Umkehr eines Handelssignals. Ein weites Fenster hat weniger Whipsaws und verpasst Wendepunkte um einen größeren Abstand.
+- Ein 10-Tage-EMA wird um zwei oder drei Tage nach hinten versetzt gezeichnet, weil er die letzten Daten stärker gewichtet. Die meisten Programme erlauben dieses Versetzen.
+- Ein gleitender Durchschnitt ist der durchschnittliche Wertkonsens einer gewählten Periode, ein Kompositfoto des Mengenkonsenses; ein längerer verfolgt den längerfristigen Konsens, ein kürzerer den kürzerfristigen.
+- Ein einfacher gleitender Durchschnitt wird richtig um die halbe Länge hinter den Preisen gezeichnet: ein 10-Tage-Durchschnitt gehört in die Mitte der 10-Tage-Periode, unter den 5. oder 6. Tag.
+- Ein EMA gewichtet die jüngsten Daten stärker; ein 10-Tage-EMA wird um zwei oder drei Tage verzögert gezeichnet. Die meisten Programme erlauben das Verzögern.
+- Gleitende Durchschnitte können außer auf Schlüssen auch auf dem Mittel aus Hoch und Tief beruhen, was für Daytrader nützlich sein kann.
+- Ein gewichteter Durchschnitt (WMA) erlaubt beliebige Gewichte für beliebige Tage; WMAs sind so kompliziert, dass Trader besser EMAs nutzen.
+- Gleitende Durchschnitte lassen sich auf Indikatoren ebenso anwenden wie auf Preise. Manche Trader nutzen einen 5-Tage-Durchschnitt des Volumens.
+- Die Abwärtsumkehr des langsamen EMA markiert das Ende des Aufwärtstrends.
+- Die ursprüngliche erste Leinwand des Triple Screen nutzte die Neigung des wöchentlichen MACD-Histogramms. Sie war sehr empfindlich und gab viele Signale. Später wechselte Elder auf die Neigung eines wöchentlichen exponentiellen gleitenden Durchschnitts als Hauptwerkzeug der Trendfolge auf langfristigen Charts.
+- Das später erfundene Impulse-System verbindet die besten Züge beider Vorgänger. Es ist nicht ganz so sprunghaft wie das MACD-Histogramm, reagiert aber schneller als die Neigung eines EMA.
+- Fast jede Rally wird von gelegentlichen Rücksetzern durchdrungen. Man misst, wie tief diese Rücksetzer unter den schnellen EMA fallen, am Tageschart der letzten vier bis sechs Wochen in einem Aufwärtstrend.
+- Die durchschnittliche Durchdringung berechnen. Den EMA von gestern vom heutigen abziehen und diese Zahl zum heutigen EMA addieren: das schätzt, wo der EMA morgen wahrscheinlich steht. Die durchschnittliche Durchdringung von diesem geschätzten EMA abziehen und den Kaufauftrag dorthin legen.
+- Die zweite Leinwand kann den 2-Tage-EMA des Force Index nutzen.
+- Ein gutes Maß der Trägheit eines Handelsvehikels ist die Steigung seines schnellen EMA: steigend bullisch, fallend bärisch.
+- Die Impulsfarbe entsteht aus der Kombination der EMA-Steigung mit der Steigung des MACD-Histogramms.
+- Steigender EMA und steigendes MACD-Histogramm, besonders unter null, ergeben Grün. Fallender EMA und fallendes Histogramm, besonders über null, ergeben Rot. Laufen beide gegeneinander, ist der Balken blau und neutral, und nichts ist verboten.
+- Wert liegt in der Zone zwischen einem kurzen und einem langen gleitenden Durchschnitt.
+- Bei einem Paar aus zwei Durchschnitten ist der langsamere das Rückgrat des symmetrischen Kanals. Bei 13- und 26-Tage-EMAs laufen die Kanallinien parallel zum 26-Tage-EMA.
+- Obere Kanallinie gleich EMA plus Kanalkoeffizient mal EMA. Untere Kanallinie gleich EMA minus Kanalkoeffizient mal EMA. Der Koeffizient ist gewöhnlich ein Prozentsatz des EMA-Niveaus.
+- Begonnen wird mit 3 oder 5 Prozent des EMA, und die Werte werden angepasst, bis der Kanal ungefähr 95 Prozent aller Kursdaten der letzten 100 Bars enthält, auf einem Tageschart etwa fünf Monate.
+- Volatile Märkte brauchen breitere Kanäle, ruhige engere. Billigere Aktien haben tendenziell höhere Koeffizienten als teure. Langfristige Charts brauchen breitere Kanäle. Als Faustregel sind die Wochenkoeffizienten doppelt so groß wie die Tageskoeffizienten.
+- Ein EMA bildet den durchschnittlichen Wertekonsens in seinem Zeitfenster ab. Nahe am Durchschnitt ist der Markt fair bewertet, nahe der unteren Linie unterbewertet, an der oberen überbewertet.
 
 ## Voraussetzungen
 
@@ -102,6 +137,16 @@ aktualisiert: 2026-12-13
 - Lokale Lage und lokale Standardabweichung der AA-Reihe werden als exponentiell gewichteter gleitender Durchschnitt der jüngeren Vergangenheit geschätzt und ahmen so ein fortlaufendes Online-Verfahren nach.
 - Im dargestellten AA-Beispiel beträgt das effektive Fenster 10 Börsentage, und die Lage ist der Median.
 - Für das Paar FRE und SAI wird ein exponentiell gewichteter Durchschnitt für einen angenommenen Popcorn-Prozess mit beschränkter Trendkomponente verwendet. Einstiege Ende Februar hielten bis Ende April, Einstiege Anfang Juni bis Anfang Juli, beide mit erheblichen Verlusten. Ende Juli gab es einen schnellen profitablen Turnaround.
+- Zur Trenderkennung werden exponentielle gleitende Durchschnitte den Trendlinien vorgezogen, weil Trendlinien stark subjektiv und selbsttäuschend sind.
+- Ein EMA von 20 bis 30 Bars zeigt den Trend über die Richtung seiner Steigung. Hat er in einem Monat kein neues Hoch oder Tief erreicht, ist der Markt wahrscheinlich in einer Trading Range.
+- Die Aufwärtsdrehung eines langsamen 22-Tage-EMA signalisiert die Umkehr nach oben, wenn neue Preisgipfel sie bestätigen. Die Abwärtsdrehung nach Fehlausbrüchen nach oben gibt ein Verkaufssignal.
+- Ein Fehlausbruch nach unten zusammen mit der Aufwärtsdrehung des gleitenden Durchschnitts ist ein starkes Kaufsignal.
+- Kurze Rücksetzer an einen steigenden 22-Tage-EMA sind Kaufgelegenheiten. Rücksetzer an einen fallenden Durchschnitt sind Gelegenheiten zum Shorten.
+- Bei HES wurde der Short gedeckt, als die Preise knapp unter der Value Zone zwischen den zwei EMAs zu stocken schienen und die Indikatoren überverkauft wurden.
+- Bei Wochenaufwärtstrend und fallendem Tagesoszillator liegt die Kauforder unter dem schnellen EMA des Tagescharts auf dem Niveau einer durchschnittlichen Abwärtsdurchdringung.
+- Bei Wochenabwärtstrend und Rally des Tagesoszillators liegt die Short-Order über dem schnellen EMA des Tagescharts auf dem Niveau einer durchschnittlichen Aufwärtsdurchdringung.
+- Der 30-Minuten-Chart von AMZN in Abbildung 39.4 nutzt einen 13-Bar-EMA zusammen mit dem MACD-Histogramm 12-26-9; der 5-Minuten-Chart nutzt einen 13-Bar-EMA, einen Kanal von 0,6 Prozent und einen 2-Bar-Force-Index.
+- Abbildung 40.2 zeigt SSYS im Wochenchart mit 13- und 26-Wochen-EMAs, MACD-Histogramm 12-26-9 und dem Impulse-System.
 
 ## Regeln und Kriterien
 
@@ -109,6 +154,16 @@ aktualisiert: 2026-12-13
 - Über gleiche statische Lags entspricht ein EMA einem N-Bar-SMA mit α = 2 / (N + 1); diese Beziehung wird in den meisten Technische-Analyse-Büchern genannt.
 - Ein EMA soll immer als EMA = α * Input + (1 − α) * EMA[1] geschrieben werden, um Rechenfehler bei der Auswertung des Bruchkoeffizienten zu vermeiden.
 - Ehlers legt α als globale Variable an und schreibt die EMA-Gleichung vollständig in α aus, damit sich beide Terme sicher zu eins summieren.
+- Die wichtigste Botschaft ist die Steigung. Steigt der EMA, wird long gehandelt und bei Rücksetzern nahe dem Durchschnitt gekauft. Fällt er, wird short gehandelt, wenn der Preis zum EMA rallyt. Liegt er flach und zappelt nur, wird nicht mit einer Trendfolgemethode gehandelt.
+- Die Länge soll die Hälfte des dominanten Zyklus sein: ein 22-Tage-Zyklus legt einen 11-Tage-Durchschnitt nahe, ein 34-Tage-Zyklus einen 17-Tage-Durchschnitt. Zyklen ändern sich und verschwinden.
+- Es gibt keine einzelne beste Fensterlänge. Gute Indikatoren sind robust und nicht zu empfindlich gegen kleine Parameteränderungen.
+- Die meisten Trader nutzen einen EMA zwischen 10 und 30 Tagen. Kürzer als 8 Tage verfehlt er seinen Zweck als Trendfolgewerkzeug. 22 passt ungefähr zu den Handelstagen eines Monats, 26 ist die Hälfte der Handelswochen eines Jahres. Ein 200-Tage-Durchschnitt dient langfristigen Anlegern, die Haupttrends reiten.
+- Ab einer zweistelligen Zahl von Märkten werden keine eigenen Parameter je Titel mehr gesetzt. Dieselben Parameter gelten für alle Durchschnitte desselben Zeitrahmens.
+- Parameter werden nicht verändert, während nach Trades gesucht wird. Am Signal herumzudrehen nimmt dem Indikator die Objektivität.
+- Der Durchschnitt kann auch auf den Mittelwert aus Hoch und Tief statt auf den Schluss gelegt werden. Das kann Daytradern nützen.
+- Der 2-Tage-EMA des Force Index gibt Kaufsignale, wenn er unter seine Nulllinie fällt, solange er nicht auf ein neues Mehrwochentief fällt, und nur bei aufwärts gerichtetem Wochentrend.
+- Bei abwärts gerichtetem Wochentrend gibt er Short-Signale, wenn er über seine Mittellinie rallyt, solange er nicht auf ein neues Mehrwochenhoch steigt.
+- Die Durchdringungsregeln gelten für Käufe im Aufwärtstrend. Für Shorts im Abwärtstrend sind sie umzukehren. Abwärtstrends bewegen sich tendenziell doppelt so schnell wie Aufwärtstrends.
 
 ## Risiken und Grenzen
 
@@ -123,11 +178,22 @@ aktualisiert: 2026-12-13
 - Wandert das lokale Mittel des Spreads anhaltend schneller, als das Modell folgen kann, ist der Ausstieg bei erwarteter Rendite null relativ zum Einstieg schlecht.
 - Bei verrauschten Kursdaten wird das Unterscheiden einer Änderung nach dem Übergang von rauschfreien Archetypen nahezu hoffnungslos.
 - Das Produkt der zwei trägen Schätzer, Q̂b, kommt bei rauschfreien Daten den theoretischen Benchmarks nahe, weil größere Abweichungen vom nachhängenden EWMA mit einer nach der Änderung größeren geschätzten Steigung multipliziert werden.
+- Mechanische Filter, etwa zwei Schlüsse jenseits des Durchschnitts oder ein Mindestdurchstoß, senken Verluste und Gewinne zugleich und nehmen dem Durchschnitt die frühe Ankopplung an den Trend.
+- Der EMA hilft, Trends zu erkennen und zu folgen, führt in Trading Ranges aber zu Whipsaws.
 
 ## Beispiele
 
 - Beim CAL–AMR-Sprung vom 7. September blieb eine Long-Wette unter einem Popcorn-Prozess bis zum 11. Oktober mit 11 Dollar Mark-to-Market-Verlust offen; nach Erhöhung des Diskontfaktors wurde sie am 21. September geschlossen, und neue Wetten vom 27. September bis 2. Oktober sowie vom 8. bis 10. Oktober brachten zusammen 3,64 Dollar.
 - Am BP–RD-Spread entspricht ein EWMA mit Diskontfaktor 0,09 einem Moving Average von etwa 25 Tagen, außer bei starken Änderungen, wo der Moving Average der Anpassung hinterherhinkt; der einfache EWMA folgt der Niveauänderung von 4 Dollar im ersten Quartal 2003 langsam, der schaltende EWMA schneller bei den Verschiebungen im Februar, April, Juni und Ende Juli 2003.
+- Im Facebook-Chart bestätigte der fallende 22-Tage-EMA den Abwärtstrend aus drei tieferen Tiefs und zwei tieferen Hochs. Seine Drehung nach oben fiel mit neuen Preisgipfeln zusammen.
+- Im Monatschart von Ford werden ein 26- und ein 13-Monats-EMA zusammen mit dem Impulse-System, Autoenvelope, den MACD-Linien, dem MACD-Histogramm 12-26-9 und dem Force Index als 13-Monats-EMA mit ATR-Kanälen gezeigt.
+- Im Tageschart von HES liegen ein 26- und ein 13-Tage-EMA in einem 4-Prozent-Envelope.
+- Unter dem Tageschart des S&P 500 liegen ein 26- und ein 13-Tage-EMA zusammen mit Autoenvelope und dem täglichen NH-NL.
+- Abbildung 39.1 zeigt Gold weekly mit 26- und 13-EMAs und dem MACD-Histogramm 12-26-9. Abbildung 39.2 zeigt Gold daily mit 26- und 13-EMAs und dem 2-Tage-Force-Index.
+- Im Beispiel fielen die Preise an vier Gelegenheiten unter ihren schnellen, rot gezeichneten EMA. Die durchschnittliche Abwärtsdurchdringung betrug 9,60 Dollar. Am rechten Rand stand der 13-Tage-EMA bei 1.266 Dollar, und der Kaufauftrag bei einem Panikverkauf sollte ungefähr 9 Dollar unter dem letzten EMA-Stand liegen.
+- Diese Rechnung kann täglich wiederholt werden, bis sich die Gelegenheit ergibt, tief zu kaufen. Das ist ein ruhigerer Weg, als davonlaufenden Preisen hinterherzujagen.
+- Autoenvelope zeichnet für jedes Vehikel und jede Zeitebene automatisch passende Kanäle und liegt auf den elder-disks. Abbildung 41.1 zeigt Euro-Futures mit 26- und 13-Tage-EMAs, Impulse-System und Autoenvelope.
+- Die Bollinger-Schritte in diesem Text beginnen mit einem 21-Tage-EMA. Abbildung 41.2 nutzt für RSOL einen 21-Tage-EMA, Abbildung 41.3 für SIX einen 6-Prozent-Kanal um 26- und 13-Tage-EMAs.
 
 ## Unterschiedliche Quellenpositionen
 

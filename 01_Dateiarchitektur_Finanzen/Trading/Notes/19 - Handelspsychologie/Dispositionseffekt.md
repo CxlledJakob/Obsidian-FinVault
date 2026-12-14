@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Dispositionseffekt
@@ -95,6 +95,12 @@ aktualisiert: 2026-12-13
 - Dave Mabe: Das Bedürfnis, recht zu haben, macht es zu leicht, Gewinne früh mitzunehmen und in Verlusttrades stur zu bleiben.
 - Mike Bellafiore nennt als eine seiner zwei größten Schwächen, eine Gewinnposition vorzeitig zu schließen; aus den Trading-Tapes entstanden Regeln, wann eine Position zu halten, wieder einzugehen oder zu verlassen ist.
 - Beim Prüfen der Ausstiege ist zu trennen, ob zu früh verlassen wird und Gewinn liegen bleibt oder ob zu lange geblieben wird und der mögliche Gewinn wieder abgegeben wird.
+- Es ist menschliche Neigung, Gewinne schnell mitzunehmen und auf verlierende Trades zu warten, bis sie wieder auf Einstand sind.
+- Roy Shapiro: Verkaufen fällt schwer, weil man an der Position hängt. Psychologen und Ökonomen nennen das den Endowment-Effekt. Die Position wird zur persönlichen Verlängerung des Selbst, fast wie ein eigenes Kind.
+- Shapiro: Auch ein verlierender Trade wird nicht verkauft, weil der Traum erhalten bleiben soll. Im Moment des Kaufs lässt das kritische Urteil nach, und Hoffnung übernimmt die Entscheidung.
+- Emotionale Trader wollen sichere Gewinne und lehnen profitable Wetten ab, sobald Unsicherheit dazukommt. Um einen Verlust aufzuschieben, gehen sie riskante Wetten ein.
+- Das irrationale Muster wird stärker, wenn Menschen unter Druck stehen. Shapiro: Auf der Rennbahn nehmen die Wetten auf Außenseiter in den letzten beiden Rennen des Tages zu.
+- Eine Durchsicht von Handelsaufzeichnungen zeigt meist, dass der größte Schaden aus wenigen großen Verlusten oder aus einer langen Verlustkette kommt, während man sich aus dem Loch heraushandeln will.
 
 ## Funktionsweise
 

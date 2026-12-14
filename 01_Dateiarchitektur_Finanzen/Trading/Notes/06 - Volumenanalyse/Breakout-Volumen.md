@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Breakout-Volumen
@@ -39,6 +39,12 @@ aktualisiert: 2026-12-13
 - Das Volumen dieser Halbstunde korreliert positiv mit der Preisvolatilität und gibt ein relatives Maß für die Teilnahme großer institutioneller Händler.
 - Ob dieses Volumen mit der Marktrichtung zunimmt oder abnimmt, zeigt die institutionelle Teilnahme in Echtzeit.
 - Die Vergleichsreihe ist das Halbstunden-Volumen des E-mini S&P 500, gefiltert auf den Start der jeweiligen Halbstunde.
+- Echte Ausbrüche werden durch schweres Volumen bestätigt. Falsche Ausbrüche tendieren zu leichtem Volumen.
+- Zusätzlich erreichen bei einem echten Ausbruch die technischen Indikatoren neue Extreme in Richtung des neuen Trends. Falsche Ausbrüche sind oft an Divergenzen zwischen Preis und Indikator zu erkennen.
+- Ein Ausbruch ist oft von einem dramatischen Volumenanstieg markiert, weil die Verlierer zu den Ausgängen laufen.
+- Ein Ausbruch auf niedrigem Volumen zeigt wenig emotionales Engagement für den neuen Trend; die Preise kehren dann wahrscheinlich in die Trading Range zurück.
+- Hohes Volumen bestätigt Trends. Ein neuer Kursgipfel zusammen mit einem neuen Volumenhoch wird wahrscheinlich erneut getestet oder übertroffen.
+- Ein neues Kurstief zusammen mit einem neuen Volumenhoch wird wahrscheinlich erneut getestet oder unterschritten.
 
 ## Funktionsweise
 

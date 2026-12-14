@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Emotionskontrolle
@@ -324,6 +324,91 @@ aktualisiert: 2026-12-13
 - Der Autor startet den Tag mit körperlicher Bewegung und Biofeedback, um ruhige Konzentration als Weg zu Energie und Fokus zu halten.
 - Wer den Tag erschöpft und abgelenkt beginnt, wird im Handelsverlauf voraussichtlich noch müder und zerstreuter.
 - Vorbereitung ist zum einen das Studium des Marktes und zum anderen, sich selbst in einen körperlichen und kognitiven Zustand zu bringen, der die Leistung maximiert.
+- Die drei Säulen des Erfolgs sind Psychologie, Marktanalyse und Risikomanagement; die Buchführung ist der vierte Faktor, der sie zusammenbindet.
+- Emotionaler Handel ist tödlich; Erfolg ist nur möglich, wenn Trading als ernsthafte intellektuelle Aufgabe behandelt wird.
+- Die Mehrheit der Trader sucht vor allem gute Trades und managt sie nach dem Einstieg nicht, sondern reitet eine Achterbahn aus Schmerz oder Lust; wer die eigenen Emotionen nicht steuert, riskiert schlecht und verliert.
+- Steht der eigene Kopf nicht im Einklang mit dem Markt oder ignoriert man Änderungen der Massenpsychologie, gibt es keine Chance, mit Trading Geld zu verdienen.
+- Alle gewinnenden Profis kennen die enorme Bedeutung der Psychologie; die meisten verlierenden Amateure ignorieren sie.
+- Gute Psychiatrie und gutes Trading teilen das Prinzip, die Welt so zu sehen, wie sie ist: echte Trends und Wendungen erkennen und keine Energie auf Fantasien, Bedauern und Wunschdenken verschwenden.
+- Die Gefühle Tausender Trader verschmelzen zu gewaltigen psychologischen Gezeiten, die die Märkte bewegen.
+- Emotionaler und gedankenloser Handel sind große Gründe, warum die meisten Trader verlieren und aus den Märkten gespült werden; zusätzlich zieht die Handelsbranche über Kommissionen und Slippage Geld ab, sodass die meisten verlieren müssen.
+- In den Akten von Elder.com sind etwa 85 bis 90 Prozent der Trader männlich; der Anteil der Frauen unter den Kunden hat sich seit der Erstausgabe vor zwanzig Jahren mehr als verdoppelt.
+- Der Anteil erfolgreicher Trader ist unter Frauen höher; als Gruppe sind sie disziplinierter und weniger arrogant als Männer.
+- Ein guter Trader überwacht sein Kapital so sorgfältig wie ein Berufstaucher seinen Luftvorrat; defensives Money Management soll den Erfolg sichern.
+- Elder hat den Psychologie-Teil gegenüber der Ausgabe von 1993 nur sehr wenig geändert, weil er sich bewährt hat; die Neuausgabe erschien 21 Jahre später, 2014.
+- Erfolg oder Misserfolg als Trader hängen von den Emotionen ab: ein brillantes System nützt nicht, wenn man sich arrogant, verängstigt oder aufgebracht fühlt, dann leidet das Konto sicher.
+- Wer Angst, Gier oder ein Spielerhoch bemerkt, soll seine Trades schließen.
+- Kerry Lovvorn von SpikeTrade.com wiederholt: Es ist schon schwer genug zu wissen, was der Markt tun wird; wenn man nicht weiß, was man selbst tun wird, ist das Spiel verloren.
+- Viele Trader mit guten Systemen werden ausgespült, weil sie psychologisch nicht darauf vorbereitet sind zu gewinnen.
+- Das Ziel eines guten Traders ist nicht, Geld zu machen, sondern gut zu handeln; handelt er richtig, folgt das Geld fast nebenbei.
+- Ein professioneller Daytrader aus Texas sagte, man könne ihm gegenübersitzen und nicht erkennen, ob er an dem Tag 2.000 Dollar vorn oder 2.000 Dollar hinten liege, weil Gewinnen ihn nicht beflügelt und Verlieren ihn nicht entmutigt.
+- Märkte lösen große Schübe von Gier und noch größere Wellen der Angst aus, etwas zu verlieren; diese Gefühle trüben die Wahrnehmung der Marktwirklichkeit.
+- Die meisten Amateure fühlen sich nach einer kurzen Gewinnserie wie Genies, weichen von ihren Regeln ab und geben die großen Gewinne prompt zurück; das Kennzeichen eines erfolgreichen Traders ist, Eigenkapital anzusammeln.
+- Trading zieht impulsive Menschen, Spieler und Leute an, die meinen, die Welt schulde ihnen den Lebensunterhalt; wer des Nervenkitzels wegen handelt, nimmt schlechte Odds und unnötige Risiken, und emotionaler Handel führt immer zu Verlusten.
+- Das Kennzeichen des Spielens ist die Unfähigkeit, dem Drang zu wetten zu widerstehen; wer zu viel handelt und schlechte Ergebnisse hat, hört einen Monat auf, und wer diesen Monat nicht durchhält, ist bei Gamblers Anonymous oder bei den Prinzipien der Anonymen Alkoholiker.
+- Ralph Greenson teilt Spieler in drei Gruppen: den Normalen, der zur Zerstreuung spielt und aufhören kann; den beruflichen Spieler, der davon lebt; und den neurotischen Spieler, der von unbewussten Bedürfnissen getrieben ist und nicht aufhören kann.
+- Ein neurotischer Spieler verliert am Ende immer, weil er das allmächtige Glücksgefühl wiederherstellen will, statt einem realistischen Langfristplan zu folgen.
+- Sheila Blume nannte Glücksspiel eine Sucht ohne Droge; die meisten Spieler sind Männer, die der Action wegen spielen, Frauen spielen eher als Flucht, und Verlierer verstecken Verluste, während Selbstzweifel sie plagen.
+- Nach Jahrzehnten Psychiatrie wurde Elder überzeugt, dass die meisten Niederlagen im Leben Selbstsabotage sind, erfüllt aus einem unbewussten Wunsch zu scheitern, nicht aus Pech oder Unfähigkeit; Scheitern sei eine heilbare Krankheit.
+- Trading hat kein Sicherheitsnetz, wie es andere Berufe bieten, und ist deshalb gefährlicher als die meisten menschlichen Unternehmungen; Elder nennt es das gefährlichste menschliche Tun außer dem Krieg.
+- Märkte arbeiten ohne die normale menschliche Hilfsbereitschaft: jeder wird von anderen getroffen und versucht, andere zu treffen, weil der Verlierer sein Geld an die anderen abgibt.
+- Wer Verluste auf Pech oder auf andere schiebt, statt die Verantwortung zu übernehmen, bleibt im selbstzerstörerischen Muster; ein Tagebuch der Ein- und Ausstiegsgründe macht wiederkehrende Muster sichtbar.
+- Die Prinzipien der Anonymen Alkoholiker, strenge Money-Management-Regeln und ein Tagebuch bilden zusammen ein psychologisches Sicherheitsnetz.
+- Ein Verlierer mit zerstörtem Konto wechselt die Taktik wie ein Alkoholiker von Schnaps zu Bier und verleugnet, die Kontrolle über sein Handelsleben verloren zu haben.
+- Gewinne geben ein emotionales Hoch und ein Gefühl von Macht; die meisten versuchen, dieses Hoch mit leichtsinnigen Trades wiederzuholen, geben die Gewinne zurück und ertragen den Schmerz schwerer Verluste nicht.
+- Verlust ist für einen Verlierer, was Alkohol für einen Alkoholiker ist: ein kleiner Verlust wie ein einzelnes Glas, ein großer wie ein Besäufnis, eine Serie wie ein Saufgelage; Verlieren ist wie Alkoholismus heilbar.
+- Der erste Schritt lautet, zu sagen: Ich bin ein Verlierer, ich bin gegenüber Verlusten machtlos; danach kämpft man darum, einen Tag nach dem anderen ohne Verlust über dem festgelegten Geschäftsrisiko zu handeln.
+- Gewinne geben ein emotionales Hoch und ein Gefühl von Macht; Trader legen leichtsinnige Trades auf, um das Hoch wiederzuholen, und geben die Gewinne zurück.
+- Die meisten Trader ertragen schwere Verluste nicht, sterben als Trader nach dem Tiefpunkt und werden ausgespült; die wenigen Überlebenden erkennen, dass das Hauptproblem ihr Denken ist und nicht ihre Methode.
+- Erfolgreiche Trader behandeln Drawdowns wie soziale Trinker den Alkohol: ein wenig, dann aufhören. Mehrere Verluste nacheinander sind das Signal, dass etwas nicht passt, oft das System nicht zur Marktlage, und es ist Zeit für eine Pause.
+- Verlierer können nicht aufhören, weil sie nach dem Nervenkitzel süchtig sind und auf einen großen Gewinn hoffen; sie machen Impulstrades, Handelssaufgelage und versuchen, sich aus dem Loch herauszuhandeln.
+- Die meisten Verlierer verstecken Verluste vor sich und anderen, führen keine Aufzeichnungen und werfen die Brokerauszüge weg.
+- Der Markt kennt einen nicht und lässt sich nicht beeinflussen; man kann nur das eigene Verhalten steuern, so wie ein Segler das Meer nicht beherrscht, aber sich selbst.
+- Nach einer Gewinnserie meint ein Anfänger, er könne über Wasser laufen, nimmt wilde Risiken und sprengt das Konto; nach mehreren Verlusten ist ein Amateur oft so demoralisiert, dass er selbst bei einem Signal keine Order mehr legt.
+- Freude führt zu irrationalen Trades und Verlusten, Angst lässt profitable Trades aus; wer sich über Gewinne freut und über Verluste deprimiert ist, ist den Marktbewegungen ausgeliefert und kann kein Eigenkapital ansammeln.
+- Das erste Mittel für einen vom Markt gebeutelten Trader ist, die Größe der Trades zu senken und klein zu handeln, solange man lernt oder unter Stress steht.
+- Nur Amateure werden aufgeregt oder niedergeschlagen; ein Profi bleibt ruhig, und emotionaler Handel ist ein Luxus, den sich niemand leisten kann.
+- Mark Douglas schreibt, es gebe am Markt keinen Anfang, keine Mitte und kein Ende, nur das, was man im eigenen Kopf erzeugt, und wirke der Markt rätselhaft, dann sei das eigene Verhalten rätselhaft und unbeherrschbar.
+- Das Einzige, was ein Trader kontrollieren kann, ist er selbst; er hat die Macht, sich selbst Geld zu geben oder sein Geld anderen Tradern zu geben, und beständige Gewinner behandeln den Handel als mentale Disziplin.
+- Aus Ärger, Angst oder Hochgefühl zu handeln zerstört die Erfolgschance; der Markt bleibt unpersönlich, während die meisten sich für den Mittelpunkt halten und ihn beschwichtigen oder bestrafen wollen.
+- Emotionaler Handel kann sehr süchtig machen, und selbst Verlierer bekommen einen hohen Unterhaltungswert; die vorsichtige Haltung der ersten Male erklärt das Anfängerglück, danach rennen gierige Amateure zu oft hinein.
+- Kasinos schenken Alkohol aus, damit emotionaler und mehr gespielt wird, und werfen ruhige Kartenzähler hinaus; an der Wall Street wird man nicht hinausgeworfen, weil man gut und nüchtern handelt.
+- Jeden Morgen vor dem Handel soll man sich sagen, man heiße so und so, sei ein Verlierer und habe es in sich, dem Konto schweren finanziellen Schaden zuzufügen, auch am Tag nach einem Gewinn von Tausenden Dollar.
+- Diese Erinnerung erzeugt Gelassenheit statt Anspannung; ein gelassener Trader kann nach den besten und sichersten Trades suchen, und auf den Nüchternen ist eher zu setzen als auf den Berauschten.
+- Die meisten handeln aus teils rationalen und teils irrationalen Gründen: rational ist der Wunsch nach einer großen Kapitalrendite, irrational sind Glücksspiel und die Suche nach Aufregung, und die meisten kennen ihre irrationalen Motive nicht.
+- Psychologie steht an der Wurzel von Handelserfolg und Handelsversagen. Wer das Institut verlässt und eigenes Geld riskiert, gerät oft in Angst, Gier, Hochgefühl und Panik und handelt selten gut auf eigene Rechnung.
+- Wenige institutionelle Trader erkennen, wie sehr ihr Erfolg den Managern geschuldet war, die das Risiko begrenzten. Auf eigene Rechnung wird man der eigene Manager.
+- Die meisten sind beim Einstieg unruhig. In der Menge trübt sich das Urteil, der Plan wird verlassen, und es wird Geld verloren.
+- Mengen schwingen von Angst zu Freude und von Panik zu Euphorie. Lassen andere die Entscheidung beeinflussen, verraucht die Erfolgschance.
+- Ein Trend in der eigenen Richtung fühlt sich wie ein großzügiger Elternteil an, ein Trend dagegen wie ein strafender. Dabei werden objektive Signale zum Bleiben oder Aussteigen übersehen.
+- Angst ist eine viel stärkere Emotion als Gier.
+- Erfolg gibt es nur, wenn man als Einzelner denkt und handelt. Der schwächste Teil jedes Systems ist der Trader selbst.
+- Der Vorteil eines Systems ist, dass man es entwirft, wenn die Märkte geschlossen sind und man ruhig ist. Es wird zum Anker rationalen Verhaltens in der Turbulenz des Marktes.
+- Unter dem Stress lebendiger Märkte vergisst man wesentliche Schritte leicht. Deshalb ist ein richtiges System aufgeschrieben.
+- Mechanisches Trading kann emotional weniger angespannt sein: man baut das System, schaltet es ein und muss nicht jeden Tick beobachten.
+- Der größte Nachteil diskretionären Tradings ist, dass das Urteil unter Stress nachlässt, wenn Gier erregt oder scharfe Bewegungen erschrecken.
+- Kühlere und zwanghaftere Menschen neigen zum mechanischen Trading, draufgängerische Typen zum diskretionären. Die Wahl kommt aus dem innersten Kern der Persönlichkeit und nicht aus rationalem Denken.
+- Die Tops des Indikators Aktien über dem 50-Tage-MA sind tendenziell breit, die Böden schärfer. Tops formt die Gier, eine fröhlichere und länger anhaltende Emotion. Böden formt die Angst, intensiver und kürzer.
+- Bei Paper-Trades ist man weniger emotional, und gute Entscheidungen fallen leichter, wenn kein Geld im Risiko steht.
+- Psychologie entscheidet stark darüber, wie Trades ausgehen, und genau dort versagt Paper Trading. Handeln ohne Risiko ist wie Segeln auf einem Teich und bereitet kaum auf stürmische See vor.
+- Schon kleine echte Beträge heizen Emotionen stärker an als jeder Paper-Trade. Aus kleinen echten Trades lernt man mehr als aus Monaten Paper Trading.
+- Vor dem Einsatz von Geld ist man objektiver. Im Trade ist man versucht, ihm mehr Raum zum Laufen zu geben. So machen Verlierer aus kleinen Drawdowns Katastrophen.
+- Gute Trades sehen oft trüb aus, wenn man sie erwägt. Die leicht aussehenden führen eher zu Problemen. Ein nervöser Anfänger springt in die offensichtlichen Trades und verliert, die schwierigeren handelt er nur auf dem Papier.
+- In SpikeTrade wandern die Fähigkeiten einige Monate später in den echten Handel. Danach ist der private Handel oft besser als die Competition, weil echtes Geld mehr Aufmerksamkeit bekommt.
+- Die intellektuellen Anforderungen des Tradings sind bescheiden, die emotionalen sind gewaltig. Emotionaler und impulsiver Handel taugt nicht zum Erfolg.
+- Ein Profi sagte, erfolgreiches Trading solle ein wenig langweilig sein. Der Erfolg steht auf Hausaufgaben, dem Sichten von Daten, der Risikorechnung und dem Führen von Aufzeichnungen, nicht auf Unterhaltung.
+- Geld in offenen Trades zu zählen stört die Entscheidung. Anfänger träumen, was sie mit dem Buchgewinn kaufen, oder erstarren, wenn sie den offenen Verlust mit dem Gehalt vergleichen. Profis zählen das Geld erst nach dem Schließen, am Ende einer Abrechnungsperiode wie eines Monats.
+- Elder hat sich abtrainiert, offene Ticks in Dollar umzurechnen. Er kann sagen, ob ein Trade etwas oder deutlich vorn oder etwas hinten liegt, und notfalls die Tickzahl nennen, aber nicht den Dollarbetrag.
+- Ein Profi regt sich über Gewinn oder Verlust eines einzelnen Trades nicht auf. Märkte enthalten viel Zufall: Man kann alles richtig machen und trotzdem verlieren. Gezählt wird eine Methode mit positivem Erwartungswert und das Ergebnis am Ende der Abrechnungsperiode.
+- Jeder Trade ist wie ein chirurgischer Eingriff zu behandeln: ernst, nüchtern, ohne Schlamperei und ohne Abkürzungen. Wer den Trade führt, dem folgt das Geld danach fast nebenbei.
+- Anfänger erstarren, wenn ein tiefer werdender Verlust die Gewinne vieler guter Trades auslöscht, und schließen oft erst, wenn das Konto schwer oder nicht mehr reparierbar beschädigt ist.
+- Kahneman: Außer bei den sehr Armen, bei denen Einkommen mit Überleben zusammenfällt, sind die Hauptantriebe der Geldjagd nicht notwendig ökonomisch. Geld steht für Punkte auf einer Skala von Selbstachtung und Leistung. Belohnung, Strafe, Versprechen und Drohung liegen im Kopf.
+- Die Hauptschwierigkeit des Tradings kommt aus den Emotionen. Die stärksten Gefühle, die es auslöst, sind Gier und Angst. Intellektuell geht es nur um fünf Zahlen, Open, High, Low, Close und Volumen; psychologisch ist es das härteste Spiel auf dem Planeten.
+- Neue Trader konzentrieren sich aufs Geld, träumen, was die Gewinne kaufen werden, und werfen die Vorsicht über Bord. Sie kaufen so viele Aktien, wie sie sich leisten können, verdoppeln auf Margin und schreiben in freudiger Erwartung keinen Tradeplan. Dreht der Trade gegen sie, schlägt die Emotion von Gier in Angst um; sie erstarren, während der Markt das Konto herunterschleift.
+- Beginnt das Eigenkapital zu schwanken, kann Stress dazu führen, Aufgaben zu vergessen. Der vor dem Einstieg geschriebene Plan ist dann die Insel der Vernunft und Stabilität mitten im Sturm.
+- Einfache Punktesysteme machen Entscheidungen rationaler und weniger impulsiv; das unterstrich Kahneman in Thinking, Fast and Slow. Ein geschriebener Test senkte bei einem professionellen Optionsschreiber die Impulsivität, eines seiner Hauptprobleme.
+- Die meisten Trader sind stark isoliert, und diese Isolation trägt zu impulsivem Trading bei. Wer jede Regel bricht und grobe Fehler macht, bleibt für andere unsichtbar; niemand warnt ihn oder lobt einen guten Trade.
+- Elder erwischt sich weiterhin bei gelegentlichen Fehlern und muss sich auf seine Disziplin konzentrieren. Er behält sich vor, morgen klüger zu sein als heute.
 
 ## Funktionsweise
 
@@ -453,6 +538,13 @@ aktualisiert: 2026-12-13
 - In extremen Situationen können die großen Ausschläge der Intraday-P&L den Blick fesseln und dazu verleiten, Positionen manuell zu schließen.
 - Der kurze Distress-Fragebogen bewertet auf einer Skala von 1, selten oder nie, bis 5, die meiste Zeit, wie oft Nervosität oder Angst, gedrückte Stimmung, Frustration oder Ärger, Schuld oder Selbstvorwurf, Alkohol oder andere Substanzen, Streit, Erschöpfung, Schlafprobleme, Kopf-, Magen- oder Muskelspannung sowie Sorgen oder negatives Denken Arbeit oder Beziehungen stören. Schon ein einzelner Wert von 4 oder höher verdient Aufmerksamkeit und gegebenenfalls fachliche Beratung, besonders wenn das Problem länger als ein Jahr besteht; mehrere Werte von 3 oder höher ebenfalls. Die Kapitel 4 bis 6 skizzieren kurze Therapietechniken vor allem für situative, nicht chronische Probleme.
 - Wirksame Bilder sind spezifisch, also ein bestimmter Markt, eine bestimmte Lage, bestimmte Preise und eine bestimmte Marktaktion, und dynamisch wie ein detaillierter Film, keine statische Momentaufnahme. Flache Bilder wecken das Coping nicht.
+- Die Märkte lassen sich nicht steuern. Steuerbar sind die Positionsgröße und die Entscheidung, ob und wann ein- oder ausgestiegen wird.
+- Unter Stress gibt man die Unabhängigkeit auf. Handelssystem und Geldmanagement werden deshalb vorher schriftlich festgelegt.
+- Man beobachtet die Veränderung des eigenen Zustands im Trade. Gründe für den Einstieg und die Ausstiegsregeln werden aufgeschrieben. Bei offener Position darf der Plan nicht geändert werden.
+- Lässt sich die Fassung nicht zurückgewinnen, werden die Trades geschlossen und das Konto flach gestellt.
+- Zum Geldverdienen ist keine Prognose nötig. Nötig sind die Frage, ob Bullen oder Bären führen, die Stärke der dominanten Gruppe, konservatives Geldmanagement und das Vermeiden von Gier und Angst.
+- Drei Säulen: die Machtbalance von Bullen und Bären, gutes Geldmanagement, und die Disziplin, dem Plan zu folgen, ohne im Markt hoch oder deprimiert zu werden.
+- Um den Stress zu senken, hängt das Trading-Leben von diesen Regeln ab: beim Lernen kleine Größen handeln, während eines Trades kein Geld zählen, Risikoregeln nutzen und dabei vor allem die 2-Prozent-Regel, die Pläne aufschreiben und besonders die drei Zahlen Einstieg, Stop und Ziel, ein Trading-Tagebuch führen und es mindestens einmal im Monat prüfen.
 
 ## Risiken und Grenzen
 
@@ -491,6 +583,8 @@ aktualisiert: 2026-12-13
 - Dunn, Wilson und Gilbert (2003): Studenten gewichteten bei der Glücksprognose für ein Wohnheim Schönheit und Lage zu stark gegenüber den Mitbewohnern; Monate später unterschieden sich die Glückswerte auf der Skala von 1 unglücklich bis 7 glücklich kaum zwischen unerwünschtem und erwünschtem Haus. Wilson et al. (2000): Die Leute erwarteten, nach einem Sieg am Spieltag und an den nächsten drei Tagen über ihrem Glücksbasiswert zu liegen; am Tag danach lag das Glück wieder auf dem Basiswert.
 - Gegen den Impact Bias helfen nach Dunn und Laham (2006) Bilder abfallender Linien, die Erinnerung an eine breite Spanne vergangener Gefühlsereignisse, das Bedenken von Hintergrundtätigkeiten statt der leicht verfügbaren Aspekte und der Blick auf Ähnlichkeiten statt auf Unterschiede. Ein einzelnes Erinnerungsereignis genügt nicht, weil die Verfügbarkeit ein extremes herausgreift. Nebeneinanderlegen von Optionen macht Merkmale salient, wie im Wohnheimversuch.
 - Wenige heute aktive Anleger haben wie Greenberg den Bärenmarkt 1973 bis 1974 oder den Crash 1987 erlebt, als der Markt in wenigen Tagen 30 Prozent seines Werts verlor; er nahm sich daraufhin vor, jede Aktie zu meiden, die er durch einen weiteren Crash dieser Art nicht ruhig halten würde.
+- Der Slogan von SentimenTrader.com, herausgegeben von Jason Goepfert, lautet, die Emotion für einen arbeiten zu lassen statt gegen einen.
+- Elder beriet einmal einen Mann, der einen Verlust von 200 Dollar nicht nehmen wollte, bis daraus ein Totalverlust von 98.000 Dollar geworden war.
 
 ## Unterschiedliche Quellenpositionen
 

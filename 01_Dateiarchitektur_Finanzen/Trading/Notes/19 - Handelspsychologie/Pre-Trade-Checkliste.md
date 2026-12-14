@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Pre-Trade-Checkliste
@@ -22,9 +22,21 @@ aktualisiert: 2026-12-13
 
 ## Kernaussagen
 
+- Ein guter Plan enthält eine Skala für seine Qualität. Die objektive Bewertung dauert unter einer Minute und soll dazu führen, nur Pläne mit höherer Erfolgswahrscheinlichkeit umzusetzen, Randpläne zu verwerfen und grenzwertigen Ideen nicht hinterherzulaufen.
+- Das Trade Apgar stellt fünf Fragen an den Kern der Strategie. Jede Antwort wird mit null, eins oder zwei bewertet: ein Kreis in der roten Spalte gibt null, in der gelben einen Punkt, in der grünen zwei. Die fünf Zeilen werden addiert. Fünf Fragen und diese Skala sollen bleiben, weil Einfachheit den Test objektiver, praktischer und schneller macht.
+- Gehandelt werden nur Ideen mit einem Score von 7 oder höher und ohne eine einzige Zeile mit null. Danach wird schriftlich beantwortet, ob es ein A-Trade ist. Liegt die Summe unter 7, wird die Aktie verworfen und ein anderer Trade gesucht.
+- Das Apgar ist für ein System gebaut, „false breakout with a divergence“. Jedes andere System braucht einen anderen Test; das Formular ist der Startpunkt. Ein Optionsschreiber ersetzte einen Indikator durch RSI und Stochastic, ergänzte Fragen nur zum Optionsschreiben und handelte danach profitabler.
+- Einfache Punktesysteme machen Entscheidungen rationaler und weniger impulsiv. Kahneman beschreibt in Thinking, Fast and Slow die Apgar-Skala von Virginia Apgar: fünf Fragen zu Puls, Atmung, Muskeltonus, Reaktion auf einen Kniff und Hautfarbe, gut zwei Punkte, schlecht null, dazwischen eins, üblicherweise eine und fünf Minuten nach der Geburt. Sieben und mehr gilt als normal, 4 bis 6 als recht niedrig, unter 4 als kritisch niedrig. Der Trader macht das Gegenteil des Kinderarztes und behält nur die gesündesten Ideen.
 
 ## Funktionsweise
 
+- Weekly Impulse auf dem Wochenchart: null für Rot, eins für Grün, zwei für Blau. Rot verbietet den Kauf, Grün ist in Ordnung und kann zu spät sein, Blau nach Rot zeigt, dass die Bären Kraft verlieren, und ist eine gute Kaufzeit.
+- Der Daily Impulse stellt auf dem Tageschart dieselben Fragen und nutzt dieselbe Bewertung.
+- Der Tagespreis erhält null, wenn der letzte Preis über dem Wert liegt, eins in der Value-Zone und zwei unter dem Wert. Über dem Wert kann der Kauf zu spät sein, in der Zone ist er in Ordnung, darunter kann es ein Schnäppchen sein.
+- Der False Breakout erhält null, wenn keiner vorliegt, einen Punkt, wenn er schon geschehen ist, und zwei Punkte, wenn er kurz davor ist.
+- Perfection erhält null, wenn keine Zeitebene perfekt aussieht, einen Punkt, wenn nur eine, und zwei Punkte, wenn beide perfekt aussehen. Mindestens eine der zwei Zeitebenen muss ein perfektes Muster zeigen. Sehr selten sind beide perfekt; eine perfekt und die andere nur gut genügt. Sieht keine perfekt aus, ist es kein A-Trade.
+- Wird Rot angekreuzt, kann daneben der Preis stehen, ab dem die Antwort auf Gelb oder Grün wechselt. Das hebt den Score und erlaubt den Einstieg auf diesem Niveau.
+- Ein Trade Apgar für eine Aktie dauert unter einer Minute. Bei Tausenden von Fahrzeugen soll keine Energie an schwache Kandidaten verschwendet werden.
 
 ## Voraussetzungen
 
@@ -53,6 +65,22 @@ aktualisiert: 2026-12-13
 - Er verbringt mehr Zeit mit dieser mentalen Vorbereitung als früher, und das scheint für ihn gut zu funktionieren.
 - Die Liste entstand, nachdem er früher im Jahr ein paar Mal die Deckung hatte sinken lassen und Verluste entstanden, die größer waren als das, was er normalerweise nimmt.
 - Gewinner lernen aus den Verlusten und passen sich an. Wer die Vorbereitung nicht geprobt hat, kann nicht aus dem Instinkt handeln, wenn Überraschungen kommen.
+- Wie ein Pilot vor dem Start eine Checkliste durchgeht, prüft der Trader seine Liste, bevor er eine Order legt. Im Eifer werden sonst Parameter übersehen.
+- Der Tradebill fragt, ob der geplante Trade nach dem eigenen System ein A-Trade ist. Nur bei Ja beginnen Risikorechnung, Positionsgröße und Einstiegsplan. Bei Nein wird weitergesucht.
+- Der Plan nennt die Strategie, prüft die Termine von Gewinnzahlen, Dividenden oder Kontrakt-Rolls, und legt Einstieg, Ziel, Stop und Größe fest. Passt der reizvolle Trade in kein System, gibt es keinen Trade.
+- Jeder potenzielle Trade wird benotet, bevor Ja oder Nein fällt. Ist die Note hoch genug, wird der Plan fertig geschrieben. Sonst wandert das Blatt in den Papierkorb. Die Skala dauert weniger als eine Minute und soll Randideen ausfiltern.
+- Der Selbsttest am Morgen hat fünf Fragen, jede nur mit ja, nein oder mittel, gewertet mit 2, 1 oder 0: körperliches Befinden, das Handelsergebnis von gestern, ob der Handelsplan an diesem Morgen gemacht wurde, die Stimmung, und wie voll der Terminkalender ist.
+- Summe vier oder darunter färbt die Zelle rot: heute nicht handeln. Fünf oder sechs ist Gelb, sehr vorsichtig handeln. Sieben oder acht ist Grün. Neun oder zehn wird wieder Gelb, weil bei so viel Perfektion jede Änderung zum Schlechteren geht. Jüngerer Erfolg darf nicht in den Kopf steigen.
+- Eine Null bei einzelnen Fragen warnt ebenfalls. Ohne Handelsplanung oder bei einem sehr vollen Kalender ist es ein schlechter Tag: beiseite stehen oder nur Ausstiegsorders legen.
+- Die letzte Zeile der Hausaufgaben-Tabelle hält fest, wie heute gehandelt wird: aktiv, konservativ, defensiv nur mit Schließen, Daytrade, oder gar nicht. Danach werden Stops und Ziele der offenen Trades und die Kandidatenliste geprüft.
+- Passt ein scheinbar attraktiver Trade in kein System, gibt es keinen Trade. Je System gibt es zwei Tradebills, eines für Käufe und eines für Shorts. Notiert werden Datum und Ticker, dann der Score; nur bei genug hohem Score wird der Plan fertig, sonst wandert das Blatt in den Papierkorb.
+- Abschnitt 3 fragt nach dem Markt: ob das Spike-Bounce-Signal in Kraft ist, ob der Indikator der Aktien über ihren gleitenden Durchschnitten bullisch oder bärisch ist, wie hoch das Short Interest ist und wie viele Tage bis zum Cover bleiben. Die letzte Box ist eine kurze Zusammenfassung.
+- Das nächste Earnings-Datum wird notiert, nachzusehen bei Briefing.com, earnings.com oder Finviz.com. Die meisten Trader meiden Aktien, deren Zahlen unmittelbar bevorstehen, weil eine böse Überraschung die Position schwer beschädigen kann.
+- Der Dividendentermin, falls vorhanden, wird bei finance.yahoo.com nachgesehen. Dividenden erzeugen für Longs Steuerfolgen; Shorts müssen die Dividende zahlen und wollen die Aktie an diesem Tag nicht halten.
+- Nach dem Einstieg werden drei Kästen abgehakt: Stop legen, Tagebucheintrag anlegen, Gewinnmitnahme-Order platzieren.
+- Offene Tradebills werden mitgeführt, am Schreibtisch neben der Tastatur und unterwegs zwischen Tastatur und Bildschirm, damit sie beim Öffnen des Laptops das Erste sind.
+- Wer eigene Tradebills baut, kann die Abschnitte 1, 3 und 4 übernehmen und Abschnitt 2, das Apgar, für das eigene System neu bauen. Das Short-Tradebill ist dasselbe außer einem anderen Apgar.
+- Eigene Fragen dürfen die Vorlagen ersetzen. Ein Beispiel bewertet den Stochastic mit null in der überkauften Zone, mit einem Punkt überverkauft und mit zwei Punkten überverkauft mit bullischer Divergenz.
 
 ## Risiken und Grenzen
 

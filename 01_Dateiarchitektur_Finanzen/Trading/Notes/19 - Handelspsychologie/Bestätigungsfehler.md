@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Bestätigungsfehler
@@ -193,6 +193,24 @@ aktualisiert: 2026-12-13
 - Automatische Gedanken sind keine objektive Einschätzung der Märkte oder des eigenen Tradings. Sie sind gelernte Reaktionen, die zur Gewohnheit geworden sind, sobald ein Schema ausgelöst ist.
 - Ein ausgelöstes Schema kann eine Lawine von Gedanken und Gefühlen absetzen, die mit der vorliegenden Situation nichts zu tun haben muss.
 - Die schlimmsten Trades kommen daher, auf die automatischen Gedanken zu reagieren statt auf die Märkte selbst.
+- Nach dem Zwangsverkauf lesen Verlierer die zu spät kommende Marktumkehr als Bestätigung ihrer Methode und bilden die Fantasie, ein größeres Konto hätte erlaubt, länger zu bleiben und zu gewinnen.
+- Wunschdenken ist stärker als Dollar; Menschen haben eine gewaltige Fähigkeit, sich selbst zu belügen und die Wahrheit nicht zu sehen.
+- Im Experiment von Dan Ariely an der Duke University durfte die Hälfte vor einem Intelligenztest ein Lösungsblatt sehen und schnitt besser ab; danach sagten gerade diese Personen höhere Noten für den nächsten Test ohne Spickzettel voraus, obwohl richtige Vorhersagen bezahlt wurden und die falsche Selbstzuschreibung sie Geld kostete.
+- Verlierer, die am Brain Myth leiden, sagen, sie hätten verloren, weil sie die Handelsgeheimnisse nicht kannten; die Fantasie geheimen Wissens stützt den Markt für Beratungen und fertige Systeme.
+- Was Gewinner von Verlierern trennt, ist nicht Intelligenz oder Geheimnisse und nicht die Bildung; Trading ist intellektuell ziemlich einfach, weit weniger anspruchsvoll als eine Blinddarmoperation, eine Brücke oder ein Prozess.
+- Gute Trader sind gewitzt, aber wenige sind Intellektuelle; viele waren nie am College, und manche haben die Highschool abgebrochen.
+- In Gesprächen mit Hunderten von Tradern kehren universelle Fantasien wieder, die die Wirklichkeit verzerren; ein erfolgreicher Trader muss sie erkennen und loswerden.
+- Ein erfolgreicher Trader kann sich Wunschdenken nicht leisten; an den Märkten gibt es keine Spickzettel, die Wahrheit steht in den Handelstagebüchern und Equity-Kurven.
+- Nach ein paar Treffern und Margin Calls schwingen Amateure von überheblich zu ängstlich und kaufen, verkaufen oder meiden Trades wegen fantastischer Ideen; die unstrukturierte Marktumgebung macht solche Fantasien leicht.
+- Klassisches Charting ist subjektiv und lädt zu Wunschdenken ein. Wer kaufen will, zeichnet die Trendlinie steiler. Wer shorten will, erkennt im Chart ein Kopf-Schulter-Top.
+- Trader erkennen bullische oder bärische Muster je nachdem, ob sie gerade kaufen oder verkaufen wollen.
+- Die meisten nutzen Charts wie einen Rorschach-Test und projizieren Hoffnungen, Ängste und Fantasien auf sie.
+- Ein voreingenommener Bulle fragt am Chart nur, wo er kaufen kann. Ein voreingenommener Bär sucht am selben Chart nur die Short-Stelle. Ein erstklassiger Analyst ist frei von beiden Neigungen.
+- Gruppen ziehen Analysten in den emotionalen Sog der Menge, die sie untersuchen wollen, und trüben das Urteil.
+- Verschiedene Indikatoren geben im selben Markt widersprüchliche Signale. Trendfolger steigen in Aufwärtstrends und geben Kaufsignale, während Oszillatoren überkauft werden und Verkaufssignale geben.
+- Wer die Stimmen von Trendfolgern und Oszillatoren mittelt, kann diese Abstimmung leicht frisieren. Mehr Trendfolge-Werkzeuge ziehen die Stimme in die eine Richtung, mehr Oszillatoren in die andere.
+- Ein Trader findet immer eine Gruppe von Indikatoren, die ihm sagt, was er hören will. Elder vergleicht das mit dem Zuschnitt sicherer Wahlkreise.
+- Anfänger suchen eine Wunderwaffe, einen einzelnen Indikator. Stirbt der Zauber, geben Amateure ihre Gewinne mit Zinsen zurück und suchen das nächste Wunderwerkzeug. Die Märkte sind zu komplex für einen einzelnen Indikator.
 
 ## Funktionsweise
 
@@ -248,6 +266,11 @@ aktualisiert: 2026-12-13
 - Weitere Gegenmittel sind das Journal mit Begründung und Ergebnis, Devil’s Advocate, gründliche Recherche der Gegensicht und ausgewogene Fragen.
 - Den Markt zu sich kommen zu lassen heißt, mit offenem Sinn an die Märkte heranzugehen und Muster zu verarbeiten, während sie sich entfalten, frei von Projektionen und frei von Konflikten, die auf das Trading übertragen werden.
 - Wer verfolgt, wie er mit Märkten und über sie spricht, kann von diesen wiederkehrenden Themen zurücktreten.
+- Der Test auf den eigenen Bias: will man kaufen, den Chart auf den Kopf stellen. Sieht er umgedreht immer noch nach Kauf aus, ist der bullische Bias zu entfernen. Sehen beide Lagen nach Verkauf aus, ist der bärische Bias zu entfernen.
+- Ein schriftlicher Analyseplan legt vorher fest, welche Indikatoren gelten, wie sie gelesen werden und wie gehandelt wird, damit die laufende Massenstimmung die Umkehr nicht ausblendet.
+- Nicht einmal auf den Zwischenchart blicken, bevor die strategische Entscheidung auf dem längeren Chart steht. Wer zuerst auf den Tageschart sieht, wird von seinen Mustern voreingenommen.
+- Zuerst eine unvoreingenommene Entscheidung auf dem langfristigen Wochenchart treffen, bevor man den Tageschart auch nur ansieht.
+- Es sieht gut aus ist kein System. Nach einem Aktientipp oder einem davonlaufenden Trend leicht in Begeisterung zu geraten ersetzt keine definierte Strategie.
 
 ## Risiken und Grenzen
 
@@ -269,6 +292,7 @@ aktualisiert: 2026-12-13
 - Coca-Cola wurde auf das 45-Fache der Gewinne getrieben, weil das Vertrauen in Roberto Goizueta über die schon im Gewinn und im Kurs enthaltene Leistung hinausging.
 - Ein Oppenheimer-Analyst schrieb 1997, Coca-Cola habe absolute Kontrolle über die Nahergebnisse; als das Wachstum nachließ, erwies sich das als Mythos, und die Kontrolle bestand im Buchen von Gewinnen aus Abfüllbeteiligungen in das operative Ergebnis.
 - Graham misstraute Führungskräften und besuchte das Management ungern; manche Führungskräfte lügen.
+- Ein demoralisierter Trader zahlt für ein backgetestetes, computergestütztes System, das für 3.000 Dollar als unfehlbar angeboten wird, und nach dessen Selbstzerstörung erneut für ein Handbuch, das Gewinnen über Mond, Sterne oder Uranus verspricht.
 
 ## Unterschiedliche Quellenpositionen
 

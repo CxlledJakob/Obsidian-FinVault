@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Scaling In
@@ -93,6 +93,8 @@ aktualisiert: 2026-12-13
 - Längerfristige Trades werden auf Rücksetzern aufgestockt, nachdem sie in die richtige Richtung gelaufen sind und profitabel bleiben.
 - Diese Regel wird mental geprobt und später im kleinen Live-Handel.
 - Das Aufstocken erfolgt, weil der Trade bereits profitabel in die richtige Richtung gelaufen ist, und nicht, um einen Verlust zu verbilligen.
+- Ist unklar, ob ein Ausbruch im Vorgriff, im Ausbruch selbst oder auf dem Rücksetzer nach einem gültigen Ausbruch gekauft wird, wird die geplante Position gedrittelt: ein Drittel vorher, ein Drittel beim Ausbruch, ein Drittel auf dem Rücksetzer.
+- In einer langfristig bullischen Kampagne ist ein nach unten zeigender Kangaroo Tail eine Stelle, an der Longs aufgestockt werden. Ein nach oben zeigender Tail legt eher Gewinnmitnahme nahe als einen Nachkauf.
 
 ## Risiken und Grenzen
 

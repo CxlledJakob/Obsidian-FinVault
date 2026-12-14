@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Bullenmarkt
@@ -159,6 +159,13 @@ aktualisiert: 2026-12-13
 - Der Autor wird durch die historischen Ergebnisse ein weniger naiver Trendfolger und nimmt nicht automatisch an, dass steigende Märkte weiter durch die Decke gehen.
 - Nach einem Aufwärtstag über dem 20-Tage-Durchschnitt des Cash-S&P 500 betrug die durchschnittliche Änderung des nächsten Tages minus 0,04 Prozent.
 - Dieser Unterschied zu minus 0,18 Prozent nach einem Aufwärtstag unter dem Durchschnitt ist suggestiv, aber für sich nicht stark genug, um eine Handelshypothese zu tragen.
+- Eine Inversion, bei der die Frontmonate teurer sind als die fernen Monate, ist eines der stärksten Zeichen eines Bullenmarkts in einer Ware. Es besteht ein echter Mangel, und die Leute zahlen extra, um die Ware früher zu bekommen.
+- Zins-Futures sind immer invertiert, weil Inhaber von Kassapositionen Zinsen einnehmen, statt Finanzierungs- und Lagerkosten zu zahlen. In diesem Markt ist die Inversion die Norm.
+- Angebotsgetriebene Märkte, aus denen große Bewegungen entstehen, sind schnell und heftig. Nachfragegetriebene Märkte sind ruhig und langsam.
+- Frostperioden in den USA sind bullisch für Heizöl-Futures. Orangensaft-Futures hatten früher wilde Anstiege in der Frostsaison Floridas und sind ruhiger geworden, weil die Orangenproduktion in Brasilien auf der Südhalbkugel zugenommen hat.
+- Die meisten Spekulanten sind dauerhafte Bullen. Hedger dominieren tendenziell die Short-Seite.
+- Vor 1929 konnten Spekulanten Aktien auf 10 Prozent Margin kaufen. Das funktionierte in Bullenmärkten großartig und zwang in Rückgängen zur Liquidation, was den Markt in Bärenmärkten weiter drückte.
+- Wird das Angebot knapp oder steigt die Nachfrage, zahlen die Leute für die nahen Monate auf, und die Prämie der fernen Monate schrumpft.
 
 ## Funktionsweise
 
@@ -177,6 +184,9 @@ aktualisiert: 2026-12-13
 - Ein Bullenmarkt geht selten direkt in einen Bärenmarkt über; der Übergang führt über einen Seitwärtsmarkt.
 - Nach dem Seitwärtsmarkt kehrt der Markt zum bisherigen Trend zurück oder beginnt eine neue Auktion in die Gegenrichtung.
 - Tausende sogenannter Nebenwerte bieten unter fast allen Bedingungen mindestens eine mäßige Zahl echter Anlagegelegenheiten, ausgenommen vielleicht auf dem Höhepunkt eines Bullenmarkts.
+- Der NH-NL kann in Bullenmärkten monatelang über seiner Mittellinie bleiben.
+- Steigt der wöchentliche NH-NL auf plus 2.500, bestätigt das Bullenmärkte. Dieser Indikator steigt während Bärenmarkt-Rallys nie so hoch. Liegt er darüber, ist man in einem Bullenmarkt, und höhere Preise sind wahrscheinlich.
+- Das Berühren der plus 2.500 durch den wöchentlichen NH-NL bestätigt Bullenmärkte und ruft höhere Preise, auch wenn eine Korrektur sie unterbricht.
 
 ## Risiken und Grenzen
 
@@ -192,6 +202,8 @@ aktualisiert: 2026-12-13
 - United States Steel stieg vom Durchschnitt 1933 von 45,5 auf ein Hoch von 126 im März 1937, gestützt auf ein einziges gutes Jahr nach sechs schlechten oder mittelmäßigen. Binnen zwölf Monaten fiel der Kurs auf 42, ein Verlust von zwei Dritteln und über 730.000.000 Dollar Marktwert dieser einen Aktie. Die Spanne von Youngstown Sheet and Tube und Jones and Laughlin Steel war in dieser Zeit noch weiter.
 - Boeing und Glenn L. Martin zeigen 1938 und 1939, wie der Markt noch nicht realisierte Kriegsauftragsgewinne kapitalisierte, als wären sie eine dauerhafte Gewinnbasis. Boeing hatte im Dezember 1938 einen Marktwert von 25.270.000 Dollar bei 2.006.000 Dollar Umsatz 1938 und einem Verlust von 555.000 Dollar, und in den ersten neun Monaten 1939 einen weiteren Verlust von 2.606.000 Dollar bei 4.527.000 Dollar materiellen Aktiva. Martin hatte im November 1939 einen Marktwert von 49.413.000 Dollar bei materiellen Aktiva von 15.200.000 Dollar.
 - Es ist absurd, 20 Dollar auf den Kurs zu legen, nur weil die Jahresdividende von 5 auf 6 Dollar steigt. Der Käufer zahlt damit im Voraus alle zusätzlichen Dividenden der nächsten 20 Jahre. Atlas Tack stieg 1933 von 1 1/2 auf 34 3/4, nachdem ein Split von drei für eine in Aussicht gestellt worden war, und fiel dann auf 10. Bei einem Papier in den 30ern konnte der Split keinen wirklichen Unterschied machen.
+- Im späteren Teil von 2013, als der Markt fast ohne Rücksetzer stieg, begannen Kaufsignale aus Aufwärtsumkehren des Indikators Aktien über dem 50-Tage-MA auf Niveaus über 25 Prozent.
+- Das Spike-Signal des wöchentlichen NH-NL arbeitet in Bullen- und in Bärenmärkten. Der gezeigte Chart umfasst 11 Jahre.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Trendstärke
@@ -46,6 +46,25 @@ aktualisiert: 2026-12-13
 - Je länger der Zyklus, desto größer seine Bedeutung.
 - Volumen führt den Preis während Rallys gewöhnlich.
 - Primärtrends, die in dieselbe Richtung wie der säkulare Trend laufen, haben überdurchschnittliche Dauer, weil Überraschungen typischerweise in Richtung des Trends kommen.
+- Der ADX steigt, wenn der Abstand der Directional Lines zunimmt: die Marktführer werden stärker, die Verlierer schwächer, und der Trend läuft wahrscheinlich weiter.
+- Der ADX fällt, wenn der Abstand sich verengt: die dominante Gruppe verliert Kraft, die Unterlegenen gewinnen, der Markt ist in Aufruhr und weniger direktional.
+- Die beste Handelszeit ist bei steigendem ADX, weil die dominante Gruppe stärker wird.
+- Ein Dreimonatsrekord des täglichen MACD-Histogramms nach oben zeigt sehr starke Bullen, ein Rekord nach unten sehr starke Bären.
+- Ein neues Histogrammhoch in der Rally zeigt einen gesunden Aufwärtstrend; läuft die Histogramm-Neigung mit dem Preis, ist der Trend sicher, läuft sie dagegen, ist seine Gesundheit fraglich.
+- Ein neues Hoch der MACD-Linien im Aufwärtsmove zeigt Stärke; zwei steigende EMAs bestätigen den bullischen Trend.
+- Ein seltenes Muster der MACD-Linien mit flacherem zweitem Boden zeigt einen wahrscheinlich besonders starken folgenden Aufwärtstrend; ein flacherer zweiter Gipfel zeigt einen wahrscheinlich besonders schweren folgenden Abwärtstrend.
+- Der langsame EMA identifiziert den Trend, der schnelle schmiegt sich enger an die Preise und begrenzt die Value Zone.
+- Je länger der ADX unter beiden Directional Lines bleibt, desto stärker ist die Basis der nächsten Bewegung. Steigt er von dort um vier Stufen, zum Beispiel von 9 auf 13, wird ein neuer Trend geboren.
+- Wechsel zwischen Stärke und Schwäche sind typisch: starke Gruppen werden schwach, schwache werden stark, danach tauschen sie wieder.
+- Ein enger, flacher Stochastic-Boden zeigt schwache Bären und eine wahrscheinlich starke Rally; ein tiefer, breiter Boden zeigt starke Bären und eine wahrscheinlich schwache Rally. Nur die starken Kaufsignale werden genommen.
+- Ein enger Stochastic-Gipfel zeigt schwache Bullen und einen wahrscheinlich scharfen Rückgang; ein hoher, breiter Gipfel zeigt starke Bullen.
+- Eine bärische RSI-Divergenz, bei der der RSI die obere Referenzlinie nicht erreicht, während der Kurs ein neues Hoch macht, zeigt die verborgene Schwäche der Rally.
+- Steigendes Volumen in der Rally bestätigt den Aufwärtstrend; schrumpfendes Volumen bei Rally-Versuchen warnt die Bullen. Steigendes Volumen kann die Kraft der Bären bestätigen.
+- Der RSI auf Schlusskursen ist weniger verrauscht als der Stochastic, und seine Signale erscheinen früher.
+- Die Kraft eines Trends zeigt die Steigung des MACD-Histogramms, die Trägheit die Steigung des schnellen EMA.
+- Zeigen Trägheit und Kraft in dieselbe Richtung, läuft der Markt schnell. Dieser Gleichklang von schnellem EMA und MACD-Histogramm dauert oft nur wenige Balken.
+- An einem grünen Balken beschleunigt der Aufwärtstrend. An einem roten Balken ist der Abwärtstrend voll in Gang.
+- Ein Kanal, der ungefähr 95 Prozent aller Preise fasst, grenzt die gewöhnliche Bewegung ab und hilft beim Gewinnziel.
 
 ## Funktionsweise
 

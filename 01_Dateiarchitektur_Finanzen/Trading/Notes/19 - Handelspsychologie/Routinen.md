@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Routinen
@@ -70,6 +70,17 @@ aktualisiert: 2026-12-13
 
 ## Funktionsweise
 
+- Die Morgenroutine ist eine feste Folge, die vor der Eröffnung den Kontakt zu den beherrschenden Faktoren herstellt. Mit Übung dauert Elders Tabelle etwa 15 Minuten. Sie beginnt mit Überseemärkten, dann wichtigen Nachrichten, Schlüsselwährungen und Rohstoffen, dann den Aktienindikatoren.
+- Die Reihenfolge: Fernost mit prozentualen Übernachtänderungen von Australien und China, Europa mit DAX und FTSE, Wirtschaftskalender, Marketwatch, Euro, Yen, Öl, Gold, Anleihen, Baltic Dry Index, New High–New Low, VIX, S&P-500-Schluss mit Impulse, Tageslage zur Value Zone und zu den Kanälen, Force Index, die eigene Erwartung für die S&P-Kerze, und zum Schluss die Handelsart des Tages.
+- Für Euro, Yen, Öl, Gold, Anleihen und den S&P 500 werden der Kurs und die Impulse-Farben Grün, Blau oder Rot notiert, zuerst Woche, dann Tag.
+- Märkte folgen der Sonne. Eine Welle aus den USA läuft nach Asien, dann nach Europa und zurück. Das Aufschreiben der Änderungen stützt das Gedächtnis.
+- Der Wirtschaftskalender auf Briefing.com zeigt den alten Wert und die Konsensschätzung. Verfehlt oder schlägt ein wichtiger Bericht wie Arbeitslosigkeit oder Kapazitätsauslastung die Schätzung, sind Marktfeuerwerke zu erwarten.
+- Der VIX wird der Fear Index genannt. Der Spruch lautet: Ist der VIX hoch, ist Kaufen sicher. Ist der VIX niedrig, langsam vorgehen. VIX-ETFs sind berüchtigt dafür, aus dem Takt mit dem VIX-Index zu handeln.
+- Der Baltic Dry Index ist ein empfindlicher Frühindikator der Weltwirtschaft, die Kosten für das Verschiffen trockener Güter. Es gibt keine Handelsvehikel darauf, deshalb spiegelt er eher echte Wirtschaftsaktivität. Er ist besonders nützlich für Aktien der Schifffahrt. Den New High–New Low Index hält Elder für den besten Frühindikator des Aktienmarkts und schreibt die letzten Wochen- und Tageswerte jeden Morgen auf.
+- Die eigene Erwartung, ob der S&P über oder unter dem Eröffnungskurs schließt, wird aufgeschrieben. Ohne Meinung bleibt das Feld leer. Am nächsten Tag wird das Feld grün oder rot gefärbt, je nachdem, ob die Erwartung stimmte.
+- Nach der Tabelle kommen die offenen Trades mit Stops und Zielen, dann die kurze Kandidatenliste mit geplanten Einstiegen, Zielen und Stops. Die Routine gilt auch auf Reisen, wenn an dem Tag nicht gehandelt werden kann.
+- Die Tabelle stammt von einer Idee Max Larsens und steht bei Elder in Version 3.7 nach zwei großen und mehreren kleinen Überarbeitungen. Zeilen werden weiter ergänzt und gestrichen. Die aktuelle Fassung samt Selbsttest gibt es über info@elder.com. Wer sie nutzt, soll sie an die eigenen Vorlieben anpassen.
+- Unmittelbar nach den Hausaufgaben folgt ein Selbsttest von etwa 30 Sekunden mit fünf Fragen. Das Format sah Elder zuerst bei Bob Bleczinski. Erin Bruce zeigte 2011 einen Test mit anderen Fragen und demselben Format.
 
 ## Voraussetzungen
 

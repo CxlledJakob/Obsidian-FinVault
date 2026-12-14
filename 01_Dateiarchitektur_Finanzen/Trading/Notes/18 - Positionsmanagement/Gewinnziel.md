@@ -218,6 +218,49 @@ aktualisiert: 2026-12-14
 - In choppy Märkten bleiben die Kursziele bescheiden, und erfolgreiche Trades wurden kürzer gehalten, statt auf ferne Ziele zu warten.
 - Läuft der Markt in die richtige Richtung, wird der ursprüngliche Plan samt Ziel bekräftigt.
 - Die Buchgewinne werden dabei nicht mental verbucht.
+- Linien bei einer, zwei und drei Average True Ranges über und unter einem EMA dienen auch als Gewinnziele.
+- Nach dem Kauf wird, je nachdem wie bullisch der Titel wirkt, eine Order zur Gewinnmitnahme bei +1, +2 oder sogar +3 ATR gelegt.
+- Kerry steigt aus Gewinnpositionen in Schritten aus: ein Drittel bei 1 ATR, ein weiteres Drittel bei 2 ATR und der Rest bei 3 ATR.
+- Länger als kurz außerhalb von drei ATRs zu handeln ist sehr ungewöhnlich und gehört zu den Extrembewegungen; dann ist ein Rücksetzer zu erwarten.
+- In jeden Trade-Plan gehören drei Zahlen: Einstieg, Ziel und Stop. Vor dem Markt ist zu entscheiden, wie viel man zahlt, wie viel man riskiert und wie viel man zu gewinnen erwartet.
+- Das Verhältnis von möglicher Belohnung zu Risiko soll normalerweise besser als zwei zu eins sein. Abweichen nur, wenn die technischen Signale besonders stark sind.
+- Das Ziel nicht zurechtbiegen, um einen Grenzfall akzeptabel zu machen. Das Ziel muss realistisch sein.
+- Der wöchentliche Trade-Plan bei SpikeTrade enthält Einstieg, Ziel und Stop. Wer auf dem Papier übt, passt Gewinnziele und Stops jeden Tag an.
+- Vor dem Einstieg werden Einstieg, Ziel und Stop aufgeschrieben. Ohne diese drei Zahlen ist der Trade Glücksspiel.
+- Triple Screen setzt die Gewinnziele auf den langfristigen Charts: auf den Wochencharts, wenn mit Woche und Tag gearbeitet wird, und auf dem 25-Minuten-Chart, wenn das Paar 25 und 5 Minuten ist.
+- Wer einen Rücksetzer auf dem Tageschart kauft, findet in der Wertzone des Wochencharts ein gutes Ziel.
+- Ein Kanal, der ungefähr 95 Prozent aller Preise enthält, hilft beim Setzen der Gewinnziele. Im 5-Minuten-Chart von AMZN ist das ein Kanal von 0,6 Prozent um den 13-Bar-EMA.
+- Blaue Balken nach einer Serie grüner Balken weit weg vom Wert zeigen, dass die Bullen abwürgen, und sind eine Zone der Gewinnmitnahme.
+- Ein kurzfristiger Momentum-Trader nimmt Gewinne, sobald eine der beiden Zeitebenen nach Blau verblasst.
+- Gekauft wird unter dem Wert, Gewinne werden am Wert genommen. Über dem Wert wird geshortet und am Wert gedeckt. Wert ist die Zone zwischen kurzem und langem gleitenden Durchschnitt.
+- Steigt der Kanal, werden Gewinne an der oberen Kanallinie genommen. Fällt er, werden Shorts an der unteren Kanallinie gedeckt.
+- Nach einem Stoß über die obere Linie wird die Long-Position verkauft, wenn der Markt nach der Rückkehr zum Durchschnitt wieder die Oberseite des Kanals erreicht.
+- Nach einem Bruch unter die untere Linie in einem scharfen Abwärtstrend werden Shorts gedeckt, wenn die Preise zur unteren Kanallinie zurückkehren.
+- Einstiege gegen Ausbrüche haben ihr Gewinnziel in der Wertzone.
+- Für Aktien und Futures sind gewöhnliche Kanäle die Gewinnziele. Ein Bollinger-Band ist ein bewegliches Ziel.
+- Bei Lovvorns Kanälen werden Long-Gewinne genommen, wenn die Preise nicht über plus 2 ATRs halten.
+- Ein Momentum-Trade nimmt Gewinne, sobald das Kaufsignal verschwindet, und wartet nicht auf ein Verkaufssignal. Shorts werden gedeckt, sobald der Impuls aufhört, rot zu sein.
+- Das Ziel eines Optionsschreibers ist nicht, an einem einzelnen Trade einen großen Schlag zu machen, sondern stetiges Einkommen herauszuarbeiten.
+- Fällt die geschriebene Option auf die Hälfte ihres Werts, wird erwogen, sie zurückzukaufen und den Gewinntrade zu schließen. Hat sie 80 Prozent ihres Werts verloren, soll man aus dem Trade draußen sein.
+- Ein Call, der zu 90 Cent geschrieben wurde und auf 10 Cent fällt, wird zurückgekauft. Der Großteil des möglichen Gewinns ist dann verdient, und das weitere Risiko lohnt nicht.
+- Bewegt sich der Basiswert weit vom Ausübungspreis weg und bleibt noch Zeit, kann der Optionspreis nahe seinem Tief nur noch in kleinen Resten verfallen. Für den Schreiber bleibt dann wenig zu gewinnen bei fortgesetztem Risiko.
+- Mit billigen, weit aus dem Geld liegenden Puts wird ein zehnfacher Gewinn oder besser angestrebt. Solche Renditen erlauben eine Serie falscher Trades und trotzdem ein positives Ende, wenn eine große Umkehr gefangen wird.
+- Nachfragegetriebene Märkte haben kleinere Gewinnziele als angebotsgetriebene.
+- Vor dem Schreiben wird Triple Screen benutzt, um Trends, Umkehren und Kursziele zu bestimmen.
+- Im Goldbeispiel steigt der Preis von 1.500 auf 1.575 Dollar je Unze. Der Kassakauf von 100 Unzen für 150.000 Dollar bringt 7.500 Dollar oder 5 Prozent vor Kommissionen. Dieselbe Bewegung auf der Future-Margin von 7.500 Dollar ist eine Rendite von 100 Prozent.
+- Einstieg, Gewinnziel und Stop werden vor dem Trade aufgeschrieben. Fehlt eine der drei Zahlen, ist es ein Glücksspiel und kein Trade.
+- Jedes geplante Geschäft braucht ein Gewinnziel, analog zu Gehalt und Leistungen vor einer Zusage. Verdient wird am Ende vielleicht mehr oder weniger, aber eine Erwartung muss dastehen.
+- Die mögliche Belohnung soll mindestens doppelt so groß sein wie das Risiko. Einstieg, Ziel und Stop werden aufgeschrieben und ergeben die Ja-oder-Nein-Entscheidung.
+- Genug ist das Machtwort. Gleitende Durchschnitte, Hüllen und jüngere Unterstützungen und Widerstände zeigen, was für den einzelnen Trade genug ist. Diese Ziele sind bescheiden und realistisch, nicht auf den Mond gerichtet. Genug in einem Trade nach dem anderen ergibt über die Zeit ein sehr gutes Ergebnis.
+- Für Swingtrades setzen gleitende Durchschnitte und Kanäle das Ziel. Für Daytrades gelten sie auch, aber Oszillatoren werden stärker beachtet, und beim ersten Zeichen einer Divergenz gegen den Trade wird ausgestiegen. Für Positionstrades liegt das Ziel gewöhnlich an früherer Unterstützung oder früherem Widerstand.
+- Paradox: Je länger die erwartete Haltedauer, desto größer das Gewinnpotenzial, weil eine Aktie in einem Monat viel weiter laufen kann als in einer Woche. Zugleich steigt die Unsicherheit. Technische Analyse ist für kürzere Bewegungen ziemlich verlässlich, auf längere Sicht kommen viele unangenehme Überraschungen.
+- Positionstrades oder Investments werden in Monaten, manchmal Jahren gehalten. Swingtrades wenige Tage, manchmal Wochen. Daytrades Minuten, selten Stunden.
+- Ohne klares Ziel wird der Anfänger umso zufriedener, je höher die Aktie steigt, und umso niedergeschlagener, je tiefer sie fällt. Das verführt dazu, oben weiter zu halten und aufzustocken und unten angeekelt zu verkaufen.
+- Der schriftliche Plan nennt das Gewinnziel zusammen mit Einstieg, Stop und Größe.
+- Die Kanalhöhe am Einstiegstag, zwischen oberer und unterer Linie, ist das realistische Maximum eines Swingtraders. Ein gut gezogener Kanal enthält 90 bis 95 Prozent der Preise der letzten 100 Bars. Auf dieses Maximum zu zielen, ist sehr gefährlich. 30 Prozent oder mehr der Kanalhöhe gelten bereits als A-Trade.
+- Auf dem Long-Tradebill ist das A-Ziel 30 Prozent der Höhe des Tageskanals, addiert zum Einstiegspreis.
+- Einstieg, Ziel und Stop sind die drei Pflichtzahlen jedes Trades. Sie werden festgelegt, sobald der Trade-Apgar 7 oder höher ist und keine Zeile null hat.
+- Ein Ausstiegsgrund ist, dass der Trade sein Ziel erreicht hat. Nach dem Einstieg wird eine Gewinnmitnahme-Order gesetzt und auf dem Tradebill abgehakt.
 
 ## Risiken und Grenzen
 
@@ -262,6 +305,14 @@ aktualisiert: 2026-12-14
 - Die Wahrscheinlichkeit, nach n Versuchen über dem Ziel zu liegen, beträgt in demselben Beispiel 0,7947 für den Hecht-Bruch 0,0117 und 0,7433 für den Kelly-Bruch 0,02.
 - Extremfall n = 1 und Ziel 2: liegt das Startkapital unter 1, ist die Erfolgswahrscheinlichkeit 0; liegt es zwischen 1 und 2, muss mindestens der Bruch (2 − X_0)/X_0 gesetzt werden, und die Erfolgswahrscheinlichkeit ist p.
 - Extremfall n = 10, Ziel 1.024, Start 1: nur der Bruch 1 in jedem Versuch kann Erfolg haben, mit Wahrscheinlichkeit p hoch 10; für Kelly und jeden anderen Bruch ist sie 0, sofern p < 1.
+- Silber: Gewinnziel nahe 23 Dollar, auf halbem Weg vom EMA zur oberen Kanallinie, bei einem Kauf nahe 21,415 Dollar.
+- Weizen: Gewinnziel nahe 680 Cent, nahe der oberen Kanallinie, bei einem Einstieg nahe 658 Cent.
+- E-Mini: beim Short bei 1810 liegt das Gewinnziel bei 1790.
+- VRSN-Swing: Einstieg nahe einer Kanallinie, Gewinnmitnahme in der Value Zone zwischen den zwei gleitenden Durchschnitten. Das ist Kaninchenjagd statt Elefantenjagd und deutlich verlässlicher. 82 Cent auf 3.000 Stück brachten 2.460 Dollar vor Kommissionen. Länger halten hätte mehr gebracht. Im Swingtrading sind schnelle Vierteldollar besser als langsame Dollar, weil die Value Zone Unsicherheit und die Zeit unter Risiko senkt.
+- EGO-Daytrade: Einstieg 9,51 Dollar, erstes Ziel 9,75 Dollar an der oberen Kanallinie des 25-Minuten-Charts, Stop 9,37 Dollar. Die Order bei 9,75 Dollar war das Tageshoch und wurde nicht gefüllt. Nach bärischen Divergenzen wurde bei 9,70 Dollar verkauft: 19 Cent auf 2.000 Stück, 380 Dollar in wenigen Stunden.
+- IGOI als Langfristtrade knapp über 3 Dollar, steigender EMA. Erstes Ziel nahe 15 Dollar, nächstes nahe 22 Dollar, den gescheiterten Zwischenrallyes. Das alte Hoch lag über 60 Dollar. Jede der zwei früheren Rallyes holte etwa die Hälfte des vorigen Bärenmarkts zurück. Der Weg kann Monate bis mehrere Jahre dauern, das Volumen ist niedrig, und ein Stop nahe dem Tief bei 2 Dollar macht das Risiko je Aktie hoch.
+- SLB: Gewinne wurden begonnen, als der Kurs sich der oberen Kanallinie und dem vorherigen Top näherte. 1.000 von 2.000 Stück zu 66,55 Dollar, der Rest am nächsten Tag zu 67 Dollar. Der Einstieg lag bei 60,80 Dollar.
+- ADSK am 10. Februar 2014: oberer Kanal 53,87 Dollar, unterer 47,61 Dollar. Verkauf bei 53,78 Dollar nach Kauf bei 51,77 Dollar entsprach 32 Prozent der Kanalhöhe.
 
 ## Unterschiedliche Quellenpositionen
 

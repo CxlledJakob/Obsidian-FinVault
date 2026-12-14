@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Herdenverhalten
@@ -429,6 +429,58 @@ aktualisiert: 2026-12-13
 - Ist eine Aktie scharf gestiegen, sind bullische Nachrichten verbreitet und haben die Medien sich in sie verliebt, gilt sie als overowned. Im umgekehrten Fall gilt sie als underowned.
 - Eine overowned Aktie wird nicht sofort geshortet. Sie kann eine Zeit overowned bleiben, bevor sie dreht, und wird nur geshortet, wenn die technische Lage das rechtfertigt.
 - Über die Massenpsychologie schrieben Gustave Le Bon, Charles Mackay, Neil Humphrey und John Schultz.
+- Massenverhalten ist primitiver als das Verhalten von Einzelnen; wer versteht, wie Mengen sich verhalten, kann von ihren Stimmungsschwankungen profitieren, statt von ihren emotionalen Gezeiten mitgerissen zu werden.
+- Chartmuster spiegeln das Verhalten der Menge; die klassische technische Analyse ist angewandte Sozialpsychologie, vergleichbar mit einer Umfrage, und Support, Resistance und Breakouts gehören dazu.
+- Indikatoren geben einen besseren Einblick in die Massenpsychologie als klassische Chartmuster: trendfolgende Indikatoren helfen, Trends zu erkennen, Oszillatoren zeigen, wann diese Trends zur Umkehr bereit sind.
+- Volumen und Open Interest spiegeln ebenfalls das Mengenverhalten.
+- Mengen haben kurze Aufmerksamkeitsspannen; ein Trader, der Preisänderungen zur Zeit in Beziehung setzt, gewinnt einen Wettbewerbsvorteil.
+- In einem Minussummenspiel genügt es nicht, einfach besser als der Durchschnitt zu sein; man muss der Menge deutlich überlegen sein.
+- Die meisten Menschen spüren einen starken Drang, sich der Menge anzuschließen und zu handeln wie alle anderen; dieser primitive Drang trübt das Urteil beim Eröffnen eines Trades.
+- Ein erfolgreicher Trader muss unabhängig denken und stark genug sein, den Markt allein zu analysieren und seine Entscheidungen auszuführen.
+- Mengen sind stark genug, Trends zu erzeugen. Die Menge ist vielleicht nicht sehr klug, aber stärker als jeder Einzelne; nie gegen einen Trend angehen.
+- Ist der Trend aufwärts, nur kaufen oder beiseite stehen; nie nur deshalb shorten, weil die Preise zu hoch scheinen. Man muss nicht mit der Menge laufen, soll aber nicht gegen sie laufen.
+- Die Stärke der Menge achten, sie aber nicht fürchten: Mengen sind mächtig, aber primitiv, ihr Verhalten einfach und wiederholbar, und wer selbst denkt, kann Mitgliedern der Menge Geld abnehmen.
+- Jeder Preis ist ein momentaner Wertkonsens aller Beteiligten, ausgedrückt in Handlung, also von Käufern, Verkäufern und Unentschiedenen; die Muster von Preis und Volumen spiegeln die Massenpsychologie.
+- Der Konsens ändert sich von Augenblick zu Augenblick. In ruhigen Zeiten laufen die Preise in kleinen Schritten; wird die Menge verängstigt oder euphorisch, beginnen die Preise zu springen.
+- Käufe der Bullen drücken die Märkte nach oben, Verkäufe der Bären nach unten, und die Unentschiedenen beschleunigen alles, weil sie bei Käufern und Verkäufern Dringlichkeit erzeugen.
+- Jede Sitzung ist ein Kampf zwischen Bullen, die bei steigenden Preisen verdienen, und Bären, die bei fallenden verdienen. Sind die Bullen viel stärker, kaufen und halten; sind die Bären viel stärker, verkaufen und shorten; sind beide etwa gleich stark, beiseite stehen.
+- Preise, Volumen und die Indikatoren, die sie verfolgen, spiegeln das Mengenverhalten. Die technische Analyse ähnelt einer Umfrage: teils Wissenschaft durch Statistik und Computer, teils Kunst durch Urteil und Erfahrung.
+- Schafe sind passive und ängstliche Mitläufer von Trends, Tipps und Gurus; man erkennt sie am kläglichen Blöken, wenn der Markt volatil wird.
+- Mengen verhalten sich in verschiedenen Kulturen gleich: die Euphorie von London fließt nach New York, und die Trübsal von Tokio steckt Frankfurt an.
+- Das einzige Geld im Markt stammt daher, dass andere Trader es hineingelegt haben, nicht aus höheren Unternehmensgewinnen, niedrigeren Zinsen oder einer guten Ernte; das Geld, das man verdienen will, gehört anderen, die es nicht hergeben wollen.
+- Ein optimistischer Freund meinte, 90 bis 95 Prozent der Broker wüssten nichts von Research und Unvorbereitete verschenkten ihr Geld; die Theorie erwies sich als falsch, weil um dieselben Schafe gefährliche Profis kämpfen und es kein leichtes Geld gibt.
+- Charts spiegeln alle Trades aller Teilnehmer einschließlich der Insider; Insider hinterlassen Fußspuren wie alle anderen, und die technische Analyse soll sie bis zur Bank verfolgen.
+- Unternehmensinsider verdienen als Gruppe stetig an der Aktienbörse; die der SEC gemeldeten legalen Geschäfte sind nur die Spitze des Eisbergs.
+- Amateure springen hinein oder heraus, wenn die Preise zu laufen beginnen, und langweilen sich, wenn die Preise schläfrig sind; ein gewiefter Trader steigt in der Ruhe ein und nimmt in der Wildheit Gewinne mit.
+- Der Markt ist eine große Menschenmenge, deren Mitglieder auf verschiedenen Kontinenten leben und über Telekommunikation verbunden sind; jeder versucht, den anderen zu überlisten, und jeder ist gegen jeden.
+- Sozialpsychologen haben Gesetze des Mengenverhaltens aufgedeckt; ein Trader muss sie verstehen, um zu sehen, wie die Marktmenge ihn beeinflusst.
+- Hinter jedem Chartmuster steht eine Menge aus großem und kleinem, klugem und dummem, institutionellem und privatem Geld sowie aus Langfristinvestoren und Kurzfristtradern.
+- Märkte sind locker organisierte Mengen. Jeder Preis ist der Konsens der Menge im Moment der Transaktion, und Trader wetten auf die künftige Meinung und Stimmung dieser Menge.
+- Nach Le Bon besitzt eine Menge eine Art kollektiven Geist: ihre Mitglieder fühlen, denken und handeln anders, als jeder Einzelne es in Isolation täte.
+- In der Menge werden Menschen leichtgläubiger und impulsiver, suchen ängstlich einen Führer und reagieren auf Emotionen statt auf den Verstand.
+- Gruppenmitglieder erwischen einige Trends und werden getroffen, wenn die Trends drehen. Erfolgreiche Trader sind unabhängige Denker.
+- Je größer die Unsicherheit, desto stärker der Wunsch, sich anzuschließen und einem Führer zu folgen.
+- Dieselbe Angst lässt die Mitglieder gleichzeitig verkaufen. Ist der Verkaufsanfall vorbei, bleibt dem Markt nur der Weg nach oben, danach wird die Menge gierig und kauft neu.
+- Die Menge ist größer als der Einzelne. Man kann mit ihr nicht streiten. Die Wahl ist, sich anzuschließen oder unabhängig zu handeln.
+- Mengen sind primitiv, deshalb sollen Handelsstrategien einfach bleiben.
+- Der Führer der Marktmenge ist der Preis. Trader weltweit folgen den Ticks, und wer auf den Preis starrt, erschafft sich diesen Führer selbst.
+- Gruppenloyalität hilft außerhalb des Marktes, schadet aber im Handel: sich der Gruppe anzuschließen tendiert dazu, zu schaden.
+- Die Gruppe saugt auch den ein, der allein vor dem Bildschirm sitzt, sobald andere die Entscheidung beeinflussen.
+- In der Menge wird das Verhalten noch primitiver und impulsiver. Einzelne richten sich nach Kalender und Uhr, die Menge nicht: sie handelt ihre Emotionen aus, als hätte sie unbegrenzt Zeit.
+- Die meisten Trader sehen nur die wechselnden Preise und kaum die Zeit. Das ist ein weiteres Zeichen, in der Massenmentalität gefangen zu sein.
+- Wer als Analyst auf die Zeit achtet, nimmt eine Dimension wahr, die der Marktmenge verborgen bleibt.
+- Der Markt aus großen Menschenmassen bewegt sich viel langsamer als der einzelne Teilnehmer. Diese Langsamkeit der Menge trifft auch erfahrene Trader.
+- Die Finanzpresse insgesamt hat eine schlechte Bilanz im Markt-Timing. Journalisten und Briefschreiber bleiben zu lange in Trends und verpassen Wendepunkte. Werden diese Gruppen heftig bullisch oder bärisch, lohnt es sich, gegen sie zu handeln.
+- Ein Trend kann weiterlaufen, solange Bullen und Bären im Konflikt bleiben. Ein hohes Maß an Konsens geht Umkehren voraus.
+- Ist die Menge hochgradig bullisch, macht man sich zum Verkauf bereit. Ist sie stark bärisch, macht man sich zum Kauf bereit. Das ist die Theorie der Contrary Opinion.
+- Die Grundlagen legte Charles Mackay, schottischer Anwalt, 1841 in Extraordinary Popular Delusions and the Madness of Crowds, mit der holländischen Tulpenmanie und der South Sea Bubble in England.
+- Humphrey B. Neill übertrug die Contrary Opinion in The Art of Contrary Thinking auf Aktien und andere Finanzmärkte. Die Mehrheit muss an den Wendepunkten falsch liegen, weil Preise von Mengen gesetzt werden und es nicht mehr genug neue Käufer gibt, sobald die Mehrheit bullisch wird.
+- Konsensindikatoren, auch Contrary-Opinion-Indikatoren genannt, taugen nicht für präzises Timing. Sie machen darauf aufmerksam, dass ein Trend nahe der Erschöpfung ist. Danach ist auf technische Indikatoren für das genauere Timing der Umkehr umzuschalten.
+- Im Verlagswesen gilt monkey see, monkey do: der Job kann gefährdet sein, wenn die Meinung zu scharf von der Gruppe abweicht. Alleinstehen fühlt sich beängstigend an, und die meisten drängen sich zusammen.
+- Je länger ein Trend läuft, desto lauter verkünden ihn die Briefschreiber. Am bullischsten sind sie an Markttops, am bärischsten an Marktböden.
+- Briefschreiber folgen Trends aus Angst, Abonnenten zu verlieren, wenn sie große Bewegungen verpassen. Bullische Texte verkaufen Abonnements, bärische schrecken ab. Selbst im Bärenmarkt gibt es unter den Beratern nur selten für mehr als ein paar Wochen mehr Bären als Bullen.
+- Die Massen der kleinen Trader sind die sprichwörtlichen Wrong-Way Corrigans der Märkte. Kleine Trader sind gewöhnlich long, was ihren dauernden Optimismus spiegelt.
+- Die Advance-Decline-Linie zeigt, ob die Breite ihren Führern folgt. Der Dow steht dabei für die Generäle, der NH-NL für die Offiziere.
 
 ## Funktionsweise
 
@@ -452,12 +504,20 @@ aktualisiert: 2026-12-13
 - Im Baseball wie bei Wertpapieren zahlen viele zu viel, weil sie fürchten, von der Menge abzuweichen und kritisiert zu werden; sie entscheiden emotional, werden überschwänglich oder geraten in Panik.
 - Ein Kommentator mit überspannter Persona wird dort zur Berühmtheit, deren Verlautbarungen regelmäßig Märkte bewegen.
 - Die Massensuche nach sofortigem Reichtum und mühelosem Gewinn ermöglicht denen Erfolg, die dem seit 1934 öffentlichen Value-Ansatz folgen.
+- Eine intelligente Gruppe verlangt, dass alle unabhängig entscheiden, ohne zu wissen, was die anderen tun. Der Leiter hält diese Struktur und bringt die Einzelentscheidungen zur Abstimmung. Beeinflussen sich die Mitglieder laufend, entstehen Wellen geteilter Gefühle.
+- Im SpikeTrade-Wettbewerb bleibt die Auswahl nach Freitagsschluss bis Sonntag 15 Uhr geschlossen. Jedes Mitglied gibt in dieser Zeit einen Favoriten ab, ohne die anderen zu sehen. Geteilt wird erst, wenn alle Stimmen vorliegen.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Im Frühling ist Kaufen emotional schwer, weil die Erinnerung an den Abwärtstrend frisch ist und die meisten Trader den Winter zurückerwarten.
+- Im Sommer ist Kaufen emotional leicht, weil die Bullen viel Gesellschaft haben. Im Winter ist Shorten emotional leicht, weil man sich den vielen lauten Bären anschließt.
+- Im Herbst erkennen wenige die Änderung und kaufen weiter, weil sie den Sommer zurückerwarten. Shorten verlangt, sich von der Menge abzusetzen.
+- Die Indikator-Jahreszeiten sollen den Blick auf den Zeitablauf lenken, damit man die nächste Saison plant, statt anderen gedankenlos zu folgen.
+- Eine Aktie auf den New Highs wird von einer Herde eifriger Bullen gejagt. Eine Aktie auf den New Lows zeigt eine Menge aggressiver Bären, die ihre Anteile verkauft.
+- Der New-High-New-Low-Index vergleicht die Zahl der stärksten und der schwächsten Aktien und zeigt das Kräfteverhältnis ihrer Führung. Breite Indizes wie der S&P 500 folgen tendenziell seinem Trend.
 
 ## Regeln und Kriterien
 
@@ -474,6 +534,9 @@ aktualisiert: 2026-12-13
 - Damit verwandt nennt der Text prozyklische Effekte der Finanzregulierung: Kapitalanforderungen können in der Rezession steigen und in der Expansion fallen und die Verfügbarkeit von Liquidität gerade dann beeinträchtigen, wenn sie am nötigsten ist.
 - Manche können Value nicht verfolgen, weil sie sich oder ihre Kunden den Kauf von Aktien mit niedrigem Dollarpreis, Small Caps, dividendenlosen oder verlustbringenden Firmen oder von Schuldtiteln unter Investment Grade verbieten.
 - Viele Skeptiker tun das Chartlesen als Verwandtes von Astrologie oder Totenbeschwörung ab. Sein Gewicht in der Wall Street verlangt trotzdem eine Prüfung.
+- Die meisten folgen dem eigenen Plan nicht, weil Gefühle und Handlungen der Menge sie mitreißen.
+- Die Unabhängigkeit geht verloren, wenn Preise starr verfolgt werden, die Stimmung mit dem Kurs schwankt, verlierende Positionen impulsiv aufgestockt oder gedreht werden, oder Gurus mehr gelten als der eigene Plan.
+- Manche Berater sind sehr geschickt im Doppelreden. Wer von beiden Seiten des Mundes spricht, kann behaupten, er habe recht gehabt, egal was der Markt tat. Die Redakteure der Tracking-Dienste haben Erfahrung darin, solche Eidechsen festzunageln.
 
 ## Beispiele
 
@@ -542,6 +605,9 @@ aktualisiert: 2026-12-13
 - Die 8-prozentige nichtkumulative Vorzugsaktie der United States Rubber Company erhielt von 1905 bis 1927 die volle Dividende. In jedem Jahr dieses Zeitraums außer 1924 zahlten Anleger mehr als pari. Die Beliebtheit beruhte ganz auf Ruf und Dividendenhistorie, denn der statistische Ausweis war die meiste Zeit selbst für eine Industrieanleihe wenig eindrucksvoll und für eine nichtkumulative Industrievorzugsaktie lächerlich unzureichend. 1928 notierte die Aktie bis 109. In diesem Jahr erlitt die Gesellschaft einen enormen Verlust, und die Vorzugsdividende entfiel. Trotz dieses elenden Ausweises und trotz fehlender Dividende notierte sie 1929 noch bei 92 1/2 und 1932 bei 3 1/8. Die 7-prozentige Vorzugsaktie von Curtis Publishing notierte 1936 bei 114 und 1937 bei 109 1/2, trotz eines höchst unzureichenden Ausweises bei Gewinn und Sachvermögen.
 - Butte and Superior zahlte 1915 18 Dollar Dividende bei 33,47 Dollar Gewinn und notierte nur zwischen 36 und 80, 1916 sogar 34 Dollar Dividende bei 30,58 Dollar Gewinn und einer Spanne von 42 bis 105. Der Kurs missachtete den Ausweis, weil allgemeines Interesse und ein einzelner Marktpatron fehlten. Mullins stieg dagegen bei einem keineswegs spektakulären Gewinnanstieg von etwa 10 im Jahr 1927 auf 95 im Jahr 1928 und fiel 1929 auf 10 zurück, sobald Marktoperateure den Titel aufgenommen hatten.
 - Investmenttrusts haben Gelegenheiten dieser Art bei Nebenwerten mit all ihren Mitteln wenig Aufmerksamkeit geschenkt, teils weil sie sich in den großen Stücken, die Trusts bevorzugen, schwer kaufen und verkaufen lassen, aber auch aus der Überzeugung, ein noch so gutes statistisches Bild einer sekundären Gesellschaft werde sich kaum als profitabler Kauf erweisen, wenn kein besonderer Grund für Optimismus über ihre Zukunft vorliegt.
+- Abraham W. Cohen, den Elder Anfang der 1980er traf, kam auf die Idee, Marktberater zu befragen und ihre Antworten als Stellvertreter der gesamten Trader zu nutzen. 1963 gründete er Investors Intelligence. Wurde die Mehrheit der Briefschreiber bärisch, sah Cohen eine Kaufgelegenheit. Starke Bullishness markierte Verkaufsgelegenheiten.
+- James H. Sibbet wandte die Theorie auf Rohstoffe an und gründete den Beratungsdienst Market Vane.
+- Als das ursprüngliche Trading for a Living erschien, verfolgten nur Investors Intelligence und Market Vane die Beratermeinung. Heute tun das viele Dienste. Elders Favorit ist SentimenTrader.com von Jason Goepfert.
 
 ## Unterschiedliche Quellenpositionen
 

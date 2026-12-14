@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Tertiärtrend
@@ -38,6 +38,9 @@ aktualisiert: 2026-12-13
 
 ## Anwendung im Trading
 
+- Die dritte Leinwand des Triple Screen ist die Kräuselung, die Einstiegstechnik. Ursprünglich war das ein Ausbruch über das Hoch des Vortags oder ein Bruch unter das Tief des Vortags, in Richtung der Gezeit.
+- Der kurzfristige Zeitrahmen ist eine Größenordnung kürzer als der Zwischenzeitrahmen. Zum Tageschart gehört der Stundenchart, zum 5-Minuten-Chart der 2-Minuten-Chart.
+- Elder nutzt heute 25-Minuten- und 5-Minuten-Charts, um mit Daytrading-Techniken in Swing-Trades einzusteigen, statt die Kräuselung nur über das Hoch oder Tief des Vortags zu handeln.
 
 ## Regeln und Kriterien
 
@@ -53,6 +56,8 @@ aktualisiert: 2026-12-13
 
 ## Unterschiedliche Quellenpositionen
 
+- Bei Dow war alles, was kürzer war als der mittlere Trend von mehreren Monaten, ein kleiner Trend.
+- Rhea verglich den kleinen Trend mit der Kräuselung und empfahl, die Kräuselungen zu ignorieren, in Richtung der Gezeit zu handeln und die Wellen zu nutzen.
 
 ## Eigene Erkenntnisse
 

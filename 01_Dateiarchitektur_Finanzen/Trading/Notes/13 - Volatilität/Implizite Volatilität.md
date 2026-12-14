@@ -196,6 +196,13 @@ aktualisiert: 2026-12-14
 - Die partielle Ableitung der Black-Scholes-Preisformel nach der Volatilität heißt, in leichter Abweichung von der griechischen Sprache, Vega.
 - Vorausschauende Information, die die Erwartungen der Marktteilnehmer spiegelt, etwa implizite Volatilitäten, soll zusammen mit statistischen Schätzungen aus Vergangenheitsdaten in die Kalibrierung von Modellen der Verlustverteilung eingehen.
 - Weil der optimale Kelly-Anteil (Drift minus Zins) durch die Varianz ist, erhöht ein Rückgang der Volatilität den von den Anlegern wahrgenommenen optimalen Hebel.
+- Je weniger volatil der Basiswert, desto billiger die Option, weil die Chance einer großen Bewegung kleiner ist.
+- Fällt ein Markt scharf und senkt damit den Wert von Calls, hebt die gestiegene Volatilität die Optionswerte, und die Calls können weniger verlieren als erwartet. Preisbestimmende Faktoren können aufeinanderprallen und sich teilweise aufheben.
+- Mehrere mathematische Modelle, darunter Black-Scholes, werden benutzt, um den fairen Wert einer Option zu bestimmen. Sie sind in der Optionsliteratur breit beschrieben.
+- Kleinere Einflussfaktoren auf Optionspreise sind das aktuelle Zinsniveau und die Dividendenrendite der zugrunde liegenden Aktie.
+- Gute Schreiber verfolgen die Volatilität, um zu sehen, wie weit eine Aktie wahrscheinlich läuft, und verkaufen Optionen außerhalb dieser Spanne.
+- Beginnt ein langfristiger Aufwärtstrend zu drehen, entsteht nahe dem Top massive Turbulenz, ähnlich einem Ozeandampfer, der den Kurs ändert. Geht die Volatilität durch die Decke, haben selbst gut ausgestattete Trader Mühe, Stops auf Shorts zu setzen. Der Kauf von Puts umgeht dieses Problem.
+- Je weiter der Ausübungspreis aus dem Geld liegt, desto billiger die Option, weil der Basiswert eine längere Strecke zurücklegen muss, bevor sie verfällt. Je näher der Verfall, desto billiger die Option.
 
 ## Funktionsweise
 

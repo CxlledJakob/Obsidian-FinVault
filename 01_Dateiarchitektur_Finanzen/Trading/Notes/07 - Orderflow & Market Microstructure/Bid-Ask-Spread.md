@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Bid-Ask-Spread
@@ -170,6 +170,21 @@ aktualisiert: 2026-12-13
 - Der Konsumentenüberschuss aus dem Sprung über die Handelsschwelle plus Preisverbesserung ist der Bid-Ask-Spread aus dem Sprung plus die Preisverbesserung.
 - War die Preisverbesserung kein Hauptbestandteil der Strategierendite, fällt das Argument auf das Spread-Argument zurück.
 - Der Text hält es für viel wahrscheinlicher, dass die Dezimalisierung in der Erklärung des Renditerückgangs der Statistical Arbitrage nur eine Nebenrolle spielte.
+- Solange der Markt offen ist, gibt es für jedes Papier stets einen Bid und einen Ask; der Bid liegt immer darunter, der Ask darüber, und die Spanne dazwischen ändert sich laufend.
+- Die Bid-Ask-Spreads unterscheiden sich zwischen Märkten und auch im selben Markt zu verschiedenen Zeiten.
+- An einem ruhigen Tag in einer aktiv gehandelten Aktie, einem Future oder einer Option ist der Spread oft hauchdünn, vielleicht nur ein Tick.
+- Die Spreads werden breiter, wenn die Preise nach oben oder unten beschleunigen, und können nach einem schweren Einbruch oder einer sehr scharfen Rally Dutzende Ticks betragen.
+- In dünn gehandelten Papieren sind die Spreads höher, weil die Profis, die solche Märkte beherrschen, von denen, die mitmachen wollen, hohe Gebühren verlangen.
+- Market Orders werden auf der schlechten Seite des Spreads gefüllt: Kauf zum Ask, Verkauf zum Bid.
+- Der Dauerkonflikt, dass Käufer so wenig wie möglich zahlen und Verkäufer so viel wie möglich verlangen, zeigt sich im Bid-Ask-Spread.
+- Ein Trade ist ein kurzes Zusammentreffen zweier Willen: ein eifriger Bulle zahlt die Forderung des Verkäufers, oder ein eifriger Bär verkauft zum Gebot des Käufers etwas billiger.
+- Die Menge der Unentschiedenen erzeugt Dringlichkeit, weil sie den Abschluss jederzeit wegschnappen kann, und macht beide Seiten bereiter, mit dem Gegner zu handeln.
+- Jeder Tick ist ein Geschäft zwischen einem Käufer, der steigende Preise erwartet, und einem Verkäufer, der fallende Preise erwartet.
+- Market Maker versuchen, eine ankommende Order mit Slippage zu treffen und beim Ausstieg noch einmal vom Konto abzubeißen; bevor man einen Cent verdient, sind Kommission und Slippage zu überspringen.
+- Die meisten Forex-Häuser verschieben den Bid-Ask-Spread von Anfang an zu ihrem Vorteil und buchen die Kundenorders nur elektronisch, ohne sie an den Markt zu geben.
+- Der Retail-Händler zahlt im Devisenhandel immer den Bid-Ask-Spread, und das senkt seine Gewinnchance.
+- Manche Forex-Häuser verlangen eine tägliche Resettlement-Gebühr in Höhe des vollen Bid-Ask-Spreads für jeden Tag, an dem die Position gehalten wird.
+- Futures-Spreads sind enger als die Spreads der Forex-Häuser. Die Kommissionen sind maßvoller, und für das Halten einer Position werden keine Zinsen berechnet.
 
 ## Funktionsweise
 
@@ -194,6 +209,10 @@ aktualisiert: 2026-12-13
 - Der Hoch-Tief-Schätzer hilft besonders im Corporate-Bond-Markt, wo kein zentrales Orderbuch besteht und über Bids Wanted in Competition gehandelt wird.
 - Für eine Intraday-Spread-Strategie werden historische Bid- und Ask-Preise beider Kontrakte gebraucht oder die Intraday-Daten des Spreads selbst, wenn er an der Börse nativ ist.
 - Bei Intermarket-Spreads mit unterschiedlichen Schlusszeiten sind Intraday-Bid-Ask-Daten das naheliegende Mittel, damit die Gleichzeitigkeit der Preise gesichert ist.
+- Ein großer Optionshändler schneidet den Bid-Ask-Spread, indem er ein niedriges Bid oder ein hohes Ask stellt und dann jeweils einen Cent nachgibt, bis jemand zubeißt.
+- Bei einem Ask von 1,30 Dollar und einem Bid von 1,18 Dollar verkaufte er nicht zum Bid. Er bot eine große Zahl Kontrakte zu 1,29 Dollar an, einen Cent unter dem Ask, ohne Reaktion, senkte wenige Minuten später auf 1,28 Dollar, und ein Käufer nahm die Kontrakte. Danach sprang der Spread auf 1,18 zu 1,30 Dollar zurück.
+- Große Händler beobachten vom Rand, zeigen ihre Hand nicht und sind bereit, innerhalb des Spreads zu handeln.
+- Bei CFDs sind große Bid-Ask-Spreads, Kommissionen und Overnight-Finanzierung einzuplanen. Die Spreads kontrollieren die CFD-Emittenten, die auch die Kontraktpreise kontrollieren. Diese Preise können von den Kursen der Basiswerte abweichen.
 
 ## Regeln und Kriterien
 

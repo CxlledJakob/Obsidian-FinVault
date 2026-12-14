@@ -28,6 +28,9 @@ aktualisiert: 2026-12-14
 - Ein Risk Reversal ist eine long oder short Basisposition zusammen mit einem long oder short aus dem Geld liegenden Put und einem short oder long aus dem Geld liegenden Call. Beide Optionen verfallen gleichzeitig. Es heißt auch Split-Strike-Conversion und entspricht einem Collar. Ein Zero-Cost-Collar ist ein Collar, bei dem die Preise der gekauften und der verkauften Option gleich sind.
 - Ein Derivat ist ein Finanzinstrument, das von einem Basiswert abgeleitet ist, zum Beispiel eine Option, ein Future oder ein Swap.
 - Ein europäischer Call mit Ausübungspreis K und Fälligkeit T gibt dem Inhaber das Recht, aber nicht die Pflicht, das Underlying bei Fälligkeit zum Preis K vom Verkäufer zu beziehen; ein europäischer Put gibt das Recht, das Underlying zum Preis K abzugeben.
+- Commercials, auch Hedger genannt, sind Firmen oder Personen, die im normalen Geschäftsgang mit den tatsächlichen Rohstoffen zu tun haben. In der Theorie handeln sie Futures, um Geschäftsrisiken abzusichern.
+- Ein Beispiel: eine Bank handelt Zinsfutures, um ihr Kreditportfolio abzusichern, und ein Lebensmittelverarbeiter handelt Weizenfutures, um die Risiken des Getreidekaufs auszugleichen.
+- Hedging bedeutet, eine Futures-Position zu eröffnen, die der eigenen Position in der physischen Ware entgegengesetzt ist.
 
 ## Kernaussagen
 
@@ -483,6 +486,11 @@ aktualisiert: 2026-12-14
 - Thorps ab November 1969 nach Kelly geführte Partnership war auf Convertible Hedging spezialisiert, marktneutral mit näherungsweise null Korrelation zum Markt, und verzinst etwa 20 Prozent jährlich bei etwa 6 Prozent Standardabweichung über 28,5 Jahre bis Mai 1998.
 - In den ersten 20 Monaten betrug der Gewinn 39,9 Prozent gegen +4,2 Prozent des Dow Jones Industrial Average.
 - Der Erlös aus Leerverkäufen verzinst sich zum Satz r minus einem Abschlag, und dieser Abschlag ändert den Drift des Portfolios.
+- Die CFTC meldet die Long- und Short-Positionen von Hedgern und großen Spekulanten. Hedger, die kommerziellen Erzeuger und Verbraucher von Rohstoffen, sind die erfolgreichsten Marktteilnehmer.
+- Als Gruppe haben die Commercials die beste Erfolgsbilanz an den Futures-Märkten. Sie haben Insiderinformation und sind gut kapitalisiert. Es lohnt sich, ihnen zu folgen, weil sie auf lange Sicht erfolgreich sind.
+- Hedger hinterlegen kleinere Margins und sind von spekulativen Position Limits befreit.
+- Commercials shorten Futures oft, weil viele von ihnen die physischen Rohstoffe besitzen. Es genügt nicht zu wissen, ob eine Gruppe short oder long ist. Gültige Schlüsse verlangen den Vergleich der aktuellen Positionen mit ihren historischen Normen.
+- Es lohnt sich, mit den Gruppen zu handeln, die eine Erfolgsbilanz haben, und gegen die Gruppen mit anhaltendem Misserfolg.
 
 ## Funktionsweise
 
@@ -576,6 +584,16 @@ aktualisiert: 2026-12-14
 - DEO unterstellt, dass auf einen schlechten Tag ein Bündel weiterer schlechter Tage folgt.
 - Der Princeton University Index liest die Terminkurve: scharfes Contango heißt, dass vor allem Konsumenten hedgen, Backwardation, dass vor allem Produzenten hedgen; Hedger zahlen im langfristigen Mittel erwartete Kosten, und die Positionen werden auf positive Erwartungswerte ausgerichtet.
 - Die Overlay-Variablen brauchen keine eigene Kreditaufnahme und kein eigenes Kapital; die Kernanlagen dienen als Margin für die Overlay-Strategien.
+- Positionen großer Future-Trader, einschließlich Hedgefonds, werden der CFTC gemeldet, wenn sie die Reporting Levels erreichen. Zum Zeitpunkt der Niederschrift gelten 250 Kontrakte Mais oder 200 Kontrakte Gold long oder short als großer Spekulant.
+- Broker melden diese Positionen, die CFTC stellt sie zusammen und veröffentlicht Zusammenfassungen freitags. Die Positionen der kleinen Trader ergeben sich, indem man vom Open Interest die Bestände der Commercials und der großen Spekulanten abzieht.
+- Ein Süßwarenhersteller kauft Monate im Voraus die passende Zahl Zucker-Futures in New York oder London, wenn die Preise für die Firma gut genug sind, und verkauft sie, wenn er die Ladungen kauft.
+- Steigt der Zuckerpreis, gleicht der Gewinn der Futures die höheren Kosten der Rohware ungefähr aus. Fällt er, wird das Minus der Futures durch die Ersparnis beim Rohstoff wettgemacht.
+- Fluggesellschaften wissen Jahre im Voraus, wie viel Kerosin sie brauchen. Öl-Futures schützen sie vor Preisspitzen.
+- Produzenten verkaufen Weizen, Kaffee oder Baumwolle per Short-Futures im Umfang der erwarteten Ernte, sobald der Preis Gewinne sichert. Danach haben sie kein Preisrisiko mehr: Verluste auf der Kassaware werden durch die Shorts ausgeglichen und Verluste auf den Shorts durch höhere Verkaufspreise der Ware.
+- Hedger geben die Chance auf einen Glücksfall auf und isolieren sich vom Preisrisiko. Überlebende schätzen Stabilität. Exxon, Coca-Cola und Nabisco gehören zu den großen Spielern an den Rohstoffmärkten.
+- Hedger sind die eigentlichen Insider. Eine gute Hedging-Abteilung kauft nicht nur Preisversicherung, sie ist auch ein Profitcenter.
+- Hedger übertragen Preisrisiken auf Spekulanten. Ironischerweise sind die Hedger mit Insiderwissen über die Preise nicht voll zuversichtlich, während außenstehende Mengen auf Futures setzen.
+- CFDs wurden Anfang der 1990er Jahre von Brian Keelan und Jon Wood bei UBS Warburg in London erfunden. Institutionelle nutzten sie, um Aktienengagements zu hedgen und Steuern zu vermeiden.
 
 ## Voraussetzungen
 
@@ -618,6 +636,11 @@ aktualisiert: 2026-12-14
 - Bei einem Basis von 100 kann der Long-Hedger einen 95-Put kaufen und einen 105-Call verkaufen. Unter 95 übt er den Put aus, nach oben nimmt er bis 105 teil.
 - Lassen sich benchmarked Hedgefehler im großen Buch einer gut diversifizierten Bank oder Versicherung streuen, verschwindet der gesamte benchmarked Hedgefehler asymptotisch nach dem Gesetz der großen Zahlen, und der Markt wird aus dieser Sicht asymptotisch vollständig. Systematisch teurere Preise machen das Institut weniger wettbewerbsfähig, niedrigere Preise machen es nicht tragfähig.
 - Das Modell schlägt ein Produkt für Investmentbanken vor: Pensions- und Lebensversicherungsfonds brauchen Schutz gegen unerwartete Änderungen der Lohn- und Gehaltswachstumsraten, und die Bank kann diese Positionen mit dem Liability-Hedge-Portfolio aus Gleichung (9) absichern.
+- Hedger identifizieren sich gegenüber Brokern, weil das Vorteile wie niedrigere Margins bringt.
+- In den COT-Berichten sind die Hedger heute das smarte Geld. Halten sie in einem Markt 70 Prozent der Shorts, kann das wild bullisch sein, wenn sie dort normalerweise 90 Prozent der Shorts halten.
+- Hedger dominieren tendenziell die Short-Seite. Aktuelle Positionen werden mit historischen Normen verglichen. Liegt das smarte Geld überwältigend auf einer Seite und die kleinen Spekulanten auf der anderen, wird mit technischer Analyse nach Einstiegen auf der Seite der Hedger gesucht.
+- Covered Writer besitzen den Basiswert, etwa einen großen IBM-Bestand, und verkaufen Calls darauf. Verfällt der Call wertlos, wird die Prämie vereinnahmt und ein neuer Call geschrieben. Wird die Aktie abgerufen, liefern sie zum Strike und setzen das frei gewordene Kapital neu ein.
+- Covered Writing war in den frühen Jahren börsengehandelter Optionen sehr profitabel. Inzwischen ist das Feld sehr voll, und die Renditen sind dünner geworden. Es ist mathematisch anspruchsvoll und kapitalintensiv.
 
 ## Regeln und Kriterien
 
@@ -661,6 +684,9 @@ aktualisiert: 2026-12-14
 - Ein gesetzlicher Schwellenwert von beispielsweise 4 Prozent im Jahr ist ungeeignet, wenn die Löhne stärker wachsen, weil die Liabilities dann nicht durch die Assets gedeckt werden; stattdessen soll ein Portfolio die durch Lohnvolatilität verursachten Schwankungen der Surplus-Rendite glätten.
 - Weil der Liability-Hedge nur von der Funding Ratio abhängt, müssen die Präferenzen der Versicherten für die Aufsicht nicht spezifiziert werden.
 - Bei k Zustandsvariablen, hier k Fremdwährungen, folgt ein (k+3)-Fonds-Theorem; fünf Währungen bedeuten acht Fonds, und Gleichung (16) ist nur numerisch lösbar, weil die rechte Seite von w abhängt.
+- Steigt das Open Interest, während die Preise in einer Trading Range liegen, ist das ein bärisches Zeichen, weil kommerzielle Hedger viel eher shorten als Spekulanten.
+- Ein scharfer Anstieg des Open Interest bei flachen Preisen zeigt, dass erfahrene Hedger den Markt wahrscheinlich shorten. Gegen Teilnehmer mit vermutlich besserer Information ist nicht zu handeln.
+- Fällt das Open Interest in einer Trading Range, zeigt das Short-Deckung großer kommerzieller Interessen und gibt ein Kaufsignal. Decken die Commercials Shorts, erwarten sie einen steigenden Markt.
 
 ## Risiken und Grenzen
 
@@ -708,6 +734,10 @@ aktualisiert: 2026-12-14
 - Kommissionen werden in der ganzen Herleitung vernachlässigt. Die Annahme, eine Aktie steige um mindestens t mit mindestens so großer Wahrscheinlichkeit, wie sie um mindestens t fällt, ist schwach und impliziert bereits, dass der erwartete künftige Preis über dem heutigen liegt.
 - Kassoufs Regressionsanpassung normaler Preiskurven für Warrants hat große systematische Fehler aus stark verzerrten Regressionstechniken und einen großen mittleren quadratischen Fehler. Als praktischer Prediktor von Warrantpreisen ist das Modell nicht sicher; als erste qualitative Beschreibung des Warrantverhaltens bleibt es brauchbar.
 - In der Fassung von 1969 beträgt die Varianz der Residuen 0,248, die Standardabweichung des normalisierten Warrantpreises y etwa 0,50 und der Standardfehler etwa 0,34. Die Mitte von y liegt zwischen 0 und 0,5 und nie darüber.
+- Die Trennung in Hedger, große Spekulanten und kleine Spekulanten ist etwas künstlich. Kluge kleine Trader werden groß, dumme große werden klein, und viele Hedger spekulieren.
+- Manche Teilnehmer verzerren die CFTC-Berichte. Ein Bekannter mit einer Brokerfirma lässt vermögende Spekulanten-Kunden manchmal als Hedger registrieren, mit der Behauptung, sie handelten Aktienindex- und Anleihefutures zur Absicherung ihrer Portfolios.
+- Commercials können in den Futures mit Insiderinformation legal spekulieren. Manche sind groß genug, Futures- gegen Kassemärkte zu spielen.
+- Ein Ölkonzern kann Rohöl-Futures kaufen, Tanker ablenken und sie offshore halten, um das Angebot zu verknappen und die Futures hochzudrücken, dann Gewinne mitnehmen, short gehen und mehrere Tanker auf einmal an Raffinerien liefern, um die Futures zu drücken und die Shorts zu decken. Solche Manipulation ist illegal, und die meisten Firmen bestreiten heftig, dass sie stattfindet.
 
 ## Beispiele
 

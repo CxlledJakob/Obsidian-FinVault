@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Hoffnung
@@ -45,6 +45,33 @@ aktualisiert: 2026-12-13
 - Solange die Position offen bleibt, bleibt diese Hoffnung, und Aussteigen ist mit dem Ende der Serie verknüpft.
 - Zu Ende gedacht kann das Festhalten des einen schlechten Trades aus dieser Hoffnung jeden Gewinn der Serie zurückgeben.
 - Die emotionale Bindung ans Gewinnen war in diesem Fall stärker als der Zug, einfach gut zu handeln.
+- Der Brain Myth ist die Fantasie, erfolgreiche Trader besäßen geheimes Wissen und der eigene Verlust komme nur daher, dass man dieses Geheimnis nicht kenne; sie stützt Beratungen und fertige Systeme.
+- Der Autopilot-Mythos ist der Glaube, die Jagd nach Reichtum lasse sich automatisieren; bisher haben an Handelssystemen nur deren Verkäufer verdient.
+- Funktionierten die automatischen Systeme, würden ihre Verkäufer sie selbst nutzen, statt sie zu verkaufen; die Ausreden lauten, man programmiere lieber, man sammle nur Kapital, oder man verkaufe aus Menschenliebe.
+- Trader mit Autopilot-Fantasien wollen passiv versorgt werden und Gewinne wie einen endlosen Strom empfangen; der Markt besteht aus harten Männern und Frauen, die Wege suchen, einem das Geld abzunehmen.
+- Wunschdenken ist stärker als Dollar, und die Fantasie, ein Guru könne einen reich machen, bleibt; auf lange Sicht muss man den Reichtum selbst erarbeiten.
+- Es gibt gute Handelssysteme, aber sie müssen mit eigenem Urteil überwacht und angepasst werden; die Verantwortung für den Erfolg lässt sich nicht an ein mechanisches System abgeben.
+- Märkte ändern sich ständig und besiegen automatische Systeme; die starren Regeln von gestern funktionieren heute schlechter und hören morgen wahrscheinlich auf zu funktionieren.
+- Ein bekannter Finanzastrologe lebte davon, hoffnungsvollen Amateuren astrologische Handelsprognosen zu verkaufen, und konnte selbst eine bescheidene Klubgebühr nicht zahlen.
+- Ein Market-Maker am Floor der American Stock Exchange nannte Optionen ein Hoffnungsgeschäft: Man kann Hoffnung kaufen oder verkaufen. Er verkauft Hoffnung, findet morgens, worauf das Publikum hofft, bepreist diese Hoffnung und verkauft sie.
+- Erreicht die Aktie den Ausübungspreis vor dem Verfall nicht, verfällt die Option wertlos. Der Käufer verliert, was er gezahlt hat, der Schreiber behält die Prämie.
+- Der Zeitwert ist der Hoffnungsteil des Preises. Notiert die Aktie bei 74 Dollar und kostet ein 80-Dollar-Call 2 Dollar, sind die gesamten 2 Dollar Zeitwert. Steigt die Aktie auf 83 Dollar und der Call auf 4 Dollar, sind 3 Dollar innerer Wert, die Differenz 83 minus 80, und 1 Dollar Zeitwert, die Hoffnung auf einen weiteren Anstieg in der Restlaufzeit.
+- Innerer Wert steigt nur über null, wenn die Option im Geld ist. Liegt der Call-Strike bei 80 Dollar und der Basiswert bei oder unter 80 Dollar, ist der innere Wert dieses Calls null. Bei 83 Dollar beträgt er 3 Dollar.
+- Je näher der Verfall, desto billiger die Option, weil weniger Zeit bleibt, die Hoffnung zu erfüllen. Der Zeitverfall läuft nicht geradlinig, sondern wird zum Verfall hin steiler, am letzten Stück senkrecht wie ein Felsblock, der bergab rollt.
+- Zeit ist der Feind der Optionskäufer und der Freund der Schreiber. Die Prämie wird am Verkaufstag vereinnahmt und mit jedem Tag Zeitwertverlust sicherer. Geht der Markt nirgendwohin, verdient der Schreiber trotzdem, weil der Zeitwert verdampft.
+- Da jede Option eine Hoffnung ist, werden leere Hoffnungen verkauft, die wahrscheinlich unerfüllt bleiben. Im Aufwärtstrend wird die Hoffnung verkauft, dass er dreht, im Abwärtstrend die Hoffnung, dass er dreht.
+- Der Sweet Spot des Schreibers liegt ungefähr zwei bis drei Monate vor dem Verfall, wenn der Zeitverfall Fahrt aufnimmt. In den letzten Wochen beschleunigt er. Näher am Verfall geschrieben, profitiert man vom schnelleren Verfall. Längere Laufzeiten bringen mehr Geld, Gier dabei ist fehl am Platz.
+- Ein vorsichtiger Schreiber zielt auf Calls oder Puts, deren Delta nicht weit über 0,10 liegt, also nur etwa 10 Prozent Chance, dass der Ausübungspreis vor dem Verfall getroffen wird. Delta wird ohne Bezug auf die Marktanalyse abgeleitet. Gute technische Analyse senkt das Risiko unter das, was Delta anzeigt.
+- Für den Kauf wird der billige Put gesucht, aus dem jede Hoffnung herausgepresst ist. Anfangs wird jeder tiefere Strike 25 oder sogar 35 Prozent billiger. Am Strike, an dem nur noch ein winziger Bruchteil gespart wird, ist der Put wie ein billiges Lotterielos bepreist, und genau den will man.
+- Der Käufer einer fast wertlosen Option hält sie weiter wie ein Lotterielos. Einmal in seltenen Fällen gewinnt dieses Los. Der Schreiber hat nach einem Verlust von 80 Prozent des Optionswerts in diesem Trade nichts mehr zu suchen.
+- Ein nackter Verkäufer kann es sich nicht leisten, sitzen zu bleiben und zu hoffen, wenn die Aktie gegen ihn läuft.
+- Läuft ein Trade gegen einen Anfänger, hält er und hofft auf die Umkehr. Dafür gibt es keinen logischen Grund, nur Wunschdenken. Hartnäckiges Halten vertieft die Wunde, bis der ursprüngliche Verlust neben dem späteren Drawdown wie ein Schnäppchen wirkt.
+- Shapiro: Im Moment des Kaufs wird das kritische Urteil schwächer, und Hoffnung übernimmt den Entscheidungsprozess. Vom Verlierer nicht zu lassen, erhält den Traum. Träumen im Markt ist ein Luxus, den man sich nicht leisten kann.
+- Kahneman: Wer sehr schlechte Optionen vor sich hat, nimmt verzweifelte Wetten an und akzeptiert eine hohe Wahrscheinlichkeit, die Lage zu verschlimmern, für eine kleine Hoffnung, einen großen Verlust zu vermeiden.
+- Wer die Risikoregeln befolgt, geht aus dem Schaden heraus, statt zu warten und für die Umkehr zu beten. Der Satz, diesmal sei es anders, und das Gewähren von etwas mehr Raum sind die Verführung, die Stop-Regel zu brechen.
+- Einem verlierenden Trade mehr Raum zu geben, ist reines Wunschdenken und gehört nicht in das Werkzeug eines ernsthaften Traders.
+- Nach einer Eröffnungslücke unter dem Stop kann ein Rückprall eine falsche Hoffnung auf die Umkehr wecken. Die Position muss vor dem Schluss draußen sein, weil am nächsten Tag wahrscheinlich weitere Verkäufer kommen.
+- Die Versuchung, den Stop zu senken, entsteht gerade dann, wenn der Boden hübsch aussieht und eine bullische Divergenz eine starke Rallye zu tragen scheint. Diese dritte, ungeplante Wahl ist verboten.
 
 ## Funktionsweise
 
@@ -69,6 +96,7 @@ aktualisiert: 2026-12-13
 - Im kalten Zustand ist klar, dass nach einer Gewinnwarnung verkauft werden sollte, weil solche schlechten Nachrichten selten allein kommen. Im Moment der Mitteilung werden stattdessen Ausreden gesucht, warum die Aktie in Ordnung sein wird, bis hin zu der Behauptung, im nächsten Quartal werde alles wieder gut.
 - Internet Capital Group wurde Ende 1999 mit 46 Milliarden Dollar bewertet, als lieferten 47 Setzlinge bei etwa 350 Millionen Dollar Einsatz im Schnitt mehr als das Hundertfache; die meisten Anleger erzielen eine Hundertfach-Rendite nicht einmal im Leben, und die Aktie stand wenige Jahre später bei 25 Cent.
 - Wright Aeronautical stand 1928 bei 280 Dollar, und der Kurs war großteils die Kapitalisierung völlig vermuteter Aussichten; der innere Wert lag weit unter der Notierung.
+- Ein demoralisierter Trader kauft für 3.000 Dollar ein als unfehlbar beworbenes, backgetestetes System und danach ein weiteres Handbuch, das Gewinnen durch Betrachten von Mond, Sternen oder Uranus verspricht.
 
 ## Unterschiedliche Quellenpositionen
 

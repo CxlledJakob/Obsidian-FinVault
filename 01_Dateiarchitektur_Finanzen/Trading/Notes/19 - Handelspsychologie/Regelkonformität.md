@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Regelkonformität
@@ -96,6 +96,26 @@ aktualisiert: 2026-12-13
 - Bei einem Disziplinbruch identifiziert er den Kontext, handelt dagegen, prüft danach, ob die Maßnahme den gewünschten Effekt hatte, und ändert sie, wenn nicht.
 - Die Handelsregeln schreibt er auf und führt sie konsistent aus.
 - Kommt ein Verlust daher, dass der Plan nicht zu den aktuellen Marktbedingungen passt, ist das von einem Disziplinbruch zu trennen; nur im zweiten Fall ist die Konformität das Problem.
+- Nach einer kurzen Gewinnserie fühlen sich die meisten Amateure wie Genies, weichen von ihren Regeln ab und beschädigen das Konto; die meisten geben die großen Gewinne prompt zurück.
+- Trading soll so objektiv wie möglich sein, und die Money-Management-Regeln sind einzuhalten.
+- Trades müssen auf klar definierten Regeln beruhen.
+- Ein Rat lautet, während der Handelszeit keine Entscheidungen zu treffen, einen Trade zu planen und den Plan zu handeln; ein entgegengesetzter Rat lautet, ohne vorgefasste Meinung einzutreten und die Pläne zu ändern, wenn der Markt sich ändert.
+- Das Kennzeichen des erfolgreichen Traders ist die Fähigkeit, Eigenkapital anzusammeln, statt die Gewinne durch Regelbrüche wieder abzugeben.
+- Geschäftsrisiken nimmt ein Trader immer, einen Verlust größer als das vorher festgelegte Risiko nie.
+- Mehr als zwei Prozent des Eigenkapitals auf einen Trade zu riskieren, ist zu meiden wie ein trockener Alkoholiker die Bars.
+- Auch nur ein Dollar über diesem Geschäftsrisiko, einschließlich Kommissionen und Slippage, heißt, dass man ein Verlierer ist.
+- Innerhalb des Risikos auszusteigen kennt kein Feilschen, kein Warten auf den nächsten Tick und kein Hoffen auf eine Wende.
+- Der Trader ist das schwächste Glied in jedem Handelssystem; ein Meeting der Anonymen Alkoholiker oder eine eigene Methode soll Impulstrades abschneiden.
+- Gewinner denken, fühlen und handeln anders als Verlierer; wer professionell werden will, muss Illusionen abstreifen und die alten Weisen des Denkens und Handelns ändern.
+- Jeden Morgen sich als Verlierer erinnern, der dem Konto schweren Schaden zufügen kann, hält die ersten Grundsätze im Blick, auch nach einem Gewinntag.
+- Solange man sich Verlierer nennt, bleibt der Blick auf der Vermeidung von Verlusten; wer meint, die Gefahr hinter sich zu haben, fängt wieder an, über die Linie zu gehen.
+- Verluste nach einer objektiven äußeren Regel kappen, nicht nach Gefühl: eine erfolgreiche Traderin schnitt Verluste sehr schnell, sobald der Markt gegen sie lief.
+- Die meisten folgen dem eigenen Plan nicht, weil sie von Gefühlen und Handlungen der Menge mitgerissen werden. Viele weichen ab und verlieren Geld.
+- Trader scheitern, wenn sie ohne Plan handeln oder vom Plan abweichen.
+- Pläne stammen von denkenden Einzelnen. Impulsive Trades stammen von Gruppenmitgliedern.
+- System und Geldmanagementregeln werden aufgeschrieben und befolgt. Sie sind die rationalen Entscheidungen vor dem Einstieg.
+- Bei offener Position darf der Plan nicht geändert werden.
+- Wer sich an einem klaren Tag an Tradingplan und Geldmanagementregeln bindet, sichert das Überleben als Trader, auch wenn der Markt später lockt.
 
 ## Funktionsweise
 
@@ -120,6 +140,16 @@ aktualisiert: 2026-12-13
 - Nie einsteigen, ohne Stop-Loss und Gewinnziel gemessen zu haben und ein Verhältnis von Belohnung zu Risiko von 2:1 oder besser. Das bremst den späten Einstieg in eine laufende Bewegung.
 - Nur kaufen, wenn der Markt über eine Spanne X gefallen ist, funktioniert im breiten Aktienmarkt im Durchschnitt überraschend gut.
 - Checklisten-Zeugnisse der Regeltreue können Positionsgröße, Verlustgrenzen je Trade, Tag und Woche, Aufstocken, das Stoppen oder Begrenzen von Größe und Risiko, das Erhöhen von Größe und Risiko, Ein- und Ausstieg, die Vorbereitung von Tag und Woche und die Diversifikation tracken. Nicht alle gelten für jeden. Die Regeln des besten eigenen Handels werden die Zeugnisse für die tägliche oder wöchentliche Selbsteinschätzung.
+- Das Impulse-System ist ein Zensursystem. Es schreibt vor, was nicht erlaubt ist, und wird nicht als Automat benutzt, der Grün kauft und Rot shortet.
+- Ist der Wochen- oder der Tagesbalken rot, ist Kaufen verboten. Ist einer von beiden grün, ist Shorten verboten.
+- Bei Grün sind Shorten verboten und Kaufen oder Abseitsstehen erlaubt. Bei Rot ist Kaufen verboten und Shorten oder Abseitsstehen erlaubt. Bei Blau ist nichts verboten.
+- Der Backtest des automatischen Kaufs von Grün und Shorts von Rot wurde verworfen, weil Trading-Ranges das System zwischen Grün und Rot zersägten.
+- Die rote Linie zwischen Geschäftsrisiko und gefährlichem Verlust ist der Kapitalbruchteil je Trade. Wer sie überschreitet, setzt das Konto einem gefährlichen Verlust aus.
+- Die 2-Prozent-Grenze wird nicht angehoben, nur weil ein Trade sich besonders sicher anfühlt.
+- Das Eiserne Dreieck setzt die maximale Stückzahl. Weniger handeln ist erlaubt, mehr nicht.
+- Anfänger mit kleinen Konten finden 2 Prozent oft zu niedrig. Profis finden 2 Prozent oft zu hoch und riskieren weniger. Liegen Amateure und Profis auf entgegengesetzten Seiten, gilt die Seite der Profis.
+- Risikoregeln gelten nur, wenn Stops wirklich liegen. Handel ohne Stops und zu große Positionen sind die zwei schnellen Wege, das Konto zu ruinieren.
+- Wer anderen ein System erklärt und dafür Kapital genommen hat, darf nicht davon abweichen. Der Manager nannte diese Bindung den Grund, beim System zu bleiben.
 
 ## Risiken und Grenzen
 

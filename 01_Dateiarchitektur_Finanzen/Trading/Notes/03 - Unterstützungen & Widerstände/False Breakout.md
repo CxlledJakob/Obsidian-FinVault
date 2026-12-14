@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # False Breakout
@@ -58,6 +58,20 @@ aktualisiert: 2026-12-13
 - Erfolgreiche Trades in choppy Phasen nutzen unter anderem Fehlausbrüche, liegen nahe den Rändern der Range und werden kürzer gehalten.
 - Dieselben Phasen nutzen auch echte Ausbrüche und die Rückkehr in die Range.
 - Verlusttrades liegen in der Mitte der Range, werden länger gehalten und drehen, bevor ferne Ziele erreicht sind.
+- Die meisten Ausbrüche aus Trading Ranges sind Fehlausbrüche. Sie saugen Trendfolger ein, kurz bevor der Preis in die Range zurückkehrt, schaden Amateuren und werden von Profis genutzt.
+- Amateure folgen Ausbrüchen. Profis handeln dagegen.
+- Ein Fehlausbruch verbringt ein oder zwei Tage jenseits der Linie und kehrt dann zurück. Danach tendiert der Preis in die Gegenrichtung.
+- Ein echter Ausbruch nach oben soll nicht in die Range zurücklaufen.
+- Falsche Ausbrüche haben leichtes Volumen. Echte haben schweres Volumen und Indikatoren, die neue Extreme in Trendrichtung erreichen. Falsche sind oft an Divergenzen von Preis und Indikator erkennbar.
+- Amateure kaufen Aufwärtsausbrüche und shorten Abwärtsausbrüche, weil sie von einem großen neuen Trend Reichtum erwarten.
+- Profis handeln gegen Abweichungen und für die Rückkehr zur Normalität. Sie wissen, dass die meisten Ausbrüche Erschöpfungsbewegungen sind, die bald abgebrochen werden, und faden sie: Short, sobald ein Aufwärtsausbruch stockt, Kauf, wenn ein Abwärtsausbruch in die Range zurückkehrt.
+- Ausbrüche können spektakuläre Gewinne bringen, wenn ein großer neuer Trend aus einem Kanal herausläuft. Auf Dauer zahlt es sich aus, mit den Profis zu handeln, weil die meisten Ausbrüche scheitern und von Umkehren gefolgt werden.
+- Eine strenge Regel verbietet den Kauf über der oberen Kanallinie und den Short unter der unteren Kanallinie. Ein durchstartender Trend kann verpasst werden, die Sicherheit steigt stark.
+- Im Erdgas-Spotmarkt half ein falscher Abwärtsausbruch nahe 2 Dollar 2012, eine Kaufgelegenheit zu identifizieren.
+- Das Hauptsystem heißt falscher Bruch mit Divergenz und deckt die bullische wie die bärische Richtung. Die Abkürzung im Journal ist 01 FB + BD.
+- Ein Setup wird nur gehandelt, wenn es in eines der drei Systeme passt. Ein Bruch, der diese Form nicht erfüllt, ist kein Trade, auch wenn die Idee groß klingt.
+- Der Referenzchart am Schreibtisch ist ein falscher Abwärtsbruch, der über das Bruchniveau zurückschließt, während das MACD-Histogramm divergiert. Gesucht werden Werte, die Boden A und Top B fertig haben und in einen möglichen Boden C laufen.
+- Gegen das Extrem zu handeln, also stark geschlagene Aktien zu kaufen oder ins Stocken geratene wilde Rallyes zu shorten, ist die seltene dritte Strategie und nicht der gewöhnliche falsche Bruch.
 
 ## Funktionsweise
 
@@ -100,6 +114,12 @@ aktualisiert: 2026-12-13
 - Der spätere Test einer schon gültig gebrochenen Decke auf niedrigem Volumen ist kein False Breakout, sondern der normale Rücktest eines echten Bruchs.
 - Es gibt keine feste Tickzahl für den klaren Abstand. Sie hängt von Urteil, Erfahrung und dem Preisverhalten des Instruments ab.
 - Die mentale Probe umfasst Fehlausbrüche ebenso wie Ausbrüche, mit bescheidenen Kurszielen und mit ruhiger Vorsicht nahe der Mitte der Range.
+- Kehrt ein Preisbar nach einem falschen Ausbruch nach oben in die Stauzone zurück, ist das ein Short-Signal. Der Schutzstop liegt nahe dem Hoch des Fehlausbruchs.
+- Profis faden, sobald der Aufwärtsausbruch keine neuen Hochs mehr erreicht, mit engem Stop am letzten Extrem. Das Chance-Risiko-Verhältnis erlaubt, in der Hälfte der Fälle falsch zu liegen und trotzdem vorn zu liegen.
+- Ein tieferer Stop kann manche Fehlausbrüche überstehen. Nic's Stop liegt nicht am extremsten Hoch oder Tief, sondern am zweitextremsten, damit der Ausstieg vor dem Klumpen der offensichtlichen Stops erfolgt.
+- Im Trade Apgar der Strategie „false breakout with a divergence“ erhält der False Breakout null Punkte, wenn keiner vorliegt, einen Punkt, wenn er schon geschehen ist, und zwei Punkte, wenn er kurz davor ist.
+- Das Long-Tradebill trägt als Strategieerinnerung ein Miniaturbild einer bullischen Divergenz mit False Breakout. Das Short-Apgar nutzt die Strategie „divergence with a false breakout“ und ist das Spiegelbild der Kaufversion.
+- Dieses Trade Apgar ist für genau dieses eine System gebaut. Jedes andere System braucht einen anderen Test.
 
 ## Risiken und Grenzen
 
@@ -120,6 +140,9 @@ aktualisiert: 2026-12-13
 - Im Kaffee-Future wirkte die Erholung aus dem Wasserfall verdächtig, weil kaum Kauf- oder Stopping-Volumen zu sehen war.
 - Vorgespult lagen die Bodenvolumen über dem Durchschnitt, verzerrt durch den extremen Anstieg.
 - Der Kontrakt verkaufte am folgenden Tag und stieg in der gezeigten Session nicht mehr.
+- Der Euro gappte über den Widerstand, löste Stops aus und schüttelte schwache Shorts heraus. Dort begann der Abwärtstrend. Einen zweiten Rücksetzer gab es in diesem Markt nicht.
+- VRSN schloss am Tag a über dem Widerstand, während das MACD-Histogramm nicht über null kam. Am Tag b öffnete die Aktie wieder unter der Linie. Das war ein falscher Aufwärtsbruch, von manchen Upthrust genannt. Als das Histogramm nach unten tickte, war das Muster komplett, und der Short wurde sofort eröffnet.
+- ISRG: falscher Aufwärtsbruch mit bärischer Divergenz. Hoch C bei 447,75 Dollar überstieg das vorherige Hoch von 447,50 Dollar um 25 Cent. Das Impulse-System wechselte von Grün auf Blau und erlaubte den Short.
 
 ## Unterschiedliche Quellenpositionen
 

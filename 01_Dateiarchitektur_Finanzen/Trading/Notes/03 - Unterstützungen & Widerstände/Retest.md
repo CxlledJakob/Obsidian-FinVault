@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-14
 ---
 
 # Retest
@@ -38,6 +38,19 @@ aktualisiert: 2026-10-30
 - Ein Dreifachboden testet die Unterstützung, und der Kurs prallt jedes Mal ab.
 - Das aufsteigende Dreieck testet immer wieder dieselbe Decke, während die Tiefs steigen.
 - In der Stauung werden an Decke und Boden wiederholt Pivots gesetzt. Sie liegen nicht auf einer Linie, weil der Markt nicht linear ist.
+- Im Aufwärtstrend wollen schmerzende Bären Shorts decken und bedauernde Bullen nachkaufen, wenn der Preis zum Ausbruchspunkt zurückkommt. Diese zweite Chance erzeugt Unterstützung bei den Reaktionen.
+- Im Abwärtstrend warten schmerzende Bullen auf eine Rallye, um glatt zu werden, und Bären auf eine zweite Short-Chance. Das erzeugt Widerstand über dem Markt.
+- Ein Rücksetzer an die Unterstützung nach einem falschen Abwärtsausbruch kommt nicht immer. Wenn er kommt, ist er ein Einstieg in den neuen Trend.
+- Vier Gruppen drängen sich an den Wartezonen für Rücksetzer: aufstockende Longs, Shorts auf dem Weg zur Glattstellung, bisherige Nicht-Käufer und zu früh Verkaufte. Ein tiefer Rücksetzer kann die Umkehr einleiten statt die Fortsetzung.
+- Erreicht das MACD-Histogramm in einer Rally ein neues Hoch, wird erwartet, dass die nächste Rally das vorherige Hoch erneut testet oder übertrifft.
+- Fällt das MACD-Histogramm in einem Abwärtstrend auf ein neues Tief, testen die Preise ihr letztes Tief wahrscheinlich erneut oder unterschreiten es.
+- Ein Rekordtief des MACD-Histogramms zeigt, dass das zugehörige Kurstief wahrscheinlich erneut getestet oder unterschritten wird.
+- Ein Histogrammhoch über dem vorherigen Gipfel zeigt, dass der Kursgipfel wahrscheinlich erneut getestet oder übertroffen wird.
+- Steigen die Preise auf einen neuen Gipfel und das Volumen auf ein neues Hoch, werden die Preise diesen Gipfel wahrscheinlich erneut testen oder übertreffen.
+- Fällt der Markt auf ein neues Tief und das Volumen auf ein neues Hoch, wird dieser Boden wahrscheinlich erneut getestet oder unterschritten.
+- Ein Climax-Boden mit sehr hohem Volumen wird fast immer bei niedrigem Volumen erneut getestet und bietet eine ausgezeichnete Kaufgelegenheit.
+- Fällt die 2-Tage-EMA des Force Index auf ihr tiefstes Tief seit einem Monat, sind die Bären stark, und die Preise fallen wahrscheinlich noch tiefer. Steigt sie auf den höchsten Stand seit einem Monat, sind die Bullen stark, und die Preise steigen wahrscheinlich noch höher.
+- Ein neuer Gipfel der 13-Tage-EMA des Force Index zeigt sehr starke Bullen und eine wahrscheinlich weiterlaufende Rally. Ein neues Tief zeigt, dass der Abwärtstrend wahrscheinlich weiterläuft.
 
 ## Funktionsweise
 
@@ -80,6 +93,8 @@ aktualisiert: 2026-10-30
 - EUR/CHF zeigte auf dem Stundenchart den wiederholten Test der Unterstützung im Dreifachboden.
 - Im GBP/USD auf 15 Minuten folgte auf das erste Pivot-Hoch eine ganze Serie weiterer Pivots an Decke und Boden, etwa 70 Kerzen lang.
 - Auf der Stunde setzte jede Rally in der Stauung ein weiteres Pivot-Hoch und definierte so die Decke.
+- Nach dem Bruch über 1.000 Dollar je Unze machte Gold zwei Versuche, auf das alte Widerstandsniveau zurückzufallen, und erreichte es nicht. Das zeigte schwache Bären.
+- Bei Eldorado Gold kam eine Woche nach dem falschen Abwärtsausbruch ein Rücksetzer an die Unterstützung. Beim Euro folgte auf den falschen Ausbruch über den Widerstand kein zweiter Rücksetzer.
 
 ## Unterschiedliche Quellenpositionen
 

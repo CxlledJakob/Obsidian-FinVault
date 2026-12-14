@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Saisonale Zyklen
@@ -116,6 +116,14 @@ aktualisiert: 2026-12-13
 - Die Regel von Yale Hirsch, dass der Januar des S&P das ganze Jahr anzeigt, ist im Grund zutreffend und stimmt die meiste Zeit.
 - Von 1897 bis 1986 brachten die vier Tage vor der dritten Handelssitzung eines neuen Monats bei Aktien höhere Renditen als der durchschnittliche Handelstag.
 - Diese Monatswendung erlaubt den Kauf am letzten Handelstag und die Glattstellung am dritten Tag des Monats, verlangt vorher einen Blick auf die kurzfristigen Oszillatoren und gilt als ein Indikator im Weight-of-the-Evidence-Ansatz.
+- Die meisten Rohstoffe schwanken mit den Jahreszeiten.
+- Getreidepreise spitzen oft im Frühjahr und Sommer während Aussaat und Wachstum, wenn Trockenheit, Fluten und Schädlinge das Angebot bedrohen. Händler sagen, ein Farmer verliere seine Ernte dreimal, bevor er sie einbringe.
+- Ist die Ernte eingebracht und das Angebot bekannt, wird die Nachfrage zur treibenden Kraft. Nachfragegetriebene Märkte haben engere Kanäle, kleinere Gewinnziele und niedrigere Risiken.
+- Mit dem Wechsel der Saison müssen die Kanäle neu gezeichnet und die Taktik angepasst werden. Ein neuer Trader wundert sich, warum seine Werkzeuge nicht mehr arbeiten. Ein kluger Trader holt einen neuen Werkzeugsatz für die Saison hervor und legt den alten bis zum nächsten Jahr weg, wie er Sommer- und Winterreifen tauscht.
+- Frostperioden in den USA sind bullisch für Heizöl-Futures.
+- Orangensaft-Futures hatten früher wilde Anstiege in der Frostsaison Floridas und sind deutlich ruhiger geworden, weil die Orangenproduktion in Brasilien auf der Südhalbkugel zugenommen hat.
+- Saisonale Trades nutzen solche Schwünge. Die Zyklen sind selten identisch, deshalb werden saisonale Trades durch den Filter der technischen Analyse geschickt.
+- Trendfolger in Futures suchen angebotsgetriebene Märkte, Swing-Trader kommen in nachfragegetriebenen Märkten ebenso zurecht. In den kritischen Wachstums- und Erntemonaten agrarischer Waren gehört das Wetter zur Beobachtung.
 
 ## Funktionsweise
 

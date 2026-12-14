@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Überkonfidenz
@@ -371,6 +371,26 @@ aktualisiert: 2026-12-13
 - Die besten Trader und Portfoliomanager in den Firmen des Autors suchen Coaching, wenn sie gut laufen, nicht nur wenn sie verlieren.
 - Zielsetzung und Review dürfen Zuversicht und Motivation nicht beschädigen; vage oder ferne Ziele geben zu wenig Rückmeldung, zu schwere Ziele erzeugen Frustration, und ein Blick, der nur die Lücken betont, macht das Coaching bestrafend.
 - Niemand hält einen Prozess durch, der einen über die Zeit schlechter über sich selbst denken lässt.
+- Gewinn auf dem ersten und dem zweiten Trade kann die Täuschung hinterlassen, Geldverdienen an den Märkten sei leicht; Elder brauchte ein paar Jahre, um diese Vorstellung loszuwerden.
+- Einfach besser als der Durchschnitt zu sein genügt nicht; in einem Minussummenspiel muss man der Menge deutlich überlegen sein.
+- Als Gruppe sind Traderinnen disziplinierter und weniger arrogant als Männer, und der Anteil erfolgreicher Trader ist unter ihnen höher.
+- Die Propaganda, Trading sei ein Nullsummenspiel, verleitet dazu, Konten zu eröffnen; die Eröffnenden erkennen nicht, dass es ein Minussummenspiel ist, in dem die Branche Geld abzieht.
+- Ein Anfänger kann ein paarmal gewinnen und sich dann brillant und unbesiegbar fühlen; dann nimmt er wilde Risiken und erleidet schwere Verluste.
+- Die meisten Amateure fühlen sich nach einer kurzen Gewinnserie wie Genies und glauben, alle ihre Trades seien sichere Gewinner; dann weichen sie von den Regeln ab.
+- Verlierer glauben, sie hätten verloren, weil ihnen geheimes Wissen fehlt, und erfolgreiche Trader besäßen dieses Geheimnis.
+- Intelligente Menschen, die in ihrem Beruf Erfolg hatten, scheitern oft im Trading; was Gewinner von Verlierern trennt, ist nicht Intelligenz, nicht Geheimnisse und nicht Bildung.
+- Trading ist intellektuell ziemlich einfach; gute Trader sind gewitzt, wenige sind Intellektuelle, viele waren nie am College, und manche haben die Schule abgebrochen.
+- Im Ariely-Experiment hielten sich die Personen, die nur dank Spickzettel besser abgeschnitten hatten, für klug genug, um auch ohne Hilfe höhere Noten vorauszusagen, und diese falsche Vorhersage kostete sie Geld.
+- Wunschdenken ist stärker als Dollar; ein Profi kann sich keine Illusionen leisten und muss seine Fähigkeiten und Grenzen kennen.
+- Ein Bekannter hielt nach einem Tagesverlust von über 200 Millionen Dollar immer noch ein zu kleines Konto für die Ursache und nicht die eigene Risikoaufnahme.
+- Nach einer Reihe profitabler Trades meint ein Anfänger, er könne über Wasser laufen, nimmt wilde Risiken und sprengt das Konto.
+- Das bekannte Anfängerglück kommt aus der Vorsicht der ersten Versuche; nach ein paar Treffern meint der Anfänger, er sei so gut wie die Profis oder besser und könne davon leben, und steigt zu oft ein.
+- Ein optimistischer Freund hielt 90 bis 95 Prozent der Broker für ahnungslos in der Research und meinte, Unvorbereitete verschenkten ihr Geld; die Theorie war falsch, und leichtes Geld gibt es nicht, weil gefährliche Profis um dieselben Chancen kämpfen.
+- Die meisten halten sich für den Mittelpunkt der Welt und erwarten, der Markt sei gut oder böse zu ihnen; am völlig unpersönlichen Markt funktioniert das nicht.
+- Wer aufhört, sich als gefährdet zu sehen, verliert die Vorsicht, so wie ein trockener Alkoholiker wieder trinkt, wenn er meint, den Alkoholismus besiegt zu haben.
+- Deshalb jeden Morgen, auch nach einem Gewinntag, sagen, man sei ein Verlierer und könne dem Konto schweren finanziellen Schaden zufügen.
+- Profis befriedigen irrationale Ziele außerhalb des Marktes; Amateure agieren sie im Handel aus, und wenige werden zu Profis, die vom Trading leben können.
+- Gewinner denken, fühlen und handeln anders als Verlierer; die Illusionen müssen abgelegt und die Persönlichkeit verändert werden, wenn man professionell handeln will.
 
 ## Funktionsweise
 

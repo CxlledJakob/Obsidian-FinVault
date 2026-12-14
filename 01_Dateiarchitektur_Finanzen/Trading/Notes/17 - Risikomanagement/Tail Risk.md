@@ -370,6 +370,12 @@ aktualisiert: 2026-12-14
 - Die Präferenz für gehebelte Niedrig-Beta-Aktien beruht auf der Annahme gaußscher Renditeverteilungen.
 - Die tatsächlichen Renditeverteilungen haben dicke Ränder. Deshalb ist zu viel Hebel auf gewöhnlich niedrig-beta Aktien mit Vorsicht zu verwenden.
 - Eine Kette immer besserer Quoten auf dasselbe Ereignis kann den eingesetzten Kelly-Anteil beliebig nahe an das ganze Kapital schieben. Fractional Kelly mit einem Faktor c unter 1 umgeht das voraussichtlich.
+- Nacktes Schreiben verbindet begrenzte Belohnung mit unbegrenztem Risiko. Eine weit aus dem Geld liegende Option mit kurzer Zeit bis zum Verfall verfällt sehr wahrscheinlich wertlos. Es bleiben Techniken, die Wirkung einer seltenen adversen Bewegung zu verringern.
+- Ein seltener Schlag ist die Übernahme, die am nächsten Morgen 50 Dollar höher eröffnet, oder der Crash am Tag nach dem Schreiben eines Puts.
+- Das Risiko eines katastrophalen Ereignisses wächst, je länger gehandelt wird. Zehn Prozent jedes Schreibgewinns werden als Reserve gegen diesen Schlag beiseitegelegt.
+- Ein Gold-Rücksetzer von 50 Dollar je Unze kann ein Konto mit vielen Futures auslöschen, obwohl die Prognose von 1.500 auf 1.575 Dollar danach eintritt.
+- Ein sehr billiger, weit aus dem Geld liegender Put verfällt wahrscheinlich wertlos, trägt keinen Stop, und die ganze Prämie kann verpuffen. Der Einsatz rechnet mit einem zehnfachen Gewinn oder besser, damit eine große Umkehr eine Serie von Verlusten ausgleicht und profitabel zurücklässt.
+- ASIC hält den CFD-Handel für riskanter als Wetten auf Pferde oder in Kasinos.
 
 ## Beispiele
 

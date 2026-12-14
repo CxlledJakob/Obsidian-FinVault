@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-14
 ---
 
 # Beschleunigung
@@ -36,6 +36,10 @@ aktualisiert: 2026-11-29
 - Für US-Aktien von 1962 bis 2011 wird die Krümmung der Preistrajektorie durch eine lineare Regression der Tagesrenditen auf das Quadrat der Zeit bestimmt. Ein positiver Koeffizient ist konvex, ein negativer konkav.
 - Bruttowenditen und Drei-Faktoren-Alphas konvexer, nach oben beschleunigender positiver Momentum-Aktien lagen signifikant über denen von Aktien mit konkavem positivem Momentum. Positive Momentum-Aktien mit konkaver Trajektorie zu ignorieren ist der Schlüssel zu höheren Momentum-Renditen.
 - Docherty und Hurst (2014), australische Aktien 1992 bis 2011, nennen die Steigung der jüngeren Performance relativ zur geometrischen Zwölfmonats-Durchschnittsrendite Trend Salience. Die Doppelsortierung mit traditionellem Momentum schlug traditionelles Momentum signifikant.
+- An einem grünen Balken des Impulse-Systems haben die Bullen das Kommando, und der Aufwärtstrend beschleunigt.
+- Schneller EMA und MACD-Histogramm bleiben oft nur wenige Balken im Gleichklang, und genau dann läuft der Markt schnell: der Impuls ist an.
+- Steigt der letzte Balken des MACD-Histogramms gegenüber dem vorigen, wie die Höhe der Buchstaben m bis M, oder ist er weniger tief, wie y bis v, steigt die Steigung und die Kraft drückt nach oben.
+- Die Trägheit jedes Handelsvehikels misst die Steigung seines schnellen EMA; die Kraft jedes Trends misst die Steigung des MACD-Histogramms.
 
 ## Funktionsweise
 

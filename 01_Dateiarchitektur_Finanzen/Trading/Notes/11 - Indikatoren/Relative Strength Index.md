@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Relative Strength Index
@@ -22,6 +22,8 @@ aktualisiert: 2026-12-13
 - Nach Einsetzen und Vereinfachen ist der RSI der prozentuale Anteil der Summe der Aufwärts-Schlusskursdifferenzen an der Summe aller Schlusskursdifferenzen der Beobachtungsperiode: RSI = 100 · CU / (CU + CD).
 - Wilders ursprünglicher RSI ist RSI = 100 − 100 / (1 + RS), mit RS = Durchschnitt der Closes Up über 14 Tage geteilt durch Durchschnitt der Closes Down über 14 Tage.
 - Der RSI ist nicht mit der vergleichenden Relative Strength zu verwechseln.
+- Der Relative Strength Index ist ein Oszillator von J. Welles Wilder, Jr. Er misst die Stärke eines Handelsvehikels über die Änderungen seiner Schlusskurse und ist ein führender oder gleichlaufender Indikator, nie ein nachlaufender.
+- Der RSI schwankt zwischen 0 und 100. Die Beobachtungsperiode ist die vom Trader gewählte Zahl von Tagen.
 
 ## Kernaussagen
 
@@ -70,6 +72,11 @@ aktualisiert: 2026-12-13
 - Der SwamiCharts RSI berechnet mehrere RSIs über Lookbacks von 5 bis 48 und stellt sie als Heatmap dar; der Bereich schließt laut Code die Hälfte der kürzesten interessierenden Periode ein.
 - Der SwamiCharts RSI wird auf der Ausgabe des Roofing-Filters statt auf den Schlusskursen berechnet, um spektrale Dilatation zu beseitigen, und anschließend mit einem 10-Bar-SuperSmoother geglättet und auf 0 bis 1 begrenzt.
 - ClosesUp summiert über den Lookback die positiven, ClosesDn die negativen Änderungen des gefilterten Werts; das Verhältnis ist ClosesUp / (ClosesUp + ClosesDn).
+- Erreicht der RSI einen Gipfel und dreht nach unten, identifiziert er ein Hoch; fällt er und dreht dann nach oben, identifiziert er einen Boden.
+- Das Muster der RSI-Gipfel und -Täler ändert sich nicht mit der Breite des Zeitfensters. Die Signale werden bei kürzerem RSI sichtbarer, etwa 7 oder 9 Tage.
+- Der RSI nutzt ausschließlich Schlusskurse und ist weniger verrauscht als der Stochastic.
+- Der Schluss ist der wichtigste Konsens des Tages, weil die Abrechnung der Konten davon abhängt. In den Futures wird am Ende jedes Handelstags Geld von Verlierern zu Gewinnern gebucht. Der RSI zeigt, ob Bullen oder Bären zur Abrechnungszeit stärker sind.
+- Überkaufte und überverkaufte RSI-Niveaus unterscheiden sich von Markt zu Markt und sogar von Jahr zu Jahr im selben Markt. Es gibt keine magischen Stände für alle Hochs und Tiefs. Dieselben Stände bedeuten zu verschiedenen Marktzeiten Verschiedenes, wie dieselbe Temperatur im Sommer und im Winter.
 
 ## Voraussetzungen
 
@@ -99,6 +106,15 @@ aktualisiert: 2026-12-13
 - Ist die Beobachtungsperiode der halbe dominante Zyklus, entspricht bei einer reinen Sinuswelle die Summe der Aufwärtsschlüsse vom Tal bis zum Gipfel genau der Gesamtsumme, sodass der RSI 100 beträgt; in der folgenden Halbperiode gibt es keine Aufwärtsschlüsse und der RSI ist null.
 - Der adaptive RSI hat Referenzlinien bei 30 und 70 Prozent; sie lassen sich leicht auf 20/80 Prozent oder andere passende Werte ändern.
 - Der RSI ist über die halbe Periode des gemessenen dominanten Zyklus optimiert, um volle Ausschläge ohne Übersättigung zu erreichen.
+- Referenzlinien schneiden die höchsten Gipfel und tiefsten Täler des RSI. Sie werden oft bei 30 Prozent und 70 Prozent gezogen. Manche Trader nutzen 40 Prozent und 80 Prozent in Bullenmärkten oder 20 Prozent und 60 Prozent in Bärenmärkten.
+- Nach der 5-Prozent-Regel wird jede Linie so gelegt, dass der RSI in den letzten 4 bis 6 Monaten weniger als 5 Prozent seiner Zeit jenseits der Linie verbracht hat. Die Linien werden alle drei Monate angepasst.
+- Der RSI gibt drei Signalarten, in der Rangfolge: Divergenzen, Chartmuster und das Niveau des RSI.
+- Der RSI bricht Unterstützung oder Widerstand oft einige Tage vor den Preisen und deutet damit Trendwechsel an. RSI-Trendlinien brechen gewöhnlich ein oder zwei Tage vor der Preis-Trendwende.
+- Bricht der RSI über seine Abwärtstrendlinie, liegt eine Kauforder über dem letzten Kursgipfel, um den Aufwärtsausbruch zu fangen. Bricht er unter seine Aufwärtstrendlinie, liegt eine Short-Order unter dem letzten Kurstief.
+- Steigt der RSI über die obere Referenzlinie, sind die Bullen stark, der Markt aber überkauft und in der Verkaufszone. Fällt er unter die untere Referenzlinie, sind die Bären stark, der Markt aber überverkauft und in der Kaufzone.
+- Gekauft wird, wenn der RSI unter seine untere Referenzlinie fällt und dann wieder darüber steigt. Geshortet wird, wenn er über seine obere Referenzlinie steigt und dann darunter kreuzt.
+- Signale des täglichen RSI werden mit dem Wochentrend gefiltert: gekauft wird nur bei Aufwärtstrend der Woche, geshortet nur bei Abwärtstrend der Woche.
+- RSI-Signale erscheinen früher als die des Stochastic. Beide arbeiten gut in Trading Ranges und geben verfrühte, gefährliche Signale, sobald die Preise zu trenden beginnen. Schutzstops sind nötig, weil der letzte Trade einer Range beim neuen Trend leicht einen Verlust erzeugt.
 
 ## Risiken und Grenzen
 

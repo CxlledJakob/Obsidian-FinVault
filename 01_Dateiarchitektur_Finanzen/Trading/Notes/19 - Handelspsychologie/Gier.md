@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Gier
@@ -126,6 +126,46 @@ aktualisiert: 2026-12-13
 - Hohe Gebühren treiben die Manager zu Strategien nach dem Muster schnell reich werden. Je mehr sie verdienen, desto mehr Geld ziehen sie an, und den Anlegern ist die Zusage unhaltbar hoher Renditen verkauft worden.
 - Daraus folgt ein Kreislauf: die Anleger verschieben ihr Geld rasch von Fonds zu Fonds, und die Manager versuchen jeden Monat den großen Schlag.
 - Institutioneller Appetit richtete sich auf Hedgefonds und auf Gebühren von 2 und 20.
+- Die meisten Käufer automatischer Handelssysteme sind von Gier, Faulheit und mathematischem Analphabetentum getrieben und geben Tausende Dollar dafür aus, dass ein paar Seiten Code einen endlosen Geldstrom erzeugen.
+- Märkte lösen große Gierschübe aus und noch größere Wellen der Angst, das Erlangte zu verlieren; diese Gefühle trüben die Wahrnehmung der Wirklichkeit.
+- Nach einer kurzen Gewinnserie glauben Amateure, alle ihre Trades seien sichere Gewinner, weichen von den Regeln ab und geben die großen Gewinne prompt an den Markt zurück.
+- Gewinne geben Tradern ein emotionales Hoch und ein Gefühl von Macht; sie legen leichtsinnige Trades auf, um dieses Hoch wiederzuholen, und geben die Gewinne zurück.
+- Trading lockt mit der Chance, in Eile viel Geld zu machen; das Ziel eines guten Traders ist dagegen, gut zu handeln, und das Geld folgt fast nebenbei.
+- Trader suchen einen Edge und zahlen hoch dafür; kein Preis scheint zu hoch, wenn er eine Geldpipeline anzapfen soll.
+- Nur Unwissende oder Gierige zahlen einem Guru in der Erwartung, mehr zurückzubekommen, als sie eingesetzt haben.
+- Wer des Nervenkitzels wegen handelt, nimmt Trades mit schlechten Odds und unnötige Risiken; ein neurotischer Spieler verliert, weil er das Machtgefühl des Gewinnens wiederherstellen will statt einem Langfristplan zu folgen.
+- An der Wall Street heißt es: Bullen verdienen Geld, Bären verdienen Geld, aber Schweine werden geschlachtet.
+- Schweine sind gierig: manche nehmen Positionen, die für ihr Konto zu groß sind, und werden von einer kleinen Gegenbewegung geschlachtet.
+- Andere Schweine bleiben zu lange in der Position und warten weiter auf Gewinne, auch nachdem der Trend sich umgekehrt hat.
+- Gewinne geben ein Hoch und ein Machtgefühl; der Versuch, dieses Hoch mit leichtsinnigen Trades wiederzuholen, gibt die Gewinne zurück.
+- Nach ein paar richtigen Treffern meinen gierige Amateure, sie seien so gut wie die Profis oder besser, steigen zu oft ein, auch ohne gute Gelegenheit, und eine kurze Verlustserie zerstört das Konto.
+- Die meisten Trader setzen hohe Gewinne an die erste Stelle und kennen die vorrangigen Ziele nicht: zuerst langfristiges Überleben, dann stetiges Kapitalwachstum.
+- Verlierer steigern die Risiken immer weiter, wie Trinker vom sozialen Trinken zur Trunkenheit, und überschreiten die Linie zwischen Geschäftsrisiko und Glücksspiel; viele wissen nicht, dass es diese Linie gibt.
+- Ein prominenter, inzwischen ausgespülter Handelsberater schrieb, die Lust am Handeln sei für ihn höher gewesen als Sex oder das Fliegen von Jets.
+- Irrationale Handelsmotive sind Glücksspiel und die Suche nach Aufregung. Die meisten Trader kennen diese Motive nicht.
+- Profis befriedigen irrationale Ziele außerhalb der Märkte. Amateure agieren sie im Markt aus.
+- Die Zahl der gekauften und verkauften Stücke ist in jedem Markt gleich, und in Futures ist die Zahl der Long- und Short-Positionen immer gleich. Preise bewegen sich durch die wechselnde Intensität von Gier und Angst, nicht durch ungleiche Stückzahlen.
+- Im Aufwärtstrend kaufen gierige Bullen hoch, weil sie noch höhere Preise erwarten. Die Rallye endet, wenn diese Begeisterung nachlässt.
+- Ist ein gemeinsamer Verkaufsanfall vorbei, vergisst die Menge die Angst, wird gierig und startet eine neue Kaufwelle.
+- Angst ist eine viel stärkere Emotion als Gier.
+- Wer gegen Institute bestehen will, muss die Gier ablegen. Das Ziel ist, gut zu handeln, nicht oft.
+- Wer handelt, beobachtet den eigenen Kopf und vermeidet das Abgleiten in Gier oder Angst.
+- Volumenspitzen im Aufwärtstrend werden von Gier getrieben, einer langsameren, heiteren Emotion. Nach der Spitze kann eine kurze Pause entstehen, danach setzt der Trend ziemlich wahrscheinlich wieder ein.
+- Nach oben zeigende Spitzen der 2-Tage-EMA des Force Index spiegeln übertriebenen Enthusiasmus und Gier, die ziemlich lange anhalten können.
+- Das Signal, nach einem Abwärts-Spike eine Rally zu erwarten, funktioniert in Aufwärtstrends schlecht: Märkte schnellen von Abwärts-Spikes zurück, nicht von Aufwärts-Spikes, weil Gier länger anhält als Furcht.
+- Die Tops des Indikators Aktien über dem 50-Tage-MA sind breit, weil Gier sie formt, eine fröhlichere und länger anhaltende Emotion. Die Böden sind schärfer, weil Angst sie formt, intensiver und kurzlebiger.
+- Das Urteil diskretionärer Trader rutscht unter Stress, wenn Gier sie erregt oder scharfe Bewegungen sie erschrecken.
+- Angst ist eine stärkere Emotion als Gier. Bullen suchen Schnäppchen und versuchen nicht zu viel zu zahlen. Ausgequetschte Bären mit unbegrenzten Verlusten zahlen jeden Preis, um zu decken.
+- Bullische Kommentare helfen, Abonnements zu verkaufen, bärische Kommentare schrecken Abonnenten ab. Anzeigen sprechen den bullischen Appetit an. Amateure für Leerverkäufe zu begeistern ist schwer.
+- Gier ist die beherrschende Emotion von Aufwärtstrends, ein frohes und anhaltendes Gefühl. Angst, die beherrschende Emotion von Abwärtstrends, ist schärfer und gewaltsamer. Preise fallen tendenziell doppelt so schnell, wie sie steigen.
+- Die Standardwerbung der Brokerhäuser verspricht Hebel, begrenztes Risiko in Höhe des Optionspreises und schnelles Geld, verschweigt aber, dass der Optionskäufer in drei Dingen recht haben muss: richtige Aktie, Ausmaß der Bewegung und Tempo.
+- Anfänger, Spieler und unterkapitalisierte Trader stellen die Mehrheit der Optionskäufer. Sie kaufen leere Hoffnungen, die Profis ihnen gern verkaufen, aus Eifer, schnell reich zu werden.
+- Nach den Hebelzahlen der Futures kaufen viele aus einem Gierschub mehrere Kontrakte. Wer 150.000 Dollar hat, hat Margin für 20 Goldkontrakte und malt sich aus, das Verdoppeln zwei- oder dreimal zu wiederholen und schnell Millionär zu werden.
+- Leichte Margins ziehen Adrenalin-Junkies an, die schnell verpuffen.
+- Die meisten Menschen ertragen es nicht, bei billigen weit aus dem Geld liegenden Puts drei-, vier- oder fünfmal hintereinander falsch zu liegen, selbst wenn das Spiel am Ende Geld bringen kann. Der Unterhaltungswert ist sehr niedrig, die Gelegenheiten sind selten.
+- Gier und Angst sind die stärksten Gefühle, die Trading auslöst; die Hauptschwierigkeit des Tradings kommt aus den Emotionen.
+- Neue Trader träumen, was die Gewinne kaufen werden, werfen die Vorsicht über Bord, kaufen so viele Aktien, wie sie sich leisten können, und verdoppeln auf Margin. In freudiger Erwartung schreiben sie keinen Tradeplan. Dreht der Trade gegen sie, schlägt die Emotion von Gier in Angst um.
+- Furcht ist dreimal stärker als Gier, nach einer Forschung, die Daniel Kahneman zitiert, ein mit dem Nobelpreis ausgezeichneter Verhaltensökonom.
 
 ## Funktionsweise
 
@@ -141,6 +181,7 @@ aktualisiert: 2026-12-13
 
 ## Regeln und Kriterien
 
+- Nicht gierig zu sein und kleiner zu handeln macht es leichter, die Position zu halten, solange die Umkehr Zeit braucht.
 
 ## Risiken und Grenzen
 
@@ -148,6 +189,8 @@ aktualisiert: 2026-12-13
 - Der Markt hört dann nicht auf, dagegen zu laufen. Man steigt mit einem großen Verlust aus oder wird vom Broker aus dem Markt genommen, wenn das Kapital für die Margin aufgebraucht ist.
 - Der Greenspan-Put, später Bernanke-Put, erzeugt einen Moral Hazard, der Spekulation ermutigt und Überbewertung verlängert; manche Manager sehen Fed-Eingriffe als Lizenz zur Spekulation.
 - Börsenfernsehen lässt aufwärts als die einzige vernünftige Richtung erscheinen und Verkaufen oder Abseitsstehen als fast unpatriotisch.
+- Ein Gewinn von fast 11 Prozent in drei Tagen darf nicht berauschen. Der Anfänger rechnet ihn auf die Wochen des Jahres hoch und wirft Geld in den Markt, obwohl solche Gewinne unvermeidlich von Verlusten durchsetzt sind.
+- Daytrading wirkt trügerisch leicht und zieht die impulsivsten und am stärksten zum Glücksspiel neigenden Menschen an, obwohl es die höchste Konzentration und Disziplin verlangt.
 
 ## Beispiele
 

@@ -76,6 +76,15 @@ aktualisiert: 2026-12-14
 - Stops sind dem Gap Risk ausgesetzt und können das Abwärtsrisiko trotzdem begrenzen.
 - Der Markt steigt und fällt nicht immer geordnet. Es gibt Tage, an denen die Eröffnungskurse vieler Aktien mehrere Punkte über oder unter dem Vortagsschluss liegen.
 - Bei einer solchen Gap-Eröffnung können Portfolio-Versicherer die Futures möglicherweise nicht so verkaufen oder zurückkaufen, wie es die Formel vorschreibt.
+- Wer nackte Calls auf eine Aktie verkauft, die zum Übernahmeziel wird und am nächsten Morgen 50 Dollar höher eröffnet, muss trotzdem liefern.
+- Ein geschriebener Put kann am nächsten Tag in einen Marktcrash laufen, ein geschriebener Call in eine plötzliche Übernahme.
+- Die meisten Futures haben Tageslimits, über die der Preis nicht hinaus darf. Sie sollen hysterische Bewegungen unterbrechen und Zeit zum Überdenken geben.
+- Eine Folge von Limit-Tagen ist sehr belastend, wenn ein verlierender Trader feststeckt, nicht herauskommt und sein Konto zerrieben wird.
+- Die Globalisierung der Futures-Märkte hat viele Notausgänge geschaffen, über die ein Trade anderswo glattgestellt werden kann. Ein vorsichtiger Trader sucht diese Ausgänge, bevor er sie braucht.
+- Schlechte Nachrichten nach Börsenschluss können die Aktie am nächsten Morgen tief unter dem Stop eröffnen. Die Vorbörsenkurse zeigen dann massiven Slippage. Das ist selten, kommt aber vor.
+- Neue und fortgeschrittene Trader nehmen den Verlust. Nur kalt disziplinierte Profis haben eine zusätzliche Option: den Stop ziehen und die Aktie als Daytrade behandeln, der zum ersten Tick des Morgens gekauft wurde.
+- Eröffnungslücken werden oft von Rückprallern gefolgt und geben beweglichen Tradern die Chance auf einen kleineren Verlust. Das geschieht nicht immer. Die Technik kann den Verlust vergrößern statt verkleinern. Die meisten Trader sollen sie nie benutzen.
+- Vor dem Schluss muss die Position draußen sein. Die beschädigte Aktie kann heute zurückprallen, morgen kommen wahrscheinlich weitere Verkäufer und drücken sie tiefer. Der Rückprall darf keine falsche Hoffnung auf eine Umkehr wecken.
 
 ## Beispiele
 

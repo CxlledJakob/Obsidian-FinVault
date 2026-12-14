@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Outcome Bias
@@ -71,6 +71,10 @@ aktualisiert: 2026-12-13
 - Man soll wissen, dass man mit Glück davongekommen ist, und nicht im Ruhm eines wunderbaren Trades baden, wenn die Regeln verletzt, auf einen schlechten Einstieg aufgestockt und ein Spike gegen den herrschenden Trend bis zur Spitze geritten wurde.
 - Es gibt Raum für Glück im Handel: rückblickend waren Trades nur Glück, um auf Break-even herauszukommen oder einen großen Zufallsgewinn zu machen.
 - Besser ein Fehler aus dem eigenen Urteil, aus dem man lernt, als ein glücklicher Trade, der auf den Tipps anderer beruht.
+- Der Markt verteilt Lohn und Strafe widersinnig unstet. Ein schlecht geplanter Trade kann Gewinn bringen, ein gut geplanter und sorgfältig ausgeführter Trade kann mit Verlust enden. Diese zufällige Verstärkung untergräbt die Disziplin und fördert schlampiges Handeln.
+- Die meisten beurteilen die Qualität eines Trades nach dem verdienten oder verlorenen Geld. Geld ist wichtig für die Equity-Kurve und ein schlechtes Maß für den einzelnen Trade. Die Qualität wird daran gemessen, was realistisch verfügbar war.
+- Bei ADSK lag der Gewinn nach Kommissionen unter 400 Dollar auf 200 Stück und wäre bei einer Benotung nach Geld leicht übersehen worden. 32 Prozent der Kanalhöhe machten denselben Trade zu einem A.
+- Ein perfektes Setup garantiert keine Gewinne. Garantien gibt es im Markt nicht. Ein A-Trade meint einen Aufbau mit stark positivem Erwartungswert, den man schon gehandelt hat und mit dem man vertraut ist.
 
 ## Funktionsweise
 

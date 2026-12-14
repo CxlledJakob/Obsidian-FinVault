@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Zykluslänge
@@ -90,6 +90,10 @@ aktualisiert: 2026-12-13
 - Zeit betrifft die Anpassung: Je länger ein Trend bis zur Vollendung braucht, desto größer die psychologische Akzeptanz und desto nötiger die Preisbewegung in die Gegenrichtung.
 - Primärtrends in Richtung des säkularen Trends haben überdurchschnittliche Dauer.
 - Das Proportionalitätsprinzip meint eine Reaktion, die der vorangegangenen Aktion entspricht, und das Summationsprinzip das Zusammenfassen mehrerer Zyklen zu einem.
+- Langfristige Preiszyklen sind eine Tatsache des Wirtschaftslebens. Der US-Aktienmarkt läuft tendenziell in Zyklen von ungefähr vier Jahren.
+- Langfristige Zyklen können helfen, die Gezeiten des Marktes zu erkennen. Viele Trader bringen sich in Schwierigkeiten, wenn sie kurzfristige Zyklen nutzen, um kleine Wendepunkte vorherzusagen.
+- Was auf den Charts wie ein Zyklus aussieht, ist oft ein Hirngespinst. Zyklen bringen den Analysten, die Prognosen verkaufen, das tägliche Brot.
+- Analysiert man Preisdaten mit einem mathematisch strengen Programm wie John Ehlers' MESA, Maximum Entropy Spectral Analysis, sind ungefähr 80 Prozent dessen, was wie Zyklen aussieht, einfach Marktrauschen.
 
 ## Funktionsweise
 
@@ -110,6 +114,7 @@ aktualisiert: 2026-12-13
 - Bei der Phase Accumulation ist die Mittelungsperiode mit der Zyklusperiode variabel; längere Mittelung senkt das Rauschen gegenüber dem Signal. Daraus folgert der Text, dass kürzere Zyklusperioden notwendigerweise ein höheres Signal-Rausch-Verhältnis am Ausgang haben.
 - Mit der Homodyne-Methode lässt sich die momentane Zyklusperiode im Prinzip aus nur zwei aufeinanderfolgenden Samples bestimmen.
 - Im Dual-Differentiator-Code wird die gemessene Periode auf 8 bis 48 Bars begrenzt.
+- Die Jahreszeiten eines Indikators werden durch zwei Faktoren definiert: seine Neigung und seine Lage über oder unter der Mittellinie.
 
 ## Voraussetzungen
 
@@ -141,6 +146,8 @@ aktualisiert: 2026-12-13
 ## Risiken und Grenzen
 
 - Bei einer Fourier-Analyse über 64 Balken liegen die zulässigen Perioden bei 64, 32, 21,3 und 16 Balken usw.; zwischen 16 und 21,3 Balken ergibt sich nur eine Auflösung von 5 Balken, 31 Prozent relativ zum 16-Balken-Zyklus.
+- Kurzfristige Marktzyklen mit Lineal und Bleistift zu suchen ist unsolide. Gewinne aus gelegentlichem Erfolg werden von vielen Verlusten aus der untauglichen Methode ausgelöscht.
+- Trader messen die Abstände benachbarter Gipfel und projizieren sie in die Zukunft, um das nächste Top vorherzusagen, und ebenso die Abstände der Böden für das nächste Tief.
 
 ## Beispiele
 
@@ -159,6 +166,8 @@ aktualisiert: 2026-12-13
 - Dieses periodische Merkmal der Zykluslänge ist bei Wachstumsraten nationaler Volkswirtschaften üblich, auch bei vielen OECD-Ländern.
 - Als Testdaten dient eine Chirp-Sinuswelle, deren Periode kontinuierlich von 10 auf 60 Bars steigt; ein auf 20 Bars abgestimmter Bandpassfilter dämpft sowohl kürzere als auch längere Perioden.
 - In Excel: Spalte A zählt von 1 bis 1.000, Zelle B1 enthält = 60 + 5 * Sin(6.28318 * (0.1 − 0.000075 * a1)) und wird bis B1000 kopiert; die Phasenänderungsrate 0,1 − 0,000075 * Counter lässt die Periode von 10 auf 60 laufen, während der Zähler von 100 auf 1.000 steigt.
+- Große Zyklen in Agrarrohstoffen kommen von Wetter, fundamentalen Produktionsfaktoren und der Massenpsychologie der Erzeuger. Steigen die Viehpreise, züchten Farmer mehr Tiere. Kommen die Tiere auf den Markt, fallen die Preise und die Erzeuger fahren zurück. Ist das Angebot absorbiert, treibt Knappheit die Preise, und der Zyklus wiederholt sich.
+- Dieser Zyklus ist bei Schweinen kürzer als bei Rindern, weil Schweine schneller züchten als Kühe.
 
 ## Unterschiedliche Quellenpositionen
 

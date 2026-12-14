@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Tilt
@@ -41,6 +41,14 @@ aktualisiert: 2026-12-13
 - Ich muss mein Geld zurückholen und ich werde mein Geld zurückmachen sind Gedanken, bei denen die Selbstbezogenheit unterbrochen wird, bevor sie den Handel übernimmt.
 - Ein körperlicher Ruck, ein Klaps oder kaltes Wasser ins Gesicht und eine Pause vom Bildschirm, erleichtert den kognitiven Wechsel, wenn man schon aufgebracht ist. Ist das Thought-Stopping dramatisch, kann die Verschiebung des Geistes ebenso radikal sein.
 - Mitten im Trade das P/L nachzusehen, um zu fragen, wie gut man liegt und wie viel Wochengewinn man hergeben will, hat mit dem Verdienst des Trades nichts zu tun und zieht die Entscheidung aus der Marktlage.
+- Ein Anfänger kann vorsichtig einsteigen, ein paarmal gewinnen und sich dann brillant und unbesiegbar fühlen; genau dann nimmt er wilde Risiken und endet mit schweren Verlusten.
+- Nach einer kurzen Gewinnserie fühlen sich Amateure wie Genies, glauben, alle Trades seien sichere Gewinner, weichen von den Regeln ab und geben die Gewinne prompt zurück.
+- Gewinne erzeugen ein emotionales Hoch und ein Machtgefühl; der Versuch, dieses Hoch mit leichtsinnigen Trades wiederzuholen, gibt die Gewinne an den Markt zurück.
+- Wer Angst, Gier oder ein Spielerhoch bemerkt, soll die offenen Trades schließen.
+- Das Kennzeichen des Spielens ist, dem Drang zu wetten nicht widerstehen zu können; wer zu viel handelt und schlechte Ergebnisse hat, hört einen Monat auf.
+- Ist der Drang so stark, dass man einen Monat nicht vom Handel wegbleiben kann, ist das ein Fall für Gamblers Anonymous oder für die Prinzipien der Anonymen Alkoholiker.
+- Wer des Nervenkitzels wegen handelt, nimmt schlechte Odds und unnötige Risiken; emotionaler Handel führt immer zu Verlusten.
+- Viele lernen etwas, gewinnen, dann setzen die Emotionen ein, und sie zerstören sich selbst; die Märkte sind voll von Verläufen von Lumpen zu Reichtum und zurück zu Lumpen.
 
 ## Funktionsweise
 

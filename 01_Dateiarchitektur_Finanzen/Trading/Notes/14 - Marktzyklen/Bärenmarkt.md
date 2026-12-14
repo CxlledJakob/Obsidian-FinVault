@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Bärenmarkt
@@ -138,6 +138,12 @@ aktualisiert: 2026-12-13
 - Der Unterschied ist suggestiv, aber nicht stark genug, um allein die Hypothese zu begründen, Stärke in einem breiteren Abwärtstrend zu shorten; dafür braucht es weitere Untersuchungen dessen, was nach steigenden Tagen in fallenden Märkten geschieht.
 - Er nimmt nicht automatisch an, dass fallende Märkte weiter abstürzen.
 - Die Muster unter den steigenden Tagen unterscheiden sich oft von denen unter den fallenden Tagen.
+- Preise fallen tendenziell doppelt so schnell, wie sie steigen. Gier, die beherrschende Emotion von Aufwärtstrends, ist ein frohes und anhaltendes Gefühl. Angst, die beherrschende Emotion von Abwärtstrends, ist schärfer und gewaltsamer.
+- Profis kaufen eher Puts, weil die Exposition gegenüber dem Zeitverfall kürzer ist. Aufwärtstrends werden besser mit Aktien oder Futures gehandelt.
+- Ein Put lohnt sich nur, wenn ein Crash erwartet wird. Puts mit mehr als zwei Monaten Restlaufzeit werden gemieden. Für einen lang gezogenen Abwärtstrend ist der Leerverkauf des Basiswerts die bessere Wahl.
+- Der Erdgas-Spotmarkt toppte 2008 nahe 13,50 Dollar und begann einen Bärenmarkt, der mit einem Doppeltief endete. Ein falscher Abwärtsausbruch nahe 2 Dollar 2012 half, eine Kaufgelegenheit zu erkennen.
+- Vor 1929 zwang eine Aktien-Margin von 10 Prozent die Spekulanten bei fallenden Kursen zur Liquidation und drückte den Markt in Bärenmärkten weiter. Nach dem Crash von 1929 müssen in den USA mindestens die Hälfte des Kassawerts hinterlegt werden.
+- Ein Future-Händler, der viele Kontrakte hält, kann von einem Rücksetzer auf dem Weg zum Ziel aus dem Markt geworfen werden, obwohl die längerfristige Richtung stimmt. Gold kann von 1.500 auf 1.575 Dollar laufen und unterwegs auf 1.450 Dollar fallen.
 
 ## Funktionsweise
 
@@ -159,9 +165,14 @@ aktualisiert: 2026-12-13
 - Nach einem Bärenmarkt wird die kürzeste Konsolidierung mit acht Jahren angegeben. Mehrjährige Konsolidierung ist nicht ungewöhnlich.
 - Ein Bärenmarkt geht selten direkt in einen Bullenmarkt über; der Übergang führt über einen Seitwärtsmarkt.
 - Nach dem Seitwärtsmarkt kehrt der Markt zum bisherigen Trend zurück oder beginnt eine neue Auktion in die Gegenrichtung.
+- Der NH-NL kann in Bärenmärkten monatelang unter seiner Mittellinie bleiben.
+- Bleibt der NH-NL mehrere Monate positiv und fällt dann unter die Mittellinie, beginnt wahrscheinlich eine bärische Bewegung. Short-Gelegenheiten sind mit Oszillatoren präzise zu timen.
+- Der wöchentliche NH-NL steigt während Bärenmarkt-Rallys nie auf plus 2.500. Liegt er darüber, weiß man, dass man nicht in einer Bärenrally ist.
 
 ## Risiken und Grenzen
 
+- Das Spike-Signal, der Anstieg des wöchentlichen NH-NL zurück über minus 4.000, versagte nur einmal in mehreren Jahrzehnten: im Oktober und November 2008, im schlimmsten Bärenmarkt eines Jahrhunderts.
+- Selbst in einem Bärenmarkt sieht man unter den Beratern nur selten für mehr als ein paar Wochen mehr Bären als Bullen.
 
 ## Beispiele
 

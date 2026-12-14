@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Lower High
@@ -40,6 +40,9 @@ aktualisiert: 2026-12-13
 - Am Folgetag nach diesem Outside-Down-Tag mit weiter Spanne drehte der Markt zu einem wesentlichen Anstieg.
 - Ein Magnitude Failure ist ein zyklisches Hoch, das in einem Bullenmarkt unter dem vorangehenden Hoch entsteht.
 - Im Bärenmarkt ist jedes folgende zyklische Hoch unter dem Vorgänger erwartet und normal und heißt deshalb nicht Failure.
+- In einem vollkommenen Abwärtstrend endet jede Rallye auf einem tieferen Hoch als die vorige Rallye.
+- Das Muster tieferer Tiefs und tieferer Hochs identifiziert den Abwärtstrend. Unregelmäßige Hochs und Tiefs zeigen eine Trading Range.
+- Vollkommene Muster sind selten. Die vielen Abweichungen erschweren Analysten und Tradern die Arbeit.
 
 ## Funktionsweise
 
@@ -62,6 +65,7 @@ aktualisiert: 2026-12-13
 
 - Das fallende Dreieck auf dem Fünf-Minuten-Chart zeigte die tieferen Hochs über einem klar definierten Boden.
 - Im Microsoft-Pennant auf dem Monatschart kämpfte die Aktie mit tieferen Hochs nach oben und war zugleich nicht bereit zu fallen.
+- Im Facebook-Chart war der Abwärtstrend durch zwei tiefere Hochs, markiert als 2 und 4, zusammen mit drei tieferen Tiefs definiert.
 
 ## Unterschiedliche Quellenpositionen
 

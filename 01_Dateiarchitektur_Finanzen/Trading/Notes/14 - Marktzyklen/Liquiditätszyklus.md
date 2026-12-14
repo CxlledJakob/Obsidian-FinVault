@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-14
 ---
 
 # Liquiditätszyklus
@@ -21,6 +21,9 @@ aktualisiert: 2026-11-05
 
 ## Kernaussagen
 
+- Der US-Aktienmarkt läuft tendenziell in Zyklen von ungefähr vier Jahren, weil die regierende Partei die Wirtschaft vor der alle vier Jahre stattfindenden Präsidentschaftswahl aufbläht.
+- Die Partei, die die Wahl gewinnt, drosselt die Wirtschaft danach, wenn die Wähler sich an der Urne nicht rächen können.
+- Liquidität in die Wirtschaft zu fluten hebt den Aktienmarkt, Liquidität abzuziehen drückt ihn.
 
 ## Funktionsweise
 

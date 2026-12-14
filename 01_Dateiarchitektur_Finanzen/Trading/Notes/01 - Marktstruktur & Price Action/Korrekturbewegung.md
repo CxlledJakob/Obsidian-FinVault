@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Korrekturbewegung
@@ -189,6 +189,16 @@ aktualisiert: 2026-12-13
 - Intermediate-Trends werden von der Haltung der Teilnehmer zu den entstehenden Fundamentaldaten bestimmt; Zinsen und andere Fundamentaldaten zählen, entscheidend bleibt diese Haltung, die frühere Anlässe auch ignorieren kann.
 - Setzt eine Position etwas zurück, nimmt der eine Trader den kleinen Gewinn aus Angst, der andere stockt auf dem Rücksetzer auf.
 - Ein Trader behandelte den Rücksetzer eines Teils der Gewinne als Fehler und stieg auf dem ersten Rebound aus, um einen verpassten besseren Verkauf nachzuholen.
+- Wird ein Aufwärtstrend von einem Rückgang unterbrochen, zieht das Volumen oft in einer Welle der Gewinnmitnahme an. Läuft der Dip weiter und das Volumen schrumpft, ist der Verkaufsdruck verbraucht. Trocknet das Volumen aus, geht die Reaktion zu Ende, und der Aufwärtstrend setzt wieder ein.
+- Große Abwärtstrends werden oft von Rallyes unterbrochen, die mit schwerem Volumen beginnen. Sind die schwachen Bären ausgespült, schrumpft das Volumen und gibt das Signal zu shorten.
+- Auch ein schneller, heftiger Aufwärtstrend hat gelegentliche Rückläufe. Wer mit dem Kauf wartet, bis die 2-Tage-EMA des Force Index negativ wird, kauft näher an einem kurzfristigen Boden.
+- Nach einer Volumenspitze im Aufwärtstrend kann eine kurze Pause entstehen; danach setzt der Trend ziemlich wahrscheinlich wieder ein.
+- Sobald die 2-Tage-EMA des Force Index negativ ist, werden Kauforders über dem Hoch des letzten Balkens gelegt, damit der Long ausgelöst wird, sobald die Abwärtswelle ihre Kraft verliert.
+- Das Triple Screen handelt nur in Richtung der Gezeit, des Trends auf dem langfristigen Chart, und nutzt die Wellen gegen die Gezeit für den Einstieg.
+- Ist der Wochentrend aufwärts, erzeugen tägliche Rückgänge Kaufgelegenheiten. Ist der Wochentrend abwärts, liefern tägliche Rallys Short-Gelegenheiten.
+- Rhea empfahl, in Richtung der Gezeit zu handeln, die Wellen zu nutzen und die Kräuselungen zu ignorieren.
+- Fast jede Rally wird von gelegentlichen Rücksetzern durchdrungen. Statt eine Prämie für den Ausbruch zu zahlen, wird im Rücksetzer unter dem Wert gekauft.
+- Elders zweite Strategie ist ein Rücksetzer zum Wert in einem kraftvollen Trend.
 
 ## Funktionsweise
 
@@ -247,6 +257,11 @@ aktualisiert: 2026-12-13
 - Längerfristige Trades werden auf Rücksetzern aufgestockt, nachdem sie in die richtige Richtung gelaufen sind und profitabel bleiben.
 - Die Probe imaginiert den Rücksetzer, der einen Teil des Gewinns auffrisst, so lange, bis er keine Furcht mehr auslöst, und hält dabei die Ausstiege des Plans.
 - In einer Range ist die Rückkehr in die Spanne eines der Ziele erfolgreicher kurzer Trades, neben Ausbruch und Fehlausbruch.
+- Ist der Wochentrend aufwärts, nimmt das Triple Screen nur die Kaufsignale der Tagesoszillatoren und shortet ihre Verkaufssignale nicht.
+- Der 2-Tage-EMA des Force Index gibt Käufe, wenn er unter null fällt, solange das kein neues Mehrwochentief ist. Shorts gibt er bei fallendem Wochentrend, wenn er über die Mittellinie steigt, solange das kein neues Mehrwochenhoch ist.
+- Steigt das wöchentliche MACD-Histogramm, fällt der tägliche Stochastic aber unter 30, ist das ein überverkaufter Bereich und eine Kaufgelegenheit.
+- Fällt das wöchentliche MACD-Histogramm, steigt der tägliche Stochastic aber über 70, ist das ein überkaufter Bereich und eine Short-Gelegenheit.
+- Die Tiefe normaler Rücksetzer unter den schnellen EMA wird an den letzten vier bis sechs Wochen des Tagescharts gemessen.
 
 ## Risiken und Grenzen
 

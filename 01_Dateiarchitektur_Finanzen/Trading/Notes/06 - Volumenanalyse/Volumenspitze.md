@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Volumenspitze
@@ -38,6 +38,16 @@ aktualisiert: 2026-12-13
 - Rekordvolumen ist allgemein das stärkste und verlässlichere Signal, verglichen mit Selling Climax, fallendem Volumen und steigendem Volumen, auch wenn es kein perfekter Indikator ist.
 - Gipfelt eine Rally in einem parabolischen Blow-off des Volumens, sprechen die Chancen für ein Top; der Blow-off ist ein Erschöpfungszeichen und normalerweise mit einem Top verbunden.
 - Ein neues Hoch unmittelbar nach diesem Blow-off ist sehr unwahrscheinlich, und ein sicheres Top ist er nicht, weil die technische Analyse keine Gewissheiten kennt.
+- Sind die schwachen Hände herausgeschüttelt und bleibt eine Volumenspitze zurück, ist der Markt bereit umzukehren.
+- Trends können lange auf moderatem Volumen bestehen und nach einem Volumenstoß erlöschen.
+- Ein Stoß extrem hohen Volumens signalisiert, dass ein Trend sich seinem Ende nähert und Massen von Verlierern aussteigen, ungefähr gleichzeitig, weil Menschen auf Stress ähnlich reagieren.
+- Volumenspitzen signalisieren die baldige Umkehr eines Abwärtstrends eher als die eines Aufwärtstrends.
+- Spitzen im Abwärtstrend sind Explosionen der Furcht. Furcht ist stark und kurz: die Leute laufen, werfen Anteile ab, und der Trend kehrt wahrscheinlich um.
+- Spitzen im Aufwärtstrend treibt Gier, eine langsamere Emotion. Es kann eine kurze Pause geben, danach setzt der Trend ziemlich wahrscheinlich wieder ein.
+- Ein Climax-Boden mit sehr hohem Volumen wird fast immer bei niedrigem Volumen erneut getestet und ist eine ausgezeichnete Kaufgelegenheit.
+- Ein neues Kurstief mit neuem Volumenhoch wird wahrscheinlich erneut getestet oder unterschritten. Ein neuer Kursgipfel mit neuem Volumenhoch wird wahrscheinlich erneut getestet oder übertroffen.
+- Fällt die 2-Tage-EMA des Force Index auf das Fünffache oder mehr ihrer gewöhnlichen Tiefe und schnellt zurück, wird eine Rally in den kommenden Tagen erwartet. Aufwärts-Spikes der Gier halten lange; das Zurückschnellen gilt für die Abwärts-Spikes.
+- Spitzen der 13-Tage-EMA des Force Index, besonders nahe den Böden, markieren herannahende Trendwenden.
 
 ## Funktionsweise
 

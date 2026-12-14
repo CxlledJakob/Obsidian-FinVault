@@ -307,6 +307,33 @@ aktualisiert: 2026-12-14
 - Wird das Wachstum null, oszilliert das Kapital immer wilder um den Start; in einem großen Abschwung hören Wetter erfahrungsgemäß auf oder scheiden an der Mindesteinsatzgrenze aus.
 - Half-Kelly senkt die Chance, jemals die Hälfte des Startkapitals zu verlieren, von 1/2 auf 1/8, bei drei Vierteln der Wachstumsrate.
 - Die Maintenance Margin von 30 Prozent zwingt zum Verkauf, sobald das Netto unter 30 Prozent des Wertpapierwerts fällt, und stellt damit eine harte Untergrenze wieder her.
+- Ein Verlierer ist nicht unterkapitalisiert, sondern sein Denken ist unterentwickelt; er kann ein großes Konto fast so schnell zerstören wie ein kleines.
+- Das eigentliche Problem ist Overtrading und schlampiges Money Management: die Risiken sind für die Kontogröße zu groß, ob das Konto klein oder groß ist.
+- Sich unterkapitalisiert zu nennen, ist eine Ausrede, die zwei schmerzhafte Wahrheiten vermeidet: das Fehlen eines realistischen Money-Management-Plans und das Fehlen von Disziplin.
+- Amateure erwarten weder zu verlieren, noch sind sie vorbereitet, Verlusttrades zu führen.
+- Überleben und Gedeihen verlangt, Verluste zu kontrollieren, indem man auf jeden einzelnen Trade nur einen winzigen Bruchteil des Eigenkapitals riskiert und aus billigen Fehlern in einem kleinen Konto lernt.
+- Eine Serie schlechter Trades wirft einen aus dem Geschäft, wie gut das System auch sei, wenn die Risiken für das Konto zu groß sind.
+- Konten gehen entweder durch eine Verlustserie oder durch einen einzigen abgrundtief schlechten Trade verloren.
+- Keine Verlustserie darf einen aus dem Spiel werfen; so muss das Money Management gebaut sein.
+- Das erste Ziel des Money Managements ist langfristiges Überleben, das zweite ein stetiges Wachstum des Kapitals, das dritte hohe Gewinne; die meisten stellen das dritte an die erste Stelle und kennen die ersten beiden nicht.
+- Das absolute Maximum je Trade sind zwei Prozent des Kontoguthabens: höchstens 600 Dollar bei 30.000 Dollar und höchstens 200 Dollar bei 10.000 Dollar.
+- Mehr als zwei Prozent nie riskieren, auch wenn der Trade verlockend ist; liegt der logische Stop weiter, wird der Trade ausgelassen.
+- Verliert man auch nur einen Dollar mehr als das Geschäftsrisiko, einschließlich Kommissionen und Slippage, ist man ein Verlierer.
+- Innerhalb des Geschäftsrisikos auszusteigen ist normales Geschäft: kein Feilschen, kein Warten auf den nächsten Tick, kein Hoffen auf eine Wende.
+- Mehrere Fehler nacheinander dürfen einen nicht aus dem Geschäft werfen; zwei Kisten Ware können ein vernünftiges Geschäftsrisiko sein, ein ganzer Anhänger ist wahrscheinlich ein Glücksspiel.
+- Bei kleinem Konto weniger Aktien, billigere Futures oder Minikontrakte handeln, damit der Stop innerhalb der zwei Prozent bleibt.
+- Im Augenblick der Order schuldet man dem Broker die Kommission und liegt zurück; Market Maker versuchen, beim Eintritt und beim Austritt mit Slippage zuzubeißen, bevor man einen Cent verdient.
+- Das erste Mittel, wenn der Markt einen gebeutelt hat, ist, die Handelsgröße zu senken.
+- Überleben und Erfolg hängen davon ab, Verluste zu schneiden, solange sie noch klein sind. Verluste nicht führen zu können, ist eine der schlimmsten Fallen.
+- Die zwei Säulen sind die 2-Prozent-Regel gegen den einzelnen verheerenden Verlust und die 6-Prozent-Regel gegen eine Serie kleinerer Verluste.
+- Ein Geschäftsrisiko setzt das Konto nur einem kleinen Equity-Rückgang aus. Ein Verlust kann Gesundheit und Überleben des Kontos bedrohen. Die Grenze ist der Kapitalbruchteil, der in einem Trade riskiert wird. Wer die rote Linie überschreitet, setzt sich gefährlichen Verlusten aus.
+- Die zwei schnellen Wege, ein Konto zu ruinieren, sind der Handel ohne Stops und Positionen, die für die Kontogröße zu groß sind. Zu große Trades gleichen einem übergroßen Segel auf einem kleinen Boot.
+- In den meisten Kontoauswertungen stammt der Schaden von einem einzelnen furchtbaren Verlust oder von einer kurzen Reihe schlechter Verluste. Früher schneiden hätte die Endsumme deutlich höher gelassen.
+- Wer ein Viertel des Kapitals in einem Trade verliert, braucht auf dem Rest 33 Prozent Rendite, nur um wieder auf Einstand zu kommen. Die Chance dazu ist verschwindend. Typischerweise gehen auch Zuversicht und die Bereitschaft verloren, den nächsten Trade auszulösen.
+- Ein Futures-Profi verbrachte ein Drittel seiner Zeit mit Risikomanagement. Anfänger springen in Trades, Fortgeschrittene analysieren den Markt, Profis verwenden einen großen Teil ihrer Zeit auf Risikokontrolle und nehmen das Geld der anderen.
+- Selbst das sorgfältigste System garantiert keinen erfolgreichen Trade und keine verlustfreie Serie. Weil kein Plan den Kontakt mit dem Markt übersteht, gehört Risikokontrolle in jedes System.
+- Ist ein Markt für das Konto zu teuer, werden die Daten geladen und auf dem Papier gehandelt, bis das Konto groß genug oder der Markt ruhig genug ist.
+- Futures sind gefährlicher als Aktien nicht wegen besonderer Schwierigkeit, sondern wegen der dünnen Margins.
 
 ## Funktionsweise
 
@@ -405,6 +432,19 @@ aktualisiert: 2026-12-14
 - Sinkt das Vermögen, muss die Risikoschwelle gesenkt werden, indem gebundenes Kapital reduziert wird.
 - Das Risiko dieser erheblichen Verluste lässt sich senken, indem der Kelly-Einsatz mit Kasse gemischt wird.
 - Diese Mischung mit Kasse kostet ein geringeres erwartetes Endvermögen.
+- 30 Prozent oder mehr der Höhe eines Kanals oder Envelope in einem Trade mitzunehmen gibt die Note A. 10 Prozent dieser Höhe geben die Note C.
+- Ein C-Swingtrader, der am Tageschart nur 10 Prozent aus einem Kanal nimmt, kann bei aktiven Aktien vorn bleiben, während er das Trading lernt.
+- Ein Daytrader derselben Aktien muss ein glatter A-Trader sein, um zu überleben. Alles darunter zermürbt das Konto durch Slippage, Kommissionen und Kosten.
+- Optionen zu schreiben ist kapitalintensiv. Um es richtig zu machen, braucht man mindestens Hunderttausende Dollar, die meisten erfolgreichen Schreiber arbeiten mit Millionen. Ist das Konto zu klein, wird gewartet, bis es wächst.
+- Nach jedem geschlossenen profitablen nackten Schreib-Trade werden 10 Prozent des Gewinns auf ein Geldmarktkonto gelegt und nicht für den Handel benutzt. Dieses Versicherungskonto deckt einen katastrophalen Verlust oder wird in bar entnommen, wenn das Schreiben endet.
+- Einem professionellen Schreiber empfahl Elder, 10 Prozent seines Gewinns über einer bestimmten Schwelle an die Bank zu überweisen, die die Hypothek auf sein Landhaus hält, und diese Sondertilgung als Versicherungsfonds zu nutzen.
+- Größe der Schreibpositionen und ihre Zahl werden strikt von den Money-Management-Regeln bestimmt. Läuft eine Aktie über den Strike eines nackten Calls, droht der Ruin. Vorher steht fest, auf welchem Niveau mit einem relativ kleinen Verlust abgeschnitten wird.
+- Ein mentaler Stop liegt auf dem Basiswert und auf der Option. Beispiel: nackter April-80-Call bei einem Kurs von 70, mentaler Stop bei 75, Ausstieg bevor die Option ins Geld läuft. Verdoppelt sich der Optionspreis, wird zurückgekauft: Verkauf zu 1,50 Dollar, Rückkauf bei 3 Dollar.
+- Hat die verkaufte Option die Hälfte ihres Werts verloren, wird der Rückkauf erwogen. Bei 80 Prozent Verlust ist man aus dem Trade draußen.
+- Neun von zehn neuen Future-Händlern sollen in den ersten Monaten ausbrennen. Die Gefahr liegt nicht in den Futures, sondern im groben Mangel an Risikomanagement. Die Money-Management-Fertigkeiten der Kapitel 49 bis 51 stehen vor dem Einstieg in Futures.
+- Futures töten keine Trader, schlechtes Money Management tötet Future-Trader. Ein Anfänger ist mit langsameren Aktien besser bedient, bis er gereift ist.
+- Im Goldbeispiel erzeugt ein Rücksetzer von 50 Dollar auf 100 Unzen Kasse einen Buchverlust von 5.000 Dollar, unangenehm, aber keine Tragödie. Dieselbe Bewegung auf mehreren Futures mit je 7.500 Dollar Margin ist ein Wipeout, wenn keine Reserven für den Margin Call da sind.
+- In US-Aktien müssen mindestens die Hälfte des Kassawerts hinterlegt werden, eingeführt nach dem Crash von 1929. Mit 40.000 Dollar auf dem Konto dürfen 80.000 Dollar Aktien gekauft werden und nicht mehr. Vor 1929 lag die Margin bei 10 Prozent.
 
 ## Risiken und Grenzen
 
@@ -460,6 +500,7 @@ aktualisiert: 2026-12-14
 - Keynes verlor in den Depressionsjahren um 1929 mehr als die Hälfte seines Vermögens, bevor die spätere Outperformance einsetzte.
 - Die Kelly-Strategie kann in einem kleinen Prozentsatz der Zeit zu erheblichen Verlusten führen.
 - Die meiste Zeit hat der Kelly-Spieler deutlich mehr Vermögen als Spieler mit wesentlich anderen Strategien.
+- Aufsichtsbehörden in Massachusetts luden im Jahr 2000 Brokerunterlagen vor. Danach hatten nach sechs Monaten nur 16 Prozent der Daytrader Geld verdient.
 
 ## Beispiele
 
@@ -508,6 +549,11 @@ aktualisiert: 2026-12-14
 - Im Beispiel von 700 Wetten mit 14 Prozent Vorteil können aus 1000 Dollar 18 Dollar werden. Überwetten führte bei Long Term Capital in die Katastrophe.
 - Bei p = 0,53 liegt fc bei etwa 12 Prozent. Wer dauerhaft mehr setzt, verliert das Kapital fast sicher, auch nach zwischenzeitlich schnelleren Gewinnen.
 - Bei p = 0,51 und f* = 0,02 ist der Exponent 2m/s² etwa 1,0002, die Wahrscheinlichkeit, jemals auf den Bruch x zu fallen, also praktisch x.
+- Ein ehemaliger Mitarbeiter wollte von einem Konto von 6.000 Dollar leben; dazu hätte er große Positionen nehmen müssen, und die kleinste Marktbewegung hätte ihn aus dem Geschäft geworfen.
+- Ein Bekannter verlor an einem Tag über 200 Millionen Dollar, wurde vom Broker ausgestoppt, und nachdem der Markt drehte, sagte er, wenn er nur ein größeres Konto gehabt hätte.
+- Der eine Vorteil eines großen Kontos ist, dass Geräte und Dienste einen kleineren Anteil ausmachen: 5.000 Dollar für Kurse sind bei einem Fonds von einer Million Dollar nur ein halbes Prozent Rückstand, bei einem Konto von 20.000 Dollar aber 25 Prozent des Eigenkapitals.
+- Zum Zeitpunkt der Niederschrift, mit dem Vorbehalt, dass sich die Zahlen ändern: der Tageskanal von AAPL ist 55, der A-Anteil 16,5 und der C-Anteil 5,5; der Fünf-Minuten-Kanal ist 2,5, der A-Anteil 0,75 und der C-Anteil 0,25.
+- AMZN: Tageskanal 27, A-Anteil 8,1, C-Anteil 2,7; Fünf-Minuten-Kanal 2,2, A-Anteil 0,66, C-Anteil 0,22.
 
 ## Unterschiedliche Quellenpositionen
 

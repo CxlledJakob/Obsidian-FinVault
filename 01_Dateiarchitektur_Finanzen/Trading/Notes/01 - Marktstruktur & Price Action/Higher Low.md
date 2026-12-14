@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Higher Low
@@ -40,6 +40,12 @@ aktualisiert: 2026-12-13
 - Es gab keinen Musterfaktor, der nahelegte, dass dieser Bullentrend aus höheren Hochs und höheren Tiefs vorbei war. Die Woche zum 17. August 2007 wurde als weiteres Korrekturtief in diesem Trend gelesen, nicht als Trendende.
 - Bei B wurde nur die Serie steigender Tiefs umgekehrt; die steigenden Hochs blieben intakt.
 - Solange eine Serie fallender Tiefs intakt ist, liegt das Umkehrsignal noch nicht vor; im Beispiel war sie bei D intakt, und das Signal lag am Ende des Pfeils bei E.
+- In einem vollkommenen Aufwärtstrend stoppt jeder Rückgang höher als der vorige Rückgang.
+- Die Wartezonen für solche Rücksetzer sind überfüllt: Longs wollen aufstocken, Shorts wollen glatt werden, Nicht-Käufer wollen einsteigen, und zu früh Verkaufte wollen wieder kaufen.
+- Ein tiefer Rücksetzer kann der Beginn einer Umkehr sein und nicht eine Kaufgelegenheit.
+- Im Aufwärtstrend bilden die Reaktionstiefs immer höhere Böden. Zusammen mit den höheren Hochs ist das das wichtigste Trendkennzeichen.
+- Wer auf einen höheren Reaktionstief-Rücksetzer wartet, trifft vier Gruppen: Longs, die aufstocken, Shorts, die glatt werden wollen, Nicht-Käufer und zu früh Verkaufte.
+- Ein tiefer Rücksetzer unter die Reihe höherer Tiefs kann der Beginn einer Umkehr sein und nicht der nächste Kaufpunkt.
 
 ## Funktionsweise
 
@@ -67,6 +73,8 @@ aktualisiert: 2026-12-13
 
 - Auf dem Tageschart des EUR/USD stiegen die Tiefs im aufsteigenden Dreieck bis zum volumensbestätigten Bruch der Decke.
 - Auf dem Monatschart von Microsoft zog sich die Preisaktion im Pennant vor dem endgültigen Bruch zusammen, mit höheren Tiefs und tieferen Hochs.
+- Die Reaktionstiefs von Union Pacific, mit roten horizontalen Linien markiert, bildeten nach dem Ausbruch immer höhere Böden.
+- Bei Union Pacific bildeten die Reaktionstiefs, rot markiert, nach dem Ausbruch immer höhere Böden. Kurze Dips an den 22-Tage-EMA waren die Kaufstellen.
 
 ## Unterschiedliche Quellenpositionen
 

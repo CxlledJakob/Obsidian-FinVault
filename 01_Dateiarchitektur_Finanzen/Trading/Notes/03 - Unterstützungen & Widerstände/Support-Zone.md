@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Support-Zone
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-13
 - Der Boden der Unterstützung ist das unsichtbare Kissen am unteren Rand der Seitwärtszone. Er hindert den Markt am weiteren Fall und hilft ihm, nach oben abzuprallen.
 - Eine Support-Zone ist eine Preisstauung, deren Volumenkonzentration ein natürliches Fundament bildet.
 - Eine Support-Zone ist der Boden einer Stauzone, gesetzt durch ein Pivot-Tief oder allein durch die Preisaktion.
+- Unterstützung ist ein Preisniveau, an dem Kauf stark genug ist, einen Abwärtstrend zu unterbrechen oder umzukehren. Die Linie verbindet zwei oder mehr Böden und wird besser am Rand der Stauzone gezogen als an den Extrempreisen.
 
 ## Kernaussagen
 
@@ -71,6 +72,10 @@ aktualisiert: 2026-12-13
 - Ein Rücktest dieser neuen Unterstützung soll auf niedrigem Volumen kommen. Ihn zu durchhandeln bräuchte Aufwand.
 - Dieselbe Zone bleibt auf der Chart liegen und wird später wieder zur Unterstützung oder, nach einem Bruch nach unten, zum Widerstand.
 - Auf dem Tageschart ist eine tiefe Unterstützungszone bedeutend. Ein Bruch ihres Bodens hat mehr Gewicht als derselbe Vorgang auf einer kurzen Zeitebene.
+- Die untere Linie der Stauzone ist das Niveau, an dem Käufer die Verkäufer überwinden. Die Extreme zeigen nur die Panik der schwächsten Händler.
+- Kleine Unterstützung lässt pausieren, große lässt den Trend drehen.
+- Von oben angehandelt ist die Stauzone Unterstützung, von unten Widerstand. Dieselbe Zone kann die Rolle wechseln.
+- Im Aufwärtstrend erzeugen Schmerz der Bären und Bedauern der Bullen Unterstützung, sobald der Preis zum Ausbruchspunkt zurückkommt.
 
 ## Voraussetzungen
 
@@ -89,6 +94,10 @@ aktualisiert: 2026-12-13
 - Je länger die enge Zone gehalten wurde, desto dramatischer ist die Preisaktion, wenn der Markt sie verlässt.
 - Die längere Zeitebene gibt der Unterstützungszone mehr Bedeutung, bei sonst gleichen Bedingungen.
 - Die Linie bleibt elastisch. Ein kurzes Unterschreiten ohne klaren Schluss ist noch kein Verlust der Unterstützung.
+- Höhe von einem Prozent des Marktwerts ist kleine Unterstützung, drei Prozent sind mittel, sieben Prozent oder mehr können einen großen Trend aufhalten.
+- Zwei Wochen sind minimal, zwei Monate mittel, zwei Jahre groß. Sehr alte Zonen werden schwächer, weil Neueinsteiger das Commitment der früheren Verlierer nicht haben.
+- Jeder Abprall macht die Zone stärker. Hohes Volumen stärkt sie, niedriges schwächt sie.
+- Die Dollarschätzung ist die Zahl der Tage in der Zone mal durchschnittliches Tagesvolumen mal Preis, nur innerhalb derselben Aktie.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Market Order
@@ -39,6 +39,10 @@ aktualisiert: 2026-12-13
 - Die einfachste Order an den Broker, ein Wertpapier zum besten verfügbaren Preis zu kaufen oder zu verkaufen, ist eine Market Order.
 - Im Freiverkehr prüft der Broker die Händlerquoten und führt zum besten verfügbaren Preis aus. An der Börse ermittelt er typischerweise den besten verfügbaren Preis und führt die Order aus.
 - Eine Stop Order nennt einen Preis über oder unter dem aktuellen Markt; erreicht der Markt diesen Preis, soll eine Kauf-Market-Order beziehungsweise eine Verkaufs-Market-Order ausgelöst werden.
+- Eine Market Order garantiert die Ausführung, aber nicht den Preis; sie wird oft schlechter gefüllt als zu dem Kurs, der beim Absenden auf dem Bildschirm stand.
+- Die Slippage von Market Orders steigt mit der Volatilität und schießt in die Höhe, wenn der Markt zu laufen beginnt.
+- Eine Market Order kauft zum Ask und verkauft zum Bid, also auf der schlechten Seite des Spreads.
+- Viele professionelle Trader leben gut davon, Market Orders zu füllen.
 
 ## Funktionsweise
 
@@ -54,6 +58,8 @@ aktualisiert: 2026-12-13
 
 ## Regeln und Kriterien
 
+- Elder setzt Market Orders fast nur beim Platzieren von Stops; wird das Stop-Niveau getroffen, wird daraus eine Market Order.
+- Läuft ein Trade aus dem Ruder, ist Sparen fehl am Platz: langsam hinein, schnell heraus.
 
 ## Risiken und Grenzen
 

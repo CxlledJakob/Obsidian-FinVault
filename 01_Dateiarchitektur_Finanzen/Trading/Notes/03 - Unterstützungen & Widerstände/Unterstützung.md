@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Unterstützung
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-13
 
 - Ein Unterstützungsniveau ist eine Linie, die Tiefs verbindet und das Preisniveau tendenziell stützt.
 - Auf einem Chart ist die Unterstützungslinie gewöhnlich eine untere Grenze, unter die die Preise kaum gehen. Üblicherweise wird sie aus vergangenen Preisen geschätzt.
+- Unterstützung ist ein Preisniveau, an dem Kauf stark genug ist, einen Abwärtstrend zu unterbrechen oder umzukehren. Sie liegt wie ein Boden unter dem Preis.
 
 ## Kernaussagen
 
@@ -119,6 +120,23 @@ aktualisiert: 2026-12-13
 - Wird die Fibonacci-Fan-Linie durchstoßen, sind tiefere Preise zu erwarten, der Preis kann dort aber oversold sein.
 - Die 50-Prozent-Regel ist das bekannteste Prinzip der Proportion.
 - Die meisten Retracements sollten innerhalb der Zwei-Drittel-Regel liegen; ein Rücklauf darüber hinaus, auch von 100 Prozent und mehr, ist allein keine Trendumkehr.
+- Der Markt erinnert Preisniveaus. Horizontale Unterstützung ist deshalb sinnvoll, diagonale Trendlinien sind subjektiv.
+- Profis beobachten, ob die Menge jüngste Unterstützungsniveaus durchbricht.
+- Unterstützungszonen aus horizontalen Preisniveaus gehören zu den wenigen klassischen Chartmustern, die objektiv genug sind, um ihnen zu trauen.
+- Unterstützung ist dort, wo Käufer mit größerer Intensität kaufen, als Verkäufer verkaufen.
+- Rückgänge scheinen an unsichtbaren Böden zu stoppen. Kanäle zeigen, wo Unterstützung in der Zukunft zu erwarten ist.
+- Die untere Kanallinie markiert Erschöpfung der Bären und Unterbewertung. An ihr kämpfen die Bullen mit dem Rücken zur Wand.
+- Fallen die Preise unter den gleitenden Durchschnitt, stoppen Schnäppchenjäger und das Short-Decken der Bären den Rückgang.
+- Bei relativ flachem Kanal ist der Markt nahe dem Boden fast immer ein guter Kauf.
+- Ein Halt bei minus 2 ATRs zeigt Bodenbildung an. Ein falscher Abwärtsausbruch, der minus 3 ATRs erreicht und das Tief verwirft, ist ein Kauf.
+- Im Erdgas-Spotmarkt identifizierte ein falscher Abwärtsausbruch nahe 2 Dollar im Jahr 2012 eine Kaufgelegenheit.
+- Rohstoffe handeln selten unter bestimmten Preisböden. Der Boden hängt von den Produktionskosten ab.
+- Fällt der Preis einer Ware, sei es Gold oder Zucker, unter diesen Boden, hören Minen auf zu graben und Farmer auf zu pflanzen.
+- Manche Regierungen subventionieren die Produktion und werfen die Ware auf den Weltmarkt. Schließen trotzdem genug Produzenten, schrumpft das Angebot, und die Preise müssen steigen, um neue Anbieter anzuziehen.
+- Auf einem 20-Jahres-Chart der meisten Rohstoffe haben dieselben Preiszonen Jahr für Jahr als Boden gedient.
+- Weder Boden noch Decke sind in Stein gemeißelt. Märkte können sie kurz verletzen.
+- Die meisten Spekulanten haben nicht den Mut, nach einem Crash long zu gehen. Deshalb kaufen weniger Leute nahe dem Boden, obwohl das Geschäft dem Schießen von Fischen in einem Fass ähnelt.
+- Im Erdgas-Spotmarkt half ein falscher Abwärtsausbruch nahe 2 Dollar im Jahr 2012, eine Kaufgelegenheit zu erkennen. Der Bärenmarkt hatte 2008 nahe 13,50 Dollar begonnen und endete mit einem Doppeltief.
 
 ## Funktionsweise
 
@@ -133,6 +151,10 @@ aktualisiert: 2026-12-13
 - Die Opening-Gap-Short-Bedingung nutzt das Vortagestief: Short, wenn das Open unter dem Tief mal (1 minus 0,1 mal der verschobenen 90-Tage-Standardabweichung) liegt.
 - Die Wertspanne aus einem Bewertungsmodell kann die Niveaus bestimmen: Der minimale Wert wird zur Unterstützungslinie und der maximale Wert zur Widerstandslinie.
 - Bewertung spielt im Charting kaum eine Rolle. Ein Weg, sie einzubauen, ist, Unterstützung und Widerstand auf den Preischarts aus der Bewertung zu bestimmen.
+- Gezeichnet wird horizontal durch zwei oder mehr Böden, besser über den Rand der Stauzone, an dem die Masse der Bars stoppte, als über die Extrempreise.
+- Kleine Unterstützung lässt den Trend pausieren, große lässt ihn drehen. Trader kaufen an der Unterstützung, und diese Käufe machen die Wirkung zur sich selbst erfüllenden Erwartung.
+- Unterstützung gibt es, weil Erinnerung, Schmerz und Bedauern die Menge an früheren Umkehrniveaus wieder kaufen lassen.
+- Im Aufwärtstrend wird der Ausbruchspunkt zur Unterstützung, weil Bären dort Shorts decken wollen und Bullen die verpasste Kaufchance nachholen.
 
 ## Voraussetzungen
 
@@ -143,6 +165,12 @@ aktualisiert: 2026-12-13
 - Der Stop kann in den unteren Bereich dieser Unterstützungszone gelegt werden, nachdem der Bruch bestätigt ist.
 - Der Rücktest der neuen Unterstützung soll auf niedrigem Volumen kommen. Steigendes Volumen auf dem Test würde den Schutz infrage stellen.
 - Im Anpassungsbeispiel steht der Basiswert bei 50,00, die Position ist delta-neutral mit Gamma minus 200. Nach einem Fall auf 48,00 werden ungefähr 400 Deltas long geschätzt. Gilt 48,00 als starke Unterstützung und als wahrscheinlicher Rückprall, kann die Delta-Anpassung unterbleiben. Bricht der Markt durch diese Unterstützung weiter nach unten, war das Unterlassen falsch. Genutzt wird das nur, wenn das Urteil häufiger richtig als falsch ist.
+- Für Positionstrades werden Gewinnziele gewöhnlich an frühere Unterstützungen und Widerstände gelegt. Zusammen mit gleitenden Durchschnitten und Hüllen definieren diese Niveaus, was für den Trade genug ist.
+- Die Value Zone zwischen den zwei gleitenden Durchschnitten ist das Gewinnziel des Swingtrades, der nahe einer Kanallinie eröffnet wurde. Bei VRSN wurde gedeckt, als der Tageskurs schon in dieser Zone lag.
+- Der Rücksetzer in die Value Zone ist auch ein Einstieg. EGO wurde auf dem 5-Minuten-Chart gekauft, nachdem der Kurs in die Value Zone zurückgefallen war.
+- Ist der Wochenchart aufwärts, zeigt der Tageschart etwa alle paar Wochen einen Rücksetzer unter die Value Zone. Die Tiefen mehrerer jüngerer Durchstiche unter den langsamen EMA werden gemittelt. Die Kauforder für den nächsten Tag liegt in diesem Abstand unter dem EMA und wird täglich nachgezogen.
+- Im Aufwärtstrend ist das Rauschen der Teil der Tagesrange unter dem Tief des Vortags. SafeZone misst die Abwärtsdurchstiche des 22-Tage-EMA. Der Stop gehört außerhalb dieser durchschnittlichen Unterstützungstests, nicht in das offensichtliche Tief, an dem die Menge steht.
+- Bei IGOI läge der Schutzstop nahe dem letzten Boden um 2 Dollar, während der Kurs knapp über 3 Dollar handelt. Das macht das Risiko je Aktie hoch.
 
 ## Regeln und Kriterien
 
@@ -185,6 +213,10 @@ aktualisiert: 2026-12-13
 - Jahre Intraday-Erfahrung: Bewegungen setzen sich kurzfristig kaum fort, wenn sie den breiten Markt nicht bei steigender Abwärtsbeteiligung, also Volumen und TICK, mitnehmen.
 - Konkrete Gefahrenquellen an diesem Unterstützungstest waren das etablierte Unterstützungsniveau, das Austrocknen von Volumen und TICK und die Nichtbestätigungen von Russell 2000 und NASDAQ 100.
 - Kurzfristige Bewegungen setzen sich kaum fort, wenn sie den breiten Markt nicht bei steigender Abwärtsbeteiligung, Volumen und TICK, mitnehmen.
+- Nähert sich der Preis dem Boden einer Stauzone, wird nach Käufen gesucht. Ein Schluss zurück in der Zone nach einem Fehlausbruch nach unten ist eine Kaufgelegenheit, mit Stop nahe dem Boden des Fehlausbruchs.
+- Nähert sich der gerittene Trend der Unterstützung, wird der Schutzstop enger gezogen.
+- Unterstützung auf dem Wochenchart wiegt schwerer als dieselbe Lage auf dem Tageschart.
+- Zwei Wochen sind minimal, zwei Monate mittel, zwei Jahre groß. Ein Prozent der Marktwerte ist klein, drei Prozent mittel, sieben Prozent oder mehr können einen großen Trend aufhalten. Hohes Volumen stärkt das Niveau, und jeder Abprall macht es stärker. Sehr alte Niveaus werden schwächer.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Risikobetrag
@@ -38,6 +38,12 @@ aktualisiert: 2026-12-13
 - Oft entsteht diese enge Zone nicht; dann wird nicht gehandelt, nur weil ein einzelnes Niveau erreicht ist.
 - Jeder Trade beginnt als Verlierer durch den Bid-Offer-Spread beim Handel zum Markt und durch die Transaktionsgebühr. Ein Tick Ausführungsschaden je Trade plus eine erhebliche Retail-Kommission reicht, damit Daytrader, die sonst breakeven handeln, leicht Tausende Dollar verlieren.
 - Der erfahrene Trader weiß, dass Verluste immer begrenzt werden können. Der panische fühlt sich dazu unfähig.
+- Der Risikobetrag einer offenen Position ist der Dollarabstand vom Einstieg zum aktuellen Stop mal der Stückzahl.
+- 200 Aktien, gekauft zu 50 Dollar, Stop bei 48,50 Dollar, riskieren 1,50 Dollar je Aktie und damit 300 Dollar. Wird der Stop auf Einstand gezogen, wird dieser Betrag null.
+- Bei 50.000 Dollar schreibt der Trader für den kommenden Monat 1.000 Dollar je Trade und 3.000 Dollar für das Konto insgesamt auf. Das sind 2 und 6 Prozent.
+- Vor einem neuen Trade zählt nicht das freie Geld, sondern ob der noch freie Risikobetrag des Monats für diesen Trade reicht. Verluste des Monats plus offene Risiken dürfen 6 Prozent des Anfangskapitals nicht übersteigen.
+- Fehlt Risikobetrag, kann ein offener Gewinn realisiert oder ein Stop enger gelegt werden, um Betrag freizumachen. Der Stop darf dabei nicht zu eng werden.
+- Bei IGOI macht ein Stop nahe 2 Dollar bei einem Kurs knapp über 3 Dollar den Risikobetrag je Aktie hoch und verkleinert die zulässige Stückzahl. Dazu kann das Kapital Monate bis Jahre gebunden sein, und das niedrige Volumen erschwert den Verkauf, wenn die Rallye scheitert.
 
 ## Funktionsweise
 
@@ -58,6 +64,9 @@ aktualisiert: 2026-12-13
 - Der Geldbetrag, den man an einem Tag zu verlieren bereit ist, soll ein Bruchteil des Geldes sein, das man an den besten Tagen verdient.
 - Kein einzelner Tagesverlust darf so groß sein, dass man auf die Woche nicht mehr profitabel sein kann.
 - Geplante Verlustniveaus, gründlich durchgesehen, werden vertraut und halten den Stress bei Widrigkeit auf normalem Niveau.
+- Auf dem Tradebill wird gefragt, wie viele Dollar man auf diesen Trade zu riskieren bereit ist. Diese Zahl darf nie zwei Prozent des Eigenkapitals des Kontos übersteigen, und Elder hält sie gewöhnlich deutlich darunter.
+- Die Größe in Aktien oder Futures-Kontrakten wird aus diesem Dollarbetrag und dem Abstand vom Einstieg zum Stop berechnet, dem Iron Triangle of risk control in Kapitel 50.
+- Nachdem die Stops etwas zu eng waren, verringerte ein leicht höherer Risikobetrag die Whipsaws deutlich und brachte unterm Strich mehr.
 
 ## Risiken und Grenzen
 

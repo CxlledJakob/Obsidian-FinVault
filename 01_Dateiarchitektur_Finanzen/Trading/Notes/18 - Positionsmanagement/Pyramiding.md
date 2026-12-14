@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Pyramiding
@@ -49,6 +49,12 @@ aktualisiert: 2026-12-13
 - Längerfristige Trades werden auf Rücksetzern aufgestockt, nachdem sie in die richtige Richtung gelaufen sind und profitabel bleiben.
 - Das Aufstocken ist an diese Bedingung gebunden und holt keinen verpassten besseren Ausstieg nach.
 - Dieselbe Regel wird mental und später im kleinen Live-Handel geprobt.
+- Die 2-Tage-EMA des Force Index zeigt, wann Positionen aufgestockt werden: im Aufwärtstrend jedes Mal, wenn der Force Index negativ wird, im Abwärtstrend jedes Mal, wenn er positiv wird.
+- Profis eröffnen kleine Anfangspositionen in Futures und pyramidisieren, wenn der Trade in ihre Richtung läuft.
+- Beim Aufstocken fügen sie neue Kontrakte hinzu und ziehen die Stops über den Breakeven hinaus.
+- Die 2-Prozent- und die 6-Prozent-Regel sind die Leitlinien für das Aufstocken gewinnender Positionen.
+- Steigt eine Aktie weit genug, um den Stop über den Einstand zu heben, darf mehr von derselben Aktie gekauft werden. Das Risiko der neuen Position darf höchstens 2 Prozent des Kontokapitals betragen, und das Gesamtrisiko des Kontos muss unter 6 Prozent bleiben.
+- Jede Aufstockung wird als eigener Trade behandelt.
 
 ## Risiken und Grenzen
 

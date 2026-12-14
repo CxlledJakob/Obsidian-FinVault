@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Handelsvolumen
@@ -21,6 +21,9 @@ aktualisiert: 2026-12-13
 - Volumen misst, wie erfolgreich eine Auktionsgelegenheit war.
 - Die gewöhnliche Volumenspalte zeigt nur das Gesamtvolumen zur Preisspanne der Kerze und nicht das Volumen auf den einzelnen Preisniveaus.
 - Volumen ist die Zahl der gehandelten Aktien.
+- Volumen spiegelt die Aktivität von Tradern und Anlegern. Jede Volumeneinheit ist das Handeln zweier Personen: eine verkauft ein Stück oder einen Kontrakt, eine andere kauft es.
+- Das Tagesvolumen ist die Zahl der an einem Tag gehandelten Aktien oder Kontrakte.
+- Joseph Granville sagte, Volumen sei der Dampf, der die Lokomotive antreibt.
 
 ## Kernaussagen
 
@@ -200,6 +203,35 @@ aktualisiert: 2026-12-13
 - Tage mit steigendem Volumen lassen sich mit 1 und Tage mit fallendem Volumen mit 0 codieren, um die Folgerendite danach zu trennen, ob Anstieg oder Rückgang auf steigendem oder fallendem Volumen lag.
 - Schwache gegen starke Tage lassen sich auch am Verhältnis von Up-Volumen zu Down-Volumen festmachen.
 - Excel stößt bei langfristigen Untersuchungen hochfrequenter Daten an Grenzen der Tabellengröße und der Handhabung; dafür empfiehlt er eine saubere Datenbank wie Tick Data und stärkere Werkzeuge als Excel.
+- Echte Ausbrüche werden von schwerem Volumen bestätigt, falsche Ausbrüche von leichtem Volumen.
+- Die Stärke einer Unterstützungs- oder Widerstandszone hängt von Länge, Höhe und dem dort gehandelten Volumen ab. Hohes Volumen zeigt starkes emotionales Commitment, niedriges Volumen schwache Beteiligung.
+- Die Stärke einer Zone lässt sich in Dollar schätzen: Zahl der Tage in der Stauzone mal durchschnittliches Tagesvolumen mal Preis. Verglichen werden nur Zonen derselben Aktie.
+- Der Abstand von Hoch zu Tief eines Bars misst die Konfliktintensität. Ein halb so hoher Bar wie der Durchschnitt zeigt einen schläfrigen Markt, ein doppelt so hoher einen kochenden.
+- Märkte schwanken auf der Suche nach dem Niveau, das das höchste Handelsvolumen erzeugt. Zieht eine Rallye keine Orders an, wird tiefer nach Orders gesucht. Trocknet das Volumen im Rückgang aus, wird höher nach Orders gesucht.
+- Ein 5-Tage-Durchschnitt des Volumens zeigt das öffentliche Interesse. Fällt das Volumen unter diesen Durchschnitt, ist das Interesse am kleinen Trend geringer, und eine Umkehr wird wahrscheinlicher.
+- Übersteigt das Volumen seinen gleitenden Durchschnitt, zeigt das starkes öffentliches Interesse und bestätigt den Preistrend.
+- Ein nach unten zeigender Kangaroo Tail scheitert, weil die tiefen Preise kein Volumen anziehen.
+- Geben Shorts in einer Rally auf, kaufen sie zur Deckung und schieben den Markt höher; der Anstieg füttert sich selbst. Geben Longs in einem Rückgang auf, verkaufen sie und füttern den Fall. Verlierer, die aufgeben, treiben Trends.
+- Ein Trend auf stetigem Volumen läuft wahrscheinlich weiter: neue Verlierer ersetzen die Ausgespülten.
+- Fällt das Volumen, geht der Nachschub an Verlierern aus, und der Trend ist umkehrbereit. Alte Verlierer steigen weiter aus, neue kommen seltener. Fallendes Volumen ist ein Zeichen, dass der Trend gleich umkehrt.
+- Steigendes Volumen in einer Rally bestätigt den Aufwärtstrend und ruft höhere Preise; schrumpfendes Volumen bei Rally-Versuchen warnt die Bullen. Steigendes Volumen kann auch die Kraft der Bären bestätigen.
+- Manche ignorieren Volumen, weil die Preise schon alles Bekannte enthielten und man auf dem Preis bezahlt werde, nicht auf dem Volumen. Profis wissen, dass Volumenanalyse Märkte tiefer verstehen und besser handeln lässt.
+- Ein Stoß extrem hohen Volumens zeigt, dass ein Trend sich seinem Ende nähert und Massen von Verlierern aussteigen. Die meisten Menschen reagieren ähnlich auf Stress und steigen ungefähr gleichzeitig aus. Profis halten nicht aus, während der Markt sie schlägt: sie schließen Verlierer schnell, drehen oder warten bereit zum Wiedereinstieg.
+- Volumenspitzen signalisieren die baldige Umkehr eines Abwärtstrends eher als die eines Aufwärtstrends. Spitzen im Abwärtstrend sind Furcht-Explosionen, kurz und dann umkehrträchtig. Spitzen im Aufwärtstrend treibt Gier; nach einer kurzen Pause setzt der Trend ziemlich wahrscheinlich wieder ein.
+- In Trading Ranges bleibt das Volumen gewöhnlich relativ niedrig, weil wenig Schmerz da ist. Kleine Preisänderungen fühlen sich bequem an, und flache Märkte können lange dauern.
+- Ein Ausbruch ist oft von einem dramatischen Volumenanstieg begleitet, weil Verlierer zu den Ausgängen laufen. Ein Ausbruch auf niedrigem Volumen zeigt wenig emotionales Engagement, und die Preise kehren wahrscheinlich in die Range zurück.
+- Steigendes Volumen in der Rally zeigt nachströmende Käufer und Shorts; die gehenden Verlierer werden ersetzt. Schrumpfendes Volumen in der Rally entzieht dem Aufwärtstrend den Treibstoff.
+- Trocknet das Volumen im Rückgang aus, sind Bären weniger erpicht zu shorten und Bullen laufen nicht mehr hinaus. Fallendes Volumen markiert eine Zone, in der der Abwärtstrend wahrscheinlich umkehrt.
+- Ist das heutige Volumen höher als das gestrige, läuft der heutige Trend wahrscheinlich weiter. Das gilt in allen Zeitebenen.
+- Hohes Volumen ist für einen Markt mindestens 25 Prozent über seinem Durchschnitt der letzten zwei Wochen, niedriges mindestens 25 Prozent darunter. Die Begriffe sind relativ zum eigenen Markt.
+- Hohes Volumen bestätigt Trends. Neuer Kursgipfel und neues Volumenhoch: der Gipfel wird wahrscheinlich erneut getestet oder übertroffen. Neues Kurstief und neues Volumenhoch: der Boden wird wahrscheinlich erneut getestet oder unterschritten.
+- Ein Climax-Boden mit sehr hohem Volumen wird fast immer bei niedrigem Volumen erneut getestet und ist eine ausgezeichnete Kaufgelegenheit.
+- Schrumpfendes Volumen bei laufendem Trend macht den Trend umkehrreif. Ein neues Hoch bei niedrigerem Volumen als am vorigen Hoch: Long-Gewinne mitnehmen oder eine Short-Gelegenheit suchen. In Abwärtstrends funktioniert das schlechter, weil ein Rückgang bei niedrigem Volumen anhalten kann: zum Steigen brauche es Käufe, fallen können Preise aus eigenem Gewicht.
+- Im Rücksetzer gegen den Aufwärtstrend zieht das Volumen oft in der Gewinnmitnahme an. Schrumpft es im weiteren Dip, ist der Verkauf verbraucht; trocknet es aus, geht die Reaktion zu Ende und der Aufwärtstrend setzt wieder ein.
+- Rallyes, die große Abwärtstrends unterbrechen, beginnen oft mit hohem Volumen. Sind die schwachen Bären ausgespült, schrumpft das Volumen und gibt das Short-Signal.
+- Eine 5-Tage-EMA des Volumens: steigend bestätigt sie den Preistrend, fallend zeigt sie Schwäche. Volumenbasierte Indikatoren wie On-Balance Volume, Accumulation/Distribution und Force Index zeitieren genauer als die Volumenbalken.
+- Der Force Index ist das Volumen des Tages mal der Differenz aus heutigem und gestrigem Schluss. Rallyes und Rückgänge auf hohem Volumen haben mehr Trägheit und laufen eher weiter. Niedriges Volumen zeigt einen dünnen Nachschub an Verlierern, und der Trend geht wahrscheinlich zu Ende.
+- Preise spiegeln, was die Teilnehmer denken; Volumen spiegelt die Stärke ihrer Gefühle. Bestätigt das Volumen die Preisänderung nicht, flacht der Force Index ab und warnt vor der Umkehr. Dasselbe gilt, wenn hohes Volumen nur eine kleine Preisbewegung erzeugt.
 
 ## Funktionsweise
 
@@ -224,6 +256,16 @@ aktualisiert: 2026-12-13
 - Im Market-Making-Kalman-Filter hängt die Messunsicherheit Ve von der Handelsgröße ab: ist die Größe T groß gegenüber einer Benchmark Tmax, ist die Unsicherheit des beobachteten Transaktionspreises klein, und umgekehrt.
 - Ist T gleich Tmax, ist diese Unsicherheit null, der Kalman-Gain gleich 1, und der neue Schätzer des Mittelpreises ist exakt der beobachtete Preis.
 - Der Filter gewichtet größere Trades stärker und zusätzlich jüngere Preise stärker. Das entspricht einem volumen- und zeitgewichteten Durchschnittspreis, nicht nur einem VWAP.
+- Volumen wird gewöhnlich als Histogramm unter den Preisen gezeichnet. Seine Änderungen zeigen, wie Bullen und Bären auf Preisschwünge reagieren, und geben Hinweise, ob Trends weiterlaufen oder umkehren.
+- Volumen hängt von der Größe der Handelsmenge und vom Aktivitätsgrad von Käufern und Verkäufern ab. Der Vergleich zweier Märkte zeigt, welcher aktiver oder liquider ist.
+- Es gibt drei Messarten: die tatsächliche Zahl der Aktien oder Kontrakte, die objektivste, so berichtet sie die New York Stock Exchange; die Zahl der Geschäfte, weniger objektiv, weil ein 100-Stück-Geschäft und ein 5000-Stück-Geschäft nicht unterschieden werden, so manche internationalen Börsen; und Tick Volume, die Zahl der Preisänderungen in einer Periode wie 10 Minuten oder einer Stunde, weil die meisten Änderungen einen Tick betragen.
+- Manche Börsen melden kein Intraday-Volumen und zwingen Daytrader, Tick Volume als Ersatz für echtes Volumen zu nutzen.
+- Der Devisenmarkt ist dezentral und meldet kein Volumen; als Ersatz dient das Volumen der Währungs-Futures. Futures der großen Währungen gegen den US-Dollar werden in Chicago und an den elektronischen Börsen gehandelt, und ihre Volumentrends ähneln denen des Devisenmarkts, weil beide auf dieselben Kräfte reagieren.
+- Volumen spiegelt das Ausmaß von finanziellem und emotionalem Engagement sowie von Schmerz. Die Entscheidung kann rational sein, der Kauf oder Verkauf erzeugt bei den meisten aber eine emotionale Bindung. Jeder Tick nimmt Verlierern Geld und gibt es Gewinnern; je größer das Volumen, desto mehr Schmerz im Markt.
+- Eine plötzliche Preisänderung lässt Trader vor Schmerz aus Verlustpositionen springen; wachsen die Verluste allmählich, können Verlierer sehr geduldig sein.
+- Sind die schwachen Hände herausgeschüttelt und bleibt eine Volumenspitze zurück, ist der Markt bereit umzukehren. Trends können lange bei moderatem Volumen laufen und nach einem Volumenstoß erlöschen.
+- Wer eine verlierende Long-Position verkauft, trifft auf einen Short, der decken und Gewinn mitnehmen will, oder auf einen Schnäppchenjäger, dem die Preise zu tief sind. Der Bodenpicker übernimmt die Position des Ausgespülten: er erwischt den Boden oder wird der nächste Verlierer.
+- Wer einen verlierenden Short deckt, trifft auf einen Anleger, der Long-Gewinne mitnimmt, oder auf einen Top-Picker, der shortet, weil ihm die Preise zu hoch sind.
 
 ## Voraussetzungen
 
@@ -316,6 +358,9 @@ aktualisiert: 2026-12-13
 - Auch ein sehr kurzfristiger Trader kann diese Kriterien schnell prüfen, wie ein Jagdpilot in gefährlicher Lage Anzeigen und Radar prüft. Die Furcht ist das Signal, die eigenen Anzeigen zu prüfen.
 - Bewegungen setzen sich kurzfristig kaum fort, wenn sie den breiten Markt nicht bei steigender Abwärtsbeteiligung, Volumen und TICK, mitnehmen.
 - Das durchschnittliche Volumen zu jedem Zeitpunkt des Tages zeigt, ob der Tag langsam und niedrigvolatil oder geschäftig und höhervolatil verläuft, und ob ein Ausbruch aus einer Spanne von großen Teilnehmern getragen wird, die den Wert neu bewerten. Verlangsamt sich dieser Prozess, wird der Handel zurückgenommen.
+- Manche Trader nutzen einen 5-Tage-Durchschnitt des Volumens. Fällt das Volumen unter diesen Durchschnitt, zeigt das geringeres öffentliches Interesse am kleinen Trend und eine wahrscheinliche Umkehr.
+- Übersteigt das Volumen seinen gleitenden Durchschnitt, zeigt das starkes öffentliches Interesse und bestätigt den Preistrend.
+- Durchschnitte eines Indikators werden beim Force Index eingesetzt.
 
 ## Risiken und Grenzen
 

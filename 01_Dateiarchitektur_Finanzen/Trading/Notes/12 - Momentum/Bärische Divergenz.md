@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Bärische Divergenz
@@ -26,6 +26,7 @@ aktualisiert: 2026-12-13
 - Verlangsamt sich ein Preistrend, ohne umzukehren, macht der Momentumtrend oft eine Umkehr und trendet entgegen dem Preis.
 - Eine Preis-Momentum-Divergenz nach unten liegt vor, wenn der Preis ein neues Hoch macht, der Momentum-Indikator aber ein tieferes Hoch.
 - Eine negative Divergenz ist das Zeichen eines möglichen Gipfels.
+- Zeichnet der NH-NL einen tieferen Gipfel, während der Markt auf ein neues Hoch rallyt, entsteht eine bärische Divergenz. Die bullische Führung schwächt sich ab, obwohl der breite Markt höher steht.
 
 ## Kernaussagen
 
@@ -44,6 +45,15 @@ aktualisiert: 2026-12-13
 - Hochs von Bullenmärkten entstehen eher bei ernsthafter negativer Sentiment-Divergenz als bei extrem hohen Sentimentständen. Am letzten Gipfel sind die Zahlen manchmal ungewöhnlich hoch, meist sind Divergenzen wahrscheinlicher.
 - Negative Divergenzen zwischen dem Broker-ETF IAI oder dem Amex Brokers Index und dem S&P Composite helfen, latente Schwächen zu erkennen.
 - Zwischen der Größe der Divergenz und dem Ausmaß der folgenden Preisbewegung besteht kein konsistenter Zusammenhang.
+- Bärische Divergenzen markieren das Ende von Aufwärtstrends und einige der besten Short-Gelegenheiten.
+- Ein Preisschock im Aufwärtstrend, eine große Verkaufswelle ohne genug Käufer, legt den Keim der Umkehr. Mehrere Indikatoren erkennen den Gipfel danach, auch wenn der Markt noch ein neues Hoch setzt, weil der Indikator ein tieferes Hoch zeichnet als in der vorherigen Rallye.
+- Bärische Divergenzen entstehen in Aufwärtstrends und identifizieren Marktgipfel; sie führen gewöhnlich zu scharfen Brüchen.
+- Eine klassische bärische Divergenz liegt vor, wenn die Preise ein neues Hoch erreichen und dann zurücksetzen, wobei der Oszillator unter seine Nulllinie fällt, die Preise sich fangen und zu einem höheren Hoch steigen, der Oszillator aber einen niedrigeren Gipfel erreicht als in der vorherigen Rally.
+- Eine bärische Divergenz zeigt, dass den Bullen die Kraft ausgeht, die Preise aus Trägheit steigen und die Bären bereit sind, die Kontrolle zu übernehmen.
+- Der Bruch der Mittellinie zwischen den zwei Indikatorgipfeln ist zwingend: das MACD-Histogramm muss unter seine Nulllinie fallen, bevor es zum zweiten Gipfel steigt.
+- Das Verkaufssignal entsteht, wenn das MACD-Histogramm vom zweiten Gipfel nach unten tickt; auf ein erneutes Kreuzen unter die Mittellinie wird nicht gewartet. Das Signal liegt vor, wenn es über null aufhört zu steigen und einen kürzeren Balken zeichnet als den vorherigen.
+- Gültige Divergenzen springen aus dem Chart; braucht man ein Lineal, wird angenommen, dass keine vorliegt.
+- Ein Gipfel des MACD-Histogramms ist keine Divergenz, wenn das Tal in seiner Mitte nie unter null gesunken ist.
 
 ## Funktionsweise
 
@@ -54,6 +64,14 @@ aktualisiert: 2026-12-13
 - Heiby setzte eine Divergenz nach Kanalnormierung als gegeben, wenn eine Reihe bei 75 oder darüber und die andere bei 25 oder darunter lag.
 - Die erste Indikatorformel, Kanalnormierung der Begleitreihe minus Kanalnormierung des S&P 500, hat einen möglichen Wertebereich von −100 bis +100.
 - Die doppelte Kanalnormierung über das Zehnfache des ersten Look-back gleicht die unterschiedlichen Schwankungsbreiten der 38 Paare aus; der modifizierte Indikator läuft etwa von 0 bis 100.
+- Bei VRSN schloss der Ausbruch über dem Widerstand, während das MACD-Histogramm nicht über null steigen konnte. Am nächsten Tag öffnete die Aktie wieder unter der Linie, ein falscher Aufwärtsbruch, und das Histogramm tickte nach unten. Damit war die bärische Divergenz vollständig, und der Short wurde sofort eröffnet.
+- Im Daytrade wird beim ersten Zeichen einer Divergenz gegen den eigenen Trade ausgestiegen, auch wenn das ursprüngliche Ziel noch nicht ausgeführt ist.
+- Bei EGO entstanden auf dem 5-Minuten-Chart bärische Divergenzen. Die Verkaufsorder bei 9,75 Dollar war das Tageshoch und wurde nicht gefüllt. Die Order wurde auf 9,70 Dollar gesenkt und ausgeführt.
+- Das Hauptsystem umfasst den falschen Bruch mit bärischer oder bullischer Divergenz. Der Scanner markiert mögliche oder tatsächliche bärische Divergenzen mit roten Punkten über der Bar.
+- Er sucht Werte, die die Teile A und B einer möglichen Divergenz abgeschlossen haben. Sobald das zweite Top, Teil C, entsteht, erscheinen die Punkte. Der Scan ist kein automatischer Trade. Der Händler muss das Niveau festlegen, an dem die Divergenz vollständig wäre, und Einstieg, Ziel und Stop aufschreiben.
+- Mehrere Wochen lang kamen aus den 500 S&P-Werten auf Wochen- und Tagescharts 70 bis 80 bärische Kandidaten und nur vier bis fünf bullische. Dieses Ungleichgewicht las Elder als einen Markt an der Klippe und suchte Shorts.
+- Neben dem Hauptsystem werden gelegentlich Rallyes in Abwärtstrends geshortet. Selten wird gegen das Extrem gehandelt: Aktien, deren wilde Rallye ins Stocken gerät.
+- Die Wochenliste wird auf fünf oder sechs Werte mit den attraktivsten Mustern und den besten Chance-Risiko-Verhältnissen gekürzt.
 
 ## Voraussetzungen
 
@@ -61,6 +79,7 @@ aktualisiert: 2026-12-13
 ## Anwendung im Trading
 
 - Eine negative Divergenz wird nicht sofort verkauft. Verkauft wird, wenn ein Trendbruch im Preis die Divergenz bestätigt, weil sich noch eine weitere Divergenz entwickeln kann.
+- Das Trade Apgar zum Shorten nutzt die Strategie „divergence with a false breakout“ und ist das Spiegelbild des Trade Apgar für Käufe derselben Strategie.
 
 ## Regeln und Kriterien
 
@@ -74,6 +93,34 @@ aktualisiert: 2026-12-13
 - Steigt ein Oszillator nach einer negativen Divergenz kaum über das Gleichgewichtsniveau und bestätigt der Preis das, folgt gewöhnlich ein überdurchschnittlicher Rückgang.
 - Eine komplexe Divergenz entsteht in der Darstellung, wenn zwei Indikatoren mit weit verschiedenen Zeitspannen übereinanderliegen.
 - Ein gleichzeitiger Trendlinienbruch von Preis und Momentum macht das Signal gewöhnlich viel stärker.
+- Die handelbarsten Divergenzen haben nach Kerry Lovvorn einen Abstand der zwei Gipfel zwischen 20 und 40 Balken, näher an 20 ist besser; die zwei Gipfel dürfen nicht zu weit auseinanderliegen. 20 Balken sind 20 Wochen auf dem Wochenchart und 20 Tage auf dem Tageschart.
+- Die besten Signale kommen von Divergenzen, deren zweiter Gipfel höchstens halb so hoch ist wie der erste.
+- Ein flacherer zweiter Gipfel der MACD-Linien zwischen den zwei Histogramm-Gipfeln bestätigt die bärische Divergenz und zeigt, dass der kommende Abwärtstrend wahrscheinlich besonders schwer wird.
+- Divergenzen mit fehlender rechter Schulter, bei denen der zweite Gipfel die Nulllinie nicht kreuzt, sind selten, erzeugen aber sehr starke Signale; sie sind nichts für Anfänger und stehen im E-Book Two Roads Diverged: Trading Divergences.
+- Eine bärische Stochastic-Divergenz liegt vor, wenn der Preis ein neues Hoch macht, der Stochastic aber einen niedrigeren Gipfel zeichnet als in der vorherigen Rally: die Bullen werden schwächer, und die Preise steigen aus Trägheit.
+- Sobald der Stochastic vom zweiten Gipfel nach unten dreht, wird geshortet und der Schutzstop über den letzten Kursgipfel gelegt.
+- Die besten Stochastic-Verkaufssignale entstehen, wenn der erste Gipfel über der oberen Referenzlinie liegt und der zweite darunter.
+- Eine bärische RSI-Divergenz gibt ein Verkaufssignal, wenn der Preis einen neuen Gipfel macht, der RSI aber einen niedrigeren Gipfel als in der vorherigen Rally. Geshortet wird, sobald der RSI vom zweiten Gipfel nach unten dreht, mit Schutzstop über dem letzten kleineren Hoch.
+- RSI-Verkaufssignale sind besonders stark, wenn der erste RSI-Gipfel über seiner oberen Referenzlinie liegt und der zweite darunter.
+- Ein sehr starkes RSI-Verkaufssignal ist eine bärische Divergenz, bei der die Aktie ein neues Hoch macht, der RSI seine obere Referenzlinie aber nicht erreicht und damit die verborgene Schwäche der Rally zeigt.
+- Divergenzen stehen beim Stochastic an erster Stelle der drei Signalarten, vor dem Niveau der Linien und vor ihrer Richtung.
+- Rallyen die Preise, verkaufen sie ab und steigen dann auf ein neues Hoch, das On-Balance Volume aber nur auf ein niedrigeres Hoch, entsteht eine bärische Divergenz und ein Verkaufssignal.
+- Langfristige OBV-Divergenzen wiegen schwerer als kurzfristige; Divergenzen über mehrere Wochen sind stärker als solche über wenige Tage.
+- Erreicht der Preis ein neues Hoch und Accumulation/Distribution nur einen niedrigeren Gipfel, wird geshortet. Diese bärische Divergenz zeigt, dass die Profis in die Rally verkaufen.
+- Eine bärische Divergenz der 2-Tage-EMA des Force Index liegt vor, wenn der Preis ein neues Hoch macht und der Force Index einen niedrigeren zweiten Gipfel zeichnet. Das sind starke Verkaufssignale.
+- Erreicht der Preis ein neues Hoch und die 13-Tage-EMA des Force Index einen niedrigeren Gipfel, verlieren die Bullen Kraft und die Bären sind bereit zu übernehmen.
+- Damit die Divergenz der 13-Tage-EMA des Force Index legitim ist, muss der Indikator einen neuen Gipfel machen, unter seine Nulllinie fallen und dann wieder darüber steigen, aber auf einen niedrigeren Gipfel. Ohne dieses Kreuzen gibt es keine legitime Divergenz.
+- Rallyt der Markt und der Climax-Indikator, die Summe der Net-Field-Trends der 30 Dow-Aktien, macht einen niedrigeren Gipfel, ist das ein Verkaufssignal.
+- Bärische Divergenzen markieren oft die Enden von Aufwärtstrends. Zu beachten ist die Höhe des zweiten Gipfels.
+- Liegt der zweite NH-NL-Gipfel nur knapp über null, in den niedrigen Hundertern, steht wahrscheinlich eine große Umkehr bevor, und es ist Zeit, short zu gehen.
+- Liegt der letzte Gipfel in den hohen Hundertern, ist die Aufwärtsführung stark genug, um einen Zusammenbruch des Marktes zu verhindern.
+- Erreicht der Aktienmarkt einen neuen Gipfel, die Advance-Decline-Linie aber einen tieferen Gipfel als in der vorherigen Rally, nehmen weniger Aktien teil, und die Rally kann nahe am Ende sein.
+- Diese Signale gehen Umkehren gewöhnlich um Wochen, wenn nicht Monate, voraus.
+- Bärische Divergenzen an Markttops entwickeln sich langsamer als bullische Divergenzen an Böden: schnell kaufen und langsam verkaufen.
+- Rote diagonale Pfeile im Wochenchart markieren große bärische Divergenzen des wöchentlichen NH-NL.
+- Wenn der Trend des Most Active Stocks Indicator von den Preistrends divergierte, war der Markt besonders wahrscheinlich zur Umkehr.
+- Ein Verkaufssignal entsteht, wenn die Preise die obere Kanallinie erreichen und ein Indikator wie das MACD-Histogramm eine bärische Divergenz zeichnet. Die Bullen werden schwach, während die Preise überdehnt sind.
+- Short-Gelegenheiten auf dem Tageschart werden gesucht, wenn die Preise auf dem Wochenchart sinken.
 
 ## Risiken und Grenzen
 
@@ -84,6 +131,8 @@ aktualisiert: 2026-12-13
 - Ganze Tradingpläne auf Preis-Momentum-Divergenz mit gut gewählten Beispielen hat er nie Geld verdienen sehen; sie werden an naive Trader verkauft, die nicht selbst prüfen, wie nützlich oder nutzlos die Setups sind.
 - In Artikeln wurden auf denselben Chartdaten identische Divergenz-Setups ignoriert, die Verluste gebracht hätten.
 - Er hält veröffentlichte Momentumsysteme, die Einstellungen an historischen Daten optimieren und erstaunliche Ergebnisse behaupten, für Unsinn und fordert jeden Indikator-Anhänger heraus, ein auf einem einzelnen Indikator dauerhaft profitables System für einen beliebigen Markt zu belegen.
+- Weigert sich der Markt, auf ein zuverlässiges Divergenzmuster mit der erwarteten Bewegung zu reagieren, und laufen die Preise in die Gegenrichtung, ist das das Hound-of-the-Baskervilles-Signal, benannt nach dem Hund, der nicht bellte: das Signal ist das Ausbleiben der erwarteten Handlung.
+- Bricht eine bärische Divergenz ab und steigen die Preise weiter, darf Elder long gehen; das ist seine Ausnahme von der Ablehnung von Stop-and-Reverse-Orders.
 
 ## Beispiele
 
@@ -92,6 +141,13 @@ aktualisiert: 2026-12-13
 - Die gewählte Anleiheperiode von 18 Monaten enthält einen längeren Zyklus der Preis-Momentum-Divergenz: Das Wochenmomentum war bärisch, während die Anleihepreise seitwärts bis aufwärts liefen und die Periode mit wenig Nettogewinn endete.
 - Eine negative Preis-Diskrepanz-Divergenz ist ein benanntes Momentum-Phänomen an Punkt A eines der Charts.
 - Ein bärischer Extreme Swing ist das Phänomen, das im anderen Chart an Punkt A beginnt. Die Preisaktion bis dorthin dauert mindestens ein Jahr.
+- Steigt das MACD-Histogramm über seinen vorherigen Gipfel, sind die Bullen extrem stark, und der Kursgipfel wird wahrscheinlich erneut getestet oder übertroffen.
+- Fällt das MACD-Histogramm unter die Mittellinie, bricht es dem Bullen das Rückgrat; ein Stoß der Preise unter die Value Zone zwischen den zwei gleitenden Durchschnitten ist ein ziemlich häufiges Ziel von Brüchen im Bullenmarkt.
+- Im Bereich B des A/D-Beispiels drücken die Preise höher, während eine Abwärtsdrehung der Advance-Decline-Linie einen Rückgang verlangt.
+- Im SIX-Chart erreicht Fläche E die obere Kanallinie, und ein neues Rekordhoch des MACD-Histogramms legt nahe, dass dieses Hoch erneut getestet oder überschritten wird.
+- Fläche F ist der Rücklauf zum Wert. Das MACD-Histogramm bricht unter null und schafft das Setup für eine mögliche bärische Divergenz. Ein Kauf zurück zum vorherigen Hoch bleibt noch möglich.
+- Fläche G ist Verkauf und Short: Die Preise erreichen die obere Kanallinie, und das MACD-Histogramm zeichnet zwischen den Tops E und G eine bärische Divergenz mit einem Bruch bei F.
+- ISRG zeigt einen falschen Aufwärtsbruch mit bärischer Divergenz. Das Impulse-System wechselt von Grün auf Blau und erlaubt den Short. Hoch C bei 447,75 Dollar überstieg das alte Hoch von 447,50 Dollar um 25 Cent.
 
 ## Unterschiedliche Quellenpositionen
 

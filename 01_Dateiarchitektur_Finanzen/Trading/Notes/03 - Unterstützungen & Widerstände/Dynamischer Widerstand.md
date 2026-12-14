@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Dynamischer Widerstand
@@ -32,6 +32,15 @@ aktualisiert: 2026-12-13
 - In einem steigenden Markt heißt die obere Linie des Trendkanals Return-Linie.
 - Wird eine verletzte Trendlinie verlängert und der Preis kehrt zu ihr zurück, kehrt sich ihre Rolle um: was Unterstützung war, wird Widerstand, und umgekehrt.
 - Ein Fehlausbruch über die Linie, im Beispiel der Rechtspfeil am Gipfel 1987, zeigt ihre Bedeutung als Widerstand, weil der Preis darüber nicht halten konnte.
+- Ein fallender gleitender Durchschnitt dient als Decke über den Preisen. Geshortet wird nahe diesem fallenden Durchschnitt.
+- Fällt der EMA, wird geshortet, wenn der Preis zum EMA hin rallyt, mit Schutzstop über dem letzten kleinen Hoch.
+- Ein fallender gleitender Durchschnitt dient als Decke über den Preisen, und es lohnt sich, nahe einem fallenden Durchschnitt short zu gehen.
+- Ein Kanal besteht aus zwei Linien, die parallel zu einem gleitenden Durchschnitt gezogen werden; der Abstand der oberen und unteren Linie heißt mal Höhe, mal Breite und meint dasselbe Maß.
+- Ein gut gezeichneter Kanal soll ungefähr 95 Prozent aller Preise der letzten 100 Bars enthalten.
+- Längerfristige Märkte haben breitere Kanäle, weil Preise in 100 Wochen größere Strecken zurücklegen als in 100 Tagen; volatile Märkte haben breitere oder höhere Kanäle als ruhige Märkte.
+- Die schnelle MA setzt die Grenze der Value Zone, die langsame EMA hilft, den Trend zu erkennen; die Parameter werden so gewählt, dass der langfristige Durchschnitt ungefähr doppelt so lang ist wie der kurzfristige EMA.
+- Beim Shorten lohnt es sich, eine Rally in die Value Zone zwischen den zwei EMAs abzuwarten, statt in den Preiseinbruch hinein short zu verkaufen.
+- Im Abwärtstrend bietet ein Rücklauf zur Value Zone eine Short-Gelegenheit.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-11
+aktualisiert: 2026-12-14
 ---
 
 # Bid
@@ -47,6 +47,9 @@ aktualisiert: 2026-12-11
 - Ein Bid-Preis ist der Betrag, der für den Kauf eines Wertpapiers geboten wird.
 - Im Freiverkehr, wo oft keine Information über die letzte Transaktion vorliegt, kann der Broker nur Bid- und Ask-Preise einholen.
 - Bei „10 1/2 bid, 10 5/8 asked“ waren die Bieter bereit, 10,50 Dollar je Aktie zu zahlen. Heute lautet eine enge Notiz etwa 10,50 Dollar Bid und 10,51 Dollar Asked.
+- Der Bid ist das, was ein Käufer für die Ware bietet; ein Verkäufer kann warten, bis die Preise steigen, oder das niedrigere Gebot annehmen.
+- Ein Trade entsteht auch, wenn ein eifriger Bär die Bedingungen des Käufers akzeptiert und etwas billiger verkauft.
+- Hält ein Verkäufer auf einen höheren Preis aus, kann ein anderer zu einem niedrigeren Preis dazwischentreten; die Unentschiedenen machen Verkäufer deshalb eher bereit, zum Bid zu handeln.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Abwärtstrend
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-13
 ## Kurzdefinition
 
 - Im frühen Abwärtstrend besteht hohes Vertrauen, dass der aktuelle Preis für den Käufer unfair ist.
+- In einem vollkommenen Abwärtstrend fällt jeder Rückgang auf ein tieferes Tief als der vorige, und jede Rallye endet tiefer als die vorige. Vollkommene Muster sind selten, und die Abweichungen erschweren die Arbeit.
 
 ## Kernaussagen
 
@@ -100,6 +101,41 @@ aktualisiert: 2026-12-13
 - Das Umkehrsignal einer Serie fallender Tiefs lag im Beispiel bei E und nicht bei D, weil die Serie fallender Tiefs bei D noch intakt war.
 - Bei B war die Serie steigender Hochs und Tiefs nicht umgekehrt: gedreht hatten nur die steigenden Tiefs, die steigenden Hochs blieben intakt.
 - Die Beziehung zwischen Preis und Ichimoku-Wolke identifiziert grundlegende Abwärtstrends.
+- Im Abwärtstrend fühlen sich die Bären optimistisch und verkaufen auch zu tieferen Preisen short, während ängstliche Bullen nur mit Abschlag kaufen.
+- Solange sich die Bären als Gewinner fühlen, verkaufen sie weiter tiefer, und der Abwärtstrend hält an. Er endet, wenn die Bären vorsichtig werden und sich weigern, zu noch tieferen Preisen zu verkaufen.
+- Märkte fallen aus Angst der Bullen und Gier der Bären. Bären shorten normalerweise lieber in Rallyes; erwarten sie großen Gewinn im Rückgang, shorten sie auch auf dem Weg nach unten.
+- Ängstliche Käufer kaufen nur unter dem Markt. Solange Shortseller diese Bids bedienen, läuft der Rückgang weiter.
+- Schmelzen die Gewinne der Bullen zu Verlusten, verkaufen sie in Panik zu fast jedem Preis und treffen die Bids unter dem Markt. Panikverkäufe lassen Märkte schnell fallen.
+- Im Abwärtstrend stocken belohnte Bären ihre Shorts auf, neue Bären kommen hinzu, und Bullen, die Geld verlieren, stoßen Positionen ab oder wechseln die Seite. Dieses Verkaufen drückt die Märkte weiter.
+- Ein Preisschock, bei dem Kauforders die verfügbaren Verkaufsorders aufsaugen und den Markt heben, legt den Keim der Umkehr: die Bären werden ängstlicher, die Bullen mutiger.
+- Selbst wenn die Preise danach ein neues Tief erreichen, zeigen mehrere Indikatoren die Schwäche der Bären über eine bullische Divergenz, bei der der Indikator einen flacheren Boden zeichnet als im vorherigen Rückgang.
+- Je länger ein Rückgang dauert, desto mehr Analysten geraten in bärische Schwermut und übersehen bullische Zeichen.
+- Ein Abwärtstrend entsteht, wenn die Bären aggressiver sind. Hebt eine Kaufwelle die Preise, shorten sie in diese Rallye, stoppen sie und schicken die Preise auf neue Tiefs.
+- Im Bärenmarkt wird das Wochenhoch oft am Montag oder Dienstag gesetzt und ein neues Tief gegen Ende der Woche.
+- Schluss unter der Eröffnung spricht dafür, dass die Profis bärischer waren als die Amateure. Es zahlt sich aus, mit den Profis zu handeln.
+- Schließt der Preis nahe dem Tief des Bars, haben die Bären diesen Bar gewonnen.
+- Das Tief eines Bars ist die maximale Kraft der Bären in diesem Bar. Das Tief eines Tagesbars gilt für den Tag, das eines Wochenbars für die Woche.
+- Ein fallender gleitender Durchschnitt dient als Decke über den Preisen, und es lohnt sich, nahe einem fallenden Durchschnitt short zu gehen.
+- Liegt die geglättete negative Directional Line −DI13 über der positiven +DI13, ist der Trend abwärts; die Kreuzung der beiden Linien gibt das Signal.
+- Steigt die negative Directional Line über die positive, sind die bärischen Trader stärker, und gehandelt wird mit der oberen Directional Line.
+- Fällt die schnelle MACD-Linie unter die langsame Signallinie, dominieren die Bären, und es lohnt sich, von der Short-Seite zu handeln.
+- Ein fallendes MACD-Histogramm zeigt, dass die Bären stärker werden als zuvor.
+- Ein neues Tief des täglichen MACD-Histogramms über die letzten drei Monate zeigt sehr starke Bären und wahrscheinlich tiefere Preise.
+- Fällt das MACD-Histogramm in einem Abwärtstrend auf ein neues Tief, sind die Bären stark, und die Preise testen ihr letztes Tief wahrscheinlich erneut oder unterschreiten es.
+- Die Abwärtsumkehr des langsamen EMA markiert das Ende des Aufwärtstrends.
+- Ein flacherer zweiter Gipfel der MACD-Linien, der einen flacheren zweiten Histogramm-Gipfel bestätigt, zeigt, dass der kommende Abwärtstrend wahrscheinlich besonders schwer wird.
+- Short wird nur gehandelt, wenn die negative Directional Line über der positiven liegt; die beste Zeit ist, wenn der ADX steigt und die dominante Gruppe stärker wird.
+- Geben Longs in einem Rückgang auf, verkaufen sie und drücken den Markt tiefer; fallende Preise spülen weitere Longs aus, und der Rückgang füttert sich selbst.
+- Ein Rückgang kann bei niedrigem Volumen anhalten. An der Wall Street heißt es, zum Steigen brauche es Käufe, fallen können Preise aus eigenem Gewicht. Die Methode, an einem neuen Hoch bei niedrigerem Volumen Gewinne zu nehmen oder zu shorten, funktioniert in Abwärtstrends schlechter.
+- Trocknet das Volumen im Rückgang aus, sind Bären weniger erpicht zu shorten und Bullen laufen nicht mehr zum Ausgang. Die klugen Bullen haben längst verkauft, die schwachen sind herausgeschüttelt. Fallendes Volumen zeigt, dass die verbliebenen Bullen mehr Schmerz ertragen, tiefere Taschen haben oder später gekauft haben, oder beides, und markiert eine Zone, in der der Abwärtstrend wahrscheinlich umkehrt.
+- Volumenspitzen im Abwärtstrend sind Ausbrüche von Furcht. Furcht ist stark, aber kurz: die Leute laufen schnell, werfen Stücke ab, und der Trend kehrt dann wahrscheinlich um. Volumenspitzen signalisieren die baldige Umkehr eines Abwärtstrends eher als die eines Aufwärtstrends.
+- Fällt der Markt auf ein neues Tief und das Volumen auf ein neues Hoch, wird dieser Boden wahrscheinlich erneut getestet oder unterschritten. Ein Climax-Boden mit sehr hohem Volumen wird fast immer bei niedrigem Volumen erneut getestet und bietet eine ausgezeichnete Kaufgelegenheit.
+- Große Abwärtstrends werden oft von Rallyes unterbrochen, die mit hohem Volumen beginnen. Sind die schwachen Bären ausgespült, schrumpft das Volumen und gibt das Signal zu shorten.
+- Als Faustregel gilt in allen Zeitebenen: ist das heutige Volumen höher als das gestrige, läuft der heutige Trend wahrscheinlich weiter.
+- Liegt die 13-Tage-EMA des Force Index unter null, haben die Bären das Sagen. Ein neues Tief bestätigt den Rückgang. Altert der Abwärtstrend, fallen die Preise langsamer oder das Volumen trocknet aus, und eine Umkehr steht an.
+- Steigt das Open Interest im Abwärtstrend, verkaufen Shorts aggressiv, während Bodenpicker kaufen. Diese Schnäppchenjäger steigen aus, wenn fallende Preise sie treffen, und ihr Verkauf drückt die Preise noch tiefer.
+- Bleibt das Open Interest im Rückgang flach, wächst der Nachschub an Bodenpickern nicht mehr. Flaches Open Interest ist ein gelbes Licht: der Trend altert, und die besten Gewinne liegen wahrscheinlich hinter ihm.
+- Fallendes Open Interest zeigt, dass Verlierer gehen und Gewinner kassieren, und warnt, einen Abwärtstrend nicht zu überziehen.
 
 ## Funktionsweise
 
@@ -123,6 +159,12 @@ aktualisiert: 2026-12-13
 - Wenn Muster, Preis und Momentum typisch für den Abschluss eines Fünf-Wellen-Trendtiefs stehen, ist das Abwärtspotenzial relativ begrenzt, um zu prüfen, ob das Tief fertig ist, und das Aufwärtspotenzial erheblich.
 - Ob dieses Tief eine Trendumkehr ist, der ein erheblicher Anstieg folgt, bleibt unbekannt; der Markt kann tiefer weiterlaufen.
 - Fiel der ES weiter und erreichte 1405,50, war jede Momentum- oder Musterumkehr als Signal für ein mögliches Tief der Welle 5 sehr aufmerksam zu beobachten.
+- Im Abwärtstrend wird der Stärke gefolgt und geshortet. Der Trend bekommt den Vorteil des Zweifels und einen weiteren Stop, damit man nicht leicht herausgeschüttelt wird.
+- Fällt der EMA, wird der Markt von der Short-Seite gehandelt. Geshortet wird, wenn der Preis zum EMA hin rallyt, mit Schutzstop über dem letzten kleinen Hoch. Der Stop wird auf Breakeven nachgezogen, sobald die Preise fallen.
+- Dieselbe Abwägung wie im Aufwärtstrend gilt für Shorts: sofort einsteigen heißt weitere Stops und höheres Risiko, auf den Rücksetzer warten heißt kleineres Risiko und ein überfülltes Feld. Ein tiefer Rücksetzer kann die Umkehr einleiten.
+- Im Trend werden kleinere Positionen mit weiteren Stops gehalten, damit Gegenschwünge nicht herausschütteln und das Risiko begrenzt bleibt.
+- Ein Abwärtstrend verzeiht einen unsauberen Einstieg, solange die Richtung stimmt. In der Range muss der Einstieg präzise sein, weil das Gewinnpotenzial begrenzt ist.
+- Ein nach unten zeigender Kangaroo Tail beendet den Abwärtslauf: der hohe Bar wird abgelehnt, der folgende Bar hat normale Höhe, und der Trend dreht nach oben.
 
 ## Regeln und Kriterien
 
@@ -172,6 +214,31 @@ aktualisiert: 2026-12-13
 - Eine Korrektur soll das Extrem nicht nehmen, das den vorherigen Trend eröffnet hat, sondern die Richtung vor der Korrektur fortsetzen und ein neues Extrem machen.
 - Ein Hoch im Time Band soll den Hochs der Rohdatenperiode vergleichbar sein. Das Band sagt nicht, ob dieses Hoch bedeutender wird als die jüngsten Hochs.
 - Deuten Muster, Preis oder das Momentum der größeren Zeitebene auf eine Umkehr größeren Grades, hilft das Time Band, das enge Zeitfenster zu finden, in dem das Hoch oder Tief größeren Grades abgeschlossen sein sollte.
+- Ein neues Tief im NH-NL zeigt, dass der Abwärtstrend gut geführt ist und wahrscheinlich anhält. Laufen die Offiziere schneller als die Mannschaft, wird das Regiment wahrscheinlich aufgerieben.
+- Fallen die Aktien, dreht der NH-NL aber nach oben, ist der Abwärtstrend nicht gut geführt, und es ist Zeit, Shorts zu decken.
+- Fällt der NH-NL zusammen mit dem Markt, bestätigt das den Abwärtstrend.
+- Fällt der NH-NL unter null, ist die bärische Führung stark, und es ist sicher, Shorts zu halten und sogar aufzustocken.
+- Begleitet ein neues Markttief ein neues Tief im NH-NL, sind die Bären gut geführt und der Abwärtstrend hält wahrscheinlich an.
+- Sinkt das letzte NH-NL-Tief tief, haben die Bären noch Kraft, und der Abwärtstrend kann pausieren, aber nicht umkehren.
+- In einem breiten Abwärtstrend schrumpft die Zahl der Aktien über ihren gleitenden Durchschnitten weiter.
+- Ein Rückgang vertieft sich wahrscheinlich, wenn die Advance-Decline-Linie im Gleichschritt mit dem Dow auf ein neues Tief fällt.
+- Liegt der Wochentrend unten, wird eine Rally eines Tagesoszillators abgewartet und eine Short-Order über dem schnellen EMA des Tagescharts auf dem Niveau einer durchschnittlichen Aufwärtsdurchdringung platziert.
+- Alternativ liegt die Short-Order einen Tick unter dem Tief des letzten Balkens; sobald der Markt nach unten dreht, erfolgt der Einstieg auf der Short-Seite automatisch.
+- Läuft die Rally weiter, wird die Verkaufsorder täglich angehoben. Die nachgezogene Sell-Stop-Technik soll einen Intraday-Abwärtsausbruch aus einem Tagesaufwärtstrend in Richtung des Wochenabwärtstrends fangen.
+- Ein fallender EMA zeigt bärische Trägheit. Fallen EMA und MACD-Histogramm, besonders über null, ist der Impuls rot und bärisch: Kaufen ist verboten, Shorten oder Abseitsstehen ist erlaubt.
+- Ist auch nur der Wochen- oder der Tagesbalken des Impulse-Systems rot, ist kein Kauf erlaubt.
+- Fällt eine Aktie und zeigt auch nur einer der beiden Charts Woche oder Tag weiter Rot, ist der Abwärtstrend noch in Kraft und Kaufen nicht erlaubt.
+- An einem roten Balken dominieren die Bären, und der Abwärtstrend ist voll in Gang.
+- Bildet eine Aktie ein Top und ist auch nur der Wochen- oder der Tagesimpuls grün, lebt der Aufwärtstrend, und Shorten ist nicht erlaubt. Verschwindet Grün auf beiden Zeitebenen, darf geshortet werden.
+- Für einen Short wird gewartet, bis der Tagesimpuls Grün verliert und blau oder rot wird, und danach bis der Wochenchart seine grüne Farbe verliert.
+- Shorts werden gedeckt, sobald das Impulse-System auch nur auf einer der beiden Zeitebenen aufhört, rot zu sein. Der dynamischste Teil des Rückgangs ist dann vorbei.
+- Wird das Impulse-System grün, während eine Short-Position läuft, ist die Short-Position zu decken.
+- Eine Rally, die die obere Kanallinie nicht erreicht, ist ein bärisches Zeichen, weil die Bullen schwächer werden.
+- In einem scharfen Abwärtstrend zeigt ein Bruch unter die untere Kanallinie, dass ein Rücklauf zum gleitenden Durchschnitt wahrscheinlich ist und eine weitere Short-Gelegenheit bietet. Die Rückkehr zur unteren Kanallinie ist der Zeitpunkt, Shorts zu decken.
+- Fällt der Kanal, wird in der Wertzone zwischen schnellem und langsamem Durchschnitt geshortet und an der unteren Kanallinie gedeckt.
+- Short-Gelegenheiten werden auf dem Tageschart gesucht, wenn die Preise auf dem Wochenchart sinken.
+- Ein Verkaufssignal entsteht, wenn die Preise die obere Kanallinie erreichen und ein Indikator wie das MACD-Histogramm eine bärische Divergenz zeichnet.
+- Eine strenge Regel verbietet, unter der unteren Kanallinie zu shorten. Ein durchstartender Trend kann dadurch verpasst werden, die Sicherheit steigt aber stark.
 
 ## Risiken und Grenzen
 
@@ -181,6 +248,7 @@ aktualisiert: 2026-12-13
 - Ein Trade gegen den dominanten Trend ist riskanter und wird nur kurz gehalten.
 - Nicht jedes Dual-Time-Frame-Setup wird profitabel; der Autor nutzt die Periode mit den fehlgeschlagenen Shorts ausdrücklich, um die Realitäten des Handels zu zeigen.
 - Auch nach einer wöchentlichen bärischen Umkehr mit anschließendem Fall von fast fünf Punkten kann das Setup der kleineren Zeitebene ausbleiben oder einen Verlust bringen.
+- Was auf dem Tageschart wie ein Abwärtstrend aussieht, kann auf dem Stundenchart nur eine von mehreren Bewegungen in einer Range sein, und auf dem Wochenchart nur ein Fleck in einer flachen Lage.
 
 ## Beispiele
 

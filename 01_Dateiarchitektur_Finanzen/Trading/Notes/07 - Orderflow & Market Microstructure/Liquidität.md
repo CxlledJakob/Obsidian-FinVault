@@ -268,6 +268,16 @@ aktualisiert: 2026-12-14
 - Je größer die Pools, desto weniger bewegt der eigene Einsatz die Quote.
 - An einer Bahn mit großen Pools wie Santa Anita beträgt der durchschnittliche Systemeinsatz etwa 7 Prozent des Wettpools, und die eigenen Wetten verändern die Quote wenig.
 - Kleinere und größere Bahnen wurden für die Einsatzregressionen simuliert, indem die Pools von Exhibition Park mit Konstanten skaliert wurden.
+- Um Slippage zu senken, liquide Märkte mit hohem Volumen handeln und dünn gehandelte Aktien meiden, weil die Slippage dort tendenziell höher ist.
+- An einem ruhigen Tag in einer aktiv gehandelten Aktie, einem Future oder einer Option ist der Bid-Ask-Spread oft nur ein Tick; in dünn gehandelten Papieren verlangen die dominierenden Profis über weitere Spreads hohe Gebühren.
+- Der Vergleich der Volumina zweier Märkte zeigt, welcher aktiver oder liquider ist.
+- In liquiden Märkten sind bessere Ausführungen und weniger Slippage zu erwarten als in dünnen Märkten mit niedrigem Volumen.
+- Jedes Handelsvehikel, ob Aktien, ETFs, Optionen, CFDs, Futures oder Forex, muss zwei Kriterien erfüllen: Liquidität und Volatilität.
+- Liquidität meint hier das durchschnittliche Tagesvolumen im Vergleich mit anderen Vehikeln derselben Gruppe. Je höher es ist, desto leichter ist der Ein- und Ausstieg.
+- Eine profitable Position in einer illiquiden Aktie kann am Ausstieg durch besonders schlechten Slippage verloren werden.
+- Elder baute eine Position von 6.000 Aktien in einem recht inaktiven Titel auf. Dessen durchschnittliches Tagesvolumen lag nur bei 9.000 Aktien, sodass die eigenen Verkäufe den Preis drückten. Der Ausstieg über mehrere Tage glich einer fetten Kuh in einem sehr engen Tor.
+- Er konzentriert sich seither auf US-Aktien, die über eine Million Aktien am Tag handeln. Dort bleibt der Slippage, wenn er auftritt, klein, weil viele Kauf- und Verkaufsorders vorhanden sind.
+- Der ETF-Primärmarkt ist den Authorized Participants vorbehalten, großen Broker-Dealern mit Vereinbarungen mit den ETF-Distributoren, die Blöcke von Zehntausenden ETF-Anteilen kaufen oder verkaufen. Sie kaufen en gros und verkaufen an Privatkunden en détail. Der Privattrader sitzt immer im Sekundärmarkt.
 
 ## Funktionsweise
 

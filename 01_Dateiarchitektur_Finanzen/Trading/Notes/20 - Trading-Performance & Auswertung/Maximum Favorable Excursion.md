@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Maximum Favorable Excursion
@@ -24,6 +24,7 @@ aktualisiert: 2026-12-13
 - Ray Barros erfasst im Handelsjournal die Excursion jedes Trades als den Anteil, den er aus dem Trade herausgeholt hat, gemessen an dem, was er möglicherweise hätte verdienen können.
 - Er will rund 65 Prozent einer möglichen Bewegung einfangen.
 - Liegt er beständig deutlich unter 65 Prozent der möglichen Bewegung, nimmt er das als Warnung, dass er in einen Ebb-Zustand gerät.
+- Die Handelsaufzeichnungen müssen den maximalen Buchgewinn jedes Trades ausweisen, neben dem maximalen Buchverlust nach einem getroffenen Stop und den übrigen Daten, die den Trade später vollständig verstehbar machen.
 
 ## Funktionsweise
 

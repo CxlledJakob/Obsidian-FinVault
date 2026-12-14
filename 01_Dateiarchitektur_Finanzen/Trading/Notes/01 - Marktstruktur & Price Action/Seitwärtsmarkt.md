@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Seitwärtsmarkt
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-13
 
 - Ein Seitwärtsmarkt, auch Balancing-, Bracket-, range-bound- oder Trading-Markt, besteht aus mehreren Tagen mit überlappenden Ranges.
 - Ein Bracket-Markt ist ein Markt in Balance: die aktuelle Information ist aufgenommen, langfristige Käufer und Verkäufer teilen ein Wertempfinden, und der Markt wartet auf neue Information.
+- In einer Trading Range stoppen die meisten Rallyes ungefähr am selben Hoch, und die Rückgänge laufen ungefähr am selben Tief aus.
 
 ## Kernaussagen
 
@@ -75,6 +76,30 @@ aktualisiert: 2026-12-13
 - Verlusttrades lagen in der Mitte der Range, wurden länger gehalten und drehten, bevor ferne Kursziele erreicht waren.
 - Mit Wiederholung wird die Range von einer Bedrohung zu einer Gelegenheit.
 - Corey Rosenbloom zählt Bracketing-Märkte, neben dem Trend Day und der Auktionsdynamik, zu den Market-Profile-Begriffen, über die er begann, Preisverhalten begrifflich zu lesen statt über Indikatoren.
+- Sind Bullen und Bären etwa gleich stark, bleibt der Preis in der Range. Shorts in die Rallye und Schnäppchenkäufe im Rückgang plus das Decken der Bären halten den Zyklus am Laufen.
+- Mengen verbringen die meiste Zeit mit ziellosem Umherlaufen, deshalb sind Ranges häufiger als Trends. Ein Trend braucht eine aufgeregte Menge, und die Aufregung hält nicht lange. Profis geben der Range den Vorteil des Zweifels.
+- Hat ein gleitender Durchschnitt in einem Monat kein neues Hoch oder Tief erreicht, ist der Markt wahrscheinlich in einer Range.
+- Am harten rechten Rand sind Trend und Range unscharf. Bis ein Trend vollkommen klar ist, ist ein gutes Stück schon gelaufen. Niemand zeigt an, wann ein Trend sich in eine Range auflöst.
+- Liegt der EMA flach und zappelt nur wenig, ist der Markt ziellos und ohne Trend. Mit einer Trendfolgemethode wird dann nicht gehandelt.
+- Was auf dem Tageschart flach aussieht, kann auf dem Stundenchart klare Auf- und Abwärtstrends enthalten.
+- Gleitende Durchschnitte helfen, Trends zu erkennen und zu folgen, führen in Trading Ranges aber zu Whipsaws.
+- Mechanische Filter beseitigen die Whipsaws der Range nicht: sie mindern Gewinne ebenso wie Verluste.
+- Der ADX fällt, wenn ein Trend umkehrt oder der Markt in eine Trading Range eintritt.
+- Fällt der ADX unter beide Directional Lines, kennzeichnet das einen flachen, schläfrigen Markt. Ein Trendfolgesystem wird dann nicht verwendet, aber die Bereitschaft zum Handel bleibt, weil große Trends aus solchen Flautephasen entstehen.
+- Zeigt der ADX nach unten, werden viele Whipsaws wahrscheinlich, und eine Trendfolgemethode wird nicht verwendet.
+- Oszillatoren arbeiten in Trading Ranges hervorragend und geben verfrühte, gefährliche Signale, wenn ein neuer Trend aus der Range ausbricht.
+- Solange eine Aktie in einer seitwärts laufenden Trading Range bleibt, trifft der Stochastic kurzfristige Hochs und Tiefs. Stochastic-Signale in der Range gleichen einem Geldautomaten; der Automat hört auf zu arbeiten und frisst die Karte, sobald ein Trend aus der Range ausbricht.
+- Wer sich in der Range auf den Stochastic stützt, setzt Schutzstops, weil der letzte Trade einer Range immer einen Verlust erzeugt, wenn ein Trend beginnt.
+- Überkauft- und Überverkauft-Signale des Stochastic funktionieren in Trading Ranges und versagen, sobald ein Trend entsteht. Im Aufwärtstrend wird er schnell überkauft und gibt weiter Verkaufssignale, während der Markt steigt. Im Abwärtstrend wird er schnell überverkauft und gibt weiter verfrühte Kaufsignale.
+- RSI und Stochastic arbeiten beide gut in Trading Ranges und geben verfrühte, gefährliche Signale, wenn die Preise zu trenden beginnen.
+- In Trading Ranges bleibt das Volumen gewöhnlich relativ niedrig, weil relativ wenig Schmerz entsteht. Mit kleinen Preisänderungen fühlen sich die Leute wohl, und flache Märkte können lange dauern.
+- Ein Ausbruch auf niedrigem Volumen zeigt wenig Engagement für den neuen Trend, und die Preise kehren wahrscheinlich in die Trading Range zurück.
+- Liegen die Preise in einer Trading Range und bricht das On-Balance Volume auf ein neues Hoch aus, ist das ein Kaufsignal; fällt es auf ein neues Tief, ist das ein Short-Signal.
+- Ein Ausbruch mit dramatisch steigendem Volumen entsteht, weil Verlierer die Range verlassen.
+- Große Trends und Trading Ranges können Jahre dauern, alle sind aber von kurzfristigen Auf- und Abwärtsschwüngen durchsetzt, und diese Schwünge erzeugen mehrere Handelsgelegenheiten.
+- Trendfolgende Indikatoren sind profitabel, wenn die Märkte sich bewegen, führen in Trading Ranges aber zu Whipsaws.
+- Oszillatoren sind in Trading Ranges profitabel, geben aber vorzeitige und gefährliche Signale, wenn die Märkte zu trenden beginnen.
+- Das Triple Screen ist gebaut, um die Nachteile von Trendfolgern und Oszillatoren auszufiltern und ihre Stärken zu behalten.
 
 ## Funktionsweise
 
@@ -94,6 +119,12 @@ aktualisiert: 2026-12-13
 - Eine treffende Bracket-Bestimmung macht die abgegrenzten Bewegungen innerhalb der Spanne handelbar.
 - Im Bracket ist eine Folge von Two-Way Auction zu erwarten. Die Strategie sucht Swing-Trades an den Extremen.
 - Im Bracket fehlt langfristige Richtungsüberzeugung, der Preis läuft in unruhigen Schüben. Gewinne an den äußeren Grenzen werden schnell mitgenommen.
+- In der Range werden enge Stops benutzt, und Positionen werden beim kleinsten Umkehrzeichen geschlossen. Im Trend sind die Stops weiter, und der Trend bekommt den Vorteil des Zweifels.
+- In der Range wird Schwäche gekauft und Stärke verkauft. Im Trend wird der Stärke gefolgt.
+- Es gibt keine einzelne Methode, die jede Range zuverlässig von jedem Trend trennt. Widersprechen sich Hoch-Tief-Muster, EMA, Oszillator und Directional System, wird der Trade ausgelassen.
+- In der Range sind gute Einstiege extrem wichtig und müssen präzise sein, weil das Gewinnpotenzial begrenzt ist. Ein Trend verzeiht einen unsauberen Einstieg in der richtigen Richtung.
+- In der Range dürfen die Positionen größer sein, aber die Stops sind enger. Im Trend sind die Positionen kleiner und die Stops weiter.
+- Wer auf den Ausbruch aus der Range wartet, wählt zwischen Kauf im Vorgriff, Kauf im Ausbruch und Kauf auf dem Rücksetzer nach einem gültigen Ausbruch. Bei Unsicherheit je ein Drittel.
 
 ## Regeln und Kriterien
 
@@ -138,6 +169,13 @@ aktualisiert: 2026-12-13
 - Dauer und Enge sind relativ. Dieselben Regeln gelten von Minuten bis zu Monaten, weil Ursache und Wirkung zusammengehören.
 - Geht man mit einer Trading-Range in den Tag, wird ruhige Vorsicht nahe der Mitte geprobt und werden Einstiege nahe den Extremen mit bescheidenen Zielen geprobt.
 - Zuerst werden die Marktbedingungen gefunden, die am schwierigsten sind, und dann wird identifiziert, wie man sie am besten handelt.
+- Steigt das Open Interest, während die Preise in einer Trading Range liegen, ist das bärisch: kommerzielle Hedger shorten viel eher als Spekulanten, und ein scharfer Anstieg bei flachen Preisen zeigt, dass erfahrene Hedger wahrscheinlich shorten.
+- Fällt das Open Interest in einer Trading Range, identifiziert das Short-Deckung großer kommerzieller Interessen und gibt ein Kaufsignal.
+- Flaches Open Interest in einer Trading Range trägt keine neue Information bei.
+- Gerald Appel: Ist der Kanal relativ flach, ist der Markt fast immer ein guter Kauf nahe dem Boden seines Handelskanals und ein guter Verkauf nahe der Oberseite.
+- Es ist normal, dass Preise innerhalb eines gut gezeichneten Kanals bleiben. Nur ungewöhnliche Ereignisse drücken sie hinaus.
+- Der Kanal markiert die normalen Grenzen von Massenoptimismus und Massenpessimismus.
+- Profis handeln in dieser Lage gegen Abweichungen und für die Rückkehr zur Normalität, statt Ausbrüche zu jagen.
 
 ## Risiken und Grenzen
 

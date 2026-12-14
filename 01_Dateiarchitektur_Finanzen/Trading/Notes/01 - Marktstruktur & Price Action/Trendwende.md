@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Trendwende
@@ -230,6 +230,30 @@ aktualisiert: 2026-12-13
 - Eine overowned Aktie dreht nicht sofort. Sie wird erst geshortet, wenn die technische Lage es rechtfertigt.
 - Mehrere bullische Titelseiten sind kein Kaufsignal, solange kein technisches Signal bestätigt. Die Menge kann das Extrem weit übertreiben.
 - Kehrt der säkulare Relative-Stärke-Trend um und bleibt der absolute Aufwärtstrend intakt, ist der Wechsel in eine nicht überdehnte Aktie mit positivem absolutem und relativem Trend besser als das Warten auf die absolute Umkehr.
+- Die Rallye endet, wenn die Bullen die Begeisterung verlieren. Der Abwärtstrend endet, wenn die Bären zu tieferen Preisen nicht mehr verkaufen wollen.
+- Ein Preisschock legt den Keim der Umkehr. Im Aufwärtstrend ist es eine große Verkaufswelle ohne genug Käufer. Im Abwärtstrend saugt ein Bündel von Käufen die Verkäufe auf.
+- Selbst wenn der Preis danach ein neues Extrem setzt, bleibt die zuvor dominante Gruppe geschwächt: die Bullen nervöser nach einem Verkaufsschock, die Bären ängstlicher nach einem Kaufschock.
+- Bärische Divergenzen markieren das Ende von Aufwärtstrends. Bullische Divergenzen zeigen die Schwäche eines Abwärtstrends und gehören zu den besten Kaufgelegenheiten.
+- Gruppenmitglieder erwischen Trends und werden getroffen, wenn die Trends drehen.
+- Je länger Rallye oder Rückgang dauern, desto eher verpassen Analysten die Umkehr, weil sie in der jeweiligen Massenstimmung mitlaufen.
+- Fällt das Volumen, geht der Nachschub an Verlierern aus, und der Trend ist umkehrbereit. Fallendes Volumen zeigt, dass der Trend gleich umkehrt: alte Verlierer steigen aus, neue kommen seltener.
+- Ein Stoß extrem hohen Volumens zeigt ebenfalls, dass der Trend sich dem Ende nähert und Massen von Verlierern ungefähr gleichzeitig aussteigen. Profis schließen Verlierer schnell, drehen oder warten auf den Wiedereinstieg.
+- Volumenspitzen kehren einen Abwärtstrend eher um als einen Aufwärtstrend. Im Fall ist es Furcht, kurz und dann Umkehr. Im Anstieg ist es Gier: kurze Pause, dann läuft der Trend ziemlich wahrscheinlich weiter.
+- Nach dem Herausschütteln der schwachen Hände mit einer Volumenspitze ist der Markt umkehrbereit. Trends halten lange bei moderatem Volumen und können nach einem Volumenstoß erlöschen.
+- Schrumpfendes Volumen bei laufendem Trend macht ihn umkehrreif. Ein neues Hoch auf niedrigerem Volumen als das vorige Hoch ist Anlass, Long-Gewinne zu nehmen oder zu shorten. Im Abwärtstrend funktioniert das schlechter, weil Preise aus eigenem Gewicht fallen können.
+- Schrumpfendes Volumen in der Rally entzieht dem Aufwärtstrend den Treibstoff. Austrocknendes Volumen im Rückgang markiert die Zone, in der der Abwärtstrend wahrscheinlich umkehrt.
+- Ein Ausbruch auf niedrigem Volumen zeigt wenig Engagement, und die Preise kehren wahrscheinlich in die Trading Range zurück.
+- Bestätigt das Volumen die Preisänderung nicht, flacht der Force Index ab und warnt, dass der Trend umkehrt. Dasselbe warnt, wenn hohes Volumen nur eine kleine Preisbewegung erzeugt.
+- Divergenzen der 13-Tage-EMA des Force Index mit dem Preis markieren wichtige Wendepunkte. Ihre Spitzen, besonders nahe den Böden, kündigen Trendwenden an. Fällt sie unter null, ist dem Bullen das Rückgrat gebrochen.
+- Altert ein Aufwärtstrend, steigen die Preise langsamer und das Volumen wird dünner, und die 13-Tage-EMA des Force Index zeichnet tiefere Gipfel. Altert ein Abwärtstrend, fallen die Preise langsamer oder das Volumen trocknet aus.
+- Eine Hülle um den Force Index zeigt extreme Abweichungen von der Norm, die zu Trendwenden führen. Das funktioniert auf Wochencharts und nicht auf Tages- und Intraday-Charts; es ist ein längerfristiges Werkzeug.
+- Fällt die 2-Tage-EMA des Force Index auf das Fünffache oder mehr ihrer gewöhnlichen Tiefe und schnellt zurück, ist in den kommenden Tagen eine Rally zu erwarten. Das Signal gilt für Abwärts-Spikes der Furcht, nicht für Aufwärts-Spikes der Gier, die lange anhalten können.
+- Fallendes Open Interest zeigt, dass Verlierer aussteigen und Gewinner kassieren, der Streit von Bullen und Bären abnimmt und der Trend reif für die Umkehr und nahe am Ende ist.
+- Flaches Open Interest ist ein gelbes Licht: der Trend altert, und die besten Gewinne liegen wahrscheinlich dahinter. Steigendes Open Interest bestätigt dagegen den laufenden Trend.
+- Open Interest steigt, wenn frisches Blut in den Markt kommt, und fällt, wenn bisherige Bullen und Bären gehen. Es bleibt unverändert, wenn ein neuer Bulle von einem alten Bullen kauft oder ein neuer Bär an einen alten Bären verkauft, der deckt.
+- Markttops brauchen länger als Böden. Ein besseres Signal als das erste Umkehrsignal kommt oft später, besonders an den Tops.
+- Aktien fallen doppelt so schnell, wie sie steigen. Die Short-Signale gleichen den Long-Signalen, die Bewegung ist schneller.
+- Drawdowns von 50 Prozent und mehr markieren oft das Ende von Aufwärtstrends.
 
 ## Funktionsweise
 
@@ -353,6 +377,29 @@ aktualisiert: 2026-12-13
 - Klassisch verkauft wird bei einem negativen Kreuzen des KST mit seinem gleitenden Durchschnitt, wenn der Preis das durch ein Durchschnittskreuz oder einen gültigen Trendlinienbruch bestätigt.
 - Kreuzt +DI unter −DI und vollendet der Preis ein Kopf-Schulter-Top, wird verkauft. Das DI-Kreuz ist das Momentum-Signal, das Kopf-Schulter die Preisbestätigung.
 - Der KST führt an großen Wendepunkten typischerweise den Stochastic und leidet dadurch nicht übermäßig unter Whipsaws.
+- Immer wenn das Open Interest flach wird, blinkt eine gelbe Warnung: der Trend altert, und die besten Gewinne liegen wahrscheinlich hinter ihm.
+- Geht das Open Interest in einer Rally flach, hat das Angebot an Verlierern aufgehört zu wachsen, der Aufwärtstrend wird alt, und die besten Gewinne sind gemacht. Stops auf Longs straffen und neue Käufe vermeiden.
+- Geht das Open Interest im Abverkauf flach, wächst das Angebot an Bodenfischern nicht, der Abwärtstrend ist reif, und die Stops auf Shorts sind zu straffen.
+- Fällt das Open Interest, steigen Verlierer aus und Gewinner nehmen Gewinne mit. Nimmt der Widerspruch zwischen Bullen und Bären ab, ist der Trend reif für eine Umkehr und nähert sich seinem Ende.
+- Fällt das Open Interest in einer Rally, werden Longs und Shorts vorsichtig. Märkte diskontieren die Zukunft, und ein Trend, den die Mehrheit akzeptiert, ist reif zur Umkehr. Dann ist Verkaufen und Aussteigen zu erwägen.
+- Fällt das Open Interest, während die Preise gleiten, decken Shorts und Käufer realisieren Verluste und steigen aus. Dann sind Gewinne auf Short-Positionen mitzunehmen.
+- Bärische Verschlechterungsmuster des NH-NL warnen vor kommenden Rückgängen.
+- Rückgänge enden und Rallys beginnen, wenn der NH-NL von negativ nach positiv dreht, besonders wenn der S&P überverkauft nahe der unteren Kanallinie liegt.
+- Rallyt der Markt, schrumpft der NH-NL aber, wird die Führung schwach und der Aufwärtstrend ist in Gefahr. Ein Regiment, dessen Offiziere zu desertieren beginnen, zieht sich wahrscheinlich zurück.
+- Fallen die Aktien und dreht der NH-NL nach oben, ist der Abwärtstrend schlecht geführt. Gewinnt die Führung die Moral zurück, rallyt wahrscheinlich das ganze Regiment, und Shorts sind zu decken.
+- Divergenzen zwischen NH-NL und den breiten Indizes zeigen, dass die Führer desertieren und die Trends wahrscheinlich umkehren.
+- Eine bärische NH-NL-Divergenz mit einem zweiten Gipfel nur in den niedrigen Hundertern bedeutet, dass eine große Umkehr wahrscheinlich bevorsteht und Shorts anstehen. Ein Gipfel in den hohen Hundertern ist stark genug, einen Zusammenbruch zu verhindern.
+- Eine bullische Divergenz mit einem flachen NH-NL-Tief in den niedrigen Hundertern zeigt erschöpfte bärische Führung und eine nahe große Aufwärtsumkehr. Ein tiefes Tief heißt Pause, nicht Umkehr.
+- Bullische Divergenzen an Böden entwickeln sich schneller als bärische an Tops.
+- Fällt der wöchentliche NH-NL unter minus 4.000 und steigt dann darüber, nagelt das wichtige Böden fest. Die Ausnahme ist Oktober und November 2008.
+- Fällt der 20-Tage-NH-NL unter minus 500 und rallyt darüber, ist das ein Spike Bounce, und danach startet gewöhnlich eine kurzfristige Rally.
+- Der Indikator Aktien über dem 50-Tage-MA signalisiert einen wahrscheinlichen Wendepunkt des Zwischenfristtrends, wenn er von einem Extrem über 75 oder unter 25 Prozent wegdreht. Kauf, wenn er nach oben dreht, Verkauf, wenn er nach unten dreht. Er markiert nicht jede Umkehr.
+- Ein neues Markthoch mit tieferem Gipfel der Advance-Decline-Linie heißt, die Rally kann am Ende sein. Ein neues Tief mit flacherem A/D-Boden heißt, die bärische Bewegung nähert sich dem Ende. Diese Warnungen gehen um Wochen bis Monate voraus und treten nicht an jedem Wendepunkt auf.
+- Ein hohes Maß an Konsens geht Umkehren voraus. Konsensindikatoren taugen nicht für das präzise Timing. Danach ist auf technische Indikatoren umzuschalten. Hochgradig bullische Menge: zum Verkauf bereit machen. Stark bärische Menge: zum Kauf bereit machen.
+- Briefschreiber sind an den Tops am bullischsten und an den Böden am bärischsten. Ein Bulle auf dem Cover eines führenden Wirtschaftsmagazins ist gewöhnlich Zeit, Long-Gewinne mitzunehmen. Ein Bär auf dem Cover: der Boden ist nicht weit.
+- Drei oder mehr Anzeigen derselben Gelegenheit warnen vor einem unmittelbar bevorstehenden Top. Drei oder mehr Gold- oder Silberanzeigen am selben Tag: technische Indikatoren auf Short-Signale prüfen.
+- Aktienkäufe von Insidern entstehen nach schweren Marktrückgängen, Verkäufe beschleunigen sich, wenn der Markt rallyt und überteuert wird. Aussagekräftig ist das nur, wenn mehr als drei Führungskräfte oder Großaktionäre innerhalb eines Monats kaufen oder verkaufen.
+- Eine Aktie steigt wahrscheinlich, wenn drei Insider in einem Monat kaufen, und fällt wahrscheinlich, wenn drei innerhalb eines Monats verkaufen. Kaufcluster haben einen besseren Vorhersagewert als Verkaufscluster, weil Insider aus vielen Gründen verkaufen, aber hauptsächlich aus einem Grund kaufen: sie erwarten, dass die Aktie steigt.
 
 ## Risiken und Grenzen
 
@@ -421,6 +468,7 @@ aktualisiert: 2026-12-13
 ## Unterschiedliche Quellenpositionen
 
 - Davon verschieden ist der neue Trend. Der kurze Durchschnitt dreht positiv, während der lange noch negativ ist. Das kann ein neuer Trend oder ein False Breakout sein, und Long in Richtung des kurzen Durchschnitts verlangt Vorsicht.
+- Frühe Chartisten schrieben, Aktientops seien scharf und schnell und Böden bräuchten lange. Das galt in ihrer deflationären Zeit. Seit den 1950er-Jahren bilden sich Böden eher schnell, während Tops länger brauchen.
 
 ## Eigene Erkenntnisse
 

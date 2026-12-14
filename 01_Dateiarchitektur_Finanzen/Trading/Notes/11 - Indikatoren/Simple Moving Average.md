@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Simple Moving Average
@@ -99,6 +99,9 @@ aktualisiert: 2026-12-13
 - Der Unterschied ist suggestiv und kein alleiniger Grund für eine Handelshypothese, etwa Stärke in einem breiteren Abwärtstrend zu shorten.
 - Ob der Markt deutlich über oder unter einem gleitenden Durchschnitt liegt, gehört zu den Merkmalen, die den aktuellen Markt besonders machen und an denen nach einer Edge gesucht wird.
 - Eine weitere Codierung markiert mit 1, ob der aktuelle Tag der höchste Preis der letzten 20 Perioden ist, und mit 0 sonst, um die Folgerenditen in diesem Kontext zu prüfen.
+- Jeder Preis ist ein momentaner Wertekonsens der Teilnehmer. Ein gleitender Durchschnitt ist der durchschnittliche Wertekonsens während seines Zeitfensters.
+- Handelt eine Aktie über ihrem gleitenden Durchschnitt, liegt der aktuelle Konsens über dem Durchschnitt und ist bullisch. Handelt sie darunter, liegt er unter dem Durchschnitt und ist bärisch.
+- Trendet der Markt höher, wächst der Anteil der Aktien über ihren gleitenden Durchschnitten. In einem breiten Abwärtstrend schrumpft diese Zahl.
 
 ## Funktionsweise
 
@@ -152,6 +155,15 @@ aktualisiert: 2026-12-13
 - Je kürzer die Zeitspanne, desto empfindlicher der Durchschnitt. Je länger die Zeitspanne, desto bedeutsamer das Signal.
 - Ein zentrierter Durchschnitt bildet Trendwechsel genauer ab und löst Signale weniger rechtzeitig aus. Ein nicht zentrierter löst Kauf und Verkauf aus, wenn der Preis ihn kreuzt.
 - Richtungswechsel des Durchschnitts sind bedeutsamer als Kreuzungen und weniger rechtzeitig.
+- Der einfache Durchschnitt ist die Summe der Preise P1 bis PN geteilt durch N. P ist der gemittelte Preis, N die vom Trader gewählte Zahl der Tage.
+- Schlüsse von 19, 21 und 20 ergeben einen 3-Tage-Durchschnitt von 20. Schließt der vierte Tag bei 22, steigt der 3-Tage-Durchschnitt auf 21, den Durchschnitt der letzten drei Tage.
+- Er ändert sich zweimal je Preis: einmal, wenn der neue Preis hereinkommt, und noch einmal, wenn der alte Preis am Ende des Fensters herausfällt. Der zweite Sprung hat mit dem aktuellen Markt nichts zu tun.
+- Fällt ein hoher Altpreis aus einem 10-Tage-Fenster, taucht der Durchschnitt ab, auch wenn der Titel nur zwischen 80 und 90 pendelt und der alte Ausreißer bei 105 lag. Bei 10 Tagen ist jeder Tag 10 Prozent des Werts, bei 200 Tagen nur 0,5 Prozent, deshalb trifft der Ausfall kurze Durchschnitte härter.
+- Richtig gezeichnet liegt ein einfacher Durchschnitt um die halbe Länge zurück. Ein 10-Tage-Durchschnitt gehört in die Mitte der zehn Tage, unter den fünften oder sechsten Tag.
+- Der Indikator Aktien über dem 50-Tage-MA erfasst alle an der New York Stock Exchange, der American Exchange und der NASDAQ gehandelten Aktien und zeichnet den Prozentanteil als Linie zwischen 0 und 100 Prozent.
+- Theoretisch wäre der höchste Wert 100 Prozent und der niedrigste 0 Prozent. In der Praxis schwingen nur außergewöhnliche Bewegungen nahe 90 oder 10 Prozent. Normalerweise toppt er nahe 75 Prozent und bildet Böden nahe 25 Prozent.
+- Elder zeichnet Referenzlinien bei 75 und 25 Prozent und sucht die Marktwende, wenn der Indikator sich diesen Niveaus nähert.
+- Die Signale entstehen nicht durch das Erreichen bestimmter Niveaus, sondern durch die Umkehr in ihrer Nähe. Ein Top ist vollendet, wenn er auf oder über die obere Linie steigt und dann darunter sinkt. Ein Boden ist gebildet, wenn er unter oder nahe die untere Linie fällt und dann nach oben dreht.
 
 ## Voraussetzungen
 
@@ -180,6 +192,9 @@ aktualisiert: 2026-12-13
 - Ehlers empfiehlt die Fensterberechnung, weil die schrittweise Berechnung fehlschlägt, wenn die Länge des Durchschnitts über den Datensatz variiert, etwa bei Anpassung an Volatilität oder an eine gemessene Zyklusperiode.
 - Eine Aufgabe verlangt, mit einem 20-Tage-Simple-Moving-Average den Aktienkurs drei Perioden im Voraus für drei frei gewählte börsennotierte Aktien zu prognostizieren.
 - Nach drei Tagen ist der tatsächliche Kurs festzuhalten und daraus MAE, RMSE und MAPE der Prognosen zu berechnen.
+- Erreicht der Indikator ein Extrem über 75 oder unter 25 Prozent und läuft dann von diesem Niveau weg, hat der Zwischenfristtrend einen wahrscheinlichen Wendepunkt erreicht. Dreht er nach oben, ist das ein Kauf für den ganzen Markt. Dreht er nach unten, ein Verkauf.
+- Auf dem Wochenchart hilft er, Zwischenwenden zu fangen, die mehrere Wochen bis mehrere Monate dauern. Täglich muss man ihn nicht ansehen. Er kann zur Wochenend-Hausaufgabe gehören.
+- Die Tops sind tendenziell breit, die Böden schärfer.
 
 ## Regeln und Kriterien
 
@@ -225,6 +240,9 @@ aktualisiert: 2026-12-13
 - Der Preis für die Glättung durch den SMA ist die Verzögerung (Lag) in der Transferfunktion.
 - Die Dämpfung im Sperrbereich des SMA ist nicht erheblich.
 - Ein Weighted Moving Average dämpft schlechter als der entsprechende SMA.
+- Diese Signale markieren nicht jede Umkehr. Kein Indikator tut das. Wenn er sein Signal gibt, ist besser darauf zu achten.
+- Manche Signale treffen Umkehren pünktlich, andere markieren nur vorübergehende Pausen in großen Trends. Nie sich auf einen einzelnen Indikator verlassen.
+- Im späteren 2013, als der Markt fast ohne Rücksetzer stieg, kamen Kaufsignale aus Aufwärtsumkehren auf Niveaus, die höher lagen als 25 Prozent.
 
 ## Beispiele
 
@@ -244,9 +262,12 @@ aktualisiert: 2026-12-13
 - Über diesen Vierjahreszeitraum lagen die naiven und die SMA-Prognosen bei etwa 16 Prozent Prognosefehler, die stochastischen Fehler bei etwa 6 bis 7 Prozent.
 - Die Bänder des CAL–AMR-Tagesspreads sind Mittel plus oder minus eine Standardabweichung über 60 Tage; die frühere Regel nutzte über dasselbe Fenster die Grenzen Maximum minus 20 Prozent und Minimum plus 20 Prozent der Spanne.
 - Beim Stufensprung ist der Unterschied von MA und EWMA ohne Eingriff vernachlässigbar: die Long-Wette vom 7. September schloss am 11. Oktober mit 11 Dollar Verlust.
+- Abbildung 35.1 zeigt den S&P 500 weekly mit einem 26-Wochen-MA und den Indikator Aktien über dem 50-Tage-MA mit Referenzlinien bei 75 und 25 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 
+- Donchian und Hurst nutzten einfache Durchschnitte, weil sie vor dem Computer leicht zu rechnen waren. Donchians Signale kamen, wenn die Durchschnitte von 4, 9 und 18 Tagen alle in dieselbe Richtung drehten. Die Methode funktionierte wie andere mechanische Regeln nur in stark trendenden Märkten.
+- Ein moderner computergestützter Trader ist mit dem exponentiellen Durchschnitt besser bedient, weil der einfache zweimal anschlägt, einmal beim Kommen und einmal beim Gehen der Daten.
 
 ## Eigene Erkenntnisse
 

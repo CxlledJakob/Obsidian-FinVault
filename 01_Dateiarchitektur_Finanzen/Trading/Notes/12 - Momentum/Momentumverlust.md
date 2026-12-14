@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Momentumverlust
@@ -29,6 +29,32 @@ aktualisiert: 2026-12-13
 - Steigende Preise bei fallenden Volumen auf einer Erholung sind weitere Schwäche.
 - Divergenzen zeigen, ob das zugrunde liegende Momentum schwächer oder stärker wird. Die Trendumkehr selbst signalisiert der Preis.
 - Bleibt ein Oszillator nach einer negativen Divergenz kaum über dem Gleichgewicht und bestätigt der Preis das, folgt gewöhnlich ein überdurchschnittlicher Rückgang.
+- Die Rallye endet erst, wenn die Bullen die Begeisterung verlieren. Der Abwärtstrend endet, wenn die Bären vorsichtig werden und zu tieferen Preisen nicht mehr verkaufen.
+- Die Aufgabe des technischen Analysten ist zu finden, wann die Käufer stark sind und wann ihnen die Kraft ausgeht.
+- Von Short-Eindeckung getriebene Rallyes sind scharf, halten aber nicht sehr lange.
+- Bei der Menge sind die Laufrichtung und die Änderungen ihrer Geschwindigkeit zu erkennen.
+- Nach einem Preisschock fehlt der dominanten Gruppe der Zusammenhalt, auch wenn der Preis noch ein neues Extrem setzt.
+- Läuft die Neigung des MACD-Histogramms gegen die Preise, verliert die dominante Menge die Begeisterung, und der Trend ist schwächer, als er aussieht.
+- Die besten Verkaufssignale entstehen, wenn das MACD-Histogramm über seiner Mittellinie liegt, seine Neigung aber nach unten dreht: die Bullen sind erschöpft.
+- Die besten Kaufsignale entstehen, wenn das MACD-Histogramm unter seiner Mittellinie liegt, seine Neigung aber nach oben dreht: die Bären sind erschöpft.
+- Fällt der ADX, verengt sich der Abstand der Directional Lines: die dominante Gruppe verliert Kraft, die Unterlegenen gewinnen, und der Markt wird weniger direktional.
+- Tiefere Indikatorgipfel nach einem Boden, ohne dass das MACD-Histogramm die Nulllinie erneut kreuzt, sind keine Divergenz, sondern die allmähliche Abschwächung des Aufwärtstrends mit der Zeit.
+- Eine bärische Divergenz zeigt, dass den Bullen die Kraft ausgeht und die Preise aus Trägheit steigen.
+- Nimmt der Abstand zwischen MACD-Linie und Signallinie ab, wird das MACD-Histogramm kürzer.
+- Oszillatoren messen die Geschwindigkeit eines Schubs und zeigen, wann sein Momentum zu brechen beginnt. Gier oder Furcht treiben die Menge an, doch die Intensität lässt nach einer Weile nach.
+- Ein Oszillator kann zu Beginn eines starken Aufwärtstrends wochenlang überkauft bleiben und verfrühte Verkaufssignale geben, und in einem steilen Abwärtstrend wochenlang überverkauft bleiben und verfrühte Kaufsignale geben.
+- Können Bullen die Preise am Tag heben, aber nicht nahe dem Hoch schließen, dreht der Stochastic nach unten und zeigt, dass die Bullen schwächer sind, als sie wirken.
+- Schließt ein Balken im Abwärtstrend nahe seinem Hoch, konnten die Bären die Preise nur tagsüber drücken und nicht unten halten; die Aufwärtsdrehung des Stochastic zeigt, dass die Bären schwächer sind, als sie wirken.
+- Ein enger, flacher Stochastic-Boden zeigt schwache Bären und eine wahrscheinlich starke Rally; ein tiefer, breiter Boden zeigt starke Bären und eine wahrscheinlich schwache Rally.
+- Ein enger Stochastic-Gipfel zeigt schwache Bullen und einen wahrscheinlich scharfen Rückgang; ein hoher, breiter Gipfel zeigt starke Bullen, und dieses Verkaufssignal lässt man besser aus.
+- Der wöchentliche Stochastic dreht gewöhnlich eine Woche vor dem wöchentlichen MACD-Histogramm. Dreht er, warnt das, dass das Histogramm in der nächsten Woche wahrscheinlich dreht: Stops enger ziehen oder Gewinne mitnehmen.
+- Die Abwärtsdrehung des ADX von oberhalb beider Directional Lines ist ein weiches Signal, dass der große Trend ins Stolpern geraten ist.
+- Ist der letzte Balken des MACD-Histogramms tiefer als der vorige, wie v bis y oder M bis m, fällt die Steigung und die Kraft drückt nach unten.
+- Für die Kraft zählt die Beziehung der letzten zwei Histogramm-Balken, unabhängig davon, ob das Histogramm über oder unter null liegt.
+- Blaue Balken nach einer Serie grüner Balken weit weg vom Wert zeigen, dass die Bullen abwürgen.
+- Das Impulse-System hilft zu erkennen, wann ein Trend zu schwächeln beginnt.
+- Beim Fangen von Wendepunkten sind die besten Signale der Verlust von Grün oder Rot.
+- Ein kurzfristiger Momentum-Trader nimmt Gewinne, sobald eine Zeitebene nach Blau verblasst.
 
 ## Funktionsweise
 

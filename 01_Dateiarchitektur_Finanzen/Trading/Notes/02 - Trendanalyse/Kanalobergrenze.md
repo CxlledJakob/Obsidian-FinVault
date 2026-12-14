@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Kanalobergrenze
@@ -43,6 +43,9 @@ aktualisiert: 2026-12-13
 
 ## Funktionsweise
 
+- Die obere Kanallinie ist EMA plus Kanalkoeffizient mal EMA.
+- Über der oberen Kanallinie ist der Markt überbewertet. Die Linie zeigt, wo den Bullen die Kraft ausgeht.
+- An der oberen Linie stehen die Bären mit dem Rücken zur Wand und wehren die Bullen ab. Kanäle halten tendenziell, weil mit dem Rücken zur Wand härter gekämpft wird.
 
 ## Voraussetzungen
 
@@ -57,6 +60,12 @@ aktualisiert: 2026-12-13
 
 - Soll der Preis im Bracket bleiben, wird am oberen Extrem, über dem Mittel (Value), responsive verkauft.
 - Scheitert die Auktion über einem Bracket-Hoch, ist die Chance gut, dass Verkäufer das gegenüberliegende Ende des Brackets aufsuchen.
+- Eine strenge Regel verbietet den Kauf über der oberen Kanallinie. Ein durchstartender Trend kann verpasst werden, die Sicherheit steigt stark.
+- Schließt eine Rally über dem Kanal, ist der Aufwärtstrend außergewöhnlich stark. Erreicht eine Rally die obere Linie nicht, ist das bärisch, weil die Bullen schwächer werden.
+- Ist der Kanal relativ flach, ist der Markt nahe der Oberseite fast immer ein guter Verkauf.
+- Durchstößt der Preis in einem scharf steigenden Kanal die obere Linie, ist das sehr starkes bullisches Momentum, und es gibt wahrscheinlich noch eine Chance, im Bereich der entstehenden Hochs zu verkaufen. Die Long-Position wird verkauft, wenn der Markt nach der Rückkehr zum Durchschnitt wieder oben ankommt.
+- Verkaufssignal: Preise an der oberen Linie und eine bärische Divergenz eines Indikators wie des MACD-Histogramms.
+- Bei steigendem Kanal werden Gewinne an der oberen Kanallinie genommen. Dort ist die Massen-Bullishness übertrieben, und es ist Zeit, über Verkäufe nachzudenken.
 
 ## Risiken und Grenzen
 
@@ -64,6 +73,8 @@ aktualisiert: 2026-12-13
 
 ## Beispiele
 
+- Im Euro-Future markiert ein Anstieg über die obere Linie eine manische Episode, Buchstabe M. Am rechten Rand steigt der Euro sehr nahe an seiner oberen Linie.
+- Im SIX-Chart mit 6-Prozent-Kanal prallt Fläche C von der oberen Linie ab, Fläche E legt mit einem neuen MACD-Rekordhoch einen erneuten Test nahe, und Fläche G ist Verkauf und Short an der oberen Linie mit bärischer Divergenz zwischen E und G.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-14
 ---
 
 # Self-Attribution Bias
@@ -66,6 +66,10 @@ aktualisiert: 2026-11-29
 - Menschen glauben, andere handelten nach ihrer Disposition, und gleichzeitig, sie selbst handelten nach ihren Umständen. Schlechtes Verhalten wenigen schlechten Äpfeln zuzuschreiben liegt nahe; die Masse der Evidenz spricht für die situationale Sicht, dass gute Leute in der falschen Situation schlecht werden.
 - Den Erfolg von CEOs lesen wir als Folge ihrer Disposition, der fundamentale Attributionsfehler, und stehen solchen Personen in Ehrfurcht gegenüber.
 - Kahneman schrieb 2011, wir überschätzten, wie viel wir von der Welt verstehen, und unterschätzten die Rolle des Zufalls; Überkonfidenz gehört zu den robustesten Befunden der experimentellen Psychologie und kann zu suboptimalen Ergebnissen führen.
+- Trader in Schwierigkeiten schieben die Schuld auf andere, auf Pech oder auf sonst etwas, weil es schmerzt, die Ursache des Scheiterns in sich selbst zu suchen.
+- Verlierer schreiben das Scheitern der Kontogröße zu; sich unterkapitalisiert zu nennen, vermeidet die Anerkennung von Overtrading, schlampigem Money Management und fehlender Disziplin.
+- Nach dem Ausstoppen gilt die verspätete Marktwende als Beweis, die eigene Methode sei richtig gewesen und nur das zu kleine Konto schuld.
+- Elder verlangt, mit dem Beschuldigen aufzuhören und die Verantwortung für die eigenen Handelsergebnisse zu übernehmen.
 
 ## Funktionsweise
 

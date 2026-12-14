@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Initial Stop
@@ -56,6 +56,42 @@ aktualisiert: 2026-12-13
 - Der erste Kaufstop eines Shorts kann auf dem Pip-Spread plus einem festen Puffer über dem vorangehenden Wellenhoch liegen.
 - Ist der Einstieg der Momentum-Reversal-Strategie ausgeführt, liegt der initiale Schutzstop einen Tick unter dem Swing-Tief oder über dem Swing-Hoch, das vor dem Einstieg entstanden ist.
 - Beim Swing-Breakout wird der initiale Schutz-Stop-Loss einen Tick unter beziehungsweise über dem Swing-Hoch oder Swing-Tief platziert, das vor dem Einstieg entstanden ist.
+- Beim Long nach einem Rücksetzer an einen steigenden EMA liegt der erste Schutzstop unter dem letzten kleinen Tief.
+- Beim Short nach einer Rallye an einen fallenden EMA liegt der erste Schutzstop über dem letzten kleinen Hoch.
+- Wer gegen einen Kangaroo Tail handelt, legt den Schutzstop etwa auf die halbe Höhe des Tails und nicht an die Spitze. Die Spitze würde zu viel Risiko bedeuten.
+- Der Abstand von diesem ersten Stop zum Einstieg, mal der Positionsgröße, darf nie mehr als 2 Prozent des Kontokapitals sein.
+- Kreuzt die schnelle MACD-Linie über die langsame Signallinie, wird long gegangen und ein Schutzstop unter das letzte kleinere Tief gelegt.
+- Wird gekauft, wenn das MACD-Histogramm aufhört zu fallen und nach oben tickt, liegt der Schutzstop unter dem letzten kleineren Tief.
+- Wird geshortet, wenn das MACD-Histogramm aufhört zu steigen und nach unten tickt, liegt der Schutzstop über dem letzten kleineren Hoch.
+- Dreht die 2-Tage-EMA des Force Index im Aufwärtstrend negativ, liegt eine Kauforder über dem Hoch dieses Tages. Fallen die Preise weiter, wird sie nicht ausgeführt und bis nahe ans Hoch des jeweils letzten Balkens nachgezogen. Nach der Ausführung liegt der Schutzstop unter dem letzten kleineren Tief. Dieser enge Stop wird in einem starken Aufwärtstrend selten getroffen und wirft früh hinaus, wenn der Trend schwach ist.
+- Dreht die 2-Tage-EMA des Force Index im Abwärtstrend positiv, liegt eine Short-Order unter dem Tief des letzten Preisbalkens. Steigt der Indikator weiter, wird die Order am nächsten Tag nahe ans Tief des vorherigen Balkens angehoben. Nach dem Einstieg liegt der Schutzstop über dem letzten kleineren Gipfel.
+- Auch nach einer A/D-Divergenz werden Stops gesetzt, weil selbst Marktprofis irren können.
+- Der Stop gehört vor dem Einstieg zu den drei festgeschriebenen Zahlen, zusammen mit Einstieg und Ziel.
+- Triple Screen legt die Stops auf die Charts der mittleren Zeitebene: auf die Tagescharts bei Woche und Tag, auf den 5-Minuten-Chart bei 25 und 5 Minuten.
+- Das System verlangt ziemlich enge Stops, weil in Richtung der Marktströmung gehandelt wird und verlierenden Trades wenig Raum bleibt.
+- Beim Daytrading werden Einstieg und Stop auf dem mittleren Chart gesucht, nachdem die strategische Richtung auf dem längeren Chart feststeht.
+- Das Setzen von Stops wird in Kapitel 54, How to Set Stops, wieder aufgenommen.
+- Ohne Stop ist der Verlust unbegrenzt, und die späteren Risikoregeln wirken nur, wenn Stops benutzt werden. Wer sein maximales Risiko nicht kennt, fliegt blind.
+- Stops sollen weder zu weit noch zu nah liegen. Die technische Analyse bestimmt den Preis, der den Verlust je Stück begrenzt. Das Geldmanagement schützt das Konto als Ganzes.
+- Ein Trade ohne Einstieg, Ziel und Stop ist ein Glücksspiel. Profis, die eine laufende Position aufstocken, schieben den Stop dabei über den Einstand hinaus.
+- Ein Trade ohne Stop ist ein Glücksspiel. Stops sind für das langfristige Überleben nötig, auch wenn der Markt durch wiederholte Fehlsignale dazu erzieht, sie wegzulassen: Der Stop wird getroffen, danach läuft die Aktie doch in die erwartete Richtung.
+- Ohne Stops zu handeln, funktioniert eine Weile, bis ein großer Trade weiter fällt, während auf einen besseren Ausstieg gewartet wird. Der einzelne Biss kann das Konto gefährden und die Zuversicht zerstören. Stops sind das kleinere Übel.
+- Zu nah am Markt holt bedeutungsloses Intraday-Rauschen den Stop. Zu weit gibt nur dünnen Schutz.
+- Im Aufwärtstrend ist Rauschen der Teil der Tagesrange, der unter das Tief des Vortags ragt. Im Abwärtstrend ist es der Teil, der über das Hoch des Vortags ragt. Der Stop gehört außerhalb dieses Rauschens.
+- SafeZone im Aufwärtstrend: Die Steigung eines 22-Tage-EMA definiert den Trend. Alle Abwärtsdurchstiche des EMA im Rückblick von 10 bis 20 Tagen werden in der Tiefe addiert und durch die Zahl der Durchstiche geteilt. Das ist die durchschnittliche Abwärtsdurchdringung. Multipliziert mit einem Faktor von zwei oder mehr liegt der Stop außerhalb des normalen Rauschens. Näher wäre selbstzerstörerisch.
+- Im Abwärtstrend zählt SafeZone die Aufwärtsdurchstiche der Hochs der vorherigen Bars, bildet die durchschnittliche Aufwärtsdurchdringung und multipliziert sie mit einem Koeffizienten, der bei 3 beginnt. Das Ergebnis wird zum Hoch jedes Bars addiert. Shorts nahe den Hochs brauchen weitere Stops als Käufe nahe ruhigen, ausverkauften Böden.
+- SafeZone ist kein mechanischer Ersatz für eigenes Denken. Rückblickfenster und Koeffizient werden so gesetzt, dass der Stop außerhalb des normalen Rauschens liegt. Auch ohne SafeZone kann die durchschnittliche Gegenbewegung gemessen und der Stop deutlich dahinter gelegt werden.
+- Für kurzfristige Swings sind engere Stops in der Regel besser, für langfristige Positionen weitere. Ein weiterer Stop verlangt über das Eiserne Dreieck eine kleinere Positionsgröße.
+- Beim Einstieg in einem Preisbar liegt der Stop mindestens eine ATR vom Extrem dieses Bars. Zwei ATR sind sicherer.
+- EGO: Einstieg 9,51 Dollar, anfänglicher Stop 9,37 Dollar. Bei IGOI knapp über 3 Dollar läge ein Stop nahe dem letzten Boden bei 2 Dollar und machte das Risiko je Aktie hoch.
+- Ein Hard Stop ist eine Order an den Broker. Ein Soft Stop bleibt im Kopf. Anfänger und fortgeschrittene Trader müssen Hard Stops benutzen. Ein Profi, der den ganzen Tag vor dem Live-Screen sitzt, darf einen Soft Stop nutzen, wenn er die Disziplin hat, beim Signal des Systems auszusteigen.
+- Auch wer nicht regelmäßig Hard Stops nutzt, legt für jeden Trade mindestens einen katastrophalen Stop. Für jeden A-Trade, long oder short, wird eine Linie gezogen, von der man absolut nicht erwartet, dass die Aktie sie erreicht. Dort liegt ein Hard Stop mit GTC, good till cancelled.
+- Ein befreundeter Profi hatte den Soft Stop bei 2.000 Dollar Verlust. Bis er aufgab, war der Verlust auf 40.000 Dollar gewachsen, der schlimmste seiner Laufbahn. Ein harter katastrophaler Stop hätte nur einen vergleichsweise kleinen Verlust gelassen.
+- Der Plan vor dem Einstieg nennt den Stop zusammen mit Einstieg, Ziel und Größe. Bei SLB lag er bei 59,12 Dollar zum Kauf bei 60,80 Dollar.
+- Den anfänglichen Stop zu senken, um einem schlecht laufenden Trade mehr Raum zu geben, ist verboten. Der logische Schritt ist, einen kleinen Verlust zu akzeptieren, die Aktie weiter zu beobachten und neu zu kaufen, wenn sie einen Boden bildet.
+- Einstieg, Ziel und Stop sind die drei Pflichtzahlen jedes Trades und werden aufgeschrieben, bevor Geld eingesetzt wird.
+- Auf dem Long-Tradebill bleibt der Soft-Stop im Kopf. Der harte oder katastrophale Stop ist die echte Order und darf nicht tiefer liegen als der Stop, der in Abschnitt 3 des Plans steht.
+- Nach dem Einstieg wird das Platzieren des Stops auf dem Tradebill abgehakt.
 
 ## Risiken und Grenzen
 
@@ -80,6 +116,7 @@ aktualisiert: 2026-12-13
 - Diese Angewohnheit war ihm nie aufgefallen, bis wenige Wochen eines detaillierten Journals sie sichtbar machten.
 - Die Korrektur dieser einen Sache hat erheblich zu seinem Ergebnis beigetragen.
 - Seine Gedanken zum Nachziehen von Stops stehen in den Beiträgen vom August 2005 auf tradermike.net.
+- Aktie Kauf bei 40 Dollar, Stop bei 38 Dollar knapp unter der Unterstützung. Nokia bei 16 Dollar, Stop bei 14,50 Dollar. Silber-Stop bei 20,60 Dollar auf dem letzten Tief. Weizen-Stop bei 652 Cent auf einem jüngeren Tief. E-Mini-Short bei 1810, Stop bei 1816.
 
 ## Unterschiedliche Quellenpositionen
 

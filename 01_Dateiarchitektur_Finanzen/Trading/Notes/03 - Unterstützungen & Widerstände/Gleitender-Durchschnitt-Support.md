@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-29
+aktualisiert: 2026-12-14
 ---
 
 # Gleitender-Durchschnitt-Support
@@ -21,6 +21,18 @@ aktualisiert: 2026-10-29
 
 ## Kernaussagen
 
+- Ein steigender gleitender Durchschnitt dient als Boden unter den Preisen. Gekauft wird nahe diesem steigenden Durchschnitt.
+- Steigt der EMA, wird gekauft, wenn der Preis nahe an ihn heranrückt. Der Schutzstop liegt unter dem letzten kleinen Tief und wandert auf Breakeven, sobald die Preise höher schließen.
+- Kurze Rücksetzer an einen steigenden 22-Tage-EMA sind Kaufgelegenheiten.
+- Ein steigender gleitender Durchschnitt dient tendenziell als Boden unter den Preisen, und es lohnt sich, nahe einem steigenden Durchschnitt zu kaufen.
+- Die Value Zone zwischen einem kurzen und einem etwa doppelt so langen EMA ist die Zone, in der der Wert lebt; gekauft wird dort und nicht über dem Wert.
+- Im Aufwärtstrend sind Rückläufe zur Value Zone Kaufgelegenheiten.
+- Der schnelle Durchschnitt setzt die Grenze der Value Zone, der langsame hilft, den Trend zu erkennen.
+- Gleitende Durchschnitte können auf dem Mittel aus Hoch und Tief beruhen, was für Daytrader nützlich sein kann.
+- Normale Rückläufe laufen nahe minus einer ATR unter dem EMA aus. Gekauft wird unter dem Wert, also unter dem EMA.
+- Die Mitte einer hohen Wide-Range-Bar dient tendenziell als kurzfristige Unterstützung.
+- Ein Rücklauf zur Value Zone im Aufwärtstrend ist eine Gelegenheit, die Long-Position aufzustocken.
+- Der Stop liegt mindestens eine ATR vom Einstieg entfernt, außerhalb des normalen Rauschens um den Durchschnitt.
 
 ## Funktionsweise
 
@@ -44,6 +56,8 @@ aktualisiert: 2026-10-29
 
 - Der 200-Tage-Durchschnitt wurde als Unterstützung des Einbruchs gelesen.
 - In der Abwärtsauktion stieg das Volumen, auf den Rallyes fiel es, und das sprach dafür, dass dieser Durchschnitt genommen wird.
+- Bei HES stockten die Preise knapp unter der Value Zone zwischen den zwei EMAs, während die Indikatoren überverkauft wurden, und dort wurde der Short gedeckt.
+- Bei Ford stabilisierten sich die Monatspreise 2011 in ihrer Value Zone, und die Position wurde zurückgekauft.
 
 ## Unterschiedliche Quellenpositionen
 

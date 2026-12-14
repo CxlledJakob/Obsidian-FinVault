@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Trade Journal
@@ -88,6 +88,36 @@ aktualisiert: 2026-12-13
 - Die Stunden- und die Marktaufschlüsselung zeigen, wann und in welchem Markt die Ergebnisse herkommen, einschließlich durchschnittlichem P/L, Risiko, Gewinnchance und Größe von Gewinnern und Verlierern.
 - Die Auswertung soll höchstens einmal pro Woche stattfinden, ideal alle zwei Wochen oder einmal im Monat.
 - Ergebnisse werden nicht nur zusammengefasst, sondern auch gechartet.
+- Die Buchführung ist der vierte Faktor, der Psychologie, Handelstaktik und Money Management zusammenbindet.
+- Die Qualität der Aufzeichnungen ist der beste einzelne Vorhersagewert für den Erfolg.
+- Gute Aufzeichnungen helfen, aus dem Teufelskreis kleiner Gewinne und großer Verluste auszubrechen, und machen einen zum eigenen Lehrer.
+- Auf Verluste ist noch schärfer zu achten als auf Gewinne, weil man aus ihnen viel mehr lernen kann.
+- Um die Slippage zu messen, den Kurs beim Absenden der Market Order notieren, mit der Füllung vergleichen und die Differenz mit der Stückzahl multiplizieren; eine Tabelle dafür bietet Elder unter www.elder.com an.
+- Ein separates Study Guide stellt über 100 Fragen, jede an einen Abschnitt des Buches gekoppelt, um Verständnis und blinde Flecken zu prüfen; fällt das Ergebnis nicht ausgezeichnet aus, den Abschnitt erneut lesen und den Test wiederholen.
+- Für jeden Trade die Gründe des Ein- und des Ausstiegs aufschreiben und nach wiederkehrenden Mustern von Erfolg und Misserfolg suchen.
+- Eine Tabelle soll alle Trades einschließlich Kommissionen und Slippage führen, und das Tagebuch soll Charts vor und nach dem Trade enthalten.
+- Handelstagebücher und Equity-Kurven sind der Ort, an dem Selbsttäuschung sichtbar wird, weil es am Markt keine Spickzettel gibt.
+- Das Tagebuch hilft, aus Fehlern und aus Erfolgen zu lernen, und gehört zusammen mit strikten Money-Management-Regeln zum Sicherheitsnetz.
+- Wer nicht aus den eigenen vergangenen Trades lernt, ist verurteilt, sie zu wiederholen.
+- Schlechte Aufzeichnungen sind ein sicheres Zeichen eines Spielers; gute Geschäftsleute führen gute Aufzeichnungen.
+- Die meisten Verlierer verstecken ihre Verluste, führen keine Aufzeichnungen und werfen die Brokerauszüge weg, wie ein Alkoholiker, der nicht wissen will, wie viel er getrunken hat.
+- Die Aufzeichnungen müssen Datum und Preis jedes Ein- und Ausstiegs, Slippage, Kommissionen, Stops, alle Stop-Anpassungen, die Einstiegsgründe, die Ausstiegsziele, den maximalen Buchgewinn und den maximalen Buchverlust nach einem getroffenen Stop zeigen.
+- Hinzu kommt alles, was nötig ist, um den Trade später vollständig zu verstehen und zu überprüfen.
+- Ein Verlierer handelt im Nebel und weiß nicht, warum er verliert; ohne Aufzeichnungen kann er nichts daran ändern.
+- Elder: Zeig mir einen Trader mit guten Aufzeichnungen, und ich zeige dir einen guten Trader. Gute Aufzeichnungen sind das beste Werkzeug für Disziplin und verbinden Psychologie, Marktanalyse und Risikomanagement.
+- Die Aufzeichnung hat drei Teile: die Hausaufgaben-Tabelle, die aufgeschriebenen Pläne für Long- und Short-Kandidaten, und das Ausführen dieser Pläne mit dem Abschluss im Online-Trade-Journal.
+- Aufgeschriebene Pläne verhindern, dass wesentliche Marktfaktoren fehlen, und bewahren vor impulsiven Trades. Wer die Aufzeichnungen prüft und über Fehler nachdenkt, wiederholt sie wahrscheinlich nicht und wird der eigene Lehrer.
+- Der Markt belohnt und bestraft unstet. Ein schlechter Plan kann gewinnen, ein guter kann verlieren. Diese zufällige Verstärkung untergräbt Disziplin. Die Aufzeichnung ist das Gegenmittel.
+- Die Strategiebox des Journals, Stand September 2013, zeigt die tatsächlich gehandelten Systeme. System und Strategie sind dort austauschbar und meinen beide einen Trade-Plan. Die Nummern 1, 4 und 7 sind aktiv, die übrigen Nummern sind aufgegebene Strategien.
+- Der SLB-Chart und der ADSK-Trade stammen aus dem Journal. Bei ADSK wurden Kaufnote 97 Prozent, Verkaufsnote 35 Prozent und Tradenote 32 Prozent festgehalten, obwohl der Gewinn auf 200 Stück nach Kommissionen unter 400 Dollar lag.
+- Die übrigen Aufzeichnungen sind elektronisch, die Trade-Pläne liegen auf Papier. Die Tradebills offener Trades liegen neben der Tastatur oder, unterwegs, zwischen Tastatur und Bildschirm des Laptops, damit sie beim Öffnen das Erste sind.
+- Es gibt kein Aufzeichnungsformat für alle Märkte. Die Vorlagen dürfen personalisiert werden. Die Hausaufgaben-Tabelle samt psychologischem Selbsttest stellt Elder.com über info@elder.com zur Verfügung.
+- Ein schnelles Lesen erzeugt keine Disziplin. Zuerst kommen die Stunden der Hausaufgaben und der Schmerz getroffener Stops.
+- Ein Trade Journal hat drei Nutzen. Sofort entsteht ein größeres Gefühl von Ordnung und Struktur. Ein oder zwei Monate später folgt die Nachschau der geschlossenen Trades. Nach Dutzenden Aufzeichnungen lassen sie sich auf mehreren Wegen auswerten, auch über die Equity-Kurven.
+- Ordnung entsteht, weil Plan, Einstieg und Ausstieg dokumentiert werden: wo genau der Einstieg liegt, was das Ziel ist und wo der Stop liegt. Das macht einen impulsiven Kauf, das Überziehen eines Gewinntrades und einen Schneeball-Verlust ohne Stop unwahrscheinlicher. Die Risikozahlen geben einen Griff auf die Größe, und dokumentierte Ausstiege zwingen, die Trade-Noten anzusehen.
+- Tagebucheinträge sind das extra-craniale Gedächtnis und ein Werkzeug, um die Struktur des Erfolgs aufzubauen. Die meisten vergessen vergangene Trades schnell; das Journal zwingt, zu ihnen zurückzukehren, wenn sie in der Chartmitte liegen.
+- Alle Trader, die Elder für Entries & Exits (2006) interviewte, lebten in verschiedenen Ländern, handelten verschiedene Märkte und nutzten verschiedene Methoden, und alle führten ausgezeichnete Aufzeichnungen.
+- Das Journal erlaubt getrennte Equity-Kurven für Longs und Shorts, für Strategien, für Ausstiegstaktiken und für die Quellen der Trade-Ideen. Die Kurve der Ausstiege „Couldn’t stand the pain“ soll das Handeln ohne Stops beenden.
 
 ## Funktionsweise
 
@@ -111,6 +141,15 @@ aktualisiert: 2026-12-13
 - Die zweite Spalte fasst die Ergebnisse: Ausstiegspreise und -zeiten, den P/L der Trade-Idee und wie ausgestiegen wurde, auf einmal oder skaliert, am Markt oder mit arbeitenden Orders.
 - Die dritte Spalte hält das Verhalten fest: Denken, Fühlen, Vorbereitung, Vertrauen in den Trade, körperlicher Zustand, und wie gut Einstieg, Führung und Ausstieg waren. Was auffällt, gut oder schlecht, gehört hinein.
 - Die Einträge werden in den erfolgreichsten und den schlechtesten Handel geteilt. Lösungsmuster und Problemmuster werden verglichen. Gesucht wird, was sich Tag für Tag wiederholt, nicht der Einzelfall.
+- Jeden geschlossenen Trade ein oder zwei Monate später nachzuschauen, macht Signale glasklar, die an der rechten Kante vage waren. Ein Nachtrags-Chart zeigt, was richtig oder falsch war.
+- Strategische Entscheidungen fallen auf den Wochencharts, taktische auf den Tagescharts. Die Tagescharts zeigen fünf bis sechs Monate. Einmal im Monat werden ein paar Stunden für die Trades verwendet, die zwei Monate zuvor zu waren. Ende März oder Anfang April sind das alle Januar-Schließungen, mit aktuellen Charts, Pfeilen an Einstieg und Ausstieg und einem Kommentar zu jedem Trade.
+- Abschnitt A fragt, warum diese Aktie gehandelt wurde. Elder lässt das Feld oft leer und schreibt die Kommentare auf die Charts, mit SnagIt; im Beispiel ADSK hing ein Kombinationschart aus Wochen-, Tages- und 25-Minuten-Chart.
+- Abschnitt B dokumentiert Einstiegs- und Ausstiegsdaten und -preise, rechnet die Slippage ein und zeigt die Noten für Kauf, Verkauf und Trade. Abschnitt C hält die Ausstiegsgründe fest, mit einem Kombinationschart von Einstieg und Ausstieg.
+- Abschnitt D listet die Ausstiegstaktiken, und diese Liste ist länger als die der Strategien: Ziel getroffen, Stop getroffen, Value-Zone oder Envelope erreicht, der Trade läuft nirgendwohin, er beginnt zu drehen. Zwei negative Ausstiege: den Schmerz nicht aushalten oder einen Junk-Trade erst nach dem Einstieg erkennen.
+- Abschnitt E ist die Nachschau. Zwei Monate nach dem Ausstieg wird ein Follow-up-Chart angelegt, Einstieg und Ausstieg werden mit Pfeilen markiert, und ein Kommentar hält fest, wie der Trade nach der Zeit aussieht. Das ist der beste Weg zu lernen, was richtig oder falsch war.
+- Abbildung 38.1 zeigt im Journal die drei Teile Setup, Risk und Parameters. Abbildung 55.2 zeigt die Strategibox.
+- 2012 bauten Kerry Lovvorn und Elder ein webbasiertes Trade Journal. Es ist für alle nutzbar und bis zu einer Grenze kostenlos, online, passwortgeschützt und privat. SpikeTrade-Mitglieder können die Journale ausgewählter Trades teilen. Vorher lag das Tagebuch auf Papier mit eingeklebten Charts, dann in Word und dann in Outlook.
+- Auf dem Tradebill wird nach dem Einstieg ein Tagebucheintrag abgehakt. Die Regel lautet, das Tagebuch mindestens einmal im Monat zu prüfen.
 
 ## Voraussetzungen
 
@@ -168,6 +207,11 @@ aktualisiert: 2026-12-13
 - Die Variabilität der Renditen wird so intensiv verfolgt wie die Profitabilität.
 - Nach übergroßen Gewinnen oder Verlusten wird die Journalarbeit verdoppelt, und das gilt für beide Seiten.
 - Die schmerzhaftesten Emotionen werden benannt, und ihr Auftreten wird verfolgt.
+- Je mehr Trades man macht, desto mehr lernt man, vorausgesetzt man steuert das Risiko und führt gute Aufzeichnungen.
+- Eine der besten Lerntechniken ist, zwei Monate nach dem Schließen zu den Trades zurückzukehren und ihre Charts neu zu zeichnen.
+- Signale, die am rechten Rand neblig wirkten, werden in der Mitte des Charts klar, und man sieht, was funktioniert hat und welche Fehler man gemacht hat.
+- Diese Nachfolge-Charts lehren, was zu wiederholen und was zu vermeiden ist. Die Charts geschlossener Trades zu aktualisieren macht einen zum eigenen Lehrer.
+- Für das Daytrading ist der Aktionsplan aufzuschreiben: was zum Ein- oder Ausstieg, zum Halten oder zum Abschneiden veranlasst.
 
 ## Risiken und Grenzen
 
@@ -187,6 +231,11 @@ aktualisiert: 2026-12-13
 - Charles Kirks BOO-Buch auf www.thekirkreport.com ist die detaillierte Bilanz jedes Trades, der Marktbeobachtungen und des Gelernten, plus jede Strategie und jeder Screen mit der Performance über verschiedene Zeiträume, organisiert in do-Organizer unter www.gemx.com.
 - Eine Datenbank macht das Journal zum Forschungswerkzeug. Der größte Fehler seiner Karriere war, es nicht früher begonnen zu haben.
 - Corey Rosenbloom führt neben der einfachen Performance-Tabelle ein idealized trade notebook mit dem Intraday-Chart, meist dem Fünf-Minuten-Chart, handschriftlich markierten idealen Trades und den eigenen Fills darüber, um zu sehen, wie nah er der gesamten möglichen Bewegung kam.
+- Der Monatschart von Ford mit den drei Ein- und Ausstiegen 2007 und 2011 stammt aus Elders Trading-Tagebuch, ebenso der HES-Swing.
+- Bei SpikeTrade.com stellt der Gewinner der Woche ein Tagebuch seines Trades ein. Verschiedene Teilnehmer nutzen verschiedene Indikatoren und Parameter.
+- Die Nachschau des DISCA-Shorts, Strategie „fading an extreme“, Ausstieg „started turning“, bestätigte beide Entscheidungen. Die Lehre: beim nächsten gleichen Muster einsteigen.
+- Die Nachschau des MCP-Kaufs, Strategie „pullback to value“, der am Folgetag mit kleinem Gewinn geschlossen wurde, zeigte einen verpassten großen Trade. Die Lehre: geschlossene Trades noch etwa eine Woche beobachten und bereit sein, wieder einzusteigen oder umzukehren.
+- Dieselbe Nachschau machte zwei Methodenfehler sichtbar: etwas zu enge Stops, die sich durch einen leicht höheren Risikobetrag und deutlich weniger Whipsaws bessern ließen, und gute kurzfristige Swings, aus denen oft der größere Trend verpasst wurde.
 
 ## Unterschiedliche Quellenpositionen
 

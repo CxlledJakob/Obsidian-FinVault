@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Higher High
@@ -39,6 +39,11 @@ aktualisiert: 2026-12-13
 - Ein legitimes Hoch in der Peak-and-Trough-Analyse setzt voraus, dass die Rally zwischen einem Drittel und zwei Dritteln des vorangegangenen Rückgangs zurückholt.
 - Vorangehendes Hoch 6, Tief 4 und Schluss 4,25 bei A erfüllten dieses Retracement nicht und waren kein legitimes Hoch.
 - Bleiben die steigenden Hochs intakt, ist die Serie steigender Hochs und Tiefs nicht umgekehrt, auch wenn die steigenden Tiefs bereits gedreht haben.
+- Das einzelne wichtigste Kennzeichen eines Trends ist das Muster seiner Hochs und Tiefs. Eine Trendlinie ist subjektiv, wenn die Böden nicht auf einer Geraden liegen.
+- In einem vollkommenen Aufwärtstrend erreicht jede Rallye ein höheres Hoch als die vorige. Vollkommene Muster sind selten, Abweichungen sind die Regel.
+- Unregelmäßige Hochs und Tiefs weisen auf eine Trading Range, nicht auf einen Trend.
+- Das einzelne wichtigste Kennzeichen eines Trends ist das Muster seiner Hochs und Tiefs.
+- Nach dem Ausbruch aus der Trading Range laufen die Hochs immer weiter nach oben. Eine Trendlinie durch die Böden bleibt subjektiv, wenn diese Böden nicht auf einer Geraden liegen.
 
 ## Funktionsweise
 
@@ -69,6 +74,8 @@ aktualisiert: 2026-12-13
 - Der EUR/USD machte seit November 2005 höhere Hochs und höhere Tiefs. Kein Musterfaktor legte nahe, dass der Bullentrend vorbei war. Das Ziel lag über dem Juli-Hoch bei 1,3852.
 - OIH machte nach dem 20. Februar ein neues Hoch und nahm dann am 5. März das Swing-Tief. Das Muster ist damit nicht bullisch. Etwa zwei Wochen später brach der Kurs dennoch zu neuen Hochs aus und lief bis 200 Dollar.
 - Nach dem Ausstieg der langfristigen EUR/USD-Unit rallyierte der Markt weitere sechs Wochen in ein Hoch im November.
+- Nach dem Ausbruch von Union Pacific aus der Trading Range erreichten die Hochs, mit horizontalen Linien markiert, immer höhere Stände.
+- Am Tageschart von Union Pacific markierten horizontale Linien Hochs, die nach dem Ausbruch aus der Range immer höhere Stände erreichten.
 
 ## Unterschiedliche Quellenpositionen
 

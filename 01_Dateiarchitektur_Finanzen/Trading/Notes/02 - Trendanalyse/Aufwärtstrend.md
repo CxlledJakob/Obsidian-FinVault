@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Aufwärtstrend
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-13
 - Ein Aufwärtstrend im Tages-Timeframe kann aus 30-Minuten-Perioden mit Higher High und Higher Low bestehen.
 - Im Aufwärtstrend teilt der Markt mit, dass die Preise zu niedrig und unfair für den Verkäufer sind.
 - Im frühen Aufwärtstrend besteht hohes Vertrauen, dass der aktuelle Preis für den Verkäufer unfair ist.
+- In einem vollkommenen Aufwärtstrend erreicht jede Rallye ein höheres Hoch als die vorige, und jeder Rückgang stoppt höher als der vorige. Vollkommene Muster sind an den Märkten nicht häufig.
 
 ## Kernaussagen
 
@@ -136,6 +137,51 @@ aktualisiert: 2026-12-13
 - Bei einer positiven RS-Divergenz braucht es weitere Belege, dass die relative Stärke gedreht hat, und vor allem den Beleg, dass die Aktie selbst nun in einem Aufwärtstrend ist.
 - Bleibt der Aufwärtstrend des absoluten Preises intakt, während der säkulare Trend der Relative-Stärke-Linie umkehrt, ist bei positiven Marktbedingungen der Wechsel in eine nicht überdehnte Aktie mit positivem absolutem und relativem Trend besser als das Halten bis zur Umkehr des absoluten Preises. Der Verkauf in Cash ist nicht die beste Strategie.
 - Ein Bruch des Preises über eine einjährige Abwärtstrendlinie zusammen mit der Verletzung einer Abwärtstrendlinie durch den kurzfristigen KST soll einen fein ausbalancierten langfristigen KST umkehren.
+- Im Aufwärtstrend kaufen optimistische Bullen auch hohe Preise, weil sie noch höhere Kurse erwarten. Ängstliche Bären verkaufen nur zu einem höheren Preis.
+- Treffen gierige Bullen auf defensive Bären, steigt der Markt. Je stärker die Gefühle, desto schärfer die Rallye. Sie endet erst, wenn die Bullen die Begeisterung verlieren.
+- Fühlen sich Käufer nur wenig stärker als Verkäufer, steigt der Markt langsam. Fühlen sie sich viel stärker, steigt er schnell.
+- Shortseller werden in steigenden Märkten gefangen, weil Gewinne zu Verlusten werden. Decken sie in Eile, kann die Rallye parabolisch werden.
+- Angst ist eine viel stärkere Emotion als Gier. Von Short-Eindeckung getriebene Rallyes sind besonders scharf, halten aber nicht sehr lange.
+- Je länger der Aufwärtstrend dauert, desto sicherer werden die Bullen. Sie stocken Longs auf, neue Bullen steigen ein, und viele Bären decken, gehen long und schließen sich an.
+- Käufe zufriedener Bullen und Eindeckungen ängstlicher Bären treiben den Aufwärtstrend. Wenige merken, dass sie ihn selbst erzeugen und sich damit ihren Preisführer schaffen.
+- Ein Preisschock, eine große Verkaufswelle ohne genug Käufer, lässt den Aufwärtstrend einbrechen und legt den Keim der Umkehr. Selbst bei einem neuen Hoch bleiben die Bullen nervöser und die Bären mutiger.
+- Mangelnder Zusammenhalt der dominanten Gruppe und wachsender Optimismus der Gegenseite machen den Aufwärtstrend umkehrbereit. Indikatoren erkennen den Gipfel an einer bärischen Divergenz: neues Preishoch, aber tieferes Indikatorhoch als in der vorherigen Rallye.
+- Bärische Divergenzen markieren das Ende von Aufwärtstrends und einige der besten Short-Gelegenheiten.
+- Je länger eine Rallye dauert, desto mehr Analysten laufen in der bullischen Massenstimmung mit, ignorieren Gefahrenzeichen und verpassen die Umkehr.
+- Im Aufwärtstrend sind die Bullen eifriger. Drücken die Bären die Preise, kehren die Bullen zum Schnäppchenkauf zurück, stoppen den Rückgang und treiben die Preise wieder hoch.
+- Im Bullenmarkt liegt das Wochentief oft am Montag oder Dienstag, wenn Amateure Gewinne der Vorwoche mitnehmen, und ein neues Hoch am Donnerstag oder Freitag.
+- Schluss über der Eröffnung spricht dafür, dass die Profis bullischer waren als die Amateure.
+- Schließt der Preis nahe dem Hoch des Tagesbars, haben die Bullen den Tag gewonnen.
+- Das Hoch eines Bars ist die maximale Kraft der Bullen in diesem Bar.
+- Das einzelne wichtigste Kennzeichen des Aufwärtstrends ist das Muster höherer Hochs und höherer Tiefs, nicht eine Trendlinie.
+- Das wichtigste Kennzeichen ist das Muster der Hochs und Tiefs: immer höhere Hochs und immer höhere Reaktionstiefs. Eine Trendlinie durch Böden, die nicht auf einer Geraden liegen, ist subjektiv.
+- Ein stetig steigender 22-Tage-EMA bestätigt den Aufwärtstrend. Kurze Rücksetzer an diesen Durchschnitt sind Kaufgelegenheiten.
+- Steigt der EMA, wird von der Long-Seite gehandelt. Gekauft wird, wenn der Preis nahe an den Durchschnitt zurücksetzt, mit Stop unter dem letzten kleinen Tief. Sobald ein höherer Schluss kommt, wandert der Stop auf Breakeven.
+- Ein steigender gleitender Durchschnitt dient als Boden unter den Preisen, und es lohnt sich, nahe einem steigenden Durchschnitt zu kaufen.
+- Liegt die geglättete positive Directional Line +DI13 über der negativen −DI13, ist der Trend aufwärts.
+- Liegt die positive Directional Line über der negativen, dominieren bullische Trader, und gehandelt wird mit der oberen Directional Line.
+- Steigt die schnelle MACD-Linie über die langsame Signallinie, dominieren die Bullen, und es ist besser, von der Long-Seite zu handeln.
+- Ein steigendes MACD-Histogramm zeigt, dass die Bullen stärker werden als zuvor.
+- Ein neues Hoch des täglichen MACD-Histogramms über die letzten drei Monate zeigt sehr starke Bullen und wahrscheinlich weiter steigende Preise.
+- Erreicht das MACD-Histogramm in einer Rally ein neues Hoch, ist der Aufwärtstrend gesund, und die nächste Rally testet das vorherige Hoch wahrscheinlich erneut oder übertrifft es.
+- Läuft die Neigung des MACD-Histogramms in dieselbe Richtung wie die Preise, ist der Trend sicher.
+- Beide steigenden EMAs bestätigen den bullischen Trend; Rückläufe in die Value Zone zwischen den zwei EMAs sind Kaufgelegenheiten.
+- Ein Muster der MACD-Linien mit flacherem zweitem Boden ist selten und zeigt, dass der kommende Aufwärtstrend wahrscheinlich besonders stark wird; eine Divergenz heißt es nicht, weil die MACD-Linien keine Nulllinie haben.
+- Long wird nur gehandelt, wenn die positive Directional Line über der negativen liegt, am besten bei steigendem ADX.
+- Geben Shorts in einer Rally auf, kaufen sie zur Deckung und schieben den Markt höher; steigende Preise spülen weitere Shorts aus, und die Rally füttert sich selbst.
+- Steigendes Volumen in einer Rally zeigt, dass mehr Käufer und Shorts hereinkommen. Käufer zahlen auch höhere Preise, Shorts verkaufen ihnen bereitwillig. Die gehenden Verlierer werden durch neue ersetzt.
+- Schrumpfendes Volumen in einer Rally zeigt, dass Bullen weniger erpicht sind und Bären nicht mehr zur Deckung laufen. Die klugen Bären sind längst weg, danach die schwachen, die den Schmerz nicht aushielten. Fallendes Volumen entzieht dem Aufwärtstrend den Treibstoff, und er ist umkehrbereit.
+- Hohes Volumen bestätigt Trends. Steigen die Preise auf einen neuen Gipfel und das Volumen auf ein neues Hoch, werden die Preise diesen Gipfel wahrscheinlich erneut testen oder übertreffen.
+- Schrumpfendes Volumen bei laufendem Trend macht den Trend reif für eine Umkehr. Ein neues Hoch bei niedrigerem Volumen als am vorherigen Hoch ist Anlass, Long-Gewinne zu nehmen oder eine Short-Gelegenheit zu suchen.
+- Wird ein Aufwärtstrend von einem Rückgang unterbrochen, zieht das Volumen oft in einer Gewinnmitnahme an. Läuft der Dip weiter, das Volumen aber schrumpft, laufen die Bullen nicht mehr oder der Verkaufsdruck ist verbraucht. Trocknet das Volumen aus, geht die Reaktion zu Ende, und der Aufwärtstrend setzt wieder ein: eine Kaufgelegenheit.
+- Volumenspitzen im Aufwärtstrend werden von Gier getrieben, einer langsameren, heiteren Emotion. Nach der Spitze kann eine kurze Pause kommen, danach setzt der Trend ziemlich wahrscheinlich wieder ein.
+- Ist das heutige Volumen höher als das gestrige, läuft der heutige Trend wahrscheinlich weiter. Das gilt als Faustregel in allen Zeitebenen.
+- Eine steigende 5-Tage-EMA des Volumens bestätigt den laufenden Preistrend, eine fallende zeigt seine Schwäche.
+- Ein neues Hoch des On-Balance Volume bestätigt die Kraft der Bullen, höhere Preise und ein Kaufsignal. Öffnet der Markt tief und schließt hoch, steigt A/D, und die Aufwärtsbewegung läuft wahrscheinlich weiter.
+- Liegt die 13-Tage-EMA des Force Index über null, kontrollieren die Bullen. Ein neuer Gipfel bestätigt den Aufwärtstrend. Altert er, steigen die Preise langsamer und das Volumen wird dünner; der Force Index zeichnet tiefere Gipfel. Fällt er unter null, ist dem Bullen das Rückgrat gebrochen.
+- Steigt das Open Interest im Aufwärtstrend, kaufen Longs, während Bären shorten, weil sie den Markt für überbewertet halten. Werden sie stärker gequetscht, laufen sie zur Deckung, und ihre Käufe treiben die Preise höher. Steigendes Open Interest in der Rally ist grünes Licht, Longs aufzustocken.
+- Bleibt das Open Interest in der Rally flach, wächst der Nachschub an Verlierern nicht mehr. Das ist ein gelbes Licht: der Trend altert, und die besten Gewinne liegen wahrscheinlich dahinter.
+- Bei Aufwärtstrend der Woche markiert eine negative 2-Tage-EMA des Force Index auf dem Tageschart die Kaufpunkte in kurzen Rückläufen, statt der Stärke hinterherzukaufen.
 
 ## Funktionsweise
 
@@ -165,6 +211,15 @@ aktualisiert: 2026-12-13
 - Nach dem ersten Shooting Star wird nicht sofort gehandelt. Die folgende Kerze muss zeigen, ob die Schwäche anhält oder nur eine Pause ist.
 - In der offenen Position wird die Volume-Price-Analyse laufend wiederholt, damit der Trend gehalten und der Gewinn ausgereizt werden kann.
 - Volumen in einem steigenden Trend wird mit Spielraum gelesen. Abwärtskerzen mit sehr niedrigem Volumen und eine Stauzone plus allgemein fallendes Volumen können trotzdem der Anlass sein, wachsam zu werden oder auszusteigen.
+- Im Aufwärtstrend wird Stärke gekauft und ein weiterer Stop gesetzt.
+- Ein 22-Tage-EMA bestätigt den Aufwärtstrend durch stetigen Anstieg. Kurze Rücksetzer an diesen Durchschnitt sind Kaufgelegenheiten.
+- Wer sofort kauft, ist im Trend, aber die Stops liegen weiter weg und das Risiko steigt. Wer auf den Rücksetzer wartet, hat kleineres Risiko, trifft aber vier Gruppen: Longs, die aufstocken, Shorts, die glatt werden wollen, bisherige Nicht-Käufer und zu früh Verkaufte.
+- Ein tiefer Rücksetzer kann der Beginn einer Umkehr sein statt einer Kaufgelegenheit.
+- Ein Aufwärtstrend verzeiht einen unsauberen Einstieg, solange die Richtung stimmt.
+- Sofortkauf bringt den Trader in den Trend, legt den Stop aber weiter weg und erhöht das Risiko. Warten auf den Dip verkleinert das Risiko, trifft aber vier Gruppen: aufstockende Longs, Shorts auf dem Weg zur Glattstellung, Nicht-Käufer und zu früh Verkaufte.
+- Die Wartezonen für Rücksetzer sind notorisch voll. Ein tiefer Rücksetzer kann der Beginn einer Umkehr sein.
+- Ein Trend verzeiht einen unsauberen Einstieg, solange die Richtung stimmt. Gute Einstiege sind in der Range viel wichtiger, weil dort das Gewinnpotenzial begrenzt ist.
+- Im Trendfolgen werden kleinere Positionen mit weiteren Stops genommen.
 
 ## Regeln und Kriterien
 
@@ -239,6 +294,32 @@ aktualisiert: 2026-12-13
 - Ein Retracement der Welle 4 beträgt typischerweise 38,2 bis 50 Prozent der Welle 3. Der Stop bleibt von jedem solchen typischen Retracement fern.
 - Eine Trading-Range über ein Jahr ist gewöhnlich eine Konsolidierung oder eine komplexe Korrektur. Bei einer komplexen Korrektur gibt es kein Hochwahrscheinlichkeitsmuster für den letzten Rückgang. Jedes Tief kann das letzte Tief sein.
 - Vom längerfristigen Blick bricht das XAU aus einer solchen Range wahrscheinlich nach oben aus, nicht nach unten, in einen neuen Bullentrend zu einem neuen Hoch.
+- Wird der jüngste Marktgipfel von einem neuen Hoch des NH-NL bestätigt, setzt sich diese Rally wahrscheinlich fort, auch wenn ein Rückgang sie unterbricht.
+- Rallyt der Markt und steigt der NH-NL, bestätigt das den Aufwärtstrend. Ein Anstieg des NH-NL zeigt, dass es sicher ist, Longs zu halten und aufzustocken.
+- Steigt der NH-NL an einem flachen Tag, ist das eine bullische Botschaft und ein Kaufsignal: die Führung geht über die Deckung, während die Breite noch in Deckung bleibt.
+- Liegt der NH-NL über seiner Mittellinie, sind mehr Marktführer bullisch als bärisch, und es ist besser, von der Long-Seite zu handeln. In Bullenmärkten kann er monatelang darüber bleiben.
+- Bleibt der NH-NL mehrere Monate negativ und rallyt dann über die Mittellinie, beginnt wahrscheinlich eine bullische Bewegung. Kaufgelegenheiten sind mit Oszillatoren präzise zu timen.
+- Steigt der wöchentliche NH-NL über plus 2.500, bestätigt das Bullenmärkte und ruft höhere Preise, auch wenn eine Korrektur sie unterbricht. Während Bärenmarkt-Rallys steigt er nie so hoch.
+- Trendet der Markt höher, wächst der Anteil der Aktien über ihren gleitenden Durchschnitten.
+- Eine Rally hält wahrscheinlicher an, wenn die Advance-Decline-Linie auf ein neues Hoch steigt. Ein neues Markthoch zusammen mit einem neuen Hoch der A/D-Linie zeigt breite Unterstützung.
+- Breit getragene Rallys haben größere Ausdauer.
+- Liegt der Wochentrend oben und fällt ein Tagesoszillator, wird eine Kauforder unter den schnellen EMA des Tagescharts auf das Niveau einer durchschnittlichen Abwärtsdurchdringung gelegt.
+- Alternativ liegt die Kauforder einen Tick über dem Hoch des Vortags. Eine Rally, die dieses Hoch ausnimmt, stoppt automatisch long ein.
+- Fallen die Preise weiter, bleibt der Buy-Stop unberührt. Die Kauforder wird am nächsten Tag auf einen Tick über den letzten Kursbalken gesenkt und täglich weiter gesenkt, bis der Einstieg kommt oder der Wochenindikator umkehrt und das Kaufsignal aufhebt.
+- Ein steigender EMA zeigt bullische Trägheit. Steigen EMA und MACD-Histogramm, besonders unter null, ist der Impuls grün und bullisch: Shorten ist verboten, Kaufen oder Abseitsstehen ist erlaubt.
+- Ist auch nur der Wochen- oder der Tagesbalken grün, ist kein Shorten erlaubt.
+- An einem grünen Balken haben die Bullen das Kommando, und der Aufwärtstrend beschleunigt.
+- Die beste Kaufzeit liegt unmittelbar nach dem Verschwinden von Rot. Senkrechte grüne Pfeile markieren im SSYS-Wochenchart die Balken direkt nach roten Balken und treffen ein Zwischentief nach dem anderen, einschließlich des Kaufsignals am rechten Rand.
+- Hören beide Zeitebenen auf, rot zu sein, erlauben sie den Kauf.
+- Bei einem erwarteten Boden wird gewartet, bis der Tageschart aufhört rot zu sein und blau oder grün wird. Der noch rote Wochenchart erlaubt den Kauf, sobald er von Rot nach Blau wechselt. Das verhindert Käufe, solange der Markt noch fällt.
+- Die kürzere Zeitebene wechselt die Impulsfarbe zuerst: der Tageschart fast immer vor dem Wochenchart, im Daytrading der 5-Minuten-Chart vor dem 25-Minuten-Chart.
+- Ist man long und eine Zeitebene wird rot, ist es Zeit zu verkaufen und an die Seitenlinie zu gehen. Ein Swing-Trader darf bleiben, wenn eine Zeitebene blau wird, aber nie gegen die Farbe.
+- Schließt eine Rally über dem Kanal, ist der Aufwärtstrend außergewöhnlich stark.
+- Steigt der Kanal scharf und durchstößt der Preis die obere Linie, zeigt das sehr starkes bullisches Momentum. Danach kehrt der Markt normalerweise zum gleitenden Durchschnitt zurück, und diese Rückkehr ist eine ausgezeichnete Kaufgelegenheit. Verkauft wird, wenn der Markt wieder an die Oberseite des Kanals kommt.
+- Steigt der Kanal, wird nur von der Long-Seite gehandelt: Kauf in der Wertzone zwischen schnellem und langsamem Durchschnitt, Verkauf an der oberen Kanallinie.
+- Käufe auf dem Tageschart werden gesucht, wenn die Preise auf dem Wochenchart steigen.
+- Ein Kaufsignal entsteht, wenn die Preise die untere Kanallinie erreichen und ein Indikator eine bullische Divergenz zeichnet.
+- Eine strenge Regel verbietet, über der oberen Kanallinie zu kaufen.
 
 ## Risiken und Grenzen
 
@@ -295,6 +376,8 @@ aktualisiert: 2026-12-13
 - Bei den monatlichen Logrenditen der 3M-Aktie von Februar 1946 bis Dezember 2008 ist die Konstante 0,0103 die Steigung des Aufwärtstrends des Logpreises; die Vergleichsgerade ist yt gleich 0,0103 mal t plus 1946, wenn der Logpreis im Januar 1946 auf null gesetzt wird.
 - Die Logreihe des vierteljährlichen US-Bruttoinlandsprodukts von 1947.I bis 2008.IV zeigt einen Aufwärtstrend, der das Wachstum der US-Wirtschaft abbildet.
 - Der Logarithmus des S&P 500 vom 3. Januar 1950 bis 16. April 2008 enthält eine Einheitswurzel und einen positiven Drift; einen starken Zeittrend belegt der Test nicht, denn der Trendschätzer ist auf dem 5-Prozent-Niveau nicht signifikant und auf dem 10-Prozent-Niveau signifikant.
+- Am Tageschart von Union Pacific erreichten die Hochs nach dem Ausbruch aus der Range immer höhere Stände, und die Reaktionstiefs bildeten immer höhere Böden. Eine Gerade durch die Böden wäre subjektiv gewesen, weil sie nicht auf einer Linie lagen.
+- Am rechten Rand des Union-Pacific-Charts war der Trend aufwärts, der Preis etwas unter dem jüngsten Hoch. Ein Rücksetzer an den EMA wurde als frische Kaufgelegenheit gelesen. Das MACD-Histogramm hatte den kraftvollen Trend über seinen höchsten Gipfel mehrerer Monate angezeigt.
 
 ## Unterschiedliche Quellenpositionen
 

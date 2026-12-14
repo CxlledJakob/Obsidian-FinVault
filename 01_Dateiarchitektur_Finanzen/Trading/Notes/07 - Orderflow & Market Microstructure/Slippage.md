@@ -69,6 +69,20 @@ aktualisiert: 2026-12-14
 - Im Minus-Pool müssen auf ein Gewinn-Ticket 2,10 Dollar gezahlt werden, in Kentucky 2,20 Dollar, selbst wenn die Auszahlung vor Breakage nur 2,08 oder 1,73 Dollar beträgt.
 - Aus 15 Prozent Take werden in Churchill Downs mit 10-Cent-Breakage etwa 18,1 Prozent Gesamtabgabe, aus 15,8 Prozent Take in Exhibition Park mit 5-Cent-Breakage etwa 17,6 Prozent.
 - Die eigene Wette verschlechtert die Quote, deshalb liegt die realisierte Rendite unter dem Erwartungswert des ersten Dollars.
+- Ein durchschnittlicher Trader gibt dreimal so viel für Slippage aus wie für Kommissionen; die Hürde aus Slippage ist damit dreimal so hoch.
+- Trading ist ein Minussummenspiel: die Gewinner erhalten weniger, als die Verlierer verlieren, weil die Branche Geld abzieht. Bei einer Wette von 20 Dollar auf die nächsten 100 Dow-Punkte über Broker ist der Verlierer 23 Dollar los, der Gewinner erhält 17, und zwei Broker verdienen.
+- Roulette ist ein Minussummenspiel, weil das Kasino drei bis sechs Prozent jedes Einsatzes abschöpft und das Spiel langfristig nicht gewinnbar ist; Kommissionen und Slippage wirken im Handel ähnlich.
+- Ein Cent Slippage auf tausend Aktien sind 10 Dollar je Order und oft mehr als die Kommission.
+- Die Slippage von Market Orders steigt mit der Volatilität und schießt in die Höhe, wenn der Markt zu laufen beginnt.
+- Bevor der Trader selbst einen Cent verdient, muss er Broker und Börsenapparat tragen; einfach besser als der Durchschnitt zu sein genügt im Minussummenspiel nicht.
+- Slippage ist geringer, wenn Positionen während kurzer Bars eröffnet oder geschlossen werden, und in ruhigen Märkten kleiner als in laufenden.
+- Eingestiegen wird während kurzer oder normaler Bars. Hohe Bars eignen sich zur Gewinnmitnahme. In einen laufenden Markt einzusteigen gleicht dem Sprung auf einen fahrenden Zug; sicherer ist, auf den nächsten zu warten.
+- In liquiden Märkten sind bessere Ausführungen und weniger Slippage zu erwarten als in dünnen Märkten mit niedrigem Volumen.
+- Je höher das Open Interest, desto aktiver der Markt und desto weniger Slippage riskiert man beim Ein- und Ausstieg.
+- Kurzfristige Trader sollten sich auf die Kontrakte mit dem höchsten Open Interest konzentrieren. In den Futures liegt das höchste Open Interest tendenziell in den Frontmonaten.
+- Eine profitable Position in einer illiquiden Aktie kann am Ausstieg durch besonders schlechten Slippage verloren werden.
+- In einem Titel mit nur 9.000 Aktien durchschnittlichem Tagesvolumen begannen Elders eigene Verkäufe einer 6.000-Aktien-Position den Preis zu drücken. Der Ausstieg dauerte mehrere Tage.
+- Bei US-Aktien mit mehr als einer Million gehandelter Aktien am Tag bleibt der Slippage klein, wenn er auftritt, weil viele Orders auf beiden Seiten liegen und der Ein- und Ausstieg unbemerkt bleibt.
 
 ## Funktionsweise
 
@@ -78,6 +92,8 @@ aktualisiert: 2026-12-14
 
 ## Anwendung im Trading
 
+- Die Kosten der Slippage misst man nur so: den Preis beim Absenden der Market Order notieren, mit der Füllung vergleichen und die Differenz mit der Zahl der Aktien oder Kontrakte multiplizieren. Eine Tabelle dafür stellt Elder unter www.elder.com bereit.
+- Slippage senken heißt, liquide Märkte mit hohem Volumen zu handeln, dünn gehandelte Aktien zu meiden, in ruhigen Phasen ein- oder auszusteigen, Limit Orders zu nutzen, die Kurse beim Orderzeitpunkt aufzuzeichnen und vom Broker notfalls einen besseren Fill am Floor zu verlangen.
 
 ## Regeln und Kriterien
 
@@ -85,12 +101,18 @@ aktualisiert: 2026-12-14
 - Regeln mit häufigen Umkehrsignalen verursachen höhere Handelskosten als Regeln mit seltenen Signalen; das ist zu berücksichtigen, wenn sie als eigenständige Handelsregeln verglichen werden.
 - Geht es nur darum, Signale mit Prognoseinformation zu finden, können Handelskosten den Wert einer häufig umkehrenden Regel verdecken.
 - Die Regelstudien dieses Buches setzten keine Handelskosten an, weil sie Prognosekraft suchten und nicht eigenständige Handelsstrategien.
+- Nähert sich der First Notice Day und beginnt das Open Interest des Frontmonats zu fallen, während das des nächsten Monats steigt, ist das das Signal, die Position in den nächsten Monat zu rollen.
 
 ## Risiken und Grenzen
 
 - Market Orders auf beiden Seiten, nachdem das Signal von den NBBO-Preisen kam, können erheblichen Slippage erzeugen. Stattdessen gehen Limit Orders auf eine oder beide Seiten, mit kleinen Teilmengen, vorübergehend ungedeckten Positionen und aktiver Storno- und Neueinreichung.
 - Bei einer NBBO-Größe von oft nur 100 Aktien, wie bei AAPL, ist ein Backtest auf Trade- oder Quote-Preisen unrealistisch, außer die Strategie handelt nur 100 Stück oder setzt erhebliche Transaktionskosten an.
 - Die Backtests enthalten keine Transaktionskosten. In der Intraday-Long-Short-Variante verdoppeln sie sich gegenüber der Fassung mit einem Handel pro Tag.
+- Wer dieselben aktiven Aktien daytradet und kein A-Trader ist, dessen Konto wird von Slippage, Kommissionen und Kosten zermürbt.
+- Ein Nachteil des Daytradings ist, dass Transaktionskosten ein Faktor werden, weil die Ziele viel kleiner sind.
+- Öffnet eine Aktie nach schlechten Nachrichten am nächsten Morgen scharf unter dem Stop, verspricht das massiven Slippage. Für neue und fortgeschrittene Trader bleibt, den Verlust zu nehmen.
+- Nur kalt disziplinierte Profis dürfen den Stop ziehen und versuchen, den Ausstieg als Daytrade ab dem ersten Tick zu handeln. Rückpraller nach Eröffnungslücken geben manchmal einen kleineren Verlust, manchmal einen tieferen. Die meisten sollen diese Technik nie nutzen.
+- Beim Scannen großer Listen werden Aktien ausgelassen, deren durchschnittliches Tagesvolumen unter einer halben Million oder sogar unter einer Million Stück liegt. Ihre Charts sind zerrissener, und ihr Slippage ist schlechter als bei lebhafter gehandelten Aktien.
 
 ## Beispiele
 
@@ -99,6 +121,7 @@ aktualisiert: 2026-12-14
 - Eine T1-Leitung kostet zwischen 700 und 1.500 Dollar, Kabel oder DSL gewöhnlich unter 50 Dollar. Eine T1 überträgt mit 1,5 Megabit je Sekunde, etwa doppelt so schnell wie Kabel oder DSL.
 - Die Verbindung beim Hoster ist voraussichtlich schneller als zu Hause oder im Büro. Für ultra-hochfrequenten Handel ist es vorteilhaft, die Server nahe einem Internet-Backbone und so nah wie möglich an der Börse zu stellen, an der ausgeführt wird.
 - Der Ausführungskurs über Sigma X lag oft um mehr als ein paar Cent je Aktie besser als bei Interactive Brokers, genug, um höhere Kommissionen auszugleichen.
+- Ein recht aktiver Trader mit 20.000 Dollar Konto, einem Roundturn je Tag an vier Tagen die Woche und 10 Dollar je Seite, gibt je Woche 80 Dollar und bei 50 Wochen im Jahr 4.000 Dollar an Kommissionen aus, das sind 20 Prozent des Kontos. George Soros liefert im Schnitt 29 Prozent Jahresrendite und wäre nicht dort, wenn er 20 Prozent an Kommissionen zahlte; die Slippage-Hürde liegt noch dreimal höher.
 
 ## Unterschiedliche Quellenpositionen
 

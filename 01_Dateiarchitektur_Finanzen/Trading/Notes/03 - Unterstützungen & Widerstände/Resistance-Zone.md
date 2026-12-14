@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Resistance-Zone
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-13
 - Die Decke des Widerstands ist die unsichtbare Barriere am oberen Rand der Seitwärtszone, die den Preis am weiteren Anstieg hindert und zurückdrückt.
 - Eine Resistance-Zone ist eine zuvor sichtbar gemachte Preisbarriere, oft eine Stauzone, die der Kurs beim erneuten Anlauf durchstoßen muss.
 - Eine Resistance-Zone ist die Decke einer Stauzone, markiert durch Pivot-Hochs oder durch wiederholte Tests desselben Niveaus.
+- Widerstand ist ein Preisniveau, an dem Verkauf stark genug ist, einen Aufwärtstrend zu unterbrechen oder umzukehren. Gezeichnet wird eine horizontale Linie durch zwei oder mehr Hochs, besser am Rand der Stauzone als an den Extrempreisen.
 
 ## Kernaussagen
 
@@ -67,6 +68,10 @@ aktualisiert: 2026-12-13
 - Nach einem Bruch nach unten wird der bisherige Boden zur neuen Widerstandsdecke und bremst kurze Rücksetzer.
 - Diese Zonen bleiben liegen und werden später wieder zu den Stellen, an denen der Markt kämpft, dreht oder Unterstützung findet.
 - Ein Stop kann nach einem Aufwärtsbruch in den unteren Bereich der alten Zone gelegt werden, weil die neue Unterstützung den Rücktest abfedert.
+- Die obere Linie einer Stauzone ist der Widerstand, an dem Verkäufer die Käufer überwältigen. Extreme Kurse spiegeln nur die Panik der schwächsten Trader. Die Stauzone zeigt, wo die Masse die Meinung geändert hat.
+- Kleiner Widerstand lässt einen Trend pausieren. Großer Widerstand lässt ihn drehen.
+- Eine Stauzone wirkt von unten als Widerstand und von oben als Unterstützung und kann diese Rollen tauschen.
+- Nach einem Bruch nach unten aus der Range erzeugen der Schmerz der gefangenen Bullen und das Bedauern der Bären, die nicht mehr geshortet haben, eine Decke über dem Markt.
 
 ## Voraussetzungen
 
@@ -88,6 +93,10 @@ aktualisiert: 2026-12-13
 - Kommt der Preis später wieder an diese Zone, ist mindestens eine Pause und ein Test zu erwarten, weil dort dichte Gruppen von Käufern und Verkäufern sitzen.
 - Die Linie ist elastisch. Erst ein sichtbar klarer Schluss jenseits davon eröffnet den Bruch.
 - Gelingt der Bruch einer Zone, an der der Markt früher scheiterte, ist der Widerstand nachhaltiger überwunden und das Gewicht der Bewegung größer.
+- Die Stärke hängt von Dauer, Höhe und Volumen ab. Eine Zone von einem Prozent des aktuellen Marktwerts ist klein, drei Prozent sind mittel, sieben Prozent oder mehr können einen großen Trend zermürben.
+- Zwei Wochen geben minimalen Widerstand, zwei Monate mittleren, zwei Jahre großen. Sehr alte Zonen werden schwächer, weil die emotional gebundenen Verlierer den Markt verlassen.
+- Jeder Treffer, nach dem der Preis abprallt, macht die Zone stärker. Hohes Volumen stärkt sie, niedriges Volumen schwächt sie.
+- Die Dollarstärke ist Tage in der Zone mal durchschnittliches Tagesvolumen mal Preis, nur vergleichbar innerhalb derselben Aktie.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Rachetrading
@@ -48,6 +48,11 @@ aktualisiert: 2026-12-13
 - Das Muster wird verlernt, indem diese Verstärkung entzogen wird und choppy Phasen als Gelegenheit gerahmt werden.
 - Mit Wiederholung entsteht eine positive Verknüpfung mit seitwärts laufenden Märkten, und das alte Muster erlischt allmählich.
 - Konfrontation mit dem Auslöser kann Ärgerreaktionen ebenso umprogrammieren wie Angst.
+- Fällt der Markt gegen eine Long-Position, verdoppeln manche den Verlusttrade oder wechseln auf Short, um quitt zu werden; das ist der Versuch, es dem Markt heimzuzahlen.
+- Wenn Verluste steigen und das Eigenkapital schrumpft, wandelt ein Verlierer glatte Positionen in Spreads um, verdoppelt Verlustpositionen oder dreht und handelt in die Gegenrichtung.
+- Diese Manöver helfen nicht mehr, als wenn ein Alkoholiker von Schnaps auf Wein umsteigt; aus Ärger zu handeln zerstört die Erfolgschance.
+- Der Markt bleibt unpersönlich und kennt einen nicht; ihn bestrafen zu wollen, wie Xerxes das Meer auspeitschen ließ, weil es seine Flotte versenkt hatte, ändert den Markt nicht.
+- Verlierer versuchen, sich aus dem Loch herauszuhandeln, statt aufzuhören, und machen dabei Impulstrades und Handelssaufgelage.
 
 ## Funktionsweise
 

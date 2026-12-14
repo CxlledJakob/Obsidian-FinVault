@@ -65,9 +65,29 @@ aktualisiert: 2026-12-14
 - Bei Termingeschäften und Leerverkäufen kann der Verlust den Einsatz übersteigen und im Leerverkauf unbegrenzt sein.
 - Wartwetten auf ungünstige Lagen bleiben klein, die Einsätze auf günstige Lagen sind groß; ein fester Spread koppelt beide an dieselbe Bankroll.
 - Im Sporttest lagen die einzelnen Einsätze zwischen wenigen Hundert und mehreren Tausend Dollar, bei einer typischen Erwartung von etwa 6 Prozent je Wette.
+- Auf jeden einzelnen Trade wird nur ein winziger Bruchteil des Eigenkapitals riskiert; das ist das Mittel, Verluste zu kontrollieren.
+- Sind die Risiken für die Kontogröße zu groß, wirft eine Serie schlechter Trades einen aus dem Geschäft, wie gut das System auch sei.
+- Das Money Management muss so gebaut sein, dass keine Verlustserie einen aus dem Spiel wirft.
+- Amateure sind nicht darauf vorbereitet, Verlusttrades zu führen, und erwarten gar nicht, zu verlieren.
+- Das Geschäftsrisiko ist der Höchstbetrag, den man auf einen einzelnen Trade zu verlieren bereit ist; einen Standard-Dollarbetrag gibt es nicht.
+- Es hängt zuerst von der Größe des Handelskontos ab, außerdem von der Methode und von der Schmerztoleranz.
+- Das absolute Maximum sind zwei Prozent des Kontoguthabens: höchstens 600 Dollar je Trade bei 30.000 Dollar und höchstens 200 Dollar bei 10.000 Dollar.
+- Weniger zu riskieren ist erlaubt, mehr nie.
+- Selbst die besten Trader verlieren auf manchen Trades; die Linie liegt nicht bei null, sondern zwischen dem Geschäftsrisiko und einem Verlust, der dieses vorher festgelegte Risiko übersteigt.
+- Sieht man einen verlockenden Trade, dessen logischer Stop mehr als zwei Prozent des Eigenkapitals riskieren würde, lässt man ihn aus.
+- Bei kleinem Konto weniger Aktien, billigere Futures oder Minikontrakte handeln.
+- Verliert man auch nur einen Dollar mehr als das Geschäftsrisiko, einschließlich Kommissionen und Slippage, ist man ein Verlierer.
+- Innerhalb dieses Betrags auszusteigen ist normales Geschäft, ohne zu feilschen, ohne auf den nächsten Tick zu warten und ohne zu hoffen.
+- Viele Verlierer kennen die Linie zwischen Geschäftsrisiko und Glücksspiel nicht und steigern das Risiko je Trade immer weiter.
+- Risikomanagement ist der wesentliche Teil ernsthaften Tradings. Das Iron Triangle der Risikokontrolle wird in einem späteren Kapitel behandelt.
 
 ## Funktionsweise
 
+- Das Dollar-Risiko einer offenen Position ist der Abstand vom Einstieg zum aktuellen Stop mal der Stückzahl. 200 Aktien zu 50 Dollar, Stop 48,50 Dollar, 1,50 Dollar je Aktie, offenes Risiko 300 Dollar. Ein Stop auf Einstand setzt dieses Risiko auf null.
+- Im Beispiel werden je Trade 2 Prozent riskiert. Bei 50.000 Dollar sind das 1.000 Dollar je Trade. Drei solche Trades stellen 6 Prozent des Kontos bloß, ein vierter ist dann nicht mehr zulässig.
+- Ein realisierter Verlust bleibt im Monatsrisiko. Nach einem Stop von 2 Prozent und noch 4 Prozent in offenen Trades würde ein neuer Trade das Monatsrisiko über 6 Prozent heben und ist verboten.
+- Bei IGOI knapp über 3 Dollar liegt der letzte Boden nahe 2 Dollar. Ein Stop dort macht das Risiko je Aktie hoch und zwingt zu kleinerer Stückzahl.
+- EGO riskierte vom Einstieg 9,51 Dollar bis zum Stop 9,37 Dollar 14 Cent je Aktie, bei einem Ziel von 9,75 Dollar.
 
 ## Voraussetzungen
 
@@ -108,6 +128,26 @@ aktualisiert: 2026-12-14
 - Der Einstieg wird so gelegt, dass das Chance-Risiko günstig ist, und der Stop steht vorher fest.
 - Ein Trade mit hoher Wahrscheinlichkeit, dessen Verluste in den geplanten Grenzen bleiben, soll genommen werden, auch wenn eine unerwartete Nachricht den Stop auslöst.
 - Je größer der dem Zufall ausgesetzte Teil des Vermögens, desto größer die Unklugheit.
+- Das Risiko eines Trades ist der Abstand vom Einstieg zum Schutzstop mal der Positionsgröße und darf nie mehr als 2 Prozent des Kontokapitals betragen.
+- Kein Trade wird genommen, wenn er mehr als 2 Prozent des Kontos verlangen würde, unabhängig davon, wie attraktiv er aussieht.
+- Vorher festlegen, wie viele Dollar man auf diesen Trade zu riskieren bereit ist. Diesen Betrag durch das Risiko je Aktie teilen, den Abstand vom Einstieg zum Stop.
+- Vor dem Einstieg entscheiden, wie viel man zahlt, wie viel man riskiert und wie viel man zu gewinnen erwartet. Das Verhältnis von möglicher Belohnung zu Risiko soll normalerweise besser als zwei zu eins sein.
+- Abweichen vom Verhältnis besser als zwei zu eins ist nur bei besonders starken technischen Signalen erlaubt.
+- Alle relevanten Zahlen vor dem Einstieg aufschreiben. Vor dem Risiko ist man objektiver. Im Trade ist man versucht, ihm mehr Raum zu geben.
+- Willkürliche Stückzahlen wie 500 oder 1.000 Aktien sind zu vergessen. Die Größe folgt später aus Konto und Risikotoleranz.
+- Die 2-Prozent-Regel verbietet, auf einen einzelnen Trade mehr als 2 Prozent des Kontokapitals zu riskieren. Gemeint ist der Verlust bis zum Stop, nicht der Kapitaleinsatz der Position.
+- Bei 50.000 Dollar sind das 1.000 Dollar. Kauf bei 40 Dollar und Stop bei 38 Dollar riskieren 2 Dollar je Aktie.
+- Das Kapital wird am ersten Monatstag gemessen. 100.000 Dollar erlauben 2.000 Dollar je Trade, 105.000 Dollar erlauben 2.100 Dollar, 95.000 Dollar erlauben 1.900 Dollar.
+- Gezählt wird nur das Handelskapital. Ersparnisse, Haus, Altersvorsorge und Christmas Club zählen nicht. Getrennte Konten für Aktien, Futures und Optionen werden getrennt begrenzt.
+- Ein Geschäftsrisiko erzeugt nur einen kleinen Equity-Rückgang. Ein Verlust bedroht Gesundheit und Überleben des Kontos. Die Grenze ist der riskierte Kapitalbruchteil.
+- Wer ein Viertel des Kapitals in einem Trade verliert, braucht auf dem Rest 33 Prozent, nur um auf Einstand zu kommen.
+- 2 Prozent sind das Maximum. Gute Trader bleiben darunter. Ein Hedgefonds-Manager riskierte höchstens 0,5 Prozent und arbeitete daran, 1 Prozent zu riskieren. Im Schulkonto von 40.000 Dollar war das Limit 1 Prozent, also 400 Dollar.
+- Bei Futures werden Einstieg, Ziel und Stop in Dollar übersetzt. Liegt das Risiko eines Kontrakts über dem 2-Prozent-Betrag, ist der Trade verboten. Gold mit etwa 3.000 Dollar Tagesrange passt nicht in 1.000 Dollar Maximalrisiko. Silber mit 4.075 Dollar Kontraktrisiko auch nicht, der Mini mit 815 Dollar schon. Weizen mit 500 Dollar passt.
+- Das Dollarrisiko eines Trades darf nie zwei Prozent des Eigenkapitals des Kontos übersteigen. Elder hält es gewöhnlich deutlich unter dieser Schwelle.
+- Die Stückzahl an Aktien oder Futures-Kontrakten folgt aus diesem erlaubten Dollarrisiko und dem Abstand vom Einstieg zum Stop. Das steht im Iron Triangle of risk control in Kapitel 50.
+- Unter den Regeln, von denen das Trading-Leben abhängt, stehen die Risikomanagementregeln, vor allem die 2-Prozent-Regel, und kleine Größen beim Lernen.
+- Die Nachschau zeigte etwas zu enge Stops. Ein leicht höherer Risikobetrag verringerte die Zahl der Whipsaws deutlich und brachte unterm Strich mehr.
+- Ein Anruf oder eine E-Mail des Margin Clerks ist nie eine gute Nachricht. Ein Margin Call heißt, gutes Geld schlechtem hinterherzuwerfen.
 
 ## Risiken und Grenzen
 
@@ -120,6 +160,7 @@ aktualisiert: 2026-12-14
 - Vollständig in eine Idee zu gehen riskierte einen großen Kapitalbetrag auf ein einziges Setup.
 - Wer das Risiko unter Kontrolle hat, fühlt sich von den Märkten schwerer gestresst.
 - Weniger Hitze je Trade entstand, indem der Markt zum Trader kommen musste.
+- Ein weiter Stop nach einem Tag mit weiter Range legt viel Geld ins Risiko oder zwingt zu einer kleineren Position.
 
 ## Beispiele
 
@@ -137,6 +178,10 @@ aktualisiert: 2026-12-14
 - Die Positionsgröße zu verdoppeln, um einen verpassten Trade wettzumachen, endete im Beispiel nach einem Wirtschaftsbericht in einem panischen Verkauf mit einem Verlust von mehreren tausend Dollar und drehte einen guten Monatsanfang ins Minus.
 - Zwei Spieler mit je 100 Dukaten setzen je 50 in einem gleichen Spiel und erleiden je einen erwarteten Verlust von mehr als 13 Dukaten. Wer 200 Dukaten besitzt und 50 setzt, verliert erwartet wenig mehr als 6 Dukaten.
 - Die Versicherungsprämie je Ladung, die noch sinnvoll sein kann, hängt vom Vermögen ab. Bei 800 Rubel auf Ware von 10.000 Rubel und fünf verlorenen Schiffen von hundert liegt die Grenze des Warenbesitzers bei 5.043 Rubel übrigen Vermögens. Niemand versichert einzeln richtig unter 500 Rubel Prämie, wie reich er auch sei.
+- Von einem Konto von 6.000 Dollar leben zu wollen, zwingt zu so großen Positionen, dass die kleinste Bewegung das Geschäft beendet.
+- 5.000 Dollar Ausgaben sind bei einem Konto von 20.000 Dollar 25 Prozent des Eigenkapitals und bei einer Million Dollar nur ein halbes Prozent.
+- Zwei Kisten Ware können für einen Kaufmann ein vernünftiges Risiko sein, das mehrere Fehler nacheinander übersteht; ein ganzer Anhänger ist wahrscheinlich ein Glücksspiel und kann ihn aus dem Geschäft werfen.
+- Ein Klient wollte einen Verlust von 200 Dollar nicht nehmen, bis daraus ein Totalverlust von 98.000 Dollar geworden war. So werden aus kleinen Drawdowns Katastrophen.
 
 ## Unterschiedliche Quellenpositionen
 

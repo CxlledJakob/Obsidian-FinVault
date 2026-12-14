@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Prozessdisziplin
@@ -18,6 +18,8 @@ aktualisiert: 2026-12-13
 
 ## Kurzdefinition
 
+- Ein System ist ein Satz Regeln, um Trades zu finden, einzusteigen und auszusteigen. Jeder ernsthafte Trader hat eines oder mehrere.
+- Streng definierte Systeme mit sehr wenig Raum für persönliches Urteil heißen mechanisch. Systeme mit viel Raum für persönliche Entscheidungen heißen diskretionär.
 
 ## Kernaussagen
 
@@ -263,6 +265,23 @@ aktualisiert: 2026-12-13
 - Auch im diskretionären Handel kann die Ausführung automatisiert werden, damit die Entscheidungen strikt regelgebunden bleiben.
 - Jason Goepfert: Die Risikokontroll-Disziplin der erfolgreichen Trader weicht nicht ab; kein einzelner Trade darf sie oder ihre Karriere versenken.
 - Chris Perruna: Man kann nicht auf eine Weise leben und auf eine andere handeln; Verluste zu begrenzen gilt bei ihm auch außerhalb des Handels.
+- Nach Elders Erfahrung liefern mechanische Trader stetigere Ergebnisse, die erfolgreichsten Trader nutzen aber diskretionäre Methoden. Die Wahl hängt vom Temperament ab.
+- Am oberen Ende der Leistung beginnen die beiden Ansätze sich anzunähern. Fortgeschrittene Trader verbinden mechanische und diskretionäre Methoden.
+- Richard Weissman erörtert in Mechanical Trading Systems, den Persönlichkeitstyp zu den Handelsstilen zu passen.
+- Gute Aufzeichnungen sind das beste Werkzeug, Disziplin aufzubauen und zu halten. Sie verbinden Psychologie, Marktanalyse und Risikomanagement. Elder: Zeig mir einen Trader mit guten Aufzeichnungen, und ich zeige dir einen guten Trader.
+- Zufällige Verstärkung, bei der ein schlechter Plan gewinnen und ein guter verlieren kann, untergräbt die Disziplin. Aufzeichnungen halten vom impulsiven Trade ab und machen es unwahrscheinlich, geprüfte Fehler zu wiederholen.
+- Disziplin hat drei Teile: Hausaufgaben in einer Tabelle, aufgeschriebene Trade-Pläne für Long und Short, und die Ausführung samt abgeschlossener Trade-Aufzeichnung im Journal.
+- Ein Kapitel zu lesen macht nicht diszipliniert. Zuerst kommen Stunden Hausaufgaben und der Schmerz getroffener Stops, die Belohnung danach.
+- Die Morgenroutine wird auch an Tagen gemacht, an denen nicht gehandelt werden kann, etwa auf Reisen. Das entspricht dem Anziehen, auch wenn man nicht ins Büro geht.
+- Einem verlierenden Trade mehr Raum zu geben, lehrt, dass Regeln nicht gelten. Beim Stop stehen zu bleiben, bringt das bessere langfristige Ergebnis.
+- Eine Idee wird nicht gehandelt, wenn sie in keine geschriebene Strategie passt. Unter Stress ist der vorher geschriebene Plan die Insel der Nüchternheit.
+- Es gibt kein Aufzeichnungssystem für alle. Die Grundsätze stehen im Buch, die Umsetzung darf die eigene sein.
+- Elder erwischt sich weiterhin bei gelegentlichen Fehlern und muss sich auf seine Disziplin konzentrieren. Er behält sich vor, morgen klüger zu sein als heute.
+- Isolation trägt zu impulsivem Trading bei, weil ein privater Trader, der jede Regel bricht, unsichtbar bleibt und niemand ihn warnt.
+- Manche Autoren nennen 10.000 Stunden bis zur Expertise in großen Feldern wie Berufen oder Sport. Bei 40 Stunden pro Woche und 50 Wochen im Jahr sind das fünf Jahre, bei 20 Stunden pro Woche zehn Jahre.
+- Josh Kaufman schreibt in The First 20 Hours, dass Weltklasse Jahre dauert, eine grundlegende Kompetenz in den meisten Feldern aber viel schneller geht. Die frühen Übungsstunden sind die frustrierendsten. Nötig sind die Materialien der Experten, ein Aktionsplan und die Verpflichtung, ohne Ablenkung zu üben. 20 Stunden gezielte Übung bringen in vielen Feldern von nahe null zu einer brauchbaren Ausführung.
+- Selbst beim Fliegen schaffen 20 Stunden die Bodenschule und die ersten Stunden mit einem Lehrer, und 50 Flugstunden sollen die Privatpilotenlizenz bringen. Die Stundenzahl für grundlegende Trading-Fertigkeiten liegt noch höher, aber viel näher am Fliegen als an 10.000 Stunden.
+- Die intellektuellen Anforderungen des Tradings sind nicht hoch, weil nur Open, High, Low, Close und Volumen zählen. Die Hauptschwierigkeit sind die Emotionen.
 
 ## Funktionsweise
 
@@ -476,6 +495,41 @@ aktualisiert: 2026-12-13
 - Sein größter Verlust kam vom Aufstocken einer Verlustposition. Die Regel seither: zweimal falsch, dann draußen. Wirkt der Zusatz nicht, ist er draußen.
 - Zwei Signale in Folge, die gegen ihn laufen, heißen zurückzutreten und zu prüfen, warum die Signale nicht richtig arbeiten.
 - Charles Kirk: Markt und Strategie wissenschaftlich und evidenzbasiert zu behandeln hielt ihn fokussiert, diszipliniert und auf der richtigen Spur und ließ ihn früh erkennen, wenn Strategien unter bestimmten Bedingungen aufhörten zu arbeiten.
+- Der entscheidende Vorteil ist, dass man das System entwirft, wenn die Märkte geschlossen sind und man ruhig ist. Es wird zum Anker rationalen Verhaltens in der Turbulenz.
+- Ein richtiges System ist aufgeschrieben, weil man unter Stress wesentliche Schritte leicht vergisst. Atul Gawande macht in The Checklist Manifesto den Fall für Checklisten, von der Chirurgie über das Bauen bis zum Trading.
+- Ein gutes diskretionäres System lässt viel Freiheit, enthält aber mehrere unverletzliche Regeln, besonders im Risikomanagement.
+- Ein mechanisches System ist ein Handlungsplan, doch selbst bei den besten und verlässlichsten Plänen ist immer ein Maß an Urteil nötig.
+- Ein Profi überwacht ein mechanisches System wie ein Habicht. Er kann es sich gerade deshalb leisten, weil er diskretionär handeln kann, und er legt es aufs Regal, wenn es aus dem Tritt gerät und nicht nur einen normalen Drawdown zeigt.
+- Nie sich auf einen einzelnen Indikator verlassen. Mehrere Werkzeuge nutzen. Bestätigen sie einander, verstärken sie sich.
+- Nur eine Handvoll allgemeiner Marktindikatoren hat den harten Test der Zeit bestanden. Verstehen, wie sie arbeiten und was genau sie messen, wenige auswählen und regelmäßig verfolgen, bis man ihren Signalen vertraut.
+- Vor dem Einstieg werden drei Zahlen aufgeschrieben: Einstieg, Ziel und Stop. Ein Trade ohne diese drei Zahlen ist Glücksspiel.
+- Ein disziplinierter Trader nimmt Gewinne an den Zielen und schneidet Verluste kurz. Er schlägt damit jene, die hoffen und an schlechten Trades festhalten.
+- Die Regel bei Triple Screen lautet, mit der Strömung zu gehen oder auszusteigen.
+- Handelspläne dürfen auf beliebigen Ideen, Signalen oder Indikatoren beruhen. Das Impulse-System erzwingt danach das Warten, bis es den Einstieg in der geplanten Richtung nicht mehr verbietet.
+- Eine objektive Methode gibt die Zuversicht, zu kaufen, sobald ein Rückgang quietschend zum Halt kommt, unmittelbar nach dem Verschwinden von Rot.
+- Nacktes Schreiben verlangt eiserne Disziplin. Größe und Zahl der Positionen folgen den Money-Management-Regeln. Läuft die Aktie gegen den nackten Verkäufer, darf er nicht sitzen bleiben und hoffen. Das Niveau des kleinen Verlusts steht vorher fest.
+- Mentale Stops verlangen eiserne Disziplin. Das ist ein Grund, warum Optionsschreiben kein Spiel für Anfänger ist.
+- Vorsichtige Schreiber schließen, ohne den Verfall abzuwarten. Ein zu 90 Cent geschriebener Call, der auf 10 Cent fällt, wird zurückgekauft.
+- Offene Optionspositionen werden nicht über Gewinnmeldungen gehalten. Vor dem Schreiben wird analysiert, ob Aktie, Future oder Index trendet, mit Wochen- und Tagescharts, trendfolgenden Indikatoren und Oszillatoren.
+- Bei flachen Märkten und niedrigen Prämien werden keine Optionen geschrieben, weil ein Ausbruch aus der Trading-Range schaden kann.
+- Das Versicherungskonto, gespeist mit 10 Prozent jedes Schreibgewinns, wird nicht für den Handel benutzt.
+- Futures verlangen eiskalte Disziplin und strenge Money-Management-Regeln. Leichte Margins werden nicht ausgereizt. Schlechtes Money Management, nicht die Futures selbst, tötet die Trader.
+- Neun von zehn Neuankömmlingen sollen in den ersten Monaten ausbrennen, wegen grob fehlender Risikosteuerung. Die Fertigkeiten der Kapitel 49 bis 51 stehen vor dem Future-Handel. Ein Anfänger bleibt bei langsameren Aktien.
+- Drei Wege, auf denen Schreiber verletzt werden: Positionen zu groß für das Konto, zu langsames Laufen, wenn die Option gegen sie läuft, und keine Reserve gegen eine große adverse Bewegung. Je länger gehandelt wird, desto größer das Risiko eines katastrophalen Ereignisses.
+- Eine Person kann jahrelang auf einer verlierenden Aktie sitzen und sich einreden, es sei nur ein Buchverlust. Bei Futures unterbricht der Liefertag diesen Tagtraum.
+- Der Kauf sehr billiger, weit aus dem Geld liegender Puts verlangt viel Geduld. Die Gelegenheiten sind sehr selten, und die meisten ertragen nicht, drei-, vier- oder fünfmal hintereinander falsch zu liegen.
+- Saisonale Trades werden durch den Filter der technischen Analyse geschickt, weil die Zyklen selten identisch sind. Ein kluger Trader wechselt das Werkzeug mit der Saison, wie er Sommer- und Winterreifen tauscht.
+- Risikoregeln müssen fest umgesetzt werden. Der Satz, diesmal sei es anders, und das Gewähren von etwas mehr Raum sind die Art, wie der Markt zum Regelbruch verführt.
+- Die Risikoregeln wirken nur, wenn wirklich Stops benutzt werden.
+- Ein Fondsmanager, der das Geld anderer nach einem erklärten System verwaltete, durfte nicht davon abweichen, weil das gegenüber den Gebern unvertretbar gewesen wäre. Die Bindung an das zugesagte System machte es handelbar.
+- Steht ein funktionierendes System, wird nicht mehr daran gebastelt. Wer basteln will, entwirft ein anderes. Prechter: Die meisten Trader zerstören ein gutes System, indem sie es perfekt machen wollen.
+- Erfolg steht auf langweiliger Arbeit: Hausaufgaben, Daten sichten, Risiken rechnen, Aufzeichnungen führen. Jeder Trade wird ernst und ohne Abkürzung ausgeführt.
+- Kein Plan übersteht den Kontakt mit dem Gegner. Deshalb ist Risikokontrolle ein notwendiger Teil jedes Systems, auch wenn die Analyse klar war.
+- Der Lehrer der Divergenz-Methode nahe den Kanalwänden ging trotz hoher Bildung wegen fehlender Disziplin pleite. Die Methode selbst blieb mit Risikoregeln handelbar.
+- Das Trading-Leben hängt davon ab, diese Regeln zu befolgen: beim Lernen kleine Größen handeln, während eines Trades kein Geld zählen, Risikomanagementregeln nutzen und dabei vor allem die 2-Prozent-Regel, die Pläne aufschreiben und besonders Einstieg, Stop und Ziel, ein Trading-Tagebuch führen und es mindestens einmal im Monat prüfen.
+- Passt ein scheinbar attraktiver Trade in kein Handelssystem, gibt es keinen Trade.
+- Einstieg, Ziel und Stop vorher festzulegen und aufzuschreiben, lenkt zu diszipliniertem Trading. Ein impulsiver Kauf, das Überziehen eines Gewinntrades und ein Schneeball-Verlust ohne Stop werden unwahrscheinlicher.
+- Der vor dem Einstieg geschriebene Plan ist die Insel der Vernunft, wenn schwankendes Eigenkapital und Stress dazu führen, Aufgaben zu vergessen.
 
 ## Risiken und Grenzen
 
@@ -502,6 +556,10 @@ aktualisiert: 2026-12-13
 - Diskrepanz ist die Mutter aller Veränderung. In denselben Umgebungen greift man zu denselben routinierten Denk- und Verhaltensweisen. Dieselben Muster wiederholen sich, im Guten wie im Schlechten, weil sie Anpassungen an die aktuellen Settings sind.
 - Die Falle eifriger Trader beim Start des Coachings ist, viele Änderungen auf einmal zu wollen. Zu viele Ziele verwässern den Fokus, und keines wird ausreichend zu Ende geführt.
 - Trader, die rigoros vorbereiten, fühlen, dass sie verdienen zu gewinnen. Dieses Gefühl fehlt bei denen, die beiläufig Zeitungen, Charts oder Webseiten überfliegen und sich dann an die Station setzen, um Orders zu platzieren.
+- Ein Amateur fühlt sich erleichtert, wenn ein mechanisches System, eigenes oder gekauftes, ihn vom Entscheidungsstress befreit. Die Bedingungen ändern sich, und die Systeme kommen aus dem Tritt und verlieren Geld.
+- Der Markt folgt nicht der Physik, sondern der unvollkommenen Massenpsychologie. Mechanische Methoden können helfen, Entscheidungen müssen die Psychologie berücksichtigen.
+- Der Pluspunkt des mechanischen Tradings ist geringere emotionale Anspannung. Der Minuspunkt ist, dass die Märkte anders spielen als zu der Zeit, in der das System gebaut wurde.
+- Der Hauptpluspunkt des diskretionären Tradings ist die Offenheit für frische Gelegenheiten. Der größte Minuspunkt ist, dass das Urteil unter Stress nachlässt, bei Gier oder bei Schrecken durch scharfe Bewegungen.
 
 ## Beispiele
 

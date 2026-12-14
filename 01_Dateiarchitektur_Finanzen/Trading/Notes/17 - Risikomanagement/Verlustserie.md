@@ -43,6 +43,26 @@ aktualisiert: 2026-12-14
 - In Steenbargers frühem Handel beeinträchtigten wenige große Verlierer die Gesamtperformance; ein Meilenstein war, Verlusttrades konsistent kleiner zu halten als Gewinner.
 - Eine Folge sehr schlechter Ausgänge kann auch bei durchweg positivem Vorteil den größten Teil des Kapitals vernichten: in der Simulation fielen nach 700 Wetten mit je 14 Prozent Vorteil aus 1.000 Dollar noch 18 Dollar übrig.
 - Selbst Half-Kelly verlor in der schlechtesten Folge 85,5 Prozent, von 1.000 auf 145 Dollar.
+- Konten gehen entweder durch eine Kette von Verlusten oder durch einen einzigen abgrundtief schlechten Trade verloren.
+- Eine Serie schlechter Trades wirft einen sicher aus dem Geschäft, wenn die Risiken für die Kontogröße zu groß sind, wie gut das System auch sei.
+- Das Money Management muss so gebaut sein, dass keine Verlustserie einen aus dem Spiel wirft.
+- Die meisten Trader geben große Gewinne prompt zurück; die Märkte sind voll von Verläufen von Lumpen zu Reichtum und zurück zu Lumpen, und Erfolg heißt, Eigenkapital anzusammeln.
+- Die meisten ertragen schwere Verluste nicht, erreichen einen Tiefpunkt und werden aus den Märkten gespült.
+- Ein Verlierer mit zerstörtem Konto wechselt immer wieder die Taktik und verleugnet, die Kontrolle verloren zu haben, statt anzuerkennen, dass eine Verlustserie ihn beherrscht.
+- Eine Serie von Verlusten entspricht einem Saufgelage; ein großer einzelner Verlust entspricht einem Besäufnis, ein kleiner einem einzelnen Glas.
+- Mehrere Verluste nacheinander sind für einen erfolgreichen Trader das Signal, dass etwas nicht arbeitet, vielleicht das System nicht zur aktuellen Marktlage, und dann folgen Pause und ein frischer Blick.
+- Verlierer können nicht aufhören: sie machen Impulstrades und Handelssaufgelage und versuchen, sich aus dem Loch zu handeln.
+- Die meisten werden ausgespült; manche verwalten danach fremdes Geld, andere verkaufen Beratungen.
+- Eine kurze Verlustserie zerstört die Konten von Amateuren, die nach ein paar Treffern zu oft und zu groß einsteigen.
+- Die meisten ertragen den Schmerz schwerer Verluste nicht und kehren nach dem Tiefpunkt nicht zurück; manche kommen zurück, haben wenig gelernt und handeln danach aus Furcht schlechter.
+- Viele, die heute handeln, sind in einem Jahr weg, wenn nicht früher.
+- Mehrere Fehler nacheinander dürfen das Risiko je Trade nicht so groß machen, dass man aus dem Geschäft fliegt.
+- Kein System kann zusichern, dass es keinen verlierenden Trade und keine Serie verlierender Trades gibt.
+- Ein einzelner furchtbarer Verlust wirkt wie ein Hai. Eine Serie kleinerer Verluste wirkt wie ein Schwarm, der das Konto abträgt. Die 2-Prozent-Regel soll den ersten Fall begrenzen, die 6-Prozent-Regel den zweiten.
+- Auswertungen zeigen, dass ein einzelner furchtbarer Verlust oder eine kurze Reihe schlechter Verluste den größten Schaden am Konto anrichtet.
+- Der größte Schaden in den Aufzeichnungen kommt meist von wenigen großen Verlusten oder von einer langen Verlustkette, während versucht wird, sich aus dem Loch herauszuhandeln.
+- Trader haben 20, 30 und einmal 50 Gewinntrades in Folge gemacht und trotzdem Geld verloren, weil ein katastrophaler Verlust alle Gewinne auslöschte und ins Kapital schnitt.
+- Wer in Schwierigkeiten ist, vergrößert oft die Positionen, um sich aus dem Verlust herauszuhandeln.
 
 ## Funktionsweise
 
@@ -55,6 +75,12 @@ aktualisiert: 2026-12-14
 
 ## Regeln und Kriterien
 
+- Die bessere Antwort auf eine Verlustserie ist, beiseitezutreten und nachzudenken, nicht die Positionen zu vergrößern, um sich herauszuhandeln.
+- Es gibt Phasen, in denen das System aus dem Takt mit dem Markt gerät und einen Verlust nach dem anderen liefert. Ein Profi macht dann Pause, beobachtet weiter und wartet, bis er wieder im Takt ist. Amateure drücken weiter, bis das Konto verkrüppelt ist.
+- Die 6-Prozent-Regel erzwingt die Pause, solange das Konto noch weitgehend intakt ist, und bewahrt den Großteil für einen neuen Start im nächsten Monat. In der Gewinnserie darf aktiv gehandelt werden, in der dunklen Phase nicht.
+- Ein Trader verlor an 13 Tagen in Folge, obwohl er das Firmensystem benutzte. Die Größe ging von 500 Stück, bei einer Erlaubnis bis 700, auf 100 zurück, bis eine Woche mehr Gewinn- als Verlusttage hatte und insgesamt profitabel war. Eine einzige Verlustwoche setzt die Größe wieder eine Stufe zurück.
+- Der Handelsmanager beendet Verlustserien, indem er bei Erreichen des monatlichen Verlustlimits die Handelserlaubnis für den Rest des Monats entzieht. Private Trader haben keinen Manager. Die 6-Prozent-Regel zwingt sie zu dem, was die meisten erst zu spät tun: die Serie abbrechen.
+- Wer das Monatsziel verfehlt, sitzt zwischen handelnden Kollegen und spitzt Bleistifte. Dieser soziale Druck ist ein Anreiz, die Serie gar nicht erst entstehen zu lassen.
 
 ## Risiken und Grenzen
 

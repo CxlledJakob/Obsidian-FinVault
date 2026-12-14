@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Lower Low
@@ -42,6 +42,8 @@ aktualisiert: 2026-12-13
 - Eine Serie fallender Tiefs war bei D noch intakt; das Umkehrsignal lag deshalb bei E und nicht bei D.
 - Entwickelt sich das Zyklushoch kurz nach dem Zyklustief, ist der Aufwärtsteil schwach, die Stärke liegt auf der Abwärtsseite, und jedes Zyklustief liegt normalerweise tiefer als das vorige.
 - Für die Identifikation von Zyklen ist der Abstand zwischen den Tiefs wichtig, nicht ob aufeinanderfolgende Tiefs höher oder tiefer als der Vorgänger liegen.
+- In einem vollkommenen Abwärtstrend fällt jeder Rückgang auf ein tieferes Tief als der vorige Rückgang.
+- Vollkommene Muster aus tieferen Tiefs und tieferen Hochs sind an den Finanzmärkten nicht häufig.
 
 ## Funktionsweise
 
@@ -65,6 +67,7 @@ aktualisiert: 2026-12-13
 
 ## Beispiele
 
+- Der Abwärtstrend im Facebook-Chart war durch drei tiefere Tiefs definiert, markiert als 1, 3 und 5.
 
 ## Unterschiedliche Quellenpositionen
 

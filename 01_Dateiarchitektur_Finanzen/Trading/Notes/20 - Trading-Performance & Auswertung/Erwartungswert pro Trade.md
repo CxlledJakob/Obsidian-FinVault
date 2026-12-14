@@ -85,6 +85,10 @@ aktualisiert: 2026-12-14
 - Zahlt jede Blackjack-Wette sogar Geld, hat positive Erwartung und ist unabhängig, dann ist der Kelly-Einsatz bei einer Hand je Runde der Bruch des laufenden Kapitals in Höhe der Erwartung.
 - In der Praxis wird dieser Bruch in der Regel gesenkt: wegen negativer Erwartung der Wartwetten, wegen höherer Varianz bei Auszahlungen über 1 zu 1 und wenn mehr als eine Hand gleichzeitig gespielt wird.
 - Sind Wartwetten der feste Bruch a der günstigen Wette, ist die Gesamterwartung je erwartetem Einsatz 0,02(1 − a)/(1 + a) im Zahlenbeispiel; bei a = 1 ist das Spiel fair und f* = 0.
+- Kurzfristig ist das Ergebnis eines einzelnen Trades nahe an einem Münzwurf. Ein Profi erwartet, zum Monats- oder Quartalsende profitabel zu sein, und sagt ehrlich, dass er nicht weiß, ob der nächste Trade Geld bringt.
+- Shapiro: Wahl zwischen 75 Prozent Chance auf 1000 Dollar und 25 Prozent auf null, oder sicheren 700 Dollar. Die erste Wahl bringt über die Zeit 750 Dollar. Vier von fünf Personen nehmen trotzdem die sicheren 700 Dollar.
+- Zweite Wahl: sicherer Verlust von 700 Dollar, oder 75 Prozent Chance, 1000 Dollar zu verlieren, und 25 Prozent, nichts zu verlieren. Drei von vier nehmen die zweite Wahl und verlieren damit über die Zeit 50 Dollar mehr, als sie müssten.
+- Weil der nächste Trade nahezu ein Münzwurf ist, begrenzen Stops den Schaden eines negativen Trades am Konto. Profitabilität wird am Ende der Abrechnungsperiode beurteilt, nicht am einzelnen Trade.
 
 ## Funktionsweise
 

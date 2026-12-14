@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Overfitting
@@ -178,6 +178,17 @@ aktualisiert: 2026-12-13
 - Überlappende Fenster auf einer feineren Datenfrequenz als der untersuchten Frist verletzen die Unabhängigkeit und gehören nicht in einen Signifikanztest.
 - Die Fälle, die nicht ins Muster passen, zeigen die Drawdowns eines mechanischen Handels; oft sind gerade die Ausnahmen die großen Trendbewegungen.
 - Verhalten sich die letzten etwa fünf Fälle anders als die Historie, kann das alte Muster sich verschoben haben und nicht mehr gelten.
+- Black Boxes werden mit starken historischen Track Records verkauft, weil sie an alte Daten angepasst wurden.
+- Märkte ändern sich weiter, und diese an die Vergangenheit angepassten Black Boxes fliegen auf. Neue Verlierer kaufen trotzdem die nächste Generation.
+- Was in der Black Box geschieht, bleibt geheim. Man liefert Daten und bekommt gesagt, was und wann zu kaufen und zu verkaufen ist.
+- MACD-Linien lassen sich mit anderen Durchschnitten als den Standardwerten 12, 26 und 9 persönlich einstellen; wer lange genug daran dreht, kann ihnen jedes gewünschte Signal entlocken.
+- Der MACD wird nicht zu oft optimiert.
+- Für das EMA-Paar gibt es kein magisches Zahlenpaar; die Werte dürfen eigen sein, das Verhältnis bleibt nahe 2:1.
+- Trader optimieren Systeme gern auf vergangene Daten. Der Broker lässt aber nicht in der Vergangenheit handeln. Märkte ändern sich, und Parameter, die den Trend des letzten Monats getroffen hätten, treffen ihn einen Monat später wahrscheinlich nicht.
+- Statt zu optimieren, soll das System de-optimiert werden. Ein robustes System hält Marktveränderungen aus und schlägt im echten Handel ein stark optimiertes System.
+- Die besten Systeme sind einfach und robust und haben sehr wenige Elemente. Je komplexer ein System, desto höher das Risiko, dass ein Bauteil bricht.
+- Robert Prechter: Die meisten Trader nehmen ein gutes System und zerstören es, indem sie es zu einem perfekten System machen wollen. Wer gern bastelt, baut ein anderes System, statt das funktionierende weiter zu verbiegen.
+- Sobald ein gutes System steht, wird es nicht mehr angefasst.
 
 ## Funktionsweise
 
@@ -269,6 +280,7 @@ aktualisiert: 2026-12-13
 - Bei dynamischen Faktormodellen ist es leicht und verlockend, so viel Flexibilität zuzulassen, dass das Modell kaum mehr tut, als den Daten zu folgen; mehr als ein Manager hat sich so in die Optimierung verloren.
 - Neuronale Netze erkennen Muster gut und passen sich bei einem Strukturbruch schnell an neu stabile Muster an; die Gefahr derselben Flexibilität ist, dass die erkannten Muster flüchtig sind und keine nutzbare Prognose tragen.
 - Deuten lässt sich ein Netz nur im kleinen Fall, höchstens eine verborgene Schicht, eine Handvoll Knoten je Schicht und gutartige Transferfunktionen, und das ist nicht der gewöhnliche Fall.
+- Mechanische Whipsaw-Filter, etwa zwei Schlüsse jenseits des Durchschnitts oder ein festes Durchstoßen, mindern Gewinne ebenso wie Verluste und nehmen dem Durchschnitt die frühe Trenderfassung.
 
 ## Beispiele
 

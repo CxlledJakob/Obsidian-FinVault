@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Authority Bias
@@ -70,6 +70,21 @@ aktualisiert: 2026-12-13
 - Wo der persönliche Vorteil der leitenden Angestellten den Interessen der Aktionäre entgegenstehen kann, soll die übliche Vermutung überlegenen Wissens und Urteils des Managements nicht gelten. Jede in gutem Glauben vorgebrachte Kritik verdient sorgfältige Prüfung durch die Aktionäre.
 - Eine weitere überlieferte Ansicht lautet, der richtige Schritt eines Aktionärs, der eine wichtige Politik des Managements missbilligt, sei der Verkauf der Aktie.
 - Konträr zu gehen ist schwer, weil der Rat eines Experten Trost gibt, weil die Neigung besteht zu glauben, das Establishment habe alle Antworten, wegen des Bedürfnisses sich anzupassen und aus Angst vor Spott.
+- Trader in Not suchen oft starke Führung bei Gurus; die Fantasie, jemand anders könne einen reich machen, ist immer da.
+- Es gibt drei Arten von Gurus an den Finanzmärkten: Marktzyklus-Gurus, Methoden-Gurus und tote Gurus.
+- Der US-Aktienmarkt folgte über viele Jahrzehnte im Allgemeinen einem Vierjahreszyklus, normalerweise 2,5 oder 3 Jahre aufwärts und 1 oder 1,5 Jahre abwärts.
+- Ein neuer Zyklus-Guru entsteht fast in jedem großen Aktienzyklus, etwa alle 4 Jahre; sein Ruhm hält meist 2 bis 3 Jahre und fällt mit einem großen Bullenmarkt in den Vereinigten Staaten zusammen.
+- Ein Zyklus-Guru bleibt berühmt, solange der Markt seiner Theorie folgt, gewöhnlich kürzer als ein Vierjahreszyklus; danach schlägt öffentliche Bewunderung in Hass um, und eine Rückkehr zum Starruhm ist unmöglich.
+- Zyklus-Gurus kommen immer vom Rand der Marktanalyse, nie aus dem Establishment; institutionelle Angestellte spielen auf Sicherheit und erzielen fast nie spektakuläre Ergebnisse.
+- Jeder Zyklus-Guru wird schon mehrere Jahre vor dem Ruhm in der Prognose aktiv, hat eine eigene Theorie, wenige Anhänger und etwas Glaubwürdigkeit durch bloßes Überleben im Beratungsgeschäft; dass die Theorie jahrelang nicht griff, ignorieren die Anhänger.
+- Wenn mehrere Massenmagazine einem heißen Markt-Guru Raum geben, hat er seinen Gipfel erreicht und sein Ende ist nahe; alle Gurus stürzen von der Höhe ihres Ruhms.
+- Erkennt man einen neu aufsteigenden erfolgreichen Guru, kann es profitabel sein, auf seinen Zug aufzuspringen; wichtiger ist zu erkennen, wann er den Gipfel erreicht hat.
+- Methoden-Gurus treten stärker an den Derivatemärkten auf und verkaufen einen neuen Schlüssel zu Gewinnen, etwa Speedlines, Zyklen oder Market Profile.
+- Ein Methoden-Edge kann anfangs bestehen, verschlechtert sich aber zwangsläufig, sobald genug Leute die Methode kennen und im Markt testen; was gestern funktionierte, ist heute weniger wahrscheinlich und in einem Jahr höchst unwahrscheinlich.
+- Der Ruf ändert sich selbst im Zeitalter globaler Kommunikation langsam: ein im eigenen Land erledigter Guru kann seine Theorie im Ausland weiter verkaufen.
+- Auf lange Sicht macht einen kein Guru reich; man muss selbst daran arbeiten.
+- Wer einem Guru zahlt, erwartet mehr zurück, als er ausgibt; nur Unwissende oder Gierige beißen an, und manche suchen einen elternhaften allwissenden Versorger.
+- Ein Guru muss mehrere Jahre originelle Forschung liefern und dann Glück haben, wenn der Markt sich in seine Richtung dreht.
 
 ## Funktionsweise
 
@@ -98,9 +113,13 @@ aktualisiert: 2026-12-13
 - William Jennings Bryan trieb das Land in Florida in den 1920ern hoch, und es bestanden enge Verbindungen zwischen Bürgermeistern und Erschließern.
 - Bei den argentinischen Anleihen wurden ausländische Investoren vom argentinischen Präsidenten grob in die Irre geführt, und Barings äußerte die Zuversicht, die Lage könne sich noch bessern.
 - In den 1960ern drängte McGeorge Bundy institutionelle US-Anleger, aggressiv in Wachstumsaktien zu investieren, und die Stiftung von Harvard nahm eine große Position in National Student Marketing.
+- Zu Skandalen um viele Gurus verweist Elder auf Winner Takes All von William R. Gallacher.
 
 ## Unterschiedliche Quellenpositionen
 
+- Verkäufer von Gann-Kursen und Gann-Software behaupten, W. D. Gann sei einer der besten Trader gewesen und habe 50 Millionen Dollar hinterlassen.
+- Ganns Sohn, Analyst einer Bank in Boston, sagte Elder, der berühmte Vater habe die Familie nicht vom Handel ernähren können, sondern von Lehrkursen, und habe sich keine Sekretärin leisten können.
+- Als W. D. Gann in den 1950er-Jahren starb, wurde der Nachlass einschließlich des Hauses auf etwas über 100.000 Dollar geschätzt; die Legende des Handelsriesen wird von denen fortgeschrieben, die Kurse an leichtgläubige Kunden verkaufen.
 
 ## Eigene Erkenntnisse
 

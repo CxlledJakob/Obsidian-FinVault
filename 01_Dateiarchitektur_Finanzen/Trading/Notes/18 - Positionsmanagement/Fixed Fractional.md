@@ -151,6 +151,10 @@ aktualisiert: 2026-12-14
 - Die relative Spannweite um einen gegebenen erwarteten Zuwachs ist 1/(2 − c). Selbst ein sehr kleines c kann diese Spannweite nicht unter die Hälfte drücken.
 - Wer der Politik f folgt, muss den Bestand im Ideal stetig nachführen und in der Praxis in winzigen Schritten bei jeder kleinen Änderung von V; dieselbe Idealisierung steht in der Optionstheorie und verhindert die praktische Anwendung nicht.
 - Jede beschränkte Zufallsvariable mit demselben Mittel m und derselben Varianz s² führt auf dieselbe stetige Wachstumsfunktion.
+- Das absolute Maximum, das ein Trader auf einen einzelnen Trade riskieren darf, sind zwei Prozent des Kontoguthabens.
+- Bei 30.000 Dollar auf dem Konto sind höchstens 600 Dollar je Trade erlaubt, bei 10.000 Dollar höchstens 200 Dollar.
+- Weniger als diese zwei Prozent zu riskieren ist erlaubt, mehr nie.
+- Ein akzeptables Geschäftsrisiko hängt zuerst von der Kontogröße ab, außerdem von der Handelsmethode und der Schmerztoleranz; einen Standard-Dollarbetrag gibt es nicht.
 
 ## Funktionsweise
 
@@ -187,6 +191,17 @@ aktualisiert: 2026-12-14
 - Bei Bernoulli ist der Einsatz, der in einem Spiel mit zwei gleich wahrscheinlichen Ausgängen keinen erwarteten Verlust erzeugt, das Produkt aus Vermögen und möglichem Gewinn geteilt durch ihre Summe, und stets kleiner als der Gewinn. Die Unklugheit wächst mit dem ausgesetzten Vermögensteil.
 - Bei wiederholten unabhängigen Versuchen einer zweiwertigen Zufallsvariablen und ebenso bei einer lognormalen Diffusion wird jede zulässige Strategie von einer konstanten Fractional-Kelly-Quote dominiert, deren c zwischen 0 und 1 liegt: die Wachstumsrate ist nicht niedriger, die Varianz der Wachstumsrate nicht höher.
 - Eine einperiodige Nutzenfunktion wählt eine konstante Quote c mal Kelly. Liegt c über 1, liegt diese Quote nicht auf der effizienten Grenze des Zinseszinswachstums.
+- Liegt der logische Stop so, dass mehr als zwei Prozent des Eigenkapitals im Risiko wären, wird der Trade ausgelassen.
+- Bei kleinem Konto weniger Aktien, billigere Futures oder Minikontrakte handeln, damit der Verlust innerhalb der zwei Prozent bleibt.
+- Verliert man auch nur einen Dollar mehr als das festgelegte Geschäftsrisiko, einschließlich Kommissionen und Slippage, gilt man als Verlierer.
+- Der Abstand vom Einstieg zum Schutzstop, multipliziert mit der Positionsgröße, darf nie mehr als 2 Prozent des Kontokapitals betragen.
+- Wie attraktiv der Trade auch wirkt: er wird ausgelassen, wenn er mehr als 2 Prozent des Kontos riskieren würde.
+- Die 2-Prozent-Regel verbietet, auf einen einzelnen Trade mehr als 2 Prozent des Kontokapitals zu riskieren. Das ist nicht die Positionsgröße, sondern der Betrag, der zwischen Einstieg und Stop auf dem Spiel steht.
+- Das Kontokapital wird am ersten Tag jedes Monats gemessen. Aus 100.000 Dollar werden 2.000 Dollar Risiko je Trade. Steigt das Kapital auf 105.000 Dollar, sind es im nächsten Monat 2.100 Dollar. Fällt es auf 95.000 Dollar, sind es 1.900 Dollar. Die Regel koppelt die Größe an Kapital und Leistung.
+- Die 2 Prozent gelten nur für das Handelskonto, nicht für Ersparnisse, Hauseigenkapital, das Altersvorsorgekonto oder einen Christmas Club. Getrennte Konten für Aktien, Futures und Optionen werden getrennt gerechnet.
+- 2 Prozent sind die Obergrenze, nicht das Ziel. Gute Trader bleiben deutlich darunter. Ein Hedgefonds-Manager riskierte nie mehr als 0,5 Prozent und wollte sich beibringen, 1 Prozent zu riskieren. Wer sich eines Trades besonders sicher ist, darf den Satz nicht anheben.
+- In einem Schulkonto von 40.000 Dollar war das maximale Risiko je Trade 1 Prozent, also 400 Dollar.
+- Mit wachsendem Konto kann die genutzte Fraktion unter der Obergrenze variieren: etwa ein Drittel des Maximums für normale Trades, zwei Drittel für besonders starke und der volle Betrag für außergewöhnliche. Das Maximum selbst bleibt die Grenze.
 
 ## Risiken und Grenzen
 

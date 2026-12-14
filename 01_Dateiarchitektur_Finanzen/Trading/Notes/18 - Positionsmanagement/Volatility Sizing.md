@@ -67,6 +67,12 @@ aktualisiert: 2026-12-14
 - Bei expandierender Volatilität über die letzten 20 Tage wird die Größe angepasst, die Stops werden weiter und die Ziele höher, und die Trades dürfen mehr atmen.
 - Bei bescheidener Volatilität über die letzten 20 Tage liegen Ausführung, nähere Stops und enge Ziele im Vordergrund, und Gewinne werden aggressiver mitgenommen.
 - Beim Wechsel zwischen Märkten oder Titeln mit verschiedenem Volatilitätsmuster werden Stops, Ziele und Positionsgrößen ebenfalls angepasst, sonst wird zu schnell ausgestoppt, das Ziel verfehlt, oder es entstehen überproportionale Gewinne und Verluste.
+- Welche Futures-Kontrakte handelbar sind, hängt von ihrem Preis, ihrer Volatilität und der Kontogröße ab.
+- Bei 50.000 Dollar und 1.000 Dollar Maximalrisiko ist Gold mit einer durchschnittlichen Tagesrange von etwa 30 Dollar, also 3.000 Dollar je Kontrakt, nicht mit einem sinnvollen Stop haltbar. Mais mit etwa 10 Cent Tagesrange, also 500 Dollar je Kontrakt, lässt Durchhaltevermögen.
+- Dieselbe Fähigkeit, die halbe Tagesrange zu fangen, brächte in Gold etwa 1.500 Dollar je Kontrakt und in Mais etwa 250 Dollar. Die größere Dollarschwankung ist kein Grund, den volatileren Kontrakt zu nehmen, wenn der Stop nicht ins Risikolimit passt.
+- Silber und Weizen können technisch gleich aussehen und beide 2:1 bieten. Silber setzt 4.075 Dollar je Kontrakt aufs Spiel, Weizen 500 Dollar. Die Dollarvolatilität, nicht das Chartbild, entscheidet über die Zulässigkeit.
+- Passt der große Kontrakt nicht, kann ein Mini die Dollarschwankung senken. Der Silber-Mini über 1.000 Unzen riskiert 815 Dollar statt 4.075 Dollar. Gold-Minis decken 20 Unzen statt 100.
+- Für Anfänger ohne besonderen Markt eignen sich Mais, Zucker und in einem ruhigen Jahr Kupfer, weil sie liquide, volatil und nicht zu teuer sind. Wer die Fundamentaldaten kennt, startet in dem zugehörigen Markt, etwa Vieh, Holz oder Zinsen.
 
 ## Risiken und Grenzen
 

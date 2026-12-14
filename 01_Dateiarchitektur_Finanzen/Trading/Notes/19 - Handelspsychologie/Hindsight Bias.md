@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-14
 ---
 
 # Hindsight Bias
@@ -63,6 +63,8 @@ aktualisiert: 2026-11-05
 - Graham hält es für möglich, dass einzelne Aktien insgesamt mehr wert sind als früher, aber nicht dafür, dass sie so viel mehr wert sind, dass vergangene Niveaus und Verhaltensmuster verworfen werden können.
 - Graham: Kaum lässt sich sagen, dass die vergangenen sechs Jahre irgendetwas über Spekulation gelehrt haben, das nicht schon vorher bekannt war.
 - Ob ein Bullen- oder ein Bärenmarkt vorliegt, lässt sich erst im Rückblick feststellen.
+- Nach dem Zwangsverkauf dreht der Markt oft in die erwartete Richtung, und der Verlierer meint im Nachhinein, eine weitere Woche hätte ein Vermögen gebracht statt des Verlusts.
+- Dieselbe verspätete Wende gilt ihm als Bestätigung seiner Methode, und daraus entsteht die Fantasie, ein größeres Konto hätte erlaubt, länger im Markt zu bleiben und zu gewinnen, obwohl er bereits ausgestoppt war.
 
 ## Funktionsweise
 

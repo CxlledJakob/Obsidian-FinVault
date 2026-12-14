@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-14
 ---
 
 # Rollenwechsel
@@ -38,6 +38,8 @@ aktualisiert: 2026-12-13
 - Widerstand kehrt die Rolle auf dem Weg nach oben nicht um, solange der Durchstoß nach oben fehlt.
 - Nach dem Bruch wird die Trendlinie verlängert; kommt der Preis zu ihr zurück, wird aus Unterstützung Widerstand und aus Widerstand Unterstützung.
 - Die verlängerte Linie kann dabei große Bedeutung behalten.
+- Unterstützung und Widerstand tauschen oft die Rollen. Eine Stauzone dient von oben als Unterstützung und von unten als Widerstand.
+- Nach einem entschiedenen Bruch über einen Widerstand wird dieses Niveau zur Unterstützungszone. Die Barriere wird mit jedem späteren Berühren und Abprallen stärker.
 
 ## Funktionsweise
 
@@ -63,6 +65,8 @@ aktualisiert: 2026-12-13
 
 - Im GBP/USD auf der Stunde wurde der Boden der Stauung zur Decke, der Rücklauf scheiterte daran, und der Markt fiel scharf.
 - Auf 15 Minuten wurde die durchbrochene Decke zur Unterstützung unter dem neuen Move.
+- Die Dow-Zone von 950 bis 1050, an der von 1966 bis 1982 die großen Rallyes endeten, wurde nach dem Durchbruch zur großen Unterstützung.
+- Golds Widerstand bei 1.000 Dollar je Unze, viermal gescheitert, wurde nach dem fünften und erfolgreichen Versuch zur massiven Unterstützung. Zwei spätere Rückläufe erreichten das alte Niveau nicht.
 
 ## Unterschiedliche Quellenpositionen
 
