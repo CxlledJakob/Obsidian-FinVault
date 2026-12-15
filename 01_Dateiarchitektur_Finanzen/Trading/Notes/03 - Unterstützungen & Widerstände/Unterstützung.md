@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Unterstützung
@@ -21,6 +21,8 @@ aktualisiert: 2026-12-14
 - Ein Unterstützungsniveau ist eine Linie, die Tiefs verbindet und das Preisniveau tendenziell stützt.
 - Auf einem Chart ist die Unterstützungslinie gewöhnlich eine untere Grenze, unter die die Preise kaum gehen. Üblicherweise wird sie aus vergangenen Preisen geschätzt.
 - Unterstützung ist ein Preisniveau, an dem Kauf stark genug ist, einen Abwärtstrend zu unterbrechen oder umzukehren. Sie liegt wie ein Boden unter dem Preis.
+- Eine Support Line kennzeichnet den Anstiegswinkel eines Bullen-Swings durch zwei aufeinanderfolgende Unterstützungspunkte, die Tiefs zweier aufeinanderfolgender Reaktionen.
+- Eine Oversold-Position-Line läuft parallel zur Supply Line durch das erste Reaktionstief zwischen zwei aufeinanderfolgenden Rallyhochs.
 
 ## Kernaussagen
 
@@ -137,6 +139,111 @@ aktualisiert: 2026-12-14
 - Weder Boden noch Decke sind in Stein gemeißelt. Märkte können sie kurz verletzen.
 - Die meisten Spekulanten haben nicht den Mut, nach einem Crash long zu gehen. Deshalb kaufen weniger Leute nahe dem Boden, obwohl das Geschäft dem Schießen von Fischen in einem Fass ähnelt.
 - Im Erdgas-Spotmarkt half ein falscher Abwärtsausbruch nahe 2 Dollar im Jahr 2012, eine Kaufgelegenheit zu erkennen. Der Bärenmarkt hatte 2008 nahe 13,50 Dollar begonnen und endete mit einem Doppeltief.
+- Charts zeigen Angebot und Nachfrage als Druck und Unterstützung, zusammen mit dem Handelsvolumen und dem Zeitfaktor.
+- Trifft eine Aktie im Abwärtsverlauf genug Kauf, der den Rückgang anhält, dreht sie nach oben.
+- Nach dem Flotieren stützen die Sponsoren den Preis, so gut sie können, ohne zu viel Aktie zurückzunehmen.
+- Aus der Preisbewegung allein beurteilt man die Punkte der Unterstützung, zusammen mit Widerstand, Angebot, Nachfrage und Trend.
+- Figure Charts schätzen die Punkte von Unterstützung und Widerstand und zeigen die Unterstützungslinien klar markiert.
+- Für den Hintergrund eines neuen Vertical Charts braucht man die Aktion um das letzte wichtige Unterstützungsniveau, über zwei oder vorzugsweise drei Monate oder einen dafür genügenden Zeitraum.
+- Am Boden eines Rückgangs zeigt schrumpfendes Volumen unter bestimmten Bedingungen nachlassenden Druck.
+- Mit Hilfe des Vertical Charts zeigt die Stauzone auf dem Figure Chart auch, wann eine Aktie auf dem Sprungbrett steht.
+- Die vorläufige Aufwärtsannahme wird bestätigt, wenn die nächste Reaktion höhere Unterstützung bringt. Im Beispiel hält die Kaufunterstützung um 135 1/2 oder höher, den Wendepunkt vom 17. Dezember.
+- Die sekundäre Reaktion verbreitert die Unterstützungszone um 136 bis 140 und trägt einen substantielleren Anstieg als die erste Erholung.
+- Die Schlüsse vom 15., 16., 17. und 19. Januar zeigen Unterstützung in einer engen Zone, meist um 147 bis 148. Am 16. liegt der Schluss nahezu am Hoch des Tages, die Umkehrung der bärischen Anzeige vom 9.
+- Nach dem Markup ist 151 die neue und kritische Unterstützungslinie, definiert durch den Anstieg vom 9. Februar über der Zone vom 23. Januar bis 7. Februar.
+- Vom 13. bis 19. Februar liegen die Unterstützungspunkte um 160 bis 162, und das Volumen nimmt auf dem Rückgang nach 160 prompt ab.
+- Halten die Preise auf der sekundären Reaktion um die Climax-Tiefs oder darüber bei spürbar schrumpfendem Volumen, kommt die Unterstützung wieder in den Markt.
+- Wochen- und Monatscharts zeigen alte Unterstützungspunkte als historischen Hintergrund. Der Vertical Chart zeigt die Punkte von Unterstützung und die Unterstützungslinien.
+- Für Käufe am 16. Januar liegt der Stop etwa einen Punkt unter den Unterstützungspunkten dieses Tages.
+- Der Wave Chart zeigt die kritischen Punkte von Unterstützung, und für einen ausreichenden Hintergrund eines Vertical Charts braucht man die Aktion um das letzte wichtige Unterstützungsniveau, zwei oder vorzugsweise drei Monate zurück.
+- Nach dem Mark-up wird das untere Niveau der verlassenen Handelszone als neue kritische Unterstützungslinie definiert. Die Long-Stops liegen etwa einen Punkt bei diesen Tiefs.
+- Liegen die Stützpunkte mehrerer Sessions um dieselbe Marke und nimmt das Volumen auf dem Dip prompt ab, kommt ein weiterer Anstieg.
+- Scharfe Abwärtsbeschleunigung erzeugt Überverkauf, während der Durchschnitt ein früheres Unterstützungsniveau berührt. Das begünstigt gewöhnlich wenigstens einen Rallyversuch, durch Kauf derer, die Aktien wieder für billig halten, und durch Eindeckung von Shorts.
+- Stetig steigendes Volumen auf dem Weg zu einer Unterstützungslinie sagt im Voraus, dass diese früheren Tiefs nicht halten.
+- Annäherung an frühere Stützpunkte ohne Selling Climax und ohne überzeugende Rallyekraft, und danach ein totes Zentrum ohne höhere Unterstützung und ohne steigendes Volumen, zeigt fehlende Kaufkraft.
+- Unterstützung etwa zwei Punkte über dem vorigen Tief bei kleinem Volumen und nachlassendem Druck ist noch offen. Eine weitere Abwärtssession auf erhöhtem Volumen unter der alten Linie spricht für einen tieferen Markt. Hält die Stützung auf so kleinem Volumen, kann mit engem Stop long gehandelt werden.
+- Nehmen große Interessen, die am Tief kauften und oben distribuierten, die Aktien nahe oder über den Niveaus zurück, an denen zuvor Unterstützung geleistet wurde, ist der Bärenmarkt vorbei. Fehlt das Zeichen, war die Erholung nur eine Unterbrechung.
+- Erscheint am früheren Tief keine echte Unterstützung, geht der Durchschnitt hindurch. Eine folgende Rallye, die an der Spitze eng wird und erstirbt, und eine schwache Erholung auf kleinem Volumen von einem kritischen Niveau bestätigen, dass die Stützung fehlt.
+- Kann der Markt von der Kante einer Stützlinie nicht prompt rallyen, liegt mehr Rückgang voraus. Ein Bruch dieses Tiefs auf steigendem Volumen ist der Anlass, weitere Aktien short zu verkaufen.
+- Die Tiefpunkte einer Folge von Sessions zeichnen die Umrisse einer Stützzone und sind ihre wahrscheinliche Basis. Hält der Markt dieses Niveau oder das vorige Tief auf der sekundären Reaktion, ist der vorige Tiefpunkt als Shake-out bestätigt.
+- Ein Rücklauf auf die Stützpunkte bei vergleichsweise leichtem Volumen und danach fehlendes Follow-through zeigen, dass die Unterstützung auf diesem Niveau wieder hereinkommt und keine weitere Liquidation drückt. Die Zone verbreitert sich dann zum Fundament einer substanzielleren Erholung.
+- Eine Serie steigender Stützpunkte und höherer Tagesspitzen auf mäßigem Volumen trägt den Trading-Long, bis klimaktisches Volumen an der Angebotslinie erscheint.
+- Vergleichende Stärke zeigt sich, wenn eine Aktie über den Tiefs hält, die sie früher verzeichnet hat, während der Durchschnitt auf diese Tiefs zurückkommt, und wenn ihre Stützpunkte danach eine aufsteigende Linie bilden.
+- Der Wechsel zu Stärke zeigt sich, wenn die Tiefpunkte abflachen, während der Durchschnitt eine Serie steil absteigender Böden verzeichnet.
+- Eine Aktie, die beharrlich an einer tiefen Stützlinie klebt und bei starkem übrigen Markt schlecht rallyt, ist shake-out-gefährdet oder schwach. Steigende Stützpunkte nach einiger Zeit in der Spanne sind das gesuchte Zeichen. Fehlen sie, lässt man die Aktie liegen.
+- Liegt die Aktie über dem Wert, stützen die Interessen den Preis auf Reaktionen und laden auf Rallyes ab, bis sie bereit sind, ihn fallen zu lassen. Diese Stützpunkte und die Widerstandspunkte sind deshalb zu beobachten.
+- Halten Gruppen um und über den Tiefpunkten eines früheren Datums, während der Composite-Durchschnitt noch gleitet und diese Stützung etwas unterschreitet, ist das vergleichende Stärke und legt Führung im nächsten Aufschwung nahe, sofern das übrige Verhalten passt.
+- Dieselbe Weigerung, einen Rücksetzer voll mitzumachen, heißt, dass die Gruppen unter der Deckung rotierender Angebote anderswo gestützt oder reakkumuliert werden.
+- Wird die Stützung unter dem Durchschnitt hohl, weil das Angebot von Gruppe zu Gruppe rotiert, während späte Stärke ihn noch hoch in der Spanne hält, folgt der Zusammenbruch.
+- Nach dem Zusammenbruch bieten die stärkeren Gruppen dem Rückgang den stärksten Widerstand und reagieren relativ weniger als die schwächeren.
+- In diesem Beispiel liegt die Unterstützungslinie bei 30 und die Angebotslinie bei 33; an der Oberkante der Angebotslinie ist noch keine Vorbereitung eines wichtigen Moves angezeigt.
+- Der Rückfall auf 30, auf dem vertikalen Chart 29 1/8, ist das frühere Stützniveau und bleibt in der Spanne 30 bis 35; dreimalige Stützung bei 30 heißt, dass die Nachfrage dort das Angebot überwindet.
+- Horizontale Formationen zeigen die Niveaus von Unterstützung und Akkumulation auf der Abwärtsseite und haben denselben Wert beim Entdecken von Distribution an den Hochs.
+- Am Scharnier bei 30 hat die Aktie zu einem toten Punkt oszilliert und die Vorbereitung eines wichtigen Anstiegs offenbar abgeschlossen; eine Position nahe diesen tiefsten gestützten Niveaus hält das Risiko minimal.
+- Die höheren Stützpunkte bei 46, 47 und 48 sind die Preise, zu denen der Manipulator auf den Reaktionen angebotenes Material aufnimmt, und er hebt sie ohne großes Zögern an.
+- Vollständiger Verkauf würde keine Stützung bei 56 wollen, weil dann keine erneute Rally erwünscht wäre; die Stützung bei 56 bedeutet, dass noch Aktien zu verkaufen sind.
+- Nach der schnellen Reaktion auf 56 wird dort Unterstützung angetroffen, sichtbar an der Verengung der Tagesbewegung und am schrumpfenden Volumen.
+- Größere Stützorders um 56 tarnen die Leerverkäufe in der Spanne 56 bis 60; sind 25.000 leerverkauft, werden die Kauforders gestrichen, und für die nächsten 8 oder 10 Punkte fehlt die Unterstützung.
+- Die Stützung bei 58 schwindet; bei 56 decken Floor-Shorts, weil das frühere Stützniveau berührt wird, und der Fall auf 55 liegt unter allen bisherigen Unterstützungen bei 56.
+- Die Rückkehr zum früheren Stützpunkt bei 61 löst eine kurze Rally in die Spanne 64 bis 66 aus, die sofort an einem tieferen Hoch gestoppt wird.
+- Unzureichende Unterstützung auf der Rückkehr zu 60 bis 59 zeigt sich am Ausbleiben jedes Rebounds an diesem kritischen Punkt.
+- Bei 50 wird der Sack den Dezember über gehalten; sieben Stützungen dort, mit einem Ausrutscher, und ein Abgeben darunter ist ein Shake-out, wenn der Verlust sofort scharf zurückgeholt wird.
+- Das Anheben der Stützpunkte auf der Erholung von 46 zeigt, dass das Angebot nach mehr als eineinhalb Monaten knapp geworden ist, und an dieser Hauptstützlinie arbeitet die Aktie erneut in einen Apex.
+- Angebote vom alten Niveau 59 bis 60, deren Halter auf der Februar-Erholung glatt herauswollen, sind nicht schwer; die Dips nach 58 werden prompt gestützt, und bei 60 liegt danach höhere Unterstützung.
+- Stetig tiefere Böden zeigen praktisch keine Unterstützung und kündigen den Bruch des Dezember-Januar-Gebiets an.
+- Die Unfähigkeit, an früheren natürlichen Stützpunkten auch nur augenblicklich zu halten, ist oft hoch bedeutsam.
+- Bei U.S. Steel liegen die ersten Stützpunkte bei 145, dann 144 und schließlich 143; nach dem langen Fall wird zweimal über 84 gestützt, bei 84 bis 85 reicht die Ursache für 8 Punkte, und ausreichende Stützung bei 66 bis 68 erzeugt eine Rally auf 72.
+- Der dritte Anlauf durchschlägt die alte 75er-Linie; eine kleine Basis auf der 65er-Linie am Ende des Oktobers zeigt eine weitere Rally auf 69.
+- Auf der letzten 75 steht der Durchschnitt auf dem Scharnier und verweigert den Bruch auf 72, die Mitte zwischen dem Hoch 80 und der letzten wichtigen Stützung bei 64.
+- Er bricht auch das Juli-Tief bei 73 nicht, das vom Rücksetzer von 80 stammt, und bekommt dadurch ein neues Leben.
+- Nach 307 reichen die Angebote für einen Rückfall auf 297, aber nicht durch die Stützung bei 296.
+- Der Fall von 311 auf 273 wird an den alten Stützniveaus von 73 und 74 im Juli und 72 im August aufgehalten, mit Hilfe von Short-Deckung und neuem Kauf, und diese Rückkehr hilft, die Erholung der sekundären Verteilung zu konstruieren.
+- 33 Einträge auf der August-Stützlinie 296 bis 297 würden einen Aufwärtsmove auf 329 bis 330 tragen, falls die Spanne nach oben verlassen wird und die 300er-Linie hält.
+- Fehlen im Abschwung normale Korrekturrallys und ausreichende Rast, wird der Preis hoch empfindlich für Short-Deckung und den Rückzug erfahrener Verkäufer.
+- Am Ende der Liquidation können die starken Käufer weitere Rückgänge tragen; das herrscht gewöhnlich am Ende eines großen Rückgangs, einer Panik oder Depression, wie im Juni 1932.
+- Kleines Volumen am Boden eines beträchtlichen Rückgangs oder einer Reaktion zeigt gewöhnlich fehlenden Druck und ein Austrocknen des Verkaufs.
+- Es ist schlechte Praxis, eine Aktie nur deshalb zu verkaufen, weil sie eine Unterstützungslinie oder den Boden einer Handelszone verletzt hat; die Qualität von Kauf oder Verkauf am Durchstoß entscheidet über weitere Bewegung oder nur vorübergehende Änderung.
+- Trendlinien helfen zu beurteilen, wo der Preis auf Reaktionen gestützt werden kann; Kauf oder Deckung liegen häufig nahe einer Support Line oder einer Oversold-Linie.
+- Manche Aktien bilden ihre Böden bei schwerem Volumen, andere bei leichtem Volumen.
+- Ein Bruch der bisherigen Unterstützung, bei dem der Tagesumsatz von etwa 2.000 auf 3.000 oder 4.000 steigt, zeigt Angebot, das die kleinere Nachfrage überwindet; der fallende Preis veranlasst dann mehr Verkauf.
+- Frühere Punkte von Unterstützung und Widerstand gehören zu den Einflüssen der Preisbewegung.
+- Volumen beurteilt die Qualität von Angebot und Nachfrage um frühere Unterstützungsniveaus und wenn der Preis sich etablierten Trendlinien nähert.
+- Um 10 lag im Oktober 1933 ein Unterstützungspunkt, das Tief des Rückgangs vom Hoch 22 7/8 im Juli 1933.
+- Der Dip am 30. und 31. Juli auf leichtem Volumen machte eine Verletzung des Tiefs unwahrscheinlich; der Rücklauf auf 10 1/2 testete das vorherige Tief und erstarb an einer höheren Unterstützung, und die fünf Tage seitwärts waren eine Basis.
+- Halten um 10 1/2, der Unterstützung vom 31. Juli, ist erwünschter als ein Rückfall auf das Tief vom 26. Juli; scheitert das, ist ein Halteversuch an diesem Tief zu erwarten.
+- Am 6. August kam ein kräftiger Rebound von einem früheren Unterstützungspunkt nach normaler Korrektur; der Test war bestanden, zwischen 10 und 11 lag gute Nachfrage, und die Zone um 11 war breit genug für einen weiteren Stoß.
+- Die Unterstützung wurde schneller gefunden als im Gesamtmarkt.
+- Der illustrative Stop lag einen halben Punkt unter dem Tief vom 26. Juli.
+- An der früheren Unterstützung um 12 und auf der Stride-Linie D-F durch die Tiefs vom 26. Juli und 6. August ist eine Rally auf 12 1/2 oder besser zu erwarten, wenn die Aktie technisch stark ist; ihr Ausbleiben ist akute Schwäche.
+- Am 17. und 18. September kommt der Preis dort zur Ruhe, wo er zuvor um 10 1/2 gestützt wurde, am 31. Juli und 6. August.
+- Kommt der Preis an den alten Unterstützungspunkten zur Ruhe, wird eine Long-Position mit Stop unter dem kritischen Juli-Tief gewagt, weil eine breite genug Basis für eine weitere wesentliche Erholung entstanden sein kann, die den ersten August-Anstieg übertreffen könnte.
+- Das wiederholte Suchen der Tiefs von Juli und September lädt zum Shake-out oder zur Liquidation ein; ohne prompte Rally weg vom alten Tief ist ein Shake-out oder neue Schwäche sehr wahrscheinlich, und eine Long-Position wird dort nicht genommen.
+- Vier Tage Halten in enger Spanne auf niedrigem Volumen um die Unterstützung bei 10 erhöhen die Chancen einer Rally.
+- Auf der Reaktion zum 22. November und wieder am 4. Dezember wird der Preis auf einem geringfügig höheren Niveau gestützt und beginnt, sich nach oben zu runden.
+- Am 12. März warnt die Unfähigkeit, Rallykraft zu entwickeln, nachdem der Preis zum früheren Unterstützungsniveau zurückgekehrt ist, vor einem weiteren Abwärtsstoß auf ein neues Tief.
+- Bei 10 1/2–10 5/8 ist ein wenig Widerstand zu erwarten, weil dort Angebote aus verfrühtem Kauf um die alte Unterstützung 10–10 1/2 liegen; es gibt nur einen kurzen dreitägigen Rücksetzer, die Sponsoren verkaufen nicht, und der Schluss nahe dem Hoch bestätigt die Stärke.
+- Nach dem schnellen Rücksetzer Ende Mai wird Unterstützung in den oberen Rändern des frühen Mai-Sockels gesucht oder um 13 und einen Bruchteil, wo die Aktie am 29. April und 8. Mai zweimal gestützt wurde.
+- Der Schluss am Hoch am 1. Juni markiert das Scheitern eines weiteren Abwärtsstoßes, nachdem der Rückgang in die frühe Mai-Stauzone zwischen 13 1/8 und 14 3/4 hinein verlängert wurde.
+- Ein zweites Mal um 14 gestützt und mit auslaufendem Volumen zum 26. Juni: es gibt nicht genug neues Angebot, die alten Unterstützungspunkte zu brechen.
+- Der enge Stop des neuen Long-Kaufs liegt unter den Tiefs vom 7. Mai, 30. Mai und 9. Juni.
+- Am 5., 6. und 8. Juli hält die Aktie leicht an einer höheren Unterstützung: sie ist knapp geworden, und die schwachen Halter sind draußen.
+- Die Reaktion zum 31. August ebnet sich dort ein, wo es zu erwarten war, in der Nähe der Mai-Hochpunkte zwischen 17 und 18.
+- Der letzte Unterstützungspunkt am 15. Mai liegt bei 15 1/8.
+- Der letzte Abschnitt des Falls kann überverkauft an einem früheren Unterstützungsniveau ankommen; im Beispiel liegt dieses Niveau um 30, wo der Titel schon zweimal gestützt wurde.
+- Kommt die Unterstützung dort erneut, ist das ein vorläufiger Hinweis auf mögliche Akkumulation. Ralliert der Titel von diesem kritischen Niveau nicht überzeugend oder fällt er bei zunehmendem Volumen weiter, bleibt die bärische Lage stehen.
+- Kauf-Test Nr. 6 sind höhere Unterstützungen. Bei Atchison zog die Unterstützung auf der Linie der 19er auf einen Count von fünf und auf der Linie der 20er auf sechs, während das Volumen auf der Reaktion prompt abnahm.
+- Der jähe Bruch der früheren Unterstützung um 24 bis 25 hat das Aussehen eines Shake-out und wird durch die schnelle Erholung bestätigt.
+- Bei Allied Chemical lagen vier Unterstützungen im Mai und Juni zwischen 50 und 47; danach lag die Unterstützung höher, 48 blieb bis zum letzten Shake-out vorherrschend.
+- Bei Telephone wird die ganze Formation vom ersten 83 hinunter auf 71 und zurück auf 83 als wahrscheinliche Unterstützungszone gelesen.
+- Tiefere Unterstützungen sind ein Verkaufs-Test und werden am Vertikal- oder Figure-Chart gelesen.
+- Wo die fünf Führer auf Rückgängen Unterstützung finden, liegt das Niveau, zu dem die beherrschenden Interessen sie kaufen wollen; das zeigt gewöhnlich ihre Haltung und die großer Operatoren zum Gesamtmarkt.
+- Unterstützung und Widerstand werden am fortlaufenden Linienchart, am 1-Punkt-Figure-Chart der fünf Führer oder an beiden zusammen gelesen.
+- Im Tagesbeispiel stirbt die Reaktion in Periode 4 an einer höheren Unterstützung, über dem Tief von 10:40 Uhr. Der Index stoppt über dem Morgentief, als das Angebot auf der langen Mittagswelle von schlechter Qualität ist.
+- Am 28. August bricht der Index bei 409 die bisherigen Tiefs bei 412. Am 29. August bricht Periode 5 die Unterstützung vom Montag um 409.
+- Näher am Tief vom 24. August werden die Bären vorsichtiger, weil der Fall vom Frühhoch sehr steil war; erwartet wird eine technische Rally aus dem Decken der am Morgen verkauften Shorts.
+- Um 401 bis 400 erscheint Unterstützung ungefähr dort, wo der 3-Punkt-Chart sie angekündigt hatte, bevor auf der Rally nach 413 neues Angebot kommt.
+- Am 3. und 4. September holen die Bären durch die kritischen Unterstützungen vom 28. und 29. August keine Liquidierung guter Qualität; die Aktivität bleibt sehr klein, die Titel sind knapp, der Rücksetzer ist technisch abgeschlossen und bereitet einen neuen Anstieg vor.
+- Die Bildunterschrift zur Unterstützungszone nennt die Fähigkeit, Angebote zu absorbieren, und die Entwicklung von Stärke, sichtbar in der Bandaktion vor der Wendung des mittleren Trends.
 
 ## Funktionsweise
 
@@ -171,6 +278,14 @@ aktualisiert: 2026-12-14
 - Ist der Wochenchart aufwärts, zeigt der Tageschart etwa alle paar Wochen einen Rücksetzer unter die Value Zone. Die Tiefen mehrerer jüngerer Durchstiche unter den langsamen EMA werden gemittelt. Die Kauforder für den nächsten Tag liegt in diesem Abstand unter dem EMA und wird täglich nachgezogen.
 - Im Aufwärtstrend ist das Rauschen der Teil der Tagesrange unter dem Tief des Vortags. SafeZone misst die Abwärtsdurchstiche des 22-Tage-EMA. Der Stop gehört außerhalb dieser durchschnittlichen Unterstützungstests, nicht in das offensichtliche Tief, an dem die Menge steht.
 - Bei IGOI läge der Schutzstop nahe dem letzten Boden um 2 Dollar, während der Kurs knapp über 3 Dollar handelt. Das macht das Risiko je Aktie hoch.
+- Sich bildende Unterstützungspunkte sind neben den Widerstandspunkten der Leitfaden, wo Stop-Orders gesetzt und wohin sie geändert werden.
+- Im Beispiel wird der Kurs um 30 herum bei jedem Rückgang kräftig gestützt.
+- Ein Bruch auf 29 oder 28 bei steigendem Volumen würde einen weiteren sofortigen scharfen Rückgang auslösen.
+- Nach einem Kauf per Stop bei 32 1/8 müsste der schützende Verkaufsstop unter 28 liegen.
+- Der Stop wird so nahe an den Gefahrpunkt gelegt, wie es mit vernünftiger Sicherheit geht. Bei sehr teuren Aktien sind das 3 bis 5 Punkte unter einem Unterstützungspunkt oder -niveau, unter der Marke einer 50-Prozent-Reaktion oder unter einer klaren Trendunterstützungslinie.
+- Bei mittelteuren Aktien etwa 2 bis 3 Punkte, unter 50 Dollar etwa 1 bis 2 Punkte. Ein willkürlicher Abstand von 2, 3 oder mehr Punkten nur, wenn Tape und Chart kein Unterstützungsniveau und keinen Unterstützungspunkt zeigen.
+- Solange bei 64 die Nachfrage größer ist als das Angebot, bleibt ein Long geschützt, dessen Stop bei 63 5/8 liegt. Getroffen wird er erst, wenn alle Käufer zu 64 versorgt sind und mindestens 100 Stück zu 63 5/8 umgehen.
+- Stops genau einen Punkt unter ein altes Unterstützungsniveau auf der vollen Zahl werden gejagt. Besser liegen sie 1 3/8 bis 2 5/8 Punkte entfernt auf einem ungeraden Bruch.
 
 ## Regeln und Kriterien
 
@@ -217,6 +332,8 @@ aktualisiert: 2026-12-14
 - Nähert sich der gerittene Trend der Unterstützung, wird der Schutzstop enger gezogen.
 - Unterstützung auf dem Wochenchart wiegt schwerer als dieselbe Lage auf dem Tageschart.
 - Zwei Wochen sind minimal, zwei Monate mittel, zwei Jahre groß. Ein Prozent der Marktwerte ist klein, drei Prozent mittel, sieben Prozent oder mehr können einen großen Trend aufhalten. Hohes Volumen stärkt das Niveau, und jeder Abprall macht es stärker. Sehr alte Niveaus werden schwächer.
+- In einer Trading Range zeigt die Unfähigkeit zu rallyen die Wahrscheinlichkeit eines kleinen Moves abwärts durch das vorherige Unterstützungsniveau; das ist ein Weg in Position 3.
+- Eine normale Reaktion vom Hochgebiet ist der halbe Weg zurück, hier etwa auf 32 bei einem Rückweg nach 30.
 
 ## Risiken und Grenzen
 
@@ -239,6 +356,31 @@ aktualisiert: 2026-12-14
 - Beim XAU auf Tagesschlussdaten war die eingekreiste Zone die wahrscheinliche Stelle eines Tiefs der Welle C, falls eine ABC-Korrektur vorlag.
 - Das XAU-Tief entstand dort, wo das 50-Prozent-Preisretracement und die 62-Prozent-Alternate-Price-Projection zusammenfielen, bei oversoldem Tagesmomentum.
 - An einem früheren Unterstützungsniveau des SPY ging der NYSE TICK scharf auf minus 500, und der SPY machte ein marginales neues Tief der Bewegung. NASDAQ und Russell machten keine frischen Tiefs, und der TICK von minus 500 lag deutlich über den vorherigen Tiefs des TICK in dieser Bewegung. Das Volumen nahm ab. Die Deckung erfolgte, weil die Chancen, dass die Unterstützung hält, zu groß waren, um den Gewinn des Trades zu riskieren. In der folgenden halben Stunde lief der Markt deutlich höher.
+- Beispiele für Support Lines sind A-C, E-G und N-P; die Oversold-Linie K-M geht durch die erste Unterstützung K zwischen den Hochs J und L.
+- Bei U. S. Steel ist 34 (B) das zwischenliegende Tief, die vorläufige Unterstützung, durch das die Parallele B-D läuft.
+- An der Support Line M-Q prallte der Dip auf 35 7/8 (U) sofort zurück und schloss am Hoch; die Linie zeigte im Voraus, wo neue Nachfrage und das Ende dieser Reaktion zu suchen waren.
+- Die sekundäre Reaktion testete die vorläufige Unterstützung um 44–45 und konnte sie bestätigen oder zeigen, dass sie zurückgezogen war; niedriges Volumen am 7. und 8. Juni und zunehmendes Volumen auf Rallys von etwa 47 am 9. und 10. Juni zeigten eine breitere Basis.
+- Scharfes Volumenschrumpfen auf dem Dip zu 30 (M) und der Rebound auf 31 1/4 (N) zeigten weitgehend erschöpftes Angebot; die Aktie stand gefährlich nahe an der Linie der 30er.
+- Der Bruch der vorläufigen Linie H-J am 27. Juni wurde verworfen; der Preis hielt zwei Wochen deutlich über den Juni-Tiefs, und die Linie war nur ein vorübergehendes Tempo, bis mehr schwimmendes Angebot aufgenommen war.
+- Die Support Line F-H läuft durch die Tiefs vom 6. und 20. August.
+- Vom 14. bis 18. August fiel der Preis auf halbem Weg zu 10 5/8 zurück, dem Tief vom 6. August, bei auslaufendem sehr kleinem Volumen.
+- Der Utilities-Durchschnitt findet Unterstützung um die Absorptionszone vom Dezember 1935 bei 28-29 und rallyt im Mai nach 31.
+- Die Linie von zehn 29ern von November bis Mai gilt als Unterstützungsniveau und bestätigt das Ziel 38.
+- Die Linie von vierzehn 22ern, Mai 1934 bis August 1935, ist das Hauptunterstützungsniveau, wenn der Fall von 22 auf 15 als ausgedehnter Shake-out gilt.
+- Electric Power & Light verweigert im April-Einbruch eine Reaktion von auch nur dem halben Weg zurück zum letzten Unterstützungspunkt 8.
+- Der Kurs kommt an der alten Unterstützung von April bis Juni bei 14 zur Ruhe. An den letzten beiden Dips, 14. und 28. Oktober, hält er ein höheres Unterstützungsniveau 14 5/8 gegen 14 im August und September; das ist vorläufig bullisch.
+- Am 3. November läuft eine schnelle weitere Reaktion an die Unterstützungslinie 14 mit einem neuen Volumenschub. Das kann eine überverkaufte Lage an der unterstützenden Geldseite sein; die Abwärtsseite bekommt keinen Follow-through.
+- Die Aktie verweigert wiederholt den Bruch unter 14 in Reaktionsphasen des Marktes.
+- Die Reaktion bis zum 31. August flacht in der Nähe der Mai-Hochpunkte zwischen 17 und 18 ab.
+- Eine normale Halbweg-Korrektur des Anstiegs von 8 auf 17 bleibt in der langen Zone aus. Die Marke der Teilreaktion ist zugleich die Grenze, über die ein gültiges Markup nicht zurückfallen soll.
+- Die flache Rezession auf 23 1/4 stirbt über der Hauptunterstützungslinie A-B, das Volumen nimmt prompt ab, und diese Entwicklung sagt, dass die Aktie gestützt wird und wahrscheinlich wieder rallyt.
+- Das Aufrunden der Unterstützungspunkte seit dem 22. Februar ist eine weitere Anzeige, dass die Aktie für einen Test des früheren Tops bei 26 hinaufgearbeitet wird.
+- Am 5. März kommt der Preis auf der Anzeige kleinen Volumens in einen toten Punkt in der Mitte der vorherigen Trading Range; der Long am 6. März um 23 1/2 stützt sich auf dieses Aufrunden.
+- Der Rückfall am 12. März auf 22 7/8 läuft auf kleinem Volumen und schließt die Erholung nahe dem Hoch; daraus wird geschlossen, dass die Aktie bereit ist, aus der überverkauften Lage zu rallyen.
+- Wiederholte Dips zurück zum Niveau 22 Anfang Februar zeigen scharf schrumpfendes Volumen.
+- Der Stop des Longs vom 6. März liegt unter dem Januartief.
+- Bei G trifft der steile letzte Abschnitt des Falls von D ein früheres Unterstützungsniveau und schafft die Möglichkeit einer überverkauften Lage. Die Position 3 wird zum Streichen vorbereitet, aber noch nicht ausgeführt; das Volumen ist auf dem Fall eher scharf gestiegen.
+- Die ersten zwei Wochen wirken wie eine kleine Trading Range zwischen 30 und 34; 30 ist der untere Bezug der Halbweg-Rechnung.
 
 ## Unterschiedliche Quellenpositionen
 

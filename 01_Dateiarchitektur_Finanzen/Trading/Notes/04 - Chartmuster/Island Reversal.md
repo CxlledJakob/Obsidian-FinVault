@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-15
 ---
 
 # Island Reversal
@@ -52,6 +52,7 @@ aktualisiert: 2026-12-13
 
 ## Unterschiedliche Quellenpositionen
 
+- Bekannte sprechen zungenfertig von Island Gaps und ähnlichen Chartbildern und geben vor, daraus zu prognostizieren, ohne logische Gründe zu nennen, warum diese zufälligen Formationen überhaupt einen Prognosewert haben sollten.
 
 ## Eigene Erkenntnisse
 

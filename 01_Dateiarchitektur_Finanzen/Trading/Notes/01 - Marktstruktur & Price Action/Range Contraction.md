@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-15
 ---
 
 # Range Contraction
@@ -21,6 +21,16 @@ aktualisiert: 2026-10-30
 
 ## Kernaussagen
 
+- Springt der Preis nach einem senkrechten Fall bei 59 bis 61 in einer engen Spanne auf und ab, ist die Kraft des Rückgangs gebrochen.
+- Flacht eine Rally ab und geht in eine enge Spanne, hier 64 bis 66, trifft sie auf Angebot, und die Verteilung kann in dieser Spanne abgeschlossen werden.
+- Unter 70 verkürzen sich die Upthrusts, und die Bewegung flacht sich in einer engen Spanne ab, wo der Widerstand des früheren Hochs getroffen wird.
+- Nach dem Anstieg auf 102 verengt sich U.S. Steel auf die Spanne 100 bis 101.
+- Im Oktober 1931 verengt sich die Schwingungszone schrittweise von 10 auf 7, auf 6, kurz auf 8 und dann auf 5 Punkte; halten die Schwingungen das durch, bildet sich ein Scharnier etwa bei 66.
+- Am letzten 90 kommt der Kurs dem Apex der Spanne 87 bis 93 nahe, und bei 92 wird die Anzeige positiv bullisch.
+- Verengte Spanne und schrumpfendes Volumen sagen bis zum 3. August, dass die Aktie für eine weitere Aufwärtsbewegung bereit ist.
+- Verengt sich die Spanne auf Bruchteile und schrumpft das Volumen entscheidend, gibt das das Aufwärtssignal.
+- Extreme Flaute im toten Punkt, fast in der Mitte der Zone 14-16, markiert das Ende eines Kapitels auf der Abwärtsseite.
+- Sehr kleines Volumen auf einer flachen Rezession bringt den Utilities-Durchschnitt am 6. Juni in den toten Punkt und bildet den Hinge bei 30-31.
 
 ## Funktionsweise
 
@@ -54,6 +64,11 @@ aktualisiert: 2026-10-30
 
 ## Beispiele
 
+- Nach dem Buying Climax vom 9. Juli zeigen abnehmendes Volumen und enge Spanne über fünf Sitzungen nachlassende Nachfrage am Top der Rally.
+- Vom 14. bis 24. Juli zeigen eine Serie tieferer Hochs und Tiefs, meist tiefere Schlüsse und sehr enge Schwünge fehlende aggressive Unterstützung und die Neigung, die Aktie treiben zu lassen.
+- Um die alte Unterstützung 14 schwingt der Kurs mehrere Wochen in einer Spanne von zwei Punkten auf im Allgemeinen kleinem Volumen.
+- Nach den neuen Aufwärtsstößen verengen sich Spanne und Volumen prompt; die Aktie hält diese enge Spanne auch gegen die scharfe Marktreaktion vom 23. November.
+- Beim Utilities-Durchschnitt bleiben die Preisbewegungen eng, bei nur sporadischen Volumenschüben und ohne Folge der allgemeinen Aufwärtsstöße.
 
 ## Unterschiedliche Quellenpositionen
 

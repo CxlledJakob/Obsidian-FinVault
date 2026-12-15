@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/09 - Wyckoff-Methode/09 - Wyckoff-Methode|09 - Wyckoff-Methode]]"
 weitere_hauptthemen: []
 unterthema: "Akkumulationsstruktur"
@@ -10,22 +10,41 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-15
 ---
 
 # Secondary Test
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Eine sekundäre Reaktion ist abgeschlossen, wenn der Markt nach dem Rebound an den Stützpunkten oder über dem vorigen Tief hält. Das bestätigt die vorige Tiefaktion als Shake-out.
 
 ## Kernaussagen
 
+- Eine sekundäre Reaktion nach der technischen Rally, bei der die Preise um die Tiefs des Climax oder darüber halten und das Volumen gleichzeitig spürbar schrumpft, zeigt, dass die Liquidation abgeschlossen ist und Unterstützung wieder in den Markt kommt.
+- Das Verhalten des Marktes auf diesen sekundären Reaktionen zeigt gewöhnlich den nächsten wichtigen Move an.
+- Bricht die nächste Abwärtsschwingung durch den Wendepunkt von 135 1/2 vom 17. Dezember, war die Liquidation nicht abgeschlossen, und die Unterstützung, die den Markt am 17. nach oben gedreht hat, ist zurückgezogen.
+- Im Beispiel ist der 29. Dezember diese Reaktion: drei Tage tiefere Unterstützung, aber Schlüsse an jedem dieser Tage zwischen 140 und 141, und niedrigeres Volumen auf der Reaktion vom Hoch des 18. Dezember als im Rückgang Mitte Dezember.
+- Diese typische sekundäre Reaktion verbreitert die Unterstützungszone um 136 bis 140 und trägt einen verhältnismäßig substantielleren Anstieg als die erste Erholung.
+- Der Durchschnitt steht danach auf dem Sprungbrett.
+- Man kauft auf dieser Reaktion, wenn man die erste Gelegenheit verpasst hat, oder man stockt auf. Die Stops der neuen Positionen liegen unter den Tiefs vom 17. Dezember.
+- Dieselben Grundsätze gelten für die großen Schwingungen, die kleineren Moves und die Kauf- und Verkaufswellen von Tag zu Tag. Ein solcher Test sieht nicht genau aus wie der andere.
+- Die nächste normale Folge nach dem Ende der technischen Rally ist eine sekundäre Reaktion, die die vorläufige Unterstützung testet.
+- Der Test kann die vorherige Unterstützung bestätigen, indem er eine gute Qualität der Nachfrage auf diesen Niveaus zeigt, oder zeigen, dass die Unterstützung zurückgezogen wurde.
+- Bleibt das Volumen auf der sekundären Reaktion niedrig oder weitet es sich nicht nennenswert aus, macht der Preis abwärts keinen weiteren Fortschritt, und ziehen spätere Rallys von einer höheren Unterstützung zunehmendes Volumen an, bildet sich eine breitere Unterstützungsbasis und die Nachfragekraft baut sich auf.
+- Der Dip zurück auf 10 1/2 am 31. Juli testete das vorherige Tief, und die Reaktion erstarb an einer höheren Unterstützung.
+- Leichtes Volumen am 30. und 31. Juli zeigte keine Erneuerung des früheren Drucks, sodass das Tief wahrscheinlich nicht verletzt wird.
+- Am 6. August hat die Aktie den Test der Unterstützung bestanden: zwischen 10 und 11 ist noch gute Nachfrage, und die sekundäre Reaktion, die gewöhnlich auf einen Selling Climax folgt, ist wahrscheinlich abgeschlossen.
+- Im Voraus war zu erwarten, dass ein Rückgang um 10 1/2 hält, wo der Preis am 31. Juli gestützt wurde; scheitert das, ist ein Halteversuch am Tief vom 26. Juli zu erwarten, und Halten um 10 1/2 ist erwünschter.
+- Der Vergleich mit dem Composite Average zeigte, dass Anaconda die Unterstützung schneller fand als der Gesamtmarkt.
 
 ## Funktionsweise
 
+- Nach den ersten Zeichen vorläufiger Unterstützung wird auf dem Rücklauf auf 18 5/8 bei sehr leichtem Volumen entweder nachgekauft oder der verpasste Einstieg ausgeführt, mit demselben Stop unter dem Gefahrenpunkt bei 16 5/8.
+- Läuft der Kurs danach gegen die Unterstützungen um 18 bis 18 1/2 zurück und nimmt das Volumen ab, liegt eine weitere Kaufgelegenheit mit unverändertem Stop um 16 5/8.
+- Hält der Preis dabei an höheren Unterstützungen und ist der Titel wieder deutlich stärker als der Markt, gilt die kleinere Aufwärtslage von neuem.
+- Zwei Sitzungen mit niedrigem Volumen und enger Seitwärtsbewegung am Boden zeigen, dass der Verkaufsdruck nachlässt. Das Bild ist kritischer als eine frühere enge Spanne höher in der Zone, weil der Titel jetzt an einem Niveau steht, an dem er schon zweimal gestützt wurde.
 
 ## Voraussetzungen
 
@@ -35,12 +54,19 @@ aktualisiert: 2026-10-26
 
 ## Regeln und Kriterien
 
+- Der Rücklauf auf die Stützpunkte der ersten Erholungstage erfolgt auf vergleichsweise leichtem Volumen. Hält der Markt dieses Niveau oder das Tief unmittelbar vor dem Rebound, schließt er die sekundäre Reaktion ab.
+- Fallendes Volumen, ein höherer Schluss und ein höheres Tief bestätigen den Abschluss der sekundären Reaktion vom Rally-Hoch und geben das Signal, Trading-Käufe der angezeigten weiteren Erholung zu wagen.
+- Kommt der Durchschnitt auf die frühere Stützlinie zurück, ohne dass das Volumen auf dem Weg nach unten zunimmt, und gibt das Volumen dort ein kleineres Klimax-Zeichen, ist keine weitere Liquidation zu besorgen, und die Unterstützung kommt auf diesem Niveau wieder herein.
+- Fallendes Volumen und keine Nettoänderung des Schlusses nach einer kleinen weiteren Rezession zeigen, dass es nach unten kein Follow-through gibt. Die Stützzone hat sich dann verbreitert und gibt einer substanzielleren Erholung ein Fundament. Investmentpositionen legt das allein noch nicht nahe.
+- Eine normale Halbweg-Reaktion dient als Maß. Ein Rücklauf, der etwa einen Punkt darüber endet, kann noch der normale sekundäre Rücksetzer sein.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Bei American Tobacco B testete die sekundäre Reaktion die vorläufige Unterstützung um 44–45.
+- Am 7. und 8. Juni blieb das Volumen niedrig oder weitete sich nicht nennenswert aus, an den nächsten zwei Tagen gab es keinen weiteren Abwärtsfortschritt, und am 9. und 10. Juni zogen die Rallys von der höheren Unterstützung um 47 zunehmendes Volumen an.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Regelkonformität
@@ -150,6 +150,17 @@ aktualisiert: 2026-12-14
 - Anfänger mit kleinen Konten finden 2 Prozent oft zu niedrig. Profis finden 2 Prozent oft zu hoch und riskieren weniger. Liegen Amateure und Profis auf entgegengesetzten Seiten, gilt die Seite der Profis.
 - Risikoregeln gelten nur, wenn Stops wirklich liegen. Handel ohne Stops und zu große Positionen sind die zwei schnellen Wege, das Konto zu ruinieren.
 - Wer anderen ein System erklärt und dafür Kapital genommen hat, darf nicht davon abweichen. Der Manager nannte diese Bindung den Grund, beim System zu bleiben.
+- Die Methode wurde nicht so praktiziert, wie sie im Lehrgang dargelegt ist.
+- Die Anweisungen des Kurses sind buchstabengetreu zu befolgen.
+- Stops wurden nicht gesetzt und nicht gemäß den Anweisungen nachgezogen.
+- Wer diesen Vorschlägen nicht folgen kann, soll das Handeln ganz einstellen und die Idee aufgeben, ein erfolgreicher Operator am Aktienmarkt zu werden.
+- Wird der Kurs genau befolgt, wird der Erfolg zugesagt, so wie bei anderen Studenten, die zu Beginn nicht besser qualifiziert waren.
+- Vieles von dem, was bisher getan wurde, ist zu verlernen, so wie schlechte Golfgewohnheiten korrigiert werden, indem man anfängt zu tun, was der Pro sagt.
+- Auf die Vorschläge des Brokers hin wurde am Boden verkauft, obwohl nichts zu tun war.
+- Auf die Vorschläge des Brokers hin wurde gekauft, obwohl zu verkaufen war.
+- Das Lesen eines Marktbriefs, nach dem Aktien steigen müssten, wenn der Kongress sich vertagt, schreckte aus einer logisch eingenommenen Short-Position.
+- Ein Fehler war, auf Freunde zu hören, die zungenfertig von Doppeltops, Island Gaps und ähnlichen Chartbildern prognostizieren, ohne logische Gründe zu nennen, warum diese zufälligen Formationen überhaupt einen Prognosewert haben sollten.
+- Ausführliche technische Fragen gehen, wann immer möglich, direkt an das New Yorker Büro, damit nicht andere unterrichten, die weder ermächtigt noch kompetent sind, unter störenden Bedingungen arbeiten oder Vorurteile und Irrtümer aus örtlichen oder vorübergehenden Einflüssen einbringen.
 
 ## Risiken und Grenzen
 

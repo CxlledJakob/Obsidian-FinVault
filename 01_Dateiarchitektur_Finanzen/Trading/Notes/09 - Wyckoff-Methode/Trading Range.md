@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-15
 ---
 
 # Trading Range
@@ -24,6 +24,7 @@ aktualisiert: 2026-10-30
 - Eine Trading Range, gleichbedeutend mit einem Bracket, ist der Zustand, in dem der Markt etwa 70 Prozent der Zeit verbringt. Käufer und Verkäufer des längeren Timeframes werden darin responsiv, weil ihre Value-Vorstellungen eng zusammenrücken.
 - Eine Trading Range ist das Bracket, also der Balance-Bereich, in den jeder Trend mündet und aus dem später wieder eine Form von Trend wird.
 - Eine mehrtägige Trading Range ist dasselbe wie eine Balance Area oder ein Trading Bracket.
+- Eine neutrale Position entsteht, wenn keine definite Anzeige für einen Move in eine Richtung vorliegt oder Zweifel besteht, ob die Aktie entschieden in eine Richtung laufen kann.
 
 ## Kernaussagen
 
@@ -46,11 +47,66 @@ aktualisiert: 2026-10-30
 - Besondere Strategien für das Handeln einer Trading Range haben nur nachträglich funktioniert; wer sie lehrt, ist zu meiden, weil man nie im Voraus weiß, wann sie einzusetzen sind.
 - Dieser Ansatz hat keine Trading-Range-Strategie, weil Beginn und Ende einer Trading Range nie im Voraus bekannt sind; nur akademische Autoren mit zweifelhafter Handelserfahrung haben eine.
 - Gehandelt wird immer rechts vom letzten Balken; verfügbar ist nur die Information bis zu diesem Balken.
+- Die horizontalen Formationen oder Stauzonen auf dem Figure Chart helfen zu bestimmen, wie weit eine Aktie gehen sollte und wann sie auf Widerstand trifft, also etwa am Ende ihrer Bewegung ist.
+- Innerhalb einer kleinen Spanne kann der Vertical Chart anhaltendes Angebot oder anhaltende Nachfrage zeigen, während der Figure Chart unverändert bleibt.
+- Ist die volle Hochzahl an einem Tag 45 und die Tiefzahl 40, kann der Figure Chart mehrere Schwankungen zwischen 42 und 43 zeigen, von denen auf dem Vertical Chart nichts erscheint.
+- Bevor man einen Vertical Chart einer Aktie neu aufsetzt, braucht man die Geschichte von zwei oder vorzugsweise drei Monaten oder einen Zeitraum, der die Aktion um das letzte wichtige Angebots- oder Unterstützungsniveau zeigt.
+- Beide Chartformen sind zusammen nötig, weil jede Anzeigen hat, die der anderen fehlen.
+- Nach dem 23. Januar schwankt der Markt dreizehn Sitzungen in der Spanne 156 bis 151, einer sehr engen Spanne für den Durchschnitt, und muss dort Angebote der Bullen aufnehmen, die um das Hoch vom 9. Januar gekauft haben, sowie möglicherweise Käufe aus dem Rückgang von 1930.
+- Ob diese laterale Bewegung Absorption oder Distribution ist, entscheidet sich daran, dass das Volumen auf der Reaktion zum 29. Januar niedrig bleibt und auf der Reaktion zum 2. Februar prompt abnimmt.
+- Sie entscheidet sich weiter daran, dass die Bewegung sich verengt, statt mindestens den halben Weg zum Tief vom 19. Januar zurückzulaufen, was heißt, dass die Aktien nicht auf den Markt gedrückt werden.
+- Sie entscheidet sich drittens daran, dass nach dem 2. Februar das Volumen stetig aufbaut und die Unterstützungspunkte sich vom 5. bis zum 7. Februar heben, das typische Verhalten vor einem Markup.
+- Die Schlüsse vom 6. bis zum 10. Januar liegen alle in einer Spanne von etwa einem Punkt, und als Netto von vier Tagen nach dem 6. macht der Markt keinen Fortschritt nach oben.
+- Die Schlüsse vom 15., 16., 17. und 19. Januar zeigen Unterstützung in einer engen Zone, meist um 147 bis 148.
+- Horizontale Formationen auf dem Figure Chart zeigen die wahrscheinliche Distanz, die eine Aktie, eine Gruppe oder der Markt laufen sollte. Allgemeine Formationen zeigen Akkumulation oder Distribution und die Linien von Angebot und Unterstützung.
+- Vom 13. bis zum 19. Februar liegen die Unterstützungspunkte um 160 bis 162, und das Volumen nimmt auf dem Rückgang nach 160 prompt ab.
+- Ob eine seitliche Spanne Absorption oder Distribution ist, hängt an drei Zeichen: das Volumen bleibt auf der Reaktion niedrig und die Abnehmer erscheinen auf der nächsten Reaktion prompt; die Bewegung verengt sich, statt halbwegs zum vorigen Tief zurückzufallen, Aktien werden also nicht auf den Markt gedrückt; nach der Rezession baut das Volumen auf, während die Stützpunkte angehoben werden. Das ist typisch für den Abschluss von Akkumulation oder Absorption vor dem Mark-up.
+- Ungewöhnliches Volumen beim Bruch durch eine wohldefinierte Trading Range spricht für Fortsetzung in Bruchrichtung, nicht für das Ende der Bewegung. Oben nimmt jemand die überhängenden Angebote um die früheren Hochs auf, um höher zu drücken. Unten gilt das umgekehrt. Der Erfolg hängt vom Marktzustand ab.
+- Sechs Tage ohne Fortschritt bei vergleichsweise hohem Volumen nach einem substanziellen Anstieg sind eine kritische Lage. Die Nachfrage kann den Markt noch innerhalb der vorigen Spanne halten, ohne dass er in neues Hochgebiet läuft.
+- Mehrere Tage Halt in enger Spanne beim Annähern an frühere Stützpunkte, ohne Selling Climax und ohne überzeugende Rallyekraft, und danach ein totes Zentrum: fehlt danach höhere Unterstützung und materiell steigendes Volumen, ist keine Kaufkraft da.
+- Solange unklar ist, auf welcher Seite der Markt eine etablierte Zone verlässt, bleibt die Haltung neutral.
+- Vier Tage Seitwärtsbewegung ohne weiteren Fortschritt nach steilem Anstieg zeichnen die Umrisse einer neuen Handelszone. Fällt der Preis aus dem scharfen Aufwärtswinkel, ist die Kaufkraft erschöpft. Niedriges Volumen auf dem Rückgang zum Boden der Spanne legt einen Rallyversuch zurück zum Hoch nahe.
+- Enge Schwankungen, Schwere und Flaute bedeuten, dass die Zone mit Angeboten gesättigt ist. Der Ausbruch nach unten auf steigendem Volumen nimmt die Liquidation wieder auf. Der Markt steht dann auf dem Scharnier und auf dem Sprungbrett für einen wichtigen Einbruch.
+- Während der Operator zum Akkumulieren kauft und verkauft, bewegt er den Preis auf und ab und bildet die vertrauten Trading Ranges oder Stauzonen, die auf Figure-Charts häufig erscheinen. Im Beispiel schwankt die Aktie zwischen 30 und 35, bis die Linie vollständig ist.
+- Die Rotation der Nachfrage in andere Gruppen kann den Composite-Durchschnitt in einer Spanne halten, während eine Gruppe reagiert.
+- Späte Stärke hält den Durchschnitt hoch in einer Distributionsspanne und gibt den Anschein von Stärke, während die Stützung darunter hohl ist. War die Distribution in der Spanne gründlich, bleibt die Aktie danach extrem empfindlich für Reaktionen und gleichgültig gegen Rallyes.
+- Eine Aktie, die ziellos zwischen mäßiger Schwäche, Stabilität, milder Rallyekraft und wieder Schwäche wechselt, steht neutral und entwickelt nach vergleichender Stärke keinen konsistenten Trend.
+- Kaufen und Verkaufen zum Akkumulieren bewegt den Preis auf und ab und bildet die bekannten Trading Ranges oder Congestion Areas, die auf Figure Charts häufig erscheinen.
+- Die Schwankung zwischen 30 und 33 ist eine gewöhnliche Bewegung von wenigen Punkten; solange der Kurs in der Spanne 30 bis 35 bleibt, gibt es keinen schlüssigen Hinweis auf einen wichtigen Move.
+- Um 49 bis 50 hat sich die Aktie zwischen 50 hoch und 46 tief eingeigelt; der tote Punkt liegt bei 48, der Mitte zwischen den Extremen, und sie steht wieder auf dem Scharnier.
+- Wie auch immer sie aus der Spanne 46 bis 50 ausbricht, ist ein beträchtlicher Swing zu erwarten.
+- Nach dem Verkauf arbeitet der Operator die Aktie in einer Spanne von wenigen Punkten unter dem Hoch auf und ab, bis der Verkauf fertig ist; für den Chart-Leser ist das oft der Höhepunkt des Moves.
+- In der Spanne von etwa 56 bis 60 verkauft er nach dem Long-Verkauf 25.000 leer und lässt die Aktie mit Stützorders um 56 hin und her schwingen.
+- Der Bethlehem-Steel-Chart zeigt innerhalb einer Spanne von etwa 25 Punkten mehrere klar abgegrenzte manipulative Bewegungen mit beträchtlichem Prognosewert.
+- Nach dem Brechen der Fallkraft springt Bethlehem bei 59 bis 61 in einer engen Spanne; später wird die Aktie in der Spanne 64 bis 66 gehalten, während die Verteilung abgeschlossen wird.
+- Die sich verbreiternde Formation zwischen 50 und 55 wird als Stützbasis für einen nahen Anstieg gelesen, und die Rally auf 55 trifft Widerstand am früheren Congestion-Sims.
+- Ein erneuter Fall auf 50 vom Zögern unter 55 hebt die Erwartung eines frühen Anstiegs auf 64 auf, weil die Vorbereitung nicht abgeschlossen ist; ein Dip auf 51 würde bereits Schwäche bedeuten.
+- Auf die vorläufige Unterstützung folgen beharrliche Rallys und Reaktionen in einer sich verlängernden Stauzone von K bis R, und an der Hauptstützlinie arbeitet die Aktie erneut in einen Apex.
+- Die kleinen Abwärtsstöße werden dort von Aufwärtsstößen größerer Intensität und Tragkraft gefolgt als zuvor.
+- Im Oktober kann die Trading Range von U.S. Steel die endgültige Basis eines substantiellen Anstiegs werden oder einen weiteren Abschwung von 21 bis 24 Punkten tragen, während sie sich innerhalb eines Monats auf ein Scharnier etwa bei 66 verengt.
+- Sind Angebot und Nachfrage im Gleichgewicht, steht der Markt still, das heißt, er schwankt in einer engen Spanne.
+- Der Durchschnitt arbeitete einige Zeit zwischen 88 und 95 und verließ die Spanne auf der Oberseite nach einer Basis von sieben 90ern.
+- Die Spanne vom Tief 293 bis zum Hoch 311 schwang auf einen Apex bei etwa 300 zu, und von dort hing ein sehr wichtiger Move davon ab, auf welcher Seite der Ausbruch erfolgte.
+- Die Ausrutscher unter die Juli-August-Zone auf 74 und 72 erscheinen als Shake-outs; in der Spanne um 78 bis 80 wird Absorption angenommen.
+- Das Sprungbrett liegt auch nach einer Trading Range, auf der Bullenseite nach der Konsolidierung eines Anstiegs und auf der Bärenseite nach einem Rückgang, in der weitere Verteilung einen neuen Abwärtssturz vorbereitet.
+- Der Beginn der Sprungbrett-Bewegung liegt am Boden einer Akkumulationsspanne oder in den oberen Niveaus einer Verteilungsspanne, nicht erst am Bruch durch eine alte Linie.
+- Kleines Volumen mit Verengung der Preisbewegung nach einem Anstieg kann eine Rast sein, in der bisherige Gewinne verdaut werden, vor einem weiteren Anstieg.
+- Gibt es kein aktives Interesse und keine laufende oder vorbereitete Kampagne, ist die Position neutral.
+- Volumen erkennt, wann eine Aktie treibt, neutral ist oder in einer langen Trading Range liegt, in der abwechselnde Rallys und Reaktionen einander aufheben.
+- Volumen entscheidet, ob eine Trading Range Absorption, neue Nachfrage für einen weiteren Anstieg, oder erneute Distribution, neues Angebot für einen weiteren Rückgang, darstellt.
+- Figure Charts lassen besonders in einer ausgedehnten Stauzone im Zweifel, solange das Volumen nicht sagt, ob Akkumulation, Distribution, Absorption, Angebot oder eine neutrale Lage vorliegt.
+- Ein Move mit drei Monaten Vorbereitung hat wahrscheinlich ein ehrgeizigeres Ziel als einer mit drei Wochen; eine Akkumulation über ein oder zwei Jahre hat ein stärkeres Fundament als eine über ein oder zwei Monate.
 
 ## Funktionsweise
 
 - In der Range werden Käufer und Verkäufer des anderen Timeframes beide responsive. Nahe der Obergrenze auktioniert der Verkäufer durch das Gleichgewicht abwärts, der Käufer dreht den Preis zurück.
 - Das Langfrist-Profil zeigt die Brackets und die Wanderung der Value klar und macht Änderung früh erkennbar.
+- Der tote Punkt fast in der Mitte der Zone 14-16 und extreme Flaute markieren das Ende eines Kapitels auf der Abwärtsseite.
+- In der sich verbreiternden Handelszone können enge Schwünge, anhaltende Unterstützung am Boden, sehr kleines Volumen, genug Zeit zum Ermüden der schwachen Longs und das Halten der Linie 14 die Vorbereitung eines lohnenden Anstiegs sein.
+- Neutral ist die Lage bei extremer Flaute in einer engen Trading Range oder wenn der Preis in einer Handelszone auf und ab schwingt, ohne einen klar definierten Trend zu entwickeln.
+- Neutral ist sie auch, wenn Preisbewegung und Volumen so widersprüchlich oder ergebnislos sind, dass Zweifel bleibt; wenn eine Rally oder Reaktion nur vorläufig, nicht überzeugend erschöpft scheint; und wenn der Preis in einem Anstieg oder Rückgang zu zögern beginnt und den Trendwechsel nur vorläufig anzeigt.
+- In der Trading Range bedeutet die eigene Aktion einen kleinen Move aufwärts durch die früheren Hochs als Position 1 oder, bei Unfähigkeit zu rallyen, einen kleinen Move abwärts durch die vorherige Unterstützung als Position 3.
+- Entgegen der gewöhnlichen Meinung ist die neutrale Position wichtig, weil das Meiden von Aktien und das Draußenbleiben ebenso entscheidend sind wie Kauf, Verkauf und Einstieg.
 
 ## Voraussetzungen
 
@@ -108,6 +164,25 @@ aktualisiert: 2026-10-30
 - Hätte man Ende August gewusst, dass die Anleihen vier Monate klar abgegrenzte Trading-Range-Schwünge machen, wäre mit einer Range-Strategie viel Geld möglich gewesen; dieses Wissen gibt es vorher nicht.
 - Der Anleihemarkt wurde choppig mit kurzen Schwüngen, als die Änderungsrate sank.
 - Der vierten 15-Minuten-Umkehr im EUR/USD folgten mehrere seitwärts bis abwärts laufende Balken, bevor das höhere 60-Minuten-Momentum bärisch wurde.
+- Die Studie beginnt mit Anaconda in einer kleinen Trading Range, 14 1/4–15 1/8, aus der sie am 16. Juli bei steigendem Volumen brach.
+- Zwischen 14 und 17 lag von November 1933 bis Juli 1934 eine schwere Stauzone, ein Angebotsniveau.
+- Fünf Tage Seitwärtsbewegung vom 26. bis 31. Juli, etwa zwischen 10 und 11, bildeten eine Unterstützungsbasis; seitwärts zwischen 10 und 11 hätte den Abwärtsschritt gebrochen.
+- Später arbeitete der Preis in eine Scharnierlage zwischen der Support Line F-H und der flachen Hochlinie 13 1/2–13 3/8.
+- Electric Power & Light wird fast sieben Monate in der Zone 13-17 gehalten, ohne jüngst unter die Linie 14 zu rutschen, die damit auf einen Count von 13 Punkte gestreckt ist.
+- Um die alte Unterstützung vom April bis Juni bei 14 schwingt der Kurs mehrere Wochen in einer Spanne von zwei Punkten auf im Allgemeinen kleinem Volumen, mit gelegentlichen Rallys an die Oberkante 16.
+- Der Ausbruch aus der langen Zone 14-16 nach oben folgt auf zehn Wochen Vorbereitung.
+- Der Utilities-Durchschnitt steht am Hinge 30-31, nachdem Rallys wiederholt um 33 gestoppt wurden; später stabilisiert er sich nach dem Anstieg von 30 eng zwischen 34 und 36 und ruht drei Monate in 34-35.
+- Die alte Distributionszone der Aktie liegt bei 16 1/2 bis 18.
+- Eine normale Halbweg-Korrektur des letzten Anstiegs von 8 auf 17 ist während der langen Zone noch nicht eingetreten.
+- In den ersten zwei Wochen der aufgezeichneten Bewegung ist die Aktie neutral, weil noch keine klare Anzeige in eine Richtung vorliegt; soweit der begrenzte Hintergrund zeigt, scheint sie in einer kleinen Trading Range zwischen 30 und 34 zu liegen.
+- Nach der Reaktion auf 32 arbeitet sich der Kurs in einen Apex oder toten Punkt bei F.
+- Safeway bildete von Januar bis September 1935 auf dem 1-Punkt-Chart eine lange waagerechte Formation in der Spanne 37 bis 42, die oberflächlich wie eine Basis für einen starken Anstieg aussah.
+- Das Vertikalchart weist sie als ausgedehnte Handelsspanne aus, in der sich kleine Änderungen von Angebot und Nachfrage längere Zeit neutralisierten, bis das Angebot die Oberhand gewann und der Kurs jäh zusammenbrach.
+- Plötzliche Volumenschübe auf gelegentlichen Rallys, mangelnde Stetigkeit der Preisbewegung und das Ausbleiben einer Antwort auf die Marktstärke nach fast acht Monaten warnten davor, long zu gehen.
+- Unter dem Buchstaben A schwingen die fünf Führer zwischen 409 und 419, direkt unter den Tops vom Juli 1933, auf dem Rebound vom Tief des 21. Juli nach der sommerlichen Distributionskampagne.
+- Vom 25. bis 28. August verflacht die Bewegung oder läuft seitwärts. Bei 409 bricht sie die bisherigen Tiefs von 412, der Gegenschlag läuft unter dem Hoch 419 bei 416 bis 418 aus.
+- Innerhalb der Sitzung wird der Index an den Tops der Perioden 1, 3 und 5 dreimal zurückgewiesen, bevor ein späterer Stoß diese Vormittagsgrenze mit zunehmender Aktivität durchsetzt und danach wieder verliert.
+- Ob die August-Spanne in neues Hochgebiet führt oder zur sekundären Distribution unter den Julitops wird, entscheidet das Verhalten von Volumen und Aktivität, nicht die seitliche Form allein.
 
 ## Unterschiedliche Quellenpositionen
 

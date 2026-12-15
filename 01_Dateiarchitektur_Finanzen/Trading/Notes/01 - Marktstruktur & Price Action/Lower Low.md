@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Lower Low
@@ -44,6 +44,22 @@ aktualisiert: 2026-12-14
 - Für die Identifikation von Zyklen ist der Abstand zwischen den Tiefs wichtig, nicht ob aufeinanderfolgende Tiefs höher oder tiefer als der Vorgänger liegen.
 - In einem vollkommenen Abwärtstrend fällt jeder Rückgang auf ein tieferes Tief als der vorige Rückgang.
 - Vollkommene Muster aus tieferen Tiefs und tieferen Hochs sind an den Finanzmärkten nicht häufig.
+- Ein neuer Tiefpunkt unter dem vorigen Stützpunkt, hier einen Punkt darunter, bestätigt die bärische Position und legt weiteres Verkaufen auf späteren Rallyes nahe, wenn die Linie noch nicht voll ist.
+- Der Bruch in neues Tiefgebiet bestätigt die vorigen Schwächeanzeichen.
+- Verkürzen sich die Abwärtsstöße, flachen die Böden ab und nimmt die Rate des Rückgangs ab, warnt das bei vergleichsweise hohem Volumen vor einem möglichen kleineren Wendepunkt, auch wenn der Bruch der vorigen zyklischen Tiefs vom Haupttrend her bärisch bleibt.
+- Nur geringer Abwärtsfortschritt am zweiten Tag trotz schwerer Umsätze von 3.300.000 Aktien zeigt Widerstand und mögliches Kaufen substanzieller Interessen.
+- Unterstützung etwa zwei Punkte über dem vorigen Tief, bei Volumen, das auf der Abwärtsseite ausläuft, spricht noch nicht für den sofortigen Bruch. Geht der Preis danach auf erhöhtem Volumen unter die alte Stützlinie, stehen die Chancen auf einen tieferen Markt.
+- Ein Fall auf 58 oder 55 trüge Bethlehem durch die früheren Stützen bei 60 bis 59 auf ein neues Tief.
+- Das Tief bei 46 liegt unter dem vorherigen Tief von 48; es wird als absichtlicher Shake-out gelesen, weil die folgende Erholung deutlich mehr als die Hälfte des Verlusts auslöscht.
+- Stetig sich senkende Böden, 48, dann 46, dann 45, zeigen praktisch keine Unterstützung.
+- U.S. Steel fällt nach der schwachen Erholung auf 115 in neues Tiefgebiet bei 109 und später im Juni auf 84.
+- Nach zwei Rally-Versuchen auf 78 geht der dritte Anlauf durch die alte 75er-Linie bis auf das tiefe volle Niveau 63 Anfang Oktober.
+- Der Rückgang von der 70er-Formation bleibt 1 Punkt hinter der Anzeige und stoppt auf der vollen Zahl bei 64.
+- Im Bereich 73 bis 80 sinken die Böden des Durchschnitts von 75 auf 74 und dann auf 73.
+- Auf die Rally zu 84 folgt ein Einbruch auf ein neues Tief bei 72.
+- Der Rückgang läuft von 293 bis auf wenige Punkte an das kritische Niveau 290 heran.
+- Der erste schlimme Bruch Anfang Oktober bringt den Durchschnitt auf 273, und die Formation der folgenden Erholung bleibt sehr kurz.
+- Die Panik kulminierte bei 165, zwei Punkte neben dem aus der 299er-Linie angezeigten Ziel 167.
 
 ## Funktionsweise
 
@@ -61,6 +77,8 @@ aktualisiert: 2026-12-14
 
 ## Regeln und Kriterien
 
+- Position 4 wegen anhaltenden Fallens verlangt eine Serie tieferer Tiefs zusammen mit tieferen Hochs auf den aufeinanderfolgenden kleinen Moves, auch ohne klare vorherige Distribution.
+- In einer Trading Range zeigt die Unfähigkeit zu rallyen die Wahrscheinlichkeit eines kleinen Moves abwärts durch das vorherige Unterstützungsniveau und damit Position 3.
 
 ## Risiken und Grenzen
 
@@ -68,6 +86,8 @@ aktualisiert: 2026-12-14
 ## Beispiele
 
 - Der Abwärtstrend im Facebook-Chart war durch drei tiefere Tiefs definiert, markiert als 1, 3 und 5.
+- Drei 33er im Figure Chart sagen einen Dip zurück auf 30 voraus.
+- Die letzte Phase des Falls von D ist steil und schafft die Möglichkeit einer überverkauften Lage, wenn der Preis ein früheres Unterstützungsniveau trifft. Bei G wird die Position 3 zum Streichen vorbereitet, aber noch nicht gestrichen; das Volumen ist auf dem Fall eher scharf gestiegen.
 
 ## Unterschiedliche Quellenpositionen
 

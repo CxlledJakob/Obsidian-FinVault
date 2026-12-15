@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Attention Effect
@@ -45,6 +45,11 @@ aktualisiert: 2026-12-14
 - Die Anzeigen auf der Rohstoffseite des Wall Street Journal sprechen den bullischen Appetit der am wenigsten informierten Trader an und empfehlen fast nie den Verkauf, weil Amateure sich für Shorts schwer begeistern lassen.
 - Eine Anzeige für eine Anlage erscheint nie, wenn ihr Preis niedrig ist. Preisen an einem Tag drei oder mehr Anzeigen Gold oder Silber an, ist es Zeit, technische Indikatoren auf Short-Signale zu prüfen.
 - Pump-and-Dump-Betreiber warten auf einen Aufwärtstrend, um ihre Opfer zu ködern. Taucht eine überdurchschnittliche Zahl von Werbebotschaften im Spam-Filter auf, ist das Top nicht weit.
+- Will ein Operator Kauf vom Publikum anziehen, wirbt er für seine Aktie auf dem Tape durch viele Transaktionen, große Aktivität und Handel in einer großen Zahl von Aktien. Das schafft einen breiten Markt und ermöglicht, eine große Linie abzuladen.
+- Die Distribution verlangt viel Publicity, damit die Aufmerksamkeit des Publikums auf die Aktie gelenkt wird.
+- Der Anstieg setzt eine ganze Ernte von Gerüchten in Gang. Broker, die den Bankiers oder der Unternehmensleitung nahestehen, versuchen herauszufinden, was die Aktie so stark macht. Insider deuten vage an, dass etwas Gutes komme. Ohne zu wissen, was die erwartete günstige Nachricht ist, setzen die Broker ihre Kunden hinein. Während des Anstiegs wird eine beträchtliche öffentliche Außenfolge gewonnen, und der Markt der Aktie verbreitert sich.
+- Eine Aktie verkauft oft am Tag, an dem eine Stockdividende oder eine sehr bullische Nachricht im Druck erscheint, zum höchsten Preis seit vielen Monaten. Das ist kein Zufall. Die ganze Bewegung ist hergestellt, damit die inneren Interessen Geld machen, und das geht nur, indem das Publikum genarrt wird oder sich selbst narrt.
+- Kennt der Operator eine günstige Ankündigung, die in dreißig oder sechzig Tagen erscheint, wird die Operation so terminiert, dass der Anstieg ungefähr dann kulminiert.
 
 ## Funktionsweise
 

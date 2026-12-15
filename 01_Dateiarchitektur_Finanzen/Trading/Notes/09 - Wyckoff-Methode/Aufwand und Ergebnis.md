@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-15
 ---
 
 # Aufwand und Ergebnis
@@ -71,6 +71,78 @@ aktualisiert: 2026-10-30
 - Eine Box mit gutem Volumen und solider Preisänderung ist das normale Verhältnis. Eine Box mit extremem Volumen und extremer Spanne zeigt Aufwand und Ergebnis ebenfalls im Einklang.
 - Eine Power-Box ist hohes Volumen und weiter Preis, in der Volume Price Analysis überdurchschnittliches Volumen und eine weite Kerze am Ausbruch aus der Stauung.
 - Ultrahohes Volumen ohne passende Preisreaktion ist Schwäche. Die großen Akteure beginnen zu kämpfen.
+- Aus Volumen und Preisbewegung kommt die größte Hilfe, die Richtung kommender Bewegungen zu bestimmen.
+- Dieselbe Hilfe entscheidet, wann man kauft oder verkauft und wann man long oder short geht.
+- Sie zeigt, wann eine Aktie auf dem Sprungbrett steht.
+- Sie zeigt, wann eine Bewegung kulminiert.
+- Außergewöhnlich großes Volumen auf dem Vertical Chart zeigt die Vollendung einer Bewegung an. Der Figure Chart zeigt diese Anzeige nicht.
+- Schrumpfendes Volumen an der Spitze einer Schwingung zeigt unter bestimmten Bedingungen nachlassende Nachfrage.
+- Schrumpfendes Volumen am Boden eines Rückgangs zeigt unter bestimmten Bedingungen nachlassenden Druck.
+- Fortschritt im Verhältnis zur Ausweitung des Volumens bestätigt die Bewegung. Fehlt bei außergewöhnlich großem Volumen jeder materielle weitere Gewinn, ist das wie üblich ein Hinweis auf Distribution und einen Rücksetzer.
+- Bleibt das Volumen der Erholung hinter dem Standard des vorigen Anstiegs zurück, ist der Rebound rein technisch, und die Kaufkraft ist erschöpft.
+- Ein kleinerer Kursgewinn bei leicht fallendem Volumen nach steilem Anstieg zeigt nachlassende Kaufkraft. Ein Schluss unter dem Vortag heißt, dass das Angebot des Tages größer war als die Nachfrage und die Käufer den Preisen nicht folgen wollen.
+- Verengung in Flaute an der Spitze einer Rallye von 17 Punkten bei nur 540.000 Aktien, am zweistündigen Samstag auf etwa 1.000.000 umgerechnet, ist bärisch.
+- Nur geringer Abwärtsfortschritt bei schweren Umsätzen von 3.300.000 Aktien zeigt Widerstand und mögliches Kaufen substanzieller Interessen.
+- Volumen, das beim Erreichen der alten Angebotslinie nicht an die vorigen Rallytage heranreicht, bestätigt die nachlassende Kraft der Bullenseite.
+- Enge Schwankungen, Schwere und Flaute entstehen, wenn der Markt mit Angeboten gesättigt ist.
+- Weiterer Spread von Hoch zu Tief, Schluss nahe am Tief und steigendes Volumen zeigen eine leichte Zunahme des Drucks. Steigt das Volumen auf der Abwärtsseite nicht und läuft es gegenüber der Rallye aus, ist der Druck leicht.
+- Eine schwere Volumenzunahme, hier auf 4.500.000 Aktien, bei einer Erholung von etwa 11 Punkten, der aggressivsten seit Beginn des langen Rückgangs, betont den Wechsel. Danach muss gedeckt werden, wenn man das Tape an diesem Tag nicht gesehen hat.
+- Verengt sich der Markt und fällt das Volumen auf 800.000 Aktien, ist das das Zeichen einer Reaktion.
+- Ein Rücklauf zu den Stützpunkten auf vergleichsweise leichtem Volumen und danach kein Follow-through bei fallendem Volumen und unverändertem Schluss zeigen, dass keine weitere Liquidation drückt.
+- Keine Volumenzunahme auf den Rallyversuchen, nachdem die Seitwärtsbewegung den steilen Anstiegswinkel gebrochen hat, ist bärisch. Die Kaufkraft ist erschöpft, oder die Käufer folgen den Preisen nicht.
+- Klimaktisches Volumen auf einem nur kleinen weiteren Upthrust zeigt, dass der Aufwand an diesem Punkt das Angebot die Nachfrage überwinden lässt.
+- Eine Reaktion auf leicht abnehmendem Volumen würde einen weiteren Rallyversuch nahelegen, wenn die um die Tiefs gespeicherte Nachfrage nicht erschöpft ist. Materialisiert sich dieser Versuch nicht und fällt der Markt scharf durch das vorige Tief, war die Nachfragekraft verbraucht.
+- Schrumpfendes Volumen auf der schwachen Rally von 32 auf 33 3/8, nachdem die Aktie einen toten Punkt erreicht hat, bereitet nach bisheriger Erfahrung einen unmittelbar folgenden scharfen Move vor, der wahrscheinlich abwärts geht.
+- Steigt das Volumen, während sich die Aktie vom Sprungbrett bei 30 erholt, ist das die letzte Bestätigung der bullischen Position.
+- Sehr großes Volumen, sobald die Aktie 60 berührt, mit Dip, erneuter Rally auf 60 und starkem Umschichten, zeigt, dass der Operator aussteigt und die Mark-up-Periode beendet hat.
+- Schweres Volumen hält vier Tage an, ohne den Preis voranzubringen; danach folgt eine schnelle Reaktion auf 56.
+- Die Rally zurück auf 61 geht mit einem weiteren Volumenpeak einher; danach verengt sich die Spanne, die Aktie zögert, und das Volumen schrumpft an der Spitze der Rally, was insgesamt bärisch ist.
+- Der folgende Dip auf 58 ist etwas schneller als der erste, und das Volumen ist sehr schwer, weil der Operator die Käufer auf den Reaktionen mit dem Rest seines Bestands füllt.
+- Relativ leichtes Volumen auf der Ausbuchtung nach 60 bringt die Aktie in einen toten Punkt etwa in der Mitte der Spanne 58 bis 61.
+- Volumen, das auf der Abwärtsseite zunimmt, zusammen mit tieferen Rally-Hochs, zeigt zunehmenden Druck.
+- Häufige Hypodermics scheinen nötig, um die Preise auf dem Verteilungsniveau zu halten; lässt ihre Wirkung nach, folgen ebenso heftige Rückfälle.
+- Die Aufwärtsstöße im Durchschnitt 1929 kamen weitgehend durch rotierende Nachfrage von einer schnell laufenden, hochpreisigen Aktie zur nächsten, während der Hauptteil der Aktien träge reagierte.
+- Volumen verhält sich zu den Preisbewegungen von Aktien wie Benzin zum Automobil: mehr Gas gibt mehr Schwung, und nach erheblichem Schwung rollt der Wagen beim Auskuppeln weit, während ein kurzes Antippen ihn nicht weit rollen lässt.
+- Nimmt das Volumen nur vorübergehend zu, hat die Preisbewegung wenig Gas bekommen und stirbt wahrscheinlich schnell, weil sie keinen Schwung aufgebaut hat.
+- Weitet sich das Volumen aus und wächst es stetig weiter, beteiligt sich das Publikum, die Bewegung bekommt mehr Gas und baut Schwung auf; sie setzt sich fort und kehrt nicht so schnell oder leicht um wie bei kleinen, vorübergehenden oder isolierten Volumenzunahmen.
+- Der Schwung wird durch Bremsen geprüft, ausgedrückt im Abflachen der Bewegung: kein wesentlicher weiterer Fortschritt, während das Volumen noch relativ groß ist.
+- Das Tagesvolumen gibt einen guten Hinweis auf das Ausmaß der Publikumsbeteiligung und auf den wahrscheinlichen Schwung der Bewegung.
+- Feste Regeln für steigendes oder fallendes Volumen taugen nicht; willkürliche Regeln wären wegen zu vieler Ausnahmen eher täuschend als verlässlich.
+- Die Börsentechnik ist keine exakte Wissenschaft; Preise machen die Köpfe der Menschen, und Schlüsse entstehen aus den psychologischen Reaktionen aller Käufer und Verkäufer.
+- Die Wechselbeziehung von Preisbewegung und Volumen beurteilt, wann ein Move beginnt und wann er kulminiert.
+- Volumen kann die Anzeigen der Preisbewegung bestätigen, abwandeln oder ihnen widersprechen.
+- Die Rally am 28. Juli war träge, gezeigt durch sehr kleines Volumen und kleine Spanne, und ließ eine Reaktion erwarten.
+- Die Rally vom 31. Juli bis 3. August war in der zurückgelegten Strecke im Verhältnis zum Juli-Rückgang schwach und zog keine Volumenzunahme an.
+- Am 6. August kam der kräftige Rebound mit Schluss am Tageshoch und einer leichten Volumenzunahme auf der Rally zusammen und zeigte technische Stärke.
+- Am 9. August kamen plötzliches Hochtreiben des Preises und abrupte Volumenzunahme zusammen und wirkten bärisch.
+- Am 10. und 11. August begleitete promptes Volumenschrumpfen eine Verengung der Preisbewegung und sagte, dass die Aktie wahrscheinlich weiter zu rallyen versucht.
+- Am 13. August kamen eine verkürzte Aufwärtsstoßweite und ein weiterer ausgeprägter Volumenschub zusammen und zeigten bärisches Verhalten.
+- Vom 14. bis 18. August lief sehr kleines Volumen aus, während der Preis zurückfiel, und sagte einen neuen Rallyversuch voraus.
+- Nach dem 22. August schrumpfte das Volumen weiter: die Kaufkraft ist erschöpft, und es fehlt der Schwung, den Widerstand um 13 1/2 zu überwinden.
+- Seit dem Volumenschub vom 9. August machte der Preis fast keinen Fortschritt, und bis zum 25. August zeigte deutliches Schrumpfen um das Rallyhoch, dass die frühere Nachfrage erloschen war.
+- Am 6. und 7. Dezember steht der Preisgewinn nicht im Verhältnis zur Volumenausweitung, eine bärische Anzeige, stark bestätigt, als der 8. Dezember die Ausbuchtung des Spitzenvolumens vom 7. auslöscht.
+- Am 25. April zeigt die Preisbewegung eine deutliche Zunahme der Spanne von Hoch zu Tief, fast 2 Punkte, und verzeichnet damit im Vergleich zur früheren Leistung einen Gewinn im Verhältnis zur Volumenausweitung; das ist keine Kulmination.
+- Am 17. Mai bleibt das Volumen vergleichsweise hoch, aber der gesamte Preisgewinn liegt unter 1 Punkt und der Nettogewinn nur bei 1/8 Punkt, gegenüber fast 2 Punkten am Vortag: der Anstieg verliert den Schwung, das Angebot überwindet die Nachfrage.
+- Sechs Tage um das Niveau 17–18 ohne wesentlichen Fortschritt auf relativ großem Volumen zeigen, dass nachlassende Nachfrage und zunehmendes Angebot eine Seitwärtsbewegung erzeugen.
+- Drei höhere Böden, Hochs und Schlüsse bringen den Preis nur um einen kleinen Bruchteil in neues Hoch, und das Volumen reicht nicht mehr an den früheren Maßstab heran: die Nachfrage ist ziemlich erschöpft.
+- Die Kraft des Anstiegs vom 18. bis 23. März widerspricht der ersten Neigung, die Rally auf kleinem Volumen als bärisch zu lesen; neu betrachtet steigt die Aktie, weil Angebote knapp geworden sind.
+- Der Schluss, der Samstagsstoß sei ein Buying Climax, beruht darauf, dass das Volumen auf der Basis des Zweistundenumsatzes bei einer vollen Fünfstundensitzung ungefähr doppelt so groß gewesen wäre.
+- Vom 10. bis 13. Juli bereiten kürzer werdende Aufwärtsstöße und ein leichter Volumenrückgang auf wahrscheinliches Zögern vor, wenn der Preis zum Juni-Rallyhoch um 16 zurückkehrt.
+- Hält man den schnellen Lauf vom 9. Juli mit Schluss am Hoch und zunehmendem Volumen für einen Buying Climax, zeigt Warten von ein oder zwei Tagen, dass der erste Eindruck falsch war, weil der Preis sofort weiter stieg.
+- Die kleine Spanne von Hoch zu Tief auf dem abnormalen Volumen des 9. Juni zeigt fehlenden Auftrieb, heftiges Umschichten ohne verhältnismäßigen Fortschritt, also eine schaumige Ausbeulung statt den Beginn eines legitimen Anstiegs.
+- Ist die Preisspanne auf dem Anstieg deutlich weiter als bei früheren Aufwärtsstößen, steht der Fortschritt im Verhältnis zur Volumenzunahme; dann startet das Markup, und der Stoß ist kein Buying Climax.
+- Bis zum 3. August sagen verengte Spanne und schrumpfendes Volumen, dass die Aktie für eine weitere Aufwärtsbewegung bereit ist.
+- Nach den aufeinanderfolgenden neuen Aufwärtsstößen verengen sich Preisspanne und Volumen prompt. Diese Ruhephasen ersetzen korrektive Reaktionen: die Aktie verdaut die Gewinne und hält die enge Spanne.
+- Steigt das Volumen abrupt auf mehr als das Dreifache der vorigen Sitzung und verkürzt sich die Spanne am Widerstand 16, muss der Anstieg ohne weiteren Verzug weiterlaufen, sonst gipfelt die Rally als Strohfeuer.
+- Weniger als das halbe Tagesvolumen des vorigen Anstiegs auf der Rally vom 30. Dezember auf 25 1/2 wird, neben anderen vorläufig bärischen Symptomen, als mögliche Erschöpfung der Nachfrage gelesen.
+- Kein wesentlicher Fortschritt auf fast demselben Volumen am Tag nach dem abrupten Volumenschub vom 7. Januar überführt den Verdacht abgeschlossener Distribution.
+- Sieben Tage relativ großes Volumen bei fast ebenen Schlüssen und ohne wesentlichen Fortschritt in 24 1/2 bis 26 5/8 zeigen, dass die Aktie ihren Schritt verloren hat und 30 nicht schaffen kann.
+- Am 10. März ist das Volumen noch sehr schwer, die Spanne verengt sich, der Upthrust ist kurz und der Schluss liegt am Tief.
+- Nach steilem Anstieg, der das Ziel des 3-Punkt-Charts erreicht hat, heben übermäßig großes Volumen, die sofortige Umkehr auf schwerem Volumen und das Ausbleiben weiteren Fortschritts im Verhältnis zu diesem Volumen die bullische Lage auf.
+- Eine Verkürzung des Aufwärtsstoßes liegt vor, wenn der Kurs nur um ein Achtel über den Vortag steigt, die Spanne enger wird und das Volumen gegen die vorherigen Sitzungen relativ hoch ist.
+- Leichter Anstieg heißt weitere Spanne zwischen Hoch und Tief auf vergleichsweise kleinem Volumen.
+- Ein Volumenschub nahe der vollendeten halben Erholung warnt, mit einem neuerlichen Wechsel zu rechnen.
+- Klimaktisches Volumen auf dem scheinbaren Top der Rally, zusammen mit erreichtem Figure-Chart-Ziel, Lauf in den Widerstand 34 bis 35 und Schluss nahe dem Tief, beendet den Anlauf.
 
 ## Funktionsweise
 
@@ -102,6 +174,27 @@ aktualisiert: 2026-10-30
 - Der Rücktest der gebrochenen Decke soll niedriges oder fallendes Volumen haben. Danach wird ein steigender Markt mit steigendem Volumen erwartet.
 - Fallende Märkte sollen ebenfalls steigendes Volumen zeigen. Ein Abwärtsbruch ohne diesen Aufwand ist nicht echt.
 - Steigt der Markt, das Volumen bleibt aber durchschnittlich oder darunter, fehlt Energie. Käufer und Verkäufer nehmen an der Bewegung nicht teil, und der Trend entwickelt sich nicht.
+- Kleines Volumen, also wenig Aktivität, zeigt, dass Trader und Publikum die Aktie vernachlässigen.
+- Kleines Volumen am Boden eines beträchtlichen Rückgangs, einer Reaktion oder eines kleinen Dips zeigt gewöhnlich fehlenden Druck und versiegenden Verkauf.
+- Kleines Volumen an der Spitze eines Anstiegs, einer Rally oder einer kleinen Erholung ist häufig bärisch, weil die Nachfrage gefüllt ist oder versiegt und das Angebot sie wahrscheinlich überwindet.
+- Eine Ausnahme ist kleines Volumen mit Verengung auf kleine Preisbewegung nach einem Anstieg: die Aktie kann rasten und die bisherigen Gewinne verdauen, statt zu reagieren, vor einem weiteren Anstieg.
+- Volumenanzeigen sind stets anhand der Aktion zu beurteilen, die dem betreffenden Abschnitt vorausgeht.
+- Wollen Insider kaufen, nehmen sie das Angebotene, ohne dafür zu bieten, nie alles, und lassen immer etwas auf der Angebotsseite; werden 500 Aktien angeboten, nehmen sie 200 oder 300, bis ein substantieller Teil der Linie beisammen ist.
+- Zuerst werden Preisbewegung, verstrichene Zeit und vergleichende Hebekraft oder Druck beurteilt. Volumen und Intensität der Aktion kommen erst danach.
+- Die Aufwärtswelle A bis B bringt 3 Punkte in 20 Minuten, die Abwärtswelle B bis C nur 2 Punkte in 15 Minuten: die Kaufkraft ist größer und anhaltender als die Verkaufskraft.
+- C bis D dauert 45 Minuten und hebt die Summe der fünf Führer auf 385, also 4 Punkte gegen 3 Punkte und 20 Minuten der ersten Welle: die Kaufkraft nimmt zu.
+- D bis E dauert 20 Minuten und beträgt nur 1 1/2 Punkte gegen zuvor 2 Punkte und bestätigt die Stärke.
+- E bis F dauert 40 Minuten und hebt 4 1/2 Punkte. F bis G dauert 30 Minuten und beträgt 2 Punkte, gegen zuvor 20 Minuten und 1 1/2 Punkte; Zeit und Strecke nehmen leicht zu und warnen vor einem Wechsel.
+- G bis H bringt nur 1 1/2 Punkte und stirbt in 10 Minuten, etwa einem Viertel der vorherigen 40 Minuten. Die Kaufkraft hat sich auf der vorherigen Welle erschöpft, der Kurs hebt nicht mehr, keine Gefolgschaft kommt nach.
+- H bis J dauert 50 Minuten, 20 Minuten länger als der vorherige Fall, und beträgt 3 1/2 Punkte gegen 2. J bis K dauert nur 10 Minuten und beträgt nur 1 Punkt gegen 1 1/2, die kürzeste Rally bis dahin.
+- K bis L dauert 20 Minuten und trägt die Summe um 4 Punkte nach unten. L bis M ist eine Rally von 15 Minuten, die dann erstirbt. M bis N fällt in 20 Minuten um weitere 6 Punkte. Das Tief N endet um 14:55 Uhr bei 377.
+- Dieselbe Abwägung von Preisweg, Dauer und Hebekraft oder Druck gilt für die größeren Wellen, aus denen der kleine, der mittlere und der große Trend bestehen.
+- Steigt die Aktivität bei steigendem Kurs oder fällt die Aktivität bei fallendem Kurs, ist das gewöhnlich bullisch. Ist die Zunahme der Aktivität ungewöhnlich groß, kann sie auf einer Aufwärts- oder Abwärtswelle den Höhepunkt der Bewegung anzeigen.
+- Steigt die Aktivität bei fallendem Kurs oder fällt die Aktivität bei steigendem Kurs, ist das gewöhnlich bärisch.
+- Nimmt das Volumen bei steigendem Kurs zu oder bei fallendem Kurs ab, ist der Schluss gewöhnlich bullisch. Ist die Zunahme ungewöhnlich groß, kann sie den Höhepunkt gerade dieser Bewegung anzeigen.
+- Nimmt das Volumen auf den Abwärtswellen zu und auf den Aufwärtswellen ab, ist das gewöhnlich bärisch. Ein abnormer Volumenschub kann das Herannahen oder den tatsächlichen Höhepunkt der Bewegung anzeigen.
+- Nimmt die Aktivität zu, laufen die gepunkteten Linien auseinander, wie in Periode 9. Nimmt sie ab, rücken sie zusammen, wie in Periode 6. Parallele Linien, Periode 7 gegen Periode 6, bedeuten unverändertes Tempo.
+- Der waagerechte Abstand der senkrechten Aktivitätsstriche ist die Dauer jeder Kauf- und Verkaufswelle und entspricht der Zeitspalte der Tabelle.
 
 ## Risiken und Grenzen
 
@@ -115,6 +208,27 @@ aktualisiert: 2026-10-30
 - Im Kaffee-Future war der neunte Volumenbalken ultrahoch, die Preisreaktion aber schwächer, als die vorherigen Kerzen erwarten ließen.
 - Im ES hatte die Falle nach oben eine ähnliche Spanne wie die Aufwärtskerze vom Vorabend, aber deutlich weniger Volumen.
 - Eine Aufwärtskerze mit sehr hohem Volumen, die nirgendwohin läuft, zeigt Verkauf in den Markt hinein.
+- Am 11. Februar liegt das Hoch nur 1 Punkt über dem Vortag und der Schluss nur einen kleinen Bruchteil höher, bei großem Volumen. Großes Angebot überwindet die Nachfrage.
+- Am 10. und 11. Februar steigt das Volumen auf 4.000.000 Aktien und mehr, gegen zuvor 1.000.000 oder 2.000.000 am Tag über dreizehn Tage, ohne wesentlichen weiteren Kursgewinn am hohen Volumen des 11.
+- Vom 3. bis zum 7. Januar verkürzen sich die Aufwärtsstöße. Der Weg von 150 auf 155 ist harte Arbeit, und die Käufer folgen den Preisen nach oben nur zögernd.
+- Am Tag des Hochs von 156 1/2 springt das Volumen abrupt gegenüber den vorherigen Sitzungen, der Preis läuft auf ein neues Hoch und schließt nahe dem Tagestief und unter dem Schluss der vorigen Sitzung.
+- Der Durchschnitt gewinnt am 9. und 10. Februar 9 Punkte in zwei Sitzungen, bei Volumen von 4.000.000 und mehr. Die Geschwindigkeit des Anstiegs nimmt zu.
+- Vier Tage mit höheren Hochs, höheren Tiefs und höheren Schlüssen bei allmählich steigendem Volumen sind bullisches Verhalten.
+- Vom 6. bis zum 10. Januar liegen die Schlüsse in einer Spanne von etwa einem Punkt. Als Netto von vier Tagen nach dem 6. gibt es keinen Fortschritt nach oben, und das Tagesvolumen flacht ab, was nachlassende Nachfrage an der Spitze der Schwingung zum 8. Januar bedeuten kann.
+- Baut sich das Volumen auf einem Anstieg ziemlich stetig auf, ist ein weiterer Anstieg zu erwarten; im Rückgang kündigt zunehmendes Volumen oder das Ausbleiben eines deutlichen Volumenrückgangs gewöhnlich tiefere Preise an.
+- Liegt das Tagesvolumen des Gesamtmarkts um 700.000 bis 500.000 Aktien oder weniger, ist die Publikumsbeteiligung gering und der Handel weitgehend professionell.
+- Ein plötzlicher Anstieg an einem Tag auf 1.000.000 oder 1.250.000 Aktien markiert, weil er vorübergehend ist, mit hoher Wahrscheinlichkeit einen vorübergehenden oder einen wichtigeren Wendepunkt.
+- Baut sich das Volumen stetig von 1.000.000 über 1.500.000 auf etwa 2.000.000 auf, kommt das Publikum herein, und die laufende Bewegung trägt wahrscheinlich längere Zeit, bis ihr angesammelter Schwung durch Abflachen gebremst wird.
+- Der Umsatz vom 1. bis 9. Juli ist für Electric Power & Light mit 22.000 bis 33.000 Aktien am Tag relativ leicht gegen 40.000 bis 90.000 auf dem Anstieg Januar bis Februar und gegen etwa 92.000, 74.000, 73.000 und 71.000 an den vier Sitzungen 12., 13., 14. und 16. März.
+- Der dreitägige Buying Climax ab dem 20. August bremst den Anstieg; die Reaktion bis zum 31. August geht mit promptem Volumenschwund einher und flacht bei den Mai-Hochs zwischen 17 und 18 ab.
+- Am 29. Oktober beträgt die Spanne 1 1/8 Punkte bei einem auf etwa 10.000 Aktien steigenden Volumen; der Kurs hebt sich auf diesem vergleichsweise leichten Volumen eher leicht.
+- Ab dem 16. Dezember wird die Aktivität fieberhaft: schweres Volumen, sich weitende Tagesspanne und die Neigung, mit tieferen Reaktionen als zuvor zu verflachen.
+- Der Wechsel von Flaute zu Aktivität ist bedeutsam: das Volumen ist über die letzte Woche konsistenter groß als in fast drei Monaten, und die Kursbewegungen zeigen häufiger und weiter Tagesspannen, trotz täglich unregelmäßigem Umsatz.
+- Am 8. März steigt das Volumen auf dem Anstieg nach 24 5/8 deutlich, am 9. März bei leicht verlängertem Gewinn und Schluss nahe dem Hoch weiter, bis es ungewöhnlich große Ausmaße und einen senkrechten Winkel erreicht.
+- Am 12. März fällt der Kurs auf 22 7/8 auf kleinem Volumen und schließt die Erholung nahe dem Hoch; die nächsten drei Tage verengen sich auf kleine Spanne und kleines Volumen und bestätigen fehlenden Abwärts-Follow-through.
+- Am 28. August fehlt der Fortschritt auf relativ schwerem Volumen, und in den Perioden 5 bis 9 nimmt die Aktivität auf den Aufwärtswellen nicht zu. Am Top werden 2.120.000 Aktien umgesetzt gegen 3.500.000 am Vortag.
+- Am 29. August verlieren die Führer in Periode 3 bei noch sehr hohem Volumen und sehr hoher Aktivität sofort den ganzen Gewinn der ersten Ausbeulung. Das ist der Höhepunkt dieses Anstiegs.
+- Zieht sich die Aktivität auf der Erholung sofort zusammen, sind die Käufer voll beladen. Am 29. August war das zwischen 11 und 12 Uhr das zweite Mal und auf der letzten Rally das dritte Mal, dass in dieser Zone keine Nachfrage guter Qualität ankam.
 
 ## Unterschiedliche Quellenpositionen
 

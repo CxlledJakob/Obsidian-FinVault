@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-15
 ---
 
 # Distributionsphase
@@ -50,6 +50,10 @@ aktualisiert: 2026-10-30
 - Die Zielzone nach dem Anstieg wird als schwach oder erschöpft beschrieben, weil die Insider solche Stauzonen vor der Kampagne als natürliche Verteilungspunkte anvisieren.
 - Auf den Rückläufern eines Preiswasserfalls verkaufen die Insider Inventar zurück, das sie von panischen Verkäufern aufgenommen haben. Sie kaufen ungern irgendwo außer zum Großhandelsziel.
 - Das Volumen dieser Rückläufer ist überdurchschnittlich oder hoch und zeigt weitere Schwäche.
+- Die Phase wird so terminiert, dass der Anstieg ungefähr mit einer günstigen Ankündigung kulminiert, die der Operator dreißig oder sechzig Tage im Voraus kennt. Am Tag der Nachricht macht die Aktie oft den höchsten Preis seit vielen Monaten. Die Bewegung ist hergestellt.
+- In den letzten fünf Sessions vor der Ankündigung wird der Preis mit zunehmender Geschwindigkeit markiert und am Ankündigungstag am Höchstpunkt der ganzen Kampagne geschlossen, mit großer Aktivität und großem Volumen.
+- Publicity, Gerüchte und vage Andeutungen der Insider, dass etwas Gutes komme, ziehen Brokerkunden und eine öffentliche Außenfolge an und verbreitern den Markt, damit eine große Linie abgeladen werden kann.
+- Der breite Markt entsteht durch viele Transaktionen, große Aktivität und Handel in einer großen Zahl von Aktien. Im kleinen Maßstab entsprechen dem die Buying Climaxes.
 
 ## Voraussetzungen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Angebot und Nachfrage
@@ -169,6 +169,150 @@ aktualisiert: 2026-12-14
 - Die Preisdecke hängt von den Substitutionskosten ab. Wird Sojaschrot als Futtermittel zu teuer, wechselt die Nachfrage zu Fischmehl. Wird Zucker zu teuer, wechselt sie zu Maissüßstoffen.
 - Bei Futures ist der Umfang der Long- und Short-Positionen immer gleich, weil jemand den Kontrakt auf künftige Lieferung verkaufen muss, den ein anderer kauft.
 - Normalerweise sind die nahen Liefermonate billiger als die fernen, ein Contango, wegen der Cost of Carry aus Finanzierung, Lagerung und Versicherung. Wird das Angebot knapp oder die Nachfrage stärker, schrumpft die Prämie der fernen Monate, bis der Markt invertiert und die Frontmonate teurer sind.
+- Das Gesetz von Angebot und Nachfrage regiert alle Preisänderungen und wirkt auf allen Märkten der Welt, bei Aktien ebenso wie bei Weizen, Mais, Baumwolle, Zucker und jeder anderen Ware, auch bei Immobilien und Arbeit.
+- Eine Aktie fällt logisch, wenn das Angebot die Zahl der gebotenen Stücke übersteigt.
+- Eine Aktie steigt logisch, wenn die gebotene Menge größer ist als das Angebot.
+- Die Menge der Aktien, die in jeder folgenden Transaktion den Besitzer wechselt, ist von großer Bedeutung.
+- Wer die momentanen Käufer und Verkäufer liest, misst ihre Eile oder Angst zu kaufen oder zu verkaufen und die Kraft der Kauf- oder Verkaufsmacht an der Stückzahl.
+- Der Zweck hinter der Aktion kann sein, zu kaufen ohne den Preis zu heben, den Preis hochzutreiben, ihn herunterzumarkieren oder fremdes Kaufen oder Verkaufen zu entmutigen.
+- Der beste Indikator des künftigen Kurses ist das Verhältnis von Angebot zu Nachfrage.
+- Kommende Ereignisse werfen auf dem Tape ihren Schatten voraus, weil große Interessen dort einen Anstieg oder Fall durch Käufe oder Verkäufe vorwegnehmen.
+- Der Manipulator, der Preise heben oder drücken will, legt seine Absicht auf dieselbe Weise auf dem Tape offen.
+- Preise zeigen Stärke, wenn die Käufer überwiegen.
+- Preise zeigen Schwäche, wenn das Angebot die Käufer überwältigt.
+- Angebot und Nachfrage lassen sich am Tape des Tickers studieren und noch besser an den Charts.
+- Jede Transaktion, nur einmal aufgezeichnet, ist ein Zusammentreffen der Vorstellungen eines Käufers und eines Verkäufers an einem Posten auf dem Parkett, auch wenn der Käufer im fernen Westen und der Verkäufer in Europa sitzt.
+- Der Leser muss die bedeutsamen Transaktionen herausfinden, nämlich die, die einen Zweck anzeigen, weil jemand oder eine Gruppe etwas durchzusetzen versucht.
+- Aus der Preisbewegung allein lassen sich Angebot und Nachfrage, die Punkte von Widerstand und Unterstützung und der Trend beurteilen.
+- Das Volumen, die Zahl der gehandelten Stücke, zeigt die Intensität des Handels und die Qualität von Kauf und Verkauf und ist eine weitere wesentliche Hilfe bei dieser Beurteilung.
+- Figure Charts sind von großem Wert, um das wahrscheinliche Ausmaß von Angebot und Nachfrage und die Punkte von Widerstand und Unterstützung zu schätzen.
+- Es gibt Zeiten, in denen die Figure Charts unverändert bleiben, während die Vertical Charts anhaltendes Angebot oder anhaltende Nachfrage innerhalb einer kleinen Spanne zeigen.
+- Schrumpfendes Volumen zeigt unter bestimmten Bedingungen an der Spitze einer Schwingung nachlassende Nachfrage und am Boden eines Rückgangs nachlassenden Druck. Diese Anzeige steht auf dem Vertical Chart und nicht auf dem Figure Chart.
+- Jede bedeutsame Änderung von Angebot oder Nachfrage ist auf dem Tape registriert. Der Markt selbst sagt alles, was man über seine wahrscheinliche künftige Aktion wissen muss.
+- Dauer, Geschwindigkeit und Ausmaß der Auf- und Abwärtswellen, miteinander verglichen, zeigen die relative Stärke von Bullen und Bären im Fortgang der Preisbewegung.
+- Jede Auf- oder Abwärtsschwingung, ob viele Punkte, wenige Punkte oder Brüche, besteht aus zahlreichen Kauf- und Verkaufswellen. Eine Welle läuft so lange, wie sie Gefolgschaft anzieht, und endet, wenn diese Gefolgschaft vorerst erschöpft ist. Dann setzt eine Gegenwelle ein, die mehr Gefolgschaft anziehen kann als die vorige.
+- Der Markt steigt und fällt nicht wie das Wasser in einem Tank, der gefüllt oder geleert wird. Er bewegt sich in einer Folge von Schüben, ähnlich einer Flut, deren Wellen nacheinander höher oder tiefer liegen als die vorigen.
+- Im Selling Climax dieses Kurses müssen Angebot und Nachfrage beide scharf zunehmen. Das Angebot ist dann von schlechter, die Nachfrage von guter Qualität, und ist die Kraft des Angebots erschöpft, folgt eine technische Rally.
+- Im Buying Climax dieses Kurses wird eine Nachfrage schlechter Qualität prompt von der überlegenen Kraft eines Angebots guter Qualität überwältigt.
+- Qualität und Dringlichkeit von Angebot und Nachfrage liest man, indem man das Volumen mit Aktivität und Zeit vergleicht. Der Charakter ist dringend, gemächlich, zaghaft oder aggressiv.
+- Halten die Preise bei einer sekundären Reaktion um die Climax-Tiefs oder darüber, während das Volumen spürbar schrumpft, ist die Liquidation abgeschlossen und Unterstützung kommt wieder in den Markt. Das Verhalten auf diesen sekundären Reaktionen zeigt gewöhnlich den nächsten wichtigen Move.
+- Kommt die Kaufunterstützung auf der nächsten Abwärtsschwingung um 135 1/2 oder höher herein, beginnt die Nachfrage das Angebot zu überwinden.
+- Bricht der Preis durch den Wendepunkt von 135 1/2 vom 17. Dezember, war die Liquidation nicht abgeschlossen, und die Unterstützung, die den Markt am 17. gedreht hat, ist zurückgezogen.
+- Niedrigeres Volumen auf der Reaktion vom Hoch des 18. Dezember, verglichen mit dem Volumen des Rückgangs Mitte Dezember, bestätigt, dass der Verkaufsdruck die Kraft verliert und die Kaufkraft ihn überwindet.
+- Die kleinen Wellen jeder Sitzung entstehen großenteils aus der Unruhe der aktiven professionellen Trader. Ihr Erfolg oder Scheitern beim Hochtreiben, wenn die Lage günstig ist, oder beim Herunterdrücken, wenn die Bullen schwach oder überdehnt sind, zeigt, ob der Markt stärker oder schwächer wird.
+- Großer Umsatz bei kaum weiterem Gewinn und nur kleinem Schlussplus bedeutet, dass großes Angebot die Nachfrage überwindet und ein Rücksetzer angezeigt ist.
+- Nimmt das Volumen auf dem Rücksetzer prompt ab, kommt ein weiterer Anstieg, und der Markt ist noch nicht bereit, nach unten zu drehen. Niedrigeres Volumen, während der Markt von einer Gefahrenzone wegläuft und den Widerstand an den Hochs der Spanne verhandelt, kann bedeuten, dass das Angebot knapp geworden ist.
+- Drei aufeinanderfolgende Sessions im Tempo von etwa 5.000.000 Aktien ziehen eine wachsende Publikumsfolge an. Diese aktive Nachfrage schlechter Qualität erleichtert großen Interessen das Abladen von Angebot guter Qualität zu für sie vorteilhaften Preisen.
+- Ein tieferes Hoch, ein tieferes Tief und ein tieferer Schluss sowie der Verlust des Gewinns der Vortage bestätigt, dass das Angebot die Nachfrage überwindet.
+- Bleibt das Volumen auf einem Rücksetzer zum ersten Mal so hoch, statt wie zuvor prompt zu schrumpfen, laden die großen Interessen ab und füllen auf dem Weg nach unten die Käufer mit dem, was sie in der Spanne nicht verkaufen konnten.
+- Eine Teilerholung nach dem ersten Abwärtsschwung ist normal. Große Interessen lassen den Markt nicht weit genug in das Distributionsgebiet zurück, um das Publikum glattzustellen. Zurück zu den alten Hochs nur, wenn sie die Kurse weit genug darüber drücken könnten, um an den dann aufzunehmenden Angeboten der Hängengebliebenen noch zu verdienen. Wahrscheinlicher ist, dieses Angebot zuerst zu ermüden oder auszuschütteln und nur so viel Erholung zu erzeugen, dass Amateur-Shorts entmutigt und die Käufer eingesperrt bleiben, während auf Rallyes zu einem tieferen Hoch weiter verteilt wird.
+- Volumen auf der Erholung, das dem Standard des vorigen Anstiegs nicht entspricht, markiert den Rebound als rein technisch und zeigt die Erschöpfung der Kaufkraft, weil die Käufer auf der vorigen Verteilung aufgefüllt wurden.
+- Sind die großen Interessen, die am Tief kauften und oben distribuierten, bereit, die Aktien nahe oder über den vorigen Tiefs zurückzunehmen, zeigt das ihr Vertrauen und dass der Bärenmarkt vorbei ist. Fehlt das Zeichen, ist der Bärenmarkt wieder aufgenommen, und die Erholung war nur eine Unterbrechung des Haupttrends.
+- Eine Rallye bei fallendem Volumen, die nur daher kommt, dass die Shorts alle zugleich decken wollten, ist zu flüchtig. Sie verbraucht die zuvor vorhandene Kaufkraft und lässt den Markt zwischen Rally-Hoch und vorigem Tief ohne Stütze.
+- Kleines Volumen auf dem Rückfall vom Rally-Hoch nach einem großen Rückgang innerhalb von drei Wochen zeigt ein Nachlassen des Verkaufsdrucks und deutet auf weitere Rallye.
+- Schrumpft das Volumen auf dem Rücksetzer auf nahezu die Hälfte, nachdem der Preis zuvor im Verhältnis zur Volumenausweitung gewonnen hat, ist das die Warnung, sitzen zu bleiben.
+- Gleichbleibendes Volumen gegenüber dem Vortag plus die Schnelligkeit, mit der der Durchschnitt fast den ganzen Gewinn der vorigen drei Tage hergibt, bestätigt den flüchtigen Charakter der Rallyekraft und das Fehlen wichtiger Nachfrage guter Qualität.
+- Kann der Markt keine nennenswerte Unterstützung aufbieten und sucht er weiter die Tiefs, löst ein Bruch der Stützlinie wahrscheinlich eine frische Liquidationswelle aus. Fallendes Volumen nach bärischem Verhalten sieht dann eher nach einem Schwung in ein totes Zentrum vor neuer Schwäche aus als nach nachlassender Kraft des Angebots.
+- Die Short-Seite wird weiter gespielt, bis der Markt selbst sagt, dass man falsch liegt oder der Trend wechselt. Nach einem großen Rückgang kann der Versuch, das Ende eines Bärenmarkts zu treffen, riskant sein, weil der echte Turn unbekannt bleibt.
+- Im fallenden Markt rotiert das Angebot schneller als die Nachfrage im steigenden Markt. Selten reicht die Kaufkraft, alle Aktien zugleich zu heben. In Bärenbewegungen zwingen Furcht, Notwendigkeit oder beides die Halter schließlich, alle Aktien ohne Rücksicht auf den Wert zu liquidieren.
+- Das öffentliche Long-Interesse ist immer größer als das öffentliche Short-Interesse. Die meisten Leute kaufen Aktien, fürchten aber Leerverkäufe. Aufwärtsbewegungen werden durch häufige Gewinnmitnahmen der zahlreichen Bullen gebremst, besonders unter 50 Dollar, wo die größte Außenfolge sitzt. Abwärtsbewegungen werden durch Gewinnmitnahmen der vergleichsweise wenigen Bären nicht so wirksam gebremst.
+- Weil die Haltung des Publikums immer zur Bullenseite neigt, ist die tatsächliche und potenzielle Nachfrage größer, wenn der Markt steigt, als wenn er fällt. Die Mehrheit kauft, solange der Markt stark ist, und diese Nachfrage verblasst, wenn er schwach ist.
+- Starke Unterstützung bei schwachem Gesamtmarkt heißt, der Kauf ist besser als der Verkauf. Starker Widerstand in einer Aktie, während der übrige Markt steigt, heißt, der Verkauf ist besser als der Kauf.
+- Klimaktisches Volumen auf einem kleinen weiteren Upthrust an der langfristigen Angebotslinie heißt, dass das Angebot die Nachfrage überwindet.
+- Eine Teilausnahme: der Rebound von den extrem überverkauften Tiefs 1929 bis 1932 lief im Juli und August 1932 schneller und gleichförmiger, weil er weitgehend eine technische Korrektur einer in fast allen Aktien übertrieben überverkauften Lage war.
+- Wer den Markt als Warengeschäft versteht, kauft nur, wenn die Preise niedrig sind, mit der Absicht, bei hohen Preisen zu verkaufen, und operiert nur in den Aktien oder Waren, die er am besten bewegen kann, um die höchste Umschlagrate der Bestände zu sichern.
+- Nach Abschluss der Linie und nachdem andere Operatoren mitgenommen haben, ist das freischwimmende Angebot unter der Oberkante der Akkumulationsspanne stark reduziert. Die Aktie ist dann bereit zu steigen, sobald der Operator es zulässt.
+- Viele Transaktionen, große Aktivität und Handel in einer großen Zahl von Aktien schaffen einen breiten Markt. Das zieht großen Handel der großen Operatoren auf dem Floor und außerhalb an und ermöglicht dem Manipulator, eine große Linie abzuladen.
+- Um eine Linie aufzunehmen, gibt er der Aktie den Anschein schwerer Liquidation. Für den Tape- und Chartleser ist es gleichgültig, ob die Bewegungen echt sind, also Käufe und Verkäufe des Publikums und bona-fide-Investoren, oder künstlich, also Käufe und Verkäufe großer Operatoren.
+- Die meisten wichtigen Bewegungen werden vorbereitet, ausgeführt und abgeschlossen.
+- Späte Stärke in einer Gruppe kann den Composite-Durchschnitt hoch in der Distributionsspanne halten und den Anschein von Stärke geben, während die Stützung darunter hohl geworden ist, weil das Angebot von Gruppe zu Gruppe rotiert ist. Das zunehmende Gewicht dieses Verkaufsdrucks löst dann den allgemeinen Zusammenbruch aus.
+- Die Unterdrückung alter Pool-Operationen, die inzwischen ungesetzlich sind, hebt das Gesetz von Angebot und Nachfrage nicht auf.
+- Regulierung kann das Gesamtvolumen und die Marktaktivität senken und den Markt dadurch dünn machen; sie kann das Angebot aber nicht stärker treffen als die Nachfrage oder umgekehrt und beseitigt die zyklischen Preisschwünge von einem Extrem zum anderen nicht.
+- Wird die Nachfrage auf Dauer verringert, muss das Angebot im selben Verhältnis sinken, weil jedes Geschäft einen Käufer und einen Verkäufer braucht; kauft niemand, kann auch niemand verkaufen.
+- Ob die Parteien echte Investoren, Spekulanten oder Pool-Operatoren sind, bestimmt die Preisschwankungen nicht; sie entstehen aus dem Ungleichgewicht der Kräfte von Angebot und Nachfrage.
+- Ein stabiles Preisniveau verlangte, dass die gegensätzlichen Kräfte in ständigem Gleichgewicht bleiben; selbst ein Markt aus reinem Investment-Kauf und -Verkauf muss schwanken und dem Gesetz von Angebot und Nachfrage folgen.
+- Die Börsen seit dem Auftreten der SEC 1934 haben sich in allen wesentlichen Hinsichten wie früher verhalten, trotz mutmaßlich beseitigter Manipulation und geringeren durchschnittlichen Tagesumsatzes gegenüber der extremen Aktivität von 1927 bis 1929.
+- Das Verständnis des manipulativen Vorgehens hilft, Motive, Hoffnungen, Ängste und Bestrebungen aller Käufer und Verkäufer zu beurteilen, deren Handeln heute dieselbe Nettowirkung hat wie früher viele Pool-Operationen.
+- Bei Bethlehem ist die Qualität der Nachfrage im Staugebiet um 50 der Qualität des Angebots überlegen.
+- Der Anstieg auf 70 ist harte Arbeit, und dort liegt reichlich Angebot; das zeigen die sich verkürzenden Upthrusts ab 68 und das Abflachen in einer engen Spanne am Widerstand des früheren November-Hochs.
+- Das Gesetz von Angebot und Nachfrage gilt für den Aktienmarkt als Ganzes, für jede einzelne Börsenaktie und ebenso für Anleihen und Waren.
+- Sind Angebot und Nachfrage gleichgewichtig, steht der Markt, die Aktie oder die Ware still, das heißt, sie schwankt innerhalb einer engen Spanne.
+- Kauf und Verkauf werden durch Nachrichten, Gewinne, Dividenden, Berichte, Hoffnung, Furcht und die Tips und Gerüchte ausgelöst, die Wall Street zu jeder Stunde der Sitzung überfluten; das Ergebnis ist zusätzlicher Druck auf den Markt oder Stützung darunter.
+- Die Fähigkeit, vergleichende Stützung und vergleichenden Druck zu beurteilen, ist das Maß des Erfolgs im Trading und Investieren.
+- Ein Teil des Angebots oder der Nachfrage kann künstlich sein; das ist ein Vorteil für den erfahrenen Trader, weil der Manipulator dadurch hilft, den Trend zu bestimmen, die Linie des geringsten Widerstands.
+- Am New York Times Average waren die 5 Punkte von 80 auf 85 ein viel größerer Kampf als der Anstieg von 45 auf 80, weil das Angebot stetig zunahm.
+- Die ganze Theorie von Angebot und Nachfrage ist in der Volumenbetrachtung gezeigt; das Prinzip ist alt und leicht zu verstehen, und sehr wenige wenden es an.
+- Kleines Volumen am Boden eines beträchtlichen Rückgangs, einer Reaktion oder eines kleinen Dips zeigt gewöhnlich fehlenden Druck und ein Austrocknen des Verkaufs.
+- Kleines Volumen an der Spitze eines Anstiegs, einer Rally oder einer kleinen Erholung ist häufig bärisch: die Nachfrage ist gefüllt oder ausgetrocknet, und die Aktie geht wahrscheinlich tiefer, weil die Nachfrage nachlässt und das Angebot sie wahrscheinlich überwindet.
+- Ausnahme: kleines Volumen und Einengung auf eine kleine Preisbewegung nach einem Anstieg kann bedeuten, dass die Aktie ruht und die vorherigen Gewinne verdaut, statt zu reagieren, vor einem weiteren Anstieg.
+- Beim Beurteilen einer Volumenanzeige sind immer die vorangehende Aktion und alle anderen gleichzeitig wirksamen technischen Einflüsse zu berücksichtigen.
+- Flacht die Preisbewegung im Anstieg ab oder wölbt sie sich, kann die Nachfrage absterben oder auf ein überlegenes Angebot treffen.
+- Ebnet sich der Preis im Rückgang ab oder rundet er nach oben, kann das Angebot absterben oder auf eine überlegene Nachfrage treffen.
+- In einer Distributionszone wird Angebotskraft gespeichert, die schließlich die schwächer werdende Nachfrage überwältigt und den Preis treibt, bis das Angebot erschöpft ist oder die Nachfrage wieder ein vergleichbares Gleichgewicht, eine Trading Range, herstellt.
+- Die drei Grundfaktoren sind Preisbewegung, Volumen und ihre Wechselbeziehung; das Volumen kann die Anzeigen der Preisbewegung bestätigen, abwandeln oder ihnen widersprechen.
+- Volumen ist entscheidend, um Buying und Selling Climaxes zu erkennen, die Qualität von Angebot und Nachfrage an früheren Widerständen und Unterstützungen und an Trendlinien zu beurteilen, Shake-outs, Terminal Thrusts, überkaufte und überverkaufte Lagen zu erkennen und zu sehen, ob eine Range Absorption oder erneute Distribution ist.
+- Aus der Wechselbeziehung von Preisbewegung und Volumen lässt sich beurteilen, wann ein Move beginnt und wann er kulminiert, also der beste Zeitpunkt zu handeln.
+- Am 26. Juli zeigte ungewöhnlich großes Volumen bei plötzlicher, scharfer Beschleunigung auf 10 Dollar, dass die Nachfrage das Angebot nun überwindet; der Sturz von 14 1/4 auf 10 machte die Aktie überverkauft.
+- Am 30. und 31. Juli sagte leichtes Volumen auf dem Dip zum Climax-Tief, dass der frühere Druck nicht erneuert wurde und das Tief wahrscheinlich nicht verletzt wird.
+- Bis zum 3. August blieb das Volumen konstant und sehr klein: die wenigen Käufer sind scheu und wollen den Preisen nicht nach oben folgen.
+- Am 6. August zeigte eine leichte Volumenzunahme auf der Rally technische Stärke und eine gute Qualität der Nachfrage zwischen 10 und 11.
+- Die plötzliche Aufpeitschung am 9. August mit abrupter Volumenzunahme sah danach aus, als werde das am 26. Juli aufgenommene Material auf der Rally zurück auf den Markt geworfen.
+- Am 13. August zeigten eine verkürzte Aufwärtsstoßweite und ein weiterer ausgeprägter Volumenschub bärisches Verhalten; Tempo und scharfer Winkel vom 6. bis 13. August ergaben eine überkaufte Lage.
+- Vom 14. bis 18. August war das Volumen sehr klein und lief aus, während der Preis auf halbem Weg zur Unterstützung 10 5/8 zurückfiel: die Aktie wird wahrscheinlich wieder zu rallyen versuchen.
+- Bis zum 25. August war die frühere Nachfrage völlig erloschen, gezeigt am deutlichen Volumenschrumpfen um das Rallyhoch; der Kaufkraft fehlte der Schwung, den Widerstand um 13 1/2 zu überwinden.
+- Seit dem 9. August fehlte der Volumenausweitung auf Anstiegen die Stetigkeit; die Aufwärtswellen wirken wie künstliche Spritzen, um die wenigen Käufer zu füllen, die auf solchen Ausbuchtungen hereinlaufen.
+- Der Bruch Anfang September bei weiter niedrigem Volumen kommt nicht von drückender Liquidation, sondern von Nachfrage schlechter Qualität: niemand will stützen.
+- Der stetig leichte Umsatz auf dem Weg von 13 1/2 abwärts zeigt, dass die Juli-Tiefs wenig Gefahr laufen, weil der Preis aus schlechter Nachfrage fällt und nicht aus aktivem oder zunehmendem Angebot; die Sponsoren haben die Gebote gezogen, um Außenstehende vom Akkumulieren abzuhalten und Halter zum Verkauf zu bewegen, weil die Aktie so schwach aussieht.
+- Am 1. Oktober fällt der Preis über die gesetzte Grenze, und das Volumen auf der Reaktion ist deutlich größer als in irgendeiner Sitzung seit mehr als drei Wochen: aussteigen; die Akkumulation hat das schwimmende Angebot noch nicht erschöpft.
+- Ab etwa dem 1. Oktober baut sich das Volumen auf Rückgängen auf, und Rallys werden an sinkenden Hochs gestoppt.
+- Leichtes Volumen auf dem Anstieg vom 18. bis 23. März bedeutet Knappheit des Angebots, nicht schlechte Nachfrage, und die Sponsoren verkaufen auf dem dreitägigen Rücksetzer bei 10–10 1/2 nicht, weil das Volumen sofort auf sehr kleine Ausmaße schrumpft.
+- Am 25. April steht der Gewinn von fast 2 Punkten Spanne im Verhältnis zur Volumenausweitung: die Sponsoren nehmen die Angebote auf und verteilen nach nur 5 1/2 Punkten wahrscheinlich nicht.
+- Am 17. Mai bleibt das Volumen vergleichsweise hoch, aber der gesamte Gewinn liegt unter 1 Punkt und der Nettogewinn bei nur 1/8 Punkt gegen fast 2 Punkte am Vortag: das Angebot überwindet die Nachfrage.
+- Sechs Tage um 17–18 ohne wesentlichen Fortschritt auf relativ großem Volumen zeigen nachlassende Nachfrage und zunehmendes Angebot.
+- Extrem schweres Volumen auf der Reaktion am 28. Mai zeigt, dass die Sponsoren die Verteilung vollenden, indem sie auf dem Weg nach unten abladen und die Käufer füllen, die auf solche Reaktionen warten.
+- Scharf abnehmendes Volumen am 31. Mai und 1. Juni zeigt nachlassenden Verkaufsdruck; die Rally zum 4. Juni bei vergleichsweise niedrigem, konstantem Volumen ist ein technischer Rebound.
+- Der Samstagsstoß auf 16 1/8 bei relativ großem Volumen für eine kurze Sitzung trifft danach auf überlegenes Angebot, weil der Preis durch 16 1/8 nicht weiterkommt.
+- Der Volumenschub am 20. Juni mit hohem Schluss nach einem neuen Tief hilft, das Verhalten als Klimax der Reaktion zu erkennen; die Tasche wird für den hereinkommenden Verkauf gehalten.
+- Die Dreitages-Reaktion zum 26. Juni stirbt bei auslaufendem Volumen: es gibt nicht genug neues Angebot, die alten Unterstützungspunkte zu brechen.
+- Hohes Volumen an Rallytagen und schrumpfendes Volumen an Reaktionstagen, während der Preis gegen 16 1/2–18 gehalten wird, zeigt die Aufnahme der Angebote derer, die glatt aussteigen wollen.
+- Der dreitägige Buying Climax ab dem 20. August hält den Anstieg vorübergehend auf, aber die Reaktion zum 31. August hat promptes Volumenschrumpfen.
+- Das Volumen steigt an Rally-Tagen und schrumpft an Reaktionstagen, während der Kurs hart gegen die alte Distributionszone gehalten wird.
+- Ein kleinerer relativer Gewinn bei gestiegenem Volumen heißt unverhältnismäßiger Fortschritt, also Angebot, das die Nachfrage überwindet.
+- Am 9. Juli ist der Gewinn auf etwa 35.000 Aktien kleiner als am Vortag auf 25.000 Aktien.
+- Bleibt das Volumen vergleichsweise groß, während der Kurs zu fallen beginnt und über die nächsten vier Sitzungen weiter sackt, nimmt das Angebot zu.
+- Ein leichter Anstieg auf vergleichsweise kleinem Volumen bestätigt, dass das Angebot um die Tiefs knapp wird.
+- Schrumpft das Volumen nach dem Dip auf ungewöhnlich kleine Beträge, liegt auf Reaktionen wenig Aktie zum Verkauf.
+- Die Rally am 30. Dezember zurück auf 25 1/2 läuft auf weniger als der Hälfte des täglichen Umsatzes des vorangegangenen Anstiegs. Zusammen mit den anderen vorläufig bärischen Symptomen heißt das, die Nachfrage kann erschöpft sein.
+- Kein wesentlicher Fortschritt am nächsten Tag auf fast demselben, abrupt gestiegenen Volumen macht aus dem Verdacht, die Distribution werde vollendet, eine Überzeugung.
+- Sieben Tage in der Zone 24 1/2 bis 26 5/8 ohne wesentlichen Fortschritt, mit Schlüssen in einer fast ebenen Spanne und auf relativ großem Volumen, während der Gesamtmarkt ein aggressives neues Markup macht und die Gruppe relative Stärke zeigt, heißen verlorenen Schritt.
+- Am 16. Januar bringt eine Rally-Anstrengung keinerlei Volumen und die Aktie in eine Hinge-Lage.
+- Wiederholtes scharfes Schrumpfen des Volumens auf den Dips zurück zum Niveau 22 Anfang Februar warnt, das Short-Engagement zu decken.
+- Vier steigende Tage in Folge und am letzten Tag eine deutliche Volumenzunahme legen einen Buying Climax nahe. Die nächste Sitzung macht ein bruchteilig höheres Hoch bei 35 5/8, reagiert, löscht den gesamten Gewinn des Vortags und schließt nahe dem Tief: die Aktie ist eine Reaktion schuldig.
+- Nach der normalen Reaktion auf etwa 32 rallyt der Kurs nicht leicht, sondern geht in eine enge Spanne, während das Volumen beim Rally-Versuch schrumpft. Die Nachfrage fehlt, und die vorläufige Position 3 wird dadurch definitiv.
+- Am Punkt G ist die letzte Phase des Falls von D steil, und das Volumen ist auf dem Fall eher scharf gestiegen, während der Preis ein früheres Unterstützungsniveau trifft. Die Position 3 wird zum Streichen vorbereitet, aber noch nicht gestrichen.
+- Verkürzt sich der Abwärtsstoß bei noch vergleichsweise hohem Volumen, überwindet große Nachfrage großes Angebot; die Käufe sind von besserer Qualität als die Verkäufe.
+- Kauf-Test Nr. 2 nennt die Aktivität bullisch, wenn das Volumen auf Rallys normal zunimmt und auf Reaktionen abnimmt. Der passende Verkaufs-Test nennt sie bärisch, wenn das Volumen auf Reaktionen normal zunimmt und auf Rallys abnimmt.
+- Leichter Anstieg auf vergleichsweise kleinem Volumen nach der Akkumulation bedeutet Knappheit an Angeboten.
+- Ist der Markt ausverkauft, hebt schon leichte Nachfrage den Preis. Shorts versuchen zuerst still zu decken, ohne sich den Kurs selbst hochzubieten; das Volumen wird erst lebhaft, wenn der Anstieg schon ein Stück gelaufen ist und das Decken in Gedränge übergeht.
+- Das Angebot, das die scharfe Abwärtsbeschleunigung eines Shake-out erzwingt, ist von schlechter Qualität. Die Erholung kommt von der besseren Nachfrage, die verängstigte Verkäufer aufnimmt.
+- Zwischen O und P zeigt das unverdoppelte Volumen eine anhaltende scharfe Schrumpfung auf der Reaktion: wenig Material zum Verkauf und kein Druck.
+- Bleibt der Titel an einem kritischen Unterstützungspunkt ohne überzeugende Rally oder fällt er bei zunehmendem Volumen weiter, war das gestiegene Volumen Liquidierung und nicht Aufnahme.
+- Der geübte Tape-Reader beurteilt auf jeder Kauf- und Verkaufswelle, wie weit es Floor-Tradern und Profis gelingt, die Kurse zu heben oder zu drücken, und wie einzelne Titel und Gruppen auf diese Impulse antworten.
+- Die Profis sind unparteiisch. Antwortet der Markt träge auf Nachfrage, verkaufen sie und versuchen, die Kurse zu drücken, um genug Angebot für das Decken mit Gewinn herauszuholen. Widersteht der Markt dem Druck, kaufen sie auf der Linie des geringsten Widerstands.
+- Ihr Erfolg hängt davon ab, auf den kleinen Wellen eine Gefolgschaft anzulocken. Ungeübte Boardroom-Trader und das Publikum kommen nach, wenn die Bewegung schon läuft, und treiben den Kurs weit genug, dass die Profis mit Gewinn abgeben können.
+- Nahe dem Ende der Akkumulation zeigen die kleinen Wellen gewöhnlich die wachsende Knappheit der Angebote vor dem Hinaufmarkieren; nahe dem Ende der Distribution kündigen sie das aktive Heruntermarkieren an.
+- Nachfrage ist größer als Angebot, wenn die Kaufwelle nach Punkten und Dauer größer und anhaltender ist als die Verkaufswelle: im ersten Stück 3 Punkte in 20 Minuten gegen 2 Punkte in 15 Minuten.
+- Die Kaufkraft ist erschöpft, wenn der nächste Stoß nur noch 1 1/2 Punkte in 10 Minuten bringt, etwa ein Viertel der vorherigen Aufwärtswelle von 4 1/2 Punkten in 40 Minuten; dann überwindet das Angebot die Nachfrage und der Trend dreht nach unten.
+- Von 10 Uhr bis 13 Uhr sind Bullen und Bären ausgeglichen, Angebot und Nachfrage im Gleichgewicht; die Position bleibt neutral, bis ein klares Zeichen kommt.
+- Die Qualität der Nachfrage auf den kritischeren Kaufwellen und die Qualität des Angebots auf den bedeutsameren Verkaufswellen entscheiden den Trend mit.
+- Überwiegen Aufträge von 100 Aktien, stammt die Seite von Kleintradern und ist von schlechter Qualität. Überwiegen Lose von 1.000 bis 2.000 oder 5.000 Aktien, kommt sie aus wichtigen Quellen und ist von guter Qualität. Auf der Verkaufswelle gilt dieselbe Unterscheidung umgekehrt.
+- Zwei Kaufwellen von je 10 Minuten und je 100.000 Aktien, die erste mit Aktivitätsindex 5 und die zweite mit 3, zeigen auf der ersten die schlechtere Nachfrage: bei gleicher Zeit und gleichem Volumen erklären nur kleinere Lose die höhere Aktivität.
+- Solche Qualitätsvergleiche werden nur gemacht, wenn die Aktion kritisch wird, nicht auf jeder Welle.
+- Der Aktivitätsindex hat keine Beziehung zur Preisbewegung in der Tabelle des Wave-Charts und nur eine indirekte zu Zeit und Volumen. Er misst das Tempo, in dem Orders hereinfließen, nicht ein Verhältnis aus Zeit und Volumen.
+- Wo die fünf Führer auf Rückgängen Unterstützung finden, liegt das Niveau, auf dem die beherrschenden Interessen sie kaufen wollen; das zeigt gewöhnlich ihre Haltung und die großer Operatoren zum Gesamtmarkt.
+- Wo die Führer auf Anstiegen auf Widerstand stoßen und eine große Menge in den Markt kommt, laden Insider und große Operatoren das Publikum in einem breiten, aktiven Markt mit den Titeln, die sie verteilen wollen.
+- Im Handel ist der Wert einer Aktie der Preis, den man innerhalb einer Minute dafür bekommt. Preis und Menge, zu denen die Insider zu nehmen oder abzugeben bereit scheinen, zeigen die unmittelbare Zukunft.
+- Fast immer sagt der Markt, was er tun wird. Lässt er im Zweifel, wird nichts getan.
 
 ## Funktionsweise
 
@@ -181,12 +325,22 @@ aktualisiert: 2026-12-14
 - Verkauf in großem Volumen erzeugt selbst Druck und lässt den Preis fallen, sodass die Insider Inventar nicht in einer einzigen Session räumen.
 - Früher oder später übersteigt die Nachfrage nach dem Asset das Angebot, und die Preise steigen. Die Preissteigerungen lösen weitere reale und finanzielle Investition aus.
 - Es entsteht eine positive Rückkopplung: Neue Investition erhöht das Einkommen, und das Einkommen regt weitere Investition an.
+- Die Rally vom 22. Oktober hebt den Preis nicht nennenswert; das Angebot hat noch nicht die Knappheit erreicht, die einen Move beginnt.
+- Leichtes Volumen auf dem Rückgang von 17 ist entmutigter Verkauf einer enttäuschten öffentlichen Gefolgschaft oder das Abgeben des Sponsors auf jeder folgenden Ausbeulung, weil die Ausbeulungen zum Niveau 16-17 wiederholt in abnormalen Volumenschüben gegipfelt haben.
+- Eine sofortige Rally, die fast 75 Prozent des Verlusts der drei vorangegangenen Tage auf vergleichsweise großem Volumen zurückholt, zeigt mehr Stärke als Schwäche.
+- Sehr kleines Volumen und eine sich verengende Preisspanne auf dem Dip zeigen ein fast vollständiges Austrocknen des Drucks und geben das Aufwärtssignal.
+- Die Volumenzunahme beim Start des Markups ist die Bereitschaft, alle Angebote nahe den früheren Rally-Hochs um 16 zu nehmen.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- An einigen führenden Aktien wird in der Zeitung gelesen, ob sie bei Rückgängen gut gestützt sind, ob sie in Rallys führen oder folgen, wie ihr Volumen zum Gesamtmarkt steht und ob dieses Volumen bei Anstiegen und bei Rückgängen leicht oder schwer ist.
+- Auf der Short-Seite ist die Lage zum Aufstocken da, wenn der Druck so schwer und die Unterstützung darunter so leicht ist, dass ein plötzlicher drastischer Rückgang positiv angezeigt ist.
+- Auf der Long-Seite ist sie da, wenn plötzliche und nachdrückliche Nachfrage auf dem Tape oder auf den Charts eine unwiderstehliche Hebekraft zeigt.
+- Am Ex-Dividende-Tag im Bärenmarkt kommen zusätzliche Angebote von Haltern, die nur die Dividende mitnehmen wollten. Die Aktie verliert dann oft mehrere Punkte über den Dividendenbetrag hinaus und fällt schneller als der durchschnittliche Trend.
+- Im Bullenmarkt wird die Dividende im Kurs häufig innerhalb eines oder zweier Tage nach dem Ex-Tag wieder hereingeholt. Auf die Dauer gehen diese Gewinne im durchschnittlichen Trend auf. Der Kauf nur der Dividende wegen bleibt ein Glücksspiel auf die fast sofortige Aufholung.
 
 ## Regeln und Kriterien
 
@@ -196,6 +350,8 @@ aktualisiert: 2026-12-14
 - Am oberen Profilende trocknet das Kaufen aus, am unteren wird das Verkaufen abgeschnitten.
 - Die erwartete Reaktion auf tiefere Preise ist, dass das Angebot langsamer wird. Dort liegt Kaufgelegenheit unter Value.
 - Knappheit hebt den Preis, ein Massenangebot drückt ihn. Deshalb wird ein großer Block nicht in einer Order verkauft.
+- Ein normaler Teilrückgewinn von weniger als der Hälfte eines Rückgangs von 14 Punkten vom Hoch 173 sind fünf oder sechs Punkte im Durchschnitt, etwa auf 164 oder 165. Halbwegs waren es hier 7 Punkte vom Tief.
+- Nach einem Rückgang von 19 Punkten soll eine echte Rallye 7 oder 8 Punkte vom Tief betragen. Halbwegs wären etwa 9 1/2 Punkte.
 
 ## Risiken und Grenzen
 
@@ -203,6 +359,17 @@ aktualisiert: 2026-12-14
 ## Beispiele
 
 - Im Bild des Winterschlussverkaufs fallen die Preise, und die Käufer kommen, um das Überangebot aufzunehmen.
+- Handelt eine Aktie viele Tage 2.000 Stück am Tag in einer Spanne von 2 Punkten und bricht sie die bisherige Unterstützung bei 3.000 oder 4.000 Stück am Tag, reicht das vermehrte Angebot, die verhältnismäßig kleinere Nachfrage zu überwinden; die von Käufern gewünschte Menge muss nicht geschrumpft sein.
+- Der fallende Preis unter diesen Bedingungen veranlasst mehr Leute zu verkaufen und vergrößert damit das Angebot.
+- Steigt eine Aktie 5 Punkte bei etwa 60.000 Stück am Tag und fällt das Volumen auf einer Zwei-Punkte-Reaktion auf etwa 15.000, ist vergleichsweise wenig Material zu verkaufen; es ist eine Ruhepause.
+- Anzeige eines weiteren Anstiegs ist, dass dieses Volumen in der Reaktion allmählich austrocknet, bis kaum noch Umsätze erscheinen, und danach wieder zunimmt, besonders wenn der Preis das alte Hoch durchstößt.
+- Am 2. Januar fällt der Dip auf 23 1/4, und das Volumen fällt scharf weg; das lädt ein, eine weitere Rally zu erwarten. Die nächsten drei Tage kriecht der Preis auf vergleichsweise leichtem Volumen aufwärts, was gehobenen Verkaufsdruck nahelegt, bis am 7. Januar das Volumen abrupt steigt.
+- Am 7. Januar liegt der Preis um die früheren Hochs, und das Volumen bleibt unter dem Standard des Dezember-Anstiegs.
+- Am 10. März bleibt das Volumen zu schwer, während der Kurs schnell unter 24 sackt und nahe dem Tief schließt.
+- Nach dem Fall auf 22 7/8 am 12. März auf kleinem Volumen erholt sich der Schluss nahe dem Hoch: die Aktie ist bereit, aus der überverkauften Lage zu rallyen. Drei Tage kleine Spanne und kleines Volumen bestätigen fehlenden Follow-through auf der Abwärtsseite.
+- Die anschließende Rally kommt planmäßig, entwickelt frische Klimaxanzeichen und stirbt deutlich unter dem Hoch 26.
+- Die schwache Welle bis 13 Uhr setzt in 60 Minuten nur 120.000 Aktien um, gegen 135.000 in 40 Minuten auf der vorherigen Aufwärtswelle; das Angebot ist sehr schlechter Qualität.
+- Die folgende Aufwärtswelle setzt 72.000 Aktien in 30 Minuten um, gegen 120.000 in 60 Minuten auf der vorherigen Abwärtswelle, und zeigt bessere Qualität der Käufe, also größere Lose.
 
 ## Unterschiedliche Quellenpositionen
 

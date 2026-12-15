@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-15
 ---
 
 # Konsolidierung
@@ -67,6 +67,14 @@ aktualisiert: 2026-12-13
 - Übergangsphasen zeigen sich auf den Charts typischerweise als Preisformationen oder Preismuster.
 - Je länger ein Muster zur Bildung braucht, desto größer ist der Kampf zwischen Käufern und Verkäufern und desto bedeutsamer das Ergebnis. Die Tiefe des Musters spiegelt das Ausmaß der psychologischen Schwankung zwischen Käufern und Verkäufern.
 - Area-Gaps entstehen während einer Trading Range. Breakaway-Gaps entstehen, wenn der Preis aus einer Trading Range ausbricht.
+- Das Sprungbrett auf der Bullenseite entsteht auch nach einer Trading Range, die einen vorherigen Anstieg konsolidiert und ein neues Mark-up vorbereitet.
+- Auf der Bärenseite entsteht es auch in einer Trading Range nach einem Rückgang, in der weitere Verteilung einen neuen Abwärtssturz vorbereitet.
+- Die Vorbereitung eines beträchtlichen Anstiegs braucht gewöhnlich mehrere Wochen oder Monate.
+- Sind Angebot und Nachfrage gleichgewichtig, schwankt der Markt innerhalb einer engen Spanne und steht in diesem Sinn still.
+- Kleines Volumen und eine Verengung der Preisbewegung nach einem Anstieg können bedeuten, dass die Aktie rastet und bisherige Gewinne verdaut, vor einem weiteren Anstieg.
+- Der Durchschnitt arbeitete einige Zeit zwischen 88 und 95, bevor er die Spanne auf der Oberseite verließ, und nach 300 entstand eine Formation zwischen 300 und 296 mit Neigung, höher zu laufen.
+- Die Spanne von 293 bis 311 schwang auf einen Apex bei etwa 300 zu; von dort ist ein sehr wichtiger Move zu erwarten, sobald sie verlassen wird.
+- Die zwei Ausrutscher unter die Juli-August-Zone erscheinen als Shake-outs, und in dieser Spanne um 78 bis 80 wird Absorption angenommen, sobald der Markt den neuen Advance anzeigt.
 
 ## Funktionsweise
 

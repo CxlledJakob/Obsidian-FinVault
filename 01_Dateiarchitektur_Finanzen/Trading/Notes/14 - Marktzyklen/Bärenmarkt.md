@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Bärenmarkt
@@ -144,6 +144,51 @@ aktualisiert: 2026-12-14
 - Der Erdgas-Spotmarkt toppte 2008 nahe 13,50 Dollar und begann einen Bärenmarkt, der mit einem Doppeltief endete. Ein falscher Abwärtsausbruch nahe 2 Dollar 2012 half, eine Kaufgelegenheit zu erkennen.
 - Vor 1929 zwang eine Aktien-Margin von 10 Prozent die Spekulanten bei fallenden Kursen zur Liquidation und drückte den Markt in Bärenmärkten weiter. Nach dem Crash von 1929 müssen in den USA mindestens die Hälfte des Kassawerts hinterlegt werden.
 - Ein Future-Händler, der viele Kontrakte hält, kann von einem Rücksetzer auf dem Weg zum Ziel aus dem Markt geworfen werden, obwohl die längerfristige Richtung stimmt. Gold kann von 1.500 auf 1.575 Dollar laufen und unterwegs auf 1.450 Dollar fallen.
+- Ein Bärenmarkt startet am höchsten Punkt eines Booms. Das ist der lange Trend, die Hauptschwingung, die den Zyklus von oben nach unten vollendet.
+- Im Bärenmarkt liegen die meisten Trades auf der Short-Seite.
+- Long im Abwärtstrend, während der Markt weiter fällt, bringt wahrscheinlich einen wachsenden Verlust.
+- Gegen Ende eines Bärenmarktes stabilisieren sich manche Aktien und manche Gruppen und starten vor den anderen nach oben, viel schneller und weiter als der Durchschnitt.
+- Im Allgemeinen bewegen sich Aktien in fallenden Märkten viel einheitlicher nach unten als in steigenden Zyklen nach oben.
+- Zuerst muss feststehen, ob ein Bullenmarkt oder ein Bärenmarkt läuft, und danach, ob man am Anfang, in der Mitte oder am Ende einer Zwischenschwingung steht oder in einer Übergangsperiode zwischen den Hauptschwingungen.
+- Ebenso wichtig ist, das endgültige Tief in einem Bärenmarkt zu bestimmen, den Boden der Zwischenschwingungen und das Ende der kleinen Bewegungen.
+- Die Ausbildung ist nicht vollständig, bevor man am Boden einer Panik, einer Depression oder einer Zwischenschwingung alle Shorts deckt und long geht.
+- Bärenmärkte bestehen aus vielen Schwingungen von 10 bis 20 Punkten oder mehr, und diese aus Wellen von 3 bis etwa 5 Punkten.
+- Vom 8. bis zum 17. Dezember, neun Tage, beschleunigt sich der vorherige große Rückgang scharf, die Tagesspanne weitet sich, und das Tagesvolumen dehnt sich sehr stark aus, als der Markt sein Tief erreicht. Das spiegelt die panischen Verkäufe.
+- Das Volumen liegt am 8. Dezember bei etwa 2.000.000 und steigt am Tag des Tiefs auf 5.000.000.
+- Sagen zu können, wann der Boden eines Bärenmarktes oder ein wichtiger Rally-Punkt auf dem Weg nach unten eintritt, ist das Zeichen von Können bei Investor und Trader.
+- Ist der Aufwärtstrend zumindest vorerst beendet, beginnt ein substanzieller Zwischenrücksetzer, der sich zu einem Rückgang größeren Ausmaßes entwickeln kann.
+- Unter diesen Bedingungen werden Investmentpositionen ebenso liquidiert wie Trading-Longs. Auch wenn der Haupttrend später wieder aufwärts drehen kann, vermeidet das Beiseitestehen mit liquiden Mitteln, Investmentaktien durch einen Bärenzyklus zu tragen, und sichert gegen schwere Kapitalentwertung und dagegen, dass manche ursprünglich gehaltenen Aktien auf den nächsten Anstiegen nicht mehr erholen.
+- Es gibt reichlich Warnung, wenn der Markt wieder stabilisiert und einen neuen Bullenmove vorbereitet. Mit intakter Kaufkraft werden die Investmentpositionen dann neu aufgebaut. Manche früher gehaltenen Aktien sind auf den nächsten Aufwärtszyklus weniger wünschenswert und weniger ansprechbar als neue Führer.
+- Durch solches Handhaben kann man mehr durch Kapitalzuwachs gewinnen, als man an Dividenden verliert, wenn man ein Jahr oder länger aus den Aktien draußen bleibt.
+- Die meisten Leute sind konstitutionell bullisch. Sie kaufen, nachdem der Markt eine Zeit lang gestiegen ist oder wenn alle anderen kaufen, fürchten aber Leerverkäufe. Das Tagesvolumen wird deshalb in den fortschreitenden Stadien eines Bärenmarkts kleiner.
+- Geringes Volumen beim stetigen Abwärtsdriften ist bärisch, auch wenn es das Publikum in Gleichgültigkeit wiegt. Wer an den Hochs vollgeladen ist, liquidiert nicht, bis die Not ihn zwingt. Der Markt wird zur Profisache, außer wenn neue Schwäche die gebundenen Longs von Zeit zu Zeit zum Verkauf zwingt.
+- Hebt eine Erholung den Durchschnitt nur in die unteren Ränder der alten Unterstützungszone und nehmen die großen Interessen die Aktien nicht nahe oder über den vorigen Tiefs zurück, ist der Bärenmarkt wieder aufgenommen, und die Erholung war nur eine Unterbrechung des Haupttrends.
+- Gewaltsame Wechsel innerhalb weniger Stunden, auch wenn sie eine günstige Nachricht spiegeln, sind keine dauerhafte Grundlage, aus einem Bärenmarkt einen Bullenmarkt zu machen. Man wartet und prüft, ob der Faktor die Tide wirklich dreht.
+- Vom Haupttrend her bleibt der Bruch der vorigen zyklischen Tiefs bärisch. Nachlassender Abwärtsfortschritt auf vergleichsweise hohem Volumen warnt zugleich vor einem möglichen kleineren Wendepunkt, der je nach dem Verhalten während und nach der Erholung der Anfang einer wichtigeren Änderung sein kann.
+- Nach einem Rückgang von etwa 312 im September 1929 auf 79 im Oktober 1931 ist nicht zu erwarten, dass der Bärenmarkt unbegrenzt weitergeht. Eine gewaltsame Erholung ist daraus nicht sofort ein Bullenmarkt. Man wartet und studiert.
+- Die Short-Seite wird weiter gespielt, bis der Markt selbst sagt, dass man falsch liegt oder der Trend wechselt. Nach einem großen Rückgang kann der Versuch, das Ende zu treffen, riskant sein, weil der echte Turn unbekannt bleibt.
+- Sind die Hinweise unklar, bleibt die Position neutral. Zu erwarten ist dann ein professioneller oder Trading-Markt, eine Serie relativ kleiner Schwünge auf und ab in einer engen Spanne zwischen den jüngsten Tiefs und Hochs, hier 79 bis 100, bis der Markt für den nächsten wichtigen Zwischenmove in Position ist.
+- Der Rotationsprozess arbeitet am Beginn und im Verlauf eines Bärenmarkts ebenso. Das Angebot rotiert und bricht die Preise Abschnitt für Abschnitt, bis die Angebote schließlich erschöpft sind. Der Verkaufsdruck rotiert auch, während der Markt einen Boden bildet. Manche Aktien erreichen ihre Abwärtsziele früher als andere.
+- Im fallenden Markt rotiert das Angebot schneller als die Nachfrage im steigenden. Furcht, Notwendigkeit oder beides zwingen die Halter schließlich, alle Aktien ohne Rücksicht auf den Wert zu liquidieren. Aktien fallen deshalb schneller und gleichförmiger, als sie steigen.
+- Gewöhnliche technische Rallyes aus einer überverkauften Lage in einem Bärenmarkt sind nicht der Beginn eines Bullenmarkts. Die empfindlichen Führer und die schnelleren spekulativen Typen können scharf aus einem Selling Climax rallyen, die Mehrheit der übrigen Werte rallyt träge.
+- Das Studium des Aktienmarkts lässt sich nicht auf eine Faustregel reduzieren. Mechanische Abkürzungen zu suchen und phantastische Diagramme auf den Chart zu zeichnen, ist töricht.
+- Hat der Composite-Durchschnitt auf dem Anstieg keine Anzeichen ausgedehnter Distribution gegeben und zeigen die übrigen Aufzeichnungen nur die Wahrscheinlichkeit einer korrektiven Reaktion, ist relative Stärke von Gruppen, die den Rücksetzer nicht voll mitmachen, so zu lesen, dass der Bruch im Durchschnitt eine technische Korrektur ist und nicht der Beginn eines Bärentrends.
+- Nicht alle Aktien laufen jederzeit im Einklang mit dem herrschenden Markttrend. Eine Aktie, deren Verhalten in einem sonst starken Markt klar Schwäche zeigt, kann short verkauft werden, und umgekehrt in einem vergleichsweise schwachen Markt.
+- Gegen den allgemeinen Trend zu operieren verlangt ein hohes Maß an Können und Erfahrung, um zu wissen, wann und wo das sicher ist, und volle Selbstbeherrschung, um solche Trades auszuführen, zu halten und zu einem erfolgreichen Schluss zu bringen. Bis die Prinzipien beherrscht und koordiniert werden können, wird im Einklang mit dem herrschenden Trend operiert und nicht gleichzeitig auf beiden Seiten.
+- Nach einem Zusammenbruch werden die stärkeren von den schwächeren Aktien und Gruppen daran unterschieden, welche dem Rückgang den stärksten Widerstand bieten.
+- Die Führer der Bethlehem-Kampagne hielten den Sack um 50 im Dezember und Januar, wissend, dass sie in einem Bärenmarkt waren, aber dass eine Rally wahrscheinlich war, auf der sie abladen konnten.
+- Im Februar, unter günstigeren Bedingungen, markierten sie auf 70, luden alles ab, was sie konnten, verkauften den Rest auf dem Weg nach unten und aller Wahrscheinlichkeit nach auch eine beträchtliche Menge leer.
+- Im Bärentrend von U.S. Steel werden Abwärtsziele überlaufen, und angezeigte Ziele auf Rallys werden nicht erfüllt; Zwischenangebotsniveaus lagen im April bei 142 bis 138 und im Mai bei 118 bis 112.
+- Nach einem schwachen Rebound von 5 Punkten auf 115 fällt Steel in neues Tief bei 109 und sinkt im Juni 1931 auf 84, 63 Punkte unter dem Gebiet um 147.
+- Die Rally von 63 ruht auf keiner substantiellen Formation, sondern überwiegend auf einer überverkauften Lage, auf Short-Deckung und auf professionellem Kauf für einen Trading-Turn.
+- Bullenmärkte laufen manchmal Jahre, bevor ein Bärenmarkt kommt. Auch erfahrenere Händler können die Griffe des letzten Bärenmarkts vergessen haben, bevor der nächste entsteht, und umgekehrt gilt dasselbe.
+- Wer am Anfang oder in der Mitte eines Zyklus beginnt, braucht möglicherweise lange, bis sich der Umgang mit dem anderen Zyklus lernen lässt.
+- Ein chronischer Bär hat eine bessere Chance, Geld zu verdienen, als ein chronischer Bulle. Das spekulative Publikum besteht überwiegend aus Bullen und verliert jedes Jahr in kolossalem Maß, außer in ausgelassenen Bullenmärkten, und selbst dort ist ihm das Geld nur auf Zeit geliehen.
+- Die Wall-Street-Geschichte zeigt, dass chronische Bullen ihre Gewinne meist wieder verlieren und noch mehr dazu. Ein großer Teil dieser Verluste wäre Gewinn geworden, hätten sie die Short-Seite genommen, wenn die richtige Zeit da ist.
+- Aktien werden hinaufgesetzt, aber sie fallen von selbst. Das größte und schnellste Geld liegt auf der Short-Seite.
+- In der Panik vom Oktober und November 1929 löschte der Rückgang in zwei Monaten den Gewinn der vorangegangenen vierzehn Monate aus. Ein Leerverkauf zur richtigen Zeit nutzte eine schlechte technische Lage und ein überladenes Publikum.
+- Hätten im Juli, August und September 1929 mehr Händler auf den oberen Niveaus die Short-Seite genommen, wäre der Markt nicht so zügellos hinaufgesetzt worden. Diese Shorts wären auf dem Weg nach unten Kaufkraft gewesen und bis zu einem Grad ein Schutz gegen die weiten Brüche zwischen den Kursen.
+- Es zählt nicht, was man verdient, sondern was man behält.
 
 ## Funktionsweise
 
@@ -173,6 +218,8 @@ aktualisiert: 2026-12-14
 
 - Das Spike-Signal, der Anstieg des wöchentlichen NH-NL zurück über minus 4.000, versagte nur einmal in mehreren Jahrzehnten: im Oktober und November 2008, im schlimmsten Bärenmarkt eines Jahrhunderts.
 - Selbst in einem Bärenmarkt sieht man unter den Beratern nur selten für mehr als ein paar Wochen mehr Bären als Bullen.
+- Drei Risiken tragen Investoren durch Zwischenbewegungen: nicht prompt auf die frühen Gefahrenwarnungen für Bullenpositionen zu liquidieren, Longs nicht wenigstens mit umsichtig platzierten Stops zu schützen, und dem Impuls nachzugeben, einzusteigen, wenn die Preise hoch sind und alle aufgeregt kaufen.
+- Wird eine vorläufige Stützbasis irrtümlich als Vorbereitung eines echten Bullenmarkts genommen und die Stops unberührt unter dieser Zone gelassen, ist das Schlimmste das automatische Schließen zu kleinen Verlusten, mit Kapital, das intakt und liquide für den endgültigen Wendepunkt bereitsteht. Ohne Stops können dieselben Aktien noch viele weitere Monate der Deflation und des Verlusts getragen werden.
 
 ## Beispiele
 

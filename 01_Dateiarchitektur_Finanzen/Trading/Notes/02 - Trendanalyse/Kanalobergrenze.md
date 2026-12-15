@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Kanalobergrenze
@@ -19,6 +19,8 @@ aktualisiert: 2026-12-14
 ## Kurzdefinition
 
 - Die Obergrenze des dynamischen Kanals ist die Folge der höheren Pivot-Hochs. Das dritte Pivot-Hoch definiert die obere Region.
+- Die Overbought-Position-Line ist die Parallele zur Support Line durch das erste Rallyhoch zwischen zwei aufeinanderfolgenden Unterstützungspunkten im Aufwärtstrend und markiert, wo die Aktie überkauft zu werden neigt.
+- Im Abwärtstrend begrenzt die Supply Line durch zwei aufeinanderfolgende Rallyhochs die folgenden Rallys.
 
 ## Kernaussagen
 
@@ -40,6 +42,9 @@ aktualisiert: 2026-12-14
 - In einem steigenden Markt heißt die obere Linie eines Trendkanals Return-Linie.
 - Zwei parallel gezeichnete Abwärtstrendlinien bilden einen Trendkanal.
 - Das Measuring Objective wird als maximaler Abstand zwischen Preis und Trendlinie berechnet; im Beispiel wäre der Bullenmarkt-Gipfel im März 2000 der richtige Messpunkt gewesen.
+- Wechselnde Kauf- und Verkaufswellen können einen Kanal bilden, dessen obere und untere Grenzen durch eine Serie von Hochs und Tiefs innerhalb paralleler oder nahezu paralleler Linien erkennbar sind.
+- Stoppt die Preisbewegung vor einer etablierten Overbought-Linie oder zieht sie sich davon weg, deutet das häufig auf einen bevorstehenden Tempowechsel oder Trendwechsel; Ausmaß und Gültigkeit sind mit allen anderen technischen Faktoren zu beurteilen.
+- Nahe einer Supply Line oder einer Overbought-Position-Line ergeben sich häufig Gelegenheiten zu verkaufen oder short zu gehen.
 
 ## Funktionsweise
 
@@ -75,6 +80,10 @@ aktualisiert: 2026-12-14
 
 - Im Euro-Future markiert ein Anstieg über die obere Linie eine manische Episode, Buchstabe M. Am rechten Rand steigt der Euro sehr nahe an seiner oberen Linie.
 - Im SIX-Chart mit 6-Prozent-Kanal prallt Fläche C von der oberen Linie ab, Fläche E legt mit einem neuen MACD-Rekordhoch einen erneuten Test nahe, und Fläche G ist Verkauf und Short an der oberen Linie mit bärischer Divergenz zwischen E und G.
+- Bei U. S. Steel markiert nach der Support Line M-O die Parallele durch das Rallyhoch N, verlängert nach P, eine Zeit lang die Grenze späterer Aufwärtswellen; N-P ist die Overbought-Position-Line.
+- Auf dem 3-Punkt-Figure-Chart von American Tobacco B ist a-b die Overbought-Linie des Anstiegs A-B.
+- Die Supply Line durch die Rallyhochs 35 5/8 (D) und 33 7/8 (K), gezogen als der Preis auf 30 1/8 nahe L reagiert hatte, half die ungefähren Grenzen späterer Rallys zu bestimmen, bis die Seitwärtsbewegung nach M einen Schrittwechsel anzeigte.
+- Die technische Rally nach dem Selling Climax wurde bei G gestoppt, als sie sich der Supply Line A-B-C näherte, innerhalb des Winkels der ersten Abwärtswelle.
 
 ## Unterschiedliche Quellenpositionen
 

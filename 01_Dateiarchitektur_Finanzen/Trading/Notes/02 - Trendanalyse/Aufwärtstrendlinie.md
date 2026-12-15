@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-15
 ---
 
 # Aufwärtstrendlinie
@@ -19,6 +19,8 @@ aktualisiert: 2026-12-13
 ## Kurzdefinition
 
 - Die Aufwärtstrendlinie entsteht dynamisch aus aufeinanderfolgenden höheren Pivot-Hochs und höheren Pivot-Tiefs, während die Position aus dem Ausbruch gehalten wird.
+- Eine Support Line kennzeichnet den Anstiegswinkel eines Bullen-Swings, indem sie durch zwei aufeinanderfolgende Unterstützungspunkte, die Tiefs zweier aufeinanderfolgender Reaktionen, gelegt wird.
+- Eine Overbought-Position-Line wird parallel zur Support Line durch den ersten Widerstandspunkt, das Rallyhoch, gezogen, der zwischen zwei aufeinanderfolgenden Unterstützungspunkten im Aufwärtstrend liegt.
 
 ## Kernaussagen
 
@@ -33,6 +35,26 @@ aktualisiert: 2026-12-13
 - Bedeutung entsteht aus der Länge, aus der Zahl der Berührungen oder Annäherungen und aus dem Steigungswinkel; die längere Linie ist die bedeutsamere.
 - Im Beispiel war die bedeutsamste Linie länger, mehrfach berührt oder angenähert und nicht zu steil; die größte anschließende Bewegung ist nicht das Auswahlkriterium.
 - In einem steigenden Markt heißt die obere Linie eines aus parallelen Trendlinien gebildeten Kanals Return-Linie.
+- Der Schritt, also der Schwung, einer Aufwärtsbewegung zeigt sich im aufwärts gerichteten Winkel der täglichen Vertikalbalken.
+- Flacht die Preisbewegung im Anstieg ab oder wölbt sie sich, kann die Nachfrage absterben oder auf ein überlegenes Angebot treffen.
+- Beginnt eine Bewegung sich in der Nähe einer etablierten Trendlinie abzuebnen, ist das eine Geste, nach weiteren Anzeichen eines Tempowechsels oder Trendwechsels zu suchen.
+- Der Winkel des Anstiegs kann eine Zeit lang gemächlich sein und sich dann schärfer aufrichten, wenn die ursprüngliche Nachfrage durch frische Käufe der Sponsoren und des Publikums erneuert wird; ein schneller Anstieg kann auch mit langsameren weiteren Gewinnen weitergehen.
+- Unter diesen Bedingungen werden die Trendlinien auf den neu etablierten Schritt verlegt; der bloße Bruch einer Trendlinie darf nicht für bare Münze genommen werden.
+- Trendlinien helfen zu beurteilen, wo der Preis auf Reaktionen gestützt werden kann, wo er auf Rallys auf Widerstand trifft und wo er sich einer kritischen Lage nähert, und sie helfen, einen Trendwechsel zu sehen, bevor er eintritt.
+- Besondere Gelegenheiten liegen oft im Kauf oder Decken nahe einer Support Line oder einer Oversold-Position-Line.
+- Nachdem die Support Line M-O steht, markiert die Parallele durch das zwischenliegende Rallyhoch N, verlängert nach P, eine Zeit lang die Grenze späterer Aufwärtswellen, die Punkte, an denen die Aktie überkauft zu werden neigt.
+- Auf dem Figure Chart kam die Support Line B-C hinzu, weil der Schwung der nächsten Bullenphase zunahm; a-b ist die Overbought-Linie des Anstiegs A-B.
+- Stoppt der Preis vor einer Overbought-Linie oder zieht er sich davon weg, deutet das häufig auf Tempowechsel oder Trendwechsel.
+- Trendlinien auf großen und mittleren Bewegungen sind wichtiger als kleine, und aus ihnen allein sind keine abschließenden Schlüsse zu ziehen.
+- Das Volumen beurteilt die Qualität von Angebot und Nachfrage, wenn der Preis sich etablierten Trendlinien nähert.
+- Winkel von Anstiegen und Rückgängen gehören unter die Einflüsse der Preisbewegung.
+- Die Trend-Unterstützungslinien A-B und B-C machen die bärischen Implikationen jeder weiteren Seitwärtsbewegung sichtbar; zu vergleichen ist U.S. Steel um das Top vom März 1937.
+- Die flache Rezession auf 23 1/4 um Weihnachten bricht den Winkel des Anstiegs von 18 5/8 am 8. Dezember auf 23 3/8 am 19. Dezember, stirbt aber über der Hauptunterstützungslinie A-B, während das Volumen prompt abnimmt; die Aktie wird gestützt und wird wahrscheinlich wieder rallyen. Viel hängt davon ab, wie sie sich erholt.
+- Das Brechen des Aufwärtsschritts von A nach B bestätigt vorläufig das vorläufige Angebot um die Dezember-Hochs.
+- Kauf-Test Nr. 6 sind höhere Unterstützungen, Kauf-Test Nr. 7 höhere Tops; beide werden am Vertikal- oder Figure-Chart bestimmt.
+- Der Aufwärtsschritt gilt als gebrochen, wenn Unterstützungslinien verletzt werden; das ist ein Verkaufs-Test und wird am Vertikal- oder Figure-Chart gelesen.
+- Kommt der Kurs auf höherem Niveau zur Ruhe und schieben sich die Tiefs bei ziemlich gleichbleibendem Volumen nach oben, sieht das nach gutem Kaufen aus.
+- Runden die Böden der täglichen Bewegung nach oben, ist der Markt in diesem Titel ausverkauft.
 
 ## Funktionsweise
 
@@ -53,9 +75,17 @@ aktualisiert: 2026-12-13
 
 - Fehlende Pivots sind eine frühe Warnung, dass kein anhaltendes Momentum da ist. Jeder Ausbruch hat anderes Momentum und eine andere Dauer, und das Lehrbuchbild erscheint nicht jedes Mal.
 - Folgen die Pivots keinem logischen Muster, ist der Markt potenziell schwach und kann in eine Stauzone auf etwas höherem Niveau zurückfallen.
+- Ab Z ist zu warten, bis die Aktie in der Spanne 46–51 neue entschiedene Anzeichen gibt, bevor Trendlinien wieder helfen; neue Linien brauchen eine weitere Serie mittlerer Bewegungen, und Linien auf kleinen Schwankungen führen zu täuschenden Schlüssen.
 
 ## Beispiele
 
+- Nachdem die Support Line M-O steht, markiert eine Parallele durch das zwischenliegende Rallyhoch N, verlängert nach P, eine Zeit lang die Grenze späterer Aufwärtswellen, also die Punkte, an denen die Aktie überkauft zu werden neigt.
+- Die Support Line M-Q der ersten Phase der Bullenkampagne: nach dem scharfen Lauf auf 40 (T) war der dreitägige Rücklauf eine normale Korrektur, und der weitere Dip auf 35 7/8 (U) prallte sofort zurück und schloss am Hoch, als der Preis die Linie fast berührte.
+- Nach dem Mark-up auf 46 7/8 wurde die Support Line von U nach X neu gelegt, weil der zunehmende Schwung des Anstiegs ab X eine neue Phase brachte und der Operator die Kampagne möglicherweise beeilen wollte.
+- Die Reaktion auf 47 1/2 brach die kleine Support Line X-Y und warnte früher, dass das scharfe Tempo von X nach Y nicht anhalten müsse.
+- Der Bruch der vorläufigen Support Line H-J am 27. Juni bei K wurde verworfen: kein Follow-through abwärts, engere Bewegung, höhere Hochs und Tiefs, Volumen zu auf Rallys und ab auf Rückgängen; die Linie war nur ein vorübergehendes Aufwärtstempo, bis mehr schwimmendes Angebot aufgenommen war.
+- Auf dem 3-Punkt-Figure-Chart von American Tobacco B war A-B eine vorläufige Support Line; B-C kam später hinzu wegen des zunehmenden Schwungs der nächsten Bullenphase, und a-b ist die Overbought-Linie des Anstiegs A-B.
+- Bei Anaconda läuft die Support Line F-H durch die aufeinanderfolgenden Tiefs vom 6. und 20. August; zwischen F-H und der flachen Hochlinie bei 13 1/2–13 3/8 genügt ein kleiner Abwärtsstoß, um den Winkel von F-H zu brechen.
 
 ## Unterschiedliche Quellenpositionen
 

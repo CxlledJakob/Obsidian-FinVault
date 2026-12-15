@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Marktbreite
@@ -23,6 +23,7 @@ aktualisiert: 2026-12-14
 - Der New-High-New-Low-Index verfolgt die Marktführer, indem er die Zahl der New Lows von der Zahl der New Highs abzieht: NH-NL gleich New Highs minus New Lows.
 - Aktien, die an einem Tag das höchste Niveau des Jahres erreichen, führen in der Stärke. Aktien, die am selben Tag auf den tiefsten Stand des Jahres fallen, führen in der Schwäche.
 - Nach Elders Erfahrung ist der NH-NL der beste führende Indikator des Aktienmarkts.
+- Das Position Sheet verzeichnet nach den Charts, ob jede Aktie bullisch, bärisch oder neutral ist, und in welchem Grad: Position 1 kurzer Anstieg, Position 2 langer Anstieg, Position 3 kurzer Fall, Position 4 langer Fall. Ein Leerraum in allen vier Spalten ist neutral, Position 5; für neutral ist keine eigene Spalte vorgesehen.
 
 ## Kernaussagen
 
@@ -76,6 +77,10 @@ aktualisiert: 2026-12-14
 - Bärische Verschlechterungsmuster des NH-NL warnen vor kommenden Rückgängen, weil die Führung sich nach hinten verlagert, bevor die Breite zurückweicht.
 - Rückgänge enden und Rallys beginnen, wenn der NH-NL aus dem negativen in das positive Gebiet dreht. Diese Signale arbeiten besonders gut, wenn der S&P überverkauft ist, also nahe seiner unteren Kanallinie.
 - Handelsbotschaften sind besonders stark, wenn unabhängige Signale einander bestätigen.
+- Der Trend des Gesamtmarkts wird am Position Sheet zuerst an den langen Moves gelesen, Position 2 auf der Bullenseite und Position 4 auf der Bärenseite.
+- Im Beispiel stehen 40 Aktien in Position 2 und 10 in Position 4. Die 10 verteilen sich auf 7 in der ersten Spalte, keine in der zweiten, 1 in der dritten und 2 in der vierten. Das ist 4 zu 1 für die Bullenseite, und die Summary wird mit einem Kreuz unter Position 2 als aufwärts eingetragen.
+- Zeigt der Trendchart der Durchschnitte ebenfalls aufwärts, kommt auch dort ein Kreuz unter Position 2, und die Position soll long sein; Short und Neutral werden gestrichen.
+- Widersprechen Summary und Trendchart, Position 2 gegen Position 4 oder umgekehrt, werden die Schlüsse sorgfältig neu geprüft. Ein so glatter Widerspruch ist nicht wahrscheinlich.
 
 ## Funktionsweise
 
@@ -95,6 +100,17 @@ aktualisiert: 2026-12-14
 - Zu beobachten sind neue Gipfel und Täler der A/D-Linie, nicht ihre absoluten Stände, die vom Startdatum abhängen.
 - Kaum jemand nutzt heute noch den TRIN, der im ursprünglichen Trading for a Living ein eigenes Kapitel hatte, und nur sehr wenige verfolgen den TICK.
 - Der Most Active Stocks Indicator ist eine Advance-Decline-Linie der 15 aktivsten Aktien der New York Stock Exchange und war ein Big-Money-Indikator. Heute nutzt ihn kaum noch jemand.
+- Die Schlüsse können deduktiv vom Allgemeinen zum Besonderen laufen, erst Gesamtmarkt, dann Gruppendurchschnitte, dann Einzeltitel, oder induktiv vom Besonderen zum Allgemeinen, erst Einzeltitel, dann Gruppen, dann der Gesamtmarkt. Jeder Weg trägt allein; der induktive braucht mehr Geschick, Urteil und etwas mehr Zeit. Am besten prüfen beide einander.
+- Die Aktien stehen auf dem Blatt unter ihren Gruppenüberschriften, sodass die Lage der Gruppen auf einen Blick sichtbar wird.
+- Für das Studium genügen 20 Aktien. Für echte Operationen sind mindestens 50, besser hundert oder mehr, zu führen, damit die Auswahl breit ist und die Stichprobe ein repräsentativer Querschnitt des Gesamtmarkts wird.
+- Zuerst werden die Figure Charts aus den Daily Stock Chart Reports fortgeschrieben, 50 bis 100 oder 200 Aktien, beim Lernen nur 20. Sieht eine Aktie nach flüchtiger Prüfung vielversprechend aus, wird für sie ein Vertikalchart angelegt.
+- Im Beispielblatt stehen in Position 2 in der ersten Spalte 7 Aktien, in der zweiten 12, in der dritten 17 und in der vierten 4, zusammen 40. Auf der Bärenseite stehen insgesamt 10 Aktien in Position 4.
+- Der Technical Position Barometer trägt die vier Summen als Kurven auf kariertes Papier mit zehn Karos je Inch. Die obere Hälfte nimmt die Positionen 1 und 3, die untere die Positionen 2 und 4. Die Skala richtet sich nach der Zahl der Aktien: bei 100 Aktien wie im Muster, bei nur 25 Aktien von 0 bis plus 25 aufwärts und von 0 bis minus 25 abwärts. Positionen 1 und 2 werden von der Null- oder Basislinie aufwärts gezeichnet, 3 und 4 abwärts.
+- Kurve 1, die Rallys, liegt über der oberen Basislinie der kleinen Moves, Kurve 3, die Reaktionen, darunter. Kurve 2, die Advances, liegt über der unteren Basislinie der großen Schwünge, Kurve 4, die Declines, darunter.
+- Jeder Punkt sitzt dort, wo die Senkrechte des Datums die Waagerechte der Aktienzahl schneidet. Für Position 3 wird von der oberen Basislinie nach unten gemessen, für Position 4 von der unteren.
+- An den Kurven ist auf einen Blick zu sehen, ob die Zahl der Aktien für kleine Moves oder für große Schwünge von Tag zu Tag zu- oder abnimmt, und daraus, ob die Marktposition stärker oder schwächer wird. Engagements im Handel und Investment richten sich danach. Das Barometer warnt vor bevorstehenden kleinen und intermediären Moves im Markt.
+- Vor jeder Änderung der Einzelpositionen oder der Summary eines Tages wird die Summary tabelliert oder gechartet, weil diese fortlaufende Aufzeichnung ein wertvoller Trend-Vorhersager ist.
+- Wahlweise kommen Doppelspalten für die erwartete Punktzahl jedes Titels hinzu, damit auf einen Blick sichtbar wird, welche Gruppe und welche Aktien die größte wahrscheinliche Punktzahl auf jeder Marktseite bieten, für kleine oder große Schwünge. Dieselbe Punktzahl kann auch farbig an die Stelle des Kreuzes treten. Täglich wird sie auf die noch offenen Punkte des ursprünglichen Ziels gekürzt oder, wenn nötig, erhöht.
 
 ## Voraussetzungen
 
@@ -107,6 +123,11 @@ aktualisiert: 2026-12-14
 - In einem Voting-Schema würde eine Long-Position gehalten, wenn mehr als 50 Prozent der Divergenzindikatoren im Zustand +1 sind, andernfalls eine Short-Position.
 - Bei einem Fractional-Position-Schema würde eine anteilige Long- oder Short-Position gehalten und angepasst, sobald sich der Nettoanteil von long zu short ändert.
 - Weil einzelne Aktien weitgehend von breiten Markttrends abhängen, kann der NH-NL entscheiden, wann die eigenen Aktien zu kaufen oder zu verkaufen sind. Außerdem lassen sich damit Vehikel handeln, die den breiten Markt abbilden, etwa die S&P-E-Mini-Futures.
+- Das Position Sheet hilft, Gruppenbewegungen vorherzusehen, die besten Gelegenheiten zu wählen, Wendepunkte einzelner Aktien zu beurteilen, den Trend der Industriegruppen und den Trend des Gesamtmarkts zu beurteilen.
+- Wyckoff hat die Methode etwa fünfzehn Jahre vor diesem Text, 1916, entworfen und seitdem mit großem Erfolg benutzt.
+- Bei einer Stunde oder mehr am Tag lässt sich das Blatt neben den anderen Aufzeichnungen leicht führen und sollte geführt werden. Wer den Markt gründlich versteht und wenig Zeit hat, kann später darauf verzichten und dieselben Ergebnisse über Gruppendurchschnitte holen.
+- Die Kreuze werden täglich eingetragen, oder alle zwei bis drei Tage, mindestens einmal je Woche. Täglich ist am besten, weil eine Aktie ihre Position jederzeit wechseln kann. Ein Wechsel ist immer zu erwarten.
+- Vor einem Engagement muss die Position der einzelnen Aktie mit dem Trend des Gesamtmarkts harmonieren; sonst werden andere gesucht, die im vorherrschenden Trend liegen.
 
 ## Regeln und Kriterien
 
@@ -135,6 +156,10 @@ aktualisiert: 2026-12-14
 
 ## Beispiele
 
+- Die Tageszusammenfassung von 1929 liest vom 1. bis 12. März, mit Auslassung des 3. und 10., für Position 1 die Zahlen 156, 125, 100, 97, 105, 101, 89, 86, 98 und 106, für Position 2 die Zahlen 149, 143, 132, 130, 132, 132, 130, 127, 120 und 111, für Position 3 die Zahlen 63, 68, 110, 110, 81, 81, 96, 106, 104 und 100, für Position 4 die Zahlen 10, 11, 12, 12, 13, 14, 15, 16, 17 und 18.
+- In dieser Tabelle nimmt die Zahl der Aktien in Position 2 allmählich ab und die Zahl in Position 4 tendenziell zu. Das warnt, gegenüber der Bullenseite des Gesamtmarkts vorsichtig zu werden, besonders bei den Einzeltiteln, die Position 4 entwickeln.
+- Position 1 nimmt vom 1. bis 12. März beharrlich ab und Position 3 tendenziell beharrlich zu; das warnt im Voraus vor einem bevorstehenden Rücksetzer im Gesamtmarkt.
+- Ein Muster des Technical Position Barometer beruht auf der täglichen Analyse von 360 einzelnen Aktien von Ende Februar bis Anfang August 1929.
 
 ## Unterschiedliche Quellenpositionen
 

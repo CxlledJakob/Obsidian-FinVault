@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Multi-Timeframe-Trend
@@ -197,6 +197,17 @@ aktualisiert: 2026-12-14
 - Jeder Zeitrahmen verhält sich zum längeren und zum kürzeren ungefähr um den Faktor fünf.
 - Welcher Zeitrahmen der Lieblingszeitrahmen ist, den nennt das Triple Screen den Zwischenzeitrahmen. Der langfristige ist eine Größenordnung länger, der kurzfristige eine Größenordnung kürzer.
 - Den Zwischenchart darf man nicht ansehen, bevor der längere Zeitrahmen geprüft und dort die strategische Entscheidung gefallen ist.
+- Im hier vertretenen Handel sind zwei Trends zu beachten: der unmittelbare Trend für aktive Trader, die auf den kleinen Schwingungen ein- und aussteigen, und der Trend der Zwischenschwingungen von 5 bis 30 oder mehr Punkten, der die meisten gesteuerten Kampagnen umfasst.
+- Floor-Trader an der New York Stock Exchange zahlen keine Kommissionen und können auf dem unmittelbaren Trend manchmal mehrmals am Tag drehen.
+- Der Tages-Vertical-Chart wird am meisten benutzt, weil er empfindlicher ist und unmittelbaren historischen Wert hat.
+- Wochen- und Monats-Vertical-Charts halten die Perspektive der langen Bewegungen und die Lage im großen Bullen- oder Bärenzyklus. Für das Timing der Verpflichtungen und das Erkennen der Wendepunkte sind die Tagescharts wirksamer.
+- Der 1-Punkt-Figure-Chart zeigt die Ziele der unmittelbaren oder kürzeren Schwingungen. Der 3-Punkt-Chart führt zum allgemeinen Trend, gibt die weite Perspektive und die wahrscheinlichen Ziele der großen Schwingungen.
+- Die Ziele von 1-Punkt- und 3-Punkt-Chart bestätigen sich häufig gegenseitig, aber nicht in allen Fällen. Bei einem deutlichen Unterschied folgt man der konservativeren Anzeige.
+- Kleine Schwingungen bauen sich schließlich zu großen auf.
+- Den 3-Punkt-Chart vergleicht man mit dem 1-Punkt-Chart besonders bei den wichtigeren, also den langen Bewegungen.
+- Für sehr teure oder extrem volatile Aktien, die schnellen Läufer, kann der 5-Punkt-Chart befriedigender sein.
+- Ein Wave Chart erlaubt die detaillierte tägliche Analyse dessen, was die Trend-Charts zeigen.
+- Die Verdichtung der Figure-Chart-Bewegungen auf Umkehrungen von mindestens drei Punkten hilft, Richtung und wahrscheinliche Distanz der wichtigeren Bewegungen von Markt, Einzelaktien oder Gruppen zu schätzen.
 
 ## Funktionsweise
 
@@ -236,6 +247,12 @@ aktualisiert: 2026-12-14
 - Die dritte Leinwand ist die Einstiegstechnik und lässt Spielraum. Mit Live-Daten kann man in einen noch kürzeren Zeitrahmen gehen, sonst im selben Zwischenzeitrahmen bleiben.
 - Das Impulse-System färbt jeden Balken grün, wenn es bullisch ist, rot, wenn es bärisch ist, und blau, wenn es neutral ist. Es sagt nicht, was zu tun ist. Es ist eine Zensur dessen, was verboten ist.
 - Ist das Impulse-System rot, verbietet es den Kauf. Ist es grün, verbietet es das Shorten. Blau erlaubt beide Richtungen. Wer kaufen will, wartet, bis der Wochenchart nicht mehr rot ist. Wer shorten will, stellt sicher, dass er nicht grün ist.
+- Deduktiv wird erst Position und Trend des Gesamtmarkts bestimmt, dann Position und Trend der Gruppendurchschnitte, zuletzt Position und Trend der Einzeltitel. Getrennt werden Titel, die schneller oder im Gleichklang mit dem Markt laufen sollen, von solchen, die gegen den Trend oder gar nicht laufen dürften.
+- Induktiv werden zuerst die Einzeltitel analysiert, unter die Gruppenüberschriften geordnet, daraus Position und Trend der Gruppen bestimmt und aus dem Übergewicht der Gruppen der Gesamtmarkt prognostiziert.
+- Beide Wege sind einzeln brauchbar; zusammen prüft einer den anderen. Der Weg vom Besonderen zum Allgemeinen braucht mehr Geschick, Urteil und etwas mehr Zeit.
+- Eine Aktie kann zugleich bullisch für einen kurzen Anstieg und bärisch für einen langen Abwärtsschwung sein: American Radiator in der vierten Spalte hat einen abwärts gerichteten Haupttrend und ist dennoch eine Rally schuldig.
+- Westinghouse steht in den Positionen 2 und 3: langer Move aufwärts, im Zeitpunkt des Eintrags aber eine Reaktion wert.
+- Vor dem Engagement muss die einzelne Aktie mit dem Trend des Gesamtmarkts harmonieren.
 
 ## Voraussetzungen
 

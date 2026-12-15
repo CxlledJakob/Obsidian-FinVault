@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Breakdown
@@ -25,6 +25,27 @@ aktualisiert: 2026-12-14
 - Wird eine Unterstützungslinie gebrochen, kann sie zum neuen Widerstandsniveau werden.
 - Werden Unterstützung oder Widerstand gebrochen, kehren sie die Rollen um.
 - Entwickelt sich ein Keil in einem Bärenmarkt, gehören zu einer scharfen Preisbewegung eine deutliche Volumenausweitung und ein entschiedener Preisbruch. Die Volumenausweitung beim Abwärtsbruch ist nicht zwingend und betont die Stärke, weil sie Verkaufsdruck anzeigt und nicht bloß fehlende Käufer.
+- Erscheint ungewöhnliches Volumen beim Bruch durch eine wohldefinierte Trading Range, zeigt es wahrscheinlicher die Fortsetzung in Bruchrichtung als das Ende der Bewegung. Unten nimmt dabei das Angebot stark zu, angeregt durch den Bruch der Unterstützungslinie. Ob die Ausdehnung gelingt, hängt vom bestehenden Marktzustand ab.
+- Ein Volumenschub, der den Bruch einer Handelsspanne begleitet, ist kein Selling Climax. Ein Selling Climax erscheint nach einer ausgedehnten oder wohlentwickelten Abwärtsbewegung. Der Bruchumsatz zeigt eine große Zunahme des Angebots.
+- Stetig steigendes Volumen auf dem Weg zu den jüngsten Unterstützungslinien sagt im Voraus, dass diese früheren Tiefs nicht halten.
+- Der entscheidende Bruch des Rückgrats des Anstiegs, Schluss nahe am Tief bei Volumen, das gegen alle früheren Reaktionen sehr hoch bleibt, zeigt den Rückzug der Gebote unter dem Markt.
+- Der Bruch in neues Tiefgebiet bestätigt die vorigen Hinweise und gibt Gelegenheit, die Short-Linie durch weiteres Pyramiding der schwächsten Aktien zu vergrößern.
+- Der Ausbruch aus der früheren Handelszone nach unten auf entschieden steigendem Volumen heißt, dass die Liquidation wieder aufgenommen wird.
+- Nach dem Bruch eines kritischen Stützniveaus zeigt konstant erhöhtes Volumen, dass die Liquidation wieder aktiv und schwer ist. Vom Standpunkt des Haupttrends bleibt der Bruch früherer zyklischer Tiefs bärisch, auch wenn sich verkürzende Abwärtsstöße auf vergleichsweise hohem Volumen vor einem möglichen kleineren Wendepunkt warnen.
+- Fällt der Kurs auf 55 und damit unter alle bisherigen Unterstützungen bei 56, kommt er in neues Tiefgebiet und steht auf dem Sprungbrett für ein schnelles Markdown mit der Aussicht auf einen wichtigen Einbruch.
+- Hat der Operator seine 25.000 Aktien leerverkauft und alle Kauforders gestrichen, meldet der Specialist wichtigen Floor Tradern, für die nächsten 8 oder 10 Punkte sei keine Unterstützung da; gemeinsam raiden sie die Aktie auf 50, wo er die Shorts deckt.
+- Ein Bruch auf 58 oder 55 würde Bethlehem durch die früheren Unterstützungen bei 60 bis 59 auf ein neues Tief tragen.
+- Bleibt bei der Rückkehr auf 60 bis 59 jeder Rebound aus, ist die Unterstützung unzureichend, und die Aktie bricht auf die ersten Ziele um 58 bis 55 durch.
+- Ein Abgeben auf 48 unter die Linie bei 50 ist erst dann ein Shake-out und kein gültiger Bruch, wenn der Verlust sofort scharf zurückgeholt wird.
+- Stetig tiefere Böden bei 48, 46 und 45 und abwärts geneigte Hochs kündigen den Bruch des Stützgebiets von Dezember und Januar an; die Verletzung dieser alten Tiefs dürfte einen Liquidationsschub freilegen.
+- Der 3-Punkt-Chart zeigt, dass die Aktie auf dem Weg nach unten an den früheren natürlichen Stützpunkten nicht einmal augenblicklich halten konnte.
+- U.S. Steel durchschlägt nach zwei fehlgeschlagenen Rallys auf 78 beim dritten Anlauf die alte Unterstützung bei 75 und läuft weitere etwa zwölf Punkte bis auf das tiefe volle Niveau 63 Anfang Oktober.
+- Anaconda brach am Montag, dem 16. Juli, aus der kleinen Trading Range 14 1/4–15 1/8 bei steigendem Volumen, im Gleichklang mit der Liquidation des Gesamtmarkts; der Druck hielt ohne Anzeichen von Rallykraft bis zum 26. Juli an.
+- Eine schwache Rally, die so nahe am Gefahrpunkt bei 10 erstirbt, schafft die Möglichkeit, dass frischer Druck oder ein entschlossener Verkaufsstoß den Preis durch das kritische Tief vom 26. Juli zwingt und frische Liquidation freisetzt.
+- Zwischen der Support Line F-H und der flachen Hochlinie bei 13 1/2–13 3/8 genügt ein kleiner Abwärtsstoß, um den Winkel von F-H zu brechen.
+- Ein entschiedener Bruch einer mittleren Trendlinie impliziert gewöhnlich eine relativ weiter reichende Fortsetzung in Durchbruchsrichtung als der Bruch einer kleinen Linie.
+- Ausnahme: steht der Markt so, dass ein Wechsel des kleinen Trends zugleich einen neuen mittleren oder großen Trend anzeigt, gilt diese Abstufung nicht.
+- Der Dip am 30. und 31. Juli auf leichtem Volumen sagte, dass das Tief wahrscheinlich nicht verletzt wird, weil der frühere Druck nicht erneuert wurde.
 
 ## Funktionsweise
 
@@ -65,6 +86,12 @@ aktualisiert: 2026-12-14
 
 ## Beispiele
 
+- Am 28. August bricht der Preisindex bei 409 durch die vorherige Unterstützung, die Tiefs bei 412. Das entspricht Periode 3 dieses Tages.
+- Der erste Versuch, die Pattstellung bis 13 Uhr durch Herunterbieten zu brechen, scheitert: die Welle dauert länger, Aktivität und Volumen bleiben gering, das Angebot ist schlechte Qualität, und der Index stoppt über dem Morgentief.
+- Am 29. August bringt Periode 5 eine neue Flut von Angeboten und bricht die Unterstützung vom Montag um 409.
+- Auf dem nächsten Abwärtsstoß, Periode 7, lässt die Aktivität nach, weil der Preis sich dem Tief vom 24. August nähert und der Fall vom Frühhoch sehr steil war. Erwartet wird eine technische Rally, indem Floor-Trader die am Morgen verkauften Shorts decken.
+- Danach fällt der Index auf 390, erholt sich, verteilt erneut um 415 bis 419, bricht auf 399 und steigt angeschoben auf ein zweites Top bei 417, von dem der mittlere Abwärtstrend bis 321 läuft.
+- Am 3. und 4. September misslingt der Versuch, den Markt durch die kritischen Unterstützungen vom 28. und 29. August nach unten zu treiben, weil auf den Abwärtswellen keine Liquidierung guter Qualität erscheint.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Paper Trading
@@ -87,6 +87,16 @@ aktualisiert: 2026-12-14
 - Wer am Tagesende die Daten lädt, die Hausaufgaben macht, die Orders für den nächsten Tag aufschreibt, die Eröffnung beobachtet, die Einstiege festhält, den Markt jeden Tag verfolgt und Ziele und Stops anpasst, und das mehrere Monate hintereinander ohne einen Tag auszulassen, hat die Disziplin für echtes Geld.
 - Ein impulsiver Mensch, der zur Unterhaltung handelt, kann so nicht auf dem Papier handeln, weil es echte Arbeit verlangt.
 - Man kann ein Konto bei einer der Websites für Paper Trading öffnen, die Orders eingeben, prüfen, ob sie ausgelöst wurden, die Fills notieren und alle Paper-Trades ins Spreadsheet und ins Trading-Tagebuch eintragen. Wer das mehrere Monate täglich durchhält, hat die Disziplin für erfolgreiches echtes Trading.
+- Papierhandel ist der preiswerte Weg, Erfahrung zu sammeln und zu prüfen, ob das Gelernte sitzt, bevor mit wirklichen Dollar gehandelt wird. Erst wird studiert, dann folgt die Lehre, dann die Praxis.
+- Manche lehnen ihn ab, weil er dem Poker ohne Einsatz gleiche. Der größere Ertrag kommt, wenn die erste Reihe wirklicher Geschäfte stimmt und danach keine großen Chancen und keine vernichtenden Verluste mehr vorkommen.
+- Ist eine Aktie Kauf oder Leerverkauf, wird sie ins Buch geschrieben, als ginge die Order an den Broker. Der Ausführungskurs wird beim Broker erfragt oder am Abend oder nächsten Morgen in der Zeitung festgestellt. Im Zweifel wird der schlechtere Kurs genommen. Die Kommission kommt dazu. Beim Schließen werden Kommission und Steuer gerechnet, und in die Verlustspalte kommt bei einem Long zusätzlich Zins von 6 Prozent auf den Kaufbetrag, als wäre wirklich über einen Broker gekauft worden.
+- Verlierende Papiertrades werden mit den gelungenen verglichen, die Ursache wird gesucht und bei der nächsten Reihe korrigiert. Nach fünfzig oder hundert solchen Trades ohne Risiko zeigt sich, ob die richtigen Aktien zur richtigen Zeit gewählt werden. Die schwachen Stellen werden studiert.
+- Auch auf dem Papier liegt sofort ein Stop auf jeder Position, genau wie mit wirklichem Geld. Nur so zeigt sich, wann das Urteil falsch ist. Die Strafe für falsches Urteil ist der Verlust.
+- Erst nach einem erfolgreichen Lehrgang auf dem Papier wird mit Geld gearbeitet, vorher nicht. Kapital ist zum Lernen am Anfang nicht nötig. Die Kenntnis der Markttechnik ist zu Beginn viel mehr wert als Kapital.
+- Der Beginn mit wirklichem Geld erfolgt in Posten von zehn oder fünfzehn Stück, wie groß das Kapital auch ist. In diesem Stadium wird nicht versucht, Geld zu verdienen, sondern sich auszubilden.
+- Sind die Ergebnisse mit Geld schlechter als auf dem Papier, geht es zurück aufs Papier und später wieder zu Geld. Das Kapital soll aus Gewinnen aufgebaut werden.
+- Nichts und niemand darf zu überstürzten Verpflichtungen mit wirklichem Geld führen. Fehlt das Kapital, den Lehrgang durchzustehen, wird diese Lage hergestellt, bevor das erste Bargeschäft kommt.
+- Auf Papier wird so lange leerverkauft, bis das mit demselben Gleichmut geschieht wie der Long. Wer nur die Long-Seite kann, ist nur ein halber Händler.
 
 ## Risiken und Grenzen
 

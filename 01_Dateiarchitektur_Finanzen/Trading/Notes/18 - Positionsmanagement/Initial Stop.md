@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Initial Stop
@@ -92,6 +92,39 @@ aktualisiert: 2026-12-14
 - Einstieg, Ziel und Stop sind die drei Pflichtzahlen jedes Trades und werden aufgeschrieben, bevor Geld eingesetzt wird.
 - Auf dem Long-Tradebill bleibt der Soft-Stop im Kopf. Der harte oder katastrophale Stop ist die echte Order und darf nicht tiefer liegen als der Stop, der in Abschnitt 3 des Plans steht.
 - Nach dem Einstieg wird das Platzieren des Stops auf dem Tradebill abgehakt.
+- Am 17. Dezember ist eine Long-Position gerechtfertigt, wenn man nahe genug an den Tiefs hineinkommt, sodass die Stop-Orders zwei oder drei Punkte unter den Kaufpreisen etwa 1 bis 1 1/2 oder 2 Punkte unter dem Gefahrenniveau liegen, den Tiefs des Climax-Tages.
+- Die Stops der neuen Positionen vom 29. Dezember liegen unter dem Gefahrenpunkt, den Tiefs vom 17. Dezember.
+- Käufe auf dem Niveau der Reaktion zum 16. Januar sichert man, indem die Stops etwa einen Punkt unter die Unterstützungspunkte, die Tiefs, des 16. gelegt werden.
+- Die Schlusskurse zeigen Nettogewinn oder Nettoverlust und die Änderung des Drucks und damit, wo Stop-Orders zu platzieren sind.
+- Shorts werden mit Stops 1 bis 3 Punkte über dem Gefahrenniveau verkauft, das heißt über den Hochpunkten des Anstiegs.
+- Zusätzliche Shorts werden so nah wie möglich an den Gefahrpunkten der Einzelaktiencharts verkauft, sodass das Risiko in jedem Fall auf ein Minimum begrenzt ist.
+- Pyramidenverkäufe beim Bruch in neues Tiefgebiet werden mit Stop-Orders ein oder zwei Punkte über den Hochs des Vortags geschützt.
+- Shorts gegen ein Hochbieten auf ein neues Hoch werden mit Stops 1 3/8 bis 2 oder 3 Punkte über diesem Hoch geschützt.
+- Eine Long-Gelegenheit, wenn die Unterstützung auf kleinem Volumen hält, nur mit engem Stop. Beim Kauf im Ausbruch in neues Hochgebiet ebenfalls ein enger Stop, oder erst kaufen, wenn der Preis die früheren Hochs durchbricht.
+- Nach dem Mark-up liegen die Long-Stops etwa einen Punkt bei den Tiefs der verlassenen Handelszone, weil dieses Niveau jetzt die kritische Unterstützung ist.
+- Im Wellenbeispiel wird an der Stelle X in allen fünf Führern leerverkauft, mit einem Stop je Titel etwa 2 Punkte über dem Verkauf.
+- Wer dort noch nicht leer war, verkauft, sobald der Markt bei K zögert und zu sacken beginnt.
+- Ein zweites Los kann bei XX verkauft werden, knapp unter dem Tief J, das um 13:50 Uhr bei 384 lag; dieses zweite Los erhält denselben Stop wie das nachgezogene erste Los.
+- Kein Engagement, weder Anlage noch Spekulation, wird eingegangen, bevor feststeht, wo in dieser Aktie der Gefahrpunkt liegt.
+- Im Moment der Ausführung liegt ein Stop unter dem Gefahrpunkt beim Long und über dem Gefahrpunkt beim Leerverkauf.
+- Harriman schloss als Floor-Trader, wenn ein Trade einen halben bis einen Punkt gegen ihn lief. Wer volle Kommissionen zahlt und nicht auf dem Parkett steht, kann Verluste nicht so eng kappen, aber er kann sie begrenzen.
+- Kauf bei 50 mit auf 2 Punkte begrenztem Risiko: Verkauf von 100 XYZ zu 47 7/8 Stop. Berührt der Kurs 47 7/8, werden die 100 zum Markt verkauft. Leerverkauf bei 50 mit 2 Punkten Risiko: Kauf von 100 XYZ zu 52 1/8 Stop. Steigt der Kurs auf 52 1/8, wird zum besten danach erreichbaren Preis eingedeckt.
+- Im Voraus steht fest, wie viel auf das Urteil riskiert wird. Liegt man falsch, beendet der Stop die Position automatisch.
+- Je näher der Stop am Gefahrpunkt liegt, desto kleiner ist das Risiko. Er wird bei jedem Engagement sofort eingelegt, als Good till countermanded oder befristet auf die Woche oder den Monat.
+- Wird ein neuer Trade per Buy-Stop eröffnet, muss sofort ein zweiter Stop zur Risikobegrenzung liegen, so wie beim Hauskauf sofort die Feuerversicherung abgeschlossen wird.
+- Starre Regeln wie ein Stop zwei oder drei Punkte vom Ausführungskurs sind unklug. Willkürliche Stops von 2, 3 oder mehr Punkten nur dann, wenn Tape oder Chart weder ein Unterstützungs- oder Widerstandsniveau noch einen solchen Punkt zeigen und auch sonst keinen Hinweis geben, wo der Stop logisch liegt.
+- Der Stop soll so nahe am Gefahrpunkt liegen, wie es mit vernünftiger Sicherheit geht.
+- Bei sehr teuren Aktien können das 3 bis 5 Punkte unter einem Unterstützungspunkt oder -niveau sein, 3 bis 5 Punkte über einem Widerstandspunkt oder -niveau, derselbe Abstand unter oder über der Marke einer halben, also 50-Prozent-, Reaktion oder Rally, oder ungefähr derselbe Abstand unter einer klaren Trendunterstützungslinie oder über einer klaren Trendangebotslinie.
+- Bei mittelteuren Aktien sind es ungefähr 2 bis 3 Punkte, bei Aktien in Bereichen unter 50 Dollar ungefähr 1 bis 2 Punkte.
+- Im kurzen Schwung auf 3 bis 5 Punkte liegt der erste Stop viel näher am Gefahrpunkt und wird schneller zur Risikoverringerung nachgezogen als bei Verpflichtungen auf Zwischenschwünge von 10 bis 20 oder mehr Punkten.
+- Nach der Umkehr von Long zu Short wird auf die dann leeren 100 Stück ein Stop von 2 Punkten gelegt. Short 100 zu 73 bei einem Widerstand von 75 wird mit Kauf von 200 XYZ zu 75 1/8 Stop umgekehrt, und auf die dann langen 100 Stück kommt ein Stop von 2 Punkten.
+- Der Einstieg liegt so nahe an den auf Chart oder Tape gezeigten Gefahrpunkten, wie es geht. Der Stop folgt der Anforderung der Lage, nicht einer festen Punktzahl.
+- Stops werden nicht auf volle Zahlen gelegt. Long zu 65: nicht bei 64 oder 63, sondern bei 63 5/8 oder 62 7/8.
+- Ein Verlust tut keinen ernsthaften Schaden, weil das Risiko mit einer Stop-Order begrenzt wurde. Rückschläge gehören zum Geschäft und werden so hingenommen.
+- In den Kurzschwung-Kampagnen mit im Schnitt einer Position im Monat blieb jeder der fünf oder sechs Verlusttrades klein, weil auf jedem Trade ein Stop lag.
+- Beim Aufstocken liegt der erste Stop etwa drei Punkte oder weniger vom ersten Kurs, und auf jedes weitere Lot ein Stop etwa drei Punkte von dessen Kurs.
+- Jedes Lot trägt einen eigenen Stop. War das erste Urteil falsch, hätte der Stop mit einem kleinen Verlust herausgenommen. Nachzukaufen oder nachzuverkaufen, um den Einstand zu mitteln, widerspricht dem.
+- Ein Rat ohne die richtigen Stop-Kurse und ohne das fortlaufende Nachziehen dieser Stops ist schlimmer als nutzlos. Nur zu sagen, diese Aktie zu kaufen, ist ein unvollständiges Stück dessen, was eine fortlaufende Reihe von Anweisungen zu einem einzigen Trade sein müsste.
 
 ## Risiken und Grenzen
 

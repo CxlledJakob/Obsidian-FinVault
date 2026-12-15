@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-15
 ---
 
 # Markup-Phase
@@ -25,12 +25,64 @@ aktualisiert: 2026-10-30
 - Die Preise werden langsam angehoben, damit Vertrauen zurückkehrt, und erst später beschleunigt, damit der Eindruck von Momentum entsteht.
 - Der Weg besteht aus Schritten, Pausen und kleinen Rückläufern, die weitere Käufer hineinziehen.
 - Nahe der Distribution geben die Käufer dem Druck nach, den Move zu verpassen, und der Anstieg wird schnell.
+- Der Anstieg vom 9. und 10. Februar, 9 Punkte in zwei Sitzungen, ist das Markup, und die Geschwindigkeit des Anstiegs nimmt zu.
+- Das Volumen steigt an diesen beiden Tagen auf 4.000.000 Aktien und mehr, gegen 1.000.000 oder 2.000.000 am Tag in den dreizehn Tagen zuvor.
+- Das Markup folgt auf den Abschluss der Absorption in der Spanne 156 bis 151. Das Anheben der Unterstützung bei aufbauendem Volumen vom 5. bis zum 7. Februar ist das typische Verhalten vor einem Markup.
+- Der Vertical Chart zeigt das Hochmarkieren und das Heruntermarkieren an der Preisbewegung.
+- Nach dem Markup vom 9. Februar ist 151 die neue und kritische Unterstützungslinie, und die Stops der Longs werden auf etwa einen Punkt an die Tiefs der Zone vom 23. Januar bis 7. Februar herangezogen.
+- Marking Up ist Phase II; in Phase I oder II ist die Position bullisch.
+- Aus dem Selling Climax vom 26. Juli ist noch kein dauerhafter Anstieg zu erwarten, weil keine ausreichende Vorbereitung liegt, die alte Decke 14–17 zu überwinden.
+- Die Sponsoren lassen die Aktie nicht sofort in das frühere Distributionsniveau von November 1933 bis Juli 1934 laufen, nur um die eingeschlossenen Bullen herauszuholen.
+- Planen sie eine Bullenkampagne, tragen sie den überhängenden Widerstand ab, indem sie die Aktie träge und gedrückt halten und das Publikum ermüden, oder sie schütteln es heraus, oder sie nutzen beides.
+- Ein erfahrener Operator zwingt das Publikum am leichtesten hinaus, indem er die Aktie längere Zeit stumpf und schwach lässt; ungeduldige Käufer verkaufen, wenn sie ruht oder sackt, und steigen oft an der Spitze eines anderen Titels ein.
+- Für einen großen Anstieg war Anaconda am 26. Juli noch kein logischer Kauf; ein Teilrücklauf auf 15 kann versucht werden, und Aktien ohne alte Angebotssperre bieten an diesem Punkt bessere Chancen.
+- Zeigt die Folgeaktion, dass eine Basis für einen lohnenden Anstieg entsteht, kann der Gewinn bei kleinem Risiko laufen, weil die Long-Position mit einem Stop nahe am Gefahrpunkt schon steht, hier etwa bei 9 3/8.
+- Nach dem Abschluss von Phase I am 13. März sollte Phase II, das Marking Up, bald beginnen.
+- Die Akkumulatoren heben den Preis nach dem abschließenden Shake-out eher stetig und beharrlich, um Shorts einzuschließen und potenzielle Käufer auszusperren, damit diese Kaufkraft nach dem Auftreffen auf Widerstand die Markup-Phase weiterträgt.
+- Leichtes Volumen ist in diesem Stadium normal; die Manager wollen die Aktie jetzt nicht bekannt machen und kein unerwünschtes Publikum auf diesen tiefen Niveaus anziehen, das Publikum wird später gelockt.
+- Startet der Anstieg wirklich, sollte das Volumen zunehmen, nachdem der Preis sich eine Strecke vom Tief entfernt hat, und die Aktie sollte mit dem Gesamtmarkt oder schneller laufen; sie ist für eine Führungsrolle vorbereitet, die sie vorher nicht hatte.
+- Bei 10 1/2–10 5/8 gibt es nur einen kurzen dreitägigen Rücksetzer, auf dem das Volumen sofort auf sehr kleine Ausmaße schrumpft; die Sponsoren verkaufen nicht, und am dritten Tag springt der Preis zum Schluss nahe dem Hoch: ein neuer Kaufpunkt, wenn die Linie vergrößert werden soll.
+- Danach wird der Anstieg wieder aufgenommen, und das Volumen baut sich mit dem Fortschritt der Aufwärtsbewegung wieder stetig auf.
+- In der Woche zum 20. April, an den alten Hochs um 12 bis 12 1/2, verengt sich die Spanne prompt und das Volumen fällt auf einer flachen Rezession: zweite Sprungbrettposition, von der das Marking Up sich aktiv entwickeln sollte; die Aktie bleibt deutlich über der Support Line P-R-S.
+- Das hohe Volumen vom 25. April bedeutet, dass die Sponsoren in der aktiven Markup-Phase durch allen Widerstand von 12 bis 13 1/2 waten, um die Aktie ans Ziel zu bringen; Verteilung nach nur 5 1/2 Punkten ist unwahrscheinlich, und die Spanne von fast 2 Punkten steht im Verhältnis zum Volumen.
+- Danach läuft das Volumen viel höher als in der Akkumulation; etwa zehn Sitzungen Flaute entmutigen die Käufer des Laufs um 14, ohne den zweiten Kreis auf einer lohnenden Reaktion einsteigen zu lassen.
+- Die Markup-Phase läuft mit abwechselnden schnellen Upthrusts und Ruhepausen bis zum 16. Mai, als Spitzenvolumen sagt, der Anstieg könne wenigstens vorerst kulminieren: 10 Punkte, mehr als eine Verdopplung in etwa zwei Monaten, steiler Winkel.
+- Hat die Wiederaufnahme um 14–16 stattgefunden, bedeutet die Flaute eine fast sofortige Wiederaufnahme des Anstiegs und den Ausbruch in eine Sprungbrettposition.
+- Bis zum 3. August, nach drei Wochen oder mehr Aufnahme der Angebote um die Mai-Hochs, ist das nächste Manöver wahrscheinlich ein aktives Marking Up.
+- Danach sind die Anzeigen offensichtlich bullisch, mit sich allmählich ausweitendem Volumen; ein dreitägiger Buying Climax ab dem 20. August hält den Anstieg vorübergehend auf, die Reaktion zum 31. August schrumpft im Volumen und ebnet sich an den Mai-Hochs 17–18 ein.
+- Von dort ist es ein stetiger Aufwärtsmarsch bis 30, unterbrochen von einer korrektiven Reaktion und erneuter Aufnahme in der Spanne 26–30; diese Wiederaufnahme trug die Aktie im April 1936 auf 39 3/4, wo der Move vorübergehend mit dem Toppen des Gesamtmarkts kulminierte.
+- Ist die Akkumulation fertig, ist ein schnelles Markup das Mittel, potenzielle Käufer auszusperren und schlafende Shorts zu fangen.
+- Das Markup läuft danach aggressiv weiter, mit keinen Reaktionen, die Shorts decken oder potenzielle Bullen kaufen ließen, ohne den Preis hochzubieten und damit die Markup-Kampagne des Sponsors zu unterstützen.
+- Nach jedem neuen Aufwärtsstoß verengen sich Spanne und Volumen prompt. Diese Ruhephasen ersetzen korrektive Reaktionen; die Aktie verdaut die Gewinne, fällt in Flaute und hält die enge Spanne auch gegen eine scharfe Reaktion des Gesamtmarkts am 23. November.
+- Wer das klare Sprungbrett vor dem Markup abwartet, steigt dort ein. Der Stop liegt dann bei etwa 14 5/8 oder 15 3/8, weil ein gültiges Markup nicht mehr tief in die Akkumulationszone und nicht über die Teilreaktion hinaus zurückfallen darf.
+- Ist die Akkumulation nahezu abgeschlossen, zeigen die kleinen Wellen gewöhnlich die wachsende Knappheit an Angeboten, die dem aktiven Hinaufmarkieren vorausgeht.
+- Die Profis tragen diese Phase, soweit sie auf den kleinen Wellen eine Gefolgschaft anlocken. Bleibt die Antwort auf Nachfrage träge, verkaufen sie und drücken die Kurse, statt sie zu heben.
+- Dieselbe Wellenlesart, die das Hinaufmarkieren auf den kleinen Wellen zeigt, wird auf die Schwingungen von 3 bis 5 Punkten, von 10, 20 und 50 Punkten und auf die großen Bewegungen über Jahre übertragen.
 
 ## Funktionsweise
 
 - Das Inventar wird auf dem Weg allmählich abgebaut und in den kleinen Rückläufern durch Gewinnmitnahmen wieder ergänzt.
 - Ein sofortiges Markieren bis zum Retail-Niveau würde viele Investoren fernhalten, weil sie den Anstieg als bereits verpasst empfinden würden.
 - Die Insider wollen auf diesem Abschnitt keinen großen Volumenkauf sehen, weil der größte Gewinn erst in der Distribution liegt.
+- Ist die Linie vollständig und das freischwimmende Angebot unter der Oberkante stark reduziert, ist die Aktie für den Mark-up vorbereitet. Sie steigt, sobald der Operator es zulässt.
+- Ist er bereit, die Kampagne voranzutreiben, wartet er einen günstigen Markt ab und markiert den Preis dann allmählich oder schnell, wie die Lage es verlangt.
+- Kennt er eine günstige Ankündigung in dreißig oder sechzig Tagen, wird der Anstieg so terminiert, dass er ungefähr dann kulminiert.
+- In den fünf Börsensessions vor der Ankündigung markiert er den Preis mit zunehmender Geschwindigkeit. Erscheint die Ankündigung nach Schluss am fünften Tag, treibt er den Preis an diesem Tag zum Beispiel von 56 auf 60 und schließt am höchsten Punkt der ganzen Kampagne, bei großer Aktivität und großem Volumen.
+- Die Absicht zeigt sich auf dem Tape oder dem vertikalen Chart, und die Formation auf dem Figure-Chart zeigt sie ebenfalls.
+- Während eine Gruppe schon markiert wird, kann die Vorbereitung des Aufwärtsmoves in einer anderen Gruppe noch eine Woche länger weitergehen. Trifft die erste Gruppe Widerstand, wechselt die Nachfrage aggressiv zur nächsten.
+- Bei 36 ist die Aktie für das Mark-up vorbereitet und steigt, sobald der Operator es zulässt; durch eigene Manipulation und günstige Marktbedingungen markiert er den Preis auf 50.
+- In den fünf Sitzungen vor einer bekannten günstigen Mitteilung markiert er mit zunehmender Geschwindigkeit und schließt am Tag der Mitteilung am höchsten Punkt der Kampagne, bei großer Aktivität und großem Volumen.
+- Der Kauf bei 36 setzt auf das Sprungbrett für ein scharfes Mark-up mit sofortiger Bewegung, weil der Operator den Kurs nicht länger unten halten kann, ohne eine Menge Aktien zu verkaufen.
+- Bei steigendem Volumen läuft der Kurs weiter auf 39; nach der kleinsten Reaktion von nur 1 Punkt folgt der schnelle Lauf auf 50.
+- Das schnelle Mark-up von 4 Punkten von 56 auf 60 nähert sich dem Höhepunkt, soweit die Zählung reicht; die Stops werden etwa 3 Punkte unter der höchsten berührten Zahl gehalten.
+- Das große Volumen um das Hoch bedeutet, dass die Mark-up-Periode abgeschlossen ist und die Aktie den Punkt erreicht hat, den der Operator beabsichtigt hatte.
+- Beharlich angehobene Stützpunkte und ein neues Hoch zeigen, dass er in Eile ist, nicht verkaufen will und den Kurs durch das alte Hoch auf 51, 52 und 55 treibt.
+- Das Anheben der Stützpunkte nach mehr als eineinhalb Monaten Akkumulation und die Aufrundung von 46 zeigen, dass das Angebot knapp ist und die Mark-up-Phase beginnt; bei genauem Timing sollte 50 nicht wieder unterschritten werden.
+- Der Anstieg auf 55 holt den ganzen jüngsten Rückgang auf; nach einem Dip auf 54 entsteht bei 56 das zweite Sprungbrett für ein wahrscheinlich schnelles Mark-up.
+- Ist das Mark-up richtig erkannt, sollte der Kurs schnell weiterlaufen, ohne tief in die Obergrenze der Spanne 50 bis 55 zurückzufallen; der Stop eines Kaufs bei 56 liegt deshalb ein wenig unter 53.
+- Bei 61 zögert der Anstieg unter dem Einfluss der früheren Stauzone 59 bis 60; Angebote von Haltern, die auf der Erholung glatt herauswollen, sind nicht schwer, und die Dips nach 58 werden prompt gestützt.
+- Eine Linie von 58ern wird durch den Lauf auf 63 erfüllt; höhere Unterstützung bei 60 konsolidiert den Anstieg von 50, und zehn 60er zeigen 68 bis 70 als nächstes Ziel.
+- Der letzte Abschnitt von 60 auf 70 sieht auf dem 3-Punkt-Chart wie Hypodermics aus: der Bulge auf 70 hält nicht, weil reichlich Angebot am früheren Hoch liegt und die Upthrusts sich verkürzen.
 
 ## Voraussetzungen
 
@@ -46,6 +98,8 @@ aktualisiert: 2026-10-30
 
 ## Beispiele
 
+- Die Volumenzunahme beim Start nimmt alle Angebote nahe den früheren Rally-Hochs um 16; der schnelle Lauf von fast zwei Punkten ist die Aussperrbewegung.
+- Der Anstieg startet am 16. November, als die Chance gering war, um die Tiefs eine unhandliche öffentliche Gefolgschaft anzuziehen.
 
 ## Unterschiedliche Quellenpositionen
 

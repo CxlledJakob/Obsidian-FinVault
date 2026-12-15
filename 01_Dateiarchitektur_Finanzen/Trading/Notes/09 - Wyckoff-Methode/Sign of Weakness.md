@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/09 - Wyckoff-Methode/09 - Wyckoff-Methode|09 - Wyckoff-Methode]]"
 weitere_hauptthemen: []
 unterthema: "Distributionsstruktur"
@@ -10,19 +10,35 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-15
 ---
 
 # Sign of Weakness
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Schwäche zeigt sich, wenn das Angebot die Nachfrage überwindet: kein weiterer Fortschritt auf hohem Volumen, tiefere Hochs, Tiefs und Schlüsse, und Volumen, das auf Rücksetzern hoch bleibt oder auf Rallyes deutlich schrumpft.
 
 ## Kernaussagen
 
+- An den vitalen Wendepunkten ist der Wechsel von Stärke zu Schwäche und von Schwäche zu Stärke vorwegzunehmen, solange noch mit engen Stops gekauft oder verkauft werden kann.
+- Vom 14. bis 24. Juli zeigen tiefere Hochs und Tiefs, meist tiefere Schlüsse und sehr enge Schwünge fehlende aggressive Unterstützung und die Neigung, die Aktie treiben zu lassen.
+- Volumen, das sich auf den Dips ausweitet und auf dem folgenden Rückgang vergleichsweise groß bleibt, heißt zunehmendes Angebot.
+- Leichtes Volumen auf dem Rückgang ist hier entmutigter Verkauf oder Abgabe des Sponsors, weil die Ausbeulungen nach 16-17 wiederholt auf abnormalem Volumen gegipfelt haben.
+- Am 16. Dezember, nach dem ersten nennenswerten Rücksetzer im steilen Anstieg von 14, hebt hohes Volumen den Preis nicht auf ein neues Hoch. Am nächsten Tag folgen ein schneller Upthrust, ein Schluss nahe dem Tief und nachlassendes Volumen: Angebot überwindet Nachfrage.
+- Steigt die Aktie nicht mit einem starken Markt, drohen eine Reaktion, ein stärkerer Fall als der Durchschnitt oder ein Lauf gegen den Haupttrend.
+- Das Brechen des Aufwärtsschritts von A nach B bestätigt vorläufig das vorläufige Angebot um die Dezember-Hochs.
+- Rally-Volumen von weniger als der Hälfte des vorigen Anstiegs, gelesen mit den anderen vorläufig bärischen Symptomen, zeigt mögliche Erschöpfung der Nachfrage.
+- Sieben Tage ohne wesentlichen Fortschritt auf relativ großem Volumen, zweimal ein neues Hoch mit Schluss am Tagestief, und die Aktie verliert den Schritt und kann 30 nicht machen.
+- Am 16. Januar bringt die Rally keinerlei Volumen und führt in den Hinge; daraus steigt die Chance auf eine wesentliche Reaktion oder einen Rückgang.
+- Am 10. März sind schweres Volumen, enge Spanne, kurzer Upthrust und Schluss am Tief bei 26 der Verdacht auf künstliches Aufputschen; zu schweres Volumen auf dem schnellen Rutsch unter 24 mit Schluss nahe dem Boden macht das Engagement schlecht.
+- Die Utility-Gruppe ist nach dem Toppen auf schwerem Volumen im Januar deutlich bärisch, und die spätere Rally stirbt mit frischen Klimaxanzeichen deutlich unter 26.
+- Bärische Zeichen am 28. August sind das Schrumpfen des Volumens am Top auf 2.120.000 gegen 3.500.000 Aktien am Vortag und das Ausbleiben steigender Aktivität auf den Aufwärtswellen in den Perioden 5 bis 9, nachdem die Aktivität am 24. und 25. August auf Aufwärtswellen noch zugenommen und auf Abwärtswellen geschrumpft oder nicht expandiert hatte.
+- Die Käufer werden scheu. Vorher konnten die Bullen auf Anstiegen eine Gefolgschaft anlocken, und Verkäufer folgten den Kursen nur ungern nach unten.
+- Schwäche entwickelt sich, wo Angebot nicht absorbiert wird: die Rallys ziehen keine Nachfrage guter Qualität mehr an, die Aktivität schrumpft auf der Erholung, und eine neue Angebotswelle bricht die Unterstützung um 409.
+- Am 19. September stoppt ein tieferes Top die Eröffnungsausbeulung, und Periode 2 bringt bei anhaltend hoher Aktivität eine Flut von Angeboten. Das beendet den Anstieg und beginnt die substantielle Reaktion.
+- Die Bildunterschrift zur Verteilungszone nennt Unfähigkeit, Angebot zu absorbieren, und Entwicklung von Schwäche. Das Wave-Chart zeigt dabei Einzelheiten der Bandaktion, die der zusammengesetzte Durchschnitt allein nicht zeigt.
 
 ## Funktionsweise
 
@@ -35,6 +51,16 @@ aktualisiert: 2026-10-26
 
 ## Regeln und Kriterien
 
+- Kein materieller weiterer Gewinn auf außergewöhnlich großem Volumen, ein gescheiterter Lauf auf ein neues Hoch mit Schluss fast am Tief und höherem Volumen, und das Scheitern, einen schnellen Upthrust auf ein neues Hoch bei schwerem Umsatz zu halten, sind Schwächezeichen und für Distribution charakteristisch.
+- Ein tieferes Hoch, ein tieferes Tief und ein tieferer Schluss sowie der Verlust der Gewinne der Vortage bestätigen die wahrscheinliche Reaktion.
+- Zum ersten Mal hoch bleibendes Volumen auf einem Rücksetzer, nachdem es auf Rücksetzern zuvor prompt schrumpfte, ist eine ausgeprägte Verhaltensänderung und zeigt Abladen.
+- Volumen auf der Erholung, das dem Standard des vorigen Anstiegs nicht entspricht, und eine schwache Rallye auf relativ kleinem Volumen markieren den Rebound als technisch.
+- Die Unfähigkeit, das vorige Rally-Hoch auch nur zu erreichen, nach mehreren Sessions des Zögerns knapp unter der alten Handelsspanne, bestätigt die Schwäche.
+- Sofort schrumpfendes Volumen auf Rallyes, eine Rallye auf deutlich verringertem Volumen und ein Schluss nahe am Tief zeigen, dass die Bullen ihre Kaufkraft erschöpft haben und die Nachfrage den Preisen nicht folgt.
+- Steigendes Volumen auf der Abwärtsseite zeigt frische Liquidation. Völliges Ausbleiben von Zögern oder Rallye an kritischen vorigen Tiefs bestätigt, dass diese Stützen nicht halten.
+- Verengung in Flaute an der Spitze einer Rallye auf sehr kleinem Volumen, das Herausfallen aus dem scharfen Aufwärtswinkel und eine Rallye zur alten Angebotslinie, deren Volumen nicht an die vorigen Rallytage heranreicht, sind bärisch.
+- Enge Schwankungen, Schwere und Flaute bedeuten, dass der Markt mit Angeboten gesättigt ist. Der anschließende Bruch aus der Zone nach unten auf steigendem Volumen nimmt die Liquidation wieder auf.
+- Sich verkürzende Aufwärtsstöße, deren Hochpunkte sich wölben, sind bärisch. Eine flüchtige Rallye nur aus gleichzeitiger Short-Eindeckung lässt den Markt zwischen Rally-Hoch und vorigem Tief ohne Stütze.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Verlustangst
@@ -158,6 +158,15 @@ aktualisiert: 2026-12-14
 - Ein benannter negativer Ausstieg im Journal heißt „couldn’t stand the pain“. Die Equity-Kurve genau dieser Ausstiege soll dazu führen, nie wieder ohne Stop zu handeln.
 - Eine der Regeln, die den Stress des Tradings senken, lautet, während eines offenen Trades kein Geld zu zählen.
 - Furcht ist dreimal stärker als Gier, nach einer Forschung, die Daniel Kahneman zitiert, ein mit dem Nobelpreis ausgezeichneter Verhaltensökonom.
+- Nachdem die Gewinne geschrumpft sind, fürchten die Halter den Verkauf, weil die Aktien schon so tief stehen, dass eine Erholung fällig sei, und weil sie nicht am Boden aussteigen wollen.
+- Diese Furcht folgt auf die Hoffnung, der Markt komme zurück, und wird von der Darstellung genährt, es handle sich nur um eine gesunde Zwischenreaktion in einem großen Bullenmarkt.
+- Ohne vorher begrenztes Risiko gerät der Geist durcheinander, und im kritischen Augenblick wird das Falsche getan.
+- Die Furcht vor Verlust erzeugt schlechtes Urteil, sobald Geld im Markt ist, dessen Verlust man sich nicht leisten kann.
+- Wer short ist, fürchtet oft, eine Rally werde seine Stop-Orders treffen, und diese Furcht tritt an die Stelle des Urteils. Wer long ist, lässt die Hoffnung den erwarteten Anstieg über das Urteil stellen.
+- Livermore verlangt die andere Furcht: dass aus dem Verlust ein viel größerer Verlust wird, anstelle der Hoffnung, der Verlust erhole sich.
+- Sobald die Furcht das Urteil verzieht, werden alle Positionen zum Markt geschlossen, mit Gewinn oder mit Verlust, und man bleibt Tage, eine Woche oder länger draußen, bis das Urteil führt. Hoffnung und Furcht verursachen viele Misserfolge.
+- Fehlt der Nerv, überhaupt zu handeln, wird auf Papier gehandelt, bis das Vertrauen zurück ist, oder es wird für Tage oder Wochen pausiert. Danach ist das Urteil besser.
+- Wer nicht ohne Hoffnung und Furcht handeln kann, wartet, bis riskierbares Geld und Zeit da sind, und übt inzwischen auf dem Papier. Bis dahin bleibt der mögliche Erfolg aus.
 
 ## Funktionsweise
 
@@ -206,6 +215,10 @@ aktualisiert: 2026-12-14
 - Unterkapitalisierung führt zum Tick-Watching. Wer ständig einen Verlust fürchten muss, liest den Markt weniger objektiv und führt die Position schlechter.
 - Wer in dieses Geschäft geht, muss damit rechnen, den Großteil oder das gesamte Kapital zu verlieren und die Erfahrung danach zu rationalisieren, um das Selbstwertgefühl zu halten.
 - Ist das Nettovermögen mit dem Kurs einer unterbewerteten Aktie gefallen, kann es psychologisch schwer sein nachzukaufen, selbst wenn die Fundamentaldaten nach wiederholter Prüfung unverändert sind.
+- Beiläufige Meinungen des Brokers schreckten aus den eigenen, völlig soliden Entscheidungen.
+- Auf die Vorschläge des Brokers hin wurde am Boden verkauft, obwohl nichts zu tun war.
+- Auf die Vorschläge des Brokers hin wurde gekauft, obwohl zu verkaufen war.
+- Das Lesen eines Marktbriefs, nach dem Aktien steigen müssten, wenn der Kongress sich vertagt, schreckte aus einer logisch eingenommenen Short-Position.
 
 ## Beispiele
 

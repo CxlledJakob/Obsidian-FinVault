@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Stop-Loss
@@ -192,6 +192,26 @@ aktualisiert: 2026-12-14
 - Innerhalb des Geschäftsrisikos aussteigen, ohne zu feilschen, ohne auf den nächsten Tick zu warten und ohne auf eine Wende zu hoffen.
 - Ein Dollar mehr als diese Grenze, Kommissionen und Slippage eingeschlossen, heißt, dass man ein Verlierer ist.
 - Verluste nach einer objektiven äußeren Regel kappen, sobald der Markt gegen die Position läuft, nicht nach einem inneren Gefühl.
+- Die illustrative Long-Position nach dem Selling Climax stand mit einem Stop sehr nahe am Gefahrpunkt: 9 3/8, etwa einen halben Punkt unter dem Tief vom 26. Juli.
+- Weil dies eine niedrig bewertete Aktie ist, wäre ein Halbpunkt-Stop hier angemessen; angenommen wurde ein Long bei etwa 10 1/2.
+- Wer primär einen großen Anstieg sucht, sitzt auf dem Stop bei 9 3/8, der ihn herausnimmt, wenn neue Schwäche entsteht.
+- Im kurzen Swing sind Verluste sehr kurz zu schneiden, weil nur kleine Gewinne gesucht werden.
+- Es ist viel besser, einen kleinen Verlust zu nehmen, als einen großen zu riskieren, wenn die Aktie sich nicht richtig verhält; dann ist sofort auszusteigen, ungeachtet eines kleinen Verlusts.
+- Scheitert das Halten um 10 1/2 und danach der Versuch am Tief vom 26. Juli, entscheidet das Verhalten auf dem Dip, ob die Trading-Long-Position bleibt oder sofort geschlossen wird.
+- Auf jedem der Käufe nach dem Shake-out, am Climax um 8 bis 8 1/2, zwischen dem 18. und 20. März oder um 9, liegt der Stop bei etwa 7 3/8, ungefähr einen halben Punkt unter dem Extrempunkt.
+- Ist die Analyse falsch, ist der Verlust durch das Ausgestopptwerden zu klein, um zu stören oder einen neuen Versuch bei der nächsten günstigen Gelegenheit zu hindern.
+- Der Stop wird so angehoben, dass er etwa einen Punkt unter jedem der aufeinanderfolgenden Reaktionstiefs vom 3. April, 18. April und 8. Mai bleibt.
+- Danach ist zu entscheiden, ob auf einer starken Aufwärtswelle geschlossen wird oder der Stop etwas unter die Halbwegmarke zwischen dem Hoch von 18 und dem letzten Unterstützungspunkt bei 15 1/8 vom 15. Mai kommt.
+- Der Short am 27. Mai, im toten Punkt der Spanne 18–16 1/2, hat den Stop etwa einen Punkt über dem Extremhoch des Mai.
+- Als die Aktie am 17. Juni einbricht, wird der Stop der Short-Position auf einen Bruchteil über das Rallyhoch von Mitte Juni gesenkt und danach auf 15 5/8, um eine weitere 50-prozentige Erholung des unmittelbar vorangehenden Rückgangs zu erlauben.
+- Der neue Long-Kauf auf der Abwärtswelle begrenzt das Risiko mit einem engen Stop unter den Tiefs vom 7. Mai, 30. Mai und 9. Juni.
+- Sieht man den Volumenschub vom 15. Juli möglicherweise als Buying Climax, wird der Stop des Kaufs bei 14 auf den Einstand angehoben und auf weitere Anzeichen gewartet.
+- In der Woche zum 15. September, noch auf kleinem Volumen fallend, wird eine Long-Position gewagt, sobald der Preis an den alten Unterstützungspunkten zur Ruhe kommt, mit Stop unter dem kritischen Juli-Tief.
+- Reagiert der Preis unter die vorläufigen Unterstützungen vom 24. und 25. September oder über die Halbwegmarke zurück nach 10 1/2, ist die Long-Position sofort zu schließen; am 1. Oktober heißt die Anzeige eindeutig: hinaus.
+- Bestätigt die Reaktion über die Halbwegmarke hinaus die Schwäche nach dem 7. Dezember, ist die Long-Position ohne weiteres Zögern zu verlassen.
+- Anzeichen sind immer dem Wechsel oder der Umkehr unterworfen; an der Auffassung ist nicht stur festzuhalten, sondern die Position ist prompt zu verlassen, wenn die Folgeaktion widerspricht oder sie nicht bestätigt.
+- Verluste sind sofort kurz zu schneiden und schnell zu laufen, wenn die Entscheidung verfrüht war, die Diagnose falsch, wichtiges widersprechendes Material übersehen wurde oder die Aktie sich nicht wie erwartet entwickelt.
+- Nach zwei Wochen in 12–13 1/2 soll der kleine Gewinn nicht verschenkt und die Aktie nicht gegen einen laufen gelassen werden, wenn die Warnungen deutlich sind.
 
 ## Funktionsweise
 
@@ -232,6 +252,19 @@ aktualisiert: 2026-12-14
 - Ein Szenario ist die Versuchung, aufzustocken, wenn die Position durch das Stop-Loss-Niveau läuft. Geprobt wird, diese Versuchung zu prüfen und stattdessen den Stop auszuführen.
 - Die Trades, die vor dem Erreichen des Stops verlassen werden, sollen verfolgt werden, um zu sehen, ob dieses ermessensbasierte Management Geld spart oder Geld kostet.
 - Weicht der Markt von der Analyse ab, steigen Profis ohne Aufheben aus. An einem verlierenden Trade festhalten, um recht zu behalten, ist unerschwinglich.
+- Der Kauf bei 30 1/2 und der zweite bei 30 stehen mit Stop bei 27 7/8, unter 28, nahe den tiefsten gestützten Niveaus, damit das Risiko minimal bleibt.
+- Das dritte Hundert bei 36 bekommt den Stop bei 32 7/8, weil die letzte Reaktion um 34 einen Widerstandspunkt gebildet hat; die Stops der ersten 200 werden auf dieselbe Zahl angehoben.
+- Nach dem Lauf auf 40 werden die Stops aller 300 auf einen Bruchteil unter 35 angehoben; das sichert Gewinn auf den ersten beiden Tranchen und einen kleinen Verlust auf der dritten.
+- Sobald der Preis 46 berührt, kommen alle Stops auf etwa 40 5/8; nahe dem erwarteten 51 werden entweder alle 300 verkauft oder der Stop auf 48 7/8 nachgezogen, und wird er gefasst, sind es etwa 16 Punkte Gewinn auf 300 Aktien.
+- Der Leerverkauf von 100 bei 49 steht mit Stop über 51; nähert sich der Move dem angezeigten Höhepunkt, liegen die Stops etwa 3 Punkte unter dem höchsten berührten Kurs, beim Lauf auf 60 also unter 57.
+- Bei anhaltend großem Volumen um 60 werden die Stops auf einen Bruchteil unter 58 angehoben und auf dem dritten Dip gefasst, wenn nicht vorher verkauft wird.
+- Der Leerverkauf um 60 1/2 steht mit Stop bei 63 5/8, etwa 1 1/2 Punkte über 61 7/8; der Zusatzkauf bei 51 steht mit Stop bei 49 3/8.
+- Die Short-Stops werden auf einen Bruchteil über 58 nachgezogen, weil 57 die letzte Angebotslinie ist; flacht die Bewegung um 50 ab, kommen sie auf 55 5/8 und dann auf 52 1/8, oder man deckt bei weiterer Schwäche.
+- Der Kauf um 50 steht mit einem Stop einen oder zwei Punkte unter dem Tief von 46 oder, wenn das Risiko enger begrenzt werden soll, ein wenig unter 48; letzteres lässt eine normale Korrektur der Rally von 46 auf 52 zu.
+- Bei Möglichkeiten eines Moves auf 72 oder 75 ist ein Long-Trade mit einem Stop von vier Punkten ein logisches Geschäftsrisiko, weil die Aktie auf dem Sprungbrett und auf dem Scharnier steht.
+- Der Kauf auf dem zweiten Sprungbrett bei 56 steht mit einem Stop ein wenig unter 53, weil ein richtig erkanntes Mark-up nicht tief in die Obergrenze der Spanne 50 bis 55 zurückfallen sollte.
+- Der Leerverkauf unter 70 steht mit einem Stop von etwa zwei Punkten über dem höchsten Punkt der Spanne.
+- Nach der Rally auf 65 wird der Short-Stop auf etwa 66 5/8 herabgesetzt; die schwache Rally auf 59 ist der neue Widerstandspunkt, und beim Fall auf 56 kommt der Stop auf einen Bruchteil über 60.
 
 ## Regeln und Kriterien
 
@@ -395,6 +428,69 @@ aktualisiert: 2026-12-14
 - Einstieg, Ziel und Stop vorher aufzuschreiben, macht es unwahrscheinlicher, einen Verlust ohne Stop zum Schneeball werden zu lassen.
 - Die Nachschau zeigte etwas zu enge Stops. Ein leicht höherer Risikobetrag verringerte die Whipsaws deutlich und brachte unterm Strich mehr.
 - Zwei negative Journal-Ausstiege heißen, den Schmerz nicht auszuhalten oder einen Junk-Trade erst nach dem Einstieg zu erkennen.
+- Die Schlusskurse des Vertical Charts zeigen, wo Stop-Orders zu platzieren sind. Sie zeigen Nettogewinn oder Nettoverlust und die Änderung des Drucks nach oben oder unten.
+- Der Gefahrpunkt der ersten Longs nach dem Climax ist das Tief des Climax-Tages. Die Stops sollen etwa 1 bis 1 1/2 oder 2 Punkte darunter liegen.
+- Dafür müssen die Kaufpreise so nahe an den Tiefs liegen, dass ein Stop zwei oder drei Punkte unter dem Kaufpreis diese Lage unter dem Gefahrpunkt trifft.
+- Die Stops der Käufe vom 29. Dezember liegen unter den Tiefs vom 17. Dezember.
+- Käufe um den 16. Januar bekommen den Stop etwa einen Punkt unter die Tiefs des 16.
+- Nach der Rally vom 20. Januar werden die Stops aller Long-Verpflichtungen auf etwa einen Punkt an das Unterstützungsniveau vom 16. bis 19. Januar herangezogen.
+- Nach dem Markup vom 9. Februar liegen die Stops innerhalb etwa eines Punktes der Tiefs der Zone vom 23. Januar bis 7. Februar, weil 151 die neue kritische Unterstützung ist.
+- Das Gefahrenniveau für Shorts sind die Hochpunkte des Anstiegs. Die Stops liegen 1 bis 3 Punkte darüber.
+- In einem liquidierenden Markt besteht bei systematischem Stop-Loss wenig Gefahr auf der Short-Seite, solange das Volumen auf dem erhöhten Niveau oder darüber bleibt.
+- Long-Stops nach dem Mark-up liegen etwa einen Punkt bei den Tiefs der verlassenen Zone, die damit als kritische Unterstützung definiert ist. Nach einem verdächtigen Volumenschub werden sie auf einen oder zwei Punkte der Tiefs dieses Tages nachgezogen.
+- Pyramiden-Shorts werden ein oder zwei Punkte über den Hochs des Vortags geschützt. Shorts gegen ein Hochbieten liegen 1 3/8 bis 2 oder 3 Punkte über diesem Hoch.
+- Am toten Zentrum werden die Short-Stops auf etwa einen Punkt über das Niveau einer halben Erholung vom Tief reduziert, nur als Schutz gegen einen unerwarteten Trendwechsel.
+- Bei einem möglichen Selling Climax dürfen die Stops auf ein oder zwei Punkte über die Marke der Teilrallye reduziert werden, während man zusieht, was der Markt als Nächstes tut.
+- Nach einem langen Fall mit Volumenexplosion werden die Stops eng an die temporären Rally-Hochs der letzten Tage gezogen.
+- Trading-Longs an einer sich bildenden Stützzone werden nur eröffnet, wenn das Risiko eng begrenzt ist: Stops nahe an den Tiefs des Shake-outs oder unter den Gefahrpunkten der Stützzone.
+- Werden die folgenden Anzeichen bärisch, werden die Stops eng an die Tiefs der letzten zwei Tage nachgezogen, oder die Longs werden sofort geschlossen.
+- Der erneute Trading-Kauf nach verbreiterter Stützzone bekommt Stops etwa einen Punkt unter den Tiefs der beiden Stütztests.
+- Stop-Orders sind jederzeit wesentlich, für Investment- wie für Tradingpositionen. Liegen sie unberührt knapp unter der vermeintlichen Basis, ist das Schlimmste das automatische Schließen zu kleinen Verlusten, mit intaktem und liquidem Kapital. Ohne Stops können die Aktien noch viele weitere Monate der Deflation getragen werden.
+- Nach dem hohen Volumen am Ende eines langen Falls können die frisch enger gezogenen Stops die Trades am Leben halten, falls die erwartete Rallye kein materielles Ausmaß entwickelt.
+- Der Schutzstop wird sofort bei etwa 12 7/8 gesetzt und schneidet jeden möglichen Verlust auf weniger als zwei Punkte ab, gegen einen angezeigten Move von 16 Punkten auf 30, also Chancen von 8 zu 1.
+- Nach dem Einstieg am klaren Sprungbrett liegt der Stop bei etwa 14 5/8 oder 15 3/8: ein erwartetes Markup darf nicht mehr tief in die Akkumulationszone und nicht über die Marke der Teilreaktion hinaus zurückfallen.
+- Auf den drei Verlusttrades wird der Verlust auf sehr kleine Ausmaße begrenzt, damit zwei erfolgreiche Trades, deren Gewinne laufen gelassen werden, trotzdem einen wesentlichen Nettogewinn tragen können.
+- Enge Stops bleiben brauchbar, wenn an den Wendepunkten gehandelt wird, bevor der Trendwechsel zu weit entwickelt ist.
+- Der nachgezogene Stop kann bei etwa 22 1/8 stehengelassen werden, während die Aktion länger geprüft wird; alternativ wird am nächsten Eröffnungskurs glattgestellt und der Gewinn von zwölf Punkten festgenagelt.
+- Der Short-Stop liegt einen Punkt über dem Hoch vom 14. Januar.
+- Der Long um 23 1/2 am 6. März bekommt einen Stop unter dem Januartief.
+- Rutscht der Preis unter 24, wird die Long-Position unverzüglich verlassen; diese Marke wird im Voraus als Ausstieg gesetzt, an den alten Hochs oder nach einem weiteren Anstieg.
+- Ein Stop über 26 begrenzt das Short-Risiko auf weniger als zwei Punkte, wenn am Aufwärtsstoß zur Klimaxanzeige um 25 am 19. März leerverkauft wird.
+- Das Short wird gedeckt, wenn wiederholtes scharfes Volumenschrumpfen auf den Dips zum Niveau 22 Anfang Februar warnt und der Abwärtsschwung hinter der Erwartung um etwa 20 zurückgeblieben ist.
+- Der Vertikalchart bestimmt die logischen Punkte für Stop-Orders. Der Stop steht unter dem Gefahrenpunkt; im Atchison-Beispiel Kauf um 19, Stop bei 16 5/8.
+- Dieselbe Stop-Lage um 16 5/8 gilt für den Nachkauf, wenn der Kurs auf sehr leichtem Volumen auf 18 5/8 zurückkommt, und für die weitere Kaufgelegenheit auf dem Rücklauf gegen 18 bis 18 1/2.
+- Der aus dem Figure-Chart-Ziel geschätzte Gewinn muss mindestens das Dreifache des Risikos dieses richtig platzierten Stops sein, bevor ein Engagement gemacht wird.
+- Zum Zweck des terminalen Shake-out gehört, Stops einzusammeln, die unter der bisherigen Unterstützungslinie der Akkumulationszone unter Long-Positionen lagen.
+- Die drei Punkte Reaktion nach dem Ausbruch auf 49 gab bei Allied Chemical eine Kaufgelegenheit mit engem Stop.
+- Die erste Regel lautet, Verluste kurz zu schneiden. Harriman tötete seine Verluste und schloss als Floor-Trader, wenn ein Trade einen halben bis einen Punkt gegen ihn lief.
+- Der Stop verhindert, dass aus einem kleinen Verlust ein großer wird. Wenige Punkte Verlust sind besser als 10 oder 20 Punkte ohne Stop.
+- Verluste sind Betriebskosten, neben Kommission, Transfersteuer und Zinsen. Ein getroffener Stop zeigt, dass das Anfangsurteil falsch war, und ist Anlass zur Dankbarkeit statt zum Ärger.
+- Mit gutem Urteil ist man nicht leicht dreimal hintereinander falsch. Bei durchschnittlich 2 Punkten je Stop bleibt nach drei Verlusten das Kapital für einen vierten Trade, der 8 Punkte braucht. Ein Lauf auf 10 Punkte oder mehr ohne Stop kann das Geschäft beenden.
+- Stops sind eine Versicherung gegen große Verluste, Irrtümer und unvorhergesehene Fälle. Die großen Verluste der Vergangenheit kamen daher, dass keine Stop-Orders lagen.
+- Auch beim besten Urteil werden manche Stops getroffen. Ohne gutes Urteil trifft es wahrscheinlich die meisten. Wer Stops ablehnt, hat sie oft getroffen, weil der Einstieg nicht am Punkt des kleinsten Risikos lag und die Stops nicht umsichtig geführt wurden.
+- Die Nutzung der Stop-Orders wird nie aufgegeben.
+- Selbst ein Papiergewinn von 3 Punkten sollte selten in einen Verlust laufen. Das gilt für die Anlage wie für den Trade.
+- Es gibt keine dauerhafte Anlage. Diese Verkennung ist eine der ergiebigsten Verlustquellen. Anleger verlieren jährlich mehr an verschwundenen Papiergewinnen und Kapitalschrumpfung, als sie an Dividenden gewinnen.
+- 1929 nutzten sehr wenige Stop-Orders. Mehrere Verluste von 100.000.000 Dollar entstanden ohne sie.
+- Das Geheimnis des Erfolgs in jedem Geschäft ist die Begrenzung der Verluste. Wer keine Stop-Orders benutzt, wirft einen der lebenswichtigsten Teile dieser Methode weg und drückt damit aus, er könne sich nicht irren.
+- Die Stops werden nie aufgegeben. Werden sie zu oft getroffen, werden alle Positionen geschlossen, und man bleibt draußen, bis das Urteil klar ist und die Ursache mit der Coaching-Stelle gefunden und korrigiert ist.
+- Drei Gründe für zu häufiges Treffen: zu früher Start, Handel gegen den Trend, falsch gesetzte und falsch angepasste Stops.
+- Sind Einstieg und Stop an sich in Ordnung und werden die Stops trotzdem oft getroffen, ist das die Warnung, dass nicht im Einklang mit dem Trend gearbeitet wird. Wer in einem steigenden Markt weiter leerverkauft, setzt seine Stops den Ausbeulungen aus. Wer vermeintliche Reaktionen kauft und dessen Stops regelmäßig getroffen werden, handelt auf der falschen Seite: Der Trend ist abwärts, und diese vermeintlichen Reaktionen sind Wellen der Liquidation.
+- Aus diesem Irrtum die Stops aufzugeben ist das Gefährlichste.
+- Mentale Stops nur bei ununterbrochener Beobachtung. Sonst sind sie nutzlos, auch weil das Tape viele Minuten hinter dem Markt sein kann. Ersatz ist der Auftrag an den Order-Clerk, zum Markt zu schließen, sobald der genannte Preis auf dem Ticker erscheint. Jeder muss damit rechnen, einen beträchtlichen Teil der Zeit falsch zu liegen, besonders beim Lernen.
+- Wurde man zu früh ausgestoppt und rechtfertigt das spätere Verhalten den Wiedereinstieg, wird die Position neu aufgebaut. Der Stop wird gesetzt, als wäre es eine ganz neue Position, ohne Rücksicht auf den früheren Einstiegskurs oder den Kurs des Ausstoppens.
+- Verluste begrenzen und Gewinne laufen lassen ist ein Grundsatz. Wer ihm nicht folgen kann, fängt besser nicht an. Das Publikum kehrt ihn um, nimmt kleine Gewinne mit und lässt Verluste laufen, oft bis zum Ruin. Wer falsch liegt, läuft schnell.
+- Selbst das beste Urteil beim Einstieg und die beste Logik bei den Stops verhindern nicht, dass Stops an ungünstigen Stellen getroffen werden.
+- Die Differenz zwischen dem eigenen Schließen nach Urteil und dem Ausgestopptwerden zählt nicht als Verlust. Sie ist die Versicherungsprämie gegen größere Verluste und ein Posten der Betriebskosten.
+- Jeder Trade der im Schnitt monatlichen Kurzschwung-Kampagnen trug einen Stop. Die fünf oder sechs Verluste blieben dadurch klein, die Gewinne liefen gewöhnlich auf ein Mehrfaches des Risikos.
+- Jedes Zusatzlot der Pyramide wird mit einem eigenen Stop geschützt, etwa drei Punkte von seinem Kurs. Der Anfangsposten liegt etwa drei Punkte oder weniger von seinem Kurs entfernt abgesichert.
+- War das erste Urteil falsch, hätte der Stop einen kleinen Verlust erzeugt. Die Linie danach zu vergrößern heißt, das falsche Urteil weiterzubenutzen. Durchschnittsbildung entfällt.
+- Nach wenigen Punkten gegen sich hat weder der Händler noch der Anleger in der Aktie noch etwas zu suchen. Was bei 90 billig und bei 80 billiger scheint, kann auf 25 oder auf 10 gehen.
+- Weil der Stop das Risiko begrenzt, ist ein Verlust ein gewöhnlicher Rückschlag und kein ernsthafter Schaden.
+- Eine Anweisung ohne die Stop-Kurse und ohne das spätere Nachziehen dieser Stops ist schlimmer als nutzlos.
+- Livermore verlangt, dass gefürchtet wird, aus dem Verlust könne ein viel größerer Verlust werden. Diese Furcht tritt an die Stelle der Hoffnung, der Verlust erhole sich.
+- Von 1929 bis 1931 hätte das Publikum viel Geld behalten, wenn das Risiko jedes Trades und jeder Anlage begrenzt gewesen wäre.
+- Stops wurden nicht gesetzt.
 
 ## Risiken und Grenzen
 
@@ -426,6 +522,7 @@ aktualisiert: 2026-12-14
 - Trifft die Nervosität, kann die richtige Antwort sein, ganz aus dem Markt zu gehen, weil das Risiko zu groß ist, um weiterzumachen. Das entspricht der Warnleuchte, bei der man das Fahren einstellt.
 - Bei Erschöpfung wird nicht mehr kalibriert, wo Verluste zu begrenzen sind. Man fällt auf einfache Heuristiken zurück.
 - Dieselben Trader, die Kontakt aus Verlegenheit über Verluste meiden, vernachlässigen, Verluste zu begrenzen.
+- Im schlimmsten Fall des Einstiegs nach dem Austrocknen des Drucks rallyt die Aktie weit genug, um glatt auszusteigen, falls das Verhalten bei der Erholung missfällt.
 
 ## Beispiele
 
@@ -483,6 +580,7 @@ aktualisiert: 2026-12-14
 - Steenbarger steigt aus einem Long in den ES-Futures vor dem Stop aus, wenn der Russell 2000, ER2, einbricht oder ein paar Schlüsselsektoren neue Tiefs machen, weil die Chancen gering sind, dass höher getrendet wird.
 - Der vorzeitige Ausstieg spart in diesem Fall Geld und öffnet den nächsten Trade.
 - Ein Mann wollte einen Verlust von 200 Dollar nicht realisieren, bis daraus 98.000 Dollar Verlust geworden waren.
+- Bei Atchison wurde gekauft, nachdem die Aktie über 20 Punkte über das Niveau gestiegen war, auf dem mehrere Kaufanzeichen erschienen waren, und der Stop wurde ausgelöst.
 
 ## Unterschiedliche Quellenpositionen
 

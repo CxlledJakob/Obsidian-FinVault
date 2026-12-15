@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Primärtrend
@@ -70,6 +70,23 @@ aktualisiert: 2026-12-14
 - Im Beispiel von 2002 war der World Index tatsächlich in einem Primärbärenmarkt.
 - Liegen Preis und relative Reihe unter ihren langfristigen Durchschnitten und ist der langfristige KST des absoluten Preises bärisch, während die relative Aktion fällt, ist der ETF nicht zu kaufen.
 - Die Märkte sind volatiler geworden als zu Dows Zeit. Es braucht eine flexiblere Definition der Zeitrahmen als die von mehreren Jahren und mehreren Monaten.
+- Der lange Trend, die Hauptschwingung der Preise, beginnt im Bullenfall am tiefsten Niveau einer Panik oder Depression und im Bärenfall am höchsten Punkt eines Booms.
+- Von unten nach oben und von oben nach unten macht diese Hauptschwingung einen vollständigen Zyklus.
+- Die Zyklen seit 1911 sind auf dem monatlichen Vertical-Trend-Chart des New York Times Average gezeigt.
+- Zwischen den extremen Hochs und Tiefs der Hauptbewegungen liegen die Zwischenschwingungen. Zuerst muss feststehen, ob der Haupttrend aufwärts oder abwärts läuft.
+- Der Trend ist die Linie des geringsten Widerstands und das Wichtigste, was man über den Markt oder eine einzelne Aktie wissen muss.
+- Wochen- und Monats-Vertical-Charts beurteilen die gegenwärtige Lage im Verhältnis zum allgemeinen Trend, den großen Bullen- und Bärenzyklen.
+- Trendlinien auf großen und mittleren Preisbewegungen sind wichtiger als kleine Trendlinien.
+- Ein entschiedener Bruch einer mittleren Trendlinie impliziert gewöhnlich die Möglichkeit einer relativ weiter reichenden Fortsetzung in Durchbruchsrichtung als der Bruch einer kleinen Trendlinie.
+- Eine bemerkenswerte Ausnahme liegt vor, wenn der Markt oder eine Aktie so steht, dass Anzeichen eines Wechsels im kleinen Trend zugleich den Beginn eines neuen mittleren oder großen Trends signalisieren würden.
+- Bärenmärkte enden allgemein in engen Preisbewegungen bei niedrigem Volumen und lustlosem Handel, Bullenmärkte in relativ weiten Preisschwüngen bei hohem Volumen und mehr oder weniger fieberhafter Aktivität.
+- Der Schritt mittlerer und großer Schwünge lässt sich auf einem 3-Punkt-Figure-Chart schnell beobachten: bei American Tobacco B ist D-E der anfängliche Schwung eines Bärenzyklus, E-F und G-H der steilere Winkel späterer Phasen, und B-C ersetzt das vorläufige A-B wegen des zunehmenden Schwungs der nächsten Bullenphase.
+- Die Bestimmung des Trends des gesamten Marktes ist der Ausgangspunkt aller Schlüsse und aller Engagements.
+- Die kleinen Kauf- und Verkaufswellen gehen in mittlere Wellen über, und diese bauen die großen Schwingungen auf, die Bewegungen von 10 bis 20 oder mehr Punkten.
+- Das Verhalten auf den kleinen Wellen gibt deshalb einen Hinweis auf die künftigen mittleren und großen Trends.
+- Das Wave-Chart warnt vor Wendepunkten der mittleren und großen Schwingungen oft zwei, drei oder vier Tage und manchmal eine Woche, bevor sie in den gebräuchlichen Durchschnitten sichtbar werden, etwa im New York Times 50, im Herald Tribune 100 oder bei Dow-Jones.
+- Das stützt die Positionen 2 und 4 der zusammengesetzten Durchschnitte und den Zeitpunkt für Engagements auf die langen Bewegungen.
+- Der Markt läuft selten längere Zeit gegen den Trend der führenden Titel, allenfalls vorübergehend.
 
 ## Funktionsweise
 

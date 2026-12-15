@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Gewinnziel
@@ -261,6 +261,15 @@ aktualisiert: 2026-12-14
 - Auf dem Long-Tradebill ist das A-Ziel 30 Prozent der Höhe des Tageskanals, addiert zum Einstiegspreis.
 - Einstieg, Ziel und Stop sind die drei Pflichtzahlen jedes Trades. Sie werden festgelegt, sobald der Trade-Apgar 7 oder höher ist und keine Zeile null hat.
 - Ein Ausstiegsgrund ist, dass der Trade sein Ziel erreicht hat. Nach dem Einstieg wird eine Gewinnmitnahme-Order gesetzt und auf dem Tradebill abgehakt.
+- Vor dem Engagement wird berechnet, welche Gewinnmöglichkeiten bestehen, wenn die Aktie das Urteil bestätigt und in die gewünschte Richtung läuft.
+- Selbst ein Gewinn von 3 Punkten sollte selten in einen Verlust laufen gelassen werden. Das gilt für Anlagen ebenso wie für Trades.
+- 10 Punkte Gewinn sind bei den meisten Aktien mehr, als das Halten über ein volles Jahr an Dividende bringt. Wer 15 oder 20 Punkte mitnimmt, kann schließen und nötigenfalls drei Jahre draußen bleiben, bevor die Dividende diesen Gewinn einholt.
+- Eine erste Bewegung von 10 Punkten zugunsten, die an der Akkumulation oder Distribution begonnen hat, wird gewöhnlich von einer Gegenbewegung von 3 bis 5 Punkten gefolgt. Diese Gegenbewegung muss in die Lage des Stops eingeplant werden. Je größer die erste Bewegung, desto größer die erwartete Rally oder Reaktion.
+- Selbst wer eine wahrscheinliche Bewegung von 20 Punkten erwartet, sichert einen Teil der 10 Punkte, die auf dem Papier stehen. Die Bewegung kann ein Strohfeuer gewesen sein. Ein Anstieg von 60 auf 70 garantiert nicht, dass die nächste Bewegung nicht auf 50 geht.
+- Eine berechnete Bewegung von 15 Punkten wird nicht bis zum letzten Punkt ausgesessen. Stehen 10 oder 12 Punkte auf dem Papier, wird der Stop dicht hinter den Kurs gezogen, sobald Zögern oder erste Umkehrzeichen erscheinen. Je mehr die Aktie zögert, desto näher rückt der Stop.
+- Manchmal ist es besser, von einem engen Stop ausgestoppt zu werden, als selbst zu schließen. Wer selbst schließt, schneidet weiteren Gewinn ab. Ein Stop innerhalb etwa eines Punkts oder auf dem Kurs, den das Verhalten der Aktie selbst anzeigt, lässt weiteren Gewinn zu und sichert das meiste von dem, was schon aufgelaufen ist.
+- Zeigt die Aktie zehn oder fünfzehn Punkte an, wird dem ein Risiko von drei Punkten gegenübergestellt. Der voraussichtliche Gewinn muss ein Mehrfaches des Risikos sein.
+- Es ist schlechte Praxis, eine Position viele Tage oder Wochen zu halten, ohne dass etwas herauskommt. Gesucht werden die Aktien, die anzeigen, dass sie am ehesten, am schnellsten und am weitesten laufen. Das Geld soll nahezu sofort Arbeit bekommen, nicht weil die Aktie laufen muss, nur weil man sie gekauft oder verkauft hat.
 
 ## Risiken und Grenzen
 

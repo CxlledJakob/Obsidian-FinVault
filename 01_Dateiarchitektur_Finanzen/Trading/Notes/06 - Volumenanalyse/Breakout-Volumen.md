@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Breakout-Volumen
@@ -45,6 +45,12 @@ aktualisiert: 2026-12-14
 - Ein Ausbruch auf niedrigem Volumen zeigt wenig emotionales Engagement für den neuen Trend; die Preise kehren dann wahrscheinlich in die Trading Range zurück.
 - Hohes Volumen bestätigt Trends. Ein neuer Kursgipfel zusammen mit einem neuen Volumenhoch wird wahrscheinlich erneut getestet oder übertroffen.
 - Ein neues Kurstief zusammen mit einem neuen Volumenhoch wird wahrscheinlich erneut getestet oder unterschritten.
+- Ungewöhnliches Volumen beim Bruch durch eine wohldefinierte Trading Range oder Stauzone spricht für Fortsetzung in Bruchrichtung. Eine abnorme Volumenzunahme, nachdem die Bewegung schon läuft, spricht dagegen für das Ende oder das nahende Ende. Beides nur zusammen mit den übrigen gleichzeitigen technischen Erscheinungen, nicht als starre Regel.
+- Der Ausbruch nach oben auf großem Volumen bedeutet, dass jemand die überhängenden Angebote um die früheren Hochs aufnimmt, weil er den Preis höher drücken will.
+- Der Volumenschub beim Durchstoßen einer Handelsspanne nach unten ist keine Verkaufsklimax, sondern eine große Zunahme des Angebots, ausgelöst durch den Bruch der Stützlinie.
+- Stetig steigendes Volumen im Zulauf auf frühere Supports kündigt an, dass diese Tiefs nicht halten.
+- Ein Bruch aus der Handelszone nach unten auf entschieden steigendem Volumen, im Beispiel 7 1/2 Punkte bei 3.000.000 Aktien, zeigt, dass die Liquidation wieder aufgenommen wird.
+- Stark erhöhtes Volumen beim Sprung in neues Hochgebiet über der vorigen Zone betont die Bedeutung dieses Ausbruchs.
 
 ## Funktionsweise
 
@@ -97,6 +103,8 @@ aktualisiert: 2026-12-14
 - Zu den kennzeichnenden Merkmalen eines Kopf-Schulter-Bodens gehört eine deutliche Volumenausweitung beim Ausbruch.
 - Beim zweiten Top eines Doppeltops und beim zweiten Boden eines Doppelbodens soll das Volumen jeweils deutlich geringer sein als beim ersten Top oder Boden.
 - Eine Flagge bildet sich idealerweise, wenn der Volumentrend deutlich fällt und das Volumen fast auf null schrumpft. Das zeigt ein feines Gleichgewicht zwischen Käufern und Verkäufern.
+- Der Stoß durch die früheren Tops gilt, wenn die Aktivität beim Anstieg zunimmt und das Volumen sich im Verhältnis zur Aktivität ausweitet; die Nachfrage ist dann von guter Qualität und wird dringend.
+- Ein Bruch, auf dem die Aktivität klimaktisch wird und Volumen wie Aktivität sehr hoch bleiben, während der ganze Anfangsgewinn sofort verloren geht, markiert den Höhepunkt und nicht die Fortsetzung.
 
 ## Risiken und Grenzen
 
@@ -114,6 +122,9 @@ aktualisiert: 2026-12-14
 - Der spätere Stunden-Ausbruch lief auf überdurchschnittlichem Volumen, wie es erwartet wird.
 - Im ES war die Spanne der Fallen-Kerze ähnlich wie die Aufwärtskerze vom Vorabend, das Volumen aber wesentlich niedriger. Am dritten Tag lag das Volumen der Aufwärtslücke hoch und klar über dem Vortag.
 - Im Kaffee-Future zeigte der neunte Balken ultrahohes Volumen ohne passende Reaktion, bevor der Markt rollte und auf hohem Volumen verkaufte.
+- Am 29. August läuft der Bruch auf 421 in klimaktische Aktivität. In Periode 3 sind Volumen und Aktivität noch sehr hoch, während die Führer den ganzen Gewinn der ersten Ausbeulung abgeben.
+- Am Top des August-Anstiegs ist das Tagesvolumen noch vergleichsweise hoch, aber deutlich unter den 6 bis 9 Millionen Aktien der Juli-Bewegung.
+- Am 28. August schrumpft das Volumen am Top auf 2.120.000 gegen 3.500.000 Aktien am Vortag, und in den Perioden 5 bis 9 nimmt die Aktivität auf den Aufwärtswellen nicht zu.
 
 ## Unterschiedliche Quellenpositionen
 

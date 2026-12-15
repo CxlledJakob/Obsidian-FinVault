@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-15
 ---
 
 # Ursache und Wirkung
@@ -51,6 +51,84 @@ aktualisiert: 2026-10-30
 - Je länger die Konsolidierung dauert, desto größer ist der folgende Trend nach dem Ausbruch.
 - Nimmt man die Zeit weg, wird der Ansatz zweidimensional statt dreidimensional.
 - Konsolidierungen sind der Ort, an dem Trends entstehen oder pausieren. Ohne die Zeit fehlt die Beurteilung der Kraft des folgenden Trends, und damit eine Säule der Volume Price Analysis.
+- Die horizontalen Formationen der Figure Charts sagen in vielen Fällen die ungefähre Punktzahl voraus, um die eine Aktie, eine Gruppe oder der Durchschnitt laufen sollte.
+- In den horizontalen Formationen oder Stauzonen bestimmt man, wie weit eine Aktie gehen sollte.
+- Dieselben Formationen zeigen die wahrscheinliche Ausdehnung oder Bedeutung von Akkumulation oder Distribution und damit die wahrscheinliche Distanz der folgenden Bewegung.
+- Kleine Schwingungen bauen sich schließlich zu großen auf.
+- Die Verdichtung auf Umkehrungen von mindestens drei Punkten hilft, die wahrscheinliche Distanz der wichtigeren Bewegungen zu schätzen.
+- Der Zeitfaktor zeigt die Dauer, über die Akkumulation oder Distribution wirkt, und ob sie langsam oder rasch verläuft.
+- Die Menge, die große Interessen akkumulieren oder distribuieren, richtet sich nach der Größe des Vorhabens und dem erwarteten Gewinn und steht in Beziehung zur geschätzten Punktzahl Gewinn. Figure-Charts beurteilen diese Beziehung und zeigen häufig die ungefähren Ziele der Kampagne.
+- Nach einem großen Rückgang ist eine Phase der Flaute die normale Vorbereitung eines echten Bullenmarkts. Positiv zu sagen, dass er an dem erreichten Niveau beginnt, wäre reine Vermutung. Der Markt sagt, wann die Vorbereitung abgeschlossen ist.
+- Neun Tage Zögern in einer Spanne von nur fünf Punkten, ohne jede Rallyekraft, und danach der Bruch durch das vorige Tief zeigen, dass die vorige Erholung keine tragende Ursache für einen dauerhaften Anstieg war.
+- Die Vorbereitung einer wichtigen Bewegung braucht beträchtliche Zeit. Erst wenn die Linie vollständig ist und das freischwimmende Angebot unter der Oberkante der Spanne stark reduziert ist, folgt der Mark-up als Wirkung.
+- Kennt der Operator eine günstige Ankündigung in dreißig oder sechzig Tagen, ist die ganze Bewegung so hergestellt, dass der Anstieg ungefähr dann kulminiert. Der höchste Preis seit vielen Monaten am Tag der Nachricht ist die geplante Wirkung, kein Zufall.
+- War die Distribution in der Spanne gründlich, bleibt die Aktie auch nach dem Einbruch extrem empfindlich für Reaktionen und gleichgültig gegen Rallyes. Die gründliche Ursache zeigt sich in dieser anhaltenden Wirkung.
+- Die Formation auf dem Figure-Chart zeigt die Absicht des Operators ebenfalls, aus Gründen, die an der Kampagnenstruktur liegen.
+- Die Punktzahl des folgenden Moves wird aus der Ursache gelesen, nämlich daraus, wie oft eine Ziffer auf der Basis- oder Angebotslinie wiederholt wird, Leerstellen eingeschlossen; sicher ist das nicht.
+- Auf dem 3-Punkt-Chart wird diese Zählung mit 3 multipliziert, weil Umkehrungen unter 3 Punkten ausgeschieden sind; sieben 30er einschließlich drei Leerstellen mal 3 sind 21 Punkte ab 30, Ziel 51.
+- Die Basis auf den 30ern, die sich auf der 31er-Linie verbreitert, bereitet den folgenden Anstieg vor; fünf 30er plus zwei Leerräume sind theoretisch 7 Punkte bis 37.
+- Vier Hochs bei 60 sind nur eine kleine Ursache und zeigen lediglich vier Punkte Reaktion auf 56, zu wenig für einen Turn, wenn der Gewinn das Drei- oder Vierfache des Risikos sein muss.
+- Verbreitert sich die Angebotslinie auf sechs 60er, wächst die Ursache, und der angezeigte Rückgang wird 18 Punkte.
+- Die Anzeige gilt nur, solange das Verhalten weiter zu ihr passt, und man muss damit rechnen, dass sie umgekehrt wird.
+- Ein toter Punkt oder ein Scharnier bedeutet, dass die Vorbereitung abgeschlossen ist; schrumpfendes Volumen auf der schwachen Rally von dort macht einen unmittelbar scharfen Abwärtsmove wahrscheinlich.
+- Die Breite der horizontalen Linie ist die Ursache und die Punktzahl des folgenden Moves die Wirkung; acht Einträge auf 66 und elf auf der 65er-Linie zeigen den Einbruch auf 58 und möglicherweise 55.
+- Auf dem 3-Punkt-Chart wird die Zählung mit drei multipliziert; acht Figuren auf der 50er-Linie mal drei sind 24 und bestätigen die 25 des 1-Punkt-Charts, die 72 bis 75 anzeigen.
+- Wird eine angezeigte Reaktion wesentlich überschritten, wandert die Wirkung zur nächsten, breiteren Linie; die 6 Punkte der 53er öffnen dann 44 und vielleicht 40.
+- Erschöpft sich eine bärische Anzeige und löscht die folgende Erholung mehr als die Hälfte des Verlusts aus, ist diese Ursache aufgehoben.
+- Fünf Kreuze auf 65 mal drei sind 15 Punkte bis 50; dehnt sich die 63er-Linie auf 24 Punkte, liegt das weitere Ziel um 39, wenn die Stützung am ersten Ziel ausbleibt.
+- Zwölf Wiederholungen von 148 einschließlich fünf Leerstellen mal drei sind 36 Punkte und die Wirkung 112.
+- Im Bärentrend werden Abwärtsziele überlaufen und Rally-Ziele verfehlt; 105 statt 107 ist eine zusätzliche bärische Anzeige, während der Fall auf 63 umgekehrt 1 Punkt kurz bei 64 stoppt.
+- Die sich verengende Schwingungszone arbeitet auf ein Scharnier als Ursache zu; erst das Verhalten dort sagt Richtung und Weite der Wirkung.
+- 34 Einträge und Zwischenräume auf der 80er-Linie, zu 278 addiert, sind die Ursache der Wirkung 312 und kontrollieren das Ziel 311.
+- Sieben 90er mal drei sind 21 Punkte über 88 bis 90 und die Wirkung 309 bis 311, das endgültige Hoch.
+- Dieselbe Breite kann je nach Ausbruch entgegengesetzte Wirkungen tragen: beim Verlassen von 300 entweder 377 oder 264 und dann wahrscheinlich 227, bei 84 Punkten Angebot auf der 300er-Linie.
+- 44 Einträge ab dem ersten 299, 18 Leerstellen eingeschlossen, mal drei sind eine Ursache von 132 Punkten und die Wirkung 167; die Panik kulminierte bei 165.
+- Eine Linie von nur sechs bei 299 wäre eine kleine Ursache; erst die gesamte vorherige Breite macht die Ursache groß genug für den Panikrückgang.
+- Die Vorbereitung eines beträchtlichen Anstiegs braucht gewöhnlich mehrere Wochen oder Monate, je nach der Menge, die der Operator aufnehmen will und die zu seinen Preisen zu haben ist.
+- Je größer der vorausgegangene Rückgang, desto wahrscheinlicher wird er zur Ursache einer Bullenkampagne.
+- Das Ausmaß der Reaktion gegen die Hälfte des vorausgegangenen Moves zeigt, ob die Ursache stark oder schwach war: kleiner als die Hälfte ist Stärke, größer als die Hälfte ist Schwäche.
+- Überkauft entsteht aus zu schneller Beschleunigung oder fehlenden Rastpausen, überverkauft aus fehlenden normalen Korrekturrallys oder zu schneller Beschleunigung, und eine exakte Punktgrenze dafür gibt es nicht.
+- Figure Charts sind am besten, um die Ziele einer Kampagne zu bestimmen; sie messen die wahrscheinliche Kraft von Akkumulation und Distribution, also Nachfrage und Angebot, und schätzen die Strecke, die eine Aktie, eine Gruppe oder der Markt wahrscheinlich läuft.
+- Fehlt ein Figure Chart, lässt sich eine faire Annäherung an Bedeutung und Ausmaß von Akkumulation oder Distribution aus Vertikalcharts gewinnen, indem man beobachtet, wie lange der Preis in einer Vorbereitungszone bleibt.
+- Ein Move, der drei Monate Vorbereitung braucht, hat wahrscheinlich ein ehrgeizigeres Ziel als ein Move, der in nur drei Wochen vorbereitet wird.
+- Eine Akkumulationskampagne über ein oder zwei Jahre hat ein stärkeres, dauerhafteres Fundament als eine, die in ein oder zwei Monaten vorbereitet und ausgeführt wird.
+- Die Richtung lässt sich oft aus Figure Charts allein beurteilen, aber oft lassen sie im Zweifel oder man wartet zu lange, besonders in einer ausgedehnten Stauzone; ohne Volumen ist nicht sicher, ob Akkumulation oder Distribution vorliegt.
+- Figure Charts taugen außer in sehr geübten Händen nicht gut zur Bestimmung des wahrscheinlichen Trends; Vertikalcharts sind nötig, um zu bestimmen, wohin Markt, Gruppe oder Aktie gehen.
+- Bei Anaconda war aus dem Selling Climax kein dauerhafter Anstieg ohne erhebliche Vorbereitung zu erwarten, weil Käufer zwischen 14 und 17 eingeschlossen waren; die Ursache reichte noch nicht, dieses Angebot zu überwinden.
+- Die fünf Tage Basis reichten für eine weitere Rally und wurden nicht als Fundament der ganzen Kampagne dargestellt.
+- Kommt ein Anstieg nach fast fünf Monaten Vorbereitung in Gang, sollte er wesentlich genug sein, um ihn zu verfolgen.
+- Vorläufige Symptome der Akkumulation lagen acht Monate vor; ist der Schluss richtig, ist die Aktie gründlich auf einen sehr wichtigen Anstieg vorbereitet.
+- Nach dem Umfang der vorherigen Vorbereitung ist es unwahrscheinlich, dass die Manager sich mit Verteilung nach einem Anstieg von nur 5 1/2 Punkten vom Tief begnügen.
+- Ein Anstieg von 10 Punkten hat den Preis in dem vergleichsweise kurzen Raum von zwei Monaten mehr als verdoppelt.
+- Mehr als drei Monate bewegte sich der Preis seitwärts um die Spanne 10–11, bevor der spätere Anstieg kam.
+- Seit Juli, und möglicherweise seit dem Selling Climax vom 26. Juli, lief die Vorbereitung bis zum Abschluss am 13. März.
+- Drei Wochen oder mehr Aufnahme der Angebote um die Mai-Hochs machen ein aktives Marking Up zum wahrscheinlichen nächsten Manöver.
+- Die erneute Aufnahme in der Spanne 26–30 trug die Aktie schließlich im April 1936 auf 39 3/4.
+- Der Rückgang seit Juli betrug etwa 7 Punkte, fast 50 Prozent bei dieser niedrig bewerteten Aktie.
+- Es ist höchst unsicher, nur zu raten, die Aktie steige, weil sie eine Basis bilde, oder falle, weil sie eine neue Angebotszone bilde; das Verhalten in der Handelszone misst die wahrscheinliche Bedeutung.
+- Nachdem die Aktie zwei Wochen in der Spanne 12–13 1/2 gehalten wurde, kann der Rücksetzer ziemlich wichtig werden, wenn sie nach unten startet.
+- Der Figure Chart liefert die wahrscheinliche Distanz, der Vertikalchart muss die Vorbereitung bestätigen; widerspricht er, wird die aus der Linie gelesene Wirkung bezweifelt.
+- Das Ziel 36-38 aus sieben Einträgen bei 31 gilt nur, sofern inzwischen kein widersprechender Befund erscheint.
+- Spätere Absorptionszonen können ein ursprüngliches Ziel bestätigen, ohne es wesentlich anzuheben: 28-29 und 29-31 bestätigen 56 und heben es nicht wesentlich an.
+- Die Kraft eines Angebots wird über die Breite der Linie abgebaut: vier Punkte quer durch das Niveau 33 sind bis zum 30. April abgearbeitet.
+- Ein weiteres Tief kann die Ursache verlängern: der letzte Dip fügt der Formation bei 14 zwei Punkte hinzu und macht aus der Vorbereitung einen angezeigten Move von 16 Punkten auf 30.
+- Eine Linie von sechs 24ern scheint das Ziel 30 zu bestätigen, aber erschöpfte Nachfrage auf halbem Rally-Volumen und andere bärische Symptome lassen die Figure-Chart-Folgerung ernsthaft bezweifeln.
+- Eine Linie von sieben 22ern legt einen weiteren Versuch des alten Ziels 30 nahe.
+- Der Count quer durch die Linie 25 impliziert einen möglichen Fall von zehn Punkten von 26; sekundäre Distribution an der Linie 24 bestätigt ihn. Das folgende Verhalten entscheidet, ob die Wirkung erfüllt wird, zurückbleibt oder überboten wird.
+- Nach einem Anstieg von zwölf Punkten ist eine Reaktion auf etwa 20 die normale Erwartung; der tatsächliche Abwärtsschwung vom 18. bis 30. Januar bleibt dahinter zurück.
+- Wie weit ein gleichzeitiger Stand in den Positionen 1 und 2 läuft, bestimmt der Figure Chart, und das Engagement setzt einen voraussichtlichen Gewinn von mehreren Vielfachen des angezeigten Risikos voraus.
+- Die Ursache aus dem Figure Chart darf nicht unter Ausschluss kontrollierender, abwandelnder oder widersprechender Anzeigen als einzige Wirkung festgehalten werden.
+- Der horizontale Count auf dem Figure-Chart liefert die Ursache und das abgelesene Kursziel die Wirkung: drei 33er sagen den Rückfall auf 30, die volle Breite von sieben über 30 das entsprechende Erholungsmaß, elf bis zwölf 30er zusammen mit dem 3-Punkt-Chart einen Anstieg von 21 Punkten.
+- Ist die Vorbereitung noch nicht nahe am Abschluss, wird aus einem frühen kleinen Count kein großes Engagement gemacht; ein sofort erfülltes 7-Punkte-Ziel kann die ganze Wirkung sein.
+- Die Breite der kleinen Formation ist nicht immer die entscheidende Ursache. Bei Telephone lag das Gewicht auf dem Bruch der langen Bärenmarkt-Linie, und der konservative Count von 49 Punkten über die 83er wurde mit dem Anstieg von 71 auf 121 erfüllt.
+- Auf dem 3-Punkt-Chart ist die Linie 24 bis 25 die wahrscheinliche Ausdehnung der Akkumulation und ergibt die Fernziele 48 bis 49; die Linien über 28 bis 30 ergeben Möglichkeiten von 60 bis 64.
+- Die großen Schwingungen von 10 bis 20 oder mehr Punkten entstehen, indem die kleinen Kauf- und Verkaufswellen in mittlere Wellen übergehen und diese sich zu den großen Bewegungen zusammenschließen.
+- Die Angebotslinie auf dem Figure-Chart ist die Ursache, der daraus verlangte Fall die Wirkung: die Linie über 418 verlangt 406 bis 403, sieben 418er und zehn 415er auf dem 3-Punkt-Chart verlangen 400 oder möglicherweise 391.
+- Die neue Linie über 410 reicht als Ursache 20 Punkte auf dem 1-Punkt-Chart und 24 bis 33 auf dem 3-Punkt-Chart. Der Index fällt auf 390 und erfüllt das konservativere Ziel; die Charts zeigen danach eine Erholung auf 408 oder 416.
+- Die Distributionszone direkt unter den Julitops ist die Ursache des folgenden mittleren Abstiegs bis 321, über Unterstützung bei 390, erneute Distribution um 415 bis 419, den Bruch auf 399 und das zweite Top bei 417.
+- Wichtige Bewegungen brauchen Zeit, sich vorzubereiten und sich durchzusetzen. Wer davon profitieren will, wartet diese Vorbereitungszeit ab.
+- Eine bullische oder bärische Lage allein ist nicht der Einstieg. Gewartet wird, bis die Vorbereitungsperiode zu Ende ist und die Aktie am äußeren Ende des Sprungbretts steht, bereit zu laufen.
+- Wer vorher einsteigt, bindet Geld in matten Aktien, lange bevor sie etwas abwerfen, und wird hinausgeworfen, weil der Einstieg zu früh war.
 
 ## Funktionsweise
 
@@ -68,6 +146,14 @@ aktualisiert: 2026-10-30
 
 ## Regeln und Kriterien
 
+- Eine Position 1 oder 3 wird nur vergeben, wenn das Ausmaß des angezeigten kleinen Moves die Definition erfüllt, und eine Position 2 oder 4 nur, wenn das Ausmaß des angezeigten großen Moves die Definition erfüllt.
+- Die notierte Punktzahl des voraussichtlichen Moves wird täglich auf die noch offenen Punkte des ursprünglichen Ziels gekürzt oder erhöht, wenn die Erweiterung es verlangt. Das Sheet bleibt so eine fortlaufend nachgeführte Aufzeichnung der jüngsten Wahrscheinlichkeiten.
+- Eine gesetzte Position 2 oder 4 wird nicht auf einen kleinen Move zurückgestuft, nur weil vom ursprünglichen Ziel wenig übrig ist: bei erwarteten 23 Punkten Fall und 18 bereits gelaufenen Punkten bleiben 5, und die Position 4 bleibt stehen.
+- Position 1 kann sich zur größeren Position 2 aufbauen und Position 3 zu Position 4. Die Umkehrung, eine große Position auf eine kleine zu vermindern, wird nicht vorgenommen.
+- Erreicht die Aktie ein Ziel, ruht nur und zeigt dann, dass sie das ursprüngliche Ziel erweitern will, bildet die schon vergebene Position 2 oder 4 diese Möglichkeit weiter ab.
+- Vorläufige Entscheidungen über die Größe des großen Moves kommen aus dem Figure Chart; der Vertikalchart prüft sie. Die kleinen Moves beurteilt der Vertikalchart, weil der Figure Chart dafür zu träge ist.
+- Vor den Trades wurde die Distanz, die eine Aktie laufen sollte, nicht richtig geschätzt.
+- Wave Chart und die Durchschnitte sollen anzeigen, ob der nächste Swing weit genug läuft, um eine Position zu rechtfertigen.
 
 ## Risiken und Grenzen
 
@@ -79,6 +165,12 @@ aktualisiert: 2026-10-30
 - GBP/USD auf 15 Minuten baute die Ursache über eine ausgedehnte Stauzone auf. Der folgende Trend sollte dieser Zeit entsprechen, und es blieb nur Geduld.
 - Das fallende Dreieck auf fünf Minuten ist klein. Dieselbe Stauform auf Tages- und Wochencharts ist sehr kraftvoll.
 - Der Microsoft-Pennant auf dem Monatschart spannte die Ursache über eine extrem lange Enge.
+- 14 Punkte quer, zum Tief bei 2 addiert, sind mit dem Erreichen von 16 ausgeschöpft.
+- Drei Monate in 34-35 könnten etwa 4 weitere Punkte als Wirkung nahelegen; nur sporadische Volumenschübe, enge Preisbewegung und fehlende Folge des Gesamtmarkts widersprechen dieser Erwartung.
+- Drei Wochen oder mehr Aufnahme um die Mai-Hochs, zehn Wochen in 14-16 und fast sieben Monate in 13-17 sind die Vorbereitungszeiten, nach denen ein Markup beziehungsweise ein lohnender Anstieg möglich wird.
+- Rückgang vom Hoch, enge Schwünge mit Unterstützung, sehr kleines Volumen, genug Zeit zum Ermüden der schwachen Halter und das Halten der Unterstützungslinie können zusammen die Vorbereitung eines lohnenden Anstiegs markieren.
+- Zwei 34er bestätigen die Reaktion gegen etwa 32, drei 33er sagen den Dip auf 30 voraus.
+- Eine abnehmende Zahl von Aktien in Position für einen großen Aufwärtsmove, bei tendenziell zunehmender Zahl für einen langen Abwärtsmove, warnt vor einer Änderung der Wirkung im Gesamtmarkt und besonders vor den Titeln, die Position 4 entwickeln.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Sekundärtrend
@@ -19,6 +19,8 @@ aktualisiert: 2026-12-14
 ## Kurzdefinition
 
 - Der Sekundärtrend ist bei Dow die mittlere der drei Trendklassen, zwischen dem primären und dem kleinen Trend.
+- Position 2 ist ein langer Aufwärtsschwung, ein Anstieg von mehr als 10 oder 15 Prozent des laufenden Marktpreises. Position 4 ist ein langer Abwärtsschwung, ein Rückgang von mehr als 10 oder 15 Prozent des laufenden Marktpreises.
+- Positionen 2 und 4 lassen sich auch als Anstieg oder Rückgang von 10, 20 oder 30 oder mehr Punkten fassen, also als Intermediate-Move. Die Prozentmethode ist vorzuziehen.
 
 ## Kernaussagen
 
@@ -50,6 +52,35 @@ aktualisiert: 2026-12-14
 - Als legitime Ursachen einer Intermediate-Korrektur im Bullenmarkt markiert der Schlüssel ein sich verschlechterndes politisches Klima, fallende Zinsen, steigende Zinsen und gesenkte Erwartungen für die Unternehmensgewinne.
 - Der Special K verbindet den kurzfristigen, den intermediären und den langfristigen KST zu einer Reihe. Wochen- und Tages-Special-K entstehen durch Addition dieser drei KST.
 - Ein kurzfristiges KST-Kaufsignal zusammen mit einem Trendlinienbruch des intermediären KST, und ebenso die Kombination aus kurzfristigem KST-Kauf, intermediärem KST-Kauf und Trendlinienbruch, wird von einer kleineren Trendumkehr gefolgt als ein preisbestätigtes langfristiges KST-Kaufsignal aus einem Stand unter null.
+- Zwischen den extremen Hochs und Tiefs der Hauptbewegungen liegen Zwischenschwingungen von 5 bis 30 oder mehr Punkten. Sie bieten ausgezeichnete Gelegenheiten für Handels- und Anlagegewinne.
+- Diese Zwischenschwingungen von 5 bis 30 oder mehr Punkten umfassen die meisten gesteuerten Kampagnen.
+- Es ist sehr wichtig zu wissen, ob man am Anfang, in der Mitte oder am Ende einer solchen Zwischenschwingung steht oder in einer Übergangsperiode zwischen den Hauptschwingungen.
+- Der 3-Punkt-Chart gibt die wahrscheinlichen Ziele der großen Schwingungen. Die kleineren Schwingungen bauen sich zu den großen auf.
+- Der beste Weg, die Lage in der Zwischenschwingung festzustellen, ist ein Trend-Chart, der Vertical Chart der Durchschnitte aus einer großen Zahl von Aktien.
+- Trendlinien auf großen und mittleren Bewegungen sind wichtiger als kleine Trendlinien.
+- Ein entschiedener Bruch einer mittleren Trendlinie impliziert gewöhnlich eine relativ weiter reichende Fortsetzung in Durchbruchsrichtung als der Bruch einer kleinen Linie.
+- Ausnahme: ein Wechsel des kleinen Trends kann den Beginn eines neuen mittleren oder großen Trends anzeigen, wenn Markt oder Aktie in einer Lage stehen, in der das kleine Signal zugleich das größere ist.
+- Während einer Ruhepause, Seitwärtsbewegung oder Trading Range, kann die ursprünglich wirkende Kraft erneuert oder stark verstärkt werden, sodass der Move mit größerem Schwung wieder aufgenommen wird.
+- Der Anstiegswinkel kann sich dann schärfer aufrichten, oder ein schneller Anstieg geht in langsameren Tempo weiter; die Trendlinien sind auf den neuen Schritt zu verlegen.
+- Viele Stauzonen sind weder Akkumulation noch Distribution, sondern Zonen vergleichbaren Gleichgewichts, in denen kleine Rallys und Reaktionen einander aufheben; ein anhaltender Schwung braucht aufgebaute und dann unausgeglichene Kräfte.
+- Trendlinien sind besonders vorsichtig auf kleine Bewegungen anzuwenden; Linien auf kleinen Dips und Ausbuchtungen erzeugen Trugschlüsse.
+- Der bloße Bruch einer Trendlinie ist nicht für bare Münze zu nehmen; zeitgleiche technische Erscheinungen entscheiden, ob die Verletzung allein eine abschließende Anzeige ist.
+- Die Positionen 2 und 4 sind die langen Moves, die die Erwartung rechtfertigen, dass ein Intermediate-Swing in Vorbereitung ist. Dort lässt sich das meiste Geld machen, und der durchschnittliche Trader und Investor, der den Markt nicht den ganzen Tag beobachten kann, soll gerade diese kapitalisieren.
+- Position 2 ist die Vorbereitung eines großen Anstiegs: am Boden einer Abwärtsbewegung unter Akkumulation, in der Ruhe nach einem Anstieg unter Absorption, oder durch anhaltend höhere Hochs und Tiefs auch ohne erkennbare Vorbereitung.
+- Position 4 ist die Vorbereitung eines großen Rückgangs: am Top unter Distribution, in der Ruhe nach einem Rückgang unter neuem Angebot, oder durch anhaltend tiefere Tiefs und Hochs auch ohne klare vorherige Distribution.
+- Position 1 kann sich zu Position 2 aufbauen und Position 3 zu Position 4. Umgekehrt werden gesetzte Positionen 2 und 4 nicht auf 1 oder 3 zurückgestuft.
+- Die untere Hälfte des Technical Position Barometer zeichnet die großen Schwünge und warnt vor bevorstehenden intermediären Moves.
+- Das Wave-Chart liefert die Angaben für die Wendepunkte der kleineren Schwingungen und damit für die technischen Positionen 1 und 3 der Durchschnitte.
+- Dieselben Wellen kündigen Wendepunkte der mittleren und großen Schwingungen an, häufig zwei, drei oder vier Tage und manchmal eine Woche vor den Durchschnitten von Times, Herald Tribune und Dow-Jones, und stützen die Positionen 2 und 4.
+- Dieselbe Überlegung wie bei den kleinen Wellen gilt für die größeren Wellen, aus denen der kleine, der mittlere und der große Trend bestehen.
+- Die Eindrücke von Tag zu Tag zeigen, wo die kleinen Wellen in die Wendepunkte der großen Bewegungen übergehen.
+- Die wichtigere Funktion des Wave-Charts ist die Anwendung auf die längeren Schwingungen von 10 bis 20 oder mehr Punkten, zusammen mit den Figure-Charts der fünf Führer.
+- Nicht jeder Tag gibt ein entscheidendes Zeichen. Wirkt ein Tag widersprüchlich, wird auf das nächste klare Zeichen gewartet.
+- Mehrere Tage können unentschieden bleiben. An wichtigen Wendepunkten wird die Aktion über eine oder mehrere volle Sitzungen kritisch und warnt vor einem wichtigen Wechsel des mittleren Trends.
+- Die Perioden 1 bis 3 am 29. August sind das kritische Stadium, in dem der mittlere Trend von bullisch auf bärisch umgeschlagen ist. Nach dieser Prüfung werden Longs geschlossen und am 30. August Shorts eröffnet.
+- Dieselbe Lesart zeigte den Wechsel des mittleren Trends auch im Voraus, als eine Basis für einen substantiellen Anstieg entstand.
+- Der 1-Punkt- und der 3-Punkt-Chart der fünf Führer sind für die Wendepunkte der mittleren Schwingungen besonders wertvoll. Der anschließende mittlere Abwärtstrend lief bis 321.
+- Der 19. September markiert mit dem an einem tieferen Top scheiternden Upthrust den Höhepunkt des Anstiegs und den Beginn einer substantiellen Reaktion.
 
 ## Funktionsweise
 
@@ -66,12 +97,32 @@ aktualisiert: 2026-12-14
 
 ## Regeln und Kriterien
 
+- Eine hochpreisige Aktie im Bereich von etwa 150 bis 250 Dollar kann Schwünge von 10 bis 15 Punkten haben, die nur Handelsrallys und -reaktionen sind, also Position 1 oder 3. Ein Schwung von 10 Punkten in einer niedriger bepreisten Aktie im Bereich von etwa 50 bis 70 Dollar entspricht einem Intermediate-Move, also Position 2 oder 4.
+- Positionen 2 und 4 sind die wichtigsten, weil sie die Aktien zeigen, deren Schwung groß genug ist, dass ein Intermediate-Swing in Vorbereitung ist. Dort lässt sich das meiste Geld machen, und dort soll der durchschnittliche Trader und Investor ansetzen, also wer den Markt nicht den ganzen Tag beobachten kann.
+- Positionen 1 und 2 zugleich heißen: Anstieg um mehr als 10 bis 15 Prozent des laufenden Preises ohne wesentliche Reaktion; die Punktzahl hängt vom Figure Chart ab, und long nur bei einem voraussichtlichen Gewinn von mehreren Vielfachen des Risikos.
+- Positionen 3 und 4 zugleich heißen: wesentlicher Rückgang ohne wesentliche Rally.
+- Positionen 3 und 2 zugleich heißen kurzer Move abwärts vor langem Move aufwärts. Positionen 1 und 4 zugleich heißen kurzer Move aufwärts vor langem Move abwärts.
+- Eine Aktie kann nicht zugleich in den Positionen 2 und 4 stehen, weil diese Kombination widersprüchlich wäre.
+- American Radiator kann bärisch für den langen Move abwärts und zugleich bullisch für einen kurzen Anstieg sein: der Haupttrend ist abwärts, eine Rally ist aber fällig.
+- Wer eine Aktie in Position 4 gesetzt hat, weil ein Rückgang von 23 Punkten erwartet wird, stuft sie nach 18 Punkten Fall nicht auf Position 3 zurück, nur weil noch 5 Punkte fehlen. Sie bleibt in Position 4, bis die ursprüngliche Anzeige unerfüllbar scheint, die Aktion zweifelhaft und damit neutral wird, oder das Ziel erreicht ist und die Aktion sonst vor einem Trendwechsel warnt.
+- Eine bloße Ruhepause nach einem erreichten Ziel, der eine Erweiterung dieses Ziels folgt, bleibt in der ursprünglich vergebenen Position 2 oder 4 richtig abgebildet.
+- Nimmt im Barometer die Zahl der Aktien für große Aufwärtsmoves ab und die Zahl für lange Abwärtsschwünge zu, wird Vorsicht gegenüber der Bullenseite fällig, besonders bei Titeln, die Position 4 entwickeln.
+- Der kleine Schwung wird nicht mit den Zeichen des Zwischentrends verwechselt, und der kurze Schwunghandel nicht mit dem Handel oder der Anlage auf die längeren Bewegungen.
+- Eine Position auf eine mögliche Bewegung von 10 bis 15 Punkten wird nach den Chartzeichen genommen und nach dem geschlossen, was der Chart zeigt. Sie wird nicht im Brokerbüro auf ein vermeintliches Tape-Zeichen geworfen.
+- Die Technik des kurzen Schwungs, das Tape-Lesen, gilt nicht strikt für den Handel des Zwischentrends. Wer beides mischt, wird gesägt: hinein auf den Ausbeulungen, hinaus auf den Reaktionen, und zahlt mehr Provision, als er Gewinn behält.
+- Ist in einem Rückgang eine wichtige Rally vorauszusehen, wird eingedeckt, und am Top dieser Rally wird erneut leerverkauft, wenn der Trend weiter abwärts beurteilt wird. Eine nur kleine Rally ist noch nicht die Kaufzeit.
+- Nicht jede Wendung wird gefangen. Gewartet wird auf die besten Öffnungen. Durch Rallys und Reaktionen eines laufenden Schwungs wird gehalten, bis ein solider Grund zum Schließen vorliegt. Fünf Punkte mitzunehmen, wo der Chart zehn oder zwanzig hergab, verlassen den Zwischenschwung zu früh.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Auf dem 3-Punkt-Figure-Chart von American Tobacco B lässt sich der Schritt mittlerer und großer Schwünge beobachten: D-E ist der anfängliche Bärenschwung, E-F und G-H der steilere Winkel späterer Phasen.
+- Der dreitägige Rücklauf zur Support Line M-Q nach dem Lauf auf 40 (T) wurde als normale korrektive Reaktion gelesen.
+- Ab Z ist zu warten, bis sich eine weitere Serie mittlerer Bewegungen entwickelt, bevor neue Trendlinien eine Basis haben; die Spanne 46–51 lieferte sie noch nicht.
+- Nach dem Anstieg von zwölf Punkten im November und Dezember wäre eine Reaktion zurück auf etwa 20 die normale Erwartung. Der Abwärtsschwung vom 18. bis 30. Januar bleibt hinter dieser Erwartung zurück.
+- Die Distribution quer durch 25 impliziert einen möglichen Fall von zehn Punkten von 26 in Richtung 16.
 
 ## Unterschiedliche Quellenpositionen
 

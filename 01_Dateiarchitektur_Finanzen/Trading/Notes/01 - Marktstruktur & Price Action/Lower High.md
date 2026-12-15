@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Lower High
@@ -43,6 +43,36 @@ aktualisiert: 2026-12-14
 - In einem vollkommenen Abwärtstrend endet jede Rallye auf einem tieferen Hoch als die vorige Rallye.
 - Das Muster tieferer Tiefs und tieferer Hochs identifiziert den Abwärtstrend. Unregelmäßige Hochs und Tiefs zeigen eine Trading Range.
 - Vollkommene Muster sind selten. Die vielen Abweichungen erschweren Analysten und Tradern die Arbeit.
+- Ein tieferes Hoch zusammen mit tieferem Tief und tieferem Schluss sowie der Verlust des Gewinns der Vortage bestätigt, dass das Angebot die Nachfrage überwindet und eine wahrscheinliche Reaktion anzeigt.
+- Die Unfähigkeit, das Hoch einer Rallye zu überwinden oder dieses Niveau auch nur zu erreichen, ist die endgültige Bestätigung der Short-Position und die Warnung zur Liquidation.
+- Sich verkürzende Aufwärtsstöße, bei denen die Hochpunkte sich wölben, sind in der Summe bärisch, auch wenn der Schluss nahe am Hoch liegt.
+- Ein gescheiterter Versuch, den Durchschnitt auf ein neues Hoch zu treiben, mit Schluss fast am Tief und spürbar höherem Volumen, kann zunächst wie ein Buying Climax vor dem Ende des Anstiegs aussehen.
+- Eine schief abfallende Formation, beurteilt an den Hochs, legt nahe, dass der Druck nach unten geht.
+- Eine träge Rallye zu einem tieferen Top, während der Durchschnitt ein neues Hoch macht, bestätigt den Wechsel zu vergleichender Schwäche.
+- Ein kurzer, schwacher Dreitages-Vorstoß zu einem tieferen Top ist der letzte Versuch, von einer Gefahrenzone wegzulaufen, und macht das Bild für die Bullen in dieser Aktie sehr bedrohlich. Der sofortige Verlust dieses Gewinns in den nächsten zwei Tagen in einem sonst starken Markt heißt, jetzt auszusteigen und die Aktie short zu verkaufen, wenn man dazu geneigt ist.
+- Macht eine Aktie ein neues Hoch, während der Durchschnitt nur zu einem tieferen Top rallyt, ist das für die Aktie ein bullisches Zeichen vergleichender Stärke.
+- Die langfristige Angebotslinie eines Bärenmarkts läuft durch die aufeinanderfolgenden Hochs der Zwischenrallyes. Dort überwindet das Angebot die Nachfrage.
+- Die Hochs der Rallys liegen tiefer, bei 61 7/8, dann 61 1/4, dann 60, und das ist ein Zeichen zunehmenden Drucks.
+- Reagiert die Aktie erneut von 50, bestätigt das die Verteilung; ein Gang auf 47 ergäbe auf dem 3-Punkt-Chart noch tiefere Kurse als die zuvor angezeigten 12 Punkte ab 50.
+- Die schwache Rally von der Unterstützung bei 58 erreicht als höchstes volles Niveau nur 60; die Nachfrage reicht nicht für eine Rückkehr auf 61, und die Aktie ist deutlich träge.
+- Diese Rally auf 58 bleibt unter der Hälfte des Wegs vom Hoch 61 zum Tief 56.
+- Die Rally in die Spanne 64 bis 66 wird sofort an einem tieferen Hoch gestoppt und dehnt damit die Angebotslinie aus.
+- Das Hoch bei 54 liegt unter dem vorherigen Hoch von 55, und die Rally auf 65 stockt ebenfalls an einem tieferen Hoch, an dem sich ein Apex bildet.
+- Die abwärts geneigten Hochs ab der letzten 53 zeigen stetig zunehmenden Druck und kündigen den Bruch der alten Tiefs im Voraus an.
+- Bei U.S. Steel entstehen die aufeinanderfolgenden Hochs 102, 104 und 105 unter Schwierigkeiten, während im Bereich 100 bis 105 verteilt wird.
+- Der Anstieg stoppt bei 105 und verfehlt das volle angezeigte Ziel von 107; das ist eine zusätzliche bärische Anzeige.
+- Tiefere Hochs, zuerst 72, dann 71, und ein Scharnier bei 70 bereiten den letzten Rückgang auf 63 vor.
+- Nach dem Hoch bei 80 folgen nur noch zwei Rallys auf 78; zusammen mit den sinkenden Böden zeigt das zunehmenden Druck.
+- Das Hoch von 88 hält nur sehr kurze Zeit, und der ganze Anstieg und mehr geht danach verloren.
+- Eine Serie tieferer Hochs auf den Rallys zeigt einen Abwärtstrend.
+- Die Rally auf 303 ist nur drei Punkte und schwach, wo eine normale Rally auf 305 oder 306 gegangen wäre, den halben Weg zurück auf 311.
+- Die Rally auf 300 nach dem Start nach unten aus der Spanne 293 bis 311 geht schnell wieder verloren.
+- Ab etwa dem 1. Oktober werden die Rallys wiederholt an sinkenden Hochs gestoppt, und mit jedem Rücksetzer des Gesamtmarkts fällt Anaconda auf tiefere Niveaus.
+- Seit dem 13. August stoppte jede Rally vor dem vorherigen Aufwärtsschwung, bei 13 3/8, 12 5/8, 12, 11 3/4, 11 1/2 und 11 3/8.
+- Der Schluss am 13. November nahe dem Tief kennzeichnet die Aktion als gescheiterten Upthrust, nachdem das Volumen auslief, als der Preis sich dem Oktober-Rallyhoch näherte.
+- Sinkende Hochs auf den Rallys, seit das Niveau 18 erreicht wurde, legen nahe, dass die Aktie in einem Abwärtstrend sein kann, hervorgerufen durch die Distribution in der Spanne 17–18.
+- Eine kleine Erholung zu einem geringfügig tieferen Hoch auf abnehmendem Volumen bestätigt die Erwartung eines Rücksetzers und sagt, dass die Nachfrage um die Rallyhochs abstirbt.
+- Vom 18. bis 23. März verzeichnet die Aktie dagegen eine Serie anhaltend steigender Unterstützungen und steigender Hochs mit höheren Schlüssen.
 
 ## Funktionsweise
 
@@ -57,6 +87,7 @@ aktualisiert: 2026-12-14
 
 - Das isolierte Pivot-Tief verlangt auf der mittleren Kerze ein tieferes Hoch und ein tieferes Tief als die Nachbarkerzen. Das tiefere Hoch ist Teil dieser Definition.
 - Lehrbücher zeichnen die Abwärtslinie erst nach drei tieferen Hochs. Der Einstieg auf dem bestätigten Bruch wartet diese drei Punkte nicht ab.
+- Eine Aktie kann in Position 4 stehen, wenn sie auf aufeinanderfolgenden kleinen Moves eine Serie tieferer Hochs und tieferer Tiefs aufzeichnet und damit anhaltend fallen kann, auch ohne klaren vorherigen Nachweis von Distribution.
 
 ## Risiken und Grenzen
 

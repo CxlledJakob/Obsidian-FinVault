@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Risiko pro Trade
@@ -148,6 +148,27 @@ aktualisiert: 2026-12-14
 - Unter den Regeln, von denen das Trading-Leben abhängt, stehen die Risikomanagementregeln, vor allem die 2-Prozent-Regel, und kleine Größen beim Lernen.
 - Die Nachschau zeigte etwas zu enge Stops. Ein leicht höherer Risikobetrag verringerte die Zahl der Whipsaws deutlich und brachte unterm Strich mehr.
 - Ein Anruf oder eine E-Mail des Margin Clerks ist nie eine gute Nachricht. Ein Margin Call heißt, gutes Geld schlechtem hinterherzuwerfen.
+- Vorher wird festgelegt, wie viel auf das Urteil riskiert wird, dass die Position Gewinn bringt. Liegt man falsch, beendet der Stop die Position automatisch.
+- Kauf bei 50, Risiko 2 Punkte, Stop bei 47 7/8. Leerverkauf bei 50, Risiko 2 Punkte, Stop bei 52 1/8.
+- Ein angezeigter Rückgang von 10 Punkten mit einem Stop von 1 Punkt nahe am Gefahrpunkt setzt den möglichen Gewinn ins Zehnfache des Risikos. Ein Stop von 2 Punkten bei 5 Punkten wahrscheinlichem Gewinn ergibt nur das Zweieinhalbfache.
+- Je enger der Stop, desto größer der Gewinn im Verhältnis zum riskierten Betrag.
+- Drei Verluste von im Schnitt 2 Punkten lassen Kapital für einen vierten Trade, der 8 Punkte braucht, um vorn zu liegen. Ein erster Trade, der ohne Stop auf 10 Punkte oder mehr ausläuft, kann das Konto binden.
+- In jedem Trade, ob Anlage oder Spekulation, steckt Gefahr. Der Stop begrenzt dieses Risiko und verhindert, dass aus einem kleinen Verlust ein großer wird.
+- Harriman begrenzte als Floor-Trader auf einen halben bis einen Punkt. Wer volle Kommissionen zahlt und nicht auf dem Parkett steht, kann nicht ebenso eng schneiden, kann das Risiko je Trade aber trotzdem nach oben deckeln.
+- Mit dem Entschluss zum Trade wird das Risiko festgesetzt. Zeigt die Aktie zehn oder fünfzehn Punkte in die eigene Richtung an, sind drei Punkte Risiko gerechtfertigt, weil der voraussichtliche Gewinn immer ein Mehrfaches des Risikos sein muss.
+- Der Stop liegt entsprechend viele Punkte vom Ausführungskurs. Läuft es günstig, wandert er, bis das Risiko kleiner wird, wegfällt und ein Teil des Papiergewinns sicher ist.
+- Falsch zu liegen ist keine Sünde. Die Aktie, die gegen einen läuft, zeigt das falsche Urteil in genau diesem Maß. Einen Verlust in große Zahlen laufen zu lassen führt oft zu Misserfolg und Unglück. Von 1929 bis 1931 hätte das Publikum viel Geld behalten, wenn das Risiko jedes Trades und jeder Anlage begrenzt gewesen wäre.
+- Ein Stop wird nie so geändert, dass das Risiko steigt.
+- Die riskierten Punkte hängen von der Art des Geschäfts ab. Kurze Schwünge auf 3 bis 5 Punkte verlangen einen viel näheren ersten Stop als Zwischenschwünge von 10 bis 20 oder mehr Punkten, weil dort Raum für normale Korrekturen bleiben muss.
+- Sehr teure Aktien: 3 bis 5 Punkte vom Unterstützungs- oder Widerstandspunkt, von der 50-Prozent-Marke oder von der Trendlinie. Mittelteure: etwa 2 bis 3 Punkte. Unter 50 Dollar: etwa 1 bis 2 Punkte. Ein willkürlicher Abstand nur, wenn Chart und Tape keinen näheren logischen Punkt zeigen. Sonst so nahe am Gefahrpunkt, wie es mit vernünftiger Sicherheit geht.
+- Bei der Umkehr von Long zu Short oder umgekehrt wird die neue Position von 100 Stück mit einem Stop von 2 Punkten geschützt.
+- Wer zu oft ausgestoppt wird, war beim Start nicht sorgfältig genug. Danach werden nur die besten Gelegenheiten genommen, und die Einstiege liegen so nahe an den Gefahrpunkten, wie Chart oder Tape sie zeigen.
+- In den erfolgreichsten Kurzschwung-Kampagnen wurde im Schnitt einmal im Monat Position genommen. Fünf oder sechs Kampagnen waren Verluste, und die blieben klein, weil auf jedem Trade ein Stop lag. Die Gewinntrades liefen gewöhnlich auf ein Mehrfaches des Risikos. Am Jahresende stand ein sehr zufriedenstellender Nettogewinn.
+- Beim Aufstocken liegt der erste Stop etwa drei Punkte oder weniger vom ersten Kurs, und jedes weitere Lot trägt etwa drei Punkte Stop von seinem eigenen Kurs.
+- Mehr riskiert wird nie, als verloren werden kann. Von 10.000 Dollar bleiben 9.000 Dollar unberührt, bis 1.000 Dollar in kleinen Posten sich bewährt haben. Gehen diese verloren, wird der nächste Tausender versucht, nicht der Rest.
+- Eine Aktie mehr als ein paar Punkte gegen sich laufen zu lassen ist schlechte Praxis. War das erste Urteil falsch, hätte der Stop einen kleinen Verlust erzeugt.
+- Ein durch den Stop begrenzter Verlust ist ein gewöhnlicher geschäftlicher Rückschlag und kein ernsthafter Schaden.
+- Von 1929 bis 1931 hätte das Publikum viel Geld behalten, wenn das Risiko auf jedem Trade und jeder Anlage begrenzt gewesen wäre. Einen Verlust in große Zahlen laufen zu lassen führt oft zu Misserfolg und Unglück.
 
 ## Risiken und Grenzen
 

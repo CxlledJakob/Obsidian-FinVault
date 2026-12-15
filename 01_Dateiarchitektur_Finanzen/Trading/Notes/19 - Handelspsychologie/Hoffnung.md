@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Hoffnung
@@ -72,6 +72,16 @@ aktualisiert: 2026-12-14
 - Einem verlierenden Trade mehr Raum zu geben, ist reines Wunschdenken und gehört nicht in das Werkzeug eines ernsthaften Traders.
 - Nach einer Eröffnungslücke unter dem Stop kann ein Rückprall eine falsche Hoffnung auf die Umkehr wecken. Die Position muss vor dem Schluss draußen sein, weil am nächsten Tag wahrscheinlich weitere Verkäufer kommen.
 - Die Versuchung, den Stop zu senken, entsteht gerade dann, wenn der Boden hübsch aussieht und eine bullische Divergenz eine starke Rallye zu tragen scheint. Diese dritte, ungeplante Wahl ist verboten.
+- Das Durchreiten mittlerer Zyklen hinterlässt verbrauchte Werte, deren letzter Trost die Hoffnung ist, sie kämen eines Tages zurück.
+- Ohne Stops wartet man auf die Rückkehr sauer gewordener Positionen, und die Mittel werden zu eingefrorenen Anlagen.
+- Schrumpfen die Gewinne, richtet sich der Blick auf das, was ein früherer Ausstieg gebracht hätte, und daraus wird die Hoffnung, der Markt komme zurück.
+- Danach kommt die Furcht, nicht am Boden zu verkaufen, und die Hoffnung auf die fällige Erholung. Der tröstende Gedanke, es sei nur ein Papierverlust, folgt, wenn aus dem Papiergewinn ein Papierverlust geworden ist.
+- Hoffnung auf Gewinn lässt die Position halten, wenn sie geschlossen werden müsste, sobald das eingesetzte Geld nicht verloren werden darf.
+- Wer long ist, hält seine Aktien für steigend, weil er long ist, und die Hoffnung überwiegt oft das Urteil.
+- Eine fest genannte Gewinnsumme, etwa zwanzig Punkte aus dieser Aktie, ist festgeschriebene Hoffnung und kann dazu führen, zu lange zu halten. Auch die größten Bankiers, Manipulateure und Operatoren wissen nie, wie ein Trade ausgeht.
+- Livermore kehrt die Hoffnung um: Gehofft wird, dass aus dem Gewinn ein großer Gewinn wird, und gefürchtet, dass aus dem Verlust ein viel größerer Verlust wird. Zu hoffen, der Verlust erhole sich, ist das Spiel des Durchschnittsmannes.
+- Sobald die Hoffnung das Urteil verzieht, werden alle Positionen zum Markt geschlossen, mit Gewinn oder Verlust, und man bleibt Tage, eine Woche oder länger draußen. Hoffnung und Furcht verursachen viele Misserfolge. Wer nicht ohne sie handeln und anlegen kann, erreicht nicht den Erfolg, der möglich wäre.
+- Binnen vierundzwanzig Stunden kann der Grund da sein, nicht nur zu schließen, sondern die Position umzukehren. So biegsam muss man bleiben, dass eine vorgefasste Hoffnung den Zeichen nicht im Weg steht.
 
 ## Funktionsweise
 
@@ -87,6 +97,7 @@ aktualisiert: 2026-12-14
 ## Regeln und Kriterien
 
 - Ehlers nennt ein unmissverständliches psychologisches Ausstiegssignal: Wer auch nur daran denkt, zu hoffen, dass ein Trade dreht und in die eigene Richtung läuft, sollte den Trade sofort schließen. Hoffnung hat im Trading einen negativen Wert.
+- Eine schlechte Lage ist sofort zu verlassen, sobald man sieht, dass man falsch liegt, anstelle hartnäckig zu wünschen und zu hoffen, am Ende doch bestätigt zu werden.
 
 ## Risiken und Grenzen
 

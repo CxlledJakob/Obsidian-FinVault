@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-15
 ---
 
 # Markdown-Phase
@@ -19,15 +19,25 @@ aktualisiert: 2026-10-30
 ## Kurzdefinition
 
 - Die Markdown-Phase ist der schnelle Abverkauf, nachdem die Lager leer sind und der Nachfragetest die Distribution abgeschlossen hat.
+- Marking Down ist die vierte der vier Hauptphasen einer Marktkampagne, nach Akkumulation, Marking Up und Distribution.
+- In Phase III oder IV ist die Aktie in einer bärischen Position.
 
 ## Kernaussagen
 
 - Der Markt fällt schneller, als er steigt. Der Weg nach oben ist eine Treppe, der Weg nach unten eine Rutsche.
 - Panikverkäufe setzen ein, Angst wird ausgelöst, und die Lager werden am unteren Ende erneut gefüllt.
 - Nach dem Selling Climax läuft dieser Abgang schnell und lässt die letzte Käuferschicht auf dem hohen Niveau gefangen.
+- Ist die Distribution nahezu zu Ende, zeigen die kleinen Kauf- und Verkaufswellen gewöhnlich, dass die aktive Phase des Heruntermarkierens bevorsteht.
+- Im Tagesbeispiel beginnt dieser Übergang, wo die Kaufkraft erschöpft ist: die Rally stirbt in etwa einem Viertel der Zeit des vorherigen Anstiegs, und die folgenden Abwärtswellen werden nach Zeit und Punkten größer, bis hin zu 6 Punkten in 20 Minuten auf das Tief 377 um 14:55 Uhr.
+- Dieselbe Lesart der kleinen Wellen dient dazu, die Verkaufspunkte für die Schwingungen von 10 bis 20 oder mehr Punkten zu timen.
 
 ## Funktionsweise
 
+- Gleitet der Preis vom Scharnier beim letzten 65 auf 63, kommt das Angebot bei 66 bis 64 zur Wirkung; die ersten Ziele um 58 bis 55 werden erreicht, dann das nächste um 50.
+- Vom Verlassen von 65 fällt Bethlehem 25 Punkte ohne eine 3-Punkt-Rally bis auf 40, weil Stützung und Kauf bis zu diesem Niveau verweigert werden.
+- Der 3-Punkt-Chart zeigt diesen Abgang als senkrechten Fall von 65 auf 40, während der 1-Punkt-Chart einen winkligen Rückgang mit kleinen Rastpausen zeigt, auf denen weiteres Material auf den Markt gelegt wird.
+- Bei U.S. Steel läuft der Kurs nach dem 5-Punkte-Lauf auf 150 fast ununterbrochen bis 110 und von 140 an wie eine Treppe; bis Juni 1931 sind es 63 Punkte abwärts auf 84.
+- Der gerade Rückfall von 84 auf 75 belegt die fortgesetzte Schwäche, und danach läuft sie weitere etwa zwölf Punkte bis auf 63 Anfang Oktober.
 
 ## Voraussetzungen
 
@@ -45,6 +55,9 @@ aktualisiert: 2026-10-30
 
 ## Beispiele
 
+- Anaconda brach am 16. Juli aus der Spanne 14 1/4–15 1/8 bei steigendem Volumen, im Gleichklang mit der Liquidation des Gesamtmarkts, und der Druck hielt ohne Rallykraft bis zum 26. Juli an.
+- Am 26. Juli begleitete ungewöhnlich großes Volumen eine plötzliche, scharfe Beschleunigung des Abwärtslaufs auf 10 Dollar; der Sturz von 14 1/4 auf 10 machte die Aktie überverkauft, die Nachfrage überwindet das Angebot, und wenigstens eine technische Rally ist zu erwarten.
+- Ein dauerhafter Anstieg aus diesem Climax ist ohne erhebliche Vorbereitung nicht zu erwarten.
 
 ## Unterschiedliche Quellenpositionen
 

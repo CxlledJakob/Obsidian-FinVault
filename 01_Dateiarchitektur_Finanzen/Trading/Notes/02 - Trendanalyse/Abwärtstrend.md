@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Abwärtstrend
@@ -136,6 +136,37 @@ aktualisiert: 2026-12-14
 - Steigt das Open Interest im Abwärtstrend, verkaufen Shorts aggressiv, während Bodenpicker kaufen. Diese Schnäppchenjäger steigen aus, wenn fallende Preise sie treffen, und ihr Verkauf drückt die Preise noch tiefer.
 - Bleibt das Open Interest im Rückgang flach, wächst der Nachschub an Bodenpickern nicht mehr. Flaches Open Interest ist ein gelbes Licht: der Trend altert, und die besten Gewinne liegen wahrscheinlich hinter ihm.
 - Fallendes Open Interest zeigt, dass Verlierer gehen und Gewinner kassieren, und warnt, einen Abwärtstrend nicht zu überziehen.
+- Ein Bärenmarkt, der Abwärtstrend der langen Schwingung, startet am höchsten Punkt eines Booms und vollendet mit der Bewegung von oben nach unten den Zyklus.
+- Wer im Abwärtstrend long ist, während der Markt weiter fällt, hat wahrscheinlich einen wachsenden Verlust.
+- Im Bärenmarkt sollen die meisten Trades auf der Short-Seite liegen. Wird das im Allgemeinen befolgt, steigen die Gewinnchancen erheblich.
+- Aktien bewegen sich in fallenden Märkten im Allgemeinen viel einheitlicher nach unten als in steigenden Zyklen nach oben.
+- Monate vor dem Höhepunkt im September 1929 begannen viele einzelne Aktien zu fallen, während der Haupttrend nach den Durchschnitten noch aufwärts zeigte. Diese frühen Abwärtsläufer waren die Vorboten des großen Wendepunkts.
+- Nach langem Anstieg und Distributionsanzeichen, die weit zurückreichen können, ist eine wesentlich größere Reaktion zu erwarten als die bisherigen Korrekturen. Sie kann ein substanzieller Zwischenrücksetzer sein und sich zu einem Rückgang größeren Ausmaßes entwickeln.
+- Der Aufwärtstrend gilt zumindest vorerst als beendet, wenn das Rückgrat des Anstiegs entscheidend bricht: der Durchschnitt fällt an diesem Tag stark und schließt nahe am Tief, während das Volumen im Vergleich zu allen früheren Reaktionen seit dem Start sehr hoch bleibt. Das zeigt den Rückzug der Gebote und dass noch beträchtliche Linien zum Verkauf gedrückt werden.
+- Fallende Märkte gehen normalerweise mit niedrigerem Volumen einher als steigende, außer wenn aktive Liquidation stattfindet, weil Bullenbewegungen eine viel größere Publikumsfolge anziehen als Bärenbewegungen.
+- Anhaltend steigendes Volumen bei fallenden Preisen kennzeichnet einen liquidierenden Markt. Solange das Volumen auf diesem Niveau oder höher bleibt, ist die Short-Seite bei systematischem Stop-Loss wenig gefährdet.
+- Rallyes aus Short-Eindeckung gehen schnell verloren. Sind die zahlreichen Shorts gedeckt, bleibt keine Kaufkraft übrig, und der Markt darunter ist hohl.
+- Eine Rallye auf deutlich verringertem Volumen zeigt, dass die Nachfrage den Preisen nicht nach oben folgen will. Solche Stützung kommt eher von Short-Eindeckung als vom Wiedereintritt substanzieller Käufer. Ein Schluss nahe am Tief zeigt, dass die Bullen ihre Kaufkraft erschöpft haben.
+- Die scharfe Beschleunigung des Abwärtslaufs erzeugt zusammen mit der Berührung eines früheren Unterstützungsniveaus eine überverkaufte Lage, die gewöhnlich wenigstens einen Rallyversuch begünstigt.
+- Ein Bruch früherer Tiefs auf stetig steigendem Volumen sagt im Voraus, dass diese Unterstützungen nicht halten.
+- Selten läuft der Markt etwa drei Wochen ununterbrochen in eine Richtung, ohne irgendeine Umkehr.
+- Gewaltsame Trendwechsel innerhalb weniger Stunden sind keine dauerhafte Grundlage für Bullenoperationen.
+- Ein senkrechter Rückgang von 12 Punkten, von 71 auf 59, erzeugt eine überverkaufte Lage; bei 59 bis 61 springt der Preis in einer engen Spanne, die Kraft des Falls ist gebrochen, und eine Rally kann sich vorbereiten.
+- Acht Einträge auf 66 und elf auf der breiteren 65er-Linie einschließlich Leerstellen zeigen einen Einbruch auf 58 und möglicherweise 55, falls die Stützung bei 64 versagt; das würde die früheren Stützen bei 60 bis 59 durchschlagen und ein neues Tief bringen.
+- Unzureichende Unterstützung bei der Rückkehr auf 60 bis 59 zeigt sich daran, dass kein Rebound erscheint; die Aktie bricht auf die Ziele um 58 bis 55 durch, und eine Seitwärtsbewegung ohne Rally kündigt das nächste Ziel um 50 an, 66 minus 16.
+- Ein Abgeben auf 48 unter die Stützlinie bei 50 wirkt zuerst wie neue Schwäche; die sofortige scharfe Erholung auf 52 kennzeichnet es als wahrscheinlichen Shake-out.
+- Das Hoch 54 unter 55 und das Tief 46 unter 48 können ein Abwärtstrend sein; die Chancen stehen dagegen, weil der Abschwung sich erschöpft und die Erholung deutlich mehr als die Hälfte des Verlusts auslöscht.
+- Vom Verlassen von 65 fällt Bethlehem 25 Punkte ohne eine 3-Punkt-Rally bis 40; das ist die Weigerung, den Preis zu stützen oder zu kaufen, bis dieses Niveau erreicht ist.
+- Die Unfähigkeit, den Trend um drei volle Punkte oder mehr umzukehren oder von früheren Stützniveaus nachdrücklich zu rallyen, ist oft hoch bedeutsam und sollte zusammen mit den anderen technischen Erscheinungen geprüft werden.
+- Im Bärentrend von U.S. Steel von Februar bis Oktober 1931 werden Abwärtsziele überlaufen, und angezeigte Rally-Ziele werden nicht erfüllt; von der Zone um 147 sind es bis Juni 63 Punkte abwärts auf 84.
+- Zwischen 73 und 80 ist ein beträchtlicher Rückgang wahrscheinlich, weil 77 bis 78 neunmal verzeichnet ist, die Böden von 75 auf 74 und 73 sinken und nach dem Hoch 80 nur noch zwei Rallys auf 78 folgen.
+- Auf dem Scharnier bei der letzten 75 verweigert der Markt den Bruch auf 72, die Mitte zwischen 80 und der letzten wichtigen Stützung bei 64, und widerspricht damit der vorherigen Abwärtsanzeige.
+- Der Bruch auf 72 war ein entschlossener professioneller Drive, der einen allgemeinen Zusammenbruch hätte einleiten können; er induzierte nicht genug Liquidation und fing Stop-Orders um 74 in genügender Menge, um wichtige Short-Linien mit Gewinn zu decken.
+- Der Anstieg von 45 auf 80 lief grob in einem Winkel von mehr als 45 Grad; nach 80 stockte der Preis, und die 5 Punkte von 80 auf 85 waren ein viel größerer Kampf, weil das Angebot stetig zunahm.
+- Nach der Spitze bei 311 ist das Bild klar bärisch; die schwache Rally von nur 3 Punkten auf 303 statt einer normalen Rally auf 305 oder 306, den halben Weg zurück, und die sofortige Rückkehr auf 300 bestätigen das.
+- Der Durchschnitt hielt weder bei 300 noch bei 293, machte 290, verlor die folgende Rally auf 300 schnell und fiel fast sofort ein zweites Mal auf das 90er-Niveau; damit zeigte der Trend abwärts.
+- Der erste schlimme Bruch Anfang Oktober brachte ihn auf 273; die Erholung von 28 Punkten auf 301 sollte die Shorts hereinerschrecken, bevor der wirkliche Rückgang kam.
+- Schwäche auf der Bullenseite liegt vor, wenn die Kaufkraft erschöpft ist, im Großen nach einer Verteilung und im Kleinen nach einem Zwischen- oder kleinen Aufschwung.
 
 ## Funktionsweise
 
@@ -239,6 +270,15 @@ aktualisiert: 2026-12-14
 - Short-Gelegenheiten werden auf dem Tageschart gesucht, wenn die Preise auf dem Wochenchart sinken.
 - Ein Verkaufssignal entsteht, wenn die Preise die obere Kanallinie erreichen und ein Indikator wie das MACD-Histogramm eine bärische Divergenz zeichnet.
 - Eine strenge Regel verbietet, unter der unteren Kanallinie zu shorten. Ein durchstartender Trend kann dadurch verpasst werden, die Sicherheit steigt aber stark.
+- Eine überverkaufte Lage entsteht, wenn während eines Abschwungs normale Korrekturrallys oder ausreichende Rastpausen ausbleiben oder der Rückgang zu schnell beschleunigt; der Preis wird dann hoch empfindlich für Short-Deckung und den Rückzug erfahrener Verkäufer.
+- Nach einem Rückgang von 10 Punkten wäre eine normale Rally etwa 5 Punkte; eine kleinere Rally zeigt technische Schwäche, eine größere als die Hälfte technische Stärke.
+- Ist ein Abwärtstrend angezeigt, ist man short.
+- Hat der Rückgang seinen Lauf getan, wird eingedeckt. Zeigt sich dabei eine Trendwende, wird gleichzeitig long gegangen.
+- Ist nur eine kleine Rally angezeigt, wird nichts getan, bis die wirkliche Kaufzeit angezeigt ist. Ist eine wichtige Rally vorauszusehen, wird eingedeckt, und am Top dieser Rally wird erneut leerverkauft, wenn der Trend weiter abwärts beurteilt wird.
+- Nicht jede Wendung wird gefangen. Gewartet wird auf die besten Öffnungen.
+- Am Ex-Dividende-Tag in einem Bärenmarkt fällt eine Aktie gewöhnlich schneller als der durchschnittliche Trend. Sie kann um den Dividendenbetrag nachgeben und mehrere Punkte mehr verlieren, weil Angebote von denen kommen, die sie nur bis zur Dividende gehalten haben.
+- Die Lage zum Aufstocken auf der Short-Seite ist schwerer Druck bei so leichter Unterstützung, dass positive Zeichen eines plötzlichen und drastischen Rückgangs vorliegen.
+- Ist man bärisch gewesen und die Bewegung ist entwischt, gilt: Je tiefer sie läuft, desto weniger will man sie leerverkaufen. Gesucht wird die nächste Gelegenheit, dem Lauf wird nicht nachgerannt.
 
 ## Risiken und Grenzen
 
@@ -249,6 +289,7 @@ aktualisiert: 2026-12-14
 - Nicht jedes Dual-Time-Frame-Setup wird profitabel; der Autor nutzt die Periode mit den fehlgeschlagenen Shorts ausdrücklich, um die Realitäten des Handels zu zeigen.
 - Auch nach einer wöchentlichen bärischen Umkehr mit anschließendem Fall von fast fünf Punkten kann das Setup der kleineren Zeitebene ausbleiben oder einen Verlust bringen.
 - Was auf dem Tageschart wie ein Abwärtstrend aussieht, kann auf dem Stundenchart nur eine von mehreren Bewegungen in einer Range sein, und auf dem Wochenchart nur ein Fleck in einer flachen Lage.
+- Geringes Volumen bei stetigem Abwärtsdriften wiegt das Publikum in Gleichgültigkeit, ist aber bärisch. Die meisten Leute sind konstitutionell bullisch, kaufen nach einem Anstieg, fürchten Leerverkäufe und beteiligen sich nicht wie erfahrene Operatoren am Bärenmarkt. Das Tagesvolumen wird in den fortschreitenden Stadien kleiner, und der Markt wird zur Sache der Profis, außer wenn neue Schwäche die an den Hochs gebundenen Longs zur Liquidation zwingt.
 
 ## Beispiele
 

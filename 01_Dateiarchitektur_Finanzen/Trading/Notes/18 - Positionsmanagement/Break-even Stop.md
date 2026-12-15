@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Break-even Stop
@@ -41,6 +41,8 @@ aktualisiert: 2026-12-14
 ## Anwendung im Trading
 
 - Auf dem Long-Tradebill wird nach dem Einstieg das Preisniveau eingetragen, an dem der Stop auf Breakeven nachgezogen wird.
+- Der Anstieg auf 34 gibt die Gelegenheit, die Stops der 200 Aktien auf etwa 30 5/8 anzuheben und die Trades zum Einstand zu schützen; der Dip wird damit als Unterstützungspunkt gekennzeichnet.
+- Nach dem Zusatzkauf auf dem Dip nach 51 wird der Stop der neuen Tranche so angehoben, dass Einstand plus Kommissionen gedeckt sind.
 
 ## Regeln und Kriterien
 
@@ -61,6 +63,13 @@ aktualisiert: 2026-12-14
 - Zeigt ein offener Trade einen anständigen Buchgewinn, darf er nicht in einen Verlust umschlagen. Der Stop hätte früher auf Einstand gezogen werden müssen. Elder nennt diesen Zug Cuffing.
 - Wurde der Stop nicht rechtzeitig auf Einstand gezogen und der Trade rutscht ins Minus, werden die Optionen enger: kleiner Verlust sofort und später neu positionieren, oder weiter halten. Den Stop zu senken, um mehr Raum zu geben, ist keine zulässige dritte Wahl.
 - Die Schutzprozente sind nicht in Stein gemeißelt. Sie hängen vom Vertrauen in den Trade und von der Risikotoleranz ab. Im Beispiel wird bei einem Ziel von etwa 1.000 Dollar ab 300 Dollar Buchgewinn der Stop auf Einstand gesetzt, und danach ein Drittel des offenen Gewinns geschützt, bei 600 Dollar also 200 Dollar.
+- Sobald es sich ohne Gefährdung des Trades tun lässt, werden die Stop-Orders so nachgezogen, dass sie Kommissionen und Steuern decken.
+- Lässt sich der Stop auf den Einstand oder den Verkaufspreis zuzüglich Kommissionen nachziehen, ist kein Risiko mehr offen, und die Erwartung beträgt dann 100 Prozent des angezeigten Gewinns.
+- Eine gute Regel legt den Stop eines Long, sobald der Markt es gefahrlos erlaubt, einen halben oder dreiviertel Punkt über den Einstand und den Stop eines Short einen halben oder dreiviertel Punkt unter den Verkaufspreis.
+- Ein halber Punkt deckt in der Regel die Kommissionen eines Round Lot von 100 Aktien, dreiviertel Punkt die eines Odd Lot von weniger als 100 Aktien.
+- Stop-Orders werden nie so geändert, dass das Risiko steigt. Jede Änderung dient dazu, das Risiko zu verringern, das Risiko zu beseitigen oder einen Teil des Papiergewinns festzumachen.
+- Läuft die Aktie in die gewünschte Richtung, wird der Stop so nachgezogen, dass das Risiko zuerst sinkt und dann verschwindet. Erst wenn ein Papiergewinn vorliegt und der Markt es erlaubt, wird er weitergezogen, damit ein Teil dieses Gewinns gesichert ist.
+- Das Beseitigen des Risikos ist der Schritt zwischen der bloßen Verkleinerung des Anfangsrisikos und dem Sichern eines bereits entstandenen Papiergewinns.
 
 ## Risiken und Grenzen
 

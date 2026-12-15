@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/09 - Wyckoff-Methode/09 - Wyckoff-Methode|09 - Wyckoff-Methode]]"
 weitere_hauptthemen: []
 unterthema: "Distributionsstruktur"
@@ -10,19 +10,23 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-15
 ---
 
 # Upthrust After Distribution
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Der Anstieg von Bethlehem auf 70 ist harte Arbeit am Widerstand des früheren November-Hochs; sich verkürzende Upthrusts ab 68 und ein Abflachen in enger Spanne zeigen reichlich Angebot.
+- Die 69er-Linie, auf acht gedehnt einschließlich einer Leerstelle, sagt, hinauszugehen und leerzuverkaufen, weil 72 oder 75 nicht geschafft werden und es zurück auf 61 geht.
+- Der schnelle Bulge auf 70 hält nicht und hebt den ganzen Anstieg von 61 auf; auf dem 3-Punkt-Chart ist er ein terminaler Thrust, die Umkehrung eines terminalen Shake-out.
+- Die Sponsoren trieben den Preis in einem schnellen Thrust über das Hauptverteilungsniveau 63 bis 65, um Shorts zu fangen und das Publikum auf einem scheinbar starken Anstieg zu beladen; das Manöver erzeugt eine überkaufte Lage.
+- Nach dem Verteilen einer großen Menge ist ein Lauf nach oben üblich, um die Shorts zu fangen, bevor der Abschwung sichtbar wird; bei U.S. Steel waren das 5 Punkte von 145 auf 150, danach lief der Fall bis 110 fast ununterbrochen.
+- Die Aktie sagte bei 69 die Wahrheit und fiel auf 60; der Stop des Leerverkaufs liegt etwa zwei Punkte über dem höchsten Punkt der Spanne.
 
 ## Funktionsweise
 

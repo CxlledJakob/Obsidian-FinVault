@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Trendfolge
@@ -265,6 +265,33 @@ aktualisiert: 2026-12-14
 - Oszillatoren werden in Aufwärtstrends überkauft und geben Verkaufssignale, in Abwärtstrends überverkauft und geben Kaufsignale. In Ranges sind sie profitabel, bei beginnenden Trends vorzeitig und gefährlich.
 - Trader sagen, der Trend sei der Freund und Gewinne solle man laufen lassen, und zugleich, tief kaufen und hoch verkaufen. Warum verkaufen, wenn der Trend aufwärts läuft, und wie hoch ist hoch.
 - Die Stimmen von Trendfolgern und Oszillatoren zu mitteln ist leicht zu frisieren, je nachdem welche Gruppe man stärker gewichtet. Das Triple Screen filtert die Nachteile beider und behält die Stärken.
+- Der Zweck eines Trend-Charts ist, mit dem Trend im Einklang zu bleiben.
+- Der Trend ist die Linie des geringsten Widerstands und das Wichtigste, was man über den Markt oder eine einzelne Aktie wissen muss.
+- Im Bullenmarkt liegen die meisten Trades auf der Long-Seite, im Bärenmarkt auf der Short-Seite. Das soll die Gewinnchancen erheblich erhöhen.
+- Kauft man im Aufwärtstrend auf einer Ausbuchtung und der Kurs läuft dagegen, gibt der Aufwärtstrend bei Geduld wahrscheinlich einen Gewinn.
+- Geht man im Abwärtstrend long und der Markt fällt weiter, droht ein wachsender Verlust.
+- Die Ausnahme ist, dass nicht alle Aktien gemeinsam steigen oder fallen.
+- Der beste Weg ist ein Trend-Chart aus den Bewegungen vieler Aktien: New York Times mit 25 Industrie- und 25 Eisenbahnwerten, zusammen 50; Herald Tribune mit 70 Industrie- und 30 Eisenbahnwerten, zusammen 100; Dow-Jones mit 30 Industrie-, 20 Eisenbahn- und 20 Versorgerwerten, zusammen 70. Die Industriedurchschnitte von Times und Tribune enthalten eine Anzahl Versorger.
+- Wer in New York oder nahe genug wohnt, findet den Trend-Chart jeden Morgen auf der Finanzseite der New York Herald Tribune oder der New York Times. Das Wall Street Journal und andere Blätter bringen ähnliche Charts.
+- Eigene Blätter im Loseblattordner haben den Vorteil, dass man bei jedem Eintrag die Wirkung auf die kleineren und größeren laufenden Bewegungen und das, was sie prognostizieren, studiert.
+- Um den Trend zu bestimmen, benutzt man Figure Chart und Vertical Chart zusammen. Jeder ist für sich gut, zusammen sind sie viel besser. Zuerst kommen die Vertical Charts mit Volumen, dann die Figure Charts.
+- Wenn die Zeit knapp ist, hält man den Großteil als Figure Charts und dazu eine Dauerablage der Tageszeitung oder der Daily Stock Chart Reports. Das Durchsehen von Preispanne und Volumen ist ein Vertical Chart im Kopf und erhöht die Genauigkeit, sobald der Figure Chart eine interessante Lage zeigt.
+- Beim Entscheiden, wann zu handeln ist, sind das Tape oder der Wave Chart der Tape Readings der beste Führer.
+- Ein neuer Vertical Chart braucht die Geschichte von zwei oder vorzugsweise drei Monaten zurück oder genug Zeit, um die Aktion um das letzte wichtige Angebots- oder Unterstützungsniveau zu zeigen.
+- Das Wichtigste am Markt ist der Trend. Der tägliche Vertical Chart eines zusammengesetzten Durchschnitts ist der Ausgangspunkt aller Schlüsse, weil man gewöhnlich im Einklang mit diesem Trend operiert.
+- Ist der Trend aufwärts, handelt man weiter long, bis eine Änderung angezeigt ist oder der Trend zweifelhaft wird.
+- Ist der Trend zweifelhaft, nimmt man eine neutrale Position ein und ist aus dem Markt.
+- Man handelt gewöhnlich im Einklang mit dem Gesamtmarkt und in den vielversprechendsten Gruppen, in den Aktien, die am frühesten, am schnellsten und am weitesten laufen, und meidet dumpfe, tote Titel.
+- Investieren und Handeln ist eine Kunst und keine Wissenschaft. Man erwartet keine Präzision von einem allgemeinen Durchschnitt und passt die Schlüsse aus dem Trend-Chart häufig an Wave Chart, Gruppencharts oder Position Sheet und die Einzelcharts an.
+- Niemand hat einen vollkommenen Durchschnitt gefunden, der die Aktion des Marktes als Ganzes zu allen Zeiten unfehlbar darstellt, und kein Durchschnitt ist durchgehend besser als ein anderer.
+- Der New York Times Average von 50 Aktien ist ein im Allgemeinen befriedigender Führer zu Trend und Lage des Gesamtmarktes. Der Herald Tribune Average von 100 ist ein weiterer. Fehlen beide, genügt fast jeder gängige Durchschnitt der großen Zeitungen, oder man zieht die drei Dow-Jones-Durchschnitte aus Industrie, Eisenbahn und Versorgern zu zusammen 70 Aktien zusammen, sofern sie täglich gedruckt werden. Dieses Zusammenziehen verlangt eine Anpassung der Zahlen.
+- Das Tape zeigt den psychologischen Moment für Kauf oder Verkauf. Kann man es nicht beobachten, übernimmt der Wave Chart der Tape Readings diese Arbeit. Wyckoff hat ihn 1916 für seine eigenen Operationen entworfen.
+- Beim Lernen beschränkt man die Aufzeichnungen auf die 20 Charts, die dem Kurs beiliegen. Besser zwanzig Charts gründlich studieren als zweihundert führen und die freie Zeit nur mit dem Eintragen verbrauchen.
+- Die empfohlene Mappe führt New York Times 50 oder Herald Tribune 100, Dow-Jones 30 Industrials, Dow-Jones 20 Railroads, Dow-Jones 20 Utilities und die Wyckoff Group Averages als Ein-Punkt-Figure, Drei-Punkt-Figure und täglichen Vertical mit Volumen, dazu 25 bis 200 einzelne Aktien als Ein-Punkt- und Drei-Punkt-Figure, und den Wave Chart als Ein-Punkt-, Drei-Punkt- und Zehn-Punkt-Figure sowie als durchgehende Linie.
+- Am Anfang genügen Vertical Charts des Trend-Charts und der wichtigsten Gruppendurchschnitte, Eisenbahnen, Industrie, Versorger, Stähle, Öle und Motoren. Verspricht eine Gruppe etwas, geht man zu den Figure Charts ihrer Einzeltitel, verengt auf ein oder zwei und baut erst dann deren Vertical Chart zum Timing. Ist der Move fertig, setzt man diese Vertical Charts aus, bis eine neue Gelegenheit erscheint.
+- Wochencharts mit Volumen und Monatscharts ohne Volumen geben den historischen Hintergrund, die Perspektive der langen Bewegung und alte Widerstands- und Unterstützungspunkte. Allein ohne Tagescharts sind sie für genaues Timing nicht empfindlich genug. Für denselben Zweck genügen auch der 1-Punkt- und der 3- oder 5-Punkt-Figure-Chart.
+- Der Trend-Chart ist die großmaßstäbliche Karte der größeren Wellen und der wahrscheinlichen Bestimmung. Der Wave Chart ist die örtliche Karte und zeigt den Anmarsch der Wendepunkte der Zwischenschwingungen häufig zwei bis vier Tage im Voraus.
+- Je mehr Charts man führen kann, desto größer ist die Auswahl und desto weiter die Perspektive. Man lernt mehr, wenn man die meisten selbst zeichnet, auch wenn ein genauer Zeichner die reine Eintragsarbeit übernehmen kann.
 
 ## Funktionsweise
 
@@ -348,6 +375,40 @@ aktualisiert: 2026-12-14
 - Ein kurzfristiger Momentum-Trader kauft, sobald beide Zeitebenen grün werden.
 - Beim Daytrading definiert der 30-Minuten-Chart oder der 39-Minuten-Chart die langfristige Richtung, der kürzere Chart die Ausführung.
 - Verlierenden Trades wird wenig Raum gegeben, weil mit der Strömung gegangen oder ausgestiegen wird.
+- Zuerst werden Lage und wahrscheinlicher Trend des Gesamtmarkts bestimmt und die Gruppen geprüft, die am ehesten mit dem Markt gehen und ihn führen. Dann werden die einzelnen Aktien ausgesondert, die für ein Operieren im Einklang mit dem angezeigten Trend am besten liegen.
+- Bis alle Prinzipien gelernt sind und koordiniert werden können, wird im Einklang mit dem herrschenden Trend operiert und nicht gleichzeitig auf beiden Seiten Verpflichtungen eingegangen.
+- Es gibt Zeiten, eine einzelne Aktie gegen den Trend des Gesamtmarkts zu handeln: klar angezeigte Schwäche in einem sonst starken Markt rechtfertigt, sie short zu verkaufen, und umgekehrt in einem vergleichsweise schwachen Markt. Nicht alle Aktien laufen jederzeit mit dem herrschenden Trend.
+- Gegen den allgemeinen Trend zu gehen verlangt hohes Können und Erfahrung, um zu wissen, wann und wo das sicher ist, und volle Selbstbeherrschung, um solche Trades auszuführen, zu halten und erfolgreich abzuschließen.
+- Vor dem Engagement muss die Position der einzelnen Aktie mit dem Trend des Gesamtmarkts harmonieren. Tut sie das nicht, werden andere Titel gesucht, die im vorherrschenden Trend liegen.
+- Deduktiv werden zuerst der Gesamtmarkt, dann die Gruppen und zuletzt die Einzeltitel beurteilt, und es werden die Titel gewählt, die schneller oder im Gleichklang mit dem Markt laufen sollen, nicht die, die gegen den Trend oder gar nicht laufen.
+- Stimmen Position Sheet und Trendchart der Durchschnitte beide aufwärts, wird die Position long.
+- Gewählt werden die Aktien, die am frühesten, am schnellsten und am weitesten laufen.
+- Für den durchschnittlichen Trader und Investor, der den Markt nicht den ganzen Tag sehen kann, sind die langen Moves der Positionen 2 und 4 der Ansatzpunkt, nicht der ständige kurze Schwung.
+- Gruppen, die dem festgestellten Markttrend zuwiderlaufen, werden gemieden; operiert wird in den Gruppen, die den Aufwärtstrend am einhelligsten zeigen.
+- Alle Käufe werden so getimt, dass in jedem Fall auf den Abwärtswellen des Gesamtmarkts gekauft wird. Zusätzlich wird jedes einzelne Engagement für sich zum besten Zeitpunkt gesetzt.
+- Nehmen Stärke und Volumen zu und droht Verzug höhere Preise, wird sofort zu den Marktpreisen gekauft. Ist der Markt vorübergehend schwach oder weichen Auswahlen vor dem Anstieg zurück, wird die Reaktion abgewartet und dann gekauft.
+- Arbeitet der Gesamtmarkt in eine zweifelhafte Lage, wird neutral gestellt und alle Aktien werden verlassen.
+- Der Markt ist der Boss und seine Vorgaben werden befolgt. Er lässt sich nicht davon beugen, was man hofft oder fürchtet.
+- Käufe und Verkäufe erfolgen nur, wenn technische Überlegungen sie anzeigen. Vorurteil aus der Politik und Vorurteil aus eigenen Engagements dürfen das Urteil nicht verzerren.
+- Engagements richten sich danach, ob der Technical Position Barometer die Marktposition stärker oder schwächer werden lässt.
+- Gegen den Trend zu handeln ist einer der drei Gründe, warum Stops zu häufig getroffen werden. Wer im steigenden Markt weiter leerverkauft, setzt die Stops den Ausbeulungen aus. Wer vermeintliche Reaktionen kauft und dabei regelmäßig ausgestoppt wird, ist auf der falschen Seite: Der Trend läuft abwärts, und diese Bewegungen sind Liquidationswellen.
+- Wer nur long handeln kann, ist ein halber Händler. Er hält alles für steigend und sieht auf der Short-Seite kein Geld. Ein chronischer Bär hat die bessere Chance als ein chronischer Bulle. Ein großer Teil der Publikumsverluste wäre Gewinn, wenn die Short-Seite genommen würde, sobald die richtige Zeit da ist.
+- Nicht gekauft wird, nur weil die Lage bullisch ist, und nicht leerverkauft, nur weil sie bärisch ist. Gewartet wird auf das Ende der Vorbereitung, das äußere Ende des Sprungbretts. Gesucht werden die Werte, die anzeigen, am ehesten, am schnellsten und am weitesten zu laufen, und die Medien der größten Operationen, mit dem besten Verhalten, Ein- und Ausstieg nahe am letzten Umsatz und der größten Sicherheit für Stop-Orders.
+- Verluste werden begrenzt, Gewinne laufen gelassen. Wer das nicht kann, fängt besser nicht an. Es zählt, was behalten wird.
+- Die Stunde am Tag eignete sich dazu, den Trend zu bestimmen, die wichtigen Wendepunkte vorwegzunehmen und die besten Aktien für den meisten Gewinn in der kürzesten Zeit zu wählen. Verglichen wurden relative Stärke oder Schwäche, die Antwort auf bullische oder bärische Einflüsse und die Absicht der Manipulateure.
+- In zwei Monaten, Oktober und November 1929, wurde der Gewinn von vierzehn Monaten ausgelöscht. Shorts in den oberen Lagen vom Juli bis September 1929 wären das Gegengewicht gegen das zügellose Hinaufsetzen und Kaufkraft auf dem Weg nach unten gewesen.
+- Ist ein Abwärtstrend angezeigt, ist man short. Ist der Rückgang zu Ende, wird eingedeckt, und bei Zeichen der Umkehr wird gleichzeitig long gegangen. Am Top einer wichtigen Rally in einem weiter abwärts beurteilten Trend wird erneut leerverkauft. Eine kleine Rally ist noch nicht der Kauf.
+- Nicht jede Wendung wird mitgenommen. Die besten Öffnungen werden abgewartet. In den erfolgreichsten Kurzschwung-Kampagnen wurde im Schnitt einmal im Monat Position genommen. Die Verluste blieben durch den Stop klein, und die Gewinne waren gewöhnlich ein Mehrfaches des Risikos.
+- Geübt wird, den Handelstrend zu erkennen und ihm zu folgen, wohin er führt. Das eigene Urteil wird nicht gegen den Markt gestellt. Der Trend von heute und der von morgen können verschieden sein. Binnen vierundzwanzig Stunden kann die Lage das Schließen und das Umkehren verlangen.
+- Durch Rallys oder Reaktionen wird gehalten, bis ein solider Grund zum Schließen da ist. Fünf Punkte mitzunehmen, wo zehn oder zwanzig möglich waren, verlässt den Lauf zu früh.
+- Ist der Trend zweifelhaft, bleibt man Tage oder Wochen draußen. Das Ziel ist der große Gewinn am Jahresende nach Kosten, nicht die ständige Teilnahme.
+- Wer auf halbem Weg eines richtig vorausgesagten Anstiegs nach einer anderen Lehre verkauft und short geht, handelt gegen den angezeigten Trend, verpasst den Rest des Anstiegs und den späteren Leerverkauf an den angezeigten Tops.
+- Alle Trades sind im Einklang mit dem Trend des Marktes zu tätigen, den die Durchschnitte anzeigen.
+- Die Position wurde häufig zu spät genommen, nachdem die Bewegung schon gut im Gang oder tatsächlich abgeschlossen war.
+- Wave Chart und die Durchschnitte sollen anzeigen, ob der nächste Swing aufwärts oder abwärts geht und ob er weit genug läuft, um eine Position zu rechtfertigen.
+- Den Trend des Gesamtmarkts liefert nicht das Studium einer oder weniger Aktien.
+- Die vertikalen Charts der Durchschnitte mit Volumen und die Figure Charts derselben ergeben zusammen die Grundlage dieser Prognose.
+- Bei Atchison lag der Kauf über 20 Punkte über dem Niveau, auf dem mehrere Kaufanzeichen erschienen waren.
 
 ## Risiken und Grenzen
 

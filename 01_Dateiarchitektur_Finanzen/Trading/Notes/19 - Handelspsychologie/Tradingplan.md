@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Tradingplan
@@ -370,6 +370,12 @@ aktualisiert: 2026-12-14
 - Wer eigene Tradebills baut, kann die Abschnitte 1, 3 und 4 übernehmen und Abschnitt 2 für das eigene System neu bauen. Das Short-Formular ist gleich außer einem anderen Apgar.
 - Die Pläne werden aufgeschrieben, besonders die drei Zahlen Einstieg, Stop und Ziel. Offene Tradebills werden mitgeführt, neben der Tastatur oder zwischen Tastatur und Bildschirm.
 - Die Aufzeichnungen sind elektronisch, die Tradepläne auf Papier, auf vorgedruckten Tradebills, analog zu Waybills. Elder entwirft sie in PowerPoint, zwei je Seite, und druckt nicht zu viele vor, weil er die Formulare weiter anpasst.
+- Vor jedem Engagement stehen vier Schritte: den Gefahrpunkt im Voraus bestimmen, die Gewinnmöglichkeiten berechnen, verlangen, dass der wahrscheinliche Gewinn das Risiko um mindestens drei zu eins überwiegt, und im Augenblick der Ausführung den Stop unter den Gefahrpunkt beim Long und darüber beim Short legen.
+- Erfüllt eine beobachtete Aktie die ersten drei Bedingungen nicht, wird gewartet oder eine andere Gelegenheit gesucht. Jede Idee wird im Voraus an der Lage des nötigen Stops geprüft.
+- Im Aktienmarkt ist ständig damit zu rechnen, dass etwas geschieht. Gefahr steckt in jedem Trade, ob Anlage oder Spekulation.
+- Drei feste Handgriffe: bei jedem Engagement sofort einen Stop legen, Good till countermanded oder auf Woche oder Monat befristet; diesen Stop, sobald es gefahrlos geht, so weit nachziehen, dass er Kommissionen und Steuern deckt; Gewinne schützen, indem der Stop umsichtig mitläuft, solange der Markt in die eigene Richtung geht.
+- Stop-Orders haben vier Aufgaben im Plan: Risiko begrenzen, Risiko vermindern, Gewinne versichern und neue Trades über oder unter dem laufenden Markt beginnen.
+- Mit platziertem Stop muss der Ticker nicht ständig beobachtet werden. Der Broker haftet für die Ausführung, und das Kapital bleibt für neue Gelegenheiten frei, statt in verlierenden Positionen und angegriffenen Margins festzuliegen.
 
 ## Risiken und Grenzen
 

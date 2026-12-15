@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Trendwende
@@ -254,6 +254,85 @@ aktualisiert: 2026-12-14
 - Markttops brauchen länger als Böden. Ein besseres Signal als das erste Umkehrsignal kommt oft später, besonders an den Tops.
 - Aktien fallen doppelt so schnell, wie sie steigen. Die Short-Signale gleichen den Long-Signalen, die Bewegung ist schneller.
 - Drawdowns von 50 Prozent und mehr markieren oft das Ende von Aufwärtstrends.
+- Die kritischen Momente aller Marktphasen sind die kleinen und die großen Wendepunkte oder die Punkte, an denen der Preis den Widerstand durchbricht und in ein neues Feld läuft.
+- Trifft eine Aktie im Anstieg auf Verkauf als Widerstand, muss sie stark genug sein, ihn zu überwinden, sonst dreht sie unweigerlich nach unten.
+- Trifft sie im Abwärtsverlauf genug Kauf, der den Rückgang anhält, dreht sie nach oben.
+- Tagescharts sind wirksamer als Wochen- und Monatscharts, um Wendepunkte zu erkennen und Verpflichtungen günstig zu timen.
+- Vertical Charts sind besonders nötig für die kleinen Wendepunkte, weil Figure Charts unverändert bleiben können, während die Vertical Charts anhaltendes Angebot oder anhaltende Nachfrage in einer kleinen Spanne zeigen.
+- Außergewöhnlich großes Volumen auf dem Vertical Chart zeigt die Vollendung einer Bewegung an.
+- Schrumpfendes Volumen zeigt unter bestimmten Bedingungen an der Spitze nachlassende Nachfrage und am Boden eines Rückgangs nachlassenden Druck.
+- Die Aktien, die Monate vor September 1929 zu fallen begannen, während die Durchschnitte noch stiegen, waren die Vorboten des großen Wendepunkts.
+- Der 3-Punkt-Figure-Chart zeigt den Wendepunkt des Marktes von 1929 an.
+- Aus Volumen und Preisbewegung erkennt man, wann eine Bewegung kulminiert und wann eine Aktie auf dem Sprungbrett steht.
+- Die zwei wichtigsten Dinge sind, das endgültige Hoch eines Bullenmarktes, dann das Hoch der Zwischenschwingungen und das Hoch der kleinen Moves zu bestimmen, und das endgültige Tief eines Bärenmarktes, den Boden der Zwischenschwingungen und das Ende der kleinen Moves.
+- Aus den Wellen erkennt man den Zeitpunkt, an dem ein steigender Markt oder eine Rally und an dem ein fallender Markt oder eine Reaktion angehalten hat und im Begriff ist umzukehren. Das sind die Wendepunkte.
+- Diese Wendepunkte zu benennen, am Boden eines Bärenmarktes, an einem wichtigen Rally-Punkt auf dem Weg nach unten, an der Spitze eines Bullenmarktes oder an einem wichtigen Reaktionspunkt auf dem Weg nach oben, ist das Zeichen von Können bei Investor und Trader.
+- Der Wave Chart, 1916 von Wyckoff entworfen, erkennt den Wechsel von technischer Schwäche zu Stärke und umgekehrt und bestimmt die Wendepunkte der kleinen und der Zwischenschwingungen häufig mehrere Tage, bevor die weniger empfindlichen gängigen Durchschnitte die Anzeige geben.
+- Den Anmarsch der Wendepunkte der großen Wellen, der Zwischenschwingungen, zeigt der Wave Chart häufig zwei bis vier Tage im Voraus.
+- Die endgültige Bestätigung einer wichtigen Umkehr ist der Anstieg über das Hoch der letzten Rally, im Beispiel über etwa 150 vom 18. Dezember, vollzogen am 3. Januar mit dem Anstieg über 152.
+- Der Trend gilt nach dem Climax nur vorläufig als aufwärts und braucht die Bestätigung durch höhere Unterstützung auf der nächsten Reaktion. Ein Bruch durch 135 1/2 vom 17. Dezember widerruft die Drehung.
+- In diesem Kurs ist der Selling Climax am Tief vorüber, sobald ein großer Teil des stark erhöhten Volumens auf das extreme Tief und die Rally davon entfällt. Danach folgt die technische Rally. Der Buying Climax ist die Umkehrung davon und kündigt die korrigierende Reaktion an.
+- Man erwartet nicht, dass ein Wendepunkt genau wie der andere aussieht. Die Grundzüge bleiben, Zeit, Ausmaß und Folge unterscheiden sich fast immer.
+- Beim Suchen einer Kaufgelegenheit achtet man auf die Abwärtswellen. Nach dem Kauf sitzt man kleine, mittlere und größere Wellen aus, bis Flut ist, und verkauft dann auf einer besonders starken Aufwärtswelle zum Markt.
+- Hochtreiben der Preise nach langem Anstieg, zusammen mit hohem und steigendem Volumen, wird von Floor-Tradern und großen Außenprofis als Wendepunkt gelesen. Sie steigen aus Longs aus und gehen short.
+- Der Aufwärtstrend ist zumindest vorerst beendet, wenn das Rückgrat des Anstiegs bei hoch bleibendem Volumen bricht. Es beginnt ein substanzieller Zwischenrücksetzer, der sich zu einem Rückgang größeren Ausmaßes entwickeln kann.
+- Scharfe Abwärtsbeschleunigung plus Berührung einer früheren Unterstützung erzeugt eine überverkaufte Lage und begünstigt wenigstens einen Rallyversuch. Die Geschwindigkeit, mit der ein Tagesverlust zurückgeholt wird, legt nahe, dass die letzte Phase ein Shake-out war und für Shorts gefährlich ist.
+- Eine plötzliche Umkehr ohne Vorbereitung auf dem Chart, mit Erholung, Schluss nahe am Hoch und Volumen wie an den vorigen Liquidationstagen, führt zum Eindecken der Shorts noch in der Session oder zur nächsten Eröffnung. Solche Wechsel innerhalb weniger Stunden sind keine dauerhafte Grundlage für Bullenoperationen.
+- Ob der Bärenmarkt vorbei ist, entscheidet der nächste Test der Niveaus, an denen zuvor Unterstützung geleistet wurde. Nehmen die großen Interessen, die am Tief kauften und oben verkauften, die Aktien dort oder darüber zurück, ist das ihr Vertrauen. Fehlt das Zeichen, war die Erholung nur eine Unterbrechung.
+- Alles kann an den nächsten ein oder zwei Tagen hängen. Eine weitere Abwärtssession auf erhöhtem Volumen, besonders unter der vorigen Unterstützung, spricht für einen tieferen Markt. Hält die Unterstützung auf so kleinem Volumen, kann das eine Long-Gelegenheit mit engem Stop sein.
+- Abrupte Ausdehnung eines Rückgangs plus ungewöhnlich hohes Volumen nach etwa drei Wochen ohne ernsthafte Rallye bedeutet überverkauft. Eine scharfe Gegenbewegung sollte nicht überraschen. Selten läuft der Markt so lange ununterbrochen ohne Umkehr.
+- Nach scheinbarer Unterstützung am toten Zentrum zeigt fehlende höhere Stützung und fehlendes Volumen, dass keine Kaufkraft da ist. Der anschließende Bruch in neues Tiefgebiet bestätigt das.
+- Die Short-Seite wird weiter gespielt, bis der Markt selbst sagt, dass man falsch liegt oder der Trend wechselt. Wann der echte Turn kommt, ist vorher nicht bekannt.
+- Bestätigt der Markt den erwarteten tieferen Schluss nicht, sondern eröffnet etwas höher und steigt den Tag über stetig, mit einer Erholung von etwa 11 Punkten und einer schweren Volumenzunahme auf 4.500.000, ist das die zusätzliche Warnung des Wechsels. Es ist die aggressivste Gegenbewegung seit Beginn des langen Falls. Die Shorts sind zu decken, spätestens nach Prüfung des Tagesergebnisses.
+- Ein Fall von etwa 312 auf 79 begründet nicht den Schluss, dass eine gewaltsame Erholung bereits ein Bullenmarkt ist. Man wartet und studiert die Durchschnitte.
+- Der Bruch des Abwärtswinkels des Rückgangs, mit dem Lineal über das Hoch am Beginn des Falls und das dazwischenliegende Rally-Hoch gelegt, zeigt den Wechsel der Neigung.
+- Hält der Markt auf der sekundären Reaktion das Niveau oder das vorige Tief, bestätigt das den vorigen Tiefpunkt als Shake-out und zeichnet die Umrisse einer Stützzone.
+- Die folgende Reaktion kann die Stützbasis bestätigen, sie widerlegen und die Wiederaufnahme des Bärenmarkts anzeigen, oder unklar bleiben. Dann neutral bleiben und einen professionellen Markt kleiner Schwünge zwischen den jüngsten Tiefs und Hochs erwarten, bis der nächste wichtige Zwischenmove vorbereitet ist.
+- Klimaktisches Volumen an der langfristigen Angebotslinie heißt aus den Longs gehen und short werden, weil das Angebot die Nachfrage überwindet. Fällt der Durchschnitt danach scharf durch das Oktobertief, ohne jede Rallyekraft und mit nur neun Tagen Zögern in einer Spanne von fünf Punkten, war die Erholung beendet.
+- Weigern sich die frühen Führer eines Rückgangs, materiell tiefer zu laufen, während das Angebot noch rotiert, überwindet die Nachfrage das Angebot. Das hilft, die Niveaus der Akkumulation und den Wendepunkt zu bestimmen.
+- Sieben Berührungen von 60 und der Beginn der Rally zeigen, dass die Kraft des 12-Punkte-Falls gebrochen ist und eine Erholung sich vorbereiten kann.
+- Drei Anzeichen stützen die Wendelesung bei 50: ein erreichtes Abwärtsziel, vorläufige Unterstützung und eine Erholung, die den Winkel des Rückgangs bricht.
+- Ein Shake-out unter die Stützlinie mit sofortiger scharfer Erholung ist keine bestätigte Wendung nach unten; erst die Rückkehr auf 50 bei unvollendeter Vorbereitung hebt die Erwartung eines frühen Anstiegs auf.
+- Überlegene Nachfrage, eine sich verlängernde Stauzone, stärkere Kaufwellen nach den Verkaufsstößen und der Shake-out auf 46 führen zum Schluss, dass bei R das Sprungbrett für das Mark-up erreicht ist.
+- Nach langem Rückgang ist die erste kräftige Erholung von U.S. Steel auf 94 Anfang Juni der Anlass, auf eine Wende zu achten; sie bricht den Winkel der letzten Fallphase von 112 auf 101 und den Winkel des ganzen Moves vom Niveau 150.
+- Zweimal über dem Juni-Tief von 84 gestützt, wird die Anzeige in der Spanne 87 bis 93 bei 92 positiv bullisch.
+- Der Halt bei 105 statt 107 und der Bruch vom Scharnier bei 103 auf 102 sagen, dass die Verteilung im Bereich 100 bis 105 die Wende zurück in die Schwäche ist.
+- Die Rally von 63 ruht auf Überverkauftheit, Short-Deckung und professionellem Trading-Kauf, nicht auf einer substantiellen Formation, und ist damit noch keine nachhaltige Wende.
+- Verengt sich die Zone weiter auf ein Scharnier etwa bei 66, sagt das Verhalten beim Erholen oder Reagieren von dort Richtung und Weite.
+- Die Bullenkampagne endete bei 311, dem Allzeithoch; nach einer kurzen Rally von 300 auf 303 wurde das Bild für die Bullen sehr unheilvoll.
+- Eine Serie tieferer Hochs zeigte den Abwärtstrend, und die Wahrscheinlichkeiten aus der Spanne 293 bis 311 waren klar bärisch.
+- Bei 292, 291 oder 290 war es gerechtfertigt, alle Longs zu verlassen und short zu gehen; die schnell verlorene Rally auf 300 und der zweite Rückfall auf das 90er-Niveau bestätigten den Abwärtstrend.
+- Die Erholung von 28 Punkten auf 301 widersprach scheinbar dem Chart und sollte die Shorts hereinerschrecken; danach vollendete die sekundäre Verteilung den letzten Rückfall.
+- Eine schwache technische Lage auf der Bullenseite liegt vor, wenn die Kaufkraft erschöpft ist; Verteilung erschöpft sie im Großen, ein Zwischenaufschwung im Kleinen.
+- Eine starke technische Lage entsteht, wenn die Liquidation gelaufen ist; überverkauft ist im Wesentlichen dasselbe, überkauft ist mit der schwachen Lage verwandt.
+- Der Handelspunkt ist das Sprungbrett nach der Vorbereitung, am Boden der Akkumulation oder in den oberen Niveaus der Verteilung, nicht erst der Bruch einer alten Linie.
+- Kleinere Reaktionen als die Hälfte und kurze Dauer des Angebots sagen, dass der Anstieg weitergeht; eine Reaktion größer als die Hälfte und das Verfehlen einer normalen Rally zeigen die Schwäche.
+- Eine Aufwärtsbewegung hält ihren Schwung, bis die ursprüngliche Nachfrage nachlässt oder eine neue Kraft den Trend wechselt; Abflachen oder Überwölben zeigt, dass die Nachfrage absterben oder auf überlegenes Angebot treffen kann.
+- Eine Abwärtsbewegung hält ihren Schwung, bis das Angebot nachlässt oder eine neue Kraft den Trend wechselt; Abebnen oder Aufrunden zeigt, dass das Angebot absterben oder auf überlegene Nachfrage treffen kann.
+- Trendlinien definieren den Schritt und lenken häufig die Aufmerksamkeit auf einen nahenden Trendwechsel oder eine tatsächliche Umkehr.
+- Ebnen in der Nähe einer etablierten Trendlinie warnt, nach weiteren Anzeichen eines Tempowechsels oder Trendwechsels zu suchen; der Schnitt der Linie durch den Preispfad kann ein Symptom einer tatsächlichen Umkehr sein.
+- Die drohende Verletzung bedeutet oft, aber keineswegs immer, Erschöpfung der bisherigen Kraft, also Tempowechsel oder Umkehrgefahr; die tatsächliche Verletzung bedeutet oft, aber nicht immer, dass eine neue Kraft einen neuen Trend erzeugt.
+- Der Bruch allein ist nicht abschließend; wie gebrochen wird und die Qualität von Kauf oder Verkauf am Durchstoß entscheiden über Fortsetzung oder nur vorübergehende Änderung.
+- Eine plötzliche Volumenspitze zeigt allgemein die Kulmination oder die nahende Kulmination einer Bewegung.
+- Bärenmärkte enden in engen Bewegungen bei niedrigem Volumen und lustlosem Handel, Bullenmärkte in weiten Schwüngen bei hohem Volumen und fieberhafter Aktivität.
+- Der Wechsel von Flaute zu Aktivität oder umgekehrt, und die Art des Wechsels, mahnt, weitere Anzeichen abzuwarten, die die Richtung bestätigen oder verneinen.
+- Bei professionellem, niedrigem Tagesvolumen markiert eine plötzliche Ausweitung auf 1.000.000 oder 1.250.000 wahrscheinlich einen vorübergehenden oder wichtigeren Wendepunkt.
+- Bei stetig aufgebautem Volumen kehrt der Markt nicht scharf um, bis der angesammelte Schwung durch Abflachen gebremst wird, bei noch relativ großem Volumen.
+- Stoppt der Preis vor einer Oversold- oder Overbought-Linie oder zieht er sich davon weg, deutet das häufig auf Tempowechsel oder Trendwechsel.
+- Stumpfe Perioden entsprechen dem Ende eines Kapitels; ein neues beginnt früher oder später.
+- Ein Wechsel des kleinen Trends kann den Beginn eines neuen mittleren oder großen Trends anzeigen, wenn die Lage dafür steht.
+- Eine kritische Lage der größeren Schwingung zeigt sich gewöhnlich in einer kurzen Serie von wenigen Tagen kleiner Kauf- und Verkaufswellen.
+- Wer diese Stadien am Band von Anfang an erkennt, gewinnt deutlich genaueres Timing und damit geringeres Risiko. Das Wave-Chart soll dasselbe leisten, ohne den ganzen Börsentag am Band zu sitzen.
+- Es warnt vor kommenden Wechseln der mittleren und großen Schwingungen oft zwei, drei oder vier Tage und manchmal eine Woche, bevor sie in den Durchschnitten von Times, Herald Tribune oder Dow-Jones sichtbar sind.
+- Im Tagesbeispiel liegt die Wendung dort, wo die Rally nur noch etwa ein Viertel so lange läuft wie der vorherige Anstieg und der Kurs nicht mehr hebt: das Angebot überwindet die Nachfrage.
+- Dieselbe Wellenlogik gilt für die Wendepunkte der kleinen, mittleren und großen Trends.
+- Am Ende von Periode 6 steht der Markt still und auf dem Scharnier; der Stillstand warnt, dass ein Wechsel bereitsteht, sobald eine Seite eine Gefolgschaft findet.
+- Die Perioden 1 bis 3 am 29. August sind das kritische Stadium, in dem der mittlere Trend von bullisch zu bärisch wechselt. Nach den Tagen vom 24. bis 29. August warnt das Wave-Chart vor einem bevorstehenden Wechsel von erheblicher Bedeutung.
+- Dieselbe Art der Warnung erscheint im Voraus, wenn sich eine Basis für einen substantiellen Anstieg bildet und der mittlere Trend wieder dreht.
+- Nicht jeder Tageschart liefert ein positives Zeichen. Widerspruch wird ausgesessen, bis das nächste klare Zeichen kommt. Den größten Wert hat der Chart, wenn die Aktion an einem wichtigen Wendepunkt über eine oder mehrere volle Sitzungen kritisch wird.
+- Was der Markt tun wird, sagt er fast in jedem Fall. Lässt er im Zweifel, wird nichts unternommen.
+- Am 19. September beendet der an einem tieferen Top scheiternde Upthrust, sofort mit einer Flut von Angeboten beantwortet, den Anstieg und leitet eine substantielle Reaktion ein.
+- Der zusammengesetzte Durchschnitt allein zeigt die Wendung nicht so früh. Erst die Wellen machen sichtbar, ob kleines Volumen am Tief vom 31. August knappes Angebot oder schlechte Nachfrage bedeutet; am 3. und 4. September bleibt die Aktivität auf den Abwärtswellen sehr klein, also kommt kein gutes Angebot heraus.
 
 ## Funktionsweise
 
@@ -295,6 +374,8 @@ aktualisiert: 2026-12-14
 - Qbtrue bleibt für t gleich 1 bis 20 bei null und setzt bei t gleich 21 von β gleich 0,5 auf β gleich 1,5; danach wächst Q linear, der Standard-Cuscore schneller als linear.
 - Q̂b, das Produkt der zwei trägen Schätzer, kommt bei rauschfreien Daten den Benchmarks Qtheo und Qbtrue nahe, weil größere Abweichungen vom nachhängenden Mittel mit einer nach der Änderung größeren geschätzten Steigung multipliziert werden.
 - Bei hohem Splitting-Faktor erzeugt die Cusp-Katastrophe einen unstetigen Sprung statt einer glatten Fortsetzung; Sprünge hinauf und hinunter liegen bei unterschiedlichem Niveau des Normalfaktors, das ist Hysterese.
+- Änderungen in den Summen des Position Sheets sind wichtig, weil sie vor dem Nahen einer Trendänderung warnen.
+- Die summierten Zahlen des Position Sheets werden auf dem Technical Position Barometer Chart eingetragen. Ein Barometer Chart zeigt diese Änderungen am besten, eine Tabelle der Summen ist ebenfalls einfach und wirksam.
 
 ## Voraussetzungen
 
@@ -464,6 +545,8 @@ aktualisiert: 2026-12-14
 - Bei Dollar General (DG) treffen im Rest des Jahres 2011 die fünf roten und sechs grünen Plumes die großen Marktumkehrungen genau (Abbildung 13.4).
 - Im Jahresbeispiel entfielen 39 Tage, 15 Prozent der 252 Handelstage, auf die Trendwende. Tabelle 2.4 zeigt dafür minus 2,2 Prozent, der Fließtext nennt minus 2,4 Prozent.
 - Das Gesamtjahr in dem Beispiel brachte 8,9 Prozent. Der Trend selbst, beide Durchschnitte positiv, trug plus 9,8 Prozent an 64 Prozent der Tage.
+- Nach dem klimatischen Abstieg vom 1. Juni folgte die übliche technische Rally; schrumpfendes Volumen und Zögern an der Supply Line A-B-C kündigten ihr Ende an, danach testete die sekundäre Reaktion die Unterstützung um 44–45.
+- Der Bruch von H-J am 27. Juni wurde nicht als Schwäche angenommen, weil die Folgeaktion ansammelnde Stärke zeigte.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Panik
@@ -73,6 +73,14 @@ aktualisiert: 2026-12-14
 - Aufwärts-Spikes spiegeln übertriebenen Enthusiasmus und Gier, die lange anhalten können; das Zurückschnellen wird bei Abwärts-Spikes erwartet, nicht bei Aufwärts-Spikes.
 - Böden werden von Angst geformt, einer intensiveren und kürzer lebenden Emotion als der Gier, die die breiteren Tops formt.
 - Sind Short Percent of Float und Days to Cover hoch, kann eine Rally die Bären in panische Deckung scheuchen. Ausgequetschte Bären zahlen jeden Preis, um zu decken, und Short-Eindeckungsrallys sind deshalb besonders scharf.
+- 1929 fanden die verkaufenden Halter wenig Markt; fallende Kurse zwangen oder erschreckten immer mehr zum Verkauf, die Margins waren durch die ganze Liste beeinträchtigt, und jeder Verkäufer schwächte viele Hunderttausende von Konten.
+- Die Wirkung war kumulativ, der Markt konnte die gigantischen Angebote nicht absorbieren, und Zusammenbruch und Panik trafen jeden in jedem Geschäftszweig auf der ganzen Welt.
+- Trotz der Margin-Vorschriften von 1937 kann so etwas wieder geschehen; Menschen können in Panik geraten, gleich ob sie Papiere bar besitzen oder auf 55 Prozent Margin halten.
+- Eine panische Lage, die selbst diese weiten Margins hinreichend beeinträchtigt, kann dieselbe kumulative Liquidation hervorbringen; am Erschöpfungspunkt können wenige die Mittel aufbringen, die Konten wieder gesund zu machen, und sie müssen verkaufen, wenn die Bedingungen für die Verkäufer am schlimmsten sind.
+- Lässt der heutige Trader den Markt gegen sich laufen, beschränkt das Konto sich automatisch und friert öffentliche Kaufkraft ein; das entspricht der Beeinträchtigung von Margin und Kapital unter den früheren Anforderungen.
+- Eine starke technische Lage herrscht gewöhnlich am Ende eines großen Rückgangs, einer Panik oder Depression, wie im Juni 1932; die Phase, in der schwache Bestände an starke Käufer gehen, braucht manchmal viele Monate.
+- Die Panik kulminierte mit dem New York Times Average von 50 Aktien bei 165, auf 2 Punkte an dem Ziel 167, das einem Rückgang von 132 Punkten ab 299 entsprach.
+- Der professionelle Drive auf 72 hätte einen allgemeinen Zusammenbruch einleiten können, induzierte aber nicht genug Liquidation; die Erholung von 273 auf 301 sollte die Shorts hereinerschrecken, bevor der wirkliche Rückgang kam.
 
 ## Funktionsweise
 

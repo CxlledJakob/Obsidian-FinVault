@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Market Order
@@ -49,6 +49,11 @@ aktualisiert: 2026-12-14
 - Für Aktien und Futures lässt sich aus jedem Tick bestimmen, ob die Transaktion am Bid, also mit negativem Orderflow, oder am Ask, also mit positivem Orderflow, stattfand.
 - Im Devisenmarkt melden die meisten Dealer keine Transaktionspreise; für diese Strategie kann auf Währungsfutures ausgewichen werden.
 - Aus dem Orderflow je Transaktion werden der kumulative oder der durchschnittliche Orderflow über ein Look-back berechnet, um die Preisrichtung vorherzusagen.
+- Eine Stop-Order ist die Anweisung, zum Markt zu kaufen oder zu verkaufen, sobald der Stop-Preis erreicht ist.
+- Verkauf von 100 XYZ zu 47 7/8 Stop bedeutet: Berührt der Kurs 47 7/8, verkauft der Broker diese 100 Stück zum Markt. Kauf von 100 XYZ zu 52 1/8 Stop bedeutet: Steigt der Kurs auf 52 1/8, deckt er zum besten danach erreichbaren Preis ein.
+- Ein neuer Short unter dem Markt wird nicht als Stop auf dem Parkett gelegt. Der Broker verkauft zum Markt leer, sobald das Tape den genannten Kurs berührt. So wird die Vorschrift der Stock Exchange erfüllt, die einen Floor-Stop zum Eröffnen eines Shorts unter dem Markt nicht zulässt.
+- Steht der Stop eines Long bei 58 und ist beim ersten Umsatz zu 58 das beste Gebot 57 3/4, muss das Round Lot zu 57 3/4 verkauft werden, wenn der Bieter nicht 57 7/8 zahlt.
+- Mit Eingang der Order haftet der Broker persönlich für die Ausführung. Führt er sie nicht aus, ersetzt er den dadurch entstandenen Verlust.
 
 ## Voraussetzungen
 
@@ -60,6 +65,12 @@ aktualisiert: 2026-12-14
 
 - Elder setzt Market Orders fast nur beim Platzieren von Stops; wird das Stop-Niveau getroffen, wird daraus eine Market Order.
 - Läuft ein Trade aus dem Ruder, ist Sparen fehl am Platz: langsam hinein, schnell heraus.
+- In fast allen Fällen ist die Order zum Markt richtig, die Stop-Order ausgenommen.
+- Wer den Markt nicht ununterbrochen sieht, beauftragt den Order-Clerk, die Position zum Markt zu schließen, sobald ein bestimmter Preis auf dem Ticker erscheint. Man kann mehr oder weniger als diesen Preis bekommen und erleidet so keinen großen Verlust, wenn man falsch liegt.
+- Bei einer Aktie, die nach der Vorbereitung bei 85 1/2 plötzlich sehr lebhaft wird, würde ein Limit bei 85 1/2 oder einem anderen begrenzten Preis den Trade verpassen können, weil die Stücke erst bei 85 3/4 oder 86 zu haben sind.
+- Wird am Abend eine bärische Lage oder der Rand eines scharfen Rückgangs gesehen, geht der Leerverkauf bei der Eröffnung zum Markt hinaus. Eine limitierte Order wird in diesem Fall nicht verwendet.
+- Wenn Hoffnung oder Furcht das Urteil verziehen, werden alle Positionen zum Marktpreis geschlossen, unabhängig davon, ob Gewinn oder Verlust darin steht.
+- In fast allen Fällen, die Stop-Orders ausgenommen, ist die Order zum Markt der limitierten Order vorzuziehen, weil der Versuch, einen Bruchteil zu sparen, die ganze Bewegung verpassen kann.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Konzentrationsrisiko
@@ -154,6 +154,12 @@ aktualisiert: 2026-12-14
 - Ein stark konzentrierter Index kann für den Kunden erhebliches spezifisches Risiko einführen.
 - Solide Versicherungspraxis verlangt eine sehr breite Risikoverteilung, damit der Zufall möglichst wenig wirkt und das Wahrscheinlichkeitsgesetz möglichst viel. Der Anleger kann das durch Streuung anstreben, erreicht aber praktisch nicht die Risikoteilung einer Versicherungsgesellschaft.
 - Auf dem rauschfreien Kanal ist es rational, das ganze Kapital auf den bekannten Ausgang zu setzen, weil der Gewinn sicher ist. Ist die Fehlerwahrscheinlichkeit positiv und setzt der Spieler weiter jedes Mal alles, ist er bei unbegrenzter Fortsetzung mit Wahrscheinlichkeit eins ruiniert.
+- Überhandeln, sich zu dünn zu verteilen, ist eine Form von finanziellem Selbstmord und der zweitgrößte Fehler des Publikums. Die frühen Erfahrungen behindern dann, entmutigen und schlagen oft. Die meisten verlieren ihr Kapital, bevor sie handeln oder anlegen können.
+- Die meisten halten 25 oder 50 Stück von diesem und 100 oder 500 von jenem und laden sich mit den billigsten, also spekulativsten und riskantesten Werten voll, um einen großen Schlag zu machen. Die Verluste sitzen dann am häufigsten in den größten Posten, die Gewinne in den kleinen.
+- Hundert Aktien eines einzigen Kandidaten statt zwanzig von jedem von fünf können gerade der schlechteste der Auswahl sein.
+- Für mittlere und große Schwünge darf das Kapital so geteilt werden, dass in jedem Wert ungefähr gleich viele Dollar stecken, sofern es die bessere Klasse bleibt und kein übermäßig großer Anteil in billigen Aktien liegt.
+- Das andere Extrem, zu viele Positionen zugleich, verzieht das Urteil durch Sorge oder fehlende Zeit.
+- Der Rest des Kapitals wird nicht in die ersten ein oder zwei Werte nachgelegt. Er bleibt in Reserve, bis der Zeitpunkt für die weiteren Auswahlen da ist. Missfällt der fünfte, bleibt dieser Teil des Betriebskapitals unangetastet.
 
 ## Beispiele
 

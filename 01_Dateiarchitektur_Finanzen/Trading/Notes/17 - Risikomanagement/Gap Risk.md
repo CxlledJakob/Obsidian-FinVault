@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Gap Risk
@@ -85,6 +85,11 @@ aktualisiert: 2026-12-14
 - Neue und fortgeschrittene Trader nehmen den Verlust. Nur kalt disziplinierte Profis haben eine zusätzliche Option: den Stop ziehen und die Aktie als Daytrade behandeln, der zum ersten Tick des Morgens gekauft wurde.
 - Eröffnungslücken werden oft von Rückprallern gefolgt und geben beweglichen Tradern die Chance auf einen kleineren Verlust. Das geschieht nicht immer. Die Technik kann den Verlust vergrößern statt verkleinern. Die meisten Trader sollen sie nie benutzen.
 - Vor dem Schluss muss die Position draußen sein. Die beschädigte Aktie kann heute zurückprallen, morgen kommen wahrscheinlich weitere Verkäufer und drücken sie tiefer. Der Rückprall darf keine falsche Hoffnung auf eine Umkehr wecken.
+- In Aktien mit kleinem Float oder dünnem Markt werden zwischen den Umsätzen große Bruchteile oder ganze Punkte übersprungen, bei sehr kleiner Stückzahl und weiten Schwüngen. Stop-Orders lassen sich dort nicht immer befriedigend ausführen.
+- Ein Stop bei 70 kann in solchen Aktien bei 69 oder 68 ausgeführt werden, in sehr schlechten Märkten bei 65.
+- Man ist dort den Sponsoren und dem Specialist weitgehend ausgeliefert. Der Specialist steht für den Broker im Crowd, weil der Broker nicht an einem Posten nur auf den Stop achten kann.
+- Führende Aktien überspringen viel seltener große Bruchteile oder Punkte. Dort liegt die Ausführung am Stop-Preis oder sehr nahe daran, und Ein- und Ausstieg liegen nahe am letzten Umsatz.
+- Aktien mit sehr dünnem Markt werden nicht leerverkauft. Sie können an einem Morgen mehrere Punkte über dem Schluss des Vorabends eröffnen, und die Stop-Orders werden dann zu viel höheren Kursen ausgeführt als vorgesehen.
 
 ## Beispiele
 

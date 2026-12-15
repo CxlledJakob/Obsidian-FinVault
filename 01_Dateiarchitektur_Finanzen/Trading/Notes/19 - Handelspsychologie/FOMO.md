@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-15
 ---
 
 # FOMO
@@ -79,6 +79,13 @@ aktualisiert: 2026-12-13
 - Statt der Gelegenheit hinterherzulaufen wird auf den ersten Rücksetzer Richtung null im NYSE-TICK gewartet.
 - Eingestiegen wird nur, wenn das Niveau auf dem nächsten Bounce hält.
 - Gespielt wird nur, wenn die Marktaktion zu den eigenen Parametern passt; der Markt muss zum Trader kommen.
+- Läuft eine Aktie davon, wird ihr nicht nachgerannt, nur weil zu fürchten ist, sie gebe nie wieder eine Chance zum Einstieg. Jemand anders mag das Risiko dieser Aktie tragen, während auf den nächsten günstigen Augenblick gewartet oder eine andere Gelegenheit gesucht wird.
+- Die meisten Leute nehmen Positionen nur, weil sie glauben, Gelegenheiten zu verpassen, weil sie fürchten, der Markt laufe ihnen davon, oder weil ihnen eine neutrale Lage als Makel am eigenen Urteil erscheint. Wer so operiert, läuft unbekannte und unnötige Risiken.
+- Unter keinen Umständen wird eine Marktposition nur genommen, weil jetzt sofort Geld verdient werden muss, etwa für ein neues Auto oder einen neuen Anzug. Käufe und Verkäufe erfolgen nur, wenn technische Überlegungen sie anzeigen.
+- Ist die Bewegung entwischt, wird ihr nicht nachgelaufen. Bis man 100 Prozent sicher ist, hat sie begonnen, und das Nachlaufen ist vom ersten Fehler gefärbt. Je höher sie steigt, desto weniger ist die Aktie gewollt, wenn man bullisch war. Je tiefer sie fällt, desto weniger will man sie leerverkaufen, wenn man bärisch war. Gesucht wird die nächste Gelegenheit.
+- Nach einem erheblichen Gewinn in einem auslaufenden Markt wird nicht eilig wieder eingestiegen, um die letzten Punkte mitzunehmen. Den letzten Achtel überlässt man einem anderen. Zurückgekauft wird, wenn die Aktie sich richtig verhält, auch wenn das tiefer und erst nach sechs Monaten oder einem Jahr ist.
+- Überschüssiges Bargeld ist kein Grund, eilig in den Markt zu gehen. Auf eine wirkliche Gelegenheit wird gewartet. 5.000 Dollar, die drei Monate liegen, kosten bei 6 Prozent 75 Dollar Zins. Ein hastiger Trade kann zwölf Monate Zins kosten und das Vertrauen erschüttern.
+- Der große Operator verbreitet zur Verkaufszeit bullische Tipps und optimistische Meldungen, damit andere kaufen und er in diesen Markt verkaufen kann.
 
 ## Risiken und Grenzen
 

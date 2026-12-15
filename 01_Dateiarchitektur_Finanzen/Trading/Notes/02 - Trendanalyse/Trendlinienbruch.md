@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-15
 ---
 
 # Trendlinienbruch
@@ -45,6 +45,40 @@ aktualisiert: 2026-12-13
 - Die Verletzung einer Abwärtstrendlinie durch den kurzfristigen KST und der Bruch des Preises über eine einjährige Abwärtstrendlinie sollen den Verlauf eines fein ausbalancierten langfristigen KST umkehren und ein langfristiges Kaufsignal vorwegnehmen.
 - Ein Schluss über der Abwärtstrendlinie gibt eine vernünftige Chance auf einen Anstieg. Im Beispiel lag die Schwelle bei 19,50 Dollar und hob den Preis zugleich über den gleitenden Durchschnitt.
 - Trendlinienanalyse ist eine zulässige Lesart von Diffusionsindikatoren aus Länderindizes, neben Divergenzanalyse und Überkauft-überverkauft-Analyse.
+- Die drohende Verletzung einer Trendlinie bedeutet oft, aber keineswegs immer, dass die zuvor wirksame Kraft erschöpft wird: entweder ändert sich nur das Tempo, oder der Trend droht umzukehren.
+- Die tatsächliche Verletzung bedeutet oft, aber nicht ausnahmslos, dass eine neue Kraft einen neuen Trend erzeugt; die übrigen Symptome entscheiden, ob diese eine Anzeige stimmt oder falsch ist.
+- Der Bruch einer Trendlinie allein ist weder abschließend noch umfassend; entscheidend ist, wie die Linie gebrochen wird, unter welchen Bedingungen der Schrittwechsel erfolgt, und das vorangehende Verhalten.
+- Die Qualität von Kauf oder Verkauf an und um den Durchstoß entscheidet über weitere Bewegung in Durchbruchsrichtung oder nur vorübergehende Änderung; das gilt ebenso für alte Hochs, Tiefs, Widerstände und Unterstützungen.
+- Es ist schlechte Praxis, nur wegen des Durchstoßes einer Supply Line oder des Ausbruchs aus einer Stauzone zu kaufen oder nur wegen der Verletzung einer Support Line oder des Bruchs durch den Boden einer Handelszone zu verkaufen.
+- Der bloße Bruch darf nicht für bare Münze genommen werden, weil die ursprüngliche Kraft in der Ruhepause erneuert werden und der Move mit größerem Schwung, oft in einem neuen Winkel, weitergehen kann.
+- Ein entschiedener Bruch einer mittleren Trendlinie impliziert gewöhnlich eine weiter reichende Fortsetzung in Durchbruchsrichtung als der Bruch einer kleinen Linie, außer ein kleiner Wechsel signalisiert zugleich einen neuen mittleren oder großen Trend.
+- Der Hauptwert der Trendlinien sind Hinweise, nicht sichere Anzeigen; aus ihnen allein sind keine abschließenden Schlüsse zu ziehen.
+- Trendlinien nicht wahllos und nicht auf jede kleine Bewegung legen; schlechtes Urteil erzeugt Verwirrung und Trugschlüsse.
+- Ein entschiedener Bruch einer mittleren Trendlinie impliziert gewöhnlich eine relativ weiter reichende Fortsetzung in Durchbruchsrichtung als der abschließende Bruch einer kleinen Linie.
+- Ausnahme: ein Wechsel des kleinen Trends kann den Beginn eines neuen mittleren oder großen Trends anzeigen, wenn die Lage dafür steht.
+- Aus Trendlinien allein sind keine abschließenden Schlüsse zu ziehen; ihr Hauptwert sind Hinweise, und sie sind keine mechanische Allheilmethode.
+- Stoppt der Preis vor einer Oversold- oder Overbought-Linie oder zieht er sich davon weg, deutet das häufig auf Tempowechsel oder Trendwechsel; die Bedeutung ist mit allen anderen Faktoren zu beurteilen.
+- Das Volumen beurteilt die Qualität von Angebot und Nachfrage, wenn der Preis sich etablierten Trendlinien nähert.
+- Als der Preis das September-Tief bricht und zugleich die Trendlinie deutlich verletzt, bleibt die Haltung bärisch trotz weiter niedrigen Volumens; das kleine Volumen darf nicht täuschen, weil die Nachfrage von schlechter Qualität ist.
+- Bleibt eine Rally auf 12 1/2 oder besser aus, wo sie aus Respekt vor dem früheren Unterstützungspunkt und der Stride-Linie D-F logisch zu erwarten wäre, signalisiert das für sich akute Schwäche.
+- Nur ein kleiner Anstieg ist nötig, um den Abwärtsschritt seit dem 18. Februar zu brechen, die Supply Line K-M-O; gekauft wird auch um 9, wo die Aktie aus dieser Supply Line heraustritt.
+- Eine ausgeprägte Reaktion an der Zone 17–18 würde den scharfen Winkel der letzten Phase des Aufwärtsschritts brechen.
+- Am 27. Mai steht die Aktie auf dem Scharnier, im toten Punkt der Spanne 18–16 1/2.
+- Später genügt eine kleine Rally, um den Abwärtsschritt seit dem Mai-Top zu brechen; dort werden die Shorts gedeckt und die Long-Position neu aufgebaut.
+- Um 8 zieht der Preis von der Oversold-Linie L-N weg.
+- Auf den zwei kleinen Rücksetzern zum 3. und 18. April bleibt die Aktie deutlich über der Trend-Support-Line P-R-S.
+- Die nachgezogenen Trendlinien R-T-U und V-W zeigen den steilen Aufwärtswinkel in den 16. Mai.
+- Am 17. Juli arbeitet die Preisbewegung zu einem sehr deutlichen Punkt oder Apex heraus; drei Tage ohne Fortschritt legen eine Reaktion nahe, die am 19. und 20. kommt, während das Volumen sofort schrumpft.
+- Die Rezession auf 23 1/4 bricht den Winkel des Anstiegs von 18 5/8 am 8. Dezember auf 23 3/8 am 19. Dezember, stirbt aber über der Hauptunterstützungslinie A-B, während das Volumen prompt abnimmt. Die Aktie wird gestützt und wird wahrscheinlich wieder rallyen; viel hängt davon ab, wie sie sich erholt.
+- Das Brechen des Aufwärtsschritts von A nach B bestätigt vorläufig das vorläufige Angebot um die Dezember-Hochs.
+- Die Trend-Unterstützungslinien A-B und B-C machen sichtbar, dass jede weitere Seitwärtsbewegung bärische Implikationen trägt; zu vergleichen ist U.S. Steel um das Top vom März 1937.
+- Der Anstieg durch die kleinere Angebotslinie D-F ist bullisch, wenn das Volumen der zweistündigen Samstagssitzung fast so groß ist wie an den beiden Vortagen; die Rally soll weitergehen.
+- Der Anstieg aus J nimmt den Kurs aus dem Abwärtswinkel der nachgezogenen Angebotslinie D-I und folgt am nächsten Tag ohne Zögern über das vorherige Rallyhoch bei I hinaus.
+- Kauf-Test Nr. 5 ist erfüllt, wenn der Abwärtsschritt gebrochen ist; bei Atchison leistet das die schnelle Rally auf 20 3/8 auf vergleichsweise leichtem Volumen.
+- Eine Rally aus der Apex vom 9. Juli durchstößt die Angebotslinie A-B leicht und legt den Titel bei 21 auf das Sprungbrett.
+- Bei Allied Chemical zeigte der Anstieg auf 55, dass die Winkelbildung des Abstiegs vom Märztop bei 87 gebrochen war.
+- Bei American Telephone war nicht die Breite der Formation um 72 bis 76 entscheidend, sondern der angezeigte Bruch der langen Bärenmarkt-Linie nach oben: schon das Berühren von 80 hätte die diagonale Liquidierungsformation verlassen. Der 3-Punkt-Chart brach diese Schrittlänge erst bei 83 auf dem Weg vom Julitief 1932.
+- Ein Verkaufs-Test ist der gebrochene Aufwärtsschritt: Unterstützungslinien sind verletzt, gelesen am Vertikal- oder Figure-Chart.
 
 ## Funktionsweise
 
@@ -71,6 +105,18 @@ aktualisiert: 2026-12-13
 ## Beispiele
 
 - Am Ende des Double Three brach der Kurs die untere Grenze des Trendkanals ab 1942 kurz, ähnlich 1949, bevor ein langer Bullenmarkt startete.
+- Der Bruch der vorläufigen Support Line H-J am 27. Juni bei K, mit ziemlich scharf zunehmendem Volumen, wurde verworfen: kein Follow-through abwärts, engere Spanne, höhere Hochs und Tiefs, Volumen zu auf Rallys und ab auf Rückgängen; andere Erscheinungen können die mechanische Lesart verneinen.
+- Die Rally vom 14. Juni durchstieß die Supply Line bei D entschieden; die fast senkrechte Linie B-E wurde bei F von einer kräftigen Rally auf hohem Volumen durchstoßen, nachdem der Abstieg am 1. Juni klimatisch geworden war.
+- Ein Anstieg durch die Supply Line mit zunehmendem Volumen oder wesentlichem Preisgewinn oder beidem zeigte ziemlich abschließend, dass die Nachfrage aus der Spanne 30–35 freigesetzt wurde.
+- Auf dem Figure Chart wirkte der Durchstoß von A-B-C entschieden, auf dem Vertikalchart wurde die Rally an der Supply Line als technischer Rebound gestoppt; bei solchen Unterschieden gilt der Vertikalchart.
+- Ebnen nahe einer etablierten Trendlinie und der Schnitt der Linie durch den Preispfad sind Symptome eines möglichen Tempowechsels oder einer tatsächlichen Umkehr, nicht für sich schon der Beweis.
+- Seitwärts zwischen 10 und 11 oder eine Rally auf etwa 11 1/2 würde den Abwärtsschritt brechen und den 26. Juli als vorläufige Unterstützung bestätigen; A-B-C dient nur dazu, den möglichen Schrittwechsel zu sehen.
+- Der Rücklauf auf 11 1/2 führte zu dem Schluss, dass der Abwärtsschritt A-B gebrochen war; bestätigt wurde das durch den Test bei höherer Unterstützung und das leichte Volumen, nicht durch die Linie allein.
+- Zwischen F-H und den flachen Hochs bei 13 1/2–13 3/8 genügt ein kleiner Abwärtsstoß, um den Winkel der Support Line F-H zu brechen.
+- Die Berührung der Supply Line A-B-C am Rallyhoch war ein Grund, eine Reaktion zu erwarten, nicht selbst schon der Bruch.
+- Zwischen F-H und der flachen Hochlinie 13 1/2–13 3/8 genügt ein kleiner Abwärtsstoß, um den Winkel von F-H zu brechen; zunehmendes Volumen am 27. August bestätigt die bärische Überzeugung.
+- An der Unterstützung um 12 kommt der Preis auf der Trend-Support-Line D-F durch die Tiefs vom 26. Juli und 6. August zur Ruhe, mit zwei Tagen Zögern am 31. August und 1. September.
+- Vom Hinge nach der volumenlosen Rally am 16. Januar wäre eine Reaktion zurück auf etwa 20 die normale Erwartung, gemessen am Anstieg von zwölf Punkten im November und Dezember. Der Schwung vom 18. bis 30. Januar bleibt dahinter zurück.
 
 ## Unterschiedliche Quellenpositionen
 

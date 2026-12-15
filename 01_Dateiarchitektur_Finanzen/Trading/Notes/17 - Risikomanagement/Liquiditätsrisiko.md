@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Liquiditätsrisiko
@@ -322,6 +322,11 @@ aktualisiert: 2026-12-14
 - Bei dünn gehandelten Optionen angeln viele Profis nach Stops. Deshalb sind mentale Stops besser als sichtbare Stop-Orders. Mentale Stops verlangen eiserne Disziplin.
 - Bei CFDs sind die Kommissionen im Verhältnis zur Kontraktgröße tendenziell hoch. Die Emittenten kontrollieren die Bid-Ask-Spreads und können Kontraktpreise setzen, die vom Basiswert abweichen.
 - ASIC hält den Handel mit CFDs für riskanter als Wetten auf Pferde oder in Kasinos. In den USA sind CFDs verboten. Die Regulierer haben die Bucket Shops der Jahrhundertwende nicht vergessen.
+- In Aktien mit kleinem umlaufendem Bestand oder dünnem Markt lassen sich Stop-Orders nicht immer befriedigend ausführen. Das zeigen weite Schwünge, das Überspringen großer Bruchteile oder Punkte zwischen den Verkäufen und eine sehr kleine gehandelte Stückzahl.
+- Ein Stop bei 70 kann dort bei 69 oder 68 ausgeführt werden, in sehr schlechten Märkten bei 65. Man ist den Sponsoren und dem Specialist weitgehend ausgeliefert.
+- Der Broker beschäftigt den Specialist, weil er nicht selbst in einem Crowd an einem Posten stehen kann, nur um den Stop zu beobachten.
+- Die großen Schwünge sehen einladend aus, weil die meisten Aktion wollen. Auf die Dauer ist der Handel in den führenden Aktien befriedigender, weil Stops dort genau zum Preis oder sehr nahe daran ausgeführt werden und große Bruchteile oder Punkte viel seltener übersprungen werden.
+- Dass Specialists und Floor-Trader Stops jagen, kommt nur in sehr dünnen Märkten vor, in flauen professionellen Märkten oder wenn viele Stops um dieselben Niveaus gebündelt sind. In lebhaften Aktien mit großem Umsatz ist das kein Grund, auf Stops zu verzichten.
 
 ## Beispiele
 

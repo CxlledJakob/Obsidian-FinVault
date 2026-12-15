@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Volumendivergenz
@@ -74,6 +74,12 @@ aktualisiert: 2026-12-14
 - Rally, Abverkauf und neues Kurshoch bei niedrigerem OBV-Hoch sind eine bärische Divergenz und ein Verkaufssignal. Neues Kurstief bei flacherem OBV-Boden ist eine bullische Divergenz und ein Kaufsignal. Wochenlange Divergenzen sind stärker als mehrtägige.
 - Neues Kurshoch bei niedrigerem A/D-Gipfel ist das Short-Signal: Profis verkaufen in die Rally. Neues Kurstief bei höherem A/D-Tief ist die bullische Divergenz: Profis kaufen den Rückgang.
 - Handelt der Kurs nahe den jüngsten Tiefs und das OBV nahe den Hochs, fehlt die Bestätigung der Schwäche, und das spricht für Kauf statt Verkauf.
+- Fehlender Fortschritt auf relativ schwerem Volumen, bei fiebriger und vergleichsweise hoher Aktivität und seitwärts laufendem Kurs, ist ein bärisches Zeichen, so vom 25. bis 28. August unter den Julitops.
+- Schrumpfendes Volumen am Top, 2.120.000 gegen 3.500.000 Aktien am Vortag, bei Aktivität, die auf den Aufwärtswellen nicht mehr zunimmt, bestätigt die nachlassende Angriffskraft der Bullen.
+- Geben die Führer den ganzen Gewinn einer Ausbeulung sofort wieder ab, während Volumen und Aktivität sehr hoch bleiben, bestätigt der Aufwand den Höhepunkt und nicht die Fortsetzung.
+- Zieht sich die Aktivität auf der Rally sofort zusammen oder nimmt das Volumen auf den Abwärtswellen zu und auf den Aufwärtswellen ab, ist das gewöhnlich bärisch. Eine ungewöhnlich große Zunahme kann statt der Fortsetzung den Höhepunkt anzeigen.
+- Extrem niedrige Aktivität und sehr kleines Volumen auf dem Rücksetzer zeigen, dass kein Druck mehr da ist und das vorher begrenzende Angebot absorbiert wurde. Das bestätigt den Anstieg.
+- Ob kleines Volumen am Tief des zusammengesetzten Durchschnitts knappes Angebot oder schlechte Nachfrage ist, zeigen die Wellen: bleibt die Aktivität auf den Abwärtswellen sehr klein, kommt kein Angebot guter Qualität heraus.
 
 ## Funktionsweise
 

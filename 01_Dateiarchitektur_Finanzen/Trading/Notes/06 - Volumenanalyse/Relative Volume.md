@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Relative Volume
@@ -40,6 +40,20 @@ aktualisiert: 2026-12-14
 - Volumina verschiedener Werte werden nur verglichen, um höher volumige Vehikel auszuwählen. Meistens wird das laufende Volumen mit dem eigenen Durchschnitt verglichen.
 - Hohes Volumen ist mindestens 25 Prozent über dem Durchschnitt der letzten zwei Wochen, niedriges Volumen mindestens 25 Prozent darunter.
 - Ist das heutige Volumen höher als das gestrige, läuft der heutige Trend wahrscheinlich weiter.
+- Die genannten Tagesumsätze sind kein dauerhafter Vergleichsmaßstab für künftige Märkte; sie betonen, dass die relative Änderung des Handelsvolumens bedeutsam ist, nicht die bloße Höhe des Tagesumsatzes.
+- Läuft der Tagesumsatz längere Zeit bei 200.000 bis 300.000 Aktien und steigt er an einem Tag auf 500.000 oder 700.000, ist das dann eine bedeutsame Änderung.
+- Baut sich das Volumen nach einer Phase von 200.000 bis 300.000 stetig auf 750.000 bis 1.000.000 auf, kann das Publikumsbeteiligung anzeigen, obwohl sie in anderen Jahren bei vier bis fünf Millionen und mehr, 1926–29, oder bei zwei bis vier Millionen, Anfang der 30er, lag.
+- Liegt das Tagesvolumen des Gesamtmarkts um 700.000 bis 500.000 oder weniger, ist die Publikumsbeteiligung gering und der Handel weitgehend professionell; ein plötzlicher Tag mit 1.000.000 oder 1.250.000 ist wegen seines vorübergehenden Charakters wahrscheinlich ein Wendepunkt.
+- Ein stetiger Aufbau von 1.000.000 über 1.500.000 auf etwa 2.000.000 ist eine andere relative Änderung als ein eintägiger Sprung und zeigt hereinkommendes Publikum.
+- Der Wechsel von Flaute zu Aktivität ist unabhängig vom absoluten Volumen wichtig.
+- Manche Aktien toppen ihre Moves bei schwerem, andere bei relativ leichtem Volumen; manche bilden Böden bei schwerem, andere bei leichtem Volumen.
+- Ein Titel, der viele Tage 2.000 Aktien in einer Spanne von 2 Punkten handelt und dann bei 3.000 oder 4.000 die Unterstützung bricht, zeigt eine relativ große Änderung, auch wenn die absoluten Stückzahlen klein sind.
+- 5 Punkte bei etwa 60.000 Aktien und eine Zwei-Punkte-Reaktion bei etwa 15.000 sind im Vergleich zueinander zu lesen: auf der Reaktion ist vergleichsweise wenig Material zu verkaufen.
+- Der Umsatz vom 1. bis 9. Juli, 22.000 bis 33.000 Aktien am Tag, ist für Electric Power & Light relativ leicht gegen 40.000 bis 90.000 auf dem Anstieg Januar bis Februar und gegen die Kulmination im März mit etwa 92.000, 74.000, 73.000 und 71.000 Aktien an den Sitzungen vom 12., 13., 14. und 16. März.
+- Am 9. Juli ist der relative Gewinn auf etwa 35.000 Aktien kleiner als am Vortag auf 25.000.
+- 22.000 Aktien am 7. Oktober sind nach acht bis zehn Wochen außergewöhnlicher Flaute ungewöhnliche Aktivität.
+- Etwa 10.000 Aktien am 29. Oktober sind vergleichsweise leicht für eine Spanne von 1 1/8 Punkten; der Kurs hebt sich darauf eher leicht.
+- Über die letzte Woche vor dem Vergleich ist die Aktie viel aktiver als in fast drei Monaten, und das Volumen ist konsistenter groß, trotz täglicher Unregelmäßigkeit des Umsatzes.
 
 ## Funktionsweise
 
@@ -61,6 +75,7 @@ aktualisiert: 2026-12-14
 - Das Volumen einer neuen Richtungsauktion wird mit dem Volumen der vorherigen Richtungsbewegung verglichen.
 - In der natürlichen Distributionsphase liegt das Volumen deutlich über dem Durchschnitt, aber nicht exzessiv. Im Climax wird es hoch oder ultra-hoch.
 - Die Bedeutung eines Shooting Stars hängt vom Volumen ab, nicht von der Kerzenform allein.
+- Leichtes Volumen auf dem Rückgang von den 16-17-Ausbeulungen wird nicht bullisch gelesen, wenn diese Ausbeulungen am 15. April, 27. Mai, 9. Juni und 9. Juli jeweils auf abnormalen Volumenschüben gegipfelt haben.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-15
 ---
 
 # Akkumulationsphase
@@ -50,6 +50,11 @@ aktualisiert: 2026-10-30
 - Ist der Verkauf absorbiert, markieren sie den Markt in Stufen höher und bauen das Vertrauen der noch geschockten Teilnehmer wieder auf.
 - In der Phase werden die Preise in einer engen Spanne hin und her bewegt, um die letzten hartnäckigen Verkäufer herauszuschütteln.
 - Das Auge geht zuerst zu Anomalien, extremen Hochs, extremen Tiefs oder Volumenkonzentrationen. Danach wird die Lage im größeren Bild geprüft.
+- Die Vorbereitung einer wichtigen Bewegung braucht beträchtliche Zeit. Ein einzelner großer Operator oder Investor kann oft nicht in einer Session 25.000 bis 100.000 Aktien kaufen, ohne den Preis zu stark zu heben. Er braucht Tage, Wochen oder Monate für die Linie in einer oder vielen Aktien.
+- Er zieht den schwachen, flauen, inaktiven und gedrückten Markt vor und stellt diese Bedingungen, soweit er kann, selbst her, weil sie das Akkumulieren zu niedrigen Preisen begünstigen.
+- Die Phase läuft über Kauf und Verkauf: Skalenkäufe von oben nach unten, dann Druck durch große Angebote, der andere zum Verkauf oder zum Short bringt, Nettozuwachs der Linie an den tieferen Preisen, entmutigte Außenkäufer und zusätzliche Leerverkaufe, gegebenenfalls bärische Berichte.
+- Das Auf und Ab bildet Trading Ranges und Stauzonen. Erst wenn die Linie vollständig ist und das freischwimmende Angebot unter der Oberkante stark reduziert ist, ist die Aktie für den Mark-up bereit.
+- Ist er bereit weiterzugehen, wartet er einen günstigen Markt ab und markiert den Preis dann allmählich oder schnell, wie die Lage es verlangt.
 
 ## Voraussetzungen
 

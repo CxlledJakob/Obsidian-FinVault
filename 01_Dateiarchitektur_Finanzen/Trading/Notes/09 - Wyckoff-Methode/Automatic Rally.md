@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/09 - Wyckoff-Methode/09 - Wyckoff-Methode|09 - Wyckoff-Methode]]"
 weitere_hauptthemen: []
 unterthema: "Akkumulationsstruktur"
@@ -10,19 +10,33 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-15
 ---
 
 # Automatic Rally
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Ist im Selling Climax die Kraft des Angebots erschöpft, folgt eine technische Rally. Angebot und Nachfrage haben beide scharf zugenommen, das Angebot ist von schlechter und die Nachfrage von guter Qualität.
+- Diese technische Rally ist die übliche Gegenbewegung nach einem Selling Climax.
+- War der Kauf im Einbruch vor allem dazu da, die Preise vorübergehend zu stützen und eine Panik zu stoppen, wird dieses Stützmaterial gewöhnlich auf dem technischen Rebound bei der ersten günstigen Gelegenheit zurück auf den Markt geworfen.
+- Dieser Verkauf auf dem Rebound kann das Angebot so vergrößern, dass die Preise durch die Tiefs des Climax-Tages laufen und die Liquidation wieder aufgenommen wird.
+- Im Beispiel rallyt der Markt am 17. Dezember kräftig bei steigendem Volumen, zum ersten Mal seit längerer Zeit aggressiv und zum ersten Mal mit steigendem Volumen auf einem Anstieg.
+- Ein großer Teil des Volumens von 5.000.000 entsteht am extremen Tief und auf der Rally von den Tiefs. Am 8. Dezember lag das Volumen bei etwa 2.000.000. Das bestätigt, dass der Höhepunkt der Abwärtsbewegung vorüber ist.
+- Nach einem Selling Climax ist die übliche technische Rally zu erwarten, die als Folge eines Selling Climax auftritt.
+- Schrumpfendes Volumen ist ein normales Merkmal des technischen Rebounds nach einem Selling Climax.
+- Beginnt der Preis in der Nähe der Supply Line zu zögern, ist das die Anzeige, dass diese Rally enden kann.
+- Die nächste normale Folge ist eine sekundäre Reaktion, die die vorläufige Unterstützung testet.
+- Nach dem Selling Climax vom 26. Juli, bei dem die Nachfrage das Angebot überwindet und die Aktie durch den Sturz von 14 1/4 auf 10 überverkauft ist, ist wenigstens eine technische Rally zu erwarten.
+- Die Rally am 28. Juli war träge, mit sehr kleinem Volumen und kleiner Spanne, sodass eine Reaktion zu erwarten war; am Hoch der Samstagsrally berührte der Preis die Supply Line A-B-C.
+- Der Rücklauf auf 11 1/2 brach den Abwärtsschritt, und die fünf Tage vom 26. bis 31. Juli bildeten eine Basis, die eine weitere Rally tragen konnte; bis zum 3. August blieb das Volumen aber sehr klein, die Käufer waren scheu.
+- Am 6. August kam ein kräftiger Rebound von einem früheren Unterstützungspunkt prompt nach Abschluss einer normalen Korrektur der Rally von 10 auf 11 3/4, mit Schluss am Tageshoch und leichter Volumenzunahme auf der Rally: technische Stärke.
+- Die Unterstützung wurde schneller gefunden als im Gesamtmarkt; damit war die sekundäre Reaktion, die gewöhnlich auf einen Selling Climax folgt, wahrscheinlich abgeschlossen.
+- Die nächsten zwei Sitzungen brachten höhere Böden, höhere Hochs und höhere Schlüsse, und das Volumen war besser als auf der Rally zum 3. August.
 
 ## Funktionsweise
 
@@ -41,6 +55,9 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Bei American Tobacco B durchstieß eine kräftige Rally auf hohem Volumen bei F die fast senkrechte Supply Line B-E, nachdem der Abwärtsmove am 1. Juni klimatische Ausmaße erreicht hatte; das Angebot wurde von überlegener Nachfrage überwunden, und die technische Rally war zu erwarten.
+- Diese technische Rally wurde bei G gestoppt, als sie sich der anfänglichen Supply Line A-B-C näherte, also innerhalb des Winkels der ersten Abwärtswelle.
+- Das Zögern bei G in der Nähe von A-B-C, bei schrumpfendem Volumen, kündigte das Ende der Rally an; danach testete die sekundäre Reaktion die vorläufige Unterstützung um 44–45.
 
 ## Unterschiedliche Quellenpositionen
 

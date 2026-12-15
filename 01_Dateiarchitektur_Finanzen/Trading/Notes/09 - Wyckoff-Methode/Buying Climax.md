@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-15
 ---
 
 # Buying Climax
@@ -45,6 +45,42 @@ aktualisiert: 2026-12-13
 - Zwei folgende Kerzen mit sehr niedrigem Volumen bestätigen das. Die zweite ist besonders wichtig, wenn sie eine weite Spanne bei ultraniedrigem Volumen hat.
 - Danach rollt der Kurs zurück in die Stauzone. Beobachtet werden die Widerstanddecke und der Unterstützungsboden.
 - Ein Bruch über diese Decke braucht gutes steigendes Volumen, bei einem normalen Bruch überdurchschnittlich und stetig, bei einer Aufwärtslücke deutlich überdurchschnittlich oder ultrahoch.
+- Klimax-Anzeichen, sobald der Durchschnitt den vorigen Widerstandspunkt erreicht, kündigen einen weiteren Rücksetzer an. Abzuwarten ist, ob er kurz bleibt oder die Stützzone erneut testet.
+- Klimaktisches Volumen auf einem kleinen weiteren Upthrust in die Nähe des vorigen Rally-Hochs heißt, die Longs zu schließen und short zu gehen, weil das Angebot die Nachfrage überwindet, wenn der Durchschnitt die Angebotslinie durch die aufeinanderfolgenden Hochs der Zwischenrallyes erreicht.
+- Kennt der Operator eine günstige Mitteilung fünf Tage im Voraus, markiert er den Preis in diesen Sitzungen mit zunehmender Geschwindigkeit, treibt ihn am Tag der Mitteilung etwa von 56 auf 60 und schließt am höchsten Punkt der ganzen Kampagne bei großer Aktivität und großem Volumen.
+- Der Anstieg auf 50 setzt eine Saat von Gerüchten in Gang; Insider deuten vage an, es komme etwas Gutes, Broker legen Kunden hinein, ohne die Nachricht zu kennen, und es entsteht eine beträchtliche öffentliche Gefolgschaft.
+- Erscheint die Mitteilung, kauft das Publikum, das 30 Punkte tiefer nichts davon wusste, auf die gute Nachricht; diese Nachfrage hat der Operator vorweggenommen, als er das Angebot unten aufnahm und den Preis bei 46 bis 47 stützte.
+- Das große Volumen um das Hoch zeigt, dass der Operator aussteigt, das Mark-up abgeschlossen ist und sein Angebot die öffentliche Nachfrage überwindet; das sieht nach einem Wendepunkt aus.
+- Volumen ist entscheidend, um Buying und Selling Climaxes zu erkennen.
+- Die plötzliche Aufpeitschung des Preises am 9. August und die abrupte Volumenzunahme wirkten wie eine künstliche Spritze, als werde das am Selling Climax vom 26. Juli aufgenommene Unterstützungsmaterial auf dieser Rally zurück auf den Markt geworfen.
+- Wer auf die Buying-Climax-Anzeige vom 9. August hin die Long-Position sofort schloss, verlor wenig oder nichts, weil die Aktie innerhalb von fünf Wochen wieder dort stand, wo sie am 26. Juli gestartet war.
+- Der Versuch, den letzten Punkt oder halben Punkt an der Spitze des Moves bis zum 13. August mitzunehmen, brachte nichts, obwohl der Preis danach zwei Wochen um das Hoch blieb.
+- Am 13. August zeigten eine verkürzte Aufwärtsstoßweite und ein weiterer ausgeprägter Volumenschub bärisches Verhalten; die Aktie hatte eine besser als normale Korrektur des Rückgangs von 15 auf 10 abgeschlossen, und Tempo und scharfer Winkel vom 6. bis 13. August ergaben eine überkaufte Lage.
+- Am 22. August rallyte der Preis abrupt auf das Hoch vom 13. August bei 13 1/2 zu, und das Volumen nahm plötzlich auf der Spitze dieser Ausbuchtung zu.
+- Danach schrumpfte das Volumen: die Kaufkraft ist erschöpft, und es fehlt der Schwung gegen den Widerstand um 13 1/2.
+- Seit dem 9. August machte der Preis fast keinen Fortschritt, und die folgenden Aufwärtswellen wirken wie Spritzen, um die wenigen Käufer zu füllen, die auf bestellten Ausbuchtungen hereinlaufen.
+- Der schnelle Zweitageslauf am 3. und 4. Juni auf 16 1/8 bei relativ großem Volumen für eine kurze Samstagssitzung wird als Buying Climax gelesen, weil das Volumen auf Basis des Zweistundenumsatzes bei einer vollen Fünfstundensitzung ungefähr doppelt so groß gewesen wäre.
+- Zögern am 10. und erhöhtes Volumen am nächsten Tag, an dem die Aktie durch den Widerstand bei 16 1/8 nicht weiterkommt, zeigen, dass die Erholung vom Tief des 1. Juni auf überlegenes Angebot trifft.
+- Am 26. November kommt eine abrupte Rally mit klimaktischem Volumen auf der Kaufseite, danach eine Woche Reaktion auf abnehmendem Volumen.
+- Das ungewöhnlich hohe Volumen vom 25. April wird nicht als kulminierende Anzeige gelesen, weil die Spanne fast 2 Punkte im Verhältnis zum Volumen steht, Verteilung nach nur 5 1/2 Punkten unwahrscheinlich ist und die Sponsoren in der aktiven Markup-Phase durch den Widerstand waten.
+- Ein dreitägiger Buying Climax ab dem 20. August hält den Anstieg vorübergehend auf; die folgende Reaktion zum 31. August hat promptes Volumenschrumpfen und ebnet sich etwa an den Mai-Hochs zwischen 17 und 18 ein.
+- Sieht man den Lauf vom 9. Juli irrtümlich als Buying Climax, widerlegt ein oder zwei Tage Warten den Eindruck, weil der Preis sofort weiter steigt.
+- Sieht man den Volumenschub vom 15. Juli als Buying Climax, kann der Stop des Kaufs bei 14 auf den Einstand angehoben werden; im Rückblick war es Absorption, und die Reaktion zum 20. war extrem flach.
+- Ein Buying Climax checkt einen Anstieg vorübergehend; die folgende Reaktion muss am Volumen geprüft werden, bevor der Klimax als Ende der Nachfrage gilt.
+- Der Volumenschub vom 9. Juli ist als Buying Climax zu lesen. Abnehmendes Volumen und enge Spanne über die nächsten fünf Sitzungen zeigen nachlassende Nachfrage am Top der Rally und kündigen eine Reaktion an.
+- Eine scharfe Rise auf steigendem Volumen kann auf den ersten Blick ein weiterer Buying Climax sein. Dagegen spricht eine deutlich weitere Preisspanne als bei früheren Aufwärtsstößen, also Fortschritt im Verhältnis zum Volumen; dann wird auf weiteren Anstieg gesehen, und ein Rückfall zum Startpunkt wäre der Ausstieg.
+- Verdreifacht sich das Volumen und verkürzt sich die Spanne an der Barriere 16 bei Schluss am Hoch, muss der Anstieg ohne Verzug weiterlaufen, sonst bedeutet das Spitzenvolumen eine gipfelnde Strohfeuer-Rally.
+- Ein deutlicher Volumenzuwachs am letzten von vier steigenden Tagen, an dem der Kurs 35 1/2 erreicht, legt einen Buying Climax nahe.
+- Die nächste Sitzung bestätigt das: nach einem bruchteilig höheren Hoch von 35 5/8 reagiert der Kurs, löscht den gesamten Gewinn des Vortags und schließt nahe dem Tief. Daraus folgt, dass eine Reaktion fällig ist.
+- Die Aktie wird deshalb vorläufig, nicht positiv, in Position 3 gesetzt, weil noch zu wenig Beleg da ist, wie weit sie reagieren könnte.
+- Eine normale Reaktion wäre etwa auf 32, den halben Weg zurück auf 30. Die Ein-Punkt-Figure-Chart bei C-D zeigt eine Linie von zwei 34ern und bestätigt das.
+- Für eine definitive Position 3 sollen Gründe für einen Rücksetzer von vorzugsweise 4 Punkten vorliegen, weil das ungefähr 10 Prozent Kursschwund erfüllt.
+- Vier stetige Aufwärtstage und ein deutlicher Volumenzuwachs am letzten Tag legen einen Buying Climax nahe.
+- Die Folgesitzung macht nur ein bruchteilig höheres Hoch bei 35 5/8, löscht dann den gesamten Gewinn des Vortags aus und schließt nahe dem Tief; der Titel ist eine Reaktion fällig.
+- Eine ungewöhnlich große Zunahme der Aktivität auf einer Aufwärtswelle kann den Höhepunkt dieser Bewegung anzeigen statt ihrer Fortsetzung. Dasselbe gilt für eine ungewöhnlich große Volumenzunahme.
+- Am 29. August erreicht die Aktivität klimaktische Stärke, während die klügeren Bullen und die gewitzten Bären alles abgeben, was die Käufer auf dem neuen Hoch bei 421 noch nehmen.
+- In Periode 3 bleiben Volumen und Aktivität sehr hoch, und die Führer verlieren sofort den ganzen Gewinn der ersten Ausbeulung. Das markiert den Höhepunkt dieses Anstiegs und den Wechsel des mittleren Trends von bullisch zu bärisch.
+- Publikum und Boardrooms hatten den Bruch als Sieg gelesen und waren eingesprungen; damit war die restliche Kaufkraft erschöpft.
 
 ## Funktionsweise
 
@@ -57,6 +93,7 @@ aktualisiert: 2026-12-13
 - Die Zone kann ein Buying Climax, ein Selling Climax oder nur eine Pause in einem längeren Trend sein. In jedem Fall bereitet der Markt den Wegbruch vor.
 - Wer einen Buying Climax oder Selling Climax sieht, weiß, dass ein neuer Trend beginnt, und ist am Start, nicht am Ende.
 - Das Volumen nach dem zugehörigen Bruch liefert zusätzliche Hinweise, wie weit dieser neue Trend reichen kann.
+- Das Volumen des Vertical Charts zeigt die Buying Climaxes und damit, wann zu verkaufen und zu schließen ist.
 
 ## Voraussetzungen
 
@@ -70,6 +107,8 @@ aktualisiert: 2026-12-13
 - Ultra-hohes Volumen zusammen mit dieser Preisaktion zeigt, dass ein bullischer Trend bevorsteht.
 - Hohes Volumen macht den Kauf der Insider sichtbar, so wie hohes Volumen im Selling Climax ihren Verkauf sichtbar macht.
 - Ein späterer Bruch über diese Widerstanddecke braucht gutes steigendes Volumen. Bei einem normalen Bruch genügt überdurchschnittliches, bei einer Aufwärtslücke deutlich überdurchschnittliches oder ultrahohes Volumen.
+- Eine normale Reaktion von diesem Hoch würde etwa bis 32 reichen, auf halbem Weg zurück nach 30.
+- Eine feste bärische Positionsbewertung verlangt die Aussicht auf einen Rücksetzer von vorzugsweise 4 Punkten, weil erst das ungefähr 10 Prozent Kursschwund erfüllt. Eine normale Reaktion läge nur etwa auf halbem Weg, im Beispiel bei 32.
 
 ## Risiken und Grenzen
 
@@ -79,6 +118,16 @@ aktualisiert: 2026-12-13
 - Das Beispiel ist der Wochenchart AUD/USD über etwa achtzehn Monate. Das Paar toppte und rollte in einen Preiswasserfall mit steigendem Verkaufsvolumen.
 - Nach der Phase entstand ein gleichmäßiger Aufwärtstrend über mehr als neun Monate, der mit einer Selling Climax den Dampf verlor.
 - Im AUD/USD-Wochenchart endete die anschließende gleichmäßige Aufwärtsbewegung nach über neun Monaten mit einer Selling Climax.
+- Der 9. Januar ist ein typischer Buying Climax. Das Hoch von 156 1/2 kommt bei abrupt gestiegenem Volumen, der Preis läuft auf ein neues Hoch und schließt nahe dem Tagestief und unter dem Schluss der vorigen Sitzung, nachdem die Schlüsse vom 6. bis zum 10. in etwa einem Punkt lagen und der Vorstoß von 150 auf 155 harte Arbeit war.
+- Am 23. Januar warnt ein Volumenschub nach vier Tagen fast senkrechten Anstiegs vor einem Buying Climax. Schon wegen des vorherigen Hochs vom 9. Januar ist Zögern oder eine Reaktion zu erwarten.
+- Der Versuch am 17. Februar, den Durchschnitt auf ein neues Hoch zu treiben, scheitert. Der Schluss liegt fast am Tief, das Volumen steigt spürbar über die drei vorherigen Sitzungen, und das sieht zunächst nach einem Buying Climax aus, der dem Ende des Anstiegs vorausgeht.
+- Der Abwärtstrend von 35 beginnt mit einem klaren Buying Climax am 17. Februar; danach werden Rallys wiederholt um 33 gestoppt.
+- Am 26. Mai entsteht ein Buying Climax. Bis zum 6. Juni ist das Volumen auf einer flachen Rezession auf sehr kleine Beträge geschrumpft, weiter bullisch, und der Durchschnitt steht im toten Punkt, dem Hinge bei 30-31.
+- Ein dreitägiger Buying Climax ab dem 20. August unterbricht den Anstieg; die Reaktion bis zum 31. August läuft mit promptem Volumenschwund und flacht bei den Mai-Hochs zwischen 17 und 18 ab.
+- Ausbeulungen zum Niveau 16-17 gipfeln wiederholt in abnormalen Volumenschüben, am 15. April, 27. Mai, 9. Juni und 9. Juli.
+- Die Aktion vom 30. Oktober ist ein Buying Climax. Der folgende Rücksetzer auf 15 kann eine normale Reaktion sein, ist aber zu viel, um die Erwartung eines sofortigen Markups wach zu halten.
+- Der Volumenschub am 10. November sieht wegen des tiefen Schlusses wie ein Buying Climax aus; danach sackt der Kurs auf 14 1/4, und an den letzten beiden Tagen verengt sich die Spanne auf Bruchteile, während das Volumen entscheidend schrumpft.
+- Die Schübe vom 7. und 22. Oktober können sich als kleinere Buying Climaxes erweisen; die nächsten ein oder zwei Tage geben die Antwort.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -87,6 +136,17 @@ aktualisiert: 2026-12-13
 - Rennie Yang: Stark einseitige Breitentage, an denen die Advancer die Decliner an der NYSE um mehr als 3:1 übertreffen, können Buying Climaxes markieren, in denen die Kaufkraft erschöpft ist und der Markt kurzfristig tiefer handelt.
 - Bleibt der Markt in den Tagen nach einer solchen einseitigen positiven Breadth-Session auf festem Boden und schließt der S&P drei Tage später über dem Schluss von vor drei Tagen, erwartet er statt der Erschöpfung, dass der S&P über die nächsten zwei Wochen weiter steigt.
 - In den letzten 30 solchen Beispielen war der S&P zehn Handelstage später in 25 Fällen höher, 83 Prozent, gegenüber 57 Prozent Anytime-Odds für einen höheren Schluss nach zehn Handelstagen.
+- In diesem Kurs ist ein Buying Climax die Umkehrung eines Selling Climax: Nachfrage schlechter Qualität wird prompt von Angebot guter Qualität überwältigt.
+- Die Bullen, die Widerstand gegen den Anstieg spüren, brechen die Pattstellung, indem sie die Preise hochbieten, um Käufer anzulocken, die vorher zu zaghaft waren und nun fürchten, der Markt laufe ihnen davon, weil er ein neues Hoch macht.
+- Der geschlossene Ansturm der Publikums-Nachfrage gibt den größeren und klügeren Operatoren die Gelegenheit, einen Teil ihrer Linien auf einer breiten und aktiven Kaufwelle abzugeben, die zu diesem Zweck zurechtgemacht ist.
+- Ein Buying Climax kann dem Ende des Anstiegs vorausgehen. Der erste Anschein entsteht, wenn ein Versuch zu einem neuen Hoch scheitert, der Schluss fast am Tief liegt und das Volumen spürbar über den vorigen Sessions liegt.
+- Ein wahrscheinlicher Buying Climax liegt vor, wenn das Volumen an der Spitze eines steilen Anstiegs im Vergleich zu den Vorwochen Verkauf großer Interessen anzeigt.
+- Ein kleinerer Buying Climax wird bestätigt, wenn der Gewinn dieses Tages über die nächsten zwei Sessions prompt verloren geht.
+- Drei Sessions im Tempo von 5.000.000 Aktien bedeuten, dass der Anstieg eine wachsende Publikumsfolge anzieht. Diese Nachfrage schlechter Qualität erleichtert das Abladen durch große Interessen. Besonders verdächtig ist das Scheitern, einen schnellen Upthrust auf ein neues Hoch bei so schwerem Umsatz zu halten, was für Distribution charakteristisch ist.
+- Großes Angebot, das an der Spitze die erregte Publikums-Nachfrage überwindet, die wie üblich oben auf dem Anstieg hereinkommt, ist deutlich bärisch. Danach werden die Long-Tradingpositionen geschlossen.
+- In diesem Text ist der Buying Climax die Aufpeitschung vom 9. August mit abrupter Volumenzunahme auf der Rally, auf der zuvor aufgenommenes Material zurück auf den Markt geworfen wird, und ein Grund, die Long-Position zu schließen.
+- In diesem Text ist der Buying Climax ein Aufwärtsstoß mit klimaktischem oder für die Sitzungsdauer ungewöhnlich großem Volumen, wie am 26. November, am kurzen Samstag auf 16 1/8 und als dreitägiger Schub ab dem 20. August, nicht der Kauf der Insider am Boden eines Bärenmarkts.
+- In diesem Kurs von 1931/1937 wird der Buying Climax am Volumenhöhepunkt eines Anstiegs gelesen und als Anlass einer Reaktion, nachdem der Folgetag den Gewinn auslöscht und nahe dem Tief schließt.
 
 ## Eigene Erkenntnisse
 

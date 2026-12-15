@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Higher Low
@@ -46,6 +46,23 @@ aktualisiert: 2026-12-14
 - Im Aufwärtstrend bilden die Reaktionstiefs immer höhere Böden. Zusammen mit den höheren Hochs ist das das wichtigste Trendkennzeichen.
 - Wer auf einen höheren Reaktionstief-Rücksetzer wartet, trifft vier Gruppen: Longs, die aufstocken, Shorts, die glatt werden wollen, Nicht-Käufer und zu früh Verkaufte.
 - Ein tiefer Rücksetzer unter die Reihe höherer Tiefs kann der Beginn einer Umkehr sein und nicht der nächste Kaufpunkt.
+- Die vorläufige Annahme eines Aufwärtstrends braucht die Bestätigung durch höhere Unterstützung auf der nächsten Reaktion.
+- Kommt die Kaufunterstützung um 135 1/2 oder auf einem höheren Niveau als dem Wendepunkt vom 17. Dezember herein, beginnt die Nachfrage das Angebot zu überwinden.
+- Ein Bruch durch 135 1/2 wäre der Beleg, dass die Liquidation nicht abgeschlossen war und die Unterstützung vom 17. Dezember zurückgezogen ist.
+- Höhere Unterstützung am 17. Januar und ein Rückgang auf dasselbe Tiefniveau am 19. bei fast ausgetrocknetem Volumen bestätigen, dass die Reaktion nahezu vorbei ist.
+- Die Schlüsse vom 15., 16., 17. und 19. Januar zeigen Unterstützung in einer engen Zone, meist um 147 bis 148.
+- Danach folgen vier Tage mit jeweils höheren Hochs, höheren Tiefs und höheren Schlüssen, begleitet von allmählich steigendem Volumen.
+- Vom 5. bis zum 7. Februar werden die Unterstützungspunkte angehoben, während das Volumen sich stetig aufbaut.
+- In den fünf Sitzungen vom 13. bis zum 19. Februar liegen die Unterstützungspunkte alle um 160 bis 162. Das Volumen nimmt auf dem Rückgang nach 160 prompt ab, und das sagt, dass ein weiterer Anstieg kommt.
+- Statt Distribution zu bestätigen, zeigt der Chart höhere Stützpunkte bei 46, dann 47, dann 48, auf dem vertikalen Chart bei 45 5/8, 46 1/4, 47 1/8 und 47 1/4; der Manipulator hat die Preise, zu denen er angebotenes Material aufnimmt, beharrlich angehoben.
+- Eine Rally von 2 Punkten nach einem Rückgang von 3 Punkten liegt über der Hälfte und ist eine weitere bullische Anzeige.
+- Nach einem neuen Hoch von 44, 8 Punkte über dem letzten Tief von 36, wäre eine Reaktion von 4 Punkten vernünftig; kommen nur 2 Punkte, zeigt das weitere Stärke.
+- Vor dem schnellen Lauf auf 50 beträgt die Reaktion nur 1 Punkt und ist die kleinste von allen.
+- Der Markt verweigert den Bruch auf das kritische 72, die Mitte zwischen dem Hoch 80 und der letzten wichtigen Stützung bei 64, steigt auf 77 und dann 78 und widerspricht damit der vorherigen Abwärtsanzeige.
+- Der Durchschnitt bricht das wichtige Juli-Tief bei 73 nicht und bekommt dadurch ein neues Leben.
+- Nach 307 wird er auf 297 zurückgedrängt, aber nicht durch die Stützung bei 296.
+- Oberhalb von 90 lagen die Böden der Swings zusammen mit den Hochs nacheinander höher.
+- Die weniger als normale Reaktion auf 51 nach dem Erreichen von 54 sagte im Voraus weiteren Anstieg; eine kleinere Reaktion als die Hälfte zeigt Stärke.
 
 ## Funktionsweise
 
@@ -65,6 +82,10 @@ aktualisiert: 2026-12-14
 
 - Ein Aufwärtstrend im Tages-Timeframe kann eine Folge von 30-Minuten-Perioden mit Higher High und Higher Low sein.
 - Dieselbe Folge bleibt für den Intermediate-Term-Trader nicht trendend, wenn sie in den mittleren Quadranten des Intermediate-Brackets oder der Trading-Range liegt.
+- Die Vergabe der Position 2 wegen anhaltenden Steigens verlangt auf den aufeinanderfolgenden kleinen Moves höhere Tiefs zusammen mit höheren Hochs, auch wenn vorher keine Vorbereitung erkennbar war.
+- Kauf-Test Nr. 6 sind höhere Unterstützungen, bestimmt aus Vertikal- oder Figure-Chart.
+- Hält der Kurs auf der Reaktion bei abnehmendem Volumen an höheren Unterstützungen und ist er deutlich stärker als der Markt, gilt die kleinere Aufwärtslage wieder.
+- Der passende Verkaufs-Test sind tiefere Unterstützungen, gelesen am Vertikal- oder Figure-Chart.
 
 ## Risiken und Grenzen
 
@@ -75,6 +96,8 @@ aktualisiert: 2026-12-14
 - Auf dem Monatschart von Microsoft zog sich die Preisaktion im Pennant vor dem endgültigen Bruch zusammen, mit höheren Tiefs und tieferen Hochs.
 - Die Reaktionstiefs von Union Pacific, mit roten horizontalen Linien markiert, bildeten nach dem Ausbruch immer höhere Böden.
 - Bei Union Pacific bildeten die Reaktionstiefs, rot markiert, nach dem Ausbruch immer höhere Böden. Kurze Dips an den 22-Tage-EMA waren die Kaufstellen.
+- Um J schieben sich die Tiefs bei ziemlich konstantem Volumen nach oben, nachdem der Titel zwischen G und J neun Tage seitlich am Boden gelegen hat.
+- Bei Allied Chemical wurde die Unterstützung nach den Niveaus 50 bis 47 angehoben; 48 blieb vorherrschend bis zum letzten Shake-out nach der Rally auf 55. Das letzte Tief bei 44 entstand durch den Handel ex Dividende.
 
 ## Unterschiedliche Quellenpositionen
 

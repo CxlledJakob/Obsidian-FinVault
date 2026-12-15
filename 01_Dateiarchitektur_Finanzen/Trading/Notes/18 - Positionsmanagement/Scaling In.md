@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Scaling In
@@ -65,6 +65,9 @@ aktualisiert: 2026-12-14
 - Diese Führung ist für die Performance vieler Trader ebenso wichtig wie die Qualität der ersten Ideen.
 - Jedes zugekaufte Stück braucht eine eigene Bewertung von Chance und Risiko.
 - Zugekauft wird nach normalen Rücksetzern auf günstigen Niveaus. Bei Longs im Aufwärtstrend liegen diese Rücksetzer auf sukzessive höheren Preisen.
+- Der Operator sammelt zuerst, was er im Markt bekommen kann, indem er Kauforders auf einer Skala legt, im Beispiel von 33 hinunter auf 30.
+- Danach drückt er den Preis durch große Angebote auf etwa 30. Dabei kann er 10.000 Stück verkaufen und 20.000 kaufen und ist am unteren Ende der Akkumulationsspanne mit 10.000 Stück long.
+- Die Aktie niedrig und gedrückt zu halten entmutigt andere Käufer, lockt mehr Leerverkauf und kann durch bärische Berichte verstärkt werden. All das hilft ihm, auf der Skala weiter zu kaufen, bis die Linie vollständig ist.
 
 ## Voraussetzungen
 

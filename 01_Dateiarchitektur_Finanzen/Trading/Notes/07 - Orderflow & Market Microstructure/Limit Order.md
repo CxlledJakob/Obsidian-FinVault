@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Limit Order
@@ -64,6 +64,13 @@ aktualisiert: 2026-12-14
 - Käufe zum Markt sind zu meiden, auch wenn der Trade verlockend ist; verpasst man einen Trade wegen einer Limit Order, bleiben Tausende Aktien und Dutzende Futures-Kontrakte als weitere Gelegenheiten.
 - Um Slippage zu senken, in ruhigen Marktphasen mit Limit Orders zu festgelegten Preisen long oder short gehen.
 - Limit Orders fast ausschließlich verwenden, außer beim Setzen von Stops, damit man nicht die Profis füttert, die von der Füllung von Market Orders leben.
+- In fast allen Fällen werden Orders zum Markt gelegt, die Stop-Orders ausgenommen. Limitierte Orders sind in der Regel unratsam, aber nicht in jedem Fall.
+- Wird eine vorbereitete Aktie bei 85 1/2 plötzlich sehr lebhaft, ist eine Order zu 85 1/2 oder zu irgendeinem anderen begrenzten Preis ein Fehler. Unter 85 3/4 oder 86 ist sie möglicherweise nicht zu haben. Wer einen Bruchteil sparen will, kann die ganze Bewegung verpassen.
+- Wer auf einer Rally verkaufen oder auf einem Rückgang kaufen will und wessen Chart sagt, dass der Trade nur ungefähr bei der eigenen Zahl gemacht werden soll, darf limitieren. Steigt eine Aktie nach der Vorbereitung von 86 auf 90 und sollte sie vor dem Weiterlauf um ein oder zwei Punkte reagieren, kann eine limitierte Kauforder bei 88 1/4 liegen, knapp über der vollen Zahl.
+- Orders für die Ausführung am nächsten Tag oder für Zeiten, in denen Tape und Charts tagsüber nicht beobachtet werden können, dürfen in bestimmten Fällen limitiert werden.
+- Steht eine Aktie am Abend bärisch oder am Rand eines scharfen Rückgangs, wird sie bei der Eröffnung zum Markt leerverkauft. In solchen Fällen wird nicht limitiert.
+- Besser heißt beim Kauf einen niedrigeren Preis als den genannten und beim Verkauf einen höheren Preis, wenn er möglich ist.
+- Die Zusatzlots einer Pyramide werden auf Stop gelegt, damit sie ausgeführt werden, sobald der Kurs den vorgesehenen Preis berührt.
 
 ## Risiken und Grenzen
 

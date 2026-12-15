@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Handelsvolumen
@@ -232,6 +232,95 @@ aktualisiert: 2026-12-14
 - Eine 5-Tage-EMA des Volumens: steigend bestätigt sie den Preistrend, fallend zeigt sie Schwäche. Volumenbasierte Indikatoren wie On-Balance Volume, Accumulation/Distribution und Force Index zeitieren genauer als die Volumenbalken.
 - Der Force Index ist das Volumen des Tages mal der Differenz aus heutigem und gestrigem Schluss. Rallyes und Rückgänge auf hohem Volumen haben mehr Trägheit und laufen eher weiter. Niedriges Volumen zeigt einen dünnen Nachschub an Verlierern, und der Trend geht wahrscheinlich zu Ende.
 - Preise spiegeln, was die Teilnehmer denken; Volumen spiegelt die Stärke ihrer Gefühle. Bestätigt das Volumen die Preisänderung nicht, flacht der Force Index ab und warnt vor der Umkehr. Dasselbe gilt, wenn hohes Volumen nur eine kleine Preisbewegung erzeugt.
+- Die Menge, die in jeder folgenden Transaktion den Besitzer wechselt, misst die Kraft der Kauf- und der Verkaufsmacht.
+- Aus dieser Menge lässt sich der Zweck lesen: kaufen ohne den Preis zu heben, den Preis hochzutreiben, ihn herunterzumarkieren oder fremdes Kaufen oder Verkaufen zu entmutigen.
+- Die Preisbewegung allein kann Angebot und Nachfrage manchmal beurteilen. Das Volumen der Umsätze ist dazu ein zusätzlicher und lebenswichtiger Faktor.
+- Die wenigen Tatsachen vom Tape oder Chart sind die Preisbewegung, das Volumen als Intensität des Handels, die Beziehung zwischen Preisbewegung und Volumen und die Zeit, die alle Bewegungen für ihren Verlauf brauchen.
+- Im Vertical Chart wird das Tagesvolumen als senkrechte Linie von unten nach oben eingetragen, mit einer Skala an der Seite.
+- Am Samstag darf über dem Volumen der Buchstabe S stehen, damit das Volumen der zweistündigen Sitzung vom Volumen eines vollen Handelstages unterschieden wird.
+- Je wichtiger die Operationen, desto leichter entdeckt man sie am Volumen, an der Aktivität und am Verhalten auf dem Tape, zusammen mit der Preisbewegung.
+- Das Volumen zeigt die Intensität des Handels und die Qualität von Kauf und Verkauf und hilft wesentlich beim Beurteilen von Angebot und Nachfrage.
+- Der Zeitfaktor schätzt die Geschwindigkeit von Anstieg und Rückgang, also ob Kauf oder Verkauf dringend oder gemächlich ist.
+- Aus Volumen und Preisbewegung bestimmt man die Richtung kommender Bewegungen, den Zeitpunkt für Kauf oder Verkauf, long oder short, das Sprungbrett und die Kulmination einer Bewegung.
+- Auf Figure Charts wird das Umsatzvolumen nicht eingetragen.
+- Schrumpfendes Volumen bedeutet unter bestimmten Bedingungen an der Spitze nachlassende Nachfrage und am Boden eines Rückgangs nachlassenden Druck. Das zeigt der Vertical Chart, nicht der Figure Chart.
+- Außergewöhnlich großes Volumen zeigt die Vollendung einer Bewegung an.
+- Das mit S markierte Samstagsvolumen wird vom Volumen der fünfstündigen Sitzungen unterschieden.
+- Tageszeitung und Daily Stock Chart Reports zeigen Höchst-, Tiefst- und Schlusskurs und das Volumen. Daraus wird der Vertical Chart gemacht.
+- Im Tabellenbeispiel baut sich das Tagesvolumen auf, während der Preis ab dem 29. Januar steigt, und schrumpft prompt auf der Reaktion vom 6. bis zum 8. Februar.
+- Wer die Zeitung oder die Tagesberichte Zeile für Zeile liest und nur die bedeutsamen Änderungen von Preis und Volumen notiert, sieht die Aktion der Aktie fast so klar wie auf dem Chart, der aus derselben Tabelle gezeichnet ist.
+- Das Volumen im Vertical Chart zeigt die Intensität des Handels, den zu- oder abnehmenden Druck von Angebot und Nachfrage und die Buying und Selling Climaxes. Daraus folgt, wann zu kaufen, wann zu verkaufen und wann zu schließen ist.
+- Ein anormaler Anstieg des Volumens ist eines der kennzeichnenden Symptome eines Selling Climax, weil Angebot und Nachfrage dabei beide scharf zunehmen müssen.
+- Das anormale Volumen kann einen Tag oder mehrere Tage anhalten, es kann dem extremen Tief um einen oder mehrere Tage vorausgehen, der Climax kann an einem Tag fertig sein oder sich über ein paar Tage ziehen, und das Volumen kann am Tag des Tiefs oder einige Tage vor dem endgültigen Tief ungewöhnliche Ausmaße erreichen.
+- Im Beispiel steigt das Volumen von etwa 2.000.000 am 8. Dezember auf 5.000.000 am Tag des Tiefs. Ein großer Teil dieses Volumens fällt auf das extreme Tief und auf die Rally von den Tiefs.
+- Niedrigeres Volumen auf der Reaktion, verglichen mit dem Volumen des vorigen Rückgangs, bestätigt nachlassenden Verkaufsdruck.
+- Fast völliges Austrocknen des Volumens auf einem Rückgang auf dasselbe Tiefniveau, im Beispiel am 19. Januar, bestätigt zusammen mit höherer Unterstützung am 17., dass die Reaktion nahezu vorbei ist.
+- Beim Gruppenchart werden die Volumen nur addiert. Sie werden nicht geteilt und nicht gemittelt.
+- Am Wave Chart vergleicht man das Volumen der abwechselnden Kauf- und Verkaufswellen mit Aktivität und Zeit, um Qualität und Dringlichkeit von Angebot und Nachfrage zu lesen.
+- Vom 9. auf den 10. Februar steigt das Volumen auf 4.000.000 Aktien und mehr, gegen 1.000.000 oder 2.000.000 am Tag in den dreizehn Tagen davor.
+- Wochencharts mit Volumen und Monatscharts ohne Volumen darf man nicht allein ohne Tagescharts benutzen. Sie sind für genaues Timing nicht empfindlich genug, und in der Verdichtung geht zu viel Detail von Preis und Volumen verloren.
+- Der begleitende Chart des New York Times Average trägt das Gesamtvolumen aller an dem Tag gehandelten Aktien als senkrechte Linien vom unteren Rand, und diese Volumen sind zusammen mit der Preisbewegung zu lesen.
+- Viele Transaktionen, große Aktivität und Handel in einer großen Zahl von Aktien sind das, was ein breiter Markt genannt wird. Große Aktivität und Breite veranlassen große Operatoren auf dem Floor und außerhalb, in großen Mengen zu handeln, und ermöglichen das Abladen einer großen Linie.
+- Der Anschein schwerer Liquidation beim Aufbau einer Linie wird erzeugt, indem Verkaufsorders über eine große Zahl von Brokern geschickt werden.
+- Am hergestellten Hoch der Kampagne laufen große Aktivität und ein großes Handelsvolumen.
+- Vergleichende Schwäche bleibt auch bei dünnem Markt und kleinem Tagesumsatz lesbar. Das Volumen kann meist unter 500 Aktien am Tag liegen und 1.000 nur an wenigen Tagen in sechs Monaten erreichen oder kreuzen.
+- Für den Tape- und Chartleser ist gleichgültig, ob das Volumen aus echten Käufen und Verkäufen des Publikums oder aus künstlichen Käufen und Verkäufen großer Operatoren stammt.
+- Sehr wenige Verkäufe auf dem Dip zur 30er-Linie und leichteres Volumen als bei jeder vorherigen Reaktion auf 30 zeigen, dass zwischen 32 und 30 kaum noch Material übrig ist.
+- Ein Dip auf 32 bei sehr kleinem Volumen und das schnelle Zurückschnappen auf ein neues Hoch von 34 zeigen, dass unter 33 wenig oder keine Aktie zu haben ist und der Operator seine Kauflimits angehoben hat.
+- Nimmt das Volumen auf der Erholung vom toten Punkt bei 30 zu, ist das die letzte Bestätigung der bullischen Position.
+- Vier Tage schweres Volumen um 60 ohne Preisvorschub, danach eine schnelle Reaktion auf 56, dann Verengung der Tagesbewegung und schrumpfendes Volumen, während die Aktie zur Ruhe kommt.
+- Ein Volumenschub auf 61 7/8 fängt die Stops; bleibt das Volumen auf der Reaktion nach 58 deutlich höher als auf früheren Reaktionen, ist das klar bärisch.
+- Schrumpfendes Volumen an der Spitze einer Rally nach einem Volumenpeak, bei verengter Spanne und Zögern, ist bärisch.
+- Sehr schweres Volumen auf dem schnelleren Dip nach 58 zeigt, dass der Operator die restlichen Aktien an die Käufer auf den Reaktionen abgibt.
+- Kleines Volumen am Boden eines beträchtlichen Rückgangs oder einer Reaktion zeigt gewöhnlich fehlenden Druck und ein Austrocknen des Verkaufs.
+- Kleines Volumen an der Spitze eines Anstiegs, einer Rally oder einer kleinen Erholung ist häufig bärisch: die Nachfrage ist gefüllt oder ausgetrocknet.
+- Ausnahme: kleines Volumen und Einengung nach einem Anstieg kann Ruhe und Verdauen vorheriger Gewinne sein, vor einem weiteren Anstieg, statt einer Reaktion.
+- Baut sich das Volumen auf einem Anstieg ziemlich stetig auf, ist ein weiterer Anstieg zu erwarten; im Rückgang kündigt zunehmendes Volumen oder das Ausbleiben eines deutlichen Rückgangs gewöhnlich tiefere Preise an.
+- Eine ungewöhnliche, plötzliche Volumenzunahme zeigt allgemein die Kulmination oder die nahende Kulmination einer Bewegung.
+- Bärenmärkte enden allgemein in engen Preisbewegungen bei niedrigem Volumen und lustlosem Handel; Bullenmärkte enden in relativ weiten Preisschwüngen bei hohem Volumen und mehr oder weniger fieberhafter Aktivität.
+- Wichtig ist der Wechsel von Flaute zu Aktivität oder umgekehrt, unabhängig vom absoluten Volumen, und die Art des Wechsels; er mahnt, weitere Anzeichen abzuwarten, die die Richtung bestätigen oder verneinen.
+- Stumpfe Perioden entsprechen allgemein dem Ende eines Kapitels in einem Buch; ein neues Kapitel beginnt früher oder später.
+- Zu- oder Abnahme des Volumens, allmählich oder plötzlich, hilft Wendepunkte zu erkennen, den Trend zu bestimmen, einen Trade zu öffnen oder zu schließen, Stops zu ändern und zu sehen, wann ein Move kulminiert oder kurz davor steht.
+- Feste Regeln für steigendes oder fallendes Volumen sind nicht brauchbar, weil zu viele Ausnahmen sie eher täuschend als verlässlich machen.
+- Was für den Gesamtmarkt gilt, gilt im Allgemeinen für einzelne Aktien und Gruppen; einzelne Titel zeigen oft eigene Gewohnheiten und können lange mehr oder weniger unabhängig vom Markt laufen.
+- Manche Aktien toppen bei schwerem, andere bei relativ leichtem Volumen; manche bilden Böden bei schwerem, andere bei leichtem Volumen.
+- Volumen kann die Preisbewegung bestätigen, abwandeln oder ihr widersprechen und ist entscheidend für Climaxes, die Qualität von Angebot und Nachfrage an alten Niveaus und Trendlinien, Shake-outs, Terminal Thrusts, überkaufte und überverkaufte Lagen, Akkumulations- und Distributionszonen, neutrale Ranges und das Verhalten an kleinen und großen Zielen.
+- Aus Preis und Volumen zusammen ergibt sich, wann ein Move beginnt und wann er kulminiert.
+- Vertikalcharts zeichnen Volumen und Preis auf und sind nötig, um zu bestimmen, wohin Markt, Gruppe oder einzelne Aktie gehen; sie sind wirksamer als Figure Charts für Stärke- und Schwächevergleich und für Trendlinien.
+- Vertikalcharts sind am besten, um die Wendepunkte kleiner Moves vorauszusehen, der Schwünge von 3 bis 5 oder etwa 8 Punkten, und um sehr niedrig bewertete Aktien zu lesen.
+- Figure Charts zeichnen nur die Preisbewegung auf, messen die wahrscheinliche Kraft von Akkumulation und Distribution und die Ziele, taugen aber außer in sehr geübten Händen nicht gut zur Trendbestimmung und lassen in ausgedehnten Stauzonen ohne Volumen im Zweifel.
+- Zunehmendes Volumen, als der Preis am 27. August zu reagieren beginnt, bestätigt die bärische Überzeugung; der Bruch der September-Tiefs bleibt trotz weiter niedrigen Volumens bärisch, weil die Nachfrage schlecht ist und nicht, weil Liquidation drückt.
+- Ein schneller Upthrust am 5. September auf sehr kleinem Volumen, sofort von einem Downthrust aufgehoben, betont die Schwäche.
+- Auf dem Weg von 13 1/2 abwärts ist der Umsatz stetig leicht; am 17. September gibt es nur eine relativ leichte Zunahme, nichts, was den Move als Klimax ausweist, und die Juli-Tiefs sind deshalb wenig gefährdet.
+- Auf der Rally zu 12 vom 19. bis 22. September schrumpft das Volumen, und der Preis flacht über die nächsten fünf Sitzungen ab.
+- Am 1. Oktober ist das Volumen auf der Reaktion deutlich größer als in irgendeiner einzelnen Sitzung seit mehr als drei Wochen.
+- Ab etwa dem 1. Oktober baut sich das Volumen auf Rückgängen auf; am 5. November liegen vier Tage enge Spanne auf niedrigem Volumen um 10.
+- Am 14. November bleibt das Volumen auf dem leichten Abwärtslauf vergleichsweise hoch, eine bärische Anzeige; am 26. November kommt klimaktisches Volumen auf der Kaufseite, danach eine Woche abnehmenden Volumens.
+- In den letzten drei Wochen vor dem 5. Dezember neigt das Volumen dazu, sich aufzubauen und etwas größer zu laufen als im August, September und Oktober.
+- Am 6. und 7. Dezember ist das Volumen klimaktisch, und der Preisgewinn steht nicht im Verhältnis dazu; in den folgenden Wochen kommt Volumen nur stoßweise und stets auf den Spitzen der Rallys.
+- Am 18. Februar begleitet Spitzenvolumen eine abrupte Rally; der Rücklauf in die Spanne 10–11 nach dem 26. Februar läuft auf allmählich schwindendem Volumen.
+- Am 13. März zeigt sich ein kleiner Selling Climax; vom 13. bis 15. März liegt relativ großes Volumen in einer Halbpunkt-Spanne, und am 15. schließt der Preis am Hoch auf relativ großem Volumen.
+- Leichtes Volumen vom 18. bis 23. März bedeutet knappes Angebot und ist in diesem Stadium normal; am 28. März baut sich das zuvor sprunghafte Volumen stetiger auf, und auf dem dreitägigen Rücksetzer schrumpft es sofort auf sehr kleine Ausmaße.
+- In der Woche zum 20. April fällt das Volumen auf der flachen Rezession sofort ab; das ungewöhnlich hohe Volumen vom 25. April kommt mit fast 2 Punkten Spanne und wird als Aufnahme der Angebote gelesen, nicht als Klimax.
+- Danach läuft das Volumen viel höher als in der Akkumulation, weil das Publikum geweckt ist.
+- Am 16. Mai mahnt Spitzenvolumen zur Wachsamkeit; am 17. Mai bleibt das Volumen hoch bei unter 1 Punkt Gewinn, und eine zweitägige Reaktion mit deutlichem Volumenschrumpfen kündigt eine weitere Rally an.
+- Danach reicht das Volumen nicht mehr an den früheren Maßstab heran, während sechs Tage um 17–18 auf relativ großem Volumen ohne Fortschritt verlaufen.
+- Am 28. Mai ist das Volumen auf der Reaktion extrem schwer; am 31. Mai und 1. Juni nimmt es scharf ab.
+- Der Samstagsumsatz von zwei Stunden wäre auf eine volle Fünfstundensitzung umgerechnet ungefähr doppelt so groß; der Volumenschub am 20. Juni mit hohem Schluss nach einem neuen Tief kennzeichnet den Klimax der Reaktion.
+- Am 27. Juni wird ein weiterer Abwärtsstoß mit klimaktischem Volumen sofort gestoppt; am 28. und 29. Juni und am 1. Juli verengen sich die Spanne und das Volumen extrem.
+- Allmählich sich ausweitendes Volumen danach zeigt wiedererwachtes Interesse; der dreitägige Buying Climax ab dem 20. August wird von einer Reaktion begleitet, deren Volumen prompt schrumpft.
+- Volumenstudien werden zusammen mit den Phänomenen der Preisbewegung gelesen; die Art zu schließen ist dieselbe wie beim Trendchart eines Gesamtmarkt-Durchschnitts.
+- Volumenstudien und vergleichende Stärke und Schwäche helfen zu beurteilen, wann eine Aktie bereit ist zu laufen und wann sie die Vorbereitung auf einen Move abgeschlossen hat.
+- Allmählich sich ausweitendes Volumen zeigt eine Wiederbelebung des Interesses an der Aktie.
+- Der Wechsel von Flaute zu Aktivität ist bedeutsam, auch wenn der tägliche Umsatz unregelmäßig bleibt.
+- Vertikalcharts sind für die Positionen 1 und 3 praktisch unentbehrlich, weil die Volumenanzeigen das beste Mittel sind, die Wendepunkte dieser kleinen Schwünge zu beurteilen.
+- Die Rally am 30. Dezember auf 25 1/2 läuft auf weniger als der Hälfte des täglichen Umsatzes des vorangegangenen Anstiegs.
+- Am 7. Januar steigt das Volumen abrupt, bleibt aber unter dem Standard des Dezember-Anstiegs, während der Preis um die früheren Hochs liegt.
+- Am 16. Januar bringt eine Rally-Anstrengung keinerlei Volumen.
+- Eine deutliche Volumenzunahme am vierten steigenden Tag legt einen Buying Climax nahe.
+- Schrumpfendes Volumen, während der Kurs nach der Reaktion auf 32 zu rallyen versucht, zeigt die weiter schwache technische Lage.
+- Auf dem steilen letzten Abschnitt des Falls von D ist das Volumen eher scharf gestiegen.
+- Nehmen Stärke und Volumen des Marktes zu und droht Verzug höhere Preise, wird sofort zu den Marktpreisen gekauft.
 
 ## Funktionsweise
 
@@ -266,6 +355,19 @@ aktualisiert: 2026-12-14
 - Sind die schwachen Hände herausgeschüttelt und bleibt eine Volumenspitze zurück, ist der Markt bereit umzukehren. Trends können lange bei moderatem Volumen laufen und nach einem Volumenstoß erlöschen.
 - Wer eine verlierende Long-Position verkauft, trifft auf einen Short, der decken und Gewinn mitnehmen will, oder auf einen Schnäppchenjäger, dem die Preise zu tief sind. Der Bodenpicker übernimmt die Position des Ausgespülten: er erwischt den Boden oder wird der nächste Verlierer.
 - Wer einen verlierenden Short deckt, trifft auf einen Anleger, der Long-Gewinne mitnimmt, oder auf einen Top-Picker, der shortet, weil ihm die Preise zu hoch sind.
+- Mattheit kann zum Zweck der Akkumulation herbeigeführt werden; Insider ziehen alle Orders heraus, um zu sehen, was die Aktie tut, wenn man sie sich selbst überlässt.
+- Wollen sie kaufen, nehmen sie das Angebotene ohne zu bieten, nie alles, und lassen immer etwas auf der Angebotsseite, um den Preis gedrückt zu halten; von 500 angebotenen Aktien nehmen sie 200 oder 300.
+- Haben sie einen substantiellen Teil der Linie, können sie bis zu einem Punkt für alles bieten oder bis eine außenstehende Gefolgschaft entsteht; dann ziehen sie die Orders zurück und lassen die Aktie absacken und matt werden, um fehlendes weiteres Interesse vorzutäuschen.
+- Das von der Börse stündlich gemeldete Aktienvolumen zeigt nicht das Volumen jeder einzelnen Kauf- und Verkaufswelle, weil der Markt innerhalb einer Stunde mehrmals auf und ab schwingen kann.
+- Deshalb wird das ungefähre Gesamtvolumen aller Titel auf jeder Welle eigens festgehalten, gerundet auf tausend Aktien.
+- Preisbewegung, verstrichene Zeit und vergleichende Hebekraft oder Druck werden zuerst beherrscht; erst danach werden Volumen und Intensität der Aktion studiert.
+- Die Aktivität, also die Intensität des Handels, wird an jedem Wendepunkt der Preislinie gleich weit nach oben und nach unten abgetragen. Die Enden dieser Senkrechten werden mit gepunkteten Linien zu kleinen Parallelogrammen verbunden.
+- Im Beispiel endet Periode 1 um 10:25 Uhr bei 385 1/2 mit einem Aktivitätsindex von 5 1/2; Periode 2 endet um 10:35 Uhr bei 382 3/4 mit einem Index von 4.
+- Die Volumenzahlen jeder Welle stehen neben dem Chart, gerundet auf tausend Aktien, und sind das ungefähre Gesamtvolumen aller Titel auf dieser einen Kauf- oder Verkaufswelle.
+- Die Aktivität steht als Index in der Tabelle und als zwei gepunktete Linien über und unter der Preislinie. Auseinanderlaufen heißt zunehmende Aktivität, Zusammenrücken abnehmende, parallele Linien unverändertes Tempo gegen die vorherige Periode.
+- Der Aktivitätsindex misst das Tempo des Orderflusses. Er hat keine Beziehung zur Preisbewegung der Tabelle und nur eine indirekte zu Zeit und Volumen.
+- Die Qualität wird nebenbei, nicht rechnerisch, aus Aktivität, Volumen und Dauer gelesen. Zwei Wellen von je 10 Minuten und 100.000 Aktien, Index 5 gegen Index 3, bedeuten auf der aktiveren Welle kleinere Lose und damit schlechtere Qualität.
+- Lose von 100 Aktien sind Kleintrader und schlechte Qualität, Lose von 1.000 bis 2.000 oder 5.000 Aktien sind wichtige Quellen und gute Qualität. Verglichen wird nur, wenn die Aktion kritisch wird.
 
 ## Voraussetzungen
 
@@ -281,6 +383,8 @@ aktualisiert: 2026-12-14
 - Richard Arms entwickelte Equivolume und veröffentlichte es 1994 in Volume Cycles in the Stock Market. Sein Satz dazu: trüge der Markt eine Armbanduhr, wäre sie in Aktien geteilt, nicht in Stunden.
 - Das Handelsvolumen kann ein Schlüsselindikator der Endphasen einer Blase sein.
 - Als Stimmungsindikator dient der trendbereinigte Umsatz der NYSE, gemeldetes Volumen geteilt durch die durchschnittliche Zahl gelisteter Aktien. Darüber wurde zuvor im Global Strategy Weekly vom 29. November 2001 geschrieben.
+- Selbst ohne fortlaufende Vertikalcharts für alle Titel einer Liste von 200 Aktien setzt der Volumenschub vom 7. Oktober, gelesen aus Zeitungen oder den Daily Reports, auf die Prüfung von Electric Power & Light an; das ist die Anzeige der anfänglichen Aktivität.
+- Auf den Volumenschub vom 7. Oktober wird nicht sofort gehandelt, weil die Bandaktivität wahrscheinlich Börsensaal-Trader angezogen hat und ein sofortiger Kauf das Risiko trägt, Tage oder Wochen festzuhängen und in einen Shake-out zu geraten.
 
 ## Regeln und Kriterien
 
@@ -361,6 +465,34 @@ aktualisiert: 2026-12-14
 - Manche Trader nutzen einen 5-Tage-Durchschnitt des Volumens. Fällt das Volumen unter diesen Durchschnitt, zeigt das geringeres öffentliches Interesse am kleinen Trend und eine wahrscheinliche Umkehr.
 - Übersteigt das Volumen seinen gleitenden Durchschnitt, zeigt das starkes öffentliches Interesse und bestätigt den Preistrend.
 - Durchschnitte eines Indikators werden beim Force Index eingesetzt.
+- Eine plötzliche oder abnorme Volumenzunahme, nachdem eine Preisbewegung schon läuft, zeigt gewöhnlich das Ende oder das nahende Ende dieser Bewegung, aufwärts oder abwärts. Erscheint ungewöhnliches Volumen dagegen beim Bruch durch eine wohldefinierte Trading Range oder Stauzone, zeigt es wahrscheinlicher die Fortsetzung in Bruchrichtung. Die Regel gilt nicht mechanisch und nicht als starre Vorschrift, sondern nur zusammen mit anderen gleichzeitigen technischen Erscheinungen.
+- Fallende Märkte gehen normalerweise mit niedrigerem Volumen einher als steigende, außer bei aktiver Liquidation, weil Bullenbewegungen viel mehr Publikum anziehen als Bärenbewegungen.
+- Der Umsatz einer zweistündigen Samstagssession wird verdoppelt, um ihn mit den vollen fünf Stunden zu vergleichen. Am 21. Februar waren es tatsächlich 2.435.000 Aktien, im Vergleich zur Zunahme vom Vortag relativ groß, also umgerechnet ein Tag von 5.000.000.
+- Prompt schrumpfendes Volumen auf Rücksetzern im Anstieg sagt, dass noch ein weiterer Anstieg kommt. Bleibt das Volumen auf dem Rücksetzer zum ersten Mal hoch, ist das eine ausgeprägte Verhaltensänderung.
+- Volumen auf einer Erholung, das dem Standard des vorigen Anstiegs nicht entspricht, markiert sie als technisch. Eine Rallye auf deutlich verringertem Volumen ist keine Nachfrage, die den Preisen folgen will.
+- Sofortiges Schrumpfen des Volumens auf Rallyes betont die Schwäche. Geringes Volumen beim stetigen Abwärtsdriften ist in den späteren Stadien eines Bärenmarkts bärisch, weil das Publikum Leerverkäufe scheut und das Tagesvolumen kleiner wird.
+- Ein Anstieg des Volumens von unter 1.000.000 auf umgerechnet etwa 5.000.000 nach einem langen Rückgang ohne ernsthafte Unterbrechung warnt, die Stops eng an die temporären Rally-Hochs zu ziehen und nach scharfer Rallye oder Wendepunkt zu suchen.
+- Kleines Volumen auf dem Rückfall vom Hoch einer kurzen Rallye impliziert ein Nachlassen des Verkaufsdrucks.
+- Fällt das Volumen nach bärischem Verhalten unter 1.500.000, sieht das eher nach einem Schwung in ein totes Zentrum vor neuer Schwäche aus als nach nachlassender Kraft des Angebots. Hängt der Schluss an der Kante der Stützlinie und kann der Markt von dort nicht prompt rallyen, liegt mehr Rückgang voraus. Ein Bruch des Tiefs auf steigendem Volumen ist der Anlass, weitere Aktien short zu verkaufen.
+- Ein Schluss innerhalb eines Punkts des Tiefs bei mehr als 3.000.000 Aktien und erneut scharf beschleunigtem Fall warnt, vorsichtig zu werden. Der Chart allein gibt an diesem Tag noch keinen Deckungsgrund. Ein tiefer Schluss legt tiefere Preise in der nächsten Session nahe. Bestätigt der Markt das nicht, ist das eine zusätzliche Warnung eines Wechsels.
+- Eine schwere Zunahme auf 4.500.000 Aktien bei einer Erholung von etwa 11 Punkten, der aggressivsten seit dem langen Fall, betont den Wechsel. Wer das Tape an diesem Tag nicht gesehen hat und auch die übrigen Charts keine Umkehr zeigten, deckt, nachdem er das Tagesergebnis prüfen konnte.
+- Verengt sich der Markt und fällt das Volumen auf 800.000, ist das das Zeichen einer kommenden Reaktion.
+- Ein Rücklauf auf die Stützpunkte bei vergleichsweise leichtem Volumen, ohne Volumenzunahme auf dem Weg nach unten, und danach fallendes Volumen ohne Nettoänderung des Schlusses zeigt keine weitere Liquidation und keine Fortsetzung nach unten.
+- Keine Volumenzunahme auf den Rallyversuchen ist bärisch. Klimaktisches Volumen auf einem kleinen weiteren Upthrust heißt, aus den Longs zu gehen und short zu werden.
+- Bei einem Nachzügler, der um ein Tief seitwärts läuft, während die Gruppe steigt, ist besonders das Volumenverhalten zu studieren und ob nach einiger Zeit in der Spanne die Stützpunkte steigen.
+- Viel lässt sich aus dem Volumen der gekauften und verkauften Aktien im Gesamtmarkt, in Gruppen und in einzelnen Titeln ableiten.
+- Kleines Volumen zeigt, dass Trader und das Publikum die Aktie vernachlässigen.
+- Am Boden eines beträchtlichen Rückgangs, einer Reaktion oder eines kleinen Dips zeigt kleines Volumen gewöhnlich fehlenden Druck und versiegenden Verkauf.
+- An der Spitze eines Anstiegs, einer Rally oder einer kleinen Erholung ist kleines Volumen häufig bärisch, weil die Nachfrage gefüllt ist oder versiegt und das Angebot sie wahrscheinlich überwindet.
+- Kleines Volumen und eine Verengung der Preisbewegung nach einem Anstieg können ausnahmsweise bedeuten, dass die Aktie rastet und bisherige Gewinne verdaut, vor einem weiteren Anstieg.
+- Beim Beurteilen von Volumenanzeigen ist immer die Aktion zu berücksichtigen, die dem betreffenden Abschnitt vorausgeht.
+- Bullische Aktivität: das Volumen nimmt auf Rallys normal zu und auf Reaktionen ab. Bärische Aktivität: das Volumen nimmt auf Reaktionen normal zu und auf Rallys ab.
+- Eine abnorme Volumenausweitung nach der scharfen Verlängerung einer Abwärtsbewegung zeigt den Höhepunkt dieser Bewegung.
+- Das Volumen der zweistündigen Samstagssitzung wird gegenüber der fünfstündigen Sitzung nicht nach starrer Regel verdoppelt. Geplottet wird das tatsächliche Volumen; ein kleines s wird so gesetzt, dass seine Oberkante die Höhe der verdoppelten Linie markiert, oder die untere Hälfte des Balkens ist ausgefüllt und die obere gepunktet.
+- Willkürliches Verdoppeln aller Samstage kann den Eindruck eines toten Zentrums zerstören: im Beispiel bei F war das Volumen auf der Rally sehr leicht, verdoppelt erschiene praktisch kein Gewinn auf relativ hohem Volumen, nur ein Achtel bei engerer Spanne.
+- Dieselbe starre Verdopplung würde zwischen O und P die anhaltende scharfe Volumenschrumpfung auf der Reaktion verwischen, also das Zeichen, dass wenig Material zum Verkauf steht.
+- Im Beispiel war das Volumen der zweistündigen Samstagssitzung fast so groß wie an den beiden vollen Vortagen; relativ hat das Volumen auf der Rally also zugenommen, und das ist bullisch.
+- Ein Aktivitätsindex von 1 oder 2 bedeutet Flaute, 3 bis 4 mäßig aktiven Handel, 6 bis 7 hohe Aktivität. In extrem aktiven Märkten, wenn das Band nachhängt, kann der Index auf 10 oder mehr steigen.
 
 ## Risiken und Grenzen
 
@@ -391,6 +523,29 @@ aktualisiert: 2026-12-14
 - Bei den Undergraduates und bei den Geschäftsführern entstanden Blasen in demselben einfachen Markt. Die Executives trieben den Preis im Hoch auf 570 Prozent des Fundamentalwerts, die Undergraduates auf eine Lücke von 270 Prozent.
 - Bei Chez Pierre ergibt Volumen null, zusammen mit Umsatz 1,2 Millionen, positivem Gewinn und der eingesetzten Kassenquote, einen Spread von 12,94 Prozent.
 - Am SPY-Unterstützungstest ging der NYSE TICK scharf auf minus 500, lag aber deutlich über den vorherigen Tiefs des TICK in dieser Bewegung, und das Volumen nahm ab. Das waren Zeichen, dass der Verkauf austrocknete.
+- Viele Tage 2.000 Aktien am Tag in einer Spanne von 2 Punkten sind nur ein Tradermarkt; ein Bruch der bisherigen Unterstützung bei 3.000 oder 4.000 Aktien am Tag ist eine relativ große Änderung und zeigt Angebot, das die kleinere Nachfrage überwindet.
+- 5 Punkte Aufwärts bei etwa 60.000 Aktien am Tag und eine Zwei-Punkte-Reaktion bei etwa 15.000 zeigen eine Ruhepause mit vergleichsweise wenig Angebot.
+- Liegt das Tagesvolumen um 700.000 bis 500.000 oder weniger, ist der Handel weitgehend professionell; ein Sprung an einem Tag auf 1.000.000 oder 1.250.000 ist wahrscheinlich ein Wendepunkt.
+- Ein stetiger Aufbau von 1.000.000 über 1.500.000 auf etwa 2.000.000 zeigt, dass das Publikum hereinkommt und die Bewegung längere Zeit trägt.
+- Am 16. Juli brach Anaconda die Spanne 14 1/4–15 1/8 bei steigendem Volumen; der Druck hielt ohne Rallykraft bis zum 26. Juli.
+- Am 26. Juli begleitete ungewöhnlich großes Volumen die plötzliche Beschleunigung auf 10 Dollar.
+- Am 28. Juli waren Volumen und Spanne sehr klein; am 30. und 31. Juli war der Dip zum Tief leicht im Volumen.
+- Bis zum 3. August blieb das Volumen konstant sehr klein, und die Rally vom 31. Juli zog keine Zunahme an.
+- Am 6. August nahm das Volumen auf der Rally leicht zu, und an den nächsten zwei Sitzungen war es besser als auf der Rally zum 3. August.
+- Am 9. August kam eine abrupte Volumenzunahme zur Preisaufpeitschung; am 10. und 11. schrumpfte das Volumen prompt bei verengter Spanne.
+- Am 13. August kam ein weiterer ausgeprägter Volumenschub zur verkürzten Stoßweite; vom 14. bis 18. August war das Volumen sehr klein und lief aus.
+- Am 22. August nahm das Volumen plötzlich auf der Spitze der Ausbuchtung zu und schrumpfte danach; bis zum 25. August war das Schrumpfen um das Rallyhoch deutlich, und die Ausweitung auf den Anstiegen seit dem 9. August war nicht stetig.
+- Mehrere Wochen schwingt der Kurs in einer Spanne von zwei Punkten auf im Allgemeinen kleinem Volumen um die alte Unterstützung 14. Gelegentliche Rallys an die Oberkante 16 gehen mit sporadischen Volumenschüben einher, danach verblasst die Nachfrage sofort und die Aktivität fällt in extreme Flaute.
+- Am 18. und 25. Juni neigt das Volumen dazu, sich auf den Dips auszuweiten.
+- Vom 14. bis 24. Juli nimmt das Volumen stetig ab, während der Kurs zurückweicht.
+- Anfang Februar schrumpft das Volumen auf den Dips zurück zum Niveau 22 wiederholt scharf.
+- Am 8. März nimmt das Volumen auf dem Anstieg nach 24 5/8 deutlich zu und steigt am 9. März auf ungewöhnlich große Ausmaße; am 10. März ist es an 26 noch sehr schwer.
+- Der Rückfall am 12. März auf 22 7/8 läuft auf kleinem Volumen.
+- Trocknet das Volumen bei 45 5/8 aus, gilt die Reaktion als beendet.
+- Vom 9. bis 15. Juli baut sich das Volumen konsistent auf, während der Kurs die Unterstützungszone verlässt.
+- Auf dem kurzen, unter normalen Rücksetzer vom Widerstand um 25 am 18. und 19. Juli schrumpft das Volumen prompt, und dasselbe Verhalten hält bis zum 6. August an.
+- Von 10 Uhr bis 13 Uhr bleiben Volumen und Aktivität sehr klein. Die Abwärtswelle bis 13 Uhr setzt 120.000 Aktien in 60 Minuten um gegen 135.000 in 40 Minuten zuvor; die folgende Aufwärtswelle setzt 72.000 in 30 Minuten um.
+- Am 28. August werden am Top 2.120.000 Aktien umgesetzt gegen 3.500.000 am Vortag. Im Juli erreichte der Tagesumsatz auf Anstieg und Distribution 6 bis 9 Millionen.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -483,3 +638,7 @@ aktualisiert: 2026-12-14
 
 - Point of Control
 - Als Studien dazu, dass Handelsvolumen nützliche Information enthält, werden Blume, Easley und O'Hara 1994, Cooper 1999 zu Filterregeln aus Preis und Volumen bei der Überreaktion einzelner Titel, Lee und Swaminathan 2000 zu Preismomentum und Handelsvolumen sowie Stickel und Verecchia 1994 dazu, dass Handelsvolumen Aktienkursänderungen trägt, genannt.
+- Aktiv gesponserte Aktien sind gewohnheitsmäßig aktiv, schwingen bereitwillig mit dem Gesamtmarkt und haben relativ hohen Tagesumsatz, die spekulativen Favoriten; passiv gesponserte schwingen lange in engen Spannen und beteiligen sich träge oder gar nicht.
+- Die aktiv gesponserten üben erheblichen Einfluss auf den Gesamtmarkt aus, weil Trader ihr Verhalten als Hinweis auf den Trend der ganzen Liste beobachten; passive haben diese Führungsqualität nicht.
+- Gelegentlich werden passiv gesponserte Aktien nach oben gewirbelt, damit die Sponsoren einen schnellen Umsatz machen, der die Kosten eines zufriedenstellenden Marktes zwischen den Moves deckt; die Ziele solcher Kampagnen bleiben meist begrenzt.
+- Ein Wechsel der Führungsart kann einen Wechsel der Anlage- oder Spekulationsqualität anzeigen, und das Publikum braucht gewöhnlich lange, um den Wechsel zu bemerken.

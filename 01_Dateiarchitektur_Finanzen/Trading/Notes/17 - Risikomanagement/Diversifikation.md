@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Diversifikation
@@ -704,6 +704,12 @@ aktualisiert: 2026-12-14
 - Die übrigen Viertel verlangten andere Ideen, etwa einen Short in einer Einzelaktie oder einem Sektor nach ungünstigen Nachrichten.
 - Ohne vier wirklich unabhängige, unkorrelierte Ideen blieb Kaufkraft ungenutzt.
 - Eingesetzt wurde das Kapital gleichmäßig über die Setups verteilt, darunter kurzfristige Scalps und längere Zeitebenen sowie Long und Short.
+- Ob kurze oder lange Schwünge gehandelt werden, ist Streuung besser als die Konzentration auf ein oder zwei Werte. Das Kapital wird über drei, fünf, zehn oder vielleicht zwanzig der besten Auswahlen verteilt, je nach verfügbarem Geld.
+- Sind fünf Kandidaten das übliche Maximum, kann bei gutem Urteil einer falsch liegen und ein zweiter enttäuschen. Die Gewinne der anderen drei gleichen das mehr als aus, und mindestens ein brauchbarer Wert ist dabei.
+- Hundert Aktien nur eines Kandidaten statt zwanzig von jedem der fünf können gerade der schlechteste der Auswahl sein.
+- Streuung kann so ins Extrem gehen wie Konzentration. Zu viele offene Positionen verziehen das Urteil durch Sorge oder durch fehlende Zeit, sie sorgfältig zu beobachten.
+- Nicht alle Positionen müssen am selben Tag eröffnet werden. Der Tag des ersten Geschäfts ist nicht unbedingt der richtige für die übrigen. Ist das Limit fünf und sind ein oder zwei eröffnet, wird der Rest des Kapitals nicht in diese ersten Werte gesteckt, sondern zurückgehalten, bis der richtige Zeitpunkt für die anderen da ist.
+- Nach dem vierten Engagement kann der fünfte Kandidat missfallen. Dann wird er ausgelassen, und dieser Teil des Betriebskapitals bleibt liegen, bis ein Wert sich so verhält, dass Leerverkauf oder Kauf gerechtfertigt ist.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-15
 ---
 
 # Last Point of Support
@@ -25,6 +25,14 @@ aktualisiert: 2026-10-30
 - Der Markt wird mit einer Nachricht höher markiert. Fehlt die Nachfrage, schließt er nahe der Eröffnung bei sehr niedrigem Volumen.
 - Das ist das gewünschte Bild: keine Nachfrage, danach kann der Abverkauf schnell starten, weil die Lager wieder gefüllt werden müssen.
 - Hohes Volumen beim Test ist das unerwünschte Bild. Käufer fluten herein und halten den bullischen Trend für intakt.
+- Am 15. Mai liegt der letzte Unterstützungspunkt bei 15 1/8; der Stop der Long-Position kann etwas unter die Halbwegmarke zwischen dem Hoch von 18 und diesem letzten Unterstützungspunkt gezogen werden, während auf Bestätigung von Distribution oder ungebrochener Stärke gewartet wird.
+- Der Stop wird so angehoben, dass er etwa einen Punkt unter jedem der aufeinanderfolgenden Reaktionstiefs vom 3. April, 18. April und 8. Mai bleibt.
+- Um 14 wird die Aktie ein zweites Mal gestützt, und klimaktisches Volumen auf der Reaktion zum 19. Juni zeigt, dass die Tasche für den hereinkommenden Verkauf gehalten wird.
+- Die Dreitages-Reaktion zum 26. Juni stirbt bei auslaufendem Volumen: es gibt nicht genug neues Angebot, die alten Unterstützungspunkte zu brechen.
+- Der Kauf auf der Abwärtswelle begrenzt das Risiko mit einem engen Stop unter den Tiefs vom 7. Mai, 30. Mai und 9. Juni.
+- Am 27. Juni wird ein weiterer Abwärtsstoß mit klimaktischem Volumen um die früheren Tiefs sofort gestoppt.
+- Die Unterstützung um 12 und die Stride-Linie D-F durch die Tiefs vom 26. Juli und 6. August berechtigen zu einer Rally auf 12 1/2 oder besser; bleibt sie aus, wo sie logisch zu erwarten wäre, ist das akute Schwäche.
+- Nach dem Shake-out liegt der Stop etwa bei 7 3/8, ungefähr einen halben Punkt unter dem Extrempunkt.
 
 ## Funktionsweise
 

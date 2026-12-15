@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-15
 ---
 
 # Sektorrotation
@@ -84,12 +84,29 @@ aktualisiert: 2026-12-13
 - Diese Sektorenthemen wechseln periodisch. Finanzwerte, die Marktführer gewesen waren, wurden zuletzt zu starken Nachzüglern, bleiben über die mittlere Frist aber oft dauerhaft genug, um für aktive Trader lohnende Ideen aufzusetzen.
 - Steigen und Fallen der Korrelationen unter Sektoren und Märkten sind ein Weg, entstehende Themen und Themen, die sich verschieben, zu erkennen.
 - Ein Thema kann anhalten, auch wenn der breite Markt in der Range bleibt; solche Themen früh zu fangen ist der Kern des Mitreitens von Trends.
+- Bullenmärkte werden durch einen Rotationsprozess aufgebaut. Die Nachfrage wandert von Woche zu Woche, von Tag zu Tag und sogar von Stunde zu Stunde von Gruppe zu Gruppe, zum Beispiel von Stählen zu Rails zu Kupfern, und von einer Aktie zur anderen.
+- Zuerst steigen die Führer, die eingeführten Papiere höherer Güte und höheren Preises, weil die am besten informierten großen Interessen sie beherrschen. Danach beginnen große unabhängige Operatoren in den zweitrangigen Werten und Spezialitäten. Zuletzt kommen die billigeren und spekulativeren Aktien, wenn das Publikum durch bullische Demonstrationen und wiederbelebte Aktivität angezogen wird.
+- Aktien und Gruppen, die zu schnell gelaufen sind, können ruhen und reagieren, während andere Aktien und Gruppen nachgezogen werden.
+- Nach einem langen Anstieg werden die Bewegungen zunehmend selektiv. Die großen Interessen beenden Kampagnen in Industrien, die etwa maximale Prosperität erreicht haben, und wenden sich den Nachzüglern zu, in denen noch Raum für Verbesserung ist.
+- Am Beginn und im Verlauf eines Bärenmarkts rotiert das Angebot ebenso und bricht die Preise Abschnitt für Abschnitt, bis die Angebote erschöpft sind. Der Verkaufsdruck rotiert auch beim Bodenbilden. Manche Aktien erreichen ihre Abwärtsziele früher.
+- Im fallenden Markt rotiert das Angebot schneller als die Nachfrage im steigenden, weil selten genug Kaufkraft da ist, alle Aktien zugleich zu heben, während Furcht oder Notwendigkeit die Halter zwingt, alle Aktien ohne Rücksicht auf den Wert zu liquidieren.
+- Das Rotationsprinzip gilt auch in der Gruppe. Stärke oder Schwäche der führenden Aktie beeinflusst Trader, die anderen Aktien der Gruppe zu kaufen oder zu verkaufen, und hilft der Kampagne, die eigene Linie auf das gewünschte Niveau zu arbeiten.
+- Am Boden hält die fortdauernde Schwäche anderer Aktien die Pessimismus-Atmosphäre, und das Publikum verkauft weiter. Große Operatoren können kaufen, ohne die Preise hochzubieten. An den Hochs ermöglicht die Rotation der Stärke auf andere Aktien, die auf das Ziel markierte Aktie unter deren Deckung abzuladen, ohne die Angebote auf den Markt zu drücken.
+- Deshalb toppen oder runden Aktien einer Gruppe eine nach der anderen aus, berühren Hochs und Tiefs nicht gemeinsam, und manche Führer einer Bullenphase führen oder beteiligen sich in späteren Stadien nicht mehr.
+- Erschöpfte Nachfrage zeigt sich, wenn die Mehrheit auf Hochtreiben weniger Aktien träge antwortet, bei wiederholten Rotationsversuchen schnell zurückfällt, die Führung von den anerkannten Führern zu zweitrangigen Werten und Cats and Dogs wechselt, oder repräsentative Aktien der Stärke einiger stimulierten schnellen Movers nicht folgen.
 
 ## Funktionsweise
 
 - Dual Momentum Sector Rotation rotiert in einen gleichgewichteten Korb der stärksten US-Aktiensektoren nach Relative-Strength-Momentum und verlässt alle Aktien, wenn absolutes Momentum einen Abwärtstrend des US-Marktes anzeigt. Der sichere Hafen ist der Barclays Capital U.S. Aggregate Bond Index.
 - Die elf nicht überlappenden Morningstar-Sektoren sind Technologie, Industrie, Energie, Kommunikationsdienste, Immobilien, Finanzdienstleistungen, zyklischer Konsum, Grundstoffe, Versorger, defensiver Konsum und Gesundheit.
 - Vor Markthochs kann die Rotation in defensive Sektoren wie defensiven Konsum und Versorger gehen. Diese halten nach den Hochs oft, noch bevor das absolute Momentum sämtliche Aktienpositionen verlässt.
+- Gruppen starten im Einklang mit dem Gesamtmarkt. Reagiert eine Gruppe, hält die Rotation der Nachfrage in andere Gruppen den Composite-Durchschnitt in der Spanne.
+- Die Vorbereitung des Aufwärtsmoves kann in einer Gruppe noch eine Woche weitergehen, während andere schon markiert werden. Treffen die ersten Gruppen Widerstand, wechselt die Nachfrage aggressiv zur nächsten.
+- Schließen Gruppen ihre Reaktion gleichzeitig und einige Tage vor dem Durchschnitt ab, während andere Gruppen noch reagieren dürfen, werden die frühen Gruppen unter dieser Deckung gestützt oder reakkumuliert.
+- Dreht sich das Bild, macht eine Gruppe keinen nennenswerten Fortschritt mehr, antwortet kaum auf den Lauf des Durchschnitts, und ihr Gruppendurchschnitt dreht nach unten, während die anderen noch stark sind. Das bestätigt die Erschöpfung der Nachfrage in ihr.
+- Ein schneller Mark-up, der wie Hypodermics aussieht, kann dazu dienen, die Distribution anderswo zu erleichtern.
+- Eine Gruppe kann noch stetig fortschreiten und verspätet ein neues Hoch rotieren, nachdem andere schon nach unten gedreht haben. Diese späte Stärke hält den Durchschnitt hoch in der Distributionsspanne und gibt Stärke vor, während das Angebot der Reihe nach von Gruppe zu Gruppe rotiert ist und die Stützung darunter hohl ist.
+- Das zunehmende Gewicht dieses Verkaufsdrucks löst den allgemeinen Zusammenbruch aus. Danach beginnt der Prozess von vorn, und die stärkeren Gruppen sind die, die dem Rückgang relativ am wenigsten nachgeben.
 
 ## Voraussetzungen
 

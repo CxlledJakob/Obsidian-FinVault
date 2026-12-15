@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Preismomentum
@@ -37,6 +37,7 @@ aktualisiert: 2026-12-14
 - Momentum ist ein allgemeiner Begriff. Die zwei großen Deutungsgruppen sind Momentum-Eigenschaften und Momentum-Trendumkehren.
 - Ein aus dem Preis gebauter Oszillator heißt Preismomentum. Ein aus einem Korb von Werten gebauter Oszillator heißt Breadth-Momentum. Die Deutung beider ist weitgehend gleich.
 - Das Impulse-System beschreibt jede Marktbewegung in jeder Zeitebene mit genau zwei Kriterien: Trägheit und Kraft.
+- Der Schritt, also der Schwung, einer Aufwärtsbewegung ist der aufwärts gerichtete Winkel der täglichen Vertikalbalken; das Tempo einer Abwärtsbewegung ist ihr abwärts gerichteter Winkel.
 
 ## Kernaussagen
 
@@ -302,6 +303,16 @@ aktualisiert: 2026-12-14
 - Der RSI ist ein führender oder gleichlaufender Indikator, nie ein nachlaufender.
 - Zeigen beide Stochastic-Linien in dieselbe Richtung, bestätigen sie den kurzfristigen Trend. Steigen Preise und beide Linien, läuft der Aufwärtstrend wahrscheinlich weiter; fallen Preise und beide Linien, läuft der kurzfristige Abwärtstrend wahrscheinlich weiter.
 - Der Stochastic gibt drei Signalarten, in der Reihenfolge ihrer Bedeutung: Divergenzen, das Niveau der Linien und ihre Richtung.
+- Freigesetzte Akkumulationsnachfrage gibt der Preisbewegung einen Schwung, den sie hält, bis die ursprüngliche Kraft nachlässt oder eine neue Kraft einen Trendwechsel erzwingt.
+- Eine Abwärtsbewegung bekommt ebenfalls Schwung, den sie hält, bis die Angebotskraft nachlässt oder eine neue Kraft den Trend wechselt.
+- Volumen ist das Benzin: vorübergehend mehr Volumen gibt wenig Schwung, und der Move stirbt wahrscheinlich schnell; stetig wachsendes Volumen baut Schwung auf, der sich nicht so rasch umkehrt.
+- Nach erheblichem Schwung läuft die Bewegung auf erworbenem Schwung weiter, so wie ein Wagen nach dem Auskuppeln weiterrollt; ein kurzes Antippen trägt nicht weit.
+- Das Tagesvolumen ist der Hinweis auf die Publikumsbeteiligung und den wahrscheinlichen Schwung.
+- Bei geringem Tagesvolumen um 700.000 bis 500.000 oder weniger ist der Handel weitgehend professionell; ein plötzlicher Tag mit 1.000.000 oder 1.250.000 markiert wahrscheinlich einen Wendepunkt, weil die Ausweitung vorübergehend ist.
+- Ein stetiger Aufbau von etwa 1.000.000 über 1.500.000 auf 2.000.000 bedeutet, dass die Bewegung längere Zeit trägt und nicht scharf umkehrt, bis der Schwung durch Abflachen gebremst wird, also kein weiterer Fortschritt bei noch relativ großem Volumen.
+- Diese Stückzahlen sind kein dauerhafter Maßstab; entscheidend ist die relative Änderung.
+- Trendlinien definieren den Schritt und lenken die Aufmerksamkeit auf einen nahenden Tempowechsel oder eine tatsächliche Umkehr.
+- Wird der Schwung von Angebot und Nachfrage so deutlich, dass sich eine klar begrenzte Aktivitätszone bildet, entsteht ein Kanal aus nahezu parallelen Linien.
 
 ## Funktionsweise
 
@@ -462,6 +473,9 @@ aktualisiert: 2026-12-14
 - Sein Backtest auf dem S&P 500 vom 23. November 2007, mit Survivorship Bias, ergibt eine durchschnittliche Jahresrendite von minus 0,9167 und eine Sharpe Ratio von minus 0,1055. Die jüngsten fünf Jahre sind noch schlechter.
 - Manche Hochfrequenzstrategien sind trendfolgend, andere mean-reverting. Manche sind marktneutrale Paar-Händler, andere direktionale Long-only-Händler.
 - Benannte Phänomene in den Charts sind die negative Preis-Diskrepanz-Divergenz und der bärische Extreme Swing. Beim Extreme Swing dauert die Preisaktion bis zum Startpunkt mindestens ein Jahr.
+- Der fast senkrechte Abstieg B-E bei American Tobacco B zeigte, dass die Aktie in eine überverkaufte Lage fiel.
+- Der zunehmende Schwung ab X verlangte die neue Support Line U-X; die Reaktion auf 47 1/2 brach die kleine Linie X-Y und warnte, dass das scharfe Tempo nicht anhalten müsse.
+- Auf dem Figure Chart kamen E-F und G-H als steilere Winkel späterer Phasen des Bärenzyklus nach der anfänglichen Linie D-E, und B-C nach A-B wegen des zunehmenden Bullenschwungs.
 
 ## Unterschiedliche Quellenpositionen
 

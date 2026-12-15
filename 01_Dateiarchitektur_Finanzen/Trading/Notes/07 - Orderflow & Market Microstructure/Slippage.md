@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Slippage
@@ -113,6 +113,12 @@ aktualisiert: 2026-12-14
 - Öffnet eine Aktie nach schlechten Nachrichten am nächsten Morgen scharf unter dem Stop, verspricht das massiven Slippage. Für neue und fortgeschrittene Trader bleibt, den Verlust zu nehmen.
 - Nur kalt disziplinierte Profis dürfen den Stop ziehen und versuchen, den Ausstieg als Daytrade ab dem ersten Tick zu handeln. Rückpraller nach Eröffnungslücken geben manchmal einen kleineren Verlust, manchmal einen tieferen. Die meisten sollen diese Technik nie nutzen.
 - Beim Scannen großer Listen werden Aktien ausgelassen, deren durchschnittliches Tagesvolumen unter einer halben Million oder sogar unter einer Million Stück liegt. Ihre Charts sind zerrissener, und ihr Slippage ist schlechter als bei lebhafter gehandelten Aktien.
+- Stop-Orders werden nicht immer genau zum Stop-Preis ausgeführt, besonders bei Round Lots.
+- Steht der Stop eines Long bei 58, verkauft der Broker, sobald der erste Umsatz bei 58 stattfindet. Ist das beste Gebot dann 57 3/4 und zahlt der Bieter nicht 57 7/8, wird das Round Lot zu 57 3/4 verkauft.
+- Beim Odd Lot wird ein Stop bei 58, sobald ein Round Lot zu 58 umgeht, zum Round-Lot-Preis abzüglich des Odd-Lot-Aufschlags ausgeführt, also zu 57 7/8.
+- Den Broker trifft kein Vorwurf, wenn er nicht genau zum gesetzten Stop-Preis herauskommt, denn die Stop-Order weist an, zum Markt zu handeln, sobald der Stop-Preis erreicht ist.
+- In dünnen Märkten kann ein Stop bei 70 zu 69 oder 68 ausgeführt werden, in sehr schlechten Märkten zu 65.
+- Der Office-Stop für einen neuen Short hängt an der Aufmerksamkeit des Brokers. Er muss sofort verkaufen, nachdem das Tape den genannten Preis berührt hat. Ausführung genau zu diesem Preis ist dabei nicht zugesichert.
 
 ## Beispiele
 

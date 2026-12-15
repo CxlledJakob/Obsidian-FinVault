@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Prozessdisziplin
@@ -530,6 +530,85 @@ aktualisiert: 2026-12-14
 - Passt ein scheinbar attraktiver Trade in kein Handelssystem, gibt es keinen Trade.
 - Einstieg, Ziel und Stop vorher festzulegen und aufzuschreiben, lenkt zu diszipliniertem Trading. Ein impulsiver Kauf, das Überziehen eines Gewinntrades und ein Schneeball-Verlust ohne Stop werden unwahrscheinlicher.
 - Der vor dem Einstieg geschriebene Plan ist die Insel der Vernunft, wenn schwankendes Eigenkapital und Stress dazu führen, Aufgaben zu vergessen.
+- Nach dieser Methode wird nicht im Markt operiert, bevor man das Ganze gründlich gelernt hat. Jeder Absatz und jede Zeile ist lebenswichtig und steht aus einem bestimmten Zweck.
+- Im Zweifel tut man nichts.
+- Niemand kann immer recht haben. Das Ziel ist, in der Mehrheit der Fälle recht zu haben, und das verlangt genaues Studium und Selbsttraining.
+- Wer eine Aktie, einen Bond oder eine Ware mit intelligentem Vorausblick für Gewinn kauft oder verkauft, spekuliert. Tut er das nicht, spielt er.
+- Man macht keine Verpflichtung ohne solide Gründe und meidet unangemessene Risiken.
+- Gewählt werden die Aktien, die voraussichtlich am frühesten, am schnellsten und am weitesten laufen.
+- Kampagnen werden geplant, wie ein General seine Schlachten plant.
+- Der Studienplan beginnt mit einem flüchtigen Durchgang des ganzen Kurses ohne die Querverweise, nur um Umfang und Darstellung zu erfassen, dann mit einem zweiten Durchgang, der jeden Absatz abwägt, aber noch nicht länger als ein paar Minuten bei einem Teil verweilt, und nötigenfalls mit einem dritten Durchgang, bevor irgendein Teil intensiv studiert wird.
+- Alles im Kurs ist wichtig, nichts ist oberflächlich, und die kürzeren Abschnitte werden nicht vernachlässigt.
+- Danach werden die Abschnitte 4M und 6M studiert und Vertical-Line- sowie Figure-Charts geübt, bis die Konstruktion sitzt. Unklarheit bei 1-Punkt- oder 3-Punkt-Figure-Charts oder bei Vertical Charts wird geklärt, indem man Proben an den Coaching Staff schickt.
+- Die Abschnitte 5M bis 25M werden mit allen Querverweisen und Fußnoten studiert. Ein Querverweis hat die Form Section, Seite, Absatz, und Absatz eins beginnt auf einer Seite mit der ersten Einrückung.
+- Charts werden dabei nach Section 7M, Seite 2, Absatz 3, neben dem Lesestoff studiert.
+- Danach übt man das Position Sheet und das Technical Position Barometer nach den Abschnitten 18M und 19M und prüft die Anwendung an einer Serie von Paper Trades.
+- Entwickelt sich ein Paper Trade nicht wie erwartet, schickt man ihn ein mit Zeitpunkt und Preis von Kauf oder Verkauf, der Stop-Platzierung, der technischen Position, wie man sie beim Einstieg verstanden hat, und der Begründung der Entscheidung.
+- Kopien der Position Sheets und der Paper-Trade-Aufzeichnungen gehen auf den kurzen Formularen zur Kritik, jeweils mit der vollen Begründung.
+- Mit wachsender Erfahrung wird der Kurs zum Nachschlagewerk. Gelegentliche Wiederholung frischt die Grundsätze auf und zeigt Verfeinerungen, die früher entgangen sind.
+- Nach dem Lernen kann man eine halbe Stunde, eine Stunde, den ganzen Tag oder so viel Zeit, wie man will, auf Prognose, Auswahl der besten Aktien und den besten Zeitpunkt für Kauf und Verkauf verwenden.
+- Das unabhängige Urteil soll so weit gehen, dass man keine fremde Meinung fragen, keine Tips hören und keinen Rat annehmen muss.
+- Wyckoff bietet die Essenz aus vierzig Jahren aktiver Wall-Street-Erfahrung. Mit den erklärten Methoden hat er für sich und für Klienten und Abonnenten Geld gemacht, deren Zahl 200.000 überstieg.
+- Eine schlechte Lage ist in dem Augenblick zu kappen, in dem sichtbar wird, dass man falsch liegt, statt auf eine spätere Rechtfertigung zu hoffen.
+- Eine einzelne Anzeige, hier das Figure-Chart-Ziel 30, darf nicht unter Ausschluss kontrollierender, abwandelnder oder widersprechender Anzeigen festgehalten werden.
+- Der Ausstieg wird im Voraus festgelegt: rutscht der Preis unter 24, an den alten Hochs oder nach einem weiteren Lauf, wird die Long-Position unverzüglich verlassen.
+- Wird der Verkauf auf dem Upthrust vom 9. Januar verpasst, muss bei der nächsten Gelegenheit verkauft werden.
+- Nach einem Fall so schnell wie der Anstieg wird nicht sofort leerverkauft, weil die Lage vorübergehend überverkauft sein kann.
+- Das Short wird gedeckt, wenn der Abwärtsschwung vom 18. bis 30. Januar hinter der normalen Erwartung zurückbleibt und das Volumen auf den Dips zum Niveau 22 Anfang Februar wiederholt scharf schrumpft.
+- Die Positionen werden täglich auf das Sheet eingetragen, oder alle zwei bis drei Tage, mindestens einmal je Woche. Täglich ist am besten, weil sich die Position jederzeit ändern kann. Ein Wechsel ist immer zu erwarten.
+- Vor einem Engagement muss die Aktie mit dem vorherrschenden Markttrend harmonieren; sonst werden andere Titel gesucht.
+- Kurzer Schwunghandel wird erst gewagt, wenn lange Übung und reichlich Erfahrung da sind.
+- Bei einer Stunde oder mehr am Tag wird das Position Sheet neben den anderen Aufzeichnungen geführt; wenn die Zeit da ist, soll es geführt werden.
+- Das Fundament ist Studium und dann die Lehre auf dem Papier, bevor mit eigenen Dollar praktiziert wird.
+- Der ganze Lehrgang wird gelernt, nicht ein Stück auf Kosten der anderen. Ein fertiger Operator in wenigen Wochen oder Monaten wird nicht erwartet, weil ein Zyklus den Umgang mit dem anderen nicht lehrt. Das Urteil wird durch beständige Übung geschärft.
+- Niemand macht auf jedem Geschäft Gewinn. Ein Verlust ist die Strafe für falsches Urteil. Je genauer das Urteil, desto weniger Verluste.
+- Hundert Prozent Urteil heißt, dass der Kurs nach dem Trade nicht einmal ein Achtel gegen einen läuft. Das ist der Maßstab. Je näher man ihm kommt, desto größer der Nettogewinn am Jahresende.
+- In jeder Minute muss klar sein, warum ein Trade beginnt, warum er gehalten wird und warum er geschlossen werden soll. Fehler werden studiert und daraus genutzt.
+- Zu häufig getroffene Stops werden auf drei Ursachen geprüft: zu früher Einstieg, Handel gegen den Trend, falsch gesetzte und falsch nachgezogene Stops. Danach werden die Anweisungen wieder gelesen, damit derselbe Fehler sich nicht wiederholt.
+- Finanznachrichten und Klatschspalten werden nicht gelesen. Je weniger man davon weiß, desto besser. Vieles ist von den Meinungen der Schreiber gefärbt, deren Geschäft der Journalismus ist und nicht die Vorhersage. Man will vor den Erklärungen drin oder draußen sein, und nicht mit den Tausenden gehen, die dieselbe Meldung zugleich gleich beantworten.
+- Die besten Urteile entstanden bei einer Stunde am Tag. Jeder Stundenabschnitt wurde mit denen der Vortage verglichen. Relative Stärke oder Schwäche, die Antwort auf bullische oder bärische Einflüsse, die Art der Manipulation und die Absicht der Manipulateure wurden im Vergleich nebeneinanderliegender Stunden klarer.
+- Für den Mann im gewöhnlichen Beruf genügt eine Stunde am späten Nachmittag oder am Abend. Im Schnitt ist das erfolgreicher, als den ganzen Tag im Brokerbüro zu verbringen, und weniger erfolgreich, als die ganze Zeit Tape und Charts in der Abgeschiedenheit des eigenen Büros zu studieren.
+- Abends liefern die Kurs- und Umsatztabelle der Zeitung und ein Wave Chart die wenigen nötigen Tatsachen für die eigenen Aufzeichnungen. Die Feldzüge werden in der Stille geplant, die Aufträge gehen per Post, Telegramm oder Telefon hinaus, und bis zum nächsten Abend bleibt der Markt unbeachtet. Bestätigen die Ergebnisse das Urteil, widersprechen sie ihm oder machen sie es zweifelhaft. Im letzten Fall wird geschlossen und eine neutrale Lage eingenommen.
+- Der Kundenraum ist der schlechteste Arbeitsort. Stille hält das Urteil im Gleichgewicht. Dort wächst sonst die Neigung, zu oft und aus dem Impuls zu handeln.
+- Nichts darf zu hastigen Geschäften mit wirklichem Geld verleiten. Ist das Ergebnis mit Geld schlechter als auf dem Papier, geht es zurück aufs Papier. Gearbeitet wird in gleichen Stückzahlen, nicht in den größten Posten ausgerechnet bei den billigsten Werten.
+- Erfolg braucht die Kenntnis der Grundsätze und die Fähigkeit, sie anzuwenden. Gehandelt wird ohne Emotion, so nüchtern wie auf dem Papier, und die eigenen Schwächen werden studiert. Starre Selbstbeherrschung ist die halbe Schlacht.
+- Allein entschieden wird. Fremde Bestätigung wird nicht eingeholt, auch nicht bei gleich Kundigen, weil zwei richtige, aber entgegengesetzte Lagen sich gegenseitig verwirren. Die Schlüsse bleiben bei sich.
+- Der Broker wird nie gefragt, was er vom Markt hält, was er rät oder ob er den Plan billigt. Er nennt Kurse nur auf ausdrückliche Frage und tut nichts weiter, als Orders anzunehmen und die Ausführung zu bestätigen. Wer ihm oder jemand anderem folgt, schwächt das eigene Urteil. Neu Lernende fragen ihn nicht, was der Markt tut, weil schon das die eigene Sicht färbt.
+- Ist der Rat gut, wird sein Ursprung vergessen, und der Käufer freut sich der eigenen Klugheit. Ist er schlecht, wird der Geber gehasst. Broker geben Meinung ungern. Zu fragen, was zu kaufen oder zu verkaufen sei, ist eine Zumutung, die die kleine Kommission nicht deckt. Seine Hände sind mit der Ausführung und der Finanzierung der Konten voll.
+- Fundamentaldaten, Statistik, politische Schlagzeilen und Gespräche werden nicht in das technische Bild gemischt.
+- Ein Trade auf etwa fünf Punkte nach dem Tape wird nach dem Tape geschlossen. Eine Position auf mögliche 10 bis 15 Punkte nach dem Chart wird nach dem Chart geschlossen und nicht im Brokerbüro auf ein vermeintliches Tape-Zeichen geworfen. Die Kurzschwungtechnik gilt nicht strikt für den Zwischentrend. Wer beides mischt, springt auf Ausbeulungen hinein und auf Reaktionen hinaus und zahlt mehr Provision, als er selbst behält.
+- Methoden werden nicht gemischt, insbesondere nicht mit der Dow-Theorie und nicht mit geometrischen Mustern. Wer alles andere beiseitelegt und dem Lehrgang ganz folgt, kommt am schnellsten voran. Wer nichts zu verlernen hat, ist am schnellsten auf einer zahlenden Basis. Die Grundsätze vertragen keine Mischung mit einer anderen Methode.
+- Ein heute bullisches Zeichen kann morgen absolut falsch sein. Trend und technische Lage jeder Aktie können sich in jedem Moment ändern. Binnen vierundzwanzig Stunden kann Schließen und Umkehren richtig sein. Das eigene Urteil wird nicht gegen den Markt gestellt.
+- Im Zweifel heraus und neutral bleiben, bis der Geist klar ist. Ist der Trend zweifelhaft, wird Tage oder Wochen nichts getan. Das Ziel ist der Jahresgewinn nach Verlusten und Kosten.
+- Keine Position ohne gründliches Studium von Lage, Hintergrund und gegenwärtigem Verhalten. Fehlen die Charts, werden sie vorher gezeichnet. Nicht hineingegangen wird, weil ein Wert gut sein könnte, weil man Gutes oder Schlechtes hört, weil ein Freund einen Kauftipp bekam oder weil der Broker hörte, große Leute nähmen ihn auf oder verkauften ihn.
+- Fremde Dienste werden selbst geprüft, bevor gehandelt wird, und Widerspruch ist erlaubt. Eine im Unterricht geäußerte Meinung zu einer Aktie oder zum Markt gilt nur für den Papierhandel und ist nie ein Rat, wirklich Position zu nehmen. Urteil zeigt sich an einer langen Reihe, in der die Mehrheit Gewinne bringt, nicht an einem einzelnen Stück Rat.
+- Wirkliches Geld erst nach einer langen Reihe von Papiertrades mit mehr Nettogewinn als Verlusten. Die Frage an sich selbst lautet, ob diese Reihe vorliegt. Sonst reicht das Verständnis für wirkliche Trades noch nicht.
+- Die Ursachen der Verluste werden in einer Spalte des Geschäftsverzeichnisses festgehalten und studiert. Der Anfang mag klein sein, er biegt die Richtung.
+- Nicht jede Wendung wird gefangen. Ist der Abwärtstrend angezeigt, ist man short. Ist der Rückgang zu Ende, wird eingedeckt. Ist nur eine kleine Rally angezeigt, wird gewartet. Long in einem Wert und zugleich short in einem anderen ist schlechte Praxis, solange einen noch etwas aus der Fassung bringt.
+- Geschlossen wird auf positiven Tape- oder Chartzeichen. Es braucht gute Gründe zum Beginn, zum Bleiben und zum Schließen. Sagt der Markt neutral, wird geschlossen, ob Gewinn oder Verlust darin steckt. Wer auf den Anstiegen nicht herauskommt, hat kein Geld für die Paniken. Wer short ist und in der Schwäche nicht deckt, versäumt wahrscheinlich die beste Chance.
+- Die Abschnitte 24M und 25M und der Nachtrag sind so lebenswichtig wie die technischen Studien und werden gelesen, bis sie fast auswendig sitzen. Technische Fertigkeit ohne frische Marktpsychologie verdirbt gute Trades.
+- Nicht mit einem einzelnen Stück des Lehrgangs handeln, bevor er einmal ganz gelesen ist. Erst lesen, studieren und lernen, auf Papier üben bis zur Fertigkeit, dann kleine Posten. Wer die Anweisung nicht lernt und anwendet, verlässt den Markt besser.
+- Anfragen an den Unterricht nennen die eigene Auslegung. Jede Auslegung steht unter dem Vorbehalt, dass die folgende Marktaktion sie bestätigt oder widerlegt. Zum Coaching werden ein oder zwei typische Papiertrades vollständig geschickt, nicht ein Ratschlag für einen wirklichen Einstieg verlangt.
+- Die Hauptgründe der Schwierigkeiten lassen sich in einem Satz zusammenfassen: Die Methode wurde nicht so praktiziert, wie sie im Lehrgang dargelegt ist.
+- Vor dem Handel mit echtem Geld ist eine Phase erfolgreichen Papierhandels abzuschließen.
+- Der Neustart verlangt zuerst das erneute Studium des ganzen Kurses und danach Papierhandel, bei dem die Anweisungen buchstabengetreu befolgt werden.
+- Nötigenfalls werden hunderte Papiertrades gemacht, bis das Urteil sich verbessert und ein guter Prozentsatz Gewinne über Verluste erreicht ist.
+- Erst danach wird in kleinen Lots echter Aktien gehandelt, bis die Handelseinheit, die Zahl der Aktien, aus Gewinnen erhöht werden kann.
+- Das Institut gibt seine Schätzung der technischen Positionen nicht heraus. Der Abonnent sendet seine eigenen Berechnungen und erhält nur die Markierung richtig oder falsch, weil der Vorteil nur aus der eigenen Ausarbeitung entsteht.
+- Alle Trades sind im Einklang mit dem Trend des Marktes zu tätigen, den die Durchschnitte anzeigen.
+- Im geprüften Handelsverlauf stützten sich die Trades allein auf die Figure Charts einzelner Aktien.
+- Vertical Line Charts sind mindestens in den gehandelten Aktien zusammen mit den Figure Charts zu studieren.
+- Das Position Sheet ist zu führen, und die Aktien sind nach kalter Berechnung zu wählen, nicht nach Ahnungen.
+- Zu jeder Ableitung sind die Gründe anzugeben, sonst fehlt die Möglichkeit, Fehldeutung, Fehlrechnung oder falsches Urteil zu korrigieren.
+- Vor dem Trade ist die Distanz zu schätzen, die eine Aktie laufen sollte.
+- Zwei oder drei Trades am selben Tag bei unzureichendem Studium und unzureichender Übung erhöhen den Prozentsatz, der gegen den Händler arbeitet.
+- Der Papierhandel ist auch nach dem Einstieg in den Markt fortzusetzen, solange er noch gebraucht wird.
+- Zuerst werden Wave Chart und Trend Charts konsultiert, Composite Average und Group Averages, denn den Trend des Gesamtmarkts liefert nicht das Studium einer oder weniger Aktien.
+- Wave Chart und die Durchschnitte sollen anzeigen, ob der nächste Swing aufwärts oder abwärts geht und ob er weit genug läuft, um eine Position zu rechtfertigen.
+- Die vertikalen Charts der Durchschnitte mit Volumen und die Figure Charts derselben ergeben zusammen eine solide Grundlage für die Prognosen.
+- Beim täglichen Eintragen wird am Position Sheet notiert, ob jede Aktie in Position 1, 2, 3 oder 4 steht. Ein neues Blatt ist nicht jeden Tag nötig. Änderungen werden mit Bleistift radiert.
+- Nach den Chartänderungen werden die Spalten addiert. Die Summe soll die Trendanzeigen der Durchschnitte bestätigen.
+- Änderungen der Summen des Position Sheets warnen vor dem Nahen einer Trendänderung. Diese Änderungen zeigt am besten das Technical Position Barometer Chart. Eine Tabelle der Summen ist ebenfalls einfach und wirksam.
 
 ## Risiken und Grenzen
 

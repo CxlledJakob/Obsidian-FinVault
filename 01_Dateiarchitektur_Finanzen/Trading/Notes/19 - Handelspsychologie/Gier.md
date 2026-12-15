@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Gier
@@ -182,6 +182,11 @@ aktualisiert: 2026-12-14
 ## Regeln und Kriterien
 
 - Nicht gierig zu sein und kleiner zu handeln macht es leichter, die Position zu halten, solange die Umkehr Zeit braucht.
+- Der Drang, viel Geld zu machen, wird unterdrückt. Ein großer Schlag ist nicht das Ziel. Eine stetige Rendite auf das Kapital von 20 bis 45 Prozent oder mehr im Jahr ist kein unvernünftiges Ziel. Wer am Anfang nicht zu hoch zielt, baut schneller auf.
+- Hoffnung auf Gewinn lässt halten, wenn geschlossen werden sollte, sobald Geld im Markt ist, dessen Verlust man sich nicht leisten kann.
+- Zu sagen, aus dieser Aktie werden zwanzig Punkte, setzt Hoffnung fest und kann zum Zu-lange-Halten führen. Selbst die größten Operatoren wissen nicht, wie ein Trade ausgeht.
+- Livermore richtet die Hoffnung darauf, dass aus dem Gewinn ein großer Gewinn wird, und nennt das Spiel des Durchschnittsmannes absolut falsch. Den letzten Achtel nach einem bereits mitgenommenen erheblichen Gewinn überlässt man einem anderen.
+- Erfolge dürfen nicht dazu führen, im Verhältnis zum Kapital übermäßig große Beträge zu handeln.
 
 ## Risiken und Grenzen
 
@@ -191,6 +196,7 @@ aktualisiert: 2026-12-14
 - Börsenfernsehen lässt aufwärts als die einzige vernünftige Richtung erscheinen und Verkaufen oder Abseitsstehen als fast unpatriotisch.
 - Ein Gewinn von fast 11 Prozent in drei Tagen darf nicht berauschen. Der Anfänger rechnet ihn auf die Wochen des Jahres hoch und wirft Geld in den Markt, obwohl solche Gewinne unvermeidlich von Verlusten durchsetzt sind.
 - Daytrading wirkt trügerisch leicht und zieht die impulsivsten und am stärksten zum Glücksspiel neigenden Menschen an, obwohl es die höchste Konzentration und Disziplin verlangt.
+- Der Übereifer, Gewinne zu machen, verzerrte das Urteil.
 
 ## Beispiele
 

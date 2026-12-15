@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Aufwärtstrend
@@ -182,6 +182,11 @@ aktualisiert: 2026-12-14
 - Steigt das Open Interest im Aufwärtstrend, kaufen Longs, während Bären shorten, weil sie den Markt für überbewertet halten. Werden sie stärker gequetscht, laufen sie zur Deckung, und ihre Käufe treiben die Preise höher. Steigendes Open Interest in der Rally ist grünes Licht, Longs aufzustocken.
 - Bleibt das Open Interest in der Rally flach, wächst der Nachschub an Verlierern nicht mehr. Das ist ein gelbes Licht: der Trend altert, und die besten Gewinne liegen wahrscheinlich dahinter.
 - Bei Aufwärtstrend der Woche markiert eine negative 2-Tage-EMA des Force Index auf dem Tageschart die Kaufpunkte in kurzen Rückläufen, statt der Stärke hinterherzukaufen.
+- Ein Aufwärtstrend der langen Schwingung, ein Bullenmarkt, beginnt auf dem tiefsten Niveau einer Panik oder Depression.
+- Kauft man im Aufwärtstrend auf einer Ausbuchtung und der Kurs läuft danach dagegen, gibt der Aufwärtstrend bei Geduld wahrscheinlich einen Gewinn.
+- Im Bullenmarkt sollen die meisten Trades auf der Long-Seite liegen.
+- Nicht jede Aktie steigt mit dem Durchschnitt. Vor dem Hoch vom September 1929 machten manche Titel neue Hochs, während andere schon liquidiert wurden.
+- Figure Charts der gängigen Durchschnitte schätzen häufig, wie weit der ganze Markt läuft, und die Vertical-Trend-Charts beurteilen, welche Richtung er nimmt.
 
 ## Funktionsweise
 
@@ -320,6 +325,9 @@ aktualisiert: 2026-12-14
 - Käufe auf dem Tageschart werden gesucht, wenn die Preise auf dem Wochenchart steigen.
 - Ein Kaufsignal entsteht, wenn die Preise die untere Kanallinie erreichen und ein Indikator eine bullische Divergenz zeichnet.
 - Eine strenge Regel verbietet, über der oberen Kanallinie zu kaufen.
+- Der Anstieg von 45 auf 80 lief grob in einem Winkel von mehr als 45 Grad; danach wurden weitere Punkte zum Kampf, weil das Angebot zunahm.
+- Steigt eine Aktie 10 Punkte, wäre eine normale Reaktion 5 Punkte; eine kleinere Reaktion als die Hälfte zeigt technische Stärke.
+- Eine starke technische Lage im kleineren Maßstab entsteht, wenn das Angebot an einem Zwischen- oder kleinen Abschwung erschöpft ist; dann erscheinen die überverkauften Lagen und Selling Climaxes.
 
 ## Risiken und Grenzen
 
@@ -378,6 +386,10 @@ aktualisiert: 2026-12-14
 - Der Logarithmus des S&P 500 vom 3. Januar 1950 bis 16. April 2008 enthält eine Einheitswurzel und einen positiven Drift; einen starken Zeittrend belegt der Test nicht, denn der Trendschätzer ist auf dem 5-Prozent-Niveau nicht signifikant und auf dem 10-Prozent-Niveau signifikant.
 - Am Tageschart von Union Pacific erreichten die Hochs nach dem Ausbruch aus der Range immer höhere Stände, und die Reaktionstiefs bildeten immer höhere Böden. Eine Gerade durch die Böden wäre subjektiv gewesen, weil sie nicht auf einer Linie lagen.
 - Am rechten Rand des Union-Pacific-Charts war der Trend aufwärts, der Preis etwas unter dem jüngsten Hoch. Ein Rücksetzer an den EMA wurde als frische Kaufgelegenheit gelesen. Das MACD-Histogramm hatte den kraftvollen Trend über seinen höchsten Gipfel mehrerer Monate angezeigt.
+- Zwölf Kreuzungen des Niveaus 44 im New York Times Average, eine Leerstelle eingeschlossen, zeigten einen Anstieg auf etwa 254 bis 256; sieben Einträge auf der 45er-Linie des 3-Punkt-Charts einschließlich zwei Leerstellen zeigten 21 Punkte auf 63 bis 64, und der Durchschnitt stieg bis 80.
+- Erfüllt der Durchschnitt das Mai-Hoch bei 54, sagen die weniger als normale Reaktion auf 51 und das kurze Zögern dort im Voraus, dass er das höhere Ziel 63 bis 64 versuchen wird.
+- Wird die Anzeige durch den Anstieg auf 66 überschritten, warnen das geringe Angebot und die starke Stützung, sichtbar an kurzer Dauer und geringem Ausmaß der Reaktionen, einen weiteren Anstieg zu erwarten.
+- Über dem Niveau 90 lagen Hochs und Tiefs der Swings nacheinander höher und ermutigten zum weiteren Handel auf der Long-Seite.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Geduld
@@ -218,6 +218,17 @@ aktualisiert: 2026-12-14
 - Erfahrene kaufen oft, bevor der Markt den Boden fertig gezeichnet hat, oder gehen short, lange bevor das Top vollendet ist, und verlieren Geld in Trends, die zu langsam drehen.
 - Anfänger kommen typischerweise zu spät. Bis sie einen Trend oder eine Umkehr erkennen, läuft die Bewegung schon so lange, dass sie das meiste oder alles verpassen, und sie jagen alten Trends hinterher.
 - Investieren verlangt feste Überzeugung und einen großen Vorrat an Geduld, um die unvermeidlichen Rücksetzer und seitlichen Phasen auszuhalten. Diese Anforderungen machen erfolgreiches Investieren extrem schwer.
+- Ein festgestellter Fehler war, häufig auf Bulges zu kaufen, statt auf Reaktionen zu warten.
+- Intuition, eine Lage ohne bewusstes Schlussfolgern zu beurteilen, ist die Belohnung für langes und geduldiges Studium, enge Anwendung und tiefe Konzentration.
+- Nach gründlicher Ausbildung im praktischen Gebrauch der Prinzipien und nach langer Übung und Erfahrung stellt sich wahrscheinlich allmählich Intuition ein.
+- Wyckoff konnte den Markt einst nicht beurteilen, weil er noch nicht wusste, was er später lernte, und das stand nicht in Büchern.
+- Wyckoff suchte, was er später über den Markt lernte, Stück für Stück selbst, und das brauchte Jahre und Jahre angesichts vieler Entmutigungen.
+- Persönliches Coaching im New Yorker Büro soll warten, bis der Kurs einige Male von Anfang bis Ende studiert ist, damit die einzelne Unterweisung eine Grundlage hat.
+- Der Zeitaufwand für den Kurs ist so klein oder so groß, wie man ihn wählt.
+- Mit dem Lernen der Unterweisung wird es lohnend, ihr immer mehr Zeit zu widmen.
+- Nötigenfalls werden hunderte Papiertrades gemacht, bis das Urteil sich verbessert und ein guter Prozentsatz Gewinne über Verluste erreicht ist.
+- Die Fähigkeit, das im Kurs genannte richtige Vorgehen zu befolgen, baut sich allmählich auf.
+- Das Geldverdienen sollte erst beginnen, wenn die Fähigkeit aufgebaut ist, das im Kurs genannte richtige Vorgehen zu befolgen.
 
 ## Funktionsweise
 
@@ -301,6 +312,40 @@ aktualisiert: 2026-12-14
 - Beim ersten frühen Umkehrsignal noch nicht einsteigen. Ein besseres Signal kommt oft später, besonders an Markttops, die länger brauchen als Böden.
 - Eine kleinere Position ist leichter zu halten, während die Umkehr sich Zeit lässt.
 - Mehrere Zeitrahmen zu nutzen ist der Kern des Triple Screen.
+- Ein häufiger Fehler ist, nicht zu warten, bis eine Aktie genau richtig läuft, bevor man hineinspringt. Dadurch kann die ganze wichtige Bewegung verpasst werden, durch sorglose Wahl oder durch Unfähigkeit zu warten.
+- Die Vorbereitung einer wichtigen Bewegung braucht beträchtliche Zeit. Tage, Wochen oder Monate.
+- Bis alle Prinzipien gelernt und koordiniert werden können, wird im Einklang mit dem herrschenden Trend operiert und nicht gleichzeitig auf beiden Seiten. Gegen den Trend zu gehen verlangt Können, Erfahrung und volle Selbstbeherrschung, um solche Trades auszuführen, zu halten und zum Schluss zu bringen.
+- Eine neutrale Aktie, die keinen konsistenten Trend vergleichender Stärke entwickelt, wird weiter gemieden, auch wenn andere Papiere gehalten werden.
+- Es braucht Geduld zu beobachten und zu warten und die Zeit abzuwarten, damit beim Engagement der Stop dort liegt, wo das Risiko im richtigen Verhältnis zum angezeigten wahrscheinlichen Gewinn steht.
+- Wird eine logische Kauf- oder Verkaufsgelegenheit verpasst, bleibt man neutral, bis die nächste Chance kommt.
+- Andere Gelegenheiten kommen täglich, wöchentlich oder monatlich. Eine neutrale Lage kann eine davon kosten.
+- Die großen Interessen erzwingen die Sache nicht, wenn die Bedingungen ihre Pläne nicht begünstigen, und lassen den Markt häufig ruhen, um zu sehen, was er allein tut.
+- Es ist ein Fehler anzunehmen, man müsse immer long oder short im Markt sein oder immer einen bullischen oder bärischen Schluss erreichen und habe nur die Wahl zwischen diesen beiden.
+- Eine neutrale Position ist wichtig, weil es ebenso entscheidend ist zu wissen, welche Aktien zu meiden und wann draußen zu bleiben ist, wie zu wissen, welche zu kaufen oder zu verkaufen und wann einzusteigen ist.
+- Nach Abschluss einer Kampagne klärt der Wechsel in die neutrale Position den Kopf.
+- Ist der Markt vorübergehend schwach oder zeigen einzelne Auswahlen, dass sie vor dem Anstieg zurückweichen, wird die Reaktion zu Ende abgewartet und dann gekauft.
+- Der durchschnittliche Trader und Investor lässt den Ticker und die Büros der Broker beiseite und entscheidet abends oder frühmorgens in der Ruhe zu Hause nach der Tagesaktion, wie sie ein Wave Chart der Tape Readings im Detail zeigt.
+- Kurzer Schwunghandel wird erst nach langer Übung und reichlich Erfahrung gewagt.
+- Eine beobachtete Aktie wird erst gekauft oder leerverkauft, wenn der Gefahrpunkt feststeht, die Gewinnmöglichkeit berechnet ist und der wahrscheinliche Gewinn das Risiko um mindestens drei zu eins überwiegt.
+- Lassen sich diese drei Bedingungen nicht herstellen, wird eine andere Gelegenheit gesucht, bei der sie bestehen. Auf diese Gelegenheiten zu warten zahlt sich aus.
+- Der Stop wird nicht übereilt nach oben oder unten geschoben. Besser einen Punkt riskieren als zwei oder drei, aber erst wenn Unterstützung und Widerstand sich als Leitfaden ausgebildet haben.
+- Ungeduld beim Beginn, also schlechtes Timing und das Nichtwarten auf hinreichend schlüssige Zeichen, ist der erste Grund, warum Stops zu oft getroffen werden.
+- Mit dem Handeln und mit Ergebnissen wird nicht geeilt. Vor dem ersten Papiergeschäft muss die Methode gründlich verstanden sein, und die Papiergeschäfte laufen so lange, bis das Urteil sicher ist, bevor ein Dollar riskiert wird.
+- Ein fertiger Operator wird man nicht in wenigen Wochen oder Monaten. Bullenmärkte dauern manchmal Jahre. Erst wird gekrochen, dann gegangen. Der Markt bleibt da.
+- Wichtige Bewegungen brauchen Zeit zur Vorbereitung und zur Durchführung. Ein Engagement im Monat mit Gewinn ist besser als tägliches Handeln mit Nettoverlust. Der Kauftag ist nicht immer der Verkaufstag.
+- Geduld ist im Büro des Brokers schwer und leichter, wenn abends oder im eigenen Raum eine Stunde dem Studium und der Planung gehört.
+- Eine Aktie wird nicht gekauft, nur weil sie bullisch steht, und nicht leerverkauft, nur weil sie bärisch steht. Gewartet wird, bis die Vorbereitung zu Ende ist und sie am äußeren Ende des Sprungbretts steht. Bis dahin überlässt man sie anderen, damit das Geld nicht in matten Aktien gebunden wird und man nicht hinausgeworfen wird, weil der Einstieg zu früh war.
+- Werden die Stops nach einiger Zeit zu häufig getroffen, wird wählerischer entschieden. Nur die besten Gelegenheiten werden genommen, und auf sie wird gewartet. Der Einstieg liegt so nahe am Gefahrpunkt, wie Chart oder Tape ihn zeigen.
+- Geduld gehört zu den nötigen Eigenschaften neben Urteil, Selbstvertrauen, Mut, Klugheit und Biegsamkeit. Starre Selbstbeherrschung ist die halbe Schlacht.
+- Geduld ist unentbehrlich: warten auf die Gelegenheiten, zusehen, wie sie sich entwickeln, und auf einen erheblichen Gewinn warten. Livermore wurde erst ein großer Händler, als er lernte, die Position durch Rallys oder Reaktionen zu halten, bis solide Gründe zum Schließen vorlagen.
+- Wer fünf Punkte mitnimmt, wo in mehreren Fällen zehn oder zwanzig möglich waren, dem fehlte wahrscheinlich die Geduld. Die Charts zeigen, dass erst bei klaren Zeichen hätte geschlossen werden dürfen, dass der Schwung vollendet und zur Umkehr bereit ist.
+- Überschüssige Kasse ist kein Grund zur Eile. 5.000 Dollar, die drei Monate ungenutzt liegen, kosten bei 6 Prozent 75 Dollar Zins. Ein gutes Engagement im Jahr bringt ein Vielfaches. Ein hastiger Trade kann zwölf Monate Zins kosten und das Vertrauen erschüttern.
+- Nach einem erheblichen Gewinn an einem auslaufenden Markt wird nicht eilig zurückgekauft. Die letzten Punkte und den letzten Achtel überlässt man anderen. Zurückgekauft wird bei richtigem Verhalten auch tiefer, selbst nach sechs Monaten oder einem Jahr.
+- Gewartet wird, bis die Lage reif für einen entschlossenen Vorstoß ist. Dann wird prompt gehandelt. Nicht debattiert wird, bis die Sicherheit 100 Prozent beträgt, denn dann hat die Bewegung begonnen. Dem entwichenen Lauf wird nicht nachgerannt.
+- Man muss nicht immer im Markt sein. In Abständen ist das Geld vollständig flüssig und die Position neutral, damit die Sicht frisch bleibt.
+- Ist der Trend zweifelhaft, lautet der beste Rat, nichts zu tun, Tage oder Wochen lang. Das Ziel ist ein großer Gewinn am Jahresende nach Verlusten, Kommissionen und Kosten. Manche verpflichten sich nur wenige Male im Jahr und räumen gewöhnlich ab.
+- In einem Jahr mit wenig Zeit für den eigenen Handel gab es drei Engagements, keines mit Verlust. Der Gewinn war das Siebenfache des ursprünglich auf Margin eingesetzten Kapitals, und zusätzliche Margin war nicht nötig.
+- Nicht mit einem einzelnen Stück des Lehrgangs handeln, bevor er einmal ganz gelesen ist. Die Folge ist lesen, studieren, lernen, auf Papier üben, bis es sitzt, und erst dann in kleinen Posten beginnen. Vor dem ersten Papiergeschäft wird gründlich verstanden, und der Papierhandel läuft, bis das Urteil sicher ist, bevor ein Dollar gewagt wird.
 
 ## Risiken und Grenzen
 

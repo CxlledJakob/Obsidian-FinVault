@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Stop Order
@@ -40,6 +40,26 @@ aktualisiert: 2026-12-14
 - Die meisten Plattformen haben eine Kontingenz: Wird der Buy-Stop ausgeführt, wird sofort der Sell-Stop eingestellt.
 - Wird der Buy-Stop am Folgetag nicht ausgeführt, kann am Abend der passende Buy-Stop für den nächsten Tag neu gesetzt werden, wenn die Bedingungen noch gelten.
 - Ein Alert auf die Momentumumkehr ersetzt das dauernde Beobachten. Danach werden die Stop-Orders gelegt, und der Markt führt den Buy-Stop aus oder nicht.
+- Eine Stop-Order, gewöhnlich Stop-Loss-Order genannt, ist der Auftrag an den Broker, ausgeführt zu werden, sobald ein Lot von 100 Aktien oder mehr dieser Aktie zu einem festgesetzten Preis umgeht. Sie kauft oder verkauft dann zum Markt.
+- Das Wort Stop unterscheidet sie von einem gewöhnlichen Kauf oder Verkauf. Long bei 50: Verkauf von 100 XYZ zu 47 7/8 Stop, Verkauf zum Markt, sobald 47 7/8 berührt wird. Short bei 50: Kauf von 100 XYZ zu 52 1/8 Stop, Eindeckung zum besten danach erhältlichen Preis.
+- Stop-Orders gelten gewöhnlich als Good till cancelled, also bis zum Widerruf oder bis zur Ausführung. Macht der Broker das nicht von selbst, wird GTC verlangt, solange die Position offen ist.
+- Statt GTC können sie Good this week oder Good this month sein. Die Befristung verhindert, dass eine vergessene GTC-Order noch steht, nachdem die Position geändert wurde. Nicht ausgeführte Befristungen müssen zu Beginn der nächsten Woche oder des nächsten Monats erneuert werden, solange man long oder short bleibt.
+- Ein Brief an den Broker, alle Stop-Orders bis auf Widerruf zu behandeln, und seine schriftliche Bestätigung verhindern den Einwand, der Stop habe nur für den Tag gegolten. Wer wöchentlich oder monatlich erneuert, stellt diesen Brief nicht aus.
+- Mit Eingang der Order haftet der Broker persönlich für die Ausführung. Unterlässt er sie, ersetzt er den dadurch entstandenen Verlust.
+- Vier Verwendungen: Risiko begrenzen, Risiko verringern, Gewinne sichern und neue Trades über oder unter dem laufenden Markt beginnen.
+- Ein Buy-Stop, der einen neuen Long über dem Markt eröffnet, kann auf dem Parkett liegen. Ein Sell-Stop, der einen neuen Short unter dem Markt eröffnen soll, ist nach einer Börsenregel dort nicht zulässig und wird als Auftrag geführt, zum Markt leerzuverkaufen, sobald das Tape den Kurs berührt.
+- Beispiel für den Einstieg von oben: Kauf von 10 ZYX zu 32 1/8 Stop. Wird 32 1/8 nicht berührt, gibt es keine Ausführung. Bedingungen dafür sind das Ende der Akkumulation auf dem Sprungbrett, der Hinge im toten Punkt oder eine Handelsspanne, deren bisheriger Widerstand bei einem Bruch einen Markup einleiten würde.
+- Ist man Long 100 zu 61 und liegt der Gefahrpunkt bei 59 3/4, kann die Order 200 XYZ zu 59 3/4 Stop verkaufen, um bei einem Bruch aus dem Long heraus und short zu sein.
+- Die Ausführung kann schlechter sein als der Stop. Stop 58 bei einem Long, bestes Gebot 57 3/4: das Round Lot geht zu 57 3/4, wenn 57 7/8 nicht zu bekommen ist. Das Odd Lot wird zum Round-Lot-Preis abzüglich des Händleraufschlags ausgeführt, bei einem Umsatz von 58 also zu 57 7/8.
+- Die Stop-Order ist der größte Schutz gegen Gefahr und eine Versicherung gegen große Verluste, Urteilsfehler und unvorhergesehene Fälle.
+- Neue Trades per Stop sollte nur beginnen, wer viel Erfahrung hat und genau weiß, was er tut. Sonst droht das Gesägtwerden.
+- Die Nutzung wird nie aufgegeben. Sehr wenige taten es 1929. Mehrere Verluste von 100.000.000 Dollar entstanden ohne Stop-Orders.
+- Die Zusatzlots einer Pyramide werden auf Stop gekauft oder verkauft, damit die Order von selbst ausgeführt wird, sobald der Kurs den genannten Preis berührt.
+- Jedes Lot trägt eine eigene Stop-Order. Der erste Stop liegt etwa drei Punkte oder weniger vom ersten Kurs, jeder weitere etwa drei Punkte von seinem Kurs. Im beschriebenen Short wird der Stop des Anfangspostens um einen Punkt je Punkt Rückgang gesenkt, und kein Zusatzstop darf über diesem Stop stehen.
+- Auf jedem Trade der Kurzschwung-Kampagnen lag ein Stop. Deshalb blieben die fünf oder sechs Verlustkampagnen klein.
+- Rat, der etwas taugen soll, liefert die richtigen Stop-Kurse mit, und der Markt wird fortlaufend beobachtet, damit diese Stops nach Anweisung wandern. Ein bloßes Kaufen Sie diese Aktie ist ein unvollständiges Stück und schlimmer als nutzlos.
+- Ein heute bullisches Zeichen kann morgen falsch sein, und die technische Lage einer Aktie kann sich in jedem Moment ändern. Der Stop ist deshalb Teil einer fortlaufenden Reihe von Anweisungen zu demselben Trade.
+- In fast allen Fällen gehen die gewöhnlichen Orders zum Markt. Die Ausnahme von dieser Regel sind die Stop-Orders.
 
 ## Voraussetzungen
 

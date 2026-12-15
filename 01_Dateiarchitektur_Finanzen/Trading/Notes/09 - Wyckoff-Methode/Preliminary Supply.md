@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/09 - Wyckoff-Methode/09 - Wyckoff-Methode|09 - Wyckoff-Methode]]"
 weitere_hauptthemen: []
 unterthema: "Distributionsstruktur"
@@ -10,19 +10,21 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-15
 ---
 
 # Preliminary Supply
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Preliminary Supply ist einer der Verkaufstests und wird aus Vertikal- und Figure-Chart bestimmt.
 
 ## Kernaussagen
 
+- Vorläufiges Angebot um die Dezember-Hochs wird vorläufig bestätigt, indem der Aufwärtsschritt von A nach B bricht.
+- Die Rally am 30. Dezember auf 25 1/2 mit weniger als der Hälfte des vorherigen Tagesumsatzes wird, neben den anderen vorläufig bärischen Symptomen, als mögliche Erschöpfung der Nachfrage und als zusätzliche bärische Anzeige gelesen.
+- Die Utility-Gruppe gibt den Operatoren in der Aktie keine Unterstützung; der Durchschnitt bleibt in der Zone 33-36 ohne erkennbare Neigung, nach oben auszubrechen.
 
 ## Funktionsweise
 
@@ -35,6 +37,9 @@ aktualisiert: 2026-10-26
 
 ## Regeln und Kriterien
 
+- Die Verkaufstests werden gewöhnlich auf einen Durchschnitt oder einen Titel nach einem Anstieg angewandt, die Kauf-Tests nach einem Rückgang.
+- Die Verkaufstests dieser Liste sind: Ziel auf der Oberseite erreicht; bärische Aktivität, Volumen auf Reaktionen zunehmend und auf Rallys abnehmend; Preliminary Supply; schwächer als der Markt, auf Reaktionen ansprechend und auf Rallys träge; gebrochener Aufwärtsschritt, also verletzte Unterstützungslinien; tiefere Tops; tiefere Unterstützungen; sich bildende Krone als seitliche Bewegung; geschätzter wahrscheinlicher Gewinn größer als das angezeigte Risiko.
+- Vor dem Verkauf muss der aus dem Figure-Chart-Ziel geschätzte Gewinn mindestens das Dreifache des Risikos eines richtig platzierten Stops betragen; den Stop setzt der Vertikalchart.
 
 ## Risiken und Grenzen
 

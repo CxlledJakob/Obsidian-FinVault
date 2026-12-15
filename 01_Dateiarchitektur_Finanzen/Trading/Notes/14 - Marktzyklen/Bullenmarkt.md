@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Bullenmarkt
@@ -166,6 +166,27 @@ aktualisiert: 2026-12-14
 - Die meisten Spekulanten sind dauerhafte Bullen. Hedger dominieren tendenziell die Short-Seite.
 - Vor 1929 konnten Spekulanten Aktien auf 10 Prozent Margin kaufen. Das funktionierte in Bullenmärkten großartig und zwang in Rückgängen zur Liquidation, was den Markt in Bärenmärkten weiter drückte.
 - Wird das Angebot knapp oder steigt die Nachfrage, zahlen die Leute für die nahen Monate auf, und die Prämie der fernen Monate schrumpft.
+- Ein Bullenmarkt beginnt auf dem tiefsten Niveau einer Panik oder Depression. Von unten nach oben und von oben nach unten macht die Hauptschwingung einen vollständigen Zyklus.
+- Die Zyklen seit 1911 stehen auf dem monatlichen Vertical-Trend-Chart des New York Times Average.
+- Im Bullenmarkt liegen die meisten Trades auf der Long-Seite. Wird das im Allgemeinen befolgt, steigen die Gewinnchancen erheblich.
+- Kauft man im Aufwärtstrend auf einer Ausbuchtung und der Kurs läuft danach dagegen, gibt der Aufwärtstrend bei Geduld wahrscheinlich einen Gewinn.
+- Monate vor dem Höhepunkt im September 1929 fielen viele einzelne Aktien, während der Haupttrend nach den Durchschnitten einer großen Zahl von Aktien noch aufwärts war. Manche Titel wurden liquidiert, andere machten neue Hochs, und die frühen Abwärtsläufer waren die Vorboten des großen Wendepunkts.
+- Aktien steigen in vorstoßenden Zyklen weniger einheitlich, als sie in fallenden Märkten fallen.
+- Wochen- und Monats-Vertical-Charts helfen, die gegenwärtige Lage zum allgemeinen Trend zu beurteilen, also zu den großen Bullen- und Bärenzyklen.
+- Am wichtigsten ist, das endgültige Hoch eines Bullenmarktes bestimmen zu können, danach das Hoch der Zwischenschwingungen und zuletzt das Hoch der kleinen Bewegungen.
+- Die Ausbildung ist nicht vollständig, bevor man an der Spitze eines Booms oder einer zwischenzeitlichen Bullenbewegung alle Long-Aktien verkauft und short geht. Das verlangt Übung, Training, Erfahrung, große geistige Beweglichkeit und absolute Beherrschung der Gefühle.
+- Bullenmärkte setzen sich aus vielen Schwingungen von 10 bis 20 Punkten oder mehr zusammen. Die Bewegungen von 10 und 20 Punkten bestehen aus Wellen von 3 bis etwa 5 Punkten.
+- Ist der Trend als aufwärts entschieden, handelt man weiter auf der Long-Seite, bis eine Trendänderung angezeigt ist oder der Trend zweifelhaft wird. Im Zweifel ist man aus dem Markt.
+- Steigendes Volumen auf den Rally-Tagen ist ein Kennzeichen des bullischen Trends.
+- Vier Tage mit höheren Hochs, höheren Tiefs und höheren Schlüssen bei allmählich steigendem Volumen sind bullisches Verhalten.
+- Am 9. Januar hält man die Long-Position weiter, obwohl eine korrigierende Reaktion naht, solange keine wichtige Distribution angezeigt ist.
+- Ein Bärenmarkt, der vom September 1929 um etwa 312 auf 79 im Oktober 1931 gefallen ist, kann nicht unbegrenzt weitergehen. Aus einer gewaltsamen Erholung ist nicht sofort zu schließen, dass ein Bullenmarkt im Gang ist. Man wartet und studiert die Durchschnitte und die übrigen Aufzeichnungen.
+- Nach einem solchen Rückgang sollte ein echter Bullenmarkt normalerweise irgendwo um das erreichte Niveau beginnen, vorbereitet durch eine Phase der Flaute. Positiv zu sagen, dass er dort beginnt, wäre reine Vermutung. Der Markt sagt, wann eine langfristige Investmentposition zu nehmen ist.
+- Bullenmärkte beginnen gewöhnlich mit Anstiegen in den Führern, den eingeführten Papieren höherer Güte und höheren Preises. Die am besten informierten großen Interessen beherrschen diese Aktien und spiegeln ihre Haltung durch Operationen in den Führern. Setzt sich der Anstieg der Führer fort, beginnen große unabhängige Operatoren bullische Operationen in den zweitrangigen Werten und Spezialitäten. Das Publikum kommt durch bullische Demonstrationen und die wiederbelebte Aktivität herein, und dann ziehen die billigeren und spekulativeren Aktien nach.
+- Bullenmärkte werden durch einen Rotationsprozess aufgebaut. Die Nachfrage wandert von Woche zu Woche, von Tag zu Tag und sogar von Stunde zu Stunde von Gruppe zu Gruppe und von Aktie zu Aktie.
+- Nach einem langen Anstieg werden die Preisbewegungen zunehmend selektiv und gemischt. Sehen die großen Interessen, dass manche Industrien etwa den Höhepunkt der Prosperität erreicht haben, beenden sie dort ihre spekulativen Kampagnen und wenden sich den Nachzüglern zu, in denen noch Raum für Verbesserung ist.
+- Die Anfänge eines Bullenmarkts dürfen nicht mit gewöhnlichen technischen Rallyes in einem Bärenmarkt verwechselt werden. Aus einer überverkauften Lage können die empfindlichen Führer und die schnelleren spekulativen Typen scharf aus einem Selling Climax rallyen, während die Mehrheit der übrigen Werte träge rallyt.
+- Eine Teilausnahme war der Anstieg Juli bis August 1932 von den Tiefs 1929 bis 1932. Die Aktien waren auf absurde Extreme gedrückt und liefen schneller und relativ gleichförmiger, weil der Rebound weitgehend eine technische Korrektur einer in fast allen Aktien übertrieben überverkauften Lage war.
 
 ## Funktionsweise
 
@@ -191,6 +212,7 @@ aktualisiert: 2026-12-14
 ## Risiken und Grenzen
 
 - Auf Margin und per Leerverkauf ist das Ausnutzen der großen Schwünge undurchführbar. Der Marginhändler braucht unmittelbare Ergebnisse, schwimmt mit der Flut und hofft, den Wendepunkt genau zu treffen und den Schlag im Augenblick davor umzukehren. Darin hat er selten Erfolg, und seine typische Erfahrung ist vorübergehender Erfolg, der in völligem Desaster endet.
+- Es ist ein Fehler, die Nachzügler einer Gruppe zu handeln, nur weil der Führer zu hoch sei. Manche anderen Aktien können für Moves vorbereitet sein, die erst kommen, wenn der Führer fertig ist. Dann wird vom Führer, wenn sein Schwung dem Ende nahe scheint, auf die nächstbesten Werte gewechselt, die noch nicht voll in Linie mit seinem Anstieg sind. Jede Lage ist für sich zu wiegen.
 
 ## Beispiele
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Trailing Stop
@@ -22,6 +22,12 @@ aktualisiert: 2026-12-14
 
 ## Kernaussagen
 
+- Der Stop der Long-Position wird so angehoben, dass er etwa einen Punkt unter jedem der aufeinanderfolgenden Reaktionstiefs vom 3. April, 18. April und 8. Mai bleibt.
+- Danach kann er etwas unter die Halbwegmarke zwischen dem Hoch von 18 und dem letzten Unterstützungspunkt bei 15 1/8 vom 15. Mai gezogen werden, während auf Distribution oder ungebrochene Stärke geachtet wird.
+- Der Stop der Short-Position wird, als die Aktie am 17. Juni einbricht, auf einen Bruchteil über das Rallyhoch von Mitte Juni gesenkt und danach auf 15 5/8, um eine weitere 50-prozentige Erholung des unmittelbar vorangehenden Rückgangs zu erlauben.
+- Beim Short am 27. Mai liegt der Stop etwa einen Punkt über dem Extremhoch des Mai.
+- Sieht man den Volumenstoß vom 15. Juli möglicherweise als Buying Climax, wird der Stop des Kaufs bei 14 auf den Einstand angehoben und auf weitere Anzeichen gewartet.
+- Nach dem Shake-out liegt der anfängliche Stop etwa bei 7 3/8, ungefähr einen halben Punkt unter dem Extrempunkt, auf jedem der genannten Einstiege gleich.
 
 ## Funktionsweise
 
@@ -47,6 +53,8 @@ aktualisiert: 2026-12-14
 
 ## Anwendung im Trading
 
+- Nach der Rally auf 65 wird der Short-Stop auf etwa 66 5/8 herabgesetzt.
+- Die schwache Rally auf 59 gibt einen neuen Widerstandspunkt; fällt der Preis auf 56, wird der Stop auf einen Bruchteil über 60 gesenkt.
 
 ## Regeln und Kriterien
 
@@ -76,6 +84,46 @@ aktualisiert: 2026-12-14
 - Ein anständiger Buchgewinn darf nicht in einen Verlust umschlagen. Wurde der Stop nicht rechtzeitig angehoben, ist die zulässige Antwort ein kleiner Verlust sofort oder weiteres Halten, nicht ein tieferer Stop.
 - Nach dem kleinen Ausstieg wird die Aktie weiter beobachtet. Profis setzen oft mehrere kurze Stiche, bevor der Trade in ihre Richtung läuft. Kommissionen sind billig, Hartnäckigkeit zahlt sich aus.
 - Der katastrophale Hard Stop bleibt liegen, auch wenn der engere Soft Stop im Kopf nachgezogen wird. Er ist die letzte Grenze, die nicht erwartet wird, und steht GTC.
+- Nach der Rally vom 20. Januar werden die Stops der neuen und aller vorherigen Long-Verpflichtungen auf etwa einen Punkt an das Unterstützungsniveau vom 16. bis 19. Januar angehoben.
+- Nach dem Markup vom 9. Februar werden die Stops auf einen Kurs innerhalb etwa eines Punktes der Tiefs der Handelszone vom 23. Januar bis 7. Februar angehoben, weil der Anstieg das Niveau 151 klar als neue und kritische Unterstützungslinie bestimmt.
+- Am 17. Februar sieht ein gescheiterter Lauf auf ein neues Hoch, mit Schluss fast am Tief und spürbar höherem Volumen als in den drei Sitzungen davor, zunächst nach einem Buying Climax vor dem Ende des Anstiegs aus, und die Stops der Long-Trades werden herangezogen.
+- Nach dem Mark-up werden die Long-Stops auf etwa einen Punkt der Tiefs der verlassenen Handelszone angehoben, sobald dieser Anstieg das Niveau als neue kritische Unterstützung definiert.
+- Nach substanziellem Anstieg und mehreren Tagen ohne Fortschritt bei hohem Volumen werden die Long-Stops auf einen Punkt des jüngsten Tiefs nachgezogen. Wirkt der Volumenschub klimaktisch, liegen sie einen oder zwei Punkte bei den Tiefs dieses Tages.
+- Sind zur primären Distribution sekundäre Verkäufe auf der Rallye gekommen, werden die Short-Stops auf 1 oder 2 Punkte über die Hochs dieser Rallye nachgezogen.
+- Beim Bruch in neues Tiefgebiet werden die Stops aller Shorts auf ein oder zwei Punkte über die Hochs des Vortags nachgezogen, zusammen mit den Stops der Pyramidenverkäufe.
+- Am toten Zentrum werden die Short-Stops auf etwa einen Punkt über eine halbe Erholung vom Tief reduziert, nur gegen einen unerwarteten Trendwechsel. Bei möglicher korrektiver Rallye genügt ein oder zwei Punkte über die Teilrallye-Marke.
+- Nach einem kleineren Selling Climax werden die Short-Stops auf die Höhe der ursprünglichen Verkaufspreise gezogen, nach dem nächsten Rückgang auf etwas über das folgende Rally-Hoch, und nach dem weiteren Drop auf etwa einen Punkt über den nächsten Widerstandspunkt.
+- Steigt das Volumen nach langem Fall ohne ernsthafte Unterbrechung stark an, werden die Stops eng an die temporären Rally-Hochs der letzten Tage gezogen, weil eine scharfe Rallye oder ein Wendepunkt nahe sein kann.
+- Nach dem dritten Kauf bei 36 werden die Stops der ersten 200 auf 32 7/8 angehoben, weil die letzte Reaktion um 34 einen Widerstandspunkt gebildet hat.
+- Nach dem Lauf auf 40 kommen alle Stops auf einen Bruchteil unter 35, bei 46 auf etwa 40 5/8 und nahe 51 auf 48 7/8.
+- Nähert sich der Move dem angezeigten Höhepunkt, werden die Stops etwa 3 Punkte unter der jeweils höchsten berührten Zahl gehalten; beim Lauf auf 60 liegt der Stop unter 57 und bei anhaltendem Großvolumen auf einen Bruchteil unter 58.
+- Auf der Short-Seite werden die Stops auf einen Bruchteil über 58 nachgezogen, weil 57 die letzte Angebotslinie ist, und bei abflachender Bewegung um 50 weiter auf 55 5/8 und dann 52 1/8.
+- Nach jedem weiteren Markup wird der Stop auf etwa einen Punkt unter die Tiefs der Ruhezonen nachgezogen: unter den 23. November, unter die Zone vom 30. November bis 8. Dezember und unter den 11. Dezember.
+- Danach wird der Stop auf innerhalb eines Punkts der Unterstützung vom 16. Dezember angehoben, um zu sehen, ob Distribution entsteht oder der Anstieg verdaut und das Ziel 30 weiter versucht wird.
+- Die Stops der ersten Short-Position werden auf einen Preis knapp über dem Hoch von 12:20 Uhr herangezogen; das zweite Los wird auf dieselbe Marke gestoppt.
+- Wird am Tief der Bewegung nicht eingedeckt, werden die Stops so weit nachgezogen, dass der größte Teil des Gewinns gesichert ist, ohne weitere Gewinne abzuschneiden.
+- Am Tief N um 14:55 Uhr bei 377 darf zum Markt gedeckt werden, wenn die Studien eine Drehung nach oben nahe diesem Niveau anzeigen. Fehlt dieser Hinweis, gilt dasselbe Nachziehen der Stops.
+- Sobald es gefahrlos geht, wird der Stop so nachgezogen, dass er Kommissionen und Steuern deckt, und danach umsichtig weiter, solange der Markt zugunsten läuft, um den Gewinn zu schützen.
+- Das Risiko sinkt, wenn das Verhalten erlaubt, den Stop näher an den Markt zu legen als anfangs. Besser einen Punkt riskieren als zwei oder drei. Zu hastig wird er nicht nach oben oder unten geschoben.
+- Unterstützung und Widerstand, die sich ausbilden, sind der Leitfaden für das Setzen und Ändern der Stops.
+- Eine gute Regel legt den Stop eines Long einen halben oder dreiviertel Punkt über den Einstand, sobald der Markt das gefahrlos hergibt, und den Stop eines Short entsprechend unter den Verkaufspreis. Ein halber Punkt deckt gewöhnlich die Kommission des Round Lot, dreiviertel Punkt die des Odd Lot.
+- Sobald der Stop Einstand oder Verkaufspreis und die Kommissionen deckt, ist kein Risiko mehr offen, und die Erwartung ist der angezeigte Gewinn.
+- Gewinne werden mit Stop-Orders geschützt, weil niemand weiß, wann eine Gegenbewegung den Papiergewinn auslöscht. Selbst 3 Punkte sollten selten zum Verlust werden, bei der Anlage wie beim Trade.
+- Nach einer ersten Bewegung von 10 Punkten ab Akkumulation oder Distribution ist gewöhnlich eine Gegenbewegung von 3 bis 5 Punkten einzuplanen. Je größer die erste Bewegung, desto größer die erwartete Rally oder Reaktion.
+- Wer 20 Punkte erwartet, sichert trotzdem einen Teil der 10 Papierpunkte. Ein Anstieg von 60 auf 70 kann als Nächstes auf 50 laufen. Die Bewegung kann ein Strohfeuer gewesen sein.
+- Ein Stop wird nie so geändert, dass das Risiko steigt. Geändert wird nur, um Risiko zu verringern, Risiko zu beseitigen oder einen Teil des Papiergewinns sicher zu machen.
+- Im kurzen Schwung auf 3 bis 5 Punkte wird der Stop schneller zur Risikosenkung nachgezogen als im Zwischenschwung von 10 bis 20 oder mehr Punkten. Dort muss Raum bleiben für normale Korrekturrallys und -reaktionen und für Schrittwechsel, damit kleine Umkehren eines bestehenden Trends einen nicht hinauswerfen.
+- Die weitere Anpassung folgt dem ursprünglichen Zweck des Engagements und dem späteren Verhalten der Aktie und des Marktes im Ganzen.
+- Je weiter die Aktie zugunsten läuft, desto näher kommt sie dem Reaktions-, Rally- oder Wendepunkt, und desto näher am Markt muss der Stop liegen.
+- Bei einer gerechneten Bewegung von 15 Punkten wird nicht der letzte Punkt gehalten. Bei 10 oder 12 Punkten Papiergewinn wird der Stop dicht hinter den Kurs gezogen, sobald Zögern oder erste Umkehrzeichen da sind. Je stärker das Zögern, desto enger der Stop.
+- Ein Stop innerhalb etwa eines Punkts oder auf dem vom Verhalten angezeigten Kurs lässt weiteren Gewinn zu und sichert das meiste bereits Aufgelaufene. Selbst schließen schneidet weiteren Gewinn ab.
+- Im Allgemeinen ist es befriedigender, selbst nach dem Verhalten zu schließen, weil der Stop eines Long auf einer Abwärtswelle ausgeführt wird, also in der Schwäche, und der Stop eines Short auf einer Aufwärtswelle, also in der Stärke. Gutes Urteil beginnt Longs und deckt Shorts auf Abwärtswellen und schließt Shorts oder beendet Longs auf Aufwärtswellen.
+- Die Differenz zwischen diesem Schließen und dem Ausstoppen ist die Versicherungsprämie, kein Verlust. Läuft die Aktie günstig, wandert der Stop, bis das Risiko sinkt, wegfällt und ein Teil des Papiergewinns feststeht.
+- Beim Aufstocken im Short wird der Stop auf den Anfangsposten von 300 Stück um einen Punkt gesenkt für jeden Punkt, den die Aktie fällt. Die Stops der hinzugekommenen Lots werden so nachgezogen, dass keiner über dem Stop des Anfangspostens steht.
+- Dieselbe Nachziehung gilt, wenn mit 100 Stück begonnen und je Punkt in der günstigen Richtung 10 Stück ergänzt werden. Jedes Lot behält seinen eigenen Stop, anfangs etwa drei Punkte von seinem Kurs.
+- Die Pyramide wird geschlossen, wenn Tape oder Chart die Zeit anzeigen, nach derselben Regel wie jeder andere Trade, nicht erst dadurch, dass der nachgezogene Stop fällt.
+- Fünf Punkte mitzunehmen, wo der Chart zehn oder zwanzig hergab, heißt zu früh schließen. Durch Rallys oder Reaktionen wird gehalten, bis ein solider Grund zum Schließen vorliegt.
+- Die Stops wurden nicht gemäß den Anweisungen nachgezogen.
 
 ## Risiken und Grenzen
 

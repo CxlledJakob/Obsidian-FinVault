@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-15
 ---
 
 # Distribution
@@ -44,6 +44,122 @@ aktualisiert: 2026-11-29
 - Nach der Vermutung zum negativen Volumen spiegelt die Marktrichtung an ruhigeren Tagen mit fallendem Volumen die Distribution, also den Verkauf der Informierten, oder deren Akkumulation.
 - Distribution ist nach Goodman (1968) der Verkauf der Klugen, die früh gekauft haben, an die Dummen, die spät gekauft haben.
 - Im informellen Theorem des Chartismus von Goodman (1968) ist die Distribution eine eigene Phase neben Akkumulation und Liquidation, und die drei Phasen entsprechen eins zu eins den Perioden des Modells.
+- Das Ziel der finanzierenden Banker und der Händler ist, Aktien und Bonds zu möglichst hohen Preisen abzusetzen.
+- Der Absatz läuft über Vertriebshäuser und Syndikate, durch Privatverkauf, durch öffentliches Angebot und durch Börsennotierung.
+- An der Börse wird die Aktie beworben, indem man sie auf dem Tape aktiv macht. Wird der Preis angehoben und die Umsätze groß gemacht, zieht die Aktivität Käufer an, und die Führenden können ihre Stücke abgeben.
+- Der Banker und die Händler haben die Papiere bar, in Diensten oder durch Übernahme bezahlt.
+- Nach dem Flotieren versuchen die Sponsoren einen stabilen Markt zu schaffen und den Preis zu stützen, so gut sie können, ohne zu viel Aktie zurückzunehmen.
+- Ist das Papier gründlich verteilt und interessieren sich genug Leute, sodass der Markt sich unter gewöhnlichen Bedingungen selbst trägt, können der ursprüngliche Banker, das Syndikat oder der Sponsor die Operationen einstellen und sich einem anderen Papier zuwenden.
+- Die Interessen verkaufen aus, nachdem sie die Linie akkumuliert und den Preis bei günstigen Bedingungen nach oben markiert haben.
+- Der Zeitfaktor zeigt, ob die Distribution langsam oder rasch verläuft, und ob Kauf oder Verkauf dringend oder gemächlich ist.
+- Tägliche Vertical Charts lassen Distribution und andere Phasen gesteuerter oder ungesteuerter Bewegungen besser erkennen.
+- An den allgemeinen Formationen der Figure Charts erkennt man die Distribution. Sogenannte Muster wie Untertassen, Körbe und Fulcrums sind damit nicht gemeint.
+- Die horizontalen Formationen sagen in vielen Fällen die ungefähre Punktzahl der folgenden Bewegung voraus und damit die wahrscheinliche Ausdehnung oder Bedeutung der Distribution.
+- An den Figure Charts lassen sich die Phasen des Heruntermarkierens mit Vorteil erkennen.
+- Wenn große Interessen zu verteilen beginnen, kann und soll man dasselbe tun.
+- Die Dauer der Distribution liest man am Zeitfaktor des Vertical Charts.
+- Die horizontalen Formationen zeigen die wahrscheinliche Ausdehnung oder Bedeutung der Distribution und die wahrscheinliche Distanz der folgenden Bewegung.
+- Der Wave Chart zeigt die Entwicklung der Distributionszonen.
+- Am 9. Januar gibt es noch keine Anzeichen wichtiger Distribution, deshalb wird die Long-Position trotz der nahenden Reaktion gehalten.
+- Das außergewöhnlich große Volumen des 10. und 11. Februar und das Ausbleiben eines wesentlichen weiteren Gewinns am hohen Volumen des 11. ist wie üblich ein Zeichen von etwas Distribution und einem Rücksetzer.
+- Am 11. Februar überwindet ein großes Angebot die Nachfrage: das Hoch liegt nur 1 Punkt über dem 10., der Schluss nur einen kleinen Bruchteil höher, bei großem Volumen.
+- Im Buying Climax dieses Kurses geben die größeren Operatoren einen Teil ihrer Linien auf der Kaufwelle des Publikums ab.
+- Außergewöhnlich großes Volumen plus das Ausbleiben materiellen weiteren Gewinns ist wie üblich ein Hinweis auf Distribution und einen Rücksetzer. Das Scheitern, einen schnellen Upthrust auf ein neues Hoch bei schwerem Umsatz zu halten, ist für Distribution charakteristisch, und der Volumenschub kann klimaktisch sein.
+- Sechs Tage ohne Fortschritt bei vergleichsweise hohem Volumen nach einem substanziellen Anstieg bringen den Markt in eine kritische Lage.
+- Nachfrage schlechter Qualität aus einer wachsenden Publikumsfolge, erkennbar an etwa 5.000.000 Aktien an drei aufeinanderfolgenden Tagen, erleichtert großen Interessen das Abladen guter Qualität zu vorteilhaften Preisen.
+- Distributionsanzeichen können früh einsetzen, während der Hauptanstieg weitergeht, um das Abladen der Aktien zu erleichtern, die damals noch nicht ausgetoppt hatten.
+- Auf dem Weg nach unten von den Hochs füllen die großen Interessen die Käufer mit dem Bestand, den sie in der Spanne nicht verkaufen konnten.
+- Hochtreiben nach langem Anstieg kann heißen, dass informierte Interessen die Distribution eilig abschließen, weil sie schlechte Nachrichten oder widrige Bedingungen kommen sehen. Diese Nachrichten erscheinen häufig eine Woche oder zehn Tage nach dem Rückgang. Die Interessen haben vorher verkauft und können zusätzlich short sein, um beim Publikumsschrecken Kaufkraft zur Stützung zu haben.
+- Zur primären Distribution kommt sekundäre Distribution auf der folgenden Rallye. Der spätere Rückgang soll im Verhältnis zum Ausmaß dieser Distribution stehen. Die Großen erzeugen nur so viel Erholung, dass Amateur-Shorts entmutigt und die Käufer der alten Zone eingesperrt bleiben, und verteilen auf Rallyes zu einem tieferen Hoch weiter.
+- Die Unfähigkeit, das Hoch der Rallye auch nur zu erreichen, nach mehreren Sessions des Zögerns knapp unter der vorigen Handelsspanne, ist die endgültige Bestätigung der Shorts und die Warnung an Investoren, die noch nicht verkauft haben.
+- Liegt eine Aktie über dem Wert und sehen die Interessen Trouble voraus, verkaufen sie auf bestimmten Niveaus alles, was sie können, stützen den Preis auf Reaktionen und laden auf Rallyes ab, bis sie bereit sind, ihn fallen zu lassen.
+- Starker Widerstand in einer Aktie, während der übrige Markt steigt, heißt, der Verkauf ist besser als der Kauf. Die Insider verkaufen, weil der Ausblick für diese Aktie sauer wird oder weil sie glauben, später auf einem tieferen Niveau reakkumulieren zu können.
+- Distribuieren große Interessen an den Hochs der Zwischen- oder Hauptschwünge oder auf dem Weg nach unten von den Extremhochs, narren sie das Publikum manchmal, indem sie die Preise einiger leicht beeinflussbarer Aktien schnell hochmarkieren oder einigen Führern Hypodermics setzen. Dieses Hochtreiben hält die bullische Atmosphäre, die nötig ist, damit das Publikum kauflustig bleibt, während andere Aktien abgeladen werden.
+- Erschöpfte Nachfrage zeigt sich, wenn die Mehrheit der Aktien auf solches Hochtreiben träge antwortet, wenn sie bei wiederholten Versuchen, die Rotation fortzusetzen, schnell zurückfällt, wenn die Führung eines Anstiegs von den anerkannten Führern zu den zweitrangigen Werten und zu den Cats and Dogs wechselt, oder wenn repräsentative Aktien der Stärke einiger künstlich stimulierten schnellen Movers nicht folgen.
+- Am Wendepunkt eines steigenden Marktes ermöglicht die Rotation der Stärke auf andere Aktien der Gruppe dem großen Operator, die eine Aktie, die er auf ihr Ziel markiert hat, unter der Deckung der Aktivität und Stärke der anderen abzuladen, ohne seine Angebote auf den Markt zu drücken.
+- Deshalb toppen einzelne Aktien einer Gruppe eine nach der anderen aus, und nicht alle Aktien berühren ihre Hochs oder Tiefs am selben Tag, in derselben Woche oder vielleicht demselben Monat. Deshalb führen oder beteiligen sich manche Führer einer Phase eines Bullenmarkts in seinen späteren Stadien nicht mehr aktiv.
+- Die Punkte der Unterstützung und die Punkte des Widerstands, ein von Wyckoff geprägter Ausdruck, sind deshalb so wichtig zu beobachten, weil an ihnen gestützt und auf Rallyes abgeladen wird.
+- Nach der halben Rückrally Richtung 71 flacht Bethlehem bei 64 bis 66 ab; die Rally trifft auf Angebot, und die Aktie wird wahrscheinlich in dieser Spanne gehalten, während die Verteilung abgeschlossen wird.
+- Acht Einträge auf 66 und elf auf den 65ern zeigen den Einbruch auf 58 und möglicherweise 55; das tiefere Hoch der nächsten Rally dehnt das Angebot auf der 64er-Linie auf 13 Punkte aus, mit 16 Punkten Möglichkeit in der Linie der 63er.
+- Ob die Spanne um 50 Akkumulation ist, bleibt zuerst offen, weil der Stopp bei 54 und der Fall von 8 Punkten auf ein neues Tief dem früheren Verteilungsmuster ähnelt.
+- Die 69er-Linie, auf acht gedehnt einschließlich einer Leerstelle, sagt, 72 oder 75 werden nicht geschafft und es geht zurück auf 61; die Aktie sagte die Wahrheit und fiel auf 60.
+- Ein Bruch auf 62 nach der Rally auf 65 warnt, dass auf diesem Anstieg von 5 Punkten weitere Verteilung vollzogen wurde; vier 64er zeigen ein weiteres 61, die breitere Linie 52 bis 50, und sechsundzwanzig Einträge über 64 öffnen 44 bis 40.
+- Hält der Kurs bei 61 nicht und erholt sich nur 2 statt normaler 4 Punkte, wird ein weiterer Rückgang auf 52 bis 50 angenommen.
+- Der schnelle Bulge auf 70 ist ein terminaler Thrust über das Hauptverteilungsniveau 63 bis 65, hält nicht und hebt den ganzen Anstieg von 61 in kurzer Zeit auf; er soll Shorts fangen, das Publikum beladen und eine überkaufte Lage erzeugen.
+- Bei U.S. Steel zählt die Linie über 149 bis 150 insgesamt 23 und verspricht 129, möglicherweise 126; 34 Wiederholungen der 147er einschließlich Leerstellen zeigen 118 bis 115, und zwölf 148er auf dem 3-Punkt-Chart mal 3 zeigen 112.
+- Eine Verteilungskampagne erschöpft die Kaufkraft im Großen, weil viel vom frei schwimmenden Angebot dann bei Tradern und dem Publikum liegt und Sponsoren sowie große Operatoren verkauft haben.
+- Wer vom Publikum noch hält, ist potentiell bärisch, weil er über kurz oder lang verkaufen muss und dieser Verkauf Druck auf den Markt bringt.
+- 1929 war der Markt mit Aktien gesättigt, deren Halter auf Gewinn aus waren, und die öffentliche Kaufkraft war erschöpft; als sie verkauften, fanden sie wenig Markt, und fallende Kurse zwangen oder erschreckten immer mehr in den Verkauf.
+- Jeder Verkäufer drückte die Preise und schwächte viele Hunderttausende von Konten; die Wirkung war kumulativ, der Markt konnte die gigantischen Angebote nicht absorbieren, und Zusammenbruch und Panik trafen jedes Geschäft auf der Welt.
+- Im kleineren Maßstab ist die Kaufkraft nach einem Zwischen- oder kleinen Aufschwung vorerst erschöpft; eine häufige Form davon sind überkaufte Lagen und Buying Climaxes, illustriert am Upthrust von Bethlehem Steel auf 70.
+- Ab Juli 1929 zeigte der Durchschnitt die Symptome wichtiger Verteilung: weite, zunehmend erratische Swings nach langem Anstieg von den Mai-Tiefs, häufige Hypodermics und ebenso heftige Rückfälle, sobald deren Wirkung nachließ.
+- Die Bewegungen wurden äußerst selektiv; rotierende Nachfrage in schnell laufenden, hochpreisigen Aktien hielt den Anschein der Stärke, während der Hauptteil träge reagierte und zahlreiche Titel vor dem Durchschnitt ausstoppten.
+- Die Bullenkampagne endete bei 311, dem Allzeithoch nach dem zweiten Spurt von 11 Punkten; danach schwang die Spanne von 293 bis 311 auf einen Apex bei etwa 300 zu.
+- In einer Distributionszone wird eine Angebotskraft gespeichert, die schließlich die schwächer werdende Nachfrage überwältigt und den Preis nach unten treibt, bis das Angebot erschöpft ist oder die Nachfrage wieder stark genug für ein vergleichbares Gleichgewicht, eine Trading Range, ist.
+- Auch eine Abwärtsbewegung bekommt einen Schwung, den sie hält, bis die ursprüngliche Angebotskraft nachlässt oder eine neue Kraft einen Trendwechsel erzwingt.
+- Nicht jede horizontale Formation ist Distribution; viele Stauzonen sind Handelszonen, die sich unbegrenzt hinziehen können, Zonen vergleichbaren Gleichgewichts mit nur kleinen Kräften.
+- Das Verhalten in der Stauzone ist zu prüfen, bevor die Formation wirklich als Distribution gilt.
+- Aktive Führungen lassen Außenstehende am liebsten hinein, wenn sie aktiv nach oben markieren und verteilen.
+- Kleines Volumen an der Spitze eines Anstiegs, einer Rally oder einer kleinen Erholung ist häufig bärisch, weil die Nachfrage gefüllt oder ausgetrocknet ist.
+- Bullenmärkte enden in relativ weiten Preisschwüngen bei hohem Volumen und mehr oder weniger fieberhafter Aktivität.
+- Manche Aktien toppen ihre Moves bei schwerem Volumen, andere bei relativ leichtem Volumen.
+- Phase III ist Distribution; in Phase III oder IV ist die Position bärisch.
+- Volumen entscheidet, ob eine Trading Range Absorption für einen weiteren Anstieg oder erneute Distribution, also neues Angebot für einen weiteren Rückgang, ist.
+- Figure Charts messen die wahrscheinliche Kraft von Akkumulation und Distribution; die Zeit in der Vorbereitungszone nähert Ausmaß und Bedeutung an, drei Monate gegen drei Wochen und ein bis zwei Jahre gegen ein bis zwei Monate.
+- Zwischen 14 und 17 lag eine schwere Stauzone, ein Angebotsniveau, gebildet von November 1933 bis Juli 1934; die Sponsoren lassen die Aktie nicht sofort in dieses frühere Distributionsniveau laufen, nur um eingeschlossene Bullen herauszuholen.
+- Sie tragen den überhängenden Widerstand ab durch Flaute und Schwäche, die das Publikum ermüden, durch Shake-outs oder durch beides.
+- Die Führung eines gerade stark gewordenen zweiten Titels gibt auf der Ausbuchtung ein wenig an die unsteten Nachläufer ab.
+- Am 9. August sah es so aus, als werde das am 26. Juli aufgenommene Unterstützungsmaterial auf der Rally zurück auf den Markt geworfen.
+- Die Aufwärtswellen seit dem 9. August wirken wie Spritzen, um die wenigen Käufer zu füllen, die sich auf solche Ausbuchtungen locken lassen.
+- Am 16. Mai sagt ein Spitzenvolumen, wachsam zu sein: der Anstieg kann wenigstens vorerst kulminieren; ein Anstieg von 10 Punkten hat den Preis in etwa zwei Monaten mehr als verdoppelt, und der Winkel ist steil, zu sehen an den nachgezogenen Trendlinien R-T-U und V-W.
+- Zu entscheiden ist, ob die Long-Position auf einer starken Aufwärtswelle geschlossen wird oder der Stop etwas unter die Halbwegmarke zwischen dem Hoch von 18 und dem letzten Unterstützungspunkt bei 15 1/8 vom 15. Mai kommt, während auf Distribution oder ungebrochene Stärke geachtet wird.
+- Am 17. Mai scheitert ein Upthrust mit Schluss am Tief; das Volumen bleibt hoch, der Gewinn liegt unter 1 Punkt, und das Angebot überwindet die Nachfrage.
+- Sechs Tage um 17–18 ohne wesentlichen Fortschritt auf relativ großem Volumen: nachlassende Nachfrage und zunehmendes Angebot erzeugen eine Seitwärtsbewegung, und eine ausgeprägte Reaktion würde den scharfen Winkel der letzten Aufwärtsphase brechen.
+- Am 27. Mai steht die Aktie auf dem Scharnier, im toten Punkt der Spanne 18–16 1/2; wer auf der letzten Ausbuchtung auf 18 und einen Bruchteil nicht short gegangen ist, tut es hier, mit Stop etwa einen Punkt über dem Extremhoch des Mai.
+- Der Anstieg gilt vorerst als vorbei, und eine beträchtliche Reaktion zur Korrektur des Anstiegs von März bis Mai ist wahrscheinlich, wenn nicht ein wichtigerer Trendwechsel.
+- Extrem schweres Volumen auf der Reaktion am 28. Mai zeigt, dass die Sponsoren, nachdem sie einen Teil ihrer Linie um die Hochs verteilt haben, die Verteilung vollenden, indem sie auf dem Weg nach unten abladen.
+- Sie füllen die Käufer, die auf genau solche Reaktionen warten und meinen, weil die Aktie kürzlich um 18 stand, sei sie einen Punkt tiefer billig; diese Bullen der letzten Minute haben die logischen Kaufpunkte im März versäumt und fürchten den Kauf auf dem Weg nach oben.
+- Sinkende Hochs seit dem Niveau 18 und das Ausbleiben einer guten Antwort auf einen neuen Anstieg des Durchschnitts legen einen Abwärtstrend nahe, hervorgerufen durch die Distribution in der Spanne 17–18.
+- Nach dem Umfang der Vorbereitung ist es unwahrscheinlich, dass die Manager nach einem Anstieg von nur 5 1/2 Punkten vom Tief schon verteilen; das hohe Volumen vom 25. April ist deshalb noch keine Verteilung.
+- Danach läuft das Volumen viel höher als in der Akkumulation, weil das Publikum durch den Ausbruch vom 25. April und die große Aktivität geweckt ist; etwa zehn Sitzungen Flaute entmutigen die neueren Käufer, ohne den eingeschlossenen Shorts und ausgestiegenen Bullen eine lohnende Reaktion zum Einstieg zu geben.
+- Obwohl auf dem Anstieg bis 18 beträchtlich verteilt wurde, kann die Reaktion von 18 auf 14 Wiederaufnahme sein statt eines Abwärtstrends; das Verhalten der nächsten Rallys und Reaktionen entscheidet.
+- Gegen 16 1/2–18 sind die Angebote der Käufer aufzunehmen, die nun glatt aussteigen wollen.
+- Der Kurs hat die Implikationen der schweren Distribution um 15-16 nicht ausgeführt.
+- Der Sponsor kann eine unerwünschte öffentliche Gefolgschaft aus dem Marsch auf 16 abschütteln, indem er auf jeder folgenden Ausbeulung Aktie abgibt.
+- Nach dem ersten nennenswerten Rücksetzer im steilen Anstieg von 14 hebt hohes Volumen den Preis am 16. Dezember nicht auf ein neues Hoch. Das ist ein deutlicher Verhaltenswechsel.
+- Ab dem 16. Dezember kann eine neue Phase beginnen: die Aktivität ist fieberhaft, mit schwerem Volumen, sich weitender Tagesspanne und der Neigung zu tieferen Reaktionen als zuvor. Zu beobachten ist, ob Distribution entsteht oder der Anstieg wie zuvor verdaut und dann das Figure-Chart-Ziel 30 angestrebt wird.
+- Ein anhaltend steigender Gesamtmarkt verführt große Operatoren und Sponsoren, Nachzügler zu suchen und einzelne dieser Aktien für die Distribution ans Publikum herzurichten.
+- Kein wesentlicher Fortschritt am Folgetag auf fast demselben Volumen verwandelt den Verdacht, die Distribution werde vollendet, in Überzeugung.
+- Sieben Tage, vom Gebiet 24 1/2 bis 26 5/8, ohne wesentlichen Fortschritt, Schlüsse in einer fast ebenen Spanne, relativ großes Volumen, dazu ein aggressives Markup im Gesamtmarkt und relative Stärke der Gruppe: die Aktie hat den Schritt verloren und kann 30 nicht schaffen. Die Chancen auf eine wesentliche Reaktion oder einen Rückgang steigen.
+- Zweimal wird sie auf ein neues Hoch geschoben und rutscht zurück, um am Tagestief zu schließen, am 9. und am 14. Januar.
+- Das vorläufige Angebot um die Dezember-Hochs wird durch das Brechen des Aufwärtsschritts von A nach B vorläufig bestätigt.
+- Der Trendchart zeigt eine allgemeine Schwächung der Marktposition nach einer Serie distributiver Bewegungen, die bis November 1936 zurückreicht.
+- In Position 4 kommt eine Aktie oder ein Durchschnitt am Top eines Anstiegs, wenn sie Anzeichen zeigt, unter Distribution zu stehen.
+- Dieselbe Position 4 wird vergeben, wenn die Aktie aus eigener Aktion anhaltend fallen kann und auf aufeinanderfolgenden kleinen Moves eine Serie tieferer Tiefs und tieferer Hochs aufzeichnet, auch ohne klaren vorherigen Nachweis von Distribution.
+- Position 3 kann sich zu Position 4 aufbauen. Umgekehrt wird eine gesetzte Position 4 nicht auf Position 3 zurückgestuft.
+- Nach Abschluss einer Kampagne klärt nichts den Kopf so wie der Wechsel in eine neutrale Position.
+- Am Hoch bei Y bleibt offen, ob der Rest auf dem Weg nach unten von 50 3/4 verteilt wird, ob die Korrektur gestützt und auf Rallys zurück an oder um 50 bis 51 zu Ende verteilt wird, oder ob für einen neuen Anstieg reakkumuliert wird.
+- Sehr schweres Volumen auf dem ersten Stück abwärts von Y sieht nach Verteilung auf dem Weg nach unten aus; der Titel kann dann eine Strecke fallen, ohne zuerst um das Hoch eine Staustufe auf dem Figure-Chart zu bilden.
+- Solange die Figure-Charts noch kein Top zeigen, bleibt die größere Aufwärtsposition vorerst stehen, nur mit Fragezeichen, weil der Vertikalchart den Zweifel anzeigt.
+- Trocknet das Volumen bei 45 5/8 aus, ist diese Reaktion vorbei; gesucht wird eine Rally zurück zum vorherigen Hoch.
+- Ist eine Distribution nahezu beendet, zeigen die kleinen Kauf- und Verkaufswellen gewöhnlich, dass die aktive Phase des Heruntermarkierens bevorsteht.
+- Die Profis geben ab, sobald die nachlaufenden Boardroom-Trader und das Publikum die Kurse weit genug getrieben haben, dass der Gewinn steht.
+- Bei Safeway gewann in der langen Spanne 37 bis 42 am Ende das Angebot die Oberhand, nachdem sich Angebot und Nachfrage monatelang neutralisiert hatten, und der Kurs brach jäh ein.
+- Die Spanne der fünf Führer zwischen 409 und 419 liegt direkt unter den Tops vom Juli 1933, nach dem Rebound vom Tief des 21. Juli. Offen ist, ob neues Hochgebiet kommt oder eine sekundäre Distribution die primäre Distribution des Juli abschließt.
+- Das Tagesvolumen am August-Top bleibt erheblich unter den 6 bis 9 Millionen Aktien von Anstieg und Distribution im Juli. Nach den Übertreibungen und dem Einbruch vom 18. bis 21. Juli ist die Aufnahmefähigkeit geschwächt, und die Erholung läuft in eine sehr starke Widerstandszone.
+- Vom 24. bis 29. August häufen sich die für Distribution typischen Symptome unter den früheren Julitops. Die Bullen schließen damit das Abladen ab, das ihnen einen Monat oder länger vorher nicht gelungen war.
+- Vom 25. bis 28. August läuft der Kurs seitwärts, die Aktion ist fiebrig bei hoher Aktivität, der Fortschritt auf relativ schwerem Volumen fehlt. Bei 409 wird die Unterstützung 412 gebrochen; der Gegenschlag scheitert um 416 bis 418 unter dem alten Hoch 419.
+- Am 29. August erzwingen die Bullen kurz 421. In Periode 3 geht der ganze Gewinn bei noch sehr hohem Volumen und sehr hoher Aktivität verloren. Das ist ein gescheiterter Upthrust und der Höhepunkt; der mittlere Trend wechselt von bullisch zu bärisch.
+- Danach lässt der Angebotsstrom nicht nach. Die Rally zwischen 11 und 12 Uhr zieht die Aktivität sofort zusammen: die Käufer sind voll. Es ist das zweite Mal ohne gute Nachfrage; das erste war Periode 4 am 28. August.
+- In Periode 5 bricht eine neue Angebotswelle die Unterstützung vom Montag um 409. Die nächste Rally bleibt etwas unter dem Normalmaß, die Aktivität ebbt ab.
+- Die letzte Rally in Periode 8 ist das dritte Mal ohne gute Nachfrage auf der Aufwärtsseite. Der Markt ist mit Angebot gesättigt; der Widerstand um 415 wird nicht überwunden. Die eilige letzte Ausbeulung nutzt eine vorübergehend überverkaufte Lage, Short-Deckung und kurzfristige Käufe von Floor-Tradern, um die Kampagne schnell zu beenden.
+- Nach Prüfung des 29. August werden vorhandene Longs geschlossen und am 30. August Shorts eröffnet.
+- Um 401 bis 400 kommt Unterstützung, auf der Rally von 12 Punkten nach 413 neues Angebot, danach weitere Distribution um 415 bis 419, der Bruch auf 399 und ein angeschobener Anstieg auf ein zweites Top bei 417, den Ausgang des Abstiegs bis 321.
+- Am 19. September stoppt ein tieferes Top die Eröffnungsausbeulung, und Periode 2 beantwortet diesen Upthrust mit einer Flut von Angeboten bei anhaltend hoher Aktivität. Das beendet den Anstieg und beginnt eine substantielle Reaktion.
+- Zur Verkaufszeit verbreitet der große Operator bullische Tipps und lässt optimistische Nachrichten drucken, damit andere kaufen und er einen Markt hat, auf dem er verkaufen kann.
+- Verkauft wird, wenn der ganze Körper der Aktien stark ist. Wer auf den Anstiegen, Rallys und Booms nicht herauskommt, hat später kein Geld für die Einbrüche, Paniken und Depressionen.
+- Ist der Markt als auslaufend beurteilt, wird nicht eilig wieder in eine Aktie gestiegen, aus der gerade ein erheblicher Gewinn mitgenommen wurde. Die letzten Punkte und den letzten Achtel überlässt man anderen. Die Chance ist, sie bei richtigem Verhalten tiefer zurückzukaufen, auch wenn das sechs Monate oder ein Jahr dauert.
+- Am Tag vor der Dividende gibt es gelegentlich Ausbeulungen, weil viele nur der Dividende wegen kaufen. Dieser Gewinn geht in den folgenden Sitzungen ebenso leicht wieder verloren.
 
 ## Funktionsweise
 
@@ -56,22 +172,51 @@ aktualisiert: 2026-11-29
 - Eine alte Stauzone, an der der Markt vor Jahren scheiterte, kann ein Selling Climax gewesen sein. Was dort einmal als überkauft galt, gilt nun als fairer Wert.
 - Gelingt der Bruch einer solchen alten Zone diesmal, hat die Bewegung mehr Bedeutung. Scheitert sie erneut, ist der Markt extrem schwach.
 - Das Volumen bestätigt die anschließende Preisaktion an diesem historischen Verteilungspunkt.
+- Die Distribution verlangt viel Publicity, damit die Aufmerksamkeit des Publikums auf die Aktie gelenkt wird. Der Anstieg setzt Gerüchte in Gang. Insider deuten vage an, dass etwas Gutes komme. Broker setzen Kunden hinein, ohne die Nachricht zu kennen. Es entsteht eine öffentliche Außenfolge, und der Markt verbreitert sich.
+- Ein breiter Markt aus vielen Transaktionen, großer Aktivität und Handel in einer großen Zahl von Aktien ermöglicht dem Manipulator, eine große Linie abzuladen.
+- In den fünf Sessions vor einer günstigen Ankündigung markiert er den Preis mit zunehmender Geschwindigkeit. Erscheint die Ankündigung nach Börsenschluss am fünften Tag, treibt er den Preis an diesem Tag zum Beispiel von 56 auf 60 und schließt am höchsten Punkt der ganzen Kampagne, bei großer Aktivität und großem Handelsvolumen.
+- Ein schneller Mark-up, der wie Hypodermics aussieht, kann dazu bestimmt sein, die Distribution anderswo zu erleichtern.
+- Späte Stärke einer Gruppe hält den Composite-Durchschnitt hoch in der Distributionsspanne und gibt den Anschein von Stärke, während die Stützung darunter durch die aktive Rotation des Angebots von Gruppe zu Gruppe hohl geworden ist. Das zunehmende Gewicht dieses Verkaufsdrucks löst den allgemeinen Zusammenbruch aus.
+- War die Distribution in einer Spanne gründlich, bleibt die Aktie auch nach einem übermäßig schweren Einbruch extrem empfindlich für Reaktionen und höchst gleichgültig gegen Rallyes in ihrer Gruppe und im Markt.
+- Das Verteilen verlangt viel Öffentlichkeit; der Anstieg auf 50 setzt Gerüchte in Gang, Broker nahe Banken oder Unternehmensleitung suchen den Grund der Stärke, und Insider deuten vage an, es komme etwas Gutes, ohne dass die Broker die Nachricht kennen.
+- Am Morgen nach der Ankündigung nimmt der Markt 20.000 oder 30.000 Aktien des Operators auf; der Kurs kann ein paar Punkte zurückweichen, er nimmt einen kleinen Prozentsatz bei 57 bis 56 zurück und markiert nach dem Abflauen wieder auf 60 oder 61.
+- Danach verkauft er den Rest auf dem Weg nach unten oder arbeitet die Aktie in einer Spanne von wenigen Punkten unter dem Hoch, bis der Verkauf fertig ist; dieses Arbeiten in der Spanne belegt wichtigen Verkauf und markiert oft den Höhepunkt.
+- Ist die Linie abgesetzt und die Nachricht öffentlich, gilt die Aktie als technisch schwach und in schwachen Händen, gekauft an der Spitze eines 30-Punkte-Anstiegs auf bullische Nachrichten, meist auf Margin.
+- Statt eine erste Verteilung um 49 bis 50 zu bestätigen, erscheint eine Serie höherer Stützpunkte bei 46, 47 und 48; der Manipulator nimmt das auf den Reaktionen angebotene Material auf und treibt den Kurs durch das alte Hoch.
+- Hätte er vollständig verkauft, gäbe es bei 56 keine Unterstützung, weil er keine erneute Rally wollen würde; die Stützung bei 56 und die Anzeige auf 61 bedeuten, dass er noch mehr zu verkaufen hat.
+- Der Lauf auf 61 7/8 fängt die Short-Stops über 60 und die mechanischen Käufer neuer Hochs; die Reaktion auf 58 bei deutlich höherem Volumen als zuvor ist klar bärisch, und der schnellere, sehr schwere Dip danach füllt die Käufer auf den Reaktionen mit dem Rest.
+- Die Hochs der Rallys liegen tiefer, bei 61 7/8, 61 1/4 und 60; das Volumen nimmt abwärts zu, und leichtes Volumen auf der Ausbuchtung nach 60 bringt die Aktie in den toten Punkt in der Mitte von 58 bis 61.
+- Auf der Bärenseite steht die Aktie auf dem Sprungbrett nach einer Verteilung, gewöhnlich an der Spitze eines Anstiegs, aber auch in einer Trading Range nach einem Rückgang, in der weitere Verteilung einen neuen Abwärtssturz vorbereitet.
+- Wyckoff setzt den Beginn dieser Sprungbrett-Bewegung in die oberen Niveaus der Verteilungsspanne, nicht erst an den Bruch einer alten Linie.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Wird auf der Aufwärtswelle vom 9. Januar nicht verkauft, dem Upthrust auf ein bruchteiliges neues Hoch mit sofortiger Umkehr und Schluss nahe dem Tief, muss bei der nächsten Gelegenheit verkauft werden. Zwei Reaktionstage auf vergleichsweise großem Volumen und ein weiterer schneller Upthrust auf 26 5/8 am 14. Januar lassen den Ausstieg zu.
+- Die Utility-Gruppe ist, seit sie im Januar auf schwerem Volumen getoppt hat, deutlich bärisch.
 
 ## Regeln und Kriterien
 
 - Volumen deutlich über dem Durchschnitt, aber nicht exzessiv, gehört zur natürlichen Phase. Exzessives Volumen gehört zum Climax.
+- Die Angebotslinie auf dem 3-Punkt-Chart verbreitert sich auf sechs 60er und zeigt einen möglichen Rückgang von 18 Punkten; die Stützung bei 58 schwindet, und die Rally von 56 auf 58 bleibt unter der Hälfte des Wegs von 61 nach 56 bei wenig eindrucksvollem Volumen.
+- Verkaufs-Test Nr. 1: das Ziel auf der Oberseite ist erreicht, abgelesen am Figure-Chart.
+- Verkaufs-Test Nr. 8: eine Krone bildet sich, also eine seitliche Bewegung, abgelesen am Figure-Chart.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Im Bereich 100 bis 105 wird Steel unter Schwierigkeiten verteilt, unter der Mai-Zone 110 bis 115; die Breite ist 10 auf 104, 16 auf 102 und weitere 4 auf der 93er-Linie, und versagt die Stützung bei 94 und 88, kann der Kurs zurück auf 84.
+- Der Halt bei 105 verfehlt das volle Ziel 107 und ist eine zusätzliche bärische Anzeige; eine neue Angebotszone von 11 Punkten auf 97 bis 96 bestätigt das Ziel 84, das dann erreicht wird.
+- Eine Verteilungslinie von 14 bei 90 zeigt den wahrscheinlichen Rückgang auf 76; Steel sinkt auf 80, findet etwas Unterstützung und fällt auf 75, womit die Prognose im Voraus stimmte.
+- 28 Einträge über die 307er-Linie zeigten 283 oder 279; breitere Angebotslinien bei 304, 302 und 299 bis 300 zeigten 279 oder 272, dann 272 und 263, und die volle 300er-Linie 47 Punkte auf 264 oder 253.
+- Die kurze Linie von nur sechs bei 299 wird durch die ganze Breite ab dem ersten 299 ersetzt: 44 einschließlich 18 Leerstellen auf dem 3-Punkt-Chart mal drei sind 132 Punkte ab 299, Ziel 167, und die Panik kulminierte bei 165.
+- Der Rutsch von 311 auf 273 zeigt die Erschöpfung der Kaufkraft nach der schweren Verteilung im August und September; die Erholung danach ist sekundäre Verteilung und vollendet die Bullenkampagne.
+- Die alte Distributionszone liegt bei 16 1/2 bis 18; dort muss die Aktie Angebote der Käufer aufnehmen, die zum Einstand herauswollen.
+- Die anfängliche Distribution im Ein-Punkt-Chart quer durch die Linie 25 impliziert einen möglichen Fall von zehn Punkten von 26 und wird durch sekundäre Distribution quer durch das spätere Marztop an der Linie 24 bestätigt.
 
 ## Unterschiedliche Quellenpositionen
 

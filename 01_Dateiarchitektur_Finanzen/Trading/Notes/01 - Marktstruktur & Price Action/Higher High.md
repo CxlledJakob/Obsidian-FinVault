@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Higher High
@@ -44,6 +44,11 @@ aktualisiert: 2026-12-14
 - Unregelmäßige Hochs und Tiefs weisen auf eine Trading Range, nicht auf einen Trend.
 - Das einzelne wichtigste Kennzeichen eines Trends ist das Muster seiner Hochs und Tiefs.
 - Nach dem Ausbruch aus der Trading Range laufen die Hochs immer weiter nach oben. Eine Trendlinie durch die Böden bleibt subjektiv, wenn diese Böden nicht auf einer Geraden liegen.
+- Über dem Niveau 90 lagen die Hochs und Tiefs der Swings nacheinander höher und ermutigten zum weiteren Long-Handel.
+- Der Durchschnitt machte ein neues Hoch von 88, das nur sehr kurze Zeit hielt, weil die Rally überwiegend auf Short-Deckung ruhte, und fiel prompt auf 80 zurück.
+- Danach folgten Gewinne auf 90, 93, 94 und 95 in aufeinanderfolgenden Bulges; der zweite Spurt von 11 Punkten erreichte 311, ein neues Allzeithoch, und die Bullenkampagne endete genau dort.
+- Eine Short-Deckungs-Rally trug den Durchschnitt auf ein neues Hoch bei 308, wo das Angebot den Fortschritt wieder anhielt.
+- Der Anstieg über die Ziele 254 bis 256 und 63 bis 64 hinaus bis 80, und das Überschreiten durch den Lauf auf 66 bei geringem Angebot und kurzen Reaktionen, warnte, weiteren Anstieg zu erwarten.
 
 ## Funktionsweise
 
@@ -65,6 +70,11 @@ aktualisiert: 2026-12-14
 - Das Pivot-Hoch selbst ist eine Drei-Kerzen-Kombination. Es ist der erste Marker nach dem Aufwärtsbruch und kann die obere Region des neuen Trends andeuten.
 - Ein neues Hoch über dem als Welle 1 beschrifteten Hoch, gefolgt von einer Korrektur, die in Zeit und Preis viel größer ist als jede Korrektur seit dem Tief der Welle 2, weist auf ein Tief der Welle 4 hin.
 - Ein neues Hoch über dem wahrscheinlichen Hoch der Welle 3 zeigt wahrscheinlich die Schlussphase des Aufwärtstrends an.
+- Eine Aktie kann in Position 2 stehen, wenn sie aus eigener Aktion anhaltend steigt und auf aufeinanderfolgenden kleinen Moves eine Serie höherer Hochs und höherer Tiefs aufzeichnet, auch ohne erkennbare vorherige Vorbereitung.
+- In einer Trading Range kommt sie in Position 1, wenn ihre eigene Aktion die Wahrscheinlichkeit eines kleinen Moves aufwärts durch die früheren Hochs der Range anzeigt.
+- Kauf-Test Nr. 7 sind höhere Tops, bestimmt aus Vertikal- oder Figure-Chart.
+- Höhere Tops zusammen mit höheren Böden, bei weiter bullischen Volumenbeziehungen, erfüllen die Kauf-Tests 6 und 7; damit steht der Titel in der größeren Aufwärtsposition und erfüllt zugleich die Tests 8 und 9.
+- Der passende Verkaufs-Test sind tiefere Tops, gelesen am Vertikal- oder Figure-Chart.
 
 ## Risiken und Grenzen
 
@@ -76,6 +86,7 @@ aktualisiert: 2026-12-14
 - Nach dem Ausstieg der langfristigen EUR/USD-Unit rallyierte der Markt weitere sechs Wochen in ein Hoch im November.
 - Nach dem Ausbruch von Union Pacific aus der Trading Range erreichten die Hochs, mit horizontalen Linien markiert, immer höhere Stände.
 - Am Tageschart von Union Pacific markierten horizontale Linien Hochs, die nach dem Ausbruch aus der Range immer höhere Stände erreichten.
+- Bei C ist der Kurs vier Tage in Folge stetig bis 35 1/2 gestiegen. Die nächste Sitzung macht ein bruchteilig höheres Hoch von 35 5/8, reagiert dann, löscht den gesamten Gewinn des Vortags und schließt nahe dem Tief; daraus wird eine fällige Reaktion geschlossen.
 
 ## Unterschiedliche Quellenpositionen
 

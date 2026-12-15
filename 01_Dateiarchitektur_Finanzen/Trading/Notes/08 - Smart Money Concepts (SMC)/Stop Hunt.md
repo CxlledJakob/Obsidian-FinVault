@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Stop Hunt
@@ -44,6 +44,9 @@ aktualisiert: 2026-12-14
 - Nic's Stop, nach Nic Grove, liegt nicht am tiefsten Tief, sondern am zweittiefsten. Rutscht der Markt zum zweittiefsten Tief, läuft er mit hoher Sicherheit weiter zum Haupttief, an dem sich die Masse der Stops sammelt. Der Ausstieg erfolgt mit kleinerem Verlust und geringerem Slippage.
 - Dieselbe Logik gilt für Shorts: nicht einen Tick über dem höchsten Hoch, sondern auf dem zweithöchsten Hoch.
 - Runde Zahlen ziehen die Menge an. Kauf bei 80 Dollar, Stop nicht bei 78, sondern bei 77,94 Dollar. Daytrade-Einstieg bei 25,60 Dollar, Stop nicht bei 25,25 Dollar, sondern bei 25,22 Dollar oder noch etwas weiter weg. Die Menge soll den ersten Treffer nehmen.
+- Manche verzichten auf Stops, weil sie glauben, die Specialists bewegten den Markt so, dass ihre Stops ausgeführt werden.
+- Das geschieht nur in Aktien mit sehr dünnem Markt, in flauen professionellen Märkten oder wenn viele Stops um dieselben Niveaus gebündelt sind, sodass es sich für die Floor-Trader lohnt, diese Stops zu jagen.
+- In lebhaften Aktien mit großem Handelsvolumen ist diese Jagd kein Grund, auf Stops zu verzichten.
 
 ## Funktionsweise
 
@@ -70,6 +73,11 @@ aktualisiert: 2026-12-14
 - Der Markt tendiert dazu, Stops zu holen. Knapp unter dem Tief der letzten Tage liegen fast sicher Stops.
 - Wirkliche Schwäche im Day-Timeframe zeigt sich daran, dass Kurzfristhändler unter diesen Preis drücken und die Stops auslösen können.
 - Niedriges Volumen auf dem Long-Legged Doji ist eine Falle. Mindestens durchschnittliches, besser hohes oder ultra-hohes Volumen wäre die Bestätigung einer echten Bewegung.
+- Stop-Orders werden nicht auf volle Zahlen wie 90, 83, 72 oder 41 gelegt. An den vollen Zahlen sammeln sich Orders, und Sponsoren, Specialists und Floor-Trader versuchen, die Aktie auf diese Zahlen zu bringen, wenn es für sie vorteilhaft ist, damit diese Orders ausgeführt werden.
+- Eine Auswertung einer großen Zahl von Publikumsorders zeigt: Volle Zahlen werden am häufigsten genannt, danach die halben Punkte wie 25 1/2 und 50 1/2, danach die Viertelpunkte, am seltensten die Brüche 3/8 und 5/8.
+- Deshalb liegen Stops von Longs auf den ungeraden Brüchen unter der vollen Zahl und Stops von Shorts auf den ungeraden Brüchen über der vollen Zahl.
+- Long bei 65: nicht bei 64 oder 63, sondern bei 63 5/8 oder 62 7/8. Fällt die Aktie auf 64 und ist die Nachfrage dort größer als das Angebot, bleibt der Trade geschützt. Der Stop wird erst getroffen, wenn alle Käufer zu 64 versorgt sind und mindestens 100 Stück zu 63 5/8 gehandelt werden.
+- Viele legen Stops genau einen Punkt über oder unter ein altes Widerstands- oder Unterstützungsniveau auf die vollen Zahlen. Besser ist ein Abstand von 1 3/8 bis 2 5/8 Punkten und ein ungerader Bruch, außerhalb der Reichweite der Specialists und Floor-Trader, die diese Stops jagen.
 
 ## Risiken und Grenzen
 

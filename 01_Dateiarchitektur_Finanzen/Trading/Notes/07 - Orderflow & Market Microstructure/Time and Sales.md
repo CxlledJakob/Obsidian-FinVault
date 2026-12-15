@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-15
 ---
 
 # Time and Sales
@@ -54,6 +54,20 @@ aktualisiert: 2026-11-05
 - Die Beschränkung auf Geschäfte mit Preisänderung verkleinert die Stichprobe stark; das PCD-Modell dieses Tages verwendet 194 Preisänderungen innerhalb der normalen Handelszeiten.
 - Nur wenige Preisänderungen überschreiten einen Tick: sieben Änderungen mit zwei Ticks und eine mit drei Ticks; die Richtungen sind etwa gleich auf Auf- und Abwärtsbewegungen verteilt.
 - Tests der Mikrostrukturtheorie mit Transaktionsdaten verlangen eine sorgfältige Spezifikation der Variablen und ein genaues Verständnis davon, wie der Markt arbeitet und wie die Daten erhoben werden.
+- Das Tape ist wie ein laufender Film. Jede Minute des Tages zeigt es, ob Angebot oder Nachfrage größer ist.
+- Alle Phasen von Flaute bis Aktivität, von Stärke bis Schwäche, von Depression bis Boom und von der Spitze bis zum Boden sind auf dem Tape aufgezeichnet.
+- Überträgt man Teile des Tapes auf Charts, werden die Schlüsse leichter und genauer. Angebot und Nachfrage lassen sich am Tape studieren und noch besser an den Charts.
+- Ein erfahrener Tape Reader kann ohne Notizen die Bewegungen einer Anzahl Aktien über viele Wochen und Monate im Kopf behalten und die gegenwärtige Stufe der Operationen des Hauptsponsors beurteilen. Charts sind der leichtere, genauere und verlässlichere Weg.
+- Der eine liest das Tape nur, um die Preisänderungen mitzuverfolgen, wie es die meisten Kunden taten. Der andere liest es, um die wahrscheinliche Aktion der Aktien in der unmittelbaren Zukunft zu beurteilen.
+- Jede Transaktion trägt ein bestimmtes Zeugnis, auch wenn dieses Zeugnis nicht immer deutbar ist.
+- Jede Transaktion ist nur einmal aufgezeichnet und ist das Zusammentreffen der Vorstellungen von Käufer und Verkäufer an einem Posten auf dem Parkett.
+- Der Deuter muss die Transaktionen finden, die einen Zweck anzeigen. Nicht alle Umsätze sind bedeutsam.
+- Auf dem Tape sehen alle Aktien gleich aus, unabhängig davon, wem sie gehören und wer sie kauft oder verkauft. Die Zwecke dahinter sind verschieden.
+- Die Serie Studies in Tape Reading war nach Wyckoffs Kenntnis die erste ihrer Art, die irgendwo veröffentlicht wurde.
+- Den Markt liest man aus der Tageszeitung, vom Tape des Stock Tickers, von den Charts oder aus jeder Verbindung dieser drei.
+- Alle Transaktionen erscheinen zuerst auf dem Ticker-Tape und werden von den Zeitungen für die Morgen- und Abendausgaben tabelliert.
+- Das Tape konzentriert Nachrichten, Statistiken und alles, was andere als Grundlage ihrer Aktienmarktaktionen nehmen, zur gemeinsamen Wirkung ihres Kaufens und Verkaufens.
+- Kommende Ereignisse werfen auf dem Tape ihren Schatten voraus, weil große Interessen mit Käufen oder Verkäufen zeigen, dass sie Anstieg oder Fall vorwegnehmen.
 
 ## Funktionsweise
 

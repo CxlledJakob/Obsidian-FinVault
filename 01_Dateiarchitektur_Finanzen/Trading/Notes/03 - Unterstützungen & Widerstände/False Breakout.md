@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # False Breakout
@@ -72,6 +72,11 @@ aktualisiert: 2026-12-14
 - Ein Setup wird nur gehandelt, wenn es in eines der drei Systeme passt. Ein Bruch, der diese Form nicht erfüllt, ist kein Trade, auch wenn die Idee groß klingt.
 - Der Referenzchart am Schreibtisch ist ein falscher Abwärtsbruch, der über das Bruchniveau zurückschließt, während das MACD-Histogramm divergiert. Gesucht werden Werte, die Boden A und Top B fertig haben und in einen möglichen Boden C laufen.
 - Gegen das Extrem zu handeln, also stark geschlagene Aktien zu kaufen oder ins Stocken geratene wilde Rallyes zu shorten, ist die seltene dritte Strategie und nicht der gewöhnliche falsche Bruch.
+- Der 9. Juni ist wahrscheinlich ein weiterer Fehlstart wie der 15. April; das wird stark bestätigt, als das Volumen über die nächsten Tage sofort verblasst und die Aktie träge wird, während der übrige Markt aggressiv steigt.
+- Die kleine Spanne auf abnormalem Volumen am 9. Juni ist eine schaumige Ausbeulung, nicht der Beginn eines legitimen Anstiegs.
+- So oft Electric Power & Light das Niveau 16 angelaufen und den Widerstand dort nicht überwunden hat, und so oft dabei Spitzenvolumen erschienen sind, braucht es sehr überzeugende Beweise für eine Änderung der Gewohnheit, auch wenn der Ein-Punkt-Chart neun Einträge im Bereich 14-16 zeigt.
+- Ohne anhaltende Nachfrage besteht die Gefahr, dass die Aktie an der Decke bei 16 erneut stockt und einen weiteren Fehlstart verzeichnet.
+- Läuft der Stoß mit mehr als dreifachem Volumen und kürzerer Spanne an der Barriere 16 nicht ohne Verzug weiter, ist das Spitzenvolumen eine gipfelnde Strohfeuer-Rally.
 
 ## Funktionsweise
 
@@ -143,6 +148,12 @@ aktualisiert: 2026-12-14
 - Der Euro gappte über den Widerstand, löste Stops aus und schüttelte schwache Shorts heraus. Dort begann der Abwärtstrend. Einen zweiten Rücksetzer gab es in diesem Markt nicht.
 - VRSN schloss am Tag a über dem Widerstand, während das MACD-Histogramm nicht über null kam. Am Tag b öffnete die Aktie wieder unter der Linie. Das war ein falscher Aufwärtsbruch, von manchen Upthrust genannt. Als das Histogramm nach unten tickte, war das Muster komplett, und der Short wurde sofort eröffnet.
 - ISRG: falscher Aufwärtsbruch mit bärischer Divergenz. Hoch C bei 447,75 Dollar überstieg das vorherige Hoch von 447,50 Dollar um 25 Cent. Das Impulse-System wechselte von Grün auf Blau und erlaubte den Short.
+- Die schnelle kleine Rally am 27. Juli zu einem tieferen Hoch, begleitet von einem plötzlichen Volumenschub, wird am nächsten Tag nicht durchgehalten.
+- Steigt die Aktie nicht im Gleichklang mit einem starken Markt, besteht Gefahr: sie reagiert, fällt stärker als der Durchschnitt, wenn eine Reaktion den Gesamtmarkt erfasst, oder läuft einzeln gegen den Haupttrend.
+- Der Volumenschub vom 7. Oktober hat die Aktie am Tape sehr aktiv gemacht und wahrscheinlich eine beträchtliche Zahl Börsensaal-Trader angezogen. Wurde die Aktivität durch Insider-Gebote gestartet, wollen die Sponsoren diese Gefolgschaft wahrscheinlich abschütteln, indem sie reagieren und abflauen lassen, oder sie inszenieren einen Shake-out.
+- Der Bruch auf 421 am 29. August wird von Publikum und Boardrooms als Sieg gelesen und ist ein gescheiterter Upthrust: in Periode 3 verlieren die Führer sofort den ganzen Gewinn der ersten Ausbeulung, bei Volumen und Aktivität, die sehr hoch bleiben. Damit kulminiert der Anstieg.
+- Am 19. September wird die Eröffnungsausbeulung sofort an einem tieferen Top abgefangen. Dieser Upthrust trifft in Periode 2 auf eine Flut von Angeboten bei anhaltend hoher Aktivität und beendet den Anstieg.
+- Ein früher Abwärtsversuch, die Pattstellung bis 13 Uhr zu brechen, scheitert ebenfalls: Aktivität und Volumen bleiben niedrig, in 60 Minuten werden nur 120.000 Aktien umgesetzt gegen 135.000 in 40 Minuten auf der vorherigen Aufwärtswelle, und der Index hält über dem Morgentief.
 
 ## Unterschiedliche Quellenpositionen
 

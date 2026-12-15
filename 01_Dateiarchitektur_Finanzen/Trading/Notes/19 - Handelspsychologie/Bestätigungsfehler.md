@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Bestätigungsfehler
@@ -211,6 +211,11 @@ aktualisiert: 2026-12-14
 - Wer die Stimmen von Trendfolgern und Oszillatoren mittelt, kann diese Abstimmung leicht frisieren. Mehr Trendfolge-Werkzeuge ziehen die Stimme in die eine Richtung, mehr Oszillatoren in die andere.
 - Ein Trader findet immer eine Gruppe von Indikatoren, die ihm sagt, was er hören will. Elder vergleicht das mit dem Zuschnitt sicherer Wahlkreise.
 - Anfänger suchen eine Wunderwaffe, einen einzelnen Indikator. Stirbt der Zauber, geben Amateure ihre Gewinne mit Zinsen zurück und suchen das nächste Wunderwerkzeug. Die Märkte sind zu komplex für einen einzelnen Indikator.
+- Eine häufige optimistische Starrheit verheiratet den Halter mit seinen Verpflichtungen, statt sie kaltblütig abzustoßen, wenn sie nicht mehr richtig laufen.
+- Sobald die Aktie ihr Verhalten ändert, sind Vorurteil, Trägheit und Stolz auf die eigene Meinung beiseitezuwerfen. Durch ihr eigenes Verhalten hat sie gesagt, auszusteigen. Dabeizubleiben hat nichts zu gewinnen und viel zu verlieren, und es besteht ernste Gefahr eines Rückgangs.
+- Auch wenn die Aktie nicht gegen einen läuft, sondern nur liegen bleibt, ist es von Nachteil, sich festzuhängen. Das gebundene Kapital wirft keinen Gewinn ab und steht nicht dort zur Verfügung, wo es Gewinn bringen kann.
+- Es ist gefährlich, an einer einzelnen Anzeige festzuhalten, hier am Figure-Chart-Ziel 30, unter Ausschluss anderer kontrollierender, abwandelnder oder widersprechender Anzeigen.
+- Die Rally am 30. Dezember auf weniger als der Hälfte des vorherigen Tagesumsatzes, gelesen mit den anderen vorläufig bärischen Symptomen, führt dazu, die Folgerung des Figure Charts ernsthaft zu bezweifeln.
 
 ## Funktionsweise
 
@@ -271,6 +276,7 @@ aktualisiert: 2026-12-14
 - Nicht einmal auf den Zwischenchart blicken, bevor die strategische Entscheidung auf dem längeren Chart steht. Wer zuerst auf den Tageschart sieht, wird von seinen Mustern voreingenommen.
 - Zuerst eine unvoreingenommene Entscheidung auf dem langfristigen Wochenchart treffen, bevor man den Tageschart auch nur ansieht.
 - Es sieht gut aus ist kein System. Nach einem Aktientipp oder einem davonlaufenden Trend leicht in Begeisterung zu geraten ersetzt keine definierte Strategie.
+- Eine schlechte Lage ist in dem Augenblick zu verlassen, in dem man sieht, dass man falsch liegt, statt hartnäckig zu wünschen und zu hoffen, am Ende doch bestätigt zu werden.
 
 ## Risiken und Grenzen
 

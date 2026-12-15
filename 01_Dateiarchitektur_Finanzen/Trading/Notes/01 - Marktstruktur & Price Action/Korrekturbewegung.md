@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Korrekturbewegung
@@ -199,6 +199,55 @@ aktualisiert: 2026-12-14
 - Rhea empfahl, in Richtung der Gezeit zu handeln, die Wellen zu nutzen und die Kräuselungen zu ignorieren.
 - Fast jede Rally wird von gelegentlichen Rücksetzern durchdrungen. Statt eine Prämie für den Ausbruch zu zahlen, wird im Rücksetzer unter dem Wert gekauft.
 - Elders zweite Strategie ist ein Rücksetzer zum Wert in einem kraftvollen Trend.
+- Kein Nettofortschritt über vier Tage, abflachendes Volumen, kürzere Aufwärtsstöße und der Schluss unter dem Vortag bei abrupt gestiegenem Volumen um den 9. Januar sind der Beweis, dass eine korrigierende Reaktion naht. Die Long-Position bleibt, solange keine wichtige Distribution angezeigt ist.
+- Die Reaktion beginnt am 12. Januar, der Tiefpunkt liegt am 16. Das Volumen auf der Reaktion nimmt spürbar ab gegenüber dem Volumen des Anstiegs vom Tief des 29. Dezember, und das ist eine bullische Anzeige, weil der Verkaufsdruck leicht ist.
+- Eine sekundäre Reaktion nach der technischen Rally, bei der die Preise um die Climax-Tiefs oder darüber halten und das Volumen spürbar schrumpft, zeigt abgeschlossene Liquidation. Das Verhalten auf diesen sekundären Reaktionen zeigt gewöhnlich den nächsten wichtigen Move.
+- Die typische sekundäre Reaktion verbreitert die Unterstützungszone, im Beispiel um 136 bis 140, und trägt damit einen verhältnismäßig substantielleren Anstieg als die erste Erholung.
+- Drei Tage tieferer Unterstützung mit Schlüssen jeweils zwischen 140 und 141 lassen den Durchschnitt nach einer beträchtlichen Reaktion fast unverändert. Der Verkaufsdruck verliert die Kraft.
+- Nach vier Tagen fast senkrechten Anstiegs ist am vorherigen Hoch vom 9. Januar Zögern oder eine Reaktion zu erwarten.
+- Statt mindestens den halben Weg zum Tief vom 19. Januar zurückzulaufen, verengt sich die Bewegung in eine vergleichsweise kleine Spanne. Die Aktien werden nicht auf den Markt gedrückt.
+- Am 15. Januar zeigt ein ziemlich deutlicher Volumenzuwachs einen kleinen Selling Climax innerhalb der Reaktion.
+- Eine normale Halbweg-Reaktion wird als Maßstab genommen. Ein Rücklauf, der etwa einen Punkt über einer normalen halben Reaktion endet, und ein Rücklauf auf die Stützpunkte bei vergleichsweise leichtem Volumen können die sekundäre Reaktion abschließen.
+- Die sekundäre Reaktion ist abgeschlossen, wenn der Markt das Niveau oder das vorige Tief hält. Das bestätigt die vorige Aktion als Shake-out. Fallendes Volumen, ein höherer Schluss und ein höheres Tief bestätigen diesen Abschluss und geben das Signal für Trading-Käufe der angezeigten weiteren Erholung.
+- Vier Tage Seitwärtsbewegung, die den steilen Winkel des Anstiegs brechen, ein totes Zentrum und fehlende Volumenzunahme auf den Rallyversuchen sind bärisch. Die nun wahrscheinlich bevorstehende Reaktion kann die Stützbasis bestätigen, sie widerlegen und die Wiederaufnahme des Bärenmarkts anzeigen, oder unklar bleiben.
+- Sind die Hinweise unklar, bleibt die Position neutral. Zu erwarten ist ein professioneller Markt relativ kleiner Schwünge zwischen den jüngsten Tiefs und Hochs, bis der nächste wichtige Zwischenmove vorbereitet ist.
+- Gewöhnliche technische Rallyes, die aus einer überverkauften Lage in einem Bärenmarkt entstehen, sind nicht der Beginn eines Bullenmarkts. Die empfindlichen Führer können scharf aus einem Selling Climax rallyen, die Mehrheit rallyt träge.
+- Eine normale Reaktion auf halbem Weg zurück zum Ausgangstief, der die Aktie besser standhält als der Durchschnitt, ist ein Zeichen vergleichender Stärke.
+- Schließen Gruppen ihre Reaktionsbewegung gleichzeitig und mehrere Tage vor dem Composite-Durchschnitt ab und halten sie um und über den vorigen Tiefs, während der Durchschnitt noch tiefer gleitet und die alte Stützung etwas unterschreitet, ist das vergleichende Stärke.
+- Weigern sich diese Gruppen, den Rücksetzer voll mitzumachen, und reagieren sie relativ weniger als der Markt, hilft das, den Bruch im Durchschnitt als technische korrektive Reaktion zu diagnostizieren und nicht als Beginn eines Bärentrends.
+- Diese Diagnose setzt voraus, dass der Composite-Durchschnitt auf dem Anstieg keine Anzeichen ausgedehnter Distribution gegeben hat und die übrigen Aufzeichnungen nur die Wahrscheinlichkeit einer korrektiven Reaktion anzeigen.
+- Die relative Stärke bedeutet dann, dass diese Gruppen unter der Deckung der rotierenden Angebote in anderen Gruppen, die noch reagieren dürfen, gestützt oder reakkumuliert werden.
+- Der Wendepunkt im Gesamtmarkt kommt wahrscheinlich, wenn genügend andere Gruppen ihre Reaktionen abgeschlossen haben, um wieder einen überwiegenden Anteil in bullische Positionen zu bringen.
+- Nach dem Selling Climax kann ein Teilrücklauf auf 15 versucht werden, ein dauerhafter großer Anstieg aber noch nicht.
+- Der illustrative Kauf am 27. Juli zielte zuerst auf einen Trading-Turn aus einer möglichen normalen Korrektur des gesamten Rückgangs von 15 auf 10 und sollte nur offen bleiben, wenn die Folgeaktion eine Basis für einen lohnenden Anstieg baut.
+- Der Rebound am 6. August folgte prompt auf den Abschluss einer normalen Korrektur der Rally von 10 auf 11 3/4, vom 26. Juli bis 3. August.
+- Bis zum 13. August hatte die Aktie eine besser als normale Korrektur des Juli-Rückgangs von 15 auf 10 abgeschlossen.
+- Vom 14. bis 18. August fiel der Preis auf halbem Weg zum vorherigen Unterstützungspunkt 10 5/8 zurück, dem Tief vom 6. August.
+- Die Rally vom 31. Juli bis 3. August war in der zurückgelegten Strecke im Verhältnis zum Juli-Rückgang relativ schwach.
+- Tempo und scharfer Winkel des Anstiegs vom 6. bis 13. August ergaben eine überkaufte Lage, und die erwartete Reaktion entwickelte sich.
+- Die sekundäre Reaktion, die gewöhnlich auf einen Selling Climax folgt, war am 6. August wahrscheinlich abgeschlossen.
+- Nachdem die Aktie zwei Wochen in der Spanne 12–13 1/2 gehalten wurde, kann der Rücksetzer ziemlich wichtig werden, wenn sie jetzt nach unten startet.
+- An der Unterstützung um 12 und der Stride-Linie D-F wäre eine Rally auf 12 1/2 oder besser an diesem Punkt normal; bleibt sie aus, wo sie logisch zu erwarten wäre, ist das akute Schwäche.
+- Eine kleine Rezession zum 29. September bringt den Preis in den toten Punkt; reagiert er weiter unter die vorläufigen Unterstützungen vom 24. und 25. September oder über die Halbwegmarke zurück nach 10 1/2 hinaus, ist die Long-Position sofort zu schließen.
+- Das erwünschte bullische Bild um Mitte November wäre ein Rücklauf auf halbem Weg nach 10 bei kleinem Volumen und dann eine Einebnung gewesen.
+- Die Reaktion zum 4. Dezember überlief die Halbwegmarke; man kann den Preis auf halbem Weg zum letzten Tief bei 10 1/2 zurückfallen lassen, um das Verhalten nach einer normalen Korrektur zu sehen, muss aber hinaus, wenn er über diese Marke hinaus reagiert.
+- Bis zum 2. März hatte Anaconda das Gegenstück einer Teilerholung, auf der das Volumen abnahm.
+- Der Stop kann etwas unter die Halbwegmarke zwischen dem Hoch von 18 und dem letzten Unterstützungspunkt bei 15 1/8 vom 15. Mai gezogen werden.
+- Am 27. Mai ist eine beträchtliche Reaktion zur Korrektur des Anstiegs von März bis Mai wahrscheinlich, wenn nicht ein wichtigerer Trendwechsel.
+- Der schnelle Rücksetzer vom 28. Mai bis 1. Juni lässt die Aktie in eine überverkaufte Lage fallen; Unterstützung wird in den oberen Rändern des kleinen Handelssockels von Anfang Mai gesucht oder, wenn das scheitert, um 13 und einen Bruchteil, wo sie am 29. April und 8. Mai zweimal gestützt wurde.
+- Der schnelle Zweitageslauf am 3. und 4. Juni vollendet eine normale oder 50-prozentige Erholung des vorherigen Verlusts von 18 auf 14; niedriges, konstantes Volumen kennzeichnet ihn als technischen Rebound.
+- Der Rücksetzer zum 7. Juni läuft etwas über die Grenzen einer Halbwegreaktion hinaus und trägt einen Anflug von Schwäche.
+- Der Stop der Short-Position wird auf 15 5/8 gesenkt, um eine weitere 50-prozentige Erholung des unmittelbar vorangehenden Rückgangs zu erlauben.
+- Zu prüfen ist, ob der Rückgang von 18 auf 14 ein Abwärtstrend oder nur eine Korrektur des langen Anstiegs von 8 auf 18 ist; es kann ein weniger als normaler Rücksetzer sein, auf dem die Aktie wieder aufgenommen wird.
+- Die Reaktion zum 20. Juli war extrem flach, viel weniger als normal.
+- Nach etwa zehn Sitzungen Flaute um 14 wird die Aktie nicht weit genug reagieren gelassen, damit eingeschlossene Shorts und ausgestiegene Bullen auf einer lohnenden Reaktion einsteigen.
+- Der Anstieg bis 30 wird von einer korrektiven Reaktion und erneuter Aufnahme im Bereich 26–30 unterbrochen.
+- Die kleinen Rücksetzer zum 3. und 18. April bleiben deutlich über der Trend-Support-Line P-R-S.
+- Auf dem dreitägigen Rücksetzer an 10–10 1/2 schrumpft das Volumen sofort, und am dritten Tag springt der Preis vom Tief weg und schließt nahe dem Hoch: ein neuer Kaufpunkt.
+- Eine erste Bewegung von 10 Punkten, die am Punkt der Akkumulation oder Distribution begonnen hat, wird gewöhnlich von einer Gegenbewegung von 3 bis 5 Punkten gefolgt. Der Stop muss diese Gegenbewegung zulassen.
+- Je größer die erste Bewegung, desto größer ist die erwartete Rally oder Reaktion.
+- Ein Anstieg von 60 auf 70 ist keine Garantie, dass die nächste Bewegung nicht auf 50 führt.
+- Wer die Drehung für nur eine Reaktion hält oder für eine gesunde Zwischenreaktion in einem großen Bullenmarkt, lässt den bereits entstandenen Gewinn weiter schrumpfen.
 
 ## Funktionsweise
 
@@ -262,6 +311,35 @@ aktualisiert: 2026-12-14
 - Steigt das wöchentliche MACD-Histogramm, fällt der tägliche Stochastic aber unter 30, ist das ein überverkaufter Bereich und eine Kaufgelegenheit.
 - Fällt das wöchentliche MACD-Histogramm, steigt der tägliche Stochastic aber über 70, ist das ein überkaufter Bereich und eine Short-Gelegenheit.
 - Die Tiefe normaler Rücksetzer unter den schnellen EMA wird an den letzten vier bis sechs Wochen des Tagescharts gemessen.
+- Nach einem Anstieg von 5 Punkten, von 30 auf 35, ist eine Reaktion von 3 Punkten auf 32 etwas mehr als die Hälfte und zeigt, dass der Druck für den Moment auf die Abwärtsseite gedreht hat.
+- Eine Rally von 2 Punkten nach einem Rückgang von 3 Punkten liegt über der Hälfte und ist bullisch.
+- Die Reaktion von 3 Punkten auf 36 nach dem Anstieg auf 39 ist eine Halbwegsreaktion von 33 und gilt als normal; man bleibt sitzen.
+- Nach 8 Punkten Anstieg von 36 auf 44 ist eine Reaktion von 4 Punkten vernünftig; bei 44 ist keine Distribution erkennbar, und eine Reaktion von nur 2 Punkten zeigt weitere Stärke.
+- Eine schnelle Reaktion von 4 Punkten auf 46 nach einem steilen Anstieg von 15 Punkten mit nur drei dazwischenliegenden Reaktionen ist nicht überraschend.
+- Die Rally auf 58 bleibt unter der Hälfte des Wegs vom Hoch 61 zum Tief 56, und das Volumen ist nicht eindrucksvoll; das bestätigt die Schwäche.
+- Vier Hochs bei 60 einschließlich einer Leerstelle zeigen eine Reaktion von vier Punkten auf 56; das ist zu wenig für einen Leerverkauf, weil der mögliche Gewinn das Drei- oder Vierfache des Risikos sein muss.
+- Nach dem Rückgang von 71 auf 59 ist eine Rally auf halbem Weg zurück nach 71 eine normale Korrektur; danach fällt der Preis schnell auf 61 und erholt sich auf 66.
+- Ein steiler Fall ohne dazwischenliegende Korrekturrallys, hier von 66 bis auf 50, erzeugt eine überverkaufte Lage.
+- Eine normale Reaktion von 54 ginge auf 51, die Mitte zwischen 48 und 54; aus bullischer Sicht sind die Chancen gegen den Widerstand um 55 besser, wenn der Preis nicht einmal so weit zurückfällt.
+- Der Rebound nach dem Fall auf 46 holt mehr als die Hälfte des Verlusts von 54 auf 46 zurück und bestätigt den Shake-out.
+- Eine Erholung, die einen angezeigten Abschwung erschöpft und deutlich mehr als die Hälfte des Verlusts auslöscht, spricht gegen die Fortsetzung des Falls.
+- Bei 64 entstehen mehrere kleine Rallys an der Halbwegsmarke; danach sackt der Preis ab und macht 60.
+- Erholt sich der Kurs von 61 nur 2 Punkte statt einer normalen 4, wird ein weiterer Rückgang angenommen.
+- Der Marsch von der alten 50er-Stützung auf 40 läuft ohne eine 3-Punkt-Rally.
+- Bei U.S. Steel beträgt die Rally von 95 nur 4 Punkte gegen normale 5; danach fällt der Kurs an die Unterkante der Verteilungszone 99 bis 105 zurück.
+- Steigt eine Aktie 10 Punkte, wäre eine normale Reaktion die Hälfte, also 5 Punkte; das heißt nicht, dass sie 5 Punkte reagieren muss, sondern dass das Ausmaß nach dem Stopp des Anstiegs Stärke oder Schwäche anzeigt.
+- Stärke zeigt eine kleinere Reaktion als die Hälfte, Schwäche eine Reaktion größer als die Hälfte.
+- Fällt eine Aktie 10 Punkte, wäre eine normale Rally etwa 5 Punkte; eine kleinere Rally zeigt technische Schwäche, eine größere als die Hälfte technische Stärke.
+- Diese Anzeigen stehen zu jeder Stunde auf dem Tape und von Tag zu Tag, von Woche zu Woche und von Monat zu Monat auf den Charts.
+- Eine überverkaufte Lage entsteht, wenn normale Korrekturrallys oder ausreichende Rastpausen im Abschwung ausbleiben oder der Rückgang zu schnell beschleunigt.
+- Eine überkaufte Lage entsteht, wenn eine Rally zu schnell beschleunigt oder während eines verlängerten Anstiegs die Korrekturreaktionen und Rastpausen fehlen; der Preis wird verwundbar für Realisierungsverkäufe und den Rückzug erfahrener Käufer.
+- Eine exakte Punktgrenze, an der der Markt eindeutig überverkauft oder überkauft ist, lässt sich nicht geben.
+- Überverkauft ist im Wesentlichen dasselbe wie eine starke technische Lage, und überkauft ist verwandt mit einer schwachen technischen Lage.
+- Käufe sollen möglichst am Boden von Reaktionen erfolgen, Verkäufe am Top von Rallys.
+- Die Positionen 1 und 3 sagen, wann Rallys und Reaktionen kommen, und helfen so, den Zeitpunkt der Position zu wählen.
+- Ist der Markt vorübergehend schwach oder zeigen einzelne Auswahlen, dass sie vor dem Anstieg zurückweichen, wird die Reaktion zu Ende abgewartet und dann gekauft.
+- Westinghouse soll reagieren, bevor es ansteigt.
+- Ein festgestellter Fehler war, häufig auf Bulges zu kaufen, statt auf Reaktionen zu warten.
 
 ## Risiken und Grenzen
 
@@ -276,6 +354,7 @@ aktualisiert: 2026-12-14
 - Nicht jedes korrektive Hoch oder Tief entsteht, wenn Zeit, Preis, Muster und Momentum zugleich auf eine Umkehr zeigen, aber viele tun es.
 - Zeitfaktoren nennen oft nicht den exakten Bar. Ihr Wert ist häufig die Warnung, was wahrscheinlich und was unwahrscheinlich ist.
 - Liegt ein neues Hoch jenseits des 100-Prozent-Zeitretracements, ist die bis hier gelernte Dynamic Time Strategy kaum noch brauchbar. Die Ziele sind wahrscheinlich, nicht sicher.
+- Eine Chartanzeige gilt nur so lange, wie das Verhalten weiter zur ursprünglichen Anzeige passt; man muss damit rechnen, dass sie umgekehrt wird.
 
 ## Beispiele
 
@@ -312,6 +391,11 @@ aktualisiert: 2026-12-14
 - Das Muster von Gold nach dem Hoch vom 8. November wurde als wahrscheinliche Korrektur gelesen, nach der der Aufwärtstrend weiterlaufen sollte.
 - Am 23. Januar zeigte der 60-Minuten-Chart des S&P einen wahrscheinlichen kleinen ABC-Rückgang bis zum 78,6-Prozent-Retracement, am Tag nach dem Extrempunkt des Tagescharts.
 - Beim GBP wurde der zweite Short verlassen, sobald eine kleine ABC-Korrektur bestätigt war und der Kurs über das Tief der kleinen Welle A handelte.
+- Die weniger als normale Reaktion des Durchschnitts auf 51 nach dem Mai-Hoch bei 54 sagte weiteren Anstieg voraus; die Rally auf 303 blieb bei 3 Punkten statt der normalen 305 oder 306, dem halben Weg zurück auf 311.
+- Das kritische Niveau 72 wäre die Mitte zwischen dem Hoch 80 und der letzten wichtigen Stützung bei 64 gewesen, und der Markt verweigerte den Bruch dorthin.
+- Eine normale Reaktion vom Gebiet 35 1/2 wäre etwa auf 32, den halben Weg zurück auf 30. Eine Linie von zwei 34ern im Ein-Punkt-Chart bei C-D bestätigt das.
+- Nach dieser Reaktion bleibt die technische Lage schwach: statt leicht zu rallyen, geht der Preis in eine enge Spanne, das Volumen schrumpft beim Rally-Versuch, und bei F liegt ein Apex oder toter Punkt. Drei 33er im Figure Chart sagen dann einen Dip zurück auf 30 voraus.
+- Für eine definitive Position 3 sollen Gründe für einen Rücksetzer von vorzugsweise 4 Punkten vorliegen, weil das ungefähr 10 Prozent Kursschwund erfüllt.
 
 ## Unterschiedliche Quellenpositionen
 

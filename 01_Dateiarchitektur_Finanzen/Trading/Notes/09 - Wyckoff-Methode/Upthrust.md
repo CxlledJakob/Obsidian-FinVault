@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/09 - Wyckoff-Methode/09 - Wyckoff-Methode|09 - Wyckoff-Methode]]"
 weitere_hauptthemen: []
 unterthema: "Distributionsstruktur"
@@ -10,22 +10,48 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-15
 ---
 
 # Upthrust
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Ein schneller Upthrust auf ein neues Hoch, der bei schwerem Umsatz nicht gehalten wird, ist charakteristisch für Distribution. Der Volumenschub kann klimaktisch sein.
+- Ein Thrust ist die Umkehrung eines Shake-out.
 
 ## Kernaussagen
 
+- Nach einem nicht gehaltenen Upthrust auf schwerem Umsatz werden die Stops auf einen oder zwei Punkte der Tiefs dieses Tages nachgezogen.
+- Sich verkürzende Upthrusts, das heißt die Tendenz der Hochpunkte, sich zu wölben, sind in der Summe bärisch, auch wenn der Schluss nahe am Hoch liegt und die Tagesspanne etwas enger wird.
+- Ein Hochbieten auf ein neues Hoch, um Shorts zu fangen, und Verkauf auf dem Weg nach unten wird mit Shorts beantwortet. Die Stops liegen 1 3/8 bis 2 oder 3 Punkte über diesem Hoch.
+- Ein gescheiterter Versuch, den Durchschnitt auf ein neues Hoch zu treiben, Schluss fast am Tief und Volumen spürbar über den drei vorigen Sessions, kann zunächst wie ein Buying Climax vor dem Ende des Anstiegs aussehen.
+- Klimaktisches Volumen auf einem kleinen weiteren Upthrust in die Nähe des vorigen Rally-Hochs heißt, die Longs zu schließen und short zu gehen. Das Angebot überwindet die Nachfrage, wenn der Durchschnitt dabei die langfristige Angebotslinie des Bärenmarkts durch die aufeinanderfolgenden Hochs der Zwischenrallyes erreicht.
+- Falsche Bewegungen treten einen Punkt über der Formation auf und sind so geplant, dass sie Shorts mit Ein-Punkt-Stops über den alten Hochs fangen.
+- Der Vorstoß auf 51 1/4 sieht zunächst nach einem solchen falschen Move aus; der weitere Anstieg auf 53 zeigt, dass diese Lesart hier falsch war.
+- Der Lauf auf 61 7/8 mit hohem Volumenschub fängt die über 60 angesammelten Short-Stops und hakt Käufer, die jedes neue Hoch mechanisch als Kaufsignal nehmen.
+- Die folgende Reaktion auf 58, bei Volumen, das deutlich höher bleibt als auf früheren Reaktionen, ist deutlich bärisch.
+- Ein schneller Upthrust am 5. September auf sehr kleinem Volumen, sofort gefolgt von einem Downthrust, der die Ausbuchtung aufhebt, betont die Schwäche.
+- Danach wird weiterer Rückgang gesucht, ein Test der früheren Unterstützung um 10 1/2 und, wenn der scheitert, des kritischen Tiefs vom 26. Juli.
+- Der Schluss am 13. November nahe dem Tief kennzeichnet die Aktion dieses Tages als gescheiterten Upthrust, nachdem das Volumen auslief, als der Preis sich dem Oktober-Rallyhoch näherte.
+- Offenbar wollen die Sponsoren die Aktie noch nicht steigen lassen und stoppen die Rally.
+- Am 17. Mai scheitert ein Upthrust; der Schluss dieser Sitzung liegt am Tief, das Volumen bleibt vergleichsweise hoch, der gesamte Preisgewinn liegt unter 1 Punkt und der Nettogewinn nur bei 1/8 Punkt, gegenüber fast 2 Punkten am Vortag.
+- Der Anstieg verliert damit den Schwung, und das Angebot überwindet die Nachfrage.
+- Die Markup-Phase läuft mit abwechselnden schnellen Upthrusts und Ruhepausen bis zum 16. Mai, als ein Spitzenvolumen zur Wachsamkeit mahnt, der Anstieg könne wenigstens vorerst kulminieren.
+- Ein Schluss am Hoch am 1. Juni markiert das Scheitern eines weiteren Abwärtsstoßes, nachdem der Rückgang in die frühe Mai-Stauzone zwischen 13 1/8 und 14 3/4 hinein verlängert wurde, und warnt vor einem wahrscheinlichen kleinen Wendepunkt.
+- Nachdem hohes Volumen am 16. Dezember den Preis nicht auf ein neues Hoch hebt, folgt am nächsten Tag ein schneller Upthrust mit Schluss nahe dem Tief und nachlassendem Volumen; das warnt, dass Angebot die Nachfrage überwindet.
+- Am 9. Januar bringt ein Upthrust ein bruchteiliges neues Hoch, sofortige Umkehr und einen Schluss nahe dem Tief. Wer auf dieser Aufwärtswelle nicht verkauft, muss es bei der nächsten Gelegenheit tun.
+- Am 14. Januar lässt ein weiterer schneller Upthrust auf 26 5/8 den Ausstieg zu. Zweimal, am 9. und 14. Januar, wird der Kurs auf ein neues Hoch geschoben, rutscht zurück und schließt am Tagestief.
+- Am 10. März ist der Upthrust kurz, das Volumen noch sehr schwer, die Spanne verengt sich und der Schluss liegt am Tief, nachdem 26 erreicht wurde. Das verstärkt den Verdacht, der Anstieg ab dem 6. März sei künstliches Aufputschen.
+- Ein scharfer Lauf aus einer Verteilungszone oder eine vorübergehende Ausbeulung durch die Oberseite einer Handelsspanne, die nicht hält, wird als Thrust, Upthrust oder auch als terminales Mark-up beschrieben.
+- Dass solche schnellen Ausbeulungen oder Upthrusts nicht halten, zeigt jeweils Schwäche.
+- Der Upthrust auf 33 7/8 bei K lässt sich nicht halten: die Ausbeulung des Tages kehrt sofort um, der Schluss liegt tief, das Volumen auf dem scheinbaren Top ist klimaktisch.
+- Eine Verkürzung des Upthrust zeigt sich, wenn der Kurs nur ein Achtel über den Vortag steigt, die Spanne enger wird und das Volumen gegen die vorherigen Sitzungen relativ hoch ist.
 
 ## Funktionsweise
 
+- Nach den aufeinanderfolgenden neuen Upthrusts im Markup verengen sich die Preisspanne und das Volumen prompt. Diese Ruhephasen ersetzen korrektive Reaktionen, die Aktie verdaut die Gewinne und hält die enge Spanne.
 
 ## Voraussetzungen
 
@@ -41,6 +67,11 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Als Beispiele auf den Vertikalcharts in Abschnitt 7M nennt der Text den 9. Januar, den 27. und 29. Juni sowie den 23. und 24. September.
+- Der Morgen des 29. August ist das Beispiel eines Upthrust, der scheitert und damit den Höhepunkt des Anstiegs markiert. Die Bullen brechen auf 421 durch; in Periode 3 verlieren die Führer bei noch sehr hohem Volumen und sehr hoher Aktivität sofort den ganzen Gewinn der ersten Ausbeulung.
+- Publikum und Boardrooms hatten den Bruch als Sieg gelesen. Die klügeren Bullen und die gewitzten Bären geben dort alles ab, was diese Käufer noch nehmen.
+- Am 19. September wird die Eröffnungsausbeulung sofort an einem tieferen Top gestoppt. Dieser Upthrust trifft auf eine Flut von Angeboten, sichtbar an der anhaltend hohen Aktivität der Abwärtswelle in Periode 2, und beendet den Anstieg.
+- Diese Upthrusts sind Einzelheiten der Bandaktion, die am zusammengesetzten Durchschnitt allein nicht erkennbar sind. Über dem Buchstaben B wirkt der Durchschnitt nur wie ein neues Hoch um 109.
 
 ## Unterschiedliche Quellenpositionen
 

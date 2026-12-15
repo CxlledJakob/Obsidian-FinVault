@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Kapitalerhalt
@@ -334,6 +334,10 @@ aktualisiert: 2026-12-14
 - Selbst das sorgfältigste System garantiert keinen erfolgreichen Trade und keine verlustfreie Serie. Weil kein Plan den Kontakt mit dem Markt übersteht, gehört Risikokontrolle in jedes System.
 - Ist ein Markt für das Konto zu teuer, werden die Daten geladen und auf dem Papier gehandelt, bis das Konto groß genug oder der Markt ruhig genug ist.
 - Futures sind gefährlicher als Aktien nicht wegen besonderer Schwierigkeit, sondern wegen der dünnen Margins.
+- Steht ein wichtiger Zwischenabschwung an, werden Investment- wie Trading-Longs liquidiert. Mit liquiden Mitteln beiseitezustehen vermeidet, Investmentaktien durch einen Bärenzyklus zu tragen, und sichert gegen schwere Kapitalentwertung und dagegen, dass manche ursprünglich gehaltenen Aktien auf den nächsten Anstiegen nicht mehr erholen.
+- Wenn der Markt wieder stabilisiert und einen neuen Bullenmove vorbereitet, kommt die Warnung rechtzeitig. Mit intakter Kaufkraft werden die Positionen neu aufgebaut. Manche früher gehaltenen Aktien sind dann weniger wünschenswert als neue Führer.
+- Durch dieses Handhaben der Investmentverpflichtungen kann der Kapitalzuwachs größer sein als die Dividenden, die entgehen, wenn man ein Jahr oder länger draußen bleibt.
+- Wer an den Hochs vollgeladen ist und nicht aufräumt und einige Verluste akzeptiert, hat keine Kaufkraft, um später vorteilhaft zurückzukaufen, und vergrößert den Fehler.
 
 ## Funktionsweise
 
@@ -445,6 +449,24 @@ aktualisiert: 2026-12-14
 - Futures töten keine Trader, schlechtes Money Management tötet Future-Trader. Ein Anfänger ist mit langsameren Aktien besser bedient, bis er gereift ist.
 - Im Goldbeispiel erzeugt ein Rücksetzer von 50 Dollar auf 100 Unzen Kasse einen Buchverlust von 5.000 Dollar, unangenehm, aber keine Tragödie. Dieselbe Bewegung auf mehreren Futures mit je 7.500 Dollar Margin ist ein Wipeout, wenn keine Reserven für den Margin Call da sind.
 - In US-Aktien müssen mindestens die Hälfte des Kassawerts hinterlegt werden, eingeführt nach dem Crash von 1929. Mit 40.000 Dollar auf dem Konto dürfen 80.000 Dollar Aktien gekauft werden und nicht mehr. Vor 1929 lag die Margin bei 10 Prozent.
+- Die erste Regel erfolgreichen Handels und Investierens lautet, Verluste kurz zu schneiden. Harriman sagte, wer als Händler in Aktien Erfolg haben will, solle seine Verluste töten.
+- Geschützt wird das Kapital vor lähmenden Verlusten und davor, Aktien durch einen mittleren Zyklus nach dem anderen zu reiten, bis nur verbrauchte Werte übrig sind.
+- Mit einem Stop auf jeder Position bleibt das Kapital nicht in verlierenden Geschäften gebunden, die Konten werden nicht durch angegriffene Margins eingeschränkt, und die Mittel werden nicht zu eingefrorenen Anlagen. Man bleibt frei für neue Gelegenheiten.
+- Verluste gehören zu den Betriebskosten des Handels, zusammen mit der Broker-Kommission, den Transfersteuern und den Zinskosten.
+- Drei Verluste hintereinander von im Schnitt 2 Punkten lassen das Kapital für eine vierte Position intakt, die nur 8 Punkte braucht, um vorn zu liegen. Ein nicht begrenzter Verlust von 10 Punkten oder mehr kann das Konto lahmlegen oder aus dem Geschäft werfen.
+- Stop-Orders sind eine Versicherung gegen große Verluste, gegen Urteilsfehler und gegen unvorhergesehene Zwischenfälle. Wer die kleine Prämie spart, riskiert den großen Verlust, wie bei einer Feuerversicherung auf das Haus. Die großen Verluste früherer Jahre gehen auf das Fehlen von Stop-Orders zurück.
+- Es gibt keine dauerhafte Anlage. Wer das nicht anerkennt, verliert Jahr für Jahr mehr an verschwundenen Papiergewinnen und an Kapitalschrumpfung, als er an Dividenden einnimmt.
+- 1929 glaubten dreißig Millionen Menschen, sie könnten ihr Geld nicht verlieren. Sehr wenige nutzten Stops. Mehrere, die 100.000.000 Dollar verloren, hatten keine Stop-Orders benutzt.
+- Nie wird mehr riskiert, als man verlieren kann. Geld, dessen Verlust untragbar wäre, verzieht das Urteil durch Furcht und durch Hoffnung.
+- Von 10.000 Dollar verfügbarem Kapital werden in einer Reihe kleiner Posten nicht mehr als 1.000 Dollar gewagt. Die anderen 9.000 Dollar bleiben unberührt, bis sich zeigt, ob die 1.000 Dollar erfolgreich waren. Gehen sie verloren, wird es mit den nächsten 1.000 Dollar versucht, nicht mit dem ganzen Rest.
+- Erfolge dürfen nicht zu Einsätzen verleiten, die im Verhältnis zum Kapital zu groß sind.
+- Von 1929 bis 1931 hätte das Publikum viel Geld behalten, wenn das Risiko jedes Trades und jeder Anlage begrenzt gewesen wäre.
+- Wer auf den Anstiegen, Rallys und Booms nicht herauskommt, hat kein Geld für die Einbrüche, Paniken und Depressionen. In Abständen ist das Kapital vollständig flüssig und die Position neutral.
+- Ist der Trend zweifelhaft, bleibt man Tage oder Wochen draußen. Das Ziel ist der große Gewinn am Jahresende nach Abzug von Verlusten, Kommissionen und sonstigen Kosten, nicht die ständige Teilnahme.
+- Drei Engagements in einem Jahr, keines mit Verlust, ergaben das Siebenfache des auf Margin eingesetzten Anfangskapitals, ohne zusätzliche Margin.
+- 5.000 Dollar, drei Monate ungenutzt, kosten bei 6 Prozent 75 Dollar. Ein hastiger Trade kann zwölf Monatszinsen kosten, ein gutes Engagement im Jahr ein Vielfaches bringen.
+- Eine Aktie, die bei 90 billig und bei 80 noch billiger scheint, kann auf 25 oder 10 gehen. Nach wenigen Punkten gegen einen hat weder Händler noch Anleger in dieser Aktie etwas zu suchen.
+- Ein durch den Stop begrenzter Verlust ist ein gewöhnlicher geschäftlicher Rückschlag und kein ernsthafter Schaden.
 
 ## Risiken und Grenzen
 
@@ -501,6 +523,7 @@ aktualisiert: 2026-12-14
 - Die Kelly-Strategie kann in einem kleinen Prozentsatz der Zeit zu erheblichen Verlusten führen.
 - Die meiste Zeit hat der Kelly-Spieler deutlich mehr Vermögen als Spieler mit wesentlich anderen Strategien.
 - Aufsichtsbehörden in Massachusetts luden im Jahr 2000 Brokerunterlagen vor. Danach hatten nach sechs Monaten nur 16 Prozent der Daytrader Geld verdient.
+- Kapital geht verloren, wenn die frühen Gefahrenwarnungen für Bullenpositionen nicht zur Liquidation führen, wenn Longs nicht wenigstens mit umsichtig platzierten Stop-Orders geschützt werden, und wenn man einsteigt, während die Preise hoch sind und alle aufgeregt kaufen.
 
 ## Beispiele
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Breakout
@@ -96,6 +96,37 @@ aktualisiert: 2026-12-14
 - Schrumpfendes Volumen bei Rally-Versuchen begleitet falsche Aufwärtsausbrüche.
 - Liegen die Preise in einer Trading Range und bricht das On-Balance Volume auf ein neues Hoch aus, ist das ein Kaufsignal; bricht es auf ein neues Tief nach unten, ist das ein Short-Signal.
 - Ein Ausbruch des Accumulation/Distribution auf ein neues Hoch kann dem Kurs-Gap vorausgehen und zeigt Käufe, bevor der Preis folgt.
+- Die endgültige Bestätigung einer wichtigen Umkehr ist die Fähigkeit des Marktes, über das Hoch der letzten Rally zu steigen, im Beispiel um 150 am 18. Dezember.
+- Am 3. Januar steigen die Durchschnitte über 152 und bestätigen damit eine Aufwärtsschwingung, die sich zu einem Anstieg von erheblichem Ausmaß entwickeln kann.
+- Am 3. Januar geht der Durchschnitt in neues Hochgebiet und überwindet die vorherigen Hochs vom 18., 19. und 20. Dezember und vom 2. Januar.
+- Das Volumen nimmt auf den Rally-Tagen vom 30. Dezember bis zum 3. Januar tendenziell zu, ein für einen bullischen Trend kennzeichnendes Zeichen.
+- Am 9. Februar, nach einem Schluss fast am Hoch am vorigen Samstag, wird mit 160 5/8 neues Hochgebiet erreicht. Das ist das Markup.
+- Eine seitliche Spanne ist eher Absorption als Distribution, wenn das Volumen auf der Reaktion niedrig bleibt und die Abnehmer auf der nächsten Reaktion prompt erscheinen, wenn die Preisbewegung sich in eine vergleichsweise kleine Spanne verengt, statt halbwegs zum vorigen Tief zurückzufallen, und wenn nach der Rezession das Volumen stetig aufbaut, während die Stützpunkte angehoben werden. Das ist typisch für den Abschluss von Akkumulation oder Absorption vor dem Mark-up.
+- Arbeitet der Preis an die Obergrenze einer Trading Range und bricht auf großem Volumen aus, ist jemand bereit, alle überhängenden Angebote um die früheren Hochs aufzunehmen, um den Preis höher zu drücken. Beim Abwärtsbruch gilt das umgekehrt. Der Erfolg hängt vom Marktzustand ab. Die Regel ist nicht mechanisch anzuwenden.
+- Schweres Volumen beim Vorstoß in neues Hochgebiet über der vorigen Handelszone betont die Bedeutung des Ausbruchs. Gekauft wird in der Session mit engem Stop oder erst, wenn der Preis die früheren Hochs durchbricht, um den Schluss dieses Tages oder die nächste Eröffnung.
+- Solange der Markt in der Zone arbeitet, bleibt die Haltung neutral. Erst die Seite, auf der er die Zone verlässt, entscheidet.
+- Nach dem Mark-up wird das untere Niveau der verlassenen Handelszone als neue kritische Unterstützung definiert, und die Long-Stops werden auf etwa einen Punkt dieser Tiefs nachgezogen.
+- Wie auch immer die Aktie aus der Spanne 46 bis 50 ausbricht, ist ein beträchtlicher Swing zu erwarten, aufwärts oder abwärts; viel hängt davon ab, wie sie sich auf der Rally zurück Richtung 50 verhält.
+- Der nächste Punkt oder zwei ist entscheidend: eine erneute Reaktion von 50 würde die Verteilung bestätigen, und ein Gang auf 47 ergäbe auf dem 3-Punkt-Chart noch tiefere Kurse als die zuvor bei 50 angezeigten 12 Punkte.
+- Der Vorstoß auf 51 1/4 kann zunächst wie ein falscher Move einen Punkt über der Formation wirken, der Shorts mit Ein-Punkt-Stops über den alten Hochs fangen soll; der weitere Anstieg auf 53 widerlegt diese Lesart.
+- Berührt der Preis 36, steht die Aktie wieder auf dem Sprungbrett für ein scharfes Mark-up; der Operator kann sie nicht länger unten halten, ohne eine Menge Aktien zu verkaufen.
+- Der Lauf auf 61 7/8 mit hohem Volumenschub fängt die über 60 angesammelten Short-Stops und hakt Käufer, die jeden Anstieg auf ein neues Hoch mechanisch als Kaufsignal nehmen.
+- Der New York Times Average arbeitet einige Zeit zwischen 88 und 95 und verlässt die Spanne auf der Oberseite nach einer Basis von sieben 90ern; 7 mal 3 sind 21 Punkte über 88 bis 90, Ziel 309 bis 311, und das wurde das endgültige Hoch.
+- Vom Apex um 300 ist ein sehr wichtiger Move zu erwarten, je nachdem, auf welcher Seite der Markt die Spanne 293 bis 311 verlässt.
+- Der 3-Punkt-Chart sagte, beim Verlassen von 300 gehe es entweder auf 377 oder auf 264 und dann wahrscheinlich auf 227, weil das Angebot auf der 300er-Linie 84 Punkte beträgt; man soll den Ausbruch beobachten und mit ihm gehen.
+- Der Durchschnitt hielt weder bei 300 noch bei 293 und machte 290; bei 292, 291 oder 290 war es gerechtfertigt, alle Longs zu verlassen und die Short-Seite zu nehmen.
+- Die zwei Ausrutscher unter die Juli-August-Zone auf 74 und 72 erscheinen als Shake-outs und nicht als gültige Abwärtsausbrüche; das hartnäckige Halten von 93 bis 95 in der Spanne 88 bis 95 gibt die Anzeige eines neuen Advances.
+- Manche erkennen das Sprungbrett nur am Bruch einer alten Widerstands- oder Unterstützungslinie in höheres oder tieferes Gebiet; Wyckoff setzt den Beginn an den Boden der Akkumulation oder in die oberen Niveaus der Verteilung.
+- Es ist schlechte Praxis, eine Aktie nur deshalb zu kaufen, weil sie eine etablierte Supply Line durchstoßen oder eine ausgedehnte Stauzone verlassen hat, und aus keinem anderen Grund.
+- Der Bruch einer Trendlinie allein ist weder abschließend noch umfassend; entscheidend ist, wie die Linie gebrochen wird und unter welchen Bedingungen der Schrittwechsel erfolgt.
+- Die Qualität von Kauf oder Verkauf an und um den Durchstoß entscheidet, ob eine weitere Bewegung in Durchbruchsrichtung oder nur eine vorübergehende Änderung vorliegt.
+- Steigt der Preis mit einem Maß an Kraft durch die Supply Line, also mit zunehmendem Volumen oder einem wesentlichen Preisgewinn oder beidem, ist das eine ziemlich abschließende Anzeige, dass die in der Spanne erzeugte Nachfrage freigesetzt wird und ein lohnender Aufwärtsmove wahrscheinlich beginnt.
+- Ein solcher Durchbruch lässt sich vor seinem Eintreten voraussehen, und eine Long-Position kann genommen werden, bevor der Anstieg beginnt, wenn das Verhalten in der Formation schon die Vorbereitung eines wesentlichen Anstiegs gezeigt hat.
+- Ein entschiedener Bruch einer mittleren Trendlinie impliziert gewöhnlich eine relativ weiter reichende Fortsetzung in Durchbruchsrichtung als der Bruch einer kleinen Linie.
+- Ausnahme: ein Wechsel des kleinen Trends kann zugleich den Beginn eines neuen mittleren oder großen Trends anzeigen, wenn die Lage dafür steht.
+- Die Pattstellung am Scharnier löst sich nach oben, wenn die Kurse durch das Vormittagshoch stoßen und die Aktivität beim Anstieg durch die früheren Tops zunimmt. Dann haben die Bullen genug Gefolgschaft, um die Bären zum Rückzug zu zwingen.
+- Am Morgen des 29. August brechen die Bullen die Widerstandslinie und drücken die Summe der fünf Führer auf ein neues Hoch bei 421. Publikum und Boardrooms lesen den Bruch als Sieg und erschöpfen die restliche Kaufkraft.
+- Die Führer geben den ganzen Gewinn der ersten Ausbeulung bei noch sehr hohem Volumen und sehr hoher Aktivität sofort wieder ab. Der Bruch hält nicht und markiert den Höhepunkt des Anstiegs.
 
 ## Funktionsweise
 
@@ -145,6 +176,20 @@ aktualisiert: 2026-12-14
 - War der Tag vor dem Ausbruch sehr eng, setzt ein Stop direkt unter seinem Tief den Trade dem Risiko aus, vom Marktrauschen ausgestoppt zu werden.
 - Die Technik bleibt gültig, Elder nutzt sie aber selten. Mit leicht verfügbaren Intraday-Daten wechselt er auf 25-Minuten- und 5-Minuten-Charts und nutzt Daytrading-Techniken für den Einstieg in Swing-Trades.
 - Wer keine Live-Daten hat und die Order morgens legen muss, bevor er für den Tag geht, soll statt einer Prämie für den Ausbruchskauf die durchschnittliche EMA-Durchdringung nutzen und im Rücksetzer unter dem Wert kaufen.
+- Die Kauforder auf Stop liegt bei 17 1/8, weil der Ausbruch aus der langen Zone 14-16 nach oben die Aktie nach zehn Wochen Vorbereitung auf das Sprungbrett setzt; man kauft auf der Aufwärtswelle, bleibt nahe am Boden und zahlt einen bescheidenen Aufschlag für die Versicherung, dass der Move wirklich startet.
+- Fällt der Kurs zurück, wird die Stop-Kauforder nicht ausgeführt, und man bleibt frei für die weitere Entwicklung.
+- Haben die Sponsoren genug, stoßen sie die Aktie prompt durch den Widerstand bei 16; dann bleibt noch Zeit einzusteigen.
+- Soll der vom Figure Chart versprochene Anstieg von 8 Punkten sofort erfüllt werden, muss das Markup auf anhaltendem Volumen weiterlaufen oder zumindest so wenig reagieren, dass das Momentum nicht verloren geht.
+- Stop-Orders dienen auch dazu, neue Trades zu Preisen über oder unter dem laufenden Markt zu beginnen.
+- Ein Buy-Stop eröffnet einen neuen Long über dem laufenden Markt und kann über den Broker auf dem Parkett in der üblichen Weise gelegt werden.
+- Ein Sell-Stop, der einen neuen Short unter dem Markt eröffnen soll, darf nach einer Regel der Stock Exchange nicht auf dem Parkett liegen. Stattdessen beobachtet der Broker das Tape und verkauft zum Markt leer, sobald der genannte Kurs gedruckt wird. Das ist eine Market-Order auf der Short-Seite.
+- Ein kaufender Stop wird genutzt, wenn die Erfüllung eines verlangten Rally-Zeichens einen weiteren Anstieg oder den Beginn eines wichtigen Vorstoßes ohne weitere wesentliche Reaktion erwarten lässt und das Verpassen der ersten Bewegung an diesem Tag den Trade oder einen höheren Preis kosten würde.
+- Diese Lage besteht am Ende einer Akkumulation oder Absorption, wenn die Aktie auf dem Sprungbrett steht, wenn sie auf dem Hinge im toten Punkt steht, oder wenn sie in einer Handelsspanne liegt und ein Überwinden des bisherigen Widerstands einen klaren Markup erwarten lässt.
+- Im Beispiel ist der Kurs um 30 bei jedem Rückgang kräftig gestützt. Ein schneller Anstieg auf 32 gilt als Zeichen für das Sprungbrett. Die Order kauft 10 ZYX zu 32 1/8 Stop. Wird 32 1/8 nicht berührt, wird nicht ausgeführt. Läuft der Kurs noch am selben Tag auf 33 oder 34, ist man nahe am Beginn der Bewegung.
+- Ein Bruch auf 29 oder 28 bei steigendem Volumen würde in demselben Beispiel einen weiteren sofortigen scharfen Rückgang bringen. Wer den Anstieg für wahrscheinlicher hält und den Markt nicht beobachten kann, bleibt abseits, solange das Aufwärtssignal fehlt.
+- Der Nachteil ist, dass das Risiko mit der Ausführung beginnt und sofort ein schützender Stop gelegt werden muss. Nach dem Kauf bei 32 1/8 müsste dieser zweite Stop unter 28 liegen. Weil der Buy-Stop auf einer Aufwärtswelle ausgeführt wird, ist das Risiko größer als beim Kauf um 30.
+- Erweist sich der Lauf auf 32 1/8 als Strohfeuer und dreht die Aktie nach unten, schließt der schützende Sell-Stop unter 28 den Trade mit einem verhältnismäßig großen Verlust.
+- Ohne große Erfahrung und ohne genau zu wissen, was man tut, besteht die Gefahr, durch den Einstieg per Stop gesägt zu werden. Der Sell-Stop ist die Umkehrung und eröffnet den Short, wenn eine Reaktion auf einen bestimmten Kurs den Beginn eines weiteren Abschwungs oder eines großen Rückgangs ohne weitere wesentliche Rally erwarten lässt.
 
 ## Regeln und Kriterien
 
@@ -280,6 +325,10 @@ aktualisiert: 2026-12-14
 - Eine Aufwärtslücke auf niedrigem Volumen vor einem früheren Widerstand, an dem der Kurs schon gescheitert ist, ist doppelt verdächtig und kann eine Falle der Insider sein.
 - Ein profitabler Backtest eines solchen Aufwärtsdurchbruchs beweist die Hypothese nicht; ein unprofitabler Backtest falsifiziert sie.
 - Ein Trend verzeiht einen unsauberen Einstieg, solange die Richtung stimmt. In der Range ist ein präziser Einstieg nötig, weil das Gewinnpotenzial begrenzt ist.
+- Der Kauf am 3. Januar auf der Aufwärtswelle ist die am wenigsten günstige der drei Gelegenheiten, weil er das Risiko wesentlich erhöht. Die früheren Verpflichtungen wurden auf Abwärtswellen nahe dem Gefahrenpunkt eingegangen.
+- Ein Bruch durch 135 1/2 vom 17. Dezember auf der nächsten Abwärtsschwingung widerruft die Drehung, weil die Liquidation dann nicht abgeschlossen war.
+- Der Durchbruch in neues Hochgebiet bei 17 5/8 wird nicht prompt mit einem kräftigen Markup fortgesetzt, weder im Gleichklang mit einem aggressiven Anstieg des Gesamtmarkts noch mit dem weiteren Anstieg des Utilities-Durchschnitts.
+- Der schnelle Lauf von fast zwei Punkten ist eine Aussperrbewegung, die die Shorts einnäht und potenzielle Käufer im Schlaf trifft; damit steht die Aktie auf dem Sprungbrett.
 
 ## Beispiele
 
@@ -312,6 +361,11 @@ aktualisiert: 2026-12-14
 - Im ES wurde der Short ausgeführt, als das Ein-Bar-Tief 1291,75 genommen wurde, mit Stop bei 1294,50; der alternative Einstieg lag zwei Ticks unter dem nachgezogenen Ein-Bar-Tief von 1291,50.
 - Im Costco-Chart wird der Ausbruch nach oben erwartet, weil der vorherrschende Trend als weiter in Kraft angenommen wird, bis er widerlegt ist.
 - Gold traf 1.000 Dollar je Unze viermal und fiel jedes Mal zurück. Erst der fünfte Versuch brach darüber, und das Niveau wurde danach zur massiven Unterstützung.
+- Dehnt sich die Seitwärtsbewegung von L nach M, würde eine wesentliche Rally am rechten Ende den Preis durch die zuvor etablierte Abwärts-Supply-Line D-K drücken und einen Schrittwechsel von einiger Bedeutung anzeigen, weil die Aktie gefährlich nahe an der kritischen Unterstützung der 30er stand.
+- Auf dem 1-Punkt-Figure-Chart reichte die Basis über 46 für eine mögliche Erholung von 13 Punkten auf 57–59 und zeigte im Voraus, dass die nächste Rally die Supply Line A-B-C wahrscheinlich durchstoßen würde; erfüllt, bestätigt das den Wechsel von technischer Schwäche zu technischer Stärke.
+- Die scharfe Rally vom 14. Juni durchstieß die Linie bei D entschieden und lenkte die Aufmerksamkeit auf einen möglichen Trendwechsel.
+- Am 9. Juli stand die Aktie im toten Punkt des breiten Apex aus A-L und H-K bereit, aus dieser Scharnierlage in einem schnellen Mark-up auszubrechen.
+- Auf dem Figure Chart wurde die Abwärtslinie A-B-C scheinbar entschieden durchstoßen, während der Vertikalchart die Rally bei G an der Supply Line als technischen Rebound gestoppt zeigte; bei Widerspruch gilt der Vertikalchart.
 
 ## Unterschiedliche Quellenpositionen
 

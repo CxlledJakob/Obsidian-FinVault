@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Emotionskontrolle
@@ -409,6 +409,21 @@ aktualisiert: 2026-12-14
 - Einfache Punktesysteme machen Entscheidungen rationaler und weniger impulsiv; das unterstrich Kahneman in Thinking, Fast and Slow. Ein geschriebener Test senkte bei einem professionellen Optionsschreiber die Impulsivität, eines seiner Hauptprobleme.
 - Die meisten Trader sind stark isoliert, und diese Isolation trägt zu impulsivem Trading bei. Wer jede Regel bricht und grobe Fehler macht, bleibt für andere unsichtbar; niemand warnt ihn oder lobt einen guten Trade.
 - Elder erwischt sich weiterhin bei gelegentlichen Fehlern und muss sich auf seine Disziplin konzentrieren. Er behält sich vor, morgen klüger zu sein als heute.
+- Stop-Orders erhöhen die geistige Fassung. Dixon G. Watts nannte als Grundsatz erfolgreicher Spekulation, so zu handeln, dass der Geist klar und sein Urteil verlässlich bleibt.
+- Der Geist bleibt klar, wenn die Höhe des Risikos beim Beginn feststeht. Ohne Stop bleibt ein Verlust offen, der außer Verhältnis zum möglichen Gewinn steht. Dann wird der Geist leicht wirr, und im kritischen Moment wird das Falsche getan.
+- Getroffene Stops sind kein Anlass zum Ärger. Das Urteil beim Einstieg war falsch, und wenige verlorene Punkte sind besser als die 10 oder 20 Punkte, die ohne Stop hätten verloren gehen können.
+- Wer den Stop weglässt, drückt die Zuversicht aus, er könne nicht irren. 1929 glaubten dreißig Millionen Menschen, sie hätten so viel Geld, dass sie es nicht verlieren könnten. Sehr wenige benutzten Stop-Orders. Mehrere, die 100.000.000 Dollar verloren, benutzten keine.
+- Gutmeinende Broker widerraten Stops, weil sie an die planlosen Geschäfte des ungeschulten Publikums gewöhnt sind und in denselben Begriffen denken wie die Masse.
+- Mit liegendem Stop muss der Ticker nicht ständig beobachtet werden. Der gewöhnlichen Arbeit kann nachgegangen werden, weil der Broker mit Eingang der Order persönlich für ihre Ausführung haftet.
+- Der Handel mit wirklichem Geld prüft stärker als das Papier, weil man dann der Hoffnung und der Furcht ausgesetzt ist, den zwei Teufeln der Marktteilnehmer.
+- Es sollte genügend Kapital da sein, damit der Geist ruhig bleibt. Nichts darf zu einem hastigen Beginn unter nervlicher Geldnot drängen.
+- Zu viele offene Positionen verziehen das Urteil durch Sorge.
+- Der Kundenraum des Brokers ist der schlechteste Ort zum Studieren und zum Handeln. Orders, Geschwätz, Tipps und das Ausrufen jedes 1000-Stück-Umsatzes am Trans-Lux verwirren das Urteil, beim Anleger wie beim Trader, und verführen dazu, zu oft, aus dem Impuls und zu früh zu handeln.
+- Ein mentaler Stop taugt nichts, wenn der Markt nicht ununterbrochen beobachtet wird. Der Markt kann stark gegen einen laufen, während man das Tape nicht studiert, und das Tape kann viele Minuten hinter dem Markt zurück sein.
+- Werden Stops zu oft getroffen, werden alle Positionen geschlossen. Man bleibt ganz draußen, bis das Urteil klar ist und die Ursache mit der Coaching-Stelle gefunden und behoben ist.
+- Auf Stop-Orders zu verzichten heißt, die Zuversicht auszudrücken, man könne nicht irren.
+- Viele können nicht so leicht leerverkaufen wie kaufen. Auf Papier wird gehandelt, bis der Leerverkauf mit demselben geistigen Gleichmut gelingt. Wer nur long kann, ist ein halber Händler, sieht alles mit den Augen des Bullen und sieht auf der Short-Seite kein Geld.
+- Viele zögern mit dem Leerverkauf aus Furcht vor einem Corner. In fünfzig Jahren ist die Chance, in einen Corner zu geraten, nicht eins zu einer Million, und auch diese Chance entfällt, wenn sofort nach jedem Trade ein Stop liegt.
 
 ## Funktionsweise
 
@@ -545,6 +560,26 @@ aktualisiert: 2026-12-14
 - Zum Geldverdienen ist keine Prognose nötig. Nötig sind die Frage, ob Bullen oder Bären führen, die Stärke der dominanten Gruppe, konservatives Geldmanagement und das Vermeiden von Gier und Angst.
 - Drei Säulen: die Machtbalance von Bullen und Bären, gutes Geldmanagement, und die Disziplin, dem Plan zu folgen, ohne im Markt hoch oder deprimiert zu werden.
 - Um den Stress zu senken, hängt das Trading-Leben von diesen Regeln ab: beim Lernen kleine Größen handeln, während eines Trades kein Geld zählen, Risikoregeln nutzen und dabei vor allem die 2-Prozent-Regel, die Pläne aufschreiben und besonders die drei Zahlen Einstieg, Stop und Ziel, ein Trading-Tagebuch führen und es mindestens einmal im Monat prüfen.
+- Zum Erfolg gehören die Kenntnis der Grundsätze und die Fähigkeit, sie richtig anzuwenden. Dixon G. Watts nannte Urteil, Selbstvertrauen, Mut, Klugheit und Biegsamkeit. Dazu kommt Geduld. Starre Selbstbeherrschung ist die halbe Schlacht.
+- Gehandelt wird ohne jede Emotion, beim Öffnen und Schließen wirklicher Positionen so gleichgültig wie auf dem Papier. Die eigenen psychologischen Schwächen werden untersucht. Sie zu kennen heißt, sie zu schlagen. Ohne Mut, Selbstvertrauen, Geduld, Klugheit und Biegsamkeit hat man im Markt nichts zu suchen.
+- Eine Position ist ein gewöhnliches Geschäft mit den Risiken jedes anderen Geschäfts. Ein Verlust tut keinen ernsthaften Schaden, weil ein Stop das Risiko begrenzt hat. Die einzige Verwertung eines Fehlers ist die Lehre daraus. Bedauern erzeugt Qual, die die Selbstbeherrschung umwirft.
+- Volle Herrschaft über die Emotionen stärkt das Urteil. Besseres Urteil gibt mehr Vertrauen zu sich selbst und weniger Abhängigkeit von fremden Meinungen. Allein gespielt wird. Beschlüsse von Gruppen sind nicht besser als die schlechteste Meinung des schwächsten Kopfes.
+- Bestätigung wird nicht bei anderen gesucht, außer sie folgen denselben Grundsätzen, und auch dann mit Vorsicht, weil der Blick des Anlegers und der des Tageshändlers kollidieren können. Zwei gleich geschickte Operatoren können zur selben Zeit entgegengesetzt liegen, in verschiedenen Aktien, und beide gewinnen. Absprache hätte Verwirrung, versäumte Gelegenheit und verlorene Fassung gebracht. Die Schlüsse bleiben bei sich.
+- Taub für Klatsch, blind für Nachrichten, und über den Markt wird mit anderen nicht gesprochen.
+- Vor dem wirklichen Handel braucht es Kapital und den Mut, den eigenen Entschluss auszuführen. Fehlt der Nerv, wird auf Papier gehandelt, bis das Vertrauen zurück ist, oder es wird einige Tage oder Wochen pausiert. Danach ist das Urteil besser.
+- Nie wird mehr Geld riskiert, als man sich leisten kann zu verlieren. Unerschwingliches Geld verzieht das Urteil: Die Furcht vor Verlust erzeugt schlechtes Urteil, die Hoffnung auf Gewinn lässt halten, wenn geschlossen werden müsste. Wer nicht ohne Hoffnung und Furcht handeln kann, wartet und übt auf dem Papier.
+- Im Zweifel heraus. Die neutrale Lage klärt den Geist. Wer long ist, erwartet den Anstieg, weil er long ist, und die Hoffnung überwiegt das Urteil. Wer short ist, fürchtet oft, eine Rally treffe seine Stops.
+- Livermore dreht es um: Statt zu hoffen muss er fürchten, und statt zu fürchten muss er hoffen. Er muss fürchten, dass aus dem Verlust ein viel größerer Verlust wird, und hoffen, dass aus dem Gewinn ein großer Gewinn wird. So zu spielen wie der Durchschnittsmann ist falsch.
+- Sobald Hoffnung oder Furcht das Urteil verziehen, werden alle Positionen zum Markt geschlossen, ob Gewinn oder Verlust, und man bleibt Tage, eine Woche oder länger draußen. Diese beiden Emotionen verursachen viele Misserfolge.
+- Der Geist wird nicht auf eine fest vorgenommene Gewinnsumme geheftet. Zu sagen, aus dieser Aktie werden zwanzig Punkte, setzt Hoffnung fest und kann zum Zu-lange-Halten führen. Selbst die größten Bankiers, Manipulateure und Operatoren wissen nie, wie ein Trade ausgeht. Binnen vierundzwanzig Stunden kann Schließen und Umkehren richtig sein.
+- Das eigene Urteil wird nie gegen den Markt gestellt. Der Handelstrend von heute kann morgen ein anderer sein. Geübt wird, ihm zu folgen, wohin er führt.
+- Fundamentaldaten, Statistiken, politische Schlagzeilen und Gespräche mit Bankier, Broker oder Geschäftspartnern werden nicht mit der technischen Lage vermischt.
+- Der Markt wird nicht nach gelegentlichen Blicken aufs Tape beurteilt. Wer nicht als aktiver Händler fünf Stunden am Tag ununterbrochen das Tape lesen kann, sollte den Ticker gar nicht ansehen und auch beim Broker davon wegbleiben.
+- Methoden werden nicht gemischt, vor allem nicht mit der Dow-Theorie und nicht mit geometrischen Chartmustern. Die Kunst lässt sich nicht auf starre mechanische oder mathematische Formeln und nicht auf eine Rechenmaschine bringen. Wer alle anderen Methoden beiseitelegt, erzielt die besten Ergebnisse.
+- Ein Schüler sagte einen Anstieg und die Punktzahl führender Aktien richtig voraus, verkaufte auf halbem Weg nach der Dow-Theorie und ging short. Er verpasste etwa die Hälfte des Anstiegs, verlor Geld und verpasste den Ausstieg an den klar angezeigten Tops sowie den Short-Gewinn im folgenden Rückgang, den die Dow-Theorie erst anzeigte, als der Markt schon fast wieder unten war.
+- Wer die Technik kann und die Marktpsychologie nicht frisch hält, verdirbt gute Trades. Die Abschnitte 24M und 25M und der Nachtrag werden gelesen, bis sie fast auswendig sitzen, und danach in Abständen aufgefrischt.
+- Erfolge dürfen nicht zu übermäßig großen Beträgen im Verhältnis zum Kapital verleiten. Von 10.000 Dollar werden nicht mehr als 1.000 Dollar in kleinen Posten gewagt, bis diese sich bewährt haben. Eine stetige Rendite von 20 bis 45 Prozent oder mehr im Jahr ist kein unvernünftiges Ziel. Ein großer Schlag ist nicht das Ziel.
+- Ist der Trend zweifelhaft, bleibt man Tage oder Wochen draußen. Das Ziel ist der Gewinn am Jahresende nach Verlusten, Kommissionen und Kosten, nicht das ständige Im-Markt-Sein.
 
 ## Risiken und Grenzen
 
@@ -572,6 +607,11 @@ aktualisiert: 2026-12-14
 - Durchschnittliche Tagesschwankungen dieser Größe, besonders in einem Einbruch, beeinflussen die Psyche; ist der Trader erschüttert, kann aus der kleinen positiven Kante eine kleine negative werden.
 - Durch Hebel verstärkt kann dieses Konto leicht vollständig verloren gehen, obwohl die Handelsmethoden tragfähig sind.
 - Volatilität mit Gelegenheit gleichzusetzen und die Handelsgröße gerade dann zu erhöhen, wenn die Märkte volatiler werden, verstärkt die Schwankungen des Kontos stark und spielt mit den Emotionen der Trader.
+- Der Übereifer, Gewinne zu machen, verzerrte das Urteil.
+- Beiläufige Meinungen des Brokers schreckten aus den eigenen, völlig soliden Entscheidungen.
+- Auf die Vorschläge des Brokers hin wurde am Boden verkauft, obwohl nichts zu tun war.
+- Auf die Vorschläge des Brokers hin wurde gekauft, obwohl zu verkaufen war.
+- Das Lesen eines Marktbriefs, nach dem Aktien steigen müssten, wenn der Kongress sich vertagt, schreckte aus einer logisch eingenommenen Short-Position.
 
 ## Beispiele
 

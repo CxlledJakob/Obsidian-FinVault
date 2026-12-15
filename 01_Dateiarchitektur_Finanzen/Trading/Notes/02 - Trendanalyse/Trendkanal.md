@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-15
 ---
 
 # Trendkanal
@@ -21,6 +21,8 @@ aktualisiert: 2026-12-13
 - Ein Trendkanal ist der Preisabstand von der Ober- zur Unterseite der Trendlinie.
 - Der Trendkanal ist hier das Band aus oberer und unterer Region, das durch die laufenden Pivot-Hochs und Pivot-Tiefs entsteht, nicht durch eine nachträglich gezogene Linie.
 - Der hier verwendete Kanal ist ein Regressionskanal mit zwei Standardabweichungen.
+- Wird der Schwung von Nachfrage und Angebot deutlich genug, bilden die wechselnden Kauf- und Verkaufswellen einen Kanal, dessen obere und untere Grenzen durch eine Serie von Hochs und Tiefs innerhalb paralleler oder nahezu paralleler Linien erkennbar sind.
+- Die Supply Line durch zwei Rallyhochs und die dazu parallele Oversold-Linie durch das zwischenliegende Tief begrenzen den Abwärtskanal; die Support Line durch zwei Reaktionstiefs und die dazu parallele Overbought-Linie durch das zwischenliegende Rallyhoch begrenzen den Aufwärtskanal.
 
 ## Kernaussagen
 
@@ -65,6 +67,8 @@ aktualisiert: 2026-12-13
 ## Regeln und Kriterien
 
 - Steigt die Volatilität, weitet sich der Kanal. Ein Abstand von 8 bis 10 Prozent ist dann nicht ungewöhnlich.
+- Stoppt der Preis vor einer etablierten Oversold- oder Overbought-Linie oder zieht er sich davon weg, deutet das häufig auf einen bevorstehenden Tempowechsel oder Trendwechsel.
+- Kauf oder Deckung liegen nahe der Support Line oder der Oversold-Linie, Verkauf oder Short nahe der Supply Line oder der Overbought-Linie.
 
 ## Risiken und Grenzen
 
@@ -78,6 +82,11 @@ aktualisiert: 2026-12-13
 - Am 17. April lag der Sojabohnenpreis nicht weit über der Kanalunterstützung; die Fibonacci-Zone von 7,60 bis 7,30 Dollar lag auf diesem Boden.
 - Vom 18. bis 22. Juni gab es einen Abverkauf von 68 Cent um den Median, ohne dass der Stop bei 823 griff.
 - Am 13. Juli wurde an der Zwei-Standardabweichungs-Decke vollständig geschlossen.
+- Bei U. S. Steel folgen die Preise zeitweise einem regelmäßigen Kanal zwischen der Supply Line A-C und der Oversold-Linie B-D; B-D ist die Gerade durch B parallel zu A-C.
+- Sobald der Abschwung von 41 (A) das nächste Hoch bei 35 (C) erkennen lässt, wird A-C als Winkel der Abwärtsbeschleunigung gezogen und zugleich B-D durch das Zwischentief bei 34 (B) nach D verlängert.
+- Nachdem die Support Line M-O steht, markiert die Parallele durch das Rallyhoch N, verlängert nach P, die Grenze späterer Aufwärtswellen; N-P ist die Overbought-Position-Line.
+- Die Oversold-Linie K-M geht durch die erste Unterstützung zwischen den Rallyhochs J und L; Overbought-Beispiele sind B-D, F-H und O-R.
+- Auf dem 3-Punkt-Chart von American Tobacco B ist a-b die Overbought-Linie des Anstiegs A-B und m-n die Oversold-Linie des Rückgangs M-N.
 
 ## Unterschiedliche Quellenpositionen
 

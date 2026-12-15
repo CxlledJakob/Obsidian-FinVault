@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Price Action
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-14
 ## Kurzdefinition
 
 - Price Action Trading liest den Markt aus dem Preis, mit keinen oder sehr wenigen Indikatoren, und wird hier erst durch Volumen gültig.
+- Die Methode beurteilt den Aktienmarkt nach seiner eigenen Aktion und ist für Investoren ebenso gedacht wie für Trader.
 
 ## Kernaussagen
 
@@ -64,6 +65,32 @@ aktualisiert: 2026-12-14
 - Point-and-Figure verfolgt nur Preisänderungen und ignoriert Zeit, Volumen und Open Interest.
 - Die Effiziente-Markt-Theorie setzt Wissen mit Handlung gleich. Der Fehler ist, dass der emotionale Sog der Menge zu irrationalem Handel führt und wiederkehrende Muster auf dem Chart ausnutzbar bleiben.
 - Märkte sind die meiste Zeit chaotisch. Ein Vorteil besteht nur in den geordneten Phasen, die aus dem Chaos auftauchen und wieder verschwinden. In chaotischen Phasen verdienen der Broker und der professionelle Daytrader, der einen scalp.
+- Sie gilt für Aktien an der New York Stock Exchange und an jeder anderen organisierten Börse, ebenso für Bonds, Vorzugsaktien und die führenden Warenmärkte.
+- Der Markt zeigt durch die eigene Aktion fortlaufend die wahrscheinliche Richtung seines unmittelbaren und seines künftigen Trends. Wer das genau bestimmen kann, soll im Handel und im Investieren Erfolg haben.
+- Die Aktion der Aktien spiegelt die Pläne und Absichten derer, die sie beherrschen.
+- Charts sind die Tape-Transaktionen in grafischer Form, zeichnen die Marktgeschichte auf und haben Prognosewert, weil sie Angebot und Nachfrage, das Volumen und den Zeitfaktor festhalten.
+- Charts studiert man auf das Verhalten der Aktie, die Motive der Dominierenden und Erfolg oder Scheitern von Käufern und Verkäufern bei jedem Move, nicht um die Formen der Formationen zu vergleichen.
+- Man sucht das Motiv hinter der Aktion. Lücken, Hörner, Flaggen und Wimpel sind zufällige Muster und nicht der Gegenstand der Lesart.
+- Charts mechanisch zu benutzen, erfundene geometrische Muster zu zeichnen oder willkürliche Regeln wie Oszillatoren anzuwenden, führt nur zu Fehlern, Verlusten und Entmutigung.
+- Jeder Markt und jede Aktie steht immer in einer bullischen, einer bärischen oder einer neutralen Position. Wer diese Lage mit hohem Trefferanteil bestimmt, hält den Schlüssel.
+- Die Wirkung von Tips, Gerüchten, Nachrichten, Analysen, Dividenden, Politik und fundamentalen Statistiken ist auf dem Tape bereits zur gemeinsamen Wirkung von Kauf und Verkauf zusammengekocht.
+- Auf der Finanzseite braucht man nichts zu lesen außer der Tabelle der Aktienkurse und Volumen.
+- Nachrichten, Gewinne, Dividendensätze, Geschäftsberichte, Finanz- und Geschäftslage, Eisenbahn- und Industriestatistiken, Geldmarkt, Erntelage, Bankausweise, Außenhandel, politische Lage, Tips, Gerüchte und angebliche Insiderinformationen lassen sich vollständig verwerfen.
+- Wer das nicht tut, holt aus den Marktoperationen nicht das beste Ergebnis.
+- Die Methode benutzt drei Chartarten: Vertical Line Charts, Figure Charts und einen Wave Chart.
+- Der Vertical Chart zieht für eine Börsensitzung eine senkrechte Linie vom Hoch zum Tief, einschließlich der Brüche, also das genaue Hoch und das genaue Tief.
+- Der Schlusskurs wird als kurze waagerechte Linie markiert und darf mit dem Schluss des Vortags verbunden werden oder unverbunden bleiben.
+- Die Umsätze des Tages sind das Ziehen und Zerren zwischen Bullen und Bären. Der Schluss zeigt das Nettoergebnis der Tagesschlacht, Gewinn oder Verlust, und die Schlussmarken den Nettofortschritt des Marktes.
+- Als Wyckoff seine beste Arbeit machte, behielt er den Vertical-Line-Chart des Tagesdurchschnitts von 50 Aktien mit Volumen, die Figure Charts von etwa 150 führenden Aktien und für den Rest das Studium des Ticker-Tapes.
+- Alle Transaktionen erscheinen zuerst auf dem Ticker-Tape und werden daraus von den Zeitungen tabelliert.
+- Auch wer täglich aktiv handeln will, lernt die Bandaktion zuerst am Wave-Chart und nicht am Band selbst.
+- Der Chart zeigt Hebekraft gegen Druck, das Ansprechen auf den Wechsel von Angebot und Nachfrage, das Tempo von Anstieg und Fall nach Nettobewegung und Dauer der Wellen, den Charakter von Kauf und Verkauf nach den verhältnismäßigen Änderungen von Aktivität und Volumen und die Wechsel zwischen Stärke und Schwäche.
+- Das Wave-Chart ist der Puls des Marktes. Dieselbe Überlegung gilt von den kleinen täglichen Bewegungen über die Schwingungen von 3 bis 5 Punkten und von 10, 20 und 50 Punkten bis zu den großen Schwingungen über Jahre.
+- Die Wellen lassen sich nicht aus einem einzelnen Titel lesen, und ein Durchschnitt aus einer großen Gruppe dauert zu lange. Grundlage ist die Summe von fünf führenden Titeln, nicht ihr Durchschnitt, weil die Summe empfindlicher ist.
+- Jede senkrechte Linie der Handkonstruktion ist ein Abschnitt von zwanzig Minuten, jede waagerechte Linie ein Punkt. Die Eröffnung ist die Summe der ersten Verkäufe auf der 10-Uhr-Linie. Auf der Aufwärtswelle werden die höchsten Preise aller fünf addiert, auf der Abwärtswelle die tiefsten, Bruchteile eingeschlossen.
+- Läuft einer der fünf gegen die Welle, wird sein Preis von der vorherigen Welle in die neue Summe genommen, oder man wartet, bis er einen Preis in Richtung des vorherrschenden Trends setzt, und passt die Summe dann an.
+- Der Schluss, die Summe der letzten Preise auf der 15-Uhr-Linie, ist der Startpunkt des nächsten Tages. So entsteht eine fortlaufende Zickzacklinie von Sitzung zu Sitzung.
+- Auf der gedruckten Fassung bedeutet jede waagerechte Linie eine Bewegung von 5 Punkten in der Summe der fünf. Gezeichnet wird auf Papier mit zehn Kästchen je Zoll; gedruckt wird nur jede fünfte Linie.
 
 ## Funktionsweise
 

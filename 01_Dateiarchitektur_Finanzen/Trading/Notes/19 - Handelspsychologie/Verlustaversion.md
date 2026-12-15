@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Verlustaversion
@@ -179,6 +179,11 @@ aktualisiert: 2026-12-14
 - Shapiro-Test Gewinnrahmen: 75 Prozent Chance auf 1.000 Dollar gegen 25 Prozent auf null, Erwartungswert 750 Dollar, oder sichere 700 Dollar. Vier von fünf nehmen die sicheren 700 Dollar.
 - Shapiro-Test Verlustrahmen: sicherer Verlust von 700 Dollar, oder 75 Prozent Chance auf einen Verlust von 1.000 Dollar und 25 Prozent auf null. Drei von vier nehmen das Risiko und verlieren über die Zeit 50 Dollar mehr, als sie müssten.
 - Emotionale Trader wollen sichere Gewinne und lehnen unsichere, aber profitable Wetten ab. Verluste schieben sie durch riskante Wetten auf. Gewinne werden schnell, Verluste langsam genommen. Unter Druck wird das stärker, sichtbar an mehr Außenseiterwetten in den letzten beiden Rennen.
+- Der Anleger tröstet sich mit dem gefährlich beruhigenden Gedanken, es sei nur ein Papierverlust.
+- Nach jeder großen Hausse wurden viele am Ende gezwungen, solche Papierverluste in wirkliche Verluste umzuwandeln.
+- Gewinne von 10 bis 30 Punkten werden um ein Drittel bis zwei Drittel schrumpfen gelassen, statt sie zu sichern.
+- Ein kleiner, vom Stop begrenzter Verlust wird als Ärgernis genommen, obwohl er besser ist als 10 oder 20 Punkte ohne Stop.
+- Weil beim Drehen des Marktes nicht verkauft wird, wird aus dem Papiergewinn der Papierverlust. Der Trost, der Verlust sei nur auf dem Papier, folgt auf die Reihe der Ausreden von der bloßen Reaktion bis zur Furcht, am Boden zu verkaufen.
 
 ## Funktionsweise
 

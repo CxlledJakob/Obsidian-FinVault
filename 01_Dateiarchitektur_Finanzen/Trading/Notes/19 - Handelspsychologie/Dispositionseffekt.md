@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Dispositionseffekt
@@ -101,6 +101,12 @@ aktualisiert: 2026-12-14
 - Emotionale Trader wollen sichere Gewinne und lehnen profitable Wetten ab, sobald Unsicherheit dazukommt. Um einen Verlust aufzuschieben, gehen sie riskante Wetten ein.
 - Das irrationale Muster wird stärker, wenn Menschen unter Druck stehen. Shapiro: Auf der Rennbahn nehmen die Wetten auf Außenseiter in den letzten beiden Rennen des Tages zu.
 - Eine Durchsicht von Handelsaufzeichnungen zeigt meist, dass der größte Schaden aus wenigen großen Verlusten oder aus einer langen Verlustkette kommt, während man sich aus dem Loch heraushandeln will.
+- Wer Aktien durch einen mittleren Marktzyklus nach dem anderen auf und ab reitet, endet bei einer Sammlung verbrauchter Werte, deren einziger Trost die Hoffnung bleibt, sie kämen eines Tages zurück.
+- Die schwersten Fälle lassen Gewinne von 10 bis 30 Punkten um ein Drittel bis zwei Drittel schrumpfen, weil die Position nicht geschützt wurde.
+- Dreht der Markt, zögern sie mit dem Ausstieg, weil es nur eine Reaktion sei. Schrumpft der Gewinn, halten sie weiter, weil sie an den entgangenen früheren Ausstieg denken, und hoffen, der Markt komme zurück.
+- Später fürchten sie den Verkauf, weil die Aktien schon so weit gefallen sind, dass eine Erholung fällig sei, und weil sie nicht am Boden aussteigen wollen.
+- Finanzautoren, noch geblendet vom Nachhall der letzten Hausse, bestärken sie darin, es sei nur eine gesunde Zwischenreaktion in einem großen Bullenmarkt.
+- Aus dem Papiergewinn wird ein Papierverlust. Der Anleger tröstet sich damit, es sei ja nur ein Papierverlust. Nach jeder großen Hausse wurden viele schließlich gezwungen, genau solche Papierverluste in echte Verluste zu verwandeln.
 
 ## Funktionsweise
 

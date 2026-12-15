@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Kanaluntergrenze
@@ -19,6 +19,8 @@ aktualisiert: 2026-12-14
 ## Kurzdefinition
 
 - Die Untergrenze des dynamischen Kanals ist die Folge der höheren Pivot-Tiefs. Das dritte Pivot-Tief definiert die untere Region.
+- Die Oversold-Position-Line ist die Parallele zur Supply Line durch das erste Reaktionstief zwischen zwei aufeinanderfolgenden Rallyhochs und markiert, wo folgende Abschwünge die Aktie überverkauft machen können.
+- Im Aufwärtstrend ist die Support Line durch zwei aufeinanderfolgende Reaktionstiefs die untere Begrenzung des Anstiegswinkels.
 
 ## Kernaussagen
 
@@ -33,6 +35,9 @@ aktualisiert: 2026-12-14
 - Beim fast senkrechten Anstieg wird die nützliche Parallele an die Basislinie gelegt und berührt das Top von Welle eins, gezeigt am Gold von August 1976 bis März 1977.
 - Dieselben Kanal- und Throw-over-Eigenschaften gelten in fallenden Märkten.
 - Der Markt 1932 bis 1937 bildete auf arithmetischer Skala einen nahezu perfekten Kanal.
+- Nahe einer Support Line oder einer Oversold-Position-Line ergeben sich häufig Gelegenheiten zu kaufen oder zu decken.
+- Stoppt der Preis vor einer etablierten Oversold-Linie oder zieht er sich davon weg, deutet das häufig auf einen bevorstehenden Tempowechsel oder Trendwechsel.
+- Die obere und die untere Grenze eines solchen Kanals liegen in parallelen oder nahezu parallelen Linien, erkannt an einer Serie von Hochs und Tiefs.
 
 ## Funktionsweise
 
@@ -68,6 +73,10 @@ aktualisiert: 2026-12-14
 
 - Im Euro-Future markiert ein Fall unter die untere Linie eine depressive Episode, Buchstabe D.
 - Im SIX-Chart liegen die Flächen A und D an der unteren Kanallinie. A warnt mit einem neuen MACD-Rekordtief vor einem erneuten Test, D ist der Kauf zusammen mit der bullischen Divergenz zwischen A und D.
+- Bei U. S. Steel wird B-D parallel zu A-C durch das Zwischentief, die vorläufige Unterstützung bei 34 (B), gezogen und nach D verlängert.
+- Auf dem Figure Chart von American Tobacco B ist m-n eine Oversold-Position-Line für den Rückgang M-N.
+- An der Support Line M-Q hielt der Dip auf 35 7/8 (U) mit sofortigem Rebound und Schluss am Hoch; die Linie zeigte im Voraus, wo neue Nachfrage zu suchen war und wo diese Reaktion enden sollte.
+- Beispiele für Support Lines durch zwei aufeinanderfolgende Reaktionstiefs sind A-C, E-G und N-P; das Oversold-Beispiel ist K-M, wobei K die erste Unterstützung zwischen den Hochs J und L ist.
 
 ## Unterschiedliche Quellenpositionen
 

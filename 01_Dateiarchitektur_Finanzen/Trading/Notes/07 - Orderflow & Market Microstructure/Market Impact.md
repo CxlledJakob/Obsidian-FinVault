@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Market Impact
@@ -162,6 +162,11 @@ aktualisiert: 2026-12-14
 - Beeinflusst die Größe der eigenen Wetten die Quoten, also die Preise, sind die optimalen Einsätze abhängig und müssen diese Preiswirkung berücksichtigen.
 - Beeinflussen die Einsätze die Quoten nicht und sind zwei Wetten unabhängig, lässt sich der optimale Einsatz analytisch angeben.
 - Ab drei Wetten, deren Größe die Quoten beeinflusst, ist ein nichtkonvexes nichtlineares Programm zu lösen.
+- Ein einzelner großer Operator oder Investor kann oft nicht in einer einzigen Session 25.000 bis 100.000 Aktien kaufen, ohne den Preis zu stark zu heben. Er verteilt die Linie deshalb auf Tage, Wochen oder Monate.
+- Indem er große Mengen anbietet, drückt er den Preis auf die Unterkante seiner Spanne und veranlasst Floor-Trader und andere, Longs zu verkaufen oder short zu gehen, weil die Aktie schwach aussieht.
+- Bei diesem Druck kann er 10.000 Stück verkaufen und 20.000 kaufen und bleibt mit 10.000 Stück an den tieferen Preisen long. Der eigene Verkauf ist das Mittel, den Preis gegen die anderen und zugunsten der eigenen Linie zu bewegen.
+- 50.000 Stück wären für Interessen in einer wichtigen Aktie eine kleine Menge. In einem weniger wichtigen Papier hätte ein solches Volumen eine deutliche Wirkung. Die Mengen sind Illustration.
+- Verkaufsorders über eine große Zahl von Brokern erzeugen den Anschein schwerer Liquidation und lassen die Aktie sehr schwach aussehen, während er akkumuliert.
 
 ## Funktionsweise
 

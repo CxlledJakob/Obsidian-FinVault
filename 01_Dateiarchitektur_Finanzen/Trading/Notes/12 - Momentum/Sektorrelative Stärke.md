@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-15
 ---
 
 # Sektorrelative Stärke
@@ -18,6 +18,7 @@ aktualisiert: 2026-12-13
 
 ## Kurzdefinition
 
+- Gruppenstärke heißt: sind sieben von acht Aktien sehr bullisch und zeigen einen langen Move, antworten alle oder die meisten wahrscheinlich auf Kaufwellen und widerstehen Reaktionen im Markt. Wer in dieser Gruppe die Titel kauft, die am frühesten, schnellsten und weitesten laufen sollen, vorzugsweise auf dem Sprungbrett, nutzt die der Gruppe innewohnende Hebekraft.
 
 ## Kernaussagen
 
@@ -38,6 +39,22 @@ aktualisiert: 2026-12-13
 - Verbessert sich die relative Aktion der Basiskonsumgüter, outperformen diese defensiven Aktien den Markt. Das zeigt Vertrauensverlust der Anleger und erzwingt keinen Marktrückgang.
 - Anleger gehen bei Sorge in Nahrungsmittel und Basiskonsumgüter: geringere Zyklizität, bessere Dividenden, beständiges Gewinn- und Dividendenwachstum und solide Bilanzen.
 - Kreuzt der relative KST der Basiskonsumgüter über den KST des SPY, ist das bärisch.
+- Das Verhalten der Gruppendurchschnitte wird mit dem Gesamtmarkt verglichen: wie sie auf Anstiege, Rückgänge, Rallyes und Reaktionen im Composite-Durchschnitt antworten oder nicht antworten. Daraus kommt zusätzliche Information für die Kampagnen.
+- Diese Vergleiche helfen, die besten Gelegenheiten zu wählen und die langsamen Movers, die Schläfer, zu meiden, damit das Kapital mit maximaler Effizienz arbeitet.
+- Die Dow-Jones 30 Industrials, 20 Rails und 20 Utilities sind im Effekt Gruppendurchschnitte. Die New York Times 50 und die Herald Tribune 100 sind Composite-Durchschnitte.
+- Ist eine einzelne Aktie stärker als der Durchschnitt ihrer Gruppe, läuft sie wahrscheinlich früher und schneller als dieser Durchschnitt, sofern ihr übriges Verhalten die Anzeige bestätigt. Ist sie schwächer als ihre Gruppe, kann sie sich auf einen schnelleren Rückgang vorbereiten.
+- Dass eine Aktie gegen den Trend ihrer Gruppe läuft, beeinträchtigt den Wert der Anzeigen dieses Gruppendurchschnitts nicht. Das Verhalten selbst liefert häufig bedeutsame Information über diese Aktie.
+- Stärke oder Schwäche in der führenden Aktie einer Gruppe beeinflusst Trader, andere Aktien derselben Gruppe zu kaufen oder zu verkaufen. Das hilft denen, die eine Akkumulations- oder Distributionskampagne führen, ihre Aktie auf das tiefere oder höhere Niveau zu arbeiten, auf dem sie die Linie erwerben oder abladen wollen.
+- Die Nachfrage rotiert von Gruppe zu Gruppe, zum Beispiel von Stählen zu Rails zu Kupfern, und von einer Aktie zur anderen.
+- Nach langem Anstieg beenden die großen Interessen die Kampagnen in Gruppen, die etwa den Höhepunkt der Prosperität erreicht haben, und wenden sich den Nachzüglern zu, in denen noch Raum für Verbesserung ist.
+- Ziel ist, den Führer einer Gruppe zu wählen. Die Nachzügler zu handeln, nur weil der Führer zu hoch sei, ist ein Fehler. In einer starken Gruppe ist nicht jede Aktie wünschenswert. In einer schwachen Gruppe können manche Aktien relativ stärker sein, andere neutral.
+- Halten Gruppen um und über ihren vorigen Tiefs, während der Composite-Durchschnitt noch zu einem tieferen Tief gleitet, ist das vergleichende Stärke der Gruppen und legt nahe, dass sie zu den Führern des nächsten Aufschwungs gehören, sofern ihr übriges Verhalten passt.
+- Weigern sich die Gruppen, einen Rücksetzer voll mitzumachen, und reagieren sie relativ weniger als der Markt, hilft das, den Bruch im Durchschnitt als technische Korrektur und nicht als Beginn eines Bärentrends zu lesen.
+- Erschöpfung der Nachfrage in einer Gruppe wird bestätigt, wenn ihr Durchschnitt nach unten dreht, während der Composite-Durchschnitt und die anderen Gruppen noch stetig, stark oder steigend sind. Antworten auch diese anderen Gruppen danach träge auf Aufwärtsimpulse, ist das bärisch.
+- Späte Stärke einer Gruppe, die ein neues Hoch macht, nachdem andere Gruppen schon nach unten gedreht haben, kann den Composite-Durchschnitt hoch in der Distributionsspanne halten. Der Anschein von Stärke trügt, wenn die Stützung darunter durch die Rotation des Angebots hohl geworden ist.
+- Nach dem Zusammenbruch werden die stärkeren Gruppen daran erkannt, dass sie dem Rückgang den stärksten Widerstand bieten und relativ viel weniger reagieren als die schwächeren.
+- Der Vergleich einer einzelnen Aktie mit dem Durchschnitt ihrer Gruppe und mit dem Composite-Durchschnitt zeigt Schwäche, wenn sie an der Gruppenstärke nicht voll teilnimmt und auf einen frischen Aufwärtsstoß des Gesamtmarkts nicht mehr so aggressiv antwortet wie zuvor.
+- Auch ein dünner Markt mit meist unter 500 Aktien Tagesumsatz spiegelt vergleichende Schwäche gegenüber einem starken Markt.
 
 ## Funktionsweise
 
@@ -50,12 +67,25 @@ aktualisiert: 2026-12-13
 
 ## Regeln und Kriterien
 
+- Nach der Entscheidung für die Long-Seite werden alle Gruppen geprüft, um die zu finden, die einen Aufwärtstrend am einhelligsten zeigen. Operiert wird in den stärksten Gruppen.
+- Die stärksten Gruppen des Beispiels sind Food, Gas and Power, Chain Store und Mail Order. Die Operationen werden auf diese beschränkt.
+- Eine Gruppe, die dem Markttrend zuwiderläuft, wird gemieden.
+- Kandidaten aus den Positionen 1 und 2 werden erst nach dem Durchgang durch alle Gruppen festgelegt und danach anhand der Einzelcharts die besten ausgewählt.
+- Die dargestellte Lage ist eine weit zurückliegende und seither veränderte; sie dient nur als Illustration.
+- Zusätzliche Punktspalten oder farbige Punktzahlen zeigen auf einen Blick, welche Gruppe und welche Aktien die größte wahrscheinliche Punktzahl auf jeder Seite bieten.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Rails sind so gleichmäßig ausgeglichen, dass sie zu keinen Engagements einladen.
+- Rail Equipments stehen überwiegend bärisch. American Locomotive und Baldwin zeigen einen langen Abwärtsschwung; vier von fünf zeigen einen wahrscheinlichen Abwärtsschwung von 3 bis 5 Punkten. Das läuft dem Markttrend zuwider.
+- Bei den Foods stehen sieben von acht für lange Aufwärtsschwünge. In den Positionen 1 und 2 liegen General Foods, Gold Dust und Standard Brands.
+- Bei Gas and Power stehen 7 von 11 in Position 2: American & Foreign Power, Consolidated Gas, North American und Public Service of New Jersey.
+- Motor Accessories haben 2 von 4 in Position 2, Chain Stores 4 von 5. In den Positionen 1 und 2 der Chain Stores liegen Drug, Inc. und Safeway. Beide Mail-Order-Aktien, Montgomery Ward und Sears, Roebuck, stehen in Position 2.
+- Cans sind nur durch American Can vertreten und bieten nur einen kurzen Aufwärtsschwung. In den Ölen stehen Standard of New Jersey und Standard of California, bei den Motoren Auburn und bei den Tabaken Reynolds B in den Positionen 1 und 2.
+- Aus diesen Gruppen ergeben sich 22 Aktien in den Positionen 1 und 2. Gewünscht werden fünf oder zehn Käufe; die schwächsten werden ausgeschieden, bis diese Zahl bleibt.
 
 ## Unterschiedliche Quellenpositionen
 

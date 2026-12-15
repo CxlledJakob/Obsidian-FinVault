@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Momentumverlust
@@ -55,6 +55,22 @@ aktualisiert: 2026-12-14
 - Das Impulse-System hilft zu erkennen, wann ein Trend zu schwächeln beginnt.
 - Beim Fangen von Wendepunkten sind die besten Signale der Verlust von Grün oder Rot.
 - Ein kurzfristiger Momentum-Trader nimmt Gewinne, sobald eine Zeitebene nach Blau verblasst.
+- Am 13. August zeigte eine Verkürzung des Aufwärtsstoßes zusammen mit einem Volumenschub bärisches Verhalten; Tempo und scharfer Winkel vom 6. bis 13. August hatten eine überkaufte Lage erzeugt.
+- Nach dem 22. August schrumpfte das Volumen weiter und zeigte erschöpfte Kaufkraft; es fehlte der Schwung, den Widerstand um 13 1/2 zu überwinden.
+- Seit dem Volumenschub vom 9. August machte der Preis fast keinen Fortschritt.
+- Bis zum 25. August war die Nachfrage völlig erloschen, gezeigt am deutlichen Volumenschrumpfen um das Rallyhoch.
+- Die Rally am 28. Juli war träge, mit sehr kleinem Volumen und kleiner Spanne.
+- Die Rally bis zum 3. August zog keine Volumenzunahme an und war in der Strecke im Verhältnis zum Juli-Rückgang schwach.
+- Der Volumenausweitung auf den Anstiegen seit dem 9. August fehlte die Stetigkeit.
+- Am 17. Mai verliert der Anstieg den Schwung: das Volumen bleibt vergleichsweise hoch, der gesamte Gewinn liegt unter 1 Punkt und der Nettogewinn bei 1/8 Punkt gegen fast 2 Punkte am Vortag, der Upthrust scheitert mit Schluss am Tief, und das Angebot überwindet die Nachfrage.
+- Der Stoß in neues Hoch gelingt nur um einen kleinen Bruchteil, und das Volumen reicht nicht mehr an den früheren Maßstab heran: die Nachfrage ist ziemlich erschöpft.
+- Sechs Tage um 17–18 ohne wesentlichen Fortschritt auf relativ großem Volumen zeigen nachlassende Nachfrage und zunehmendes Angebot.
+- Ein Anstieg von 10 Punkten hat den Preis in etwa zwei Monaten mehr als verdoppelt und steht in einem steilen Aufwärtswinkel; das Spitzenvolumen vom 16. Mai mahnt, dass der Anstieg wenigstens vorerst kulminieren kann.
+- Vom 10. bis 13. Juli bereiten kürzer werdende Aufwärtsstöße und ein leichter Volumenrückgang auf Zögern am Juni-Rallyhoch um 16 vor.
+- Am 23. Februar warnt ein fast völliges Fehlen von Rallykraft, dass das lange erwartete Shake-out bevorstehen kann.
+- Die Erholung bis zum 2. März ist eine Teilerholung, auf der das Volumen abnimmt, und die Rally des Durchschnitts ist sehr schwach.
+- Sinkende Hochs seit 18 und das Ausbleiben einer guten Antwort auf einen neuen Anstieg des Durchschnitts zeigen, dass die Kraft der Nachfrage um die Rallyhochs nachlässt.
+- Die erste natürliche Neigung, den Anstieg vom 18. bis 23. März auf kleinem Volumen als Verlust des Schwungs und bärisch zu lesen, wird von der Kraft des Anstiegs widerlegt und ist neu zu prüfen.
 
 ## Funktionsweise
 

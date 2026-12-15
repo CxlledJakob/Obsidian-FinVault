@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Pyramiding
@@ -43,6 +43,11 @@ aktualisiert: 2026-12-14
 - Eine Übung ist, jede echte Position mindestens einmal auf dem Papier aufzustocken und dann Ausführung, Profitabilität und Hitze des Zusatzstücks zu verfolgen, so wie beim Handel eines neuen Marktes mit eigener Lernkurve.
 - Viele Trader erreichen ihr Potenzial nie, weil sie aus ihren Gewinnideen nicht das meiste machen.
 - Richtig zu liegen ist wichtig, zu wissen, wann man richtig liegt, ist noch wertvoller.
+- Der erste Kauf sind 100 Aktien bei etwa 30 1/2; auf der stumpfen, schwachen Reaktion zur 30er-Linie mit leichterem Volumen als zuvor kommen 100 dazu, mit demselben Stop wie die erste Tranche.
+- Fehlt dieser Kauf, ist das erneute Halten bei 33 und 34 ein weiterer Kaufpunkt; bei 36 kommt ein drittes Hundert dazu, weil die Aktie wieder auf dem Sprungbrett für ein scharfes Mark-up steht.
+- Danach ist man 300 Aktien zu einem Durchschnitt von etwa 33 long, Kauf- und Verkaufskommissionen eingerechnet.
+- Zeigen höhere Stützpunkte und ein neues Hoch weitere 12 bis 15 Punkte, kommt auf dem Dip nach 51 ein weiteres Hundert dazu, mit Stop bei 49 3/8.
+- Auf der Leerseite wird um 60 1/2 verkauft und bei klareren Schwächezeichen nachgelegt, bei der trägen Lage um 60, bei 57 sofort oder auf der Aufwärtswelle, und erneut auf der schwachen Rally nach 58.
 
 ## Regeln und Kriterien
 
@@ -55,6 +60,23 @@ aktualisiert: 2026-12-14
 - Die 2-Prozent- und die 6-Prozent-Regel sind die Leitlinien für das Aufstocken gewinnender Positionen.
 - Steigt eine Aktie weit genug, um den Stop über den Einstand zu heben, darf mehr von derselben Aktie gekauft werden. Das Risiko der neuen Position darf höchstens 2 Prozent des Kontokapitals betragen, und das Gesamtrisiko des Kontos muss unter 6 Prozent bleiben.
 - Jede Aufstockung wird als eigener Trade behandelt.
+- Der Bruch in neues Tiefgebiet gibt Gelegenheit, die Short-Linie durch Pyramiding zu vergrößern, mit weiteren Leerverkäufen derselben oder anderer Aktien, die die größte Schwäche versprechen.
+- Diese Zusatzverkäufe werden mit Stops ein oder zwei Punkte über den Hochs des Vortags geschützt, und die Stops der übrigen Shorts werden auf dieselben Niveaus nachgezogen.
+- Weitere Shorts nur auf Bulges, und nur in Aktien, deren Einzel- und Gruppencharts eine schwache technische Lage zeigen.
+- Zusätzliche Shorts um das Hoch einer technischen Rallye, so nah wie möglich an den Gefahrpunkten der Einzelcharts, damit das Risiko in jedem Fall minimal bleibt.
+- Solange nach einem Bruch die Liquidation aktiv und schwer bleibt, besteht kein Grund, die Short-Position zu ändern, aber reichlich Grund, immer wieder ein wenig zu pyramiden.
+- Aufgestockt wird an Punkten, die Tape oder Chart anzeigen, und jedes zusätzliche Lot wird mit einer eigenen Stop-Order geschützt.
+- Die geeignete Lage ist eine abgeschlossene Vorbereitung auf eine schnelle, wichtige Bewegung: Die Aktie steht auf dem Sprungbrett und gibt nahezu sichere Zeichen, dass der Augenblick für das Aufstocken da ist.
+- Erste Art: Beginn mit 300 Stück, oder mit 30, oder mit einem beliebigen Vielfachen. Je Punkt, den der Markt in die eigene Richtung läuft, kommen 100 Stück oder 10 Stück dazu. Der erste Stop liegt etwa drei Punkte oder weniger vom ersten Kurs. Jedes weitere Lot bekommt einen Stop etwa drei Punkte von seinem eigenen Kurs.
+- Im beschriebenen Short wird der Stop auf die 300 Stück um einen Punkt gesenkt für jeden Punkt, den die Aktie fällt. Die Stops der hinzugekommenen 100-Stück-Lots werden so geführt, dass keiner über dem Stop der 300 steht.
+- Zweite Art: Beginn mit 100 Stück und 10 Stück je Punkt in der günstigen Richtung dazu, ein Stop auf jedem Lot, nachgezogen wie in der ersten Art.
+- Die Erklärung zeigt den Grundsatz. Unter den hohen Margin-Anforderungen von 1937 ist Aufstocken auf der Long-Seite nicht mehr praktikabel.
+- Nicht aufgestockt wird, nur weil die Anzeige nach oben oder unten klar ist. Nur bestimmte Bedingungen machen diese Form verhältnismäßig sicher. Verhältnismäßig heißt, niemand kann einen Trade mit Garantie oder positiver Sicherheit des Erfolgs machen.
+- Auf der Short-Seite ist die Zeit da bei so schwerem Druck und so leichter Unterstützung, dass ein plötzlicher und drastischer Rückgang positiv angezeigt ist. Auf der Long-Seite bei plötzlicher, nachdrücklicher Nachfrage mit unwiderstehlicher Hebekraft auf Tape oder Chart.
+- Angezeigt sein muss eine Bewegung von mindestens 10 bis 15 Punkten.
+- Die Orders für die zusätzlichen Lots werden auf Stop gelegt, damit sie von selbst ausgeführt werden, wenn der Kurs die vorgesehenen Kauf- oder Verkaufspreise berührt.
+- Geschlossen wird wie bei jedem anderen Trade, wenn Tape oder Chart sagen, dass es Zeit ist.
+- Die Linie wird nie vergrößert, wenn der Trade gegen einen läuft. Ihn mehr als ein paar Punkte gegen sich laufen zu lassen ist schlechte Praxis. Ihn so weit laufen zu lassen, dass Nachkaufen oder Nachverkaufen den Einstand mittelt, ist die schlechtere. Was bei 90 billig und bei 80 billiger scheint, kann auf 25 oder 10 gehen. Im Handel wird nie gemittelt.
 
 ## Risiken und Grenzen
 

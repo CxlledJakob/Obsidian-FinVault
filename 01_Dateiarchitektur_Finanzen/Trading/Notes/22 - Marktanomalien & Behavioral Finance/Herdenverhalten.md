@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Herdenverhalten
@@ -481,6 +481,22 @@ aktualisiert: 2026-12-14
 - Briefschreiber folgen Trends aus Angst, Abonnenten zu verlieren, wenn sie große Bewegungen verpassen. Bullische Texte verkaufen Abonnements, bärische schrecken ab. Selbst im Bärenmarkt gibt es unter den Beratern nur selten für mehr als ein paar Wochen mehr Bären als Bullen.
 - Die Massen der kleinen Trader sind die sprichwörtlichen Wrong-Way Corrigans der Märkte. Kleine Trader sind gewöhnlich long, was ihren dauernden Optimismus spiegelt.
 - Die Advance-Decline-Linie zeigt, ob die Breite ihren Führern folgt. Der Dow steht dabei für die Generäle, der NH-NL für die Offiziere.
+- Der untrainierte Trader und Investor hält seine Aktien durch fallende Märkte, bis die Hoffnung plötzlich verdampft. Dann verkauft er in Panik.
+- Die Herdenpsychologie des Wall-Street-Publikums bringt ungeübte Investoren oft gleichzeitig in diesen panischen Zustand. Der gemeinsame Verkaufsansturm räumt alle schwachen Halter ungefähr zur selben Zeit aus, entlastet den Markt vom Druck und reduziert das Angebot an diesem Punkt schnell.
+- Die Haltung des Publikums ist unausgewogen und neigt immer zur Bullenseite. Die meisten Leute sind bereit, Aktien zu kaufen, fürchten aber, short zu verkaufen, obwohl intelligent geführte Leerverkäufe oft substanziellere Gewinne bringen und kein größeres Risiko tragen als Long-Verpflichtungen.
+- Wer long ist, ist den Shorts zahlenmäßig weit überlegen. Aufwärtsbewegungen werden durch häufige Gewinnmitnahmen der zahlreichen Bullen gebremst, besonders in Aktien unter 50 Dollar, die die größte Außenfolge anziehen. Abwärtsbewegungen werden durch Gewinnmitnahmen der vergleichsweise wenigen Bären nicht so wirksam gebremst.
+- Die Mehrheit kauft, solange der Markt stark ist. Diese Nachfrage verblasst, wenn er schwach ist. Tatsächliche und potenzielle Nachfrage ist deshalb größer, wenn der Markt steigt, als wenn er fällt.
+- Das Publikum ist an der Spitze überwiegend long und am Boden im Allgemeinen short, weil es mit den Ohren und den Emotionen arbeitet statt mit den Denkprozessen.
+- Die Amateur-Shorts am Boden müssen decken und sind damit potentiell bullisch; wer an der Spitze noch hält, muss verkaufen und ist damit potentiell bärisch.
+- Kauf und Verkauf werden durch Nachrichten, Gewinne, Dividenden, Berichte, Hoffnung, Furcht und die Tips und Gerüchte ausgelöst, die die Sitzung stündlich überfluten.
+- 1929 fand das verkaufende Publikum wenig Markt; fallende Kurse zwangen oder erschreckten immer mehr zum Verkauf, jeder Verkäufer schwächte Hunderttausende von Konten, und die Wirkung war kumulativ.
+- Die Aufwärtsstöße im Durchschnitt entstanden weitgehend dadurch, dass Nachfrage von einer schnell laufenden, hochpreisigen Aktie zur nächsten rotierte, um den Anschein großer Stärke zu wahren, während der Hauptteil träge reagierte.
+- Menschen können sich in Panik hineinsteigern, gleich ob sie Papiere bar besitzen oder auf 55 Prozent Margin halten.
+- Das spekulative Publikum besteht überwiegend aus Bullen. Es verliert jedes Jahr kolossal, außer in ausgelassenen Bullenmärkten, und selbst dann ist das Geld nur auf Zeit geliehen. Chronische Bullen geben die Gewinne meist wieder her und verlieren noch darüber hinaus.
+- Dieselbe Nachricht lesen Tausende anderer zur selben Zeit und reagieren gleich. Mit dieser Menge wird nicht gegangen, sondern gegen sie.
+- Der Finanzreporter liefert die Erklärung, die die Menge für einen Anstieg oder Fall haben will. Das genügt der Mehrheit und ist für die eigene Entscheidung nichts wert. Man will drin oder draußen sein, bevor die Erklärungen beginnen.
+- Die meisten drehen die Grundregel um, nehmen kleine Gewinne mit und lassen Verluste laufen, oft bis sie zahlungsunfähig sind. Deshalb verliert das Publikum so viel Geld.
+- Im Kundenraum verstärken Geschwätz, weitergegebene Tipps und das Ausrufen jedes großen Umsatzes den Sog, mit den anderen und aus dem Impuls zu handeln.
 
 ## Funktionsweise
 

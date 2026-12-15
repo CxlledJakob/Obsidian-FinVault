@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Widerstand
@@ -20,6 +20,8 @@ aktualisiert: 2026-12-14
 
 - Auf einem Chart ist die Widerstandslinie die obere Grenze, über die die Preise kaum vorstoßen. Üblicherweise wird sie aus vergangenen Preisen geschätzt.
 - Widerstand ist ein Preisniveau, an dem Verkauf stark genug ist, einen Aufwärtstrend zu unterbrechen oder umzukehren. Er liegt wie eine Decke über dem Preis.
+- Eine Supply Line kennzeichnet den Abstiegswinkel eines Bären-Swings durch zwei aufeinanderfolgende Widerstandspunkte, die Hochs der Rallys.
+- Eine Overbought-Position-Line läuft parallel zur Support Line durch das erste Rallyhoch zwischen zwei aufeinanderfolgenden Unterstützungspunkten und markiert, wo die Aktie überkauft zu werden neigt.
 
 ## Kernaussagen
 
@@ -120,6 +122,111 @@ aktualisiert: 2026-12-14
 - Weder Boden noch Decke sind in Stein gemeißelt. Märkte können sie kurz verletzen.
 - Die meisten Spekulanten haben nicht den Mut, einen Markt zu shorten, der nahe Rekordhochs kocht. Die menschliche Natur arbeitet gegen den Verkauf an der Decke und den Kauf am Boden.
 - Hedger dominieren tendenziell die Short-Seite der Märkte, während die meisten Spekulanten dauerhafte Bullen sind.
+- Widerstand im Anstieg ist Verkauf. Die Aktie muss stark genug sein, ihn zu überwinden, sonst dreht sie unweigerlich nach unten.
+- Die Punkte, an denen der Preis diesen Widerstand durchbricht und in ein neues Feld läuft, gehören zu den kritischen Momenten.
+- Charts zeigen den Druck zusammen mit der Unterstützung.
+- Aus der Preisbewegung allein beurteilt man die Punkte des Widerstands.
+- Figure Charts schätzen die Punkte von Widerstand und Unterstützung und zeigen die Angebotslinien klar.
+- In der horizontalen Formation erkennt man, wann eine Aktie auf Widerstand trifft, nämlich wenn sie etwa am Ende ihrer Bewegung angekommen ist.
+- An der Spitze einer Schwingung zeigt schrumpfendes Volumen unter bestimmten Bedingungen nachlassende Nachfrage.
+- Für den Hintergrund eines Vertical Charts braucht man die Aktion um das letzte wichtige Angebotsniveau.
+- Im Buying Climax dieses Kurses treffen die Bullen auf Widerstand gegen den Anstieg, bieten die Preise hoch, um zaghafte Käufer anzulocken, und Angebot guter Qualität überwältigt die Nachfrage schlechter Qualität.
+- Das vorherige Hoch vom 9. Januar bei 156 1/2 wirkt am 23. Januar weiter: nach vier Tagen fast senkrechten Anstiegs ist Zögern oder eine Reaktion zu erwarten, und ein Volumenschub warnt vor einem Buying Climax.
+- Dreizehn Sitzungen bleibt der Markt in 156 bis 151 und muss das Angebot derer aufnehmen, die um das Hoch vom 9. Januar gekauft haben.
+- Der Wave Chart zeigt die kritischen Punkte von Widerstand und Unterstützung.
+- Der Vertical Chart zeigt die Punkte des Widerstands, das Heruntermarkieren und die Angebotslinien.
+- Am 17. Februar scheitert der Versuch eines neuen Hochs, der Schluss liegt fast am Tief, und das Volumen steigt spürbar über die drei vorherigen Sitzungen.
+- Vom 6. bis 10. Januar liegen die Schlüsse in etwa einem Punkt. Der Weg von 150 auf 155 ist harte Arbeit, die Aufwärtsstöße vom 3. bis 7. werden kürzer, und die Käufer folgen ungern.
+- Die endgültige Bestätigung der Umkehr ist das Überwinden des Hochs der letzten Rally, um 150 am 18. Dezember, vollzogen am 3. Januar über 152.
+- Fähigkeit, von einer möglichen Gefahrenzone wegzulaufen, und Bereitschaft, den Widerstand um die Hochs der Spanne zu verhandeln, können bei niedrigerem Volumen bedeuten, dass das Angebot knapp geworden ist. Der folgende Anstieg absorbiert die überhängenden Angebote auf steigendem Volumen.
+- Das Gefahrenniveau und der Widerstand für Short-Stops sind die Hochpunkte des Anstiegs, 1 bis 3 Punkte darüber, und später der Widerstandspunkt des Klimax-Hochs.
+- Große Interessen helfen den Markt nicht weit in das alte Distributionsgebiet zurück, damit das dort hängende Publikum nicht glattgestellt wird. Der Durchschnitt schwankt dann etwa einen Punkt unter dem Hoch der Rallye.
+- Mehrere Sessions Zögern knapp unter den Tiefs der vorigen Trading Range und die Unfähigkeit, das Rally-Hoch auch nur zu erreichen, definieren den Widerstand und bestätigen die Shorts.
+- Eine Erholung läuft in Widerstand knapp unter früheren temporären Tiefs. Diesen Widerstand bilden die Angebote der Käufer, die jene Tiefs irrtümlich für einen Boden hielten und nun glatt herauswollen. Das ist eine weitere Verkaufsgelegenheit im Vorgriff auf die Wiederaufnahme des Hauptrückgangs.
+- Die alte Angebotslinie am oberen Rand der Handelszone wird erreicht, ohne dass das Volumen an die vorigen Rallytage heranreicht.
+- Nähert sich eine Rallye zum zweiten Mal dem unteren Rand einer Angebotzone und läuft dann zum früheren Tief, ohne dass dort echte Unterstützung erscheint, bleibt die Angebotzone wirksam.
+- Beim Aufwärtsbruch auf großem Volumen müssen die überhängenden Angebote um die früheren Hochs aufgenommen werden, wenn jemand den Preis höher drücken will.
+- Die Punkte des Widerstands, ein von Wyckoff vor vielen Jahren geprägter Ausdruck, sind zusammen mit den Stützpunkten zu beobachten. An ihnen wird auf Rallyes abgeladen, während der Preis auf Reaktionen gestützt wird, wenn die Aktie über dem Wert liegt und Trouble vorausgesehen wird.
+- Starker Widerstand in einer Aktie, während der übrige Markt steigt, heißt, der Verkauf ist besser als der Kauf. Die Insider verkaufen, weil der Ausblick sauer wird oder weil sie später tiefer reakkumulieren zu können glauben.
+- James R. Keene sagte, man solle die Aktie beobachten, die bei schwachem Markt starken Widerstand gegen Druck zeigt, und diese Aktien mit allem kaufen, was man hat.
+- Klimax-Anzeichen, sobald der Durchschnitt den vorigen Widerstandspunkt erreicht, kündigen einen weiteren Rücksetzer an.
+- Die langfristige Angebotslinie eines Bärenmarkts läuft durch die aufeinanderfolgenden Hochs der Zwischenrallyes. Erreicht der Durchschnitt sie, überwindet das Angebot die Nachfrage.
+- Zwischen den jüngsten Tiefs und den jüngsten Hochs, hier 79 bis 100, kann ein professioneller Markt relativ kleiner Schwünge laufen, bis der nächste wichtige Zwischenmove vorbereitet ist. Die jüngsten Hochs begrenzen diese Spanne nach oben.
+- Eine träge Rallye zu einem tieferen Top im Angesicht eines neuen Hochs im Durchschnitt bestätigt vergleichende Schwäche. Ein kurzer schwacher Dreitages-Vorstoß zu einem tieferen Top ist der letzte Versuch, von einer Gefahrenzone wegzulaufen. Der sofortige Verlust dieses Gewinns in einem sonst starken Markt heißt aussteigen und, wenn man geneigt ist, short verkaufen.
+- Treffen Gruppen Widerstand gegen den weiteren Anstieg, wechselt die Nachfrage aggressiv zu den Gruppen, deren Vorbereitung noch läuft.
+- Antwortet eine Gruppe kaum auf den Lauf des Composite-Durchschnitts, ist das ein Zeichen zunehmenden Drucks. Dreht ihr Durchschnitt nach unten, während die anderen noch stark sind, ist die Nachfrage in ihr erschöpft.
+- Nach einem Zusammenbruch werden die stärkeren Aktien und Gruppen daran erkannt, welche dem Rückgang den stärksten Widerstand bieten. Sie reagieren relativ viel weniger als die schwächeren.
+- Die Angebotslinie liegt bei 33; der Anstieg auf 34 und 35 zeigt, dass die Nachfrage das Angebot übersteigt, eine Vorbereitung eines wichtigen Moves ist an dieser Oberkante noch nicht angezeigt.
+- Der Keil oder tote Punkt entsteht, wenn man vom zweiten 30 zum letzten 33 und vom Hoch 35 zum letzten 33 zieht; auf dem vertikalen Chart laufen die Linien von 29 7/8 durch 32 und von 35 5/8 nach 33 5/8.
+- Das frühe Hoch bei 34 kann gehalten werden oder zu einer Reaktion führen; die letzte Reaktion um 34 ist der Widerstandspunkt, an dem der Stop des dritten Hunderts bei 32 7/8 liegt.
+- Der Figure Chart zeigt Angebot bei 49 und 50, und vier Ziffern auf der 49er-Linie zeigen eine weitere Reaktion auf 46.
+- Wollte der Operator verkaufen, hätte er beim zweiten oder dritten Berühren von 50 ein großes Paket abgeworfen; stattdessen stützt er um 47 und treibt den Kurs durch das alte Hoch auf 51, 52 und 55.
+- Vier Hochs bei 60 einschließlich einer Leerstelle zeigen eine Reaktion auf 56; die letzte Angebotslinie der Shorts liegt bei 57, und die Stops stehen einen Bruchteil darüber.
+- Ein Move einen Punkt über der Formation kann dazu geplant sein, Shorts mit Ein-Punkt-Stops über den alten Hochs zu fangen.
+- Die Zone um 60 ist als Angebotszone wichtig genug für eine Short-Position, und die Rally-Hochs fallen von 61 7/8 über 61 1/4 auf 60.
+- Das Abflachen in eine enge Spanne bei 66 sagt, dass die Rally auf Angebot trifft und die Verteilung dort abgeschlossen werden kann.
+- Die Rally auf 55 erschöpft die Nachfrage bei 50 und trifft Widerstand am früheren Congestion-Sims; unter dem vorherigen Hoch von 55 flacht die Bewegung ab.
+- Die Chancen, den Widerstand um 55 zu überwinden, sind besser, wenn der Preis von der Unterseite der kleinen Spanne 52 bis 54 wegrallyt, statt normal bis 51 zurückzufallen.
+- Sechs 53er und ein Scharnier beim letzten 53 machen die Lage kritisch; ein Dip auf 51 würde Schwäche bedeuten und ein Absacken auf 50 die Erwartung eines frühen Anstiegs auf 64 aufheben.
+- Am früheren Staugebiet 59 bis 60 zögert der Anstieg, und bei 70 liegt reichlich Angebot, sichtbar an verkürzten Upthrusts und engem Abflachen am November-Hoch.
+- Die 69er-Linie sagt, dass 72 oder 75 nicht geschafft werden; die Rally auf 65 stockt an einem tieferen Hoch, und die schwache Rally auf 59 wird zum neuen Widerstandspunkt für den Stop.
+- U.S. Steel läuft bei 147 in beträchtliches Angebot, die Verteilung setzt sich auf 150 fort, der Bereich 100 bis 105 liegt unter dem Mai-Gebiet 110 bis 115, der Bulge auf 84 trifft Angebote, und der dritte Versuch wird bei 79 angehalten.
+- Zwölf Kreuzungen des Niveaus 44 zeigen den Anstieg auf etwa 254 bis 256, bevor substantieller Widerstand kommt.
+- Zehn Aufzeichnungen von 84 einschließlich Zwischenräume zeigen eine Reaktion auf 75 bis 74, die eintritt; das wichtige Stützniveau 73 wird dabei nicht gebrochen.
+- Nach 307 trifft der Markt genug Angebote, um auf 297 zurückzufallen, und bei 308 hält das Angebot den Fortschritt erneut an.
+- Die Linie des geringsten Widerstands ist der Trend, den der Manipulator durch seine Operationen mitbestimmt.
+- Bis die Linie voll ist, legt der Operator großen Verkauf gerade über den Markt, über mehrere Broker und die Specialists; das Angebot ist in diesem Stadium künstlich.
+- Floor Trader fragen, wie viel in den nächsten fünf Punkten aufwärts angeboten wird; die Specialists sollen das nicht sagen, oft ist es trotzdem zu erfahren.
+- Eine überkaufte Lage ist verwundbar für Realisierungsverkäufe und für den allgemeinen Rückzug erfahrener Käufer.
+- Die 5 Punkte von 80 auf 85 waren ein viel größerer Kampf als der Anstieg von 45 auf 80, und nach der Berührung von 80 stockte der Preis, weil das Angebot stetig zunahm.
+- Kleines Volumen an der Spitze zeigt, dass die Nachfrage gefüllt ist oder versiegt und das Angebot sie wahrscheinlich überwindet.
+- Nachdem ein Durchschnitt oder eine Aktie eine Strecke in eine Richtung gelaufen ist, kann sie auf genug Widerstand gegen diese Bewegung treffen, um das Tempo zu ändern oder zu ruhen.
+- In der Ruhepause kann die ursprüngliche Kraft erneuert oder stark verstärkt werden, sodass der Move mit größerem Schwung wieder aufgenommen wird.
+- Es ist schlechte Praxis, eine Aktie nur deshalb zu kaufen, weil sie eine etablierte Supply Line durchstoßen hat.
+- Die Qualität von Kauf oder Verkauf am Durchstoß alter Widerstandsniveaus entscheidet, ob die Bewegung weitergeht oder die Änderung nur vorübergehend ist.
+- Verkauf oder Short liegen häufig nahe einer Supply Line oder einer Overbought-Position-Line.
+- Kleines Volumen an der Spitze eines Anstiegs ist häufig bärisch, weil die Nachfrage gefüllt oder ausgetrocknet ist.
+- Flacht der Preis im Anstieg ab oder wölbt er sich, kann die Nachfrage absterben oder auf überlegenes Angebot treffen.
+- Stoppt der Preis vor einer Overbought-Linie oder zieht er sich davon weg, deutet das häufig auf Tempowechsel oder Trendwechsel.
+- Frühere Punkte von Unterstützung und Widerstand gehören zu den Einflüssen der Preisbewegung, und Volumen beurteilt die Qualität von Angebot und Nachfrage um frühere Widerstandsniveaus.
+- Zwischen 14 und 17 lag von November 1933 bis Juli 1934 eine schwere Stauzone; die Sponsoren lassen die Aktie nicht sofort in dieses frühere Angebot laufen, nur um Bullen herauszuholen, sondern tragen den Widerstand durch Flaute oder Shake-outs ab.
+- Für einen großen Anstieg war die Aktie noch kein logischer Kauf, weil das Fundament die alte Decke nicht überwand; ein Teilrücklauf auf 15 ist möglich, und Titel ohne diese Sperre bieten bessere Chancen.
+- Die Overbought-Linie N-P markiert die Grenze späterer Aufwärtswellen, wo die Aktie überkauft zu werden neigt.
+- Verkauf oder Short liegen nahe einer Supply Line oder einer Overbought-Linie, und das Wegziehen von einer Overbought-Linie deutet häufig auf einen Tempowechsel.
+- Tempo und scharfer Winkel vom 6. bis 13. August ergaben eine überkaufte Lage, nachdem eine besser als normale Korrektur des Rückgangs von 15 auf 10 abgeschlossen war.
+- Zwischen der Trendlinie F-H und der flachen Hochlinie über 13 1/2–13 3/8 hat der Preis seit dem Volumenschub vom 9. August fast keinen Fortschritt gemacht und trifft dort wieder auf das Angebot vom 9. und 13. August, als der Durchschnitt am 25. August sein Hoch erreicht.
+- Eine Rally trifft wahrscheinlich zuerst auf Widerstand am Hoch der Woche vom 13. Oktober und danach um das Rallyhoch von Ende September; klarere Anzeigen kommen erst, wenn die Aktie diese Hochs zu verhandeln versucht.
+- Der gescheiterte Upthrust am 13. November am Oktober-Rallyhoch zeigt, dass die Sponsoren die Rally stoppen und die Aktie noch nicht steigen lassen wollen.
+- Ein Versuch im Dezember hat ernsthafte Schwierigkeiten mit der alten Widerstandszone 14–17, zu der das zusätzliche Angebot aus der Spanne von etwa 12 bis 13 1/2 infolge des gescheiterten August-Anstiegs hinzugekommen ist.
+- Klimaktisches Volumen, als die Aktie am 6. und 7. Dezember den alten September-Widerstand trifft, mahnt zur Vorsicht auf der bullischen Seite.
+- Der Rücklauf bis zum 2. März in die unteren Ränder der langen Handelszone 10–12 bringt die Aktie in ein starkes Widerstandsgebiet.
+- Bei 10 1/2–10 5/8 ist ein wenig Widerstand zu erwarten, weil die Aktie auf Angebote aus verfrühtem Kauf um die alte Unterstützung 10–10 1/2 trifft; es gibt nur einen kurzen dreitägigen Rücksetzer, und die Sponsoren verkaufen nicht.
+- An den alten Hochs um 12 bis 12 1/2 in der Woche zum 20. April wurden die Angebote entweder im Einbruch von Februar und März abgeschüttelt oder werden aufgenommen.
+- Am 25. April waten die Sponsoren durch allen Widerstand auf dem Weg von 12 auf 13 1/2, um die Aktie an ihr Ziel zu bringen.
+- Um 17–18 überwindet das Angebot die Nachfrage; sechs Tage ohne wesentlichen Fortschritt auf relativ großem Volumen, und eine ausgeprägte Reaktion würde den scharfen Winkel brechen.
+- Zögern am 10. und erhöhtes Volumen am nächsten Tag, ohne weiteren Fortschritt durch den Widerstand bei 16 1/8, zeigen überlegenes Angebot gegen die Erholung vom 1. Juni.
+- Vom 10. bis 13. Juli ist auf Zögern zu rechnen, wenn der Preis zum Juni-Rallyhoch um 16 und einen Bruchteil zurückkehrt; danach wird der Preis hartnäckig gegen die alte Distributionsspanne 16 1/2–18 gehalten, wo Angebote derer aufzunehmen sind, die glatt aussteigen wollen.
+- Drei Wochen oder mehr werden die Angebote um die Mai-Hochs aufgenommen, bevor das nächste Manöver wahrscheinlich ein aktives Marking Up ist.
+- Die Reaktion zum 31. August ebnet sich in der Nähe der Mai-Hochpunkte zwischen 17 und 18 ein.
+- Nachdem der Anstieg weit genug gelaufen ist, um auf Widerstand zu treffen, steht die ausgesperrte Kaufkraft zur Verfügung, die Markup-Phase weiterzutragen.
+- Am 27. Mai liegt der tote Punkt in der Spanne 18–16 1/2, eingekeilt so, dass der letzte scharfe Aufwärtswinkel brechen kann.
+- Das Niveau 26 ist eine kritische Widerstandszone.
+- Läuft ein neues Markup, soll die Aktie nach dem Treffen der alten Hochs zögern und vielleicht reagieren, aber diese Reaktion darf nicht groß sein, wenn das alte Angebotsniveau durchstoßen werden soll.
+- Am 10. März wird 26 bei noch sehr schwerem Volumen erreicht, die Spanne verengt sich, der Upthrust ist kurz und der Schluss liegt am Tief.
+- Die folgende Rally entwickelt frische Klimaxanzeichen und stirbt deutlich unter dem Hoch 26.
+- Am 7. Januar liegt der Preis um die früheren Hochs, während das Volumen unter dem Standard des Dezember-Anstiegs bleibt.
+- Der Utility-Durchschnitt bleibt in 33-36 ohne erkennbare Neigung, auf der Oberseite auszubrechen.
+- Der Lauf in die Widerstandszone des früheren Tops zwischen 34 und 35 bei C-D ist ein Grund, die bullische Position aufzuheben.
+- Die Angebotslinie A-B des Abwärtstrends stoppt die Rally zusätzlich zur Schwäche des Gesamtmarkts.
+- Vom Widerstand um 25 am 18. und 19. Juli schrumpft das Volumen auf einem kurzen, unter normalen Rücksetzer prompt, und dieses Verhalten hält bis zum 6. August an.
+- Die lokalen Figure-Chart-Ziele sind Stellen, an denen Widerstand gegen den weiteren Anstieg erwartet wird: zuerst 28 aus zehn 22ern plus 18, dann 37 aus dreizehn 24ern, dann 54 aus neunundzwanzig 24ern einschließlich loser Enden und Leerstellen.
+- Tiefere Tops sind ein Verkaufs-Test und werden am Vertikal- oder Figure-Chart gelesen.
+- Wo die Führer auf Anstiegen Widerstand finden, liegt das Niveau, auf dem kluge Halter verkaufen. Erscheint dort eine große Menge, laden Insider und große Operatoren das Publikum mit Titeln, die sie verteilen wollen.
+- Die August-Erholung lief in eine sehr starke Widerstandszone direkt unter den Tops vom Juli 1933. Der Figure-Chart ebnet sich unter dem vorherigen Hoch bei 419 ein; um 416 bis 418 stockt der Vorstoß.
+- Innerhalb der Sitzung wird der Index an den Tops der Perioden 1, 3 und 5 dreimal zurückgewiesen. Beim Anlaufen dieser früheren Hochs ist Zögern oder eine Reaktion zu erwarten.
+- Kurz vor 14 Uhr trifft der Index das Angebot, das am vorherigen Freitag und Samstag an denselben Hochs gelegen hatte. Wäre es noch gewichtig, müsste der Markt die Gewinne schnell hergeben; stattdessen weicht er nur widerspenstig, Volumen und Aktivität schrumpfen prompt.
+- Am 29. August brechen die Bullen die Widerstandslinie bis 421 und können den Widerstand um 415 danach nicht mehr überwinden. Drei Rallys locken keine Nachfrage guter Qualität an, der Markt ist mit Angebot gesättigt.
+- Unterstützung und Widerstand der Führer werden am fortlaufenden Linienchart, am 1-Punkt-Figure-Chart oder an beiden zusammen gelesen.
 
 ## Funktionsweise
 
@@ -151,6 +258,17 @@ aktualisiert: 2026-12-14
 - IGOI handelte knapp über 3 Dollar. Das alte Hoch lag über 60 Dollar, markiert durch einen Känguru-Schwanz. Zwei Zwischenrallyes scheiterten nahe 22 Dollar und nahe 15 Dollar. Das erste Ziel liegt nahe 15 Dollar, das nächste nahe 22 Dollar. Jede der früheren Rallyes holte etwa die Hälfte des vorigen Bärenmarkts zurück.
 - Im Abwärtstrend ist Rauschen der Teil der Tagesrange, der über das Hoch des Vortags ragt. Short-Stops gehören außerhalb dieses Rauschens und nicht einen Tick über das auffällige Hoch, an dem sich die Stops sammeln.
 - Fallen Angels sind Aktien, die mehr als 90 Prozent von ihrem Hoch verloren haben, den Fall gestoppt haben, einen Boden gebildet haben und langsam steigen. Eine Aktie, die 90 Prozent verloren hat, hätte sterben dürfen. Entscheidet sie sich zu leben, ist eine Rallye wahrscheinlich. Die beste Suche ist, wenn ein Bärenmarkt Bodenbildungszeichen zeigt.
+- Der Short-Stop kann einen Punkt über dem Hoch vom 14. Januar liegen.
+- Das Aufrunden der Unterstützungspunkte seit dem 22. Februar arbeitet die Aktie auf einen Test des früheren Tops bei 26 hin.
+- Widerstandspunkte sind zusammen mit Unterstützungspunkten der Leitfaden für das Platzieren und Nachziehen von Stops.
+- Ein Buy-Stop wird gelegt, wenn eine Aktie in einer Handelsspanne liegt und ein Überwinden des bisherigen Widerstands einen klaren Markup erwarten lässt.
+- Berührt sie eine bestimmte Kursmarke auf der Oberseite, gilt sie als bereit zu laufen. Erreicht sie diese Marke nicht, bleibt man abseits, bis das Aufwärtssignal kommt.
+- Im Beispiel wäre ein schneller Anstieg auf 32 das Zeichen für das Sprungbrett, während ein Bruch auf 29 oder 28 bei steigendem Volumen einen weiteren scharfen Rückgang bringen würde.
+- Bei sehr teuren Aktien kann der Stop 3 bis 5 Punkte über einem Widerstandspunkt oder -niveau liegen, über der Marke einer 50-Prozent-Rally oder über einer klaren Trendangebotslinie. Bei mittelteuren Aktien etwa 2 bis 3 Punkte, unter 50 Dollar etwa 1 bis 2 Punkte.
+- Der Abstand bleibt mit vernünftiger Sicherheit nahe am Gefahrpunkt. Ein willkürlicher Stop von 2, 3 oder mehr Punkten nur, wenn weder ein Widerstandsniveau noch ein Widerstandspunkt noch ein anderer Hinweis zu sehen ist.
+- Short 100 zu 73, Widerstandspunkt 75: Bricht der Kurs durch 75, wird mit Kauf von 200 XYZ zu 75 1/8 Stop aus dem Short ein Long, und auf die dann langen 100 Stück kommt ein Stop von 2 Punkten.
+- Stops, die genau einen Punkt über einem alten Widerstand auf der vollen Zahl liegen, werden von Specialists und Floor-Tradern gejagt. Besser ist ein Abstand von 1 3/8 bis 2 5/8 Punkten auf einem ungeraden Bruch.
+- Je näher der Kurs dem geschätzten Rally- oder Wendepunkt kommt, desto näher rückt der Stop an den Markt. Bei 10 oder 12 Punkten Gewinn auf eine gerechnete Bewegung von 15 Punkten wird er bei Zögern dicht hinter den Kurs gezogen.
 
 ## Regeln und Kriterien
 
@@ -195,6 +313,8 @@ aktualisiert: 2026-12-14
 - Ein Schluss zurück in der Stauzone nach einem falschen Ausbruch nach oben ist ein Short-Signal, mit Stop nahe dem Hoch des Fehlausbruchs.
 - Nähert sich der gerittene Trend dem Widerstand, wird der Schutzstop enger gezogen. Auf dem Wochenchart wiegt Widerstand schwerer als auf dem Tageschart.
 - Die Höhe staffelt sich mit einem, drei und sieben oder mehr Prozent des Marktwerts von klein über mittel bis groß genug, einen Haupttrend aufzuhalten. Die Dauer staffelt sich mit zwei Wochen, zwei Monaten und zwei Jahren. Sehr alte Decken werden schwächer.
+- Werden die überhängenden Angebote an der Barriere 16 aufgenommen und läuft das Markup, darf die Aktie nicht wieder zurückfallen.
+- Beginnt das Markup, muss der überhängende Widerstand bei 16 kraftvoll durchstoßen werden.
 
 ## Risiken und Grenzen
 
@@ -219,6 +339,20 @@ aktualisiert: 2026-12-14
 - Die Sojabohnen wurden am 13. Juli geschlossen, als die Zwei-Standardabweichungs-Decke des Regressionskanals berührt wurde.
 - Beim Goldman-Sachs-Software-ETF dient die obere Hülle in etwa 19 Monaten Daten nur einmal als Widerstand. Sie ist zu weit konstruiert, um regelmäßig praktisch nützlich zu sein.
 - Der Dow-Bereich 950 bis 1050 beendete von 1966 bis 1982 die großen Rallyes und wurde nach dem Durchbruch zur Unterstützung. Gold scheiterte viermal an 1.000 Dollar je Unze und machte das Niveau nach dem fünften Bruch zur Unterstützung.
+- Die Supply Line durch 35 5/8 (D) und 33 7/8 (K), gezogen beim Rücklauf auf 30 1/8 nahe L, bestimmte die ungefähren Grenzen späterer Rallys, bis die Seitwärtsbewegung nach M einen Schrittwechsel anzeigte.
+- Die technische Rally wurde bei G an der Supply Line A-B-C gestoppt; schrumpfendes Volumen und das Zögern dort kündigten das Ende der Rally an.
+- Bei U. S. Steel ist N-P die Overbought-Linie, die die späteren Aufwärtswellen begrenzt; Overbought-Beispiele sind außerdem B-D, F-H und O-R, die Supply-Line-Beispiel ist J-L.
+- Ein Anstieg durch die Supply Line mit zunehmendem Volumen oder wesentlichem Preisgewinn oder beidem zeigte, dass die Nachfrage aus der Spanne 30–35 freigesetzt wurde.
+- Die Basis über 46 auf dem 1-Punkt-Chart zeigte im Voraus, dass die nächste Rally die Supply Line A-B-C wahrscheinlich durchstoßen und eine mögliche Erholung von 13 Punkten auf 57–59 tragen würde.
+- Die Supply Line A-B-C wurde am Rallyhoch berührt und war ein Grund, eine Reaktion zu erwarten; sie stellt den Abstiegswinkel dar.
+- Um 13 1/2 fehlte der Schwung, den Widerstand zu überwinden; die flache Hochlinie lag bei 13 1/2–13 3/8, und Angebot war am 9. und 13. August getroffen worden.
+- Als der Durchschnitt am 25. August sein Hoch machte, stand Anaconda nur wieder an dem Punkt, an dem sie am 9. und 13. August auf Angebot getroffen war.
+- Nach dem Buying Climax vom 17. Februar werden Rallys der Utilities wiederholt um das Niveau 33 gestoppt; bis zum 30. April ist die Kraft dieses Angebots abgearbeitet, vier Punkte quer durch 33.
+- Um 16 sind große Angebote wahrscheinlich, und die Aktie wird Mühe haben, diesen Widerstand zu verhandeln.
+- Die wiederholten Anläufe an 16 scheitern, jedes Mal mit Spitzenvolumen; die Decke bei 16 bleibt der Ort eines möglichen weiteren Fehlstarts.
+- Die alten Hochs 16-17 waren ein Widerstand, der früher zu stark war, um überwunden zu werden; die jüngeren Wochen zeigen Vorbereitung auf einen wichtigen Anstieg durch diese alte Barriere.
+- In der alten Distributionszone 16 1/2 bis 18 liegen Angebote der Käufer, die zum Einstand herauswollen.
+- Die Reaktion bis zum 31. August flacht in der Nähe der Mai-Hochpunkte zwischen 17 und 18 ab.
 
 ## Unterschiedliche Quellenpositionen
 

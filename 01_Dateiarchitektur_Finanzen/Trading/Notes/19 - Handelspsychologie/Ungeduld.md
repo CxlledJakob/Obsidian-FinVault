@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Ungeduld
@@ -93,6 +93,11 @@ aktualisiert: 2026-12-14
 - Die Forderungen, man müsse an Marktbewegungen teilnehmen oder Geld machen, werden zu starren Absoluten und führen dazu, Bewegungen hinterherzulaufen. Man erkennt sie am inneren Druck. Aus Gelegenheit zu handeln fühlt sich anders an als aus Druck.
 - Viele Trader sagen, sie wollten erfolgreich sein, machen aber weiter impulsive Trades und jagen dem kurzfristigen Nervenkitzel des Glücksspiels nach.
 - Wer aus Eifer sofort ein- oder aussteigen will und eine Market Order legt, bekommt sie oft zu einem schlechteren Preis, als beim Absenden auf dem Bildschirm stand.
+- Zu frühe Trades kommen aus Ungeduld, also aus schlechtem Timing oder daraus, dass auf hinreichend schlüssige Zeichen nicht gewartet wird. Das ist der erste der drei Gründe, warum Stops zu oft getroffen werden.
+- Mit dem Beginn des Handelns und mit Ergebnissen wird nicht geeilt. Nichts darf zu hastigen Geschäften mit wirklichem Geld und zu nervlicher Geldnot führen. Ein fertiger Händler in wenigen Wochen oder Monaten wird nicht erwartet.
+- Im Büro des Brokers wächst die Neigung, zu oft zu handeln, Impulsen zu folgen und loszuschlagen, bevor das Urteil fertig ist. Ein Geschäft im Monat mit Gewinn ist besser als tägliches Handeln mit Verlust.
+- Wer einsteigt, bevor die Vorbereitung zu Ende ist und die Aktie auf dem Sprungbrett steht, wird hinausgeworfen, weil er zu früh drin war, und bindet Geld in matten Aktien.
+- Wichtige Bewegungen brauchen Zeit zur Vorbereitung und zur Durchführung. Geduld ist im Kundenraum schwer und in der eigenen Stunde am Abend leichter.
 
 ## Funktionsweise
 
@@ -120,6 +125,8 @@ aktualisiert: 2026-12-14
 - Wer sofort handelt, sobald eine kämpfende Bewegung erkennbar ist, statt die Information bis zum Abschluss zu tragen, wird wahrscheinlich hin und her geworfen.
 - Wer sich nicht vorstellen kann, was geschehen könnte, erkennt Marktgelegenheiten schwer, sobald sie entstehen.
 - Kleine Gewinne werden mitgenommen und größere Gelegenheiten gefadet, was zu Nettoverlusten führt.
+- Der Abonnent war häufig ungeduldig und handelte zu früh.
+- Häufig wurde auf Bulges gekauft, statt auf Reaktionen zu warten.
 
 ## Beispiele
 

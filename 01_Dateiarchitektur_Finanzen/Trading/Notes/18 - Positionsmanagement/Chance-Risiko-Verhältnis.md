@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Chance-Risiko-Verhältnis
@@ -312,6 +312,11 @@ aktualisiert: 2026-12-14
 - Gewinnt ein Einsatz b mit Wahrscheinlichkeit p und verliert a mit Wahrscheinlichkeit q, und ist m = bp − aq > 0, dann ist f* = m/(a b).
 - Beim Hedging können sich Erwartungen addieren und Risiken aufheben; der optimale Einsatzbruch kann dann sehr groß werden.
 - Bei zwei identisch verteilten Wetten steigt der optimale Bruch je Wette, wenn ihre Korrelation fällt: von m/2 bei Korrelation 1 bis auf 1/2 bei Korrelation −(1 − m)/(1 + m).
+- Selbst wenn drei von fünf Engagements falsch starten und Verlust bringen, bleiben wesentliche Gewinne möglich, weil die drei Verlierer auf sehr kleine Beträge begrenzt sind und die zwei Gewinner laufen gelassen werden, bis der größtmögliche Gewinn herausgezogen ist.
+- Bei nur 40 Prozent Trefferquote, mit begrenztem Risiko, logischem Timing und sorgfältiger Auswahl, ist eine Nettorendite von 20 bis 45 Prozent oder mehr im Jahr auf das Kapital keine Übertreibung.
+- Das angezeigte Ziel von 16 Punkten nach 30 gegen einen sofort bei etwa 12 7/8 gesetzten Stop, der den Verlust auf weniger als zwei Punkte abschneidet, stellt die Chancen 8 zu 1.
+- Das Verkennen von richtigem Timing und richtiger Aktienauswahl ist für die Mehrheit der Anleger wahrscheinlich eine ergiebigere Unglücksursache als alles andere.
+- Geduld und das Meiden von Engagements, bis die Aktien bereit sind zu laufen, erhöhen die Trefferquote, senken das Verlustrisiko und vermeiden Kapital, das selbst in der stärksten Hausse in Aktien gebunden ist, die sich nicht bewegen.
 
 ## Funktionsweise
 
@@ -477,6 +482,38 @@ aktualisiert: 2026-12-14
 - Die Wochenliste der Kandidaten wird auf fünf oder sechs Werte gekürzt, die die attraktivsten Muster und die besten Chance-Risiko-Verhältnisse zeigen.
 - Die Kanalhöhe am Einstiegstag ist das realistische Maximum für einen Swingtrader, nicht das Pflichtziel. Auf das ganze Maximum zu schießen, ist ein sehr gefährliches Spiel. Ein Trade, der 30 Prozent oder mehr der Kanalhöhe gewinnt, gilt als A-Trade.
 - Der Plan muss Einstieg, Ziel und Stop enthalten, bevor das Verhältnis berechnet werden kann. Passt die Idee in keines der Systeme, gibt es keinen Trade.
+- Ein angezeigter Rückgang von nur vier Punkten, von 60 auf 56, genügt für einen Leerverkauf nicht; der mögliche Gewinn muss das Drei- oder Vierfache des Risikos betragen.
+- Eine Position nahe dem Gefahrpunkt, also nahe den tiefsten Niveaus, auf denen die Aktie gestützt wurde, begrenzt das Risiko auf das Minimum.
+- Beim Leerverkauf von 100 Aktien bei 49 mit Stop über 51 sind die Chancen auf Gewinn oder Verlust etwa gleich, gemessen am Ausmaß des Anstiegs, am hohen Volumen und an der Figure-Chart-Formation.
+- Der angezeigte Rückgang von 12 Punkten von 61 oder 60 rechtfertigt einen Leerverkauf um 60 1/2 mit Stop bei 63 5/8, etwa 1 1/2 Punkte über dem Hoch von 61 7/8.
+- Ein möglicher weiterer Anstieg von 8 bis 12 Punkten ist es wert, auf einer Reaktion irgendwo nahe 50 nachzukaufen.
+- Eine Position wird in keiner Aktie genommen, bis deren eigene Aktion klar sagt, dass sie bereit ist, entscheidend zu laufen.
+- Nahe Wendepunkten muss die Flexibilität reichen, von Stärke zu Schwäche und von Schwäche zu Stärke zu wechseln, bevor der Trendwechsel so weit gelaufen ist, dass mit engen Stops nicht mehr gekauft oder verkauft werden kann.
+- Für sehr niedrig bepreiste Aktien sind relativ mehr Erfahrung, Sorgfalt und Geschick nötig als für aktiv gesponserte höherpreisige Werte wie U.S. Steel.
+- Am 6. Juni rechtfertigt der versprochene Anstieg der Utilities von fünf bis sieben Punkten wenig Begeisterung für die Gruppe; einzelne Utility-Aktien steigen dabei sehr wahrscheinlich beträchtlich stärker als der Durchschnitt.
+- Zwölf Punkte Gewinn in sechs Wochen können genügen; die möglichen letzten vier Punkte bis 30 überlässt man dann dem anderen, indem man am nächsten Eröffnungskurs glattstellt und den Gewinn festnagelt. Alternativ bleibt der Stop auf dem zuletzt nachgezogenen Niveau, etwa 22 1/8, bis die Aktion länger beurteilt ist.
+- Ein Short bekommt einen Stop einen Punkt über dem Hoch vom 14. Januar. Eine Reaktion zurück auf etwa 20 wäre nach dem Anstieg von zwölf Punkten im November und Dezember die normale Erwartung.
+- Die anfängliche Distribution quer durch die 25er-Linie impliziert einen möglichen Fall von zehn Punkten von 26. Der Stop über 26 begrenzt das Risiko auf weniger als zwei Punkte, wenn am Aufwärtsstoß zur Klimaxanzeige um 25 am 19. März leerverkauft wird.
+- In den Positionen 1 und 2 wird nicht long gegangen, sofern nicht ein voraussichtlicher Gewinn von mehreren Vielfachen des angezeigten Risikos besteht.
+- Rutscht der Preis unter 24, hier oder nach einem weiteren Lauf, ist die Long-Position unverzüglich zu verlassen; das wird im Voraus festgelegt.
+- Der Long um 23 1/2 am 6. März trägt einen Stop unter dem Januartief.
+- Beim Engagement liegt der Stop dort, wo das Risiko im richtigen Verhältnis zum angezeigten wahrscheinlichen Gewinn steht.
+- Eine Position bei Zweifel oder bei unklaren Anzeigen lädt einen fast sicheren Verlust ein.
+- Eine neutrale Lage kann eine Gelegenheit kosten; weitere Gelegenheiten kommen täglich, wöchentlich oder monatlich.
+- Widersprechen sich die Summary des Position Sheet, die einen Anstieg in Position 2 anzeigt, und der Trendchart, der einen Rückgang in Position 4 anzeigt, oder umgekehrt, werden die Schlüsse sorgfältig neu geprüft. Ein so glatter Widerspruch ist nicht wahrscheinlich.
+- Vor jedem Engagement muss der aus dem Figure-Chart-Ziel geschätzte wahrscheinliche Gewinn mindestens das Dreifache des Risikos sein, das ein richtig platzierter Stop mit sich bringt.
+- Das wahrscheinliche Ziel kommt aus dem Figure-Chart, die logischen Stop-Punkte aus dem Vertikalchart.
+- Das ist Kauf-Test und Verkaufs-Test Nr. 9: der geschätzte wahrscheinliche Gewinn übersteigt das angezeigte Risiko.
+- Im Atchison-Beispiel liegt der Kauf um 19 und der Stop unter dem Gefahrenpunkt bei 16 5/8.
+- Vor jedem Engagement, ob Anlage oder Spekulation, wird erst der Gefahrpunkt festgelegt, dann die Gewinnmöglichkeit, falls die Aktie das Urteil bestätigt, und dann geprüft, ob der angezeigte wahrscheinliche Gewinn das angezeigte Risiko um mindestens drei zu eins überwiegt. Im Augenblick der Ausführung liegt der Stop unter dem Gefahrpunkt beim Long und darüber beim Short.
+- Jede vorgeschlagene Position wird im Voraus daran geprüft, wo der Stop liegen muss, damit die Chancen mindestens drei zu eins oder besser stehen. Lässt sich das nicht herstellen, wird eine andere Gelegenheit gesucht. Auf diese Gelegenheiten zu warten zahlt sich aus.
+- Zeigt eine Aktie einen Rückgang von 10 Punkten an und lässt sie sich nahe am Gefahrpunkt mit einem Stop von 1 Punkt leerverkaufen, ist der mögliche Gewinn das Zehnfache des Risikos. Ein Trade mit 2 Punkten Stop und 5 Punkten wahrscheinlichem Gewinn hat nur das Zweieinhalbfache.
+- Je kleiner der Stop, desto größer ist der Gewinn im Verhältnis zum Risiko.
+- Begrenzen die Stops die Verluste auf durchschnittlich 2 Punkte und tritt der Verlust dreimal hintereinander ein, bleibt das Kapital für eine vierte Position, die nur 8 Punkte gewinnen muss, um vorn zu liegen. Ein einziger nicht begrenzter Verlust von 10 Punkten oder mehr kann das Konto binden oder aus dem Geschäft werfen.
+- Mit dem Entschluss zum Trade wird das Risiko festgesetzt. Zeigt das Verhalten eine Bewegung von zehn oder fünfzehn Punkten in die eigene Richtung an, sind drei Punkte Risiko gerechtfertigt. Der in Aussicht stehende Gewinn muss immer ein Mehrfaches des Risikos sein.
+- Der Stop liegt so viele Punkte vom Ausführungskurs, wie diese Rechnung verlangt. Läuft es günstig, wandert er, bis das Risiko sinkt, dann wegfällt und ein Teil des Papiergewinns gesichert ist.
+- Beim kurzen Schwung auf 3 bis 5 Punkte muss der erste Stop viel näher am Gefahrpunkt liegen als bei Zwischenschwingungen von 10 bis 20 oder mehr Punkten, weil der angezeigte Gewinn kleiner ist und das Kapital schneller umschlagen soll.
+- Stop-Orders werden nie so geändert, dass das Risiko größer wird. Jede Änderung verringert das Risiko, beseitigt es oder sichert einen Teil des Papiergewinns.
 
 ## Risiken und Grenzen
 
@@ -514,6 +551,9 @@ aktualisiert: 2026-12-14
 - Eine gefälschte Zone entsteht, wenn große Wetten auf Ideen gesetzt werden, um Interesse zu erzwingen. Das setzt übergroßen Verlusten und potenziellem Ruin aus. Nach der Gewöhnung an ein Risikoniveau braucht es ein höheres, um Aufmerksamkeit zu greifen, wie bei einer Sucht eine höhere Dosis.
 - Wer den heutigen Trade braucht, um morgen Essen und Obdach zu zahlen, hat keine Zone. Angst übernimmt, sobald Gewinne bedroht sind.
 - Ein weiter Stop nach einem Tag mit weiter Range legt entweder viel Geld ins Risiko oder verkleinert die Positionsgröße.
+- Ob die versprochenen zehn Punkte abwärts bis 16 erfüllt werden, der Move dahinter zurückbleibt oder weiteres Angebot ihn schließlich übertrifft, ist am folgenden Verhalten zu beurteilen.
+- Niedrig bepreiste Aktien haben weniger Raum zu fallen als höher bepreiste, aber der Preis allein ist nicht die erste Überlegung. Der Gewinn kommt aus der Zahl der Punkte auf oder ab.
+- Nach dem Fall so schnell wie der Anstieg wird nicht sofort leerverkauft, weil die Aktie vorübergehend überverkauft sein kann, so wie sie nach drei Tagen heftigem Hinaufbieten auf 26 überkauft war.
 
 ## Beispiele
 

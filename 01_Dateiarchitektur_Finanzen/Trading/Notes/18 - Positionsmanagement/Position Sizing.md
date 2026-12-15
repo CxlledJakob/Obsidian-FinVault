@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Position Sizing
@@ -649,6 +649,22 @@ aktualisiert: 2026-12-14
 - Ist der Trade-Apgar 7 oder höher und keine Zeile null, werden mit Einstieg, Ziel und Stop auch die Größe entschieden.
 - Beim Lernen werden kleine Größen gehandelt. Neue Trader kaufen dagegen so viele Aktien, wie sie sich leisten können, und verdoppeln auf Margin.
 - Das Ausfüllen der Risikomanagement-Zahlen gibt einen Griff auf die Trade-Größe.
+- Der Beginn mit wirklichem Geld erfolgt in Posten von zehn oder fünfzehn Stück, unabhängig von der Größe des Kapitals. Größere Posten warten, bis aus den ersten Gewinnen reichlich Kapital da ist und mehr Können vorliegt.
+- Überhandeln, sich zu dünn zu spreizen, ist finanzieller Selbstmord und der zweitgrößte Fehler des Publikums. Der Anfang bleibt bei kleinen Posten. Das Kapital wird aus Gewinnen aufgebaut.
+- Im aktiven Handel werden gleiche Stückzahlen gehandelt. Erfolg heißt eine Reihe von Geschäften in gleichen Beträgen, sodass nach Kommissionen, Zinsen und Steuern die Gewinne die Verluste übersteigen.
+- Ungleiche Posten, 25 oder 50 hier und 100 oder 500 dort, und das Volladen der billigsten und riskantesten Werte führen dazu, dass die Verluste in den großen Posten sitzen und die Gewinne in den kleinen. Mit wachsendem Können laufen die Gewinntrades, in Punkten und Bruchteilen gemessen, um ein Mehrfaches der Verlusttrades.
+- Für mittlere und große Schwünge kann statt gleicher Stückzahl ungefähr derselbe Dollarbetrag je Wert gesetzt werden, wenn es die bessere Klasse bleibt und kein übermäßig großer Anteil in billigen Aktien liegt.
+- Das Kapital wird über drei, fünf, zehn oder vielleicht zwanzig der besten Werte verteilt. Fünf als übliches Maximum heißt zwanzig Stück von jedem, nicht hundert von einem.
+- Nicht das ganze Kapital geht in die ersten ein oder zwei Werte. Der Rest bleibt Reserve, bis die anderen so weit sind. Missfällt die fünfte Wahl, bleibt dieser Teil liegen.
+- Fehlt das Kapital, den Weg durchzuhalten, wird es beschafft, bevor das erste Geschäft mit Bargeld kommt. Genug Kapital hält den Geist ruhig.
+- Von 10.000 Dollar werden nicht mehr als 1.000 Dollar in einer Reihe kleiner Posten gewagt. Die übrigen 9.000 Dollar bleiben liegen, bis die ersten 1.000 Dollar sich bewährt haben. Gehen sie verloren, kommen die nächsten 1.000 Dollar, nicht der Rest.
+- Erfolge sind kein Grund, im Verhältnis zum Kapital übermäßig große Beträge zu handeln. Nach der Fertigkeit auf dem Papier wird in kleinen Posten begonnen.
+- Die Linie wird nie vergrößert, wenn der Trade gegen einen läuft. Mehr zu kaufen oder zu verkaufen, um den Einstand zu mitteln, ist die schlechtere Praxis. Was bei 90 billig und bei 80 billiger scheint, kann auf 25 oder 10 gehen.
+- Zugelegt wird nur, wenn der Markt in die eigene Richtung läuft: entweder Beginn mit 300 Stück, oder 30, oder einem Vielfachen, und je Punkt 100 oder 10 Stück dazu, oder Beginn mit 100 Stück und je Punkt 10 Stück dazu.
+- Unter den hohen Margin-Anforderungen von 1937 ist das Aufstocken auf der Long-Seite nicht mehr praktikabel. Die Beschreibung illustriert den Grundsatz.
+- Gerechtfertigt ist das Aufstocken erst bei Hinweisen auf eine Bewegung von mindestens 10 bis 15 Punkten.
+- Ein Jahr mit drei Engagements brachte das Siebenfache des ursprünglich auf Margin eingesetzten Kapitals, ohne dass zusätzliche Margin verlangt wurde.
+- Erst wenn auf Papier das Urteil sich verbessert hat und ein guter Prozentsatz Gewinne über Verluste erreicht ist, wird in kleinen Lots echter Aktien gehandelt, bis die Handelseinheit, die Zahl der Aktien, aus Gewinnen erhöht werden kann.
 
 ## Risiken und Grenzen
 
