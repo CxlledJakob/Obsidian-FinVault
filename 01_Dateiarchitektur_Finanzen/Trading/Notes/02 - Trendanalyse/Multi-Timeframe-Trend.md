@@ -208,6 +208,14 @@ aktualisiert: 2026-12-15
 - Für sehr teure oder extrem volatile Aktien, die schnellen Läufer, kann der 5-Punkt-Chart befriedigender sein.
 - Ein Wave Chart erlaubt die detaillierte tägliche Analyse dessen, was die Trend-Charts zeigen.
 - Die Verdichtung der Figure-Chart-Bewegungen auf Umkehrungen von mindestens drei Punkten hilft, Richtung und wahrscheinliche Distanz der wichtigeren Bewegungen von Markt, Einzelaktien oder Gruppen zu schätzen.
+- Wyckoff ist am nützlichsten für die längere Frist und führt zur Gewohnheit, Charts auf Wochenbasis zu benutzen.
+- Mit Wochencharts wird der Markt wie ein General und seine Armee gelesen, mit Tagescharts folgt das feinere Detail über die Creek- und Ice-Geschichten.
+- Ein nur intraday auf schnelle Trades gerichteter Blick, der heute statt morgen und die folgenden Tage sieht, verpasst den Einfluss von Rohstoffpositionen auf die Währungspreise über die längere Zeitebene.
+- Die Marktanalyse scannt den längeren Zeithorizont auf Chancen und Bedrohungen und nimmt sie in den Plan auf; der Plan kann Zwischenschwungzyklen ausnutzen.
+- Die wichtigsten Gelegenheiten sind Zwischenschwungzyklen von etwa 5 Prozent oder mehr im DJIA, ungefähr sechs bis acht im Jahr.
+- Kleine Zyklen von 5 Prozent oder weniger im DJIA bringen ungefähr 15 bis 20 Gelegenheiten im Kalenderjahr.
+- Kleine Zyklen sind meist Oszillationen um einen Zwischentrend; entweder hat der Zwischentrend über Buy-and-hold Vorrang, oder der kleine Zyklus wird genutzt, um um eine Kernposition des Zwischentrends zu handeln.
+- Point-and-Figure-Chart und das Gesetz von Ursache und Wirkung geben die langfristige Orientierung, damit im Einklang mit dem Primärtrend gehandelt wird.
 
 ## Funktionsweise
 

@@ -333,6 +333,15 @@ aktualisiert: 2026-12-15
 - Was der Markt tun wird, sagt er fast in jedem Fall. Lässt er im Zweifel, wird nichts unternommen.
 - Am 19. September beendet der an einem tieferen Top scheiternde Upthrust, sofort mit einer Flut von Angeboten beantwortet, den Anstieg und leitet eine substantielle Reaktion ein.
 - Der zusammengesetzte Durchschnitt allein zeigt die Wendung nicht so früh. Erst die Wellen machen sichtbar, ob kleines Volumen am Tief vom 31. August knappes Angebot oder schlechte Nachfrage bedeutet; am 3. und 4. September bleibt die Aktivität auf den Abwärtswellen sehr klein, also kommt kein gutes Angebot heraus.
+- Wendepunkte der Preisbewegung sind das kritischste einzelne Phänomen für den technischen Trader; mit der Wende müssen Erwartungen, Strategien und Taktiken geändert werden.
+- Die vier Dimensionen der Preisbewegung sind Richtung, Ausmaß, Momentum und Form; die Werkzeuge dafür sind Trendanalyse, Messung, Thrusts mit Trendlinien und Oszillatoren sowie das Elliott-Wave-Prinzip, anwendbar auf Aktien, Rohstoffe, Anleihen und Futures.
+- Richtung wird mit Dow-Theorie, Trendlinien, Kanälen und gleitenden Durchschnitten gelesen; das Ausmaß mit horizontalen und vertikalen Point-and-Figure-Counts, vertikalen Projektionen, Retracements, Measured Moves oder Ratios.
+- Momentum wird mit Fünf-Wochen-, 13-Wochen- und jährlichen Rate-of-Change-Zyklen gelesen und mit überkauften oder überverkauften Lesarten des Oszillators der Aktien über oder unter ihrem 10-Wochen-Durchschnitt.
+- Die Form ist die Elliott-Struktur aus drei Aufwärtsbeinen in Bullenbewegungen und zwei Abwärtsbeinen in korrektiven Bärenbewegungen.
+- Alle Parameter werden zusammen genutzt; das Gesamtgewicht der Evidenz zählt, und auf einen einzelnen Faktor darf man sich nicht zu stark stützen.
+- Eine Wende vom Bullen- zum Bärenmove ist diagnostiziert, wenn der Aufwärtstrend überrollt, Momentum in der Nähe des zuvor projizierten Preisziels verliert und die Form den letzten Schritt der Stufe III zeigt; dann ist ein wichtiger Abwärtsmove wahrscheinlich.
+- Eine Rally in einem langen Rückgang, die aus fünf Subwellen besteht, lässt weitere Rally-Versuche erwarten.
+- Kurze Gleichgewichte zwischen Angebot und Nachfrage markieren häufig den Wendepunkt zwischen Bullen- und Bärenwellen.
 
 ## Funktionsweise
 
@@ -547,6 +556,9 @@ aktualisiert: 2026-12-15
 - Das Gesamtjahr in dem Beispiel brachte 8,9 Prozent. Der Trend selbst, beide Durchschnitte positiv, trug plus 9,8 Prozent an 64 Prozent der Tage.
 - Nach dem klimatischen Abstieg vom 1. Juni folgte die übliche technische Rally; schrumpfendes Volumen und Zögern an der Supply Line A-B-C kündigten ihr Ende an, danach testete die sekundäre Reaktion die Unterstützung um 44–45.
 - Der Bruch von H-J am 27. Juni wurde nicht als Schwäche angenommen, weil die Folgeaktion ansammelnde Stärke zeigte.
+- Am Punkt 3 können die Aufwärtsziele erschöpft sein, und das Volumen bestätigt das neue Hoch bei 35 Dollar nicht. Der Kurs fällt in die Range zurück, und um 32 Dollar wird ohne zweites Raten short gegangen, Stop bei 36 Dollar oder knapp über 35 Dollar.
+- Der Test der Zone um 20 Dollar mit relativ steigendem Volumen und Schluss am Hoch bei 22 Dollar zeigt den Selling Climax an. Die Gewinne werden nahe dem Schluss dieses Tages oder früh am Folgetag genommen.
+- Eine vermeintliche bullische Umkehr nach einem scharfen Rückgang erwies sich als Bärenmarktrally, sobald der Abwärtstrend klar wieder aufgenommen wurde.
 
 ## Unterschiedliche Quellenpositionen
 

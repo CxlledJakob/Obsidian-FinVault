@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Dow-Theorie
@@ -84,12 +84,25 @@ aktualisiert: 2026-12-14
 - Ein Verkaufssignal der Industrials, dem die Transports mit einer weiterlaufenden Line-Formation nicht folgen, wird zum bestätigten Bärenmarkt, sobald der Preis unter das untere Niveau dieser Line bricht.
 - Kein Grundsatz ist, dass der Dow Jones Industrial Average vor einem Top unter 3 Prozent rentieren muss, dass Lines erst nach einer solchen Rendite Tops bilden, oder dass das Volumen bei Rückgängen expandieren muss.
 - Die Zeiten haben sich geändert, und die Märkte sind volatiler geworden. Billige oder kostenlose Computer und Live-Daten haben bessere Chancen geschaffen, schnellere Bewegungen zu nutzen. Es braucht eine flexiblere Definition der Zeitrahmen als Dows Jahre und Monate.
+- Granville hielt die Dow-Theorie des Primärtrends für vorrangig.
+- Ein verlässliches Maß des Primärtrends ist nach Pruden unverzichtbar und der Referenzpunkt, an dem die Markteinschätzung verankert wird.
+- Die drei Phasen eines Bullenmarkts und die drei Phasen eines Bärenmarkts helfen, dem Primärtrend zu folgen und daran festzuhalten.
+- Die lange Geschichte der primären Bullen- und Bärensignale der Dow-Theorie stützt Market Timing empirisch stark.
+- Dow-Theoretiker haben die Wellen in drei Kategorien gefasst: primär, intermediär und kurzfristig.
+- Sie messen dem gemeinsamen Durchbruch wichtiger Unterstützungs- oder Widerstandsmarken durch Dow Industrials und Dow Transports besondere Glaubwürdigkeit bei.
+- Scheitert ein Index daran, dem anderen beim Durchbruch eines wichtigen Hochs oder Tiefs zu folgen, ist das eine Nonconfirmation und ein frühes Warnsignal einer möglichen Trendumkehr.
+- Der gemeinsame Durchbruch durch Dow Industrials, Transports, Utilities, S&P und NASDAQ hat wesentlich mehr Gewicht als die Bewegung eines einzelnen Index.
+- Die Nichtbestätigung zwischen Industrials und Transports steht neben Trendlinienbruch, Kreuzung gleitender Durchschnitte und Ausbruch über zentralen Widerstand unter den Werkzeugen für Wendepunkte.
 
 ## Funktionsweise
 
 - Die drei Stufen sind der Zyklus, den die Insider als Smart Money laufen: erst füllen, dann die Trendfolge, dann in der Distribution die Gewinne mitnehmen.
 - Richard Wyckoff hat genau diesen Zyklus ausgebaut. Die Stauzone ist der Ort, an dem die Stufen in der Praxis sichtbar werden.
 - In einem Bullenmarkt wird auf der Bullenseite gearbeitet, in einem Bärenmarkt auf der Bärenseite.
+- Vor einem Jahrhundert diskontierten Industrieaktien die Herstellung und Eisenbahnaktien den Versand. Heute brauchen die Informationsökonomie und die alte Ökonomie aus Fertigung und Logistik einander und sollen sich für verlässliche Signale gemeinsam bewegen.
+- Pruden ersetzt den Dow Transportation Average durch den NASDAQ Composite und die 30 Dow-Industrieaktien durch den S&P 500. Gemeinsamer Aufwärtstanz beider plus Lage über dem jeweiligen steigenden 200-Tage-Durchschnitt bestätigt den Bullenmarkt.
+- Das erste Szenario ruht auf der zwingendsten Evidenz der Primärtrendindikatoren. Bei bestätigtem Bullenmarkt ist ein Aufwärtstrend mit flachen Korrekturen am wahrscheinlichsten, bei schnellem Eintreten mit parabolischer Beschleunigung; das zweite Szenario hat einen bescheideneren Winkel und häufigere, vielleicht tiefere Korrekturen; das dritte, weniger wahrscheinliche ist Umkehr oder Seitwärtsrange. Der Markt schneidet die Optionen nacheinander ab.
+- Das Entscheidungsformular fragt nach dem letzten bestätigten Dow-Signal aus S&P 500 gegen NASDAQ und nach Divergenzen: upward und downward nonconfirmation, im Formular noch als Industrials und Transports geführt, in beiden Richtungen.
 
 ## Voraussetzungen
 
@@ -99,6 +112,16 @@ aktualisiert: 2026-12-14
 
 ## Regeln und Kriterien
 
+- Ned Davis ergänzte den 200-Tage-Durchschnitt der großen Aktienindizes als kalte, nüchterne Bestimmung des Primärtrends.
+- Man braucht mindestens ein unzweideutiges mechanisches System, um auf Kurs zu bleiben; Anhang A bietet dafür den Primary Trend Projector.
+- In Abbildung 1.6 liegt ein Bullenmarkt vor, wenn drei große Marktindizes über ihrem jeweiligen steigenden 200-Tage-Durchschnitt stehen, und ein Bärenmarkt, wenn drei große Indizes unter ihrem jeweiligen fallenden 200-Tage-Durchschnitt stehen.
+- Eine der ersten Regeln der technischen Analyse lautet, im Einklang mit dem Primärtrend zu handeln. Ihn zu ignorieren oder ihm zu trotzen ist eine Torheit.
+- Granville in Granville's New Strategy of Daily Stock Market Timing for Maximum Profit: Die Dow-Theorie setzt den Primärtrend zuerst, den Zwischentrend danach und den Tagestrend zuletzt. Der Primärtrend durchzieht alle drei Phasen eines Bullenmarkts, ist die Tide zu Vermögen oder Desaster, und wer nicht mit ihr schwimmt, ertrinkt.
+- Klassisch wird ein primärer Bullenmarkt signalisiert, wenn der Dow Jones Industrial Average im Zickzack aufwärts einen gleichen Aufwärtszickzack der Dow Transportation bestätigt oder umgekehrt, bis beide gemeinsam abwärts zicken. Die Zickzacks sollen Wellen von drei Wochen bis drei Monaten sein.
+- Nach Ned Davis und den von Harvey Krow geänderten Regeln ist ein Bullenmarkt in Kraft, wenn mindestens zwei der drei Dow-Durchschnitte, Industrie, Transport und Versorger, über der steigenden 200-Tage-Linie liegen, und umgekehrt ein Bärenmarkt; alles dazwischen ist ein Trading-Range-Signal. Dieselben Regeln gelten für NASDAQ, S&P 500 und Dow Industrials.
+- Die Bullenbestätigung im Primary Trend Projector verlangt das gemeinsame Aufwärtszickzack von S&P 500 und NASDAQ plus mindestens zwei von drei Standarddurchschnitten über der steigenden 200-Tage-Linie. Die Bärenbestätigung verlangt das gemeinsame Abwärtszickzack plus mindestens zwei von drei unter der fallenden 200-Tage-Linie.
+- Ein Trading-Range-Markt zeigt gemischte Lagen über und unter den gleitenden Durchschnitten und Indizes, die seitwärts oder gegen den vorigen Primärtrend laufen.
+- Drei Handelsregeln: im Bullenmarkt Käufe an mittleren bis tiefen Stellen, im Bärenmarkt Verkäufe an Zwischenhochs, in einer langen Trading Range, auch Dow Theory Line, long und short an den Wendepunkten. Gegen den Trend nur bei sehr starken Zwischen- und starken Nebenzyklussignalen; die Korrektur kann ein Drittel bis zwei Drittel der vorigen unkorrigierten Primärbewegung zurückholen. Drittens mindestens drei künftige Szenarien, mit vorab festgehaltenen Ereignissen, die jedes herbeiführen müssten.
 
 ## Risiken und Grenzen
 

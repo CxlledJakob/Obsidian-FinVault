@@ -160,6 +160,39 @@ aktualisiert: 2026-12-15
 - Verkauft wird, wenn der ganze Körper der Aktien stark ist. Wer auf den Anstiegen, Rallys und Booms nicht herauskommt, hat später kein Geld für die Einbrüche, Paniken und Depressionen.
 - Ist der Markt als auslaufend beurteilt, wird nicht eilig wieder in eine Aktie gestiegen, aus der gerade ein erheblicher Gewinn mitgenommen wurde. Die letzten Punkte und den letzten Achtel überlässt man anderen. Die Chance ist, sie bei richtigem Verhalten tiefer zurückzukaufen, auch wenn das sechs Monate oder ein Jahr dauert.
 - Am Tag vor der Dividende gibt es gelegentlich Ausbeulungen, weil viele nur der Dividende wegen kaufen. Dieser Gewinn geht in den folgenden Sitzungen ebenso leicht wieder verloren.
+- Im Life-Cycle-Modell ist die Distribution der obere rechte Quadrant; dort wird der Ausbruch nach oben mit hohem Volumen nicht gekauft.
+- Distribution ist die mit III bezeichnete Phase der S-Kurve, nach dem Markup und vor dem Markdown.
+- Klimaktisches Volumen nach einem langen Anstieg, besonders wenn der schwere Umsatz keinen weiteren Preisfortschritt bringt, zeigt, dass das Ende des Anstiegs naht und die Distribution beginnt.
+- Der Specialist verteilte sein Inventar, wenn die Nachrichten gut waren und andere Anleger optimistisch waren; bei negativem Inventar, also netto short, war er auf den Markdown vorbereitet.
+- Nachrichten sind an den Preisspitzen positiv und bullisch und an den Böden negativ und bärisch.
+- Die Innovatoren erklären auch die ersten Distributionsniveaus und beeinflussen die späteren Adoptoren.
+- Zieht der Composite Man die Gefolgschaft an, kann er verteilen und die Preise heruntermarkieren.
+- Die idealisierte Zyklus-Skizze markiert eine Distributionszone entlang des primären Wachstumstrends, gegenüber der Akkumulationszone.
+- Horizontale Formationen auf dem Figure Chart messen auch das bärische Potenzial, das in der Trading Range aufgebaut wird; der anschließende Trend ist die Wirkung, im Verhältnis eins zu eins.
+- Bei Engelhard wurde der Aufwärtstrend zuerst um 57 Dollar angehalten und bei 62 Dollar entschieden gestoppt; von dort wird die horizontale Widerstandslinie gezogen, die Unterstützung liegt bei 49 Dollar.
+- Der Versuch, den Aufwärtstrend von 49 auf 64 Dollar wiederherzustellen, endet im scharfen Bruch auf ausweitendem relativem Volumen bis 52 Dollar, einer Sign of Weakness, in der das Angebot die Kontrolle hat.
+- Die folgende Rally bei abnehmendem Preis und schrumpfendem Volumen ist der Test; an dessen Ende, dem Last Point of Support, kann verkauft oder leerverkauft werden, und von diesem Punkt wird der Figure-Chart-Count genommen.
+- Das Abwärtspotenzial der Distributions-Handelsspanne ist die Wirkung der Ursache, die entlang des Niveaus 59 Dollar auf dem Figure-Chart gemessen wird.
+- Die markierten Punkte A, B, C, D und E auf dem Weg nach unten sind Stop-Look-and-Listen-Niveaus für mögliches Stoppen der Abwärtsbewegung, wenn Engelhard diese Ziele erreicht.
+- Die Kraft der Distribution innerhalb der Trading Range arbeitet sich im folgenden Trend aus der Range heraus aus.
+- Die Schemata 2 und 3 zeigen zwei von vielen Varianten einer Distributions-Range; vieles ist die Umkehrung der Akkumulation, nur die Rollen von Angebot und Nachfrage sind vertauscht.
+- Distribution wird im Allgemeinen in kürzerer Zeit vollzogen als Akkumulation.
+- Die Kraft des Springens über den Widerstand wird durch die Kraft des Fallens durch die Unterstützung ersetzt.
+- Die neun Verkaufstests definieren den Beginn eines Bärentrends aus einer Topformation nach einem bedeutenden Anstieg und damit die Linie des geringsten Widerstands nach unten.
+- Bei einer Redistribution innerhalb eines größeren laufenden Abwärtsmoves stoppt Phase A den Rückgang mit oder ohne klimaktische Aktion; in den Phasen B bis E gelten dieselben Prinzipien wie an einem Distributions-Top.
+- Nach dem Markup verteilt der Composite Man seine Linie an der Spitze und liquidiert den Bestand in der Markdown-Phase weiter.
+- Wenn die Nachzügler in der spekulativen Endphase eintreten, wechselt er per Saldo vom Kaufen zum Verkaufen. Distributionelle Verkäufe legen sich über einzelne Titel und den Markt als Ganzes, und der Markt dreht die Richtung.
+- Den Großteil des Verkaufs erledigt er auf dem Weg nach unten, nicht nur an die Nachzügler, die ihm die Long-Linie begierig abnehmen. Diese Nachzügler bemessen das Schnäppchen danach, wie viele Punkte der Kurs vom jüngsten Hoch gefallen ist.
+- In diesem Abschnitt sind Nachrichten und Klatsch so bullisch, dass das wahre Bild bärisch ist.
+- Fallende Hochs innerhalb einer horizontalen Trading Range sind zwingende Evidenz, dass seine Distribution Erfolg hat.
+- Short-Auslöser sind der Upthrust nahe der Oberkante einer Distributions-Range, am unteren Rand der Breakdown und sein Test, und das Bestehen der neun Verkaufstests.
+- Zeigen die Zeichen die Reifestufe, erschöpfen seine Manipulationen die Reste der Nachfrage, und die nächste Kampagne wird vorbereitet.
+- Die seitwärts bis abwärts laufende Phase von Dezember 2004 bis August 2005 war wahrscheinlich Akkumulation und nicht Distribution.
+- Die S-Kurve des Life Cycle Model fundiert neben der Akkumulation auch die Wyckoff-Phasen Distribution und Markdown.
+- Wyckoff-Distributionsmuster im Paar US-Dollar/Schweizer Franken bestätigten die Schlüsse über die anderen Währungspaare.
+- Ein Einstieg im Distributionsschema ist die Rally zurück zum Ice nach dem Bruch unter das Preisunterstützungsniveau einer Distributions-Trading-Range.
+- Hat der kanadische Dollar ein Top gebildet und läuft abwärts, verkauft der Composite Man an das Publikum, das glaubt, Schnäppchen zu kaufen, und diese Kampagne kann bis zum Kursziel 135 weiterlaufen.
+- Trading Ranges sind an Böden und Tops bedeutsam, weil dort das professionelle Interesse einsteigt.
 
 ## Funktionsweise
 
@@ -188,6 +221,18 @@ aktualisiert: 2026-12-15
 - Die Hochs der Rallys liegen tiefer, bei 61 7/8, 61 1/4 und 60; das Volumen nimmt abwärts zu, und leichtes Volumen auf der Ausbuchtung nach 60 bringt die Aktie in den toten Punkt in der Mitte von 58 bis 61.
 - Auf der Bärenseite steht die Aktie auf dem Sprungbrett nach einer Verteilung, gewöhnlich an der Spitze eines Anstiegs, aber auch in einer Trading Range nach einem Rückgang, in der weitere Verteilung einen neuen Abwärtssturz vorbereitet.
 - Wyckoff setzt den Beginn dieser Sprungbrett-Bewegung in die oberen Niveaus der Verteilungsspanne, nicht erst an den Bruch einer alten Linie.
+- Phase A: die Nachfrage war dominant; die erste deutliche Erschöpfung liegt bei Preliminary Supply und Buying Climax, oft in weiter Spanne und auf klimaktischem Volumen, gefolgt von Automatic Reaction und Secondary Test auf gewöhnlich vermindertem Volumen.
+- Phase A kann ohne klimaktische Aktion enden; dann belegen nur abnehmende Spanne und abnehmendes Volumen die Erschöpfung der Nachfrage.
+- Phase B baut die Ursache; die Hinweise können bereits zeigen, dass das Gleichgewicht zum Angebot statt zur Nachfrage wandert.
+- Phase C zeigt sich nach dem Patt durch die Sign of Weakness, gewöhnlich mit deutlich erhöhter Spanne und erhöhtem Volumen nach unten; sie kann durch das Eis fallen oder nicht, und die folgende Rally zum Last Point of Supply hat gewöhnlich weniger Spanne oder Volumen.
+- Punkt 11 ist die letzte Gelegenheit, verbliebene Longs zu schließen, und die erste einladende Gelegenheit zum Short; besser noch ist die Rally, die diesen Punkt testet.
+- Schematic 3 kann Phase C als Upthrust after Distribution zeigen, einen Bruch über die Hochs der Range, der weitere Distribution zu hohen Preisen an neue Käufer erlaubt.
+- Phase D macht das Angebot dominant, entweder durch den Bruch durch das Eis oder durch eine weitere Sign of Weakness nach einem Upthrust; die Rally nach dem Bruch stoppt an der Eisoberfläche, die jetzt Widerstand ist.
+- Die besten Short-Gelegenheiten in Phase D liegen an den Punkten 13, 15 und 17, den letzten Angebotspunkten vor dem Markdown, und aufgestockt wird nur bei Gewinn der Anfangsposition.
+- Phase E ist der Markdown: das Instrument verlässt die Range, das Angebot hat die Kontrolle, Rallyes sind gewöhnlich schwach, Longs sind geschlossen, und aggressive Trader tragen Shorts.
+- Reift der Anstieg, dreht der Composite Operator um und schließt die Kampagne, indem er sein Lager an ein gieriges und uninformiertes Publikum verkauft, das aufgeregt und hoffnungsvoll auf weitere Kurssteigerungen geworden ist.
+- An Punkt 3 kann er Longs abgeben, weil der kleine Nettoanstieg über das vorige Hoch bei niedrigerem Gesamtvolumen die Erschöpfung der bullischen Gefolgschaft anzeigt; von Punkt 3 zurück zum vorigen Hoch um 48 Dollar bildet sich eine Ursache für den Rückgang.
+- Sobald die Aktie bei noch vergleichsweise hohem Volumen auf etwa 48 Dollar zurückfiel, ließ sich die Leerverkaufsposition einnehmen, mit dem Stop knapp über 50 Dollar.
 
 ## Voraussetzungen
 
@@ -217,6 +262,8 @@ aktualisiert: 2026-12-15
 - Der Rutsch von 311 auf 273 zeigt die Erschöpfung der Kaufkraft nach der schweren Verteilung im August und September; die Erholung danach ist sekundäre Verteilung und vollendet die Bullenkampagne.
 - Die alte Distributionszone liegt bei 16 1/2 bis 18; dort muss die Aktie Angebote der Käufer aufnehmen, die zum Einstand herauswollen.
 - Die anfängliche Distribution im Ein-Punkt-Chart quer durch die Linie 25 impliziert einen möglichen Fall von zehn Punkten von 26 und wird durch sekundäre Distribution quer durch das spätere Marztop an der Linie 24 bestätigt.
+- Die Charts von Engelhard Minerals & Chemicals sind eine Fallstudie von Distribution und Rückgang: der Aufwärtstrend wurde zuerst um 57 Dollar angehalten und bei 62 Dollar nachdrücklich gestoppt, dort liegt die horizontale Widerstandslinie, und die Unterstützung wird bei 49 Dollar gezogen.
+- Bei AP Land 1999 bis 2000 waren alle neun Verkaufstests bestanden; das Ziel aus der vorigen Akkumulation wurde um die Hochs des Jahres 2000 erreicht, und zwischen 2,0 und 1,2 bildete sich über fast vier Quartale eine Krone mit absteigenden Preisspitzen.
 
 ## Unterschiedliche Quellenpositionen
 

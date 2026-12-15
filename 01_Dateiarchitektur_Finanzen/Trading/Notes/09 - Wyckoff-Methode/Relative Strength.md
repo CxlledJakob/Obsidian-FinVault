@@ -83,6 +83,10 @@ aktualisiert: 2026-12-15
 - Einzelne Titel und Gruppen werden danach beurteilt, wie sie auf die Kauf- und Verkaufsimpulse der Profis antworten.
 - Der Markt geht selten für längere Zeit gegen den Trend der Führer, weil große Interessen diese Titel benutzen, um den Markt zu beeinflussen, und wichtige Bewegungen praktisch nicht starten, ohne die Führer sofort zu erfassen.
 - Safeway blieb nach fast acht Monaten vermeintlicher Akkumulation zwischen 37 und 42 ohne Antwort auf die Stärke des übrigen Marktes; zusammen mit den plötzlichen Volumenschüben auf Rallys war das die Warnung, in diesem Titel nicht long zu gehen.
+- Kauf-Test 7 verlangt, dass die Aktie stärker ist als der Markt, also auf Rallyes reaktionsfreudiger und auf Reaktionen widerstandsfähiger als der Marktindex, bestimmt am vertikalen Chart.
+- Der neue Reakkumulationstest verlangt günstige relative Stärke, gleich stark oder stärker als der Markt.
+- Höhere Tiefs der Aktie bei gleichzeitig tieferen Tiefs des Marktindex bestehen diesen Test.
+- Beginnt der Marktindex zu schwächeln und vom höheren Preis der Aktie zu divergieren, wird der Ausstieg aus der Long-Position zusätzlich attraktiv.
 
 ## Funktionsweise
 
@@ -132,6 +136,9 @@ aktualisiert: 2026-12-15
 - Eine weitere schnelle Rally auf zunehmendem, aber noch vergleichsweise leichtem Volumen machte den Titel klarer stärker als den Markt, der noch neue Tiefs markierte.
 - Die Rally vom Tief 17 7/8 wurde von der anhaltenden Schwäche des Gesamtmarkts und vom Berühren der Angebotslinie A-B gestoppt. Auf der folgenden Reaktion bei schwindendem Volumen war der Titel wieder deutlich stärker als der Markt.
 - Am 9. Juli antwortete der Titel prompt auf eine Aufwärtsdrehung des Marktes.
+- Die San Francisco Company zeigte gute relative Stärke gegen den allgemeinen Marktindex und war damit als Kandidat mit besseren Aufwärtsaussichten bevorzugt; Kauf-Test 7 war bestanden.
+- Ihre höheren Tiefs von Punkt 23 über 28 nach 31 kontrastierten mit einer Serie tieferer Tiefs im Gesamtmarktindex.
+- Um 49 Dollar hatte der Index begonnen zu schwächeln und vom höheren Preis der Aktie zu divergieren.
 
 ## Unterschiedliche Quellenpositionen
 

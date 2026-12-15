@@ -19,6 +19,8 @@ aktualisiert: 2026-12-15
 ## Kurzdefinition
 
 - Der Nachfragetest am Ende der Distribution prüft, ob der Kaufdruck in den zuletzt stark gekauften Preisen absorbiert ist, bevor der Markt schnell fällt.
+- Der Last Point of Support ist der Endpunkt des Rücksetzers auf den Ausbruchspunkt; von ihm wird die Ursache auf dem Figure Chart gemessen und die Long-Position eröffnet.
+- Der Last Point of Support ist der Endpunkt einer Reaktion oder eines Pullbacks, an dem Unterstützung angetroffen wurde.
 
 ## Kernaussagen
 
@@ -33,6 +35,25 @@ aktualisiert: 2026-12-15
 - Am 27. Juni wird ein weiterer Abwärtsstoß mit klimaktischem Volumen um die früheren Tiefs sofort gestoppt.
 - Die Unterstützung um 12 und die Stride-Linie D-F durch die Tiefs vom 26. Juli und 6. August berechtigen zu einer Rally auf 12 1/2 oder besser; bleibt sie aus, wo sie logisch zu erwarten wäre, ist das akute Schwäche.
 - Nach dem Shake-out liegt der Stop etwa bei 7 3/8, ungefähr einen halben Punkt unter dem Extrempunkt.
+- Der Last Point of Support ist der Endpunkt des Rücklaufs zum Ausbruchspunkt und der Ausgangspunkt, die Ursache auf dem Figure-Chart zu messen und long zu gehen; im Merrill-Lynch-Beispiel liegt er bei 72 Dollar nach dem Ausbruch bei 77 Dollar.
+- Nach einem Sign of Strength auf dem vertikalen Chart wird der letzte Punkt gesucht, an dem auf einer Reaktion Unterstützung angetroffen wurde, und dieser Punkt wird auf dem Figure-Chart von rechts nach links gezählt, zuerst der konservativste Count.
+- Bei längerfristigen Counts liegt der Last Point of Support oft auf dem ursprünglichen Climax-Niveau, und dieses Niveau wird zuerst geprüft, weil ein Count von dort gewöhnlich gültiger ist.
+- Preliminary Support und der Last Point of Support liegen oft auf demselben Preisniveau.
+- Ein Spring Nummer drei oder der Secondary Test eines Spring Nummer zwei bildet oft Sign of Strength und Last Point of Support in derselben Aktion, am selben Punkt und zur selben Zeit.
+- Gewöhnlich folgt auf einen Spring ein wichtigeres Sign of Strength, und die Reaktion nach diesem Sign of Strength ist ebenfalls ein gültiger Last Point of Support.
+- Der Rücksetzer nach dem Sprung nach oben oder nach einem gültigen Ausbruch, der auf ein wichtigeres Sign of Strength folgt, erzeugt den breitesten und höchsten Count und ist damit die am wenigsten konservative Messung.
+- Bei Engelhard ist das Ende der Rally auf abnehmendem Preis und schrumpfendem Volumen der Last Point of Support, an dem verkauft oder leerverkauft und der Figure-Chart-Count genommen werden kann.
+- Das Backing up to a Last Point of Support ist ein Pullback zu Unterstützung, die zuvor Widerstand war, auf verminderter Spanne und vermindertem Volumen nach einem Sign of Strength.
+- Das ist eine gute Stelle, Longs zu eröffnen oder Gewinn bringende Longs aufzustocken.
+- Eine Serie von Signs of Strength und Last Points of Support ist guter Beleg, dass ein Boden liegt und der Markup begonnen hat.
+- In Phase D laufen diese Reaktionen auf kleineren Spannen und vermindertem Volumen, während die Vorstöße auf weiterer Spanne und steigendem Volumen laufen.
+- Fehlt dieses Muster, wird nicht aufgestockt, und die Anfangsposition wird eher geschlossen, bis schlüssigere Belege für den Markup vorliegen.
+- Punkt 11 ist der Rücksetzer zur Unterstützung nach dem Sprung über den Widerstand, Punkt 13 ein wichtigerer Last Point of Support.
+- An den Punkten 7, 8, 11 und 13 können Longs eröffnet und die Point-and-Figure-Counts von dort für die Projektionen benutzt werden.
+- Aus Symmetrie soll der Last Point of Support oder of Supply auf demselben Preisniveau erscheinen wie die Preliminary Support im Chart; das spiegelt die zyklische Natur der Märkte, wie sie das Life Cycle Model zeigt.
+- Im Akkumulationsschema ist der LPS nach dem Ausbruch nach oben am Ende der Trading Range einer der idealen Einstiege, neben Secondary Test und Backup to the Edge of the Creek.
+- Man kann den Last Point of Support shorten und danach gegen die Rallys bis zur abwärts geneigten Widerstandslinie verkaufen.
+- Kauf und Verkauf sollen dabei in Linie mit dem Primärtrend des Marktes liegen.
 
 ## Funktionsweise
 
@@ -54,6 +75,10 @@ aktualisiert: 2026-12-15
 
 ## Beispiele
 
+- Im Merrill-Lynch-Chart ist der Ausbruch über die jüngste Trading Range bei 77 Dollar um den 15. August die Action, und der Rücksetzer endet bei 72 Dollar; diese 72 Dollar sind der Last Point of Support.
+- Die Zählung entlang der 72-Dollar-Linie auf dem Ein-Punkt-Umkehrchart ergab 27 Punkte Aufwärtspotenzial und ein Ziel von 92 bis 99 Dollar.
+- Die Aufwärtsbewegung nach diesem LPS bestätigt, dass der Trader in Erwartung dieses Kursziels sitzen bleibt.
+- Die Trading Range zwischen 65 und 72 Dollar nach dem Anstieg von 54 auf 81 Dollar ist eine Reakkumulationszone, weil Ausbruch und Test die Wiederaufnahme des Aufwärtstrends bewiesen.
 
 ## Unterschiedliche Quellenpositionen
 

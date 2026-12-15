@@ -189,6 +189,13 @@ aktualisiert: 2026-12-15
 - In der Panik vom Oktober und November 1929 löschte der Rückgang in zwei Monaten den Gewinn der vorangegangenen vierzehn Monate aus. Ein Leerverkauf zur richtigen Zeit nutzte eine schlechte technische Lage und ein überladenes Publikum.
 - Hätten im Juli, August und September 1929 mehr Händler auf den oberen Niveaus die Short-Seite genommen, wäre der Markt nicht so zügellos hinaufgesetzt worden. Diese Shorts wären auf dem Weg nach unten Kaufkraft gewesen und bis zu einem Grad ein Schutz gegen die weiten Brüche zwischen den Kursen.
 - Es zählt nicht, was man verdient, sondern was man behält.
+- Cammack war kein chronischer Bär, fühlte aber die größere Anziehung der Bärenseite, weil er die zwei menschlichen Faktoren Hoffnung und Angst für sich nutzen konnte; seine größten Gewinne lagen gleichwohl auf der Bullenseite.
+- Granville nennt den Primärtrend die Tide zu Vermögen oder Desaster: Wer nicht mit ihr schwimmt, ertrinkt. Die Dow-Theorie setzt ihn zuerst, den Zwischentrend danach und den Tag-für-Tag-Trend zuletzt.
+- Bärische Stimmung an einem Zyklus-Tief, wie die bärischen Marktbriefe Ende 2002 zusammen mit Nachrichten über Irak und eine fallende Wirtschaft, kann mit Preis, Volumen und Zeit ein bullisches Quartett bilden, wenn der Vierjahreszyklus auf ein Tief zuläuft.
+- Das Spiel des Marktes läuft über einen Bullen-Bären-Zyklus. Figur 9.4 zeigt die Interaktion von Composite Man und Publikum für beide Seiten.
+- Den Großteil seines Verkaufs erledigt der Composite Man auf dem Weg nach unten, in der Markdown-Phase. Die nun bullischen Nachzügler bemessen Schnäppchen danach, wie viele Punkte der Kurs vom jüngsten Hoch gefallen ist.
+- In diesem Abschnitt sind Oberflächennachrichten und Klatsch so bullisch, dass das Bild, wie der Composite Man es sieht, bärisch ist. Davon darf man sich nicht ablenken lassen.
+- Ein abwärts bis seitwärts laufender Kurs von Dezember 2004 bis August 2005 war wahrscheinlich Akkumulation und nicht Distribution. Schweres Volumen Ende Juli und Anfang August 2005 zeigte bärischen Aufwand, der Rückgang setzte sich aber nicht fort.
 
 ## Funktionsweise
 
@@ -213,6 +220,15 @@ aktualisiert: 2026-12-15
 - Der NH-NL kann in Bärenmärkten monatelang unter seiner Mittellinie bleiben.
 - Bleibt der NH-NL mehrere Monate positiv und fällt dann unter die Mittellinie, beginnt wahrscheinlich eine bärische Bewegung. Short-Gelegenheiten sind mit Oszillatoren präzise zu timen.
 - Der wöchentliche NH-NL steigt während Bärenmarkt-Rallys nie auf plus 2.500. Liegt er darüber, weiß man, dass man nicht in einer Bärenrally ist.
+- Abbildung 1.6 des Primary Trend Projector setzt einen Bärenmarkt, wenn drei große Marktindizes unter ihrem jeweiligen fallenden 200-Tage-Durchschnitt liegen.
+- Die drei Phasen eines Bärenmarkts in der Dow-Theorie helfen, dem Primärtrend zu folgen und daran festzuhalten.
+- Ein Bärenmarkt ist bestätigt durch ein Dow-Theorie-Verkaufssignal: S&P 500 und NASDAQ zicken gemeinsam abwärts, plus mindestens zwei von drei Durchschnitten, zum Beispiel die Industrials, unter ihrer jeweiligen fallenden 200-Tage-Linie.
+- Nach der von Harvey Krow geänderten Regel liegt ein Bärenmarkt vor, wenn mindestens zwei der drei Dow-Durchschnitte, Industrie, Transport und Versorger, unter ihren fallenden 200-Tage-Linien liegen; alles dazwischen ist ein Trading-Range-Signal.
+- Nach der klassischen Dow-Theorie bleibt der Bullenmarkt, bis Industrie und Transporte gemeinsam im Zickzack abwärts eine bärische Umkehr belegen. Die Zickzacks sollen drei Wochen bis drei Monate dauern.
+- In einem primären Bärenmarkt heißt Handel im Einklang, an Zwischenhochs zu verkaufen.
+- Gegen den Primärtrend nur bei sehr starken Zwischen- und starken Nebenzyklus-Anzeichen einer unmittelbar bevorstehenden Korrektur; diese Stöße können ein Drittel bis zwei Drittel einer vorangegangenen unkorrigierten Primärbewegung zurückholen.
+- Ist der allgemeine Trend abwärts, lautet die Regel, Verkäufer zu sein und die Short-Position zu halten.
+- Rallys gegen einen fallenden Primärtrend sollen sich zugunsten des Primärtrends zurückbilden; der Primärtrend ist die Linie des geringsten Widerstands.
 
 ## Risiken und Grenzen
 

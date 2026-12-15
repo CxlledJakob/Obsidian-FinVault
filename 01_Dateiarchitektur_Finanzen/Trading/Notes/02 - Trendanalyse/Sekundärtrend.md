@@ -81,6 +81,12 @@ aktualisiert: 2026-12-15
 - Dieselbe Lesart zeigte den Wechsel des mittleren Trends auch im Voraus, als eine Basis für einen substantiellen Anstieg entstand.
 - Der 1-Punkt- und der 3-Punkt-Chart der fünf Führer sind für die Wendepunkte der mittleren Schwingungen besonders wertvoll. Der anschließende mittlere Abwärtstrend lief bis 321.
 - Der 19. September markiert mit dem an einem tieferen Top scheiternden Upthrust den Höhepunkt des Anstiegs und den Beginn einer substantiellen Reaktion.
+- Granville: Die Dow-Theorie setzt den Primärtrend zuerst, den Intermediate Trend danach und den Tagestrend zuletzt. Der Zwischentrend übertraf den Tagestrend an Bedeutung, der Primärtrend behielt die Oberhand.
+- Die Zickzackbewegungen der klassischen Dow-Theorie sollen von mittlerer Proportion sein, Auf- und Abwärtswellen von drei Wochen bis drei Monaten. Sie genau zu beurteilen ist eine der schwierigeren Aufgaben des Dow-Theoretikers.
+- Typische intermediäre Marktzyklen dauern 17 Monate plus oder minus 3 Monate und bestehen ideal aus sechs subintermediären Zwölf-Wochen-Zyklen.
+- Der typische subintermediäre Zyklus dauert 12 Wochen plus oder minus 3 Wochen. Derselbe Abschnitt sagt, der intermediäre Zyklus setze sich aus vier extrem volatilen Drei-Wochen-Zyklen zusammen.
+- Drei Aufwärtsbeine in ein Zeitfenster, in dem ein intermediäres Top erwartet wurde, bestätigen die ursprüngliche statische Prognose; die unterteilten Elliott-Wellen lokalisieren den Wendepunkt innerhalb dieses Fensters.
+- Ist der übergeordnete Trend aufwärts, kommen die Zyklusgipfel spät; ist er abwärts, kommen sie früh.
 
 ## Funktionsweise
 
@@ -94,6 +100,9 @@ aktualisiert: 2026-12-15
 
 - Das Triple Screen nennt den Lieblingszeitrahmen den Zwischenzeitrahmen. Für Trades über mehrere Tage oder Wochen sind das die Tagescharts.
 - Die zweite Leinwand sucht auf dem Tageschart die Welle gegen die wöchentliche Gezeit. Tägliche Rückgänge im Wochenaufwärtstrend sind Käufe, tägliche Rallys im Wochenabwärtstrend sind Shorts.
+- Im Bullenmarkt konzentriert sich der Einkauf auf mittlere bis tiefe Stellen, im Bärenmarkt der Verkauf auf Zwischenhochs.
+- Gegen den Primärtrend nur, wenn sehr starke Intermediate- und starke Minor-Cycle-Anzeichen eine Korrektur unmittelbar machen; diese schnellen Stöße können ein Drittel bis zwei Drittel einer vorigen unkorrigierten Primärbewegung zurückholen.
+- Ein gemächlicherer Bullenverlauf kann einen bescheidenen Anstiegswinkel mit häufigen und vielleicht relativ tieferen Korrekturen zeigen.
 
 ## Regeln und Kriterien
 

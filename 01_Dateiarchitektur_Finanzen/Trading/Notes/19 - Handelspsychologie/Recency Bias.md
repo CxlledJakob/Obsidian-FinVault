@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-15
 ---
 
 # Recency Bias
@@ -142,6 +142,9 @@ aktualisiert: 2026-12-13
 - Das ist insofern berechtigt, als leichtere Erinnerung mit der vergangenen Häufigkeit zusammenhängt und Ereignisse, die früher häufiger waren, allgemein auch künftig wahrscheinlicher sind.
 - Recency und Lebhaftigkeit erhöhen die kognitive Verfügbarkeit, ohne etwas mit der historischen Häufigkeit zu tun zu haben, und sind deshalb für die Wahrscheinlichkeitsschätzung irrelevant.
 - Die Verfügbarkeitsheuristik führt nie zu einer Unterschätzung; der Fehler ist immer eine Überschätzung der Wahrscheinlichkeit.
+- Wer Denken und Gefühl auf die heutigen Nachrichten stützt, ist aus dem Tritt, weil erfahrene Teilnehmer ständig Künftiges vorwegnehmen und die ersten groben Bilder der Zukunft schnell in die aktuellen Kurse übersetzt werden.
+- Es stellt sich ein Lern- oder Anpassungsprozess ein, der die Fortsetzung des laufenden Trends nach oben oder unten erwarten lässt. Dieselbe Konditionierung zeigt sich über den Zyklus: nach monatelangem Anstieg kühn, am Beginn des Anstiegs vorsichtig.
+- In der Guyon-Studie änderte sich die Handelsmethode mit dem Fortschreiten des Bullenmarkts von Stufe zu Stufe unbeabsichtigt: Der als vernünftig geltende Gewinn wurde angehoben, und das Vertrauen wuchs mit dem schon erreichten Niveau.
 
 ## Voraussetzungen
 

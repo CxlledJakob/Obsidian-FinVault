@@ -282,6 +282,20 @@ aktualisiert: 2026-12-15
 - Josh Kaufman schreibt in The First 20 Hours, dass Weltklasse Jahre dauert, eine grundlegende Kompetenz in den meisten Feldern aber viel schneller geht. Die frühen Übungsstunden sind die frustrierendsten. Nötig sind die Materialien der Experten, ein Aktionsplan und die Verpflichtung, ohne Ablenkung zu üben. 20 Stunden gezielte Übung bringen in vielen Feldern von nahe null zu einer brauchbaren Ausführung.
 - Selbst beim Fliegen schaffen 20 Stunden die Bodenschule und die ersten Stunden mit einem Lehrer, und 50 Flugstunden sollen die Privatpilotenlizenz bringen. Die Stundenzahl für grundlegende Trading-Fertigkeiten liegt noch höher, aber viel näher am Fliegen als an 10.000 Stunden.
 - Die intellektuellen Anforderungen des Tradings sind nicht hoch, weil nur Open, High, Low, Close und Volumen zählen. Die Hauptschwierigkeit sind die Emotionen.
+- Der Profi kümmert sich nach Lefèvre darum, das Richtige zu tun, statt Geld zu machen; der Gewinn stellt sich ein, wenn das andere beachtet wird.
+- Der Trader spielt wie der Profi-Billardspieler auf Position und blickt weit voraus statt nur auf den Stoß vor ihm.
+- Pat Herne sah in der Aktienspekulation ein Glücksspiel und hatte eine vergleichsweise solide Wettmethode, hielt sich aber nicht an sein eigenes erprobtes System; das sei das Problem der meisten.
+- Ein System passt, wenn es zur Bauart und zum Lauf des eigenen Geistes passt und das gesetzte Geld die geringste der Sorgen ist.
+- Erfolgreiche Trader analysieren den Markt auf verschiedene Arten. Die Art der Analyse ist nicht entscheidend, solange sie das eingegangene Risiko klein hält. Dieselbe Methode an andere weiterzugeben überträgt den Erfolg oft nicht, also ist die Methode als solche kein kritischer Teil des Erfolgs.
+- Was Top-Trader gemeinsam tun, ist eine Idee mit geringem Risiko zu entwickeln. Ein schriftlicher Spielplan dafür ist eine kritische Vorbereitung.
+- Mentaler Zustand und Vorbereitung entscheiden darüber, ob man im Schnitt gewinnt, noch bevor die Position eröffnet wird.
+- Das Risiko zu planen ist längst nicht so wichtig wie die Ausführung, mit der das Risiko tatsächlich kontrolliert wird.
+- Disziplin ist nötig, damit Trading profitabel wird, und sie ist nötig, um der eigene Chef zu sein und sich auf nur einen Kunden zu verpflichten.
+- Immer diszipliniert bleiben heißt, die Trades mit den Ten Tasks of Top Trading durchzuziehen.
+- Die Ten Tasks sind ein Modell der Trader-Psychologie und mentalen Disziplin mit Wurzeln in Behavioral Finance, das Van K. Tharp und der Autor gemeinsam entwickelt haben; Ed Seykota nannte es einen bedeutenden Beitrag zur Kunst und Wissenschaft des Tradings.
+- Das Modell wählt für Setup, Trigger und Follow-through die passende mentale Haltung, die passenden Überzeugungen und Emotionen, und das Durchziehen beginnt im Herzen und im Kopf, lange bevor der Trade steht.
+- Erfolg im systematischen wie im diskretionären Handel braucht ein Modell der Trader-Psychologie zur Kontrolle des mentalen Zustands; Disziplin ist der Schlüssel.
+- Die Wyckoff-Methode verlangt Urteil; Erfahrung in verschiedenen Fällen, geführt von genauen und intelligenten Prinzipien, ist vor der Meisterschaft nötig.
 
 ## Funktionsweise
 
@@ -294,6 +308,16 @@ aktualisiert: 2026-12-15
 - Regeln zu Gewohnheit zu machen läuft in vier Schritten: die wichtigsten Regeln ausdrücklich listen, sie vor dem Handel mental proben, in der Mittagspause als Checkliste prüfen und am Tagesende als Zeugnis von A bis F benoten.
 - Wer sich beim Abweichen von den Regeln ertappt, unterbindet, dass Frustration in immer größere Verstöße eskaliert. Durch Wiederholung zementierte Regeln verhindern, dass Frustration den Handel überhaupt trifft.
 - Das Journal beginnt bei den einzelnen Trades, in denen die Haltung aus der richtigen Ausführung oder dem Management führte, also die Regeln nicht befolgt wurden, und nicht bei Ideen, die trotz befolgter Regeln falsch waren.
+- Chartlesen im R-Mode hat drei Stufen. Zuerst werden die Chartdaten vorbereitet, ideal in drei Dimensionen wie bei TEC MAN. Dann wird visuell im R-Mode gelesen. Zuletzt wird zur analytischen Werkzeugkiste zurückgewechselt, um R-Mode und L-Mode zu verbinden.
+- Zwischen R-Mode und L-Mode wird mehrmals hin- und hergewechselt. Der Ausstieg aus der Folge ist das Aha von Edwards. Es kann beim ersten Blick kommen oder Stunden, Tage oder Wochen später, als Wort wie Es ist ein Top, als Bild eines klaren Aufwärtstrends oder als Mischung aus Hören, Sehen und Fühlen.
+- Über Nacht zu inkubieren liefert gute Ergebnisse. Häufiger wird ein R-Mode-Einfall sofort mit einer L-Mode-Technik geprüft. Prudens bevorzugte L-Mode-Prüfung ist das Elliott-Wave-Prinzip, weil es auf der Proportion 3:5 ruht, die das Auge als stimmig empfindet.
+- Regeln werden nicht aus dem Moment geändert. Der Tag der periodischen Überprüfung, weg vom Markt und einen ganzen Tag lang, ist der Zeitpunkt für Regeländerungen. Zuerst die geschriebenen Nachbesprechungen, dann der Geschäftsplan Schritt für Schritt, dann das Tagebuch.
+- Behavioral Finance hilft, die Vielzahl der Indikatoren auf eine handhabbare Zahl zu begrenzen, mehr Information aus jedem Indikator und aus ihren Beziehungen zu ziehen und die entscheidenden Kombinationen zu erkennen.
+- Sie liefert eine wissenschaftliche Logik, wie und warum Märkte funktionieren, und damit den Leitfaden für Auswahl, Integration und Deutung der Indikatoren.
+- Systeme, die im Backtest gut aussehen, können in Echtzeit mit echtem Geld explodieren; Behavioral Finance gründet dauerhaftere Systeme auf bewährte Muster menschlichen Verhaltens.
+- Eine wissenschaftliche Begründung des Trades gibt mehr Vertrauen beim Einstieg, beim Ausstieg und beim Folgen des Trends.
+- Behavioral Finance ist der feste Grund, auf dem das Verständnis der Trader-Psychologie und der Kontrolle des mentalen Zustands aufgebaut wird.
+- Der Vorsprung gegenüber ungeleiteter Zahlenschinderei ist high concept und high touch: mit dem ganzen Geist handeln, Muster und Gelegenheiten erkennen, eine Erzählung bauen, scheinbar unverbundene Ideen verbinden und ein Gefühl für den Markt bekommen.
 
 ## Voraussetzungen
 
@@ -609,6 +633,29 @@ aktualisiert: 2026-12-15
 - Beim täglichen Eintragen wird am Position Sheet notiert, ob jede Aktie in Position 1, 2, 3 oder 4 steht. Ein neues Blatt ist nicht jeden Tag nötig. Änderungen werden mit Bleistift radiert.
 - Nach den Chartänderungen werden die Spalten addiert. Die Summe soll die Trendanzeigen der Durchschnitte bestätigen.
 - Änderungen der Summen des Position Sheets warnen vor dem Nahen einer Trendänderung. Diese Änderungen zeigt am besten das Technical Position Barometer Chart. Eine Tabelle der Summen ist ebenfalls einfach und wirksam.
+- Je weiter man zum diskretionären Pol geht, desto höher der Bedarf an Selbstdisziplin: am niedrigsten bei Black Box und mechanischem System, am höchsten bei Wyckoff mit Regeln, Schemata und Checklisten.
+- Die Wyckoff-Methode ist ein Urteilssystem am diskretionären Ende; ihre Muster liefern Auslöser für Kauf oder Verkauf zusammen mit Geldmanagementregeln.
+- Ein Decision-Support-System darf die Gewichte von Preis, Volumen, Sentiment und Zeit je nach Marktlage verschieben; zu mechanische oder zu starre Regeln filtern den Vorteil dieser Flexibilität weg.
+- Zwischen Black Box und regellosem Improvisieren soll das System zur kognitiv-emotionalen Ausstattung, zu den Zielen und zur Handelsphilosophie passen.
+- Die Folge lautet Datenerhebung, dann Brainstorming, dann das Risiko jeder Idee. Wer Daten erhebt und gleichzeitig schließt, lässt die schon gebildete Meinung die weiteren Schritte bestimmen.
+- Ist die Handlung angebracht, sind Nachdenken, zweites Raten und Verzögern unangebracht. Die Folgen gehören in die Aufgaben davor.
+- Die Order wird vorher aufgeschrieben, mit klarer fester Stimme vorgelesen und vom Broker nach dem Vorlesen und bei der Bestätigung zurückgelesen.
+- Ein Langfristtrader, der nur gelegentlich Positionen eröffnet, beginnt das Stalking mit einem Papiergeschäft in der Gegenrichtung. Der beste Zeitpunkt, dieses Papiergeschäft zu schließen, ist zugleich der beste Zeitpunkt, die geplante Position zu eröffnen.
+- Drei Überzeugungen zum Abbruch: sofort heraus, wenn der Markt dagegenläuft und die besten Trades sonst sofort in die eigene Richtung gehen; heraus, wenn der ursprüngliche Grund entfällt oder Unsicherheit auftritt; heraus, wenn die Zeit gegen die Position läuft.
+- Ein Klient machte mit etwa 40 Prozent seiner Trades Geld und konnte sich an keinen Gewinn erinnern, solange er unsicher war. Unsicherheit wird dann nicht kontrolliert, sondern als Signal gelesen, auszusteigen.
+- Der Wyckoff-orientierte Trader, der die Haltung des Composite Man nicht leicht übernimmt, folgt dem Regime der Zehn Aufgaben, um den Trade nicht vorzeitig abzubrechen.
+- Die Action Sequence ist eine offene Übung am täglichen Vertikal-Linien-Chart über die Zwischenschwünge: nahe den Böden decken und long gehen, nahe den Spitzen verkaufen und shorten. Auf allen Trades liegen schützende Stops. Pyramidisieren mit dem Trend ist manchmal ratsam.
+- Preis und Volumen werden mit der eigenen Hand auf Transparentpapier nachgezeichnet, Angebot und Nachfrage gelesen, das Motiv des Composite Man beurteilt, und dann wird bestimmt gehandelt: kaufen, verkaufen oder neutral bleiben.
+- Jedes Feld des Formulars wird vollständig ausgefüllt und aufgeschrieben. Denken und Schreiben bauen die Fertigkeit und die richtigen Gewohnheiten einer urteilenden Methode. Einzelnes auszulassen untergräbt das.
+- Der Dialog der inneren Anteile, Analytiker, Trader und Buchhalter, ist eine tägliche Routine, morgens oder vor einem wichtigen Trade und am Tagesende in der Nachbesprechung. Negative Stimmen, Gefühle oder Bilder sind wahrscheinlich Warnungen.
+- Muster im Logbuch, die negativ oder positiv zur Handelsleistung passen, werden bei der periodischen Überprüfung benutzt, um den Tradingplan zu revidieren.
+- Am Follow-through halfen am meisten das Analysieren einer Idee mit niedrigem Risiko, Stalking, Action und Monitoring, zusammen mit täglichem Debriefing, täglicher Selbstanalyse und dem Proben des Trades.
+- Nach dem Markup ist der Zustand Monitoring, und die Gewinne laufen lassen; im klar überkauften Markt wird in die aggressive Gewinnmitnahme gewechselt.
+- Die periodische Review geht die Kampagne noch einmal durch, damit klares Denken und starkes Gefühl haften; Fehler werden so nachgespielt, wie der Composite Man sie zu Gewinnen geführt hätte.
+- Jede wichtige Entscheidung wird an der Vision des einen Kunden geprüft: führt die Handlung auf die Erfüllung zu, ist sie wirksam, führt sie davon weg, ist sie unwirksam.
+- Marktmeinung, Lieblingsmethode, Zeitrahmen, Handelsstil oder bullischer Bias werden geändert, wenn die Vision des gedeihenden Kunden das verlangt, und solche Fehler gelten als Lerngelegenheiten auf diesem Weg.
+- Man ist selbst der Kunde der eigenen Trading- und Technikprodukte; was den eigenen Standards nicht genügt und was man selbst nicht kaufen würde, wird geändert, und wer den Kunden betrügt, betrügt sich selbst.
+- Für das Market Timing wirkt das Life Cycle Model of Crowd Behavior als Entscheidungsunterstützung, um Trades aufzusetzen.
 
 ## Risiken und Grenzen
 
@@ -652,6 +699,7 @@ aktualisiert: 2026-12-15
 - Vor dem 1. Januar 1934 liefen 150.000 Aktien 6-prozentige kumulative Vorzugsaktien der United Aircraft and Transport. Je zwei Vorzugsaktien trugen einen nicht abtrennbaren Warrant auf eine Stammaktie zu 30 Dollar, laufend bis zum 1. November 1938. Wurde die Vorzugsaktie vorher gekündigt, war ein abgetrennter Warrant mit demselben Recht vorgesehen. Ein Teil wurde zum 1. Januar 1933 gekündigt und entsprechende Warrants ausgegeben; ein Jahr später folgte der Rest.
 - Ein Trader aus einem überbehütenden und kontrollierenden Elternhaus rebellierte als Teenager und empfand danach jeden Zwang als lästig. Der Bruch der Beziehungsregel der Monogamie und der Risikomanagementregeln der Firma führte zu einem Fehlschlag nach dem anderen. Er lebte ein Skript, das nur unglückliche Enden liefern konnte.
 - Ein Trader mit einer starken Idee wurde ausgestoppt, stieg auf einem frischen Signal wieder ein, wurde wieder ausgestoppt, stieg ein drittes Mal ein und ritt dann einen Trend zu einem sehr großen Gewinner. Die Resilienz war Beharrlichkeit, Zweck über die Zeit zu halten.
+- Im San-Francisco-Fall folgt auf das Stalking bei 35 Dollar die Handlung bei 32 Dollar ohne zweites Raten, danach das dissoziierte Überwachen, und am Selling Climax der Wechsel in die dringliche Gewinnmitnahme.
 
 ## Unterschiedliche Quellenpositionen
 

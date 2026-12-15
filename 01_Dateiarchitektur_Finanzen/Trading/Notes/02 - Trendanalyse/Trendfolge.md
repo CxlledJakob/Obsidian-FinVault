@@ -292,6 +292,11 @@ aktualisiert: 2026-12-15
 - Wochencharts mit Volumen und Monatscharts ohne Volumen geben den historischen Hintergrund, die Perspektive der langen Bewegung und alte Widerstands- und Unterstützungspunkte. Allein ohne Tagescharts sind sie für genaues Timing nicht empfindlich genug. Für denselben Zweck genügen auch der 1-Punkt- und der 3- oder 5-Punkt-Figure-Chart.
 - Der Trend-Chart ist die großmaßstäbliche Karte der größeren Wellen und der wahrscheinlichen Bestimmung. Der Wave Chart ist die örtliche Karte und zeigt den Anmarsch der Wendepunkte der Zwischenschwingungen häufig zwei bis vier Tage im Voraus.
 - Je mehr Charts man führen kann, desto größer ist die Auswahl und desto weiter die Perspektive. Man lernt mehr, wenn man die meisten selbst zeichnet, auch wenn ein genauer Zeichner die reine Eintragsarbeit übernehmen kann.
+- Tabell: Durch positives Feedback gewinnen Kräfte ein eigenes Momentum, und höhere Preise können über die Herdenmentalität mehr Nachfrage erzeugen, weil Menschen einem Trend folgen.
+- Ein steigender Preis ist nach Ridley ein Bandwagon. Moving-Average-Timing und Breakout-Signale erzeugen Gewinne über den Zufall hinaus, weil sie das Verhalten der Handelnden treffen.
+- Preise enthalten Hinweise darauf, was sie als Nächstes tun. Effizienz löscht Zeit-Arbitrage aus fehlender Information und widerlegt nicht, dass der Markt schlagbar ist.
+- Chartisten rechtfertigen ihre Technik damit, das Verhalten der Menschen vorherzusagen, die im Markt handeln, nicht den Index an sich.
+- Gould: Die Aktienmarktaktion ist nichts anderes als Massenpsychologie in Aktion.
 
 ## Funktionsweise
 
@@ -307,6 +312,8 @@ aktualisiert: 2026-12-15
 - Eine Trendwende liegt vor, wenn der kurze Durchschnitt negativ zu drehen beginnt und der lange noch positiv ist. Wer dann den Trend long ist, verliert wahrscheinlich.
 - Die zweite Art der Marktanalyse betrachtet wirtschaftliche Faktoren, etwa die allgemeine und die besondere Geschäftslage, die Geldzinsen und die politischen Aussichten. Das Verhalten des Marktes ist dabei nur eines von vielen Elementen. Viel heutige Marktanalyse mischt beides: das Marktgeschehen überwiegt, die allgemeinen Wirtschaftszeichen bleiben nachgeordnet, aber bedeutsam. Beim Deuten der technischen Zeichen und beim Abgleich mit äußeren Faktoren bleibt erheblicher Raum für persönliches Urteil.
 - Continuation-Gaps entstehen während eines Trends.
+- An der Position festzuhalten ist schwierig, weil die Preise nicht geradlinig laufen, sondern im Zickzack aus abwechselnden Kauf- und Verkaufswellen.
+- Nach Jake Bernstein gliedert sich der Handel in Setup, Trigger und Follow-through: das Setup liefert das Life-Cycle-Modell, den Trigger liefern Wyckoffs Preis und Volumen, und am Follow-through scheitern die meisten, weil sie zu viel Angst haben zu kaufen und weitere Bestätigung verlangen.
 
 ## Voraussetzungen
 
@@ -323,6 +330,9 @@ aktualisiert: 2026-12-15
 - Kapitel 4 projiziert die wahrscheinlichen Trendziele im Voraus und das Preisniveau, an dem ein Trend vollständig sein sollte, einschließlich neuer Ratios außerhalb der Fibonacci-Reihe, und bereitet auf die konkreten Preisniveaus für Trend- und Gegentrendumkehrungen vor.
 - Die über 20 Jahre entwickelten dynamischen Zeit- und Preisstrategien benennen im Voraus Zielzonen vor allem für die Trendumkehr; W. D. Gann lehrte, wenn die Zeit um ist, sei Veränderung unvermeidlich.
 - Die Dynamic Time Strategies projizieren die wahrscheinlichen minimalen und maximalen Zeitziele einer Trendumkehr und Zeitbänder auf eine relativ enge Zeitspanne mit hoher Wahrscheinlichkeit für eine Trendänderung in jedem Zeitrahmen.
+- Prechter blieb von 1982 bis 1987 im Gleichklang, weil er die Prämisse hielt, der Dow könne in einem kraftvollen Bullenmarkt über 3000 laufen; ohne diese Überzeugung bezweifelte er, so lange im Takt geblieben zu sein.
+- Drei Szenarien bleiben offen, damit die Position geändert oder umgekehrt werden kann, wenn der Markt Optionen abschneidet. Das wahrscheinlichste bei bestätigtem Bullenmarkt ist ein Anstieg mit flachen Korrekturen.
+- Ein wissenschaftlicher Grund unter dem Trade soll mehr Vertrauen geben, Trends zu folgen.
 
 ## Regeln und Kriterien
 
@@ -409,6 +419,18 @@ aktualisiert: 2026-12-15
 - Den Trend des Gesamtmarkts liefert nicht das Studium einer oder weniger Aktien.
 - Die vertikalen Charts der Durchschnitte mit Volumen und die Figure Charts derselben ergeben zusammen die Grundlage dieser Prognose.
 - Bei Atchison lag der Kauf über 20 Punkte über dem Niveau, auf dem mehrere Kaufanzeichen erschienen waren.
+- Die drei Phasen eines Bullenmarkts und eines Bärenmarkts in der Dow-Theorie helfen, dem Primärtrend zu folgen und daran festzuhalten.
+- Ein verlässliches Maß des Primärtrends ist der Referenzpunkt der Markteinschätzung; man braucht dafür mindestens ein unzweideutiges mechanisches System.
+- Cammacks Warnung lautet, keine Aktien zu verkaufen, wenn der Saft die Bäume hinaufläuft.
+- Eine der ersten Regeln der technischen Analyse lautet, im Einklang mit dem Primärtrend zu handeln. Ihn zu ignorieren oder ihm zu trotzen ist eine Torheit.
+- Granville: Wer nicht mit der Tide des Primärtrends schwimmt, ertrinkt. Die Dow-Theorie setzt den Primärtrend zuerst, den Zwischentrend danach und den Tagestrend zuletzt.
+- Im Bullenmarkt Käufe an mittleren bis tiefen Stellen, im Bärenmarkt Verkäufe an Zwischenhochs, in der Dow Theory Line long und short an den Wendepunkten.
+- Gegen den Trend nur bei sehr starken Zwischen- und starken Nebenzyklus-Anzeichen einer unmittelbar bevorstehenden Korrektur, die ein Drittel bis zwei Drittel der vorigen unkorrigierten Primärbewegung zurückholen kann.
+- Mit dem großen Trend zu gehen und nicht gegen das Tape zu kämpfen widerspricht wörtlich der Maxime, gegen die vorherrschende Mehrheitsstimmung zu denken. Der Ausweg ist, der Stimmung in der Mitte des Trends zu folgen und an extremen Tops und Böden dagegen zu gehen.
+- Das verlangt zu wissen, was ein Top und was ein Boden ist.
+- Die allgemeine Regel lautet, im Einklang mit dem etablierten Trend zu investieren: bei Aufwärtstrend die Long-Position halten, bei Abwärtstrend die Short-Position halten.
+- Der allgemeine Trend wird mit dem Primary Trend Projector definiert.
+- Trotz Rallys oder Reaktionen in der Gegenrichtung ist anzunehmen, dass der zugrunde liegende Trend, die Linie des geringsten Widerstands, sich wieder durchsetzt.
 
 ## Risiken und Grenzen
 
@@ -443,6 +465,8 @@ aktualisiert: 2026-12-15
 - Mechanische Filter gegen Whipsaws, etwa ein zweiter Schluss jenseits des Durchschnitts oder ein Mindestdurchstoß, kürzen Verluste und Gewinne und nehmen die frühe Trendankopplung.
 - Donchians Kreuze der Durchschnitte von 4, 9 und 18 Tagen, ein Signal erst wenn alle drei in dieselbe Richtung drehen, funktionierten nur in stark trendenden Märkten.
 - Viele Indikatoren auf derselben Basis aus Eröffnung, Hoch, Tief, Schluss und Volumen vertiefen die Analyse nicht. Eine Abstimmung vieler Indikatoren wird von der Auswahl der Indikatoren verzerrt.
+- Der technische Handel ist zu wettbewerbsintensiv geworden, um sich allein auf ein einfaches System aus einem oder zwei Indikatoren zu verlassen.
+- Nach Daniel H. Pink bleibt regelbasiertes Trading wichtig, reicht aber nicht mehr; Chartlesen und das Hören der Geschichte, die der Markt erzählt, wie bei Wyckoff und Livermore, sitzen in der rechten Hemisphäre.
 
 ## Beispiele
 

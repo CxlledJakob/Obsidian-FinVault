@@ -313,6 +313,38 @@ aktualisiert: 2026-12-15
 - Wo die Führer auf Anstiegen auf Widerstand stoßen und eine große Menge in den Markt kommt, laden Insider und große Operatoren das Publikum in einem breiten, aktiven Markt mit den Titeln, die sie verteilen wollen.
 - Im Handel ist der Wert einer Aktie der Preis, den man innerhalb einer Minute dafür bekommt. Preis und Menge, zu denen die Insider zu nehmen oder abzugeben bereit scheinen, zeigen die unmittelbare Zukunft.
 - Fast immer sagt der Markt, was er tun wird. Lässt er im Zweifel, wird nichts getan.
+- Der Preis ist die Antwort auf den Kampf von Angebot und Nachfrage und zugleich ein Anreger beider Seiten, keine passive Größe.
+- Eine Preisänderung ist eine Nachricht, die über die Medien Haltung und Handeln gegenwärtiger und potenzieller Anleger trifft; diese Rückkopplung wird dem Parameter Sentiment zugeordnet.
+- Wellen sind ein Ungleichgewicht: überwiegt die Nachfrage, steigen die Preise, überwiegt das Angebot, fallen sie.
+- Sind Angebot und Nachfrage im Gleichgewicht, entsteht ein seitliches Zickzack oder eine horizontale Trading Range.
+- Das Ordervolumen auf der Kauf- oder Verkaufsseite verschiebt den Preis zum Gleichgewicht zwischen gekauften und verkauften Aktien, und der Preisindex beeinflusst seinerseits das Volumen.
+- Die S-Kurve des Preises zeichnet den kumulierten Druck von Angebot und Nachfrage auf, der aus der glockenförmigen Adoptionskurve kommt.
+- Der Composite Man und die Wirkungen des Gesetzes von Angebot und Nachfrage sind synonym; das Marktgeschehen ist das Nettoergebnis der Motive, Ziele, Hoffnungen und Ängste aller Käufer und Verkäufer.
+- Ein Ungleichgewicht der Kaufnachfrage über die Verkaufsaufträge wird durch einen Preisanstieg ausgeglichen, der genug Verkäufer anzieht; ein Ungleichgewicht der Verkaufsaufträge durch einen Rückgang, der genug Käufer anzieht.
+- Ein Preistrend hält an, solange das Publikum angezogen werden kann und ein Reservoir öffentlicher Käufer oder Verkäufer besteht, und endet mit der Erschöpfung dieses Kaufens oder Verkaufens.
+- Zu jedem Käufer gibt es einen Verkäufer; eine Börse kommt zustande, wenn das Publikum per saldo zum Kaufen oder zum Verkaufen motiviert werden kann.
+- Die idealisierte Vier-Phasen-Skizze setzt die Zone, in der die Nachfrage das Angebot übersteigt, gegen die Zone, in der das Angebot die Nachfrage übersteigt, beide um einen primären Wachstumstrend.
+- Unterstützung ist das Niveau, auf dem Käufer die Angebote absorbieren, die Verkäufer überwältigen und die Preise nach oben schieben; Widerstand ist das Niveau, auf dem die Verkäufer wiederholt die Käufer überwältigen und die Preise drücken.
+- Das Gesetz von Angebot und Nachfrage bestimmt die Preisrichtung und wird am Balkenchart studiert, indem Preis und Volumen über die Zeit beobachtet werden.
+- Der vertikale Chart diagnostiziert die gegenwärtige Position und den künftigen Trend, weil die Volumeninformation ihn dem Figure-Chart überlegen macht; der Figure-Chart dient nicht der Trendbestimmung an sich.
+- Der Verlust von Angebot zeigt die Absicht des Composite Man, die vorbereitete Kampagne jetzt nach oben oder nach unten auszuführen.
+- Im US-Aktienmarkt folgt auf den Rückgang 2001 bis 2002 eine inverse Schulter-Kopf-Schulter-Basis 2002 bis 2003, und das Gesetz weist die Aufwärtsumkehr aus dieser Akkumulation im unteren Teil des Balkencharts aus.
+- Zusammen mit dem Gesetz von Aufwand gegen Ergebnis begründete das Gesetz von Angebot und Nachfrage, dass 2003 ein kraftvoller Bullenmarkt anlief.
+- In der Trading Range ist der vorige Move gestoppt, und es herrscht relatives Gleichgewicht zwischen Angebot und Nachfrage; dort entwickeln sich Akkumulation oder Distribution.
+- In Phase B der Akkumulation sind Angebot und Nachfrage weitgehend im Gleichgewicht; zum Ende hin wird das Angebot schwächer und die Nachfrage stärker, weil professionelle Interessen Angebot aufnehmen.
+- Durchbrüche der Range oder ihr Ausbleiben beurteilen Menge und Qualität von Angebot und Nachfrage.
+- Soll ein Boden im Secondary Test bestätigt werden, darf kein bedeutendes Angebot wieder auftauchen, und Volumen sowie Preisspanne sollen deutlich geringer sein, wenn der Markt die Unterstützung im Bereich des Selling Climax erreicht.
+- In der Distribution sind die Rollen von Angebot und Nachfrage umgekehrt: der Secondary Test bestätigt das Top, wenn das Angebot die Nachfrage überwiegt und Volumen und Spanne zur Widerstandszone des Buying Climax hin abnehmen.
+- Phase E der Akkumulation steht unter Kontrolle der Nachfrage; Phase E der Distribution steht unter Kontrolle des Angebots, und die Rallyes sind gewöhnlich schwach.
+- Die Aufwärtsumkehr aus der Basis 2002 bis 2003 ist durch das Gesetz im unteren Teil des Balkencharts definiert und zeigt nach den positiven Divergenzen eine Erschöpfung des Angebots bei steigender Dominanz der Nachfrage.
+- Der Composite Man ist jederzeit Realist gegenüber den wirklichen und den latenten Kräften von Angebot und Nachfrage.
+- Im Aufbau vergleicht er ständig die Wellen von Kauf und Verkauf, um zu urteilen, ob die Bullen oder die Bären die Oberhand gewinnen.
+- Nach dem Verlassen der Basis läuft der Anstieg weiter, weil neue Gruppen Kaufkraft in den Markt bringen und den Preis der begrenzten verfügbaren Menge nach oben treiben.
+- Die Action Sequence lässt die Beziehung von Angebot und Nachfrage lesen und daraus die gegenwärtige Lage und den wahrscheinlichen künftigen Trend bestimmen.
+- Wyckoff erkannte beim Lesen des Tickers und der Charts, aus den Manipulationen der großen Operatoren, immer wieder die Beziehung zwischen Angebot und Nachfrage als besten Indikator des künftigen Preises eines Wertpapiers.
+- Das Hauptgewicht liegt auf der Fähigkeit, die relative Kraft der Kauf- und Verkaufswellen zu beurteilen und so die beherrschenden Kräfte hinter einer Marktbewegung zu erfassen.
+- Balken- und Point-and-Figure-Charts dienen dazu, die Beziehung von Preisspanne und Volumen zwischen vergleichbaren Wellen von Kauf und Verkauf zu beurteilen.
+- In der Markup-Phase ist die Absicht des Composite Man, das gesamte darüber liegende Angebot angebotener Aktien aufzunehmen und mit schnellen Anstiegen über alle bisherigen Hochs eine öffentliche Gefolgschaft anzuziehen.
 
 ## Funktionsweise
 
@@ -370,9 +402,15 @@ aktualisiert: 2026-12-15
 - Die anschließende Rally kommt planmäßig, entwickelt frische Klimaxanzeichen und stirbt deutlich unter dem Hoch 26.
 - Die schwache Welle bis 13 Uhr setzt in 60 Minuten nur 120.000 Aktien um, gegen 135.000 in 40 Minuten auf der vorherigen Aufwärtswelle; das Angebot ist sehr schlechter Qualität.
 - Die folgende Aufwärtswelle setzt 72.000 Aktien in 30 Minuten um, gegen 120.000 in 60 Minuten auf der vorherigen Abwärtswelle, und zeigt bessere Qualität der Käufe, also größere Lose.
+- Schweres Volumen Ende Juli und Anfang August 2005 zeigte erheblichen Aufwand und eine Gefolgschaft der Bären. Der bärische Rückgang setzte sich nicht fort und wurde Ende August von einer Rally umgekehrt.
+- Der sehr flache Rückgang bis Mitte September 2005 bei nachlassendem Volumen zeigte, dass die Bären erschöpft waren oder die Kontrolle verloren und die Bullen die Oberhand gewannen.
+- Von Punkt 1 nach Punkt 2 stieg der Markt scharf auf ausweitendem Volumen, mit höheren Tiefs und höheren Hochs im Trendkanal. Beides war bullische Aktion, im Rückblick mit dem Vorteil des Wissens hinterher.
 
 ## Unterschiedliche Quellenpositionen
 
+- Tabell sagte 1992 vor der Society for the Investigation of Recurring Events, es gebe kein Angebot und keine Nachfrage an sich; beides entstehe erst, wenn Menschen bereit seien zu kaufen oder zu verkaufen.
+- Die Chaostheorie stützt nach Tabell, dass höhere Preise durch Herdenmentalität mehr Nachfrage erzeugen können, weil Menschen einem Trend folgen.
+- Auch mitten im Wahnsinn der Menge wirken nach Tabell Kräfte, und man kann sie erkennen.
 
 ## Eigene Erkenntnisse
 

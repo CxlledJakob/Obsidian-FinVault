@@ -61,12 +61,17 @@ aktualisiert: 2026-12-15
 - Die Pivots sind Wegmarken während der Preisaktion, nicht Linien, die erst hinterher gezogen werden. Solange sie höhere und tiefere Niveaus in der Trendrichtung bauen und das Volumen bestätigt, bleibt die Position.
 - Ein Pivot-Hoch auf oder unter dem vorherigen Pivot-Hoch deutet eine zweite Stauzone an. Bricht sie nach oben, war es nur eine Pause, und die Linien werden neu aufgebaut.
 - Manchmal fehlt das Pivot-Hoch, und nur später erscheint ein Pivot-Tief. Dann entscheidet die Volumen-Preis-Analyse, ob der Trend sich wie erwartet entwickelt.
+- Die Aufwärtstrendlinie wird entlang der unteren Scheitel der Zickzacklinie gezogen; im Beispiel verbinden C und E die aufsteigenden Tiefs und heißen Grundtrendlinie oder Demand Line.
+- Die Linie B-F-H wird parallel zu C-E gezogen und heißt Overbought Line; zusammen definieren beide den Trendkanal.
+- Throw-overs sind extreme und unwiderlegbar überkaufte Zustände aus übermütigem Kauf und führen zur Korrektur zurück auf die Unterstützung, wo wieder Gebote für die angebotene Aktie liegen.
+- Die Punkte 1 und 3 sind tiefere Preisgipfel nach dem höchsten Gipfel bei Punkt 2; die Umkehr bei Punkt 2 definiert die parallele Unterstützungslinie.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Eine steile Aufwärtstrendlinie lässt sich entlang der Tiefs des Kanals ziehen, der zwei Wochen vor Punkt 2 beginnt und scharf aufwärts bis Ende Dezember oder Anfang Januar läuft.
 
 ## Regeln und Kriterien
 
@@ -76,6 +81,7 @@ aktualisiert: 2026-12-15
 - Fehlende Pivots sind eine frühe Warnung, dass kein anhaltendes Momentum da ist. Jeder Ausbruch hat anderes Momentum und eine andere Dauer, und das Lehrbuchbild erscheint nicht jedes Mal.
 - Folgen die Pivots keinem logischen Muster, ist der Markt potenziell schwach und kann in eine Stauzone auf etwas höherem Niveau zurückfallen.
 - Ab Z ist zu warten, bis die Aktie in der Spanne 46–51 neue entschiedene Anzeichen gibt, bevor Trendlinien wieder helfen; neue Linien brauchen eine weitere Serie mittlerer Bewegungen, und Linien auf kleinen Schwankungen führen zu täuschenden Schlüssen.
+- Werden die Punkte so gewählt, dass die Linie zu steil wird, bricht sie bald und taugt nicht mehr als Definition des künftigen Trends; C und E waren eine mit Urteil gewählte, brauchbare Auswahl.
 
 ## Beispiele
 

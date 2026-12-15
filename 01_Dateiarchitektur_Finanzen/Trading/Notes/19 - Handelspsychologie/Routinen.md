@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Routinen
@@ -67,6 +67,11 @@ aktualisiert: 2026-12-14
 - Vorbereitung umfasst das Studium des Marktes und den eigenen körperlichen und kognitiven Zustand.
 - Das Aktualisieren eines Datenblatts samt eingebauter Charts dauert höchstens wenige Minuten; sind die Formeln einmal angelegt, ist das tägliche Update vor allem Einfügen und Kopieren der neuen Periode.
 - Wer den Download und die Formeln beherrscht, hat diese Fertigkeit dauerhaft, und sie trägt die Fähigkeit, Handelsideen zu erzeugen.
+- Jeder Tag beginnt bewusst mit Selbstanalyse. Die besten Trader tun das unbewusst, die bewusste Morgenrunde setzt einen voraus.
+- Die Einstufung auf der Skala von 1 bis 8 dauert etwa 30 Sekunden. Der Dialog mit den eigenen Anteilen dauert 15 Sekunden bis eine Minute und wird jeden Morgen geführt.
+- Zur mentalen Probe hört ein Klient im Super-Trader-Programm täglich ein 60-Minuten-Band mit der Aufgabe, dem passenden Zustand, Musik und Gedicht.
+- Langfristige Klienten stufen eine neue Position an den ersten drei Tagen dreimal täglich danach ein, wie leicht sie sich anfühlt: zu Beginn, in der Mitte und am Ende des Tages.
+- Zur Detailüberwachung wird je nach Zeitebene einmal am Tag oder alle drei Tage zurückgewechselt, außerdem sobald irgendeine Handlung bald nötig werden könnte.
 
 ## Funktionsweise
 
@@ -136,6 +141,10 @@ aktualisiert: 2026-12-14
 - Tägliches körperliches Befinden wird gegen die Handelsergebnisse gehalten.
 - Das positive Journal notiert zuerst auch sehr kleine richtige Dinge und später nur größere, damit die Routine auch an Verlusttagen etwas zu schreiben hat.
 - Der Tausch wöchentlicher positiver Berichte mit Peers kann Teil der Routine werden.
+- Die tägliche Nachbesprechung dauert höchstens 5 oder 10 Minuten, wird jeden Tag gemacht, und danach wird der Handelstag zurückgelassen, weil der nächste Tag ein neuer Handelstag ist.
+- Die periodische Überprüfung dauert einen ganzen Tag und findet weg vom Markt statt. Ihre Häufigkeit ist alle drei bis vier Wochen bei mehreren Trades am Tag, alle drei bis vier Monate bei drei oder vier Trades je Woche, halbjährlich bei mehreren Trades im Monat und jährlich bei weniger als einem Trade im Monat.
+- Der Ausstieg wird in der täglichen Nachbesprechung und in der täglichen mentalen Probe geprobt, damit der passende Zustand für die Gewinnmitnahme bereitsteht.
+- Aus dem Markt sein heißt aus dem Markt sein: Bewegung, Urlaub und auch eine Pause am Tag, ohne den Markt mitzunehmen.
 
 ## Risiken und Grenzen
 

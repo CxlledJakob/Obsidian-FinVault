@@ -80,6 +80,24 @@ aktualisiert: 2026-12-15
 - Zieht sich die Aktivität auf der Rally sofort zusammen oder nimmt das Volumen auf den Abwärtswellen zu und auf den Aufwärtswellen ab, ist das gewöhnlich bärisch. Eine ungewöhnlich große Zunahme kann statt der Fortsetzung den Höhepunkt anzeigen.
 - Extrem niedrige Aktivität und sehr kleines Volumen auf dem Rücksetzer zeigen, dass kein Druck mehr da ist und das vorher begrenzende Angebot absorbiert wurde. Das bestätigt den Anstieg.
 - Ob kleines Volumen am Tief des zusammengesetzten Durchschnitts knappes Angebot oder schlechte Nachfrage ist, zeigen die Wellen: bleibt die Aktivität auf den Abwärtswellen sehr klein, kommt kein Angebot guter Qualität heraus.
+- Solange Preis und Volumen gemeinsam neue Hochs machen, bleibt der Schub; ein höheres Hoch bei weniger Volumen ist der Anlass, eine bevorstehende Abwärtsumkehr zu schließen, außer Preis und Volumen enden gemeinsam in einem großen Blow-off-Climax.
+- Die Nichtbestätigung eines Index durch andere Indizes ist oft ein frühes Warnsignal einer möglichen Trendumkehr.
+- Am Climax weitet sich das relative Volumen, der Preisindex rückt oder fällt aber nicht im selben Maß; das ist das Zeichen, dass die Gegenseite mit Kraft eintritt.
+- Das Volumen divergiert vom Preis, wenn der Preis am Ende der Bewegung überkrönt oder unten ausrundet.
+- Der Gipfel der Glockenkurve des Volumens führt den Gipfel der S-Kurve des Preises.
+- Steigendes Volumen bei abnehmendem Preisspread zeigt eine bevorstehende Preisumkehr.
+- Ein kleiner Preisvorstoß auf relativ großem Volumen zeigt, dass Smart Money gegen den Trend arbeitet.
+- Dort, wo beträchtlicher Volumenaufwand vergleichsweise wenig Preisresultat erzeugt, liegen die Wendepunkte.
+- Geraten Preisresultat und Volumenaufwand aus dem Gleichtakt, ist das der Alarm für eine mögliche Umkehr der Trendrichtung.
+- Engerer Spread und leichteres Volumen auf der folgenden Welle zeigen, dass die Kraft der vorigen Welle verbraucht ist.
+- Beträchtlicher Abwärtsvolumen-Aufwand im Juni und Juli erzeugte keine entsprechende Abwärtsschwäche des Preises; diese Divergenz warnte vor einer wahrscheinlichen Aufwärtsumkehr des Wyckoff-Wave-Preisindex im August und September 2006.
+- Der Optimism/Pessimism-Index, ungefähr ein On-Balance-Volume, macht diese Disharmonie zwischen Volumen und Preis sichtbar.
+- Positive Divergenzen dieses Index zum Preisindex Ende 2002 und Anfang 2003 zeigen Erschöpfung des Angebots und steigende Dominanz der Nachfrage.
+- Disharmonien und Divergenzen zwischen Volumen und Preis sind die Frühwarnung für einen möglichen Richtungswechsel des Preistrends.
+- Die Richtung aus der seitlichen Vorbereitungszone wird oft durch genau diese Divergenzen vorweggenommen.
+- Abnehmendes Volumen auf der Rally zusammen mit sich verkürzenden Aufwärtsstößen war der ausgedehnte Hinweis, um um 46 bis 48 Dollar auszusteigen.
+- Ein kleiner Netto-Preisanstieg über das vorige Hoch bei niedrigerem Gesamtvolumen an Punkt 3 zeigte, dass die bullische Gefolgschaft erschöpft wurde.
+- Der parabolische Anstieg von 54 auf 58 Dollar, Punkt 6, lief bei gegenüber Punkt 6 abnehmendem Volumen und deutet auf das Ausquetschen vorzeitiger Leerverkäufer, die um 55 Dollar gezögert haben können; der Markt ist damit klar überkauft.
 
 ## Funktionsweise
 
@@ -130,6 +148,9 @@ aktualisiert: 2026-12-15
 - Im Kaffee-Future blieb der neunte, ultrahohe Balken hinter der erwarteten Preisreaktion zurück. Die Erholung danach lief mit steigenden Preisen und fallenden Volumen.
 - Im GBP/USD zeigte eine enge Abwärtskerze mit überdurchschnittlichem Volumen möglichen Kauf auf dem Rücksetzer. In der Stauung lag das Volumen insgesamt unter dem Durchschnitt.
 - Der Dow lief auf durchschnittlichem Volumen ohne die Extreme, die eine Divergenz oder eine Selling Climax gewesen wären.
+- Am 8. Juni 2006 bestätigte der On-Balance-Volume-Index das neue Tief des Dow nicht; die positive Divergenz von Preis und Volumen stützte die Erwartung einer Drehung nach oben, vorbehaltlich des Tests.
+- Im Juni und Juli reichte beträchtlicher Abwärts-Volumenaufwand, gelesen am Optimism/Pessimism-Index, der ungefähr dem On-Balance Volume entspricht, nicht für eine entsprechende Preisschwäche; die Umkehr nach oben im Wyckoff-Wave-Preisindex kam im August und September 2006.
+- Die Rally von 71 auf 76 war im Tagesspread und im Volumen erheblich enger und leichter als der Anstieg von 60 auf 78.
 
 ## Unterschiedliche Quellenpositionen
 

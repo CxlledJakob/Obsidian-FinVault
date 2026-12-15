@@ -167,6 +167,14 @@ aktualisiert: 2026-12-15
 - Der Durchschnitt hielt weder bei 300 noch bei 293, machte 290, verlor die folgende Rally auf 300 schnell und fiel fast sofort ein zweites Mal auf das 90er-Niveau; damit zeigte der Trend abwärts.
 - Der erste schlimme Bruch Anfang Oktober brachte ihn auf 273; die Erholung von 28 Punkten auf 301 sollte die Shorts hereinerschrecken, bevor der wirkliche Rückgang kam.
 - Schwäche auf der Bullenseite liegt vor, wenn die Kaufkraft erschöpft ist, im Großen nach einer Verteilung und im Kleinen nach einem Zwischen- oder kleinen Aufschwung.
+- Im Abwärtstrend sind die Verkaufswellen länger und stärker als die Kaufwellen.
+- Bärisches Potenzial liegt vor, wenn die Aufwärtstrendlinie durch die aufsteigenden Böden vom aktuellen Preis nach unten durchstoßen wird.
+- Rallys gegen einen fallenden Primärtrend sollen sich zugunsten dieses Primärtrends zurückbilden.
+- Die Arbeitshypothese lautet, dass ein Preis, der abwärts gelaufen ist, weiter abwärts läuft, bis der Trend endet.
+- Die Punkte von A nach D zu verbinden zeichnet einen Abwärtstrend; von A nach B einen Aufwärtstrend und von A nach C eine Seitwärtsbewegung.
+- Auf dem Balkenchart mit komplexen Schwingungen definiert die Bewegung von C über F nach G den Abwärtstrend, und die Bewegung zwischen D und E ist ein kurzer Aufschwung innerhalb dieses größeren Abwärtstrends.
+- Die Supply Line, die definierende Linie, verbindet die fallenden Preisgipfel; die parallele Trendlinie markiert überverkaufte Zustände, und Throw-overs erscheinen auch bei der Verletzung des Abwärtstrends.
+- Ein einmal in Kraft befindlicher Trend bleibt in Kraft, bis definite Zeichen sein Ende zeigen; häufiger als die sofortige Umkehr entsteht an einem solchen Punkt zuerst eine seitliche Trading Range.
 
 ## Funktionsweise
 

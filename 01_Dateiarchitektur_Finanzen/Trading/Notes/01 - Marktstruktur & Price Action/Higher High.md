@@ -49,6 +49,10 @@ aktualisiert: 2026-12-15
 - Danach folgten Gewinne auf 90, 93, 94 und 95 in aufeinanderfolgenden Bulges; der zweite Spurt von 11 Punkten erreichte 311, ein neues Allzeithoch, und die Bullenkampagne endete genau dort.
 - Eine Short-Deckungs-Rally trug den Durchschnitt auf ein neues Hoch bei 308, wo das Angebot den Fortschritt wieder anhielt.
 - Der Anstieg über die Ziele 254 bis 256 und 63 bis 64 hinaus bis 80, und das Überschreiten durch den Lauf auf 66 bei geringem Angebot und kurzen Reaktionen, warnte, weiteren Anstieg zu erwarten.
+- Kauf-Test 6 der klassischen Liste sind höhere Hochs, in der Tabelle ausdrücklich steigende Tageshochs, bestimmt am vertikalen oder am Figure-Chart.
+- Zusammen mit höheren Tiefs definieren sie die aufwärts gerichtete Linie des geringsten Widerstands.
+- Der neue Reakkumulationstest der höheren Hochs wird erfüllt, wenn der Preis ein höheres Hoch über den Widerstand der Seitwärtsphase setzt.
+- Die neun neuen Kauf-Tests für die Reakkumulation umfassen höhere Hochs neben höheren Tiefs, gebrochener Widerstandslinie, bullischer Aktivität, relativer Stärke, abgeschlossener Korrektur, Konsolidierungsmuster, Stepping-stone confirming count und einem Verhältnis von 3 zu 1.
 
 ## Funktionsweise
 
@@ -87,6 +91,8 @@ aktualisiert: 2026-12-15
 - Nach dem Ausbruch von Union Pacific aus der Trading Range erreichten die Hochs, mit horizontalen Linien markiert, immer höhere Stände.
 - Am Tageschart von Union Pacific markierten horizontale Linien Hochs, die nach dem Ausbruch aus der Range immer höhere Stände erreichten.
 - Bei C ist der Kurs vier Tage in Folge stetig bis 35 1/2 gestiegen. Die nächste Sitzung macht ein bruchteilig höheres Hoch von 35 5/8, reagiert dann, löscht den gesamten Gewinn des Vortags und schließt nahe dem Tief; daraus wird eine fällige Reaktion geschlossen.
+- Bei der San Francisco Company erschien eine Serie steigender Preisspitzen an den Punkten 12, 13, 15 und 17; an den Punkten 17 und 18 waren höhere Hochs und höhere Tiefs erreicht.
+- Der Widerstand bei 31 Dollar wurde auf dem Weg zu Punkt 22 auf weiter Aufwärtsbewegung und ausgedehntem Volumen überschritten und erfüllte damit den Reakkumulationstest des höheren Hochs.
 
 ## Unterschiedliche Quellenpositionen
 

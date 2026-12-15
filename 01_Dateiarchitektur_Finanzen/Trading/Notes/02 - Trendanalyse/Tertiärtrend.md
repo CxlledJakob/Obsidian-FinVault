@@ -42,6 +42,9 @@ aktualisiert: 2026-12-15
 - Die kleinen Wellen und die Schwingungen von 3 bis 5 Punkten sind die Lage, an der das Wave-Chart die technische Position 1 und 3 timt.
 - Für den Hin-und-her-Händler ist das Signal, Longs zu verkaufen und die Führer leerzuverkaufen, der Punkt, an dem die kurze Rally in etwa einem Viertel der Zeit der vorherigen Aufwärtswelle erstirbt und der Kurs nicht mehr wie zuvor hebt.
 - Dieselbe Lesart von Preisbewegung, verstrichener Zeit und vergleichender Hebekraft oder Druck wird danach auf die größeren Wellen übertragen, zuerst auf die von 3 bis 5 Punkten.
+- Granville setzte den Primärtrend zuerst, den Zwischentrend danach und den Tag-für-Tag-Trend zuletzt. Der Zwischentrend übertraf den Tagestrend an Bedeutung, der Primärtrend behielt die Oberhand über alles.
+- Das Tagesgefühl des Marktes bleibt wichtig, aber die Tagesaktion zu überbetonen und die Phasen zu vernachlässigen unterschätzt das große Bild.
+- Gegen den Primärtrend zu handeln verlangt neben sehr starken Intermediate-Anzeichen auch starke Minor-Cycle-Anzeichen, dass eine Korrektur unmittelbar bevorsteht.
 
 ## Funktionsweise
 

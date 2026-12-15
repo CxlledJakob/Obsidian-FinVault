@@ -56,6 +56,10 @@ aktualisiert: 2026-12-15
 - Um den Median wird der Verlauf oft holprig; der Stop der Restposition bleibt deshalb am letzten Strukturpunkt und nicht eng am Median.
 - Die Position wird geschlossen, sobald die Decke bei zwei Standardabweichungen berührt wird.
 - Regressionskanäle sind ein eigenes Entscheidungskriterium und lassen sich mit Welle, Fibonacci, Kerzen und Momentum verbinden.
+- Die Demand Line C-E durch die aufsteigenden Tiefs und die dazu parallele Overbought Line B-F-H definieren zusammen den Aufwärtstrendkanal.
+- Im Abwärtstrend verbindet die Supply Line die fallenden Gipfel, und die Parallele identifiziert die überverkauften Zustände.
+- Dieselbe Kanalmethode gilt für lange und für kurze Zeitrahmen; die aufwärts geneigte Zickzacklinie definiert den Bullenmarktkanal.
+- Throw-overs an der Overbought Line sind extreme, unwiderlegbar überkaufte Zustände aus übermütigem Kauf und führen zur Korrektur zurück auf die Unterstützung.
 
 ## Voraussetzungen
 
@@ -87,6 +91,7 @@ aktualisiert: 2026-12-15
 - Nachdem die Support Line M-O steht, markiert die Parallele durch das Rallyhoch N, verlängert nach P, die Grenze späterer Aufwärtswellen; N-P ist die Overbought-Position-Line.
 - Die Oversold-Linie K-M geht durch die erste Unterstützung zwischen den Rallyhochs J und L; Overbought-Beispiele sind B-D, F-H und O-R.
 - Auf dem 3-Punkt-Chart von American Tobacco B ist a-b die Overbought-Linie des Anstiegs A-B und m-n die Oversold-Linie des Rückgangs M-N.
+- Auf dem Balkenchart erscheinen überkaufte Zustände bei A und C, der Trend schwächt bei D, und der definitive Bruch des Aufwärtstrendkanals liegt im Rückgang nach E.
 
 ## Unterschiedliche Quellenpositionen
 

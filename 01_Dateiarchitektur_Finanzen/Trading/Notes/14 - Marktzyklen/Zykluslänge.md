@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Zykluslänge
@@ -94,6 +94,16 @@ aktualisiert: 2026-12-14
 - Langfristige Zyklen können helfen, die Gezeiten des Marktes zu erkennen. Viele Trader bringen sich in Schwierigkeiten, wenn sie kurzfristige Zyklen nutzen, um kleine Wendepunkte vorherzusagen.
 - Was auf den Charts wie ein Zyklus aussieht, ist oft ein Hirngespinst. Zyklen bringen den Analysten, die Prognosen verkaufen, das tägliche Brot.
 - Analysiert man Preisdaten mit einem mathematisch strengen Programm wie John Ehlers' MESA, Maximum Entropy Spectral Analysis, sind ungefähr 80 Prozent dessen, was wie Zyklen aussieht, einfach Marktrauschen.
+- Typische primäre Marktzyklen dauern 50 Monate plus oder minus 6 Monate von Boden zu Boden und bestehen ideal aus drei intermediären Zyklen von 17 Monaten plus oder minus 3 Monaten.
+- Der intermediäre Zyklus besteht ideal aus sechs subintermediären Zyklen von 12 Wochen plus oder minus 3 Wochen. Derselbe Abschnitt sagt außerdem, der intermediäre Zyklus setze sich aus vier extrem volatilen Drei-Wochen-Zyklen zusammen.
+- Weitere fest herausgefilterte Perioden sind der Vierjahreszyklus, der 18-Monats-Zyklus und der quartalsweise oder 12-Wochen-Zyklus.
+- Festperiodische Zyklen sind verlässlicher von Boden zu Boden; von Top zu Top ist die Variabilität größer. Mitgemessen werden Boden-zu-Top und Top-zu-Boden, gewöhnlich als Mittel und Abweichungen; Mediane und Modi sind ebenfalls zulässig.
+- Die Prognose künftiger Wendepunktdaten aus historischen Wiederholungen ist die statische Zeit; die dynamische Dimension ist, dass ein schnell steigender Markt das prognostizierte Ziel in kürzerer Zeit erreicht als ein langsam steigender.
+- Ist der übergeordnete Trend aufwärts, kommen Zyklusgipfel spät; ist er abwärts, kommen sie früh.
+- Die Elliott-Wellen, von stündlichen Dow-Jones-Counts bis zu Wellen über Jahrzehnte, laufen alle nach demselben Prinzip und prüfen die statische Preis-Zeit-Projektion: drei Aufwärtsbeine in das erwartete Fenster eines intermediären Tops bestätigen die Prognose, und die unterteilten Wellen lokalisieren den Wendepunkt darin.
+- Die Fibonacci-Reihe trägt die drei aufsteigenden und zwei absteigenden Beine und die logarithmischen Wachstumskurven; Lebenszyklen können exponentiell, logistisch oder logarithmisch wachsen und die Stufen Geburt, Wachstum, Reife, Niedergang und Tod haben.
+- Zyklen sollen sich innerhalb der Zeitrahmen früherer Präzedenzfälle wiederholen, deshalb lassen sich künftige Tops und Böden zeitlich voraussagen.
+- Spekulation ist die Kunst, die Zukunft mit Gewinn zu diskontieren; die Kontrolle des Marktrisikos heißt Market Timing, und Zeit kann statisch oder dynamisch sein.
 
 ## Funktionsweise
 
@@ -148,6 +158,8 @@ aktualisiert: 2026-12-14
 - Bei einer Fourier-Analyse über 64 Balken liegen die zulässigen Perioden bei 64, 32, 21,3 und 16 Balken usw.; zwischen 16 und 21,3 Balken ergibt sich nur eine Auflösung von 5 Balken, 31 Prozent relativ zum 16-Balken-Zyklus.
 - Kurzfristige Marktzyklen mit Lineal und Bleistift zu suchen ist unsolide. Gewinne aus gelegentlichem Erfolg werden von vielen Verlusten aus der untauglichen Methode ausgelöscht.
 - Trader messen die Abstände benachbarter Gipfel und projizieren sie in die Zukunft, um das nächste Top vorherzusagen, und ebenso die Abstände der Böden für das nächste Tief.
+- Techniken, die als gültig und verlässlich gelten, die Zukunft zu datieren, bleiben fragwürdig, auch wenn sie erwünscht sind.
+- Zwei große Fallen des Wall-Street-Traders, Ungeduld und fehlende Perspektive, werden gedämpft, wenn die Orientierung an den seltenen künftigen Top- und Boden-Daten liegt und das Gewicht nicht auf dem aufgeblähten Heute liegt.
 
 ## Beispiele
 

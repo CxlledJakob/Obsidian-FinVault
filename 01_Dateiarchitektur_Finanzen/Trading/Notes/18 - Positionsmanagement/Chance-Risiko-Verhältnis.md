@@ -317,6 +317,11 @@ aktualisiert: 2026-12-15
 - Das angezeigte Ziel von 16 Punkten nach 30 gegen einen sofort bei etwa 12 7/8 gesetzten Stop, der den Verlust auf weniger als zwei Punkte abschneidet, stellt die Chancen 8 zu 1.
 - Das Verkennen von richtigem Timing und richtiger Aktienauswahl ist für die Mehrheit der Anleger wahrscheinlich eine ergiebigere Unglücksursache als alles andere.
 - Geduld und das Meiden von Engagements, bis die Aktien bereit sind zu laufen, erhöhen die Trefferquote, senken das Verlustrisiko und vermeiden Kapital, das selbst in der stärksten Hausse in Aktien gebunden ist, die sich nicht bewegen.
+- Erfolgreiches Trading ist nach Tharp und Pruden zu 40 Prozent Risikokontrolle und zu 60 Prozent Selbstkontrolle. Die Risikokontrolle teilt sich je zur Hälfte in Money Management und Marktanalyse, sodass die Marktanalyse nur etwa 20 Prozent ausmacht.
+- Die meisten Trader betonen die Marktanalyse, meiden die Selbstkontrolle und stufen die Risikokontrolle herab. Wer erfolgreich werden will, kehrt diese Rangfolge um.
+- Kursprognosen haben wenig mit erfolgreichem Trading zu tun. Entscheidend ist, festzustellen, wann das Risiko überwältigend zugunsten des Traders liegt, und dieses Risiko danach zu kontrollieren.
+- Was die meisten als Marktanalyse tun, prüft weder die Wahrscheinlichkeit von Gewinn und Verlust noch die Beträge, die gewonnen oder verloren werden können, und erzeugt damit kein Geschäft mit geringem Risiko.
+- Vor dem Öffnen müssen zumindest ungefähr zwei Größen feststehen: die Chance, mit dem Trade richtig zu liegen, und die Größe des möglichen Gewinns gegenüber dem möglichen Verlust. Fehlen sie, ist der Plan noch nicht fertig.
 
 ## Funktionsweise
 
@@ -514,6 +519,30 @@ aktualisiert: 2026-12-15
 - Der Stop liegt so viele Punkte vom Ausführungskurs, wie diese Rechnung verlangt. Läuft es günstig, wandert er, bis das Risiko sinkt, dann wegfällt und ein Teil des Papiergewinns gesichert ist.
 - Beim kurzen Schwung auf 3 bis 5 Punkte muss der erste Stop viel näher am Gefahrpunkt liegen als bei Zwischenschwingungen von 10 bis 20 oder mehr Punkten, weil der angezeigte Gewinn kleiner ist und das Kapital schneller umschlagen soll.
 - Stop-Orders werden nie so geändert, dass das Risiko größer wird. Jede Änderung verringert das Risiko, beseitigt es oder sichert einen Teil des Papiergewinns.
+- Konservativ ist das Leitprinzip der Point-and-Figure-Projektion: zuerst wird der Mindestpreis projiziert, und diese Mindestprojektion dient der Schätzung des Chance-Risiko-Verhältnisses.
+- Kauf-Test 9 verlangt, dass das geschätzte Aufwärts-Gewinnpotenzial mindestens dreimal so groß ist wie der Verlust, wenn der schützende Stop getroffen wird; das Ziel kommt vom Figure-Chart.
+- Verkaufstest 9 verlangt, dass der geschätzte Gewinn mindestens dreimal so groß ist wie das angezeigte Risiko; das Gewinnziel kommt vom Figure-Chart, die Platzierung der Stop-Order vom vertikalen Chart.
+- Beide Tests werden nach dem vorangehenden Move angewandt: die Kauf-Tests nach einem Rückgang, die Verkaufstests nach einem Anstieg.
+- Ein Ziel der Methode ist besseres Timing für eine Position im Vorgriff auf einen Move, bei dem ein günstiges Chance-Risiko das Eingehen rechtfertigt.
+- In Phase C der Akkumulation sind bei offenbar erschöpftem Angebot und bestimmtem Gefahrpunkt die Erfolgswahrscheinlichkeit gut und das Chance-Risiko günstig.
+- Der Secondary Test nach dem Shake-out ist der bessere Kauf, weil der Rücksetzer mit niedrigem Volumen einen spezifischen Niedrigrisiko-Stop am Shake-out-Punkt gibt.
+- Das Warten bis zum Verlassen der Range erhöht die Erfolgswahrscheinlichkeit und nutzt das Handelskapital; die Counts an den Punkten 7, 8, 11 und 13 bestimmen das Verhältnis vor dem Einstieg.
+- Trading Ranges bieten kurzfristig potenziell sehr günstige Chance-Risiko-Parameter, weil die Preisaktion dort gut definiert ist; die große Belohnung liegt im Trend aus der Range.
+- In der Distribution ist die Rally, die den Last Point of Supply testet, oft der bessere Short, weil verminderte Spanne und Volumen einen enger definierten Gefahrpunkt geben.
+- Zusätzliche Shorts in den Phasen C und D werden nur aufgestockt, wenn die Anfangspositionen im Gewinn sind.
+- Die neun klassischen Kauf-Tests und die neun neuen Reakkumulationstests verlangen ein Chance-Risiko von mindestens 3 zu 1.
+- Hohe Belohnung bei niedrigem Risiko wird mit der Checkliste der neun Tests beurteilt, auch wenn die Methode kein mechanisches System ist.
+- Die drei Ausstiegsstrategien sind nach Wünschbarkeit geordnet: Gewinnmitnahme bei klimaktischer Aktion in der Kurszielzone, Ausstieg bei wiederholten Belegen einer möglichen Trendwende, und erst danach der automatische Ausstieg am nachgezogenen Stop.
+- Die erste Strategie wird nicht dadurch automatisch, dass irgendwo in der Zielzone eine Order liegt; sie verlangt klimaktisches Volumen, das die Preisbewegung anhält.
+- Die Wyckoff-Literatur erwähnt Ausstiege nur beiläufig und widmet die meiste Aufmerksamkeit den verlustbegrenzenden statt den gewinnmaximierenden Ausstiegen.
+- Nachgezogene Stops unter oder über früheren wichtigen Wendepunkten sind für die Risikokontrolle der Methode wesentlich.
+- Stalking ist eine weitere Form der Risikokontrolle: den bestmöglichen Einstiegspreis auf der kleinsten brauchbaren Zeitebene suchen, etwa eine Intraday-Rally verkaufen oder einen Intraday-Rücksetzer kaufen. Das Market Profile ist dafür gebaut, andere technische Signale liefern dieselbe Information.
+- Der geübte Teilnehmer wartet, bis die Odds überwältigend günstig sind, und setzt wenig Energie ein, solange die Erfolgschance nicht hoch ist.
+- Unterstützt der Markt die Position, kann der Stop nachgezogen werden, um das Risiko zu senken oder einen Gewinn zu sichern. Geschieht nichts, verhält sich der Markt unerwartet oder ist der Trader unsicher, ist auszusteigen oder zumindest die Positionsgröße zu verringern.
+- Die goldene Regel lautet, Verluste kurz zu schneiden und Gewinne laufen zu lassen. Das Risiko zu planen ist längst nicht so wichtig wie eine Ausführung, mit der das Risiko tatsächlich kontrolliert wird.
+- Steigt die Volatilität nach dem Einstieg dramatisch, weil der Markt populär wird und Massenhysterie herrscht, kann viel Gewinnpotenzial da sein, das Risiko ist aber viel größer als der mögliche Gewinn. Das ist ein Grund, Gewinne mitzunehmen.
+- Die Analogien von General und Armee sowie von Creek und Ice erleichtern es, Geld aus dem Markt zu nehmen und wieder einzusetzen, wenn das Verhältnis von Belohnung zu Risiko günstig ist.
+- Ein Planungsstandard für die ersten sechs Monate 2007 war, ein Gewinn-zu-Verlust-Verhältnis von mindestens 3:1 zu halten.
 
 ## Risiken und Grenzen
 
@@ -634,6 +663,14 @@ aktualisiert: 2026-12-15
 - E-Mini-Short bei 1810, Gewinnziel 1790, Stop 1816, Risiko 6 Punkte. Ein Punkt ist 50 Dollar, das Risiko je Kontrakt also 300 Dollar plus Kommission und möglicher Slippage.
 - EGO-Daytrade: Long bei 9,51 Dollar, erstes Ziel 9,75 Dollar nahe der oberen Kanallinie des 25-Minuten-Charts, Stop bei 9,37 Dollar, nahezu 2:1.
 - Bei einem Ziel von etwa 1.000 Dollar kann ab 300 Dollar Buchgewinn der Stop auf Einstand gehen. Steigt der Buchgewinn auf 600 Dollar und soll ein Drittel geschützt werden, sichert der Stop 200 Dollar.
+- Bei Commerz liegt der Stop unter der Unterstützung bei 1 und das Ziel-Risiko-Verhältnis bei 3 zu 1, wenn auf dem Rücksetzer zur Nackenlinie nach dem hochvolumigen Anstieg im zweiten Quartal 1999 gekauft wird.
+- Bei AP Land ergibt ein Leerverkauf auf dem Rücksetzer bei 1,2, ein Gewinnpotenzial von 1,1 und ein Stop bei 1,5 ein Verhältnis von 3,67.
+- Bei der San Francisco Company riskierte ein Long bei 25 Dollar an Punkt 18 mit Stop knapp unter 19 Dollar 6 Dollar; der Count entlang der 25er-Linie ergab 31 Punkte Potenzial, also mehr als das Dreifache.
+- Ein Trade bei 31 Dollar verfehlte das Minimum, weil der Stop 3 Punkte entfernt bei 28 liegen müsste und der Reakkumulations-Count nur 8 Punkte betrug.
+- An Punkt 28 oder 31 lag das Verhältnis besser als 3 zu 1, ein Count von 14 gegen 3 bis 4 Punkte Risiko.
+- Der Ausstieg erfolgte bei 49 Dollar, obwohl 51 bis 57 offen waren, weil 49 die maximale Wirkung des Counts entlang 35 Dollar war und das Risiko die letzten acht Punkte nicht rechtfertigte; die Aktie lief danach auf 54.
+- Im San-Francisco-Fall wird um 32 Dollar short gegangen, der Stop liegt bei 36 Dollar oder knapp über 35 Dollar. Die Point-and-Figure-Zählung entlang des Niveaus von 32 Dollar ergibt 11 Punkte und reicht gerade aus, um die Wyckoff-Vorgabe von 3:1 Reward zu Risk zu erfüllen. Die Abwärtsziele liegen zwischen 24 und 21 Dollar.
+- Stalking am Punkt 3, nach einem nicht bestätigten Hoch bei 35 Dollar, soll das Whipsaw-Risiko klein halten und die Handlung vorbereiten.
 
 ## Unterschiedliche Quellenpositionen
 

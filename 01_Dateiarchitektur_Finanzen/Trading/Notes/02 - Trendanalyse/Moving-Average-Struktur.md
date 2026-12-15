@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-15
 ---
 
 # Moving-Average-Struktur
@@ -38,6 +38,12 @@ aktualisiert: 2026-12-13
 - Ein zentrierter gleitender Durchschnitt bildet Trendwechsel genauer ab und löst Signale weniger rechtzeitig aus. Ein nicht zentrierter löst Kauf- und Verkaufssignale aus, wenn der Preis ihn kreuzt.
 - Je kürzer die Zeitspanne, desto größer die Empfindlichkeit. Je länger die Zeitspanne, desto bedeutsamer das Signal.
 - Richtungswechsel eines gleitenden Durchschnitts sind bedeutsamer als Kreuzungen und weniger rechtzeitig.
+- Ein gleitender Durchschnitt filtert alle Schwankungen heraus, die gleich lang oder kürzer sind als seine Zeitspanne.
+- Zwei geeignet gewählte gleitende Durchschnitte, einer vom anderen subtrahiert, isolieren eine einzelne Welle, ohne dass längere oder kürzere Wellen die Lesart stören.
+- Die Richtung der Welle, die länger ist als die untersuchte, setzt den Trend; ist dieser Trend aufwärts, kommen die Zyklusgipfel spät, ist er abwärts, kommen sie früh.
+- Gleitende Durchschnitte sollen um die Hälfte ihrer Zeitspanne zurückgesetzt gezeichnet werden: der Mittelpunkt eines 200-Tage-Durchschnitts der Dow Jones Industrials liegt bei 100 Tagen, der letzte Punkt gehört 100 Tage zurück auf den Chart.
+- Gleitende Durchschnitte hinken dem Markt hinterher; ihre Platzierung auf der aktuellen Zeit in den meisten Aktiencharts ist theoretisch falsch.
+- Gleitende Durchschnitte auf Aktiencharts sind Projektionen des künftigen Trends und sind ähnlich zu lesen wie einfache Trendlinien.
 
 ## Voraussetzungen
 

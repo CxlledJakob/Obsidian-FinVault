@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-15
 ---
 
 # Ankereffekt
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-01
 - Der Ankereffekt ist eine Heuristik zur Mengenschätzung: Aus vorläufiger Information wird eine erste Schätzung, der Anker, gebildet, danach wird sie anhand weiterer Information nach oben oder unten angepasst.
 - Anchoring ist die Tendenz, die zuerst gelernte Information überzugewichten.
 - Der Ankereffekt, im Glossar auch Adjustment Effect, bedeutet, sich zu stark auf ein Informationsstück zu stützen und die eigene Sicht bei neuer Information nur teilweise zu aktualisieren.
+- Debbie Galant nennt Anchoring 1995 in Institutional Investor als Theorie der Behavioral Finance: Hat ein Anleger einmal eine Entscheidung über die Aussichten einer Aktie getroffen, beherrscht diese Entscheidung weiter, auch wenn frische Evidenz dagegen spricht.
 
 ## Kernaussagen
 
@@ -98,6 +99,8 @@ aktualisiert: 2026-12-01
 - Viele Anleger nutzen routinemäßig 10 Prozent als Allzweck-Diskontsatz, unabhängig von der Art der Anlage. Zehn Prozent ist eine runde, leicht merkbare Zahl, aber nicht immer eine gute Wahl. Klarman nennt die Wahl des Diskontsatzes ein Beispiel dafür, dass Anleger zur Vereinfachung neigen.
 - Private-Market-Value stützt sich auf die Multiples zuletzt beobachteter vergleichbarer Transaktionen. Diese Multiples ändern sich über die Zeit, und die Bewertung kann seit der letzten ähnlichen Transaktion eine andere sein.
 - In der zweiten Hälfte der 1980er verließen sich Anleger auf Private-Market-Values, die nicht mehr die Preise kluger und vorsichtiger Geschäftsleute waren, sondern die Preise, die ein junkbondfinanzierter Käufer zahlen mochte.
+- Im San-Francisco-Beispiel ist die obere Zielzone um 49 Dollar der Ankerpunkt, der Maßstab und der Referenzpunkt des Traders. Die Visualisierung dieses Ziels, erleichtert durch die markierten Ziele auf dem Point-and-Figure-Chart, macht das Niveau zu einer zwingenden Zukunft und stützt das Sitzenbleiben.
+- Die im Chart aufgezeichnete Preishistorie kann zu einem lähmenden Ballast werden, der schwer zu überwinden ist.
 
 ## Funktionsweise
 

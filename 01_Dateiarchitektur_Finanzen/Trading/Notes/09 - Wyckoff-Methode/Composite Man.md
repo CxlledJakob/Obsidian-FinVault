@@ -22,6 +22,8 @@ aktualisiert: 2026-12-15
 - Die Insider, Specialists, großen Operatoren und Market Maker werden als die Seite gelesen, der man folgt: kaufen, wenn sie kaufen, und verkaufen, wenn sie verkaufen.
 - Der Composite Man sitzt der Theorie nach hinter den Kulissen und manipuliert die Aktien zum Nachteil dessen, der das Spiel nicht so versteht, wie er es spielt, und zu dessen großem Gewinn, wenn er es versteht.
 - Ist man beim Wort Manipulator empfindlich, lässt sich mit derselben Kraft und Wirkung Composite Operator einsetzen.
+- Wyckoff nannte den Composite Man nach Tabell die Summe der Interessen, die auf den Markt wirken.
+- Der Composite Man fasst die großen Interessen zusammen, deren Kauf oder Verkauf hinreichend zentriert ist und besser informiert ist als der ungeschulte Anleger: Trust Companies, Banken, Mutual Funds, Investment Trusts, Investment Companies, Hedge Funds, Specialists und Position Brokers.
 
 ## Kernaussagen
 
@@ -82,6 +84,49 @@ aktualisiert: 2026-12-15
 - Wer auf den Charts verfolgt, wie dieser Operator sich bewegt, lässt ihn für sich arbeiten und verdient an dessen Aufwand.
 - Der beste Kauf ist, wenn alle Aktien zusammen fallen, der beste Verkauf, wenn der ganze Körper der Aktien stark ist.
 - Die Methode steht auf Grundsätzen, die wirkliche Operatoren mit beruflicher Erfahrung benutzen, nicht auf Theoriebrocken von Marktbriefschreibern, Statistikern und selbsternannten Experten. Die zugrunde liegenden Grundsätze sind so alt wie der Markt selbst.
+- Er ist synonym mit dem Gesetz von Angebot und Nachfrage; das Marktgeschehen ist das Nettoergebnis der Motive, Ziele, Hoffnungen und Ängste aller Käufer und Verkäufer.
+- Gleichbedeutend gebraucht werden the market, the sponsor, the operator und they.
+- Wyckoff stützte ihn auf James R. Keene, Russell Sage, Edward H. Harriman und Jesse Livermore; Lefèvres Reminiscences of a Stock Operator ist ein Modell des Composite Operator.
+- Alle Schwankungen sind so zu lesen, als stammten sie von einem Mann, der hinter den Kulissen eine Aktie zu seinem Vorteil spielt; ob die Moves künstlich waren, ist gleichgültig.
+- Er plant, führt aus und schließt seine Kampagnen ab und schafft einen breiten Markt, indem er seine Aktie auf dem Ticker Tape bewirbt.
+- Der Austausch mit dem Publikum hat zwei Schritte: erst löst er über Tape, Nachrichten und Gerüchte eine Aktion aus, dann testet er, ob die Reaktion seinen Erwartungen genügt.
+- Gelingt die Gefolgschaft, folgt Akkumulation und Markup oder Distribution und Markdown; scheitert sie, wechselt er die Seite oder verschiebt die Aktion, bis das Publikum eine neue Gelegenheit aufsetzt.
+- Ein Preistrend hält, solange ein Reservoir öffentlicher Käufer oder Verkäufer besteht, und endet, wenn diese Käufe oder Verkäufe erschöpft sind; er stimuliert wiederholt, bis die Nachzügler sich verpflichtet haben.
+- Die Rollen sind Composite Man als Innovator, Floor Trader und professionelle Spekulanten als Early Adopters, das Publikum als Mehrheit und die Laggards.
+- Jemand besitzt immer ein Wertpapier; eine Seite jeder Transaktion hat die Aussicht auf Gewinn, die andere auf Verlust, tatsächlich oder als entgangene Gelegenheit.
+- Im klassischen Ideal waren vier bis sechs gute Kauf- und Verkaufsgelegenheiten im Kalenderjahr vorgesehen; die Spanne lässt sich auf Intraday, Woche, Monat oder andere Zeitrahmen lockern.
+- Er handelt auf der Bullenseite und auf der Bärenseite für den eigenen Gewinn, indem er eine öffentliche Gefolgschaft anzieht.
+- Die Wyckoff-Methode ist eine Urteilsmethode: der Markt ist organischer als mechanistisch, und über 100 Jahre fortlaufender Nutzung hat sie sich für Aktien, Anleihen, Währungen und Rohstoffe weltweit gehalten.
+- Die drei Wyckoff-Gesetze zusammen beleuchten die Absichten des smarten Geldes, des Composite Man.
+- Das Gesetz von Ursache und Wirkung zeigt das Ausmaß der Vorbereitung der folgenden Kampagne, die der Composite Man führen wird.
+- Der Verlust von Angebot zeigt die Absicht des Composite Man, die Kampagne jetzt nach oben oder nach unten auszuführen.
+- Die Richtung aus der seitlichen Vorbereitungszone wird oft durch die Divergenzen des Gesetzes von Aufwand gegen Ergebnis vorweggenommen.
+- Der Composite Man testet an den Grenzen einer Trading Range. Im San-Francisco-Chart entwickelt sich von Punkt 7 bis 15 eine solche Range, und der Anstieg von Punkt 14 nach 16 zeigt an, dass er den Markt testen kann.
+- An diesem Test werden mit den neun Wyckoff-Kauf-Tests objektiv, systematisch, gründlich und leidenschaftslos eine Low-Risk-Idee entwickelt. Zur Kontrolle wird der Chart umgekehrt, sodass ein Bullenmarkt bärisch aussieht oder umgekehrt.
+- Sind an Punkt 18 alle neun Kauf-Tests bestanden, ist der Trader verpflichtet zu kaufen. Der Rücklauf zum Ausbruch nahe Punkt 18 und mehrere ruhige Preis- und Volumentage um 25 Dollar machen den Kauf vergleichsweise leicht. Unmittelbar danach gapt der Kurs nach oben, und der Kauf ist prompt und aggressiv.
+- Der Composite Man ist in einem sehr realen Sinn der Markt und deshalb immer im Takt mit ihm. Charts aus seiner Sicht zu lesen gibt automatisch einen Timing-Vorteil. Er spielt dabei verschiedene Rollen.
+- Als Händler sammelt er eine Linie, führt das Markup, verteilt an der Spitze und liquidiert in der Markdown-Phase weiter. Für diesen Zyklus wird er zum Manipulator und nutzt Ticker, Tipps, Klatsch und Nachrichten, um eine öffentliche Gefolgschaft von Käufern oder Verkäufern mitzuziehen.
+- Er muss jederzeit wie ein Meisterhändler handeln und Realist sein gegenüber den wirklichen und latenten Kräften von Angebot und Nachfrage.
+- Unter den Innovatoren, dem smarten Geld, den starken Händen und den besser informierten, fähigsten Tradern, plant und bereitet er seine Kampagnen. Innovatoren und frühe Übernehmer haben das Können und die emotionale Disziplin, die sie Kampagne für Kampagne auf die Gewinnerseite setzen.
+- Die Nachzügler, die Odd-Lotter, kommen erst in der Endphase, gezogen von wiederholt steigenden Kursen und dem Trubel guter Nachrichten. Dann wechselt er per Saldo vom Kaufen zum Verkaufen, und distributionelle Verkäufe legen sich über Titel und Gesamtmarkt.
+- Wyckoff: Der Composite Man plant, führt aus und schließt seine Kampagnen sorgfältig. Drei Gesetze, neun Tests und die Schemata sind dazu da, seinen Spuren zu folgen, und sie spiegeln sein Handeln.
+- Er verlässt sich beim Kauf und Verkauf auf sein eigenes Urteil und wird so unbewusst kompetent, dass er ohne sichtbare Berechnung ausführt.
+- Steigende Böden oder fallende Hochs in einer horizontalen Trading Range sind zwingende Evidenz, dass seine Akkumulation oder Distribution Erfolg hat. Er vergleicht ständig die Kauf- und Verkaufswellen.
+- Wirksame Ausstiege sind sein Zahltag. Ausstiegsstrategie 1 ist das Erreichen eines Kursziels, Ausstiegsstrategie 2 das Verlassen einer schwächelnden Position. Den offenen Trade von gut nach schlecht umzurahmen motiviert stark zum Abbruch.
+- Den Großteil des Verkaufs erledigt er auf dem Weg nach unten in der Markdown-Phase. Eine abgeschlossene Kampagne führt dazu, Markt oder Aktie für die nächste zu präparieren. Zeigen die Zeichen die Reifestufe, erschöpfen seine Manipulationen die Reste der Nachfrage.
+- Wer seine Fähigkeiten und Haltungen nicht leicht übernimmt, braucht das strenge Regime der Zehn Aufgaben, um der Versuchung zu widerstehen, den Trade vorzeitig abzubrechen.
+- Selbst er kann sich einreden lassen, im Chart etwas zu sehen, das nicht da ist. Das Gegenmittel ist, die Charts zu invertieren.
+- Nicht alle Züge des Composite Man lassen sich erkennen, und nicht alle Marktzüge stammen von ihm.
+- Für den Tape- und den Chartleser ist gleichgültig, ob die Züge echt oder künstlich sind, also aus Käufen und Verkäufen des Publikums und langfristiger Investoren oder aus dem Handel von Tradern stammen.
+- Die meisten wichtigen Trades im Markt werden vorbereitet, ausgeführt und abgeschlossen.
+- Der Composite Operator führt Bullen- und Bärenkampagnen zu eigenem Gewinn und zieht dafür eine öffentliche Gefolgschaft an.
+- Wyckoff weist an, an Charts die Preis- und Volumenbeziehungen über die Zeit zu studieren, um die Motive des Composite Man zu erkennen.
+- Seine Handlungen wirken, weil die Teilnehmer von Angst oder Gier in einem Umfeld von Risiko und Unsicherheit getrieben werden.
+- An Böden und Tops der Trading Ranges steigt das professionelle Interesse ein; der Composite Man nimmt dort Schnäppchen von öffentlichen Verkäufern auf, die glauben, die Preise würden viel tiefer fallen, und die deshalb eilig abgeben.
+- Das zeigte sich in den Charts Euro/US-Dollar und Australischer Dollar/US-Dollar.
+- Die Charts geben das Gefühl, wann der Composite Man kommt, um den Dollar zu kaufen oder zu verkaufen.
+- Seine Vorbereitung ähnelt den idealen Wyckoff-Schemata; wer weiß, dass die Charts dazu neigen, direkt mit diesen Idealen zu gehen, urteilt sicherer, was er vorbereitet und was logisch sein nächster Zug ist.
+- Hat der kanadische Dollar ein Top gebildet und läuft abwärts, ist zu erwarten, dass der Composite Man an das Publikum verkauft, das glaubt, Schnäppchen zu kaufen, und diese Kampagne kann bis zum Kursziel 135 weiterlaufen.
 
 ## Funktionsweise
 
@@ -104,12 +149,28 @@ aktualisiert: 2026-12-15
 - Der professionelle Drive auf 72 fing Stop-Loss-Orders um 74 in genügender Menge, um wichtige Short-Linien mit Gewinn zu decken, ohne genug Liquidation für einen allgemeinen Zusammenbruch zu induzieren.
 - Die Erholung von 28 Punkten von 273 auf 301 war dazu angelegt, alle Shorts hereinzuschrecken, bevor der wirkliche Rückgang kam; dort vollendet sekundäre Verteilung die Bullenkampagne.
 - Hypodermics scheinen nötig, um die Preise auf dem Verteilungsniveau zu halten, und die Aufwärtsstöße im Durchschnitt wanderten rotierend durch schnell laufende, hochpreisige Aktien, während der Hauptteil träge reagierte.
+- Der alte Techniker war nach Tabell deterministisch: Er war sicher, dass größere Kräfte wie der Composite Man am Werk sind, die er nicht steuern, aber erkennen kann.
+- James Keene, Floor-Trader an der New York Stock Exchange, behauptete, keine Regeln zu haben und nach Intuition zu kaufen und zu verkaufen; Wyckoff beobachtete solche Operatoren und kodifizierte ihre besten Praktiken zu seiner Methode der technischen Analyse und der Kunst der Spekulation.
+- In der Trading Range gliedert Wyckoff die Operationen des Composite Man in Phase A, Stopping the Trend, Phase B, Building the Cause, Phase C, Testing, und Phase D, Defining the Trend.
+- Als Ideal des vollständigen Traders drängt er zuerst die schwachen Halter durch einen geförderten panischen Abverkauf heraus, hält die Kurse niedrig und kauft seine Linie vom müden und ängstlichen Publikum, dann erzeugt er den Ausbruch nach oben bei gutem Volumen und beginnt das Markup.
+- Im bullischen Markup lockt er Käufer von der Seitenlinie in den Markt und in die Aktie, bietet entlang des Anstiegswegs mit Bedacht Unterstützung, um den Optimismus zu halten, und verkauft bei reifendem Anstieg sein Lager an ein gieriges und uninformiertes Publikum, das auf weitere Kurssteigerung hofft.
+- Wer die Rolle des Composite Operator spielt, gewinnt aus den Charts einen beherrschenden Blick auf das Marktverhalten und ein Werkzeug der Selbstdisziplin.
+- In der Markup-Phase will er das gesamte darüber liegende Angebot aufnehmen und mit schnellen Anstiegen über alle bisherigen Hochs Aufregung erzeugen, um Publikum anzuziehen.
+- An Punkt 3 kann er seine Longs abgeben, weil der kleine Nettoanstieg über das vorige Hoch bei niedrigerem Gesamtvolumen eine erschöpfte bullische Gefolgschaft anzeigt.
+- Der hochvolumige Selling Climax kurz nach Punkt 4 zeigt, dass er seine Leerverkäufe deckt und long geht.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Um den Composite Man zu verstehen, soll der Trader in seine Fußstapfen treten und Empathie kultivieren: den Markt aus seiner Sicht sehen, fühlen und hören.
+- Charts werden gelesen, um das Verhalten der Aktie und die Motive der dominierenden Gruppen zu beurteilen.
+- Die Leitfragen sind: Was ist sein Motiv, was würde ich an seiner Stelle tun, bereitet er etwas vor, führt er es aus oder schließt er es ab, und was versucht er dem Publikum anzutun und zu welchem Zweck.
+- Auf der Bärenseite drückt er die Preise und verbreitet bärische Nachrichten, um das Publikum in den Verkauf zu paniken.
+- Die Action Sequence lässt das Motiv des Composite Operator beurteilen und dann bestimmt handeln: kaufen, verkaufen oder neutral bleiben.
+- An Punkt 1 testet er die Bereitschaft zum Anstieg, indem er unter die frühere Unterstützung dringt, um öffentliche Verkäufer anzulocken.
+- In der zweiten Sequenz hat der Markt alle sichtbaren Widerstände überwunden und ist im Markup. Seine Absicht scheint zu sein, den gesamten Überhang zu absorbieren. Auf dem Rücklauf-Test oder danach ist ein zweiter Kauf möglich.
 
 ## Regeln und Kriterien
 

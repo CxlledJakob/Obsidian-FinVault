@@ -23,6 +23,7 @@ aktualisiert: 2026-12-15
 - Unterstützung ist ein Preisniveau, an dem Kauf stark genug ist, einen Abwärtstrend zu unterbrechen oder umzukehren. Sie liegt wie ein Boden unter dem Preis.
 - Eine Support Line kennzeichnet den Anstiegswinkel eines Bullen-Swings durch zwei aufeinanderfolgende Unterstützungspunkte, die Tiefs zweier aufeinanderfolgender Reaktionen.
 - Eine Oversold-Position-Line läuft parallel zur Supply Line durch das erste Reaktionstief zwischen zwei aufeinanderfolgenden Rallyhochs.
+- Unterstützung ist das Preisniveau, auf dem die Käufer eintreten, die Angebote absorbieren, die Verkäufer überwältigen und die Preise nach oben schieben; das gilt auch für die seitliche Preisaktion.
 
 ## Kernaussagen
 
@@ -244,6 +245,17 @@ aktualisiert: 2026-12-15
 - Um 401 bis 400 erscheint Unterstützung ungefähr dort, wo der 3-Punkt-Chart sie angekündigt hatte, bevor auf der Rally nach 413 neues Angebot kommt.
 - Am 3. und 4. September holen die Bären durch die kritischen Unterstützungen vom 28. und 29. August keine Liquidierung guter Qualität; die Aktivität bleibt sehr klein, die Titel sind knapp, der Rücksetzer ist technisch abgeschlossen und bereitet einen neuen Anstieg vor.
 - Die Bildunterschrift zur Unterstützungszone nennt die Fähigkeit, Angebote zu absorbieren, und die Entwicklung von Stärke, sichtbar in der Bandaktion vor der Wendung des mittleren Trends.
+- Bei Engelhard wird die horizontale Unterstützung bei 49 Dollar gezogen, nachdem der Anstieg bei 62 Dollar entschieden gestoppt wurde.
+- Der Last Point of Support ist der letzte Punkt, an dem auf einer Reaktion Unterstützung angetroffen wurde; im Merrill-Lynch-Beispiel ist das 72 Dollar nach dem Ausbruch bei 77 Dollar.
+- Von diesem Unterstützungspunkt werden die Ursache auf dem Figure-Chart gemessen und die Long-Position eröffnet.
+- Preliminary Support und der Last Point of Support liegen oft auf demselben Preisniveau.
+- Bei längerfristigen Counts liegt dieser Unterstützungspunkt oft auf dem ursprünglichen Climax-Niveau und wird zuerst geprüft, weil der Count von dort gewöhnlich gültiger ist.
+- Zur Wyckoff-Analyse werden horizontale Unterstützungs- und Widerstandslinien sowie Supply-Linien und Oversold-Linien gezeichnet und Balken- mit Figure-Charts koordiniert.
+- Weiter steigende Wochentiefs zeigen, dass der Composite Man die Angebote aufnimmt und dem Markt Unterstützung leiht.
+- Solche Unterstützung beruhigt das Publikum und bereitet die öffentliche Gefolgschaft auf dem von ihm gelegten Weg vor.
+- Entlang des steigenden Pfads bietet der Composite Operator mit Bedacht Unterstützung, um den Optimismus zu halten.
+- Bei 42 Dollar, nach einer Korrektur von 50 Prozent des Anstiegs vom Tief bei 34 Dollar auf 50 Dollar, wirkte der alte Widerstand entlang der Hochs des vorigen Handels als Unterstützung.
+- Die Stops der Käufe werden auf knapp unter den vorhergehenden Unterstützungspreis angehoben.
 
 ## Funktionsweise
 
@@ -262,6 +274,9 @@ aktualisiert: 2026-12-15
 - Kleine Unterstützung lässt den Trend pausieren, große lässt ihn drehen. Trader kaufen an der Unterstützung, und diese Käufe machen die Wirkung zur sich selbst erfüllenden Erwartung.
 - Unterstützung gibt es, weil Erinnerung, Schmerz und Bedauern die Menge an früheren Umkehrniveaus wieder kaufen lassen.
 - Im Aufwärtstrend wird der Ausbruchspunkt zur Unterstützung, weil Bären dort Shorts decken wollen und Bullen die verpasste Kaufchance nachholen.
+- Die Demand Line oder Grundtrendlinie verbindet die aufsteigenden Tiefs, im Beispiel C und E, und ist eine Linie aufsteigender Unterstützungspunkte.
+- Die Korrektur nach einem Throw-over trägt den Preis zurück auf das Niveau, auf dem Käufer wieder Gebote für die zum Verkauf stehende Aktie abgeben.
+- Der Last Point of Support ist der letzte Unterstützungspunkt am Ende des Rücksetzers auf den Ausbruch.
 
 ## Voraussetzungen
 
@@ -381,6 +396,8 @@ aktualisiert: 2026-12-15
 - Der Stop des Longs vom 6. März liegt unter dem Januartief.
 - Bei G trifft der steile letzte Abschnitt des Falls von D ein früheres Unterstützungsniveau und schafft die Möglichkeit einer überverkauften Lage. Die Position 3 wird zum Streichen vorbereitet, aber noch nicht ausgeführt; das Volumen ist auf dem Fall eher scharf gestiegen.
 - Die ersten zwei Wochen wirken wie eine kleine Trading Range zwischen 30 und 34; 30 ist der untere Bezug der Halbweg-Rechnung.
+- Im Engelhard-Beispiel wird die horizontale Unterstützung bei 49 Dollar gezogen, nachdem der Anstieg bei 62 Dollar gestoppt wurde.
+- Im Merrill-Lynch-Chart liegt der Last Point of Support bei 72 Dollar, nach dem Ausbruch bei 77 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

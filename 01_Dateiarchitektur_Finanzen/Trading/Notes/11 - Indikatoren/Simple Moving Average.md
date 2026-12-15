@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Simple Moving Average
@@ -230,6 +230,13 @@ aktualisiert: 2026-12-14
 - Drei Durchschnitte deutlich verschiedener Zeitspannen, die zusammenlaufen, zeigen ein Gleichgewicht von Käufern und Verkäufern und einen Preis, der vor einer relativ großen Bewegung in eine der beiden Richtungen steht.
 - Einen Durchschnitt vorzuziehen, senkt die Zahl der Whipsaws, und ein Teil der Signale kommt weniger rechtzeitig. Sorgfältig gewählte Zeitspanne und Vorziehperiode machen das zu einem guten Ansatz.
 - Werden eine Trendlinie und der gleitende Durchschnitt ungefähr gleichzeitig durchstoßen, verstärken sich beide Ereignisse.
+- Ned Davis ergänzte den 200-Tage-Durchschnitt der großen Aktienindizes, um den Primärtrend kalt und nüchtern zu bestimmen.
+- Abbildung 1.6 setzt einen Bullenmarkt, wenn drei große Marktindizes über ihrem jeweiligen steigenden 200-Tage-Durchschnitt liegen, und einen Bärenmarkt, wenn drei große Indizes unter ihrem jeweiligen fallenden 200-Tage-Durchschnitt liegen.
+- Ned Davis trat für den 200-Tage-Durchschnitt als kaltes, nüchternes Urteil des Marktes ein.
+- Die von Harvey Krow geänderte Moving-Average-Regel des Primary Trend Projector: Bullenmarkt, wenn mindestens zwei der drei Dow-Durchschnitte, Industrie, Transport und Versorger, über ihren steigenden 200-Tage-Linien liegen, und umgekehrt für Bärenmärkte. Alles dazwischen ist ein Trading-Range-Signal. Dieselben Regeln gelten für NASDAQ, S&P 500 und Dow Industrials.
+- Weitere Bestätigung eines Bullenmarkts: NASDAQ und S&P 500 liegen beide über ihrem jeweiligen steigenden 200-Tage-Durchschnitt, zusätzlich zum gemeinsamen Aufwärtstanz.
+- Die Bullenbestätigung verlangt zusätzlich zum gemeinsamen Aufwärtszickzack von S&P 500 und NASDAQ, dass mindestens zwei von drei Standarddurchschnitten über ihren steigenden 200-Tage-Linien liegen. Die Bärenbestätigung verlangt mindestens zwei von drei unter ihren fallenden 200-Tage-Linien.
+- Das Entscheidungsformular erfasst für S&P 500, NASDAQ und DJIA, ob der Index über oder unter dem 200-Tage-Durchschnitt liegt und ob dieser steigt, flach ist oder fällt.
 
 ## Risiken und Grenzen
 

@@ -25,6 +25,7 @@ aktualisiert: 2026-12-15
 - Eine Trading Range ist das Bracket, also der Balance-Bereich, in den jeder Trend mündet und aus dem später wieder eine Form von Trend wird.
 - Eine mehrtägige Trading Range ist dasselbe wie eine Balance Area oder ein Trading Bracket.
 - Eine neutrale Position entsteht, wenn keine definite Anzeige für einen Move in eine Richtung vorliegt oder Zweifel besteht, ob die Aktie entschieden in eine Richtung laufen kann.
+- Als dritter Primärtrend neben Bullenmarkt und Bärenmarkt wird ein Trading-Range-Markt angenommen.
 
 ## Kernaussagen
 
@@ -96,6 +97,37 @@ aktualisiert: 2026-12-15
 - Volumen entscheidet, ob eine Trading Range Absorption, neue Nachfrage für einen weiteren Anstieg, oder erneute Distribution, neues Angebot für einen weiteren Rückgang, darstellt.
 - Figure Charts lassen besonders in einer ausgedehnten Stauzone im Zweifel, solange das Volumen nicht sagt, ob Akkumulation, Distribution, Absorption, Angebot oder eine neutrale Lage vorliegt.
 - Ein Move mit drei Monaten Vorbereitung hat wahrscheinlich ein ehrgeizigeres Ziel als einer mit drei Wochen; eine Akkumulation über ein oder zwei Jahre hat ein stärkeres Fundament als eine über ein oder zwei Monate.
+- Wyckoff gilt als Meister der Trading Range; die Methode nutzt sie, um überlegene Einstiege zu diagnostizieren und das wahrscheinliche Ausmaß des künftigen Preistrends zu prognostizieren.
+- Die Phasen im Schema der Akkumulation oder Distribution sind Phase A, Stopping the Trend, Phase B, Building the Cause, Phase C, Testing, und Phase D, Defining the Trend.
+- Punkt A markiert, wo ein herrschender Trend gestoppt wurde und ein Seitwärtstrend oder eine Trading Range entstand.
+- Ein Trend bleibt in Kraft, bis definite Zeichen das Ende zeigen; manchmal werden diese Enden Umkehrpunkte, häufiger sind Marken wie Punkt A der Ausgang einer seitlichen Trading Range, der später Fortsetzung oder Umkehr in die Gegenrichtung folgt.
+- Die horizontalen Formationen der Trading Range auf dem Figure Chart sind die Ursache, und der Trend, der die Range verlässt, ist die Wirkung.
+- Die Ursache entsteht in den auf- und ablaufenden Kauf- und Verkaufswellen einer Trading Range und wird auf dem Figure-Chart gemessen und als Wirkung projiziert.
+- Die Kraft der Akkumulation oder Distribution innerhalb der Range arbeitet sich im folgenden Trend aus der Range heraus aus.
+- Zuerst wird auf dem Balkenchart die Vollendung einer horizontalen Akkumulations- oder Distributionsformation erkannt, erleichtert durch Action und Test aus Ausbruch und Rücklauf zum Ausbruchspunkt.
+- Im Merrill-Lynch-Chart ist die Spanne von 65 bis 72 Dollar nach dem Anstieg von 54 auf 81 Dollar eine Reakkumulationszone, weil Ausbruch und Test die Wiederaufnahme des Aufwärtstrends bewiesen.
+- Bei Engelhard begrenzen der Widerstand bei 62 Dollar und die Unterstützung bei 49 Dollar die Distributions-Range; die Abwärtswirkung wird entlang 59 Dollar gemessen.
+- Die inverse Schulter-Kopf-Schulter von 2002 bis 2003 ist die Akkumulations-Range, aus der der Bullenmarkt von März bis Juni 2003 startete.
+- Die Micron-Charts illustrieren die Analyse von Trading Range und Trend mit dem Schwerpunkt auf dem Ausstieg: das Ziel 28 bis 32 wurde verfehlt, und nach dem Bruch der Aufwärtstrendlinie begründen leichtes Volumen und enge Spanne auf dem zweiten Versuch nach 18 Dollar den Ausstieg.
+- Trading Ranges sind Orte, an denen der vorige Move gestoppt ist und relatives Gleichgewicht zwischen Angebot und Nachfrage herrscht; dort entwickeln sich die Kampagnen als Vorbereitung des folgenden Trends und bauen eine Ursache auf.
+- Der Aufbau braucht Zeit, und weil die Preisaktion dort gut definiert ist, bieten Ranges günstige kurzfristige Chancen; die große Belohnung liegt in der Teilnahme am Trend aus der Range.
+- Erfolgreich ist, wer Richtung und Ausmaß des Moves aus der Range vorausnimmt; die Phasen innerhalb der Range geben dafür die Leitlinien.
+- Die neun Tests definieren, wann die Range endet und Markup oder Markdown beginnt, also wann sich die Linie des geringsten Widerstands definiert.
+- In einem engen Markt, der sich nur in einer engen Spanne bewegt, wird die nächste große Bewegung nicht vorweggenommen; Interesse entsteht erst, wenn der Preis die Grenze der get-nowhere-Preise in einer Richtung durchbricht.
+- Schematic 1 ist ein idealisiertes Modell der Akkumulation und nicht alle Varianten; ein Selling Climax stärkt den Fall, bestätigt die Akkumulation aber nicht.
+- Die Schemata 2 und 3 sind nur zwei Varianten der Distribution; die Analyse ist weitgehend die Umkehrung, und Distribution wird im Allgemeinen kürzer vollzogen als Akkumulation.
+- In Phase B gibt es keinen entscheidenden Trend, die frühen Schwünge sind weit und das Volumen größer und unregelmäßiger, und näher am Verlassen der Range nimmt das Volumen ab.
+- Springs liegen am Boden einer Akkumulations-Trading-Range. Jumps und Backups, Ausbrüche und Rückläufe, liegen an ihrer Oberkante.
+- Der Upthrust dient dem Short nahe der Oberkante einer Distributions-Trading-Range. Am unteren Rand eines Distributionsmusters liegen der Breakdown und sein Test.
+- Steigende Böden oder fallende Hochs innerhalb einer horizontalen Trading Range sind zwingende Evidenz, dass der Eingriff des Composite Man in Akkumulation oder Distribution Erfolg hat.
+- Von Januar bis August 2005 bereitete sich der Markt in einer Trading Range entweder auf ein Markup oder auf einen Abwärtstrend vor. In diesen Wochen war Geduld nötig.
+- Punkt 1 ist ein Eindringen unter die frühere Unterstützung innerhalb dieser Range, angelegt, um öffentliche Verkäufer anzulocken, und danach der Ausgangspunkt des Spring.
+- Trading Ranges sind an Böden und Tops bedeutsam, weil dort das professionelle Interesse einsteigt, während Wyckoff für das große Bild und den Primärtrend gewählt wird, da Währungen trendieren.
+- Die verwendeten Charts zeigten das volle Spektrum von Akkumulations- und Distributions-Trading-Ranges, auf die Wyckoff-Prinzipien angewandt wurden.
+- Am Ende einer Trading Range sind nach dem Ausbruch nach oben der Secondary Test, das Backup to the Edge of the Creek oder der LPS die Einstiege; nach dem Bruch unter die Unterstützung einer Distributions-Range ist es die Rally zurück zum Ice.
+- Creek- und Ice-Analogien machen im Seitwärtsmarkt einen großen Unterschied, weil sich mit ihnen die Geschichte leichter lesen lässt, die der Markt erzählt.
+- Zyklen zeigen, wo man in Trends und Trading Ranges steht und wie weit die Bewegungen reichen.
+- Konsolidierungen sind natürliche Teile der Märkte: wie ein General lässt der Markt die Truppe ruhen, wartet auf Nachschub und Reserven und festigt die Gewinne, bevor er wieder vorstößt.
 
 ## Funktionsweise
 
@@ -107,6 +139,7 @@ aktualisiert: 2026-12-15
 - Neutral ist sie auch, wenn Preisbewegung und Volumen so widersprüchlich oder ergebnislos sind, dass Zweifel bleibt; wenn eine Rally oder Reaktion nur vorläufig, nicht überzeugend erschöpft scheint; und wenn der Preis in einem Anstieg oder Rückgang zu zögern beginnt und den Trendwechsel nur vorläufig anzeigt.
 - In der Trading Range bedeutet die eigene Aktion einen kleinen Move aufwärts durch die früheren Hochs als Position 1 oder, bei Unfähigkeit zu rallyen, einen kleinen Move abwärts durch die vorherige Unterstützung als Position 3.
 - Entgegen der gewöhnlichen Meinung ist die neutrale Position wichtig, weil das Meiden von Aktien und das Draußenbleiben ebenso entscheidend sind wie Kauf, Verkauf und Einstieg.
+- Trading-Range-Kanäle entlang von Tops und Böden gehören zu den fünf Prinzipien, die das Cusp-Modell am Caltech-Experiment zur irrationalen Übertreibung hervorhob und die Techniker oft übersehen oder unterschätzen.
 
 ## Voraussetzungen
 
@@ -153,6 +186,11 @@ aktualisiert: 2026-12-15
 - Brüche oder Rallys definieren oft die Extreme der Brackets, die danach entstehen.
 - Ein Downside-Breakout-Failure ist oft ein starkes Signal, dass eine Veränderung eingetreten ist, und bietet eine günstige Trade Location.
 - Das Ziel eines langfristigen Trades kann vom Hoch oder Tief eines Fünf-Monats-Brackets zum gegenüberliegenden Extrem laufen.
+- Alles, was nicht die Bedingung erfüllt, dass mindestens zwei der drei Dow-Durchschnitte über der steigenden oder unter der fallenden 200-Tage-Linie liegen, ist ein Trading-Range-Signal.
+- Definiert ist er durch gemischte Signale der Indizes über und unter den gleitenden Durchschnitten und durch Indizes, die seitwärts oder gegen den vorigen Primärtrend laufen.
+- Eine langgezogene Trading Range heißt manchmal Dow Theory Line. Im Einklang damit geht man an den Wendepunkten sowohl long als auch short.
+- Als weniger wahrscheinliches drittes Szenario bei bestätigtem Bullenmarkt kann eine Seitwärts-Trading-Range an die Stelle der beiden bullischen Verläufe treten.
+- Ein Ausbruch aus einer Trading Range in beide Richtungen ist gültig, wenn schweres Volumen und ein weiter Preisspread ihn begleiten; die weitere Bewegung folgt dann wahrscheinlich der Ausbruchsrichtung, Markup oder Markdown ist bestätigt.
 
 ## Risiken und Grenzen
 
@@ -183,6 +221,8 @@ aktualisiert: 2026-12-15
 - Vom 25. bis 28. August verflacht die Bewegung oder läuft seitwärts. Bei 409 bricht sie die bisherigen Tiefs von 412, der Gegenschlag läuft unter dem Hoch 419 bei 416 bis 418 aus.
 - Innerhalb der Sitzung wird der Index an den Tops der Perioden 1, 3 und 5 dreimal zurückgewiesen, bevor ein späterer Stoß diese Vormittagsgrenze mit zunehmender Aktivität durchsetzt und danach wieder verliert.
 - Ob die August-Spanne in neues Hochgebiet führt oder zur sekundären Distribution unter den Julitops wird, entscheidet das Verhalten von Volumen und Aktivität, nicht die seitliche Form allein.
+- Die seitliche Preisaktion von Punkt A nach Punkt F und darüber hinaus ist das zweite Wyckoff-Phänomen neben dem Paar aus Action und Test auf demselben Chart.
+- Von Dezember 2004 an erscheint ein Rhythmus von etwa 10 bis 13 Wochen von Tief zu Tief, mit Long- und Short-Gelegenheiten in diesen Schwingungen. Für diese kürzere Ebene braucht es Tagescharts. Die Übung selbst nutzt Wochencharts, die Prinzipien bleiben dieselben.
 
 ## Unterschiedliche Quellenpositionen
 

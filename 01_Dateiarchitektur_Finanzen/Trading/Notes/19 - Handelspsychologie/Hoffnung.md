@@ -82,9 +82,17 @@ aktualisiert: 2026-12-15
 - Livermore kehrt die Hoffnung um: Gehofft wird, dass aus dem Gewinn ein großer Gewinn wird, und gefürchtet, dass aus dem Verlust ein viel größerer Verlust wird. Zu hoffen, der Verlust erhole sich, ist das Spiel des Durchschnittsmannes.
 - Sobald die Hoffnung das Urteil verzieht, werden alle Positionen zum Markt geschlossen, mit Gewinn oder Verlust, und man bleibt Tage, eine Woche oder länger draußen. Hoffnung und Furcht verursachen viele Misserfolge. Wer nicht ohne sie handeln und anlegen kann, erreicht nicht den Erfolg, der möglich wäre.
 - Binnen vierundzwanzig Stunden kann der Grund da sein, nicht nur zu schließen, sondern die Position umzukehren. So biegsam muss man bleiben, dass eine vorgefasste Hoffnung den Zeichen nicht im Weg steht.
+- Lefèvre: Hoffen und Fürchten sind von der menschlichen Natur untrennbar. Läuft der Markt gegen einen, hofft man, jeder Tag sei der letzte, und verliert mehr als ohne diese Hoffnung. Dieselbe Hoffnung ist für Reichsbauer und Pioniere ein mächtiger Erfolgsbringer.
+- Der erfolgreiche Trader muss statt zu hoffen fürchten, dass der Verlust viel größer wird, und statt zu fürchten hoffen, dass der Gewinn größer wird.
+- Hoffnung ist ein Tagtraum, der Wahrnehmung und Denken vernebelt. Sie baut eine Welt aus Ruhm und Vermögen, führt an die Tür von Lady Luck und hilft, Verluste zu übersehen. Wer long ist, hofft auf weiteren Anstieg, wer short ist, auf weiteren Rückgang.
+- Hoffnung hat zwei Gehilfinnen, Rationalisierung und Verleugnung.
+- Wyckoff: Solange man nicht ohne Hoffnung und ohne Furcht handeln und investieren lernt, erreicht man nicht den Erfolg, den man sollte.
+- Wer einen sich verschlechternden Trade weiter als guten Trade rahmt, hofft, schiebt auf, gibt ihm eine weitere Chance und zieht womöglich den Stop.
 
 ## Funktionsweise
 
+- Im Angstspektrum steht Hoffnung zwischen Zuversicht und Besorgnis, auf dem Weg von Euphorie und Optimismus zu Befürchtung, Panik und Pessimismus.
+- Ohne Sinn dafür, wie der Markt arbeitet, gibt man Hoffnungen und Ängsten genau zur falschen Zeit nach.
 
 ## Voraussetzungen
 
@@ -98,6 +106,8 @@ aktualisiert: 2026-12-15
 
 - Ehlers nennt ein unmissverständliches psychologisches Ausstiegssignal: Wer auch nur daran denkt, zu hoffen, dass ein Trade dreht und in die eigene Richtung läuft, sollte den Trade sofort schließen. Hoffnung hat im Trading einen negativen Wert.
 - Eine schlechte Lage ist sofort zu verlassen, sobald man sieht, dass man falsch liegt, anstelle hartnäckig zu wünschen und zu hoffen, am Ende doch bestätigt zu werden.
+- Hoffnung als Feind bekämpft man durch den überlegten Gebrauch von Stop-Loss-Orders. In der lähmendsten Form lässt sie an einer kranken Position festhalten, bis der Ausstieg zur Amputation ohne Betäubung wird.
+- Übernehmen Unwissenheit, Hoffnung, Angst und Gier das Kommando, stehen die Chancen wahrscheinlich 7 zu 10 auf Verlust. Sind sie unterworfen, besteht eine Chance auf 7 von 10 profitablen Trades aus überlegenem Wissen.
 
 ## Risiken und Grenzen
 

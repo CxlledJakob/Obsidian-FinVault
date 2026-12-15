@@ -18,6 +18,7 @@ aktualisiert: 2026-12-15
 
 ## Kurzdefinition
 
+- Der Upthrust after Distribution entspricht dem Spring und dem terminalen Shake-out der Akkumulation und ist ein definitiverer Test neuer Nachfrage nach einem Ausbruch über die Widerstandslinie der Distributions-Range.
 
 ## Kernaussagen
 
@@ -27,6 +28,11 @@ aktualisiert: 2026-12-15
 - Die Sponsoren trieben den Preis in einem schnellen Thrust über das Hauptverteilungsniveau 63 bis 65, um Shorts zu fangen und das Publikum auf einem scheinbar starken Anstieg zu beladen; das Manöver erzeugt eine überkaufte Lage.
 - Nach dem Verteilen einer großen Menge ist ein Lauf nach oben üblich, um die Shorts zu fangen, bevor der Abschwung sichtbar wird; bei U.S. Steel waren das 5 Punkte von 145 auf 150, danach lief der Fall bis 110 fast ununterbrochen.
 - Die Aktie sagte bei 69 die Wahrheit und fiel auf 60; der Stop des Leerverkaufs liegt etwa zwei Punkte über dem höchsten Punkt der Spanne.
+- Er tritt gewöhnlich in den späten Stadien der Range auf und liegt in Schematic 3 an Punkt 11.
+- Geschieht der Ausbruch auf leichtem Volumen ohne Follow-through oder auf schwerem Volumen mit Rückbruch in die Mitte der Range, ist das weiterer Beleg, dass die Range Distribution war und nicht Akkumulation.
+- Er führt gewöhnlich dazu, dass schwache Short-Halter ihre Positionen an dominantere Interessen abgeben, und zu weiterer Distribution an neue, schlechter informierte Käufer, bevor ein bedeutender Rückgang folgt.
+- Er erzeugt einen falschen Eindruck von der Marktrichtung und erlaubt weitere Distribution zu hohen Preisen.
+- Geht die Bewegung in neues Hochgebiet auf steigendem Volumen und relativ enger werdender Spanne und kehrt der Preis zum durchschnittlichen Schlussniveau der Range zurück, fehlt solide Nachfrage, und der Ausbruch nach oben war Distribution.
 
 ## Funktionsweise
 

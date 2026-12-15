@@ -98,6 +98,10 @@ aktualisiert: 2026-12-15
 - Im Büro des Brokers wächst die Neigung, zu oft zu handeln, Impulsen zu folgen und loszuschlagen, bevor das Urteil fertig ist. Ein Geschäft im Monat mit Gewinn ist besser als tägliches Handeln mit Verlust.
 - Wer einsteigt, bevor die Vorbereitung zu Ende ist und die Aktie auf dem Sprungbrett steht, wird hinausgeworfen, weil er zu früh drin war, und bindet Geld in matten Aktien.
 - Wichtige Bewegungen brauchen Zeit zur Vorbereitung und zur Durchführung. Geduld ist im Kundenraum schwer und in der eigenen Stunde am Abend leichter.
+- Die meisten Trader sind nach der Analyse energetisiert und bereit, sofort zu handeln. Sie verpassen dann keine Gelegenheit, erhöhen aber das Risiko, weil sie die Handlung proben, statt auf die tatsächlichen Marktbedingungen zu reagieren.
+- Wer den Wechsel vom vorsichtigen Stalking zur Handlung nicht schafft, steigt entweder sofort ein und erhöht das Risiko oder sucht so lange den besten Preis, dass am Ende nichts zustande kommt.
+- Die junge Katze läuft dem Vogel sofort nach, warnt ihn damit und fängt ihn kaum. Die reife Katze wartet, bis der Fang fast sicher ist, und setzt vorher wenig Energie ein.
+- Manche geben große Gewinne ab, weil sie schon bei einem Dollar Gewinn aussteigen.
 
 ## Funktionsweise
 
@@ -118,6 +122,10 @@ aktualisiert: 2026-12-15
 - Die Versuchung ist, höher zu verkaufen oder tiefer zu kaufen, als es zuvor möglich war.
 - Der Value-Weg macht nicht schnell reich; er soll das Vorhandene behalten und wahrscheinlich langsam reich machen, und mehr kann ein vernünftiger Anleger nach Klarman nicht hoffen.
 - Graham und Dodd sahen 1934 beim Erscheinen die Schwäche wieder, dass dem Anleger das Geld ein Loch in die Tasche brennt.
+- Ein Trade wird nicht aus Langeweile, Ungeduld oder weil der Lebensunterhalt verdient werden muss eröffnet; sagt der Markt nichts, wird kein Trade erzwungen, sondern beiseitegetreten.
+- Früh in der Karriere wollte Canada ständig den Abzug ziehen; die Fähigkeit, beiseitezutreten, wurde mit der Zeit wertvoller.
+- Stillsitzen fällt schwer, deshalb helfen die Ten Tasks, mit der Erinnerung, den Markt nicht falsch zu lesen und auf den Test zu warten.
+- Besser weggehen, als am Monitor zu sitzen und ängstlich darauf zu warten, dass etwas geschieht.
 
 ## Risiken und Grenzen
 

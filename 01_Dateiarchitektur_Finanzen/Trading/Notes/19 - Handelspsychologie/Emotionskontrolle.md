@@ -424,6 +424,40 @@ aktualisiert: 2026-12-15
 - Auf Stop-Orders zu verzichten heißt, die Zuversicht auszudrücken, man könne nicht irren.
 - Viele können nicht so leicht leerverkaufen wie kaufen. Auf Papier wird gehandelt, bis der Leerverkauf mit demselben geistigen Gleichmut gelingt. Wer nur long kann, ist ein halber Händler, sieht alles mit den Augen des Bullen und sieht auf der Short-Seite kein Geld.
 - Viele zögern mit dem Leerverkauf aus Furcht vor einem Corner. In fünfzig Jahren ist die Chance, in einen Corner zu geraten, nicht eins zu einer Million, und auch diese Chance entfällt, wenn sofort nach jedem Trade ein Stop liegt.
+- Die Ten Tasks of Top Trading, um 1990 mit dem Trader-Psychologen Van K. Tharp entwickelt, sind ein Verhaltens- und Psychologiesystem für Mental State Management und helfen, Trades durchzuhalten.
+- Furcht ist nicht notwendig negativ: Sie kann der Anstoß sein, aus einem schlechten Trade auszusteigen, und zur rechten Zeit und unter den rechten Umständen ist sie für den Trader gut.
+- Die Ten Tasks leiten die passende emotionale Wahl für die richtige Aufgabe zur richtigen Zeit.
+- Lefèvre: Die Hauptfeinde des Spekulanten bohren von innen. Die tödlichen Feinde sind Unwissenheit, Gier, Angst und Hoffnung.
+- Der erfolgreiche Trader muss die natürlichen Impulse umkehren: bei Verlust fürchten, dass er viel größer wird, bei Gewinn hoffen, dass er größer wird.
+- Sind Hoffnung, Angst und Gier unterworfen, besteht nach Pruden eine Chance auf 7 von 10 profitablen Trades aus überlegenem Marktwissen. Übernehmen Unwissenheit, Hoffnung, Angst und Gier das Kommando, stehen die Chancen wahrscheinlich 7 zu 10 auf Verlust.
+- Diese emotionalen Fallen sind weitgehend vermeidbar oder steuerbar, sobald sie erkannt sind.
+- Wyckoff: Die Beherrschung einer soliden technischen Methode ist nur die Hälfte der Spekulation. Die andere Hälfte ist die Kontrolle der eigenen Emotionen und die Meisterung der mentalen Disziplin.
+- Wyckoff: Starre Selbstkontrolle ist die halbe Schlacht. Man muss ohne jegliche Emotionen operieren, bis man ohne Hoffnung und ohne Furcht handeln und investieren kann.
+- Dickson G. Watts nennt als Ausstattung des Spekulanten Urteil, Selbstvertrauen, Mut, Umsicht und Geschmeidigkeit, und dazu Geduld. Fehlen sie, sind sie zu kultivieren, und der eigene Denkprozess ist zu durchsuchen.
+- Tharp 1987: Am Investieren ist alles psychologisch. Jedes System hat diskrete Handelsschritte, und jeder Schritt hängt an einem eigenen psychischen Zustand. Wer die Schritte ohne diesen Zustand befolgt, gerät in Schwierigkeiten.
+- Ein mechanistisches Programm genügt nach Pruden für Anfänger, nicht für den Anspruch, zur Weltspitze zu gehören. Dafür braucht es zusätzlich die Fähigkeit, der Intuition zu vertrauen und die Lage anders wahrzunehmen.
+- Äußere Mimik und Körperhaltung, die zu einem Zustand gehören, können diesen Zustand innerlich auslösen und zu Selbstgespräch und Gefühl führen. Tharp und Robbins betonen die Haltung als Mittel, den gewünschten Zustand hervorzurufen.
+- Neben den Emotionen sind kognitive Verzerrungen zu beherrschen. Chartlesen im R-Mode, also mit der ganzheitlichen rechten Hemisphäre und bei ruhiggestellter linker, ist der dafür genannte Weg und gibt mehr Kontrolle über den mentalen Zustand.
+- Der R-Mode-Zustand setzt die Zeit scheinbar aus, decodiert gesprochene Worte nicht, ist aufmerksam und bei der Sache, energiegeladen aber ruhig, aktiv ohne Angst, und denkt in Bildern statt in Worten. Man verlässt ihn erfrischt, nicht erschöpft.
+- Aus dem Markt zu sein ist die wichtigste Aufgabe des Modells. Wer Bedürfnisse und wichtige Lebensteile nur außerhalb ignoriert, kann sie im Markt nicht ignorieren. Ungelöste Bedürfnisse werden dann im Markt erfüllt und bringen langfristig kein Geld.
+- Persönliche Probleme lassen sich durch Handel nicht ausblenden. Der Markt vergrößert sie. Trader mit ernsthaften persönlichen Problemen können nicht erfolgreich handeln, weil sie diese Probleme in den Markt mitbringen.
+- Wer viel Anfangserfolg hat, verliert leicht die Perspektive und hält sich für größer als die Märkte. Der Markt lehrt dann Demut, indem er das meiste oder das ganze Kapital auslöscht.
+- Man muss nicht jede Bewegung mitnehmen. Es gibt immer eine weitere Gelegenheit. Wer in Pause oder Urlaub über verpasste Trades grübelt, bleibt an den Fäden des Marktes, und die Anteile, die die Pause wollten, stören später die volle Aufmerksamkeit.
+- Haltung und Mimik steuern den mentalen Zustand schnell, einfach und verlässlich. Schlaffe Schultern, schlaffer Kiefer und gesenkter Blick machen Zuversicht und Aggression für den Einstieg schwer. Aufgerichtete Haltung, feste Gesichtsmuskeln und gehobener Blick erleichtern diesen Zustand.
+- Fehler und Verluste entstehen oft aus dem Missverhältnis von Aufgabe und mentalem Zustand. Nicht ruhig bleiben, wenn abzubrechen ist, und nicht furchtsam sein, wenn einzusteigen ist.
+- Für jede der zehn Aufgaben wird die passende Körperhaltung eingenommen. Gewinnmitnahme ist wach, fokussiert, aggressiv und ungeduldig. Der Abbruch ist von Furcht und Dringlichkeit bestimmt. Das Überwachen ist ruhige Distanz.
+- Die Ressourcen-Strategie löst das Feststecken in Angst, Ärger, Peinlichkeit oder fehlgeleiteter Furcht, wenn die passende Reaktion fehlt, etwa in einem verlierenden Trade.
+- Assoziiert heißt, in der Lage drin zu sein. Dissoziiert heißt, sich von außen zu beobachten. Die Strategie arbeitet mit der Dissoziation, damit die Antwort eine Wahl ist und kein Reflex.
+- Die Kriegsmetapher für das Trading-Leben ist verbreitet und kann gefährlich sein. Pflanzen, Wachstum und Ernte oder der Markt als Tanzpartner können die bessere Metapher sein.
+- Wer die Haltung des Composite Man nicht leicht übernimmt, widersteht der Versuchung zum vorzeitigen Abbruch nur mit dem strengen Regime der Zehn Aufgaben.
+- Den offenen Trade von gut nach schlecht umzurahmen tut der Motivation, abzubrechen und aus dem Markt zu gehen, außerordentlich gut.
+- Der versiegelte Raum ist der Ort der besten Arbeit: ein eigener Raum ohne Lärm, Störungen, Wettbewerb und Erwartungen der Außenwelt, damit technisches Denken und Trading gelingen; er kann auch nur im Kopf bestehen.
+- John Magee schnitt sich in den frühen 1950er Jahren in Boston von jeder Außeninformation ab und entschied Timing und Richtung allein aus der Chartanalyse.
+- Für den Techniker sind Zeitungsmeldungen, Gewinnberichte, Steuerentscheidungen, Meinungen und Gerüchte verwirrender Ballast, weil vieles schon Tage, Wochen oder Monate vorher vom Markt eskomptiert ist.
+- Magee genügten Preis, Volumen und Zeitpunkt der Transaktionen vom Ticker.
+- Vor großen Trading-Ereignissen zieht man sich in diesen Raum zurück und lässt mental die eigenen besten Trades und die besten Marktcalls ablaufen, um in die Zone überlegener Leistung zu kommen.
+- Man selbst ist dieser eine Kunde und der Stellvertreter aller anderen Kunden; wer diesen einen über die lange Frist sehr gut bedient, bedient die anderen.
+- Die Vision des einen Kunden wird innerlich, im Sehen, Hören oder Fühlen, bleibt als gegenwärtiger und künftiger Bezug verfügbar und ist auf Ziele und Ergebnisse gerichtet.
 
 ## Funktionsweise
 
@@ -469,9 +503,24 @@ aktualisiert: 2026-12-15
 - Automatische Gedanken treten nicht nur in den Geist ein, sie übernehmen ihn. Veränderung braucht die anhaltende Motivation, die Kontrolle über den eigenen Geist zu behalten. Es genügt nicht, sie zu beobachten. Man muss das Entsetzen spüren, Geist und Verhalten buchstäblich nicht mehr zu kontrollieren.
 - Thought-Stopping ist die bewusste Anstrengung, einen Gedankenzug zu stoppen, während er läuft. Der Befehl Stopp unterbricht das Automatische und gibt Zeit, sich zu beruhigen und den Fokus zu wechseln. Je kräftiger das Stoppen, desto erfolgreicher die Unterbrechung.
 - Anfangs ist Thought-Stopping an einem Handelstag viele Male nötig. Später genügt die Erinnerung, da geht es schon wieder, und die Unterbrechung selbst wird zur positiven Gewohnheit.
+- Der Profi kümmert sich nach Lefèvre darum, das Richtige zu tun, statt Geld zu machen, weil der Gewinn sich einstellt, wenn das andere beachtet wird; beim Amateur drängt sich das Ego vor, und das Denken bleibt nicht tief.
+- Der Trader spielt wie ein professioneller Billardspieler auf Position und blickt weit voraus statt nur auf den nächsten Stoß.
+- R-Mode-Denken soll zeigen, was auf dem Chart wirklich da ist, indem es den L-Mode beruhigt, dessen Wörter und Etiketten die Wahrnehmung verzerren.
+- Die Zehn Aufgaben des Top-Tradings zerlegen den Handel in getrennte Aufgaben. Mentaler Zustand und Vorbereitung entscheiden nach der Darstellung darüber, ob man im Schnitt gewinnt, noch bevor die Position eröffnet wird.
+- Stalking verlangt breiten Fokus, einen langsameren Zeitrahmen und hohe Intensität: geduldig, wachsam, kontrolliert und vorsichtig. Die meisten sind nach der Analyse dagegen energetisiert und handlungsbereit.
+- Die Handlung selbst dauert nur einen Augenblick und verlangt Aggression, Mut, Schnelligkeit, Genauigkeit und einen engen Fokus. Nachdenken, zweites Raten und Verzögern sind dann unangebracht, weil man nicht mehr mit Hingabe handeln kann.
+- Viele schaffen den abrupten Wechsel zwischen Stalking und Handlung nicht. Entweder steigen sie sofort ein und erhöhen das Risiko, oder sie suchen den besten Preis und bekommen am Ende nichts.
+- Beim Daytrader sind Stalking, Überwachen, Gewinnmitnahme und Abbruch kreisförmig und fallen mehrfach am Tag zusammen. Der ständige Wechsel der Zustände ist ein Grund, warum so viele mit Daytrading Geld verlieren.
+- Der Abbruch verlangt einen schnellen, genauen und eng fokussierten Zustand. Die Furcht in einem schlechten Trade ist nützlich, weil sie schützt: den Trade als schlecht sehen, sich das sagen und das Gefühl zur Handlung nutzen.
+- Ein Stressor wie Erkältung oder Krankheit mindert die Leistung. Liegt sie normal am Breakeven und fällt sie um 10 Prozent, wird daraus ein Verlust. Selbst eine sonst profitable Leistung kann dadurch auf Breakeven oder in den Verlust rutschen. Bis der Stress weg ist, bleibt man besser vom Handel fern.
+- Die Ressourcen-Strategie benennt den Kontext und den Auslöser des unproduktiven Zustands, etwa Bedauern, Ärger oder schlechtes Selbstgespräch, und ein konkretes Beispiel wie den letzten schlechten Trade. Dann assoziiert man in den Moment, in dem die unerwünschte Reaktion beginnt, tritt vom Bildschirm zurück, wählt die passende Antwort und tritt mit ihr wieder ein.
+- Die passende Antwort in einem verlierenden Trade kann sein, ihn von gut nach schlecht umzurahmen und Furcht davor zuzulassen, dass er schlimmer wird. Danach sieht man sich künftig schlechte Positionen verlassen und testet die Folge an einer ähnlichen, aber anderen Lage.
+- Im letzten Schritt kann die Rolle des Composite Operator übernommen werden: was er täte, welche Wahlmöglichkeiten er hätte und welche er vorzöge. Rutscht man zurück, wird die Folge geübt, bis sie automatisch ist.
 
 ## Voraussetzungen
 
+- Je weiter das System zum diskretionären Pol rückt, desto höher der Bedarf an Selbstdisziplin und Mental State Management: am niedrigsten bei Black Box und mechanischem System, am höchsten bei der Wyckoff-Methode mit Regeln, Schemata und Checklisten.
+- Freude am Spiel hilft, den Abstand zu halten, sich objektiv zu sehen, die Ten Tasks auszuführen und das mentale Gleichgewicht für wirksames Trading zu bewahren.
 
 ## Anwendung im Trading
 
@@ -514,6 +563,17 @@ aktualisiert: 2026-12-15
 - Er hört die CD Trader Affirmation von www.DayTradingCourse.com/cd/, etwa 30 Minuten vorgelesene Affirmationen, mindestens zweimal pro Woche, meist unter der morgendlichen Dusche, damit die Psychologielektionen sitzen bleiben.
 - Steenbarger war kein Anhänger von positivem Denken, findet aber schlüssig, dass die Lektionen wiederholt werden müssen, statt nur gelesen und abgelegt zu werden.
 - Trevor Harnett: handelt man eigenes Geld ohne einen Risikomanager im Nacken, braucht es Disziplin, sonst ist es eine Frage der Zeit, bis das Konto hochgeht und keine Erholung mehr möglich ist.
+- Am San-Francisco-Hoch bei 35 Dollar wechselt der Trader vom passiven Zuschauer zum Stalker: wachsam, bereit, zuversichtlich, vorsichtig, geduldig und vorbereitet.
+- Bei 32 Dollar wechselt er in die Handlung: aktiv, aggressiv, voll verpflichtet, ohne zweites Raten. Short um 32 Dollar, Stop bei 36 Dollar oder knapp über 35 Dollar.
+- Nach dem Einstieg tritt er zurück, dissoziiert vom Trade und überwacht geduldig, entschlossen und zäh die Abwärtsziele zwischen 24 und 21 Dollar.
+- Die Gewinnmitnahme am Selling Climax verlangt den Wechsel von passiv, abgelöst, langem Zeitrahmen und Geduld zu aktiv, beteiligt, unmittelbarem Zeitrahmen und dringlichem Schließen.
+- Abstand vom Markt nach einer Kampagne ist schwer und für die langfristige Leistung und das Überleben im stressreichen Beruf wesentlich.
+- Mit den Ten Tasks lernt man, wie, wo, wann und warum Angst, Gier, Hoffnung, Nachsicht, Mut und Geduld im Follow-through anzuwenden sind.
+- Ist die Position auf, geht der Trader in die Monitoring-Phase, tritt vom Markt zurück und lässt nicht zu, dass Angst ihn aus dem Trade redet, solange der größere Trend aufwärts ist und eine substantielle Reakkumulationsbasis dahinter liegt.
+- An Wendepunkten wie Punkt 4 geben die Ten Tasks die innere Standfestigkeit, irgendwo zwischen 42 und 45 Dollar zu kaufen und den Schutzstop um 40 Dollar zu setzen.
+- Zur weiteren Absicherung kann die Indikatoren-Checkliste im Werkzeugkasten des Life Cycle Model of Crowd Behavior herangezogen werden.
+- Ein versiegelter Raum kann wenige Fuß vom Bildschirm entfernt liegen oder Hunderte Meilen von der Stadt, oder beides.
+- Die Vision des einen Kunden, der reicher wird und gedeiht, wird jeden Tag erneuert, bis sie immer und automatisch da ist, und dient als Maßstab der Entscheidungen.
 
 ## Regeln und Kriterien
 
@@ -580,6 +640,10 @@ aktualisiert: 2026-12-15
 - Wer die Technik kann und die Marktpsychologie nicht frisch hält, verdirbt gute Trades. Die Abschnitte 24M und 25M und der Nachtrag werden gelesen, bis sie fast auswendig sitzen, und danach in Abständen aufgefrischt.
 - Erfolge dürfen nicht zu übermäßig großen Beträgen im Verhältnis zum Kapital verleiten. Von 10.000 Dollar werden nicht mehr als 1.000 Dollar in kleinen Posten gewagt, bis diese sich bewährt haben. Eine stetige Rendite von 20 bis 45 Prozent oder mehr im Jahr ist kein unvernünftiges Ziel. Ein großer Schlag ist nicht das Ziel.
 - Ist der Trend zweifelhaft, bleibt man Tage oder Wochen draußen. Das Ziel ist der Gewinn am Jahresende nach Verlusten, Kommissionen und Kosten, nicht das ständige Im-Markt-Sein.
+- Um zu überleben, muss der Anleger seine Denkkräfte umkehren. Wer heutige Nachrichten zur Grundlage von Denken und Gefühl macht, ist aus dem Tritt, weil erfahrene Teilnehmer Künftiges vorwegnehmen und die ersten groben Bilder der Zukunft schnell in die Kurse eingehen.
+- Die Maxime, mit dem großen Trend zu gehen, und die Maxime, gegen die Mehrheitsstimmung zu denken, widersprechen sich wörtlich. Der Ausweg ist, der vorherrschenden Stimmung in der Mitte des Trends zu folgen und an extremen Tops und Böden dagegen zu gehen. Das verlangt zu wissen, was ein Top und was ein Boden ist.
+- Hoffnung als Feind bekämpft man durch den überlegten Gebrauch von Stop-Loss-Orders, weil sie sonst an einer kranken Position festhalten lässt.
+- Hedgefonds-Profis, die überleben, hören dem emotionsgeladenen Gerede zu und widerstehen ihm; um zu bestehen, müssen sie begabte Contrarians werden.
 
 ## Risiken und Grenzen
 
@@ -612,6 +676,13 @@ aktualisiert: 2026-12-15
 - Auf die Vorschläge des Brokers hin wurde am Boden verkauft, obwohl nichts zu tun war.
 - Auf die Vorschläge des Brokers hin wurde gekauft, obwohl zu verkaufen war.
 - Das Lesen eines Marktbriefs, nach dem Aktien steigen müssten, wenn der Kongress sich vertagt, schreckte aus einer logisch eingenommenen Short-Position.
+- Haas und Jackson: Gier benebelt den Geist wie ein Rauschmittel, Angst macht die Hand unsicher. Ein Opfer von Gier und Angst hofft auf so viel und erwartet so wenig.
+- Hoffnung hat zwei Gehilfinnen, Rationalisierung und Verleugnung: Unannehmlichkeiten wegargumentieren oder so tun, als wisse man nicht, was man weiß.
+- Ohne Sinn dafür, wie der Markt arbeitet, gibt man Ängsten und Hoffnungen genau zur falschen Zeit nach: zu früh verkaufen, teurer zurückkaufen, nach der Wende nachkaufen und auf Brüchen liquidieren.
+- Ehrgeiz und Durchhaltevermögen werden im Markt zu Starrsinn. Biegsamkeit ist zum Überleben nötig und schwer, sobald eine finanzielle Verpflichtung eingegangen ist.
+- Linda Raschke: Überkonfidenz, zu groß zu handeln und weitere Fehler mussten ihr etwa 100-mal passieren, bevor sie lernte; zweimal denselben Fehler zu machen reichte nicht.
+- Um aus einem Plan mit dreistelligen Jahresrenditen zu den Besten zu gehören, genügt es, Selbstsabotage durch zu viel Gier oder zu viel Furcht zu vermeiden. Wer sich auf etwas anderes konzentriert als das Halten der Konsistenz, hat die Konzentration falsch gesetzt.
+- Selbstgefälligkeit kann selbst den langfristigsten Trader zerstören. Der Positionstrader wartet auf außergewöhnliche Gelegenheiten und lässt sie sich entfalten, sein Überwachen ist dadurch entspannter.
 
 ## Beispiele
 

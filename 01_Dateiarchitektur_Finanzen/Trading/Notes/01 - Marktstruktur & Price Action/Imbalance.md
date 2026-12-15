@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-15
 ---
 
 # Imbalance
@@ -43,6 +43,9 @@ aktualisiert: 2026-10-30
 - Bereiche niedrigen Volumens liegen eher in unbalancierten, trendenden Märkten, weil niedriges Volumen die direktionale Überzeugung des anderen Timeframes anzeigt.
 - Eine Lage, in der der Markt zu long ist, baut sich oft über mehrere Sessions auf, mit nachlassendem Volumen und einem weniger elongierten Profil.
 - Eine Auktion kann vorübergehend ausgesetzt sein, wenn das Inventar zu long oder zu short ist. Daraus entstehen kurzfristige Gegenauktionen.
+- Bullenmärkte und Bärenmärkte beginnen mit einem Ungleichgewicht zwischen den Aktien- und Cash-Positionen der Insider und der Institutionen.
+- Ein Ungleichgewicht der Kaufnachfrage über die Verkaufsaufträge wird ausgeglichen, indem der Preis auf ein Niveau steigt, das genug Verkäufer anzieht; ein Ungleichgewicht der Verkaufsaufträge, indem der Preis auf ein Niveau fällt, das genug Käufer anzieht.
+- Hat der Specialist ein negatives Inventar, also eine Netto-Short-Position, ist er auf einen Markdown vorbereitet.
 
 ## Funktionsweise
 

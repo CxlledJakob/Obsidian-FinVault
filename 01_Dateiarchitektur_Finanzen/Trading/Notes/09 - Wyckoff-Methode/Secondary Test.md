@@ -38,6 +38,22 @@ aktualisiert: 2026-12-15
 - Am 6. August hat die Aktie den Test der Unterstützung bestanden: zwischen 10 und 11 ist noch gute Nachfrage, und die sekundäre Reaktion, die gewöhnlich auf einen Selling Climax folgt, ist wahrscheinlich abgeschlossen.
 - Im Voraus war zu erwarten, dass ein Rückgang um 10 1/2 hält, wo der Preis am 31. Juli gestützt wurde; scheitert das, ist ein Halteversuch am Tief vom 26. Juli zu erwarten, und Halten um 10 1/2 ist erwünschter.
 - Der Vergleich mit dem Composite Average zeigte, dass Anaconda die Unterstützung schneller fand als der Gesamtmarkt.
+- Ein vorläufiger Buying Climax wird am folgenden Secondary Test bewiesen oder widerlegt.
+- Der Test eines Ausbruchs nach oben ist der Rücksetzer auf den Ausbruchspunkt; sein Ende ist der Last Point of Support, von dem Ursache und Long-Einstieg gemessen werden.
+- Der Vergleich der Wellen zeigt, ob die Käuferstärke zu- oder abnimmt: engerer Spread und leichteres Volumen auf dem Test bedeuten, dass die Nachfrage im vorigen Stoß verbraucht wurde.
+- Der Secondary Test der Akkumulation besucht die Zone des Selling Climax erneut, um das Gleichgewicht von Angebot und Nachfrage dort zu prüfen.
+- Soll der Boden bestätigt werden, darf kein bedeutendes Angebot wieder auftauchen, und Volumen und Preisspanne sollen deutlich vermindert sein, wenn der Markt die Unterstützung im Bereich des Selling Climax erreicht.
+- Ein erfolgreicher Secondary Test zeigt weniger Verkauf als der Selling Climax, eine engere Spanne und geringeres Volumen und soll etwa auf demselben Preisniveau stoppen.
+- Die Tiefs von Selling Climax und Secondary Test und das Hoch der Automatic Rally setzen die Grenzen der Trading Range.
+- In der Distribution besucht der Secondary Test die Zone des Buying Climax; das Top ist bestätigt, wenn das Angebot die Nachfrage überwiegt und Volumen und Spanne zur Widerstandszone hin abnehmen, gewöhnlich auf vermindertem Volumen.
+- Kauf-Test 2 umfasst Preliminary Support, Selling Climax und Secondary Test.
+- Im Schema ist der Secondary Test an Punkt 8 nach dem Shake-out an Punkt 7 der bessere Kaufpunkt, weil der Rücksetzer mit niedrigem Volumen und der Stop an Punkt 7 mehr Belege geben.
+- Bei Commerz fielen die Preise im Secondary Test Ende 1998 unter das Tief des vorigen Selling Climax, das Volumen war aber deutlich geringer; am Ende 1998 rallyte der Preis vom Boden auf relativ zunehmendem Volumen.
+- Der Wyckoff-Rhythmus ist Aktion, dann Test.
+- Auf den Selling Climax mit schwerem Volumen und weiter Preisspanne folgten erfolgreiche sekundäre Tests mit enger werdender Preisspanne und vermindertem Volumen auf den Rücksetzern bis knapp unter 50 Dollar.
+- Die Wochentiefs in dieser Gegend stiegen weiter, ein weiteres Zeichen, dass der Composite Man die Angebote aufnahm und dem Markt Unterstützung lieh.
+- Solche Unterstützung beruhigt das Publikum und bereitet die öffentliche Gefolgschaft auf dem vom Composite Man gelegten Weg vor.
+- Der zweite Kauf erfolgt irgendwo um 50 Dollar, der Stop knapp unter Punkt 4.
 
 ## Funktionsweise
 
@@ -51,6 +67,10 @@ aktualisiert: 2026-12-15
 
 ## Anwendung im Trading
 
+- Bloßes Kaufen von Ausbrüchen kann gefährlich sein; der Einstieg erfolgt, wenn der Trend in Gang kommt.
+- Im Akkumulationsschema sind die idealen Einstiege der Secondary Test, das Backup to the Edge of the Creek oder der LPS nach dem Ausbruch nach oben am Ende der Trading Range.
+- Canada kauft auf dem Secondary Test nach dem Ausbruch, den er das Backup to the Edge of the Creek nach dem Jump Across the Creek nennt.
+- Die Erinnerung lautet, den Markt nicht falsch zu lesen und auf den Test zu warten.
 
 ## Regeln und Kriterien
 
@@ -59,6 +79,9 @@ aktualisiert: 2026-12-15
 - Kommt der Durchschnitt auf die frühere Stützlinie zurück, ohne dass das Volumen auf dem Weg nach unten zunimmt, und gibt das Volumen dort ein kleineres Klimax-Zeichen, ist keine weitere Liquidation zu besorgen, und die Unterstützung kommt auf diesem Niveau wieder herein.
 - Fallendes Volumen und keine Nettoänderung des Schlusses nach einer kleinen weiteren Rezession zeigen, dass es nach unten kein Follow-through gibt. Die Stützzone hat sich dann verbreitert und gibt einer substanzielleren Erholung ein Fundament. Investmentpositionen legt das allein noch nicht nahe.
 - Eine normale Halbweg-Reaktion dient als Maß. Ein Rücklauf, der etwa einen Punkt darüber endet, kann noch der normale sekundäre Rücksetzer sein.
+- Die endgültige Bestätigung oder Ablehnung einer bullischen Climax-Hypothese verlangt einen Test innerhalb weniger Tage oder einer Woche.
+- Ein erfolgreicher Test des Selling Climax ist ein Abverkauf nach der automatischen Rally, der an oder nahe den Tiefs des Climax hält, vorzugsweise bei relativ leichtem Volumen.
+- Nach dem Test folgt entweder eine Umkehr oder die Fortsetzung des vorigen Trends; das Scheitern, das Rally-Hoch zu durchstoßen, ist der Umkehrzweig.
 
 ## Risiken und Grenzen
 
@@ -67,6 +90,8 @@ aktualisiert: 2026-12-15
 
 - Bei American Tobacco B testete die sekundäre Reaktion die vorläufige Unterstützung um 44–45.
 - Am 7. und 8. Juni blieb das Volumen niedrig oder weitete sich nicht nennenswert aus, an den nächsten zwei Tagen gab es keinen weiteren Abwärtsfortschritt, und am 9. und 10. Juni zogen die Rallys von der höheren Unterstützung um 47 zunehmendes Volumen an.
+- Weil der Test des Selling Climax vom 8. Juni 2006 noch nicht abgeschlossen war, wurde für Preis und für Volumen nur eine bullische Note von plus 2 vergeben.
+- Punkt A, der Hochvolumen-Höhepunkt von 60 auf 76, war der vorläufige Buying Climax; Punkt C war der erfolgreiche Secondary Test, weil die Rally von 71 auf 76 im Tagesspread und im Volumen erheblich enger und leichter war als der Anstieg von 60 auf 78.
 
 ## Unterschiedliche Quellenpositionen
 

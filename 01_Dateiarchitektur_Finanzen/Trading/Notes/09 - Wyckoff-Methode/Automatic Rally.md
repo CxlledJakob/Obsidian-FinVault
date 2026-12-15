@@ -18,6 +18,7 @@ aktualisiert: 2026-12-15
 
 ## Kurzdefinition
 
+- Die Automatic Rally folgt dem Selling Climax, wenn der Verkaufsdruck weitgehend erschöpft ist; eine Kaufwelle kann die Preise dann leicht heben und wird zusätzlich durch Short-Deckung angeheizt.
 
 ## Kernaussagen
 
@@ -37,6 +38,11 @@ aktualisiert: 2026-12-15
 - Am 6. August kam ein kräftiger Rebound von einem früheren Unterstützungspunkt prompt nach Abschluss einer normalen Korrektur der Rally von 10 auf 11 3/4, mit Schluss am Tageshoch und leichter Volumenzunahme auf der Rally: technische Stärke.
 - Die Unterstützung wurde schneller gefunden als im Gesamtmarkt; damit war die sekundäre Reaktion, die gewöhnlich auf einen Selling Climax folgt, wahrscheinlich abgeschlossen.
 - Die nächsten zwei Sitzungen brachten höhere Böden, höhere Hochs und höhere Schlüsse, und das Volumen war besser als auf der Rally zum 3. August.
+- Überkaufte und überverkaufte Zustände werden unweigerlich von einer Rally oder einer Reaktion gefolgt, oft als technische Rally oder technische Reaktion bezeichnet.
+- Das häufige Marktszenario ist ein Climax, danach eine technische Rally oder oft eine Gegenbewegung von 50 Prozent, dann der Test der Climax-Marke, danach eine Umkehr oder die Fortsetzung des Trends.
+- Das Hoch der Automatic Rally hilft, die Obergrenze der Trading Range zu definieren.
+- Die Tiefs von Selling Climax und Secondary Test zusammen mit dem Hoch der Automatic Rally setzen die Grenzen der Akkumulations-Range.
+- In der Distribution ist die Automatic Reaction die Umkehrung: ist das Kaufen weitgehend erschöpft und hält schweres Angebot an, folgt sie auf den Buying Climax, und ihr Tief hilft, den Boden der Trading Range zu definieren.
 
 ## Funktionsweise
 
@@ -58,6 +64,7 @@ aktualisiert: 2026-12-15
 - Bei American Tobacco B durchstieß eine kräftige Rally auf hohem Volumen bei F die fast senkrechte Supply Line B-E, nachdem der Abwärtsmove am 1. Juni klimatische Ausmaße erreicht hatte; das Angebot wurde von überlegener Nachfrage überwunden, und die technische Rally war zu erwarten.
 - Diese technische Rally wurde bei G gestoppt, als sie sich der anfänglichen Supply Line A-B-C näherte, also innerhalb des Winkels der ersten Abwärtswelle.
 - Das Zögern bei G in der Nähe von A-B-C, bei schrumpfendem Volumen, kündigte das Ende der Rally an; danach testete die sekundäre Reaktion die vorläufige Unterstützung um 44–45.
+- Nach dem wahrscheinlichen Selling Climax vom 8. Juni 2006, vom Hoch 11.680 auf das Tief 10.760, wäre der erfolgreiche Test ein Abverkauf nach der automatischen Rally, der an oder nahe den Climax-Tiefs hält, vorzugsweise bei relativ leichtem Volumen.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -72,6 +72,9 @@ aktualisiert: 2026-12-15
 
 ## Funktionsweise
 
+- Die Supply Line verbindet die fallenden Preisgipfel und ist die definierende Linie; die dazu parallele Trendlinie identifiziert die überverkauften Lagen.
+- Throw-overs gibt es auch auf der Verletzung eines Abwärtstrends.
+- Die Abwärtstrend-Liniencharts sind die Kehrbilder der Aufwärtstrend-Liniencharts.
 
 ## Voraussetzungen
 
@@ -92,6 +95,7 @@ aktualisiert: 2026-12-15
 - Aus Trendlinien allein dürfen keine abschließenden Schlüsse gezogen werden; ihr Hauptwert sind Hinweise, nicht sichere Anzeigen.
 - Trendlinien nicht wahllos und nicht auf jede kleine Bewegung legen; auf kleinen Dips und Ausbuchtungen erzeugen sie Trugschlüsse.
 - Es ist schlechte Praxis, eine Aktie nur deshalb zu verkaufen, weil sie eine Unterstützungslinie oder den Boden einer Handelszone verletzt hat.
+- Eine schlecht gewählte, zu steile Trendlinie wird bald gebrochen und verliert ihre Wirkung als Definition des künftigen Preisverlaufs.
 
 ## Beispiele
 

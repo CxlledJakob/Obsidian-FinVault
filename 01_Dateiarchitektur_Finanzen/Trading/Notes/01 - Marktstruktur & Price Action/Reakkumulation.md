@@ -47,6 +47,19 @@ aktualisiert: 2026-12-15
 - Unterstützung bei Z und erneut bei BB legt nahe, dass die Handelsspanne 46 bis 50 eine Absorptionszone für einen neuen Anstieg von 12 Punkten wird.
 - Dreht man die Vertikalcharts um und liest sie gegen das Licht, erscheinen die kleineren Bewegungen nach Z und BB als Ruhepause vor einem weiteren wichtigen Schwung.
 - Dieselbe Umkehransicht, in der ein Abwärtslauf wie ein Aufwärtsschwung aussieht und umgekehrt, hilft an Wendepunkten, beide Seiten ohne festgefahrenen Bullen- oder Bärenblick zu sehen.
+- Eine Trading Range nach einem Aufwärtstrend ist eine Reakkumulationszone, wenn Ausbruch und Test beweisen, dass der Aufwärtstrend wieder aufgenommen wird.
+- Im Merrill-Lynch-Balkenchart ist die Handelsspanne zwischen 65 und 72 Dollar nach dem Anstieg von 54 auf 81 Dollar eine Zone der Reakkumulation, weil Ausbruch und Test bewiesen, dass der Aufwärtstrend wieder aufgenommen wurde.
+- Der Count entlang der 72-Dollar-Linie auf dem Ein-Punkt-Reversal-Chart ergab 27 Punkte Aufwärtspotenzial und ein Ziel von 92 bis 99 Dollar.
+- Die Preisaktion nach dem Last Point of Support bei 72 Dollar bestätigt, die Position im Hinblick auf dieses Ziel zu halten.
+- Eine seitliche Bewegung auf höherem Niveau wird sehr oft zum Stepping-stone confirming count des ursprünglichen Counts; das Verhalten der Aktie, während der mögliche Count den ursprünglichen bestätigt, gibt das Timing, und die Wiederaufnahme des Trends kann an diesem Punkt beginnen.
+- Konsolidierungen im laufenden Trend heißen bei Anhängern der Methode Reakkumulation oder Redistribution, und für den Trend aus der Reakkumulation wird ein eigener Satz von neun Kauf-Tests eingeführt.
+- Die klassischen neun Kauf-Tests diagnostizieren Umkehrformationen nach einem deutlichen Preisrückgang und lassen sich nicht vollständig auf die Reakkumulation übertragen.
+- Preliminary Support, Selling Climax und Secondary Test gelten dort nicht, weil der Selling Climax den Boden nach einem Bärenmarkt signalisiert, während die Reakkumulation nach einem Anstieg beginnt und meist mit einem Buying Climax.
+- Auch das erreichte Abwärtsziel und der gebrochene Abwärtsschritt sind nicht notwendig; an ihre Stelle treten der Abschluss der Korrektur in Zeit und Preis, etwa das Schneiden der steigenden Demand-Linie oder das halbe Retracement.
+- Statt des erreichten Abwärtsziels wird der Bruch der horizontalen Widerstandslinie an der Oberkante der Range zum Kauf-Test; bei Keil oder Dreieck wird beim bedeutenden Preis- und Volumenbruch dieser Linie eingestiegen.
+- Eine Trading Range der Reakkumulation nach Wyckoff war abgeschlossen, mit einer Basis, die von Oktober zurück bis Februar–März reichte.
+- Hinter dem Trade lag eine substantielle Reakkumulationsbasis, und der größere Trend war weiter aufwärts.
+- Nach Abschluss dieser Range und dem Eintritt in die Markup-Phase werden die Stop-Loss-Orders des ersten und des zweiten Kaufs auf knapp unter den vorhergehenden Unterstützungspunkt angehoben.
 
 ## Funktionsweise
 
@@ -64,12 +77,25 @@ aktualisiert: 2026-12-15
 - Position 2 wird auch ohne erkennbare vorherige Vorbereitung vergeben, wenn die Aktie anhaltend steigt und auf aufeinanderfolgenden kleinen Moves höhere Hochs und höhere Tiefs aufzeichnet.
 - Geht eine Aktie nach Erreichen eines Ziels nur in eine Ruhepause und zeigt dann, dass sie das ursprüngliche Ziel erweitern will, bildet die schon vergebene Position 2 diese Möglichkeit weiter richtig ab.
 - Position 1 kann sich zu Position 2 aufbauen; eine gesetzte Position 2 wird nicht auf 1 zurückgestuft.
+- Die neun neuen Tests sind: gebrochene Widerstandslinie, bullische Aktivität mit steigendem Volumen auf Rallyes und schrumpfendem auf Rückgängen, höhere Tiefs, höhere Hochs, relative Stärke gleich oder stärker als der Markt, abgeschlossene Korrektur in Preis oder Zeit, ein gebildetes Konsolidierungsmuster, der Stepping-stone confirming count und ein Chance-Risiko von 3 zu 1.
+- Der Stepping-stone confirming count gibt das Timing: die Wiederaufnahme wird erwartet, wenn der Count der Seitwärtsphase das Ziel der ursprünglichen Basis bestätigt.
+- Die Illustrationen zeigen die Bullenseite und lassen sich umkehren, um die Bärenseite darzustellen.
+- Aufgestockt oder in spätere Optionen gerollt wird, wenn alle neun Reakkumulationstests bestanden sind.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- Bei Merrill Lynch ist die Spanne zwischen 65 und 72 Dollar nach dem Anstieg von 54 auf 81 Dollar Reakkumulation, weil der Ausbruch bei 77 Dollar um den 15. August und der Test zurück auf 72 Dollar die Wiederaufnahme zeigten.
+- Die Zählung entlang 72 Dollar auf dem Ein-Punkt-Umkehrchart ergab 27 Punkte und ein Ziel von 92 bis 99 Dollar; die Bewegung nach dem Last Point of Support bestätigt, auf dieses Ziel zu warten.
+- Bei der verhüllten San Francisco Company, einer Energieaktie und einem wirklichen Optionshandel, waren an Punkt 18 alle neun klassischen Kauf-Tests bestanden; gekauft wurden At-the-money-Calls mit Stops knapp unter den früheren Unterstützungen.
+- Die Seitwärtsphase ab Punkt 19 begann mit einem Buying Climax. An Punkt 20 lag ein Spring um 29 Dollar, das Volumen war ausgetrocknet, der Abwärtsfortschritt minimal, und die steigende Unterstützung CC war geschnitten; die Reakkumulationstests zwei und drei sowie der Korrekturtest waren bestanden.
+- Der Count entlang 31 projizierte nur 37 bis 39 statt 47 bis 49, und 8 Punkte gegen 3 Punkte Stop-Abstand verfehlten 3 zu 1, sodass an Punkt 23 nicht aufgestockt wurde; die Spanne von 19 bis 20 konnte als Pennant gelesen werden.
+- Die spätere Korrektur wurde als großer Keil oder Apex gelesen. Der Count über 35 zurück bis um Punkt 22 reichte bis 47 bis 49, der Ausbruch durch die Linie der Punkte 27 und 30 brach den Widerstand, das Volumen war auf Rallyes höher, und höhere Tiefs von 23 über 28 nach 31 kontrastierten mit tieferen Tiefs des Index.
+- An 28 und 31 lag die Unterstützung nahe dem halben Retracement von Punkt 20 nach 27, und das Verhältnis war besser als 3 zu 1, Count 14 gegen 3 bis 4 Punkte Risiko.
+- Daraufhin wurden die Optionen auf einen späteren Verfall und den Strike 35 gerollt und die Linie vergrößert.
+- Bei 49 Dollar wurde ausgestiegen, weil das Volumen in der Zielzone hoch war, der Index zu schwächeln und zu divergieren begann und 49 die maximale Wirkung des Counts entlang 35 war; die Aktie lief danach auf 54.
 
 ## Unterschiedliche Quellenpositionen
 

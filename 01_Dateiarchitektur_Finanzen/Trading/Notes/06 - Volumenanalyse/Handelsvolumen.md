@@ -321,6 +321,33 @@ aktualisiert: 2026-12-15
 - Schrumpfendes Volumen, während der Kurs nach der Reaktion auf 32 zu rallyen versucht, zeigt die weiter schwache technische Lage.
 - Auf dem steilen letzten Abschnitt des Falls von D ist das Volumen eher scharf gestiegen.
 - Nehmen Stärke und Volumen des Marktes zu und droht Verzug höhere Preise, wird sofort zu den Marktpreisen gekauft.
+- Für Wyckoff braucht der Trader harte Fakten über Angebot und Nachfrage, Aufwand gegen Ergebnis und Ursache und Wirkung, dazu verlässliche vollständige Balkencharts und genaue Point-and-Figure-Charts.
+- Preis, Volumen, Sentiment und Zeit gelten als konzeptionell unabhängige Parameter, die sich quantifizieren und addieren lassen, um stärkere Kauf- oder Verkaufssignale zu bilden.
+- Volumen ist im Life-Cycle-Modell einer von vier voneinander unabhängigen Parametern, neben Preis, Zeit und Sentiment; die Indikatoren lassen sich addieren und ergeben zusammen eine bindendere Aussage über Lage und wahrscheinlichen Trend.
+- Volumen wird auf der Glockenkurve unter der S-Kurve des Preises gelesen.
+- Die Hierarchie der Volumenindikatoren läuft vom gröbsten zum feineren: Gesamtvolumen, Aufwärts- gegen Abwärtsvolumen, dann Verfeinerungen wie On-Balance Volume.
+- Volumen ist die Zahl der in einer Stunde, einem Tag oder einer Woche gehandelten Aktien; das gemeldete Volumen ist eine Gleichung, weil Verkaufsaufträge immer zu Kaufaufträgen passen müssen.
+- Überwiegt die Nachfrage die Verkaufsaufträge, steigt der Preis, bis genug Verkäufer das Gleichgewicht herstellen; überwiegt das Angebot, fällt der Preis, bis genug Käufer da sind.
+- Der Beginn einer Bewegung liegt im linken Schwanz der Glockenkurve, die Aktivität wölbt sich in der Mitte, das Ende liegt bei leichterem relativem Volumen im rechten Schwanz.
+- Für einen intermediären Options- oder Future-Trader kann das Volumen aus dem täglichen NYSE-Gesamtvolumen, einem Maß von Aufwärts- gegen Abwärtsvolumen und einer On-Balance-Volume-Studie der 30 DJIA-Aktien bestehen.
+- Großes relatives Volumen begleitet im Allgemeinen das Ende einer Bewegung.
+- Preisrückgänge auf kleinem Volumen sind häufig bärisch.
+- Kleines Volumen am Boden eines beträchtlichen Rückgangs, am Boden einer Reaktion oder eines kleinen Rutschers, oder am Hoch einer kleinen Rally, zeigt gewöhnlich fehlenden Druck: das Austrocknen von Verkaufsdruck oder Kaufkraft.
+- Bärenbewegungen enden in engen Preisbewegungen mit niedrigem Volumen und lustlosem Handel; Bullenbewegungen enden mit relativ weiten Schwüngen, hohem Volumen und mehr oder weniger fieberhaftem Handel, wobei das Volumen am Ende geringer sein kann als in früheren Stadien.
+- Der Wechsel von Flaute zu Aktivität oder umgekehrt ist vielleicht wichtiger als das absolute Volumenniveau.
+- Internes Volumenverhalten geht dem äußeren Preisverhalten voraus, und Volumen und Preis gehen äußeren Fundamentaldaten und Nachrichten voraus.
+- Der Preis behandelt das Was des Marktes, das Volumen das Wie: ob die Preise auf vergleichsweise leichtem Volumen steigen, auf schwerem Volumen fallen oder auf massivem Volumen nirgends hinlaufen.
+- Zu- oder Abnahme des Volumens, allmählich oder plötzlich, hilft Wendepunkte zu erkennen, den Trend zu bestimmen, Ein- und Ausstieg und die Änderung der Stops zu timen und eine Kulmination zu erkennen.
+- Preis, Volumen, Sentiment und Zeit sind die vier technischen Parameter der Entscheidung im angepassten Adoptionsmodell. Für einen Kauf mit geringem Risiko definiert der untere linke Quadrant die passende Mischung aus Preis, Volumen, Zeit und Sentiment.
+- Großes Volumen, das im März und im Mai bis Juni 2005 an den Markttiefs in den Markt kam, spricht für Akkumulation.
+- Vergleichsweise schweres Volumen in den letzten Juliwochen und der ersten Augustwoche 2005 zeigte erheblichen Aufwand und eine Gefolgschaft der Bären. Der Rückgang setzte sich nicht fort.
+- Der erfolgreiche Test eines Spring läuft auf kleinerer Preisspanne und niedrigerem Volumen. Bis Mitte September 2005 war der Rückgang sehr flach und das Volumen ließ nach.
+- Von Punkt 1 nach Punkt 2 stieg der Markt scharf auf ausweitendem Volumen. Das Sign of Strength Ende September und Anfang Oktober hatte weite Preisspanne und schweres Volumen und bestätigte den Kauf.
+- Wyckoff schrieb 1910 unter dem Pseudonym Rollo Tape das Buch Studies in Tape Reading und behandelte darin Stop-Orders, Volumenindikationen, flaue Märkte und ihre Chancen sowie weitere Techniken, die um 1931 in seine Methode eingingen.
+- Für die Deutung der Marktbotschaft genügten Magee Preis, Volumen und Zeitpunkt der Transaktionen vom Ticker.
+- Das Sign of Strength Ende September und Anfang Oktober verband weite Preisspanne mit schwerem Volumen.
+- Der Selling Climax kurz nach Punkt 4 lief auf hohem Volumen, die sekundären Tests danach auf vermindertem Volumen und enger werdender Preisspanne.
+- Die Rally zur Erschöpfung zeigte abnehmendes Volumen und kürzere Aufwärtsstöße, der parabolische Spurt von 54 auf 58 Dollar gegenüber Punkt 6 vermindertes Volumen.
 
 ## Funktionsweise
 
@@ -372,6 +399,7 @@ aktualisiert: 2026-12-15
 ## Voraussetzungen
 
 - Eine Volumenbeurteilung setzt eine bestimmbare versuchte Richtung voraus. Fehlt sie, unterbleibt die Beurteilung, weil der Markt dann wahrscheinlich balanciert war.
+- Gute Forschung sammelt Preis-, Volumen- oder Sentimentfakten systematisch und nur soweit sie für Timing-Entscheidungen nützlich sein können; planloses Sammeln ist teuer und verschwenderisch.
 
 ## Anwendung im Trading
 
@@ -546,6 +574,8 @@ aktualisiert: 2026-12-15
 - Auf dem kurzen, unter normalen Rücksetzer vom Widerstand um 25 am 18. und 19. Juli schrumpft das Volumen prompt, und dasselbe Verhalten hält bis zum 6. August an.
 - Von 10 Uhr bis 13 Uhr bleiben Volumen und Aktivität sehr klein. Die Abwärtswelle bis 13 Uhr setzt 120.000 Aktien in 60 Minuten um gegen 135.000 in 40 Minuten zuvor; die folgende Aufwärtswelle setzt 72.000 in 30 Minuten um.
 - Am 28. August werden am Top 2.120.000 Aktien umgesetzt gegen 3.500.000 am Vortag. Im Juli erreichte der Tagesumsatz auf Anstieg und Distribution 6 bis 9 Millionen.
+- Prudens Umfrage der frühen 1980er nutzte Preis und Volumen des Wyckoff Wave und das Wyckoff Optimism/Pessimism Barometer, einen On-Balance-Volume-artigen Indikator; die Daten kamen vom Wyckoff Stock Market Institute.
+- Bei 82 Wendepunkten mit anschließender Bewegung von mindestens 5 Prozent, Datensatz über 12 Jahre, war die These, Volumen gehe dem Preis voraus, nur an Markttops zuverlässig.
 
 ## Unterschiedliche Quellenpositionen
 

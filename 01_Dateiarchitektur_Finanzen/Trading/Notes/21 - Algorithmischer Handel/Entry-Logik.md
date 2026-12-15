@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Entry-Logik
@@ -111,6 +111,9 @@ aktualisiert: 2026-12-14
 - Anhaltende Kursrückgänge veranlassen das Spread-Modell, neue Positionen aufzunehmen, die anschließend verlieren, wenn die Spreads unter fortgesetztem Verkauf weiter auseinanderlaufen.
 - Nach Ende des Verkaufs erholen sich manche Aktien unter anhaltendem Kaufdruck; für sie werden neue Spread-Positionen eröffnet, sobald der Kurs verlorenes Terrain zurückholt, und die verlierende Spread-Wette wird in der Gegenrichtung erneut gesetzt.
 - Hochfrequente Reversionsstrategien setzen viele Wetten auf kleine relative Bewegungen.
+- Die Wyckoff-Methode koppelt visuelle Schemata für Akkumulation und Distribution mit der Checkliste von neun Kauf- und neun Verkaufstests.
+- Preis, Volumen, Sentiment und Zeit sind konzeptionell unabhängig, lassen sich quantifizieren und addieren und sollen so stärkere und verlässlichere Kauf- oder Verkaufssignale liefern.
+- Ein wissenschaftlicher Grund unter dem Trade soll nach Pruden mehr Vertrauen beim Einstieg, beim Ausstieg und beim Folgen von Trends geben.
 
 ## Voraussetzungen
 
@@ -343,6 +346,9 @@ aktualisiert: 2026-12-14
 - Der False Breakout erhält null, wenn keiner vorliegt, einen Punkt, wenn er schon geschehen ist, und zwei Punkte, wenn er kurz davor ist.
 - Elder analysiert immer zwei Zeitebenen, und für den Einstieg muss mindestens eine ein perfektes Muster der Strategie zeigen. Sehr selten sind beide perfekt; eine perfekt und die andere nur gut genügt. Sieht keine perfekt aus, ist es kein A-Trade, und die Aktie wird fallengelassen.
 - Wird die rote Spalte angekreuzt, kann daneben der Preis notiert werden, ab dem die Antwort auf Gelb oder Grün wechselt. Das hebt den Score und erlaubt den Einstieg auf diesem Niveau.
+- Im Einklang mit dem Primärtrend: im Bullenmarkt Käufe an mittleren bis tiefen Stellen, im primären Bärenmarkt Verkäufe an Zwischenhochs, in einer langgezogenen Trading Range, auch Dow Theory Line genannt, long und short an den Wendepunkten.
+- Gegen den Primärtrend einzusteigen ist nur zulässig, wenn sehr starke Zwischenzyklus- und starke Nebenzyklus-Anzeichen eine Gegentrendkorrektur unmittelbar ankündigen. Diese Stöße können ein Drittel bis zwei Drittel einer vorigen unkorrigierten Primärbewegung zurückholen.
+- Drei Szenarien bleiben gleichzeitig frisch, und für jedes wird vorab festgehalten, welche Ereignisse es herbeiführen müssten, damit der Trader die Position ändern oder umkehren kann, sobald der Markt Optionen abschneidet.
 
 ## Risiken und Grenzen
 

@@ -56,6 +56,8 @@ aktualisiert: 2026-12-15
 - Mit der Möglichkeit einverstanden zu sein, einen Trade zu verpassen, hielt den Trader flexibel.
 - Bei den Ausführungsregeln zu bleiben brachte im Beispiel Geld, obwohl ein Trade ausgelassen werden konnte.
 - Ein guter Preis ist wichtiger als die Beteiligung an jeder Bewegung.
+- Man muss nicht jede Bewegung mitnehmen. Es gibt immer eine weitere Gelegenheit.
+- Wer sich über verpasste Trades und tausend andere Möglichkeiten Sorgen macht, ist eine Marionette, und der Markt zieht die Fäden. Die Pause oder der Urlaub wird dann nicht wirklich genommen, und die Aufmerksamkeit leidet, wenn sie der Markt braucht.
 
 ## Funktionsweise
 

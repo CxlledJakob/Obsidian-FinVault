@@ -129,6 +129,27 @@ aktualisiert: 2026-12-15
 - Wichtige Bewegungen brauchen Zeit, sich vorzubereiten und sich durchzusetzen. Wer davon profitieren will, wartet diese Vorbereitungszeit ab.
 - Eine bullische oder bärische Lage allein ist nicht der Einstieg. Gewartet wird, bis die Vorbereitungsperiode zu Ende ist und die Aktie am äußeren Ende des Sprungbretts steht, bereit zu laufen.
 - Wer vorher einsteigt, bindet Geld in matten Aktien, lange bevor sie etwas abwerfen, und wird hinausgeworfen, weil der Einstieg zu früh war.
+- Der Figure Chart ist der Cause-and-Effect-Chart: für jede Wirkung gibt es eine Ursache, und zwischen der horizontalen Formation in der Trading Range und dem folgenden Trend besteht ein Verhältnis von eins zu eins.
+- Diese Beziehungen sind im Wyckoff-Gesetz von Ursache und Wirkung zusammengefasst.
+- Phase B der Trading Range heißt Building the Cause.
+- Gezählt wird ab dem Last Point of Support, nachdem auf dem Balkenchart der Abschluss der horizontalen Akkumulation oder Distribution über Action und Test erkannt wurde.
+- Der Trader misst das Ausmaß der Ursache, die während einer Trading Range auf dem Point-and-Figure-Chart aufgebaut wurde, und projiziert daraus das Kursziel als mögliche Wirkung.
+- Die Beziehung ist eins zu eins: jede horizontal gemessene Ursacheseinheit wird zu einer erwarteten vertikalen Wirkungseinheit.
+- Die Ursache entsteht in den auf- und ablaufenden Kauf- und Verkaufswellen der Trading Range.
+- Das Wirken des Gesetzes ist die Kraft der Akkumulation oder Distribution in der Range und wie sich diese Kraft im folgenden Trend aus der Range heraus entlädt.
+- Point-and-Figure-Counts messen die Ursache und projizieren das Ausmaß ihrer Wirkung; der Figure-Chart heißt deshalb auch Cause-and-Effect-Chart.
+- Der Climax zeigt die Umkehr an, und die folgende Aktion bildet die Ursache für die nächste Wirkung.
+- Wie weit der Bullenmarkt steigen konnte, beantworten Ursache und Wirkung und der Point-and-Figure-Chart: 72 Boxen mal 100 Dow-Punkte ergeben 7.200, addiert zum Tief von 7.200 das Ziel 14.400, bevor Distribution und der nächste Bärenmarkt beginnen.
+- Die Kraft der Akkumulation oder Distribution in der Trading Range baut die Ursache, die sich im folgenden Move entfaltet, und dieser Aufbau braucht Zeit.
+- Die Funktion von Phase B ist, die Ursache als Vorbereitung der nächsten Wirkung zu bauen.
+- In Phase D hat die Akkumulation ein mit der Point-and-Figure-Methode gemessenes Potenzial aufgebaut, bevor Positionen eröffnet oder aufgestockt werden.
+- Die Range gibt die Ursache und damit die Gelegenheit zu beträchtlichen Handelsgewinnen; der Point-and-Figure-Chart projiziert das Ausmaß des Moves und hilft zu prüfen, ob das Chance-Risiko erfüllt wird.
+- In Phase E wird überwacht, wie das Instrument die Kraft der Akkumulation oder, in der Distribution, die Kraft der Distribution abarbeitet.
+- Das erreichte Abwärtsziel ist die maximale Wirkung der Ursache, die das vorangehende Top gebaut hat, und besteht damit den ersten klassischen Kauf-Test.
+- Der Count der Akkumulationsbasis ist die Ursache der folgenden Aufwärtsziele; ein späterer Count in der Konsolidierung bestätigt diese Ursache, wenn er dieselben Ziele projiziert.
+- Ein zu kleiner Count der Seitwärtsphase bestätigt die ursprüngliche Ursache nicht.
+- Der Ausstieg kann an der maximalen Wirkung der bestätigenden Ursache genommen werden, auch wenn die Basis noch höhere Ziele offenlässt, die eine weitere Ursache in einer neuen Konsolidierung verlangen würden.
+- In Phase E der Distribution wird überwacht, wie das Instrument die aufgebaute Kraft der Distribution im Markdown abarbeitet.
 
 ## Funktionsweise
 
@@ -143,6 +164,10 @@ aktualisiert: 2026-12-15
 
 - Die Größe der Seitwärtsursache ist der Maßstab dafür, welche Bewegung nach dem Verlassen der Zone erwartet werden kann.
 - Dieselbe Regel erklärt, warum ein langer Seitwärtslauf auf einem Niveau Ausbruch und Umkehr wahrscheinlicher macht.
+- Der dritte Schritt der Wyckoff-Methode wählt Aktien, deren Ursache das Mindestziel erreicht oder übersteigt, und die unter Akkumulation oder Reakkumulation stehen; gelesen wird das am Point-and-Figure-Chart der Einzeltitel.
+- Die erwartete Dauer eines Anstiegs oder Rückgangs wird getrennt von der übrigen Zyklenanalyse beachtet, weil das die Genauigkeit der Prognose und das Vertrauen darin erhöht.
+- Der Point-and-Figure-Chart des Euro/US-Dollar und Wyckoffs Gesetz von Ursache und Wirkung orientieren auf die lange Frist und den Handel im Einklang mit dem Primärtrend.
+- Der Euro/Dollar zeigte eine Basis um 90 und einen Figure-Chart-Count bis 137,00 und erreichte 136,25, bevor der Preistrend drehte.
 
 ## Regeln und Kriterien
 
@@ -154,6 +179,16 @@ aktualisiert: 2026-12-15
 - Vorläufige Entscheidungen über die Größe des großen Moves kommen aus dem Figure Chart; der Vertikalchart prüft sie. Die kleinen Moves beurteilt der Vertikalchart, weil der Figure Chart dafür zu träge ist.
 - Vor den Trades wurde die Distanz, die eine Aktie laufen sollte, nicht richtig geschätzt.
 - Wave Chart und die Durchschnitte sollen anzeigen, ob der nächste Swing weit genug läuft, um eine Position zu rechtfertigen.
+- Nach einem Sign of Strength wird vom Last Point of Support von rechts nach links gezählt, zuerst der konservativste Count, und mit fortschreitender Bewegung weiter nach links.
+- Die Zone wird in Phasen geteilt; es wird immer eine vollständige Phase addiert, nie nur ein Teil, und das Volumen zeigt Beginn und Ende der Phase.
+- Eine seitliche Bewegung auf höherem Niveau wird oft zum Stepping-stone confirming count des ursprünglichen Counts und kann den Zeitpunkt der Wiederaufnahme anzeigen.
+- Für längerfristige Counts wird zum exakten Tief oder etwa zur Mitte zwischen Tief und Count-Linie addiert, damit der konservativste Count benutzt wird.
+- Counts sind nur Punkte, an denen zu stoppen, zu schauen und zu hören ist, und keine exakten Wendepunkte.
+- Langfristige Counts auf Drei- und Fünf-Punkt-Charts werden häufig durch spätere kleine Counts auf dem Ein-Punkt-Chart bestätigt, bei derselben Count-Linie.
+- Die erste Count-Linie nahe den Tiefs ist das Minimum, die nächste in der Range das wahrscheinliche Ziel, und der Rücksetzer nach dem Jump das höchste und am wenigsten konservative Ziel.
+- Im Dow-Beispiel 2002 bis 2003 ergeben 72 Boxen zu je 100 Punkten eine Ursache von 7.200 Punkten; addiert zum Tief von 7.200 projizieren sie 14.400.
+- Im Merrill-Lynch-Beispiel ergab der Count entlang 72 Dollar eine Ursache von 27 Punkten und ein Ziel von 92 bis 99 Dollar.
+- Bei Engelhard ist die Abwärtswirkung die entlang 59 Dollar gemessene Ursache.
 
 ## Risiken und Grenzen
 
@@ -171,6 +206,12 @@ aktualisiert: 2026-12-15
 - Rückgang vom Hoch, enge Schwünge mit Unterstützung, sehr kleines Volumen, genug Zeit zum Ermüden der schwachen Halter und das Halten der Unterstützungslinie können zusammen die Vorbereitung eines lohnenden Anstiegs markieren.
 - Zwei 34er bestätigen die Reaktion gegen etwa 32, drei 33er sagen den Dip auf 30 voraus.
 - Eine abnehmende Zahl von Aktien in Position für einen großen Aufwärtsmove, bei tendenziell zunehmender Zahl für einen langen Abwärtsmove, warnt vor einer Änderung der Wirkung im Gesamtmarkt und besonders vor den Titeln, die Position 4 entwickeln.
+- Die Zählung ab 72 Dollar ergab eine Wirkung von 27 Punkten und ein Ziel von 92 bis 99 Dollar.
+- Bei der San Francisco Company baute das Top um Punkt 3 die Ursache des Rückgangs, und bei 21 Dollar an Punkt 4 war die maximale Wirkung erreicht.
+- Der Count entlang 22 Dollar von Punkt 16 ergab 27 Punkte und die Wirkung 47 bis 49 Dollar; entlang 25 Dollar reichte die Projektion bis 57.
+- Entlang 35 Dollar ergaben 14 Punkte die Projektion 49 und bestätigten das Maximum des Basis-Counts; entlang 31 waren es nur 8 Punkte und eine Projektion von 37 bis 39.
+- Der Ausstieg bei 49 nahm die maximale Wirkung des Counts entlang 35 Dollar von Punkt 22 bis 31 mit.
+- Eine Ursache für den Rückgang bildete sich von Punkt 3 zurück zum vorigen Hoch um 48 Dollar, als der kleine Nettoanstieg über das vorige Hoch bei niedrigerem Gesamtvolumen die Erschöpfung der bullischen Gefolgschaft anzeigte.
 
 ## Unterschiedliche Quellenpositionen
 

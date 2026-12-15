@@ -46,6 +46,10 @@ aktualisiert: 2026-12-15
 - Ein entschiedener Bruch einer mittleren Trendlinie impliziert gewöhnlich eine relativ weiter reichende Fortsetzung in Durchbruchsrichtung als der Bruch einer kleinen Linie.
 - Ausnahme: steht der Markt so, dass ein Wechsel des kleinen Trends zugleich einen neuen mittleren oder großen Trend anzeigt, gilt diese Abstufung nicht.
 - Der Dip am 30. und 31. Juli auf leichtem Volumen sagte, dass das Tief wahrscheinlich nicht verletzt wird, weil der frühere Druck nicht erneuert wurde.
+- Bei Engelhard folgt auf den Versuch, den Aufwärtstrend von 49 auf 64 Dollar wiederherzustellen, ein scharfer Preisbruch auf ausweitendem relativem Volumen von 64 auf 52 Dollar.
+- Diese bärische Aktion, in der das Angebot klar die Kontrolle hat, wird als Sign of Weakness bezeichnet.
+- Bei Micron überlief der tatsächliche Preis die Abwärtsziele; am Stop-Look-and-Listen-Punkt von 38 Dollar waren Preis und Volumen der Rally so schwach, dass weder ein Stoppen des Abwärtstrends noch ein Selling Climax vorlag.
+- Der Leerverkauf konnte deshalb über den Zielpunkt hinaus gehalten werden, bis acht Dollar tiefer bei Punkt C die Belege für den Ausstieg vorlagen.
 
 ## Funktionsweise
 

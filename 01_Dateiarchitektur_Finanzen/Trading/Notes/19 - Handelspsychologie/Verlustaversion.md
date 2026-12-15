@@ -184,6 +184,10 @@ aktualisiert: 2026-12-15
 - Gewinne von 10 bis 30 Punkten werden um ein Drittel bis zwei Drittel schrumpfen gelassen, statt sie zu sichern.
 - Ein kleiner, vom Stop begrenzter Verlust wird als Ärgernis genommen, obwohl er besser ist als 10 oder 20 Punkte ohne Stop.
 - Weil beim Drehen des Marktes nicht verkauft wird, wird aus dem Papiergewinn der Papierverlust. Der Trost, der Verlust sei nur auf dem Papier, folgt auf die Reihe der Ausreden von der bloßen Reaktion bis zur Furcht, am Boden zu verkaufen.
+- Die goldene Regel bei der Ausführung lautet, Verluste kurz zu schneiden und Gewinne laufen zu lassen.
+- Geht der Markt gegen die Position, ist das der kritischste Zeitpunkt zum Ausstieg, weil ein großer Verlust nicht tragbar ist.
+- Manche Trader geben große Gewinne ab, indem sie schon bei einem Gewinn von einem Dollar aussteigen.
+- Gehen die besten Trades sofort in die eigene Richtung, wird bei einem Lauf dagegen nicht auf den Stop gewartet, sondern ausgestiegen.
 
 ## Funktionsweise
 

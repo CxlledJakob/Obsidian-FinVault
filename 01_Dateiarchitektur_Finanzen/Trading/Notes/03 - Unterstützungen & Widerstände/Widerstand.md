@@ -22,6 +22,7 @@ aktualisiert: 2026-12-15
 - Widerstand ist ein Preisniveau, an dem Verkauf stark genug ist, einen Aufwärtstrend zu unterbrechen oder umzukehren. Er liegt wie eine Decke über dem Preis.
 - Eine Supply Line kennzeichnet den Abstiegswinkel eines Bären-Swings durch zwei aufeinanderfolgende Widerstandspunkte, die Hochs der Rallys.
 - Eine Overbought-Position-Line läuft parallel zur Support Line durch das erste Rallyhoch zwischen zwei aufeinanderfolgenden Unterstützungspunkten und markiert, wo die Aktie überkauft zu werden neigt.
+- Widerstand ist das Preisniveau, auf dem die Verkäufer wiederholt die Käufer überwältigen und die Preise nach unten drücken; das gilt auch in der seitlichen Preisaktion.
 
 ## Kernaussagen
 
@@ -227,6 +228,15 @@ aktualisiert: 2026-12-15
 - Kurz vor 14 Uhr trifft der Index das Angebot, das am vorherigen Freitag und Samstag an denselben Hochs gelegen hatte. Wäre es noch gewichtig, müsste der Markt die Gewinne schnell hergeben; stattdessen weicht er nur widerspenstig, Volumen und Aktivität schrumpfen prompt.
 - Am 29. August brechen die Bullen die Widerstandslinie bis 421 und können den Widerstand um 415 danach nicht mehr überwinden. Drei Rallys locken keine Nachfrage guter Qualität an, der Markt ist mit Angebot gesättigt.
 - Unterstützung und Widerstand der Führer werden am fortlaufenden Linienchart, am 1-Punkt-Figure-Chart oder an beiden zusammen gelesen.
+- Bei Engelhard wurde der Aufwärtstrend zuerst um 57 Dollar angehalten und bei 62 Dollar entschieden gestoppt; von diesem Punkt wird die horizontale Widerstandslinie gezogen.
+- Die Unterstützung unter dieser Widerstandszone liegt bei 49 Dollar.
+- Der erneute Anlauf von 49 auf 64 Dollar scheitert im scharfen Bruch auf ausweitendem relativem Volumen bis 52 Dollar, in dem das Angebot die Kontrolle hat.
+- Horizontale Widerstandslinien werden zusammen mit Unterstützungslinien, Supply-Linien und Oversold-Linien gezeichnet und mit dem Figure-Chart koordiniert.
+- Schwächer werdende Rallyes, die an derselben Widerstandszone stoppen und sie schließlich nicht mehr erreichen, warnen vor dem Abschluss der Distribution.
+- Der Jump durchstößt den äußeren Widerstand auf vergleichsweise höherem Volumen und weiterer Spanne; der Long kommt nach dem Backup an diesen Rand, wenn Spanne und Volumen dort schrumpfen.
+- Für die Reakkumulation ist der Bruch der horizontalen Widerstandslinie an der Oberkante der Range der Kauf-Test anstelle des erreichten Abwärtsziels.
+- Bei einem Keil oder Dreieck wird beim bedeutenden Preis- und Volumenbruch der Widerstandslinie eingestiegen.
+- Nach dem Fall durch die Unterstützung wird diese frühere Haltung zum Widerstand der folgenden Rallyes.
 
 ## Funktionsweise
 
@@ -244,6 +254,9 @@ aktualisiert: 2026-12-15
 - Kleiner Widerstand lässt pausieren, großer lässt drehen. Verkäufe an der Decke machen die Wirkung zur sich selbst erfüllenden Erwartung.
 - Nach einem Bruch nach unten wird der Ausbruchspunkt zum Widerstand, weil Bullen dort glatt werden wollen und Bären die verpasste Short-Chance nutzen.
 - Nach einem entschiedenen Bruch nach oben wird der alte Widerstand zur Unterstützung.
+- Die Overbought Line liegt parallel zur Demand Line und markiert die extrem überkauften Throw-overs aus übermütigem Kauf.
+- Eine durchstoßene Unterstützungslinie wird zur Widerstandslinie, an der versuchte Rallys nach unten gedreht werden.
+- Die Supply Line verbindet im Abwärtstrend die fallenden Gipfel und ist die definierende Widerstandslinie dieses Abstiegs.
 
 ## Voraussetzungen
 
@@ -318,6 +331,7 @@ aktualisiert: 2026-12-15
 
 ## Risiken und Grenzen
 
+- Je näher man dem Widerstandsniveau kommt, an dem logisch eine Reaktion zu erwarten ist, und je weiter man von der ursprünglichen Support-Zone entfernt ist, desto kühner statt zaghafter wird man und erwartet die Fortsetzung des Trends.
 
 ## Beispiele
 
@@ -353,6 +367,11 @@ aktualisiert: 2026-12-15
 - Die alten Hochs 16-17 waren ein Widerstand, der früher zu stark war, um überwunden zu werden; die jüngeren Wochen zeigen Vorbereitung auf einen wichtigen Anstieg durch diese alte Barriere.
 - In der alten Distributionszone 16 1/2 bis 18 liegen Angebote der Käufer, die zum Einstand herauswollen.
 - Die Reaktion bis zum 31. August flacht in der Nähe der Mai-Hochpunkte zwischen 17 und 18 ab.
+- Im Engelhard-Beispiel wird die horizontale Widerstandslinie bei 62 Dollar gezogen, wo der Aufwärtstrend nachdrücklich gestoppt wurde, nachdem er zuerst um 57 Dollar angehalten worden war; die Unterstützung liegt bei 49 Dollar.
+- Bei Nokia stoppten die Rallyes von den Punkten 1 bis 4 nahe 540 bei abnehmendem Volumen; die Rally von Punkt 4 erreichte die horizontale Linie nicht und hielt im Juli nahe 500, dem Niveau des Preliminary Supply.
+- Nach der kleinen Basis 2004 lief der Preis in den Widerstand um 110, darüber blieb schwebendes Angebot, und ein weiterer Creek-Arm lag knapp über 110.
+- Bei der San Francisco Company brach der Preis den Widerstand bei 31 Dollar auf dem Weg zu Punkt 22 auf weiter Bewegung und ausgedehntem Volumen und später die fallende Linie der Punkte 27 und 30.
+- Nach dem Bruch um 425 stoppten die Tests am zweiten und dritten Last Point of Supply.
 
 ## Unterschiedliche Quellenpositionen
 

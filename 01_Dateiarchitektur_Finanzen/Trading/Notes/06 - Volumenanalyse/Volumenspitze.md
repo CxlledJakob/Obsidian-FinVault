@@ -79,6 +79,12 @@ aktualisiert: 2026-12-15
 - Auf diesen ersten Schub wird nicht sofort gekauft, weil die Bandaktivität Börsensaal-Trader anzieht und die Sponsoren diese Gefolgschaft wahrscheinlich abschütteln oder einen Shake-out inszenieren, sofern sie nicht sofort durch den Widerstand stoßen.
 - Ausbeulungen nach 16-17 gipfeln wiederholt auf abnormalen Volumenschüben, am 15. April, 27. Mai, 9. Juni und 9. Juli.
 - Seit dem kleineren Selling Climax vom 21. August haben vier ziemlich deutliche Volumenschübe den Preis auf oder gegen das Niveau 16 gehoben, wo die Rallys prompt gestoppt wurden.
+- Großes relatives Volumen begleitet im Allgemeinen das Ende einer Bewegung.
+- Klimaktisches Volumen nach einem langen Anstieg, besonders ohne weiteren Preisfortschritt, zeigt, dass das Ende naht und die Distribution beginnt.
+- Schweres Volumen ohne weiteres Nachgeben nach einem langen Rückgang ist der Selling Climax; die Akkumulation beginnt wahrscheinlich.
+- Bullenbewegungen enden mit relativ weiten Preisschwankungen, hohem Volumen und mehr oder weniger fieberhaftem Handel, auch wenn das Volumen am Ende geringer sein kann als in früheren Stadien des Bullenmarkts.
+- Bärenbewegungen enden dagegen in engen Preisbewegungen mit niedrigem Volumen und lustlosem Handel.
+- Eine Ausnahme vom Vorlauf des Volumens ist der große Blow-off-Climax, in dem Preis und Volumen gemeinsam enden.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Rollenwechsel
@@ -40,9 +40,14 @@ aktualisiert: 2026-12-14
 - Die verlängerte Linie kann dabei große Bedeutung behalten.
 - Unterstützung und Widerstand tauschen oft die Rollen. Eine Stauzone dient von oben als Unterstützung und von unten als Widerstand.
 - Nach einem entschiedenen Bruch über einen Widerstand wird dieses Niveau zur Unterstützungszone. Die Barriere wird mit jedem späteren Berühren und Abprallen stärker.
+- Nach dem Bruch der Unterstützung kehrt diese Linie die Rolle um und wirkt als Widerstand gegen den Versuch, wieder höher zu laufen.
+- Der Backup an den Rand des Creek nach dem Jump testet die frühere Widerstandskante; hält sie auf kleinerer Spanne und schrumpfendem Volumen, hat das Angebot die Kontrolle nicht zurückgewonnen.
+- Der Stop des Longs liegt dann knapp unter dieser Kante.
 
 ## Funktionsweise
 
+- Die parallele Unterstützungslinie, die aus der Umkehr bei Punkt 2 definiert wird, kehrt nach dem Durchbruch ihre Rolle um und wird die Linie, an der versuchte Rallys nach unten gedreht werden.
+- Die Punkte 1 und 3 sind tiefere Gipfel nach dem höchsten Gipfel bei Punkt 2 und zeigen die Umkehr von aufwärts nach abwärts.
 
 ## Voraussetzungen
 
@@ -67,6 +72,9 @@ aktualisiert: 2026-12-14
 - Auf 15 Minuten wurde die durchbrochene Decke zur Unterstützung unter dem neuen Move.
 - Die Dow-Zone von 950 bis 1050, an der von 1966 bis 1982 die großen Rallyes endeten, wurde nach dem Durchbruch zur großen Unterstützung.
 - Golds Widerstand bei 1.000 Dollar je Unze, viermal gescheitert, wurde nach dem fünften und erfolgreichen Versuch zur massiven Unterstützung. Zwei spätere Rückläufe erreichten das alte Niveau nicht.
+- Bei Nokia wurde das Eis nach dem Bruch unter etwa 425 zum Widerstand, und die Rallyes stoppten am zweiten und dritten Last Point of Supply.
+- Nach dem Sprung über den großen Creek lag der Verkaufs-Stop knapp unter 100 bei einem Einstieg um 110 bis 115.
+- Bei 42 Dollar wirkte der alte Widerstand entlang der Hochs des vorigen Handels als Unterstützung, nachdem die Aktie 50 Prozent ihres Anstiegs vom Tief bei 34 Dollar auf 50 Dollar korrigiert hatte.
 
 ## Unterschiedliche Quellenpositionen
 

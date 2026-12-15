@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Trade Journal
@@ -118,6 +118,11 @@ aktualisiert: 2026-12-14
 - Tagebucheinträge sind das extra-craniale Gedächtnis und ein Werkzeug, um die Struktur des Erfolgs aufzubauen. Die meisten vergessen vergangene Trades schnell; das Journal zwingt, zu ihnen zurückzukehren, wenn sie in der Chartmitte liegen.
 - Alle Trader, die Elder für Entries & Exits (2006) interviewte, lebten in verschiedenen Ländern, handelten verschiedene Märkte und nutzten verschiedene Methoden, und alle führten ausgezeichnete Aufzeichnungen.
 - Das Journal erlaubt getrennte Equity-Kurven für Longs und Shorts, für Strategien, für Ausstiegstaktiken und für die Quellen der Trade-Ideen. Die Kurve der Ausstiege „Couldn’t stand the pain“ soll das Handeln ohne Stops beenden.
+- Nach einem Trade oder einer Kampagne wird ein Journal geführt mit den Einzelheiten, besonders dem Verhältnis von Gewinn und Verlust und der mentalen Haltung oder ihrem Fehlen während der Kampagne.
+- Der Tageshandel wird schriftlich zusammengefasst. Fehler und die neuen Wahlmöglichkeiten für diese Lage werden aufgeschrieben. Diese Schrift wird für die nächste Aufgabe, die periodische Überprüfung, gebraucht.
+- Die tägliche Nachbesprechung dauert nicht mehr als 5 oder 10 Minuten und wird jeden Tag gemacht.
+- Bei der periodischen Überprüfung werden zuerst die geschriebenen Nachbesprechungen durchgegangen und dann das Handelstagebuch auf Stärken und Schwächen.
+- Die Nachbesprechung nach dem Schließen ist ausführlicher als die täglichen Nachbesprechungen, die während der Überwachungsphase am Ende jedes Tages laufen. Zum Ausstieg um 49 Dollar gehört, die Trailing Stops zu streichen, den Trade nachzubereiten und ihn im Journal festzuhalten.
 
 ## Funktionsweise
 

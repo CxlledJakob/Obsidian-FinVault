@@ -187,6 +187,17 @@ aktualisiert: 2026-12-15
 - Im Bullenmarkt sollen die meisten Trades auf der Long-Seite liegen.
 - Nicht jede Aktie steigt mit dem Durchschnitt. Vor dem Hoch vom September 1929 machten manche Titel neue Hochs, während andere schon liquidiert wurden.
 - Figure Charts der gängigen Durchschnitte schätzen häufig, wie weit der ganze Markt läuft, und die Vertical-Trend-Charts beurteilen, welche Richtung er nimmt.
+- Im Aufwärtstrend sind die Kaufwellen länger und stärker als die Verkaufswellen.
+- Bullisches Potenzial liegt vor, wenn die Abwärtstrendlinie durch die fallenden Hochs vom Preisindex nach oben durchstoßen wird.
+- Ist der Gesamttrend aufwärts, lautet die Regel, Käufer zu sein und die Long-Position zu halten.
+- Langfristige Trends wiegen am schwersten: Zickzacks im kleinen Trend lösen sich tendenziell in Richtung des intermediären Trends, Zickzacks im intermediären in Richtung des Haupttrends.
+- Die Verletzung eines großen Bullen- oder Bärentrends wiegt viel schwerer als die Verletzung eines kleinen oder intermediären Trends.
+- Die Arbeitshypothese lautet, dass ein Preis, der aufwärts gelaufen ist, weiter aufwärts läuft.
+- Eine aufwärts geneigte Zickzacklinie definiert einen Bullenmarktkanal und gilt für lange wie für kurze Zeitrahmen.
+- Die Preisbewegung von A nach B nach C definiert einen Aufwärtstrend; die größere Schwingung setzt sich aus kürzerfristigen Aufwärts-, Abwärts- und Seitwärtsbewegungen zusammen.
+- Der Aufwärtstrend zwischen A und H wird durch die Trendlinie entlang der unteren Scheitel bei C und E genauer abgegrenzt.
+- Ein Figure Chart, der von etwa 50 links unten nach etwa 85 rechts oben im Zickzack steigt, kann die Punkte A und B verbinden.
+- Ein Trend bleibt in Kraft, bis definite Zeichen das Ende zeigen; häufiger als die sofortige Umkehr ist der Übergang in eine seitliche Trading Range, der später die Fortsetzung oder die Umkehr folgt.
 
 ## Funktionsweise
 

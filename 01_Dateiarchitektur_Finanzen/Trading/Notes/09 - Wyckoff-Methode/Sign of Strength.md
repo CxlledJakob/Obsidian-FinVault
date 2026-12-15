@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/09 - Wyckoff-Methode/09 - Wyckoff-Methode|09 - Wyckoff-Methode]]"
 weitere_hauptthemen: []
 unterthema: "Akkumulationsstruktur"
@@ -10,19 +10,31 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-15
 ---
 
 # Sign of Strength
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Ein Sign of Strength ist ein Vorstoß auf zunehmender Preisspanne und zunehmendem Volumen.
+- Ein Sign of Strength ist eine Woche mit weiter Preisspanne und schwerem Volumen, die eine vorherige Kaufaktion bestätigt.
 
 ## Kernaussagen
 
+- Ein Sign of Strength wird auf dem vertikalen Linienchart identifiziert; danach wird der Last Point of Support gesucht und auf dem Figure-Chart von rechts nach links gezählt, zuerst der konservativste Count.
+- Ein Spring Nummer drei oder der Secondary Test eines Spring Nummer zwei bildet oft das Sign of Strength und den Last Point of Support in derselben Aktion, am selben Punkt und zur selben Zeit.
+- Gewöhnlich folgt auf einen Spring ein wichtigeres Sign of Strength, und die Reaktion nach diesem Sign of Strength ist ebenfalls ein gültiger Last Point of Support.
+- Der Rücksetzer nach dem Sprung nach oben oder nach einem gültigen Ausbruch, der auf ein wichtigeres Sign of Strength folgt, erzeugt den breitesten und höchsten Count und ist die am wenigsten konservative Messung.
+- Eine Serie von Signs of Strength und Last Points of Support ist guter Beleg, dass ein Boden liegt und der Markup begonnen hat.
+- Punkt 9, Sign of Strength und Jump across the Creek, schiebt die Trading Range in Phase D.
+- In Phase D soll die Dominanz der Nachfrage als Muster solcher Vorstöße auf weiterer Spanne und steigendem Volumen erscheinen, mit Reaktionen auf kleinerer Spanne und geringerem Volumen.
+- Fehlt dieses Muster, wird nicht aufgestockt, und die Anfangsposition wird eher geschlossen, bis schlüssigere Belege für den Markup vorliegen.
+- Gekauft wird nach dem Backup, der auf einen Aufwärts-Jump folgt, und dieser Jump ist ein Sign of Strength; der Ausbruch selbst wird nicht gekauft.
+- Ein Sign of Strength erschien in der Woche Ende September und Anfang Oktober als weite Preisspanne mit schwerem Volumen und bestätigte die Kaufaktion, die ein Trader in der vorigen Action Sequence genommen hätte.
+- Der Markt hatte dabei alle auf dem Chart sichtbaren Widerstandspunkte überwunden und war in eine Markup-Phase eingetreten.
+- Auf dem Pullback-Test oder an jedem Tag danach konnte ein zweiter Kauf erfolgen.
 
 ## Funktionsweise
 
@@ -41,6 +53,8 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Ende September und Anfang Oktober lag ein Sign of Strength mit weiter Preisspanne und schwerem Volumen. Es bestätigte den Kauf, den ein Trader in der ersten Action Sequence nahe den Tiefs von Mitte September 2005 hätte machen können.
+- Danach hat der Markt alle auf dem Chart sichtbaren Widerstandspunkte überwunden und ist in die Markup-Phase eingetreten. Auf dem Rücklauf-Test oder an jedem späteren Tag konnte ein zweiter Kauf gelegt werden.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -58,6 +58,31 @@ aktualisiert: 2026-12-15
 - Ist die Akkumulation nahezu abgeschlossen, zeigen die kleinen Wellen gewöhnlich die wachsende Knappheit an Angeboten, die dem aktiven Hinaufmarkieren vorausgeht.
 - Die Profis tragen diese Phase, soweit sie auf den kleinen Wellen eine Gefolgschaft anlocken. Bleibt die Antwort auf Nachfrage träge, verkaufen sie und drücken die Kurse, statt sie zu heben.
 - Dieselbe Wellenlesart, die das Hinaufmarkieren auf den kleinen Wellen zeigt, wird auf die Schwingungen von 3 bis 5 Punkten, von 10, 20 und 50 Punkten und auf die großen Bewegungen über Jahre übertragen.
+- Markup ist die mit II bezeichnete Phase des Life-Cycle-Modells.
+- Ein neues Markup kann begonnen haben, wenn nach einem Abwärtstrend nahe den Preiszielen, bei nachlassendem Abwärtsmomentum und in einer dritten fallenden Welle ein aufwärts gerichtetes Zickzack folgt, dem ein Basis-Count für höhere Preise vorausging, das Aufwärtsmomentum zunimmt und ein neuer Elliott-Impuls läuft.
+- Am Beginn der Markup-Phase bestätigt die Volumenausweitung die Preisbewegung.
+- Ein gültiger Ausbruch aus der Trading Range mit schwerem Volumen und weitem Spread bestätigt den Markup.
+- Der Specialist hob den Preis an, nachdem er bei schlechten Nachrichten und pessimistischen Anlegern zu Schnäppchenpreisen akkumuliert hatte, und verteilte das Inventar später bei guten Nachrichten.
+- Zieht der Composite Man eine öffentliche Gefolgschaft an, kann er akkumulieren und die Preise hochmarkieren.
+- A nach B ist in der idealisierten Skizze der Aufwärtstrend, auf dem die Nachfrage das Angebot übersteigt.
+- Nach dem Last Point of Support bestätigt die folgende Aufwärtsbewegung, dass der Trader in Erwartung des aus der Ursache gezählten Kursziels sitzen bleibt.
+- Im Merrill-Lynch-Beispiel bewiesen der Ausbruch über 77 Dollar und der Test zurück auf 72 Dollar, dass der Aufwärtstrend nach der Spanne von 65 bis 72 Dollar wieder aufgenommen wurde; das Ziel aus 27 Punkten liegt bei 92 bis 99 Dollar.
+- Die neun Tests definieren, wann die Trading Range endet und ein neuer Aufwärtstrend, der Markup, beginnt.
+- Das Bestehen aller neun Kauf-Tests bestätigt, dass die Markup-Phase begonnen hat; bei Commerz liegt dieser Punkt bei Punkt 3.
+- In Phase C prüfen die professionellen Operatoren, ob die Aktie bereit ist, in den Markup einzutreten.
+- In Phase D blüht der Markup, wenn die Profis beginnen, in die Aktie zu gehen; die besten Gelegenheiten aufzustocken liegen dort, wo die Aktie die Range verlässt.
+- Phase E: die Aktie verlässt die Range, die Nachfrage hat die Kontrolle, die Rücksetzer sind unausgeprägt und kurz, und überwacht wird, wie sich die Akkumulationskraft abarbeitet.
+- Ein dramatischerer Verkauf in Phase A räumt mehr Verkäufer aus und bereitet einen ausgeprägteren und nachhaltigeren Markup vor.
+- Fehlt in Phase D das Muster aus Signs of Strength auf weiterer Spanne und steigendem Volumen und Last Points of Support auf kleinerer Spanne und geringerem Volumen, wird die Anfangsposition geschlossen, bis schlüssigere Belege vorliegen, dass der Markup beginnt.
+- Die Markup-Phase ist der Preisanstieg, den der Composite Man führt, nachdem er die Linie akkumuliert hat. Danach verteilt er an der Spitze.
+- Hat der Markt die Basis verlassen, läuft der Anstieg weiter, weil neue Gruppen Kaufkraft auf die begrenzte verfügbare Menge bringen. Diese Einsicht, gestützt von Life Cycle und Wyckoff, erleichtert es, locker zu bleiben und mit dem Fluss zu gehen.
+- Die S-Kurve des Life-Cycle-Modells legt sich unter die S-Kurve von Akkumulation, Markup und Distribution.
+- Von Januar bis August 2005 bereitete sich der Markt in einer Trading Range entweder auf ein Markup oder auf einen Abwärtstrend vor.
+- Der Markt hatte alle auf dem Chart sichtbaren Widerstandspunkte überwunden und war in eine Markup-Phase eingetreten.
+- Der Composite Operator beginnt das Markup, indem er nach Panikabverkauf und Akkumulation den Ausbruch nach oben bei gutem Volumen anführt.
+- Im Markup nimmt er das darüber liegende Angebot auf, erzeugt mit schnellen Anstiegen über alle bisherigen Hochs Aufregung und zieht eine öffentliche Gefolgschaft an.
+- Entlang des Anstiegswegs bietet er mit Bedacht Unterstützung, um den Optimismus zu halten.
+- Ein Sign of Strength mit weiter Preisspanne und schwerem Volumen Ende September und Anfang Oktober bestätigte die Kaufaktion; auf dem Pullback-Test oder an jedem Tag danach war ein zweiter Kauf möglich.
 
 ## Funktionsweise
 
@@ -83,12 +108,19 @@ aktualisiert: 2026-12-15
 - Bei 61 zögert der Anstieg unter dem Einfluss der früheren Stauzone 59 bis 60; Angebote von Haltern, die auf der Erholung glatt herauswollen, sind nicht schwer, und die Dips nach 58 werden prompt gestützt.
 - Eine Linie von 58ern wird durch den Lauf auf 63 erfüllt; höhere Unterstützung bei 60 konsolidiert den Anstieg von 50, und zehn 60er zeigen 68 bis 70 als nächstes Ziel.
 - Der letzte Abschnitt von 60 auf 70 sieht auf dem 3-Punkt-Chart wie Hypodermics aus: der Bulge auf 70 hält nicht, weil reichlich Angebot am früheren Hoch liegt und die Upthrusts sich verkürzen.
+- Im Adoptions- und Diffusionsmodell für den Aktienmarkt folgt die Markup-Phase auf die Akkumulation und geht Distribution und Markdown voraus; die Kurve verbindet den Anteil der Adopter mit Preis und Dauer der Bewegung.
+- Tabell: Hatte der Pool vor 1929 alles akkumuliert, was er akkumulieren konnte, kam die Phase Markup, die zum Breakout führte, bevor der Pool mit enormem Gewinn liquidierte.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Die Stop-Loss-Orders des ersten und des zweiten Kaufs werden auf knapp unter den vorhergehenden Unterstützungspunkt angehoben, und der Trader geht in den Zustand des Monitoring, damit die Gewinne laufen.
+- Eine zweite Kaufgelegenheit lag um 45 Dollar, nachdem die Selling-Climax-Rally von 42 auf knapp über 50 Dollar bei vergleichsweise schwerem Volumen ein klassisches Wyckoff-Muster um 45 Dollar aufgebaut hatte.
+- Der zweite Kauf soll irgendwo um 50 Dollar erfolgen, der Stop knapp unter Punkt 4.
+- Die Rally auf etwa 58 Dollar zeigt Anzeichen möglicher Erschöpfung der öffentlichen Gefolgschaft und die Konstruktion eines klimaktischen parabolischen Spurts von 54 auf 58 Dollar, Punkt 6.
+- Dieser parabolische Anstieg lief bei gegenüber Punkt 6 abnehmendem Volumen, deutet auf das Ausquetschen vorzeitiger Leerverkäufer, die um 55 Dollar gezögert haben können, und ist ein klar überkaufter Markt, an dem aus dem passiven Monitoring in die aggressive Gewinnmitnahme gewechselt wird.
 
 ## Regeln und Kriterien
 
@@ -100,6 +132,8 @@ aktualisiert: 2026-12-15
 
 - Die Volumenzunahme beim Start nimmt alle Angebote nahe den früheren Rally-Hochs um 16; der schnelle Lauf von fast zwei Punkten ist die Aussperrbewegung.
 - Der Anstieg startet am 16. November, als die Chance gering war, um die Tiefs eine unhandliche öffentliche Gefolgschaft anzuziehen.
+- In der zweiten Aktion hat der Markt alle auf dem Chart sichtbaren Widerstandspunkte überwunden und ist in eine Markup-Phase eingetreten.
+- Ein Sign of Strength mit weiter Preisspanne und schwerem Volumen Ende September und Anfang Oktober bestätigte den Kauf der ersten Sequenz. Auf dem Rücklauf-Test oder an jedem Tag danach konnte ein zweiter Kauf gelegt werden. Die Absicht des Composite Man scheint zu sein, den gesamten Überhang zu absorbieren.
 
 ## Unterschiedliche Quellenpositionen
 

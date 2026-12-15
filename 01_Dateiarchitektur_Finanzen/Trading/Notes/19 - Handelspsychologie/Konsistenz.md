@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-15
 ---
 
 # Konsistenz
@@ -64,6 +64,13 @@ aktualisiert: 2026-12-13
 - Über eine Serie von 100 Tagen zeigt sich die Kante deutlich: in zehn simulierten Läufen ist der Trader mit kleiner negativer Kante nie profitabel und der mit kleiner positiver Kante nie im Verlust, obwohl einzelne Tage anders ausfallen können.
 - Eine relativ kleine Änderung von Marktbewegung, Ausführung oder Konzentration dreht eine bescheidene Gewinnkante in einen konsistenten Verlierer.
 - Die konsistente kleine Kante erzeugt bei bescheidenem Risiko keine große Rendite: aus rund 3 Prozent in 100 Tagen werden etwa 7,5 Prozent pro Jahr vor Kosten, bei einem ES-Kontrakt auf 20.000 Dollar.
+- Die tägliche Nachbesprechung ist für konsistente Spitzenleistung wesentlich. Sie ist der Übergang zwischen dem Handel und dem Draußensein.
+- Wer sich auf etwas anderes konzentriert als das Halten der Konsistenz, hat nach Tharp die Konzentration falsch gesetzt.
+- Ein Plan mit 50 Prozent Jahresrendite, Jahr für Jahr gehalten und aufgezinst, genügt, um zu den besten Tradern zu gehören.
+- Alle drei Ausstiegsstrategien sind zu üben, bis sie zur zweiten Natur werden.
+- Regeln zu befolgen macht langfristig Geld, auch wenn ein einzelner regelkonformer Trade verliert. Fehler erzeugen keine langfristig konsistenten Gewinne.
+- Die periodische Überprüfung ist ein wichtiger Teil des Haltens der Konsistenz. Dafür wird ein ganzer Tag genommen, und an diesem Tag ist man vom Markt weg, weil man sich und die Regeln im laufenden Markt nicht objektiv prüfen kann.
+- Märkte ändern sich und man selbst ändert sich. Die Regeln müssen danach noch zu beiden passen. Ein solider Geschäftsplan wird nicht aus dem Moment und nicht ohne gründliche Prüfung geändert. Der Tag der periodischen Überprüfung ist der Zeitpunkt für Regeländerungen.
 
 ## Funktionsweise
 
@@ -87,6 +94,8 @@ aktualisiert: 2026-12-13
 - Einmal die Woche zum Coaching zu gehen, um sich tugendhaft zu fühlen, und es die nächsten sechs Tage zu vergessen, verändert das Verhalten nicht.
 - Eine einfache Regel, nur zu kaufen, wenn der Markt über eine Spanne X gefallen ist, funktioniert im breiten Aktienmarkt im Durchschnitt überraschend gut.
 - Eine andere Regel lautet, nie einzusteigen, ohne zuerst Stop-Loss und Gewinnziel gemessen zu haben und ein Verhältnis von Belohnung zu Risiko von 2:1 oder besser.
+- Die Häufigkeit folgt dem Handelsrhythmus: bei mehreren Trades am Tag alle drei bis vier Wochen, bei drei oder vier Trades je Woche alle drei bis vier Monate, bei mehreren Trades im Monat halbjährlich, bei weniger als einem Trade im Monat genügt eine jährliche Prüfung.
+- Zuerst werden die geschriebenen Nachbesprechungen durchgegangen, dann der gesamte Geschäftsplan Schritt für Schritt, dann das Handelstagebuch auf Stärken und Schwächen.
 
 ## Risiken und Grenzen
 

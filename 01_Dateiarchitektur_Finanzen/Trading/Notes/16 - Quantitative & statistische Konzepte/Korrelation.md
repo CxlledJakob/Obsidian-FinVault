@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Korrelation
@@ -637,6 +637,13 @@ aktualisiert: 2026-12-14
 - Die negative Korrelation legt nahe, etwas BioTime zu Berkshire zu legen, obwohl Berkshire allein höheres Mittel und niedrigere Standardabweichung hat.
 - Die Partnership lief näherungsweise mit Korrelation null zum Markt.
 - BRKA und BRKB gelten als wirtschaftlich fast gleich: eine A-Aktie ist jederzeit in 30 B-Aktien tauschbar, nicht umgekehrt, und A handelt durchweg bei etwa dem 30-Fachen von B. Bei exakt festem Verhältnis 30 zu 1 wären die Korrelationen mit allen anderen Titeln identisch.
+- Dieselbe Entwicklung läuft in verschiedenen Währungspaaren ungefähr zur selben Zeit; Australischer Dollar/US-Dollar und US-Dollar/Kanadischer Dollar zeigten 2001 weitgehend dieselben Tendenzen.
+- Hinweise in einem Paar können alarmieren, in einem anderen Währungspaar Position zu beziehen, und Ausbrüche auf den Charts bestätigen sich gegenseitig.
+- Das Paar US-Dollar/Schweizer Franken bestätigte die Schlüsse über die anderen Währungspaare.
+- Wer den kanadischen Dollar kaufen will, zieht den Chart des Australischen Dollars hinzu; eine Eins-zu-eins-Entsprechung ist nicht zu erwarten, insgesamt sollen die Bilder dieselben sein.
+- Australischer Dollar/US-Dollar und Euro/US-Dollar sind so notiert, dass ein Wertanstieg des Aussie oder des Euro gegenüber dem US-Dollar auf dem Chart nach oben läuft; die Notierung sagt, ob ein Chartanstieg einen steigenden oder einen fallenden US-Dollar bedeutet.
+- Über Rohstoffe und Währungen besteht eine Korrelation: als JP Morgan aus Goldverkäufen eine große Short-Position hielt, während China und Indien kauften, war bei steigendem Gold ein Squeeze zum Decken zu erwarten, und Gold wie der Australische Dollar liefen davon.
+- Wer den Ausbruch im Euro/Dollar verpasst, sucht die entsprechende Bewegung im Australischen Dollar.
 
 ## Funktionsweise
 

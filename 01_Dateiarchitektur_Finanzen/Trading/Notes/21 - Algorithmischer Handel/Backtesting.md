@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Backtesting
@@ -555,6 +555,13 @@ aktualisiert: 2026-12-14
 - Die Strategie für britische Place-Pools hat positive Erwartungswerte; bei dem höheren Track Take ist offen, wie oft profitable Wetten auftreten und wie die langfristige Performance ausfällt.
 - Das nordamerikanische Place-und-Show-System hatte erheblichen Erfolg; dasselbe Vorgehen mit Anpassungen wird auf britische Place-Wetten und auf Bahnen mit ähnlichen Regeln wie in Singapur übertragen.
 - Der einfache Wahrscheinlichkeitsansatz, der nur die Vergangenheit nutzt, um die Zukunft naiv zu prognostizieren, ist in Verbindung mit der Mehrperioden-Investitionstheorie offenbar nicht ohne Wert.
+- Market Research und Backtesting liegen vor, sobald Indikatoren systematisch an Fakten geprüft werden und die statistischen Tests zum zugrunde liegenden Marktverhalten passen; beides umfasst eine breite Vielfalt von Techniken.
+- Es gibt gut und schlecht entworfenes Backtesting. Forschung, die nichtlineare Dynamik und Skaleneffekte abbildet, kann den Markt treffend zeichnen; schlecht gehandhabt erzeugt sie zweifelhafte oder falsche Ergebnisse.
+- Schlüsse aus schlechter Forschung können so gefährlich und irreführend sein wie fehlende Fakten und bloßes Raten.
+- Selbst genaue Marktfakten führen bei schlechter Handhabung oder Fehldeutung zu verheerenden Timing-Entscheidungen.
+- Behavioral-Finance-Modelle sollen Systeme vermeiden helfen, die im Backtest gut aussehen und mit echtem Geld in Echtzeit explodieren, indem die Systeme auf belegten Mustern menschlichen Verhaltens aufbauen.
+- Ein Backtest eines Handelssystems ist dann eine gute Idee, wenn die Übung den Trader in die Entscheidung einbindet; zugleich baut er Urteil und Analysefertigkeit auf und lernt die Gewohnheiten einer Aktie oder eines Rohstoffs.
+- Systeme, die im Backtest gut aussehen, können in Echtzeit mit echtem Geld explodieren; Behavioral Finance hilft, verlässlichere und dauerhaftere Systeme auf bewährten Mustern menschlichen Verhaltens aufzubauen.
 
 ## Funktionsweise
 
@@ -610,6 +617,13 @@ aktualisiert: 2026-12-14
 - Manuelles Testen heißt, die Historie einen Tag nach dem anderen durchzugehen, die Signale für den nächsten Tag gewissenhaft aufzuschreiben, dann einen Balken vorzuklicken und die neuen Signale und Trades festzuhalten.
 - Zuerst Tagespreise und Volumen für mindestens zwei Jahre laden. Bei Futures dürfen fortlaufende Kontrakte genutzt werden. Den Chart ohne Hinsehen an den Anfang springen, die Systemregeln oben ins Spreadsheet schreiben und Spalten für Daten, Preise und Signale anlegen.
 - Zwei Fenster öffnen, eines für den Wochenchart mit Indikatoren und eines für den Tageschart. Die zwei wichtigsten Tasten sind Alt und Tab, weil sie zwischen Fenstern und Programmen wechseln.
+- Die Action-Sequence-Methode setzt den Trader in die Geschichte zurück und prüft, als würde die Aktie in Echtzeit gehandelt: die Zukunft des Charts wird abgedeckt, und das ist ein Paper-Trading-Spiel.
+- Danach wird ein Abschnitt der Zukunft nach dem anderen aufgedeckt, mit Handlung, Rückmeldung und Anpassung.
+- Ideal werden jeweils 5 oder 10 Bars auf einmal enthüllt, auf Stunden-, Tages- oder Wochencharts.
+- Auf Tagescharts soll das über einen Zeitraum von ein bis zwei Jahren laufen.
+- Die Daten zeigen, ob man im Einklang mit der Aktie ist und ob das System richtig arbeitet; läuft es schlecht, wird die Sequenz wiederholt.
+- Über viele Trades und verschiedene Aktien werden die Prinzipien sichtbar, die für den eigenen Handel am besten arbeiten, samt inneren Stärken, Schwächen und den Abhilfeschritten.
+- Die Action-Sequence-Blätter in Kapitel 9, Anhang A, legen einen Abschnitt Aktiendaten vor, stellen die analytischen Fragen und folgen mit einem Feedback-Kommentar.
 
 ## Voraussetzungen
 
@@ -623,6 +637,11 @@ aktualisiert: 2026-12-14
 - Der Johansen-Test für AUD gegen CAD läuft auf AUD.USD und CAD.USD, nicht auf USD.AUD gegen USD.CAD, damit der Eigenvektor Kapitalgewichte meint.
 - Eine Order, eine Einheit CAD.USD zu kaufen, wird live zum Verkauf von 1/y Einheiten USD.CAD, wobei y der aktuelle Kurs von USD.CAD ist.
 - Der realisierte Gewinn eines synthetischen Kreuzkurses fällt in beiden Währungen an. Damit er zum Backtest in der Heimatwährung passt, müssen Basis- und Kurswährung regelmäßig umgetauscht werden, sonst verfälscht ein großer aufgelaufener Bestand das Ergebnis.
+- Eine Aufgabe des technischen Traders ist, gutes von schlechtem Market Research und Backtesting zu unterscheiden.
+- Kenntnis von zentraler Tendenz und Wahrscheinlichkeit, Potenzgesetzen, Typologien und multivariater Analyse hilft, schlecht entworfenes Faktensammeln und Testen zu erkennen; gesunder Menschenverstand, Urteil und Übung im Umgang mit den Ergebnissen bleiben nötig.
+- Gute technische Marktforschung ist kein wahlloses Ansammeln, sondern systematisches Sammeln und Darstellen von Fakten mit potenziellem Nutzen für Timing-Entscheidungen; planloses Sammeln kaum nützlicher Fakten ist teuer und verschwenderisch.
+- Statistische Verfahren auf Basis von zentraler Tendenz und Streuung wurden zum Backtesting von Marktpreisdaten eingesetzt.
+- Wer ein Decision-Support-Modell zum nondiskretionären Ende schieben will, soll Kirkpatrick und Dahlquist, Technical Analysis, Kapitel 22, System Design and Testing, konsultieren.
 
 ## Anwendung im Trading
 
@@ -1001,6 +1020,7 @@ aktualisiert: 2026-12-14
 - Aqueduct 1981/82: 43 Tage, 380 Rennen, Take 15 Prozent, Schwelle 1,14, 124 Wetten, 68 gewonnen, 55 Prozent und größengewichtet 65 Prozent, Einsatz 42.686 Dollar, Gewinn 3.792 Dollar, 3,33 Dollar je 2-Dollar-Wette, Rendite 8,9 Prozent.
 - Santa Anita 1973/74: 75 Tage, 627 Rennen, Take 15 Prozent, Schwelle 1,14, 192 Wetten, 114 gewonnen, 59 Prozent und größengewichtet 69 Prozent, Einsatz 51.631 Dollar, Gewinn 2.837 Dollar, 3,16 Dollar je 2 Dollar, Rendite 5,5 Prozent.
 - Exhibition Park 1978: 110 Tage, 1.065 Rennen, Take 18,1 Prozent, Schwelle 1,20, 174 Wetten, 97 gewonnen, 56 Prozent und größengewichtet 72 Prozent, Einsatz 49.991 Dollar, Gewinn 5.198 Dollar, 3,08 Dollar je 2 Dollar, Rendite 10,4 Prozent.
+- In Prudens Umfrage der frühen 1980er an 82 Wendepunkten des Wyckoff Wave mit anschließender Bewegung von mindestens 5 Prozent, Datensatz über 12 Jahre, war die These, Volumen gehe dem Preis voraus, nur an Markttops zuverlässig.
 
 ## Unterschiedliche Quellenpositionen
 

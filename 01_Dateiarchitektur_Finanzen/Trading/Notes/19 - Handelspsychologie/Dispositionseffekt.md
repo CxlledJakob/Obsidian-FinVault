@@ -20,6 +20,7 @@ aktualisiert: 2026-12-15
 
 - Der Dispositionseffekt soll erklären, warum Anleger Gewinner schnell verkaufen, um einen Gewinn sicher zu stellen, auch wenn er klein ist, und Verlierer halten, selbst wenn der Verlust viel größer werden kann.
 - Der Dispositionseffekt ist die Neigung, Gewinner vorzeitig zu verkaufen, um Gewinne festzuschreiben, und Verlierer zu lange zu halten in der Hoffnung, wieder die Gewinnschwelle zu erreichen; das Glossar verweist auf asymmetrische Verlustaversion.
+- Debbie Galant nennt 1995 in Institutional Investor die Disposition Theory als Erklärung dafür, dass Trades zu Investments werden, nachdem sie unter die Kosten gefallen sind.
 
 ## Kernaussagen
 
@@ -107,6 +108,8 @@ aktualisiert: 2026-12-15
 - Später fürchten sie den Verkauf, weil die Aktien schon so weit gefallen sind, dass eine Erholung fällig sei, und weil sie nicht am Boden aussteigen wollen.
 - Finanzautoren, noch geblendet vom Nachhall der letzten Hausse, bestärken sie darin, es sei nur eine gesunde Zwischenreaktion in einem großen Bullenmarkt.
 - Aus dem Papiergewinn wird ein Papierverlust. Der Anleger tröstet sich damit, es sei ja nur ein Papierverlust. Nach jeder großen Hausse wurden viele schließlich gezwungen, genau solche Papierverluste in echte Verluste zu verwandeln.
+- Lefèvre: Läuft der Markt gegen einen, hofft man, jeder Tag sei der letzte, und verliert mehr, als wenn man der Hoffnung nicht gefolgt wäre. Läuft er mit, fürchtet man, der nächste Tag nehme den Gewinn, und man steigt zu früh aus.
+- Der erfolgreiche Trader muss diese Impulse umkehren: statt zu hoffen fürchten, dass der Verlust viel größer wird, und statt zu fürchten hoffen, dass der Gewinn größer wird.
 
 ## Funktionsweise
 
@@ -140,6 +143,12 @@ aktualisiert: 2026-12-15
 
 - Odean fand 1998 in den Handelsaufzeichnungen von 10.000 Privatanlegern der 1980er, dass Anleger Aktien mit Gewinn 50 Prozent häufiger verkaufen als Aktien mit Verlust, und dass der Dispositionseffekt im Schnitt 4,4 Prozent Jahresrendite kostet.
 - Zwischen einem sicheren Gewinn von 1.000 Dollar und einer 75-Prozent-Chance auf 1.500 Dollar bei 25 Prozent Chance auf 500 Dollar bringt über die Zeit die Chance mehr. Im Einzelfall kann es töricht erscheinen, den sicheren 1.000-Dollar-Gewinn liegen zu lassen.
+- Don Guyon, One Way Pockets, zuerst 1917: Der durchschnittliche Kaufpreis jeder Aktie lag über dem durchschnittlichen Verkaufspreis.
+- Aktien, die an einem Bärenmarktboden gekauft wurden, wurden bald mit mäßigem Gewinn verkauft, obwohl diese Preise wenige Monate später lächerlich billig aussahen; auf höheren Niveaus wurden dieselben Aktien deutlich teurer zurückgekauft.
+- Was als vernünftiger Gewinn galt, wurde im Verlauf des Bullenmarkts angehoben, und größere prozentuale Gewinne wurden die Regel.
+- Stop-Losses waren auf diesem hohen Niveau im Allgemeinen nicht in Gebrauch, während sie bei tieferen Preisen frei gesetzt worden waren.
+- Das erworbene Vertrauen führte zu umfangreichen Käufen auf den ersten größeren Rücksetzer von den Extremhochs; diese Positionen wurden später zu deutlich tieferen Preisen liquidiert.
+- Die Handelsmethode jedes Kontos änderte sich mit dem Fortschreiten des Bullenmarkts von Stufe zu Stufe unbeabsichtigt und deutlich.
 
 ## Unterschiedliche Quellenpositionen
 

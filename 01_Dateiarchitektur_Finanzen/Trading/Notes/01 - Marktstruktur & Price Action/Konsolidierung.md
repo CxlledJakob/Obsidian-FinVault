@@ -75,6 +75,11 @@ aktualisiert: 2026-12-15
 - Der Durchschnitt arbeitete einige Zeit zwischen 88 und 95, bevor er die Spanne auf der Oberseite verließ, und nach 300 entstand eine Formation zwischen 300 und 296 mit Neigung, höher zu laufen.
 - Die Spanne von 293 bis 311 schwang auf einen Apex bei etwa 300 zu; von dort ist ein sehr wichtiger Move zu erwarten, sobald sie verlassen wird.
 - Die zwei Ausrutscher unter die Juli-August-Zone erscheinen als Shake-outs, und in dieser Spanne um 78 bis 80 wird Absorption angenommen, sobald der Markt den neuen Advance anzeigt.
+- Das erste Seitwärtsmuster nach einem langen Anstieg wird bei der Überzeugung, der Markt habe eine Korrektur verdient, im Kopf zur Umkehr und stellt sich später als Fortsetzungsmuster heraus.
+- Eine Konsolidierung nach einem scharfen Rückgang kann eine bloße Bärenmarktrally sein, auch wenn sie nach dem Argument, der Rückgang habe die Luft gereinigt, immer deutlicher wie eine bullische Umkehr aussieht. Das zeigt sich, wenn der Abwärtstrend klar weiterläuft.
+- Im San-Francisco-Chart liegt von Punkt 7 bis Punkt 15 eine Trading Range. Der Composite Man testet an ihren Grenzen.
+- Mehrere Tage ruhiger Preis- und Volumenaktion um 25 Dollar, zusammen mit dem Rücklauf zum Ausbruch nahe Punkt 18, machen den Kauf vergleichsweise leicht. Danach gapt der Kurs nach oben.
+- Vom Hoch bei 35 Dollar fällt der Kurs zurück in die Trading Range. Um 32 Dollar wird die Short-Position eröffnet.
 
 ## Funktionsweise
 

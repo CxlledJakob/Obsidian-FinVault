@@ -63,6 +63,10 @@ aktualisiert: 2026-12-15
 - Nach 307 wird er auf 297 zurückgedrängt, aber nicht durch die Stützung bei 296.
 - Oberhalb von 90 lagen die Böden der Swings zusammen mit den Hochs nacheinander höher.
 - Die weniger als normale Reaktion auf 51 nach dem Erreichen von 54 sagte im Voraus weiteren Anstieg; eine kleinere Reaktion als die Hälfte zeigt Stärke.
+- Kauf-Test 5 der klassischen Liste sind höhere Unterstützungen, in der Tabelle das höhere tägliche Tief, bestimmt am vertikalen oder am Figure-Chart.
+- Im Satz der neuen Reakkumulationstests sind höhere Tiefs ein eigener Test.
+- Die abgeschlossene Korrektur, ein weiterer Reakkumulationstest, zeigt sich zum Beispiel am halben Retracement oder am Erreichen der steigenden Unterstützungslinie.
+- Höhere Tiefs, die zugleich gegen tiefere Tiefs des Marktindex stehen, erfüllen zusätzlich den Test der günstigen relativen Stärke.
 
 ## Funktionsweise
 
@@ -98,6 +102,11 @@ aktualisiert: 2026-12-15
 - Bei Union Pacific bildeten die Reaktionstiefs, rot markiert, nach dem Ausbruch immer höhere Böden. Kurze Dips an den 22-Tage-EMA waren die Kaufstellen.
 - Um J schieben sich die Tiefs bei ziemlich konstantem Volumen nach oben, nachdem der Titel zwischen G und J neun Tage seitlich am Boden gelegen hat.
 - Bei Allied Chemical wurde die Unterstützung nach den Niveaus 50 bis 47 angehoben; 48 blieb vorherrschend bis zum letzten Shake-out nach der Rally auf 55. Das letzte Tief bei 44 entstand durch den Handel ex Dividende.
+- Bei der San Francisco Company lagen höhere Preistiefs entlang der Punkte 14, 16 und 18.
+- An Punkt 20 war der Abwärtsfortschritt minimal bei deutlich ausgetrocknetem Volumen, und das Schneiden der steigenden Unterstützungslinie CC zeigte eine ausreichende Korrektur in Zeit und Preis.
+- An Punkt 23 wurde ein Pullback auf ein höheres Tief ausgeführt.
+- Von Punkt 23 über 28 nach 31 entstand eine Serie höherer Tiefs, im Kontrast zu tieferen Tiefs des Gesamtmarktindex.
+- An den Punkten 28 und 31 lag die Unterstützung nahe dem halben Retracement der Bewegung von Punkt 20 nach Punkt 27.
 
 ## Unterschiedliche Quellenpositionen
 

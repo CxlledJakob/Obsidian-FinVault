@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Überkonfidenz
@@ -391,6 +391,14 @@ aktualisiert: 2026-12-14
 - Deshalb jeden Morgen, auch nach einem Gewinntag, sagen, man sei ein Verlierer und könne dem Konto schweren finanziellen Schaden zufügen.
 - Profis befriedigen irrationale Ziele außerhalb des Marktes; Amateure agieren sie im Handel aus, und wenige werden zu Profis, die vom Trading leben können.
 - Gewinner denken, fühlen und handeln anders als Verlierer; die Illusionen müssen abgelegt und die Persönlichkeit verändert werden, wenn man professionell handeln will.
+- Die Hubris-Hypothese, bei Debbie Galant 1995, sagt, CEOs, die Übernahmen anstoßen, handelten aus übersteigertem Stolz und Arroganz.
+- Zu den vertrauten Theorien, die Galant neben der neuen Behavioral Finance nennt, gehören auch das nächste Mal wird es anders und die Greater-Fool-Theorie.
+- Das Cusp-Modell am Caltech-Experiment zur irrationalen Übertreibung hebt unter fünf oft übersehenen Prinzipien die mentale Disziplin hervor, die nötig ist, das Greater-Fool-Spiel zu gewinnen und es rechtzeitig zu verlassen.
+- Linda Raschke: Man kann überkonfident werden, zu groß handeln und weitere Fehler machen. Etwa 100 Wiederholungen desselben Fehlers waren nötig, zweimal lernte nicht.
+- Wer mit steigenden Buchgewinnen zuversichtlicher, selbstzufriedener oder übermütig wird, hebt die Gewinnziele auf unrealistische Niveaus, oft unbewusst.
+- Trader mit viel Anfangserfolg verlieren leicht die Perspektive und glauben plötzlich, sie seien größer als die Märkte. Der Markt lehrt Demut, indem er das meiste oder das ganze Kapital auslöscht.
+- Viele machen irgendwann viel Geld und geben es zurück, weil sie den Gesamtzusammenhang aus dem Blick verlieren und den Markt benutzen, um sich etwas zu beweisen, das mit dem Handel nichts zu tun hat.
+- Sie steigern den Handel dramatisch oder versuchen, wenn sie groß genug sind, den Markt in die Ecke zu treiben, wie die Hunts bei Silber, scheitern, verlieren alles und werden aus dem Markt gedrängt.
 
 ## Funktionsweise
 
@@ -427,6 +435,8 @@ aktualisiert: 2026-12-14
 - Börsenfernsehen erweckt den Eindruck, Investieren sei leicht und aufwärts die einzige vernünftige Marktrichtung.
 - Es nährt die Ansicht, man müsse zu allem am Finanzmarkt eine Meinung haben.
 - Ein Coaching-Ton, der Nachlässigkeit und die ruinierte Woche betont und das Schlimmste ausmalt, untergräbt Sicherheit und Zuversicht und führt zu weiterem schlechtem Trading. Ein Ton, der an eine Serie von Gewinntagen ohne große Positionsgröße erinnert, coacht die Rückkehr zum guten Handel.
+- Begeisterung blendet für Hindernisse, die man nicht überwinden kann, und macht für Suggestion empfänglich.
+- Beruflicher Erfolg aus Ehrgeiz wird im Markt zu Starrsinn, die Position nicht zu ändern, obwohl der Trend sich geändert hat.
 
 ## Beispiele
 
@@ -456,6 +466,8 @@ aktualisiert: 2026-12-14
 - Wer die Begeisterung für American Home Products 1927 erinnert, kann der Unterscheidung zu Abbott Laboratories 1939 kaum zu sicher sein.
 - Japanische Finanzinstitute schrieben in den späten 1980er Jahren mehrjährige Puts auf den Nikkei und nahmen die gesamte Prämie sofort als Ertrag, weil sie so überzeugt waren, ihr Markt falle nie. Manche Beobachter sahen darin eine neue Ära wirtschaftlicher Weltherrschaft Japans und nicht eine Blase.
 - Subprime-Anleihen galten bei Käufern und Ratingagenturen als sicher, weil die Annahmen über die Entwicklung der Hypotheken geteilt wurden. Die Sicherheiten waren viel riskanter und stärker nach unten ausgesetzt, als diese Käufer ursprünglich annahmen.
+- In der Guyon-Studie änderte sich die Methode mit dem Fortschreiten des Bullenmarkts unbeabsichtigt: Der als vernünftig geltende Gewinn wurde angehoben, Stops, die bei tiefen Preisen frei saßen, fehlten oben im Allgemeinen, und das erworbene Vertrauen führte zu umfangreichen Käufen auf den ersten großen Rücksetzer von den Extremhochs.
+- Carter legte aus Begeisterung das ganze Konto von etwas über 150.000 Dollar in einen Trade und behielt 15.000 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

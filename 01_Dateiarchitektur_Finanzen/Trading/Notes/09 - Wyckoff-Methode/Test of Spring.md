@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/09 - Wyckoff-Methode/09 - Wyckoff-Methode|09 - Wyckoff-Methode]]"
 weitere_hauptthemen: []
 unterthema: "Akkumulationsstruktur"
@@ -10,16 +10,15 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-15
 ---
 
 # Test of Spring
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Der Test eines Spring ist der erfolgreiche Test nach der Aktion unter die Unterstützung der Trading Range, und er läuft auf kleinerer Preisspanne und niedrigerem Volumen.
 
 ## Kernaussagen
 
@@ -41,6 +40,8 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Nach dem bärischen Aufwand Ende Juli und Anfang August 2005 und der Rally Ende August hing alles an der Kraft des nächsten Rückgangs. Der sehr flache Rückgang bis Mitte September bei nachlassendem Volumen zeigte, dass die Bären erschöpft waren oder die Kontrolle verloren und die Bullen die Oberhand gewannen.
+- Ein Trader hätte das erste Drittel seiner Kapitalposition nahe den Kurstiefs von Mitte September 2005 kaufen können, mit einer schützenden Verkaufs-Stop-Order wenige Punkte unter dem Tief von Punkt 1.
 
 ## Unterschiedliche Quellenpositionen
 

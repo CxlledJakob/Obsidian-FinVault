@@ -202,6 +202,19 @@ aktualisiert: 2026-12-15
 - Der vor dem Einstieg geschriebene Plan ist die Insel der Vernunft und Stabilität, wenn das Eigenkapital schwankt und Stress Aufgaben vergessen lässt.
 - Ein guter Plan enthält eine Qualitätsskala. Die Bewertung dauert unter einer Minute und soll dazu führen, Randpläne zu verwerfen und grenzwertigen Ideen nicht hinterherzulaufen.
 - Passt ein Trade in kein System, gibt es keinen Trade. Je System gibt es zwei Tradebills, eines für Käufe und eines für Shorts. Erst kommt der Score; nur bei genug hohem Score wird der Plan zu Ende geschrieben, sonst wandert das Blatt in den Papierkorb.
+- Ein schriftlicher Spielplan, der Ideen mit geringem Risiko erzeugt, ist eine kritische Aufgabe auf dem Weg zum Top-Trader.
+- Fehlt der Ausstieg im Plan, bevor die Position eröffnet wird, ist das Risiko nicht ausreichend berechnet. Vorher müssen die Chance, richtig zu liegen, und das Verhältnis von möglichem Gewinn zu möglichem Verlust zumindest ungefähr feststehen.
+- Ein richtig gebauter Low-Risk-Plan liefert die optimalen Gewinne innerhalb der eigenen Komfortzone. Gewinnmaximierung heißt, den Plan zu befolgen.
+- Ein Plan mit 50 Prozent Jahresrendite, Jahr für Jahr gehalten und aufgezinst, genügt für die Weltspitze. Manche Klientenpläne zielen auf dreistellige Jahresrenditen, scheitern dann aber an Selbstsabotage durch Gier oder Furcht.
+- Wer sich auf etwas anderes konzentriert als das Halten der Konsistenz, hat die Konzentration falsch gesetzt.
+- Pläne erfüllen sich nicht von selbst; die Handelsergebnisse müssen überwacht und angepasst werden, und Planung ist durch Kontrolle zu ergänzen.
+- Kontrolle ist die Reihe von Verfahren, die die tatsächlichen Ergebnisse an die gewünschten heranführt, wobei die Ziele in einer Spanne liegen müssen, die nicht zwangsläufig Unzufriedenheit erzeugt.
+- Der Trader vergleicht die beobachteten Ergebnisse mit den gewünschten durch tägliches Debriefing, Debriefing nach dem Trade und periodische Review und schließt bei zu großer Abweichung die Lücke durch Kontrollhandlungen.
+- Kontrolle setzt voraus, dass Standards oder Ziele gesetzt sind, die tatsächlichen Ergebnisse beobachtbar sind, nicht alle Ergebnisse akzeptabel sind und Mittel bereitstehen, auf die Differenz einzuwirken.
+- Der Managementprozess gliedert sich in Analyse, Planung, Umsetzung und Kontrolle, und dieselben Prozesse stehen in den Ten Tasks of Top Trading.
+- Analyse sucht Gelegenheiten mit niedrigem Risiko an einer konkreten Marktlage und scannt den längeren Zeithorizont auf Chancen und Bedrohungen, die in den Plan eingehen.
+- Der Plan ist häufig eine Wyckoff-Kampagne für eine bevorstehende Bewegung, mit Ersteinstieg, Aufstocken und Ausstieg.
+- Kontrolle hält den Trader im Einklang mit dem Plan, damit die Chancen maximal und die Verluste minimal werden, weil der Markt nie vollkommen vorhersehbar ist und Störungen von innen oder außen kommen.
 
 ## Funktionsweise
 
@@ -376,6 +389,21 @@ aktualisiert: 2026-12-15
 - Drei feste Handgriffe: bei jedem Engagement sofort einen Stop legen, Good till countermanded oder auf Woche oder Monat befristet; diesen Stop, sobald es gefahrlos geht, so weit nachziehen, dass er Kommissionen und Steuern deckt; Gewinne schützen, indem der Stop umsichtig mitläuft, solange der Markt in die eigene Richtung geht.
 - Stop-Orders haben vier Aufgaben im Plan: Risiko begrenzen, Risiko vermindern, Gewinne versichern und neue Trades über oder unter dem laufenden Markt beginnen.
 - Mit platziertem Stop muss der Ticker nicht ständig beobachtet werden. Der Broker haftet für die Ausführung, und das Kapital bleibt für neue Gelegenheiten frei, statt in verlierenden Positionen und angegriffenen Margins festzuliegen.
+- Märkte ändern sich und der Trader ändert sich. Die Regeln müssen danach noch zu beiden passen.
+- Ist ein solider Geschäftsplan einmal da, werden die Regeln nicht aus dem Moment und nicht ohne gründliche Prüfung geändert. Der Tag der periodischen Überprüfung ist der Zeitpunkt für Regeländerungen, und an diesem Tag ist man vom Markt weg.
+- Die Prüfung geht den gesamten Geschäftsplan Schritt für Schritt durch, nachdem die geschriebenen Nachbesprechungen frisch sind, und bestimmt am Handelstagebuch Stärken und Schwächen. Dafür wird ein ganzer Tag genommen.
+- Die wichtigsten Gelegenheiten sind Zwischenschwungzyklen von etwa 5 Prozent oder mehr im DJIA, ungefähr sechs bis acht im Jahr, und kleine Zyklen von 5 Prozent oder weniger, ungefähr 15 bis 20 im Kalenderjahr, meist Oszillationen um den Zwischentrend.
+- Ein Beispielziel ist 100 Prozent Rendite auf das Anfangskapital, mindestens 50 Prozent der kleinen Zyklen und 75 Prozent der Zwischenschwünge mitzunehmen und mindestens vier gute Bewegungen von 5 Prozent oder mehr im Jahr zu fangen.
+- Ein Beispielstandard für die ersten sechs Monate 2007 ist ein Gewinn-Verlust-Verhältnis von mindestens 3:1, der Versuch, jeden kleinen Zyklus zu handeln, und keinen Zwischenschwung von 10 Prozent oder mehr zu verpassen.
+- Die Umsetzung zieht jeden Trade mit den Ten Tasks durch, führt Ersteinstiege und Aufstockungen aus, setzt und verschiebt schützende Stops, hält je Kampagne einen frischen Notfallplan und bleibt für das intuitive Selbst empfindsam.
+- Alle zwei Monate steht eine schriftliche Review an, mit gewonnenen, verlorenen und verpassten Chancen sowie Gewinn-, Verlust- und weiteren Verhältnissen der Wirksamkeit und Effizienz; das Ziel ist Konsistenz.
+- Aus der Kontrolle läuft die Leistung bei zu vielen Verlusten, zu wenigen Gewinnen, zu viel liegengelassenem Gewinn oder zu großen Drawdowns, und auch nach einem übermäßig guten Schub, der die Wahrnehmung färbt.
+- Ist die Leistung zufriedenstellend, endet die Review; sonst wird geprüft, ob Umsetzung, Standards, Plan, ursprüngliche Ziele oder die Chancenanalyse schuld sind, und bei zu vielen Fehlern der Chancenanalyse werden System und Trader überarbeitet oder neu aufgebaut.
+- Standards zu ändern wird nicht leicht genommen und bleibt der Halbjahres- oder Jahresreview vorbehalten; wer die kleinen Zyklen auslässt und nur die besten Gelegenheiten nimmt, kann mit ein oder zwei Trades im Jahr bei höchstem Einsatz das 100-Prozent-Ziel leichter erreichen.
+- Der Plan wechselt mit den Umständen: manchmal ein ausgefeilter Einsatz, manchmal ein schlichtes Commitment ohne Pyramide.
+- Zu hohe Ziele drücken in die Panikzone, zu niedrige lassen in der Drohnenzone; Ziele können für Können, Wissen und den Stand des Tradings zu ehrgeizig sein.
+- Ein Logbuch der Trades und ein psychologisches Trading-Tagebuch sind zu führen.
+- Ist der Trend etabliert, darf in Bullen- und Bärenmärkten auf Reaktionen oder Rallys an die Trendlinien zu Gewinnpositionen aufgestockt werden.
 
 ## Risiken und Grenzen
 

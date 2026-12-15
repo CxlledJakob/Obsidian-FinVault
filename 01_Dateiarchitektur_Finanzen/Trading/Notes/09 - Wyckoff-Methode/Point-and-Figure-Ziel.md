@@ -18,6 +18,7 @@ aktualisiert: 2026-12-15
 
 ## Kurzdefinition
 
+- Der Figure Chart heißt oft Cause-and-Effect-Chart: die horizontalen Formationen messen die Ursache, das in der Trading Range aufgebaute bullische oder bärische Potenzial, und der folgende Trend ist die Wirkung, im Verhältnis eins zu eins.
 
 ## Kernaussagen
 
@@ -61,6 +62,28 @@ aktualisiert: 2026-12-15
 - Die anfängliche Distribution quer durch die Linie 25 impliziert einen möglichen Fall von zehn Punkten von 26, bestätigt durch sekundäre Distribution quer durch das Marztop an der Linie 24. Ob der Fall bis 16 erfüllt wird, zurückbleibt oder durch weiteres Angebot überboten wird, entscheidet das folgende Verhalten.
 - Wie viele Punkte ein Anstieg in den Positionen 1 und 2 läuft, hängt davon ab, was der Figure Chart anzeigt; long nur, wenn der voraussichtliche Gewinn ein Mehrfaches des angezeigten Risikos ist.
 - Das Festhalten allein am Figure-Chart-Ziel 30 unter Ausschluss kontrollierender, abwandelnder oder widersprechender Anzeigen ist gefährlich.
+- Nach dem Gesetz von Ursache und Wirkung wird die in der Trading Range aufgebaute Ursache auf dem Point-and-Figure-Chart gemessen und als Kursziel projiziert; jede horizontal gemessene Einheit wird zu einer vertikalen Wirkungseinheit.
+- Wyckoff bevorzugt den Ein-Punkt-Reversal-Chart und verlangt mindestens zwei Einträge in jeder Spalte, sodass X und O gelegentlich in einer Spalte kombiniert werden.
+- Für den DJIA benutzt das Wyckoff/Stock Market Institute Boxen von 50 und von 100 Punkten, erzeugt aus den tatsächlichen Tape-Prints innerhalb des Tages; ein sehr volatiler Tag kann viele Auf- und Ab-Bewegungen erzeugen.
+- Zuerst identifiziert der Balkenchart die Umkehrmuster; der Count wird von der rechten Schulter oder vom Henkel genommen, vom letzten Rücksetzer vor dem Markup.
+- Gezählt werden die Spalten quer durch die Akkumulation, multipliziert mit dem Wert je Box; der Boden 2002 bis 2003 hatte 72 Spalten zu 100 Punkten, 7.200 Punkte, addiert zum Tief des Kopfes von 7.200 für eine Projektion von 14.400.
+- Zuerst wird der Mindestpreis projiziert, und diese Mindestprojektion schätzt das Chance-Risiko.
+- Wie weit ein Move gehen kann, beantworten das Gesetz von Ursache und Wirkung und der Point-and-Figure-Chart.
+- An der inversen Schulter-Kopf-Schulter der Akkumulation 2002 bis 2003 stehen 72 Boxen zwischen rechter und linker inverser Schulter zu je 100 Dow-Punkten, also 7.200 Punkte; addiert zum Tief von 7.200 projizieren sie 14.400.
+- Die Erwartung ist, dass der Dow Industrial bis 14.400 steigt, bevor die Distribution einsetzt und der nächste Bärenmarkt beginnt.
+- Kauf-Test 1, das erreichte Abwärtsziel, Kauf-Test 8, die horizontale Basislinie, und Kauf-Test 9, das Gewinnziel, werden am Figure-Chart bestimmt.
+- Verkaufstest 1, das erreichte Aufwärtsziel, Verkaufstest 8, die seitliche Krone, und das Gewinnziel von Verkaufstest 9 werden ebenfalls am Figure-Chart bestimmt.
+- In Phase D wird das Potenzial der Akkumulation mit der Point-and-Figure-Methode gemessen, bevor eine Position eröffnet oder aufgestockt wird.
+- An den Punkten 7, 8, 11 und 13 werden Counts genommen, um vor dem Einstieg das Chance-Risiko zu bestimmen und später Zonen zum Schließen oder Anpassen zu finden.
+- Die Trading Range erlaubt über den Point-and-Figure-Chart, das Ausmaß des Moves aus der Range zu projizieren und zu prüfen, ob die Gelegenheit das eigene Chance-Risiko erfüllt oder übertrifft.
+- Kauf-Test 1 ist das erreichte Abwärtsziel auf dem Figure-Chart: die vorangehende Ursache hat dort ihre maximale Wirkung erreicht.
+- Der Stepping-stone confirming count ist der achte der neuen Reakkumulationstests und misst das Potenzial einer Seitwärtsphase; er gibt das Timing, sobald dieser Count das Ziel der ursprünglichen Basis bestätigt.
+- Bestätigt eine Konsolidierung dieselben Ziele wie die Basis, wird die Wiederaufnahme des Aufwärtstrends aufmerksam verfolgt.
+- Ein zu kleiner Count besteht den Test nicht und verfehlt zugleich oft das Mindestverhältnis von 3 zu 1.
+- Der Ausstieg kann an der maximalen Wirkung des bestätigenden Counts genommen werden, auch wenn aus der Basis noch höhere Ziele offen sind.
+- Der Point-and-Figure-Chart des Euro/US-Dollar und Wyckoffs Gesetz von Ursache und Wirkung orientieren auf die lange Frist und helfen, im Einklang mit dem Primärtrend zu handeln.
+- Der Euro/Dollar-Chart zeigt eine Basis um 90 und einen Figure-Chart-Count bis 137,00; der Kurs erreichte 136,25, bevor der Preistrend drehte.
+- Um diese Stelle wird das Life Cycle Model of Crowd Behavior über den Count gelegt.
 
 ## Funktionsweise
 
@@ -69,6 +92,18 @@ aktualisiert: 2026-12-15
 - Der 1-Punkt- und der 3-Punkt-Chart sind für die Wendepunkte der mittleren Schwingungen besonders wertvoll, der 10-Punkt-Chart gibt den Blick auf den großen Trend.
 - Diese Figure-Charts werden aus den One Point Changes of Wyckoff Tape Readings auf dem blauen Blatt gebaut.
 - Die Prinzipien, mit denen die fünf Führer gelesen werden, sind dieselben wie bei jedem anderen Chart. Die 1-Punkt-Charts tragen dafür Trendlinien und Kommentare.
+- Historisch heißen der Balkenchart Vertical Line Chart und der Point-and-Figure-Chart Figure Chart; als dritten Chart benutzt die Wyckoff-Methode den Linienchart.
+- Die Konstruktion nach Wyckoff folgt präzisen Verfahren; eine Spalte braucht mindestens zwei Einträge, bevor zur nächsten Spalte rechts gewechselt wird.
+- Ein Ein-Punkt-Umkehrchart wird in einen Drei-Punkt-Umkehrchart überführt, indem zuerst die Umkehrungen von drei oder mehr Punkten auf dem Ein-Punkt-Chart mit geraden Linien markiert und dann auf den Drei-Punkt-Chart übertragen werden.
+- Im Konstruktionsbeispiel ist die Boxgröße ein Punkt über drei Perioden, der letzte Eintrag war 37, und eine 5 wird auf das Niveau 35 und eine 0 auf das Niveau 40 gesetzt, um die Preise leichter zu finden.
+- Gezählt wird ab dem Last Point of Support; zuerst wird auf dem Balkenchart der Abschluss der horizontalen Akkumulation oder Distribution über Action und Test erkannt.
+- Nach einem Sign of Strength wird vom Last Point of Support von rechts nach links gezählt, zuerst der konservativste Count, und mit dem Fortschritt der Bewegung weiter nach links.
+- Die Akkumulation wird auf dem vertikalen Chart in Phasen geteilt; es wird immer eine vollständige Phase hinzugezählt, nie nur ein Teil, und das Volumen zeigt gewöhnlich, wo die Phase begann und endete.
+- Eine seitliche Bewegung auf höherem Niveau wird oft zum Stepping-stone confirming count des ursprünglichen Counts und kann anzeigen, wann der Aufwärts- oder Abwärtstrend wieder aufgenommen wird.
+- Für längerfristige Counts wird der Count zum exakten Tief oder zu einem Punkt etwa auf halbem Weg zwischen Tief und Count-Linie addiert, damit der konservativste Count sicher benutzt wird.
+- Counts sind nur Stop-Look-and-Listen-Punkte und keine exakten Wendepunkte; der vertikale Chart zeigt die Aktion, wenn diese Punkte erreicht werden.
+- Oft liegt der Last Point of Support eines längerfristigen Counts auf dem Climax-Niveau, und das wird zuerst angesehen; Preliminary Support und Last Point of Support liegen oft auf demselben Preis, und ein Count vom Climax-Niveau ist gewöhnlich gültiger.
+- Langfristige Counts auf Drei-Punkt- und Fünf-Punkt-Charts werden häufig durch spätere kleine Counts auf dem Ein-Punkt-Chart bestätigt, und es wird dieselbe Count-Linie benutzt wie auf dem Ein-Punkt-Chart.
 
 ## Voraussetzungen
 
@@ -112,6 +147,12 @@ aktualisiert: 2026-12-15
 - Eine Linie von fünf 30ern von A bis G wäre rechnerisch eine Erholung auf 35, wird aber nicht als Grundlage genommen, solange das Vertikalchart zeigt, dass alles vom nächsten Verhalten abhängt.
 - Drei 30er bei J sind der engere Count; die volle Breite der Unterstützung über 30 von A bis J ergibt sieben. Ein sofort erfülltes 7-Punkte-Ziel kann schon das Ende der Bewegung sein.
 - Für eine feste bärische Position soll der erwartete Rücksetzer vorzugsweise 4 Punkte betragen, weil das ungefähr 10 Prozent Kursschwund erfüllt. Die halbe Erholung des Verlusts von D nach H genügt noch nicht für die Aufwärtsposition.
+- Der Figure-Chart bestimmt nicht den Trend an sich, das tut der vertikale Chart über das Volumen; das mögliche Ausmaß der Bewegung ist die besondere Aufgabe des Figure-Charts, der auch Cause-and-Effect-Chart genannt wird.
+- Die Bausteine sind Boxgröße, Intraday-Daten, Zahl der Reversal-Punkte und das Überqueren einer vollen Einheit; die Box ist meist ein Punkt, der Intraday-Preis muss das volle Niveau erreichen oder überschreiten, und die Reversal-Punkte sind normalerweise ein oder drei Punkte.
+- Jede Spalte braucht mindestens zwei Einträge; ein schnelles Ab, Auf und Ab von je einem Punkt bleibt in einer einzigen Spalte, und für größere Moves kann der Drei-Punkt-Reversal oder eine größere Box gewählt werden.
+- Horizontale Counts werden in einen untertassenförmigen Boden und ein kuppelförmiges Top eingepasst: die erste Linie nahe den Tiefs ist das Minimum, die nächste innerhalb der Range das wahrscheinliche Ziel, und der Rücksetzer nach dem Jump oder gültigen Ausbruch ist der höchste und am wenigsten konservative Count.
+- Im Merrill-Lynch-Beispiel ergab der Count entlang 72 Dollar auf dem Ein-Punkt-Reversal-Chart 27 Punkte und ein Aufwärtsziel von 92 bis 99 Dollar.
+- Bei Engelhard ist die Abwärtswirkung die entlang 59 Dollar gemessene Ursache; die Punkte A bis E sind Niveaus, an denen auf mögliches Stoppen zu achten ist.
 
 ## Risiken und Grenzen
 
@@ -159,6 +200,16 @@ aktualisiert: 2026-12-15
 - Unterstützung erscheint um 401 bis 400, ungefähr wo der 3-Punkt-Chart sie erwartete. Die neue Angebotslinie über 410 reicht 20 Punkte auf dem 1-Punkt-Chart und 24 bis 33 Punkte auf dem 3-Punkt-Chart.
 - Der Index fällt auf 390 und erfüllt damit das konservativere Ziel. Die Charts zeigen dort genug neue Nachfrage für eine Erholung auf 408 oder 416.
 - Danach liegt weitere Distribution um 415 bis 419, der Fall auf 399 und ein zweites Top bei 417, von dem der Abwärtstrend bis 321 läuft.
+- Die Zählung entlang der 72-Dollar-Linie des Ein-Punkt-Umkehrcharts ergab 27 Punkte und ein Aufwärtsziel von 92 bis 99 Dollar, nach dem Ausbruch bei 77 Dollar und dem Rücksetzer auf 72 Dollar.
+- Ein Figure Chart im Beispiel steigt im Zickzack von etwa 50 links unten auf etwa 85 rechts oben.
+- Bei Commerz erzeugte das Distributionstop von 1997 einen horizontalen Count, dessen Abwärtsprojektionen in der Nähe der Markttiefs 1997 bis 1998 erfüllt wurden.
+- Bei AP Land wurde das in der vorigen Akkumulation erzeugte Kursziel um die Hochs des Jahres 2000 erreicht.
+- Bei der San Francisco Company war das Abwärtsziel an Punkt 4 bei 21 Dollar erreicht; das Top um Punkt 3 hatte die Ursache gebaut.
+- Der Count entlang 22 Dollar von Punkt 16 zurück über Punkt 4 hinaus ergab 27 Punkte und Ziele von 47 bis 49 Dollar, addiert zum Tief bei 20 und zur Count-Linie bei 22.
+- Der Count entlang 25 Dollar an Punkt 18 erlaubte Projektionen bis 57 Dollar, und 31 Punkte Potenzial standen einem Risiko von 6 Dollar gegenüber.
+- Entlang 31 Dollar an Punkt 23 reichte die Projektion nur von 37 bis 39 und bestand den Bestätigungstest nicht; 8 Punkte gegen einen Stop 3 Punkte entfernt bei 28 lagen unter 3 zu 1.
+- Der Count über das Niveau 35 zurück in die Zone um Punkt 22 reichte bis 47 bis 49, das zuerst an Punkt 16 gesetzt worden war.
+- Der Ausstieg bei 49 nahm die maximale Wirkung dieses Counts von Punkt 22 bis 31 mit, obwohl 51 bis 57 offen waren; die Aktie lief danach auf 54.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -88,6 +88,13 @@ aktualisiert: 2026-12-15
 - Dieser letzte Ausverkauf am Tief ist das Gegenstück zum letzten Kaufansturm am Hoch.
 - Degenerierte Panik endet, wenn die Preise so tief sind, dass Anleger zurückkehren, wenn Grenzen für Kursrückgänge den Handel abschneiden, oder wenn ein Lender of Last Resort eingreift.
 - Ein Handelsstopp kann Zeit zur Neubewertung geben, kann aber auch nur dazu führen, dass der Markt angesichts anhaltender Panik in Etappen fällt.
+- Das Angstspektrum reicht von Euphorie über Zuversicht, Hoffnung, Besorgnis und Befürchtung bis zur Panik, von Optimismus zu Pessimismus.
+- Sind wichtige Marktelemente unsicher und doch potenziell bedrohlich, kann ein Panikverkauf dem Eintreffen der schlechten Nachricht vorausgehen oder mit ihm zusammenfallen. Der Ungeübte verkauft auf die Nachricht oft genau am Boden, wenn das schlimmste Szenario schon eingepreist ist.
+- Nur Akte Gottes, also nicht vorhersagbare Ereignisse, sind von dieser Diskontierungsfunktion des Marktes ausgenommen.
+- Überwindet die Angst die Gier an den Tops, folgen katastrophale Rückgänge.
+- Panik, Craze, Imitation, Angst, Unsicherheit, impulsive Handlung und Übertreibung gehören zu den soziologischen Themen, die den Griff der Massenpsychologie an der Wall Street erklären.
+- Die Profis sind oft nicht die Veteranen, die periodische Paniken und Moden aushalten, sondern führen den Zug in die Katastrophe an.
+- Der Composite Operator bereitet den Anstieg vor, indem er zuerst die schwachen Halter durch einen geförderten panischen Abverkauf herausdrängt und danach die Kurse niedrig hält, während er vom müden und ängstlichen Publikum akkumuliert.
 
 ## Voraussetzungen
 

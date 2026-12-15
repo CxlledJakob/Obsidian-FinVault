@@ -28,6 +28,14 @@ aktualisiert: 2026-12-15
 - Beim Short am 27. Mai liegt der Stop etwa einen Punkt über dem Extremhoch des Mai.
 - Sieht man den Volumenstoß vom 15. Juli möglicherweise als Buying Climax, wird der Stop des Kaufs bei 14 auf den Einstand angehoben und auf weitere Anzeichen gewartet.
 - Nach dem Shake-out liegt der anfängliche Stop etwa bei 7 3/8, ungefähr einen halben Punkt unter dem Extrempunkt, auf jedem der genannten Einstiege gleich.
+- Die dritte Wyckoff-Ausstiegsstrategie ist der automatische Ausstieg beim Treffer eines nachgezogenen Stop-Auftrags.
+- Sie ist der Reserve-, Standard- und passive Weg und für alle, die nicht bei klimaktischer Aktion in der Zielzone oder bei wiederholten Erschöpfungsbelegen aussteigen, der letzte Rückfall.
+- Das Platzieren nachgezogener Stops unter oder über früheren wichtigen Wendepunkten ist für die Risikokontrolle der Methode wesentlich.
+- In der Rangfolge stehen die klimaktische Gewinnmitnahme in der Kurszielzone und der Ausstieg bei Belegen, dass der Trend nicht weitergeht, vor dem nachgezogenen Stop.
+- Alle drei Ausstiegsstrategien sollen geübt werden, bis sie zur zweiten Natur werden.
+- Trailing Stops unter früheren wichtigen Wendepunkten und bei Shorts über ihnen sind für die Wyckoff-Methode der Risikokontrolle wesentlich.
+- Läuft der Markt mit der Position, wird das Stop-Niveau geändert, um das Risiko zu senken oder einen Gewinn zu sichern.
+- Wird das Kursziel erreicht, werden die Gewinne genommen, indem der Stop immer näher an den Kurs gezogen wird, bis der Markt die Position herausnimmt. Läuft der Markt weiter schnell in die eigene Richtung, gibt es keinen Grund, Gewinne zu nehmen.
 
 ## Funktionsweise
 
@@ -124,6 +132,9 @@ aktualisiert: 2026-12-15
 - Die Pyramide wird geschlossen, wenn Tape oder Chart die Zeit anzeigen, nach derselben Regel wie jeder andere Trade, nicht erst dadurch, dass der nachgezogene Stop fällt.
 - Fünf Punkte mitzunehmen, wo der Chart zehn oder zwanzig hergab, heißt zu früh schließen. Durch Rallys oder Reaktionen wird gehalten, bis ein solider Grund zum Schließen vorliegt.
 - Die Stops wurden nicht gemäß den Anweisungen nachgezogen.
+- Die Stops beider Käufe werden nach dem Markup so nachgezogen, dass sie knapp unter dem vorhergehenden Unterstützungspunkt liegen.
+- Über die Konsolidierung um 45 Dollar als Bezug lassen sich die Stops auf 43 Dollar anheben, sodass Gewinne gesichert sind und der Trend sich weiter entfalten kann.
+- Im klar überkauften Markt, nach dem parabolischen Anstieg bei abnehmendem Volumen, wird aus dem passiven Monitoring in die aggressive Gewinnmitnahme gewechselt und die schützenden Trailing-Stop-Loss-Orders werden gestrichen.
 
 ## Risiken und Grenzen
 

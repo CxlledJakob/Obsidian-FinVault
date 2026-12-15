@@ -703,6 +703,9 @@ aktualisiert: 2026-12-15
 - Mit nur zwei von 1 verschiedenen Ausgängen gibt es ungleichwertige Nutzen, die für jede Wahl der Wahrscheinlichkeiten denselben optimalen Anteil haben. Mit mindestens drei von 1 verschiedenen Ausgängen trennen die Wahrscheinlichkeiten ungleichwertige streng steigende streng konkave Nutzen auf dem Intervall der möglichen Endvermögen.
 - Der volle Kelly-Einsatz kann in einem kleinen Prozentsatz der Fälle zu erheblichen Verlusten führen.
 - Die Mischung des Kelly-Einsatzes mit Kasse senkt dieses Verlustrisiko auf Kosten eines geringeren erwarteten Endvermögens.
+- Linda Raschke: Überkonfidenz führt dazu, zu groß zu handeln und weitere Fehler zu machen. Etwa 100 Wiederholungen desselben Fehlers waren bei ihr nötig, zweimal reichte nicht.
+- John R. Carter hatte das Options-Konto auf etwas über 150.000 Dollar gebracht, kaufte weitere 100 Puts und legte das ganze Konto in diesen einen Trade, weil zwei Punkte im Optionspreis 30.000 Dollar Anzahlung bringen sollten.
+- Nach vier Tagen mit Schluss auf den Tageshochs schloss er bei 75 Cent und behielt 15.000 Dollar. 135.000 Dollar waren weg, weil die Begeisterung die Geldmanagement-Prinzipien verdrängt hatte.
 
 ## Beispiele
 

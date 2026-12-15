@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/09 - Wyckoff-Methode/09 - Wyckoff-Methode|09 - Wyckoff-Methode]]"
 weitere_hauptthemen: []
 unterthema: "Distributionsstruktur"
@@ -10,19 +10,22 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-15
 ---
 
 # Ice
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Das Eis ist in Evans’ Analogie die Unterstützung einer Trading Range, gezeichnet als wellige gestrichelte Linie durch die Reaktionstiefs.
 
 ## Kernaussagen
 
+- Ist das Eis stark, trägt es den Markt; das Verfehlen des oberen Widerstands warnt vor Schwäche, und die Schwäche des Eises ist der Bruch dieser Unterstützung.
+- Nach dem Bruch folgen Versuche, wieder darüber zu kommen; zwei solche Chancen erzeugen eine bullische Spring-Situation, und scheitern beide, folgt die Markdown-Phase.
+- Gelingt die Rückkehr nicht, kehrt das Eis die Rolle um und wirkt als Widerstand.
+- Der schützende Stop eines späteren Longs wird unter das Niveau gelegt, das nach dem Sprung wieder als Haltung dient.
 
 ## Funktionsweise
 
@@ -41,6 +44,10 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Bei Nokia lag diese Unterstützung an den Punkten 1 bis 4, nachdem Nachfrage den Ausverkauf von etwa 500 in die Nähe von 350 gestoppt hatte.
+- Der Bruch um 425 im August 2000 auf extrem weiter Spanne und enormem Volumen war das Fallen durch das Eis.
+- Danach wirkte dasselbe Eis als Widerstand, und die zwei Rallyes stoppten am zweiten und dritten Last Point of Supply.
+- Nach dem kleinen Sprung lag der Stop unter etwa 95, nach dem großen Creek knapp unter 100 bei einem Long um 110 bis 115.
 
 ## Unterschiedliche Quellenpositionen
 

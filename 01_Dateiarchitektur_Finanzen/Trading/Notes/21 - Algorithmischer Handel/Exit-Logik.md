@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Exit-Logik
@@ -232,6 +232,9 @@ aktualisiert: 2026-12-14
 - Der Soft-Stop bleibt im Kopf. Der harte oder katastrophale Stop ist die echte Order und darf auf dem Long-Tradebill nicht tiefer liegen als der Stop aus Abschnitt 3.
 - Nach dem Einstieg werden drei Schritte abgehakt: den Stop legen, einen Tagebucheintrag anlegen und eine Gewinnmitnahme-Order platzieren.
 - Die Nachschau geschlossener Trades zeigte zwei Ausstiegsprobleme. Die Stops waren etwas zu eng, und ein leicht höherer Risikobetrag verringerte die Whipsaws deutlich und brachte unterm Strich mehr. Kurzfristige Swing-Trades waren oft gut, größere Trends, die aus diesen Bewegungen entstanden, wurden oft verpasst; die Methoden wurden danach angepasst.
+- Bei Micron wurde das Ziel 28 bis 32 nicht erreicht, bevor der Preis stoppte und umkehrte; nach dem Bruch der Aufwärtstrendlinie begründen leichtes Volumen und enge Preisspanne auf dem zweiten Rallyversuch nach 18 Dollar den Ausstieg.
+- Überläuft der Preis ein Abwärtsziel, wird am Stop-Look-and-Listen-Punkt nicht automatisch gedeckt: bei 38 Dollar fehlten ein Stoppen des Abwärtstrends und ein Selling Climax, und der Short wurde erst acht Dollar tiefer bei Punkt C geschlossen.
+- Counts sind nur Punkte zum Stoppen, Schauen und Hören und nie exakte Umkehrpunkte; der vertikale Linienchart zeigt die Aktion, wenn diese projizierten Punkte erreicht werden.
 
 ## Risiken und Grenzen
 

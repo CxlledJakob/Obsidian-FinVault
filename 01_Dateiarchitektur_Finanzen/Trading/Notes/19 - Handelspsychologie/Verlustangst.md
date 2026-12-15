@@ -167,6 +167,21 @@ aktualisiert: 2026-12-15
 - Sobald die Furcht das Urteil verzieht, werden alle Positionen zum Markt geschlossen, mit Gewinn oder mit Verlust, und man bleibt Tage, eine Woche oder länger draußen, bis das Urteil führt. Hoffnung und Furcht verursachen viele Misserfolge.
 - Fehlt der Nerv, überhaupt zu handeln, wird auf Papier gehandelt, bis das Vertrauen zurück ist, oder es wird für Tage oder Wochen pausiert. Danach ist das Urteil besser.
 - Wer nicht ohne Hoffnung und Furcht handeln kann, wartet, bis riskierbares Geld und Zeit da sind, und übt inzwischen auf dem Papier. Bis dahin bleibt der mögliche Erfolg aus.
+- Lefèvre: Läuft der Markt mit einem, fürchtet man, der nächste Tag nehme den Gewinn, und man steigt zu früh aus. Angst hindert daran, so viel zu verdienen, wie man sollte.
+- Der erfolgreiche Trader muss statt zu fürchten hoffen, dass der Gewinn größer wird, und statt zu hoffen fürchten, dass der Verlust viel größer wird.
+- Haas und Jackson: Angst ist die andere Hand der Gier, die Angst, das am meisten Gewollte könne verloren oder verwehrt werden. Angst macht die Hand unsicher.
+- Das Angstspektrum reicht von Euphorie über Zuversicht, Hoffnung, Besorgnis und Befürchtung bis zur Panik.
+- Um das Publikum in den Verkauf seiner Papiere zu paniken, drückt der Composite Man auf der Bärenseite die Preise und verbreitet bärische Nachrichten, und er testet danach, ob diese Aktion die gewünschte Reaktion auslöst.
+- Sentiment, darunter Desire, Fear, Herdenverhalten und Emotion, soll erklären, warum der Markt sich heute so verhält und wie er sich morgen verhalten wird.
+- Die Teilnehmer werden von Angst oder Gier in Risiko und Unsicherheit getrieben, und genau deshalb sind die Aktionen des Composite Man möglich.
+- Im Abbruch ist der Zugriff auf Furcht nützlich, weil Furcht schützt. Der Zustand dazu ist ängstlich, furchtsam, verwirrt, schützend, dringlich, enttäuscht und akzeptierend.
+- Wyckoff verlangt, ohne Furcht und ohne Hoffnung zu handeln, bis die Selbstkontrolle steht. Zu viel Furcht ist zugleich eine Form der Selbstsabotage, die einen fertigen Plan zerstört.
+- Unsicherheit wird nicht wegkontrolliert, sondern als Signal gelesen. Ein Klient machte insgesamt mit etwa 40 Prozent der Trades Geld und konnte sich an keinen Gewinn erinnern, solange er unsicher war. Die Regel lautete dann, bei Unsicherheit auszusteigen.
+- Ignorierte innere Anteile verschärfen ihr Signal bis zu extremer Angst oder einem großen Verlust.
+- Beim Einstieg ist Furcht der falsche Zustand. Der Abbruch dagegen ist von Furcht und Dringlichkeit bestimmt. Fehler entstehen, wenn die Zustände vertauscht werden, also Ruhe beim Abbruch oder Furcht beim Einstieg.
+- In einem verlierenden Trade kann die passende Antwort sein, ihn von gut nach schlecht umzurahmen und Furcht davor zuzulassen, dass er schlimmer wird. Fehlgeleitete Furcht, neben Angst, Ärger und Peinlichkeit, ist genau der Zustand, den die Ressourcen-Strategie vom Reflex löst.
+- Der Trader-Anteil will beteiligt sein, der Buchhalter kleine Drawdowns. Die Furcht vor dem Risiko, eine Position länger offen zu halten, führt dazu, an einem Trade zu wenig zu verdienen, während man sich zugleich beim Overtrading ertappt.
+- Am Boden kauft der Composite Man von den Nachzüglern, die in Panik verkaufen. Der eigenen Versuchung, eine aufgestellte Position vorzeitig aus Furcht abzubrechen, wird mit den Zehn Aufgaben begegnet.
 
 ## Funktionsweise
 
@@ -177,6 +192,10 @@ aktualisiert: 2026-12-15
 - Beim Long-Legged Doji mit niedrigem Volumen werden Stops herausgeschlagen. Wer aus Angst auf diesem Ruck reagiert, sitzt in der Falle und bleibt besser draußen.
 - Wer sich nicht gut genug fühlt, kann mit Überleistung dagegenhalten und sich bis zur Erschöpfung und Hoffnungslosigkeit treiben, weil keine Leistung ersetzt, was fehlt. Im Trading wird bis auf die Knochen gearbeitet und bricht zusammen, wenn die Überleistung keine Ergebnisse bringt.
 - Ein überwältigendes Bedürfnis nach Sicherheit wehrt den Schmerz des Verlusts ab, die Verletzlichkeit, sich zu investieren und diese Investition zu verlieren. Die Abwehr hält Bindungen fern. Im Markt zeigt sich das als Dabbeln am Rand, ohne je nahe an das Potenzial zu kommen, und zurück bleibt Leere.
+- Am Beginn eines Anstiegs ist man vorsichtig und ängstlich, nach monatelangem Anstieg kühn. An Böden, wo die Werte groß sind, sind Anleger pessimistisch statt optimistisch.
+- Angst und Gier heben sich nicht auf. Sinkt die Angst, während die Gier an den Böden steigt, folgen explosive Aufwärtsbewegungen. Überwindet die Angst die Gier an den Tops, folgen katastrophale Rückgänge.
+- Die viszerale Reaktion auf schlechte Nachrichten ist oft der Verkauf am Boden, wenn das schlimmste Szenario schon eingepreist ist. Nur nicht vorhersagbare Akte Gottes sind von dieser Vorwegnahme ausgenommen.
+- Ohne Kenntnis, wie der Markt arbeitet, gibt man Ängsten und Hoffnungen genau zur falschen Zeit nach und verkauft mit dem Publikum zu früh.
 
 ## Voraussetzungen
 
@@ -196,6 +215,9 @@ aktualisiert: 2026-12-15
 - Den eigenen Ängsten zu begegnen ist der beste Weg, über sie hinauszukommen.
 - Verlust, Versagensangst und Enttäuschung lassen sich tragen. Der Coach muss einem das nur beweisen.
 - Bei Schwierigkeiten Größe und Risiko zu senken, schafft einen sicheren Rahmen, den Ängsten direkt zu begegnen statt mit Abwehr. Weniger Risiko erzeugt Erfahrungen von Sicherheit.
+- Ist die Position aufgebaut, soll die Monitoring-Phase verhindern, dass Angst den Trader aus dem Trade redet, solange der größere Trend aufwärts zeigt und eine substantielle Reakkumulationsbasis dahinter liegt.
+- In der Akkumulation kauft der Composite Operator vom müden und ängstlichen Publikum und hält dabei die Kurse niedrig.
+- An Punkt 4 brauchte es die Ten Tasks, um zwischen 42 und 45 Dollar zu kaufen und den Schutzstop um 40 Dollar zu setzen, statt sich von der Lage abhalten zu lassen.
 
 ## Regeln und Kriterien
 
@@ -219,6 +241,7 @@ aktualisiert: 2026-12-15
 - Auf die Vorschläge des Brokers hin wurde am Boden verkauft, obwohl nichts zu tun war.
 - Auf die Vorschläge des Brokers hin wurde gekauft, obwohl zu verkaufen war.
 - Das Lesen eines Marktbriefs, nach dem Aktien steigen müssten, wenn der Kongress sich vertagt, schreckte aus einer logisch eingenommenen Short-Position.
+- Sind Angst, Hoffnung, Gier und Unwissenheit unterworfen, sieht Pruden eine Chance auf 7 von 10 profitablen Trades. Übernehmen sie das Kommando, stehen die Chancen wahrscheinlich 7 zu 10 auf Verlust.
 
 ## Beispiele
 

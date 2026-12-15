@@ -20,6 +20,7 @@ aktualisiert: 2026-12-15
 
 - Ein schneller Upthrust auf ein neues Hoch, der bei schwerem Umsatz nicht gehalten wird, ist charakteristisch für Distribution. Der Volumenschub kann klimaktisch sein.
 - Ein Thrust ist die Umkehrung eines Shake-out.
+- Ein Upthrust ist das Gegenteil eines Spring: eine Preisbewegung über das Widerstandsniveau einer Trading Range, die schnell umkehrt und in die Range zurückläuft.
 
 ## Kernaussagen
 
@@ -48,6 +49,12 @@ aktualisiert: 2026-12-15
 - Dass solche schnellen Ausbeulungen oder Upthrusts nicht halten, zeigt jeweils Schwäche.
 - Der Upthrust auf 33 7/8 bei K lässt sich nicht halten: die Ausbeulung des Tages kehrt sofort um, der Schluss liegt tief, das Volumen auf dem scheinbaren Top ist klimaktisch.
 - Eine Verkürzung des Upthrust zeigt sich, wenn der Kurs nur ein Achtel über den Vortag steigt, die Spanne enger wird und das Volumen gegen die vorherigen Sitzungen relativ hoch ist.
+- Er ist eine Bullenfalle: er scheint den Start eines Aufwärtstrends zu signalisieren und markiert in Wirklichkeit das Ende der Aufwärtsbewegung.
+- Das Ausmaß des Upthrust wird an der Weite der Preisbewegung zu neuen Hochs und am relativen Volumen in dieser Bewegung bestimmt.
+- In Phase D kann eine weitere Sign of Weakness zurück in die Range nach einem Upthrust zeigen, dass das Angebot dominant wird.
+- Auf der Verkaufsseite liefert das Upthrust-Prinzip den Einstieg in einen Short nahe der Oberkante einer Trading Range der Distribution.
+- Am unteren Rand eines Distributionsmusters kommen der Breakdown und sein Test hinzu, und das Bestehen der neun Verkaufstests ist ein weiterer Short-Punkt.
+- Fallende Hochs in einer horizontalen Trading Range sind zwingende Evidenz, dass die Distribution des Composite Man Erfolg hat.
 
 ## Funktionsweise
 

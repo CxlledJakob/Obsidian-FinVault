@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Support-Zone
@@ -101,6 +101,7 @@ aktualisiert: 2026-12-14
 
 ## Risiken und Grenzen
 
+- Je weiter man sich von der ursprünglichen Support-Zone entfernt und dem Widerstandsniveau nähert, an dem logisch eine Reaktion zu erwarten ist, desto kühner statt zaghafter wird man und erwartet die Fortsetzung des Trends.
 
 ## Beispiele
 

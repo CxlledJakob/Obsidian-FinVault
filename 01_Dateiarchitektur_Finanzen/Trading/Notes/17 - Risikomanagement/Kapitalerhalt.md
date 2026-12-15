@@ -338,6 +338,15 @@ aktualisiert: 2026-12-15
 - Wenn der Markt wieder stabilisiert und einen neuen Bullenmove vorbereitet, kommt die Warnung rechtzeitig. Mit intakter Kaufkraft werden die Positionen neu aufgebaut. Manche früher gehaltenen Aktien sind dann weniger wünschenswert als neue Führer.
 - Durch dieses Handhaben der Investmentverpflichtungen kann der Kapitalzuwachs größer sein als die Dividenden, die entgehen, wenn man ein Jahr oder länger draußen bleibt.
 - Wer an den Hochs vollgeladen ist und nicht aufräumt und einige Verluste akzeptiert, hat keine Kaufkraft, um später vorteilhaft zurückzukaufen, und vergrößert den Fehler.
+- Geht der Markt gegen die Position, ist das der kritischste Zeitpunkt zum Ausstieg, weil ein großer Verlust nicht tragbar ist. Wann ausgestiegen wird, hängt vom maximalen Verlust ab, den man zu tolerieren bereit ist.
+- Gehen die besten Trades sofort in die eigene Richtung und läuft der Markt nach dem Öffnen dagegen, wird nicht auf den Stop gewartet. Es ist dann nicht der eigene Trade, und das Risiko wird begrenzt.
+- Geht die Position nicht bald nach dem Öffnen in die eigene Richtung, gehört man wahrscheinlich nicht hinein.
+- Der Vorteil des Spekulanten gegenüber Floor- und Commercial-Tradern ist, dass er zu keinem Zeitpunkt im Markt sein muss. Ein- und Ausstieg nur, solange die Lage voll vorteilhaft ist.
+- Ausstiegsstrategie 3, die Stop-Order, ist der passive Rückfall für alle, denen Wissen und Können für die Ausstiege 1 und 2 fehlen.
+- Ein Klient handelte über neun Jahre Rohstoffe, ohne Notgroschen und nie mit mehr als 5.000 Dollar auf dem Konto. Tharp riet, sofort auszusetzen, die persönlichen Probleme zu lösen und erst mit etwa 50.000 Dollar Kapital zurückzukehren. Erst dann bestand eine Chance, ein guter Trader zu werden. Der Rat hätte Tausende Dollar gespart.
+- Trader mit ernsthaften persönlichen Problemen bringen diese in den Markt und können nicht erfolgreich handeln.
+- Viele verdienen irgendwann viel und geben es zurück, weil sie den Markt benutzen, um sich etwas zu beweisen, das mit dem Handel nichts zu tun hat. Sie steigern den Handel dramatisch oder versuchen, den Markt in die Ecke zu treiben, wie die Hunts bei Silber, scheitern, verlieren alles und werden aus dem Markt gedrängt.
+- Wer sich nach Anfangserfolg für größer als die Märkte hält, verliert durch den Markt das meiste oder das ganze Kapital.
 
 ## Funktionsweise
 
@@ -467,6 +476,10 @@ aktualisiert: 2026-12-15
 - 5.000 Dollar, drei Monate ungenutzt, kosten bei 6 Prozent 75 Dollar. Ein hastiger Trade kann zwölf Monatszinsen kosten, ein gutes Engagement im Jahr ein Vielfaches bringen.
 - Eine Aktie, die bei 90 billig und bei 80 noch billiger scheint, kann auf 25 oder 10 gehen. Nach wenigen Punkten gegen einen hat weder Händler noch Anleger in dieser Aktie etwas zu suchen.
 - Ein durch den Stop begrenzter Verlust ist ein gewöhnlicher geschäftlicher Rückschlag und kein ernsthafter Schaden.
+- Ist die Zeit gegen die Position, sollte man wahrscheinlich in einer besseren Position sein und steigt aus.
+- Ein schneller Rückzug, wenn die gewählte Beute zu groß und zu stark ist, erhält die Möglichkeit, an einem anderen Tag wieder zu handeln. Wichtig ist, bis zur nächsten Gelegenheit keinen Boden zu verlieren.
+- Trailing Stops unter früheren wichtigen Wendepunkten bei Longs und über ihnen bei Shorts sind für die Wyckoff-Risikokontrolle wesentlich.
+- Bei einem Stressor, der die Leistung um etwa 10 Prozent drückt, ist vom Handel fernzubleiben, bis der Stress beseitigt ist. Aus Breakeven wird dann sonst ein Verlust, aus einer profitablen Leistung leicht Breakeven oder Verlust.
 
 ## Risiken und Grenzen
 
@@ -577,6 +590,7 @@ aktualisiert: 2026-12-15
 - Der eine Vorteil eines großen Kontos ist, dass Geräte und Dienste einen kleineren Anteil ausmachen: 5.000 Dollar für Kurse sind bei einem Fonds von einer Million Dollar nur ein halbes Prozent Rückstand, bei einem Konto von 20.000 Dollar aber 25 Prozent des Eigenkapitals.
 - Zum Zeitpunkt der Niederschrift, mit dem Vorbehalt, dass sich die Zahlen ändern: der Tageskanal von AAPL ist 55, der A-Anteil 16,5 und der C-Anteil 5,5; der Fünf-Minuten-Kanal ist 2,5, der A-Anteil 0,75 und der C-Anteil 0,25.
 - AMZN: Tageskanal 27, A-Anteil 8,1, C-Anteil 2,7; Fünf-Minuten-Kanal 2,2, A-Anteil 0,66, C-Anteil 0,22.
+- Der Short um 32 Dollar im San-Francisco-Fall hat den Stop bei 36 Dollar oder knapp über 35 Dollar. Die Zählung von 11 Punkten reicht gerade für die Vorgabe von 3:1.
 
 ## Unterschiedliche Quellenpositionen
 

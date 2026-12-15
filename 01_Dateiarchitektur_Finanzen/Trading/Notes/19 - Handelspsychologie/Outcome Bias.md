@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Outcome Bias
@@ -75,6 +75,10 @@ aktualisiert: 2026-12-14
 - Die meisten beurteilen die Qualität eines Trades nach dem verdienten oder verlorenen Geld. Geld ist wichtig für die Equity-Kurve und ein schlechtes Maß für den einzelnen Trade. Die Qualität wird daran gemessen, was realistisch verfügbar war.
 - Bei ADSK lag der Gewinn nach Kommissionen unter 400 Dollar auf 200 Stück und wäre bei einer Benotung nach Geld leicht übersehen worden. 32 Prozent der Kanalhöhe machten denselben Trade zu einem A.
 - Ein perfektes Setup garantiert keine Gewinne. Garantien gibt es im Markt nicht. Ein A-Trade meint einen Aufbau mit stark positivem Erwartungswert, den man schon gehandelt hat und mit dem man vertraut ist.
+- Ein Handelsfehler hat nichts mit Verlusten zu tun. Ein Fehler heißt, die eigenen Handelsregeln und den Handlungsplan nicht befolgt zu haben.
+- Besonderes Augenmerk gilt Fehlern, die beim Geldverdienen gemacht werden. Dass ein Verstoß einmal ohne Schaden geblieben ist, macht ihn nicht sicher.
+- Wurden die Regeln befolgt und dabei Geld verloren, gibt es am Ende der Nachbesprechung doppelte Anerkennung. Dieses Mal ist Geld verloren, langfristig macht die Regelbefolgung Geld.
+- Fehler erzeugen keine langfristig konsistenten Gewinne. Besonderes Augenmerk gilt Fehlern, die beim Geldverdienen gemacht werden, weil ein einmal ungestrafter Verstoß das Verhalten nicht sicher macht.
 
 ## Funktionsweise
 

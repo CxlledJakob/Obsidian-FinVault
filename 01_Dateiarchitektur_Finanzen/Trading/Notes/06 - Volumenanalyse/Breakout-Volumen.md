@@ -105,6 +105,8 @@ aktualisiert: 2026-12-15
 - Eine Flagge bildet sich idealerweise, wenn der Volumentrend deutlich fällt und das Volumen fast auf null schrumpft. Das zeigt ein feines Gleichgewicht zwischen Käufern und Verkäufern.
 - Der Stoß durch die früheren Tops gilt, wenn die Aktivität beim Anstieg zunimmt und das Volumen sich im Verhältnis zur Aktivität ausweitet; die Nachfrage ist dann von guter Qualität und wird dringend.
 - Ein Bruch, auf dem die Aktivität klimaktisch wird und Volumen wie Aktivität sehr hoch bleiben, während der ganze Anfangsgewinn sofort verloren geht, markiert den Höhepunkt und nicht die Fortsetzung.
+- Die Gültigkeit eines Ausbruchs aus der Trading Range in beide Richtungen verlangt schweres Volumen zusammen mit weitem Preisspread; dann folgt die weitere Bewegung wahrscheinlich der Ausbruchsrichtung.
+- Am Beginn der Markup- oder Markdown-Phase bestätigt die Volumenausweitung die Preisbewegung.
 
 ## Risiken und Grenzen
 

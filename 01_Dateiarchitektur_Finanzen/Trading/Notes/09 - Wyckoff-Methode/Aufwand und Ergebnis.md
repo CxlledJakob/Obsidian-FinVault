@@ -143,6 +143,46 @@ aktualisiert: 2026-12-15
 - Leichter Anstieg heißt weitere Spanne zwischen Hoch und Tief auf vergleichsweise kleinem Volumen.
 - Ein Volumenschub nahe der vollendeten halben Erholung warnt, mit einem neuerlichen Wechsel zu rechnen.
 - Klimaktisches Volumen auf dem scheinbaren Top der Rally, zusammen mit erreichtem Figure-Chart-Ziel, Lauf in den Widerstand 34 bis 35 und Schluss nahe dem Tief, beendet den Anlauf.
+- Volumen ist zugleich Ursache und Wirkung des Preises; die Glockenkurve des Volumens erreicht ihren Gipfel, bevor die S-Kurve des Preises ihren Peak trifft, deshalb führt Volumen den Preis in der Zeit.
+- Die Geschichte zeigt, dass Volumen dem Preis in der klaren Mehrheit der Fälle vorausgeht; die Ausnahme ist, wenn Preis und Volumen gemeinsam in einem großen Blow-off-Climax enden.
+- Volumen soll gemeinsam mit dem Preis einen Gipfel machen und reagieren; solange beide gemeinsam neue Hochs machen, reicht der Schub für weiter steigende Preise.
+- Erst ein höheres Hoch bei weniger Volumen rechtfertigt den Schluss, dass eine Abwärtsumkehr bevorsteht.
+- Die Benzin-Analogie des Stock Market Institute besagt, dass mehr Volumen mehr Momentum gibt und der Preis danach auf erworbenem Momentum noch eine Strecke weiterläuft, so wie ein Wagen nach dem Auskuppeln ausrollt.
+- Am Ende einer intensiven Kauf- oder Verkaufswelle weitet sich das relative Volumen, der Preisindex rückt aber nicht im selben Maß vor; das zeigt, dass die Gegenseite mit Kraft eintritt.
+- Das Gesetz von Effort versus Result liest die Harmonie oder Disharmonie zwischen dem Preis als Resultat und dem Volumen als Aufwand; geraten beide aus dem Gleichtakt, ist mit einer möglichen Umkehr der Trendrichtung zu rechnen.
+- Der Vergleich aufeinanderfolgender Wellen, um das Zu- oder Abnehmen der Käufer- oder Verkäuferstärke festzustellen, ist ein Kennzeichen der Wyckoff-Methode.
+- Der Optimism/Pessimism-Index von Wyckoff/SMI entspricht ungefähr einem Chart des On-Balance Volume oder einem Akkumulations-Distributions-Indikator.
+- Sind Preis, das Ergebnis, und Volumen, der Aufwand, nicht im Einklang, ist auf eine mögliche Umkehr der Trendrichtung zu achten.
+- Das Gesetz ist die Frühwarnung einer möglichen Trendänderung: Disharmonien und Divergenzen zwischen Volumen und Preis signalisieren oft den Richtungswechsel.
+- Beträchtlicher Abwärtsvolumen-Aufwand im Juni und Juli erzeugte keine entsprechende Abwärtsschwäche des Preises; diese Divergenz warnte vor einer wahrscheinlichen Aufwärtsumkehr des Wyckoff-Wave-Preisindex im August und September 2006.
+- Der Optimism/Pessimism-Index des Wyckoff/Stock Market Institute ist ungefähr ein On-Balance-Volume oder ein Akkumulations- und Distributionsindikator und dient dazu, den Aufwand zu messen und Akkumulation von Distribution zu unterscheiden.
+- Die Richtung des Ausbruchs aus der seitlichen Vorbereitungszone wird oft durch die Divergenzen vorweggenommen, die dieses Gesetz definieren.
+- Positive Divergenzen des Optimism/Pessimism-Index zum Preisindex Ende 2002 und Anfang 2003 zeigten Erschöpfung des Angebots und steigende Dominanz der Nachfrage; der steil steigende On-Balance-Volume bestätigte den Bullentrend 2003.
+- Die positiven Divergenzen des Optimism/Pessimism-Index Ende 2002 und Anfang 2003 sind das Gesetz von Aufwand gegen Ergebnis in Wirkung und zeigen Erschöpfung des Angebots sowie steigende Dominanz der Nachfrage.
+- Wenn einzelne Rallyes oder Reaktionen in der Trading Range Angebot und Nachfrage nicht eindeutig zeigen, werden sie untereinander nach Preisspanne, Volumen und Zeit verglichen.
+- Ein Jump ist eine relativ weitere Preisspanne auf vergleichsweise höherem Volumen, die den äußeren Widerstand durchstößt; der unmittelbar folgende Backup testet auf engerer Spanne und leichterem Volumen.
+- Ein Sign of Strength ist ein Vorstoß auf zunehmender Spanne und zunehmendem Volumen; eine Sign of Weakness tritt gewöhnlich auf erhöhter Spanne und erhöhtem Volumen auf, verglichen mit der vorigen Rally.
+- Fehlt in Phase D das Muster aus Vorstößen auf weiterer Spanne und steigendem Volumen und Reaktionen auf kleinerer Spanne und geringerem Volumen, wird nicht aufgestockt.
+- Sehr leichtes Volumen auf dem Unterstützungsbruch eines Spring zeigt den Weg für einen anhaltenden Anstieg frei; schweres Angebot bedeutet gewöhnlich einen erneuten Rückgang, mittleres Volumen weiteres Testen und Vorsicht.
+- Ein Upthrust after Distribution auf leichtem Volumen ohne Follow-through oder auf schwerem Volumen mit Rückfall in die Mitte der Range ist weiterer Beleg für Distribution statt Akkumulation.
+- Geht der Ausbruch in neues Hoch auf steigendem Volumen bei relativ enger werdender Spanne und kehrt der Preis zum durchschnittlichen Schlussniveau der Range zurück, fehlt solide Nachfrage.
+- Phase A der Distribution kann ohne klimaktische Aktion enden; der einzige Beleg der Erschöpfung der Nachfrage ist dann abnehmende Spanne und abnehmendes Volumen.
+- Bei Nokia begleitet eine dramatische Volumenausweitung den Anstieg von etwa 10 Punkten von 98 auf 108; der Tag mit dem großen Volumen ist der Jump und zugleich ein Sign of Strength.
+- Der folgende Pullback kommt auf relativ kleinerer Preisspanne und schrumpfendem Volumen und zeigt, dass das Angebot die Kontrolle nicht zurückgewinnt.
+- Vor dem Sprung trocknet das schwebende Angebot aus: engere Preisspanne, abnehmendes Volumen und fehlender wesentlicher Preisfortschritt nach unten.
+- Die Sign of Weakness im August 2000 zeigt extrem weite Preisspanne und enorme Volumenzunahme, als Nokia durch die Unterstützung um 425 brach.
+- In den Reakkumulationstests heißt bullische Aktivität, dass das Volumen auf Rallyes steigt und auf Rückgängen schrumpft.
+- Bei der San Francisco Company dehnte sich das Volumen auf den Rallyes aus und schrumpfte auf den Rückgängen, sowohl bis Punkt 16 der Basis als auch später in der dreieckigen Handelsspanne.
+- Die erste Ausstiegsstrategie verlangt klimaktische Volumenaktion, die eine Preisbewegung in der Kurszielzone anhält; bei dieser Aktie war das relativ hohe Volumen um 49 Dollar ein Grund zum Ausstieg.
+- Die zweite Ausstiegsstrategie sucht Preis- und Volumenhinweise, die vor einer Erschöpfung des laufenden Trends warnen.
+- Vergleichsweise schweres Volumen in den letzten Juliwochen und der ersten Augustwoche 2005 zeigte erheblichen Aufwand und eine Gefolgschaft der Bären. Die Fortsetzung des bärischen Rückgangs blieb aus und wurde von der Rally Ende August umgekehrt.
+- Der nächste Rückgang bis Mitte September war sehr flach und das Volumen ließ nach. Aufwand und Ergebnis zeigten, dass die Bären erschöpft waren oder die Kontrolle verloren.
+- Ein Spring arbeitet mit einem Stoß unter die Unterstützung der Trading Range und danach einem erfolgreichen Test auf kleinerer Preisspanne und niedrigerem Volumen.
+- Ein Sign of Strength war die Woche mit weiter Preisspanne und schwerem Volumen Ende September und Anfang Oktober. Sie bestätigte den Kauf aus der ersten Sequenz. Von Punkt 1 nach Punkt 2 stieg der Markt scharf auf ausweitendem Volumen.
+- Ein Sign of Strength in der Woche Ende September und Anfang Oktober zeigte weite Preisspanne und schweres Volumen und bestätigte damit die Kaufaktion.
+- Nach dem Selling Climax auf schwerem Volumen und weiter Preisspanne folgten erfolgreiche sekundäre Tests, auf denen Preisspanne und Volumen gemeinsam schrumpften.
+- Abnehmendes Volumen auf der Rally und sich verkürzende Aufwärtsstöße waren ausgedehnte Hinweise, um um 46 bis 48 Dollar auszusteigen.
+- Ein kleiner Netto-Preisanstieg über das vorige Hoch bei niedrigerem Gesamtvolumen zeigte, dass die bullische Gefolgschaft erschöpft wurde.
 
 ## Funktionsweise
 
@@ -195,6 +235,12 @@ aktualisiert: 2026-12-15
 - Nimmt das Volumen auf den Abwärtswellen zu und auf den Aufwärtswellen ab, ist das gewöhnlich bärisch. Ein abnormer Volumenschub kann das Herannahen oder den tatsächlichen Höhepunkt der Bewegung anzeigen.
 - Nimmt die Aktivität zu, laufen die gepunkteten Linien auseinander, wie in Periode 9. Nimmt sie ab, rücken sie zusammen, wie in Periode 6. Parallele Linien, Periode 7 gegen Periode 6, bedeuten unverändertes Tempo.
 - Der waagerechte Abstand der senkrechten Aktivitätsstriche ist die Dauer jeder Kauf- und Verkaufswelle und entspricht der Zeitspalte der Tabelle.
+- Steigendes Volumen mit steigendem Preisspread auf der Oberseite bedeutet höhere Preise danach.
+- Steigendes Volumen mit abnehmendem Preisspread zeigt, dass eine Preisumkehr bevorsteht.
+- Ein erster Abwärtsstoß mit weitem Preisspread und schwerem Volumen zeigt tiefere Preise an.
+- Wendepunkte entstehen dort, wo beträchtlicher Volumenaufwand vergleichsweise wenig Preisresultat erzeugt.
+- Ein kleiner Preisvorstoß auf relativ großem Volumen ist der Beleg, dass Smart Money gegen den Trend handelt und die weniger informierten Teilnehmer überwältigt.
+- Am Beginn von Markup oder Markdown bestätigt die Volumenausweitung die Preisbewegung; der Volumengipfel führt den Preisgipfel; am Ende divergiert das Volumen, wenn der Preis überkrönt oder unten ausrundet.
 
 ## Risiken und Grenzen
 
@@ -229,6 +275,8 @@ aktualisiert: 2026-12-15
 - Am 28. August fehlt der Fortschritt auf relativ schwerem Volumen, und in den Perioden 5 bis 9 nimmt die Aktivität auf den Aufwärtswellen nicht zu. Am Top werden 2.120.000 Aktien umgesetzt gegen 3.500.000 am Vortag.
 - Am 29. August verlieren die Führer in Periode 3 bei noch sehr hohem Volumen und sehr hoher Aktivität sofort den ganzen Gewinn der ersten Ausbeulung. Das ist der Höhepunkt dieses Anstiegs.
 - Zieht sich die Aktivität auf der Erholung sofort zusammen, sind die Käufer voll beladen. Am 29. August war das zwischen 11 und 12 Uhr das zweite Mal und auf der letzten Rally das dritte Mal, dass in dieser Zone keine Nachfrage guter Qualität ankam.
+- Beträchtlicher Abwärts-Volumenaufwand im Juni und Juli führte nicht zu einem entsprechenden Maß an Abwärts-Preisschwäche; diese Divergenz warnte vor einer möglichen und wahrscheinlichen Umkehr nach oben, die im August und September 2006 im Wyckoff-Wave-Preisindex eintrat.
+- Die Rally vom Reaktionstief bei 71 zurück auf 76 hatte einen erheblich engeren Tagesspread und leichteres Volumen als der frühere Anstieg von 60 auf 78; die Kaufkraft war im heftigen Stoß zum vorläufigen Buying Climax verbraucht.
 
 ## Unterschiedliche Quellenpositionen
 

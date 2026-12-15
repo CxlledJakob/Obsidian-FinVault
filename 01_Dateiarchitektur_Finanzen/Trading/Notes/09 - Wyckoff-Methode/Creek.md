@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/09 - Wyckoff-Methode/09 - Wyckoff-Methode|09 - Wyckoff-Methode]]"
 weitere_hauptthemen: []
 unterthema: "Akkumulationsstruktur"
@@ -10,19 +10,28 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-15
 ---
 
 # Creek
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
+- Der Creek ist in der Analogie von Robert G. Evans die gewundene Widerstandslinie, die durch die Rally-Hochs innerhalb der Trading Range definiert wird.
 
 ## Kernaussagen
 
+- Der Markt prüft den Rand, bis der Angebotsfluss austrocknet, weicht zum Anlauf zurück und springt hinüber; die Kraft des Sprungs wird an Preisspanne und Volumen gemessen.
+- Es kann einen kleineren und einen größeren Arm dieses Widerstands geben, und der kleinere Sprung wird nicht gehandelt, solange der Hauptarm noch vorne liegt.
+- Das Austrocknen zeigt sich in engerer Spanne, abnehmendem Volumen und fehlendem wesentlichem Preisfortschritt gegen den Widerstand.
+- Der Rückzug zum Anlauf kann den Preis unter eine kleine Unterstützung drücken und über ein Abwärts-Gap die restliche schwebende Angebotslage herausspülen; das ist ein Spring.
+- Nach dem Sprung wird ein Backup an den Rand erwartet, weil die Kraft nachlässt; kleinere Spanne und schrumpfendes Volumen bestätigen, dass das Angebot erschöpft bleibt.
+- Die Creek-Geschichte ist eine Wyckoff-Analogie; mit ihr und der Ice-Geschichte lässt sich die Geschichte, die der Markt erzählt, im Seitwärtsmarkt leichter und klarer lesen.
+- Auf Tagescharts geht das feinere Detail über die Creek- und Ice-Geschichten, während die Wochencharts den Markt wie einen General und seine Armee lesen.
+- Das Backup to the Edge of the Creek nach dem Jump Across the Creek ist für Canada der Secondary Test nach dem Ausbruch und der Einstieg, den er dem Kauf des Ausbruchs vorzieht.
+- Im Akkumulationsschema gehört dieses Backup zu den idealen Einstiegen, neben dem Secondary Test und dem LPS nach dem Ausbruch nach oben am Ende der Trading Range.
+- Wer den Ausbruch im Euro/Dollar verpasst, sucht im Australischen Dollar einen Jump Across the Creek und ein Backup to the Edge of the Creek; die Gelegenheit bleibt, auch wenn das andere Paar schon vorausgelaufen ist.
 
 ## Funktionsweise
 
@@ -41,6 +50,11 @@ aktualisiert: 2026-10-26
 
 ## Beispiele
 
+- Bei Nokia stoppte Angebot im Jahr 2000 den Anstieg um 500 und erzeugte im März einen scharfen Ausverkauf in die Nähe von 350; die Unterstützung lag an den Punkten 1 bis 4, und die Rallyes davon wurden schwächer und stoppten nahe 540.
+- Ein kleinerer Arm entstand Ende 2004, als die Aktie im mittleren Abwärtskanal von etwa 115 auf unter 100 Anfang 2005 fiel, während um 110 eine Linie schwebenden Angebots blieb.
+- Der Sprung über diesen kleineren Arm lief etwa 10 Punkte von 98 auf 108 bei dramatischer Volumenausweitung.
+- Der Hauptarm lag Anfang 2005 knapp über 110 entlang der Hochs der Erholungsrally, wo der Angebotsfluss früher zu schnell und zu tief gewesen war; nach einem Spring zurück auf 100 wurde auch er auf weiterer Spanne und ausgeweitetem Volumen übersprungen.
+- Der Long wurde erst danach in der Nähe von 110 bis 115 eröffnet, mit Verkaufs-Stop knapp unter 100.
 
 ## Unterschiedliche Quellenpositionen
 

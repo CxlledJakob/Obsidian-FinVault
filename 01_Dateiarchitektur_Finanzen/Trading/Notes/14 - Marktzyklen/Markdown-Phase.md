@@ -30,6 +30,21 @@ aktualisiert: 2026-12-15
 - Ist die Distribution nahezu zu Ende, zeigen die kleinen Kauf- und Verkaufswellen gewöhnlich, dass die aktive Phase des Heruntermarkierens bevorsteht.
 - Im Tagesbeispiel beginnt dieser Übergang, wo die Kaufkraft erschöpft ist: die Rally stirbt in etwa einem Viertel der Zeit des vorherigen Anstiegs, und die folgenden Abwärtswellen werden nach Zeit und Punkten größer, bis hin zu 6 Punkten in 20 Minuten auf das Tief 377 um 14:55 Uhr.
 - Dieselbe Lesart der kleinen Wellen dient dazu, die Verkaufspunkte für die Schwingungen von 10 bis 20 oder mehr Punkten zu timen.
+- Im Pruden-Life-Cycle-Modell ist Markdown die mit IV bezeichnete Phase der S-Kurve, nach der Distribution, auf der Seite von Fear, Laggards und Odd-Lottern.
+- Weil jede Preisbewegung den Zyklus aus Akkumulation, Markup, Distribution und Markdown durchläuft, muss auch ein Abwärtstrend enden.
+- Die idealisierte Skizze zeigt die vier Phasen Akkumulation, Markup, Distribution und Markdown um einen primären Wachstumstrend; die untere Grafik ist ein künstlicher Linienchart der Preisbewegung in Trends und Trading Ranges.
+- Der Übergang von Phase zu Phase entspricht dem Verbinden der Punkte: A nach B ist der Aufwärtstrend, A nach C die Seitwärtsbewegung und A nach D der Abwärtstrend.
+- Auf der Abwärtsseite der Skizze ist das Angebot größer als die Nachfrage.
+- Phase E des Distributionsschemas ist die Markdown-Phase: die Aktie oder der Rohstoff verlässt die Trading Range, das Angebot hat die Kontrolle, und Rallyes sind gewöhnlich schwach.
+- Bis zu dieser Phase sollen die Longs geschlossen sein; aggressive Trader tragen Shorts und überwachen, wie sich die Kraft der Distribution abarbeitet.
+- Der Markdown beginnt nach den letzten Last Points of Supply, an denen die letzten Distributionswellen abgeladen werden.
+- Nach dem Bruch durch das Eis wird der Rallyversuch an der jetzt widerständigen Eisoberfläche gestoppt und trifft eine letzte Angebotswelle, bevor der Markdown einsetzt.
+- Die neun Verkaufstests definieren den Beginn dieses Abwärtstrends aus einer Topformation; das Bestehen aller neun bestätigt, dass die Markdown-Phase begonnen hat.
+- Bei AP Land wurde die Nachfrage-Linie DD im letzten Quartal 1999 endgültig durchbrochen.
+- In der Markdown-Phase liquidiert der Composite Man den Bestand weiter, nachdem er die Linie an der Spitze verteilt hat. Sie ist die vierte Phase des Merchandise-Zyklus nach Akkumulation, Markup und Distribution.
+- Den Großteil seines Verkaufs erledigt er auf dem Weg nach unten während der Markdown-Phase. Die nun bullischen Nachzügler bemessen das vermeintliche Schnäppchen danach, wie viele Punkte die Aktie vom jüngsten Hoch gefallen ist.
+- In diesem Abschnitt sind die Oberflächennachrichten und der Klatsch so bullisch, dass das Bild aus der Sicht des Composite Man bärisch ist.
+- Die S-Kurve des Life Cycle legt sich unter Akkumulation, Markup und Distribution. Die Markdown-Seite gehört zum Bärenzyklus der Figur 9.4, in der Composite Man und Publikum einander gegenläufig handeln.
 
 ## Funktionsweise
 

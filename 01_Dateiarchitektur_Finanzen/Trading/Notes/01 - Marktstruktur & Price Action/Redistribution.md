@@ -32,6 +32,11 @@ aktualisiert: 2026-12-15
 - Der Anstieg ab dem 6. März kann ein schaumiger Lauf oder sekundäre Distribution sein, vielleicht um Shorts zu fangen oder weiteres Long-Material abzuladen, das an den primären Distributionsniveaus von Dezember und Januar nicht verteilt werden konnte.
 - Sekundäre Distribution quer durch das spätere Top im März an der Linie 24 bestätigt die anfängliche Distribution quer durch die Linie 25, die einen möglichen Fall von zehn Punkten von 26 impliziert.
 - Die sporadischen Volumenschübe durch den Februar und die vergleichsweise großen Volumentage dazwischen haben nicht die Akkumulationsmerkmale, die von August bis November 1936 erschienen waren.
+- Konsolidierungen im laufenden Trend heißen Reakkumulation oder Redistribution, und auch für den Wiederbeginn des Abwärtstrends aus einer Redistribution fehlte ein den klassischen Verkaufstests gleichwertiger Satz.
+- Die klassischen Tests lassen sich nicht vollständig auf diese Zonen übertragen.
+- Weder das erreichte Aufwärtsziel noch der gebrochene Aufwärtsschritt sind notwendig relevant für die Analyse der Redistribution.
+- Eine Distribution nach einem Bullenmarkt-Anstieg kann ebenfalls mit Preliminary Supply und Buying Climax beginnen, deshalb trennt die Climax-Regel die Redistribution nicht eindeutig von der Reakkumulation.
+- Die neu eingeführten Tests sind für die Bullenseite ausgeführt und lassen sich umkehren, um die Bärenseite zu zeigen.
 
 ## Funktionsweise
 

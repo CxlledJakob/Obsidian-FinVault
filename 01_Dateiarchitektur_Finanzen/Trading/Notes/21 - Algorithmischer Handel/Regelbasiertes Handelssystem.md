@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Regelbasiertes Handelssystem
@@ -395,11 +395,26 @@ aktualisiert: 2026-12-14
 - Ein mechanischer Trader entwickelt Regeln, testet sie historisch und stellt das System auf Autopilot. Die Software zeigt Einstiege, Ziele und Stops, und er soll sie genau so platzieren. Ob er beim Plan bleibt oder die Signale verbiegt, ist eine andere Geschichte.
 - Ein diskretionärer Trader geht jeden Tag frisch an den Markt, prüft mehr Faktoren als ein mechanischer Trader, gewichtet sie zu verschiedenen Zeiten verschieden und ist näher an Änderungen des aktuellen Verhaltens.
 - Ein gutes diskretionäres System enthält bei aller Freiheit mehrere unverletzliche Regeln, besonders im Risikomanagement.
+- Das Spektrum läuft von nondiskretionär nach diskretionär: Black Box, mechanisches System, Decision-Support-System, diskretionäre Mustererkennung mit regelgeleiteten Checklisten und visuellen Schemata, subjektives Urteil und regelloses Improvisieren.
+- Konkret stehen der Primary Trend Projector als mechanisches System, das Life Cycle Model of Crowd Behavior als Decision Support und die Wyckoff-Methode als diskretionäre, regelbasierte Mustererkennung, visuell und analytisch.
+- Das Life Cycle Model ordnet Preis, Volumen, Sentiment und Zeit als voneinander unabhängige Dimensionen; ihre Indikatorwerte lassen sich zu einem umfassenderen Bild von Lage und wahrscheinlichem Trend zusammenziehen.
+- Weil der Markt dynamisch ist, kann an einer Stelle der Preis dominieren und das Sentiment zurücktreten, später das Sentiment; der Trader beurteilt die relativen Gewichte.
+- Das Decision-Support-System lässt sich zum halbmechanischen Pol schieben oder nur als Setup für Timing nutzen; zu starre Regeln nehmen den Flexibilitätsvorteil.
+- Ebene eins eines Decision-Support-Systems: Der Entscheider nutzt ein Modell, wie die Welt funktioniert, sammelt und korreliert Marktdaten; analytische, teils statistische Modelle bieten Timing-Wahlmöglichkeiten, und eine Optimierungsregel wählt den Kurs.
+- Ebene zwei verbindet visuelle Schemata, glockenförmige und S-förmige Kurven, mit analytischen Checklisten. Die Checklisten sind an jeder Position drei Ebenen tief und umfassen Checklist, Gewichtung und Entscheidungsschwelle.
+- Preis, Volumen, Sentiment und Zeit sind konzeptionell unabhängig, lassen sich quantifizieren und addieren und sollen so stärkere Kauf- oder Verkaufssignale geben.
+- Die Wyckoff-Methode verbindet rechtshemisphärische visuelle Chartmuster mit linkshemisphärischer Rechnung: Schemata für Akkumulation plus neun Kauf-Tests und Schemata für Distribution plus neun Verkaufs-Tests.
+- Der Primary Trend Projector ist vergleichsweise einfach und mechanisch; das umfassende Decision-Support-System ist komplex.
 
 ## Voraussetzungen
 
 - Benötigt werden Schätzwerte für Sigma und phi sowie der Einstiegspreis und die Prognose der Gelegenheit.
 - Ein richtiges System ist aufgeschrieben. Richard Weissmans Mechanical Trading Systems erörtert, den Persönlichkeitstyp zum Handelsstil zu passen.
+- Granvilles Baum von Indikatoren verteilte das Entscheidungsgewicht, damit nicht alles auf einem Ast lag, und trug in den weiten Trading Ranges der 1970er und frühen 1980er; der subjektive Zugang führte den Autor zum verhaltenswissenschaftlichen Life Cycle Model.
+- Ein Ingenieurkollege mit Spezialisierung auf Zuverlässigkeitsprüfung stufte die Wyckoff-Methode als solides Analysesystem und als gesamte Handelsphilosophie einschließlich Geldmanagement ein.
+- Man braucht mindestens ein unzweideutiges mechanisches System: Granville stellte die Dow-Theorie des Primärtrends voran, Ned Davis den 200-Tage-Durchschnitt der großen Indizes.
+- Der Autor misstraut dem bauchgesteuerten Vorgehen ohne System ebenso wie der automatischen Black Box, die Datenmengen oft uninformiert verarbeitet.
+- Wer das Modell zum nondiskretionären Ende schieben will, soll Kirkpatrick und Dahlquist, Kapitel 22, System Design and Testing, konsultieren.
 
 ## Anwendung im Trading
 
@@ -498,6 +513,10 @@ aktualisiert: 2026-12-14
 - Marktbedingungen ändern sich, und mechanische Systeme kommen aus dem Tritt und verlieren Geld. Der Markt ist eine Menschenmenge und kein physikalisches Gebilde.
 - Mechanische Methoden können helfen, Handelsentscheidungen müssen die Psychologie berücksichtigen.
 - Bevor echtes Geld eingesetzt wird, ist das System zu testen, eigenes oder gekauftes. Nur das manuelle Ein-Balken-Testen kommt der echten Entscheidung nahe. Ein schöner Ausdruck bereitet nicht auf fünf Verluste in Folge vor.
+- Faktenwissen ersetzt nicht Urteil und Geschick. Bis heute gibt es keine verlässliche vollständige wissenschaftliche Technik, die diese persönlichen Elemente ersetzt. Schlecht gehandhabte Fakten führen nur zu schlechten Entscheidungen.
+- Für den Trader hat der Gebrauch der Charts Vorrang vor den bloßen Daten darin, auch bei Point-and-Figure-Charts.
+- Behavioral-Finance-Modelle sollen die Vielzahl der Indikatoren auf eine handhabbare Zahl eindampfen und Systeme meiden, die im Backtest glänzen und live explodieren.
+- Zu den offenen Spannungen gehören mechanisch gegen urteilend, Setup gegen Trigger gegen Follow-through, rechtes Großbild gegen linke Analyse und das Lebenszyklusmodell gegen Data-Mining.
 
 ## Beispiele
 

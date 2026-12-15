@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Standardabweichung
@@ -505,6 +505,9 @@ aktualisiert: 2026-12-14
 - Für mehrperiodiges Wachstum fragt Thorp nach Portfolios, bei denen kein anderes zugleich eine höhere erwartete Wachstumsrate und eine niedrigere Varianz der Wachstumsrate hat. Er bildet die zulässigen Portfolios in die Ebene aus Standardabweichung der Wachstumsrate und erwarteter Wachstumsrate ab.
 - Für die Fractional-Kelly-Schar steigt mit dem Faktor c von 0 bis 1 sowohl die erwartete Wachstumsrate als auch die Streuung der Wachstumsrate. Darüber fällt die erwartete Rate und die Streuung steigt weiter.
 - Die schließlich enorme Streuung der Vermögensstände ist die Vergrößerung kleiner Unterschiede der Wachstumsrate durch den Zinseszins. Im Fall zweier Ausgänge ist diese Streuung bei den Fractional-Kelly-Strategien mit c von 0 bis 1 am kleinsten.
+- Die Adopterkategorien des Lebenszyklusmodells entstehen, indem von der mittleren Adoptionszeit Standardabweichungen abgetragen werden. Die Zeit, zu der ein Einzelner eine Innovation annimmt, ist stetig und wird in fünf Kategorien geteilt.
+- Innovatoren umfassen 2,5 Prozent, frühe Adopter 13,5 Prozent, die frühe Mehrheit 34 Prozent, die späte Mehrheit 34 Prozent und die Nachzügler 16 Prozent.
+- Die Teilungsmarken der Abbildung liegen bei x minus 2 Standardabweichungen, x minus einer Standardabweichung, beim Mittel x und bei x plus einer Standardabweichung.
 
 ## Voraussetzungen
 

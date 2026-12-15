@@ -19,6 +19,7 @@ aktualisiert: 2026-12-15
 ## Kurzdefinition
 
 - Der letzte Angebotstest nach der Akkumulation prüft, ob der Restverkauf in den Preisen unmittelbar vor dem Ausbruch absorbiert ist.
+- Der Last Point of Supply folgt dem Test der Unterstützung auf einer Sign of Weakness: ein schwacher Rallyversuch auf enger Spanne zeigt, wie schwer dem Markt ein weiterer Anstieg fällt.
 
 ## Kernaussagen
 
@@ -30,6 +31,14 @@ aktualisiert: 2026-12-15
 - Diese letzte Ausbeulung nutzt eine vorübergehend überverkaufte Lage, die Deckung von Shorts und neue Käufe von Floor-Tradern, die einen schnellen Long-Gewinn sehen, um die Kampagne möglichst schnell zu beenden.
 - Mit diesen Zeichen fortschreitender Schwäche wird nicht erwartet, dass die Bullen den Widerstand um 415 überwinden.
 - Auf der späteren Rally von 12 Punkten nach 413 kommt erneut Angebot, und über 410 bildet sich eine neue Angebotslinie, bevor der Index auf 390 fällt.
+- Das Volumen am Last Point of Supply kann leicht oder schwer sein und damit schwache Nachfrage oder beträchtliches Angebot zeigen.
+- An diesen Punkten werden die letzten Distributionswellen abgeladen, bevor der Markdown beginnt.
+- Sie sind gute Stellen, einen Short zu eröffnen oder bereits Gewinn bringende Shorts aufzustocken.
+- Die Rally zurück zu Punkt 11 nach der Sign of Weakness ist für den bullischen Fall gewöhnlich nicht überzeugend und hat weniger Spanne oder weniger Volumen.
+- Punkt 11 ist die letzte Gelegenheit, verbliebene Longs zu schließen, und die erste einladende Short-Gelegenheit.
+- Noch besser ist die Rally, die Punkt 11 testet, weil verminderte Spanne und Volumen einen enger definierten Gefahrpunkt geben können.
+- In Phase D sind die Rallyes an den Punkten 13, 15 und 17 weitere Last Points of Supply vor dem Markdown und die besten Gelegenheiten für den ersten oder für zusätzliche Shorts.
+- Nach dem Bruch durch das Eis stoppt der Rallyversuch an der Eisoberfläche, die jetzt Widerstand ist, und trifft dort eine letzte Angebotswelle.
 
 ## Funktionsweise
 
@@ -51,6 +60,12 @@ aktualisiert: 2026-12-15
 
 ## Beispiele
 
+- Bei Nokia erreichte die Rally von Punkt 4 die horizontale Widerstandslinie nicht, das Volumen schrumpfte deutlich, und der Preis hielt im Juli nahe demselben Niveau 500 wie das Preliminary Supply vom März und April.
+- Diese Stelle ist der Last Point of Supply für den möglichen Abschluss einer wichtigen Distributionslinie.
+- Nach dem Bruch um 425 stoppte die erste Rally am zweiten Last Point of Supply und die zweite am dritten, etwa auf dem Niveau des Preliminary Supply und des ersten Last Point of Supply.
+- Diese späteren Punkte erweitern das mögliche Ausmaß des Angebotsmusters und damit das Potenzial für einen größeren Rückgang.
+- Bei diesen Tests wirkte das Eis, das zuvor Unterstützung war, als Widerstand.
+- Nokia fiel danach bis 2004 unter 100.
 
 ## Unterschiedliche Quellenpositionen
 

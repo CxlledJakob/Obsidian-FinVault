@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Entscheidungsjournal
@@ -68,6 +68,9 @@ aktualisiert: 2026-12-14
 - Die Wahrheit über Wunschdenken steht in den Handelstagebüchern und in den Equity-Kurven; an den Märkten gibt es keine Spickzettel.
 - Das Tagebuch ist neben den Prinzipien der Anonymen Alkoholiker und strengen Money-Management-Regeln Teil des psychologischen Sicherheitsnetzes und dient dem Lernen aus Fehlern und aus Erfolgen.
 - In der frühen Handelskarriere kann die Analyse der eigenen Person ebenso viel Energie verlangen wie die Analyse der Märkte.
+- Die Entwicklung der Low-Risk-Ideen ist schriftlich festzuhalten. Diese Aufzeichnung wird für die tägliche Nachbesprechung und die periodische Überprüfung gebraucht.
+- Ein Handelsfehler hat nichts mit Verlusten zu tun. Ein Fehler heißt, die eigenen Handelsregeln und den Handlungsplan nicht zu befolgen.
+- Fehler, die beim Geldverdienen passieren, verdienen besondere Aufmerksamkeit. Einmal ungestraft gegen die Regeln zu handeln macht dasselbe Verhalten nicht beim nächsten Mal sicher.
 
 ## Funktionsweise
 
@@ -78,6 +81,13 @@ aktualisiert: 2026-12-14
 - Emotionalen Wörtern und Formulierungen, die im Selbstgespräch wiederkehren, gilt besondere Aufmerksamkeit. Sie sind von den Kernschemas geformt.
 - Die dritte Spalte beschreibt, was aus dem Selbstgespräch folgt: die Gefühle und die Handlungen, persönlich und in Geld. Wütende perfektionistische Gedanken können dazu führen, für den Tag aufzuhören und zu schmollen, und damit Gelegenheit und das Lernen über den aktuellen Markt zu verpassen, oder zu Rachetrades, die noch mehr Geld verlieren.
 - Die häufigste Schwäche solcher Journale ist, dass die Einträge nicht konkret genug sind und entscheidende Details und damit das Verständnis fehlen.
+- Nach einem Regelverstoß unterbleibt die Selbstanklage mit Formeln wie hätte und könnte. Stattdessen wird der Vorsatz gefasst, den Fehler nicht zu wiederholen.
+- Der Trade wird im Geist wiederholt. Vor dem Fehler lag ein Entscheidungspunkt mit mehreren Optionen. Man geht zu diesem Punkt zurück und prüft die Optionen.
+- Für jede mögliche Option wird das Ergebnis bestimmt, das sie gehabt hätte. Mindestens drei gute Wahlmöglichkeiten werden angesetzt und mental geprobt, damit keine erzwungene oder zu enge Wahl übrig bleibt.
+- Sind mindestens drei Optionen mit günstigem Ergebnis gefunden, werden sie mental für künftige ähnliche Lagen geprobt. Danach ist die Wahl in der ähnlichen Lage leicht.
+- Wurden die Regeln befolgt, gibt es am Ende der Nachbesprechung Anerkennung. Wurden sie befolgt und dabei Geld verloren, gibt es sie doppelt: Der Verlust ist dieses Mal da, langfristig macht die Regelbefolgung Geld. Fehler erzeugen keine langfristig konsistenten Gewinne.
+- Nach der Analyse des Tages wird er schriftlich zusammengefasst. Fehler und die neuen Wahlmöglichkeiten für diese Lage werden aufgeschrieben und für die periodische Überprüfung gebraucht.
+- Die tägliche Nachbesprechung dauert nicht mehr als 5 oder 10 Minuten, wird jeden Tag gemacht und ist eine der wichtigsten der zehn Aufgaben. Danach wird der Handelstag zurückgelassen.
 
 ## Voraussetzungen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-15
 ---
 
 # Time Stop
@@ -63,6 +63,8 @@ aktualisiert: 2026-11-05
 - Ein zeitbasiertes Sicherheitsventil muss die Periodizität des gehandelten Zyklus berücksichtigen. Ein Monatszyklus besteht meist aus 10 Bars aufwärts und 10 Bars abwärts, die erwartete Haltedauer ist also etwa 10 Bars; ist man nach etwa der Hälfte nicht im Gewinn, sollte man wahrscheinlich mit Verlust aussteigen.
 - Aggressiver ist eine Quick-out-Regel: Ist der Trade in den ersten ein oder zwei Bars nicht profitabel, wird ausgestiegen und auf eine bessere Gelegenheit gewartet.
 - Für das Sicherheitsventil eines Verlusttrades gibt es zwei Optionen: Ausstieg nach Preis oder nach Zeit im Trade.
+- Dritte Überzeugung zum Abbruch: Ist die Zeit gegen die Position, sollte man wahrscheinlich in einer besseren Position sein und steigt aus.
+- Der primäre Vorteil des Spekulanten ist, dass er zu keinem bestimmten Zeitpunkt im Markt sein muss. Er steigt nur ein und bleibt nur drin, solange das voll vorteilhaft ist.
 
 ## Risiken und Grenzen
 

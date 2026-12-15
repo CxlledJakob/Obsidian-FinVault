@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Seitwärtsmarkt
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-14
 - Ein Seitwärtsmarkt, auch Balancing-, Bracket-, range-bound- oder Trading-Markt, besteht aus mehreren Tagen mit überlappenden Ranges.
 - Ein Bracket-Markt ist ein Markt in Balance: die aktuelle Information ist aufgenommen, langfristige Käufer und Verkäufer teilen ein Wertempfinden, und der Markt wartet auf neue Information.
 - In einer Trading Range stoppen die meisten Rallyes ungefähr am selben Hoch, und die Rückgänge laufen ungefähr am selben Tief aus.
+- Neben Bullenmarkt und Bärenmarkt wird ein Trading-Range-Markt als dritter Primärtrend angenommen.
 
 ## Kernaussagen
 
@@ -176,6 +177,10 @@ aktualisiert: 2026-12-14
 - Es ist normal, dass Preise innerhalb eines gut gezeichneten Kanals bleiben. Nur ungewöhnliche Ereignisse drücken sie hinaus.
 - Der Kanal markiert die normalen Grenzen von Massenoptimismus und Massenpessimismus.
 - Profis handeln in dieser Lage gegen Abweichungen und für die Rückkehr zur Normalität, statt Ausbrüche zu jagen.
+- Nach der Moving-Average-Regel ist alles ein Trading-Range-Signal, was nicht die Bedingung erfüllt, dass mindestens zwei der drei Dow-Durchschnitte über ihrer steigenden oder unter ihrer fallenden 200-Tage-Linie liegen.
+- Definiert ist dieser Markt durch Indizes mit gemischten Signalen über und unter den gleitenden Durchschnitten und durch Indizes, die seitwärts oder gegen den vorangegangenen Primärtrend laufen.
+- In einer langgezogenen Trading Range, manchmal Dow Theory Line genannt, ist long und short an den Wendepunkten der Handel im Einklang mit diesem Primärtrend.
+- Als drittes, weniger wahrscheinliches Szenario bei laufendem bestätigtem Bullenmarkt kann eine Umkehr oder ein seitwärts laufender Markt an die Stelle der beiden bullischen Verläufe treten.
 
 ## Risiken und Grenzen
 

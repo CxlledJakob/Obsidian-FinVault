@@ -79,6 +79,12 @@ aktualisiert: 2026-12-15
 - Bei Allied Chemical zeigte der Anstieg auf 55, dass die Winkelbildung des Abstiegs vom Märztop bei 87 gebrochen war.
 - Bei American Telephone war nicht die Breite der Formation um 72 bis 76 entscheidend, sondern der angezeigte Bruch der langen Bärenmarkt-Linie nach oben: schon das Berühren von 80 hätte die diagonale Liquidierungsformation verlassen. Der 3-Punkt-Chart brach diese Schrittlänge erst bei 83 auf dem Weg vom Julitief 1932.
 - Ein Verkaufs-Test ist der gebrochene Aufwärtsschritt: Unterstützungslinien sind verletzt, gelesen am Vertikal- oder Figure-Chart.
+- Nach überkauften Zuständen bei A und C schwächt der Trend bei D, und der definitive Bruch der Aufwärtstrendlinie liegt im Rückgang nach E.
+- Die Punkte 1, 2 und 3 zeigen die Umkehr von aufwärts nach abwärts mit tieferen Gipfeln: 1 und 3 liegen unter dem Hoch bei 2.
+- Ist die aus dieser Umkehr definierte Unterstützungslinie durchstoßen, wird sie zur Widerstandslinie, an der Rallys nach unten abgewiesen werden.
+- Ein Trend bleibt in Kraft, bis definite Zeichen das Ende anzeigen; häufiger als die sofortige Umkehr folgt auf das Stoppen zuerst eine Trading Range.
+- Bei Micron wurde nach dem Bruch der Aufwärtstrendlinie ausgestiegen, weil der zweite Rallyversuch nach 18 Dollar nur leichtes Volumen und eine enge Preisspanne hatte.
+- Vor diesem Bruch hatte der Preis das Ziel von 28 bis 32 nicht erreicht und war bereits gestoppt und umgekehrt.
 
 ## Funktionsweise
 
@@ -88,6 +94,9 @@ aktualisiert: 2026-12-15
 
 ## Anwendung im Trading
 
+- Der Ausstieg um 46 bis 48 Dollar kann durch den Bruch einer steilen Trendlinie ausgelöst werden, die entlang der Tiefs des Kanals liegt, der zwei Wochen vor Punkt 2 beginnt und scharf aufwärts bis Ende Dezember oder Anfang Januar läuft.
+- Die ausgedehnten Hinweise dafür waren abnehmendes Volumen auf der Rally und sich verkürzende Aufwärtsstöße.
+- Außer der Ausstiegsstrategie 2 gab es in diesem Fall kein anderes Wyckoff-Prinzip, auf das zu handeln war.
 
 ## Regeln und Kriterien
 
@@ -96,11 +105,18 @@ aktualisiert: 2026-12-15
 - Ein klassisches KST-Verkaufssignal ist ein negatives Kreuzen des KST mit seinem gleitenden Durchschnitt, bestätigt durch den Preis über ein Kreuz gleitender Durchschnitte oder einen gültigen Trendlinienbruch.
 - Der MACD wird nach dem Text am besten über Verletzungen von Trendlinien und über Kreuze der Overbought- und Oversold-Marken gedeutet.
 - Trendlinienanalyse gehört zu den Deutungsverfahren des KST, zusammen mit Kreuzen gleitender Durchschnitte und Divergenzen.
+- Bullisches Potenzial wird erkannt, wenn die Abwärtstrendlinie durch fallende Hochs nach oben durchstoßen wird; bärisches Potenzial, wenn die Aufwärtstrendlinie durch aufsteigende Böden nach unten durchstoßen wird.
+- Ein Trendlinienbruch hat mehr Autorität, je länger die Linie besteht und je mehr Wendepunkte sie verbindet; je stärker diese zwei Bedingungen, desto eher wirkt die Linie danach als Unterstützung oder Widerstand.
+- Eine Abwärtsumkehr ist definiert, wenn nach steigenden Preisen kein neues Hoch entsteht und danach der jüngste Boden nach unten durchstoßen wird; eine Aufwärtsumkehr, wenn nach fallenden Preisen kein neues Tief entsteht und danach das jüngste Rally-Hoch nach oben durchstoßen wird.
+- Signale, die nicht durchhalten und bald durch eine Umkehr in der ursprünglichen Richtung aufgehoben werden, sind Whipsaws.
+- Die Bestätigung einer Trendverletzung liegt in der Ausweitung des relativen Volumens, weil Volumen mit dem Trend geht, besonders in Bullenmärkten.
+- Der gemeinsame Bruch durch Dow Industrials, Transports, Utilities, S&P und NASDAQ hat wesentlich mehr Gewicht als ein einzelner Index.
 
 ## Risiken und Grenzen
 
 - Preisumkehren fallen immer wieder nicht mit den Umkehren des Trendindikators zusammen; auf jedes nachträglich gut gewählte Beispiel findet er mindestens zwei, in denen die Trendumkehr nicht rechtzeitig erkannt wurde.
 - Nennt man einen Trendindikator und ein Beispiel, wie er den Trend definiert, zeigt er zwei Beispiele, in denen er schnell versagte.
+- Eine zu steil gelegte Trendlinie wird bald gebrochen und verliert damit ihre Wirkung, den künftigen Trend zu definieren.
 
 ## Beispiele
 

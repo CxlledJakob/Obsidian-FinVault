@@ -127,6 +127,12 @@ aktualisiert: 2026-12-15
 - Die Pattstellung am Scharnier löst sich nach oben, wenn die Kurse durch das Vormittagshoch stoßen und die Aktivität beim Anstieg durch die früheren Tops zunimmt. Dann haben die Bullen genug Gefolgschaft, um die Bären zum Rückzug zu zwingen.
 - Am Morgen des 29. August brechen die Bullen die Widerstandslinie und drücken die Summe der fünf Führer auf ein neues Hoch bei 421. Publikum und Boardrooms lesen den Bruch als Sieg und erschöpfen die restliche Kaufkraft.
 - Die Führer geben den ganzen Gewinn der ersten Ausbeulung bei noch sehr hohem Volumen und sehr hoher Aktivität sofort wieder ab. Der Bruch hält nicht und markiert den Höhepunkt des Anstiegs.
+- Im Koordinieren von Balken- und Figure-Chart ist die Action der Ausbruch über die jüngste Handelsspanne, im Beispiel bei 77 Dollar um den 15. August.
+- Der Test ist der Rücklauf zum Ausbruchspunkt, im Beispiel bei 72 Dollar, und das Ende dieses Rücklaufs ist der Last Point of Support.
+- Im Merrill-Lynch-Chart bewiesen Ausbruch und Test, dass der Aufwärtstrend aus der Spanne von 65 bis 72 Dollar nach dem Anstieg von 54 auf 81 Dollar wieder aufgenommen wurde.
+- Auf der Kaufseite liefert Wyckoff Jumps und Backups, also Ausbrüche und Rückläufe, entlang der Oberkante einer Trading Range.
+- Auf der Verkaufsseite, am unteren Rand eines Distributionsmusters, liegen der Breakdown und sein Test.
+- Ist die Position in der Kaufzone aufgebaut und verlassen Aktie oder Markt die Basis, läuft der Anstieg weiter, weil neue Gruppen Kaufkraft auf die begrenzte verfügbare Menge bringen.
 
 ## Funktionsweise
 
@@ -148,6 +154,12 @@ aktualisiert: 2026-12-15
 - Der initiale Schutz-Stop-Loss wird einen Tick unter beziehungsweise über dem Swing-Hoch oder Swing-Tief platziert, das vor dem Einstieg entstanden ist.
 - Das Prinzip ist, dass die Bedingungen für eine Umkehr oder eine Trendfortsetzung erfüllt sind und der Trade eingegangen wird, wenn der Markt ein Swing-Hoch oder Swing-Tief in der erwarteten Trendrichtung über- oder unterschreitet.
 - Ein Breakaway-Gap entsteht, wenn der Preis aus einer Trading Range ausbricht.
+- In Tabells Schilderung der Pools vor 1929 folgt der Breakout auf die Markup-Phase, nachdem der Pool alles akkumuliert hat, was er akkumulieren konnte, und geht der Liquidation mit enormem Gewinn voraus.
+- Die Action ist der Ausbruch über die jüngste Trading Range, im Merrill-Lynch-Chart bei 77 Dollar um den 15. August; der Test ist der Rücksetzer auf den Ausbruchspunkt bei 72 Dollar.
+- Dieser Endpunkt bei 72 Dollar ist der Last Point of Support, von dem die Ursache auf dem Figure Chart gemessen und eine Long-Position eröffnet wird.
+- Die Zählung entlang der 72-Dollar-Linie des Ein-Punkt-Umkehrcharts ergab eine Aufwärtsprojektion von 27 Punkten und ein Ziel von 92 bis 99 Dollar.
+- Zuerst wird auf dem Balkenchart der Abschluss der horizontalen Formation über Action und Test erkannt, danach wird auf dem Figure Chart gezählt.
+- Nach dem panischen Abverkauf und der Akkumulation bei niedrigen Kursen führt der Composite Operator den Ausbruch nach oben bei gutem Volumen an und beginnt damit die Markup-Phase.
 
 ## Voraussetzungen
 
@@ -313,6 +325,15 @@ aktualisiert: 2026-12-15
 - Die abgebildete Long-Signallage lautet EMA-Durchdringung oder Aufwärtsausbruch.
 - Eine Kauforder einen Tick über dem Hoch des Vortags wird zum Long, sobald die Rally dieses Hoch ausnimmt.
 - Wird der Buy-Stop nicht berührt, wird er am nächsten Tag auf einen Tick über den letzten Kursbalken gesenkt und täglich weiter nachgezogen, bis der Einstieg erfolgt oder der Wochenindikator das Kaufsignal aufhebt.
+- Im unteren linken Quadranten des Life-Cycle-Modells, der Akkumulation, soll jeder Ausbruch nach oben mit hohem Volumen gekauft werden; erscheinen die Umstände des oberen rechten Quadranten, der Distribution, nicht.
+- Der Ausbruch des Preises über ein zentrales Widerstandsniveau gehört zu den Werkzeugen, die einen Wendepunkt anzeigen.
+- Der gemeinsame Durchbruch von Trendlinien oder Wendepunkten durch Dow Industrials, Transports, Utilities, S&P und NASDAQ hat wesentlich mehr Gewicht als die Bewegung eines einzelnen Index.
+- Ein Ausbruch aus einer Trading Range in beide Richtungen ist gültig, wenn schweres Volumen und ein weiter Preisspread ihn begleiten; die weitere Bewegung läuft wahrscheinlich in der Ausbruchsrichtung, und Markup oder Markdown ist bestätigt.
+- Der vierte Schritt der Wyckoff-Methode prüft die Bereitschaft der Aktie, sich zu bewegen, reiht die Titel nach Präferenz und wendet die neun Tests für Kauf oder Verkauf an, an Balken- und Point-and-Figure-Charts.
+- Gekauft wird nicht der Ausbruch selbst, sondern der Pullback-Test nach einem Sign of Strength.
+- Für die Reakkumulation ist der Bruch der horizontalen Widerstandslinie an der Oberkante der Trading Range der Kauf-Test anstelle des erreichten Abwärtsziels.
+- Erscheint ein Keil oder ein Dreieck, wird beim bedeutenden Preis- und Volumenbruch der Widerstands- oder Unterstützungslinie eingestiegen.
+- Punkte, die als Jump und Backup gelesen werden, sind legitime Stellen für einen Long.
 
 ## Risiken und Grenzen
 
@@ -366,6 +387,13 @@ aktualisiert: 2026-12-15
 - Die scharfe Rally vom 14. Juni durchstieß die Linie bei D entschieden und lenkte die Aufmerksamkeit auf einen möglichen Trendwechsel.
 - Am 9. Juli stand die Aktie im toten Punkt des breiten Apex aus A-L und H-K bereit, aus dieser Scharnierlage in einem schnellen Mark-up auszubrechen.
 - Auf dem Figure Chart wurde die Abwärtslinie A-B-C scheinbar entschieden durchstoßen, während der Vertikalchart die Rally bei G an der Supply Line als technischen Rebound gestoppt zeigte; bei Widerspruch gilt der Vertikalchart.
+- Bei Nokia hätte ein Long auf dem Pullback nach dem Jump über den kleineren Creek um 104 eröffnet werden können, mit Stop unter der Unterstützung um 95; ein Schüler der Methode nimmt ihn typischerweise nicht, weil der Hauptarm des Creek noch vorne liegt.
+- Der Einstieg nach dem Sprung über den großen Creek und dem Backup lag in der Nähe von 110 bis 115, mit Verkaufs-Stop knapp unter 100.
+- Bei der San Francisco Company waren die Punkte 15 und 16 sowie 17 und 18 Jumps and Backups.
+- Der Bruch des Widerstands bei 31 Dollar auf dem Weg zu Punkt 22 auf weiter Aufwärtsbewegung und ausgedehntem Volumen erfüllte den Test der gebrochenen Widerstandslinie.
+- Der Ausbruch aus dem Keil durch die fallende Linie, die die Punkte 27 und 30 verbindet, erfüllte denselben Test erneut.
+- In der zweiten Aktion hat der Markt alle auf dem Chart sichtbaren Widerstandspunkte überwunden und ist in eine Markup-Phase eingetreten. Das Sign of Strength mit weiter Spanne und schwerem Volumen Ende September und Anfang Oktober bestätigte den Kauf der ersten Sequenz.
+- Auf dem Rücklauf-Test oder an jedem Tag danach konnte ein zweiter Kauf gelegt werden.
 
 ## Unterschiedliche Quellenpositionen
 

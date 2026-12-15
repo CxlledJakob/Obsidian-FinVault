@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-15
 ---
 
 # Seitwärtstrend
@@ -27,6 +27,9 @@ aktualisiert: 2026-11-29
 - Beim Lesen hilft der eigene Zeithorizont, ob stündlich, täglich, wöchentlich oder monatlich.
 - Abbildung 5.14 des Nikkei von Anfang 1980 bis Anfang 1997 kennzeichnet trendfreie Abschnitte als No Trend.
 - Unterstützung und Widerstand spielen auch in diesen Trends eine Schlüsselrolle.
+- Preise laufen in Trends aufwärts, abwärts oder seitwärts; die Arbeitshypothese ist, dass sie fortsetzen, was sie getan haben.
+- Im Gleichgewicht von Angebot und Nachfrage entsteht ein seitliches Zickzack oder eine horizontale Trading Range.
+- Kurze Gleichgewichtsphasen zwischen Angebot und Nachfrage markieren häufig den Wendepunkt zwischen Bullen- und Bärenwellen oder zwischen Bären- und Bullenwellen.
 
 ## Funktionsweise
 

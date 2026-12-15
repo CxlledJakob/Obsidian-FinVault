@@ -216,6 +216,20 @@ aktualisiert: 2026-12-15
 - Auch wenn die Aktie nicht gegen einen läuft, sondern nur liegen bleibt, ist es von Nachteil, sich festzuhängen. Das gebundene Kapital wirft keinen Gewinn ab und steht nicht dort zur Verfügung, wo es Gewinn bringen kann.
 - Es ist gefährlich, an einer einzelnen Anzeige festzuhalten, hier am Figure-Chart-Ziel 30, unter Ausschluss anderer kontrollierender, abwandelnder oder widersprechender Anzeigen.
 - Die Rally am 30. Dezember auf weniger als der Hälfte des vorherigen Tagesumsatzes, gelesen mit den anderen vorläufig bärischen Symptomen, führt dazu, die Folgerung des Figure Charts ernsthaft zu bezweifeln.
+- Wer die Daten interpretiert, bildet eine Meinung, die alle folgenden Operationen stark beeinflusst. Bei einem bärischen Bias laufen die meisten Trades auf der Short-Seite, selbst in einem großen Bullenmarkt.
+- Die meisten Trader erheben Daten und springen im selben Zug zum Schluss, statt die Datenerhebung erst vollständig abzuschließen.
+- Der schlimmste Fehler in der Überwachungsphase ist, die Daten nach den eigenen Erwartungen zu rationalisieren und zu verzerren. Wer Signale nach seinen Erwartungen deutet, erfüllt diese Aufgabe nicht.
+- Man gerät in Schwierigkeiten, indem man sieht, was man glaubt, statt zu glauben, was man sieht. Verbale Fehlsignale füllen den Kopf, und man überzeugt sich, der Chart zeige, was man finden sollte: Man sieht, was man hören will.
+- Die linke Hemisphäre kommt mit unvollständiger Information schlecht zurecht. Sie schiebt neue Daten in schon bestehende Kategorien, ignoriert, was nicht passt, und neigt dazu, Annahmen nicht infrage zu stellen.
+- Die tödlichste Falle ist, dass bewährte Indikatoren nicht mehr verlässlich sind und man es noch nicht weiß. Sagen sie überkauft oder überverkauft, wird jede Grafik ausgefiltert, die dieser verbalen Marke widerspricht.
+- Pruden hatte einen bärischen Bias, suchte deshalb immer ein Top und eine Short-Gelegenheit, tat sich mit Longs schwer und blieb in Longs nur schwer drin.
+- Bei TEC MAN führte die Einfärbung der Volumensäulen nach dem Sentiment, blau bullisch und rot bärisch, zu gegenteiligen Signalen. Mehr entgegenlaufende Farbe, etwa mehr Blau in einem fallenden Markt, konnte zum Shorten in einen Aufwärtstrend oder zum Kaufen in einen Abwärtstrend verleiten.
+- Die überarbeitete TEC-MAN-Fassung begrenzt das Sentiment auf den Tagesschluss und eine Farbe je Säule: jeder Schlusstag abwärts rot, jeder Schlusstag aufwärts blau.
+- Selbst der Composite Man des 21. Jahrhunderts kann sich von der verbalen, dominanten Hemisphäre einreden lassen oder eingeredet bekommen, im Chart etwas zu sehen, das nicht wirklich da ist.
+- Das Gegenmittel gegen Sehen, was man glauben will, statt Glauben, was man sieht, ist, die Charts zu invertieren und die Korrekturen aus dem Chartlesen im R-Mode zu nutzen. Das hilft bei der Aufgabe, eine Low-Risk-Idee zu identifizieren.
+- Tharp schließt aus seiner Forschung, dass die Entscheidungsstrategien erfolgreicher Trader mit visueller Information beginnen. Vor der formalen technischen Analyse steht eine frische Sicht, nicht mit Worten verunreinigt.
+- In der Markdown-Phase sind Oberflächennachrichten und Klatsch so bullisch, dass der Trader sich davor hüten muss, vom wahren Bild abgelenkt zu werden, das der Wyckoff-Composite-Man sieht, nämlich einem bärischen Bild.
+- Die nun bullischen Nachzügler bemessen vermeintliche Schnäppchen danach, wie viele Punkte die Aktie von ihrem jüngsten Hoch gefallen ist.
 
 ## Funktionsweise
 
@@ -230,6 +244,11 @@ aktualisiert: 2026-12-15
 - Anleger mit Bestätigungsfehler, die jüngere Kursbewegungen als repräsentativ für die Zukunft nehmen, investieren mehr in zuletzt starke und weniger in schwache Papiere; das verstärkt Preistrends und führt zu ihrer Fortsetzung.
 - Friesen, Weller und Dunham entwickelten 2009 ein Bestätigungsfehler-Modell, das den Erfolg technischer Handelsregeln auf vergangenen Kursmustern erklärt.
 - Zusammen mit Anchoring hält der Bestätigungsfehler Preise davon ab, wahre Werte zu spiegeln, und ergänzt Herding und den Dispositionseffekt.
+- Ist man long oder short, ist man kein unvoreingenommener Beobachter mehr: Als Long liest man neue Meldungen, Charts und Statistiken tendenziell bullisch, als Short dieselben Daten bärisch, und rationalisiert die Position.
+- Rationalisierung liegt vor, wenn gehandelt oder nicht gehandelt wird aus Gründen, die stichhaltig, objektiv und annehmbar scheinen, während die wirklichen Gründe ganz andere sind.
+- Steigt eine als Gewinner erkannte Aktie, werden Ausreden erfunden, nicht zu handeln, etwa die Put-Call-Ratio, eine Statistik des Handelsministeriums oder die Hoffnung, der nächste Quartalsbericht werde die Aktie bestätigen.
+- Fällt die Aktie nach dem Einstieg, werden die ersten Punkte ignoriert und die nächsten zwei oder drei mit einem trägen Markt wegrationalisiert; ein unerwartet schlechter Gewinnbericht wird als Erleichterung gelesen, weil die schlechte Nachricht endlich draußen sei.
+- Der Fehler kann verstärkt werden, indem beim weiteren Fallen zusätzliche Stücke gekauft werden, um den Mut der Überzeugung zu zeigen.
 
 ## Voraussetzungen
 
@@ -252,6 +271,8 @@ aktualisiert: 2026-12-15
 - Kommentar von denen suchen, denen man am meisten widerspricht, und fragen, was man am Markt sähe, wenn dieser Kommentar sich als richtig erweist.
 - Ein Gerechtigkeitsschema sagt, Märkte sollten fair sein, Gelegenheit bieten oder sich verhalten wie in der Vergangenheit. Wer sich darin einschließt, öffnet sich für Frustration und Enttäuschung und verarbeitet die tatsächliche Marktaktivität nicht mehr objektiv.
 - Trader werden unruhig und schäumen über Märkte, die sich nicht bewegen, springen auf jedes neue Hoch oder Tief in der Hoffnung auf den Ausbruch und finden den Markt zurück in der langsamen Range.
+- Der Chart wird auf den Kopf gestellt und angesehen, ohne ihn sofort zu benennen. Drängt sich ein erster Schluss auf, werden mindestens eine zweite und eine dritte Alternative erzwungen, und die Bilder werden über Nacht dem Unbewussten überlassen. Die Antwort kann der ursprünglichen Annahme widersprechen und trotzdem treffend sein.
+- Auf den Kopf gestellt und von der Rückseite gegen das Licht gelesen, wird aus dem Bärenmarkt ein Bullenmarkt. Oft wird dann eine frühere Bewegung im Trend sichtbar, die ausgeblendet war, oder eine Unterstützung oder ein Widerstand, den die linke Hemisphäre als überflüssig abgeschaltet hatte, weil man zu wissen glaubte, was für ein Markt es ist.
 
 ## Regeln und Kriterien
 
@@ -283,6 +304,9 @@ aktualisiert: 2026-12-15
 - Mit dem Hype aus Fernsehen und Experten-Newslettern wird das unausweichlich, und das Gehirn blendet die Wahrheit aktiv aus.
 - Besonders anfällig sind Methoden mit drei Merkmalen: einer ausgearbeiteten Kausalgeschichte, hoher Kraft zur nachträglichen Anpassung vergangener Verläufe und fehlender Fähigkeit zu falsifizierbaren Prognosen; genannt werden Elliott-Wellen, die Hurst-Zyklen-Theorie, astrologiebasierte Prognosen und die Analyse nach W. D. Gann.
 - Liegen Prognose und Ergebnis so weit auseinander, dass der Fehler nicht zu verbergen ist, wird er der falschen Anwendung statt der Methode zugeschrieben, und die Methode wird danach so neu angelegt, dass sie zum Ergebnis passt.
+- Begeisterung macht für Suggestion und sensationelle Information empfänglich und lässt Schlagzeilen und Trader-Chat nachahmen. Die Reaktionen werden viszeraler und weniger zerebral, je weiter der Kurs negativ vom Einstieg weg läuft.
+- Ehrgeiz und Durchhaltevermögen, die im Unternehmen helfen, werden im Markt zur Weigerung, die Position zu ändern, obwohl der Trend sich geändert hat.
+- Von 2003 bis 2006 erreichten den Autor viele Nachrichten mit der These, der Markt müsse fallen, während er weiter stieg.
 
 ## Beispiele
 

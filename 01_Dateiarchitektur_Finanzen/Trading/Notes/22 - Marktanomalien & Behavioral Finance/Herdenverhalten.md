@@ -21,6 +21,7 @@ aktualisiert: 2026-12-15
 - Herdenverhalten ist nicht schon Ähnlichkeit des Handelns, denn gleiche Handlungen können auch aus unabhängigen Entscheidungen entstehen. Herdenverhalten meint Ähnlichkeit, die aus Nachahmung entsteht, und die Entscheidung zur Nachahmung kann vollständig rational sein.
 - Herdenverhalten ist irrationales Gruppenverhalten, etwas zu tun oder zu glauben, vor allem weil andere dasselbe tun oder glauben, und es führt zu Überreaktion.
 - Risk-Management-Herding bezeichnet den Fall, dass Institute, die ähnlichen, etwa VaR-basierten Regeln folgen, in Krisen alle denselben Ausgang ansteuern und eine schon prekäre Lage weiter destabilisieren.
+- Das Life-Cycle-Modell des Herdenverhaltens kombiniert die S-Kurve der kumulierten Adoption mit der Glockenkurve der positionierten Gruppen, von frühem Smart Money bis zu den Odd-Lottern, die zuletzt eintreten.
 
 ## Kernaussagen
 
@@ -497,6 +498,47 @@ aktualisiert: 2026-12-15
 - Der Finanzreporter liefert die Erklärung, die die Menge für einen Anstieg oder Fall haben will. Das genügt der Mehrheit und ist für die eigene Entscheidung nichts wert. Man will drin oder draußen sein, bevor die Erklärungen beginnen.
 - Die meisten drehen die Grundregel um, nehmen kleine Gewinne mit und lassen Verluste laufen, oft bis sie zahlungsunfähig sind. Deshalb verliert das Publikum so viel Geld.
 - Im Kundenraum verstärken Geschwätz, weitergegebene Tipps und das Ausrufen jedes großen Umsatzes den Sog, mit den anderen und aus dem Impuls zu handeln.
+- Mackays Extraordinary Popular Delusions and the Madness of Crowds, erstmals 1841, und LeBons The Crowd sind Vorläufer von Prudens Life Cycle Model of Crowd Behavior.
+- Mackay berichtet historische Fälle, in denen ganze Gemeinschaften den Geist plötzlich auf ein Objekt fixierten und es bis zum Wahnsinn verfolgten, bis eine neue Torheit die Aufmerksamkeit fing.
+- Die alten Techniker waren nach Tabell konträr, weil die Menge, den Marktkräften unterworfen, am Ende falsch liegen musste; die Pool-Atmosphäre veranlasste Humphrey Neill, den Begriff Contrarian zu prägen.
+- Unter der neuen Marktmathematik kann die Menge falsch liegen, und der perfekte Preis ist nicht immer der tatsächliche Ausgang.
+- Höhere Preise können nach Tabell durch Herdenmentalität mehr Nachfrage erzeugen, weil Menschen einem Trend folgen; auch mitten im Wahnsinn der Menge lassen sich die wirkenden Kräfte erkennen.
+- Shiller: Soziale Bewegungen, Moden oder Fads sind wahrscheinlich wichtig oder sogar die beherrschende Ursache spekulativer Assetpreisbewegungen. Es gibt keine Alternative zum menschlichen Urteil über menschliches Verhalten, und kein einzelnes Beweisstück ist unangreifbar.
+- Edson Gould: Die Aktion des Aktienmarkts ist nichts anderes als Massenpsychologie in Aktion.
+- An der Wall Street herrscht eine starke Tendenz zu Konvergenz und Konformität bei Bewertungen, Zukunftsschätzungen und Lieblingsbranchen. Die Menge übertreibt einen Trend gewöhnlich und underperformt am Ende die Marktdurchschnitte.
+- Le Bon: Die psychologische Menge bildet ein einziges Wesen unter dem Gesetz der mentalen Einheit. Das bewusste Ich weicht dem unbewussten, Suggestion und Ansteckung drehen Gefühle und Ideen in dieselbe Richtung und sofort in Handlungen. Die Menge urteilt nicht, sie wird von ihrem Sentiment gesteuert.
+- Ein steigender Preis ist nach Ridley ein Bandwagon, weitgehend wegen der Heterogenität der Trader, die verschieden schlussfolgern, verschiedene Zeithorizonte und verschiedene Risikoeinstellungen haben.
+- Theodore Modis argumentiert, dass solche Lebenszyklusmodelle Aufstieg und Fall von fast allem prognostizieren können; das Adoptions- und Diffusionsmodell aus Sozialwissenschaft und Marketing passt auf den Aktienmarkt.
+- Die Gruppen auf der Glockenkurve sind Innovators, die Insider, Early Adopters, Early Majority, Late Majority und Laggards, die Odd-Lotter.
+- Eine große S-Kurve besteht aus einer langen Reihe kleinerer S-Kurven; die kleinen Lebenszyklen werden in der Mitte der Gesamtkurve länger und danach wieder kürzer.
+- Ein Bandwagon startet mit wenigen innovativen Käufern oder Verkäufern, gefolgt von einer Beule weiterer Teilnehmer, und läuft aus, wenn Nachzügler aus einem schrumpfenden Rest rekrutiert werden.
+- Herdenverhalten schaukelt sich auf durch Ansteckung, Nachahmung, Suggestion, Konvergenz und eine starke Beziehung von Führern und Gefolgschaft.
+- Marktbewegungen enden mit Erschöpfung; die Erschöpfung zeigt sich zum Teil, wenn die Nachzügler spät im Abschwung Puts kaufen.
+- Jedes der vier Elemente Preis, Volumen, Zeit und Sentiment wird in drei Analyseeinheiten zerlegt und von plus 4 bis minus 4 gewichtet; das Basissystem ist auf 15 Indikatoren gedeckelt.
+- Stochastics, RSI, Rate of Change und MACD tappen dieselbe Momentum-Dimension ab und sind hoch korreliert; ohne Unabhängigkeit fügt ein weiterer Momentum-Indikator der Lesart eines einzelnen kaum etwas hinzu.
+- Personen ähnlichen Hintergrunds, die derselben Information einschließlich des Tapes ausgesetzt sind, konvergieren leicht zur selben Zeit auf Kauf oder Verkauf; Kauf und Verkauf gelten als Adoption einer Innovation.
+- Der einzelne Adoptionsprozess läuft über Awareness, Interest, Belief, Liking und Action und wird von der vorherigen Haltung geprägt: ein dauerhafter Bär, der immer shortet, hat eine andere Neigung als ein dauerhafter Bulle, der immer long ist.
+- Die Kommunikation läuft einstufig direkt von den Massenmedien zum Empfänger oder zweistufig, wenn ein Opinion Leader die Daten zuerst kodiert; die Börsenäquivalente sind Advisory Services, Nachrichtenkommentatoren und institutionelle Analysten.
+- Innovatoren und Nachzügler sitzen an den Extremen; die Innovatoren erklären die ersten Akkumulations- oder Distributionsniveaus und beeinflussen die späteren Adoptoren.
+- Advisory Services sind kollektiv ein Fokus der Contrary Opinion: historisch sind sie extrem bullisch kurz vor Rückgängen und extrem bärisch kurz vor Anstiegen.
+- Der Odd-Lot-Leerverkäufer verkauft am meisten an Markttiefs leer.
+- Die Massenmedien laufen mit der Herde: Nachrichten sind an Preisspitzen positiv und bullisch, an Böden negativ und bärisch.
+- Große Institutionen dominieren den Markt; die letzten Phasen intermediärer und großer Schwingungen zeigen trotzdem die weniger versierten öffentlichen Spekulanten, sichtbar im Ungleichgewicht von Put-Kauf zu Call-Kauf.
+- Der Zyklus aus Akkumulation, Markup, Distribution und Decline wiederholt sich wie ein Modezyklus.
+- Specialist- und Market-Maker-Rollen haben sich über die Börsenparketts hinaus verteilt; große Häuser wie Goldman Sachs machen große Märkte für Kunden, und Derivate neutralisieren das Risiko aus Kauf und Leerverkauf großer Aktienblöcke.
+- Die besten Trades gehen gewöhnlich gegen die Menge. Wer in einer Menge handelt und die anderen mit genug Überzeugung im Markt sind, empfindet die guten Trades als schwere Trades.
+- Während eine Low-Risk-Idee entsteht, werden die Meinungen anderer gemieden. Sie verleiten zum Schluss, bevor die eigene Analyse fertig ist, und andere liegen gewöhnlich falsch, deshalb wird das Sentiment der Menge nicht übernommen.
+- Ausnahme: Kennt man jemanden, der Wendepunkte verlässlich dadurch signalisiert, dass er euphorisch vom Weiterlaufen der Bewegung spricht, darf diese Reaktion als einer der Sentiment-Indikatoren dienen.
+- Ein guter Trade kann sich schwer anfühlen, wenn man ihn gegen die Menge hält und von deren Meinungen beeinflusst wird. Dann werden die Regeln zur Leichtigkeit der Position umgekehrt.
+- Das Life-Cycle-Modell des Mengenverhaltens ordnet die Teilnehmer nach dem Eintrittszeitpunkt: Innovatoren, frühe Übernehmer, frühe und späte Mitte, und am Ende die Nachzügler.
+- Bei den Innovatoren sitzen das smarte Geld, die starken Hände und die besser informierten, fähigsten Trader, und dort wird der Composite Man gedacht. Die frühen Übernehmer sind die Floor-Trader einer früheren Zeit oder der kundige Trader der Gegenwart. Beide Gruppen haben das Können und die Disziplin der Gewinnerseite.
+- Die mittlere Mehrheit wird von den institutionellen Riesen bestimmt, selbst noch einmal von früh bis spät geordnet. In langen Bullenmärkten mischen sich in ihren Portfolios frühe billige und späte teure Käufe.
+- Am wiederkehrenden Verliererende sitzt der Nachzügler, der Odd-Lotter, der erst in der Endphase kommt, gezogen von wiederholt steigenden Kursen und dem Trubel guter Nachrichten und günstiger Fundamentalereignisse.
+- Treten die Nachzügler ein, wechselt der Composite Man per Saldo vom Kaufen zum Verkaufen, und der Markt dreht. Er kauft von den panischen Nachzüglern am Boden und verkauft an die spät kommenden Bullen am rechten Ende des Zyklus.
+- Das Life Cycle Model of Crowd Behavior hilft zu erkennen, wann die späte Mehrheit und die Nachzügler auf den fahrenden Zug aufspringen.
+- Es mahnt, nach Belegen zu suchen, dass die späte Mehrheit der Nachzügler in den Umzug eintritt.
+- Weil Währungen beliebter geworden sind, eignen sich die Berichte auf CNBC für eine Contrary Opinion.
+- Nachrichten, der Euro gehe auf 1,50 oder 1,60 und der US-Dollar könne nur noch fallen, machen misstrauisch; Nachrichten und Sentiment sind Frühwarnindikatoren, und gesucht wird das dumme Geld, das in den Markt kommt.
 
 ## Funktionsweise
 
@@ -522,6 +564,16 @@ aktualisiert: 2026-12-15
 - Die Massensuche nach sofortigem Reichtum und mühelosem Gewinn ermöglicht denen Erfolg, die dem seit 1934 öffentlichen Value-Ansatz folgen.
 - Eine intelligente Gruppe verlangt, dass alle unabhängig entscheiden, ohne zu wissen, was die anderen tun. Der Leiter hält diese Struktur und bringt die Einzelentscheidungen zur Abstimmung. Beeinflussen sich die Mitglieder laufend, entstehen Wellen geteilter Gefühle.
 - Im SpikeTrade-Wettbewerb bleibt die Auswahl nach Freitagsschluss bis Sonntag 15 Uhr geschlossen. Jedes Mitglied gibt in dieser Zeit einen Favoriten ab, ohne die anderen zu sehen. Geteilt wird erst, wenn alle Stimmen vorliegen.
+- Im an den Aktienmarkt angepassten Adoptionsmodell reichen die Adopter von Innovatoren und Insidern über Early Adopters, Early Majority und Late Majority bis zu den Laggards, den Odd-Lotters.
+- Die vier Phasen dazu sind Akkumulation, Markup, Distribution und Markdown; Preis, Volumen, Sentiment und Zeit sind die Parameter der Entscheidung, Contrary Opinion, Greed und Fear die Sentimentlagen.
+- Der Modezyklus folgt demselben Muster wie der Markt: Innovatoren, frühe Adopter, Massenmarkt, Nachzügler, bis die Käufer erschöpft sind. Eine Mode wird selten überall zugleich angenommen, sondern sickert von einem Zentrum in konzentrischen Kreisen nach außen.
+- Der Midi-Rock der 1960er blieb auf der Ebene der hochgestellten Frauen stecken, weil ihn kein breiter Querschnitt annahm. Ist die Mode bei den Letzten angekommen, haben die Innovatoren sie längst verlassen und gehen zum Gegenteil über.
+- Diffusion wird getragen von Meinungsmachern, Werbung, Einzelhandel, Mundpropaganda, Imitation, Ansteckung, Konvergenz und Konformität. Je mehr die neue Mode schon getragen wird, desto größer der Druck zur Übernahme.
+- Dieselben Prozesse gelten an der Börse, mit Specialists, Finanzpresse, Beratungen, Retail-Brokern, Glamour-Aktien, Panik und Craze, heißen Gruppen, Odd-Lottern und institutionellem Sponsorship.
+- Zwei Prozesse liegen unter der Börse: individuell Angst und Gier, soziologisch Diffusion und Adoption.
+- Die Zahl der Adopter je Periode bildet eine Glockenkurve, die kumulierte Zahl eine S-Kurve. Geteilt nach Standardabweichungen von der mittleren Adoptionszeit: Innovatoren 2,5 Prozent, frühe Adopter 13,5 Prozent, frühe Mehrheit 34 Prozent, späte Mehrheit 34 Prozent, Nachzügler 16 Prozent.
+- Die S-Kurve zeigt das kumulative Herdenverhalten vom frühen Smart Money bis zu den Odd-Lottern, die zuletzt eintreten. Theodore Modis argumentiert, solche Modelle könnten Aufstieg und Fall von fast allem prognostizieren.
+- Tulpenmanie, South Sea Bubble, Mississippi Scheme und die von Edward Chancellor beschriebenen Fälle von Kamikaze- und Cowboy-Kapitalismus lassen sich mit diesem Adoptionsmodell fassen, ebenso kürzere und kleinere Marktzyklen.
 
 ## Voraussetzungen
 
@@ -534,12 +586,19 @@ aktualisiert: 2026-12-15
 - Die Indikator-Jahreszeiten sollen den Blick auf den Zeitablauf lenken, damit man die nächste Saison plant, statt anderen gedankenlos zu folgen.
 - Eine Aktie auf den New Highs wird von einer Herde eifriger Bullen gejagt. Eine Aktie auf den New Lows zeigt eine Menge aggressiver Bären, die ihre Anteile verkauft.
 - Der New-High-New-Low-Index vergleicht die Zahl der stärksten und der schwächsten Aktien und zeigt das Kräfteverhältnis ihrer Führung. Breite Indizes wie der S&P 500 folgen tendenziell seinem Trend.
+- Die Moral für den Trader lautet, hartnäckig genug zu sein, um Positionen gegen die vorherrschende Mehrheitsmeinung einzunehmen, und sich nicht von den Emotionen der Menge mitreißen zu lassen.
 
 ## Regeln und Kriterien
 
 - Geheime Abstimmungen senken den sozialen Anpassungsdruck: Die Mitglieder schreiben vor der Sitzung ihre Sicht und ihre Asset-Allocation-Präferenz auf, die Stimmen werden gezählt, und nur bei Bedarf wird debattiert.
 - Ein Devil's Advocate hilft nur, wenn er die Gegenposition wirklich vertritt. Oft glaubt die ausgewählte Person die Rolle nicht und verhindert den Konsens nicht ernsthaft; sie riskiert zudem Ausgrenzung. Gesucht wäre eine streitbare, konträr eingestellte Person, die in die meisten Unternehmenskulturen schlecht passt.
 - Werden die anderen als Experten ihres Feldes anerkannt, sind abweichende Sichten und nicht geteilte Information leichter zu heben. Oft glauben die Mitglieder aber, auf fast jedem Gebiet selbst am besten Bescheid zu wissen.
+- Eine Lesart von plus 4 im Sentiment entsteht an Markttiefs, wenn Angst die Stimmung beherrscht und die spekulativsten Teilnehmer auf die Unterseite setzen.
+- Für den intermediären Rahmen von 13 bis 26 Wochen und für den großen Vierjahreszyklus werden je 15 hinreichend verschiedene Indikatoren gewählt.
+- Der Gesamteindruck der Indikatoren auf dem Life-Cycle-Modell wirkt als Kontrollfilter; er ist kein echtes Fail-safe, verhält sich aber ähnlich.
+- Ist das Verhältnis der öffentlichen Leerverkäufe hoch und das Put/Call-Verhältnis hoch, soll der Trader bullisch sein; sind beide Verhältnisse niedrig, bärisch.
+- Um dem Sog der Herde zu widerstehen, ist Contrary Opinion zu kultivieren und mit dem Smart Money, Wyckoffs Composite Man, gleichzuschreiten.
+- Sentimentdaten liefern unter anderem die American Association of Individual Investors, Consensus, Inc., Market Vane und wöchentlich Barron's.
 
 ## Risiken und Grenzen
 
@@ -553,6 +612,8 @@ aktualisiert: 2026-12-15
 - Die meisten folgen dem eigenen Plan nicht, weil Gefühle und Handlungen der Menge sie mitreißen.
 - Die Unabhängigkeit geht verloren, wenn Preise starr verfolgt werden, die Stimmung mit dem Kurs schwankt, verlierende Positionen impulsiv aufgestockt oder gedreht werden, oder Gurus mehr gelten als der eigene Plan.
 - Manche Berater sind sehr geschickt im Doppelreden. Wer von beiden Seiten des Mundes spricht, kann behaupten, er habe recht gehabt, egal was der Markt tat. Die Redakteure der Tracking-Dienste haben Erfahrung darin, solche Eidechsen festzunageln.
+- Sentiment kann ein Fortsetzungsmuster von einem Umkehrmuster trennen, ist aber elastisch, tückisch und widersprüchlich: was unter einem Umstand normal ist, kann in etwas Fantastisches und scheinbar Irrationales umschlagen.
+- Das klassische Beispiel extremer Massenverhaltens in einem spekulativen Bullenmarkt ist die Tulpenmanie in Charles Mackays Extraordinary Popular Delusions and the Madness of Crowds; für die Analyse verweist der Text auf Gustave Le Bons The Crowd von 1896.
 
 ## Beispiele
 
@@ -624,6 +685,10 @@ aktualisiert: 2026-12-15
 - Abraham W. Cohen, den Elder Anfang der 1980er traf, kam auf die Idee, Marktberater zu befragen und ihre Antworten als Stellvertreter der gesamten Trader zu nutzen. 1963 gründete er Investors Intelligence. Wurde die Mehrheit der Briefschreiber bärisch, sah Cohen eine Kaufgelegenheit. Starke Bullishness markierte Verkaufsgelegenheiten.
 - James H. Sibbet wandte die Theorie auf Rohstoffe an und gründete den Beratungsdienst Market Vane.
 - Als das ursprüngliche Trading for a Living erschien, verfolgten nur Investors Intelligence und Market Vane die Beratermeinung. Heute tun das viele Dienste. Elders Favorit ist SentimenTrader.com von Jason Goepfert.
+- Professionelle Manager entkamen der Menge nicht: Go-go 1967 bis 1968 und Zusammenbruch 1969 bis 1970; die One-Decision- und Two-Tier-Mode 1970 bis 1973 und der Sturz der Nifty Fifty, darunter Avon, Xerox, Disney und International Flavors, 1973 bis 1974 und 1976 bis 1977; die Internetblase Ende der 1990er und ihr Platzen Anfang der 2000er.
+- Die Lieblingsempfehlungen der Profis schlagen den Markt nur kurz und begrenzt. Über längere Frist übertreffen die gemiedenen Aktien die favorisierten. Unter Leistungsdruck und Unsicherheit wird den S&P 500 zu treffen und zu schlagen zur heiligen Kuh, und Realität wird soziale Realität.
+- Am 29. Mai 2006 war das gesamte Put/Call-Verhältnis das höchste der Geschichte und gab eine bullische Lesart von plus 4; Rekord-Put-Käufe Ende Mai und Anfang Juni 2006 zeigten Odd-Lotter auf dem Bären-Bandwagon, und die Angst war von Preis und Volumen des Index abgekoppelt.
+- Ein Bär auf dem Cover des Economist vom 27. Mai bis 2. Juni 2006 ist Contrary Opinion und eine weitere Lesart von plus 4; viele verkaufen darauf, und genau das wünscht der Wyckoff Composite Man.
 
 ## Unterschiedliche Quellenpositionen
 

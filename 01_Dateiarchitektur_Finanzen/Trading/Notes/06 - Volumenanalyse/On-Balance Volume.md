@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # On-Balance Volume
@@ -28,6 +28,15 @@ aktualisiert: 2026-12-14
 - On-Balance Volume wird am besten mit Divergenzen und mit Trendlinienanalyse interpretiert.
 - Das OBV ist kein Oszillator und kennt keine Overbought- oder Oversold-Zustände.
 - Das On-Balance Volume ist kein Oszillator und kennt keine überkauften oder überverkauften Zustände.
+- On-Balance Volume ist im Life-Cycle-Modell die feinste der drei Volumeneinheiten, nach dem Gesamtvolumen und dem Aufwärts- gegen Abwärtsvolumen.
+- Eine On-Balance-Volume-Studie der 30 Aktien im DJIA kann das Volumenelement neben dem täglichen NYSE-Gesamtvolumen vertreten.
+- Anhänger des On-Balance Volume geben dem Volumen den Vorrang vor dem Preis, weil es den Preis führt, und behandeln es als Momentum-Variable, die in die folgende Preisbewegung überträgt.
+- Der Autor fand die On-Balance-Volume-Information brauchbar, um die gegenwärtige Lage und den wahrscheinlichen künftigen Trend eines Marktes zu bestimmen.
+- Allmähliche oder plötzliche Zu- oder Abnahme des Volumens, gelesen in dieser Führungsrolle, hilft Wendepunkte zu erkennen, den Trend zu bestimmen, Ein- und Ausstieg sowie Stop-Änderungen zu timen und eine bevorstehende Kulmination zu sehen.
+- Der Optimism/Pessimism-Index des Wyckoff/Stock Market Institute ist ungefähr gleich einem On-Balance-Volume-Chart oder einem Akkumulations- und Distributionsindikator und misst den Aufwand.
+- Er zeigte die Disharmonie, in der beträchtlicher Abwärtsvolumen-Aufwand im Juni und Juli keine entsprechende Preisschwäche erzeugte und die Aufwärtsumkehr des Wyckoff-Wave-Preisindex im August und September 2006 vorwegnahm.
+- Positive Divergenzen dieses Index zum Preisindex Ende 2002 und Anfang 2003 zeigten Erschöpfung des Angebots und steigende Dominanz der Nachfrage.
+- Der steil steigende On-Balance-Volume-Index bestätigte den bullischen Preistrend 2003; die Akkumulation in der Handelsspanne setzte sich fort, während die Preise stiegen.
 
 ## Funktionsweise
 
@@ -67,6 +76,9 @@ aktualisiert: 2026-12-14
 
 ## Beispiele
 
+- Pruden nutzte in der Umfrage der frühen 1980er das Wyckoff Optimism/Pessimism Barometer, einen On-Balance-Volume-artigen Indikator, zusammen mit Preis und Volumen des Wyckoff Wave; die Daten kamen vom Wyckoff Stock Market Institute.
+- Geprüft wurde, ob Volumen an Wendepunkten dem Preis vorausgeht. Bei 82 Wendepunkten mit Folgebewegung von mindestens 5 Prozent über 12 Jahre war das nur an Markttops zuverlässig.
+- Am 8. Juni 2006 bestätigte der On-Balance-Volume-Index das neue Tief des Dow im Rückgang nicht; Preis und Volumen setzten damit eine positive Divergenz und die Erwartung einer Drehung nach oben.
 
 ## Unterschiedliche Quellenpositionen
 

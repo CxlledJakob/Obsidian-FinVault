@@ -169,6 +169,8 @@ aktualisiert: 2026-12-15
 - Eine Aktie mehr als ein paar Punkte gegen sich laufen zu lassen ist schlechte Praxis. War das erste Urteil falsch, hätte der Stop einen kleinen Verlust erzeugt.
 - Ein durch den Stop begrenzter Verlust ist ein gewöhnlicher geschäftlicher Rückschlag und kein ernsthafter Schaden.
 - Von 1929 bis 1931 hätte das Publikum viel Geld behalten, wenn das Risiko auf jedem Trade und jeder Anlage begrenzt gewesen wäre. Einen Verlust in große Zahlen laufen zu lassen führt oft zu Misserfolg und Unglück.
+- Mit 50.000 oder 60.000 Dollar Kapital lässt sich in jedem von vier Währungspaaren eine Drei-Lot-Position aufbauen, mit einem Schutzstop von 100 bis 200 Pips, und mit dem Trend sitzen, ohne mehr als 5 Prozent des Kapitals zu riskieren.
+- Wer eine solche Position vier Jahre hätte halten können, hätte ungefähr 500.000 Dollar gemacht, etwa 100.000 Dollar im Jahr; Canada selbst kann eine Position nicht vier Jahre halten.
 
 ## Risiken und Grenzen
 
@@ -182,6 +184,10 @@ aktualisiert: 2026-12-15
 - Wer das Risiko unter Kontrolle hat, fühlt sich von den Märkten schwerer gestresst.
 - Weniger Hitze je Trade entstand, indem der Markt zum Trader kommen musste.
 - Ein weiter Stop nach einem Tag mit weiter Range legt viel Geld ins Risiko oder zwingt zu einer kleineren Position.
+- In der Guyon-Studie waren Stop-Losses auf dem hohen Kursniveau im Allgemeinen nicht in Gebrauch, während sie bei tieferen Preisen frei gesetzt worden waren. Das erworbene Vertrauen ging mit dem Wegfall der Stops einher.
+- Carter legte das gesamte Konto von etwas über 150.000 Dollar in einen einzigen Optionstrade. Nach vier Tagen blieben 15.000 Dollar, 135.000 Dollar waren weg.
+- Raschke nennt als wiederkehrenden Fehler, aus Überkonfidenz zu groß zu handeln.
+- Hoffnung in ihrer lähmendsten Form lässt an einer kranken Position festhalten; der überlegte Stop-Loss ist das Mittel dagegen.
 
 ## Beispiele
 

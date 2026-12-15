@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-15
 ---
 
 # Volatilitätsexpansion
@@ -28,6 +28,9 @@ aktualisiert: 2026-12-13
 - Steigt die Volatilität, blasen relativ enge Stops durch, auch wenn der Trade am Ende richtig gewesen wäre. Die Folge ist Frustration und ein möglicher Bruch der Disziplin.
 - Der Wechsel von niedriger zu hoher Volatilität wird für risikoaverse Trader bedrohlich, weil sich Risiko und Belohnung jedes Trades bedeutsam ändern.
 - Bei Expansion über die letzten 20 Tage werden die Stops weiter, die Gewinnziele höher und die Größe angepasst, und die Trades dürfen mehr atmen. Oft werden mehrere Kursziele gesetzt, mit Teilgewinn am ersten und dem Rest am weiteren zweiten Ziel.
+- Die Volatilität steigt typischerweise, wenn ein Markt populär wird und Massenhysterie herrscht. Es kann dann viel Gewinnpotenzial geben, das Risiko ist aber viel größer als der mögliche Gewinn.
+- Eine dramatisch geänderte Volatilität verändert die Risikoparameter des Trades. Steigende Volatilität nach dem Einstieg ist deshalb ein Grund, Gewinne mitzunehmen.
+- Im San-Francisco-Fall bereitet sich der Trader auf den Ausstieg vor, während die Preisvolatilität in die Zielzone um 49 Dollar beschleunigt, nach dem Lauf von 43 auf 49 Dollar und bei extrem großem Volumen.
 
 ## Funktionsweise
 

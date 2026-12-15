@@ -19,6 +19,8 @@ aktualisiert: 2026-12-15
 ## Kurzdefinition
 
 - Ein terminaler Shake-out ist eine schnelle oder steile Abwärtsbewegung am oder nahe dem Ende einer Vorbereitungsphase für einen Anstieg.
+- Ein Spring ist eine Preisbewegung unter das Unterstützungsniveau einer Trading Range, die schnell umkehrt und in die Range zurückläuft.
+- Ein Spring ist eine Aktion unter die Unterstützungsniveaus einer Trading Range und danach ein erfolgreicher Test auf kleinerer Preisspanne und niedrigerem Volumen.
 
 ## Kernaussagen
 
@@ -39,6 +41,20 @@ aktualisiert: 2026-12-15
 - In der Woche zum 20. April ist die Aktie in der zweiten Sprungbrettposition, von der das Marking Up sich aktiv entwickeln sollte.
 - Nach der Wiederaufnahme um 14–16 bedeutet die extreme Flaute den Ausbruch in eine Sprungbrettposition und eine fast sofortige Wiederaufnahme des Anstiegs.
 - Nachdem der Abwärtsschritt seit dem Mai-Top nur noch eine kleine Rally zum Bruch braucht, werden die Shorts gedeckt und die Long-Position neu aufgebaut, in Erwartung einer neuen Sprungbrettposition.
+- Ein Spring Nummer drei oder der sekundäre Test eines Spring Nummer zwei bildet oft Sign of Strength und Last Point of Support zugleich, am selben Punkt und zur selben Zeit.
+- Gewöhnlich folgt auf einen Spring ein wichtigeres Sign of Strength, und die Reaktion nach diesem Sign of Strength ist ebenfalls ein gültiger Last Point of Support.
+- Er ist eine Bärenfalle: der Bruch unter die Unterstützung scheint die Wiederaufnahme des Abwärtstrends zu signalisieren, markiert in Wirklichkeit dessen Ende und fängt die späten Verkäufer.
+- Springs oder Shake-outs erscheinen gewöhnlich spät in der Trading Range und testen das verfügbare Angebot, bevor eine Markup-Kampagne sich entfaltet.
+- Ist das Angebot auf dem Bruch sehr leicht, ist der Weg für einen anhaltenden Anstieg frei; schweres Angebot bedeutet gewöhnlich einen erneuten Rückgang, mittleres Volumen weiteres Testen und Vorsicht.
+- Das Ausmaß des Angebots wird an der Tiefe der Bewegung zu neuen Tiefs und am relativen Volumen in diesem Bruch beurteilt.
+- Der Spring versorgt die dominanten Interessen zusätzlich mit Angebot schwacher Halter zu tiefen Preisen und wird als Test bevorzugt, weil er einen falschen Eindruck von der Richtung des endgültigen Moves erzeugt.
+- Der Shake-out an Punkt 7 ist die erste vorgeschriebene Stelle für einen Long, der Secondary Test an Punkt 8 die bessere.
+- In der Eis-Analogie erzeugen zwei Chancen, nach dem Bruch wieder über die Unterstützung zu kommen, eine bullische Spring-Situation; scheitert auch der zweite Versuch, folgt die Markdown-Phase.
+- Der Rückzug zum Anlauf für einen Jump across the Creek kann selbst ein Spring sein: der Preis fällt unter die kleine Unterstützung, und ein Abwärts-Gap erschöpft das restliche Angebot.
+- Ausgetrocknetes Volumen und minimaler Abwärtsfortschritt an einem Spring zeigen einen Mangel an Angebot, das auf den Markt gedrückt wird.
+- Ein einzelner bestandener Spring reicht nicht zum Aufstocken, wenn die Counts das Basisziel nicht bestätigen und das Chance-Risiko unter 3 zu 1 bleibt.
+- Auf der Kaufseite sind Springs entlang des Bodens einer Akkumulations-Trading-Range ein Auslöser der Wyckoff-Methode.
+- Punkt 1 diente dem Composite Man als Test, ob der Markt zum Anstieg bereit ist. Das Eindringen unter die frühere Unterstützung sollte eine Gefolgschaft öffentlicher Verkäufer anlocken.
 
 ## Funktionsweise
 
@@ -65,6 +81,11 @@ aktualisiert: 2026-12-15
 - Kurz danach lag das Sprungbrett bei 47. Der Kurs schnellte auf 49, reagierte drei Punkte und gab damit eine Kaufgelegenheit mit engem Stop. Bestätigt wurde das Sprungbrett durch den Anstieg auf 50 und darüber bei zunehmendem Volumen.
 - Bei Atchison hat der jähe Bruch der Unterstützung um 24 bis 25 das Aussehen eines Shake-out und wird durch die schnelle Erholung auf dem 3-Punkt-Chart bestätigt. Der letzte Abschnitt des Falls vom 24. bis 28. Juni wird nachträglich als terminaler Shake-out gelesen.
 - Die Rally aus der Scharnierlage vom 9. Juli, die die Angebotslinie A-B durchstößt, legt Atchison bei 21 auf das Sprungbrett, wenn die übrigen Kaufzeichen erfüllt sind.
+- Bei Nokia entstand ein solcher Spring vor dem Sprung über den kleineren Creek und erneut als Rücksetzer auf 100 vor dem Sprung über den großen Creek.
+- Bei der San Francisco Company lag an Punkt 20 ein Spring um 29 Dollar; Volumen und Abwärtsfortschritt zeigten Mangel an Angebot, die bestätigenden Counts und das Verhältnis von 3 zu 1 waren aber nicht erfüllt.
+- Schweres Volumen in den letzten Juliwochen und der ersten Augustwoche 2005 zeigte erheblichen bärischen Aufwand. Die Fortsetzung blieb aus und wurde von der Rally Ende August umgekehrt. Der sehr flache Rückgang bis Mitte September bei nachlassendem Volumen zeigte erschöpfte Bären und Bullen mit der Oberhand. Dort schien das Spring-Prinzip am Werk.
+- Ein Trader hätte das erste Drittel seiner Kapitalposition in der Nähe der Kurstiefs von Mitte September 2005 kaufen können. Eine schützende Verkaufs-Stop-Order muss wenige Punkte unter dem Kurstief von Punkt 1 liegen.
+- Als der Markt vom Tief bei Punkt 1 nach oben sprang, waren die mentalen Aufgaben eine Low-Risk-Idee, Stalking und dann Handlung.
 
 ## Unterschiedliche Quellenpositionen
 

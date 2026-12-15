@@ -19,6 +19,7 @@ aktualisiert: 2026-12-15
 ## Kurzdefinition
 
 - Der Primärtrend ist bei Dow die längste der drei Trendklassen, neben dem sekundären und dem kleinen Trend.
+- Der Primärtrend ist die Gezeitenkraft, der große Schwungfaktor, der Setzer der wichtigen Kanalgrenzen und die übergreifende Bewegung, in der alle anderen Zeittrends kreisen. Ihn zu ignorieren oder ihm zu trotzen ist eine Torheit.
 
 ## Kernaussagen
 
@@ -87,6 +88,26 @@ aktualisiert: 2026-12-15
 - Das Wave-Chart warnt vor Wendepunkten der mittleren und großen Schwingungen oft zwei, drei oder vier Tage und manchmal eine Woche, bevor sie in den gebräuchlichen Durchschnitten sichtbar werden, etwa im New York Times 50, im Herald Tribune 100 oder bei Dow-Jones.
 - Das stützt die Positionen 2 und 4 der zusammengesetzten Durchschnitte und den Zeitpunkt für Engagements auf die langen Bewegungen.
 - Der Markt läuft selten längere Zeit gegen den Trend der führenden Titel, allenfalls vorübergehend.
+- Granville hielt die Dow-Theorie des Primärtrends für vorrangig; Ned Davis ergänzte den 200-Tage-Durchschnitt der großen Aktienindizes als kalte, nüchterne Bestimmung dieses Trends.
+- Ein verlässliches Maß des Primärtrends ist unverzichtbar und der Referenzpunkt, an dem die Markteinschätzung verankert wird.
+- Die drei Phasen eines Bullenmarkts und die drei Phasen eines Bärenmarkts helfen, dem Primärtrend zu folgen und daran festzuhalten.
+- Die lange Geschichte der Dow-Theorie-Signale für primäre Bullen- und Bärenmärkte stützt Market Timing empirisch stark.
+- Man braucht mindestens ein unzweideutiges mechanisches System, um auf Kurs zu bleiben.
+- Der Primärtrend ist die wichtigste Preisbewegung, die zugrunde liegende Gezeitenkraft und die Linie des geringsten Widerstands.
+- Reaktionen gegen einen steigenden Primärtrend und Rallys gegen einen fallenden Primärtrend sollen sich zugunsten des zuvor herrschenden Primärtrends zurückbilden.
+- Zickzacks der Kauf- und Verkaufswellen im intermediären Trend lösen sich tendenziell in Richtung des Haupttrends.
+- Die Verletzung eines großen Bullen- oder Bärentrends wiegt viel schwerer als die Verletzung kleiner oder intermediärer Trends.
+- Der allgemeine Trend wird mit dem Primary Trend Projector bestimmt.
+- Typische primäre Marktzyklen dauern 50 Monate plus oder minus 6 Monate von Boden zu Boden und bestehen ideal aus drei intermediären Zyklen.
+- Festperiodische Zyklen sind verlässlicher von Boden zu Boden gemessen; Zyklen von Top zu Top haben größere Variabilität.
+- Der erste Schritt der Wyckoff-Methode bestimmt die gegenwärtige Lage und den wahrscheinlichen künftigen Trend mit Balken- und Point-and-Figure-Charts des Marktindex und entscheidet, wie das Spiel gespielt wird.
+- Der zweite Schritt wählt Aktien im Einklang mit dem Trend: wer long spielt, nimmt Titel, die stärker scheinen als der Markt, und lässt unsichere Titel fallen, gelesen an Balkencharts der Einzeltitel.
+- Der fünfte Schritt timt das Engagement mit einer Wende im Aktienindex, setzt den Stop-Loss, bleibt entspannt und hält bis zum Schließen der Position, gelesen am Balkenchart.
+- Währungen trendieren, und Wyckoff eignet sich, das große Bild zu sehen und dem Primärtrend zu folgen.
+- Es ist kluge Politik, im Einklang mit dem Primärtrend zu handeln.
+- Kauf und Verkauf sollen in Linie mit dem Primärtrend des Marktes liegen.
+- Point-and-Figure-Chart und das Gesetz von Ursache und Wirkung helfen, synchron mit dem Primärtrend zu handeln.
+- Hat der kanadische Dollar ein Top gebildet und läuft abwärts, wird mit diesem Abwärtstrend verkauft; der Composite Man verkauft dann an das Publikum, das Schnäppchen zu kaufen glaubt, gegebenenfalls bis zum Kursziel 135.
 
 ## Funktionsweise
 
@@ -98,19 +119,36 @@ aktualisiert: 2026-12-15
 
 - Im Triple Screen ist der langfristige Zeitrahmen eine Größenordnung länger als der Lieblingszeitrahmen. Für einen Trade über mehrere Tage oder Wochen sind die Wochencharts diese Gezeit, und gehandelt wird nur in Richtung des Wochentrends.
 - Die erste Leinwand identifiziert den Wochentrend mit einem trendfolgenden Indikator und erlaubt nur Trades in seiner Richtung. Mit den Wochencharts zu beginnen gibt eine fünfmal größere Perspektive als den Konkurrenten, die nur ein paar Monate Tagesdaten sehen.
+- Granville: Man muss im Einklang mit dem Primärtrend sein, um das Marktlabyrinth zu durchqueren. Die Dow-Theorie setzt ihn zuerst, den Zwischentrend danach und den Tagestrend zuletzt.
+- Mindestens drei Szenarien, das erste auf der zwingendsten Primärtrendevidenz. Vorab wird festgehalten, welche Ereignisse jedes herbeiführen müssten, und alle drei bleiben dynamisch, bis der Markt sie abschneidet.
+- Pruden setzt den NASDAQ Composite an die Stelle der Transportation und den S&P 500 an die Stelle der 30 Industrieaktien, weil alte und neue Ökonomie sich für verlässliche Signale gemeinsam bewegen sollen.
+- Prechter blieb 1982 bis 1987 im Takt durch die Prämisse, der Dow sei in einem kraftvollen Bullenmarkt, der über 3000 tragen könne; ohne Überzeugung darin bezweifelte er, so lange im Gleichklang geblieben zu sein.
 
 ## Regeln und Kriterien
 
 - Ein klassisches Verkaufssignal ist ein negatives Kreuzen des KST mit seinem gleitenden Durchschnitt, das der Preis durch ein Kreuz gleitender Durchschnitte oder einen gültigen Trendlinienbruch bestätigt.
+- In Abbildung 1.6 ist der Primärtrend ein Bullenmarkt, wenn drei große Marktindizes über ihrem jeweiligen steigenden 200-Tage-Durchschnitt liegen, und ein Bärenmarkt, wenn drei große Indizes unter ihrem jeweiligen fallenden 200-Tage-Durchschnitt liegen.
+- Eine der ersten Regeln der technischen Analyse lautet, im Einklang mit dem Primärtrend zu handeln.
+- Drei Primärtrends werden angenommen: Bullenmarkt, Bärenmarkt und Trading-Range-Markt.
+- Nach den von Harvey Krow geänderten Regeln ist ein Bullenmarkt in Kraft, wenn mindestens zwei der drei Dow-Durchschnitte, Industrie, Transport und Versorger, über ihren steigenden 200-Tage-Linien liegen, und umgekehrt ein Bärenmarkt; alles dazwischen ist ein Trading-Range-Signal. Dieselben Regeln gelten für NASDAQ, S&P 500 und die Dow Industrials.
+- Klassisch bestätigt ein Aufwärtszickzack des Industrial Average einen Aufwärtszickzack der Transportation oder umgekehrt, bis beide gemeinsam abwärts zicken. Die Zickzacks sind Wellen von drei Wochen bis drei Monaten.
+- Die Bullenbestätigung verlangt das gemeinsame Aufwärtszickzack von S&P 500 und NASDAQ plus mindestens zwei von drei Standarddurchschnitten über der steigenden 200-Tage-Linie. Die Bärenbestätigung verlangt das gemeinsame Abwärtszickzack plus mindestens zwei von drei unter der fallenden 200-Tage-Linie.
+- Ein Trading-Range-Markt zeigt gemischte Lagen über und unter den Durchschnitten und Indizes, die seitwärts oder gegen den vorigen Primärtrend laufen.
+- Im Bullenmarkt Käufe an mittleren bis tiefen Stellen, im Bärenmarkt Verkäufe an Zwischenhochs, in der langen Trading Range, der Dow Theory Line, long und short an den Wendepunkten.
+- Gegen den Primärtrend nur bei sehr starken Zwischen- und starken Nebenzyklussignalen; die Korrektur kann ein Drittel bis zwei Drittel der vorigen unkorrigierten Primärbewegung zurückholen.
+- Solange keine entschiedene Abwärtsbewegung den 200-Tage-Durchschnitt nach unten dreht und die Preise unter fallenden 200-Tage-Durchschnitten bleiben, bleibt der primäre Bullenmarkt in Kraft, und Zögern und Reaktionen sind Kaufgelegenheiten.
 
 ## Risiken und Grenzen
 
 - Trends, die Monate oder länger laufen, sind durch Hochfrequenzhandel, Manipulation und elektronischen Handel fast vorbei.
 - Ein Intraday-Scalper handelt in diesem Rahmen fast sicher nicht den Primärtrend selbst, sondern einen kleinen Trend, der in ihm liegen kann.
 - Der Special K gipfelt oder trogt voraussichtlich nicht zusammen mit der Preisreihe, wenn der beobachtete Primärzyklus deutlich länger oder kürzer als normal ist, und ebenso während eines ausgedehnten linearen Aufwärts- oder Abwärtstrends.
+- Die falsche Betonung von primärem, intermediärem und kleinem Trend, oder die falsche Kombination der Elemente, kann desaströse Ergebnisse haben.
 
 ## Beispiele
 
+- Anfang Juni 2006 wiesen die großen Durchschnitte im Primary Trend Projector noch aufwärts.
+- Ende 2002 lief ein Vierjahreszyklus auf ein Tief zu; der Geschäftszyklus von vier bis viereinhalb Jahren und der Presidential Cycle zeigen an, dass man sich in der Nähe eines Tops oder Bodens befindet.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -19,6 +19,7 @@ aktualisiert: 2026-12-15
 ## Kurzdefinition
 
 - Gier ist die Neigung, bei steigenden Kursen übermäßig enthusiastisch zu werden.
+- Gier ist in diesem Zusammenhang ein übermäßiges Verlangen zu bekommen oder zu haben. Haas und Jackson fassen sie sarkastisch als Lust, die andere Leute besitzen, die ein gesundes Verlangen nach Geld nicht steuern können.
 
 ## Kernaussagen
 
@@ -166,12 +167,26 @@ aktualisiert: 2026-12-15
 - Gier und Angst sind die stärksten Gefühle, die Trading auslöst; die Hauptschwierigkeit des Tradings kommt aus den Emotionen.
 - Neue Trader träumen, was die Gewinne kaufen werden, werfen die Vorsicht über Bord, kaufen so viele Aktien, wie sie sich leisten können, und verdoppeln auf Margin. In freudiger Erwartung schreiben sie keinen Tradeplan. Dreht der Trade gegen sie, schlägt die Emotion von Gier in Angst um.
 - Furcht ist dreimal stärker als Gier, nach einer Forschung, die Daniel Kahneman zitiert, ein mit dem Nobelpreis ausgezeichneter Verhaltensökonom.
+- Lefèvre nennt Gier neben Unwissenheit, Angst und Hoffnung als tödlichen Feind des Spekulanten.
+- Kritik an Gier ist keine moralische und soll sie als Motiv nicht tilgen, denn ansehnliche Gewinne zu wünschen ist natürlich. Kritik ist angebracht, wenn Gier übermäßig ist und zur falschen Zeit das beherrschende Motiv wird.
+- Gier und Angst zusammen machen nach Haas und Jackson die Marktaktivität zu einer profitlosen Qual. Gier benebelt den Geist wie ein Rauschmittel, Angst macht die Hand unsicher, und beides ist manchmal schwer zu trennen.
+- Das Gier-Spektrum reicht von kopfloser Begehrlichkeit, die zu Überkaufen und Überbewertung führt, bis zu kopfloser Sparsamkeit, die zu Überverkaufen und Unterbewertung führt.
+- Die Manipulationen des Composite Man sind möglich, weil die Teilnehmer von den inneren Antrieben Angst oder Gier in einer Umgebung von Risiko und Unsicherheit getrieben werden.
+- Gustave Le Bon führte 1896 Fear, Greed, Hope, die Reaktion auf Nachrichten und Expectation als Kräfte an, die das Verhalten treiben oder begrenzen, weil Massen aus Individuen bestehen und Individuen von ihren Sentiments getrieben werden.
+- Der Composite Man setzt Gier und Angst über Marktaktion und Nachrichten an: er löst eine Aktion aus und testet danach, ob das Publikum wie gewünscht kauft oder verkauft.
+- Selbstsabotage durch zu viel Gier oder zu viel Furcht verhindert, aus einem fertigen Plan einer der besten Trader zu werden, selbst wenn der Plan auf dreistellige Jahresrenditen zielt.
+- Entfällt der Grund des Trades, werden die Gewinne genommen und Gier vermieden. Es wird nur auf die Signale des Marktes reagiert.
 
 ## Funktionsweise
 
 - Die Insider wollen auf dem frühen Anstieg keinen großen Volumenkauf, weil sie das Inventar erst später zu Retail-Preisen maximal verkaufen.
 - Die Käufer an den Wellenböden haben auf den Rücksetzer gewartet, jagen den Markt nicht und sind in der Regel erfahrener. Ihre Emotion ist nicht die Gier des Hochs.
 - Emotionale Gruppen lassen sich mit Preisschwüngen leicht bewegen, weil sie ohnehin aus Gefühl handeln.
+- Gier wächst, nachdem der Anstieg schon da ist: Man wird kühner statt zaghafter, je weiter man von der ursprünglichen Unterstützung weg und näher am Widerstand ist.
+- Dieselbe Konditionierung läuft über den Zyklus: nach monatelangem Anstieg sehr kühn und zuversichtlich, am Beginn des Anstiegs vorsichtig und ängstlich.
+- An Marktböden, wo die Werte groß sind, sollten Anleger am gierigsten sein, sind aber pessimistisch. An Tops steht Optimismus gegen niedrige Werte. Sinkt die Angst, während die Gier an den Böden steigt, folgen explosive Aufwärtsbewegungen; überwindet die Angst die Gier an den Tops, folgen katastrophale Rückgänge.
+- Nicht auf das letzte Achtel warten und einen Bullen- oder Bärenmarkt nicht überziehen sind Axiome gegen übermäßige Gier. Nach 30 Prozent Kursgewinn zu verlangen, die Position müsse sich verdoppeln, ist Gier.
+- Bei reifendem Anstieg verkauft der Composite Operator sein Lager an ein gieriges und uninformiertes Publikum, das aufgeregt und hoffnungsvoll auf einen weiteren Kursanstieg geworden ist.
 
 ## Voraussetzungen
 
@@ -197,6 +212,8 @@ aktualisiert: 2026-12-15
 - Ein Gewinn von fast 11 Prozent in drei Tagen darf nicht berauschen. Der Anfänger rechnet ihn auf die Wochen des Jahres hoch und wirft Geld in den Markt, obwohl solche Gewinne unvermeidlich von Verlusten durchsetzt sind.
 - Daytrading wirkt trügerisch leicht und zieht die impulsivsten und am stärksten zum Glücksspiel neigenden Menschen an, obwohl es die höchste Konzentration und Disziplin verlangt.
 - Der Übereifer, Gewinne zu machen, verzerrte das Urteil.
+- Übernehmen Unwissenheit, Hoffnung, Angst und Gier das Kommando, stehen die Chancen wahrscheinlich 7 zu 10 auf Verlust; sind sie unterworfen, besteht eine Chance auf 7 von 10 profitablen Trades aus überlegenem Wissen.
+- Auf der individuellen Ebene ist die Motivation von Angst und Gier einer der zwei Prozesse der Börse, neben dem soziologischen Zyklus von Diffusion und Adoption.
 
 ## Beispiele
 

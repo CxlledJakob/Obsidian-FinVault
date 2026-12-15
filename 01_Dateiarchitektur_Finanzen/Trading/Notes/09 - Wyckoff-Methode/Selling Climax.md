@@ -84,6 +84,23 @@ aktualisiert: 2026-12-15
 - Am Folgetag macht der Kurs ein neues Tief und schließt am Tief, aber der Abwärtsstoß hat sich verkürzt, bei noch vergleichsweise hohem Volumen: große Nachfrage überwindet großes Angebot, die Käufe sind besser als die Verkäufe.
 - Hat die Reaktion zugleich das Figure-Chart-Ziel erfüllt, wird die bärische Position aufgehoben und auf neutral gestellt, solange die Zeichen zwischen bullisch und bärisch fein austariert sind.
 - Ein gewöhnlicher Shake-out hat im Wesentlichen dieselben Merkmale wie der terminale. Terminal hebt den scharfen Abwärtsstoß nach ausgedehnter Vorbereitung eines Anstiegs ab von demselben Vorgang an anderen Stellen, etwa einem übertriebenen Selling Climax oder einem kleineren Selling Climax, der eine Reaktion beendet.
+- Der Climax selbst zeigt eine Umkehr an, und die darauf folgende Aktion bildet die Ursache für die nächste Wirkung.
+- Kommt der Last Point of Support auf dem Niveau dieses Climax, ist der längerfristige Count gewöhnlich gültiger.
+- In Phase A folgt auf den Selling Climax die Automatic Rally, und ein erfolgreicher Secondary Test zeigt weniger Verkauf als auf dem Climax.
+- Je dramatischer Spanne und Volumen sind, desto mehr Verkäufer werden ausgeräumt und desto ausgeprägter und nachhaltiger kann der folgende Markup werden.
+- Phase A kann auch ohne diese dramatische Ausweitung ablaufen.
+- Das Vorhandensein eines Selling Climax bestätigt nicht, dass in der Range akkumuliert wird, stärkt aber den Fall; es kann Akkumulation, Redistribution oder nichts sein.
+- Kauf-Test 2 umfasst Preliminary Support, Selling Climax und Secondary Test und wird aus Vertikal- und Figure-Chart nach einem Rückgang bestimmt.
+- Bei Commerz signalisierte diese Folge, dass der Abwärtstrend ab 1997 gestoppt hatte; im Secondary Test Ende 1998 lagen die Preise unter dem vorigen Climax-Tief, das Volumen war aber deutlich geringer.
+- Der klassische Kauf-Test aus Preliminary Support, Selling Climax und Secondary Test gilt für die Reakkumulation nicht, weil der Selling Climax den Beginn eines Bodens nach einem Bärenmarktrückgang signalisiert.
+- Eine relative Volumenzunahme und ein Schluss am Tageshoch in der Nähe des erreichten Abwärtsziels signalisieren einen vorläufigen Selling Climax, in dem Nachfrage das angebotene Material aufnimmt.
+- Offene Leerverkaufe werden in dieser Lage zur Eröffnung des nächsten Tages gedeckt.
+- Ein erfolgreicher Secondary Test auf relativ leichtem Volumen und engerer Abwärtsbewegung zeigt, dass das Angebot vorerst erschöpft und der Abwärtstrend zumindest vorläufig gestoppt ist.
+- Der hochvolumige Selling Climax kurz nach Punkt 4 zeigt, dass der Composite Man seine Leerverkäufe deckt und long geht.
+- Neben dem hohen Volumen hatte die Aktie 50 Prozent ihres Anstiegs vom Tief bei 34 Dollar auf 50 Dollar korrigiert.
+- Bei 42 Dollar wirkte der alte Widerstand entlang der Hochs des vorigen Handels als Unterstützung.
+- Nach der Rally vom Selling Climax von 42 auf knapp über 50 Dollar bei vergleichsweise schwerem Volumen entstand um 45 Dollar ein klassisches Wyckoff-Muster im Rhythmus Aktion, dann Test.
+- Auf die Selling-Climax-Aktion mit schwerem Volumen und weiter Preisspanne folgten erfolgreiche sekundäre Tests bei enger werdender Preisspanne und vermindertem Volumen auf den Rücksetzern knapp unter 50 Dollar.
 
 ## Funktionsweise
 
@@ -115,6 +132,8 @@ aktualisiert: 2026-12-15
 - Ein kleinerer Selling Climax zeigt sich an einer Tagesspanne von etwa 4 Punkten, einem Schluss leicht über der Mitte und 2.600.000 Umsatz, wenn am nächsten Tag kein Follow-through nach unten kommt, sondern eine schnelle Rallye und ein hoher Schluss.
 - Nach einem Rückgang ohne ernsthafte Unterbrechung über etwa drei Wochen, hier von 145 auf 98, legt das ungewöhnlich hohe Volumen eine überverkaufte Lage nahe. Eine scharfe Gegenbewegung sollte nicht überraschen. Selten läuft der Markt so lange ununterbrochen ohne irgendeine Umkehr.
 - Erholt sich der Durchschnitt und schließt über dem Vortag, bei fast gleich hohem Volumen und einer Spanne von 8 Punkten, werden die Shorts eingedeckt, um sie auf einer weiteren Rallye wieder auszulegen, oder man bleibt auf den frisch enger gezogenen Stops sitzen.
+- Die Wyckoff-Methode klassifiziert einen solchen Climax als vorläufiges oder dauerhaftes Stoppen des vorigen Abwärtstrends.
+- Die Bestätigung verlangt einen Test innerhalb weniger Tage oder einer Woche: ein Abverkauf nach der automatischen Rally, der an oder nahe den Climax-Tiefs hält, vorzugsweise bei relativ leichtem Volumen.
 
 ## Risiken und Grenzen
 
@@ -134,6 +153,10 @@ aktualisiert: 2026-12-15
 - Die technische Rally wurde bei G an der Supply Line A-B-C innerhalb des Winkels der ersten Abwärtswelle gestoppt.
 - Die anschließende sekundäre Reaktion testete die vorläufige Unterstützung um 44–45.
 - Bei Allied Chemical endete der Selling Climax bei 43 und wurde von relativer Flaute, höheren Unterstützungspunkten und austrocknendem Volumen auf kleinen Reaktionen gefolgt.
+- Am 8. Juni 2006 bezeichneten eine große Volumenausweitung gegenüber den Vortagen, eine große Preisspanne und ein Schluss nahe dem Tageshoch einen wahrscheinlichen Selling Climax vom Hoch 11.680 auf das Tief 10.760.
+- Aus den Summen von Preis und Volumen ließ sich schließen, dass Smart-Money-Käufer die Verkaufsangebote verängstigter Anleger überwältigten; der On-Balance-Volume-Index bestätigte das neue Dow-Tief nicht.
+- Nokias Rückgang wurde durch Selling Climax, Automatic Rally und Secondary Test im Juli und August 2004 gestoppt; die Folge half, eine kleine Akkumulationsbasis zu bilden, die den Preis zum Widerstand um 110 trug.
+- Bei der San Francisco Company lagen diese Zeichen an Punkt 4, und der Secondary Test an Punkt 8 bestätigte die Erschöpfung des Angebots gegen den Climax an Punkt 4.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -154,6 +177,10 @@ aktualisiert: 2026-12-15
 - In diesem Text liegt der Selling Climax am Tief des scharfen Abwärtslaufs auf 10 Dollar am 26. Juli, mit ungewöhnlich großem Volumen, und danach ist eine technische Rally zu erwarten, weil die Nachfrage das Angebot überwindet.
 - In diesem Text liegt der kleine Selling Climax am Tief des beschleunigten Rückgangs am 13. März um 8 bis 8 1/2, und der Klimax der Reaktion am 20. Juni ebenfalls an einem neuen Tief, jeweils gefolgt von einem Halt und einer Rally.
 - In diesem Kurs liegt der Selling Climax am Ende eines scharfen Falls, angezeigt durch die Volumenausweitung und den sich verkürzenden Abwärtsstoß, und im Beispiel Allied Chemical bei 43 vor Flaute und folgendem Anstieg.
+- In dieser Quelle stoppt ein Selling Climax einen vorangehenden Abwärtstrend und ist oft mit überverkauften Zuständen verbunden; am Ende weitet sich das relative Volumen, der Preisindex gibt aber nicht im selben Maß nach, weil starke Käufer die Verkaufsangebote überwältigen.
+- In dieser Quelle ist ein Selling Climax erreicht, wenn nach einem langen Rückgang schweres Volumen den Preis nicht weiter nachgeben lässt; der Rückgang ist dann nahezu abgeschlossen, und die Akkumulation beginnt wahrscheinlich.
+- In diesem Text ist ein Selling Climax das Zeichen, dass ein Abwärtstrend stoppt: bei Micron fehlte er am Zielpunkt von 38 Dollar zusammen mit jeder Anzeige eines Stoppens, deshalb blieb der Leerverkauf bis acht Dollar tiefer offen.
+- In diesem Text ist der Selling Climax der Punkt, an dem sich ausweitende Spanne und Verkaufsdruck gewöhnlich kulminieren und schweres oder panisches Verkaufen des Publikums von größeren professionellen Interessen zu Preisen nahe einem Boden aufgenommen wird.
 
 ## Eigene Erkenntnisse
 

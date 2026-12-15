@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Trendfortsetzung
@@ -98,6 +98,9 @@ aktualisiert: 2026-12-14
 - Nach einer Volumenspitze im Aufwärtstrend kommt höchstens eine kurze Pause, danach setzt der Trend ziemlich wahrscheinlich wieder ein.
 - Ein neues Hoch des OBV zeigt, dass die Preise wahrscheinlich weiter steigen. Steigt A/D, weil tief eröffnet und hoch geschlossen wurde, läuft die Aufwärtsbewegung wahrscheinlich weiter.
 - Ein neues Tief der 2-Tage-EMA des Force Index im Monatsvergleich zeigt starke Bären und wahrscheinlich noch tiefere Preise; ein neues Monats-Hoch zeigt starke Bullen und wahrscheinlich noch höhere Preise.
+- Das erste Seitwärtsmuster nach einem langen Anstieg wird leicht als Umkehr gelesen und stellt sich später als Fortsetzungsmuster heraus.
+- Was nach einem scharfen Rückgang wie eine bullische Umkehr in der Konsolidierung aussieht, kann eine Bärenmarktrally sein, nach der der Abwärtstrend klar weiterläuft.
+- Mehrere ruhige Preis- und Volumentage um 25 Dollar und der Rücklauf zum Ausbruch werden von einem Aufwärts-Gap unmittelbar nach Punkt 18 gefolgt. Der Kauf ist dann prompt und aggressiv auszuführen.
 
 ## Funktionsweise
 

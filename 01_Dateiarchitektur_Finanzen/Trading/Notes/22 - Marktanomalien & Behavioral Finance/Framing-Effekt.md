@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-15
 ---
 
 # Framing-Effekt
@@ -63,6 +63,14 @@ aktualisiert: 2026-12-13
 - Gedanken als Dialoge zu fassen gibt die Chance, die mentalen Karten umzurahmen, die Denken, Fühlen und Handeln leiten.
 - Dieselbe Verlustsituation nach einer unerwarteten Zinserhöhung wurde von Selbstbeschimpfung zur Rahmung umgestellt, die Idee habe hohe Wahrscheinlichkeit gehabt und die Verluste seien in den geplanten Grenzen geblieben.
 - Derselbe frühe Gewinnausstieg wurde von Selbstvorwurf zur Rahmung umgestellt, der Markt sei den Tag über choppy gewesen und der Plan sehe dort schnellere Gewinnmitnahme vor.
+- Um einen sich verschlechternden Trade ist der Rahmen schlecht zu legen. Bleibt der Rahmen gut, folgen Hoffnung, Aufschub, eine weitere Chance und womöglich das Ziehen der Stop-Loss-Order.
+- Mentales Proben übernimmt den Rahmen, in dem es formuliert wird. Der Satz, morgen werde die Hölle, programmiert einen Tag der Hölle. Dieselben Ereignisse als Herausforderungen zu rahmen und dabei das Einhalten der Regeln zu proben, macht die Probe wirksam.
+- Wer beim Abbruch Mühe hat, legt die Evidenz gegen die Position und die Evidenz dafür nebeneinander. Spricht sie gegen die Position, wird der Trade schlecht genannt und geschlossen.
+- Pruden überwand einen bärischen Bias, indem er die Chartbeobachtung neu rahmte und sich die Welt neu vorstellte. Daraus entstand das Chartlesen im R-Mode.
+- Bei der Überzeugung, der Markt sei zu weit und zu lange gestiegen und habe eine Korrektur verdient, wird jedes erste Seitwärtsmuster im Kopf zum Umkehrmuster und stellt sich später als Fortsetzung heraus.
+- Nach dem Argument eines angesehenen Technikers, ein scharfer Rückgang habe die Luft gereinigt, wird die Konsolidierung umso mehr als bullische Umkehr gelesen, je länger man sie ansieht. Erst wenn der Abwärtstrend klar weiterläuft, wird sie als Bärenmarktrally erkannt.
+- Die verbale Marke überkauft oder überverkauft filtert aus dem Blickfeld jede Grafik, die ihr widerspricht.
+- Den Chart umzudrehen, sodass ein Bärenmarkt wie ein Bullenmarkt aussieht, bricht die Vorverurteilung. Das Ergebnis kann die ursprüngliche Meinung stützen oder sie revidieren.
 
 ## Funktionsweise
 

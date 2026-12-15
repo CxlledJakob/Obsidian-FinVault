@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-01
+aktualisiert: 2026-12-15
 ---
 
 # Feedback Trading
@@ -74,6 +74,16 @@ aktualisiert: 2026-12-01
 - Die Arbitrageure helfen dann nicht, die Preise zur Realität zu bringen, vor allem weil sie nicht wissen, wann eine Korrektur einsetzt, falls überhaupt.
 - Diese Deutung der Bewertung der US-Aktien zum Jahresende 1998 legt nahe, dass der Preis nahezu alles sein kann.
 - Historische Bewertungen geben wenig Anhalt für die Zukunft, und selbst die negativen Gewinnüberraschungen von 1998 schienen den Markt nicht zu erschüttern.
+- Tabell: Das neue Modell sagt, es gebe Kräfte, die durch positives Feedback ein eigenes Momentum gewinnen; deshalb müsse man beinahe deterministisch sein.
+- Die Chaostheorie stützt nach Tabell, dass höhere Preise durch Herdenmentalität mehr Nachfrage erzeugen können, weil Menschen einem Trend folgen.
+- Unter der neuen Marktmathematik ist der bestmögliche Ausgang, der perfekte Preis, nicht immer der tatsächliche Ausgang.
+- Im Lebenszyklusdiagramm stehen monetäre Bedingungen, Momentum und Feedback im Hintergrund der Phasen von der Akkumulation bis zum Markdown.
+- Matt Ridley, The Economist, 9. Oktober 1993: Ein steigender Preis ist ein Bandwagon. Chartisten beanspruchen, nicht so sehr das Verhalten des Index vorherzusagen wie das Verhalten der Menschen, die im Markt handeln.
+- Moving-Average-Timing und Breakout-Signale erzeugen nach diesem Bericht Gewinne über den Zufall hinaus, weil Techniker das Verhalten der Menschen studieren, die Märkte laufen lassen.
+- Die Effizienzmarkttheorie habe recht, dass Effizienz Zeit-Arbitrage aus fehlender Information löscht, und unrecht mit dem Schluss, der Markt lasse sich deshalb nicht schlagen. Preise enthalten Hinweise darauf, was sie als Nächstes tun.
+- Shiller: Soziale Bewegungen, Moden oder Fads sind wahrscheinlich eine wichtige oder sogar die beherrschende Ursache spekulativer Assetpreisbewegungen.
+- Angst und Gier heben sich nicht zu einem stabilen neutralen Index auf, weil ihre Wechselwirkung dynamische Spannung ist. An Böden bei großen Werten sind Anleger pessimistisch statt am gierigsten; an Tops steht Optimismus gegen niedrige Werte.
+- Sinkt die Angst, während die Gier an den Böden steigt, folgen explosive Aufwärtsbewegungen; überwindet die Angst die Gier an den Tops, folgen katastrophale Rückgänge.
 
 ## Funktionsweise
 
@@ -121,6 +131,9 @@ aktualisiert: 2026-12-01
 - Barron's beschreibt beim Indexieren eine sich selbst verstärkende Rückkopplung: Der Erfolg des Indexierens hebt die Performance des Index, und das fördert weiteres Indexieren.
 - Dreht der Markttrend, wirkt der Verkauf nachteilig auf die Performance der Indexierer und verschärft den Run auf die Ausgänge weiter.
 - Window Dressing verschärft Kursbewegungen in beide Richtungen, weil Manager die Gewinner des Quartals kaufen und deutliche Verlierer verkaufen.
+- Der Bandwagon hängt nach Ridley mit der Heterogenität der Trader zusammen: Menschen schlussfolgern verschieden über dieselbe Information, haben verschiedene Zeithorizonte und verschiedene Einstellungen zum Risiko.
+- Das kumulative Herdenverhalten zeigt sich in der S-Kurve des Lebenszyklus, als Bandwagon von Käufern einer gewünschten Aktie, und ist auch in kürzeren und kleineren Marktzyklen beobachtbar.
+- Im Pruden-Modell stehen Momentum und Feedback neben den monetären Bedingungen im Hintergrund der vier Phasen.
 
 ## Voraussetzungen
 

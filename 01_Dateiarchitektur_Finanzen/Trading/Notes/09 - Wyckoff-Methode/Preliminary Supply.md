@@ -19,12 +19,16 @@ aktualisiert: 2026-12-15
 ## Kurzdefinition
 
 - Preliminary Supply ist einer der Verkaufstests und wird aus Vertikal- und Figure-Chart bestimmt.
+- Preliminary Supply ist der Punkt, an dem nach einem Anstieg beträchtliches Verkaufen beginnt, ausgeprägten Widerstand zu liefern; Volumen und Spanne weiten sich und signalisieren, dass der Anstieg seinem Ende zugehen kann.
 
 ## Kernaussagen
 
 - Vorläufiges Angebot um die Dezember-Hochs wird vorläufig bestätigt, indem der Aufwärtsschritt von A nach B bricht.
 - Die Rally am 30. Dezember auf 25 1/2 mit weniger als der Hälfte des vorherigen Tagesumsatzes wird, neben den anderen vorläufig bärischen Symptomen, als mögliche Erschöpfung der Nachfrage und als zusätzliche bärische Anzeige gelesen.
 - Die Utility-Gruppe gibt den Operatoren in der Aktie keine Unterstützung; der Durchschnitt bleibt in der Zone 33-36 ohne erkennbare Neigung, nach oben auszubrechen.
+- Im Distributionsschema liegt Preliminary Supply an Punkt 1 in Phase A, vor dem Buying Climax an Punkt 2.
+- Verkaufstest 3 umfasst Preliminary Supply und Buying Climax und wird aus Vertikal- und Figure-Chart bestimmt, angewandt auf einen Durchschnitt oder eine Aktie nach einem Anstieg.
+- Bei AP Land waren hochvolumige Stopps des Aufwärtstrends 1999 dieser Test, und der Buying Climax am Preishoch ist besonders ausgeprägt.
 
 ## Funktionsweise
 

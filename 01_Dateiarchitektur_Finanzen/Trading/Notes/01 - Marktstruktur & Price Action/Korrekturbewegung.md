@@ -252,6 +252,7 @@ aktualisiert: 2026-12-15
 ## Funktionsweise
 
 - Märkte laufen nie als Gerade. Das erste Pivot nach dem Bruch ist das erste Zeichen eines Rücklaufs und kann zugleich die äußere Region des neuen Trends markieren.
+- Unter den fünf oft übersehenen Prinzipien, die das Cusp-Modell am Caltech-Experiment zur irrationalen Übertreibung hervorhob, stehen absteigende Preisspitzen, der dissipative Gradient, als Anzeichen des bevorstehenden Rückgangs.
 
 ## Voraussetzungen
 
@@ -340,6 +341,9 @@ aktualisiert: 2026-12-15
 - Ist der Markt vorübergehend schwach oder zeigen einzelne Auswahlen, dass sie vor dem Anstieg zurückweichen, wird die Reaktion zu Ende abgewartet und dann gekauft.
 - Westinghouse soll reagieren, bevor es ansteigt.
 - Ein festgestellter Fehler war, häufig auf Bulges zu kaufen, statt auf Reaktionen zu warten.
+- Gegen den Primärtrend zu handeln ist nur zulässig, wenn sehr starke Zwischenzyklus- und starke Nebenzyklus-Anzeichen zeigen, dass eine Gegentrendkorrektur unmittelbar bevorsteht.
+- Diese oft schnellen Abwärts- oder Aufwärtsstöße können ein Drittel bis zwei Drittel einer vorangegangenen unkorrigierten Primärbewegung zurückholen.
+- Bei bestätigtem Bullenmarkt ist das wahrscheinlichste Szenario ein Aufwärtstrend mit flachen Korrekturen; ein gemächlicherer Verlauf zeigt einen bescheideneren Anstiegswinkel mit häufigeren und vielleicht relativ tieferen Korrekturen.
 
 ## Risiken und Grenzen
 

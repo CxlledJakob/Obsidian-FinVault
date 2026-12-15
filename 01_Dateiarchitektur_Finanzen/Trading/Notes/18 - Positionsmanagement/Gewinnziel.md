@@ -139,6 +139,10 @@ aktualisiert: 2026-12-15
 - Die Wahrscheinlichkeit, am Ende von n Versuchen über dem Ziel zu liegen, ist ein einfacheres Problem als das Berühren irgendwann bis n. Der nach diesem Kriterium optimale feste Bruch ist nicht der Kelly-Bruch.
 - Die Strategie, die die Wahrscheinlichkeit maximiert, C bis zur Zeit n zu erreichen, setzt im Allgemeinen veränderliche Brüche, abhängig von Restzeit und Abstand zum Ziel.
 - Die erwartete Zahl der Versuche bis zum Ziel C ist in stetiger Näherung (ln C)/g(f) und hat das eindeutige Minimum bei f*. Asymptotisch minimiert Kelly die erwartete Zeit: das Verhältnis der Kelly-Zeit zur größten unteren Schranke über alle Strategien geht mit wachsendem C gegen 1.
+- Viele Trader betonen im Plan den Einstieg und nicht den Ausstieg und machen deshalb je Trade nicht genug Gewinn. Wer den Ausstieg nicht vor dem Öffnen durchdacht hat, hat das Risiko der Position nicht ausreichend berechnet.
+- Ein richtig gebauter Low-Risk-Plan liefert die optimalen Gewinne innerhalb der eigenen Komfortzone. Die Gewinne zu maximieren heißt dann, den Plan zu befolgen.
+- Ein Plan, der Jahr für Jahr 50 Prozent bringt und die Gewinne aufzinst, macht einen zu einem der besten Trader. Manche Pläne der Klienten von Tharp zielen auf dreistellige Jahresrenditen.
+- Manche Trader verschenken große Gewinne, weil sie schon bei einem Gewinn von einem Dollar aussteigen.
 
 ## Funktionsweise
 
@@ -270,6 +274,22 @@ aktualisiert: 2026-12-15
 - Manchmal ist es besser, von einem engen Stop ausgestoppt zu werden, als selbst zu schließen. Wer selbst schließt, schneidet weiteren Gewinn ab. Ein Stop innerhalb etwa eines Punkts oder auf dem Kurs, den das Verhalten der Aktie selbst anzeigt, lässt weiteren Gewinn zu und sichert das meiste von dem, was schon aufgelaufen ist.
 - Zeigt die Aktie zehn oder fünfzehn Punkte an, wird dem ein Risiko von drei Punkten gegenübergestellt. Der voraussichtliche Gewinn muss ein Mehrfaches des Risikos sein.
 - Es ist schlechte Praxis, eine Position viele Tage oder Wochen zu halten, ohne dass etwas herauskommt. Gesucht werden die Aktien, die anzeigen, dass sie am ehesten, am schnellsten und am weitesten laufen. Das Geld soll nahezu sofort Arbeit bekommen, nicht weil die Aktie laufen muss, nur weil man sie gekauft oder verkauft hat.
+- Zwei Wall-Street-Axiome schützen vor übermäßiger Gier: nicht auf das letzte Achtel warten, und einen Bullenmarkt als Long oder einen Bärenmarkt als Short nicht überziehen.
+- Eine Position, die 30 Prozent vorangekommen ist und von der man dann verlangt, sie müsse sich verdoppeln, ist ein Fall von Gier.
+- Verluste kurz schneiden und Gewinne laufen lassen darf nicht eine unbegründete Haltungsänderung rechtfertigen, sobald ein Anstieg oder Rückgang weit fortgeschritten ist.
+- Die wünschenswerteste Ausstiegsstrategie nimmt Gewinne und räumt die Position bei klimaktischer Aktion in der Kurszielzone.
+- Sie wird nicht automatisch, indem in der Mitte der Zone eine Order liegt; klimaktisches Volumen muss die Preisbewegung anhalten.
+- Die zweite Strategie steigt aus, wenn wiederholte Belege zeigen, dass der Trend nicht weitergeht und umkehren kann, und sie verlangt die Diagnose von Preis und Volumen.
+- Kauf-Test 9 und der entsprechende Reakkumulationstest verlangen, dass das geschätzte Gewinnpotenzial mindestens dreimal so groß ist wie der Verlust beim schützenden Stop; das Ziel kommt vom Figure-Chart.
+- Ein Stepping-stone confirming count bestätigt das ursprüngliche Basisziel, wenn die seitliche Ursache dieselben Ziele projiziert, und dieses bestätigte Ziel ist ein Grund, bis dorthin zu halten und dort auszusteigen.
+- Erste Überzeugung zur Gewinnmitnahme: Ändern sich die Bedingungen so, dass der Grund des Trades entfällt, werden die Gewinne genommen. Gier wird vermieden, es wird nur auf die Signale des Marktes reagiert.
+- Zweite Überzeugung: Gewinne werden genommen, wenn der Markt das Ziel erreicht. In den meisten Fällen ändern sich die Bedingungen schon vorher, und man steigt auf dieses Signal aus.
+- Trifft der Markt das Ziel, wird der Stop immer näher an den Kurs gezogen, und der Markt nimmt einen heraus. Läuft der Kurs danach weiter schnell in die eigene Richtung, gibt es keinen Grund, Gewinne zu nehmen.
+- Dritte Überzeugung: Ändert sich die Volatilität dramatisch und damit die Risikoparameter, werden Gewinne genommen. Sie steigt typischerweise, wenn der Markt populär wird und Massenhysterie herrscht, und das Risiko ist dann viel größer als der mögliche Gewinn.
+- Vierte Überzeugung: Bärenmarktbewegungen sind oft klimaktisch, und dieser Abschnitt kann über das Ziel hinauslaufen. Wartet man das Ende des Klimax ab, droht sofort danach ein Whipsaw in die Gegenrichtung. Bei einer solchen Bewegung werden die Gewinne sofort genommen.
+- Ausstiegsstrategie 1 verlangt klimaktische Volumenaktion, die eine Preisbewegung anhält. Ausstiegsstrategie 2 überwacht Preis- und Volumenhinweise auf Trenderschöpfung. Ihr diskretionärer Charakter kann die Fähigkeit belasten, überhaupt zu handeln.
+- Bärenmarktbewegungen sind oft klimaktisch, und der klimaktische Teil kann über das Ziel hinauslaufen. Wartet man sein Ende ab, droht sofort danach ein Whipsaw in die Gegenrichtung. Dann werden die Gewinne sofort genommen.
+- Steigt die Volatilität nach dem Einstieg dramatisch, ist das ein Grund, Gewinne mitzunehmen, weil das Risiko dann viel größer sein kann als der mögliche Gewinn.
 
 ## Risiken und Grenzen
 
@@ -277,6 +297,9 @@ aktualisiert: 2026-12-15
 - Wer auf hohe Volatilität geeicht bleibt, legt die Gewinnziele relativ weit. In der niedrigeren Volatilität erreicht der Markt sie im gehandelten Zeitrahmen nicht. Trades, die zunächst in die Richtung laufen, drehen und bleiben weit hinter den Erwartungen. Im Vergleich Januar zu Mai 2008 halbierte sich die mediane 30-Minuten-Spanne im S&P-E-Mini von 0,60 Prozent auf 0,28 Prozent.
 - Leistungsangst schneidet Gewinntrades ab, bevor Ideen ihr volles Potenzial erreichen.
 - Eine 12-Punkte-Bewegung des S&P-E-Mini am Morgen lag am äußersten oberen Ende der jüngsten Erwartungen und war ein Grund, Gewinne auf einer Short-Position mitzunehmen statt die Bewegung zu jagen.
+- Wer mit steigenden Buchgewinnen zuversichtlicher, selbstzufriedener oder übermütig wird, hebt die Gewinnziele auf unrealistische Niveaus. Das Beharren auf dem letzten Achtel ist oft unabsichtlich und unbewusst.
+- Je weiter man sich von der ursprünglichen Unterstützungszone entfernt und dem Widerstand nähert, an dem logisch eine Reaktion zu erwarten ist, desto kühner statt zaghafter wird man und erwartet die Fortsetzung.
+- In der Guyon-Studie wurde, was als vernünftiger Gewinn galt, im Lauf des Bullenmarkts angehoben, und größere prozentuale Gewinne wurden die Regel.
 
 ## Beispiele
 
@@ -322,6 +345,16 @@ aktualisiert: 2026-12-15
 - IGOI als Langfristtrade knapp über 3 Dollar, steigender EMA. Erstes Ziel nahe 15 Dollar, nächstes nahe 22 Dollar, den gescheiterten Zwischenrallyes. Das alte Hoch lag über 60 Dollar. Jede der zwei früheren Rallyes holte etwa die Hälfte des vorigen Bärenmarkts zurück. Der Weg kann Monate bis mehrere Jahre dauern, das Volumen ist niedrig, und ein Stop nahe dem Tief bei 2 Dollar macht das Risiko je Aktie hoch.
 - SLB: Gewinne wurden begonnen, als der Kurs sich der oberen Kanallinie und dem vorherigen Top näherte. 1.000 von 2.000 Stück zu 66,55 Dollar, der Rest am nächsten Tag zu 67 Dollar. Der Einstieg lag bei 60,80 Dollar.
 - ADSK am 10. Februar 2014: oberer Kanal 53,87 Dollar, unterer 47,61 Dollar. Verkauf bei 53,78 Dollar nach Kauf bei 51,77 Dollar entsprach 32 Prozent der Kanalhöhe.
+- Bei der San Francisco Company ergab der Count entlang 22 Dollar von Punkt 16 zurück über Punkt 4 eine Ursache von 27 Punkten und Ziele von 47 bis 49 Dollar, addiert zum Tief bei 20 und zur Count-Linie bei 22.
+- Der Count entlang 25 Dollar an Punkt 18 erlaubte Projektionen bis 57 Dollar.
+- Ein Count von 14 Punkten entlang 35 Dollar projizierte 49 und bestätigte damit das Maximum des ursprünglichen Basis-Counts.
+- Der Count entlang 31 an Punkt 23 projizierte nur 37 bis 39 und bestätigte 47 bis 49 nicht.
+- Der Ausstieg erfolgte bei 49 Dollar, der maximalen Wirkung des Counts entlang 35 von Punkt 22 bis 31, obwohl 51 bis 57 offen waren, weil eine weitere Konsolidierung erwartet wurde und die letzten acht Punkte das Risiko nicht rechtfertigten; die Aktie lief danach auf 54.
+- Zusätzlich machten das relativ hohe Volumen in der Zone um 49 und die einsetzende Schwäche des Marktindex, der vom höheren Preis der Aktie divergierte, den Ausstieg attraktiv.
+- Am Punkt 3 können die Aufwärtsziele erschöpft sein, und das Volumen bestätigt das neue Hoch bei 35 Dollar nicht. Nach dem Rückfall in die Range wird um 32 Dollar short gegangen, Ziele zwischen 24 und 21 Dollar.
+- Am Punkt 4 steigt das Volumen relativ, während der Kurs die Zone um 20 Dollar testet und am Tageshoch bei 22 Dollar schließt. Das ist die Gewinnmitnahme, nahe dem Schluss des Selling-Climax-Tages selbst oder früh am nächsten Tag.
+- Ausstiegsstrategie 1 zeigt sich, wenn das Volumen extrem groß wird, während die Aktie die Zielzone um 49 Dollar erreicht. Der Lauf von 43 auf 49 Dollar auf dem Balkenchart macht auf die näherrückende Gewinnmitnahme aufmerksam, bei beschleunigender Preisvolatilität.
+- Der Ausstieg um 49 Dollar wird in der täglichen Nachbesprechung und in der mentalen Probe geprobt, einschließlich des Streichens der Trailing-Stop-Orders und der Aufzeichnung im Journal.
 
 ## Unterschiedliche Quellenpositionen
 

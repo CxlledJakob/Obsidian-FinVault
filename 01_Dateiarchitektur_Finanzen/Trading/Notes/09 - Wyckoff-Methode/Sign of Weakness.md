@@ -19,6 +19,7 @@ aktualisiert: 2026-12-15
 ## Kurzdefinition
 
 - Schwäche zeigt sich, wenn das Angebot die Nachfrage überwindet: kein weiterer Fortschritt auf hohem Volumen, tiefere Hochs, Tiefs und Schlüsse, und Volumen, das auf Rücksetzern hoch bleibt oder auf Rallyes deutlich schrumpft.
+- Eine Sign of Weakness tritt gewöhnlich auf erhöhter Preisspanne und erhöhtem Volumen auf, verglichen mit der vorangehenden Rally, und zeigt die Dominanz des Angebots.
 
 ## Kernaussagen
 
@@ -39,6 +40,18 @@ aktualisiert: 2026-12-15
 - Schwäche entwickelt sich, wo Angebot nicht absorbiert wird: die Rallys ziehen keine Nachfrage guter Qualität mehr an, die Aktivität schrumpft auf der Erholung, und eine neue Angebotswelle bricht die Unterstützung um 409.
 - Am 19. September stoppt ein tieferes Top die Eröffnungsausbeulung, und Periode 2 bringt bei anhaltend hoher Aktivität eine Flut von Angeboten. Das beendet den Anstieg und beginnt die substantielle Reaktion.
 - Die Bildunterschrift zur Verteilungszone nennt Unfähigkeit, Angebot zu absorbieren, und Entwicklung von Schwäche. Das Wave-Chart zeigt dabei Einzelheiten der Bandaktion, die der zusammengesetzte Durchschnitt allein nicht zeigt.
+- Bei Engelhard ist der scharfe Preisbruch von 64 auf 52 Dollar auf ausweitendem relativem Volumen die Sign of Weakness, weil das Angebot klar die Kontrolle hat.
+- Die folgende Rally auf abnehmendem Preis und schrumpfendem Volumen ist der Test dieser Schwäche.
+- Am Ende dieses Tests kann verkauft oder leerverkauft werden, und von diesem Punkt wird der Figure-Chart-Count genommen.
+- Im Distributionsschema liegt sie an Punkt 10; der erste Fall auf das Eis hält, und es wird versucht, wieder voranzukommen.
+- Nach dem Patt in Phase B bricht sie das Patt mit deutlich erhöhter Spanne und erhöhtem Volumen nach unten, und sie kann durch das Eis fallen oder nicht.
+- Die folgende Rally zum Last Point of Supply ist gewöhnlich nicht überzeugend und hat weniger Spanne oder weniger Volumen.
+- In Phase D nimmt der Beleg zu, dass das Angebot dominant wird, entweder durch den Bruch durch das Eis oder durch eine weitere Sign of Weakness zurück in die Range nach einem Upthrust.
+- Leerverkauft wird nach dem Backup, der auf einen Abwärts-Jump folgt, und dieser Abwärts-Jump ist eine Sign of Weakness.
+- In der Eis-Analogie warnt das Verfehlen des oberen Widerstands vor Schwäche, und der Bruch der Unterstützung ist das Fallen durch das Eis; zwei gescheiterte Versuche, wieder darüber zu kommen, münden in den Markdown.
+- Das Verfehlen des oberen Widerstands ist die Warnung möglicher Schwäche, und der folgende Bruch der Unterstützung auf weiter Spanne und stark zunehmendem Volumen ist die Sign of Weakness.
+- Die Bedeutung des Bruchs wird durch die folgenden Tests bestätigt; scheiternde Rallyes und der Rollenwechsel der alten Unterstützung zum Widerstand verschärfen die Schwäche.
+- Zwei gescheiterte Versuche, wieder über die gebrochene Unterstützung zu kommen, münden in der Eis-Analogie in die Markdown-Phase.
 
 ## Funktionsweise
 
@@ -67,6 +80,8 @@ aktualisiert: 2026-12-15
 
 ## Beispiele
 
+- Bei Nokia folgte auf das Verfehlen des oberen Widerstands der Bruch um 425 im August 2000 auf extrem weiter Preisspanne und mit enormer Volumenzunahme durch die Linie der früheren Tiefs.
+- Zwei Rallyes scheiterten danach am zweiten und dritten Last Point of Supply, und das frühere Unterstützungsniveau wirkte als Widerstand.
 
 ## Unterschiedliche Quellenpositionen
 

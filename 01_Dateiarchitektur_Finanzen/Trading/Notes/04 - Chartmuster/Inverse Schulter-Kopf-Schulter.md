@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-15
 ---
 
 # Inverse Schulter-Kopf-Schulter
@@ -25,6 +25,12 @@ aktualisiert: 2026-12-13
 - Roberts’ Random-Walk-Charts zeigten Schulter-Kopf-Schulter-Böden, obwohl ein Random Walk keine echten Muster enthält.
 - Schulter-Kopf-Schulter-Böden gehören zu den geordneten Formen, deren Auftreten der intuitiven Erwartung widerspricht, Zufallsdaten seien völlig formlos.
 - Daraus wird zu Unrecht geschlossen, solche Formen stammten aus einem nichtzufälligen Prozess, der sich visuell analysieren lasse und dessen Muster für Prognosen nützlich seien; Roberts zeigte, dass Random Walks diese Muster leicht zeichnen.
+- Auf dem Balkenchart werden ein oder meist zwei oder drei mögliche Umkehrmuster identifiziert, zum Beispiel ein inverser Schulter-Kopf-Schulter-Boden, dem auf demselben Chart ein Cup-and-Handle folgt.
+- Der Point-and-Figure-Count wird von der rechten Schulter oder vom Henkel genommen, also vom letzten Rücksetzer vor dem Preisanstieg oder der Markup-Phase.
+- Gezählt werden die Boxen quer durch die Akkumulationsformation von Schulter zu Schulter; die Zahl der Spalten wird mit dem Wert je Box multipliziert, auch wenn manche Spalten nur zwei Boxen und andere mehrere enthalten.
+- Der Boden 2002 bis 2003 hatte 72 Spalten zu je 100 Punkten, zusammen 7.200 Punkte; addiert zum Tief des Kopfes von 7.200 ergibt das eine Aufwärtsprojektion von 14.400.
+- Diese inverse Schulter-Kopf-Schulter-Basis von 2002 bis 2003 definiert das Ausmaß des neuen Bullenmarkts, der von März bis Juni 2003 begann.
+- Zuerst wird die Mindestprojektion benutzt, um das Chance-Risiko zu schätzen; konservativ ist das Leitprinzip.
 
 ## Funktionsweise
 

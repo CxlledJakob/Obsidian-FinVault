@@ -149,6 +149,41 @@ aktualisiert: 2026-12-15
 - Wer selbst kaufen wollte, würde den Preis so tief drücken, wie er kann. So spielt der große Operator, und dieses Vorgehen wird auf den Charts verfolgt, damit er für einen arbeitet.
 - Der beste Zeitpunkt zu kaufen ist, wenn alle Aktien gemeinsam fallen, und der beste Zeitpunkt zu verkaufen, wenn der ganze Körper der Aktien stark ist.
 - Wer auf den Anstiegen, Rallys und Booms nicht herauskommt, hat kein Geld, um in den Einbrüchen, Paniken und Depressionen zu kaufen.
+- Im Life-Cycle-Modell liegt die Akkumulation im unteren linken Quadranten; dort soll jeder Ausbruch nach oben mit hohem Volumen gekauft werden, im oberen rechten Quadranten der Distribution nicht.
+- Die Basis zeigt, dass innovatives Smart Money, die Strong Hands, einen neuen Bullenmarktzyklus vorbereitet; der Early Adopter kauft den Ausbruch aus dieser Basis.
+- Primäre, intermediäre und kurzfristige Preisbewegungen durchlaufen denselben Zyklus aus Akkumulation, Markup, Distribution und Markdown, deshalb muss jeder Trend enden.
+- Allmählich expandierendes Volumen bei steigenden Preisen nach dem Ausbruch aus der Basis bestätigt, dass Käufer eintreten und ein Bullenmarkt-Bandwagon entsteht.
+- Schweres Volumen, ohne dass der Preis nach einem langen Rückgang weiter nachgibt, zeigt, dass der Rückgang nahezu abgeschlossen ist, ein Selling Climax erreicht wurde und die Akkumulation wahrscheinlich beginnt.
+- Die Innovatoren, historisch NYSE-Specialists, Corporate Insider und große Investmentorganisationen, erklären die ersten Akkumulationsniveaus und beeinflussen die späteren Adoptoren.
+- Der Specialist akkumulierte als Händler Inventar zu Schnäppchenpreisen, wenn die Nachrichten schlecht waren und andere Anleger pessimistisch waren, und hob den Preis danach an.
+- Der dritte Schritt der Wyckoff-Methode wählt Aktien unter Akkumulation oder Reakkumulation, deren Ursache das Mindestziel erreicht oder übersteigt, gelesen am Point-and-Figure-Chart der Einzeltitel.
+- Zieht der Composite Man eine öffentliche Gefolgschaft an, kann er akkumulieren und die Preise hochmarkieren; scheitert das, wechselt er die Seite oder verschiebt die Aktion.
+- Die idealisierte Skizze des Marktzyklus zeigt die Akkumulationszone dort, wo die Nachfrage das Angebot übersteigt, entlang eines breiten primären Wachstumstrends, im Beispiel eines primären Bullenmarkts.
+- Auf dem Balkenchart wird zuerst der Abschluss einer horizontalen Akkumulation erkannt, erleichtert durch das Paar aus Action und Test; danach wird die Ursache auf dem Figure Chart gezählt.
+- Die horizontalen Formationen des Figure Chart messen das bullische Potenzial, das während der Trading Range aufgebaut wurde; der folgende Trend ist die Wirkung.
+- Die Vollendung einer horizontalen Akkumulation auf dem Balkenchart wird über Action und Test erkannt: die Action ist der Ausbruch über die jüngste Handelsspanne, der Test der Rücklauf zum Ausbruchspunkt.
+- Der Last Point of Support ist der Endpunkt dieses Rücklaufs und der Ausgangspunkt, die Ursache auf dem Figure-Chart zu messen und eine Long-Position zu eröffnen.
+- Im Merrill-Lynch-Beispiel endet der Rücklauf bei 72 Dollar nach dem Ausbruch bei 77 Dollar um den 15. August; der Count entlang der 72-Dollar-Linie auf dem Ein-Punkt-Reversal-Chart ergibt 27 Punkte und ein Ziel von 92 bis 99 Dollar.
+- Die Aufwärtsaktion nach diesem Last Point of Support bei 72 Dollar bestätigt, die Position im Hinblick auf dieses Kursziel zu halten.
+- Die inverse Schulter-Kopf-Schulter-Basis von 2002 bis 2003 definiert das Ausmaß des neuen Bullenmarkts, der von März bis Juni 2003 aus dieser Akkumulation startete.
+- Die Aufwärtsumkehr aus dieser Basis folgt dem Gesetz von Angebot und Nachfrage und wurde durch positive Divergenzen des Optimism/Pessimism-Index, eines On-Balance-Volume, Ende 2002 und Anfang 2003 vorweggenommen.
+- Diese Divergenzen zeigen eine Erschöpfung des Angebots und eine steigende Dominanz der Nachfrage.
+- Der steil steigende On-Balance-Volume-Index bestätigte den bullischen Preistrend 2003, und die Akkumulation in der Handelsspanne setzte sich fort, während die Preise stiegen.
+- Die neun klassischen Kauf-Tests definieren, wann eine Trading Range endet und ein neuer Aufwärtstrend, die Markup-Phase, beginnt, und sie bestimmen die spekulative Linie des geringsten Widerstands nach oben.
+- Sie diagnostizieren das Entstehen eines neuen Bullentrends aus einer Basis, die sich nach einem bedeutenden Preisrückgang bildet.
+- Das Bestehen aller neun Tests bestimmt diese Linie.
+- Schematic 1 zeigt die Phasen A bis E, die in einer Akkumulations-Range typisch sind; die Linien A und B definieren die Unterstützung, C und D den Widerstand, und das Schema bildet nicht alle Varianten ab.
+- In der Range ist der vorige Move gestoppt, Angebot und Nachfrage sind relativ im Gleichgewicht, und die Akkumulationskampagne baut dort die Ursache für den folgenden Bullentrend; der Aufbau braucht Zeit.
+- Die große Belohnung liegt in der Teilnahme am Trend, der aus der Range entsteht.
+- Der Composite Man als Händler sammelt zuerst eine Aktienlinie, führt dann das Markup im Preis, verteilt die Linie an der Spitze und liquidiert den Rest in der Markdown-Phase.
+- Das Life-Cycle-Modell des Mengenverhaltens trägt den Wyckoff-Zyklus aus Akkumulation, Markup, Distribution und Markdown. Die S-Kurve des Life Cycle legt sich unter die S-Kurve von Akkumulation, Markup und Distribution.
+- Der untere linke Quadrant des Life Cycle definiert die Mischung aus Preis, Volumen, Zeit und Sentiment, die eine Kaufgelegenheit mit geringem Risiko aufsetzt. Die Indikatoren darin gelten als weitere Evidenz, dass der Composite Man am Werk ist.
+- Kaufauslöser sind Springs am Boden einer Akkumulations-Trading-Range sowie Jumps und Backups, also Ausbrüche und Rückläufe, an ihrer Oberkante.
+- Steigende Böden innerhalb einer horizontalen Trading Range sind zwingende Evidenz, dass der Eingriff des Composite Man in der Akkumulation Erfolg hat. Er vergleicht dafür ständig die Kauf- und Verkaufswellen.
+- Am Anfang des oberen Zyklus kauft er tief von den Nachzüglern, die am Boden in Panik sind.
+- Die S-förmige Kurve des Life Cycle Model of Crowd Behavior passt auf die Wyckoff-Phasen Akkumulation, Markup, Distribution und Markdown und gibt ihnen ein wissenschaftliches Fundament.
+- Der Composite Man steigt ein, um Schnäppchen von den öffentlichen Verkäufern aufzunehmen, die glauben, die Preise würden viel tiefer fallen, und die deshalb eilig abgeben; das zeigte sich in den Charts Euro/US-Dollar und Australischer Dollar/US-Dollar.
+- Im Wyckoff-Akkumulationsschema sind die Einstiege ideal der Secondary Test, das Backup to the Edge of the Creek oder der Last Point of Support nach dem Ausbruch nach oben am Ende der Trading Range.
 
 ## Funktionsweise
 
@@ -181,6 +216,24 @@ aktualisiert: 2026-12-15
 - Vom 27. bis 30. April erscheinen milde Anzeichen, dass für panische Verkäufer die Tasche gehalten wird, zugleich mit deutlicheren Wendepunktzeichen im Gesamtmarkt.
 - Der Anstieg beginnt am 16. November gerade dann, wenn die Chance gering ist, um die Tiefs eine unhandliche öffentliche Gefolgschaft anzuziehen. U.S. Steel verhielt sich im November 1936 ähnlich.
 - Behandelt man den Fall von 22 auf 15 von Juli 1934 bis Januar 1935 als ausgedehnten Shake-out, ist die Linie von vierzehn 22ern von Mai 1934 bis August 1935 das Hauptunterstützungsniveau dieser alten Akkumulationszone; eine optimistische Schätzung nennt 56 als höchstes Ziel.
+- Im Adoptions- und Diffusionsmodell, das Pruden an den Aktienmarkt anpasst, ist Phase I die Akkumulation und liegt bei den Innovatoren und Insidern am Beginn der Adopterkurve, vor Markup, Distribution und Markdown.
+- Tabell schildert die Pools vor 1929 so: Kundenberater und willige Broker streuten, eine Aktie falle schnell; war der Kurs gedrückt, kaufte der Pool, trieb den Preis wieder hoch, setzte mit Untergangsgerüchten erneut Druck und kaufte am Boden nach.
+- Lag der Pool nah an der Gesellschaft, konnte er nach Tabell das Gerücht einer Dividendenkürzung in eine echte Kürzung überführen lassen und den Kurs so noch einmal drücken.
+- Hatte der Pool alles akkumuliert, was er akkumulieren konnte, folgte die Markup-Phase, danach der Breakout, und erst dann liquidierte der Pool mit enormem Gewinn.
+- Phase A zeigt die Erschöpfung des zuvor dominanten Angebots in Preliminary Support und Selling Climax; panisches Verkaufen des Publikums wird von größeren professionellen Interessen nahe dem Boden aufgenommen, danach folgt die Automatic Rally.
+- Ein erfolgreicher Secondary Test zeigt weniger Verkauf als der Selling Climax, engere Spanne und geringeres Volumen und soll etwa auf demselben Preis stoppen; die Tiefs von Selling Climax und Secondary Test und das Hoch der Automatic Rally setzen die Grenzen der Range.
+- Phase A muss keine dramatische Ausweitung von Spanne und Volumen enthalten; besser ist sie, weil der heftigere Verkauf mehr Verkäufer ausräumt und einen ausgeprägteren, nachhaltigeren Markup vorbereitet.
+- Ist die Range eine Reakkumulation innerhalb eines laufenden Anstiegs, fehlen Preliminary Support, Selling Climax und Secondary Test der Erstbasis; Phase A ähnelt dann Phase A der Distribution, bleibt aber die Zone, in der der vorige Trend stoppt, und die Phasen B bis E laufen wie in der Erstbasis.
+- Phase B baut die Ursache. Angebot und Nachfrage sind weitgehend im Gleichgewicht, früh sind die Schwünge weit und das Volumen größer und unregelmäßiger; zum Verlassen der Range hin wird das Angebot schwächer, die Nachfrage stärker, und das Volumen nimmt ab.
+- Phase C ist der Test, ob die Aktie bereit für den Markup ist, entweder mit höheren Hochs und Tiefs aus der Range oder über einen Spring unter die alte Unterstützung; der Spring wird bevorzugt, weil er schwache Halter ausräumt und die Richtung falsch erscheinen lässt.
+- Vor diesem Test ist nicht sicher, dass die Range Akkumulation ist; die Position wird erst eröffnet, wenn genug Belege vorliegen, dass der Markup beginnt.
+- Der Shake-out an Punkt 7 ist der erste vorgeschriebene Long-Einstieg, der Secondary Test an Punkt 8 ist besser, und Sign of Strength samt Jump across the Creek an Punkt 9 schiebt die Range in Phase D.
+- Phase D verlangt Vorstöße auf weiterer Spanne und steigendem Volumen und Reaktionen auf kleinerer Spanne und geringerem Volumen; fehlt das Muster, wird nicht aufgestockt und die Anfangsposition eher geschlossen.
+- Eingestiegen oder aufgestockt wird, wenn die Aktie die Range verlassen will, an Punkt 11 nach dem Sprung über den Widerstand und an Punkt 13, einem wichtigeren Last Point of Support.
+- Phase E: die Aktie verlässt die Range, die Nachfrage hat die Kontrolle, Rücksetzer sind unausgeprägt und kurz.
+- Ein Selling Climax stärkt den Fall für Akkumulation, bestätigt sie aber nicht; die Range kann Akkumulation, Redistribution oder nichts sein.
+- Der Composite Operator bereitet eine Aktie auf den Anstieg vor, indem er zuerst die schwachen Halter durch einen geförderten panischen Abverkauf herausdrängt, die Kurse danach niedrig hält und seine Linie, sein Lager, vom müden und ängstlichen Publikum kauft.
+- Danach führt er den Angriff, der den Ausbruch nach oben bei gutem Volumen erzeugt, und beginnt die Markup-Phase.
 
 ## Voraussetzungen
 
@@ -189,6 +242,8 @@ aktualisiert: 2026-12-15
 
 - Von allen Zeitpunkten, eine Position einzugehen, ist das Sprungbrett der beste, weil das Geld nicht gebunden wird, keine Zinsen auf untätige Long-Trades anfallen und Gelegenheiten in anderen Aktien nicht verpasst werden.
 - Fast jeden Tag stehen einige Aktien auf dem Sprungbrett, bereit für einen scharfen Anstieg, der ein wichtiger Anstieg werden kann, oder für einen Sturz, der ein Rückgang von 10, 25 oder 50 Punkten einleiten kann.
+- Bloßes Kaufen von Ausbrüchen kann gefährlich sein; Canada steigt ein, wenn der Trend in Gang kommt, und kauft den Secondary Test nach dem Ausbruch, also das Backup to the Edge of the Creek nach dem Jump Across the Creek.
+- Die Vorbereitung des Composite Man auf seine Kampagne ähnelt den idealen Beispielen der Wyckoff-Schemata, die Canada für Akkumulation und Distribution griffbereit hält.
 
 ## Regeln und Kriterien
 
@@ -220,6 +275,10 @@ aktualisiert: 2026-12-15
 - Oft startet die gerade verkaufte Aktie wieder, weil die Sponsoren die unerwünschten verfrühten Bullen abgeschüttelt haben, während die Führung des zweiten, nun starken Titels auf der Ausbuchtung ein wenig an die unsteten Nachläufer abgibt.
 - Die fünf Tage seitwärts vom 26. bis 31. Juli waren eine ausreichende Basis für eine weitere Rally, aber noch kein logischer Kauf für einen großen Anstieg, weil das Fundament die alte Decke noch nicht überwand.
 - Ein Teilrücklauf auf 15 kann versucht werden; Aktien ohne die Sperre eines alten Angebotsniveaus bieten an diesem Punkt bessere Chancen.
+- Im Dow 2002 bis 2003 messen 72 Boxen zwischen rechter und linker inverser Schulter zu je 100 Punkten eine Basis von 7.200 Punkten; addiert zum Tief von 7.200 projizieren sie 14.400, bevor Distribution und der nächste Bärenmarkt einsetzen.
+- Bei Commerz Bank 1997 bis 1999 waren alle neun Kauf-Tests bestanden, darunter eine komplexe inverse Schulter-Kopf-Schulter unter der horizontalen Widerstandslinie MM und ein Kauf auf dem Rücksetzer zur Nackenlinie nach dem hochvolumigen Anstieg im zweiten Quartal 1999.
+- Von Dezember 2004 bis August 2005 sprach die Preis- und Volumenaktion eher für Akkumulation als für Distribution. Großes Volumen an den Tiefs im März und im Mai bis Juni 2005 spricht ebenfalls für Akkumulation.
+- Punkt 1 ist ein Test der Bereitschaft zum Anstieg: ein Eindringen unter die frühere Unterstützung, angelegt, um eine Gefolgschaft öffentlicher Verkäufer anzulocken. Das vergleichsweise schwere Volumen in den letzten Juliwochen und der ersten Augustwoche 2005 zeigte einen erheblichen Aufwand der Bären, der bärische Rückgang setzte sich aber nicht fort und wurde von der Rally Ende August umgekehrt.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Informationskaskade
@@ -68,6 +68,12 @@ aktualisiert: 2026-12-14
 - Der scheinbare Wert von Sammlerstücken beruht auf zirkulärem Denken: Menschen kaufen, weil andere kürzlich gekauft haben. Das treibt die Preise, zieht Publizität an und erzeugt die Illusion attraktiver Renditen. Diese Logik kann jederzeit versagen.
 - Die allgemeine Tendenz ist, dass Kaufen weiteres Kaufen und Verkaufen weiteres Verkaufen auslöst.
 - Sieht man Mr. Market die Preise heben und kauft man seinem Beispiel, setzt man sein Urteil über das eigene, obwohl er nichts weiß und nur das gemeinsame Handeln vieler Käufer und Verkäufer ist.
+- Die Diffusion einer Mode, und analog einer Marktbewegung, wird getragen von Meinungsmachern, Werbung, Einzelhandel, Mundpropaganda, Imitation, Ansteckung, Konvergenz und Konformität.
+- Mundpropaganda unter Innovatoren und frühen Adoptern verstärkt die Konvergenz auf wenige akzeptierte Looks.
+- Je mehr die neue Mode schon getragen wird, desto größer der Druck zur Übernahme, auch ohne dass jemand die Nicht-Adopterin direkt anspricht.
+- Le Bon: Durch Suggestion und Ansteckung werden Gefühle und Ideen in eine identische Richtung gedreht und die suggerierten Ideen sofort in Handlungen verwandelt. Der Einzelne in der Menge wird zum Automaten, den nicht mehr sein Wille führt.
+- Die Ausbreitung startet in einem Zentrum und arbeitet in konzentrischen Kreisen nach außen, die Nächsten zuerst und die Fernsten zuletzt, bis die Käufer erschöpft sind und die Innovatoren schon zum Gegenteil übergegangen sind.
+- Ein steigender Preis ist nach Ridley ein Bandwagon.
 
 ## Voraussetzungen
 

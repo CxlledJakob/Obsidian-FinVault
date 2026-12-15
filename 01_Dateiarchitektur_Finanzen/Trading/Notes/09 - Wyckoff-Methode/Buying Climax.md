@@ -81,6 +81,17 @@ aktualisiert: 2026-12-15
 - Am 29. August erreicht die Aktivität klimaktische Stärke, während die klügeren Bullen und die gewitzten Bären alles abgeben, was die Käufer auf dem neuen Hoch bei 421 noch nehmen.
 - In Periode 3 bleiben Volumen und Aktivität sehr hoch, und die Führer verlieren sofort den ganzen Gewinn der ersten Ausbeulung. Das markiert den Höhepunkt dieses Anstiegs und den Wechsel des mittleren Trends von bullisch zu bärisch.
 - Publikum und Boardrooms hatten den Bruch als Sieg gelesen und waren eingesprungen; damit war die restliche Kaufkraft erschöpft.
+- Auf einen Buying Climax folgt unweigerlich eine technische Reaktion.
+- Buying Climaxes und Selling Climaxes sind frühe Warnsignale einer bevorstehenden Trendumkehr.
+- Er steht in Phase A der Distribution an Punkt 2, oft in weiter Preisspanne und auf klimaktischem Volumen, nach dem Preliminary Supply an Punkt 1.
+- Danach folgen die Automatic Reaction und der Secondary Test des Buying Climax, gewöhnlich auf vermindertem Volumen; das ist im Wesen die Umkehrung von Phase A der Akkumulation.
+- Phase A der Distribution kann auch ohne klimaktische Aktion enden; dann sind abnehmende Spanne und abnehmendes Volumen der einzige Beleg, dass die Nachfrage erschöpft ist.
+- Verkaufstest 3 umfasst Preliminary Supply und Buying Climax und wird aus Vertikal- und Figure-Chart bestimmt, angewandt auf einen Durchschnitt oder eine Aktie nach einem Anstieg.
+- Bei AP Land registrieren 1999 hochvolumige Stopps des Aufwärtstrends; der Buying Climax am Preishoch ist besonders ausgeprägt, und tiefere Unterstützungen erscheinen sofort danach sowie beim Bruch der horizontalen Linie MM.
+- Reakkumulationszonen beginnen nach einem Preisanstieg und damit meist mit einem Buying Climax, nicht mit Preliminary Support, Selling Climax und Secondary Test.
+- Dieselbe Eröffnung mit Preliminary Supply und Buying Climax kann auch eine Distribution nach einem Bullenmarkt-Anstieg sein, sodass die Climax-Regel allein beide Fälle nicht trennt.
+- Bei der San Francisco Company begann die Seitwärtsphase an Punkt 19 mit einem Buying Climax, der auf mögliche Reakkumulation vor der Wiederaufnahme oder auf Distribution und Trendumkehr hinwies.
+- Der Händler rechnete daraufhin das Aufwärtsziel von 49 Dollar neu und wartete diese Unterbrechung ab, statt sie sofort als Fortsetzung zu handeln.
 
 ## Funktionsweise
 
@@ -128,6 +139,8 @@ aktualisiert: 2026-12-15
 - Die Aktion vom 30. Oktober ist ein Buying Climax. Der folgende Rücksetzer auf 15 kann eine normale Reaktion sein, ist aber zu viel, um die Erwartung eines sofortigen Markups wach zu halten.
 - Der Volumenschub am 10. November sieht wegen des tiefen Schlusses wie ein Buying Climax aus; danach sackt der Kurs auf 14 1/4, und an den letzten beiden Tagen verengt sich die Spanne auf Bruchteile, während das Volumen entscheidend schrumpft.
 - Die Schübe vom 7. und 22. Oktober können sich als kleinere Buying Climaxes erweisen; die nächsten ein oder zwei Tage geben die Antwort.
+- Punkt A, die Hochvolumen-Kulmination des Anstiegs vom Niveau 60 auf 76, wurde als vorläufiger Buying Climax markiert.
+- Punkt C war der erfolgreiche Secondary Test: Spread und Volumen der Rally vom Reaktionstief 71 zurück auf 76 waren erheblich enger und leichter als auf dem früheren Anstieg von 60 auf 78, die Nachfrage war im Stoß nach A verbraucht.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -147,6 +160,9 @@ aktualisiert: 2026-12-15
 - In diesem Text ist der Buying Climax die Aufpeitschung vom 9. August mit abrupter Volumenzunahme auf der Rally, auf der zuvor aufgenommenes Material zurück auf den Markt geworfen wird, und ein Grund, die Long-Position zu schließen.
 - In diesem Text ist der Buying Climax ein Aufwärtsstoß mit klimaktischem oder für die Sitzungsdauer ungewöhnlich großem Volumen, wie am 26. November, am kurzen Samstag auf 16 1/8 und als dreitägiger Schub ab dem 20. August, nicht der Kauf der Insider am Boden eines Bärenmarkts.
 - In diesem Kurs von 1931/1937 wird der Buying Climax am Volumenhöhepunkt eines Anstiegs gelesen und als Anlass einer Reaktion, nachdem der Folgetag den Gewinn auslöscht und nahe dem Tief schließt.
+- In dieser Quelle ist ein Buying Climax das Ende einer Welle intensiven Kaufens und oft mit überkauften Zuständen verbunden; das relative Volumen weitet sich, der Preisindex rückt aber nicht im selben Maß vor, weil die Gegenseite mit Kraft eintritt.
+- In dieser Quelle ist ein Buying Climax der Hochvolumen-Höhepunkt einer scharfen Aufwärtsbewegung und wird als vorläufig markiert, bis der folgende Secondary Test ihn beweist oder widerlegt.
+- In diesem Text ist der Buying Climax der Punkt, an dem sich ausweitende Spanne und Kaufkraft kulminieren und schweres oder dringendes Kaufen des Publikums von größeren professionellen Interessen zu Preisen nahe einem Top bedient wird.
 
 ## Eigene Erkenntnisse
 

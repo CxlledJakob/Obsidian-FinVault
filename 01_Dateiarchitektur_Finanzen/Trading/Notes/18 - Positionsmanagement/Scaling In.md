@@ -107,6 +107,7 @@ aktualisiert: 2026-12-15
 - Bei großen Größen verringert Scaling-in zusammen mit Scaling-out die Marktauswirkung der Trades.
 - Der Vorteil des schrittweisen Ausstiegs bleibt auch, wenn die Reihe nicht wirklich stationär ist und nie zum Mittel zurückkehrt, weil kleine Gewinne fortlaufend realisiert werden.
 - Scaling-in ist im Backtest oft nicht optimal, im Live-Handel aber häufig nützlich, weil Volatilitäten und Wahrscheinlichkeiten sich ändern.
+- Wird der Kursrückgang nach dem Einstieg wegrationalisiert, kann der Fehler verstärkt werden, indem beim weiteren Fallen zusätzliche Stücke gekauft werden, um den Mut der Überzeugung zu zeigen.
 
 ## Beispiele
 

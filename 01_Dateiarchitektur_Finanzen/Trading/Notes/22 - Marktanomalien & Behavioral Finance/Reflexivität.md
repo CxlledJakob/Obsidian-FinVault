@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-15
 ---
 
 # Reflexivität
@@ -78,6 +78,9 @@ aktualisiert: 2026-12-13
 - Reflexivität ist bei den meisten Papieren die meiste Zeit ein kleiner Faktor, gelegentlich aber wichtig. Sie ist ein Joker, bestimmt nicht durch die Geschäftsgrundlagen, sondern durch die Finanzmärkte selbst.
 - Kapital, das in eine Anlageklasse fließt, kann reflexiv die Fähigkeit beeinträchtigen, die historisch attraktiven Renditen dieser Klasse weiter zu erzeugen.
 - Renditen wohnen einer Anlageklasse nicht inne; sie entstehen aus den Fundamentaldaten der Geschäfte und dem Preis, den die Anleger zahlen.
+- Preistrends nähren sich selbst: steigende Preise ziehen mehr Käufer an, fallende Preise mehr Verkäufer.
+- Eine sich gegenseitig verstärkende Spirale aus expandierendem Volumen und steigenden Preisen hält an, solange die Rally weitere Käufer anzieht; kann sie keine Gefolgschaft mehr anziehen, ist das Reservoir potenzieller bullischer Adoptoren erschöpft.
+- Öffentlicher Optimismus oder Pessimismus wird stark vom Feedback des Tapes, den Dow Industrials, geprägt: ein steigender Trend wird als Omen einer rosigen Zukunft genommen, die Deutungen der Kommentatoren verstärken die positive Meinung, und am Ende zieht der Trend alle Käuferkategorien an.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Selbstbeobachtung
@@ -173,6 +173,23 @@ aktualisiert: 2026-12-14
 - Tagebucheinträge dienen als extra-craniales Gedächtnis, als Werkzeug, um die Struktur des Erfolgs aufzubauen. Das Gedächtnis ist der Grundstein, aus Erfolgen und noch mehr aus Fehlschlägen zu lernen.
 - Die meisten vergessen vergangene Trades schnell. Das Journal zwingt zur Rückkehr, wenn die Entscheidungen von der rechten Chartkante in die Mitte des Charts gewandert sind.
 - Kurz nach dem Beginn der Nachschauen zwei Monate später wurden zwei eigene Probleme sichtbar: die Stops waren etwas zu eng, und ein leicht höherer Risikobetrag verringerte die Whipsaws deutlich; kurzfristige Swings waren oft gut, größere Trends daraus wurden oft verpasst. Dieses Wissen wurde genutzt, um die Methoden anzupassen.
+- Wyckoff verlangt eine durchsuchende Analyse des eigenen mentalen Prozesses. Man selbst ist der wichtigste Faktor der Leistung, und die Leistung ist objektiv Gewinn, Breakeven oder Verlust.
+- Die Selbstanalyse trennt den wirklich schweren Trade, der gegen die Menge geht, von der Lage, in der man den Trade nur schwer erscheinen lässt, weil man nicht in der Stimmung ist. Ohne sie weiß man das nicht.
+- Nützlich ist die Annahme, aus Anteilen zu bestehen, die großteils unbewusst sind und jeder eine positive Absicht tragen, etwa Schutz, Sicherheit, Geld, Spaß, Liebe oder Aufregung.
+- Die Verhaltensweisen eines Anteils kollidieren oft mit denen eines anderen. Wird das Signal eines Anteils ignoriert, wird es dramatischer, bis hin zu extremer Angst oder einem großen Verlust.
+- Sobald die Anteile wissen, dass man auf sie achtet, brauchen sie keine dramatischen Signale mehr. Achtgeben gilt den inneren Hinweisen über den ganzen Tag, als Stimme, Bild oder Gefühl.
+- Ohne Selbstanalyse vor dem Handel wird aus Gewohnheit gehandelt, und der plötzliche Verlust bleibt unerklärlich.
+- Sich selbst und die Regeln objektiv zu prüfen gelingt nicht, solange man aktiv im Markt ist. Die periodische Überprüfung braucht deshalb einen Tag abseits des Marktes.
+- Zuerst werden die geschriebenen Nachbesprechungen frisch gemacht, dann wird das Handelstagebuch auf Stärken und Schwächen durchgegangen.
+- Das Journal der Kampagne hält neben Gewinn und Verlust fest, ob die mentale Haltung während der Kampagne stand oder fehlte.
+- Werden Bedürfnisse außerhalb des Marktes nicht erfüllt, handeln die entsprechenden Anteile im Markt, und das bringt langfristig kein Geld. Der Markt vergrößert persönliche Probleme, statt sie zu lösen.
+- Ein Klient konnte die Vorschläge meist nicht befolgen und tat, wenn er handelte, das Gegenteil dessen, was er eigentlich wollte.
+- Ein brauchbares Modell teilt sich in drei Anteile: Analytiker, Trader und Buchhalter. Der Analytiker will mit den Marktansagen richtigliegen, der Trader will aktiv beteiligt sein, der Buchhalter will großes Equity-Wachstum und kleine Drawdowns.
+- Jeder Anteil hat eine gute Absicht. Aus dem Lot gerät es, wenn einer zu dominant wird oder zwei miteinander kollidieren. Man ertappt sich dann beim Streit, zu viel zu handeln und zugleich an einem Trade zu wenig zu verdienen, weil die Furcht vor dem Risiko eines länger offenen Trades dazwischenfunkt.
+- Diese inneren Konflikte werden belastend und untergraben die Handelsleistung. Verhandelt wird in einem inneren Board aus diesen Anteilen, jeder muss der Teilnahme zustimmen, die Rückmeldung kann Stimme, Gefühl oder ein aufblitzendes Bild sein.
+- Negative Stimmen, Gefühle oder innerlich erzeugte Bilder sind wahrscheinlich Warnungen. Sie werden morgens, vor einem wichtigen Trade und in der abendlichen Nachbesprechung beachtet.
+- Im Logbuch werden bedeutsame Hinweise der Anteile notiert. Bei der periodischen Überprüfung werden Muster gesucht, die negativ oder positiv zur Leistung passen, und der Plan wird daran revidiert.
+- Die Ressourcen-Strategie lässt einen aus Angst, Ärger oder schlechtem Selbstgespräch heraustreten und die Lage von außen beobachten, bevor eine neue Antwort gewählt wird. Der Auslöser und ein konkretes Beispiel, etwa der letzte schlechte Trade, werden vorher benannt.
 
 ## Funktionsweise
 

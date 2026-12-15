@@ -229,6 +229,23 @@ aktualisiert: 2026-12-15
 - Nötigenfalls werden hunderte Papiertrades gemacht, bis das Urteil sich verbessert und ein guter Prozentsatz Gewinne über Verluste erreicht ist.
 - Die Fähigkeit, das im Kurs genannte richtige Vorgehen zu befolgen, baut sich allmählich auf.
 - Das Geldverdienen sollte erst beginnen, wenn die Fähigkeit aufgebaut ist, das im Kurs genannte richtige Vorgehen zu befolgen.
+- Geduld gehört nach Watts und Wyckoff zur Ausstattung des Spekulanten, zusammen mit Urteil, Selbstvertrauen, Mut, Umsicht und Geschmeidigkeit, und ist zu kultivieren, wenn sie fehlt.
+- Stalking ist geduldig, wachsam, kontrolliert und vorsichtig. Gewartet wird, bis die Odds überwältigend günstig sind.
+- Das Überwachen einer laufenden Position, besonders beim Positionstrader, ist geduldig, ruhig, abgelöst, entschlossen, zäh, wachsam und geschmeidig.
+- Beim Ziel wird geduldig gewartet, bis der Markt sich dorthin bewegt. Liegen die Ziele an extremen Niveaus, gibt man durch die Mitnahme dort wenig auf.
+- In Reminiscences machte das Sitzenbleiben das Geld, das Sitting Tight. Richtigliegen und Sitzenbleiben sind ein seltenes Paar und bei einem Wall-Street-Trader selten zusammen zu finden.
+- Die visualisierte obere Zielzone um 49 Dollar ist der Anker, an dem das Sitzenbleiben hängt, und verbindet sich mit der mentalen Probe.
+- Nach dem Short um 32 Dollar tritt der Trader zurück und bleibt im geduldigen Überwachen entschlossen auf die Ziele zwischen 24 und 21 Dollar ausgerichtet.
+- Abstand nach einer erfolgreichen Kampagne ist für die langfristige Leistung wesentlich. Livingston verließ dafür die Stadt und den Markt, bis er dem Markt gegenüber gleichgültig war.
+- Von Januar bis August 2005 brauchte der Trader Geduld, während der Markt sich in einer Trading Range entweder auf ein Markup oder auf einen Abwärtstrend vorbereitete.
+- Ist die Position in der Kaufzone aufgebaut und hat der Markt die Basis verlassen, kann man die Ruder neben denen des Composite Man ruhen lassen, sich vom Fluss tragen lassen und auf der mentalen Aufgabe des Überwachens bleiben.
+- Das Überwachen ist ruhige Distanz. Die Gewinnmitnahme ist in der Aufgabentabelle dagegen wach, fokussiert, aggressiv und ungeduldig.
+- Der Folgehandel verlangt Disziplin, um den vielen Versuchungen zu widerstehen, den Trade vorzeitig abzubrechen.
+- Stillsitzen fällt schwer; die Ten Tasks of Top Trading helfen bei der Selbstkontrolle, mit der Erinnerung, den Markt nicht falsch zu lesen und auf den Test zu warten.
+- Ein weiterer Griff zu Geduld und Perspektive ist das Life Cycle Model of Crowd Behavior, das anzeigt, wann die späte Mehrheit und die Nachzügler auf den Zug aufspringen.
+- Die Fähigkeit, beiseitezutreten, wurde mit der Zeit wertvoller.
+- Die Analogie von General und Armee erinnert daran, dass vor dem nächsten Vorstoß gewartet wird, bis die Truppe geruht hat, Nachschub und Reserven eingetroffen sind und die Gewinne gefestigt sind.
+- Sagt der Markt nichts, wird kein Trade erzwungen; besser weggehen, als am Monitor zu sitzen und ängstlich darauf zu warten, dass etwas geschieht.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Pre-Trade-Checkliste
@@ -81,6 +81,13 @@ aktualisiert: 2026-12-14
 - Offene Tradebills werden mitgeführt, am Schreibtisch neben der Tastatur und unterwegs zwischen Tastatur und Bildschirm, damit sie beim Öffnen des Laptops das Erste sind.
 - Wer eigene Tradebills baut, kann die Abschnitte 1, 3 und 4 übernehmen und Abschnitt 2, das Apgar, für das eigene System neu bauen. Das Short-Tradebill ist dasselbe außer einem anderen Apgar.
 - Eigene Fragen dürfen die Vorlagen ersetzen. Ein Beispiel bewertet den Stochastic mit null in der überkauften Zone, mit einem Punkt überverkauft und mit zwei Punkten überverkauft mit bullischer Divergenz.
+- Zu Tagesbeginn etwa 30 Sekunden nach innen gehen und sich auf einer Skala von 1 bis 8 einstufen, 1 das schlechteste Befinden, 8 das beste, 4 bis 5 der Durchschnitt.
+- Etwa einen Monat lang wird die Handelsleistung mit der Morgeneinstufung verglichen. Liegt die Schwelle, ab der sich Handel lohnt, fest, lautet die Regel, darunter nicht zu handeln.
+- Wirksamer als die Skala ist ein kurzer Dialog mit den eigenen Anteilen, 15 Sekunden bis eine Minute: ob irgendjemand etwas braucht. Die Antwort kann eine Stimme, ein Bild oder ein Gefühl sein.
+- Die Skala sagt bei einem schlechten Wert nur, nicht zu handeln. Der Anteildialog erlaubt, das Bedürfnis des betroffenen Anteils sofort zu erfüllen.
+- Erst die gesamte Datenerhebung abschließen, also Hoch, Tief, Eröffnung, Schluss, Volumen, Advance-Decline-Verhältnis, Sentiment und die Übertragung in Charts, Rechner oder Tabellen. Danach brainstormen und erst dann das Risiko jeder Idee bestimmen. Vor dem Ende dieser Folge kein Schluss.
+- Während der Analyse objektiv und leidenschaftslos bleiben. Die Order vorher aufschreiben, sie dem Broker mit klarer, fester Stimme vorlesen und sie danach und bei der Bestätigung zurücklesen lassen.
+- Die tägliche mentale Probe plant die Aufgaben so vor, dass die Ausführung automatisch wird, nimmt Probleme vorweg und hilft, Fehler zu vermeiden. Geprobt wird das Einhalten der Regeln unter den erwarteten Herausforderungen, nicht ein Tag der Hölle.
 
 ## Risiken und Grenzen
 

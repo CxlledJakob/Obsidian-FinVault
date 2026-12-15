@@ -57,6 +57,13 @@ aktualisiert: 2026-12-15
 - Die zwei Minuten Vorlauf lassen 1,5 Minuten zum Platzieren und damit mehr Zeit als die reine Rechen- und Platzierdauer.
 - Viele Wetten, die zwei Minuten vor Schluss Systemwetten waren, waren es am Ende nicht mehr.
 - Anfänger dürfen damit starten, die meisten wenden sich ihm aber zu, nachdem der Markt sie geschlagen hat.
+- Die Action Sequence lässt sich nur sehr grob als Paper Trading denken. Sie enthält ausführliches Feedback und spielt die ursprüngliche Folge erneut, unter Einbau der gelernten Lektion. Gerade der Replay trainiert die passende Reaktion auf künftige Marktumstände.
+- Dieselbe Logik soll später beim Backtest oder beim Paper Trading einer Aktie, eines Rohstoffs, eines Futures oder eines anderen Instruments verwendet werden. Sie hilft außerdem bei der Nachbesprechung und der periodischen Überprüfung der Zehn Aufgaben.
+- Das Feedback hat zwei Teile. Der stärkste ist das, was der Markt wirklich getan hat. Der zweite ist der Kommentar von jemandem, der die Wyckoff-Methode, das Life-Cycle-Modell und die Zehn Aufgaben lesen kann.
+- Liegt man nicht im Takt mit dem Markt, wird die vorige Aktion erneut gespielt, bevor das nächste Blatt kommt.
+- Die Action Sequence ist ein Paper-Trading-Spiel, bei dem die Zukunft des Charts abgedeckt wird und gehandelt wird, ohne zu wissen, was voraus liegt; danach wird ein Zukunftsabschnitt nach dem anderen aufgedeckt, mit Handlung, Rückmeldung und Anpassung.
+- Mit Erfahrung wird Paper Trading zum Gefühlholen wertvoller, zusammen mit Analyse, Szenarienbau und Rollenspiel, statt sofort Positionen zu eröffnen.
+- Canada verbringt dafür mehr Zeit in den ersten beiden Quadranten des 3-in-1-Trader-Modells.
 
 ## Funktionsweise
 

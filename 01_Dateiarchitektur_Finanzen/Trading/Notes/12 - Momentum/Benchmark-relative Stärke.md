@@ -53,6 +53,9 @@ aktualisiert: 2026-12-15
 - Weigern sich diese Gruppen, an einem Rücksetzer voll teilzunehmen, und reagieren sie relativ weniger als der Markt, hilft das, den Bruch im Durchschnitt als technische Korrektur zu diagnostizieren und nicht als Beginn eines Bärentrends, wenn der Durchschnitt auf dem Anstieg keine ausgedehnte Distribution gezeigt hat.
 - Vergleichende Stärke muss mit der gebührenden Rücksicht auf die anderen gleichzeitigen technischen Erscheinungen benutzt werden. Charts typischer Fälle decken nicht alle Bedingungen und sind keine exakten Vergleichsmaßstäbe. Formationen mechanisch in Dreiecke, Schulter-Kopf-Schulter und ähnliche geometrische Diagramme einzuteilen, liefert keine automatischen Kauf- und Verkaufssignale und nimmt das Urteil nicht ab.
 - Vergleichende Schwäche bleibt lesbar auch in einem dünnen Markt mit kleinem Tagesumsatz. Im Beispiel lag das Volumen meist unter 500 Aktien am Tag und erreichte oder kreuzte 1.000 nur dreimal in sechs Monaten.
+- Das Prinzip der vergleichenden Stärke oder Schwäche verlangt, Aktien zu kaufen, die stärker sind als der Markt, und Aktien zu meiden, die schwächer sind als der Markt.
+- Der Vergleichsmaßstab im Beispiel ist die Wyckoff Wave, ein Index aus acht Aktien; der Vergleich jeder Aktie mit diesem Index zeigt, welche stärker ist als der Markt.
+- Eine Aktie wie Stock 1, die stärker ist als die Wyckoff Wave, wird für das Portfolio gekauft.
 
 ## Funktionsweise
 

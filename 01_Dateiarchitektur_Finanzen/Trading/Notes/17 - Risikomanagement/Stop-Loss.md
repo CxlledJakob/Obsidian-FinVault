@@ -212,6 +212,11 @@ aktualisiert: 2026-12-15
 - Anzeichen sind immer dem Wechsel oder der Umkehr unterworfen; an der Auffassung ist nicht stur festzuhalten, sondern die Position ist prompt zu verlassen, wenn die Folgeaktion widerspricht oder sie nicht bestätigt.
 - Verluste sind sofort kurz zu schneiden und schnell zu laufen, wenn die Entscheidung verfrüht war, die Diagnose falsch, wichtiges widersprechendes Material übersehen wurde oder die Aktie sich nicht wie erwartet entwickelt.
 - Nach zwei Wochen in 12–13 1/2 soll der kleine Gewinn nicht verschenkt und die Aktie nicht gegen einen laufen gelassen werden, wenn die Warnungen deutlich sind.
+- Die Stop-out-Strategie, Ausstiegsstrategie 3, ist der passive Standard und der letzte Rückfall für alle, die nicht über die Fähigkeiten für die Ausstiege 1 oder 2 verfügen.
+- Manche eröffnen mit einem Stop und gehen, wenn er getroffen wird. Andere erwarten, dass der Markt sofort in ihre Richtung läuft, und gehen, wenn er das nicht tut.
+- Gehen die besten Trades sofort in die eigene Richtung und läuft der Markt nach dem Öffnen dagegen, wird nicht auf den Stop gewartet.
+- Wer den sich verschlechternden Trade weiter als guten Trade rahmt, zieht womöglich die Stop-Loss-Order.
+- Unterstützt der Markt die Position, wird das Stop-Niveau nachgezogen, um das Risiko zu senken oder einen Gewinn zu sichern.
 
 ## Funktionsweise
 
@@ -265,6 +270,9 @@ aktualisiert: 2026-12-15
 - Der Kauf auf dem zweiten Sprungbrett bei 56 steht mit einem Stop ein wenig unter 53, weil ein richtig erkanntes Mark-up nicht tief in die Obergrenze der Spanne 50 bis 55 zurückfallen sollte.
 - Der Leerverkauf unter 70 steht mit einem Stop von etwa zwei Punkten über dem höchsten Punkt der Spanne.
 - Nach der Rally auf 65 wird der Short-Stop auf etwa 66 5/8 herabgesetzt; die schwache Rally auf 59 ist der neue Widerstandspunkt, und beim Fall auf 56 kommt der Stop auf einen Bruchteil über 60.
+- Hoffnung als Feind bekämpft man durch den überlegten Gebrauch von Stop-Loss-Orders. In der lähmendsten Form lässt Hoffnung an einer kranken Position festhalten.
+- Don Guyon, One Way Pockets, zuerst 1917: Stop-Losses waren auf dem hohen Niveau im Allgemeinen nicht in Gebrauch, während sie bei tieferen Preisen frei gesetzt worden waren.
+- Dasselbe erworbene Vertrauen führte zu umfangreichen Käufen auf den ersten größeren Rücksetzer von den Extremhochs; diese Käufe wurden später zu deutlich tieferen Preisen liquidiert.
 
 ## Regeln und Kriterien
 
@@ -491,6 +499,27 @@ aktualisiert: 2026-12-15
 - Livermore verlangt, dass gefürchtet wird, aus dem Verlust könne ein viel größerer Verlust werden. Diese Furcht tritt an die Stelle der Hoffnung, der Verlust erhole sich.
 - Von 1929 bis 1931 hätte das Publikum viel Geld behalten, wenn das Risiko jedes Trades und jeder Anlage begrenzt gewesen wäre.
 - Stops wurden nicht gesetzt.
+- Der schützende Stop wird unter die Unterstützung gelegt, die das Setup ungültig machen würde: nach einem Jump unter das Niveau, das der Pullback testet.
+- In einer Basis werden die Stop-Loss-Orders knapp unter die früheren Unterstützungen der Trading Range gelegt.
+- Das Chance-Risiko von mindestens 3 zu 1 wird aus dem Abstand dieses Stops zum Count gerechnet.
+- Die dritte und am wenigsten wünschenswerte Ausstiegsstrategie ist der automatische Ausstieg, wenn ein nachgezogener Stop getroffen wird; für wen die ersten beiden Strategien nicht beherrschbar sind, ist der Stop-Auftrag der letzte Rückfall.
+- Nachgezogene Stops unter oder über früheren wichtigen Wendepunkten sind für die Risikokontrolle wesentlich.
+- Die Literatur zur Methode widmet den Ausstiegen vor allem die verlustbegrenzenden Strategien.
+- Am Kursziel werden die Gewinne ausgeführt, indem der Stop immer näher an den Markt gezogen wird, bis der Markt einen herausnimmt. Läuft er weiter schnell in die eigene Richtung, gibt es keinen Grund, Gewinne zu nehmen.
+- Trailing Stops liegen unter früheren wichtigen Wendepunkten und bei der Gegenposition über ihnen. Diese Platzierung ist für die Wyckoff-Risikokontrolle wesentlich.
+- In der Action-Sequence-Übung liegen auf allen Trades schützende Stops. Das Formular verlangt den Stop zum Long, den Stop zum Short und das Nachziehen des Stops einer bestehenden Position.
+- Nach dem Kauf des ersten Drittels nahe den Tiefs von Mitte September 2005 muss eine schützende Verkaufs-Stop-Order wenige Punkte unter dem Kurstief von Punkt 1 liegen.
+- Ausstiegsstrategie 2 ist das Verlassen einer schwächelnden Position. Den offenen Trade von gut nach schlecht umzurahmen motiviert zum Abbruch. Nicht ruhig bleiben, wenn es Zeit ist abzubrechen.
+- Nach dem Eintritt in die Markup-Phase werden die Stop-Loss-Orders des ersten und des zweiten Kaufs auf knapp unter den vorhergehenden Unterstützungspunkt angehoben.
+- Eine kleine Konsolidierung um 45 Dollar diente als Bezug für neue Stops beider vorherigen Positionen; die Stops ließen sich auf 43 Dollar anheben, um Gewinne zu sichern und dem Trend Raum zu lassen.
+- Der scharfe Abverkauf bis Ende Januar 2005 hätte diese angehobenen Stops ausgelöst; danach ließen sich die Gewinne zählen und die Seitenlinie aufsuchen.
+- Der Leerverkauf, sobald der Kurs bei noch vergleichsweise hohem Volumen auf etwa 48 Dollar zurückfiel, bekam den Stop knapp über 50 Dollar.
+- An Punkt 4 liegt der Kauf irgendwo zwischen 42 und 45 Dollar und der schützende Stop um 40 Dollar.
+- Der zweite Kauf um 50 Dollar bekommt den Stop knapp unter Punkt 4.
+- Der Schutzstop der Währungsposition liegt bei 100 bis 200 Pips, und mit dem Trend wird gesessen, ohne mehr als 5 Prozent des Kapitals zu riskieren.
+- Zur Umsetzung gehören das Setzen und das Verschieben der schützenden Stops.
+- Ein großer Drawdown, weil der Markt über den Schutzstop hinaus auf Lücke eröffnet, ist kein Umsetzungsfehler, wenn der Trailing Stop nach dem Standardverfahren knapp jenseits eines beobachtbaren technischen Gefahrpunkts nachgezogen wurde.
+- Liegen dagegen Fehler vor, folgt die Diagnose von Person und System, und die Standards für die Gewinnmitnahme werden so festgelegt, dass die passenden Verfahren automatisch ausgeführt werden können.
 
 ## Risiken und Grenzen
 
@@ -581,6 +610,9 @@ aktualisiert: 2026-12-15
 - Der vorzeitige Ausstieg spart in diesem Fall Geld und öffnet den nächsten Trade.
 - Ein Mann wollte einen Verlust von 200 Dollar nicht realisieren, bis daraus 98.000 Dollar Verlust geworden waren.
 - Bei Atchison wurde gekauft, nachdem die Aktie über 20 Punkte über das Niveau gestiegen war, auf dem mehrere Kaufanzeichen erschienen waren, und der Stop wurde ausgelöst.
+- Bei Nokia lag der Stop des möglichen Longs nach dem kleinen Jump unter der Unterstützung um 95, nach dem großen Creek knapp unter 100 bei einem Einstieg um 110 bis 115.
+- Bei der San Francisco Company riskierte der Long bei 25 Dollar an Punkt 18 mit Stop knapp unter 19 Dollar 6 Dollar.
+- An der nicht genommenen Stelle bei 31 Dollar hätte der Stop 3 Punkte entfernt bei 28 liegen müssen; an Punkt 28 oder 31 betrug das Risiko 3 bis 4 Punkte.
 
 ## Unterschiedliche Quellenpositionen
 

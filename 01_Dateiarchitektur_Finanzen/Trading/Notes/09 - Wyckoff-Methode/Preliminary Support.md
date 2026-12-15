@@ -20,6 +20,7 @@ aktualisiert: 2026-12-15
 
 - Vorläufige Unterstützung ist der Hinweis, der entsteht, wenn ein steiler Rückgang ohne Korrekturrallys eine überverkaufte Lage erzeugt, die Preisbewegung sich abflacht und eine Rally einsetzt.
 - Preliminary Support ist Kauf-Test Nr. 3 und wird aus Vertikal- und Figure-Chart bestimmt.
+- Preliminary Support ist der Punkt, an dem nach einem langen Abwärtsmove beträchtliches Kaufen beginnt, ausgeprägte Unterstützung zu geben; Volumen und Spanne weiten sich und signalisieren, dass der Abwärtsmove seinem Ende zugehen kann.
 
 ## Kernaussagen
 
@@ -37,6 +38,11 @@ aktualisiert: 2026-12-15
 - Um 10 lag im Oktober 1933 ein Unterstützungspunkt, das Tief des Rückgangs vom Hoch 22 7/8 im Juli 1933.
 - Am 6. August bestand die Aktie den Test der Unterstützung: zwischen 10 und 11 ist noch eine gute Qualität der Nachfrage, und diese Käufe haben die Nachfragezone um 11 breit genug gemacht für einen weiteren Stoß.
 - Halten um 10 1/2, wo der Preis am 31. Juli gestützt wurde, ist erwünschter als ein Rückfall auf das Tief vom 26. Juli; scheitert 10 1/2, ist ein Halteversuch an diesem Tief zu erwarten.
+- Der Test wird auf einen Durchschnitt oder eine Aktie nach einem Rückgang angewandt.
+- In Phase A zeigt sich die nahende Erschöpfung des Verkaufs im Preliminary Support und im Selling Climax.
+- Bei Commerz signalisierte die Folge aus Preliminary Support, Selling Climax und Secondary Test, dass der Abwärtstrend ab 1997 gestoppt hatte.
+- Hohes Volumen auf dem frühen Kauf des großen Geldes Mitte bis Ende 1997 und der scharfe Anstieg auf ausgedehntem Volumen Anfang 1998 zeigen schwere Nachfrage, die ein schwächer werdendes Angebot überwindet, bestätigt durch den Secondary Test Ende 1998.
+- Aus Symmetrie soll der Last Point of Support oder of Supply auf demselben Preisniveau erscheinen wie die Preliminary Support im Chart; das spiegelt die zyklische Natur der Märkte, wie sie das Life Cycle Model zeigt.
 
 ## Funktionsweise
 
@@ -71,6 +77,7 @@ aktualisiert: 2026-12-15
 
 ## Unterschiedliche Quellenpositionen
 
+- In der Tabelle der neun klassischen Kauf-Tests ist Preliminary Support zusammen mit Selling Climax und Secondary Test Test Nummer 2 und wird aus Vertikal- und Figure-Chart bestimmt; Test Nummer 3 ist bullische Aktivität, bei der das Volumen auf Rallyes steigt und auf Reaktionen abnimmt, bestimmt am vertikalen Chart.
 
 ## Eigene Erkenntnisse
 

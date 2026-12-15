@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Trend-Exhaustion
@@ -45,6 +45,15 @@ aktualisiert: 2026-12-14
 - Ein Oszillator jenseits seiner Referenzlinie kennzeichnet ein nicht tragbares Extrem, dem wahrscheinlich ein Hoch oder ein Tief vorausgeht.
 - Ein Oszillator kann zu Beginn eines neuen starken Aufwärtstrends wochenlang überkauft bleiben; Überkauft ist dann noch keine Erschöpfung, sondern ein verfrühtes Verkaufssignal.
 - Sind die schwachen Hände herausgeschüttelt und bleibt eine Volumenspitze, ist der Markt umkehrbereit. Trends halten lange bei moderatem Volumen und können nach einem Volumenstoß erlöschen.
+- Die zweite Ausstiegsstrategie verlässt den Markt, wenn wiederholte Belege zeigen, dass der laufende Trend nicht weitergeht und umkehren kann.
+- Die Diagnose verlangt Preis- und Volumenhinweise, die vor der Erschöpfung des Trends warnen, und die ganze Urteilsfähigkeit der Methode.
+- Ihr diskretionärer Charakter kann die mentale und emotionale Fähigkeit zum Handeln herausfordern.
+- Die erste Strategie, die in der Rangfolge davor steht, nimmt Gewinne bei klimaktischer Aktion in der Kurszielzone und verlangt Volumen, das die Preisbewegung anhält, nicht nur das Erreichen eines Punktes in der Zone.
+- Ein Buying Climax kann einen scharfen Anstieg anhalten und die Seitwärtsphase eröffnen, in der zu unterscheiden ist, ob Reakkumulation oder eine Umkehr folgt.
+- Aufwärtsziele können erschöpft sein, während das Volumen ein neues Hoch nicht bestätigt. Im San-Francisco-Fall gilt das für das Hoch bei 35 Dollar je Aktie.
+- Ausstiegsstrategie 1 ist am Werk, wenn das Volumen extrem groß wird, während die Aktie die Preiszielzone erreicht. Hier ist das die Zone um 49 Dollar nach dem Lauf von 43 auf 49 Dollar.
+- Bärenmarktbewegungen sind oft klimaktisch, und der klimaktische Teil kann über das Ziel hinauslaufen. Wartet man das Ende dieses Teils ab, droht sofort danach ein Whipsaw in die Gegenrichtung. Dann werden die Gewinne sofort genommen.
+- Ein Selling Climax mit relativ steigendem Volumen, hier beim Test der Zone um 20 Dollar und Schluss am Hoch bei 22 Dollar, ist der Anlass, nahe dem Schluss desselben Tages oder früh am nächsten Tag Gewinne zu nehmen.
 
 ## Funktionsweise
 
@@ -88,6 +97,9 @@ aktualisiert: 2026-12-14
 - Duke Energy verlor am Ende den Dampf. Drei ultrahohe Balken unter engen Kerzen ließen den Kurs scharf fallen, das Verkaufsvolumen blieb durchschnittlich, und die Aktie notierte zum Zeitpunkt des Textes bei 74,41 Dollar.
 - Der neunmonatige Aufwärtstrend im zweiten AUD/USD-Wochenbeispiel endete mit einer einsetzenden Selling Climax.
 - GLD stieg auf flachem Volumen und war damit unwahrscheinlich weit zu tragen. Auf den nächsten beiden Aufwärtskerzen fiel das Volumen weg.
+- Bei der San Francisco Company reichten das relativ hohe Volumen um 49 Dollar und die einsetzende Schwäche und Divergenz des Marktindex, die Optionen zu schließen, obwohl Ziele von 51 bis 57 offen waren.
+- Der Händler rechnete mit einer weiteren Seitwärts- bis Abwärtskorrektur als Vorbereitung eines letzten Anstiegs und hielt das Risiko der letzten acht Punkte für nicht gerechtfertigt.
+- Der Buying Climax an Punkt 19 haltete den scharfen Anstieg von Punkt 18, weil genug Angebot auftrat.
 
 ## Unterschiedliche Quellenpositionen
 

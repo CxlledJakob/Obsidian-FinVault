@@ -116,6 +116,12 @@ aktualisiert: 2026-12-15
 - System und Geldmanagementregeln werden aufgeschrieben und befolgt. Sie sind die rationalen Entscheidungen vor dem Einstieg.
 - Bei offener Position darf der Plan nicht geändert werden.
 - Wer sich an einem klaren Tag an Tradingplan und Geldmanagementregeln bindet, sichert das Überleben als Trader, auch wenn der Markt später lockt.
+- Ein Handelsfehler ist nicht der Verlust, sondern das Nichtbefolgen der eigenen Handelsregeln und des Handlungsplans.
+- Die mentale Probe übt, die Regeln trotz erwarteter Herausforderungen einzuhalten und den mentalen Zustand über den Tag zu steuern.
+- Die tägliche Nachbesprechung prüft an den geschriebenen Regeln und an den Notizen zur Low-Risk-Idee, ob ein Fehler im Sinne eines Regelverstoßes vorlag.
+- Wer die Regeln befolgt, erkennt das am Ende der Nachbesprechung an. Wer sie befolgt und dabei Geld verliert, erkennt es doppelt an, weil die Regelbefolgung langfristig Geld macht und Fehler keine langfristig konsistenten Gewinne erzeugen.
+- Ein solider Geschäftsplan wird nicht aus dem Moment und nicht ohne gründliche Prüfung geändert. Regeländerungen gehören auf den Tag der periodischen Überprüfung, und an diesem Tag ist man vom Markt weg.
+- Sind alle neun Wyckoff-Kauf-Tests bestanden, ist der Trader verpflichtet zu handeln und zu kaufen.
 
 ## Funktionsweise
 
@@ -161,12 +167,16 @@ aktualisiert: 2026-12-15
 - Das Lesen eines Marktbriefs, nach dem Aktien steigen müssten, wenn der Kongress sich vertagt, schreckte aus einer logisch eingenommenen Short-Position.
 - Ein Fehler war, auf Freunde zu hören, die zungenfertig von Doppeltops, Island Gaps und ähnlichen Chartbildern prognostizieren, ohne logische Gründe zu nennen, warum diese zufälligen Formationen überhaupt einen Prognosewert haben sollten.
 - Ausführliche technische Fragen gehen, wann immer möglich, direkt an das New Yorker Büro, damit nicht andere unterrichten, die weder ermächtigt noch kompetent sind, unter störenden Bedingungen arbeiten oder Vorurteile und Irrtümer aus örtlichen oder vorübergehenden Einflüssen einbringen.
+- Linda Raschke testet eine Idee an vielen Märkten, weil sie wissen will, ob sie ein Prinzip des Preisverhaltens ist. Die Crowd-Dynamik von Kaufen und Verkaufen ist in allen Märkten dieselbe.
+- Manche Dinge im Markt ändern sich nie, manche ändern sich, und man muss wissen, welche, um den Vorteil zu behalten. Denselben Fehler etwa 100-mal zu machen war bei ihr nötig; zweimal reichte nicht.
 
 ## Risiken und Grenzen
 
 - Extreme Ausschläge der Intraday-P&L verleiten dazu, Positionen manuell zu schließen.
 - Der Drang zum manuellen Eingriff ist besonders stark, wenn zu viel freie Zeit bleibt; andere Tätigkeiten während des Handelstags halten davon ab.
 - Gewöhnlich werden die schlechtesten Episoden mit der bloßen Versicherung hinter sich gelassen, das nächste Mal werde mit besserer Disziplin und Vorbereitung gehandelt. Die psychologische Autopsie gräbt stattdessen den fehlerhaften Entscheidungsprozess im Detail wieder aus.
+- Ehrgeiz und Durchhaltevermögen, die im Unternehmen helfen, werden im Markt zur Weigerung, die Position zu ändern, obwohl der Trend sich geändert hat. Überleben verlangt eine biegsamere Haltung, und die ist schwer, sobald Geld gebunden ist.
+- Carter gab gute Geldmanagement-Prinzipien auf, als er das ganze Konto von etwas über 150.000 Dollar in einen einzigen Optionstrade legte, und behielt am Ende 15.000 Dollar.
 
 ## Beispiele
 

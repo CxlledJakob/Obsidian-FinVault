@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Saisonale Zyklen
@@ -124,6 +124,10 @@ aktualisiert: 2026-12-14
 - Orangensaft-Futures hatten früher wilde Anstiege in der Frostsaison Floridas und sind deutlich ruhiger geworden, weil die Orangenproduktion in Brasilien auf der Südhalbkugel zugenommen hat.
 - Saisonale Trades nutzen solche Schwünge. Die Zyklen sind selten identisch, deshalb werden saisonale Trades durch den Filter der technischen Analyse geschickt.
 - Trendfolger in Futures suchen angebotsgetriebene Märkte, Swing-Trader kommen in nachfragegetriebenen Märkten ebenso zurecht. In den kritischen Wachstums- und Erntemonaten agrarischer Waren gehört das Wetter zur Beobachtung.
+- Saisonalität heißt, dass Tage oder Wochen der Stärke oder Schwäche im Marktpreis Jahr für Jahr mit deutlich besser als zufälligen Chancen wiederkehren.
+- Für die saisonalen Zeichen verweist der Text auf Yale Hirschs Stock Trader's Almanac, New York, Wiley, 2006.
+- Die drei komplementären Werkzeuge, künftige Wendepunkte zu datieren, sind Zyklen, Dauer und Saisonalität.
+- Die Dauer ist eine Teilmenge der Zyklenanalyse; getrennte Aufmerksamkeit für die erwartete Dauer eines Anstiegs oder Rückgangs erhöht trotzdem die Vorhersagegenauigkeit und das Vertrauen in die Prognose.
 
 ## Funktionsweise
 

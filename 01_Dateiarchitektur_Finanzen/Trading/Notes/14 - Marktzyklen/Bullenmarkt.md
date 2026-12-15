@@ -187,6 +187,12 @@ aktualisiert: 2026-12-15
 - Nach einem langen Anstieg werden die Preisbewegungen zunehmend selektiv und gemischt. Sehen die großen Interessen, dass manche Industrien etwa den Höhepunkt der Prosperität erreicht haben, beenden sie dort ihre spekulativen Kampagnen und wenden sich den Nachzüglern zu, in denen noch Raum für Verbesserung ist.
 - Die Anfänge eines Bullenmarkts dürfen nicht mit gewöhnlichen technischen Rallyes in einem Bärenmarkt verwechselt werden. Aus einer überverkauften Lage können die empfindlichen Führer und die schnelleren spekulativen Typen scharf aus einem Selling Climax rallyen, während die Mehrheit der übrigen Werte träge rallyt.
 - Eine Teilausnahme war der Anstieg Juli bis August 1932 von den Tiefs 1929 bis 1932. Die Aktien waren auf absurde Extreme gedrückt und liefen schneller und relativ gleichförmiger, weil der Rebound weitgehend eine technische Korrektur einer in fast allen Aktien übertrieben überverkauften Lage war.
+- Granville: Der Primärtrend durchzieht alle drei Phasen eines Bullenmarkts und ist die Tide, die zu Vermögen oder Desaster trägt. Wer nicht mit der Tide schwimmt, ertrinkt.
+- Vor einem Jahrhundert diskontierten Industrieaktien die Herstellung und Eisenbahnaktien den Versand. Alte und neue Ökonomie brauchen einander und sollen sich für verlässliche Primärtrendsignale gemeinsam bewegen; Pruden setzt dafür den NASDAQ Composite an die Stelle der Transportation und den S&P 500 an die Stelle der 30 Dow-Industrieaktien.
+- Im Bullenmarkt des Life-Cycle-Modells kauft der Composite Man, während das Publikum verkauft, und später verkauft er und geht short, während das Publikum kauft.
+- In langen Bullenmärkten halten die institutionellen Riesen der mittleren Mehrheit Portfolios aus einer Mischung früher billiger Käufe und später teurer Erwerbe.
+- In der letzten, spekulativen Stufe, wenn die Nachzügler eintreten, wechselt der Composite Man per Saldo vom Kaufen zum Verkaufen. Distributionelle Verkäufe legen sich über einzelne Titel und den Markt insgesamt, und der Markt dreht.
+- Am rechten Ende des Zyklus verkauft er an die spät kommende bullische Öffentlichkeit, die begierig von ihm kauft. Am Anfang kauft er tief von den Nachzüglern, die am Boden in Panik sind.
 
 ## Funktionsweise
 
@@ -196,6 +202,11 @@ aktualisiert: 2026-12-15
 
 ## Anwendung im Trading
 
+- Cammack prägte die Warnung, keine Aktien zu verkaufen, wenn der Saft die Bäume hinaufläuft; nach den Oldtimern lagen seine größten Gewinne auf der Bullenseite, und er spielte Bedingungen statt Vorurteile.
+- Im Bullenmarkt heißt Handel im Einklang, Käufe an mittleren bis tiefen Stellen zu konzentrieren.
+- Gegen den Primärtrend nur, wenn sehr starke Zwischenzyklus- und starke Nebenzyklus-Anzeichen eine Korrektur unmittelbar machen; diese oft schnellen Stöße können ein Drittel bis zwei Drittel einer vorangegangenen unkorrigierten Primärbewegung zurückholen.
+- Bei bestätigtem Bullenmarkt ist das wahrscheinlichste Szenario ein Aufwärtstrend mit flachen Korrekturen; kommt es schnell, zeigt der Markt eine parabolische Beschleunigung nach oben. Ein zweites Szenario hat einen bescheideneren Anstiegswinkel mit häufigeren und vielleicht tieferen Korrekturen, ein drittes, weniger wahrscheinliches eine Umkehr oder eine Seitwärtsrange.
+- Prechter blieb von 1982 bis 1987 im Takt, weil die Prämisse lautete, der Dow sei in einem kraftvollen Bullenmarkt, der über 3000 tragen könne; ohne Überzeugung darin bezweifelte er, so lange im Gleichklang geblieben zu sein.
 
 ## Regeln und Kriterien
 
@@ -208,11 +219,23 @@ aktualisiert: 2026-12-15
 - Der NH-NL kann in Bullenmärkten monatelang über seiner Mittellinie bleiben.
 - Steigt der wöchentliche NH-NL auf plus 2.500, bestätigt das Bullenmärkte. Dieser Indikator steigt während Bärenmarkt-Rallys nie so hoch. Liegt er darüber, ist man in einem Bullenmarkt, und höhere Preise sind wahrscheinlich.
 - Das Berühren der plus 2.500 durch den wöchentlichen NH-NL bestätigt Bullenmärkte und ruft höhere Preise, auch wenn eine Korrektur sie unterbricht.
+- Abbildung 1.6 des Primary Trend Projector setzt einen Bullenmarkt, wenn drei große Marktindizes über ihrem jeweiligen steigenden 200-Tage-Durchschnitt liegen.
+- Die drei Phasen eines Bullenmarkts in der Dow-Theorie helfen dem Trader, dem Primärtrend zu folgen und daran festzuhalten.
+- Die lange Geschichte der Dow-Theorie-Signale für primäre Bullen- und Bärenmärkte liefert nach Pruden starke empirische Unterstützung für Market Timing.
+- Für diese Darstellung werden drei Primärtrends angenommen: Bullenmarkt, Bärenmarkt und Trading-Range-Markt.
+- Nach der von Harvey Krow geänderten Moving-Average-Regel ist ein Bullenmarkt in Kraft, wenn mindestens zwei der drei Dow-Durchschnitte, Industrie, Transport und Versorger, über ihren steigenden 200-Tage-Linien liegen; alles dazwischen ist ein Trading-Range-Signal, und dieselben Regeln gelten für NASDAQ, S&P 500 und Dow Industrials.
+- Nach der klassischen Dow-Theorie wird ein primärer Bullenmarkt signalisiert, wenn der Dow Jones Industrial Average im Zickzack aufwärts einen gleichen Aufwärtszickzack des Dow Transportation Average bestätigt oder umgekehrt, und er bleibt, bis Industrie und Transporte gemeinsam abwärts zicken.
+- Diese Zickzacks sollen Wellen von drei Wochen bis drei Monaten sein.
+- Die Bestätigung im Primary Trend Projector verlangt ein Dow-Theorie-Kaufsignal, bei dem S&P 500 und NASDAQ Composite gemeinsam aufwärts zicken, plus mindestens zwei von drei Standarddurchschnitten, zum Beispiel die Dow Industrials, über ihren jeweiligen steigenden 200-Tage-Linien.
+- Laufen NASDAQ und S&P 500 gemeinsam aufwärts, besteht ein Bullenmarkt; liegen beide zusätzlich über ihrem jeweiligen steigenden 200-Tage-Durchschnitt, ist das weitere Bestätigung.
+- Ein Bullenmarkt bleibt in Kraft, solange keine entschiedene Abwärtsbewegung den 200-Tage-Durchschnitt nach unten dreht und die Preise unter den fallenden 200-Tage-Durchschnitten bleiben.
+- Bis zur bestätigten Umkehr des Primärtrends sind Zögern und Reaktionen Korrekturen und Kaufgelegenheiten.
 
 ## Risiken und Grenzen
 
 - Auf Margin und per Leerverkauf ist das Ausnutzen der großen Schwünge undurchführbar. Der Marginhändler braucht unmittelbare Ergebnisse, schwimmt mit der Flut und hofft, den Wendepunkt genau zu treffen und den Schlag im Augenblick davor umzukehren. Darin hat er selten Erfolg, und seine typische Erfahrung ist vorübergehender Erfolg, der in völligem Desaster endet.
 - Es ist ein Fehler, die Nachzügler einer Gruppe zu handeln, nur weil der Führer zu hoch sei. Manche anderen Aktien können für Moves vorbereitet sein, die erst kommen, wenn der Führer fertig ist. Dann wird vom Führer, wenn sein Schwung dem Ende nahe scheint, auf die nächstbesten Werte gewechselt, die noch nicht voll in Linie mit seinem Anstieg sind. Jede Lage ist für sich zu wiegen.
+- Im letzten Bein eines Bullenmarkts können die Gewinnchancen groß sein, die Risiken sind aber entsprechend hoch.
 
 ## Beispiele
 
@@ -226,6 +249,8 @@ aktualisiert: 2026-12-15
 - Es ist absurd, 20 Dollar auf den Kurs zu legen, nur weil die Jahresdividende von 5 auf 6 Dollar steigt. Der Käufer zahlt damit im Voraus alle zusätzlichen Dividenden der nächsten 20 Jahre. Atlas Tack stieg 1933 von 1 1/2 auf 34 3/4, nachdem ein Split von drei für eine in Aussicht gestellt worden war, und fiel dann auf 10. Bei einem Papier in den 30ern konnte der Split keinen wirklichen Unterschied machen.
 - Im späteren Teil von 2013, als der Markt fast ohne Rücksetzer stieg, begannen Kaufsignale aus Aufwärtsumkehren des Indikators Aktien über dem 50-Tage-MA auf Niveaus über 25 Prozent.
 - Das Spike-Signal des wöchentlichen NH-NL arbeitet in Bullen- und in Bärenmärkten. Der gezeigte Chart umfasst 11 Jahre.
+- Anfang Juni 2006 wies der Primary Trend Projector die großen Durchschnitte noch aufwärts.
+- Ende 2002 lief ein Vierjahreszyklus auf ein Tief zu; der Geschäftszyklus von vier bis viereinhalb Jahren und der Presidential Cycle zeigen die Nähe von Top oder Boden. Trotz der Nachrichten über Irak und eine fallende Wirtschaft und trotz bärischer Marktbriefe bildeten Preis, Volumen, Zeit und Sentiment Anfang 2003 ein bullisches Quartett.
 
 ## Unterschiedliche Quellenpositionen
 

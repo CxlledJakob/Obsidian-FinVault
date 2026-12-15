@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-15
 ---
 
 # Self-Attribution Bias
@@ -76,6 +76,8 @@ aktualisiert: 2026-12-14
 - Daniel, Hirshleifer und Subrahmanyam schlugen 1998 ein Feedback-Modell vor, das Überkonfidenz und verzerrte Self-Attribution verbindet: Anleger kaufen überkonfident und treiben Preise hoch, anschließend überreagieren sie auf bestätigende Nachrichten, was Preistrends verstärkt und positives Momentum erhält.
 - Überkonfidenz löst auch den Hindsight Bias aus, vergangene Ereignisse für vorhersehbarer zu halten, als sie waren.
 - Die Erklärungen von Barberis und Koautoren 1998 und von Daniel und Koautoren 1998 führen Momentum-Gewinne auf Marktineffizienzen aus Anlegerverhalten zurück, im Unterschied zu Hong und Stein, die Marktunvollkommenheiten betonen.
+- Wer Verluste erleidet, schreibt sie leicht einem geheimnisvollen Sie zu, das die Preise manipuliert, dem Random Walk, dem Präsidenten oder allem anderen, nur nicht der eigenen Unwissenheit.
+- Lefèvre nennt Unwissenheit den ersten tödlichen Feind. Helle und beruflich erfolgreiche Menschen scheitern am Markt häufig, weil Ehrgeiz und Durchhaltevermögen dort zu Starrsinn werden und die eigene Rolle am Verlust verdecken.
 
 ## Voraussetzungen
 
