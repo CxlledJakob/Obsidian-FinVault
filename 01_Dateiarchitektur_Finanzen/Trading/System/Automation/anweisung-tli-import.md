@@ -1,4 +1,4 @@
-# Anweisung: TLI-Mails ins FinVault einpflegen (v1.1, Stand 17.12.2026)
+# Anweisung: TLI-Mails ins FinVault einpflegen (v1.2, Stand 17.12.2026)
 
 > Diese Anweisung steuert die geplante Aufgabe „TLI-Mails ins Vault“. Mit Alex abgestimmt am 17.12.2026.
 > Stellen mit *(Annahme)* wurden ohne ausdrückliche Entscheidung festgelegt und können jederzeit geändert werden.
@@ -16,7 +16,7 @@ Diese Regeln gelten immer und gehen allem anderen vor:
 3. **Nie überschreiben.** Jeder Beitrag ist ein eigener historischer Stand. Existiert die Zieldatei schon, wird nichts geschrieben und der Fall im Log vermerkt. Ausnahmen: In bestehenden Dateien darf nur das Feld `nachfolger` gesetzt werden, und `<TICKER> - Aktueller Stand.md` wird fortgeschrieben (Abschnitt 7.4).
 4. **Status `review`.** Jede neue Datei bekommt `status: review`.
 5. **Nur der Bereich `Trading`.** Geschrieben wird nur unter `01_Dateiarchitektur_Finanzen/Trading/`. `.cursor/rules`, `Notes/` (Theorie) und alles von Jakob bleiben unangetastet.
-6. **Gmail nur lesen.** Keine Labels ändern, nichts löschen, nichts als gelesen markieren.
+6. **Gmail: nur Label verschieben.** Erlaubt ist ausschließlich das Umlabeln nach erfolgreichem Push (Abschnitt 9.1, Freigabe Alex 17.12.). Nichts löschen, nichts in den Papierkorb, nicht als gelesen markieren, keine anderen Labels anfassen.
 7. **Keine Zugangsdaten speichern.** Patreon-Links enthalten einen persönlichen `token`. Gespeichert wird nur die bereinigte Beitrags-URL, z. B. `https://www.patreon.com/thelonginvestor/posts/be-watchlist-178548380`.
 
 ---
@@ -33,7 +33,7 @@ Diese Regeln gelten immer und gehen allem anderen vor:
 
 ## 2. Mails holen
 
-- Suche: `label:FinVault-Eingang_jakob` und nur Mails, deren ID noch nicht im Import-Log steht.
+- Suche: `label:FinVault-Eingang_jakob` und nur Mails, deren ID noch nicht im Import-Log steht. Was im Label liegt, ist noch nicht verarbeitet (verarbeitete Mails werden nach 9.1 herausgenommen). Steht eine Mail aus dem Label schon im Log (z. B. weil das Umlabeln beim letzten Lauf scheiterte), wird sie nicht neu verarbeitet, sondern nur nach 9.1 umgelabelt.
 - Reihenfolge: **älteste zuerst**, damit `vorgänger`/`nachfolger` stimmen.
 - Höchstens **20 Mails je Lauf** *(Annahme)*. Der Rest kommt beim nächsten Lauf dran.
 - Absender muss `thelonginvestor@creator.patreon.com` sein. Alles andere wird nur im Log vermerkt („0 fremder Absender“).
@@ -297,8 +297,24 @@ Bei Fehlern:
 - Pro Mail eine Zeile in `patreon-import-log.jsonl`: Zeit, `gmail_message_id`, Betreff, Kategorie, Regel, Ergebnis (`geschrieben` / `übersprungen` / `manuelle Prüfung`), Datei, Hinweis.
 - Ein Commit je Lauf: `tli-import: <Anzahl> Beiträge (<Datum Uhrzeit>)`, Push auf `main`.
 
+### 9.1 Mails im Postfach verschieben (erst nach erfolgreichem Push)
+
+Erst wenn der Push auf `main` geklappt hat, wird jede Mail des Laufs umgelabelt: Ziel-Label hinzufügen (`label_message`), dann `FinVault/Eingang_jakob` entfernen (`unlabel_message`). Alle anderen Labels (Posteingang, ungelesen, Kategorie) bleiben unverändert.
+
+| Ergebnis im Log | Ziel-Label |
+|---|---|
+| `geschrieben` | `FinVault/Verarbeitet` |
+| `manuelle Prüfung` (Datei in `9 Manuelle Prüfung/`) | `FinVault/Fehler` |
+| `übersprungen` (Video, fremder Absender) | `FinVault/Ignoriert` |
+| `abgebrochen` oder Push fehlgeschlagen | bleibt in `FinVault/Eingang_jakob` |
+
+- Label-IDs vorher mit `list_labels` nachschlagen, nicht raten. Fehlt ein Ziel-Label, wird nicht verschoben und das im Bericht gemeldet.
+- Reihenfolge je Mail: erst hinzufügen, dann entfernen. So geht keine Mail verloren, wenn ein Schritt scheitert.
+- Scheitert das Umlabeln, bleibt die Mail im Eingang; der nächste Lauf erkennt sie über das Log (Abschnitt 2) und holt nur das Umlabeln nach.
+- Im Log je Mail zusätzlich `ziel_label` eintragen.
+
 ---
 
 ## 10. Bericht
 
-Kurze Meldung nach jedem Lauf: Wie viele Mails, welche Dateien, was in die manuelle Prüfung ging und warum. Keine Bewertung, keine Kaufempfehlung.
+Kurze Meldung nach jedem Lauf: Wie viele Mails, welche Dateien, wohin sie im Postfach verschoben wurden, was in die manuelle Prüfung ging und warum. Keine Bewertung, keine Kaufempfehlung.
