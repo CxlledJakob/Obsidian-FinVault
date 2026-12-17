@@ -1,127 +1,97 @@
----  
+---
+typ: analysten-update
+status: review
+quelle: Patreon
+analyst: The Long Investor
+veröffentlicht: <JJJJ-MM-TT>
+instrument:
+ticker: <TICKER>
+isin:
+analyseart:
+  - technisch
+zeithorizont: ""
+quell_url: "https://www.patreon.com/thelonginvestor/posts/<slug>-<id>"
+vorgänger: "[[<JJJJ-MM-TT> - <TICKER> - Analysten-Update]]"
+nachfolger: ""
+hauptkategorie: Technisch
+kategorie: "1 Analyse"
+einordnung_regel: "analyse"
+datum_status: aus_beitrag
+gmail_message_id: "<id>"
+erwaehnte_ticker: []
+konzepte:
+  - "<Begriff aus concept-links.json>"
+pruefhinweise: []
+importiert_am: <ISO-Zeitstempel>
+verarbeitung:
+  workflow: ""
+  prompt_version: ""
+  modell: ""
+---
 
-typ: analysten-update  
+# <JJJJ-MM-TT> – <TICKER> – Analysten-Update
 
-status: review  
+## Zusammenfassung
+<2–4 Sätze auf Deutsch, als Einschätzung des Analysten>
 
-quelle: Patreon  
+## Marktstand zum Veröffentlichungszeitpunkt
+<Lage in einem Satz>
 
-analyst: Analyst-01  
+- <Preis> $ – Aktueller Kurs (<PM / Schluss / intraday>) (<Kontext>)
 
-veröffentlicht:  
+## Technisches Szenario
 
-instrument:  
+### Primärszenario
+<Szenario laut Analyst>
 
-ticker:  
+### Alternatives Szenario
+<Alternativszenario laut Analyst, sonst leer>
 
-isin:  
+## Unterstützungen
+- <Preis> $ – <Bezeichnung> (<Kontext>)
 
-analyseart:  
+## Widerstände
+- <Preis> $ – <Bezeichnung> (<Kontext>)
 
-- technisch / fundamental
+## Kauf- oder Beobachtungszonen
+- <Preis oder Spanne> $ – <Bezeichnung>
 
-zeithorizont:  
+## Invalidationsmarken
+- <Preis> $ – <Bedingung> (<Kontext>)
 
-quell_url:  
+## Kursziele
+- <Preis> $ – <Bezeichnung> (<Kontext>)
 
-vorgänger:  
+## Elliott-Wellen-Struktur
+<Wellenzählung laut Analyst>
 
-nachfolger:  
+## Fundamentale Aussagen
+- <Aussage>
 
----  
+## Änderungen gegenüber dem vorherigen Update
+- <Änderung gegenüber [[<Vorgänger>]], sonst „Erstes Update im Vault“>
 
-  
+## Bedingungen für eine Neubewertung
+- <Bedingung>
 
-# {{date}} – [Instrument] – Analysten-Update  
+## Unsicherheiten und Risiken
+- <Risiko>
+- Nicht genannt: <fehlende Kernangabe>
 
-  
+## Originalabbildungen und Anhänge
+![[<JJJJ-MM-TT> - <TICKER> - Abbildung 1.png]]
 
-## Zusammenfassung  
+**Originaltext:**
 
-  
+> <Originaltext des Beitrags, unverändert>
 
-## Marktstand zum Veröffentlichungszeitpunkt  
+## Quellenangabe
+- **Plattform:** Patreon
+- **Analyst:** The Long Investor
+- **Veröffentlichungsdatum:** <JJJJ-MM-TT>
+- **Originalbeitrag:** https://www.patreon.com/thelonginvestor/posts/<slug>-<id>
+- **Importart:** E-Mail, Gmail-Automation
 
-  
-
-## Technisches Szenario  
-
-  
-
-### Primärszenario  
-
-  
-
-### Alternatives Szenario  
-
-  
-
-## Unterstützungen  
-
-  
-
-## Widerstände  
-
-  
-
-## Kauf- oder Beobachtungszonen  
-
-  
-
-## Invalidationsmarken  
-
-  
-
-## Kursziele  
-
-  
-
-## Elliott-Wellen-Struktur  
-
-  
-
-## Fundamentale Aussagen  
-
-  
-
-## Änderungen gegenüber dem vorherigen Update  
-
-  
-
-## Bedingungen für eine Neubewertung  
-
-  
-
-## Unsicherheiten und Risiken  
-
-  
-
-## Originalabbildungen und Anhänge  
-
-  
-
-## Quellenangabe  
-
-  
-
-- **Plattform:** Patreon  
-
-- **Analyst:** Analyst-01  
-
-- **Veröffentlichungsdatum:**  
-
-- **Originalbeitrag:**  
-
-- **Importart:** E-Mail / Patreon-Post / manuell  
-
-  
-
-## Verknüpfungen  
-
-  
-
-- **Wertpapierverlauf:**  
-
-- [[Trading/Notes/10 - Elliott-Wellen/10 - Elliott-Wellen|Elliott-Wellen]]  
-
-- [[Trading/Notes/03 - Unterstützungen & Widerstände/03 - Unterstützungen & Widerstände|Unterstützungen & Widerstände]]
+## Verknüpfungen
+- **Wertpapierverlauf:** [[<TICKER> - Aktueller Stand]]
+- **Theorie:** [[Trading/Notes/<NN - Hauptthema>/<Begriff>|<Begriff>]]
