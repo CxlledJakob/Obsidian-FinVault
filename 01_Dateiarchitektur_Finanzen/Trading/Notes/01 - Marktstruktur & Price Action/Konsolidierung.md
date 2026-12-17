@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Konsolidierung
@@ -80,6 +80,10 @@ aktualisiert: 2026-12-15
 - Im San-Francisco-Chart liegt von Punkt 7 bis Punkt 15 eine Trading Range. Der Composite Man testet an ihren Grenzen.
 - Mehrere Tage ruhiger Preis- und Volumenaktion um 25 Dollar, zusammen mit dem Rücklauf zum Ausbruch nahe Punkt 18, machen den Kauf vergleichsweise leicht. Danach gapt der Kurs nach oben.
 - Vom Hoch bei 35 Dollar fällt der Kurs zurück in die Trading Range. Um 32 Dollar wird die Short-Position eröffnet.
+- Große Moves können gemeinsam haben, dass ein starker Anstieg eine Basis bildet und der Markt dann aus dieser Basis ausbricht.
+- Ein sehr kurzfristiges System, das Konsolidierungsmärkte ausnutzt, soll neben einem großen Trendfolgesystem Geld verdienen, wenn keine Trends laufen, und die Drawdowns des Trendsystems in diesen Phasen mildern.
+- Märkte trendeten etwa 15 Prozent der Zeit und verbringen etwa 85 Prozent der Zeit in der Konsolidierung. In diesen Phasen wird ein System aus zwei gleitenden Durchschnitten fortlaufend sägezahnartig ausgestoppt.
+- R. C. Allen machte Anfang der 1970er Jahre ein System aus dem 4-, 9- und 18-Tage-Durchschnitt populär. Es erzeugt eine neutrale Zone: Ausgestiegen wird, wenn der 4-Tage-Durchschnitt zurück über den 9-Tage-Durchschnitt kreuzt, ein neuer Einstieg kommt erst, wenn 4- und 9-Tage-Durchschnitt auf derselben Seite des 18-Tage-Durchschnitts liegen.
 
 ## Funktionsweise
 
@@ -108,6 +112,7 @@ aktualisiert: 2026-12-15
 - In der Stauung wird auf den Auslöser gewartet. Danach zählen ein klarer Schluss außerhalb der Zone und die Bestätigung durch Volumen.
 - Kerzenmuster, die in der Vorbereitung auf den Move helfen, sind fallendes Dreieck, steigendes Dreieck, Pennant sowie Dreifachtop und Dreifachboden, zusammen mit Volume Price Analysis und mehreren Zeitebenen.
 - Der Stop sitzt auf der anderen Seite der Stauzone, weil der Markt dort seine eigene Barriere gebaut hat.
+- Zum fertigen System gehört, die voraussichtliche Leistung in Konsolidierungsmärkten zu kennen, neben hochvolatilen Märkten, stark trendenden Märkten und sehr dünnen Märkten ohne Interesse.
 
 ## Regeln und Kriterien
 
@@ -143,6 +148,10 @@ aktualisiert: 2026-12-15
 - Der Dow konsolidierte in der Aufnahmezone etwa vier bis fünf Monate.
 - Im YM führte fallendes Volumen in die Stauzone auf der rechten Seite und konnte zusammen mit dem nachlassenden Interesse den Ausstieg nahelegen.
 - Im Kaffee-Future bestätigten enge Aufwärtskerzen mit oberen Dochten und überdurchschnittlichem Volumen die Schwäche, die zuvor im Trend sichtbar geworden war.
+- Abbildung 4-1 zeigt vor dem Move eine lange, enge Konsolidierung von September bis November. Dreimaliger Einstieg in dieser Phase wird jeweils mit etwa 0,75 Dollar Verlust ausgestoppt, danach sind 10 Dollar Gewinn je Position möglich.
+- Die Ausbrüche im September und Oktober 1992 bei Lebendrindern erzeugen kleine Verluste, und schließlich ist ein großer Gewinn möglich.
+- O’Neils Einstieg ist der Preisausbruch aus einer Konsolidierung, die irgendwo zwischen 7 Wochen und 15 Monaten gedauert hat.
+- Nach Ken Roberts’ Annahme dreht der Markt nach einem langfristigen Trend und einem 1-2-3-4-Muster. Oft dreht er nicht, sondern geht in eine lange Konsolidierung, die viele Sägezähne erzeugen kann.
 
 ## Unterschiedliche Quellenpositionen
 

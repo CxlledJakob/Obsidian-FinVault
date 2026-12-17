@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Teilgewinnmitnahme
@@ -109,6 +109,10 @@ aktualisiert: 2026-12-14
 
 ## Unterschiedliche Quellenpositionen
 
+- Der zu vermeidende Ausstieg steigt mit mehreren Kontrakten ein und steigt portionsweise aus. Beispiel: 300 Aktien, 100 verkaufen, sobald alle 300 auf Breakeven sind, weitere 100 bei 500 Dollar Gewinn, die letzten 100 für einen großen Gewinn. Kurzfristige Trader nutzen das häufig.
+- Auf dem Bauchgefühl scheint das die Gewinne zu versichern. Tatsächlich ist es umgekehrtes Position Sizing: die volle Stückzahl bei den größten Verlusten, hier allen 300 Aktien, und nur die minimale Stückzahl, hier 100 Aktien, beim größten Gewinn.
+- Das Verfahren erzeugt große Verluste und kleine Gewinne und widerspricht der Regel, Verluste kurz zu schneiden und Gewinne laufen zu lassen. Es passt zu Leuten, die unbedingt recht haben wollen, optimiert Gewinne aber nicht und garantiert sie nicht.
+- Wer in der eigenen Trade-Historie volle Verluste gegen volle Gewinne durchrechnet, sieht nach der Erfahrung des Autors mit Kunden fast immer, wie viel mehr das Halten der vollen Position gebracht hätte.
 
 ## Eigene Erkenntnisse
 

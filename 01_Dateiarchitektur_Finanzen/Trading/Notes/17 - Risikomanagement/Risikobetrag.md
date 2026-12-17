@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Risikobetrag
@@ -44,6 +44,9 @@ aktualisiert: 2026-12-14
 - Vor einem neuen Trade zählt nicht das freie Geld, sondern ob der noch freie Risikobetrag des Monats für diesen Trade reicht. Verluste des Monats plus offene Risiken dürfen 6 Prozent des Anfangskapitals nicht übersteigen.
 - Fehlt Risikobetrag, kann ein offener Gewinn realisiert oder ein Stop enger gelegt werden, um Betrag freizumachen. Der Stop darf dabei nicht zu eng werden.
 - Bei IGOI macht ein Stop nahe 2 Dollar bei einem Kurs knapp über 3 Dollar den Risikobetrag je Aktie hoch und verkleinert die zulässige Stückzahl. Dazu kann das Kapital Monate bis Jahre gebunden sein, und das niedrige Volumen erschwert den Verkauf, wenn die Rallye scheitert.
+- Das Basisrisiko im Beispiel ist 500 Dollar: Bei einem Verlust dieser Höhe wird sofort ausgestiegen, damit er nicht wächst.
+- Bei 1 Prozent von 100.000 Dollar ist der Risikobetrag je Position 1.000 Dollar, unabhängig davon, ob 1 R am Markt 1 Dollar oder 10 Dollar je Aktie beträgt.
+- Im Beispielsystem ist der kleinste typische Verlust etwa 500 Dollar, und dieser Betrag wird als Einheit der Payoff-Matrix verwendet. Scratch-Trades zählen nicht zu diesem Mindestrisiko.
 
 ## Funktionsweise
 
@@ -79,6 +82,8 @@ aktualisiert: 2026-12-14
 - Im ES-Beispiel beträgt er 6,5 Punkte oder 325 Dollar je Kontrakt. Drei Prozent von 20.000 Dollar sind 600 Dollar, geteilt durch 325 und aufgerundet zwei Kontrakte.
 - Im Google-Beispiel beträgt er 21,05 Dollar je Aktie. Drei Prozent von 50.000 Dollar sind 1.500 Dollar, nach dem Text geteilt durch 21,05 gleich 72 Aktien.
 - Auf alle offenen Positionen zusammen sind es 6 Prozent des verfügbaren Kapitals, bei 20.000 Dollar also 1.200 Dollar.
+- Bei Fred scheint der kleinste Verlust etwa 150 Dollar zu sein; dieser Betrag ist die Einheit seiner Wahrscheinlichkeitsmatrix. Bei Ethel wird das Mindestrisiko mit etwa 500 Dollar angesetzt, nach Verlusten von 477, 501 und 589 Dollar.
+- Im Rechenbeispiel kosten Trades 1 Dollar je Trade, also 100 Dollar auf 100 Trades. Auf einem Konto von 1.000 Dollar sind 100 Dollar Kosten je Trade ein Betrag von 10 Prozent des Kapitals, bevor ein Gewinn entsteht.
 
 ## Unterschiedliche Quellenpositionen
 

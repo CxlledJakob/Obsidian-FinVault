@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Saisonale Zyklen
@@ -20,6 +20,8 @@ aktualisiert: 2026-12-15
 
 - Eine Finanzzeitreihe mit zyklischem oder periodischem Verhalten heißt saisonale Zeitreihe; vierteljährliche Gewinne je Aktie sind ein Beispiel, und das Muster von Johnson & Johnson wiederholt sich jedes Jahr, die Periode ist also 4.
 - Bei Monatsdaten, etwa den monatlichen Umsätzen von Wal-Mart, ist die Periode 12.
+- Saisonalität ist der natürliche Rhythmus eines Marktes, die etablierte Tendenz, dass Preise jedes Jahr zu ähnlicher Zeit in dieselbe Richtung laufen. Sie ist ein gültiges Prinzip und in jedem Markt objektiv analysierbar.
+- Saisonaler Handel nutzt konsistente, vorhersagbare Preisänderungen im Jahresverlauf, die von Produktionszyklen oder Nachfragezyklen kommen.
 
 ## Kernaussagen
 
@@ -128,6 +130,14 @@ aktualisiert: 2026-12-15
 - Für die saisonalen Zeichen verweist der Text auf Yale Hirschs Stock Trader's Almanac, New York, Wiley, 2006.
 - Die drei komplementären Werkzeuge, künftige Wendepunkte zu datieren, sind Zyklen, Dauer und Saisonalität.
 - Die Dauer ist eine Teilmenge der Zyklenanalyse; getrennte Aufmerksamkeit für die erwartete Dauer eines Anstiegs oder Rückgangs erhöht trotzdem die Vorhersagegenauigkeit und das Vertrauen in die Prognose.
+- Jährliche Ereignisse erzeugen jährliche Angebots- und Nachfragezyklen: der Wetterwechsel, die US-Einkommensteuer jedes Jahr am 15. April, schrumpfende Getreidevorräte nach der Ernte, Heizölnachfrage vor der Kälte und Liquidität, die bei der Steuerzahlung sinkt und steigt, wenn die Fed die Mittel zurückführt.
+- Die vier Hauptteile jedes Zyklus sind Tiefpunkt, Anstieg, Hochpunkt und Rückgang. Als Saisonmuster werden daraus saisonales Tief, saisonaler Anstieg, saisonales Hoch und saisonaler Rückgang.
+- Das Muster zeigt die Tendenz, wiederkehrende Jahreslagen vorwegzunehmen: größtes Angebot bei geringster Nachfrage, steigende Nachfrage bei sinkendem Angebot, größte Nachfrage bei geringstem Angebot, sinkende Nachfrage bei steigendem Angebot.
+- Saisonalität kann so eingeprägt sein, dass sie fast eine eigene Fundamentalbedingung wird, als hätte der Markt ein Gedächtnis. Produzenten und Konsumenten verlassen sich auf das Muster, und vested interests erhalten es.
+- Preise bewegen sich, wenn Veränderung antizipiert wird, und passen sich an, wenn sie eintritt. Bei jährlichen Veränderungen entsteht ein wiederkehrender Zyklus aus Antizipation und Realisierung. Der saisonale Handel soll diese Trends antizipieren, einsteigen, einfangen und aussteigen, wenn sie realisiert sind.
+- Die Saisonanalyse beruht auf den fundamentalen Eigenschaften bestimmter Produkte, zu manchen Zeiten im Jahr höher und zu anderen Zeiten niedriger bepreist zu sein.
+- Das Ergebnis verbindet die Angebots-Nachfrage-Analyse der Fundamentalanalyse mit dem Timingwert der Trendfolge.
+- Gefundene saisonale Tendenzen brauchen einen gültigen Grund, bevor sie gespielt werden.
 
 ## Funktionsweise
 
@@ -142,6 +152,10 @@ aktualisiert: 2026-12-15
 - Im Komponentenmodell der logarithmierten Quartalsgewinne je Aktie von Johnson & Johnson, 1960 bis 1980, ist yt = µt + γt + et, wobei γt die Saisonkomponente ist.
 - Die Saison erfüllt (1 + B + B² + B³)γt = ωt, also γt = −Summe der drei vorangegangenen Saisonwerte plus ωt, mit ωt ∼ N(0, σ²ω).
 - Das Modell hat die drei Parameter σe, ση und σω und ist ein einfaches Modell unbeobachteter Komponenten in Zustandsraumform.
+- Früher bauten wöchentliche oder monatliche Hochs und Tiefs grobe Studien. Rinderpreise im April lagen in 67 Prozent der Fälle höher als im März und in 80 Prozent der Fälle höher als im Mai.
+- Computer leiten heute ein tägliches Saisonmuster aus dem Komposit der täglichen Preisaktivität über mehrere Jahre ab.
+- Tägliche Saisonmuster sind selten vollkommene Zyklen. Auch bei klaren saisonalen Hochs und Tiefs wirken auf die Trends dazwischen widersprüchliche Kräfte. Ein saisonaler Rückgang kann von kurzen Rallyes unterbrochen sein, ein saisonaler Anstieg von kurzen Dips.
+- Ein Cluster historisch zuverlässiger Trends mit ähnlichen Ein- oder Ausstiegsdaten senkt die Chance einer statistischen Abirrung. Das Saisonmuster zeigt nur den ausgetretenen Pfad, dem der Markt selbst gefolgt ist. Seine eigene Konsistenz ist die Grundlage, warum Saisonales funktioniert.
 
 ## Voraussetzungen
 
@@ -168,6 +182,10 @@ aktualisiert: 2026-12-15
 - seasonalTrig in SsfPack liefert eine andere Zerlegung derselben Reihe; für die Prognose ist die Wahl unerheblich, sofern die Zerlegung gültig ist.
 - Der Mini-Benzin-Future QU hat die halbe Größe von RB und ist illiquide. Die Recherche ist von den monatlichen Saisontrades von Paul Kavanaugh bei PFGBest.com angeregt; weitere Muster stehen bei Fielden 2005 und Toepke 2004.
 - Erdgas-Futures sind notorisch volatil. Amaranth Advisors verlor 6 Milliarden Dollar, die Bank of Montreal 450 Millionen. Der Text rät zu geringerem Kapital über den Mini QG mit halber Größe des vollen NG.
+- Saisonmuster wiederholen sich nicht ausnahmslos. Timing und kontraseasonale Bewegung sind praktische Grenzen. Selbst sehr beständige Saisontrends brauchen gesunden Menschenverstand, einen einfachen technischen Indikator und aktuelle Fundamentaldaten für Selektivität und Timing.
+- First-Notice-Day erzeugt regelmäßig künstlichen Verkaufsdruck, der Aufwärtstrends unterbricht. Diese Liquidation zur Liefervermeidung kann Gewinnmitnahme und Neueinstieg bieten.
+- Brasiliens Aufstieg 1980 drehte die Sojamuster gegenüber den 1970ern fast um 180 Grad. Die deflationären Muster 1985 bis 1991 können in einem inflationären Umfeld schaden. Cashmärkte neutralisieren manche Übergänge, liefer- und verfallsgetriebene Futuresmuster gehen dabei verloren.
+- Ein Muster in 14 der letzten 15 Jahre ist nicht notwendig gültig. Der Super-Bowl-Sieger und die Aktienmarktrichtung haben keine Ursache-Wirkung-Beziehung. Tharp warnt vor Saisoninformation ohne Bedeutung, etwa einem höheren Preis von X in 13 der letzten 14 Jahre am 13. April.
 
 ## Beispiele
 
@@ -189,6 +207,12 @@ aktualisiert: 2026-12-15
 - Der Kauf von Juli-Magerschweinen und der Verkauf von Juni-Magerschweinen am 9. März, gehalten bis zum 8. Mai, war von 1993 bis 2008 in 100 Prozent der Fälle erfolgreich, nach dem CME Group Commodity Products, 2008 Moore Research Report, Pork.
 - Benzin, Gewinn und maximaler Drawdown ab dem Einstieg in Dollar, 2007 und 2008 echte Trades als 2 mal QU: 1995 Gewinn 1037 Drawdown 0; 1996 Gewinn 1638 Drawdown minus 2226; 1997 Gewinn 227 Drawdown minus 664; 1998 Gewinn 118 Drawdown 0; 1999 Gewinn 197 Drawdown minus 588; 2000 Gewinn 735 Drawdown minus 315; 2001 Gewinn 1562 Drawdown 0; 2002 Gewinn 315 Drawdown 0; 2003 Gewinn 1449 Drawdown minus 38; 2004 Gewinn 361 Drawdown minus 907; 2005 Gewinn 6985 Drawdown minus 25; 2006 Gewinn 890 Drawdown 0; 2007 Gewinn 2286 Drawdown minus 9816; 2008 Gewinn 4741 Drawdown 0.
 - Erdgas, Gewinn und maximaler Drawdown in Dollar, 2008 echter Trade als 4 mal QG: 1995 Gewinn 1970 Drawdown 0; 1996 Gewinn 3090 Drawdown minus 630; 1997 Gewinn 450 Drawdown minus 430; 1998 Gewinn 2150 Drawdown minus 1420; 1999 Gewinn 4340 Drawdown minus 370; 2000 Gewinn 4360 Drawdown 0; 2001 Gewinn 2730 Drawdown minus 1650; 2002 Gewinn 9860 Drawdown 0; 2003 Gewinn 2000 Drawdown minus 5550; 2004 Gewinn 5430 Drawdown 0; 2005 Gewinn 2380 Drawdown minus 230; 2006 Gewinn 2250 Drawdown minus 1750; 2007 Gewinn 800 Drawdown minus 7470; 2008 Gewinn 10137 Drawdown minus 1604.
+- Heizöl Januar, 1982 bis 1996: Nachfrage und Preise typischerweise niedrig im Juli, dann Aufwärtsdruck durch Inventarnachfrage vor kühlerem Wetter. Der Anstieg gipfelt oft vor dem kältesten Wetter, weil die Nachfrage realisiert ist, Raffinerien hochfahren und die künftige Inventarliquidation in den Blick kommt.
+- Benzin August, 1986 bis 1995: tiefere Preise im Winter, Aufwärtsdruck zur Antizipation der Sommerfahrsaison. Zum Memorial Day haben die Raffinerien genug Anreiz, die Nachfrage zu bedienen.
+- Rinder fallen gewöhnlich von März und April nach Juni und Juli, rallyen aber Anfang Mai stark, weil der Lebensmitteleinzelhandel Rind für Memorial-Day-Grillfeste einlagert. Sojabohnen fallen von Juni und Juli in die Oktoberernte, zum Labor Day hat der Markt typischerweise eine Frostangst vorweggenommen.
+- 30-jährige T-Bonds, September, 1981 bis 1995: Das US-Haushaltsjahr beginnt am 1. Oktober, die Liquidität steigt. Der Preisanstieg von dort gipfelt tendenziell mit der persönlichen Einkommensteuerpflicht. Der Rückgang in den Mai kann engere Liquidität bei der Steuerzahlung vorwegnehmen, der scharfe Endrückgang beginnt am 15. April, und nach dem 1. Juni steigt die Liquidität scharf, weil die Fed Mittel zurückführen kann.
+- Bondpreise dippen deutlich in der ersten oder zweiten Woche des zweiten Monats jedes Quartals, also im November, Februar, Mai und August, und fallen tendenziell mindestens bis zum zweiten Tag eines vierteljährlichen Treasury-Refundings. Erste Lieferung gegen CBOT-Schuldtitel-Futures ist am 1. Dezember, 1. März, 1. Juni und 1. September.
+- November-Sojabohnen 1981 bis 1995, seit Brasilien mit entgegengesetztem Erntezyklus Großproduzent ist: seitwärts bis tiefer im February Break. Zur März-Andienung stehen die Daten einer Frühlingsrallye. Ab Mitte Mai drücken Brasiliens Vermarktung und die neue US-Ernte. Kleine Gipfel Ende Juni und Mitte Juli markieren Ernteschrecken. Mitte August kann ein frühes Saisontief entstehen, öfter fällt der Preis weiter ins Erntetief im Oktober, nach einer Septemberrallye wegen erster New-Crop-Nachfrage oder früher Frostgefahr.
 
 ## Unterschiedliche Quellenpositionen
 

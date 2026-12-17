@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Verlustangst
@@ -182,6 +182,12 @@ aktualisiert: 2026-12-15
 - In einem verlierenden Trade kann die passende Antwort sein, ihn von gut nach schlecht umzurahmen und Furcht davor zuzulassen, dass er schlimmer wird. Fehlgeleitete Furcht, neben Angst, Ärger und Peinlichkeit, ist genau der Zustand, den die Ressourcen-Strategie vom Reflex löst.
 - Der Trader-Anteil will beteiligt sein, der Buchhalter kleine Drawdowns. Die Furcht vor dem Risiko, eine Position länger offen zu halten, führt dazu, an einem Trade zu wenig zu verdienen, während man sich zugleich beim Overtrading ertappt.
 - Am Boden kauft der Composite Man von den Nachzüglern, die in Panik verkaufen. Der eigenen Versuchung, eine aufgestellte Position vorzeitig aus Furcht abzubrechen, wird mit den Zehn Aufgaben begegnet.
+- Wer den inneren Ort nicht gefunden hat, kann Verluste kaum annehmen. Wer die negativen Folgen nicht annehmen kann, wird als Trader nicht erfolgreich.
+- Wer nicht akzeptiert, dass Verluste eintreten, will ein System nicht, das langfristig viel verdient und in 60 Prozent der Fälle verliert.
+- Wer Verluste nicht annehmen kann, steigt nicht aus, obwohl er weiß, dass er falsch liegt, und kleine Verluste werden zu großen.
+- Mit dem Selbstbewusstsein entsteht auch die Angst aus Mangel. Am neutralen Ort fürchtet das Leben Verluste nicht.
+- Ed Seykota brauchte acht Wochen, um die Teilnehmer dazu zu bringen, die Verluste anzunehmen, die ein gutes System erzeugt.
+- Erfolgreiche konservative Anleger tun, wovor alle anderen Angst haben.
 
 ## Funktionsweise
 

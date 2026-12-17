@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Korrelation
@@ -644,6 +644,13 @@ aktualisiert: 2026-12-15
 - Australischer Dollar/US-Dollar und Euro/US-Dollar sind so notiert, dass ein Wertanstieg des Aussie oder des Euro gegenüber dem US-Dollar auf dem Chart nach oben läuft; die Notierung sagt, ob ein Chartanstieg einen steigenden oder einen fallenden US-Dollar bedeutet.
 - Über Rohstoffe und Währungen besteht eine Korrelation: als JP Morgan aus Goldverkäufen eine große Short-Position hielt, während China und Indien kauften, war bei steigendem Gold ein Squeeze zum Decken zu erwarten, und Gold wie der Australische Dollar liefen davon.
 - Wer den Ausbruch im Euro/Dollar verpasst, sucht die entsprechende Bewegung im Australischen Dollar.
+- Was in den Zeitungen steht, ist die Nachricht, die zufällig mit der Richtung der Preise an diesem Tag korreliert.
+- Computer finden immer Korrelationen wie die, dass der Preis von X in 13 der letzten 14 Jahre am 13. April höher war.
+- Die Beziehung Super-Bowl-Sieger und Aktienmarktrichtung hat keine Ursache-Wirkung-Beziehung und ist eine statistische Koinzidenz.
+- Wer Gold kauft, kauft in Wirklichkeit die Beziehung zwischen Gold und dem Dollar. Sie steigt, wenn der Dollar gegenüber Gold an Wert verliert oder Gold gegenüber dem Dollar an Wert gewinnt.
+- Intermarket-Spreads werden gehandelt, weil die relative Bewegung der beiden Märkte wahrscheinlich die beste Handelsidee ist.
+- Eine alte Korrelation, die in mehr als 80 Prozent der Fälle stimmt, besagt: Gewinnt ein altes AFL-Team den Super Bowl, fällt der Markt; gewinnt ein altes NFL-Team, steigt der Markt. Denver zählt als altes AFL-Team.
+- Ein altes AFL-Team gewann den Super Bowl 1998, und der Markt war zum 1. Mai 1998 gestiegen.
 
 ## Funktionsweise
 
@@ -863,6 +870,8 @@ aktualisiert: 2026-12-15
 - Der Hedge, der der besten linearen Anpassung des Warrantpreises W an den Aktienkurs S entspricht, hat eine Standardabweichung von ungefähr (1 minus 0,99) hoch 1/2 gleich 0,1. Die Standardabweichung des optimalen abgesicherten Portfolios liegt deshalb wahrscheinlich nahe 0,1, und das bleibt unter breiten Variationen von m und σ erhalten.
 - Im Seed aus Tagesrenditen 1980 bis 1990 ist die Kovarianz von Aktien und Anleihen 0,00014.
 - Im Fallbeispiel mit Log-Nutzen liegen die Portfolio-Betas gegen GBP, JPY, EUR, CAD und CHF bei allen betrachteten Funding Ratios nahe null.
+- Die Bewegung des Spreads zwischen September 1996 und September 1997 Euromark war ein guter führender Indikator dafür, was in den einzelnen Monaten bevorstand.
+- Beispiele für gehandelte Beziehungen sind der Cross aus D-Mark und Yen, Kassaanleihen gegen Anleihefutures, der Basis-Trade, S&P gegen T-Bonds, Eurodollar gegen Euromark und Gold gegen Silber.
 
 ## Unterschiedliche Quellenpositionen
 

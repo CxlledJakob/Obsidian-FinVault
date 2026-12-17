@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Bestätigungsfehler
@@ -22,6 +22,7 @@ aktualisiert: 2026-12-15
 - Bestätigungsfehler ist die Neigung, nur Antworten anzuerkennen, die vorgefasste Überzeugungen stützen. Das führt zu Tunnelblick und am Ende zu Verlusten.
 - Bestätigungsfehler ist die Tendenz, nach der verfügbaren Oberflächeninformation zu wählen und diese Wahl weiter zu verteidigen, auch wenn andere Bedingungen alle bisherigen Überzeugungen entwerten.
 - Belief Bias ist nach Evans und Curtis-Holmes (2005) die Neigung, die Gültigkeit eines Arguments danach zu beurteilen, ob man der Schlussfolgerung zustimmt, und nicht danach, ob sie logisch aus den Prämissen folgt.
+- Der Conservatism Bias: Sobald ein Handelskonzept feststeht, wird widersprechende Evidenz nicht erkannt und nicht gesehen.
 
 ## Kernaussagen
 
@@ -230,6 +231,25 @@ aktualisiert: 2026-12-15
 - Tharp schließt aus seiner Forschung, dass die Entscheidungsstrategien erfolgreicher Trader mit visueller Information beginnen. Vor der formalen technischen Analyse steht eine frische Sicht, nicht mit Worten verunreinigt.
 - In der Markdown-Phase sind Oberflächennachrichten und Klatsch so bullisch, dass der Trader sich davor hüten muss, vom wahren Bild abgelenkt zu werden, das der Wyckoff-Composite-Man sieht, nämlich einem bärischen Bild.
 - Die nun bullischen Nachzügler bemessen vermeintliche Schnäppchen danach, wie viele Punkte die Aktie von ihrem jüngsten Hoch gefallen ist.
+- Wer zu einer gehaltenen Aktie hört, sie steige nicht, fragt nach Tharp so lange weiter, bis jemand die eigene Einschätzung teilt.
+- Gehandelt werden die eigenen Überzeugungen über den Markt, und einmal gefasste Überzeugungen werden kaum noch geändert.
+- Die Annahme, alle verfügbare Information zu prüfen, täuscht, weil selektive Wahrnehmung die nützlichste Information schon ausgeschieden haben kann.
+- Die meisten nutzen Urteilsheuristiken vor allem, um den Status quo zu erhalten.
+- Karl Popper, Objective Knowledge, Clarendon Press 1972: Fortschritt im Wissen entsteht eher daraus, Theorien zu widerlegen, als sie zu beweisen. Wer eigene Marktannahmen erkennt und widerlegt, hat danach mehr Aussicht, an den Märkten Geld zu verdienen.
+- Der Verstand sieht schnell die wenigen herausragenden Beispiele, die funktionieren, und meidet die Beispiele, die nicht funktionieren.
+- Ein Muster aus vier engen Tagen und einem großen Sprung kann in den Daten nur in 20 Prozent der Fälle von einer großen Bewegung gefolgt sein. Den Rest der Zeit passiert nichts Wesentliches. Die meisten ignorieren diese Gegenevidenz vollständig.
+- Nach sieben oder acht Verlusten in Folge zweifeln sie an der Gültigkeit des Systems, ohne je bestimmt zu haben, wie viele Verluste auftreten können.
+- Ist die Bewegung, die in 20 Prozent der Fälle kommt, groß genug, bleibt das Muster handelbar, aber nur wenn die Verluste in den übrigen 80 Prozent kurz gehalten werden.
+- Menschen suchen im Markt, was sie sehen wollen und erwarten. Sie sind nicht neutral und folgen dem Fluss nicht.
+- William Eckhardt, zitiert bei Jack Schwager, The New Market Wizards, S. 114: Das Auge gibt nicht allen Punkten gleiches Gewicht, sondern fokussiert herausragende Fälle. Die spektakulären Erfolge werden hervorgehoben, die alltäglichen Verluste übersehen. Selbst eine sorgfältige Chartprüfung lässt das System besser erscheinen, als es ist.
+- Selbst der sorgfältigste Forscher verzerrt das Ergebnis zur eigenen Hypothese. Deshalb gibt es Doppelblindtests, bei denen der Experimentator bis zum Ende nicht weiß, welche Gruppe die Experimentalgruppe ist.
+- Zusammen mit dem Gesetz der kleinen Zahlen wird der Conservatism Bias gefährlich: Wenige gut gewählte Beispiele überzeugen, dass ein Muster Bedeutung hat, und danach wird alles getan, um Evidenz zu meiden, die zeigt, dass es nicht funktioniert.
+- Der Need-to-understand Bias blockiert den Fluss des Marktes, weil man sieht, was man erwartet, statt dessen, was geschieht.
+- Es ist sehr leicht, genug Best-Case-Beispiele zusammenzustellen, um anderen oder sich selbst zu beweisen, dass Theorien physikalischer Systeme stimmen. Tharp hat das Hunderte Male gesehen, weil eine einfache Wahrnehmungsverzerrung Menschen aus wenigen gut gewählten Beispielen von bestimmten Beziehungen überzeugt.
+- Zwischen Theorie und Wirklichkeit liegt ein großer Unterschied.
+- Ordnungstheorien sprechen die psychologische Neigung an, recht haben und die Märkte kontrollieren zu wollen. Deshalb wollen die Leute Marktwendepunkte erwischen. Die Idee lässt sich gut an das Publikum verkaufen.
+- Experten solcher Theorien schienen Tharp mehr daran interessiert, ihre Theorien zu beweisen oder zu widerlegen, als daran, ob das Konzept handelbar ist.
+- Hat man genug magische Zahlen, lassen sich viele Projektionen im Nachhinein verifizieren und in die Zukunft verlängern. Einige gehen dann auf. Bei mindestens 33 Personen im Raum ist die Chance gut, dass zwei denselben Geburtstag haben. Das macht das gemeinsame Datum nicht zu einer magischen Zahl, auch wenn manche diesen Schluss ziehen.
 
 ## Funktionsweise
 
@@ -249,6 +269,8 @@ aktualisiert: 2026-12-15
 - Steigt eine als Gewinner erkannte Aktie, werden Ausreden erfunden, nicht zu handeln, etwa die Put-Call-Ratio, eine Statistik des Handelsministeriums oder die Hoffnung, der nächste Quartalsbericht werde die Aktie bestätigen.
 - Fällt die Aktie nach dem Einstieg, werden die ersten Punkte ignoriert und die nächsten zwei oder drei mit einem trägen Markt wegrationalisiert; ein unerwartet schlechter Gewinnbericht wird als Erleichterung gelesen, weil die schlechte Nachricht endlich draußen sei.
 - Der Fehler kann verstärkt werden, indem beim weiteren Fallen zusätzliche Stücke gekauft werden, um den Mut der Überzeugung zu zeigen.
+- Menschen verallgemeinern, löschen und verzerren Information. Der Satz, der Aktienmarkt interessiere nicht, fasst etwa 90 Prozent der verfügbaren Marktinformation zusammen und löscht sie.
+- Was übrig bleibt, wird oft als Indikator dargestellt, etwa als 10-Tage-Exponentialdurchschnitt, 14-Tage-RSI oder Stochastic. Gehandelt werden die Überzeugungen über diese Verzerrung, die nützlich sein können oder nicht.
 
 ## Voraussetzungen
 
@@ -273,6 +295,8 @@ aktualisiert: 2026-12-15
 - Trader werden unruhig und schäumen über Märkte, die sich nicht bewegen, springen auf jedes neue Hoch oder Tief in der Hoffnung auf den Ausbruch und finden den Markt zurück in der langsamen Range.
 - Der Chart wird auf den Kopf gestellt und angesehen, ohne ihn sofort zu benennen. Drängt sich ein erster Schluss auf, werden mindestens eine zweite und eine dritte Alternative erzwungen, und die Bilder werden über Nacht dem Unbewussten überlassen. Die Antwort kann der ursprünglichen Annahme widersprechen und trotzdem treffend sein.
 - Auf den Kopf gestellt und von der Rückseite gegen das Licht gelesen, wird aus dem Bärenmarkt ein Bullenmarkt. Oft wird dann eine frühere Bewegung im Trend sichtbar, die ausgeblendet war, oder eine Unterstützung oder ein Widerstand, den die linke Hemisphäre als überflüssig abgeschaltet hatte, weil man zu wissen glaubte, was für ein Markt es ist.
+- Wer den Vorhersageteil solcher Systeme zurücknimmt, also das Bedürfnis nach Kontrolle und danach, recht zu haben, abgibt, und sich auf Ausstiege und Positionsgröße konzentriert, soll ganz gut fahren.
+- Der Schwerpunkt neuronaler Netze muss nach Tharps Meinung auf den Bereichen liegen, die Geld verdienen, also Ausstiegen und Positionsgröße, und nicht auf den Bereichen, die die Verzerrungen der Leute anregen.
 
 ## Regeln und Kriterien
 

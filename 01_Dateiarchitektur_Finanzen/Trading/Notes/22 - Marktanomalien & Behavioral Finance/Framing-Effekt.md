@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Framing-Effekt
@@ -71,6 +71,7 @@ aktualisiert: 2026-12-15
 - Nach dem Argument eines angesehenen Technikers, ein scharfer Rückgang habe die Luft gereinigt, wird die Konsolidierung umso mehr als bullische Umkehr gelesen, je länger man sie ansieht. Erst wenn der Abwärtstrend klar weiterläuft, wird sie als Bärenmarktrally erkannt.
 - Die verbale Marke überkauft oder überverkauft filtert aus dem Blickfeld jede Grafik, die ihr widerspricht.
 - Den Chart umzudrehen, sodass ein Bärenmarkt wie ein Bullenmarkt aussieht, bricht die Vorverurteilung. Das Ergebnis kann die ursprüngliche Meinung stützen oder sie revidieren.
+- Dieselbe rechnerische Struktur führt im Verlustrahmen zum riskanteren, im Erwartungswert schlechteren Spiel und im Gewinnrahmen zur sicheren, kleineren Auszahlung.
 
 ## Funktionsweise
 
@@ -99,6 +100,8 @@ aktualisiert: 2026-12-15
 - Neue Kniffe wie Non-Cash-Pay-Anleihen und Zins-Reset-Klauseln tarnen die Lockerung der Standards. Die Ersetzung der Cashflow-Analyse für andere Maßstäbe der Geschäftsleistung trug dazu bei. Der Vorgang war so subtil, dass viele Käufer ihn wahrscheinlich nicht einmal bemerkten.
 - Die Convertible Obligations der Associated Gas and Electric waren nach ihren Bedingungen nach Wahl der Gesellschaft in Vorzugs- oder Class-A-Aktien wandelbar. Sie hießen auch Investment Certificates, Convertible Debenture Certificates und Interest-Bearing Allotment Certificates. 1932 erzwang die Gesellschaft die Wandlung der großen Mehrheit, bot aber zusätzlich den Umtausch in ebenso anomale Convertible Obligations Series A und B fällig 2022 an, wiederum wandelbar nach Wahl der Gesellschaft. Die Zwangswandlung von etwa 17.000.000 Dollar 5,5-Prozent-Investment-Certificates nach dem 15. November 1933 hinderte eine Klausel, die das Wahlrecht der Gesellschaft sperrte, solange die Dividenden der 5,50-Dollar-Dividend-Series-Preferred rückständig waren; auf diese war seit dem 15. Juni 1932 keine Dividende gezahlt worden. Die Pennsylvania Securities Commission verbot den Verkauf dieser Convertible Obligations im Dezember 1932 wegen der anstößigen Klauseln. Die Gesellschaft focht die Anordnung vor dem Federal District Court in Philadelphia an und ließ die Klage später fallen.
 - Die Atchison Convertible 4,5s fällig 1948 handelten bei Einführung im November 1928 an der New York Curb auf When-issued-Basis um 125. Die AT&T Convertible 4,5s fällig 1939 handelten am 1. Mai 1929 an der New York Stock Exchange auf When-issued-Basis bei 142. Zu diesen Kursen war die Anlage vor allem ein Engagement in der Stammaktie, sofort einem erheblichen Kapitalverlust ausgesetzt, wenn die Aktie fiel, und die Rendite lag unter dem Anlagebegriff.
+- Bei der Wahl zwischen einem sicheren Verlust von 9.000 Dollar und einer 5-prozentigen Chance auf keinen Verlust plus einer 95-prozentigen Chance auf 10.000 Dollar Verlust wählen etwa 80 Prozent das riskante Spiel. Dessen erwarteter Verlust ist 9.500 Dollar.
+- Bei der Wahl zwischen einem sicheren Gewinn von 9.000 Dollar und einer 95-prozentigen Chance auf 10.000 Dollar plus einer 5-prozentigen Chance auf keinen Gewinn wählen etwa 80 Prozent den sicheren Gewinn. Der Erwartungswert des Spiels ist 9.500 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

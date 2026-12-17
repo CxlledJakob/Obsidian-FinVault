@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Free Cashflow
@@ -38,6 +38,7 @@ aktualisiert: 2026-12-13
 - Vor der Junk-Bond-Ära bestand der betrachtete Cashflow aus dem Nachsteuergewinn plus Abschreibungen minus Investitionsausgaben.
 - Der wahre Cashflow aus dem laufenden Ertragsstrom ist der Nachsteuergewinn plus der Teil des EBIT, der zur Zahlung des Zinsaufwands geht.
 - Free Cashflow ist nach Klarman der jährlich aus dem Betrieb erzeugte Cash, nachdem alle Investitionsausgaben geleistet und die Änderungen des Working Capital berücksichtigt sind.
+- Owner Earnings nach Buffett, wiedergegeben über Hagstrom, sind der Nettogewinn plus Abschreibung, Substanzverzehr und Amortisation, abzüglich der Investitionsausgaben und des Working Capital, das zum Betrieb des Unternehmens nötig ist.
 
 ## Kernaussagen
 
@@ -297,6 +298,8 @@ aktualisiert: 2026-12-13
 - Graham und Dodd waren für den Free Cashflow aufmerksam, wie in der Erörterung der Eureka Pipe Line, Kapitel 36 auf der beigelegten CD.
 - Kleine Änderungen der langfristigen Wachstumsrate der Cashflows können die prospektiven Renditen dramatisch verändern.
 - Fragen Manager, ob die Geldrendite eines Kapitalprojekts so gut ist wie die Rendite aus dem Rückkauf eigener Aktien, schauen sie Greenberg zufolge gewöhnlich, als spräche man eine fremde Sprache.
+- Buffett sagt, etwa 95 Prozent der amerikanischen Unternehmen brauchen Investitionsausgaben in Höhe ihrer Abschreibungssätze. Das ist bei der Schätzung der Owner Earnings zu berücksichtigen.
+- Owner Earnings gehören zu den finanziellen Setups, die Buffett vor einem Kauf prüft, neben einer guten Eigenkapitalrendite bei wenig Schulden und dem Blick auf Gewinnmargen, die durch systematisches Senken der Kosten steigen.
 
 ## Funktionsweise
 

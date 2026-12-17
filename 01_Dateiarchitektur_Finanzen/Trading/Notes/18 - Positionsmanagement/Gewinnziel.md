@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Gewinnziel
@@ -143,6 +143,18 @@ aktualisiert: 2026-12-15
 - Ein richtig gebauter Low-Risk-Plan liefert die optimalen Gewinne innerhalb der eigenen Komfortzone. Die Gewinne zu maximieren heißt dann, den Plan zu befolgen.
 - Ein Plan, der Jahr für Jahr 50 Prozent bringt und die Gewinne aufzinst, macht einen zu einem der besten Trader. Manche Pläne der Klienten von Tharp zielen auf dreistellige Jahresrenditen.
 - Manche Trader verschenken große Gewinne, weil sie schon bei einem Gewinn von einem Dollar aussteigen.
+- Tom Basso begrenzt nicht, wie viel er in einem Trade verdienen kann. Die Philosophie ist, Gewinne laufen zu lassen.
+- Ein Trade, der in seine Richtung weiterläuft, sodass er nie aussteigen muss, wäre willkommen.
+- Er steigt nicht an einem Kursziel aus, sondern über Trailing-Stops oder technische Stops. Sobald die getroffen werden, ist er draußen.
+- Tharp nennt Kursziele neben Reversal-Stops, Trailing-Stops und technischen Stops als mögliche Form der Gewinnmitnahme und sagt, die Betonung gehöre entgegen der verbreiteten Meinung auf Stops und Ausstiege.
+- Auf die Frage nach dem Ziel antwortete ein erfolgreicher Trendfolger: bis zum Mond. Er habe noch keins dort ankommen sehen, aber vielleicht eines Tages. Passt der Markt, bliebe er für den Rest des Lebens im Trade, sobald die Trendkriterien erfüllt sind.
+- Fundamentalanalyse hat gegenüber der technischen Analyse einen klaren Vorteil bei der Bestimmung von Kurszielen. Technische Indikatoren geben Richtung und Timing und bleiben bei der Größenordnung kurz.
+- LeBeau hat nach 30 Jahren noch keine technische Methode gefunden, die Kursziele gültig vorhersagt. Gute Fundamentalanalyse hilft, ungefähre Gewinnziele zu bestimmen.
+- Mit fundamentalen Kurszielen soll eine grobe Idee entstehen, ob ein schneller kleiner Gewinn genommen oder auf ein großes langfristiges Kursziel gehalten wird. Die Genauigkeit ist begrenzt, aber schon die grobe Größenordnung ist ein großer Vorteil.
+- Im besten Fall nennt die Fundamentalanalyse Richtung und allgemeine Größenordnung. Sie sagt selten, wann die Bewegung beginnt, und selten, wie weit die Preise genau laufen.
+- Tritt der Worst Case nicht ein, soll das System so viel Gewinn wie möglich entstehen lassen und so wenig wie möglich davon zurückgeben. Das leisten nur die Ausstiege.
+- Manche Systeme, zum Beispiel Elliott Wave, prognostizieren Gewinnziele. Ein zweiter Weg setzt das Ziel aus historischen Tests als bestimmtes Vielfaches des Anfangsrisikos, im Beispiel 4 R. Wird es erreicht, wird der Gewinn genommen oder ein viel engerer Stop gesetzt. Alle danach genannten Methoden lassen sich ab dem Ziel verengen.
+- Ein Gewinn-Retracement-Ausstieg gibt nur einen festgelegten Prozentsatz des Gewinns zurück und verengt diesen Prozentsatz nach einem Meilenstein, etwa einem Kundenbericht oder einem Gewinnziel.
 
 ## Funktionsweise
 
@@ -290,6 +302,9 @@ aktualisiert: 2026-12-15
 - Ausstiegsstrategie 1 verlangt klimaktische Volumenaktion, die eine Preisbewegung anhält. Ausstiegsstrategie 2 überwacht Preis- und Volumenhinweise auf Trenderschöpfung. Ihr diskretionärer Charakter kann die Fähigkeit belasten, überhaupt zu handeln.
 - Bärenmarktbewegungen sind oft klimaktisch, und der klimaktische Teil kann über das Ziel hinauslaufen. Wartet man sein Ende ab, droht sofort danach ein Whipsaw in die Gegenrichtung. Dann werden die Gewinne sofort genommen.
 - Steigt die Volatilität nach dem Einstieg dramatisch, ist das ein Grund, Gewinne mitzunehmen, weil das Risiko dann viel größer sein kann als der mögliche Gewinn.
+- Nach einem 4-R-Gewinn kann der Volatilitäts-Trailing-Stop vom Dreifachen auf das 1,6-Fache der Average True Range verengt werden, damit wenig Gewinn zurückgegeben wird.
+- Trader 1 hat ein anfängliches Gewinnziel von mindestens 10 R. Entweder wird er mit Verlust ausgestoppt oder er erreicht 10 R. Danach gilt ein Retracement-Stop von 30 Prozent: 30 Prozent des Gewinns werden zurückgegeben, bevor ausgestiegen wird. Die Gewinne sind gewöhnlich 20 R oder größer.
+- Trader 3 ist mit dem 0,6-Fachen der Average True Range der letzten 5 Tage als Gewinnziel zufrieden, weil dieses Ziel in mindestens 60 Prozent der Fälle erreicht wird. Entweder greift der Stop mit Verlust oder das Gewinnziel wird genommen.
 
 ## Risiken und Grenzen
 
@@ -300,6 +315,8 @@ aktualisiert: 2026-12-15
 - Wer mit steigenden Buchgewinnen zuversichtlicher, selbstzufriedener oder übermütig wird, hebt die Gewinnziele auf unrealistische Niveaus. Das Beharren auf dem letzten Achtel ist oft unabsichtlich und unbewusst.
 - Je weiter man sich von der ursprünglichen Unterstützungszone entfernt und dem Widerstand nähert, an dem logisch eine Reaktion zu erwarten ist, desto kühner statt zaghafter wird man und erwartet die Fortsetzung.
 - In der Guyon-Studie wurde, was als vernünftiger Gewinn galt, im Lauf des Bullenmarkts angehoben, und größere prozentuale Gewinne wurden die Regel.
+- Langfristige Preisprognosen in Märkten, die nur wegen Angebotsknappheit steigen, werden im Allgemeinen überschätzt.
+- Gewinne in Panik zu früh mitzunehmen, kann den aus echten Trades gerechneten Erwartungswert auf 15 Cent je riskiertem Dollar oder weniger drücken.
 
 ## Beispiele
 
@@ -355,6 +372,10 @@ aktualisiert: 2026-12-15
 - Am Punkt 4 steigt das Volumen relativ, während der Kurs die Zone um 20 Dollar testet und am Tageshoch bei 22 Dollar schließt. Das ist die Gewinnmitnahme, nahe dem Schluss des Selling-Climax-Tages selbst oder früh am nächsten Tag.
 - Ausstiegsstrategie 1 zeigt sich, wenn das Volumen extrem groß wird, während die Aktie die Zielzone um 49 Dollar erreicht. Der Lauf von 43 auf 49 Dollar auf dem Balkenchart macht auf die näherrückende Gewinnmitnahme aufmerksam, bei beschleunigender Preisvolatilität.
 - Der Ausstieg um 49 Dollar wird in der täglichen Nachbesprechung und in der mentalen Probe geprobt, einschließlich des Streichens der Trailing-Stop-Orders und der Aufzeichnung im Journal.
+- O’Neils Grundregel nimmt 20 Prozent Gewinn mit. Bei etwa 8 Prozent Stop ist das ein 2,5-R-Ziel.
+- Ein Stop von nur 1 Dollar auf einer teuren Aktie verliert auf 100 Aktien 100 Dollar. Fünf solche Verluste kosten 500 Dollar. Eine Bewegung von 20 Dollar im Basiswert bringt 2.000 Dollar, netto 1.500 Dollar. Richtig ist man einmal von sechs Mal. Dafür dürfen nur der anfängliche 1-R-Stop und das Gewinnziel gelten.
+- Goldkauf bei 400 Dollar, Stop bei 390, Anfangsrisiko 10 Punkte oder 1.000 Dollar. Bei 420 Dollar, 2 R, wird nur noch ein Retracement von 30 Prozent des Gewinns erlaubt, 600 Dollar, Ausstieg bei 414. Bei 440 Dollar, 4 R und 4.000 Dollar Gewinn, wird nur noch 10 Prozent riskiert, der Stop geht auf 436 und erlaubt einen Rückgang von etwas über 400 Dollar. Die Prozentsätze sind eine Methode, keine Vorgabe.
+- Kaufman nimmt Gewinn mit, sobald die Effizienz ein vorgegebenes hohes Niveau erreicht, zum Beispiel 0,8.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Trendwende
@@ -342,6 +342,20 @@ aktualisiert: 2026-12-15
 - Eine Wende vom Bullen- zum Bärenmove ist diagnostiziert, wenn der Aufwärtstrend überrollt, Momentum in der Nähe des zuvor projizierten Preisziels verliert und die Form den letzten Schritt der Stufe III zeigt; dann ist ein wichtiger Abwärtsmove wahrscheinlich.
 - Eine Rally in einem langen Rückgang, die aus fünf Subwellen besteht, lässt weitere Rally-Versuche erwarten.
 - Kurze Gleichgewichte zwischen Angebot und Nachfrage markieren häufig den Wendepunkt zwischen Bullen- und Bärenwellen.
+- Tom Basso will einsteigen, wenn der Trend wechselt. Genau dann ist das Chance-Risiko-Verhältnis für den Rest des Trades am besten. Der Einstieg ist für ihn der unwichtigste Teil.
+- Menschen wollen Tops und Bottoms greifen, weil sie annehmen, der Markt drehe jederzeit. Das gelingt selten und führt zu vielen Misserfolgen.
+- Top- und Bottom-Fishing ist die schwierigste Art zu handeln.
+- Der Redner stellte sechs bis acht Signale vor, die Trendwechsel anzeigen sollten, und handelte sie nicht. Er handelte ein Trendfolgesignal.
+- Der Gambler's Fallacy erwartet nach vier steigenden Tagen einen fallenden Tag, also eine baldige Wende.
+- Larry Williams wird von Tharp so gelesen, dass nach drei oder vier Verlusttrades der nächste mit hoher Wahrscheinlichkeit ein erheblicher Gewinner sei. Tharp hält das für denselben Fehlschluss.
+- Trendfolger warten, bis der Trend zuerst dreht, und folgen dann. Ein Abwärtsmarkt, der die Drehung nach oben anzeigt, wird sofort gekauft.
+- Die Indikatoren sagen, wann die Richtung von aufwärts nach abwärts oder von abwärts nach aufwärts gewechselt hat.
+- Der Trend endet gewöhnlich irgendwann. Dreht die Richtung gegen die Position, wird sofort glattgestellt.
+- Der Indikator erkennt nicht, ob die Drehung einen großen profitablen Move oder einen kurzen unprofitablen einleitet. Signale, die sich sofort umkehren, erzeugen Sägezähne.
+- Ein Volatility Breakout kann das Ende eines Trends und den Beginn eines neuen anzeigen. Mindestens ein Teil der Bewegung korreliert dann wenig mit einem Channel-Breakout. Ist der Ausstieg schnell genug, können die Gewinne der beiden Einstiege unkorreliert sein.
+- Ein solider Volatility Breakout nach unten in einem starken Aufwärtstrend ist ein gutes Zeichen, dass der Trend vorbei ist. Man soll mit der neuen Richtung gehen und zumindest nicht gegen einen starken Volatility Breakout handeln.
+- Eine schnelle Bewegung ändert die Richtung viel wahrscheinlicher erst nach einer Verlangsamung.
+- Eine prognostizierte Ober- oder Unterseite wird nicht gehandelt, bevor der Markt die Wendung bestätigt. Ein Volatility Breakout ist ein Beispiel für diese Bestätigung.
 
 ## Funktionsweise
 
@@ -407,6 +421,9 @@ aktualisiert: 2026-12-15
 - Die großen Preisumkehrungen erscheinen im Convolution-Indikator als Fahnen, die zeitlich zurück auf den Zeitpunkt der Umkehr zeigen.
 - Hochs und Tiefs lassen sich farblich unterscheiden, indem die Farbwerte über die Preissteigung vergeben werden.
 - Beim Hilbert-Transformer-Indikator ist der prognostizierte Wendepunkt nach oben das Kreuzen der imaginären über die reelle Komponente, nach unten das Kreuzen darunter.
+- Der saisonale Ansatz steigt aus, wenn der wiederkehrende Trend realisiert ist. Preise laufen in der Antizipation und passen sich an, wenn die Änderung eintritt.
+- Wird die bullische Nachricht schließlich gemeldet, kann der Markt in die Gegenrichtung laufen. Die erste Reaktion auf einen Fundamentalbericht ist oft übertrieben oder falsch.
+- Künstlicher Verkaufsdruck am First Notice Day unterbricht Aufwärtstrends regelmäßig.
 
 ## Regeln und Kriterien
 
@@ -511,6 +528,9 @@ aktualisiert: 2026-12-15
 - Im linearen Aufwärtstrend versagen Momentum-Indikatoren normalerweise. Oszillatoren brauchen einen normalen zyklischen Rhythmus und arbeiten in linearen Trends schlecht.
 - Der Special K verfehlt den Gleichlauf mit den Wendepunkten der Preisreihe, wenn der Primärzyklus deutlich länger oder kürzer als normal ist, und in einem ausgedehnten linearen Aufwärts- oder Abwärtstrend.
 - Ein ADX, der von über 40 aus gipfelt, zeigt das Ende der zunehmenden direktionalen Bewegung. Einen bedeutsamen Trendwechsel begründet die Marke 40 allein nicht, solange die bisherige Historie des Titels fehlt.
+- Bei einem plötzlichen Spike kann der längerfristige ADX einen trendfreien Markt anzeigen und einen substanziellen Abwärtstrend vollständig übergehen.
+- Ken Roberts nimmt an, dass der Markt nach einem langfristigen Trend und einem 1-2-3-4-Muster dreht, wobei 4 ein neues Extrem in der Gegenrichtung ist. Oft dreht er nicht und geht stattdessen in eine lange Konsolidierung mit vielen Sägezähnen.
+- Top- und Bodenmuster wie Doppeltops und -böden, Kopf-Schulter, runde Formationen, Dreiecke, Keile und Island Reversals sind Signale für Top- und Bodenpicker. Tests zeigen nach dem Text keine höhere Zuverlässigkeit als 50 Prozent.
 
 ## Beispiele
 
@@ -564,6 +584,7 @@ aktualisiert: 2026-12-15
 
 - Davon verschieden ist der neue Trend. Der kurze Durchschnitt dreht positiv, während der lange noch negativ ist. Das kann ein neuer Trend oder ein False Breakout sein, und Long in Richtung des kurzen Durchschnitts verlangt Vorsicht.
 - Frühe Chartisten schrieben, Aktientops seien scharf und schnell und Böden bräuchten lange. Das galt in ihrer deflationären Zeit. Seit den 1950er-Jahren bilden sich Böden eher schnell, während Tops länger brauchen.
+- Prognosetechniken wie Elliott Wave, Gann und verschiedene Gegentrendansätze, die Tops und Böden vorhersagen, haben nach der Überzeugung des Autors nichts mit gutem Handel zu tun.
 
 ## Eigene Erkenntnisse
 

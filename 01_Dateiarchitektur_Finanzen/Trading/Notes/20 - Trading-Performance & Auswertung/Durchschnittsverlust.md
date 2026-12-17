@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Durchschnittsverlust
@@ -34,6 +34,13 @@ aktualisiert: 2026-12-13
 - David Adler setzt die durchschnittliche Verlustgröße neben die durchschnittliche Gewinngröße, einmal für die Gruppe aller Verlierer und einmal je gehandeltem Markt.
 - Die Stundenanalyse schlüsselt die Größe der Verlierer nach der Tageszeit des Trades auf.
 - Je Markt erfasst er außerdem den größten Verlusttrade.
+- Trendfolger werden oft gesägt, weil das Signal sich sofort gegen sie dreht, und es entstehen kleine Verluste. Viele Sägezähne summieren sich.
+- Dreht die Richtung gegen die Position, wird sofort glattgestellt. Liegt die Position dann hinten, ist der Trade abgebrochen und ein ausufernder Verlust verhindert.
+- Kurzfristige Modelle haben es schwer, die Kosten der vielen Trades zu überwinden. Zu den Kosten gehören Kommissionen und Slippage. Je weniger Trades, vorausgesetzt die Geduld reicht, desto weniger Transaktionskosten und desto leichter ein Gewinn.
+- Je langfristiger die Trendfolge-Indikatoren, desto niedriger die gesamten Transaktionskosten.
+- In Formel 6-1 ist AL der durchschnittliche Verlust.
+- Im Beispielsystem über zwei Jahre beträgt der durchschnittliche Verlust 721,73 Dollar. Der ausgewiesene Gesamtverlust ist 43.304 Dollar bei 43 Verlusttrades.
+- Der typische kleinste Verlust, nicht die Scratch-Trades, ist das, was man als Mindestrisiko eines Trades sucht. Scratch-Trades sind schnelle Ausstiege oder Ausstiege, nachdem der Stop auf Breakeven gezogen wurde.
 
 ## Funktionsweise
 
@@ -58,6 +65,11 @@ aktualisiert: 2026-12-13
 ## Beispiele
 
 - Im Rechenbeispiel beträgt die Verlustauszahlung minus 0,01 bei 260 Wetten pro Jahr.
+- Ray Kelly hatte von dem Zeitpunkt, als die Arbeit mit ihm 1987 endete, bis Anfang 1994 nur einen Verlustmonat, und der betrug lediglich 2 Prozent.
+- Der Floortrader im Butterfly kann oft einen Spread glatt kratzen und am anderen einen Tick verdienen. Im schlechtesten Fall kratzt er den ganzen Butterfly glatt.
+- In Freds Tabelle liegt der Durchschnitt der elf Verluste bei 746,96 Dollar. Der Mindestverlust scheint etwa 150 Dollar zu betragen; Scratch-Trades unter 75 Dollar wurden gestrichen, sodass 18 Trades in der Matrix bleiben.
+- In Ethels Tabelle liegt der Durchschnitt der acht Verluste bei 1.527,63 Dollar, die Verluste summieren sich auf 12.221 Dollar. Drei Mindestverluste lagen bei 477, 501 und 589 Dollar, das angenommene Mindestrisiko ist etwa 500 Dollar.
+- Im Beispielsystem wurden Gewinne und Verluste in Spannen von 500 Dollar gruppiert, weil 500 Dollar den Mindestverlust am besten beschrieb. Ein einzelner Verlust von 3.221 Dollar fällt in die Gruppe um 3.000 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Erwartungswert pro Trade
@@ -19,6 +19,15 @@ aktualisiert: 2026-12-14
 ## Kurzdefinition
 
 - Bei einer symmetrischen Auszahlung von plus a oder minus a ist der erwartete Gewinn einer Wette a mal (2p minus 1).
+- Der Erwartungswert ist, wie viel man mit dem Handelssystem je riskiertem Dollar verdient.
+- Der Erwartungswert ist der durchschnittliche Geldbetrag, den das System über sehr viele Trades je riskiertem Dollar verdient. Die genaue Formel steht in Kapitel 6.
+- Der Erwartungswert ist eine zweidimensionale Fläche aus der Zuverlässigkeit des Systems, also dem Anteil Gewinntrades, und der relativen Größe von Gewinnen und Verlusten.
+- Die Gelegenheit ist die dritte Dimension und gibt dem Dollarvolumen der Gewinne oder Verluste die Tiefe. Erwartungswert mal Gelegenheitsfaktor ist das mögliche Dollarvolumen je Tag. Ein hoher Erwartungswert wird ohne viele Trades nicht zu einem hohen Tagesvolumen.
+- Der Erwartungswert ist, was man im Durchschnitt über viele Trades erwarten kann. Am besten steht er als Betrag, den man je riskiertem Dollar verdient. Zwei Formeln stehen in Kapitel 6.
+- Positive Erwartung bezeichnet ein System oder Spiel, das langfristig Geld verdient, wenn es mit niedrig genugem Risiko gespielt wird.
+- Ein System mit negativer Erwartung verdient langfristig nie Geld. Alle Kasinospiele sind so gebaut.
+- Zur negativen Erwartung gehören auch manche sehr zuverlässigen Systeme mit hoher Trefferquote, die gelegentlich große Verluste haben.
+- Eine Low-Risk-Idee hat eine positive Erwartung und wird auf einem Risikoniveau gehandelt, das die schlimmste kurzfristige Lage aushält, damit die langfristige Erwartung realisiert werden kann.
 
 ## Kernaussagen
 
@@ -89,6 +98,32 @@ aktualisiert: 2026-12-14
 - Shapiro: Wahl zwischen 75 Prozent Chance auf 1000 Dollar und 25 Prozent auf null, oder sicheren 700 Dollar. Die erste Wahl bringt über die Zeit 750 Dollar. Vier von fünf Personen nehmen trotzdem die sicheren 700 Dollar.
 - Zweite Wahl: sicherer Verlust von 700 Dollar, oder 75 Prozent Chance, 1000 Dollar zu verlieren, und 25 Prozent, nichts zu verlieren. Drei von vier nehmen die zweite Wahl und verlieren damit über die Zeit 50 Dollar mehr, als sie müssten.
 - Weil der nächste Trade nahezu ein Münzwurf ist, begrenzen Stops den Schaden eines negativen Trades am Konto. Profitabilität wird am Ende der Abrechnungsperiode beurteilt, nicht am einzelnen Trade.
+- Wenige Trader oder Investoren verstehen den Erwartungswert wirklich, und doch ist er eines der wichtigsten Themen des ganzen Buches.
+- Kapitel 6 behandelt ihn. Kapitel 4 davor stellt die Aufgaben für ein passendes System vor, Kapitel 5 die Konzepte, aus denen man eines oder mehrere übernehmen kann.
+- An diesem Schritt des Modells ist das Ziel, den Erwartungswert so hoch wie möglich zu machen und innerhalb eines begrenzten Zeitrahmens so viel Gelegenheit wie möglich zu haben, ihn zu realisieren.
+- Nach Tharps später im Buch ausgeführter Meinung steuern die Ausstiege den Erwartungswert. Die besten Systeme haben drei oder vier verschiedene Ausstiege.
+- Der Erwartungswert ist eine grobe Schätzung des wahren Potenzials des Systems. Erst mit einem ausreichenden Erwartungswert wird der Algorithmus für die Positionsgröße bestimmt.
+- Bei einem guten System mit positivem Erwartungswert kommt der größte Teil von Gewinn oder Verlust aus der Positionsgröße.
+- Ein System mit gutem positivem Erwartungswert verbessert seine Leistung in der Regel, wenn in einem Zeitraum mehr Trades genommen werden.
+- Der Erwartungswert nennt den Nettogewinn oder Nettoverlust, den man über eine große Zahl von Trades in der Größe einer Einheit erwarten kann.
+- Bei einer Stichprobe lässt sich der Erwartungswert als Nettogewinn geteilt durch die Zahl der Trades bestimmen. Das ist noch nicht der Wert je riskiertem Dollar.
+- Liegen die ersten drei Variablen zusammen bei 20 Cent je riskiertem Dollar, ist der erwartete Erlös von 100 Trades zu je 100 Dollar Risiko 2.000 Dollar, sofern die 100 Trades diesen Satz netto tatsächlich erreichen.
+- Ein Engpass-Setup kann in einem langfristigen Trendfolgesystem leicht 10 bis 15 Cent je riskiertem Dollar zum Erwartungswert beitragen.
+- Eine hohe Trefferquote kann einen negativen Erwartungswert lassen, wenn einige sehr große Verlierer dabei sind. Der Schlüssel zum Geldverdienen ist ein hoher positiver Erwartungswert zusammen mit einer Positionsgröße, die ihn ausnutzt und einen im Spiel hält.
+- Der Einstieg ist nur ein kleiner Teil. 95 Prozent oder mehr der Leute, die Systeme entwerfen, suchen vor allem ein großartiges Einstiegssignal. Kurzfristige Systeme mit 60 Prozent Zuverlässigkeit oder mehr verdienen oft trotzdem kein Geld.
+- Das primäre Ziel ist ein Plan, dessen Gewinne große Vielfache des anfänglichen Risikos R sind. Wenige 10-R- oder 20-R-Gewinne reichen für ein starkes System.
+- Die Zuverlässigkeit eines Zufallseinstiegs mit Stop lag bei etwa 38 statt 50 Prozent. Zwölf Prozentpunkte der zusätzlichen Verluste kamen von Transaktionskosten und von dem Stop.
+- Der Autor sieht selten ein System, das über Jahre Gewinne erzeugt, die viel größer sind als die Transaktionskosten, die es verursacht. Macht ein System eine Million Dollar netto, erzeugt es wahrscheinlich mehr als eine Million Dollar Transaktionskosten.
+- Enge Stops erhöhen die Transaktionskosten stark. Wer ständig im Markt ein- und aussteigt, kann sich die Gewinne auf null herunterhandeln lassen, besonders bei kleiner Größe, weil die Kosten je Trade dann viel höher sind, als sie sein sollten.
+- Der Stoff der ersten zehn Kapitel handelt davon, den bestmöglichen Erwartungswert zu erzeugen, also so viel Geld wie möglich je Trade und je riskiertem Dollar.
+- Die Kosten des Handels werden gewöhnlich in den Erwartungswert eingerechnet und vom täglichen Dollarvolumen abgezogen. Jede einzelne gesenkte Kostenart kann die Bottom Line stark verändern.
+- Der Trader mit dem größten Erwartungswert wirkt zuerst als der erfolgreichste. Sein Erwartungswert ist weit besser als der der meisten langfristigen Trendfolger. Der Gelegenheitsfaktor verändert das Bild.
+- Erwartungswert und Gelegenheit bilden zusammen das Gewinnvolumen. Die Positionsgröße bestimmt, wie viele solche Einheiten gleichzeitig zum Gewinn beitragen.
+- Ausstiege sind ein wesentlicher Teil eines Systems mit hoher positiver Erwartung, weil sie Verluste kurz schneiden und Gewinne laufen lassen.
+- Die sechs Schlüsselelemente sind Systemzuverlässigkeit, Chance-Risiko-Verhältnis, Handelskosten, Gelegenheitsniveau, Eigenkapitalgröße und der Positionsgrößenalgorithmus.
+- Erfolgreiches Trading heißt nicht, recht zu haben oder den Markt zu kontrollieren.
+- Hohe positive Erwartung, viel Gelegenheit und das Umsetzen über die Positionsgröße verlangen viel Disziplin.
+- Die Trefferquote, auch Hit Rate oder Zuverlässigkeit des Systems, ist der Anteil der Gewinner. Eine Zuverlässigkeit von 60 Prozent heißt, dass in 60 Prozent der Fälle gewonnen wird.
 
 ## Funktionsweise
 
@@ -113,9 +148,14 @@ aktualisiert: 2026-12-14
 ## Regeln und Kriterien
 
 - Thorp (1969): Günstige Spiele sind solche mit einer Strategie, für die die Wahrscheinlichkeit eins beträgt, dass das Kapital nach N Versuchen für N gegen unendlich positiv bleibt. Liegt ein Edge mit positivem Erwartungswert vor, skizziert er die Theorie des optimalen Einsatzes, auch für fehlbewertete Warrants und deren Absicherung.
+- Langfristig ist ein Erwartungswert von deutlich über einem Dollar je riskiertem Dollar möglich.
+- Eine kurzfristige Methode mit 50 Cent oder mehr Erwartungswert je riskiertem Dollar kann ohne Verlustmonat und sogar ohne Verlustwoche auskommen.
+- Die Ausstiege werden logisch aus dem Handelskonzept gewählt und einzeln getestet, mit allem, was bis dahin steht, um ihre Wirkung auf den Erwartungswert zu sehen.
+- Trade für Trade ist zu prüfen, ob der Erwartungswert vor allem aus vielen 1:1- oder 2:1-Trades besteht oder ob ein oder zwei sehr große Trades ihn tragen. Fehlen beim langfristigen Handel die großen Trades, sind die Ausstiege anzupassen.
 
 ## Risiken und Grenzen
 
+- Bei den meisten kurzfristigen Systemen sind die Gewinne kleiner als die Verluste, manchmal entsteht ein negativer Erwartungswert, und ein einzelner großer Verlust kann das ganze System ruinieren.
 
 ## Beispiele
 
@@ -137,6 +177,28 @@ aktualisiert: 2026-12-14
 - Im Sporttest über 101 Tage war der erwartete Gewinn etwa 62.000 Dollar bei Typ 1 und etwa 27.000 Dollar bei Typ 2; erzielt wurden etwa 68.000 und 55.000 Dollar, zusammen 123.000 Dollar auf 50.000 Dollar Startkapital.
 - Die Erwartungsschätzungen wurden bewusst vorsichtig gewählt, weil ein zu großes f* härter bestraft wird als ein zu kleines.
 - Bei etwa 6 Prozent typischer Erwartung betrug das gesamte Einsatzvolumen etwa 2.000.000 Dollar, rund 20.000 Dollar je Tag, bei fünf bis fünfzehn Wetten am Tag.
+- Drei Verluste von je etwa 0,75 Dollar und ein Gewinn von 10 Dollar, ein 12,5-R-Multiple, lassen 7,75 Dollar netto. Ein 10-R-Trade bleibt auch neben bis zu sieben 1-R-Verlusten profitabel, Transaktionskosten eingeschlossen.
+- Im 60-Prozent-Murmelspiel mit Auszahlung gleich dem Risiko beträgt der erwartete Erlös 20 Cent je riskiertem Dollar und Zug. Bei 2 Dollar Einsatz je Zug sind über 1.000 Züge wahrscheinlich 400 Dollar zu erwarten.
+- Im zweiten Murmelspiel sind je riskiertem Dollar im Schnitt 78 Cent zu erwarten, bei nur 36 Prozent Gewinnzügen.
+- Die Rechnung (0,9 mal 275) minus (0,1 mal 2.700) ergibt minus 22,5 je Trade für ein System, das in 90 Prozent der Fälle recht hat.
+- Im Beispiel über 103 Trades setzt der Text (0,417 mal 1.353,68) minus (0,583 mal 721,73) gleich 143,71 Dollar an. Je riskiertem Dollar, mit etwa 500 Dollar als Einheit, bleiben 21,7 Cent.
+- Freds 21 Optionstrades in vier Monaten brachten 1.890,43 Dollar, im Schnitt 90,02 Dollar je Trade, und etwa 78 Cent je riskiertem Dollar. Ethels 18 Aktientrades in einem Jahr brachten 7.175 Dollar, im Schnitt 398,61 Dollar je Trade, und 84 Cent je riskiertem Dollar.
+- Mal Gelegenheiten über ein Jahr liegen Fred bei 78 Cent mal 54 gleich 42,12 Dollar und Ethel bei 84 Cent mal 18 gleich 15,12 Dollar, wenn beide ihre Gelegenheiten maximal nutzen.
+- Tom Bassos Ausstiege und Positionsgröße, ergänzt um einen Münzwurf-Einstieg, verdienten konsistent Geld, auch mit 100 Dollar je Kontrakt für Slippage und Kommissionen. Das nachgebaute System auf 10 Märkten verdiente in 80 Prozent der Läufe mit einem Kontrakt und in 100 Prozent der Läufe, sobald ein 1-Prozent-Risikomodell dazukam, bei 38 Prozent Trefferquote.
+- In einem Seminar sollte ohne Optimierung eine Rendite von 100 Prozent je Jahr oder mehr entstehen. Die angenommene Route war ein System mit hohem Erwartungswert durch starke Ausstiege, gestreckt durch Money Management bis an seine Grenze. Die meisten Teilnehmer gingen so vor; eine Ausnahme nutzte einen sehr engen Marktbereich als Vorboten einer kraftvollen Bewegung.
+- Sind Slippage und Kommissionen 100 Dollar je Trade, werden von 1.500 Dollar Bruttogewinn aus fünf Verlusten und einem 20-R-Gewinn 600 Dollar abgezogen. Der 20-R-Gewinn wirkt danach wie ein 9-R-Gewinn. Bei kurzfristigem Handel ist der Kostenfaktor wahrscheinlich der wichtigste Einfluss auf den Erfolg.
+- Trader 1: 3,32 Dollar je riskiertem Dollar, nach Kosten 2,90 Dollar, im Schnitt ein Trade alle 20 Tage. Die offene Frage ist, ob ein 23-R-Gewinn einmal im Jahr oder einmal die Woche kommt.
+- Trader 2: 77,6 Cent, nach Kosten 63 Cent, eine Gelegenheit jeden zweiten Tag.
+- Trader 3: 50 Cent, nach Kosten 30 Cent, fünf Trades am Tag. Die Frage ist, ob man mit 30 Cent Erwartungswert überlebt und ob genug Trades entstehen, um mit den langfristigen Trendfolgern zu konkurrieren.
+- Trader 4, der Market Maker: etwa 1,8 Cent, nach Kosten etwa 1,2 Cent, 500 Trades am Tag. Der Gesamtvorteil beim Dollarvolumen gehört ihm. Ist er klug, sollte er selten einen Verlusttag haben.
+- Die Tabelle zeigt für Trader 1 ein Tagesvolumen von 0,145 Dollar und für Trader 2 von 0,315 Dollar. Der Text sagt, Trader 1 und Trader 3 erzeugten etwa dasselbe Volumen an potenziellem Tagesgewinn, Trader 3 mit weniger ausgedehnten Drawdowns.
+- Ein Floor Trader im Supertrader-Programm startet jedes Jahr mit 100.000 Dollar und machte 1997 in etwas über drei Monaten 1,7 Millionen Dollar Handelskapital. Die meisten Floor Trader schaffen das nicht und gehen innerhalb eines oder zweier Jahre bankrott oder verlieren zumindest ihr Kapital, weil sie ihren Vorteil nicht verstehen oder nicht wissen, wie sie ihn kapitalisieren.
+- Das Dow-30-System von Januar 1992 bis Juni 1997 hatte 595 Trades, 273 Gewinner und 322 Verlierer, also eine Trefferquote von 45,9 Prozent.
+- Dieselben Signale dieses Systems ergaben je nach Positionsgröße 0,58 Prozent oder 22,93 Prozent jährliche zusammengesetzte Rendite.
+- Im Murmelspiel mit 10.000 Dollar Spielkapital, Zurücklegen der Murmel und 100 Zügen sind 40 Prozent der Murmeln Verlierer, eine davon verliert 5 zu 1.
+- In 100 Zügen dieses Spiels treten wahrscheinlich sechs oder sieben Verluste in Folge auf, und diese Serie kann den 5-zu-1-Verlust enthalten.
+- Am Ende verliert gewöhnlich die Hälfte Geld, und viele gehen wegen schlechten Money Managements pleite.
+- Das Spiel auf der Website gibt eine positive Erwartung vor und betont nur Positionsgröße und das Laufenlassen der Gewinne. Wer dort nicht gewinnt, hat nach Tharp im Markt keine Chance.
 
 ## Unterschiedliche Quellenpositionen
 

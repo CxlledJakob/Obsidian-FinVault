@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-17
 ---
 
 # Welle 3
@@ -72,6 +72,9 @@ aktualisiert: 2026-11-29
 - Welle V kann eine klar definierte Extension innerhalb von Welle [3] enthalten, unterteilt in (1), (2), (3), (4) und (5).
 - Welle III ist die extendierte Welle, wie es am häufigsten der Fall ist.
 - Innerhalb der Subwelle III ist die Primary-Welle [2] ein Zigzag und die Primary-Welle [4] ein Expanded Flat.
+- Jede Elliott-Welle hat einen eigenen Charakter. Die dritte große Welle in der Folge von fünf ist die am besten handelbare.
+- Der große Aufwärtsstoß besteht aus fünf Wellen nach oben, wobei Welle 2 und Welle 4 gegen die Hauptrichtung laufen.
+- Wellen können gestreckt oder gestaucht sein. Es gibt Wellen innerhalb von Wellen und neun Größenordnungen vom Grand Supercycle bis zur Subminuette.
 
 ## Funktionsweise
 

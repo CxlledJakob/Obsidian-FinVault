@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Beschleunigung
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-14
 ## Kurzdefinition
 
 - Eine Acceleration Gap entsteht innerhalb eines Trends und bestätigt Überzeugung und Stärke der Trendrichtung.
+- Beschleunigung und Verlangsamung sind Änderungen der Geschwindigkeit. Die angesetzte Formel lautet: Geschwindigkeitsänderung gleich Geschwindigkeit heute minus Geschwindigkeit an Tag X, geteilt durch die Zeit.
 
 ## Kernaussagen
 
@@ -40,6 +41,10 @@ aktualisiert: 2026-12-14
 - Schneller EMA und MACD-Histogramm bleiben oft nur wenige Balken im Gleichklang, und genau dann läuft der Markt schnell: der Impuls ist an.
 - Steigt der letzte Balken des MACD-Histogramms gegenüber dem vorigen, wie die Höhe der Buchstaben m bis M, oder ist er weniger tief, wie y bis v, steigt die Steigung und die Kraft drückt nach oben.
 - Die Trägheit jedes Handelsvehikels misst die Steigung seines schnellen EMA; die Kraft jedes Trends misst die Steigung des MACD-Histogramms.
+- Nimmt ein Markt an Geschwindigkeit zu, ist die Fortsetzung in derselben Richtung wahrscheinlicher als bei einem Markt, der nur schnell läuft. Nimmt die Geschwindigkeit ab, ist ein Richtungswechsel deutlich wahrscheinlicher.
+- Die Änderung der Marktgeschwindigkeit ist für die künftige Bewegung nicht so bedeutsam wie Beschleunigung oder Verlangsamung bei einem Auto, bleibt aber ein wichtiger Faktor. Der Autor hat nichts gesehen, das Beschleunigung oder Verlangsamung im Markt direkt betrachtet.
+- Der Beginn einer Beschleunigung kann ein Punkt mit geringem Risiko für einen sehr engen Stop sein. R ist dann klein, und ein hoher R-Multiple-Gewinn wird möglich. Das verlangt ausgiebige Tests.
+- Eine positive Geschwindigkeit oder ein Zeichen der Beschleunigung wird nicht als Einstiegssystem empfohlen. Gezeigt werden Beziehungen, aus denen sich Handelskonzepte ableiten lassen.
 
 ## Funktionsweise
 
@@ -51,6 +56,8 @@ aktualisiert: 2026-12-14
 
 ## Anwendung im Trading
 
+- Beschleunigung könnte das Werkzeug für ein Retracement-Setup sein: Nach dem Channel-Breakout eine Verlangsamung suchen und einsteigen, sobald die Verlangsamung in Beschleunigung umschlägt. Der Stop kann eng sein, und der mögliche R-Multiple ist sehr hoch.
+- Unter den besten Einstiegsindikatoren nennt der Text einen Indikator, der zeigt, dass die Geschwindigkeit in Trendrichtung zunimmt.
 
 ## Regeln und Kriterien
 
@@ -61,6 +68,9 @@ aktualisiert: 2026-12-14
 
 ## Beispiele
 
+- Im Mais 1995 bis 1996 fielen der 20-Tage- und der 40-Tage-Channel-Breakout auf den 6. März. Eine positive 20-Tage-Geschwindigkeit beginnt am 24. Februar, sieben Handelstage vor dem Breakout.
+- Die längerfristige Zehn-Tage-Beschleunigung wird positiv und nur für einen Tag kurz negativ. Auf der Zeitgrafik beginnt der Channel-Breakout am Tag 46. Geschwindigkeit und Beschleunigung setzen deutlich früher ein.
+- Unmittelbar vor dem Breakout gibt es einen Rückgang von Geschwindigkeit und Beschleunigung. Die Werte bleiben positiv, außer einem leichten Abtauchen der Zehn-Tage-Beschleunigung ins Negative. Die Verlangsamung hatte schon kurz vor dem Channel-Breakout begonnen.
 
 ## Unterschiedliche Quellenpositionen
 

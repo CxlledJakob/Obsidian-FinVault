@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Trend-Following-System
@@ -18,6 +18,7 @@ aktualisiert: 2026-12-14
 
 ## Kurzdefinition
 
+- Trendfolge ist der systematische Prozess, extreme Bewegungen im Markt einzufangen, mit dem Ziel, im Markt zu bleiben, solange der Markt seine Bewegung fortsetzt.
 
 ## Kernaussagen
 
@@ -80,6 +81,10 @@ aktualisiert: 2026-12-14
 - Die Jahr-für-Jahr-Strategie nach Heston und Sadka 2007 ist eine saisonale Trendstrategie: jeden Monat die Titel kaufen, die im selben Monat des Vorjahres am besten waren, und die damals schlechtesten leerverkaufen.
 - Hedger zahlen über lange Zeiträume und im Mittel erwartete Kosten, und die Gegenseite der Spekulanten hat einen positiven Erwartungswert; der Index nimmt deshalb Positionen mit positivem Erwartungswert.
 - Als bekanntes Beispiel einer erfolgreichen Overlay-Strategie auf Trendfolge verweisen die Autoren auf Mulvey, Kaul und Simsek (2004); weitere Belege nennen Bodie und Rosansky (1980), Chan, Jegadeesh und Lakonishok (1996), Erb und Harvey (2006) sowie Rouwenhorst (1998).
+- Der Futuresmarkt wird von professionellen CTAs beherrscht, die meist Trendfolgestrategien mit sehr großen Geldbeträgen einsetzen.
+- Ein großes Trendfolgesystem zusammen mit einem sehr kurzfristigen System für Konsolidierungen soll in trendlosen Phasen Geld verdienen, die Drawdowns des Trendsystems mildern und in die Trends mit höherer Kapitalbasis laufen.
+- Wer einen großen Trend erfassen will, nutzt einen recht weiten Stop, verdient nur an 30 bis 50 Prozent der Positionen und zielt auf Gewinne bis zum 20-Fachen des durchschnittlichen Risikos.
+- Wer einsteigt, weil einfach ein großer Trend beginnen soll, gibt dem Markt viel Raum und einen sehr weiten Stop.
 
 ## Funktionsweise
 
@@ -107,6 +112,8 @@ aktualisiert: 2026-12-14
 - Die fünf getesteten Trendfolge-Systeme waren Channel-Breakout, das Kreuz zweier gleitender Durchschnitte, zwei Fassungen von Momentum und MACD gegen seine Signallinie.
 - Die acht getesteten Marktsektoren waren Devisen, Zinsen, Aktienindex, Metalle, Energie, Getreide, Fleisch und Softs.
 - Als Branchensektoren nennt der Text Energie, Grundstoffe, zyklischen Konsum, Basiskonsum, Gesundheit, Finanzwerte und Informationstechnologie sowie Telekom, und als drei Aktienindizes den S&P 500, den NASDAQ 100 und den Russell 2000.
+- Zur Planung gehört, wie das System in stark trendenden Märkten arbeitet, neben volatilen, konsolidierenden und sehr dünnen Märkten.
+- In 10 bis 20 Jahren können andere Teilnehmer den Märkten einen anderen Charakter geben, auch den trendfolgenden Futuresmärkten.
 
 ## Regeln und Kriterien
 

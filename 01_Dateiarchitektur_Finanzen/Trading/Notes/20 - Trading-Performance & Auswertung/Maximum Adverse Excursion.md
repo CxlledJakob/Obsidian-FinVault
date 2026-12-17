@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Maximum Adverse Excursion
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-14
 ## Kurzdefinition
 
 - Hitze ist das Ausmaß der adversen Preisbewegung, das eintritt, während man im Trade ist.
+- Die Maximum Adverse Excursion ist die schlimmste Intraday-Kursbewegung gegen die Position, die während des gesamten Trades wahrscheinlich vorkommt. Als Worst Case gilt gewöhnlich das Hoch oder Tief dieses Tages, je nachdem ob man short oder long ist.
 
 ## Kernaussagen
 
@@ -37,6 +38,11 @@ aktualisiert: 2026-12-14
 - Dieselbe Hitze-Kennzahl wird neben Zahl, durchschnittlicher Größe und der Häufigkeit angewendet, mit der zu Gewinn- und zu Verlustpositionen aufgestockt wurde.
 - Die Handelsaufzeichnungen müssen den maximalen Buchverlust nach einem getroffenen Stop ausweisen, damit der Trade später vollständig nachvollzogen werden kann.
 - Schon ein Dollar Verlust mehr als das festgelegte Geschäftsrisiko, Kommissionen und Slippage eingeschlossen, gilt als Bruch dieser Grenze und nicht mehr als normales Geschäft.
+- John Sweeney, früherer Herausgeber des Technical Analysis of Stocks and Commodities, hat Campaign Trading eingeführt. Der Autor versteht darunter, dass der Handelserfolg stärker von der Kursbewegung nach dem Einstieg abhängt als vom Einstieg.
+- Werden solche Daten gesammelt und ist der Stop groß genug, geht die Maximum Adverse Excursion der Gewinntrades selten unter einen bestimmten Wert. Gute Trades laufen selten zu weit gegen einen.
+- Wird dieser Wert laufend geprüft, falls sich die Märkte ändern, können viel engere Stops möglich sein als ursprünglich erwartet. Die Vorteile sind kleinere Verluste, auch wenn es ein paar mehr werden, und größere R-Multiples auf den Gewinntrades.
+- Dollarstops, die jenseits der Maximum Adverse Excursion liegen, werden sehr gute Stops. Man bestimmt in Dollar, wie groß die Excursion in einem Kontrakt wahrscheinlich ist, und setzt den Stop ein Stück dahinter.
+- Channel-Breakout- und Durchschnittsstops sind nach der persönlichen Neigung des Autors längst nicht so gut wie Stops auf Basis der Average True Range oder der Maximum Adverse Excursion.
 
 ## Funktionsweise
 
@@ -56,6 +62,11 @@ aktualisiert: 2026-12-14
 
 ## Beispiele
 
+- Im Long-Gewinntrade der Abbildung 9-1 ist die Maximum Adverse Excursion 812 Dollar, der Drei-ATR-Stop liegt 3.582 Dollar entfernt, die Excursion ist weniger als 25 Prozent des Stopwerts.
+- Im verlierenden Long wird am 23. September bei 85,35 eingestiegen, der Stop liegt 5.343 Dollar entfernt. Die Maximum Adverse Excursion liegt bei 80,9, ein möglicher Verlust von 2.781,25 Dollar. Geschlossen wird mit 1.168,75 Dollar Verlust, weit weg vom Stop und von der Excursion. Die Excursion war doppelt so groß wie der schließliche Verlust und nur halb so groß wie der Stop.
+- Britische Pfund 1985 bis 1992 mit Channel-Breakout und Drei-ATR-Stop, eine kleine Illustration: Kein Gewinntrade über 1,5 Average True Ranges Excursion, nur 3 von 24 Gewinntrades, 12,5 Prozent, über einer Average True Range. Bei den Verlusttrades lagen 66,7 Prozent über einer Average True Range, fast die Hälfte über 1,5, der Mittelwert aller Verlusttrades bei 1,44.
+- Für O’Neil soll die Maximum Adverse Excursion am besten nach Preisbereichen bestimmt werden. Bewegen sich gute Käufe unter 25 Dollar selten um mehr als 1 Dollar gegen einen und selbst 100-Dollar-Aktien selten um mehr als 2 Dollar, wäre das Potenzial für große R-Gewinne bei teuren Aktien gewaltig.
+- Beim Foolish Four soll der größte Verlust in Gewinnjahren mit dem in Verlustjahren verglichen werden, also die Maximum Adverse Excursion der Methode. Sie kann das Abwärtsrisiko in Gewinnjahren kaum ändern und in Verlustjahren begrenzen.
 
 ## Unterschiedliche Quellenpositionen
 

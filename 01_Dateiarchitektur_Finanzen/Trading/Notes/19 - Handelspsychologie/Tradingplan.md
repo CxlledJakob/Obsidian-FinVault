@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Tradingplan
@@ -215,6 +215,31 @@ aktualisiert: 2026-12-15
 - Analyse sucht Gelegenheiten mit niedrigem Risiko an einer konkreten Marktlage und scannt den längeren Zeithorizont auf Chancen und Bedrohungen, die in den Plan eingehen.
 - Der Plan ist häufig eine Wyckoff-Kampagne für eine bevorstehende Bewegung, mit Ersteinstieg, Aufstocken und Ausstieg.
 - Kontrolle hält den Trader im Einklang mit dem Plan, damit die Chancen maximal und die Verluste minimal werden, weil der Markt nie vollkommen vorhersehbar ist und Störungen von innen oder außen kommen.
+- Ein Mann, der angehenden CTAs Geld gibt und als Experte für Systementwicklung gilt, rät, mindestens 50 Prozent der Entwicklungszeit auf Ziele zu verwenden. Wenige tun das.
+- Solange man nicht weiß, wohin man will, kommt man nie an. Zuerst wird festgelegt, was erreicht werden soll, dann ob das realistisch ist, dann wird das System dafür gebaut.
+- Ohne Zeit für Ziele entsteht kein System, das zur Person passt. Die Bestandsaufnahme gilt Stärken und Schwächen, Zeit, Ressourcen, Kapital, Fähigkeiten, gewünschte Rendite und erträglichen Drawdown.
+- Die verfügbare Zeit diktiert fast die Art des Systems. Wer einen Vollzeitjob hat und die Märkte nur abends sieht, braucht ein ziemlich langfristiges System.
+- Wer 30 Prozent oder mehr nur zum Überleben braucht, ist kaum haltbar und lässt dem Kapital wenig Wachstum. Bei etwa 100.000 Dollar Kapital und etwa 50.000 Dollar Lebensbedarf macht ein möglicher Drawdown von 30 Prozent die Lage sehr dünn.
+- Ziele sind das Fundament allen erfolgreichen Tradings, das Tharp kennt, und zugleich der am leichtesten vernachlässigte Bereich. Wer sie nicht ernst durchdenkt, soll nicht an der Systementwicklung arbeiten.
+- Teil III der Ziele ist der konkrete Plan zu Märkten, Einstieg, Ausstieg und Money Management.
+- Tom Basso verwaltete zum Zeitpunkt des Gesprächs etwa 95 Millionen Dollar. Sein Lebensbedarf lag bei etwa 80.000 Dollar im Jahr, nichts davon aus Tradinggewinnen, sondern aus dem Gehalt von Trendstat.
+- Er hat etwa sechs Stunden am Tag, meist für das Management des Geschäfts, und viele Ablenkungen. Er plant nicht, kurzfristig zu handeln.
+- Sein Vorteil ist strategisches Denken, weil viele das nicht tun, dazu Geduld und Distanz und Programmierung auf einem Niveau, das die meisten nicht erreichen. Langfristige automatisierte Trendfolge ist der Ausfluss davon.
+- Persönlich erwartet er 20 bis 40 Prozent im Jahr, bei einem Risiko von etwa der Hälfte des möglichen Gewinns, also maximal etwa 20 Prozent Verlust im Jahr, und etwa 25 Prozent als größtem Peak-to-Trough-Drawdown.
+- Ein System, das halb richtig liegt und Gewinne vom Doppelten der Verluste hat, kann durch Zufall zehn Verluste in Folge haben und wie erwartet arbeiten. Basso hat das erlebt und erwartet es.
+- Für Kunden: vier Programme mit Renditen von 10 bis 20 Prozent, angestrebt 20 Prozent bei 10 Prozent Drawdown. Erwartetes Risiko 5 bis 10 Prozent. Ein Drawdown über 15 Prozent oder länger als ein Jahr ist tödlich.
+- Gewinne über 25 Prozent verleiten Kunden, die Performance als Gerade zum Mond fortzuschreiben. Gebühren sind 2 Prozent Management und 20 Prozent Incentive. Zufriedenheit heißt 15 bis 20 Prozent nach Gebühren bei erträglichen Drawdowns.
+- Er spielt Worst-Case-Szenarien mit Best- und Worst-Case durch. Innerhalb der Erwartungsspanne ist alles geplant, außerhalb wird repariert. Ein Jahr über 40 Prozent führte zur Senkung des Risikos.
+- Der schlimmste Fall in der Kundenbeziehung ist eine Überraschung. Er bildet die Kunden, auch mit Panic Proof Investing, Wiley 1994. Große Zuflüsse sind eingeplant, große Abzüge übernimmt die Software.
+- Basso beschreibt sich als strategisch, geduldig und selbstbewusst genug, den Systemen zu vertrauen. Trading ist für ihn ein Geschäft und ein Denkspiel, nicht aufregend, und er folgt dem System ohne Disziplinproblem.
+- Anspannung zeigte sich bei ihm zuerst in den Fingern. Sobald er das bemerkte, ging er in Entspannung, und das wurde automatisch.
+- Chuck Branscomb nahm sich nach dem falschen Vortagstief im Kanadischen Dollar vom 10. Juli 1995 vor, die Tagesdaten jedes Futures-Kontrakts zu prüfen. Zu seinen Zielen gehört, nie einen Einstieg zu verpassen.
+- Seit Abschluss des Interviews ist das verwaltete Vermögen von Trendstat auf über eine halbe Milliarde Dollar gewachsen.
+- Wer den Fragebogen nicht zu seiner Zufriedenheit ausgefüllt hat, ist nicht bereit zu handeln. Tharp empfiehlt das nicht, bevor jede Frage und die eigene Antwort gründlich verstanden sind.
+- Die Fragen setzen die Grenzen, innerhalb derer das Handelssystem entworfen werden muss. Danach ist das System noch zu bauen, passend zu diesen Kriterien.
+- Die Fragen beantworten, das Buch gründlich lesen und die Fragen erneut beantworten. Dann ist klar, was für ein passendes System zu tun ist.
+- Ein Sinn der Fragen ist, den wichtigsten Teil des Tradings zu erkennen: sich selbst.
+- Wer die Antworten aufschiebt oder bei Fragen wütend oder verstört wird, hat psychologische Themen und soll trotzdem bis zu tragbaren Antworten durcharbeiten.
 
 ## Funktionsweise
 
@@ -230,6 +255,16 @@ aktualisiert: 2026-12-15
 - Teil 4 gilt nach dem Einstieg. Das A-Ziel des Long-Plans ist 30 Prozent der Höhe des Tageskanals, addiert zum Einstiegspreis. Der Soft-Stop bleibt im Kopf, der harte oder katastrophale Stop ist die echte Order und darf nicht tiefer liegen als der Stop aus Teil 3. Eingetragen wird das Preisniveau, an dem der Stop auf Breakeven geht. Abgehakt werden Stop, Tagebucheintrag und Gewinnmitnahme-Order.
 - Teil 5 ist die Zeile, wann das Tradebill aktualisiert wurde. Die aktuelle Fassung kann an info@elder.com erbeten werden.
 - Das nächste Earnings-Datum wird bei Briefing.com, earnings.com oder Finviz.com nachgesehen, weil die meisten Trader Zahlen unmittelbar vor der Veröffentlichung meiden. Der Dividendentermin steht bei finance.yahoo.com; Longs haben Steuerfolgen, Shorts müssen die Dividende zahlen und wollen den Tag meiden.
+- Der Handelsplan folgt dem Zwölf-Schritte-Modell: Inventur, offener Geist und Information, Ziele, Zeithorizont, historische Musterbewegungen, objektiv messbares Konzept mit Setup und Einstieg, Stops und Kosten, Gewinnausstiege und Erwartungswert, optional die Jagd auf sehr große R-Multiples, Positionsgröße, fortlaufende Verbesserung und Katastrophenplanung.
+- Die Ziele sollen 20 bis 50 Prozent der Entwurfszeit einnehmen.
+- Der Plan ist vollständig, wenn die Reaktionen auf jede durchdachte Katastrophe festgelegt und geprobt sind.
+- Man handelt die eigenen Überzeugungen über die Märkte. Das System muss zu Fertigkeiten, Temperament, Zeit, Mitteln, Stärken und Schwächen passen.
+- Ein vollständiges System hat Setup-Bedingungen, ein Einstiegssignal, einen Worst-Case-Disaster-Stop zum Kapitalerhalt, einen Gewinnausstieg und einen Positionsgrößenalgorithmus.
+- Viele käufliche Systeme haben nicht alle diese fünf Teile.
+- Ein Setup ist der Teil des Systems, in dem bestimmte Kriterien vorliegen müssen, bevor man einen Einstieg sucht.
+- Setup, Timing, Schutzstops und Gewinnausstiege ergeben zusammen ein System mit hoher Erwartung.
+- Die Gelegenheit hängt mit den Handelskosten zusammen, die Eigenkapitalgröße mit den antimartingalen Positionsalgorithmen.
+- Die sechs Schlüsselelemente sind Systemzuverlässigkeit, Chance-Risiko-Verhältnis, Handelskosten, Gelegenheitsniveau, Eigenkapitalgröße und der Positionsgrößenalgorithmus.
 
 ## Voraussetzungen
 
@@ -276,6 +311,9 @@ aktualisiert: 2026-12-15
 - Brian Shannon verlässt sich auf das eigene Urteil aus Jahren des Lernens und filtert Meinungen, bleibt aber offen für Information aus den Märkten.
 - Die Kante im Handel ist so klein und oft so flüchtig, dass er Marktdynamik und Marktstruktur und den Ort seiner persönlichen Kante verstehen muss.
 - Lieber ein Fehler aus dem eigenen Urteil, aus dem gelernt wird, als ein glücklicher Trade auf fremde Tipps.
+- Bei knappem Zeitbudget besteht der Plan aus einem langfristigen System, etwa einer halben Stunde Schlussdaten am Abend und Stop-Orders an den Broker für den nächsten Tag.
+- Ein guter Plan arbeitet in vielen Märkten. Verbesserung kommt durch zusätzliche unabhängige Märkte und durch unkorrelierte Systeme mit jeweils eigenem Positionsgrößen-Modell.
+- Marktforschung bleibt eine laufende Aufgabe, weil sich die Teilnehmer und damit der Charakter der Märkte ändern.
 
 ## Regeln und Kriterien
 
@@ -404,6 +442,12 @@ aktualisiert: 2026-12-15
 - Zu hohe Ziele drücken in die Panikzone, zu niedrige lassen in der Drohnenzone; Ziele können für Können, Wissen und den Stand des Tradings zu ehrgeizig sein.
 - Ein Logbuch der Trades und ein psychologisches Trading-Tagebuch sind zu führen.
 - Ist der Trend etabliert, darf in Bullen- und Bärenmärkten auf Reaktionen oder Rallys an die Trendlinien zu Gewinnpositionen aufgestockt werden.
+- Schritt 1 ist, einen Tradingplan zu haben und ihn zu testen. Das Ziel ist Vertrauen und ein festes Verständnis des gehandelten Konzepts.
+- Man bestimmt, was man von einem System will, und arbeitet einen Plan mit den passenden Zielen aus.
+- Schritt 4 ist globale Planung. Alles, was im Geschäft schiefgehen kann, wird aufgelistet, und zu jedem Fall werden mehrere Handlungswege entwickelt und geübt, bis sie zur zweiten Natur werden.
+- Am Tagesbeginn wird festgelegt, was im Trading schiefgehen kann und wie man reagiert. Jede Option wird mental geprobt, bis sie sitzt.
+- Für das Spiel mit positiver Erwartung soll ein Plan entstehen, in die Top 10 zu kommen, ohne viel Risiko zu nehmen. Ein Beispiel steht in den Briefings.
+- Wer diesen Plan im Spiel nicht umsetzt, hat nach Tharp im Markt keine Chance.
 
 ## Risiken und Grenzen
 
@@ -420,6 +464,7 @@ aktualisiert: 2026-12-15
 - Wer Erfolg über ein Handelssystem oder ein automatisches Preis- oder Zeitsystem kaufen will, erlebt eine sehr teure Lektion.
 - Die Kosten der richtigen Werkzeuge sind im Verhältnis zum Handelsgeschäft gering; es gibt keine Ausrede, sie nicht zu haben.
 - Bei Anleihen fehlt ein dem Gewinnquoten-Test der Aktien entsprechender Maßstab für billig und teuer. Verkauf nahe dem Hoch und Rückkauf nahe dem Tief der Anleihezyklen ist im typischen Fall zweifelhaft, auch wegen des Zinsverlusts zwischen den Zeitpunkten und wegen der psychologischen Gefahren, die entstehen, wenn der Anleger Marktbewegungen betont.
+- Daten, Software, Testverfahren, Orderausführung, Portfoliodesign, die Verwaltung fremden Geldes und der Handelsprozess mit seiner Disziplin sind in diesem Buch nur angerissen.
 
 ## Beispiele
 

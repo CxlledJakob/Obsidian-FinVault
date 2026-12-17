@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Szenarioanalyse
@@ -129,6 +129,15 @@ aktualisiert: 2026-12-14
 - Die Kelly-Simulationen von MacLean, Thorp, Zhao und Ziemba (2010) zeigen die Verteilung des Endvermögens einschließlich sehr großer Gewinne und sehr großer Verluste und den Zeitanteil, in dem sie auftreten. Die Horizonte der drei Experimente liegen bei 40 bis 700 Perioden.
 - Eine Folge schlechter Szenarien kann das Endvermögen weitgehend vernichten, unabhängig davon, wie günstig die Anlagen sind und wie lang der endliche Horizont ist.
 - Die Rechnungen zeigen Mittelwert-Varianz-Tradeoffs gegen den Kelly-Bruchteil sowie Minimum und Maximum des Vermögens gegen den Kelly-Bruchteil.
+- Tharp rät, mentale Szenarien durchzudenken, darunter den nächsten Krieg, einen nuklearen Terroranschlag, eine gemeinsame Währung in Europa, eine gemeinsame Währung in Asien, China und Japan als gemeinsame Macht und einen Arbeitslosenbericht, der um 120 Prozent springt. Wer weiß, wie das Konzept diese Ereignisse behandeln würde, versteht es sehr gut.
+- Die meisten können nicht alle Lagen vorhersehen, die ihr System treffen können. Deshalb braucht jede brauchbare Methode Reserven für den schlechten Trade.
+- Tom Basso plant alles. Er setzt Worst-Case-Szenarien auf und spielt sie als Übung durch, mit Vorgaben für den besten und den schlechtesten Fall jedes Szenarios und einer Spanne der Erwartung.
+- Liegen die Ergebnisse in der Spanne, läuft alles wie geplant. Liegen sie außerhalb, wird untersucht, was schiefging, und repariert.
+- Ein Jahr mit mehr als 40 Prozent Rendite lag außerhalb der Extreme. Das Risiko war zu groß, und die Unterseite hätte ebenfalls außerhalb der Spanne liegen können. Das Risiko wurde gesenkt, damit dieser schlimmste Fall nicht eintreten kann.
+- Eine Low-Risk-Idee muss so gehandelt werden, dass sie vor den schlimmsten kurzfristigen Bedingungen schützt und den langfristigen Erwartungswert trotzdem erlaubt.
+- Schritt 12 ist die mentale Planung des schlimmsten Falls. Zu durchdenken ist, was das System unter vielerlei Umständen tun kann.
+- Erwartet werden muss die Leistung in hochvolatilen Märkten, in Konsolidierungen, in stark trendenden Märkten und in sehr dünnen Märkten ohne Interesse. Ohne dieses Bild weiß man nicht, was vom System zu erwarten ist.
+- Gebrainstormt wird jedes denkbare Szenario, das für das System katastrophal wäre. Für jedes werden mehrere Pläne entwickelt, im Kopf festgelegt und geprobt. Stehen die Handlungen, ist das System vollständig.
 
 ## Funktionsweise
 
@@ -189,6 +198,8 @@ aktualisiert: 2026-12-14
 - Schon das Durchdenken der Szenarien prüft, wie der Wettbewerb unter verschiedenen makroökonomischen Umfeldern reagiert und was das Abwärtsrisiko am Wert mindert und das Aufwärtspotenzial vergrößert.
 - Diese Was-wäre-wenn-Szenarien geben ein Gefühl dafür, was vom eigenen Handel zu erwarten ist; mit geschäftlicher Widrigkeit umzugehen ist leichter, wenn sie im Voraus geplant wurde.
 - Der Startplan des Handelsgeschäfts wird gestresst, indem durchgerechnet wird, wie man durchkommt, wenn die Renditen in den ersten paar Jahren bescheiden sind.
+- Der schlimmste Fall in Bassos Kundenbeziehung ist eine Überraschung. Er verhindert sie durch Bildung der Kunden und schrieb dafür Panic Proof Investing, John Wiley and Sons 1994.
+- Große Kapitalzuflüsse sind in den Programmen eingeplant. Große Abzüge handhabt die entwickelte Software.
 
 ## Regeln und Kriterien
 
@@ -204,6 +215,7 @@ aktualisiert: 2026-12-14
 - Eine vollständige kumulierte Verteilung der Renditen entsteht, indem Barwert und Standardabweichung für ein anfängliches i berechnet, das Z mit Vμ plus Z mal σ gleich dem heutigen Kurs gelöst, die Wahrscheinlichkeit einer geringeren Rendite abgelesen und die Schritte mit variierendem i wiederholt werden.
 - Die Winstone-Proforma setzt die Bruttomarge mit 0,07 des Umsatzes an, den Verkaufsaufwand mit dem budgetierten Betrag, die Verwaltung 2015 mit 50.000 Dollar und danach mit etwa 20.000 Dollar jährlichem Anstieg, die Zinsen mit 2,0 Prozent der gesamten kurzfristigen Verbindlichkeiten des Vorjahres und die sonstigen Erträge 2015 mit minus 23.000 Dollar und danach mit null.
 - Weitere feste Annahmen der Proforma sind Steuern von 50 Prozent des Gewinns vor Steuern, eine Ausschüttungsquote von 0,20, Gesamtaktiva gleich 0,5 mal Umsatz sowie konstantes Stammkapital und konstantes Agio.
+- Tom Basso ließ die Teilnehmer sich vorstellen, die andere Seite jedes Trades einzunehmen, und Gefühl und Denken zu prüfen.
 
 ## Risiken und Grenzen
 
@@ -305,6 +317,8 @@ aktualisiert: 2026-12-14
 - Die ersten vierzehn Szenarien bestehen aus einer Auf- oder Abwärtsbewegung der Volatilität, kombiniert mit keiner Bewegung oder einer Auf- oder Abwärtsbewegung des Futures-Preises um ein Drittel, zwei Drittel oder drei Drittel einer vorgegebenen Spanne; ihre Gewichte sind eins.
 - Zwei zusätzliche extreme Szenarien haben die Gewichte 0,35; die von der Börse als Margin verlangte Kapitalmenge wird als das Maximum der gewichteten Szenarioverluste berechnet.
 - Pabrai listet Worst-Case-Szenarien und Auszahlungen über 24 Monate für Stewart Enterprises: Wahrscheinlichkeit 0,80 mit Rendite über 100 Prozent, 0,19 mit Rendite über 0, 0,01 mit Rendite minus 100 Prozent. Einsetzen der Untergrenzen in die erwartete Log-Wachstumsrate ergibt den konservativen Kelly-Bruch 0,975.
+- Durchgespielt werden ein Preisstoß von ein oder zwei Tagen gegen die Position, ein einmaliger Move wie ein Dow-Rückgang von 500 Punkten, der in zehn Jahren zweimal vorkam, ein Rohölunglück wie im Golfkrieg in Kuwait, stabilisierte Währungen für einen Währungshändler und eine einheitliche europäische Währung.
+- Weitere Fälle sind ein Meteorit mitten im Atlantik, der die halbe Bevölkerung Europas und der Vereinigten Staaten auslöscht, ausgefallene Kommunikation und gestohlene Computer.
 
 ## Unterschiedliche Quellenpositionen
 

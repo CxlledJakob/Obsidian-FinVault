@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Volatility Sizing
@@ -19,6 +19,9 @@ aktualisiert: 2026-12-14
 ## Kurzdefinition
 
 - Volatility Sizing in der üblichen Risk-Parity-Konstruktion setzt die Positionsgröße eines Assets mit dem Kehrwert seiner Volatilität an und gleicht so die Risikoexposition über die Assetklassen an.
+- Volatilität ist das Ausmaß der täglichen Preisbewegung des Basiswerts über einen beliebigen Zeitraum. Sie misst direkt die Preisänderung, der man in einer Position ausgesetzt ist, für oder gegen einen.
+- Macht man die Volatilität jeder Position zu einem festen Prozentsatz des Eigenkapitals, werden die möglichen kurzfristigen Marktschwankungen der Portfolioteile angeglichen.
+- Ein Markt mit hoher Volatilität hat eine große Tagesspanne, ein Markt mit niedriger Volatilität eine kleine. Volatilität gehört zu den nützlichsten Konzepten im Trading.
 
 ## Kernaussagen
 
@@ -34,6 +37,10 @@ aktualisiert: 2026-12-14
 - Positive Korrelation reduziert die Summe der Absolutbeträge der Anteile, also den Bruttohebel über die Assets.
 - Der zeitstetige Kelly-Anteil, der in der sicheren Region nur auf den Überschuss über c/r angewendet wird, ist (μ − r)/σ² und damit umgekehrt proportional zur Varianz der riskanten Aktie.
 - Die überlebensoptimale Quote in der Gefahrenzone ist bei einer Aktie dagegen unabhängig von σ². Erst bei mehreren Aktien gehen Varianzen und Kovarianzen in diese Quote ein.
+- Tom Basso setzt ein Portfolio auf festgelegte Risiko- und Volatilitätsgrenzen als Prozentsatz des Eigenkapitals.
+- Er überwacht die anfängliche Volatilität und das anfängliche Risiko und hält beide auf diesen Grenzen.
+- Die laufende Volatilität und das laufende Risiko bleiben feste Prozentsätze des Eigenkapitals.
+- Dadurch weiß er, wie stark das Portfolio über Nacht schwanken kann, und das liegt innerhalb der Grenzen, bei denen er schlafen kann.
 
 ## Funktionsweise
 
@@ -50,6 +57,10 @@ aktualisiert: 2026-12-14
 - N ist diese Volatilität, der 20-Tage-exponentielle gleitende Durchschnitt der True Range, und misst die durchschnittliche Preisbewegung über 20 Tage.
 - N ist eine Bewegung von einer Standardabweichung. Der empfohlene Stop für die Größenrechnung ist 2N, zwei Standardabweichungen.
 - Für diskretionäre Trader ist die genaue Art der Anpassung, nachdem N und die Unit Size feststehen, eine persönliche Präferenz. Läuft die Position dagegen, wird am festgelegten Punkt der Verlust genommen.
+- In den meisten Fällen ist Volatilität nur Tageshoch minus Tagestief. Die Average True Range bezieht Gap-Eröffnungen ein.
+- Das Prozent-Volatilitätsmodell ist am besten für Trader mit engen Stops. Es gleicht die Performance im Portfolio über die Volatilität an und kann enge Stops ausgleichen, ohne große Positionen aufzubauen.
+- Es soll Risiko und Gelegenheit, also den Erwartungswert, vernünftig balancieren.
+- Wenige Trader nutzen die Volatilitäts-Positionsgröße. Sie hat starke Eigenschaften für die Exposure-Kontrolle und gehört zu den ausgefeilteren Modellen.
 
 ## Voraussetzungen
 
@@ -81,9 +92,22 @@ aktualisiert: 2026-12-14
 - In gesunkener Volatilität Positionen zu verdoppeln, während die Gelegenheit austrocknet, hat allein erhebliche Verluste erzeugt.
 - Üblich ist, Volatilität mit Gelegenheit gleichzusetzen und die Handelsgröße und das Risiko zu erhöhen, wenn die Märkte volatiler werden. Das verstärkt die Schwankungen des Kontos stark und spielt mit den Emotionen.
 - Im Zahlenbild entspricht ein ES-Kontrakt auf 20.000 Dollar etwa 50 Basispunkten Tagesvariation, drei Kontrakte 1,5 Prozent und zehn Kontrakte 5 Prozent.
+- Die Tagesvolatilität ist nicht das tatsächliche Risiko, und der riskierte Betrag ist es ebenfalls nicht. Gallacher würde die Exposure ungleich nennen.
+- Die Basiszahl vor dem Prozent ist entscheidend. Fünf Prozent Risiko auf den Stop am 21-Tage-Extrem entsprechen etwa 1 Prozent Eigenkapital auf der 20-Tage-Average-True-Range.
+- Die Prozentsätze, bei denen das System zusammenbricht, liegen beim Risikomodell auf dem 21-Tage-Extrem und beim Volatilitätsmodell auf der 20-Tage-Average-True-Range weit auseinander.
 
 ## Beispiele
 
+- Gold bei 400 Dollar je Unze, 50.000 Dollar Konto, Tagesrange 3 Dollar über zehn Tage, 10-Tage-einfacher Durchschnitt der Average True Range, 100 Dollar je Punkt: die Tagesvolatilität ist 300 Dollar je Kontrakt.
+- Zwei Prozent des Eigenkapitals sind in diesem Goldbeispiel 1.000 Dollar. Geteilt durch 300 Dollar je Kontrakt ergeben sich 3,3 Kontrakte, gekauft werden 3.
+- In Tabelle 12-6 zum 55/21-System über zehn Rohstoffe und elf Jahre ist die Volatilität der 20-Tage-Durchschnitt der Average True Range. Je nach Ziel liegen die Allokationen zwischen 0,5 und 1,0 Prozent je Position.
+- Eine Allokation von 2 Prozent erzeugt in diesem System einen Gewinn von 67 bis 86 Prozent je Jahr und Drawdowns von 69 bis 86 Prozent je Jahr.
+- Das beste Chance-Risiko-Verhältnis liegt bei 2,5 Prozent Allokation, bei einem Drawdown von 86 Prozent, den wenige ertragen.
+- Beim Dow-30-Test begrenzt 0,5 Prozent Volatilität, gemessen als Average True Range der letzten 10 Tage, die Exposure auf die laufende Volatilität auf 5.000 Dollar je Position, unabhängig vom Wert der Aktie.
+- Bei 5 Dollar Average True Range, also 500 Dollar je 100 Aktien, werden unter diesem Limit anfangs 1.000 Aktien gekauft.
+- Dieses 0,5-Prozent-Volatilitätsmodell brachte über 5,5 Jahre 2.109.266 Dollar, 22,93 Prozent jährlich und 16,61 Prozent maximalen Drawdown, gegen 32.567 Dollar bei 100 Aktien je Signal.
+- Gallacher setzt je 1.000 Dollar Tagesrange eine Einheit je 40.000 Dollar, wenn das Instrument allein läuft, je 28.000 Dollar mit einem weiteren Instrument und je 20.000 Dollar mit drei weiteren.
+- Mais mit 4 Cent Tagesbewegung sind 200 Dollar am Kontrakt von 5.000 Bushel, also 20 Prozent von 1.000 Dollar. Daraus folgt eine Einheit je 8.000 Dollar allein, je 5.600 Dollar mit einem weiteren Instrument und je 4.000 Dollar mit drei weiteren gleichzeitig gehandelten Instrumenten.
 
 ## Unterschiedliche Quellenpositionen
 

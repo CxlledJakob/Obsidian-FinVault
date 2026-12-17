@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Preisfindung
@@ -89,6 +89,11 @@ aktualisiert: 2026-12-13
 - Dieses Pennying war anfangs außerordentlich lukrativ, als menschliche Händler den Orderflow noch beherrschten.
 - Geduld und Disziplin der Algorithmen, die die direkte Beteiligung der Händler ersetzt haben, haben die Dynamik der Wechselwirkung geändert, und das Ergebnis sind die beschriebenen Katastrophenbewegungen.
 - Algorithmen könnten über passive Marktteilnahme hinaus zur aktiven Marktbestimmung übergehen, andere Algorithmen auf Schwäche abtasten, Naivität unterlaufen oder in ein falsches Urteil locken.
+- Reverse Engineering, bei dem andere herausfinden, was der Arbitrageur tut, und sich in den Gewinn einklinken, ist nach Kelly ein kritischer Teil der Preisfindung im Wirtschaftssystem.
+- Der Arbitrageur macht eine Fehlkalkulation oder Fehlwahrnehmung auf eine Art sichtbar, die Bürokratie nicht ignorieren oder zurückdrängen kann. In vielen Fällen zwingt das Institutionen, Situationen anzusehen, die sie sonst ignorieren.
+- Arbitrage ist der Reiniger von Ineffizienz. Man wird dafür bezahlt, Fehler zu korrigieren, ob die Leute das wollen oder nicht.
+- Tharp: Im Kern ist das meiste Trading und Investieren eine Form von Arbitrage, nämlich die Suche nach Ineffizienzen im Markt. Kellys Form ist die reinste Anwendung, fast eine Lizenz, Geld zu drucken, aber nur für eine begrenzte Zeit.
+- Die Arbitragegelegenheit zeigte einen Fehler in der Ökonomie der Unternehmensabsicht. Der Arbitrageur wird von diesem Fehler bezahlt. Was aus Unternehmenssicht effizient ist, kann Ineffizienzen lassen, die als Kosten des Geschäfts hingenommen werden, weil Sparten nicht in den Bereich einer anderen schauen.
 
 ## Funktionsweise
 

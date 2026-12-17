@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Random Walk
@@ -295,6 +295,19 @@ aktualisiert: 2026-12-14
 - Im stetigen Beispiel genügen die Preise unabhängigen geometrischen Brownschen Bewegungen dS/S = μ dt + σ dW mit Startwert 1. Die explizite Lösung ist S = exp[μt − (σ²/2)t + σ W].
 - Das Gesetz der großen Zahlen hebt wiederholte unabhängige Risiken nicht auf. Viele gleichartige Risiken zu stapeln verstärkt das Risiko wie die Wurzel aus n.
 - Bei iid-Renditen eines geometrischen Random Walk haben hoch und tief keine Bedeutung, weil die Wertemenge unbeschränkt ist und zu jedem Preis ein kleinerer und ein größerer Wert existiert.
+- Der Randomness Bias hat zwei Seiten: die Annahme, der Markt sei zufällig und Preise bewegten sich nach Zufall, und falsche Annahmen darüber, was solcher Zufall bedeuten würde.
+- Tops und Bottoms zu suchen gefällt, weil angenommen wird, der Markt könne und werde jederzeit drehen.
+- Der Markt kann Merkmale von Zufälligkeit haben, ohne zufällig zu sein. Balkencharts aus einem Zufallszahlengenerator sehen aus wie Marktcharts. Aussehen wie Zufall ist nicht Zufall sein.
+- Marktdaten unterscheiden sich von normalverteilten Zufallsreihen, weil die Preisverteilung extreme Ränder hat, die aus solchen Zufallspreisen nie vorhersagbar wären.
+- Die Stichprobenvariabilität wird mit mehr Daten immer größer. Der Rückgang des S&P um 500 Punkte am 19. Oktober 1987, innerhalb eines Jahrzehnts nach Start des Kontrakts, wäre aus einer Zufallsreihe schwer vorherzusagen. Er käme vielleicht einmal in 10.000 Jahren vor, geschah aber und könnte innerhalb eines Jahrzehnts wieder geschehen.
+- Am 27. Oktober 1997 fiel der S&P um 70 Punkte, und am nächsten Tag betrug die Tagesspanne 87 Punkte.
+- Preisverteilungen neigen zu unendlicher oder nahezu unendlicher Varianz. Extremere Szenarien als vorgestellt stehen unmittelbar bevor, und jede abgeleitete Risikoschätzung wird deutlich unterschätzt.
+- Selbst wenn die Märkte zufällig wären, wird Zufall missverstanden. Ein langer Trend in einer Zufallsfolge gilt als nicht zufällig, und es werden Theorien und unberechtigte Kausalität gesucht, wo keine sind.
+- Der Gambler's Fallacy ist die Überzeugung, ein etablierter Trend in einer Zufallsfolge oder im Markt werde jederzeit drehen. Nach vier steigenden Tagen wird ein fallender Tag erwartet.
+- Top- und Bottom-Fishing ist nach Tharp die schwierigste Art zu handeln, weil Märkte nicht zufällig sind und selbst zufällige Märkte lange Serien haben können.
+- Ohne Trends wäre eine ziemlich zufällige Verteilung der Preisänderungen zu erwarten. Die Verteilung der Preisänderungen über die Zeit zeigt in fast jedem Markt einen sehr langen Schwanz in Richtung der großen Preisänderungen.
+- Diese abnormal großen Preisänderungen über kurze Zeit würde man durch Zufall in einem gegebenen Zeitraum nie erwarten. Sie machen die Trendfolge funktionsfähig, und man sieht sie ständig.
+- Gäbe es keine Trends, bräuchte es keine organisierten Märkte. Produzenten könnten ohne Hedge verkaufen, Endabnehmer wüssten, dass sie die Ware zu einem vernünftigen Preis bekommen, und Aktien würden nur wegen der Dividende gekauft. Blieben Trends längere Zeit aus, würden diese Märkte wahrscheinlich aufhören zu existieren.
 
 ## Funktionsweise
 
@@ -370,6 +383,7 @@ aktualisiert: 2026-12-14
 - Niederhoffer und Osborne (1966) vergleichen bei den Dow-30-Aktien tatsächliche und unter Zufälligkeit erwartete Runs: täglich 735,1 gegen 759,8, über vier Tage 175,7 gegen 175,8, über neun Tage 74,6 gegen 75,3, über 16 Tage 41,6 gegen 41,7.
 - Weniger Runs als erwartet bedeuten positive Korrelation, mehr Runs negative; die Tageszahlen zeigen positive Korrelation, die längeren Intervalle keine Abweichung von der Normalität.
 - Fama (1965) findet bei großen US-Aktien kleine serielle Korrelationen, bei 8 von 30 Dow-Titeln negative Werte und meist Beträge unter 0,05; Alexander (1964) und Cootner (1962) kommen zum selben Bild.
+- Der S&P-Futuresmarkt eröffnete 1982 und hatte innerhalb von fünf Jahren eine Preisbewegung, die man etwa einmal in hundert Jahren erwarten würde.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -391,6 +405,8 @@ aktualisiert: 2026-12-14
 - Große Fonds können wesentliche Beträge einer aussichtsreichen Emission nicht erwerben, ohne den Preis zu beeinflussen, außer die Position wird über die Zeit aufgebaut, und eine große Position in einem dünn gehandelten Titel lässt sich nicht leicht auflösen, ohne den Preis zu beeinflussen.
 - Selbst sehr lukrative kleine Unternehmen machten nur einen kleinen Prozentsatz des Vermögens eines großen Fonds aus, sodass die Fondsrendite nicht wesentlich stiege.
 - Gesetzliche Vorgaben zwingen offene Investmentfonds zu überdiversifizierten Portfolios.
+- Viele Akademiker halten den Markt weiter für zufällig. Tharp verweist auf Burton G. Malkiel, A Random Walk Down Wall Street, Norton 1996, und hält die Annahme für falsch, weil die Verteilungen long tails und über die Zeit unendliche Varianz zeigen.
+- Larry Williams, The Definitive Guide to Futures Trading, Vol. II, Windsor Books 1989, S. 202: Nach drei oder vier Verlusttrades sei die Wahrscheinlichkeit, dass der nächste Trade ein erheblicher Gewinner ist, stark zu den eigenen Gunsten. Tharp hält das für den Gambler's Fallacy.
 
 ## Eigene Erkenntnisse
 

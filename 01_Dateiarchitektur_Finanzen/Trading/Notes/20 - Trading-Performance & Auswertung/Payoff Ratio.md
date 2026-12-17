@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Payoff Ratio
@@ -51,6 +51,23 @@ aktualisiert: 2026-12-14
 - Die Strategie, die den Dealer nachahmt, verliert etwa 8 Prozent, weil der Spieler zuerst ziehen muss und in etwa 28 Prozent der Fälle bustet. 0,28 zum Quadrat liegt bei 0,08. Der Hausvorteil gegen typische Spieler beträgt 2 bis 10 Prozent.
 - Nach einem Gewinn und einem Verlust desselben festen Anteils f liegt das Vermögen um den Faktor 1 − f² unter dem Start. Die Reihenfolge ist gleichgültig.
 - Im Pferdebeispiel hat jedes der fünf Pferde einen erwarteten Rückfluss von 1,14 Dollar je gesetztem Dollar, bei Quoten von 1 zu 1 bis 5 zu 1. Im Lotto beträgt die erwartete Rückzahlung je Dollar nur 40 bis 50 Cent.
+- Die meisten erfolgreichen Spekulanten haben nach Tharp Trefferquoten von 35 bis 50 Prozent.
+- Sie sind nicht erfolgreich, weil sie Preise gut vorhersagen, sondern weil die Größe der profitablen Trades die Größe der Verluste weit übersteigt. Das verlangt enorme innere Kontrolle.
+- Ein gutes System kann langfristig viel Geld verdienen und trotzdem in 60 Prozent der Fälle verlieren. Wer Verluste nicht akzeptiert, kann ein solches System nicht annehmen.
+- Langfristig liegt die Zuverlässigkeit gewöhnlich unter 50 Prozent, verdient wird nur an 30 bis 50 Prozent der Positionen, und die Gewinne sollen bis zum 20-Fachen des durchschnittlichen Risikos reichen.
+- Kurzfristig liegt das gesuchte Chance-Risiko-Verhältnis bei etwa 1, und richtig gelegen werden muss in mehr als 50 Prozent der Fälle, möglich sind 50 bis 60 Prozent.
+- Die meisten kurzfristigen Systeme liegen selten deutlich über 60 Prozent Zuverlässigkeit, und die Gewinne sind gewöhnlich kleiner als die Verluste.
+- Viele Einstiege hoher Wahrscheinlichkeit haben größere Verluste als Gewinne.
+- Ein System mit weniger als 35 Prozent Treffern kann über große R-Multiples trotzdem sehr profitabel sein. Ein 10-R-Gewinn trägt bis zu sieben 1-R-Verluste, Transaktionskosten eingeschlossen.
+- Trendfolge kann weit unter 50 Prozent Zuverlässigkeit liegen und Gewinn zeigen, weil die durchschnittliche Größe der Gewinntrades so viel größer ist als die der Verlusttrades. Ein Trade kann das ganze Jahr machen.
+- Ein Einstieg mit nur 40 Prozent Gewinnern kann genügen, wenn Ausstieg und Positionsgröße verstanden sind. Ein Einstieg hoher Wahrscheinlichkeit ohne beides führt gewöhnlich zu negativem Erwartungswert.
+- Ein Daytrading-System mit deutlich größeren Gewinnen als Verlusten und unter 50 Prozent Zuverlässigkeit kann sehr hohe Renditen bringen.
+- Sägezähne erzeugen kleine Verluste, die sich summieren. Die großen Moves tragen das Ergebnis.
+- Die Kombination aus Payoff und Wahrscheinlichkeit entscheidet, ob eine Methode tragfähig ist. Die Gewinnwahrscheinlichkeit allein ist dafür nicht der Schlüsselfaktor.
+- Im zweiten Murmelspiel sind die Gewinn-Payoffs 1:1, 5:1, 10:1 und 20:1 bei Wahrscheinlichkeiten 0,2, 0,1, 0,03 und 0,03, die Verlust-Payoffs 1:1, 2:1 und 3:1 bei 0,5, 0,1 und 0,04. Daraus folgen 78 Cent je Dollar bei nur 36 Prozent Gewinnchance, gegenüber 20 Cent bei 60 Prozent im symmetrischen Spiel.
+- Die senkrechte Achse der Erwartungswertgrafik ist die Größe der durchschnittlichen Belohnung im Vergleich zum durchschnittlichen Risiko.
+- Die meisten Trendfolger haben ein Verhältnis von Gewinn zu Risiko von 2,0 bis 2,5 bei 40 bis 50 Prozent Gewinntrades. Liegt das Verhältnis bei 3 oder besser und die Zuverlässigkeit über 50 Prozent, ist ein höherer Risiko-Prozentsatz ziemlich sicher tragbar.
+- Im Prozent-Risiko-Test des 55/21-Systems liegt das beste Verhältnis von Gewinn zu Risiko bei etwa 25 Prozent Risiko je Position.
 
 ## Funktionsweise
 
@@ -71,6 +88,7 @@ aktualisiert: 2026-12-14
 
 - Anleger bevorzugen mehr Gewinn- als Verlustwetten und deuten das als stabilen Prozess. Ohne die Beträge von Gewinn und Verlust ist dieser Schluss unzureichend. Präferenzen bleiben oft unausgesprochen und werden leicht falsch weitergegeben, weil sie stark variieren.
 - Selbst bei ausschließlich profitablen Round-Trips schwankt der Tagesgewinn typischerweise stark. Der Anteil der Gewinn-Tage kann bei 52 Prozent liegen, während 75 Prozent der Wetten gewinnen.
+- Kurzfristige Modelle haben Mühe, Kommissionen und Slippage der vielen Trades zu überwinden. Längerfristige Trendfolge-Indikatoren haben niedrigere Transaktionskosten.
 
 ## Beispiele
 
@@ -79,6 +97,20 @@ aktualisiert: 2026-12-14
 - Ob die Gewinngröße 10 Prozent kleiner oder 10 Prozent größer ist als die durchschnittliche Verlustgröße, ist kein großer Abstand und kann zusammen mit dem Schritt von 52 auf 48 Prozent Gewinnern aus einer bescheidenen Gewinnkante einen konsistenten Verlierer machen.
 - Beim Kauf zu 49 Dollar, Stop bei 48 Dollar und Ziel 51 Dollar steht ein Punkt Risiko zwei Punkten Zielgewinn gegenüber.
 - Beim Kauf zu 50 Dollar stehen zwei Punkte Risiko einem Punkt Ziel gegenüber.
+- Der Devisenhändler hatte etwa gleich große Gewinne und Verluste und lag in 75 Prozent der Trades richtig.
+- Drei Verluste von je 0,75 Dollar gegen einen Gewinn von 10 Dollar, das 12,5-Fache des Einzelverlusts, lassen bei nur 25 Prozent Treffern 7,75 Dollar netto, mehr als das Dreifache der Summe der Verluste.
+- Der Erwartungswert kann vor allem aus vielen Trades im Verhältnis 1:1 oder 2:1 bestehen oder aus einem oder zwei sehr großen Trades.
+- Von acht bis zehn großen Prognosen im Jahr treten sechs oder sieben wahrscheinlich ein. Die Hälfte davon, rechtzeitig und mit laufen gelassenen Gewinnen, soll ein extrem profitables Jahr ergeben.
+- Der Butterfly des Floortraders hat sehr niedriges Risiko und eine sehr hohe Gewinnerwartung. Oft wird ein Spread glattgekratzt und am anderen ein Tick verdient.
+- Ein aus echten Trades gerechneter Erwartungswert von 15 Cent je riskiertem Dollar oder weniger kann von zu früher Gewinnmitnahme kommen.
+- Ein System mit durchschnittlichem Gewinn von 275 Dollar in 90 Prozent der Trades und durchschnittlichem Verlust von 2.700 Dollar in 10 Prozent der Trades hat den Payoff so gegen sich, dass die Erwartung minus 22,5 beträgt.
+- Die Gewinnseite der Beispielmatrix, Mindestverlust etwa 500 Dollar als 1, lautet (0,167 mal 1) plus (0,111 mal 2) plus (0,067 mal 3) plus (0,033 mal 5) plus (0,011 mal 9) plus (0,011 mal 25) gleich 1,127. Die Verlustseite lautet (0,367 mal 1) plus (0,189 mal 2) plus (0,033 mal 3) plus (0,011 mal 6) gleich 0,91.
+- Freds Matrix über 18 Trades, Mindesteinsatz etwa 150 Dollar, hat die positive Seite (0,056 mal 1) plus (0,056 mal 2) plus (0,056 mal 3) plus (0,056 mal 8) plus (0,111 mal 13) plus (0,056 mal 25) gleich 3,627 und die negative Seite (0,111 mal 1) plus (0,278 mal 2) plus (0,111 mal 3) plus (0,056 mal 8) plus (0,056 mal 25) gleich 2,848. Ein 25:1-Verlust hebt den einen 25:1-Gewinn auf.
+- Ethels Matrix hat die positive Seite (0,333 mal 1) plus (0,056 mal 3) plus (0,111 mal 8) plus (0,056 mal 15) gleich 2,229 und die negative Seite (0,168 mal 1) plus (0,111 mal 3) plus (0,111 mal 4) plus (0,056 mal 8) gleich 1,393. Sie gewinnt in 55,6 Prozent der Trades, Fred nur in 45 Prozent; je Dollar liegt sie bei 84 Cent, er bei 78 Cent.
+- Trader 1 macht in 18 Prozent der Trades Geld, und der durchschnittliche Gewinn ist etwa 23-mal so groß wie der durchschnittliche Verlust. Die Gewinne sind gewöhnlich 20 R oder größer, das Anfangsziel mindestens 10 R.
+- Die Überschrift des Standard-Trendfolgers nennt 40 Prozent Zuverlässigkeit und ein Verhältnis von Gewinn zu Risiko von 2 zu 1. Die durchgerechneten Werte sind ein durchschnittlicher Gewinn von 2,4 R, ein durchschnittlicher Verlust von 0,5 R und etwa 44 Prozent Gewinntrades.
+- Trader 3 setzt das Gewinnziel auf das 0,6-Fache der Average True Range und den Anfangsstop auf das 0,4-Fache. Das Ziel wird in mindestens 60 Prozent der Fälle erreicht.
+- Der Market Maker gewinnt etwa 8 Cent in 90 Prozent der Fälle und verliert in 5 Prozent der Fälle etwa 1 Dollar, wenn der Markt ihn mitreißt.
 
 ## Unterschiedliche Quellenpositionen
 

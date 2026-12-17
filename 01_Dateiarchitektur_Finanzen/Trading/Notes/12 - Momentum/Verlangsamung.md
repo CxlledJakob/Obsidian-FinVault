@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-30
+aktualisiert: 2026-12-17
 ---
 
 # Verlangsamung
@@ -25,6 +25,9 @@ aktualisiert: 2026-10-30
 
 ## Kernaussagen
 
+- Nimmt die Geschwindigkeit ab, ist ein Richtungswechsel viel wahrscheinlicher als bei einem Markt, der nur schnell in eine Richtung läuft.
+- Ein schnell voranschreitender Markt verlangsamt sich viel wahrscheinlicher zuerst, bevor sich die Richtung groß ändert.
+- Die Geschwindigkeitsänderung ist heutige Geschwindigkeit minus Geschwindigkeit an Tag X, geteilt durch die Zeit. Der Autor hat nichts gesehen, das Verlangsamung oder Beschleunigung im Markt direkt misst.
 
 ## Funktionsweise
 
@@ -39,6 +42,8 @@ aktualisiert: 2026-10-30
 
 ## Anwendung im Trading
 
+- Für ein Retracement-Setup wird direkt nach dem Channel-Breakout eine Verlangsamung gesucht. Schlägt sie in Beschleunigung um, kann das ein Signal mit engem Stop und potenziell sehr hohem R-Multiple sein.
+- Im Maisbeispiel hatte die Verlangsamung schon kurz vor dem Channel-Breakout am 6. März eingesetzt. Geschwindigkeit und Beschleunigung blieben positiv, außer einem leichten negativen Abtauchen der Zehn-Tage-Beschleunigung.
 
 ## Regeln und Kriterien
 

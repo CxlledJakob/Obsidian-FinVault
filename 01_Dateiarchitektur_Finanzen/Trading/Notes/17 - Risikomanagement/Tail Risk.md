@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Tail Risk
@@ -342,6 +342,12 @@ aktualisiert: 2026-12-14
 - Ist die Tail-Präferenz eine einfache Nutzenfunktion, muss sie der erwartete Logarithmus sein. Das passt zur langfristigen Vermögensmaximierung. Eine zusammengesetzte Tail-Präferenz hängt vom erwarteten Logarithmus und von der Varianz des Logarithmus ab.
 - Beim super St. Petersburg ist der erwartete Logarithmus unendlich. Der Kelly-Anteil bleibt über die relative Wachstumsrate definiert und übertrifft andere Anteile asymptotisch exponentiell, obwohl alle superexponentiell wachsen.
 - Stutzer modelliert das Risiko, eine Zielwachstumsrate zu verfehlen, und weist auf ein erhebliches Risiko sehr niedriger Renditen über endliche Horizonte hin. Die Markov-Schranke begrenzt die Wahrscheinlichkeit, um den Faktor t geschlagen zu werden, durch 1 geteilt durch t.
+- Marktpreisverteilungen haben extreme Ränder, die aus normalverteilten Zufallspreisen nie vorhersagbar wären. Die Stichprobenvariabilität wächst, wenn mehr Daten hinzukommen.
+- Der Rückgang des S&P um 500 Punkte am 19. Oktober 1987, innerhalb eines Jahrzehnts nach Start des Kontrakts, wäre aus einer Zufallsreihe schwer vorherzusagen, vielleicht einmal in 10.000 Jahren. Er geschah und könnte innerhalb eines Jahrzehnts wieder geschehen.
+- Am 27. Oktober 1997 fiel der S&P um 70 Punkte. Am nächsten Tag betrug die Tagesspanne 87 Punkte.
+- Die Verteilungen neigen zu unendlicher oder nahezu unendlicher Varianz. Statistiker nennen das long tails am Ende der Glockenkurve.
+- Extremere Szenarien, als man sich vorstellt, stehen unmittelbar bevor. Jede abgeleitete Risikoschätzung wird deutlich unterschätzt.
+- Die meisten nehmen trotzdem viel zu viel Risiko. Drei Prozent des Eigenkapitals auf eine Position gelten Seykota und Basso schon als Gunslinger.
 
 ## Funktionsweise
 

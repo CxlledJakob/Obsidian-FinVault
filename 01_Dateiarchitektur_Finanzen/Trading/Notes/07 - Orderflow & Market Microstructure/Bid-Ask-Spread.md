@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Bid-Ask-Spread
@@ -185,6 +185,9 @@ aktualisiert: 2026-12-14
 - Der Retail-Händler zahlt im Devisenhandel immer den Bid-Ask-Spread, und das senkt seine Gewinnchance.
 - Manche Forex-Häuser verlangen eine tägliche Resettlement-Gebühr in Höhe des vollen Bid-Ask-Spreads für jeden Tag, an dem die Position gehalten wird.
 - Futures-Spreads sind enger als die Spreads der Forex-Häuser. Die Kommissionen sind maßvoller, und für das Halten einer Position werden keine Zinsen berechnet.
+- Ausführungskosten jenseits der Brokerkommission sind typischerweise die Differenz zwischen Bid und Ask, also der Vorteil des Market Makers, und die Kosten hoher Volatilität.
+- Ist der Market Maker nicht sicher, die Position mit Gewinn weiterzugeben, weil der Markt läuft, steigen die Ausführungskosten typischerweise, um sein Risiko zu decken.
+- Der Market Maker versucht, auf jedem Trade den Bid-Ask-Spread zu verdienen. Im Beispiel ist der Spread ein Gewinn von etwa 8 Cent, den er in etwa 90 Prozent der Fälle bekommt. Weitere 5 Prozent sind kleine Verluste von etwa 8 Cent. Die letzten 5 Prozent sind die großen Verluste von etwa 1 Dollar je Trade, wenn der Markt ihn mitreißt.
 
 ## Funktionsweise
 
@@ -243,6 +246,8 @@ aktualisiert: 2026-12-14
 - Bei Weetabix waren die Spannen zwischen Bid und Offer enorm, und obendrauf waren die Transaktionskosten hoch.
 - Zwei Broker teilten den Handel in Weetabix-Anteilen unter sich, sodass sich kein besserer Preis einholen ließ.
 - Die stimmberechtigten Weetabix-Anteile wurden selten oder nie gehandelt. Die stimmrechtslosen Zertifikate liefen über OFEX, keine der Hauptbörsen, und wurden nur nach Vereinbarung gehandelt.
+- Auf die Erwartungswertformel angewandt ergeben diese Daten etwa 1,8 Cent je riskiertem Dollar, nach Transaktionskosten etwa 1,2 Cent.
+- Der Market Maker muss seinen Vorteil bekommen, der Broker seine Kosten. Der eigene Gewinn ist das, was danach übrig bleibt, wenn überhaupt etwas übrig bleibt.
 
 ## Unterschiedliche Quellenpositionen
 

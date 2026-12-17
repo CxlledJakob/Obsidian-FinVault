@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-17
 ---
 
 # ABC-Korrektur
@@ -146,6 +146,9 @@ aktualisiert: 2026-11-29
 - Die Motiv- oder Impulswelle besteht aus den Wellen 1, 3 und 5, die Korrekturwellen aus 2 und 4.
 - Zigzags sind ein dreiwelliges Korrekturmuster, gewöhnlich 5-3-5, bei dem Welle B kürzer ist als Welle A; Doppel- und Dreifach-Zigzags bleiben ein A-B-C.
 - Im Bullenmarkt läuft der Zigzag insgesamt tiefer, im Bärenmarkt höher.
+- Nach der Elliott-Wellen-Theorie besteht der Markt aus fünf Aufwärtswellen, gefolgt von drei Korrekturwellen.
+- Der große Aufwärtsstoß besteht aus fünf Wellen nach oben, wobei Welle 2 und Welle 4 in die Gegenrichtung laufen, gefolgt von drei Wellen nach unten, deren mittlere Welle in die Gegenrichtung läuft.
+- Es gibt Wellen innerhalb von Wellen. Die erste Welle der großen Bewegung besteht selbst aus einer ganzen Folge von fünf Wellen, gefolgt von drei Korrekturwellen.
 
 ## Funktionsweise
 

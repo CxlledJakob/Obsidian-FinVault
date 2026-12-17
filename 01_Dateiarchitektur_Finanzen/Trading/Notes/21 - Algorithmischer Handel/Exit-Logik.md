@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Exit-Logik
@@ -88,6 +88,46 @@ aktualisiert: 2026-12-15
 - Ein Trader nahm den Gewinn oft auf dem ersten Rebound zur Hochwassermarke und kürzte damit die ursprüngliche Idee.
 - Die Position lief danach ohne ihn zum Anfangsziel.
 - Viele werden aus guten Trades geschüttelt, wenn das Ziel ist, nicht zu verlieren, statt Gewinne zu maximieren.
+- Chuck LeBeau bindet den Satz, Verluste kurz zu halten und Gewinne laufen zu lassen, ganz an Ausstiege: Verluste abzubrechen ist ein Ausstieg, Gewinne laufen zu lassen ebenfalls.
+- Wirkliches Geld entsteht durch intelligente Ausstiege, nicht durch eine heiße Einstiegstechnik.
+- David Mobley: Die goldene Regel des Tradings entsteht dadurch, wie man den Markt verlässt, nicht dadurch, eine magische Aktie zu wählen. Das betrifft die Kapitel 9 und 10.
+- Der Pitch zu Volatility Breakouts sagt nicht, wie das Kapital geschützt wird, wenn der Markt gegen die Position läuft, und nicht, wie oder wann Gewinne mitgenommen werden.
+- Auf einer Konferenz 1995 antwortete ein Redner über Einstiege mit hoher Wahrscheinlichkeit auf die Frage nach dem Ausstieg scherzhaft, man wolle wohl alle seine Geheimnisse.
+- Etwa ein Jahr später sagte ein einstündiger Vortrag vor 600 Menschen zu Ausstiegen nur, man solle einen engen Stop halten und auf Money Management achten.
+- Sobald der innere Ort erreicht ist, gehört die Bedeutung der Ausstiege für Gewinne und Verluste zu den drei Schlüsseln des Buches.
+- Die goldene Regel, Verluste kurz zu halten und Gewinne laufen zu lassen, hat nichts mit dem Einstieg zu tun und alles mit den Ausstiegen.
+- Nach dem Einstieg tut der Markt, was er will. Kontrolle bleibt nur über die Ausstiege.
+- Ein professionelles System hat bis zu zehn Komponenten. Der Einstieg ist wahrscheinlich die unwichtigste.
+- Joe hatte keine klaren Ausstiege, weder zum Schutz des Kapitals noch zur Gewinnmitnahme, weil er verstehen wollte, was vorgeht. Insgesamt lag er etwa 60 Prozent richtig, aber wenn er nicht verstand, gewann er fast nie. Tharp: dann aussteigen, das System liege kaum über dem Zufall.
+- Die meisten haben keine Antwort darauf, wie sie aus einem Trade herauskommen, der wirklich gegen sie läuft, und ihnen fehlt die Reserve-Absicherung.
+- Tom Basso begrenzt den Gewinn eines Trades nicht. Gewinne sollen laufen. Ein Trade, der nie zum Ausstieg zwingt, wäre willkommen. Er nutzt Trailing- oder technische Stops und ist draußen, sobald sie getroffen werden.
+- Tharp: Entgegen der verbreiteten Meinung gehört ein Großteil der Betonung auf Stops und Ausstiege.
+- Die Verzerrung nimmt sichere kleine Gewinne und gibt Verlusten Raum, schneidet also Gewinne kurz und lässt Verluste laufen.
+- Der gute Trader soll Gewinnmitnahmen sorgfältig beobachten und beim ersten Anzeichen von Unglück wie ein Hirsch fliehen.
+- Der dritte Teil des Konzepts soll sagen, wann der Move vorbei ist. Danach wird festgelegt, wie Gewinne mitgenommen werden.
+- Vor der Wahl des Ausstiegs sind die eigene Lage, der Zeithorizont und das Konzept zu bedenken.
+- Nach Tharps Meinung steuern die Ausstiege den Erwartungswert, und die besten Systeme haben drei oder vier verschiedene Ausstiege, die einzeln zu testen sind.
+- Der alte Satz, Gewinne laufen zu lassen und Verluste kurz abzuschneiden, beschreibt die Trendfolge genau.
+- Im Trend sitzt der Händler die Fahrt ab, solange der Trend in seine Richtung läuft. Das ist das Laufenlassen der Gewinne.
+- Dreht die Richtung gegen die Position, wird sofort glattgestellt. Liegt man vorn, ist es ein Gewinn. Liegt man hinten, ist der Trade abgebrochen und ein ausufernder Verlust verhindert.
+- Ein positiver Erwartungswert entsteht durch Stops und Ausstiege.
+- Der Daytrader kann Gewinne nicht laufen lassen, weil der Tag endet und zur Glattstellung zwingt.
+- Der erste Schlüssel, Ordnungskonzepte profitabel zu handeln, sind gute Ausstiege: Sie bewahren das Kapital, wenn das Konzept nicht arbeitet, und erzeugen eine hohe Auszahlung, wenn es arbeitet.
+- Selbst ein Genauigkeitsvorteil von nur 1 Prozent bleibt handelbar, wenn Ausstieg und Positionsgröße stimmen. Wer die Vorhersage zurücknimmt und sich auf Ausstiege und Positionsgröße konzentriert, soll ganz gut fahren.
+- Tharp sieht in Ausstiegen und Positionsgröße weitgehend ungenutzte Anwendungsfelder für neuronale Netze. Der Schwerpunkt der Netze muss dort liegen, nicht bei dem, was die Verzerrungen anregt.
+- Wendepunkte geben manchmal Gewinnziele und einen Hinweis, wann der Markt verlassen wird.
+- Die Ausstiege steuern die relative Größe der Gewinne gegenüber den Verlusten. Die Positionsgröße ist eine zusätzliche Variable und legt die Größe relativ zum Eigenkapital fest.
+- Jedes System braucht einen Weg aus dem Markt, der das Kapital erhält. Das ist der Disaster-Stop und eines der wichtigsten Kriterien eines Systems.
+- Zum Disaster-Stop gehören sein Zweck sowie die Vor- und Nachteile weiter und enger Stops.
+- Gewinnmitnahme-Ausstiege haben je nach Zweck verschiedene Aufgaben. Mehrere Ausstiege haben Vorteile, und Einfachheit der Ausstiege ist wichtig. Die Ausstiege sollen die zuvor festgelegten Ziele erfüllen.
+- Ohne dass beim Einstieg genau feststeht, wann die Position verlassen wird, gibt es nach der Meinung des Autors kein Handelssystem. Der Worst-Case-Ausstieg zum Kapitalerhalt wird vorab bestimmt. Dazu kommt eine Vorstellung, wie Gewinne mitgenommen werden und wie sie laufen gelassen werden.
+- Die goldene Regel, Verluste kurz zu schneiden und Gewinne laufen zu lassen, ist ein Kommentar zu den Ausstiegen.
+- Reich wird man über die Ausstiege und über das Beherrschen des Position Sizing. Die meisten Leute denken vor allem an Einstieg oder Setups, und das macht nicht erfolgreich.
+- Ausstiege steuern, ob ein Gewinn entsteht und wie groß Gewinn oder Verlust wird. Wer Kontrolle will, kontrolliert damit zwei Größen, den Markt selbst aber nicht.
+- Die meisten Systeme brauchen mehrere Ausstiege. Für jedes Systemziel ist eine eigene Ausstiegsstrategie zu erwägen.
+- Neben dem anfänglichen Stop-Loss gibt es Ausstiege, die einen Verlust erzeugen, aber das anfängliche Risiko verkleinern, Ausstiege, die Gewinne maximieren, Ausstiege, die zu viel Rückgabe verhindern, und psychologische Ausstiege. Die Kategorien überlappen.
+- Um Gewinne zu maximieren, muss man bereit sein, einen großen Teil der schon aufgelaufenen Gewinne zurückzugeben.
+- Im Systemdesign funktionieren einfache Konzepte am besten, weil sie auf Verstehen statt auf Optimierung beruhen und sich über viele Märkte verallgemeinern lassen. Mehrere Ausstiege können trotzdem einfach sein. Im Markt liegt jeweils nur der Ausstieg, der dem aktuellen Kurs am nächsten ist.
 
 ## Funktionsweise
 
@@ -116,6 +156,7 @@ aktualisiert: 2026-12-15
 - Ob die katastrophische Bewegung ein einzelner großer Move oder ein Trend über mehrere Perioden ist, der Beginn zeigt sich durch Cuscore-Überwachung.
 - Eine zweite modifizierte Cuscore-Statistik behandelt den Aufbau der Katastrophe selbst als Trend und schätzt ihn vom geschätzten Beginn bis eine oder zwei Perioden vor der jüngsten Beobachtung.
 - Dieser Cuscore sucht einen Spike entgegen der Aufbaurichtung; ein Spike darf eine oder zwei Perioden dauern, deshalb bleiben die jüngsten paar Beobachtungen aus der Trendschätzung ausgeschlossen.
+- Ein diskretionärer Trader prüft vergangene Ergebnisse Trade für Trade auf Ein-Lot- oder Ein-Aktien-Basis. Aus dem Risiko beim Einstieg, gegeben durch den anfänglichen Ausstiegspunkt, und dem geschlossenen Gewinn oder Verlust ergibt sich das Chance-Risiko-Verhältnis jedes Trades.
 
 ## Voraussetzungen
 
@@ -125,6 +166,10 @@ aktualisiert: 2026-12-15
 - Untersucht wird der Ausstiegskorridor einer Position, die bereits besteht, also die Lage eines Ausführungshändlers.
 - Die Bestimmung der Ein- und Ausstiegsschwellen für die Anlageentscheidung selbst behandelt zum Beispiel Bertram 2009.
 - Das Modell zeigt, welche Kombinationen aus Frequenz, Trefferwahrscheinlichkeit und Auszahlung unwirtschaftlich sind.
+- Fundamentale Preisziele geben eine grobe Idee, ob ein schneller kleiner Gewinn mitgenommen oder auf ein großes langfristiges Kursziel gehalten wird.
+- Richtig gedeutete technische Indikatoren geben Richtung und Timing. LeBeau hat nach 30 Jahren Handel noch keine technische Methode gefunden, die Kursziele gültig vorhersagt. Gute Fundamentalanalyse kann ungefähre Gewinnziele bestimmen. Selbst eine grobe Idee der Größenordnung ist ein großer Vorteil, auch wenn die Treffgenauigkeit begrenzt bleibt.
+- Der saisonale Ansatz steigt aus, wenn die wiederkehrenden Trends realisiert sind. Verkaufsdruck am First Notice Day kann Gewinnmitnahme und danach einen neuen oder erneuten Einstieg bieten.
+- Gewinne zu früh in Panik mitzunehmen, kann einen Erwartungswert von 15 Cent je riskiertem Dollar oder weniger erzeugen, wenn man die echten Handelsergebnisse ansieht.
 
 ## Regeln und Kriterien
 
@@ -235,6 +280,20 @@ aktualisiert: 2026-12-15
 - Bei Micron wurde das Ziel 28 bis 32 nicht erreicht, bevor der Preis stoppte und umkehrte; nach dem Bruch der Aufwärtstrendlinie begründen leichtes Volumen und enge Preisspanne auf dem zweiten Rallyversuch nach 18 Dollar den Ausstieg.
 - Überläuft der Preis ein Abwärtsziel, wird am Stop-Look-and-Listen-Punkt nicht automatisch gedeckt: bei 38 Dollar fehlten ein Stoppen des Abwärtstrends und ein Selling Climax, und der Short wurde erst acht Dollar tiefer bei Punkt C geschlossen.
 - Counts sind nur Punkte zum Stoppen, Schauen und Hören und nie exakte Umkehrpunkte; der vertikale Linienchart zeigt die Aktion, wenn diese projizierten Punkte erreicht werden.
+- Der langfristige Händler, der einen großen Trend oder langfristige Fundamentalwerte erfassen will, nutzt einen recht weiten Stop und will nicht ständig im Markt ein- und aussteigen. Er verdient nur an 30 bis 50 Prozent der Positionen und will Gewinne bis zum 20-Fachen des durchschnittlichen Risikos. Die Ausstiege sind auf diese großen Gewinne ausgelegt.
+- Der kurzfristige Händler nutzt recht enge Stops. Er muss in mehr als 50 Prozent der Positionen richtig liegen, weil die Zeit für sehr große Belohnungen fehlt, und sucht kleine Verluste bei einem Chance-Risiko-Verhältnis von etwa 1.
+- Möglich bleibt, in 50 bis 60 Prozent der Fälle zu verdienen, die Verluste minimal zu halten und einige wenige Trades mit großem Gewinn mitzunehmen.
+- Trägt beim langfristigen System nicht genug von den großen Trades zum Erwartungswert bei, werden die Ausstiege so geändert, dass diese großen Trades erfasst werden.
+- Beim Weg über große R-Multiples bleibt der anfängliche Stop stehen, auch wenn dadurch ein Gewinn entwischt, und die großen Gewinne werden mitgenommen, wenn sie kommen.
+- Beobachtet wird, ob die großen Moves plötzlich und scharf oder allmählich enden, und daraus folgt, wie man aus ihnen aussteigen will.
+- Donchians Kreuzung aus 5-Tage- und 20-Tage-Durchschnitt bestimmt Ein- und Ausstiegspunkte.
+- Die vorhergesagten Hochs und Tiefs von VantagePoint setzen Ein- und Ausstiegspunkte und Stops.
+- An einem prognostizierten Aufwärtstag stellt der Daytrader die Longposition intraday knapp unter dem vorhergesagten Hoch glatt. An einem Abwärtstag steigt er aus der Shortposition ein paar Ticks über dem vorhergesagten Tief aus.
+- Trendfolge steigt aus, wenn der Trend vorbei ist oder das Signal sich als falsch erweist.
+- Wer die Wahrscheinlichkeit hoher R-Multiples maximieren will und enge Stops mit einem 20-R-Ziel nutzt, muss Trailing Stops vermeiden oder sehr weit setzen. Die einzigen Ausstiege sind dann der anfängliche 1-R-Stop und das Gewinnziel.
+- Ein Ausstieg, der mit mehreren Kontrakten einstiegt und dann portionsweise aussteigt, erzeugt große Verluste und kleine Gewinne und widerspricht der goldenen Regel.
+- Kaufman nimmt Gewinn mit, wenn die Effizienz ein vorgegebenes Niveau überschreitet, zum Beispiel 0,8, weil ein hohes Effizienzverhältnis sich nicht halten lässt und gewöhnlich schnell fällt. Sein zweites Basissignal ist der Richtungswechsel des adaptiven Durchschnitts über eine Schwelle in die Gegenrichtung.
+- Gallachers System ist ein Umkehrsystem und damit immer im Markt, nimmt aber nur Positionen in Richtung der Fundamentaldaten. Solange sich die Fundamentaldaten nicht stark ändern, wird ein Long nur auf einem 10-Tage-Tief geschlossen und nicht umgekehrt, ein Short nur auf einem 10-Tage-Hoch.
 
 ## Risiken und Grenzen
 
@@ -248,6 +307,7 @@ aktualisiert: 2026-12-15
 - Eine Geschichte aus vielen kleinen Verlusten und gelegentlichem sehr großem Gewinn kann den aufsummierten großen Verlust vor dem großen Gewinn verschweigen; das Spiel bleibt unsicher, nur die Regeln sind andere.
 - Die Frage, wann eine Katastrophenbewegung vorbei ist, ist nicht mit dem Erfolg beantwortet, den der Autor in anderen Bereichen der Statistical-Arbitrage-Modellierung erreicht hat.
 - Für Modellierung und Vorschrift der Handelsregel bleibt an dieser Stelle viel Raum zur Verbesserung.
+- Traditionelle Durchschnittssysteme steigen oft mehrere Tage nach der Richtungsänderung aus, geben Gewinne zurück und können Gewinner in Verlierer drehen.
 
 ## Beispiele
 
@@ -256,6 +316,8 @@ aktualisiert: 2026-12-15
 - Oft verschlechtert eine auf dem Training optimierte Schwelle das Testset. Dann zählt ein auf beiden Mengen gutes Paar, nicht unbedingt das auf dem Training beste.
 - Beim Short in Discovery Communications (DISCA) hieß die Strategie „fading an extreme“ und die Ausstiegstaktik „started turning“. Die Nachschau zwei Monate später bestätigte beide Entscheidungen. Die Lehre: beim nächsten gleichen Muster einsteigen.
 - Beim Kauf von Molycorp (MCP) hieß die Strategie „pullback to value“. Am Folgetag wurde mit kleinem Gewinn verkauft. Die Nachschau zeigte, dass die Wiederaufnahme des Bärentrends verpasst wurde; der kleine Gewinn war richtig, ein großer Trade wurde übersehen. Die Lehre: geschlossene Trades noch etwa eine Woche beobachten und bereit sein, wieder einzusteigen oder umzukehren.
+- O’Neils grundlegende Gewinnregel nimmt 20 Prozent Gewinn mit, sobald er erreicht ist. Bei einem Stop von etwa 8 Prozent ist das ein 2,5-R-Gewinn und damit ein Ziel. Er mildert die Regel mit 36 weiteren Verkaufsregeln und acht weiteren Regeln, wann eine Aktie zu halten ist.
+- Der Besucher aus Australien hatte nur Einstiege erforscht. Der Autor verlangte mindestens ebenso viel Zeit für Gewinnausstiege wie für den Einstieg und mindestens ebenso viel, eher mehr, für das Position Sizing.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Trendfolge
@@ -22,6 +22,8 @@ aktualisiert: 2026-12-15
 - Trendfolge ist eine Strategie aus Berechnungen oder Techniken, die vergangene Preise nutzen, um die allgemeine Richtung eines Marktes zu bestimmen.
 - Nach der National Futures Association ist ein CTA eine Person oder Organisation, die andere zum Wert oder zur Ratsamkeit von Käufen und Verkäufen von Futures, Optionen auf Futures oder außerbörslichen Retail-Devisen berät.
 - Weil Futures auf den meisten Global-Macro-Märkten gehandelt werden, gilt der CTA als Global-Macro-Strategie.
+- Trendfolge wartet, bis der Trend zuerst dreht, und folgt ihm dann. Indikatoren sagen, wann die Richtung von aufwärts nach abwärts oder von abwärts nach aufwärts gewechselt hat.
+- Trendfolge ist der systematische Prozess, extreme Marktbewegungen einzufangen und so lange im Markt zu bleiben, wie die Bewegung anhält.
 
 ## Kernaussagen
 
@@ -297,6 +299,36 @@ aktualisiert: 2026-12-15
 - Preise enthalten Hinweise darauf, was sie als Nächstes tun. Effizienz löscht Zeit-Arbitrage aus fehlender Information und widerlegt nicht, dass der Markt schlagbar ist.
 - Chartisten rechtfertigen ihre Technik damit, das Verhalten der Menschen vorherzusagen, die im Markt handeln, nicht den Index an sich.
 - Gould: Die Aktienmarktaktion ist nichts anderes als Massenpsychologie in Aktion.
+- Der hoch bewertete Redner handelte selbst ein Trendfolgesignal, nicht die sechs bis acht Signale für Trendwechsel, die er vorstellte, weil das Publikum Einstiege hören wollte.
+- Tom Basso steigt ein, wenn der Trend wechselt. In genau diesem Augenblick ist das Chance-Risiko-Verhältnis für den Rest des Trades am besten.
+- Langfristige automatisierte Trendfolge ist der Ausfluss seines Vorteils aus strategischem Denken, Geduld, Distanz und Programmierung.
+- Er ist Generalist und handelt 20 Futures-Märkte, 15 Kassadevisen und 30 Fonds, alle sehr liquide.
+- Top- und Bottom-Fishing ist nach Tharp die schwierigste Handelsart, weil ein etablierter Trend nicht jederzeit drehen muss.
+- Jeder Händler braucht einen Trend, um Geld zu verdienen. Nach einem Kauf muss ein Aufwärtstrend kommen, sonst lässt sich nicht höher verkaufen. Nach einem Leerverkauf muss ein Abwärtstrend kommen, sonst lässt sich nicht tiefer zurückkaufen.
+- Gewinne laufen lassen und Verluste kurz abschneiden beschreibt die Trendfolge genau. Im Trend wird die Fahrt abgesessen. Dreht die Richtung gegen die Position, wird sofort glattgestellt.
+- Der Vorteil ist, dass kein großer Move eines beobachteten Marktes verpasst wird. Jeder Trendfolge-Indikator muss ein Kaufsignal geben, wenn der Markt von abwärts nach aufwärts dreht. Es ist nur die Frage, wann.
+- Die Zuverlässigkeit kann weit unter 50 Prozent liegen und trotzdem Gewinn zeigen, weil die Gewinntrades im Schnitt viel größer sind als die Verlusttrades. Ein Trade kann das ganze Jahr machen.
+- Je langfristiger die Indikatoren, desto niedriger die Transaktionskosten. Das ist ein klarer Vorteil.
+- Trendfolge ist wahrscheinlich eine der leichtesten Techniken für neue Händler. Tharp hält sie für die erfolgreichste der in diesem Kapitel besprochenen Konzepte, und fast alle späteren Systemmodelle des Buches funktionieren wegen ihr.
+- Tom Basso geht davon aus, dass Märkte gelegentlich lange in eine Richtung laufen. Diese Trends lassen sich einfangen und bilden die Grundlage einer Handelsart.
+- Die Grundidee ist, ein Kriterium zu finden, wann der Markt trendet, in Trendrichtung einzusteigen und auszusteigen, wenn der Trend vorbei ist oder das Signal sich als falsch erweist. Die Technik ist leicht zu befolgen und verdient gutes Geld, wenn das Konzept verstanden und konsequent befolgt wird.
+- Die Trendrichtung richtig zu erkennen, ist für erfolgreiches Handeln entscheidend. Trendvorhersage, verglichen mit Trendfolge, bietet einen Weg, Trends und Richtungswechsel zu erkennen, während sie geschehen, und nicht erst danach.
+- VantagePoint prognostiziert Trends, indem es gleitende Durchschnitte bis zu 4 Tage im Voraus vorhersagt. Die Durchschnittsprognosen bestimmen die Trendrichtung. Ein eigenes Netz, der Neural Index, zeigt an, wann der Markt ein Hoch oder ein Tief bilden will.
+- Klassische Durchschnittssysteme steigen erst nach der Richtungsänderung ein, oft mehrere Tage zu spät.
+- Handel in Trendrichtung ist nach Kaufman ein sicherer, konservativer Ansatz. Trendfolge muss den Trend vom zufälligen Rauschen trennen.
+- Längere Trends sind die verlässlichsten, reagieren aber sehr langsam. Langfristige gleitende Durchschnitte bilden eine große kurzfristige Bewegung kaum ab und signalisieren oft erst, wenn sie vorbei ist. Deshalb braucht es eine adaptive Methode, die bei Bewegung schneller einsteigt und im Seitwärtsmarkt nichts tut.
+- Märkte bewegen sich etwa 15 bis 20 Prozent der Zeit deutlich auf oder ab. Die übrige Zeit laufen sie seitwärts. Die vorherrschende Richtung der letzten 6 Monate ist der langfristige Trend.
+- Die meisten Aktien, 75 Prozent oder mehr, bewegen sich in Richtung der Marktindizes. Vor dem Kauf will man deshalb positive Zeichen für den Gesamtmarkt.
+- Ein gutes Trendfolgesystem hat gewöhnlich eine Zuverlässigkeit unter 50 Prozent. Es verdient an wenigen guten Trades je Jahr und konzentriert sich auf hohe R-Multiples. Die meisten Einstiege, darunter Oszillatoren und Kreuzungen gleitender Durchschnitte, schlugen in den Tests von LeBeau und Lucas den Zufall nicht.
+- Das Ziel eines Trendfolgers, keinen großen Trend zu verpassen, beantwortet der klassische Channel-Breakout: Long auf dem höchsten Hoch der letzten X Tage, Short auf dem tiefsten Tief der letzten X Tage.
+- Unter den besten Einstiegen steht ein Channel-Breakout von über 40 Tagen.
+- Trendfolgesysteme verdienen meist an wenigen guten Trades im Jahr und zielen auf hohe R-Multiples. Ihre Zuverlässigkeit liegt oft nicht viel über dem Zufall.
+- Die meisten Leute fahren besser damit, in Richtung eines großen Trends einzusteigen, als im Trend nach einem bestimmten Muster zu suchen.
+- Märkte trendeten etwa 15 Prozent der Zeit. Systeme, die nur aufwärts und abwärts kennen, werden in der übrigen Konsolidierungszeit sägezahnartig ausgestoppt.
+- Der Erwartungswert von Trader 1 ist weit besser als der der meisten langfristigen Trendfolger. Ob das zu mehr Geld wird, hängt davon ab, wie oft das System gehandelt werden kann.
+- Langfristige Trendfolger denken wenig über Handelskosten nach, weil die Kosten gegen den möglichen Gewinn unbedeutend sind.
+- Langfristige Trader sind gewöhnlich erfolgreich wegen weniger hoher R-Multiples im Jahr und können es sich nicht leisten, diese Trades zu verpassen. Fehlt der größte Trade des Jahres, ist das Jahr oft nicht profitabel.
+- Ein Trending Day läuft von der Eröffnung bis zum Schluss im Wesentlichen in eine Richtung, entweder aufwärts oder abwärts.
 
 ## Funktionsweise
 
@@ -314,6 +346,15 @@ aktualisiert: 2026-12-15
 - Continuation-Gaps entstehen während eines Trends.
 - An der Position festzuhalten ist schwierig, weil die Preise nicht geradlinig laufen, sondern im Zickzack aus abwechselnden Kauf- und Verkaufswellen.
 - Nach Jake Bernstein gliedert sich der Handel in Setup, Trigger und Follow-through: das Setup liefert das Life-Cycle-Modell, den Trigger liefern Wyckoffs Preis und Volumen, und am Follow-through scheitern die meisten, weil sie zu viel Angst haben zu kaufen und weitere Bestätigung verlangen.
+- Gemessen werden Richtung und Drehung über Charts oder mathematische Darstellungen des Marktes.
+- Ohne Trends wäre die Preisänderungsverteilung ziemlich zufällig. Tatsächlich hat sie einen sehr langen Schwanz großer Änderungen. Der S&P-Future, eröffnet 1982, hatte innerhalb von fünf Jahren einen Move, den man einmal in hundert Jahren erwarten würde. Solche Änderungen machen Trendfolge funktionsfähig.
+- Blieben Trends längere Zeit aus, würden organisierte Märkte wahrscheinlich aufhören zu existieren.
+- Tom Basso handelt zwei computerisierte Trendfolgesysteme. Mit instabilerer Wirtschaftswelt entstehen ständig neue Trends, die der Trendfolger ausnutzen kann.
+- Wer am Aktienmarkt long und short geht, findet unter Tausenden Titeln immer gut trendende Märkte.
+- Der schnellste nutzbare Trend ist durch das Rauschen begrenzt. Steigt die Volatilität, muss der Trend langsamer gefasst werden, sonst wird man hin- und hergeworfen. Eine sauberere oder schnellere Bewegung erlaubt einen kurzen Einstiegszeitrahmen, eine verrauschte oder langsame einen langen.
+- Kaufmans Efficiency Ratio teilt die Nettobewegung, Schluss gestern minus Schluss vor 10 Tagen, durch die Summe der absoluten Tagesschlussänderungen über 10 Tage. Sie läuft von 1 bis 0. Ein Wert über 0,6 kann die Voraussetzung für ein Einstiegssignal sein.
+- Der Channel-Breakout, Ziel eines Trendfolgers, der keinen großen Trend verpassen will, steigt beim höchsten Hoch der letzten X Tage long ein und beim tiefsten Tief short. Donchian beschrieb ihn in den 1960er-Jahren; die Turtles gingen von 20-Tage- auf 40-Tage-Ausbrüche. Ausbrüche von 40 bis über 100 Tagen funktionieren nach der Forschung weiterhin recht gut, kürzere vor allem auf der Short-Seite, weil Bärenmärkte schnell und scharf laufen.
+- Nach einem Trendfolgesignal folgt gewöhnlich ein Rücksetzer, mindestens intraday. Wyckoff sagte, man solle nicht auf dem Ausbruch kaufen, sondern den Rücksetzer-Test abwarten. Der Rücksetzer erlaubt enge Stops, dient dem Swing- und dem Positionshandel, holt einen verpassten Markt nach und öffnet den Wiedereinstieg nach einem Stop.
 
 ## Voraussetzungen
 
@@ -333,6 +374,13 @@ aktualisiert: 2026-12-15
 - Prechter blieb von 1982 bis 1987 im Gleichklang, weil er die Prämisse hielt, der Dow könne in einem kraftvollen Bullenmarkt über 3000 laufen; ohne diese Überzeugung bezweifelte er, so lange im Takt geblieben zu sein.
 - Drei Szenarien bleiben offen, damit die Position geändert oder umgekehrt werden kann, wenn der Markt Optionen abschneidet. Das wahrscheinlichste bei bestätigtem Bullenmarkt ist ein Anstieg mit flachen Korrekturen.
 - Ein wissenschaftlicher Grund unter dem Trade soll mehr Vertrauen geben, Trends zu folgen.
+- Ed Seykotas visueller Trendfolgeeinstieg: Ist der Trend eines langfristigen Charts vom anderen Ende des Raums offensichtlich, wird in dieser Richtung eingestiegen.
+- Zeigt der Preis einen klaren Trend, liegt die Chance einer Fortsetzung für einige Zeit wohl bei bis zu 60 Prozent.
+- Die Turtles handelten den Channel-Breakout, zuerst 20 Tage, später 40 Tage. Ihr Erfolg hing nach der Anmerkung viel stärker vom Position Sizing ab als vom Channel-Breakout selbst.
+- Langfristige Trendfolge mit großem R-Ziel: 40-Tage-Channel-Breakout als Setup, Einstieg nach dem Retracement, Stop knapp darunter, Anfangsziel mindestens 10 R, danach 30 Prozent Retracement. Gewinn in 18 Prozent der Trades, durchschnittlicher Gewinn etwa 23-mal der durchschnittliche Verlust, Erwartungswert 3,32 Dollar, nach Kosten 2,90 Dollar. Die offene Frage ist, wie oft ein 23-R-Gewinn kommt.
+- Der Standard-Trendfolger nutzt einen adaptiven gleitenden Durchschnitt als Einstieg und einen Trailing Stop beim Dreifachen der Volatilität. Durchschnittlicher Verlust 0,5 R, durchschnittlicher Gewinn 2,4 R, etwa 44 Prozent Gewinntrades, Erwartungswert 77,6 Cent, nach Kosten 63 Cent. Die Überschrift nennt 40 Prozent und 2 zu 1.
+- Die meisten langfristigen Trendfolger nutzen Trailing Stops von mehreren durchschnittlichen Tagesspannen, verdienen in 40 bis 50 Prozent der Fälle und haben ein Verhältnis von Gewinn zu Risiko von 2,0 bis 2,5.
+- Das 55-Tage-Breakout mit 21-Tage-Trailing-Stop erzeugt überdurchschnittliche Gewinne, wenn genug Geld da ist. Getestet 1981 bis 1991, zehn Rohstoffe, eine Million Dollar.
 
 ## Regeln und Kriterien
 
@@ -431,6 +479,10 @@ aktualisiert: 2026-12-15
 - Die allgemeine Regel lautet, im Einklang mit dem etablierten Trend zu investieren: bei Aufwärtstrend die Long-Position halten, bei Abwärtstrend die Short-Position halten.
 - Der allgemeine Trend wird mit dem Primary Trend Projector definiert.
 - Trotz Rallys oder Reaktionen in der Gegenrichtung ist anzunehmen, dass der zugrunde liegende Trend, die Linie des geringsten Widerstands, sich wieder durchsetzt.
+- Ein Trendfolger sucht Märkte, die gut trendn: Aktien mit guter relativer Stärke oder Futures, die typischerweise mehrmals im Jahr gute Trends zeigen. Was die Kriterien früher erfüllt hat, wird sie wahrscheinlich wieder erfüllen. Je weniger Kapital man hat, desto wichtiger ist diese Auswahl.
+- Am meisten gewinnt, wer relativ unabhängige Märkte wählt, weil dann eher mindestens ein Markt in einem echten Gewinntrend liegt, als wenn alle Märkte voneinander abhängen. Tom Basso wies darauf hin, dass unter extremen Bedingungen alle Märkte tendenziell korreliert werden; unabhängig ist deshalb das bessere Wort als unkorreliert.
+- Saisonale Muster handeln Landwirtschafts- oder Energieprodukte. Elliott-Wave handelt die Märkte, in denen Elliott Wave am besten zu funktionieren scheint.
+- Gegen einen starken Volatility Breakout soll man nicht positioniert sein. Ein solider Abwärts-Breakout in einem starken Aufwärtstrend zeigt an, dass der Trend vorbei ist und die neue Richtung zu handeln ist.
 
 ## Risiken und Grenzen
 
@@ -467,6 +519,11 @@ aktualisiert: 2026-12-15
 - Viele Indikatoren auf derselben Basis aus Eröffnung, Hoch, Tief, Schluss und Volumen vertiefen die Analyse nicht. Eine Abstimmung vieler Indikatoren wird von der Auswahl der Indikatoren verzerrt.
 - Der technische Handel ist zu wettbewerbsintensiv geworden, um sich allein auf ein einfaches System aus einem oder zwei Indikatoren zu verlassen.
 - Nach Daniel H. Pink bleibt regelbasiertes Trading wichtig, reicht aber nicht mehr; Chartlesen und das Hören der Geschichte, die der Markt erzählt, wie bei Wyckoff und Livermore, sitzen in der rechten Hemisphäre.
+- Der Indikator unterscheidet einen großen profitablen Move nicht von einem kurzen unprofitablen. Sägezähne erzeugen kleine Verluste, die sich summieren und zum Aufgeben verleiten.
+- Die meisten Märkte verbringen viel Zeit ohne Trend. Trendphasen können nur 15 bis 25 Prozent der Zeit ausmachen. Gehandelt werden muss auch dort, damit der große Trend nicht fehlt.
+- Das Ziel des Trendfolgers ist der Mond. Er hatte noch keins dort ankommen sehen. Passt der Markt, bliebe er lebenslang im Trade, sobald die Trendkriterien erfüllt sind. Der Trend endet gewöhnlich irgendwann.
+- Skalper auf dem Floor, Hedger mit passivem ökonomischem Hedge und Daytrader, die zum Tagesende glattstellen müssen, sind Fälle, in denen Trendfolge nicht passt.
+- Am Aktienmarkt sind die Schwierigkeiten, dass manchmal sehr wenige Titel aufwärts trenden und die besten Chancen nur short liegen, dass viele Shorten nicht verstehen und dass die Börsenaufsicht Shorten erschwert: die Aktie muss leihbar sein, und der Short erfolgt auf einem Uptick.
 
 ## Beispiele
 
@@ -479,6 +536,10 @@ aktualisiert: 2026-12-15
 - Paul Tudor Jones erwartete den Black Monday am 19. Oktober 1987, ging short und erzielte an diesem Tag eine enorme Rendite.
 - Im Jahresbeispiel war der Trader an 162 von 252 Tagen im Trend, 64 Prozent, und machte dort 9,8 Prozent. Das Jahr insgesamt brachte 8,9 Prozent.
 - Die Trendwende umfasste 39 Tage, 15 Prozent, und kostete in der Tabelle 2,2 Prozent. Der Fließtext nennt minus 2,4 Prozent. Neuer Trend: 29 Tage, 12 Prozent, plus 2,4 Prozent. Countertrend: 22 Tage, 9 Prozent, minus 1,1 Prozent.
+- Ed Seykota nahm einen Markt in Betracht, wenn der Trend auf dem Chart noch von der anderen Seite des Raums offensichtlich war. Das passte zu den langen Trends der 1960er- und 1970er-Jahre. Das Prinzip gilt, kürzere Kriterien können heute passender sein, weil Trends tendenziell kürzer geworden sind.
+- Bei etwa 3 Punkten durchschnittlicher Tagesvolatilität ist ein 4-Punkte-Move wenig bedeutsam, ein 30-Punkte-Move über etwa einen Monat ist handelbar, und ein 20-Punkte-Move an einem Tag macht das Tagesrauschen von 3 Punkten wenig bedeutsam.
+- Ein Zufallseinstieg mit Stop beim Dreifachen eines exponentiellen 10-Tage-Durchschnitts der Average True Range, nachgezogen nur zugunsten der Position, und mit 1 Prozent Risiko verdiente auf 10 Märkten in 100 Prozent der Läufe Geld, bei 38 Prozent Trefferquote, etwa dem Durchschnitt der Trendfolge. Mit nur einem Kontrakt waren es 80 Prozent der Läufe, inklusive 100 Dollar je Kontrakt Slippage und Kommissionen.
+- Gallacher kritisiert den Systemhandel und zeigt eine einfache Umkehrmethode, die trotz ihrer Mängel 350 Prozent zu bringen scheint. Umkehrsysteme bleiben die ganze Zeit im Markt und haben keine ausgefeilten Ausstiege; Tharp hält eine deutliche Verbesserung für möglich.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -579,3 +640,4 @@ aktualisiert: 2026-12-15
 ## Verwandte Themen
 
 - Mean Reversion
+- Die Saisonanalyse verbindet Angebots- und Nachfrageanalyse mit dem Timingwert der Trendfolge.

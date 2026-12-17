@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Gewinnwachstum
@@ -592,6 +592,10 @@ aktualisiert: 2026-12-13
 - Einzelne Titel mit besonderen Wachstumsmöglichkeiten sind zu kaufen, wenn sie zu vernünftigen Preisen im Verhältnis zur tatsächlichen Leistung zu haben sind.
 - Wo Wachstum allgemein erwartet wird, ist der Preis selten vernünftig.
 - Beruht der Kauf auf Vertrauen in künftiges Wachstum, das die Öffentlichkeit nicht teilt, kann das Geschäft solide und profitabel oder unbegründet und kostspielig ausgehen.
+- O’Neil verlangt beim aktuellen Quartalsgewinn je Aktie einen Anstieg von 70 Prozent gegenüber demselben Quartal des Vorjahres.
+- Beim Jahresgewinn je Aktie verlangt er über die letzten fünf Jahre eine zusammengesetzte Rate von etwa 24 Prozent.
+- Buffett sucht eine konsistente operative Historie und meidet Unternehmen in einem schweren Wandel. Starker Wandel und außergewöhnliche Renditen vertragen sich nach seiner Auffassung nicht.
+- Zu den Fundamentaldaten, die sich vom Preis unterscheiden, gehört die Frage, wie das Geschäft gewachsen ist.
 
 ## Risiken und Grenzen
 

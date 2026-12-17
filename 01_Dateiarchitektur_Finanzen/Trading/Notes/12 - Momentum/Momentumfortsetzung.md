@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Momentumfortsetzung
@@ -68,6 +68,11 @@ aktualisiert: 2026-12-14
 - An einem grünen Balken beschleunigt der Aufwärtstrend, an einem roten ist der Abwärtstrend voll in Gang.
 - Schneller EMA und MACD-Histogramm bleiben oft nur wenige Balken gleichgerichtet, und genau dann läuft der Markt schnell.
 - Im AMZN-Beispiel markiert ein 2-Bar-Force-Index unter null auf dem 5-Minuten-Chart bei steigendem 30-Minuten-Trend eine Welle gegen den Strom und eine Gelegenheit, tiefer zu kaufen.
+- Bewegt sich der Markt schnell in eine Richtung, setzt er diese schnelle Bewegung wahrscheinlicher fort, als etwas anderes zu tun. Ein schnell steigender Markt verlangsamt sich viel wahrscheinlicher zuerst, bevor sich die Richtung groß ändert.
+- Was Techniker Momentum nennen, misst nur die Kursänderung, gewöhnlich des Schlusses, von einem Zeitrahmen zum nächsten. Der Text hält den Namen für irreführend und spricht von Geschwindigkeit, weil das genauer ist.
+- Mehr professionelle Trader nutzen nach dem Text die Geschwindigkeit, die sie Momentum-Indikatoren nennen, als irgendeinen anderen Indikator.
+- Geschwindigkeit null heißt keine Bewegung. Der Geschwindigkeitsindikator läuft von schneller Aufwärts- zu schneller Abwärtsbewegung über die Nulllinie. Wechselt die Geschwindigkeit die Richtung und beginnt in der Gegenrichtung zu beschleunigen, liegt ein mögliches Einstiegssignal vor.
+- Eine starke Bewegung ist ein gutes Zeichen, auf dieser Seite im Markt sein zu wollen. Ein solider Volatility Breakout nach unten in einem starken Aufwärtstrend zeigt an, dass der Trend vorbei ist. Zumindest sollte man nicht gegen einen starken Volatility Breakout gehen.
 
 ## Funktionsweise
 
@@ -79,6 +84,7 @@ aktualisiert: 2026-12-14
 
 ## Anwendung im Trading
 
+- Unter den besten Einstiegen steht ein Indikator, der eine in Trendrichtung zunehmende Geschwindigkeit zeigt.
 
 ## Regeln und Kriterien
 

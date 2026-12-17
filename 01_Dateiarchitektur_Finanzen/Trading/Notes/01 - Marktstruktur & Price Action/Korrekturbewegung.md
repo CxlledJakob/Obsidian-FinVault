@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Korrekturbewegung
@@ -253,6 +253,9 @@ aktualisiert: 2026-12-15
 
 - Märkte laufen nie als Gerade. Das erste Pivot nach dem Bruch ist das erste Zeichen eines Rücklaufs und kann zugleich die äußere Region des neuen Trends markieren.
 - Unter den fünf oft übersehenen Prinzipien, die das Cusp-Modell am Caltech-Experiment zur irrationalen Übertreibung hervorhob, stehen absteigende Preisspitzen, der dissipative Gradient, als Anzeichen des bevorstehenden Rückgangs.
+- Ein Retracement-Setup hat drei Teile: den längerfristigen Trend finden, einen Rücksetzer aus diesem Trend abwarten und dann in Trendrichtung einsteigen, ausgelöst durch ein drittes Signal, etwa die Wiederaufnahme mit einem neuen Hoch.
+- Wyckoff sagte, man solle nicht auf Ausbrüchen kaufen, sondern den Rücksetzer-Test abwarten. Nach einem ausgelösten Trendfolgesignal folgt gewöhnlich ein Rücksetzer, mindestens innerhalb des Tages, und dieser Intraday-Rücksetzer kann ein Einstieg mit niedrigem Risiko sein.
+- Bei etwa 3 Punkten durchschnittlicher Tagesvolatilität kann eine Bewegung von 4 Punkten leicht in das Rauschen zurücklaufen.
 
 ## Voraussetzungen
 
@@ -269,6 +272,12 @@ aktualisiert: 2026-12-15
 - Neue Ratios, die nicht zur Fibonacci-Ratio-Reihe gehören, sind ein Schlüssel zu den Preiszielen von Korrektur und Trend.
 - Die Dynamic Price Strategies bereiten auf die konkreten Preisniveaus für Umkehrungen von Trend und Gegentrend vor, nicht nur auf vorübergehende Unterstützung und Widerstand.
 - Ein wichtiger Teil eines Tradingplans ist, das mögliche Ende einer Korrektur zu erkennen, um einen Trade in Richtung des Trends zu platzieren.
+- Rücksetzer erlauben enge Stops und damit ein hohes Verhältnis von Gewinn zu Risiko. Sie taugen für kurzfristiges Swing-Trading und für langfristiges Positionstrading, sie öffnen einen Markt, den man ursprünglich verpasst hat, und sie öffnen den Wiedereinstieg, nachdem man ausgestoppt wurde.
+- Stalking eines langfristigen Trades kann denselben Rücksetzer auf kürzerer Zeitebene als Setup nutzen.
+- Die empfohlene Oszillatornutzung wartet erst auf ein klares, preisbasiertes Trendsignal, dann auf eine leichte Gegenbewegung, deren Oszillator ein wahrscheinliches Extrem anzeigt, und steigt erst danach wieder in Richtung des vorherigen Trends ein, zum Beispiel wenn der Kurs zum Hoch vor dem Extremoszillator zurückkehrt, bei einem Short zum entsprechenden Tief.
+- Dieser Ablauf ist ein Retracement-Setup und nach der Meinung des Autors der beste Weg, Oszillatoren zu nutzen. Der Stop sitzt am Extrem der Gegenbewegung und kann sehr klein sein.
+- Der Channel-Breakout kann das Setup sein: nach dem Ausbruch auf einem Retracement einsteigen und danach einen weiteren Ausbruch auf einem kürzeren Zeitrahmen handeln.
+- Für ein Retracement-Setup mit Beschleunigung wird direkt nach dem Channel-Breakout eine Verlangsamung gesucht. Sobald sie in Beschleunigung umschlägt, liegt ein Signal mit engem Stop und potenziell sehr hohem R-Multiple.
 
 ## Regeln und Kriterien
 
@@ -400,6 +409,7 @@ aktualisiert: 2026-12-15
 - Eine normale Reaktion vom Gebiet 35 1/2 wäre etwa auf 32, den halben Weg zurück auf 30. Eine Linie von zwei 34ern im Ein-Punkt-Chart bei C-D bestätigt das.
 - Nach dieser Reaktion bleibt die technische Lage schwach: statt leicht zu rallyen, geht der Preis in eine enge Spanne, das Volumen schrumpft beim Rally-Versuch, und bei F liegt ein Apex oder toter Punkt. Drei 33er im Figure Chart sagen dann einen Dip zurück auf 30 voraus.
 - Für eine definitive Position 3 sollen Gründe für einen Rücksetzer von vorzugsweise 4 Punkten vorliegen, weil das ungefähr 10 Prozent Kursschwund erfüllt.
+- Abbildung 7-3 zeigt bei Anleihen einen klaren Ausbruch vom 23. bis 25. Juli, einen leichten Rücksetzer am 28. und 29. Juli und danach am 30. Juli einen Ausbruch auf ein neues Hoch mit sehr niedrigem Risiko. Ein noch besserer Einstieg kann intraday direkt nach dem ersten großen Ausbruch am 23. oder 24. Juli gelegen haben.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Trefferquote
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-14
 
 - Die Trefferquote ist der Anteil der Wetten mit positivem PnL.
 - Die Trefferwahrscheinlichkeit p ist die Wahrscheinlichkeit, mit der die Gewinnauszahlung einer Wette eintritt.
+- Die Zuverlässigkeit ist der Anteil der Gewinner, beim Signaleinstieg der Prozentsatz der Fälle, in denen das Signal nach einem gewählten Zeitabstand profitabel ist.
 
 ## Kernaussagen
 
@@ -152,9 +153,44 @@ aktualisiert: 2026-12-14
 - MacLean, Ziemba und Blazenko (1992) nehmen an, dass Kartenzählen eine Gewinnwahrscheinlichkeit von 51 Prozent erreichbar machen könnte.
 - Die häufigste Systemwette ist Show auf einen Favoriten, und der Anteil gewonnener Wetten liegt bei etwa 59 Prozent, größengewichtet bei 71 Prozent, weil kürzere Quoten häufiger im Geld landen.
 - Show- und Place-Wetten machen etwa 85 beziehungsweise 15 Prozent der Systemwetten aus.
+- Die meisten erfolgreichen Spekulanten haben Trefferquoten von 35 bis 50 Prozent und sind nicht erfolgreich, weil sie Preise gut vorhersagen.
+- Gute Trader verdienen gewöhnlich an weniger als der Hälfte ihrer Trades.
+- Ein gutes System kann langfristig viel Geld verdienen und in 60 Prozent der Fälle verlieren.
+- Die falsche Frage lautet, mit welchen Kriterien man einsteigen solle, um die meiste Zeit recht zu haben. Eine ganze Industrie beantwortet genau diese Frage.
+- Heiße Investmentbücher füllen sich mit Einstiegsstrategien, die 80 Prozent Zuverlässigkeit oder große Gewinne beanspruchen.
+- Der Pitch zu Volatility Breakouts behauptet nach dem Signal eine 80-prozentige Chance, am nächsten Tag Geld zu verdienen.
+- Vorträge über Einstiegssignale mit hoher Wahrscheinlichkeit ziehen die Menge an, und weniger als 1 Prozent lernen dort etwas Wesentliches.
+- Ein Zufallseinstieg liegt bei etwa 50 Prozent, im Allgemeinen zwischen 45 und 55 Prozent. Besser als der Zufall sind 55 Prozent oder mehr, besonders nach 1 bis 5 Tagen.
+- Langfristige Systeme haben gewöhnlich eine Zuverlässigkeit unter 50 Prozent und verdienen nur an 30 bis 50 Prozent der Positionen.
+- Kurzfristig muss die Zuverlässigkeit deutlich über 50 Prozent liegen, weil die Zeit die Gewinne begrenzt. Ausnahmen von dieser Faustregel kommen vor. Möglich sind 50 bis 60 Prozent, die meisten kurzfristigen Systeme liegen selten deutlich über 60 Prozent.
+- Der Weg über große R-Multiples hat wahrscheinlich weniger als 35 Prozent Treffer und kann trotzdem sehr profitabel sein. Im Beispiel ist man nur in 25 Prozent der Fälle richtig.
+- Einstiege hoher Wahrscheinlichkeit, die die meisten Leute wollen, funktionieren mit dem kurzfristigen Handel. Viele davon haben größere Verluste als Gewinne.
+- Bei der Trendfolge kann die Zuverlässigkeit weit unter 50 Prozent liegen und trotzdem Gewinn entstehen, weil die durchschnittlichen Gewinntrades viel größer sind als die Verlusttrades.
+- Ein Einstieg, der nur 40 Prozent Gewinner erzeugt, kann genügen, wenn Ausstieg und Positionsgröße verstanden sind.
+- Ein Daytrading-System mit Zuverlässigkeit unter 50 Prozent und deutlich größeren Gewinnen als Verlusten brachte sehr hohe Renditen.
+- Trendphasen machen möglicherweise nur 15 bis 25 Prozent der Zeit aus.
+- Die erste Schlüsselvariable, die Zuverlässigkeit, ist die Zahl der Gewinntrades geteilt durch alle Trades und wird auch Hit Rate genannt. Bei 10 Aktientrades mit 6 Gewinnern beträgt sie 60 Prozent; sie ist der Anteil der Zeit, in dem man mit dem System recht hat.
+- Die meisten Trader richten ihre Aufmerksamkeit auf dieses Rechtbehalten und blenden die anderen fünf Variablen aus.
+- Der Schlüsselfaktor für den Wert eines Systems ist der Erwartungswert je riskiertem Dollar, nicht die Gewinnwahrscheinlichkeit. Menschen suchen dennoch Einstiege mit hoher Trefferquote, und solche Systeme gehen oft mit großen Verlusten und negativem Erwartungswert einher.
+- Die Gewinnquote ist umgekehrt proportional zur Länge der Verlustserien. Die maximale Zahl aufeinanderfolgender Verluste über 1.000 Versuche lässt sich aus der Gewinnquote schätzen, der wahre Wert bleibt unbekannt.
+- 95 Prozent oder mehr der Leute, die Handelssysteme entwerfen, suchen vor allem ein großartiges Einstiegssignal. Trader berichten von kurzfristigen Systemen mit 60 Prozent Zuverlässigkeit oder besser und wundern sich, warum sie kein Geld verdienen.
+- Eine hohe Gewinnquote kann einen negativen Erwartungswert haben. Sehr wenige Einstiegstechniken schlagen einen einfachen Zufallseinstieg, einen Münzwurf zu einem zufälligen Zeitpunkt für long oder short.
+- Der beste Weg, die Chancen zu verbessern, ist sicherzustellen, dass der Markt sich schon in der erwarteten Richtung bewegt, bevor man einsteigt.
+- LeBeau und Lucas prüften Einstiegssignale historisch mit dem einzigen Ausstieg am Schluss nach 5, 10, 15 und 20 Tagen und verglichen den Anteil der Gewinntrades mit einem Zufallseinstieg. Die meisten Indikatoren waren nicht besser als der Zufall, darunter alle Oszillatoren und verschiedene Kreuzungen gleitender Durchschnitte.
+- Die Zuverlässigkeit des Zufallseinstiegssystems lag bei etwa 38 Prozent. Ohne Kosten und ohne Stop hätte sie bei 50 Prozent liegen sollen. Die 12 Prozentpunkte zusätzliche Verluste kamen von Transaktionskosten und von dem Stop, obwohl er weit war.
+- Ein engerer Stop senkt die Zuverlässigkeit weiter. Man muss viel mehr Trades machen, um einen Gewinn zu erzielen. Wer viele kleine Verluste nicht erträgt, scheitert an engen Stops.
+- Die Strategie mit engem Stop erzeugt regelmäßig drei bis fünf Verluste in Folge. Viele Leute ertragen das nicht.
+- Die waagerechte Achse der Erwartungswertgrafik ist die Zuverlässigkeit, der Prozentsatz der Gewinntrades.
+- Die meisten Trendfolger verdienen in 40 bis 50 Prozent der Fälle Geld. Liegt die Zuverlässigkeit über 50 Prozent und das Verhältnis von Gewinn zu Risiko bei 3 oder besser, kann ein höherer Prozentsatz des Eigenkapitals ziemlich sicher riskiert werden.
+- Für den Rest des Kapitels wird angenommen, dass jeder Trade im Portfolio beim Einstieg dieselbe Erfolgschance hat. Lässt sich erkennen, dass manche wahrscheinlicher gelingen, bekommen diese mehr Einheiten.
+- Ist die Gewinnwahrscheinlichkeit unter 50 Prozent, können Verlustserien beim Martingale erheblich werden. Kasinos rechnen mit solchen Serien.
 
 ## Funktionsweise
 
+- Beim reinen Test der Einstiegszuverlässigkeit gibt es keine Stops und keine Transaktionskosten. Die Zuverlässigkeit soll vor diesen Zusätzen deutlich besser als der Zufall sein.
+- Stops senken die Zuverlässigkeit, weil ein Teil der profitablen Trades mit Verlust ausgestoppt wird. Transaktionskosten senken sie ebenfalls.
+- Eine Ausgangszuverlässigkeit von 60 Prozent fällt mit Stop und Transaktionskosten wahrscheinlich auf 50 bis 55 Prozent.
+- Die Falsch-positiv-Rate ist der Anteil der Fälle, in denen das Konzept vorliegt, ohne dass ein guter Move folgt.
 
 ## Voraussetzungen
 
@@ -174,12 +210,16 @@ aktualisiert: 2026-12-14
 - Bei sonst gleichen Bedingungen ist eine Regel der technischen Analyse, die in 52 Prozent der Fälle erfolgreich ist, weniger wertvoll als eine, die in 70 Prozent der Fälle funktioniert.
 - Der Swing Entry sollte eine höhere Trefferquote haben als der Trailing-One-Bar-Entry, bei gewöhnlich größerem Kapitaleinsatz.
 - Ein Einstieg sehr bald nach der Momentumumkehr der kleineren Zeitebene kann eine niedrigere Trefferquote haben, dafür einen kleineren Einsatz.
+- Wirkt ein Einstieg am Ende von 20 Tagen in 60 Prozent oder mehr der Fälle zuverlässig, sieht das vielversprechend aus. Ein Schutzstop senkt diese Zuverlässigkeit, weil ein Teil der Signale den Stop unterschreitet und danach wieder profitabel würde. Ein nachgezogener Stop senkt sie noch einmal.
+- Ein gutes Trendfolgesystem hat gewöhnlich eine Zuverlässigkeit unter 50 Prozent. Die meisten Trendfolgesysteme verdienen an wenigen guten Trades je Jahr, und die guten Systeme konzentrieren sich auf hohe R-Multiples.
+- Ein Schluss im oberen Teil der Tagesspanne hat eine Zuverlässigkeit von 70 bis 80 Prozent für eine weiter reichende Eröffnung in derselben Richtung am nächsten Tag; das Umgekehrte gilt ebenfalls. Die Wahrscheinlichkeit, in dieser Richtung auch zu schließen, ist viel niedriger. Nach einem Trendtag, Eröffnung an einem Extrem und Schluss am anderen, ist die Umkehrwahrscheinlichkeit noch größer.
 
 ## Risiken und Grenzen
 
 - Der häufigste Induktionsfehlschluss ist die voreilige Verallgemeinerung aus zu wenigen oder qualitativ schlechten Belegen; Regelstudien mit nur wenigen erfolgreichen Signalen gehören vermutlich dazu.
 - Es wird viele Setups geben, die gar nicht ausgeführt werden, und viele Verluste, bei denen der Markt sofort dreht und den Trade ausstoppt. Die Verluste sollen dann relativ klein bleiben.
 - Anleger bevorzugen mehr Gewinn- als Verlustwetten und lesen das als stabilen Prozess. Dieser Schluss ist ohne die Beträge unzureichend.
+- Weniger als 20 Prozent der Marktteilnehmer haben überhaupt ein System, das den Handel leitet.
 
 ## Beispiele
 
@@ -213,6 +253,26 @@ aktualisiert: 2026-12-14
 - Von 94 Show-Wetten mit erwarteter Rendite mindestens 1,20 landeten 52 im Geld, also 55 Prozent; von 59 zusätzlich gewählten lagen 39 im Geld, also 66 Prozent.
 - Über alle ausgewerteten Bahnen wurden 312 von 531 Wetten gewonnen, 59 Prozent, größengewichtet 71 Prozent.
 - In Aqueduct lagen 55 Prozent der Wetten und größengewichtet 65 Prozent im Geld, in Santa Anita 59 und 69 Prozent, in Exhibition Park 1978 56 und 72 Prozent, 1980 73 und 77 Prozent, an den Derby-Tagen 89 und 96 Prozent.
+- Der Devisenhändler verdiente an 75 Prozent seiner Trades, bei etwa gleich großen Gewinnen und Verlusten.
+- Rinderpreise im April lagen höher als im März in 67 Prozent der Fälle und höher als im Mai in 80 Prozent der Fälle.
+- Von acht bis zehn Prognosen einer großen Preisänderung in einem typischen Jahr treten wahrscheinlich nur sechs oder sieben ein.
+- Ein Muster in 14 der letzten 15 Jahre ist nicht notwendig gültig. Ein höherer Preis in 13 der letzten 14 Jahre an einem Kalendertag ist eine Korrelation, die Computer immer finden.
+- Im ersten Murmelspiel gewinnt man etwa 60 Prozent der Züge, der Erwartungswert ist nur 20 Cent je Dollar. Im zweiten gewinnt man nur 36 Prozent der Züge, der Erwartungswert ist 78 Cent, fast viermal so hoch bei gleichem Opportunity-Faktor.
+- Ein System mit 90 Prozent Gewinnern und 10 Prozent Verlierern, durchschnittlicher Gewinn 275 Dollar, durchschnittlicher Verlust 2.700 Dollar, hat die Erwartung minus 22,5 und verliert am Ende das Kapital.
+- Das Beispielsystem über zwei Jahre hat 60 Gewinner von 103 Trades, also 58,3 Prozent, und 43 Verlierer, also 41,7 Prozent. Ohne Scratch-Trades wurde an 36 von 90 Trades Geld verdient, also an 40 Prozent.
+- Freds System macht in 45 Prozent der Trades Geld, Ethels in 55,6 Prozent. Je riskiertem Dollar liegt Ethel bei 84 Cent und Fred bei 78 Cent; mal Gelegenheiten über ein Jahr liegt Fred bei 42,12 Dollar und Ethel bei 15,12 Dollar.
+- Gegen den Erwartungswert gesetzt liegt man in 64 Prozent der Fälle richtig, hat eine Gewinnserie von 10 Trades und verliert 37 Prozent des Startkapitals.
+- Über 1.000 Versuche im 60-Prozent-Spiel kann man leicht 10 Verluste in Folge haben. Drei Verluste in Folge haben etwa eine Chance von eins zu fünf.
+- Das Zufallseinstiegssystem mit nachgezogenem Dreifach-Volatilitäts-Stop hatte eine Zuverlässigkeit von 38 Prozent, etwa der Durchschnitt eines Trendfolgesystems. Es verdiente in 80 Prozent der Läufe mit einem Kontrakt und in 100 Prozent der Läufe mit einem 1-Prozent-Risikomodell.
+- Ein Elliott-Wave-Experte lag bei etwa 70 Prozent seiner Ideen richtig, aber nur 30 Prozent seiner Trades verdienten Geld. Ein sehr enger Stop warf ihn häufig hinaus, sodass er drei- oder viermal einsteigen musste; danach war er oft zu nervös für einen neuen Einstieg und verpasste die Bewegung.
+- Gallachers einfache Umkehrmethode scheint trotz ihrer Schwächen 350 Prozent Rendite zu machen. Umkehrsysteme halten einen die ganze Zeit im Markt und haben keine ausgefeilten Ausstiege.
+- Fünf Verlierer zu 100 Dollar und ein Gewinner von 2.000 Dollar: richtig in weniger als 17 Prozent der Fälle, Gewinn 1.500 Dollar vor Kosten. Die meisten Leute hätten mit dieser Trefferquote ein Problem.
+- Im Beispiel mit Stop von 1 Dollar ist man einmal von sechs Mal richtig und macht trotzdem 1.500 Dollar netto vor Kommissionen.
+- Mit dem weiten Stop von 600 Dollar kann derselbe erwartete Move ein einzelner Trade sein, der gar nicht ausgestoppt wird, statt sechs Trades mit weniger als 17 Prozent Trefferquote.
+- Trader 1 verdient in 18 Prozent der Trades Geld. Die Überschrift des Standard-Trendfolgers nennt 40 Prozent Zuverlässigkeit, die Rechnung etwa 44 Prozent.
+- Trader 3 muss in mindestens 60 Prozent der Fälle recht haben. Das Gewinnziel beim 0,6-Fachen der Average True Range wird in mindestens 60 Prozent der Fälle erreicht.
+- Der Market Maker bekommt den Spread in etwa 90 Prozent der Fälle, hat in 5 Prozent kleine Verluste und in 5 Prozent die großen Verluste.
+- Im Vince-Spiel bleibt die Gewinnchance nach drei Verlusten 60 Prozent. Zu glauben, ein Gewinn sei jetzt fällig, ist die Spielerfehlannahme. Die Chance von vier Verlusten in Folge ist 0,0256.
 
 ## Unterschiedliche Quellenpositionen
 

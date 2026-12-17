@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Standardabweichung
@@ -431,6 +431,8 @@ aktualisiert: 2026-12-15
 - k = 1 und k = 2 bezeichnen die Schwellen von einer und zwei Standardabweichungen und werden mit Wahrscheinlichkeiten von 84 und 98 Prozent gleichgesetzt, dass das Vermögen über dem Start liegt.
 - ln(V(f)/V_0) ist normalverteilt mit Varianz s² f² t.
 - Thorps Partnership hatte über 28,5 Jahre eine Standardabweichung von etwa 6 Prozent bei etwa 20 Prozent Jahresrendite.
+- Bei normalverteilten Kursen erfasst eine Standardabweichung der Kursänderung in jede Richtung etwa 67 Prozent der Kurse, zwei Standardabweichungen etwa 97 Prozent.
+- Weil Marktkurse nach rechts schief sind, wird die erste Standardabweichung um etwa 10 Prozent und die zweite um etwa 20 Prozent korrigiert.
 
 ## Funktionsweise
 
@@ -508,6 +510,9 @@ aktualisiert: 2026-12-15
 - Die Adopterkategorien des Lebenszyklusmodells entstehen, indem von der mittleren Adoptionszeit Standardabweichungen abgetragen werden. Die Zeit, zu der ein Einzelner eine Innovation annimmt, ist stetig und wird in fünf Kategorien geteilt.
 - Innovatoren umfassen 2,5 Prozent, frühe Adopter 13,5 Prozent, die frühe Mehrheit 34 Prozent, die späte Mehrheit 34 Prozent und die Nachzügler 16 Prozent.
 - Die Teilungsmarken der Abbildung liegen bei x minus 2 Standardabweichungen, x minus einer Standardabweichung, beim Mittel x und bei x plus einer Standardabweichung.
+- 68 Prozent der Variabilität liegen zwischen plus und minus einer Standardabweichung, sodass 16 Prozent jenseits einer Standardabweichung von 10 Prozent liegen.
+- 95 Prozent liegen zwischen plus und minus zwei Standardabweichungen, sodass 2,5 Prozent außerhalb liegen.
+- 99 Prozent liegen zwischen plus und minus drei Standardabweichungen, sodass 0,5 Prozent schlechter sind als minus drei Standardabweichungen.
 
 ## Voraussetzungen
 
@@ -546,6 +551,11 @@ aktualisiert: 2026-12-15
 - Die annualisierte Sharpe Ratio ist die Wurzel aus 252 mal das Mittel der Tages-P&L, geteilt durch die Standardabweichung der Tages-P&L.
 - Ist die prognostizierte lokale Volatilität größer als die tatsächliche, werden die aktuellen Einstiege konservativ: weniger Trades, und jeder mit höherer erwarteter Rendite. Läuft der Trend weiter gegen das Modell, mindert das die Verluste.
 - Bei unverändertem lokalem Mittel sind Änderungen der Volatilität kein Problem. Passt sich die Volatilitätsprognose langsam an, entstehen Opportunitätskosten in Form entgangener Gewinne.
+- Cynthia Kase prägte den Dev-Stop in Trading with the Odds und widmet ihm ein Kapitel. Dev-Stop ist ein urheberrechtlich geschützter Indikator von Cynthia A. Kase.
+- Nützlich als Stop ist die Standardabweichung der Average True Range. Man nimmt die Average True Range der letzten 30 Tage und ihre Standardabweichung. Eine Stufe ist diese Average True Range plus eine Standardabweichung plus 10 Prozent Korrektur, eine andere plus zwei Standardabweichungen plus 20 Prozent.
+- Für Ken Roberts’ 1-2-3-Methode nennt der Text als statistische Extreme unter anderem das Dreifache der Average True Range und die Average True Range plus das Dreifache der Standardabweichung der Average True Range, außerdem einen Dev-Stop.
+- Kaufman meint mit Risiko die annualisierte Standardabweichung der Equity-Änderungen und mit Belohnung die annualisierte zusammengesetzte Rendite. Bei gleichen Renditen wählt der rationale Investor das niedrigere Risiko.
+- Das Worst-Case-Risiko wird über die Standardabweichung des Risikos auf dem gewählten Hebel kontrolliert. Bei 40 Prozent Rendite und 10 Prozent als einer Standardabweichung der Drawdowns besteht in einem Jahr eine Chance von 16 Prozent auf einen Drawdown von 10 Prozent, von 2,5 Prozent auf 20 Prozent und von 0,5 Prozent auf 30 Prozent.
 
 ## Regeln und Kriterien
 
@@ -581,6 +591,7 @@ aktualisiert: 2026-12-15
 - Die Bestimmung von σ und µ für alternative Anlagen wie Immobilien oder Private Equity ist erheblich schwierig. Wertpapierrenditen lassen sich über die Fiktion einer jährlichen Haltedauer gegen Indexrenditen regressieren. Bei alternativen Anlagen geht das nicht auf dieselbe Weise.
 - Bei einer stetigen Verteilung hat ein einzelner Punkt keine Wahrscheinlichkeit, sodass P(X ≤ x) = P(X < x) und P(X > x) = 1 − P(X ≤ x).
 - Die Wurzel-der-Zeit-Skalierung ist praktisch verbreitet, doch empirische Risikofaktoränderungen stützen weder die Gauß-Annahme noch die iid-Annahme. Die wahre Skalierung kann stark von √h abweichen.
+- Kaufman nimmt an, dass die Renditen normalverteilt sind. Weil die Marktpreise nicht normalverteilt sind, müssen die Renditen es auch nicht sein.
 
 ## Beispiele
 
@@ -937,3 +948,4 @@ aktualisiert: 2026-12-15
 - Standardabweichungsbänder
 - Volatilität ist das Maß der Bewegung einer Datenreihe und verweist im Glossar auch auf die Standardabweichung.
 - Neben Varianz und Standardabweichung misst die mittlere absolute Abweichung die Streuung um die mittlere Rendite: Summe der Beträge der Abweichungen vom Mittelwert, geteilt durch n. Im Beispiel mit 24 Monaten ist diese Summe 74,6 und die mittlere absolute Abweichung 3,1 Prozent.
+- Der Dev-Stop von Cynthia Kase ist ein Stop-Loss-Kriterium, das von der Standardabweichung der Preisbewegung abhängt.

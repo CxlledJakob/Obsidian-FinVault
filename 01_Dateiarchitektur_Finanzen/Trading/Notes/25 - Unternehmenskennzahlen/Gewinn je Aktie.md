@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Gewinn je Aktie
@@ -325,6 +325,9 @@ aktualisiert: 2026-12-13
 - Zusätzliche Durchschnittszahlen werden, um Zeit zu sparen, nur für die Bahnen berechnet, die der Analyst nach dem Standardformular zur weiteren Prüfung auswählt. In einer intensiven Studie sind Durchschnittsergebnisse genauer zu prüfen.
 - Das Gewicht von laufendem Ergebnis, Siebenjahresdurchschnitt und Trend entscheidet allein das Urteil des Analysten. Er hat zu einem Schluss naturgemäß mehr Vertrauen, wenn er sich auf allen drei Ebenen bestätigt.
 - Der Nettogewinn ist um bekannte Verzerrungen zu berichtigen, einschließlich nicht ausgeschütteter Tochtergewinne oder -verluste. Wirkt er irreführend und lässt er sich nicht hinreichend berichtigen, ist er nicht als Vergleichsbasis zu verwenden.
+- Im CANSLIM-Modell von William O’Neil steht C für den aktuellen Gewinn je Aktie. Das Kriterium ist ein Anstieg von 70 Prozent gegenüber demselben Quartal vor einem Jahr.
+- A steht für den Jahresgewinn je Aktie. Über die letzten fünf Jahre soll die zusammengesetzte Rate etwa 24 Prozent betragen.
+- Unter den Geschäftsdaten, die sich von den Kursdaten unterscheiden, nennt der Text den Gewinn je Aktie, neben Buchwert, Umsatz, Gewinnmargen, Owner Earnings, Zahl der ausstehenden Aktien und der Frage, wie das Geschäft gewachsen ist.
 
 ## Risiken und Grenzen
 

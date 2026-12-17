@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Angebot und Nachfrage
@@ -18,6 +18,7 @@ aktualisiert: 2026-12-15
 
 ## Kurzdefinition
 
+- Fundamentalanalyse im Futurehandel ist die Nutzung tatsächlicher und erwarteter Beziehungen von Angebot und Nachfrage, um Richtung und Ausmaß künftiger Preisänderungen vorherzusagen.
 
 ## Kernaussagen
 
@@ -345,6 +346,19 @@ aktualisiert: 2026-12-15
 - Das Hauptgewicht liegt auf der Fähigkeit, die relative Kraft der Kauf- und Verkaufswellen zu beurteilen und so die beherrschenden Kräfte hinter einer Marktbewegung zu erfassen.
 - Balken- und Point-and-Figure-Charts dienen dazu, die Beziehung von Preisspanne und Volumen zwischen vergleichbaren Wellen von Kauf und Verkauf zu beurteilen.
 - In der Markup-Phase ist die Absicht des Composite Man, das gesamte darüber liegende Angebot angebotener Aktien aufzunehmen und mit schnellen Anstiegen über alle bisherigen Hochs eine öffentliche Gefolgschaft anzuziehen.
+- Fundamentalanalyse sagt die Preisrichtung vorher, Nachrichten folgen der Preisrichtung. Gemeldet wird die Nachricht, die zur Richtung der Preise an diesem Tag passt.
+- Anstehende Nachrichten bewegen einen Markt länger und weiter als die schließlich gemeldete Nachricht. Die Antizipation bullischer Nachrichten kann einen Markt Wochen oder Monate tragen. Wird die bullische Nachricht gemeldet, kann der Markt in die Gegenrichtung laufen. Dieselbe Logik gilt für bärische Nachrichten. Daher die alte Regel, das Gerücht zu kaufen und die Tatsache zu verkaufen.
+- Nachfrage ist der Treiber langer, anhaltender Aufwärtstrends, die sich für große Gewinne leicht handeln lassen. Nachfragegetriebene Märkte erlauben langfristige Trades mit ungewöhnlich hoher Profitabilität.
+- Märkte steigen auch wegen Angebotsknappheit, aber solche Rallyes sind oft kurzlebig, und die langfristigen Preisprognosen in Knappheitsmärkten werden im Allgemeinen überschätzt. Gesucht werden nachfragegetriebene Märkte.
+- Jährliche Ereignisse erzeugen jährliche Zyklen von Angebot und Nachfrage: das Wetter, die US-Einkommensteuer am 15. April, schrumpfende Getreidevorräte nach der Ernte, steigende Heizölnachfrage vor der Kälte und Geldliquidität, die bei der Steuerzahlung sinkt und steigt, wenn die Federal Reserve die Mittel zurückführt.
+- Die Zusammenfassung nennt die Fundamentalanalyse die tatsächliche Analyse von Angebot und Nachfrage im Markt. Viele Akademiker halten sie für die einzige Art, zu handeln.
+- Das Konzept liefert typischerweise ein Kursziel. Die eigene Analyse oder die eines Experten kann keinen Bezug dazu haben, was die Preise tatsächlich tun.
+- LeBeau gibt sieben Hinweise und behandelt die Fundamentalanalyse nur für Futures, nicht für Aktien. Das folgt in späteren Kapiteln.
+- Die Saisonanalyse beruht darauf, dass bestimmte Produkte zu manchen Zeiten im Jahr fundamental höher und zu anderen Zeiten niedriger bepreist sind. Sie verbindet die Angebots-Nachfrage-Analyse mit dem Timingwert der Trendfolge.
+- Für jede gefundene saisonale Tendenz soll ein gültiger Grund sichergestellt sein.
+- Fundamentalanalyse liefert Bedingungen, die bei günstiger Lage einen Einstieg auf der Long- oder Short-Seite nahelegen. Der Markt kann wegen der Angebots- und Nachfrageverhältnisse über- oder unterbewertet sein.
+- Fundamentale Daten geben kein Timing. Sie zeigen nur, dass die Bedingungen für einen späteren Einstieg reif sind; die tatsächliche Bewegung kann Monate nach diesem Signal ausbleiben.
+- Ein Fundamental-Setup kann Statistiken zur Sojabohnenernte und zur neuen Auslandsnachfrage sein, bei einer Aktie die Kundenakzeptanz eines neuen Produkts oder der Erfolg interner Kostensenkungen.
 
 ## Funktionsweise
 
@@ -373,6 +387,7 @@ aktualisiert: 2026-12-15
 - Auf der Long-Seite ist sie da, wenn plötzliche und nachdrückliche Nachfrage auf dem Tape oder auf den Charts eine unwiderstehliche Hebekraft zeigt.
 - Am Ex-Dividende-Tag im Bärenmarkt kommen zusätzliche Angebote von Haltern, die nur die Dividende mitnehmen wollten. Die Aktie verliert dann oft mehrere Punkte über den Dividendenbetrag hinaus und fällt schneller als der durchschnittliche Trend.
 - Im Bullenmarkt wird die Dividende im Kurs häufig innerhalb eines oder zweier Tage nach dem Ex-Tag wieder hereingeholt. Auf die Dauer gehen diese Gewinne im durchschnittlichen Trend auf. Der Kauf nur der Dividende wegen bleibt ein Glücksspiel auf die fast sofortige Aufholung.
+- Ein Channel-Breakout lässt sich an ein Setup koppeln, das starke Fundamentaldaten verlangt, etwa einen hohen Gewinn je Aktie bei einer Aktie oder ein starkes Zeichen der Nachfrage bei dem betrachteten Rohstoff.
 
 ## Regeln und Kriterien
 
@@ -384,9 +399,13 @@ aktualisiert: 2026-12-15
 - Knappheit hebt den Preis, ein Massenangebot drückt ihn. Deshalb wird ein großer Block nicht in einer Order verkauft.
 - Ein normaler Teilrückgewinn von weniger als der Hälfte eines Rückgangs von 14 Punkten vom Hoch 173 sind fünf oder sechs Punkte im Durchschnitt, etwa auf 164 oder 165. Halbwegs waren es hier 7 Punkte vom Tief.
 - Nach einem Rückgang von 19 Punkten soll eine echte Rallye 7 oder 8 Punkte vom Tief betragen. Halbwegs wären etwa 9 1/2 Punkte.
+- Bevor ein Bericht als bullisch oder bärisch gilt, müssen die Erwartungen bekannt sein und der Bericht in diesen Kontext gesetzt werden. Die erste Reaktion ist oft übertrieben oder falsch. Dem Markt ist Zeit zum Verdauen zu geben.
+- Mit dem fundamentalen Szenario ist Geduld nötig. Die technischen Indikatoren sollen sagen, wann der Markt in die erwartete Richtung zu trenden beginnt. Das Ziel ist nicht, als Erster die richtige Prognose zu haben. Wochen oder Monate Warten können nötig sein. Zu frühes Handeln kann eine richtige Prognose in einen Verlusttrade drehen.
+- Buffett sucht Unternehmen, die die Preise regelmäßig anheben können, ohne Geschäft zu verlieren. Das können nur Produkte oder Dienste, die gebraucht und gewünscht sind, keinen nahen Ersatz haben und keine Probleme mit Regulierung haben.
 
 ## Risiken und Grenzen
 
+- Selbst die beste Fundamentalanalyse bleibt schmerzhaft ungenau. Sie sagt im besten Fall nur Richtung und grobe Größenordnung, selten den Beginn und selten, wie weit die Preise genau laufen.
 
 ## Beispiele
 
@@ -405,6 +424,14 @@ aktualisiert: 2026-12-15
 - Schweres Volumen Ende Juli und Anfang August 2005 zeigte erheblichen Aufwand und eine Gefolgschaft der Bären. Der bärische Rückgang setzte sich nicht fort und wurde Ende August von einer Rally umgekehrt.
 - Der sehr flache Rückgang bis Mitte September 2005 bei nachlassendem Volumen zeigte, dass die Bären erschöpft waren oder die Kontrolle verloren und die Bullen die Oberhand gewannen.
 - Von Punkt 1 nach Punkt 2 stieg der Markt scharf auf ausweitendem Volumen, mit höheren Tiefs und höheren Hochs im Trendkanal. Beides war bullische Aktion, im Rückblick mit dem Vorteil des Wissens hinterher.
+- Ein Erntebericht, der die Sojabohnenernte 10 Prozent kleiner als im Vorjahr zeigt, wirkt auf den ersten Blick bullisch. Hatten Händler und Analysten 15 Prozent weniger Bohnen erwartet, können die Preise auf den bullischen Bericht stark fallen.
+- Heizöl zur Lieferung im Januar, Muster 1982 bis 1996: Nachfrage und Preise sind im Juli typischerweise niedrig. Mit der Antizipation kühleren Wetters steigt die Nachfrage nach künftigem Inventar. Der Preisanstieg gipfelt oft schon vor dem kältesten Wetter, weil die erwartete Nachfrage realisiert ist, die Raffinerien hochfahren und der Markt die künftige Inventarliquidation in den Blick nimmt.
+- Benzin für August, Muster 1986 bis 1995: Die Preise liegen im Winter bei schlechteren Fahrbedingungen tendenziell tiefer. Zur Antizipation der Sommerfahrsaison steigt die Nachfrage nach künftigem Inventar. Zum Memorial Day haben die Raffinerien genug Anreiz, diese Nachfrage zu bedienen.
+- Bei Kupferknappheit wird der nahe Kontrakt gekauft und der ferne verkauft, weil in Knappheitszeiten die nahen Preise über die fernen steigen. Das heißt Backwardation.
+- Cash-and-Carry bei gut versorgten Basis- und Edelmetallen nimmt das Metall im Lager an und liefert es später wieder aus, wenn der Preisanstieg den Zinssatz dieser Zeit übersteigt. Liegt der Zins über der Rendite oder wird die Rendite negativ, lohnt die Strategie nicht.
+- Nach Gallacher sind die jährlichen Angebotsschwankungen die großen Beweger bei Mais. Mais aus den USA ist das Hauptfutter der Schweineproduktion, wird überwiegend im Inland verbraucht, und nur etwa 25 Prozent werden exportiert. Die Nachfrage ist ziemlich konstant, also bestimmen die Angebotsschwankungen den Wert.
+- Frühere schlechte Maismärkte wurden durch große Übertragslager aus früheren Ernten abgefedert. Ist dieser Übertrag historisch niedrig, kann eine schlechte Ernte die Preise auf sehr hohe Niveaus treiben. Die entscheidenden fundamentalen Setups für Mais sind der Übertrag und das Angebot der neuen Ernte.
+- Präzise Setups lassen sich aus Fundamentaldaten nur schwer gewinnen. Was bleibt, ist eine Tendenz, neutral, bullisch oder bärisch, aus Informationen, die je Markt verschieden sind. Das eigentliche Setup ist die Meinung, die man nach dem Ansehen der Daten bildet.
 
 ## Unterschiedliche Quellenpositionen
 

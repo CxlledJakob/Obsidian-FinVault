@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Kapitalerhalt
@@ -347,6 +347,22 @@ aktualisiert: 2026-12-15
 - Trader mit ernsthaften persönlichen Problemen bringen diese in den Markt und können nicht erfolgreich handeln.
 - Viele verdienen irgendwann viel und geben es zurück, weil sie den Markt benutzen, um sich etwas zu beweisen, das mit dem Handel nichts zu tun hat. Sie steigern den Handel dramatisch oder versuchen, den Markt in die Ecke zu treiben, wie die Hunts bei Silber, scheitern, verlieren alles und werden aus dem Markt gedrängt.
 - Wer sich nach Anfangserfolg für größer als die Märkte hält, verliert durch den Markt das meiste oder das ganze Kapital.
+- Der schützende Stop ist die Stelle, an der ausgestiegen wird, um Kapital zu bewahren, weil das Konzept nicht zu arbeiten scheint.
+- Fehlt ausreichendes Kapital, lässt sich keine angemessene Positionsgröße praktizieren. Das ist ein wesentlicher Bestandteil eines erfolgreichen Systems, und die meisten Leute ignorieren ihn.
+- Viele verlieren Geld, weil sie für die Art des Handels oder Investierens, die sie betreiben, nicht genug Geld haben.
+- Ist der Positionsgrößen-Algorithmus unpassend, geht man pleite, ob Pleite als Verlust von 50 Prozent des Kapitals oder als Verlust des gesamten Kapitals definiert wird. Passt die Positionsgröße zu Kapital, System und Zielen, lassen sich die Ziele in der Regel erreichen.
+- Jedes System braucht einen Disaster-Stop, also einen Ausstieg, der das Kapital erhält. Er gehört zu den wichtigsten Kriterien eines Systems.
+- Ist das Anfangskapital zu klein, können wenige Verlusttrades es zerstören, und das Spiel ist zu Ende. Bei sonst gleichen Variablen schützt mehr Startkapital stärker.
+- Auch ein System mit hohem positivem Erwartungswert kann Geld verlieren. Wer auf einen Trade zu viel riskiert und verliert, hat danach Mühe, sich zu erholen, und wird das wahrscheinlich auch haben.
+- Der Schutzstop ist wie eine rote Ampel. Man kann sie überfahren, kommt aber wahrscheinlich nicht schnell oder sicher ans Ziel.
+- Der Worst-Case-Ausstieg, der das Kapital erhalten soll, wird vor dem Einstieg festgelegt.
+- William O’Neil: Das ganze Geheimnis des Gewinnens an der Börse ist, so wenig wie möglich zu verlieren, wenn man nicht recht hat.
+- Jesse Livermore: Anleger sind die großen Spieler. Sie gehen eine Wette ein, bleiben dabei, und wenn sie falsch läuft, verlieren sie alles.
+- Die zwei Hauptfunktionen des Schutzstops sind, den wahrscheinlichen Maximalverlust der Position als R festzulegen und einen Maßstab für die späteren Gewinne zu setzen.
+- Die primäre Aufgabe ist ein Plan, der Gewinne als große Vielfache des Anfangsrisikos R erzeugt.
+- Ein vollständiges System enthält einen Worst-Case-Disaster-Stop, der das Kapital erhalten soll.
+- Neben diesem Stop hat ein vollständiges System Setup, Einstiegssignal, Gewinnausstieg und Positionsgrößenalgorithmus.
+- Trading heißt, long oder short zu eröffnen und entweder mit erheblichem Gewinn zu schließen oder die Verluste kurz abzuschneiden, wenn der Trade nicht aufgeht.
 
 ## Funktionsweise
 
@@ -480,6 +496,11 @@ aktualisiert: 2026-12-15
 - Ein schneller Rückzug, wenn die gewählte Beute zu groß und zu stark ist, erhält die Möglichkeit, an einem anderen Tag wieder zu handeln. Wichtig ist, bis zur nächsten Gelegenheit keinen Boden zu verlieren.
 - Trailing Stops unter früheren wichtigen Wendepunkten bei Longs und über ihnen bei Shorts sind für die Wyckoff-Risikokontrolle wesentlich.
 - Bei einem Stressor, der die Leistung um etwa 10 Prozent drückt, ist vom Handel fernzubleiben, bis der Stress beseitigt ist. Aus Breakeven wird dann sonst ein Verlust, aus einer profitablen Leistung leicht Breakeven oder Verlust.
+- Zur Bestandsaufnahme gehört, wie viel Kapital vorhanden ist, wie viel davon Risikokapital ist und wie gut Verluste ertragen werden.
+- Für jede ausgedachte Katastrophe werden mehrere Pläne entwickelt, im Kopf festgelegt und geprobt. Erst wenn die Handlungen für den Ernstfall stehen, ist das System vollständig.
+- Wer fremdes Geld verwaltet, muss Drawdowns stärker begrenzen als große Renditen erzeugen. Offene Gewinne gelten dem Kunden als sein Geld. Ein Ausstieg soll den größten Teil dieses Gewinns sichern, sobald ein bestimmtes Ziel erreicht ist oder nach einer Berichtsperiode.
+- Psychologische Stops gehören zu den wichtigsten. Zeiten, die fast sicher Unglück vorhersagen, sind Scheidung oder Trennung, Tod oder Krankenhaus eines wichtigen Menschen, Geburt eines Kindes, Umzug von Wohnung oder Büro, psychische Erschöpfung oder Burn-out, und so starke Marktbegeisterung, dass man die Position über Nacht verdoppelt sieht, obwohl sie sich nicht bewegt hat. Dann sind alle aktiven Positionen zu schließen.
+- Auch im Urlaub und auf einer Geschäftsreise, auf der der Markt nicht normal verfolgt werden kann, sollen alle Positionen geschlossen werden.
 
 ## Risiken und Grenzen
 
@@ -537,6 +558,13 @@ aktualisiert: 2026-12-15
 - Die meiste Zeit hat der Kelly-Spieler deutlich mehr Vermögen als Spieler mit wesentlich anderen Strategien.
 - Aufsichtsbehörden in Massachusetts luden im Jahr 2000 Brokerunterlagen vor. Danach hatten nach sechs Monaten nur 16 Prozent der Daytrader Geld verdient.
 - Kapital geht verloren, wenn die frühen Gefahrenwarnungen für Bullenpositionen nicht zur Liquidation führen, wenn Longs nicht wenigstens mit umsichtig platzierten Stop-Orders geschützt werden, und wenn man einsteigt, während die Preise hoch sind und alle aufgeregt kaufen.
+- Die Positionsgröße kann den Bankrott verursachen, unabhängig davon, wie gut das System ist.
+- Manchmal ruiniert ein einzelner großer Verlust das ganze System und erschüttert den Händler psychologisch.
+- Langfristig kann eine einzelne Position große Schwankungen des Eigenkapitals erzeugen.
+- Wer fremdes Geld verwaltet, hat als Nettoergebnis die Psychologie der Geldgeber plus die eigene. Zieht eine Kundin nach zwei Verlustmonaten ab, steigt nach Gewinnserien wieder ein und wiederholt das, verliert sie fortlaufend, während der Verwalter viel verdient. Die Belastung trifft beide und den Handel.
+- Langfristige Trendfolger können mit psychologischen Stops ein Problem haben, weil ein guter Trade ein ganzes Jahr machen kann. Wer nicht psychisch gut ausbalanciert ist, nimmt den Urlaub oder den psychologischen Stop oft genau dann, wenn der große Trade kommt.
+- Die Börse fördert Margin Calls schon bei 50 Prozent und die Lehre, man könne alles verlieren. Das ist deshalb gerechtfertigt, weil die meisten Leute keinen Handelsplan haben und psychisch darauf verdrahtet sind, Geld zu verlieren.
+- Der Foolish-Four-Ansatz hat keinen echten Schutzstop außer der jährlichen Prüfung am Jahrestag. In einem großen Bärenmarkt könnte man damit in kurzer Zeit leicht 30 Prozent oder mehr verlieren, auch wenn man nicht alles verliert. Hochrenditeansätze arbeiten meist nur auf sehr großen, hoch geachteten Titeln wie den Dow 30.
 
 ## Beispiele
 
@@ -591,6 +619,13 @@ aktualisiert: 2026-12-15
 - Zum Zeitpunkt der Niederschrift, mit dem Vorbehalt, dass sich die Zahlen ändern: der Tageskanal von AAPL ist 55, der A-Anteil 16,5 und der C-Anteil 5,5; der Fünf-Minuten-Kanal ist 2,5, der A-Anteil 0,75 und der C-Anteil 0,25.
 - AMZN: Tageskanal 27, A-Anteil 8,1, C-Anteil 2,7; Fünf-Minuten-Kanal 2,2, A-Anteil 0,66, C-Anteil 0,22.
 - Der Short um 32 Dollar im San-Francisco-Fall hat den Stop bei 36 Dollar oder knapp über 35 Dollar. Die Zählung von 11 Punkten reicht gerade für die Vorgabe von 3:1.
+- Ein Anrufer verdiente fast jeden Tag und hatte fast zwei Jahre keine Verlustwoche, bis er an einem Tag den gesamten Gewinn dieser zwei Jahre zurückgab.
+- Ein Käufer von einem Dutzend Nebenwerten kann elf wertlos werden sehen und einen zum neuen Riesen. Weil die Titel kaum beachtet werden, stößt er die Verlierer nicht ab, bevor sie wertlos sind, und erfährt vom Gewinner erst, wenn er viel wert ist. Aus wenigen tausend Dollar können über 10 bis 20 Jahre Millionen werden.
+- Ein 500-Punkte-Fall des Dow ist in zehn Jahren zweimal vorgekommen. Weitere durchzuspielende Katastrophen sind ein Preisstoß von ein oder zwei Tagen gegen die Position, ein Rohölschock wie im Golfkrieg in Kuwait, stabilisierte Währungen für einen Währungshändler, eine gemeinsame europäische Währung, ein Meteoriteneinschlag, ausgefallene Kommunikation und gestohlene Computer.
+- Ein Verlust von 10.000 Dollar ist auf 1.000.000 Dollar Eigenkapital 1 Prozent und auf 20.000 Dollar Eigenkapital 50 Prozent.
+- Im 60-Prozent-Spiel mit 100 Dollar vernichtet der Einsatz des ganzen Kapitals den Stake, sobald der erste Zug verliert. Drei Verluste bei jeweils 50 Prozent des Restes lassen 12,50 Dollar; zum Breakeven fehlen 87,50 Dollar, ein Anstieg von 700 Prozent.
+- Auf einem Konto von 1.000 Dollar sind 100 Dollar Handelskosten ein Abschlag von 10 Prozent je Trade, bevor ein Gewinn entsteht. Dieselben 100 Dollar auf einem Konto von einer Million sind für den Kapitalstock unbedeutend.
+- Stehen am 31. März offene Positionen, die das Kundenkonto in der Märzabrechnung um 15 Prozent nach oben bringen, ist der Kunde ungehalten, wenn ein großer Teil dieses Gewinns wieder abgegeben wird.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -692,3 +727,5 @@ aktualisiert: 2026-12-15
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 178–183 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-014-p178-p183|S. 178–183]]
 
 ## Verwandte Themen
+
+- Im Index wird Kapitalerhalt auf Schutzstops verwiesen.

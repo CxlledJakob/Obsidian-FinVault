@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Overfitting
@@ -29,6 +29,9 @@ aktualisiert: 2026-12-14
 - Überangepasste Regeln generalisieren schlecht: ihre Leistung außerhalb der Stichprobe ist typischerweise schwach im Vergleich zu ihrer Leistung in der Stichprobe, und das ist ein Beispiel für Data-Mining-Bias.
 - Overfitting-Bias liegt vor, wenn ein statistisches Modell übermäßig komplex ist und Zufallsfehler oder Rauschen stärker beschreibt als den zugrunde liegenden Zusammenhang; kennzeichnend ist eine schwache Prognoseleistung.
 - Curve Fitting ist zufällige Musterbildung in historischen Daten, die künftig unwahrscheinlich wiederkehrt, und verweist auf den Overfitting-Bias.
+- Ein Freiheitsgrad ist ein Parameter, der für jeden zulässigen Wert ein anderes System ergibt. Die Länge eines gleitenden Durchschnitts ist ein Freiheitsgrad, weil 10 Tage andere Ergebnisse liefern als 24 Tage.
+- Übertraining ist das Analogon zum Curve Fitting regelbasierter Handelssysteme und eine der großen Fallgruben beim Entwickeln neuronaler Netze.
+- Optimierung sucht die Parameter und Indikatoren, die Preisänderungen in historischen Daten am besten vorhersagen. Ein stark optimiertes System sagt künftige Preise gewöhnlich schlecht voraus.
 
 ## Kernaussagen
 
@@ -189,6 +192,26 @@ aktualisiert: 2026-12-14
 - Die besten Systeme sind einfach und robust und haben sehr wenige Elemente. Je komplexer ein System, desto höher das Risiko, dass ein Bauteil bricht.
 - Robert Prechter: Die meisten Trader nehmen ein gutes System und zerstören es, indem sie es zu einem perfekten System machen wollen. Wer gern bastelt, baut ein anderes System, statt das funktionierende weiter zu verbiegen.
 - Sobald ein gutes System steht, wird es nicht mehr angefasst.
+- Menschen wollen so viele Freiheitsgrade wie möglich. Je mehr Indikatoren, desto besser lassen sich historische Preise beschreiben, und desto eher passt sich das System an die Entwicklungsdaten an.
+- Je besser ein System die Daten trifft, auf denen es entwickelt wurde, desto unwahrscheinlicher sind Gewinne in der Zukunft.
+- Mit genug Spielraum in der Systemsoftware entsteht ein System, das historische Bewegungen auf dem Papier perfekt trifft und mit bestimmten historischen Märkten Tausende Dollar macht, im echten Handel aber erbärmlich läuft.
+- Software für ein paar hundert Dollar erlaubt, in wenigen Minuten zahlreiche Studien über vergangene Daten zu legen. Dann entsteht der Glaube, die Märkte seien perfekt vorhersagbar. Er hält, bis der wirkliche Markt statt des historisch optimierten gehandelt wird.
+- Tharp empfiehlt, nicht mehr als vier oder fünf Freiheitsgrade zu verwenden. Zwei Indikatoren mit je einem Freiheitsgrad und zwei Filter im gesamten System sind wahrscheinlich das Äußerste.
+- Je besser das gehandelte Konzept verstanden ist, desto weniger historische Tests braucht man. Das Verständnis soll so weit gehen, dass nicht einmal der Wunsch zu optimieren bleibt.
+- Trotz der Warnung rechnet Tharp damit, dass die meisten trotzdem so stark wie möglich optimieren.
+- Statt zu optimieren, soll man durchdenken, wie das Konzept extreme Ereignisse behandeln würde, darunter den nächsten Krieg, einen nuklearen Terroranschlag, eine gemeinsame Währung in Europa, eine gemeinsame Währung in Asien, China und Japan als gemeinsame Macht und einen Arbeitslosenbericht, der um 120 Prozent springt.
+- Optimierung bedeutet, das Konzept an die Vergangenheit anzupassen. Je stärker das geschieht, desto unwahrscheinlicher arbeitet das System künftig.
+- Gearbeitet werden soll auf ein möglichst tiefes Verständnis des Konzepts. Je besser die wirkliche Natur des Konzepts verstanden ist, desto weniger historische Tests sind nötig.
+- Eine sehr hohe Falsch-positiv-Rate bedeutet, dass kein gutes Konzept vorliegt und es kaum besser als der Zufall sein kann.
+- Übertraining liegt vor, wenn das Netz Feinheiten und Eigentümlichkeiten merkt, die nur zur Trainingsmenge gehören, und dadurch neue Daten schlechter generalisiert.
+- Das übertrainierte Netz arbeitet auf der Trainingsmenge gut, auf einer Out-of-Sample-Testmenge schlecht und später im echten Handel schlecht.
+- Neuronale Netze sind komplex und grenzen ans Curve Fitting. Viel Aufwand kann darauf gehen, nur zu prognostizieren, ob ein Markt morgen höher oder tiefer liegt, mit etwa 55 Prozent Genauigkeit.
+- Die meiste Software optimiert Ergebnisse so, dass ein großartiges System erscheint, obwohl vielleicht nicht einmal ein profitables System vorliegt.
+- Diese Software testet typischerweise einen Markt über viele Jahre. Die sehr optimistischen Ergebnisse sind an diesen Markt kurvenangepasst.
+- Zu viele Filter, also Indikatoren, die nur Daten nach bestimmten Kriterien durchlassen, führen zur Überoptimierung.
+- Freiheitsgrade sind die Zahl der unabhängigen Beobachtungen minus der Zahl der zu schätzenden Parameter. Mehr Freiheitsgrade helfen allgemein, die vergangene Preisbewegung zu beschreiben, und schaden der Vorhersage der künftigen Preisbewegung.
+- Ein Post-dictive Error entsteht, wenn künftige Daten einfließen, die man nicht kennen darf. Wer jeden Tag zur Eröffnung kauft, falls der Schluss höher liegt, erhält potenziell ein großartiges System, aber nur wegen dieses Fehlers.
+- Ein Best-Case-Beispiel ist die ausgewählte Illustration, die den Markt scheinbar perfekt vorhersagt. Die meisten Beispiele desselben Punkts sind längst nicht so gut wie dieses eine.
 
 ## Funktionsweise
 
@@ -232,6 +255,9 @@ aktualisiert: 2026-12-14
 - Was sich bewährt hat, ruht auf ökonometrischer oder rationaler Grundlage, hat wenige an die Vergangenheit anzupassende Parameter, nutzt nur lineare Regression, ist konzeptionell einfach und optimiert nur in einem Lookback-Fenster ohne künftige ungesehene Daten.
 - Die Wirkung dieser Optimierung muss fortlaufend an den ungesehenen künftigen Daten gezeigt werden; erst dann wird das knappe historische Material zum Test freigegeben.
 - Occams Rasiermesser gilt damit auch in der Finanzwelt.
+- Vermieden wird das, indem das Training periodisch an festgelegten Intervallen stoppt, im Recall-Modus auf der Testmenge an vorher bestimmten Fehlerkriterien geprüft wird und weiterläuft, bis die Testleistung sich verschlechtert. Das deutet an, dass das Übertraining begonnen hat.
+- Genetische Algorithmen und Simulated Annealing beschleunigen die Suche in den Parameterräumen aus Trainingsparametern, Vorverarbeitung und Architektur. Bei hoher Temperatur lernt das Netz schnell, sinkt die Temperatur, verlangsamt sich das Lernen, während das Netz sich auf eine Lösung setzt.
+- Anpassbare Trainingsparameter sind Lernrate, Temperatur, Gain und Rauschen. Die Gewichtsänderungen sind proportional zur Lernrate.
 
 ## Risiken und Grenzen
 
@@ -281,6 +307,9 @@ aktualisiert: 2026-12-14
 - Neuronale Netze erkennen Muster gut und passen sich bei einem Strukturbruch schnell an neu stabile Muster an; die Gefahr derselben Flexibilität ist, dass die erkannten Muster flüchtig sind und keine nutzbare Prognose tragen.
 - Deuten lässt sich ein Netz nur im kleinen Fall, höchstens eine verborgene Schicht, eine Handvoll Knoten je Schicht und gutartige Transferfunktionen, und das ist nicht der gewöhnliche Fall.
 - Mechanische Whipsaw-Filter, etwa zwei Schlüsse jenseits des Durchschnitts oder ein festes Durchstoßen, mindern Gewinne ebenso wie Verluste und nehmen dem Durchschnitt die frühe Trenderfassung.
+- Märkte ändern sich mit dem Charakter der Teilnehmer. Der Aktienmarkt wird von professionellen Fondsmanagern beherrscht, und von den mehreren tausend haben weniger als zehn die langen Bärenmärkte der 1970er erlebt.
+- Der Futuresmarkt wird von professionellen CTAs beherrscht, die meist Trendfolgestrategien mit sehr großen Geldbeträgen einsetzen. In weiteren 10 bis 20 Jahren können die Teilnehmer und damit der Charakter der Märkte ganz anders sein.
+- Tharp stimmt nicht allen Schlüssen in Chandes Buch zu, besonders dort, wo Portfolios getestet und Schlüsse über die Positionsgröße gezogen werden.
 
 ## Beispiele
 

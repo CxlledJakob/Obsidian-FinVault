@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Entry-Logik
@@ -22,6 +22,9 @@ aktualisiert: 2026-12-15
 - Eine Short-Position bedeutet, das Wertpapier verkauft zu haben, ohne es zu besitzen, mit der Pflicht, es später zurückzukaufen. Der Inhaber gewinnt durch einen späteren Kursrückgang, weil der Rückkauf unter dem Verkaufspreis liegt.
 - Neutral bezeichnet den Fall, dass der Anleger keine Position im Markt hält.
 - Es gibt genau zwei Einstiegsstrategien, den Trailing-One-Bar-Entry und den Swing Entry. Beide verlangen, dass der Markt sich vor dem Einstieg in die erwartete Richtung bewegt.
+- Ein Setup ist der Teil des Handelssystems, in dem bestimmte Kriterien vorliegen müssen, bevor man einen Einstieg sucht.
+- Stalking ist das Sich-bereit-Machen auf eine Position und eine der zehn Aufgaben des Tradings in Tharps Modell.
+- Trading heißt, long oder short eine Position zu eröffnen, mit der Erwartung, sie mit erheblichem Gewinn zu schließen oder die Verluste kurz abzuschneiden, wenn der Trade nicht aufgeht.
 
 ## Kernaussagen
 
@@ -93,6 +96,33 @@ aktualisiert: 2026-12-15
 - Bei acht bis fünfzehn Startern, Qp etwa 0,735 und m gleich 3 liegt dieser Punkt bei 24,5 Prozent des Place-Pools, weil 0,735 geteilt durch 3 gleich 0,245 ist; danach lohnt weiteres Setzen auf dieses Pferd nicht.
 - Bei zwei, drei oder vier Startern platziert nur der Sieger; eine Systemwette entsteht dort, wenn die Place-Quote geteilt durch die Sieg-Quote mindestens 1,44 ist, bei einer Sieg-Rückzahlung von 0,794 und einer Erwartungswertschwelle von 1,14, denn 1,14 geteilt durch 0,794 ist 1,44.
 - Der optimale Kelly-Einsatz ist (Wahrscheinlichkeit zu platzieren mal Place-Quote minus 1) geteilt durch (Place-Quote minus 1), als Anteil des Wettvermögens, unter der Annahme kleiner Einsätze.
+- Die meisten setzen Einstiegssignale mit einem vollständigen Handelssystem gleich. Das Kontrollgefühl entsteht, weil der Markt am Einstieg genau das tut, was man will. Danach tut der Markt, was er will, und Kontrolle bleibt nur über die Ausstiege.
+- Die meisten glauben, ein System zu haben, sobald irgendein Einstieg Geld bringt. Ein professionelles System hat bis zu zehn Komponenten, und das Einstiegssignal ist wahrscheinlich die unwichtigste. Trotzdem wollen die meisten nur den Einstieg.
+- Ein Besucher aus Australien beschrieb von jedem System nur die Einstiegstechnik. Tharp: mindestens ebenso viel Zeit gehöre auf Ausstiege und Positionsgröße.
+- Auf einer Konferenz zur technischen Analyse 1995 in Malaysia bekamen die Redner die höchsten Bewertungen, die vor allem über Einstiege sprachen. Ein Vortrag über die Komponenten eines Systems schnitt deutlich schlechter ab.
+- Ein Trader, der 1994 etwa 76 Prozent im Konto verdiente bei nur 10 Prozent Drawdown, stellte sechs bis acht Signale für Trendwechsel vor und erwähnte Ausstiege und Money Management nur auf Fragen. Er selbst handelte sie nicht, sondern ein Trendfolgesignal, weil das Publikum Einstiege hören wolle.
+- Tom Basso: Der Einstieg ist wahrscheinlich die unwichtigste Komponente. Er steigt ein, wenn der Trend wechselt. Genau dann ist das Chance-Risiko-Verhältnis für den Rest des Trades am besten.
+- Die Frage, die der Durchschnitt am dringendsten will, ist, was er jetzt kaufen solle, um ein Vermögen zu machen. Die meisten lassen sich lieber sagen, was zu tun ist.
+- Wer öffentlich Rat gibt, gilt als Experte, unabhängig davon, wie genau oder ungenau der Rat ist. Broker, die im Radio und Fernsehen Einstiegspunkte vorlesen, ziehen Tausende an.
+- Trendfolger warten immer, bis der Trend zuerst dreht, und folgen ihm dann. Zeigt ein Abwärtsmarkt die Drehung nach oben, kauft der Trendfolger diesen Markt sofort.
+- Ohne einen Aufwärtstrend nach dem Kauf lässt sich nicht höher verkaufen, und der Trade wird ein Verlust. Wer zuerst verkauft, braucht danach einen Abwärtstrend, um tiefer zurückzukaufen.
+- Jeder Trendfolge-Indikator muss ein Kaufsignal geben, wenn der beobachtete Markt von abwärts nach aufwärts dreht. Es ist nur die Frage, wann. Bei einem großen Move kommt das Signal.
+- Die meisten Leute suchen einen Einstieg hoher Wahrscheinlichkeit ohne Konzept für den Ausstieg und ohne angemessene Positionsgröße. Das führt gewöhnlich zu einem negativen Erwartungswert. Wer die Rolle von Ausstieg und Positionsgröße versteht, kann mit einem Einstieg zufrieden sein, der nur 40 Prozent Gewinner liefert.
+- Tharp stimmt dem Anrufer zu, wenn ein System nur als Einstiegstechnik definiert wird. Eine Methode mit positivem Erwartungswert entsteht durch Stops und Ausstiege.
+- Wendepunkte geben in den meisten Fällen Information darüber, wann in den Markt eingestiegen wird. In manchen Fällen geben sie auch Gewinnziele und einen Hinweis, wann ausgestiegen wird.
+- In Kapitel 8 wird gezeigt, dass sich mit einem System Geld verdienen lässt, dessen Einstieg völlig zufällig ist. Gibt eine Vorhersagemethode eine besser als zufällige Erwartung, kann daraus ein Handelsvorteil werden.
+- Selbst wenn solche Ordnungskonzepte die Treffgenauigkeit nur um 1 Prozent erhöhen, lassen sie sich mit guten Ausstiegen und passender Positionsgröße profitabel handeln.
+- Das erwartete Zieldatum, mit der Zeitspanne, die man ihm zugesteht, dient als Filter für den Einstieg. Der Markt muss vor dem Einstieg zeigen, dass er den Move macht. Der Move selbst ist das Handelssignal.
+- Die Einstiegstechnik steuert die Zuverlässigkeit des Systems, also wie oft es Geld verdient.
+- Für die Bewertung eines Systems wiegt die Zuverlässigkeit deutlich weniger als der Erwartungswert. Die Zuverlässigkeit kann hoch sein, während der Erwartungswert negativ ist.
+- Der Einstieg wird für den Handel umso unbedeutender, je länger der Zeitrahmen wird.
+- Die meisten Einstiegstechniken sind kaum besser als ein Zufallseinstieg. Einige wenige erzeugen eine Systemzuverlässigkeit, die über dem liegt, was man von einem reinen Zufallseinstieg erwarten würde.
+- Die meisten Trendfolgesysteme verdienen ihr Geld mit wenigen guten Trades im Jahr. Ein Grund für ihre niedrige Zuverlässigkeit kann sein, dass gute Systeme auf Trades mit hohem R-Multiple aus sind.
+- Mit einem Zufallseinstieg lässt sich Geld verdienen. Wenige Einstiegstechniken zeigen eine Zuverlässigkeit, die deutlich besser ist als der Zufall, besonders über 20 Tage oder mehr.
+- Ein Einstieg mit einer Zuverlässigkeit über 50 Prozent ist viel leichter zu finden, wenn der Zeithorizont ein Tag oder weniger ist, etwa ein geplanter Ausstieg zur Eröffnung des nächsten Tages, als ein langfristig zuverlässiger Ausstieg.
+- Der Einstieg bekommt von den meisten mehr Aufmerksamkeit als jeder andere Systemteil. Diese Aufmerksamkeit sitzt oft an der falschen Stelle und geht auf Kosten der entscheidenden Systemteile. Verdient ist sie, wenn gutes Timing die Zuverlässigkeit hebt, ohne das Verhältnis von Gewinn zu Risiko zu ändern.
+- Prognose hat nach der Überzeugung des Autors nichts mit gutem Handel zu tun. Viele gute Prognostiker haben große Mühe, an den Märkten Geld zu verdienen.
+- Ein vollständiges System hat neben dem Einstiegssignal Setup-Bedingungen, einen Worst-Case-Disaster-Stop zum Kapitalerhalt, einen Gewinnausstieg und einen Positionsgrößenalgorithmus.
 
 ## Funktionsweise
 
@@ -114,6 +144,18 @@ aktualisiert: 2026-12-15
 - Die Wyckoff-Methode koppelt visuelle Schemata für Akkumulation und Distribution mit der Checkliste von neun Kauf- und neun Verkaufstests.
 - Preis, Volumen, Sentiment und Zeit sind konzeptionell unabhängig, lassen sich quantifizieren und addieren und sollen so stärkere und verlässlichere Kauf- oder Verkaufssignale liefern.
 - Ein wissenschaftlicher Grund unter dem Trade soll nach Pruden mehr Vertrauen beim Einstieg, beim Ausstieg und beim Folgen von Trends geben.
+- Die objektive Messung der Bedingungen, unter denen der Move entsteht, liefert zwei Systemteile: die Setup-Bedingungen und das Timing- oder Einstiegssignal.
+- Der Einstieg soll unabhängig von allen anderen Systemteilen getestet werden.
+- Bei einer Theorie perfekter Marktordnung, die Wendepunkte auf den Tag und manchmal auf die Stunde festlegt, ist das Setup der erwartete Zeitpunkt, und das Einstiegssignal ist eine Preisbestätigung, dass der Markt sich tatsächlich bewegt, zum Beispiel ein Volatility Breakout.
+- Setup-Bedingungen können Preis, Volumen, das Marktumfeld, Fundamentaldaten und Zeitbeziehungen sein. Ein beobachtetes Preismuster ist ein starker Anstieg, eine Basis und der Ausbruch aus dieser Basis.
+- Ed Seykota legt einen langfristigen Chart an die Wand und betrachtet ihn vom anderen Ende des Raums. Ist der Trend von dort offensichtlich, steigt er in Trendrichtung ein.
+- Tagesmuster wie Gaps, Spikes, Key-Reversal-Days, Thrust Days, Run Days, Inside Days und Wide-Ranging Days werden typischerweise als kurzfristige Signale genutzt.
+- Fortsetzungsmuster wie Dreiecke, Flaggen und Wimpel haben wenig Bedeutung, außer man steigt nach dem Ausbruch aus ihnen in Richtung des Haupttrends ein.
+- Top- und Bodenmuster umfassen Doppeltops und -böden, Kopf-Schulter, runde Tops und Böden, Dreiecke, Keile und Island Reversals und sind Einstiegssignale für Top- und Bodenpicker.
+- Kerzenmuster wie Doji, Hammer und Hanging Man sind schwer zu computerisieren und damit zu testen. Tests dieser Muster liefern nach dem Text keinen Beleg, dass sie die Zuverlässigkeit von Einstiegssignalen über 50 Prozent heben. Schwagers Buch zu technischer Analyse beschreibt sie mit vielen Chartbeispielen.
+- Ein Volatility Breakout steigt ein, wenn der Markt vom Open um einen festgelegten Betrag läuft, abgeleitet aus den vorherigen Tagesranges.
+- Mehr als das 1,5-Fache der Average True Range der letzten X Tage vom heutigen Open, aufwärts oder abwärts, ist das Beispiel für einen Volatility Breakout.
+- Turtle Soup ist eine geschützte Einstiegstechnik auf der Annahme, dass Märkte nach Ausbrüchen aus einem 20-Tage-Kanal typischerweise umkehren.
 
 ## Voraussetzungen
 
@@ -124,6 +166,10 @@ aktualisiert: 2026-12-15
 ## Anwendung im Trading
 
 - Die Alternativhypothese für MA50 behauptet Vorhersagekraft und deshalb eine erwartete Rendite größer als null auf trendbereinigten Daten. Null ist die Rendite, die von einer Regel ohne Vorhersagekraft erwartet wird. Die Nullhypothese behauptet eine erwartete Rendite von null oder weniger.
+- Der Zeithorizont reicht von einer Portfolioumstellung etwa einmal im Quartal über Aktien- oder langfristige Futurepositionen von 1 bis 6 Monaten und Swingtrades von 1 bis 3 Tagen bis zum Daytrader, der drei bis zehn Trades am Tag macht und zum Schluss immer draußen ist.
+- Ein Swingtrader kann mehrere Trades am Tag machen, von denen keiner länger als ein oder zwei Tage läuft.
+- William O’Neil hat die Schritte zu den besten historischen Moves und ihrem gemeinsamen Konzept bereits ausgeführt. Die meisten Leute werden nach Tharps Einschätzung mit O’Neils CANSLIM-System in Bärenmärkten Mühe haben, Geld zu verdienen. Besser ist, sowohl an guten Aufwärts- als auch an guten Abwärtsbewegungen zu verdienen.
+- Trendfolge sucht ein Kriterium dafür, wann der Markt trendet, steigt in Trendrichtung ein und steigt aus, wenn der Trend vorbei ist oder das Signal sich als falsch erweist.
 
 ## Regeln und Kriterien
 
@@ -349,12 +395,37 @@ aktualisiert: 2026-12-15
 - Im Einklang mit dem Primärtrend: im Bullenmarkt Käufe an mittleren bis tiefen Stellen, im primären Bärenmarkt Verkäufe an Zwischenhochs, in einer langgezogenen Trading Range, auch Dow Theory Line genannt, long und short an den Wendepunkten.
 - Gegen den Primärtrend einzusteigen ist nur zulässig, wenn sehr starke Zwischenzyklus- und starke Nebenzyklus-Anzeichen eine Gegentrendkorrektur unmittelbar ankündigen. Diese Stöße können ein Drittel bis zwei Drittel einer vorigen unkorrigierten Primärbewegung zurückholen.
 - Drei Szenarien bleiben gleichzeitig frisch, und für jedes wird vorab festgehalten, welche Ereignisse es herbeiführen müssten, damit der Trader die Position ändern oder umkehren kann, sobald der Markt Optionen abschneidet.
+- Gesammelt werden mindestens 50 bis 100 Beispielbewegungen in vielen Märkten, Aufwärts- und Abwärtsbewegungen eingeschlossen.
+- Die meisten Aufwärtsbewegungen von Aktien treten nach dieser Beobachtung möglicherweise nur auf, wenn der Aktienmarkt in einem großen Bullenmarkt ist.
+- Wer einsteigt, weil er einfach einen großen Trend erwartet, gibt dem Markt mit einem sehr weiten Stop viel Raum, damit der Trend sich entwickeln kann.
+- Bei einem sehr präzisen Konzept, bei dem man oft falsch liegt, aber im richtigen Fall kein Geld verlieren will, passen sehr enge Stops, die bei Ausführung wenig verlieren.
+- Beim Weg über große R-Multiples liegt der Einstieg an Punkten, von denen aus der Markt einen großen Schub machen könnte.
+- Der Indikator kann einen großen profitablen Move nicht von einem kurzen unprofitablen Move unterscheiden.
+- Trendphasen können nur 15 bis 25 Prozent der Zeit ausmachen. Der Trendfolger muss bereit sein, auch in diesen ungünstigen Märkten zu handeln, um den großen Trend nicht zu verpassen.
+- Fundamental wird geduldig gewartet, bis technische Indikatoren sagen, dass der Markt in die erwartete Richtung zu trenden beginnt. Zu frühes Einsteigen kann eine richtige Prognose zum Verlust machen. Wochen oder Monate Wartezeit sind möglich.
+- Märkte mit großem fundamentalem Potenzial, die schon laufen, dürfen verfolgt werden. Die menschliche Neigung ist, auf einen Rücksetzer zu warten, der vielleicht nie kommt. Im Zweifel wird mit einer kleinen Position begonnen und später aufgestockt.
+- Der saisonale Ansatz soll wiederkehrende Trends antizipieren, einsteigen, sie einfangen, während sie entstehen, und aussteigen, wenn sie realisiert sind. Selbst sehr beständige Saisontrends handelt man am besten mit gesundem Menschenverstand, einem einfachen technischen Indikator und aktueller Fundamentalkenntnis.
+- Am Aktienmarkt gibt es Tausende Titel auf der Long- und der Shortseite. Wer beides handelt, findet immer gut trendende Märkte. Shorten verlangt, die Aktie leihen zu können, und den Verkauf auf einem Uptick.
+- Sagt die Methode eine Wendung am 23. Juli mit einer möglichen Abweichung von einem Tag vorher, wird zwischen dem 22. und dem 24. Juli nach einem Einstiegssignal gesucht.
+- Die einfachste Umsetzung ist ein Volatility-Breakout-Signal im Fenster, in dem der Move erwartet wird. Beträgt die Average True Range der letzten 10 Tage 4 Punkte, kann das Signal das 1,5-Fache sein, also 6 Punkte. Eingestiegen wird bei einem Move von 6 Punkten ab dem Schluss des Vortags.
+- Bei einem Crossover aus zwei gleitenden Durchschnitten oder aus Preis und Durchschnitt liegen Ein- und Ausstieg dort, wo ein Indikator den anderen nach oben oder nach unten kreuzt. Ein Beispiel ist Donchians 5-Tage- gegen den 20-Tage-Durchschnitt.
+- VantagePoint nutzt die vorhergesagten Hochs und Tiefs, um Ein- und Ausstiegspunkte und Stops zu setzen. Positionstrader setzen damit die Einstiege und ziehen an den Folgetagen die Stops mit der vorhergesagten Hoch-Tief-Spanne enger.
+- Erwartet die Prognose einen Aufwärtstag, wartet der Daytrader, bis der Markt zum vorhergesagten Tief handelt, steigt ein paar Ticks darüber long ein und stellt intraday knapp unter dem vorhergesagten Hoch glatt. An einem erwarteten Abwärtstag wird knapp unter dem vorhergesagten Hoch geshortet und ein paar Ticks über dem vorhergesagten Tief ausgestiegen. Das kann mehrmals täglich geschehen.
+- Die besten genannten Einstiege sind ein Channel-Breakout von über 40 Tagen, ein eintägiger Volatility Breakout von etwa dem 0,8-Fachen der Average True Range, eine große ADX-Bewegung an einem Tag oder über zwei Tage mit klarer Trendanzeige, ein Indikator steigender Geschwindigkeit in Trendrichtung, ein adaptiver gleitender Durchschnitt, der die Richtung wechselt und eine vorgegebene Filterstrecke läuft, und ein Oszillator, der ein Extrem gegen den Haupttrend und danach die klare Wiederaufnahme des Trends zeigt.
+- Der beste Einstieg ist wahrscheinlich einer, den man selbst entwirft, indem man das zugrunde liegende Konzept gründlich durchdenkt. Die vorgeschlagenen Ideen sind nicht getestet.
+- Eine prognostizierte Ober- oder Unterseite wird nicht gehandelt, bevor der Markt eine Bestätigung der Wendung zeigt. Ein Volatility Breakout ist ein Beispiel für eine solche Bestätigung.
+- Bei klarem Preistrend liegt die Chance einer Fortsetzung für einige Zeit wohl bei bis zu 60 Prozent. Die meisten Leute fahren besser damit, in Richtung eines großen Trends einzusteigen, als ein bestimmtes Muster im Trend zu suchen.
 
 ## Risiken und Grenzen
 
 - Unter der Annahme, dass die Wahrscheinlichkeit p eines weiteren Abtauchens konstant ist und erst bei einem festen Endpreis F alles geschlossen wird, ist average-in nie die profitabelste der drei Einstiegsarten.
 - Scaling-in muss im Backtest nicht optimal sein, ist im Live-Handel aber oft nützlich, weil Volatilitäten und Wahrscheinlichkeiten sich ändern.
 - Die meisten Privattrader verspielen den Vorteil des Wartens durch Overtrading.
+- Dasselbe System wäre mit diesem Kapital nach dem Verständnis der Positionsgröße ein möglicher Heiliger Gral und hätte leicht 100 Millionen Dollar im Jahr bringen können. Dieser Händler konnte die Größe nicht handeln.
+- Floortrader, die Ticks skalpen, Hedger, denen ein passiver ökonomischer Hedge weniger riskant ist, und Daytrader, die Gewinne wegen des Tagesendes nicht laufen lassen können, sind Fälle, in denen Trendfolge nicht passt.
+- Klassische Durchschnittssysteme steigen erst ein und aus, nachdem die Richtung sich geändert hat, oft um mehrere Tage. Das gibt Gewinne zurück und kann Gewinntrades in Verlierer drehen.
+- Crossover-Systeme erzeugen in seitwärts oder nicht trendenden Märkten falsche Signale und Sägezähne, wenn die Durchschnitte sich kreuzen und abwechselnd Kauf und Verkauf auslösen.
+- Wer große Handelsfertigkeit behauptet, ist vorsichtig zu beobachten, besonders das Position Sizing. Wer kein Position Sizing mit geringem Risiko praktiziert, ist zu meiden.
 
 ## Beispiele
 
@@ -368,6 +439,15 @@ aktualisiert: 2026-12-15
 - Die Regel von Khandani und Lo kauft die Aktien mit der schlechtesten Rendite des vorigen Tages und shortet die mit der besten. Das Gewicht ist der negative Abstand der Aktienrendite von der gleich gewichteten Indexrendite, geteilt durch die Zahl der Titel mit endlichem Schluss dieses Tages. Titel ohne gültigen Preis oder ohne gültige Tagesrendite erhalten Gewicht 0.
 - Dieselbe Auswahl, aber mit Aktualisierung zur Markteröffnung statt zum Schluss, hebt im S&P 500 im Jahr 2006 die Sharpe Ratio vor Kosten von etwa 0,25 auf 4,43 und nach 5 Basispunkten je Trade von etwa −3,19 auf 0,78.
 - Von 87 Wetttagen an Exhibition Park waren 57 schnelle Bahntage; die Regression setzt dort 32.501 Dollar und erhält 38.364 Dollar zurück, Gewinn 5.863 Dollar, an den übrigen Tagen 17.180 Dollar Einsatz und 16.515 Dollar Rückfluss, Verlust 665 Dollar.
+- Chuck Branscomb, 10. Juli 1995, Kanadischer Dollar: Das Tief des Vortags in den Portfoliodaten war ungültig, die Tickdaten bestätigten das. Der Markt stand schon über dem Einstieg und zog weiter weg. Er kaufte zum Markt, weil ein verpasster großer Gewinner für seine Art zu handeln viel schlimmer ist als ein kleiner Verlust. Zu seinen Zielen gehört, nie einen Einstieg zu verpassen.
+- Ein kurzfristiger Devisenhändler machte etwa sechs Trades am Tag, keiner länger als ein oder zwei Tage. Gewinne und Verluste waren etwa gleich groß, und er verdiente an 75 Prozent der Trades. Er hatte 500.000 Dollar und eine Kreditlinie von 10 Millionen Dollar bei einer Bank.
+- Am Euromark-Kalenderspread September 1996 gegen September 1997 lagen eine Divergenz bei Punkt A und ein Ausbruch bei Punkt B. Das war das Signal, dass die kurzfristigen Zinsen steigen würden. Long im Spread nahm an der kommenden Abwärtsbewegung teil.
+- Wer steigende kurzfristige Zinsen erwartet, kauft bei Zinsfutures den nahen Kontrakt und verkauft die fernen. Je mehr Kontraktmonate dazwischen liegen, desto stärker die Reaktion und desto höher die wahrscheinliche Volatilität des Spreads.
+- Ein selbst ernannter Marktexperte zeigte alte Konten, die in weniger als sechs Monaten von 5.000 auf 40.000 Dollar gewachsen waren. Über sechs beobachtete Monate fiel das gehandelte Konto um 97 Prozent, etwas über 22 Prozent der Trades waren Gewinntrades, und das Konto war in den gesamten sechs Monaten nie profitabel. Er nahm Wendepunkte vorweg, die ausblieben oder unbedeutend waren.
+- O’Neils Einstieg ist der Timing-Teil von CANSLIM und beruht auf Chartmustern. Der Schlüssel ist der Preisausbruch aus einer Konsolidierung von 7 Wochen bis 15 Monaten.
+- Buffetts Unternehmensbewertung hat nach der Vermutung des Autors keine Einstiegstechnik. Sobald genug Geld da ist, kauft er ein Unternehmen, sobald er eines findet, das seine Kriterien erfüllt. Der Markt ist für ihn nur der Bezugspunkt, ob jemand etwas Törichtes anbietet.
+- Der Foolish-Four-Einstieg wird typischerweise am ersten Geschäftstag des Jahres zum Markt ausgeführt, in einer Variante an dem Tag, an dem die vier Aktien feststehen. O’Higgins und Downes schlugen den Einstieg am 1. November und den Ausstieg am 1. Mai vor.
+- Ken Roberts verlangt zwei Setups, ein 9-Monats-Hoch oder -Tief und eine 1-2-3-Umkehr, und steigt ein, wenn der Markt wieder auf Punkt 2 zuläuft und ein neues Preisextrem macht.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Trendstärke
@@ -65,6 +65,11 @@ aktualisiert: 2026-12-14
 - Zeigen Trägheit und Kraft in dieselbe Richtung, läuft der Markt schnell. Dieser Gleichklang von schnellem EMA und MACD-Histogramm dauert oft nur wenige Balken.
 - An einem grünen Balken beschleunigt der Aufwärtstrend. An einem roten Balken ist der Abwärtstrend voll in Gang.
 - Ein Kanal, der ungefähr 95 Prozent aller Preise fasst, grenzt die gewöhnliche Bewegung ab und hilft beim Gewinnziel.
+- Der ADX quantifiziert nach LeBeau und Lucas die Stärke von Trends. Seine Höhe misst das Ausmaß der direktionalen Bewegung und sagt nichts über die Richtung.
+- Solange der ADX steigt, zeigt jedes Niveau über 15 einen Trend. Je größer die Zunahme, desto stärker der Trend. Ein Sprung von 15 auf 20 ist wahrscheinlich besser als einer von 25 auf 27.
+- Ein fallender ADX bedeutet nur, dass der Trend schwächer wird oder der Markt nicht mehr trendet.
+- Babcock reiht handelbare Märkte nach ihrer Trendigkeit. Das Maß ist die Profitabilität eines 28-Tage-Directional-Movement-Index. Der profitabelste Markt gilt als der trendigste.
+- Bewegt sich der Markt schnell, setzt er die schnelle Bewegung in derselben Richtung wahrscheinlicher fort, als die Richtung zu wechseln. Dafür muss er sich gewöhnlich zuerst verlangsamen.
 
 ## Funktionsweise
 

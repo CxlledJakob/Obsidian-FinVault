@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Initial Stop
@@ -21,15 +21,31 @@ aktualisiert: 2026-12-15
 - Der erste Schutzstop ist der konkrete Preis, der zusammen mit dem Einstiegspreis zum Entry gehört. Er steht immer genau dort, wo der Markt das Setup ungültig macht.
 - Der anfängliche Schutzstop ist der vor der Ausführung festgelegte Preis der Verlustbegrenzung, sodass das Kapitalrisiko je Handelseinheit bekannt ist, bevor der Trade ausgeführt wird.
 - Die Einstiegsstrategie bestimmt die Einstiegsbedingungen sowie die konkreten Einstiegspreise und die initialen Stop-Loss-Preise.
+- Der schützende Stop ist der Systemteil, der sagt, wann ein Trade verlassen wird, um das Kapital zu schützen. Er ist der Punkt, an dem ausgestiegen wird, weil das Konzept nicht zu arbeiten scheint.
 
 ## Kernaussagen
 
 - Mit einer objektiven Einstiegsstrategie gibt es keine offene Entscheidung mehr über Einstiegspreis und anfänglichen Schutz-Stop-Loss, sobald die Hochwahrscheinlichkeitsbedingungen erkannt sind. Beide Preise bestimmen die Marktposition und die Einstiegsstrategie.
 - Erfolgreiche Trader haben immer einen relativ engen Stop. Wird man damit mit Verlust ausgestoppt, ist der Verlust akzeptabel.
 - Märkte können über Buy-Stops und unter Sell-Stops gapen, sodass die Ausführung nicht immer zum Orderpreis erfolgt. In volumenstarken, aktiven Märkten geschieht das nicht oft, und man hat keine Kontrolle darüber.
+- Tom Basso: Der Stop soll ein Verstoß gegen den Grund sein, aus dem er den Trade eingegangen ist.
+- Er hat immer einen Weg, wieder einzusteigen, wenn ein enger Stop ihn aus einer Bewegung werfen würde.
+- Sein Stop ist eine Funktion des Marktes und dessen, was der Markt tut. Er hängt nur indirekt am Risiko, außer das Risiko ist zu groß, um überhaupt eine Position zu nehmen.
+- Das Risiko steuert er im Money Management, nicht über den Stop allein.
+- Die meisten wissen nicht, wie sie aus einem Trade herauskommen, der wirklich gegen sie läuft, und haben die Reserve-Absicherung nicht.
+- Das Risiko vor dem Trade ist der anfängliche Ausstiegspunkt. Zusammen mit dem geschlossenen Gewinn oder Verlust bestimmt er das Chance-Risiko-Verhältnis des Trades.
+- Der typische kleinste Verlust liegt dort, wo gewöhnlich die Disaster-Stops stehen, und ist das 1-R-Niveau des Systems. Scratch-Trades, also schnelles Hinausgehen oder ein auf Breakeven nachgezogener Stop, zählen dabei nicht.
+- Der gesetzte Stop-Loss tut zwei Dinge: Er setzt den maximalen Verlust, das Anfangsrisiko R, und er setzt den Maßstab, an dem spätere Gewinne gemessen werden. R ist die Basis der R-Multiples.
+- Über viele Trades liegt der durchschnittliche Verlust bei etwa der Hälfte dieses Anfangsrisikos, 0,5 R, abhängig davon, wie Stops nachgezogen werden. Manchmal läuft der Markt davon, und der Verlust wird 2 R oder sogar 3 R. Solche größeren Verluste sollen sehr selten sein.
+- Der anfängliche Stop ist das Worst-Case-Risiko, die Einheit R. Die meisten Verluste liegen wahrscheinlich bei etwa 0,5 R, weil der Ausstieg mit dem Markt und mit der Zeit nachgezogen wird.
+- Die meisten Leute glauben, beim Kauf von 100 Aktien zu 48 Dollar stünden die gesamten 4.800 Dollar auf dem Spiel. Das stimmt nicht, wenn klar ist, wann ausgestiegen wird, und der Ausstieg auch ausgeführt werden kann.
+- Ein kleines R ermöglicht sehr große R-Multiple-Gewinne, macht einen Verlust im einzelnen Trade aber viel wahrscheinlicher und senkt die Zuverlässigkeit des Einstiegs.
 
 ## Funktionsweise
 
+- Bei einer Zeitfenster-Theorie wird ausgestiegen, wenn das Fenster verstreicht, ohne dass ein nennenswerter Gewinn entstanden ist.
+- Die Average True Range der letzten 10 Tage kann als Marktrauschen gelten. Ein Gegenlauf um diesen Betrag oder um ein Vielfaches davon ist ein Ausstiegsanlass.
+- Sobald die Art des Stops feststeht, werden Stop plus Slippage und Kommissionen in die Zuverlässigkeitsrechnung eingesetzt. Eine Einstiegszuverlässigkeit von 60 Prozent fällt dabei wahrscheinlich auf 50 bis 55 Prozent.
 
 ## Voraussetzungen
 
@@ -37,6 +53,8 @@ aktualisiert: 2026-12-15
 ## Anwendung im Trading
 
 - Das Risiko je Einheit lässt sich als Differenz zwischen Einstiegspreis und initialem Schutzstoppreis definieren.
+- Langfristig muss der Markt nicht den ganzen Tag beobachtet werden. Stops oder Optionen können die Position schützen, und die Stop-Orders für den nächsten Tag gehen an den Broker.
+- Kommt der Stop dazu, sinkt die Zuverlässigkeit, weil ein Teil der profitablen Trades wahrscheinlich mit Verlust ausgestoppt wird.
 
 ## Regeln und Kriterien
 
@@ -125,6 +143,17 @@ aktualisiert: 2026-12-15
 - Beim Aufstocken liegt der erste Stop etwa drei Punkte oder weniger vom ersten Kurs, und auf jedes weitere Lot ein Stop etwa drei Punkte von dessen Kurs.
 - Jedes Lot trägt einen eigenen Stop. War das erste Urteil falsch, hätte der Stop mit einem kleinen Verlust herausgenommen. Nachzukaufen oder nachzuverkaufen, um den Einstand zu mitteln, widerspricht dem.
 - Ein Rat ohne die richtigen Stop-Kurse und ohne das fortlaufende Nachziehen dieser Stops ist schlimmer als nutzlos. Nur zu sagen, diese Aktie zu kaufen, ist ein unvollständiges Stück dessen, was eine fortlaufende Reihe von Anweisungen zu einem einzigen Trade sein müsste.
+- Woran man erkennt, dass das Konzept nicht arbeitet, hängt von der Natur des Konzepts ab.
+- Ist der Einstieg ziemlich willkürlich, weil einfach ein großer Trend beginnen soll, bekommt der Markt viel Raum und einen sehr weiten Stop, damit der Trend sich entwickeln kann.
+- Ist das Konzept sehr präzise und man erwartet, oft falsch zu liegen, aber im richtigen Fall kein Geld zu verlieren, passen sehr enge Stops, die bei Ausführung wenig Geld verlieren.
+- Für große R-Multiples werden enge Anfangsstops gewählt, die sinnvoll sind und den Verlust strikt auf wenige Dollar oder wenige Ticks begrenzen, und dieser Anfangsstop bleibt stehen, auch wenn ein Gewinn entwischt.
+- Langfristig ist der Stop recht weit, kurzfristig recht eng.
+- Beispiele für schützende Stops stehen in Kapitel 9. Gewählt wird einer oder mehrere, die zum Konzept passen, oder ein logischer Stoppunkt, den das Konzept selbst liefert und den das Kapitel nicht behandelt.
+- Nützliche Kriterien für den Stop sind: den Einstieg als kaum besser als den Zufall zu behandeln und den Stop jenseits des Marktrauschens zu legen, die Maximum Adverse Excursion aller Gewinntrades zu bestimmen und einen Prozentsatz davon als Stop zu nehmen, einen engen Stop für hohe R-Multiples zu nutzen, oder einen Stop zu wählen, der zum Einstiegskonzept passt.
+- Der wichtigste Faktor ist, dass der Stop zu den Zielen, zur Natur des gehandelten Konzepts und zum Temperament passt.
+- Dollarstops legen vorab fest, wie viel Dollar man zu verlieren bereit ist. Sie sind schlecht vorhersagbar, weil Außenstehende den Einstieg und damit einen Stop 1.500 oder 1.000 Dollar entfernt kaum erraten. Liegen sie jenseits der Maximum Adverse Excursion, werden sie sehr gute Stops: die wahrscheinliche Excursion in Dollar bestimmen und den Stop ein Stück dahinter setzen.
+- Ein prozentualer Retracement-Stop, etwa Kauf bei 30 Dollar und Verkauf bei 10 Prozent Retracement auf 27 Dollar, ebenso 10 Dollar auf 9 und 100 Dollar auf 90, ist in Ordnung, wenn er auf einer Analyse der Maximum Adverse Excursion beruht. Eine aus der Luft gegriffene Zahl kann viel möglichen Gewinn wegwerfen.
+- Ein weiter Stop ist kein großes Risiko, wenn die Positionsgröße klein oder minimal ist. Wirkt schon die kleinste Einheit mit diesem Risiko wie viel Geld, sollte das Instrument nicht gehandelt werden, weil es keine gute Gelegenheit ist oder das Konto unterkapitalisiert ist.
 
 ## Risiken und Grenzen
 
@@ -150,9 +179,16 @@ aktualisiert: 2026-12-15
 - Die Korrektur dieser einen Sache hat erheblich zu seinem Ergebnis beigetragen.
 - Seine Gedanken zum Nachziehen von Stops stehen in den Beiträgen vom August 2005 auf tradermike.net.
 - Aktie Kauf bei 40 Dollar, Stop bei 38 Dollar knapp unter der Unterstützung. Nokia bei 16 Dollar, Stop bei 14,50 Dollar. Silber-Stop bei 20,60 Dollar auf dem letzten Tief. Weizen-Stop bei 652 Cent auf einem jüngeren Tief. E-Mini-Short bei 1810, Stop bei 1816.
+- Im Chartbeispiel vom 4.8.1997 ist der Einstieg 2.511 und der Stop das Dreifache der Average True Range, 104 Punkte. Der anfängliche Ausstieg liegt bei 2.511 minus 104, also 2.407.
+- Wer bereit ist, 500 Dollar auf einen Trade zu riskieren und bei einem Verlust von 500 Dollar sofort auszusteigen, hat ein Basisrisiko von 500 Dollar.
+- Mais: Tagesvolatilität etwa 3 Cent mal 5.000 Bushel gleich 150 Dollar, Stop beim Dreifachen gleich 450 Dollar. Der durchschnittliche Verlust von 0,5 R liegt bei etwa 225 Dollar.
+- ABCD bei 48 Dollar, Tagesvolatilität etwa 50 Cent, Stop 1,50 Dollar, Verkauf bei 46,50 Dollar, Verlust 150 Dollar je 100 Aktien.
 
 ## Unterschiedliche Quellenpositionen
 
+- Wer bei 100.000 Dollar Equity 1 Prozent riskieren will und dafür den Stop einfach 1.000 Dollar entfernt legt und das einen Money-Management-Stop nennt, verwechselt den Stop mit Position Sizing. Das ist naiv. Position Sizing bestimmt, wie viel das System wahrscheinlich verdient, und darf nicht aufgegeben werden.
+- O’Neil wirbt nicht für marktbezogene Stops, sondern dafür, eine Aktie nie um mehr als 7 bis 8 Prozent gegen sich laufen zu lassen. Das ist ein prozentualer Retracement-Stop auf den Aktienkurs, nicht auf das Eigenkapital. Der Autor hält einen marktbasierten Stop für besser, etwa den Ausstieg, wenn der Kurs in die Basis zurückkehrt oder zumindest auf den Boden der Basis, oder wenn er sich um das Dreifache der durchschnittlichen Tagespreisvolatilität gegen die Position bewegt.
+- Buffett betrachtet die meisten Beteiligungen als Bestände auf Lebenszeit und scheint keine Schutzstops zu haben. Sein Zitat: Er versuche nie, an der Börse Geld zu verdienen, und kaufe unter der Annahme, der Markt könne am nächsten Tag schließen und fünf Jahre geschlossen bleiben. Der Text empfiehlt auch dem hartnäckigsten Langfristanleger ein Worst-Case-Ausstiegssignal schon beim Kauf.
 
 ## Eigene Erkenntnisse
 

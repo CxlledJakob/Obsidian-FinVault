@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Prozessdisziplin
@@ -296,6 +296,30 @@ aktualisiert: 2026-12-15
 - Das Modell wählt für Setup, Trigger und Follow-through die passende mentale Haltung, die passenden Überzeugungen und Emotionen, und das Durchziehen beginnt im Herzen und im Kopf, lange bevor der Trade steht.
 - Erfolg im systematischen wie im diskretionären Handel braucht ein Modell der Trader-Psychologie zur Kontrolle des mentalen Zustands; Disziplin ist der Schlüssel.
 - Die Wyckoff-Methode verlangt Urteil; Erfahrung in verschiedenen Fällen, geführt von genauen und intelligenten Prinzipien, ist vor der Meisterschaft nötig.
+- Es gibt wahrscheinlich Hunderttausende funktionierender Handelssysteme. Die meisten Menschen folgen einem gegebenen System nicht, weil es nicht zu ihnen passt.
+- Jack Schwager schloss nach zwei Büchern mit Market Wizards, dass das wichtigste Merkmal guter Trader ein System oder eine Methode ist, die zu ihnen passt.
+- Ein passendes System lässt sich nicht entwerfen, ohne etwas über sich selbst zu wissen.
+- Sobald der innere Ort erreicht ist, sind die drei Schlüssel die Ausstiege für Gewinne und Verluste, die Positionsgröße für das Eigenkapital und die Disziplin, damit alles funktioniert.
+- Zuerst suchen die meisten jemanden, der sagt, was zu kaufen und zu verkaufen ist, dann jemanden, der sagt, wie. Wenn beides scheitert, versetzen sich die wenigen Überlebenden in einen Zustand, in dem sie ein zu ihnen passendes System finden.
+- Chuck Branscomb glaubte zu Beginn, ein großartiges System zu haben, und hatte keines, nur einige Einstiegssignale. Aus solidem Systemhandel entstand bei ihm später solide Marktintuition.
+- Ed Seykota brauchte acht von zehn Kurswochen, um die Teilnehmer dazu zu bringen, das gelehrte System anzuwenden und dessen Verluste anzunehmen.
+- Je mehr therapeutische Arbeit jemand geleistet hat, desto leichter fällt nach Tharps Beobachtung die Entwicklung eines Systems.
+- Tharp kennt kaum jemanden, der dauerhaft Geld verdient, indem er dem Rat von Brokern oder Anlageberatern folgt.
+- Das Nachdenken über die Ziele ist etwa 50 Prozent der Aufgabe, ein Handelssystem zu entwickeln. Wer diesen Bereich nicht ernst nimmt, soll nicht an der Systementwicklung arbeiten.
+- Wer die Zielfragen nicht beantworten will und es aufschiebt, hat psychologische Themen.
+- Wer bei manchen Fragen wütend oder verstört wird, hat wahrscheinlich psychologische Themen.
+- Trotzdem soll man durcharbeiten, bis Antworten da sind, mit denen man leben kann.
+- Wer den Fragebogen nicht ausgefüllt hat oder nicht zu seiner Zufriedenheit, ist nicht bereit zu handeln. Tharp empfiehlt das nicht, bevor jede Frage und die eigene Antwort gründlich verstanden sind.
+- Auch danach muss noch ein Handelssystem entwickelt werden, das zu den selbst gesetzten Kriterien passt.
+- Die Fragen ziehen die Grenzen, innerhalb derer das System entworfen werden muss.
+- Die Fragen sollen beantwortet, das Buch gründlich gelesen und die Fragen danach erneut beantwortet werden. Dann ist klar, was für ein passendes System nötig ist.
+- Wer ein Geldmeister sein will, muss zuerst ein Selbstmeister sein. Man übernimmt die volle Verantwortung für das, was man tut und was einem geschieht.
+- Trading ist ein Spiel der Disziplin, des Kontakts mit dem Fluss der Märkte und der Fähigkeit, diesen Fluss zu nutzen. Ohne Verständnis von Disziplin und Handelsprozess ist die Erfolgschance gering.
+- Nach Interviews mit 50 Tradern lagen 50 verschiedene Methoden vor. Die Methode war für den Erfolg nicht entscheidend. Gemeinsam waren Low-Risk-Ideen.
+- Diese Low-Risk-Ideen heißen hier hohe positive Erwartung, viel Gelegenheit und Positionsgröße. Das umzusetzen verlangt viel Disziplin.
+- Man kann nicht die Märkte handeln, nur die eigenen Überzeugungen über den Markt. Überzeugungen über die eigene Fähigkeit, darüber ob Erfolg wichtig ist, und über die eigene Würdigkeit entscheiden mit.
+- Schwache Selbstüberzeugungen untergraben den Handel mit einem großen System.
+- Spiele spiegeln Verhalten. Wer das Spiel mit positiver Erwartung nicht schafft, hat im Markt keine Chance, und dieselben psychologischen Themen treten dort auf.
 
 ## Funktionsweise
 
@@ -656,6 +680,15 @@ aktualisiert: 2026-12-15
 - Marktmeinung, Lieblingsmethode, Zeitrahmen, Handelsstil oder bullischer Bias werden geändert, wenn die Vision des gedeihenden Kunden das verlangt, und solche Fehler gelten als Lerngelegenheiten auf diesem Weg.
 - Man ist selbst der Kunde der eigenen Trading- und Technikprodukte; was den eigenen Standards nicht genügt und was man selbst nicht kaufen würde, wird geändert, und wer den Kunden betrügt, betrügt sich selbst.
 - Für das Market Timing wirkt das Life Cycle Model of Crowd Behavior als Entscheidungsunterstützung, um Trades aufzusetzen.
+- Schritt 1 ist, einen Tradingplan zu haben und ihn zu testen. Das Ziel ist Vertrauen und ein festes Verständnis des gehandelten Konzepts.
+- Schritt 2 ist, die volle Verantwortung für alles zu übernehmen, was geschieht, auch wenn jemand das Geld mitnimmt oder ein Broker betrügt. Wer dieselben Fehler nicht wiederholt, bekommt eine Chance auf Erfolg.
+- Schritt 3 ist, die eigenen Schwächen zu finden und daran zu arbeiten. Ein Tagebuch hält fest, was geschieht. Wiederkehrende emotionale Muster werden als die eigenen angenommen.
+- Schritt 4 ist globale Planung. Alles, was im Geschäft schiefgehen kann, wird aufgelistet, und zu jedem Fall werden mehrere Handlungswege festgelegt und geübt, bis sie zur zweiten Natur werden.
+- Schritt 5 ist, sich täglich selbst zu analysieren, weil man der wichtigste Faktor im eigenen Trading ist. Je bewusster Gefühl und Lebenslage sind, desto weniger Kontrolle haben sie.
+- Schritt 6 legt am Tagesbeginn fest, was im Trading schiefgehen kann und wie man reagiert. Jede Option wird mental geprobt, bis sie sitzt.
+- Schritt 7 ist die tägliche Nachbesprechung mit der Frage, ob man seine Regeln befolgt hat. Bei Ja gibt es Lob. Wer die Regeln befolgte und Geld verlor, lobt sich doppelt.
+- Ist die Antwort auf die Regelprüfung Nein, wird geklärt, warum, wie dieselbe Lage wieder entsteht, und die passende Reaktion erneut geprobt.
+- Die wichtigste Verbesserung ist, die volle Verantwortung für alles zu übernehmen, was im Markt und im Leben geschieht. Die aufmerksamsten Trader korrigieren Fehler an sich selbst.
 
 ## Risiken und Grenzen
 

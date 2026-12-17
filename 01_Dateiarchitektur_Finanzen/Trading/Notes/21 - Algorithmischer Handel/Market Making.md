@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Market Making
@@ -107,6 +107,9 @@ aktualisiert: 2026-12-13
 - Diese Specialists hatten Forschungsbudgets, Rechner und Personal, die die meisten Statistical-Arbitrage-Fondsmanager überstiegen, und den unfairen Vorteil der Sicht auf den Orderflow.
 - Die Hochfrequenz-Gelegenheit wurde rasch aus dem öffentlichen Bereich entfernt und von wenigen Bevorzugten monopolisiert.
 - Die europäischen Märkte sind voll elektronisch und darin näher an der NASDAQ als an der NYSE.
+- Der Market Maker versucht, auf jedem Trade den Bid-Ask-Spread zu bekommen. Im Beispiel sind das etwa 8 Cent Gewinn in etwa 90 Prozent der Fälle, kleine Verluste von etwa 8 Cent in 5 Prozent und große Verluste von etwa 1 Dollar in den letzten 5 Prozent, wenn der Markt ihn mitreißt.
+- Die Erwartungswertformel liefert etwa 1,8 Cent je riskiertem Dollar, nach Transaktionskosten etwa 1,2 Cent. Er lebt von der Gelegenheit: 500 Trades am Tag. Der Gesamtvorteil beim Dollarvolumen gehört ihm, und ein kluger Market Maker sollte selten einen Verlusttag haben.
+- Der Market Maker muss seinen Vorteil bekommen. Ist er nicht sicher, die Position mit Gewinn weiterzugeben, weil der Markt läuft, steigt die Ausführungskosten typischerweise, um sein Risiko zu decken.
 
 ## Funktionsweise
 
@@ -173,12 +176,15 @@ aktualisiert: 2026-12-13
 - Gesamtgamma 0 bei minus 2.388 allein im Strike 95 ist ein Warnzeichen. Inventar mit geballtem Risiko an einem Strike, einem Verfall oder in einer Sensitivität soll gestreut werden.
 - Drei Planungsfragen: Was tun, wenn der Markt gegen die Position läuft, was tun, wenn er für sie läuft, und was jetzt tun, damit ein späterer Gegenlauf weniger schadet.
 - Keine noch so genaue Analyse deckt jede Lage. Die implizite Volatilität kann sich anders ändern als erwartet, dann muss die Handlung unter den neuen Bedingungen Verlust begrenzen oder Gewinn sichern.
+- Monroe Trout brauchte sehr geringe Slippage, führte über viele Broker aus und ersetzte einen Broker, wenn die Slippage zu hoch wurde. Schließlich kaufte er eine eigene Brokerfirma, um die richtige Ausführung sicherzustellen.
 
 ## Beispiele
 
 - In der Parabel von Onkel Joe streut der einzige Widget-Händler Knappheit, hebt die Preise, leert das Lager und kauft in der Panik über das Gerücht eines größeren Konkurrenten zu fallenden Preisen zurück.
 - Die SEC-Konzeptveröffentlichung von Ende 2012 nennt neben Market Making noch Arbitrage aus Fehlbewertungen, strukturelle Strategien wie Latency Arbitrage und Quote Stuffing sowie direktionale Strategien wie Order Anticipation und Momentum Ignition.
 - Für Prognose 0, Halbwertszeit 5 und Sigma 1 erreichen die Sharpe Ratios etwa 3,2.
+- Ein Floor Trader im Supertrader-Programm startet jedes Jahr mit 100.000 Dollar Handelskapital, Ziel Lebensunterhalt plus so viel wie möglich, und machte 1997 in etwas über drei Monaten 1,7 Millionen Dollar.
+- Die meisten Floor Trader schaffen es nicht. Sie gehen innerhalb eines oder zweier Jahre bankrott oder verlieren zumindest ihr Kapital, weil sie ihren Vorteil nicht verstehen oder nicht wissen, wie sie ihn kapitalisieren.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Volatility Stop
@@ -22,15 +22,26 @@ aktualisiert: 2026-12-14
 
 ## Kernaussagen
 
+- Volatilitätsstops beruhen darauf, dass die Volatilität zum Teil Rauschen ist. Ein Stop beim Mehrfachen der Average True Range, im Beispiel das Dreifache, liegt wahrscheinlich jenseits des unmittelbaren Rauschens und gehört nach der Erfahrung des Autors zu den besten Stops.
+- Ein 10-Tage-Durchschnitt der Average True Range mal einer Konstanten zwischen 2,7 und 3,4, vorgeschlagen von Wilder, liegt außerhalb des Tagesrauschens und ist wahrscheinlich ein guter Stop für die meisten langfristigen Trendfolger.
+- Der Volatilitäts-Trailing-Stop liegt nach Wilder zwischen dem 2,7- und dem 3,4-Fachen der Average True Range der letzten 10 Tage. Das Random-Entry-System nutzte 3,0. Bei Wochenvolatilität genügt wahrscheinlich das 0,7- bis 2-Fache.
+- Ein fester Dollarstop ist je Markt an die Volatilität anzupassen. Dieselben 1.500 Dollar hinter dem Schluss sind in S&P, Mais, einer teuren und einer billigen Aktie Unsinn. Deshalb kann man gleich einen volatilitätsbasierten Stop verwenden.
+- Das Prozent-Volatilitätsmodell ist für Trader mit engen Stops gedacht und kann solche Trades angleichen, ohne große Positionen aufzubauen.
+- Die Tagesvolatilität ist dabei nicht das tatsächliche Risiko.
+- Der Dev-Stop von Cynthia Kase hängt von der Standardabweichung der Preisbewegung ab.
 
 ## Funktionsweise
 
+- Die Average True Range der letzten 10 Tage kann als Betrag des Marktrauschens gelten.
+- Bewegt sich der Preis um diese Spanne oder um ein Vielfaches davon gegen die Position, ist das ein Grund auszusteigen.
+- In dem Beispiel gehört dieser Stop zu einem Volatility-Breakout-Einstieg, der eine Theorie perfekter Ordnung im erwarteten Zeitfenster bestätigt.
 
 ## Voraussetzungen
 
 
 ## Anwendung im Trading
 
+- Das Dow-30-System beendet die Position mit einem Trailing Stop von dreifacher Volatilität, entweder als Stop oder als Gewinnmitnahme.
 
 ## Regeln und Kriterien
 
@@ -38,12 +49,16 @@ aktualisiert: 2026-12-14
 - Liegt der Stop weiter als eine ATR weg, wird er eher nur von einer echten Umkehr getroffen.
 - Die Linien bei einer, zwei und drei ATRs um den EMA dienen dem Setzen der Stops ebenso wie Einstiegen und Gewinnzielen.
 - Normale Rückläufe enden nahe minus einer ATR; ein Stop innerhalb dieser Zone sitzt im gewöhnlichen Rauschen.
+- Ein Ausstieg bei einem ungewöhnlich großen Move gegen die Position, im Beispiel dem Zweifachen der durchschnittlichen Tagesvolatilität an einem Tag, ist einer der besten Ausstiege und zugleich ein bekannter Einstieg, der Volatility Breakout. Als einziger Ausstieg taugt er nicht, weil er mit dem Schluss nachzieht.
+- Das skizzierte Trendfolgesystem nutzt das Dreifache der Volatilität als Worst-Case-Stop und als täglich vom Schluss nachgezogenen Stop, dazu den Ausstieg, wenn der Markt an einem Tag um das Zweifache der Tagesvolatilität vom Schluss des Vortags gegen die Position läuft. Nach 4 R wird der Trailing Stop auf das 1,6-Fache der Average True Range verengt.
+- Für Kaufmans adaptiven Durchschnitt, Gallachers Fundamentalhandel und Ken Roberts’ 1-2-3-Methode empfiehlt der Text unter anderem einen Volatilitätsstop, einen MAE-Stop oder einen Dev-Stop statt des einfachen ursprünglichen Stops.
 
 ## Risiken und Grenzen
 
 
 ## Beispiele
 
+- IBM: 200 Aktien bei 145 Dollar, durchschnittliche Tagesvolatilität 1,50 Dollar. Das Zweifache ist 3 Dollar, der Ausstieg am nächsten Tag liegt bei 142 Dollar, wenn der Markt dorthin läuft. Fällt der Schluss nur um je 1 Punkt, wandert dieser Volatilitätsausstieg mit und könnte theoretisch bis null nachziehen.
 
 ## Unterschiedliche Quellenpositionen
 

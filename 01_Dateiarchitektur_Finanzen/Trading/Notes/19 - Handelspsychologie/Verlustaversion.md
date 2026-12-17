@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Verlustaversion
@@ -22,6 +22,7 @@ aktualisiert: 2026-12-15
 - Verlustaversion ist die Neigung, Verluste lieber zu vermeiden, als Gewinne zu erzielen; das Glossar verweist dazu auf Risikoaversion.
 - In der Prospect Theory von Kahneman und Tversky (1979) beurteilen Menschen riskante Wetten nach Gewinnen und Verlusten gegenüber einem Referenzpunkt, der von Situation zu Situation wechseln kann, und nicht nach dem Niveau des Endvermögens; die Verlustfunktion ist steiler als die Gewinnfunktion.
 - Ein risikoaverser Anleger ist nach Klarman einer, bei dem der wahrgenommene Nutzen jedes Gewinns vom wahrgenommenen Schaden eines gleich großen Verlusts überwogen wird.
+- Die Verzerrung heißt, mit Gewinnen konservativ und mit Verlusten riskant zu sein.
 
 ## Kernaussagen
 
@@ -188,6 +189,15 @@ aktualisiert: 2026-12-15
 - Geht der Markt gegen die Position, ist das der kritischste Zeitpunkt zum Ausstieg, weil ein großer Verlust nicht tragbar ist.
 - Manche Trader geben große Gewinne ab, indem sie schon bei einem Gewinn von einem Dollar aussteigen.
 - Gehen die besten Trades sofort in die eigene Richtung, wird bei einem Lauf dagegen nicht auf den Stop gewartet, sondern ausgestiegen.
+- Wer Verluste nicht annehmen kann, hält die Position, obwohl er weiß, dass er falsch liegt, und aus kleinen Verlusten werden große.
+- Wer nicht akzeptiert, dass Verluste vorkommen, lehnt ein System ab, das in 60 Prozent der Fälle verliert und langfristig trotzdem viel verdient.
+- Jeder Akt hat gute und schlechte Folgen. Gewinne und Verluste sind beide anzunehmen, bei Neigung zum Licht.
+- Gute Trader verdienen gewöhnlich an weniger als der Hälfte ihrer Trades. Wer Verluste nicht aushält, will ein solches Ergebnis nicht.
+- Sie hält die meisten davon ab, Verluste kurz zu halten und Gewinne laufen zu lassen. Wer diese Regel befolgen kann, macht nach Tharp große Vermögen.
+- Etwa 80 Prozent wählen einen erwarteten Verlust von 9.500 Dollar, nämlich 95 Prozent mal 10.000 Dollar, statt eines sicheren Verlusts von 9.000 Dollar.
+- Etwa 80 Prozent nehmen einen sicheren Gewinn von 9.000 Dollar statt eines Spiels mit erwarteten 9.500 Dollar, nämlich 95 Prozent mal 10.000 Dollar.
+- Das gibt die Illusion, recht zu haben, und ist in Wahrheit Gewinne kurz schneiden und Verluste laufen zu lassen.
+- Verlierer werden gepflegt und wachsen. Gewinne werden vorzeitig gesichert. Viele kleine Anleger gehen pleite, weil sie Verluste nicht nehmen können.
 
 ## Funktionsweise
 

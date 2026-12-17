@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Schiefe
@@ -194,6 +194,9 @@ aktualisiert: 2026-12-14
 - Das gilt besonders für überlegene Investoren mit vielen hohen Renditen, die Capital-Growth-Ideen nutzen und dadurch höheres Wachstum bei höherer Vermögensschwankung haben.
 - Die symmetrische Downside-Sharpe setzt die Aufwärtsabweichung gleich dem Abwärtsrisiko und verwendet die tatsächlichen Gewinne nicht, damit hohe positive Ausreißer die Kennzahl nicht verschlechtern.
 - Berkshire Hathaway zeigt in den Monatsrenditen fette Ränder auf der Gewinnseite und auf der Verlustseite.
+- Bei einer Normalverteilung der Kurse erfasst eine Standardabweichung der Kursänderung in beide Richtungen etwa 67 Prozent der Kurse, zwei Standardabweichungen etwa 97 Prozent.
+- Marktkurse sind nicht normal. Sie sind nach rechts schief, deshalb braucht die Standardabweichung eine Korrektur für diese Schiefe.
+- Die Korrektur beträgt etwa 10 Prozent auf der ersten Standardabweichung und etwa 20 Prozent auf der zweiten Standardabweichung.
 
 ## Funktionsweise
 
@@ -207,6 +210,7 @@ aktualisiert: 2026-12-14
 
 ## Anwendung im Trading
 
+- Cynthia Kase nennt den entsprechend korrigierten Stop Dev-Stop. Eine Stufe ist die Average True Range der letzten 30 Tage plus eine Standardabweichung plus 10 Prozent, eine andere plus zwei Standardabweichungen plus 20 Prozent.
 
 ## Regeln und Kriterien
 

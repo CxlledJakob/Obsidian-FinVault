@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Dispositionseffekt
@@ -110,6 +110,16 @@ aktualisiert: 2026-12-15
 - Aus dem Papiergewinn wird ein Papierverlust. Der Anleger tröstet sich damit, es sei ja nur ein Papierverlust. Nach jeder großen Hausse wurden viele schließlich gezwungen, genau solche Papierverluste in echte Verluste zu verwandeln.
 - Lefèvre: Läuft der Markt gegen einen, hofft man, jeder Tag sei der letzte, und verliert mehr, als wenn man der Hoffnung nicht gefolgt wäre. Läuft er mit, fürchtet man, der nächste Tag nehme den Gewinn, und man steigt zu früh aus.
 - Der erfolgreiche Trader muss diese Impulse umkehren: statt zu hoffen fürchten, dass der Verlust viel größer wird, und statt zu fürchten hoffen, dass der Gewinn größer wird.
+- Wer Verluste nicht annehmen kann, will eine Position nicht verlassen, obwohl er weiß, dass er falsch liegt, und aus kleinen Verlusten werden eher große.
+- Wer nicht akzeptiert, dass Verluste eintreten, kann ein System nicht annehmen, das langfristig viel Geld verdient und trotzdem in 60 Prozent der Fälle verliert.
+- Bei einem sicheren Verlust von 9.000 Dollar gegen eine 5-prozentige Chance auf keinen Verlust und eine 95-prozentige Chance auf 10.000 Dollar Verlust wählen etwa 80 Prozent das riskante Spiel. Dessen Erwartungswert ist 9.500 Dollar Verlust, größer als der sichere Verlust.
+- Die meisten rechnen damit, der Verlust höre auf und der Markt drehe. Gewöhnlich tut er das nicht. Der Verlust wächst und wird noch schwerer zu nehmen, bis er erzwungen wird.
+- Viele kleine Anleger gehen pleite, weil sie Verluste nicht nehmen können.
+- Bei einem sicheren Gewinn von 9.000 Dollar gegen eine 95-prozentige Chance auf 10.000 Dollar und eine 5-prozentige Chance auf keinen Gewinn wählen etwa 80 Prozent den sicheren Gewinn. Der Erwartungswert des Spiels ist 9.500 Dollar, größer als 9.000.
+- Sobald ein Gewinn in der Hand ist, wird er bei jedem Anzeichen einer Wendung mitgenommen, auch ohne Ausstiegssignal, aus Angst, er entgehe.
+- Verlierer werden gepflegt, bis sie größer werden. Gewinne werden vorzeitig mitgenommen, damit sie Gewinne bleiben.
+- Der Spruch, Chancen zu ergreifen und im Unglück standzuhalten, beschreibt die Verzerrung. Der gute Trader soll Gewinnchancen sorgfältig beobachten und beim ersten Anzeichen von Unglück wie ein Hirsch fliehen.
+- Die Verzerrung schafft die Illusion, recht zu haben, und schneidet in Wahrheit die Gewinne kurz und lässt die Verluste laufen.
 
 ## Funktionsweise
 
@@ -149,6 +159,7 @@ aktualisiert: 2026-12-15
 - Stop-Losses waren auf diesem hohen Niveau im Allgemeinen nicht in Gebrauch, während sie bei tieferen Preisen frei gesetzt worden waren.
 - Das erworbene Vertrauen führte zu umfangreichen Käufen auf den ersten größeren Rücksetzer von den Extremhochs; diese Positionen wurden später zu deutlich tieferen Preisen liquidiert.
 - Die Handelsmethode jedes Kontos änderte sich mit dem Fortschreiten des Bullenmarkts von Stufe zu Stufe unbeabsichtigt und deutlich.
+- Ein Kunde mit herausragender Treffergenauigkeit in einem täglichen Fax, das weltweit gelesen wird, handelt den betreffenden Rohstoff schlecht. Sobald eine Prognose öffentlich ist, hängt das Ego daran, und Abweichungen im Trade sind schwer anzunehmen.
 
 ## Unterschiedliche Quellenpositionen
 

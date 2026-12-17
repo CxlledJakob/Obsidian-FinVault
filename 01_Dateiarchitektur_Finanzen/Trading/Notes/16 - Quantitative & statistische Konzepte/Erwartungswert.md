@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Erwartungswert
@@ -27,6 +27,8 @@ aktualisiert: 2026-12-14
 - Das ℓ-te zentrale Moment ist mℓ = E[(X − µx)ℓ] = Integral (x − µx)ℓ f(x) dx, sofern das Integral existiert.
 - Eine Assetklasse ist hier ein Portfolio homogener Assets, das langfristig eine positive Überschussrendite über den risikofreien Satz liefert, entsprechend einer Risikoprämie für das Halten des Assets.
 - Bernoulli berechnet den klassischen Erwartungswert, indem jeder mögliche Gewinn mit der Zahl der Arten multipliziert wird, auf die er eintreten kann, und die Summe durch die Zahl der Fälle von gleicher Wahrscheinlichkeit geteilt wird.
+- Der Erwartungswert sagt hier, wie viel man im Schnitt über eine Anzahl von Trades je riskiertem Dollar erwarten kann.
+- Ihn bilden die ersten vier Schlüsselvariablen: Zuverlässigkeit, relative Größe von Gewinn und Verlust, Handelskosten und Häufigkeit der Gelegenheiten. Kapitalgröße und Positionsgrößenmodell gehören zum Money Management.
 
 ## Kernaussagen
 
@@ -1009,6 +1011,17 @@ aktualisiert: 2026-12-14
 - Marktanalyse beruht weitgehend auf Wahrscheinlichkeiten und kennt kaum eiserne Gewissheiten. Die Logik, aus den Signalen A und B folge sicher das Ergebnis C, hält in den Märkten nicht.
 - Ralph Vince: Solange die Münze in der Luft ist, lässt sich Kopf oder Zahl nicht sicher sagen. Über viele Würfe ist der Ausgang dennoch vernünftig vorhersagbar.
 - Unfähigkeit, die Grundbegriffe der Wahrscheinlichkeit zu zählen, ist für Trader eine tödliche Schwäche. Wer aus 50 Prozent Regen am Samstag und 50 Prozent am Sonntag auf ein sicher verregnetes Wochenende schließt, versteht die Wahrscheinlichkeit nicht.
+- Eine Low-Risk-Idee verlangt einen langfristig positiven Erwartungswert zusammen mit einem lebbaren Verhältnis der Gesamtrendite zum maximalen Peak-to-Trough-Drawdown.
+- Tharp kennt keinen von 1.000 Tradern, der beim Entwickeln oder Prüfen eines Signals den Prozentsatz berücksichtigt, mit dem das vorhergesagte Ergebnis dem Signal folgt. Die meisten testen ihre Systeme nicht und kennen ihren Erwartungswert nicht. Der Verweis geht auf Kapitel 6.
+- Tom Basso setzt für jedes Szenario eine Spanne der Erwartung. Liegen die Ergebnisse darin, läuft alles wie geplant. Liegen sie außerhalb, wird untersucht, was zu reparieren ist.
+- Er erwartet im besten Fall 40 Prozent, im schlechtesten 10 Prozent und im Schnitt 15 bis 25 Prozent, bei Worst-Case-Drawdowns von 25 Prozent.
+- Ein System, das halb richtig liegt und Gewinne vom Doppelten der Verluste hat, kann durch Zufall zehn Verluste in Folge haben und trotzdem wie erwartet arbeiten.
+- Ein Jahr mit mehr als 40 Prozent Rendite lag außerhalb seiner Extreme und zeigte, dass das Risiko zu groß war.
+- Psychologie und Positionsgröße werden erst sinnvoll, wenn über Stops und Ausstiege eine Methode mit positivem Erwartungswert steht.
+- Man kann jedes Konzept handeln, solange der Erwartungswert positiv ist. Diese Annahme trägt Tharps Denken über Systeme immer noch.
+- Ein Einstieg hoher Wahrscheinlichkeit ohne Ausstiegsidee und ohne angemessene Positionsgröße führt gewöhnlich zu einem negativen Erwartungswert.
+- Mit verstandenem Ausstieg und verstandener Positionsgröße kann ein Einstieg mit nur 40 Prozent Gewinnern genügen.
+- Bei der Trendfolge kann die Zuverlässigkeit weit unter 50 Prozent liegen und der Erwartungswert trotzdem positiv sein, weil der durchschnittliche Gewinntrade viel größer ist als der durchschnittliche Verlusttrade.
 
 ## Funktionsweise
 
@@ -1115,6 +1128,10 @@ aktualisiert: 2026-12-14
 - Der gepaarte t-Test für abhängige Beobachtungen prüft auf den Quartalsgrößen ln(1+rt) die Null, dass E[ln(1+r)] gleich E[ln(1+r′)] ist, gegen die Alternative, dass E[ln(1+r)] größer ist als E[ln(1+r′)].
 - Die Testgröße ist t gleich d geteilt durch σ(d) geteilt durch die Wurzel aus n; d ist der Mittelwert der Differenzen der ln(1+r)-Reihen und σ(d) deren Standardabweichung.
 - Dieselbe Testform verwenden auch Fama und MacBeth (1974).
+- Formel 6-2 ist additiv: Die Produkte aus Wahrscheinlichkeit und Auszahlung aller Gewinnfälle werden summiert, ebenso die aller Verlustfälle, und die negative Summe wird von der positiven abgezogen.
+- Im Markt kennt man Gewinn- und Verlustwahrscheinlichkeit sowie die Beträge nicht genau. Historische Tests und große Stichproben aus dem Echtzeit-Handel geben eine allgemeine Vorstellung. So lassen sich Systeme vergleichen, wobei Zeit, Positionsgröße und unterschiedliche Instrumentenpreise herausgerechnet werden.
+- Der Gesamterwartungswert eines bereits genutzten oder getesteten Systems ist zunächst der Gesamtgewinn geteilt durch die Zahl der Trades. Das ist noch nicht der Erwartungswert je riskiertem Dollar.
+- Zur Rechnung je Dollar entfernt man die Positionsgröße, indem man nur Einzelstücke oder 100-Aktien-Blöcke betrachtet, gruppiert die Trades in Gewinn- und Verlustspannen von 100 oder 500 Dollar je nach typischem kleinstem Verlust und rechnet die Gruppen mit diesem kleinsten Verlust als Einheit in eine Wahrscheinlichkeitsmatrix um. In diesem Schritt wird der Erwartungswert beurteilt, nicht verbessert.
 
 ## Voraussetzungen
 
@@ -1149,6 +1166,10 @@ aktualisiert: 2026-12-14
 - Ein Portfolio b* heißt log-optimal, wenn kein Konkurrent die erwartete Logrendite verbessert, also E log((b′X)/(b*′X)) ≤ 0 für jedes zulässige b. Ist das Maximum endlich, erreicht jedes maximierende Portfolio diese Eigenschaft.
 - Die Kuhn-Tucker-Bedingung lautet: der erwartete Score α*_j = E{X_j / (b*′X)} ist für alle Komponenten höchstens 1, gleichwertig (b, α*) ≤ 1 für jedes Portfolio b.
 - Ein log-optimales Portfolio existiert immer. Es ist eindeutig, wenn die bedingte Verteilung von X vollen Träger hat und nicht in einer Hyperebene liegt. Die erzielte Rendite (b*, X) ist auch dann eindeutig, wenn mehrere log-optimale Portfolios existieren.
+- Ein System mit mindestens 100 Trades und einem Erwartungswert über 50 Cent je riskiertem Dollar gilt als gutes System. Das sind allgemeine Richtlinien für ein gutes langfristiges System; bei genug Gelegenheiten ist ein deutlich niedrigerer Erwartungswert akzeptabel.
+- Ein System mit 50 Cent Erwartungswert nach Transaktionskosten und drei Trades je Woche ist viel besser als ein System mit demselben Erwartungswert und einem Trade je Monat.
+- Der Vergleich zweier Systeme über Erwartungswert mal Gelegenheit gilt nur, wenn drei Bedingungen erfüllt sind: volle Nutzung des Positionsgrößenalgorithmus, sobald Gelegenheiten da sind; Ausstieg, sobald die Ausstiegsstrategie auslöst; und volle Nutzung weiterer Gelegenheiten, sobald Kasse frei ist.
+- Den langfristigen Erwartungswert verwirklicht man nur, wenn die Positionsgröße zum Eigenkapital passt. Die Größe eines einzelnen Trades muss niedrig genug sein, um den Erwartungswert über viele Trades zu realisieren.
 
 ## Risiken und Grenzen
 
@@ -1180,6 +1201,8 @@ aktualisiert: 2026-12-14
 - Ist das Anfangsvermögen im Verhältnis zum größten möglichen Gewinn unendlich groß, gilt die übliche lineare Bewertungsregel näherungsweise, auch noch bei Spielen von unbedeutendem Einsatz.
 - In Modell I existiert keine Lösung, wenn k hoch γ mindestens 1 geteilt durch α ist. Hinreichend, aber nicht notwendig, für die Nichtexistenz ist bereits, dass r hoch γ mindestens 1 geteilt durch α ist.
 - Die geschlossene Lösung von Phelps ist im allgemeinen Fall falsch, sobald das Nichtkapitaleinkommen positiv und die Verteilung des Wachstumsfaktors nicht degeneriert ist. Eine analytische Lösung seines Problems scheint dann nicht zu existieren; die Einführung von Kreditaufnahme und Kreditvergabe ist es, die in der Verallgemeinerung die geschlossene Form sichert.
+- Handelskosten aus Ausführung und Kommission werden oft schon in Durchschnittsgewinn und Durchschnittsverlust eingerechnet; ihre Größe soll trotzdem bekannt sein. 100 Dollar Kosten auf einem Konto von 1.000 Dollar sind 10 Prozent Abschlag je Trade, bevor ein Gewinn entsteht, sodass im Schnitt mehr als 10 Prozent Gewinn je Trade nötig sind, nur um die Kosten zu decken. Auf einem Konto von einer Million Dollar sind dieselben 100 Dollar unbedeutend.
+- Im 60-Prozent-Spiel mit 100 Dollar Einsatz löscht der Einsatz des gesamten Kapitals im ersten Zug das Spiel, sobald die schwarze Murmel kommt, Wahrscheinlichkeit 40 Prozent. Drei Verluste in Folge bei einem Einsatz von jeweils 50 Prozent des Restes, etwa eine Chance von eins zu fünf, lassen 12,50 Dollar übrig; zum Breakeven fehlen 87,50 Dollar, ein Anstieg von 700 Prozent.
 
 ## Beispiele
 
@@ -1350,6 +1373,17 @@ aktualisiert: 2026-12-14
 - Im Beispiel mit 5 Prozent risikolos und minus 60 oder plus 100 Prozent mit gleichen Chancen ist die erwartete Rendite des riskanten Assets 20 Prozent, die zusammengesetzte Wachstumsrate bei vollem Einsatz darin aber minus 10,55 Prozent. Der Erwartungswert des Vermögens kann gegen unendlich gehen, während der Median gegen null geht.
 - Beim Kentucky Derby am 7. Mai 1983 lagen der Sieg-Pool bei 3.143.669 Dollar, der Show-Pool bei 1.099.990 Dollar, die Sieg-Wette auf Sunny's Halo bei 745.524 Dollar und die Show-Wette bei 179.758 Dollar.
 - Ohne Anpassung an Kentuckys Q gleich 0,85 ist der Show-Erwartungswert 1,08 und liegt unter der Schwelle 1,10; mit der Anpassung ist er 1,14.
+- Das Daytrading-System eines Kunden hat Gewinne, die deutlich größer sind als die Verluste, eine Zuverlässigkeit unter 50 Prozent und trotzdem sehr hohe Renditen. Es zeigt andere Arten, kurzfristige Systeme zu denken.
+- Ein Erwartungswert von 15 Cent je riskiertem Dollar oder weniger, gerechnet aus den Ergebnissen des echten Handels, kann an psychologischen Problemen liegen, etwa daran, das System nicht zu befolgen oder in Panik zu früh Gewinne mitzunehmen.
+- Ein Butterfly hat gewöhnlich ein sehr niedriges Risiko und eine sehr hohe Erwartung, einen Gewinn zu machen.
+- Murmelspiel mit 60 blauen und 40 schwarzen Murmeln, Zurücklegen nach jedem Zug, Gewinn oder Verlust genau des riskierten Betrags: Erwartungswert 0,2. Man bekommt im Schnitt den Dollar zurück plus 20 Cent, gewinnt nur etwa 60 Prozent der Züge und kann über 1.000 Versuche leicht zehn Verluste in Folge haben. Bei 2 Dollar Einsatz je Zug sind über 1.000 Versuche wahrscheinlich 400 Dollar zu erwarten.
+- Zweites Spiel, 100 Murmeln: 50 schwarze verlieren 1 zu 1, 10 blaue verlieren 2 zu 1, 4 rote verlieren 3 zu 1, 20 grüne gewinnen 1 zu 1, 10 weiße gewinnen 5 zu 1, 3 gelbe gewinnen 10 zu 1, 3 klare gewinnen 20 zu 1. Positive Seite 1,6, negative Seite 0,82, Erwartungswert 78 Cent je Dollar bei nur 36 Prozent Gewinnchance, fast viermal das erste Spiel bei gleichem Opportunity-Faktor.
+- 99 Verlusttrades zu je 1 Dollar und ein Gewinntrade von 500 Dollar ergeben 401 Dollar netto. Bei 1 Dollar Kosten je Trade, also 100 Dollar auf 100 Trades, bleiben 301 Dollar. Überwiegt die Summe der Verluste die Summe der Gewinne, ist der Erwartungswert negativ.
+- Liegt der kombinierte Effekt der ersten drei Variablen bei 20 Cent je riskiertem Dollar, bringen 100 Trades zu je 100 Dollar Risiko zusammen 2.000 Dollar, sofern sie diesen Satz netto tatsächlich erreichen. Hundert solcher Trades an einem Tag ergeben 2.000 Dollar am Tag, hundert im Jahr nur 2.000 Dollar im Jahr.
+- 500 Dollar netto nach 100 Trades sind 500 Dollar Wachstum im Jahr, wenn die 100 Trades ein Jahr brauchen. Bei 100 Trades je Tag und 20 Handelstagen im Monat nennt der Text 120.000 Dollar Wachstum im Jahr, bei identischem Erwartungswert.
+- Über eine Stunde ist Spiel 1 mit 20 Cent mal 60 Gelegenheiten gleich 12,00 Dollar besser als Spiel 2 mit 78 Cent mal 12 Gelegenheiten gleich 9,36 Dollar, wenn je Zug nur 1 Dollar riskiert wird.
+- Ein System mit 90 Prozent Gewinnern, durchschnittlichem Gewinn 275 Dollar, 10 Prozent Verlierern und durchschnittlichem Verlust 2.700 Dollar hat die Erwartung (0,9 mal 275) minus (0,1 mal 2.700) gleich minus 22,5 und verliert schließlich das ganze Geld.
+- Beispielsystem, zwei Jahre, 103 Trades, 60 Gewinner (58,3 Prozent), 43 Verlierer (41,7 Prozent): Gesamtgewinn 54.147 Dollar, Gesamtverlust 43.304 Dollar, Nettogewinn 10.843 Dollar. Die Matrix mit etwa 500 Dollar Mindestverlust als Einheit ergibt 21,7 Cent je riskiertem Dollar, positive Seite 1,127 und negative Seite 0,91. Die ausgeschriebene Zwischenrechnung (0,417 mal 1.353,68) minus (0,583 mal 721,73) ergibt 143,71 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -1367,6 +1401,8 @@ aktualisiert: 2026-12-14
 - Für eine Folge von Spielen, deren Nutzen eine feste Potenz des Endvermögens ist, geht das Verhältnis der Erwartungsnutzen gewöhnlich mit der Spiellänge gegen unendlich, sodass die Maximum-Expected-Log-Regel dort nicht asymptotisch optimal erscheint. Das betrifft Spiele unterschiedlicher fester Länge, nicht ein einziges nicht endendes Spiel.
 - Thorp und Whitley: Zwei auf (0, unendlich) differenzierbare Nutzen mit positiver, streng fallender Ableitung, die keine positive affine Umformung voneinander sind, haben in einer Einperiodenlage aus Cash und einer zweiwertigen riskanten Anlage verschiedene und eindeutige optimale Strategien. Kein Nutzen dieser Klasse dominiert einen anderen im Erwartungsnutzen für jede Lage.
 - Samuelson hält die Maximierung von minus 1 durch x für eine bessere Beschreibung der Daten als die Maximierung von log x. Für eine günstige Münze steigt der von minus 1 durch x gewählte Bruch von halbem Kelly auf volles Kelly, wenn die Gewinnwahrscheinlichkeit von 1/2 auf 1 geht.
+- Der Chaos-Theoretiker hielt jedes System für unmöglich und alles für Glück und individuelle Psychologie, und er bestritt, dass sich aus Vergangenheitsdaten irgendein Erwartungswert entwickeln lässt.
+- Der Heilige Gral bedeutet, sich selbst im Markt zu finden. Wer nervös ist, gar nicht mehr handeln kann und glaubt, sein Magen halte ihn vom Handel ab, und wer nicht glaubt, mit dem Problem etwas zu tun zu haben, versteht diese Bedeutung nicht.
 
 ## Eigene Erkenntnisse
 

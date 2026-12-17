@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Fixed Fractional
@@ -155,6 +155,9 @@ aktualisiert: 2026-12-14
 - Bei 30.000 Dollar auf dem Konto sind höchstens 600 Dollar je Trade erlaubt, bei 10.000 Dollar höchstens 200 Dollar.
 - Weniger als diese zwei Prozent zu riskieren ist erlaubt, mehr nie.
 - Ein akzeptables Geschäftsrisiko hängt zuerst von der Kontogröße ab, außerdem von der Handelsmethode und der Schmerztoleranz; einen Standard-Dollarbetrag gibt es nicht.
+- Das Prozent-Risiko-Modell gibt allen Trades dasselbe Risiko und erlaubt ein stetiges Portfoliowachstum. Tharp empfiehlt es als bestes Modell für langfristige Trendfolger.
+- Es gibt ein Mindestmaß an Risiko je Trade. Manche Trades werden abgelehnt, weil sie zu riskant sind. Das kann ein Nachteil sein.
+- Jede Positionsgröße, die auf dem eigenen Eigenkapital beruht, ist eine Antimartingale-Strategie. Die Größe steigt nach Gewinnen.
 
 ## Funktionsweise
 
@@ -168,6 +171,12 @@ aktualisiert: 2026-12-14
 - Dieselbe Strategie in allen Perioden bedeutet konstante Anteile. Das Vermögen ist dann das Produkt unabhängiger, identisch verteilter Wachstumsfaktoren.
 - Dieselbe wiederholte Aufteilung ist genau für eine Nutzenfamilie optimal, nämlich x hoch γ durch γ mit γ ungleich 0 und log x mit γ gleich 0. Für alle anderen Nutzenfunktionen ist in jeder Zwischenperiode ein anderer Anteilsvektor nötig.
 - Die untersuchten Strategien entstehen, indem der Anteil des Anlagekapitals variiert wird, der dem Kelly-Portfolio zugeteilt wird. Gesetzt wird dieser Anteil des Anfangsvermögens und danach des jeweils aktuellen Vermögens an jedem Entscheidungspunkt.
+- Riskiert man einen konstanten Prozentsatz des Eigenkapitals, zum Beispiel 1 Prozent, wird jedes 1-R-Risiko gleichgesetzt, auch wenn das R der einzelnen Trades verschieden ist.
+- Bei 100.000 Dollar sind 1 Prozent 1.000 Dollar Risiko je Position. Ist 1 R ein Dollar, werden 1.000 Aktien gekauft; ist 1 R 10 Dollar, werden 100 Aktien gekauft. In beiden Fällen bleibt das 1-R-Risiko 1 Prozent des Eigenkapitals.
+- Ein Prozent-Risiko-Algorithmus riskiert fortlaufend einen konstanten Prozentsatz des jeweils aktuellen Kontokapitals. Ein 1-R-Risiko ist dann dasselbe, unabhängig vom Zeitpunkt und vom Markt, weil die Positionsgröße immer derselbe Prozentsatz des Eigenkapitals ist, egal wie groß das anfängliche R ist.
+- Das Prozent-Risiko-Modell steuert die Größe als Funktion des Worst-Case-Verlusts der Position. Gold bei 380 Dollar, Ausstieg bei 370, Risiko 1.000 Dollar je Kontrakt. Bei 50.000 Dollar Konto und 2,5 Prozent, also 1.250 Dollar zulässigem Risiko, ergeben 1.000 Dollar je Kontrakt 1,25 Kontrakte, gekauft wird einer.
+- Dieselbe Rechnung für Short-Mais bei 4,03 Dollar mit Stop bei 4,08 Dollar: 5 Cent mal 5.000 Bushel sind 250 Dollar je Kontrakt. 1.250 geteilt durch 250 ergibt 5 Kontrakte.
+- Das Modell ist das erste, das ein 1-R-Risiko für jedes gehandelte Instrument gleich bedeuten lässt.
 
 ## Voraussetzungen
 
@@ -202,6 +211,10 @@ aktualisiert: 2026-12-14
 - 2 Prozent sind die Obergrenze, nicht das Ziel. Gute Trader bleiben deutlich darunter. Ein Hedgefonds-Manager riskierte nie mehr als 0,5 Prozent und wollte sich beibringen, 1 Prozent zu riskieren. Wer sich eines Trades besonders sicher ist, darf den Satz nicht anheben.
 - In einem Schulkonto von 40.000 Dollar war das maximale Risiko je Trade 1 Prozent, also 400 Dollar.
 - Mit wachsendem Konto kann die genutzte Fraktion unter der Obergrenze variieren: etwa ein Drittel des Maximums für normale Trades, zwei Drittel für besonders starke und der volle Betrag für außergewöhnliche. Das Maximum selbst bleibt die Grenze.
+- Das Gesamtrisiko hängt von der Stopgröße und vom Erwartungswert ab. Die meisten langfristigen Trendfolger nutzen weite Trailing Stops, ein Mehrfaches der durchschnittlichen Tagesspanne, verdienen in 40 bis 50 Prozent der Fälle und haben ein Verhältnis von Gewinn zu Risiko von 2,0 bis 2,5. Liegt das eigene System außerhalb dieser Bereiche, sind die Prozentsätze selbst zu bestimmen.
+- Wer fremdes Geld handelt, sollte je Position weniger als 1 Prozent riskieren. Mit eigenem Geld ist alles unter 3 Prozent wahrscheinlich in Ordnung. Wer über 3 Prozent riskiert, ist ein Gunslinger und muss das gesuchte Verhältnis von Risiko zu Gewinn verstehen.
+- Stops, die kleiner sind als die Tagesspanne, brauchen Richtwerte von etwa der Hälfte der genannten Prozentsätze oder weniger. Liegen Zuverlässigkeit über 50 Prozent und das Verhältnis von Gewinn zu Risiko bei 3 oder besser, kann ein höherer Prozentsatz ziemlich sicher riskiert werden.
+- Mit einer Million Dollar und 1 Prozent Risiko entsprechen die Einsatzgrößen dem Handel eines Kontos von 100.000 Dollar mit 10 Prozent Risiko. Der Text folgert, dass man dieses System wohl nicht handeln sollte, ohne mindestens 100.000 Dollar zu haben.
 
 ## Risiken und Grenzen
 
@@ -215,6 +228,10 @@ aktualisiert: 2026-12-14
 - Ist das Kapital diskret, werden die Kelly-Einsätze abgerundet, um Überwetten zu vermeiden. Mindestens eine Einheit bleibt ungesetzt. Im schlechtesten Fall bleibt eine Einheit, dann endet das Wetten. Weil anteiliges Kelly weniger setzt, gilt dasselbe für alle solchen Strategien.
 - Bei gehebelten Wetten, also bei Einsätzen über das eigene Vermögen hinaus mit geliehenem Geld, kann der Investor mehr als das Anfangsvermögen verlieren und bankrottgehen.
 - Beim Münzwurf liegt der Wetter bei jeder festen Bruchteilstrategie zurück, sobald die Zahl der Gewinne gleich der Zahl der Verluste ist.
+- Ein Trader, der das Risiko auf 3 Prozent des Eigenkapitals begrenzt, konnte den Yen-Trade nicht nehmen. Sein Konto hatte 100.000 Dollar, das Exposure lag über der Grenze. Er hatte keinen profitablen Monat, während der Trader mit einem Kontrakt je 50.000 Dollar den größten Monatsgewinn der Firmengeschichte machte, 20 Prozent. Umgekehrt hätte derselbe Trade gegen ihn ein großer Verlust sein können.
+- Auf einem Konto von 30.000 Dollar, das vielleicht drei Maiskontrakte, einen S&P und einen Bond handeln könnte, können das Prozent-Risiko-Modell und das Prozent-Volatilitätsmodell S&P und Bond ablehnen.
+- Das Modell eine Einheit je festem Geldbetrag lehnt S&P und Bond auf diesem Konto nicht ab.
+- Das am Stop riskierte Geld ist nicht das tatsächliche Risiko. Gallacher hält die Exposure für ungleich: 3 Prozent Risiko können je nach Lage des Stops eine oder 30 Einheiten sein.
 
 ## Beispiele
 
@@ -222,9 +239,23 @@ aktualisiert: 2026-12-14
 - Beim Blackjack mit etwa 2 Prozent gewichtetem Vorteil ist der optimale Einsatz ebenfalls 2 Prozent des Vermögens. Professionelle Teams nutzen oft einen Kelly-Bruchteil zwischen 0,2 und 0,8.
 - Die Größe des optimalen Einsatzes reicht über die Anwendungen von über der Hälfte bis zu weniger als einem Millionstel des Vermögens. Bei günstigen Lottozahlen ist der Kelly-Einsatz extrem klein. Oft braucht es ein siebenstelliges Anfangsvermögen, um den Kauf eines einzelnen 1-Dollar-Tickets zu rechtfertigen.
 - Bei p = 0,53 ist f* = 0,06 und fc etwa 0,1197. Oberhalb von etwa 12 Prozent treiben die Schwankungen das Kapital unausweichlich gegen null, auch wenn der Pfad zwischendurch schneller gewinnt. g(0,06) = 0,001801, die erwartete Verdopplungszeit liegt bei etwa 385 Versuchen.
+- Abbildung 6-3 setzt im Murmelspiel konstant 1,0, 1,5 und 2,0 Prozent des aktuellen Eigenkapitals je Trade. Über 60 Versuche bei 1,0 Prozent lag die Rendite bei 40,1 Prozent und der Peak-to-Trough-Drawdown bei 12,3 Prozent.
+- Dieselbe konstante 1,0 Prozent gegen den Erwartungswert gesetzt führen dazu, dass man in 64 Prozent der Fälle richtig liegt und trotzdem 37 Prozent des Startkapitals verliert.
+- Im 60-Prozent-Spiel mit 100 Dollar ist ein Einsatz von 100 Prozent des Stake zu groß: Eine schwarze Murmel, Wahrscheinlichkeit 40 Prozent, löscht das Konto im ersten Zug. Ein fester Anteil von 50 Prozent je Zug lässt nach drei Verlusten in Folge nur 12,50 Dollar übrig.
+- Dieselbe 55/21-Tage-Breakout-Prüfung mit Risiko als Prozentsatz des Eigenkapitals, Start wieder eine Million Dollar: Das beste Verhältnis von Gewinn zu Risiko liegt bei etwa 25 Prozent Risiko je Position, verlangt aber einen Drawdown von 84 Prozent. Margin Calls, zu aktuellen und nicht historisch genauen Sätzen, beginnen bei 10 Prozent Risiko.
+- IBM bei etwa 141 Dollar, Konto 50.000 Dollar, Ausstieg bei 137 Dollar, also 4 Dollar je Aktie. 2,5 Prozent sind 1.250 Dollar, geteilt durch 4 sind 312,5 Aktien. 312 Aktien zu 141 Dollar kosten 43.992 Dollar, über 80 Prozent des Kontos, und das geht nur zweimal, ohne den beleihbaren Wert zu überschreiten.
+- Wäre der Stop nur 1 Dollar, auf 140 Dollar, ergäbe das Modell 1.250 Aktien. Die kosten 176.250 Dollar und sind selbst bei voller Margin nicht machbar. Das Risiko bleibt trotzdem auf 2,5 Prozent begrenzt, gerechnet aus Kaufkurs und anfänglichem Stop.
+- Ein Aktienportfolio von einer Million Dollar, volle Margin, 1 Prozent Risiko: 10.000 Dollar je Position. Die Tabelle zeigt nur fünf Aktien, weil der Dollarwert nahe an das Margin-Limit von 2 Millionen Dollar kommt und es mit Transaktionskosten sogar überschreiten kann. Werden die Stops strikt eingehalten, ist das Portfoliorisiko nur 50.000 Dollar plus Slippage und Kosten.
+- Beim Dow-30-Portfolio von Januar 1992 bis Juni 1997, eine Million Dollar, 0,5 Prozent Kosten und denselben 595 Signalen, begrenzt 1 Prozent Risiko die anfängliche Risikoexposure je Aktie auf 10.000 Dollar und sagt nichts über den Aktienwert.
+- Dieses 1-Prozent-Risiko brachte 1.840.493 Dollar Gewinn, 20,92 Prozent jährliche zusammengesetzte Rendite und 14,14 Prozent maximalen Drawdown.
+- Tabelle 12-5 setzt 10.000 Dollar Risiko so um: ATT bei 61,625 Dollar, Stop 2 Punkte, 5.000 Aktien, Positionswert 308.125 Dollar.
+- Lucent steht in Tabelle 12-5 bei 106,250 Dollar, Stop 3 Punkte, 3.300 Aktien, Positionswert 350.625 Dollar.
+- Merck steht in Tabelle 12-5 mit einem Stop von 2,5 Punkten, 4.000 Aktien und einem Positionswert von 499.500 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 
+- Gallacher: ein Konto mit einem Kontrakt und 500 Dollar Risiko ist deutlich weniger riskant als ein Konto mit zwei Kontrakten desselben Rohstoffs und 250 Dollar Risiko je Kontrakt. Tharp nennt diese Aussage wahr.
+- Der Stop ist nur der Preis, den der Broker nennen soll, und garantiert ihn nicht. Bei engen Stops empfiehlt Tharp deshalb das Prozent-Volatilitätsmodell.
 
 ## Eigene Erkenntnisse
 

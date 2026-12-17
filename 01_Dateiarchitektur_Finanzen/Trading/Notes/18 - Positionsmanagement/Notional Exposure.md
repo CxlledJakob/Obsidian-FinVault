@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Notional Exposure
@@ -57,6 +57,10 @@ aktualisiert: 2026-12-13
 - Die Participation Rate einer Wandelanleihe beschreibt im Unterschied zum Delta das Exposure des gesamten Instruments gegenüber Kursänderungen des Underlyings. Weil ein großer Teil der Bewertung aus dem Anleiheelement stammt, ist die Beteiligung am Anstieg typischerweise größer als am Rückgang, im Beispiel 75 Prozent Upside-Capture gegen 65 Prozent Teilnahme am Abwärtspfad.
 - Nach den EIPC-Nutzerfragen sind die Attributionseffekte von Derivaten auf das ökonomische Exposure zu stützen, wenn das den Investmententscheidungsprozess zutreffend abbildet.
 - Der Einfluss von Derivaten ist wie bei jeder anderen Assetklasse entlang des Entscheidungsprozesses zu rechnen. Es kann unpassend sein, die Wirkung der Derivate für sich allein auszuweisen.
+- Als das Kapitel zuerst geschrieben wurde, entsprach ein S&P-Kontrakt etwa 450.000 Dollar Aktien. Der Kontrakt wurde seither um 50 Prozent verkleinert.
+- Ein Kontrakt ist eine Einheit eines Rohstoffs oder Futures. Ein Maiskontrakt umfasst 5.000 Bushel.
+- Eine Tagesbewegung von 4 Cent im Mais entspricht bei 5.000 Bushel einer Preisvariation von 200 Dollar.
+- Ein Goldkontrakt umfasst 100 Unzen, und ein Punkt ist 100 Dollar wert. Bei einer Tagesrange von 3 Dollar hat ein Kontrakt 300 Dollar Tagesvolatilität.
 
 ## Funktionsweise
 
@@ -92,6 +96,11 @@ aktualisiert: 2026-12-13
 - Eine nicht seltene Tagesbewegung von 6 Prozent in diesem Kontrakt bedeutet einen P&L-Ausschlag von 6.000 Dollar.
 - Der E-mini S&P 500, ES, an der CME, die bald mit der NYMEX fusionieren sollte, hat einen Nominalwert von etwa 67.500 Dollar.
 - Eine Tagesbewegung von 6 Prozent oder mehr im ES kam in den letzten 15 Jahren nur zweimal vor; die Margin beträgt 4.500 Dollar, 55 Prozent der Platin-Margin.
+- Das Prozent-Risiko-Modell sagt nichts über den Wert der Aktien, nur über die Risikoexposure. Bei 10.000 Dollar Risiko je Titel liegt der Positionswert von ATT in Tabelle 12-5 bei 308.125 Dollar.
+- Bei demselben Risiko von 10.000 Dollar liegen die Positionswerte bei Lucent bei 350.625 Dollar, bei K-Mart bei 295.000 Dollar, bei Merck bei 499.500 Dollar und bei Dell bei 458.700 Dollar.
+- Das 0,5-Prozent-Volatilitätsmodell hat nichts mit dem Wert des Basiswerts zu tun. Es begrenzt auf einer Million Dollar die Exposure auf die laufende Marktvolatilität auf 5.000 Dollar je Position.
+- Im Equal-Leverage-Modell mit 3 Prozent des Eigenkapitals je Position wird bei einer Million Dollar keine Position größer als 30.000 Dollar.
+- Das sind im Beispiel 1.000 Aktien einer 30-Dollar-Aktie und 300 Aktien einer 100-Dollar-Aktie.
 
 ## Unterschiedliche Quellenpositionen
 

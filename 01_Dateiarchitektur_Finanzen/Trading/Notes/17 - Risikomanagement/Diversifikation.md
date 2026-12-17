@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Diversifikation
@@ -22,6 +22,7 @@ aktualisiert: 2026-12-15
 - Timeframe-Diversifikation setzt die Analyse in Long- und Short-Ideen um und nicht nur in mögliche Long-Positionen.
 - Ein diversifiziertes Portfolio berücksichtigt die Korrelationen zwischen den Anlagen, statt alles in die Titel mit den höchsten erwarteten Renditen zu legen.
 - Diversifikation ist der Besitz vieler statt weniger Wertpapiere; ihr Ziel ist, das Risiko unternehmensspezifischer Ereignisse für das Portfolio insgesamt zu begrenzen.
+- Diversifikation ist das Investieren in unabhängige Märkte, um das Gesamtrisiko zu senken.
 
 ## Kernaussagen
 
@@ -622,6 +623,14 @@ aktualisiert: 2026-12-15
 - Bei Korrelation −1 ist das Paar eine sichere Sache, und die Wachstumsrate steigt mit dem Einsatz ohne Grenze; das ist die vereinfachte Form der klassischen Arbitrage gleichwertiger Titel zu verschiedenen Preisen.
 - Berkshire wird als großes, breit gestreutes Portfolio behandelt; ein Hebelfaktor 6,22 bleibt dort wegen möglicher Kurssprünge trotzdem unratsam.
 - Sind zwei Titel ökonomisch dasselbe, wie BRKA und BRKB bei festem Preisverhältnis 30 zu 1, werden ihre Kovarianzen mit allen anderen Titeln gleich und die Kovarianzmatrix singulär.
+- Ein System mit gutem positivem Erwartungswert verbessert seine Leistung in der Regel, wenn in einem gegebenen Zeitraum mehr Trades gemacht werden.
+- Die Leistung lässt sich gewöhnlich verbessern, indem unabhängige Märkte hinzugenommen werden. Ein gutes System arbeitet in vielen verschiedenen Märkten, und mehr Märkte geben mehr Gelegenheit.
+- Die Leistung lässt sich gewöhnlich auch verbessern, indem unkorrelierte Systeme hinzugenommen werden, jedes mit seinem eigenen Positionsgrößen-Modell.
+- Wächst das Kapital, wird es sicherer, wenn man diversifiziert und den Hebel senkt. Wer die Gewinne weiter hebelt, riskiert den vollständigen Verlust.
+- Ein Portfolio aus Märkten öffnet mehr Handelsgelegenheiten. Der große Trade, vielleicht mehrere in einem Jahr, wird wahrscheinlicher, und ein Quartal oder sogar ein Monat ohne Verlust wird möglich.
+- Mehrere Systeme liefern denselben Vorteil, besonders wenn sie unkorreliert sind. Es laufen immer einige Gewinner, und die Drawdowns werden kleiner oder bleiben aus.
+- Bei unkorrelierten Systemen steht eine größere Kapitalbasis für die Positionsgröße bereit, wenn ein großer Gewinner kommt.
+- Wer diese Prinzipien versteht, kann nach Tharp leicht 50 Prozent im Jahr machen. Ein Schlüssel dafür ist ausreichendes Kapital.
 
 ## Funktionsweise
 
@@ -675,6 +684,12 @@ aktualisiert: 2026-12-15
 - Derselbe Rat, das Risiko zu teilen, gilt für Vermögen in ausländischen Wechseln und in anderen gefährlichen Unternehmungen.
 - Bei Kelly ist der optimale Anteil auf einen Ausgang nach einem empfangenen Symbol die bedingte Wahrscheinlichkeit dieses Ausgangs. Der Einsatz wird dadurch über die möglichen Ausgänge verteilt.
 - In der Praxis verschwinden benchmarked Hedgefehler im großen Buch einer gut diversifizierten Bank oder Versicherung asymptotisch nach dem Gesetz der großen Zahlen, und der Markt wird aus dieser Sicht asymptotisch vollständig. Systematisch teurere Preise machen das Institut weniger wettbewerbsfähig, niedrigere Preise machen es nicht tragfähig.
+- Ein großes Trendfolgesystem zusammen mit einem sehr kurzfristigen System, das Konsolidierungsmärkte nutzt, soll Geld verdienen, wenn keine Trends laufen, die Drawdowns des Trendsystems in diesen Phasen mildern oder insgesamt sogar Gewinn bringen und in die Trends mit einer höheren Kapitalbasis hineinlaufen.
+- Langfristige Trades sind selten, deshalb muss man das Kapital nutzen, indem man viele Märkte handelt.
+- Für große liquide Märkte braucht langfristiger Handel viel Geld. Ohne genug Geld lassen sich die Positionen in einem Portfolio nicht angemessen bemessen, und viele verlieren Geld, weil sie für die Art des Handels, die sie betreiben, nicht genug Kapital haben.
+- Asset Allocation kann heißen, die Hälfte des Kapitals in einer aktiven Anlage wie einem Aktienportfolio zu handeln und den Rest in kurzfristigen zinstragenden Papieren wie Staatsanleihen zu halten.
+- Asset Allocation kann auch heißen, viele Vehikel dynamisch zu verbinden, also Aktien, Rohstoffe und Devisen aktiv zu handeln.
+- Bei Gallacher sinkt das nötige Kapital je Einheit mit der Zahl gleichzeitiger Instrumente: je 1.000 Dollar Tagesrange eine Einheit je 40.000 Dollar, wenn das Instrument allein läuft, je 28.000 Dollar mit einem weiteren und je 20.000 Dollar mit drei weiteren.
 
 ## Regeln und Kriterien
 
@@ -780,6 +795,7 @@ aktualisiert: 2026-12-15
 - Geyer und Ziemba (2008) finden in einem Fünfjahres-Asset-Liability-Modell die Sensitivität in Periode 1 riesig, in Periode 2 niedrig und in Periode 5 im Wesentlichen verschwunden.
 - Alle Aktien heißen aktiv, wenn irgendein maximierendes Portfolio überall positive Gewichte hat, und strikt aktiv, wenn das für jedes solche Portfolio gilt. Dominierte Aktien sind oft inaktiv. Fehlender voller Rang der Kursvektoren senkt die wirksame Dimension von m auf eine kleinere Zahl.
 - Private Märkte lassen sich wegen ihrer Illiquidität nur schwer an veränderte Bedingungen anpassen, und die Spanne zwischen dem obersten Dezil und dem durchschnittlichen Manager ist dort groß.
+- Gallacher: verschiedene Anlagen zu handeln beschleunigt nur die Wirkung der Zeit. N Positionen über ein Jahr zu handeln entspricht beim möglichen Equity-Drawdown dem Handel einer Position über N Jahre.
 
 ## Beispiele
 
@@ -850,6 +866,8 @@ aktualisiert: 2026-12-15
 - Buffett, von Thorp aus einer Fragerunde mit Studenten wiedergegeben: Bei Diversifikation gebe es zwei Ansichten. Profis mit Vertrauen sollten stark konzentrieren. Für alle anderen, wenn es nicht ihr Spiel sei, volle Diversifikation. Die Wiedergabe setzt hinzu, Profis nutzten Kelly, Amateure seien mit Indexfonds nach dem Capital Asset Pricing Model besser bedient.
 - Wenn es das eigene Spiel sei, mache Diversifikation keinen Sinn. Es sei verrückt, Geld in die zwanzigste Wahl statt in die erste zu legen. Wer LeBron James im Team habe, nehme ihn nicht heraus, um jemand anderem Platz zu machen.
 - Markowitz hält einen Portfolioanalytiker für berechtigt, vor mittelwert-varianz-effizienten Portfolios mit höherem Mittelwert und höherer Varianz, aber kleinerem E log(1 plus R) zu warnen und den Kurventeil oberhalb des näherungsweisen Maximums von E log gar nicht zu zeigen. Diese Kombinationen haben mehr kurzfristige Variabilität und weniger Rendite auf lange Sicht.
+- Brinson, Singer und Beebower, Determinants of Portfolio Performance II: An Update, Financial Analysts Journal 1991, Band 47, Seiten 40 bis 49, führen 91,5 Prozent der Renditevariabilität von 82 Pensionsplänen über zehn Jahre auf die Asset Allocation zurück. Aktienauswahl und andere Entscheidungen hatten sehr wenig Einfluss.
+- Bei Brinson, Singer und Beebower war Asset Allocation der Kapitalanteil in Aktien, Anleihen und Kasse. Die Bedeutung verschob sich später darauf, die richtigen Assets auszuwählen.
 
 ## Eigene Erkenntnisse
 

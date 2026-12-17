@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Lead-Lag-Beziehung
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-13
 
 - Kandidaten für die Divergenzanalyse sind Paare, die gewöhnlich kohärent sind, bei denen aber ein bestimmtes Glied im Fall einer Divergenz führende Information über das andere hat; dann besteht eine ziemlich stabile Lead-Lag-Beziehung.
 - Die Impulsantwort ψi ist die Wirkung der Innovation at auf die spätere Beobachtung rt plus i. Nach Orthogonalisierung ist das Element (i, j) von ψ* mit Index ℓ die Wirkung von bj,t auf ri,t plus ℓ.
+- Synergistische Marktanalyse, wie Mendelsohn sie 1991 zuerst beschrieb, quantifiziert komplexe Intermarket-Beziehungen, bewertet die gleichzeitige Wirkung mehrerer verwandter Märkte auf einen gegebenen Markt und misst die Leads und Lags innerhalb dieser Beziehungen.
 
 ## Kernaussagen
 
@@ -83,6 +84,11 @@ aktualisiert: 2026-12-13
 - Richtungswechsel des Diskontsatzes signalisieren verlässlich Primärtrendwenden der Kurzfristzinsen, weil die Zentralbank dieses Zinsniveau im Wesentlichen steuert.
 - Politiker sind ein nachlaufender Indikator. Sie reagieren auf die öffentliche Meinung und nehmen Schwankungen der Menge selten vorweg.
 - Drei Anhebungen des Diskontsatzes lassen die Uhr für den Aktien-Bullenmarkt ticken. Die Vorläufe seit Gründung der Federal Reserve unterscheiden sich von Zyklus zu Zyklus erheblich.
+- Die Verbindung der Intermarket-Analyse mit der klassischen Einmarkt-Technik ist für profitables Handeln in den 1990ern und danach nötig. Der enge Einmarkt-Fokus muss einem Rahmen weichen, der die nichtlineare Abhängigkeit der Finanzmärkte erfasst.
+- Neuronale Netze können disparate Daten zusammenführen und versteckte Muster und komplexe Beziehungen zwischen Märkten finden. Sie quantifizieren subtile Beziehungen und erkennen versteckte Muster zwischen zahlreichen verwandten Märkten.
+- Intermarket-Analyse kann bestehende Einmarkt-Ansätze ergänzen, ohne den Handelsstil zu ändern und ohne Einmarkt-Indikatoren aufzugeben, die einigermaßen funktionieren.
+- Einmarkt-Analyse gleicht einer zugehaltenen Hand vor einem Auge: das periphere Sehen ist scharf eingeschränkt. Intermarket-Analyse stellt dieses weitere Blickfeld wieder her.
+- Prognose ist nie zu 100 Prozent genau und wird es nie sein. Unter Unsicherheit ist sie für Entscheidungen trotzdem ein großer Schritt, weil sie einen vorausschauenden statt nur einen rückblickenden Standpunkt gibt.
 
 ## Funktionsweise
 
@@ -110,6 +116,9 @@ aktualisiert: 2026-12-13
 - Der VMA(5) liefert im Wesentlichen dieselbe dynamische Beziehung wie das VAR(5): die IBM-Monatsrendite hängt von früheren S&P-Renditen ab, die Marktrendite nicht von gelagten IBM-Renditen. Getrieben wird die Struktur von der Marktrendite; die gleichzeitige Korrelation bleibt stark.
 - Beim VARMA(2,1) der logarithmierten Treasury-Sätze besteht eine unidirektionale lineare Beziehung vom 3-Jahres-Satz zum 1-Jahres-Satz: die Elemente (2, 1) aller AR- und MA-Matrizen sind null, mindestens ein Element (1, 2) ist ungleich 0.
 - Die geschätzten Gleichungen lauten r3t gleich 0,025 plus 0,99 mal r3,t minus 1 plus a3t plus 0,47 mal a3,t minus 1, und r1t gleich 0,028 plus 1,82 mal r1,t minus 1 minus 0,84 mal r1,t minus 2 minus 0,97 mal r3,t minus 1 plus 0,98 mal r3,t minus 2 plus a1t minus 0,90 mal a1,t minus 1 plus 1,66 mal a3,t minus 1. Der 3-Jahres-Satz hängt nicht von der Vergangenheit des 1-Jahres-Satzes ab.
+- Anders lassen sich kaum die letzten 10 Jahre Kursdaten von 5, 10 oder 15 verwandten Märkten gleichzeitig daraufhin prüfen, welche Wirkung sie auf einen bestimmten Markt haben.
+- Die Eingaben der VantagePoint-T-Bond-Prognose umfassen Eröffnung, Hoch, Tief, Schluss, Volumen und Open Interest der letzten 10 Jahre aus den tatsächlichen T-Bond-Kontrakten in ihren aktivsten Handelsphasen, plus neun verwandte Märkte: T-Bond-Kassa, NY Light Crude Oil, CRB-Index, D-Mark, US-Dollar-Index, Eurodollar, Comex-Gold, japanischer Yen und S&P 500. Diese neun wurden als signifikant für Treasury Bonds bestimmt.
+- Zur Auswahl der Eingaben gehört die Hauptkomponentenanalyse, um Korrelationen zwischen verwandten Märkten zu finden. Garbage-in, garbage-out gilt auch für neuronale Netze.
 
 ## Unterschiedliche Quellenpositionen
 

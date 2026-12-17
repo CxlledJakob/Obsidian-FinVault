@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Emotionskontrolle
@@ -458,6 +458,24 @@ aktualisiert: 2026-12-15
 - Vor großen Trading-Ereignissen zieht man sich in diesen Raum zurück und lässt mental die eigenen besten Trades und die besten Marktcalls ablaufen, um in die Zone überlegener Leistung zu kommen.
 - Man selbst ist dieser eine Kunde und der Stellvertreter aller anderen Kunden; wer diesen einen über die lange Frist sehr gut bedient, bedient die anderen.
 - Die Vision des einen Kunden wird innerlich, im Sehen, Hören oder Fühlen, bleibt als gegenwärtiger und künftiger Bezug verfügbar und ist auf Ziele und Ergebnisse gerichtet.
+- Erfolg an den Märkten kommt nach Tharp aus innerer Kontrolle.
+- Märkte erzeugen keine Opfer. Anleger machen sich selbst zu Opfern.
+- Jeder Trader steuert sein eigenes Schicksal. Erfolg ohne wenigstens unbewusstes Verständnis dieses Grundsatzes gibt es nicht.
+- Risikokontrolle läuft gegen die natürlichen Neigungen und verlangt enorme innere Kontrolle.
+- Mit dem Selbstbewusstsein entstehen Angst und Gier. Wer die Gier und die Angst aus Mangel ablegt, erreicht die Einheit, aus der große Trader und Investoren hervorgehen.
+- Das Leben beginnt neutral zwischen Gewinn und Verlust: es fürchtet Verluste nicht und begehrt Gewinne nicht. Der Gral steht für diesen Ort.
+- Wer diesen inneren Ort nicht findet, kann Verluste kaum annehmen. Wer die negativen Folgen nicht annehmen kann, wird als Trader nicht erfolgreich.
+- Tharp hält Trading für 100 Prozent Psychologie. Positionsgröße und Systementwicklung gehören dazu, weil Verhalten Information durch das Gehirn verarbeiten muss.
+- Ed Seykota brauchte in einem 10-Wochen-Kurs Ende der 1970er eine Woche für Grundlagen, eine weitere für Donchins 10-20-Moving-Average-Crossover und die übrigen acht Wochen, damit die Teilnehmer das System benutzen und seine Verluste annehmen.
+- Der Heilige Gral ist kein magisches Handelssystem, sondern ein innerer Kampf. Solange der innere Kampf nicht gemeistert ist, bleibt der äußere Kampf mit Märkten und Systemen.
+- David Mobley: Solange man sich selbst nicht beherrscht, kämpft man immer mit dem Markt.
+- Eine Gralslegende sagt, jeder Akt habe gute und schlechte Folgen. Gewinne und Verluste sind beide anzunehmen, bei Neigung zum Licht.
+- Von dem inneren Ort aus sind Gewinne und Verluste gleichermaßen Teil des Tradings.
+- Die meisten erfolgreichen konservativen Anleger tun, wovor andere Angst haben, haben Geduld und warten auf die richtige Gelegenheit. Auch das verlangt innere Kontrolle.
+- Die meisten Trader und Investoren konzentrieren sich im Alltag auf nur eine der sechs Schlüsselvariablen, das Rechtbehalten, und blenden die übrigen aus.
+- Es besteht eine starke psychologische Neigung, bei Anlagen recht zu haben. Bei den meisten Menschen überwiegt sie den Wunsch nach einem Gesamtgewinn oder hindert sie, das eigentliche Gewinnpotenzial zu erreichen.
+- Die meisten Menschen haben ein überwältigendes Bedürfnis, den Markt zu kontrollieren, und enden damit, dass der Markt sie kontrolliert.
+- Menschen wollen bei jedem Trade recht haben und gravitieren deshalb zu Einstiegen mit hoher Wahrscheinlichkeit. Solche Systeme gehen oft mit großen Verlusten und einem negativen Erwartungswert einher. Das Risiko ist in Richtung des Erwartungswerts des Systems zu nehmen.
 
 ## Funktionsweise
 
@@ -683,6 +701,11 @@ aktualisiert: 2026-12-15
 - Linda Raschke: Überkonfidenz, zu groß zu handeln und weitere Fehler mussten ihr etwa 100-mal passieren, bevor sie lernte; zweimal denselben Fehler zu machen reichte nicht.
 - Um aus einem Plan mit dreistelligen Jahresrenditen zu den Besten zu gehören, genügt es, Selbstsabotage durch zu viel Gier oder zu viel Furcht zu vermeiden. Wer sich auf etwas anderes konzentriert als das Halten der Konsistenz, hat die Konzentration falsch gesetzt.
 - Selbstgefälligkeit kann selbst den langfristigsten Trader zerstören. Der Positionstrader wartet auf außergewöhnliche Gelegenheiten und lässt sie sich entfalten, sein Überwachen ist dadurch entspannter.
+- In einer langen Verlustserie bilden Teilnehmer eine von zwei Meinungen: Ein Gewinn ist fällig, oder man wettet gegen den Erwartungswert. Kommt die Serie früh im Spiel, ist die zweite Meinung häufig; kommt sie spät, die erste.
+- Manche setzen tiefer in der Verlustserie größer, weil sie überzeugt sind, ein Gewinner stehe unmittelbar bevor.
+- Die abgebildeten Equity-Kurven bei konstant 1,0, 1,5 und 2,0 Prozent des aktuellen Eigenkapitals setzen voraus, dass man die ganze Zeit völlig ruhig und unbeteiligt bleibt.
+- Mentales Proben soll viele denkbare künftige Verläufe einschließen, auch die Reaktion auf ein Ereignis, auf das man nicht vorbereitet ist.
+- Werden die Handelskosten einbezogen, erscheint häufigeres Handeln vorteilhaft. Diese Annahme lässt den psychologischen Verschleiß durch häufiges Traden außen vor.
 
 ## Beispiele
 
@@ -701,6 +724,7 @@ aktualisiert: 2026-12-15
 
 - Entgegen der Lehre der Vertreter des positiven Denkens hat Angst einen Nutzen. Sie erhält Veränderung aufrecht, so wie viele Alkoholiker die Nüchternheit aus Angst vor dem Schmerz der Folgen des Trinkens halten.
 - Viele Trader verwechseln Selbstvertrauen mit positivem Denken.
+- Anspruchsvollere Schätzungen setzen Psychologie auf etwa 60 Prozent, Positionsgröße auf etwa 30 Prozent und Systementwicklung auf etwa 10 Prozent und sehen innere Kontrolle nur im psychologischen Teil. Tharp setzt dagegen 100 Prozent Psychologie.
 
 ## Eigene Erkenntnisse
 

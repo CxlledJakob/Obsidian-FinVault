@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Equity Curve
@@ -106,6 +106,9 @@ aktualisiert: 2026-12-14
 - Keynes verlor um den Crash 1929 mehr als 50 Prozent seines Vermögens und lag danach über viele Jahre absolut und relativ vorn.
 - Princeton-Newport von November 1968 bis Dezember 1988 zeigt einen glatten kumulierten Pfad: keine Verlustquartale, nur drei Verlustmonate, jährliche Standardabweichung 4 Prozent.
 - Der Medallion Fund startet in der Vermögensgrafik mit 100 Dollar am 31. Dezember 1992; von Januar 1993 bis April 2005 gab es 17 Verlustmonate in 148 Monaten, 3 Verlustquartale in 46 und kein Verlustjahr.
+- Abbildung 6-3 zeigt die Equity-Kurven des Murmelspiels bei konstant 1,0, 1,5 und 2,0 Prozent des jeweils aktuellen Eigenkapitals je Trade, über die ganze Zeit ruhig und unbeteiligt gesetzt.
+- Über 60 Versuche bei 1,0 Prozent betrug die Rendite 40,1 Prozent und der Peak-to-Trough-Drawdown 12,3 Prozent. Es gab drei wesentliche Verlustserien von 5, 6 und 10 Trades.
+- Abbildung 6-4 zeigt die Equity-Kurve bei konstant 1,0 Prozent gegen den Erwartungswert: Man liegt in 64 Prozent der Fälle richtig, hat eine Gewinnserie von 10 Trades und verliert 37 Prozent des Startkapitals.
 
 ## Unterschiedliche Quellenpositionen
 

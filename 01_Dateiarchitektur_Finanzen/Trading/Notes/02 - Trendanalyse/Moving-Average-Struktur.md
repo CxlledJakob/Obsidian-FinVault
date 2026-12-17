@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Moving-Average-Struktur
@@ -44,6 +44,13 @@ aktualisiert: 2026-12-15
 - Gleitende Durchschnitte sollen um die Hälfte ihrer Zeitspanne zurückgesetzt gezeichnet werden: der Mittelpunkt eines 200-Tage-Durchschnitts der Dow Jones Industrials liegt bei 100 Tagen, der letzte Punkt gehört 100 Tage zurück auf den Chart.
 - Gleitende Durchschnitte hinken dem Markt hinterher; ihre Platzierung auf der aktuellen Zeit in den meisten Aktiencharts ist theoretisch falsch.
 - Gleitende Durchschnitte auf Aktiencharts sind Projektionen des künftigen Trends und sind ähnlich zu lesen wie einfache Trendlinien.
+- Ein gleitender Durchschnitt glättet Preisschwankungen, um den zugrunde liegenden Richtungstrend zu zeigen.
+- Ein typisches System ist ein Crossover-Oszillator aus zwei gleitenden Durchschnitten oder aus Preis und einem Durchschnitt. Ein- und Ausstieg liegen dort, wo ein Indikator den anderen kreuzt. Ein Beispiel ist Donchians 5-Tage- gegen den 20-Tage-Durchschnitt.
+- Durch Systemtests lässt sich die Länge der Durchschnitte an das Preisverhalten jedes Marktes anpassen, um die Kreuzungen zu finden, die die Wendungen erfassen und den Lag verringern.
+- Weitere Glättung neben den Durchschnitten sind Preisfilter oder Sensitivitätsbänder um die Durchschnitte und ein dritter Durchschnitt. Beides gehörte zur ursprünglichen Architektur von ProfitTaker. Verbreitet sind auch Bollinger-Bänder und die Kombination aus 4-, 9- und 18-Tage-Durchschnitt.
+- Verschobene Durchschnitte kommen dem gewünschten vorauseilenden Indikator am nächsten, nehmen aber an, der künftige Durchschnittswert sei identisch mit dem heute berechneten. Das ist unter realen Handelsbedingungen eine höchst unrealistische Annahme.
+- Durchschnitte vorherzusagen behält ihren Glättungsnutzen und beseitigt ihren Lag vollständig.
+- VantagePoint besteht aus fünf getrennten Netzen. Das vierte sagt, was ein 5-Tage-Durchschnitt der Schlüsse in 2 Tagen sein wird. Das fünfte sagt, was ein 10-Tage-Durchschnitt der Schlüsse in 4 Tagen sein wird. Die Durchschnittsprognosen bestimmen die Trendrichtung. Trends werden vorhergesagt, indem Durchschnitte bis zu 4 Tage im Voraus prognostiziert werden.
 
 ## Voraussetzungen
 
@@ -64,6 +71,8 @@ aktualisiert: 2026-12-15
 
 ## Risiken und Grenzen
 
+- Gleitende Durchschnitte reagieren an Wendepunkten langsam. Klassische Systeme steigen oft mehrere Tage nach der Richtungsänderung ein und aus, geben Gewinne zurück und können Gewinner in Verlierer drehen.
+- Crossover-Systeme erzeugen in seitwärts oder nicht trendenden Märkten Fehlsignale und Sägezähne, wenn die Durchschnitte sich kreuzen.
 
 ## Beispiele
 

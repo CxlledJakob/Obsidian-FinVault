@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Return on Equity
@@ -23,6 +23,7 @@ aktualisiert: 2026-12-13
 - ROCE = RNOA + (NFO/CSE) × (RNOA − NBC).
 - Die Noncash-Eigenkapitalrendite ist der Nettogewinn ohne Zinsertrag nach Steuern aus Kasse und Wertpapieren, geteilt durch den Buchwert des Eigenkapitals ohne Kasse und Wertpapiere.
 - Die Eigenkapitalrendite wird hier als Gewinn je Aktie des nächsten Jahres geteilt durch den Buchwert des Eigenkapitals heute definiert. Bei Vodafone ist sie der Jahresüberschuss 2010 geteilt durch den Buchwert des Eigenkapitals Ende 2009.
+- Die Eigenkapitalrendite ist bei Buffett im Wesentlichen das Verhältnis der operativen Gewinne zum Eigenkapital der Aktionäre. Operative Gewinne sind die Gewinne abzüglich ungewöhnlicher Posten wie Kapitalgewinne oder -verluste, und das Eigenkapital wird zu Anschaffungskosten bewertet, nicht zum Marktwert.
 
 ## Kernaussagen
 
@@ -251,6 +252,8 @@ aktualisiert: 2026-12-13
 - Liefert das zwei- oder dreistufige Modell einen extrem niedrigen Wert, weil die stabile Ausschüttungsquote für eine reife Firma unter 40 Prozent liegt und aus den Fundamentaldaten kommt, ist die Abhilfe eine höhere Eigenkapitalrendite.
 - Ist im dreistufigen Dividendenmodell die stabile Ausschüttungsquote für eine reife Firma unter 40 Prozent und wird sie aus den Fundamentaldaten abgeleitet, ist die Abhilfe eine höhere Eigenkapitalrendite.
 - Liefern Investitionsausgaben unter der Abschreibung einen zu hohen Wert, ist die passende Reinvestitionsquote das stabile Wachstum geteilt durch die Eigenkapitalrendite.
+- Eines von Buffetts finanziellen Setups verlangt, dass das Geschäft gute Eigenkapitalrenditen erzielt und dabei wenig Schulden einsetzt.
+- Hagstrom nennt zwölf Kriterien Buffetts vor dem Kauf eines Unternehmens. Neun davon sind Setups, darunter diese Eigenkapitalrendite bei wenig Schulden; die übrigen drei können als Einstiegskriterien gelten.
 
 ## Risiken und Grenzen
 

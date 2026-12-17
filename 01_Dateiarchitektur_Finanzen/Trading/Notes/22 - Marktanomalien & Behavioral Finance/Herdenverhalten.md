@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Herdenverhalten
@@ -539,6 +539,12 @@ aktualisiert: 2026-12-15
 - Es mahnt, nach Belegen zu suchen, dass die späte Mehrheit der Nachzügler in den Umzug eintritt.
 - Weil Währungen beliebter geworden sind, eignen sich die Berichte auf CNBC für eine Contrary Opinion.
 - Nachrichten, der Euro gehe auf 1,50 oder 1,60 und der US-Dollar könne nur noch fallen, machen misstrauisch; Nachrichten und Sentiment sind Frühwarnindikatoren, und gesucht wird das dumme Geld, das in den Markt kommt.
+- Joseph Campbell: Das Ödland steht für das unauthentische Leben, in dem die meisten tun, was andere tun, der Menge folgen und tun, was ihnen gesagt wird.
+- Wer als Anleger der Menge folgt, kann in langen Trends Geld verdienen, verliert aber insgesamt wahrscheinlich.
+- Geld entsteht durch unabhängiges Denken und eigene Ideen. Die meisten Anleger fragen dagegen andere um Rat, einschließlich der Nachbarn.
+- Die meisten erfolgreichen konservativen Anleger sind Contrarians: sie tun, wovor alle anderen Angst haben, und warten geduldig auf die richtige Gelegenheit.
+- Menschen strömen zu dem, was nicht funktioniert. Vorträge über Einstiegssignale mit hoher Wahrscheinlichkeit füllen den Saal, und weniger als 1 Prozent lernen dort etwas Wesentliches. Vorträge über die wichtigsten Schlüssel bleiben fast leer.
+- Tharp kennt kaum jemanden, der dauerhaft Geld verdient, indem er Brokern oder Anlageberatern folgt. Die große Ausnahme sind Käufer guter Aktien auf Rat seit 1982, die sie gehalten haben. Auch das könne sich schnell und stark ändern. Andere Ausnahmen sind sehr selten.
 
 ## Funktionsweise
 
@@ -689,6 +695,7 @@ aktualisiert: 2026-12-15
 - Die Lieblingsempfehlungen der Profis schlagen den Markt nur kurz und begrenzt. Über längere Frist übertreffen die gemiedenen Aktien die favorisierten. Unter Leistungsdruck und Unsicherheit wird den S&P 500 zu treffen und zu schlagen zur heiligen Kuh, und Realität wird soziale Realität.
 - Am 29. Mai 2006 war das gesamte Put/Call-Verhältnis das höchste der Geschichte und gab eine bullische Lesart von plus 4; Rekord-Put-Käufe Ende Mai und Anfang Juni 2006 zeigten Odd-Lotter auf dem Bären-Bandwagon, und die Angst war von Preis und Volumen des Index abgekoppelt.
 - Ein Bär auf dem Cover des Economist vom 27. Mai bis 2. Juni 2006 ist Contrary Opinion und eine weitere Lesart von plus 4; viele verkaufen darauf, und genau das wünscht der Wyckoff Composite Man.
+- Auf einer Konferenz etwa ein Jahr nach 1995 hörten 600 Menschen einen Vortrag über Einstiegstechniken mit hoher Wahrscheinlichkeit. Der Redner verkaufte danach in etwa einer halben Stunde Bücher für 10.000 Dollar. Zum Vortrag über Money Management auf derselben Konferenz kamen 30 Menschen, und etwa vier kauften ein Buch.
 
 ## Unterschiedliche Quellenpositionen
 

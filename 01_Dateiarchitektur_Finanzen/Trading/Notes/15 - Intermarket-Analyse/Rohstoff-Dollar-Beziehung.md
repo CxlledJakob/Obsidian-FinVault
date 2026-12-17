@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-17
 ---
 
 # Rohstoff-Dollar-Beziehung
@@ -33,6 +33,8 @@ aktualisiert: 2026-11-29
 - Rohöl ist der Maßstab der Energiemärkte und gibt ein Bild von globalem Wachstum und globaler politischer Stabilität.
 - Kupfer ist das wichtigste Industriemetall, das man beobachten sollte, und eines der stärksten Risk-on-Assets.
 - Mais ist das Agrarprodukt mit der tiefsten Liquidität, ergänzt und ersetzt Weizen, Sojabohnen und sogar Benzin, weil in den USA rund 30 Prozent der Maisnachfrage auf Ethanol entfallen.
+- Wer Gold kauft, kauft in Wirklichkeit die Beziehung zwischen Gold und dem Dollar. Die Beziehung steigt, wenn der Dollar gegenüber Gold an Wert verliert oder wenn Gold gegenüber dem Dollar an Wert gewinnt.
+- Ein Spread setzt eine weitere Beziehung auf, die sich handeln lässt und die vorher so nicht handelbar war.
 
 ## Funktionsweise
 

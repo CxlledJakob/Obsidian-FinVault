@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-17
 ---
 
 # Volatility Targeting
@@ -27,6 +27,9 @@ aktualisiert: 2026-11-29
 - Backtests zeigen, dass dynamische Positionsverschiebung bei Beibehaltung einer festen Volatilität, zusammen mit der Ausweitung über Aktien und Festzins hinaus, Sharpe Ratios maximieren und Drawdowns minimieren kann.
 - Im klassischen Risk Parity entfallen etwa 60 Prozent Gewicht auf Aktien und damit grob 90 Prozent des Risikos, sodass das Volatilitätsziel die Aktienlast ausgleichen soll.
 - Der Benchmark ohne dieses Targeting ist 60 Prozent S&P 500 und 40 Prozent Barclays U.S. Aggregate Bond Index.
+- Tom Basso hält die laufende Volatilität auf einem festen Prozentsatz des Eigenkapitals, zusammen mit dem laufenden Risiko.
+- Die anfängliche Volatilität wird überwacht und auf festgesetzten Grenzen gehalten, als Prozentsatz des Eigenkapitals für ein Portfolio von Instrumenten.
+- Dadurch weiß er, wie stark das Portfolio über Nacht schwanken kann, und das bleibt innerhalb der Grenzen, bei denen er schlafen kann.
 
 ## Funktionsweise
 

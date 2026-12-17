@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Simple Moving Average
@@ -22,6 +22,7 @@ aktualisiert: 2026-12-15
 - In den Simple Moving Average geht gewöhnlich der Schlusskurs der vergangenen x Bars ein.
 - Die Lookback-Periode ist die Zahl der Bars, aus denen dieser gleitende Durchschnitt berechnet wird.
 - Ein einfacher gleitender Durchschnitt behandelt alle Daten gleich. Ein gewichteter und ein exponentieller gewichten die Daten nach vorn.
+- Ein gleitender Durchschnitt glättet Preisschwankungen, um den zugrunde liegenden Richtungstrend zu zeigen.
 
 ## Kernaussagen
 
@@ -102,6 +103,11 @@ aktualisiert: 2026-12-15
 - Jeder Preis ist ein momentaner Wertekonsens der Teilnehmer. Ein gleitender Durchschnitt ist der durchschnittliche Wertekonsens während seines Zeitfensters.
 - Handelt eine Aktie über ihrem gleitenden Durchschnitt, liegt der aktuelle Konsens über dem Durchschnitt und ist bullisch. Handelt sie darunter, liegt er unter dem Durchschnitt und ist bärisch.
 - Trendet der Markt höher, wächst der Anteil der Aktien über ihren gleitenden Durchschnitten. In einem breiten Abwärtstrend schrumpft diese Zahl.
+- Einfache gleitende Durchschnitte gelten wegen ihrer mathematischen Konstruktion als nachlaufender Indikator, obwohl Händler sie ausgiebig nutzen, um Trends zu erkennen. Diese Grenze beschäftigt technische Analysten seit Jahrzehnten. Die Forschung zur Lag-Verringerung hat einen stetigen Strom von Abwandlungen hervorgebracht, ausführlich in Kapitel 8.
+- An Wendepunkten reagieren sie langsam. Klassische Systeme steigen oft mehrere Tage nach der Richtungsänderung ein und aus, geben Gewinne zurück und können Gewinntrades in Verlierer drehen.
+- Von allen Abwandlungen kommt der verschobene Durchschnitt dem Gewünschten am nächsten, weil er versucht, den Durchschnitt in einen vorauseilenden Indikator zu verwandeln. Seine Schwäche ist die Annahme, der künftige Wert sei identisch mit dem heute berechneten Wert.
+- Durchschnitte tatsächlich vorherzusagen behält die Glättung und beseitigt den Lag vollständig.
+- VantagePoint prognostiziert Trends, indem es Durchschnitte bis zu 4 Tage im Voraus vorhersagt. Ein Netz sagt den 5-Tage-Durchschnitt der Schlüsse 2 Tage im Voraus, ein anderes den 10-Tage-Durchschnitt der Schlüsse 4 Tage im Voraus. Diese Prognosen bestimmen die Trendrichtung.
 
 ## Funktionsweise
 
@@ -164,6 +170,17 @@ aktualisiert: 2026-12-15
 - Theoretisch wäre der höchste Wert 100 Prozent und der niedrigste 0 Prozent. In der Praxis schwingen nur außergewöhnliche Bewegungen nahe 90 oder 10 Prozent. Normalerweise toppt er nahe 75 Prozent und bildet Böden nahe 25 Prozent.
 - Elder zeichnet Referenzlinien bei 75 und 25 Prozent und sucht die Marktwende, wenn der Indikator sich diesen Niveaus nähert.
 - Die Signale entstehen nicht durch das Erreichen bestimmter Niveaus, sondern durch die Umkehr in ihrer Nähe. Ein Top ist vollendet, wenn er auf oder über die obere Linie steigt und dann darunter sinkt. Ein Boden ist gebildet, wenn er unter oder nahe die untere Linie fällt und dann nach oben dreht.
+- Ein typisches System kreuzt zwei Durchschnitte oder Preis und Durchschnitt. Donchian nutzt 5 Tage gegen 20 Tage für Ein- und Ausstieg.
+- Die Länge lässt sich je Markt testen, um Wendungen zu erfassen und den Lag zu senken. Preisfilter, Sensitivitätsbänder und ein dritter Durchschnitt gehörten zu ProfitTaker. Weitere verbreitete Mittel sind Bollinger-Bänder und die Kombination aus 4, 9 und 18 Tagen.
+- Vorverarbeitete Eingaben können Differenzen, Verhältnisse und gleitende Durchschnitte von Eröffnung, Hoch, Tief, Schluss, Volumen und Open Interest sein.
+- Der gleitende Durchschnitt ersetzt die Kurse der letzten X Tage durch eine Zahl, die Summe dieser Kurse geteilt durch die Zahl der Tage. Am nächsten Tag fällt der Kurs von vor X Tagen heraus, der neue Kurs kommt dazu, und es wird wieder geteilt.
+- Viele Tage ergeben einen langsamen Durchschnitt, wenige Tage einen schnellen. Ein Markt muss nicht viele Tage steigen, damit der Kurs über seinem 5-Tage-Durchschnitt liegt.
+- Der einfache Durchschnitt gibt dem Tag, der herausfällt, dasselbe Gewicht wie dem jüngsten Tag. Gewichtete Durchschnitte geben jüngeren Daten mehr Gewicht, entweder dem letzten Tag extra oder jedem Tag ein eigenes Gewicht.
+- Ein Beispiel eines 10-Tage-gewichteten Durchschnitts multipliziert den entferntesten Tag mit 1, den nächsten mit 2, den dritten mit 3 und so weiter. Der Text hält das wahrscheinlich für Unsinn: Komplexe Rechnungen machen den Handel nicht leichter.
+- Weil ein gleitender Durchschnitt oft sehr nah an den Kursen liegt, kommen Signale zu schnell. Verschobene Durchschnitte werden um eine Zahl von Tagen in die Zukunft gerückt, damit ein Signal seltener zum Sägezahn wird.
+- Beim Kreuz zweier Durchschnitte ist der Ausstieg ein Umkehrsignal: Kreuzt der kurze den langen, während man in der Position ist, ist das zugleich der Stop aus der laufenden Position und der Einstieg in die Gegenrichtung. Das Problem solcher Systeme ist, dass man immer im Markt ist und oft sägezahnartig getroffen wird.
+- Bei R. C. Allens drei Durchschnitten kommt der Einstieg, wenn beide kürzeren den langen gekreuzt haben, der kürzeste also oben oder unten liegt. Der Stop kommt, wenn der kürzeste den mittleren kreuzt. Ein Umkehrsignal in den Short kommt erst, wenn kurzer und mittlerer Durchschnitt beide den langen kreuzen.
+- LeBeau und Lucas testeten jede Kombination von Kreuzungen gleitender Durchschnitte, die sie sich vorstellen konnten. Alle funktionierten in Trendmärkten recht gut, scheiterten in Seitwärtsmärkten, und keine war viel besser als ein Zufallseinstieg.
 
 ## Voraussetzungen
 
@@ -195,6 +212,9 @@ aktualisiert: 2026-12-15
 - Erreicht der Indikator ein Extrem über 75 oder unter 25 Prozent und läuft dann von diesem Niveau weg, hat der Zwischenfristtrend einen wahrscheinlichen Wendepunkt erreicht. Dreht er nach oben, ist das ein Kauf für den ganzen Markt. Dreht er nach unten, ein Verkauf.
 - Auf dem Wochenchart hilft er, Zwischenwenden zu fangen, die mehrere Wochen bis mehrere Monate dauern. Täglich muss man ihn nicht ansehen. Er kann zur Wochenend-Hausaufgabe gehören.
 - Die Tops sind tendenziell breit, die Böden schärfer.
+- Ein langsamer gleitender Durchschnitt läuft hinter einem gerichteten Kurs her und kann als Trailing Stop dienen. Die Periodenzahl muss bestimmt werden. Ein 200-Tage-Durchschnitt hätte einen in den drei Jahren 1995 bis 1997 im Aktienmarkt gehalten und signifikante Gewinne erlaubt.
+- Als Trailing Stops kommen einfache, exponentielle, verschobene und adaptive Durchschnitte in Frage.
+- Ein Channel-Breakout-Stop kann der Ausstieg sein, wenn nach einem Einstieg auf einem neuen 40-Tage-Hoch ein neues Tief der letzten 10 Tage entsteht. Er gibt dem Kurs viel Raum und liegt gut jenseits des Rauschens, gibt aber viel Gewinn zurück, weil er zugleich Worst-Case-Schutzstop und Gewinnausstieg ist.
 
 ## Regeln und Kriterien
 
@@ -237,6 +257,10 @@ aktualisiert: 2026-12-15
 - Weitere Bestätigung eines Bullenmarkts: NASDAQ und S&P 500 liegen beide über ihrem jeweiligen steigenden 200-Tage-Durchschnitt, zusätzlich zum gemeinsamen Aufwärtstanz.
 - Die Bullenbestätigung verlangt zusätzlich zum gemeinsamen Aufwärtszickzack von S&P 500 und NASDAQ, dass mindestens zwei von drei Standarddurchschnitten über ihren steigenden 200-Tage-Linien liegen. Die Bärenbestätigung verlangt mindestens zwei von drei unter ihren fallenden 200-Tage-Linien.
 - Das Entscheidungsformular erfasst für S&P 500, NASDAQ und DJIA, ob der Index über oder unter dem 200-Tage-Durchschnitt liegt und ob dieser steigt, flach ist oder fällt.
+- Viele Aktienmarktbeobachter nutzen Ein-Jahres-Durchschnitte für den Gesamttrend. Nach anhaltendem Anstieg soll der Kurs klar über dem Ein-Jahres-Durchschnitt liegen. Fällt er darunter, nehmen manche an, die Kursrichtung habe sich geändert.
+- Colby und Meyers fanden in ihrer Encyclopedia of Technical Market Indicators, dass Kaufen beim Kreuzen über den Ein-Jahres-Durchschnitt und Verkaufen beim Kreuzen darunter eine Buy-and-Hold-Strategie mit großem Abstand schlug.
+- Donchian ging long, wenn der 5-Tage-Durchschnitt über den 20-Tage-Durchschnitt kreuzte, und drehte auf short, wenn der 5-Tage-Durchschnitt unter den 20-Tage-Durchschnitt kreuzte. Das funktioniert in reinen Trendmärkten und wird in der Konsolidierung fortlaufend sägezahnartig getroffen, weil Märkte nur etwa 15 Prozent der Zeit trendeten und 85 Prozent konsolidieren.
+- R. C. Allen popularisierte Anfang der 1970er Jahre den 4-, 9- und 18-Tage-Durchschnitt. Eingestiegen wird, wenn 4- und 9-Tage-Durchschnitt beide den 18-Tage-Durchschnitt gekreuzt haben, long bei Aufwärtsbewegung und short bei Abwärtsbewegung. Der Ausstieg kommt, wenn der 4-Tage-Durchschnitt zurück über den 9-Tage-Durchschnitt kreuzt. Ein neuer Einstieg kommt erst, wenn 4 und 9 auf derselben Seite des 18-Tage-Durchschnitts liegen. Das ergibt eine neutrale Zone.
 
 ## Risiken und Grenzen
 
@@ -250,6 +274,7 @@ aktualisiert: 2026-12-15
 - Diese Signale markieren nicht jede Umkehr. Kein Indikator tut das. Wenn er sein Signal gibt, ist besser darauf zu achten.
 - Manche Signale treffen Umkehren pünktlich, andere markieren nur vorübergehende Pausen in großen Trends. Nie sich auf einen einzelnen Indikator verlassen.
 - Im späteren 2013, als der Markt fast ohne Rücksetzer stieg, kamen Kaufsignale aus Aufwärtsumkehren auf Niveaus, die höher lagen als 25 Prozent.
+- In seitwärts oder nicht trendenden Märkten erzeugen Kreuzungen Fehlsignale und Sägezähne.
 
 ## Beispiele
 
@@ -275,6 +300,7 @@ aktualisiert: 2026-12-15
 
 - Donchian und Hurst nutzten einfache Durchschnitte, weil sie vor dem Computer leicht zu rechnen waren. Donchians Signale kamen, wenn die Durchschnitte von 4, 9 und 18 Tagen alle in dieselbe Richtung drehten. Die Methode funktionierte wie andere mechanische Regeln nur in stark trendenden Märkten.
 - Ein moderner computergestützter Trader ist mit dem exponentiellen Durchschnitt besser bedient, weil der einfache zweimal anschlägt, einmal beim Kommen und einmal beim Gehen der Daten.
+- Die persönliche Neigung des Autors ist, dass Channel-Breakout- und Durchschnittsstops längst nicht so gut sind wie Stops auf Basis der Average True Range oder der Maximum Adverse Excursion. Sie sind zugleich Stops und Gewinnausstiege.
 
 ## Eigene Erkenntnisse
 

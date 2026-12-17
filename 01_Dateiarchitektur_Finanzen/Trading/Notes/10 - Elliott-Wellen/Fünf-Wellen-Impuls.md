@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-17
 ---
 
 # Fünf-Wellen-Impuls
@@ -214,6 +214,14 @@ aktualisiert: 2026-11-29
 - Mehrere Regeln dürfen nicht gebrochen werden: Welle 3 ist nie die kürzeste unter 1, 3 und 5, Welle 2 geht nie unter Welle 1, Welle 4 geht nie unter Welle 1, Welle 3 muss über Welle 1 hinaus, und Welle 5 muss über Welle 3 hinaus, außer bei einem Failed Fifth.
 - Ein Failed Fifth, nach Prechter eine Truncation, liegt vor, wenn die fünfte Welle nicht über die dritte hinausgeht, und ist ein Umkehrmuster.
 - In einer bullischen Zählung wird der Failed Fifth bärisch, in einem Abwärtstrend bullisch.
+- Die bekannteste Struktur, nach der Furcht und Gier einem deutlichen Wellenmuster folgen, ist die Elliott-Wellen-Theorie.
+- Der Markt besteht danach aus fünf Aufwärtswellen, gefolgt von drei Korrekturwellen.
+- Der große Aufwärtsstoß besteht aus fünf Wellen nach oben, Welle 2 und Welle 4 in der Gegenrichtung, gefolgt von drei Wellen nach unten, die mittlere davon in der Gegenrichtung.
+- Jede Welle hat einen eigenen Charakter. Die dritte große Welle in der Fünferfolge ist die am besten handelbare.
+- Es gibt Wellen innerhalb von Wellen. Die erste Welle der großen Bewegung besteht selbst aus fünf Wellen plus drei Korrekturwellen.
+- Elliott setzte neun Größenordnungen an, vom Grand Supercycle bis zu den Subminuette-Wellen.
+- Regeln helfen bei den Entscheidungen. Wellen können gestreckt oder gestaucht sein, und es gibt Mustervarianten. Die Regeln erlauben, zu handelbaren Wendepunkten zu kommen.
+- Ordnung zuzuweisen heißt zu bestimmen, welche Wellenfolge für einen gegebenen Wendepunkt verantwortlich war.
 
 ## Funktionsweise
 

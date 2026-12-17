@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Konzentrationsrisiko
@@ -126,6 +126,9 @@ aktualisiert: 2026-12-15
 - Ist die Wette günstig und das Verlustrisiko sehr klein, kann der Kelly-Einsatz ein großer Bruchteil des aktuellen Vermögens sein. Genannt werden ein optimaler Einsatz von 64 Prozent auf einen einzelnen 3-zu-5-Favoriten und ein Einsatz von 74 Prozent auf den Januar-Effekt.
 - Weil die Arrow-Pratt-Risikoaversion des Logarithmus 1 durch w ist und bei großem Vermögen nahe null liegt, können die Einsätze bei günstigen Wetten außerordentlich groß und riskant werden.
 - Über das Kelly-Maß hinaus zu konzentrieren erhöht das Risiko und senkt das langfristige Wachstum, bis die Wachstumsrate negativ wird.
+- Ein Grund für eine Positionsgrößenstrategie ist gleiche Gelegenheit und gleiches Exposure über alle Elemente des Portfolios. Sonst ist unklar, warum Elemente gehandelt werden, die wahrscheinlich wenig Gewinn bringen.
+- Das Modell ein Kontrakt je festem Dollarbetrag gibt diese gleiche Gelegenheit und dieses gleiche Exposure nach der Meinung des Autors nicht. Gleicher Wert, gleiches Risiko und gleiche Volatilität können die Elemente ausgleichen.
+- Für den Rest des Kapitels wird angenommen, dass alle Trades eines Portfolios beim Einstieg dieselbe Erfolgschance haben. Kann man erkennen, dass manche profitabler werden, will man auf diesen mehr Einheiten, vielleicht diskretionär.
 
 ## Funktionsweise
 
@@ -172,6 +175,12 @@ aktualisiert: 2026-12-15
 - Ein Händler mit vielen Titeln und effektivem Optionseinsatz wirkte gestreut, stützte aber alle Strategien auf den Aufwärtstrend; Range und Bärenmarkt beendeten die Gewinne, analog zu einem Autohaus, das nur große Fahrzeuge führt und verwundbar wird, wenn diese aus der Mode kommen.
 - Sempronius hat 4.000 Dukaten zu Hause und 8.000 Dukaten Ware, die über See muss. Von zehn Schiffen geht eines unter. Alles auf einem Schiff ist erwartet 6.751 Dukaten wert, zwei gleiche Ladungen sind 7.033 wert, und der Wert steigt nie über 7.200 Dukaten. Dasselbe gilt für ausländische Wechsel und andere gefährliche Unternehmungen.
 - Fehler in den Mittelwerten erzeugen einen höheren Portfolioumschlag als Fehler in Varianzen und Kovarianzen (Chopra 1993). Der Größenunterschied beim Umschlag ist viel kleiner als der Unterschied in der Wertentwicklung.
+- Ein Kontrakt von allem bei 50.000 Dollar und bis zu 20 Rohstoffen: T-Bonds bei 112 kontrollieren 112.000 Dollar Produkt, drei Tagesspannen von etwa 0,775 machen oder verlieren 2.325 Dollar. Mais bei 3 Dollar kontrolliert etwa 15.000 Dollar, drei Tagesspannen etwa 550 Dollar. Das Portfolio hängt zu etwa 80 Prozent an den Bonds und zu etwa 20 Prozent am Mais.
+- Ein Maiskontrakt hat auf diesen Zahlen etwa 20 Prozent der Wirkung eines Bondkontrakts. Die Gelegenheit ist nach dem zu streuen, was der Markt jetzt tut, nicht nach einer früheren teureren Maisphase.
+- Ein S&P-Kontrakt kontrolliert 225.000 Dollar Aktien mit einem Konto von 15.000 Dollar. Bei 10 Punkten Tagesvolatilität und einem Stop beim Dreifachen, 30 Punkte, ist der mögliche Verlust 7.500 Dollar, die Hälfte des Eigenkapitals, ein gewaltiges Risiko für eine einzige Position.
+- Fünf Positionen zu je etwa 50.000 Dollar in einem Konto von 50.000 Dollar bedeuten etwa 250.000 Dollar Produkt und etwa 5 zu 1 Hebel.
+- Im Prozent-Risiko-Beispiel gleichen ein Goldkontrakt mit 1.000 Dollar Risiko und fünf Maiskontrakte mit je 250 Dollar Risiko dasselbe zulässige Risiko von 1.250 Dollar aus.
+- Im Millionenportfolio mit 1 Prozent Risiko passen nur fünf Aktien, weil der Kurswert nahe an das Margin-Limit von 2 Millionen Dollar kommt. Das Risiko bleibt 10.000 Dollar je Position, zusammen 50.000 Dollar plus Slippage und Kosten.
 
 ## Unterschiedliche Quellenpositionen
 

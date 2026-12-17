@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Liquidität
@@ -278,6 +278,12 @@ aktualisiert: 2026-12-14
 - Elder baute eine Position von 6.000 Aktien in einem recht inaktiven Titel auf. Dessen durchschnittliches Tagesvolumen lag nur bei 9.000 Aktien, sodass die eigenen Verkäufe den Preis drückten. Der Ausstieg über mehrere Tage glich einer fetten Kuh in einem sehr engen Tor.
 - Er konzentriert sich seither auf US-Aktien, die über eine Million Aktien am Tag handeln. Dort bleibt der Slippage, wenn er auftritt, klein, weil viele Kauf- und Verkaufsorders vorhanden sind.
 - Der ETF-Primärmarkt ist den Authorized Participants vorbehalten, großen Broker-Dealern mit Vereinbarungen mit den ETF-Distributoren, die Blöcke von Zehntausenden ETF-Anteilen kaufen oder verkaufen. Sie kaufen en gros und verkaufen an Privatkunden en détail. Der Privattrader sitzt immer im Sekundärmarkt.
+- Tom Basso ist Generalist, kein Spezialist. Er handelt 20 Futures-Märkte, 15 Kassadevisenmärkte und 30 Fonds.
+- Alle diese Märkte sind sehr liquide, weil er sich nur auf liquide Märkte konzentriert.
+- Ohne diese Konzentration auf liquide Märkte wäre die Kapazität sehr klein und nicht die mehreren Milliarden Dollar, auf die das Geschäft zielt.
+- Bei der Marktauswahl ist Liquidität die Frage, wie aktiv der Markt oder das Papier ist: wie leicht man zum Bid oder zum Ask hineinkommt oder sogar innerhalb der Spanne zwischen Bid und Ask.
+- Ist der Markt ziemlich illiquide, kann diese Spanne riesig sein. Man zahlt dann über die Kommissionen hinaus einen hohen Preis, nur um hinein- und wieder hinauszukommen.
+- Liquidität ist ein Hauptfaktor des Einstiegs. Bei großer Positionsgröße kann der eigene Auftritt in einem illiquiden Markt den Preis schon deutlich verschieben.
 
 ## Funktionsweise
 
@@ -318,6 +324,8 @@ aktualisiert: 2026-12-14
 - Fällt die Zahl der Transaktionen unter das Niveau eines liquiden Marktes, wird Volumen nicht mehr als Marktanteil gelesen, sondern als absolute Zahl.
 - Bei einem mehrbeinigen Spread sind manche Beine wegen der Liquidität ihrer Märkte schwerer ausführbar. Das schwierigere Bein wird meist zuerst gehandelt, damit der Rest leichter folgt. Wird das leichtere zuerst ausgeführt und gelingen die übrigen nicht rechtzeitig oder zu einem vernünftigen Preis, bleibt eine nackte Position.
 - Gibt es keine Gegenpartei für den ganzen Spread, muss jedes Bein einzeln ausgeführt werden. Bis der Spread vollständig ist, trägt der Händler das Ausführungsrisiko des offenen Beins.
+- Auch ein kleiner Trader, der in einen illiquiden Markt leicht hineinkäme, meidet solche Märkte besser, weil ein großer Trader sie allein durch seine Gegenwart stark bewegen kann.
+- Aktienhändler meiden Titel, die weniger als 10.000 Aktien am Tag umsetzen. Ein einfaches Round Lot wäre dann 1 Prozent der Tagesaktivität und kann beim Hinein- oder Hinausgehen zum Problem werden.
 
 ## Risiken und Grenzen
 
@@ -450,3 +458,5 @@ aktualisiert: 2026-12-14
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 93–112 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-009-p093-p112|S. 93–112]]
 
 ## Verwandte Themen
+
+- Forex ist der von den großen Banken weltweit eingerichtete Devisenmarkt. Er läuft 24 Stunden und ist der größte Markt der Welt.

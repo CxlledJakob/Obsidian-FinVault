@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Risk of Ruin
@@ -181,6 +181,33 @@ aktualisiert: 2026-12-14
 - Die meisten Trader ertragen den Schmerz schwerer Verluste nicht, sterben als Trader nach dem Tiefpunkt und werden aus den Märkten gespült; die wenigen Überlebenden erkennen, dass das Hauptproblem nicht ihre Methode ist, sondern ihr Denken.
 - Das erste unerwartete Ereignis lässt ein Konto abstürzen, das einem automatischen System ohne menschliches Urteil überlassen wurde.
 - Keine Verlustserie darf einen aus dem Spiel werfen.
+- Mit wenig Geld zu handeln ist dann falsch, wenn die Art des Handelns den wahrscheinlichen Ruin garantiert. Kleine Beträge gehen, wenn dieser Ruin nicht garantiert wird. Die meisten kleinen Trader können das nicht.
+- Bei 50.000 Dollar und fünf oder mehr Rohstoffen zugleich kann das hohe Risiko hohe Renditen bringen und das Konto schließlich ruinieren.
+- Im Experiment von Ralph Vince bleiben nach drei Verlusten zu je 100 Dollar und einem nächsten Einsatz von 400 Dollar 300 Dollar, und die Chance, das Startkapital zurückzuholen, ist fast nicht vorhanden.
+- Den Einsatz von 20 Prozent des jeweils neuen Eigenkapitals, der im Spiel den Maximalgewinn gebracht hätte, empfiehlt Tharp nicht.
+- Wer 30 Prozent oder mehr nur zum Überleben aus dem Trading braucht, ist kaum haltbar. Ein Drawdown von 30 Prozent am Anfang, der durchaus möglich ist, macht die Lage sehr dünn.
+- Drei Prozent des Eigenkapitals auf eine einzelne Position gelten Seykota und Basso schon als Gunslinger. Die meisten nehmen mehr, und die Risikoschätzung ist wegen der extremen Ränder zu niedrig.
+- Viele kleine Anleger gehen pleite, weil sie Verluste nicht nehmen können.
+- Für Bassos Kunden ist ein Drawdown über 15 Prozent oder länger als ein Jahr tödlich. Viele würden das Mandat entziehen.
+- Eine unpassende Positionsgröße führt in den Ruin, ob Ruin als Verlust von 50 Prozent des Kapitals oder als Verlust des gesamten Kapitals verstanden wird.
+- Die Positionsgröße kann den Bankrott verursachen, unabhängig davon, wie gut das System ist.
+- Ein einzelner großer Verlust kann das ganze kurzfristige System ruinieren und den Händler psychologisch zerstören.
+- Ist das Kapital zu klein, können wenige Verlusttrades es zerstören, und man kann nicht weiter handeln.
+- Viele sind an einem soliden System gescheitert, weil sie überhebelt oder unterkapitalisiert waren oder die Verteilung der Trades nicht ausgehalten haben.
+- Ein System, mit dem man in 90 Prozent der Fälle recht hat, kann das ganze Kapital verlieren, wenn der durchschnittliche Verlust 2.700 Dollar und der durchschnittliche Gewinn 275 Dollar beträgt, Erwartung minus 22,5.
+- In einem Spiel mit positivem Erwartungswert verloren 95 Prozent von 40 Doktoren, weil sie zu viel riskierten. Die mathematischen Verluste kamen vom zu hohen Einsatz, die psychischen Gründe waren Gier, das Verkennen der Chancen und in manchen Fällen sogar der Wunsch zu scheitern.
+- Die Chance von vier Verlusten in Folge beträgt 0,0256 und ist in einem Spiel mit 100 Versuchen trotzdem nahezu sicher mindestens einmal. Danach können 150 oder 300 Prozent nötig sein, nur um wieder auf den Ausgang zu kommen, und die volle Erholung ist sehr unwahrscheinlich.
+- Erhöht eine Martingale-Strategie den Einsatz in der Verlustserie, kommt irgendwann eine Serie, die bankrott macht. Bei einer Gewinnchance unter 50 Prozent können die Serien erheblich sein.
+- Ein Schneeball größer als die Mauer zerstört die Mauer, unabhängig vom Verhältnis der Farben.
+- Konten unter 50.000 Dollar sind klein, typische Konten nur 1.000 bis 10.000 Dollar. Die mathematischen Chancen des Scheiterns sind allein wegen der Kontogröße sehr hoch.
+- Verluste über 50 Prozent Drawdown brauchen riesige, unwahrscheinliche Gewinne für den Ausgleich. 40 Prozent Drawdown brauchen 66,7 Prozent, 50 Prozent brauchen 100 Prozent. Bis 20 Prozent genügt ein mäßig größerer Gewinn, höchstens 25 Prozent größer.
+- Mit wenig Eigenkapital löscht die Positionsgröße sehr leicht aus. Ist die Schneewand zu klein, löscht die erste große schwarze Schneekugel aus, gleich wie gut das System ist und wie gut man vorbereitet ist.
+- Wer Gewinne weiter hebelt, statt mit wachsendem Kapital zu diversifizieren und den Hebel zu senken, riskiert den vollständigen Verlust.
+- Die 50-Jahre-Regel vergleicht das mit Deichen gegen das größte Hochwasser von 50 Jahren. Ein sorgfältig gebautes System kann einmal im Leben extremen Preisbewegungen begegnen, die es auslöschen.
+- Gallacher: das Risiko steigt mit Exposure und mit der Zeit. Wer eine einzige Einheit mit allem Geld der Welt handelt, kann schließlich alles verlieren. Das gilt wahrscheinlich für die meisten Trader, nicht für alle.
+- N Positionen über ein Jahr entsprechen einer Position über N Jahre beim möglichen Equity-Drawdown.
+- Die Prozentsätze, bei denen das System zusammenbricht, unterscheiden sich stark zwischen dem Risiko auf dem 21-Tage-Extrem und der 20-Tage-Average-True-Range, weil die Basiszahl vor der Prozentrechnung verschieden groß ist.
+- Ein System, das immer recht hat, große Gewinne macht und nie einen Drawdown erleidet, existiert nicht.
 
 ## Funktionsweise
 
@@ -221,6 +248,8 @@ aktualisiert: 2026-12-14
 - Zehn Prozent jedes Schreibgewinns gehen auf ein Versicherungskonto, das einen katastrophalen Verlust decken kann.
 - Die australische Aufsicht ASIC hält CFDs für riskanter als Wetten auf Pferde oder in Kasinos. In den USA sind sie verboten, auch wegen der Bucket Shops der Jahrhundertwende.
 - Auf einen sehr billigen, weit aus dem Geld liegenden Put lässt sich kein Stop setzen. Liegt man falsch, verpufft die gesamte Prämie. Er verfällt wahrscheinlich wertlos. Der Einsatz zielt auf einen zehnfachen Gewinn oder besser, damit eine große Umkehr mehrere Verluste ausgleicht.
+- Ohne ausreichende Mittel lässt sich keine angemessene Positionsgröße praktizieren, und viele verlieren allein deshalb Geld.
+- Zieht eine Kundin das Geld nach Verlustmonaten ab und nach Gewinnserien wieder ein, verliert sie fortlaufend, während der Verwalter verdient. Die Abzüge unterbrechen das Verbleiben im System.
 
 ## Beispiele
 
@@ -243,6 +272,18 @@ aktualisiert: 2026-12-14
 - Im Beispiel mit 5 Prozent risikolos und minus 60 oder plus 100 Prozent mit gleichen Chancen fällt die Wachstumsrate bei vollem Einsatz im riskanten Asset auf minus 10,55 Prozent, obwohl die erwartete Rendite 20 Prozent beträgt. Median und Modus gehen gegen null, die Wahrscheinlichkeit, unter 1 Dollar zu liegen, geht gegen 1, und der Erwartungswert geht gegen unendlich.
 - Ein Bekannter verlor an einem Tag über 200 Millionen Dollar.
 - Ein Plan, von 6.000 Dollar Handelskapital zu leben, ist nach Elder selbstmörderisch, weil die nötigen großen Positionen von der kleinsten Bewegung ausgelöscht werden.
+- Jemand verdiente fast jeden Tag und hatte fast zwei Jahre keine Verlustwoche, bis ein einzelner Tag den Gewinn dieser zwei Jahre vollständig zurücknahm.
+- Durchzuspielen sind ein Preisstoß von ein oder zwei Tagen gegen die Position, ein einmaliger Move wie ein Dow-Fall von 500 Punkten, der in zehn Jahren zweimal vorkam, ein Rohölschock wie im Golfkrieg, stabilisierte Währungen, eine gemeinsame europäische Währung, ausgefallene Kommunikation und gestohlene Rechner.
+- Im 60-Prozent-Spiel mit 100 Dollar löscht der Einsatz des gesamten Stake das Konto, sobald die erste Murmel schwarz ist, Wahrscheinlichkeit 40 Prozent. Danach lässt sich der Erwartungswert von 20 Cent je Dollar nicht mehr realisieren.
+- Drei Verluste in Folge bei einem Einsatz von jeweils 50 Prozent des Restes sind in einem System, das nur 60 Prozent gewinnt, etwa eine Chance von eins zu fünf. Aus 100 Dollar werden 12,50 Dollar, und zum Breakeven fehlt ein Anstieg von 700 Prozent.
+- Wer konstant 1,0 Prozent gegen den Erwartungswert setzt, verliert 37 Prozent des Startkapitals, obwohl er in 64 Prozent der Fälle richtig liegt. Ein Verlust von 10.000 Dollar ist auf einem Konto von 20.000 Dollar bereits 50 Prozent.
+- Zehn Martingale-Verluste ab 1 Dollar kosten 2.047 Dollar, der nächste Einsatz ist 2.048 Dollar, um den ursprünglichen Dollar zurückzuholen. Man riskiert über 4.000 Dollar für 1 Dollar Gewinn, und das Tischlimit stoppt die Reihe, an einem 1-Dollar-Tisch wahrscheinlich bei 100 Dollar.
+- Beim 55/21-Breakout mit einem Kontrakt je 20.000 Dollar bricht das System zusammen. Bei 30.000 Dollar liegt der Drawdown bei 80 Prozent. Das beste Verhältnis von Gewinn zu Risiko bei etwa 25 Prozent Risiko je Position verlangt einen Drawdown von 84 Prozent.
+- Die meisten Floor Trader gehen innerhalb eines oder zweier Jahre bankrott oder verlieren ihr Kapital, weil sie ihren Vorteil nicht verstehen oder ihn nicht kapitalisieren.
+- Im Murmelspiel mit 10.000 Dollar, 100 Zügen, 40 Prozent Verlustmurmeln und einer Murmel, die 5 zu 1 verliert, gehen viele pleite. Gewöhnlich verliert die Hälfte Geld.
+- Die Ursache dieser Pleiten ist schlechtes Money Management, nicht die Person, die die Verlustserie gezogen hat.
+- Roberts Annahme, man brauche wenig Geld und handle nur einen Kontrakt, lässt viele handeln und erweckt den Anschein geringen Risikos.
+- Ein Positionsgrößenalgorithmus fehlt bei Roberts, sodass eine Position genommen werden kann, die die meisten Algorithmen ablehnen würden.
 
 ## Unterschiedliche Quellenpositionen
 

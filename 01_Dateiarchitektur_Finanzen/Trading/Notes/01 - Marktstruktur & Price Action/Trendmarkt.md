@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-05
+aktualisiert: 2026-12-17
 ---
 
 # Trendmarkt
@@ -59,6 +59,10 @@ aktualisiert: 2026-11-05
 - Ein Markt kann nur in eine von drei Richtungen laufen: aufwärts trendend, abwärts trendend oder seitwärts in einer Konsolidierung.
 - Auf den Trend entfallen grob nur 30 Prozent der Zeit, auf den Seitwärtslauf etwa 70 Prozent.
 - Der Weg geht in Schritten nach oben und in Schritten nach unten, nie als Gerade.
+- Ohne Trend nach dem Einstieg entsteht ein Verlust. Nach dem Kauf braucht es einen Aufwärtstrend, nach dem Leerverkauf einen Abwärtstrend.
+- Trendphasen können nur 15 bis 25 Prozent der Zeit ausmachen. Die übrige Zeit verbringen die meisten Märkte in nicht trendenden Zuständen.
+- Die Verteilung der Preisänderungen hat einen sehr langen Schwanz abnormal großer Bewegungen. Diese kurzen, unerwartet großen Änderungen machen Trendfolge funktionsfähig und sind ständig zu sehen.
+- Wird die Wirtschaftswelt instabiler, entstehen ständig mehr neue Trends.
 
 ## Funktionsweise
 
@@ -82,6 +86,8 @@ aktualisiert: 2026-11-05
 - Eine längere Duration verlängert die angezeigte Long-Position im Aufwärtstrend und beseitigt einige kurzfristige Umkehrungen während des Trends; der Parameter wird an den eigenen Handelsstil angepasst.
 - Ein Ziel der technischen Analyse ist, eine große Umkehr eindeutig zu erkennen, um den Markt überwiegend in Richtung des folgenden Trends zu handeln; dafür eignet sich die Konvolution.
 - Unterbrechungen von Markttrends erscheinen in der Konvolutions-Heatmap als verkürzte, verkümmerte Plumes; bei DG signalisieren die verkürzten Plumes im Januar 2011, dass der Aufwärtstrend aus dem Herbst 2010 noch intakt ist.
+- Am Aktienmarkt gibt es bei Long und Short unter Tausenden Titeln immer gut trendende Märkte. Zeiten mit sehr wenigen aufwärts trendenden Aktien verlagern die besten Chancen auf die Shortseite.
+- Ein Trendfolge-Indikator muss beim Wechsel von abwärts nach aufwärts ein Kaufsignal geben. Bei einem großen Move kommt das Signal. Wann, ist die offene Frage. Der Indikator trennt den großen Move nicht vom kurzen unprofitablen.
 
 ## Regeln und Kriterien
 
@@ -160,6 +166,7 @@ aktualisiert: 2026-11-05
 
 ## Beispiele
 
+- Der 1982 eröffnete S&P-Futuresmarkt hatte innerhalb von fünf Jahren eine Preisbewegung, die man etwa einmal in hundert Jahren erwarten würde.
 
 ## Unterschiedliche Quellenpositionen
 

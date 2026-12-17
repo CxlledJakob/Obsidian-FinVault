@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Relative Strength Index
@@ -97,6 +97,10 @@ aktualisiert: 2026-12-14
 - Der RSI lässt sich über die Abfolge von Gipfeln und Tälern deuten.
 - Zur Deutung dienen Trendlinien und Preismuster, gleitende Durchschnitte, Failure Swings sowie die Overbought-Oversold-Analyse.
 - Der Chande Momentum Oscillator erreicht Überkauft- und Überverkauft-Extreme häufiger als der RSI und eignet sich deshalb besser für diese Extremzonen-Analyse.
+- Ein Overbought-Oversold-Oszillator wie Wilders RSI kann für den Handel mit engen Stops genutzt werden. Erst ein klares preisbasiertes Trendsignal, dann eine leichte Gegenbewegung, deren Oszillator ein wahrscheinliches Extrem zeigt, dann der Einstieg in Richtung des vorherigen Trends, wenn der Markt die Wiederaufnahme signalisiert, zum Beispiel die Rückkehr zum Hoch vor dem Extremsignal.
+- Dieser Ablauf kann ein hoch zuverlässiges Signal mit sehr kleinem Stop am Extrem der Gegenbewegung erzeugen. Das Risiko ist klein, das mögliche Verhältnis von Gewinn zu Risiko sehr hoch. Es ist ein Retracement-Setup und nach der Meinung des Autors der beste Gebrauch von Oszillatoren.
+- Steigt der ADX, funktionieren Overbought- und Oversold-Oszillatoren nicht. Sie funktionieren nur, wenn der ADX fällt.
+- Unter den besten Einstiegen steht ein Oszillator, der ein Extrem gegen den Haupttrend anzeigt und dem eine klare Wiederaufnahme des Trends folgt.
 
 ## Regeln und Kriterien
 
@@ -141,6 +145,7 @@ aktualisiert: 2026-12-14
 ## Unterschiedliche Quellenpositionen
 
 - Im direkten Vergleich der adaptiven Indikatoren zeigen RSI, Stochastic und CCI im groben Sinn ziemlich dasselbe; ohne Indikator-Transformationen gibt es keinen zwingenden Grund, einen dem anderen vorzuziehen.
+- Oszillatoren wie RSI, Stochastik und Williams %R sind dafür gebaut, Tops und Böden zu suchen. Der Autor hält das für ein Spiel für Narren. Es gibt keinen Beleg, dass Einstiege auf Oszillatoren viel zuverlässiger sind als der Zufall, und meist keinen Beleg, dass der Markt die Annahmen der Oszillatoren erfüllt.
 
 ## Eigene Erkenntnisse
 

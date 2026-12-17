@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Seitwärtsmarkt
@@ -101,6 +101,13 @@ aktualisiert: 2026-12-15
 - Trendfolgende Indikatoren sind profitabel, wenn die Märkte sich bewegen, führen in Trading Ranges aber zu Whipsaws.
 - Oszillatoren sind in Trading Ranges profitabel, geben aber vorzeitige und gefährliche Signale, wenn die Märkte zu trenden beginnen.
 - Das Triple Screen ist gebaut, um die Nachteile von Trendfolgern und Oszillatoren auszufiltern und ihre Stärken zu behalten.
+- Die meisten Märkte verbringen einen großen Teil der Zeit in nicht trendenden Zuständen. Trendphasen können nur 15 bis 25 Prozent der Zeit ausmachen.
+- Der Trendfolger muss bereit sein, in diesen ungünstigen Märkten zu handeln, um den großen Trend nicht zu verpassen.
+- Das größte Problem der Trendfolge ist, dass Märkte nicht immer trenden.
+- Der Markt kann sich in drei Richtungen bewegen: aufwärts, abwärts oder seitwärts. Deutlich auf oder ab trendet er etwa 15 bis 20 Prozent der Zeit, die übrige Zeit läuft er seitwärts.
+- Wer Seitwärts als eigenen Zustand anerkennt, will ein System, das ihn in den etwa 70 Prozent der Zeit draußen hält, in denen wahrscheinlich kein Geld zu verdienen ist. Dafür braucht es ein Signal, das anzeigt, wann der Seitwärtszustand vorliegt.
+- Wer immer im Markt ist, verbringt viel Zeit in Seitwärtsmärkten. Das kann Verluste und hohe Kommissionen bedeuten. Seitwärtsmärkte zu meiden kann Teil der Methode sein.
+- Kaufmans adaptiver Ansatz soll den Einstieg beschleunigen, wenn der Markt läuft, und nichts tun, wenn er seitwärts läuft. Seine Efficiency Ratio ist das Mittel, den Seitwärtszustand zu erkennen.
 
 ## Funktionsweise
 
@@ -126,6 +133,8 @@ aktualisiert: 2026-12-15
 - In der Range sind gute Einstiege extrem wichtig und müssen präzise sein, weil das Gewinnpotenzial begrenzt ist. Ein Trend verzeiht einen unsauberen Einstieg in der richtigen Richtung.
 - In der Range dürfen die Positionen größer sein, aber die Stops sind enger. Im Trend sind die Positionen kleiner und die Stops weiter.
 - Wer auf den Ausbruch aus der Range wartet, wählt zwischen Kauf im Vorgriff, Kauf im Ausbruch und Kauf auf dem Rücksetzer nach einem gültigen Ausbruch. Bei Unsicherheit je ein Drittel.
+- Am Aktienmarkt ist das meist kein Problem, wenn long und short gehandelt wird. Es gibt Tausende Aktien, und es gibt immer gut trendende Märkte. Schwierig wird es, wenn sehr wenige Aktien aufwärts trenden und die besten Chancen nur auf der Shortseite liegen.
+- Der Trendfolge-Indikator unterscheidet einen großen profitablen Move nicht von einem kurzen unprofitablen. Sägezähne und kleine Verluste sind die Folge.
 
 ## Regeln und Kriterien
 
@@ -181,11 +190,15 @@ aktualisiert: 2026-12-15
 - Definiert ist dieser Markt durch Indizes mit gemischten Signalen über und unter den gleitenden Durchschnitten und durch Indizes, die seitwärts oder gegen den vorangegangenen Primärtrend laufen.
 - In einer langgezogenen Trading Range, manchmal Dow Theory Line genannt, ist long und short an den Wendepunkten der Handel im Einklang mit diesem Primärtrend.
 - Als drittes, weniger wahrscheinliches Szenario bei laufendem bestätigtem Bullenmarkt kann eine Umkehr oder ein seitwärts laufender Markt an die Stelle der beiden bullischen Verläufe treten.
+- Ein Engpass-Setup verlangt einen Trend, zum Beispiel Preis über oder unter einem gleitenden Durchschnitt oder ein hohes ADX, und danach eine enge Spanne: die Spanne der letzten 5 Tage höchstens 60 Prozent der Spanne der letzten 50 Tage. Danach kommt ein Einstiegssignal.
+- Ein zweites Engpass-Setup ist ein Inside Day, dessen Preisspanne zwischen Hoch und Tief des Vortags liegt, und der zugleich die engste Spanne der vorangegangenen X Tage hat. Ein Ausbruch in beide Richtungen ist dann typischerweise ein gutes kurzfristiges Muster.
+- Steigt das Rauschen, ist ein langsamerer Trend nötig, damit man nicht im Seitwärtsmarkt hin- und hergeworfen wird. Eine verrauschte oder langsame Bewegung braucht einen längeren Zeitrahmen für den Einstieg.
 
 ## Risiken und Grenzen
 
 - Eine einzelne Auktion genügt nicht, um ein neues Bracket festzustellen.
 - Ein Short am Bracket-Tief vor Akzeptanz und Folgeaktivität unter dem Bracket hat die schlechteste Location. Der Preis läuft dann höchstwahrscheinlich zum oberen Extrem zurück.
+- Crossover-Systeme erzeugen in seitwärts oder nicht trendenden Märkten falsche Signale. Abwechselnde Kauf- und Verkaufssignale entstehen, wenn die gleitenden Durchschnitte sich kreuzen, und das führt zu Sägezähnen.
 
 ## Beispiele
 
@@ -202,6 +215,9 @@ aktualisiert: 2026-12-15
 - In der Range machte das Tagesmomentum bullische Umkehren innerhalb von ein oder zwei Balken jedes Preistiefs; weil das Wochenmomentum bärisch war, wurden nur Short-Setups erwogen.
 - Ende August zu wissen, dass die Anleihen vier Monate klar abgegrenzte Range-Schwünge machen würden, hätte mit einer Range-Strategie viel Geld gebracht; dieses Wissen gibt es im Voraus nicht.
 - Der vierten bullischen 15-Minuten-Umkehr im EUR/USD folgten mehrere seitwärts bis abwärts laufende Balken, bevor das 60-Minuten-Momentum bärisch umkehrte.
+- November-Sojabohnen arbeiten im February Break seitwärts bis tiefer, während die US-Produzenten die letzte Ernte vermarkten und Brasiliens Ernte rasch wächst.
+- Ed Seykota hängte den Chart an die Wand und ging auf die andere Seite des Raums. War der Trend von dort offensichtlich, kam der Markt in Betracht. Das hatte in den 1960er- und 1970er-Jahren viel für sich, als es viele lange Trends gab. Das Prinzip gilt weiter, kürzere Kriterien können heute passender sein, weil Trends tendenziell kürzer sind.
+- Die vorherrschende Richtung der letzten 6 Monate ist der langfristige Trend und sagt, mit was für einem Markt man es heute zu tun hat.
 
 ## Unterschiedliche Quellenpositionen
 

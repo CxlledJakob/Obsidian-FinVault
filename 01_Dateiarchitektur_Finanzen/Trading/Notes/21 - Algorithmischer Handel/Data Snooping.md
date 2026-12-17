@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Data Snooping
@@ -293,6 +293,14 @@ aktualisiert: 2026-12-14
 - Systeme, die tragen, ziehen Kapital an, und das drückt außergewöhnliche Drifts in Richtung der Durchschnittswerte; die Drift nach unten macht einen geschätzten Drift über dem wahren wahrscheinlich.
 - Die Tabelle der XYZ-Schätzer stammt aus einem Abschnitt des größten Bullenmarkts 1982 bis 1997; die Mittel dürften die nahe Zukunft überschätzen, weil Renditen zum Mittel zurückkehren.
 - Die Stichprobe ist notwendigerweise kurz, weil sie durch die verfügbare BioTime-Historie begrenzt ist, und das erhöht die Unsicherheit der Punktschätzer.
+- Computer finden immer Korrelationen der Art, dass der Preis von X in 13 der letzten 14 Jahre am 13. April höher gelaufen ist. Ein Saisonmuster ohne logische Ursache-Wirkung-Beziehung wird nur auf eigenes Risiko gehandelt.
+- Das Phänomen Super-Bowl-Sieger und Aktienmarktrichtung ist eine statistische Koinzidenz, weil keine Ursache-Wirkung-Beziehung besteht. Die Ergebnisse des Super Bowls vom Januar 1998 scheinen einen Rückgang des Aktienmarkts 1998 vorherzusagen.
+- Statistik bestätigt die Vergangenheit und sagt von sich aus nicht voraus. Ein Muster, das in 14 der letzten 15 Jahre wiederkehrte, ist deshalb nicht notwendig gültig.
+- Wenn Computer nur Rohdaten sieben, bleibt die Frage, welche Funde Bedeutung haben.
+- Mit genug magischen Zahlen lassen sich viele Projektionen nachträglich belegen und in die Zukunft fortschreiben. Einige treffen dann ein, wenn das Arsenal groß genug ist.
+- Mindestens 33 Personen im Raum ergeben eine gute Chance, dass zwei denselben Geburtstag haben. Das gemeinsame Datum ist deshalb keine magische Zahl.
+- Best-Case-Beispiele reichen leicht, um physikalische Marktordnungen sich selbst oder anderen zu beweisen. Eine einfache Wahrnehmungsverzerrung überzeugt aus wenigen gut gewählten Beispielen.
+- Übertraining ist das Analogon zum Curve Fitting regelbasierter Handelssysteme. Das Netz merkt sich Feinheiten und Eigentümlichkeiten der Trainingsmenge und generalisiert schlechter auf neue Daten.
 
 ## Funktionsweise
 
@@ -355,6 +363,9 @@ aktualisiert: 2026-12-14
 - Nach der Optimierung werden die Parameter und kleine qualitative Merkmale variiert. Fällt die Performance so stark, dass jeder Satz außer dem optimalen inakzeptabel ist, leidet das Modell sehr wahrscheinlich unter Data-Snooping-Bias.
 - Ein Weg, dieses Problem zu mildern, ist, etwas andere Ein- und Ausstiegsdaten zu prüfen und zu sehen, ob die Profitabilität hält.
 - Zusätzlich sollen nur Trades berücksichtigt werden, deren Saisonalität ökonomisch Sinn ergibt. Die Benzin- und Erdgas-Trades erfüllen das.
+- Fundamentgetriebene Muster geben mehr Vertrauen. Alle relevanten Fundamentaldaten jedes Marktes zu kennen, ist unpraktisch.
+- Ein Cluster historisch zuverlässiger Trends mit ähnlichen Ein- oder Ausstiegsdaten senkt die Chance einer statistischen Abirrung und impliziert wiederkehrende Fundamentalbedingungen, die den Markt vermutlich wieder treffen, in irgendeinem Grad und mehr oder weniger zeitgerecht.
+- Mehr Beobachtungen sind generell besser, aber für manche Zwecke ist die moderne Geschichte praktischer. Stichprobengröße und die Stichprobe selbst müssen zum Zweck passen. Beides darf willkürlich gewählt werden, aber nur von jemandem, der die Folgen kennt.
 
 ## Risiken und Grenzen
 
@@ -376,6 +387,8 @@ aktualisiert: 2026-12-14
 - Darf die Suche die Komplexität einer Regel optimieren, steigt die Zahl der betrachteten Regeln stark, und damit die Chance, dass die beste Regel überangepasst ist; das ist ein Beispiel für Data-Mining-Bias.
 - Die Beispiel-Backtests optimieren Parameter und messen die Leistung oft auf denselben In-Sample-Daten und blähen die Ergebnisse damit auf.
 - Wer jede Position mit dem Kehrwert der Volatilität gewichtet, muss das beste Lookback-Intervall und die Frequenz der Volatilitätsmessung festlegen. Das führt Data-Snooping-Bias ein.
+- Neuronale Netze sind komplex, grenzen ans Curve Fitting, und viel Aufwand kann darauf gehen, nur vorherzusagen, ob ein Markt morgen höher oder tiefer steht, mit etwa 55 Prozent Genauigkeit.
+- Ein übertrainiertes Netz arbeitet auf der Trainingsmenge gut und auf einer Out-of-Sample-Testmenge und später im echten Handel schlecht.
 
 ## Beispiele
 
@@ -396,6 +409,10 @@ aktualisiert: 2026-12-14
 - Die Autoren führen die Verschiebung auf einen Zuwachs unfähiger Manager zurück, die dennoch hohe Gebühren in Fonds mit hohen Kostenquoten verlangten.
 - Im GLD-GDX-Paar mit Einstieg bei 2 und Ausstieg bei 1 Standardabweichung liegt die Sharpe Ratio im Training bei etwa 2,3 und im Test bei etwa 1,5. Der Autor hält die Strategie damit für frei von Data-Snooping-Bias. Einstieg bei 1 und Ausstieg bei 0,5 heben sie auf etwa 2,9 und etwa 2,1.
 - Oft senkt die Optimierung auf dem Training die Performance auf dem Test. Dann wird ein Satz gewählt, der auf beiden Mengen gut ist, nicht unbedingt der beste auf dem Training.
+- Brasiliens Aufstieg zum großen Sojaproduzenten 1980 war ein Hauptfaktor für die fast 180-Grad-Umkehr der Handelsmuster dieses Marktes gegenüber den 1970ern.
+- Sich allein auf die deflationären Muster von 1985 bis 1991 zu stützen, kann in einem inflationären Umfeld schaden. In historischen Übergängen kann die Relevanz jüngerer Muster nachhinken.
+- Forscher nahmen die Daten der schlimmsten Stürme von 1940 bis 1964 und rechneten die prozentuale Änderung des Dow Jones Industrial Average von 10 Tagen vor bis 10 Tage nach Sturmbeginn. Der Dow zeigt einen statistisch signifikanten Rückgang von 2 Tagen vor dem Sturm bis 3 Tage danach. Bei Neumond oder Vollmond ist der Effekt noch verstärkt. In einem großen Teil dieser Zeit war der Aktienmarkt aber schon in einem Bärenmarkt mit Abwärtsneigung.
+- Die Sonneneruption vom 5. bis 13. März 1989 war die größte in diesem Jahrhundert aufgezeichnete und größer als alle von Nelson berichteten Stürme. Soweit Tharp es sagen kann, hatte sie keinerlei Wirkung auf die Märkte.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -407,6 +424,7 @@ aktualisiert: 2026-12-14
 - Hsu und Kuan verwenden Data Snooping so, wie Aronson Data Mining verwendet, und justieren den Data-Mining-Bias mit einer Fassung von Whites Reality Check, ohne die von Wolf und Romano vorgeschlagenen Erweiterungen.
 - Hansen kommentiert Whites Reality Check und legt einen Test auf überlegene Prognosefähigkeit vor, A Test for Superior Predictive Ability, Journal of Business and Economic Statistics 23 (2005), Seiten 365–380.
 - Nach Kurzweil sollen Maschinen eines neuen Hedgefonds Milliarden Markttransaktionen auf Muster prüfen, die Menschen nie sehen würden, zitiert nach Duhigg 2006; der Autor bleibt bei Handel auf Basis künstlicher Intelligenz skeptisch.
+- Ein Chaos-Theoretiker sagte Tharp, aus Vergangenheitsdaten lasse sich keinerlei Erwartungswert entwickeln. Tharps Annahme, jedes Konzept mit positivem Erwartungswert sei handelbar, bleibt selbst eine Annahme.
 
 ## Eigene Erkenntnisse
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Durchschnittsgewinn
@@ -35,6 +35,12 @@ aktualisiert: 2026-12-13
 - David Adler gruppiert alle Gewinner und alle Verlierer und wendet auf beide Gruppen die durchschnittliche Gewinngröße und die durchschnittliche Verlustgröße an, neben der Zahl der Gewinner und Verlierer.
 - Dieselbe Trennung je Markt nennt den durchschnittlichen Gewinn und den durchschnittlichen Verlust für jeden Markt.
 - Die Stundenanalyse misst unter anderem die Größe der Gewinner und der Verlierer nach der Tageszeit, zu der der Trade stattfand.
+- Bei der Trendfolge kann die Zuverlässigkeit weit unter 50 Prozent liegen und trotzdem Gewinn entstehen, weil die durchschnittliche Größe der Gewinntrades so viel größer ist als die Größe der Verlusttrades.
+- Ein einzelner Trade kann das ganze Jahr machen. Die Gewinne aus nur einem Trade können erheblich sein.
+- Ein Kundensystem im Daytrading beruht darauf, dass die Gewinne deutlich größer sind als die Verluste. Die Zuverlässigkeit liegt unter 50 Prozent, und es bringt trotzdem sehr hohe Renditen.
+- In Formel 6-1 ist AW der durchschnittliche Gewinn.
+- Im Beispielsystem über zwei Jahre beträgt der durchschnittliche Gewinn 1.353,68 Dollar.
+- Der Vergleich der durchschnittlichen Größe der Gewinntrades mit der der Verlusttrades bleibt grob, sobald ein einzelner sehr großer Gewinn neben vielen kleinen Verlusten steht.
 
 ## Funktionsweise
 
@@ -55,10 +61,17 @@ aktualisiert: 2026-12-13
 
 ## Risiken und Grenzen
 
+- Ein niedriger Erwartungswert von 15 Cent je riskiertem Dollar oder weniger, gemessen an echten Handelsergebnissen, kann daher kommen, dass Gewinne in Panik zu früh mitgenommen werden.
 
 ## Beispiele
 
 - Im Rechenbeispiel beträgt die Gewinnauszahlung 0,005.
+- Von acht bis zehn Prognosen einer großen Preisänderung in einem typischen Jahr treten wahrscheinlich nur sechs oder sieben ein. Wer sich in der Hälfte davon rechtzeitig positioniert und die Gewinne laufen lässt, soll ein extrem profitables Jahr haben.
+- Der Euromark-Spread von September 1996 gegen September 1997 lief 76 Ticks vom Tief zum Hoch. Die Spreadbewegung war größer als der Abwärtsmove im September 1996 und etwa 75 Prozent des Abwärtsmoves im September 1997.
+- Der ausgewiesene Gesamtgewinn der Gewinntrades des Beispielsystems ist 54.147 Dollar, bei 60 Gewinnern von 103 Trades.
+- Freds Optionssystem vom 1. Mai bis 31. August hat neun Gewinne mit zusammen 10.129,04 Dollar; der Durchschnitt dieser Gewinne ist 1.125,45 Dollar.
+- Ethels Aktientrades über ein Jahr haben zehn Gewinne mit zusammen 19.396 Dollar; der Durchschnitt dieser Gewinne ist 1.939,60 Dollar.
+- Ethels einzelner Gewinn von 7.358 Dollar war größer als ihr gesamter Jahresnettogewinn von 7.175 Dollar. Der gesamte Überschuss des Beispielsystems von etwa 10.000 Dollar geht auf den einen Trade mit 14.256 Dollar Gewinn zurück.
 
 ## Unterschiedliche Quellenpositionen
 

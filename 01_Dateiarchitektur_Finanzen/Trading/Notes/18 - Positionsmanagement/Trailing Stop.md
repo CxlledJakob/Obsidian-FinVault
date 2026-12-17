@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Trailing Stop
@@ -19,6 +19,8 @@ aktualisiert: 2026-12-15
 ## Kurzdefinition
 
 - Der Trailing Stop soll den Markt die Position herausnehmen lassen, indem der Kurs gegen die Traderichtung läuft. An einem vorher festgelegten Kursziel wird nicht ausgestiegen.
+- Der Trailing Stop wird nach einem mathematischen Algorithmus periodisch angepasst.
+- Ein Trailing Stop ist ein Stop-Loss, der sich mit dem vorherrschenden Markttrend mitbewegt. Er dient typischerweise dazu, Gewinntrades zu beenden.
 
 ## Kernaussagen
 
@@ -36,6 +38,10 @@ aktualisiert: 2026-12-15
 - Trailing Stops unter früheren wichtigen Wendepunkten und bei Shorts über ihnen sind für die Wyckoff-Methode der Risikokontrolle wesentlich.
 - Läuft der Markt mit der Position, wird das Stop-Niveau geändert, um das Risiko zu senken oder einen Gewinn zu sichern.
 - Wird das Kursziel erreicht, werden die Gewinne genommen, indem der Stop immer näher an den Kurs gezogen wird, bis der Markt die Position herausnimmt. Läuft der Markt weiter schnell in die eigene Richtung, gibt es keinen Grund, Gewinne zu nehmen.
+- Tom Basso begrenzt nicht, wie viel ein Trade verdienen kann. Die Philosophie ist, Gewinne laufen zu lassen. Ein Trade, der nie zum Ausstieg zwingt, wäre willkommen.
+- Er benutzt Trailing-Stops oder technische Stops. Sobald sie getroffen werden, ist er aus der Position.
+- Tharp nennt Reversal-Stops, Trailing-Stops, technische Stops und Kursziele als Formen der Gewinnmitnahme und sagt, ein Großteil der Betonung gehöre auf Stops und Ausstiege.
+- Die verbreitete Verzerrung nimmt den sicheren kleinen Gewinn und gibt dem Verlust Raum, also das Gegenteil davon, Gewinne laufen zu lassen.
 
 ## Funktionsweise
 
@@ -55,6 +61,15 @@ aktualisiert: 2026-12-15
 - Der Einstiegspreis wird mit jedem neuen Balken angepasst, solange der Trade nicht ausgeführt ist und das Momentum der kleineren Zeitebene keine weitere Umkehr in die Gegenrichtung gemacht hat.
 - Das Nachziehen einen Tick über oder unter dem vorherigen Balken wird auf allen Zeitebenen der Daten verwendet.
 - Der Trade wird nur eingegangen, wenn der Markt ein Balkhoch oder Balkentief in Handelsrichtung nimmt.
+- Ist man long Treasury Bonds und erwartet, dass der Markt morgen weiter steigt, kann für morgen ein Trailing Stop ein paar Ticks unter das vorhergesagte Tief gesetzt werden. Dieses Tief wirkt als Unterstützung.
+- Das verringert die Wahrscheinlichkeit, wegen der Intraday-Volatilität vorzeitig ausgestoppt zu werden, und schützt die Gewinne, wenn eine abrupte Abwärtsbewegung das vorhergesagte Tief durchbricht.
+- Positionstrader setzen Einstiege mit den vorhergesagten Hochs und Tiefs und ziehen die Stops an den folgenden Tagen mit der vorhergesagten Hoch-Tief-Spanne nach.
+- Im Zufallseinstiegssystem ist der erste Stop das Dreifache der Volatilität, gemessen als exponentieller gleitender 10-Tage-Durchschnitt der Average True Range. Nach dem Münzwurf-Einstieg wird derselbe Stop vom Schluss nachgezogen.
+- Der Stop darf sich nur zugunsten der Position bewegen. Er rückt näher, wenn der Markt in die gewünschte Richtung läuft oder wenn die Volatilität schrumpft.
+- Das Random-Entry-System nutzte einen Trailing Stop beim Dreifachen der Volatilität, täglich vom Schluss angepasst, aber nur wenn er sich zugunsten des Trades bewegte. Läuft der Kurs am ersten Tag in die gewünschte Richtung oder schrumpft die Volatilität, wandert der Stop mit, auch wenn er noch im Verlust liegt. Der Ausstopper ist dann kleiner als der Anfangsstop.
+- Grundlage können Volatilität, ein gleitender Durchschnitt, ein Channel-Breakout, Preiskonsolidierungen und anderes sein, jeweils mit eigenen Parametern.
+- Der Algorithmus verschiebt den Ausstieg fortlaufend zugunsten der Position. Die Verschiebung muss noch nicht profitabel sein, sie verkleinert den möglichen Verlust.
+- Um Gewinne laufen zu lassen, muss man einen Teil zurückgeben. Der Trailing Stop kann große Gewinne ermöglichen und gibt immer einen Teil davon zurück.
 
 ## Voraussetzungen
 
@@ -63,6 +78,13 @@ aktualisiert: 2026-12-15
 
 - Nach der Rally auf 65 wird der Short-Stop auf etwa 66 5/8 herabgesetzt.
 - Die schwache Rally auf 59 gibt einen neuen Widerstandspunkt; fällt der Preis auf 56, wird der Stop auf einen Bruchteil über 60 gesenkt.
+- Trader 2 nutzt einen Trailing Stop beim Dreifachen der Volatilität, sowohl zum Schutz des Anfangskapitals als auch als Gewinnausstieg.
+- Im 55/21-Tage-Breakout ist der Stop für Anfangsrisiko und Gewinnmitnahme ein 21-Tage-Trailing-Stop auf der anderen Marktseite. Long aussteigen beim 21-Tage-Tief, short aussteigen beim neuen 21-Tage-Hoch.
+- Dieser Stop wird jeden Tag neu gerechnet und immer nur zugunsten der Position verschoben, um das Risiko zu senken oder den Gewinn zu erhöhen.
+- Trader 1 setzt nach Erreichen von 10 R einen Retracement-Stop von 30 Prozent und gibt damit 30 Prozent des Gewinns zurück, bevor er aussteigt.
+- Die meisten langfristigen Trendfolger nutzen ziemlich große Trailing Stops, ein Mehrfaches der durchschnittlichen Tagesspanne der Kurse.
+- Das Dow-30-System steigt auf dem Hoch der letzten 45 Tage ein und steigt mit einem Trailing Stop von dreifacher Volatilität aus, entweder als Stop oder als Gewinnmitnahme.
+- Ein parabolischer Indikator folgt der U-förmigen Funktion y gleich a mal x zum Quadrat plus b mal x plus c. Weil er steil ansteigt, dient er manchmal als Trailing Stop, der verhindern soll, dass Gewinne wieder abgegeben werden.
 
 ## Regeln und Kriterien
 
@@ -135,9 +157,20 @@ aktualisiert: 2026-12-15
 - Die Stops beider Käufe werden nach dem Markup so nachgezogen, dass sie knapp unter dem vorhergehenden Unterstützungspunkt liegen.
 - Über die Konsolidierung um 45 Dollar als Bezug lassen sich die Stops auf 43 Dollar anheben, sodass Gewinne gesichert sind und der Trend sich weiter entfalten kann.
 - Im klar überkauften Markt, nach dem parabolischen Anstieg bei abnehmendem Volumen, wird aus dem passiven Monitoring in die aggressive Gewinnmitnahme gewechselt und die schützenden Trailing-Stop-Loss-Orders werden gestrichen.
+- Wilder setzt den Volatilitäts-Trailing-Stop zwischen das 2,7- und das 3,4-Fache der Average True Range der letzten 10 Tage. Im Random-Entry-System wurde 3,0 genutzt. Bei Wochenvolatilität genügt wahrscheinlich das 0,7- bis 2-Fache.
+- Ein Dollar-Trailing-Stop hält einen festen Betrag, etwa 1.500 Dollar, hinter dem Schluss von gestern. Er ist ausgezeichnet, wenn er eine rationale Basis hat. Dieselben 1.500 Dollar in einem S&P-Kontrakt, einem Maiskontrakt, einer 150-Dollar-Aktie und einer 10-Dollar-Aktie sind Unsinn. Der Betrag ist je Markt an die Volatilität anzupassen, deshalb kann man gleich einen volatilitätsbasierten Stop nehmen.
+- Ein Channel-Breakout-Trailing-Stop steigt am Extremkurs der letzten X Tage aus. Long: Verkauf am Tief der letzten 20 Tage. Short: Ausstieg am Hoch der letzten 20 Tage. Mit der günstigen Bewegung wird diese Marke immer nachgezogen.
+- Ein langsamer gleitender Durchschnitt kann hinter dem Kurs herlaufen und als Stop dienen. Ein 200-Tage-Durchschnitt hätte 1995 bis 1997 im Aktienmarkt gehalten und signifikante Gewinne erlaubt. Einfache, exponentielle, verschobene und adaptive Durchschnitte kommen in Frage.
+- Nach einem 4-R-Gewinn kann der Volatilitäts-Trailing-Stop vom Dreifachen auf das 1,6-Fache der Average True Range verengt werden.
 
 ## Risiken und Grenzen
 
+- Jeder nachgezogene Stop, der das anfängliche Risiko verkleinern und Gewinne sichern soll, senkt die Zuverlässigkeit des Einstiegs weiter. Ein Teil der Stops, die das Anfangsrisiko begrenzen sollen, wird getroffen und wirft einen mit Verlust hinaus.
+- Schon ein fester Schutzstop senkt die Zuverlässigkeit des Einstiegssignals, weil manche Signale unter den Stop laufen und danach wieder profitabel würden, man aber nicht mehr im Markt ist. Deshalb liegt die Zuverlässigkeit eines guten Trendfolgesystems gewöhnlich unter 50 Prozent.
+- Oft gibt man mit dem Hochziehen des Trailing Stops nur die Gewinnchance auf und nimmt einen kleineren Verlust. Das ist durch Tests zu prüfen. Nutzt das System enge Stops, kann eine Wiedereinstiegsstrategie nötig sein.
+- Konsolidierungs- und Chartmuster-Trailing-Stops machen aus jedem verlassenen Konsolidierungsmuster einen neuen Stop. Das ist ein diskretionärer Trailing Stop, der viel Gewinn zurückgibt, in Kombination mit anderen Ausstiegen aber Vorzüge haben kann.
+- Wer die Chance auf einen 20-R-Gewinn mit engem Anfangsstop maximieren will, muss Trailing Stops vermeiden oder sehr weit setzen. Rückgänge von 1.000 Dollar und mehr im offenen Gewinn sind dann zu ertragen.
+- Ken Roberts’ Gewinnmitnahme ist nach der Meinung des Autors ein Konsolidierungs-Trailing-Stop: den Stop unter oder über eine neue Konsolidierung ziehen, sobald sie entstanden ist. Das funktionierte in den 1970er Jahren außergewöhnlich gut, gibt aber viel Gewinn zurück und würde mit mehreren Ausstiegen wahrscheinlich besser arbeiten.
 
 ## Beispiele
 

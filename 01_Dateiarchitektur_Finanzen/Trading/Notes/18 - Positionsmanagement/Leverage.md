@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Leverage
@@ -22,6 +22,7 @@ aktualisiert: 2026-12-14
 - Finanzrisiko ist nach Frank Martin die oft katastrophale Abwärtsseite des übermäßigen Einsatzes von geliehenem Geld, um den Kauf von Assets zu finanzieren.
 - Leverage steigert die potenzielle Rendite und die Volatilität einer Anlage und wird oft durch Kreditaufnahme umgesetzt.
 - Der Gesamt-Hebel ist das Verhältnis der Portfoliogröße zum Eigenkapital des Kontos.
+- Der Hebel folgt aus dem Verhältnis zwischen dem Geldbetrag, den man aufbringen muss, um etwas zu besitzen, und dem zugrunde liegenden Wert. Hoher Hebel vergrößert die mögliche Höhe von Gewinnen und Verlusten.
 
 ## Kernaussagen
 
@@ -397,6 +398,9 @@ aktualisiert: 2026-12-14
 - Profis starten mit kleinen Anfangspositionen und stocken auf, wenn der Trade läuft. Sie fügen Kontrakte hinzu und schieben die Stops über den Einstand.
 - Der Hebel der Futures arbeitet nur für den, der Kontrakte meidet, die das Konto töten können. Sinnvolle Risikokontrolle läuft über die 2-Prozent-Regel.
 - Ein Gold-Minikontrakt umfasst 20 Unzen statt 100. Minis handeln zu denselben Zeiten und folgen den großen Kontrakten. Die Kommission ist ähnlich und frisst anteilig mehr. Der Slippage ist wegen geringerer Umsätze meist größer. Ausnahme sind Aktienindex-Futures: Dort haben die Minis höhere Umsätze als die großen Kontrakte.
+- Viele Trader sind an einem soliden System gescheitert, weil sie auf die Verteilung der Trades nicht vorbereitet waren, überhebelt oder unterkapitalisiert waren, oder beides.
+- Positionsgrößenalgorithmus und Hebelniveau lassen sich besser festlegen, wenn man mindestens zehnmal so viele Trades auswertet wie die gezeigte Stichprobe von 60.
+- Ein Verlust von 1 Dollar je Aktie wird bei einem Kauf von 10.000 Aktien zu 10.000 Dollar. Das sind 1 Prozent von 1.000.000 Dollar Eigenkapital und 50 Prozent von 20.000 Dollar.
 
 ## Funktionsweise
 
@@ -451,6 +455,9 @@ aktualisiert: 2026-12-14
 - Ein sehr erfahrener Händler mit starkem Risikomanagement und emotionaler Stabilität braucht die Führung der Firma weniger. Weniger erfahrene Händler können von den auferlegten Schranken profitieren.
 - Retail-Broker geben volle Freiheit und besseren Kapitalschutz bei kleinerem Hebel. Proprietary-Firmen geben weniger Freiheit und weniger Kapitalschutz, aber viel höheren Hebel.
 - Einen Retail-Broker zu finden dauerte beim Autor weniger als einen Monat, ohne späteren Wechsel. Das Proprietary-Konto dauerte mehrere Monate wegen Verträgen und der Series-7-Prüfung.
+- Das Equal-Leverage-Modell, üblich bei Aktientradern, legt einen festen Anteil des Eigenkapitals in jede Position. Im Beispiel sind das 3 Prozent, willkürlich gewählt.
+- Bei einer Million Dollar wird im 3-Prozent-Equal-Leverage-Beispiel keine Position größer als 30.000 Dollar: 1.000 Aktien einer 30-Dollar-Aktie, aber nur 300 Aktien einer 100-Dollar-Aktie.
+- Dieses Equal-Leverage-Beispiel auf den Dow-30-Werten von Januar 1992 bis Juni 1997 brachte über 5,5 Jahre 231.121 Dollar, eine jährliche Rendite von 3,86 Prozent und einen maximalen Drawdown von 3,72 Prozent.
 
 ## Regeln und Kriterien
 
@@ -473,6 +480,13 @@ aktualisiert: 2026-12-14
 - Das Startkapital ist im Retail-Konto erheblich und bei der Proprietary-Firma klein. Je nach eingebrachtem Kapital behält man dort den ganzen Gewinn oder nur einen Prozentsatz. Der Verlust ist auf die Einlage begrenzt.
 - Unter angeblich normalen Marktbedingungen, also weder offensichtlich aufgebläht noch entleert, sollte ein Spekulant auf lange Sicht aus solchen Engagements eher erheblich Gewinn ziehen können, wenn er streut und Gesellschaften mit befriedigenden Aussichten mit leidlich gutem Urteil auswählt.
 - Die große Abschreibung bei Staley wirkt als Gegenstück einer schweren festen Belastung und verstärkt damit die Hebelwirkung auf den Gewinn je Stammaktie.
+- Bevor das kontrollierte Volumen in Einheiten geteilt wird, muss entschieden werden, wie viel Gesamt-Hebel man tragen will. Alle Trader sollen den gesamten kontrollierten Produktwert und ihren Hebel verfolgen.
+- Margin Calls im Prozent-Risiko-Test, angesetzt zu aktuellen und nicht historisch genauen Sätzen, beginnen bei 10 Prozent Risiko je Position.
+- Sicherheit hängt direkt von der Eigenkapitalhöhe und dem Hebel ab, den man zu riskieren bereit ist. Wächst das Kapital, wird es sicherer, wenn man diversifiziert und den Hebel senkt.
+- Wer Gewinne weiter hebelt, riskiert den vollständigen Verlust.
+- Kaufman senkt das Risiko, indem er das Kapital erhöht, das für eine Einheit nötig ist. Er ist das Modell eine Einheit je soundsoviel Kapital gewohnt.
+- Das Worst-Case-Risiko wird über die Standardabweichung des Risikos auf dem gewählten Hebel geprüft. Bei 40 Prozent Rendite und 10 Prozent als einer Standardabweichung besteht in einem Jahr eine Chance von 16 Prozent auf 10 Prozent Drawdown, von 2,5 Prozent auf 20 Prozent und von 0,5 Prozent auf 30 Prozent.
+- Wer 20 Prozent Verlust oder mehr nicht verkraftet, handelt nach Kaufman nur einen Teil der zugeteilten Mittel.
 
 ## Risiken und Grenzen
 
@@ -631,6 +645,11 @@ aktualisiert: 2026-12-14
 - Beim Januar-Futures-Geschäft sind 74 Prozent des Kapitals der wachstumsoptimale Einsatz. Anteiliges Kelly wird empfohlen, weil der Einsatz groß ist.
 - Im Leverage-Fall 1934 bis 1947 hat Power 1 ohne Small Stocks ein geometrisches Mittel von −5,86 Prozent bei einer Standardabweichung von ln(1+r) von 56,91; mit Small Stocks sind es 11,57 Prozent und 88,59.
 - Tabelle 4 weist neben den Anlageanteilen die Borrowing-Quote und die Quartalsrendite für Power 0 und Power −15 aus, jeweils mit und ohne Small Stocks.
+- Das Equal-Units-Modell für Futures kann festlegen, wie viel Wert je Kontrakt kontrolliert werden soll. Mit 50.000 Dollar Konto und der Bereitschaft, bis zu 250.000 Dollar Produkt zu kontrollieren, ergeben fünf Einheiten je 50.000 Dollar: Ein Bondkontrakt von etwa 112.000 Dollar passt nicht in eine Einheit, Mais zu 3 Dollar und 5.000 Bushel, Wert etwa 15.000 Dollar, erlaubt drei Kontrakte oder 45.000 Dollar, Gold mit 100 Unzen zu 390 Dollar, Wert 39.000 Dollar, erlaubt einen Kontrakt.
+- Fünf Positionen zu je etwa 50.000 Dollar in einem Konto von 50.000 Dollar sind etwa 250.000 Dollar Produkt und etwa 5 zu 1 Hebel.
+- Ein S&P-Kontrakt kontrolliert 225.000 Dollar Aktien auf einem Konto von 15.000 Dollar.
+- 312 IBM-Aktien zu 141 Dollar kosten 43.992 Dollar, über 80 Prozent eines Kontos von 50.000 Dollar. 1.250 Aktien bei einem Stop von nur 1 Dollar würden 176.250 Dollar kosten und gehen selbst bei voller Margin nicht, obwohl das Verlustrisiko weiter 2,5 Prozent ist.
+- Ein Aktienportfolio von einer Million Dollar, das volle Margin nutzen will und je Position 1 Prozent riskiert, kann nur etwa fünf Aktien kaufen, weil der Kurswert nahe an das Margin-Limit von 2 Millionen Dollar kommt.
 
 ## Unterschiedliche Quellenpositionen
 

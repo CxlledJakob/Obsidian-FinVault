@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Win-Loss-Streak
@@ -37,6 +37,7 @@ aktualisiert: 2026-12-13
 - Die emotionale Bindung an die Serie war stärker als der Zug, gut zu handeln.
 - Eine Serie von Verlusttrades, Verlusttagen oder Verlustwochen lässt einen hohen Hebel gegen den Trader arbeiten, bis er sich aufbläst.
 - Das Gesetz der Durchschnitte holt Trader ein, die für die Erregung der großen Schwünge handeln statt für Gewinne.
+- Die Trade Distribution zeigt, wie Gewinn- und Verlusttrades über die Zeit zustande kommen, und damit die Gewinnserien und die Verlustserien.
 
 ## Funktionsweise
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Directional Movement Index
@@ -35,6 +35,12 @@ aktualisiert: 2026-12-14
 - Die Directional Indicators drücken die direktionale Bewegung als Prozentsatz der True Range aus und machen damit verschiedene Märkte vergleichbar.
 - Geglättete Linien +DI13 und −DI13 entstehen per gleitendem Durchschnitt; die meisten Programme erlauben jede Glättungsperiode, etwa 13 Tage. Beide Zahlen sind positiv und werden gewöhnlich in verschiedenen Farben gezeichnet.
 - Liegt das heutige Hoch über dem Hoch des Vortags, ist die Menge bullischer; liegt das heutige Tief unter dem Tief des Vortags, ist sie bärischer.
+- Die Grundannahmen lauten: Im Aufwärtstrend soll das heutige Hoch über dem Hoch von gestern liegen, die Differenz ist die Aufwärts-Directional-Movement. Im Abwärtstrend soll das heutige Tief unter dem Tief von gestern liegen, die Differenz ist die Abwärts-Directional-Movement.
+- Inside Days, an denen Hoch und Tief von heute nicht außerhalb der Spanne von gestern liegen, werden im Wesentlichen ignoriert.
+- An Outside Days, an denen Hoch und Tief beide außerhalb der Spanne von gestern liegen, werden Aufwärts- und Abwärts-Directional-Movement beide erfasst, verwendet wird nur der größere Wert.
+- Wilder schlägt 14 Tage vor. Die Aufwärts- und die Abwärtstagesummen werden jeweils durch die Average True Range derselben Tageszahl geteilt.
+- Die DI-Differenz ist der Absolutbetrag aus Aufwärtssumme minus Abwärtssumme. Die DI-Summe ist Aufwärtssumme plus Abwärtssumme. Der Directional Movement Index ist DI-Differenz geteilt durch DI-Summe, mal 100, und liegt damit zwischen 0 und 100.
+- LeBeau und Lucas berichten, dass 14 bis 20 Tage alle gut sind und 18 Tage optimal.
 
 ## Voraussetzungen
 
@@ -43,6 +49,7 @@ aktualisiert: 2026-12-14
 
 - Nimmt die direktionale Bewegung wahrscheinlich zu, zeigen +DI und −DI die Richtung, bevor gehandelt wird.
 - Ein Kreuz von +DI unter −DI ist ein Momentum-Verkaufssignal. Vollendet der Preis dazu ein Kopf-Schulter-Top, wird verkauft. Auf einen ADX-Gipfel oder ein Kreuz geglätteter DIs wird nicht gewartet.
+- Babcocks Maß der Trendigkeit ist die Profitabilität, mit einem 28-Tage-Directional-Movement-Index zu handeln: Long, wenn die Netto-Directional-Movement aufwärts zeigt, Short, wenn sie abwärts zeigt.
 
 ## Regeln und Kriterien
 
@@ -53,6 +60,7 @@ aktualisiert: 2026-12-14
 - Das beste Einzelsignal entsteht, nachdem der ADX unter beide Directional Lines gefallen ist und dann steigt. Welche Linie oben liegt, entscheidet, ob ein neuer Bullen- oder Bärenmarkt geboren wird.
 - Steigt der ADX um vier Stufen von seinem Tief unter beiden Linien, läutet er den neuen Trend ein.
 - Das Kaufsignal liegt vor, wenn die bullische Directional Line über der bärischen liegt und der ADX die bärische Linie nach oben durchstößt.
+- Wilders ursprüngliche Verwendung steigt nach Kreuzungen von DI+ und DI− ein. Long, nachdem DI+ über DI− steigt und das Hoch des Vortags durchstoßen wird. Short, nachdem DI− über DI+ steigt und das Tief des Vortags durchstoßen wird. Die Preisdurchdringung ist für ihn ein wichtiger Teil des Signals.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Stop-Distance-Sizing
@@ -48,6 +48,16 @@ aktualisiert: 2026-12-14
 - Aktie: 1.000 Dollar erlaubtes Risiko geteilt durch 2 Dollar Abstand von 40 auf 38 Dollar ergibt höchstens 500 Stück.
 - Die Stückzahl an Aktien oder Futures-Kontrakten folgt aus dem erlaubten Dollarrisiko und dem Abstand vom Einstieg zum Stop. Das ist das Iron Triangle of risk control in Kapitel 50.
 - Das Dollarrisiko darf nie zwei Prozent des Eigenkapitals des Kontos übersteigen und wird gewöhnlich deutlich darunter gehalten.
+- Die Stückzahl wird so gewählt, dass ein konstanter Prozentsatz des Eigenkapitals riskiert wird, unabhängig davon, wie groß das anfängliche R, also der Stop-Abstand in Dollar je Einheit, ist.
+- Bei 100.000 Dollar und 1 Prozent, also 1.000 Dollar Risiko, kauft man 1.000 Aktien, wenn 1 R ein Dollar ist, und 100 Aktien, wenn 1 R 10 Dollar ist. Der Dollarbetrag des Risikos bleibt gleich, der Stop-Abstand je Aktie nicht.
+- Die Positionsgröße folgt aus dem zulässigen Dollar-Risiko geteilt durch den Worst-Case-Verlust je Einheit. Dieser Verlust ist der Abstand vom Einstieg zum Ausstieg, der das Kapital erhalten soll, außer Slippage und einem davonlaufenden Markt.
+- Gold: 10 Dollar Abstand, 100 Dollar je Punkt, 1.000 Dollar je Kontrakt. 2,5 Prozent von 50.000 Dollar sind 1.250 Dollar, geteilt durch 1.000 sind 1,25, gekauft wird ein Kontrakt.
+- Mais: 5 Cent Abstand mal 5.000 Bushel sind 250 Dollar je Kontrakt. 1.250 geteilt durch 250 sind 5 Kontrakte.
+- IBM: 4 Dollar Abstand, 1.250 Dollar Budget, 312,5 Aktien. Ein Abstand von nur 1 Dollar ergäbe 1.250 Aktien, deren Kaufpreis selbst volle Margin sprengt, während das Dollar-Risiko bei 2,5 Prozent bleibt.
+- Das Modell macht ein 1-R-Risiko über die Instrumente gleich. Bei einer Million Dollar und 1 Prozent sind das 10.000 Dollar je Position, unabhängig vom Aktienkurs, solange der vorbestimmte Stop eingehalten wird.
+- Im Prozent-Risiko-Modell folgt die Stückzahl aus dem festen Risikobetrag geteilt durch den Stopabstand. Drei Prozent Risiko können je nach Stop eine oder 30 Einheiten sein.
+- Auf einer Million Dollar sind 1 Prozent 10.000 Dollar je Aktie. Ein Stop von 2 Punkten gibt in Tabelle 12-5 5.000 ATT-Aktien, ein Stop von 3 Punkten 3.300 Lucent-Aktien.
+- Ein Stop von 0,5 Punkten gibt 20.000 K-Mart-Aktien, ein Stop von 2,5 Punkten 4.000 Merck-Aktien und ein Stop von 3 Punkten 3.300 Dell-Aktien.
 
 ## Voraussetzungen
 
@@ -70,12 +80,19 @@ aktualisiert: 2026-12-14
 - Ein ATR-Stop liegt mindestens eine Average True Range vom Extrem des Einstiegsbars, zwei ATR sind sicherer. Als Trailing Stop wird er bei jedem Bar nachgezogen.
 - Nic's Stop verkürzt den Abstand: Er liegt am zweittiefsten statt am tiefsten Tief und am zweithöchsten statt am höchsten Hoch, damit der Ausstieg vor dem Klumpen der offensichtlichen Stops erfolgt.
 - Die Nachschau zeigte etwas zu enge Stops. Ein leicht höherer Risikobetrag verringerte die Whipsaws deutlich und brachte unterm Strich mehr.
+- Ist das Risiko zu groß für das Konto, wird keine Position eröffnet. Der Yen-Trader mit 3-Prozent-Grenze und 100.000 Dollar ließ den Trade aus.
+- Stops kleiner als die Tagesspanne verlangen etwa die halben Risiko-Prozentsätze oder weniger. Sehr enge Stops legen ein Volatilitätsmodell für die Größe nahe.
+- Fremdes Geld unter 1 Prozent je Position, eigenes Geld unter 3 Prozent. Über 3 Prozent ist das Risiko eines Gunslingers.
 
 ## Risiken und Grenzen
 
 - Ein Sicherheitsschema, das Gefahr als jeden Rückgang von einem Equity-Hoch definiert, macht schon relativ kleine Rücksetzer zum Anlass der Gewinnmitnahme und erschwert, in Gewinntrades zu bleiben.
 - Ein Kauf über dem Hoch des Vortags mit Stop unter dem Tief dieses Tages kann nach einem Tag mit weiter Range einen weiten Stop bedeuten. Das legt entweder viel Geld ins Risiko oder verkleinert die Position.
 - War der Tag vor dem Ausbruch sehr eng, setzt ein Stop direkt unter seinem Tief den Trade dem Risiko aus, vom Marktrauschen ausgestoppt zu werden.
+- Weil der Stop den Preis nicht garantiert, ist eine Einheit mit 500 Dollar Risiko weniger riskant als zwei Einheiten mit je 250 Dollar.
+- Für enge Stops empfiehlt Tharp das Prozent-Volatilitätsmodell, das diese Trades angleichen kann, ohne große Positionen aufzubauen.
+- Ein Risiko von 5 Prozent auf den Stop am 21-Tage-Extrem entspricht etwa 1 Prozent Eigenkapital, wenn die Basis die 20-Tage-Average-True-Range ist. Diese Basis muss festliegen, bevor die Prozentsätze gewählt werden.
+- Trades, deren Stop so weit liegt, dass sie für das Modell zu riskant sind, werden abgelehnt.
 
 ## Beispiele
 

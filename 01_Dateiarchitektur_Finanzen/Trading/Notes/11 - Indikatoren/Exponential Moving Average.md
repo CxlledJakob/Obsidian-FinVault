@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Exponential Moving Average
@@ -71,6 +71,7 @@ aktualisiert: 2026-12-14
 - Gekauft wird in der Value Zone und nicht über dem Wert; geshortet wird erst nach einer Rally in die Value Zone und nicht im Preiseinbruch.
 - Mit einem einzelnen Indikator oder auch nur einem Paar gleitender Durchschnitte lässt sich nicht erfolgreich handeln; Märkte sind dafür zu komplex. Nötig sind mehrere Indikatoren und mehr als eine Zeitebene.
 - Wer den Wert definieren kann, zielt darauf, auf oder unter dem Wert zu kaufen und über dem Wert zu verkaufen.
+- Neben dem einfachen gibt es gewichtete, exponentielle, verschobene und adaptive gleitende Durchschnitte. Jede Art soll bestimmte Probleme der anderen lösen und erzeugt eigene Probleme.
 
 ## Funktionsweise
 
@@ -122,6 +123,9 @@ aktualisiert: 2026-12-14
 - Begonnen wird mit 3 oder 5 Prozent des EMA, und die Werte werden angepasst, bis der Kanal ungefähr 95 Prozent aller Kursdaten der letzten 100 Bars enthält, auf einem Tageschart etwa fünf Monate.
 - Volatile Märkte brauchen breitere Kanäle, ruhige engere. Billigere Aktien haben tendenziell höhere Koeffizienten als teure. Langfristige Charts brauchen breitere Kanäle. Als Faustregel sind die Wochenkoeffizienten doppelt so groß wie die Tageskoeffizienten.
 - Ein EMA bildet den durchschnittlichen Wertekonsens in seinem Zeitfenster ab. Nahe am Durchschnitt ist der Markt fair bewertet, nahe der unteren Linie unterbewertet, an der oberen überbewertet.
+- Der exponentielle gleitende Durchschnitt gewichtet die jüngsten Daten am stärksten und lässt nichts herausfallen.
+- Ein exponentieller gleitender Durchschnitt von 0,1, etwa einem 20-Tage-Durchschnitt entsprechend, multipliziert den Kurs des aktuellen Tages mit 0,1 und addiert ihn zum Durchschnitt von gestern. Abgezogen wird nichts.
+- Das Verfahren ist für die Rechnung praktisch und gibt den jüngsten Daten mehr Gewicht.
 
 ## Voraussetzungen
 

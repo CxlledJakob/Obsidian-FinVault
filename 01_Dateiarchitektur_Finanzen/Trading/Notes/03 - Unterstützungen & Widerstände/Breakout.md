@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Breakout
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-15
 - Der Channel-Breakout-Operator CBO hat in der Indicator Scripting Language zwei Argumente: Indicator gleich CBO(Time Series, n).
 - Die Swing-Breakout-Einstiegsstrategie eröffnet long oder short einen Tick über dem jüngsten Swing-Hoch oder unter dem jüngsten Swing-Tief, sobald die Trade-Bedingungen erfüllt sind.
 - Die zwei in diesem Buch empfohlenen Einstiegsstrategien sind der Momentum-Reversal-Trailing-One-Bar-High/Low und der Swing-Breakout.
+- Der Channel-Breakout steigt long ein beim höchsten Hoch der letzten X Tage und short beim tiefsten Tief der letzten X Tage.
 
 ## Kernaussagen
 
@@ -133,6 +134,18 @@ aktualisiert: 2026-12-15
 - Auf der Kaufseite liefert Wyckoff Jumps und Backups, also Ausbrüche und Rückläufe, entlang der Oberkante einer Trading Range.
 - Auf der Verkaufsseite, am unteren Rand eines Distributionsmusters, liegen der Breakdown und sein Test.
 - Ist die Position in der Kaufzone aufgebaut und verlassen Aktie oder Markt die Basis, läuft der Anstieg weiter, weil neue Gruppen Kaufkraft auf die begrenzte verfügbare Menge bringen.
+- Wer einen Aufwärtstrend nicht verpassen will, steigt bei einem neuen Hoch ein, weil ein Aufwärtstrend neue Hochs machen muss. Wer bei einem neuen Tief einsteigt, verpasst einen Abwärtstrend nicht.
+- Das Wort Kanal ist irreführend, wenn man darunter eine enge Spanne über mehrere Tage versteht, aus der der Markt plötzlich ausbricht. Man muss die Länge des Kanals kennen und wissen, wann er begonnen hat.
+- Die entscheidende Frage ist, wie groß ein Trend signalisiert sein muss, bevor man einsteigt. Die Antwort bestimmt die Zahl der Tage, über die Hoch oder Tief gebildet wird.
+- Donchian hat die Technik in den 1960er-Jahren beschrieben. Die Turtles haben sie bekannt gemacht. Sie stiegen zunächst bei 20-Tage-Ausbrüchen ein und gingen auf 40-Tage-Ausbrüche, nachdem die 20-Tage-Ausbrüche nicht mehr so wirksam waren.
+- Forschung deutet darauf, dass Ausbrüche zwischen 40 und 100 und mehr Tagen weiterhin recht gut funktionieren. Ausbrüche über weniger Tage taugen wenig, außer auf der Short-Seite, weil Bärenmärkte schnelle, scharfe Bewegungen haben und ein schnelleres Signal brauchen können.
+- Der Channel-Breakout kauft das höchste Hoch der letzten X Tage und verkauft das tiefste Tief der letzten X Tage. Ein Aufwärtstrend muss neue Hochs machen, ein Abwärtstrend neue Tiefs, deshalb verpasst der Einstieg auf diesem Extrem den Trend nicht.
+- Donchian beschrieb den Channel-Breakout in den 1960er Jahren. Die Turtles machten ihn populär, handelten damit Rohstoffe und verdienten nach dem Text Milliarden Dollar.
+- Die Turtles stiegen ursprünglich auf 20-Tage-Breakouts ein. Als diese weniger wirksam wurden, gingen sie auf 40-Tage-Breakouts.
+- Forschung deutet darauf, dass Breakouts zwischen 40 und 100 und mehr Tagen noch recht gut funktionieren. Kürzere Breakouts sind nicht so gut, außer auf der Short-Seite, weil Bärenmärkte schnelle, scharfe Bewegungen haben und ein schnelleres Signal brauchen können.
+- Einen großen Trend gibt es nicht ohne Channel-Breakout. Wird ein Signal verpasst, kommen bei einem gültigen Trend fortlaufend neue Einstiegssignale.
+- Der Erfolg der Turtles hing nach der Anmerkung viel stärker von ihrem Position-Sizing-Algorithmus ab als davon, dass sie ein Channel-Breakout-System handelten.
+- Turtle Soup ist eine geschützte Einstiegstechnik und beruht auf der Annahme, dass Märkte nach Ausbrüchen aus einem 20-Tage-Kanal typischerweise umkehren.
 
 ## Funktionsweise
 
@@ -160,6 +173,11 @@ aktualisiert: 2026-12-15
 - Die Zählung entlang der 72-Dollar-Linie des Ein-Punkt-Umkehrcharts ergab eine Aufwärtsprojektion von 27 Punkten und ein Ziel von 92 bis 99 Dollar.
 - Zuerst wird auf dem Balkenchart der Abschluss der horizontalen Formation über Action und Test erkannt, danach wird auf dem Figure Chart gezählt.
 - Nach dem panischen Abverkauf und der Akkumulation bei niedrigen Kursen führt der Composite Operator den Ausbruch nach oben bei gutem Volumen an und beginnt damit die Markup-Phase.
+- Anwendung auf 20 Tage: Ein höheres Hoch als irgendwann in den letzten 20 Tagen ist ein Long-Einstieg, das tiefste Tief der letzten 20 Tage ein Short-Einstieg.
+- Der Channel-Breakout kann selbst das Setup sein: erst der Ausbruch, dann der Einstieg auf einem Retracement, danach ein weiterer Ausbruch auf einem kürzeren Zeitrahmen.
+- Vor dem Breakout-Signal empfiehlt der Text eine sequenzielle Preisbedingung, zum Beispiel ein enges Volatilitätsband, einen effizienten Markt oder einen klaren Trend über hohe Relative Strength. Hilfreiche Setups sind eine Folge von Preisänderungen vor dem Einstieg oder ein Element außer dem Preis.
+- Ein Volatility Breakout steigt ein, wenn der Markt sich vom Eröffnungskurs um einen bestimmten Betrag bewegt, bemessen an den vorherigen Tagesranges.
+- Beim 1,5-ATR-Volatility-Breakout ist dieser Betrag mehr als das 1,5-Fache der Average True Range der letzten X Tage vom heutigen Open, aufwärts oder abwärts.
 
 ## Voraussetzungen
 
@@ -202,6 +220,10 @@ aktualisiert: 2026-12-15
 - Der Nachteil ist, dass das Risiko mit der Ausführung beginnt und sofort ein schützender Stop gelegt werden muss. Nach dem Kauf bei 32 1/8 müsste dieser zweite Stop unter 28 liegen. Weil der Buy-Stop auf einer Aufwärtswelle ausgeführt wird, ist das Risiko größer als beim Kauf um 30.
 - Erweist sich der Lauf auf 32 1/8 als Strohfeuer und dreht die Aktie nach unten, schließt der schützende Sell-Stop unter 28 den Trade mit einem verhältnismäßig großen Verlust.
 - Ohne große Erfahrung und ohne genau zu wissen, was man tut, besteht die Gefahr, durch den Einstieg per Stop gesägt zu werden. Der Sell-Stop ist die Umkehrung und eröffnet den Short, wenn eine Reaktion auf einen bestimmten Kurs den Beginn eines weiteren Abschwungs oder eines großen Rückgangs ohne weitere wesentliche Rally erwarten lässt.
+- Der langfristige Trendfolger mit großem R-Ziel nutzt einen 40-Tage-Channel-Breakout als Setup, steigt nach einem Retracement ein und legt den Stop knapp unter das Retracement.
+- Das System für alle Positionsgrößenvergleiche dieses Kapitels ist ein 55-Tage-Channel-Breakout. Eingestiegen wird per Stop, wenn der Markt ein neues 55-Tage-Hoch macht, long, oder ein neues 55-Tage-Tief, short.
+- Stop für Anfangsrisiko und Gewinnmitnahme ist ein 21-Tage-Trailing-Stop auf der anderen Seite. Long aussteigen, wenn ein 21-Tage-Tief getroffen wird, short aussteigen, wenn ein neues 21-Tage-Hoch entsteht. Der Stop wird täglich neu gerechnet und immer nur zugunsten der Position verschoben, um Risiko zu senken oder Gewinn zu erhöhen.
+- Solche Breakout-Systeme erzeugen überdurchschnittliche Gewinne, wenn sie mit genug Geld gehandelt werden.
 
 ## Regeln und Kriterien
 
@@ -334,6 +356,10 @@ aktualisiert: 2026-12-15
 - Für die Reakkumulation ist der Bruch der horizontalen Widerstandslinie an der Oberkante der Trading Range der Kauf-Test anstelle des erreichten Abwärtsziels.
 - Erscheint ein Keil oder ein Dreieck, wird beim bedeutenden Preis- und Volumenbruch der Widerstands- oder Unterstützungslinie eingestiegen.
 - Punkte, die als Jump und Backup gelesen werden, sind legitime Stellen für einen Long.
+- Man trägt die Tageshochs und Tagestiefs auf. Ein höheres Hoch als irgendwann in den letzten 20 Tagen ist ein Long-Einstieg, das tiefste Tief der letzten 20 Tage ein Short-Einstieg.
+- Wyckoff riet, nicht auf Ausbrüchen zu kaufen, sondern den Rücksetzer-Test abzuwarten. Ein ausgelöstes Trendfolgesignal wird gewöhnlich von einem Rücksetzer gefolgt, mindestens innerhalb des Tages, und dieser Rücksetzer kann ein Einstieg mit niedrigem Risiko sein.
+- Bei einem Inside Day, dessen Spanne zusätzlich die engste der vorangegangenen X Tage ist, ist ein Ausbruch in beide Richtungen typischerweise ein gutes kurzfristiges Muster.
+- Bei O’Neil gehört zum Buchstaben N auch, dass die Aktie ein neues Hoch erreicht hat. Dieses neue Hoch kann der Auslöser des Einstiegs sein und nicht nur ein Setup.
 
 ## Risiken und Grenzen
 
@@ -350,6 +376,13 @@ aktualisiert: 2026-12-15
 - Ein Bruch durch 135 1/2 vom 17. Dezember auf der nächsten Abwärtsschwingung widerruft die Drehung, weil die Liquidation dann nicht abgeschlossen war.
 - Der Durchbruch in neues Hochgebiet bei 17 5/8 wird nicht prompt mit einem kräftigen Markup fortgesetzt, weder im Gleichklang mit einem aggressiven Anstieg des Gesamtmarkts noch mit dem weiteren Anstieg des Utilities-Durchschnitts.
 - Der schnelle Lauf von fast zwei Punkten ist eine Aussperrbewegung, die die Shorts einnäht und potenzielle Käufer im Schlaf trifft; damit steht die Aktie auf dem Sprungbrett.
+- Die meisten heutigen 20-Tage-Ausbruchssignale sind Fehlausbrüche: Sie funktionieren nicht, und der Markt fällt zurück. Die Turtles haben mit diesen Ausbrüchen viel Geld verdient, deshalb ist Vorsicht angebracht.
+- Das Muster ist nach Tharp nur dann etwas wert, wenn es mit den übrigen Systemteilen verbunden wird, insbesondere mit Ausstiegen und Positionsgröße.
+- Channel-Breakout-Systeme erzeugen tendenziell große Drawdowns. Das hängt von der Größe der Stops ab. Dient ein weiterer, auch kleinerer Channel-Breakout als Ausstieg, kann viel Gewinn zurückgegeben werden. Das ist eher ein Ausstiegs- als ein Einstiegsproblem.
+- Der Einstieg wird oft hin und her gesägt. Seine Zuverlässigkeit ist nicht viel besser als ein Zufallseinstieg.
+- Erfolgreiches Handeln verlangt gewöhnlich viel Kapital. Tests mit Einstieg auf einem 55-Tage-Breakout und Ausstieg auf einem 13-Tage-Breakout, verschiedenen Position-Sizing-Algorithmen und einem Startportfolio von einer Million Dollar legten nahe, dass eine Million Dollar für diese Art System wohl eine optimale Kontogröße ist.
+- Ein Konto von 100.000 Dollar konnte nur wenige Märkte handeln, gegenüber den 15 bis 20 Märkten, die mit einem solchen System normalerweise gehandelt werden. Optimal braucht der Channel-Breakout mindestens 15 Märkte gleichzeitig.
+- Die meisten Probleme mit Drawdowns und großem Kapitalbedarf lassen sich nach dem Text durch Marktauswahl und eine sorgfältige Wahl von Stops und Ausstiegen lösen.
 
 ## Beispiele
 
@@ -394,9 +427,20 @@ aktualisiert: 2026-12-15
 - Der Ausbruch aus dem Keil durch die fallende Linie, die die Punkte 27 und 30 verbindet, erfüllte denselben Test erneut.
 - In der zweiten Aktion hat der Markt alle auf dem Chart sichtbaren Widerstandspunkte überwunden und ist in eine Markup-Phase eingetreten. Das Sign of Strength mit weiter Spanne und schwerem Volumen Ende September und Anfang Oktober bestätigte den Kauf der ersten Sequenz.
 - Auf dem Rücklauf-Test oder an jedem Tag danach konnte ein zweiter Kauf gelegt werden.
+- Abbildung 8-1 zeigt einen 40-Tage-Kanalausbruch in einem Aufwärtstrend; der klarste Ausbruch liegt am 2. August.
+- Tabelle 8-1 enthält 60 Tage Maispreise vom Anfang 1995. Neue 20-Tage-Hochs sind fett und jeweils ein Einstiegsziel oder ein tatsächliches Einstiegssignal. Die ersten 20 Tage bilden die Basis und enden am 30. Januar 1995.
+- Abbildung 7-3 zeigt einen klaren Ausbruch bei Anleihen vom 23. bis 25. Juli, einen leichten Rücksetzer am 28. und 29. Juli und einen Ausbruch zu einem neuen Hoch mit sehr niedrigem Risiko am 30. Juli. Ein noch besserer Intraday-Einstieg kann direkt nach dem ersten großen Ausbruch am 23. oder 24. Juli gelegen haben.
+- Turtle Soup nutzt 20-Tage-Ausbrüche, die erwartungsgemäß scheitern. Abbildung 7-1 zeigt mehrere 20-Tage-Ausbruchshochs Mitte Juli, jedes gefolgt von einem erheblichen, wenn auch kurzfristigen Rückgang.
+- In Abbildung 8-1 arbeitet ein 40-Tage-Channel-Breakout in einem Aufwärtstrend. Der klarste Ausbruch liegt am 2. August.
+- Beim Mais Anfang 1995 endet die Basis der ersten 20 Tage am 30. Januar 1995. Das Hoch dieser Spanne liegt am 12. Januar bei 170,25. Am 6. Februar wird 170 erreicht und das zum 20-Tage-Hoch. Das klare Einstiegssignal kommt am 6. März bei 171,5, weitere Signale am 10., 13., 14. und 15. März. Das Signal vom 6. März war zugleich ein 40-Tage-Hoch.
+- Das Tief der ersten 20 Tage ist 161,25 am 4. Januar und wird nicht unterschritten. Das 20-Tage-Tief wird danach der Kurs vom 30. Januar bei 162,25, ebenfalls nicht unterschritten. In der ganzen Periode entstand kein neues 20-Tage-Tief. Die März-Signale bereiteten eine der besten Maisbewegungen aller Zeiten vor.
+- William O’Neil steigt auf dem Preisausbruch aus einer Konsolidierung ein, die zwischen 7 Wochen und 15 Monaten gedauert hat. Die häufigsten Muster sind Cup and Handle und der Ausbruch aus einer langen Basis, daneben Untertasse mit Henkel, Doppelboden und Doppelbasis.
+- Getestet wurde mit einer Million Dollar Startkapital, einem Korb aus 10 Rohstoffen, in den Jahren 1981 bis 1991. Alle Futures-Zahlen dieses Kapitels beruhen auf diesem selben 55/21-Tage-Breakout, denselben Rohstoffen und denselben Jahren. Zwischen den Tabellen ändert sich nur das Position-Sizing-Modell.
+- Mit einem Kontrakt je festem Dollarbetrag bricht das System bei einem Kontrakt je 20.000 Dollar Equity zusammen. Bei 30.000 Dollar müsste man einen Drawdown von 80 Prozent aushalten. Um einen Drawdown von 50 Prozent zu vermeiden, braucht man mindestens 70.000 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 
+- Gallacher illustriert mit einem 10-Tage-Channel-Breakout-Umkehrsystem die Schwäche der technischen Analyse und hält 10-Tage-Breakouts in der vom Fundamentalen vorgegebenen Richtung für eine sehr solide Strategie. Der Text erwartet davon viele Fehlsignale und hält einen Channel-Breakout von 50 Tagen oder mehr, kombiniert mit fundamentaler Unterstützung, für einen ausgezeichneten Einstieg.
 
 ## Eigene Erkenntnisse
 

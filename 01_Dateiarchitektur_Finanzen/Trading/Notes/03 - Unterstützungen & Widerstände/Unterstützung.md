@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Unterstützung
@@ -256,6 +256,9 @@ aktualisiert: 2026-12-15
 - Entlang des steigenden Pfads bietet der Composite Operator mit Bedacht Unterstützung, um den Optimismus zu halten.
 - Bei 42 Dollar, nach einer Korrektur von 50 Prozent des Anstiegs vom Tief bei 34 Dollar auf 50 Dollar, wirkte der alte Widerstand entlang der Hochs des vorigen Handels als Unterstützung.
 - Die Stops der Käufe werden auf knapp unter den vorhergehenden Unterstützungspreis angehoben.
+- Die vorhergesagte tägliche Hoch-Tief-Spanne von VantagePoint entspricht den Unterstützungs- und Widerstandslinien der klassischen Einmarkt-Analyse. Sie beruht auf der Mustererkennung des neuronalen Netzes und der Intermarket-Analyse von 10 verwandten Märkten.
+- Das für morgen vorhergesagte Tief wirkt als Unterstützungsniveau. Ein Trailing Stop der Longposition kann ein paar Ticks darunter liegen.
+- Erwartet die Prognose einen Aufwärtstag, steigt der Daytrader long ein paar Ticks über dem vorhergesagten Tief ein.
 
 ## Funktionsweise
 
@@ -301,6 +304,9 @@ aktualisiert: 2026-12-15
 - Bei mittelteuren Aktien etwa 2 bis 3 Punkte, unter 50 Dollar etwa 1 bis 2 Punkte. Ein willkürlicher Abstand von 2, 3 oder mehr Punkten nur, wenn Tape und Chart kein Unterstützungsniveau und keinen Unterstützungspunkt zeigen.
 - Solange bei 64 die Nachfrage größer ist als das Angebot, bleibt ein Long geschützt, dessen Stop bei 63 5/8 liegt. Getroffen wird er erst, wenn alle Käufer zu 64 versorgt sind und mindestens 100 Stück zu 63 5/8 umgehen.
 - Stops genau einen Punkt unter ein altes Unterstützungsniveau auf der vollen Zahl werden gejagt. Besser liegen sie 1 3/8 bis 2 5/8 Punkte entfernt auf einem ungeraden Bruch.
+- Viele legen Stops in die Nähe jüngster Unterstützung oder jüngsten Widerstands. Das Problem ist, dass jeder weiß, wo diese Stops liegen. Märkte stürmen oft gegen den Trend, füllen alle Stop-Orders und kehren danach still in Trendrichtung zurück.
+- Unterstützungs- und Widerstandsstops werden typischerweise an die Extreme dieser Zonen gelegt. Wirken sie zu offensichtlich, kann eine Konstante addiert werden, also ein Stop an der Unterstützung unter dem Einstieg plus eine Konstante.
+- Weil O’Neil beim Ausbruch aus der Basis einsteigt, soll man wahrscheinlich aussteigen, wenn der Kurs in die Basis zurückkehrt, oder zumindest wenn er auf den Boden der Basis läuft.
 
 ## Regeln und Kriterien
 

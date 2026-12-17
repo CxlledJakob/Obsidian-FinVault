@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Stop-Loss
@@ -25,6 +25,9 @@ aktualisiert: 2026-12-15
 - Ein Stop-Loss ist ein vorab festgelegter Preis, zu dem ein Long verkauft oder ein Short mit Verlust zurückgekauft wird.
 - Sein Zweck ist eine festgelegte Verlustgrenze für den einzelnen Trade.
 - Ein Stop-Loss ist idealerweise der Punkt, der anzeigt, dass die ursprüngliche Trade-Idee falsch war.
+- Der schützende Stop sagt, wann ein Trade verlassen wird, um das Kapital zu schützen. Es ist der Punkt, an dem ausgestiegen wird, weil das Konzept nicht zu arbeiten scheint, und er ist ein Kernstück jedes Systems.
+- Ein Disaster-Stop ist ein Stop-Loss, der den Worst-Case-Verlust einer Position bestimmt.
+- Der Dev-Stop von Cynthia Kase ist ein Stop-Loss-Kriterium, das von der Standardabweichung der Preisbewegung abhängt.
 
 ## Kernaussagen
 
@@ -217,6 +220,31 @@ aktualisiert: 2026-12-15
 - Gehen die besten Trades sofort in die eigene Richtung und läuft der Markt nach dem Öffnen dagegen, wird nicht auf den Stop gewartet.
 - Wer den sich verschlechternden Trade weiter als guten Trade rahmt, zieht womöglich die Stop-Loss-Order.
 - Unterstützt der Markt die Position, wird das Stop-Niveau nachgezogen, um das Risiko zu senken oder einen Gewinn zu sichern.
+- Teil drei des Buches behandelt neben Setups, Einstieg, Gewinnmitnahme und Positionsgröße die Stop-Loss-Ausstiege.
+- Nach einem Vortrag über Einstiege mit hoher Wahrscheinlichkeit wurde zu Ausstiegen nur gesagt, man solle einen engen Stop halten und auf Money Management achten.
+- Verluste kurz abschneiden ist das Abbrechen von Verlusten und damit ein Ausstieg.
+- Wer Verluste nicht annehmen kann, steigt nicht aus, obwohl er weiß, dass er falsch liegt, und kleine Verluste werden zu großen.
+- Der Pitch zu Volatility Breakouts sagt nicht, wie das Kapital geschützt wird, wenn der Markt gegen die Position läuft.
+- Tom Basso: Der Stop soll ein Verstoß gegen den Grund des Einstiegs sein. Er hat immer einen Weg zurück in den Trade.
+- Der Stop ist eine Funktion des Marktes und dessen, was er tut. Er hängt nur indirekt am Risiko, außer das Risiko ist zu groß für eine Position.
+- Tharp: Entgegen der verbreiteten Meinung gehört ein Großteil der Betonung auf Stops und Ausstiege.
+- Die meisten wissen nicht, wie sie aus einem wirklich schlechten Trade herauskommen, und haben die Reserve-Absicherung nicht.
+- Joe fehlten klare Ausstiege, um Kapital zu erhalten und Gewinne mitzunehmen. Wenn er die Lage nicht verstand, gewann er fast nie, bei sonst etwa 60 Prozent Gewinnern. Tharp riet dann zum Ausstieg.
+- Den sicheren Verlust von 9.000 Dollar zu meiden und das Spiel mit erwarteten 9.500 Dollar Verlust zu nehmen, verletzt die Regel, Verluste kurz zu halten. Die Hoffnung ist, der Markt drehe.
+- Beim ersten Anzeichen von Unglück soll der gute Trader wie ein Hirsch fliehen.
+- Verluste kurz abschneiden heißt: sobald die Marktrichtung gegen die Position dreht, wird sofort glattgestellt.
+- Liegt die Position in diesem Moment hinten, ist der Trade abgebrochen und ein ausufernder Verlust verhindert. Liegt sie vorn, ist ein Gewinn realisiert.
+- Sägezähne der Trendfolge erzeugen kleine Verluste, die sich summieren und zum Aufgeben der Strategie verleiten.
+- Das Wort Stop steht hier, weil die meisten solche Stops ausführen, indem sie eine Stop-Order in den Markt legen: die Order wird als Market-Order ausgeführt, sobald dieser Preis erreicht ist.
+- Der Disaster-Stop ist der Ausstieg, mit dem jedes System das Kapital erhält, und eines der wichtigsten Kriterien eines Systems. Behandelt werden sein Zweck sowie die Vor- und Nachteile weiter und enger Stops.
+- Das 1-R-Niveau ist der typische kleinste Verlust und hängt davon ab, wo die Disaster-Stops gewöhnlich liegen. Zieht man den Stop auf Breakeven und steigt dann aus, oder geht man aus einem anderen Grund schnell hinaus, ist das ein Scratch-Trade und zählt nicht zu diesem Mindestrisiko.
+- Die goldene Regel, Verluste kurz zu schneiden und Gewinne laufen zu lassen, kommentiert die Ausstiege. Aus einem Verlusttrade auszusteigen ist entscheidend. Sweeney beschreibt, wie schwer es ist, einen Verlust anzusehen, und wie leicht man der Einstiegsregel die Schuld gibt.
+- Der Schutzstop setzt den maximalen Verlust R und den Maßstab für spätere Gewinne. Er wird vor dem Einstieg festgelegt.
+- Zu den Stop-Arten gehören Dollarstops, prozentuale Retracement-Stops, Volatilitätsstops, Channel-Breakout-Stops, Stops gleitender Durchschnitte, Unterstützungs- und Widerstandsstops, Time Stops und diskretionäre Stops. Jede hat ihren eigenen Vorzug.
+- Kaufmans Beobachtung: Die Größe der erratischen Gegenbewegung mal ihrer Häufigkeit bleibt ungefähr gleich, im Beispiel 20 mal 5 Punkte, 10 mal 10 Punkte und 5 mal 20 Punkte, jeweils 100 Punkte plus Slippage und Kosten. Größere Stops minimieren deshalb die Transaktionskosten.
+- Ein vollständiges System trennt den Worst-Case-Disaster-Stop, der das Kapital erhalten soll, vom Gewinnausstieg.
+- Der Stop ist nur der Preis, zu dem der Broker verkaufen soll. Er garantiert diesen Preis nicht.
+- Ein Trailing Stop ist ein Stop-Loss, der sich mit dem vorherrschenden Markttrend mitbewegt und typischerweise Gewinntrades beendet.
 
 ## Funktionsweise
 
@@ -273,6 +301,13 @@ aktualisiert: 2026-12-15
 - Hoffnung als Feind bekämpft man durch den überlegten Gebrauch von Stop-Loss-Orders. In der lähmendsten Form lässt Hoffnung an einer kranken Position festhalten.
 - Don Guyon, One Way Pockets, zuerst 1917: Stop-Losses waren auf dem hohen Niveau im Allgemeinen nicht in Gebrauch, während sie bei tieferen Preisen frei gesetzt worden waren.
 - Dasselbe erworbene Vertrauen führte zu umfangreichen Käufen auf den ersten größeren Rücksetzer von den Extremhochs; diese Käufe wurden später zu deutlich tieferen Preisen liquidiert.
+- Langfristig schützen Stops oder Optionen, ohne dass der Markt den ganzen Tag beobachtet werden muss. Die Stop-Orders für den nächsten Tag gehen an den Broker.
+- Ist man long in Treasury Bonds und der Markt soll morgen weiter steigen, kann der Trailing Stop für morgen ein paar Ticks unter das vorhergesagte Tief gelegt werden, das als Unterstützung wirkt.
+- Das senkt die Chance, durch die Intraday-Volatilität vorzeitig ausgestoppt zu werden, und schützt Gewinne, wenn eine abrupte Abwärtswende das vorhergesagte Tief durchbricht.
+- Positionstrader nutzen die vorhergesagte Hoch-Tief-Spanne der Folgetage, um die Stops enger zu ziehen.
+- Nach dem Volatility-Breakout-Einstieg werden passende Stops, Ausstiege und die Positionsgröße benutzt, um den Trade zu steuern.
+- Gute Ausstiege bewahren das Kapital, wenn das Ordnungskonzept nicht arbeitet.
+- Das Dow-30-System beendet die Position mit einem Trailing Stop von dreifacher Volatilität, entweder als Stop oder als Gewinnmitnahme.
 
 ## Regeln und Kriterien
 
@@ -520,6 +555,16 @@ aktualisiert: 2026-12-15
 - Zur Umsetzung gehören das Setzen und das Verschieben der schützenden Stops.
 - Ein großer Drawdown, weil der Markt über den Schutzstop hinaus auf Lücke eröffnet, ist kein Umsetzungsfehler, wenn der Trailing Stop nach dem Standardverfahren knapp jenseits eines beobachtbaren technischen Gefahrpunkts nachgezogen wurde.
 - Liegen dagegen Fehler vor, folgt die Diagnose von Person und System, und die Standards für die Gewinnmitnahme werden so festgelegt, dass die passenden Verfahren automatisch ausgeführt werden können.
+- Ein willkürlicher Einstieg in einen erwarteten großen Trend bekommt einen sehr weiten Stop. Ein präzises Konzept, das oft falsch liegt, aber im richtigen Fall kein Geld verlieren soll, bekommt sehr enge Stops.
+- Langfristig ist der Stop recht weit, kurzfristig recht eng.
+- Für große R-Multiples begrenzen enge Anfangsstops den Verlust auf wenige Dollar oder wenige Ticks, und der Anfangsstop bleibt stehen.
+- Verstreicht das erwartete Zeitfenster ohne nennenswerten Gewinn, wird ausgestiegen. Ein Gegenlauf um die Average True Range der letzten 10 Tage oder um ein Vielfaches davon ist ebenfalls ein Ausstiegsanlass.
+- Kommt der Stop hinzu, sinkt die Systemzuverlässigkeit, weil ein Teil der profitablen Trades wahrscheinlich mit Verlust ausgestoppt wird. Eine Zuverlässigkeit von 60 Prozent fällt mit Stop und Transaktionskosten wahrscheinlich auf 50 bis 55 Prozent.
+- O’Neil: nie mehr als 7 bis 8 Prozent gegen den Kaufkurs, Durchschnitt aller Verluste eher 5 bis 6 Prozent. Das bezieht sich auf den Aktienkurs, nicht auf das Eigenkapital.
+- Gallachers Stop ist ein 10-Tage-Channel-Breakout in der Gegenrichtung. Sein Einstieg ist ein 10-Tage-Channel-Breakout, wenn die Fundamentaldaten das Setup für diese Richtung sind.
+- Ken Roberts setzt den Stop an einen logischen Punkt im Chart, knapp jenseits von Punkt 3 der 1-2-3-Formation. Der Text hält einen Stop an einem statistischen Extrem für besser, etwa das Dreifache der Average True Range, die Average True Range plus drei Standardabweichungen der Average True Range, einen Dev-Stop oder eine geschätzte Maximum Adverse Excursion mit dem Stop knapp dahinter.
+- Kaufman steigt im Test am Schluss aus, wenn der Verlust einen vorgegebenen Prozentsatz überschreitet, ähnlich O’Neil, und wenn ein Umkehrsignal kommt, auch wenn der Trade Geld verliert.
+- Diskretionäre Stops nutzen viele der besten professionellen Trader. Für Amateure und Anfänger werden sie nicht empfohlen. Der psychologische Stop dagegen ist für die meisten Marktteilnehmer gut, außer man ist auf unbestimmte Zeit investiert und plant nie zu verkaufen.
 
 ## Risiken und Grenzen
 
@@ -552,6 +597,10 @@ aktualisiert: 2026-12-15
 - Bei Erschöpfung wird nicht mehr kalibriert, wo Verluste zu begrenzen sind. Man fällt auf einfache Heuristiken zurück.
 - Dieselben Trader, die Kontakt aus Verlegenheit über Verluste meiden, vernachlässigen, Verluste zu begrenzen.
 - Im schlimmsten Fall des Einstiegs nach dem Austrocknen des Drucks rallyt die Aktie weit genug, um glatt auszusteigen, falls das Verhalten bei der Erholung missfällt.
+- Psychologische Stops schließen alle aktiven Positionen in Phasen, in denen man weit von 100 Prozent entfernt ist: Trennung, Tod oder Krankenhaus eines nahen Menschen, Geburt eines Kindes, Umzug, Burn-out, und die Illusion, die Position verdopple sich über Nacht, obwohl sie sich nicht bewegt hat. Dasselbe gilt für Urlaub und Geschäftsreisen ohne normale Marktbeobachtung.
+- Der Foolish Four hat keinen echten Schutzstop außer der Neubewertung am Jahrestag. Oft trägt ein oder zwei der vier Titel die Quartalsrendite, während einer deutlich gefallen ist. Ein Stop auf Basis der Maximum Adverse Excursion könnte das verbessern.
+- Enge Stops machen aus demselben Prozent-Risiko große Stückzahlen. Drei Prozent können eine oder 30 Einheiten sein.
+- Ein Kontrakt mit 500 Dollar Risiko ist weniger riskant als zwei Kontrakte mit je 250 Dollar. Für enge Stops empfiehlt Tharp deshalb das Prozent-Volatilitätsmodell.
 
 ## Beispiele
 
@@ -613,6 +662,8 @@ aktualisiert: 2026-12-15
 - Bei Nokia lag der Stop des möglichen Longs nach dem kleinen Jump unter der Unterstützung um 95, nach dem großen Creek knapp unter 100 bei einem Einstieg um 110 bis 115.
 - Bei der San Francisco Company riskierte der Long bei 25 Dollar an Punkt 18 mit Stop knapp unter 19 Dollar 6 Dollar.
 - An der nicht genommenen Stelle bei 31 Dollar hätte der Stop 3 Punkte entfernt bei 28 liegen müssen; an Punkt 28 oder 31 betrug das Risiko 3 bis 4 Punkte.
+- Im Beispiel vom 4.8.1997 liegt der Stop beim Dreifachen der Average True Range. Die Average True Range beträgt 104 Punkte, der Einstieg 2.511, der anfängliche Ausstieg 2.407.
+- Ein Stop, der einen Verlust bei 500 Dollar beendet, damit er nicht größer wird, legt das Basisrisiko dieses Trades auf 500 Dollar fest.
 
 ## Unterschiedliche Quellenpositionen
 

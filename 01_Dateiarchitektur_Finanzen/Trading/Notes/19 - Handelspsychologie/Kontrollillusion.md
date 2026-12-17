@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Kontrollillusion
@@ -19,6 +19,7 @@ aktualisiert: 2026-12-14
 ## Kurzdefinition
 
 - Die Kontrollillusion ist ein unberechtigter Glaube an die eigene Fähigkeit, Ergebnisse zu steuern.
+- Der Lotto-Bias ist das erhöhte Vertrauen, das entsteht, wenn man Daten selbst manipuliert, als sei die Manipulation bedeutsam und gebe Kontrolle über den Markt.
 
 ## Kernaussagen
 
@@ -87,6 +88,16 @@ aktualisiert: 2026-12-14
 - Wer auf den Preis starrt, merkt nicht, dass er sich den Führer selbst erschafft. Vom Preis gebannte Trader bauen sich ihre eigenen Idole.
 - Newsletter verkaufen den meisten Lesern die Illusion, Insider zu sein.
 - Bauchgefühl ist Glücksspiel auf Ahnungen. Die Alternativen sind Fundamentalanalyse und technische Analyse.
+- Die meisten Anleger wollen bei jedem Trade recht haben und suchen eine heiße Einstiegstechnik, die das Gefühl gibt, den Markt zu kontrollieren, etwa indem der Markt vor dem Einstieg vollständig nach ihrer Vorgabe laufen muss.
+- Wirkliches Geld entsteht durch intelligente Ausstiege. Die verlangen, im Einklang mit dem zu sein, was der Markt tut, nicht das Gefühl, ihn zu beherrschen.
+- Die meisten Anleger glauben, Märkte seien lebendige Wesen, die Opfer erzeugen. Wer das glaubt, für den gilt es. Märkte erzeugen keine Opfer. Anleger machen sich selbst dazu.
+- Beim Lotto glauben Menschen, ihre Chancen stiegen, weil sie die Zahlen selbst wählen. Die Chance auf eine Million in einer staatlichen Lotterie liegt bei etwa 1 zu 13 Millionen und ist noch kleiner, wenn mehr gewonnen werden soll. Selbst eine Million Lose mit verschiedenen Zahlen machen einen Gewinn unwahrscheinlich.
+- Etwa zehn Jahre vor dem Buch gewann ein Mann den Jackpot der spanischen Nationallotterie, weil er sieben Nächte von der 7 träumte, 7 mal 7 für 48 hielt und ein Los mit 4 und 8 wählte.
+- Im Markt entspricht das den Einstiegssignalen: Am gewählten Einstieg tut der Markt genau das, was man will, und das fühlt sich an wie Kontrolle über den Markt. Danach bleibt nur die Kontrolle über die Ausstiege.
+- Ein Klient: Der Lotto-Bias ist ein Umgang mit der Angst, keine Kontrolle zu spüren. Die meisten tun lieber so, als hätten sie Kontrolle, und liegen falsch, als diese Angst auszuhalten. Der große Schritt ist, Kontrolle über die eigenen Handlungen zu haben. Das genügt.
+- Menschen wollen den Markt kontrollieren und konzentrieren sich auf den Einstieg, wo sie den Markt zu vielem zwingen können, bevor sie eintreten.
+- Tops und Bottoms zu suchen kommt aus dem Wunsch, recht zu haben und den Markt zu kontrollieren, und aus der Projektion der eigenen Ideen auf den Markt. Das gelingt selten. Wer es versucht, erlebt viele Misserfolge.
+- Die Datenmanipulation selbst erzeugt oft das erhöhte Vertrauen, nicht ein besserer Inhalt der Daten.
 
 ## Funktionsweise
 

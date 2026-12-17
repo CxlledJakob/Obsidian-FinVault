@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-11-29
+aktualisiert: 2026-12-17
 ---
 
 # Momentum Ranking
@@ -56,12 +56,16 @@ aktualisiert: 2026-11-29
 
 - Chestnutt: auf Basis von Statistiken über Tausende Fälle ist es viel häufiger besser, die Führenden zu kaufen und die Nachzügler zu lassen; die Starken werden stärker, die Schwachen schwächer.
 - Driehaus kauft Aktien, die schon gut gelaufen sind, neue Hochs machen und positive Relative Strength haben, und wechselt, wenn eine andere Aktie zwischendurch deutlich besser abschneiden dürfte, selbst wenn die gehaltene weiter steigen könnte.
+- Ein Trendfolger sucht Aktien, die gute Relative Stärke zeigen, oder Futures-Märkte, die typischerweise mehrmals im Jahr gute Trends aufweisen. Hat ein Markt die Kriterien in der Vergangenheit erfüllt, wird er das wahrscheinlich wieder tun.
 
 ## Regeln und Kriterien
 
 - Regelbasiertes Momentum kauft die stärksten 10 bis 30 Prozent der Aktien über die letzten 6 bis 12 Monate, hält 1 bis 3 Monate und bewertet dann neu.
 - AQR wählt das obere Drittel mit einem Lookback von 12 Monaten ohne den letzten Monat; iShares hält 100 bis 150 Aktien aus einer Kombination von 6- und 12-Monats-Lookback und gewichtet nach Volatilität; DWA wählt 100 Aktien, bei Small Cap 200, nach Relative Strength.
 - Value Line bildet den Preis-Momentum-Faktor als letzte 10-Wochen-Durchschnitts-Relative-Performance geteilt durch die 52-Wochen-Durchschnitts-Relative-Performance; Group 1 sind die Titel mit der höchsten Performance des vergangenen Jahres und beschleunigendem Gewinnwachstum.
+- O’Neils Buchstabe L steht für Leader und ein Relative-Stärke-Modell. Wer Relative Stärke nutzt, rangiert typischerweise die Preisänderung aller Aktien über die letzten 12 Monate.
+- Eine Aktie in den oberen 75 bis 80 Prozent dieses Rangs käme wahrscheinlich in Betracht. Manche geben der Veränderung der letzten 30 Tage zusätzliches Gewicht; O’Neils Rang ist wahrscheinlich von dieser Art.
+- O’Neil sagt, man solle nur Aktien nehmen, die er über 80 Prozent einstuft. Das ist ein weiteres Setup des CANSLIM-Modells.
 
 ## Risiken und Grenzen
 

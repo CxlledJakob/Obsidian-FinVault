@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/18 - Positionsmanagement/18 - Positionsmanagement|18 - Positionsmanagement]]"
 weitere_hauptthemen: []
 unterthema: "Positionsgröße"
@@ -10,19 +10,21 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-17
 ---
 
 # Fixed Risk
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Tom Basso handelt ein Portfolio von Instrumenten zu festgesetzten Risikogrenzen als Prozentsatz des Eigenkapitals und hält das anfängliche Risiko auf diesen Grenzen.
+- Das laufende Risiko bleibt ein fester Prozentsatz des Eigenkapitals, zusammen mit der laufenden Volatilität.
+- Dadurch weiß er, wie stark das Portfolio über Nacht schwanken kann, und das liegt innerhalb der Grenzen, bei denen er schlafen kann.
+- Der Stop hängt nur indirekt am Risiko, außer das Risiko ist zu groß, um überhaupt eine Position einzugehen. Das Risiko steuert er im Money Management.
 
 ## Funktionsweise
 

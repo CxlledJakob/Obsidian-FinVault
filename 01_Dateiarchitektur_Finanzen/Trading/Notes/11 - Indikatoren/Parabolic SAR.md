@@ -1,6 +1,6 @@
 ---
 typ: wissen
-status: platzhalter
+status: entwurf
 hauptthema: "[[Trading/Notes/11 - Indikatoren/11 - Indikatoren|11 - Indikatoren]]"
 weitere_hauptthemen: []
 unterthema: "Trendindikatoren"
@@ -10,22 +10,24 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-10-26
+aktualisiert: 2026-12-17
 ---
 
 # Parabolic SAR
 
-> [!info] Platzhalter
-> Diese Notiz ist angelegt, aber noch nicht befüllt. Inhalte werden ausschließlich aus geprüften Quellen ergänzt (siehe `quellen`).
 
 ## Kurzdefinition
 
 
 ## Kernaussagen
 
+- Für die Risikokontrolle sind parabolische Stops nicht so außergewöhnlich wie andere Ausstiegstechniken. Zum Schutz von Gewinnen sind sie ausgezeichnet.
 
 ## Funktionsweise
 
+- Parabolische Ausstiege wurden zuerst von J. Wells Wilder beschrieben. Die Parabel startet an einem früheren Tief und hat in aufwärts laufenden Märkten einen Beschleunigungsfaktor. Mit dem Trend rückt sie immer näher an den Kurs und sichert Gewinne.
+- Am Anfang des Trades liegt der parabolische Stop ziemlich weit vom tatsächlichen Kurs. Manchmal kommt er dem Kurs auch etwas zu nahe, und man wird ausgestoppt, während der Markt weiter trendet.
+- Der Beschleunigungsfaktor lässt sich so einstellen, dass der Stop schneller oder langsamer steigt als die tatsächlichen Kurse. So kann er an das eigene System und an den gehandelten Markt angepasst werden.
 
 ## Voraussetzungen
 
@@ -35,6 +37,8 @@ aktualisiert: 2026-10-26
 
 ## Regeln und Kriterien
 
+- Um das Risiko am Start zu begrenzen, kann ein separater Dollarstop gesetzt werden. Bietet der parabolische Stop beim Kauf ein Risiko von 3.000 Dollar, kann ein einfacher Stop von 1.500 Dollar gelten, bis die Parabel innerhalb von 1.500 Dollar am Kontraktkurs liegt. 3.000 Dollar können für die eigenen Ziele zu viel sein.
+- Wer einen parabolischen Ausstieg nutzt, sollte eine Wiedereinstiegstechnik entwerfen, damit ein zu naher Stop nicht den Rest des verfolgten Trends verpasst.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Regelkonformität
@@ -122,6 +122,8 @@ aktualisiert: 2026-12-15
 - Wer die Regeln befolgt, erkennt das am Ende der Nachbesprechung an. Wer sie befolgt und dabei Geld verliert, erkennt es doppelt an, weil die Regelbefolgung langfristig Geld macht und Fehler keine langfristig konsistenten Gewinne erzeugen.
 - Ein solider Geschäftsplan wird nicht aus dem Moment und nicht ohne gründliche Prüfung geändert. Regeländerungen gehören auf den Tag der periodischen Überprüfung, und an diesem Tag ist man vom Markt weg.
 - Sind alle neun Wyckoff-Kauf-Tests bestanden, ist der Trader verpflichtet zu handeln und zu kaufen.
+- Nach 50 Interviews hatten 50 Trader 50 Methoden. Die Methode war nicht entscheidend. Low-Risk-Ideen als hohe positive Erwartung, viel Gelegenheit und Positionsgröße zu realisieren verlangt viel Disziplin.
+- Schwache Überzeugungen über die eigene Fähigkeit, die Wichtigkeit von Trading oder Erfolg und die eigene Würdigkeit können den Handel mit einem großen System untergraben.
 
 ## Funktionsweise
 
@@ -131,6 +133,10 @@ aktualisiert: 2026-12-15
 
 ## Anwendung im Trading
 
+- Ein Trendfolger, der Ausbrüche handelt, will echte Ausbrüche. Läuft der Markt wirklich, soll ausgeführt werden. Testen nur wenige Händler neue Hochs, soll nicht ausgeführt werden, weil keine Folge kommt.
+- Wer dieses Ausbruchskriterium dem Broker nicht mitteilt, bekommt die passende Ausführung nicht.
+- Der Broker muss wissen, was man für die Ausführung zu zahlen bereit ist. Was für den langfristigen Trendfolger passt, ist für den Daytrader schlecht.
+- Der Daytrader braucht gute Ausführung bei minimalen Kosten und minimalem Slippage und bekommt die minimalen Kosten nur, wenn er das dem Broker sagt.
 
 ## Regeln und Kriterien
 
@@ -169,6 +175,9 @@ aktualisiert: 2026-12-15
 - Ausführliche technische Fragen gehen, wann immer möglich, direkt an das New Yorker Büro, damit nicht andere unterrichten, die weder ermächtigt noch kompetent sind, unter störenden Bedingungen arbeiten oder Vorurteile und Irrtümer aus örtlichen oder vorübergehenden Einflüssen einbringen.
 - Linda Raschke testet eine Idee an vielen Märkten, weil sie wissen will, ob sie ein Prinzip des Preisverhaltens ist. Die Crowd-Dynamik von Kaufen und Verkaufen ist in allen Märkten dieselbe.
 - Manche Dinge im Markt ändern sich nie, manche ändern sich, und man muss wissen, welche, um den Vorteil zu behalten. Denselben Fehler etwa 100-mal zu machen war bei ihr nötig; zweimal reichte nicht.
+- Die tägliche Nachbesprechung fragt nur, ob man seine Regeln befolgt hat. Bei Ja gibt es Lob. Wer die Regeln befolgte und Geld verlor, lobt sich doppelt.
+- Bei Nein wird geklärt, warum, wie dieselbe Lage wieder entsteht, und die passende Reaktion mental so lange geprobt, bis sie sitzt.
+- Man muss das eigene System in- und auswendig kennen und das Konzept verstehen, bevor man dem Pit-Broker sagt, was man tut und was man von ihm erwartet.
 
 ## Risiken und Grenzen
 

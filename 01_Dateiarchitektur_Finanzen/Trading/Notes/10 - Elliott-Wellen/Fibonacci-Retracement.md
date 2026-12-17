@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Fibonacci-Retracement
@@ -103,6 +103,10 @@ aktualisiert: 2026-12-13
 - Wird eine Fibonacci-Fan-Linie durchstoßen, sind tiefere Preise zu erwarten, aber erst nach Prüfung der übrigen Indikatoren; der Preis kann dort zum Beispiel oversold sein.
 - 6 ist keine Fibonacci-Zahl; 1, 3 und 144 sind Fibonacci-Zahlen.
 - 50 ist keine Fibonacci-Zahl; 8, 23,6, 38,2 und 161,8 gelten nach diesem Lösungsschlüssel als Fibonacci-Zahlen.
+- Theorien mathematischer Ordnung nehmen an, dass bestimmte Zahlen für die Vorhersage von Marktwendepunkten wichtiger sind als andere, und dass diese Zahlen sowohl für Preisniveaus als auch für die Zeit gelten, also dafür, wann eine Änderung erwartet wird.
+- Zu den als magisch behandelten Zahlen gehören 45, 50, 60, 66, 90, 100, 120, 135, 144 und 618. Sie werden auf signifikante Hochs oder Tiefs angewendet, in Zeit und in Preis.
+- Erwartet werden kann eine Korrektur von 0,50, von 0,618 oder von 0,667. Das Kursziel kann in 45 Tagen, in 144 Tagen oder nach einer anderen magischen Zahl erreicht werden.
+- Die Zahlen werden als unvollkommen angenommen, sollen die Zuverlässigkeit der Prognosen aber über den Zufall heben. Eine große Dow-Wendung am 23. Juli mit geschätzten 55 Prozent Zuverlässigkeit wäre dann ein handelbares Ereignis.
 
 ## Funktionsweise
 
@@ -162,6 +166,7 @@ aktualisiert: 2026-12-13
 - Programme, die Unterstützung, Widerstand und Trendumkehrziele automatisch ausgeben, sind zu meiden; sie müssen Annahmen aus den Daten treffen, und nicht alle Variablen lassen sich programmieren.
 - Nicht jedes korrektive Tief liegt in der Zone von 38 bis 62 Prozent, aber die meisten einfachen Korrekturen tun es. Diese Zone ist zugleich das typische zeitliche Minimum: Ein neues Tief davor schließt eine Korrektur wahrscheinlich nicht ab.
 - Die Zone von 38 bis 62 Prozent kann zeitlich ziemlich breit sein. Ein neues Hoch jenseits des 100-Prozent-Zeitretracements macht die bis hier gelernte Dynamic Time Strategy für dieses Hoch wenig brauchbar.
+- Mit genug magischen Zahlen lassen sich viele Projektionen im Nachhinein belegen. Dass zwei von mindestens 33 Personen denselben Geburtstag haben, macht das Datum nicht magisch.
 
 ## Beispiele
 

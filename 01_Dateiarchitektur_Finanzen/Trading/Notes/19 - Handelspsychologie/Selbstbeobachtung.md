@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Selbstbeobachtung
@@ -190,6 +190,29 @@ aktualisiert: 2026-12-15
 - Negative Stimmen, Gefühle oder innerlich erzeugte Bilder sind wahrscheinlich Warnungen. Sie werden morgens, vor einem wichtigen Trade und in der abendlichen Nachbesprechung beachtet.
 - Im Logbuch werden bedeutsame Hinweise der Anteile notiert. Bei der periodischen Überprüfung werden Muster gesucht, die negativ oder positiv zur Leistung passen, und der Plan wird daran revidiert.
 - Die Ressourcen-Strategie lässt einen aus Angst, Ärger oder schlechtem Selbstgespräch heraustreten und die Lage von außen beobachten, bevor eine neue Antwort gewählt wird. Der Auslöser und ein konkretes Beispiel, etwa der letzte schlechte Trade, werden vorher benannt.
+- Die Person selbst ist der wichtigste Faktor der eigenen Performance. Ein passendes System lässt sich nicht entwerfen, ohne etwas über sich selbst zu wissen.
+- Der erste Teil des Buches ist Selbstentdeckung, damit Marktforschung möglich wird: das Wesen erfolgreichen Tradings, Urteilsheuristiken und persönliche Ziele. Er ist absichtlich kurz und für den Erfolg entscheidend.
+- Eine Hauptaufgabe am Anfang ist, genug über sich selbst herauszufinden, um ein System zu entwerfen, das für einen funktioniert.
+- Der Heilige Gral der Märkte ist, sich selbst zu finden. Geld entsteht, indem man sich findet, sein Potenzial erreicht und so in Einklang kommt, dass man dem Fluss des Marktes folgen kann.
+- Bewusstheit darüber, was einen zurückhält, ist der erste Schritt und gibt die Fähigkeit zur Änderung.
+- Experten lehren meist nur oberflächlich, was sie tun, weil sie die wesentlichen Elemente selbst nicht verstehen. Daraus entsteht der Glaube, man brauche eine Gabe. Talent lässt sich lehren, wenn mindestens zwei Menschen etwas gut können.
+- Modelliert werden die gemeinsamen Elemente mehrerer guter Trader und Investoren. Die Eigenheiten einer einzelnen Person lassen die Modellierung scheitern.
+- Das Modell gilt als bestätigt, wenn andere es lernen und dieselben Ergebnisse entstehen. Tharp berichtet, damit erstaunlich erfolgreiche Trader hervorgebracht zu haben.
+- Tharp schreibt aus 15 Jahren Nachdenken über Märkte, dem Studium Hunderter großer Trader und Investoren und Tausenden psychologischer Evaluationen.
+- Je mehr therapeutische Arbeit jemand geleistet hat, desto leichter fällt die Systementwicklung.
+- Der bewusste Verstand verarbeitet selbst unter idealen Bedingungen nur 5 bis 9 Chunks zugleich, also 7 plus oder minus 2. Vom visuellen Angebot nehmen Menschen mit dem genutzten Hirnpotenzial nur 1 bis 2 Prozent auf.
+- Die Zielfragen sagen psychologische Themen nicht direkt. Man erkennt sie an der emotionalen Reaktion. Die Gefühle beim Antworten sind ein großer Hinweis.
+- Wer die Fragen nicht beantworten will und es aufschiebt, hat psychologische Themen.
+- Wer bei manchen Fragen wütend oder verstört wird, hat wahrscheinlich psychologische Themen.
+- Trotzdem soll man durcharbeiten, bis Antworten da sind, mit denen man leben kann.
+- Ein Grund für die Fragen ist, den wichtigsten Teil des Tradings kennenzulernen: sich selbst.
+- Wer den Fragebogen nicht oder nicht zu seiner Zufriedenheit abgeschlossen hat, ist nicht bereit zu handeln. Tharp empfiehlt das nicht, bevor jede Frage und die eigene Antwort gründlich verstanden sind.
+- Die Fragen sollen beantwortet, das Buch gründlich gelesen und danach erneut beantwortet werden. Dann wird klar, was nötig ist, um ein System zu entwickeln, das zu einem passt.
+- Der erste Schritt ist eine Bestandsaufnahme der eigenen Stärken und Schwächen: Fertigkeiten, Temperament, Zeit, Mittel. Ohne sie lässt sich kein passendes System entwickeln.
+- Die bekannte Wirklichkeit besteht nur aus Überzeugungen. Ändern sich die Überzeugungen, ändert sich die Wirklichkeit. Jede neue Überzeugung wird nach ihrem Nutzen beurteilt.
+- Was wie eine Tatsache aussieht, ist immer noch relativ und hängt von der Semantik, von Annahmen und von der Perspektive ab. Tatsachen als nützliche, gemachte Überzeugungen zu behandeln, macht weniger starr.
+- Man handelt nicht die Märkte, sondern die eigenen Überzeugungen über die Märkte. Eine Illusion zu handeln ist besonders gefährlich, wenn man es nicht weiß.
+- Wer nicht offen ist, erlebt seine Überzeugungen nicht als Überzeugungen, sondern als das, was einfach ist.
 
 ## Funktionsweise
 
@@ -220,6 +243,9 @@ aktualisiert: 2026-12-15
 - Jeden Trade ein oder zwei Monate nach dem Ausstieg wieder anzusehen, gehört zu den besten Lernerfahrungen. Was an der rechten Kante vage war, wird in der Chartmitte glasklar; ein Nachtrags-Chart zwingt, die eigenen Entscheidungen neu zu bewerten.
 - Strategische Entscheidungen fallen auf den Wochencharts, taktische auf den Tagescharts. Die Tagescharts zeigen fünf bis sechs Monate. Einmal im Monat werden ein paar Stunden auf die Trades verwendet, die zwei Monate zuvor geschlossen wurden: Ende März oder Anfang April zum Beispiel alle Schließungen aus dem Januar, mit aktuellen Charts, Pfeilen an Einstieg und Ausstieg und einem Kommentar zu jedem Trade.
 - Zwei Monate nach dem Ausstieg wird ein Follow-up-Chart angelegt, Einstieg und Ausstieg werden mit Pfeilen markiert, und ein Kommentar hält fest, wie der Trade im Rückblick aussieht. Das ist der beste Weg zu lernen, was richtig oder falsch war.
+- Neurolinguistische Programmierung ist hier die Wissenschaft des Modellierens. Können mehrere Leute etwas gut, lässt sich die Fertigkeit kopieren und lehren. Gesucht wird, was sie gemeinsam tun. Sonst findet man nur Eigentümlichkeiten, die gewöhnlich unwichtig sind.
+- Tharp hat über 12 Jahre in einer Coaching-Rolle mit Hunderten hervorragender Händler und Investoren gearbeitet und daraus das Zwölf-Schritte-Modell der Handelsforschung gezogen.
+- Leute, die gegenüber den Ideen verschlossen sind, brauchen das Material gewöhnlich am meisten. Manche lernen erst genug, wenn sie vorher einige psychologische Themen bearbeitet haben.
 
 ## Voraussetzungen
 
@@ -298,9 +324,15 @@ aktualisiert: 2026-12-15
 - Wer das bemerkt, soll zur eigenen Fassung zurückkehren. Gelingt das nicht, werden die Trades geschlossen.
 - Wer Geld verdienen will, beobachtet, wie der eigene Kopf arbeitet, und vermeidet das Abgleiten in Gier oder Angst.
 - Der Bias-Test stellt den Chart auf den Kopf. Sieht die Kaufidee danach immer noch nach Kauf aus, ist der bullische Bias zu bearbeiten. Sehen beide Orientierungen nach Verkauf aus, ist der bärische Bias zu entfernen.
+- Gefragt wird nach Computerfertigkeit, Mitteln für Hilfe, Kapital und Risikokapital, Verlusttoleranz, Mathematik und Zeitgrenzen.
+- Die Fragen zur Selbstinventur in Kapitel 3 brauchen viel Zeit. Zu prüfen ist, ob die Antwort schnell oder eine genaue Einschätzung war und ob jede Antwort durchdacht wurde, bevor sie aufgeschrieben wurde. Der Vergleich geht mit den Antworten von Tom Basso, einem Spitzenverwalter.
+- Nach der Lektüre werden die eigenen Überzeugungen über den Markt aufgeschrieben. Jeder Satz des Buches ist eine oder mehrere Überzeugungen des Autors. Die Sätze, denen man zum Markt zustimmt, sind ein Startpunkt.
+- Tom Bassos Übung ist, sich vorzustellen, die andere Seite jedes Trades einzunehmen: gekauft statt verkauft oder verkauft statt gekauft, und dann Gefühl und Denken zu prüfen. Tharp hält das für eine der wichtigsten Übungen.
 
 ## Risiken und Grenzen
 
+- Roland Barachs Mindtraps beschreibt, wie wir kulturell und biologisch so verdrahtet sind, dass wir am Markt viel Geld verlieren. Diese Tendenzen lassen sich überwinden.
+- James Slomans Nothing handelt davon, mit dem Fluss zu gehen, When You’re Troubled davon, persönliche Themen loszuwerden, die ein optimales Arbeiten verhindern.
 
 ## Beispiele
 

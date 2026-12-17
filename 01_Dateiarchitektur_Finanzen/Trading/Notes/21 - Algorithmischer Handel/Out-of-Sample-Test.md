@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Out-of-Sample-Test
@@ -221,6 +221,11 @@ aktualisiert: 2026-12-14
 - Die beiden Teile sollen ungefähr gleich groß sein. Reichen die Trainingsdaten nicht, soll das Testset mindestens ein Drittel so groß sein wie das Trainingsset. Die Mindestgröße des Trainingssets folgt aus der Faustregel, 252 Datenpunkte je freiem Parameter.
 - Eine strengere und rechenintensivere Form optimiert die Parameter gleitend. Sie passen sich fortlaufend an, und der Data-Snooping-Bias bezüglich der Parameter entfällt.
 - Paper Trading, das Modell auf tatsächlich ungesehenen Daten, ist der ultimative Out-of-Sample-Test und der verlässlichste Weg außer dem echten Handel. Es deckt oft Look-ahead-Fehler und operative Fragen auf. Die Ausführung steht in Kapitel 5.
+- In den meisten Finanzanwendungen wird die Faktenmenge in einander ausschließende Trainings- und Testteilmengen getrennt.
+- Haben zwei Fakten exakt dieselben Ein- und Ausgabewerte, wird nur eines in die Faktenmenge aufgenommen.
+- Im Lernmodus ändert das Netz seine innere Darstellung anhand der Trainingsmenge über Gewichtsänderungen. Im Recall-Modus verarbeitet es Eingaben der Testmenge und erzeugt mit der zuvor gelernten Darstellung die zugehörigen Ausgaben.
+- Die relative Leistung verschiedener trainierter Netze auf der Testmenge entscheidet, welches Netz in die endgültige Anwendung kommt.
+- Um Übertraining zu vermeiden, wird das Training in festgelegten Abständen angehalten und das Netz im Recall-Modus auf der Testmenge an vorher bestimmten Fehlerkriterien bewertet. Danach läuft das Training von der Haltestelle weiter, bis die Testleistung sich zu verschlechtern beginnt. Alle Zwischenergebnisse, die die Fehlerkriterien erfüllt haben, werden weiter bewertet.
 
 ## Voraussetzungen
 
@@ -253,6 +258,10 @@ aktualisiert: 2026-12-14
 - Kleine Variationen der verbliebenen Parameter und Bedingungen dürfen die Out-of-Sample-Performance nicht drastisch ändern. Danach kann das Kapital über verschiedene Parameterwerte verteilt werden.
 - Jede Änderung, die das Training verbessert, muss auch das Testset verbessern.
 - Wird eine veröffentlichte Strategie nur nachgerechnet und werden ihre Parameter auf der Spanne zwischen Veröffentlichung und eigenem Test nicht optimiert, ist diese Spanne ein echtes Out-of-Sample und so gut wie Paper Trading.
+- Der durchschnittliche Fehler ist die Differenz zwischen der tatsächlichen Statistik, etwa einem Wert des gleitenden Durchschnitts, und der Netzausgabe, über alle Fakten der Testmenge summiert und durch die Zahl der Fakten geteilt.
+- Weitere Fehlermaße sind der durchschnittliche absolute Fehler, die Summe der Fehlerquadrate und der Root-Mean-Squared-Fehler.
+- Die Gewichte werden typischerweise mit kleinen Zufallswerten initialisiert. Stehen am Anfang alle Gewichte auf demselben Wert, lernt das Netz möglicherweise nie, weil die Fehleränderungen proportional zu den Gewichtswerten sind.
+- Nach der Modellwahl wird regelmäßig neu trainiert. Laufende Forschung ändert Eingaben, Ausgaben, Architektur und den Test- und Trainingsprozess, um Leistung und Vorhersagegenauigkeit zu verbessern.
 
 ## Risiken und Grenzen
 
@@ -271,6 +280,7 @@ aktualisiert: 2026-12-14
 - Die Aufteilung zwischen In-Sample und Out-of-Sample ist willkürlich, keine Theorie nennt den Anteil für Training und Test, die Ergebnisse können auf diese Wahl sehr empfindlich reagieren, und oft ist es ein Bauchentscheid.
 - Die Verschlechterung der künftigen Performance gegenüber dem Backtest ist im Data Mining eine Tatsache: sie liegt aller Wahrscheinlichkeit nach unter der gebacktesteten Performance.
 - Das Absinken der Leistung im Testset ist das Signal, dass die Grenze zwischen Underfitting und Overfitting überschritten wurde und zusätzliche Komplexität begonnen hat, das Rauschen der Trainingsdaten anzupassen.
+- Übertraining zeigt sich als gute Leistung auf der Trainingsmenge und schlechte Leistung auf einer Out-of-Sample-Testmenge und später im echten Handel.
 
 ## Beispiele
 

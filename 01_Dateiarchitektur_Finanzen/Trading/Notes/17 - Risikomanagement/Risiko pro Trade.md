@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Risiko pro Trade
@@ -23,6 +23,10 @@ aktualisiert: 2026-12-15
 - Die anfängliche Kapitalbindung je Einheit ist der Abstand zwischen Einstiegspreis und erstem Schutzstop.
 - Im engeren Sinn ist Risiko die Wahrscheinlichkeit, dass ein Ereignis eintritt.
 - Das Risiko je Einheit lässt sich als Differenz zwischen Einstiegspreis und initialem Schutzstoppreis definieren.
+- Beim Einstieg muss der Punkt feststehen, an dem zum Kapitalerhalt ausgestiegen wird. Das ist das Risiko, der Worst-Case-Verlust, außer Slippage und einem davonlaufenden Markt.
+- R, das Risiko je Position, ist das Anfangsrisiko, definiert durch den anfänglichen Stop-Loss.
+- Ein Disaster-Stop ist der Stop-Loss, der den Worst-Case-Verlust einer Position bestimmt.
+- Die Maximum Adverse Excursion ist der maximale Verlust aus der Preisbewegung gegen die Position während der Lebensdauer eines einzelnen Trades.
 
 ## Kernaussagen
 
@@ -80,6 +84,30 @@ aktualisiert: 2026-12-15
 - Innerhalb dieses Betrags auszusteigen ist normales Geschäft, ohne zu feilschen, ohne auf den nächsten Tick zu warten und ohne zu hoffen.
 - Viele Verlierer kennen die Linie zwischen Geschäftsrisiko und Glücksspiel nicht und steigern das Risiko je Trade immer weiter.
 - Risikomanagement ist der wesentliche Teil ernsthaften Tradings. Das Iron Triangle der Risikokontrolle wird in einem späteren Kapitel behandelt.
+- Die meisten erfolgreichen Marktprofis erreichen Erfolg durch Risikokontrolle. Diese Kontrolle läuft gegen die natürlichen Neigungen und verlangt enorme innere Kontrolle.
+- Nach etwa 50 Interviews hatte keiner der Modell-Trader dieselbe Methode. Gemeinsam war, dass die Methoden Ideen mit geringem Risiko enthielten. Die Fähigkeit, solche Ideen zu finden, ist eine gemeinsame Zutat. Die Definition folgt im nächsten Kapitel.
+- Viele haben nicht genug Geld, um auch nur eine einzelne Position als Idee mit geringem Risiko zu halten.
+- Der Pitch zu Volatility Breakouts sagt nicht, wie das Kapital geschützt wird, wenn der Markt gegen die Position läuft.
+- Viele institutionelle Hörer wussten nicht, wie viel sie verlieren können, ohne den Job zu verlieren, und konnten die Positionsgröße deshalb nicht bestimmen.
+- Eine Low-Risk-Idee wird auf einem Risikoniveau gehandelt, gewöhnlich ein Prozentsatz des Eigenkapitals, das vor den schlimmsten kurzfristigen Bedingungen schützt und den langfristigen Erwartungswert trotzdem erlaubt.
+- Ed Seykota und Tom Basso nennen ein Risiko von 3 Prozent des Eigenkapitals auf eine einzelne Position einen Gunslinger. Die meisten nehmen deutlich mehr. Jede abgeleitete Risikoschätzung wird deutlich unterschätzt, weil die Preisverteilungen nahezu unendliche Varianz haben.
+- Bei 50.000 Dollar und gleichzeitig fünf oder mehr verschiedenen Rohstoffen ist das Risiko wahrscheinlich zu hoch. Es kann hohe Renditen bringen und das Konto schließlich ruinieren.
+- Tom Basso riskiert im verwalteten Programm 0,8 bis 1,0 Prozent je Trade. Auf eigene Rechnung ginge er auf 1 bis 1,5 Prozent. 2 bis 3 Prozent würden die Grenze überschreiten, teilweise weil er in bis zu 20 Märkten zugleich sein kann.
+- Von mehreren Millionen könnte er 25 Prozent komfortabel verlieren. Sein gesamtes Geld liegt im Handelsprogramm.
+- Sein Stop hängt nur indirekt am Risiko, außer das Risiko ist zu groß, um überhaupt eine Position zu nehmen. Das Risiko steuert er im Money Management.
+- Sam mit etwa 10.000 Dollar wollte keinen Verlust von 5.000 Dollar und keinen von 2.500 Dollar, also 25 Prozent, höchstens etwa 10 Prozent, und dabei 150 Prozent in drei Monaten.
+- Mit kleinen Beträgen lässt sich handeln, ohne den wahrscheinlichen Ruin zu garantieren. Die meisten kleinen Trader können das nicht.
+- Die meisten haben keine Antwort darauf, wie sie aus einem Trade herauskommen, der wirklich gegen sie läuft, und handeln auf einem viel zu hohen Niveau.
+- Ein Muster, das nur in 20 Prozent der Fälle eine große Bewegung bringt, bleibt handelbar, wenn die Verluste in den übrigen 80 Prozent kurz gehalten werden.
+- Das Basisrisiko eines Trades ist der Betrag, bei dem man sofort aussteigt, damit der Verlust nicht größer wird. Im Beispiel sind das 500 Dollar.
+- Trades haben unterschiedliche Risikoniveaus, also unterschiedliche R. Ein 1-R-Verlust von Trade X ist nicht derselbe Betrag wie ein 1-R-Verlust von Trade Y.
+- Bei konstant 1 Prozent von 100.000 Dollar nimmt man je Position ein Risiko von 1.000 Dollar. Die Stückzahl wird so gewählt, dass dieses Dollar-Risiko gleich bleibt.
+- Die Positionsgröße eines einzelnen Trades muss niedrig genug sein, um den langfristigen Erwartungswert über viele Trades zu realisieren. Das Risiko wird in Richtung des Erwartungswerts des Systems genommen.
+- Der Stop setzt den maximalen Verlust, das Anfangsrisiko R, den man zu nehmen bereit ist.
+- Über viele Trades liegt der durchschnittliche Verlust bei etwa 0,5 R. Manchmal läuft der Markt davon, und der Verlust wird 2 R oder 3 R.
+- Der anfängliche Stop ist das Worst-Case-Risiko. Die meisten Verluste liegen wahrscheinlich bei etwa 0,5 R, weil der Ausstieg mit Markt und Zeit nachgezogen wird.
+- Kaufman beobachtet, dass die Größe der erratischen Gegenbewegung mal der Häufigkeit dieser Bewegung ungefähr konstant bleibt. Zwanzig Bewegungen von 5 Punkten, zehn von 10 Punkten und fünf von 20 Punkten summieren sich jeweils auf 100 Punkte Verlust plus Slippage und Transaktionskosten. Größere Stops sind deshalb allgemein besser, weil sie die Transaktionskosten minimieren.
+- Der Verlust wird nie größer als 1 R, außer der Markt läuft davon, was von Zeit zu Zeit ziemlich wahrscheinlich ist.
 
 ## Funktionsweise
 
@@ -88,6 +116,8 @@ aktualisiert: 2026-12-15
 - Ein realisierter Verlust bleibt im Monatsrisiko. Nach einem Stop von 2 Prozent und noch 4 Prozent in offenen Trades würde ein neuer Trade das Monatsrisiko über 6 Prozent heben und ist verboten.
 - Bei IGOI knapp über 3 Dollar liegt der letzte Boden nahe 2 Dollar. Ein Stop dort macht das Risiko je Aktie hoch und zwingt zu kleinerer Stückzahl.
 - EGO riskierte vom Einstieg 9,51 Dollar bis zum Stop 9,37 Dollar 14 Cent je Aktie, bei einem Ziel von 9,75 Dollar.
+- Eines der häufigsten Positionsmodelle steuert die Größe als Funktion dieses Risikos. Zulässiges Dollar-Risiko geteilt durch das Risiko je Kontrakt ergibt die Kontraktzahl.
+- Die Rechnung beruht auf dem Startrisiko, der Differenz aus Kaufkurs und anfänglichem Stop-Loss.
 
 ## Voraussetzungen
 
@@ -171,6 +201,16 @@ aktualisiert: 2026-12-15
 - Von 1929 bis 1931 hätte das Publikum viel Geld behalten, wenn das Risiko auf jedem Trade und jeder Anlage begrenzt gewesen wäre. Einen Verlust in große Zahlen laufen zu lassen führt oft zu Misserfolg und Unglück.
 - Mit 50.000 oder 60.000 Dollar Kapital lässt sich in jedem von vier Währungspaaren eine Drei-Lot-Position aufbauen, mit einem Schutzstop von 100 bis 200 Pips, und mit dem Trend sitzen, ohne mehr als 5 Prozent des Kapitals zu riskieren.
 - Wer eine solche Position vier Jahre hätte halten können, hätte ungefähr 500.000 Dollar gemacht, etwa 100.000 Dollar im Jahr; Canada selbst kann eine Position nicht vier Jahre halten.
+- Für das Daytrading und für den Handel von Wendepunkten in einer Konsolidierung muss genug Volatilität da sein, um einen Gewinn vom Zwei- bis Dreifachen des anfänglichen Risikos zu machen. Das ist das wichtigste Kriterium bei der Auswahl der Märkte.
+- Stalking verkürzt den Zeitrahmen, damit das Risiko des Einstiegs noch niedriger wird. Rücksetzer erlauben dafür enge Stops.
+- Ist der einzige Ausstieg der Schluss nach 5, 10, 15 oder 20 Tagen, ist man für katastrophale Verluste offen. Dagegen braucht es einen Schutzstop.
+- Fremdes Geld: weniger als 1 Prozent je Position. Eigenes Geld: unter 3 Prozent ist wahrscheinlich in Ordnung, über 3 Prozent ist Gunslinger-Risiko.
+- Sind die Stops kleiner als die Tagesspanne, liegen die Richtwerte bei etwa der Hälfte oder darunter. Bei Zuverlässigkeit über 50 Prozent und einem Verhältnis von Gewinn zu Risiko von 3 oder besser kann ein höherer Prozentsatz ziemlich sicher riskiert werden.
+- Ein Trader, der 3 Prozent des Eigenkapitals nicht überschreiten will, lässt einen Trade aus, dessen Exposure darüber liegt. Auf 100.000 Dollar war das beim Yen der Fall.
+- Das Prozent-Risiko-Modell gibt ein Mindestmaß an Risiko je Trade und allen Trades dasselbe Risiko. Auf einer Million Dollar begrenzt 1 Prozent die anfängliche Risikoexposure je Aktie auf 10.000 Dollar und sagt nichts über den Aktienwert.
+- Roberts nimmt kein Risiko über 1.000 Dollar und meidet deshalb S&P, D-Mark, Yen und vielleicht Kaffee, wo das Risiko typischerweise darüber liegt.
+- Die Regel, nur einen Kontrakt zu handeln, gilt bei Roberts für Konten von 1.000 bis 10.000 Dollar.
+- Trades, die für das Prozent-Risiko-Modell zu riskant sind, werden abgelehnt.
 
 ## Risiken und Grenzen
 
@@ -188,6 +228,13 @@ aktualisiert: 2026-12-15
 - Carter legte das gesamte Konto von etwas über 150.000 Dollar in einen einzigen Optionstrade. Nach vier Tagen blieben 15.000 Dollar, 135.000 Dollar waren weg.
 - Raschke nennt als wiederkehrenden Fehler, aus Überkonfidenz zu groß zu handeln.
 - Hoffnung in ihrer lähmendsten Form lässt an einer kranken Position festhalten; der überlegte Stop-Loss ist das Mittel dagegen.
+- Ein illiquider Markt kann eine sehr weite Spanne zwischen Bid und Ask haben. Der Preis für den Ein- und Ausstieg liegt dann deutlich über den Kommissionen. Bei großer Größe verschiebt schon die eigene Order den Preis.
+- Climax-Setups sind gefährlich, weil der schnelle Trend nach einem kurzen Gegenlauf wieder mit derselben Geschwindigkeit weiterlaufen kann.
+- Ein weiter Stop ist kein großes Risiko, wenn die Positionsgröße klein ist. Wirkt schon die kleinste Einheit teuer, ist das Instrument keine gute Gelegenheit oder das Konto ist unterkapitalisiert.
+- Das am Stop riskierte Geld ist nicht das tatsächliche Risiko. Drei Prozent können je nach Stop eine oder 30 Einheiten sein.
+- Ein Kontrakt mit 500 Dollar Risiko ist weniger riskant als zwei Kontrakte mit je 250 Dollar, weil der Stop den Preis nicht garantiert.
+- Die Tagesvolatilität ist nicht das tatsächliche Risiko.
+- Fünf Prozent Risiko auf den Stop am 21-Tage-Extrem entsprechen etwa 1 Prozent Eigenkapital auf der 20-Tage-Average-True-Range. Diese Basiszahlen müssen festliegen, bevor die Prozentsätze gewählt werden.
 
 ## Beispiele
 
@@ -209,6 +256,22 @@ aktualisiert: 2026-12-15
 - 5.000 Dollar Ausgaben sind bei einem Konto von 20.000 Dollar 25 Prozent des Eigenkapitals und bei einer Million Dollar nur ein halbes Prozent.
 - Zwei Kisten Ware können für einen Kaufmann ein vernünftiges Risiko sein, das mehrere Fehler nacheinander übersteht; ein ganzer Anhänger ist wahrscheinlich ein Glücksspiel und kann ihn aus dem Geschäft werfen.
 - Ein Klient wollte einen Verlust von 200 Dollar nicht nehmen, bis daraus ein Totalverlust von 98.000 Dollar geworden war. So werden aus kleinen Drawdowns Katastrophen.
+- 100 Dollar Handelskosten auf einem Konto von 1.000 Dollar sind 10 Prozent des Kapitals je Trade, bevor ein Gewinn entsteht. Im Schnitt sind mehr als 10 Prozent Gewinn je Trade nötig, nur um die Kosten zu decken. Dieselben 100 Dollar auf einem Konto von einer Million sind unbedeutend.
+- Im 60-Prozent-Spiel ist der Einsatz der gesamten 100 Dollar im ersten Zug ein Verlustrisiko des ganzen Stake mit 40 Prozent Wahrscheinlichkeit. Ein Einsatz von 50 Prozent des jeweils übrigen Stake lässt nach drei Verlusten 12,50 Dollar übrig.
+- Das Zufallseinstiegssystem rechnete mit 100 Dollar je Kontrakt für Slippage und Kommissionen und bemisst die Position mit einem 1-Prozent-Risikomodell. Der anfängliche Stop lag beim Dreifachen der Volatilität, gemessen als exponentieller 10-Tage-Durchschnitt der Average True Range.
+- Ein Elliott-Wave-Händler legte einen sehr engen Stop unter seinen Ausstieg, um das Kapital zu erhalten, und wurde häufig ausgestoppt. Manchmal war die Bewegung so heftig, dass ihm das Risiko zu groß erschien, obwohl die Idee stimmte.
+- Mais: Stop beim Dreifachen der Tagesvolatilität, etwa 3 Cent mal 5.000 Bushel gleich 150 Dollar, also 450 Dollar Risiko. Der wahrscheinliche durchschnittliche Verlust ist etwa 225 Dollar.
+- ABCD: 100 Aktien zu 48 Dollar, Stop 1,50 Dollar bei 46,50 Dollar, Verlust 150 Dollar. Ohne diesen Stop würden die gesamten 4.800 Dollar als eingesetzt gelten.
+- O’Neil: maximal 7 bis 8 Prozent gegen den Kaufkurs, im Durchschnitt aller Verluste eher 5 bis 6 Prozent. Bei 20 Dollar sind 7 bis 8 Prozent 1,40 bis 1,60 Dollar, bei 100 Dollar 7 bis 8 Dollar.
+- Gold bei 380 Dollar, Stop bei 370: 10 Punkte mal 100 Dollar sind 1.000 Dollar je Kontrakt. 2,5 Prozent von 50.000 Dollar sind 1.250 Dollar, also ein Kontrakt.
+- Mais bei 4,03 Dollar, zulässige Gegenbewegung 5 Cent auf 4,08: 250 Dollar je Kontrakt, 1.250 geteilt durch 250 sind 5 Short-Kontrakte. Das zulässige Risiko bleibt 1.250 Dollar, weil das Konto mit der offenen Goldposition noch 50.000 Dollar wert ist.
+- IBM bei 141 Dollar, Stop bei 137, Konto 50.000 Dollar, 2,5 Prozent gleich 1.250 Dollar: 312 Aktien, Kosten 43.992 Dollar. Ein Stop von nur 1 Dollar ergäbe 1.250 Aktien für 176.250 Dollar, was selbst voll beleihbar nicht geht, bei weiter 2,5 Prozent Risiko.
+- Eine Million Dollar, 1 Prozent, volle Margin: 10.000 Dollar Risiko je Position. Fünf Positionen, Gesamtrisiko 50.000 Dollar plus Slippage und Kosten, wenn die Stops strikt gelten.
+- Ein S&P-Kontrakt auf 15.000 Dollar mit Stop beim Dreifachen der Tagesvolatilität von 10 Punkten riskiert 7.500 Dollar, die Hälfte des Eigenkapitals.
+- Tabelle 12-5 bei 10.000 Dollar Risiko: ATT mit Stop von 2 Punkten und 5.000 Aktien, Lucent mit Stop von 3 Punkten und 3.300 Aktien.
+- In derselben Tabelle hat K-Mart einen Stop von 0,5 Punkten und 20.000 Aktien, Merck einen Stop von 2,5 Punkten und 4.000 Aktien, Dell einen Stop von 3 Punkten und 3.300 Aktien.
+- Im Goldbeispiel mit 50.000 Dollar ist die erlaubte Volatilität höchstens 2 Prozent, also 1.000 Dollar.
+- Beim Dow-Portfolio mit 0,5 Prozent Volatilität ist die Exposure auf die laufende Marktvolatilität je Position 5.000 Dollar.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Backtesting
@@ -562,6 +562,11 @@ aktualisiert: 2026-12-15
 - Behavioral-Finance-Modelle sollen Systeme vermeiden helfen, die im Backtest gut aussehen und mit echtem Geld in Echtzeit explodieren, indem die Systeme auf belegten Mustern menschlichen Verhaltens aufbauen.
 - Ein Backtest eines Handelssystems ist dann eine gute Idee, wenn die Übung den Trader in die Entscheidung einbindet; zugleich baut er Urteil und Analysefertigkeit auf und lernt die Gewohnheiten einer Aktie oder eines Rohstoffs.
 - Systeme, die im Backtest gut aussehen, können in Echtzeit mit echtem Geld explodieren; Behavioral Finance hilft, verlässlichere und dauerhaftere Systeme auf bewährten Mustern menschlichen Verhaltens aufzubauen.
+- Charles LeBeau hatte beim Entwurf von Computersystemen Hunderte von Überzeugungen über den Markt, und die meisten hielten der computergestützten Prüfung nicht stand.
+- Optimierung läuft darauf hinaus, das Konzept an die Vergangenheit anzupassen. Je mehr man das tut, desto unwahrscheinlicher arbeitet das System in der Zukunft.
+- Je besser man die wirkliche Natur des Konzepts versteht, desto weniger historische Tests sind nötig.
+- Daten bilden den Markt nur ab, sie sind nicht der Markt. Bis sie den durchschnittlichen Nutzer erreichen, gibt es gewöhnlich mehrere Fehlerquellen.
+- Dieselbe Strategie, dieselben Märkte und dieselben Jahre können bei zwei Datenanbietern verschiedene Ergebnisse liefern. Das trifft historische Tests und den laufenden Handel.
 
 ## Funktionsweise
 
@@ -624,6 +629,16 @@ aktualisiert: 2026-12-15
 - Die Daten zeigen, ob man im Einklang mit der Aktie ist und ob das System richtig arbeitet; läuft es schlecht, wird die Sequenz wiederholt.
 - Über viele Trades und verschiedene Aktien werden die Prinzipien sichtbar, die für den eigenen Handel am besten arbeiten, samt inneren Stärken, Schwächen und den Abhilfeschritten.
 - Die Action-Sequence-Blätter in Kapitel 9, Anhang A, legen einen Abschnitt Aktiendaten vor, stellen die analytischen Fragen und folgen mit einem Feedback-Kommentar.
+- LeBeau und Lucas prüfen die Zuverlässigkeit eines Einstiegssignals, also den Prozentsatz der Fälle, in denen es profitabel ist, nach mehreren Zeitabständen: nach einer Stunde, zum Tagesende und nach 1, 2, 5, 10 und 20 Tagen.
+- Ein Zufallseinstieg soll eine Zuverlässigkeit von etwa 50 Prozent liefern, im Allgemeinen zwischen 45 und 55 Prozent.
+- Ist das Konzept besser als der Zufall, soll die Zuverlässigkeit 55 Prozent oder mehr betragen, besonders in den Zeiträumen von 1 bis 5 Tagen. Darunter ist es nicht besser als der Zufall, so stimmig das Konzept auch wirkt.
+- Geht es nur um die Einstiegszuverlässigkeit, zählt allein, wie oft der Handel nach den gewählten Zeitabständen profitabel ist. Stops bleiben außen vor, ebenso Slippage und Kommissionen.
+- Die Einstiegszuverlässigkeit soll deutlich besser als der Zufall sein, bevor Stops und Transaktionskosten hinzukommen.
+- Die Falsch-positiv-Rate fragt, wie oft das Konzept vorliegt, ohne dass ein guter Move folgt. Ist sie sehr hoch, ist das Konzept kaum besser als der Zufall.
+- Nach der Wahl des Stops werden Stop und Transaktionskosten, also Slippage und Kommissionen, in die vorherige Rechnung eingesetzt und die Rechnung wiederholt.
+- Getestet wird, um zu verstehen, was funktioniert und was nicht. Die Aussagen sind selbst zu beweisen. Wirkt etwas hinreichend wahr, entsteht das Vertrauen, ohne das man im Markt verloren ist.
+- Robustheit, das Wissen was man will, und Statistik liegen außerhalb dieses Buches und werden im Newsletter behandelt.
+- Athena wurde angestoßen, weil keine andere Software die Positionsgröße setzen und die Ergebnisse verschiedener Positionsalgorithmen ausreichend testen konnte. Sie arbeitet mit den Signalen von TradeStation und enthält einige eingebaute Systeme.
 
 ## Voraussetzungen
 
@@ -782,6 +797,8 @@ aktualisiert: 2026-12-15
 - Beim Vorwärtsklicken ist zu klären, wie man mit Gap-Eröffnungen umgeht, wenn der Markt über das Kaufniveau springt oder beim Opening unter den Stop fällt, und was mit Limit Moves in Futures geschieht.
 - Zeigt das Ein-Balken-Testen positive Ergebnisse, beginnt man mit kleinen echten Positionen. Kommissionen von nur 1 Dollar für Kauf oder Verkauf von 100 Aktien erlauben, Indikatoren und Systeme mit winzigen Beträgen zu testen.
 - Gute Aufzeichnungen führen. Bleiben die Ergebnisse mit echtem Geld positiv, die Größe in Schritten bis zur normalen Trade-Größe erhöhen.
+- Ausstiege werden einzeln getestet, und zwar mit allem, was bis zu diesem Schritt schon steht, um zu sehen, was sie mit dem Erwartungswert machen.
+- Verschiedene Positionsgrößen-Modelle werden angewendet und getestet, bis eines genau zu dem passt, was man erreichen will.
 
 ## Risiken und Grenzen
 
@@ -939,6 +956,12 @@ aktualisiert: 2026-12-15
 - Ein hübsches Testergebnis bereitet nicht darauf vor, dass das System mit echtem Geld fünf Verluste in Folge liefern kann. Das passiert ständig. Danach sieht ein eindrucksvoller Ausdruck wie ein sehr dünnes Rohr aus, an das man die Zukunft des Kontos hängt.
 - Es gibt eine Heimindustrie von Programmierern, die Systeme gegen Gebühr backtesten. Manche Trader verbringen Monate damit, Testsoftware zu lernen, weil sie ihre vermeintlich sicheren Methoden nicht offenlegen wollen.
 - Ein sauberer Ausdruck eines Systemtests hält einen nie an der rohen rechten Kante des Marktes. Das manuelle Tag-für-Tag-Testen tut das.
+- In diesem Geschäft ist nichts so exakt. Man braucht verlässliche Datenanbieter und muss sicher sein, dass sie verlässlich bleiben.
+- Ein Test ist nicht exakt. Ein einfaches Programm, Einstieg beim Zwei-Tage-Ausbruch und Ausstieg nach einem Tag, lieferte in Echtzeit ein Ergebnis und im historischen Lauf auf denselben selbst gesammelten Daten ein anderes.
+- Wer Trading als Perfektionist angeht, wird immer wieder frustriert. Man kann nie wissen, wie es wirklich ausgeht.
+- Exakt ist auch die Physik nicht, weil schon das Messen die Beobachtung verändert.
+- Die meiste Software optimiert Ergebnisse so, dass ein großartiges System erscheint, obwohl vielleicht nicht einmal ein profitables vorliegt. Sie testet typischerweise einen Markt über viele Jahre, und so handeln Profis nicht.
+- Diese Ein-Markt-Tests erzeugen sehr optimistische Ergebnisse, weil die Ergebnisse an den Markt kurvenangepasst sind.
 
 ## Beispiele
 
@@ -1021,6 +1044,7 @@ aktualisiert: 2026-12-15
 - Santa Anita 1973/74: 75 Tage, 627 Rennen, Take 15 Prozent, Schwelle 1,14, 192 Wetten, 114 gewonnen, 59 Prozent und größengewichtet 69 Prozent, Einsatz 51.631 Dollar, Gewinn 2.837 Dollar, 3,16 Dollar je 2 Dollar, Rendite 5,5 Prozent.
 - Exhibition Park 1978: 110 Tage, 1.065 Rennen, Take 18,1 Prozent, Schwelle 1,20, 174 Wetten, 97 gewonnen, 56 Prozent und größengewichtet 72 Prozent, Einsatz 49.991 Dollar, Gewinn 5.198 Dollar, 3,08 Dollar je 2 Dollar, Rendite 10,4 Prozent.
 - In Prudens Umfrage der frühen 1980er an 82 Wendepunkten des Wyckoff Wave mit anschließender Bewegung von mindestens 5 Prozent, Datensatz über 12 Jahre, war die These, Volumen gehe dem Preis voraus, nur an Markttops zuverlässig.
+- Lag die anfängliche Zuverlässigkeit bei 60 Prozent, fällt sie wahrscheinlich auf 50 bis 55 Prozent, sobald Stop und Transaktionskosten zu jedem Trade addiert werden.
 
 ## Unterschiedliche Quellenpositionen
 

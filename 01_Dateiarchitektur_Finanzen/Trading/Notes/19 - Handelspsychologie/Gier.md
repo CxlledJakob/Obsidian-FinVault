@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Gier
@@ -176,6 +176,10 @@ aktualisiert: 2026-12-15
 - Der Composite Man setzt Gier und Angst über Marktaktion und Nachrichten an: er löst eine Aktion aus und testet danach, ob das Publikum wie gewünscht kauft oder verkauft.
 - Selbstsabotage durch zu viel Gier oder zu viel Furcht verhindert, aus einem fertigen Plan einer der besten Trader zu werden, selbst wenn der Plan auf dreistellige Jahresrenditen zielt.
 - Entfällt der Grund des Trades, werden die Gewinne genommen und Gier vermieden. Es wird nur auf die Signale des Marktes reagiert.
+- Mit dem Selbstbewusstsein entstehen Angst und Gier. Wer die Gier und die Angst aus Mangel ablegt, erreicht die Einheit, aus der große Trader hervorgehen.
+- Der typische Weg beginnt mit der Vorstellung, viel Geld zu machen. Ein Radiospot in North Carolina versprach, mit 5.000 Dollar viel Getreide zu kontrollieren und bei einer Bewegung von wenigen Cent ein kleines Vermögen zu machen, bei bestehendem Verlustrisiko.
+- Ist das erste Kapital eingesetzt, bleibt der Glaube an großes Geld an den Märkten auch dann, wenn es in den meisten Fällen verloren geht. Als Beleg diente die Behauptung, Hillary Clinton habe 1.000 Dollar in 100.000 Dollar verwandelt.
+- Die Suche nach dem Heiligen Gral ist hier die Suche nach der magischen Methode, die unermesslichen Reichtum verspricht, weil sie die Geheimnisse des Universums aufschließe.
 
 ## Funktionsweise
 
@@ -228,6 +232,8 @@ aktualisiert: 2026-12-15
 - Käufer, die mit dem Geld anderer ausgestattet waren, zahlten immer höhere Preise. Morgan Stanley, First Boston und Goldman Sachs, einst von Milkens Reich bedroht, hatten Mitte der 1980er eigene umfangreiche Junk-Bond-Kapazitäten aufgebaut und profitierten ebenfalls.
 - Das Muster von 20 Prozent in neun Jahren und dann minus 15 Prozent hat einen verständlichen, wenn auch unwirtschaftlichen Reiz. Dieser Anleger schlägt den stetigen Anleger in neun von zehn Jahren und zieht daraus psychisches Einkommen.
 - Bei den U.S. Open saß Greenberg neben zwei Hedgefonds-Managern, die er nicht kannte; ihr Gespräch während des Matches kreiste ausschließlich um verwaltetes Vermögen und Gebühren, eine Anlageidee kam nicht vor.
+- Ein Stuhl-Muster aus mindestens sechs Bars in einer Stauzone und einem siebten Ausbruchs-Bar wurde mit 92.000 Dollar Gewinn pro Jahr aus 10.000 Dollar Einsatz über zehn Jahre gezeigt. Beim typischen Anleger wurden aus denselben 10.000 Dollar große Verluste.
+- Heiße Investmentbücher sind voller Einstiegsstrategien, die 80 Prozent Zuverlässigkeit oder große Gewinne versprechen, jeweils mit einem Best-Case-Chart, auf dem der Markt gerade abhebt.
 
 ## Unterschiedliche Quellenpositionen
 

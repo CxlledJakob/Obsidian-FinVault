@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Preismomentum
@@ -38,6 +38,8 @@ aktualisiert: 2026-12-15
 - Ein aus dem Preis gebauter Oszillator heißt Preismomentum. Ein aus einem Korb von Werten gebauter Oszillator heißt Breadth-Momentum. Die Deutung beider ist weitgehend gleich.
 - Das Impulse-System beschreibt jede Marktbewegung in jeder Zeitebene mit genau zwei Kriterien: Trägheit und Kraft.
 - Der Schritt, also der Schwung, einer Aufwärtsbewegung ist der aufwärts gerichtete Winkel der täglichen Vertikalbalken; das Tempo einer Abwärtsbewegung ist ihr abwärts gerichteter Winkel.
+- Der technische Momentum-Indikator misst die Änderung des Kurses, gewöhnlich des Schlusskurses, von einem Zeitrahmen zum nächsten. Der Text nennt das Geschwindigkeit, nicht Momentum.
+- Geschwindigkeit ist Weg je Zeiteinheit. Wird eine feste Distanz wie 10 Tage in die Rechnung genommen, ist die Geschwindigkeit der in der gewählten X-Tage-Periode zurückgelegte Weg.
 
 ## Kernaussagen
 
@@ -359,6 +361,7 @@ aktualisiert: 2026-12-15
 - Die Idee entstand Mitte der 1990er Jahre. Ein Backtest verwarf den automatischen Einsatz, weil das System in Trading-Ranges zwischen Grün und Rot zersägt wurde, obwohl es jeden Trend fing. Seitdem dient es als Zensur dessen, was nicht getan werden darf.
 - Elder nutzt es für alle seine Trades. Öffentlich vorgestellt wurde es 2002 in Come into My Trading Room.
 - Es schärft jede Methode der Tradesuche, ob technisch oder fundamental, und zwingt zu warten, bis es den geplanten Einstieg nicht mehr verbietet.
+- In der Physik ist Momentum Masse mal Beschleunigung. Das Marktäquivalent könnte Beschleunigung auf einem großen Aktienvolumen sein.
 
 ## Voraussetzungen
 
@@ -476,6 +479,8 @@ aktualisiert: 2026-12-15
 - Der fast senkrechte Abstieg B-E bei American Tobacco B zeigte, dass die Aktie in eine überverkaufte Lage fiel.
 - Der zunehmende Schwung ab X verlangte die neue Support Line U-X; die Reaktion auf 47 1/2 brach die kleine Linie X-Y und warnte, dass das scharfe Tempo nicht anhalten müsse.
 - Auf dem Figure Chart kamen E-F und G-H als steilere Winkel späterer Phasen des Bärenzyklus nach der anfänglichen Linie D-E, und B-C nach A-B wegen des zunehmenden Bullenschwungs.
+- Dieselben Mais-Schlusskurse 1995 bis 1996 zeigen die durchschnittliche Änderungsrate der Kurse, also die Geschwindigkeit, über 20 Tage. Eine positive 20-Tage-Geschwindigkeit beginnt am 24. Februar, sieben Handelstage vor dem Channel-Breakout am 6. März.
+- Geschwindigkeit und Beschleunigung setzen auf der Zeitgrafik viel früher ein als der Channel-Breakout, der am Tag 46 beginnt. Kurz vor dem Ausbruch fallen beide, bleiben aber positiv, bis auf ein kurzes Abtauchen der Zehn-Tage-Beschleunigung ins Negative.
 
 ## Unterschiedliche Quellenpositionen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Volatilitätskompression
@@ -33,12 +33,16 @@ aktualisiert: 2026-12-13
 - Vor 2003 war die Volatilität fast doppelt so hoch wie Ende 2004.
 - Der Prozesswechsel und der Volatilitätsrückgang sind nicht zufällig; beide treibt die zunehmende Marktdurchdringung der Handelsalgorithmen.
 - Penny-Bewegungen beseitigen die Preisfriktion und den Widerstand gegen wiederholte kleine Bewegungen; die Geduld der Algorithmen hat die Wechselwirkung so geändert, dass die beschriebenen Katastrophenbewegungen entstehen.
+- Ein Maß dafür, dass der Markt in einer sehr engen Spanne liegt, kann eine Bewegung von einiger Kraft ankündigen. Zusammen mit einem guten Einstieg ist die Chance auf einen Trade mit hohem Verhältnis von Gewinn zu Risiko groß.
+- Ein solches Engpass-Setup kann den Erwartungswert eines langfristigen Trendfolgesystems leicht um 10 bis 15 Cent je riskiertem Dollar erhöhen.
 
 ## Funktionsweise
 
 
 ## Voraussetzungen
 
+- Volatilität meint, wie viel Preisbewegung in einem bestimmten Zeitrahmen stattgefunden hat. Daytrader brauchen hochvolatile Märkte, weil sie am Tagesende aus der Position sind und trotzdem große Gewinne möglich sein müssen. Typischerweise kommen dafür nur bestimmte Währungsmärkte, die Aktienindizes und die Anleihemärkte infrage.
+- Wer Wendepunkte in konsolidierenden Märkten handelt, braucht ebenfalls genug Volatilität, damit sich dieser Handel lohnt. In beiden Fällen muss ein Gewinn vom Zwei- bis Dreifachen des anfänglichen Risikos erreichbar sein; das ist das wichtigste Kriterium der Marktauswahl.
 
 ## Anwendung im Trading
 
@@ -46,6 +50,8 @@ aktualisiert: 2026-12-13
 ## Regeln und Kriterien
 
 - Ist die Volatilität über die letzten 20 Tage bescheiden, liegen die Stops näher am Einstieg, die Gewinnziele bleiben eng, und Gewinne werden aggressiver und opportunistischer mitgenommen.
+- Erstes Engpass-Setup: Der Markt ist im Trend, zum Beispiel über oder unter einem gleitenden Durchschnitt oder mit hohem ADX, und läuft dann in eine enge Spanne. Die Spanne der letzten 5 Tage wird mit der Spanne der letzten 50 Tage verglichen und muss unter einen vorgegebenen Wert fallen, etwa höchstens 60 Prozent. Danach kommt eines der Einstiegssignale des folgenden Kapitels.
+- Zweites Engpass-Setup: ein Inside Day, dessen Preisspanne zwischen Hoch und Tief des Vortags liegt, und der die engste Spanne der vorangegangenen X Tage hat. Ein Ausbruch in beide Richtungen ist dann typischerweise ein gutes kurzfristiges Handelsmuster.
 
 ## Risiken und Grenzen
 
@@ -57,6 +63,7 @@ aktualisiert: 2026-12-13
 
 - Im Beispiel hielt diese Phase etwa vier Monate in einer Spanne von ungefähr fünf Dollar.
 - Im Mai 2008, bei deutlich niedrigerem VIX als im Januar, schrumpfte die mediane 30-Minuten-Hoch-Tief-Spanne im S&P-E-Mini von 0,60 Prozent auf 0,28 Prozent. Die Märkte liefen für den aktiven Daytrader nur halb so weit.
+- Liegt die durchschnittliche Tagesvolatilität bei etwa 3 Punkten, ist eine Bewegung von 4 Punkten wenig bedeutsam und kann ins Rauschen zurücklaufen. Eine Bewegung von 30 Punkten über etwa einen Monat ist vor diesem Hintergrund handelbar, und ein Tageslauf von 20 Punkten macht das Rauschen von 3 Punkten wenig bedeutsam.
 
 ## Unterschiedliche Quellenpositionen
 

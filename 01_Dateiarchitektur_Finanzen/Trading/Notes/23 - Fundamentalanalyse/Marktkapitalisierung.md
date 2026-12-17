@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-13
+aktualisiert: 2026-12-17
 ---
 
 # Marktkapitalisierung
@@ -142,6 +142,10 @@ aktualisiert: 2026-12-13
 - American and Foreign Power gab insgesamt 1.600.000 Stammaktien aus und Warrants auf 7.100.000 weitere Aktien zu 25 Dollar. Der hohe Kurs der relativ kleinen Stammaktienemission erzeugte automatisch einen entsprechend hohen Wert für die Millionen Warrants.
 - Auf die These, eine gute Versorgeraktie sei bis zum 50-Fachen des laufenden Gewinns wert, folgte ein Stammkurs von 199 1/4 und ein Warrantkurs von 174. Gewinne von 6.500.000 Dollar wurden so in einen Marktwert von 320.000.000 Dollar für die Stammaktien und von 1.240.000.000 Dollar für die Warrants verwandelt, zusammen 1.560.000.000 Dollar.
 - Electric Bond and Share hielt über 80 Prozent der Warrants. Die absurden Kurse der nachrangigen Papiere der American and Foreign Power begründeten damit einen entsprechend absurden Break-up-Wert der eigenen Stammaktie, und dieser Wert wurde benutzt, um immer höhere Notierungen zu rechtfertigen.
+- Aktienhändler wählen Titel oft nach der Kapitalisierung. Manche wollen nur hoch kapitalisierte Aktien, andere nur niedrig kapitalisierte.
+- Spekulative Anleger, die scharfe Bewegungen suchen, wollen niedrig kapitalisierte Aktien unter 25 Millionen Dollar. Die Forschung hat gezeigt, dass Low-Cap-Aktien die Mehrheit der Titel stellen, die um das Zehnfache oder mehr steigen.
+- Steigt die Nachfrage und ist das Angebot klein, weil nur wenige Millionen Aktien ausstehen, steigt der Preis stark.
+- Konservative Anleger wollen keine starken Schwankungen, etwa einen Punkt Aufschlag auf eine Order von 1.000 Aktien und einen Punkt Abschlag auf die nächste. Langsame, glatte Preisänderungen sind viel eher bei hoch kapitalisierten Aktien mit mehreren hundert Millionen oder mehr ausstehenden Aktien zu sehen.
 
 ## Funktionsweise
 
@@ -161,6 +165,9 @@ aktualisiert: 2026-12-13
 - Die Kombination aus 50 Millionen Dollar je Position bei zwanzig Aktien und höchstens 5 Prozent der ausstehenden Aktien impliziert Firmen mit einer Marktkapitalisierung von mindestens 1 Milliarde Dollar. 5 Prozent von 1 Milliarde Dollar sind 50 Millionen Dollar.
 - Anfang 1991 gab es nur 559 Firmen mit einer so großen Marktkapitalisierung, ein ziemlich kleines Universum.
 - Die Größe des Portfolios erzwingt diese Beschränkung. Sie ist eine selbst auferlegte Grenze, aber keine völlig willkürliche Regel der Verwalter.
+- O’Neils Kriterium S stammt aus einer Studie der besten Aktien: ihre durchschnittliche Kapitalisierung lag unter 12 Millionen Aktien, der Median bei nur 4,8 Millionen Aktien. Das Setup ist eine kleine Zahl ausstehender Aktien, weniger als 25 Millionen.
+- Der Dividendenrendite-Ansatz, aus dem die Foolish-Four-Methode kommt, funktioniert nur bei Unternehmen mit großer Kapitalisierung. Eine hohe Rendite bei kleinen Unternehmen ist wahrscheinlich ein Zeichen von Schwierigkeiten.
+- Es gibt über 25.000 börsennotierte Unternehmen. Buffetts Rat an den, den das überwältigt, ist, bei den A zu beginnen.
 
 ## Risiken und Grenzen
 

@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Widerstand
@@ -237,6 +237,9 @@ aktualisiert: 2026-12-15
 - Für die Reakkumulation ist der Bruch der horizontalen Widerstandslinie an der Oberkante der Range der Kauf-Test anstelle des erreichten Abwärtsziels.
 - Bei einem Keil oder Dreieck wird beim bedeutenden Preis- und Volumenbruch der Widerstandslinie eingestiegen.
 - Nach dem Fall durch die Unterstützung wird diese frühere Haltung zum Widerstand der folgenden Rallyes.
+- Die vorhergesagte tägliche Hoch-Tief-Spanne entspricht den Unterstützungs- und Widerstandslinien der klassischen Einmarkt-Analyse, gespeist aus der Mustererkennung des Netzes und der Intermarket-Analyse von 10 verwandten Märkten.
+- An einem erwarteten Aufwärtstag wird die Longposition intraday knapp unter dem vorhergesagten Hoch glattgestellt.
+- An einem erwarteten Abwärtstag wird eine Shortposition knapp unter dem vorhergesagten Hoch eröffnet und ein paar Ticks über dem vorhergesagten Tief geschlossen.
 
 ## Funktionsweise
 
@@ -282,6 +285,9 @@ aktualisiert: 2026-12-15
 - Short 100 zu 73, Widerstandspunkt 75: Bricht der Kurs durch 75, wird mit Kauf von 200 XYZ zu 75 1/8 Stop aus dem Short ein Long, und auf die dann langen 100 Stück kommt ein Stop von 2 Punkten.
 - Stops, die genau einen Punkt über einem alten Widerstand auf der vollen Zahl liegen, werden von Specialists und Floor-Tradern gejagt. Besser ist ein Abstand von 1 3/8 bis 2 5/8 Punkten auf einem ungeraden Bruch.
 - Je näher der Kurs dem geschätzten Rally- oder Wendepunkt kommt, desto näher rückt der Stop an den Markt. Bei 10 oder 12 Punkten Gewinn auf eine gerechnete Bewegung von 15 Punkten wird er bei Zögern dicht hinter den Kurs gezogen.
+- Stops nahe jüngstem Widerstand oder jüngster Unterstützung sind allgemein bekannt. Märkte stürmen oft in die Gegenrichtung, füllen alle Stop-Orders und kehren danach still in die Trendrichtung zurück.
+- Der Trader sucht Unterstützungs- und Widerstandszonen im Chart und legt die Stops typischerweise an deren Extreme. Wirken diese Stops zu offensichtlich, kann jenseits des Widerstands eine Konstante addiert werden.
+- Ein Stop, der für den Markt nicht logisch ist und trotzdem jenseits des Rauschens liegt, umgeht diese offensichtlichen Widerstandsmarken.
 
 ## Regeln und Kriterien
 

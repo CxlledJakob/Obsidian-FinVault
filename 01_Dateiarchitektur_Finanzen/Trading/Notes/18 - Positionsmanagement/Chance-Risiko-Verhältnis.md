@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Chance-Risiko-Verhältnis
@@ -22,6 +22,9 @@ aktualisiert: 2026-12-15
 - Das Chance-Risiko-Verhältnis soll das anfängliche Kapitalrisiko zur möglichen Belohnung ins Verhältnis setzen. Der Dollarbetrag des Risikos ist vor dem Trade bekannt, die Belohnung nie.
 - Chance-Risiko setzt den möglichen Verlust ins Verhältnis zur möglichen Belohnung und wird gewöhnlich als Verhältnis wie 3:1 angegeben, gemeint als Belohnung zu Risiko, also 3 Dollar möglicher Gewinn je 1 Dollar Risiko.
 - Chance-Risiko ist der riskierte Geldbetrag gegenüber der möglichen Belohnung.
+- Eine Low-Risk-Idee ist eine Methode mit langfristig positivem Erwartungswert und einem Verhältnis von Belohnung, der Gesamtrendite, zu Risiko, dem maximalen Peak-to-Trough-Drawdown, mit dem man leben kann. Gehandelt wird sie auf einem Risikoniveau, gewöhnlich ein Prozentsatz des Eigenkapitals, das vor den schlimmsten kurzfristigen Bedingungen schützt und den langfristigen Erwartungswert trotzdem erlaubt.
+- Das Chance-Risiko-Verhältnis ist die durchschnittliche Kontorendite auf Jahresbasis geteilt durch den maximalen Peak-to-Trough-Drawdown. Jedes so bestimmte Verhältnis über drei ist ausgezeichnet.
+- Es kann auch die Größe des durchschnittlichen Gewinntrades geteilt durch die Größe des durchschnittlichen Verlusttrades meinen.
 
 ## Kernaussagen
 
@@ -322,6 +325,42 @@ aktualisiert: 2026-12-15
 - Kursprognosen haben wenig mit erfolgreichem Trading zu tun. Entscheidend ist, festzustellen, wann das Risiko überwältigend zugunsten des Traders liegt, und dieses Risiko danach zu kontrollieren.
 - Was die meisten als Marktanalyse tun, prüft weder die Wahrscheinlichkeit von Gewinn und Verlust noch die Beträge, die gewonnen oder verloren werden können, und erzeugt damit kein Geschäft mit geringem Risiko.
 - Vor dem Öffnen müssen zumindest ungefähr zwei Größen feststehen: die Chance, mit dem Trade richtig zu liegen, und die Größe des möglichen Gewinns gegenüber dem möglichen Verlust. Fehlen sie, ist der Plan noch nicht fertig.
+- Drei zu eins ist gewöhnlich ein sehr gutes Chance-Risiko-Verhältnis. Eine Methode, die dauerhaft 15 zu 1 liefert, kennt Tharp nicht.
+- Tom Basso: Im Augenblick des Trendwechsels ist das Chance-Risiko-Verhältnis für den Rest des Trades am besten.
+- Basso persönlich erwartet etwa 20 bis 40 Prozent im Jahr und will dafür ein Risiko von etwa der Hälfte des möglichen Gewinns tragen, also maximal etwa 20 Prozent Verlust im Jahr, bei etwa 25 Prozent als größtem erträglichen Peak-to-Trough-Drawdown.
+- Für Kunden strebt er 20 Prozent Rendite bei 10 Prozent Drawdown an, in vier Programmen im Bereich 10 bis 20 Prozent mit niedrigeren Drawdowns. Das erwartete Risiko liegt bei 5 bis 10 Prozent.
+- Ein Drawdown über 15 Prozent oder einer, der länger als ein Jahr dauert, ist tödlich. Viele Kunden würden kündigen.
+- Gewinne über 25 Prozent fallen auf. Zu hohe Gewinne verleiten Kunden, eine Gerade zum Mond zu ziehen und diese Performance als Dauerzustand zu erwarten.
+- Die Gebühren sind 2 Prozent Management und 20 Prozent Incentive. Kunden sind zufrieden, wenn sie nach Gebühren 15 bis 20 Prozent machen und die Drawdowns erträglich bleiben.
+- Im besten Fall erwartet er 40 Prozent, im schlechtesten 10 Prozent, im Schnitt 15 bis 25 Prozent, bei Worst-Case-Drawdowns von 25 Prozent. Ein Jahr über 40 Prozent zeigte, dass das Risiko zu hoch war, und es wurde gesenkt.
+- Ein System, das in der Hälfte der Fälle recht hat und Gewinne vom Doppelten der Verluste liefert, kann durch Zufall leicht zehn Verluste in Folge haben und trotzdem wie erwartet arbeiten.
+- Ist die große Bewegung nur in 20 Prozent der Fälle da und groß genug, bleibt das Muster handelbar, sofern die Verluste in den übrigen 80 Prozent kurz gehalten werden.
+- Beim langfristigen Handel kann der Erwartungswert deutlich über einem Dollar je riskiertem Dollar liegen.
+- Langfristig verdient man nur an 30 bis 50 Prozent der Positionen, deshalb sollen die Gewinne sehr groß sein, bis zum 20-Fachen des durchschnittlichen Risikos.
+- Kurzfristig sucht man kleine Verluste bei einem Chance-Risiko-Verhältnis von etwa 1. Möglich ist, in 50 bis 60 Prozent der Fälle Geld zu verdienen, die Verluste minimal zu halten und trotzdem einige Trades mit großem Gewinn einzufangen.
+- Ein großer R-Multiple-Trade ist einer, dessen Auszahlung ein Vielfaches des anfänglichen Risikos R ist, also des Verlusts beim Ausstoppen am ersten Schutzstop.
+- Ein einzelner 10-R-Trade kann auch mit bis zu sieben 1-R-Verlusten profitabel sein, selbst wenn Transaktionskosten eingerechnet werden.
+- Der Weg über große R-Multiples hat wahrscheinlich eine Trefferquote unter 35 Prozent und kann trotzdem sehr profitabel sein.
+- Die zweite der sechs Schlüsselvariablen ist die relative Größe der Gewinne gegenüber den Verlusten, gemessen auf der kleinstmöglichen Ebene, also einer Aktie oder einem Future-Kontrakt.
+- Der Vergleich von durchschnittlichem Gewinntrade und durchschnittlichem Verlusttrade gibt nur eine grobe Vorstellung dieser relativen Größe, weil ein einzelner sehr großer Gewinn neben vielen kleinen Verlusten kein exaktes Maß ist.
+- Ein genaueres Maß fasst die Gewinne als Vielfache des anfänglichen Risikos R auf: Bei 500 Dollar Risiko sind 1.000 Dollar Gewinn 2 R, 5.000 Dollar Gewinn 10 R und 1.000 Dollar Verlust ein Verlust von 2 R.
+- Die relative Größe der Gewinne zu den Verlusten wird über die Ausstiege gesteuert. Die Positionsgröße ist eine weitere Variable und setzt darauf auf, wie groß die Position relativ zum Eigenkapital ist.
+- Zeigt der Preis einen klaren Trend, liegt die Chance, dass der Trend noch einige Zeit weiterläuft, wohl bei bis zu 60 Prozent. Der Einstieg in Trendrichtung ist dann deutlich besser als ein Zufallseinstieg.
+- Kann gutes Timing die Zuverlässigkeit erhöhen, ohne das Verhältnis von Gewinn zu Risiko zu ändern, verdient der Einstieg Aufmerksamkeit.
+- Liefert ein Einstieg eine hohe Wahrscheinlichkeit, im Text etwa 25 Prozent, auf einen großen R-Multiple-Trade, besteht eine gute Chance auf große, stetige Gewinne.
+- Der Oszillator-Retracement-Einstieg in Richtung des vorherigen Trends nutzt das Extrem der Gegenbewegung als sehr kleinen Stop. Das Risiko ist klein, und das mögliche Verhältnis von Gewinn zu Risiko kann sehr hoch sein.
+- Ein kleines R macht sehr große R-Multiple-Gewinne möglich, senkt aber die Chance, den einzelnen Trade zu gewinnen, und die Zuverlässigkeit des Einstiegs. Ein engerer Stop kann vor der großen Bewegung in die gewünschte Richtung ausstoppen.
+- Die Zuverlässigkeit des Zufallseinstiegs lag bei etwa 38 Prozent. Sie hätte 50 Prozent sein sollen. Die 12 Prozentpunkte mehr Verluste kamen von Transaktionskosten und davon, dass ein Stop gesetzt war, wenn auch ein weiter. Ein engerer Stop senkt die Zuverlässigkeit noch weiter.
+- Der Schutzstop muss zu den Zielen, zum gehandelten Konzept und zum Temperament passen. Er ist nicht leichtfertig zu wählen.
+- Gewinne sind eine Funktion aus Erwartungswert mal Gelegenheit. Das daraus entstehende Dollarvolumen je Tag ist der wichtigste Faktor dafür, wie viel Geld man täglich macht.
+- Trader 1 und Trader 3 erzeugen nach dem Text etwa dasselbe Volumen an potenziellem Tagesgewinn, wobei Trader 3 weniger ausgedehnte Drawdown-Phasen hat. Der klare Gesamtvorteil gehört dem Market Maker.
+- Die meisten Trendfolger verdienen in 40 bis 50 Prozent der Fälle und haben ein Verhältnis von Gewinn zu Risiko von 2,0 bis 2,5. Liegen Zuverlässigkeit über 50 Prozent und das Verhältnis bei 3 oder besser, kann ein höherer Prozentsatz des Eigenkapitals ziemlich sicher riskiert werden.
+- Beim Prozent-Risiko-Modell liegt das beste Verhältnis von Gewinn zu Risiko bei etwa 25 Prozent Risiko je Position, dafür müsste man einen Drawdown von 84 Prozent ertragen.
+- Beim reinen Martingale nach zehn Verlusten ab 1 Dollar sind 2.047 Dollar verloren, der nächste Einsatz ist 2.048 Dollar, das Verhältnis von Gewinn zu Verlust ist 1 zu 4.095. Man riskiert über 4.000 Dollar, um 1 Dollar Gewinn zu machen. Bei einem Tisch mit 1 Dollar Mindesteinsatz kann man wahrscheinlich nicht mehr als 100 Dollar riskieren.
+- Kaufman versteht unter Risiko die annualisierte Standardabweichung der Equity-Änderungen und unter Belohnung die annualisierte zusammengesetzte Rendite. Bei gleichen Renditen wählt der rationale Investor das System mit dem niedrigsten Risiko.
+- Asset Allocation ist nach Kaufman das Verteilen von Anlagegeldern auf einen oder mehrere Märkte oder Vehikel, um das Profil mit dem wünschenswertesten Rendite-Risiko-Verhältnis zu erzeugen.
+- Das Chance-Risiko-Verhältnis ist eines von sechs Schlüsselelementen, neben Systemzuverlässigkeit, Handelskosten, Gelegenheitsniveau, Eigenkapitalgröße und Positionsgrößenalgorithmus.
+- Die Positionsgröße ist eine vierte Dimension neben Zuverlässigkeit, Chance-Risiko-Verhältnis und Gelegenheit.
 
 ## Funktionsweise
 
@@ -543,6 +582,15 @@ aktualisiert: 2026-12-15
 - Steigt die Volatilität nach dem Einstieg dramatisch, weil der Markt populär wird und Massenhysterie herrscht, kann viel Gewinnpotenzial da sein, das Risiko ist aber viel größer als der mögliche Gewinn. Das ist ein Grund, Gewinne mitzunehmen.
 - Die Analogien von General und Armee sowie von Creek und Ice erleichtern es, Geld aus dem Markt zu nehmen und wieder einzusetzen, wenn das Verhältnis von Belohnung zu Risiko günstig ist.
 - Ein Planungsstandard für die ersten sechs Monate 2007 war, ein Gewinn-zu-Verlust-Verhältnis von mindestens 3:1 zu halten.
+- Bei einer kurzfristigen Methode mit einem Erwartungswert von 50 Cent oder mehr je riskiertem Dollar kann es vorkommen, dass man nie einen Verlustmonat und nicht einmal eine Verlustwoche hat. Zu der Faustregel, man brauche wegen der zeitlich begrenzten Gewinne eine Zuverlässigkeit deutlich über 50 Prozent, gibt es bemerkenswerte Ausnahmen.
+- Die meisten kurzfristigen Systeme haben selten eine Zuverlässigkeit deutlich über 60 Prozent, und ihre Gewinne sind gewöhnlich kleiner als ihre Verluste, manchmal bis zu einem negativen Erwartungswert.
+- Viele Einstiege mit hoher Wahrscheinlichkeit haben Verluste, die größer sind als die Gewinne.
+- Beim Aufbau des Erwartungswerts ist zu prüfen, ob er vor allem aus vielen Trades mit 1:1 oder 2:1 besteht oder ob ein oder zwei sehr große Trades den größten Teil ausmachen. Fehlt beim langfristigen Ansatz der Beitrag der großen Trades, sind die Ausstiege so zu ändern, dass diese großen Trades erfasst werden.
+- Für große R-Multiples liegen die Schwerpunkte auf Einstiegen, von denen aus ein großer Schub möglich ist, auf engen Anfangsstops, die den Verlust auf wenige Dollar oder wenige Ticks begrenzen, darauf, den Anfangsstop stehen zu lassen, auch wenn ein Gewinn entwischt, und darauf, die großen Gewinne mitzunehmen, wenn sie kommen.
+- Für das Daytrading und für den Handel von Wendepunkten in Konsolidierungen braucht der Markt genug Volatilität, damit der Gewinn das Zwei- bis Dreifache des anfänglichen Risikos erreichen kann. Das ist das wichtigste Kriterium bei der Marktauswahl.
+- Rücksetzer-Setups erlauben enge Stops und damit Trades mit hohem Verhältnis von Gewinn zu Risiko. Sie eignen sich für kurzfristiges Swing-Trading und für langfristiges Positionstrading, für einen verpassten Markt und für den Wiedereinstieg nach einem Stop.
+- Ein Engpass-Setup zusammen mit einem guten Einstieg kann in einem langfristigen Trendfolgesystem leicht 10 bis 15 Cent je riskiertem Dollar zum Erwartungswert beitragen.
+- Stalking verkürzt den Zeitrahmen, um Einstiegsbedingungen mit noch niedrigerem Risiko zu finden. Kurze Setups sind dafür das beste Werkzeug.
 
 ## Risiken und Grenzen
 
@@ -583,6 +631,12 @@ aktualisiert: 2026-12-15
 - Ob die versprochenen zehn Punkte abwärts bis 16 erfüllt werden, der Move dahinter zurückbleibt oder weiteres Angebot ihn schließlich übertrifft, ist am folgenden Verhalten zu beurteilen.
 - Niedrig bepreiste Aktien haben weniger Raum zu fallen als höher bepreiste, aber der Preis allein ist nicht die erste Überlegung. Der Gewinn kommt aus der Zahl der Punkte auf oder ab.
 - Nach dem Fall so schnell wie der Anstieg wird nicht sofort leerverkauft, weil die Aktie vorübergehend überverkauft sein kann, so wie sie nach drei Tagen heftigem Hinaufbieten auf 26 überkauft war.
+- Die meisten Anfänger mit wenig Geld setzen sich ähnliche Erwartungen, die sie kaum erfüllen werden. Wer 30 Prozent oder mehr nur zum Leben braucht, ist kaum haltbar und lässt dem Kapital wenig Raum zu wachsen.
+- Die Positionsgröße kann einen kleinen Gewinn, einen großen Gewinn oder den Bankrott bewirken, unabhängig davon, wie gut das System ist.
+- Die Frage, wie viel auf eine einzelne Position kommt, entscheidet mit, ob das Ziel eine dreistellige Rendite oder ein sehr hohes Chance-Risiko-Verhältnis ist.
+- Fehlgeschlagene Tests können Trades mit großem Gewinn aufsetzen, sind aber nicht zuverlässig.
+- Climax-Setups versuchen, einen sehr schnellen Trend für einen kurzen Gegenlauf zu nutzen, wohl wissend, dass er mit derselben Geschwindigkeit weiterlaufen kann. Sie sind gefährlich und vor allem etwas für mutige Kurzfristhändler. Langfristhändler lernen sie, um in der Nähe solcher Bewegungen nicht einzusteigen, weil die Wahrscheinlichkeit einer kurzfristigen Umkehr hoch ist.
+- Der zweite Weg, Einstiege zu suchen, zielt auf Signale mit hohem R-Multiple und nicht auf die Trefferquote. Dieser Weg kann die Vorstellung davon ändern, was für große Gewinne wichtig ist; beide Wege sind gültig.
 
 ## Beispiele
 
@@ -671,6 +725,21 @@ aktualisiert: 2026-12-15
 - Der Ausstieg erfolgte bei 49 Dollar, obwohl 51 bis 57 offen waren, weil 49 die maximale Wirkung des Counts entlang 35 Dollar war und das Risiko die letzten acht Punkte nicht rechtfertigte; die Aktie lief danach auf 54.
 - Im San-Francisco-Fall wird um 32 Dollar short gegangen, der Stop liegt bei 36 Dollar oder knapp über 35 Dollar. Die Point-and-Figure-Zählung entlang des Niveaus von 32 Dollar ergibt 11 Punkte und reicht gerade aus, um die Wyckoff-Vorgabe von 3:1 Reward zu Risk zu erfüllen. Die Abwärtsziele liegen zwischen 24 und 21 Dollar.
 - Stalking am Punkt 3, nach einem nicht bestätigten Hoch bei 35 Dollar, soll das Whipsaw-Risiko klein halten und die Handlung vorbereiten.
+- Sam wollte in etwa drei Monaten 150 Prozent auf etwa 10.000 Dollar, um ein amerikanisches Auto für etwa 15.000 Dollar zu kaufen, und höchstens etwa 10 Prozent verlieren. 150 Prozent in drei Monaten entsprechen fast 1.000 Prozent im Jahr. Das verlangte Verhältnis ist 15 zu 1. Verlust von 5.000 Dollar und von 2.500 Dollar, also 25 Prozent, lehnte er ab.
+- Im Beispiel der Lebendrind-Ausbrüche wird in der Konsolidierung dreimal eingestiegen und jedes Mal mit etwa 0,75 Dollar Verlust je Position ausgestoppt. Der folgende Trade bringt 10 Dollar Gewinn je Position, ein 12,5-R-Multiple. Richtig liegt man nur in einem von vier Fällen, also in 25 Prozent. Von 10 Dollar gehen drei Verluste von zusammen 2,25 Dollar ab, der Nettogewinn ist 7,75 Dollar, mehr als das Dreifache der gesamten Verluste.
+- Im ersten Murmelspiel liegt die Gewinnchance bei 60 Prozent und die Auszahlung bei genau dem riskierten Betrag, der Erwartungswert bei 20 Cent je Dollar. Im zweiten Spiel liegt die Gewinnchance nur bei 36 Prozent, der Erwartungswert aber bei 78 Cent, also fast dem Vierfachen, bei gleichem Opportunity-Faktor.
+- Ob eine Methode tragfähig ist, entscheidet die Kombination aus Payoff und Wahrscheinlichkeit. Ein System mit 90 Prozent Gewinnern zu durchschnittlich 275 Dollar und 10 Prozent Verlierern zu durchschnittlich 2.700 Dollar hat die Erwartung (0,9 mal 275) minus (0,1 mal 2.700) gleich minus 22,5.
+- Der größte Fehler in Freds Optionssystem ist ein einzelner 25:1-Verlust, der den einen 25:1-Gewinn aufhebt.
+- 100 Aktien zu 48 Dollar mit Ausstieg bei 46,50 Dollar riskieren 150 Dollar. Ein Anstieg um 20 Prozent, 9,60 Dollar auf 57,625, bringt 960 Dollar, etwas mehr als ein 6-R-Gewinn.
+- Kommissionen und Slippage können auf der Verlust- und auf der Gewinnseite leicht weitere 150 Dollar ausmachen, besonders ohne Internet-Handel. Aus dem möglichen Verlust werden 300 Dollar, aus dem Gewinn 815 Dollar, im Text ein 2,6-R-Gewinn.
+- Fünf enge Stops zu je 100 Dollar Verlust und danach ein 20-R-Gewinn von 2.000 Dollar ergeben weniger als 17 Prozent richtige Trades und 1.500 Dollar Gewinn vor Kosten. Mit einem weiten Stop von 600 Dollar, dem Dreifachen der ATR, wäre derselbe 2.000-Dollar-Gewinn ein einzelner 3,33-R-Trade.
+- Beim 600-Dollar-Stop bleibt nach einem Fehlversuch und 200 Dollar Slippage und Kommissionen ein Nettogewinn von 1.200 Dollar, nach zwei Ausstopps vor dem 2.000-Dollar-Gewinn nur 500 Dollar netto, nach drei Ausstopps ein Nettoverlust von 200 Dollar.
+- O’Neil lässt eine Aktie nie um mehr als 7 bis 8 Prozent gegen sich laufen. Bei 20 Dollar sind das 1,40 bis 1,60 Dollar, bei 100 Dollar 7 bis 8 Dollar. 7 bis 8 Prozent sollen das Maximum sein, der Durchschnitt aller Verluste eher 5 bis 6 Prozent.
+- Trader 1, langfristige Trendfolge mit großem R-Ziel: Gewinn in 18 Prozent der Trades, durchschnittlicher Gewinn etwa 23-mal so groß wie der durchschnittliche Verlust. Formel 6-1 liefert 3,32 Dollar je riskiertem Dollar, nach Transaktionskosten 2,90 Dollar. Die Gewinne sind gewöhnlich 20 R oder größer, das Anfangsziel mindestens 10 R, danach ein Retracement-Stop von 30 Prozent.
+- Trader 2: durchschnittlicher Verlust nur 0,5 R, durchschnittlicher Gewinn 2,4 R, Geld in etwa 44 Prozent der Trades. Erwartungswert 77,6 Cent je riskiertem Dollar, nach Kosten eher 63 Cent. Die Überschrift nennt 40 Prozent Zuverlässigkeit und ein Verhältnis von Gewinn zu Risiko von 2 zu 1. Das Anfangsrisiko ist das Dreifache der durchschnittlichen Tagesspanne.
+- Trader 3 will in mindestens 60 Prozent der Fälle recht haben und opfert dafür die Gewinngröße. Stop beim 0,4-Fachen der Average True Range, Ziel beim 0,6-Fachen, erreicht in mindestens 60 Prozent der Fälle. Erwartungswert 50 Cent, nach Kosten 30 Cent je riskiertem Dollar.
+- Der Market Maker gewinnt etwa 8 Cent in 90 Prozent der Fälle, verliert etwa 8 Cent in 5 Prozent und etwa 1 Dollar in den letzten 5 Prozent. Erwartungswert etwa 1,8 Cent, nach Kosten etwa 1,2 Cent je riskiertem Dollar.
+- Im 55/21-System mit volatilitätsbasierter Positionsgröße liegt das beste Chance-Risiko-Verhältnis bei einer Allokation von 2,5 Prozent. Den zugehörigen Drawdown von 86 Prozent ertragen wenige.
 
 ## Unterschiedliche Quellenpositionen
 

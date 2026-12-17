@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Verlustserie
@@ -63,6 +63,15 @@ aktualisiert: 2026-12-14
 - Der größte Schaden in den Aufzeichnungen kommt meist von wenigen großen Verlusten oder von einer langen Verlustkette, während versucht wird, sich aus dem Loch herauszuhandeln.
 - Trader haben 20, 30 und einmal 50 Gewinntrades in Folge gemacht und trotzdem Geld verloren, weil ein katastrophaler Verlust alle Gewinne auslöschte und ins Kapital schnitt.
 - Wer in Schwierigkeiten ist, vergrößert oft die Positionen, um sich aus dem Verlust herauszuhandeln.
+- Die Gewinnquote eines Systems ist umgekehrt proportional zur Länge der Serien von Verlusttrades.
+- Die maximale Zahl aufeinanderfolgender Verlusttrades über 1.000 Versuche lässt sich aus der Gewinnquote schätzen, der wahre Wert bleibt unbekannt. Auch ein fairer Münzwurf kann lange Serien liefern.
+- Die Positionsgröße muss potenzielle substanzielle Verlustserien aushalten und gleichzeitig die großen Gewinntrades ausnutzen können. Viele scheitern an einem soliden System, weil sie auf diese Verteilung nicht vorbereitet sind.
+- Der Ansatz mit großen R-Multiples wird häufig ausgestoppt und hat viele Verluste. Die Gewinne sind gewöhnlich 20 R oder größer. Wer diese Zahl von Verlusten nicht erträgt, wählt eine höhere Trefferquote und opfert die Gewinngröße.
+- Jedes Glücksspiel hat Verlustserien. Liegt die Gewinnwahrscheinlichkeit unter 50 Prozent, können sie erheblich sein. Zehn Verluste in Folge ab 1 Dollar kosten beim Verdoppeln 2.047 Dollar.
+- Steigt das Risiko während der Verlustserie, reicht irgendwann eine Serie für den Bankrott.
+- Anti-Martingale erhöht das Risiko in Grenzen während einer Gewinnserie und funktioniert im Glücksspiel wie im Investment.
+- Drei Verluste in Folge sind im Vince-Spiel eine deutliche Möglichkeit. Vier in Folge haben die Chance 0,0256 und kommen in 100 Versuchen nahezu sicher mindestens einmal vor. Danach können 150 oder 300 Prozent nur für den Ausgleich nötig sein.
+- Drawdowns über 50 Prozent brauchen unwahrscheinliche Gewinne für die Rückkehr zum Ausgang. 40 Prozent brauchen 66,7 Prozent Gewinn, 50 Prozent brauchen 100 Prozent.
 
 ## Funktionsweise
 
@@ -86,6 +95,7 @@ aktualisiert: 2026-12-14
 
 - Ein Trader mit erschütternden Verlusten über zwei Jahre konnte danach den Optimismus nicht halten, der nötig ist, um normale Verluste durchzustehen. Selbsttraumatisierung erzeugt Hilflosigkeit und verbindet Trading mit Verlust statt mit Selbstwirksamkeit.
 - Die Serie entstand, weil er mit voller Größe einstieg, nachdem der Markt die erwartete Richtung schon aufgenommen hatte. Kurze scharfe Gegentrendbewegungen stoppten ihn zu den schlechtesten Zeiten aus und ließen der Idee keine Ausdauer.
+- Tritt die Verlustserie früh auf, setzen Teilnehmer häufig gegen den Erwartungswert. Tritt sie spät auf, entscheiden sie häufig, jetzt sei ein Gewinn fällig. Manche vergrößern den Einsatz, je tiefer sie in der Serie sind, weil sie einen Gewinner unmittelbar erwarten.
 
 ## Beispiele
 
@@ -94,6 +104,12 @@ aktualisiert: 2026-12-14
 - Keynes verlor um 1929 mehr als 50 Prozent, bevor die Folgejahre die Verluste überkompensierten.
 - Medallion hatte von Januar 1993 bis April 2005 nur 17 Verlustmonate in 148 Monaten, 3 Verlustquartale in 46 und kein Verlustjahr.
 - Princeton-Newport hatte keine Verlustquartale und nur drei Verlustmonate.
+- Im 60-Prozent-Spiel kann man über 1.000 Versuche leicht 10 Verluste in Folge haben. Drei Verluste in Folge haben bei drei aufeinanderfolgenden Ereignissen etwa eine Chance von eins zu fünf.
+- Abbildung 6-2 zeigt in einer Stichprobe von 60 Trades eine lange Verlustserie zwischen den Trades 46 und 55.
+- Bei konstant 1,0 Prozent des aktuellen Eigenkapitals gab es in diesen 60 Versuchen drei wesentliche Verlustserien von 5, 6 und 10 Trades, bei 40,1 Prozent Rendite und 12,3 Prozent Peak-to-Trough-Drawdown.
+- Gegen den Erwartungswert kommt eine Gewinnserie von 10 Trades vor, während 37 Prozent des Startkapitals verloren gehen.
+- Daytrader, die fast jeden Tag gewinnen, gaben an einem Tag fast einen Jahresgewinn zurück. Das kommt aus psychologischen Fehlern oder aus einem Spiel, das meist gewinnt und gelegentlich gewaltige R-Multiples gegen einen hat.
+- Beim 55/21-System mit einem Kontrakt je 30.000 Dollar ist ein Drawdown von 80 Prozent auszuhalten. Bei etwa 25 Prozent Risiko je Position im Prozent-Risiko-Modell sind es 84 Prozent.
 
 ## Unterschiedliche Quellenpositionen
 

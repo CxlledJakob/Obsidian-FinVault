@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Maximum Drawdown
@@ -29,6 +29,9 @@ aktualisiert: 2026-12-14
 - Der Maximum Drawdown ist die Differenz zwischen dem globalen Maximum der Equity-Kurve und dem globalen Minimum danach; das Minimum muss zeitlich später liegen.
 - In Prozent ist der Nenner die Equity an der High Watermark und der Zähler der Equity-Verlust seit diesem Stand.
 - Der Drawdown zur Zeit t ist der Abstand zwischen dem High-Water-Mark des Vermögenspfads, dem Maximum von Beginn bis t−1, und dem aktuellen Vermögen.
+- Ein Drawdown umfasst Verlusttrades und Buchverluste, die allein dadurch entstehen, dass offene Positionen an Wert verlieren.
+- Der Peak-to-Trough-Drawdown ist der maximale Drawdown vom höchsten Equity-Hoch zum tiefsten Equity-Tief, bevor ein neues Equity-Hoch erreicht wird.
+- Der größte erwartete Equity-Rückgang, LEED, ist der größte Equity-Rückgang, den man zu ertragen bereit ist.
 
 ## Kernaussagen
 
@@ -158,6 +161,18 @@ aktualisiert: 2026-12-14
 - In Bicksler-Thorp Fall I hat der höchste Anteil den größten Vermögensrückfall. In Fall II wird der schlechteste Pfad beim Verschwinden des Vermögens abgebrochen, und aggressive Strategien gehen schnell bankrott.
 - Bei langfristigen Positionen ist ein Rückgang um 50 Prozent oder mehr, der den Großteil der Buchgewinne auslöscht, eine häufige Entwicklung, und wenige haben genug Überzeugung, weiterzuhalten.
 - Solche Drawdowns markieren oft das Ende von Aufwärtstrends.
+- In Tharps Definition einer Low-Risk-Idee ist das Risiko der maximale Peak-to-Trough-Drawdown. Das Verhältnis der Gesamtrendite zu diesem Drawdown muss eines sein, mit dem man leben kann.
+- Tom Basso persönlich: größter erträglicher Peak-to-Trough-Drawdown etwa 25 Prozent. Der maximale Verlust in einem Jahr soll etwa 20 Prozent sein, etwa die Hälfte des möglichen Gewinns bei einem Ziel von 20 bis 40 Prozent.
+- Für die Kundenprogramme ist das Ziel 20 Prozent Rendite bei 10 Prozent Drawdown. Ein Drawdown über 15 Prozent oder länger als ein Jahr ist tödlich, viele Kunden würden kündigen.
+- Worst-Case-Drawdowns setzt er mit 25 Prozent an. Ein Jahr mit mehr als 40 Prozent Rendite lag außerhalb der Extreme und führte dazu, das Risiko zu senken, damit der schlimmste Fall auf der Unterseite nicht eintreten kann.
+- Ein Redner in Malaysia war 1994 etwa 76 Prozent im Plus bei nur 10 Prozent Drawdown.
+- Bei etwa 100.000 Dollar Kapital und etwa 50.000 Dollar Lebensbedarf macht ein Drawdown von 30 Prozent, der durchaus möglich ist, die Lage sehr dünn.
+- Ein kurzfristiges System für Konsolidierungen neben einem großen Trendfolgesystem soll die Wirkung der Drawdowns mildern, die das Trendsystem in trendlosen Phasen erzeugt, oder in diesen Phasen sogar insgesamt Gewinn bringen.
+- Langfristig sind auf einer einzelnen Position große Schwankungen des Eigenkapitals möglich. In der Position sind ziemlich ausgedehnte Equity-Schwankungen durchzustehen, auch wenn sich etwas bauen lässt, das sie verkleinert.
+- Verluste bis 20 Prozent brauchen nur einen mäßig größeren Gewinn, nicht mehr als 25 Prozent größer, um wieder auf den Ausgang zurückzukommen. Ein Drawdown von 40 Prozent braucht 66,7 Prozent Gewinn, einer von 50 Prozent braucht 100 Prozent. Jenseits von 50 Prozent werden riesige, unwahrscheinliche Gewinne nötig. Wer zu viel riskiert und verliert, hat nur eine sehr geringe Chance auf volle Erholung.
+- Trader 3 hat nach dem Text weniger ausgedehnte Drawdown-Phasen als der Vergleich, während das Volumen des möglichen Tagesgewinns ähnlich wirkt.
+- Im Chance-Risiko-Verhältnis nach der Jahresmethode steht der maximale Peak-to-Trough-Drawdown im Nenner unter der durchschnittlichen Jahresrendite. Ein Verhältnis über drei ist ausgezeichnet.
+- Ein System mit großen Gewinnen und einem maximalen Drawdown von null existiert nicht.
 
 ## Funktionsweise
 
@@ -214,6 +229,10 @@ aktualisiert: 2026-12-14
 - Voller Kelly ist durch Drawdowns gekennzeichnet, die für viele Anleger zu groß sind.
 - Bei Kelly-Brüchen über 1/2 treten große Drawdowns auf. Niedrigere Brüche können angebracht sein.
 - Ist das Szenario günstiger angesetzt als die Wirklichkeit, liegt der Einsatz über dem Kelly-Bruch und das Risiko steigt bei gleichzeitig geringerer Rendite.
+- Eine unpassende Positionsgröße führt zum Ruin, ob das als Verlust von 50 Prozent des Kapitals oder als Totalverlust definiert wird.
+- Channel-Breakout-Systeme erzeugen tendenziell große Drawdowns. Das ist eine Funktion der verwendeten Stopgröße.
+- Dient ein weiterer Channel-Breakout, auch ein kleinerer, als Ausstieg, kann trotzdem viel Gewinn zurückgegeben werden. Das ist eher ein Problem des Ausstiegs als des Einstiegs.
+- Die meisten Drawdown-Probleme und der große Kapitalbedarf von Breakout-Systemen lassen sich nach dem Text durch Marktauswahl und eine sorgfältige Wahl von Stops und Ausstiegen lösen.
 
 ## Beispiele
 
@@ -256,6 +275,22 @@ aktualisiert: 2026-12-14
 - 2008 rallyte Apple auf 202 Dollar und fiel auf 115 Dollar. Bei tausend Aktien ist das ein Drawdown von 87.000 Dollar.
 - 2009 erholte sich Apple auf 192 Dollar und fiel auf 78 Dollar, unter das vorherige Tief. Der Drawdown liegt über 50 Prozent.
 - Der Aufwärtstrend von Apple sieht im Rückblick großartig aus, führte aber durch mehrere Drawdowns, von denen einige 50 Prozent überstiegen, bevor die Aktie 2012 von ihrem Hoch als damals höchstkapitalisiertes börsennotiertes Unternehmen der Welt einbrach.
+- Maricopa Asset Management erreichte über fünf Jahre eine Durchschnittsrendite von besser als 40 Prozent im Jahr und hatte kaum einen Verlustmonat.
+- Ray Kelly erreichte über acht Jahre eine zusammengesetzte Jahresrendite von 40 Prozent oder besser und hatte in diesem Zeitraum nur zwei Verlustmonate.
+- Im Murmelspiel mit konstant 1,0 Prozent des aktuellen Eigenkapitals je Trade betrug der Peak-to-Trough-Drawdown über 60 Versuche 12,3 Prozent, bei einer Rendite von 40,1 Prozent. Es gab drei wesentliche Verlustserien von 5, 6 und 10 Trades.
+- Dieselbe Einsatzhöhe von 1,0 Prozent gegen den Erwartungswert gesetzt führt zu einem Verlust von 37 Prozent des Startkapitals, obwohl man in 64 Prozent der Fälle richtig liegt und eine Gewinnserie von 10 Trades vorkommt.
+- In Ralph Vinces Spiel mit positivem Erwartungswert verloren 95 Prozent von 40 Doktoren, wegen Psychologie und schlechtem Position Sizing. Drei Verluste zu je 100 Dollar bringen das Konto auf 700 Dollar. Die nächste Wette von 300 Dollar, aus der Spielerfehlannahme, jetzt sei ein Gewinn fällig, endet bei 400 Dollar. Für den Ausgleich sind 150 Prozent nötig.
+- Die Chance von vier Verlusten in Folge ist 0,0256 und trotzdem in einem Spiel mit 100 Versuchen nahezu sicher mindestens einmal. Wer mit 250 Dollar startet und dreimal verliert, verliert 750 Dollar und steht bei 250 Dollar. Für den Ausgleich sind 300 Prozent nötig, und das gelingt wahrscheinlich nicht vor dem Bankrott.
+- Ein schwarzer Schneeball, der größer ist als die Mauer, zerstört die Mauer, egal wie günstig das Verhältnis von weißem zu schwarzem Schnee ist.
+- Beim Modell ein Kontrakt je festem Betrag auf dem 55/21-System muss man bei 30.000 Dollar einen Drawdown von 80 Prozent aushalten und braucht mindestens 70.000 Dollar, um einen Drawdown von 50 Prozent zu vermeiden. Bei einem Kontrakt je 20.000 Dollar bricht das System zusammen.
+- Das beste Verhältnis von Gewinn zu Risiko im Prozent-Risiko-Test liegt bei etwa 25 Prozent Risiko je Position und verlangt einen Drawdown von 84 Prozent.
+- Im Dow-30-Test, Januar 1992 bis Juni 1997, eine Million Dollar und dieselben Signale, war der maximale Drawdown über 5,5 Jahre bei 100 Aktien je Signal 0,75 Prozent.
+- Beim Fixed-Amount-Modell mit 100 Aktien je 100.000 Dollar Equity betrug der maximale Drawdown 7,13 Prozent.
+- Bei 3 Prozent Equal Leverage betrug der maximale Drawdown 3,72 Prozent, bei 1 Prozent Risiko 14,14 Prozent und bei 0,5 Prozent Volatilität 16,61 Prozent.
+- Im 55/21-System erzeugen 2 Prozent Volatilitätsallokation jährliche Drawdowns von 69 bis 86 Prozent.
+- Bei 2,5 Prozent Volatilitätsallokation, wo das beste Chance-Risiko-Verhältnis liegt, beträgt der Drawdown 86 Prozent.
+- Kaufman: bei 40 Prozent Rendite und einer Standardabweichung der Drawdowns von 10 Prozent besteht je Jahr eine Chance von 16 Prozent auf einen Drawdown von 10 Prozent, von 2,5 Prozent auf 20 Prozent und von 0,5 Prozent auf 30 Prozent, sofern die Renditen normalverteilt sind.
+- Gallacher setzt den erträglichen LEED vielleicht auf 25 oder auf 50 Prozent und verlangt, ihn als morgen eintretend anzunehmen. Die Mindesthandelsbeträge je Rohstoff sollen einen Drawdown von 50 Prozent vermeiden.
 
 ## Unterschiedliche Quellenpositionen
 

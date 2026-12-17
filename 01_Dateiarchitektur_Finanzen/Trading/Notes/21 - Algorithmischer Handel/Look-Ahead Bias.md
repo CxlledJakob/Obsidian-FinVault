@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Look-Ahead Bias
@@ -22,6 +22,7 @@ aktualisiert: 2026-12-14
 - In diesem Kapitel heißt Look-ahead Bias, dass das Backtest-Programm die Preise von morgen benutzt, um die Handelssignale von heute zu bestimmen.
 - Look-ahead Bias, auch Leakage of Future Information genannt, liegt im historischen Test vor, wenn Information als bekannt gilt, die zum unterstellten Signalzeitpunkt nicht wirklich verfügbar war.
 - In der Kritik der Fallstudie heißt Look-ahead Bias auch Leck zukünftiger Information und liegt vor, wenn eine Regelstudie Information unterstellt, die beim Ein- oder Ausstieg der Marktposition noch nicht wirklich verfügbar ist.
+- Ein postdiktiver Fehler liegt vor, wenn im Test Information verwendet wird, die erst im Nachhinein verfügbar wäre.
 
 ## Kernaussagen
 
@@ -82,6 +83,12 @@ aktualisiert: 2026-12-14
 - Ritters Versuch nutzt einen Zufallsschock statt einer Schätzung der üblichen Bewegung von T nach t, nur 2-Dollar-Wetten und eine kleine Stichprobe.
 - Im Sommer 1980 wurden die Daten bei t minus 2 Minuten aufgenommen und bis zum Wettende nachgeführt; viele Systemwetten von t minus 2 Minuten waren bei t keine Systemwetten mehr, hatten aber alle noch eine Regressionserwartung über eins.
 - In Santa Anita endet das Wetten exakt zur Postzeit mit dem Abschalten der Totalisatoren; in Exhibition Park endet es beim Einlaufen in die Startbox, zwei oder drei Minuten nach der Postzeit.
+- Dieser Fehler ist beim Testen von Systemen sehr häufig und leicht zu machen.
+- In mancher Software kann man, wenn man nicht aufpasst, die Daten von heute im Test verwenden. Das ist immer ein postdiktiver Fehler.
+- Den heutigen Schluss zu benutzen, um vorherzusagen, was die Preise heute tun, ist ein postdiktiver Fehler.
+- Weil die höchsten Preise in den Daten fast immer von niedrigeren Preisen gefolgt werden, lassen sich hohe Preise in eine Regel schmuggeln, die dann großartig funktioniert, aber nur im Nachhinein.
+- Sind die Testergebnisse zu gut, um wahr zu sein, sind sie es wahrscheinlich, und sie kommen dann durch postdiktive Fehler.
+- Wer den heutigen Schluss in die Analyse einbezieht, schneidet im Test wahrscheinlich sehr gut ab, besonders wenn der Ausstieg vor dem Schluss liegt.
 
 ## Funktionsweise
 

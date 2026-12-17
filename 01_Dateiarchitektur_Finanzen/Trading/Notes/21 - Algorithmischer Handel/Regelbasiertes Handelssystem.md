@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Regelbasiertes Handelssystem
@@ -29,6 +29,8 @@ aktualisiert: 2026-12-15
 - Quantitatives Trading, auch algorithmisches Trading, handelt Wertpapiere strikt nach den Kauf- und Verkaufsentscheidungen von Computeralgorithmen.
 - Die Algorithmen entwerfen und gegebenenfalls programmieren die Trader selbst, anhand der historischen Performance der kodierten Strategie, geprüft an historischen Finanzdaten.
 - Mechanische Trader nutzen streng definierte Systeme mit sehr wenig Raum für persönliches Urteil. Diskretionäre Trader nutzen Systeme mit viel Raum für persönliche Entscheidungen.
+- Ein System ist ein Satz Regeln für das Trading.
+- Ein vollständiges System hat typischerweise Setup-Bedingungen, ein Einstiegssignal, einen Worst-Case-Disaster-Stop zum Kapitalerhalt, einen Gewinnausstieg und einen Positionsgrößenalgorithmus.
 
 ## Kernaussagen
 
@@ -343,6 +345,15 @@ aktualisiert: 2026-12-15
 - Geldmanagement kann ein gutes System ausnutzen und ein schlechtes nicht retten. Voraussetzung ist ein positiver mathematischer Erwartungswert.
 - Sobald das System arbeitet, wird es nicht mehr verändert. Wer weiter basteln will, baut ein zweites System.
 - Ein frühes System des späteren Fondsmanagers verlangte mindestens 200.000 Dollar und war deshalb erst handelbar, als andere das Kapital gaben.
+- Kapitel 4 stellt die kritischen Aufgaben vor, die nötig sind, um ein System zu entwickeln, das zur Person passt. Es steht für Jahre der Arbeit darüber, wie die besten Trader und Investoren ihre Forschung genau betreiben.
+- Die Zielfragen setzen die Grenzen, innerhalb derer das System entworfen werden muss.
+- Wer den Fragebogen nicht zu seiner Zufriedenheit abgeschlossen hat, ist nicht bereit zu handeln. Danach muss das System noch zu den selbst entwickelten Kriterien passen.
+- Teil II soll helfen, das System zu konzipieren und das Fundament zu bauen. Kapitel 5 gibt einen Überblick über Konzepte, zu denen sehr kundige Leute beigetragen haben. Man kann eines oder mehrere übernehmen.
+- Tharps Schätzung ist, dass weniger als 20 Prozent der Leute, die Märkte handeln, ein System haben, das ihren Handel oder ihre Anlage leitet. Von diesen nutzen die meisten nur vordefinierte Indikatoren. Sehr wenige verstehen das Konzept hinter ihrem System.
+- Das Konzept, das zur Persönlichkeit passt, ist das, mit dem man den meisten Erfolg hat. Es muss gründlich verstanden sein, bevor daraus ein System entwickelt wird.
+- Je besser man das gehandelte Konzept versteht und wie es sich unter allen Arten von Marktbedingungen verhalten kann, desto weniger historische Tests sind nötig.
+- Jedes Konzept ist handelbar, solange der Erwartungswert positiv ist. Diese Annahme trägt das Denken über Systeme.
+- Fast alle später im Buch vorgestellten Systemmodelle funktionieren wegen der Trendfolge.
 
 ## Funktionsweise
 
@@ -405,6 +416,11 @@ aktualisiert: 2026-12-15
 - Preis, Volumen, Sentiment und Zeit sind konzeptionell unabhängig, lassen sich quantifizieren und addieren und sollen so stärkere Kauf- oder Verkaufssignale geben.
 - Die Wyckoff-Methode verbindet rechtshemisphärische visuelle Chartmuster mit linkshemisphärischer Rechnung: Schemata für Akkumulation plus neun Kauf-Tests und Schemata für Distribution plus neun Verkaufs-Tests.
 - Der Primary Trend Projector ist vergleichsweise einfach und mechanisch; das umfassende Decision-Support-System ist komplex.
+- Das Modell der Systementwicklung hat zwölf Schritte: Bestandsaufnahme, offener Geist und Marktinformation, Ziele, Zeithorizont, die besten historischen Moves und ihre Gemeinsamkeiten, das Konzept und seine objektive Messung, Stops und Transaktionskosten, Gewinnausstiege und Erwartungswert, als Alternative die Suche nach sehr großen Belohnungen, Optimieren über die Positionsgröße, Verbesserung des Systems und mentale Planung des schlimmsten Falls.
+- Das System muss zur Person passen: Fertigkeiten, Temperament, Zeit, Mittel, Stärken und Schwächen. Ohne diese Bestandsaufnahme lässt sich keine passende Methode entwickeln.
+- Man handelt nicht die Märkte, sondern die eigenen Überzeugungen über die Märkte.
+- Ein gutes System arbeitet in vielen verschiedenen Märkten. Marktforschung läuft fort, weil sich die Märkte mit den Teilnehmern ändern.
+- Das System ist vollständig, wenn für jede durchdachte Katastrophe die Handlungen festgelegt und geprobt sind.
 
 ## Voraussetzungen
 
@@ -415,6 +431,8 @@ aktualisiert: 2026-12-15
 - Man braucht mindestens ein unzweideutiges mechanisches System: Granville stellte die Dow-Theorie des Primärtrends voran, Ned Davis den 200-Tage-Durchschnitt der großen Indizes.
 - Der Autor misstraut dem bauchgesteuerten Vorgehen ohne System ebenso wie der automatischen Black Box, die Datenmengen oft uninformiert verarbeitet.
 - Wer das Modell zum nondiskretionären Ende schieben will, soll Kirkpatrick und Dahlquist, Kapitel 22, System Design and Testing, konsultieren.
+- Zur Bestandsaufnahme gehören Computerfertigkeit oder die Mittel, jemanden dafür zu holen, die Höhe des Kapitals und des Risikokapitals, die Toleranz für Verluste, die Mathematik und die Zeit.
+- Gehandelt wird mit eigenem oder mit fremdem Geld. Bei fremdem Geld kommt die Psychologie der Geldgeber zur eigenen hinzu.
 
 ## Anwendung im Trading
 
@@ -483,6 +501,9 @@ aktualisiert: 2026-12-15
 - Das Trade Apgar ist für ein System gebaut, „false breakout with a divergence“, zum Shorten „divergence with a false breakout“. Jedes andere System braucht einen anderen Test.
 - Weitere genannte Strategien sind „fading an extreme“ und „pullback to value“. Die Liste der Ausstiegstaktiken ist länger als die der Handelsstrategien.
 - Liegt die Equity-Kurve im Abwärtstrend, kann das System schuld sein oder das Risikomanagement oder die Disziplin; die Ursache ist zu finden und zu beheben.
+- Das Klären der Ziele soll 20 bis 50 Prozent der Zeit beim Systementwurf einnehmen. Die meisten ignorieren diese Aufgabe oder geben ihr nur wenige Minuten. Wer die Fragen an Tom Basso nur in 15 bis 30 Minuten beantwortet, macht keine ausreichende Arbeit.
+- Computer Analysis of the Futures Market von Charles LeBeau und David Lucas gehört zu den besten Büchern über den systematischen Prozess, ein Handelssystem zu entwickeln.
+- Bei Vollzeitjob passt ein langfristiges System mit etwa einer halben Stunde Schlussdaten am Abend und Stop-Orders an den Broker für den nächsten Tag.
 
 ## Risiken und Grenzen
 
@@ -517,6 +538,7 @@ aktualisiert: 2026-12-15
 - Für den Trader hat der Gebrauch der Charts Vorrang vor den bloßen Daten darin, auch bei Point-and-Figure-Charts.
 - Behavioral-Finance-Modelle sollen die Vielzahl der Indikatoren auf eine handhabbare Zahl eindampfen und Systeme meiden, die im Backtest glänzen und live explodieren.
 - Zu den offenen Spannungen gehören mechanisch gegen urteilend, Setup gegen Trigger gegen Follow-through, rechtes Großbild gegen linke Analyse und das Lebenszyklusmodell gegen Data-Mining.
+- Viele käufliche Systeme haben nicht alle diese fünf Bestandteile.
 
 ## Beispiele
 
@@ -557,6 +579,8 @@ aktualisiert: 2026-12-15
 - Die A-, B- und C-Linien des Harvard Economic Service erschienen in wöchentlichen Briefen vom 3. Januar 1922 bis zum 26. Dezember 1931 und danach bis 1939 in größeren Abständen in The Review of Economic Statistics.
 - Der Independence Fund of North America, Inc. bot 1939 einen Investment Timing Service mit einer einzigen zusammengesetzten Indexlinie an.
 - Eine der Strategien ist ohne Unterbrechung in Small Stocks von Anfang 1942 bis zum ersten Quartal 1952, vom vierten Quartal 1963 bis zum zweiten Quartal 1974 und erneut ab dem dritten Quartal 1980.
+- Tom Basso ist der mechanischste Händler, den Tharp getroffen hat. Alles in seinem Büro ist computerisiert, und selbst die Orders gehen per computergeneriertem Fax an den Broker. Er handelt zwei computerisierte Trendfolgesysteme.
+- LeBeau will die besten verfügbaren Werkzeuge nutzen. Fundamentalist oder Techniker zu sein, ist eine unnötige Entweder-oder-Entscheidung. Zwei oder mehr gute Ideen zusammen sind besser als nur eine.
 
 ## Unterschiedliche Quellenpositionen
 

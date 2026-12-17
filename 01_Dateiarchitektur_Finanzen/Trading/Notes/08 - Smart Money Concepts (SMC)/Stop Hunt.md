@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Stop Hunt
@@ -47,6 +47,10 @@ aktualisiert: 2026-12-15
 - Manche verzichten auf Stops, weil sie glauben, die Specialists bewegten den Markt so, dass ihre Stops ausgeführt werden.
 - Das geschieht nur in Aktien mit sehr dünnem Markt, in flauen professionellen Märkten oder wenn viele Stops um dieselben Niveaus gebündelt sind, sodass es sich für die Floor-Trader lohnt, diese Stops zu jagen.
 - In lebhaften Aktien mit großem Handelsvolumen ist diese Jagd kein Grund, auf Stops zu verzichten.
+- Stops in der Nähe jüngster Unterstützung oder jüngsten Widerstands haben das Problem, dass jeder weiß, wo sie liegen. Märkte stürmen oft in die Gegenrichtung, füllen alle diese Stop-Orders und kehren danach still in Trendrichtung zurück.
+- Der Schutzstop kann auf ein Niveau gelegt werden, das für den Markt nicht logisch ist und trotzdem jenseits des Rauschens liegt.
+- Dollarstops sind schlecht vorhersagbar. Die meisten Leute erraten den Einstieg nicht und damit auch nicht, dass der Stop 1.500 oder 1.000 Dollar entfernt liegt.
+- Wirken Unterstützungs- und Widerstandsstops zu offensichtlich, kann eine Konstante addiert werden: Stop an der Unterstützung unter dem Einstieg plus eine Konstante.
 
 ## Funktionsweise
 

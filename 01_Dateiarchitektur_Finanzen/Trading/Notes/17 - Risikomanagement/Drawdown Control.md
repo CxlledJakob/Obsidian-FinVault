@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Drawdown Control
@@ -19,6 +19,8 @@ aktualisiert: 2026-12-14
 ## Kurzdefinition
 
 - Das Drawdown-Maß für einen Abschlagsfaktor b zwischen 0 und 1 ist die Wahrscheinlichkeit, dass das Vermögen in jeder Periode auf höchstens das b-fache des Vermögens der Vorperiode fällt.
+- Ein Drawdown ist ein Rückgang des Kontowerts durch Verlusttrades oder durch Buchverluste, die entstehen, weil offene Positionen an Wert verlieren.
+- Offene Positionen werden über Marked to Market gutgeschrieben oder belastet, auf Basis des Schlusskurses dieser Position am Tag.
 
 ## Kernaussagen
 
@@ -191,6 +193,12 @@ aktualisiert: 2026-12-14
 - Steigt das Risiko, sinkt die Leistungsfähigkeit. Dieselbe Balanceaufgabe ist auf dem Tisch für 10 Dollar machbar und zwischen zwei Dächern für 1.000 Dollar nicht, weil der Sturz dann tödlich wäre. Anfänger verdienen auf kleiner Größe, erhöhen sie und verlieren, weil sie steif und weniger beweglich werden.
 - Ein institutioneller Manager setzt je Trader einen maximalen Monats-Drawdown. Wird er erreicht, ruht die Handelserlaubnis für den Rest des Monats. Das bricht die Verlustserie von außen. Private Trader müssen sich diese Pause selbst auferlegen. Die meisten können eine Verlustserie nicht beenden, bevor es zu spät ist.
 - Nahe am 6-Prozent-Limit kann ein offener Trade mit Gewinn geschlossen oder ein Stop enger gezogen werden, um Risiko freizumachen. Der Stop darf dabei nicht zu eng werden.
+- Kaufman kontrolliert das Worst-Case-Risiko über die Standardabweichung des Risikos auf dem gewählten Hebel. Bei 40 Prozent Rendite und 10 Prozent als einer Standardabweichung der Drawdowns besteht in einem Jahr eine Chance von 16 Prozent auf 10 Prozent Drawdown, von 2,5 Prozent auf 20 Prozent und von 0,5 Prozent auf 30 Prozent.
+- Diese Chancen setzen normalverteilte Renditen voraus. 68 Prozent der Variabilität liegen zwischen plus und minus einer Standardabweichung, 95 Prozent zwischen plus und minus zwei, 99 Prozent zwischen plus und minus drei.
+- Kaufman nimmt für diese Chancen an, dass die Renditen normalverteilt sind. Weil die Marktpreise nicht normalverteilt sind, müssen die Renditen es nicht sein.
+- Wer bei einem Verlust von 20 Prozent oder mehr in ernste Schwierigkeiten gerät, soll nach Kaufman nur einen Teil der zugeteilten Mittel handeln.
+- Gallacher legt den größten erwarteten Equity-Rückgang fest, den man erträgt, vielleicht 25 oder 50 Prozent, und verlangt, diesen LEED als morgen eintretend anzunehmen.
+- Aus Systemerwartung und Verteilung der Tagesranges leitet Gallacher Mindesthandelsbeträge je Rohstoff ab, damit kein Drawdown von 50 Prozent eintritt.
 
 ## Risiken und Grenzen
 
@@ -204,6 +212,14 @@ aktualisiert: 2026-12-14
 - Die wachstumsoptimale Politik erreicht jedes vorgegebene Ziel in minimaler erwarteter Zeit und maximiert damit in diesem Sinn die erwartete Rendite, lässt aber einen Shortfall der Größe l mit der Gegenwahrscheinlichkeit 1 minus der Erfolgswahrscheinlichkeit zu. Weil diese Wahrscheinlichkeit vom Benchmark unabhängig ist, gibt sie dem aktiven Manager keinen Anhalt für die Wahl des Benchmarks.
 - Der Nachteil langfristigen Tradings oder Investierens ist, dass Drawdowns unerträglich schwer werden können.
 - Große Trends sehen auf langfristigen Charts klar aus, wirken in Echtzeit aber unsicher, besonders wenn die Aktie in einen Drawdown läuft.
+- Die 50-Jahre-Regel: Deiche am Mississippi schützen vor dem größten Hochwasser der letzten 50 Jahre. Das Wasser steigt darüber, aber selten, vielleicht einmal im Leben. Ebenso können extreme Preisbewegungen ein sorgfältig gebautes System einmal im Leben auslöschen.
+- Sicherheit hängt direkt von der Eigenkapitalhöhe und dem riskierten Hebel ab. Wächst das Kapital, wird es sicherer, wenn man diversifiziert und den Hebel senkt. Weiteres Hebeln der Gewinne riskiert den Totalverlust.
+- Das Risiko steigt mit der Exposure und mit der Zeit. Je länger man handelt, desto größer die Chance auf einen gewaltigen Preisschock.
+- Wer eine Einheit mit allem Geld der Welt handelt, kann nach Gallacher schließlich alles verlieren. Das gilt wahrscheinlich für die meisten Trader, nicht für alle.
+- N Positionen über ein Jahr zu handeln entspricht beim möglichen Equity-Drawdown dem Handel einer Position über N Jahre.
+- Der Stop ist nur der Preis, zu dem der Broker verkaufen soll, und garantiert diesen Preis nicht. Drei Prozent Risiko können je nach Stop eine oder 30 Einheiten sein.
+- Ein Kontrakt mit 500 Dollar Risiko ist deutlich weniger riskant als zwei Kontrakte mit je 250 Dollar Risiko. Deshalb empfiehlt Tharp bei engen Stops das Prozent-Volatilitätsmodell.
+- Ein System, das den Markt perfekt folgt, immer recht hat, große Gewinne macht und einen Drawdown von null hat, existiert nicht.
 
 ## Beispiele
 
@@ -221,6 +237,8 @@ aktualisiert: 2026-12-14
 - Vom 1. Juli 1999 bis 30. Juni 2009 beträgt der maximale Drawdown der kombinierten DPT-Strategien 12,99 Prozent, gegen 50,80 Prozent beim S&P 500, 54,24 Prozent bei EAFE, 23,77 Prozent bei der 30-jährigen Anleihe, 54,50 Prozent beim AIG-Rohstoffindex und 61,03 Prozent beim GS-Rohstoffindex.
 - Beim kapitalisierungsgewichteten Index sind die besten Zeitabschnitte viel größer als bei DPT, die schlechtesten Abwärtsabschnitte dagegen bei DPT deutlich besser.
 - Das Verhältnis Rendite zu maximalem Drawdown liegt Juli 1999 bis Juni 2009 bei 0,61 für DEO und bei 0,90 für PUI.
+- Eine Volatilitätsallokation von 2 Prozent im 55/21-System erzeugt Gewinne von 67 bis 86 Prozent je Jahr und Drawdowns von 69 bis 86 Prozent je Jahr. Je nach Ziel liegt die Allokation eher zwischen 0,5 und 1,0 Prozent je Position.
+- Das beste Chance-Risiko-Verhältnis dieses Systems bei 2,5 Prozent hat einen Drawdown von 86 Prozent, den wenige ertragen.
 
 ## Unterschiedliche Quellenpositionen
 

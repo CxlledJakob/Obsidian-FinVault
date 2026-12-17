@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Holding Period
@@ -206,6 +206,8 @@ aktualisiert: 2026-12-14
 
 ## Anwendung im Trading
 
+- Wer einen Vollzeitjob hat, kann ein langfristiges System nutzen, das abends etwa eine halbe Stunde Schlussdaten braucht. Die Stop-Orders gehen für den nächsten Tag an den Broker. Viele Profis, die den ganzen Tag an den Märkten sind, nutzen trotzdem langfristige Systeme nur mit Tagesschlussdaten.
+- Kurzfristig begrenzt die Zeit die Gewinne. Langfristig kann ein Trade theoretisch eine unendliche Gewinnchance haben, und ein oder zwei Trades können das ganze Jahr tragen.
 
 ## Regeln und Kriterien
 
@@ -229,12 +231,18 @@ aktualisiert: 2026-12-14
 - Handelt eine Strategie nur wenige Male im Jahr, wird ihre Sharpe Ratio kaum hoch sein. Sie kann Teil eines Mehrstrategien-Geschäfts sein und scheidet als Hauptgewinnzentrum aus.
 - Eine Mean-Reversal-Position über die Haltedauer oder eine Gewinnobergrenze zu schließen ist deutlich sinnvoller als über einen Stop-Loss, weil der Stop oft den schlechtesten Zeitpunkt trifft. Ausnahme ist ein plötzlicher Wechsel in ein Momentum-Regime wegen jüngster Nachrichten.
 - Wer in mehr als einem Zeitrahmen arbeitet, sollte diese Trades in verschiedenen Konten führen, um die Leistung je Zeitrahmen zu bewerten.
+- Ein sehr langfristiger Blick ändert das Portfolio wahrscheinlich nur einmal im Quartal.
+- Beim Aktienhändler oder langfristigen Futurehändler dauern die Positionen 1 bis 6 Monate.
+- Kürzerfristiger Handel reicht vom Daytrading bis zum Swingtrading von 1 bis 3 Tagen. Ein Swingtrader kann mehrere Trades am Tag machen, keiner länger als ein oder zwei Tage.
+- Der Daytrader macht drei bis zehn Trades am Tag und ist zum Marktschluss immer draußen. Im Daytrading gibt es kein Übernachtrisiko, deshalb ist selbst in großen Märkten wenig oder keine Margin nötig.
+- Beim Test der Einstiegszuverlässigkeit werden eine Stunde, das Tagesende und 1, 2, 5, 10 und 20 Tage geprüft. Besser als der Zufall zeigt sich vor allem in den Spannen von 1 bis 5 Tagen.
 
 ## Risiken und Grenzen
 
 - Ist die Halbwertszeit sehr lang, lassen sich in einem gegebenen Zeitraum nur wenige Round-Trips abschließen, und die Strategie ist wenig profitabel.
 - Bei kurzfristigen Strategien wie dem AUD-CAD-Beispiel mit ungleichem Hedge ist die Wirkung der Rollover-Zinsen meist nicht groß; Overnight-Strategien müssen sie in den Backtest nehmen.
 - Lange Lookbacks und Haltedauern ergeben wenige unabhängige Signale und damit eine niedrigere Sharpe Ratio.
+- Wer eine gute langfristige Gelegenheit verpasst, kann aus einem Gewinnjahr ein Verlustjahr machen. Langfristige Trades sind selten.
 
 ## Beispiele
 
@@ -260,6 +268,7 @@ aktualisiert: 2026-12-14
 - Die beste Equity-Kurve nutzt ein Optimierungsfenster von 50 Tagen: 37,93 Prozent Brutto-Gesamtrendite über sechs Monate bei 89 Roundtrips, gegen 15,77 Prozent Buy-and-hold auf GS mit 14 Prozent Drawdown. Die beste einzelne Routine, Haltedauer 10 Tage auf der 1-Prozent-Regel, kam auf 18,55 Prozent brutto. Die Länge des Fensters selbst wäre optimierbar gewesen und wurde ausgelassen.
 - Bei SpikeTrade.com dauern die meisten Trades wenige Tage. Manche Mitglieder halten Wochen und sogar Monate, andere springen innerhalb von Stunden hinein und heraus.
 - Daytrading heißt, Trades innerhalb einer einzigen Marktsession zu eröffnen und zu schließen.
+- Der kurzfristige Devisenhändler hielt keinen Trade länger als ein oder zwei Tage und machte etwa sechs Trades täglich.
 
 ## Unterschiedliche Quellenpositionen
 

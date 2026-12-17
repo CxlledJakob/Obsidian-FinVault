@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Geduld
@@ -246,6 +246,13 @@ aktualisiert: 2026-12-15
 - Die Fähigkeit, beiseitezutreten, wurde mit der Zeit wertvoller.
 - Die Analogie von General und Armee erinnert daran, dass vor dem nächsten Vorstoß gewartet wird, bis die Truppe geruht hat, Nachschub und Reserven eingetroffen sind und die Gewinne gefestigt sind.
 - Sagt der Markt nichts, wird kein Trade erzwungen; besser weggehen, als am Monitor zu sitzen und ängstlich darauf zu warten, dass etwas geschieht.
+- Der Hauptnachteil des langfristigen Handels ist, dass man geduldig sein muss. Gelegenheiten sind selten, also ist auf sie zu warten.
+- In der Position muss man ziemlich große Schwankungen des Eigenkapitals durchstehen und die Geduld haben, sie auszusitzen. Etwas lässt sich so bauen, dass diese Schwankungen kleiner werden.
+- Die meisten Leute geben ein System auf, das zu oft falsch liegt. Im Beispiel mit 25 Prozent Treffern geben sie typischerweise nach drei oder vier Verlusten auf.
+- Wer große R-Multiples sucht, muss bereit sein, den anfänglichen Stop stehen zu lassen, auch wenn ein Gewinn entwischt.
+- Je weniger Trades, vorausgesetzt man hat die Geduld dazu, desto weniger Transaktionskosten und desto leichter ein Gewinn.
+- Der Trendfolger muss bereit sein, in den langen nicht trendenden Phasen zu handeln, damit der große Trend nicht verpasst wird. Mehrfache Sägezähne verleiten dazu, die Strategie aufzugeben.
+- Mit dem fundamentalen Szenario ist Geduld nötig. Wochen oder Monate können vergehen, bis eine richtige Fundamentalprognose genutzt wird. Zu frühes Handeln kann sie in einen Verlusttrade drehen. Das Ziel ist nicht, als Erster die richtige Prognose zu haben.
 
 ## Funktionsweise
 
@@ -272,6 +279,7 @@ aktualisiert: 2026-12-15
 - Wer sich auf nur eine oder zwei Arten von Setups sehr hoher Wahrscheinlichkeit spezialisiert, hat weniger Setups, aber wie Spezialisten in anderen Geschäften eine gute Chance auf größeren Erfolg.
 - Wer geduldiger und fokussierter werden will, nimmt ein Meditationstraining auf oder arbeitet mit jungen Kindern, die ihm etwas bedeuten.
 - Veränderung beginnt mit neuer Erfahrung und wird durch Wiederholung gehalten. Eine Rolle, die das gewünschte Verhalten routinemäßig verlangt, macht diese Person zur eigenen.
+- In der Tabelle zum langfristigen Handel steht ausdrücklich, dass man geduldig sein muss, und dass ein oder zwei Trades das ganze Jahr profitabel machen können, ein verpasster guter Trade aber ein Gewinnjahr in ein Verlustjahr drehen kann.
 
 ## Regeln und Kriterien
 
@@ -377,6 +385,7 @@ aktualisiert: 2026-12-15
 - Tägliche Kommentatoren frohlocken bei Rallyes und Rekorden und beklagen Rücksetzer, sodass aufwärts als die einzige vernünftige Richtung und Verkaufen oder Abseitsstehen als fast unpatriotisch erscheint.
 - Im langen Marktzyklus 1921 bis 1933 hätte ein Anleger Ende 1925 verkaufen, 1926 bis 1930 draußen bleiben und 1931 wieder kaufen können. Der erste Schritt erschien später als Fehlurteil, der letzte hatte höchst beunruhigende Folgen. Der richtige Zeitpunkt bleibt auch in kleineren Zyklen zweifelhaft.
 - Ein Daytrader, der überzeugt war, mit mehrtägigem Halten deutlich Geld zu machen, wurde in Echtzeit von Gegentrendbewegungen herausgeschüttelt, weil er auf den Tag geeicht war. Schlimmer mischte er die Zeitebenen und versuchte, verlierende Daytrades in längere Holds umzuwandeln, und handelte außerhalb der Nische mit Anfängergebnissen.
+- Es liegt in der menschlichen Natur, den Einstieg aufzuschieben und auf einen Rücksetzer zu warten, der vielleicht nie kommt. Wer in einem schon laufenden Markt mit großem fundamentalem Potenzial zögert, verpasst den Trade.
 
 ## Beispiele
 

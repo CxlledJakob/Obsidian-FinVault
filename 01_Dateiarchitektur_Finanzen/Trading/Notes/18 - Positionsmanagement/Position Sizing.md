@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Position Sizing
@@ -23,6 +23,12 @@ aktualisiert: 2026-12-15
 - Die maximale Positionsgröße ist das für das verfügbare Kontokapital erlaubte maximale Kapitalrisiko, geteilt durch das Kapitalrisiko je Einheit.
 - Die Positionsgröße ist die Zahl der gehandelten Einheiten, also Kontrakte, Aktien oder Lots.
 - Die Positionsgröße ist die Zahl der Handelseinheiten, also Kontrakte, Aktien oder Lots, für den Trade.
+- Tharp nennt Money Management im weiteren Buch Positionsgröße, damit der Begriff nicht mit seinen Ergebnissen verwechselt wird. Sie ist der Teil des Systems, der über den ganzen Trade die Frage beantwortet, wie viel.
+- Money Management, hier Position Sizing genannt, beantwortet während des ganzen Trades die Frage, wie viel: wie groß die Position zu jedem Zeitpunkt ist.
+- Es ist nicht der Systemteil, der festlegt, wie viel man in einem Trade verliert, nicht der Gewinnausstieg, nicht Diversifikation, nicht Risikokontrolle, nicht Risikovermeidung, nicht der Teil, der die Performance maximiert, und nicht der Teil, der sagt, worin investiert wird.
+- Beim Beantworten der Frage, wie viel, können diese Themen vorkommen, aber sie sind nicht der Position-Sizing-Algorithmus. Die Frage, wie viel, erklärt den größten Teil der Leistungsunterschiede professioneller Trader.
+- Position Sizing bestimmt, wie groß eine Position im Verlauf eines Trades wird. Die Algorithmen beruhen in den meisten Fällen auf dem aktuellen Eigenkapital.
+- Tharp benutzt Position Sizing statt Money Management, weil dieser Ausdruck auch fremdes Geld, Risikokontrolle, die privaten Finanzen, maximalen Gewinn und weiteres meint und keine gemeinsame Bedeutung mehr hat.
 
 ## Kernaussagen
 
@@ -332,6 +338,68 @@ aktualisiert: 2026-12-15
 - Das erste Mittel nach einer Phase, in der der Markt einen gebeutelt hat, ist, die Größe der Trades zu reduzieren; klein handeln, solange man lernt oder unter Stress steht.
 - Ein kühler Berufsspieler am Rennplatz setzt nicht den Großteil seines Geldes auf ein einzelnes Rennen und nicht einmal an einem einzigen Tag.
 - Verlierer steigern die Größe immer weiter und überschreiten die Linie zwischen einem Geschäftsrisiko, das mehrere Fehler nacheinander übersteht, und einem Glücksspiel.
+- Die meisten Bücher sprechen über ein Ergebnis des Money Managements, also Risikokontrolle oder optimale Gewinne, nicht über die Positionsgröße selbst.
+- Jeder große Trader spricht über Money Management. Tharps drittes Modell ist, wie große Trader die Positionsgröße im Verlauf eines Trades bestimmen.
+- In der verbreiteten Gewichtung liegt die Positionsgröße bei etwa 30 Prozent, die Psychologie bei etwa 60 Prozent und die Systementwicklung bei etwa 10 Prozent.
+- Psychologische Verzerrungen bringen die meisten dazu, bei der Positionsgröße das Falsche zu tun.
+- Auf einer Reise durch acht asiatische Städte verstand das überwiegend institutionelle Publikum die Bedeutung der Positionsgröße nicht. Viele wussten nicht, wie viel Geld sie handeln, und viele nicht, wie viel sie verlieren können, ohne den Job zu verlieren, und konnten die Größe deshalb nicht bestimmen.
+- Niemand fragte, was er in der eigenen Lage bei der Positionsgröße tun solle, obwohl fast alle damit große Fortschritte machen könnten.
+- Eine Verzerrung, die angemessene Positionsgröße verhindert, ist zu wenig Geld, um auch nur eine einzelne Position als Idee mit geringem Risiko zu halten.
+- Ed Seykota zeigte Tharp früh die Bedeutung von Einfachheit und kreativem Money Management.
+- Webster Management erreichte seinen Erfolg, indem es Erwartungswert und Money Management als die nötigen Schlüssel verstand.
+- John Humphreys baute die Software Athena Money Management. An ihren Ergebnissen sah Tharp Millionen von Möglichkeiten und eine Bedeutung der Positionsgröße, die über alles hinausging, was er sich vorgestellt hatte.
+- Der Pitch zu Volatility Breakouts sagt nicht, wie viel bei einem Signal gekauft oder verkauft wird.
+- Money Management ist der Schlüsselfaktor für die Gewinne. Auf derselben Konferenz, auf der 600 Menschen Einstiege hörten, kamen zum Vortrag darüber 30, und etwa vier kauften ein Buch.
+- David Mobley nennt das Verstehen der Positionsgröße in Kapitel 12 als einen der Punkte, auf die besonders zu achten ist.
+- Sobald der innere Ort erreicht ist, gehört die Bedeutung der Positionsgröße für das Eigenkapital zu den drei Schlüsseln.
+- Lotto-Bias, Randomness Bias und der Bedarf zu verstehen blenden den Zufall aus. Gesucht wird Sicherheit, und die Positionsgröße wird nicht als Teil des Systems betrachtet.
+- Die Schutz-Verzerrung: Die meisten handeln nicht auf einem Risikoniveau, das vor dem schlimmsten kurzfristigen Fall schützt. Bei 50.000 Dollar und fünf oder mehr Rohstoffen zugleich ist das Risiko wahrscheinlich zu hoch. Es kann hohe Renditen bringen und das Konto am Ende ruinieren. Diese eine Verzerrung zu beachten, könnte einen großen Teil des vorhandenen Eigenkapitals erhalten.
+- Ralph Vince, Technical Traders' Bulletin, März 1992: 40 Promovierte spielten 100 Runden eines Spiels, das in 60 Prozent der Fälle gewinnt, mit 1.000 Dollar Spielgeld und freier Einsatzhöhe. Keiner kannte die Wirkung der Einsatzgröße. Nur 2 von 40, also 5 Prozent, hatten am Ende mehr als 1.000 Dollar.
+- Ein konstanter Einsatz von 10 Dollar hätte etwa 1.200 Dollar ergeben. Der Einsatz von 20 Prozent des jeweils neuen Eigenkapitals, den Tharp nicht empfiehlt, hätte im Schnitt etwa 7.490 Dollar ergeben.
+- Die Teilnehmer setzten nach einer Verlustserie mehr und nach einer Gewinnserie weniger. Drei Verluste zu je 100 Dollar lassen 700 Dollar. Der Glaube, nun sei ein Gewinn fällig, führt zu einem Einsatz von 400 Dollar. Ein weiterer Verlust lässt 300 Dollar, und die Chance, das zurückzuholen, ist fast null.
+- Professionelle Spieler setzen in einer Gewinnserie mehr und in einer Verlustserie weniger. Der Durchschnitt tut das Gegenteil.
+- Tom Basso handelt ein Portfolio zu festgesetzten Risiko- und Volatilitätsgrenzen als Prozentsatz des Eigenkapitals. Anfängliches Risiko und anfängliche Volatilität bleiben auf diesen Grenzen, laufendes Risiko und laufende Volatilität auf festen Prozentsätzen. So kennt er die mögliche Übernacht-Schwankung, und sie liegt innerhalb der Grenzen, bei denen er schlafen kann.
+- Mit wenig Geld lässt sich handeln, wenn der wahrscheinliche Ruin nicht garantiert wird. Die meisten kleinen Trader können das nicht.
+- Der Besucher aus Australien sollte mindestens so viel Zeit auf die Positionsgröße verwenden wie auf die Einstiege.
+- In der Zusammenfassung der Test-Verzerrungen: Positionsgröße und Ausstiege werden nicht als Schlüssel gesehen, und in einem einzelnen Trade wird zu viel Kapital riskiert.
+- Die Positionsgröße ist der wichtigste Teil jedes Systems. Bei einem guten System mit positivem Erwartungswert kommt der größte Teil von Gewinn oder Verlust aus der Positionsgröße.
+- Die Positionsgröße kann einen kleinen Gewinn, einen großen Gewinn oder den Bankrott bewirken, unabhängig davon, wie gut das System ist.
+- Wie viel auf eine einzelne Position kommt und ob überhaupt eine einzelne Einheit, eine Aktie oder ein Futurekontrakt, tragbar ist, entscheidet darüber, ob eine dreistellige Rendite oder ein sehr hohes Chance-Risiko-Verhältnis erreicht wird.
+- Ist der Algorithmus unpassend, geht man pleite, ob als Verlust von 50 Prozent oder des ganzen Kapitals. Ist er auf Kapital, System und Ziele abgestimmt, lassen sich die Ziele in der Regel erreichen.
+- Ausreichende Mittel sind nötig, um eine angemessene Positionsgröße zu praktizieren. Das ist wesentlich für ein erfolgreiches System, und die meisten ignorieren es. Ohne genug Geld lassen sich Positionen in einem Portfolio nicht angemessen bemessen.
+- Stops und Ausstiege müssen zuerst einen positiven Erwartungswert erzeugen, damit Psychologie und Positionsgröße sinnvoll werden.
+- Die meisten suchen einen Einstieg hoher Wahrscheinlichkeit und haben kein Konzept für eine angemessene Positionsgröße. Das führt gewöhnlich zu negativem Erwartungswert.
+- Die logische Verbindung von Fundamental- und technischer Analyse liefert mehrere Teile des Handelspuzzles. Die Positionsgröße, an anderer Stelle des Buches behandelt, ist das fehlende Stück.
+- Ist eine Spreadposition eröffnet, lassen sich Trendfolge- und Positionsgrößen-Modelle darauf anwenden wie auf jede andere Position.
+- Im Zweifel wird fundamental mit einer kleinen Position begonnen und später aufgestockt.
+- Der zweite Schlüssel, Ordnungskonzepte richtig zu handeln, ist, die Positionen so zu bemessen, dass die Handelsziele erreichbar sind.
+- Selbst wenn ein solches Konzept die Treffgenauigkeit nur um 1 Prozent erhöht, lässt es sich mit passender Positionsgröße und guten Ausstiegen profitabel handeln.
+- Wer die Vorhersage zurücknimmt und sich auf Ausstiege und Positionsgröße konzentriert, soll ganz gut fahren.
+- Nach dem Volatility-Breakout-Einstieg steuern passende Stops, Ausstiege und die Positionsgröße den Trade.
+- Tharp hält Ausstiege und Positionsgröße für weitgehend ungenutzte Felder, auf die neuronale Netze angewendet werden können, und für die Bereiche, die Geld verdienen.
+- Die sechste Schlüsselvariable ist das Positionsgrößenmodell, also wie viele Einheiten auf einmal gehandelt werden, von einer Aktie bis zu 10.000 Aktien. Gewinn oder Verlust je Aktie wird mit der Stückzahl multipliziert.
+- Kapitalgröße und Positionsgröße sind die wichtigsten Faktoren der Gesamtprofitabilität. Den Erwartungswert über die lange Frist gibt es nur, wenn die Positionen weise zum vorhandenen Eigenkapital bemessen werden.
+- Die Positionsgröße sagt, wie viel je Position riskiert wird. Sie muss auf dem einzelnen Trade niedrig genug sein, damit der langfristige Erwartungswert über viele Trades realisiert werden kann.
+- In die Positionsgrößenstrategie gehört mehr Aufwand als in jeden anderen Teil des Systems. Sie ist das Thema hinter jedem Holy-Grail-System und der Unterschied zwischen einer mittelmäßigen Methode und den besten Methoden. Die meisten Bücher zur Systementwicklung behandeln sie nicht.
+- Es gibt Positionsgrößenideen, die auf den Aktienmarkt selten oder nie angewendet werden und dort außergewöhnliche Renditen liefern, wenn man sie einsetzt.
+- Ein Setup ist etwa 10 Prozent oder weniger des Handelssystems. Die meisten Menschen legen 90 Prozent ihrer Aufmerksamkeit auf die Suche nach den richtigen Setups, obwohl Setups zu den unwichtigsten Teilen gehören.
+- Etwa 10 Prozent der Anstrengung sollen in die Auswahl und das Testen von Setups gehen. Auf Stops und Ausstiege gehört mindestens so viel Zeit wie auf Setups und Einstieg, und auf das Money Management mehr Zeit als auf den ganzen Rest des Systems zusammen.
+- Der Schlüssel zum Geldverdienen ist ein hoher positiver Erwartungswert und ein Positionsgrößenmodell, das diesen Erwartungswert ausnutzt und einen im Spiel bleiben lässt. Der Einstieg spielt nur eine kleine Rolle.
+- Was die meisten für O’Neils Handelssystem halten, besteht nur aus den CANSLIM-Setups. Über den Schutzstop, den Ausstieg und die Positionsgröße, den kritischsten Teil, sagt dieses Bild nichts.
+- Reich wird man über die Ausstiege und über das Beherrschen der Kunst des Position Sizing. Ein System ohne festgelegten Ausstieg und ohne durchdachtes Position Sizing ist nach dem Text unvollständig.
+- Ein weiter Stop ist kein großes Risiko, wenn die Positionsgröße klein oder minimal ist. Wirkt die kleinste Einheit mit diesem Risiko wie viel Geld, soll das Instrument nicht gehandelt werden.
+- Position Sizing ist der wichtigste Teil des Systems dafür, wie viel man mit dem System wahrscheinlich verdient. Ein Dollarstop, der so gelegt wird, dass 1.000 Dollar auf 100.000 Dollar Equity wie 1 Prozent aussehen, ist kein Ersatz dafür.
+- Portionsweises Aussteigen aus einer Mehrkontraktposition ist umgekehrtes Position Sizing: die größte Stückzahl bei den größten Verlusten und die kleinste Stückzahl bei den größten Gewinnen.
+- Money Management ist nach Psychologie der wichtigste Teil der Systementwicklung, und fast jedes Buch über Handel oder Systementwicklung übergeht ihn. Selbst Bücher über Money Management sagen wenig über Position Sizing.
+- Position Sizing fügt eine vierte Dimension hinzu: viele gleichzeitige Positionen. Aus der Schneeball-Metapher stammen die Größe des Anfangsschutzes, also das Starteigenkapital, und die Zahl der Schneebälle auf einmal, also wie viele Positionen gleichzeitig offen sind.
+- Der Zweck ist, zu sagen, wie viele Einheiten, Aktien oder Kontrakte, bei gegebener Kontogröße genommen werden. Die Entscheidung kann sein, dass das Risiko zu groß ist und gar keine Position eröffnet wird. Sie bestimmt Gewinn- und Risikoeigenschaften über die Zahl der Einheiten je Trade und im Portfolio, gleicht das Exposure aus, und bestimmte Modelle machen ein 1-R-Risiko über alle Märkte gleich.
+- Funktionierende Positionsgrößen sind Anti-Martingale: Die Größe steigt, wenn Geld verdient wird oder das Eigenkapital wächst. Das gilt für Glücksspiel, Handel und Investieren. Alle Modelle des Kapitels sind Anti-Martingale.
+- Martingale erhöht den Einsatz, wenn das Eigenkapital fällt. Die reinste Form verdoppelt nach einem Verlust. Kasinos mögen das. Nach zehn Verlusten ab 1 Dollar sind 2.047 Dollar weg, der nächste Einsatz ist 2.048 Dollar, das Verhältnis ist 1 zu 4.095, und Tischlimits, an einem 1-Dollar-Tisch wahrscheinlich höchstens 100 Dollar, stoppen die Reihe. Martingale funktioniert allgemein weder im Kasino noch im Markt.
+- Steigt das Risiko in einer Verlustserie weiter, kommt irgendwann eine Serie, die bankrott macht. Selbst bei unbegrenztem Kapital entstünden Verhältnisse von Risiko zu Gewinn, die kein Mensch psychisch aushält.
+- Ein Money-Management-Stop, der bei einem festen Dollarverlust von zum Beispiel 1.000 Dollar aussteigt, sagt nicht, wie viel oder wie viele, und hat nichts mit Position Sizing zu tun. Den Verlust bei Ausstoppung zu begrenzen ist nicht dasselbe wie ein Modell, das die Stückzahl oder die Frage bestimmt, ob überhaupt eine Position tragbar ist.
+- Positionsgröße ist nach Tharp das wichtigste der sechs Schlüsselelemente und erklärt den größten Teil der Leistungsunterschiede zwischen Money-Managern.
+- Sie ist die vierte Dimension neben Zuverlässigkeit, Chance-Risiko-Verhältnis und Gelegenheit. Erwartungswert und Gelegenheit bestimmen das Gewinnvolumen, die Positionsgröße bestimmt, wie viele solcher Einheiten gleichzeitig beitragen.
+- Antimartingale-Systeme, die den Einsatz mit steigendem Eigenkapital erhöhen, sind die Modelle, die primär funktionieren. Jede eigenkapitalbasierte Positionsgröße ist antimartingal. Die klassische Martingale verdoppelt den Einsatz nach jedem Verlust.
 
 ## Funktionsweise
 
@@ -426,6 +494,16 @@ aktualisiert: 2026-12-15
 - Seite A ist das maximale Dollarrisiko des Trades, nie mehr als 2 Prozent des Kontos. Seite B ist der Dollarabstand vom geplanten Einstieg zum Stop, also das maximale Risiko je Stück. Geteilt ergibt das die maximale Stückzahl. Weniger ist erlaubt, mehr nicht.
 - Ist das Ergebnis kleiner als eins, ist kein Trade erlaubt, weil nicht einmal ein Kontrakt ins Risiko passt.
 - Bei einem kleinen Konto wird oft die maximale Stückzahl gehandelt. Wächst das Konto, kann ein Drittel des Maximums für normale Trades, zwei Drittel für sehr starke und das volle Maximum für außergewöhnliche Trades genommen werden.
+- Unterschiedliche Trades haben unterschiedliche R. Riskiert man konstant 1 Prozent des Eigenkapitals, wird jedes 1-R gleich: Bei 100.000 Dollar sind das 1.000 Dollar, also 1.000 Aktien, wenn 1 R ein Dollar ist, und 100 Aktien, wenn 1 R 10 Dollar ist.
+- Ein Algorithmus, der fortlaufend einen konstanten Prozentsatz des aktuellen Eigenkapitals riskiert, macht 1 R unabhängig von Zeitpunkt, Aktie und Markt gleich, weil die Stückzahl sich dem anfänglichen R anpasst.
+- Beim Messen des Erwartungswerts wird die Wirkung der Positionsgröße entfernt, indem nur eine Einheit oder Blöcke von 100 Aktien zählen. Ethels Gewinn von 5.110 Dollar aus 1.000 Aktien, ihr Gewinn von 680 Dollar aus 200 Aktien und ihr Verlust von 6.375 Dollar aus 300 Aktien werden dafür auf je 100 Aktien umgerechnet; die übrigen Trades waren schon Käufe von 100 Aktien.
+- Die Gelegenheiten sind nur dann maximal genutzt, wenn man bei vorhandenen Gelegenheiten den Positionsgrößenalgorithmus voll einsetzt, bei ausgelöster Ausstiegsstrategie aussteigt und freie Kasse für weitere Gelegenheiten verwendet.
+- Modell 1 handelt eine Einheit, 100 Aktien oder einen Kontrakt, je X Dollar Eigenkapital, zum Beispiel je 50.000 Dollar. Die meisten, die überhaupt Positionsgrößen nutzen, nutzen dieses Modell. Bei einem Kontrakt je 50.000 Dollar muss sich das Eigenkapital verdoppeln, bevor die Kontraktzahl steigt. Mit einer Million Dollar Minimum genügt ein Plus von 5 Prozent, um von 20 auf 21 Kontrakte zu gehen.
+- Modell 2, gleiche Werteinheiten, vor allem für Aktien und andere ungehebelte Instrumente, teilt das Kapital in fünf oder zehn gleiche Einheiten. Bei 50.000 Dollar sind das fünf Einheiten zu 10.000 Dollar: 100 Aktien einer 100-Dollar-Aktie, 200 einer 50-Dollar-Aktie, 500 einer 20-Dollar-Aktie, 1.000 einer 10-Dollar-Aktie und 1.428 einer 7-Dollar-Aktie, gerundet vielleicht 1.400. Der Kurs geht selten glatt in 10.000 Dollar oder in 100-Aktien-Einheiten auf.
+- Modell 3, Prozent-Risiko, teilt das zulässige Dollar-Risiko, einen Prozentsatz des Eigenkapitals, durch das Worst-Case-Risiko je Kontrakt. Gold mit 1.000 Dollar Risiko und 1.250 Dollar Budget ergibt einen Kontrakt, Mais mit 250 Dollar Risiko fünf Kontrakte.
+- Das Testsystem aller Tabellen ist der 55-Tage-Channel-Breakout mit 21-Tage-Trailing-Stop, eine Million Dollar, zehn Rohstoffe, 1981 bis 1991. Nur das Positionsmodell wechselt.
+- Vier Modelle stehen nebeneinander. Einheiten je festem Geldbetrag erlauben immer eine Position je soundsoviel Geld und behandeln alle Anlagen gleich. Equal Units gewichtet nach dem Basiswert und ist bei Investoren und Aktientradern üblich. Das Prozent-Risiko-Modell ist für langfristige Trendfolger empfohlen und gibt jedem Trade dasselbe Risiko. Das Prozent-Volatilitätsmodell ist bei engen Stops am besten.
+- Die meisten Nachteile hat das Einheitenmodell, das die meisten nutzen. Auf 30.000 Dollar können etwa drei Maiskontrakte, ein S&P und ein Bond im Modell bleiben, während Prozent-Risiko und Prozent-Volatilität S&P und Bond als zu riskant ablehnen können. Eine Einheit von jedem lässt die Aufmerksamkeit am S&P hängen. Fehlt bei einer Einheit je 30.000 Dollar ein Dollar, ist keine Position mehr möglich, und für die nächste Einheit muss sich das Konto fast verdoppeln.
 
 ## Voraussetzungen
 
@@ -445,6 +523,10 @@ aktualisiert: 2026-12-15
 - Je mehr vordefinierte Regeln die Positionsgröße auf Portfolioebene anpassen, desto erfolgreicher der Trade. Bei umgekehrt korrelierten Ausgleichspositionen können die Größen größer sein, und die gemeinsame N soll zusätzlich laufen.
 - Ein Nachkauf bleibt so klein, dass er Profitabilität und Risiko der Position nicht dramatisch verändert, kalibriert am Chance-Risiko des Zusatzes und der Gesamtposition zum neuen Durchschnittspreis. Der Schritt kann psychologisch eine wahrgenommene Bedrohung in eine Gelegenheit drehen.
 - Die Einsatztheorie wurde auf die Verwaltung von Anlageportfolios ausgedehnt, auf breite Verteilungsannahmen und auf die gleichzeitige Steuerung von Aktiva und Passiva.
+- Langfristig lässt sich mit einem ziemlich einfachen System viel Geld verdienen, wenn die Positionen angemessen bemessen werden.
+- Sobald Ziele und ein System mit hohem Erwartungswert stehen, werden die Positionsgrößen-Modelle aus Kapitel 12 angewendet und getestet, bis eines genau passt.
+- Unkorrelierte Systeme verbessern die Leistung gewöhnlich, wenn jedes sein eigenes Positionsgrößen-Modell hat.
+- Ein Teil von Ray Kellys Erfolg lag daran, zu wissen, wann er wirklich aufs Gas treten musste, neben besonderen Arbitragesituationen.
 
 ## Regeln und Kriterien
 
@@ -665,6 +747,12 @@ aktualisiert: 2026-12-15
 - Gerechtfertigt ist das Aufstocken erst bei Hinweisen auf eine Bewegung von mindestens 10 bis 15 Punkten.
 - Ein Jahr mit drei Engagements brachte das Siebenfache des ursprünglich auf Margin eingesetzten Kapitals, ohne dass zusätzliche Margin verlangt wurde.
 - Erst wenn auf Papier das Urteil sich verbessert hat und ein guter Prozentsatz Gewinne über Verluste erreicht ist, wird in kleinen Lots echter Aktien gehandelt, bis die Handelseinheit, die Zahl der Aktien, aus Gewinnen erhöht werden kann.
+- Vor der Wahl von Positionsgröße und Hebel soll man mindestens zehnmal so viele Trades auswerten wie die Stichprobe von 60. Der Algorithmus muss lange Verlustserien aushalten und die großen Gewinntrades ausnutzen können.
+- Die Foolish-Four-Methode legt 40 Prozent des Kapitals in die Dow-Aktie mit der zweithöchsten Dividendenrendite und je 20 Prozent in die dritte, vierte und fünfte. Die Aktie mit der höchsten Rendite ist oft ein Problemwert, die zweitbeste bringt oft bis zu 30 Prozent im Jahr.
+- O’Higgins fand, dass die zehn Dow-Jones-Industrieaktien mit der höchsten Rendite, oder die fünf mit der höchsten Rendite und dem niedrigsten Preis, die Rendite eines reinen Indexinvestments fast verdoppeln können. Die Methode hat wenige Kommissionen und ein sehr niedriges Risiko.
+- Die Foolish-Four-Technik hat in dieser Darstellung kein Stop-Loss-Verfahren. Sie hat ein Gewinnmitnahmeverfahren und das genannte Aufteilungsverfahren. Der Einstieg ist der erste Handelstag im Januar oder der Tag, an dem man die Methode umsetzt; O’Higgins erwägt auch den Kauf am 1. November und den Verkauf am 1. Mai.
+- Die Basiszahl vor dem Prozent ist entscheidend. Fünf Prozent Risiko auf den Stop am 21-Tage-Extrem entsprechen etwa 1 Prozent Eigenkapital auf der 20-Tage-Average-True-Range.
+- Im 55/21-System über zehn Rohstoffe und elf Jahre liegt die Volatilitätsallokation je nach Ziel zwischen 0,5 und 1,0 Prozent je Position. Zwei Prozent bringen 67 bis 86 Prozent Gewinn und 69 bis 86 Prozent Drawdown je Jahr. Das beste Chance-Risiko-Verhältnis liegt bei 2,5 Prozent, bei 86 Prozent Drawdown.
 
 ## Risiken und Grenzen
 
@@ -706,6 +794,15 @@ aktualisiert: 2026-12-15
 - Linda Raschke: Überkonfidenz führt dazu, zu groß zu handeln und weitere Fehler zu machen. Etwa 100 Wiederholungen desselben Fehlers waren bei ihr nötig, zweimal reichte nicht.
 - John R. Carter hatte das Options-Konto auf etwas über 150.000 Dollar gebracht, kaufte weitere 100 Puts und legte das ganze Konto in diesen einen Trade, weil zwei Punkte im Optionspreis 30.000 Dollar Anzahlung bringen sollten.
 - Nach vier Tagen mit Schluss auf den Tageshochs schloss er bei 75 Cent und behielt 15.000 Dollar. 135.000 Dollar waren weg, weil die Begeisterung die Geldmanagement-Prinzipien verdrängt hatte.
+- Tharp teilt nicht alle Schlüsse Chandes, besonders die aus Portfoliotests zur Positionsgröße.
+- Arbitrage ist gewöhnlich zeitkritisch. Sobald die Gelegenheit entdeckt ist, senkt Wettbewerb die Gewinne, und Regulierer schließen die übersehene Lücke. Dieses Zeitfenster heißt das Fenster. Solange es offen ist, wirkt die Gelegenheit wie kostenloses Geld. Irgendwann schließt es sich.
+- Viele sind an einem soliden System gescheitert, weil sie auf die Verteilung der Trades nicht vorbereitet waren, überhebelt oder unterkapitalisiert waren.
+- Turtle Soup und das 1-2-3-Muster von Ken Roberts sind nach Tharp nur dann handelbar, wenn Ausstiege, Gewinnmitnahme und ein Positionsgrößenalgorithmus dazukommen. Das 1-2-3-Muster allein erzeugt viele Fehltreffer.
+- Ein Elliott-Wave-Praktiker lag bei etwa 70 Prozent seiner Ideen richtig, aber nur 30 Prozent seiner Trades verdienten Geld, weil ein sehr enger Stop ihn oft hinauswarf. Nach drei oder vier solchen Ausstößen war er häufig zu nervös für einen neuen Einstieg und verpasste die Bewegung.
+- In Ralph Vinces Spiel mit positivem Erwartungswert verloren 95 Prozent von 40 Doktoren durch Psychologie und schlechtes Position Sizing. Drei Verluste zu 100 Dollar, dann 300 Dollar eingesetzt, lassen 400 Dollar übrig und verlangen 150 Prozent nur für den Ausgleich. Drei Verluste zu 250 Dollar lassen 250 Dollar übrig und verlangen 300 Prozent. Die Chance von vier Verlusten in Folge ist 0,0256 und in 100 Versuchen nahezu sicher mindestens einmal.
+- Ein Schneeball, der größer ist als die Mauer, zerstört sie unabhängig vom Verhältnis weißer zu schwarzer Schneebälle.
+- Ein Konto unter 50.000 Dollar ist klein, das durchschnittliche Konto aber nur 1.000 bis 10.000 Dollar. Viele betreiben schon deshalb schlechtes Money Management, weil das Konto zu klein ist. Die mathematischen Chancen des Scheiterns sind allein wegen der Kontogröße sehr hoch.
+- Das Modell eine Einheit je festem Betrag lehnt nie einen Trade ab, weil er zu riskant ist. Es ist begrenzt, weil nicht alle Anlagen gleich sind, weil das Exposure mit wenig Geld nicht schnell steigt und weil immer eine Position genommen wird, auch wenn das Risiko zu hoch ist. Bei einem kleinen Konto ist es minimales Position Sizing.
 
 ## Beispiele
 
@@ -785,9 +882,39 @@ aktualisiert: 2026-12-15
 - Silber: 0,815 Dollar je Unze mal 5.000 Unzen gleich 4.075 Dollar Risiko, über dem Limit von 1.000 Dollar, voller Kontrakt verboten. Der Mini über 1.000 Unzen riskiert 815 Dollar und ist zulässig. Weizen: 10 Cent mal 5.000 Bushel gleich 500 Dollar, ein Kontrakt, bei starker Überzeugung zwei.
 - Schulbeispiel: maximal 400 Dollar Risiko, Nokia 16 Dollar, Stop 14,50 Dollar, 1,50 Dollar je Aktie, also 250 Stück, mit etwas Spielraum für Kommissionen.
 - Am ersten Monatstag wird das Kapital neu gemessen, damit die erlaubte Stückzahl mit der Leistung steigt oder fällt.
+- Der Devisenhändler mit etwa gleich großen Gewinnen und Verlusten, 75 Prozent Treffern, 500.000 Dollar und 10 Millionen Dollar Kreditlinie hätte nach dem Positionsgrößen-Kapitel leicht 100 Millionen Dollar im Jahr verdienen können. Er konnte die Größe nicht handeln.
+- Webster Management war im September 1995 bei den Fonds über 10 Millionen Dollar die Nummer eins im Verhältnis von Risiko zu Ertrag. Ein Hauptgrund war das Wissen über die Positionsgröße und die Fähigkeit, darüber eine Methode mit sehr hohem Chance-Risiko-Verhältnis zu bauen.
+- Maricopa erreichte über fünf Jahre besser als 40 Prozent im Jahr und kaum einen Verlustmonat. Ein Teil des Geheimnisses war das Verständnis der Positionsgröße plus regelmäßige private Beratung.
+- Ray Kelly erreichte über acht Jahre 40 Prozent oder besser zusammengesetzt im Jahr und nur zwei Verlustmonate.
+- Long der nahe Eurodollar-Kontrakt und short ein Kontrakt ein Jahr weiter verhält sich wie eine Shortposition und braucht nur die Spread-Margin. Das ist ein Interkontrakt-Spread.
+- Die Margin für den Euromark-Spread betrug 600 D-Mark je Einheit, gegen 1.500 D-Mark für eine direkte Futureposition.
+- Butterflys sind für Off-Floor-Händler wegen der Kommissionen sehr teuer. Ein Floortrader in Eurodollars oder Euromarks kann sie wegen niedrigerer Kommissionen und seines Market-Maker-Vorteils nutzen.
+- Kelly legte einer großen Brokerfirma eine Strategie vor, die nach Abzug seiner Anteile 67 Prozent auf das Kapital netto brachte. Er brauchte drei Sparten, jede mit 30 Prozent Hurdle Rate. Keine nahm weniger, weil das das Bild der einzelnen Sparte schwächte, obwohl die Gesamtrendite der Firma stark stieg. In fast zwei Jahren Verhandlung fiel die Rendite von 67 auf 35 Prozent. Es standen mehrere zehn Millionen Dollar potenziellen Gewinns auf dem Spiel. Die Firma machte nie einen Trade.
+- Die Hurdle Rate ist die berechnete Mindestrendite, die der Spartenleiter akzeptiert, um einen Geschäftsvorschlag überhaupt zu prüfen.
+- Für die Dividenden-Reinvestitions-Arbitrage hatte Kelly selbst nicht genug Kapital.
+- Bei konstant 1,0 Prozent des aktuellen Eigenkapitals über 60 Versuche lag die Rendite bei 40,1 Prozent und der Peak-to-Trough-Drawdown bei 12,3 Prozent. Gegen den Erwartungswert verliert derselbe Satz 37 Prozent des Startkapitals, obwohl man in 64 Prozent der Fälle richtig liegt.
+- Ein Einsatz von 10.000 Aktien macht aus 1 Dollar Verlust je Aktie einen Verlust von 10.000 Dollar: 1 Prozent von 1.000.000 Dollar oder 50 Prozent von 20.000 Dollar.
+- Im 60-Prozent-Spiel mit 100 Dollar ist der Einsatz des gesamten Stake im ersten Zug zu groß. Drei Verluste bei jeweils 50 Prozent des Restes, etwa eine Chance von eins zu fünf, lassen 12,50 Dollar und einen nötigen Anstieg von 700 Prozent bis zum Breakeven.
+- Ein Zufallseinstieg per Münzwurf, ein nachgezogener Stop beim Dreifachen der Volatilität und ein 1-Prozent-Risikomodell liefen auf 10 Märkten, stets long oder short. Mit einem Kontrakt wurde in 80 Prozent der Läufe Geld verdient, mit dem 1-Prozent-Modell in 100 Prozent der Läufe, auch bei 100 Dollar je Kontrakt für Slippage und Kommissionen. Die Trefferquote lag bei 38 Prozent.
+- Tom Basso testete 1991 nach einem Seminarsatz, man könne mit Zufallseinstieg konsistent verdienen, wenn Ausstiege und Positionsgröße stimmen. Sein Test handelte vier Märkte, stets im Markt, und stieg nach jedem Ausstieg per Zufallssignal wieder ein. Die Ergebnisse wurden danach mit mehr Märkten nachgebaut.
+- In einem Seminar, das ohne Optimierung 100 Prozent je Jahr oder mehr suchte, erreichten die meisten das über ein System mit hohem Erwartungswert durch starke Ausstiege plus Money Management, das bis an die Grenze gestreckt wurde.
+- Der australische Systementwickler hatte nur Einstiege erforscht. Ihm wurde gesagt, er müsse mindestens so viel Zeit auf Gewinnausstiege verwenden wie auf den Einstieg und mindestens ebenso viel, eher mehr, auf das Position Sizing.
+- Zwei Trendfolger, Yen-Signal: Einer handelt einen Kontrakt je 50.000 Dollar und machte den größten Monatsgewinn der Firmengeschichte, 20 Prozent. Der andere begrenzt das Risiko auf 3 Prozent und ließ den Trade aus, weil das Exposure auf seinem Konto von 100.000 Dollar darüber lag. Er hatte keinen profitablen Monat. Wäre der Yen gegen den ersten gelaufen, hätte der zweite den großen Verlust vermieden.
+- Bei einem Kontrakt je 20.000 Dollar bricht das 55/21-System zusammen. Bei 30.000 Dollar liegt der Drawdown bei 80 Prozent, unter 50 Prozent Drawdown kommt man erst ab mindestens 70.000 Dollar.
+- Dieselben Dow-30-Signale, Long-only auf das Hoch der letzten 45 Tage, Ausstieg mit einem Trailing Stop von dreifacher Volatilität, Januar 1992 bis Juni 1997, eine Million Dollar und 0,5 Prozent Handelskosten, ergaben 595 Trades, 273 Gewinner und 322 Verlierer, also 45,9 Prozent Treffer. Nur die Positionsgröße unterscheidet die Ergebnisse.
+- Hundert Aktien je Signal brachten 32.567 Dollar, 0,58 Prozent jährliche zusammengesetzte Rendite und 0,75 Prozent maximalen Drawdown.
+- Hundert Aktien je 100.000 Dollar Equity brachten 237.457 Dollar und 7,13 Prozent maximalen Drawdown. Bei einer Million Dollar sind das 1.000 Aktien, bei zwei Millionen 2.000.
+- Equal Leverage mit willkürlich gewählten 3 Prozent je Position begrenzt jede Position auf 30.000 Dollar und brachte 231.121 Dollar, 3,86 Prozent jährlich und 3,72 Prozent maximalen Drawdown.
+- Ein Prozent Risiko, höchstens 10.000 Dollar anfängliche Risikoexposure je Aktie, brachte 1.840.493 Dollar, 20,92 Prozent jährliche zusammengesetzte Rendite und 14,14 Prozent maximalen Drawdown.
+- Ein halbes Prozent Volatilität über die Average True Range der letzten 10 Tage, höchstens 5.000 Dollar Exposure auf die laufende Volatilität je Position, brachte 2.109.266 Dollar, 22,93 Prozent jährlich und 16,61 Prozent maximalen Drawdown.
+- Dieselben Signale laufen damit von 32.567 Dollar bis 2.109.266 Dollar. Der gesamte Unterschied kommt von der Positionsgröße.
 
 ## Unterschiedliche Quellenpositionen
 
+- O'Neil behandelt nicht den Betrag je Position, sondern die Zahl der Aktien: sechs oder sieben selbst in einem Multimillionenportfolio, vier oder fünf bei 20.000 bis 160.000 Dollar, drei bei 5.000 bis 20.000 Dollar und wahrscheinlich zwei darunter.
+- Bei O'Neil haben sehr kleine Konten zwei Einheiten von vielleicht 1.500 Dollar oder weniger. Ab etwa 5.000 Dollar werden es drei Einheiten, jede soll gegen mindestens 4.000 Dollar wachsen, und fünf solche Einheiten sind 20.000 Dollar. Die Zahl der Einheiten bleibt, bis eine Einheit etwa 25.000 bis 50.000 Dollar erreicht. Bei 50.000 Dollar je Einheit kann man auf sechs oder sieben Einheiten gehen.
+- Buffett will nur wenige Unternehmen, die seine Ausnahmekriterien erfüllen, und davon so viel wie möglich, weil er nicht zu verkaufen plant. Weitere Unternehmen kommen hinzu, sobald sie die Kriterien erfüllen.
+- Die Foolish Four kaufen nur vier Aktien. Eine Einheit ist doppelt so groß wie die übrigen und kauft die Aktie mit der zweithöchsten Dividendenrendite im Dow 30. Die übrigen Einheiten sind gleich und halb so groß. Ohne Ausstiegspunkt lässt sich das über die Positionsgröße schwer verbessern.
 
 ## Eigene Erkenntnisse
 

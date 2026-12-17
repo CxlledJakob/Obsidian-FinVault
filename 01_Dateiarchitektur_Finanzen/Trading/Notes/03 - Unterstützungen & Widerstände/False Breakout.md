@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # False Breakout
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-15
 
 - Ein False Breakout liegt vor, wenn der Markt über oder unter die Balance schaut und keine Fortsetzung zeigt.
 - Eine Bullenfalle, also ein False Breakout oder Breakout Failure, liegt vor, wenn kurz nach dem Ausbruchsdurchbruch die Preise das Ausbruchsniveau in der Gegenrichtung wieder durchstoßen.
+- Ein Failed-Test-Setup ist ein gescheiterter Test eines vorherigen Hochs oder Tiefs. Die Logik des Einstiegs nutzt Fehlausbrüche auf ein neues Hoch oder Tief, um den Trade aufzusetzen.
 
 ## Kernaussagen
 
@@ -77,10 +78,18 @@ aktualisiert: 2026-12-15
 - So oft Electric Power & Light das Niveau 16 angelaufen und den Widerstand dort nicht überwunden hat, und so oft dabei Spitzenvolumen erschienen sind, braucht es sehr überzeugende Beweise für eine Änderung der Gewohnheit, auch wenn der Ein-Punkt-Chart neun Einträge im Bereich 14-16 zeigt.
 - Ohne anhaltende Nachfrage besteht die Gefahr, dass die Aktie an der Decke bei 16 erneut stockt und einen weiteren Fehlstart verzeichnet.
 - Läuft der Stoß mit mehr als dreifachem Volumen und kürzerer Spanne an der Barriere 16 nicht ohne Verzug weiter, ist das Spitzenvolumen eine gipfelnde Strohfeuer-Rally.
+- Solche Tests werden häufig selbst als Einstiegssignale verwendet. Sie können Trades mit großem Gewinn aufsetzen, sind aber nicht besonders zuverlässig.
+- Turtle Soup nimmt 20-Tage-Ausbrüche, von denen erwartet wird, dass sie scheitern. Heute sind die meisten 20-Tage-Ausbruchssignale Fehlausbrüche: Sie laufen nicht weiter, und der Markt fällt zurück. Die Turtles sind long bei einem neuen 20-Tage-Hoch und short bei einem neuen 20-Tage-Tief eingestiegen.
+- Für kurzfristigen oder Swing-Handel sind Failed-Test-Setups nach Tharp das passende Werkzeug. Wer das Prinzip kennt, den Test eines neuen Extrems mit anschließendem Zurückfallen, kann eigene verwandte Setups bauen.
+- Ein extremes Tick-Reading, die Differenz der NYSE-Aktien auf Uptick gegenüber denen auf Downtick, kann eine kurzfristige Wende ankündigen und ist dann ein Test-Setup. Gehandelt wird ein Umkehrsignal, nachdem dieses Extrem erreicht wurde.
+- Die Einstiegstechnik Turtle Soup beruht auf der Annahme, dass Märkte nach Ausbrüchen aus einem 20-Tage-Kanal typischerweise umkehren.
 
 ## Funktionsweise
 
 - Dicht besetzte Zonen brauchen viel Volumen, um verlassen zu werden. Genau deshalb ist niedriges Volumen auf dem Verlassen das Warnzeichen.
+- Ein Gap-Climax: Der Markt gapt an ein neues Extrem, zeigt keine Fortsetzung, fällt zurück und schließt in der Gegenrichtung der Climax-Bewegung. Eine weitere Möglichkeit ist, dass er an einem Folgetag beginnt, die Lücke zu schließen.
+- Zwei Beobachtungen tragen das Setup: Lücken zu einem Extrem werden tendenziell geschlossen, und Tage, die von einem Marktextrem drehen, setzen die Drehung am nächsten Morgen tendenziell fort.
+- Der Ablauf ist: Der Markt erreicht ein neues Extrem. Optional ist die Average True Range der letzten 5 Tage das Zwei- bis Dreifache der letzten 50 Tage. Schwäche zeigt sich, wenn der Schluss am entgegengesetzten Ende der Spanne zum Extrem liegt oder die Lücke an einem Folgetag zuläuft. Dann wird eine Order für eine kurzfristige Bewegung gegen den vorherigen Trend gelegt.
 
 ## Voraussetzungen
 
@@ -133,6 +142,7 @@ aktualisiert: 2026-12-15
 - Auf jedes nachträglich gut gewählte Beispiel findet er schnell mindestens zwei, in denen der Trendindikator eine Trendumkehr nicht rechtzeitig erkannte.
 - Keine einzelne Technik, ob Trendlinie, Volatilitätskanal, Kreuzung gleitender Durchschnitte oder Momentum-Indikator, taugt für sich, die wahrscheinliche Trendrichtung einer künftigen Periode zu erkennen, auch wenn sie Teil eines umfassenden Plans sein kann.
 - Eine Kontertrend-Strategie läuft umgekehrt Gefahr, von einer Bewegung mehrerer Standardabweichungen ausgeblasen zu werden.
+- Tharp hält Climax-Muster für gefährlich, weil man einen sehr schnellen laufenden Trend anzuhalten versucht, der danach genauso schnell weiterlaufen kann. Für Langfristhändler dienen sie vor allem dazu, Einstiege in der Nähe solcher Bewegungen zu vermeiden.
 
 ## Beispiele
 
@@ -154,6 +164,10 @@ aktualisiert: 2026-12-15
 - Der Bruch auf 421 am 29. August wird von Publikum und Boardrooms als Sieg gelesen und ist ein gescheiterter Upthrust: in Periode 3 verlieren die Führer sofort den ganzen Gewinn der ersten Ausbeulung, bei Volumen und Aktivität, die sehr hoch bleiben. Damit kulminiert der Anstieg.
 - Am 19. September wird die Eröffnungsausbeulung sofort an einem tieferen Top abgefangen. Dieser Upthrust trifft in Periode 2 auf eine Flut von Angeboten bei anhaltend hoher Aktivität und beendet den Anstieg.
 - Ein früher Abwärtsversuch, die Pattstellung bis 13 Uhr zu brechen, scheitert ebenfalls: Aktivität und Volumen bleiben niedrig, in 60 Minuten werden nur 120.000 Aktien umgesetzt gegen 135.000 in 40 Minuten auf der vorherigen Aufwärtswelle, und der Index hält über dem Morgentief.
+- Abbildung 7-1 zeigt mehrere 20-Tage-Ausbruchshochs Mitte Juli, jedes gefolgt von einem erheblichen kurzfristigen Rückgang. Es gibt viele Beispiele, die funktionieren, und viele, die scheitern.
+- Im Testmuster vom 8. Dezember hat der Markt einen Trendtag, Eröffnung an einem Extrem und Schluss am anderen. Am 9. Dezember eröffnet er weiter in diese Richtung und dreht dann über den tiefen Schluss des Vortags; das ist in diesem Fall das Einstiegssignal. Danach schließt der Markt höher und steigt noch mehrere Tage.
+- Schlüsse im oberen Teil der Tagesspanne haben eine Zuverlässigkeit von 70 bis 80 Prozent für eine weiter reichende Eröffnung in derselben Richtung am nächsten Tag. Die Wahrscheinlichkeit, auch in dieser Richtung zu schließen, ist deutlich niedriger. Nach einem Trendtag ist die Wahrscheinlichkeit einer Umkehr noch größer.
+- Abbildung 7-5 markiert auf demselben Chart wie das erfolgreiche 1-2-3-Muster drei weitere 1-2-3-Muster, die alle verloren hätten. Bei einem subjektiven Muster ist die Zahl der Fehltreffer leicht zu übersehen.
 
 ## Unterschiedliche Quellenpositionen
 

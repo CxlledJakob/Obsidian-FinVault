@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Breakout-Volumen
@@ -51,6 +51,7 @@ aktualisiert: 2026-12-15
 - Stetig steigendes Volumen im Zulauf auf frühere Supports kündigt an, dass diese Tiefs nicht halten.
 - Ein Bruch aus der Handelszone nach unten auf entschieden steigendem Volumen, im Beispiel 7 1/2 Punkte bei 3.000.000 Aktien, zeigt, dass die Liquidation wieder aufgenommen wird.
 - Stark erhöhtes Volumen beim Sprung in neues Hochgebiet über der vorigen Zone betont die Bedeutung dieses Ausbruchs.
+- Volumen wird mit der Masse eines Fahrzeugs verglichen: Ein schwerer Lastwagen, der schnell in Fahrt kommt, bleibt wahrscheinlicher in Bewegung als ein kleines Auto, das auf der Stelle wenden oder stehen bleiben kann.
 
 ## Funktionsweise
 
@@ -107,6 +108,8 @@ aktualisiert: 2026-12-15
 - Ein Bruch, auf dem die Aktivität klimaktisch wird und Volumen wie Aktivität sehr hoch bleiben, während der ganze Anfangsgewinn sofort verloren geht, markiert den Höhepunkt und nicht die Fortsetzung.
 - Die Gültigkeit eines Ausbruchs aus der Trading Range in beide Richtungen verlangt schweres Volumen zusammen mit weitem Preisspread; dann folgt die weitere Bewegung wahrscheinlich der Ausbruchsrichtung.
 - Am Beginn der Markup- oder Markdown-Phase bestätigt die Volumenausweitung die Preisbewegung.
+- Bei O’Neil soll das Ausbruchvolumen mindestens 50 Prozent über dem Tagesdurchschnitt der Aktie liegen.
+- Dieser starke Volumenanstieg ist der wichtigste Teil von O’Neils Einstieg, den die wenigsten befolgen. Die meisten suchen nur Muster wie Cup and Handle oder einen einfachen Ausbruch.
 
 ## Risiken und Grenzen
 

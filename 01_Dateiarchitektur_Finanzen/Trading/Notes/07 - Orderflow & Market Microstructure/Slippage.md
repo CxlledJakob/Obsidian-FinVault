@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Slippage
@@ -24,6 +24,7 @@ aktualisiert: 2026-12-15
 - Slippage aus einer Verzögerung ist die Differenz zwischen dem Preis, der die Order auslöst, und dem Ausführungspreis.
 - Die Verzögerung liegt zwischen dem Senden der Order an den Broker und der Ausführung an der Börse und kommt von Internet- oder Softwareproblemen.
 - Slippage ist die Differenz zwischen dem Preis, der das Handelssignal auslöst, und dem durchschnittlichen Ausführungspreis der gesamten Order.
+- Slippage ist die Preisdifferenz zwischen dem, was man beim Markteintritt zu zahlen erwartet, und dem, was man tatsächlich zahlt. Wer bei 15 kaufen will und bei 15,5 kauft, hat einen halben Punkt Slippage.
 
 ## Kernaussagen
 
@@ -83,6 +84,21 @@ aktualisiert: 2026-12-15
 - Eine profitable Position in einer illiquiden Aktie kann am Ausstieg durch besonders schlechten Slippage verloren werden.
 - In einem Titel mit nur 9.000 Aktien durchschnittlichem Tagesvolumen begannen Elders eigene Verkäufe einer 6.000-Aktien-Position den Preis zu drücken. Der Ausstieg dauerte mehrere Tage.
 - Bei US-Aktien mit mehr als einer Million gehandelter Aktien am Tag bleibt der Slippage klein, wenn er auftritt, weil viele Orders auf beiden Seiten liegen und der Ein- und Ausstieg unbemerkt bleibt.
+- Zu den Kosten der Trendfolge gehören nicht nur Kommissionen, sondern auch die Slippage der Trades.
+- Je langfristiger die Trendfolge-Indikatoren, desto weniger beeinträchtigen die gesamten Transaktionskosten die Gewinne. Das ist ein klarer Vorteil der Trendfolge.
+- Kurzfristige Modelle haben es schwer, die Kosten der größeren Tradezahl zu überwinden.
+- Je weniger Trades, vorausgesetzt die Geduld ist da, desto weniger wird an Transaktionskosten ausgegeben und desto leichter ist ein Gewinn.
+- Kommissionen und Slippage am Aktienmarkt können leicht weitere 150 Dollar auf der Verlustseite oder auf der Gewinnseite ausmachen, besonders ohne Handel über das Internet.
+- Im Beispiel werden aus 150 Dollar Kursrisiko und 960 Dollar Kursgewinn mit je 150 Dollar Kosten ein möglicher Verlust von 300 Dollar und ein Gewinn von 815 Dollar. Aus etwas mehr als 6 R werden im Text 2,6 R.
+- Enge Stops erhöhen die Transaktionskosten stark. Der Autor sieht selten ein System, dessen Gewinne über Jahre viel größer sind als die verursachten Transaktionskosten. Eine Million Dollar Nettogewinn geht wahrscheinlich mit mehr als einer Million Dollar Transaktionskosten einher.
+- Wer ständig ein- und aussteigt, kann sich die Gewinne von den Kosten auf null bringen lassen. Das wird zum Hauptfaktor, wenn klein gehandelt wird und die Kosten je Trade viel höher sind, als sie sein sollten.
+- Sind Slippage und Kommissionen 100 Dollar je Trade, werden vom 1.500-Dollar-Gewinn aus fünf kleinen Verlusten und einem 20-R-Gewinn von 2.000 Dollar 600 Dollar abgezogen. Der 20-R-Gewinn wirkt wie ein 9-R-Gewinn. Für kurzfristige Trader ist das wahrscheinlich der wichtigste Erfolgsfaktor.
+- Diese Art häufiger Aktienstops war wegen der sehr hohen Kommissionen selbst bei Discount-Brokern schwierig. Discount-Handel über das Internet hat das geändert. Für die Strategie mit engem Stop und hohem R werden erneut tiefe Discount-Kommissionen als wichtig genannt.
+- Nach Transaktionskosten fällt der Erwartungswert von Trader 1 von 3,32 auf 2,90 Dollar je riskiertem Dollar, von Trader 2 von 77,6 auf 63 Cent, von Trader 3 von 50 auf 30 Cent und vom Market Maker von etwa 1,8 auf etwa 1,2 Cent.
+- Die Kosten je Trade gehören zur Erwartungswertgleichung. Je weniger Trades, desto weniger fällt der Kostensatz je Trade ins Gewicht. Viele langfristige Trendfolger denken wenig über Handelskosten nach, weil sie gegen den möglichen Gewinn unbedeutend sind.
+- Wer 5.000 Dollar je Trade im Blick hat, beachtet 100 Dollar Handelskosten kaum. Wer kurzfristig handelt und im Schnitt 50 Dollar je Trade verdient, muss 100 Dollar Kosten sehr ernst nehmen.
+- Ausführungskosten sind die Kosten des Ein- und Ausstiegs jenseits der Brokerkommission, typischerweise die Bid-Ask-Differenz und die Kosten hoher Volatilität. Läuft der Markt und ist der Market Maker unsicher, die Position mit Gewinn zu legen, steigt die Ausführungskosten, um sein Risiko zu decken.
+- Das Worst-Case-Risiko einer Position gilt außer Slippage und einem davonlaufenden Markt. Im Millionenportfolio kommen zu 50.000 Dollar Positionsrisiko Slippage und Kosten hinzu, und fünf Aktien können das Margin-Limit von 2 Millionen Dollar mit Transaktionskosten überschreiten.
 
 ## Funktionsweise
 
@@ -94,6 +110,10 @@ aktualisiert: 2026-12-15
 
 - Die Kosten der Slippage misst man nur so: den Preis beim Absenden der Market Order notieren, mit der Füllung vergleichen und die Differenz mit der Zahl der Aktien oder Kontrakte multiplizieren. Eine Tabelle dafür stellt Elder unter www.elder.com bereit.
 - Slippage senken heißt, liquide Märkte mit hohem Volumen zu handeln, dünn gehandelte Aktien zu meiden, in ruhigen Phasen ein- oder auszusteigen, Limit Orders zu nutzen, die Kurse beim Orderzeitpunkt aufzuzeichnen und vom Broker notfalls einen besseren Fill am Floor zu verlangen.
+- Ein Daytrader braucht gute Ausführung bei minimalen Kosten und minimalem Slippage. Die minimalen Kosten gibt es nur, wenn man das dem Broker sagt.
+- Dieselbe diskretionäre Ausführung, die ein langfristiger Trendfolger bei einem echten Ausbruch will, ist für den Daytrader schlecht.
+- Die Handelskosten sind eines der sechs Schlüsselelemente, neben Zuverlässigkeit, Chance-Risiko-Verhältnis, Gelegenheitsniveau, Eigenkapitalgröße und Positionsgrößenalgorithmus.
+- Im Dow-30-Test von Januar 1992 bis Juni 1997 wurde mit 0,5 Prozent Handelskosten gerechnet.
 
 ## Regeln und Kriterien
 
@@ -119,6 +139,7 @@ aktualisiert: 2026-12-15
 - Den Broker trifft kein Vorwurf, wenn er nicht genau zum gesetzten Stop-Preis herauskommt, denn die Stop-Order weist an, zum Markt zu handeln, sobald der Stop-Preis erreicht ist.
 - In dünnen Märkten kann ein Stop bei 70 zu 69 oder 68 ausgeführt werden, in sehr schlechten Märkten zu 65.
 - Der Office-Stop für einen neuen Short hängt an der Aufmerksamkeit des Brokers. Er muss sofort verkaufen, nachdem das Tape den genannten Preis berührt hat. Ausführung genau zu diesem Preis ist dabei nicht zugesichert.
+- Butterfly-Spreads sind für Händler außerhalb des Floors wegen der Kommissionen sehr teuer. Der Floortrader nutzt sie wegen niedrigerer Kommissionen und seines Market-Maker-Vorteils.
 
 ## Beispiele
 
@@ -128,6 +149,11 @@ aktualisiert: 2026-12-15
 - Die Verbindung beim Hoster ist voraussichtlich schneller als zu Hause oder im Büro. Für ultra-hochfrequenten Handel ist es vorteilhaft, die Server nahe einem Internet-Backbone und so nah wie möglich an der Börse zu stellen, an der ausgeführt wird.
 - Der Ausführungskurs über Sigma X lag oft um mehr als ein paar Cent je Aktie besser als bei Interactive Brokers, genug, um höhere Kommissionen auszugleichen.
 - Ein recht aktiver Trader mit 20.000 Dollar Konto, einem Roundturn je Tag an vier Tagen die Woche und 10 Dollar je Seite, gibt je Woche 80 Dollar und bei 50 Wochen im Jahr 4.000 Dollar an Kommissionen aus, das sind 20 Prozent des Kontos. George Soros liefert im Schnitt 29 Prozent Jahresrendite und wäre nicht dort, wenn er 20 Prozent an Kommissionen zahlte; die Slippage-Hürde liegt noch dreimal höher.
+- Beim Vergleich von 100-Dollar- und 600-Dollar-Stops ändert sich die Rangfolge erst, nachdem Slippage und Kommissionen abgezogen sind. Mit dem weiten Stop und zwei Versuchen bleiben nach 200 Dollar Kosten 1.200 Dollar, mehr als die 900 Dollar des engen Stops nach Verlusten und Kosten im ersten Rechenbeispiel.
+- Kaufman addiert zu den 100 Punkten aus den erratischen Gegenbewegungen noch Slippage und Transaktionskosten und hält größere Stops deshalb für besser.
+- Buffett will die Transaktionskosten des Ein- und Aussteigens nicht zahlen und ebenso wenig die Steuerfolgen.
+- Monroe Trout brauchte sehr niedrige Slippage, maß sie je Trade und je Broker und ersetzte Broker, wenn sie zu hoch wurde. Schließlich kaufte er eine eigene Brokerfirma, damit die Orders richtig ausgeführt wurden.
+- Für einen kurzfristigen Trader kann richtige Ausführung den Unterschied zwischen einem soliden Gewinn und keinem Gewinn bedeuten. Der Broker ist darauf zu prüfen, dass jeder, der die Orders bearbeitet, genau versteht, was erreicht werden soll.
 
 ## Unterschiedliche Quellenpositionen
 
@@ -165,3 +191,5 @@ aktualisiert: 2026-12-15
 - Trade Your Way to Financial Freedom -- Van K Tharp -- c8eb492bdcb0cbf6cc9b2bc4d6e00976 -- Anna’s Archive.pdf, S. 178–183 → [[Trading/Pilot/blocks/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf/trade-your-way-to-financial-freedom-van-k-tharp-c8eb492bdcb0cbf6cc9b2bc4d6e00976-anna-s-archive-pdf-block-014-p178-p183|S. 178–183]]
 
 ## Verwandte Themen
+
+- Futures-Kommissionen beruhen gewöhnlich auf einem Round Turn, also dem gesamten Vorgang aus Einstieg und Ausstieg, statt Einstieg und Ausstieg getrennt zu berechnen.

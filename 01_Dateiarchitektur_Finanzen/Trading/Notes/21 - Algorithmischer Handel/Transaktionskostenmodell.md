@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-14
+aktualisiert: 2026-12-17
 ---
 
 # Transaktionskostenmodell
@@ -106,6 +106,10 @@ aktualisiert: 2026-12-14
 - Der Tote-Take ist größer als die durchschnittliche Buchmachermarge, und Takes vor Ort sind viel kleiner als Takes außerhalb der Bahn.
 - Grauer und Hakansson berichten alle Renditen brutto, ohne Transaktionskosten und ohne Steuern, auch weil die Ibbotson-Sinquefield-Reihen Kosten und Steuern auslassen und viele Investoren steuerbefreit sind; die Behandlung der Kosten bleibt einer späteren Studie vorbehalten.
 - Kontinuierliche Portfoliotheorie ist bei nichttrivialen Transaktionskosten schwer handhabbar; das ist einer der Gründe für das diskrete Mehrperiodenmodell.
+- Die vier großen Kostenarten sind Brokerkommissionen, Ausführungskosten, Steuern und psychologische Kosten. Die Kosten stecken gewöhnlich im Erwartungswert. Jede gesenkte Art kann die Bottom Line stark verändern.
+- Je weniger Trades, desto weniger wiegt der Kostensatz je Trade. Bei einem Ziel von 5.000 Dollar je Trade fallen 100 Dollar Kosten kaum auf. Bei 50 Dollar Durchschnittsgewinn wiegen 100 Dollar Kosten schwer.
+- Der Market Maker muss seinen Vorteil bekommen, der Broker seine Kosten. Der Gewinn ist der Rest.
+- Psychologische Kosten können der bedeutendste Faktor überhaupt sein. Je mehr gehandelt wird, desto stärker wirken sie.
 
 ## Funktionsweise
 
@@ -151,6 +155,11 @@ aktualisiert: 2026-12-14
 - Eine große Order über die Zeit zu zerlegen senkt den Market Impact und erhöht die Slippage, die Differenz zwischen Signalpreis und durchschnittlichem Ausführungspreis. Für die übliche Ordergröße eines Privathändlers ist das Mittel ungeeignet.
 - Langsame Brokersoftware, Prüfungen gegen Kaufkraft und Risikokriterien, eine langsame Börsenanbindung und fehlende Dark-Pool-Tiefe sind Ausführungskosten und gehören zur Brokerwahl.
 - Liegen die Ausführungskosten deutlich über der Erwartung, ist die Minimierung der Transaktionskosten erneut zu prüfen. Paper Trading schätzt diese Kosten realistischer als der Backtest allein.
+- Wer keinen besonderen Service braucht, soll auf die beste Ausführung zum niedrigsten Preis achten. Aktienhändler können unbegrenzt über das Internet für unter 10 Dollar handeln, gegenüber früheren Discount-Brokern mit 50 Dollar für den Kauf von 100 Aktien plus 50 Dollar für den Verkauf. Nötig sind eine gute Ausführung zu einem vernünftigen Preis und ein Internet-Broker, der in hoch volatilen Phasen erreichbar ist, wenn sofort gehandelt werden muss.
+- Futures-Broker berechnen typischerweise einen Preis je Round Turn, also Ein- und Ausstieg zusammen. Sätze von 30 Dollar und darunter sind verhandelbar, bei hohem Volumen manchmal deutlich besser.
+- Ausführungskosten jenseits der Kommission sind die Bid-Ask-Differenz und die Kosten hoher Volatilität. Monroe Trout maß die Slippage je Broker und kaufte am Ende eine eigene Brokerfirma.
+- Kurzfristige Trader zahlen die vollen Steuern auf ihre Gewinne. Futures-Positionen werden am Jahresende zum Markt bewertet, und auf unrealisierte Gewinne ist Steuer zu zahlen. 20.000 Dollar offener Gewinn am 31. Dezember können besteuert werden, danach können 15.000 Dollar dieses offenen Gewinns wieder abgegeben werden, die Steuer kommt erst im nächsten Jahr zurück.
+- Immobilienanleger umgehen einen Teil der Gewinnsteuer mit Formular 1031 und dem Kauf eines teureren Objekts. Langfristige Aktienanleger wie Warren Buffett zahlen keine Steuer auf unrealisierte Aktiengewinne. Börsengebühren kommen auf jede Transaktion und auf die Datenkosten. Steuern gehören in die Planung, das Thema overall liegt außerhalb des Buches.
 
 ## Risiken und Grenzen
 
@@ -173,6 +182,9 @@ aktualisiert: 2026-12-14
 - Bei Haltedauern von Minuten oder Sekunden sind Transaktionskosten im Test entscheidend. Ohne sie scheinen die einfachsten Strategien bei hoher Frequenz zu funktionieren.
 - Schlusskurse reichen nicht. Bid, Ask und Last werden gebraucht, um den Gewinn einer Ausführung am Bid gegen eine am Ask zu bestimmen. Manchmal braucht man historische Orderbuchdaten.
 - Hochfrequenzstrategien verdienen oft eine kleine Gebühr dafür, dass sie vorübergehenden Liquiditätsbedarf decken.
+- Kurzfristiger Handel mit vielen Gelegenheiten hat hohe psychologische Kosten. Man muss dauernd in Höchstform sein, sonst wird ein potenziell großer Trade nicht eröffnet oder ein Fehler kostet Jahre von Gewinnen.
+- Daytrader berichten, fast jeden Tag Geld zu verdienen und an einem Tag fast einen Jahresgewinn zurückzugeben. Solche Fehler kommen aus großen psychologischen Patzern oder aus einem Spiel mit negativem Erwartungswert, das meist gewinnt und gelegentlich gewaltige R-Multiples gegen einen hat.
+- Auch langfristige Trader haben den Faktor: Der Erfolg hängt an wenigen hohen R-Multiples im Jahr. Fehlt der größte Trade, ist das Jahr oft nicht profitabel. Ein mechanischer Plan auf dem britischen Pfund wurde ausgelassen, und genau dieser Trade hätte das Jahr gemacht. Psychologie wirkt, weil die Trades ausgeführt werden müssen.
 
 ## Beispiele
 

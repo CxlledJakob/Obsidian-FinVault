@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Time Stop
@@ -21,6 +21,7 @@ aktualisiert: 2026-12-15
 - Der Time Stop ist die vertikale Barriere, also eine Ablaufgrenze nach einer Zahl von Bars oder Tagen seit der Positionsaufnahme.
 - Der Time Stop ist eine maximale Haltedauer, nach der die Position unabhängig von Stop und Gewinnziel geschlossen wird.
 - Der zeitbasierte Ausstieg legt eine Haltedauer fest und schließt die Position, wenn diese Haltedauer erreicht ist.
+- Der Time Stop nimmt aus einer Position nach einer festen Zeit heraus, wenn bis dahin kein Gewinn oder kein Gewinn über einer willkürlichen Schwelle entstanden ist.
 
 ## Kernaussagen
 
@@ -35,6 +36,10 @@ aktualisiert: 2026-12-15
 - Ein Stop-Loss kann zusätzlich oder stattdessen die Ausstiegsbedingung sein.
 - Durch den zeitbasierten Ausstieg oder einen Stop-Loss ist der Verlust einer Momentum-Position immer begrenzt.
 - Durch den zeitbasierten Ausstieg ist der Verlust einer einzelnen Momentum-Position begrenzt; der kumulierte Verlust vieler aufeinanderfolgender Verlustpositionen ist damit nicht ausgeschlossen.
+- Viele Trader und Anleger sagen, eine Position, die nicht ziemlich schnell in die gewünschte Richtung läuft, werde es wahrscheinlich nicht tun.
+- Ein großer Trader behandelte jeden Tag im Trade als völlig neuen Tag. Konnte er den Einstieg an diesem Tag nicht rechtfertigen, schloss er. Das ist faktisch ein Time Stop.
+- Leute steigen gewöhnlich ein, weil sie erwarten, dass der Kurs kurz nach dem Einstieg in ihre Richtung läuft. Bei einem bedeutsamen Einstiegssignal ist ein Ausstieg nach einer Zeit ohne Gewinn deshalb potenziell nützlich.
+- Ein solcher zeitlicher Ausstieg erzeugt einen Verlust, aber einen kleineren als der Treffer des Worst-Case-Stops. Ein Beispiel ist der Ausstieg am Schluss nach zwei Tagen, wenn die Position nicht profitabel ist.
 
 ## Funktionsweise
 
@@ -65,6 +70,9 @@ aktualisiert: 2026-12-15
 - Für das Sicherheitsventil eines Verlusttrades gibt es zwei Optionen: Ausstieg nach Preis oder nach Zeit im Trade.
 - Dritte Überzeugung zum Abbruch: Ist die Zeit gegen die Position, sollte man wahrscheinlich in einer besseren Position sein und steigt aus.
 - Der primäre Vorteil des Spekulanten ist, dass er zu keinem bestimmten Zeitpunkt im Markt sein muss. Er steigt nur ein und bleibt nur drin, solange das voll vorteilhaft ist.
+- Die Wahl ist persönlich. Ein langfristiger Trader, der nicht wieder in den Markt kommt, wenn die große erwartete Bewegung plötzlich einsetzt, soll ihn nicht nutzen. Ebenso wenig, wer Mühe hat, in eine schon verlassene Position zurückzugehen. Wer kurzfristig handelt, findet Time Stops wahrscheinlich eine ausgezeichnete Ergänzung.
+- Vor der Nutzung ist die Wirksamkeit in der eigenen Methode zu prüfen. Bei einem Drei-Tage-Time-Stop ist zu bestimmen, wie oft eine Position drei Tage nichts tut und dann startet. Reichen die Beispiele, um eine große Bewegung zu verpassen, sind solche Stops zu meiden. Schneiden sie nur die Verluste schneller, sind sie aufzunehmen.
+- Ein diskretionärer Stop kann ein Time Stop sein. Diskretionäre Stops werden für Anfänger nicht empfohlen.
 
 ## Risiken und Grenzen
 

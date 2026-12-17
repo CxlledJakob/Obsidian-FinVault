@@ -10,7 +10,7 @@ voraussetzung: []
 verwandt: []
 quellen: []
 erstellt: 2026-10-26
-aktualisiert: 2026-12-15
+aktualisiert: 2026-12-17
 ---
 
 # Trend-Exhaustion
@@ -20,6 +20,7 @@ aktualisiert: 2026-12-15
 
 - Exhaustion-Gaps entstehen am Ende eines Trends.
 - Ein Exhaustion Bar lässt eine Kurslücke links des Balkens. Ein Ein-Balken-Island-Reversal lässt Lücken auf beiden Seiten.
+- Climax-Umkehr- oder Exhaustion-Setups folgen dem Prinzip der gescheiterten Tests und verlangen zusätzlichen Beleg, dass die Bewegung ein Extrem ist, das nicht weiterläuft.
 
 ## Kernaussagen
 
@@ -86,10 +87,17 @@ aktualisiert: 2026-12-15
 - An Excess-Hochs und Excess-Tiefs ist das Momentum oft am höchsten, und Momentum-Trader werden dort häufig gefangen.
 - Je höher der Markt ohne bestätigende Struktur und ohne bestätigendes Volumen steigt, desto besser wird die folgende Abwärtsgelegenheit.
 - Mehrere Poor Lows, nicht ein einzelnes, bedeuten ein exponentiell höheres Risiko für Long-Positionen.
+- Sie sollen Trades mit niedrigem Risiko finden, die eine Trendumkehr anzeigen. Zum Setup gehören ein Signal, dass der Markt ein Extrem schon erreicht hat, ein hochvolatiles Umfeld und eine Bewegung in die gewünschte Handelsrichtung als Einstiegspunkt.
+- Ein Gap-Climax gapt an ein neues Extrem, zeigt keine Fortsetzung, fällt zurück und schließt entgegen der Climax-Bewegung. Alternativ zeigt der Markt an einem Folgetag, dass die Lücke sich schließt.
+- Zwei Beobachtungen tragen das Muster: Lücken zu einem Extrem werden tendenziell geschlossen, und Tage, die von einem Marktextrem drehen, setzen die Drehung am nächsten Morgen tendenziell fort.
+- Der konkrete Ablauf: neues Extrem als Climax-Setup; optional die Average True Range der letzten 5 Tage als das Zwei- bis Dreifache der letzten 50 Tage; Schwäche durch einen Schluss am entgegengesetzten Ende der Spanne oder durch ein beginnendes Schließen der Lücke; dann eine Einstiegsorder für eine kurzfristige Bewegung gegen den vorherigen Trend.
 
 ## Risiken und Grenzen
 
 - Überlappend bis höherer Value bei Preisen, die unter der vorherigen Balance bleiben, zeigt, dass die Zwischenzeit-Auktion nach unten ermüden kann, aber nicht zwingend vorbei ist. Das Risiko, short zu bleiben, ist dann stark gewachsen.
+- Viele Climax-Bewegungen sind Chartmuster, die sich objektiv schwer so beschreiben lassen, dass man sie programmieren kann. Tharp meidet Chartmuster, weil es starke Belege gibt, dass viele keine realen Muster sind, die man objektiv handeln kann. Die Darstellung beschränkt sich deshalb auf den Gap-Climax.
+- Diese Muster sind gefährlich: Man versucht, einen sehr schnellen Trend anzuhalten, in der Hoffnung auf einen kurzen Gegenlauf, wohl wissend, dass er danach genauso schnell weiterlaufen kann.
+- Climax-Setups sind vor allem etwas für mutige Kurzfristhändler. Langfristhändler sollen sie gut genug kennen, um in ihrer Nähe nicht einzusteigen, weil die Wahrscheinlichkeit einer kurzfristigen Umkehr hoch ist.
 
 ## Beispiele
 
