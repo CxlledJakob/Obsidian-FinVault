@@ -1,4 +1,4 @@
-# Anweisung: TLI-Mails ins FinVault einpflegen (v1.0, Stand 17.12.2026)
+# Anweisung: TLI-Mails ins FinVault einpflegen (v1.1, Stand 17.12.2026)
 
 > Diese Anweisung steuert die geplante Aufgabe „TLI-Mails ins Vault“. Mit Alex abgestimmt am 17.12.2026.
 > Stellen mit *(Annahme)* wurden ohne ausdrückliche Entscheidung festgelegt und können jederzeit geändert werden.
@@ -269,16 +269,26 @@ Je Beitrag eine neue Datei im jeweiligen Ordner, `vorgänger`/`nachfolger` wie b
 
 ---
 
-## 8. Prüfen vor dem Hochladen
+## 8. Prüfen vor dem Hochladen (Fehlerbehandlung)
+
+**Grundsatz: Lieber leer als falsch.** Eine falsche Zahl im Vault ist schlimmer als eine fehlende. Im Zweifel bleibt ein Feld leer, kommt in `pruefhinweise`, und der Beitrag geht nach `9 Manuelle Prüfung/`.
 
 Eine Datei wird nur geschrieben, wenn alles stimmt:
 - Alle Frontmatter-Felder und Überschriften des Templates sind vorhanden.
-- **Zahlenprüfung:** Jede Zahl in den Abschnitten kommt auch im Originaltext vor. Sonst wird sie entfernt und unter `pruefhinweise` vermerkt.
+- **Zahlenprüfung Text:** Jede Zahl in den Abschnitten (Preise, Prozente, Daten, Fib-Werte) kommt auch im Originaltext vor. Erlaubt ist nur die Formatumstellung (`$90` → `90 USD`, `1.45B` → `1,45 Mrd. USD`, `9.15%` → `9,15 %`). Kein Runden, kein Umrechnen, keine eigene Berechnung (z. B. kein selbst ausgerechnetes Potenzial). Zahlen aus Vorgänger-Dateien sind nur im Abschnitt „Änderungen“ und im Aktuellen Stand erlaubt, immer mit Link auf ihr Update.
+- **Zahlenprüfung Grafik:** Werte aus Bildern werden **zweimal unabhängig** ausgelesen (zweiter Durchgang ohne Blick auf den ersten). Weichen die beiden Lesungen ab oder ist ein Wert unscharf, bleibt das Feld leer und kommt in `pruefhinweise`. Jeder Grafikwert trägt „aus Grafik“.
+- **Plausibilität (nur prüfen, nie korrigieren):** Ist/Erwartung/Abweichung passen zueinander (z. B. beat bei positiver Abweichung), Einheiten stimmen (Mrd. vs. Mio., % vs. BPS), Marken stehen im richtigen Abschnitt (Unterstützung unter, Widerstand über dem genannten Kurs). Passt etwas nicht, wird nichts angepasst, sondern der Beitrag geht nach 9 mit Grund.
+- **Zuordnung:** Jede Marke gehört zur richtigen Bezeichnung (z. B. 50 MA ≠ 50 WMA, Stundenchart ≠ Wochenchart). Ist die Zuordnung im Text nicht eindeutig, steht die Marke ohne Deutung da, mit Hinweis.
+- **Aktueller Stand:** Jede Zahl darin muss in einem der verlinkten Updates stehen. Vor dem Überschreiben wird geprüft, dass keine gültige Marke ohne Beleg verschwunden ist (Abgleich alt gegen neu).
 - Jeder `[[Link]]` zeigt auf eine existierende Datei.
 - Die Zieldatei existiert noch nicht.
-- Kein Patreon-`token` in der Datei.
+- Kein Patreon-`token` und kein `token-hash` in Dateien oder Dateinamen.
 
-Schlägt etwas fehl, geht der Beitrag nach `9 Manuelle Prüfung/` und bekommt einen Grund.
+Bei Fehlern:
+- Schlägt eine Prüfung fehl, geht der Beitrag nach `9 Manuelle Prüfung/` (Originaltext + Grund), und der Aktuelle Stand wird **nicht** angefasst.
+- Bricht ein Lauf mittendrin ab (Gmail, Bild, Git), wird **nichts** committet. Bereits erzeugte Dateien des Laufs werden verworfen, das Log bekommt `ergebnis: abgebrochen`, und der nächste Lauf beginnt mit denselben Mails neu.
+- Schlägt `git pull --rebase` mit Konflikt fehl, wird nicht gepusht und nichts überschrieben; Meldung im Bericht.
+- Im Bericht steht immer, welche Werte unsicher waren und warum.
 
 ---
 
