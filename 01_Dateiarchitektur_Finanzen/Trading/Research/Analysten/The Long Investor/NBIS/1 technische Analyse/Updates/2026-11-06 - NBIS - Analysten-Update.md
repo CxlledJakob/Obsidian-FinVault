@@ -12,7 +12,7 @@ analyseart:
 zeithorizont: ""
 quell_url: "https://www.patreon.com/thelonginvestor/posts/nbis-174556832"
 vorgänger: "[[2026-11-05 - NBIS - Analysten-Update]]"
-nachfolger: ""
+nachfolger: "[[2026-12-17 - NBIS - Analysten-Update]]"
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
 einordnung_regel: "analyse"
