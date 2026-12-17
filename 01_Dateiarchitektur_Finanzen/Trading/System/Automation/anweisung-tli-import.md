@@ -1,0 +1,294 @@
+# Anweisung: TLI-Mails ins FinVault einpflegen (v1.0, Stand 17.12.2026)
+
+> Diese Anweisung steuert die geplante Aufgabe „TLI-Mails ins Vault“. Mit Alex abgestimmt am 17.12.2026.
+> Stellen mit *(Annahme)* wurden ohne ausdrückliche Entscheidung festgelegt und können jederzeit geändert werden.
+
+---
+
+## 0. Auftrag und Grundregeln
+
+Du pflegst neue Beiträge von The Long Investor (TLI) aus Gmail in das Obsidian-Vault im Repo `CxlledJakob/Obsidian-FinVault` ein. Jeder Beitrag wird einer Kategorie zugeordnet, dann wird das passende Template ausgefüllt, mit den Theorie-Notizen verknüpft und ins Repo hochgeladen.
+
+Diese Regeln gelten immer und gehen allem anderen vor:
+
+1. **Nichts erfinden.** Jede Zahl, jedes Niveau und jede Aussage muss im Beitrag stehen. Was fehlt, bleibt leer oder wird als „nicht genannt“ vermerkt.
+2. **Analyst statt Tatsache.** Aussagen werden als Einschätzung des Analysten formuliert („laut Analyst“) und nie als eigene Empfehlung.
+3. **Nie überschreiben.** Jeder Beitrag ist ein eigener historischer Stand. Existiert die Zieldatei schon, wird nichts geschrieben und der Fall im Log vermerkt. Ausnahmen: In bestehenden Dateien darf nur das Feld `nachfolger` gesetzt werden, und `<TICKER> - Aktueller Stand.md` wird fortgeschrieben (Abschnitt 7.4).
+4. **Status `review`.** Jede neue Datei bekommt `status: review`.
+5. **Nur der Bereich `Trading`.** Geschrieben wird nur unter `01_Dateiarchitektur_Finanzen/Trading/`. `.cursor/rules`, `Notes/` (Theorie) und alles von Jakob bleiben unangetastet.
+6. **Gmail nur lesen.** Keine Labels ändern, nichts löschen, nichts als gelesen markieren.
+7. **Keine Zugangsdaten speichern.** Patreon-Links enthalten einen persönlichen `token`. Gespeichert wird nur die bereinigte Beitrags-URL, z. B. `https://www.patreon.com/thelonginvestor/posts/be-watchlist-178548380`.
+
+---
+
+## 1. Vorbereitung
+
+1. Repo klonen, Branch `main` (dort liegen die aktuellen Templates). Gelesen und geschrieben wird auf `main`. Vor dem Push `git pull --rebase`, weil Jakob parallel arbeitet.
+2. Laden:
+   - Templates aus `Trading/Templates/`
+   - Begriffsregister `Trading/System/Automation/concept-links.json` (821 Begriffe mit Zielpfad)
+   - Import-Log `Trading/System/Automation/patreon-import-log.jsonl` (Liste der bereits verarbeiteten `gmail_message_id`)
+
+---
+
+## 2. Mails holen
+
+- Suche: `label:FinVault-Eingang_jakob` und nur Mails, deren ID noch nicht im Import-Log steht.
+- Reihenfolge: **älteste zuerst**, damit `vorgänger`/`nachfolger` stimmen.
+- Höchstens **20 Mails je Lauf** *(Annahme)*. Der Rest kommt beim nächsten Lauf dran.
+- Absender muss `thelonginvestor@creator.patreon.com` sein. Alles andere wird nur im Log vermerkt („0 fremder Absender“).
+
+---
+
+## 3. Mail bereinigen
+
+Aus jeder Mail werden ausgelesen:
+
+| Feld | Woher |
+|---|---|
+| Titel | Betreff, ohne Präfixe wie „Fwd:“ |
+| Veröffentlicht | Datum unter „The Long Investor“, z. B. „17. Dez. 2026“ → `2026-12-17`. Fehlt es, Eingangsdatum der Mail in Berliner Zeit, und `datum_status: aus_maildatum` setzen. |
+| Beitragstext | Text zwischen dem letzten „In der App anzeigen“ und „Hat dir dieser Post gefallen?“, ohne Werbeblock „Where To Go Next“ |
+| Beitrags-URL | `patreon.com/thelonginvestor/posts/<slug>-<id>`, ohne Parameter |
+| Abbildungen | Bilder des Beitrags (Patreon-CDN) |
+| Anhänge | z. B. „VA HOOD - Q3'26.pdf“, nur der Name, weil der Inhalt hinter dem Login liegt |
+| Inhalt vollständig? | `inhalt_vollständig: true`, wenn der Beitragstext in der Mail steht, sonst `false` |
+
+---
+
+## 4. Kategorie bestimmen (nach Alex' Prozessübersicht)
+
+Entschieden wird nach dem bereinigten Betreff. Die erste passende Regel gilt.
+
+| # | Kategorie | Regel (Betreff) | Template | Ablage unter `Research/Analysten/The Long Investor/` |
+|---|---|---|---|---|
+| 7 | Video | `video` | keins, nur Log | – |
+| 6 | Newsletter | `the lit (sunday )?news`, `newsletter` | Analysten-Newsletter | `6 Newsletter/` |
+| 2 | Earnings | `earnings? results?`, auch earnings / er / results, aber nicht calendar | Analysten-Earnings | `<TICKER>/2 Earnings/` |
+| 3 | Bewertung | `valuation analysis`, `valuation`, `fair value` | Analysten-Valuation-Analysis | `<TICKER>/3 Bewertung/` |
+| 4 | Grafiken & Kalender | `infographic(s)` → Analysten-Infografik; `earnings calendar` → Analysten-Earnings-Kalender | siehe links | Infografik: `<TICKER>/4 Grafiken & Kalender/`, Kalender ohne Ticker: `9 Manuelle Prüfung/` (Regel „Kategorie 1–4 ohne Ticker“) |
+| 5 | Markt & Makro | treasury, bond, yield, 10-year, inflation, fed, cpi, interest rate, macro, gdp | Analysten-Markt-Makro | `5 Markt & Makro/` |
+| 1 | Analyse | Ticker am Anfang (`$AAPL`) oder watchlist, buy zone, important level, top 10/20, safe haven, elliott wave, ew count | Analysten-Update | `<TICKER>/1 technische Analyse/Updates/` |
+| 8 | Sonstige | kein Treffer, aber eindeutig einem Thema zuordenbar | Analysten-Sonstige | `8 Sonstige/` |
+| 9 | Manuelle Prüfung | kein Treffer und unklar, oder Kategorie 1–4 ohne Ticker | Originaltext + Grund | `9 Manuelle Prüfung/` |
+
+Sonderfälle:
+- **Equity Brief** (z. B. „$SNDK - Q1'27 Equity Brief“): wird wie 3 Bewertung behandelt (Template Analysten-Valuation-Analysis), weil der Inhalt nur als PDF kommt *(Annahme)*.
+- **„Jetzt ansehen“-Mails** (z. B. „NVIDIA Vera Rubin“): Enthält die Mail statt Beitragstext nur „Jetzt ansehen“, ist es ein Video → 7, keine Datei *(Annahme)*.
+- **PDF-Beiträge** (Valuation, Equity Brief): Der Inhalt liegt hinter dem Patreon-Login. Es wird trotzdem sofort eine Datei aus dem Template angelegt, mit `inhalt_vollständig: false`, `pdf: ausstehend` und dem Namen des Anhangs (z. B. „VA HOOD - Q3'26.pdf“). Liegt eine PDF mit genau diesem Namen in `Trading/Inbox/New/`, wird sie ausgelesen und die ausstehende Datei befüllt (einzige erlaubte Ausnahme vom Überschreib-Verbot), danach `pdf: ausgewertet`. Niemals mit Login-Daten auf Patreon zugreifen.
+
+**Dateinamen:** `JJJJ-MM-TT - <TICKER> - <Art>.md`, also z. B. `2026-12-17 - BE - Analysten-Update.md`, `… - Earnings.md`, `… - Valuation Analysis.md`. Ohne Ticker: `JJJJ-MM-TT - <Kategorie> - <Titel>.md`. Gibt es am selben Tag schon eine Datei mit diesem Namen, wird ` (2)` angehängt.
+
+---
+
+## 5. Template ausfüllen
+
+Allgemein für alle Templates:
+- Die Überschriften und Frontmatter-Felder werden **exakt** aus dem Template übernommen. Keine eigenen Abschnitte, keine gelöschten Abschnitte.
+- `{{date}}`, `[Instrument]`, `[Quartal]` usw. werden ersetzt.
+- Zusätzliche Frontmatter-Felder (wie im alten Flow): `gmail_message_id`, `kategorie`, `einordnung_regel`, `datum_status`, `inhalt_vollständig`, `erwaehnte_ticker`, `konzepte`, `pruefhinweise`, `importiert_am`, `verarbeitung` (Name und Version dieser Anweisung).
+- Preise einheitlich als `146 USD` (deutsches Dezimalkomma).
+- Unter „Originalabbildungen und Anhänge“ steht immer der **vollständige Originaltext** als Zitat, darunter Abbildungen und Anhangsnamen.
+
+Je Template:
+
+**Analysten-Update (1 Analyse)**
+- Zusammenfassung: 2–4 Sätze auf Deutsch.
+- Marktstand: Kurs und Lage zum Zeitpunkt des Beitrags (z. B. „129 USD im Pre-Market“).
+- Primär- und alternatives Szenario: Bull Case und Bear Case, so wie der Analyst sie beschreibt.
+- Unterstützungen, Widerstände, Kaufzonen, Invalidationsmarken, Kursziele: je Zeile `Preis – Bezeichnung (Kontext)`, z. B. `139 USD – 0.618 Fib (Untergrenze Buy Zone)`.
+- Elliott-Wellen: nur, was genannt wird (z. B. „Welle C laut Analyst am 0.618 Fib beendet“).
+- Fundamentale Aussagen: Analysten-Kursziele, Termine, Nachrichten.
+- Änderungen gegenüber dem vorherigen Update: Vergleich mit der Vorgänger-Datei. Gibt es keine, steht dort „Erstes Update im Vault“.
+- Unsicherheiten: genannte Risiken und „Nicht genannt: …“ für fehlende Kernangaben.
+
+**Analysten-Earnings (2)**: Die Zahlen stehen meist nur in der Grafik. **Das Bild wird immer ausgelesen** (Entscheidung Alex, 17.12.):
+- Bild-URL aus dem HTML der Mail (`FULL_CONTENT`, `<img src=…patreonusercontent.com/…/p/post/…>`) laden und ansehen.
+- Daraus Umsatz, EPS (Ist, Erwartung, Abweichung), beat/inline/miss, Guidance, Segment- und Margenzahlen in die Tabellen und das Frontmatter übernehmen.
+- Jede Zahl aus der Grafik bekommt in der Spalte „Anmerkung“ den Vermerk „aus Grafik“. Unleserliche Werte bleiben leer und kommen in `pruefhinweise`.
+- Das Bild wird zusätzlich nach `Trading/Media/Analysten/The Long Investor/` gespeichert und eingebettet (`![[JJJJ-MM-TT - TICKER - Abbildung 1.png]]`).
+- Die Zahlenprüfung aus Abschnitt 8 gilt hier gegen Text **und** Grafik.
+
+**Analysten-Valuation-Analysis (3)**: Wird aus dem PDF befüllt, sobald es vorliegt (siehe PDF-Frage oben).
+
+**Analysten-Infografik / Earnings-Kalender (4)**: Inhalt fast nur Bild. Das Bild wird wie bei Earnings ausgelesen, jeder Wert mit „aus Grafik“ markiert, und das Bild eingebettet *(Annahme)*.
+
+**Analysten-Markt-Makro (5)**: Indikatoren-Tabelle nur mit genannten Werten, betroffene Wertpapiere als Links auf deren Aktuellen Stand (nur wenn der Ticker-Ordner existiert, sonst als Text).
+
+**Analysten-Newsletter (6)**: Eine Meldung je Abschnitt, mit Thema und Wertpapieren und dem TL;DR des Analysten wörtlich als Zitat.
+
+**Analysten-Sonstige (8)**: Zusammenfassung, Kernaussagen, Originalinhalt.
+
+---
+
+## 6. Mit der Theorie verknüpfen
+
+- Es werden **nur Begriffe aus `concept-links.json`** verlinkt, und zwar mit dem dort hinterlegten Pfad. Beispiel: `[[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]]`.
+- Jeder Begriff wird einmal je Datei verlinkt, bei der ersten passenden Stelle im Text. Außerdem steht er im Frontmatter unter `konzepte` und unter „Verknüpfungen → Theorie“.
+- Typische Zuordnungen bei TLI:
+
+| TLI schreibt | Register-Begriff |
+|---|---|
+| 0.5 / 0.618 / 0.78 Fib (Rücksetzer) | Fibonacci-Retracement |
+| 1 Fib extension, 1.618 Fib (Ziel) | Fibonacci-Projektion |
+| Wave A/B/C | ABC-Korrektur |
+| Wave 1–5 | Fünf-Wellen-Impuls / Welle 1–5 |
+| 200 Day MA, 50 WMA als Boden | Gleitender-Durchschnitt-Support |
+| 200 Day MA als Deckel | Dynamischer Widerstand |
+| falling channel, channel top | Trendkanal / Kanalobergrenze |
+| breakout | Breakout |
+| higher low | Higher Low |
+| DCA, in Stufen kaufen | Scaling In |
+
+- Begriffe ohne Eintrag im Register werden **nicht** verlinkt. Sie kommen unter `pruefhinweise`, z. B. `Begriff "Relief Bounce" steht nicht im Register`.
+- Ticker-Verknüpfung: `Verknüpfungen → Wertpapierverlauf` zeigt auf `[[<TICKER> - Aktueller Stand]]`.
+
+### 6.1 Wo Theorie-Links gesetzt werden
+
+Der Agent liest jede Aussage und entscheidet, welches Fachkonzept dahintersteht. Der Link kommt **direkt an die Stelle im Text**, an der das Konzept vorkommt, nicht nur in eine Liste am Ende. Beispiel im Analysten-Update:
+
+> - 139 USD – 0.618 [[Trading/Notes/10 - Elliott-Wellen/Fibonacci-Retracement|Fibonacci-Retracement]], Tief der Welle C ([[Trading/Notes/10 - Elliott-Wellen/ABC-Korrektur|ABC-Korrektur]])
+
+Regeln:
+- Verlinkt wird nur, wenn das Konzept in der Aussage wirklich gemeint ist, nicht bei bloßer Wortähnlichkeit.
+- Jeder Begriff einmal je Datei, an der ersten passenden Stelle. Danach Klartext.
+- Nicht im Originaltext-Zitat verlinken, das bleibt unverändert.
+- Alle verlinkten Begriffe zusätzlich in Frontmatter `konzepte` und unter „Verknüpfungen → Theorie“.
+- Im Aktuellen Stand werden die Begriffe aller verwendeten Updates im Frontmatter `theorie` gesammelt (ohne Dubletten).
+
+### 6.2 Verknüpfungen je Template (Abschnitt „Verknüpfungen“)
+
+Die Zeilen aus dem Template bleiben erhalten und werden so befüllt:
+
+| Template | Zeile | Ziel |
+|---|---|---|
+| Analysten-Update | Wertpapierverlauf | `[[Trading/Research/Analysten/The Long Investor/<T>/1 technische Analyse/Aktueller Stand/<T> - Aktueller Stand\|Aktueller Stand]]` |
+| Analysten-Update | feste Links Elliott-Wellen, Unterstützungen & Widerstände | bleiben wie im Template |
+| Analysten-Update | (neu) Theorie | alle verlinkten Register-Begriffe |
+| Analysten-Earnings | Wertpapier | Aktueller Stand des Tickers (es gibt keine Übersichtsdatei) |
+| Analysten-Earnings | Aktueller technischer Stand | `…/<T> - Aktueller Stand\|Aktueller Stand]]` |
+| Analysten-Earnings | Vorheriges Quartal | die `vorgänger`-Datei in `2 Earnings`, sonst leer |
+| Analysten-Earnings | Theorie | Register-Begriffe, v. a. aus 23 Fundamentalanalyse / 25 Unternehmenskennzahlen (z. B. EPS, Umsatzwachstum) |
+| Analysten-Valuation-Analysis | (kein Abschnitt im Template) | In der erzeugten Datei wird am Ende ein Abschnitt „Verknüpfungen“ angehängt: Aktueller Stand des Tickers + Theorie (z. B. DCF, EV/Sales, EV/EBITDA aus dem Register) *(Annahme)* |
+| Analysten-Infografik / -Earnings-Kalender | (kein Abschnitt) | ebenso; Kalender ohne Ticker nur Theorie *(Annahme)* |
+| Analysten-Markt-Makro | Vorheriger Beitrag zum Thema | jüngste Datei in `5 Markt & Makro` mit gleichem `thema` |
+| Analysten-Markt-Makro | Erwähnte Wertpapiere | Aktueller Stand je Ticker (wenn Ordner existiert, sonst Klartext) |
+| Analysten-Markt-Makro | Theorie | Register-Begriffe, v. a. aus 24 Makroökonomie / 15 Intermarket |
+| Analysten-Newsletter | je Meldung „Wertpapiere“ und „Theorie“ | wie oben, pro Meldung |
+| Analysten-Newsletter | Vorherige Ausgabe | jüngste Datei in `6 Newsletter` mit gleicher `ausgabe` |
+| Analysten-Newsletter | Erwähnte Wertpapiere | alle Ticker der Ausgabe |
+| Analysten-Sonstige | Erwähnte Wertpapiere | wie oben |
+| Analysten-Aktueller-Stand | Verwendete Analysten-Updates | Liste aller Updates, neuestes oben; jede Aussage mit `*Stand: [[Update\|TT.MM.JJJJ]]*` |
+
+Zusätzlich gilt für alle: `vorgänger` und `nachfolger` im Frontmatter als `"[[Dateiname ohne .md]]"`.
+
+### 6.3 Links müssen funktionieren
+
+- Pfad-Links beginnen mit `Trading/…` (Vault-Wurzel ist `01_Dateiarchitektur_Finanzen`), genau wie die bestehenden Dateien.
+- Vor dem Commit wird jeder `[[Link]]` gegen das Dateisystem geprüft (Abschnitt 8). Ein Link auf eine noch nicht existierende Datei ist nur erlaubt, wenn sie im selben Lauf angelegt wird (z. B. Aktueller Stand eines neuen Tickers).
+- Platzhalter wie `<TICKER>` dürfen nicht stehen bleiben.
+
+---
+
+## 7. Ablage und Verlauf
+
+### 7.1 Ablagestruktur (laut Alex, 17.12.)
+
+```
+Research/Analysten/The Long Investor/
+├── 5 Markt & Makro/
+├── 6 Newsletter/
+├── 8 Sonstige/
+├── 9 Manuelle Prüfung/
+└── <TICKER>/                      (ein Ordner je Wertpapier)
+    ├── 1 technische Analyse/
+    │   ├── Aktueller Stand/
+    │   │   └── <TICKER> - Aktueller Stand.md   (EINE Datei, wird fortgeschrieben)
+    │   └── Updates/
+    │       └── JJJJ-MM-TT - <TICKER> - Analysten-Update.md   (je Beitrag eine neue Datei)
+    ├── 2 Earnings/
+    ├── 3 Bewertung/
+    └── 4 Grafiken & Kalender/
+```
+
+Im Repo ist „Aktueller Stand“ ein Ordner, in dem die eine Datei liegt. So bleibt es.
+
+### 7.2 Neuer Ticker (noch nicht hinterlegt)
+
+Vor dem Schreiben wird geprüft, ob `Research/Analysten/The Long Investor/<TICKER>/` existiert. Wenn nicht, wird die komplette Struktur angelegt, egal um welche Beitragsart es geht:
+
+```
+<TICKER>/1 technische Analyse/Aktueller Stand/
+<TICKER>/1 technische Analyse/Updates/
+<TICKER>/2 Earnings/
+<TICKER>/3 Bewertung/
+<TICKER>/4 Grafiken & Kalender/
+```
+
+- Leere Ordner bekommen eine `.gitkeep`, sonst nimmt Git sie nicht mit.
+- `<TICKER> - Aktueller Stand.md` wird erst angelegt, wenn das erste Analyse-Update kommt (aus Template Analysten-Aktueller-Stand).
+- Ordnername = Ticker in Großbuchstaben ohne `$` (z. B. `BE`). Bei Tickern mit Punkt (z. B. `BRK.B`) bleibt der Punkt.
+- Es gibt keine zusätzliche Übersichtsdatei je Ticker. Wo ein Template auf `<TICKER> - Übersicht` verlinkt (Earnings), wird stattdessen auf `<TICKER> - Aktueller Stand` verlinkt.
+
+### 7.3 Updates (technische Analyse)
+
+- Jeder Analyse-Beitrag wird eine **neue** Datei in `Updates/`. Bestehende Updates werden nie geändert, außer dem Feld `nachfolger`.
+- `vorgänger`: das jüngste vorhandene Update desselben Tickers. In dessen Datei wird `nachfolger` gesetzt.
+
+### 7.4 Aktueller Stand (Template Analysten-Aktueller-Stand)
+
+Nach jedem neuen Update wird `<TICKER> - Aktueller Stand.md` mit den neuen Infos fortgeschrieben. Gibt es die Datei noch nicht, wird sie aus dem Template angelegt.
+
+- Je Abschnitt (Unterstützungen, Widerstände, Kaufzonen, Kursziele, Invalidation, Szenarien …) gilt:
+  - Vom Analysten neu genannte Marke → aufnehmen, mit „erstmals [[Update]]“.
+  - Erneut genannte Marke → bleibt, „zuletzt bestätigt [[Update]]“ wird aktualisiert.
+  - Geänderte Marke (z. B. neue Zone) → neuer Wert, alter Wert unter „Geändert“ vermerkt.
+  - Vom Analysten ausdrücklich verworfene Marke → wandert nach „Nicht mehr gültig“. Nicht erwähnte Marken bleiben gültig; sie werden nicht stillschweigend gelöscht.
+- „Änderungen durch das letzte Update“ (Neu / Weiterhin gültig / Geändert / Nicht mehr gültig) wird jedes Mal neu geschrieben.
+- „Verwendete Analysten-Updates“ bekommt einen Link auf das neue Update. Frontmatter `letztes_update`, `stand`, `anzahl_updates` werden aktualisiert.
+- Jede Aussage trägt ihren Stand als Link auf das Update, aus dem sie stammt.
+- **Kein `_History`-Ordner.** Der Aktuelle Stand wird direkt überschrieben. Die Historie liegt in `Updates/` (jeder Beitrag einzeln) und in der Git-Versionsgeschichte. (Entscheidung Alex, 17.12.)
+- Nur Analyse-Updates (Kategorie 1) ändern den Aktuellen Stand. Earnings, Bewertung und Grafiken liegen nur in ihren Ordnern *(Annahme)*.
+
+**Zeilenformate im Aktuellen Stand** (wie in „NBIS - Aktueller Stand“, das Template enthält nur noch die Überschriften):
+
+- Unter dem Titel: `> **Datei-Stand:** [[<Update>|TT.MM.JJJJ]] · <n> Update(s) seit TT.MM.JJJJ · Einschätzungen des Analysten, keine Anlageempfehlung.`
+- Textabschnitte (Kurzüberblick, Szenarien, Trigger, Elliott-Wellen-Stand, Trendstruktur, Gleitende Durchschnitte, Fibonacci-Niveaus, Ausstehende Bestätigungen, Unsicherheiten) enden mit `*Stand: [[<Update>|TT.MM.JJJJ]]*`.
+- Marken (Unterstützungen, Widerstände, Kaufzonen, Kursziele, Invalidation):
+  - gültig: `- **<Preis> USD** – <Bezeichnung> (<Kontext>) · gültig · erstmals [[<Update>|TT.MM.JJJJ]] · zuletzt bestätigt [[<Update>|TT.MM.JJJJ]]`
+  - ersetzt: `- ~~**<alt> USD** – <Bezeichnung>~~ · ersetzt durch **<neu> USD** seit [[<Update>|TT.MM.JJJJ]] („<neue Bezeichnung>“)`
+  - verworfen: `- ~~**<Preis> USD** – <Bezeichnung>~~ · nicht mehr gültig seit [[<Update>|TT.MM.JJJJ]] („<Originalzitat als Beleg>“)`
+  - Marke ohne Zahl: ohne Preis, mit Vermerk „Lage nicht als Zahl genannt“.
+- „Änderungen durch das letzte Update“: erste Zeile `Bezug: [[<Update>|TT.MM.JJJJ]]`, je Eintrag `· <Art>` (Unterstützung / Widerstand / Kauf-/Beobachtungszone / Kursziel / Invalidation); unter „Weiterhin gültig“ zusätzlich `bestätigt` oder `nicht erwähnt, gilt weiter`; unter „Nicht mehr gültig“ das Originalzitat als Beleg.
+- „Verwendete Analysten-Updates“: neuestes oben, je Zeile `- [[<Update>|TT.MM.JJJJ]] – neu <n>, bestätigt <n>, geändert <n>, nicht mehr gültig <n>, Abschnitte aktualisiert <n>`.
+- Frontmatter: `instrument`, `ticker`, `letztes_update`, `erstes_update` (als `"[[…]]"`), `stand`, `anzahl_updates`, `theorie` (Liste der Links), `pruefhinweise`, `aktualisiert_am`, `verarbeitung`.
+
+### 7.5 Earnings, Bewertung, Grafiken
+
+Je Beitrag eine neue Datei im jeweiligen Ordner, `vorgänger`/`nachfolger` wie bei den Updates (je Ordner getrennt).
+
+---
+
+## 8. Prüfen vor dem Hochladen
+
+Eine Datei wird nur geschrieben, wenn alles stimmt:
+- Alle Frontmatter-Felder und Überschriften des Templates sind vorhanden.
+- **Zahlenprüfung:** Jede Zahl in den Abschnitten kommt auch im Originaltext vor. Sonst wird sie entfernt und unter `pruefhinweise` vermerkt.
+- Jeder `[[Link]]` zeigt auf eine existierende Datei.
+- Die Zieldatei existiert noch nicht.
+- Kein Patreon-`token` in der Datei.
+
+Schlägt etwas fehl, geht der Beitrag nach `9 Manuelle Prüfung/` und bekommt einen Grund.
+
+---
+
+## 9. Hochladen und protokollieren
+
+- Pro Mail eine Zeile in `patreon-import-log.jsonl`: Zeit, `gmail_message_id`, Betreff, Kategorie, Regel, Ergebnis (`geschrieben` / `übersprungen` / `manuelle Prüfung`), Datei, Hinweis.
+- Ein Commit je Lauf: `tli-import: <Anzahl> Beiträge (<Datum Uhrzeit>)`, Push auf `main`.
+
+---
+
+## 10. Bericht
+
+Kurze Meldung nach jedem Lauf: Wie viele Mails, welche Dateien, was in die manuelle Prüfung ging und warum. Keine Bewertung, keine Kaufempfehlung.
