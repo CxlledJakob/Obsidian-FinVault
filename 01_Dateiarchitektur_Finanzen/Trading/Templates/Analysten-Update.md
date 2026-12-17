@@ -3,95 +3,74 @@ typ: analysten-update
 status: review
 quelle: Patreon
 analyst: The Long Investor
-veröffentlicht: <JJJJ-MM-TT>
+veröffentlicht:
 instrument:
-ticker: <TICKER>
+ticker:
 isin:
 analyseart:
   - technisch
-zeithorizont: ""
-quell_url: "https://www.patreon.com/thelonginvestor/posts/<slug>-<id>"
-vorgänger: "[[<JJJJ-MM-TT> - <TICKER> - Analysten-Update]]"
-nachfolger: ""
+zeithorizont:
+quell_url:
+vorgänger:
+nachfolger:
 hauptkategorie: Technisch
 kategorie: "1 Analyse"
-einordnung_regel: "analyse"
-datum_status: aus_beitrag
-gmail_message_id: "<id>"
+einordnung_regel:
+datum_status:
+gmail_message_id:
 erwaehnte_ticker: []
-konzepte:
-  - "<Begriff aus concept-links.json>"
+konzepte: []
 pruefhinweise: []
-importiert_am: <ISO-Zeitstempel>
+importiert_am:
 verarbeitung:
-  workflow: ""
-  prompt_version: ""
-  modell: ""
+  workflow:
+  prompt_version:
+  modell:
 ---
 
-# <JJJJ-MM-TT> – <TICKER> – Analysten-Update
+# {{date}} – {{ticker}} – Analysten-Update
 
 ## Zusammenfassung
-<2–4 Sätze auf Deutsch, als Einschätzung des Analysten>
 
 ## Marktstand zum Veröffentlichungszeitpunkt
-<Lage in einem Satz>
-
-- <Preis> $ – Aktueller Kurs (<PM / Schluss / intraday>) (<Kontext>)
 
 ## Technisches Szenario
 
 ### Primärszenario
-<Szenario laut Analyst>
 
 ### Alternatives Szenario
-<Alternativszenario laut Analyst, sonst leer>
 
 ## Unterstützungen
-- <Preis> $ – <Bezeichnung> (<Kontext>)
 
 ## Widerstände
-- <Preis> $ – <Bezeichnung> (<Kontext>)
 
 ## Kauf- oder Beobachtungszonen
-- <Preis oder Spanne> $ – <Bezeichnung>
 
 ## Invalidationsmarken
-- <Preis> $ – <Bedingung> (<Kontext>)
 
 ## Kursziele
-- <Preis> $ – <Bezeichnung> (<Kontext>)
 
 ## Elliott-Wellen-Struktur
-<Wellenzählung laut Analyst>
 
 ## Fundamentale Aussagen
-- <Aussage>
 
 ## Änderungen gegenüber dem vorherigen Update
-- <Änderung gegenüber [[<Vorgänger>]], sonst „Erstes Update im Vault“>
 
 ## Bedingungen für eine Neubewertung
-- <Bedingung>
 
 ## Unsicherheiten und Risiken
-- <Risiko>
-- Nicht genannt: <fehlende Kernangabe>
 
 ## Originalabbildungen und Anhänge
-![[<JJJJ-MM-TT> - <TICKER> - Abbildung 1.png]]
 
 **Originaltext:**
-
-> <Originaltext des Beitrags, unverändert>
 
 ## Quellenangabe
 - **Plattform:** Patreon
 - **Analyst:** The Long Investor
-- **Veröffentlichungsdatum:** <JJJJ-MM-TT>
-- **Originalbeitrag:** https://www.patreon.com/thelonginvestor/posts/<slug>-<id>
+- **Veröffentlichungsdatum:**
+- **Originalbeitrag:**
 - **Importart:** E-Mail, Gmail-Automation
 
 ## Verknüpfungen
-- **Wertpapierverlauf:** [[<TICKER> - Aktueller Stand]]
-- **Theorie:** [[Trading/Notes/<NN - Hauptthema>/<Begriff>|<Begriff>]]
+- **Wertpapierverlauf:**
+- **Theorie:**
